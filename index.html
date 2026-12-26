@@ -450,9 +450,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=24"></script>
-<script src="engine.js?v=24"></script>
-<script src="scene.js?v=24"></script>
+<script src="data.js?v=25"></script>
+<script src="engine.js?v=25"></script>
+<script src="scene.js?v=25"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 24, updAsked = 0;
+  var BUILD = 25, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1166,7 +1166,10 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 
   /* The world leaderboard. Each finished phone publishes one small retained record for the day (name, total, the two legs) on the
      same public relays the rooms use; anyone who opens the board gets every record for today. There is no sign-in, so it runs on trust. */
-  var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0 };
+  // Only the HiveMQ relay keeps records for people who arrive later (checked 26 Dec: the EMQX one passes live messages on but stores nothing),
+  // and its first connection can take 7 seconds, so the board also reaches it by its second address and waits longer before giving up.
+  var WB_BROKERS = window.GILLION_BROKERS || (BROKERS ? BROKERS.concat(['wss://mqtt-dashboard.com:8884/mqtt']) : null);
+  var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0, since: 0 };
   function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
   function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts } : null; }
   function wbApply(m) {
@@ -1203,13 +1206,14 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     var mine = wbMine(); if (mine) WB.rows[mine.id] = mine;
     if (!RELAY) { WB.status = 'off'; return renderWorld(); }
     if (WB.links.length) { wbPublish(); return renderWorld(); }
-    WB.status = 'connecting'; renderWorld();
+    WB.status = 'connecting'; WB.since = Date.now(); renderWorld();
+    setTimeout(renderWorld, 12500);
     ensureMqtt(function () {
       if (WB.links.length || WB.day !== DAY) return;
       var root = wbRoot(), day = WB.day;
-      BROKERS.forEach(function (url) {
+      WB_BROKERS.forEach(function (url) {
         var c;
-        try { c = window.mqtt.connect(url, { clientId: 'gillion_d' + ROOM.id + '_' + rid(5), clean: true, reconnectPeriod: 4000, connectTimeout: 8000, keepalive: 30 }); } catch (e) { return; }
+        try { c = window.mqtt.connect(url, { clientId: 'gillion_d' + ROOM.id + '_' + rid(5), clean: true, reconnectPeriod: 4000, connectTimeout: 15000, keepalive: 30 }); } catch (e) { return; }
         c.on('connect', function () { c._failed = false; c.subscribe(root + '#', { qos: 1 }); wbPublish(); wbStatus(); });
         c.on('message', function (topic, payload) {
           if (day !== WB.day || topic.indexOf(root) !== 0) return;
@@ -1235,7 +1239,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     $('dly-place').textContent = me < 0 || !RELAY ? '' : WB.status === 'live' ? (CH && CH.sent ? 'You are #' + (me + 1) + ' of ' + n + ' today' : 'Posting your score\u2026')
       : WB.status === 'connecting' ? 'Posting your score\u2026' : 'Your score will post when this phone is back online';
     box.textContent = '';
-    if (!n) { box.appendChild(el('li', 'empty', RELAY && WB.status === 'connecting' ? 'Loading today\u2019s scores\u2026' : 'No scores yet today. Be the first on the board.')); return; }
+    var loading = RELAY && (WB.status === 'connecting' || (Date.now() - WB.since < 12000 && WB.links.some(function (c) { return !c.connected && !c._failed; })));
+    if (!n) { box.appendChild(el('li', 'empty', loading ? 'Loading today\u2019s scores\u2026' : 'No scores yet today. Be the first on the board.')); return; }
     rows.slice(0, TOP).forEach(function (p, i) { box.appendChild(worldRow(i, p)); });
     if (me >= TOP) { if (me > TOP) box.appendChild(el('li', 'gap', '\u22ef')); box.appendChild(worldRow(me, rows[me])); }
     var shown = Math.min(n, TOP) + (me >= TOP ? 1 : 0);
