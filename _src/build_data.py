@@ -1701,6 +1701,7 @@ exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())
 exec(open('extra_topics12.py').read())
 exec(open('extra_topics13.py').read())
+exec(open('extra_topics14.py').read())
 exec(open('extra_topics5.py').read())
 # Keep only what the bank uses, then renumber.
 _used = sorted({pi for m in 'rc' for lane in LANES[m] for sl in lane for pi in sl})

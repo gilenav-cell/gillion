@@ -160,7 +160,8 @@ _NEWC = [
   fam('Name a famous band or group with closest to'), fam('Name a famous person born closest to'), fam('Name a food or drink serving with closest to'), fam('Name a unit or span of time')], [fam('Name a compass direction'), fam('Name an MLB team that won the World Series'), fam('Name a huge hit song'), fam('Name a metric prefix'),
   fam('Name a famous address'), fam('Name a generation'), fam('Name a brand or product with a number'), fam('Name a number in another language')],
  [fam('Name something in the sky or in space'), fam('Name a Heisman Trophy winner'), fam('Name what a constitutional amendment did'), fam('Name a drink (or pill)'),
-  fam('Name something famous that comes with a set number'), fam('Name the Chinese zodiac animal'), fam('Name a standard measurement around the house'), fam('Name a tax form')],
+  fam('Name something famous that comes with a set number'), fam('Name the Chinese zodiac animal'), fam('Name a standard measurement around the house'), fam('Name a tax form')], [fam('Name a famous race, trail, road or route'), fam('Name an NBA Finals MVP'), fam('Name a famous invention'), fam('Name a sound that is typically'),
+  fam('Name a Super Bowl halftime show performer'), fam('Name a special short phone number'), fam('Name something that weighs closest to'), fam('Name something whose top speed')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -168,7 +169,7 @@ for _row in _NEWC:
 # Later Rare rounds, a round at a time (8 questions, any lanes). The label shown in the game comes from CAT_OVERRIDE where the
 # subject does not match the lane it sits in.
 CAT_OVERRIDE = {'organ': 'Science', 'olysport': 'Sports & Games', 'subject': 'Everyday', 'streaming': 'Brands',
-                'altitude': 'Science', 'amendment': 'History & Civics', 'caffeine': 'Food & Drink'}
+                'altitude': 'Science', 'amendment': 'History & Civics', 'caffeine': 'Food & Drink', 'phonenum': 'Everyday Numbers', 'topspeed': 'Science'}
 _NEWR = [
  ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
   'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'],
