@@ -87,6 +87,12 @@
   New room (quickJoin()). With a name already on the phone it joins/creates at once; otherwise it opens the join screen with the
   code filled in. Still lands on home; nobody must enter anything to play. Tests updated and passing (room, day, daily).
 
+## 1:25pm 26 Dec: build 32
+- Closest round 17 live (extra_topics22.py): quake, homeruns, foodyear, spaceyear, famkids, reign, gallons, percent. Closest is now
+  17 rounds = 11 unique + rounds 7-12 repeats. Rare is 31. Next: Rare 32+ (ideas below), then Closest 18, then deepening.
+- Closest ideas still unused: famous paintings by year (list drafted in my head only), NBA career points (retired players), animal
+  litter sizes, US city snowfall, NASCAR/F1 car numbers, TV episode counts, celebrity marriages. Avoid more "what year" subjects for now.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

@@ -161,7 +161,8 @@ _NEWC = [
   fam('Name a famous address'), fam('Name a generation'), fam('Name a brand or product with a number'), fam('Name a number in another language')],
  [fam('Name something in the sky or in space'), fam('Name a Heisman Trophy winner'), fam('Name what a constitutional amendment did'), fam('Name a drink (or pill)'),
   fam('Name something famous that comes with a set number'), fam('Name the Chinese zodiac animal'), fam('Name a standard measurement around the house'), fam('Name a tax form')], [fam('Name a famous race, trail, road or route'), fam('Name an NBA Finals MVP'), fam('Name a famous invention'), fam('Name a sound that is typically'),
-  fam('Name a Super Bowl halftime show performer'), fam('Name a special short phone number'), fam('Name something that weighs closest to'), fam('Name something whose top speed')],
+  fam('Name a Super Bowl halftime show performer'), fam('Name a special short phone number'), fam('Name something that weighs closest to'), fam('Name something whose top speed')], [fam('Name a famous earthquake'), fam('Name a retired baseball player who hit'), fam('Name a famous food, drink or menu item first sold'), fam('Name a space mission or milestone'),
+  fam('Name a famous family (TV, movie, book or real)'), fam('Name a monarch or ruler who reigned'), fam('Name something that holds closest to'), fam('Name something known for a percentage')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -185,6 +186,7 @@ _DC = {'deep': fam('Name a famous deep place, wreck or dive'), 'rings': fam('Nam
        'tod': fam('Name something with a set time of day'), 'screen': fam('Name a gadget or screen that measures'), 'cook': fam('Name a food that takes closest to')}
 _DR.update({'casino': 'Name a casino game or a kind of bet', 'fabric': 'Name a kind of fabric or clothing material'})
 _DC.update({'oscars': fam('Name a movie that won closest to'), 'vehlen': fam('Name a vehicle (car, ship, plane, rocket')})
+CAT_OVERRIDE.update({'foodyear': 'Food & Drink', 'reign': 'History', 'quake': 'Geography', 'percent': 'Everyday Numbers', 'gallons': 'Everyday Numbers'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
                    'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]},
