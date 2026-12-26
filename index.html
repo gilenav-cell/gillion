@@ -463,9 +463,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=56"></script>
-<script src="engine.js?v=56"></script>
-<script src="scene.js?v=56"></script>
+<script src="data.js?v=57"></script>
+<script src="engine.js?v=57"></script>
+<script src="scene.js?v=57"></script>
 <script>
 (function () {
   'use strict';
@@ -477,7 +477,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 56, updAsked = 0;
+  var BUILD = 57, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1215,7 +1215,10 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0, since: 0 };
   function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
   // Not on the board yet, or on it from a build that did not send the answers: either way this phone sends its record (again) by itself.
-  function chUnsent() { return !!(CH && CH.done && CH.day === DAY && (!CH.sent || !CH.sa)); }
+  function chUnsent() { return !!(CH && CH.done && CH.day === DAY && (!CH.sent || CH.sa !== 2)); }
+  // A record only counts as sent once a relay that keeps records has taken it. The EMQX relay answers first but stores nothing, so
+  // closing on its reply (as builds up to 56 did when the board was not on screen) left the record off the board for everyone else.
+  function wbKeeps(c) { var u = c._url || ''; return !(/emqx/.test(u) || (window.GILLION_NOSTORE || []).indexOf(u) >= 0); }
   function chAns() { var out = []; CH.legs.forEach(function (L) { L.log.forEach(function (e) { out.push(e.status === 'timeout' ? '' : String(e.display || '').slice(0, 80)); }); }); return out; }
   function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts, a: chAns() } : null; }
   function wbApply(m) {
@@ -1292,8 +1295,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       if (!c.connected) return;
       try {
         c.publish(wbRoot() + mine.id, body, { qos: 1, retain: true }, function (err) {
-          if (err || !CH || !CH.done) return;
-          if (!CH.sent || !CH.sa) { CH.sent = true; CH.sa = 1; chSave(); renderWorld(); }
+          if (err || !CH || !CH.done || !wbKeeps(c)) return;
+          if (!CH.sent || CH.sa !== 2) { CH.sent = true; CH.sa = 2; chSave(); renderWorld(); }
           if (document.body.dataset.screen !== 'daily') wbClose();
         });
       } catch (e) {}
@@ -1312,6 +1315,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       WB_BROKERS.forEach(function (url) {
         var c;
         try { c = window.mqtt.connect(url, { clientId: 'gillion_d' + ROOM.id + '_' + rid(5), clean: true, reconnectPeriod: 4000, connectTimeout: 15000, keepalive: 30 }); } catch (e) { return; }
+        c._url = url;
         c.on('connect', function () { c._failed = false; c.subscribe(root + '#', { qos: 1 }); wbPublish(); wbStatus(); });
         c.on('message', function (topic, payload) {
           if (day !== WB.day || topic.indexOf(root) !== 0) return;

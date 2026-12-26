@@ -2,7 +2,7 @@
 import json, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 URL = 'file:///home/claude/gillion/index.html'
-relay = subprocess.Popen(['node', 'broker.js', '8767']); time.sleep(1.2)
+relay = subprocess.Popen(['node', 'broker.js', '8767']); relay2 = subprocess.Popen(['node', 'broker.js', '8768']); slow = subprocess.Popen(['node', 'slowproxy.js', '8770', '8767', '1500']); time.sleep(1.4)
 errs = []
 PICK = """([q, how]) => { const D = window.GILLION_DATA, p = D.prompts.find(x => x.q === q); const s = p.a.slice().sort((a, b) => b[1] - a[1]); const a = how === 'best' ? s[0] : how === 'second' ? s[1] : how === 'worst' ? s[s.length - 1] : s[Math.floor(s.length / 2)]; return { t: D.ds[p.ds][a[0]].d, p: a[1] }; }"""
 WAITQ = "([n]) => document.body.dataset.screen === 'play' && document.getElementById('play').dataset.phase === 'answer' && document.getElementById('q-count').textContent === n + '/5' && document.getElementById('countdown').hidden"
@@ -169,10 +169,13 @@ try:
     A.evaluate(PUB, [R, topicF, json.dumps(stripped)])
     assert 'a' not in A.evaluate(GET, [R, topicF])
     F.click('#dly-home'); F.wait_for_function("document.body.dataset.screen === 'home'")
-    assert F.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).sa") == 1
-    F.evaluate("(() => { const o = JSON.parse(localStorage.getItem('gillion.daily')); delete o.sa; localStorage.setItem('gillion.daily', JSON.stringify(o)); })()")
+    assert F.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).sa") == 2
+    # the real site has a fast relay that stores nothing and a slow one that keeps the records: the phone must wait for the slow one
+    F.evaluate("(() => { const o = JSON.parse(localStorage.getItem('gillion.daily')); o.sa = 1; localStorage.setItem('gillion.daily', JSON.stringify(o)); })()")
+    F.add_init_script("window.GILLION_BROKERS = ['ws://127.0.0.1:8768', 'ws://127.0.0.1:8770']; window.GILLION_NOSTORE = ['ws://127.0.0.1:8768'];")
     F.reload(); F.wait_for_function("document.body.dataset.screen === 'home'")
-    F.wait_for_function("JSON.parse(localStorage.getItem('gillion.daily')).sa === 1")
+    F.wait_for_timeout(700); assert F.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).sa") == 1      # the fast relay's reply alone does not count
+    F.wait_for_function("JSON.parse(localStorage.getItem('gillion.daily')).sa === 2")
     assert F.evaluate("document.body.dataset.screen") == 'home'
     back = A.evaluate(GET, [R, topicF]); assert back and back.get('a') == bodyF['a'] and back['ts'] == bodyF['ts'], back
     # one try: after a reload the card shows the score and the screen has no way to start again
@@ -217,4 +220,4 @@ try:
     assert box[2] and box[1] < 80, box
     print('daily tests OK; errors:', errs); assert not errs
 finally:
-    relay.terminate()
+    relay.terminate(); relay2.terminate(); slow.terminate()
