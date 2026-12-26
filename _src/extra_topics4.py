@@ -62,6 +62,15 @@ King Soopers
 Market Basket
 Hannaford
 Ukrop's|ukrops
+Martin's|martins
+Farm Fresh
+Ellwood Thompson's|ellwood thompsons|ellwoods
+Tom Leonard's|tom leonards
+Earth Fare
+Lowes Foods
+Amazon Fresh
+Shoppers|shoppers food warehouse
+Bloom
 Tom Thumb
 Shaw's|shaws
 Price Chopper
@@ -69,6 +78,71 @@ Weis
 Bi-Lo|bilo
 Food City
 IGA
+Stater Bros.|stater brothers|stater bros
+Smith's|smiths
+Fry's|frys
+QFC|qfc
+Dillons
+Food 4 Less|food for less
+Pick 'n Save|pick n save
+Mariano's|marianos
+Schnucks
+Dierbergs
+Brookshire's|brookshires
+Randalls
+Central Market
+Fiesta Mart|fiesta
+El Super
+Northgate Market|northgate
+Cardenas
+Sedano's|sedanos
+99 Ranch Market|99 ranch|ranch 99
+H Mart|hmart
+Patel Brothers
+Erewhon
+Gelson's|gelsons
+Bristol Farms
+Raley's|raleys
+Lucky
+Smart & Final|smart and final
+Grocery Outlet
+New Seasons
+Natural Grocers
+Fareway
+Festival Foods
+Woodman's|woodmans
+Cub Foods|cub
+Lunds & Byerlys|lunds|byerlys
+Dominick's|dominicks
+Tops
+Big Y
+Stew Leonard's|stew leonards
+Fairway
+Gristedes
+Key Food
+C-Town|c town|ctown
+Foodtown
+King Kullen
+Pathmark
+A&P|a and p
+Waldbaum's|waldbaums
+Grand Union
+Redner's|redners
+Bottom Dollar
+Harveys
+Rouses
+Brookshire Brothers
+United Supermarkets|united
+Haggen
+Tesco
+Sainsbury's|sainsburys
+Asda
+Waitrose
+Loblaws
+Sobeys
+Carrefour
+Woolworths
+Coles
 """, ['Name a grocery store chain'], MIX)
 simple('fbpos', """
 Quarterback|qb
@@ -698,6 +772,23 @@ Camel
 Llama
 Ostrich
 Wolf
+Deer
+Elk
+Turtle|sea turtle
+Frog|poison dart frog
+Lizard|gecko|chameleon
+Bat|fruit bat
+Owl
+Eagle|bald eagle
+Goat
+Shark
+Dolphin
+Stingray|ray
+Cougar|mountain lion|puma
+Panther|black panther
+Snow leopard
+Walrus
+Horse|pony|donkey
 Red panda
 Lemur
 Hyena
@@ -720,6 +811,104 @@ Toucan
 Emu
 Fox
 Antelope
+Mandrill
+Gibbon
+Bonobo
+Marmoset
+Tamarin
+Howler monkey
+Spider monkey
+Capuchin
+Lynx|bobcat
+Ocelot
+Serval
+Caracal
+Clouded leopard
+Sun bear
+Sloth bear
+Spectacled bear|andean bear
+Gila monster
+Monitor lizard
+Tarantula|spider
+Scorpion
+Butterfly
+Hawk
+Vulture|condor
+Falcon
+Crane
+Stork
+Pelican
+Swan
+Heron
+Ibis
+Spoonbill
+Hornbill
+Cockatoo
+Kookaburra
+Cassowary
+Rhea
+Kiwi
+Puffin
+Prairie dog
+Beaver
+Raccoon
+Skunk
+Badger
+Wolverine
+Mongoose
+Aardvark
+Pangolin
+Hedgehog
+Naked mole-rat|naked mole rat
+Bush baby|galago
+Aye-aye|aye aye
+Fossa
+Binturong|bearcat
+Coati
+Kinkajou
+Peccary|javelina
+Wild boar|boar
+Red river hog
+Pygmy hippo
+Wildebeest|gnu
+Impala
+Kudu
+Oryx
+Eland
+Bongo
+Addax
+Springbok
+Dik-dik|dik dik
+Water buffalo
+Yak
+Musk ox
+Reindeer|caribou
+Bighorn sheep
+Mountain goat
+Ibex
+Alpaca
+Guanaco
+Przewalski's horse|przewalskis horse|wild horse
+Dingo
+African wild dog|painted dog|wild dog
+Maned wolf
+Coyote
+Arctic fox
+Fennec fox
+Wombat
+Echidna
+Platypus
+Tree kangaroo
+Quokka
+Sugar glider
+Manatee
+Siamang
+Proboscis monkey
+Gelada
+Colobus
+Macaque
+Gharial
+Caiman
 Moose
 """, ["Name an animal you'd see at a zoo"], MIX)
 simple('hanks', """
@@ -796,6 +985,12 @@ Protractor
 Compass
 Lunchbox|lunch box
 Pencil case|pencil box|pencil pouch
+Loose-leaf paper|lined paper
+Water bottle
+Tissues|kleenex|box of tissues
+Headphones|earbuds
+Construction paper
+Graphing calculator|ti 84|ti-84|scientific calculator
 Sticky notes|post-its|post it notes
 Paper clips
 Planner|agenda
@@ -808,6 +1003,36 @@ Sharpie
 Trapper Keeper
 Clipboard
 White-out|whiteout|correction tape
+Hand sanitizer
+Mechanical pencil|lead|pencil lead
+Graph paper
+Gel pens|gel pen
+Erasable pen|erasable pens
+Book cover|book covers|book sock
+Dividers|tab dividers
+Combination lock|lock|locker lock
+Flash drive|usb drive|thumb drive
+Watercolors|paint|paints|paintbrush
+Chalk
+Push pins|thumbtacks|tacks
+Rubber bands
+Sheet protectors|page protectors
+Pencil grips|pencil grip
+Dictionary|thesaurus
+Ziploc bags|ziploc|baggies
+Disinfecting wipes|clorox wipes|wipes
+Paper towels
+Gym clothes|gym bag|gym shoes
+Art smock|smock
+Globe
+Pencil topper|pencil toppers
+Lunch money
+Reinforcements|hole reinforcements
+Label maker|labels
+Book bag tag|name tag
+Abacus
+Slide rule
+Inkwell|fountain pen|quill
 """, ['Name a school supply'], MIX)
 simple('island', """
 Hawaii|big island
@@ -1308,6 +1533,113 @@ Summer House
 Southern Charm
 Cops
 Wipeout
+The Golden Bachelor|golden bachelor
+Love on the Spectrum
+Catfish
+16 and Pregnant
+Jon & Kate Plus 8|jon and kate plus 8
+Sister Wives
+Here Comes Honey Boo Boo|honey boo boo
+Toddlers & Tiaras|toddlers and tiaras
+19 Kids and Counting|19 kids
+Hoarders
+My 600-lb Life|my 600 lb life
+Dr. Pimple Popper
+Supernanny
+Wife Swap
+Trading Spaces
+Extreme Makeover: Home Edition|extreme makeover
+Property Brothers
+Love It or List It
+Flip or Flop
+Kitchen Nightmares
+Bar Rescue
+Cake Boss
+Cupcake Wars
+Nailed It!|nailed it
+Is It Cake?|is it cake
+Iron Chef
+Undercover Boss
+So You Think You Can Dance
+The X Factor|x factor
+Making the Band
+Lip Sync Battle
+Ink Master
+Punk'd|punkd
+Jackass
+Pimp My Ride
+MTV Cribs|cribs
+My Super Sweet 16
+Road Rules
+Newlyweds
+Flavor of Love
+Rock of Love
+I Love New York
+The Surreal Life|surreal life
+Bad Girls Club
+Joe Millionaire
+Are You the One?|are you the one
+Ex on the Beach
+FBoy Island
+Perfect Match
+The Mole|mole
+Alone
+Man vs. Wild
+Dirty Jobs
+Ice Road Truckers
+Swamp People
+Gold Rush
+American Pickers
+MythBusters
+Ghost Hunters
+Ghost Adventures
+Dog the Bounty Hunter
+Live PD
+The First 48|first 48
+Intervention
+Million Dollar Listing
+Bling Empire
+Shahs of Sunset
+Love & Hip Hop|love and hip hop
+Basketball Wives
+Mob Wives
+Chrisley Knows Best
+The Girls Next Door|girls next door
+Hogan Knows Best
+The Anna Nicole Show
+Rob & Big|rob and big
+Total Divas
+Floribama Shore
+Little People, Big World|little people big world
+1000-lb Sisters|1000 lb sisters
+Welcome to Plathville
+Breaking Amish
+Indian Matchmaking
+Millionaire Matchmaker
+The Swan
+Kid Nation
+Extreme Couponing
+Good Bones
+Home Town
+Selling the OC
+Married to Medicine
+Lego Masters
+Forged in Fire
+BattleBots
+Blown Away
+Tough as Nails
+American Chopper
+Wicked Tuna
+River Monsters
+Hardcore Pawn
+Counting Cars
+Squid Game: The Challenge
+Claim to Fame
+Special Forces
+Beat Bobby Flay
+Guy's Grocery Games|guys grocery games
+Worst Cooks in America
+Restaurant: Impossible|restaurant impossible
 """, ['Name a reality TV show'], TV_)
 simple('unit', """
 Inch|inches
@@ -1836,7 +2168,7 @@ Frappuccino|frappe
 Iced latte
 Vanilla latte|caramel latte|flavored latte
 Flat white
-Black coffee|drip coffee|drip
+Black coffee|drip coffee|drip|coffee|regular coffee|brewed coffee|cup of joe
 Cortado
 Cafe au lait
 White chocolate mocha|white mocha
@@ -1854,6 +2186,17 @@ Pour over
 French press
 Pumpkin spice latte|psl
 Decaf
+Peppermint mocha
+Iced americano
+Iced mocha
+Hazelnut latte|hazelnut coffee
+Oat milk latte|oatmilk latte
+Espresso martini
+Caramel frappuccino
+Java chip frappuccino|java chip
+Half-caff|half caff
+Double double
+Keurig cup|keurig|k cup|k-cup
 Instant coffee|instant
 Doppio
 Lungo
@@ -1867,6 +2210,36 @@ Long black
 Piccolo
 Cafe bombon|café bombón
 Mazagran
+Cinnamon dolce latte
+Gingerbread latte
+Caramel brulée latte|caramel brulee latte
+Lavender latte
+Honey latte
+Spanish latte
+Cold foam cold brew|cold foam
+Iced cappuccino
+Mocha frappe
+Coffee milk
+Mexican coffee
+Cafe de olla|café de olla
+Carajillo
+Caffè corretto|corretto
+Greek frappe
+Freddo espresso|freddo cappuccino|freddo
+Galão|galao
+Café crème|cafe creme
+Noisette|café noisette|cafe noisette
+Marocchino
+Bicerin
+Einspänner|einspanner|vienna coffee
+Egg coffee
+Yuenyeung
+Kopi luwak
+Moka pot coffee|moka pot|stovetop espresso
+AeroPress|aeropress
+Percolator coffee|percolator
+Cowboy coffee
+Chicory coffee|chicory
 """, ['Name a coffee drink'], FOOD)
 simple('composer', """
 Mozart
@@ -2528,12 +2901,85 @@ Blouse
 Polo
 Sweatpants|joggers
 Heels|high heels
+Yoga pants
+Swim trunks
+Button-down shirt|button down|dress shirt|button up
+Khakis|chinos|slacks|dress pants
+Jersey
+Windbreaker
+Parka|puffer|puffer jacket|winter coat
+Fleece|quarter zip|pullover
+Baseball cap|ball cap
 Slippers
 Raincoat
 Poncho
 Bow tie
 Suspenders
 Kilt
+Turtleneck
+Crop top
+Tights|pantyhose|stockings|nylons
+Capris
+Cargo shorts|cargo pants
+Sundress
+Gown|ball gown|evening gown
+Onesie
+Nightgown
+Camisole|cami
+Undershirt
+Long johns|thermal underwear|thermals
+Scrubs
+Uniform
+Apron
+Earmuffs
+Bandana
+Visor
+Cover-up|sarong|coverup
+Bodysuit
+Skort
+Leather jacket
+Denim jacket|jean jacket
+Trench coat
+Peacoat|pea coat
+Bomber jacket|bomber
+Letterman jacket|varsity jacket
+Sport coat|sports coat
+Tracksuit|track suit|track pants
+Leotard
+Tutu
+Wetsuit
+Snow pants|ski pants|snowsuit
+Rain boots|galoshes
+Loafers
+Clogs|crocs
+Jorts
+Bell-bottoms|bell bottoms
+Henley
+Flannel
+Tunic
+Shawl|wrap
+Cape|cloak
+Kimono
+Sari|saree
+Toga
+Lederhosen
+Cummerbund
+Corset
+Shapewear|spanx
+Jeggings
+Muumuu
+Chaps
+Ascot|cravat
+Culottes
+Petticoat
+Bloomers
+Shrug|bolero
+Anorak
+Dashiki
+Hijab
+Yarmulke|kippah
+Spats
+Pinafore
 """, ['Name an item of clothing'], MIX)
 simple('appleprod', """
 iPhone

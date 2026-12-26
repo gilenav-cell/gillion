@@ -456,6 +456,109 @@ Krackel
 Dove
 Peeps
 Pez
+Hershey's Kisses|kisses|hershey kisses
+Gummy worms|trolli|sour gummy worms
+Jelly beans|jelly belly|jelly bellies
+Candy cane|candy canes
+Lollipop|sucker|lollipops
+Jawbreaker|gobstopper|everlasting gobstopper
+Licorice|black licorice|good and plenty|good & plenty
+Cotton candy
+Caramels|caramel|werthers|werthers original
+Cadbury Creme Egg|cadbury|cadbury egg|creme egg
+Kinder|kinder bueno|kinder egg|kinder surprise
+Lindor truffles|lindor|lindt|truffles
+Ghirardelli
+Sour Punch|sour punch straws
+Peach rings
+Runts
+Bottle Caps
+Spree
+Mentos
+Tic Tac|tic tacs
+Andes mints|andes
+Sno-Caps|sno caps
+Goobers
+Buncha Crunch
+Red Hots
+Atomic Fireball|fireballs|fireball
+Pixy Stix|pixie sticks|pixy sticks
+Push Pop
+Baby Bottle Pop
+Hi-Chew|hi chew
+Saltwater taffy|taffy|salt water taffy
+Fudge
+Toffee
+Peanut brittle|brittle
+Rock candy
+Circus peanuts
+Candy necklace
+Candy buttons|candy dots
+Wax bottles|nik l nip|wax lips
+Necco Wafers|necco
+Sixlets
+Godiva
+Russell Stover
+Whitman's|whitmans|whitmans sampler
+See's Candies|sees candy|sees
+Turtles
+Skor
+Symphony
+Caramello
+5th Avenue|fifth avenue
+Oh Henry!|oh henry
+Zero bar|zero
+Nutrageous
+Fast Break
+Clark Bar|clark
+Zagnut
+Chick-O-Stick|chick o stick
+Mary Jane
+Sugar Daddy|sugar babies
+Goo Goo Cluster|goo goo
+Mallo Cup|mallo cups
+Peanut Chews|goldenbergs
+Big Hunk
+Abba-Zaba|abba zaba
+Boston Baked Beans
+Jujubes|jujyfruits
+Chuckles
+Zotz
+Razzles
+Candy cigarettes
+Toxic Waste
+Cry Baby
+Mars bar|mars
+Bounty
+Maltesers
+Aero
+Crunchie
+Milka
+Ritter Sport
+Tony's Chocolonely|tonys
+Toffifay|toffifee
+Raffaello
+After Eight
+Pocky
+White Rabbit
+Pulparindo
+Mazapán|mazapan|de la rosa
+Vero Mango|vero
+Pelon Pelo Rico|pelon
+Duvalin
+Bubulubu
+Carlos V
+Turkish delight
+Halva
+Marzipan
+Nougat|torrone
+Lemon drops
+Butter mints
+Peppermints|starlight mints|peppermint
+Root beer barrels
+Butterscotch discs|butterscotch
+Altoids
+Wonka Bar|wonka
 """, ['Name a candy or candy bar'], FOOD)
 simple('fastfood', """
 McDonald's|mcdonalds|micky ds|mickey ds
@@ -518,6 +621,85 @@ Cava
 Sweetgreen
 Potbelly
 Roy Rogers
+Marco's Pizza|marcos
+Papa Murphy's|papa murphys
+Blaze Pizza|blaze
+MOD Pizza|mod
+Jet's Pizza|jets
+Hungry Howie's|hungry howies
+Noodles & Company|noodles and company
+Dave's Hot Chicken|daves hot chicken
+Slim Chickens
+El Pollo Loco
+Pollo Tropical
+Boston Market
+Jason's Deli|jasons deli
+McAlister's Deli|mcalisters
+Schlotzsky's|schlotzskys
+Quiznos
+Blimpie
+Which Wich
+Penn Station
+Charleys Cheesesteaks|charleys|charleys philly steaks
+Tropical Smoothie Cafe|tropical smoothie
+Smoothie King
+Jamba|jamba juice
+Dutch Bros|dutch brothers
+Caribou Coffee|caribou
+Peet's Coffee|peets|peets coffee
+Einstein Bros. Bagels|einstein bagels|einsteins|einstein bros
+Duck Donuts
+Insomnia Cookies|insomnia
+Crumbl|crumbl cookies
+Cold Stone Creamery|cold stone
+Carvel
+Rita's|ritas
+Bruster's|brusters
+Sweet Frog|sweetfrog
+Menchie's|menchies
+TCBY|tcby
+Wetzel's Pretzels|wetzels
+Nathan's Famous|nathans
+Wienerschnitzel
+Portillo's|portillos
+Habit Burger|the habit
+Fatburger
+Wayback Burgers|wayback
+Fuddruckers
+Krystal
+Taco John's|taco johns
+Taco Bueno
+Taco Cabana
+Rubio's|rubios
+Baja Fresh
+Tijuana Flats
+Cafe Rio
+Fazoli's|fazolis
+Sarku Japan|sarku
+Pei Wei
+Jollibee
+Biscuitville
+Royal Farms
+Buc-ee's|bucees|buc ees
+Casey's|caseys
+7-Eleven|7 eleven|seven eleven
+QuikTrip|qt|quik trip
+Newk's|newks
+The Halal Guys|halal guys
+Pita Pit
+Nando's|nandos
+Pret a Manger|pret
+Golden Chick
+PDQ
+Guthrie's|guthries
+Pollo Campero
+Hot Dog on a Stick
+Orange Julius
+L&L Hawaiian Barbecue|l and l|l&l
+Burgerville
+Mooyah
+Burger Chef
+Greggs
 """, ['Name a fast food chain'], FOOD)
 simple('icecream', """
 Vanilla

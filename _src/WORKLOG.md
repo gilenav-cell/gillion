@@ -190,6 +190,17 @@
 - mononym rule: stage names and first-name fame count, surname-only fame (Mozart, Picasso, Messi) does not.
 - Dropped for matching reasons: Dance Monkey (prefix "dance" = 100 pts), Furniture Row, City Furniture, Mr. T.
 
+## 3:50pm ET 26 Dec: build 46
+- Deepening pass 4 (deepen_04.py): about 1,150 answers added across streaming, schoolsupply, coffee, airline, grocery,
+  clothingitem, bread, dance, color, zoo, fastfood, candy, subject, room, language, reality.
+- Lesson: an anchor that is the LAST line of a list puts the new lines at the rarest end. Common additions need a mid-list
+  anchor (zoo: Deer, Elk, Turtle... first landed at 90-95 points and were moved up after Wolf).
+- New prefixes/fuzzy can hijack a generic word: "coffee" -> Coffee milk, "dance" -> Dancehall, "chicken" -> Chicken Salad Chick,
+  "burger" -> BurgerFi. Removed those entries or added an alias. Always judge2 the subject's generic words after deepening.
+- Fixed the stray "Pole dancing?" display in the dance list.
+- Next deepening candidates: catbreed, proglang, font, composer, sandler, martial, firstlady, flower, bird, dog, mall, clothing,
+  beefcut, delimeat, mythical, themepark, carnival, river, lake, painter.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

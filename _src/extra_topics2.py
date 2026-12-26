@@ -932,12 +932,85 @@ Air New Zealand
 WestJet
 Sun Country
 Breeze
+Avelo
+Piedmont
+Northwest|northwest airlines
+Eastern|eastern airlines
+AirTran|air tran
+Virgin America
+America West
 El Al
 Air India
 Pan Am
 TWA
 Continental
 US Airways
+Volaris
+Viva Aerobus|viva
+Porter
+Air Transat
+Flair
+JSX|jsx
+Norse Atlantic|norse
+Condor
+SAS|scandinavian airlines
+Finnair
+Swiss|swiss air|swissair
+Austrian Airlines|austrian
+Brussels Airlines
+LOT Polish Airlines|lot|lot polish
+ITA Airways (Alitalia)|alitalia|ita airways|ita
+Vueling
+Wizz Air|wizz
+Norwegian|norwegian air
+Aeroflot
+Air China
+China Eastern
+China Southern
+Hainan Airlines|hainan
+EVA Air|eva
+China Airlines
+ANA (All Nippon)|ana|all nippon airways|all nippon
+Asiana
+Thai Airways
+Malaysia Airlines
+Garuda Indonesia|garuda
+Philippine Airlines
+Vietnam Airlines
+AirAsia|air asia
+IndiGo
+Saudia
+Gulf Air
+Royal Jordanian
+EgyptAir|egypt air
+Ethiopian Airlines|ethiopian
+Kenya Airways
+South African Airways
+Royal Air Maroc
+Jetstar
+Virgin Australia
+Fiji Airways
+Caribbean Airlines
+Bahamasair
+Silver Airways
+Cape Air
+SkyWest
+Mesa
+Republic Airways|republic
+Envoy
+PSA Airlines|psa
+Braniff
+ValuJet
+Midwest Express|midwest airlines
+Independence Air
+People Express
+Tower Air
+ATA|ata airlines
+Aloha Airlines|aloha
+Hooters Air
+Song
+Arkia
+Israir
 """, ['Name an airline'], MIX)
 simple('social', """
 Instagram|insta|ig
@@ -988,6 +1061,10 @@ Paramount+|paramount plus|paramount
 YouTube TV|youtube
 ESPN+|espn plus|espn
 Tubi
+Spotify
+Twitch
+Apple Music
+Pandora
 Pluto TV|pluto
 Discovery+|discovery plus
 Sling TV|sling
@@ -1006,6 +1083,50 @@ Vudu|fandango at home
 Crackle
 BET+|bet plus
 MGM+|mgm plus|epix
+Hallmark+|hallmark movies now|hallmark
+PBS Passport|pbs
+NFL Sunday Ticket|sunday ticket|nfl plus|nfl+
+NBA League Pass|league pass
+MLB.TV|mlb tv
+DirecTV Stream|directv
+DAZN|dazn
+UFC Fight Pass|fight pass
+WWE Network
+SiriusXM|sirius
+Audible
+iHeartRadio|iheart
+Amazon Music
+YouTube Music
+Tidal
+Plex
+Xumo
+Kanopy
+Hoopla
+Mubi
+Criterion Channel|criterion
+Curiosity Stream|curiositystream
+Acorn TV|acorn
+Sundance Now
+Funimation
+HIDIVE|hidive
+Viki|rakuten viki
+Dropout
+Nebula
+Pure Flix|pureflix
+Angel Studios|angel
+Frndly TV|frndly
+Noggin
+Boomerang
+Gaia
+CBS All Access
+HBO Go|hbo now
+Seeso
+Go90
+BBC iPlayer|iplayer
+ITVX|itvx
+Crave
+Stan
+Hotstar|disney+ hotstar
 """, ['Name a streaming service'], MIX)
 simple('clothing', """
 Nike
@@ -1418,6 +1539,90 @@ Nepali
 Mongolian
 Quechua
 Maltese
+Malay
+Burmese
+Khmer|cambodian
+Lao
+Hmong
+Tibetan
+Sinhala|sinhalese
+Telugu
+Marathi
+Gujarati
+Kannada
+Malayalam
+Pashto
+Dari
+Kurdish
+Armenian
+Georgian
+Azerbaijani|azeri
+Kazakh
+Uzbek
+Albanian
+Macedonian
+Slovak
+Slovenian
+Bosnian
+Lithuanian
+Latvian
+Estonian
+Belarusian
+Luxembourgish
+Flemish
+Scottish Gaelic|scots gaelic
+Breton
+Galician
+Frisian
+Faroese
+Sami
+Inuktitut
+Cherokee
+Cree
+Ojibwe
+Lakota|sioux
+Hopi
+Apache
+Nahuatl|aztec
+Mayan|maya
+Guarani
+Aymara
+Haitian Creole|creole
+Papiamento
+Jamaican Patois|patois
+Samoan
+Tongan
+Maori
+Fijian
+Tahitian
+Malagasy
+Somali
+Hausa
+Igbo
+Xhosa
+Shona
+Wolof
+Twi|akan
+Oromo
+Tigrinya
+Berber|tamazight
+Aramaic
+Sanskrit
+Old English|anglo saxon
+Coptic
+Sumerian
+Klingon
+Elvish|sindarin|quenya
+Dothraki
+Na'vi|navi
+Pig Latin
+Ladino
+Taiwanese|hokkien
+Javanese
+Cebuano|bisaya
+Uyghur
+Tatar
+Chechen
 """, ['Name a language'], MIX)
 simple('gem', """
 Diamond

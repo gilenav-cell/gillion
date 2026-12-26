@@ -495,6 +495,18 @@ Sky blue|baby blue
 Royal blue
 Forest green
 Hot pink
+Light blue
+Dark blue
+Light green
+Dark green
+Neon green|neon
+Rose gold
+Bronze
+Copper
+Sage|sage green
+Rust
+Off-white|eggshell
+Seafoam|seafoam green
 Burnt orange
 Mustard
 Charcoal
@@ -503,6 +515,101 @@ Sienna|burnt sienna
 Cerulean
 Vermilion
 Ochre
+Mahogany
+Chestnut
+Auburn
+Chocolate
+Mocha
+Caramel
+Sand
+Champagne
+Blush
+Bubblegum|bubblegum pink
+Raspberry
+Cherry|cherry red
+Ruby
+Brick red|brick
+Fire engine red|candy apple red
+Tangerine
+Apricot
+Pumpkin
+Goldenrod
+Lemon|lemon yellow
+Canary|canary yellow
+Jade
+Kelly green
+Hunter green
+Pine|pine green
+Moss|moss green
+Pistachio
+Avocado
+Cobalt
+Sapphire
+Azure
+Denim
+Midnight blue|midnight
+Powder blue
+Cornflower|cornflower blue
+Robin's egg blue|robins egg
+Tiffany blue
+Carolina blue
+Slate
+Gunmetal|steel|steel blue
+Pewter
+Platinum
+Onyx|jet black|ebony
+Pearl
+Lilac
+Orchid
+Amethyst
+Eggplant|aubergine
+Grape
+Wine
+Merlot
+Oxblood
+Puce
+Terracotta|terra cotta
+Umber|raw umber|burnt umber
+Sepia
+Ecru
+Wheat
+Saffron
+Marigold
+Honey
+Butterscotch
+Cinnamon
+Carmine
+Cerise
+Cardinal
+Thistle
+Wisteria
+Mulberry
+Ultramarine
+Prussian blue
+Viridian
+Celadon
+Aquamarine
+Macaroni and cheese
+Tickle Me Pink
+Purple Mountains' Majesty|purple mountains majesty
+Atomic tangerine
+Mango tango
+Jazzberry jam
+Razzmatazz
+Timberwolf
+Tumbleweed
+Outer space
+Inchworm
+Dandelion
+Laser lemon
+Neon carrot
+Shocking pink
+Unmellow yellow
+Screamin' green|screamin green
+Bittersweet
+Mauvelous
+Gamboge
+Xanadu
 """, ['Name a color'], MIX)
 simple('tree', """
 Oak
@@ -856,6 +963,16 @@ Computer science|computers|coding
 French
 Calculus
 Health
+Language arts|ela
+Speech|public speaking|debate
+Orchestra
+Recess|lunch
+Business|marketing|entrepreneurship
+Cooking|culinary arts|foods
+Photography
+Creative writing
+Engineering
+Robotics
 Drama|theater|theatre
 Economics|econ
 Government|civics
@@ -878,6 +995,61 @@ German
 Astronomy
 Journalism
 Spelling
+Grammar
+Handwriting|cursive|penmanship
+Phonics
+Vocabulary
+Dance
+Ceramics|pottery
+Graphic design
+Yearbook
+Auto shop|auto mechanics
+Welding
+Cosmetology
+Sewing
+Environmental science
+Geology
+Marine biology
+Physical science
+Life science
+Forensics
+Pre-calculus|precalculus|precalc
+Pre-algebra|prealgebra
+Accounting
+Personal finance|financial literacy
+Sociology
+Anthropology
+Political science
+Religion|world religions|theology|bible
+Ethics
+Logic
+Humanities
+Mythology
+Art history
+Music theory
+Nutrition
+ROTC|jrotc
+Agriculture|ag|ffa
+Chinese|mandarin
+Japanese
+Italian
+Russian
+Arabic
+Hebrew
+Greek
+American Sign Language|asl|sign language
+ESL|esl
+Library
+Technology|tech ed
+Film|film class
+Zoology
+Botany
+Ecology
+Genetics
+Organic chemistry|orgo
+Linear algebra
+Rhetoric
+Kinesiology
 """, ['Name a school subject'], MIX)
 simple('cardgame', """
 Poker|texas hold em|texas holdem
@@ -1035,5 +1207,79 @@ Running Man
 Lindy Hop
 Mambo
 Zumba
-Pole dancing?
-""".replace("Pole dancing? \n", ""), ['Name a dance or dance style'], MIX)
+The Wobble|wobble
+Whip and Nae Nae|whip|nae nae
+The Dab|dab
+Griddy
+The Carlton|carlton
+The Sprinkler|sprinkler
+YMCA|y.m.c.a.
+The Hustle|hustle
+Gangnam Style
+Harlem Shake
+Slow dance|slow dancing
+Thriller
+Shuffle|shuffling|melbourne shuffle
+The Hora|hora
+Pole dancing|pole dance
+Voguing|vogue
+Krumping|krump
+Popping and locking|popping|locking|pop and lock
+The Cabbage Patch|cabbage patch
+The Roger Rabbit|roger rabbit
+The Humpty Dance|humpty dance
+The Mashed Potato|mashed potato
+The Hand Jive|hand jive
+The Time Warp|time warp
+Crank That (Soulja Boy)|soulja boy|crank that
+The Stanky Leg|stanky leg
+The Renegade|renegade
+West Coast Swing
+Shag|carolina shag
+Clogging
+Contra dance|contra
+Highland dance|highland fling
+Dabke
+Bhangra
+Bollywood
+Capoeira
+Lambada
+Paso doble
+Jive
+Viennese waltz
+Bolero
+Cumbia
+Reggaeton|perreo
+Kizomba
+Tarantella
+Can-can|cancan
+Minuet
+Mazurka
+Cossack dance|hopak
+Haka
+Lion dance
+Lyrical
+Pointe
+Interpretive dance|interpretive
+Stepping|step|step dance
+Majorette
+Moshing|mosh|mosh pit
+Headbanging
+Grinding
+Bunny Hop
+Mexican hat dance|jarabe tapatio
+Folklórico|folklorico|ballet folklorico
+The Stroll|stroll
+The Watusi|watusi
+The Loco-Motion|locomotion|loco motion
+The Bump|bump
+The Shimmy|shimmy
+Cakewalk
+Soft shoe
+Waacking
+Tutting
+Jookin|memphis jookin
+Kathak
+Bharatanatyam
+Butoh
+""", ['Name a dance or dance style'], MIX)

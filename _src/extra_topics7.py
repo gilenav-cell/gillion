@@ -63,6 +63,14 @@ Flatbread
 Italian bread|italian
 Breadstick|breadsticks
 Hawaiian roll|kings hawaiian
+Hamburger bun|hot dog bun|buns
+Hoagie roll|sub roll|hoagie
+Kaiser roll|kaiser
+Honey wheat
+Oat bread|oatmeal bread|oat
+Gluten-free bread|gluten free
+Cheese bread|jalapeno cheddar
+Marble rye
 Potato bread
 Matzo|matzah
 Raisin bread|cinnamon raisin
@@ -83,6 +91,61 @@ Ezekiel bread|ezekiel
 Bao|steamed bun
 Paratha
 Stollen
+Cuban bread
+Bolillo
+Concha|pan dulce
+Pão de queijo|pao de queijo|brazilian cheese bread
+Sopapilla
+Popover
+Yorkshire pudding
+Pretzel roll|pretzel bun
+Bialy
+Laffa
+Chapati
+Puri|poori
+Kulcha
+Mantou
+Milk bread|shokupan|japanese milk bread
+Pandesal|pan de sal
+Spoonbread
+Sally Lunn
+Anadama
+Boston brown bread|brown bread
+Parker House roll|parker house rolls
+Beer bread
+Olive bread|olive loaf
+Rosemary bread
+Country loaf|boule|pain de campagne
+Fougasse
+Pain de mie|pullman loaf
+Ficelle
+Piadina
+Pane carasau
+Taralli
+Brötchen|brotchen
+Vollkornbrot
+Limpa
+Lefse
+Crispbread|knackebrod
+Bannock
+Damper
+Barmbrack
+Bara brith
+Tsoureki
+Paska
+Kulich
+Khachapuri
+Lángos|langos
+Barbari
+Sangak
+Taftan
+Kubaneh
+Malawach
+Jachnun
+Lahoh
+Tiger bread|dutch crunch
+Melonpan|melon pan
+Hardtack
 """, ['Name a kind of bread'], FOOD)
 simple('beefcut', """
 Ribeye|rib eye

@@ -740,6 +740,11 @@ Home gym|gym
 Home theater|media room|theater
 Library
 Balcony
+Backyard|yard|back yard
+Front yard
+Driveway
+Pool|pool house
+Garden
 Wine cellar
 Crawl space
 Breakfast nook|nook
@@ -763,6 +768,43 @@ Conservatory
 Vestibule
 She shed
 Safe room|panic room
+Studio
+Coat closet
+Kitchenette
+Wet bar|bar
+Scullery
+Larder
+Dressing room
+Boudoir
+Solarium
+Lanai
+Veranda
+Sleeping porch
+Breezeway
+Courtyard
+Atrium
+Music room
+Billiard room|pool room
+Ballroom
+Drawing room
+Sitting room
+Kids' room|kids room
+Bunk room
+Guest house|casita|granny flat|adu
+Storm shelter|storm cellar|tornado shelter
+Bunker|bomb shelter
+Greenhouse
+Barn
+Tree house|treehouse
+Gazebo
+Rooftop deck|roof|rooftop
+Turret
+Widow's walk|widows walk
+Outdoor kitchen
+Elevator
+Trophy room
+Gift wrapping room
+Servants' quarters|maids room|servants quarters
 """, ['Name a room or space in a house'], MIX)
 simple('doctor', """
 Dentist
