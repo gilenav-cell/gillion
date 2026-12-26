@@ -1,0 +1,759 @@
+# Batch 29 (26 Dec): Rare round 36. Lists run from the most obvious answer to the rarest.
+simple('superpower', """
+Flying|flight|fly
+Invisibility|invisible|turning invisible
+Super strength|strength|superhuman strength
+Super speed|speed|superspeed|running fast
+Mind reading|telepathy|reading minds|read minds
+Time travel|time traveling
+Teleportation|teleporting|teleport
+X-ray vision|xray vision|x ray
+Telekinesis|moving things with your mind|moving objects with your mind
+Healing|healing factor|regeneration|self healing|super healing
+Shapeshifting|shape shifting|shapeshift|morphing|transforming
+Laser eyes|heat vision|laser vision|lasers|eye beams
+Immortality|living forever|eternal life|immortal
+Mind control|controlling minds|hypnosis
+Fire powers|fire|pyrokinesis|controlling fire|flames
+Ice powers|ice|freezing|cryokinesis|frost
+Stopping time|time stop|freezing time|controlling time|time manipulation|time control
+Controlling the weather|weather control|weather|storms
+Invincibility|invulnerability|indestructible|bulletproof|being bulletproof
+Seeing the future|precognition|predicting the future|future sight|clairvoyance|psychic
+Super hearing|hearing
+Stretching|elasticity|stretchy|elastic
+Web-slinging|shooting webs|webs|web shooting|spider powers
+Breathing underwater|water breathing|underwater breathing
+Talking to animals|speaking to animals|animal communication
+Super intelligence|super smart|genius|intelligence
+Lightning powers|electricity|lightning|electrokinesis|shooting lightning
+Force fields|force field|shields|shield
+Shrinking or growing|shrinking|size changing|shrink|growing|changing size
+Walking through walls|phasing|intangibility
+Climbing walls|wall crawling|wall climbing|sticking to walls
+Night vision|seeing in the dark
+Super senses|spider sense|heightened senses|spidey sense
+Magic|spells|sorcery
+Water powers|water|hydrokinesis|controlling water|waterbending
+Earth powers|earth|controlling earth|earthbending|geokinesis
+Wind powers|wind|air|controlling air|airbending|aerokinesis
+Controlling metal|magnetism|metal|magnetic powers
+Duplication|cloning yourself|cloning|multiplying|clones
+Super jumping|super jump|jumping|leaping
+Claws|retractable claws
+Sonic scream|super scream|scream
+Energy blasts|energy beams|blasts|energy
+Super breath|ice breath|freeze breath
+Controlling plants|plant powers|plants|chlorokinesis
+Turning into animals|animal morphing|animorph
+Good luck|luck|probability manipulation
+Controlling technology|technopathy|talking to machines|technology
+The Force|force powers|jedi powers
+Absorbing powers|power absorption|stealing powers|copying powers|mimicry|power mimicry
+Body swapping|possession|body switching
+Never getting tired|super stamina|endurance|not needing sleep|no sleep
+Controlling gravity|gravity control|gravity
+Photographic memory|perfect memory|memory
+Speaking every language|omnilingualism|all languages|languages
+Bringing people back to life|resurrection|raising the dead|necromancy
+Telescopic vision|super vision|super sight|eagle vision
+Midas touch|turning things to gold|gold touch
+Reality warping|changing reality|reality
+Opening portals|portals|portal creation
+Illusions|creating illusions|illusion
+Controlling emotions|empathy|feeling emotions|emotion control
+Granting wishes|wishes
+Astral projection
+Dream walking|entering dreams|dreams
+Poison touch|poison|toxic touch|acid
+Shadow powers|shadows|darkness powers|darkness
+Light powers|light|photokinesis
+Sound powers|sound|sound manipulation
+Turning people to stone|turning to stone|petrification|medusa
+Summoning|conjuring
+Super swimming|swimming
+Knowing everything|omniscience
+Unlimited power|omnipotence|all powers
+Density control
+""", ['Name a superpower'], POP)
+simple('baking', """
+Flour|all purpose flour
+Sugar|white sugar|granulated sugar
+Eggs|egg
+Butter
+Baking soda
+Baking powder
+Vanilla|vanilla extract
+Milk
+Salt
+Chocolate chips|chocolate chip
+Brown sugar
+Cocoa powder|cocoa
+Yeast
+Powdered sugar|confectioners sugar|icing sugar
+Oil|vegetable oil|canola oil
+Cinnamon
+Cream cheese
+Water
+Shortening|crisco
+Honey
+Buttermilk
+Heavy cream|whipping cream|cream
+Frosting|icing
+Sprinkles
+Oats|oatmeal|rolled oats
+Nuts|walnuts|pecans|almonds
+Chocolate|baking chocolate|unsweetened chocolate|dark chocolate
+Cornstarch|corn starch
+Sour cream
+Peanut butter
+Bananas|banana
+Molasses
+Nutmeg
+Lemon juice|lemon zest|lemon
+Raisins
+Food coloring
+Coconut|shredded coconut
+Cake mix|box mix
+Margarine
+Egg whites|meringue|egg yolks
+Cream of tartar
+Corn syrup|karo syrup
+Maple syrup
+Sweetened condensed milk|condensed milk
+Evaporated milk
+Marshmallows|marshmallow fluff
+Graham crackers|graham cracker crumbs
+Pumpkin|pumpkin puree|canned pumpkin
+Applesauce
+Apples|apple
+Blueberries|berries|strawberries
+Ginger
+Cloves
+Almond extract
+Cake flour
+Bread flour
+Whole wheat flour
+Almond flour
+Self-rising flour|self rising flour
+Gelatin
+Carrots
+Zucchini
+Yogurt|greek yogurt
+White chocolate|white chocolate chips
+Butterscotch chips|butterscotch
+Caramel
+Jam|jelly|preserves
+Pie filling|cherry pie filling
+Pie crust|pie dough
+Puff pastry|phyllo dough
+Lard
+Allspice
+Cardamom
+Espresso powder|instant coffee|coffee
+Poppy seeds
+Sesame seeds
+Dried cranberries|dried fruit|dates
+Orange zest|orange juice
+Pumpkin pie spice
+Vinegar
+Sourdough starter|starter
+Cornmeal
+Ricotta|mascarpone
+Toffee bits|heath bits
+Nutella
+Rum|bourbon|liqueur
+Peppermint extract|peppermint
+Malt powder|malted milk powder
+Meringue powder
+Sugar substitute|stevia|splenda
+Agave
+Xanthan gum
+Pectin
+""", ['Name an ingredient you bake with'], FOOD)
+simple('prison', """
+Alcatraz|the rock
+Rikers Island|rikers
+Shawshank|shawshank state prison|shawshank redemption
+Azkaban
+Guantanamo Bay|gitmo|guantanamo
+San Quentin
+Sing Sing
+Folsom|folsom prison
+Leavenworth
+Attica
+Arkham Asylum|arkham
+Tower of London
+The Bastille|bastille
+Litchfield (Orange Is the New Black)|litchfield
+ADX Florence (Supermax)|supermax|adx florence|florence
+Angola|louisiana state penitentiary
+Robben Island
+Devil's Island|devils island
+Eastern State Penitentiary|eastern state
+Fox River (Prison Break)|fox river
+Oz (Oswald State Penitentiary)|oz|oswald
+Cook County Jail|cook county
+Twin Towers Jail (Los Angeles)|twin towers jail|la county jail
+Joliet
+Pelican Bay
+Hanoi Hilton
+Château d'If|chateau dif
+The Gulag|gulag|siberia
+Libby Prison (Richmond)|libby prison
+Red Onion State Prison|red onion
+Virginia State Penitentiary|spring street penitentiary
+Belle Isle (Richmond)|belle isle
+Greensville|greensville correctional
+Wallens Ridge
+Abu Ghraib
+Andersonville
+Stalag 13 (Hogan's Heroes)|stalag 13
+Stalag Luft III (The Great Escape)|stalag luft iii|the great escape|stalag luft 3
+Colditz
+Newgate
+The Clink
+Huntsville
+Parchman|parchman farm|mississippi state penitentiary
+Soledad
+Corcoran
+Marion
+Lewisburg
+Terre Haute
+Danbury
+Butner
+Otisville
+Lompoc
+Chino
+MCC New York|metropolitan correctional center
+MDC Brooklyn|metropolitan detention center
+Tent City
+Spandau
+Kilmainham Gaol|kilmainham
+The Maze (Long Kesh)|long kesh|the maze
+Wandsworth
+Pentonville
+Wormwood Scrubs
+Strangeways
+Lubyanka
+Lefortovo
+Black Dolphin
+Butyrka
+Evin
+Bang Kwang (the "Bangkok Hilton")|bangkok hilton|bang kwang
+Carandiru
+La Santé|la sante
+Port Arthur
+Fremantle
+Elmira
+Cold Mountain (The Green Mile)|green mile|cold mountain
+Blackgate
+Belle Reve
+The Raft (Marvel)|the raft
+Iron Heights
+The Phantom Zone|phantom zone
+Impel Down
+Nurmengard
+Rura Penthe
+Wentworth
+""", ['Name a famous prison or jail (real or fictional)'], MIX)
+simple('outlaw', """
+Al Capone|capone
+Blackbeard|edward teach
+Jesse James
+Billy the Kid
+Bonnie and Clyde|bonnie parker|clyde barrow|bonnie|clyde
+Captain Jack Sparrow|jack sparrow
+Captain Hook|hook
+Pablo Escobar|escobar
+El Chapo|joaquin guzman|chapo
+Tony Soprano
+Vito Corleone|the godfather|don corleone|godfather
+Robin Hood
+John Dillinger|dillinger
+Butch Cassidy
+The Sundance Kid|sundance kid|sundance
+Tony Montana|scarface
+Michael Corleone
+John Gotti|gotti
+Whitey Bulger|bulger
+Lucky Luciano|luciano
+Bugsy Siegel|bugsy
+Walter White (Heisenberg)|walter white|heisenberg
+Baby Face Nelson
+Machine Gun Kelly
+Pretty Boy Floyd
+D.B. Cooper|db cooper
+Captain Kidd|william kidd
+Long John Silver
+Davy Jones
+Captain Barbossa|barbossa
+The Dread Pirate Roberts|dread pirate roberts|westley
+Tommy Shelby|thomas shelby
+Henry Hill
+Frank Lucas
+Doc Holliday
+Pancho Villa
+Zorro
+Han Solo
+Jabba the Hutt|jabba
+Fat Tony
+One-Eyed Willy|one eyed willy
+Calico Jack|jack rackham
+Anne Bonny
+Mary Read
+Henry Morgan|captain morgan
+Sir Francis Drake|francis drake|drake
+Jean Lafitte|lafitte
+Ned Kelly
+Meyer Lansky|lansky
+Frank Costello
+Carlo Gambino|gambino
+Sammy "The Bull" Gravano|sammy the bull|gravano
+Bumpy Johnson
+Nucky Thompson|nucky johnson|nucky
+Arnold Rothstein|rothstein
+Dutch Schultz
+Mickey Cohen
+Sam Giancana|giancana
+Paul Castellano|castellano
+Frank Nitti|nitti
+Bugs Moran
+The Kray twins|krays|kray twins
+Griselda Blanco|griselda
+Gus Fring|gustavo fring
+Stringer Bell
+Avon Barksdale
+Omar Little|omar
+Marsellus Wallace
+Sonny Corleone|sonny
+Fredo Corleone|fredo
+Paulie Walnuts|paulie
+Tommy DeVito (Goodfellas)|tommy devito
+Keyser Söze|keyser soze
+Danny Ocean
+Carlito Brigante|carlito
+Nino Brown
+Bugsy Malone
+Ma Barker
+Belle Starr
+Black Bart
+Sam Bass
+The Dalton Gang|daltons|dalton gang
+Cole Younger|younger brothers
+Frank James
+John Wesley Hardin
+Johnny Ringo
+Ike Clanton|the clantons
+Black Jack Ketchum
+Kid Curry
+Joaquin Murrieta
+Dick Turpin
+Rob Roy
+Stede Bonnet
+Charles Vane
+Sam Bellamy|black sam
+Bartholomew Roberts|black bart roberts
+Redbeard (Barbarossa)|redbeard
+Grace O'Malley|grace omalley
+Ching Shih|zheng yi sao
+Captain Flint|flint
+Monkey D. Luffy|luffy
+Patchy the Pirate|patchy
+Legs Diamond
+Joe Bonanno|bonanno
+Vincent "The Chin" Gigante|vincent gigante|the chin
+""", ['Name a famous pirate, outlaw, gangster or mobster (real or fictional)'], MIX)
+simple('announcer', """
+John Madden|madden
+Al Michaels
+Tony Romo|romo
+Jim Nantz|nantz
+Joe Buck|buck
+Troy Aikman|aikman
+Charles Barkley|barkley|chuck
+Stephen A. Smith|stephen a|stephen a smith
+Tom Brady|brady
+Shaquille O'Neal|shaq
+Kirk Herbstreit|herbstreit|herbie
+Lee Corso|corso
+Pat McAfee|mcafee
+Dick Vitale|dickie v|vitale
+Bob Costas|costas
+Cris Collinsworth|collinsworth
+Mike Tirico|tirico
+Erin Andrews
+Terry Bradshaw|bradshaw
+Michael Strahan|strahan
+Howie Long
+Skip Bayless|skip
+Howard Cosell|cosell
+Vin Scully|scully
+Chris Berman|boomer berman|berman
+Ernie Johnson
+Kenny Smith|the jet
+Scott Van Pelt|svp
+Stuart Scott
+Jason Kelce
+Peyton Manning|manningcast|peyton and eli
+Greg Olsen
+Kevin Burkhardt
+Pat Summerall|summerall
+Mike Breen
+Marv Albert
+Kevin Harlan
+Ian Eagle
+Gus Johnson
+Brent Musburger|musburger
+Keith Jackson
+Verne Lundquist|uncle verne
+Chris Fowler
+Rece Davis
+Desmond Howard
+Nick Saban
+Jimmy Johnson
+Curt Menefee
+James Brown|jb
+Greg Gumbel
+Bill Cowher
+Phil Simms
+Boomer Esiason
+Nate Burleson
+Dan Patrick
+Rich Eisen
+Colin Cowherd|cowherd
+Mike Greenberg|greeny
+Mike Golic|golic
+Tony Kornheiser|kornheiser
+Michael Wilbon|wilbon
+Jim Rome
+Dan Le Batard|le batard
+Paul Finebaum|finebaum
+Jay Bilas|bilas
+Bill Walton|walton
+Doris Burke
+Hubie Brown
+Jeff Van Gundy|van gundy
+Reggie Miller
+Mark Jackson
+Pam Oliver
+Lisa Salters
+Suzy Kolber
+Michele Tafoya|tafoya
+Holly Rowe
+Linda Cohn
+Hannah Storm
+Mina Kimes
+Molly Qerim
+Malika Andrews
+Harry Caray|caray
+Bob Uecker|uecker
+Jack Buck
+Mel Allen
+Red Barber
+Harry Kalas
+Ernie Harwell
+Jon Miller
+Joe Morgan
+Tim McCarver|mccarver
+John Smoltz|smoltz
+Joe Davis
+Mike "Doc" Emrick|doc emrick|emrick
+Don Cherry
+Jim McKay
+Dick Enberg|enberg
+Curt Gowdy
+Bob Ley
+Keith Olbermann|olbermann
+Joe Theismann|theismann
+Dan Fouts
+Tony Gonzalez
+Booger McFarland|booger
+Ryan Fitzpatrick
+Richard Sherman
+Johnny Miller
+Nick Faldo|faldo
+David Feherty|feherty
+John McEnroe|mcenroe
+Mary Carillo
+Chris Evert
+Rowdy Gaines
+Dan Hicks
+Brad Nessler
+Gary Danielson
+Sean McDonough
+Joe Tessitore|tessitore
+Dan Orlovsky|orlovsky
+Ryan Clark
+Shannon Sharpe|sharpe
+Chad Johnson|ochocinco
+Emmanuel Acho|acho
+Kendrick Perkins|perk
+JJ Redick|redick
+Draymond Green
+Candace Parker
+Rebecca Lobo
+Bob Papa
+""", ['Name a sports announcer, analyst or TV sports host'], SP)
+simple('artwork', """
+Mona Lisa|the mona lisa
+The Starry Night|starry night
+The Last Supper|last supper
+The Scream|scream
+David (Michelangelo)|david|michelangelos david|the david|david statue
+Girl with a Pearl Earring
+The Thinker|thinker
+American Gothic
+The Creation of Adam|creation of adam|sistine chapel ceiling|sistine chapel
+The Birth of Venus|birth of venus
+Venus de Milo
+The Persistence of Memory|persistence of memory|melting clocks
+Campbell's Soup Cans|campbells soup cans|soup cans
+Guernica
+Water Lilies
+The Great Wave off Kanagawa|the great wave|great wave
+Whistler's Mother|whistlers mother
+Dogs Playing Poker
+Washington Crossing the Delaware
+Sunflowers
+The Kiss
+The Pietà|pieta
+Nighthawks
+A Sunday Afternoon on La Grande Jatte|sunday afternoon on la grande jatte|la grande jatte|sunday in the park
+The Night Watch|night watch
+The Son of Man|son of man|man with apple
+Las Meninas
+The Vitruvian Man|vitruvian man
+Liberty Leading the People
+The School of Athens|school of athens
+The Garden of Earthly Delights|garden of earthly delights
+Girl with Balloon (Banksy)|girl with balloon|balloon girl
+Rosie the Riveter
+Freedom from Want (the Rockwell Thanksgiving)|freedom from want
+Marilyn Diptych|marilyn monroe warhol|marilyn
+Cloud Gate (The Bean)|the bean|cloud gate
+Charging Bull|wall street bull
+Fearless Girl
+The LOVE sculpture|love sculpture|love statue|love
+Balloon Dog|koons balloon dog
+The Terracotta Army|terracotta army|terracotta warriors
+Winged Victory of Samothrace|winged victory|nike of samothrace
+Bust of Nefertiti|nefertiti bust|nefertiti
+The Little Mermaid statue|little mermaid statue
+Manneken Pis
+Café Terrace at Night|cafe terrace at night
+Impression, Sunrise|impression sunrise
+Les Demoiselles d'Avignon|les demoiselles davignon
+The Old Guitarist|old guitarist
+Christina's World|christinas world
+The Arnolfini Portrait|arnolfini portrait
+Napoleon Crossing the Alps
+The Raft of the Medusa|raft of the medusa
+Olympia
+Luncheon on the Grass|le dejeuner sur lherbe
+Bal du moulin de la Galette|dance at le moulin de la galette|moulin de la galette
+The Swing
+The Treachery of Images ("This is not a pipe")|this is not a pipe|treachery of images|ceci nest pas une pipe
+The Two Fridas|two fridas
+No. 5, 1948 (Pollock)|no 5 1948|number 5
+Composition with Red, Blue and Yellow|composition with red blue and yellow|mondrian
+Black Square
+The Third of May 1808|third of may
+Saturn Devouring His Son|saturn devouring his son
+The Sleeping Gypsy|sleeping gypsy
+Bedroom in Arles|the bedroom
+Irises
+Wheatfield with Crows
+The Potato Eaters|potato eaters
+The Card Players|card players
+Primavera
+Lady with an Ermine
+Salvator Mundi
+The Anatomy Lesson of Dr. Nicolaes Tulp|the anatomy lesson|anatomy lesson
+The Milkmaid|milkmaid
+The Ambassadors|ambassadors
+The Tower of Babel|tower of babel
+The Hunters in the Snow|hunters in the snow
+Wanderer above the Sea of Fog|wanderer above the sea of fog
+The Fighting Temeraire|fighting temeraire
+Ophelia
+The Gross Clinic|gross clinic
+The Problem We All Live With|problem we all live with
+The Hay Wain|hay wain
+Discobolus (the discus thrower)|discobolus|discus thrower
+Laocoön and His Sons|laocoon
+The Burghers of Calais|burghers of calais
+The Gates of Hell|gates of hell
+The Ecstasy of Saint Teresa|ecstasy of saint teresa
+Apollo and Daphne
+Spoonbridge and Cherry
+The Moai of Easter Island|moai|easter island heads
+American Progress
+A Bar at the Folies-Bergère|bar at the folies bergere
+The Dance (Matisse)|the dance|dance
+Starry Night Over the Rhône|starry night over the rhone
+Self-Portrait with Thorn Necklace and Hummingbird|frida kahlo self portrait
+The Blue Boy|blue boy
+Pinkie
+The Laughing Cavalier|laughing cavalier
+The Death of Marat|death of marat
+Judith Slaying Holofernes|judith slaying holofernes
+The Calling of St. Matthew|calling of st matthew
+The Lady of Shalott|lady of shalott
+""", ['Name a famous painting or sculpture (the name of the work)'], MIX)
+simple('petbrand', """
+Purina|purina one|pro plan|dog chow|cat chow|purina pro plan
+Pedigree
+PetSmart|pet smart
+Petco
+Chewy
+Blue Buffalo|blue|blue wilderness
+Iams
+Milk-Bone|milk bone|milkbone
+Friskies
+Fancy Feast
+Meow Mix
+Hill's Science Diet|science diet|hills
+Kibbles 'n Bits|kibbles n bits|kibbles and bits
+Greenies
+Beggin' Strips|beggin strips|beggin
+Royal Canin
+Kong
+Temptations
+9Lives|9 lives|nine lives
+Alpo
+Beneful
+Cesar
+Whiskas
+Pup-Peroni|pupperoni|pup peroni
+Rachael Ray Nutrish|nutrish|rachael ray
+The Farmer's Dog|farmers dog
+Freshpet
+Tidy Cats
+Fresh Step
+Frontline
+Seresto
+Heartgard
+NexGard
+BarkBox|bark box
+Taste of the Wild
+Nutro
+Eukanuba
+Wellness
+Merrick
+Orijen
+Acana
+Natural Balance
+Sheba
+Dentastix
+Nylabone
+Ol' Roy|ol roy|old roy
+Kirkland
+Gravy Train
+Kal Kan
+Pet Supplies Plus
+Diamond
+Fromm
+Victor
+4health
+Stella & Chewy's|stella and chewys
+Instinct
+Open Farm
+Zuke's|zukes
+Bil-Jac|bil jac
+Ollie
+Canidae
+Zignature
+Earthborn
+Nulo
+Halo
+Newman's Own|newmans own
+Busy Bone|busy
+Dingo
+Arm & Hammer|arm and hammer
+World's Best Cat Litter|worlds best
+Scoop Away
+Feliway
+Furminator
+Advantage|k9 advantix|advantix
+Bravecto
+Simparica
+Revolution
+Rover
+Wag
+Petfinder
+Hartz
+Sergeant's|sergeants
+Aqueon
+Tetra|tetrafin
+Kaytee
+Oxbow
+Zupreem
+Zoo Med
+Fluval
+PetSafe
+Ruffwear
+Chuckit!|chuckit|chuck it
+Outward Hound
+Benebone
+Earth Rated
+Wild One
+""", ['Name a brand of pet food, pet supplies or a pet store'], MIX)
+simple('babyanimal', """
+Puppy|pup|puppies
+Kitten|kitty|kittens
+Cub|cubs
+Calf|calves
+Chick|chicks
+Lamb|lambs
+Piglet|piglets
+Foal|foals
+Duckling|ducklings
+Fawn|fawns
+Bunny|baby bunny|bunnies
+Kid|kids
+Joey|joeys
+Tadpole|polliwog|tadpoles
+Colt
+Gosling|goslings
+Hatchling|hatchlings
+Caterpillar|larva|larvae
+Filly
+Cygnet
+Owlet
+Eaglet
+Kit|kits
+Fledgling|nestling
+Fry|fingerling
+Infant|baby
+Yearling
+Heifer
+Whelp
+Poult
+Squab
+Nymph
+Maggot
+Grub
+Pullet|cockerel
+Shoat|farrow
+Leveret
+Froglet
+Spiderling
+Hoglet
+Cria
+Peachick
+Elver
+Smolt|parr
+Puggle
+Gilt
+Hogget
+Eyas
+Keet
+Pinkie
+Eft
+Snakelet|neonate
+Antling
+Codling
+Spat
+Wriggler
+""", ['Name a word for a baby animal (what the baby is called, not the grown-up)'], MIX)

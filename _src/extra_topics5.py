@@ -194,6 +194,7 @@ CAT_OVERRIDE.update({'foodyear': 'Food & Drink', 'reign': 'History', 'quake': 'G
 CAT_OVERRIDE.update({'howoften': 'Dates & Life', 'coaster': 'Places', 'chains': 'Brands'})
 CAT_OVERRIDE.update({'bible': 'Titles', 'ship': 'History'})
 CAT_OVERRIDE.update({'college': 'Schools', 'ageat': 'People', 'lasts': 'Everyday Numbers', 'wordcount': 'Books & Words'})
+CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
                    'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]},
@@ -221,7 +222,10 @@ _NEWR = [
   'Name a brand of gum or mints', 'Name a part of a car'], ['Name a fictional teacher, professor, principal or coach at a school', 'Name a kind of tea or a brand of tea',
   'Name a famous waterfall, volcano, cave or canyon (rock formations count)', 'Name a famous YouTuber, streamer or social media star',
   'Name a sports team mascot by name (pro or college)', 'Name a movie set in high school', 'Name a newspaper (real or fictional)',
-  'Name something people collect'],
+  'Name something people collect'], ['Name a superpower', 'Name an ingredient you bake with', 'Name a famous prison or jail (real or fictional)',
+  'Name a famous pirate, outlaw, gangster or mobster (real or fictional)', 'Name a sports announcer, analyst or TV sports host',
+  'Name a famous painting or sculpture (the name of the work)', 'Name a brand of pet food, pet supplies or a pet store',
+  'Name a word for a baby animal (what the baby is called, not the grown-up)'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

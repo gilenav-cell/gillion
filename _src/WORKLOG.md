@@ -146,6 +146,14 @@
 - Build 39 regression: test_room.py, test_daily.py, test_day.py all OK; node test_engine2.js failures 0; day 0/1 challenge
   sets unchanged (20/20). GDAYS=0 test_all.py not rerun since build 26 (page logic unchanged since build 32).
 
+## 2:35pm ET 26 Dec: build 40
+- Rare round 36 live (extra_topics29.py): superpower, baking, prison, outlaw, announcer, artwork, petbrand, babyanimal.
+- Engine note: a single typed word is accepted when exactly ONE key in the list starts with it or contains it as a word, and
+  near-misses within a small edit distance match too. So avoid aliases that let a generic word hit one entry (fixed "jail",
+  "state prison", "statue" in round 36). Check with: node judge2.js 'ds|generic word'.
+- Rare ideas still unused: Big Bang Theory / HIMYM / Gilmore Girls characters, bagels and bagel toppings, bays/gulfs/straits,
+  news anchors, supermodels, NHL players, toy brands, job or profession, kinds of shoe, kinds of apple, farm animals.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
