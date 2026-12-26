@@ -107,6 +107,15 @@
 - Rare ideas still unused: college or university, newspaper, job or profession, baby animal names, kinds of tea,
   video game characters (Mario/Pokemon exist), Grey's Anatomy characters, toy brands, things in a hospital, superpowers.
 
+## 3:00pm 26 Dec: build 35
+- Closest round 18 live (extra_topics25.py): snowfall, sportrecord, howoften, coaster, charage, babymile, chains, nato.
+  Bank: 33 Rare, 18 Closest (12 unique sets: 1-6, 13-18; rounds 7-12 are repeats with new numbers).
+- Chain location counts and snowfall are approximate ("about"); fix if the group disputes one.
+- Closest ideas still unused: ageat (famous feat at age N - list drafted in session notes: Tiger Masters 21, Betty White SNL 88,
+  Shatner space 90...), wordcount (Gettysburg 272, Harry Potter series ~1.08M...), stairs/steps of landmarks, build time of
+  landmarks, Rotten Tomatoes scores, times married, passenger capacity, pack sizes (eggs 12, crayons 64).
+  Avoid: anything whose answers are the same set as an existing subject (countries, states, presidents, planets, NFL/NBA teams).
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
