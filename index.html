@@ -450,9 +450,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=23"></script>
-<script src="engine.js?v=23"></script>
-<script src="scene.js?v=23"></script>
+<script src="data.js?v=24"></script>
+<script src="engine.js?v=24"></script>
+<script src="scene.js?v=24"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 23, updAsked = 0;
+  var BUILD = 24, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -485,6 +485,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var KEY = 'gillion.v1';
   var MODE_NAME = { r: 'Rare', c: 'Closest' };
   // Which day's set is this? Whole days since the first set, rolling over at 4am Eastern so a late-night session stays on one set.
+  var TESTDAY = /[?&]testday=(\d{4})(&|$)/.exec(location.search || '');
+  if (TESTDAY && +TESTDAY[1] >= 4000 && window.GILLION_DAY == null) window.GILLION_DAY = +TESTDAY[1];
   function today() {
     if (window.GILLION_DAY != null) return Math.max(0, window.GILLION_DAY | 0);
     var e = String(D.epoch || '2026-12-26').split('-'), p = {};
@@ -1190,7 +1192,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       try {
         c.publish(wbRoot() + mine.id, body, { qos: 1, retain: true }, function (err) {
           if (err || !CH || !CH.done) return;
-          if (!CH.sent) { CH.sent = true; chSave(); }
+          if (!CH.sent) { CH.sent = true; chSave(); renderWorld(); }
           if (document.body.dataset.screen !== 'daily') wbClose();
         });
       } catch (e) {}
@@ -1230,7 +1232,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     var n = rows.length, me = -1, TOP = 25;
     rows.forEach(function (p, i) { if (p.id === ROOM.id) me = i; });
     $('dly-status').textContent = !RELAY ? 'this phone only' : WB.status === 'live' ? 'live \u00b7 ' + n + (n === 1 ? ' player' : ' players') + ' today' : WB.status === 'connecting' ? 'connecting\u2026' : 'offline, will retry';
-    $('dly-place').textContent = me < 0 ? '' : !RELAY || WB.status !== 'live' ? '' : 'You are #' + (me + 1) + ' of ' + n + ' today';
+    $('dly-place').textContent = me < 0 || !RELAY ? '' : WB.status === 'live' ? (CH && CH.sent ? 'You are #' + (me + 1) + ' of ' + n + ' today' : 'Posting your score\u2026')
+      : WB.status === 'connecting' ? 'Posting your score\u2026' : 'Your score will post when this phone is back online';
     box.textContent = '';
     if (!n) { box.appendChild(el('li', 'empty', RELAY && WB.status === 'connecting' ? 'Loading today\u2019s scores\u2026' : 'No scores yet today. Be the first on the board.')); return; }
     rows.slice(0, TOP).forEach(function (p, i) { box.appendChild(worldRow(i, p)); });
