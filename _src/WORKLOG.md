@@ -173,6 +173,14 @@
   company employees (too close to chains), unit conversions (hard to type), sugar grams (shaky data), Virginia county
   populations (Rare Virginia-city overlap, but would be fun locally - ask Gil), latitude of cities (too many city subjects).
 
+## 3:10pm ET 26 Dec: build 44
+- Rare round 38 live (extra_topics32.py): fictionaldoc, seafood, statenick (display shows the postal code, e.g. "(FL)", so that
+  typing the state name does NOT score - a full state name in the display would match by the single-word rule), model,
+  trophy, truestory, lunchbox, emotion.
+- Rare ideas still unused: HIMYM / Gilmore Girls characters, Thai/Vietnamese/Korean dishes, Mediterranean food, fictional
+  places, child stars, women athletes, crime/heist movies, Stephen King titles, frozen food brands, things at the beach,
+  city nicknames, job or profession, kinds of apple, farm animals, magicians.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
