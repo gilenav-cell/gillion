@@ -258,6 +258,9 @@ _NEWR = [
   'Name a country in Asia (the Middle East counts)', 'Name a famous guitarist or drummer', 'Name a school in the SEC or the Big Ten',
   "Name a comedy movie from the 2000s or 2010s (rom-coms and cartoons don't count)", 'Name a cruise line, travel website or luggage brand',
   'Name something you see or do at an airport'],
+ ['Name a sidekick from a Disney or Pixar animated movie (not the hero, the princess or the main villain)', 'Name a chicken wing flavor, sauce or rub',
+  'Name a famous mountain or mountain range', 'Name a game show or reality show host', 'Name a famous baseball player (any era)',
+  'Name a horror or scary movie', 'Name an auto parts store, tire, motor oil or car-care brand', "Name something you'd find in a junk drawer"],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
