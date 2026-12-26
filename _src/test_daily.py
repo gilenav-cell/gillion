@@ -30,8 +30,8 @@ try:
     R = 'ws://127.0.0.1:8767'
     # A: arrives cold, takes the lobby shortcut, has to give a name, plays both legs perfectly
     A = page(b, R)
-    assert A.evaluate('document.body.dataset.screen') == 'home' and A.inner_text('#room-code') == 'SOLO' and A.is_hidden('#room-invite')   # no name or code needed to get in
-    A.click('#room-change'); A.wait_for_function("document.body.dataset.screen === 'lobby'")
+    assert A.evaluate('document.body.dataset.screen') == 'home' and A.is_visible('#quick-join') and A.is_hidden('#roombar')   # no name or code needed to get in
+    A.click('#quick-new'); A.wait_for_function("document.body.dataset.screen === 'lobby'")
     A.click('#join-daily'); A.wait_for_function("document.body.dataset.screen === 'daily'")
     assert A.is_visible('#dly-intro') and not A.is_visible('#dly-mid') and not A.is_visible('#dly-done')
     A.wait_for_function("document.getElementById('dly-status').textContent.includes('live')")

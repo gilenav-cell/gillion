@@ -97,6 +97,12 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 .roombar small{display:block;margin-top:5px;font:800 11px/1.2 var(--body);color:var(--mute)}
 .roombar small[data-s="live"]{color:#58e08a}.roombar small[data-s="off"]{color:var(--bad)}
 .roombar .ghost{min-height:40px;padding:0 12px;font-size:12px}
+.roombar.quick{grid-template-columns:minmax(0,1fr) auto auto;padding:10px}
+#quick-code{height:44px;min-width:0;width:100%;padding:0 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);font:800 18px/1 var(--display);letter-spacing:.3em;text-transform:uppercase;outline:0}
+#quick-code:focus{border-color:var(--acc)}
+#quick-code::placeholder{color:var(--mute);opacity:.6}
+.roombar.quick .ghost{min-height:44px}
+.roombar.quick small{grid-column:1/-1;margin-top:0;padding:0 2px}
 #join-form{display:grid;gap:8px;margin-top:6px}
 #join-form label{font:800 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:8px}
 #join-form input{height:56px;padding:0 14px;border:2px solid var(--line);border-radius:14px;background:var(--panel);font:800 19px/1 var(--body);outline:0;min-width:0}
@@ -123,6 +129,12 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     <button type="button" class="ghost" id="room-invite">Copy invite</button>
     <button type="button" class="ghost" id="room-change">Change</button>
   </div>
+  <form class="roombar quick" id="quick-join" autocomplete="off" novalidate hidden>
+    <input id="quick-code" type="text" maxlength="4" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="ABCD" aria-label="Room code, 4 letters">
+    <button type="submit" class="ghost" id="quick-go">Join room</button>
+    <button type="button" class="ghost" id="quick-new">New room</button>
+    <small id="quick-hint">Playing as a group? Enter the 4-letter room code, or start a new room.</small>
+  </form>
   <p id="boot-error" hidden>The questions did not load. Reload the page to try again.</p>
   <div class="modes" role="radiogroup" aria-label="Game mode">
     <button type="button" class="mode" id="mode-r" data-mode="r" role="radio" aria-checked="true"><b>RARE</b><span>Any right answer scores. The rarer it is, the more points.</span></button>
@@ -450,9 +462,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=30"></script>
-<script src="engine.js?v=30"></script>
-<script src="scene.js?v=30"></script>
+<script src="data.js?v=31"></script>
+<script src="engine.js?v=31"></script>
+<script src="scene.js?v=31"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +476,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 30, updAsked = 0;
+  var BUILD = 31, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1060,13 +1072,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   }
   function renderRoomBar() {
     var bar = $('roombar'); if (!bar) return;
-    bar.hidden = !ROOM.on && !RELAY;
-    $('room-invite').hidden = !ROOM.on; $('room-change').textContent = ROOM.on ? 'Change' : 'Join a room';
-    if (!ROOM.on) {                      // not in a room: the same slim bar offers one, nothing else on the home screen changes
-      $('room-code').textContent = 'SOLO'; $('room-meta').dataset.s = '';
-      $('room-meta').textContent = 'Playing with others? Join their room for a live scoreboard.';
-      return;
-    }
+    bar.hidden = !ROOM.on;
+    $('quick-join').hidden = ROOM.on || !RELAY;          // not in a room: one slim row to join with the 4 letters or start a room
+    if (!ROOM.on) return;
     var n = Object.keys(ROOM.players).length;
     $('room-code').textContent = ROOM.code;
     var meta = $('room-meta');
@@ -1281,6 +1289,17 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     if (n > shown) box.appendChild(el('li', 'gap', '+ ' + (n - shown) + ' more'));
   }
 
+  // The create-or-join row on the home screen. With a name already on this phone it joins straight away; otherwise the join
+  // screen asks for the name with the code already filled in. Nobody has to do either just to play.
+  function quickJoin(makeNew) {
+    var code = makeNew ? rid(4) : $('quick-code').value.trim().toUpperCase(), hint = $('quick-hint');
+    if (!makeNew && !/^[A-Z]{4}$/.test(code)) { hint.dataset.s = 'off'; hint.textContent = 'A room code is 4 letters. Ask whoever started the room, or start a new one.'; $('quick-code').focus(); return; }
+    hint.dataset.s = ''; hint.textContent = 'Playing as a group? Enter the 4-letter room code, or start a new room.'; $('quick-code').value = '';
+    if (ROOM.name) { joinRoom(code, ROOM.name); renderHome(); return; }
+    openLobby(''); if (!makeNew) $('join-code').value = code;
+    try { $('join-name').focus(); } catch (e) {}
+  }
+
   /* ── Scorekeeper ── */
   function totalOf(p) { var t = 0; for (var k in p.s) t += (p.s[k] | 0); return t; }
   function renderScores() {
@@ -1344,6 +1363,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   $('join-new').addEventListener('click', function () { lobbyJoin(true); });
   $('join-solo').addEventListener('click', function () { ROOM.on = false; ROOM.solo = true; saveRoom(); disconnect(); renderHome(); show('home'); });
   $('room-change').addEventListener('click', function () { openLobby(''); });
+  $('quick-join').addEventListener('submit', function (ev) { ev.preventDefault(); quickJoin(false); });
+  $('quick-new').addEventListener('click', function () { quickJoin(true); });
   // Show this page's own address on the join screen so it can be read out.
   var SHORT = '';
   if (/(^|\.)(github\.io|playgillion\.com)$/.test(location.hostname)) { $('short-link').textContent = (location.host + location.pathname).replace(/\/(index\.html)?$/, ''); $('short-row').hidden = false; }

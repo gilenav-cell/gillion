@@ -81,6 +81,12 @@
   Done: boot never opens the lobby unless the link carries #room-CODE. When not in a room, the existing room bar slot shows
   "SOLO ... Join a room" (renderRoomBar); that button opens the lobby. Tests updated (test_room, test_day, test_daily).
 
+## 1:10pm 26 Dec: build 31
+- Gil did not like the "SOLO ... Join a room" bar: "I like how you had the option to create or join a group before with the four
+  letters". Now, when not in a room, the room bar's slot shows a create-or-join row (#quick-join): 4-letter code box, Join room,
+  New room (quickJoin()). With a name already on the phone it joins/creates at once; otherwise it opens the join screen with the
+  code filled in. Still lands on home; nobody must enter anything to play. Tests updated and passing (room, day, daily).
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
