@@ -60,6 +60,16 @@
   it is never dropped), push, check https://playgillion.com loads the game, turn on Enforce HTTPS in the repo's Pages settings
   (his Chrome is signed in to GitHub), update deploy.sh's live check URL, tell him the new link. Do not ask for or type passwords.
 
+## 12:45pm 26 Dec: DNS confirmed
+- playgillion.com resolves to the four GitHub Pages addresses and www is a CNAME to gilenav-cell.github.io (checked with getent and
+  dns.google). http://playgillion.com returns GitHub's 404 until the site is attached. Gil sent the DNS report (done through another
+  assistant) but has NOT yet said nobody is mid-game. Asked him: switch now or after tonight's play.
+- THE SWITCH, once he says go: cp CNAME.ready /home/claude/gillion-site/CNAME; add "cp CNAME.ready $S/CNAME" to deploy.sh; change
+  deploy.sh's live-check URL to https://playgillion.com/version.json (fall back to http until the certificate exists); push; then
+  in his Chrome (signed in to GitHub): repo gilenav-cell/gillion -> Settings -> Pages -> confirm custom domain shows playgillion.com
+  and tick Enforce HTTPS when it is offered (can take a while). Verify the game loads at playgillion.com and www.playgillion.com,
+  rooms connect (status "live"), then tell him the link. Close any tabs opened.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
