@@ -225,7 +225,9 @@ _NEWR = [
   'Name something people collect'], ['Name a superpower', 'Name an ingredient you bake with', 'Name a famous prison or jail (real or fictional)',
   'Name a famous pirate, outlaw, gangster or mobster (real or fictional)', 'Name a sports announcer, analyst or TV sports host',
   'Name a famous painting or sculpture (the name of the work)', 'Name a brand of pet food, pet supplies or a pet store',
-  'Name a word for a baby animal (what the baby is called, not the grown-up)'],
+  'Name a word for a baby animal (what the baby is called, not the grown-up)'], ['Name a character from The Big Bang Theory', 'Name a kind of bagel or something you put on one', 'Name a bay, gulf, strait, sound or harbor',
+  'Name a TV news anchor, reporter or journalist (real or fictional)', 'Name an NHL player (past or present)',
+  'Name a movie about outer space or aliens', 'Name a toy brand or a classic toy line', 'Name a kind of shoe or boot'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
