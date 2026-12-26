@@ -159,10 +159,19 @@
 - Rare ideas still unused: HIMYM / Gilmore Girls / New Girl characters, supermodels, job or profession, kinds of apple,
   farm animals, Stephen King titles, sports nicknames, jewelry and watch brands, bikes/motorcycles brands, racehorses.
 
-## 2:40pm ET 26 Dec: build 42
+## 2:38pm ET 26 Dec: build 42
 - deepen_03.py: +621 answers across cheese, spice, breakfast, veg, tool, insect, dino, tree, gem, utensil, dessert.
 - Deepening candidates left: catbreed, streaming, schoolsupply, proglang, font, composer, sandler, subject, martial,
   firstlady, flower, bird, dog, ocean animal, zoo, mall store, clothing brand, car brand, instrument, language.
+
+## 2:52pm ET 26 Dec: build 43
+- Closest round 20 live (extra_topics31.py): longword (letter counts computed in code), seconds, numeral (Roman numerals),
+  healthnum, viewers (US TV audiences, approximate), training (years of school/training), odds (1 in N), worldrecord.
+  Bank: 37 Rare, 20 Closest (14 unique sets: 1-6, 13-20; rounds 7-12 are repeats with new numbers).
+- Closest ideas still unused / rejected: horsepower (Rare car-model overlap), visitors per year (Rare parks/museums overlap),
+  rooms in famous buildings (Rare castle/Vegas overlap), stadium capacity (Rare stadium), dog breed weights (Rare dog),
+  company employees (too close to chains), unit conversions (hard to type), sugar grams (shaky data), Virginia county
+  populations (Rare Virginia-city overlap, but would be fun locally - ask Gil), latitude of cities (too many city subjects).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
