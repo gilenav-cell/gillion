@@ -1737,6 +1737,7 @@ exec(open('extra_topics17.py').read())
 exec(open('extra_topics19.py').read())
 exec(open('extra_topics20.py').read())
 exec(open('extra_topics23.py').read())
+exec(open('extra_topics24.py').read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())

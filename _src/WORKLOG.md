@@ -99,6 +99,14 @@
 - Rare ideas still unused: city in Texas (space these out), MLB player, college or university, famous paintings, newspapers,
   South Park characters, video game characters, kinds of tea, Founding Fathers, toy brands, jobs/professions, famous Michaels.
 
+## 2:15pm 26 Dec: build 34
+- Rare round 33 live (extra_topics24.py): southpark, indian, texas, soccer, bible, tvdrama, ship, phobia.
+- REJECTED for Rare because the subject is already a Closest subject (Gil: "no overlaps"): holiday (ds 'holiday' exists,
+  Closest), planets/space (Closest 'planet'), MLB players (Closest 'homeruns'). Check the Closest subject list before
+  writing a Rare list: node one-liner in this session printed all 101 Closest datasets.
+- Rare ideas still unused: college or university, newspaper, job or profession, baby animal names, kinds of tea,
+  video game characters (Mario/Pokemon exist), Grey's Anatomy characters, toy brands, things in a hospital, superpowers.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
