@@ -253,6 +253,24 @@
 - Next deepening candidates: proglang, font, sandler, firstlady, beefcut, delimeat, carnival, soda, icecream, soup, tool, appliance,
   car, sneaker, beer, makeup, hotel, airport, and the Rare 32-37 lists (shorter than the newest ones).
 
+## 5:03pm ET 26 Dec: build 51
+- Closest round 22 live (extra_topics37.py, exec'd after extra_topics34.py): riverlen (ratio 3; 300/1,000/2,500/100/600 miles),
+  majors (abs 8; 5/15/9/20/23; tennis singles + golf majors through end of 2025), builtyear (abs 60; 1900/1940/1975/2010/1790;
+  lots of Richmond/DC entries), animalwt (ratio 5; 500/20/3,000/150/2 lb), toyyear (abs 25; 1985/1960/2005/1975/1995; video games
+  listed then popped so they answer "Real, but it doesn't fit"), tzdiff (abs 4; hours vs New York on New Year's Day: +8/-3/+13/+2/+10;
+  country and state names are aliases of one city), pricetag (ratio 10; $1B/$5/$10M/$50B/$100,000; label Big Money), ballsize
+  (ratio 3; 3/8/1.5/10/5 inches; hockey puck, meatball, Poke Ball popped).
+- Lane row: Geography=riverlen, Sports=majors, What Year=builtyear, Science=animalwt, Pop Culture=toyyear, Time Zones=tzdiff,
+  Big Money=pricetag, Mixed Bag=ballsize. CAT_OVERRIDE tzdiff 'Time Zones', pricetag 'Big Money'.
+- Checks: test_engine2 failures 0; daily day 0/1 20/20 unchanged; 496/496 existing slots identical; smoke c22, c21, r41 800/800.
+- All figures from my own knowledge, shown with "about" where rounded. Least certain: TikTok US deal $14B, animal weights (typical
+  adult figures), Pogs 1993, NYC subway $3. Left out on purpose: Senegal river, CarMax Park, stamps, Skip-It year.
+- Known/left: "earth" -> Epcot's Spaceship Earth; "africa" -> Johannesburg; "palace" -> Versailles; "tunnel" -> Channel Tunnel;
+  "cards" -> Cards Against Humanity; "north pole" -> Pyongyang (fuzzy).
+- Bank: Rare 41, Closest 22 (16 with all-new subjects: 1-6 and 13-22).
+- Closest ideas still unused: lightyears, country borders count, US "how many are there" counts, city elevation, Summer Olympic
+  medal counts (through Paris 2024), horsepower (shaky), animal sleep hours (shaky). Rare ideas unchanged from the 4:32pm list.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
