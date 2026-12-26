@@ -62,9 +62,9 @@ try:
     # B: in from the home screen, plays badly; both boards agree
     B = page(b, R); B.wait_for_function("document.body.dataset.screen === 'home'")
     assert B.inner_text('#daily-go') == 'PLAY'
-    # the Daily Challenge shortcut sits at the very top of the home screen: on screen without scrolling, and it opens the challenge
-    tb = B.eval_on_selector('#daily-top', "e => { const r = e.getBoundingClientRect(); return [r.top, r.bottom, r.right, innerWidth, innerHeight, scrollY]; }")
-    assert B.inner_text('#daily-top').upper() == 'DAILY CHALLENGE' and tb[0] >= 0 and tb[1] < 120 and tb[2] <= tb[3] and tb[5] == 0, tb
+    # the Daily Challenge card sits right under the rags-to-riches scene, above the room row: on screen without scrolling
+    tb = B.evaluate("(() => { const r = id => document.getElementById(id).getBoundingClientRect(); return [r('home-scene').bottom, r('daily-open').top, r('daily-open').bottom, r('quick-join').top, innerHeight, scrollY]; })()")
+    assert tb[0] <= tb[1] < tb[2] <= tb[3] and tb[1] - tb[0] < 30 and tb[2] < tb[4] - 300 and tb[5] == 0, tb
     B.screenshot(path='shot_daily_home.png', full_page=True)
     B.click('#daily-open'); B.wait_for_function("document.querySelectorAll('#dly-board li.lead').length === 1")
     assert board(B) == [['1', 'Gil', '1,000']]                                 # can look at the board before playing
@@ -93,7 +93,7 @@ try:
     assert 'Time ran out on question 4 while you were away' in C.inner_text('#dly-mid-note') and 'question 5 of 10' in C.inner_text('#dly-mid-note')
     C.screenshot(path='shot_daily_resume.png', full_page=True)
     C.click('#dly-home'); C.wait_for_function("document.body.dataset.screen === 'home'")
-    assert C.inner_text('#daily-top').upper() == 'RESUME DAILY' and C.inner_text('#daily-go') == 'RESUME' and 'question 5 of 10' in C.inner_text('#daily-sub'), C.inner_text('#daily-sub')
+    assert C.inner_text('#daily-go') == 'RESUME' and 'question 5 of 10' in C.inner_text('#daily-sub'), C.inner_text('#daily-sub')
     C.click('#daily-open'); C.click('#dly-next'); qc.append(q4); r2 = leg(C, 'mid', 5, 5, qc)
     C.wait_for_function("!document.getElementById('dly-mid').hidden && document.getElementById('dly-title').textContent === 'HALFWAY'")
     assert C.inner_text('#dly-mid-r') == str(r1 + r2)
@@ -183,7 +183,7 @@ try:
     back = A.evaluate(GET, [R, topicF]); assert back and back.get('a') == bodyF['a'] and back['ts'] == bodyF['ts'], back
     # one try: after a reload the card shows the score and the screen has no way to start again
     A.reload(); A.wait_for_function("document.body.dataset.screen === 'home'")
-    assert A.inner_text('#daily-top').upper() == 'DAILY BOARD' and A.evaluate("document.getElementById('daily-top').dataset.s") == 'done' and A.inner_text('#daily-go') == 'BOARD' and '1,000 of 1,000' in A.inner_text('#daily-sub')
+    assert A.inner_text('#daily-go') == 'BOARD' and '1,000 of 1,000' in A.inner_text('#daily-sub')
     A.click('#daily-open'); A.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9")
     assert A.is_visible('#dly-done') and not A.is_visible('#dly-start') and not A.is_visible('#dly-next') and [r for r in board(A) if r[1] in ('Gil', 'Ciana', 'Dana')][0][1] == 'Gil'
     A.wait_for_function("document.querySelectorAll('#dly-recap li.has-oth').length === 10")
@@ -193,7 +193,7 @@ try:
     txt = A.input_value('#dly-copy-fallback')
     assert 'Daily Challenge' in txt and '1,000/1,000' in txt and 'Rare 500' in txt and 'Closest 500' in txt, txt
     # a latecomer who never plays still sees the whole board
-    L = page(b, R); L.click('#daily-top'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9")
+    L = page(b, R); L.click('#daily-open'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9")
     assert L.inner_text('#dly-place') == '' and L.is_visible('#dly-start')
     assert L.is_hidden('#dly-recap-box') and L.locator('#dly-recap .oth-t').count() == 0 and L.locator('#dly-recap li').count() == 0     # no answers shown before you play
     # regular rounds are untouched: back to the rounds, play Rare round 1
@@ -221,8 +221,8 @@ try:
     S = page(b, R, w=360, h=640); S.screenshot(path='shot_daily_home_small.png', full_page=True)
     box = S.eval_on_selector('#daily-open', "e => { const r = e.getBoundingClientRect(); return [r.width, r.height, e.scrollWidth <= e.clientWidth + 1]; }")
     assert box[2] and box[1] < 80, box
-    tb = S.eval_on_selector('#daily-top', "e => { const r = e.getBoundingClientRect(); return [r.top, r.bottom, r.right, innerWidth, document.documentElement.scrollWidth]; }")
-    assert tb[0] >= 0 and tb[1] < 120 and tb[2] <= tb[3] and tb[4] <= tb[3], tb                    # on a small phone too, with nothing pushed off the side
+    tb = S.eval_on_selector('#daily-open', "e => { const r = e.getBoundingClientRect(); return [r.top, r.bottom, innerHeight, document.documentElement.scrollWidth, innerWidth]; }")
+    assert tb[0] > 0 and tb[1] < tb[2] and tb[3] <= tb[4], tb                                         # fully on a small phone's first screen too
     print('daily tests OK; errors:', errs); assert not errs
 finally:
     relay.terminate(); relay2.terminate(); slow.terminate()

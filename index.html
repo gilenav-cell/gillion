@@ -60,14 +60,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 
 <!-- ───────── HOME ───────── -->
 <style>
-.brand{padding:6px 0 20px}
-.toprow{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:28px}
-.toprow .kicker{line-height:1.4}
-.toprow + .wordmark{margin-top:8px}
-.dailytop{flex:none;padding:7px 11px;border:1.5px solid var(--gold);border-radius:999px;background:var(--gold);color:var(--ink);font:800 9.5px/1 var(--display);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
-.dailytop[data-s="done"]{background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--gold)}
-.dailytop:active{transform:translateY(1px)}
-@media (max-width:400px){.toprow .kicker{font-size:10.5px;letter-spacing:.1em}.dailytop{font-size:9px;padding:7px 10px}}
+.brand{padding:10px 0 20px}
 .wordmark{margin:14px 0 12px;font:900 clamp(44px,15.5vw,74px)/.86 var(--display);letter-spacing:-.045em;transform:skewX(-9deg);transform-origin:left bottom;white-space:nowrap}
 .wordmark{text-shadow:.055em .055em 0 var(--acc);padding-bottom:22px}
 .wordmark .gil{position:relative;display:inline-block}
@@ -126,10 +119,11 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </style>
 <section id="home" class="screen">
   <header class="brand">
-    <div class="toprow"><p class="kicker">Party&nbsp;trivia · 8&nbsp;questions · 4&nbsp;minutes</p><button type="button" id="daily-top" class="dailytop">Daily Challenge</button></div>
+    <p class="kicker">Party trivia · 8 questions · 4 minutes</p>
     <h1 class="wordmark" aria-label="Gillion"><span class="gil">GIL</span>LION</h1>
     <div class="tagrow"><p class="tag">Same questions on every phone. Most points wins.</p><div class="mascot" id="mascot" aria-hidden="true" hidden></div></div>
     <div id="home-scene" class="gscene gs-home" aria-hidden="true"></div>
+  <button type="button" id="daily-open" class="dailybtn"><span><b>DAILY CHALLENGE</b><small id="daily-sub">10 questions &middot; one try &middot; world leaderboard</small></span><i id="daily-go">PLAY</i></button>
   </header>
   <div class="roombar" id="roombar" hidden>
     <span><b id="room-code">ROOM</b><small id="room-meta">connecting</small></span>
@@ -154,7 +148,6 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </div>
   <button type="button" id="start" class="cta">START ROUND <span id="start-num">1</span></button>
   <p id="played" class="played" hidden></p>
-  <button type="button" id="daily-open" class="dailybtn"><span><b>DAILY CHALLENGE</b><small id="daily-sub">10 questions &middot; one try &middot; world leaderboard</small></span><i id="daily-go">PLAY</i></button>
   <ol class="rules">
     <li><span>Everyone picks the same mode and round number, then hits start. <em>Same number, same 8 questions.</em></span></li>
     <li><span>You get 25 seconds per question. <em>A wrong guess costs time, not points, so keep typing.</em></span></li>
@@ -470,9 +463,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=58"></script>
-<script src="engine.js?v=58"></script>
-<script src="scene.js?v=58"></script>
+<script src="data.js?v=59"></script>
+<script src="engine.js?v=59"></script>
+<script src="scene.js?v=59"></script>
 <script>
 (function () {
   'use strict';
@@ -484,7 +477,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 58, updAsked = 0;
+  var BUILD = 59, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1139,8 +1132,6 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     if (!$('daily-open')) return;
     chFresh();
     var sub = $('daily-sub'), go = $('daily-go');
-    var top = $('daily-top'), st = CH && CH.done ? 'done' : (CH && chAnswered() > 0 ? 'mid' : 'go');      // the same shortcut, up where nobody has to scroll for it
-    if (top) { top.textContent = st === 'done' ? 'Daily board' : st === 'mid' ? 'Resume daily' : 'Daily Challenge'; top.dataset.s = st; }
     if (CH && CH.done) { sub.textContent = 'You scored ' + fmtN(chTotal()) + ' of ' + fmtN(CH_MAX) + ' today'; go.textContent = 'BOARD'; }
     else if (CH && chAnswered() > 0) { sub.textContent = 'In progress \u00b7 question ' + (chAnswered() + 1) + ' of ' + CH_Q; go.textContent = 'RESUME'; }
     else { sub.textContent = CH_Q + ' questions \u00b7 one try \u00b7 world leaderboard'; go.textContent = 'PLAY'; }
@@ -1421,7 +1412,6 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   $('round-next').addEventListener('click', function () { setRound(S.round + 1); });
   $('start').addEventListener('click', startRound);
   $('daily-open').addEventListener('click', openDaily);
-  $('daily-top').addEventListener('click', openDaily);
   $('dly-form').addEventListener('submit', dailyStart);
   $('dly-next').addEventListener('click', startLeg);
   $('dly-copy').addEventListener('click', dailyCopy);
