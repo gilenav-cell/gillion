@@ -222,13 +222,24 @@
   child stars, crime and heist movies, Stephen King titles, things at the beach, city nicknames, kinds of apple, magicians,
   jewelry and watch brands, motorcycle and bike brands, video game companies, frozen-aisle brands (overlaps lunchbox a bit).
 
-## 4:25pm ET 26 Dec: build 48
+## 4:13pm ET 26 Dec: build 48
 - Rare round 40 live (extra_topics35.py): duo (label Famous Pairs; people, characters AND things like peanut butter and jelly,
   because people type those and fuzzy matching was crediting them to real duos), seasian, londonparis, childstar,
   gamechar (label Video Games; Mario crew and Pokemon are left out on purpose), swiftsong (label Music), kitchenbrand, beach.
 - Reminder: the LAST lines of a Rare list score 100. A cheeky or generic answer added late must be moved up the list
   ("him and her" scored 100 until moved).
 - Dropped for matching reasons: Blendtec ("blender"), Microplane ("microwave"), Kohler ("cooler"), Chefman ("chef").
+
+## 4:35pm ET 26 Dec: build 49
+- Rare round 41 live (extra_topics36.py): xmaschar, french, honeymoon, tvjudge, nflplayer (non-quarterbacks), fairytale,
+  perfume, resolution.
+- New trick for Rare lists: names that must be TURNED DOWN (quarterbacks in nflplayer). Build the list with simple(ds, ok + bad, [], cat),
+  then call rare(q, cat, ds, ds, [indices of the ok names]) and rescore PROMPTS[-1] by position among the ok names (otherwise the
+  top tiers go missing, because rare() mixes in the index within the whole list). The engine answers "invalid" for the bad names
+  instead of fuzzy-crediting a neighbour ("jalen hurts" had been scoring as Jalen Ramsey).
+- Rare ideas still unused: comedy movies of the 2000s, Japanese food (not sushi), holiday food, fictional cats, reality-show hosts,
+  things at an airport, junk drawer, Hawaii places, guitarists and drummers, perfume done, cruise lines and travel sites,
+  jewelry and watch brands, car-care brands, job or profession.
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).

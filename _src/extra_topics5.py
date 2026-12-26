@@ -246,7 +246,10 @@ _NEWR = [
   'Name a Thai, Korean or Vietnamese dish or drink (pad thai territory)', 'Name something to see or do in London or Paris',
   'Name a famous child star (someone who was famous as a kid)',
   'Name a video game character (anyone except the Super Mario crew and Pokémon)', 'Name a Taylor Swift song',
-  'Name a kitchen or cookware brand (appliances, pots and pans, containers, grills)', 'Name something you see, bring or do at the beach'],
+  'Name a kitchen or cookware brand (appliances, pots and pans, containers, grills)', 'Name something you see, bring or do at the beach'], ['Name a character from a Christmas movie or TV special', 'Name a French food or drink',
+  'Name a classic honeymoon or dream-vacation destination', 'Name a judge on a TV talent, cooking, business or court show',
+  'Name a famous NFL player who is NOT a quarterback (any era)', 'Name a fairy tale, fable, nursery story or folk tale',
+  'Name a perfume, cologne or body spray', "Name a New Year's resolution people make"],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

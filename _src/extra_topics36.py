@@ -1,0 +1,992 @@
+# Batch 36 (26 Dec): Rare round 41. Lists run from the most obvious answer to the rarest.
+simple('xmaschar', """
+Santa Claus|santa|st nick|saint nick|kris kringle|father christmas
+Rudolph|rudolph the red nosed reindeer
+The Grinch|grinch
+Buddy the Elf|buddy|buddy elf|elf
+Frosty the Snowman|frosty|snowman
+Kevin McCallister|kevin|kevin mcallister
+Ebenezer Scrooge|scrooge
+Ralphie|ralphie parker
+Clark Griswold|clark|clark w griswold
+Cousin Eddie|eddie
+Charlie Brown|charlie
+Cindy Lou Who|cindy lou
+Tiny Tim
+Mrs. Claus|mrs claus
+George Bailey
+Jack Skellington
+Max (the Grinch's dog)|max
+Harry and Marv (the Wet Bandits)|harry and marv|wet bandits|harry|marv|sticky bandits
+Hermey the elf|hermey|herbie|hermie
+Yukon Cornelius
+The Abominable Snowman (Bumble)|bumble|abominable snowman|abominable snow monster
+Linus
+Snoopy
+Scott Calvin (The Santa Clause)|scott calvin|tim allen
+John McClane|john mcclain
+Hans Gruber
+The Polar Express conductor|conductor|polar express conductor
+Bob Cratchit|cratchit
+Jacob Marley|marleys ghost
+The Ghosts of Christmas Past, Present and Future|ghost of christmas past|ghost of christmas present|ghost of christmas future|ghost of christmas yet to come|the three ghosts|ghosts
+Clarence (the angel)|clarence
+Bernard the elf|bernard
+Jovie
+Walter Hobbs|walter|buddys dad
+Old Man Marley (Home Alone)|old man marley|marley
+Buzz McCallister|buzz
+Uncle Frank
+Kate McCallister|kevins mom|kate mccallister
+Ellen Griswold|ellen
+Aunt Bethany
+Rusty Griswold|rusty
+Audrey Griswold|audrey
+Todd and Margo
+The Old Man (Ralphie's dad)|the old man|ralphies dad|mr parker
+Randy (Ralphie's brother)|randy
+Flick
+Schwartz
+Scut Farkus|farkus
+Sally (The Nightmare Before Christmas)|sally
+Oogie Boogie
+Heat Miser
+Snow Miser
+Sam the Snowman
+Clarice
+Karen (Frosty's friend)|karen
+Professor Hinkle
+Susan Walker
+The Little Drummer Boy|little drummer boy
+Jack Frost
+Howard Langston (Jingle All the Way)|howard langston|arnold
+Turbo Man|turboman
+Gizmo
+Billy Mack (Love Actually)|billy mack
+Mr. Potter
+Zuzu|zuzu bailey
+Mary Bailey|mary
+Willie (Bad Santa)|willie|bad santa
+Thurman Merman
+Fred Claus
+Arthur Christmas
+Klaus
+Luther Krank|the kranks|kranks
+Olaf
+Hero Boy (The Polar Express)|hero boy|the boy
+Mr. Narwhal|narwhal
+Papa Elf
+Miles Finch (the angry elf)|miles finch|angry elf
+The Nutcracker|nutcracker
+Clara
+The Mouse King|mouse king
+Lucy van Pelt|lucy
+Sally Brown
+The Burgermeister Meisterburger|burgermeister
+Winter Warlock
+Charlie-in-the-Box|charlie in the box
+King Moonracer
+Judy the elf|judy
+Charlie Calvin
+Fuller
+The pigeon lady|pigeon lady
+The Bumpus hounds|bumpus hounds|bumpus dogs
+Santa's Little Helper|santas little helper
+Ernest|ernest p worrell
+Krampus
+Scrooge McDuck
+Martha May Whovier|martha may
+The Mayor of Whoville|mayor of whoville|mayor
+Stripe
+Uncle Lewis
+Zero (Jack Skellington's dog)|zero
+""", ['Name a character from a Christmas movie or TV special'], POP)
+simple('french', """
+Croissant|croissants|pastry|pastries
+Baguette|french bread
+Crêpes|crepe|crepes
+Escargot|snails
+Crème brûlée|creme brulee
+Macarons|macaron|macaroons
+French fries (frites)|french fries|fries|frites|pommes frites
+Quiche|quiche lorraine
+French onion soup|onion soup
+Brie|cheese|french cheese
+Champagne
+French wine (Bordeaux, Burgundy)|wine|red wine|bordeaux|burgundy|beaujolais
+Ratatouille
+French toast (pain perdu)|french toast|pain perdu
+Éclair|eclair|eclairs
+Soufflé|souffle
+Coq au vin
+Beef bourguignon|boeuf bourguignon|beef burgundy
+Foie gras
+Frog legs|frogs legs
+Croque monsieur|croque madame
+Camembert
+Omelette|omelet|french omelette|eggs
+Pain au chocolat|chocolate croissant
+Steak frites
+Bouillabaisse
+Duck confit|confit de canard
+Duck à l'orange|duck a lorange|duck|canard
+Niçoise salad|nicoise salad|salade nicoise|nicoise
+Chocolate mousse|mousse|mousse au chocolat|chocolate
+Cassoulet
+Tarte Tatin|tarte tatin|apple tart
+Profiteroles|cream puffs|profiterole
+Madeleines|madeleine
+Mille-feuille (Napoleon)|mille feuille|napoleon|millefeuille
+Crème caramel|creme caramel|flan
+Brioche
+Beignets|beignet
+Pâté|pate
+Charcuterie
+Truffles|truffle
+Cognac
+Dijon mustard|dijon|mustard
+Hollandaise and béarnaise sauce|hollandaise|bearnaise|hollandaise sauce|bearnaise sauce
+Steak tartare|tartare|beef tartare
+Mussels and fries (moules frites)|moules frites|mussels|moules
+Oysters
+Fondue
+Raclette
+Potatoes au gratin (gratin dauphinois)|gratin dauphinois|potatoes au gratin|au gratin potatoes|gratin|scalloped potatoes
+Chicken cordon bleu|cordon bleu
+Roquefort|blue cheese
+Goat cheese (chèvre)|goat cheese|chevre
+Café au lait|cafe au lait|coffee|espresso|cafe
+Butter|french butter|beurre
+Mayonnaise|mayo
+Vinaigrette
+Lobster bisque|bisque
+Vichyssoise
+Steak au poivre|pepper steak
+Sole meunière|sole meuniere
+Chateaubriand
+Comté|comte
+Crêpes Suzette|crepes suzette|crepe suzette
+Petit fours|petits fours
+Meringue
+Yule log (bûche de Noël)|buche de noel|yule log
+King cake (galette des rois)|galette des rois|king cake
+Croquembouche
+Palmiers|palmier|elephant ears
+Kouign-amann|kouign amann
+Canelé|canele
+Paris-Brest|paris brest
+Opera cake|opera
+Clafoutis
+Financier
+Pot-au-feu|pot au feu
+Blanquette de veau|blanquette
+Quenelles
+Tartiflette
+Choucroute
+Boudin|boudin noir|blood sausage
+Rillettes
+Terrine
+Jambon-beurre (ham and butter on a baguette)|jambon beurre|ham sandwich|ham and butter sandwich
+Tapenade
+Aioli
+Socca
+Pissaladière|pissaladiere
+Consommé|consomme
+Béchamel|bechamel
+Beurre blanc
+Demi-glace|demi glace
+Herbes de Provence|herbs de provence
+Crème fraîche|creme fraiche
+Cornichons|pickles|gherkins
+Tartine|tartines
+Tarte flambée|tarte flambee|flammekueche
+Peach Melba
+Floating island (île flottante)|ile flottante|floating island
+Pot de crème|pot de creme
+Kir royale|kir
+Pastis|ricard|pernod
+Absinthe
+Calvados
+Armagnac
+Chartreuse
+Cointreau or Grand Marnier|cointreau|grand marnier|triple sec
+Perrier or Evian|perrier|evian|orangina
+Cider (cidre)|cider|cidre
+Hot chocolate (chocolat chaud)|chocolat chaud|hot chocolate
+Sorbet
+""", ['Name a French food or drink'], FOOD)
+simple('honeymoon', """
+Hawaii|maui|oahu|kauai|honolulu|waikiki
+Paris|france
+The Bahamas|bahamas|nassau
+Mexico (Cancún, Cabo, Tulum)|mexico|cancun|cabo|cabo san lucas|tulum|playa del carmen|riviera maya|cozumel|puerto vallarta
+Jamaica|montego bay|negril|ocho rios
+Italy|rome|venice|tuscany|amalfi coast|florence|lake como|capri|positano
+Greece (Santorini, Mykonos)|greece|santorini|mykonos|greek islands|athens
+Bora Bora
+The Caribbean|caribbean|caribbean cruise|island|islands|tropical island|beach|the beach|all inclusive|sandals|resort|all inclusive resort
+A cruise|cruise|mediterranean cruise
+Disney World|disney|disneyland|walt disney world|orlando
+Las Vegas|vegas
+The Maldives|maldives
+Fiji
+Niagara Falls
+Tahiti|french polynesia|moorea
+Bali|indonesia
+Aruba
+St. Lucia|saint lucia
+Costa Rica
+The Dominican Republic (Punta Cana)|dominican republic|punta cana
+Europe (the grand tour)|europe|backpacking europe|eurotrip
+Turks and Caicos|turks & caicos|turks
+Puerto Rico|san juan
+The Virgin Islands|virgin islands|st thomas|st john|st croix|usvi|bvi|british virgin islands
+Thailand|phuket|bangkok
+Japan|tokyo|kyoto
+Australia|sydney|great barrier reef
+Ireland
+Spain|barcelona|ibiza|madrid|mallorca
+London|england
+New Zealand
+Iceland
+Switzerland|swiss alps
+Scotland
+Portugal|lisbon|algarve
+Barbados
+Bermuda
+The Cayman Islands|cayman islands|grand cayman|caymans
+Antigua
+Belize
+Key West|florida keys|the keys
+Miami|south beach
+Napa Valley|napa|wine country|sonoma
+New York City|new york|nyc
+The Poconos|poconos
+An African safari|safari|africa|kenya|tanzania|south africa|african safari
+Alaska|alaska cruise
+The French Riviera|french riviera|nice|monaco|cannes|st tropez|south of france|provence
+The Seychelles|seychelles
+Mauritius
+Dubai
+Egypt|pyramids
+Morocco|marrakech
+Croatia|dubrovnik
+Amsterdam|netherlands
+Prague
+Vienna|austria
+Banff|canada|lake louise
+Aspen|colorado|vail
+Charleston
+Savannah
+New Orleans
+Sedona and the Grand Canyon|sedona|arizona|grand canyon
+Jackson Hole and Yellowstone|jackson hole|yellowstone|wyoming
+The Smoky Mountains (Gatlinburg)|gatlinburg|smoky mountains|pigeon forge|smokies|the mountains
+The Outer Banks|outer banks|obx
+Hilton Head|myrtle beach
+Cape Cod|marthas vineyard|nantucket
+Lake Tahoe|tahoe
+The California coast (Big Sur, San Diego)|big sur|san diego|california|santa barbara|malibu|carmel|san francisco|los angeles
+Mackinac Island
+Peru (Machu Picchu)|peru|machu picchu
+The Galápagos|galapagos|ecuador
+Brazil (Rio)|brazil|rio|rio de janeiro
+Argentina|buenos aires|patagonia
+Vietnam
+Singapore
+The Philippines|philippines|palawan|boracay
+Sri Lanka
+Zanzibar
+Curaçao|curacao
+St. Barts|saint barts|st barths
+Anguilla
+St. Martin|st maarten|saint martin
+Grenada
+Cuba|havana
+Israel|tel aviv|jerusalem
+Turkey|istanbul|cappadocia
+India|taj mahal
+China|great wall
+South Korea|seoul
+Norway|fjords
+Sweden|stockholm
+Denmark|copenhagen
+Germany|munich|berlin
+Belgium|bruges
+Hungary|budapest
+Malta
+Cyprus
+Montenegro
+""", ['Name a classic honeymoon or dream-vacation destination'], GEO)
+simple('tvjudge', """
+Simon Cowell
+Judge Judy|judy sheindlin|judge judy sheindlin
+Gordon Ramsay|gordon ramsey
+Paula Abdul
+Randy Jackson
+Blake Shelton
+Kelly Clarkson
+Adam Levine
+Katy Perry
+Howie Mandel
+Heidi Klum
+Mark Cuban
+Lionel Richie
+Luke Bryan
+Sofia Vergara
+Mr. Wonderful (Kevin O'Leary)|mr wonderful|kevin oleary|kevin o'leary
+Barbara Corcoran
+Lori Greiner
+Daymond John
+Robert Herjavec
+Tyra Banks
+Carrie Ann Inaba
+Len Goodman
+Bruno Tonioli
+Derek Hough
+Paul Hollywood
+Guy Fieri
+RuPaul|ru paul
+Jennifer Lopez|j lo|jlo|jennifer
+Steven Tyler
+Mariah Carey
+Nicki Minaj
+Harry Connick Jr.|harry connick jr|harry connick
+Keith Urban
+Christina Aguilera
+CeeLo Green|ceelo|cee lo green|cee lo
+Usher
+Shakira
+Pharrell Williams|pharrell
+Gwen Stefani
+Miley Cyrus
+Alicia Keys
+John Legend
+Ariana Grande
+Nick Jonas
+Reba McEntire|reba
+Snoop Dogg|snoop
+Padma Lakshmi
+Tom Colicchio
+Prue Leith
+Mary Berry
+Julianne Hough
+Niall Horan
+Michael Bublé|michael buble
+Jennifer Hudson
+Camila Cabello
+Chance the Rapper
+Sharon Osbourne
+Piers Morgan
+David Hasselhoff|the hoff
+Mel B|scary spice
+Howard Stern
+Ellen DeGeneres|ellen
+Judge Joe Brown|joe brown
+Judge Mathis|greg mathis
+Judge Wapner|joseph wapner
+Judge Marilyn Milian (The People's Court)|marilyn milian|judge milian|peoples court judge
+Jerry Springer|judge jerry
+Steve Harvey|judge steve harvey
+Judge Jeanine Pirro|jeanine pirro
+Judge Alex|alex ferrer
+Judge Hatchett|glenda hatchett
+Judge Lynn Toler (Divorce Court)|lynn toler|judge toler|judge lynn toler
+Judge Faith|faith jenkins
+Tim Gunn
+Nina Garcia
+Michael Kors
+Zac Posen
+Joe Bastianich
+Graham Elliot
+Christina Tosi
+Aarón Sánchez|aaron sanchez
+Bobby Flay
+Alton Brown
+Alex Guarnaschelli
+Geoffrey Zakarian
+Marcus Samuelsson
+Scott Conant
+Amanda Freitag
+Chris Santos
+Marc Murphy
+Maneet Chauhan
+Robin Thicke
+Jenny McCarthy
+Ken Jeong
+Nicole Scherzinger
+Rita Ora
+Mary Murphy
+Nigel Lythgoe
+Michelle Visage
+Ross Mathews
+Carson Kressley
+Demi Lovato
+Britney Spears
+L.A. Reid|la reid
+Kelly Rowland
+Cheryl Cole|cheryl
+Amanda Holden
+Alesha Dixon
+David Walliams
+Ne-Yo|neyo|ne yo
+Kara DioGuardi
+Wolfgang Puck
+Martha Stewart
+Curtis Stone
+Gail Simmons
+Kristen Kish
+Emeril Lagasse|emeril
+Anne Burrell
+Tyler Florence
+Giada De Laurentiis|giada
+Duff Goldman
+Buddy Valastro|cake boss
+Nancy Fuller
+Carla Hall
+Candace Nelson
+Jacques Torres
+""", ['Name a judge on a TV talent, cooking, business or court show'], MIX)
+_NFL_OK = """
+Jerry Rice
+Travis Kelce|kelce
+Rob Gronkowski|gronk|gronkowski
+Barry Sanders
+Emmitt Smith
+Walter Payton|sweetness
+Lawrence Taylor|lt
+Deion Sanders|prime time|deion
+Randy Moss
+Terrell Owens
+Ray Lewis
+J.J. Watt|jj watt
+Saquon Barkley|saquon
+Christian McCaffrey|cmc|mccaffrey
+Derrick Henry|king henry
+Odell Beckham Jr.|odell beckham|obj|odell
+Marshawn Lynch|beast mode
+Adrian Peterson
+Jim Brown
+O.J. Simpson|oj simpson|oj
+Bo Jackson
+Justin Jefferson
+Tyreek Hill
+Aaron Donald
+Jason Kelce
+Troy Polamalu
+Reggie White
+LaDainian Tomlinson|ladainian tomlinson
+Calvin Johnson|megatron
+Larry Fitzgerald
+Michael Irvin
+Michael Strahan
+Dick Butkus
+Mean Joe Greene|joe greene
+William "Refrigerator" Perry|refrigerator perry|the fridge|william perry|fridge
+Ed Reed
+Julian Edelman|edelman
+Micah Parsons
+Myles Garrett
+T.J. Watt|tj watt
+Nick Bosa
+Davante Adams
+Ja'Marr Chase|jamarr chase
+CeeDee Lamb|ceedee lamb
+A.J. Brown|aj brown
+Stefon Diggs
+DK Metcalf
+Cooper Kupp
+Deebo Samuel
+George Kittle
+Antonio Brown
+Julio Jones
+DeAndre Hopkins
+Mike Evans
+Amon-Ra St. Brown|amon ra st brown
+Puka Nacua
+Ezekiel Elliott|zeke elliott|zeke
+Alvin Kamara
+Nick Chubb
+Jonathan Taylor
+Josh Jacobs
+Bijan Robinson
+Jahmyr Gibbs
+Le'Veon Bell|leveon bell
+Todd Gurley
+Frank Gore
+Marshall Faulk
+Eric Dickerson
+Tony Dorsett
+Franco Harris
+Earl Campbell
+Gale Sayers
+Thurman Thomas
+Curtis Martin
+Jerome Bettis|the bus
+Terrell Davis
+Reggie Bush
+Herschel Walker
+John Riggins
+Marcus Allen
+Lynn Swann
+Cris Carter
+Tim Brown
+Art Monk
+Darrell Green
+Sean Taylor
+Clinton Portis
+Terry McLaurin|scary terry
+Bruce Smith
+Tiki Barber
+Ronde Barber
+Marvin Harrison
+Reggie Wayne
+Hines Ward
+Chad Johnson (Ochocinco)|chad johnson|ochocinco|chad ochocinco
+Steve Smith
+Andre Johnson
+Wes Welker
+Victor Cruz
+Dez Bryant
+Brandon Marshall
+Anquan Boldin
+Keyshawn Johnson
+Plaxico Burress
+David Tyree
+DeSean Jackson
+Jordy Nelson
+Tony Gonzalez
+Antonio Gates
+Shannon Sharpe
+Jason Witten
+Mike Ditka
+Greg Olsen
+Jimmy Graham
+Vernon Davis
+Zach Ertz
+Mark Andrews
+Brock Bowers
+Sam LaPorta
+Warren Sapp
+Deacon Jones
+Julius Peppers
+DeMarcus Ware
+Von Miller
+Khalil Mack
+Jared Allen
+Dwight Freeney
+Terrell Suggs
+Clay Matthews
+James Harrison
+Ndamukong Suh|suh
+Vince Wilfork
+Chris Jones
+Maxx Crosby
+Joey Bosa
+Chase Young
+Jadeveon Clowney
+Howie Long
+Mike Singletary
+Jack Lambert
+Brian Urlacher
+Junior Seau
+Derrick Thomas
+Luke Kuechly
+Patrick Willis
+Bobby Wagner
+Fred Warner
+Tedy Bruschi
+Ray Nitschke
+London Fletcher
+Ryan Kerrigan
+Ronnie Lott
+Rod Woodson
+Charles Woodson
+Darrelle Revis|revis island
+Richard Sherman
+Champ Bailey
+Ty Law
+DeAngelo Hall
+Brian Dawkins
+John Lynch
+Earl Thomas
+Kam Chancellor
+Tyrann Mathieu|honey badger
+Jalen Ramsey
+Sauce Gardner
+Patrick Surtain II|patrick surtain|pat surtain
+Trevon Diggs
+Minkah Fitzpatrick
+Devin Hester
+Adam Vinatieri
+Justin Tucker
+Pat McAfee
+Joe Thomas
+Orlando Pace
+Anthony Muñoz|anthony munoz
+Larry Allen
+Jonathan Ogden
+Trent Williams
+Penei Sewell
+Lane Johnson
+Michael Oher
+Pat Tillman
+Shaun Alexander
+Edgerrin James
+Chris Johnson|cj2k
+Arian Foster
+Jamaal Charles
+LeSean McCoy|shady mccoy
+DeMarco Murray
+Ricky Williams
+Priest Holmes
+Larry Csonka
+John Stallworth
+Steve Largent
+Andre Reed
+Isaac Bruce
+Torry Holt
+Santana Moss
+A.J. Green|aj green
+Kellen Winslow
+Jim Thorpe
+Red Grange
+Chuck Bednarik
+Bronko Nagurski
+Don Hutson
+"""
+_NFL_QB = """
+Tom Brady
+Patrick Mahomes|mahomes
+Peyton Manning
+Eli Manning
+Lamar Jackson
+Aaron Rodgers
+Josh Allen
+Jalen Hurts
+Joe Burrow
+Joe Montana
+Dan Marino
+Michael Vick
+Drew Brees
+Brett Favre
+John Elway
+Troy Aikman
+Baker Mayfield
+Jayden Daniels
+Dak Prescott
+Russell Wilson
+Cam Newton
+Tim Tebow
+Colin Kaepernick
+Steve Young
+Terry Bradshaw
+Joe Namath
+Johnny Unitas
+Kurt Warner
+Ben Roethlisberger|big ben
+Philip Rivers
+Matt Ryan
+Matthew Stafford
+Kirk Cousins
+Justin Herbert
+Trevor Lawrence
+C.J. Stroud|cj stroud
+Caleb Williams
+Jared Goff
+Brock Purdy
+Tua Tagovailoa|tua
+Kyler Murray
+Deshaun Watson
+Jim Kelly
+Warren Moon
+Donovan McNabb
+Tony Romo
+Andrew Luck
+Robert Griffin III|rg3|rgiii|robert griffin
+Bart Starr
+Roger Staubach
+Joe Theismann
+Doug Williams
+Mark Rypien
+Sonny Jurgensen
+Fran Tarkenton
+Ken Stabler
+Phil Simms
+Boomer Esiason
+Randall Cunningham
+Steve McNair
+Drew Bledsoe
+Carson Wentz
+Nick Foles
+Jimmy Garoppolo
+Geno Smith
+Sam Darnold
+Bo Nix
+Drake Maye
+Jordan Love
+Justin Fields
+Daniel Jones
+Derek Carr
+Ryan Tannehill
+Michael Jordan
+"""
+_NFL_Q = 'Name a famous NFL player who is NOT a quarterback (any era)'
+_nfl = simple('nflplayer', _NFL_OK + _NFL_QB, [], SP)
+_nfl_bad = {norm(_l.split('|')[0]) for _l in _NFL_QB.strip().split('\n')}
+rare(_NFL_Q, SP, 'nflplayer', 'nflplayer', [_i for _i, (_d, _k) in enumerate(_nfl) if norm(_d) not in _nfl_bad])
+# The turned-down names sit at the end of the list, so score the real answers by their place among the real answers only.
+_p = PROMPTS[-1]; assert _p['q'] == _NFL_Q
+_n = len(_p['a'])
+for _pos, _a in enumerate(_p['a']):
+    _s = 0.5 * ((_pos + 0.5) / _n) + 0.5 * (_pos / max(1, _n - 1))
+    _a[1] = next(_pt for _th, _pt in TIERS if _s < _th)
+_p['a'][0][1] = 10; _p['a'][-1][1] = 100
+simple('fairytale', """
+Cinderella
+Snow White|snow white and the seven dwarfs
+Little Red Riding Hood|red riding hood|big bad wolf|wolf
+The Three Little Pigs|three little pigs|3 little pigs
+Goldilocks and the Three Bears|goldilocks|the three bears|goldilocks and the 3 bears
+Jack and the Beanstalk
+Hansel and Gretel
+Sleeping Beauty
+Rapunzel
+Beauty and the Beast
+The Little Mermaid|little mermaid
+The Tortoise and the Hare|tortoise and the hare|turtle and the hare|tortoise and hare
+The Boy Who Cried Wolf|boy who cried wolf
+Pinocchio
+The Ugly Duckling|ugly duckling
+The Gingerbread Man|gingerbread man
+Rumpelstiltskin
+The Princess and the Pea|princess and the pea
+The Frog Prince|frog prince|the princess and the frog
+Aladdin|aladdin and the magic lamp
+Peter Pan
+Alice in Wonderland
+Humpty Dumpty
+Puss in Boots
+The Emperor's New Clothes|emperors new clothes
+Chicken Little|henny penny|the sky is falling
+The Three Billy Goats Gruff|three billy goats gruff|billy goats gruff
+The Pied Piper|pied piper|pied piper of hamelin
+Robin Hood
+The Ballad of Mulan|mulan
+King Arthur|sword in the stone|excalibur
+Thumbelina
+Tom Thumb
+The Snow Queen|snow queen
+The Little Red Hen|little red hen
+Mother Goose
+Jack and Jill
+Little Bo Peep
+Little Miss Muffet
+Three Blind Mice
+The Old Woman Who Lived in a Shoe|old woman who lived in a shoe|old lady who lived in a shoe
+The Elves and the Shoemaker|elves and the shoemaker
+The Ant and the Grasshopper|ant and the grasshopper
+The Lion and the Mouse|lion and the mouse
+The Fox and the Grapes|fox and the grapes|sour grapes
+The Goose That Laid the Golden Eggs|goose that laid the golden egg|golden goose|the golden goose
+The Town Mouse and the Country Mouse|city mouse and country mouse|town mouse and country mouse|country mouse and city mouse
+Paul Bunyan
+Johnny Appleseed
+John Henry
+Pecos Bill
+Rip Van Winkle
+The Legend of Sleepy Hollow|sleepy hollow|headless horseman
+Ali Baba and the Forty Thieves|ali baba
+Sinbad the Sailor|sinbad
+The Nutcracker|nutcracker
+The Little Engine That Could|little engine that could
+The Tale of Peter Rabbit|peter rabbit
+Brer Rabbit|br'er rabbit
+Old Mother Hubbard
+Hey Diddle Diddle
+Little Jack Horner
+Jack Be Nimble
+Bluebeard
+Snow White and Rose Red|rose red
+The Twelve Dancing Princesses|twelve dancing princesses|12 dancing princesses
+The Little Match Girl|little match girl
+The Steadfast Tin Soldier|tin soldier|steadfast tin soldier
+Stone Soup
+The Bremen Town Musicians|bremen town musicians
+The Goose Girl|goose girl
+Jack the Giant Killer
+The Wolf in Sheep's Clothing|wolf in sheeps clothing
+The Crow and the Pitcher|crow and the pitcher
+The North Wind and the Sun|north wind and the sun
+Androcles and the Lion|androcles
+Anansi the Spider|anansi
+Baba Yaga
+The Firebird|firebird
+Momotaro (Peach Boy)|momotaro|peach boy
+William Tell
+The Fisherman and His Wife|fisherman and his wife
+The Brave Little Tailor|brave little tailor
+The Wild Swans|six swans|wild swans
+East of the Sun and West of the Moon
+The Red Shoes|red shoes
+The Nightingale|nightingale
+The Enormous Turnip|giant turnip|enormous turnip
+La Llorona
+Jack Frost
+""", ['Name a fairy tale, fable, nursery story or folk tale'], POP)
+simple('perfume', """
+Chanel No. 5|chanel no 5|chanel number 5|chanel
+Axe|axe body spray|lynx
+Old Spice
+Dior Sauvage|sauvage|dior
+Bath & Body Works (Cucumber Melon, Warm Vanilla Sugar)|bath and body works|cucumber melon|warm vanilla sugar|sweet pea|japanese cherry blossom|a thousand wishes
+Victoria's Secret (Love Spell, Bombshell)|victorias secret|love spell|bombshell|pure seduction
+Polo (Ralph Lauren)|polo|ralph lauren|polo blue|polo black|polo sport
+CK One|calvin klein|ck1
+Acqua di Giò|acqua di gio|armani|aqua di gio
+Britney Spears Fantasy|fantasy|britney spears|curious
+Curve
+Abercrombie Fierce|fierce|abercrombie
+Cool Water|davidoff cool water
+Eternity
+Obsession
+Light Blue (Dolce & Gabbana)|light blue|dolce and gabbana
+Daisy (Marc Jacobs)|daisy|marc jacobs
+Coco Mademoiselle|coco chanel
+Bleu de Chanel|bleu
+Miss Dior
+J'adore|jadore
+Flowerbomb|viktor and rolf
+Black Opium|ysl|yves saint laurent
+Good Girl|carolina herrera
+Ariana Grande Cloud|cloud|ariana grande
+La Vie Est Belle|lancome
+Baccarat Rouge 540|baccarat rouge|baccarat
+Santal 33|le labo
+Creed Aventus|aventus|creed
+Drakkar Noir|drakkar
+Brut
+Stetson
+Tommy (Tommy Hilfiger)|tommy|tommy girl|tommy hilfiger
+Angel (Mugler)|angel|thierry mugler|mugler
+Viva La Juicy|juicy couture|juicy
+Versace Eros|eros|versace|bright crystal
+Gucci Guilty|gucci|gucci bloom|guilty
+Paris Hilton
+Glow by J.Lo|glow|jlo glow|j lo|jlo
+Heat (Beyoncé)|heat|beyonce heat|beyonce
+White Diamonds (Elizabeth Taylor)|white diamonds|elizabeth taylor
+English Leather
+Aqua Velva
+Shalimar|guerlain
+Opium
+Poison
+Jimmy Choo
+YSL Libre|libre
+Armani Code|code
+Burberry|burberry brit|burberry her
+The One (Dolce & Gabbana)|the one
+Prada Luna Rossa|prada|prada candy|luna rossa
+Tom Ford (Tobacco Vanille, Black Orchid)|tom ford|tobacco vanille|black orchid
+Jo Malone
+Sol de Janeiro|cheirosa 62|brazilian bum bum
+Glossier You|glossier
+Nautica Voyage|nautica
+Paco Rabanne 1 Million|1 million|one million|paco rabanne|invictus
+Jean Paul Gaultier Le Male|le male|jean paul gaultier
+Azzaro Chrome|chrome|azzaro
+Montblanc|mont blanc
+Lacoste
+Hugo Boss|boss|boss bottled
+Euphoria
+Clinique Happy|happy|clinique
+Estée Lauder Beautiful|beautiful|estee lauder|pleasures|youth dew
+Red Door (Elizabeth Arden)|red door|elizabeth arden
+Sunflowers
+Exclamation
+Love's Baby Soft|loves baby soft|baby soft
+Charlie
+Jean Naté|jean nate
+Tabu
+Bod Man|bod
+Tag
+Chloé|chloe
+Coach
+Michael Kors
+Kate Spade
+Vera Wang Princess|vera wang|princess
+Givenchy|l'interdit
+Hermès|hermes|terre d'hermes
+Valentino|born in roma
+Issey Miyake|l'eau d'issey
+Bvlgari|bulgari
+Maison Margiela Replica|replica|jazz club
+Diptyque
+Byredo|gypsy water
+Kayali
+Phlur|missing person
+Billie Eilish (Eilish)|billie eilish|eilish
+Fenty (Rihanna)|fenty|rihanna
+Taylor Swift Wonderstruck|wonderstruck|taylor swift
+Justin Bieber Someday|someday|justin bieber
+Katy Perry Purr|purr|katy perry
+Sarah Jessica Parker Lovely|lovely|sarah jessica parker
+Jessica Simpson Fancy|fancy|jessica simpson
+Kim Kardashian (KKW)|kkw|kim kardashian
+Sean John Unforgivable|unforgivable|sean john
+David Beckham Instinct|beckham|david beckham
+Hai Karate
+Canoe
+""", ['Name a perfume, cologne or body spray'], MIX)
+simple('resolution', """
+Lose weight|lose 10 pounds|drop pounds|diet|go on a diet|weight loss
+Exercise more|work out|work out more|go to the gym|gym|exercise|get in shape|get fit|workout|go to the gym more
+Eat healthier|eat better|eat healthy|healthy eating|eat less junk food|eat more vegetables
+Save money|save more|spend less|budget|stick to a budget|save|money
+Quit smoking|stop smoking|quit vaping|stop vaping
+Drink less alcohol|drink less|stop drinking|quit drinking|dry january|sobriety
+Read more|read more books|read
+Travel more|travel|take a trip|see the world
+Get organized|organize|declutter|clean more|be more organized|clean the house
+Spend more time with family|family time|more time with family|spend time with family|more time with friends|see friends more|family
+Get a new job|new job|find a new job|change jobs|get a promotion|get a raise|promotion|job
+Better work-life balance|work less|work life balance|work|balance
+Learn something new|learn|learn a new skill|learn a language|learn spanish|new hobby|learn an instrument|learn guitar|pick up a hobby
+Get more sleep|sleep more|go to bed earlier|sleep
+Less screen time|less phone time|less social media|get off my phone|quit social media|less tv|digital detox|put the phone down
+Drink more water|hydrate|water
+Pay off debt|get out of debt|pay off credit cards|pay off loans
+Be happier|be more positive|be happy|enjoy life|less stress|stress less|worry less|relax more
+Be a better person|be kinder|be nicer|be more patient|patience|be kind|be better
+Run a marathon|run a 5k|run more|start running|running|run a race|run
+Cook more|cook at home|learn to cook|meal prep|eat out less
+Go to church more|pray more|go to church|read the bible|faith|go to synagogue|god|church
+Volunteer|give back|donate|give to charity|help others
+Quit sugar or caffeine|quit sugar|cut sugar|no soda|quit soda|less sugar|less caffeine|quit caffeine|drink less coffee|give up sweets
+Wake up earlier|get up earlier|stop hitting snooze
+Stop procrastinating|procrastinate less|be more productive|be on time|stop being late
+Meditate or do yoga|meditate|mindfulness|yoga|start yoga|do yoga
+Lift weights and build muscle|lift weights|get stronger|get abs|six pack|build muscle|get ripped|bulk up
+Find love|get a boyfriend|get a girlfriend|start dating|fall in love|get married|get engaged
+Buy a house|buy a home|move|move out|house
+Take better care of myself|self care|go to the doctor|go to the dentist|take vitamins|floss|floss more|skincare
+Journal or write a book|write a book|write more|journal|journaling|start a journal
+Spend more time outdoors|go outside more|hike more|get outside|walk more|walk 10000 steps|10000 steps
+Start a business|start my own business|side hustle
+Go back to school|finish school|get a degree|graduate
+Invest and build wealth|invest|invest more|save for retirement|make more money|get rich
+Call my mom more|call mom|call my parents|call family more|keep in touch
+Stop swearing|swear less|curse less|stop cursing
+Not making any resolutions|none|no resolutions|nothing|dont make resolutions|i dont make resolutions
+Try new things|be more adventurous|say yes more|step out of my comfort zone
+Break a bad habit|stop biting my nails|quit biting nails|bad habits
+Make new friends|meet new people|be more social
+Go to therapy|therapy|work on my mental health|mental health
+Be a better parent or spouse|be a better parent|be a better spouse|be a better husband|be a better wife|more date nights|date night
+Have a baby|start a family|have kids
+Get a pet|get a dog|adopt a dog
+Go vegan or vegetarian|go vegan|go vegetarian|eat less meat|veganuary
+Recycle more|go green|waste less|use less plastic
+Take more pictures|take more photos|make memories
+Finish a home project|finish a project|home improvement|renovate|fix up the house|diy
+""", ["Name a New Year's resolution people make"], MIX)
