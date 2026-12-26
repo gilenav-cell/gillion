@@ -241,7 +241,7 @@
   things at an airport, junk drawer, Hawaii places, guitarists and drummers, perfume done, cruise lines and travel sites,
   jewelry and watch brands, car-care brands, job or profession.
 
-## 4:40pm ET 26 Dec: build 50
+## 4:32pm ET 26 Dec: build 50
 - Deepening pass 5 (deepen_05.py): about 1,220 answers added across flower, bird, dog, mall, clothing, themepark, river, lake,
   painter, mythical, cereal, cocktail, sandwich, catbreed, composer, martial.
 - instr was left out on purpose: it is in the 27 Dec (day 1) Daily Challenge, so its list must not change. Lists that must
