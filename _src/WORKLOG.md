@@ -296,6 +296,34 @@
   real board).
 - Day 0/1 questions and scoring untouched (no data change in build 53).
 
+## 5:34pm ET 26 Dec: build 54
+- Rare round 43 live (extra_topics39.py, exec'd after extra_topics38.py): sidekick, wingflavor, mtn, tvhost, mlbplayer, scarymovie,
+  autobrand, junkdrawer. _rare_turn lists: sidekick, mtn, tvhost, mlbplayer, junkdrawer.
+- Checks: failures 0; daily 20/20; 512/512 slots identical; smoke r43 and r20 800/800.
+- Known/left: "thriller" -> Terrifier; "control" -> Contra (videogame); "bald mountain" -> Table Mountain; "earth" etc.
+
+## 5:44pm ET 26 Dec: build 55
+- deepen_06.py: +1,338 answers on proglang, font, sandler, beefcut, delimeat, carnival, car, airport, fruit, island, nut (edited by
+  hand: its list is a one-line string, deepen.py cannot find it), rapper, rockband, countrysinger, videogame, wine.
+- Hijacks fixed after judge2: script/apple/react (proglang), serif/gothic (font), washington/manchester/new york (airport),
+  angel/scotland/parris island/epstein island (island), butter (nut), batman/tennis/checkers/pinball/soccer (videogame), wine (wine).
+- Checks: failures 0; daily 20/20; 520/520 slots with the same questions; smoke r1, r2, r11, r21 800/800.
+- Next deepening candidates: firstlady (near complete), soda, icecream, soup, tool, appliance, sneaker, beer, makeup, hotel, luxury,
+  cleaning, insurance, sitcom, liquor, and the Rare 32-43 lists.
+
+## 5:58pm ET 26 Dec: build 56 - fix for Gil's report on the Daily top answers
+- Gil 5:49pm: "When I click see results in daily challenge it shows top two results which is me and the last place person which
+  neither of us is top two". Cause: only two phones had sent answers (his and one other). Everyone who finished before build 53 is
+  on the board with a score but no answers, and build 53 only re-sent a finish when its owner opened the Daily board again.
+- Fix (index.html only): CH.sa marks "answers sent". chUnsent() = done today and (not sent or no sa). At page load a phone with an
+  unsent-answers finish connects in the background and re-sends its record (same ts, now with `a`), then closes. Phones reload to a
+  new build by themselves from the home screen, so answers arrive without anyone doing anything but opening Gillion.
+- Presentation: the hint under "Today's answers" now says "Answers are in from N of M players. The rest show up when those phones
+  next open Gillion." while partial, and the per-question line reads "See the top 2 so far". When everyone is in: "from all N players".
+- test_daily.py: partial-hint checks, and a phone whose saved game has no sa mark re-sends from the home screen after a reload.
+  Passed twice; test_room.py OK. Not verified against the real relay.
+- Players who never open Gillion again today will stay missing from the lists.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
