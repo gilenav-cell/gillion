@@ -181,6 +181,15 @@
   places, child stars, women athletes, crime/heist movies, Stephen King titles, frozen food brands, things at the beach,
   city nicknames, job or profession, kinds of apple, farm animals, magicians.
 
+## 3:40pm ET 26 Dec: build 45
+- Rare round 39 live (extra_topics33.py): fictfamily, mideast, fictplace, mononym, womenathlete, onehit, homestore, wedding.
+- Engine order reminder (engine.js candidates): exact -> squashed exact -> FUZZY (edit distance) -> same skeleton -> unique
+  prefix -> unique word -> near-skeleton (len >= 6). So a generic word can also land by fuzzy ("wedding" ~ "reading",
+  "parents" ~ "presents", "taylor" ~ "teller") or near-skeleton ("castle" ~ "capitol", "mozart" ~ "mr t"). Always judge2 the
+  generic words of the subject plus popular wrong answers.
+- mononym rule: stage names and first-name fame count, surname-only fame (Mozart, Picasso, Messi) does not.
+- Dropped for matching reasons: Dance Monkey (prefix "dance" = 100 pts), Furniture Row, City Furniture, Mr. T.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
