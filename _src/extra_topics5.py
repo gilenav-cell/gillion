@@ -190,6 +190,7 @@ _DR.update({'casino': 'Name a casino game or a kind of bet', 'fabric': 'Name a k
 _DC.update({'oscars': fam('Name a movie that won closest to'), 'vehlen': fam('Name a vehicle (car, ship, plane, rocket')})
 CAT_OVERRIDE.update({'foodyear': 'Food & Drink', 'reign': 'History', 'quake': 'Geography', 'percent': 'Everyday Numbers', 'gallons': 'Everyday Numbers'})
 CAT_OVERRIDE.update({'howoften': 'Dates & Life', 'coaster': 'Places', 'chains': 'Brands'})
+CAT_OVERRIDE.update({'bible': 'Titles', 'ship': 'History'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
                    'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]},
@@ -212,7 +213,9 @@ _NEWR = [
   'Name a kind of hat or headwear'], ['Name a character from South Park', 'Name something on the menu at an Indian restaurant', 'Name a city or town in Texas',
   'Name a famous soccer player (men or women, any era)', 'Name a book of the Bible (Old or New Testament)',
   'Name a TV drama (not a sitcom or a reality show)', 'Name a famous ship, boat or submarine (real or fictional)',
-  'Name a phobia or a very common fear (the thing or the fancy name)'],
+  'Name a phobia or a very common fear (the thing or the fancy name)'], ["Name a character from Grey's Anatomy", 'Name an Italian dish (more than just a pasta shape)', 'Name a famous castle or palace (real or fictional)',
+  'Name a boy band or girl group (any era)', 'Name a famous coach or manager (any sport, real people)', 'Name a Disney Channel or Cartoon Network show',
+  'Name a brand of gum or mints', 'Name a part of a car'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

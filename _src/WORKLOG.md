@@ -122,6 +122,13 @@
 - Deepening candidates left: cheese, spice, breakfast, veg, tool, insect, dino, tree, catbreed, gem, utensil, streaming,
   dessert, fruit, flower, schoolsupply, proglang, font, composer, sandler, subject, martial, coffee done, firstlady.
 
+## 2:15pm ET 26 Dec: build 37
+- Rare round 34 live (extra_topics26.py): greys, italian, castle, popgroup, coach, cndisney, gum, carpart.
+- Rare rows are in lane order [Characters, Food & Drink, Places, People, Sports & Games, Titles, Brands, Everyday]; a subject that
+  does not fit its lane needs CAT_OVERRIDE (fixed bible -> Titles and ship -> History, which showed the wrong label in build 34-36).
+- Rare ideas still unused: tea (kinds and brands), newspaper, superpower, things people collect, baby animal names, job or
+  profession, kinds of apple, famous pirate/outlaw/gangster, kinds of shoe, farm animals.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

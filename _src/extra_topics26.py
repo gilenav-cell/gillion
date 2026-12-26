@@ -1,0 +1,813 @@
+# Batch 26 (26 Dec): Rare round 34. Lists run from the most obvious answer to the rarest.
+simple('greys', """
+Meredith Grey|meredith
+Derek Shepherd|derek|mcdreamy|dr shepherd
+Cristina Yang|cristina|christina yang|christina
+Alex Karev|alex|karev
+Miranda Bailey|bailey|dr bailey|miranda
+Izzie Stevens|izzie|izzy
+George O'Malley|george|omalley
+Richard Webber|webber|richard|the chief
+Mark Sloan|mark|mcsteamy|sloan
+Callie Torres|callie|torres
+Arizona Robbins|arizona
+Lexie Grey|lexie|little grey
+Owen Hunt|owen
+April Kepner|april|kepner
+Jackson Avery|jackson|avery
+Addison Montgomery|addison
+Preston Burke|burke
+Amelia Shepherd|amelia
+Jo Wilson|jo
+Maggie Pierce|maggie
+Teddy Altman|teddy
+Andrew DeLuca|deluca
+Denny Duquette|denny
+Atticus "Link" Lincoln|link|atticus lincoln
+Ben Warren|ben
+Ellis Grey|ellis
+Levi Schmitt|schmitt|glasses|levi
+Catherine Fox|catherine avery|catherine
+Stephanie Edwards|stephanie
+Zola
+Tom Koracick|koracick
+Nathan Riggs|riggs
+Winston Ndugu|winston
+Cormac Hayes|hayes|mcwidow
+Nick Marsh
+Erica Hahn|hahn
+Thatcher Grey|thatcher
+Adele Webber|adele
+Joe the bartender|joe
+Shane Ross|shane
+Leah Murphy|leah
+Heather Brooks|mousey|heather
+Penny Blake|penny
+Henry Burton|henry
+Finn Dandridge|finn|the vet
+Rebecca Pope (Ava)|ava|rebecca pope|rebecca
+Olivia Harper|nurse olivia|olivia
+Carina DeLuca|carina
+Megan Hunt
+Susan Grey
+Eliza Minnick|minnick
+Lucy Fields
+Sydney Heron|sydney
+Reed Adamson|reed
+Charles Percy|percy
+Gary Clark
+Sadie Harris|sadie
+Bokhee
+Nico Kim|nico
+Taryn Helm|helm
+Dahlia Qadri|qadri
+Simone Griffith|simone
+Lucas Adams|lucas
+Mika Yasuda|mika|yasuda
+Jules Millin|jules
+Benson "Blue" Kwan|blue|kwan
+Kai Bartley|kai
+Sofia Robbin Sloan Torres|sofia
+Tuck|tucker jones
+Harriet Kepner-Avery|harriet
+""", ["Name a character from Grey's Anatomy"], POP)
+simple('italian', """
+Pizza|margherita pizza|pizza margherita
+Spaghetti and meatballs|spaghetti|spaghetti with meatballs|pasta
+Lasagna|lasagne
+Fettuccine Alfredo|alfredo|chicken alfredo
+Chicken Parmesan|chicken parm|chicken parmigiana
+Ravioli
+Tiramisu
+Carbonara|spaghetti carbonara|pasta carbonara
+Bolognese|spaghetti bolognese|ragu|meat sauce
+Gnocchi
+Risotto
+Cannoli
+Meatballs
+Garlic bread|garlic knots|breadsticks
+Calzone
+Bruschetta
+Gelato
+Minestrone
+Eggplant Parmesan|eggplant parm|eggplant parmigiana
+Caprese salad|caprese
+Baked ziti|ziti
+Penne alla vodka|vodka sauce|penne vodka|vodka pasta
+Stromboli
+Manicotti
+Stuffed shells
+Chicken Marsala|marsala|veal marsala
+Shrimp scampi|scampi
+Tortellini|tortellini in brodo
+Cacio e pepe
+Pesto|pesto pasta
+Marinara|pasta marinara|pomodoro|spaghetti marinara
+Antipasto|antipasti
+Fried calamari|calamari
+Chicken piccata|piccata|veal piccata
+Linguine with clams|linguine and clams|clam sauce|vongole
+Italian wedding soup|wedding soup
+Mozzarella sticks|fried mozzarella
+Italian sub|italian hoagie|italian sandwich
+Arancini|rice balls
+Focaccia
+Prosciutto|prosciutto and melon
+Veal Parmesan|veal parm
+Pasta e fagioli|pasta fagioli|pasta fazool
+Panini
+Polenta
+Espresso|cappuccino
+Osso buco
+Saltimbocca
+Puttanesca
+Amatriciana|bucatini all amatriciana
+Arrabbiata|penne arrabbiata
+Aglio e olio|spaghetti aglio e olio
+Pasta primavera|primavera
+Chicken cacciatore|cacciatore
+Braciole
+Sausage and peppers
+Panna cotta
+Zeppole
+Biscotti
+Burrata
+Limoncello
+Affogato
+Cioppino
+Frutti di mare|seafood pasta
+Carpaccio
+Chicken Francese|francese
+Veal Milanese|chicken milanese|milanese
+Cannelloni
+Italian ice|water ice
+Spumoni
+Aperol spritz|spritz|negroni
+Chianti|prosecco|wine
+Porchetta
+Ribollita
+Panzanella
+Bistecca alla Fiorentina|florentine steak|bistecca
+Pasta alla Norma|alla norma
+Sfogliatelle|sfogliatella|lobster tail pastry
+Panettone
+Pizzelle
+Tartufo
+Semifreddo
+Zabaglione|zabaione
+Struffoli
+Stracciatella soup|stracciatella
+Caponata
+Vitello tonnato
+Timpano|timballo
+Supplì|suppli
+Bagna cauda
+Gnudi
+Farinata
+""", ['Name an Italian dish (more than just a pasta shape)'], FOOD)
+simple('castle', """
+Buckingham Palace|buckingham
+Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kingdom castle
+Hogwarts|hogwarts castle
+Palace of Versailles|versailles
+Windsor Castle|windsor
+Neuschwanstein|neuschwanstein castle
+Tower of London
+Edinburgh Castle|edinburgh
+The Kremlin|kremlin
+Forbidden City|the forbidden city
+Biltmore|biltmore estate|biltmore house
+Camelot
+Dracula's Castle (Bran Castle)|draculas castle|bran castle|bran
+Kensington Palace|kensington
+Balmoral|balmoral castle
+Sleeping Beauty Castle|disneyland castle
+Winterfell
+The Red Keep|red keep|kings landing
+Elsa's ice palace|ice palace|elsas castle|arendelle castle|arendelle
+The Beast's castle|beasts castle|beauty and the beast castle
+Bowser's Castle|bowsers castle
+Peach's Castle|princess peachs castle|peachs castle
+Alhambra|the alhambra
+Hearst Castle
+Mont-Saint-Michel|mont saint michel|mont st michel
+Blarney Castle|blarney
+Highclere Castle (Downton Abbey)|highclere|downton abbey
+Hampton Court Palace|hampton court
+Palace of Westminster|westminster
+Prague Castle
+Schönbrunn Palace|schonbrunn
+Winter Palace|hermitage
+Sandringham
+Holyroodhouse|holyrood|holyrood palace
+Hyrule Castle|hyrule
+Castle Grayskull|grayskull
+Castle Black
+Dragonstone
+Casterly Rock
+Topkapi Palace|topkapi
+Potala Palace|potala
+Himeji Castle|himeji
+Château de Chambord|chambord
+Blenheim Palace|blenheim
+Warwick Castle|warwick
+Leeds Castle
+Alnwick Castle|alnwick
+Stirling Castle|stirling
+Eilean Donan
+Chenonceau|chateau de chenonceau
+Fontainebleau
+Doge's Palace|doges palace
+Élysée Palace|elysee
+Prince's Palace of Monaco|princes palace|monaco palace
+Pena Palace|sintra
+Alcázar of Segovia|alcazar|alcazar of seville|segovia
+Royal Palace of Madrid|madrid royal palace|palacio real
+Castel Sant'Angelo|castel sant angelo
+Heidelberg Castle|heidelberg
+Hohenzollern Castle|hohenzollern
+Frankenstein Castle|castle frankenstein
+Kronborg (Hamlet's Elsinore)|kronborg|elsinore|hamlets castle
+Cair Paravel
+Minas Tirith
+Helm's Deep|helms deep
+Howl's Moving Castle|howls moving castle
+Prince Eric's castle|eric castle|prince erics castle
+The Sultan's palace (Agrabah)|sultans palace|agrabah
+Castlevania
+Castle Wolfenstein|wolfenstein
+Caernarfon Castle|caernarfon
+Dover Castle|dover
+Cardiff Castle|cardiff
+Conwy Castle|conwy
+Kilkenny Castle|kilkenny
+Ashford Castle|ashford
+Dromoland Castle|dromoland
+Urquhart Castle|urquhart
+Glamis Castle|glamis
+Dunnottar Castle|dunnottar
+Bodiam Castle|bodiam
+Tintagel
+Castle Howard
+Burg Eltz|eltz castle|eltz
+Wartburg
+Linderhof
+Sanssouci
+Hofburg
+Belvedere
+Peterhof
+Catherine Palace
+Château de Chillon|chillon
+Osaka Castle
+Grand Palace (Bangkok)|grand palace
+Gyeongbokgung
+Summer Palace
+Mysore Palace
+Amber Fort|amer fort
+Red Fort
+Dolmabahçe Palace|dolmabahce
+Krak des Chevaliers
+Masada
+Chapultepec Castle|chapultepec
+Castillo de San Marcos|san marcos
+Iolani Palace
+Boldt Castle
+""", ['Name a famous castle or palace (real or fictional)'], MIX)
+simple('popgroup', """
+Spice Girls|the spice girls
+NSYNC|n sync|*nsync
+Backstreet Boys|bsb
+Destiny's Child|destinys child
+One Direction|1d
+Jonas Brothers|jobros
+TLC
+BTS
+New Kids on the Block|nkotb|new kids
+Boyz II Men|boys ii men|boyz 2 men|boys 2 men
+The Jackson 5|jackson 5|jackson five|the jacksons
+98 Degrees|98°
+Pussycat Dolls|the pussycat dolls
+Fifth Harmony|5th harmony
+Hanson
+Blackpink
+The Supremes|supremes
+O-Town|o town|otown
+New Edition
+En Vogue
+Salt-N-Pepa|salt n pepa|salt and pepa
+Little Mix
+The Cheetah Girls|cheetah girls
+5 Seconds of Summer|5sos
+Big Time Rush|btr
+Danity Kane
+B2K
+LFO
+The Monkees|monkees
+Menudo
+SWV
+Dream
+3LW
+Bell Biv DeVoe|bbd
+Color Me Badd
+All-4-One|all 4 one
+Jodeci
+Dru Hill
+112
+Jagged Edge
+Xscape
+Total
+702
+Blaque
+The Wanted|wanted
+Westlife
+Take That
+S Club 7|s club
+BBMak
+Dream Street
+Mindless Behavior
+Immature|imx
+Another Bad Creation|abc
+Wilson Phillips
+The Bangles|bangles
+The Go-Go's|go gos|the go gos
+The Ronettes|ronettes
+The Temptations|temptations
+The Four Tops|four tops
+The Osmonds|osmonds
+The Pointer Sisters|pointer sisters
+Sister Sledge
+Expose
+Bananarama
+TWICE
+NewJeans|new jeans
+Stray Kids
+Seventeen
+EXO
+NCT|nct 127|nct dream
+Girls' Generation|girls generation|snsd
+Katseye
+Why Don't We|why dont we
+PrettyMuch
+CNCO
+Eden's Crush|edens crush
+No Secrets
+Play
+Steps
+Atomic Kitten
+Sugababes
+Girls Aloud
+All Saints
+B*Witched|bwitched
+A*Teens|a teens
+Boyzone
+Five|5ive
+Blue
+JLS
+The Saturdays|saturdays
+Aly & AJ|aly and aj
+Haim
+Hi-5|hi five
+Soul for Real
+Shai
+Silk
+H-Town|h town
+Tony! Toni! Toné!|tony toni tone
+Bros
+East 17
+2gether
+""", ['Name a boy band or girl group (any era)'], MUS)
+simple('coach', """
+Bill Belichick|belichick
+Phil Jackson
+Nick Saban|saban
+Andy Reid|reid
+Mike Krzyzewski (Coach K)|coach k|krzyzewski|mike krzyzewski
+Vince Lombardi|lombardi
+Gregg Popovich|popovich|pop
+Steve Kerr|kerr
+Deion Sanders|coach prime|deion
+John Madden|madden
+Mike Tomlin|tomlin
+Pat Riley|riley
+Joe Gibbs|gibbs
+Sean McVay|mcvay
+Jim Harbaugh|harbaugh
+John Harbaugh
+Pete Carroll|carroll
+Dabo Swinney|dabo
+Kirby Smart
+Urban Meyer
+Pat Summitt|summitt
+Geno Auriemma|geno|auriemma
+Dawn Staley|staley
+John Wooden|wooden
+Bear Bryant|paul bryant|bryant
+Tom Landry|landry
+Don Shula|shula
+Mike Ditka|ditka
+Tony Dungy|dungy
+Bill Parcells|parcells
+Jimmy Johnson
+Bill Walsh|walsh
+Sean Payton|payton
+Kyle Shanahan|shanahan
+Dan Campbell
+Tony Bennett
+Frank Beamer|beamer
+Roy Williams
+Dean Smith
+John Calipari|calipari
+Rick Pitino|pitino
+Tom Izzo|izzo
+Bill Self
+Jay Wright
+Jim Boeheim|boeheim
+Bob Knight|bobby knight|knight
+Jim Valvano|jimmy v|valvano
+Dan Hurley|hurley
+Kim Mulkey|mulkey
+Doc Rivers
+Erik Spoelstra|spoelstra|spo
+Red Auerbach|auerbach
+Joe Torre|torre
+Tony La Russa|la russa|larussa
+Tommy Lasorda|lasorda
+Bobby Cox
+Dusty Baker
+Terry Francona|francona|tito
+Joe Maddon|maddon
+Dave Roberts
+Aaron Boone|boone
+Bruce Bochy|bochy
+Sir Alex Ferguson|alex ferguson|ferguson
+Pep Guardiola|guardiola|pep
+Jürgen Klopp|klopp|jurgen klopp
+José Mourinho|mourinho|jose mourinho
+Carlo Ancelotti|ancelotti
+Herb Brooks
+Scotty Bowman|bowman
+Barry Trotz|trotz
+Joe Paterno|paterno|joepa
+Bobby Bowden|bowden
+Steve Spurrier|spurrier
+Lou Holtz|holtz
+Knute Rockne|rockne
+Woody Hayes
+Bo Schembechler|schembechler
+Barry Switzer|switzer
+Tom Osborne
+Mack Brown
+Bob Stoops|stoops
+Lincoln Riley
+Ryan Day
+Marcus Freeman
+Brian Kelly
+Lane Kiffin|kiffin
+Mike Leach|leach
+Les Miles
+Ed Orgeron|coach o|orgeron
+Jim Tressel|tressel
+Steve Sarkisian|sarkisian|sark
+Kalen DeBoer|deboer
+Curt Cignetti|cignetti
+Jon Gruden|gruden
+Mike Shanahan
+Chuck Noll|noll
+Bill Cowher|cowher
+Marv Levy|levy
+Bud Grant
+George Halas|halas
+Paul Brown
+Hank Stram|stram
+Dick Vermeil|vermeil
+Mike Holmgren|holmgren
+Tom Coughlin|coughlin
+Rex Ryan
+Bruce Arians|arians
+Mike McCarthy
+Matt LaFleur|lafleur
+Nick Sirianni|sirianni
+Doug Pederson|pederson
+Mike Vrabel|vrabel
+Dan Quinn
+Ron Rivera|rivera
+Larry Brown
+Chuck Daly|daly
+Jerry Sloan|sloan
+Don Nelson
+Mike D'Antoni|dantoni
+Tyronn Lue|ty lue|lue
+Mark Jackson
+Billy Donovan
+Brad Stevens|stevens
+Joe Mazzulla|mazzulla
+Casey Stengel|stengel
+Sparky Anderson
+Billy Martin
+Earl Weaver|weaver
+Connie Mack
+Joel Quenneville|quenneville
+Mike Babcock|babcock
+Emma Hayes
+Jill Ellis
+Bruce Arena|arena
+Mauricio Pochettino|pochettino
+Arsène Wenger|wenger|arsene wenger
+Zinedine Zidane|zidane
+Diego Simeone|simeone
+Kara Lawson
+Muffet McGraw|mcgraw
+Tara VanDerveer|vanderveer
+C. Vivian Stringer|vivian stringer|stringer
+Bela Karolyi|karolyi
+Cus D'Amato|cus damato
+Freddie Roach
+""", ['Name a famous coach or manager (any sport, real people)'], SP)
+simple('cndisney', """
+Hannah Montana
+The Powerpuff Girls|powerpuff girls
+That's So Raven|thats so raven
+Kim Possible
+Lizzie McGuire
+The Suite Life of Zack & Cody|suite life of zack and cody|suite life|zack and cody|the suite life
+Phineas and Ferb
+Wizards of Waverly Place|wizards
+Dexter's Laboratory|dexters laboratory|dexters lab
+Scooby-Doo|scooby doo|scooby doo where are you
+Adventure Time
+Teen Titans|teen titans go
+Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
+Courage the Cowardly Dog|courage
+Johnny Bravo
+Even Stevens
+Recess
+The Proud Family|proud family
+Good Luck Charlie
+Jessie
+Regular Show
+Codename: Kids Next Door|kids next door|knd
+Gravity Falls
+Steven Universe
+Tom and Jerry
+Ben 10
+Samurai Jack
+The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
+Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
+DuckTales|duck tales
+Lilo & Stitch: The Series|lilo and stitch
+Shake It Up
+Austin & Ally|austin and ally
+Sonny with a Chance
+The Suite Life on Deck|suite life on deck
+Cory in the House
+Phil of the Future
+Dragon Ball Z|dbz|dragon ball
+The Amazing World of Gumball|gumball
+Cow and Chicken
+Chowder
+Total Drama Island|total drama
+We Bare Bears
+The Flintstones|flintstones
+The Jetsons|jetsons
+Looney Tunes
+Darkwing Duck
+Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers|chip and dale
+TaleSpin|tale spin
+Goof Troop
+Gargoyles
+Pepper Ann
+Smart Guy
+So Weird
+The Famous Jett Jackson|jett jackson
+Liv and Maddie
+Girl Meets World
+A.N.T. Farm|ant farm
+Dog with a Blog
+Bunk'd|bunkd
+Raven's Home|ravens home
+K.C. Undercover|kc undercover
+Andi Mack
+Kickin' It|kickin it
+Lab Rats
+Pair of Kings
+Zeke and Luther
+Big City Greens
+The Owl House|owl house
+Amphibia
+Star vs. the Forces of Evil|star vs the forces of evil
+Fish Hooks
+Kick Buttowski
+American Dragon: Jake Long|american dragon|jake long
+The Emperor's New School|emperors new school
+Brandy & Mr. Whiskers|brandy and mr whiskers
+Dave the Barbarian
+The Weekenders|weekenders
+Fillmore!|fillmore
+Lloyd in Space
+Teacher's Pet|teachers pet
+House of Mouse
+Timon & Pumbaa|timon and pumbaa
+Buzz Lightyear of Star Command
+Life with Derek
+Naturally, Sadie|naturally sadie
+Bug Juice
+The Marvelous Misadventures of Flapjack|flapjack
+I Am Weasel
+Sheep in the Big City
+Mike, Lu & Og|mike lu and og
+Time Squad
+Whatever Happened to... Robot Jones?|robot jones
+Megas XLR
+Camp Lazlo
+My Gym Partner's a Monkey|my gym partners a monkey
+Squirrel Boy
+Class of 3000
+Clarence
+Uncle Grandpa
+Over the Garden Wall
+Craig of the Creek
+Sailor Moon
+Naruto
+Yu-Gi-Oh!|yugioh
+Space Ghost Coast to Coast|space ghost
+2 Stupid Dogs|two stupid dogs
+The Replacements|replacements
+Wander Over Yonder
+Milo Murphy's Law|milo murphys law
+Jonas|jonas la
+I Didn't Do It|i didnt do it
+Stuck in the Middle
+Best Friends Whenever
+Crash & Bernstein|crash and bernstein
+Mighty Med
+In a Heartbeat
+The Jersey|jersey
+""", ['Name a Disney Channel or Cartoon Network show'], POP)
+simple('gum', """
+Trident
+Orbit
+Extra
+Tic Tac|tic tacs
+Altoids
+Mentos
+Juicy Fruit
+Big Red
+Doublemint
+Hubba Bubba
+Bubble Yum
+Dentyne|dentyne ice
+5 Gum|5|five gum
+Life Savers|lifesavers|wint o green
+Ice Breakers|icebreakers|ice cubes|ice breakers ice cubes
+Bubblicious
+Winterfresh
+Bazooka|bazooka joe
+Dubble Bubble|double bubble
+Big League Chew
+Eclipse
+Wrigley's Spearmint|wrigleys|spearmint|wrigleys spearmint
+Bubble Tape
+Fruit Stripe
+Stride
+Chiclets
+Certs
+Breath Savers
+Andes|andes mints
+Peppermint Patties|york|york peppermint patty
+Junior Mints
+Starlight mints|peppermints|starlight
+Freedent
+Razzles
+Halls
+Ricola
+Listerine strips|listerine pocketpaks|breath strips|listerine
+Pur|pur gum
+Glee Gum|glee
+Simply Gum
+Nicorette
+Bubbaloo
+Clorets
+Excel
+Airwaves
+Black Jack
+Beemans|beeman's
+Clove|clove gum
+Teaberry
+Gold Mine|gold mine gum
+Zebra Stripe
+Rain-Blo|rain blo
+Bub's Daddy|bubs daddy
+Super Bubble
+Canel's|canels
+Thin Mints
+Sen-Sen|sen sen
+Velamints
+Pez
+Smint
+Polo
+Fisherman's Friend|fishermans friend
+Extra Refreshers|refreshers
+Trident Layers
+Project 7
+Mastic|mastic gum
+""", ['Name a brand of gum or mints'], MIX)
+simple('carpart', """
+Engine|motor
+Tires|tire
+Steering wheel
+Brakes|brake
+Battery
+Transmission
+Windshield
+Headlights|headlight
+Doors|door
+Seats|seat
+Wheels|wheel|rims|rim
+Hood
+Trunk
+Radiator
+Muffler
+Bumper
+Seat belt|seatbelt|seat belts
+Windshield wipers|wipers|wiper blades
+Mirrors|mirror|side mirror|rearview mirror|rear view mirror
+Alternator
+Spark plugs|spark plug
+Gas tank|fuel tank
+Airbag|airbags
+Exhaust|exhaust pipe|tailpipe|exhaust system
+Axle|axles
+Catalytic converter
+Carburetor
+Clutch
+Gear shift|gearshift|shifter|stick shift
+Pedals|gas pedal|brake pedal|accelerator|pedal
+Dashboard|dash
+Horn
+Radio|stereo|speakers
+Air conditioning|ac|air conditioner|heater
+Tail lights|taillights|brake lights|tail light
+Turn signal|blinker|turn signals|blinkers
+Windows|window
+Suspension|shocks|struts|shock absorbers
+Fender
+Grille|grill
+Hubcap|hubcaps
+Glove box|glove compartment
+Speedometer|odometer|gauges
+Oil filter
+Air filter
+Fuel pump
+Timing belt|serpentine belt|fan belt|belt|timing chain
+Pistons|piston
+Starter
+Ignition|key|key fob
+Sunroof|moonroof
+Spoiler
+License plate
+Brake pads|rotors|calipers|brake rotors
+Fuel injector|fuel injectors
+Water pump
+Thermostat
+Power steering|power steering pump
+Fuse|fuses|fuse box
+Crankshaft
+Camshaft
+Driveshaft|drive shaft
+Differential
+Turbocharger|turbo|supercharger
+Head gasket|gasket
+Oil pan|dipstick
+Lug nuts|lug nut
+Spare tire|spare|jack
+Cup holder|cup holders
+Sun visor|visor
+Headrest
+Center console|console|armrest
+Backup camera|rear camera
+Floor mats|floor mat
+Emergency brake|parking brake|handbrake|e brake
+Cylinder|cylinders
+Valves|valve
+Flywheel
+Intake manifold|manifold|exhaust manifold
+CV joint|cv axle
+Tie rod|tie rods
+Ball joint|ball joints
+Control arm
+Sway bar
+Oxygen sensor|o2 sensor
+Computer (ECU)|ecu|computer
+Wiring harness|wires
+Hoses|radiator hose|hose
+Radiator fan|fan
+Antenna
+Roof rack
+Trailer hitch|hitch|tow hitch
+Mud flaps|mud flap
+Running boards
+Quarter panel
+Rocker panel
+Intercooler
+Chassis|frame
+""", ['Name a part of a car'], MIX)
