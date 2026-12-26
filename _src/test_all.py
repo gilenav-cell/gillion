@@ -1,3 +1,4 @@
+import os
 import json, sys, time
 from playwright.sync_api import sync_playwright
 r=json.load(open('/home/claude/gillion/rounds_built.json'))
@@ -12,7 +13,7 @@ def answer(pg, qi, tot, w=0):
 with sync_playwright() as pw:
     b=pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     played=0
-    for day in (0, 1, 2):
+    for day in [int(x) for x in os.environ.get('GDAYS', '0,1,2').split(',')]:
         pg=b.new_context(viewport={'width':390,'height':844}).new_page(); pg.add_init_script('window.GILLION_FAST = true; window.GILLION_DAY = %d;' % day)
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.goto('file:///home/claude/gillion/index.html')

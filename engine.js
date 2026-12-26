@@ -178,7 +178,8 @@
       }
       var r = rng(hash('order|' + mode + '|' + (d * data.perDay[mode] + j)));
       for (i = picks.length - 1; i > 0; i--) { var x = Math.floor(r() * (i + 1)); t = picks[i]; picks[i] = picks[x]; picks[x] = t; }
-      return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: s.turn, block: s.block, repeat: false };
+      var enc = data.encore && data.encore[mode], row0 = +slots[0].split(':')[1];        // rows that ask earlier subjects again with new numbers
+      return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: s.turn, block: s.block, repeat: !!(enc && row0 >= enc[0] && row0 < enc[1]) };
     }
 
     return { judge: judge, best: best, round: round, candidates: candidates };

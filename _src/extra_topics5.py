@@ -121,7 +121,7 @@ CLOSE_LANES = [
    'Name the planet with a diameter closest to 6,000 km (Earth is about 12,700 km)', 'Name the planet whose trip around the Sun takes closest to 2 Earth years',
    'Name the planet that sits closest to 10 times as far from the Sun as Earth does', 'Name the planet with a diameter closest to 50,000 km (Earth is about 12,700 km)',
    'Name the planet whose trip around the Sun takes closest to 100 Earth years', 'Name the planet that sits closest to half as far from the Sun as Earth does'],
-  ['Name a flat shape with closest to 7 sides']],
+  fam('Name a flat shape with closest to', ['Name a flat shape with closest to 7 sides'])],
  # pop culture and games
  [fam('Name a game with a number of pieces'), fam('Name a famous movie with a running time'), fam('Name a well-known song with a number in its title'),
   fam('Name a classic Monopoly property', ['Name a classic Monopoly property with a price closest to $230', 'Name a classic Monopoly property with a price closest to $130',
@@ -141,11 +141,25 @@ CLOSE_LANES = [
  [fam('Name a pepper or hot sauce'), fam('Name a drink container or cup size'), fam('Name a scoring play in any sport'), fam('Name something in American government'),
   fam('Name the Greek letter that comes closest'), fam('Name something with a well-known temperature')],
 ]
+# 26 Dec, on request: every Closest question that exists was opened the same day. Rows 6 to 11 ask the earlier subjects
+# again with a different number (each lane shifted along, so the rounds are new mixes). ENCORE tells the game which rows
+# these are, so it can say so. Brand-new subjects never go here: they get rounds of their own after these rows.
+def _again(item):
+    qs_ = [item] if isinstance(item, str) else list(item)
+    assert len(qs_) >= 2, qs_
+    return qs_[1:] + qs_[:1]
+_FRESH = {}   # (lane, encore row) -> a subject with its own list of answers; none now, fresh subjects get rounds of their own
+_BASE = [list(l) for l in CLOSE_LANES]
+for _li, _lane in enumerate(_BASE):
+    for _r in range(6):
+        CLOSE_LANES[_li].append(_FRESH.get((_li, _r)) or _again(_lane[(_r + _li) % 6]))
+ENCORE = {'c': [6, 12]}
 LANES = {'r': [[slot('r', q) for q in lane] for lane in RARE_LANES], 'c': [[slot('c', q) for q in lane] for lane in CLOSE_LANES]}
 PER_DAY = {'r': 9, 'c': 3}
 # A day's block of rounds is PER_DAY long unless SIZES says otherwise (blocks in order; only list the ones that differ).
 # 26 Dec: the three Closest rounds first held for 27 Dec were opened up on the day, so the first Closest block is six rounds.
-SIZES = {'c': [6]}
+# Later on 26 Dec everything that existed was opened for the day: all 27 Rare rounds and all 12 Closest rounds.
+SIZES = {'r': [27], 'c': [12]}
 # BORN[mode][b] = the day (0 = 26 Dec) block b is first played. Default: block b on day b. A block added later must be
 # given a day after the one it goes live on, or it would replace the set people are already playing that day.
 BORN = {}
@@ -158,6 +172,9 @@ _seenq, _owner = set(), {}
 for _m in 'rc':
     for _li, _lane in enumerate(LANES[_m]):
         for _si, _sl in enumerate(_lane):
+            if _m == 'c' and ENCORE['c'][0] <= _si < ENCORE['c'][1] and (_li, _si - ENCORE['c'][0]) not in _FRESH:
+                assert len(_sl) >= 2 and any(sorted(_sl) == sorted(_b) for _b in _lane[:ENCORE['c'][0]]), 'encore slot is not an earlier subject'
+                continue
             for _pi in _sl:
                 assert _pi not in _seenq, 'question in two slots: ' + PROMPTS[_pi]['q']
                 _seenq.add(_pi)

@@ -9,9 +9,17 @@ const ok = (c, msg) => { checks++; if (!c) fails.push(msg); };
 const typo = s => { if (s.length < 6) return s; const i = 2 + (s.length * 7) % (s.length - 3); const k = s.length % 3;
   return k === 0 ? s.slice(0, i) + s.slice(i + 1) : k === 1 ? s.slice(0, i) + s[i] + s.slice(i) : s.slice(0, i) + s[i + 1] + s[i] + s.slice(i + 2); };
 const seen = new Set(), dsOwner = {};
+// An encore slot asks an earlier subject of its lane again, starting from a different question.
+function isEncore(m, lane, slot, si) {
+  const e = (D.encore || {})[m]; if (!e || si < e[0] || si >= e[1]) return false;
+  const base = lane.slice(0, e[0]).find(b => b.length === slot.length && b.every(x => slot.includes(x)));
+  if (!base) return false;
+  ok(slot.length >= 2 && slot.every((x, i) => x !== base[i]), 'encore slot can ask the same question as its subject on the same day');
+  return true;
+}
 for (const m of ['r', 'c']) {
   ok(D.lanes[m].length === 8, m + ' lanes');
-  D.lanes[m].forEach((lane, li) => lane.forEach((slot, si) => slot.forEach(pi => {
+  D.lanes[m].forEach((lane, li) => lane.forEach((slot, si) => (isEncore(m, lane, slot, si) ? [] : slot).forEach(pi => {
     ok(!seen.has(pi), 'question in two slots: ' + D.prompts[pi].q); seen.add(pi);
     const p = D.prompts[pi], ents = D.ds[p.ds], tag = m + li + ':' + si;
     ok(!dsOwner[p.ds] || dsOwner[p.ds] === tag, 'answer list in two slots: ' + p.ds); dsOwner[p.ds] = tag;

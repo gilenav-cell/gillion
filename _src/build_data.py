@@ -1696,6 +1696,7 @@ for _f in 'abcd':
     exec(open('extra_topics10%s.py' % _f).read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
+exec(open('extra_topics11.py').read())
 exec(open('extra_topics5.py').read())
 # Keep only what the bank uses, then renumber.
 _used = sorted({pi for m in 'rc' for lane in LANES[m] for sl in lane for pi in sl})
@@ -1724,6 +1725,7 @@ for m in 'rc':
     BLOCKS[m] = sz
     assert all(x < y for x, y in zip(BORN.get(m, []), BORN.get(m, [])[1:])) and len(BORN.get(m, [])) <= len(sz), ('bad BORN', m)
 if SIZES: out['sizes'] = SIZES
+if ENCORE: out['encore'] = ENCORE
 if BORN: out['born'] = BORN
 print('blocks (rounds per block):', BLOCKS, file=sys.stderr)
 js = 'window.GILLION_DATA = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'

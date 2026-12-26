@@ -362,9 +362,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=14"></script>
-<script src="engine.js?v=14"></script>
-<script src="scene.js?v=14"></script>
+<script src="data.js?v=15"></script>
+<script src="engine.js?v=15"></script>
+<script src="scene.js?v=15"></script>
 <script>
 (function () {
   'use strict';
@@ -376,7 +376,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 14, updAsked = 0;
+  var BUILD = 15, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -566,7 +566,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     $('round-next').disabled = S.round >= info.count;
     $('start-num').textContent = S.round;
     $('round-prev').disabled = S.round <= 1;
-    $('round-note').textContent = dayLabel(DAY) + ' set \u00b7 round ' + S.round + ' of ' + info.count + ' \u00b7 new set every day';
+    $('round-note').textContent = dayLabel(DAY) + ' set \u00b7 round ' + S.round + ' of ' + info.count + (info.repeat ? ' \u00b7 earlier subjects, new numbers' : ' \u00b7 new set every day');
     var p = S.played[roundKey()];
     $('played').hidden = p == null;
     if (p != null) $('played').textContent = 'You already played this one and scored ' + p + '.';
