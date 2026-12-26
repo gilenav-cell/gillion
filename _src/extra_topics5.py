@@ -174,7 +174,9 @@ _NEWR = [
  ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
   'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'], ['Name a character from Family Guy', 'Name a kind of pie (sweet or savory)', 'Name a city or town in Florida', 'Name an NBA player (past or present)',
   'Name a yoga pose or a common stretch', 'Name a Walt Disney Animation movie (Pixar does not count)', 'Name an energy drink, sports drink or bottled water brand',
-  "Name an animal you'd see at a zoo"],
+  "Name an animal you'd see at a zoo"], ['Name a Batman villain', 'Name a kind of doughnut or breakfast pastry', 'Name a famous museum (anywhere in the world)',
+  'Name a world leader, past or present, who was not American', 'Name a track and field event', 'Name a James Bond movie',
+  'Name a brand of tools or home appliances', 'Name a hobby'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

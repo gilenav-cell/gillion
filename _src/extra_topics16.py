@@ -1,0 +1,733 @@
+# Batch 16 (26 Dec): Rare round 30. Lists run from the most obvious answer to the rarest.
+simple('batvillain', """
+The Joker|joker
+The Penguin|penguin|oswald cobblepot
+The Riddler|riddler|edward nygma
+Catwoman|selina kyle
+Harley Quinn|harley
+Bane
+Two-Face|two face|harvey dent
+Mr. Freeze|mister freeze|freeze
+Poison Ivy|ivy
+Scarecrow|the scarecrow|jonathan crane
+Ra's al Ghul|ras al ghul|ras
+Killer Croc|croc
+Talia al Ghul|talia
+Clayface
+Mad Hatter|the mad hatter
+Man-Bat|man bat
+Deathstroke|slade
+Black Mask
+Hugo Strange|professor hugo strange
+Carmine Falcone|falcone
+Victor Zsasz|zsasz
+Hush
+Court of Owls|the court of owls|talon
+Red Hood
+Firefly
+Ventriloquist|scarface|the ventriloquist
+Killer Moth
+Calendar Man
+Egghead
+King Tut
+Bookworm
+Joe Chill
+Sal Maroni|maroni
+Solomon Grundy|grundy
+Deadshot
+Professor Pyg|pyg
+Anarky
+Max Shreck
+Phantasm
+Azrael
+Tweedledum and Tweedledee|tweedledum|tweedledee
+Maxie Zeus
+Clock King
+Condiment King
+Kite Man
+Crazy Quilt
+Polka-Dot Man|polka dot man
+Ratcatcher
+KGBeast|kg beast
+Lady Shiva|shiva
+Owlman
+Orca
+Rupert Thorne
+Tony Zucco|zucco
+Roland Daggett
+Baby Doll
+Lock-Up|lock up
+Mr. Bloom
+Nocturna
+The Mutant Leader|mutant leader
+""", ['Name a Batman villain'], POP)
+simple('pastry', """
+Glazed doughnut|glazed|glazed donut
+Croissant
+Chocolate doughnut|chocolate|chocolate frosted|chocolate glazed|chocolate donut
+Jelly doughnut|jelly|jelly filled|jelly donut
+Boston cream|boston kreme|boston creme
+Cinnamon roll|cinnamon bun|cinnabon
+Danish|cheese danish
+Muffin|blueberry muffin
+Sprinkles doughnut|sprinkle|sprinkles|sprinkled donut
+Powdered doughnut|powdered|powdered sugar
+Old-fashioned|old fashioned|cake doughnut|cake donut|plain
+Bagel
+Apple fritter|fritter
+Doughnut holes|munchkins|donut holes|timbits
+Scone
+Bear claw
+Maple bar|maple|maple long john|maple bacon
+Cruller|french cruller
+Éclair|eclair
+Long John
+Cinnamon sugar doughnut|cinnamon sugar|cinnamon donut
+Strawberry frosted|strawberry
+Pop-Tart|pop tart|toaster pastry
+Turnover|apple turnover
+Beignet
+Coffee cake
+Churro
+Cream-filled doughnut|cream filled|bavarian cream|custard filled
+Blueberry doughnut|blueberry cake|blueberry
+Toaster Strudel|strudel
+Pain au chocolat|chocolate croissant
+Sticky bun|pecan roll
+Cronut
+Kolache
+Honey bun
+Biscuit
+Banana bread
+Vanilla frosted|vanilla
+Coconut doughnut|coconut
+Sour cream doughnut|sour cream
+Apple cider doughnut|cider donut|apple cider
+Lemon-filled doughnut|lemon filled|lemon
+Twist|cinnamon twist
+Elephant ear|palmier
+Zeppole
+Paczki
+Funnel cake
+Monkey bread
+Almond croissant
+Kouign-amann|kouign amann
+Cannoli
+Morning bun
+Crumb cake|crumb donut
+Red velvet doughnut|red velvet
+Pumpkin doughnut|pumpkin|pumpkin spice
+Tiger tail
+Persian
+Malasada
+Sopapilla
+Fastnacht
+Rugelach
+Brioche
+Popover
+Buttermilk bar
+Raspberry-filled doughnut|raspberry filled|raspberry
+Mochi doughnut|mochi donut
+Peanut doughnut|peanut
+Toasted coconut
+Chocolate long john
+Dutchie
+Baklava
+Cream puff|profiterole
+Concha|pan dulce
+English muffin
+""", ['Name a kind of doughnut or breakfast pastry'], FOOD)
+simple('museum', """
+The Louvre|louvre
+The Smithsonian|smithsonian
+The Metropolitan Museum of Art|the met|met|metropolitan museum
+National Air and Space Museum|air and space|air and space museum
+Museum of Natural History (New York)|american museum of natural history|natural history museum|museum of natural history
+Museum of Modern Art|moma
+The British Museum|british museum
+The Guggenheim|guggenheim
+Holocaust Museum|us holocaust memorial museum|holocaust memorial museum
+Vatican Museums|vatican museum|vatican|sistine chapel
+Art Institute of Chicago|art institute
+The Field Museum|field museum
+Smithsonian Natural History Museum|national museum of natural history
+National Museum of African American History and Culture|african american history museum|african american museum|nmaahc
+Virginia Museum of Fine Arts|vmfa
+Science Museum of Virginia|science museum
+National Gallery of Art|national gallery
+The Getty|getty|getty center|getty museum
+9/11 Memorial & Museum|9 11 museum|911 museum|september 11 museum
+Rock and Roll Hall of Fame|rock hall|rock and roll hall of fame and museum
+Baseball Hall of Fame|cooperstown|national baseball hall of fame
+Madame Tussauds|wax museum|madame tussauds wax museum
+Ripley's Believe It or Not|ripleys
+Museum of Science and Industry (Chicago)|museum of science and industry
+The Uffizi|uffizi|uffizi gallery
+The Prado|prado
+Van Gogh Museum|van gogh
+Anne Frank House|anne frank museum|anne frank
+Tate Modern|tate
+Musée d'Orsay|musee dorsay|orsay|dorsay
+American History Museum|national museum of american history|museum of american history
+The Franklin Institute|franklin institute
+Philadelphia Museum of Art|philadelphia art museum|rocky steps
+The Whitney|whitney
+The Intrepid|intrepid|intrepid museum
+International Spy Museum|spy museum
+The Mob Museum|mob museum
+Museum of Ice Cream
+Children's Museum of Richmond|childrens museum|childrens museum of richmond
+The Valentine|valentine museum
+American Civil War Museum|civil war museum|museum of the confederacy|tredegar
+Edgar Allan Poe Museum|poe museum
+The Hermitage|hermitage
+Rijksmuseum
+Acropolis Museum
+Natural History Museum (London)|natural history museum london
+Victoria and Albert Museum|v and a|victoria and albert
+The Broad|broad
+LACMA|los angeles county museum of art
+Academy Museum of Motion Pictures|academy museum
+Museum of Fine Arts, Boston|mfa|museum of fine arts
+Museum of Science (Boston)|museum of science|boston museum of science
+Exploratorium
+de Young Museum|de young
+SFMOMA|san francisco museum of modern art
+California Academy of Sciences|academy of sciences
+National WWII Museum|world war 2 museum|wwii museum|world war ii museum
+National Museum of the Marine Corps|marine corps museum
+Udvar-Hazy Center|udvar hazy
+Hirshhorn Museum|hirshhorn
+National Portrait Gallery|portrait gallery
+Museum of the Bible|bible museum
+National Archives|archives
+Newseum
+Pro Football Hall of Fame|football hall of fame|canton
+Basketball Hall of Fame|naismith hall of fame
+Country Music Hall of Fame
+Graceland
+The Henry Ford|henry ford museum|greenfield village
+Kennedy Space Center|kennedy space center visitor complex
+Space Center Houston
+Mütter Museum|mutter museum
+Museum of the American Revolution|american revolution museum
+The Alamo|alamo
+Colonial Williamsburg|williamsburg
+Jamestown Settlement|jamestown
+Monticello
+Mount Vernon
+Mariners' Museum|mariners museum
+Chrysler Museum of Art|chrysler museum
+Nauticus
+Virginia Aquarium
+Virginia Museum of History & Culture|virginia historical society|virginia museum of history and culture
+Institute for Contemporary Art (VCU)|ica|vcu ica
+National Civil Rights Museum|civil rights museum|lorraine motel
+World of Coca-Cola|world of coke|coca cola museum
+High Museum of Art|high museum
+The Dalí Museum|dali museum|dali
+The Strong National Museum of Play|museum of play|strong museum
+Corning Museum of Glass|corning
+Crystal Bridges
+The Barnes Foundation|barnes
+The Frick|frick|frick collection
+The Cloisters|cloisters
+Brooklyn Museum
+Tenement Museum
+Museum of Sex
+Museum of Illusions
+Ellis Island|ellis island museum
+Shedd Aquarium
+Georgia Aquarium
+Griffith Observatory
+Petersen Automotive Museum|petersen
+La Brea Tar Pits|tar pits
+Royal Ontario Museum|rom
+Pergamon Museum|pergamon
+Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
+Topkapi Palace|topkapi
+National Museum of Anthropology (Mexico City)|museum of anthropology
+Palace of Versailles|versailles
+Centre Pompidou|pompidou
+Reina Sofía|reina sofia
+Guggenheim Bilbao|bilbao
+Auschwitz-Birkenau Memorial and Museum|auschwitz
+Yad Vashem
+Israel Museum
+""", ['Name a famous museum (anywhere in the world)'], MIX)
+simple('worldleader', """
+Adolf Hitler|hitler
+Winston Churchill|churchill
+Vladimir Putin|putin
+Queen Elizabeth II|queen elizabeth|elizabeth ii|the queen
+Napoleon Bonaparte|napoleon
+Joseph Stalin|stalin
+Nelson Mandela|mandela
+Mahatma Gandhi|gandhi
+Kim Jong Un|kim jong-un
+Justin Trudeau|trudeau
+Volodymyr Zelensky|zelensky|zelenskyy
+Xi Jinping|xi
+Fidel Castro|castro
+Julius Caesar|caesar
+Margaret Thatcher|thatcher
+Benjamin Netanyahu|netanyahu|bibi
+Angela Merkel|merkel
+Emmanuel Macron|macron
+Mao Zedong|mao|chairman mao|mao tse tung
+Benito Mussolini|mussolini
+Saddam Hussein|saddam
+King Charles III|king charles|charles iii|prince charles
+Cleopatra
+Genghis Khan
+Alexander the Great|alexander
+Queen Victoria|victoria
+Henry VIII|henry the eighth|king henry viii|henry 8
+Boris Johnson
+Tony Blair|blair
+Mikhail Gorbachev|gorbachev
+Kim Jong Il
+Muammar Gaddafi|gaddafi|qaddafi
+Vladimir Lenin|lenin
+Narendra Modi|modi
+Pope Francis|the pope|pope
+King George III|george iii|king george
+Keir Starmer|starmer
+Mark Carney|carney
+Javier Milei|milei
+Claudia Sheinbaum|sheinbaum
+Bashar al-Assad|assad
+Ayatollah Khamenei|khamenei|ayatollah
+Recep Tayyip Erdogan|erdogan
+Jair Bolsonaro|bolsonaro
+Hugo Chávez|chavez
+Nicolás Maduro|maduro
+Rishi Sunak|sunak
+Theresa May
+David Cameron|cameron
+Liz Truss|truss
+Giorgia Meloni|meloni
+Olaf Scholz|scholz
+Friedrich Merz|merz
+Viktor Orbán|orban
+Shinzo Abe|abe
+Jacinda Ardern|ardern
+Kim Il Sung
+Ho Chi Minh
+Pol Pot
+Idi Amin
+Robert Mugabe|mugabe
+Emperor Hirohito|hirohito
+Kaiser Wilhelm II|kaiser wilhelm|wilhelm ii
+Tsar Nicholas II|nicholas ii|czar nicholas
+Catherine the Great
+Peter the Great
+Ivan the Terrible
+Louis XIV|louis 14|sun king|king louis xiv
+Louis XVI|louis 16|king louis xvi
+Marie Antoinette
+Charlemagne
+William the Conqueror
+Richard the Lionheart|richard i
+Queen Elizabeth I|elizabeth i
+Mary, Queen of Scots|mary queen of scots
+King Tut|tutankhamun|tutankhamen
+Ramses II|ramses|ramesses
+Augustus|augustus caesar|octavian
+Nero
+Caligula
+Marcus Aurelius
+Constantine
+Attila the Hun|attila
+Kublai Khan
+Suleiman the Magnificent|suleiman
+Montezuma|moctezuma
+Simón Bolívar|bolivar
+Charles de Gaulle|de gaulle
+Otto von Bismarck|bismarck
+Neville Chamberlain|chamberlain
+Francisco Franco|franco
+Nikita Khrushchev|khrushchev
+Leonid Brezhnev|brezhnev
+Boris Yeltsin|yeltsin
+Deng Xiaoping|deng
+Chiang Kai-shek|chiang kai shek
+Indira Gandhi
+Jawaharlal Nehru|nehru
+Golda Meir
+David Ben-Gurion|ben gurion
+Yitzhak Rabin|rabin
+Yasser Arafat|arafat
+Anwar Sadat|sadat
+Hosni Mubarak|mubarak
+Ayatollah Khomeini|khomeini
+Shah of Iran|the shah|mohammad reza pahlavi
+King Salman|salman
+Mohammed bin Salman|mbs
+Augusto Pinochet|pinochet
+Juan Perón|peron
+Raúl Castro|raul castro
+Manuel Noriega|noriega
+Pierre Trudeau
+Stephen Harper|harper
+Vicente Fox
+Andrés Manuel López Obrador|amlo|lopez obrador
+Luiz Inácio Lula da Silva|lula
+Nicolas Sarkozy|sarkozy
+Silvio Berlusconi|berlusconi
+Slobodan Milosevic|milosevic
+Lech Walesa|walesa
+Vaclav Havel|havel
+Alexander Lukashenko|lukashenko
+Dmitry Medvedev|medvedev
+Hamid Karzai|karzai
+Benazir Bhutto|bhutto
+Aung San Suu Kyi
+Rodrigo Duterte|duterte
+Ferdinand Marcos|marcos
+Sukarno
+Lee Kuan Yew
+Haile Selassie
+F. W. de Klerk|de klerk
+Paul Kagame|kagame
+Muhammadu Buhari|buhari
+Dalai Lama|the dalai lama
+Pope John Paul II|john paul ii
+Pope Leo XIV|pope leo
+Anthony Albanese|albanese
+Scott Morrison
+John Howard
+Gordon Brown
+John Major
+Clement Attlee|attlee
+Benjamin Disraeli|disraeli
+Oliver Cromwell|cromwell
+Mustafa Kemal Atatürk|ataturk
+Sun Yat-sen|sun yat sen
+Emperor Akihito|akihito
+Emperor Naruhito|naruhito
+Hideki Tojo|tojo
+Yoon Suk Yeol
+Moon Jae-in
+Nayib Bukele|bukele
+""", ['Name a world leader, past or present, who was not American'], MIX)
+simple('trackfield', """
+100 meters|100m|100 meter dash|100m dash|100 dash|100 yard dash|100|100 meter|100 metre|sprint
+Marathon
+High jump
+Long jump
+Pole vault
+Hurdles (100 or 110 meters)|hurdles|110 hurdles|100 hurdles|110m hurdles|100m hurdles|110 meter hurdles|100 meter hurdles|high hurdles
+Shot put|shotput
+Relay (4x100)|relay|4x100|4x100 relay|4 by 100|400 meter relay|4x1
+Discus|discus throw
+Javelin|javelin throw
+200 meters|200m|200 meter dash|200m dash|200|200 meter
+400 meters|400m|400 meter dash|400m dash|400|400 meter|quarter mile
+Mile|mile run|the mile|1600 meters|1600m|1600
+800 meters|800m|800|800 meter|half mile
+Triple jump|hop skip and jump
+4x400 relay|4x400|4 by 400|mile relay|1600 meter relay|4x4
+1500 meters|1500m|1500|1500 meter|metric mile
+Decathlon
+Hammer throw|hammer
+5,000 meters|5000m|5000|5k|5000 meters|5000 meter
+10,000 meters|10000m|10000|10k|10000 meters|10000 meter
+Steeplechase|3000 meter steeplechase|3000m steeplechase
+Heptathlon
+400-meter hurdles|400 hurdles|400m hurdles|400 meter hurdles|intermediate hurdles|300 hurdles|300 meter hurdles
+Race walk|race walking|20k walk|speed walking|20 km walk
+Half marathon
+Cross country
+3,200 meters (two mile)|two mile|2 mile|3200|3200m|3200 meters|3000 meters|3000m|3000
+60 meters|60m|60 meter dash|55 meters|55m|55 meter dash|60|55
+4x800 relay|4x800|4 by 800|two mile relay
+Pentathlon
+Mixed 4x400 relay|mixed relay|mixed 4x400
+Distance medley relay|dmr|distance medley
+Sprint medley relay|sprint medley|medley relay
+60-meter hurdles|60 hurdles|60m hurdles|55 hurdles|55 meter hurdles
+Shuttle hurdle relay|shuttle hurdles
+Weight throw
+Standing long jump|standing broad jump|broad jump
+Ultramarathon|ultra marathon|50k|100 mile
+Tug of war
+35 km race walk|50k walk|50 km walk|35k walk
+4x200 relay|4x200|4 by 200|800 meter relay
+300 meters|300m|300
+600 meters|600m|600
+1,000 meters|1000m|1000|1000 meters
+Marathon race walk relay|mixed walk relay
+Softball throw
+Wheelchair racing|wheelchair race
+""", ['Name a track and field event'], SP)
+simple('bondfilm', """
+Skyfall
+Casino Royale
+Goldfinger
+GoldenEye|golden eye
+No Time to Die
+Spectre
+Dr. No|doctor no
+Quantum of Solace
+Die Another Day
+From Russia with Love
+Tomorrow Never Dies
+The World Is Not Enough|world is not enough
+Thunderball
+Diamonds Are Forever
+Live and Let Die
+Moonraker
+The Spy Who Loved Me|spy who loved me
+You Only Live Twice
+Octopussy
+For Your Eyes Only
+A View to a Kill|view to a kill
+The Man with the Golden Gun|man with the golden gun
+Licence to Kill|license to kill
+The Living Daylights|living daylights
+On Her Majesty's Secret Service|on her majestys secret service
+Never Say Never Again
+""", ['Name a James Bond movie'], POP)
+simple('toolbrand', """
+DeWalt
+Craftsman
+Milwaukee
+Whirlpool
+Black+Decker|black and decker|black decker
+Ryobi
+GE|general electric
+Maytag
+Makita
+Samsung
+KitchenAid|kitchen aid
+LG
+Stanley
+Bosch
+Kobalt
+Dyson
+John Deere|deere
+Husky
+Frigidaire
+Kenmore
+Ridgid
+Snap-on|snap on
+Shark
+Stihl
+Dremel
+Husqvarna
+Toro
+Ninja
+Hoover
+Weber
+Cuisinart
+Keurig
+Bissell
+Honda
+Roomba|irobot
+Traeger
+Vitamix
+Instant Pot|instapot
+Hamilton Beach
+Skil
+Porter-Cable|porter cable
+Hart
+EGO
+Greenworks
+Cub Cadet
+Troy-Bilt|troy bilt
+Kubota
+Echo
+Blackstone
+Breville
+Oster
+Mr. Coffee|mister coffee
+Crock-Pot|crock pot|crockpot
+Sunbeam
+Hilti
+Festool
+Klein Tools|klein
+Channellock
+Irwin
+Estwing
+Werner
+Hercules
+Bauer
+Worx
+Sun Joe
+Amana
+Hotpoint
+Electrolux
+Speed Queen
+Sub-Zero|sub zero
+Viking
+Wolf
+Thermador
+Miele
+Kirby
+Oreck
+Eureka
+Dirt Devil
+Black Max
+Metabo
+Hitachi
+Delta
+Jet
+Lincoln Electric|lincoln
+Knipex
+Leatherman
+Vise-Grip|vise grip|vice grip
+Fiskars
+Generac
+Briggs & Stratton|briggs and stratton
+Champion
+Predator
+Pittsburgh
+Mac Tools|mac
+Matco
+Proto
+Wera
+Gearwrench
+Nespresso
+SodaStream
+George Foreman|foreman grill
+NutriBullet|nutribullet|magic bullet
+Rival
+Haier
+Insignia
+Big Green Egg|green egg
+Char-Broil|char broil
+Pit Boss
+""", ['Name a brand of tools or home appliances'], MIX)
+simple('hobby', """
+Reading|read|books|reading books|book club
+Fishing|fish|go fishing
+Golf|golfing|playing golf
+Gardening|garden|garden work|growing vegetables|vegetable garden
+Video games|gaming|video gaming|playing video games|play video games|xbox|playstation|videogames
+Cooking|cook
+Painting|paint|watercolor|art
+Knitting|knit
+Playing sports (basketball, soccer, softball)|sports|playing sports|basketball|playing basketball|soccer|playing soccer|softball|baseball|football|volleyball|rec league|watching sports
+Hunting|hunt|deer hunting
+Running|jogging|run|jog
+Photography|taking pictures|taking photos|photos
+Baking|bake
+Hiking|hike|backpacking
+Woodworking|carpentry|wood working
+Working out|lifting|gym|weightlifting|exercise|working out at the gym|lifting weights|weight lifting|going to the gym|exercising|fitness|bodybuilding
+Drawing|sketching|draw|doodling
+Walking|walks|going for walks|walk|walking the dog
+Sewing|sew
+Camping|camp
+Collecting (stamps, coins, cards)|collecting|stamp collecting|coin collecting|card collecting|collecting cards|collecting stamps|collecting coins|stamps|coins
+Biking|cycling|bike riding|mountain biking|bike|riding bikes|bicycling
+Playing an instrument|music|guitar|playing guitar|piano|playing piano|playing music|drums|playing drums|violin|instrument|playing instruments|band
+Yoga|doing yoga
+Crocheting|crochet
+Traveling|travel|travelling
+Listening to music|concerts|going to concerts
+Puzzles|jigsaw puzzles|jigsaw|puzzle|doing puzzles
+Dancing|dance|ballroom dancing|line dancing|salsa
+Writing|journaling|blogging|write|poetry|creative writing
+Swimming|swim
+Bird watching|birding|birdwatching|bird watch|birds
+Scrapbooking
+Singing|karaoke|sing|choir
+Pottery|ceramics|throwing pottery
+Chess|playing chess
+Skiing|snowboarding|ski|snow skiing
+Surfing|surf
+Board games|board gaming|playing board games|boardgames
+Eating out|trying new restaurants|restaurants|foodie|eating
+Bowling|bowl
+Pickleball|pickle ball
+Tennis|playing tennis
+Rock climbing|climbing|bouldering|rock climb
+Working on cars|car restoration|cars|restoring cars|fixing cars|mechanic work|car shows
+Model building|model trains|model cars|model airplanes|models
+Quilting
+Crafting|crafts|diy|arts and crafts|cricut|home improvement|diy projects
+Watching TV or movies|watching tv|movies|watching movies|tv|netflix|binge watching|going to the movies|film
+Shopping|thrifting|antiquing|shop
+Home brewing|brewing beer|homebrewing
+Wine tasting|wine|drinking wine|drinking|wineries|breweries
+Poker|cards|playing cards|card games|playing poker|bridge
+Fantasy football|fantasy sports|fantasy
+Jiu-jitsu|martial arts|bjj|karate|jiu jitsu|jujitsu|boxing|mma|taekwondo|judo
+Boating|sailing|boat|sail
+Kayaking|canoeing|paddleboarding|kayak|canoe
+Horseback riding|horses|riding horses|equestrian
+Social media|scrolling|tiktok|instagram
+Podcasting
+Coding|programming
+Sleeping|napping|naps
+Genealogy|family history
+Metal detecting
+Geocaching
+Stargazing|astronomy
+Calligraphy
+Origami
+Embroidery|cross stitch|needlepoint
+Jewelry making|beading
+Candle making
+Soap making
+Beekeeping
+LEGO|legos|lego building|building legos
+Dungeons & Dragons|d and d|dnd|tabletop rpg
+Magic tricks|magic
+Juggling
+Crossword puzzles|crosswords|sudoku|wordle
+Skateboarding|skating|skate
+Scuba diving|snorkeling|diving|scuba
+Skydiving
+Archery
+Shooting|target shooting|guns|going to the range|shooting guns|skeet shooting
+Fly fishing
+Whittling|wood carving
+Leatherworking
+Blacksmithing
+Glassblowing
+Foraging|mushroom hunting
+Canning|pickling
+Grilling|smoking meat|barbecue|bbq|grill|smoking meats
+Mixology|bartending|making cocktails
+Coffee roasting
+Sourdough|bread making|baking bread
+Houseplants|plants|house plants
+Aquariums|fish keeping|fish tank
+Dog training|dog shows
+Volunteering|volunteer
+Couponing
+Investing|day trading|stocks
+Flipping furniture|furniture restoration|refinishing furniture
+Flying drones|drones
+RC cars|remote control cars
+Ham radio|amateur radio
+Trainspotting|train spotting
+Cosplay
+Improv|acting|community theater|theater
+Stand-up comedy|comedy
+DJing|djing
+Vinyl collecting|record collecting|collecting records
+Sneaker collecting|sneakers
+Comic books|comic collecting|comics
+Sports cards|trading cards|baseball cards|pokemon cards
+Tattooing
+Makeup|nail art
+Roller skating|rollerblading|roller blading
+Ice skating|figure skating|hockey|playing hockey
+Ultimate Frisbee|disc golf|frisbee golf
+Cornhole
+Darts
+Pool|billiards
+Triathlons|marathons
+CrossFit
+Pilates
+Meditation|meditating
+Motorcycles|motorcycling|dirt biking|riding motorcycles|motorcycle riding|dirt bikes
+Off-roading|four wheeling|atv
+Tailgating
+Bar trivia|trivia
+Escape rooms
+""", ['Name a hobby'], MIX)
