@@ -93,6 +93,12 @@
 - Closest ideas still unused: famous paintings by year (list drafted in my head only), NBA career points (retired players), animal
   litter sizes, US city snowfall, NASCAR/F1 car numbers, TV episode counts, celebrity marriages. Avoid more "what year" subjects for now.
 
+## 1:45pm 26 Dec: build 33
+- Rare round 32 live (extra_topics23.py): peanuts, cake, africa ("Name an African country" - the text "Name a country in Africa"
+  already belongs to an old prompt on the shared country list, do not reuse it), scotus, racer, western, soapbrand, hat.
+- Rare ideas still unused: city in Texas (space these out), MLB player, college or university, famous paintings, newspapers,
+  South Park characters, video game characters, kinds of tea, Founding Fathers, toy brands, jobs/professions, famous Michaels.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

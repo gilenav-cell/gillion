@@ -204,7 +204,9 @@ _NEWR = [
   'Name a world leader, past or present, who was not American', 'Name a track and field event', 'Name a James Bond movie',
   'Name a brand of tools or home appliances', 'Name a hobby'], ['Name a character from Modern Family', 'Name an appetizer or bar snack', 'Name a city or town in California', 'Name a US vice president (past or present)',
   'Name a penalty, foul or violation in any sport', 'Name a movie with a number in its title (sequel numbers like "Part 2" do not count)',
-  'Name a car rental, ride or delivery company', 'Name a household chore'],
+  'Name a car rental, ride or delivery company', 'Name a household chore'], ['Name a character from Peanuts (Charlie Brown)', 'Name a kind of cake', 'Name an African country', 'Name a US Supreme Court justice (past or present)',
+  'Name a NASCAR, IndyCar or Formula 1 driver (past or present)', 'Name a Western (movie or TV show)', 'Name a brand of soap, shampoo or deodorant',
+  'Name a kind of hat or headwear'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

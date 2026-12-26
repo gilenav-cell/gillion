@@ -1,0 +1,626 @@
+# Batch 23 (26 Dec): Rare round 32. Lists run from the most obvious answer to the rarest.
+simple('peanuts', """
+Charlie Brown|charlie
+Snoopy
+Lucy|lucy van pelt
+Linus|linus van pelt
+Woodstock
+Peppermint Patty|peppermint patti
+Schroeder
+Sally|sally brown
+Pig-Pen|pigpen|pig pen
+Marcie
+Franklin
+Rerun|rerun van pelt
+The Little Red-Haired Girl|little red haired girl|red haired girl|heather
+Spike
+Joe Cool
+Violet
+Patty
+The Great Pumpkin|great pumpkin
+Shermy
+Frieda
+The Red Baron|red baron
+Miss Othmar|the teacher|teacher
+Belle
+Olaf
+Eudora
+Peggy Jean
+Marbles
+Andy
+The Kite-Eating Tree|kite eating tree
+Lydia
+Roy
+5|555 95472
+Charlotte Braun
+Molly Volley
+Thibault
+José Peterson|jose peterson
+Crybaby Boobie
+Faron
+Harriet
+Conrad
+""", ['Name a character from Peanuts (Charlie Brown)'], POP)
+simple('cake', """
+Chocolate cake|chocolate
+Red velvet|red velvet cake
+Carrot cake|carrot
+Cheesecake
+Vanilla cake|vanilla|white cake|yellow cake
+Birthday cake|funfetti|confetti cake
+Pound cake
+Angel food cake|angel food
+Ice cream cake
+Strawberry shortcake|shortcake
+Wedding cake
+Cupcake|cupcakes
+Lemon cake|lemon
+German chocolate cake|german chocolate
+Coffee cake
+Devil's food cake|devils food
+Bundt cake|bundt
+Pineapple upside-down cake|pineapple upside down|upside down cake
+Tres leches|tres leches cake
+Sponge cake|victoria sponge
+Coconut cake|coconut
+Marble cake|marble
+Lava cake|molten chocolate cake|molten lava cake|chocolate lava cake
+Fruitcake|fruit cake
+Black Forest cake|black forest
+Spice cake
+Banana cake|banana
+Strawberry cake|strawberry
+Boston cream pie|boston cream
+King cake
+Rum cake
+Sheet cake|texas sheet cake
+Flourless chocolate cake|flourless
+Italian cream cake|italian cream
+Hummingbird cake|hummingbird
+Layer cake
+Cake pops|cake pop
+Swiss roll|jelly roll|roll cake
+Yule log|buche de noel
+Icebox cake|ice box cake
+Dump cake
+Poke cake
+Mug cake
+Chiffon cake|chiffon
+Apple cake
+Caramel cake
+Peanut butter cake
+Gooey butter cake|butter cake
+Crêpe cake|crepe cake|mille crepe
+Petit fours|petit four
+Opera cake
+Sachertorte|sacher torte
+Battenberg
+Smith Island cake|smith island
+Lady Baltimore cake|lady baltimore
+Lane cake
+Dobos torte|dobos
+Genoise
+Mooncake|moon cake
+Pumpkin roll|pumpkin cake
+Cookie cake
+Oreo cake|cookies and cream cake
+Orange cake|orange creamsicle cake
+Blueberry cake|blueberry buckle
+Pistachio cake|pistachio
+Almond cake|almond
+Honey cake|medovik
+Princess cake|prinsesstarta
+Stack cake|apple stack cake
+""", ['Name a kind of cake'], FOOD)
+simple('africa', """
+Egypt
+South Africa
+Nigeria
+Kenya
+Morocco
+Ethiopia
+Ghana
+Madagascar
+Uganda
+Zimbabwe
+Tanzania
+Somalia
+Algeria
+Libya
+Sudan
+Democratic Republic of the Congo|congo|drc|dr congo|zaire|democratic republic of congo
+Rwanda
+Senegal
+Tunisia
+Cameroon
+Ivory Coast|cote divoire|côte d'ivoire
+Angola
+Mozambique
+Zambia
+Botswana
+Namibia
+Mali
+Niger
+Chad
+Liberia
+Sierra Leone
+South Sudan
+Republic of the Congo|congo brazzaville|republic of congo
+Gabon
+Togo
+Benin
+Burkina Faso
+Guinea
+Malawi
+Burundi
+Eritrea
+Djibouti
+Mauritania
+The Gambia|gambia
+Guinea-Bissau|guinea bissau
+Equatorial Guinea
+Central African Republic|car
+Lesotho
+Eswatini|swaziland
+Mauritius
+Seychelles
+Cape Verde|cabo verde
+Comoros
+São Tomé and Príncipe|sao tome and principe|sao tome
+""", ['Name an African country'], MIX)
+simple('scotus', """
+Ruth Bader Ginsburg|rbg|ginsburg|ruth bader ginsberg
+Clarence Thomas|thomas
+John Roberts|roberts
+Brett Kavanaugh|kavanaugh
+Amy Coney Barrett|barrett|amy coney barret
+Sonia Sotomayor|sotomayor
+Ketanji Brown Jackson|ketanji jackson|jackson
+Antonin Scalia|scalia
+Neil Gorsuch|gorsuch
+Samuel Alito|alito
+Elena Kagan|kagan
+Thurgood Marshall|marshall|justice marshall
+Sandra Day O'Connor|sandra day oconnor|oconnor
+Stephen Breyer|breyer
+Anthony Kennedy|kennedy
+John Marshall
+Earl Warren|warren
+William Rehnquist|rehnquist
+David Souter|souter
+John Paul Stevens|stevens
+William Howard Taft|taft
+Oliver Wendell Holmes|holmes|oliver wendell holmes jr
+John Jay|jay
+Louis Brandeis|brandeis
+Warren Burger|burger
+Harry Blackmun|blackmun
+William Brennan|brennan
+Hugo Black
+Felix Frankfurter|frankfurter
+Roger Taney|taney
+Byron White|whizzer white
+Lewis Powell|powell
+William O. Douglas|william douglas|douglas
+Benjamin Cardozo|cardozo
+Potter Stewart
+Abe Fortas|fortas
+Charles Evans Hughes|hughes
+John Marshall Harlan|harlan
+Salmon P. Chase|salmon chase|chase
+Joseph Story|story
+Arthur Goldberg|goldberg
+Harlan Fiske Stone|stone
+Fred Vinson|vinson
+Robert H. Jackson|robert jackson
+Tom Clark
+Bushrod Washington
+Samuel Chase
+Stephen Field
+Morrison Waite|waite
+Melville Fuller|fuller
+Edward Douglass White
+John Rutledge|rutledge
+Oliver Ellsworth|ellsworth
+James Wilson
+William Cushing|cushing
+""", ['Name a US Supreme Court justice (past or present)'], MIX)
+simple('racer', """
+Dale Earnhardt|earnhardt|dale earnhardt sr|the intimidator
+Jeff Gordon|gordon
+Lewis Hamilton|hamilton
+Dale Earnhardt Jr.|dale jr|dale earnhardt jr|junior|earnhardt jr|dale junior
+Richard Petty|petty|the king
+Danica Patrick|danica
+Jimmie Johnson
+Max Verstappen|verstappen
+Michael Schumacher|schumacher
+Kyle Busch|busch
+Tony Stewart
+Mario Andretti|andretti
+Ayrton Senna|senna
+Bubba Wallace|bubba
+Chase Elliott|elliott
+Denny Hamlin|hamlin
+Kevin Harvick|harvick
+Kyle Larson|larson
+Joey Logano|logano
+Lando Norris|norris
+Charles Leclerc|leclerc
+Sebastian Vettel|vettel
+Fernando Alonso|alonso
+Daniel Ricciardo|ricciardo
+Jeff Burton|burton
+Rusty Wallace
+Darrell Waltrip|waltrip
+Michael Waltrip
+Bill Elliott
+Mark Martin
+Carl Edwards
+Kurt Busch
+Brad Keselowski|keselowski
+Martin Truex Jr.|martin truex|truex
+Ryan Blaney|blaney
+William Byron|byron
+Ross Chastain|chastain
+Matt Kenseth|kenseth
+Bobby Labonte|labonte|terry labonte
+Cale Yarborough|yarborough
+Bobby Allison|davey allison|allison
+A.J. Foyt|aj foyt|foyt
+Al Unser|al unser jr|unser
+Helio Castroneves|castroneves
+Scott Dixon|dixon
+Juan Pablo Montoya|montoya
+Dario Franchitti|franchitti
+Niki Lauda|lauda
+James Hunt
+Alain Prost|prost
+Nigel Mansell|mansell
+Jackie Stewart
+Kimi Räikkönen|kimi raikkonen|raikkonen|kimi
+Nico Rosberg|rosberg
+Jenson Button|button
+Valtteri Bottas|bottas
+Sergio Pérez|sergio perez|checo|perez
+Carlos Sainz|sainz
+George Russell|russell
+Oscar Piastri|piastri
+Pierre Gasly|gasly
+Lance Stroll|stroll
+Mick Schumacher
+Juan Manuel Fangio|fangio
+Jim Clark
+Stirling Moss|moss
+Damon Hill
+Mika Häkkinen|mika hakkinen|hakkinen
+Rubens Barrichello|barrichello
+Felipe Massa|massa
+Emerson Fittipaldi|fittipaldi
+Jacques Villeneuve|villeneuve|gilles villeneuve
+Romain Grosjean|grosjean
+Kevin Magnussen|magnussen
+Josef Newgarden|newgarden
+Will Power
+Alex Palou|palou
+Pato O'Ward|pato oward|oward
+Tony Kanaan|kanaan
+Dan Wheldon|wheldon
+Ricky Stenhouse Jr.|ricky stenhouse|stenhouse
+Austin Dillon|dillon
+Christopher Bell
+Tyler Reddick|reddick
+Alex Bowman|bowman
+Clint Bowyer|bowyer
+Greg Biffle|biffle
+Kasey Kahne|kahne
+Ryan Newman|newman
+Jamie McMurray|mcmurray
+Dale Jarrett|jarrett|ned jarrett
+Ricky Rudd|rudd
+Harry Gant
+Junior Johnson
+David Pearson|pearson
+Fireball Roberts
+Alan Kulwicki|kulwicki
+Tim Richmond
+Neil Bonnett|bonnett
+Kyle Petty|lee petty
+Ward Burton
+Denny Hulme
+John Force|force
+Travis Pastrana|pastrana
+Ken Block
+""", ['Name a NASCAR, IndyCar or Formula 1 driver (past or present)'], SP)
+simple('western', """
+Tombstone
+The Good, the Bad and the Ugly|good the bad and the ugly|good bad and ugly
+Django Unchained|django
+True Grit
+Unforgiven
+Yellowstone
+Blazing Saddles
+Butch Cassidy and the Sundance Kid|butch cassidy
+The Magnificent Seven|magnificent seven
+Dances with Wolves
+Gunsmoke
+Bonanza
+The Lone Ranger|lone ranger
+Lonesome Dove
+3:10 to Yuma|310 to yuma
+A Fistful of Dollars|fistful of dollars
+Young Guns|young guns ii
+High Noon
+The Searchers|searchers
+Once Upon a Time in the West
+The Outlaw Josey Wales|outlaw josey wales|josey wales
+Westworld
+Deadwood
+Shane
+Rio Bravo
+Wild Wild West
+The Hateful Eight|hateful eight
+The Revenant|revenant
+Back to the Future Part III|back to the future 3|back to the future iii
+City Slickers
+Three Amigos
+Rango
+Maverick
+Pale Rider
+For a Few Dollars More
+High Plains Drifter
+Stagecoach
+Silverado
+Open Range
+Wyatt Earp
+The Quick and the Dead|quick and the dead
+Hell or High Water
+No Country for Old Men
+The Ballad of Buster Scruggs|ballad of buster scruggs
+The Power of the Dog|power of the dog
+1883
+1923
+Rawhide
+The Rifleman|rifleman
+Little House on the Prairie
+Wagon Train
+Have Gun – Will Travel|have gun will travel
+The Wild Bunch|wild bunch
+The Man Who Shot Liberty Valance|man who shot liberty valance|liberty valance
+Red River
+El Dorado
+Rio Lobo
+The Shootist|shootist
+Big Jake
+McLintock!|mclintock
+The Cowboys|cowboys
+Hang 'Em High|hang em high
+Two Mules for Sister Sara
+Jeremiah Johnson
+Little Big Man
+The Alamo|alamo
+Cowboys & Aliens|cowboys and aliens
+The Assassination of Jesse James|assassination of jesse james
+Bone Tomahawk
+Appaloosa
+The Proposition
+Hostiles
+News of the World
+The Harder They Fall|harder they fall
+Horizon: An American Saga|horizon
+Brokeback Mountain
+Legends of the Fall
+The Horse Whisperer
+Hidalgo
+Shanghai Noon
+A Million Ways to Die in the West|million ways to die in the west
+An American Tail: Fievel Goes West|fievel goes west
+Home on the Range
+Longmire
+Justified
+Hell on Wheels
+Godless
+The Mandalorian|mandalorian
+The Virginian|virginian
+The Big Valley|big valley
+Walker, Texas Ranger|walker texas ranger
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
+The Ox-Bow Incident|ox bow incident
+My Darling Clementine
+Fort Apache
+She Wore a Yellow Ribbon
+Johnny Guitar
+Winchester '73|winchester 73
+The Treasure of the Sierra Madre|treasure of the sierra madre
+McCabe & Mrs. Miller|mccabe and mrs miller
+Heaven's Gate|heavens gate
+The Sisters Brothers|sisters brothers
+Slow West
+Old Henry
+""", ['Name a Western (movie or TV show)'], POP)
+simple('soapbrand', """
+Dove
+Head & Shoulders|head and shoulders
+Old Spice
+Pantene
+Axe
+Irish Spring
+Dial
+Suave
+Herbal Essences
+Secret
+Degree
+TRESemmé|tresemme
+Garnier Fructis|garnier|fructis
+Olay
+Aveeno
+Neutrogena
+Cetaphil
+CeraVe|cerave
+Softsoap|soft soap
+Ivory
+Speed Stick
+Bath & Body Works|bath and body works
+Native
+Dr. Squatch|dr squatch
+Gillette
+Aussie
+OGX
+Dove Men+Care|dove men
+Right Guard
+Arm & Hammer|arm and hammer
+Johnson's Baby|johnsons|johnson and johnson|johnsons baby shampoo
+Dr. Bronner's|dr bronners
+Burt's Bees|burts bees
+Nivea
+Jergens
+Vaseline
+Zest
+Lever 2000
+Coast
+Safeguard
+Caress
+Ban
+Sure
+Mitchum
+Tom's of Maine|toms of maine|toms
+Method
+Mrs. Meyer's|mrs meyers
+Lume
+Schmidt's|schmidts
+Harry's|harrys
+Every Man Jack
+Duke Cannon
+Selsun Blue
+Nizoral
+Pert Plus|pert
+Prell
+Finesse
+Vidal Sassoon|vo5|alberto vo5
+Paul Mitchell
+Redken
+Olaplex
+Moroccanoil
+SheaMoisture|shea moisture
+Cantu
+Carol's Daughter|carols daughter
+Pacifica
+Kiehl's|kiehls
+L'Occitane|loccitane
+Lush
+Aesop
+Gold Bond
+Lubriderm
+Eucerin
+Aquaphor
+Brut
+Teen Spirit
+Lady Speed Stick
+Certain Dri
+Function of Beauty
+Briogeo
+Bumble and bumble|bumble and bumble
+Aveda
+Nexxus
+Biolage|matrix
+John Frieda
+Not Your Mother's|not your mothers
+Mane 'n Tail|mane n tail
+Baby Dove
+Yardley
+Pears
+Camay
+Fels-Naptha|fels naptha
+Lava
+Cuticura
+Noxzema
+St. Ives|st ives
+Clean & Clear|clean and clear
+Clearasil
+Stridex
+""", ['Name a brand of soap, shampoo or deodorant'], MIX)
+simple('hat', """
+Baseball cap|ball cap|cap|baseball hat
+Cowboy hat|stetson|ten gallon hat
+Beanie|stocking cap|winter hat|knit cap|toboggan|ski cap
+Top hat
+Fedora
+Bucket hat
+Sombrero
+Beret
+Santa hat
+Hard hat|construction hat
+Visor
+Sun hat|floppy hat|beach hat
+Chef's hat|chef hat|toque
+Party hat|birthday hat
+Witch hat|witches hat|wizard hat
+Bowler|derby|bowler hat
+Straw hat
+Trucker hat|snapback|trucker cap
+Helmet|bike helmet|football helmet
+Graduation cap|mortarboard
+Pirate hat|tricorn|tricorne
+Crown|tiara
+Newsboy cap|flat cap|paperboy hat|newsboy
+Bonnet
+Sailor hat|sailor cap
+Turban
+Yarmulke|kippah|kippa
+Fez
+Panama hat|panama
+Ushanka|russian hat|fur hat|trapper hat
+Coonskin cap|coonskin
+Bandana|do rag|durag
+Hood|hoodie
+Fascinator
+Pillbox hat|pillbox
+Cloche
+Deerstalker|sherlock holmes hat
+Boater
+Porkpie|pork pie hat
+Trilby
+Homburg
+Pith helmet|safari hat
+Boonie hat|boonie|fishing hat
+Balaclava|ski mask
+Dunce cap
+Propeller beanie|propeller hat
+Jester hat
+Nightcap|sleeping cap
+Swim cap
+Shower cap
+Hairnet
+Tam|tam o shanter
+Bearskin|buckingham palace guard hat
+Campaign hat|smokey bear hat|drill sergeant hat|ranger hat
+Garrison cap
+Kepi
+Conical hat|rice hat
+Gaucho hat
+Cossack hat
+Headband|sweatband
+Earmuffs
+Veil
+Hijab|headscarf
+Mitre|pope hat
+Zucchetto
+Stovepipe hat|lincoln hat
+Cheesehead|cheese head
+Tinfoil hat|tin foil hat
+Sorting Hat
+Mickey Mouse ears|mouse ears|mickey ears
+Viking helmet
+Beekeeper hat
+Fireman's helmet|firefighter helmet|fire helmet
+Police cap|police hat
+Captain's hat|captains hat|yacht cap
+Bicorne|napoleon hat
+Capotain|pilgrim hat
+Tyrolean hat|alpine hat
+Akubra
+Gatsby cap
+Slouch hat
+Leprechaun hat
+Rain hat|souwester
+""", ['Name a kind of hat or headwear'], MIX)
