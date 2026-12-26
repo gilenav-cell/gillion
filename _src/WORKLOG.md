@@ -271,6 +271,31 @@
 - Closest ideas still unused: lightyears, country borders count, US "how many are there" counts, city elevation, Summer Olympic
   medal counts (through Paris 2024), horsepower (shaky), animal sleep hours (shaky). Rare ideas unchanged from the 4:32pm list.
 
+## 5:21pm ET 26 Dec: build 52
+- Rare round 42 live (extra_topics38.py, exec'd after extra_topics36.py): fictcat, holidaytreat, asia, guitarist, secbig10, comedy,
+  travelbrand, atairport. New helper `_rare_turn(q, cat, ds, ok_text, bad_text)` at the top of extra_topics38.py: a Rare list with
+  turned-down names ("Real, but it doesn't fit"), scored by place among the real answers. Used by fictcat, asia, guitarist, secbig10,
+  comedy. Later files can call it (they are exec'd after 38).
+- Checks: failures 0; daily 20/20; 504/504 slots identical; smoke r42 800/800.
+- Known/left: "tigers" -> Auburn, "wildcats" -> Kentucky (accepted, three Tigers schools); "gary" -> Gary Clark Jr.; "indiana" -> Indonesia.
+
+## 5:28pm ET 26 Dec: build 53 - Daily Challenge top three answers (Gil asked at 5:20pm)
+- Gil: "Create the same feature on the daily challenge results where you can see what the top three answers were across all users
+  that entered answers". Read as: the three highest-scoring distinct answers anyone entered per question, with who gave them.
+- index.html only. The daily record now carries `a`: ten strings (the display name of each answer, '' for a timeout). wbApply keeps
+  `a` (and takes it from a re-send with the same ts, so people who finished on an older build are picked up when they reopen the
+  board). rowAns() scores every listed answer again locally with E.judge against the day's prompts, so junk or fake text never
+  shows; worldTop(i, rows) groups by answer, sorts by points, then count, then earliest finish, top 3. renderRecapWorld() adds a
+  "See the top 3 (N players)" toggle under each recap question (same .oth styles as the room recap), closed until tapped, only in
+  the done state, only when at least one other player's answers are in. Title becomes "Today's answers" with a hint line.
+- Old builds ignore the extra field; old records (no `a`) still rank on the board but add nothing to the lists.
+- test_daily.py extended: 3 players, a timeout, a 4th/5th player (grouping "You +1", max three rows), an old-format record, junk
+  records (markup, wrong types, short array), a re-send with answers, a latecomer who has not played sees no answers. Passed 3 times;
+  test_room.py OK; extra 5-phone screenshot run incl. 360x640 with no overflow.
+- Not checked against the real relay (the workspace cannot reach it, and playing from Gil's Chrome would put a test score on the
+  real board).
+- Day 0/1 questions and scoring untouched (no data change in build 53).
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
