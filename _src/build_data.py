@@ -1696,6 +1696,7 @@ exec(open('extra_topics7.py').read())
 exec(open('extra_topics8.py').read())
 for _f in 'abcd':
     exec(open('extra_topics10%s.py' % _f).read())
+exec(open('extra_topics15.py').read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())

@@ -1,0 +1,511 @@
+# Batch 15 (26 Dec): Rare round 29. Lists run from the most obvious answer to the rarest.
+simple('familyguy', """
+Peter Griffin|peter
+Stewie Griffin|stewie
+Brian Griffin|brian
+Lois Griffin|lois
+Meg Griffin|meg
+Chris Griffin|chris
+Glenn Quagmire|quagmire
+Cleveland Brown|cleveland
+Joe Swanson|joe
+Bonnie Swanson|bonnie
+Mayor Adam West|adam west|mayor west
+The Giant Chicken|giant chicken|ernie the giant chicken
+Herbert
+Tom Tucker
+Consuela
+Mort Goldman|mort
+Carter Pewterschmidt|carter
+Tricia Takanawa
+Dr. Hartman|doctor hartman
+Evil Monkey|the evil monkey
+Death
+Neil Goldman|neil
+Rupert
+Donna Tubbs|donna
+Cleveland Jr.|cleveland junior
+Diane Simmons
+Seamus
+Bruce
+Jillian
+Greased-up Deaf Guy|greased up deaf guy
+Loretta Brown|loretta
+Kevin Swanson
+Susie Swanson
+Barbara Pewterschmidt|babs
+Ollie Williams
+Opie
+Angela
+Principal Shepherd
+Connie D'Amico|connie damico
+Jesus
+God
+Kool-Aid Man
+James Woods
+Jerome
+Vinny
+Muriel Goldman|muriel
+Ida Quagmire
+Thelma Griffin
+Francis Griffin
+Mickey McFinnigan
+Joyce Kinney
+Jake Tucker
+Buzz Killington
+Bertram
+Olivia
+Carol Pewterschmidt
+Horace
+Al Harrington
+Jasper
+New Brian
+""", ['Name a character from Family Guy'], POP)
+simple('pie', """
+Apple pie|apple
+Pumpkin pie|pumpkin
+Pecan pie|pecan
+Cherry pie|cherry
+Key lime pie|key lime
+Blueberry pie|blueberry
+Lemon meringue pie|lemon meringue|lemon
+Chocolate cream pie|chocolate|chocolate pie
+Chicken pot pie|pot pie
+Banana cream pie|banana cream
+Coconut cream pie|coconut cream|coconut
+Peach pie|peach
+Pizza pie|pizza
+Sweet potato pie|sweet potato
+Strawberry rhubarb pie|rhubarb|strawberry rhubarb|strawberry
+Shepherd's pie|shepherds pie
+Boston cream pie|boston cream
+Peanut butter pie|peanut butter
+Blackberry pie|blackberry
+French silk pie|french silk
+Raspberry pie|raspberry
+Mixed berry pie|mixed berry|berry
+Custard pie|custard
+Mud pie|mississippi mud pie
+Oreo pie|cookies and cream
+Dutch apple pie|apple crumb|dutch apple
+Chess pie|chess
+Buttermilk pie|buttermilk
+Mince pie|mincemeat
+Ice cream pie
+Moon Pie
+Whoopie pie
+Meat pie
+Cottage pie
+Quiche
+Shoofly pie|shoo fly pie
+Derby pie
+Grasshopper pie
+Caramel apple pie|caramel apple
+Steak and kidney pie|steak pie
+Pork pie
+Banoffee pie|banoffee
+Frito pie
+Spinach pie|spanakopita
+Tomato pie
+Fried pie|hand pie
+Eskimo pie
+S'mores pie|smores pie
+Turtle pie
+Sugar cream pie|hoosier pie
+Pear pie|pear
+Apricot pie|apricot
+Raisin pie|raisin
+Fish pie
+Tamale pie
+Bean pie
+Chocolate chess pie
+Lemon chess pie
+Humble pie
+""", ['Name a kind of pie (sweet or savory)'], FOOD)
+simple('florida', """
+Miami
+Orlando
+Tampa
+Jacksonville
+Tallahassee
+Fort Lauderdale
+Key West
+St. Petersburg|st pete
+Daytona Beach|daytona
+Naples
+Sarasota
+Pensacola
+Gainesville
+Fort Myers
+West Palm Beach|palm beach
+Boca Raton|boca
+Clearwater
+Destin
+Panama City|panama city beach
+St. Augustine
+Miami Beach|south beach
+Kissimmee
+Ocala
+Cape Canaveral|cocoa beach
+Lakeland
+Hialeah
+Hollywood
+Jupiter
+Vero Beach
+Melbourne
+Coral Gables
+Key Largo
+Marco Island
+Sanibel
+Port St. Lucie
+The Villages|villages
+Winter Park
+Celebration
+Lake Buena Vista
+Tarpon Springs
+Bradenton
+Cape Coral
+Punta Gorda
+Delray Beach|delray
+Pompano Beach|pompano
+Deerfield Beach|deerfield
+Homestead
+Fort Pierce
+Stuart
+Apalachicola
+Fernandina Beach|amelia island
+Palm Coast
+Titusville
+Sanford
+Deltona
+Plant City
+Islamorada
+Marathon
+Winter Haven
+Coral Springs
+Pembroke Pines
+Miramar
+Boynton Beach
+Venice
+Siesta Key
+Anna Maria Island|anna maria
+New Smyrna Beach|new smyrna
+Ponte Vedra|ponte vedra beach
+Crystal River
+Cedar Key
+Everglades City
+Fort Walton Beach
+Seaside
+Mount Dora
+Palatka
+Okeechobee
+Clermont
+Dunedin
+Largo
+Brandon
+Wellington
+Weston
+Doral
+Aventura
+Bonita Springs
+Estero
+""", ['Name a city or town in Florida'], MIX)
+simple('nbaplayer', """
+Michael Jordan|jordan|mj
+LeBron James|lebron
+Kobe Bryant|kobe
+Stephen Curry|steph curry|curry
+Shaquille O'Neal|shaq
+Magic Johnson|magic
+Larry Bird|bird
+Kevin Durant|durant|kd
+Giannis Antetokounmpo|giannis
+Kareem Abdul-Jabbar|kareem
+Allen Iverson|iverson|ai
+Tim Duncan|duncan
+Dwyane Wade|wade|d wade
+Luka Doncic|luka
+Nikola Jokic|jokic
+Kyrie Irving|kyrie
+James Harden|harden
+Russell Westbrook|westbrook
+Jayson Tatum|tatum
+Anthony Davis
+Joel Embiid|embiid
+Kawhi Leonard|kawhi
+Chris Paul|cp3
+Carmelo Anthony|carmelo|melo
+Charles Barkley|barkley
+Scottie Pippen|pippen
+Dennis Rodman|rodman
+Dirk Nowitzki|dirk
+Wilt Chamberlain|wilt
+Bill Russell
+Victor Wembanyama|wemby|wembanyama
+Anthony Edwards|ant
+Ja Morant|ja
+Zion Williamson|zion
+Shai Gilgeous-Alexander|sga|shai
+Damian Lillard|dame|lillard
+Klay Thompson|klay
+Draymond Green|draymond
+Devin Booker|booker
+Jimmy Butler
+Hakeem Olajuwon|hakeem
+Patrick Ewing|ewing
+David Robinson
+Karl Malone
+John Stockton|stockton
+Reggie Miller
+Isiah Thomas
+Vince Carter
+Tracy McGrady|t mac|tmac
+Kevin Garnett|garnett|kg
+Paul Pierce|pierce
+Ray Allen
+Steve Nash|nash
+Jason Kidd
+Yao Ming|yao
+Dwight Howard
+Derrick Rose|d rose
+Blake Griffin
+Julius Erving|dr j|doctor j
+Jerry West
+Oscar Robertson
+Gary Payton
+Shawn Kemp
+Penny Hardaway|penny
+Grant Hill
+Donovan Mitchell
+Paul George
+Trae Young
+LaMelo Ball|lamelo
+Lonzo Ball|lonzo
+Bronny James|bronny
+Jalen Brunson|brunson
+Tyrese Haliburton|haliburton
+Jaylen Brown
+Karl-Anthony Towns|kat|karl anthony towns
+Rudy Gobert|gobert
+Ben Simmons
+John Wall
+Bradley Beal|beal
+DeMar DeRozan|derozan
+Kyle Lowry|lowry
+Rajon Rondo|rondo
+Tony Parker
+Manu Ginobili|manu|ginobili
+Pau Gasol|gasol
+Chris Bosh|bosh
+Chris Webber|webber
+Alonzo Mourning|mourning|zo
+Dikembe Mutombo|mutombo
+Muggsy Bogues|muggsy
+Spud Webb
+Manute Bol
+Pete Maravich|pistol pete|maravich
+Dominique Wilkins|dominique
+Clyde Drexler|drexler
+James Worthy|worthy
+Kevin McHale|mchale
+Robert Parish|parish
+Ralph Sampson
+JJ Redick|redick
+Jeremy Lin|linsanity
+Steve Kerr|kerr
+Kevin Love
+Andre Iguodala|iguodala
+Jrue Holiday
+Al Horford|horford
+Bam Adebayo|bam
+Kristaps Porzingis|porzingis
+Kemba Walker|kemba
+Amar'e Stoudemire|amare|stoudemire
+Gilbert Arenas|arenas
+Metta World Peace|ron artest|artest
+Lamar Odom|odom
+Rasheed Wallace|sheed
+Ben Wallace
+Chauncey Billups|billups
+JR Smith|j r smith
+Malcolm Brogdon|brogdon
+Joe Harris
+De'Andre Hunter|deandre hunter
+Latrell Sprewell|sprewell
+Stephon Marbury|marbury
+Baron Davis
+Steve Francis
+Tim Hardaway
+Chris Mullin|mullin
+Joe Dumars|dumars
+Bill Laimbeer|laimbeer
+George Gervin|iceman|gervin
+Moses Malone
+Elgin Baylor
+Bob Cousy|cousy
+John Havlicek|havlicek
+Walt Frazier|clyde frazier
+Willis Reed
+Rick Barry
+Bill Walton|walton
+Robert Horry|horry
+Derek Fisher
+Toni Kukoc|kukoc
+Vlade Divac|divac
+Christian Laettner|laettner
+Brian Scalabrine|scalabrine
+""", ['Name an NBA player (past or present)'], SP)
+simple('yoga', """
+Downward dog|downward facing dog|down dog
+Child's pose|childs pose
+Warrior|warrior 1|warrior 2|warrior one|warrior two|warrior 3|warrior pose
+Tree pose|tree
+Cobra
+Plank
+Toe touch|forward fold|standing forward bend|touch your toes
+Butterfly stretch|butterfly|bound angle
+Mountain pose|mountain
+Cat-cow|cat cow|cat stretch
+Bridge
+Hamstring stretch
+Quad stretch
+Lunge|low lunge|runners lunge
+Pigeon
+Lotus
+Corpse pose|savasana|shavasana
+Triangle
+Chair pose|chair
+Upward dog|upward facing dog|up dog
+Sun salutation
+Splits
+Calf stretch
+Happy baby
+Crow|crane
+Boat pose|boat
+Headstand
+Handstand
+Camel
+Eagle
+Half moon
+Wheel|backbend
+Shoulder stretch|cross body shoulder stretch
+Triceps stretch
+Neck roll|neck stretch
+Side bend|side stretch
+Seated twist|spinal twist
+Figure four|piriformis stretch
+Hip flexor stretch
+Straddle|pancake
+Groin stretch
+Fish
+Shoulder stand
+Plow
+Lizard
+Frog
+Dolphin
+Garland|malasana|yogi squat
+Dancer
+Side angle|extended side angle
+Reverse warrior
+Goddess
+Bow pose|bow
+Locust
+Sphinx
+Thread the needle
+Legs up the wall
+Knees to chest
+Reclining twist|supine twist
+Chaturanga
+Side plank
+Hero pose|hero
+Easy pose|criss cross applesauce
+Puppy pose
+Rag doll
+Pyramid
+Standing split
+Cow face
+Staff pose
+Gate pose
+Hurdler stretch
+IT band stretch
+World's greatest stretch|worlds greatest stretch
+King pigeon
+Scorpion
+Firefly
+""", ['Name a yoga pose or a common stretch'], SP)
+simple('drinkbrand', """
+Gatorade
+Red Bull
+Monster
+Powerade
+Dasani
+Aquafina
+Fiji
+Celsius
+Prime
+Smartwater|smart water
+Poland Spring
+Deer Park
+Evian
+BodyArmor|body armor
+Vitaminwater|vitamin water
+Rockstar
+5-hour Energy|5 hour energy|five hour energy
+Bang
+LaCroix|la croix
+Perrier
+San Pellegrino|pellegrino
+Liquid Death
+Topo Chico
+Essentia
+Voss
+Propel
+Liquid I.V.|liquid iv
+Pedialyte
+Alani Nu|alani
+Ghost
+Reign
+NOS
+Full Throttle
+Amp
+C4
+Bubly
+Core
+Nestlé Pure Life|pure life|nestle
+Kirkland|kirkland signature
+Arrowhead
+Ozarka
+Zephyrhills
+Crystal Geyser
+Ice Mountain
+Mountain Valley
+Saratoga
+Icelandic Glacial|icelandic
+Spindrift
+Waterloo
+Polar
+Hint
+Nuun
+Electrolit
+Zoa
+Guayakí|guayaki|yerba mate
+Sparkling Ice
+Aha
+LIFEWTR|life water|lifewater
+Great Value
+Member's Mark|members mark
+G Fuel|gfuel
+Mountain Dew Kickstart|kickstart
+Bucked Up
+Ryse
+Lucozade
+Eternal
+Flow
+Just Water
+Boxed Water
+Acqua Panna
+Gerolsteiner
+Volvic
+Venom
+Uptime
+""", ['Name an energy drink, sports drink or bottled water brand'], MIX)

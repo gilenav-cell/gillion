@@ -172,7 +172,9 @@ CAT_OVERRIDE = {'organ': 'Science', 'olysport': 'Sports & Games', 'subject': 'Ev
                 'altitude': 'Science', 'amendment': 'History & Civics', 'caffeine': 'Food & Drink', 'phonenum': 'Everyday Numbers', 'topspeed': 'Science'}
 _NEWR = [
  ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
-  'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'],
+  'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'], ['Name a character from Family Guy', 'Name a kind of pie (sweet or savory)', 'Name a city or town in Florida', 'Name an NBA player (past or present)',
+  'Name a yoga pose or a common stretch', 'Name a Walt Disney Animation movie (Pixar does not count)', 'Name an energy drink, sports drink or bottled water brand',
+  "Name an animal you'd see at a zoo"],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
