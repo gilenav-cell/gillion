@@ -168,7 +168,9 @@ _NEWC = [
   fam('Name something around the house, the car or the medicine cabinet'), fam('Name a famous book, speech or other piece of writing'),
   fam('Name an event, holiday, trip or stretch of time'), fam('Name something with an area (or floor space)'), fam('Name a vehicle, boat, plane or ride that carries')], [fam('Name a famously long or hard-to-spell word'), fam('Name something that is timed in seconds'), fam('Name a king, queen, pope, sequel or anything else'),
   fam('Name a health or human-body number'), fam('Name a TV broadcast or event watched by'), fam('Name a school, degree or training program'),
-  fam('Name something with odds closest to'), fam('Name a famous world record')],
+  fam('Name something with odds closest to'), fam('Name a famous world record')], [fam('Name a country that became independent'), fam('Name a league, tournament, race or contest'), fam('Name a famous movie released'),
+  fam('Name something from the deep past'), fam('Name a famous person who has been married'), fam('Name a job whose typical US pay'),
+  fam('Name something sold or packed in a standard count'), fam('Name something (a disc, a gadget, a game, a file)')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -197,6 +199,7 @@ CAT_OVERRIDE.update({'howoften': 'Dates & Life', 'coaster': 'Places', 'chains': 
 CAT_OVERRIDE.update({'bible': 'Titles', 'ship': 'History'})
 CAT_OVERRIDE.update({'college': 'Schools', 'ageat': 'People', 'lasts': 'Everyday Numbers', 'wordcount': 'Books & Words'})
 CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
+CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'longword': 'Books & Words', 'seconds': 'Everyday Numbers', 'numeral': 'History', 'healthnum': 'Health'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],

@@ -201,6 +201,18 @@
 - Next deepening candidates: catbreed, proglang, font, composer, sandler, martial, firstlady, flower, bird, dog, mall, clothing,
   beefcut, delimeat, mythical, themepark, carnival, river, lake, painter.
 
+## 4:45pm ET 26 Dec: build 47
+- Closest round 21 live (extra_topics34.py): indep (country independence year), fieldsize (teams or competitors in a league,
+  tournament or race), movieyear (861 movies, remakes carry both years), deeptime (years ago, 1,500+), married (times married),
+  salary (label Jobs; BLS May 2024 medians rounded to $500, set federal salaries exact), packcount, bytes (label Tech).
+- Trick for a name that must be turned down instead of fuzzy-matching a neighbour ("palestine" ~ Pakistan, "actor" ~ Actuary):
+  list it last in the numlist with a dummy value, then pop it from the returned dict. The engine then answers "invalid".
+- Figures from my own knowledge, shown with "about": BLS pay, pack counts, data sizes, deep-past dates, field sizes
+  (WNBA 15 and NWSL 16 are the 2026 seasons; F1 grid 22 for 2026; Monument Avenue 10K about 25,000).
+- Left out on purpose: 2026 movie releases (not sure of dates), Taylor Swift in married, WNBA pay (new CBA), MacBook storage.
+- Closest ideas still unused: pricetag (famous price tags and deals), lightyears (distance to stars), toy and fad years,
+  landmark built-year, country borders count, US "how many of them are there" counts, steps in landmarks (data shaky).
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
