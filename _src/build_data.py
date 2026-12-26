@@ -1714,6 +1714,18 @@ json.dump({m: [[PROMPTS[i]['q'] for i in r] for r in ROUNDS[m]] for m in 'rc'}, 
 for p in PROMPTS:
     del p['kind']
 out = {'ds': DS, 'prompts': PROMPTS, 'lanes': LANES, 'perDay': PER_DAY, 'epoch': '2026-12-26'}
+BLOCKS = {}
+for m in 'rc':
+    n, at, sz = len(LANES[m][0]), 0, []
+    while at < n:
+        s_ = (SIZES.get(m, []) + [0] * 99)[len(sz)] or PER_DAY[m]
+        assert at + s_ <= n, ('block sizes do not add up', m, at, s_, n)
+        sz.append(s_); at += s_
+    BLOCKS[m] = sz
+    assert all(x < y for x, y in zip(BORN.get(m, []), BORN.get(m, [])[1:])) and len(BORN.get(m, [])) <= len(sz), ('bad BORN', m)
+if SIZES: out['sizes'] = SIZES
+if BORN: out['born'] = BORN
+print('blocks (rounds per block):', BLOCKS, file=sys.stderr)
 js = 'window.GILLION_DATA = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
 open(sys.argv[1] if len(sys.argv) > 1 else 'data.js', 'w').write(js)
 nr = sum(1 for p in PROMPTS if p['m'] == 'r'); nc = len(PROMPTS) - nr

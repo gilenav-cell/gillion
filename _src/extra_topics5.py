@@ -143,6 +143,12 @@ CLOSE_LANES = [
 ]
 LANES = {'r': [[slot('r', q) for q in lane] for lane in RARE_LANES], 'c': [[slot('c', q) for q in lane] for lane in CLOSE_LANES]}
 PER_DAY = {'r': 9, 'c': 3}
+# A day's block of rounds is PER_DAY long unless SIZES says otherwise (blocks in order; only list the ones that differ).
+# 26 Dec: the three Closest rounds first held for 27 Dec were opened up on the day, so the first Closest block is six rounds.
+SIZES = {'c': [6]}
+# BORN[mode][b] = the day (0 = 26 Dec) block b is first played. Default: block b on day b. A block added later must be
+# given a day after the one it goes live on, or it would replace the set people are already playing that day.
+BORN = {}
 for _m in 'rc':
     _n = len(LANES[_m][0])
     assert len(LANES[_m]) == 8 and all(len(l) == _n for l in LANES[_m]), [len(l) for l in LANES[_m]]

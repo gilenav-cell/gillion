@@ -37,11 +37,16 @@ for (const m of ['r', 'c']) {
 ok(seen.size === D.prompts.length, 'unused prompts in data: ' + (D.prompts.length - seen.size));
 // the daily deck
 const E2 = G.create(D);
+const blockSizes = m => { const n = D.lanes[m][0].length, out = []; let at = 0; while (at < n) { const z = Math.min(((D.sizes || {})[m] || [])[out.length] || D.perDay[m], n - at); out.push(z); at += z; } return out; };
+const warnings = [];
 for (const m of ['r', 'c']) {
-  const K = D.perDay[m], N = D.lanes[m][0].length, daysPerCycle = N / K;
-  let prevDay = new Set(), cycleSlots = new Set(), lastQ = {};
+  const sizes = blockSizes(m), B = sizes.length, N = D.lanes[m][0].length;
+  ok(sizes.reduce((a, b) => a + b, 0) === N, 'block sizes do not cover the lanes');
+  if (B < 2) warnings.push(`${m === 'r' ? 'Rare' : 'Closest'} has one block: the same subjects come back the next day until another block is added`);
+  let prevDay = new Set(), lastDay = {}, usedInCycle = new Set();
   for (let day = 0; day < 120; day++) {
-    const todaySlots = new Set(), todayQ = new Set();
+    const todaySlots = new Set(), todayQ = new Set(), K = E.round(m, 1, day).count;
+    ok(sizes.indexOf(K) >= 0, 'round count is not a block size');
     for (let n = 1; n <= K; n++) {
       const r = E.round(m, n, day), r2 = E2.round(m, n, day);
       ok(r.prompts.length === 8 && r.count === K && r.id === day * 100 + n, 'round shape');
@@ -49,30 +54,26 @@ for (const m of ['r', 'c']) {
       ok(r.prompts.reduce((s, p) => s + Math.max(...p.a.map(a => a[1])), 0) === 800, 'max is not 800');
       ok(new Set(r.slots.map(s => s.split(':')[0])).size === 8, 'a lane appears twice in a round');
       ok(new Set(r.prompts.map(p => p.ds)).size === 8, 'an answer list appears twice in a round');
-      r.slots.forEach(s => { ok(!todaySlots.has(s), `subject twice in one day (${m} day ${day})`); todaySlots.add(s); ok(!prevDay.has(s), `subject on consecutive days (${m} day ${day})`); });
+      r.slots.forEach(s => {
+        ok(!todaySlots.has(s), `subject twice in one day (${m} day ${day})`); todaySlots.add(s);
+        if (B >= 2) ok(!prevDay.has(s), `subject on consecutive days (${m} day ${day})`);
+        if (lastDay[s] !== undefined && lastDay[s] !== day) ok(day - lastDay[s] >= B, `subject back after ${day - lastDay[s]} days, want ${B} (${m} day ${day})`);
+      });
       r.prompts.forEach(p => { ok(!todayQ.has(p.q), 'question twice in a day'); todayQ.add(p.q); });
     }
-    todaySlots.forEach(s => { ok(!cycleSlots.has(s), 'subject twice in one cycle'); cycleSlots.add(s); });
-    if ((day + 1) % daysPerCycle === 0) { ok(cycleSlots.size === 8 * N, 'cycle did not use every subject once'); cycleSlots = new Set(); }
+    todaySlots.forEach(s => { lastDay[s] = day; usedInCycle.add(s); });
+    if ((day + 1) % B === 0) { ok(usedInCycle.size === 8 * N, 'a turn of the blocks did not use every subject once'); usedInCycle = new Set(); }
     prevDay = todaySlots;
   }
   ok(E.round(m, 0, 0).prompts.length === 8 && E.round(m, 99, 0).prompts.length === 8 && E.round(m, 1, -5).prompts.length === 8, 'out-of-range lookups are safe');
   // a slot with several questions must ask a different one when it comes back
-  const first = E.round(m, 1, 0), again = E.round(m, 1, daysPerCycle);
+  const first = E.round(m, 1, 0), again = E.round(m, 1, B);
   ok(first.cycle === 0 && again.cycle === 1, 'cycle counter');
-}
-// a subject comes back only after every other block has had its day
-for (const m of ['r', 'c']) {
-  const K = D.perDay[m], blocks = D.lanes[m][0].length / K, lastDay = {};
-  for (let day = 0; day < 60; day++) for (let n = 1; n <= K; n++) E.round(m, n, day).slots.forEach(s => {
-    if (lastDay[s] !== undefined && lastDay[s] !== day) ok(day - lastDay[s] >= blocks, `subject back after ${day - lastDay[s]} days, want ${blocks} (${m} day ${day})`);
-    lastDay[s] = day;
-  });
 }
 // growing the bank later: a block that joins on day 5 plays that day, changes nothing before it, and nothing repeats on consecutive days
 {
-  const m = 'r', K = D.perDay[m], blocks = D.lanes[m][0].length / K;
-  if (blocks >= 3) {
+  const m = 'r', K = D.perDay[m], blocks = blockSizes(m).length;
+  if (blocks >= 3 && !(D.sizes || {})[m]) {
     const small = Object.assign({}, D, { lanes: { r: D.lanes.r.map(l => l.slice(0, (blocks - 1) * K)), c: D.lanes.c } });
     const late = Object.assign({}, D, { born: { r: Array.from({ length: blocks }, (_, b) => (b === blocks - 1 ? blocks + 2 : b)) } });
     const Es = G.create(small), El = G.create(late), debut = blocks + 2;
@@ -90,7 +91,7 @@ for (const m of ['r', 'c']) {
   }
 }
 // day 0 is dealt exactly as written
-['r', 'c'].forEach(m => { for (let n = 1; n <= D.perDay[m]; n++) { const want = D.lanes[m].map(l => D.prompts[l[n - 1][0]].q).sort(), got = E.round(m, n, 0).prompts.map(p => p.q).sort(); ok(JSON.stringify(want) === JSON.stringify(got), 'day 0 round ' + n); } });
+['r', 'c'].forEach(m => { for (let n = 1; n <= E.round(m, 1, 0).count; n++) { const want = D.lanes[m].map(l => D.prompts[l[n - 1][0]].q).sort(), got = E.round(m, n, 0).prompts.map(p => p.q).sort(); ok(JSON.stringify(want) === JSON.stringify(got), 'day 0 round ' + n); } });
 // spelling leniency a player would notice
 const find = q => D.prompts.find(p => p.q.startsWith(q));
 [['Name a rapper', 'eminnem', 'Eminem'], ['Name a rapper', 'kendrik lamar', 'Kendrick Lamar'], ['Name a river', 'missisipi', 'Mississippi'], ['Name a cocktail', 'margerita', 'Margarita'],
@@ -106,6 +107,7 @@ const find = q => D.prompts.find(p => p.q.startsWith(q));
  ['Name a famous event in history', 'titanic', 'Titanic sinks'], ['Name a famous event in history', 'moon landing', 'Moon landing'], ['Name something with a well-known temperature', 'body temp', 'Normal body temperature'],
  ['Name something in American government', 'amendments', 'Amendments to the Constitution'], ['Name a scoring play', 'grand slam', 'Grand slam'], ['Name a drink container', 'big gulp', 'Big Gulp'],
 ].forEach(([q, typed, want]) => { const p = find(q); if (!p) return ok(false, 'spot-check question missing: ' + q); const j = E.judge(p, typed); ok(j.status === 'ok' && j.display === want, `"${typed}" on "${q}" gave ${j.status} ${j.display || ''}`); });
-console.log(`bank: rare ${D.lanes.r[0].length} rounds a cycle (${D.perDay.r} a day), closest ${D.lanes.c[0].length} (${D.perDay.c} a day); questions ${D.prompts.length}; checks ${checks}; failures ${fails.length}`);
+console.log(`bank: rare ${D.lanes.r[0].length} rounds in blocks of ${blockSizes('r').join('/')}, closest ${D.lanes.c[0].length} in blocks of ${blockSizes('c').join('/')}; questions ${D.prompts.length}; checks ${checks}; failures ${fails.length}`);
+warnings.forEach(w => console.log('  NOTE ' + w));
 fails.slice(0, 40).forEach(f => console.log('  FAIL ' + f));
 process.exit(fails.length ? 1 : 0);

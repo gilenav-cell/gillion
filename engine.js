@@ -136,11 +136,18 @@
       return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
     }
     function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
-    var schedCache = {}, permCache = {};
+    var schedCache = {}, permCache = {}, blockCache = {};
+    // A block is normally perDay rounds; data.sizes can make one bigger (extra rounds opened up for its day).
+    function blocks(mode) {
+      if (blockCache[mode]) return blockCache[mode];
+      var n = data.lanes[mode][0].length, k = data.perDay[mode], sizes = (data.sizes && data.sizes[mode]) || [], out = [], at = 0;
+      while (at < n) { var sz = sizes[out.length] > 0 ? Math.floor(sizes[out.length]) : k; sz = Math.min(sz, n - at); out.push({ start: at, size: sz }); at += sz; }
+      return (blockCache[mode] = out);
+    }
     function schedule(mode, day) {
       var key = mode + ':' + day;
       if (schedCache[key]) return schedCache[key];
-      var B = data.lanes[mode][0].length / data.perDay[mode], given = (data.born && data.born[mode]) || [], born = [], last = [], turns = [], b, d, pick = 0;
+      var B = blocks(mode).length, given = (data.born && data.born[mode]) || [], born = [], last = [], turns = [], b, d, pick = 0;
       for (b = 0; b < B; b++) { born.push(typeof given[b] === 'number' ? given[b] : b); last.push(-1); turns.push(0); }
       for (d = 0; d <= day; d++) {
         pick = -1;
@@ -154,7 +161,7 @@
     function perm(mode, lane, block, turn) {
       var key = mode + lane + ':' + block + ':' + turn;
       if (permCache[key]) return permCache[key];
-      var k = data.perDay[mode], p = [], i, t;
+      var k = blocks(mode)[block].size, p = [], i, t;
       for (i = 0; i < k; i++) p.push(i);
       if (turn > 0) {
         var r = rng(hash('gillion|' + mode + '|' + lane + '|' + block + '|' + turn));
@@ -163,14 +170,13 @@
       return (permCache[key] = p);
     }
     function round(mode, number, day) {
-      var lanes = data.lanes[mode], k = data.perDay[mode];
-      var d = Math.max(0, day | 0), j = Math.max(1, Math.min(k, number | 0)) - 1;
-      var s = schedule(mode, d), picks = [], slots = [], i, t;
+      var lanes = data.lanes[mode], d = Math.max(0, day | 0), s = schedule(mode, d), blk = blocks(mode)[s.block], k = blk.size;
+      var j = Math.max(1, Math.min(k, number | 0)) - 1, picks = [], slots = [], i, t;
       for (i = 0; i < lanes.length; i++) {
-        var si = s.block * k + perm(mode, i, s.block, s.turn)[j], sl = lanes[i][si];
+        var si = blk.start + perm(mode, i, s.block, s.turn)[j], sl = lanes[i][si];
         picks.push(data.prompts[sl[s.turn % sl.length]]); slots.push(i + ':' + si);
       }
-      var r = rng(hash('order|' + mode + '|' + (d * k + j)));
+      var r = rng(hash('order|' + mode + '|' + (d * data.perDay[mode] + j)));
       for (i = picks.length - 1; i > 0; i--) { var x = Math.floor(r() * (i + 1)); t = picks[i]; picks[i] = picks[x]; picks[x] = t; }
       return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: s.turn, block: s.block, repeat: false };
     }

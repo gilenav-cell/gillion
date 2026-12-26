@@ -20,12 +20,14 @@ with sync_playwright() as pw:
         for mode in 'rc':
             pg.click('#mode-'+mode)
             while pg.is_enabled('#round-prev'): pg.click('#round-prev')
-            for rnd in range(per[mode]):
-                row = (day % 2) * per[mode] + rnd          # days 0 and 1 are dealt exactly as written; day 2 starts a reshuffled cycle
+            cnt = pg.evaluate("([m, d]) => window.GillionEngine.create(window.GILLION_DATA).round(m, 1, d).count", [mode, day])
+            for rnd in range(cnt):
+                info = pg.evaluate("([m, n, d]) => { const x = window.GillionEngine.create(window.GILLION_DATA).round(m, n, d); return {turn: x.cycle, row: +x.slots[0].split(':')[1]}; }", [mode, rnd + 1, day])
+                row = info['row']                          # a block's first turn is dealt exactly as written; later turns are reshuffled
                 pg.click('#start'); tot=0; seenq=set()
                 for qi in range(8):
                     pg.wait_for_function(WAITQ, arg=[qi+1]); q=pg.inner_text('#prompt')
-                    if day < 2: assert q in r[mode][row], (day, mode, rnd, q)
+                    if info['turn'] == 0: assert q in r[mode][row], (day, mode, rnd, q)
                     assert q not in seenq; seenq.add(q)
                     if (rnd+qi)%5==0:
                         pg.fill('#answer','zzzzqqq'); pg.press('#answer','Enter'); pg.wait_for_selector('#feedback .miss')
@@ -34,7 +36,7 @@ with sync_playwright() as pw:
                 pg.wait_for_function("document.body.dataset.screen === 'results'")
                 assert pg.inner_text('#res-total') == str(tot), (mode, rnd, pg.inner_text('#res-total'), tot)
                 assert pg.locator('#res-bag svg').count()==1 and pg.locator('#tower .floor.you').count()==1
-                last = rnd == per[mode] - 1
+                last = rnd == cnt - 1
                 want = 'NEXT ROUND' if not last else ('ON TO CLOSEST ROUND 1' if mode == 'r' else 'ALL OF TODAY\u2019S ROUNDS PLAYED')
                 assert pg.inner_text('#next-round').upper() == want, pg.inner_text('#next-round')
                 pg.click('#next-round'); assert pg.evaluate('document.body.dataset.screen')=='home'

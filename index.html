@@ -362,9 +362,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=13"></script>
-<script src="engine.js?v=13"></script>
-<script src="scene.js?v=13"></script>
+<script src="data.js?v=14"></script>
+<script src="engine.js?v=14"></script>
+<script src="scene.js?v=14"></script>
 <script>
 (function () {
   'use strict';
@@ -376,7 +376,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 13, updAsked = 0;
+  var BUILD = 14, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -494,7 +494,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   function keyFor(m, r) { return m + '-' + (1000 + DAY * 100 + r); }
   function roundKey() { return keyFor(S.mode, S.round); }
   function isToday(k) { var n = +String(k).slice(2) - 1000 - DAY * 100; return n >= 1 && n <= 99; }
-  function roundCount(m) { return D.perDay[m]; }
+  function roundCount(m) { return E.round(m, 1, DAY).count; }     // today's number of rounds in this mode
 
   /* ── The high roller: an original little character who starts broke and gets better dressed at every rank,
         standing on a coin stack that grows with the bank ── */
