@@ -182,7 +182,14 @@
       return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: s.turn, block: s.block, repeat: !!(enc && row0 >= enc[0] && row0 < enc[1]) };
     }
 
-    return { judge: judge, best: best, round: round, candidates: candidates };
+    // The Daily Challenge: one fixed set of 8 questions per mode per day, the same for everyone (see data.daily).
+    function daily(mode, day) {
+      var rows = (data.daily && data.daily[mode]) || [], d = Math.max(0, day | 0);
+      if (!rows.length) return round(mode, 1, d);
+      return { prompts: rows[d % rows.length].map(function (i) { return data.prompts[i]; }), count: 1, id: d };
+    }
+
+    return { judge: judge, best: best, round: round, candidates: candidates, daily: daily };
   }
 
   var RANKS = [

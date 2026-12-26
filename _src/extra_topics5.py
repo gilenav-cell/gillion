@@ -170,6 +170,25 @@ for _row in _NEWC:
 # subject does not match the lane it sits in.
 CAT_OVERRIDE = {'organ': 'Science', 'olysport': 'Sports & Games', 'subject': 'Everyday', 'streaming': 'Brands',
                 'altitude': 'Science', 'amendment': 'History & Civics', 'caffeine': 'Food & Drink', 'phonenum': 'Everyday Numbers', 'topspeed': 'Science'}
+CAT_OVERRIDE.update({'sleuth': 'Characters', 'salad': 'Food & Drink', 'milbase': 'Places', 'oscaractor': 'People', 'wrestlemove': 'Sports & Games',
+                     'warmovie': 'Titles', 'telecom': 'Brands', 'instr': 'Everyday', 'rings': 'Sports', 'celebheight': 'Pop Culture', 'deep': 'Geography',
+                     'volts': 'Science', 'lifespan': 'Science', 'cooktime': 'Food & Drink', 'timeofday': 'Dates & Life', 'screensize': 'Everyday Numbers'})
+# Daily Challenge: 5 Rare + 5 Closest a day. DAILY_FRESH[day] = a set made of brand-new questions (day 0 = 26 Dec); they are not
+# in any regular round. DAILY_ONLY = every subject written for the challenge as (lane, question(s), first day it may be drawn
+# for a later challenge); lanes as in LANE_NAMES.
+_DR = {'sleuth': 'Name a fictional detective, spy or cop (TV, movies, books or cartoons)', 'salad': 'Name a kind of salad or salad dressing',
+       'milbase': 'Name a US military base or fort (old names count)', 'oscar': 'Name an actor or actress who has won an Oscar for acting',
+       'wrestle': 'Name a wrestling move or submission hold (pro wrestling counts)', 'war': 'Name a war movie',
+       'telecom': 'Name a phone, cable or internet company', 'instr': 'Name a musical instrument'}
+_DC = {'deep': fam('Name a famous deep place, wreck or dive'), 'rings': fam('Name an athlete who won closest to'), 'height': fam('Name a famous person who stands closest to'),
+       'volts': fam('Name something that runs on (or puts out)'), 'life': fam('Name an animal that typically lives closest to'),
+       'tod': fam('Name something with a set time of day'), 'screen': fam('Name a gadget or screen that measures'), 'cook': fam('Name a food that takes closest to')}
+DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
+                   'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]}}
+DAILY_ONLY = {'r': [(0, _DR['sleuth'], 1), (1, _DR['salad'], 1), (2, _DR['milbase'], 1), (3, _DR['oscar'], 1), (4, _DR['wrestle'], 1), (5, _DR['war'], 1),
+                    (6, _DR['telecom'], 1), (7, _DR['instr'], 1)],
+              'c': [(0, _DC['deep'], 1), (1, _DC['rings'], 1), (2, _DC['life'], 1), (3, _DC['volts'], 1), (4, _DC['height'], 1), (5, _DC['tod'], 1),
+                    (6, _DC['screen'], 1), (7, _DC['cook'], 1)]}
 _NEWR = [
  ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
   'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'], ['Name a character from Family Guy', 'Name a kind of pie (sweet or savory)', 'Name a city or town in Florida', 'Name an NBA player (past or present)',

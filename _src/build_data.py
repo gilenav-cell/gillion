@@ -1698,18 +1698,67 @@ for _f in 'abcd':
     exec(open('extra_topics10%s.py' % _f).read())
 exec(open('extra_topics15.py').read())
 exec(open('extra_topics16.py').read())
+exec(open('extra_topics17.py').read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())
 exec(open('extra_topics12.py').read())
 exec(open('extra_topics13.py').read())
 exec(open('extra_topics14.py').read())
+exec(open('extra_topics18.py').read())
 exec(open('extra_topics5.py').read())
+# ── Daily Challenge: one set of 8 Rare + 8 Closest questions per day, the same for everyone. A day's set is either brand-new
+# questions written for it (DAILY_FRESH) or one question from each lane of the bank. Sets for today and tomorrow are frozen in
+# daily_frozen.json the first time they are built, so adding rounds during the day never changes a challenge people are playing.
+import datetime, random
+try: _zi = __import__('zoneinfo').ZoneInfo('America/New_York'); _now = datetime.datetime.now(_zi)
+except Exception: _now = datetime.datetime.utcnow() - datetime.timedelta(hours=5)
+_today = max(0, ((_now - datetime.timedelta(hours=4)).date() - datetime.date(2026, 12, 26)).days)
+try: _frozen = json.load(open('daily_frozen.json'))
+except Exception: _frozen = {}
+DAILY_DAYS, DAILY_N = 120, 5
+def _daily_pool(m, li, d):
+    rows = LANES[m][li]
+    enc = ENCORE.get(m)
+    pool = [sl for i, sl in enumerate(rows) if not (enc and enc[0] <= i < enc[1])]
+    for lane, item, first in DAILY_ONLY[m]:              # subjects written for the challenge join its pool from their first free day
+        if lane == li and first <= d: pool.append(slot(m, item))
+    return pool
+DAILY = {'r': [], 'c': []}
+_orders, _prevds, _count = {}, {'r': set(), 'c': set()}, {}
+for _d in range(DAILY_DAYS):
+    _fz = _frozen.get(str(_d))
+    for _m in 'rc':
+        if _fz and _d <= _today + 1 and len(_fz[_m]) == DAILY_N and all((_m, q) in QI for q in _fz[_m]):
+            qs_ = _fz[_m]
+        elif _d in DAILY_FRESH:
+            qs_ = [q if isinstance(q, str) else q[0] for q in DAILY_FRESH[_d][_m]]
+        else:
+            qs_ = []
+            for _li in sorted(random.Random(f'dailylanes|{_m}|{_d}').sample(range(8), DAILY_N)):
+                pool = _daily_pool(_m, _li, _d)
+                n = _count.get((_m, _li), 0); _count[(_m, _li)] = n + 1
+                cyc, k = divmod(n, len(pool))
+                key = (_m, _li, cyc, len(pool))
+                if key not in _orders:
+                    _orders[key] = list(range(len(pool))); random.Random(f'daily|{_m}|{_li}|{cyc}|{len(pool)}').shuffle(_orders[key])
+                order = _orders[key]
+                if PROMPTS[pool[order[k]][0]]['ds'] in _prevds[_m] and k + 1 < len(order):      # never the same subject two days running
+                    order[k], order[k + 1] = order[k + 1], order[k]
+                sl = pool[order[k]]
+                qs_.append(PROMPTS[sl[(_d + 1 + len(sl) // 2) % len(sl)]]['q'])
+            random.Random(f'dailyorder|{_m}|{_d}').shuffle(qs_)
+        assert len(qs_) == DAILY_N and len({PROMPTS[QI[(_m, q)]]['ds'] for q in qs_}) == DAILY_N, (_d, _m, qs_)
+        DAILY[_m].append([QI[(_m, q)] for q in qs_])
+        _prevds[_m] = {PROMPTS[QI[(_m, q)]]['ds'] for q in qs_}
+        if _d <= _today + 1: _frozen.setdefault(str(_d), {})[_m] = qs_
+json.dump({k: v for k, v in _frozen.items() if int(k) <= _today + 1}, open('daily_frozen.json', 'w'), ensure_ascii=False, indent=0)
 # Keep only what the bank uses, then renumber.
-_used = sorted({pi for m in 'rc' for lane in LANES[m] for sl in lane for pi in sl})
+_used = sorted({pi for m in 'rc' for lane in LANES[m] for sl in lane for pi in sl} | {pi for m in 'rc' for row in DAILY[m] for pi in row})
 _map = {old: new for new, old in enumerate(_used)}
 PROMPTS = [PROMPTS[i] for i in _used]
 LANES = {m: [[[_map[pi] for pi in sl] for sl in lane] for lane in LANES[m]] for m in 'rc'}
+DAILY = {m: [[_map[pi] for pi in row] for row in DAILY[m]] for m in 'rc'}
 DS = {k: v for k, v in DS.items() if k in {p['ds'] for p in PROMPTS}}
 LANE_NAMES = {'r': ['Characters', 'Food & Drink', 'Places', 'People', 'Sports & Games', 'Titles', 'Brands', 'Everyday'],
               'c': ['Geography', 'Sports', 'What Year', 'Science', 'Pop Culture', 'Dates & Life', 'Everyday Numbers', 'Mixed Bag']}
@@ -1733,6 +1782,7 @@ for m in 'rc':
         sz.append(s_); at += s_
     BLOCKS[m] = sz
     assert all(x < y for x, y in zip(BORN.get(m, []), BORN.get(m, [])[1:])) and len(BORN.get(m, [])) <= len(sz), ('bad BORN', m)
+out['daily'] = DAILY
 if SIZES: out['sizes'] = SIZES
 if ENCORE: out['encore'] = ENCORE
 if BORN: out['born'] = BORN

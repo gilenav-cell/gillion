@@ -21,8 +21,13 @@ for (const m of ['r', 'c']) {
   ok(D.lanes[m].length === 8, m + ' lanes');
   D.lanes[m].forEach((lane, li) => lane.forEach((slot, si) => (isEncore(m, lane, slot, si) ? [] : slot).forEach(pi => {
     ok(!seen.has(pi), 'question in two slots: ' + D.prompts[pi].q); seen.add(pi);
-    const p = D.prompts[pi], ents = D.ds[p.ds], tag = m + li + ':' + si;
+    const p = D.prompts[pi], tag = m + li + ':' + si;
     ok(!dsOwner[p.ds] || dsOwner[p.ds] === tag, 'answer list in two slots: ' + p.ds); dsOwner[p.ds] = tag;
+    checkPrompt(p, m);
+  })));
+}
+function checkPrompt(p, m) {
+    const ents = D.ds[p.ds];
     ok(p.m === m, 'wrong mode ' + p.q);
     ok(p.a.some(a => a[1] === 100), 'no 100-pt answer: ' + p.q);
     ok(p.a.every(a => a[1] >= 5 && a[1] <= 100), 'points out of range: ' + p.q);
@@ -40,7 +45,24 @@ for (const m of ['r', 'c']) {
       if (j.status === 'ok' && j.ei !== a[0]) ok(valid.has(j.ei), `typo "${t}" matched non-answer in ${p.q}`);
     });
     ['', '   ', 'zzzzqqq', 'asdfghjkl', '<b>x</b>', 'the'].forEach(txt => ok(E.judge(p, txt).status !== 'ok', `junk "${txt}" scored on ${p.q}`));
-  })));
+}
+// the Daily Challenge: 5 + 5 questions a day, five different subjects per mode, nothing repeated the next day,
+// and a day made of brand-new questions shares no subject with the regular rounds
+const inBank = new Set(Object.keys(dsOwner)), freshSeen = new Set();
+ok(D.daily && D.daily.r.length === D.daily.c.length && D.daily.r.length >= 60, 'daily schedule missing or short');
+for (const m of ['r', 'c']) {
+  let prev = new Set();
+  D.daily[m].forEach((row, d) => {
+    const got = E.daily(m, d);
+    ok(row.length === 5 && got.prompts.length === 5 && got.prompts.every((p, i) => p === D.prompts[row[i]]), `daily ${m} day ${d} is not 5 questions`);
+    const subj = new Set(row.map(pi => D.prompts[pi].ds));
+    ok(subj.size === 5, `daily ${m} day ${d} repeats a subject`);
+    ok(![...subj].some(s => prev.has(s)), `daily ${m} day ${d} repeats a subject from the day before`);
+    prev = subj;
+    row.forEach(pi => { if (!seen.has(pi)) { seen.add(pi); checkPrompt(D.prompts[pi], m); } });
+    if (d === 0) row.forEach(pi => ok(!inBank.has(D.prompts[pi].ds), 'day 0 challenge question is also in a regular round: ' + D.prompts[pi].q));
+  });
+  ok(E.daily(m, D.daily[m].length + 3).prompts[0] === D.prompts[D.daily[m][3][0]], 'daily schedule does not wrap');
 }
 ok(seen.size === D.prompts.length, 'unused prompts in data: ' + (D.prompts.length - seen.size));
 // the daily deck

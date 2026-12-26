@@ -1,0 +1,34 @@
+{
+"0": {
+"r": [
+"Name an actor or actress who has won an Oscar for acting",
+"Name a kind of salad or salad dressing",
+"Name a fictional detective, spy or cop (TV, movies, books or cartoons)",
+"Name a wrestling move or submission hold (pro wrestling counts)",
+"Name a war movie"
+],
+"c": [
+"Name a famous person who stands closest to 5 feet 6 inches tall",
+"Name a food that takes closest to 45 minutes to cook",
+"Name an athlete who won closest to 5 championships as a player (NBA, NFL, MLB or NHL)",
+"Name an animal that typically lives closest to 30 years",
+"Name something with a set time of day (like the 4 PM closing bell), closest to 7:00 PM Eastern"
+]
+},
+"1": {
+"r": [
+"Name a yoga pose or a common stretch",
+"Name a famous painter",
+"Name a river",
+"Name a play by Shakespeare",
+"Name a Disney princess (Elsa and Anna count)"
+],
+"c": [
+"Name a drink (or pill) with closest to 150 mg of caffeine per serving",
+"Name an NFL team with closest to 5 Super Bowl wins (through the February 2025 game)",
+"Name one of the 30 biggest US cities with a population closest to 2.5 million (city limits, 2020 Census)",
+"Name a food or drink serving with closest to 1,000 calories",
+"Name a famous movie with a running time closest to 3 hours"
+]
+}
+}

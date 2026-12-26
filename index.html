@@ -24,7 +24,7 @@ button{cursor:pointer;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .wrap{max-width:480px;margin:0 auto;padding:18px 18px 44px}
 .screen{display:none}
-body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen="play"] #play,body[data-screen="results"] #results,body[data-screen="scores"] #scores{display:block}
+body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen="play"] #play,body[data-screen="results"] #results,body[data-screen="scores"] #scores,body[data-screen="daily"] #daily{display:block}
 .kicker{margin:0;font:800 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .cta{display:block;width:100%;min-height:60px;border:0;border-radius:14px;background:var(--acc);color:var(--ink);font:800 15px/1 var(--display);letter-spacing:.05em;box-shadow:0 5px 0 color-mix(in srgb,var(--acc) 45%,#000);transition:transform .08s,box-shadow .08s}
 .cta:active{transform:translateY(4px);box-shadow:0 1px 0 color-mix(in srgb,var(--acc) 45%,#000)}
@@ -54,6 +54,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     <p class="or">NO CODE YET?</p>
     <button type="button" class="ghost" id="join-new">Start a new room</button>
     <button type="button" class="ghost" id="join-solo">Play without a room</button>
+    <button type="button" class="ghost" id="join-daily">Just play today&rsquo;s Daily Challenge</button>
   </form>
 </section>
 
@@ -104,6 +105,11 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 #join-form .cta{margin-top:10px}
 .or{margin:10px 0 2px;text-align:center;font:800 11px/1 var(--body);letter-spacing:.14em;color:var(--mute)}
 #join-err{margin:4px 0 0}
+.dailybtn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;width:100%;margin:14px 0 0;padding:12px 12px 12px 14px;text-align:left;border:1.5px solid var(--gold);border-radius:14px;background:color-mix(in srgb,var(--gold) 9%,var(--panel))}
+.dailybtn b{display:block;font:800 13px/1 var(--display);letter-spacing:.04em;color:var(--gold)}
+.dailybtn small{display:block;margin-top:6px;font:700 12px/1.3 var(--body);color:var(--mute)}
+.dailybtn i{font:800 11px/1 var(--display);font-style:normal;letter-spacing:.06em;color:var(--ink);background:var(--gold);padding:10px 11px;border-radius:9px}
+.dailybtn:active{background:color-mix(in srgb,var(--gold) 16%,var(--panel))}
 </style>
 <section id="home" class="screen">
   <header class="brand">
@@ -129,6 +135,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </div>
   <button type="button" id="start" class="cta">START ROUND <span id="start-num">1</span></button>
   <p id="played" class="played" hidden></p>
+  <button type="button" id="daily-open" class="dailybtn"><span><b>DAILY CHALLENGE</b><small id="daily-sub">10 questions &middot; one try &middot; world leaderboard</small></span><i id="daily-go">PLAY</i></button>
   <ol class="rules">
     <li><span>Everyone picks the same mode and round number, then hits start. <em>Same number, same 8 questions.</em></span></li>
     <li><span>You get 25 seconds per question. <em>A wrong guess costs time, not points, so keep typing.</em></span></li>
@@ -371,10 +378,81 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </div>
 </section>
 
+<!-- ───────── DAILY CHALLENGE ───────── -->
+<style>
+#daily{--acc:var(--gold)}
+#daily .sub{margin:0 0 16px}
+#dly-form{display:grid;gap:8px;margin:0 0 4px}
+#dly-form label{font:800 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+#dly-name{height:56px;padding:0 14px;border:2px solid var(--line);border-radius:14px;background:var(--panel);font:800 19px/1 var(--body);outline:0;min-width:0}
+#dly-name:focus{border-color:var(--gold)}
+#dly-form .cta{margin-top:8px}
+.legs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.leg{padding:12px 14px;border-radius:12px;background:var(--panel);border:1.5px solid var(--line)}
+.leg small{display:block;font:800 10px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.leg b{display:block;margin-top:7px;font:900 26px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--hot)}
+.leg[data-m="c"] b{color:var(--ice)}
+.leg i{display:block;margin-top:5px;font:700 11px/1.2 var(--body);font-style:normal;color:var(--mute)}
+#dly-place{margin:8px 0 0;font:800 13px/1.3 var(--body);color:var(--gold)}
+#dly-live{margin-top:22px}
+#daily .board .gap{display:block;padding:0 12px;border:0;background:none;color:var(--mute);font:800 12px/1 var(--body);letter-spacing:.08em;text-align:center}
+#daily .recap .sep{display:block;padding:8px 2px 0;background:none;font:800 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+#dly-copy-fallback{width:100%;height:118px;margin:0 0 8px;padding:10px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);font-size:14px}
+#dly-intro[hidden],#dly-mid[hidden],#dly-done[hidden],#dly-recap-box[hidden],#dly-copy[hidden],#dly-title[hidden]{display:none}
+</style>
+<section id="daily" class="screen">
+  <p class="kicker" id="dly-kicker">Daily Challenge</p>
+  <h2 class="sc-title" id="dly-title">ONE SHOT A DAY</h2>
+  <div id="dly-intro">
+    <p class="sub">Five Rare questions, then five Closest. Everyone gets the same 10 today. You get one try, then your score goes on the world leaderboard.</p>
+    <form id="dly-form" autocomplete="off" novalidate>
+      <label for="dly-name">Your name on the leaderboard</label>
+      <input id="dly-name" type="text" maxlength="14" autocapitalize="words" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="First name">
+      <p class="miss" id="dly-err" hidden></p>
+      <button type="submit" class="cta" id="dly-start">START THE CHALLENGE</button>
+    </form>
+  </div>
+  <div id="dly-mid" hidden>
+    <div class="legs">
+      <div class="leg" data-m="r"><small>Rare leg</small><b id="dly-mid-r">0</b><i id="dly-mid-rn"></i></div>
+      <div class="leg" data-m="c"><small>Closest leg</small><b id="dly-mid-c">&ndash;</b><i id="dly-mid-cn">up next</i></div>
+    </div>
+    <p class="sub" id="dly-mid-note"></p>
+    <button type="button" class="cta" id="dly-next">START THE CLOSEST LEG</button>
+  </div>
+  <div id="dly-done" hidden>
+    <div class="reshead">
+      <div>
+        <h2 class="rankname" id="dly-rank">Broke</h2>
+        <p class="total"><b id="dly-total">0</b><span id="dly-max">/ 1,000 pts</span></p>
+        <p id="dly-place"></p>
+      </div>
+      <div class="bigbag" id="dly-bag" aria-hidden="true"></div>
+    </div>
+    <div class="legs">
+      <div class="leg" data-m="r"><small>Rare leg</small><b id="dly-done-r">0</b><i class="dly-of">out of 500</i></div>
+      <div class="leg" data-m="c"><small>Closest leg</small><b id="dly-done-c">0</b><i class="dly-of">out of 500</i></div>
+    </div>
+  </div>
+  <section class="live" id="dly-live">
+    <h3 class="h3">World leaderboard <small id="dly-status"></small></h3>
+    <ol class="board" id="dly-board"></ol>
+  </section>
+  <div class="actions">
+    <button type="button" id="dly-home" class="ghost">Back</button>
+    <button type="button" id="dly-copy" class="ghost" hidden>Copy my result</button>
+  </div>
+  <textarea id="dly-copy-fallback" hidden readonly aria-label="Your result, ready to copy"></textarea>
+  <div id="dly-recap-box" hidden>
+    <h3 class="h3">Your answers</h3>
+    <ol class="recap" id="dly-recap"></ol>
+  </div>
+</section>
+
 </main>
-<script src="data.js?v=22"></script>
-<script src="engine.js?v=22"></script>
-<script src="scene.js?v=22"></script>
+<script src="data.js?v=23"></script>
+<script src="engine.js?v=23"></script>
+<script src="scene.js?v=23"></script>
 <script>
 (function () {
   'use strict';
@@ -386,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 22, updAsked = 0;
+  var BUILD = 23, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -395,7 +473,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     try {
       fetch('version.json?t=' + now, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
         var scr = document.body.dataset.screen;
-        if (!j || !(j.v > BUILD) || scr === 'play' || scr === 'results') return;
+        if (!j || !(j.v > BUILD) || scr === 'play' || scr === 'results' || scr === 'daily') return;
         var tried = 0; try { tried = +sessionStorage.getItem('gillion-upd') || 0; } catch (e) {}
         if (now - tried < 180000) return;                     // tried a moment ago: do not loop
         try { sessionStorage.setItem('gillion-upd', String(now)); } catch (e) {}
@@ -428,6 +506,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   // Keeps a round alive across a page reload (for example when the game is updated mid-round).
   function stash() {
     try {
+      if (game && game.ch) { localStorage.removeItem(GKEY); return; }       // a Daily Challenge leg keeps its own record (see chSave)
       if (!game || (game.phase !== 'answer' && game.phase !== 'reveal')) { localStorage.removeItem(GKEY); return; }
       localStorage.setItem(GKEY, JSON.stringify({ t: Date.now(), mode: S.mode, round: S.round, i: game.i, total: game.total, log: game.log, phase: game.phase,
         qs: game.prompts.map(function (p) { return p.q; }) }));
@@ -481,6 +560,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     document.body.dataset.screen = screen; window.scrollTo(0, 0);
     demo(screen === 'home');
     if (screen === 'home') checkUpdate();
+    if (screen !== 'daily' && !(CH && CH.done && !CH.sent)) wbClose();
     if (SCN) { if (screen === 'play') SCN.start(); else SCN.stop(); }
     if (RSCN) { if (screen === 'results') { RSCN.start(); RSCN.layout(); } else RSCN.stop(); }
     if (screen === 'play') fitScene();
@@ -580,35 +660,41 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     var p = S.played[roundKey()];
     $('played').hidden = p == null;
     if (p != null) $('played').textContent = 'You already played this one and scored ' + p + '.';
+    renderDailyCard();
   }
   function setMode(m) { S.mode = m; save(); renderHome(); }
   function setRound(n) { S.round = Math.max(1, Math.min(roundCount(S.mode), n)); save(); renderHome(); }
 
   /* ── Play ── */
   function focusAnswer() { try { $('answer').focus({ preventScroll: true }); } catch (e) { $('answer').focus(); } }
+  // In a Daily Challenge the bank runs across both legs, and the ranks stretch to fit its top score.
+  function bankNow() { return game.ch ? game.ch.base + game.total : game.total; }
+  function rankPts() { return game.ch ? bankNow() * G.MAX / CH_MAX : game.total; }
   function renderHud(pump) {
-    var st = G.rank(game.total), bag = $('bag'), full = Math.min(1, game.total / G.MAX);
-    $('bank').textContent = game.total;
+    var st = G.rank(rankPts()), bag = $('bag'), full = Math.min(1, rankPts() / G.MAX);
+    $('bank').textContent = bankNow();
     $('rank-name').textContent = G.RANKS[st].name;
     if (bag.dataset.st !== String(st)) { bag.innerHTML = bagSVG(st); bag.dataset.st = String(st); }
     bag.style.width = Math.round(28 + 10 * full) + 'px';
     if (pump) { bag.classList.remove('pump'); void bag.offsetWidth; bag.classList.add('pump'); }
-    var pips = $('pips'); pips.textContent = '';
+    var pips = $('pips'); pips.textContent = ''; pips.style.gridTemplateColumns = 'repeat(' + game.prompts.length + ',1fr)';
     for (var i = 0; i < game.prompts.length; i++) {
       var pip = el('i'), e = game.log[i];
       pip.dataset.h = e ? heat(e.pts) : (i === game.i && game.phase === 'answer' ? 'now' : '');
       pips.appendChild(pip);
     }
   }
-  function startRound() {
-    var info = E.round(S.mode, S.round, DAY);
-    game = { prompts: info.prompts, i: -1, total: 0, log: [], phase: 'count', raf: 0, timer: 0 };
+  function startRound() { launch(E.round(S.mode, S.round, DAY).prompts, MODE_NAME[S.mode], null); }
+  // Starts 8 questions. ch is set for a Daily Challenge leg ({ leg, log }); a leg that was interrupted carries on after its last locked answer.
+  function launch(prompts, label, ch) {
+    game = { prompts: prompts, i: -1, total: 0, log: [], phase: 'count', raf: 0, timer: 0, ch: ch || null };
+    if (ch && ch.log.length) { game.log = ch.log.slice(0, prompts.length); game.i = game.log.length - 1; game.log.forEach(function (e) { game.total += e.pts | 0; }); }
     stash();
-    if (scene()) SCN.set(0);
+    if (scene()) SCN.set(rankPts());
     show('play');
     $('play').classList.remove('hurry');
-    $('q-count').textContent = '1/' + game.prompts.length;
-    $('q-cat').textContent = MODE_NAME[S.mode];
+    $('q-count').textContent = (game.i + 2) + '/' + game.prompts.length;
+    $('q-cat').textContent = label;
     $('prompt').textContent = 'Get ready';
     $('answer').value = ''; $('lock').textContent = 'LOCK IN';
     $('feedback').textContent = '';
@@ -667,6 +753,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     game.total += pts;
     var entry = { q: p.q, m: p.m, t: p.t || '', status: res.status, display: res.display || '', val: res.val || '', pts: pts, best: bestLine(p, pts) };
     game.log.push(entry);
+    if (game.ch && CH) { CH.legs[game.ch.leg].log = game.log.slice(); chSave(); }
     renderHud(pts > 0);
     var box = el('div', 'reveal'); box.dataset.heat = heat(pts);
     box.appendChild(el('span', 'pts', '+' + pts));
@@ -678,7 +765,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     $('feedback').textContent = ''; $('reveal-slot').textContent = ''; $('reveal-slot').appendChild(box);
     var line = G.quip(p.m, pts, res.status === 'timeout');
     try { if (navigator.vibrate) navigator.vibrate(pts >= 100 ? [16, 40, 16] : pts > 0 ? 12 : 0); } catch (e) {}
-    if (SCN && !$('scene').classList.contains('off')) SCN.score(pts, game.total, { say: line }); else box.appendChild(el('p', 'quip', line));
+    if (SCN && !$('scene').classList.contains('off')) SCN.score(pts, rankPts(), { say: line }); else box.appendChild(el('p', 'quip', line));
     $('answer').value = '';
     $('lock').textContent = game.i === game.prompts.length - 1 ? 'RESULTS' : 'NEXT';
     stash();
@@ -703,6 +790,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     var a = $('answer'); a.classList.remove('shake'); void a.offsetWidth; a.classList.add('shake');
   }
   function finish() {
+    if (game.ch) return finishLeg();
     game.phase = 'done'; stash();
     S.played[roundKey()] = game.total; save();
     if (ROOM.on) postScore(game.total);
@@ -730,20 +818,21 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       tower.appendChild(f);
     }
     var list = $('recap'); list.textContent = '';
-    game.log.forEach(function (e) {
-      var li = el('li'); li.dataset.heat = heat(e.pts);
-      li.appendChild(el('span', 'p', String(e.pts)));
-      var d = el('div');
-      d.appendChild(el('p', 'q', e.q));
-      var a = el('p', 'a', e.status === 'timeout' ? 'No answer' : e.display + (e.val ? ' \u00b7 ' + e.val : ''));
-      a.appendChild(el('small', '', e.status === 'timeout' ? 'Out of time' : G.tier(e.m, e.pts)));
-      d.appendChild(a);
-      if (e.best) d.appendChild(el('p', 'b', e.best));
-      li.appendChild(d); list.appendChild(li);
-    });
+    game.log.forEach(function (e) { list.appendChild(recapItem(e)); });
     recapOpen = {}; renderRecapRoom();
     $('copy-fallback').hidden = true; $('copy').textContent = 'Copy my result';
     nextLabel(); renderLive();
+  }
+  function recapItem(e) {
+    var li = el('li'); li.dataset.heat = heat(e.pts);
+    li.appendChild(el('span', 'p', String(e.pts)));
+    var d = el('div');
+    d.appendChild(el('p', 'q', e.q));
+    var a = el('p', 'a', e.status === 'timeout' ? 'No answer' : e.display + (e.val ? ' \u00b7 ' + e.val : ''));
+    a.appendChild(el('small', '', e.status === 'timeout' ? 'Out of time' : G.tier(e.m, e.pts)));
+    d.appendChild(a);
+    if (e.best) d.appendChild(el('p', 'b', e.best));
+    li.appendChild(d); return li;
   }
   // Under each of my answers: what everyone else in the room put for that question. Closed until tapped, so the list stays short.
   var recapOpen = {};
@@ -772,12 +861,15 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       li.appendChild(box);
     });
   }
-  function shareText() {
-    var squares = game.log.map(function (e) {
+  function squaresFor(mode, log) {
+    return log.map(function (e) {
       var p = e.pts;
-      if (S.mode === 'c') return p >= 100 ? '\ud83c\udfaf' : p >= 90 ? '\ud83d\udfe9' : p >= 70 ? '\ud83d\udfe8' : p >= 40 ? '\ud83d\udfe7' : p > 0 ? '\ud83d\udfe5' : '\u2b1b';
+      if (mode === 'c') return p >= 100 ? '\ud83c\udfaf' : p >= 90 ? '\ud83d\udfe9' : p >= 70 ? '\ud83d\udfe8' : p >= 40 ? '\ud83d\udfe7' : p > 0 ? '\ud83d\udfe5' : '\u2b1b';
       return p >= 100 ? '\ud83d\udfea' : p >= 85 ? '\ud83d\udfe9' : p >= 60 ? '\ud83d\udfe8' : p >= 30 ? '\ud83d\udfe7' : p > 0 ? '\ud83d\udfe5' : '\u2b1b';
     }).join('');
+  }
+  function shareText() {
+    var squares = squaresFor(S.mode, game.log);
     return 'GILLION \u00b7 ' + MODE_NAME[S.mode] + ' \u00b7 Round ' + S.round + '\n' + game.total + '/800 \u00b7 ' + G.RANKS[G.rank(game.total)].name.toUpperCase() + '\n' + squares;
   }
   function copyResult() {
@@ -972,6 +1064,181 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     joinRoom(code, name); renderHome(); show('home');
   }
 
+  /* ── Daily Challenge: 8 Rare + 8 Closest, the same 16 for everyone that day, one try, and a board anyone on the site shares ──
+     Progress is saved after every answer, so closing the page never gives a second try: you carry on from the next question. */
+  var CKEY = 'gillion.daily', LEGS = ['r', 'c'];
+  var LEG_N = E.daily('r', 0).prompts.length, LEG_MAX = LEG_N * 100, CH_MAX = LEG_MAX * 2, CH_Q = LEG_N * 2;      // 5 + 5 questions, 1,000 points
+  var CH = null;                 // { day, name, legs: [{ log }, { log }], done, ts, sent }
+  function chLoad() {
+    CH = null;
+    try { var o = JSON.parse(localStorage.getItem(CKEY)); if (o && o.day === DAY && Array.isArray(o.legs) && o.legs.length === 2 && Array.isArray(o.legs[0].log) && Array.isArray(o.legs[1].log) && o.n === LEG_N) CH = o; } catch (e) {}
+  }
+  function chSave() { try { if (CH) localStorage.setItem(CKEY, JSON.stringify(CH)); } catch (e) {} }
+  function chFresh() {
+    if (CH && CH.day !== DAY) CH = null;
+    if (!CH) chLoad();
+    if (CH && !CH.done && CH.legs[1].log.length >= LEG_N) { CH.done = true; CH.ts = CH.ts || Date.now(); CH.sent = false; chSave(); }   // closed on the last reveal
+  }
+  function legTotal(k) { var t = 0; CH.legs[k].log.forEach(function (e) { t += e.pts | 0; }); return t; }
+  function chTotal() { return legTotal(0) + legTotal(1); }
+  function chAnswered() { return CH ? CH.legs[0].log.length + CH.legs[1].log.length : 0; }
+  function fmtN(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function cleanName(s) { return String(s == null ? '' : s).replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 14); }
+  function renderDailyCard() {
+    if (!$('daily-open')) return;
+    chFresh();
+    var sub = $('daily-sub'), go = $('daily-go');
+    if (CH && CH.done) { sub.textContent = 'You scored ' + fmtN(chTotal()) + ' of ' + fmtN(CH_MAX) + ' today'; go.textContent = 'BOARD'; }
+    else if (CH && chAnswered() > 0) { sub.textContent = 'In progress \u00b7 question ' + (chAnswered() + 1) + ' of ' + CH_Q; go.textContent = 'RESUME'; }
+    else { sub.textContent = CH_Q + ' questions \u00b7 one try \u00b7 world leaderboard'; go.textContent = 'PLAY'; }
+  }
+  function openDaily() { chFresh(); renderDaily(); wbOpen(); show('daily'); }
+  function renderDaily() {
+    var st = CH && CH.done ? 'done' : (CH && chAnswered() > 0 ? 'mid' : 'intro');
+    $('dly-kicker').textContent = 'Daily Challenge \u00b7 ' + dayLabel(DAY);
+    $('dly-intro').hidden = st !== 'intro'; $('dly-mid').hidden = st !== 'mid'; $('dly-done').hidden = st !== 'done';
+    $('dly-title').hidden = st === 'done'; $('dly-recap-box').hidden = st !== 'done'; $('dly-copy').hidden = st !== 'done';
+    $('dly-copy-fallback').hidden = true; $('dly-copy').textContent = 'Copy my result';
+    $('dly-home').textContent = st === 'done' ? 'BACK TO THE ROUNDS' : 'Back'; $('dly-home').className = st === 'done' ? 'cta' : 'ghost';
+    if (st === 'intro') { $('dly-title').textContent = 'ONE SHOT A DAY'; $('dly-name').value = (CH && CH.name) || ROOM.name || ''; $('dly-err').hidden = true; }
+    if (st === 'mid') {
+      var r = CH.legs[0].log.length, c = CH.legs[1].log.length, half = r >= LEG_N && !c;
+      $('dly-title').textContent = half ? 'HALFWAY' : 'PICK IT BACK UP';
+      $('dly-mid-r').textContent = legTotal(0); $('dly-mid-rn').textContent = r >= LEG_N ? 'out of ' + LEG_MAX : r + ' of ' + LEG_N + ' answered';
+      $('dly-mid-c').textContent = c ? legTotal(1) : '\u2013'; $('dly-mid-cn').textContent = c ? c + ' of ' + LEG_N + ' answered' : 'up next';
+      $('dly-mid-note').textContent = half ? 'Now ' + LEG_N + ' Closest questions. Each one hides a number, and the nearest answer scores the most.'
+        : 'Your answers so far are locked in. You carry on from question ' + (r + c + 1) + ' of ' + CH_Q + '.';
+      $('dly-next').textContent = half ? 'START THE CLOSEST LEG' : 'CONTINUE THE CHALLENGE';
+    }
+    if (st === 'done') {
+      var total = chTotal(), rk = G.rank(total * G.MAX / CH_MAX), top = rk === G.RANKS.length - 1;
+      $('dly-rank').textContent = G.RANKS[rk].name; $('dly-rank').dataset.top = top ? '1' : '0';
+      $('dly-total').textContent = fmtN(total); $('dly-bag').innerHTML = bagSVG(rk); $('dly-max').textContent = '/ ' + fmtN(CH_MAX) + ' pts';
+      Array.prototype.forEach.call(document.querySelectorAll('#daily .dly-of'), function (x) { x.textContent = 'out of ' + LEG_MAX; });
+      $('dly-done-r').textContent = legTotal(0); $('dly-done-c').textContent = legTotal(1);
+      var list = $('dly-recap'); list.textContent = '';
+      LEGS.forEach(function (m, k) {
+        list.appendChild(el('li', 'sep', MODE_NAME[m] + ' leg \u00b7 ' + legTotal(k) + ' pts'));
+        CH.legs[k].log.forEach(function (e) { list.appendChild(recapItem(e)); });
+      });
+    }
+    renderWorld();
+  }
+  function dailyStart(ev) {
+    ev.preventDefault();
+    chFresh();
+    if (CH && (CH.done || chAnswered() > 0)) return renderDaily();
+    var name = cleanName($('dly-name').value);
+    if (!name) { $('dly-err').hidden = false; $('dly-err').textContent = 'Type a name for the leaderboard first.'; $('dly-name').focus(); return; }
+    CH = { day: DAY, n: LEG_N, name: name, legs: [{ log: [] }, { log: [] }], done: false, ts: 0, sent: false };
+    if (!ROOM.name) { ROOM.name = name; saveRoom(); }
+    chSave(); startLeg();
+  }
+  function startLeg() {
+    if (!CH || CH.done) return renderDaily();
+    var k = CH.legs[0].log.length >= LEG_N ? 1 : 0, m = LEGS[k];
+    document.body.dataset.mode = m;
+    launch(E.daily(m, CH.day).prompts, 'Daily \u00b7 ' + MODE_NAME[m], { leg: k, log: CH.legs[k].log, base: k ? legTotal(0) : 0 });
+  }
+  function finishLeg() {
+    var k = game.ch.leg;
+    game.phase = 'done'; clearTimeout(game.timer); cancelAnimationFrame(game.raf);
+    CH.legs[k].log = game.log.slice();
+    if (k === 1) { CH.done = true; CH.ts = Date.now(); CH.sent = false; }
+    chSave(); game = null;
+    try { $('answer').blur(); } catch (e) {}
+    renderDaily(); wbOpen(); show('daily');
+  }
+  function dailyShare() {
+    var site = /^https?:$/.test(location.protocol) ? '\n' + (location.host + location.pathname).replace(/\/(index\.html)?$/, '') : '';
+    return 'GILLION \u00b7 Daily Challenge \u00b7 ' + dayLabel(CH.day) + '\n' + fmtN(chTotal()) + '/' + fmtN(CH_MAX) + ' \u00b7 ' + G.RANKS[G.rank(chTotal() * G.MAX / CH_MAX)].name.toUpperCase()
+      + '\n' + squaresFor('r', CH.legs[0].log) + ' Rare ' + legTotal(0) + '\n' + squaresFor('c', CH.legs[1].log) + ' Closest ' + legTotal(1) + site;
+  }
+  function dailyCopy() {
+    if (!CH || !CH.done) return;
+    var text = dailyShare();
+    var ok = function () { $('dly-copy').textContent = 'Copied'; setTimeout(function () { $('dly-copy').textContent = 'Copy my result'; }, 1800); };
+    var manual = function () { var t = $('dly-copy-fallback'); t.hidden = false; t.value = text; t.focus(); t.select(); $('dly-copy').textContent = 'Select and copy below'; };
+    try { navigator.clipboard.writeText(text).then(ok, manual); } catch (e) { manual(); }
+  }
+
+  /* The world leaderboard. Each finished phone publishes one small retained record for the day (name, total, the two legs) on the
+     same public relays the rooms use; anyone who opens the board gets every record for today. There is no sign-in, so it runs on trust. */
+  var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0 };
+  function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
+  function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts } : null; }
+  function wbApply(m) {
+    if (!m || m.g !== 1 || typeof m.id !== 'string' || !/^[A-Z]{8}$/.test(m.id) || typeof m.n !== 'string' || m.id === ROOM.id) return;
+    var r = Math.round(+m.r), c = Math.round(+m.c), p = Math.round(+m.p);
+    if (!(r >= 0 && r <= LEG_MAX && c >= 0 && c <= LEG_MAX && p === r + c) || !(m.ts > 0) || m.ts > Date.now() + 600000) return;
+    var old = WB.rows[m.id];
+    if (!old || m.ts < old.ts) WB.rows[m.id] = { id: m.id, n: cleanName(m.n) || 'Player', p: p, r: r, c: c, ts: m.ts };   // first finish counts
+  }
+  function wbClose() { clearTimeout(WB.t); WB.t = 0; WB.links.forEach(function (c) { try { c.end(true); } catch (e) {} }); WB.links = []; WB.status = 'off'; }
+  function wbStatus() {
+    var L = WB.links;
+    WB.status = L.some(function (c) { return c.connected; }) ? 'live' : (L.length && L.every(function (c) { return c._failed; }) ? 'off' : 'connecting');
+    renderWorld();
+  }
+  function wbSoon() { if (WB.t) return; WB.t = setTimeout(function () { WB.t = 0; renderWorld(); }, 200); }
+  function wbPublish() {
+    var mine = wbMine(); if (!mine) return;
+    WB.rows[mine.id] = mine;
+    var body = JSON.stringify(mine);
+    WB.links.forEach(function (c) {
+      if (!c.connected) return;
+      try {
+        c.publish(wbRoot() + mine.id, body, { qos: 1, retain: true }, function (err) {
+          if (err || !CH || !CH.done) return;
+          if (!CH.sent) { CH.sent = true; chSave(); }
+          if (document.body.dataset.screen !== 'daily') wbClose();
+        });
+      } catch (e) {}
+    });
+  }
+  function wbOpen() {
+    if (WB.day !== DAY) { wbClose(); WB.rows = {}; WB.day = DAY; }
+    var mine = wbMine(); if (mine) WB.rows[mine.id] = mine;
+    if (!RELAY) { WB.status = 'off'; return renderWorld(); }
+    if (WB.links.length) { wbPublish(); return renderWorld(); }
+    WB.status = 'connecting'; renderWorld();
+    ensureMqtt(function () {
+      if (WB.links.length || WB.day !== DAY) return;
+      var root = wbRoot(), day = WB.day;
+      BROKERS.forEach(function (url) {
+        var c;
+        try { c = window.mqtt.connect(url, { clientId: 'gillion_d' + ROOM.id + '_' + rid(5), clean: true, reconnectPeriod: 4000, connectTimeout: 8000, keepalive: 30 }); } catch (e) { return; }
+        c.on('connect', function () { c._failed = false; c.subscribe(root + '#', { qos: 1 }); wbPublish(); wbStatus(); });
+        c.on('message', function (topic, payload) {
+          if (day !== WB.day || topic.indexOf(root) !== 0) return;
+          try { wbApply(JSON.parse(payload.toString())); } catch (e) {}
+          wbSoon();
+        });
+        ['close', 'offline', 'error'].forEach(function (ev) { c.on(ev, function () { if (!c.connected) c._failed = true; wbStatus(); }); });
+        WB.links.push(c);
+      });
+      wbStatus();
+    });
+  }
+  function worldRow(i, p) {
+    var b = el('b', '', fmtN(p.p)); b.appendChild(el('small', '', G.RANKS[G.rank(p.p * G.MAX / CH_MAX)].name));
+    return boardRow(String(i + 1), p, b, (i === 0 ? 'lead ' : '') + (p.id === ROOM.id ? 'me' : ''));
+  }
+  function renderWorld() {
+    var box = $('dly-board'); if (!box) return;
+    var rows = Object.keys(WB.rows).map(function (k) { return WB.rows[k]; }).sort(function (a, b) { return b.p - a.p || a.ts - b.ts; });
+    var n = rows.length, me = -1, TOP = 25;
+    rows.forEach(function (p, i) { if (p.id === ROOM.id) me = i; });
+    $('dly-status').textContent = !RELAY ? 'this phone only' : WB.status === 'live' ? 'live \u00b7 ' + n + (n === 1 ? ' player' : ' players') + ' today' : WB.status === 'connecting' ? 'connecting\u2026' : 'offline, will retry';
+    $('dly-place').textContent = me < 0 ? '' : !RELAY || WB.status !== 'live' ? '' : 'You are #' + (me + 1) + ' of ' + n + ' today';
+    box.textContent = '';
+    if (!n) { box.appendChild(el('li', 'empty', RELAY && WB.status === 'connecting' ? 'Loading today\u2019s scores\u2026' : 'No scores yet today. Be the first on the board.')); return; }
+    rows.slice(0, TOP).forEach(function (p, i) { box.appendChild(worldRow(i, p)); });
+    if (me >= TOP) { if (me > TOP) box.appendChild(el('li', 'gap', '\u22ef')); box.appendChild(worldRow(me, rows[me])); }
+    var shown = Math.min(n, TOP) + (me >= TOP ? 1 : 0);
+    if (n > shown) box.appendChild(el('li', 'gap', '+ ' + (n - shown) + ' more'));
+  }
+
   /* ── Scorekeeper ── */
   function totalOf(p) { var t = 0; for (var k in p.s) t += (p.s[k] | 0); return t; }
   function renderScores() {
@@ -1022,6 +1289,15 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   $('round-prev').addEventListener('click', function () { setRound(S.round - 1); });
   $('round-next').addEventListener('click', function () { setRound(S.round + 1); });
   $('start').addEventListener('click', startRound);
+  $('daily-open').addEventListener('click', openDaily);
+  $('dly-form').addEventListener('submit', dailyStart);
+  $('dly-next').addEventListener('click', startLeg);
+  $('dly-copy').addEventListener('click', dailyCopy);
+  $('dly-home').addEventListener('click', function () { renderHome(); show('home'); });
+  $('join-daily').addEventListener('click', function () {
+    var nm = cleanName($('join-name').value);
+    ROOM.on = false; ROOM.solo = true; if (nm) ROOM.name = nm; saveRoom(); disconnect(); renderHome(); openDaily();
+  });
   $('join-form').addEventListener('submit', function (ev) { ev.preventDefault(); lobbyJoin(false); });
   $('join-new').addEventListener('click', function () { lobbyJoin(true); });
   $('join-solo').addEventListener('click', function () { ROOM.on = false; ROOM.solo = true; saveRoom(); disconnect(); renderHome(); show('home'); });
@@ -1036,6 +1312,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   });
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden) checkUpdate();
+    if (!document.hidden && document.body.dataset.screen === 'daily') wbOpen();
     if (document.hidden || !ROOM.on) return;
     if (!ROOM.links.length) return connect();
     ROOM.links.forEach(function (c) { if (!c.connected && !c.reconnecting) { try { c.reconnect(); } catch (e) {} } });
@@ -1079,6 +1356,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       $('res-scores').textContent = 'All totals';
       if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); applyState(myState()); connect(); renderRoomBar(); }
     }
+    if (RELAY && CH && CH.done && !CH.sent) wbOpen();
     if (tryResume()) return;
     if (RELAY && !ROOM.on && (!ROOM.solo || /^#(room-)?[A-Za-z]{4}$/.test(location.hash || ''))) openLobby('');
     if (document.body.dataset.screen === 'home') demo(true);
