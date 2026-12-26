@@ -450,9 +450,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=29"></script>
-<script src="engine.js?v=29"></script>
-<script src="scene.js?v=29"></script>
+<script src="data.js?v=30"></script>
+<script src="engine.js?v=30"></script>
+<script src="scene.js?v=30"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 29, updAsked = 0;
+  var BUILD = 30, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1060,7 +1060,13 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   }
   function renderRoomBar() {
     var bar = $('roombar'); if (!bar) return;
-    bar.hidden = !ROOM.on; if (!ROOM.on) return;
+    bar.hidden = !ROOM.on && !RELAY;
+    $('room-invite').hidden = !ROOM.on; $('room-change').textContent = ROOM.on ? 'Change' : 'Join a room';
+    if (!ROOM.on) {                      // not in a room: the same slim bar offers one, nothing else on the home screen changes
+      $('room-code').textContent = 'SOLO'; $('room-meta').dataset.s = '';
+      $('room-meta').textContent = 'Playing with others? Join their room for a live scoreboard.';
+      return;
+    }
     var n = Object.keys(ROOM.players).length;
     $('room-code').textContent = ROOM.code;
     var meta = $('room-meta');
@@ -1397,7 +1403,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     if (CH && !CH.done && CH.cur) { startLeg(); return; }                       // mid-question when the page went away, time still left
     if (CH && CH.note) { renderDaily(); wbOpen(); show('daily'); return; }      // its time ran out while away: say so, then carry on
     if (tryResume()) return;
-    if (RELAY && !ROOM.on && (!ROOM.solo || /^#(room-)?[A-Za-z]{4}$/.test(location.hash || ''))) openLobby('');
+    if (RELAY && !ROOM.on && /^#(room-)?[A-Za-z]{4}$/.test(location.hash || '')) openLobby('');       // an invite link goes to the join screen; everyone else lands on home
     if (document.body.dataset.screen === 'home') demo(true);
   }
   var hot = window.claude && window.claude.hot;

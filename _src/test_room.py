@@ -25,7 +25,8 @@ try:
     b = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
     R = 'ws://127.0.0.1:8766'
     A = page(b, R)
-    assert A.evaluate('document.body.dataset.screen') == 'lobby'
+    assert A.evaluate('document.body.dataset.screen') == 'home' and A.inner_text('#room-change') == 'Join a room'   # lands on home, no name or code needed
+    A.click('#room-change'); assert A.evaluate('document.body.dataset.screen') == 'lobby'
     A.click('#join-new'); assert A.is_visible('#join-err')                         # name is required
     A.fill('#join-name', 'Gil'); A.click('#join-new')
     A.wait_for_function("document.body.dataset.screen === 'home' && !document.getElementById('roombar').hidden")
@@ -33,7 +34,7 @@ try:
     B = page(b, R, '#room-' + code)                                                  # invite link pre-fills the code
     assert B.input_value('#join-code') == code
     B.fill('#join-name', 'Ciana'); B.click('#join-go')
-    C = page(b, R); C.fill('#join-name', 'Dana'); C.fill('#join-code', 'zz'); C.click('#join-go'); assert C.is_visible('#join-err')
+    C = page(b, R); C.click('#room-change'); C.fill('#join-name', 'Dana'); C.fill('#join-code', 'zz'); C.click('#join-go'); assert C.is_visible('#join-err')
     C.fill('#join-code', code.lower()); C.click('#join-go')
     for pg in (A, B, C): pg.wait_for_function("document.getElementById('room-meta').textContent.includes('3 players') && document.getElementById('room-meta').textContent.includes('live')")
     # round 1: everyone plays, every phone ends up with the same board
@@ -89,11 +90,12 @@ try:
     assert A.locator('#standings b >> text=Zed').count() == 0 and '<b>Zed</b>' in A.inner_text('#standings')
     # relay unreachable: the game still plays and shows my own score; nothing crashes
     E = page(b, 'ws://127.0.0.1:9')
-    E.fill('#join-name', 'Solo'); E.click('#join-new'); E.wait_for_function("document.body.dataset.screen === 'home'")
+    E.click('#room-change'); E.fill('#join-name', 'Solo'); E.click('#join-new'); E.wait_for_function("document.body.dataset.screen === 'home'")
     te = play(E, 'mid'); E.wait_for_timeout(600)
     assert board(E, '#board-round') == [['Solo', str(te)]] and 'offline' in E.inner_text('#live-status')
     # play without a room: no lobby next time, manual scorekeeper still there
-    F = page(b, R); F.click('#join-solo'); assert F.evaluate('document.body.dataset.screen') == 'home' and F.is_hidden('#roombar')
+    F = page(b, R); assert F.evaluate('document.body.dataset.screen') == 'home' and F.inner_text('#room-code') == 'SOLO'
+    F.click('#room-change'); F.click('#join-solo'); assert F.evaluate('document.body.dataset.screen') == 'home' and F.is_hidden('#room-invite')
     F.reload(); F.wait_for_timeout(200); assert F.evaluate('document.body.dataset.screen') == 'home'
     tf = play(F, 'best'); assert F.is_hidden('#live')
     # Claude-page build (no relay): never shows the lobby, manual scorekeeper works as before
@@ -102,7 +104,7 @@ try:
     Gp.click('#sc-back'); tg = play(Gp, 'mid'); assert Gp.is_hidden('#live') and Gp.inner_text('#res-total') == str(tg)
     # screenshots for one visual check
     S = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2).new_page(); S.add_init_script(f"window.GILLION_BROKERS = ['{R}'];")
-    S.goto(URL); S.wait_for_timeout(700); S.screenshot(path='shot_lobby.png')
+    S.goto(URL); S.wait_for_timeout(700); S.click('#room-change'); S.screenshot(path='shot_lobby.png')
     S.fill('#join-name', 'Gil'); S.fill('#join-code', code); S.click('#join-go'); S.wait_for_timeout(900); S.screenshot(path='shot_home2.png')
     S.click('#start'); S.wait_for_function(WAITQ, arg=[1], timeout=8000)
     a = S.evaluate(PICK, [S.inner_text('#prompt'), 'best']); S.fill('#answer', a['t']); S.press('#answer', 'Enter'); S.wait_for_timeout(700); S.screenshot(path='shot_reveal2.png')

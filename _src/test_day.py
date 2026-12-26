@@ -21,7 +21,7 @@ def rows(pg, sel): return pg.eval_on_selector_all(sel + ' li', "els => els.map(e
 try:
   with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
-    A = page(b, 0); A.fill('#join-name', 'Ann'); A.click('#join-new'); code = A.inner_text('#room-code')
+    A = page(b, 0); A.click('#room-change'); A.fill('#join-name', 'Ann'); A.click('#join-new'); A.wait_for_function("document.body.dataset.screen === 'home' && document.getElementById('room-code').textContent !== 'SOLO'"); code = A.inner_text('#room-code')
     B = page(b, 0, '#room-' + code); B.fill('#join-name', 'Bo'); B.click('#join-go')
     ta, qa = play(A); tb, qb = play(B); assert qa == qb, 'same day, same round: same questions in the same order'
     A.wait_for_function("document.querySelectorAll('#board-round li:not(.wait)').length === 2")

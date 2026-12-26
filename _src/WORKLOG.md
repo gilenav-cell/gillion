@@ -11,7 +11,7 @@
 - Long-term organisation of days/rotation: "later on we'll figure out how to organize it". Do not change how days work without his yes.
 - savta repo: only its gillion/ folder (a forwarding page) may ever be touched. Close any Chrome tabs I open. Leave no test data.
 
-## State (build 27, live at https://gilenav-cell.github.io/gillion/)
+## State (build 29, live at https://playgillion.com; old github.io address forwards)
 - Rare: 31 rounds open today. Closest: 16 open (1-6, 13-16 unique; 7-12 are earlier subjects with new numbers).
 - One block per mode: at 4am ET on 27 Dec the whole bank comes back reshuffled (Closest with the next target numbers).
 - Round recap ("See the room") live since build 19.
@@ -69,6 +69,17 @@
   in his Chrome (signed in to GitHub): repo gilenav-cell/gillion -> Settings -> Pages -> confirm custom domain shows playgillion.com
   and tick Enforce HTTPS when it is offered (can take a while). Verify the game loads at playgillion.com and www.playgillion.com,
   rooms connect (status "live"), then tell him the link. Close any tabs opened.
+
+## 12:55pm 26 Dec: DOMAIN SWITCH DONE (Gil said "Switch now")
+- Live address is now https://playgillion.com (CNAME file in the site repo, copied by deploy.sh from CNAME.ready; Enforce HTTPS
+  ticked in the repo's Pages settings; certificate valid in Gil's Chrome). www and the old github.io address forward to it.
+  deploy.sh now checks https://playgillion.com/version.json. Phones start fresh on the new address (name, room, today's scores).
+- Nothing further to do for the domain unless he reports a problem.
+
+## 1:00pm 26 Dec: build 30
+- Gil: "Make the site land on the home screen, I don't want people to have to enter their name and group code just to get in."
+  Done: boot never opens the lobby unless the link carries #room-CODE. When not in a room, the existing room bar slot shows
+  "SOLO ... Join a room" (renderRoomBar); that button opens the lobby. Tests updated (test_room, test_day, test_daily).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).

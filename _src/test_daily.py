@@ -30,7 +30,8 @@ try:
     R = 'ws://127.0.0.1:8767'
     # A: arrives cold, takes the lobby shortcut, has to give a name, plays both legs perfectly
     A = page(b, R)
-    assert A.evaluate('document.body.dataset.screen') == 'lobby'
+    assert A.evaluate('document.body.dataset.screen') == 'home' and A.inner_text('#room-code') == 'SOLO' and A.is_hidden('#room-invite')   # no name or code needed to get in
+    A.click('#room-change'); A.wait_for_function("document.body.dataset.screen === 'lobby'")
     A.click('#join-daily'); A.wait_for_function("document.body.dataset.screen === 'daily'")
     assert A.is_visible('#dly-intro') and not A.is_visible('#dly-mid') and not A.is_visible('#dly-done')
     A.wait_for_function("document.getElementById('dly-status').textContent.includes('live')")
@@ -59,7 +60,7 @@ try:
     regular = set(q for m in 'rc' for r in json.load(open('rounds_built.json'))[m] for q in r)
     assert not (set(qa) & regular), set(qa) & regular
     # B: in from the home screen, plays badly; both boards agree
-    B = page(b, R); B.click('#join-solo'); B.wait_for_function("document.body.dataset.screen === 'home'")
+    B = page(b, R); B.wait_for_function("document.body.dataset.screen === 'home'")
     assert B.inner_text('#daily-go') == 'PLAY'
     B.screenshot(path='shot_daily_home.png', full_page=True)
     B.click('#daily-open'); B.wait_for_function("document.querySelectorAll('#dly-board li.lead').length === 1")
@@ -73,7 +74,7 @@ try:
     for pg in (A, B): pg.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 2"); assert board(pg) == want, board(pg)
     assert B.inner_text('#dly-place') == 'You are #2 of 2 today' and B.locator('#dly-board li.me .nm i').inner_text() == 'YOU'
     # C: leaves in the middle of the Rare leg (reload). No second try: the three answers stand and play carries on at question 4.
-    C = page(b, R); C.click('#join-solo'); C.click('#daily-open'); C.fill('#dly-name', 'Dana'); C.click('#dly-start')
+    C = page(b, R); C.click('#daily-open'); C.fill('#dly-name', 'Dana'); C.click('#dly-start')
     qc = []; r1 = leg(C, 'mid', 1, 3, qc)
     # leaving mid-question never buys time: after a reload the same question is back at once with what is left of its clock
     C.wait_for_function(WAITQ, arg=[4]); q4 = C.inner_text('#prompt'); dl = C.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).cur.deadline")
@@ -116,7 +117,7 @@ try:
     txt = A.input_value('#dly-copy-fallback')
     assert 'Daily Challenge' in txt and '1,000/1,000' in txt and 'Rare 500' in txt and 'Closest 500' in txt, txt
     # a latecomer who never plays still sees the whole board
-    L = page(b, R); L.click('#join-daily'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3")
+    L = page(b, R); L.click('#daily-open'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3")
     assert board(L) == want and L.inner_text('#dly-place') == '' and L.is_visible('#dly-start')
     # regular rounds are untouched: back to the rounds, play Rare round 1
     A.click('#dly-home'); A.wait_for_function("document.body.dataset.screen === 'home'")
@@ -129,7 +130,7 @@ try:
     A.wait_for_function("document.body.dataset.screen === 'results'"); assert A.inner_text('#res-total') == '800'
     # a regular round interrupted by a reload still resumes the old way (the challenge does not get in its way)
     # the next day: a new set, a fresh try, an empty board
-    N = page(b, R, day=1); N.click('#join-solo'); assert N.inner_text('#daily-go') == 'PLAY'
+    N = page(b, R, day=1); assert N.inner_text('#daily-go') == 'PLAY'
     N.click('#daily-open'); N.wait_for_function("document.getElementById('dly-status').textContent.includes('live')"); time.sleep(.4)
     assert board(N) == [] and 'DEC 27' in N.inner_text('#dly-kicker').upper(), (board(N), N.inner_text('#dly-kicker'))
     N.fill('#dly-name', 'Gil'); N.click('#dly-start'); N.wait_for_function(WAITQ, arg=[1]); assert N.inner_text('#prompt') not in qa
@@ -140,7 +141,7 @@ try:
     O.wait_for_function("!document.getElementById('dly-done').hidden")
     assert board(O) == [['1', 'Solo', '1,000']] and 'this phone only' in O.inner_text('#dly-status')
     # small phone: the home button and the done screen fit
-    S = page(b, R, w=360, h=640); S.click('#join-solo'); S.screenshot(path='shot_daily_home_small.png', full_page=True)
+    S = page(b, R, w=360, h=640); S.screenshot(path='shot_daily_home_small.png', full_page=True)
     box = S.eval_on_selector('#daily-open', "e => { const r = e.getBoundingClientRect(); return [r.width, r.height, e.scrollWidth <= e.clientWidth + 1]; }")
     assert box[2] and box[1] < 80, box
     print('daily tests OK; errors:', errs); assert not errs
