@@ -314,7 +314,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 .recap .a{margin:0;font-weight:800;line-height:1.3}
 .recap .a small{font:800 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-left:6px}
 .recap .b{margin:4px 0 0;font-size:13px;color:var(--mute);font-weight:700}
-#recap-hint{font:800 10px/1.2 var(--body);letter-spacing:.06em;color:var(--mute);margin-left:6px;text-transform:none}
+#recap-hint,#dly-recap-hint{font:800 10px/1.2 var(--body);letter-spacing:.06em;color:var(--mute);margin-left:6px;text-transform:none}
+#dly-recap-hint{display:block;margin:7px 0 0}#dly-recap-hint[hidden]{display:none}
 .recap li.has-oth{cursor:pointer}
 .recap .oth-t{margin:8px 0 0;padding:0;border:0;background:none;color:var(--acc);font:800 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase}
 .recap .oth-t::after{content:' \25be'} .recap li.open .oth-t::after{content:' \25b4'}
@@ -456,15 +457,15 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </div>
   <textarea id="dly-copy-fallback" hidden readonly aria-label="Your result, ready to copy"></textarea>
   <div id="dly-recap-box" hidden>
-    <h3 class="h3">Your answers</h3>
+    <h3 class="h3"><span id="dly-recap-title">Your answers</span> <small id="dly-recap-hint" hidden>tap a question to see the top 3 answers worldwide</small></h3>
     <ol class="recap" id="dly-recap"></ol>
   </div>
 </section>
 
 </main>
-<script src="data.js?v=52"></script>
-<script src="engine.js?v=52"></script>
-<script src="scene.js?v=52"></script>
+<script src="data.js?v=53"></script>
+<script src="engine.js?v=53"></script>
+<script src="scene.js?v=53"></script>
 <script>
 (function () {
   'use strict';
@@ -476,7 +477,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 52, updAsked = 0;
+  var BUILD = 53, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1206,20 +1207,70 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     try { navigator.clipboard.writeText(text).then(ok, manual); } catch (e) { manual(); }
   }
 
-  /* The world leaderboard. Each finished phone publishes one small retained record for the day (name, total, the two legs) on the
+  /* The world leaderboard. Each finished phone publishes one small retained record for the day (name, total, the two legs, its ten answers) on the
      same public relays the rooms use; anyone who opens the board gets every record for today. There is no sign-in, so it runs on trust. */
   // Only the HiveMQ relay keeps records for people who arrive later (checked 26 Dec: the EMQX one passes live messages on but stores nothing),
   // and its first connection can take 7 seconds, so the board also reaches it by its second address and waits longer before giving up.
   var WB_BROKERS = window.GILLION_BROKERS || (BROKERS ? BROKERS.concat(['wss://mqtt-dashboard.com:8884/mqtt']) : null);
   var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0, since: 0 };
   function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
-  function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts } : null; }
+  function chAns() { var out = []; CH.legs.forEach(function (L) { L.log.forEach(function (e) { out.push(e.status === 'timeout' ? '' : String(e.display || '').slice(0, 80)); }); }); return out; }
+  function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts, a: chAns() } : null; }
   function wbApply(m) {
     if (!m || m.g !== 1 || typeof m.id !== 'string' || !/^[A-Z]{8}$/.test(m.id) || typeof m.n !== 'string' || m.id === ROOM.id) return;
     var r = Math.round(+m.r), c = Math.round(+m.c), p = Math.round(+m.p);
     if (!(r >= 0 && r <= LEG_MAX && c >= 0 && c <= LEG_MAX && p === r + c) || !(m.ts > 0) || m.ts > Date.now() + 600000) return;
+    var a = Array.isArray(m.a) && m.a.length === CH_Q ? m.a.map(function (x) { return typeof x === 'string' ? x.slice(0, 80) : ''; }) : null;
     var old = WB.rows[m.id];
-    if (!old || m.ts < old.ts) WB.rows[m.id] = { id: m.id, n: cleanName(m.n) || 'Player', p: p, r: r, c: c, ts: m.ts };   // first finish counts
+    if (!old || m.ts < old.ts) WB.rows[m.id] = { id: m.id, n: cleanName(m.n) || 'Player', p: p, r: r, c: c, ts: m.ts, a: a };   // first finish counts
+    else if (a && !old.a && m.ts === old.ts) old.a = a;      // the same finish, sent again from a newer build that lists its answers
+  }
+  /* The top answers of the day, under each question of your recap once you have finished. A record only lists what its player
+     answered; every answer is scored again on this phone against today's questions, so nothing that isn't on a list can show up. */
+  var chOpen = {}, WBJ = {};
+  function chPrompt(i) { return E.daily(LEGS[i < LEG_N ? 0 : 1], WB.day).prompts[i % LEG_N]; }
+  function rowAns(row) {
+    var k = row.id + ':' + row.ts;
+    if (!WBJ[k]) WBJ[k] = row.a.map(function (t, i) { var r = t ? E.judge(chPrompt(i), t) : null; return r && r.status === 'ok' ? { d: r.display, v: r.val, pts: r.pts } : null; });
+    return WBJ[k];
+  }
+  function worldTop(i, rows) {
+    var by = {}, list = [];
+    rows.forEach(function (row) {
+      var x = rowAns(row)[i]; if (!x) return;
+      var g = by['$' + x.d];
+      if (!g) { g = by['$' + x.d] = { d: x.d, v: x.v, pts: x.pts, n: 0, who: '', ts: Infinity, me: false }; list.push(g); }
+      g.n++; if (row.id === ROOM.id) g.me = true;
+      if (row.ts < g.ts) { g.ts = row.ts; g.who = row.n; }
+    });
+    return list.sort(function (a, b) { return b.pts - a.pts || b.n - a.n || a.ts - b.ts; }).slice(0, 3);
+  }
+  function renderRecapWorld() {
+    var list = $('dly-recap'); if (!list || !CH || !CH.done || WB.day !== CH.day) return;
+    var rows = Object.keys(WB.rows).map(function (k) { return WB.rows[k]; }).filter(function (r) { return r.a && r.a.length === CH_Q && rowAns(r).some(Boolean); });
+    var n = rows.length, others = rows.filter(function (r) { return r.id !== ROOM.id; }).length;
+    $('dly-recap-title').textContent = others ? 'Today\u2019s answers' : 'Your answers';
+    $('dly-recap-hint').hidden = !others;
+    Array.prototype.forEach.call(list.querySelectorAll('li:not(.sep)'), function (li, i) {
+      var old = li.querySelector('.oth'), tog = li.querySelector('.oth-t');
+      if (old) li.removeChild(old); if (tog) tog.parentNode.removeChild(tog);
+      var top = others ? worldTop(i, rows) : [];
+      li.classList.toggle('has-oth', !!top.length); li.classList.toggle('open', !!(top.length && chOpen[i]));
+      li.onclick = top.length ? function () { chOpen[i] = !chOpen[i]; renderRecapWorld(); } : null;
+      if (!top.length) return;
+      var t = el('button', 'oth-t', (chOpen[i] ? 'Hide' : 'See') + ' the top ' + (top.length > 1 ? top.length : 'answer') + ' (' + n + (n === 1 ? ' player' : ' players') + ')');
+      t.type = 'button'; t.setAttribute('aria-expanded', chOpen[i] ? 'true' : 'false');
+      li.querySelector('div').appendChild(t);
+      if (!chOpen[i]) return;
+      var best = top[0].pts, box = el('div', 'oth');
+      top.forEach(function (g) {
+        var row = el('p', 'o' + (g.pts > 0 && g.pts === best ? ' best' : ''));
+        row.appendChild(el('span', 'on', (g.me ? 'You' : g.who) + (g.n > 1 ? ' +' + (g.n - 1) : '')));
+        row.appendChild(el('span', 'oa', g.d + (g.v ? ' \u00b7 ' + g.v : ''))); row.appendChild(el('b', '', String(g.pts)));
+        box.appendChild(row);
+      });
+      li.appendChild(box);
+    });
   }
   function wbClose() { clearTimeout(WB.t); WB.t = 0; WB.links.forEach(function (c) { try { c.end(true); } catch (e) {} }); WB.links = []; WB.status = 'off'; }
   function wbStatus() {
@@ -1244,7 +1295,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     });
   }
   function wbOpen() {
-    if (WB.day !== DAY) { wbClose(); WB.rows = {}; WB.day = DAY; }
+    if (WB.day !== DAY) { wbClose(); WB.rows = {}; WB.day = DAY; WBJ = {}; chOpen = {}; }
     var mine = wbMine(); if (mine) WB.rows[mine.id] = mine;
     if (!RELAY) { WB.status = 'off'; return renderWorld(); }
     if (WB.links.length) { wbPublish(); return renderWorld(); }
@@ -1274,6 +1325,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   }
   function renderWorld() {
     var box = $('dly-board'); if (!box) return;
+    renderRecapWorld();
     var rows = Object.keys(WB.rows).map(function (k) { return WB.rows[k]; }).sort(function (a, b) { return b.p - a.p || a.ts - b.ts; });
     var n = rows.length, me = -1, TOP = 25;
     rows.forEach(function (p, i) { if (p.id === ROOM.id) me = i; });

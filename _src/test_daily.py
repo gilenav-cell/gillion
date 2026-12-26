@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 URL = 'file:///home/claude/gillion/index.html'
 relay = subprocess.Popen(['node', 'broker.js', '8767']); time.sleep(1.2)
 errs = []
-PICK = """([q, how]) => { const D = window.GILLION_DATA, p = D.prompts.find(x => x.q === q); const s = p.a.slice().sort((a, b) => b[1] - a[1]); const a = how === 'best' ? s[0] : how === 'worst' ? s[s.length - 1] : s[Math.floor(s.length / 2)]; return { t: D.ds[p.ds][a[0]].d, p: a[1] }; }"""
+PICK = """([q, how]) => { const D = window.GILLION_DATA, p = D.prompts.find(x => x.q === q); const s = p.a.slice().sort((a, b) => b[1] - a[1]); const a = how === 'best' ? s[0] : how === 'second' ? s[1] : how === 'worst' ? s[s.length - 1] : s[Math.floor(s.length / 2)]; return { t: D.ds[p.ds][a[0]].d, p: a[1] }; }"""
 WAITQ = "([n]) => document.body.dataset.screen === 'play' && document.getElementById('play').dataset.phase === 'answer' && document.getElementById('q-count').textContent === n + '/5' && document.getElementById('countdown').hidden"
 def page(b, relay_url, day=None, w=390, h=844):
     ctx = b.new_context(viewport={'width': w, 'height': h}, device_scale_factor=2)
@@ -107,18 +107,68 @@ try:
     want = [[str(i + 1), n, f'{s:,}'] for i, (n, s) in enumerate(rows)]
     for pg in (A, B, C): pg.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3"); assert board(pg) == want, (board(pg), want)
     C.screenshot(path='shot_daily_done.png', full_page=True)
+    # the top answers of the day sit under each question once you have finished: closed until tapped, best first, never more than three
+    TOPS = "([i]) => [...document.querySelectorAll('#dly-recap li:not(.sep)')[i].querySelectorAll('.oth .o')].map(e => [e.querySelector('.on').textContent, e.querySelector('.oa').textContent, +e.querySelector('b').textContent, e.classList.contains('best')])"
+    TOG = "([i]) => { const t = document.querySelectorAll('#dly-recap li:not(.sep)')[i].querySelector('.oth-t'); return t ? t.textContent : ''; }"
+    for pg in (A, B, C):
+        pg.wait_for_function("document.querySelectorAll('#dly-recap li.has-oth').length === 10")
+        assert pg.inner_text('#dly-recap-title').upper() == 'TODAY\u2019S ANSWERS' and pg.is_visible('#dly-recap-hint'), pg.inner_text('#dly-recap-title')
+        assert pg.locator('#dly-recap .oth').count() == 0 and pg.evaluate(TOG, [0]) == 'See the top 3 (3 players)', pg.evaluate(TOG, [0])
+        assert pg.evaluate(TOG, [3]) == 'See the top 2 (3 players)', pg.evaluate(TOG, [3])       # Dana ran out of time on question 4
+    A.locator('#dly-recap li:not(.sep)').nth(0).click()
+    t0 = A.evaluate(TOPS, [0])
+    assert [r[0] for r in t0] == ['You', 'Dana', 'Ciana'] and t0[0][2] == 100 and t0[0][3] and not t0[1][3], t0
+    assert t0[0][2] > t0[1][2] > t0[2][2] and t0[0][1] == A.evaluate(PICK, [qa[0], 'best'])['t'], t0
+    assert A.evaluate(TOG, [0]) == 'Hide the top 3 (3 players)' and A.locator('#dly-recap .oth').count() == 1
+    A.locator('#dly-recap li:not(.sep)').nth(7).click()                                       # a Closest question shows the figure too
+    t7 = A.evaluate(TOPS, [7]); assert len(t7) == 3 and t7[0][0] == 'You' and ' \u00b7 ' in t7[0][1], t7
+    A.screenshot(path='shot_daily_top.png', full_page=True)
+    A.locator('#dly-recap li:not(.sep)').nth(0).click(); assert A.locator('#dly-recap .oth').count() == 1 and A.evaluate(TOPS, [0]) == []
+    B.locator('#dly-recap li:not(.sep)').nth(3).click()
+    t3 = B.evaluate(TOPS, [3]); assert [r[0] for r in t3] == ['Gil', 'You'] and t3[0][2] == 100, t3
+    # a fourth and fifth player: the same answer is grouped under its first finisher, and only the best three answers show
+    D = page(b, R); D.click('#daily-open'); D.fill('#dly-name', 'Dov'); D.click('#dly-start')
+    leg(D, 'second'); D.wait_for_function("!document.getElementById('dly-mid').hidden"); D.click('#dly-next'); leg(D, 'second')
+    D.wait_for_function("!document.getElementById('dly-done').hidden")
+    F = page(b, R); F.click('#daily-open'); F.fill('#dly-name', 'Fay'); F.click('#dly-start')
+    leg(F, 'best'); F.wait_for_function("!document.getElementById('dly-mid').hidden"); F.click('#dly-next'); leg(F, 'best')
+    F.wait_for_function("!document.getElementById('dly-done').hidden")
+    A.wait_for_function("([f]) => { const t = document.querySelectorAll('#dly-recap li:not(.sep)')[7].querySelector('.oth-t'); return t && t.textContent.includes('(5 players)'); }", arg=[0])
+    t7 = A.evaluate(TOPS, [7])
+    assert len(t7) == 3 and t7[0][0] == 'You +1' and t7[1][0] == 'Dov' and t7[2][0] == 'Dana' and t7[0][2] >= t7[1][2] >= t7[2][2], t7
+    F.locator('#dly-recap li:not(.sep)').nth(7).click(); f7 = F.evaluate(TOPS, [7]); assert f7[0][0] == 'You +1' and [r[1:3] for r in f7] == [r[1:3] for r in t7], (f7, t7)
+    # records from an older build (no answers) and junk records change nothing in the lists, and nothing they send is treated as markup
+    day = A.evaluate("([u]) => new Promise(res => { const c = mqtt.connect(u); c.on('connect', () => c.subscribe('gillion/v1/daily/#')); c.on('message', t => { c.end(true); res(t.split('/')[3]); }); })", [R])
+    PUB = "([u, t, body]) => new Promise(res => { const c = mqtt.connect(u); c.on('connect', () => c.publish(t, body, { qos: 1, retain: true }, () => { c.end(); res(true); })); })"
+    now = int(time.time() * 1000)
+    A.evaluate(PUB, [R, f'gillion/v1/daily/{day}/OLDBUILD', json.dumps({'g': 1, 'id': 'OLDBUILD', 'n': 'Oldie', 'p': 300, 'r': 150, 'c': 150, 'ts': now})])
+    A.evaluate(PUB, [R, f'gillion/v1/daily/{day}/FAKEFAKE', json.dumps({'g': 1, 'id': 'FAKEFAKE', 'n': 'Faker', 'p': 2, 'r': 1, 'c': 1, 'ts': now, 'a': ['<img src=x onerror=alert(1)>', 'zzzz not an answer', 7, None, 'x' * 500, '', {}, [], 'no', 'nope']})])
+    A.evaluate(PUB, [R, f'gillion/v1/daily/{day}/SHORTREC', json.dumps({'g': 1, 'id': 'SHORTREC', 'n': 'Shorty', 'p': 2, 'r': 1, 'c': 1, 'ts': now, 'a': ['only one']})])
+    A.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 8")
+    assert A.evaluate(TOG, [7]) == 'Hide the top 3 (5 players)' and A.evaluate(TOPS, [7]) == t7 and A.locator('#dly-recap img').count() == 0
+    # someone who finished on an older build: opening the board on this build sends the same finish again with its answers, and the lists pick it up
+    old = A.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).ts")
+    A.evaluate(PUB, [R, f'gillion/v1/daily/{day}/RESENDER', json.dumps({'g': 1, 'id': 'RESENDER', 'n': 'Rae', 'p': 1000, 'r': 500, 'c': 500, 'ts': old + 5})])
+    A.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9"); assert A.evaluate(TOG, [7]) == 'Hide the top 3 (5 players)'
+    mine = A.evaluate("([q]) => q.map(x => { const D = window.GILLION_DATA, p = D.prompts.find(y => y.q === x); const s = p.a.slice().sort((a, b) => b[1] - a[1]); return D.ds[p.ds][s[0][0]].d; })", [qa])
+    A.evaluate(PUB, [R, f'gillion/v1/daily/{day}/RESENDER', json.dumps({'g': 1, 'id': 'RESENDER', 'n': 'Rae', 'p': 1000, 'r': 500, 'c': 500, 'ts': old + 5, 'a': mine})])
+    A.wait_for_function("([f]) => document.querySelectorAll('#dly-recap li:not(.sep)')[7].querySelector('.oth-t').textContent === 'Hide the top 3 (6 players)'", arg=[0])
+    assert A.evaluate(TOPS, [7])[0][0] == 'You +2', A.evaluate(TOPS, [7])
     # one try: after a reload the card shows the score and the screen has no way to start again
     A.reload(); A.wait_for_function("document.body.dataset.screen === 'home'")
     assert A.inner_text('#daily-go') == 'BOARD' and '1,000 of 1,000' in A.inner_text('#daily-sub')
-    A.click('#daily-open'); A.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3")
-    assert A.is_visible('#dly-done') and not A.is_visible('#dly-start') and not A.is_visible('#dly-next') and board(A) == want
+    A.click('#daily-open'); A.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9")
+    assert A.is_visible('#dly-done') and not A.is_visible('#dly-start') and not A.is_visible('#dly-next') and [r for r in board(A) if r[1] in ('Gil', 'Ciana', 'Dana')][0][1] == 'Gil'
+    A.wait_for_function("document.querySelectorAll('#dly-recap li.has-oth').length === 10")
+    assert A.locator('#dly-recap .oth').count() == 0 and A.evaluate(TOG, [7]) == 'See the top 3 (6 players)'       # a fresh page starts with every list closed
     A.evaluate("try { Object.defineProperty(navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('no')) }, configurable: true }); } catch (e) {}")
     A.click('#dly-copy'); A.wait_for_function("!document.getElementById('dly-copy-fallback').hidden")
     txt = A.input_value('#dly-copy-fallback')
     assert 'Daily Challenge' in txt and '1,000/1,000' in txt and 'Rare 500' in txt and 'Closest 500' in txt, txt
     # a latecomer who never plays still sees the whole board
-    L = page(b, R); L.click('#daily-open'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3")
-    assert board(L) == want and L.inner_text('#dly-place') == '' and L.is_visible('#dly-start')
+    L = page(b, R); L.click('#daily-open'); L.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 9")
+    assert L.inner_text('#dly-place') == '' and L.is_visible('#dly-start')
+    assert L.is_hidden('#dly-recap-box') and L.locator('#dly-recap .oth-t').count() == 0 and L.locator('#dly-recap li').count() == 0     # no answers shown before you play
     # regular rounds are untouched: back to the rounds, play Rare round 1
     A.click('#dly-home'); A.wait_for_function("document.body.dataset.screen === 'home'")
     assert A.evaluate('document.body.dataset.mode') == 'r'
