@@ -134,7 +134,7 @@
 - Rare ideas still unused: superpower, baby animal names, job or profession, kinds of apple, famous pirate/outlaw/gangster,
   kinds of shoe, farm animals, supermodels, Gilmore Girls / Big Bang / HIMYM characters, NHL players, things at a wedding.
 
-## 2:35pm ET 26 Dec: build 39
+## 2:17pm ET 26 Dec: build 39
 - Closest round 19 live (extra_topics28.py): college (undergrad counts, Virginia-heavy), draftpick, ageat, lasts, wordcount,
   daycount, sqft, capacity. Bank: 35 Rare, 19 Closest (13 unique sets: 1-6, 13-19; rounds 7-12 are repeats with new numbers).
 - Approximate figures ("about"): college enrollments, chain counts (round 18), snowfall (round 18), lifespans. Fix on report.
@@ -142,6 +142,9 @@
   pack sizes, company employee counts, stadium capacity (REJECTED: Rare 'stadium' list exists), watts (too close to volts).
 - To reach 50 unique Closest rounds would take ~300 more brand-new number subjects; tell Gil the honest pace if he asks
   (about one Closest round per 30-40 minutes of work, and the fresh ideas are thinning).
+
+- Build 39 regression: test_room.py, test_daily.py, test_day.py all OK; node test_engine2.js failures 0; day 0/1 challenge
+  sets unchanged (20/20). GDAYS=0 test_all.py not rerun since build 26 (page logic unchanged since build 32).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
