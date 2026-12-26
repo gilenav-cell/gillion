@@ -457,15 +457,15 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </div>
   <textarea id="dly-copy-fallback" hidden readonly aria-label="Your result, ready to copy"></textarea>
   <div id="dly-recap-box" hidden>
-    <h3 class="h3"><span id="dly-recap-title">Your answers</span> <small id="dly-recap-hint" hidden>tap a question to see the top 3 answers worldwide</small></h3>
+    <h3 class="h3"><span id="dly-recap-title">Your answers</span> <small id="dly-recap-hint" hidden>Tap a question to see the top 3 answers.</small></h3>
     <ol class="recap" id="dly-recap"></ol>
   </div>
 </section>
 
 </main>
-<script src="data.js?v=55"></script>
-<script src="engine.js?v=55"></script>
-<script src="scene.js?v=55"></script>
+<script src="data.js?v=56"></script>
+<script src="engine.js?v=56"></script>
+<script src="scene.js?v=56"></script>
 <script>
 (function () {
   'use strict';
@@ -477,7 +477,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 55, updAsked = 0;
+  var BUILD = 56, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -585,7 +585,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     document.body.dataset.screen = screen; window.scrollTo(0, 0);
     demo(screen === 'home');
     if (screen === 'home') checkUpdate();
-    if (screen !== 'daily' && !(CH && CH.done && !CH.sent)) wbClose();
+    if (screen !== 'daily' && !chUnsent()) wbClose();
     if (SCN) { if (screen === 'play') SCN.start(); else SCN.stop(); }
     if (RSCN) { if (screen === 'results') { RSCN.start(); RSCN.layout(); } else RSCN.stop(); }
     if (screen === 'play') fitScene();
@@ -1214,6 +1214,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var WB_BROKERS = window.GILLION_BROKERS || (BROKERS ? BROKERS.concat(['wss://mqtt-dashboard.com:8884/mqtt']) : null);
   var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0, since: 0 };
   function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
+  // Not on the board yet, or on it from a build that did not send the answers: either way this phone sends its record (again) by itself.
+  function chUnsent() { return !!(CH && CH.done && CH.day === DAY && (!CH.sent || !CH.sa)); }
   function chAns() { var out = []; CH.legs.forEach(function (L) { L.log.forEach(function (e) { out.push(e.status === 'timeout' ? '' : String(e.display || '').slice(0, 80)); }); }); return out; }
   function wbMine() { return CH && CH.done && CH.day === DAY ? { g: 1, id: ROOM.id, n: CH.name, p: chTotal(), r: legTotal(0), c: legTotal(1), ts: CH.ts, a: chAns() } : null; }
   function wbApply(m) {
@@ -1248,9 +1250,12 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   function renderRecapWorld() {
     var list = $('dly-recap'); if (!list || !CH || !CH.done || WB.day !== CH.day) return;
     var rows = Object.keys(WB.rows).map(function (k) { return WB.rows[k]; }).filter(function (r) { return r.a && r.a.length === CH_Q && rowAns(r).some(Boolean); });
-    var n = rows.length, others = rows.filter(function (r) { return r.id !== ROOM.id; }).length;
+    var n = rows.length, others = rows.filter(function (r) { return r.id !== ROOM.id; }).length, all = Object.keys(WB.rows).length;
     $('dly-recap-title').textContent = others ? 'Today\u2019s answers' : 'Your answers';
     $('dly-recap-hint').hidden = !others;
+    $('dly-recap-hint').textContent = n < all
+      ? 'Tap a question to see the top answers so far. Answers are in from ' + n + ' of ' + all + ' players. The rest show up when those phones next open Gillion.'
+      : 'Tap a question to see the top 3 answers from all ' + n + ' players.';
     Array.prototype.forEach.call(list.querySelectorAll('li:not(.sep)'), function (li, i) {
       var old = li.querySelector('.oth'), tog = li.querySelector('.oth-t');
       if (old) li.removeChild(old); if (tog) tog.parentNode.removeChild(tog);
@@ -1258,7 +1263,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       li.classList.toggle('has-oth', !!top.length); li.classList.toggle('open', !!(top.length && chOpen[i]));
       li.onclick = top.length ? function () { chOpen[i] = !chOpen[i]; renderRecapWorld(); } : null;
       if (!top.length) return;
-      var t = el('button', 'oth-t', (chOpen[i] ? 'Hide' : 'See') + ' the top ' + (top.length > 1 ? top.length : 'answer') + ' (' + n + (n === 1 ? ' player' : ' players') + ')');
+      var t = el('button', 'oth-t', (chOpen[i] ? 'Hide' : 'See') + ' the top ' + (top.length > 1 ? top.length : 'answer') + (n < all ? ' so far' : ''));
       t.type = 'button'; t.setAttribute('aria-expanded', chOpen[i] ? 'true' : 'false');
       li.querySelector('div').appendChild(t);
       if (!chOpen[i]) return;
@@ -1288,7 +1293,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       try {
         c.publish(wbRoot() + mine.id, body, { qos: 1, retain: true }, function (err) {
           if (err || !CH || !CH.done) return;
-          if (!CH.sent) { CH.sent = true; chSave(); renderWorld(); }
+          if (!CH.sent || !CH.sa) { CH.sent = true; CH.sa = 1; chSave(); renderWorld(); }
           if (document.body.dataset.screen !== 'daily') wbClose();
         });
       } catch (e) {}
@@ -1472,7 +1477,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       $('res-scores').textContent = 'All totals';
       if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); applyState(myState()); connect(); renderRoomBar(); }
     }
-    if (RELAY && CH && CH.done && !CH.sent) wbOpen();
+    if (RELAY && chUnsent()) wbOpen();
     if (CH && !CH.done && CH.cur) { startLeg(); return; }                       // mid-question when the page went away, time still left
     if (CH && CH.note) { renderDaily(); wbOpen(); show('daily'); return; }      // its time ran out while away: say so, then carry on
     if (tryResume()) return;
