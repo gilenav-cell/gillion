@@ -324,6 +324,33 @@
   Passed twice; test_room.py OK. Not verified against the real relay.
 - Players who never open Gillion again today will stay missing from the lists.
 
+## 6:06pm ET 26 Dec: build 57 - the real cause of "only me and Liz"
+- Gil 6:01pm: still only his and Liz's answers after refreshing. Checked the live board read-only from his Chrome (a tab on
+  playgillion.com/version.json, mqtt.min.js loaded by hand, subscribe to gillion/v1/daily/0/# on the HiveMQ relays): 9 players,
+  only Gil and Liz had `a`.
+- Bug: wbPublish's callback closed every link on the first reply when the Daily board was not on screen. The EMQX relay replies
+  first and stores nothing, so the HiveMQ relays (the ones that keep records) never got the background re-send; build 56 then
+  marked it sent. Fix: wbKeeps(c) (false for EMQX and for window.GILLION_NOSTORE urls in tests); only a keeping relay's reply sets
+  CH.sent / CH.sa = 2 and closes the background links. chUnsent() is now (!sent || sa !== 2), so phones that build 56 marked sa=1
+  try again. c._url is stored on each link.
+- test_daily.py: second local relay marked no-store plus slowproxy.js (1.5 s delay in front of the keeping relay).
+- Verified on the real relays at 6:19pm with ?testday=4777 in Gil's Chrome: saved game "finished, sent, no answers" + an
+  old-format record on the relay; loading the home page on build 58 re-sent it with 10 answers within a second (sa = 2). Test record
+  deleted (empty retained message), test localStorage keys removed, tab closed. His Chrome had no gillion keys before.
+- Live board at 6:20pm: 10 players (a new one, "Daddy", finished on an old build), still only Gil and Liz with answers. The others
+  have simply not opened the home screen on a new build yet.
+
+## 6:18pm ET build 58, 6:25pm ET build 59 - Daily Challenge position on the home screen
+- Gil 6:13pm: "move the daily challenge on to the home page where I don't need to scroll down to find it". Build 58 added a gold
+  pill in the top-right of the header. Gil 6:22pm: "I prefer if you just move the daily challenge horizontal graphic just below
+  the graphic that shows the millionaire billionaire graphic". Build 59: pill removed (index.html restored from the pre-58 copy),
+  the existing #daily-open card moved inside header.brand right after #home-scene. Nothing else changed.
+- Cost: everything below it sits 73px lower. START is at y=822 (quick-join row) / 784 (in a room) on a 412x785 screen, so on a
+  Pixel-size phone it is just below the first screen. Told Gil; offered to tighten spacing if he wants START back in view.
+- Gil 6:00pm: "Keep going deeper and deeper on existing lists" -> deepening passes come before new rounds from here.
+- deepen_07 list picked and printed (not written yet): sea, xmasmovie, nyc, currency, street, reptile, pasta, royal, nick, social,
+  desert, organ, greek, norse, thanksgiving, appleprod, gas, talkhost, toy90, landform, seas, scotus.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
