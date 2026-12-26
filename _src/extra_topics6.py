@@ -33,6 +33,18 @@ Dark and Stormy|dark n stormy
 Lemon Drop
 Irish Car Bomb|car bomb
 Jagerbomb|jager bomb
+Jack and Coke|whiskey and coke|whiskey coke
+Vodka Red Bull|red bull vodka|red bull and vodka
+Jell-O shot|jello shot|jello shots
+Tequila shot|shot of tequila|shots|shot
+Dirty Shirley
+Irish coffee
+Orange Crush|crush
+Spicy Margarita
+Seven and Seven|7 and 7
+Green tea shot
+Lynchburg Lemonade
+Vodka lemonade
 Vodka Soda|vodka tonic
 Vodka Cranberry|cape codder|vodka cran
 French 75
@@ -72,6 +84,84 @@ Tequila Soda
 Hugo Spritz
 Last Word
 Penicillin
+Fireball shot|fireball
+Buttery nipple
+B-52|b52
+Baby Guinness
+Boilermaker
+Black and Tan
+Shandy
+Snakebite
+Mulled wine|glogg
+Hot buttered rum
+Wine spritzer|spritzer
+Kir Royale
+Champagne cocktail
+Madras
+Woo Woo
+Alabama Slammer
+Kentucky Mule
+Mexican Mule
+Gold Rush
+Bee's Knees|bees knees
+Aviation
+Corpse Reviver
+Clover Club
+Gin Fizz|ramos gin fizz
+Gin Rickey|rickey
+Southside
+Bramble
+French Martini
+Passion fruit martini (the Pornstar Martini)|pornstar martini|passion fruit martini
+Gibson
+Chocolate Martini
+Lychee Martini
+Cadillac Margarita
+El Diablo
+Oaxaca Old Fashioned
+Naked and Famous
+Jungle Bird
+Hemingway Daiquiri
+Miami Vice
+Rum Runner
+Scorpion Bowl|scorpion
+Blue Lagoon
+Midori Sour
+Tokyo Tea
+AMF|adios
+Brandy Alexander
+Pink Squirrel
+Pink Lady
+White Lady
+Between the Sheets
+Martinez
+Rob Roy
+Blood and Sand
+Godfather
+Stinger
+Vieux Carré|vieux carre
+New York Sour
+Ward 8
+Hanky Panky
+Americano
+Negroni Sbagliato|sbagliato
+White Negroni
+Pimm's Cup|pimms cup|pimms
+Tom and Jerry
+Pisco Punch
+Ti' Punch|ti punch
+Harvey Wallbanger
+Bloody Maria
+Caesar|bloody caesar
+Chelada
+Carajillo
+Sake bomb
+Bushwacker
+Goombay Smash
+Dirty Banana
+Lava Flow
+Chi Chi
+Frosé|frose
 """, ['Name a cocktail'], FOOD)
 simple('currency', """
 Dollar|us dollar|usd|american dollar|canadian dollar|australian dollar

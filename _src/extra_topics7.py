@@ -585,7 +585,7 @@ Schweitzer
 Mount Hood|timberline lodge
 """, ['Name a ski resort'], GEO)
 simple('themepark', """
-Disney World|walt disney world|magic kingdom
+Disney World|walt disney world|magic kingdom|disney
 Disneyland
 Universal Studios|universal|universal orlando
 Six Flags
@@ -644,6 +644,64 @@ Six Flags Over Georgia
 Six Flags America
 Six Flags Fiesta Texas|fiesta texas
 Kentucky Kingdom
+Dutch Wonderland
+Idlewild
+Waldameer
+Ocean Breeze Waterpark|ocean breeze
+Massanutten WaterPark|massanutten
+Nickelodeon Universe
+Jenkinson's Boardwalk|jenkinsons
+Casino Pier
+Santa's Village|santas village
+Story Land
+Six Flags New England
+Six Flags Great America
+Six Flags St. Louis
+Six Flags Over Texas
+Six Flags Discovery Kingdom
+Darien Lake
+Wild Adventures
+Family Kingdom
+Frontier City
+Silverwood
+Belmont Park
+Pacific Park (Santa Monica Pier)|pacific park|santa monica pier
+Castles N' Coasters|castles n coasters
+Enchanted Forest
+Oaks Park
+Wild Waves
+Lakeside Amusement Park|lakeside
+Adventure Island
+Peppa Pig Theme Park
+Gatorland
+ICON Park|icon park
+Dinosaur World
+Weeki Wachee
+Cypress Gardens
+Opryland
+AstroWorld|astroworld|six flags astroworld
+Geauga Lake
+Action Park
+Heritage USA
+Marineland
+Everland
+Lotte World
+Universal Studios Japan
+Tokyo DisneySea
+Hong Kong Disneyland
+Shanghai Disneyland
+Ferrari World
+Efteling
+Phantasialand
+PortAventura|port aventura
+Gardaland
+Thorpe Park
+Blackpool Pleasure Beach
+Liseberg
+Canada's Wonderland|canadas wonderland
+La Ronde
+Dreamworld
+Xcaret
 """, ['Name a theme park or amusement park'], GEO)
 
 # ── People ──

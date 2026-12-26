@@ -86,7 +86,7 @@ Kung fu
 Boxing
 Muay Thai|thai boxing
 Wrestling
-MMA|mixed martial arts
+MMA|mixed martial arts|ufc
 Kickboxing
 Krav Maga
 Aikido
@@ -94,6 +94,10 @@ Capoeira
 Sumo
 Tai chi
 Fencing
+Pro wrestling|wwe
+Arm wrestling
+Sword fighting|swordsmanship|kenjutsu
+Grappling|submission grappling|no gi
 Ninjutsu
 Kendo
 Hapkido
@@ -119,6 +123,38 @@ Bartitsu
 Glima
 Shaolin
 Iaido
+Bare-knuckle boxing|bare knuckle
+Freestyle wrestling
+Baguazhang
+Hung Gar
+Praying Mantis
+Drunken boxing|drunken fist
+Shuai Jiao
+Naginata
+Bojutsu
+Kobudo
+Goju-ryu|goju ryu
+Taekkyeon
+Kuk Sool Won
+Bokator
+Muay Boran
+Vovinam
+Kalaripayattu
+Gatka
+Kushti|pehlwani
+Dambe
+Senegalese wrestling|laamb
+Canne de combat
+Army combatives|combatives
+MCMAP|marine corps martial arts
+52 Blocks|jailhouse rock
+Shooto
+Kudo
+Tae Bo|cardio kickboxing
+Qigong
+HEMA (historical European martial arts)|hema|longsword
+Jousting
+Stick fighting
 """, ['Name a martial art or combat sport'], SP)
 simple('playground', """
 Tag|freeze tag|tv tag

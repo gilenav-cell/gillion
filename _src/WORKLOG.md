@@ -230,7 +230,7 @@
   ("him and her" scored 100 until moved).
 - Dropped for matching reasons: Blendtec ("blender"), Microplane ("microwave"), Kohler ("cooler"), Chefman ("chef").
 
-## 4:35pm ET 26 Dec: build 49
+## 4:23pm ET 26 Dec: build 49
 - Rare round 41 live (extra_topics36.py): xmaschar, french, honeymoon, tvjudge, nflplayer (non-quarterbacks), fairytale,
   perfume, resolution.
 - New trick for Rare lists: names that must be TURNED DOWN (quarterbacks in nflplayer). Build the list with simple(ds, ok + bad, [], cat),
@@ -240,6 +240,18 @@
 - Rare ideas still unused: comedy movies of the 2000s, Japanese food (not sushi), holiday food, fictional cats, reality-show hosts,
   things at an airport, junk drawer, Hawaii places, guitarists and drummers, perfume done, cruise lines and travel sites,
   jewelry and watch brands, car-care brands, job or profession.
+
+## 4:40pm ET 26 Dec: build 50
+- Deepening pass 5 (deepen_05.py): about 1,220 answers added across flower, bird, dog, mall, clothing, themepark, river, lake,
+  painter, mythical, cereal, cocktail, sandwich, catbreed, composer, martial.
+- instr was left out on purpose: it is in the 27 Dec (day 1) Daily Challenge, so its list must not change. Lists that must
+  not be deepened: oscaractor, salad, sleuth, wrestlemove, warmovie, milbase, casino, instr, fabric, telecom (Rare) and
+  celebheight, cooktime, rings, lifespan, timeofday, vehlen, oscarwins, volts, deep, screensize (Closest).
+- Side effects fixed: "flower" ~ Clover, "bird" -> Bird of paradise / Secretary bird, "disney" -> Tokyo DisneySea (near-skeleton),
+  "candy" -> IT'SUGAR, "tiger" ~ Toyger, "bear" -> Drop bear, "berlin" ~ Berlioz, "stuart" ~ Seurat. Common things added at the
+  rare end (hair salon, nail salon) were moved up.
+- Next deepening candidates: proglang, font, sandler, firstlady, beefcut, delimeat, carnival, soda, icecream, soup, tool, appliance,
+  car, sneaker, beer, makeup, hotel, airport, and the Rare 32-37 lists (shorter than the newest ones).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).

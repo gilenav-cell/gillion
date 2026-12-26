@@ -325,6 +325,8 @@ Po' boy|po boy|poboy
 Banh mi
 Chicken salad
 Roast beef
+Hot dog (if you count it)|hot dog
+Sliders|slider
 Buffalo chicken
 Brisket sandwich|brisket
 Corned beef
@@ -367,6 +369,46 @@ Arepa
 Cemita
 Pan bagnat
 Chivito
+Biscuit sandwich|chicken biscuit|sausage biscuit|ham biscuit
+Bagel sandwich|bagel with lox|lox and bagel
+Croissant sandwich|croissanwich
+Ice cream sandwich
+Open-faced sandwich|open faced
+Thanksgiving leftover sandwich|gobbler|pilgrim
+Meatloaf sandwich
+Chicken cheesesteak
+Roast pork sandwich|roast pork
+Porchetta
+Pork tenderloin sandwich|tenderloin
+McRib|rib sandwich
+Grilled ham and cheese
+Nutella sandwich|nutella
+Peanut butter and honey
+Jam sandwich|jelly sandwich
+Mayo sandwich|mayonnaise sandwich
+Chip butty
+Sabich
+Vada pav
+Bocadillo
+Smørrebrød|smorrebrod
+Francesinha
+Tramezzino
+Choripán|choripan
+Jibarito
+Tripleta
+Primanti's sandwich|primanti
+Horseshoe
+St. Paul sandwich
+Runza
+Spiedie
+Pit beef
+Half-smoke|half smoke
+Sailor sandwich|sailor
+Chicken cutlet
+Eggplant parm
+Veal parm
+Pork roll, egg and cheese|taylor ham egg and cheese|pork roll egg and cheese
+Scrapple sandwich
 """, ['Name a kind of sandwich'], FOOD)
 simple('soup', """
 Chicken noodle

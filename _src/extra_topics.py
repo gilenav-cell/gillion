@@ -347,6 +347,7 @@ Reese's Puffs|reeses puffs
 Honey Bunches of Oats
 Cap'n Crunch Berries|crunch berries|capn crunch berries
 Granola
+Oatmeal|quaker oats|oats|instant oatmeal
 Bran Flakes|all bran|all-bran
 Cocoa Pebbles
 Life
@@ -393,6 +394,48 @@ Product 19
 Raisin Nut Bran
 Just Right
 Three Wishes
+Cream of Wheat
+Malt-O-Meal|malt o meal
+Oops! All Berries|oops all berries
+Peanut Butter Crunch|peanut butter capn crunch
+Raisin Bran Crunch
+Frosted Cheerios
+Berry Berry Kix
+Rice Krispies Treats cereal
+Cinnabon cereal
+Chips Ahoy cereal
+Nutter Butter cereal
+Pop-Tarts cereal|pop tarts cereal|pop tarts crunch
+Eggo cereal
+Sour Patch Kids cereal
+Reptar Crunch
+Sprinkle Spangles
+Hidden Treasures
+C-3PO's|c3pos
+Mr. T cereal|mr t
+Nintendo Cereal System|nintendo cereal
+Urkel-Os|urkel os
+Ghostbusters cereal
+Pac-Man cereal|pac man cereal
+Smurf-Berry Crunch|smurf berry crunch
+Fruit Brute|frute brute
+Yummy Mummy
+Kaboom
+Post Toasties
+Blueberry Morning
+Banana Nut Crunch
+Cranberry Almond Crunch
+Oatmeal Crisp
+Weetabix
+Shreddies|frosted shreddies
+Coco Pops
+Sugar Puffs
+Nature's Path|natures path
+Cascadian Farm
+Bear Naked
+Catalina Crunch
+Mueslix
+Farina
 """, ['Name a breakfast cereal'], FOOD)
 simple('candy', """
 Snickers
@@ -1032,6 +1075,19 @@ Petunia
 Pansy
 Azalea
 Magnolia
+Wildflowers|wildflower
+Tiger lily
+Calla lily
+Daylily|day lily
+Water lily
+Gerbera daisy|gerbera
+Crape myrtle|crepe myrtle
+Impatiens
+Goldenrod
+Queen Anne's lace|queen annes lace
+Forsythia
+Cosmos
+Phlox
 Geranium
 Lotus
 Gardenia
@@ -1072,6 +1128,55 @@ Coneflower|echinacea
 Hollyhock
 Nasturtium
 Bougainvillea
+Bleeding heart
+Columbine
+Larkspur
+Yarrow
+Thistle
+Heather
+Edelweiss
+Protea
+Jonquil
+Narcissus
+Stargazer lily|stargazer
+Lisianthus
+Alstroemeria|peruvian lily
+Sweet William
+Dianthus
+Verbena
+Lantana
+Salvia
+Bee balm
+Milkweed
+Coreopsis
+Shasta daisy
+Trillium
+Lady's slipper|lady slipper|ladys slipper
+Virginia bluebells
+Mountain laurel
+Clematis
+Passionflower|passion flower
+Moonflower
+Cockscomb|celosia
+Canna lily|canna
+Hellebore|lenten rose
+Snowdrop
+Tuberose
+Oleander
+Lobelia
+Alyssum
+Portulaca|moss rose
+Allium
+Agapanthus|lily of the nile
+African violet
+Anthurium
+Bromeliad
+Vinca|periwinkle
+Hosta
+Trumpet vine
+Corpse flower
+Scabiosa
+Heliotrope
 """, ['Name a flower'], MIX)
 
 # ── New Closest families ──

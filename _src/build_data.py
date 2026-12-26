@@ -1530,6 +1530,21 @@ Bloodhound
 Basset Hound|basset
 Chow Chow|chow
 Collie
+Mutt|mixed breed|mixed|rescue dog|rescue
+Sheltie|shetland sheepdog
+Miniature Pinscher|min pin
+Staffordshire Terrier|staffy|amstaff|staffordshire bull terrier
+Italian Greyhound
+Cairn Terrier|toto
+American Bully|bully
+Bernedoodle
+Aussiedoodle
+Cavapoo
+Maltipoo
+Puggle
+Pomsky
+Sheepadoodle
+American Foxhound|foxhound
 Sheepdog|old english sheepdog
 Schnauzer
 Bichon Frise|bichon
@@ -1574,6 +1589,70 @@ Keeshond
 Leonberger
 Komondor
 Xoloitzcuintli|xolo
+Chiweenie
+Yorkipoo|yorkie poo
+Schnoodle
+Morkie
+Shih-poo|shihpoo
+Rat Terrier
+Fox Terrier
+Norfolk Terrier
+Norwich Terrier
+Border Terrier
+Welsh Terrier
+Kerry Blue Terrier
+Bedlington Terrier
+Chinese Crested
+Japanese Chin
+Brussels Griffon
+Affenpinscher
+Coton de Tulear|coton
+Lagotto Romagnolo|lagotto
+English Setter
+Gordon Setter
+Flat-Coated Retriever|flat coated retriever
+Nova Scotia Duck Tolling Retriever|toller|duck toller
+Boykin Spaniel
+Clumber Spaniel
+English Foxhound
+Plott Hound
+Treeing Walker Coonhound|walker hound
+Redbone Coonhound|redbone
+Bluetick Coonhound|bluetick
+Otterhound
+Scottish Deerhound|deerhound
+Pharaoh Hound
+Ibizan Hound
+Norwegian Elkhound|elkhound
+American Eskimo Dog|eskie|american eskimo
+Alaskan Klee Kai|klee kai
+Kuvasz
+Anatolian Shepherd
+Kangal
+Tibetan Mastiff
+Neapolitan Mastiff
+Dogue de Bordeaux|french mastiff
+Boerboel
+Presa Canario
+Dogo Argentino
+Giant Schnauzer
+Bouvier des Flandres|bouvier
+Briard
+Bearded Collie
+Puli
+Belgian Tervuren|tervuren
+Dutch Shepherd
+Kelpie
+Catahoula Leopard Dog|catahoula
+Carolina Dog
+Mountain Cur|cur
+Tibetan Terrier
+Schipperke
+Cardigan Welsh Corgi|cardigan corgi
+Greater Swiss Mountain Dog|swissy
+Thai Ridgeback
+Jindo
+Tosa
 """, ['Name a dog breed'], MIX, 'BSPC', 'a dog breed')
 simple('car', """
 Toyota

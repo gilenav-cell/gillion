@@ -1159,6 +1159,22 @@ Carhartt
 Columbia
 Vineyard Vines
 Hanes
+Jordan|air jordan
+Gymshark
+Alo|alo yoga
+Aerie
+Pink
+Fashion Nova
+Timberland
+UGG|uggs
+Crocs
+Birkenstock
+Dr. Martens|doc martens
+Vuori
+Fabletics
+Fila
+Asics
+Skechers
 Forever 21
 Express
 Aeropostale
@@ -1191,6 +1207,118 @@ Michael Kors
 Coach
 Skims
 Victoria's Secret|victorias secret
+ASOS|asos
+Mango
+Primark
+Everlane
+Aritzia
+PacSun
+Quiksilver
+Billabong
+Roxy
+Hurley
+Volcom
+O'Neill|oneill
+Stüssy|stussy
+Sperry
+Yeezy
+Off-White|off white
+Fear of God|essentials
+Bape|a bathing ape
+Canada Goose
+Moncler
+Arc'teryx|arcteryx
+Lands' End|lands end
+Duluth Trading|duluth
+Orvis
+Barbour
+Southern Tide
+Peter Millar
+Tommy Bahama
+Lilly Pulitzer|lilly
+Kate Spade
+Tory Burch
+Bonobos
+Chubbies
+TravisMathew|travis mathew
+UNTUCKit|untuckit
+Ann Taylor|loft
+Talbots
+Chico's|chicos
+Torrid
+Lane Bryant
+Carter's|carters
+OshKosh B'gosh|oshkosh
+Gymboree
+Cat & Jack|cat and jack
+Goodfellow
+Kirkland Signature|kirkland
+Faded Glory
+Arizona
+Lee
+Lucky Brand
+True Religion
+7 For All Mankind|seven for all mankind
+Diesel
+Rock Revival
+Miss Me
+Ariat
+Stetson
+Jockey
+Gildan
+Comfort Colors
+Russell Athletic|russell
+Starter
+Mitchell & Ness|mitchell and ness
+Nautica
+Izod
+Perry Ellis
+Van Heusen
+Dockers
+Haggar
+Kenneth Cole
+DKNY|donna karan
+Vera Wang
+Marc Jacobs
+Tom Ford
+Yves Saint Laurent|ysl|saint laurent
+Givenchy
+Fendi
+Valentino
+Dolce & Gabbana|dolce and gabbana
+Hermès|hermes
+Bottega Veneta
+Alexander McQueen
+Juicy Couture|juicy
+Ed Hardy
+Von Dutch
+Baby Phat
+Rocawear
+Sean John
+FUBU|fubu
+Ecko|ecko unltd
+South Pole|southpole
+Phat Farm
+JNCO|jnco
+No Fear
+Big Dogs
+Coogi
+Members Only
+Jordache
+Esprit
+Benetton|united colors of benetton
+Savage X Fenty|savage fenty
+Spanx
+Good American
+Bombas
+Tommy John
+Smartwool
+prAna|prana
+Cotopaxi
+Fjällräven|fjallraven
+Helly Hansen
+Spyder
+Burton
 """, ['Name a clothing brand'], MIX)
 simple('tool', """
 Hammer
@@ -1396,6 +1524,20 @@ Pelican
 Falcon
 Raven
 Dove
+Blackbird|red-winged blackbird|red winged blackbird
+Grackle
+Lark|meadowlark
+Thrush
+Warbler
+Whippoorwill|whip-poor-will
+Sandpiper
+Dodo
+Cockatiel
+Lovebird
+Buzzard
+Kestrel
+Grouse
+Partridge
 Finch
 Canary
 Parakeet|budgie
@@ -1432,6 +1574,60 @@ Goldfinch
 Cuckoo
 Kookaburra
 Cassowary
+Nuthatch
+Titmouse|tufted titmouse
+Junco
+Cedar waxwing|waxwing
+Catbird
+Killdeer
+Plover
+Tern
+Cormorant
+Gannet
+Blue-footed booby|booby
+Frigatebird
+Petrel
+Ptarmigan
+Guinea fowl
+African grey parrot|african grey
+Kea
+Kakapo
+Rhea
+Hornbill
+Hoopoe
+Quetzal
+Lyrebird
+Bowerbird
+Shoebill
+Spoonbill
+Kite
+Harrier
+Nighthawk
+Swift
+Purple martin|martin
+Indigo bunting|bunting
+Grosbeak
+Scarlet tanager|tanager
+Towhee
+Flicker
+Sapsucker
+Mynah|myna
+Wagtail
+Coot
+Grebe
+Bittern
+Anhinga
+Oystercatcher
+Avocet
+Curlew
+Snipe
+Woodcock
+Auk
+Murre
+Skua
+Shearwater
+Rail
+Moorhen
 """, ['Name a bird'], MIX)
 simple('sea', """
 Shark

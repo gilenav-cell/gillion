@@ -197,6 +197,15 @@ Sphinx
 Gnome
 Genie|djinn
 Witch
+Tooth Fairy
+Easter Bunny
+Boogeyman|bogeyman
+Frankenstein's monster|frankenstein
+Grim Reaper
+Demon|devil
+Angel
+Sea monster|sea serpent
+Gremlin
 Chupacabra
 Pixie
 Banshee
@@ -225,6 +234,70 @@ Selkie
 Kelpie
 Manticore
 Leviathan
+Titan
+Valkyrie
+Frost giant|jotun
+Fenrir
+Jormungandr|midgard serpent|world serpent
+Kitsune
+Oni
+Tengu
+Kappa
+Yokai
+Ifrit
+Roc
+Qilin|kirin
+Naga
+Garuda
+Baba Yaga
+Firebird
+Dybbuk
+Behemoth
+Nephilim
+Seraph|seraphim|cherub
+Succubus|incubus
+Poltergeist
+Wraith
+Specter|phantom
+Lich
+Will-o'-the-wisp|will o the wisp
+Hobgoblin
+Boggart
+Changeling
+Sprite
+Dryad
+Naiad
+Merman|merfolk
+Hippocampus
+Scylla
+Charybdis
+Typhon
+Cockatrice
+Wyvern
+Ouroboros
+Quetzalcoatl|feathered serpent
+Skinwalker
+Wampus cat
+Hodag
+Snallygaster
+Squonk
+Bunyip
+Yowie
+Aswang
+Nian
+Jiangshi|hopping vampire
+Tokoloshe
+Mokele-mbembe|mokele mbembe
+Ogopogo
+Champ (the Lake Champlain monster)|champ|champy
+Chessie (the Chesapeake Bay monster)|chessie
+Slender Man|slenderman
+Krampus
+Yule Cat
+Kobold
+Halfling|hobbit
+Ent|treant
+Balrog
 """, ['Name a mythical creature'], MIX)
 simple('cookie', """
 Chocolate chip
@@ -534,11 +607,146 @@ Murray
 Mackenzie
 Appomattox
 York
+Chickahominy
+Pamunkey
+Mattaponi
+Rivanna
+Roanoke
+New River|new
+Dan
+Elizabeth
+Anacostia
+Niagara
+Schuylkill
+Suwannee|swanee
+Willamette
+Yellowstone
+Illinois
+Avon
 Chicago
 Cuyahoga
 Wabash
 Kentucky
 Pecos
+Nansemond
+Clinch
+Holston
+Maury
+Cowpasture
+Patapsco
+Patuxent
+Monongahela
+Kanawha
+Greenbrier
+Gauley
+Cape Fear
+Neuse
+Yadkin
+French Broad
+Catawba
+Santee
+Cooper
+Ashley
+St. Johns|saint johns
+Kissimmee
+Apalachicola
+Alabama
+Tombigbee
+Pearl
+Yazoo
+Sabine
+Trinity
+Guadalupe
+San Antonio
+Nueces
+Canadian
+Cimarron
+Kansas|kaw
+Republican
+Niobrara
+Minnesota
+Wisconsin
+Des Moines
+Iowa
+Rock
+Fox
+Detroit
+St. Clair
+Genesee
+Mohawk
+East River
+Harlem
+Housatonic
+Merrimack
+Kennebec
+Penobscot
+St. Croix
+Green
+Gila
+Salt
+Humboldt
+Truckee
+American
+Russian
+Klamath
+Rogue
+Deschutes
+Spokane
+Yakima
+Skagit
+Fraser
+Bow
+Athabasca
+Peace
+Saskatchewan
+Ottawa
+Bighorn
+Powder
+Madison
+Gallatin
+Jefferson
+Salmon
+Clearwater
+Boise
+Bear
+Severn
+Clyde
+Shannon
+Liffey
+Rhône|rhone
+Garonne
+Douro
+Tagus
+Ebro
+Arno
+Vistula
+Oder
+Dnieper
+Don
+Ural
+Ob
+Yenisei
+Lena
+Amur
+Brahmaputra
+Irrawaddy
+Chao Phraya
+Han
+Yalu
+Darling
+Limpopo
+Orange
+Senegal
+Paraná|parana
+Paraguay
+Uruguay
+Magdalena
+Madeira
+Rio Negro
+Xingu
+The River Styx|styx|river styx
+The River Kwai|kwai|river kwai
+Rubicon
 """, ['Name a river'], GEO)
 simple('got', """
 Jon Snow|jon
@@ -1754,6 +1962,119 @@ Walden Pond|walden
 Lake Texoma|texoma
 Lake Okoboji|okoboji
 Buggs Island Lake|kerr lake|buggs island
+Claytor Lake
+Lake Moomaw
+Philpott Lake
+Swift Creek Reservoir|swift creek|swift creek lake
+Lake Chesdin
+Lake Lure
+Lake Jocassee
+Lake Hartwell
+Lake Murray
+Lake Marion
+Lake Wylie
+High Rock Lake
+Jordan Lake|jordan
+Falls Lake
+Deep Creek Lake
+Raystown Lake
+Lake Wallenpaupack
+Chautauqua Lake
+Oneida Lake
+The Finger Lakes|finger lakes
+Lake Sunapee
+Moosehead Lake
+Sebago Lake
+Candlewood Lake
+Lake Hopatcong
+Saratoga Lake
+Lake St. Clair
+Torch Lake
+Higgins Lake
+Houghton Lake
+Lake Charlevoix
+Lake Minnetonka
+Mille Lacs
+Lake of the Woods
+Leech Lake
+Lake Itasca
+Devils Lake
+Lake Winnebago
+Lake Mendota
+Table Rock Lake
+Lake Ouachita
+Beaver Lake
+Bull Shoals Lake
+Caddo Lake
+Toledo Bend
+Lake Conroe
+Lake Lewisville
+Possum Kingdom Lake
+Lake Eufaula
+Lake Martin
+Lake Guntersville
+Reelfoot Lake
+Norris Lake
+Kentucky Lake
+Lake Barkley
+Lake Cumberland
+Dale Hollow Lake
+Lake Burton
+Lake Oconee
+Lake Allatoona
+Lake Seminole
+Lake Tohopekaliga|lake toho
+Lake Apopka
+Shasta Lake
+Mono Lake
+Big Bear Lake
+Lake Arrowhead
+Clear Lake
+Salton Sea
+Pyramid Lake
+Lake Pend Oreille
+Lake Coeur d'Alene|coeur d'alene
+Priest Lake
+Bear Lake
+Utah Lake
+Jackson Lake
+Jenny Lake
+Lake McDonald
+Lake Washington
+Lake Union
+Lake Crescent
+Diablo Lake
+Moraine Lake
+Emerald Lake
+Peyto Lake
+Lake Athabasca
+Lake Manitoba
+Lake Simcoe
+Lake Nipissing
+Lake Maracaibo
+Lake Atitlán|lake atitlan
+Lake Chapala
+Lake Windermere|windermere
+Loch Lomond
+Lake Constance
+Lake Maggiore
+Lake Bled
+Lake Balaton
+Lake Ladoga
+Aral Sea
+Sea of Galilee|lake kinneret|kinneret
+Lake Chad
+Lake Turkana
+Lake Kariba
+Lake Nasser
+Lake Toba
+Dal Lake
+Lake Biwa
+Lake Taupo
+Lake Wakatipu
+Lake Eyre
+Lake Vostok
+Lake Wobegon
 """, ['Name a famous lake'], GEO)
 simple('stranger', """
 Eleven|el|jane
@@ -1956,6 +2277,9 @@ Ragdoll
 Calico
 British Shorthair
 Scottish Fold
+Black cat
+Orange tabby|orange cat|ginger cat|orange
+Domestic shorthair|house cat|alley cat|mutt|domestic short hair
 Russian Blue
 American Shorthair
 Abyssinian
@@ -1978,6 +2302,29 @@ Tuxedo
 Tortoiseshell|tortie
 Ragamuffin
 Chartreux
+Snowshoe
+Ocicat
+Egyptian Mau
+Havana Brown
+Korat
+Nebelung
+Oriental Shorthair|oriental
+Singapura
+Somali
+Turkish Van
+American Curl
+American Bobtail
+Japanese Bobtail
+LaPerm
+Selkirk Rex
+Lykoi
+Peterbald
+Pixie-bob|pixiebob
+Burmilla
+Cymric
+Khao Manee
+Chausie
+Polydactyl (Hemingway) cat|polydactyl|hemingway cat
 """, ['Name a breed or type of cat'], MIX)
 simple('toy90', """
 Tamagotchi
@@ -2252,7 +2599,7 @@ Handel
 Brahms
 Schubert
 Haydn
-John Williams
+John Williams|williams
 Debussy
 Wagner
 Hans Zimmer|zimmer
@@ -2269,6 +2616,14 @@ Schumann
 Gershwin
 Copland
 Bernstein|leonard bernstein
+Andrew Lloyd Webber|lloyd webber
+Danny Elfman|elfman
+Alan Menken|menken
+Ennio Morricone|morricone
+Lin-Manuel Miranda|lin manuel miranda
+Scott Joplin|joplin
+Irving Berlin|berlin
+Philip Glass
 Ravel
 Rossini
 Bizet
@@ -2282,6 +2637,52 @@ Satie
 Berlioz
 Elgar
 Sibelius
+Schoenberg
+Bartók|bartok
+Britten
+Vaughan Williams
+Purcell
+Monteverdi
+Telemann
+Scarlatti
+Corelli
+Paganini
+Offenbach
+Saint-Saëns|saint saens
+Fauré|faure
+Gounod
+Donizetti
+Bellini
+Smetana
+Mussorgsky
+Rimsky-Korsakov|rimsky korsakov
+Borodin
+Bruckner
+Salieri
+Cole Porter
+Duke Ellington
+Richard Rodgers|rodgers and hammerstein
+Stephen Sondheim|sondheim
+John Cage
+Steve Reich
+Arvo Pärt|arvo part
+Samuel Barber
+Charles Ives
+Howard Shore
+James Horner
+Alan Silvestri
+Jerry Goldsmith
+Henry Mancini|mancini
+Bernard Herrmann
+Randy Newman
+Ludwig Göransson|ludwig goransson
+Michael Giacchino|giacchino
+Koji Kondo
+Nobuo Uematsu
+Joe Hisaishi|hisaishi
+Hildegard von Bingen|hildegard
+Clara Schumann
+Florence Price
 """, ['Name a famous composer'], MUS)
 simple('utensil', """
 Spoon
@@ -2416,6 +2817,40 @@ Pandora
 Yankee Candle
 Brookstone
 Sunglass Hut
+Target
+Dick's Sporting Goods|dicks
+Belk
+Kohl's|kohls
+Ulta
+Lululemon
+Aerie
+Pink
+Coach
+Michael Kors
+J.Crew|j crew
+Hallmark
+Food court
+Starbucks
+Chick-fil-A|chick fil a
+Panda Express
+Arcade
+Movie theater|amc|regal|movies|theater
+Phone case kiosk|kiosk|cell phone kiosk|phone kiosk
+Pretzel stand|pretzelmaker|wetzels pretzels|pretzels
+Cookie stand|great american cookies|mrs fields|cookies
+Santa photos|santa|easter bunny|pictures with santa
+Massage chairs|massage chair
+Dippin' Dots|dippin dots
+Charlotte Russe
+Rue21|rue 21
+American Girl
+Best Buy
+Hair salon|regis|mastercuts
+Nail salon
+Carousel
+Kids play area|play area|playground
+Burlington
+Candy store|candy|candy shop
 Dillard's|dillards
 Banana Republic
 Zara
@@ -2442,6 +2877,114 @@ Auntie Anne's|auntie annes
 Cinnabon
 Sbarro
 Orange Julius
+Piercing Pagoda|banter
+Lord & Taylor|lord and taylor
+Neiman Marcus
+Saks Fifth Avenue|saks
+Bloomingdale's|bloomingdales
+Von Maur
+Hecht's|hechts
+Thalhimers
+Miller & Rhoads|miller and rhoads
+Montgomery Ward|wards
+Boscov's|boscovs
+Kate Spade
+Tiffany & Co.|tiffany|tiffanys
+Swarovski
+Fossil
+Oakley
+Athleta
+Anthropologie
+Urban Outfitters
+Free People
+Ann Taylor|loft
+White House Black Market|whbm
+Chico's|chicos
+Talbots
+Lane Bryant
+Windsor
+Francesca's|francescas
+Altar'd State|altard state
+BoxLunch|box lunch
+Earthbound Trading|earthbound
+The Body Shop|body shop
+Kiehl's|kiehls
+Perfumania
+Jared
+Helzberg
+Men's Wearhouse|mens wearhouse
+Jos. A. Bank|jos a bank
+Brooks Brothers
+Tommy Bahama
+Levi's|levis
+Lucky Brand
+True Religion
+Guess
+Calvin Klein
+Nike
+Adidas
+Under Armour
+Skechers
+Payless
+Famous Footwear
+Shoe Dept.|shoe dept|shoe department
+DSW|dsw
+Aldo
+Steve Madden
+Clarks
+Crocs
+UGG|ugg
+Fanatics
+Hibbett
+The Children's Place|childrens place
+Gymboree
+Carter's|carters
+Janie and Jack
+Toys "R" Us|toys r us
+FAO Schwarz
+Calendar kiosk|go calendars|calendar club
+Glamour Shots
+Waldenbooks
+B. Dalton|b dalton
+Borders
+EB Games|electronics boutique|babbages
+Camelot Music
+Musicland
+Gadzooks
+Contempo Casuals
+Merry-Go-Round
+Chess King
+County Seat
+Structure
+The Limited|limited
+Delia's|delias
+Hot Dog on a Stick
+Sarku Japan
+Charleys Cheesesteaks|charleys
+Villa Pizza
+Häagen-Dazs|haagen dazs
+Rainforest Cafe
+The Cheesecake Factory|cheesecake factory
+P.F. Chang's|pf changs
+Dave & Buster's|dave and busters
+Microsoft Store
+Verizon or T-Mobile store|verizon|t mobile|at&t|phone store
+Tesla
+Teavana
+See's Candies|sees candy
+Godiva
+Lindt
+Rocky Mountain Chocolate Factory
+IT'SUGAR|itsugar
+Williams Sonoma
+Pottery Barn
+Crate & Barrel|crate and barrel
+Kirkland's|kirklands
+As Seen on TV
+Spirit Halloween
+Hickory Farms
+LensCrafters|lens crafters
+GNC|gnc
 """, ['Name a store or stand you would find in a shopping mall'], MIX)
 simple('gameshow', """
 Jeopardy!|jeopardy
@@ -2720,6 +3263,78 @@ Mondrian
 Donatello
 Thomas Kinkade|kinkade
 Grandma Moses
+John Singer Sargent|sargent
+Winslow Homer
+Mary Cassatt|cassatt
+Paul Klee|klee
+Egon Schiele|schiele
+Francis Bacon
+Lucian Freud
+David Hockney|hockney
+Jasper Johns|johns
+Robert Rauschenberg|rauschenberg
+Willem de Kooning|de kooning
+Cy Twombly|twombly
+Gerhard Richter
+Yayoi Kusama|kusama
+Takashi Murakami|murakami
+Kehinde Wiley
+Amy Sherald
+Jacob Lawrence
+Grant Wood
+Thomas Hart Benton
+Thomas Cole
+Albert Bierstadt|bierstadt
+John James Audubon|audubon
+Gilbert Stuart|stuart
+Thomas Eakins|eakins
+Maxfield Parrish
+N.C. Wyeth|nc wyeth
+LeRoy Neiman
+Peter Max
+Thomas Gainsborough|gainsborough
+John Constable|constable
+William Blake
+Peter Paul Rubens|rubens
+Anthony van Dyck|van dyck
+Jan van Eyck|van eyck
+Pieter Bruegel|bruegel|brueghel
+Albrecht Dürer|durer|albrecht durer
+Hans Holbein|holbein
+Frans Hals
+Giotto
+Fra Angelico
+Tintoretto
+Canaletto
+Artemisia Gentileschi|gentileschi
+Poussin
+Fragonard
+Jacques-Louis David|jacques louis david
+Ingres
+Delacroix
+Courbet
+Millet
+Pissarro
+Berthe Morisot|morisot
+Toulouse-Lautrec|toulouse lautrec
+Henri Rousseau|rousseau
+Modigliani
+Braque
+Duchamp
+Max Ernst
+Malevich
+Tamara de Lempicka|lempicka
+Fernando Botero|botero
+David Alfaro Siqueiros|siqueiros
+José Clemente Orozco|orozco
+Hilma af Klint
+Helen Frankenthaler|frankenthaler
+Lee Krasner|krasner
+Alice Neel
+Faith Ringgold
+Shepard Fairey
+KAWS|kaws
+Wyland
 """, ['Name a famous painter'], MIX)
 simple('parks', """
 Leslie Knope|leslie
