@@ -45,7 +45,12 @@ def parse(text):
 
 # Rare points by how deep in the list an answer sits (0 = the most obvious, 1 = the rarest). Thirteen steps, so going
 # deeper keeps paying more; only the rarest 6% or so are worth the full 100.
-TIERS = [(0.10, 10), (0.18, 15), (0.26, 20), (0.34, 25), (0.42, 30), (0.50, 40), (0.58, 50), (0.66, 60), (0.74, 70), (0.81, 80), (0.88, 90), (0.94, 95), (9, 100)]
+TIERS_13 = [(0.10, 10), (0.18, 15), (0.26, 20), (0.34, 25), (0.42, 30), (0.50, 40), (0.58, 50), (0.66, 60), (0.74, 70), (0.81, 80), (0.88, 90), (0.94, 95), (9, 100)]
+# 26 Dec, later: nineteen steps, one every 5 points, so each step deeper in a list pays a little more.
+TIERS = [(0.07, 10), (0.13, 15), (0.19, 20), (0.25, 25), (0.31, 30), (0.37, 35), (0.43, 40), (0.49, 45), (0.55, 50), (0.60, 55), (0.65, 60), (0.70, 65),
+         (0.75, 70), (0.80, 75), (0.84, 80), (0.88, 85), (0.92, 90), (0.96, 95), (9, 100)]
+# The 26 Dec Daily Challenge went live on the 13-step scale; its five Rare lists keep it so everyone on that day's board is scored alike.
+KEEP_13 = {'oscaractor', 'salad', 'sleuth', 'wrestlemove', 'warmovie'}
 
 def rare(q, cat, kind, ds, valid_idx, minimum=4, soft=()):
     valid = sorted(set(valid_idx))
@@ -56,7 +61,7 @@ def rare(q, cat, kind, ds, valid_idx, minimum=4, soft=()):
     ans = []
     for pos, ei in enumerate(valid):
         s = 0.5 * ((pos + 0.5) / n) + 0.5 * (ei / max(1, N - 1))
-        pts = next(p for th, p in TIERS if s < th)
+        pts = next(p for th, p in (TIERS_13 if ds in KEEP_13 else TIERS) if s < th)
         ans.append([ei, pts])
     hard = [a for a in ans if a[0] not in soft]
     if len(hard) < minimum:
@@ -1699,6 +1704,7 @@ for _f in 'abcd':
 exec(open('extra_topics15.py').read())
 exec(open('extra_topics16.py').read())
 exec(open('extra_topics17.py').read())
+exec(open('extra_topics19.py').read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())

@@ -258,7 +258,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   </form>
   <div id="feedback" class="feedback" aria-live="polite"></div>
   <div id="countdown" class="countdown" hidden><span>3</span></div>
-  <div id="resume" class="resume" hidden><p>The game just updated.<br><small>Your score is safe. This question restarts with a full clock.</small></p><button type="button" id="resume-go" class="cta">CONTINUE MY ROUND</button></div>
+  <div id="resume" class="resume" hidden><p><span id="resume-main">Welcome back.</span><br><small id="resume-sub">Your score is safe. The next question starts when you tap.</small></p><button type="button" id="resume-go" class="cta">CONTINUE MY ROUND</button></div>
 </section>
 
 <!-- ───────── RESULTS ───────── -->
@@ -450,9 +450,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=25"></script>
-<script src="engine.js?v=25"></script>
-<script src="scene.js?v=25"></script>
+<script src="data.js?v=26"></script>
+<script src="engine.js?v=26"></script>
+<script src="scene.js?v=26"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 25, updAsked = 0;
+  var BUILD = 26, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -510,7 +510,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     try {
       if (game && game.ch) { localStorage.removeItem(GKEY); return; }       // a Daily Challenge leg keeps its own record (see chSave)
       if (!game || (game.phase !== 'answer' && game.phase !== 'reveal')) { localStorage.removeItem(GKEY); return; }
-      localStorage.setItem(GKEY, JSON.stringify({ t: Date.now(), mode: S.mode, round: S.round, i: game.i, total: game.total, log: game.log, phase: game.phase,
+      localStorage.setItem(GKEY, JSON.stringify({ t: Date.now(), mode: S.mode, round: S.round, i: game.i, total: game.total, log: game.log, phase: game.phase, dl: game.deadline || 0,
         qs: game.prompts.map(function (p) { return p.q; }) }));
     } catch (e) {}
   }
@@ -523,10 +523,20 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     if (prompts.length !== 8 || prompts.some(function (p) { return !p; }) || !(g.i >= 0 && g.i < 8)) return false;
     var answering = g.phase === 'answer';
     if (g.log.length !== (answering ? g.i : g.i + 1)) return false;
+    // A question's clock keeps running while the player is away, even if the phone reloads the page. Still time left: straight
+    // back into it. Time ran out: it is scored as out of time, and the next question waits for a tap.
+    var live = answering && g.dl > Date.now(), main = 'Welcome back.', sub = 'Your score is safe. The next question starts when you tap.';
+    if (answering && !live && g.dl > 0) {
+      var lost = prompts[g.i];
+      g.log.push({ q: lost.q, m: lost.m, t: lost.t || '', status: 'timeout', display: '', val: '', pts: 0, best: bestLine(lost, 0) });
+      answering = false; main = 'Time ran out on question ' + (g.i + 1) + ' while you were away.';
+    } else if (answering && !live) sub = 'Your score is safe. This question restarts with a full clock.';
     S.mode = g.mode === 'c' ? 'c' : 'r'; if (g.round > 0) S.round = Math.floor(g.round);
-    game = { prompts: prompts, i: answering ? g.i - 1 : g.i, total: g.total | 0, log: g.log, phase: 'paused', raf: 0, timer: 0 };
+    game = { prompts: prompts, i: answering ? g.i - 1 : g.i, total: g.total | 0, log: g.log, phase: 'paused', raf: 0, timer: 0, ch: null };
     document.body.dataset.mode = S.mode; if (scene()) SCN.set(game.total); show('play'); renderHud();
     $('q-count').textContent = (g.i + 1) + '/8'; $('q-cat').textContent = MODE_NAME[S.mode]; $('prompt').textContent = ''; $('feedback').textContent = '';
+    if (live) { game.carry = g.dl; $('resume').hidden = true; nextQuestion(); return true; }
+    $('resume-main').textContent = main; $('resume-sub').textContent = sub;
     $('resume').hidden = false;
     return true;
   }
@@ -703,6 +713,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     $('time-fill').style.transform = 'scaleX(1)'; $('secs').textContent = Math.round(TIME.q / 1000);
     renderHud(); focusAnswer();
     var n = 3, cd = $('countdown');
+    if (ch && CH && CH.cur && CH.cur.leg === ch.leg && CH.cur.i === game.log.length && Date.now() < CH.cur.deadline) {
+      game.carry = CH.cur.deadline; cd.hidden = true; game.phase = 'answer'; return nextQuestion();      // its clock never stopped
+    }
     cd.hidden = false;
     (function tick() {
       if (!game || game.phase !== 'count') return;
@@ -713,11 +726,14 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   }
   function nextQuestion() {
     if (!game) return;
+    if (document.hidden && game.phase === 'reveal') { game.wait = true; return; }        // nobody is looking: the next question waits for them
     clearTimeout(game.timer); cancelAnimationFrame(game.raf);
     game.i++;
     if (game.i >= game.prompts.length) return finish();
     var p = game.prompts[game.i];
-    game.phase = 'answer'; game.deadline = Date.now() + TIME.q;
+    game.phase = 'answer'; game.deadline = game.carry || (Date.now() + TIME.q); game.carry = 0;
+    // A Daily Challenge question's deadline is saved, so leaving the app (even if the phone reloads the page) never buys more time.
+    if (game.ch && CH) { CH.cur = { leg: game.ch.leg, i: game.i, deadline: game.deadline }; CH.note = ''; chSave(); }
     $('play').dataset.phase = 'answer';
     $('q-count').textContent = (game.i + 1) + '/' + game.prompts.length;
     $('q-cat').textContent = p.c;
@@ -755,7 +771,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     game.total += pts;
     var entry = { q: p.q, m: p.m, t: p.t || '', status: res.status, display: res.display || '', val: res.val || '', pts: pts, best: bestLine(p, pts) };
     game.log.push(entry);
-    if (game.ch && CH) { CH.legs[game.ch.leg].log = game.log.slice(); chSave(); }
+    if (game.ch && CH) { CH.cur = null; CH.legs[game.ch.leg].log = game.log.slice(); chSave(); }
     renderHud(pts > 0);
     var box = el('div', 'reveal'); box.dataset.heat = heat(pts);
     box.appendChild(el('span', 'pts', '+' + pts));
@@ -1076,9 +1092,20 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     try { var o = JSON.parse(localStorage.getItem(CKEY)); if (o && o.day === DAY && Array.isArray(o.legs) && o.legs.length === 2 && Array.isArray(o.legs[0].log) && Array.isArray(o.legs[1].log) && o.n === LEG_N) CH = o; } catch (e) {}
   }
   function chSave() { try { if (CH) localStorage.setItem(CKEY, JSON.stringify(CH)); } catch (e) {} }
+  // If a question's clock ran out while the player was away, it is scored as out of time; the next one waits for them.
+  function chSettle() {
+    var cur = CH && CH.cur; if (!cur) return;
+    var log = CH.legs[cur.leg] && CH.legs[cur.leg].log, set = E.daily(LEGS[cur.leg], CH.day).prompts;
+    if (!log || log.length !== cur.i || !set[cur.i]) { CH.cur = null; chSave(); return; }
+    if (Date.now() < cur.deadline) return;
+    var p = set[cur.i];
+    log.push({ q: p.q, m: p.m, t: p.t || '', status: 'timeout', display: '', val: '', pts: 0, best: bestLine(p, 0) });
+    CH.cur = null; CH.note = 'Time ran out on question ' + (cur.leg * LEG_N + cur.i + 1) + ' while you were away.'; chSave();
+  }
   function chFresh() {
     if (CH && CH.day !== DAY) CH = null;
     if (!CH) chLoad();
+    if (CH && !CH.done) chSettle();
     if (CH && !CH.done && CH.legs[1].log.length >= LEG_N) { CH.done = true; CH.ts = CH.ts || Date.now(); CH.sent = false; chSave(); }   // closed on the last reveal
   }
   function legTotal(k) { var t = 0; CH.legs[k].log.forEach(function (e) { t += e.pts | 0; }); return t; }
@@ -1108,8 +1135,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       $('dly-title').textContent = half ? 'HALFWAY' : 'PICK IT BACK UP';
       $('dly-mid-r').textContent = legTotal(0); $('dly-mid-rn').textContent = r >= LEG_N ? 'out of ' + LEG_MAX : r + ' of ' + LEG_N + ' answered';
       $('dly-mid-c').textContent = c ? legTotal(1) : '\u2013'; $('dly-mid-cn').textContent = c ? c + ' of ' + LEG_N + ' answered' : 'up next';
-      $('dly-mid-note').textContent = half ? 'Now ' + LEG_N + ' Closest questions. Each one hides a number, and the nearest answer scores the most.'
-        : 'Your answers so far are locked in. You carry on from question ' + (r + c + 1) + ' of ' + CH_Q + '.';
+      $('dly-mid-note').textContent = (CH.note ? CH.note + ' ' : '') + (half ? 'Now ' + LEG_N + ' Closest questions. Each one hides a number, and the nearest answer scores the most.'
+        : 'Your answers so far are locked in. You carry on from question ' + (r + c + 1) + ' of ' + CH_Q + '.');
       $('dly-next').textContent = half ? 'START THE CLOSEST LEG' : 'CONTINUE THE CHALLENGE';
     }
     if (st === 'done') {
@@ -1146,6 +1173,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     var k = game.ch.leg;
     game.phase = 'done'; clearTimeout(game.timer); cancelAnimationFrame(game.raf);
     CH.legs[k].log = game.log.slice();
+    CH.cur = null;
     if (k === 1) { CH.done = true; CH.ts = Date.now(); CH.sent = false; }
     chSave(); game = null;
     try { $('answer').blur(); } catch (e) {}
@@ -1320,6 +1348,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   });
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden) checkUpdate();
+    if (!document.hidden && game && game.wait) { game.wait = false; nextQuestion(); }
     if (!document.hidden && document.body.dataset.screen === 'daily') wbOpen();
     if (document.hidden || !ROOM.on) return;
     if (!ROOM.links.length) return connect();
@@ -1365,6 +1394,8 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
       if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); applyState(myState()); connect(); renderRoomBar(); }
     }
     if (RELAY && CH && CH.done && !CH.sent) wbOpen();
+    if (CH && !CH.done && CH.cur) { startLeg(); return; }                       // mid-question when the page went away, time still left
+    if (CH && CH.note) { renderDaily(); wbOpen(); show('daily'); return; }      // its time ran out while away: say so, then carry on
     if (tryResume()) return;
     if (RELAY && !ROOM.on && (!ROOM.solo || /^#(room-)?[A-Za-z]{4}$/.test(location.hash || ''))) openLobby('');
     if (document.body.dataset.screen === 'home') demo(true);

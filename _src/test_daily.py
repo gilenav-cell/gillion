@@ -75,23 +75,33 @@ try:
     # C: leaves in the middle of the Rare leg (reload). No second try: the three answers stand and play carries on at question 4.
     C = page(b, R); C.click('#join-solo'); C.click('#daily-open'); C.fill('#dly-name', 'Dana'); C.click('#dly-start')
     qc = []; r1 = leg(C, 'mid', 1, 3, qc)
-    C.wait_for_function(WAITQ, arg=[4]); C.reload()
-    C.wait_for_function("document.body.dataset.screen === 'home'")
-    assert C.inner_text('#daily-go') == 'RESUME' and 'question 4 of 10' in C.inner_text('#daily-sub'), C.inner_text('#daily-sub')
-    C.click('#daily-open')
-    assert C.inner_text('#dly-title') == 'PICK IT BACK UP' and C.inner_text('#dly-mid-r') == str(r1) and '3 of 5' in C.inner_text('#dly-mid-rn')
+    # leaving mid-question never buys time: after a reload the same question is back at once with what is left of its clock
+    C.wait_for_function(WAITQ, arg=[4]); q4 = C.inner_text('#prompt'); dl = C.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).cur.deadline")
+    C.wait_for_timeout(1200); C.reload()
+    C.wait_for_function(WAITQ, arg=[4])
+    assert C.inner_text('#prompt') == q4 and C.evaluate("JSON.parse(localStorage.getItem('gillion.daily')).cur.deadline") == dl
+    assert C.is_hidden('#countdown') and int(C.inner_text('#secs')) <= 24 and C.inner_text('#bank') == str(r1)
+    # and if the clock ran out while away, the question is lost and the next one waits for a tap
+    C.evaluate("(() => { const o = JSON.parse(localStorage.getItem('gillion.daily')); o.cur.deadline = Date.now() - 5000; localStorage.setItem('gillion.daily', JSON.stringify(o)); })()")
+    C.evaluate("window.onbeforeunload = null"); C.reload()
+    C.wait_for_function("document.body.dataset.screen === 'daily' && !document.getElementById('dly-mid').hidden")
+    assert C.inner_text('#dly-title') == 'PICK IT BACK UP' and C.inner_text('#dly-mid-r') == str(r1) and '4 of 5' in C.inner_text('#dly-mid-rn')
+    assert 'Time ran out on question 4 while you were away' in C.inner_text('#dly-mid-note') and 'question 5 of 10' in C.inner_text('#dly-mid-note')
     C.screenshot(path='shot_daily_resume.png', full_page=True)
-    C.click('#dly-next'); r2 = leg(C, 'mid', 4, 5, qc)
+    C.click('#dly-home'); C.wait_for_function("document.body.dataset.screen === 'home'")
+    assert C.inner_text('#daily-go') == 'RESUME' and 'question 5 of 10' in C.inner_text('#daily-sub'), C.inner_text('#daily-sub')
+    C.click('#daily-open'); C.click('#dly-next'); qc.append(q4); r2 = leg(C, 'mid', 5, 5, qc)
     C.wait_for_function("!document.getElementById('dly-mid').hidden && document.getElementById('dly-title').textContent === 'HALFWAY'")
     assert C.inner_text('#dly-mid-r') == str(r1 + r2)
     C.reload(); C.wait_for_function("document.body.dataset.screen === 'home'"); C.click('#daily-open')       # reload at halftime too
     assert C.inner_text('#dly-title') == 'HALFWAY'
     C.click('#dly-next'); c1 = leg(C, 'mid', 1, 2, qc)
-    C.wait_for_function(WAITQ, arg=[3]); C.reload(); C.wait_for_function("document.body.dataset.screen === 'home'")
-    assert 'question 8 of 10' in C.inner_text('#daily-sub')
-    C.click('#daily-open'); C.click('#dly-next'); c2 = leg(C, 'mid', 3, 5, qc)
+    C.wait_for_function(WAITQ, arg=[3]); C.reload(); C.wait_for_function(WAITQ, arg=[3])                     # straight back into question 8
+    assert C.evaluate('document.body.dataset.mode') == 'c' and C.inner_text('#bank') == str(r1 + r2 + c1)
+    c2 = leg(C, 'mid', 3, 5, qc)
     C.wait_for_function("!document.getElementById('dly-done').hidden")
     assert qc == qa and C.inner_text('#dly-total') == f'{r1 + r2 + c1 + c2:,}'
+    assert 'No answer' in C.locator('#dly-recap li:not(.sep)').nth(3).inner_text()
     rows = sorted([['Gil', 1000], ['Ciana', rb + cb], ['Dana', r1 + r2 + c1 + c2]], key=lambda x: -x[1])
     want = [[str(i + 1), n, f'{s:,}'] for i, (n, s) in enumerate(rows)]
     for pg in (A, B, C): pg.wait_for_function("document.querySelectorAll('#dly-board li:not(.gap):not(.empty)').length === 3"); assert board(pg) == want, (board(pg), want)

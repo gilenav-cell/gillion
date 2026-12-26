@@ -1,50 +1,50 @@
-# Gillion work log (read this first when picking the work back up)
+# Gillion worklog (for whoever picks this up next, including me after a context reset)
 
-Site: https://gilenav-cell.github.io/gillion/  ·  repo clone: /home/claude/gillion-site (push = deploy)  ·  work dir: /home/claude/gillion
-Never touch /home/claude/savta except nothing (its gillion folder only forwards to the new address).
+## Standing instructions from Gil (26 Dec 2026, family is playing all day)
+- Keep adding rounds all day, deepen existing answer lists, refine the scoring. Announce each drop in chat with round numbers.
+- "Let me know when you have 50 unique rare and closest, no overlaps."
+- Do NOT significantly change the home screen ("it has been working out very well"). Only addition allowed so far: the slim
+  DAILY CHALLENGE button under START ROUND.
+- Points only (no dollar signs). No double points. Generous spelling. No repeated subjects. Quality over speed.
+- Never change the position of an existing round (scores are keyed by round number): append only.
+- Time estimates up front and progress updates in the chat itself (he cannot see the task list). He is on the phone app.
+- Long-term organisation of days/rotation: "later on we'll figure out how to organize it". Do not change how days work without his yes.
+- savta repo: only its gillion/ folder (a forwarding page) may ever be touched. Close any Chrome tabs I open. Leave no test data.
 
-## Standing instructions from Gil (26 Dec, he is playing with family all day)
-- "Just keep building more subjects and questions all day and deepening the existing datasets so I don't have to keep asking."
-- "Drop more rounds as they're built because we are actively playing."  -> deploy each chunk as soon as it passes; tell him with SendUserMessage.
-- "Go deeper on the existing round datasets simultaneously and refine the scoring deeper too."
-- "Let me know when you have 50 unique rare and closest, no overlaps."  -> milestone: 50 Rare rounds and 50 Closest rounds, every subject used once.
-- No dollar amounts, points only. No subject twice. Quality over quantity. Progress notes in chat (he cannot see task lists).
+## State (build 25, live at https://gilenav-cell.github.io/gillion/)
+- Rare: 30 rounds open today. Closest: 16 open (1-6, 13-16 unique; 7-12 are earlier subjects with new numbers).
+- One block per mode: at 4am ET on 27 Dec the whole bank comes back reshuffled (Closest with the next target numbers).
+- Round recap ("See the room") live since build 19.
+- DAILY CHALLENGE (builds 23-25): 5 Rare + 5 Closest, out of 1,000, one try, world leaderboard.
+  - data.daily[mode][day] = 5 prompt indices; built in build_data.py (section "Daily Challenge"); engine E.daily(mode, day).
+  - Day 0 (26 Dec) is a brand-new set (DAILY_FRESH in extra_topics5.py; lists in extra_topics17.py Rare, extra_topics18.py Closest).
+    Spare challenge-only subjects not used on day 0: milbase, telecom, instr (Rare); deep, volts, screensize (Closest). They are in the
+    pool for later days (DAILY_ONLY). From day 1 the challenge draws one question from 5 of the 8 lanes of the regular bank
+    plus those; sets for today and tomorrow are frozen in daily_frozen.json (delete a day's key there to let it be re-drawn,
+    only if nobody can have played it). To give a day a brand-new set, add it to DAILY_FRESH.
+  - Client: index.html section "Daily Challenge" (CH state in localStorage 'gillion.daily', saved after every answer; WB = world board).
+  - Relay: topic gillion/v1/daily/<day>/<playerId>, retained. Checked from Gil's Chrome on 26 Dec: ONLY the HiveMQ public broker
+    stores retained records (broker.hivemq.com = mqtt-dashboard.com, same broker; first connect can take 7 s). EMQX
+    (broker.emqx.io) passes live messages but stores nothing. Rooms use the same two relays, so late joiners depend on HiveMQ too.
+  - Test hook: ?testday=4321 (4000+) plays a far-off day so live checks never land on a real board.
+  - My workspace and the cloud browser cannot reach the relays (no WebSockets / odd ports). Relay checks were done with a short
+    script in a tab of Gil's Chrome on .../gillion/version.json (does not touch the game's saved state), test records cleared.
 
-## Where things stand (build 16, live)
-- Rare: 27 rounds open today, 216 subjects, all unique. 13-step points scale (TIERS in build_data.py).
-- Closest: rounds 1-6 unique, 7-12 repeat earlier subjects with new numbers (labelled on the home screen), 13 unique. 7 unique rounds = 56 subjects.
-- Everything written is open on 26 Dec (SIZES = whole lane length). New rows appended to a lane appear as new rounds at the end.
-- 27 Dec 4am ET: with one block per mode the whole bank comes back reshuffled (Closest with its next target number). Asked Gil whether
-  to switch to "advance only when rounds are played" (no answer yet). Do not change this without his yes.
-- Open question from Gil: custom domain. gillion.io is taken; gillion.app / .games / .fun were unregistered. He has to buy it; I connect it.
+## How to add a round
+1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
+   Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
+2. Append a row of 8 to _NEWR (Rare) or _NEWC (Closest, fam('prefix')) in extra_topics5.py. Add CAT_OVERRIDE if the label is off.
+3. python3 build_data.py && node test_engine2.js (failures 0) && python3 smoke.py r|c N
+4. Bump BUILD in index.html, the three ?v= and version.json; ./deploy.sh "message" (waits until live).
+5. Tests: test_daily.py, test_room.py, test_day.py, GDAYS=0 test_all.py (all pass on build 25). node /tmp/judge.js r N 'ds|typed answer'
+   shows how a typed answer is judged (recreate from smoke.py if /tmp was cleared).
 
-## How to add a chunk
-Rare (one round = 8 new lists, one per lane, in lane order: characters, food, places, people, sports/games, titles, brands, everyday):
-1. New file extra_topicsNN.py with simple('name', """most obvious first ... rarest last""", ['Question'], CAT). Add its exec to build_data.py
-   inside the tidy-up block (before `simple = _simple_raw`).
-2. Append the question text to the END of each lane in RARE_LANES (extra_topics5.py). Never reorder or edit earlier rows.
-Closest (one round = 8 new subjects: geography, sports, what-year, science, pop culture, dates/life, everyday numbers, mixed):
-1. New file with numlist(...) + closest(...) (see extra_topics12.py). exec it in build_data.py after extra_topics12.py.
-2. Append a row of 8 fam('question prefix') to _NEWC in extra_topics5.py.
-Then: python3 build_data.py && node test_engine2.js   (must say failures 0)
-      python3 smoke.py c <round>  /  python3 smoke.py r <round>   (plays that round locally)
-      bump BUILD in index.html, ?v= on the three script tags, version.json (same number)
-      ./deploy.sh "message"   (waits until live), then tell Gil the new round numbers.
-Full suites when the engine or page changes: GDAYS=0 python3 test_all.py ; python3 test_room.py ; python3 test_day.py
+## Lists written but not in any round
+reindeer, ivy, dwarf, sins, czodiac, sec, bigten, unit, shape (small or overlapping; see build output of unused lists).
 
-## Material in hand
-Unused Closest subjects already written: Star Wars film year (swfilm), Disney animated movie year (disney), Harry Potter book year (hpbook),
-World Series winner year (mlb). ('money' = people on US money overlaps the coins-and-bills subject: do not count as unique.)
-Closest ideas not written yet: NHL team Stanley Cup count; Heisman winner by year; hit song by year; classic album by year; generations by
-first birth year; Oscar acting wins; sports ball diameter; golf club loft; things sold in standard packs; inventions by year (overlaps events).
-Unused Rare lists already written: nhl, norse, dog, zoo, subject, organ, clothing, streaming, czodiac, sins, olysport, sec, bigten, ivy, instr.
-(mlb is reserved for Closest. disney is reserved for Closest.)
-Rare ideas not written yet: fairy tales, world leaders, NBA legends, race car drivers, Disney Channel stars, R&B singers, adult cartoons,
-Italian dishes (not pasta shapes), Indian dishes, salad and dressings, breakfast pastry/donuts, kinds of fish to eat, pies, cake flavours,
-tea, cheeses already used, cities in the UK, cities in Florida, mountain ranges, wonders, museums, universities, appliance/tool brands,
-cruise lines, energy drinks and bottled water, cookies-and-crackers brands, emoji, hobbies, jobs, fabrics, musical instruments (clashes with
-the string-instrument Closest subject), yoga poses, lawn games, summer Olympic sports (twin of winter), MLB/NHL teams (twins of NBA teams).
-
-## Deepening existing lists
-Add valid answers people would plausibly type, in fame position (not just at the end), plus rarer ones at the tail. Smallest lists first.
-Use an EXTEND step in the build if needed; never remove or rename an entry mid-day (scores already given).
+## Ideas not yet used
+Rare: Modern Family characters, appetizers/bar snacks, city in California, US vice presidents, penalties/fouls in any sport,
+movies with a number in the title, car rental/ride/delivery companies, household chores, city in Texas, MLB player, casino games,
+fabrics, TV dramas, college towns/universities, world capitals of states? (statecap exists), famous paintings, newspapers.
+Closest: Oscars won by a movie, celebrity number-one hits, stadium capacities, restaurant chain store counts, state border counts,
+animal heart rates, company founding years (tech exists), famous novels by year, US city founding years.

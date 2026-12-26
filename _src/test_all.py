@@ -49,10 +49,18 @@ with sync_playwright() as pw:
     pg.click('#mode-r'); pg.click('#start'); tot=0
     for qi in range(2): tot=answer(pg, qi, tot)
     pg.wait_for_function(WAITQ, arg=[3]); q3=pg.inner_text('#prompt')
-    pg.reload(); pg.wait_for_selector('#resume:not([hidden])')
-    assert pg.inner_text('#bank')==str(tot) and pg.inner_text('#q-count')=='3/8' and pg.locator('#pips i').count()==8
-    pg.click('#resume-go'); pg.wait_for_function(WAITQ, arg=[3]); assert pg.inner_text('#prompt')==q3
-    for qi in range(2,8): tot=answer(pg, qi, tot)
+    # leaving mid-question: the clock keeps running. Still time left after a reload -> straight back into the same question.
+    dl=pg.evaluate("JSON.parse(localStorage.getItem('gillion.game')).dl"); pg.wait_for_timeout(1100); pg.reload()
+    pg.wait_for_function(WAITQ, arg=[3]); assert pg.inner_text('#prompt')==q3 and pg.is_hidden('#resume')
+    assert pg.inner_text('#bank')==str(tot) and pg.locator('#pips i').count()==8 and int(pg.inner_text('#secs'))<=24
+    assert pg.evaluate("JSON.parse(localStorage.getItem('gillion.game')).dl")==dl
+    # time ran out while away -> that question scores 0 and the next one waits for a tap
+    pg.evaluate("(() => { const o = JSON.parse(localStorage.getItem('gillion.game')); o.dl = Date.now() - 4000; localStorage.setItem('gillion.game', JSON.stringify(o)); })()")
+    pg.evaluate("window.addEventListener('pagehide', e => e.stopImmediatePropagation(), true)"); pg.reload(); pg.wait_for_selector('#resume:not([hidden])')
+    assert 'Time ran out on question 3' in pg.inner_text('#resume-main') and pg.inner_text('#bank')==str(tot)
+    pg.wait_for_timeout(700); assert pg.is_visible('#resume')                                  # nothing starts by itself
+    pg.click('#resume-go'); pg.wait_for_function(WAITQ, arg=[4]); assert pg.inner_text('#prompt')!=q3
+    for qi in range(3,8): tot=answer(pg, qi, tot)
     pg.wait_for_function("document.body.dataset.screen === 'results'"); assert pg.inner_text('#res-total')==str(tot)
     pg.reload(); pg.wait_for_timeout(200); assert pg.evaluate('document.body.dataset.screen')=='home' and pg.is_hidden('#resume')
     # timeouts: nobody answers
