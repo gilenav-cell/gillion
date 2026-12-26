@@ -164,7 +164,7 @@
 - Deepening candidates left: catbreed, streaming, schoolsupply, proglang, font, composer, sandler, subject, martial,
   firstlady, flower, bird, dog, ocean animal, zoo, mall store, clothing brand, car brand, instrument, language.
 
-## 2:52pm ET 26 Dec: build 43
+## 2:54pm ET 26 Dec: build 43
 - Closest round 20 live (extra_topics31.py): longword (letter counts computed in code), seconds, numeral (Roman numerals),
   healthnum, viewers (US TV audiences, approximate), training (years of school/training), odds (1 in N), worldrecord.
   Bank: 37 Rare, 20 Closest (14 unique sets: 1-6, 13-20; rounds 7-12 are repeats with new numbers).
