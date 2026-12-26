@@ -116,23 +116,32 @@
   landmarks, Rotten Tomatoes scores, times married, passenger capacity, pack sizes (eggs 12, crayons 64).
   Avoid: anything whose answers are the same set as an existing subject (countries, states, presidents, planets, NFL/NBA teams).
 
-## 2:00pm ET 26 Dec: build 36
+## 1:54pm ET 26 Dec: build 36
 - deepen_02.py: +616 answers across chinese, cookie, mexfood, pizzatop, condiment, chips, gameshow, appliance, furniture,
   cardgame, horror, weather. judge2.js 'ds|typed answer' (in this folder) shows how any typed answer is judged.
 - Deepening candidates left: cheese, spice, breakfast, veg, tool, insect, dino, tree, catbreed, gem, utensil, streaming,
   dessert, fruit, flower, schoolsupply, proglang, font, composer, sandler, subject, martial, coffee done, firstlady.
 
-## 2:15pm ET 26 Dec: build 37
+## 2:00pm ET 26 Dec: build 37
 - Rare round 34 live (extra_topics26.py): greys, italian, castle, popgroup, coach, cndisney, gum, carpart.
 - Rare rows are in lane order [Characters, Food & Drink, Places, People, Sports & Games, Titles, Brands, Everyday]; a subject that
   does not fit its lane needs CAT_OVERRIDE (fixed bible -> Titles and ship -> History, which showed the wrong label in build 34-36).
 - Rare ideas still unused: tea (kinds and brands), newspaper, superpower, things people collect, baby animal names, job or
   profession, kinds of apple, famous pirate/outlaw/gangster, kinds of shoe, farm animals.
 
-## 2:35pm ET 26 Dec: build 38
+## 2:05pm ET 26 Dec: build 38
 - Rare round 35 live (extra_topics27.py): teacher, tea, natwonder, influencer, sportsmascot, hsmovie, newspaper, collect.
 - Rare ideas still unused: superpower, baby animal names, job or profession, kinds of apple, famous pirate/outlaw/gangster,
   kinds of shoe, farm animals, supermodels, Gilmore Girls / Big Bang / HIMYM characters, NHL players, things at a wedding.
+
+## 2:35pm ET 26 Dec: build 39
+- Closest round 19 live (extra_topics28.py): college (undergrad counts, Virginia-heavy), draftpick, ageat, lasts, wordcount,
+  daycount, sqft, capacity. Bank: 35 Rare, 19 Closest (13 unique sets: 1-6, 13-19; rounds 7-12 are repeats with new numbers).
+- Approximate figures ("about"): college enrollments, chain counts (round 18), snowfall (round 18), lifespans. Fix on report.
+- Closest ideas still unused: stairs/steps of landmarks, build time of landmarks, Rotten Tomatoes scores, times married,
+  pack sizes, company employee counts, stadium capacity (REJECTED: Rare 'stadium' list exists), watts (too close to volts).
+- To reach 50 unique Closest rounds would take ~300 more brand-new number subjects; tell Gil the honest pace if he asks
+  (about one Closest round per 30-40 minutes of work, and the fresh ideas are thinning).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).

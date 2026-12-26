@@ -164,7 +164,9 @@ _NEWC = [
   fam('Name a Super Bowl halftime show performer'), fam('Name a special short phone number'), fam('Name something that weighs closest to'), fam('Name something whose top speed')], [fam('Name a famous earthquake'), fam('Name a retired baseball player who hit'), fam('Name a famous food, drink or menu item first sold'), fam('Name a space mission or milestone'),
   fam('Name a famous family (TV, movie, book or real)'), fam('Name a monarch or ruler who reigned'), fam('Name something that holds closest to'), fam('Name something known for a percentage')], [fam('Name a US city or town that gets closest to'), fam('Name a famous sports record, streak or milestone'), fam('Name something that comes around on a regular schedule'),
   fam('Name a roller coaster, drop ride or Ferris wheel'), fam('Name a fictional character whose age'), fam('Name a baby or kid milestone'),
-  fam('Name a store or restaurant chain with closest to'), fam('Name the NATO phonetic alphabet word')],
+  fam('Name a store or restaurant chain with closest to'), fam('Name the NATO phonetic alphabet word')], [fam('Name a college or university with closest to'), fam('Name a famous athlete who was drafted'), fam('Name someone famous for doing something big'),
+  fam('Name something around the house, the car or the medicine cabinet'), fam('Name a famous book, speech or other piece of writing'),
+  fam('Name an event, holiday, trip or stretch of time'), fam('Name something with an area (or floor space)'), fam('Name a vehicle, boat, plane or ride that carries')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -191,6 +193,7 @@ _DC.update({'oscars': fam('Name a movie that won closest to'), 'vehlen': fam('Na
 CAT_OVERRIDE.update({'foodyear': 'Food & Drink', 'reign': 'History', 'quake': 'Geography', 'percent': 'Everyday Numbers', 'gallons': 'Everyday Numbers'})
 CAT_OVERRIDE.update({'howoften': 'Dates & Life', 'coaster': 'Places', 'chains': 'Brands'})
 CAT_OVERRIDE.update({'bible': 'Titles', 'ship': 'History'})
+CAT_OVERRIDE.update({'college': 'Schools', 'ageat': 'People', 'lasts': 'Everyday Numbers', 'wordcount': 'Books & Words'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
                    'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]},
