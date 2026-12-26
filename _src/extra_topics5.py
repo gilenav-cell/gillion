@@ -162,6 +162,16 @@ _NEWC = [
 for _row in _NEWC:
     assert len(_row) == 8
     for _li in range(8): CLOSE_LANES[_li].append(_row[_li])
+# Later Rare rounds, a round at a time (8 questions, any lanes). The label shown in the game comes from CAT_OVERRIDE where the
+# subject does not match the lane it sits in.
+CAT_OVERRIDE = {'organ': 'Science', 'olysport': 'Sports & Games', 'subject': 'Everyday', 'streaming': 'Brands'}
+_NEWR = [
+ ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
+  'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'],
+]
+for _row in _NEWR:
+    assert len(_row) == 8
+    for _li in range(8): RARE_LANES[_li].append(_row[_li])
 LANES = {'r': [[slot('r', q) for q in lane] for lane in RARE_LANES], 'c': [[slot('c', q) for q in lane] for lane in CLOSE_LANES]}
 PER_DAY = {'r': 9, 'c': 3}
 # A day's block of rounds is PER_DAY long unless SIZES says otherwise (blocks in order; only list the ones that differ).

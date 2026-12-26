@@ -1713,6 +1713,8 @@ for m in 'rc':
     for li, lane in enumerate(LANES[m]):
         for sl in lane:
             for pi in sl: PROMPTS[pi]['c'] = LANE_NAMES[m][li]
+# A subject placed in a lane it does not belong to by name keeps its own label.
+for _p in PROMPTS: _p['c'] = CAT_OVERRIDE.get(_p['ds'], _p['c'])
 ROUNDS = {m: [[LANES[m][l][i][0] for l in range(8)] for i in range(len(LANES[m][0]))] for m in 'rc'}
 json.dump({m: [[PROMPTS[i]['q'] for i in r] for r in ROUNDS[m]] for m in 'rc'}, open('rounds_built.json', 'w'))
 for p in PROMPTS:
