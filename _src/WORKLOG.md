@@ -50,6 +50,16 @@
   SHORT/short-link line). Switch only when nobody is mid-game: a new address means phones lose saved name/room/scores (new origin).
 - Still wanted in the background: more regular rounds (Closest 17, Rare 32+), deepening older lists, scoring refinements.
 
+## 12:40pm 26 Dec: domain
+- Gil bought playgillion.com at Namecheap (on his phone, away from his computer). The sign-in card route did not work for him; he asked
+  for paste-able DNS instructions instead (to give to another assistant or do himself). Sent: delete the two parking records, add four
+  A records for @ (185.199.108.153 / 109 / 110 / 111) and CNAME www -> gilenav-cell.github.io.
+- Build 29: the game treats playgillion.com like github.io (relay on, short link shown). Nothing else changed yet.
+- STILL TO DO when he says DNS is in AND nobody is mid-game (new address = phones lose saved name/room/scores, and today's one-try
+  challenge record): add a file named CNAME containing playgillion.com to /home/claude/gillion-site (and to deploy.sh's copy list so
+  it is never dropped), push, check https://playgillion.com loads the game, turn on Enforce HTTPS in the repo's Pages settings
+  (his Chrome is signed in to GitHub), update deploy.sh's live check URL, tell him the new link. Do not ask for or type passwords.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

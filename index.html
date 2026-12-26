@@ -450,9 +450,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=28"></script>
-<script src="engine.js?v=28"></script>
-<script src="scene.js?v=28"></script>
+<script src="data.js?v=29"></script>
+<script src="engine.js?v=29"></script>
+<script src="scene.js?v=29"></script>
 <script>
 (function () {
   'use strict';
@@ -464,7 +464,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 28, updAsked = 0;
+  var BUILD = 29, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -901,7 +901,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   /* ── Rooms and the live scoreboard (only where message brokers are reachable) ──
      Every phone keeps its own little record (name + scores) and publishes it as a "retained" message on public
      MQTT brokers. Anyone who joins the room later receives everyone's latest record straight away. */
-  var BROKERS = window.GILLION_BROKERS || (/(^|\.)github\.io$/.test(location.hostname) ? ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'] : null);
+  var BROKERS = window.GILLION_BROKERS || (/(^|\.)(github\.io|playgillion\.com)$/.test(location.hostname) ? ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'] : null);
   var RELAY = !!(BROKERS && BROKERS.length);
   var RKEY = 'gillion.room';
   var ROOM = { on: false, solo: false, code: '', name: '', id: '', players: {}, mine: {}, announce: null, links: [], status: 'off' };
@@ -1340,7 +1340,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   $('room-change').addEventListener('click', function () { openLobby(''); });
   // Show this page's own address on the join screen so it can be read out.
   var SHORT = '';
-  if (/(^|\.)github\.io$/.test(location.hostname)) { $('short-link').textContent = (location.host + location.pathname).replace(/\/(index\.html)?$/, ''); $('short-row').hidden = false; }
+  if (/(^|\.)(github\.io|playgillion\.com)$/.test(location.hostname)) { $('short-link').textContent = (location.host + location.pathname).replace(/\/(index\.html)?$/, ''); $('short-row').hidden = false; }
   $('room-invite').addEventListener('click', function () {
     var b = $('room-invite'), link = (SHORT ? 'https://' + SHORT : location.origin + location.pathname) + '#room-' + ROOM.code;
     var done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy invite'; }, 2200); };
