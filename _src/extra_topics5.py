@@ -254,6 +254,10 @@ _NEWR = [
   'Name a classic honeymoon or dream-vacation destination', 'Name a judge on a TV talent, cooking, business or court show',
   'Name a famous NFL player who is NOT a quarterback (any era)', 'Name a fairy tale, fable, nursery story or folk tale',
   'Name a perfume, cologne or body spray', "Name a New Year's resolution people make"],
+ ['Name a famous fictional cat (lions, tigers and other big cats count)', 'Name a Christmas or winter-holiday food, treat or drink',
+  'Name a country in Asia (the Middle East counts)', 'Name a famous guitarist or drummer', 'Name a school in the SEC or the Big Ten',
+  "Name a comedy movie from the 2000s or 2010s (rom-coms and cartoons don't count)", 'Name a cruise line, travel website or luggage brand',
+  'Name something you see or do at an airport'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
