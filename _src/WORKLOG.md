@@ -154,10 +154,15 @@
 - Rare ideas still unused: Big Bang Theory / HIMYM / Gilmore Girls characters, bagels and bagel toppings, bays/gulfs/straits,
   news anchors, supermodels, NHL players, toy brands, job or profession, kinds of shoe, kinds of apple, farm animals.
 
-## 2:38pm ET 26 Dec: build 41
+## 2:34pm ET 26 Dec: build 41
 - Rare round 37 live (extra_topics30.py): bigbang, bagel, bay, anchor, nhlplayer, spacemovie, toybrand, shoe.
 - Rare ideas still unused: HIMYM / Gilmore Girls / New Girl characters, supermodels, job or profession, kinds of apple,
   farm animals, Stephen King titles, sports nicknames, jewelry and watch brands, bikes/motorcycles brands, racehorses.
+
+## 2:40pm ET 26 Dec: build 42
+- deepen_03.py: +621 answers across cheese, spice, breakfast, veg, tool, insect, dino, tree, gem, utensil, dessert.
+- Deepening candidates left: catbreed, streaming, schoolsupply, proglang, font, composer, sandler, subject, martial,
+  firstlady, flower, bird, dog, ocean animal, zoo, mall store, clothing brand, car brand, instrument, language.
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).

@@ -516,6 +516,13 @@ Apple
 Redwood
 Christmas tree|fir|douglas fir|fraser fir
 Cedar
+Peach tree|peach
+Orange tree|orange
+Lemon tree|lemon
+Pear tree|pear
+Fig tree|fig
+Banana tree|banana
+Bradford pear|callery pear
 Elm
 Dogwood
 Magnolia
@@ -553,6 +560,56 @@ Larch
 Yew
 Alder
 Linden
+Sweetgum|sweet gum|gumball tree
+Buckeye|horse chestnut
+Plum
+Mango tree|mango
+Avocado tree|avocado
+Catalpa
+Mimosa|silk tree
+Tree of heaven|ailanthus
+Paulownia|empress tree
+Osage orange|hedge apple
+Persimmon
+Pawpaw
+Mulberry
+Hawthorn
+Rowan|mountain ash
+Hornbeam|ironwood
+Hackberry
+Boxelder
+Black gum|tupelo
+Sourwood
+Serviceberry
+Crabapple
+Jacaranda
+Royal poinciana|flamboyant
+Monkey puzzle
+Dragon blood tree|dragon tree
+Kapok|ceiba
+Rubber tree
+Cacao|cocoa tree
+Cork oak|cork
+Acacia
+Mesquite
+Palo verde
+Bristlecone pine|bristlecone
+Arborvitae|thuja
+Leyland cypress
+Sumac
+Witch hazel
+Hazel|hazelnut
+Almond
+Cashew
+Macadamia
+Brazil nut
+Neem
+Sandalwood
+Ebony
+Rosewood
+Balsa
+Whomping Willow
+Truffula tree|truffula
 """, ['Name a kind of tree'], MIX)
 simple('insect', """
 Ant
@@ -577,6 +634,17 @@ Hornet
 Cicada
 Caterpillar
 Gnat
+Fire ant|carpenter ant|fire ants
+Water bug|waterbug
+Japanese beetle
+Carpenter bee
+Love bug|lovebugs|lovebug
+No-see-um|midge|midges|no see um
+Murder hornet|asian giant hornet
+Killer bee|africanized bee
+Inchworm
+Mealworm
+Silkworm
 Bed bug|bedbug
 Yellow jacket
 Fruit fly
@@ -594,6 +662,54 @@ Horsefly
 Lanternfly|spotted lanternfly
 Dung beetle
 Monarch|monarch butterfly
+Mud dauber
+Paper wasp
+Boxelder bug
+Deer fly
+Crane fly|mosquito hawk
+Botfly|bot fly
+Tsetse fly
+Blowfly|bottle fly
+Tent caterpillar|bagworm
+Woolly bear|woolly worm
+Luna moth
+Spongy moth|gypsy moth
+Hawk moth|hummingbird moth|sphinx moth
+Swallowtail
+Painted lady
+Emerald ash borer
+Scarab
+Rhinoceros beetle|hercules beetle|stag beetle
+Click beetle
+Bombardier beetle
+Blister beetle
+Potato beetle|colorado potato beetle
+Leafhopper
+Spittlebug
+Whitefly
+Thrips
+Mealybug
+Kissing bug|assassin bug
+Water strider
+Damselfly
+Lacewing
+Antlion|doodlebug
+Stonefly
+Caddisfly
+Leaf insect
+Mole cricket
+Camel cricket|cave cricket
+Sawfly
+Springtail
+Bark beetle|pine beetle
+Carpet beetle
+Pantry moth|clothes moth
+Hornworm|tomato hornworm|cabbage worm
+Armyworm|cutworm
+Glowworm
+Tarantula hawk
+Velvet ant|cow killer
+Cicada killer
 """, ['Name an insect'], MIX)
 simple('dino', """
 T. rex|tyrannosaurus rex|tyrannosaurus|t rex|trex
@@ -613,6 +729,13 @@ Iguanodon
 Parasaurolophus
 Giganotosaurus
 Mosasaurus
+Indominus rex|indominus
+Dimetrodon
+Barney
+Quetzalcoatlus
+Albertosaurus
+Troodon
+Microraptor
 Archaeopteryx
 Pachycephalosaurus
 Carnotaurus
@@ -629,6 +752,58 @@ Deinonychus
 Megalosaurus
 Protoceratops
 Plesiosaurus|plesiosaur
+Ichthyosaurus|ichthyosaur
+Elasmosaurus
+Kronosaurus
+Liopleurodon
+Dimorphodon
+Rhamphorhynchus
+Indoraptor
+Gorgosaurus
+Tarbosaurus
+Daspletosaurus
+Ceratosaurus
+Acrocanthosaurus
+Carcharodontosaurus
+Suchomimus
+Ornithomimus
+Struthiomimus
+Coelophysis
+Herrerasaurus
+Plateosaurus
+Camarasaurus
+Mamenchisaurus
+Titanosaurus|titanosaur
+Patagotitan
+Dreadnoughtus
+Supersaurus
+Sauroposeidon
+Amargasaurus
+Kentrosaurus
+Euoplocephalus
+Nodosaurus
+Edmontosaurus
+Maiasaura
+Corythosaurus
+Lambeosaurus
+Hadrosaurus
+Ouranosaurus
+Psittacosaurus
+Pentaceratops
+Torosaurus
+Centrosaurus
+Pachyrhinosaurus
+Chasmosaurus
+Stygimoloch
+Dracorex
+Yutyrannus
+Majungasaurus
+Cryolophosaurus
+Mapusaurus
+Sarcosuchus
+Deinosuchus
+Tylosaurus
+Tanystropheus
 """, ['Name a dinosaur (famous prehistoric reptiles count)'], SCI)
 simple('organ', """
 Heart

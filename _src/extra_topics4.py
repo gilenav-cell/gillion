@@ -1932,6 +1932,19 @@ Garlic press
 Potato masher|masher
 Wooden spoon
 Chopsticks
+Frying pan|skillet|pan|pot|saucepan
+Oven mitt|pot holder|oven mitts
+Mixing bowl
+Cookie cutter|cookie cutters
+Cookie sheet|baking sheet|sheet pan
+Bread knife
+Paring knife
+Spork
+Straw
+Pepper grinder|pepper mill|salt shaker
+Kitchen timer|egg timer|timer
+Skewers
+Toothpicks
 Ice cream scoop
 Turkey baster|baster
 Meat thermometer|thermometer
@@ -1951,6 +1964,49 @@ Nutcracker
 Melon baller
 Apple corer
 Skimmer
+Kitchen scale|food scale
+Cooling rack
+Pie server|cake server
+Cheese slicer|cheese knife|cheese plane
+Citrus juicer|lemon squeezer|juicer|reamer
+Jar opener
+Ice pick
+Ice cube tray
+Cocktail shaker|shaker|jigger
+Muddler
+Bench scraper|dough scraper
+Pastry cutter|pastry blender
+Piping bag|pastry bag
+Trivet
+Splatter screen
+Steamer basket
+Tea infuser|tea ball
+French press
+Knife sharpener|whetstone|honing steel
+Kitchen torch
+Kitchen twine|twine
+Cheesecloth
+Pizza peel|pizza stone
+Wok
+Dutch oven
+Seafood cracker|crab cracker|lobster cracker
+Oyster knife|shucker
+Grapefruit spoon
+Honey dipper
+Potato ricer|ricer
+Food mill
+Tortilla press
+Bamboo steamer
+Rice paddle
+Spider strainer|spider
+Fish spatula
+Offset spatula
+Egg separator
+Egg slicer
+Avocado slicer
+Strawberry huller
+Cherry pitter|olive pitter
+Mezzaluna
 """, ['Name a kitchen utensil or hand tool (nothing you plug in)'], FOOD)
 simple('mall', """
 Macy's|macys

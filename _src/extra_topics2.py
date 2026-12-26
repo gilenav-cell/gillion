@@ -24,6 +24,16 @@ Kale
 Cabbage
 Mushroom|mushrooms
 Sweet potato|yam|yams
+Beans|black beans|kidney beans|pinto beans
+Snap peas|sugar snap peas|snow peas
+Chili pepper|hot pepper|poblano|serrano|habanero
+Pickles|pickle
+Lima beans|butter beans
+Chickpeas|garbanzo beans
+Lentils
+Black-eyed peas|black eyed peas
+Spaghetti squash|acorn squash
+Yellow squash|summer squash
 Brussels sprouts|brussel sprouts
 Squash|butternut squash
 Eggplant
@@ -54,6 +64,43 @@ Radicchio
 Jicama
 Rhubarb
 Daikon
+Broccolini|broccoli rabe|rapini
+Sprouts|bean sprouts|alfalfa sprouts|microgreens
+Seaweed|nori|kelp
+Ginger
+Horseradish
+Chives
+Tomatillo
+Water chestnut|water chestnuts
+Bamboo shoots
+Baby corn
+Napa cabbage
+Mustard greens
+Turnip greens
+Dandelion greens
+Escarole
+Frisée|frisee
+Romanesco
+Yuca|cassava|yucca
+Taro
+Lotus root
+Chayote
+Nopales|cactus
+Hearts of palm
+Celery root|celeriac
+Sunchoke|jerusalem artichoke
+Salsify
+Fiddleheads|fiddlehead ferns
+Ramps
+Cardoon
+Fava beans|broad beans
+Wax beans
+Bitter melon
+Pattypan squash|pattypan
+Delicata squash|delicata
+Kabocha
+Sorrel
+Purslane
 """, ['Name a vegetable'], FOOD)
 simple('pizzatop', """
 Pepperoni
@@ -160,6 +207,19 @@ S'mores|smores
 Fudge
 Milkshake
 Sundae
+Chocolate|chocolate bar|candy
+Fruit|fresh fruit
+Ice cream sandwich
+Ice cream cake
+Root beer float|float
+Chocolate-covered strawberries|chocolate covered strawberries
+Apple crisp|crisp|crumble
+Snow cone|shaved ice|italian ice|water ice
+Cotton candy
+Caramel apple|candy apple
+Cookie dough
+Pound cake
+Angel food cake
 Creme brulee
 Macarons|macaron
 Cannoli
@@ -205,6 +265,75 @@ Custard
 Pavlova
 Boston cream pie
 Cake pops|cake pop
+Coffee cake
+Bundt cake
+Icebox cake
+Dirt cake|dirt pudding
+Rice pudding
+Tapioca
+Sweet potato pie
+Chess pie
+Lemon meringue pie
+Cherry pie|blueberry pie|peach pie
+Cream pie|coconut cream pie|banana cream pie
+French silk pie|chocolate silk pie
+Mississippi mud pie|mud pie
+Moon pie
+Buckeyes
+Truffles|chocolate truffles
+Pralines
+Peanut brittle|brittle
+Toffee
+Rugelach
+Babka
+Halva|halvah
+Sufganiyot|jelly donut
+Black and white cookie
+Zeppole
+Profiteroles
+Macaroons
+Madeleines
+Tarte Tatin
+Napoleon|mille feuille
+Black Forest cake
+Strudel|apple strudel
+Sticky toffee pudding
+Banoffee pie
+Gulab jamun
+Kulfi
+Halo-halo|halo halo
+Mango sticky rice
+Egg tart|pastel de nata
+Alfajores
+Dulce de leche
+Arroz con leche
+Sopapillas
+Knafeh|kunafa|kanafeh
+Malabi
+Turkish delight|lokum
+Affogato
+Spumoni
+Dippin' Dots|dippin dots
+Fried Oreos|deep fried oreos
+Elephant ear|fried dough
+Monkey bread
+Dump cake
+Fruit salad|ambrosia
+Fruitcake
+Yule log
+Gingerbread
+Eton mess
+Lamington
+Bingsu
+Taiyaki
+Brigadeiro
+Loukoumades
+Semifreddo
+Zabaglione
+Grasshopper pie
+Shoofly pie
+Hummingbird cake
+Watergate salad
 """, ['Name a dessert'], FOOD)
 simple('breakfast', """
 Eggs|egg|scrambled eggs
@@ -219,6 +348,13 @@ Bagel
 French toast
 Hash browns|hashbrowns
 Yogurt
+Fruit|banana|berries|fresh fruit
+Donut|donuts|doughnut
+Coffee or juice|coffee|orange juice|oj|juice
+Cinnamon roll|cinnamon rolls|cinnamon bun
+Tater tots
+Canadian bacon
+McMuffin|egg mcmuffin|mcgriddle
 Muffin
 Omelet|omelette
 Biscuits|biscuit
@@ -255,6 +391,50 @@ Overnight oats
 Acai bowl
 Frittata
 Crepes
+Breakfast casserole|egg casserole|strata
+Breakfast tacos|breakfast taco
+Breakfast pizza
+Egg bites
+Pork roll|taylor ham
+Grapefruit
+Melon|cantaloupe
+Cottage cheese
+Protein shake|protein bar|granola bar
+Cold pizza|leftover pizza
+Apple fritter|fritter
+Sticky buns|sticky bun|monkey bread
+Egg in a hole|toad in the hole|egg in a basket
+Blintzes|blintz
+Matzo brei
+Bialy
+Bourekas
+Jachnun
+Malawach
+Sabich
+Kolache|kolaches
+Beignets
+Dutch baby
+Johnnycakes|hoecakes|johnny cakes
+Popover
+Zucchini bread|pumpkin bread
+Full English breakfast|english breakfast|beans on toast
+Black pudding|blood sausage
+Kippers
+Muesli
+Monte Cristo
+Croque madame
+Migas
+Congee
+Miso soup
+Arepa
+Plantains
+Churros
+Idli|dosa
+Paratha
+Menemen
+Ful medames|ful
+Labneh
+Simit
 """, ['Name a breakfast food'], FOOD)
 simple('condiment', """
 Ketchup
@@ -915,6 +1095,20 @@ File
 Hacksaw
 Needle-nose pliers|needle nose
 Flashlight
+Pencil|carpenter pencil|marker|sharpie
+Safety glasses|goggles
+Work gloves|gloves
+Electrical tape|tape
+Glue|super glue|wood glue|gorilla glue
+Nuts and bolts|bolts|nuts|washers
+Scissors
+Paintbrush|paint brush
+Painter's tape|painters tape|masking tape
+Wall anchors|drywall anchors|anchors
+Wire nuts|wire connectors
+Batteries
+Extension cord
+Razor blades|razor blade
 Nails|nail
 Screws|screw
 Duct tape
@@ -933,6 +1127,51 @@ WD-40|wd40
 Chalk line
 Torque wrench
 Drill bits
+Channel locks|channellock|tongue and groove pliers
+Torx bits|torx|star bit
+Nut driver
+Impact driver
+Jigsaw
+Rotary tool|dremel
+Sander
+Awl
+Nail set|punch|center punch
+Nail puller|cats paw
+Hand plane|plane
+Rasp
+Coping saw
+Hole saw
+Calipers
+Plumb bob
+Voltage tester|circuit tester
+Soldering iron|solder
+Heat gun
+Glue gun|hot glue gun
+Rivet gun
+Grease gun
+Oil can|3 in 1 oil|oil
+Plumber's tape|teflon tape|plumbers tape|thread seal tape
+Pipe cutter
+Basin wrench
+Wire brush
+Scraper|razor scraper
+Trowel
+Spackle|joint compound
+Shims
+Nail gun|brad nailer
+Magnetic pickup tool|magnet
+Headlamp
+Knee pads
+Tool belt
+Bungee cord
+Rope|twine|string
+Hose clamp
+Fuses
+Electrical wire|wire
+Epoxy|jb weld
+Threadlocker|loctite
+Tap and die
+Feeler gauge
 """, ["Name something you'd find in a toolbox"], MIX)
 simple('appliance', """
 Refrigerator|fridge
@@ -1195,6 +1434,11 @@ Turquoise
 Aquamarine
 Onyx
 Quartz|rose quartz
+Cubic zirconia|cz
+Crystal|crystals
+Moissanite
+Kryptonite
+The Hope Diamond|hope diamond
 Amber
 Peridot
 Citrine
@@ -1211,6 +1455,48 @@ Malachite
 Tiger's eye|tigers eye
 Zircon
 Spinel
+Bloodstone
+Carnelian
+Sunstone
+Labradorite
+Aventurine
+Chalcedony
+Chrysoprase
+Kunzite
+Iolite
+Beryl
+Jet
+Coral
+Mother of pearl|abalone
+Hematite
+Pyrite|fools gold
+Fluorite
+Rhodonite
+Rhodochrosite
+Sodalite
+Amazonite
+Howlite
+Selenite
+Smoky quartz
+Tsavorite
+Ametrine
+Larimar
+Sugilite
+Charoite
+Ammolite
+Benitoite
+Painite
+Red beryl|bixbite
+Padparadscha
+Zultanite
+Diopside|chrome diopside
+Apatite
+Kyanite
+Prehnite
+Sphene
+Demantoid
+Heliodor
+Rhinestone
 """, ['Name a gemstone'], MIX)
 simple('natpark', """
 Yellowstone

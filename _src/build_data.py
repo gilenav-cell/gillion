@@ -1224,6 +1224,13 @@ Colby
 Goat cheese|chevre
 Cream cheese
 String cheese
+Nacho cheese|cheese sauce|cheese whiz|cheez whiz
+Kraft Singles|singles|kraft
+Babybel|mini babybel
+Pimento cheese
+Shredded Mexican blend|mexican blend|shredded cheese|taco cheese
+Laughing Cow
+Spray cheese|easy cheese|cheese spread
 Queso
 Velveeta
 Cheese curds|curds
@@ -1250,6 +1257,16 @@ Limburger
 Fontina
 Edam
 Jarlsberg
+Comté|comte
+Grana Padano
+Beer cheese
+Farmer cheese|farmers cheese
+Queso blanco
+Panela
+Chihuahua cheese|queso chihuahua|chihuahua
+Provel
+Brick cheese|brick
+Government cheese
 Boursin
 Taleggio
 Raclette
@@ -1258,6 +1275,40 @@ Colby Jack|colby-jack|cojack
 Neufchatel
 Wensleydale
 Red Leicester
+Double Gloucester|gloucester
+Cheshire
+Caerphilly
+Lancashire
+Port Salut
+Butterkäse|butterkase
+Tilsit
+Gjetost|brunost|brown cheese
+Bread cheese|juustoleipa
+Kasseri
+Labneh
+Quark
+Tomme
+Reblochon
+Époisses|epoisses
+Morbier
+Mimolette
+Saint-André|saint andre|triple cream
+Humboldt Fog
+Cambozola
+Danish blue|danablu
+Maytag blue
+Cabrales
+Idiazabal
+Mahón|mahon
+Scamorza
+Caciocavallo
+Stracchino|crescenza
+Robiola
+Bel Paese
+Piave
+Asadero
+Hoop cheese
+Dubliner
 """, ['Name a type of cheese'], FOOD)
 simple('pasta', """
 Spaghetti
@@ -1346,6 +1397,18 @@ Parsley
 Nutmeg
 Turmeric
 Chili powder|chili
+Italian seasoning
+Taco seasoning
+Old Bay
+Seasoned salt|seasoning salt|lawrys
+Cajun seasoning|creole seasoning|tonys
+Lemon pepper
+Everything bagel seasoning
+Pumpkin pie spice|pumpkin spice
+Steak seasoning|montreal steak seasoning
+Adobo
+Sazón|sazon
+MSG|accent
 Cayenne|cayenne pepper
 Sage
 Cilantro
@@ -1382,6 +1445,47 @@ Celery seed
 Lavender
 Savory
 Chervil
+Chipotle|chipotle powder
+Garam masala
+Five-spice powder|chinese five spice|five spice
+Herbes de Provence|herbs de provence
+Jerk seasoning|jerk
+Tajín|tajin
+Wasabi
+Horseradish
+Celery salt
+Ancho|ancho chili
+Aleppo pepper|aleppo
+Gochugaru
+Furikake
+Togarashi|shichimi
+Sichuan peppercorn|szechuan peppercorn
+Pink peppercorn
+Ras el hanout
+Berbere
+Baharat
+Dukkah
+Hawaij
+Annatto|achiote
+Epazote
+Makrut lime leaves|kaffir lime leaves|lime leaves
+Curry leaves
+Galangal
+Asafoetida|hing
+Nigella|black cumin|kalonji
+Amchur|mango powder
+Filé powder|file powder|sassafras
+Licorice root|licorice
+Lovage
+Borage
+Hyssop
+Lemon balm
+Lemon verbena
+Sorrel
+Chamomile
+Grains of paradise
+Long pepper
+Mahlab
 """, ['Name an herb or spice'], FOOD)
 simple('dog', """
 Labrador|lab|labrador retriever
