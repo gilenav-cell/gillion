@@ -1169,6 +1169,12 @@ Lychee|litchi
 Date|dates
 Persimmon
 Kumquat
+Raisin|raisins
+Prune|prunes
+Key lime
+Navel orange
+Concord grape
+Muscadine|scuppernong
 Star fruit|starfruit|carambola
 Jackfruit
 Durian
@@ -1206,6 +1212,62 @@ Tangelo
 Crabapple|crab apple
 Bergamot
 Citron
+Marionberry
+Loganberry
+Dewberry
+Salmonberry
+Serviceberry|juneberry|saskatoon
+Chokeberry|aronia
+Bilberry
+Redcurrant
+Sea buckthorn
+Medlar
+Sapodilla
+Sapote|mamey
+Jabuticaba
+Pitanga|surinam cherry
+Acerola
+Camu camu
+Cupuacu
+Noni
+Salak|snake fruit
+Langsat
+Ackee
+Miracle fruit|miracle berry
+Kiwano|horned melon
+Pepino melon|pepino
+Tamarillo
+Ground cherry|physalis|cape gooseberry|golden berry
+Buddha's hand|buddhas hand
+Calamansi|calamondin
+Meyer lemon
+Satsuma
+Cara Cara orange|cara cara
+Valencia orange
+Finger lime
+Makrut lime|kaffir lime
+Sudachi
+Pluot
+Aprium
+Plumcot
+Damson
+Greengage
+Mirabelle
+Sloe
+Rose hip
+Juniper berry
+Mayhaw
+Cotton candy grape
+Casaba
+Crenshaw melon
+Galia melon
+Canary melon
+Bitter melon
+Hog plum
+Wax apple|rose apple
+Custard apple|sugar apple|atemoya
+Granadilla
+Nance
 """, ['Name a fruit'], FOOD, 'PBCMG', 'a fruit')
 simple('cheese', """
 Cheddar
@@ -1729,6 +1791,61 @@ Daewoo
 Vauxhall
 Seat
 Tata
+AMC|american motors
+Eagle
+Shelby
+Fisker
+MG
+Packard
+Nash
+Hudson
+DeSoto
+Edsel
+Tucker
+Duesenberg
+Pierce-Arrow|pierce arrow
+Willys
+Kaiser
+Checker
+Karma
+VinFast
+Nio
+Xpeng
+Geely
+Chery
+Great Wall
+Xiaomi
+Triumph
+Austin-Healey|austin healey
+Morgan
+TVR
+Rover
+Lancia
+Dacia
+Lada
+Yugo
+Trabant
+Holden
+Mahindra
+Proton
+SsangYong
+Daihatsu
+Cupra
+Alpine
+Rimac
+Pininfarina
+Spyker
+Hennessey
+SSC
+Saleen
+Panoz
+Ineos
+Scout
+Canoo
+Lordstown
+Nikola
+Faraday Future
+Bollinger
 """, ['Name a car brand'], MIX, 'MSPL', 'a car brand')
 simple('instr', """
 Guitar|electric guitar|acoustic guitar

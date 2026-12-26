@@ -163,6 +163,8 @@ Chuck|chuck roast|pot roast
 Short ribs|short rib
 Tomahawk
 Tri-tip|tri tip
+Stew meat|stew beef
+Kansas City strip
 Rump|rump roast
 Round|top round|bottom round|eye of round
 London broil
@@ -180,6 +182,30 @@ Beef cheeks|cheek
 Tongue
 Back ribs|beef ribs
 Burnt ends
+Sirloin tip
+Ribeye cap|spinalis
+Cowboy steak|cowboy ribeye
+Strip loin
+Flap steak|flap meat
+Arm roast
+Blade steak
+Minute steak
+Chuck eye
+Plate
+Brisket point
+Brisket flat
+Neck
+Liver
+Heart
+Tripe
+Sweetbreads
+Marrow bones|bone marrow
+Suet
+Tournedos
+Medallions
+Merlot steak
+Petite sirloin
+Ball tip
 """, ['Name a cut of beef or steak'], FOOD)
 simple('seas', """
 Atlantic Ocean|atlantic
@@ -397,9 +423,9 @@ Mockingbird Lane
 Jump Street|21 jump street
 """, ['Name a famous street or road (real or fictional)'], GEO)
 simple('airport', """
-JFK|kennedy|john f kennedy
-LAX|los angeles
-O'Hare|ohare|chicago ohare|ord
+JFK|kennedy|john f kennedy|new york|nyc
+LAX|los angeles|la
+O'Hare|ohare|chicago ohare|ord|chicago
 Atlanta|hartsfield|hartsfield jackson|atl
 LaGuardia|lga
 Heathrow|london heathrow
@@ -407,7 +433,7 @@ Dallas/Fort Worth|dfw|dallas fort worth|dallas
 Denver|dia|den
 Newark|ewr
 Dulles|iad|washington dulles
-Reagan National|reagan|dca|national
+Reagan National|reagan|dca|national|washington|washington dc|dc
 Miami|mia
 Orlando|mco
 San Francisco|sfo
@@ -433,6 +459,36 @@ Hobby|houston hobby
 Salt Lake City|slc
 San Diego
 Tampa
+San Jose
+Sacramento
+San Antonio
+Jacksonville
+Columbus
+Milwaukee
+Buffalo
+Charleston
+Savannah
+Myrtle Beach
+Louisville
+Albuquerque
+Maui (Kahului)|kahului|maui|ogg
+San Juan
+Vancouver
+Mexico City
+Madrid|barajas
+Rome|fiumicino
+Munich
+Hong Kong
+Sydney
+Dublin
+Istanbul
+Doha|hamad
+Palm Springs
+Reno
+Key West
+Fort Myers
+West Palm Beach|palm beach
+Lynchburg
 Fort Lauderdale
 Norfolk|orf
 New Orleans|louis armstrong|msy
@@ -458,8 +514,84 @@ Cleveland
 Indianapolis
 Cincinnati|cvg
 Memphis
+Tucson
+Boise
+Omaha
+Oklahoma City
+Greensboro
+Asheville
+Knoxville
+Birmingham
+Little Rock
+Des Moines
+Hartford (Bradley)|bradley|hartford
+Providence (T.F. Green)|providence|tf green
+Albany
+Syracuse
+Rochester
+Westchester|white plains
+Islip (MacArthur)|islip|macarthur
+Long Beach
+Ontario (California)|ontario
+Spokane
+Kona
+Lihue|kauai
+Montreal|trudeau
+Calgary
+Barcelona|el prat
+Zurich
+Incheon|seoul
+Beijing
+Shanghai Pudong|pudong|shanghai
+Reykjavik (Keflavik)|keflavik|reykjavik
+Lisbon
+Athens
+Delhi
+Mumbai
+Bangkok|suvarnabhumi
+Sao Paulo|guarulhos
+Bogota|el dorado
+Lima
+Punta Cana
+Montego Bay
+Nassau
+St. Thomas|st thomas
+Aruba
+Stansted
+Manchester
+Luton
+Orly
+Brussels
+Copenhagen
+Stockholm Arlanda|arlanda|stockholm
+Oslo
+Vienna
+Greenville-Spartanburg|greenville spartanburg|greenville
+Wilmington
+Harrisburg
+Atlantic City
+Burlington
+Bangor
+Sarasota
+Pensacola
+Jackson Hole
+Aspen
+Vail (Eagle)|vail|eagle
+Bozeman
+Fargo
+Sioux Falls
+Wichita
+Tulsa
+El Paso
+Colorado Springs
+Fresno
+Santa Barbara
+Monterey
+Teterboro
+Van Nuys
+Joint Base Andrews|andrews|andrews air force base
 Dayton
-Newport News|patrick henry
+Newport News|patrick henry|williamsburg|newport news williamsburg
 Charlottesville
 Roanoke
 """, ['Name a major airport (the name, city or code)'], GEO)

@@ -430,6 +430,43 @@ Juice WRLD|juice world
 Doja Cat
 Lil Nas X
 Jack Harlow
+Eazy-E|eazy e
+Diddy|puff daddy|p diddy
+Coolio
+Bad Bunny
+Machine Gun Kelly|mgk
+Pop Smoke
+DaBaby|da baby
+XXXTentacion
+Playboi Carti|carti
+Fetty Wap
+Warren G
+Master P
+Lupe Fiasco
+B.o.B|bob
+Iggy Azalea
+Ice Spice
+Lil Yachty
+Bow Wow|lil bow wow
+Sir Mix-a-Lot|sir mix a lot
+Xzibit
+The Game|game
+Nipsey Hussle|nipsey
+French Montana
+Young Jeezy|jeezy
+Waka Flocka Flame|waka flocka
+Chief Keef
+Lil Durk
+Kodak Black
+NBA YoungBoy|youngboy
+GloRilla
+Sexyy Red
+Doechii
+Gunna
+Wale
+Fat Joe
+Rakim
+Flavor Flav
 Method Man
 Flo Rida
 Ja Rule
@@ -455,6 +492,114 @@ Common
 Mos Def
 Childish Gambino|donald glover
 Tyga
+Roddy Ricch
+Polo G
+Lil Peep
+6ix9ine|tekashi
+G-Eazy|g eazy
+Russ
+NF
+Yelawolf
+Tech N9ne|tech nine
+Twista
+Big Pun
+Fabolous
+Jadakiss
+Cam'ron|camron
+Juelz Santana
+Jim Jones
+Lloyd Banks
+Yung Joc
+Chamillionaire
+Paul Wall
+Mike Jones
+Bun B
+Pimp C
+Scarface
+Mystikal
+Juvenile
+Birdman
+Trina
+KRS-One|krs one
+Chuck D
+Rev Run
+Slick Rick
+Big Daddy Kane
+Kool Moe Dee
+Grandmaster Flash
+Kurtis Blow
+Biz Markie
+Tone Loc
+Nate Dogg
+E-40|e 40
+Too Short
+Mac Dre
+YG
+ScHoolboy Q|schoolboy q
+Vince Staples
+Earl Sweatshirt
+Denzel Curry
+JID
+Joey Badass|joey bada$$
+A$AP Ferg|asap ferg
+Desiigner
+Swae Lee
+Takeoff
+Trippie Redd
+Lil Tecca
+Lil Pump
+Lil Dicky
+Saweetie
+Latto
+Rico Nasty
+Azealia Banks
+Remy Ma
+Foxy Brown
+Da Brat
+MC Lyte
+Central Cee
+Stormzy
+Skepta
+Daddy Yankee
+Yeat
+Don Toliver
+Baby Keem
+Tierra Whack
+Rapsody
+Killer Mike
+El-P|el p
+MF DOOM|doom
+Ghostface Killah|ghostface
+Raekwon
+RZA
+GZA
+Ol' Dirty Bastard|odb|ol dirty bastard
+Redman
+Q-Tip|q tip
+Phife Dawg
+Talib Kweli
+Black Thought
+Lil Romeo|romeo
+Young MC
+Skee-Lo|skee lo
+Chingy
+Plies
+Kevin Gates
+Boosie|lil boosie
+Moneybagg Yo
+Yo Gotti
+Juicy J
+Project Pat
+G Herbo
+King Von
+Kid Ink
+A Boogie wit da Hoodie|a boogie
+Lil Tjay
+Fivio Foreign
+Sheck Wes
+Blueface
+Hopsin
+MC Ren
 """, ['Name a rapper'], MUS)
 simple('furniture', """
 Couch|sofa
@@ -918,8 +1063,26 @@ Futura
 Cambria
 Tahoma
 Trebuchet|trebuchet ms
-Century Gothic
+Century Gothic|gothic
 Wingdings
+Arial Black
+Cooper Black|cooper
+Old English (blackletter)|old english|blackletter
+Bradley Hand
+Curlz
+Jokerman
+Stencil
+Algerian
+Chalkboard
+Monotype Corsiva|corsiva
+Aptos
+Bauhaus
+Broadway
+Gotham
+Proxima Nova
+San Francisco|sf pro
+Lobster
+Poppins
 Roboto
 Palatino
 Rockwell
@@ -943,6 +1106,73 @@ Century|century schoolbook
 Webdings
 Monaco
 Geneva
+Arial Narrow
+Book Antiqua
+Marker Felt
+Zapfino
+American Typewriter
+Apple Chancery
+Herculanum
+Trajan
+Kristen ITC|kristen
+Chiller
+Goudy Old Style|goudy
+Perpetua
+Constantia
+Candara
+Corbel
+Menlo
+Fira Code|fira
+Source Sans|source code pro|source sans pro
+Noto
+Inter
+Raleway
+Oswald
+Nunito
+Playfair Display|playfair
+Merriweather
+Ubuntu
+Droid Sans|droid
+PT Sans
+Akzidenz-Grotesk|akzidenz
+Univers
+Frutiger
+Myriad|myriad pro
+Minion|minion pro
+Caslon
+Sabon
+Bembo
+Clarendon
+Pacifico
+Bebas Neue|bebas
+Dancing Script
+Comic Neue
+Charter
+Hoefler Text|hoefler
+Chicago
+Symbol
+Zapf Dingbats|dingbats
+OCR-A|ocr a
+DIN
+Eurostile
+Avant Garde
+Kabel
+Bank Gothic
+Agency FB|agency
+Harrington
+Magneto
+Ravie
+Showcard Gothic
+Vivaldi
+Edwardian Script
+Freestyle Script
+French Script
+Mistral
+Ink Free
+Gabriola
+Sitka
+Terminal
+Fixedsys
 """, ['Name a font'], MIX)
 simple('zoo', """
 Lion
@@ -1259,7 +1489,7 @@ Kauai
 Sicily
 Bali
 Madagascar
-Great Britain|britain
+Great Britain|britain|england|scotland|wales
 Greenland
 Fiji
 Tahiti
@@ -1294,6 +1524,31 @@ Corsica
 Mallorca|majorca
 Capri
 Zanzibar
+Cayman Islands|grand cayman|caymans
+Turks and Caicos|providenciales
+Virgin Islands|us virgin islands|usvi|british virgin islands|bvi
+St. Thomas|st thomas
+St. Martin|sint maarten|st maarten|saint martin
+Curacao
+Canary Islands|canaries
+Florida Keys|the keys|keys
+Outer Banks|obx
+Coney Island
+Rikers Island|rikers
+Belle Isle
+Padre Island|south padre
+Parris Island
+Galveston
+Sanibel
+Marco Island
+Tybee Island|tybee
+Kiawah
+Jekyll Island|jekyll
+Block Island
+Fire Island
+Hatteras
+Ocracoke
+Tangier Island|tangier
 Maldives
 Seychelles
 St. Lucia|saint lucia
@@ -1318,6 +1573,145 @@ Rhodes
 Corfu
 Tenerife
 Isle of Man
+Isle of Wight
+Little St. James|little saint james|epstein island
+Skye|isle of skye
+Orkney
+Shetland
+Jersey
+Guernsey
+Faroe Islands|faroes
+Svalbard
+Gotland
+Elba
+Ischia
+Lampedusa
+Naxos
+Paros
+Zakynthos|zante
+Kos
+Lesbos
+Menorca|minorca
+Formentera
+Gran Canaria
+Lanzarote
+Fuerteventura
+Madeira
+Azores
+Cape Verde
+Hvar
+Gozo
+St. Helena|st helena
+Ascension
+Tristan da Cunha
+Falkland Islands|falklands
+South Georgia
+Tierra del Fuego
+Roatan
+Ambergris Caye
+Isla Mujeres
+Holbox
+Vieques
+Culebra
+St. John|st john
+St. Croix|st croix
+Tortola
+Virgin Gorda
+Anguilla
+St. Barts|saint barthelemy|st barths
+St. Kitts|st kitts
+Nevis
+Montserrat
+Guadeloupe
+Martinique
+Dominica
+Grenada
+St. Vincent|st vincent
+Tobago
+Bonaire
+Exuma
+Eleuthera
+Bimini
+Niihau
+Midway
+Wake Island
+Saipan
+Palau
+Tonga
+Samoa
+American Samoa
+Tuvalu
+Kiribati
+Nauru
+Vanuatu
+New Caledonia
+Solomon Islands
+New Guinea|papua new guinea
+Moorea
+Rarotonga|cook islands
+Pitcairn
+Norfolk Island
+Kangaroo Island
+Fraser Island|k gari
+Honshu
+Hokkaido
+Kyushu
+Shikoku
+Jeju
+Hainan
+Hong Kong Island|hong kong
+Luzon
+Mindanao
+Cebu
+Boracay
+Palawan
+Sulawesi
+Lombok
+Komodo
+Timor
+Langkawi
+Penang
+Koh Samui|samui
+Koh Phi Phi|phi phi
+Andaman Islands|andamans
+Socotra
+Bahrain
+Mauritius
+Reunion
+Comoros
+Sao Tome
+Sakhalin
+Baffin Island|baffin
+Ellesmere Island|ellesmere
+Victoria Island
+Cape Breton
+Aleutian Islands|aleutians
+Whidbey Island|whidbey
+San Juan Islands|san juan island|orcas island
+Bainbridge Island|bainbridge
+Angel Island|angel
+Treasure Island
+Coronado
+Channel Islands
+Captiva
+Amelia Island
+Anna Maria Island|anna maria
+Key Largo
+Islamorada
+Dry Tortugas
+St. Simons Island|st simons
+Isle of Palms
+Bald Head Island|bald head
+Smith Island
+Kent Island
+Shelter Island
+Roosevelt Island
+Governors Island
+Liberty Island
+Mount Desert Island
+Put-in-Bay|south bass island|put in bay
+Brown's Island|browns island
+Mayo Island
 Australia
 New Zealand
 Japan
@@ -1495,6 +1889,42 @@ Tyler Childers
 Cody Johnson
 Maren Morris
 Kelsea Ballerini
+Hank Williams Jr.|hank jr|hank williams jr|bocephus
+John Denver
+Glen Campbell
+Kris Kristofferson
+Tammy Wynette
+Charlie Daniels|charlie daniels band
+Wynonna Judd|wynonna|the judds|naomi judd
+Trace Adkins
+Sugarland|jennifer nettles
+Little Big Town
+Big & Rich|big and rich
+Gretchen Wilson
+Chris Young
+Jake Owen
+Hardy
+Jordan Davis
+Parker McCollum
+Megan Moroney
+Ella Langley
+Shaboozey
+Post Malone
+Oliver Anthony
+Lee Brice
+Cole Swindell
+Brantley Gilbert
+Billy Currington
+Dustin Lynch
+Justin Moore
+Lonestar
+Joe Diffie
+Charley Pride
+Emmylou Harris
+Alison Krauss
+June Carter Cash|june carter
+The Oak Ridge Boys|oak ridge boys
+The Statler Brothers|statler brothers
 George Jones
 Conway Twitty
 Trisha Yearwood
@@ -1521,6 +1951,88 @@ Tracy Lawrence
 Clint Black
 Josh Turner
 Scotty McCreery
+Crystal Gayle
+Barbara Mandrell
+Tanya Tucker
+Lee Ann Womack
+Sara Evans
+Jo Dee Messina
+Montgomery Gentry
+The Band Perry
+Chase Rice
+Chris Janson
+Brett Young
+Brett Eldredge
+Hunter Hayes
+Easton Corbin
+Midland
+Ernest
+Russell Dickerson
+Mitchell Tenpenny
+Nate Smith
+Warren Zeiders
+Carly Pearce
+Ashley McBryde
+Gabby Barrett
+Mickey Guyton
+Jimmie Allen
+Joe Nichols
+Gary Allan
+Phil Vassar
+Rodney Atkins
+Craig Morgan
+John Michael Montgomery
+Tracy Byrd
+Mark Chesnutt
+Sammy Kershaw
+Collin Raye
+Neal McCoy
+Aaron Tippin
+Clay Walker
+Mark Wills
+Diamond Rio
+Shenandoah
+Sawyer Brown
+Ronnie Milsap
+Don Williams
+Marty Robbins
+Jim Reeves
+Ernest Tubb
+Roy Acuff
+Buck Owens
+Roger Miller
+Tennessee Ernie Ford
+Porter Wagoner
+Kitty Wells
+Jimmie Rodgers
+Bill Monroe
+Ricky Skaggs
+Billy Strings
+Marty Stuart
+Steve Earle
+Lyle Lovett
+Robert Earl Keen
+Pat Green
+Cody Jinks
+Turnpike Troubadours
+Colter Wall
+Charley Crockett
+Jason Isbell
+Margo Price
+Orville Peck
+Kip Moore
+Chris Lane
+Granger Smith
+Walker Hayes
+Tyler Hubbard
+Dylan Scott
+Lauren Alaina
+Kellie Pickler
+Maddie & Tae|maddie and tae
+Colt Ford
+Zach Top
+Dasha
+Tucker Wetmore
 """, ['Name a country music artist'], MUS)
 simple('weather', """
 Rain
@@ -2218,6 +2730,53 @@ Third Eye Blind
 Matchbox Twenty|matchbox 20
 Goo Goo Dolls
 Hootie & the Blowfish|hootie and the blowfish
+Tom Petty and the Heartbreakers|tom petty
+The Kinks|kinks
+The Clash|clash
+Ramones|the ramones
+Talking Heads
+Blondie
+The Smiths|smiths
+INXS
+Genesis
+Yes
+Deep Purple
+Cream
+The Allman Brothers Band|allman brothers
+Steely Dan
+The Doobie Brothers|doobie brothers
+Santana
+Electric Light Orchestra|elo
+Kansas
+Scorpions
+Iron Maiden
+Judas Priest
+Megadeth
+Pantera
+The Cars|cars
+Dire Straits
+The Black Keys|black keys
+The White Stripes|white stripes
+Muse
+Sublime
+311
+Train
+Sugar Ray
+Smash Mouth
+Bush
+Live
+Staind
+Disturbed
+Papa Roach
+Audioslave
+Avenged Sevenfold|a7x
+Florence and the Machine|florence + the machine
+The Lumineers|lumineers
+The Cranberries|cranberries
+Phish
+The Black Crowes|black crowes
+Lamb of God
+GWAR
 Counting Crows
 No Doubt
 The Offspring|offspring
@@ -2231,6 +2790,130 @@ Lifehouse
 Evanescence
 Korn
 Limp Bizkit
+Sex Pistols
+Joy Division
+New Order
+Tears for Fears
+The Band
+Jefferson Airplane
+The Byrds|byrds
+The Animals|animals
+The Zombies|zombies
+The Yardbirds|yardbirds
+Supertramp
+Bad Company
+Cheap Trick
+Slayer
+Anthrax
+Motorhead
+Whitesnake
+Twisted Sister
+Quiet Riot
+Ratt
+Cinderella
+Warrant
+Skid Row
+Europe
+Survivor
+Night Ranger
+Loverboy
+Simple Minds
+The Pretenders|pretenders
+Pixies
+Sonic Youth
+The Replacements|replacements
+Jane's Addiction|janes addiction
+Faith No More
+Primus
+Collective Soul
+Everclear
+Barenaked Ladies
+Blues Traveler
+Widespread Panic
+Puddle of Mudd
+Godsmack
+Shinedown
+Breaking Benjamin
+Three Days Grace
+Seether
+P.O.D.|pod
+Hoobastank
+Chevelle
+Velvet Revolver
+Queens of the Stone Age|qotsa
+Franz Ferdinand
+Interpol
+Yeah Yeah Yeahs
+Vampire Weekend
+Arcade Fire
+Modest Mouse
+Death Cab for Cutie|death cab
+The Shins|shins
+Cage the Elephant
+Foster the People
+Tame Impala
+The 1975
+Greta Van Fleet
+Maneskin
+Bring Me the Horizon
+Five Finger Death Punch
+Ghost
+Sleep Token
+A Day to Remember
+All Time Low
+Yellowcard
+New Found Glory
+Taking Back Sunday
+Dashboard Confessional
+The Used|used
+AFI
+Rise Against
+Bad Religion
+NOFX
+Rancid
+Social Distortion
+Dropkick Murphys
+Flogging Molly
+O.A.R.|oar
+Wilco
+The National|national
+The War on Drugs|war on drugs
+My Morning Jacket
+Alabama Shakes
+Of Monsters and Men
+Garbage
+Hole
+The Bangles|bangles
+The Go-Go's|go gos|the go gos
+The Runaways|runaways
+The Velvet Underground|velvet underground
+The Stooges|stooges
+T. Rex|t rex
+Roxy Music
+The Jam
+The Stone Roses|stone roses
+Blur
+Pulp
+The Verve|verve
+Keane
+Snow Patrol
+The Fray|fray
+OneRepublic|one republic
+Daughtry
+Switchfoot
+Relient K
+Skillet
+Thirty Seconds to Mars|30 seconds to mars
+Bowling for Soup
+Fountains of Wayne
+Wheatus
+Eve 6
+Semisonic
+Spin Doctors
+Gin Blossoms
+Soul Asylum
+The Wallflowers|wallflowers
+Carbon Leaf
 """, ['Name a rock band'], MUS)
 simple('shape', """
 Circle
@@ -2394,17 +3077,22 @@ Hungry Hungry Hippos
 """, ['Name a toy or gadget that was big in the 1990s'], POP)
 simple('proglang', """
 Python
-JavaScript|js
+JavaScript|js|react|react js|node|node js|jquery|angular|vue
 Java
 C, C++ or C#|c|c plus plus|cpp|c sharp|csharp|c++|c#
 Ruby
 PHP
-Swift
+Swift|apple
 HTML
 SQL
 Go|golang
 Rust
 Kotlin
+Shell script|shell|sh|script
+JSON
+XML
+Markdown
+LaTeX|latex
 TypeScript
 CSS
 R
@@ -2431,6 +3119,56 @@ Scratch
 Ada
 Prolog
 Zig
+F#|f sharp|fsharp
+OCaml
+Scheme
+Racket
+Smalltalk
+ALGOL
+APL
+Forth
+Logo
+Nim
+Crystal
+Elm
+CoffeeScript
+ActionScript
+ColdFusion
+ABAP
+Apex
+Solidity
+VHDL
+Verilog
+LabVIEW
+SAS
+Stata
+Mathematica|wolfram|wolfram language
+Tcl
+Awk
+PL/SQL|plsql
+GraphQL
+YAML
+Groovy
+Delphi
+Hack
+Carbon
+Mojo
+Gleam
+Raku
+PostScript
+Simula
+Standard ML|sml
+Idris
+Lean
+GDScript
+Processing
+AppleScript
+VBScript
+AutoHotkey|ahk
+Batch|batch file
+HyperTalk
+LOLCODE
+RPG
 """, ['Name a programming language'], SCI)
 simple('dc', """
 Batman
@@ -3387,6 +4125,11 @@ Blended
 Jack and Jill
 That's My Boy|thats my boy
 Pixels
+Hotel Transylvania 2
+Hotel Transylvania 3
+Murder Mystery 2
+Bulletproof
+Zookeeper
 Hotel Transylvania
 You Don't Mess with the Zohan|zohan|dont mess with the zohan
 Bedtime Stories
@@ -3406,6 +4149,14 @@ Sandy Wexler
 Reign Over Me
 You Are So Not Invited to My Bat Mitzvah|bat mitzvah
 The Week Of
+The Meyerowitz Stories|meyerowitz stories
+Men, Women & Children|men women and children
+The Cobbler|cobbler
+Jay Kelly
+Coneheads
+Mixed Nuts
+Going Overboard
+Shakes the Clown
 """, ['Name a movie starring Adam Sandler'], TV_)
 simple('chinese', """
 Fried rice
@@ -3652,7 +4403,7 @@ Penelope Pussycat|penelope
 Sam Sheepdog|sam the sheepdog
 Witch Hazel
 """, ['Name a Looney Tunes character'], TV_)
-simple('nut', "Peanut|peanuts\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts\nAcorn\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut", ['Name a kind of nut'], FOOD)
+simple('nut', "Peanut|peanuts|butter|peanut butter\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut\nMarcona almond\nButternut\nCandlenut\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut", ['Name a kind of nut'], FOOD)
 simple('bondbat', """
 Daniel Craig|craig
 Christian Bale|bale

@@ -321,6 +321,17 @@ Round Up
 Octopus|spider
 Giant slide|super slide
 Go-karts|go karts
+Bounce house|moon bounce|bouncy castle
+Cornhole|bean bag toss
+Plinko
+Prize wheel|wheel of chance|spin the wheel
+Football toss
+Bingo
+Cake walk
+Hayride
+Pig races|racing pigs
+Flying Bobs|musik express|matterhorn
+Sky ride|sky glider|chairlift
 Kiddie train|train ride
 Pony ride|pony rides
 Petting zoo
@@ -349,6 +360,33 @@ Rainbow
 Enterprise
 Hurricane
 Monkey Maze
+Frog Hopper
+Tornado
+Sky Diver
+Zero Gravity
+Orbiter
+Freak Out
+Pharaoh's Fury|pharaohs fury
+Sea Dragon|sea ray
+Tubs of Fun
+Berry-Go-Round|berry go round
+Dizzy Dragons
+Flying elephants
+Kiddie helicopters|helicopters
+Kiddie boats
+Glass house
+Ghost train|dark ride
+Wild Mouse
+Trabant
+Zipline
+Bobbing for apples
+Sack race|three-legged race|three legged race
+Pie-eating contest|pie eating contest
+Greased pig
+Tug of war
+Coin pusher|quarter pusher
+Break a plate|plate break
+Speed pitch|radar pitch
 """, ['Name a ride or game at a carnival or county fair'], POP)
 simple('golfterm', """
 Birdie

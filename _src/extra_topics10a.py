@@ -516,7 +516,7 @@ Pinot Noir
 Pinot Grigio|pinot gris
 Champagne
 Rosé|rose
-Red wine|red
+Red wine|red|wine
 White wine|white
 Sauvignon Blanc|sauv blanc
 Prosecco
@@ -549,6 +549,23 @@ Beaujolais
 Petite Sirah
 Marsala
 Vermouth
+Boxed wine|box wine|franzia
+Red blend|blend|meritage
+Mead|honey wine
+Sake|rice wine
+Kosher wine (Manischewitz)|kosher wine|manischewitz
+Mulled wine
+Plum wine
+Muscadine|scuppernong
+Wine cooler
+Fruit wine|blueberry wine|strawberry wine|peach wine
+Cooking wine
+Communion wine|sacramental wine
+Natural wine
+Dandelion wine
+Gamay
+Super Tuscan
+Brunello|brunello di montalcino
 Chablis
 Barolo
 Madeira
@@ -571,6 +588,55 @@ Soave
 Châteauneuf-du-Pape|chateauneuf du pape
 Orange wine
 Norton
+Barbaresco
+Dolcetto
+Nero d'Avola|nero davola
+Aglianico
+Vermentino
+Pinot Blanc
+Semillon
+Muscadet
+Vouvray
+Pouilly-Fuisse|pouilly fuisse
+Meursault
+Pomerol
+Saint-Emilion|st emilion
+Medoc
+Margaux
+Pauillac
+Graves
+Hermitage
+Gigondas
+Bandol
+Cremant
+Franciacorta
+Sekt
+Pet-nat|pet nat
+Txakoli
+Verdejo
+Mourvedre|monastrell
+Carignan
+Cinsault
+Zweigelt
+Blaufrankisch
+Muller-Thurgau|muller thurgau
+Torrontes
+Tannat
+Bonarda
+Touriga Nacional
+Assyrtiko
+Retsina
+Tokaji|tokay
+Moscatel
+Catawba
+Concord
+Chambourcin
+Vidal Blanc
+Petit Manseng
+Traminette
+Seyval Blanc
+Baco Noir
+Marquette
 """, ['Name a type of wine (a grape or a style)'], FOOD)
 simple('potato', """
 French fries|fries
@@ -717,6 +783,11 @@ Corned beef
 Breakfast sausage|sausage links|sausage patty
 Beef jerky|jerky
 Spam
+Sausage (any kind)|sausage|pork sausage
+Smoked sausage
+Turkey bacon
+Little smokies|lil smokies|cocktail weenies|cocktail wieners
+Hot links|hot link|red hots
 Chicken|chicken breast
 Andouille
 Mortadella
@@ -750,4 +821,34 @@ Tasso
 'Nduja|nduja
 Longaniza
 Biltong
+Mettwurst
+Bockwurst
+Landjager
+Thuringer
+Cervelat
+Saucisson
+Cotechino
+Culatello
+Lardo
+Sobrasada
+Sujuk|sucuk
+Basturma|pastirma
+Lap cheong|chinese sausage
+Cumberland sausage
+White pudding
+Haggis
+Boerewors
+Droewors
+Kabanos
+Krakowska
+Kishka
+Half-smoke|half smoke
+Leberkase
+Salt pork
+Fatback
+Ham hock
+Chipped beef|dried beef
+Montreal smoked meat|smoked meat
+Bierwurst
+Cheddarwurst
 """, ['Name a kind of sausage, deli meat or cured meat'], FOOD)

@@ -720,8 +720,8 @@ Minecraft
 Fortnite
 Grand Theft Auto|gta
 Halo
-Madden
-FIFA|ea fc
+Madden|football|madden nfl
+FIFA|ea fc|soccer
 Sonic|sonic the hedgehog
 Super Smash Bros|smash bros|smash
 Mario Kart
@@ -750,7 +750,7 @@ Spyro
 Guitar Hero
 Rock Band
 Wii Sports
-NBA 2K|2k
+NBA 2K|2k|basketball
 Need for Speed
 Gran Turismo
 Forza
@@ -780,6 +780,64 @@ Splatoon
 Star Fox
 Kingdom Hearts
 Tony Hawk's Pro Skater|tony hawk
+Mario Party
+Luigi's Mansion|luigis mansion
+Wii Fit
+Mario Tennis|tennis|virtua tennis|top spin
+EA Sports NHL|nhl|hockey|nhl 94
+Chess (online or on the computer)|chess|checkers|chess com
+Pinball (3D Pinball Space Cadet)|pinball|space cadet pinball|3d pinball
+Nintendogs
+Pong
+Asteroids
+Dig Dug
+Ms. Pac-Man|ms pac man
+Contra
+Castlevania
+Punch-Out!!|punch out|mike tysons punch out
+Banjo-Kazooie|banjo kazooie
+Ratchet & Clank|ratchet and clank
+RuneScape
+Club Penguin
+StarCraft
+Age of Empires
+RollerCoaster Tycoon|roller coaster tycoon
+Half-Life|half life
+Left 4 Dead
+Terraria
+Fall Guys
+PUBG|playerunknowns battlegrounds
+Rainbow Six|rainbow six siege
+Far Cry
+Hitman
+Cyberpunk 2077|cyberpunk
+Baldur's Gate|baldurs gate
+Hogwarts Legacy
+Spider-Man|marvels spider-man
+Batman: Arkham|arkham|batman arkham|batman
+Lego Star Wars|lego games|lego
+Star Wars Battlefront|battlefront
+Five Nights at Freddy's|fnaf|five nights at freddys
+Horizon Zero Dawn|horizon
+Ghost of Tsushima
+Cuphead
+Jackbox|jackbox party pack
+MLB The Show|the show|baseball
+NCAA Football|college football 25|ea college football
+WWE 2K|wwe
+Tiger Woods PGA Tour|tiger woods golf|pga tour
+Plants vs. Zombies|plants vs zombies|pvz
+Clash of Clans
+Temple Run
+Subway Surfers
+Fruit Ninja
+Flappy Bird
+Wordle
+Words with Friends
+Solitaire
+Minesweeper
+Snake
+Where in the World Is Carmen Sandiego?|carmen sandiego
 Tekken
 Doom
 Portal
@@ -794,6 +852,127 @@ Space Invaders
 Frogger
 Galaga
 Duck Hunt
+Pikmin
+Fire Emblem
+Persona
+Dragon Quest
+Chrono Trigger
+EarthBound
+Excitebike
+Paperboy
+Centipede
+Q*bert|qbert
+Pitfall
+Rampage
+Double Dragon
+Bomberman
+Rayman
+Jak and Daxter
+Sly Cooper
+Brain Age
+Cooking Mama
+Neopets
+MapleStory
+Dota|dota 2
+Hearthstone
+Command & Conquer|command and conquer
+Zoo Tycoon
+Spore
+Team Fortress|tf2
+Garry's Mod|gmod|garrys mod
+Subnautica
+No Man's Sky|no mans sky
+Ghost Recon
+Splinter Cell
+Watch Dogs
+Max Payne
+L.A. Noire|la noire
+Bully
+Saints Row
+Mafia
+Dragon Age
+Injustice
+Knights of the Old Republic|kotor
+Jedi: Fallen Order|fallen order
+Titanfall
+Dead Space
+Silent Hill
+Alan Wake
+Bloodborne
+Sekiro
+Death Stranding
+Life Is Strange
+Undertale
+Celeste
+Hollow Knight
+Hades
+Stray
+It Takes Two
+Overcooked
+Monster Hunter
+Soulcalibur|soul calibur
+Virtua Fighter
+Skate
+SSX
+Burnout
+F-Zero|f zero
+Twisted Metal
+Crazy Taxi
+Cruis'n USA|cruisn usa|cruisn
+Daytona USA
+Time Crisis
+House of the Dead
+Big Buck Hunter
+Golden Tee
+Defender
+Joust
+Dragon's Lair|dragons lair
+Myst
+Zork
+Math Blaster
+Reader Rabbit
+Number Munchers
+Lemmings
+Worms
+Clash Royale
+Genshin Impact
+Palworld
+Helldivers
+Black Myth: Wukong|wukong
+Astro Bot
+Balatro
+Lethal Company
+Phasmophobia
+Dead by Daylight
+Rust
+ARK
+DayZ
+Escape from Tarkov|tarkov
+Sea of Thieves
+Starfield
+Path of Exile
+Guild Wars
+EverQuest
+Ultima
+Second Life
+Toontown
+Poptropica
+Happy Wheels
+Slither.io|slither io
+Agar.io|agario
+Geometry Dash
+Cookie Clicker
+2048
+Crossy Road
+Doodle Jump
+Cut the Rope
+Bejeweled
+Peggle
+Zuma
+Diner Dash
+FarmVille
+Draw Something
+Trivia Crack
 """, ['Name a video game or video game series'], POP)
 simple('acc', """
 Duke
