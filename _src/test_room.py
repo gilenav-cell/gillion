@@ -47,6 +47,18 @@ try:
         assert board(pg, '#board-round') == [[n, str(s)] for n, s in want], board(pg, '#board-round')
         assert board(pg, '#board-total') == [[n, str(s)] for n, s in want]
     assert A.locator('#board-round li.me .nm i').inner_text() == 'YOU' and A.locator('#board-round li.lead').count() == 1
+    # the round recap shows what the others put for each question, behind a tap
+    for pg in (A, B, C): pg.wait_for_function("document.querySelectorAll('#recap li.has-oth').length === 8")
+    assert A.inner_text('#recap-title').lower() == 'round recap' and A.locator('#recap .oth').count() == 0
+    assert A.locator('#recap li').nth(0).locator('.oth-t').inner_text().upper().startswith('SEE THE ROOM (2)')
+    A.locator('#recap li').nth(0).click()
+    rows = A.eval_on_selector_all('#recap li:nth-child(1) .oth .o', "els => els.map(e => [e.querySelector('.on').textContent, e.querySelector('.oa').textContent, e.querySelector('b').textContent])")
+    assert sorted(r[0] for r in rows) == ['Ciana', 'Dana'] and all(r[1] and r[1] != 'No answer' for r in rows), rows
+    mine_b = B.eval_on_selector('#recap li:nth-child(1) .a', "e => e.firstChild.textContent")
+    assert [r for r in rows if r[0] == 'Ciana'][0][1] in mine_b, (rows, mine_b)
+    assert int(rows[0][2]) >= int(rows[1][2])
+    A.screenshot(path='shot_recap.png', full_page=True)
+    A.locator('#recap li').nth(0).click(); assert A.locator('#recap .oth').count() == 0
     A.screenshot(path='shot_live.png', full_page=True)
     # the room follows whoever taps Next round
     assert A.inner_text('#next-round') == 'NEXT ROUND'; A.click('#next-round')
