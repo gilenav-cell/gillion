@@ -345,6 +345,9 @@ Trix
 Apple Jacks
 Reese's Puffs|reeses puffs
 Honey Bunches of Oats
+Cap'n Crunch Berries|crunch berries|capn crunch berries
+Granola
+Bran Flakes|all bran|all-bran
 Cocoa Pebbles
 Life
 Corn Pops
@@ -359,6 +362,12 @@ Cocoa Krispies
 Honeycomb
 Count Chocula
 Golden Crisp
+Nesquik|nesquik cereal
+Cracklin' Oat Bran|cracklin oat bran
+Smart Start
+Basic 4
+Great Grains
+Oh's|honey graham ohs|ohs
 Shredded Wheat
 Crispix
 Franken Berry|frankenberry
@@ -372,6 +381,18 @@ Alpha-Bits|alpha bits
 French Toast Crunch
 Krave
 Oatmeal Squares
+Puffins
+Magic Spoon
+Marshmallow Mateys
+Smorz
+Muesli
+Puffed rice|puffed wheat
+Quisp
+King Vitaman
+Product 19
+Raisin Nut Bran
+Just Right
+Three Wishes
 """, ['Name a breakfast cereal'], FOOD)
 simple('candy', """
 Snickers
@@ -514,6 +535,7 @@ Coffee
 Moose Tracks
 Birthday cake|cake batter
 Salted caramel|caramel
+Toffee|heath bar|heath|english toffee
 Peanut butter|peanut butter cup
 Rainbow sherbet|sherbet
 Cherry|cherry garcia
@@ -527,6 +549,14 @@ Peach
 Banana
 Coconut
 Pralines and cream|praline
+Chunky Monkey
+Phish Food
+Half Baked
+Blueberry
+Raspberry
+Orange sherbet|orange|orange cream|creamsicle
+Cinnamon
+Honey
 Dulce de leche
 Fudge ripple|fudge swirl
 Mango
@@ -545,9 +575,39 @@ Brownie|brownie batter|chocolate fudge brownie
 Mocha
 Key lime|key lime pie
 Cheesecake|strawberry cheesecake
+Cookie butter|biscoff
+Banana pudding
+Peach cobbler
+Butter brickle
+Black walnut
+Maple
+Tutti frutti
+Blackberry
+Lavender|lavender honey
+Tiramisu
+Stracciatella
+Chubby Hubby
+Americone Dream
+Tin Roof Sundae|tin roof
+Heavenly Hash
 Ube
 Superman
 Blue moon
+Grape-Nut|grape nut|grapenut
+Teaberry
+Huckleberry
+Taro
+Black sesame
+Red bean
+Lychee
+Horchata
+Churro
+Mexican chocolate
+Amaretto
+Fior di latte
+Jamoca Almond Fudge|jamoca
+Durian
+Lime sherbet|lime
 """, ['Name an ice cream flavor'], FOOD)
 simple('soda', """
 Coke|coca cola|coca-cola
@@ -561,12 +621,21 @@ Root beer|barqs|mug
 7UP|7 up|seven up
 Ginger ale|canada dry
 Coke Zero|coca cola zero
+A&W|a and w|a and w root beer
+Pepsi Zero|pepsi max|pepsi zero sugar
+Diet Dr Pepper|dr pepper zero
 Sunkist|orange soda
 Mello Yello
 Cherry Coke
 Sierra Mist|starry
 Diet Pepsi
 Crush|orange crush
+Mug Root Beer
+Wild Cherry Pepsi|cherry pepsi|pepsi wild cherry
+Code Red|mountain dew code red
+Schweppes
+Sprite Zero
+Club soda|seltzer|tonic water|tonic
 Mr. Pibb|pibb|pibb xtra
 RC Cola|rc
 Cream soda
@@ -579,6 +648,16 @@ Surge
 Jones Soda|jones
 Faygo
 Tab
+IBC|ibc root beer
+Stewart's|stewarts
+Crystal Pepsi
+Jolt|jolt cola
+Slice
+Ginger beer|reeds
+Izze
+Dr. Brown's|dr browns
+Zevia
+New Coke
 Sun Drop|sundrop
 Vernors
 Shasta
@@ -587,6 +666,20 @@ Vanilla Coke
 Baja Blast
 Olipop
 Poppi
+Moxie
+Ale-8-One|ale 8|ale 8 one
+Nehi
+Inca Kola
+Irn-Bru|irn bru
+Ramune
+Bubble Up
+Boylan
+Dad's Root Beer|dads
+Frostie
+NuGrape
+Tahitian Treat
+Bundaberg
+Seagram's|seagrams
 """, ['Name a soda'], FOOD)
 simple('vacity', """
 Richmond

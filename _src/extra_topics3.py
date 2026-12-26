@@ -309,8 +309,13 @@ Turkey|turkey sandwich
 Ham and cheese|ham
 Tuna|tuna salad|tuna melt
 Chicken|chicken sandwich|fried chicken sandwich
+Bacon, egg and cheese|breakfast sandwich|egg sandwich|bacon egg and cheese|egg mcmuffin|sausage egg and cheese
 Italian sub|italian|sub|hoagie
 Meatball sub|meatball
+Chicken parm|chicken parmesan|chicken parm sub
+Fish sandwich|filet o fish|fried fish sandwich
+Steak sandwich|steak and cheese
+Wrap|chicken wrap|chicken caesar wrap|turkey wrap
 Egg salad
 French dip
 Cuban|cubano
@@ -320,12 +325,25 @@ Po' boy|po boy|poboy
 Banh mi
 Chicken salad
 Roast beef
+Buffalo chicken
+Brisket sandwich|brisket
+Corned beef
+Salami
+Veggie sandwich|veggie|vegetable sandwich
+Italian beef
+Sausage and peppers|sausage and pepper sub
 Sloppy joe
 Monte Cristo
 Gyro
 Panini
 Lobster roll
 Pastrami|pastrami on rye
+Chicken bacon ranch
+Pimento cheese
+Tomato sandwich
+Peanut butter and banana|elvis sandwich|elvis
+Crab cake sandwich|soft shell crab sandwich
+Cucumber sandwich|tea sandwich
 Patty melt
 Muffuletta
 Fluffernutter
@@ -334,6 +352,21 @@ Bologna|baloney
 Caprese
 Falafel
 Torta
+Shawarma|doner kebab|chicken shawarma
+Rachel
+Dagwood
+Hot Brown|kentucky hot brown
+Chopped cheese
+Beef on weck
+Medianoche
+Katsu sando|katsu sandwich
+Liverwurst
+Spam sandwich|spam
+Bacon butty|bacon sandwich
+Arepa
+Cemita
+Pan bagnat
+Chivito
 """, ['Name a kind of sandwich'], FOOD)
 simple('soup', """
 Chicken noodle
@@ -345,18 +378,35 @@ Broccoli cheddar|broccoli cheese
 Potato|loaded potato|baked potato
 Vegetable|veggie
 Chili
+Chicken and dumplings|chicken dumpling|chicken n dumplings
+Cream of chicken
+Beef barley|beef and barley|barley
 Ramen
 Pho
 Miso
 Tortilla|chicken tortilla
 Lentil
 Split pea|pea
+Bean soup|navy bean|ham and bean|15 bean|white bean
+Taco soup
+Zuppa Toscana
+Pasta e fagioli|pasta fagioli|pasta fazool
+Potato leek|leek and potato|leek
+Cabbage soup|cabbage
 Beef stew|stew|beef
 Gumbo
 Wonton
 Egg drop
 Butternut squash|squash
 Italian wedding|wedding
+Tortellini soup|tortellini
+Chicken gnocchi
+Beer cheese soup|cheddar ale|beer cheese
+Seafood chowder|fish chowder
+She-crab soup|crab bisque|crab soup|she crab
+Brunswick stew
+Alphabet soup
+Bone broth|broth|chicken broth|bouillon
 Cream of mushroom|mushroom
 Gazpacho
 Matzo ball
@@ -365,12 +415,35 @@ Black bean
 Hot and sour
 Borscht
 Corn chowder
+Carrot ginger|carrot
+Pumpkin soup|pumpkin
+Cauliflower soup|cauliflower
+Cream of asparagus|asparagus
+Cream of celery|celery
+Stuffed pepper soup
+Lasagna soup
+Peanut soup|virginia peanut soup
+Oyster stew
+Udon
 Chicken and rice
 Pozole
 Tom yum
 Menudo
 Vichyssoise
 Mulligatawny
+Albondigas|meatball soup
+Avgolemono|lemon chicken soup|greek lemon soup
+Bouillabaisse
+Cioppino
+Goulash
+Oxtail soup|oxtail
+Laksa
+Sancocho
+Caldo verde
+Ribollita
+Turtle soup
+Scotch broth
+Cock-a-leekie|cock a leekie
 """, ['Name a kind of soup'], FOOD)
 simple('color', """
 Red

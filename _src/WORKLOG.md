@@ -11,10 +11,20 @@
 - Long-term organisation of days/rotation: "later on we'll figure out how to organize it". Do not change how days work without his yes.
 - savta repo: only its gillion/ folder (a forwarding page) may ever be touched. Close any Chrome tabs I open. Leave no test data.
 
-## State (build 25, live at https://gilenav-cell.github.io/gillion/)
-- Rare: 30 rounds open today. Closest: 16 open (1-6, 13-16 unique; 7-12 are earlier subjects with new numbers).
+## State (build 27, live at https://gilenav-cell.github.io/gillion/)
+- Rare: 31 rounds open today. Closest: 16 open (1-6, 13-16 unique; 7-12 are earlier subjects with new numbers).
 - One block per mode: at 4am ET on 27 Dec the whole bank comes back reshuffled (Closest with the next target numbers).
 - Round recap ("See the room") live since build 19.
+- Build 26: clocks are real-time in every mode. stash() saves the deadline (dl); tryResume() goes straight back into a question that
+  still has time, or scores it as out of time and waits for a tap. nextQuestion() never starts while document.hidden (game.wait).
+  Daily Challenge keeps its own CH.cur = {leg, i, deadline}; chSettle() scores an expired one.
+- Build 26: Rare points are a 19-step scale (every 5 from 10 to 100): TIERS in build_data.py. The five Rare lists of the 26 Dec
+  Daily Challenge stay on the old 13-step scale (KEEP_13) so that day's board is fair; KEEP_13 can be emptied after 26 Dec.
+- Build 27: deepened soup, sandwich, coffee, soda, pasta, cereal, icecream (+209 answers) with deepen.py (spec in deepen_01.py:
+  python3 deepen.py <spec.py> inserts new lines after an anchor entry of an existing list, skipping anything already there).
+  Next lists worth deepening (still thin): cheese, spice, pizzatop, breakfast, condiment, veg, tool, appliance, furniture, insect,
+  dino, tree, cardgame, cookie, mexfood, chips, weather, gameshow, horror, chinese, catbreed, gem, utensil, streaming.
+- Gil's Chrome note: "clinton" typed for the vice-president list matches George Clinton (rare, 100). Left as is.
 - DAILY CHALLENGE (builds 23-25): 5 Rare + 5 Closest, out of 1,000, one try, world leaderboard.
   - data.daily[mode][day] = 5 prompt indices; built in build_data.py (section "Daily Challenge"); engine E.daily(mode, day).
   - Day 0 (26 Dec) is a brand-new set (DAILY_FRESH in extra_topics5.py; lists in extra_topics17.py Rare, extra_topics18.py Closest).

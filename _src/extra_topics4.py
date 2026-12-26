@@ -1604,10 +1604,15 @@ Macchiato|caramel macchiato
 Iced coffee
 Cold brew
 Frappuccino|frappe
+Iced latte
+Vanilla latte|caramel latte|flavored latte
 Flat white
 Black coffee|drip coffee|drip
 Cortado
 Cafe au lait
+White chocolate mocha|white mocha
+Shaken espresso|iced shaken espresso|brown sugar shaken espresso
+Cafe con leche|cafe con leche
 Affogato
 Irish coffee
 Red eye
@@ -1625,6 +1630,14 @@ Doppio
 Lungo
 Cuban coffee|cafe cubano|cortadito
 Chai latte|dirty chai
+Matcha latte|matcha
+Dalgona coffee|whipped coffee|dalgona
+Bulletproof coffee|butter coffee
+Espresso con panna|con panna
+Long black
+Piccolo
+Cafe bombon|café bombón
+Mazagran
 """, ['Name a coffee drink'], FOOD)
 simple('composer', """
 Mozart

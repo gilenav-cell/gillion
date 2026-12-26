@@ -1275,6 +1275,10 @@ Ziti
 Tortellini
 Shells|conchiglie|shell
 Orzo
+Egg noodles|egg noodle
+Wagon wheels|rotelle|ruote
+Thin spaghetti|spaghettini
+Mostaccioli
 Gnocchi
 Fusilli
 Orecchiette
@@ -1285,6 +1289,12 @@ Cavatappi
 Manicotti
 Cannelloni
 Ditalini
+Alphabet pasta|alphabets|alphabet
+Couscous|pearl couscous
+Acini di pepe
+Fideo
+Spaetzle|spatzle
+Anelli|anelletti|rings
 Vermicelli
 Gemelli
 Campanelle
@@ -1299,6 +1309,26 @@ Trofie
 Strozzapreti
 Tortelloni
 Agnolotti
+Garganelli
+Tagliolini|taglierini
+Cappelletti
+Mezzelune
+Sacchetti
+Calamarata
+Fregola
+Pici
+Bigoli
+Trenette
+Maltagliati
+Gigli
+Creste di gallo
+Tubetti|ditali
+Lumache
+Chitarra|spaghetti alla chitarra
+Caramelle
+Lasagnette
+Fiori
+Torchio
 """, ['Name a type of pasta'], FOOD)
 simple('spice', """
 Pepper|black pepper
