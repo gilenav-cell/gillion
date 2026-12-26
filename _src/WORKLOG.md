@@ -40,6 +40,16 @@
   - My workspace and the cloud browser cannot reach the relays (no WebSockets / odd ports). Relay checks were done with a short
     script in a tab of Gil's Chrome on .../gillion/version.json (does not touch the game's saved state), test records cleared.
 
+## 12:20pm 26 Dec
+- Build 28: 27 Dec (day 1) Daily Challenge is a brand-new set (DAILY_FRESH[1]: milbase, casino, instr, fabric, telecom / vehlen,
+  oscarwins, volts, deep, screensize; new lists in extra_topics20.py and extra_topics21.py). Day 0 untouched.
+- Gil at 12:17pm: "Let's focus on the daily rounds later." -> no more Daily Challenge work until he asks. He is buying a domain name.
+  DOMAIN HANDOFF PLAN (told him): he gives the exact name + registrar and signs in to the registrar in his computer's Chrome; I add
+  DNS (4 A records to GitHub Pages + www CNAME to gilenav-cell.github.io), push a CNAME file to the gillion repo, turn on HTTPS,
+  and change index.html so the relay/short-link checks accept the new host (today they test for github.io: BROKERS line and the
+  SHORT/short-link line). Switch only when nobody is mid-game: a new address means phones lose saved name/room/scores (new origin).
+- Still wanted in the background: more regular rounds (Closest 17, Rare 32+), deepening older lists, scoring refinements.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

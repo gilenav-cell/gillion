@@ -183,12 +183,17 @@ _DR = {'sleuth': 'Name a fictional detective, spy or cop (TV, movies, books or c
 _DC = {'deep': fam('Name a famous deep place, wreck or dive'), 'rings': fam('Name an athlete who won closest to'), 'height': fam('Name a famous person who stands closest to'),
        'volts': fam('Name something that runs on (or puts out)'), 'life': fam('Name an animal that typically lives closest to'),
        'tod': fam('Name something with a set time of day'), 'screen': fam('Name a gadget or screen that measures'), 'cook': fam('Name a food that takes closest to')}
+_DR.update({'casino': 'Name a casino game or a kind of bet', 'fabric': 'Name a kind of fabric or clothing material'})
+_DC.update({'oscars': fam('Name a movie that won closest to'), 'vehlen': fam('Name a vehicle (car, ship, plane, rocket')})
+CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
-                   'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]}}
-DAILY_ONLY = {'r': [(0, _DR['sleuth'], 1), (1, _DR['salad'], 1), (2, _DR['milbase'], 1), (3, _DR['oscar'], 1), (4, _DR['wrestle'], 1), (5, _DR['war'], 1),
-                    (6, _DR['telecom'], 1), (7, _DR['instr'], 1)],
-              'c': [(0, _DC['deep'], 1), (1, _DC['rings'], 1), (2, _DC['life'], 1), (3, _DC['volts'], 1), (4, _DC['height'], 1), (5, _DC['tod'], 1),
-                    (6, _DC['screen'], 1), (7, _DC['cook'], 1)]}
+                   'c': [_DC['height'], _DC['cook'], _DC['rings'], _DC['life'], _DC['tod']]},
+               1: {'r': [_DR['milbase'], _DR['casino'], _DR['instr'], _DR['fabric'], _DR['telecom']],
+                   'c': [_DC['vehlen'], _DC['oscars'], _DC['volts'], _DC['deep'], _DC['screen']]}}
+DAILY_ONLY = {'r': [(0, _DR['sleuth'], 1), (1, _DR['salad'], 1), (2, _DR['milbase'], 2), (3, _DR['oscar'], 1), (4, _DR['wrestle'], 1), (5, _DR['war'], 1),
+                    (6, _DR['telecom'], 2), (7, _DR['instr'], 2), (4, _DR['casino'], 2), (7, _DR['fabric'], 2)],
+              'c': [(0, _DC['deep'], 2), (1, _DC['rings'], 1), (2, _DC['life'], 1), (3, _DC['volts'], 2), (4, _DC['height'], 1), (5, _DC['tod'], 1),
+                    (6, _DC['screen'], 2), (7, _DC['cook'], 1), (4, _DC['oscars'], 2), (7, _DC['vehlen'], 2)]}
 _NEWR = [
  ['Name a Norse god or goddess', 'Name an organ in the human body', 'Name a sport that has been in the Summer Olympics since 2016', 'Name a school subject',
   'Name an NHL team', 'Name a streaming service', 'Name a clothing brand', 'Name a dog breed'], ['Name a character from Family Guy', 'Name a kind of pie (sweet or savory)', 'Name a city or town in Florida', 'Name an NBA player (past or present)',

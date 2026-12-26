@@ -17,18 +17,18 @@
 },
 "1": {
 "r": [
-"Name a yoga pose or a common stretch",
-"Name a famous painter",
-"Name a river",
-"Name a play by Shakespeare",
-"Name a Disney princess (Elsa and Anna count)"
+"Name a US military base or fort (old names count)",
+"Name a casino game or a kind of bet",
+"Name a musical instrument",
+"Name a kind of fabric or clothing material",
+"Name a phone, cable or internet company"
 ],
 "c": [
-"Name a drink (or pill) with closest to 150 mg of caffeine per serving",
-"Name an NFL team with closest to 5 Super Bowl wins (through the February 2025 game)",
-"Name one of the 30 biggest US cities with a population closest to 2.5 million (city limits, 2020 Census)",
-"Name a food or drink serving with closest to 1,000 calories",
-"Name a famous movie with a running time closest to 3 hours"
+"Name a vehicle (car, ship, plane, rocket, anything that moves) closest to 100 feet long",
+"Name a movie that won closest to 7 Oscars",
+"Name something that runs on (or puts out) closest to 30 volts",
+"Name a famous deep place, wreck or dive that is closest to 1,000 feet deep",
+"Name a gadget or screen that measures closest to 10 inches corner to corner"
 ]
 }
 }

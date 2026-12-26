@@ -1735,6 +1735,7 @@ exec(open('extra_topics15.py').read())
 exec(open('extra_topics16.py').read())
 exec(open('extra_topics17.py').read())
 exec(open('extra_topics19.py').read())
+exec(open('extra_topics20.py').read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())
@@ -1742,6 +1743,7 @@ exec(open('extra_topics12.py').read())
 exec(open('extra_topics13.py').read())
 exec(open('extra_topics14.py').read())
 exec(open('extra_topics18.py').read())
+exec(open('extra_topics21.py').read())
 exec(open('extra_topics5.py').read())
 # ── Daily Challenge: one set of 8 Rare + 8 Closest questions per day, the same for everyone. A day's set is either brand-new
 # questions written for it (DAILY_FRESH) or one question from each lane of the bank. Sets for today and tomorrow are frozen in
