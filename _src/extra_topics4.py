@@ -163,6 +163,10 @@ Thin Mints|thin mint
 Gingerbread|gingerbread man
 Chips Ahoy
 Shortbread
+Peanut butter blossom|blossoms|hershey kiss cookie|kiss cookies
+Butter cookie|butter cookies|danish butter cookies
+Graham cracker|graham crackers
+Wafer|wafers|sugar wafers
 Fortune cookie
 Samoas|samoa|caramel delites
 Nutter Butter
@@ -175,6 +179,20 @@ Animal crackers
 Nilla Wafers|vanilla wafers
 Tagalongs|tagalong
 White chocolate macadamia|macadamia
+Oatmeal chocolate chip
+Oatmeal Creme Pie|oatmeal cream pie|little debbie
+Crumbl|crumbl cookie
+Keebler Fudge Stripes|fudge stripes|keebler|el fudge|e l fudge
+Pepperidge Farm|chessmen|sausalito|brussels
+Toll House|nestle toll house
+Mrs. Fields|mrs fields
+Monster cookie
+Chocolate crinkle|crinkle cookies|crinkles
+Pecan Sandies|sandies
+Vienna Fingers
+Hamantaschen|hamentashen|hamantashen
+Rugelach
+Rainbow cookie|italian rainbow cookie|seven layer cookie
 Gingersnap|ginger snap
 Double chocolate
 Black and white
@@ -192,6 +210,31 @@ Madeleine
 No-bake|no bake
 Lofthouse
 Teddy Grahams
+Circus Animal cookies|frosted animal crackers|circus animals
+Whoopie pie
+Mallomars|mallomar
+Hydrox
+Insomnia Cookies|insomnia
+Stroopwafel
+Ladyfinger|ladyfingers
+Spritz
+Florentine|lace cookie
+Amaretti
+Mandel bread|mandelbrot
+Cowboy cookie
+Brookie
+Kitchen sink cookie|compost cookie
+Pinwheel|icebox cookie|pinwheel cookies
+Red velvet cookie
+Lemon cookie|lemon cooler|lemonades
+Tim Tam
+Digestive|digestive biscuit|mcvities
+Alfajor|alfajores
+Pfeffernüsse|pfeffernusse
+Springerle
+Anzac biscuit|anzac
+Jammie Dodger
+Adventurefuls
 M&M cookie|m and m
 """, ['Name a kind of cookie'], FOOD)
 simple('rapper', """
@@ -276,6 +319,11 @@ Dresser
 Bookshelf|bookcase
 Nightstand
 Recliner
+Dining chair|dining chairs|kitchen chair
+Office chair|desk chair|swivel chair
+Mattress
+Lamp|floor lamp
+Sofa bed|sleeper sofa|pull out couch|sleeper
 Coffee table
 Ottoman
 Dining table|kitchen table
@@ -291,6 +339,25 @@ TV stand|entertainment center
 End table|side table
 Rocking chair
 Bean bag|bean bag chair
+Patio furniture|patio chair|adirondack chair|lawn chair|outdoor furniture
+Picnic table
+Porch swing|swing
+Folding chair|folding table|card table
+Coat rack|hall tree|hat rack
+Shoe rack
+Bassinet|cradle
+Changing table
+Toy box|toy chest
+Kitchen island|island
+Pool table|ping pong table|foosball table
+Standing desk
+Gaming chair
+Massage chair
+Accent chair|club chair|lounge chair
+Murphy bed
+Trundle bed|trundle
+Canopy bed|four poster bed
+Waterbed
 Sectional
 Vanity
 Chest|trunk
@@ -307,6 +374,35 @@ Buffet|sideboard
 Headboard
 Footstool
 High chair
+Papasan chair|papasan
+Wingback chair|wingback
+Secretary desk|rolltop desk|writing desk
+Credenza
+Curio cabinet|display cabinet|curio
+Home bar|bar
+Wine rack
+Gun cabinet|gun safe
+Grandfather clock
+Room divider|folding screen
+Settee
+Divan
+Davenport
+Chesterfield
+Pouf
+Step stool
+Plant stand
+Magazine rack
+Umbrella stand
+Lectern|podium
+Workbench
+Drafting table
+Sewing table
+Nesting tables
+TV tray|tv trays
+Box spring
+Cot
+Pew
+Throne
 """, ['Name a piece of furniture'], MIX)
 simple('river', """
 Mississippi
@@ -433,6 +529,13 @@ Fajitas|fajita
 Churro|churros
 Chimichanga
 Queso
+Refried beans|beans
+Rice|mexican rice|spanish rice
+Black beans|pinto beans|frijoles
+Margarita|margaritas
+Fish taco|fish tacos|baja fish tacos
+Taco salad
+Burrito bowl|bowl
 Tostada
 Chips and salsa|chips
 Elote|street corn
@@ -445,19 +548,56 @@ Barbacoa
 Chilaquiles
 Huevos rancheros
 Taquito|taquitos|flauta|flautas
+Tortilla soup|chicken tortilla soup|sopa de tortilla
+Chorizo
+Queso fundido|choriqueso
+Arroz con pollo
+Salsa verde
+Esquites
+Tinga|chicken tinga
+Pollo asado|pollo
+Chile verde|chili verde
+Agua fresca|aguas frescas|jamaica
+Concha|pan dulce|conchas
+Paleta|paletas
 Torta
 Sopapilla
 Empanada
 Ceviche
 Horchata
-Refried beans|beans
-Rice|mexican rice|spanish rice
 Pico de gallo
 Birria
 Menudo
 Gordita
 Sope
 Chile relleno
+Lengua|tacos de lengua
+Cochinita pibil|pibil
+Carne guisada
+Caldo de pollo|caldo de res|caldo
+Migas
+Molletes
+Tlayuda
+Huarache
+Machaca
+Aguachile
+Camarones a la diabla|camarones
+Chiles en nogada
+Enfrijoladas
+Entomatadas
+Buñuelos|bunuelos
+Michelada
+Paloma
+Tequila|mezcal
+Champurrado|atole
+Mexican hot chocolate|abuelita
+Arroz con leche
+Mangonada|chamoyada
+Chicharrón|chicharrones|chicharron
+Nopales|cactus
+Jicama
+Cotija|queso fresco
+Crema
 Tortilla
 Tres leches
 Flan
@@ -797,6 +937,13 @@ Tostitos
 Sun Chips|sunchips
 Takis
 Funyuns
+Goldfish
+Cheez-It|cheez its|cheezits
+Ritz|ritz crackers|ritz bits
+Wheat Thins
+Triscuit|triscuits
+SkinnyPop|skinny pop
+Chester's|chesters hot fries|hot fries|chesters
 Cape Cod
 Kettle|kettle brand
 Utz
@@ -808,6 +955,24 @@ Stacy's|stacys
 Bugles
 Munchos
 Smartfood
+Gardetto's|gardettos
+Corn Nuts|cornnuts
+Dot's Pretzels|dots pretzels|dots
+Pretzel Crisps|snack factory
+Boom Chicka Pop|boomchickapop|angies
+Cracker Jack
+Planters|planters peanuts|cheez balls
+Lance|lance crackers|toastchee
+Andy Capp's|andy capps hot fries|andy capps
+On the Border
+Late July
+Siete
+Harvest Snaps|snap pea crisps
+Hippeas
+Paqui
+Dirty Chips|dirty potato chips|dirty
+Club crackers|town house|club
+Tato Skins|tgi fridays potato skins
 Pirate's Booty|pirates booty
 Terra
 Miss Vickie's|miss vickies
@@ -825,6 +990,32 @@ Lay's Stax|stax
 Old Dutch
 Snyder's|snyders
 Rold Gold
+Garden of Eatin'|garden of eatin
+Golden Flake
+Better Made
+Grippo's|grippos
+Martin's|martins
+Middleswarth
+Charles Chips
+Tom's|toms
+Uncle Ray's|uncle rays
+Tim's Cascade|tims
+Boulder Canyon
+Deep River
+Jays
+Mikesell's|mikesells
+Sabritas|sabritones
+Calidad
+Juanita's|juanitas
+Jiffy Pop
+Walkers|walkers crisps
+Hula Hoops
+Calbee|shrimp chips
+Quest chips|quest
+Good Thins
+Chicken in a Biskit
+Clancy's|clancys
+Mister Bee
 """, ['Name a brand of chips or crunchy snacks'], FOOD)
 simple('countrysinger', """
 Dolly Parton|dolly
@@ -909,6 +1100,13 @@ Hurricane
 Hail
 Lightning
 Fog|foggy
+Hot|heat|hot weather|warm
+Cold|freezing|cold weather|chilly
+Showers|rain showers|scattered showers
+Flurries|snow flurries|snow showers
+Ice|icy|black ice
+Clear|clear skies|fair
+Downpour|pouring|torrential rain|cloudburst|heavy rain
 Cloudy|clouds|overcast
 Blizzard
 Sleet
@@ -925,6 +1123,19 @@ Dust storm|sandstorm
 Ice storm
 Frost
 Humidity|humid
+Polar vortex
+Cold front|warm front|front
+Heat index
+Wintry mix
+Lake-effect snow|lake effect
+Wildfire smoke|smoke
+Gale|gale force winds
+El Niño|el nino|la nina
+Indian summer
+Funnel cloud
+Storm surge
+Whiteout
+Tropical depression
 Nor'easter|noreaster
 Derecho
 Waterspout
@@ -935,6 +1146,24 @@ Dew
 Wind chill
 Tropical storm
 Squall
+Heat dome
+Bomb cyclone
+Atmospheric river|pineapple express
+Supercell
+Microburst|downburst
+Thundersnow
+Graupel
+Sun shower|sunshower
+Heat lightning
+Santa Ana winds|santa anas
+Chinook
+Dust devil
+Firenado|fire tornado|fire whirl
+Hoarfrost|rime
+Freezing fog
+Trade winds
+Jet stream
+High pressure|low pressure|pressure system
 """, ['Name a type of weather'], SCI)
 simple('carmodel', """
 Camry|toyota camry
@@ -1798,6 +2027,14 @@ Match Game
 Password
 Pyramid|the 100000 pyramid|25000 pyramid
 Hollywood Squares
+Wipeout
+Fear Factor
+Ellen's Game of Games|game of games
+Hollywood Game Night
+American Gladiators|gladiators
+Where in the World Is Carmen Sandiego?|carmen sandiego
+Nickelodeon Guts|guts
+Figure It Out
 The Weakest Link|weakest link
 Cash Cab
 Are You Smarter Than a 5th Grader?|are you smarter than a fifth grader|5th grader
@@ -1810,6 +2047,31 @@ Minute to Win It
 The Wall|wall
 The Chase|chase
 Card Sharks
+The Joker's Wild|jokers wild
+Chain Reaction
+Sale of the Century
+The Gong Show|gong show
+Love Connection
+Beat the Clock
+What's My Line?|whats my line
+I've Got a Secret|ive got a secret
+Truth or Consequences
+You Bet Your Life
+The $64,000 Question|64000 question
+Twenty-One|twenty one|21
+Win, Lose or Draw|win lose or draw
+Pictionary
+Scrabble
+Shop 'til You Drop|shop til you drop
+Remote Control
+Street Smarts
+Greed
+The Floor
+The 1% Club|1 percent club|one percent club
+Is It Cake?|is it cake
+Floor Is Lava|the floor is lava
+Squid Game: The Challenge|squid game the challenge
+Beast Games
 Tic-Tac-Dough|tic tac dough
 To Tell the Truth
 Win Ben Stein's Money|win ben steins money
@@ -1822,6 +2084,52 @@ Don't Forget the Lyrics|dont forget the lyrics
 Whose Line Is It Anyway?|whose line is it anyway
 Concentration
 Singled Out
+Nick Arcade|nickelodeon arcade
+Finders Keepers
+Fun House
+Get the Picture
+Make the Grade
+BrainSurge|brain surge
+Starcade
+Bullseye
+High Rollers
+Tattletales
+Split Second
+Now You See It
+Body Language
+Scattergories
+Trivial Pursuit
+Identity
+Power of 10
+Duel
+Russian Roulette
+Dog Eat Dog
+Idiotest
+The Singing Bee|singing bee
+Baggage
+Common Knowledge
+America Says
+Master Minds|mastermind
+People Puzzler
+Hip Hop Squares
+25 Words or Less
+Funny You Should Ask
+Person, Place or Thing|person place or thing
+I Can See Your Voice
+Mental Samurai
+Spin the Wheel
+The Hustler
+Generation Gap
+The Quiz with Balls
+Raid the Cage
+Lucky 13
+The Cube
+Taskmaster
+Countdown
+University Challenge
+Takeshi's Castle|most extreme elimination challenge|mxc
+HQ Trivia|hq
+You Don't Know Jack|you dont know jack
 """, ['Name a TV game show'], TV_)
 simple('horror', """
 Freddy Krueger|freddy
@@ -1839,6 +2147,17 @@ Norman Bates
 Pinhead
 Candyman
 Carrie
+Zombies|zombie|walkers|the walking dead
+Godzilla
+King Kong
+Ghosts|ghost|poltergeist
+The Exorcist demon|pazuzu|the exorcist|the demon
+Gremlins|gizmo|stripe|gremlin
+The Thing
+Cujo
+The Grady twins|the twins from the shining|the twins|twins from the shining
+Nosferatu|count orlok
+The Creeper|jeepers creepers
 Annabelle
 Samara|the ring girl
 Jack Torrance|jack nicholson the shining
@@ -1856,12 +2175,70 @@ Regan|the exorcist girl
 Damien
 Patrick Bateman
 Annie Wilkes
+Buffalo Bill|jame gumb
+The Grabber|black phone
+Esther|orphan
+Death (Final Destination)|death|final destination
+The Headless Horseman|headless horseman
+Dr. Jekyll and Mr. Hyde|mr hyde|jekyll and hyde
+The Phantom of the Opera|phantom of the opera|phantom
+The Bride of Frankenstein|bride of frankenstein
+The Fly
+Christine
+Leprechaun
+Pumpkinhead
+The Blair Witch|blair witch
+Freddy Fazbear|five nights at freddys|fnaf
+Tiffany|bride of chucky
+Pamela Voorhees|jasons mom|mrs voorhees
+Deadites|evil dead|the evil dead
+The Grudge|kayako|toshio
+Pearl
+Longlegs
+The Tethered|red from us|tethered
+Cocaine Bear
+The Meg|megalodon
+Sharknado
 Billy the Puppet
 Beetlejuice
 Slender Man|slenderman
 The Invisible Man|invisible man
 Creature from the Black Lagoon|creature
 The Blob|blob
+The Tall Man|phantasm
+Victor Crowley
+Captain Spaulding|firefly family|otis
+The Strangers|man in the mask|dollface
+Bughuul|sinister|mr boogie
+The Lipstick-Face Demon|insidious|red face demon
+Bathsheba|the conjuring
+The Crooked Man
+La Llorona
+Bloody Mary
+The Boogeyman|boogeyman
+Brahms|the boy
+Slappy|goosebumps dummy
+The Fisherman|ben willis|i know what you did last summer
+Rosemary's baby|rosemarys baby
+Igor
+Sweeney Todd
+Pod people|body snatchers
+Killer Klowns|killer klowns from outer space
+Graboids|tremors|graboid
+Anaconda
+Piranhas|piranha
+The Birds|birds
+The smile entity|smile|the smile demon
+It Follows|the follower
+The Pale Man|pans labyrinth
+Lestat|interview with the vampire
+Mama
+The Woman in Black
+Mary Shaw|dead silence
+Black Phillip|the witch
+Paimon|hereditary
+Pyramid Head|silent hill
+Djinn|wishmaster
 """, ['Name a famous horror movie villain or monster'], TV_)
 simple('painter', """
 Leonardo da Vinci|da vinci|leonardo
@@ -1998,10 +2375,17 @@ Wonton soup|wontons
 Kung pao chicken|kung pao
 Beef and broccoli|broccoli beef
 Crab rangoon
+Chicken and broccoli
+White rice|steamed rice|rice
 Sesame chicken
 Chow mein
 Egg drop soup
 Hot and sour soup
+Teriyaki chicken|chicken teriyaki|chicken on a stick
+Boneless spare ribs|spare ribs|ribs
+Shrimp with lobster sauce|shrimp in lobster sauce
+Hunan chicken|hunan beef
+Garlic chicken|chicken with garlic sauce
 Mongolian beef
 Spring roll|spring rolls
 Peking duck
@@ -2011,6 +2395,16 @@ Moo shu pork|moo shu
 Egg foo young
 Cashew chicken
 Pepper steak
+Chicken wings|fried chicken wings|wings
+Orange beef|crispy beef
+String beans|green beans|szechuan green beans|dry fried green beans
+Singapore noodles|mei fun|rice noodles|singapore mei fun
+Happy Family
+Chop suey
+Black pepper chicken
+Beijing beef
+Almond chicken|almond boneless chicken
+Fried wontons|wonton
 Lemon chicken
 Dim sum
 Chow fun
@@ -2021,6 +2415,20 @@ Moo goo gai pan
 Lettuce wraps
 Scallion pancake
 Bao|pork bun|bao bun
+Soup dumplings|xiao long bao|xlb
+Dan dan noodles|dan dan
+Hot pot
+Congee|jook
+Twice-cooked pork|twice cooked pork
+Salt and pepper shrimp|salt and pepper squid
+Eggplant in garlic sauce|yu xiang eggplant|eggplant
+Buddha's delight|buddhas delight|mixed vegetables
+Sesame balls
+Egg tart
+Almond cookie
+Pu pu platter|pupu platter
+Chinese donuts|sugar donuts
+Lion's head meatballs|lions head
 Char siu|bbq pork
 """, ['Name a dish from a Chinese takeout menu'], FOOD)
 simple('clothingitem', """

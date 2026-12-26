@@ -721,6 +721,14 @@ Euchre
 Speed
 Slapjack
 Cribbage
+Pokémon|pokemon cards|pokemon tcg|pokemon
+Apples to Apples
+Monopoly Deal
+Yu-Gi-Oh!|yugioh|yu gi oh
+Kings|kings cup|ring of fire
+Memory|concentration|matching
+FreeCell|free cell
+Spider Solitaire|spider
 Spoons
 Pinochle
 Canasta
@@ -734,6 +742,43 @@ Garbage|trash
 Nertz|nerts
 Snap
 Golf
+Skyjo
+Five Crowns
+Dutch Blitz
+Set
+Taco Cat Goat Cheese Pizza
+Sushi Go
+Sequence
+Mille Bornes
+Pit
+Rack-O|racko|rack o
+Quiddler
+Wizard
+Oh Hell|oh heck
+Spite and Malice
+Tripoley
+Michigan rummy
+500|five hundred
+Whist
+Tonk
+Bid whist
+Casino
+Thirty-One|31|scat
+Kemps
+Palace|shed
+Ride the Bus
+Screw Your Neighbor|chase the ace
+Omaha
+Three Card Poker|pai gow|caribbean stud|let it ride
+Red Dog|acey deucey|in between
+Spot It!|spot it
+Sleeping Queens
+Slamwich
+What Do You Meme?|what do you meme
+Unstable Unicorns
+Joking Hazard
+Lorcana|disney lorcana
+Hearthstone
 Pitch
 Rook
 President|scum
@@ -742,6 +787,29 @@ Cards Against Humanity
 Magic: The Gathering|magic the gathering|magic
 Hand and Foot
 Mao
+Sheepshead
+Skat
+Piquet
+Bezique
+Faro
+Hanafuda|koi koi
+Big Two|deuces
+Durak
+Scopa
+Briscola
+Conquian
+Bourré|booray
+James Bond
+Indian poker|blind mans bluff
+The Mind
+Love Letter
+Coup
+Dominion
+Fluxx
+Munchkin
+Bang!|bang
+Top Trumps
+Happy Families
 """, ['Name a card game'], MIX)
 simple('dance', """
 Ballet

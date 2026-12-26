@@ -72,6 +72,11 @@ Tomatoes|tomato
 Jalapenos|jalapeno
 Basil
 Banana peppers
+Tomato sauce|marinara|red sauce|sauce
+Parmesan|parm
+Hot peppers|cherry peppers|pepperoncini|chili peppers
+Red pepper flakes|crushed red pepper
+Oregano
 Anchovies|anchovy
 Ground beef|beef|hamburger
 Garlic
@@ -82,6 +87,28 @@ Artichokes|artichoke
 Ricotta
 Prosciutto
 Salami
+Pulled pork
+Ranch|ranch drizzle
+Alfredo sauce|white sauce|alfredo
+Balsamic glaze|balsamic
+Cheddar
+Provolone
+Gorgonzola|blue cheese
+Burrata
+Capicola|capocollo|gabagool
+Soppressata
+Pancetta
+Chorizo
+Potato|potatoes
+Clams|clam
+Avocado
+Cilantro
+Scallions|green onions
+Pickles|pickle
+Mac and cheese
+French fries|fries
+Kale
+Cauliflower
 Arugula
 Broccoli
 Eggplant
@@ -97,6 +124,24 @@ Zucchini
 Corn
 Egg
 Capers
+Truffle oil|truffle
+Olive oil
+Fig|figs
+Pear
+Apple
+Butternut squash|squash
+Brussels sprouts
+Asparagus
+Tuna
+Crab|lobster
+Gyro meat|gyro
+Taco meat|taco toppings
+Hot dog|hot dogs
+Lettuce|shredded lettuce
+Turkey|turkey pepperoni
+Tofu
+Peach
+Mango
 Roasted red peppers
 """, ['Name a pizza topping'], FOOD)
 simple('dessert', """
@@ -223,6 +268,18 @@ Salsa
 Relish
 Sriracha
 Honey mustard
+Salad dressing|italian dressing|caesar dressing|dressing|vinaigrette
+Butter
+Salt and pepper|salt|pepper
+Jelly or jam|jelly|jam|grape jelly|strawberry jam|preserves
+Peanut butter
+Pickles|pickle
+Gravy
+Blue cheese dressing|blue cheese|bleu cheese
+Cheese sauce|nacho cheese|queso
+Marinara|marinara sauce|pizza sauce
+Olive oil|oil
+Lemon juice|lemon|lime
 Tartar sauce
 Worcestershire sauce|worcestershire
 Steak sauce|a1
@@ -236,6 +293,25 @@ Chimichurri
 Wasabi
 Teriyaki
 Buffalo sauce
+Sweet chili sauce|sweet chili
+Miracle Whip
+Sauerkraut|kraut
+Kimchi
+Chili oil
+Oyster sauce
+Tahini
+Cranberry sauce
+Applesauce
+Nutella
+Balsamic|balsamic vinegar
+Big Mac sauce|special sauce|secret sauce
+Cane's sauce|canes sauce|zaxbys sauce|zax sauce
+Polynesian sauce
+Pico de gallo
+Hot honey
+Garlic sauce|toum|garlic butter
+Heinz 57
+Chili sauce
 Vinegar|malt vinegar
 Honey
 Maple syrup|syrup
@@ -254,6 +330,31 @@ Chick-fil-A sauce|chick fil a sauce
 Yum yum sauce
 Remoulade
 Fry sauce
+Mumbo sauce|mambo sauce
+Comeback sauce
+Alabama white sauce|white barbecue sauce
+Carolina Gold|mustard sauce
+Apple butter
+Mint jelly
+Pepper jelly
+Giardiniera
+Sambal|sambal oelek
+Ponzu
+Eel sauce|unagi sauce
+Zhoug|schug|skhug
+Amba
+Chamoy
+Tajín|tajin
+Piri piri|peri peri
+Brown sauce|hp sauce
+Marmite|vegemite
+Banana ketchup
+Curry ketchup
+Honey butter
+Liquid aminos|coconut aminos
+Nuoc cham
+XO sauce
+Truffle oil
 """, ['Name a condiment or sauce'], FOOD)
 simple('friends', """
 Rachel|rachel green
@@ -846,6 +947,12 @@ Air fryer
 Freezer
 Mixer|stand mixer|kitchenaid
 Slow cooker|crock pot|crockpot
+Indoor grill|george foreman grill|electric grill|foreman grill|george foreman
+Coffee grinder|grinder
+Electric skillet|electric frying pan
+Sandwich maker|sandwich press
+Hot plate|induction burner|burner
+Grill|gas grill|bbq grill
 Instant Pot|pressure cooker
 Toaster oven
 Food processor
@@ -867,6 +974,39 @@ Wine fridge
 Keurig
 Dehydrator
 Popcorn maker
+Trash compactor
+Water dispenser|water cooler
+SodaStream|soda maker
+Egg cooker
+Electric knife|carving knife
+Meat slicer|deli slicer
+Vacuum sealer|foodsaver
+Sous vide|immersion circulator
+Milk frother|frother
+Ice cream maker
+Pizza oven|ooni
+Pasta maker
+Warming drawer|food warmer|chafing dish
+Smoker|pellet grill|traeger
+Fondue pot|fondue
+Quesadilla maker
+Chocolate fountain
+Snow cone machine|shaved ice maker
+Margarita machine|margaritaville
+Kegerator
+Roaster oven|roaster
+Rotisserie|showtime rotisserie
+Yogurt maker
+Hot dog roller
+Donut maker|mini donut maker
+Crepe maker
+Steam oven
+Food steamer|steamer|vegetable steamer
+Bottle warmer|baby bottle warmer|bottle sterilizer
+Iced tea maker|tea maker
+Percolator
+Cold brew maker
+Thermomix
 Immersion blender
 """, ['Name a kitchen appliance'], MIX)
 simple('bird', """

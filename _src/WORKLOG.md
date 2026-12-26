@@ -93,13 +93,13 @@
 - Closest ideas still unused: famous paintings by year (list drafted in my head only), NBA career points (retired players), animal
   litter sizes, US city snowfall, NASCAR/F1 car numbers, TV episode counts, celebrity marriages. Avoid more "what year" subjects for now.
 
-## 1:45pm 26 Dec: build 33
+## 1:25pm ET 26 Dec: build 33
 - Rare round 32 live (extra_topics23.py): peanuts, cake, africa ("Name an African country" - the text "Name a country in Africa"
   already belongs to an old prompt on the shared country list, do not reuse it), scotus, racer, western, soapbrand, hat.
 - Rare ideas still unused: city in Texas (space these out), MLB player, college or university, famous paintings, newspapers,
   South Park characters, video game characters, kinds of tea, Founding Fathers, toy brands, jobs/professions, famous Michaels.
 
-## 2:15pm 26 Dec: build 34
+## 1:35pm ET 26 Dec: build 34
 - Rare round 33 live (extra_topics24.py): southpark, indian, texas, soccer, bible, tvdrama, ship, phobia.
 - REJECTED for Rare because the subject is already a Closest subject (Gil: "no overlaps"): holiday (ds 'holiday' exists,
   Closest), planets/space (Closest 'planet'), MLB players (Closest 'homeruns'). Check the Closest subject list before
@@ -107,7 +107,7 @@
 - Rare ideas still unused: college or university, newspaper, job or profession, baby animal names, kinds of tea,
   video game characters (Mario/Pokemon exist), Grey's Anatomy characters, toy brands, things in a hospital, superpowers.
 
-## 3:00pm 26 Dec: build 35
+## 1:48pm ET 26 Dec: build 35
 - Closest round 18 live (extra_topics25.py): snowfall, sportrecord, howoften, coaster, charage, babymile, chains, nato.
   Bank: 33 Rare, 18 Closest (12 unique sets: 1-6, 13-18; rounds 7-12 are repeats with new numbers).
 - Chain location counts and snowfall are approximate ("about"); fix if the group disputes one.
@@ -115,6 +115,12 @@
   Shatner space 90...), wordcount (Gettysburg 272, Harry Potter series ~1.08M...), stairs/steps of landmarks, build time of
   landmarks, Rotten Tomatoes scores, times married, passenger capacity, pack sizes (eggs 12, crayons 64).
   Avoid: anything whose answers are the same set as an existing subject (countries, states, presidents, planets, NFL/NBA teams).
+
+## 2:00pm ET 26 Dec: build 36
+- deepen_02.py: +616 answers across chinese, cookie, mexfood, pizzatop, condiment, chips, gameshow, appliance, furniture,
+  cardgame, horror, weather. judge2.js 'ds|typed answer' (in this folder) shows how any typed answer is judged.
+- Deepening candidates left: cheese, spice, breakfast, veg, tool, insect, dino, tree, catbreed, gem, utensil, streaming,
+  dessert, fruit, flower, schoolsupply, proglang, font, composer, sandler, subject, martial, coffee done, firstlady.
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
