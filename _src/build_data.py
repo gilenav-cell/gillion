@@ -43,7 +43,9 @@ def parse(text):
         res.append((parts[0], parts[1:]))
     return res
 
-TIERS = [(0.18, 10), (0.34, 15), (0.50, 30), (0.68, 60), (0.85, 85), (9, 100)]
+# Rare points by how deep in the list an answer sits (0 = the most obvious, 1 = the rarest). Thirteen steps, so going
+# deeper keeps paying more; only the rarest 6% or so are worth the full 100.
+TIERS = [(0.10, 10), (0.18, 15), (0.26, 20), (0.34, 25), (0.42, 30), (0.50, 40), (0.58, 50), (0.66, 60), (0.74, 70), (0.81, 80), (0.88, 90), (0.94, 95), (9, 100)]
 
 def rare(q, cat, kind, ds, valid_idx, minimum=4, soft=()):
     valid = sorted(set(valid_idx))
@@ -1697,6 +1699,7 @@ for _f in 'abcd':
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics11.py').read())
+exec(open('extra_topics12.py').read())
 exec(open('extra_topics5.py').read())
 # Keep only what the bank uses, then renumber.
 _used = sorted({pi for m in 'rc' for lane in LANES[m] for sl in lane for pi in sl})

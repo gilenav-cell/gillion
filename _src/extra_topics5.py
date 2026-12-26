@@ -154,19 +154,27 @@ for _li, _lane in enumerate(_BASE):
     for _r in range(6):
         CLOSE_LANES[_li].append(_FRESH.get((_li, _r)) or _again(_lane[(_r + _li) % 6]))
 ENCORE = {'c': [6, 12]}
+# Brand-new Closest subjects, a round at a time (one subject per lane), added after the repeat rows.
+_NEWC = [
+ [fam('Name a famous city outside the US'), fam('Name a famous measurement in sports'), fam('Name a famous hurricane'), fam('Name a common liquid with a typical pH'),
+  fam('Name a famous band or group with closest to'), fam('Name a famous person born closest to'), fam('Name a food or drink serving with closest to'), fam('Name a unit or span of time')],
+]
+for _row in _NEWC:
+    assert len(_row) == 8
+    for _li in range(8): CLOSE_LANES[_li].append(_row[_li])
 LANES = {'r': [[slot('r', q) for q in lane] for lane in RARE_LANES], 'c': [[slot('c', q) for q in lane] for lane in CLOSE_LANES]}
 PER_DAY = {'r': 9, 'c': 3}
 # A day's block of rounds is PER_DAY long unless SIZES says otherwise (blocks in order; only list the ones that differ).
 # 26 Dec: the three Closest rounds first held for 27 Dec were opened up on the day, so the first Closest block is six rounds.
 # Later on 26 Dec everything that existed was opened for the day: all 27 Rare rounds and all 12 Closest rounds.
-SIZES = {'r': [27], 'c': [12]}
+SIZES = {'r': [len(RARE_LANES[0])], 'c': [len(CLOSE_LANES[0])]}   # everything written so far is open on 26 Dec
 # BORN[mode][b] = the day (0 = 26 Dec) block b is first played. Default: block b on day b. A block added later must be
 # given a day after the one it goes live on, or it would replace the set people are already playing that day.
 BORN = {}
 for _m in 'rc':
     _n = len(LANES[_m][0])
     assert len(LANES[_m]) == 8 and all(len(l) == _n for l in LANES[_m]), [len(l) for l in LANES[_m]]
-    assert _n % PER_DAY[_m] == 0 and _n >= 2 * PER_DAY[_m]
+    assert _n >= 2 * PER_DAY[_m]
 # The rule itself, checked by the build: no question in two slots, and no list of answers in two slots, across both modes.
 _seenq, _owner = set(), {}
 for _m in 'rc':
