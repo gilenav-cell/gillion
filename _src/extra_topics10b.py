@@ -1,0 +1,1514 @@
+# Batch 10b: third day of Rare topics (places and travel, famous people).
+simple('vegas', """
+Bellagio
+Caesars Palace|caesars
+MGM Grand|mgm
+The Venetian|venetian
+Luxor
+Wynn
+The Mirage|mirage
+Mandalay Bay
+Excalibur
+New York-New York|new york new york|nyny
+Paris Las Vegas|paris
+Treasure Island|ti
+Flamingo
+Circus Circus
+The Cosmopolitan|cosmopolitan|cosmo
+Aria
+Planet Hollywood
+The Strat|stratosphere|strat
+Tropicana
+Golden Nugget
+Harrah's|harrahs
+The Linq|linq|imperial palace
+Rio
+The Palms|palms
+Encore
+The Palazzo|palazzo
+Hard Rock|hard rock hotel|virgin hotels
+Bally's|ballys|horseshoe
+Resorts World
+Sahara|sls
+Park MGM|monte carlo
+Fontainebleau
+The Cromwell|cromwell|barbary coast
+Circa
+Riviera
+Stardust
+Sands
+Binion's|binions|horseshoe club
+Westgate|las vegas hilton
+The Orleans|orleans
+Red Rock|red rock casino
+Trump International|trump
+Vdara
+Four Seasons
+Waldorf Astoria|mandarin oriental
+Delano
+The D|the d las vegas
+Fremont
+El Cortez
+Four Queens
+The Plaza|plaza
+South Point
+Dunes
+Desert Inn
+Aladdin
+Frontier|new frontier
+Casino Royale
+Gold Coast
+Sam's Town|sams town
+Palace Station
+Green Valley Ranch
+Hacienda
+Ellis Island
+""", ['Name a Las Vegas hotel or casino (past or present)'], MIX)
+simple('dcsight', """
+Lincoln Memorial
+Washington Monument
+The White House|white house
+US Capitol|capitol|capitol building|the capitol
+Smithsonian|smithsonian museums
+Jefferson Memorial
+National Air and Space Museum|air and space|air and space museum
+National Mall|the mall
+Vietnam Veterans Memorial|vietnam memorial|vietnam wall|the wall
+National Zoo|the zoo|zoo
+Supreme Court
+World War II Memorial|wwii memorial|ww2 memorial|world war 2 memorial
+Martin Luther King Jr. Memorial|mlk memorial|mlk
+Museum of Natural History|natural history museum|natural history
+Arlington National Cemetery|arlington cemetery|arlington
+Library of Congress
+Holocaust Museum|holocaust memorial museum|us holocaust memorial museum
+African American History Museum|national museum of african american history and culture|african american museum|nmaahc
+Reflecting Pool
+National Archives|archives
+Pentagon|the pentagon
+Kennedy Center
+Ford's Theatre|fords theater
+Korean War Memorial|korean war veterans memorial
+National Gallery of Art|national gallery
+Museum of American History|american history museum|american history
+Spy Museum|international spy museum
+Tidal Basin|cherry blossoms
+Georgetown
+Union Station
+FDR Memorial|franklin delano roosevelt memorial|roosevelt memorial
+Iwo Jima Memorial|marine corps memorial|marine corps war memorial
+National Cathedral|washington national cathedral
+Tomb of the Unknown Soldier|tomb of the unknowns
+Bureau of Engraving and Printing|bureau of engraving
+Nationals Park
+Capital One Arena
+Mount Vernon
+National Portrait Gallery|portrait gallery
+Watergate|watergate hotel
+The Wharf|wharf
+Dupont Circle
+Botanic Garden|us botanic garden|botanical gardens
+Hirshhorn Museum|hirshhorn
+Museum of the Bible|bible museum
+American Indian Museum|museum of the american indian
+Smithsonian Castle|the castle
+Embassy Row
+Old Post Office|old post office tower
+Rock Creek Park
+Chinatown|friendship arch
+National Arboretum|arboretum
+Lafayette Square
+Ben's Chili Bowl|bens chili bowl
+Newseum
+Eisenhower Memorial
+World War I Memorial|wwi memorial
+Air Force Memorial
+Einstein Memorial
+National Building Museum|building museum
+Postal Museum
+Phillips Collection
+Exorcist steps|the exorcist steps
+Theodore Roosevelt Island|roosevelt island
+""", ['Name a landmark, monument or museum in or right around Washington, DC'], MIX)
+simple('beachtown', """
+Virginia Beach
+Myrtle Beach
+Outer Banks|obx
+Miami Beach|miami|south beach
+Ocean City|ocean city maryland|ocean city md|ocean city nj
+Daytona Beach|daytona
+Atlantic City
+Hilton Head|hilton head island
+Cape Cod
+Key West|florida keys|the keys
+Nags Head
+Jersey Shore|seaside heights|the shore
+The Hamptons|hamptons|east hampton|southampton
+Fort Lauderdale
+Rehoboth Beach|rehoboth
+Martha's Vineyard|marthas vineyard
+Nantucket
+Palm Beach|west palm beach
+Cape May
+Charleston|folly beach|isle of palms
+Kitty Hawk
+Kill Devil Hills
+Coney Island
+Cocoa Beach
+Wildwood
+Chincoteague|assateague
+St. Augustine
+Tybee Island|tybee|savannah
+Duck
+Corolla
+Hatteras|cape hatteras
+Bethany Beach|bethany
+Dewey Beach|dewey
+Wrightsville Beach|wrightsville|wilmington
+Sandbridge
+Emerald Isle
+Carolina Beach
+Ocracoke
+Topsail Island|topsail|topsail beach
+Kiawah Island|kiawah
+Cape Charles
+Jacksonville Beach|jacksonville|jax beach
+Amelia Island|fernandina beach
+Montauk
+Newport|newport rhode island
+Bar Harbor
+Jekyll Island|jekyll
+St. Simons Island|st simons
+Fire Island
+Provincetown|p town
+Kennebunkport
+Block Island
+Long Beach Island|lbi
+Asbury Park
+Boca Raton|boca
+Vero Beach
+Lewes
+Fenwick Island|fenwick
+Buckroe Beach|buckroe
+Colonial Beach
+Atlantic Beach
+Oak Island
+Surf City
+Pawleys Island|pawleys
+Edisto Beach|edisto
+North Myrtle Beach
+Old Orchard Beach
+Hampton Beach
+Ogunquit
+Point Pleasant
+Sea Isle City|sea isle
+Stone Harbor|avalon
+Delray Beach|delray
+New Smyrna Beach|new smyrna
+Jupiter
+Ponte Vedra
+Key Largo
+Islamorada
+Narragansett
+Rockaway Beach|rockaway
+Jones Beach
+Belmar
+Bald Head Island|bald head
+Holden Beach
+Sunset Beach
+Ocean Isle Beach|ocean isle
+""", ['Name a beach town on the US East Coast (Maine to the Florida Keys)'], MIX)
+simple('townbiz', """
+Bank
+Post office
+Grocery store|supermarket|grocery
+Gas station
+School|elementary school|high school
+Church
+Library
+Restaurant|diner
+Hospital
+Fire station|firehouse|fire department
+Police station|police department
+Pharmacy|drugstore|drug store
+Park|playground
+Coffee shop|cafe
+Barber shop|barbershop|barber|hair salon|salon
+Gym|fitness center
+Bar|pub|tavern
+Hardware store
+Town hall|city hall|courthouse
+Movie theater|cinema|theater
+Fast food restaurant|fast food|mcdonalds
+Pizza place|pizzeria|pizza shop
+Hotel|motel
+Laundromat|dry cleaner|dry cleaners|cleaners
+Car wash
+Auto shop|mechanic|auto repair|garage|tire shop
+Dentist|dentist office|dental office
+Doctor's office|doctors office|clinic|urgent care
+Bakery
+Convenience store|corner store
+Liquor store|abc store
+Walmart|department store|big box store|target
+Car dealership|dealership|car lot
+Daycare|preschool
+Cemetery|graveyard
+Funeral home
+Dollar store|dollar general|family dollar|dollar tree
+Veterinarian|vet|animal hospital
+Bowling alley
+Florist|flower shop
+Nail salon
+Shopping center|mall|strip mall|shopping mall
+Thrift store|goodwill|consignment shop
+Ice cream shop|ice cream parlor
+Pawn shop
+Storage units|self storage|storage facility
+Real estate office|realtor
+Insurance office|insurance agency
+Law office|lawyer|attorney
+Museum
+Community center|rec center|ymca
+Swimming pool|pool
+Ball field|stadium|football field|baseball field
+Train station|bus station|bus stop
+DMV
+Water tower
+Nursing home|assisted living
+Synagogue|temple|mosque
+Bookstore
+Pet store
+Jewelry store|jeweler
+Furniture store
+Shoe store
+Clothing store|boutique
+Tattoo parlor|tattoo shop
+Vape shop|smoke shop
+Farmers market
+Golf course|country club
+Eye doctor|optometrist
+Chiropractor
+Physical therapy clinic|physical therapy|physical therapist
+Martial arts studio|karate studio|dojo
+Dance studio
+Brewery|winery
+Antique store|antique shop
+Feed store|tractor supply
+Tanning salon
+""", ["Name a business or public place found in almost any American town"], MIX)
+simple('italy', """
+Rome
+Venice
+Florence
+Milan
+Naples
+Pisa
+Verona
+Turin|torino
+Bologna
+Genoa|genova
+Pompeii
+Palermo
+Siena
+Sorrento
+Amalfi|amalfi coast
+Positano
+Capri
+Como|lake como
+Parma
+Bari
+Modena
+Padua|padova
+Assisi
+Lucca
+Catania
+Bergamo
+Cinque Terre
+Portofino
+Perugia
+Trieste
+Ravenna
+Rimini
+Taormina
+Syracuse|siracusa
+San Gimignano
+Messina
+Salerno
+Cortina d'Ampezzo|cortina
+Bellagio
+Montepulciano
+Cagliari
+Livorno
+Bolzano
+Trento
+Lecce
+Matera
+Orvieto
+Brindisi
+Mantua|mantova
+Ferrara
+Vicenza
+Tivoli
+Cremona
+Sanremo|san remo
+Monza
+Maranello
+Corleone
+Marsala
+Ancona
+Pescara
+Reggio Calabria
+La Spezia
+Ravello
+Arezzo
+Cortona
+Montalcino
+Murano|burano
+Alba
+Asti
+Treviso
+Udine
+Pavia
+Piacenza
+Agrigento
+Trapani
+Civitavecchia
+Viareggio
+Vernazza|monterosso|riomaggiore|manarola
+""", ['Name a city or town in Italy'], MIX)
+simple('dwelling', """
+House
+Apartment|flat
+Condo|condominium
+Townhouse|townhome|row house|rowhouse
+Mansion
+Cabin|log cabin
+Mobile home|trailer|trailer home|manufactured home
+Tent
+Igloo
+Castle
+Cottage
+RV|camper|motorhome|motor home
+Duplex
+Houseboat
+Dorm|dormitory|dorm room
+Tiny house|tiny home
+Farmhouse|farm
+Ranch|ranch house|rancher
+Penthouse
+Studio|studio apartment|efficiency
+Treehouse|tree house
+Hut|grass hut
+Teepee|tipi|tepee
+Bungalow
+Loft
+Villa
+Palace
+Beach house
+Yurt
+Shack|shanty
+Chalet
+Lake house
+Nursing home|assisted living|retirement home
+Hotel|motel
+Barracks
+Cave
+Lodge
+Single-family home|single family
+Multifamily|triplex|fourplex|quadplex
+Estate|manor
+Split-level|split level
+Colonial
+Victorian
+Brownstone
+Cape Cod
+Basement apartment|in law suite|mother in law suite|granny flat|adu
+Boat|yacht|sailboat
+Van|van life
+Hostel
+Co-op|coop
+Boarding house|rooming house
+Fraternity house|frat house|sorority house
+Monastery|convent
+Lighthouse
+Bunker
+Shelter|homeless shelter
+Pueblo|adobe
+Wigwam|longhouse
+Hacienda
+Chateau
+A-frame|a frame
+Craftsman
+McMansion
+Barndominium
+Shipping container home|container home
+Shotgun house
+Hogan
+""", ['Name a kind of home or place people live in'], MIX)
+simple('transport', """
+Car
+Bus
+Train
+Airplane|plane|jet
+Boat
+Bicycle|bike
+Walking|walk|feet|on foot
+Motorcycle
+Subway|metro
+Taxi|cab
+Truck|pickup truck|pickup
+Helicopter
+Scooter|electric scooter
+Uber|lyft|rideshare
+Skateboard
+Horse|horseback
+Ship|cruise ship
+Ferry
+Van|minivan
+Trolley|tram|streetcar
+RV|camper
+Canoe
+Kayak
+Sailboat
+Hot air balloon
+Rollerblades|roller skates|skates
+Limo|limousine
+Golf cart
+Jet ski
+Rocket|spaceship|space shuttle
+Sled|sleigh
+Snowmobile
+Skis|skiing
+Tractor
+Segway
+ATV|four wheeler|quad
+Moped|vespa
+Submarine
+Blimp|zeppelin
+Carriage|horse and buggy|buggy|stagecoach
+Monorail
+Cable car|gondola
+Running|run|jogging
+Swimming|swim
+Wagon
+Wheelchair
+Stroller
+Unicycle
+Tricycle|trike
+E-bike|electric bike|ebike
+Hoverboard
+Semi|18 wheeler|tractor trailer|big rig
+Ambulance
+Elevator
+Escalator
+Raft
+Yacht
+Rowboat
+Dirt bike
+Snowboard
+Surfboard
+Paddleboard
+Rickshaw|pedicab
+Zip line|zipline
+Parachute
+Hang glider|glider
+Dog sled
+Camel
+Donkey|mule
+Elephant
+Tank
+Hovercraft
+Bullet train|high speed rail
+Chairlift|ski lift
+Pogo stick
+Jetpack
+Tuk-tuk|tuk tuk
+Airboat
+""", ['Name a way to get from place to place (a vehicle or other mode of transportation)'], MIX)
+simple('bridge', """
+Golden Gate Bridge|golden gate
+Brooklyn Bridge
+Hoover Dam
+Panama Canal
+London Bridge
+Tower Bridge
+Suez Canal
+Chesapeake Bay Bridge-Tunnel|chesapeake bay bridge tunnel|bay bridge tunnel|cbbt
+Erie Canal
+Channel Tunnel|chunnel|eurotunnel
+Lincoln Tunnel
+Bay Bridge|chesapeake bay bridge|san francisco oakland bay bridge
+Holland Tunnel
+George Washington Bridge|gw bridge|gwb
+Hampton Roads Bridge-Tunnel|hampton roads bridge tunnel|hrbt
+Manhattan Bridge
+Sydney Harbour Bridge|sydney harbor bridge
+Grand Canal|venice canals|canals of venice
+Verrazzano-Narrows Bridge|verrazano|verrazzano
+Mackinac Bridge|mackinac
+Three Gorges Dam
+Seven Mile Bridge
+Rialto Bridge|rialto
+Key Bridge|francis scott key bridge
+Tappan Zee Bridge|tappan zee
+Bridge of Sighs
+Ponte Vecchio
+Big Dig|ted williams tunnel
+Baltimore Harbor Tunnel|harbor tunnel|fort mchenry tunnel
+Queensboro Bridge|59th street bridge|queensboro
+Williamsburg Bridge
+Sunshine Skyway Bridge|sunshine skyway
+New River Gorge Bridge|new river gorge
+Tacoma Narrows Bridge|tacoma narrows|galloping gertie
+Edmund Pettus Bridge|selma bridge|pettus
+Lake Pontchartrain Causeway|pontchartrain causeway|causeway
+Monitor-Merrimac Bridge-Tunnel|monitor merrimac
+Woodrow Wilson Bridge|wilson bridge
+Arlington Memorial Bridge|memorial bridge
+Grand Coulee Dam|grand coulee
+Aswan Dam|aswan
+Glen Canyon Dam|glen canyon
+Benjamin Franklin Bridge|ben franklin bridge
+Delaware Memorial Bridge
+Triborough Bridge|rfk bridge|triborough
+Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
+Midtown Tunnel|queens midtown tunnel
+Ravenel Bridge|arthur ravenel|cooper river bridge
+Ambassador Bridge
+Rainbow Bridge
+Zakim Bridge|zakim
+Coronado Bridge
+Royal Gorge Bridge|royal gorge
+Bridge on the River Kwai|river kwai
+C&O Canal|chesapeake and ohio canal
+Dismal Swamp Canal|dismal swamp
+Nickel Bridge|boulevard bridge
+Huguenot Bridge
+Chain Bridge
+Millennium Bridge
+Westminster Bridge
+Charles Bridge
+Pont Neuf
+Millau Viaduct|millau
+Bosphorus Bridge
+Confederation Bridge
+Eisenhower Tunnel
+Gotthard Tunnel|gotthard base tunnel
+Mont Blanc Tunnel
+Walt Whitman Bridge
+Throgs Neck Bridge|throgs neck
+Whitestone Bridge
+Bixby Bridge|bixby creek bridge
+Roebling Bridge|roebling
+Shasta Dam
+Oroville Dam
+Itaipu Dam|itaipu
+Forth Bridge|firth of forth
+Stari Most|mostar bridge
+Akashi Kaikyo Bridge|akashi
+Oresund Bridge|oresund
+Kiel Canal
+Corinth Canal
+""", ['Name a famous bridge, tunnel, dam or canal'], MIX)
+simple('popstar', """
+Taylor Swift
+Beyoncé|beyonce
+Michael Jackson
+Britney Spears|britney
+Justin Bieber|bieber
+Lady Gaga|gaga
+Ariana Grande|ariana
+Rihanna
+Madonna
+Katy Perry
+Justin Timberlake|timberlake
+Bruno Mars
+Ed Sheeran
+Adele
+Harry Styles
+Billie Eilish
+Dua Lipa
+Olivia Rodrigo
+Sabrina Carpenter
+Miley Cyrus|miley|hannah montana
+Selena Gomez
+Mariah Carey|mariah
+Whitney Houston|whitney
+Prince
+Christina Aguilera|christina|xtina
+The Weeknd|weeknd
+Shakira
+Jennifer Lopez|j lo|jlo
+Pink|p!nk
+Kelly Clarkson
+Elton John
+Usher
+Janet Jackson|janet
+Cher
+Demi Lovato
+Shawn Mendes
+Elvis Presley|elvis
+Sam Smith
+Lizzo
+Kesha|ke$ha
+Avril Lavigne
+Gwen Stefani
+Celine Dion|celine
+Chappell Roan
+Doja Cat
+SZA
+Nick Jonas
+Camila Cabello
+Halsey
+Lorde
+Sia
+Charlie Puth
+Jason Derulo
+Chris Brown
+Ne-Yo|neyo
+Meghan Trainor
+Ricky Martin
+Enrique Iglesias|enrique
+Alicia Keys
+John Legend
+Stevie Wonder
+Billy Joel
+Lionel Richie
+Benson Boone
+Tate McRae
+Lana Del Rey
+Carly Rae Jepsen
+Ellie Goulding
+Charli XCX|charli
+Gracie Abrams
+Zayn|zayn malik
+Niall Horan
+Lewis Capaldi
+Teddy Swims
+George Michael
+Phil Collins
+David Bowie
+Tina Turner
+Paula Abdul
+Cyndi Lauper
+Diana Ross
+Donna Summer
+Barbra Streisand
+Olivia Newton-John
+John Mayer
+Jason Mraz
+Michael Bublé|buble
+Josh Groban
+Nelly Furtado
+Fergie
+Jessica Simpson
+Mandy Moore
+Hilary Duff
+Ashlee Simpson
+Aaliyah
+Brandy
+Monica
+Ciara
+Ashanti
+Toni Braxton
+Mary J. Blige
+Alanis Morissette
+Sheryl Crow
+Sara Bareilles
+Colbie Caillat
+Jewel
+Sarah McLachlan
+Vanessa Carlton
+Michelle Branch
+Natasha Bedingfield
+Leona Lewis
+Jordin Sparks
+Jesse McCartney
+Aaron Carter
+Khalid
+Troye Sivan
+Conan Gray
+Liam Payne
+Louis Tomlinson
+Rita Ora
+Jessie J
+Bebe Rexha
+Ava Max
+Zara Larsson
+Tori Kelly
+JoJo
+Madison Beer
+Addison Rae
+Reneé Rapp|renee rapp
+Normani
+Rosalía|rosalia
+Kylie Minogue
+Robbie Williams
+Robyn
+Natalie Imbruglia
+""", ['Name a solo pop star (not a rapper, a band or a country act)'], POP)
+simple('qb', """
+Tom Brady|brady
+Patrick Mahomes|mahomes
+Peyton Manning
+Aaron Rodgers|rodgers
+Josh Allen
+Lamar Jackson
+Joe Montana|montana
+Brett Favre|favre
+Drew Brees|brees
+Eli Manning
+Joe Burrow|burrow
+Jalen Hurts|hurts
+Dak Prescott|dak
+Russell Wilson
+Dan Marino|marino
+John Elway|elway
+Ben Roethlisberger|roethlisberger|big ben
+Michael Vick|vick
+Jayden Daniels
+Troy Aikman|aikman
+Cam Newton
+Tim Tebow|tebow
+Colin Kaepernick|kaepernick
+Justin Herbert|herbert
+Baker Mayfield|baker
+Matthew Stafford|stafford
+Kirk Cousins|cousins
+Tony Romo|romo
+Steve Young
+Joe Namath|namath|broadway joe
+Terry Bradshaw|bradshaw
+Brock Purdy|purdy
+Tua Tagovailoa|tua
+Trevor Lawrence
+Philip Rivers|rivers
+C.J. Stroud|cj stroud|stroud
+Caleb Williams
+Jared Goff|goff
+Kyler Murray
+Deshaun Watson
+Matt Ryan
+Robert Griffin III|rg3|rgiii|robert griffin
+Andrew Luck|luck
+Carson Wentz|wentz
+Donovan McNabb|mcnabb
+Kurt Warner|warner
+Johnny Manziel|manziel|johnny football
+Jordan Love
+Bo Nix
+Drake Maye
+Sam Darnold|darnold
+Daniel Jones
+Geno Smith
+Justin Fields
+Derek Carr
+Jimmy Garoppolo|garoppolo|jimmy g
+Joe Flacco|flacco
+Nick Foles|foles
+Alex Smith
+Jay Cutler|cutler
+Ryan Fitzpatrick|fitzpatrick|fitzmagic
+Mark Sanchez|sanchez
+Jameis Winston|jameis
+Marcus Mariota|mariota
+Carson Palmer
+Johnny Unitas|unitas
+Bart Starr|starr
+Roger Staubach|staubach
+Jim Kelly
+Warren Moon
+Joe Theismann|theismann
+Doug Williams
+Fran Tarkenton|tarkenton
+Dan Fouts|fouts
+Steve McNair|mcnair
+Drew Bledsoe|bledsoe
+Randall Cunningham
+Boomer Esiason|esiason|boomer
+Phil Simms|simms
+Mark Rypien|rypien
+Taylor Heinicke|heinicke
+Tyrod Taylor
+Sam Howell
+Mac Jones
+Zach Wilson
+Trey Lance
+Bryce Young
+Anthony Richardson
+Michael Penix Jr.|penix|michael penix
+J.J. McCarthy|jj mccarthy
+Cam Ward
+Shedeur Sanders|shedeur
+Jaxson Dart
+Will Levis
+Kenny Pickett
+Gardner Minshew|minshew
+Teddy Bridgewater
+Ryan Tannehill|tannehill
+Andy Dalton|dalton
+Matt Hasselbeck|hasselbeck
+Vince Young
+Doug Flutie|flutie
+Jim McMahon|mcmahon
+Ken Stabler|stabler
+Sonny Jurgensen|jurgensen
+Archie Manning
+Bob Griese|griese
+Len Dawson
+Bernie Kosar|kosar
+Vinny Testaverde|testaverde
+Daunte Culpepper|culpepper
+Jake Delhomme|delhomme
+Chad Pennington
+Matt Schaub
+Brad Johnson
+Trent Dilfer|dilfer
+Rich Gannon
+Jeff Garcia
+Jake Plummer|plummer
+Mark Brunell|brunell
+Kerry Collins
+Jeff George
+Ryan Leaf
+JaMarcus Russell
+Tim Couch
+Blake Bortles|bortles
+Mitch Trubisky|trubisky
+Dwayne Haskins|haskins
+Josh Rosen
+Case Keenum
+Jason Campbell
+Rex Grossman
+Kyle Orton
+Matt Cassel
+Jim Plunkett|plunkett
+Billy Kilmer|kilmer
+George Blanda|blanda
+Y.A. Tittle|ya tittle|tittle
+Otto Graham
+Sammy Baugh|baugh
+""", ['Name an NFL quarterback (past or present)'], SP)
+simple('olympian', """
+Michael Phelps|phelps
+Simone Biles|biles
+Usain Bolt|bolt
+Katie Ledecky|ledecky
+Shaun White
+Jesse Owens
+Carl Lewis
+Michael Jordan
+LeBron James|lebron
+Gabby Douglas
+Caitlyn Jenner|bruce jenner
+Mary Lou Retton
+Suni Lee|sunisa lee
+Aly Raisman
+Kerri Strug|strug
+Nadia Comaneci|nadia
+Ryan Lochte|lochte
+Lindsey Vonn|vonn
+Apolo Ohno|apolo anton ohno|ohno
+Michelle Kwan|kwan
+Tonya Harding
+Nancy Kerrigan
+Chloe Kim
+Mikaela Shiffrin|shiffrin
+Muhammad Ali|cassius clay
+Kobe Bryant|kobe
+Stephen Curry|steph curry
+Kevin Durant
+Serena Williams|serena
+Sha'Carri Richardson|shacarri
+Noah Lyles
+Allyson Felix
+Shawn Johnson
+Nastia Liukin
+Mark Spitz|spitz
+Florence Griffith Joyner|flo jo|flojo
+Jackie Joyner-Kersee|jackie joyner kersee
+Kristi Yamaguchi
+Tara Lipinski
+Dorothy Hamill
+Scott Hamilton
+Michael Johnson
+Mia Hamm
+Alex Morgan
+Megan Rapinoe
+Abby Wambach
+Simone Manuel
+Caeleb Dressel|dressel
+Missy Franklin
+Greg Louganis|louganis
+Jim Thorpe
+Wilma Rudolph
+Magic Johnson
+Larry Bird
+Charles Barkley
+Venus Williams|venus
+Nathan Chen
+Ilona Maher
+Stephen Nedoroscik|pommel horse guy
+Jordan Chiles
+McKayla Maroney
+Laurie Hernandez
+Dominique Dawes
+Shannon Miller
+Carly Patterson
+Jordyn Wieber
+Jade Carey
+Olga Korbut
+Dominique Moceanu
+Paul Hamm
+Sydney McLaughlin-Levrone|sydney mclaughlin
+Gabby Thomas
+Léon Marchand|leon marchand|marchand
+Summer McIntosh
+Ian Thorpe
+Dara Torres
+Natalie Coughlin
+Lilly King
+Misty May-Treanor|misty may
+Kerri Walsh Jennings|kerri walsh
+Carli Lloyd
+Hope Solo
+Bode Miller
+Picabo Street
+Johnny Weir
+Adam Rippon
+Evan Lysacek
+Sarah Hughes
+Sasha Cohen
+Eric Heiden
+Bonnie Blair
+Dan Jansen
+Mike Eruzione|eruzione
+Eddie the Eagle|eddie edwards
+Lolo Jones
+Gail Devers
+Edwin Moses
+Mo Farah
+Eliud Kipchoge|kipchoge
+Steve Prefontaine|prefontaine
+Mondo Duplantis|armand duplantis|duplantis
+Tom Daley
+Kurt Angle
+Rulon Gardner
+Jordan Burroughs
+Kyle Snyder
+Helen Maroulis
+Gable Steveson
+Cael Sanderson
+Sugar Ray Leonard
+George Foreman
+Oscar De La Hoya
+Sue Bird
+Diana Taurasi
+A'ja Wilson|aja wilson
+Lisa Leslie
+Carmelo Anthony
+Sidney Crosby|crosby
+Hilary Knight
+Jessie Diggins
+Red Gerard
+Jamie Anderson
+Lindsey Jacobellis
+Kelly Clark
+Gus Kenworthy
+Ted Ligety
+Jonny Moseley
+Shani Davis
+Yuzuru Hanyu
+Ashton Eaton
+Dan O'Brien|dan obrien
+""", ['Name a famous Olympic athlete (Summer or Winter Games)'], SP)
+simple('firstlady', """
+Michelle Obama|michelle
+Melania Trump|melania
+Jill Biden|jill
+Hillary Clinton|hillary
+Jackie Kennedy|jacqueline kennedy|jackie onassis|jackie o|jacqueline kennedy onassis
+Laura Bush|laura
+Barbara Bush|barbara
+Nancy Reagan|nancy
+Eleanor Roosevelt|eleanor
+Martha Washington|martha
+Mary Todd Lincoln|mary lincoln|mary todd
+Dolley Madison|dolly madison|dolley
+Abigail Adams|abigail
+Lady Bird Johnson|lady bird|claudia johnson
+Betty Ford|betty
+Rosalynn Carter|rosalynn|rosalyn carter
+Pat Nixon|pat
+Mamie Eisenhower|mamie
+Bess Truman|bess
+Edith Wilson
+Grace Coolidge|grace
+Lou Hoover|lou henry hoover
+Edith Roosevelt
+Florence Harding|florence
+Helen Taft|nellie taft
+Frances Cleveland|frances
+Julia Grant
+Ida McKinley|ida
+Lucy Hayes|lemonade lucy
+Louisa Adams|louisa
+Elizabeth Monroe
+Sarah Polk
+Ellen Wilson
+Caroline Harrison
+Lucretia Garfield
+Eliza Johnson
+Julia Tyler
+Harriet Lane
+Abigail Fillmore
+Jane Pierce
+Margaret Taylor
+Anna Harrison
+Letitia Tyler
+""", ['Name a First Lady of the United States'], MIX)
+simple('billionaire', """
+Elon Musk|musk|elon
+Jeff Bezos|bezos
+Bill Gates|gates
+Mark Zuckerberg|zuckerberg|zuck
+Warren Buffett|buffett|buffet|warren buffet
+Donald Trump|trump
+Oprah Winfrey|oprah
+Steve Jobs|jobs
+Jay-Z|jay z|shawn carter
+Mark Cuban|cuban
+Taylor Swift
+Michael Jordan
+Kim Kardashian
+Rihanna
+LeBron James|lebron
+Tiger Woods
+Michael Bloomberg|bloomberg
+Richard Branson|branson
+John D. Rockefeller|rockefeller
+Jerry Jones
+Kanye West|kanye|ye
+Larry Ellison|ellison
+Bernard Arnault|arnault
+Larry Page
+Sergey Brin|brin
+Steve Ballmer|ballmer
+George Soros|soros
+Sam Walton|walton|waltons|alice walton|jim walton|rob walton
+Charles Koch|koch|koch brothers|david koch
+Robert Kraft|kraft
+George Lucas
+Steven Spielberg
+Tyler Perry
+Magic Johnson
+J.K. Rowling|jk rowling
+Phil Knight
+Rupert Murdoch|murdoch
+Andrew Carnegie|carnegie
+Cornelius Vanderbilt|vanderbilt
+Henry Ford
+J.P. Morgan|jp morgan
+Howard Hughes
+Ted Turner
+Michael Dell|dell
+Jensen Huang|huang
+Sam Altman|altman
+Tim Cook
+Peter Thiel|thiel
+Jack Dorsey|dorsey
+Selena Gomez
+Sam Bankman-Fried|sbf|sam bankman fried
+MacKenzie Scott|mackenzie bezos
+Melinda French Gates|melinda gates
+Dan Snyder|daniel snyder
+Josh Harris
+Stan Kroenke|kroenke
+Charlie Munger|munger
+Carl Icahn|icahn
+Ken Griffin
+Ray Dalio|dalio
+Jamie Dimon|dimon
+Howard Schultz|schultz
+Ralph Lauren
+Giorgio Armani|armani
+Carlos Slim|slim
+Jack Ma
+Mukesh Ambani|ambani
+Amancio Ortega|ortega
+J. Paul Getty|getty
+Ross Perot|perot
+Paul Allen
+Sheldon Adelson|adelson|miriam adelson
+Steve Wynn
+Vince McMahon
+Evan Spiegel|spiegel
+Travis Kalanick
+Brian Chesky
+Reed Hastings
+Winklevoss twins|winklevoss
+Laurene Powell Jobs
+Sara Blakely
+Steve Cohen
+David Tepper|tepper
+Shahid Khan|shad khan
+Arthur Blank
+Ted Leonsis|leonsis
+Dan Gilbert
+Roman Abramovich|abramovich
+J.B. Pritzker|pritzker|jb pritzker
+David Geffen|geffen
+T. Boone Pickens|pickens
+Les Wexner|wexner
+""", ['Name a famous billionaire (real people, living or dead)'], MIX)
+simple('chris', """
+Chris Pratt
+Chris Hemsworth
+Chris Evans
+Chris Rock
+Chris Brown
+Chris Pine
+Christopher Columbus|columbus
+Chris Farley
+Chris Paul|cp3
+Chris Martin
+Chris Stapleton
+Christopher Nolan|chris nolan|nolan
+Christopher Walken|walken|chris walken
+Chris Christie
+Chris Tucker
+Christopher Robin
+Christopher Reeve|chris reeve|reeve
+Chris Cuomo
+Chris Harrison
+Chris Bosh
+Christopher Lloyd|chris lloyd
+Chris Hansen
+Chris Griffin
+Chris Traeger
+Chris Kattan
+Chris Meloni|christopher meloni|meloni
+Chris O'Donnell|chris odonnell
+Chris Noth
+Chris Berman
+Chris Webber
+Chris Cornell
+Chris Daughtry|daughtry
+Chris Kirkpatrick
+Cris Collinsworth|chris collinsworth
+Chris Kyle
+Chris Young
+Chris Lane
+Chris Jericho
+Chris Evert
+Chris Wallace
+Chris Matthews
+Chris Hayes
+Chris Sale
+Criss Angel|chris angel
+Christopher Plummer|chris plummer
+Christopher Lee|chris lee
+Christopher Moltisanti|chris moltisanti
+Christopher Mintz-Plasse|mclovin|christopher mintz plasse
+Notorious B.I.G. (Christopher Wallace)|christopher wallace|biggie|notorious big
+Chris Parnell
+Chris Hardwick
+Chris Redd
+Chris Messina
+Chris Cooper
+Chris Klein
+Chris Colfer
+Chris Elliott
+Chris Isaak
+Chris Tomlin
+Chris Janson
+Chris LeDoux|ledoux
+Chris Robinson
+Chris Carrabba
+Christopher Cross
+Christopher McDonald
+Christopher Guest
+Chris Gardner
+Chris McCandless
+Chris Hadfield
+Chris Long
+Chris Cooley
+Chris Johnson
+Chris Carter|cris carter
+Chris Godwin
+Chris Olave
+Chris Jones
+Chris Simms
+Chris Mullin
+Chris Andersen|birdman
+Chris Pronger
+Chris Chelios
+Chris Kreider
+Chris Davis
+Chris Carpenter
+Chris Archer
+Chris Taylor
+Chris Weidman
+Chris Froome
+Chris Kirk
+Chris Spielman
+Chris Weinke
+Chris Leak
+Chris Fowler
+Chris Russo|mad dog
+Chris Broussard
+Chris Soules
+Chris Sarandon
+Chris Redfield
+Chris Coons
+Chris Murphy
+Chris Sununu
+Chris Dodd
+Chris Van Hollen
+Christopher Hitchens
+Christopher Marlowe
+Christopher Wren
+Christopher Newport
+Saint Christopher|st christopher
+""", ['Name a famous person or character named Chris or Christopher'], POP)
+simple('kardashian', """
+Kim Kardashian|kim
+Khloé Kardashian|khloe|khloe kardashian
+Kourtney Kardashian|kourtney
+Kris Jenner|kris
+Kylie Jenner|kylie
+Kendall Jenner|kendall
+Caitlyn Jenner|caitlyn|bruce jenner|bruce
+Kanye West|kanye|ye
+Rob Kardashian|rob
+Travis Scott
+Travis Barker
+Scott Disick|scott|lord disick
+North West|north
+Tristan Thompson|tristan
+Lamar Odom|lamar
+Stormi|stormi webster
+Pete Davidson|pete
+Robert Kardashian Sr.|robert kardashian|robert
+Saint West|saint
+Chicago West|chicago
+Psalm West|psalm
+Mason Disick|mason
+Penelope Disick|penelope
+True Thompson|true
+Reign Disick|reign
+Blac Chyna|chyna|angela white
+Dream Kardashian|dream
+Tyga
+Kris Humphries|humphries
+Timothée Chalamet|timothee chalamet|chalamet
+Devin Booker
+Corey Gamble|corey
+Brody Jenner|brody
+Bad Bunny
+Brandon Jenner|brandon
+Aire Webster|aire|wolf webster
+Tatum Thompson|tatum
+Rocky Barker|rocky thirteen|rocky
+Ray J
+Reggie Bush
+Ben Simmons
+French Montana
+James Harden
+Burt Jenner|burt
+MJ (Mary Jo Campbell)|mj|mary jo|mary jo campbell
+Landon Barker|landon
+Alabama Barker|alabama
+Damon Thomas
+Younes Bendjima|younes
+""", ['Name a Kardashian or Jenner (partners, exes and kids count)'], POP)
+simple('explorer', """
+Christopher Columbus|columbus
+Neil Armstrong|armstrong
+Lewis and Clark|meriwether lewis|william clark|lewis|clark
+Marco Polo
+Ferdinand Magellan|magellan
+Buzz Aldrin|aldrin
+Amelia Earhart|earhart
+Ponce de León|ponce de leon|juan ponce de leon
+Sir Francis Drake|francis drake|drake
+Captain James Cook|captain cook|james cook|cook
+Hernán Cortés|cortes|hernando cortez|cortez
+Leif Erikson|leif ericson|leif eriksson
+Sacagawea|sacajawea
+John Glenn|glenn
+Sally Ride
+Vasco da Gama|da gama
+Amerigo Vespucci|vespucci
+Captain John Smith|john smith
+Henry Hudson|hudson
+Daniel Boone|boone
+Francisco Pizarro|pizarro
+Hernando de Soto|de soto|desoto
+Jacques Cousteau|cousteau
+Ernest Shackleton|shackleton
+Edmund Hillary|sir edmund hillary|hillary
+Yuri Gagarin|gagarin
+Sir Walter Raleigh|walter raleigh|raleigh
+Charles Lindbergh|lindbergh
+Roald Amundsen|amundsen
+Jacques Cartier|cartier
+Samuel de Champlain|champlain
+Vasco Núñez de Balboa|balboa
+Francisco Coronado|coronado
+Alan Shepard|shepard
+Jim Lovell|lovell
+Christa McAuliffe|mcauliffe
+Davy Crockett|crockett
+Michael Collins
+Mae Jemison|jemison
+Robert Peary|peary
+David Livingstone|livingstone|dr livingstone
+Zebulon Pike|pike
+John Cabot|cabot
+Erik the Red|eric the red
+Chris Hadfield|hadfield
+Scott Kelly
+Mark Kelly
+Sunita Williams|suni williams
+Gus Grissom|grissom
+Gene Cernan|cernan
+Kit Carson
+Tenzing Norgay|tenzing
+Robert Falcon Scott|captain scott|scott of the antarctic
+Richard Byrd|admiral byrd|byrd
+Matthew Henson|henson
+George Mallory|mallory
+Henry Morton Stanley|stanley
+La Salle|robert de la salle|sieur de la salle
+Marquette and Joliet|jacques marquette|louis joliet|marquette|joliet
+John C. Frémont|fremont|john fremont
+Jim Bridger|bridger
+Christopher Newport|newport
+Giovanni da Verrazzano|verrazzano|verrazano
+Henry the Navigator|prince henry the navigator
+Bartolomeu Dias|dias|bartholomew diaz
+Ibn Battuta
+Zheng He
+Vitus Bering|bering
+George Vancouver|vancouver
+Abel Tasman|tasman
+Thor Heyerdahl|heyerdahl
+Robert Ballard|ballard
+Alexander von Humboldt|humboldt
+Cabeza de Vaca|alvar nunez cabeza de vaca
+Juan Rodríguez Cabrillo|cabrillo
+Valentina Tereshkova|tereshkova
+Guion Bluford|bluford
+Eileen Collins
+Peggy Whitson
+Butch Wilmore
+""", ['Name a famous real-life explorer or astronaut'], MIX)
+simple('golfer', """
+Tiger Woods|tiger
+Phil Mickelson|mickelson|lefty
+Rory McIlroy|rory|mcilroy
+Jack Nicklaus|nicklaus|golden bear
+Arnold Palmer|palmer|arnie
+Scottie Scheffler|scheffler
+Jordan Spieth|spieth
+Bryson DeChambeau|dechambeau|bryson
+John Daly|daly
+Brooks Koepka|koepka
+Dustin Johnson
+Bubba Watson|bubba
+Rickie Fowler|fowler
+Justin Thomas
+Jon Rahm|rahm
+Greg Norman|norman|the shark
+Sergio Garcia|sergio
+Ben Hogan|hogan
+Gary Player
+Sam Snead|snead
+Lee Trevino|trevino
+Tom Watson
+Ernie Els|els
+Vijay Singh|vijay
+Fred Couples|couples
+Payne Stewart
+Annika Sörenstam|annika sorenstam|annika
+Michelle Wie|wie|michelle wie west
+Nelly Korda|korda
+Xander Schauffele|schauffele|xander
+Collin Morikawa|morikawa
+Patrick Reed
+Justin Rose
+Adam Scott
+Jason Day
+Bobby Jones
+Seve Ballesteros|seve|ballesteros
+Nick Faldo|faldo
+Hideki Matsuyama|matsuyama|hideki
+Viktor Hovland|hovland
+Tommy Fleetwood|fleetwood
+Cameron Smith|cam smith
+Max Homa|homa
+Tony Finau|finau
+Patrick Cantlay|cantlay
+Shane Lowry|lowry
+Matt Kuchar|kuchar
+Zach Johnson
+Jim Furyk|furyk
+Davis Love III|davis love
+David Duval|duval
+Lexi Thompson
+Nancy Lopez
+Paige Spiranac|spiranac
+Ludvig Åberg|aberg|ludvig aberg
+Keegan Bradley
+Wyndham Clark
+Brian Harman
+Will Zalatoris|zalatoris
+Webb Simpson
+Lucas Glover
+Stewart Cink|cink
+Padraig Harrington|harrington
+Lee Westwood|westwood
+Ian Poulter|poulter
+Henrik Stenson|stenson
+Louis Oosthuizen|oosthuizen
+Martin Kaymer|kaymer
+Colin Montgomerie|monty|montgomerie
+Bernhard Langer|langer
+Darren Clarke
+Retief Goosen|goosen
+Angel Cabrera|cabrera
+Mike Weir|weir
+Curtis Strange|strange
+Lanny Wadkins|wadkins
+Tom Kite|kite
+Ben Crenshaw|crenshaw
+Hale Irwin
+Raymond Floyd|ray floyd
+Johnny Miller
+Craig Stadler|the walrus|stadler
+Fuzzy Zoeller|fuzzy
+Chi Chi Rodriguez|chi chi
+Byron Nelson
+Walter Hagen|hagen
+Gene Sarazen|sarazen
+Babe Didrikson Zaharias|babe zaharias|babe didrikson
+Lydia Ko
+Lorena Ochoa|ochoa
+Se Ri Pak
+Inbee Park
+Karrie Webb
+Paula Creamer
+Natalie Gulbis
+Brooke Henderson
+Rose Zhang
+Charley Hull
+Cameron Young
+Tom Kim
+Min Woo Lee
+José María Olazábal|olazabal|jose maria olazabal
+Old Tom Morris|tom morris
+Harry Vardon|vardon
+Francis Ouimet|ouimet
+""", ['Name a famous golfer (men or women, any era)'], SP)

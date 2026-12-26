@@ -1659,6 +1659,12 @@ PROMOTE = {
  'tvchannel': (0.6, ['Adult Swim', 'Nick at Nite', 'HSN', 'CMT']),
  'talkhost': (0.6, ['Katie Couric', 'Carson Daly', 'Meredith Vieira']),
  'landform': (0.5, ['Rainforest']),
+ 'sitcom': (0.45, ['Futurama', 'American Dad!', 'Rick and Morty', 'Hannah Montana', "That's So Raven", 'Lizzie McGuire', 'The Suite Life of Zack & Cody', 'Wizards of Waverly Place', 'Even Stevens', 'Only Murders in the Building', 'Girls', 'Atlanta', 'Insecure', 'Broad City', 'The Cleveland Show']),
+ 'otc': (0.5, ['Preparation H', 'Gold Bond', 'Maalox', 'Mylanta', 'Aquaphor']),
+ 'stadium': (0.5, ['RFK Stadium']),
+ 'netflix': (0.5, ['The Watcher', 'Beckham', 'Harry & Meghan', 'Queen Charlotte', 'Purple Hearts', 'The Social Dilemma']),
+ 'disneysong': (0.5, ['Hawaiian Roller Coaster Ride', 'I2I', 'Stand Out', 'Life Is a Highway', 'Try Everything']),
+ 'animated': (0.45, ['KPop Demon Hunters', 'Paw Patrol: The Movie', 'Curious George']),
 }
 DROP = {'royal': ['King Arthur'], 'cleaning': ['Tide Pods']}
 _simple_raw = simple
@@ -1686,6 +1692,8 @@ def simple(ds, text, prompts, cat, *a, **k):
 exec(open('extra_topics6.py').read())
 exec(open('extra_topics7.py').read())
 exec(open('extra_topics8.py').read())
+for _f in 'abcd':
+    exec(open('extra_topics10%s.py' % _f).read())
 simple = _simple_raw
 exec(open('extra_topics9.py').read())
 exec(open('extra_topics5.py').read())

@@ -61,6 +61,34 @@ for (const m of ['r', 'c']) {
   const first = E.round(m, 1, 0), again = E.round(m, 1, daysPerCycle);
   ok(first.cycle === 0 && again.cycle === 1, 'cycle counter');
 }
+// a subject comes back only after every other block has had its day
+for (const m of ['r', 'c']) {
+  const K = D.perDay[m], blocks = D.lanes[m][0].length / K, lastDay = {};
+  for (let day = 0; day < 60; day++) for (let n = 1; n <= K; n++) E.round(m, n, day).slots.forEach(s => {
+    if (lastDay[s] !== undefined && lastDay[s] !== day) ok(day - lastDay[s] >= blocks, `subject back after ${day - lastDay[s]} days, want ${blocks} (${m} day ${day})`);
+    lastDay[s] = day;
+  });
+}
+// growing the bank later: a block that joins on day 5 plays that day, changes nothing before it, and nothing repeats on consecutive days
+{
+  const m = 'r', K = D.perDay[m], blocks = D.lanes[m][0].length / K;
+  if (blocks >= 3) {
+    const small = Object.assign({}, D, { lanes: { r: D.lanes.r.map(l => l.slice(0, (blocks - 1) * K)), c: D.lanes.c } });
+    const late = Object.assign({}, D, { born: { r: Array.from({ length: blocks }, (_, b) => (b === blocks - 1 ? blocks + 2 : b)) } });
+    const Es = G.create(small), El = G.create(late), debut = blocks + 2;
+    let prev = new Set();
+    for (let day = 0; day < 40; day++) {
+      const today = new Set();
+      for (let n = 1; n <= K; n++) {
+        const r = El.round(m, n, day);
+        if (day < debut) ok(JSON.stringify(r.prompts.map(p => p.q)) === JSON.stringify(Es.round(m, n, day).prompts.map(p => p.q)), 'a later block changed day ' + day);
+        if (day === debut) ok(r.block === blocks - 1 && r.cycle === 0, 'new block did not play on its first day');
+        r.slots.forEach(s => { ok(!prev.has(s), 'subject on consecutive days after the bank grew (day ' + day + ')'); today.add(s); });
+      }
+      prev = today;
+    }
+  }
+}
 // day 0 is dealt exactly as written
 ['r', 'c'].forEach(m => { for (let n = 1; n <= D.perDay[m]; n++) { const want = D.lanes[m].map(l => D.prompts[l[n - 1][0]].q).sort(), got = E.round(m, n, 0).prompts.map(p => p.q).sort(); ok(JSON.stringify(want) === JSON.stringify(got), 'day 0 round ' + n); } });
 // spelling leniency a player would notice

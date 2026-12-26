@@ -26,42 +26,58 @@ RARE_LANES = [
  ['Name a character from Game of Thrones', 'Name a character from Stranger Things', 'Name a character from Seinfeld', 'Name a character from Parks and Recreation',
   'Name a DC Comics hero', 'Name a famous horror movie villain or monster', 'Name a mythical creature', 'Name a Looney Tunes character', 'Name a character from the Shrek movies',
   'Name a character from The Office (US)', 'Name a character from Friends', 'Name a character from Harry Potter', 'Name a character from The Simpsons', 'Name a Star Wars character',
-  'Name a character from SpongeBob SquarePants', 'Name a member of the Fellowship of the Ring', 'Name a Disney princess (Elsa and Anna count)', 'Name a Greek god or goddess (Titans count)'],
+  'Name a character from SpongeBob SquarePants', 'Name a member of the Fellowship of the Ring', 'Name a Disney princess (Elsa and Anna count)', 'Name a Greek god or goddess (Titans count)',
+  # day 3 (appended; rows above stay as they are)
+  'Name a Marvel hero (movies and comics both count)', 'Name a character from The Muppets or Sesame Street', 'Name a Disney or Pixar villain', 'Name a famous dog from a movie, TV show, cartoon or book', 'Name a character from Breaking Bad or Better Call Saul', 'Name a character from the Toy Story movies', "Name one of Snow White's seven dwarfs or one of Santa's reindeer", 'Name a famous fictional robot, android or talking computer', 'Name a character from The Hunger Games (books or movies, the prequel counts)'],
  # food and drink
  ['Name a kind of cookie', 'Name a Mexican food', 'Name a Thanksgiving food', 'Name a coffee drink', 'Name a dish from a Chinese takeout menu', 'Name a kind of nut', 'Name a cocktail',
   'Name a kind of bread', 'Name a cut of beef or steak',
-  'Name a fruit', 'Name a type of cheese', 'Name a type of pasta', 'Name a vegetable', 'Name a pizza topping', 'Name a kind of sandwich', 'Name an ice cream flavor', 'Name an herb or spice', 'Name a kind of soup'],
+  'Name a fruit', 'Name a type of cheese', 'Name a type of pasta', 'Name a vegetable', 'Name a pizza topping', 'Name a kind of sandwich', 'Name an ice cream flavor', 'Name an herb or spice', 'Name a kind of soup',
+  # day 3 (appended; rows above stay as they are)
+  'Name a breakfast food', 'Name a type of wine (a grape or a style)', "Name a food you'd find at a backyard cookout or barbecue", 'Name a dessert', 'Name something on the menu at a sushi or Japanese restaurant', 'Name a potato dish or a way potatoes are served', 'Name a condiment or sauce', 'Name a Southern or soul food dish', 'Name a kind of sausage, deli meat or cured meat'],
  # places and travel
  ['Name a river', 'Name an island', 'Name a famous lake', 'Name a currency (the money used in some country)', 'Name an ocean or a sea', 'Name a desert',
   'Name a borough or neighborhood in New York City', 'Name a famous street or road (real or fictional)', 'Name a theme park or amusement park',
   'Name a Canadian province or territory', 'Name a major airport (the name, city or code)', 'Name a landform (a natural feature like a valley)', 'Name a ski resort',
-  'Name a national capital city in Europe', 'Name a city or town in Virginia', 'Name a US national park', 'Name a language', 'Name an airline'],
+  'Name a national capital city in Europe', 'Name a city or town in Virginia', 'Name a US national park', 'Name a language', 'Name an airline',
+  # day 3 (appended; rows above stay as they are)
+  'Name a US state capital', 'Name a Las Vegas hotel or casino (past or present)', 'Name a way to get from place to place (a vehicle or other mode of transportation)', 'Name a beach town on the US East Coast (Maine to the Florida Keys)', 'Name a city or town in Italy', "Name a business or public place found in almost any American town", 'Name a landmark, monument or museum in or right around Washington, DC', 'Name a kind of home or place people live in', 'Name a famous bridge, tunnel, dam or canal'],
  # famous people
  ['Name a rapper', 'Name a country music artist', 'Name a rock band', 'Name a famous composer', 'Name a famous painter', 'Name a pro wrestler (WWE, WCW or AEW)',
   'Name a TV talk show host (daytime or late night)', 'Name a Saturday Night Live cast member (past or present)', 'Name a famous scientist or inventor',
   'Name an actor who has played James Bond or Batman in a movie', 'Name a famous comedian', 'Name a celebrity chef or TV cook', 'Name a famous author or poet', 'Name a famous tennis player',
-  'Name a famous boxer or MMA fighter', 'Name a member of the British royal family (past or present)', 'Name a famous movie director', 'Name a member of NSYNC or the Backstreet Boys'],
+  'Name a famous boxer or MMA fighter', 'Name a member of the British royal family (past or present)', 'Name a famous movie director', 'Name a member of NSYNC or the Backstreet Boys',
+  # day 3 (appended; rows above stay as they are)
+  'Name a solo pop star (not a rapper, a band or a country act)', 'Name an NFL quarterback (past or present)', 'Name a First Lady of the United States', 'Name a famous billionaire (real people, living or dead)', 'Name a famous Olympic athlete (Summer or Winter Games)', 'Name a famous person or character named Chris or Christopher', 'Name a Kardashian or Jenner (partners, exes and kids count)', 'Name a famous real-life explorer or astronaut', 'Name a famous golfer (men or women, any era)'],
  # sports, games and play
  ['Name a position on a football team', 'Name a sport in the Winter Olympics', 'Name a toy or gadget that was big in the 1990s', 'Name a character from the Super Mario games',
   'Name one of the original 151 Pokemon', 'Name an exercise you would do at the gym (strength or bodyweight)', 'Name a martial art or combat sport',
   "Name a playground game or kids' party game", 'Name a party game or drinking game for adults',
   'Name a ride or game at a carnival or county fair', 'Name a golf term (a shot, a score, a club or part of the course)', 'Name a college football bowl game', 'Name a type of pitch in baseball',
-  'Name an NBA team', 'Name a school in the ACC', 'Name a poker hand', 'Name a suspect, weapon or room from the board game Clue', 'Name a dance or dance style'],
+  'Name an NBA team', 'Name a school in the ACC', 'Name a poker hand', 'Name a suspect, weapon or room from the board game Clue', 'Name a dance or dance style',
+  # day 3 (appended; rows above stay as they are)
+  'Name a board game', 'Name a famous stadium, arena, ballpark or racetrack', 'Name a video game or video game series', 'Name a piece of sports equipment or gear', 'Name a card game', 'Name a major sporting event or championship (like the World Series)', 'Name a college sports team nickname (what the teams are called, not the school)', 'Name a sport or game played with a ball', 'Name a water sport or something fun to do on or in the water'],
  # titles: movies, shows, books, songs
  ['Name a movie starring Tom Hanks (voice roles count)', 'Name a reality TV show', 'Name a TV game show', 'Name a Broadway musical', 'Name a picture book for young kids',
   'Name a novel or play that gets assigned in school (no Shakespeare)', 'Name a song by the Beatles', 'Name a podcast', 'Name a sports movie',
   'Name a nursery rhyme or song for little kids', 'Name a newspaper comic strip', 'Name a TV show for toddlers and preschoolers', 'Name a ride or attraction at a Disney park', 'Name a romantic comedy',
-  'Name a Pixar movie', 'Name a play by Shakespeare', 'Name a Christmas movie', 'Name a Nickelodeon show from the 1990s or 2000s'],
+  'Name a Pixar movie', 'Name a play by Shakespeare', 'Name a Christmas movie', 'Name a Nickelodeon show from the 1990s or 2000s',
+  # day 3 (appended; rows above stay as they are)
+  'Name a Netflix original series or movie', 'Name a Christmas song or carol', 'Name a movie that won Best Picture at the Oscars (1972 or later, plus a few classics)', 'Name a song from a Disney or Pixar movie', 'Name a famous book series (for kids, teens or adults)', 'Name a movie starring Adam Sandler', 'Name a movie franchise (a series with at least two films)', 'Name a TV sitcom (any era, cartoons count)', 'Name an animated movie that is NOT from Disney or Pixar'],
  # brands and things you buy
  ['Name a grocery store chain', 'Name a store or stand you would find in a shopping mall', 'Name a brand of chips or crunchy snacks', 'Name a magazine', 'Name a TV channel or network',
   'Name a product made by Apple', 'Name a car model (the model, not the brand)', 'Name a brand of beer', 'Name a sportswear or athletic shoe brand',
   'Name a hotel chain or hotel brand', 'Name a makeup, skincare or grooming brand', 'Name a brand of cleaning or laundry product', 'Name a luxury or designer brand', 'Name an insurance company',
-  'Name a candy or candy bar', 'Name a fast food chain', 'Name a soda', 'Name a breakfast cereal'],
+  'Name a candy or candy bar', 'Name a fast food chain', 'Name a soda', 'Name a breakfast cereal',
+  # day 3 (appended; rows above stay as they are)
+  'Name a car brand', 'Name a brand mascot or advertising character', 'Name a brand of liquor (whiskey, vodka, rum, tequila, gin and the rest)', 'Name a social media app or site', 'Name a sit-down chain restaurant (the kind with a server)', 'Name a bank, credit card company or payment app', 'Name a gas station or convenience store chain', 'Name an over-the-counter medicine or drugstore remedy brand', 'Name an electronics or computer brand'],
  # nature and everyday things
  ['Name a piece of furniture', 'Name a font', 'Name a school supply', 'Name a type of weather', 'Name a breed or type of cat', 'Name a programming language',
   'Name a US federal agency, department or military branch', 'Name a kitchen utensil or hand tool (nothing you plug in)', 'Name an item of clothing',
   'Name a bird', 'Name an insect', 'Name an animal that lives in the ocean', 'Name a dinosaur (famous prehistoric reptiles count)', 'Name a gemstone', 'Name a color', 'Name a flower',
-  'Name a kind of tree', "Name something you'd find in a toolbox"],
+  'Name a kind of tree', "Name something you'd find in a toolbox",
+  # day 3 (appended; rows above stay as they are)
+  'Name a room or space in a house', 'Name a bone in the human body', 'Name a hairstyle or haircut', 'Name a kind of doctor or other health care specialist', 'Name a reptile or amphibian', 'Name a punctuation mark or keyboard symbol (not a letter or a number)', 'Name something you buy or need for a new baby (gear and supplies, not food)', 'Name a slang word for money', 'Name a kitchen appliance'],
 ]
 _RM = 'Name a major US city about %s miles from Richmond, Virginia, in a straight line (closest wins)'
 _C30 = 'Name one of the 30 biggest US cities with a population closest to %s (city limits, 2020 Census)'

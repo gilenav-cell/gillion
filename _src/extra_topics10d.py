@@ -1,0 +1,1172 @@
+# Batch 10d: third day of Rare topics (brands, everyday things).
+simple('sitdown', """
+Applebee's|applebees
+Olive Garden
+Chili's|chilis
+Outback Steakhouse|outback
+Red Lobster
+The Cheesecake Factory|cheesecake factory
+Texas Roadhouse
+IHOP
+Denny's|dennys
+Cracker Barrel
+Waffle House
+TGI Fridays|fridays|tgi fridays
+Buffalo Wild Wings|bdubs|b dubs|bww
+Red Robin
+LongHorn Steakhouse|longhorn
+Hooters
+P.F. Chang's|pf changs
+Ruth's Chris|ruths chris
+Golden Corral
+Ruby Tuesday
+Benihana
+Bonefish Grill|bonefish
+Carrabba's|carrabbas
+Dave & Buster's|dave and busters
+Hard Rock Cafe
+Rainforest Cafe
+Chuck E. Cheese|chuck e cheese
+Bob Evans
+Maggiano's|maggianos
+BJ's|bjs|bjs brewhouse
+Yard House
+The Capital Grille|capital grille
+California Pizza Kitchen|cpk
+Mellow Mushroom
+First Watch
+Perkins
+Shoney's|shoneys
+Friendly's|friendlys
+Steak 'n Shake|steak n shake|steak and shake
+Johnny Rockets
+O'Charley's|ocharleys
+Cheddar's|cheddars
+Morton's|mortons
+Fleming's|flemings
+Fogo de Chão|fogo de chao|fogo
+The Melting Pot|melting pot
+Macaroni Grill|romanos macaroni grill
+Bahama Breeze
+Seasons 52
+Logan's Roadhouse|logans
+Famous Dave's|famous daves
+Uno Pizzeria|unos|uno|pizzeria uno
+Joe's Crab Shack|joes crab shack
+Bubba Gump|bubba gump shrimp
+Margaritaville
+Buca di Beppo|buca
+Twin Peaks
+Miller's Ale House|millers ale house|ale house
+Glory Days Grill|glory days
+Silver Diner
+Plaza Azteca
+Big Boy|bobs big boy|frischs
+Sizzler
+Bennigan's|bennigans
+Tony Roma's|tony romas
+Chuy's|chuys
+On the Border
+Uncle Julio's|uncle julios
+Cooper's Hawk|coopers hawk
+Firebirds
+J. Alexander's|j alexanders
+Houston's|hillstone|houstons
+Nobu
+Del Frisco's|del friscos
+Texas de Brazil
+Kona Grill
+Bar Louie
+Smokey Bones
+Village Inn
+Huddle House
+Marie Callender's|marie callenders
+Eddie V's|eddie vs
+STK
+Saltgrass
+Old Chicago
+The Old Spaghetti Factory|old spaghetti factory
+Bertucci's|bertuccis
+Brio|bravo
+North Italia
+True Food Kitchen
+Founding Farmers
+Clyde's|clydes
+Ted's Montana Grill|teds montana grill
+Legal Sea Foods
+McCormick & Schmick's|mccormick and schmicks
+The Palm
+Smith & Wollensky|smith and wollensky
+Chart House
+Pappadeaux
+Rock Bottom
+Gordon Biersch
+Tilted Kilt
+World of Beer
+Metro Diner
+Another Broken Egg
+Ponderosa
+Chi-Chi's|chi chis
+Black Angus
+Claim Jumper
+Red Hot & Blue|red hot and blue
+""", ['Name a sit-down chain restaurant (the kind with a server)'], FOOD)
+simple('bank', """
+Bank of America|bofa
+Chase|jpmorgan chase|jp morgan|jpmorgan
+Wells Fargo
+Capital One
+Visa
+Mastercard
+American Express|amex
+Citibank|citi|citigroup
+Discover
+Truist|suntrust|bb&t|bbt
+PNC
+TD Bank|td
+PayPal
+Venmo
+US Bank
+Navy Federal|navy federal credit union
+USAA
+Goldman Sachs|goldman
+Morgan Stanley
+Charles Schwab|schwab
+Fidelity
+Cash App
+Zelle
+Ally
+Regions
+Fifth Third
+Citizens
+M&T|m and t
+Wachovia
+Vanguard
+Merrill Lynch|merrill
+Robinhood
+HSBC
+Barclays
+Santander
+KeyBank|key bank
+Huntington
+Chime
+SoFi
+Synchrony
+E*Trade|etrade
+Edward Jones
+Atlantic Union|union bank
+Virginia Credit Union|vacu
+TowneBank|towne bank
+First Citizens
+PenFed|pentagon federal
+Western Union
+Lehman Brothers|lehman
+Washington Mutual|wamu
+Bear Stearns
+Silicon Valley Bank|svb
+First Republic
+BlackRock
+Affirm|klarna|afterpay
+Stripe
+Square
+Deutsche Bank
+UBS
+Credit Suisse
+BMO
+RBC|royal bank of canada
+Scotiabank
+MoneyGram
+Marcus
+Comerica
+First Horizon
+TIAA
+BNY Mellon|bank of new york
+State Street
+Northern Trust
+Zions
+""", ['Name a bank, credit card company or payment app'], MIX)
+simple('electronics', """
+Apple
+Samsung
+Sony
+Microsoft
+Dell
+HP|hewlett packard
+LG
+Google
+Nintendo
+Bose
+Panasonic
+Lenovo
+Beats|beats by dre
+Amazon|kindle|echo
+Canon
+Nikon
+JBL
+Intel
+Toshiba
+Motorola
+Nokia
+BlackBerry
+GoPro
+Fitbit
+Garmin
+Asus
+Acer
+Vizio
+Philips
+Sharp
+TCL
+IBM
+Nvidia
+AMD
+Logitech
+Roku
+Sonos
+Ring
+Kodak
+Polaroid
+RCA
+Atari
+Sega
+Compaq
+Gateway
+Fujifilm|fuji
+Hisense
+Huawei
+Xiaomi
+OnePlus
+Razer
+Alienware
+Meta|oculus|meta quest
+Nest
+Sennheiser
+Skullcandy
+Pioneer
+Kenwood
+Texas Instruments|ti
+Casio
+Brother
+Epson
+Xerox
+Western Digital
+Seagate
+SanDisk
+Cisco
+Netgear
+Linksys
+Belkin
+Anker
+Zenith
+Magnavox
+Sanyo
+JVC
+Olympus
+Leica
+DJI
+Yamaha
+Harman Kardon
+Bang & Olufsen|bang and olufsen
+Marshall
+Klipsch
+Denon
+Onkyo
+Audio-Technica|audio technica
+Shure
+Insignia
+Corsair
+MSI
+Qualcomm
+Lexmark
+TP-Link|tp link
+Wyze
+Jabra
+Turtle Beach
+Palm
+HTC
+TomTom
+Alpine
+Pebble
+Tile
+""", ['Name an electronics or computer brand'], MIX)
+simple('otc', """
+Tylenol
+Advil
+Benadryl
+NyQuil|dayquil
+Tums
+Pepto-Bismol|pepto|pepto bismol
+Motrin
+Aleve
+Claritin
+Zyrtec
+Mucinex
+Robitussin
+Sudafed
+Excedrin
+Bayer|bayer aspirin
+Neosporin
+Band-Aid|band aid|bandaid
+Vicks|vicks vaporub|vaporub
+Halls
+Alka-Seltzer|alka seltzer
+Imodium
+Allegra
+Flonase
+Dramamine
+Icy Hot
+Theraflu
+Emergen-C|emergen c
+Pepcid
+Prilosec
+Nexium
+Miralax
+Midol
+Bengay
+Biofreeze
+Ricola
+Zicam
+Airborne
+Rolaids
+Zantac
+Metamucil
+Dulcolax
+Ex-Lax|ex lax
+Gas-X|gas x
+Lactaid
+Visine
+Orajel
+Abreva
+Cortizone|cortizone 10|hydrocortisone
+Voltaren
+Unisom
+ZzzQuil|zzzquil
+Delsym
+Chloraseptic
+Cepacol
+Coricidin
+Tiger Balm
+Salonpas
+Aspercreme
+Lotrimin
+Tinactin
+Monistat
+Rogaine
+Nicorette
+Pedialyte
+Beano
+Pamprin
+Systane
+Afrin
+Nasacort
+Xyzal
+Children's Tylenol|childrens tylenol
+Centrum
+One A Day
+Flintstones vitamins|flintstones
+Nature Made
+Preparation H
+Kaopectate
+Mylanta
+Maalox
+Anbesol
+Ecotrin
+Bufferin
+Goody's|goodys powder|bc powder
+Primatene
+Compound W
+Gold Bond
+Desitin
+Aquaphor
+""", ['Name an over-the-counter medicine or drugstore remedy brand'], MIX)
+simple('gas', """
+Shell
+Exxon|exxonmobil|mobil
+BP
+Wawa
+Sheetz
+7-Eleven|7 11|seven eleven|711
+Chevron
+Sunoco
+Speedway
+Citgo
+Texaco
+Marathon
+Valero
+Circle K
+Costco
+Buc-ee's|bucees|buc ees
+Royal Farms
+QuikTrip|qt|quik trip
+RaceTrac|racetrack|raceway
+Pilot|flying j|pilot flying j
+Love's|loves
+Gulf
+Phillips 66|conoco
+Casey's|caseys
+Murphy USA|murphy
+Kwik Trip
+Cumberland Farms
+Hess
+Amoco
+ARCO|ampm
+76|union 76
+Sinclair
+Kum & Go|kum and go
+Getty
+Turkey Hill
+GetGo
+Kroger
+Maverik
+Stewart's|stewarts
+Rutter's|rutters
+Thorntons
+Holiday
+Stripes
+TA|travelcenters of america|petro
+Mapco
+Kangaroo
+Fas Mart|fasmart
+Uppy's|uppys
+Dash In
+High's|highs
+Parker's|parkers
+Stuckey's|stuckeys
+Crown
+Liberty
+Lukoil
+Clark
+Irving
+Esso
+Petro-Canada|petro canada
+""", ['Name a gas station or convenience store chain'], MIX)
+simple('mascot', """
+Tony the Tiger|tony
+Ronald McDonald
+Geico Gecko|gecko|the gecko
+Mr. Clean
+Pillsbury Doughboy|doughboy|poppin fresh
+Flo|flo from progressive
+Kool-Aid Man|kool aid man
+Energizer Bunny
+Colonel Sanders|the colonel|kfc colonel
+Mr. Peanut
+Michelin Man|bibendum
+Jake from State Farm|jake
+Aflac Duck|aflac
+Chester Cheetah|chester
+Toucan Sam
+Lucky the Leprechaun|lucky|lucky charms leprechaun
+Cap'n Crunch|captain crunch|capn crunch
+Snap, Crackle and Pop|snap crackle pop|snap crackle and pop
+Trix Rabbit|trix
+The Burger King|burger king|the king
+Wendy
+Jolly Green Giant|green giant
+Keebler Elves|keebler elf|ernie keebler
+M&M's characters|m&ms|red and yellow|m and ms
+Mayhem|allstate mayhem
+Mr. Monopoly|rich uncle pennybags|monopoly man
+Chick-fil-A cows|chick fil a cows|eat mor chikin cows
+Jack|jack in the box
+Smokey Bear|smokey the bear
+Hamburglar
+Grimace
+Charmin Bears
+Taco Bell Chihuahua|gidget
+Mr. Pringles|pringles man|julius pringles
+Quaker Oats man|quaker
+Mrs. Butterworth|mrs butterworth
+Chef Boyardee
+Count Chocula
+Budweiser Clydesdales|clydesdales
+The Most Interesting Man in the World|most interesting man|dos equis guy
+Old Spice Guy|old spice man
+Captain Morgan
+Brawny Man
+Morton Salt Girl
+Gerber Baby
+Little Caesar
+Papa John
+The Noid|noid
+Sonny the Cuckoo Bird|sonny|cocoa puffs bird
+Dig'em Frog|digem|dig em
+Sugar Bear
+Buzz the Bee|honey nut cheerios bee
+Franken Berry|frankenberry
+Boo Berry
+Nesquik Bunny|quik bunny
+Charlie the Tuna
+Scrubbing Bubbles
+Snuggle Bear|snuggle
+Elsie the Cow|elsie
+Chiquita Banana|miss chiquita
+Sun-Maid Girl|sun maid girl
+Vlasic Stork
+Mr. Mucus
+LiMu Emu|limu emu and doug|doug
+Geico Caveman|caveman|cavemen
+Maxwell the Pig|geico pig
+Travelocity Gnome|roaming gnome
+Spuds MacKenzie
+Budweiser Frogs|bud weis er frogs
+Joe Camel
+Marlboro Man
+McGruff the Crime Dog|mcgruff
+Punchy|hawaiian punch guy
+Mr. Owl|tootsie pop owl
+California Raisins
+Chuck E. Cheese
+Big Boy
+Duracell Bunny
+Aunt Jemima
+Uncle Ben
+Betty Crocker
+Twinkie the Kid
+Mikey|life cereal mikey
+The General
+Coca-Cola polar bears|polar bears|coke polar bears
+Geoffrey the Giraffe|geoffrey|toys r us giraffe
+Duke|bushs beans dog
+Kia hamsters
+Pets.com sock puppet|sock puppet
+E*Trade baby|etrade baby
+Dr. Rick
+Lily from AT&T|lily
+Verizon guy|can you hear me now guy
+Mr. Whipple
+Juan Valdez
+Bazooka Joe
+Sailor Jack|cracker jack sailor
+Hamburger Helper hand|helping hand|lefty
+Cheesasaurus Rex
+Speedy Alka-Seltzer|speedy
+Reddy Kilowatt
+Nipper|rca dog
+Mr. Six|six flags guy
+Erin Esurance
+""", ['Name a brand mascot or advertising character'], MIX)
+simple('liquor', """
+Jack Daniel's|jack daniels|jack
+Tito's|titos
+Grey Goose
+Smirnoff
+Captain Morgan
+Bacardi
+Jose Cuervo|cuervo
+Patrón|patron
+Jameson
+Jim Beam
+Absolut
+Crown Royal|crown
+Fireball
+Hennessy|henny
+Johnnie Walker|johnny walker
+Maker's Mark|makers mark
+Don Julio
+Casamigos
+Jägermeister|jagermeister|jager
+Malibu
+Baileys|baileys irish cream
+Kahlúa|kahlua
+Tanqueray
+Bombay Sapphire|bombay
+Bulleit
+Woodford Reserve|woodford
+Ketel One
+Svedka
+Cîroc|ciroc
+1800|1800 tequila
+Wild Turkey
+Evan Williams
+Buffalo Trace
+Southern Comfort|soco
+Seagram's|seagrams
+Hendrick's|hendricks
+Belvedere
+New Amsterdam
+Skyy
+Stoli|stolichnaya
+Burnett's|burnetts
+Aristocrat
+Kraken|the kraken
+Sailor Jerry
+Knob Creek
+Four Roses
+Basil Hayden|basil haydens
+Pappy Van Winkle|pappy
+Espolòn|espolon
+Hornitos
+Teremana
+Clase Azul
+Dewar's|dewars
+Chivas Regal|chivas
+Glenlivet|the glenlivet
+Glenfiddich
+Macallan|the macallan
+Rémy Martin|remy martin|remy
+Courvoisier
+Grand Marnier
+Cointreau
+Aperol
+Campari
+Canadian Club
+Tullamore Dew
+Bushmills
+Disaronno|amaretto
+Rumple Minze
+Goldschläger|goldschlager
+Everclear
+Hpnotiq|hypnotiq
+RumChata|rum chata
+Skrewball|screwball
+Pinnacle
+Deep Eddy
+Beefeater
+Gordon's|gordons
+Aviation
+Angel's Envy|angels envy
+Elijah Craig
+Old Forester
+Blanton's|blantons
+Eagle Rare
+Weller
+High West
+WhistlePig|whistle pig
+Suntory|hibiki|yamazaki
+Lagavulin
+Laphroaig
+Herradura
+Admiral Nelson|admiral nelsons
+Mount Gay
+Appleton Estate|appleton
+Havana Club
+Midori
+Chambord
+St-Germain|st germain
+Old Crow
+Old Grand-Dad|old grand dad
+Popov
+Malört|malort
+""", ['Name a brand of liquor (whiskey, vodka, rum, tequila, gin and the rest)'], FOOD)
+simple('bone', """
+Femur|thigh bone|thighbone
+Skull|cranium
+Ribs|rib|rib cage
+Spine|vertebrae|backbone|vertebra|spinal column|cervical vertebrae|lumbar vertebrae|thoracic vertebrae
+Tibia|shin bone|shinbone|shin
+Fibula
+Humerus
+Pelvis|hip bone|hip|hips
+Clavicle|collarbone|collar bone
+Patella|kneecap|knee cap
+Radius
+Ulna
+Scapula|shoulder blade
+Sternum|breastbone|breast bone
+Mandible|jawbone|jaw|jaw bone
+Phalanges|finger bones|toe bones|phalanx|fingers|toes
+Coccyx|tailbone|tail bone
+Carpals|wrist bones|carpal
+Metacarpals|metacarpal|hand bones
+Tarsals|tarsal
+Metatarsals|metatarsal|foot bones
+Sacrum
+Stapes|stirrup
+Hyoid
+Calcaneus|heel bone|heel
+Talus|ankle bone
+Scaphoid
+Maxilla|upper jaw
+Malleus|hammer
+Incus|anvil
+Ilium
+Ischium
+Pubis|pubic bone
+Atlas
+Axis
+Zygomatic|cheekbone|cheek bone
+Temporal bone|temporal
+Frontal bone|frontal|forehead
+Parietal bone|parietal
+Occipital bone|occipital
+Nasal bone|nose bone
+Sphenoid
+Ethmoid
+Xiphoid process|xiphoid
+Navicular
+Cuboid
+Cuneiform|cuneiforms
+Lunate
+Hamate
+Capitate
+Pisiform
+Triquetrum
+Trapezium
+Trapezoid
+Vomer
+Lacrimal bone|lacrimal
+Palatine bone|palatine
+Sesamoid|sesamoid bones
+""", ['Name a bone in the human body'], SCI)
+simple('room', """
+Kitchen
+Bedroom
+Bathroom
+Living room
+Dining room
+Garage
+Basement
+Attic
+Laundry room
+Office|home office|study
+Closet|walk in closet
+Family room|den
+Pantry
+Hallway|hall
+Porch|front porch|screened porch
+Guest room|guest bedroom
+Master bedroom|primary bedroom|master suite|primary suite|master
+Nursery
+Playroom
+Mudroom
+Foyer|entryway|entry
+Deck
+Patio
+Sunroom|florida room
+Half bath|powder room
+Rec room|bonus room|game room
+Home gym|gym
+Home theater|media room|theater
+Library
+Balcony
+Wine cellar
+Crawl space
+Breakfast nook|nook
+Loft
+Utility room|mechanical room|furnace room
+Workshop
+Shed
+Great room
+Man cave
+Cellar|root cellar
+Stairs|stairwell|staircase|landing
+Parlor
+Butler's pantry|butlers pantry
+Linen closet
+Storage room
+Craft room|sewing room
+Carport
+Sauna
+In-law suite|in law suite
+Conservatory
+Vestibule
+She shed
+Safe room|panic room
+""", ['Name a room or space in a house'], MIX)
+simple('doctor', """
+Dentist
+Pediatrician
+Surgeon
+Cardiologist|heart doctor
+Dermatologist|skin doctor
+Family doctor|primary care|general practitioner|gp|pcp|primary care doctor
+OB-GYN|gynecologist|obstetrician|obgyn
+Eye doctor|optometrist
+Orthodontist
+Psychiatrist
+Chiropractor
+Physical therapist|pt|physical therapy
+Neurologist
+Oncologist|cancer doctor
+Radiologist
+Anesthesiologist
+Podiatrist|foot doctor
+Urologist
+Orthopedist|orthopedic surgeon|orthopedic|orthopaedic surgeon
+ENT|ear nose and throat|otolaryngologist
+Plastic surgeon
+Allergist
+Veterinarian|vet
+ER doctor|emergency room doctor|emergency physician|emergency medicine
+Psychologist|therapist
+Ophthalmologist
+Gastroenterologist|gi doctor
+Endocrinologist
+Neurosurgeon|brain surgeon
+Internist|internal medicine
+Pulmonologist|lung doctor
+Rheumatologist
+Nephrologist|kidney doctor
+Heart surgeon|cardiothoracic surgeon|cardiac surgeon
+Oral surgeon
+Hematologist
+Pathologist
+Nurse practitioner|np
+Physician assistant|pa
+Pharmacist
+Occupational therapist|ot|occupational therapy
+Speech therapist|speech language pathologist|slp|speech pathologist
+Midwife
+Dietitian|nutritionist
+Audiologist
+Sports medicine doctor|sports medicine
+Pain management doctor|pain management
+Infectious disease doctor|infectious disease
+Geriatrician
+Neonatologist
+Immunologist
+Periodontist
+Endodontist
+Proctologist|colorectal surgeon
+Vascular surgeon
+Trauma surgeon
+Hospitalist
+Urgent care doctor
+Osteopath|do
+Physiatrist
+Fertility doctor|reproductive endocrinologist|fertility specialist
+Sleep doctor|sleep medicine|sleep specialist
+Coroner|medical examiner
+Acupuncturist
+Naturopath
+Epidemiologist
+Toxicologist
+""", ['Name a kind of doctor or other health care specialist'], SCI)
+simple('reptile', """
+Snake
+Lizard
+Turtle
+Frog
+Alligator|gator
+Crocodile|croc
+Iguana
+Chameleon
+Gecko
+Toad
+Tortoise
+Komodo dragon
+Salamander
+Cobra|king cobra
+Python|ball python
+Rattlesnake|diamondback|rattler
+Boa constrictor|boa
+Anaconda
+Newt
+Bearded dragon
+Sea turtle
+Copperhead
+Viper
+Garter snake
+Snapping turtle
+Tree frog
+Bullfrog
+Box turtle
+Black mamba|mamba
+Gila monster
+Cottonmouth|water moccasin
+Monitor lizard|monitor
+Caiman
+Poison dart frog|dart frog
+Axolotl
+Skink
+Coral snake
+King snake|kingsnake
+Corn snake
+Rat snake|black snake
+Horned lizard|horny toad|horned toad
+Anole
+Galápagos tortoise|galapagos tortoise|giant tortoise
+Leatherback
+Loggerhead
+Painted turtle
+Red-eared slider|slider|red eared slider
+Terrapin
+Basilisk
+Frilled lizard|frilled dragon
+Sidewinder
+Adder
+Water snake
+Milk snake
+Hognose snake|hognose
+Black racer|racer
+Spring peeper
+Hellbender
+Mudpuppy
+Tuatara
+Gharial
+Taipan
+Bushmaster
+Glass frog
+Caecilian
+Slow worm
+""", ['Name a reptile or amphibian'], SCI)
+simple('hairstyle', """
+Ponytail|pony tail
+Braids|braid
+Bun|messy bun
+Bob
+Mullet
+Buzz cut|buzzcut
+Mohawk
+Fade
+Afro|fro
+Bangs|fringe
+Pixie cut|pixie
+Crew cut
+Pigtails
+Perm
+Dreadlocks|dreads|locs
+Cornrows
+Bald|shaved head|shaved
+Curls|curly
+Man bun
+French braid
+Layers|layered
+Updo
+Bowl cut
+Comb-over|comb over|combover
+Pompadour
+Beehive
+Undercut
+Top knot|topknot
+Highlights
+Shag
+Lob|long bob
+Flat top|flattop
+Spiky|spiked|spikes
+Slicked back|slick back
+Side part
+Middle part
+Frosted tips
+Waves|beach waves
+Blowout
+Box braids
+High and tight
+The Rachel|rachel
+Feathered|farrah fawcett
+Crimped
+Mop top
+Faux hawk|fohawk|fauxhawk
+Rat tail
+Taper
+Balayage
+Ombre
+Curtain bangs
+Space buns
+Half-up|half up half down|half up
+Extensions|weave
+Quiff
+Caesar cut|caesar
+Dutch braids
+Twists
+Bantu knots
+Chignon
+French twist
+Jheri curl|jerry curl
+Wolf cut
+Bedhead
+Fishtail braid|fishtail
+Edgar cut|edgar
+Broccoli cut|broccoli hair
+Bouffant
+Ducktail
+Pageboy
+Finger waves
+Liberty spikes
+Victory rolls
+Skullet
+""", ['Name a hairstyle or haircut'], MIX)
+simple('moneyslang', """
+Bucks|buck
+Cash
+Dough
+Bread
+Moolah|moola|mula
+Cheddar|chedda
+Benjamins|benjis|bennies
+Green|greenbacks|greenback
+Bands
+Stacks|stack
+Racks|rack
+Grand|g|gs
+Cheese
+Dinero
+Loot
+Bacon
+Paper
+Clams
+Coin|coins
+Bills
+Change|pocket change|chump change
+Cabbage
+Lettuce
+Guap|gwop
+Scratch
+Dead presidents
+Bank|bankroll|roll
+Bones
+Big ones
+Smackers|smackeroos
+K
+Wad
+C-note|c note
+Chips
+Pesos
+Funds
+Large
+Singles|ones
+Skrilla|scrilla
+Fetti
+Cream
+Bag|the bag
+Simoleons
+Quid
+Fiver|five spot
+Tenner
+Sawbuck
+Franklins|hundos
+Jacksons
+Hamiltons
+Ducats
+Shekels
+Commas
+Cake
+Kale
+Dub
+Yard
+Brick
+Stash
+Nest egg
+Tender|legal tender
+Lucre
+Doubloons
+Buckaroos
+Frogskins
+Spondulicks|spondulix
+Wampum
+Loonie|toonie
+Payola
+Blue faces|blue hundreds
+""", ['Name a slang word for money'], MIX)
+simple('punct', """
+Period|dot|full stop
+Comma
+Question mark
+Exclamation point|exclamation mark
+Apostrophe
+Quotation marks|quotes|quote|quotation mark
+Colon
+Semicolon|semi colon
+Hyphen|dash|minus sign|minus
+Parentheses|parenthesis
+At sign|at|at symbol
+Hashtag|pound sign|pound|number sign|octothorpe
+Dollar sign
+Percent sign|percent
+Ampersand|and sign
+Asterisk|star
+Plus sign|plus
+Equals sign|equal sign|equals
+Slash|forward slash
+Underscore
+Brackets|square brackets
+Backslash|back slash
+Tilde
+Ellipsis|dot dot dot
+Caret|carrot
+Braces|curly brackets|curly braces
+Less than sign|less than|greater than|angle brackets|greater than sign
+Em dash|en dash
+Pipe|vertical bar
+Bullet point|bullet
+Degree symbol|degree
+Cent sign|cent
+Copyright symbol|copyright
+Trademark symbol|trademark|registered
+Backtick|grave accent|grave
+Accent mark|accent|acute accent
+Division sign|divide|division
+Multiplication sign|times sign|times
+Euro sign|euro
+Umlaut|diaeresis
+Arrow|arrows
+Interrobang
+Pilcrow|paragraph mark|paragraph symbol
+Section sign
+Infinity sign|infinity
+""", ['Name a punctuation mark or keyboard symbol (not a letter or a number)'], MIX)
+simple('babygear', """
+Diapers|diaper
+Crib
+Stroller
+Car seat|carseat
+Bottle|bottles|baby bottle
+Pacifier|binky|paci
+Wipes|baby wipes
+Onesie|onesies|clothes|baby clothes
+High chair|highchair
+Blanket|baby blanket
+Bib|bibs
+Baby monitor|monitor
+Bassinet
+Changing table|changing pad
+Diaper bag
+Swaddle|swaddles|swaddle blanket
+Rattle
+Toys|toy
+Teether|teething ring|teething toy
+Breast pump|pump
+Burp cloth|burp rag|burp cloths
+Pack 'n Play|pack n play|playpen|play yard|pack and play
+Baby carrier|carrier|baby bjorn|wrap|sling
+Swing|baby swing
+Bouncer|bouncy seat
+Mobile
+Rocking chair|glider|rocker
+Sippy cup
+Baby bathtub|baby bath|bathtub|baby tub
+Stuffed animal|lovey|teddy bear
+Books|board books
+Diaper cream|diaper rash cream|desitin|butt paste
+Diaper pail|diaper genie
+Sound machine|white noise machine
+Night light|nightlight
+Thermometer
+Nasal aspirator|nose frida|nosefrida|snot sucker|bulb syringe
+Baby shampoo|baby wash|baby soap
+Baby lotion|baby oil|lotion
+Baby powder
+Sleep sack|sleepsack
+Socks|booties
+Hat|beanie
+Mittens
+Play mat|activity gym|tummy time mat
+Walker|baby walker
+Jumper|exersaucer|jumperoo|activity center
+Nursing pillow|boppy
+Baby gate|gate
+Outlet covers|baby proofing|childproofing
+Nail clippers
+Humidifier
+Bottle warmer
+Bottle sterilizer|sterilizer
+Bottle brush|drying rack
+Crib mattress|mattress
+Crib sheets|sheets
+Hooded towel|towel|washcloths
+Spoons|baby spoon|baby spoons|bowls
+Milk storage bags|milk bags|breast milk bags
+Nursing cover
+Dresser
+Hamper
+Snoo
+Owlet|owlet sock
+Baby lounger|dockatot|lounger
+Floor seat|bumbo
+Pacifier clip
+Baby book|memory book
+Car mirror
+Gas drops|gripe water
+Wagon
+""", ['Name something you buy or need for a new baby (gear and supplies, not food)'], MIX)

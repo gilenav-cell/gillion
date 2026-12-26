@@ -125,42 +125,54 @@
     }
 
     // ── The daily deck ──
-    // Each mode has 8 lanes of slots; a slot is one subject. A round takes one slot from each lane. A cycle plays every
-    // slot once, perDay rounds a day, so consecutive days never share a subject. Each new cycle reshuffles every lane
-    // (so the rounds are different mixes) and moves each slot on to its next question if it has more than one.
+    // Each mode has 8 lanes of slots; a slot is one subject. A round takes one slot from each lane. The lanes are cut into
+    // day-sized blocks of rows. A block is first played on the day it joined the bank (data.born, counted in days from
+    // the epoch; block b joins on day b unless told otherwise). After that the blocks take turns, the one played longest
+    // ago going next, so a subject comes back only after every other block has had its day, and adding a block later
+    // never changes what an earlier day dealt. Each time a block returns, every lane is shuffled inside it (so the
+    // rounds are new mixes) and each slot moves on to its next question if it has more than one.
     function rng(seed) {
       var a = seed >>> 0;
       return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
     }
     function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
-    var permCache = {};
-    function perm(mode, lane, cycle) {
-      var key = mode + lane + ':' + cycle;
+    var schedCache = {}, permCache = {};
+    function schedule(mode, day) {
+      var key = mode + ':' + day;
+      if (schedCache[key]) return schedCache[key];
+      var B = data.lanes[mode][0].length / data.perDay[mode], given = (data.born && data.born[mode]) || [], born = [], last = [], turns = [], b, d, pick = 0;
+      for (b = 0; b < B; b++) { born.push(typeof given[b] === 'number' ? given[b] : b); last.push(-1); turns.push(0); }
+      for (d = 0; d <= day; d++) {
+        pick = -1;
+        for (b = 0; b < B && pick < 0; b++) if (born[b] === d) pick = b;                              // a new block plays on its first day
+        if (pick < 0) for (b = 0; b < B; b++) if (born[b] < d && (pick < 0 || last[b] < last[pick])) pick = b;   // otherwise the one played longest ago
+        if (pick < 0) pick = 0;
+        if (d < day) { last[pick] = d; turns[pick]++; }
+      }
+      return (schedCache[key] = { block: pick, turn: turns[pick] });
+    }
+    function perm(mode, lane, block, turn) {
+      var key = mode + lane + ':' + block + ':' + turn;
       if (permCache[key]) return permCache[key];
-      var n = data.lanes[mode][lane].length, k = data.perDay[mode], p = [], i, t;
-      for (i = 0; i < n; i++) p.push(i);
-      if (cycle > 0) {
-        var r = rng(hash('gillion|' + mode + '|' + lane + '|' + cycle));
-        for (i = n - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); t = p[i]; p[i] = p[j]; p[j] = t; }
-        // the first day of this cycle must not reuse anything from the last day of the cycle before it
-        var bad = {}, swap = k;
-        perm(mode, lane, cycle - 1).slice(n - k).forEach(function (x) { bad[x] = 1; });
-        for (i = 0; i < k; i++) if (bad[p[i]]) { while (bad[p[swap]]) swap++; t = p[i]; p[i] = p[swap]; p[swap] = t; swap++; }
+      var k = data.perDay[mode], p = [], i, t;
+      for (i = 0; i < k; i++) p.push(i);
+      if (turn > 0) {
+        var r = rng(hash('gillion|' + mode + '|' + lane + '|' + block + '|' + turn));
+        for (i = k - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); t = p[i]; p[i] = p[j]; p[j] = t; }
       }
       return (permCache[key] = p);
     }
     function round(mode, number, day) {
-      var lanes = data.lanes[mode], n = lanes[0].length, k = data.perDay[mode];
+      var lanes = data.lanes[mode], k = data.perDay[mode];
       var d = Math.max(0, day | 0), j = Math.max(1, Math.min(k, number | 0)) - 1;
-      var g = d * k + j, cycle = Math.floor(g / n), row = g % n, picks = [], slots = [], i, t;
-      for (var c = 0; c < cycle - 1; c++) for (i = 0; i < lanes.length; i++) perm(mode, i, c);   // warm the cache in order (no deep recursion)
+      var s = schedule(mode, d), picks = [], slots = [], i, t;
       for (i = 0; i < lanes.length; i++) {
-        var si = perm(mode, i, cycle)[row], sl = lanes[i][si];
-        picks.push(data.prompts[sl[cycle % sl.length]]); slots.push(i + ':' + si);
+        var si = s.block * k + perm(mode, i, s.block, s.turn)[j], sl = lanes[i][si];
+        picks.push(data.prompts[sl[s.turn % sl.length]]); slots.push(i + ':' + si);
       }
-      var r = rng(hash('order|' + mode + '|' + g));
+      var r = rng(hash('order|' + mode + '|' + (d * k + j)));
       for (i = picks.length - 1; i > 0; i--) { var x = Math.floor(r() * (i + 1)); t = picks[i]; picks[i] = picks[x]; picks[x] = t; }
-      return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: cycle, repeat: false };
+      return { prompts: picks, count: k, id: d * 100 + j + 1, slots: slots, cycle: s.turn, block: s.block, repeat: false };
     }
 
     return { judge: judge, best: best, round: round, candidates: candidates };

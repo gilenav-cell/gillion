@@ -1,0 +1,1587 @@
+# Batch 10c: third day of Rare topics (sports and games, titles).
+simple('boardgame', """
+Monopoly
+Scrabble
+Chess
+Checkers|draughts
+Clue|cluedo
+Sorry!|sorry
+The Game of Life|life|game of life
+Candy Land|candyland
+Risk
+Trouble
+Connect Four|connect 4
+Battleship
+Operation
+Chutes and Ladders|snakes and ladders
+Trivial Pursuit
+Catan|settlers of catan
+Guess Who?|guess who
+Yahtzee
+Pictionary
+Mouse Trap|mousetrap
+Backgammon
+Cranium
+Ticket to Ride
+Stratego
+Hungry Hungry Hippos|hungry hippos
+Parcheesi|pachisi
+Chinese checkers
+Boggle
+Mancala
+Othello|reversi
+Rummikub
+Pandemic
+Ouija|ouija board
+Balderdash
+Sequence
+Blokus
+Axis & Allies|axis and allies
+Go
+Scene It?|scene it
+Mastermind
+Perfection
+Don't Break the Ice|dont break the ice
+Hi Ho! Cherry-O|hi ho cherry o
+Kerplunk
+Carcassonne
+Payday|pay day
+Aggravation
+Mall Madness
+Dream Phone
+Pretty Pretty Princess
+Don't Wake Daddy|dont wake daddy
+Crossfire
+Upwords
+Qwirkle
+Azul
+Wingspan
+Splendor
+7 Wonders|seven wonders
+King of Tokyo
+Betrayal at House on the Hill|betrayal
+Terraforming Mars
+Gloomhaven
+Agricola
+Ludo
+Diplomacy
+Acquire
+13 Dead End Drive
+Fireball Island
+HeroQuest
+Kingdomino
+Cascadia
+Root
+Scythe
+""", ['Name a board game'], SP)
+simple('stadium', """
+Madison Square Garden|msg|the garden
+Fenway Park|fenway
+Wrigley Field|wrigley
+Yankee Stadium
+Lambeau Field|lambeau
+Rose Bowl
+Superdome|caesars superdome|mercedes benz superdome
+AT&T Stadium|att stadium|cowboys stadium|jerry world
+Dodger Stadium
+Lane Stadium
+Daytona International Speedway|daytona
+Camden Yards|oriole park
+Soldier Field
+SoFi Stadium|sofi
+Arrowhead Stadium|arrowhead
+MetLife Stadium|metlife|giants stadium|meadowlands
+Staples Center|crypto com arena|crypto arena
+Wembley Stadium|wembley
+Churchill Downs
+Indianapolis Motor Speedway|indy|the brickyard|brickyard
+The Colosseum|colosseum|coliseum|la coliseum|los angeles memorial coliseum
+Michigan Stadium|the big house|big house
+Cameron Indoor Stadium|cameron indoor
+Scott Stadium
+FedExField|fedex field|northwest stadium|commanders field
+Nationals Park|nats park
+Gillette Stadium|gillette
+United Center
+TD Garden|boston garden
+Capital One Arena|verizon center|mci center
+Barclays Center|barclays
+Lincoln Financial Field|the linc
+M&T Bank Stadium|m and t bank stadium
+Astrodome
+Mercedes-Benz Stadium|georgia dome
+Allegiant Stadium
+Oracle Park|at&t park|pac bell park
+Candlestick Park|candlestick
+Citi Field|shea stadium
+PNC Park
+Coors Field
+Petco Park
+Busch Stadium
+Truist Park|turner field
+Citizens Bank Park
+Heinz Field|acrisure stadium|three rivers stadium
+Mile High Stadium|empower field at mile high|mile high
+Lucas Oil Stadium|lucas oil
+U.S. Bank Stadium|us bank stadium
+Hard Rock Stadium|joe robbie stadium
+Bank of America Stadium
+Raymond James Stadium
+Lumen Field|centurylink field
+Levi's Stadium|levis stadium
+Notre Dame Stadium
+Ohio Stadium|the horseshoe|the shoe
+Beaver Stadium
+Neyland Stadium|neyland
+Bryant-Denny Stadium|bryant denny
+Death Valley|tiger stadium|memorial stadium
+The Swamp|ben hill griffin stadium
+Dean Dome|dean smith center
+Rupp Arena
+Allen Fieldhouse|phog allen fieldhouse
+John Paul Jones Arena|jpj
+Siegel Center|stuart siegel center|the stu
+The Diamond|diamond
+Martinsville Speedway|martinsville
+Richmond Raceway
+Bristol Motor Speedway|bristol
+Talladega|talladega superspeedway
+Pimlico
+Belmont Park
+Old Trafford
+Camp Nou
+Santiago Bernabéu|bernabeu
+Anfield
+Maracanã|maracana
+Centre Court|wimbledon|all england club
+Arthur Ashe Stadium|arthur ashe|flushing meadows
+Chase Center|oracle arena
+The Forum|kia forum
+Wells Fargo Center|spectrum
+Rogers Centre|skydome
+Kauffman Stadium
+Tropicana Field|the trop
+Comiskey Park|guaranteed rate field|us cellular field
+Progressive Field|jacobs field|the jake
+Great American Ball Park
+Comerica Park
+Target Field|metrodome
+Minute Maid Park|daikin park|enron field
+Globe Life Field
+T-Mobile Park|safeco field
+Chase Field|bank one ballpark
+Angel Stadium
+American Family Field|miller park
+State Farm Stadium
+NRG Stadium|reliant stadium
+Nissan Stadium
+Highmark Stadium|ralph wilson stadium|rich stadium
+Paycor Stadium|paul brown stadium
+Ford Field|silverdome|pontiac silverdome
+Sanford Stadium
+Kyle Field
+Doak Campbell Stadium|doak
+Autzen Stadium|autzen
+Carrier Dome|jma wireless dome
+Hinkle Fieldhouse|hinkle
+The Palestra|palestra
+Pauley Pavilion
+T-Mobile Arena
+Ball Arena|pepsi center
+Little Caesars Arena|joe louis arena|palace of auburn hills
+Fiserv Forum|bradley center
+Kaseya Center|american airlines arena
+American Airlines Center
+Smoothie King Center
+Intuit Dome
+Climate Pledge Arena|key arena
+Bell Centre
+Scotiabank Arena|air canada centre
+Ebbets Field
+Polo Grounds
+RFK Stadium|rfk
+Veterans Stadium|the vet
+Kingdome
+Allianz Arena
+San Siro
+Stamford Bridge
+Emirates Stadium
+Melbourne Cricket Ground|mcg
+Bird's Nest|birds nest|beijing national stadium
+CarMax Park|carmax
+""", ['Name a famous stadium, arena, ballpark or racetrack'], SP)
+simple('sportsgear', """
+Ball|soccer ball|basketball|football|baseball|softball|volleyball
+Bat|baseball bat
+Helmet|batting helmet
+Glove|baseball glove|mitt|catchers mitt
+Racket|tennis racket|racquet
+Golf club|club|driver|putter|iron
+Hockey stick|stick|lacrosse stick
+Puck|hockey puck
+Net
+Goal|goalpost|goal posts
+Hoop|basket|basketball hoop|rim|backboard
+Cleats|spikes
+Shoulder pads|pads
+Skates|ice skates
+Mouthguard|mouth guard|mouthpiece
+Whistle
+Skis
+Jersey|uniform
+Shin guards
+Goggles
+Golf ball
+Tennis ball
+Tee|golf tee|kicking tee
+Boxing gloves|gloves
+Snowboard
+Surfboard
+Dumbbell|dumbbells|weights|barbell|kettlebell
+Jump rope
+Bowling ball
+Bowling pin|pins
+Bow and arrow|bow|arrow
+Darts|dart|dartboard
+Pool cue|cue|cue stick
+Frisbee|disc
+Paddle|ping pong paddle|pickleball paddle|oar
+Punching bag|heavy bag|speed bag
+Knee pads|elbow pads
+Face mask|catchers mask|goalie mask
+Base|bases|home plate
+Fishing rod|fishing pole|rod
+Mat|wrestling mat|yoga mat
+Skateboard
+Bike|bicycle
+Shuttlecock|birdie
+Javelin
+Discus
+Shot put
+Hurdle|hurdles
+Baton
+Pole|pole vault pole
+Balance beam|beam
+Trampoline
+Stopwatch
+Scoreboard
+Cones
+Flag|penalty flag|flags
+Batting gloves
+Cup|jockstrap|athletic cup
+Sweatband|headband|wristband
+Water bottle
+Swim cap
+Kickboard
+Saddle
+Chest protector
+Life jacket|life vest
+Kayak|canoe
+Roller skates|rollerblades
+Starting blocks
+Pommel horse|vault
+Rings|uneven bars|parallel bars
+Sled|bobsled|luge
+Curling stone|stone|broom
+Sword|foil|epee|sabre
+Gi|kimono|belt
+Headgear|ear guards
+Singlet
+Chalk
+Athletic tape|tape
+Resistance bands|bands
+Foam roller
+Treadmill
+Ski poles|poles
+Snorkel|fins|flippers|scuba tank
+Climbing rope|rope|harness|carabiner
+Gym bag|duffel bag
+Golf bag|golf cart
+Tackling dummy|blocking sled
+Pylon
+Chains|first down marker|down marker
+Pitching machine
+Rosin bag
+Parachute
+Zamboni
+""", ['Name a piece of sports equipment or gear'], SP)
+simple('sportevent', """
+Super Bowl
+World Series
+Olympics|summer olympics|winter olympics|olympic games
+World Cup|fifa world cup
+NBA Finals
+Stanley Cup|stanley cup final|stanley cup finals
+March Madness|ncaa tournament|final four|sweet sixteen|elite eight
+The Masters|masters
+Wimbledon
+Kentucky Derby
+Daytona 500
+Indy 500|indianapolis 500
+US Open
+Tour de France
+College Football Playoff|national championship|cfp|bcs championship
+Boston Marathon
+WrestleMania
+French Open|roland garros
+British Open|the open|open championship
+Australian Open
+PGA Championship
+Ryder Cup
+Champions League|uefa champions league
+Preakness|preakness stakes
+Belmont Stakes|belmont
+Triple Crown
+NFL Draft
+Pro Bowl
+All-Star Game|nba all star game|mlb all star game
+Home Run Derby
+Slam Dunk Contest|dunk contest
+Little League World Series
+Army-Navy Game|army navy
+College World Series
+X Games
+New York City Marathon|nyc marathon|new york marathon
+Monaco Grand Prix|monaco
+ACC Tournament|acc championship
+SEC Championship
+Formula 1 Grand Prix|f1|grand prix|formula 1
+Premier League|epl
+Euros|european championship|euro
+Women's World Cup|womens world cup
+Copa América|copa america
+Iditarod
+Paralympics
+Special Olympics
+MLS Cup
+WNBA Finals
+Frozen Four
+Winter Classic
+NBA Draft
+NFL Combine|combine
+NIT
+World Baseball Classic
+Rugby World Cup
+Cricket World Cup
+Royal Rumble
+SummerSlam
+Iron Bowl
+Ironman|ironman triathlon|kona
+World Series of Poker|wsop
+Davis Cup
+Presidents Cup
+The Players Championship|the players|players championship
+Tour Championship|fedex cup
+24 Hours of Le Mans|le mans
+Coca-Cola 600|coca cola 600
+FA Cup
+The Ashes|ashes
+Six Nations
+Breeders' Cup|breeders cup
+Grand National
+America's Cup|americas cup
+Solheim Cup
+CrossFit Games
+Chicago Marathon
+London Marathon
+Marine Corps Marathon
+Penn Relays
+Commonwealth Games
+National Finals Rodeo|rodeo|nfr|calgary stampede
+World's Strongest Man|worlds strongest man
+Dakar Rally|dakar
+Commonwealth Cup|commonwealth clash
+Monument Avenue 10K|monument ave 10k|ukrops 10k
+ADCC|adcc worlds
+Westminster Dog Show|westminster
+Nathan's Hot Dog Eating Contest|hot dog eating contest
+National Spelling Bee|spelling bee
+""", ['Name a major sporting event or championship (like the World Series)'], SP)
+simple('nickname', """
+Tigers
+Bulldogs|dawgs
+Wildcats
+Hokies|hokie
+Cavaliers|wahoos|hoos|cavs
+Tar Heels|tarheels
+Blue Devils
+Crimson Tide|tide
+Gators
+Buckeyes
+Wolverines
+Fighting Irish|irish
+Seminoles|noles
+Longhorns
+Hurricanes|canes
+Wolfpack|wolf pack
+Trojans
+Volunteers|vols
+Spartans
+Eagles|golden eagles
+Nittany Lions
+Sooners
+Aggies
+Razorbacks|hogs
+Gamecocks
+Cornhuskers|huskers
+Jayhawks
+Ducks
+Badgers
+Huskies
+Bruins
+Rams
+Spiders
+Dukes
+Monarchs
+Demon Deacons|deacons|deacs
+Yellow Jackets
+Cardinals|cards|cardinal
+Orange|orangemen
+Panthers
+Mountaineers
+Terrapins|terps
+Flames
+Tribe
+Patriots
+Hoosiers
+Boilermakers
+Hawkeyes
+Rebels|runnin rebels
+Bears|golden bears
+Cowboys|pokes
+Cougars
+Mustangs
+Broncos
+Knights
+Pirates
+Hoyas
+Fighting Illini|illini
+Golden Gophers|gophers
+Scarlet Knights
+Commodores
+Cyclones
+Red Raiders
+Horned Frogs
+Sun Devils
+Buffaloes|buffs
+Utes
+Beavers
+Bearcats
+Midshipmen|mids
+Black Knights
+Falcons
+Owls
+Bulls
+Zags
+Friars
+Musketeers
+Bluejays
+Shockers
+Keydets
+Highlanders
+Lancers
+Captains
+Thundering Herd|herd
+Blue Hens
+Chanticleers
+Green Wave
+Golden Hurricane
+Mean Green
+Roadrunners
+Miners
+Lobos
+Aztecs
+Rainbow Warriors|warriors
+Crimson
+Big Green
+Big Red
+Quakers
+Lions
+Retrievers
+Peacocks
+Catamounts
+Paladins
+Hilltoppers
+Racers
+Jaguars
+Ragin' Cajuns|ragin cajuns|cajuns
+Red Wolves
+Bobcats
+Golden Flashes
+Zips
+RedHawks
+Rockets
+Chippewas
+Minutemen
+Mocs|moccasins
+Blue Raiders
+49ers|forty niners
+Phoenix
+Fighting Camels|camels
+Seahawks
+Anteaters
+Banana Slugs
+Gauchos
+Waves
+Gaels
+Dons
+Vandals
+Grizzlies
+Bison
+Jackrabbits
+Coyotes
+Salukis
+Sycamores
+Redbirds
+Penguins
+Flyers
+Billikens
+Explorers
+Hawks
+Dragons
+Stags
+Red Storm|redmen
+Blue Demons
+Ramblers
+Braves
+Great Danes
+Seawolves
+Black Bears
+Terriers
+Crusaders
+Greyhounds
+Raiders
+Colonials|revolutionaries
+Lumberjacks
+Warhawks
+Hatters
+Ospreys
+Dolphins
+Governors
+Skyhawks
+Rattlers
+Hornets
+Leathernecks
+Fighting Hawks|fighting sioux
+""", ['Name a college sports team nickname (what the teams are called, not the school)'], SP)
+simple('watersport', """
+Swimming|swim
+Surfing
+Water skiing|waterskiing
+Fishing
+Kayaking|kayak
+Jet skiing|jet ski
+Sailing
+Snorkeling
+Scuba diving|scuba
+Tubing
+Canoeing|canoe
+Boating|pontoon
+Paddleboarding|paddle boarding|stand up paddleboarding|sup
+Water polo
+Diving|high dive|cliff diving
+Wakeboarding
+Rowing|crew
+White water rafting|rafting|whitewater rafting
+Parasailing
+Marco Polo
+Bodyboarding|boogie boarding
+Windsurfing
+Water slide|water park|slip n slide
+Cannonball|belly flop
+Kiteboarding|kitesurfing
+Synchronized swimming|artistic swimming
+Water aerobics
+Floating|lazy river|floaties
+Chicken fight|chicken
+Sharks and Minnows
+Water volleyball|pool volleyball
+Bodysurfing
+Wakesurfing
+Skimboarding
+Kneeboarding
+Crabbing
+Fly fishing
+Deep sea fishing|sport fishing
+Yachting
+Rope swing
+Banana boat
+Paddle boat|pedal boat
+Wave pool
+Whale watching
+Swimming with dolphins
+Free diving|freediving
+Spearfishing
+Dragon boat racing|dragon boat
+Water basketball
+Ice fishing
+Clamming
+Barefoot skiing|barefooting
+Hydrofoiling|foiling
+Flyboarding
+Log rolling
+Open water swimming
+Underwater hockey
+Surf fishing
+Noodling
+""", ['Name a water sport or something fun to do on or in the water'], SP)
+simple('netflix', """
+Stranger Things
+Squid Game
+Wednesday
+Bridgerton
+The Crown
+Ozark
+Orange Is the New Black|oitnb
+Tiger King
+House of Cards
+Love Is Blind
+Narcos
+The Queen's Gambit|queens gambit
+You
+Outer Banks|obx
+Black Mirror
+Cobra Kai
+Emily in Paris
+Money Heist|la casa de papel
+The Witcher|witcher
+13 Reasons Why|thirteen reasons why
+Bird Box
+Dahmer|monster the jeffrey dahmer story
+Selling Sunset
+Too Hot to Handle
+Queer Eye
+KPop Demon Hunters|k pop demon hunters
+Making a Murderer
+The Umbrella Academy|umbrella academy
+Never Have I Ever
+Sex Education
+Ginny & Georgia|ginny and georgia
+Virgin River
+Nobody Wants This
+Adolescence
+Baby Reindeer
+Beef
+The Night Agent|night agent
+The Diplomat
+Big Mouth
+BoJack Horseman|bojack
+Daredevil
+Mindhunter
+Unbreakable Kimmy Schmidt|kimmy schmidt
+Grace and Frankie
+Fuller House
+Dead to Me
+Maid
+Inventing Anna
+Sweet Magnolias
+The Last Dance|last dance
+Drive to Survive|formula 1 drive to survive
+Glass Onion|knives out 2
+Don't Look Up|dont look up
+The Irishman|irishman
+Red Notice
+Extraction
+The Kissing Booth|kissing booth
+To All the Boys I've Loved Before|to all the boys
+Enola Holmes
+Nailed It!|nailed it
+Is It Cake?|is it cake
+The Circle
+Floor Is Lava
+Love on the Spectrum
+The Ultimatum|ultimatum
+Chef's Table|chefs table
+Cheer
+Last Chance U
+Quarterback
+Full Swing
+One Piece
+Lupin
+Dark
+Elite
+Arcane
+Master of None
+Russian Doll
+Marriage Story
+Roma
+The Gray Man|gray man
+Leave the World Behind
+The Haunting of Hill House|haunting of hill house
+Midnight Mass
+The Sandman|sandman
+Shadow and Bone
+Sweet Tooth
+Heartstopper
+Atypical
+On My Block
+Santa Clarita Diet
+GLOW
+The Ranch
+The Kominsky Method|kominsky method
+I Think You Should Leave|itysl
+The Tinder Swindler|tinder swindler
+Don't F**k with Cats|dont f with cats|dont fuck with cats
+Wild Wild Country
+Fyre|fyre fraud
+American Vandal
+Monsters: The Lyle and Erik Menendez Story|monsters|menendez
+Griselda
+The Gentlemen|gentlemen
+3 Body Problem|three body problem
+The Lincoln Lawyer|lincoln lawyer
+The Perfect Couple|perfect couple
+Running Point
+A Man on the Inside|man on the inside
+Zero Day
+The Residence
+Carry-On|carry on
+Rebel Ridge
+Hit Man
+The Adam Project|adam project
+The Old Guard|old guard
+Always Be My Maybe
+Set It Up
+The Christmas Chronicles|christmas chronicles
+A Christmas Prince|christmas prince
+Klaus
+The Princess Switch|princess switch
+Blue Eye Samurai
+Love, Death & Robots|love death and robots
+Castlevania
+The Watcher|watcher
+Painkiller
+Fool Me Once
+American Primeval
+The Four Seasons|four seasons
+Untamed
+Sirens
+XO, Kitty|xo kitty
+My Life with the Walter Boys|walter boys
+Purple Hearts
+Queen Charlotte|queen charlotte a bridgerton story
+Beckham
+Harry & Meghan|harry and meghan
+The Social Dilemma|social dilemma
+My Octopus Teacher
+13th
+When They See Us
+Unbelievable
+Bloodline
+America's Sweethearts: Dallas Cowboys Cheerleaders|americas sweethearts|dallas cowboys cheerleaders
+Unsolved Mysteries
+Sense8
+The OA|oa
+Altered Carbon
+Lost in Space
+Locke & Key|locke and key
+Sex/Life|sex life
+Firefly Lane
+Bling Empire
+Indian Matchmaking
+Tidying Up with Marie Kondo|tidying up
+Our Planet
+Physical: 100|physical 100
+Alice in Borderland
+All of Us Are Dead
+The Glory
+Crash Landing on You
+All Quiet on the Western Front
+The Power of the Dog|power of the dog
+The Two Popes|two popes
+Society of the Snow
+Maestro
+Beasts of No Nation
+Rebel Moon
+Vikings: Valhalla|vikings valhalla
+The Fall of the House of Usher|fall of the house of usher
+Disenchantment
+F Is for Family
+""", ['Name a Netflix original series or movie'], POP)
+simple('xmassong', """
+Jingle Bells
+Silent Night
+All I Want for Christmas Is You|all i want for christmas
+Rudolph the Red-Nosed Reindeer|rudolph
+Frosty the Snowman|frosty
+Deck the Halls
+Santa Claus Is Comin' to Town|santa claus is coming to town
+White Christmas
+Joy to the World
+Feliz Navidad
+Jingle Bell Rock
+Rockin' Around the Christmas Tree|rocking around the christmas tree
+Last Christmas
+We Wish You a Merry Christmas
+The Twelve Days of Christmas|12 days of christmas|twelve days of christmas
+Let It Snow|let it snow let it snow let it snow
+O Holy Night|oh holy night
+Winter Wonderland|walking in a winter wonderland
+The Christmas Song|chestnuts roasting on an open fire|chestnuts roasting
+Have Yourself a Merry Little Christmas
+It's Beginning to Look a Lot Like Christmas|its beginning to look a lot like christmas
+The Little Drummer Boy|little drummer boy
+Away in a Manger
+O Come, All Ye Faithful|o come all ye faithful|oh come all ye faithful|adeste fideles
+Hark! The Herald Angels Sing|hark the herald angels sing
+The First Noel|first noel
+Santa Baby
+Baby, It's Cold Outside|baby its cold outside
+It's the Most Wonderful Time of the Year|most wonderful time of the year
+Sleigh Ride
+Silver Bells
+I'll Be Home for Christmas|ill be home for christmas
+Blue Christmas
+Holly Jolly Christmas|a holly jolly christmas|have a holly jolly christmas
+Here Comes Santa Claus
+Up on the Housetop|up on the rooftop
+O Christmas Tree|oh christmas tree|o tannenbaum
+You're a Mean One, Mr. Grinch|mr grinch|youre a mean one mr grinch
+Grandma Got Run Over by a Reindeer
+I Saw Mommy Kissing Santa Claus
+O Little Town of Bethlehem|oh little town of bethlehem
+Angels We Have Heard on High
+God Rest Ye Merry, Gentlemen|god rest ye merry gentlemen
+We Three Kings
+What Child Is This?|what child is this
+Do You Hear What I Hear?|do you hear what i hear
+Mary, Did You Know?|mary did you know
+Carol of the Bells
+All I Want for Christmas Is My Two Front Teeth|two front teeth
+Wonderful Christmastime
+Happy Xmas (War Is Over)|happy xmas|war is over|so this is christmas
+Do They Know It's Christmas?|do they know its christmas
+Christmas (Baby Please Come Home)|baby please come home
+The Chipmunk Song|christmas dont be late|chipmunk song
+Santa Tell Me
+Underneath the Tree
+Mistletoe
+Run Rudolph Run
+It Came Upon the Midnight Clear
+Good King Wenceslas
+Go Tell It on the Mountain
+Please Come Home for Christmas
+Little Saint Nick
+Christmas Time Is Here
+Where Are You Christmas?|where are you christmas
+I Want a Hippopotamus for Christmas|hippopotamus for christmas
+Dominick the Donkey
+Jolly Old Saint Nicholas|jolly old st nicholas
+Christmas Canon
+Christmas Eve/Sarajevo 12/24|christmas eve sarajevo|sarajevo
+Hallelujah Chorus|hallelujah|messiah
+Believe
+This Christmas
+Someday at Christmas
+What Christmas Means to Me
+Christmas in Hollis
+Christmas Wrapping
+Fairytale of New York
+Step Into Christmas
+Merry Christmas, Darling|merry christmas darling
+Christmas Tree Farm
+The Christmas Shoes|christmas shoes
+Must Be Santa
+Here We Come A-Wassailing|here we come a caroling|wassail
+I Heard the Bells on Christmas Day
+O Come, O Come, Emmanuel|o come o come emmanuel
+Breath of Heaven
+The Holly and the Ivy|holly and the ivy
+In the Bleak Midwinter
+Mele Kalikimaka
+My Favorite Things
+Man with the Bag|the man with the bag
+A Marshmallow World|marshmallow world
+Pretty Paper
+Hard Candy Christmas
+Christmas Lights
+Snowman
+Cozy Little Christmas
+Driving Home for Christmas
+Merry Xmas Everybody
+I Wish It Could Be Christmas Everyday
+Christmas Eve in Washington
+""", ['Name a Christmas song or carol'], POP)
+simple('bookseries', """
+Harry Potter
+Twilight
+The Hunger Games|hunger games
+The Lord of the Rings|lord of the rings|lotr
+The Chronicles of Narnia|narnia|chronicles of narnia
+Percy Jackson|percy jackson and the olympians
+Diary of a Wimpy Kid|wimpy kid
+Goosebumps
+Game of Thrones|a song of ice and fire|song of ice and fire
+Magic Tree House
+Divergent
+Nancy Drew
+The Hardy Boys|hardy boys
+Captain Underpants
+Junie B. Jones|junie b jones
+The Baby-Sitters Club|babysitters club|baby sitters club
+A Series of Unfortunate Events|series of unfortunate events|lemony snicket
+Fifty Shades of Grey|fifty shades|50 shades
+The Boxcar Children|boxcar children
+Sherlock Holmes
+Dog Man
+The Maze Runner|maze runner
+Dune
+Outlander
+Bridgerton
+A Court of Thorns and Roses|acotar|court of thorns and roses
+Fourth Wing|the empyrean|empyrean
+Little House on the Prairie|little house
+Anne of Green Gables
+Berenstain Bears|the berenstain bears
+Amelia Bedelia
+Ramona|ramona quimby
+Encyclopedia Brown
+Animorphs
+Sweet Valley High|sweet valley
+Eragon|inheritance cycle|the inheritance cycle
+Artemis Fowl
+Redwall
+Warriors|warrior cats
+James Bond
+Jack Reacher|reacher
+The Da Vinci Code|robert langdon|da vinci code
+The Girl with the Dragon Tattoo|millennium|girl with the dragon tattoo
+Alex Cross
+The Bourne series|bourne|jason bourne
+His Dark Materials|the golden compass|golden compass
+Ender's Game|enders game
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide|hitchhikers guide to the galaxy
+The Wheel of Time|wheel of time
+Discworld
+Foundation
+The Dark Tower|dark tower
+Throne of Glass
+The Mortal Instruments|mortal instruments|shadowhunters
+The Vampire Diaries|vampire diaries
+Pretty Little Liars
+Gossip Girl
+The Sisterhood of the Traveling Pants|sisterhood of the traveling pants
+The Princess Diaries|princess diaries
+Wings of Fire
+I Survived
+The Bad Guys|bad guys
+Who Was?|who was|who is
+Rainbow Magic
+Geronimo Stilton
+Wayside School
+Fudge|tales of a fourth grade nothing
+Frog and Toad
+Clifford|clifford the big red dog
+Curious George
+Paddington
+Winnie the Pooh
+Pippi Longstocking|pippi
+The Witcher|witcher
+The Expanse|expanse
+Mistborn
+The Stormlight Archive|stormlight archive|stormlight
+The Kingkiller Chronicle|kingkiller|name of the wind
+Ranger's Apprentice|rangers apprentice
+Alex Rider
+Keeper of the Lost Cities
+Shatter Me
+Uglies
+The Selection|selection
+The Lunar Chronicles|lunar chronicles|cinder
+Red Queen
+Shadow and Bone|grishaverse|six of crows
+Crescent City
+Stephanie Plum
+Harry Bosch|bosch
+Kay Scarpetta|scarpetta
+Dexter
+Left Behind
+The Chronicles of Prydain|prydain
+Earthsea
+Dragonriders of Pern|pern
+Shannara
+The Magicians|magicians
+Crazy Rich Asians
+Bridget Jones
+Shopaholic
+The Cat Who|cat who
+Miss Marple
+Hercule Poirot|poirot
+""", ['Name a famous book series (for kids, teens or adults)'], POP)
+simple('animated', """
+Shrek|shrek 2|shrek the third|shrek forever after
+Despicable Me|despicable me 2|despicable me 3|despicable me 4
+Minions|minions the rise of gru
+Kung Fu Panda|kung fu panda 2|kung fu panda 3|kung fu panda 4
+How to Train Your Dragon
+Madagascar
+Ice Age
+The Lego Movie|lego movie|lego batman movie
+Spider-Man: Into the Spider-Verse|into the spider verse|spider verse|across the spider verse
+The Super Mario Bros. Movie|super mario bros movie|mario movie
+Trolls|trolls world tour
+Sing|sing 2
+The Secret Life of Pets|secret life of pets
+The Polar Express|polar express
+The Grinch|how the grinch stole christmas
+Puss in Boots|puss in boots the last wish
+The Lorax|lorax
+Megamind
+Bee Movie
+Shark Tale
+Happy Feet
+Rio
+Hotel Transylvania
+Cloudy with a Chance of Meatballs
+The Boss Baby|boss baby
+Space Jam
+The Land Before Time|land before time
+The SpongeBob SquarePants Movie|spongebob movie|sponge out of water
+The Croods|croods
+Anastasia
+The Iron Giant|iron giant
+The Prince of Egypt|prince of egypt
+An American Tail|american tail|fievel goes west
+All Dogs Go to Heaven
+Chicken Run
+Coraline
+Spirited Away
+The Simpsons Movie|simpsons movie
+The Rugrats Movie|rugrats movie|rugrats in paris
+Rudolph the Red-Nosed Reindeer|rudolph
+The Wild Robot|wild robot
+The Bad Guys|bad guys
+The Peanuts Movie|peanuts movie|a charlie brown christmas|charlie brown christmas|its the great pumpkin charlie brown|charlie brown
+Horton Hears a Who!|horton hears a who
+Over the Hedge
+Monsters vs. Aliens|monsters vs aliens
+Rise of the Guardians
+Antz
+Rango
+Sausage Party
+South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
+My Neighbor Totoro|totoro
+Wallace & Gromit|wallace and gromit|curse of the were rabbit
+Captain Underpants|captain underpants the first epic movie
+Home
+Storks
+Smallfoot
+Ferdinand
+Abominable
+The Mitchells vs. the Machines|mitchells vs the machines
+KPop Demon Hunters|k pop demon hunters
+Mr. Peabody & Sherman|mr peabody and sherman
+The Book of Life|book of life
+Curious George
+Paw Patrol: The Movie|paw patrol
+Klaus
+Leo
+Robots
+Open Season
+Surf's Up|surfs up
+Monster House
+Jimmy Neutron: Boy Genius|jimmy neutron
+Barnyard
+Flushed Away
+Corpse Bride
+Fantastic Mr. Fox
+The Angry Birds Movie|angry birds
+The Emoji Movie|emoji movie
+The Road to El Dorado|road to el dorado
+Spirit: Stallion of the Cimarron|spirit
+Balto
+The Swan Princess|swan princess
+Thumbelina
+The Secret of NIMH|secret of nimh
+FernGully|ferngully the last rainforest
+Quest for Camelot
+Osmosis Jones
+Frosty the Snowman|frosty
+Arthur Christmas
+Hoodwinked!|hoodwinked
+Pokémon: The First Movie|pokemon the first movie|pokemon movie
+Beavis and Butt-Head Do America|beavis and butthead do america
+Teenage Mutant Ninja Turtles: Mutant Mayhem|mutant mayhem|tmnt
+The Garfield Movie|garfield
+Migration
+Dog Man
+Nimona
+The Sea Beast|sea beast
+Isle of Dogs
+Kubo and the Two Strings|kubo
+ParaNorman
+The Boxtrolls|boxtrolls
+Howl's Moving Castle|howls moving castle
+Princess Mononoke
+Kiki's Delivery Service|kikis delivery service
+Ponyo
+The Boy and the Heron|boy and the heron
+Your Name
+Akira
+Demon Slayer: Mugen Train|demon slayer
+Flow
+Shaun the Sheep Movie|shaun the sheep
+Charlotte's Web|charlottes web
+The Last Unicorn|last unicorn
+Watership Down
+Yellow Submarine
+Grave of the Fireflies
+Ghost in the Shell
+Transformers One|transformers the movie
+Turbo
+Epic
+The Powerpuff Girls Movie|powerpuff girls movie
+Hey Arnold!: The Movie|hey arnold the movie
+The Wild Thornberrys Movie|wild thornberrys movie
+We're Back! A Dinosaur's Story|were back
+The Care Bears Movie|care bears movie
+My Little Pony: The Movie|my little pony
+The Pagemaster|pagemaster
+Heavy Metal
+""", ['Name an animated movie that is NOT from Disney or Pixar'], POP)
+simple('franchise', """
+Star Wars
+Harry Potter
+Marvel|mcu|marvel cinematic universe|avengers|the avengers
+The Lord of the Rings|lord of the rings|lotr
+Fast & Furious|fast and furious|the fast and the furious
+James Bond|007|bond
+Jurassic Park|jurassic world
+Mission: Impossible|mission impossible
+Indiana Jones
+Rocky|creed
+Toy Story
+Batman|the dark knight|dark knight
+Spider-Man|spiderman
+Shrek
+Pirates of the Caribbean
+The Hunger Games|hunger games
+Twilight
+Transformers
+The Matrix|matrix
+Terminator|the terminator
+Die Hard
+John Wick
+Back to the Future
+The Godfather|godfather
+Home Alone
+X-Men|x men
+Iron Man
+Jaws
+Alien|aliens
+Star Trek
+Planet of the Apes
+The Karate Kid|karate kid
+Scream
+Halloween
+Friday the 13th
+A Nightmare on Elm Street|nightmare on elm street
+Saw
+Ocean's Eleven|oceans|oceans eleven|oceans 11
+The Hangover|hangover
+Austin Powers
+American Pie
+Bourne|jason bourne|the bourne identity
+Men in Black
+Ghostbusters
+Rambo
+Mad Max
+Lethal Weapon
+Taken
+The Hobbit|hobbit
+Avatar
+Superman
+Deadpool
+Guardians of the Galaxy
+Thor
+Captain America
+Despicable Me|minions
+Ice Age
+Madagascar
+Kung Fu Panda
+How to Train Your Dragon
+Cars
+Frozen
+The Lion King|lion king
+Pitch Perfect
+High School Musical
+Step Up
+Scary Movie
+Final Destination
+The Conjuring|conjuring
+Paranormal Activity
+The Purge|purge
+Insidious
+Predator
+The Mummy|mummy
+Night at the Museum
+Meet the Parents|meet the fockers
+Jumanji
+The Chronicles of Narnia|narnia
+Fantastic Beasts
+Divergent
+The Maze Runner|maze runner
+Kingsman
+The Expendables|expendables
+Bad Boys
+Beverly Hills Cop
+Police Academy
+The Naked Gun|naked gun
+Jackass
+Bill & Ted|bill and ted
+The Mighty Ducks|mighty ducks
+Major League
+Air Bud
+Free Willy
+The Santa Clause|santa clause
+Magic Mike
+Resident Evil
+Underworld
+Blade
+Sonic the Hedgehog|sonic
+Paddington
+Bridget Jones
+Legally Blonde
+Hotel Transylvania
+The Godzilla movies|godzilla|king kong|monsterverse
+Child's Play|chucky|childs play
+Teenage Mutant Ninja Turtles|tmnt|ninja turtles
+Robocop
+Top Gun
+Dune
+Wonder Woman
+Ant-Man|ant man
+Kill Bill
+Big Momma's House|big mommas house
+Madea|tyler perrys madea
+Spy Kids
+Honey, I Shrunk the Kids|honey i shrunk the kids
+Look Who's Talking|look whos talking
+Crocodile Dundee
+National Lampoon's Vacation|vacation|national lampoons vacation
+Before Sunrise|before trilogy
+The Kissing Booth|kissing booth
+To All the Boys|to all the boys ive loved before
+Knives Out
+A Quiet Place|quiet place
+The Equalizer|equalizer
+Now You See Me
+Zoolander
+Anchorman
+Ted
+21 Jump Street|jump street
+""", ['Name a movie franchise (a series with at least two films)'], POP)
+simple('disneysong', """
+Let It Go
+Circle of Life
+Hakuna Matata
+A Whole New World|whole new world
+Under the Sea
+Part of Your World
+Be Our Guest
+We Don't Talk About Bruno|we dont talk about bruno|bruno
+You've Got a Friend in Me|youve got a friend in me
+Beauty and the Beast|tale as old as time
+Can You Feel the Love Tonight
+Do You Want to Build a Snowman?|do you want to build a snowman
+How Far I'll Go|how far ill go
+You're Welcome|youre welcome
+I Just Can't Wait to Be King|i just cant wait to be king
+The Bare Necessities|bare necessities
+When You Wish Upon a Star
+Colors of the Wind
+Bibbidi-Bobbidi-Boo|bibbidi bobbidi boo
+Heigh-Ho|heigh ho|hi ho
+Supercalifragilisticexpialidocious|supercalifragilistic
+I'll Make a Man Out of You|ill make a man out of you
+Kiss the Girl
+Friend Like Me
+Reflection
+Into the Unknown
+Love Is an Open Door
+A Spoonful of Sugar|spoonful of sugar
+Whistle While You Work
+Poor Unfortunate Souls
+Be Prepared
+Prince Ali
+Gaston
+Go the Distance
+You'll Be in My Heart|youll be in my heart
+Remember Me
+Surface Pressure
+Zero to Hero
+I Won't Say (I'm in Love)|i wont say im in love|i wont say
+For the First Time in Forever
+Some Day My Prince Will Come|someday my prince will come
+A Dream Is a Wish Your Heart Makes|a dream is a wish
+Once Upon a Dream
+I See the Light
+When Will My Life Begin
+Almost There
+Shiny
+Belle|bonjour
+Something There
+Just Around the Riverbend
+I Wan'na Be Like You|i wanna be like you
+Chim Chim Cher-ee|chim chim cheree|chim chim cher ee
+Let's Go Fly a Kite|lets go fly a kite
+Feed the Birds
+Zip-a-Dee-Doo-Dah|zip a dee doo dah
+Cruella de Vil
+You Can Fly|you can fly you can fly you can fly
+Everybody Wants to Be a Cat
+Bella Notte
+He's a Tramp|hes a tramp
+Baby Mine
+Un Poco Loco
+When She Loved Me
+Hellfire
+Out There
+God Help the Outcasts
+The Family Madrigal|family madrigal
+Dos Oruguitas
+What Else Can I Do?|what else can i do
+Show Yourself
+In Summer
+Fixer Upper
+Where You Are
+We Know the Way
+Dig a Little Deeper
+Friends on the Other Side
+Down in New Orleans
+Mother Knows Best
+I've Got a Dream|ive got a dream
+Honor to Us All
+A Girl Worth Fighting For|girl worth fighting for
+Strangers Like Me
+Two Worlds
+Son of Man
+Trashin' the Camp|trashin the camp
+One Jump Ahead
+Arabian Nights
+Kill the Beast|the mob song|mob song
+Les Poissons
+Daughters of Triton
+A Guy Like You
+Topsy Turvy
+One Last Hope
+The Gospel Truth|gospel truth
+I'm Still Here|im still here
+Why Should I Worry?|why should i worry
+Oo-De-Lally|oo de lally
+The Second Star to the Right|second star to the right
+Following the Leader
+I'm Wishing|im wishing
+So This Is Love
+The Unbirthday Song|a very merry unbirthday|unbirthday song
+Painting the Roses Red
+Pink Elephants on Parade
+When I See an Elephant Fly
+Little April Shower
+Trust in Me
+That's What Friends Are For|thats what friends are for
+The Aristocats|aristocats
+Scales and Arpeggios
+Winnie the Pooh
+The Wonderful Thing About Tiggers|wonderful thing about tiggers
+Life Is a Highway
+Hawaiian Roller Coaster Ride
+Stand Out
+I2I|eye to eye|i 2 i
+Lost in the Woods
+The Next Right Thing|next right thing
+Some Things Never Change
+Evermore
+Speechless
+Nobody Like U|nobody like you
+Le Festin
+If I Didn't Have You|if i didnt have you
+Touch the Sky
+Try Everything
+Lava
+""", ['Name a song from a Disney or Pixar movie'], POP)
+simple('sitcom', """
+Friends
+Seinfeld
+The Office|office
+The Big Bang Theory|big bang theory
+How I Met Your Mother|himym
+Parks and Recreation|parks and rec
+Modern Family
+Full House
+The Fresh Prince of Bel-Air|fresh prince
+Cheers
+The Simpsons|simpsons
+Family Guy
+Two and a Half Men
+Everybody Loves Raymond
+Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
+That '70s Show|that 70s show
+I Love Lucy
+Frasier
+New Girl
+Schitt's Creek|schitts creek
+30 Rock
+Scrubs
+It's Always Sunny in Philadelphia|always sunny|its always sunny
+Arrested Development
+Family Matters
+Boy Meets World
+Saved by the Bell
+Home Improvement
+The King of Queens|king of queens
+Will & Grace|will and grace
+The Golden Girls|golden girls
+Abbott Elementary
+Ted Lasso
+Young Sheldon
+Community
+Malcolm in the Middle
+Curb Your Enthusiasm|curb
+The Nanny|nanny
+Roseanne
+The Cosby Show|cosby show
+Married... with Children|married with children
+George Lopez
+My Wife and Kids
+Black-ish|blackish
+The Goldbergs|goldbergs
+The Middle
+Mom
+Superstore
+The Good Place|good place
+South Park
+Bob's Burgers|bobs burgers
+King of the Hill
+Step by Step
+Sabrina the Teenage Witch|sabrina
+Martin
+Living Single
+Everybody Hates Chris
+The Bernie Mac Show|bernie mac
+Sister, Sister|sister sister
+Veep
+Silicon Valley
+Workaholics
+The League
+Reba
+Mike & Molly|mike and molly
+2 Broke Girls|two broke girls
+Last Man Standing
+Rules of Engagement
+According to Jim
+Yes, Dear|yes dear
+8 Simple Rules|eight simple rules
+Spin City
+Mad About You
+3rd Rock from the Sun|third rock from the sun
+Just Shoot Me!|just shoot me
+Dharma & Greg|dharma and greg
+The Drew Carey Show|drew carey show
+NewsRadio
+Wings
+Coach
+Night Court
+Taxi
+M*A*S*H|mash
+All in the Family
+The Jeffersons|jeffersons
+Sanford and Son
+Good Times
+Happy Days
+Laverne & Shirley|laverne and shirley
+Three's Company|threes company
+Mork & Mindy|mork and mindy
+The Brady Bunch|brady bunch
+Gilligan's Island|gilligans island
+The Andy Griffith Show|andy griffith show|andy griffith
+Leave It to Beaver
+The Dick Van Dyke Show|dick van dyke show
+The Mary Tyler Moore Show|mary tyler moore
+Bewitched
+I Dream of Jeannie
+The Beverly Hillbillies|beverly hillbillies
+The Munsters|munsters
+The Addams Family|addams family
+The Honeymooners|honeymooners
+Diff'rent Strokes|different strokes|diffrent strokes
+The Facts of Life|facts of life
+Family Ties
+Growing Pains
+Who's the Boss?|whos the boss
+ALF
+Perfect Strangers
+Designing Women
+Murphy Brown
+Newhart|the bob newhart show
+Barney Miller
+WKRP in Cincinnati|wkrp
+Welcome Back, Kotter|welcome back kotter
+One Day at a Time
+Hangin' with Mr. Cooper|hangin with mr cooper
+A Different World|different world
+The Steve Harvey Show|steve harvey show
+The Jamie Foxx Show|jamie foxx show
+The Wayans Bros.|wayans bros|wayans brothers
+Moesha
+The Parkers|parkers
+Girlfriends
+Blossom
+Punky Brewster
+Webster
+Silver Spoons
+Mr. Belvedere
+Empty Nest
+Grace Under Fire
+Ellen
+Caroline in the City
+Suddenly Susan
+Becker
+Titus
+Happy Endings
+Cougar Town
+Raising Hope
+My Name Is Earl
+The New Adventures of Old Christine|old christine
+The Mindy Project|mindy project
+Fresh Off the Boat
+Speechless
+American Housewife
+Single Parents
+The Neighborhood|neighborhood
+Bob Hearts Abishola
+Ghosts
+The Conners|conners
+Life in Pieces
+Kevin Can Wait
+Man with a Plan
+What We Do in the Shadows
+Only Murders in the Building|only murders
+Kim's Convenience|kims convenience
+The IT Crowd|it crowd
+Fawlty Towers
+Derry Girls
+Flight of the Conchords
+Eastbound & Down|eastbound and down
+Party Down
+Broad City
+Girls
+Insecure
+Atlanta
+Hannah Montana
+Lizzie McGuire
+That's So Raven|thats so raven
+The Suite Life of Zack & Cody|suite life|suite life of zack and cody
+Wizards of Waverly Place
+Even Stevens
+Futurama
+American Dad!|american dad
+Rick and Morty
+The Cleveland Show|cleveland show
+A.P. Bio|ap bio
+Great News
+Trial & Error|trial and error
+Mr. Mayor
+Young Rock
+Kenan
+""", ['Name a TV sitcom (any era, cartoons count)'], POP)

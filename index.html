@@ -362,9 +362,9 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 </section>
 
 </main>
-<script src="data.js?v=12"></script>
-<script src="engine.js?v=12"></script>
-<script src="scene.js?v=12"></script>
+<script src="data.js?v=13"></script>
+<script src="engine.js?v=13"></script>
+<script src="scene.js?v=13"></script>
 <script>
 (function () {
   'use strict';
@@ -374,6 +374,25 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
 
   var E = G.create(D);
   var FAST = !!window.GILLION_FAST;
+  // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
+  // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
+  var BUILD = 13, updAsked = 0;
+  function checkUpdate(force) {
+    if (!/^https?:$/.test(location.protocol)) return;
+    var now = Date.now();
+    if (!force && now - updAsked < 120000) return;
+    updAsked = now;
+    try {
+      fetch('version.json?t=' + now, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        var scr = document.body.dataset.screen;
+        if (!j || !(j.v > BUILD) || scr === 'play' || scr === 'results') return;
+        var tried = 0; try { tried = +sessionStorage.getItem('gillion-upd') || 0; } catch (e) {}
+        if (now - tried < 180000) return;                     // tried a moment ago: do not loop
+        try { sessionStorage.setItem('gillion-upd', String(now)); } catch (e) {}
+        location.replace(location.pathname + '?u=' + j.v + location.hash);
+      }).catch(function () {});
+    } catch (e) {}
+  }
   var TIME = { q: window.GILLION_QTIME || 25000, reveal: FAST ? 30 : 3200, count: FAST ? 15 : 700 };
   var KEY = 'gillion.v1';
   var MODE_NAME = { r: 'Rare', c: 'Closest' };
@@ -451,6 +470,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   function show(screen) {
     document.body.dataset.screen = screen; window.scrollTo(0, 0);
     demo(screen === 'home');
+    if (screen === 'home') checkUpdate();
     if (SCN) { if (screen === 'play') SCN.start(); else SCN.stop(); }
     if (RSCN) { if (screen === 'results') { RSCN.start(); RSCN.layout(); } else RSCN.stop(); }
     if (screen === 'play') fitScene();
@@ -766,6 +786,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
   }
   function applyRound(m) {
     if (!m || m.g !== 1 || (m.m !== 'r' && m.m !== 'c') || !(m.r > 0) || !(m.ts > 0) || m.d !== DAY) return;
+    if (m.v > BUILD) checkUpdate(true);                                                   // the host is on a newer build
     if (!ROOM.announce || m.ts > ROOM.announce.ts) { ROOM.announce = { m: m.m, r: Math.floor(m.r), ts: m.ts }; followRoom(); }
   }
   function myState() { return { g: 1, id: ROOM.id, n: ROOM.name, s: ROOM.mine, ts: Date.now() }; }
@@ -848,7 +869,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     game = null; stash(); S.mode = t.m; setRound(t.r);
     if (t.end) { show('home'); return; }
     if (ROOM.on && !(ROOM.announce && ROOM.announce.m === S.mode && ROOM.announce.r === S.round)) {
-      var msg = { g: 1, m: S.mode, r: S.round, d: DAY, ts: Date.now(), id: ROOM.id };
+      var msg = { g: 1, m: S.mode, r: S.round, d: DAY, v: BUILD, ts: Date.now(), id: ROOM.id };
       applyRound(msg); publish('round3', msg);
     }
     show('home');
@@ -968,6 +989,7 @@ body[data-screen="lobby"] #lobby,body[data-screen="home"] #home,body[data-screen
     try { navigator.clipboard.writeText(link).then(function () { done('Copied'); }, function () { done('Code: ' + ROOM.code); }); } catch (e) { done('Code: ' + ROOM.code); }
   });
   document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) checkUpdate();
     if (document.hidden || !ROOM.on) return;
     if (!ROOM.links.length) return connect();
     ROOM.links.forEach(function (c) { if (!c.connected && !c.reconnecting) { try { c.reconnect(); } catch (e) {} } });

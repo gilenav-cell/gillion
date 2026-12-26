@@ -1,0 +1,753 @@
+# Batch 10a: third day of Rare topics (characters, food and drink). Lists run from the most obvious answer to the rarest.
+simple('muppet', """
+Kermit the Frog|kermit
+Elmo
+Big Bird
+Cookie Monster
+Miss Piggy|piggy
+Oscar the Grouch|oscar
+Bert
+Ernie
+Grover|super grover
+Fozzie Bear|fozzie
+Gonzo|gonzo the great
+Animal
+Count von Count|the count|count
+Abby Cadabby|abby
+Snuffleupagus|snuffy|mr snuffleupagus
+Swedish Chef|the swedish chef
+Zoe
+Rosita
+Telly Monster|telly
+Beaker
+Statler
+Waldorf
+Rowlf the Dog|rowlf|ralph
+Scooter
+Rizzo the Rat|rizzo
+Dr. Bunsen Honeydew|bunsen|bunsen honeydew|dr bunsen
+Sam the Eagle|sam eagle
+Pepe the King Prawn|pepe
+Mr. Hooper|hooper
+Dr. Teeth|doctor teeth
+Janice
+Walter
+Julia
+Baby Bear
+Prairie Dawn
+Guy Smiley
+Mr. Noodle|mister noodle
+Slimey the Worm|slimey
+Camilla the Chicken|camilla
+Robin the Frog|robin
+Maria
+Gordon
+Luis
+Sweetums
+Floyd Pepper|floyd
+Zoot
+Yip Yips|yip yip martians|martians|yip yip aliens
+Two-Headed Monster|two headed monster
+Herry Monster|herry
+Dorothy the goldfish|dorothy
+Murray Monster|murray
+Constantine
+Bobo the Bear|bobo
+Uncle Deadly
+Lew Zealand
+Crazy Harry
+Sherlock Hemlock
+Forgetful Jones
+Don Music
+Roosevelt Franklin
+Barkley
+Gladys the Cow|gladys
+Link Hogthrob|link
+Bean Bunny
+Mahna Mahna
+Marvin Suggs
+Kami
+""", ['Name a character from The Muppets or Sesame Street'], POP)
+simple('dwarfdeer', """
+Rudolph
+Grumpy
+Dopey
+Sleepy
+Happy
+Sneezy
+Dasher
+Dancer
+Prancer
+Comet
+Blitzen|blitzin|blixem
+Doc
+Vixen
+Cupid
+Bashful
+Donner|donder|dunder
+""", ["Name one of Snow White's seven dwarfs or one of Santa's reindeer"], POP)
+simple('fictdog', """
+Scooby-Doo|scooby|scooby doo
+Snoopy
+Clifford|clifford the big red dog
+Lassie
+Pluto
+Goofy
+Toto
+Bluey
+Brian Griffin|brian
+Odie
+Beethoven
+Air Bud|buddy
+Marley
+Old Yeller
+Santa's Little Helper|santas little helper
+Lady
+Tramp
+Blue|blues clues
+Bolt
+Dug|doug
+Slinky Dog|slinky
+Max|max the grinchs dog
+Pongo
+Perdita|perdy
+Courage the Cowardly Dog|courage
+Scrappy-Doo|scrappy|scrappy doo
+Bingo
+Astro
+Balto
+Benji
+Rin Tin Tin
+Chase
+Marshall
+Hachi|hachiko
+Cujo
+Wishbone
+Fang
+Fluffy
+Copper
+Nana
+Zero
+Gromit
+Underdog
+Rubble
+Skye
+Droopy
+Spike
+Porkchop
+Hooch
+Eddie
+Shiloh
+Winn-Dixie|winn dixie
+Shadow
+Chance
+Bruiser
+Einstein
+Mr. Peabody|peabody
+Huckleberry Hound
+Krypto
+Ren
+Bandit
+Chilli
+Frank the Pug|frank
+Buck
+White Fang
+Togo
+Petey|pete the pup
+Muttley
+Marmaduke
+Lucky
+Patch
+Charlie B. Barkin|charlie
+Dodger
+Scamp
+Jock
+Trusty
+Percy
+Milo
+Seymour
+Mr. Peanutbutter|mr peanut butter
+Snowy
+Sparky
+Poochie
+Goddard
+Rowlf
+Martha
+Spot
+Biscuit
+Harry the Dirty Dog|harry
+Itchy
+""", ['Name a famous dog from a movie, TV show, cartoon or book'], POP)
+simple('hunger', """
+Katniss Everdeen|katniss
+Peeta Mellark|peeta|peta
+Gale Hawthorne|gale
+Haymitch Abernathy|haymitch
+President Snow|snow|coriolanus snow|coriolanus
+Effie Trinket|effie
+Primrose Everdeen|prim|primrose
+Rue
+Finnick Odair|finnick
+Cinna
+Caesar Flickerman|caesar
+Johanna Mason|johanna
+President Coin|coin|alma coin
+Cato
+Plutarch Heavensbee|plutarch
+Clove
+Foxface
+Glimmer
+Thresh
+Lucy Gray Baird|lucy gray
+Beetee
+Mags
+Seneca Crane|seneca
+Annie Cresta|annie
+Marvel
+Wiress
+Mrs. Everdeen|katniss mom|katniss mother
+Boggs
+Buttercup
+Cressida
+Sejanus Plinth|sejanus
+Tigris
+Greasy Sae
+Madge Undersee|madge
+Enobaria
+Dr. Gaul|volumnia gaul|gaul
+Gloss
+Cashmere
+Brutus
+Pollux
+Castor
+Portia
+Claudius Templesmith|claudius
+Commander Paylor|paylor
+Delly Cartwright|delly
+Dean Highbottom|casca highbottom|highbottom
+Messalla
+Flavius
+Venia
+Octavia
+Darius
+Lavinia
+Lucky Flickerman
+Maysilee Donner|maysilee
+Romulus Thread|thread
+Hazelle
+Cray
+""", ['Name a character from The Hunger Games (books or movies, the prequel counts)'], POP)
+simple('robot', """
+R2-D2|r2d2|artoo|r2
+C-3PO|c3po|threepio
+WALL-E|wall e|walle
+The Terminator|terminator|t 800|t800
+Optimus Prime|optimus
+Bumblebee
+Baymax
+Rosie the Robot|rosie|rosey
+Bender
+HAL 9000|hal
+The Iron Giant|iron giant
+RoboCop
+BB-8|bb8
+Megatron
+Ultron
+Jarvis
+Vision
+Data|lt commander data
+EVE|eva
+Johnny 5|johnny five|number 5
+Mega Man|megaman
+T-1000|t1000
+M3GAN|megan
+Marvin the Paranoid Android|marvin
+Astro Boy
+Voltron
+Skynet
+KITT|knight rider car
+K-2SO|k2so|k2
+Sonny
+Chappie
+Roz|rozzum
+Robby the Robot|robby
+Gort
+Mechagodzilla
+Starscream
+GLaDOS
+Cortana
+Ava
+Samantha
+Bishop
+TARS
+Dolores
+David
+Cylons|cylon
+Soundwave
+Alpha 5|alpha
+Megazord
+GIR
+Jenny (XJ-9)|jenny|xj9|xj 9
+Goddard
+Clank
+Awesom-O|awesomo|awesome o
+Fembots|fembot
+Vicki
+IG-11|ig11|ig 11
+Chopper
+Roy Batty|roy
+Ash
+K-9|k9
+Tom Servo
+Crow T. Robot|crow
+Twiki
+The Robot (Lost in Space)|b 9|lost in space robot
+Claptrap
+Auto
+M-O|mo
+WOPR|joshua
+Deep Thought
+Andrew (Bicentennial Man)|andrew|bicentennial man
+""", ['Name a famous fictional robot, android or talking computer'], POP)
+simple('bbad', """
+Walter White|walt|walter|heisenberg
+Jesse Pinkman|jesse
+Saul Goodman|saul|jimmy mcgill|jimmy
+Skyler White|skyler|skylar
+Hank Schrader|hank
+Gus Fring|gus|gustavo fring|gustavo
+Mike Ehrmantraut|mike
+Walter White Jr.|walt jr|flynn|walter jr|junior
+Marie Schrader|marie
+Tuco Salamanca|tuco
+Kim Wexler|kim
+Todd Alquist|todd
+Badger
+Skinny Pete
+Jane Margolis|jane
+Hector Salamanca|hector|tio|tio salamanca
+Lalo Salamanca|lalo
+Nacho Varga|nacho|ignacio
+Chuck McGill|chuck
+Howard Hamlin|howard
+Lydia Rodarte-Quayle|lydia
+Gale Boetticher|gale
+Steve Gomez|gomez|gomie|steven gomez
+Huell Babineaux|huell
+Ted Beneke|ted
+Combo
+Holly White|holly
+Krazy-8|krazy 8|crazy 8
+Uncle Jack|jack welker|jack
+Andrea Cantillo|andrea
+Brock
+The Cousins|the twins|leonel and marco|salamanca twins
+Tortuga
+Don Eladio|eladio
+Victor
+Tyrus
+Elliott Schwartz|elliott
+Gretchen Schwartz|gretchen
+Francesca
+Kuby|patrick kuby
+Wendy
+Ed the Disappearer|ed galbraith|the disappearer|vacuum guy
+Kaylee Ehrmantraut|kaylee
+Bogdan
+Spooge
+Declan
+Emilio
+Juan Bolsa|bolsa
+Werner Ziegler|werner
+Cliff Main|cliff
+Rich Schweikart|schweikart
+Dr. Caldera|caldera
+Stacey Ehrmantraut|stacey
+No-Doze|no doze
+Gonzo
+Old Joe|joe
+Marco Pasternak|marco
+""", ['Name a character from Breaking Bad or Better Call Saul'], POP)
+simple('sushi', """
+California roll|california
+Spicy tuna roll|spicy tuna
+Edamame
+Miso soup|miso
+Sashimi
+Tempura|shrimp tempura|tempura roll|shrimp tempura roll
+Ramen
+Teriyaki|chicken teriyaki|teriyaki chicken
+Gyoza|dumplings|potstickers
+Nigiri
+Salmon roll|salmon
+Tuna roll|tuna|maguro|tekka maki
+Philadelphia roll|philly roll
+Hibachi|hibachi steak|hibachi chicken
+Dragon roll
+Rainbow roll
+Sake
+Udon
+Fried rice
+Eel|unagi|eel roll
+Seaweed salad
+Yellowtail|hamachi
+Wasabi
+Ginger|pickled ginger
+Avocado roll
+Cucumber roll|kappa maki
+Shrimp|ebi
+Crab|kani|crab stick|kani salad
+Volcano roll
+Spider roll
+Crunchy roll|crunch roll
+Katsu|chicken katsu|tonkatsu
+Bento box|bento
+Hand roll|temaki
+Green tea|matcha
+Mochi|mochi ice cream
+Poke bowl|poke
+Yakitori
+Soba
+Tofu|agedashi tofu
+Octopus|tako
+Squid|ika|calamari
+Roe|fish eggs|ikura|masago|tobiko|salmon roe
+Tamago|egg|tamagoyaki
+Sea urchin|uni
+Japanese curry|curry|katsu curry
+Rice bowl|donburi|katsudon|oyakodon|gyudon
+Spring rolls|spring roll|harumaki
+Shumai
+Yakisoba
+Sukiyaki
+Shabu-shabu|shabu shabu
+Fatty tuna|toro|otoro
+Scallop|hotate
+Boston roll
+Alaska roll|alaskan roll
+Caterpillar roll
+Tiger roll
+Chirashi|chirashi bowl
+Onigiri|rice ball
+Takoyaki
+Karaage|japanese fried chicken
+Japanese beer|sapporo|asahi|kirin
+Plum wine
+Mackerel|saba
+Red snapper|tai
+Okonomiyaki
+Futomaki
+Inari|inari sushi
+Omakase
+""", ['Name something on the menu at a sushi or Japanese restaurant'], FOOD)
+simple('cookout', """
+Hamburger|burger|burgers|cheeseburger|hamburgers
+Hot dog|hot dogs|hotdog|hotdogs
+Ribs|bbq ribs|baby back ribs
+Corn on the cob|corn
+Potato salad
+Chicken|bbq chicken|grilled chicken|barbecue chicken
+Coleslaw|cole slaw|slaw
+Baked beans|beans
+Watermelon
+Steak
+Pulled pork|pulled pork sandwich|barbecue|bbq
+Chips|potato chips
+Brisket
+Pasta salad|macaroni salad
+Mac and cheese|macaroni and cheese
+Sausage|italian sausage|sausages
+Bratwurst|brats|brat
+Kebabs|kabobs|shish kebab|skewers|kebab
+Chicken wings|wings
+Beer
+Lemonade
+Cornbread
+Deviled eggs
+Fruit salad|fruit
+S'mores|smores
+Salad|green salad
+Grilled vegetables|veggies|grilled veggies
+Shrimp|grilled shrimp
+Veggie burger
+Pickles
+Ice cream
+Sweet tea|iced tea
+Popsicles|popsicle
+Brownies
+Cookies
+Pie|apple pie
+Guacamole|chips and guac
+Salsa|chips and salsa
+Dip|seven layer dip
+Salmon|grilled salmon|fish
+Pork chops
+Turkey burger
+Sliders
+Baked potato|potatoes
+Cupcakes
+Jello|jello salad
+Rolls|garlic bread|bread|texas toast
+Burnt ends
+Collard greens
+Banana pudding
+Peach cobbler|cobbler
+Pigs in a blanket
+Grilled pineapple|pineapple
+Street corn|elote|mexican street corn
+Jalapeno poppers|poppers
+Tacos|carne asada
+Chili
+Caprese salad
+Cucumber salad
+Bean salad|three bean salad
+Hush puppies
+Steamed crabs|crabs|crab
+Oysters|grilled oysters
+Clams|clambake|clam bake
+Tri-tip|tri tip
+Turkey legs|smoked turkey
+""", ["Name a food you'd find at a backyard cookout or barbecue"], FOOD)
+simple('wine', """
+Merlot
+Chardonnay
+Cabernet Sauvignon|cabernet|cab|cab sauv
+Pinot Noir
+Pinot Grigio|pinot gris
+Champagne
+Rosé|rose
+Red wine|red
+White wine|white
+Sauvignon Blanc|sauv blanc
+Prosecco
+Riesling
+Moscato|muscat
+Zinfandel|white zinfandel|zin
+Malbec
+Sparkling wine|sparkling
+Sangria
+Syrah|shiraz
+Port
+Chianti
+Bordeaux
+Sherry
+Burgundy
+Dessert wine|ice wine|late harvest
+Cava
+Rioja
+Tempranillo
+Sangiovese
+Lambrusco
+Brut
+Blush
+Cabernet Franc|cab franc
+Viognier
+Gewürztraminer|gewurztraminer
+Chenin Blanc
+Grenache|garnacha
+Beaujolais
+Petite Sirah
+Marsala
+Vermouth
+Chablis
+Barolo
+Madeira
+Montepulciano
+Nebbiolo
+Asti|asti spumante
+Albariño|albarino
+Sancerre
+Petit Verdot
+Côtes du Rhône|cotes du rhone|rhone
+Grüner Veltliner|gruner veltliner|gruner
+Carménère|carmenere
+Valpolicella|amarone
+Barbera
+Primitivo
+Vinho Verde
+Sauternes
+Pinotage
+Soave
+Châteauneuf-du-Pape|chateauneuf du pape
+Orange wine
+Norton
+""", ['Name a type of wine (a grape or a style)'], FOOD)
+simple('potato', """
+French fries|fries
+Mashed potatoes|mashed
+Baked potato|baked|loaded baked potato
+Potato chips|chips
+Hash browns|hashbrowns
+Tater tots|tots
+Potato salad
+Scalloped potatoes|scalloped
+Sweet potato fries
+Roasted potatoes|roasted|roast potatoes
+Potato soup|loaded potato soup
+Home fries|breakfast potatoes
+Potato skins
+Curly fries
+Waffle fries
+Potatoes au gratin|au gratin
+Potato wedges|wedges|jojos
+Twice-baked potato|twice baked
+Latkes|potato pancakes|potato pancake|latke
+Gnocchi
+Boiled potatoes|boiled
+Loaded fries|cheese fries|chili cheese fries
+Steak fries
+Poutine
+Smashed potatoes|smashed
+Fried potatoes|pan fried potatoes|skillet potatoes
+Sweet potato casserole|candied yams|yams
+Shepherd's pie|shepherds pie|cottage pie
+Pierogi|pierogies
+Baked sweet potato|sweet potato
+Crinkle-cut fries|crinkle fries|crinkle cut
+Cheesy potatoes|funeral potatoes|hash brown casserole
+Hasselback potatoes|hasselback
+Shoestring fries|shoestring|potato sticks
+Fingerling potatoes|fingerlings
+Potato bread|potato rolls
+Tater tot casserole|hotdish
+Corned beef hash|hash
+Potato croquettes|croquettes
+Potatoes O'Brien|obrien
+Bangers and mash|mash
+Samosa
+Duchess potatoes
+Tornado potato|spiral potato
+Lyonnaise potatoes|lyonnaise
+Rösti|rosti
+Patatas bravas
+Spanish tortilla|tortilla espanola
+Knish
+Potato kugel|kugel
+Colcannon
+Vichyssoise
+Salt potatoes
+Aloo gobi
+Dauphinoise potatoes|dauphinoise
+""", ['Name a potato dish or a way potatoes are served'], FOOD)
+simple('southern', """
+Fried chicken
+Biscuits and gravy|biscuits|biscuit|sausage gravy
+Grits|shrimp and grits|cheese grits
+Collard greens|collards|greens
+Cornbread
+Mac and cheese|macaroni and cheese
+Sweet tea
+Barbecue|bbq|pulled pork|ribs
+Gumbo
+Jambalaya
+Fried green tomatoes
+Pecan pie
+Peach cobbler|cobbler
+Fried okra|okra
+Hush puppies|hushpuppies
+Chicken and waffles
+Black-eyed peas|black eyed peas|hoppin john
+Banana pudding
+Fried catfish|catfish
+Chicken fried steak|country fried steak
+Sweet potato pie
+Chicken and dumplings
+Country ham|ham biscuits|ham|virginia ham
+Red beans and rice
+Pimento cheese
+Po' boy|po boy|poboy
+Crawfish|crawfish boil|crawfish etouffee|etouffee
+Candied yams|yams|sweet potato casserole
+Coleslaw
+Potato salad
+Deviled eggs
+Baked beans
+Green beans
+Fried pickles
+Nashville hot chicken|hot chicken
+Boiled peanuts
+Brunswick stew
+Pork chops|fried pork chops|smothered pork chops
+Meatloaf
+Beignets
+Red velvet cake
+Pound cake
+Key lime pie
+Crab cakes
+Oysters|fried oysters
+Low country boil|frogmore stew|shrimp boil
+Lima beans|butter beans
+Succotash
+Cornbread dressing|dressing
+Dirty rice
+Oxtail|oxtails
+Chitlins|chitterlings
+Ham hocks
+Neck bones
+Pralines
+Mint julep
+Pork rinds|cracklins
+Chess pie
+Buttermilk pie
+Tomato pie
+Hummingbird cake
+She-crab soup|she crab soup
+Muffuletta
+Hoecakes|johnnycakes
+Ambrosia
+Spoonbread
+Peanut soup
+""", ['Name a Southern or soul food dish'], FOOD)
+simple('delimeat', """
+Salami|genoa salami|hard salami
+Ham
+Turkey
+Pepperoni
+Bologna|baloney
+Bacon
+Roast beef
+Hot dog|frankfurter|frank|wiener
+Pastrami
+Bratwurst|brat
+Italian sausage
+Prosciutto
+Chorizo
+Kielbasa|polish sausage
+Corned beef
+Breakfast sausage|sausage links|sausage patty
+Beef jerky|jerky
+Spam
+Chicken|chicken breast
+Andouille
+Mortadella
+Capicola|capocollo|gabagool|coppa
+Canadian bacon
+Soppressata
+Liverwurst|braunschweiger
+Summer sausage
+Pancetta
+Slim Jim|meat stick|beef stick
+Vienna sausage
+Chicken sausage|turkey sausage
+Country ham|virginia ham|smithfield ham
+Knockwurst|knackwurst
+Olive loaf
+Head cheese
+Blood sausage|black pudding|morcilla
+Scrapple
+Pork roll|taylor ham
+Serrano ham|jamon|jamon iberico|serrano
+Boudin
+Linguiça|linguica
+Pimento loaf|pickle loaf
+Lebanon bologna
+Guanciale
+Bresaola
+Merguez
+Speck
+Weisswurst
+Tasso
+'Nduja|nduja
+Longaniza
+Biltong
+""", ['Name a kind of sausage, deli meat or cured meat'], FOOD)
