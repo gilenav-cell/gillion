@@ -173,7 +173,7 @@
   company employees (too close to chains), unit conversions (hard to type), sugar grams (shaky data), Virginia county
   populations (Rare Virginia-city overlap, but would be fun locally - ask Gil), latitude of cities (too many city subjects).
 
-## 3:10pm ET 26 Dec: build 44
+## 3:07pm ET 26 Dec: build 44
 - Rare round 38 live (extra_topics32.py): fictionaldoc, seafood, statenick (display shows the postal code, e.g. "(FL)", so that
   typing the state name does NOT score - a full state name in the display would match by the single-word rule), model,
   trophy, truestory, lunchbox, emotion.
@@ -181,7 +181,7 @@
   places, child stars, women athletes, crime/heist movies, Stephen King titles, frozen food brands, things at the beach,
   city nicknames, job or profession, kinds of apple, farm animals, magicians.
 
-## 3:40pm ET 26 Dec: build 45
+## 3:19pm ET 26 Dec: build 45
 - Rare round 39 live (extra_topics33.py): fictfamily, mideast, fictplace, mononym, womenathlete, onehit, homestore, wedding.
 - Engine order reminder (engine.js candidates): exact -> squashed exact -> FUZZY (edit distance) -> same skeleton -> unique
   prefix -> unique word -> near-skeleton (len >= 6). So a generic word can also land by fuzzy ("wedding" ~ "reading",
@@ -190,7 +190,7 @@
 - mononym rule: stage names and first-name fame count, surname-only fame (Mozart, Picasso, Messi) does not.
 - Dropped for matching reasons: Dance Monkey (prefix "dance" = 100 pts), Furniture Row, City Furniture, Mr. T.
 
-## 3:50pm ET 26 Dec: build 46
+## 3:28pm ET 26 Dec: build 46
 - Deepening pass 4 (deepen_04.py): about 1,150 answers added across streaming, schoolsupply, coffee, airline, grocery,
   clothingitem, bread, dance, color, zoo, fastfood, candy, subject, room, language, reality.
 - Lesson: an anchor that is the LAST line of a list puts the new lines at the rarest end. Common additions need a mid-list
@@ -201,7 +201,7 @@
 - Next deepening candidates: catbreed, proglang, font, composer, sandler, martial, firstlady, flower, bird, dog, mall, clothing,
   beefcut, delimeat, mythical, themepark, carnival, river, lake, painter.
 
-## 4:45pm ET 26 Dec: build 47
+## 3:57pm ET 26 Dec: build 47
 - Closest round 21 live (extra_topics34.py): indep (country independence year), fieldsize (teams or competitors in a league,
   tournament or race), movieyear (861 movies, remakes carry both years), deeptime (years ago, 1,500+), married (times married),
   salary (label Jobs; BLS May 2024 medians rounded to $500, set federal salaries exact), packcount, bytes (label Tech).
@@ -212,6 +212,15 @@
 - Left out on purpose: 2026 movie releases (not sure of dates), Taylor Swift in married, WNBA pay (new CBA), MacBook storage.
 - Closest ideas still unused: pricetag (famous price tags and deals), lightyears (distance to stars), toy and fad years,
   landmark built-year, country borders count, US "how many of them are there" counts, steps in landmarks (data shaky).
+
+## State at 4:00pm ET 26 Dec
+- Bank: 39 Rare rounds, 21 Closest rounds (15 with all-new subjects: 1-6 and 13-21; 7-12 reuse subjects with new numbers).
+- Tests on build 47: test_engine2 failures 0, smoke r38 r39 c20 c21 r4 r11 r19 all 800/800, test_room OK, test_daily OK,
+  day 0 and day 1 daily sets unchanged, all 472 existing round slots identical before and after.
+- Next: Rare 40 and 41 (extra_topics35.py, 36), deepen_05.py, Closest 22 (extra_topics37.py).
+- Rare ideas: job or profession (needs 200+ answers), HIMYM / Gilmore Girls characters, Thai / Korean / Vietnamese dishes,
+  child stars, crime and heist movies, Stephen King titles, things at the beach, city nicknames, kinds of apple, magicians,
+  jewelry and watch brands, motorcycle and bike brands, video game companies, frozen-aisle brands (overlaps lunchbox a bit).
 
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
