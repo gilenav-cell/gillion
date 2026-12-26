@@ -129,6 +129,11 @@
 - Rare ideas still unused: tea (kinds and brands), newspaper, superpower, things people collect, baby animal names, job or
   profession, kinds of apple, famous pirate/outlaw/gangster, kinds of shoe, farm animals.
 
+## 2:35pm ET 26 Dec: build 38
+- Rare round 35 live (extra_topics27.py): teacher, tea, natwonder, influencer, sportsmascot, hsmovie, newspaper, collect.
+- Rare ideas still unused: superpower, baby animal names, job or profession, kinds of apple, famous pirate/outlaw/gangster,
+  kinds of shoe, farm animals, supermodels, Gilmore Girls / Big Bang / HIMYM characters, NHL players, things at a wedding.
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.

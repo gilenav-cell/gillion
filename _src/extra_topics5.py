@@ -215,7 +215,10 @@ _NEWR = [
   'Name a TV drama (not a sitcom or a reality show)', 'Name a famous ship, boat or submarine (real or fictional)',
   'Name a phobia or a very common fear (the thing or the fancy name)'], ["Name a character from Grey's Anatomy", 'Name an Italian dish (more than just a pasta shape)', 'Name a famous castle or palace (real or fictional)',
   'Name a boy band or girl group (any era)', 'Name a famous coach or manager (any sport, real people)', 'Name a Disney Channel or Cartoon Network show',
-  'Name a brand of gum or mints', 'Name a part of a car'],
+  'Name a brand of gum or mints', 'Name a part of a car'], ['Name a fictional teacher, professor, principal or coach at a school', 'Name a kind of tea or a brand of tea',
+  'Name a famous waterfall, volcano, cave or canyon (rock formations count)', 'Name a famous YouTuber, streamer or social media star',
+  'Name a sports team mascot by name (pro or college)', 'Name a movie set in high school', 'Name a newspaper (real or fictional)',
+  'Name something people collect'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
