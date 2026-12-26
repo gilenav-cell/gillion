@@ -200,6 +200,7 @@ CAT_OVERRIDE.update({'bible': 'Titles', 'ship': 'History'})
 CAT_OVERRIDE.update({'college': 'Schools', 'ageat': 'People', 'lasts': 'Everyday Numbers', 'wordcount': 'Books & Words'})
 CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
+CAT_OVERRIDE.update({'duo': 'Famous Pairs', 'gamechar': 'Video Games', 'swiftsong': 'Music'})
 CAT_OVERRIDE.update({'longword': 'Books & Words', 'seconds': 'Everyday Numbers', 'numeral': 'History', 'healthnum': 'Health'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
 DAILY_FRESH = {0: {'r': [_DR['oscar'], _DR['salad'], _DR['sleuth'], _DR['wrestle'], _DR['war']],
@@ -241,7 +242,11 @@ _NEWR = [
   'Name a fictional place (a town, land, school or planet from a movie, show, book or game)',
   'Name a famous person known by just one name (stage names and first-name-only fame both count)',
   'Name a famous female athlete (any sport, any era)', 'Name a one-hit wonder (type the song or the act)',
-  'Name a furniture, mattress or home goods store or brand', 'Name something you see or do at a wedding'],
+  'Name a furniture, mattress or home goods store or brand', 'Name something you see or do at a wedding'], ['Name a famous pair (two people, characters or things that go together - type both)',
+  'Name a Thai, Korean or Vietnamese dish or drink (pad thai territory)', 'Name something to see or do in London or Paris',
+  'Name a famous child star (someone who was famous as a kid)',
+  'Name a video game character (anyone except the Super Mario crew and Pokémon)', 'Name a Taylor Swift song',
+  'Name a kitchen or cookware brand (appliances, pots and pans, containers, grills)', 'Name something you see, bring or do at the beach'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

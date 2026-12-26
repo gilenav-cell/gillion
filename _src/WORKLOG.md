@@ -222,6 +222,14 @@
   child stars, crime and heist movies, Stephen King titles, things at the beach, city nicknames, kinds of apple, magicians,
   jewelry and watch brands, motorcycle and bike brands, video game companies, frozen-aisle brands (overlaps lunchbox a bit).
 
+## 4:25pm ET 26 Dec: build 48
+- Rare round 40 live (extra_topics35.py): duo (label Famous Pairs; people, characters AND things like peanut butter and jelly,
+  because people type those and fuzzy matching was crediting them to real duos), seasian, londonparis, childstar,
+  gamechar (label Video Games; Mario crew and Pokemon are left out on purpose), swiftsong (label Music), kitchenbrand, beach.
+- Reminder: the LAST lines of a Rare list score 100. A cheeky or generic answer added late must be moved up the list
+  ("him and her" scored 100 until moved).
+- Dropped for matching reasons: Blendtec ("blender"), Microplane ("microwave"), Kohler ("cooler"), Chefman ("chef").
+
 ## How to add a round
 1. Write lists in a new extra_topicsNN.py (Rare: simple(ds, text, [question], cat); Closest: numlist + closest(...)).
    Rare files are exec'd inside the tidy-up wrapper in build_data.py (next to extra_topics16/17); Closest files after extra_topics14.
