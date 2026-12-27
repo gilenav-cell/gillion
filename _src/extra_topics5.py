@@ -234,6 +234,8 @@ _NEWC = [
   fam('Name a sport whose full game'), fam('Name a store chain, clothing'), fam('Name a college football program'), fam('Name a European soccer club that has')],
  [fam('Name a company that went public (first'), fam('Name a late-night TV host who launched'), fam('Name a US state where closest to'), fam('Name a Beatles studio album'),
   fam('Name a famous real ship or boat'), fam('Name the act that won the Best New'), fam('Name a last name that ranks'), fam('Name a country where women won the right')],
+ [fam('Name a man People magazine'), fam('Name the player taken with the No. 1'), fam('Name a king or queen of England'), fam('Name the color of the pool ball'),
+  fam('Name a show that won the Emmy'), fam('Name the player on the cover'), fam('Name someone picked as Time'), fam('Name an actor who won the Best Actor')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -269,6 +271,7 @@ CAT_OVERRIDE.update({'nbachamp': 'NBA Champions', 'idol': 'American Idol', 'batt
 CAT_OVERRIDE.update({'wcwin': 'World Cup', 'ncaachamp': 'March Madness', 'swyear': 'Star Wars', 'inaugage': 'Presidents', 'nflborn': 'NFL History', 'dexnum': 'Pok\u00e9dex', 'casesyear': 'Supreme Court', 'ballwt': 'Sports Gear'})
 CAT_OVERRIDE.update({'cfbchamp': 'College Football', 'nflmvp': 'NFL MVPs', 'bestactress': 'Best Actress', 'coastmiles': 'Coastlines', 'gameparts': 'Sports Rules', 'carolyear': 'Christmas Songs', 'eurotitles': 'Champions League', 'shopborn': 'Stores & Brands'})
 CAT_OVERRIDE.update({'suffrage': 'Voting Rights', 'latenight': 'Late Night', 'ipoyear': 'Wall Street', 'shipyear': 'Famous Ships', 'presbirth': 'Presidents', 'surnamerank': 'Last Names', 'beatlesorder': 'The Beatles', 'newartist': 'Grammys'})
+CAT_OVERRIDE.update({'bestactor': 'Best Actor', 'crownyear': 'Kings & Queens', 'maddencover': 'Madden Covers', 'timeperson': 'Person of the Year', 'sexiestman': 'Sexiest Man Alive', 'nbatop': 'NBA Draft', 'emmydrama': 'Emmys', 'poolball': 'Pool Balls'})
 CAT_OVERRIDE.update({'booknum': 'Book Titles', 'sbapps': 'Super Bowl', 'olyevents': 'Olympics', 'parkopened': 'Theme Parks', 'bloodtype': 'Blood Types', 'birthstone': 'Birthstones', 'agencyyear': 'Government', 'stanleyyear': 'Stanley Cup'})
 CAT_OVERRIDE.update({'tvnum': 'TV Titles', 'masters': 'The Masters', 'chromosomes': 'Biology', 'docyear': 'Laws & Documents', 'towin': 'Winning Scores', 'natojoin': 'NATO', 'tonys': 'Broadway', 'versions': 'Tech Releases'})
 CAT_OVERRIDE.update({'bardyear': 'Shakespeare', 'statenps': 'National Parks', 'eujoin': 'Europe', 'faces': 'Shapes', 'movienum': 'Movie Titles', 'timezones': 'Time Zones', 'windscale': 'Wind', 'f1titles': 'Formula 1'})

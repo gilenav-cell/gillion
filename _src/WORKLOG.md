@@ -770,3 +770,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Name/prefix check now also tests every fam() prefix in extra_topics5.py against the new question starts (314 prefixes), and extra_topics5.py is diffed against a copy taken before the edit (0 removed lines).
 - Still free: Best Actor by year, NBA regular-season MVP, kings/queens of England by year crowned, airlines founded, golf score terms, baseball position numbers, letter frequency rank, MLB/NBA team first seasons, director film counts (soft).
 - Closest 40 rounds, 320 subjects.
+
+## Build 111 (27 Dec, ~8:15pm ET) — Closest round 41
+- extra_topics67.py + one `_NEWC` row: sexiestman (shown 1995, abs 14), nbatop (1990, abs 14), crownyear (1800, abs 80), poolball (the 3 ball, abs 4), emmydrama (2015, abs 14), maddencover (Madden 2005, abs 10), timeperson (1980, abs 25, through 2024), bestactor (1985, abs 14).
+- "Winner by year" lists are the easiest firm source left. Unused: NFL/MLB No. 1 picks, Best Director, Emmy comedy, Oscars hosts, NBA regular-season MVP, Cy Young, World Series MVP, Song/Record of the Year, Tony best musical, Pulitzer novels, Daytona/Indy winners, Tour de France, US Open golf/tennis, Ballon d'Or, Miss America, Survivor winners, Roman emperors, British PMs, airlines founded, golf score terms.
+- Closest 41 rounds, 328 subjects.
