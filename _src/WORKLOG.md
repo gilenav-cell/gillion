@@ -686,3 +686,11 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 29 rounds, 232 subjects, asked twice 0. Daily 20/20, 0 old slots changed, failures 0, smoke c 29 = 800/800.
 - From memory: country areas (rounded), rainfall (rounded), justice tenures (whole years through 2025).
 - NEXT: Closest round 30. Unused ideas: Super Bowl winner by year, Kentucky Derby winner by year, directors by films directed, NFL receivers by yards, F1 titles, late-night hosts.
+
+## Build 98 (27 Dec, ~4:20pm ET) — Closest round 30
+- extra_topics56.py + one `_NEWC` row: capitalpop (shown 200,000), sbyear (1990, abs 16), paris2024 (12 golds), dogweight (50 lb), bondorder (number 10, abs 8), bandformed (1985, abs 16), digits (9), carfounded (1925, abs 30).
+- DROPPED: Pixar movies in release order. A Pixar question already exists (list `pixar`, "released closest to"); the build refuses the same list in two slots.
+- Before writing a subject, run the name/prefix check at the top of the build 98 command (list name free, no existing question starts with the prefix).
+- Closest 30 rounds, 240 subjects, asked twice 0. Daily 20/20, failures 0, smoke c 30 = 800/800.
+- From memory, rounded: state capital populations, dog weights, band and car-company founding years.
+- NEXT: Closest round 31. Unused ideas: Kentucky Derby winners by year, directors by films directed, receivers by yards, F1 titles, Disney animated films in order, speed limits, tree ages.

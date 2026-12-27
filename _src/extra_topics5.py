@@ -212,6 +212,8 @@ _NEWC = [
   fam('Name a "Saturday Night Live" cast member'), fam('Name a famous author who wrote closest to'), fam('Name a card or tile game where each player'), fam('Name a country whose international calling code')],
  [fam('Name a country that covers closest to'), fam("Name a country that hosted the men's soccer World Cup"), fam('Name a Supreme Court justice'), fam('Name a city (US or world) where it rains'),
   fam('Name a Marvel Cinematic Universe movie'), fam('Name a retired NFL running back'), fam('Name a movie that won the Best Picture Oscar'), fam('Name an alliance or union of countries')],
+ [fam('Name a US state capital with'), fam('Name a team that won the Super Bowl'), fam('Name a country that won closest to'), fam('Name a dog breed whose'),
+  fam('Name a James Bond movie that was closest to'), fam('Name a band or group that got together'), fam('Name a number or code people use'), fam('Name a car or motorcycle company')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -243,6 +245,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'sbyear': 'Super Bowl', 'capitalpop': 'State Capitals', 'dogweight': 'Dogs', 'bondorder': 'James Bond', 'paris2024': 'Olympics', 'digits': 'Digits', 'bandformed': 'Bands', 'carfounded': 'Car Makers'})
 CAT_OVERRIDE.update({'countryarea': 'Country Sizes', 'wchost': 'World Cup', 'rushing': 'Football', 'scotusyears': 'Supreme Court', 'rainfall': 'Rainfall', 'mcuorder': 'Marvel', 'bestpicture': 'Best Picture', 'members': 'Unions'})
 CAT_OVERRIDE.update({'statehigh': 'High Points', 'nhlgoals': 'Hockey', 'symphonies': 'Composers', 'eyes': 'Eyes', 'snlseasons': 'SNL', 'novels': 'Authors', 'cardhands': 'Card Games', 'dialcodes': 'Dialing Codes'})
 CAT_OVERRIDE.update({'canals': 'Canals', 'proteams': 'Pro Teams', 'pitcherwins': 'Baseball', 'breath': 'Deep Breaths', 'seriesbooks': 'Book Series', 'floors': 'Skyscrapers', 'horsepower': 'Horsepower', 'stateneighbors': 'Neighbors'})
