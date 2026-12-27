@@ -176,6 +176,9 @@ _NEWC = [
   fam('Name a famous purchase, sale, contract, prize or price tag'), fam('Name a ball (from any sport')], [fam('Name an island with an area closest to'), fam('Name a famous athlete who had won closest to'), fam('Name a US state that became a state'),
   fam('Name a star, nebula, galaxy'), fam('Name a famous video game that first came out'), fam('Name a famous person from history or pop culture (no longer living)'),
   fam('Name a famous novel (or any famous storybook)'), fam('Name a famous cartoon, comic or storybook character')],
+ [fam('Name a city or town that sits closest to'), fam('Name a famous coach or manager who has won closest to'), fam('Name a major sporting event, championship or tournament'),
+  fam('Name a gem, metal, mineral or other material'), fam('Name a famous album released closest to'), fam('Name a US national park that covers closest to'),
+  fam('Name a musical that opened on Broadway closest to'), fam('Name a language with closest to')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -207,6 +210,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'albumyear': 'Music', 'broadwayyear': 'Stage & Screen', 'speakers': 'Languages', 'parkarea': 'National Parks', 'eventfirst': 'What Year', 'mohs': 'Science'})
 CAT_OVERRIDE.update({'duo': 'Famous Pairs', 'gamechar': 'Video Games', 'swiftsong': 'Music'})
 CAT_OVERRIDE.update({'longword': 'Books & Words', 'seconds': 'Everyday Numbers', 'numeral': 'History', 'healthnum': 'Health'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
