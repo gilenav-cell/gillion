@@ -95,7 +95,11 @@ body[data-screen="results"] .homemark{top:-26px}
 .roundbox button:disabled{opacity:.3}
 .roundbox .mid{text-align:center}
 .roundbox .lbl{display:block;font:800 10px/1 var(--body);letter-spacing:.2em;color:var(--mute)}
-#round-num{display:block;font:900 52px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:4px 0}
+#round-num{display:block;font:900 52px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:4px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#round-num[hidden],#round-type[hidden]{display:none}
+#round-note{min-height:2.9em}
+#round-type{display:block;box-sizing:content-box;width:132px;height:52px;margin:4px auto 1px;padding:0;border:0;border-bottom:3px solid var(--acc);border-radius:0;background:none;color:inherit;text-align:center;font:900 52px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums;outline:0;caret-color:var(--acc);-webkit-appearance:none;appearance:none}
+#round-type::placeholder{color:var(--mute);opacity:.4}
 .note{display:block;font-size:12px;font-weight:700;color:var(--mute)}
 .played{margin:12px 0 0;font-size:13px;font-weight:700;color:var(--gold);text-align:center}
 .rules{margin:26px 0 18px;padding:0;list-style:none;counter-reset:r;display:grid;gap:12px}
@@ -159,7 +163,7 @@ body[data-screen="results"] .homemark{top:-26px}
   </div>
   <div class="roundbox">
     <button type="button" id="round-prev" aria-label="Previous round" disabled>&#8249;</button>
-    <div class="mid"><span class="lbl">ROUND</span><output id="round-num">01</output><span class="note" id="round-note">Pick the round your group is on</span></div>
+    <div class="mid"><span class="lbl">ROUND</span><output id="round-num" role="button" tabindex="0" aria-label="Round number. Tap to type the round you want.">01</output><input id="round-type" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" enterkeyhint="go" aria-label="Type a round number" hidden><span class="note" id="round-note">Pick the round your group is on</span></div>
     <button type="button" id="round-next" aria-label="Next round">&#8250;</button>
   </div>
   <button type="button" id="start" class="cta">START ROUND <span id="start-num">1</span></button>
@@ -485,9 +489,9 @@ body[data-screen="results"] .homemark{top:-26px}
 </section>
 
 </main>
-<script src="data.js?v=87"></script>
-<script src="engine.js?v=87"></script>
-<script src="scene.js?v=87"></script>
+<script src="data.js?v=88"></script>
+<script src="engine.js?v=88"></script>
+<script src="scene.js?v=88"></script>
 <script>
 (function () {
   'use strict';
@@ -499,7 +503,7 @@ body[data-screen="results"] .homemark{top:-26px}
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 87, updAsked = 0;
+  var BUILD = 88, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -719,10 +723,11 @@ body[data-screen="results"] .homemark{top:-26px}
     if (S.round > roundCount(S.mode)) S.round = roundCount(S.mode);
     var info = E.round(S.mode, S.round, DAY);
     $('round-num').textContent = pad(S.round);
-    $('round-next').disabled = S.round >= info.count;
+    var typing = !$('round-type').hidden;                    // while a round is being typed both arrows stay live, so a tap on one takes the typed number first
+    $('round-next').disabled = S.round >= info.count && !typing;
     $('start-num').textContent = S.round;
-    $('round-prev').disabled = S.round <= 1;
-    $('round-note').textContent = 'Round ' + S.round + ' of ' + info.count + ' \u00b7 new rounds are added at the end';
+    $('round-prev').disabled = S.round <= 1 && !typing;
+    $('round-note').textContent = typing ? 'Type a round from 1 to ' + info.count : 'Round ' + S.round + ' of ' + info.count + ' \u00b7 tap the number to type a round';
     var p = S.played[roundKey()], left = leftGet(roundKey());
     $('played').hidden = p == null && !left;
     if (left) $('played').textContent = 'This round is in progress, ' + Math.min(left.log.length, 8) + ' of 8 answered. START picks it back up.';
@@ -731,6 +736,15 @@ body[data-screen="results"] .homemark{top:-26px}
   }
   function setMode(m) { S.mode = m; save(); renderHome(); }
   function setRound(n) { S.round = Math.max(1, Math.min(roundCount(S.mode), n)); save(); renderHome(); }
+  // Tap the big round number to type the round you want: the number turns into a box of the same size, the phone shows its number pad,
+  // and Enter (or tapping anywhere else) jumps there. A number past the last round lands on the last round.
+  function roundType(open) {
+    var out = $('round-num'), inp = $('round-type');
+    if (open) { inp.value = ''; inp.placeholder = pad(S.round); out.hidden = true; inp.hidden = false; renderHome(); try { inp.focus(); } catch (e) {} return; }
+    if (inp.hidden) return;
+    var n = parseInt(inp.value, 10); inp.hidden = true; out.hidden = false;
+    if (n > 0) setRound(n); else renderHome();
+  }
 
   /* ── Play ── */
   function focusAnswer() { try { $('answer').focus({ preventScroll: true }); } catch (e) { $('answer').focus(); } }
@@ -1591,6 +1605,11 @@ body[data-screen="results"] .homemark{top:-26px}
   $('mode-c').addEventListener('click', function () { setMode('c'); });
   window.addEventListener('resize', fitScene);
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fitScene);
+  $('round-num').addEventListener('click', function () { roundType(true); });
+  $('round-num').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); roundType(true); } });
+  $('round-type').addEventListener('input', function () { var v = this.value.replace(/\D/g, '').slice(0, 3); if (v !== this.value) this.value = v; });
+  $('round-type').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); this.blur(); } else if (e.key === 'Escape') { this.value = ''; this.blur(); } });
+  $('round-type').addEventListener('blur', function () { roundType(false); });
   $('round-prev').addEventListener('click', function () { setRound(S.round - 1); });
   $('round-next').addEventListener('click', function () { setRound(S.round + 1); });
   $('start').addEventListener('click', startRound);
