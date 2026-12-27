@@ -133,7 +133,7 @@ Stuffed shells
 Chicken Marsala|marsala|veal marsala
 Shrimp scampi|scampi
 Tortellini|tortellini in brodo
-Cacio e pepe
+Cacio e pepe|pepe
 Pesto|pesto pasta
 Marinara|pasta marinara|pomodoro|spaghetti marinara
 Antipasto|antipasti
@@ -141,7 +141,7 @@ Fried calamari|calamari
 Chicken piccata|piccata|veal piccata
 Linguine with clams|linguine and clams|clam sauce|vongole
 Italian wedding soup|wedding soup
-Mozzarella sticks|fried mozzarella
+Mozzarella sticks|fried mozzarella|mozzarella
 Italian sub|italian hoagie|italian sandwich
 Arancini|rice balls
 Focaccia
@@ -157,6 +157,15 @@ Puttanesca
 Amatriciana|bucatini all amatriciana
 Arrabbiata|penne arrabbiata
 Aglio e olio|spaghetti aglio e olio
+Meatball sub|meatball sandwich
+Zuppa toscana
+Frittata
+Fritto misto
+Muffuletta
+Pasta alla gricia|gricia
+Sicilian pizza
+Fried ravioli|toasted ravioli
+Eggplant rollatini|rollatini
 Pasta primavera|primavera
 Chicken cacciatore|cacciatore
 Braciole
@@ -168,7 +177,7 @@ Burrata
 Limoncello
 Affogato
 Cioppino
-Frutti di mare|seafood pasta
+Frutti di mare|seafood pasta|frutti
 Carpaccio
 Chicken Francese|francese
 Veal Milanese|chicken milanese|milanese
@@ -182,7 +191,7 @@ Ribollita
 Panzanella
 Bistecca alla Fiorentina|florentine steak|bistecca
 Pasta alla Norma|alla norma
-Sfogliatelle|sfogliatella|lobster tail pastry
+Sfogliatelle|sfogliatella|lobster tail pastry|pastry
 Panettone
 Pizzelle
 Tartufo
@@ -197,6 +206,72 @@ Supplì|suppli
 Bagna cauda
 Gnudi
 Farinata
+Prosciutto e melone
+Cotoletta
+Panzerotti
+Pandoro
+Cassata
+Torrone
+Granita
+Orecchiette with broccoli rabe|orecchiette con cime di rapa
+Pappardelle al cinghiale|wild boar ragu
+Tagliatelle al ragu
+Trofie al pesto
+Agnolotti
+Pizzoccheri
+Canederli
+Risotto alla Milanese
+Risi e bisi
+Frico
+Piadina
+Erbazzone
+Sfincione
+Pasta con le sarde
+Involtini
+Baccala
+Acqua pazza
+Cacciucco
+Brodetto
+Trippa|trippa alla romana
+Lampredotto
+Coda alla vaccinara
+Abbacchio
+Carciofi alla giudia|fried artichokes
+Fiori di zucca|fried zucchini blossoms|zucchini flowers
+Insalata di mare
+Mozzarella in carrozza
+Crostini
+Pappa al pomodoro
+Acquacotta
+Brasato al Barolo|brasato
+Bollito misto
+Cotechino con lenticchie
+Polpettone
+Spiedini
+Arrosticini
+Sartu
+Gatto di patate
+Torta pasqualina
+Pizza rustica|easter pie
+Pizza fritta
+Tramezzini
+Bomboloni
+Maritozzi|maritozzo
+Crostata
+Torta caprese
+Torta della nonna
+Baba al rum|baba
+Pastiera
+Cantucci
+Ricciarelli
+Panforte
+Baci di dama
+Bonet
+Zuppa inglese
+Sbrisolona
+Castagnaccio
+Chiacchiere|crostoli
+Seadas
 """, ['Name an Italian dish (more than just a pasta shape)'], FOOD)
 simple('castle', """
 Buckingham Palace|buckingham

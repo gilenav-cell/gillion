@@ -660,7 +660,7 @@ Desk
 Dresser
 Bookshelf|bookcase
 Nightstand
-Recliner
+Recliner|la z boy|lazboy
 Dining chair|dining chairs|kitchen chair
 Office chair|desk chair|swivel chair
 Mattress
@@ -705,6 +705,22 @@ Vanity
 Chest|trunk
 Hutch|china cabinet
 Bunk bed
+Hope chest|cedar chest
+Loft bed
+Bed frame
+Air mattress
+Chest of drawers
+Mirror
+Piano bench
+Glider
+Patio set
+Sleigh bed
+Platform bed
+Computer desk
+Storage bench
+Window seat
+Medicine cabinet
+Locker
 Daybed
 Chaise lounge|chaise
 Console table
@@ -745,6 +761,56 @@ Box spring
 Cot
 Pew
 Throne
+Highboy
+Lowboy
+Tallboy
+Baker's rack|bakers rack
+Pie safe
+Hoosier cabinet
+Breakfast nook
+Hat stand
+Etagere
+Poker table
+Lift chair
+Barcalounger
+Eames chair|eames lounge chair
+Director's chair|directors chair
+Butterfly chair
+Egg chair
+Barrel chair
+Slipper chair
+Windsor chair
+Ladder-back chair|ladderback
+Bergere
+Fauteuil
+Camelback sofa
+Tuxedo sofa
+Fainting couch
+Recamier
+Tete-a-tete
+Hassock
+Drop-leaf table|drop leaf
+Gateleg table
+Pedestal table
+Trestle table
+Farmhouse table
+Pub table
+Bistro set
+Tea cart
+Washstand
+Chifforobe
+Semainier
+Lingerie chest
+Jewelry armoire
+Steamer trunk
+Barrister bookcase
+Cube organizer
+Media console
+Display case
+Trophy case
+Mudroom bench
+Garden bench
+Sun lounger
 """, ['Name a piece of furniture'], MIX)
 simple('river', """
 Mississippi
@@ -4041,6 +4107,15 @@ APL
 Forth
 Logo
 Nim
+VBA
+Octave
+WebAssembly|wasm
+QBasic|qbasic
+TI-BASIC|ti basic
+Turbo Pascal
+Brainfuck
+Common Lisp
+JScript
 Crystal
 Elm
 CoffeeScript
@@ -4081,6 +4156,60 @@ Batch|batch file
 HyperTalk
 LOLCODE
 RPG
+PL/I|pl1
+JCL
+Haxe
+Eiffel
+Agda
+Coq|rocq
+PureScript
+Miranda
+Emacs Lisp|elisp
+AutoLISP
+GLSL
+HLSL
+XSLT
+T-SQL|tsql
+Cypher
+Datalog
+Odin
+Chapel
+Ballerina
+MoonScript
+Squirrel
+Rexx
+MUMPS
+Befunge
+Malbolge
+Piet
+INTERCAL
+ArnoldC
+Karel
+Blockly
+App Inventor
+GW-BASIC
+Object Pascal
+Modula-2|modula
+Oberon
+CLU
+BCPL
+SNOBOL
+COMAL
+Plankalkul
+FLOW-MATIC
+Autocode
+JOVIAL
+NewtonScript
+Dylan
+LiveScript
+Vala
+Ceylon
+Nemerle
+Mercury
+Rebol
+Wren
+Janet
+Fennel
 """, ['Name a programming language'], SCI)
 simple('dc', """
 Batman

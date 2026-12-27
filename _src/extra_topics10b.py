@@ -1708,7 +1708,7 @@ Robert Kraft|kraft
 George Lucas
 Steven Spielberg
 Tyler Perry
-Magic Johnson
+Magic Johnson|johnson
 J.K. Rowling|jk rowling
 Phil Knight
 Rupert Murdoch|murdoch
@@ -1719,14 +1719,40 @@ J.P. Morgan|jp morgan
 Howard Hughes
 Ted Turner
 Michael Dell|dell
-Jensen Huang|huang
+Jensen Huang|huang|jensen
 Sam Altman|altman
 Tim Cook
 Peter Thiel|thiel
 Jack Dorsey|dorsey
 Selena Gomez
-Sam Bankman-Fried|sbf|sam bankman fried
+Sam Bankman-Fried|sbf|sam bankman fried|bankman
 MacKenzie Scott|mackenzie bezos
+Charles Schwab
+Paul McCartney
+Bruce Springsteen
+Jerry Seinfeld
+Roger Federer
+Arnold Schwarzenegger
+Sheryl Sandberg
+Marc Benioff
+Eric Schmidt
+Reid Hoffman
+Marc Andreessen
+Elizabeth Holmes
+Bill Ackman|ackman
+Barry Diller
+Tom Steyer
+Vivek Ramaswamy
+Michael Rubin
+Tilman Fertitta
+Woody Johnson
+Jacqueline Mars|mars family
+Aristotle Onassis|onassis
+William Randolph Hearst|hearst
+John Jacob Astor|astor
+Peter Jackson
+James Cameron
+Sundar Pichai
 Melinda French Gates|melinda gates
 Dan Snyder|daniel snyder
 Josh Harris
@@ -1759,7 +1785,7 @@ Sara Blakely
 Steve Cohen
 David Tepper|tepper
 Shahid Khan|shad khan
-Arthur Blank
+Arthur Blank|blank
 Ted Leonsis|leonsis
 Dan Gilbert
 Roman Abramovich|abramovich
@@ -1767,6 +1793,65 @@ J.B. Pritzker|pritzker|jb pritzker
 David Geffen|geffen
 T. Boone Pickens|pickens
 Les Wexner|wexner
+Julia Koch
+Eduardo Saverin
+Dustin Moskovitz
+Vinod Khosla
+John Doerr
+Masayoshi Son
+Li Ka-shing
+Gautam Adani
+Francoise Bettencourt Meyers
+John Mars
+Gina Rinehart
+Abigail Johnson
+Ingvar Kamprad
+Alisher Usmanov
+Oleg Deripaska
+Mikhail Prokhorov
+Prince Alwaleed|alwaleed bin talal
+Sultan of Brunei
+Aliko Dangote
+Mohamed Al-Fayed|al fayed
+Leland Stanford
+Andrew Mellon|mellon
+Henry Clay Frick|frick
+Barron Hilton
+Penny Pritzker
+Sumner Redstone
+John Malone|malone
+James Dolan
+Micky Arison
+Leon Black|black
+Stephen Schwarzman
+Henry Kravis
+David Rubenstein
+Jim Simons
+George Kaiser
+Harold Hamm
+Leon Cooperman
+Paul Tudor Jones
+Stanley Druckenmiller
+John Paulson
+Mat Ishbia
+Joe Tsai
+Jimmy Haslam
+Terry Pegula
+Clark Hunt
+Mark Walter
+John Henry
+Bill Koch
+Miuccia Prada
+Tory Burch
+Diane Hendricks
+Meg Whitman
+Changpeng Zhao|cz
+Brian Armstrong
+Michael Saylor
+Palmer Luckey
+Alex Karp
+Doug Burgum
+Steve Bisciotti
 """, ['Name a famous billionaire (real people, living or dead)'], MIX)
 simple('chris', """
 Chris Pratt
