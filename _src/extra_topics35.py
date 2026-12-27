@@ -1235,6 +1235,34 @@ Frisbee|football|playing catch
 Seaweed
 Kids and crowds|kids|children|people|crowds
 Snacks|food|sandwiches|picnic
+Water bottle|bottled water
+Blanket|beach blanket
+Beach bag|tote bag
+Phone|camera|taking pictures|photos|selfie
+Hot sand|burning feet
+Jogging|joggers
+Shark teeth|shark tooth
+Hermit crabs
+Souvenir shop|gift shop|t-shirt shop
+Rides|ferris wheel|amusement park
+Tiki bar|beach bar
+Paddleball|kadima|smashball
+Sandbar
+Trash|litter
+Parking|parking meter
+Bug spray|flies|mosquitoes|bugs
+Wild horses|horses|horseback riding|ponies
+Driving on the beach|4x4|jeep|four wheel drive
+Hammock
+Wetsuit
+Rash guard
+Water shoes
+Lemonade
+Watermelon
+Headphones|earbuds|airpods
+Playing cards|cards
+Fireworks
+Stars|stargazing
 Ice cream|ice cream truck|snow cone|italian ice
 A book|book|reading|magazine
 Hat|sun hat
@@ -1254,7 +1282,7 @@ Rip current|riptide|undertow|flags|red flag
 Lighthouse
 Bonfire|fire|campfire
 Driftwood
-Palm trees|palm tree|palms
+Palm trees|palm tree|palms|trees
 Rocks and jetties|rocks|jetty|jetties
 Metal detector
 Dogs|dog
@@ -1267,13 +1295,29 @@ Whales|whale
 Stingrays|stingray
 Parasailing|parasail|banner plane
 Sea glass
-Horseshoe crab
+Horseshoe crab|horseshoe
 Sand in everything|sand everywhere|sand in your shoes
 Mini golf|putt putt
 Arcade|boardwalk arcade
-Boardwalk treats (fries, taffy, funnel cake)|saltwater taffy|taffy|fudge|boardwalk fries|funnel cake
+Boardwalk treats (fries, taffy, funnel cake)|saltwater taffy|taffy|fudge|boardwalk fries|funnel cake|fries
 Outdoor shower|shower|rinsing off
 Cover-up|coverup|sarong
 Life jacket|life vest
 Aloe|lotion
+Sandpipers|shorebirds
+Sea oats
+Dune fence|sand fence
+Buoys|buoy
+Seals|sea lions
+Seafoam|sea foam
+Lifeguard whistle|whistle
+Henna tattoos|henna tattoo|airbrush t-shirts
+Beach badge|beach tag
+Shibumi shade|shibumi
+Baby powder
+Message in a bottle
+Beach wedding|proposal
+Skinny dipping
+Clamming|digging for clams
+Beachcombing
 """, ['Name something you see, bring or do at the beach'], MIX)

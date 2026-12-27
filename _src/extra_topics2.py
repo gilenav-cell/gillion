@@ -1612,7 +1612,7 @@ Netflix
 Hulu
 Disney+|disney plus
 Max|hbo max|hbo
-Prime Video|amazon prime|prime|amazon prime video|amazon
+Prime Video|amazon prime|prime|amazon prime video|amazon|video
 Apple TV+|apple tv|apple tv plus
 Peacock
 Paramount+|paramount plus|paramount
@@ -1631,6 +1631,52 @@ Crunchyroll
 Fubo|fubotv
 Starz
 Showtime
+Fire TV|fire stick|firestick|amazon fire
+Fox Nation
+Fox One
+Samsung TV Plus
+Redbox
+YouTube Kids
+PBS Kids
+SoundCloud
+Deezer
+Kick
+Rumble
+Vimeo
+Facebook Watch
+RedZone|nfl redzone
+MLS Season Pass
+F1 TV
+Xfinity Stream|xfinity
+Spectrum TV|spectrum
+PlayStation Vue
+Libby
+TuneIn
+Napster|rhapsody
+Vix
+Popcornflix
+ALLBLK|umc
+Zeus Network|zeus
+Lifetime Movie Club
+History Vault
+Google Play Music
+CNN+|cnn plus
+DC Universe
+Mixer
+Rooster Teeth
+FloSports|flo sports
+Bally Sports+|bally sports|fanduel sports network
+Vidgo
+Screambox
+Kocowa
+ChaiFlicks
+Zee5
+SonyLIV
+Now TV|sky go
+Binge
+Kayo
+CBC Gem
+Canal+|canal plus
 AMC+|amc plus
 BritBox
 Shudder
@@ -1685,6 +1731,32 @@ ITVX|itvx
 Crave
 Stan
 Hotstar|disney+ hotstar
+Audiomack
+Last.fm|last fm
+Grooveshark
+Qobuz
+Wondery+|wondery
+Willow
+Big Ten Plus|b1g+
+ACC Network Extra|accnx
+Monumental Sports Network|monumental
+Hi-YAH!|hi yah
+iQIYI
+VRV
+Hayu
+Pantaya
+Globoplay
+Viaplay
+RaiPlay
+SkyShowtime
+Showmax
+Tencent Video
+Youku
+Tving
+Coupang Play
+Viu
+Justin.tv|justin tv
+FilmStruck
 """, ['Name a streaming service'], MIX)
 simple('clothing', """
 Nike
@@ -2554,6 +2626,48 @@ Tourmaline
 Lapis lazuli|lapis
 Obsidian
 Agate
+Black diamond
+Pink diamond
+Blue topaz
+Black pearl
+Fire opal|black opal
+Lab diamond|lab-grown diamond|lab grown diamond
+Infinity Stones|infinity stone
+Heart of the Ocean
+Swarovski crystal|swarovski
+Koh-i-Noor|kohinoor
+Pink Panther diamond|pink panther
+Cat's eye|cats eye
+Star sapphire
+Watermelon tourmaline
+Moldavite
+Goldstone
+Opalite
+Jadeite
+Nephrite
+Azurite
+Calcite
+Celestite
+Serpentine
+Unakite
+Sardonyx
+Chrysoberyl
+Petrified wood
+Moss agate
+Blue lace agate
+Snowflake obsidian
+Rhodolite
+Chrysocolla
+Lepidolite
+Herkimer diamond
+Rutilated quartz
+Green amethyst|prasiolite
+Marcasite
+Lodestone|magnetite
+Apache tear
+Dalmatian jasper|dalmatian stone
+Hawk's eye|hawks eye|blue tiger eye
+Ruby zoisite|zoisite|anyolite
 Jasper
 Alexandrite
 Morganite
@@ -2575,7 +2689,7 @@ Jet
 Coral
 Mother of pearl|abalone
 Hematite
-Pyrite|fools gold
+Pyrite|fools gold|gold
 Fluorite
 Rhodonite
 Rhodochrosite
@@ -2603,6 +2717,22 @@ Sphene
 Demantoid
 Heliodor
 Rhinestone
+Cullinan diamond|cullinan
+Star of India
+Arkenstone
+Paraiba tourmaline|paraiba
+Spessartite|mandarin garnet
+Hessonite
+Uvarovite
+Goshenite
+Dioptase
+Variscite
+Dumortierite
+Thulite
+Pietersite
+Seraphinite
+Larvikite
+Shungite
 """, ['Name a gemstone'], MIX)
 simple('natpark', """
 Yellowstone

@@ -97,6 +97,39 @@ Sticky bun|pecan roll
 Cronut
 Kolache
 Honey bun
+Krispy Kreme|original glazed|krispy kreme doughnut
+Custard-filled doughnut|custard doughnut|custard
+Maple bacon doughnut
+Chocolate chip muffin
+Bran muffin
+Corn muffin
+Banana nut muffin
+Cherry Danish
+Hot cross bun|hot cross buns
+Crumpet
+Donettes|hostess donettes|mini donuts|mini doughnuts
+Pillsbury cinnamon rolls|pillsbury
+Sufganiyot|sufganiyah
+Babka
+Hamantaschen
+Bomboloni
+Berliner
+Pastelito|guava pastry|guava and cheese pastry
+Fry bread
+Fried dough
+Bunuelos
+Cruffin
+Coffee roll
+Oreo doughnut|cookies and cream doughnut
+Homer doughnut|pink sprinkle doughnut|simpsons donut
+Cardamom bun
+Kringle
+Egg tart|pastel de nata|portuguese custard tart
+Pineapple bun
+Biscotti
+Blueberry scone
+Fruit tart
+Mille-feuille|napoleon
 Biscuit
 Banana bread
 Vanilla frosted|vanilla
@@ -136,6 +169,35 @@ Baklava
 Cream puff|profiterole
 Concha|pan dulce
 English muffin
+Voodoo doll doughnut|voodoo doll
+Morning glory muffin
+Honey dip
+Bismarck
+Jelly stick
+Pershing
+Bow tie doughnut
+Butterhorn
+Schnecken
+Spudnut
+BeaverTail
+Oliebollen
+Loukoumades
+Sfinge
+Struffoli
+Youtiao
+Mandazi
+Koeksister
+Pain aux raisins
+Chausson aux pommes
+Canele
+Paris-Brest
+Melon pan
+Anpan
+Semla
+Eccles cake
+Iced bun|finger bun
+Chelsea bun
+Klobasnek
 """, ['Name a kind of doughnut or breakfast pastry'], FOOD)
 simple('museum', """
 The Louvre|louvre

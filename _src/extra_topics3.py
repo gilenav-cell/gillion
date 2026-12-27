@@ -411,7 +411,7 @@ Pork roll, egg and cheese|taylor ham egg and cheese|pork roll egg and cheese
 Scrapple sandwich
 """, ['Name a kind of sandwich'], FOOD)
 simple('soup', """
-Chicken noodle
+Chicken noodle|noodle|noodles
 Tomato
 Clam chowder|chowder
 Minestrone
@@ -432,7 +432,7 @@ Split pea|pea
 Bean soup|navy bean|ham and bean|15 bean|white bean
 Taco soup
 Zuppa Toscana
-Pasta e fagioli|pasta fagioli|pasta fazool
+Pasta e fagioli|pasta fagioli|pasta fazool|pasta
 Potato leek|leek and potato|leek
 Cabbage soup|cabbage
 Beef stew|stew|beef
@@ -450,13 +450,48 @@ Brunswick stew
 Alphabet soup
 Bone broth|broth|chicken broth|bouillon
 Cream of mushroom|mushroom
+Chicken soup
+Chicken tortilla soup
+Chicken and wild rice|wild rice soup|chicken wild rice
+Turkey soup|turkey noodle
+Vegetable beef|beef vegetable
+Beef noodle
+Hamburger soup
+Cheeseburger soup
+White chicken chili
+Cheese soup|cheddar soup
+Cream of broccoli
+Cream of potato
+Mushroom soup
+Mushroom barley
+Sweet potato soup
+Corn soup
+Shrimp bisque
+Manhattan clam chowder|manhattan chowder
+Chicken pot pie soup
+Chicken enchilada soup
+Lemon chicken orzo
+Dumpling soup
+Cup Noodles|cup of noodles|instant noodles|maruchan|cup o noodles
+Consomme
+Tom kha|tom kha gai|coconut soup
+Kimchi stew|kimchi jjigae
+Caldo de res
+Caldo de pollo
+Sopa de fideo|fideo
+Stone soup
+Kreplach
+Harira
+Sinigang
+Seaweed soup|miyeok guk
+Khao soi
 Gazpacho
 Matzo ball
 Lobster bisque|bisque
 Black bean
 Hot and sour
 Borscht
-Corn chowder
+Corn chowder|corn
 Carrot ginger|carrot
 Pumpkin soup|pumpkin
 Cauliflower soup|cauliflower
@@ -486,6 +521,34 @@ Ribollita
 Turtle soup
 Scotch broth
 Cock-a-leekie|cock a leekie
+Sopa de lima
+Ajiaco
+Callaloo
+Pepper pot|pepperpot
+Mondongo
+Egusi
+Pepper soup
+Okra soup
+Stracciatella
+Pappa al pomodoro
+Tortellini en brodo|brodo
+Pot-au-feu|pot au feu
+Pistou
+Shchi
+Solyanka
+Zurek
+Snert
+Cullen skink
+Booyah
+Senate bean soup
+Knoephla
+Soft tofu stew|sundubu
+Bun bo Hue
+Rasam
+Bird's nest soup|birds nest soup
+Shark fin soup
+Kubbeh soup|kubbeh
+Yemenite soup|marak temani
 """, ['Name a kind of soup'], FOOD)
 simple('color', """
 Red

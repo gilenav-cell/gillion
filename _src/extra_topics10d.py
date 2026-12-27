@@ -1262,13 +1262,56 @@ Comb-over|comb over|combover
 Pompadour
 Beehive
 Undercut
-Top knot|topknot
+Top knot|topknot|knot
 Highlights
 Shag
 Lob|long bob
 Flat top|flattop
 Spiky|spiked|spikes
 Slicked back|slick back
+Short hair|short
+Long hair|long
+Low fade|high fade|mid fade|skin fade
+Taper fade
+High ponytail
+Side ponytail
+Low ponytail
+Single braid|side braid
+Side bangs|side-swept bangs|side swept bangs
+Straight|straightened|flat ironed
+Dyed|colored|bleached
+Wig
+Knotless braids
+Karen cut|the karen
+Bieber cut|the bieber
+Emo hair|emo swoop|scene hair
+Hockey hair|flow|lettuce
+High top fade|hi-top fade|high top
+Line up|edge up|shape up
+Hard part
+Butterfly cut
+A-line bob|inverted bob|stacked bob
+Claw clip
+Bubble ponytail
+Crown braid|braided crown|milkmaid braids
+Lowlights
+Streaks|chunky highlights
+Platinum blonde|platinum
+Teased|big hair
+Ringlets
+Tendrils
+Short back and sides
+Textured crop|french crop
+Silk press
+Twist out
+Afro puffs
+Micro braids
+Goddess braids
+Fulani braids
+Senegalese twists
+Passion twists
+Faux locs
+Sisterlocks
 Side part
 Middle part
 Frosted tips
@@ -1293,7 +1336,7 @@ Quiff
 Caesar cut|caesar
 Dutch braids
 Twists
-Bantu knots
+Bantu knots|knots
 Chignon
 French twist
 Jheri curl|jerry curl
@@ -1309,6 +1352,37 @@ Finger waves
 Liberty spikes
 Victory rolls
 Skullet
+Bixie
+Blunt cut
+French bob
+Baby bangs
+Wispy bangs
+Money piece
+Skunk stripe
+Dip dye
+Sock bun
+Waterfall braid
+Rope braid
+Hollywood waves
+Pin curls
+Roller set
+Spiral perm
+Temple fade|temp fade
+Burst fade
+Ivy League|princeton
+Butch cut|burr cut
+Induction cut
+Dorothy Hamill|wedge cut
+Gibson girl
+Marcel wave
+Conk
+Devilock
+Chelsea cut
+Flock of Seagulls
+Tonsure
+Payot|sidelocks
+Queue
+Chonmage
 """, ['Name a hairstyle or haircut'], MIX)
 simple('moneyslang', """
 Bucks|buck

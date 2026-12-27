@@ -26,8 +26,48 @@ Lateral raise|lateral raises
 Chest fly|fly|flyes|pec fly
 Hip thrust|glute bridge|bridge
 Russian twist|russian twists
-Box jump|box jumps
-Kettlebell swing|kettlebell swings
+Box jump|box jumps|jumps
+Kettlebell swing|kettlebell swings|kettlebell
+Tricep kickback
+Front raise
+Pec deck
+Pullover
+Sumo deadlift
+Fire hydrant
+Hip abduction|hip adduction|abductor machine|adductor machine
+Side lunge|lateral lunge
+Reverse lunge
+Walking lunge
+Jump squat
+Back squat
+Sumo squat
+V-up
+Woodchop|wood chopper
+Reverse crunch
+Oblique crunch|side crunch
+Shoulder tap
+Inchworm
+Diamond push-up
+Squat thrust
+Tuck jump
+Skater|speed skater
+Clean and press
+Tire flip
+Rope climb
+Medicine ball slam|ball slam|slam ball
+Band pull-apart
+Monster walk|banded walk
+Nordic curl|nordic hamstring curl
+Concentration curl
+Wrist curl
+Decline press
+Close-grip bench
+Rack pull
+Trap bar deadlift
+Single-leg deadlift
+Curtsy lunge
+Overhead squat
+Box squat
 Clean and jerk|clean|power clean
 Snatch
 Wall sit|wall sits
@@ -53,8 +93,8 @@ Bird dog
 Dead bug
 Clamshell|clamshells
 High knees
-Jump rope|jumping rope
-Battle ropes
+Jump rope|jumping rope|rope
+Battle ropes|ropes
 Sled push
 Turkish get-up|turkish get up
 Muscle-up|muscle up
@@ -76,6 +116,35 @@ Toes to bar
 Heel slide|heel slides
 Straight leg raise
 Sit to stand
+Hollow hold
+L-sit
+Windshield wiper
+Pallof press
+Pike push-up
+Hindu push-up
+Dive bomber push-up|dive bomber
+Clap push-up
+Broad jump
+Hang clean
+Split jerk
+Kettlebell halo
+Kettlebell windmill
+Suitcase carry
+Sledgehammer swings|sledgehammer
+Glute-ham raise|ghr
+Reverse hyper
+Zercher squat
+Sissy squat
+Tibialis raise
+Wall angel
+Cuban press
+Ankle pumps
+Quad set
+Glute set
+Short arc quad|saq
+Long arc quad|laq
+Seated march|seated marching
+Wall slide
 """, ['Name an exercise you would do at the gym (strength or bodyweight)'], SP)
 simple('martial', """
 Karate

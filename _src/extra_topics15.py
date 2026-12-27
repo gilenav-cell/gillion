@@ -482,7 +482,46 @@ Shoulder stretch|cross body shoulder stretch
 Triceps stretch
 Neck roll|neck stretch
 Side bend|side stretch
-Seated twist|spinal twist
+Seated twist|spinal twist|twist
+Tabletop|table top
+Half pigeon
+Half lotus
+Three-legged dog|down dog split|three legged dog
+Wild thing|flip dog
+Forearm stand
+Reverse plank|upward plank
+Crab
+Bird dog
+Superman
+Prayer pose|prayer hands
+Star pose|five-pointed star
+Half splits
+Humble warrior
+Fallen triangle
+Mermaid
+Rabbit
+Crocodile
+Peacock
+Bird of paradise
+Fire log|double pigeon|square pose
+Wind-relieving pose|wind relieving
+Chest stretch|doorway stretch|chest opener
+Lat stretch
+Wrist stretch
+Arm circles
+Shoulder rolls
+Glute stretch
+Lower back stretch
+Trunk twist|torso twist
+Leg swings
+Hip circles
+Couch stretch
+Pancake stretch
+90/90 stretch|90 90
+Dead hang
+Achilles stretch|soleus stretch
+Biceps stretch
+Forearm stretch
 Figure four|piriformis stretch
 Hip flexor stretch
 Straddle|pancake
@@ -493,7 +532,7 @@ Plow
 Lizard
 Frog
 Dolphin
-Garland|malasana|yogi squat
+Garland|malasana|yogi squat|squat
 Dancer
 Side angle|extended side angle
 Reverse warrior
@@ -522,6 +561,31 @@ World's greatest stretch|worlds greatest stretch
 King pigeon
 Scorpion
 Firefly
+Side crow
+Flying pigeon
+Eight-angle pose|eight angle
+Compass pose
+Tortoise
+Heron
+Rooster
+Scale pose|tolasana
+Thunderbolt|vajrasana
+Lion's breath|lion pose|lions breath
+Sugarcane
+Revolved triangle
+Revolved chair
+Revolved half moon
+Skandasana
+Banana pose|bananasana
+Reclined hero
+Reverse prayer
+Chin tuck
+Levator scap stretch
+Upper trap stretch
+Plantar fascia stretch
+Cossack squat
+Jefferson curl
+Iron cross
 """, ['Name a yoga pose or a common stretch'], SP)
 simple('drinkbrand', """
 Gatorade
@@ -540,7 +604,7 @@ Evian
 BodyArmor|body armor
 Vitaminwater|vitamin water
 Rockstar
-5-hour Energy|5 hour energy|five hour energy
+5-hour Energy|5 hour energy|five hour energy|energy
 Bang
 LaCroix|la croix
 Perrier
@@ -560,6 +624,41 @@ Full Throttle
 Amp
 C4
 Bubly
+G2
+Gatorlyte
+Vita Coco
+Muscle Milk
+Core Power
+Bai
+Mio
+Crystal Light
+Starbucks Doubleshot|doubleshot
+Rip It
+Game Fuel
+Four Loko
+LMNT
+DripDrop|drip drop
+BioSteel
+Biolyte
+Pocari Sweat
+Niagara
+Crystal Springs
+Sparkletts
+Good & Gather|good and gather
+Alkaline88
+Blk
+Culligan
+Primo
+Zico
+Roar
+Yerbae
+Jolt
+Mountain Dew Energy|mtn dew energy|mtn dew rise
+Xyience
+3D Energy
+Kill Cliff
+Raze
+Carabao
 Core
 Nestlé Pure Life|pure life|nestle
 Kirkland|kirkland signature
@@ -578,14 +677,14 @@ Hint
 Nuun
 Electrolit
 Zoa
-Guayakí|guayaki|yerba mate
+Guayakí|guayaki|yerba mate|yerba
 Sparkling Ice
 Aha
 LIFEWTR|life water|lifewater
 Great Value
 Member's Mark|members mark
 G Fuel|gfuel
-Mountain Dew Kickstart|kickstart
+Mountain Dew Kickstart|kickstart|mountain dew
 Bucked Up
 Ryse
 Lucozade
@@ -598,4 +697,37 @@ Gerolsteiner
 Volvic
 Venom
 Uptime
+All Sport
+Sqwincher
+Skratch Labs|skratch
+Aquarius
+Harmless Harvest
+Penta
+Waiakea
+Mananalu
+Open Water
+Richard's Rainwater|richards rainwater
+Eldorado
+Diamond Springs
+Hinckley Springs
+Sierra Springs
+Ty Nant
+Highland Spring
+Buxton
+Badoit
+Vittel
+Apollinaris
+Borjomi
+Antipodes
+Bling H2O
+Solan de Cabras
+Vichy Catalan
+Ciel
+Bonafont
+Mineragua
+Vintage Seltzer
+Relentless
+Krating Daeng
+Lipovitan
+M-150
 """, ['Name an energy drink, sports drink or bottled water brand'], MIX)

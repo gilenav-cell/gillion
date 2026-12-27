@@ -22,7 +22,7 @@ Invincibility|invulnerability|indestructible|bulletproof|being bulletproof
 Seeing the future|precognition|predicting the future|future sight|clairvoyance|psychic
 Super hearing|hearing
 Stretching|elasticity|stretchy|elastic
-Web-slinging|shooting webs|webs|web shooting|spider powers
+Web-slinging|shooting webs|webs|web shooting|spider powers|spidey
 Breathing underwater|water breathing|underwater breathing
 Talking to animals|speaking to animals|animal communication
 Super intelligence|super smart|genius|intelligence
@@ -40,6 +40,31 @@ Wind powers|wind|air|controlling air|airbending|aerokinesis
 Controlling metal|magnetism|metal|magnetic powers
 Duplication|cloning yourself|cloning|multiplying|clones
 Super jumping|super jump|jumping|leaping
+Super agility and reflexes|agility|reflexes|super reflexes|super agility
+Never aging|not aging|eternal youth|staying young
+Wings
+Talking to the dead|seeing ghosts|talking to ghosts
+Lie detection|knowing when people lie|truth powers|lasso of truth
+Erasing memories|memory wipe|memory erasing
+Explosions|exploding things|making things explode|blowing things up
+Being rich|rich
+Gadgets and tech suits|gadgets|super suit|iron man suit
+Perfect aim|never missing|super aim|accuracy
+Turning into the Hulk|hulking out
+Taking away powers|power negation|cancelling powers|nullifying powers
+Creating anything|creation|making things appear
+Surviving in space|breathing in space|space travel
+Camouflage|blending in
+Echolocation|sonar|radar sense
+Steel skin|turning into metal|metal skin
+Levitation
+Lava powers|lava|magma
+Sand powers|sand
+Acid powers|acid spit
+Vampire powers|vampirism
+Werewolf powers|turning into a werewolf
+Disintegration|disintegrating things
+Transmutation|alchemy
 Claws|retractable claws
 Sonic scream|super scream|scream
 Energy blasts|energy beams|blasts|energy
@@ -75,6 +100,15 @@ Super swimming|swimming
 Knowing everything|omniscience
 Unlimited power|omnipotence|all powers
 Density control
+Dimension hopping|multiverse travel|dimensional travel
+Bouncing
+Eating anything
+Hair control|prehensile hair
+Omnipresence|being everywhere
+Pocket dimension|bag of holding
+Extra arms|extra limbs
+Tentacles
+Quills and spikes|spikes|quills
 """, ['Name a superpower'], POP)
 simple('baking', """
 Flour|all purpose flour
