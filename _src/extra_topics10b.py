@@ -572,6 +572,22 @@ Cagliari
 Livorno
 Bolzano
 Trento
+Brescia
+Taranto
+Ischia
+Herculaneum|ercolano
+Caserta
+Cefalu
+Alberobello
+Aosta
+Rapallo
+Stresa
+Sirmione
+Volterra
+Spoleto
+Viterbo
+Ostia
+Anzio
 Lecce
 Matera
 Orvieto
@@ -606,6 +622,81 @@ Trapani
 Civitavecchia
 Viareggio
 Vernazza|monterosso|riomaggiore|manarola
+Sassari
+Olbia
+Alghero
+Ostuni
+Otranto
+Gallipoli
+Foggia
+L'Aquila|laquila
+Urbino
+Pesaro
+Varese
+Corniglia
+Prato
+Pistoia
+Frascati
+Procida
+Benevento
+Avellino
+Potenza
+Cosenza
+Catanzaro
+Tropea
+Ragusa
+Noto
+Modica
+Belluno
+Merano
+Courmayeur
+Novara
+Alessandria
+Cuneo
+Reggio Emilia
+Imola
+Rovigo
+Chioggia
+Bassano del Grappa|bassano
+Pordenone
+Gorizia
+Aquileia
+Grosseto
+Massa
+Carrara
+Savona
+Imperia
+Ventimiglia
+Desenzano|desenzano del garda
+Riva del Garda
+Lecco
+Sondrio
+Bormio
+Livigno
+Terni
+Foligno
+Gubbio
+Todi
+Rieti
+Frosinone
+Cassino
+Gaeta
+Campobasso
+Chieti
+Teramo
+Ascoli Piceno
+Macerata
+Loreto
+Barletta
+Trani
+Monopoli
+Polignano a Mare
+Crotone
+Enna
+Caltanissetta
+Nuoro
+Oristano
+Savoca
 """, ['Name a city or town in Italy'], MIX)
 simple('dwelling', """
 House|home
@@ -1702,12 +1793,12 @@ Luka Sabbat
 simple('explorer', """
 Christopher Columbus|columbus
 Neil Armstrong|armstrong
-Lewis and Clark|meriwether lewis|william clark|lewis|clark
+Lewis and Clark|meriwether lewis|william clark|lewis|clark|william
 Marco Polo
 Ferdinand Magellan|magellan
 Buzz Aldrin|aldrin
 Amelia Earhart|earhart
-Ponce de León|ponce de leon|juan ponce de leon
+Ponce de León|ponce de leon|juan ponce de leon|leon
 Sir Francis Drake|francis drake|drake
 Captain James Cook|captain cook|james cook|cook
 Hernán Cortés|cortes|hernando cortez|cortez
@@ -1717,7 +1808,7 @@ John Glenn|glenn
 Sally Ride
 Vasco da Gama|da gama
 Amerigo Vespucci|vespucci
-Captain John Smith|john smith
+Captain John Smith|john smith|smith
 Henry Hudson|hudson
 Daniel Boone|boone
 Francisco Pizarro|pizarro
@@ -1727,7 +1818,7 @@ Ernest Shackleton|shackleton
 Edmund Hillary|sir edmund hillary|hillary
 Yuri Gagarin|gagarin
 Sir Walter Raleigh|walter raleigh|raleigh
-Charles Lindbergh|lindbergh
+Charles Lindbergh|lindbergh|charles
 Roald Amundsen|amundsen
 Jacques Cartier|cartier
 Samuel de Champlain|champlain
@@ -1737,7 +1828,7 @@ Alan Shepard|shepard
 Jim Lovell|lovell
 Christa McAuliffe|mcauliffe
 Davy Crockett|crockett
-Michael Collins
+Michael Collins|collins
 Mae Jemison|jemison
 Robert Peary|peary
 David Livingstone|livingstone|dr livingstone
@@ -1746,15 +1837,21 @@ John Cabot|cabot
 Erik the Red|eric the red
 Chris Hadfield|hadfield
 Scott Kelly
+Charles Darwin|darwin
+Pete Conrad
+William Shatner|shatner
+Jeff Bezos|bezos
+Richard Branson|branson
+John Wesley Powell|powell
 Mark Kelly
-Sunita Williams|suni williams
+Sunita Williams|suni williams|williams
 Gus Grissom|grissom
 Gene Cernan|cernan
-Kit Carson
+Kit Carson|carson
 Tenzing Norgay|tenzing
 Robert Falcon Scott|captain scott|scott of the antarctic
-Richard Byrd|admiral byrd|byrd
-Matthew Henson|henson
+Richard Byrd|admiral byrd|byrd|richard
+Matthew Henson|henson|hansen
 George Mallory|mallory
 Henry Morton Stanley|stanley
 La Salle|robert de la salle|sieur de la salle
@@ -1780,6 +1877,63 @@ Guion Bluford|bluford
 Eileen Collins
 Peggy Whitson
 Butch Wilmore
+Jedediah Smith
+Mungo Park
+Richard Francis Burton
+John Hanning Speke|speke
+Pedro Cabral|cabral
+Martin Frobisher|frobisher
+William Baffin|baffin
+Alexander Mackenzie|mackenzie
+Frederick Cook
+Fridtjof Nansen|nansen
+Douglas Mawson|mawson
+John Franklin|sir john franklin
+Reinhold Messner|messner
+Percy Fawcett
+Hiram Bingham
+Freya Stark
+Nellie Bly
+Isabella Bird
+Mary Kingsley
+Burke and Wills
+Jacques Piccard|piccard
+Don Walsh
+Sylvia Earle
+Victor Vescovo
+Steve Fossett
+Ed White
+Alan Bean
+Harrison Schmitt
+Jack Swigert
+Fred Haise
+Wally Schirra
+Gordon Cooper
+Scott Carpenter
+Deke Slayton
+Frank Borman
+Bill Anders
+John Young
+Charlie Duke
+Edgar Mitchell
+Judith Resnik
+Ronald McNair
+Kathryn Sullivan
+Shannon Lucid
+Story Musgrave
+Alexei Leonov|leonov
+Yang Liwei
+Ilan Ramon
+Eytan Stibbe
+Christina Koch
+Jessica Meir
+Victor Glover
+Reid Wiseman
+Jeremy Hansen
+Frank Rubio
+Doug Hurley
+Bob Behnken
+Jared Isaacman
 """, ['Name a famous real-life explorer or astronaut'], MIX)
 simple('golfer', """
 Tiger Woods|tiger

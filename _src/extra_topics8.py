@@ -805,7 +805,7 @@ East-West Shrine Bowl|shrine bowl
 Hula Bowl
 """, ['Name a college football bowl game'], SP)
 simple('pitch', """
-Fastball|four-seam fastball|four seam|heater
+Fastball|four-seam fastball|four seam|heater|pitch
 Curveball|curve
 Slider
 Changeup|change up|change
@@ -820,6 +820,8 @@ Sweeper
 Slurve
 Eephus
 Spitball|spitter
+Wild pitch
+Slow curve|slow curveball
 Circle change|circle changeup
 Knuckle curve
 Palmball
@@ -833,6 +835,12 @@ Shuuto|shuto
 Brushback|brushback pitch
 Beanball
 Pitchout
+Fosh
+Emery ball|scuffball
+Shine ball
+Death ball
+Hesitation pitch
+Knuckle change
 """, ['Name a type of pitch in baseball'], SP)
 
 # ── Titles ──

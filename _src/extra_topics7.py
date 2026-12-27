@@ -211,6 +211,7 @@ Tongue
 Back ribs|beef ribs
 Burnt ends
 Sirloin tip
+Plate ribs|dino ribs
 Ribeye cap|spinalis
 Cowboy steak|cowboy ribeye
 Strip loin
@@ -234,6 +235,20 @@ Medallions
 Merlot steak
 Petite sirloin
 Ball tip
+Club steak
+Flanken|flanken ribs
+Short loin
+Shoulder clod|clod
+Mock tender
+Teres major|petite tender
+Spider steak|oyster steak
+Baseball steak|baseball cut
+Seven-bone roast|7-bone roast|seven bone
+Cross rib roast|cross rib
+Silverside
+Topside
+Navel
+Knuckle
 """, ['Name a cut of beef or steak'], FOOD)
 simple('seas', """
 Atlantic Ocean|atlantic

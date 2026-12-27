@@ -146,7 +146,7 @@ Coles
 """, ['Name a grocery store chain'], MIX)
 simple('fbpos', """
 Quarterback|qb
-Running back|rb|halfback|tailback
+Running back|rb|halfback|tailback|back
 Wide receiver|receiver|wr|wideout
 Linebacker|lb|middle linebacker|outside linebacker
 Kicker|placekicker
@@ -160,11 +160,20 @@ Offensive tackle|tackle|left tackle|right tackle
 Guard|offensive guard|left guard|right guard
 Defensive tackle|dt|nose tackle|nose guard
 Fullback|fb
+Slot receiver|slot
 Long snapper
 Kick returner|returner|punt returner
 Holder
 Nickelback|nickel
 Gunner
+H-back
+Split end
+Flanker
+Wingback
+Dimeback|dime back
+Upback|personal protector
+Jammer
+Kickoff specialist
 """, ['Name a position on a football team'], SP)
 simple('mythical', """
 Dragon
@@ -5595,7 +5604,7 @@ Goopy Geer
 Foxy
 Bosko
 """, ['Name a Looney Tunes character'], TV_)
-simple('nut', "Peanut|peanuts|butter|peanut butter\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut\nMarcona almond\nButternut\nCandlenut\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut", ['Name a kind of nut'], FOOD)
+simple('nut', "Peanut|peanuts|butter|peanut butter|monkey nut|groundnut|goober|goobers|ground nut\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts|pinon|pignoli|pinyon\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nBuckeye|horse chestnut\nLug nut\nWing nut\nHex nut\nPalm nut\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut|chufa\nMarcona almond\nButternut\nCandlenut|kukui nut|kukui\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut\nMongongo nut|mongongo\nParadise nut|sapucaia\nKaruka\nYeheb nut|yeheb\nBambara groundnut|bambara\nBreadnut|maya nut|ramon nut\nHican\nBitternut|bitternut hickory\nMockernut\nNangai nut|canarium nut\nOkari nut\nSouari nut\nGabon nut|coula\nRed walnut", ['Name a kind of nut'], FOOD)
 simple('bondbat', """
 Daniel Craig|craig
 Christian Bale|bale

@@ -10,7 +10,7 @@ George O'Malley|george|omalley
 Richard Webber|webber|richard|the chief
 Mark Sloan|mark|mcsteamy|sloan
 Callie Torres|callie|torres
-Arizona Robbins|arizona
+Arizona Robbins|arizona|robbins
 Lexie Grey|lexie|little grey
 Owen Hunt|owen
 April Kepner|april|kepner
@@ -40,6 +40,8 @@ Thatcher Grey|thatcher
 Adele Webber|adele
 Joe the bartender|joe
 Shane Ross|shane
+Nicole Herman
+Blue Kwan|benson kwan
 Leah Murphy|leah
 Heather Brooks|mousey|heather
 Penny Blake|penny
@@ -70,6 +72,37 @@ Kai Bartley|kai
 Sofia Robbin Sloan Torres|sofia
 Tuck|tucker jones
 Harriet Kepner-Avery|harriet
+Nurse Tyler|tyler christian
+Dylan Young
+Hannah Davies
+Mary Portman
+Colin Marlow
+Harper Avery
+Robert Stark
+Eli Lloyd
+Carolyn Shepherd
+Carlos Torres
+Matthew Taylor
+Paul Stadler
+Alana Cahill
+Isaac Cross
+Sam Bello
+Vik Roy
+Marie Cerone|cerone
+Betty Nelson|brittany dickinson
+Leo Hunt
+Allison Hunt
+Scout Lincoln|scout
+Luna Ashton|luna
+Michael Lin
+David Hamilton
+Lauren Boswell
+Jimmy Evans
+Evelyn Hunt
+Barbara Robbins
+Casey Parker
+Zander Perez
+Louise O'Malley
 """, ["Name a character from Grey's Anatomy"], POP)
 simple('italian', """
 Pizza|margherita pizza|pizza margherita

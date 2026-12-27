@@ -501,6 +501,7 @@ Heptathlon
 Race walk|race walking|20k walk|speed walking|20 km walk
 Half marathon
 Cross country
+3,000 meters|3k
 3,200 meters (two mile)|two mile|2 mile|3200|3200m|3200 meters|3000 meters|3000m|3000
 60 meters|60m|60 meter dash|55 meters|55m|55 meter dash|60|55
 4x800 relay|4x800|4 by 800|two mile relay
@@ -522,6 +523,13 @@ Tug of war
 Marathon race walk relay|mixed walk relay
 Softball throw
 Wheelchair racing|wheelchair race
+50 km race walk|50k race walk
+4x1600 relay|4xmile relay|4x mile
+Swedish relay
+Standing high jump
+Standing triple jump
+Club throw
+Octathlon
 """, ['Name a track and field event'], SP)
 simple('bondfilm', """
 Skyfall

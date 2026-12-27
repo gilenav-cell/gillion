@@ -303,7 +303,7 @@ OSHA
 USDA|department of agriculture|agriculture
 FTC
 NIH|national institutes of health
-Federal Reserve|the fed|fed
+Federal Reserve|the fed|fed|reserve
 Coast Guard
 US Marshals|marshals
 HUD|housing and urban development
@@ -312,6 +312,17 @@ Department of Transportation|dot|transportation
 NOAA
 National Weather Service|nws|weather service
 Census Bureau|census
+Army Corps of Engineers|corps of engineers
+USAID
+NCIS
+Capitol Police
+AmeriCorps
+Surgeon General
+NSF|national science foundation
+Bureau of Prisons|federal bureau of prisons
+Nuclear Regulatory Commission|nrc
+Army Reserve|reserves
+Merchant Marine
 Peace Corps
 Department of Labor|labor department
 Department of the Interior|interior
@@ -338,11 +349,48 @@ National Archives
 Patent Office|uspto|patent and trademark office
 US Mint|mint
 DARPA
-CFPB|consumer financial protection bureau
+CFPB|consumer financial protection bureau|consumer
 EEOC
 NLRB
 GAO
 Selective Service
+National Geospatial-Intelligence Agency|nga
+National Reconnaissance Office|nro
+Defense Intelligence Agency|dia
+Director of National Intelligence|odni|dni
+CISA|cybersecurity and infrastructure security agency
+Postal Inspection Service|postal inspectors
+Federal Protective Service
+Public Health Service
+Bureau of Labor Statistics|bls
+NIST|national institute of standards and technology
+Bureau of Indian Affairs|bia
+Indian Health Service
+Bureau of Reclamation
+Bureau of Engraving and Printing
+Copyright Office
+FERC|federal energy regulatory commission
+Federal Housing Administration|fha
+Consumer Product Safety Commission|cpsc
+NHTSA
+Office of Management and Budget|omb
+Joint Chiefs of Staff|joint chiefs
+National Security Council|nsc
+Tennessee Valley Authority|tva
+Export-Import Bank|ex-im bank
+National Endowment for the Arts|nea
+Federal Election Commission|fec
+CFTC|commodity futures trading commission
+FinCEN
+Defense Logistics Agency
+Missile Defense Agency
+Civil Air Patrol
+Park Police|us park police
+Voice of America
+Railroad Retirement Board
+Office of Personnel Management|opm
+General Services Administration|gsa
+Pension Benefit Guaranty Corporation|pbgc
 """, ['Name a US federal agency, department or military branch'], HIST if 'HIST' in globals() else MIX)
 simple('magazine', """
 Time

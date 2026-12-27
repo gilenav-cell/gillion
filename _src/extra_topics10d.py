@@ -1534,7 +1534,7 @@ Plus sign|plus
 Equals sign|equal sign|equals
 Slash|forward slash
 Underscore
-Brackets|square brackets
+Brackets|square brackets|square
 Backslash|back slash
 Tilde
 Ellipsis|dot dot dot
@@ -1544,6 +1544,14 @@ Less than sign|less than|greater than|angle brackets|greater than sign
 Em dash|en dash
 Pipe|vertical bar
 Bullet point|bullet
+Check mark|checkmark
+Upside-down question mark|inverted question mark|upside down question mark
+Pound sterling sign|british pound sign|pound symbol
+Registered trademark symbol|registered symbol|registered sign
+Plus-minus sign|plus or minus|plus minus
+Not equal sign|does not equal|not equals
+Square root sign|radical sign|square root
+Yen sign|yen
 Degree symbol|degree
 Cent sign|cent
 Copyright symbol|copyright
@@ -1559,6 +1567,25 @@ Interrobang
 Pilcrow|paragraph mark|paragraph symbol
 Section sign
 Infinity sign|infinity
+Upside-down exclamation point|inverted exclamation point|upside down exclamation point
+Approximately equal sign|approximately sign|almost equal
+Dagger|obelisk
+Double dagger
+Guillemets
+Cedilla
+Circumflex
+Macron
+Prime symbol|prime mark
+Numero sign
+Per mille sign|per mille
+Lozenge
+Asterism
+Manicule|index symbol
+Ditto mark|ditto
+Therefore sign|therefore
+Shekel sign|shekel
+Rupee sign|rupee
+Won sign
 """, ['Name a punctuation mark or keyboard symbol (not a letter or a number)'], MIX)
 simple('babygear', """
 Diapers|diaper
@@ -1597,11 +1624,25 @@ Diaper pail|diaper genie
 Sound machine|white noise machine
 Night light|nightlight
 Thermometer
-Nasal aspirator|nose frida|nosefrida|snot sucker|bulb syringe
+Nasal aspirator|nose frida|nosefrida|snot sucker|bulb syringe|snot
 Baby shampoo|baby wash|baby soap
 Baby lotion|baby oil|lotion
 Baby powder
 Sleep sack|sleepsack
+Hats|baby hat
+Pajamas|sleepers|footie pajamas
+Baby shoes|shoes
+Laundry detergent|dreft
+Cloth diapers
+Jogging stroller
+Nursing bra
+Minivan|bigger car
+Vaseline|aquaphor
+Hairbrush|baby brush|comb
+First aid kit
+Infant Tylenol|tylenol
+Baby wrap
+Baby food maker
 Socks|booties
 Hat|beanie
 Mittens
@@ -1633,4 +1674,34 @@ Baby book|memory book
 Car mirror
 Gas drops|gripe water
 Wagon
+Wipe warmer
+Moses basket
+Co-sleeper|bedside sleeper
+Bandana bibs
+Snowsuit|bunting
+Swim diapers
+Nursing pads
+Nipple cream|lanolin
+Diaper caddy
+Stroller organizer
+Stroller rain cover|rain cover
+Travel crib
+Double stroller
+Car seat base
+Car window shade|sun shade
+Blackout curtains
+Closet dividers
+Baby hangers|hangers
+Bath seat
+Bath toys|rubber duck
+Baby scale
+Medicine syringe|medicine dropper
+Saline drops
+Cradle cap brush
+Baby sunscreen|sunscreen
+Stroller bug net|mosquito net
+Sun hat
+Sophie the Giraffe
+Bottle nipples
+Vitamin D drops
 """, ['Name something you buy or need for a new baby (gear and supplies, not food)'], MIX)
