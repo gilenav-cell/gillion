@@ -748,3 +748,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Tried states in alphabetical order: ALREADY EXISTS (build caught "question in two slots"). Taken subjects found while looking: Summer Olympic hosts, World Series by year, World Cup hosts, Heisman by year, halftime performers, Scrabble tiles, Monopoly prices, zodiac, consoles, statehood year, college founding/enrollment, bridge lengths, stadium capacity, landmark/invention/toy/video game years. Grep data.js before writing a list.
 - Closest 37 rounds, 296 subjects.
 - NEXT: Closest round 38. Ideas left: World Cup WINNERS by year, tree ages, Emmy wins, college football titles, euro adoption, flight times, letter frequency, president children counts.
+
+## Build 107 (27 Dec, ~6:15pm ET) — Closest round 38
+- extra_topics64.py + one `_NEWC` row: swyear (shown 2000, abs 15), ncaachamp (1990, abs 14, 1980+), inaugage (age 45, abs 12), ballwt (15 oz, ratio 4), dexnum (100, ratio 3), wcwin (2010, abs 16, men+women through 2023; 2026 men's winner NOT included, unknown to me), casesyear (1900, abs 50), nflborn (1935, abs 25).
+- Closest bank is very saturated: grepped ~200 existing Closest questions before choosing. Still free after this round: college football champions by year (BCS/CFP era), Best Actor/Actress by year, Indy/Daytona, MLB/NBA team first seasons, Emmy wins, tree ages, letter frequency, flight times, mineral hardness, president children counts.
+- fam('Name a Star Wars') would also match the Rare "Name a Star Wars character": prefix lengthened.
+- Closest 38 rounds, 304 subjects.
