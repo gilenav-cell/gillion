@@ -807,3 +807,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Name grep + prefix check ran clean (0 clashes) before any edit this time.
 - Ideas left: Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years, sugar grams (soft), AKC breed ranks (soft), celebrity kid counts (overlaps families), Army officer ranks, QB Super Bowl wins (overlaps), movie Oscar nominations (mirror), famous trials (too grim).
 - Bank: Rare 43, Closest 46 (368 subjects).
+
+## Build 117 (27 Dec, ~11:45pm ET) — Closest round 47
+- extra_topics73.py + one `_NEWC` row: podyear (shown 2018, abs 6), sbmvp (2012, abs 14, through 2025 game), instafollow (300 million, ratio 2.5, late 2025), bandsplit (2010, abs 16), headcount (300,000, ratio 3), daytona (2015, abs 14), weeksatone (14 weeks, ratio 2), mlbborn (1900, abs 30).
+- New approach for soft-but-fun numbers (employees, followers): only with RATIO scoring, where a 10% error costs under 10 points. Flagged to Gil as approximate.
+- Ideas left: heavyweight champs, Olympic 100m champions, sneaker launch years, AKC breed ranks, continent country counts (tiny), Harry Potter chapter counts (tiny), Pokemon per generation, Scrabble tile counts, album weeks at No. 1, everyday prices (ratio), college acceptance rates (ratio), sugar grams (ratio).
+- Bank: Rare 43, Closest 47 (376 subjects).
