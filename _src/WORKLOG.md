@@ -590,3 +590,15 @@ day-1 Closest questions were word-for-word repeats of day 0, and every Closest s
 2. Then Closest rounds 28-50 (append rows), then Rare 44-50.
 3. Old-lane themes for rows 0-11: 0 geography/places, 1 sports, 2 what year, 3 science and nature, 4 pop culture and games, 5 dates and milestones,
    6 money, words and everyday numbers, 7 mixed bag.
+
+### Build 89 (27 Dec, 11:18am ET) — first repeat-replacement batch
+- New files extra_topics45.py (latitude, nbapoints, discovery, littersize, teeth) and extra_topics46.py (boxoffice, eralen, buildtime, rpm, sleephours).
+- _FRESH[(lane, 0)] filled for all 8 lanes; pres main -> buildtime, elem main -> teeth (both retired for good, Gil's family was tired of them).
+- lockcheck: Closest subjects 177, asked twice 39 (was 47). Daily 20/20, Rare untouched, smoke 800/800 on rounds 3, 6, 8, 9, 12, 13, 20.
+- Remaining repeat slots (39), by batch: r=1: state, racedist, tech, planet, tvshow, legalage, uscash, scoreplay. r=2: country, jersey, war, sides, gamecount,
+  days12, numword, civics. r=3: continent, nfl, swift, gestation, runtime, anniv, roman, greekletter. r=4: mountain, (lane 1 teamsize is NOT a repeat, leave it),
+  eventyear, bodycount, songnum, holiday, maxscore, temperature. r=5: landmark, seasonlen, console, unitlen, monopoly, zodiac, strings, scoville.
+- Planned batch 2 (r=1): lakearea, careerlen, teamfounded, wildcount, gamesales, cityfounded, fxrate, hertz.
+- Idea pool not used yet: borders (countries by neighbours), heartrate, wpm, athlete weight, stairs/steps of landmarks, alphabet letters, keys and buttons,
+  album counts, Oscar acting nominations (moving), World Cup appearances (moving in 2026), sugar grams (too close to calories), brand founding year (too close to tech).
+- Remember: with the lock, the target players see is the SECOND one written for each subject. Put the best number second.
