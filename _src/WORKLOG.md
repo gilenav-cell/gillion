@@ -782,3 +782,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Five of eight are not by-year. Non-year ideas left: Olympic host-country counts, chess piece values, karat/octane tiny lists, thing-with-N-points (soft), actor recurring-role counts (soft).
 - By-year ideas left: Roman emperors, British PMs, Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, women's Wimbledon, Olympic 100m champions, Oscars hosts, Best Animated Feature, heavyweight champs, Tour de France, airlines founded.
 - Closest 42 rounds, 336 subjects.
+
+## Build 113 (27 Dec, ~9:25pm ET) — Closest round 43
+- extra_topics69.py + one `_NEWC` row: gradeage (shown age 13, abs 5), oscarhost (2000, abs 14, through 2025), armyunit (100 soldiers, ratio 4), leaderyear (1940, abs 30), bestanimated (2020, abs 8), olyhosts (4 Games, abs 4, through 2026 Winter), airlineborn (1980, abs 25), romeemperor (50 AD, abs 100).
+- A `;` inside a decoy message also breaks the build (not only inside names).
+- CLOSEST NOW EQUALS RARE: 43 and 43. Seven more of each to reach 50/50.
+- Ideas left (by year): British PMs, Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, women's Wimbledon, Olympic 100m champions, heavyweight champs, Tour de France, aircraft first flights. Non-year: chess piece values, karat/octane, Yahtzee scores, poker chip colors, state Scrabble scores (computed), movie Oscar nominations.
