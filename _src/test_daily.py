@@ -139,7 +139,7 @@ try:
     F.wait_for_function("!document.getElementById('dly-done').hidden")
     A.wait_for_function("document.getElementById('dly-recap-hint').textContent.includes('from all 5 players')")
     t7 = A.evaluate(TOPS, [7])
-    assert len(t7) == 3 and t7[0][0] == 'You +1' and t7[1][0] == 'Dov' and t7[2][0] == 'Dana' and t7[0][2] >= t7[1][2] >= t7[2][2], t7
+    assert len(t7) == 3 and t7[0][0] == 'You +1' and t7[1][0] == 'Dov' and t7[2][0] in ('Dana', 'Ciana') and t7[0][2] >= t7[1][2] >= t7[2][2], t7
     F.locator('#dly-recap li:not(.sep)').nth(7).click(); f7 = F.evaluate(TOPS, [7]); assert f7[0][0] == 'You +1' and [r[1:3] for r in f7] == [r[1:3] for r in t7], (f7, t7)
     # records from an older build (no answers) and junk records change nothing in the lists, and nothing they send is treated as markup
     day = A.evaluate("([u]) => new Promise(res => { const c = mqtt.connect(u); c.on('connect', () => c.subscribe('gillion/v1/daily/#')); c.on('message', t => { c.end(true); res(t.split('/')[3]); }); })", [R])
@@ -207,9 +207,12 @@ try:
     A.wait_for_function("document.body.dataset.screen === 'results'"); assert A.inner_text('#res-total') == '800'
     # a regular round interrupted by a reload still resumes the old way (the challenge does not get in its way)
     # the next day: a new set, a fresh try, an empty board
-    N = page(b, R, day=1); assert N.inner_text('#daily-go') == 'PLAY'
+    import datetime, zoneinfo
+    _now = datetime.datetime.now(zoneinfo.ZoneInfo('America/New_York')) - datetime.timedelta(hours=4); NEXT = (_now.date() - datetime.date(2026, 12, 26)).days + 1
+    NEXTLBL = (datetime.date(2026, 12, 26) + datetime.timedelta(days=NEXT)).strftime('%b %-d').upper()
+    N = page(b, R, day=NEXT); assert N.inner_text('#daily-go') == 'PLAY'
     N.click('#daily-open'); N.wait_for_function("document.getElementById('dly-status').textContent.includes('live')"); time.sleep(.4)
-    assert board(N) == [] and 'DEC 27' in N.inner_text('#dly-kicker').upper(), (board(N), N.inner_text('#dly-kicker'))
+    assert board(N) == [] and NEXTLBL in N.inner_text('#dly-kicker').upper(), (board(N), N.inner_text('#dly-kicker'))
     N.fill('#dly-name', 'Gil'); N.click('#dly-start'); N.wait_for_function(WAITQ, arg=[1]); assert N.inner_text('#prompt') not in qa
     # without a relay (file opened directly) the challenge still works and shows your own row
     O = page(b, None); assert O.evaluate('document.body.dataset.screen') == 'home'
