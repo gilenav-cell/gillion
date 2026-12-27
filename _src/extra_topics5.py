@@ -226,6 +226,8 @@ _NEWC = [
   fam('Name a TV show with a number'), fam('Name a Broadway musical whose'), fam('Name a game or sport that is played'), fam('Name a version of')],
  [fam('Name a theme park'), fam('Name an NFL team that has played'), fam('Name a US government agency'), fam('Name the blood type'),
   fam('Name a book with a number'), fam('Name a sport that handed out'), fam('Name the birthstone'), fam('Name a team that won the Stanley Cup')],
+ [fam('Name an Interstate'), fam('Name a team that won the NBA'), fam('Name a famous battle'), fam('Name an aircraft'),
+  fam('Name the "American Idol"'), fam('Name a book that is closest'), fam('Name a city that hosted a Winter'), fam('Name a man who won')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -257,6 +259,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'nbachamp': 'NBA Champions', 'idol': 'American Idol', 'battleyear': 'Battles', 'planenum': 'Aircraft', 'winterhost': 'Winter Games', 'wimbledon': 'Wimbledon', 'seriesorder': 'Book Series', 'interstates': 'Interstates'})
 CAT_OVERRIDE.update({'booknum': 'Book Titles', 'sbapps': 'Super Bowl', 'olyevents': 'Olympics', 'parkopened': 'Theme Parks', 'bloodtype': 'Blood Types', 'birthstone': 'Birthstones', 'agencyyear': 'Government', 'stanleyyear': 'Stanley Cup'})
 CAT_OVERRIDE.update({'tvnum': 'TV Titles', 'masters': 'The Masters', 'chromosomes': 'Biology', 'docyear': 'Laws & Documents', 'towin': 'Winning Scores', 'natojoin': 'NATO', 'tonys': 'Broadway', 'versions': 'Tech Releases'})
 CAT_OVERRIDE.update({'bardyear': 'Shakespeare', 'statenps': 'National Parks', 'eujoin': 'Europe', 'faces': 'Shapes', 'movienum': 'Movie Titles', 'timezones': 'Time Zones', 'windscale': 'Wind', 'f1titles': 'Formula 1'})

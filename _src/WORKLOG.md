@@ -742,3 +742,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - LESSON: + and - are stripped, so "O+" and "O-" read the same. Blood types take the words "positive"/"negative"; a bare letter or a sign gets "Spell out positive or negative".
 - Closest 36 rounds, 288 subjects. Daily 20/20, failures 0, exscan clean for round 36, smoke c 36 = 800/800.
 - NEXT: Closest round 37. Ideas: World Cup winners by year, World Series/NBA champions by year (check existing mlb list first), euro adoption, Olympic host counts, tree ages, Emmy wins, college football titles, Disney parks.
+
+## Build 106 (27 Dec, ~5:40pm ET) — Closest round 37
+- extra_topics63.py + one `_NEWC` row: interstates (shown 8 states, abs 6), nbachamp (1995, abs 16, 1957+), battleyear (1800, abs 60), planenum (50, ratio 3), idol (season 4, abs 10), seriesorder (book 5, abs 5), winterhost (1980, abs 20), wimbledon (1985, abs 16, men, 1961+).
+- Tried states in alphabetical order: ALREADY EXISTS (build caught "question in two slots"). Taken subjects found while looking: Summer Olympic hosts, World Series by year, World Cup hosts, Heisman by year, halftime performers, Scrabble tiles, Monopoly prices, zodiac, consoles, statehood year, college founding/enrollment, bridge lengths, stadium capacity, landmark/invention/toy/video game years. Grep data.js before writing a list.
+- Closest 37 rounds, 296 subjects.
+- NEXT: Closest round 38. Ideas left: World Cup WINNERS by year, tree ages, Emmy wins, college football titles, euro adoption, flight times, letter frequency, president children counts.
