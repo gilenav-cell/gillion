@@ -140,7 +140,7 @@ Honolulu;19
 Miami;6
 San Jose, California|san jose|san jose ca|san jose california;82
 Jacksonville;16
-Boston;46
+Boston;19,46
 Portland, Oregon|portland|portland oregon;50
 San Diego;62
 Orlando;82
@@ -1095,18 +1095,18 @@ def _fmt_spk(v):
     if v >= 0.001: return f'about {v * 1e6:,.0f} native speakers'
     return 'no native speakers today'
 LNG = numlist('speakers', """
-Mandarin Chinese|mandarin|chinese;940
+Mandarin Chinese|mandarin|chinese;990
 Spanish;485
-English;380
+English;390
 Arabic;370
 Hindi;345
-Portuguese;236
-Bengali|bangla;235
-Punjabi;150
-Russian;147
-Japanese;123
+Portuguese;250
+Bengali|bangla;242
+Punjabi (Western and Eastern together)|punjabi;120
+Russian;145
+Japanese;124
 Vietnamese;86
-Cantonese;86
+Cantonese;85
 Turkish;84
 Marathi;83
 Telugu;83
