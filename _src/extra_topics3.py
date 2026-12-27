@@ -971,6 +971,14 @@ Gallbladder
 Appendix
 Esophagus
 Thyroid
+Nose
+Bones|skeleton|bone
+Muscles|muscle
+Teeth|tooth
+Tonsils
+Throat (pharynx)|throat|pharynx
+Spinal cord
+Mouth
 Tongue
 Ears|ear
 Uterus
@@ -983,6 +991,27 @@ Pituitary gland|pituitary
 Thymus
 Larynx|voice box
 Testes|testicles
+Lymph nodes
+Bone marrow
+Salivary glands
+Parathyroid
+Pineal gland
+Hypothalamus
+Nerves
+Ureters
+Urethra
+Fallopian tubes
+Cervix
+Vagina
+Penis
+Placenta
+Breasts|mammary glands
+Rectum
+Anus
+Bronchi
+Mesentery
+Seminal vesicles
+Sweat glands
 """, ['Name an organ in the human body'], SCI)
 simple('subject', """
 Math|mathematics

@@ -217,17 +217,17 @@ simple('xmasmovie', """
 Home Alone
 Elf
 The Grinch|how the grinch stole christmas|grinch
-A Christmas Story|christmas story
+A Christmas Story|christmas story|story
 It's a Wonderful Life|its a wonderful life|wonderful life
 The Polar Express|polar express
 National Lampoon's Christmas Vacation|christmas vacation
 Die Hard
-Rudolph the Red-Nosed Reindeer|rudolph
+Rudolph the Red-Nosed Reindeer|rudolph|reindeer
 The Santa Clause|santa clause
 Miracle on 34th Street
 Love Actually
 A Charlie Brown Christmas|charlie brown christmas|charlie brown
-Frosty the Snowman|frosty
+Frosty the Snowman|frosty|snowman
 The Nightmare Before Christmas|nightmare before christmas
 Home Alone 2|home alone 2 lost in new york
 A Christmas Carol|christmas carol
@@ -239,6 +239,45 @@ Bad Santa
 Scrooged
 The Muppet Christmas Carol|muppet christmas carol
 Fred Claus
+Scrooge
+Silent Night
+The Santa Clause 2
+The Santa Clause 3
+A Christmas Prince
+The Princess Switch
+A Hallmark Christmas movie (any of them)|hallmark movie|hallmark|hallmark christmas movie
+The Holdovers|holdovers
+Eight Crazy Nights
+Mickey's Christmas Carol|mickeys christmas carol
+The Nutcracker|nutcracker
+Lethal Weapon
+Batman Returns|batman
+Edward Scissorhands
+While You Were Sleeping
+Serendipity
+Just Friends
+A Madea Christmas|madea christmas
+Friday After Next
+A Very Harold & Kumar Christmas|harold and kumar christmas
+Krampus
+I'll Be Home for Christmas|ill be home for christmas
+All I Want for Christmas
+Santa Buddies
+The Knight Before Christmas|knight before christmas
+Falling for Christmas
+Single All the Way
+Jingle Jangle
+Holidate
+Love Hard
+Candy Cane Lane
+Hot Frosty
+The Best Christmas Pageant Ever|best christmas pageant ever
+The Star
+Babes in Toyland
+A Christmas Story Christmas
+Home Sweet Home Alone
+The Christmas Chronicles 2
+8-Bit Christmas|8 bit christmas
 Klaus
 The Christmas Chronicles|christmas chronicles
 Arthur Christmas
@@ -269,6 +308,55 @@ A Bad Moms Christmas|bad moms christmas
 Daddy's Home 2|daddys home 2
 Surviving Christmas
 Unaccompanied Minors
+Let It Snow
+A Castle for Christmas
+Best. Christmas. Ever!|best christmas ever
+That Christmas
+The Merry Gentlemen|merry gentlemen
+Meet Me Next Christmas
+Our Little Secret
+Carry-On|carry on
+Dear Santa
+Nutcrackers
+The Bishop's Wife|bishops wife
+The Preacher's Wife|preachers wife
+Christmas in Connecticut
+The Shop Around the Corner|shop around the corner
+Meet Me in St. Louis
+The Man Who Invented Christmas
+Joyeux Noel
+Kiss Kiss Bang Bang
+Iron Man 3
+Black Christmas
+Silent Night, Deadly Night|silent night deadly night
+The Ref
+Mixed Nuts
+Olive, the Other Reindeer|olive the other reindeer
+The Little Drummer Boy|little drummer boy
+'Twas the Night Before Christmas|twas the night before christmas
+Rudolph's Shiny New Year|rudolphs shiny new year
+Frosty Returns
+A Garfield Christmas
+Shrek the Halls
+Prep & Landing|prep and landing
+The Nativity Story|nativity story
+Santa Claus: The Movie|santa claus the movie
+Reindeer Games
+Nothing Like the Holidays
+The Perfect Holiday|perfect holiday
+Last Holiday
+Love the Coopers
+Fatman
+Godmothered
+Emmet Otter's Jug-Band Christmas|emmet otter
+Mickey's Once Upon a Christmas|mickeys once upon a christmas
+Beauty and the Beast: The Enchanted Christmas|enchanted christmas
+One Magic Christmas
+Family Switch
+A Boy Called Christmas
+The Noel Diary|noel diary
+Christmas with You
+The Search for Santa Paws|santa paws
 """, ['Name a Christmas movie'], POP)
 simple('nick', """
 SpongeBob SquarePants|spongebob
@@ -297,6 +385,31 @@ Danny Phantom
 Invader Zim
 Victorious
 Ned's Declassified School Survival Guide|neds declassified
+Back at the Barnyard|barnyard
+The Penguins of Madagascar|penguins of madagascar
+Kids' Choice Awards|kids choice awards
+Nick Arcade|nickelodeon arcade
+Slime Time Live
+Wild & Crazy Kids|wild and crazy kids
+What Would You Do?|what would you do
+Gullah Gullah Island
+Little Bear
+Franklin
+Max & Ruby|max and ruby
+LazyTown|lazy town
+Little Bill
+Oswald
+The Mystery Files of Shelby Woo|shelby woo
+Animorphs
+Romeo!|romeo
+Taina
+The Brothers Garcia|brothers garcia
+Catscratch
+The Mighty B!|mighty b
+Fanboy & Chum Chum|fanboy and chum chum
+El Tigre
+Action League Now!|action league now
+Eureeka's Castle|eureekas castle
 The Angry Beavers|angry beavers
 Aaahh!!! Real Monsters|real monsters|aaahh real monsters
 Double Dare
@@ -321,6 +434,40 @@ Hey Dude
 Wonder Pets|the wonder pets
 Yo Gabba Gabba!|yo gabba gabba
 True Jackson, VP|true jackson
+Nick News
+Roundhouse
+Welcome Freshmen
+My Brother and Me
+Space Cases
+The Journey of Allen Strange|allen strange
+100 Deeds for Eddie McDowd|eddie mcdowd
+Caitlin's Way|caitlins way
+Noah Knows Best
+Just Jordan
+The Troop
+Oh Yeah! Cartoons|oh yeah cartoons
+Tak and the Power of Juju|tak
+Mr. Meaty|mr meaty
+The X's|the xs
+Kappa Mikey
+Wayside
+Making Fiends
+Pelswick
+Butt-Ugly Martians|butt ugly martians
+Allegra's Window|allegras window
+Ni Hao, Kai-Lan|ni hao kai lan|kai lan
+The Fresh Beat Band|fresh beat band
+Jack's Big Music Show|jacks big music show
+David the Gnome
+The Busy World of Richard Scarry|busy world of richard scarry|richard scarry|scarry
+You Can't Do That on Television|you cant do that on television
+Finders Keepers
+Think Fast
+Make the Grade
+Get the Picture
+Weinerville
+The Nick Cannon Show|nick cannon show
+Renford Rejects
 """, ['Name a Nickelodeon show from the 1990s or 2000s'], POP)
 simple('sins', "Greed\nLust\nEnvy\nPride\nGluttony\nWrath|anger\nSloth", ['Name one of the seven deadly sins'], MIX)
 simple('czodiac', "Dragon\nTiger\nRat|mouse\nRabbit|hare\nMonkey\nDog\nSnake\nHorse\nPig|boar\nOx|cow|bull\nRooster|chicken\nGoat|sheep|ram", ['Name an animal of the Chinese zodiac'], MIX)

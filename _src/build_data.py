@@ -1013,6 +1013,21 @@ Hestia
 Pan
 Helios
 Hecate
+Hercules|heracles
+Kratos
+Nyx
+Uranus|ouranos
+Chaos|khaos
+Oceanus
+Hyperion
+Circe
+Psyche
+The Fates|fates|moirai
+The Muses|muses|calliope
+Charon
+Leto
+Themis
+Phoebe
 Nemesis
 Hypnos
 Thanatos
@@ -1029,8 +1044,60 @@ Asclepius
 Tyche
 Eris
 Hebe
+Pontus
+Tartarus
+Erebus
+Tethys
+Theia
+Coeus
+Mnemosyne
+Iapetus
+Epimetheus
+Metis
+Dione
+Triton
+Proteus
+Amphitrite
+Thetis
+Aeolus
+Boreas
+Zephyrus|zephyr
+Notus
+Eurus
+Ananke
+The Graces|graces|charites
+The Furies|furies|erinyes
+Eileithyia
+Enyo
+Deimos
+Phobos
+Harmonia
+Himeros
+Anteros
+Hymen|hymenaios
+Plutus
+Priapus
+Silenus
+Aristaeus
+Hygieia
+Panacea
+Dike
+Eirene
+Eunomia
+Bia
+Zelus
+Momus
+Geras
+Lyssa
+Ate
+Pheme
+Styx
+Lethe
+Asteria
+Astraea
+Pallas
 """, ['Name a Greek god or goddess (Titans count)'], POP)
-simple('norse', "Thor\nOdin\nLoki\nFreya|freyja\nHel|hela\nBaldur|balder|baldr\nHeimdall\nFrigg|frigga\nTyr\nFreyr|frey\nSif\nNjord\nBragi\nIdun|idunn\nVidar\nSkadi\nUllr\nMimir\nForseti", ['Name a Norse god or goddess'], POP)
+simple('norse', "Thor\nOdin|woden|wotan\nLoki\nFreya|freyja\nHel|hela\nBaldur|balder|baldr\nHeimdall\nFrigg|frigga\nTyr\nFreyr|frey\nSif\nHodr|hod|hoder\nVali\nMagni\nModi\nAegir\nSigyn\nEir\nSol|sunna\nNjord\nBragi\nIdun|idunn\nVidar\nSkadi\nUllr\nMimir\nForseti\nVe\nVili\nBor\nBuri\nRan\nGefjon|gefion\nNanna\nFulla\nSaga\nSjofn\nLofn\nVar\nVor\nSyn\nHlin\nGna\nMani\nDagr\nNott\nJord\nRindr\nThrud\nKvasir\nHoenir\nLodur\nOd|odr\nGullveig\nNerthus\nDelling", ['Name a Norse god or goddess'], POP)
 simple('princess', """
 Cinderella
 Ariel|the little mermaid
@@ -1393,6 +1460,9 @@ Wagon wheels|rotelle|ruote
 Thin spaghetti|spaghettini
 Mostaccioli
 Gnocchi
+Tortiglioni
+Pennette
+Jumbo shells|conchiglioni|stuffed shells
 Fusilli
 Orecchiette
 Pappardelle
@@ -1434,7 +1504,7 @@ Bigoli
 Trenette
 Maltagliati
 Gigli
-Creste di gallo
+Creste di gallo|creste
 Tubetti|ditali
 Lumache
 Chitarra|spaghetti alla chitarra
@@ -1442,6 +1512,36 @@ Caramelle
 Lasagnette
 Fiori
 Torchio
+Mezze penne
+Mezzi rigatoni
+Elicoidali
+Fusilli col buco|fusilli bucati
+Fusilloni
+Conchigliette
+Cencioni
+Busiate
+Malloreddus
+Culurgiones
+Pizzoccheri
+Passatelli
+Testaroli
+Corzetti|croxetti
+Farfalline
+Quadretti
+Tubettini
+Zitoni
+Candele
+Bavette
+Scialatielli
+Spaghettoni
+Filini
+Raviolini
+Pansotti
+Casoncelli
+Anolini
+Fagottini
+Gnudi
+Gnocchetti
 """, ['Name a type of pasta'], FOOD)
 simple('spice', """
 Pepper|black pepper

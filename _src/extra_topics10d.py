@@ -408,6 +408,12 @@ Murphy USA|murphy
 Kwik Trip
 Cumberland Farms
 Hess
+Safeway
+Sam's Club|sams club
+BJ's|bjs
+Walmart
+QuickChek|quick chek
+Harris Teeter
 Amoco
 ARCO|ampm
 76|union 76
@@ -439,6 +445,45 @@ Clark
 Irving
 Esso
 Petro-Canada|petro canada
+Meijer
+H-E-B|heb
+Hy-Vee|hyvee
+Road Ranger
+Sapp Bros
+Kwik Shop
+Kwik Star
+On the Run
+Tiger Mart
+Allsup's|allsups
+Yesway
+Stinker
+Town Pump
+Loaf 'N Jug|loaf n jug
+Git-n-Go|git n go
+Huck's|hucks
+Family Express
+Ricker's|rickers
+SuperAmerica
+Sohio
+Standard Oil|standard
+Pure
+Unocal
+Diamond Shamrock
+Fina
+Total
+Tesoro
+Stop N Go
+Dairy Mart
+United Dairy Farmers|udf
+Kwik Fill
+Country Fair
+Cenex
+Enmarket
+Spinx
+Flash Foods
+The Pantry
+Scotchman
+WilcoHess|wilco hess|wilco
 """, ['Name a gas station or convenience store chain'], MIX)
 simple('mascot', """
 Tony the Tiger|tony
@@ -909,6 +954,25 @@ Gila monster
 Cottonmouth|water moccasin
 Monitor lizard|monitor
 Caiman
+Dinosaur|dinosaurs|t rex|tyrannosaurus rex
+Burmese python
+Asp
+Sea snake
+Bull snake|gopher snake
+Timber rattlesnake
+Nile crocodile
+Saltwater crocodile|saltie
+Leopard gecko
+Marine iguana
+Green sea turtle
+Softshell turtle
+Desert tortoise
+Alligator snapping turtle
+Cane toad
+Leopard frog
+Tegu
+Blue-tongued skink|blue tongue skink
+Pterodactyl|pterosaur
 Poison dart frog|dart frog
 Axolotl
 Skink
@@ -942,6 +1006,59 @@ Bushmaster
 Glass frog
 Caecilian
 Slow worm
+Reticulated python
+Green tree python
+Pit viper
+Gaboon viper
+Puff adder
+Death adder
+Boomslang
+Fer-de-lance|fer de lance
+Tiger snake
+Brown snake|eastern brown snake
+Ringneck snake
+Green snake
+Coachwhip
+Indigo snake
+Crested gecko
+Tokay gecko
+Chuckwalla
+Collared lizard
+Fence lizard
+Glass lizard
+Thorny devil
+Uromastyx
+Nile monitor
+Savannah monitor
+Five-lined skink
+Jackson's chameleon|jacksons chameleon
+Veiled chameleon
+Hawksbill
+Musk turtle|stinkpot
+Map turtle
+Wood turtle
+Bog turtle
+Sulcata tortoise|sulcata
+Russian tortoise
+Gopher tortoise
+Aldabra tortoise
+American toad
+Fire-bellied toad|fire bellied toad
+Green frog
+Wood frog
+Pickerel frog
+Chorus frog
+Goliath frog
+Pacman frog|pacman
+African clawed frog
+Tiger salamander
+Spotted salamander
+Red eft|eastern newt
+Giant salamander
+Siren
+Olm
+Legless lizard
+Draco lizard (flying dragon)|draco|flying dragon
 """, ['Name a reptile or amphibian'], SCI)
 simple('hairstyle', """
 Ponytail|pony tail

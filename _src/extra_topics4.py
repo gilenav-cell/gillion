@@ -2625,15 +2625,30 @@ Mashed potatoes
 Gravy
 Cranberry sauce|cranberries
 Pumpkin pie
-Green bean casserole|green beans
+Green bean casserole|green beans|casserole
 Sweet potatoes|yams|sweet potato casserole
 Rolls|dinner rolls|bread
 Mac and cheese|macaroni and cheese
 Corn
 Pecan pie
 Ham
-Apple pie
+Apple pie|apple
 Cornbread
+Butter
+Rice|rice and gravy
+Marshmallows|marshmallow
+Leftover turkey sandwich|leftovers|leftover sandwich|turkey sandwich
+Hawaiian rolls|kings hawaiian
+Crescent rolls|crescents
+Apple cider|cider
+Fried turkey|deep fried turkey
+Tofurky|tofurkey
+Whipped cream|cool whip
+Scalloped potatoes|au gratin potatoes
+Roasted vegetables|vegetables|veggies
+Cheese board|charcuterie board|cheese and crackers|charcuterie
+Pumpkin cheesecake|cheesecake
+Wine
 Collard greens|greens
 Deviled eggs
 Brussels sprouts
@@ -2645,10 +2660,39 @@ Creamed corn
 Creamed spinach
 Squash casserole
 Turducken
-Cranberry relish
-Butternut squash soup
-Jello salad|ambrosia
+Cranberry relish|relish
+Butternut squash soup|soup
+Jello salad|ambrosia|jello
 Biscuits
+Pumpkin bread
+Pumpkin roll
+Wild rice
+Acorn squash|acorn
+Cranberry bread
+Turkey legs|drumstick|turkey leg
+Smoked turkey
+Chestnuts
+Relish tray|pickles|olives
+Parsnips
+Rutabaga
+Turnips|turnip greens
+Banana pudding
+Peach cobbler|cobbler
+Chocolate pie|chocolate cream pie
+Glazed carrots
+Waldorf salad
+Cheese ball
+Seven-layer salad|7 layer salad|seven layer salad
+Sausage balls
+Cranberry Jell-O mold|cranberry mold|jello mold
+Pumpkin soup
+Sweet potato rolls
+Apple crisp
+Succotash
+Giblet gravy|giblets
+Creamed onions|pearl onions
+Oyster dressing|oyster stuffing
+Mincemeat pie|mince pie
 """, ['Name a Thanksgiving food'], FOOD)
 simple('rockband', """
 The Beatles|beatles
@@ -3047,6 +3091,41 @@ Micro Machines
 Troll dolls|trolls
 Cabbage Patch Kids|cabbage patch
 American Girl|american girl doll
+Discman|cd player
+Pager|beeper
+Walkman
+Game Gear
+Sega Dreamcast|dreamcast
+Virtual Boy
+Digimon
+Dream Phone
+Mall Madness
+Crossfire
+Don't Wake Daddy|dont wake daddy
+Power Wheels
+Laser tag|lazer tag
+Slip 'N Slide|slip n slide|slip and slide
+Baby Alive
+Pretty Pretty Princess
+Star Wars toys|star wars figures
+Toy Story toys|buzz lightyear|woody doll
+Barney|barney doll
+Teletubbies
+Happy Meal toys|mcdonalds toys
+Tech Deck|fingerboard
+RC car|remote control car|tyco rc
+Yak Bak
+Floam
+Gel pens
+Trapper Keeper
+Caboodles
+Magic 8 Ball
+Sea-Monkeys|sea monkeys
+Hacky Sack
+Nerf Vortex football|vortex football|vortex
+Snoopy Sno-Cone Machine|sno cone machine|snow cone machine
+Skateboard
+Thomas the Tank Engine trains|thomas the tank engine|thomas trains
 My Little Pony
 Care Bears
 Littlest Pet Shop
@@ -3074,6 +3153,59 @@ Teenage Mutant Ninja Turtles|ninja turtles|tmnt
 Super Nintendo|snes
 Street Sharks
 Hungry Hungry Hippos
+Game Boy Color
+Tiger handheld games|tiger electronics
+Boombox
+Nano Pets
+Pogo Ball
+Sega Saturn
+Atari Jaguar
+Girl Talk
+Mouse Trap
+Operation
+Perfection
+Guess Who
+Connect Four|connect 4
+Jenga
+Twister
+Magic: The Gathering|magic cards|magic the gathering
+Baseball cards|trading cards
+Mood ring
+Water Wiggler|water snake
+Sticky hand|wacky wallwalker
+Crocodile Mile
+Puppy Surprise
+Betty Spaghetty
+Spice Girls dolls
+Beast Wars
+Jurassic Park toys
+Sing & Snore Ernie|sing and snore ernie
+Crazy Bones|gogos
+Matchbox cars|matchbox
+Stomp Rocket
+Perler beads
+Chia Pet
+Monster in My Pocket
+Dr. Dreadful|dr dreadful
+My First Sony
+Password Journal|dear diary
+Brain Warp
+Mr. Bucket|mr bucket
+Grape Escape
+13 Dead End Drive
+Gooey Louie
+Loopin' Louie|loopin louie|looping louie
+Elefun
+Crocodile Dentist
+Talkgirl
+Game Genie
+Sega CD
+Polaroid i-Zone|i-zone|izone
+Laser pointer
+PalmPilot|palm pilot
+Lava lamp
+Light-up sneakers|light up shoes|la lights|light up sneakers
+Tiger Game.com|game com
 """, ['Name a toy or gadget that was big in the 1990s'], POP)
 simple('proglang', """
 Python
@@ -4351,7 +4483,7 @@ simple('appleprod', """
 iPhone
 iPad
 MacBook|macbook pro|macbook air
-Apple Watch
+Apple Watch|watch
 AirPods|airpods pro
 iPod
 iMac
@@ -4365,6 +4497,23 @@ Mac Pro
 Magic Mouse
 Magic Keyboard
 iPod Touch
+iPhone case|case|phone case|silicone case|ipad case|smart cover
+iPad Pro
+iPad mini
+iPad Air
+Apple Watch Ultra
+iOS
+Siri
+iTunes
+Apple Music
+iCloud
+Apple Pay
+App Store
+Safari
+FaceTime
+iMessage
+iPhone charger (Lightning cable)|charger|lightning cable|iphone charger
+Beats headphones|beats
 iPod Nano
 iPod Shuffle
 Mac Studio
@@ -4378,6 +4527,44 @@ Lisa
 Studio Display
 EarPods
 MagSafe charger|magsafe
+macOS|mac os
+Apple Arcade
+Apple Fitness+|apple fitness
+Apple News
+Apple Maps
+Apple Card
+CarPlay
+Find My
+GarageBand
+iMovie
+Final Cut Pro|final cut
+Logic Pro
+Keynote
+Pages
+Numbers
+Xcode
+Apple Intelligence
+Magic Trackpad
+Pro Display XDR
+Cinema Display|apple cinema display
+AirPort|airport express|airport extreme
+Time Capsule
+iPod Classic
+iPod mini
+iPod Hi-Fi|ipod hifi
+eMac
+iMac Pro
+Power Mac|power macintosh
+Apple I|apple 1
+Apple III|apple 3
+Polishing Cloth|apple polishing cloth
+iPhone Air
+Apple Wallet
+iPadOS
+watchOS
+Apple silicon (M-series chips)|m1 chip|apple silicon|m1|silicon
+QuickTake
+Pippin
 """, ['Name a product made by Apple'], MIX)
 simple('looney', """
 Bugs Bunny|bugs

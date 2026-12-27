@@ -230,6 +230,16 @@ Aegean Sea|aegean
 Adriatic Sea|adriatic
 Sea of Galilee|galilee
 Coral Sea
+English Channel
+Sea of Cortez|gulf of california
+Gulf of Alaska
+Gulf of Aden
+Bay of Biscay
+Gulf of Thailand
+Sea of Marmara
+Sea of Azov
+Greenland Sea
+White Sea
 Tasman Sea
 Irish Sea
 Yellow Sea
@@ -254,6 +264,44 @@ Sea of Okhotsk|okhotsk
 Persian Gulf
 Bay of Bengal
 Hudson Bay
+Gulf of Oman
+Gulf of Tonkin
+Gulf of Finland
+Gulf of Bothnia
+Gulf of Guinea
+Gulf of St. Lawrence|gulf of st lawrence
+Gulf of Maine
+Bay of Fundy
+Baffin Bay
+Ligurian Sea
+Alboran Sea
+Balearic Sea
+Levantine Sea
+Libyan Sea
+Sea of Crete
+Kara Sea
+Laptev Sea
+East Siberian Sea
+Chukchi Sea
+Lincoln Sea
+Wadden Sea
+Bismarck Sea
+Solomon Sea
+Arafura Sea
+Banda Sea
+Celebes Sea
+Sulu Sea
+Flores Sea
+Molucca Sea
+Bali Sea
+Koro Sea
+Bohai Sea
+Seto Inland Sea|inland sea
+Laccadive Sea
+Amundsen Sea
+Bellingshausen Sea
+Scotia Sea
+Davis Sea
 """, ['Name an ocean or a sea'], GEO)
 simple('desert', """
 Sahara
@@ -272,6 +320,8 @@ Great Basin
 Chihuahuan
 Sinai
 Outback|great victoria|australian outback
+Empty Quarter (Rub' al Khali)|empty quarter|rub al khali
+Wadi Rum
 Patagonian|patagonia
 Thar
 Black Rock|black rock desert
@@ -289,6 +339,56 @@ White Sands
 Danakil
 Kyzylkum
 Arctic
+Baja Desert|baja
+Red Desert
+Anza-Borrego|anza borrego
+Yuma Desert|yuma
+Alvord
+Dasht-e Kavir|kavir
+Dasht-e Lut|lut
+Registan
+Cholistan
+Ordos
+Tengger
+Badain Jaran
+Tabernas
+Tenere
+Western Desert
+Chalbi
+Ogaden
+Karoo
+Tanami
+Little Sandy
+Sturt Stony
+Strzelecki
+Pinnacles
+Sechura
+Monte
+La Guajira
+An Nafud|nafud
+Great Salt Lake Desert|bonneville salt flats|salt flats
+Owyhee
+Escalante
+Sevier
+Amargosa
+Smoke Creek
+Gran Desierto de Altar|altar
+Vizcaino
+Kharan
+Thal
+Dasht-e Margo|margo
+Ryn
+Betpak-Dala|betpak dala
+Aralkum
+Kumtag
+Gurbantunggut
+Lop
+Ad-Dahna|dahna
+Wahiba Sands|sharqiya sands|wahiba
+Pedirka
+Tirari
+Eastern Desert
+Bayuda
 """, ['Name a desert'], GEO)
 simple('province', "Ontario\nQuebec\nBritish Columbia|bc\nAlberta\nNova Scotia\nManitoba\nSaskatchewan\nNewfoundland and Labrador|newfoundland|labrador\nNew Brunswick\nPrince Edward Island|pei\nYukon\nNorthwest Territories|nwt\nNunavut",
        ['Name a Canadian province or territory'], GEO)
@@ -321,7 +421,7 @@ Flushing
 Brooklyn Heights
 Park Slope
 DUMBO
-Bedford-Stuyvesant|bed stuy|bedford stuyvesant
+Bedford-Stuyvesant|bed stuy|bedford stuyvesant|stuyvesant|stuy
 Crown Heights
 Murray Hill
 Gramercy
@@ -335,6 +435,25 @@ Long Island City
 Jamaica
 Forest Hills
 Red Hook
+Koreatown|k-town|ktown
+Hudson Yards
+Garment District
+Theater District
+Alphabet City
+Union Square
+NoMad
+Yorkville
+Stuyvesant Town|stuy town
+South Bronx
+Fordham
+Bensonhurst
+Canarsie
+Sunset Park
+Gowanus
+Downtown Brooklyn
+Howard Beach
+Bayside
+Corona
 Greenpoint
 Battery Park City|battery park
 Kips Bay
@@ -353,6 +472,89 @@ Carroll Gardens
 Cobble Hill
 Roosevelt Island
 Spanish Harlem|east harlem
+Sutton Place
+Tudor City
+Turtle Bay
+Lenox Hill
+Carnegie Hill
+Hamilton Heights
+Sugar Hill
+Two Bridges
+Hudson Square
+Civic Center
+South Street Seaport|seaport
+Marble Hill
+East New York
+Brownsville
+Borough Park
+Midwood
+Gravesend
+Dyker Heights
+Windsor Terrace
+Kensington
+Ditmas Park|ditmas
+Boerum Hill
+Clinton Hill
+Vinegar Hill
+Brooklyn Navy Yard|navy yard
+Marine Park
+Mill Basin
+Bergen Beach
+Manhattan Beach
+Sea Gate
+Cypress Hills
+East Flatbush
+Prospect Lefferts Gardens|plg
+Ridgewood
+Maspeth
+Middle Village
+Glendale
+Woodside
+Elmhurst
+Rego Park
+Kew Gardens
+Richmond Hill
+Ozone Park
+Woodhaven
+Whitestone
+College Point
+Douglaston
+Little Neck
+Fresh Meadows
+Jamaica Estates
+Hollis
+St. Albans|st albans
+Queens Village
+Laurelton
+Rosedale
+Breezy Point
+Ditmars
+East Elmhurst
+Mott Haven
+Hunts Point
+Morrisania
+Tremont
+Belmont (Arthur Avenue)|belmont|arthur avenue
+Kingsbridge
+Pelham Bay
+Throgs Neck
+City Island
+Co-op City|coop city|co op city
+Parkchester
+Soundview
+Castle Hill
+Morris Park
+Wakefield
+Woodlawn
+Highbridge
+Grand Concourse|concourse
+St. George|st george
+Tottenville
+Great Kills
+Todt Hill
+Stapleton
+Port Richmond
+Tompkinsville
 """, ['Name a borough or neighborhood in New York City'], GEO)
 simple('street', """
 Broadway
@@ -364,7 +566,7 @@ Bourbon Street
 Route 66
 Abbey Road
 Sunset Boulevard|sunset strip|sunset blvd
-Hollywood Boulevard|hollywood blvd
+Hollywood Boulevard|hollywood blvd|hollywood
 Pennsylvania Avenue
 The Las Vegas Strip|the strip|vegas strip|las vegas strip
 Rodeo Drive
@@ -387,12 +589,38 @@ Peachtree Street|peachtree
 Monument Avenue
 Broad Street
 Canal Street
+I-95|95|interstate 95
+The Beltway|beltway|capital beltway|495
+The 405|405|i-405
+Highway 101|the 101|us 101|101
+Autobahn|the autobahn
+Boardwalk|the boardwalk
+Park Place
+Fleet Street
+Piccadilly
+Diagon Alley
+Melrose Place
+34th Street
+125th Street
+8 Mile Road|8 mile|eight mile
+Sixth Street (Austin)|6th street|sixth street
+Fremont Street
+Collins Avenue
+Constitution Avenue
+Embassy Row
+Highway to Hell
+Memory Lane
+Rainbow Road
+Fury Road
+Silk Road|the silk road
+Thunder Road
+Lonely Street
 Houston Street
 Haight Street|haight ashbury
 Santa Monica Boulevard
 Wilshire Boulevard
 Melrose Avenue|melrose
-Ventura Boulevard
+Ventura Boulevard|ventura
 Music Row
 Duval Street
 Penny Lane
@@ -421,6 +649,87 @@ Evergreen Terrace
 Wisteria Lane
 Mockingbird Lane
 Jump Street|21 jump street
+Sixth Avenue|6th avenue
+Seventh Avenue|7th avenue
+Flatbush Avenue
+Atlantic Avenue
+Delancey Street
+Mulberry Street
+Christopher Street
+St. Marks Place|st marks place|st marks
+Riverside Drive
+Central Park West
+FDR Drive|fdr
+West Side Highway
+Queens Boulevard
+Grand Concourse
+Arthur Avenue
+Baltic Avenue
+Marvin Gardens
+State Street
+Wacker Drive
+Woodward Avenue
+Magazine Street
+St. Charles Avenue|st charles avenue
+Frenchmen Street
+King Street
+Ocean Boulevard
+Duke of Gloucester Street|dog street
+Independence Avenue
+Wisconsin Avenue
+Connecticut Avenue
+George Washington Parkway|gw parkway
+I-64|64|interstate 64
+I-10|interstate 10
+Highway 61
+Alaska Highway|alcan
+Trans-Canada Highway
+Pan-American Highway|pan american highway
+Natchez Trace
+Lincoln Highway
+Overseas Highway
+Hana Highway
+Going-to-the-Sun Road|going to the sun road
+Tail of the Dragon
+Hollywood and Vine|vine street
+Laurel Canyon
+Sepulveda Boulevard|sepulveda
+La Cienega
+Crenshaw Boulevard|crenshaw
+Olvera Street
+Colorado Boulevard
+El Camino Real
+Telegraph Avenue
+Calle Ocho
+Lincoln Road
+Worth Avenue
+A1A
+International Drive
+Las Olas Boulevard|las olas
+Kalakaua Avenue
+Pike Place
+Colfax Avenue|colfax
+Regent Street
+Bond Street
+Portobello Road
+Royal Mile|the royal mile
+Appian Way|via appia
+Gran Via
+Khao San Road
+Ginza
+Cherry Tree Lane
+Coronation Street
+Paper Street
+Knockturn Alley
+Desolation Row
+Copperhead Road
+Ventura Highway
+Shakedown Street
+Revolutionary Road
+Spooner Street
+Cloverfield Lane|10 cloverfield lane
+Tobacco Road
+Cannery Row
 """, ['Name a famous street or road (real or fictional)'], GEO)
 simple('airport', """
 JFK|kennedy|john f kennedy|new york|nyc
@@ -602,6 +911,11 @@ Valley
 Canyon
 Volcano
 Hill
+River
+Lake
+Desert
+Ocean|sea
+Forest|woods
 Peninsula
 Beach
 Glacier
@@ -613,7 +927,7 @@ Waterfall
 Delta
 Bay
 Swamp|marsh|wetland|bog
-Dune|sand dune
+Dune|sand dune|sand
 Mesa
 Fjord
 Reef|coral reef
@@ -622,6 +936,27 @@ Gorge
 Lagoon
 Cape
 Isthmus
+Stream|creek|brook
+Pond
+Mountain range|range
+Peak|summit
+Shore|coast|coastline|seashore
+Cove
+Gulf
+Harbor
+Continent
+Ravine
+Meadow
+Trench|ocean trench
+Caldera
+Bayou
+Spring
+Sound
+Inlet
+Channel
+Rapids
+Salt flat|salt pan|playa
+Natural bridge
 Archipelago
 Strait
 Butte
@@ -645,6 +980,51 @@ Arch
 Hoodoo
 Moraine
 Tombolo
+Steppe
+Barrier island
+Key|cay
+Islet
+Shoal
+Spit
+Headland|promontory|point
+Sea stack|stack
+Grotto
+Karst
+Gully
+Gulch
+Arroyo|wash
+Wadi
+Hollow|holler
+Glen|dell
+Rift valley|rift
+Seamount
+Lava flow
+Continental shelf
+Cinder cone
+Alluvial fan
+Floodplain
+Oxbow lake|oxbow
+Meander
+Escarpment|scarp
+Monolith|inselberg|monadnock
+Pinnacle|spire
+Knob
+Knoll
+Drumlin
+Esker
+Cirque
+Arete
+Col|saddle
+Ice cap|ice sheet
+Moor|heath
+Tidal flat|mudflat
+Cenote
+Outcrop
+Piedmont
+Coastal plain|tidewater
+Fen
+Tepui
+Watershed|drainage basin
 """, ['Name a landform (a natural feature like a valley)'], GEO)
 simple('skiresort', """
 Vail
@@ -847,7 +1227,7 @@ Jay Leno|leno
 Conan O'Brien|conan
 Stephen Colbert|colbert
 Johnny Carson|carson
-Jon Stewart
+Jon Stewart|stewart
 Dr. Phil|dr phil|phil mcgraw
 Kelly Clarkson
 Steve Harvey
@@ -860,7 +1240,7 @@ John Oliver
 Kelly Ripa
 Regis Philbin|regis
 Wendy Williams
-Drew Barrymore
+Drew Barrymore|drew
 Bill Maher
 Craig Ferguson
 Rosie O'Donnell|rosie
@@ -872,24 +1252,46 @@ Dr. Oz|dr oz
 Whoopi Goldberg|whoopi
 Barbara Walters
 Joy Behar
-Larry King
+Larry King|king
 Howard Stern
 Ryan Seacrest
-Michael Strahan
+Michael Strahan|michael
 Hoda Kotb|hoda
+Joan Rivers
+Jenny Jones
+Savannah Guthrie
+Al Roker
+Matt Lauer
+Robin Roberts
+Gayle King
+Anderson Cooper
+Sharon Osbourne
+Mark Consuelos
+Nick Cannon|cannon
+George Lopez
+Martha Stewart
+Sunny Hostin
+Meghan McCain
+Elisabeth Hasselbeck
+Star Jones
+Steve Wilkos
+Craig Kilborn
+Julie Chen
+Charlie Rose|rose
+Dr. Drew|dr drew|drew pinsky
 Kathie Lee Gifford|kathie lee
 Andy Cohen
 Chelsea Handler
-Graham Norton
+Graham Norton|norton
 Jennifer Hudson
-Rachael Ray
+Rachael Ray|rachael|rachel
 Queen Latifah
 Phil Donahue|donahue
-Sally Jessy Raphael|sally jessy
+Sally Jessy Raphael|sally jessy|raphael
 Geraldo Rivera|geraldo
 Dick Cavett
 Jack Paar
-Merv Griffin
+Merv Griffin|griffin
 Mike Douglas
 Carson Daly
 Greg Gutfeld|gutfeld
@@ -901,6 +1303,80 @@ Meredith Vieira
 Katie Couric
 Harry Connick Jr.|harry connick
 Dinah Shore
+George Stephanopoulos
+Sara Haines
+Ana Navarro
+Alyssa Farah Griffin
+Jenny McCarthy
+Sheryl Underwood
+Sara Gilbert|gilbert
+Aisha Tyler
+Carrie Ann Inaba
+Tamar Braxton
+Jeannie Mai
+Loni Love
+Adrienne Bailon|bailon
+Tamera Mowry
+Desus and Mero|desus|mero
+Amber Ruffin|ruffin
+Taylor Tomlinson
+Busy Philipps
+Chris Hardwick
+Tom Snyder
+Bob Costas
+Greg Kinnear
+Adam Carolla
+Dennis Miller
+Magic Johnson
+Chevy Chase
+Pat Sajak
+Alan Thicke|alan
+Keenen Ivory Wayans
+Sinbad
+Mo'Nique|monique
+Wanda Sykes
+W. Kamau Bell|kamau bell
+Hasan Minhaj
+Michelle Wolf|michelle
+Larry Wilmore
+Jordan Klepper|klepper
+Charlamagne tha God|charlamagne
+Piers Morgan|morgan
+Tavis Smiley
+Steve Allen|allen
+Joey Bishop
+David Frost
+Tom Green
+Megan Mullally
+Bonnie Hunt
+Tony Danza
+Wayne Brady
+Jane Pauley
+Kris Jenner
+Bethenny Frankel
+Jeff Probst
+Kellie Pickler
+Mel Robbins
+Iyanla Vanzant|iyanla
+Suze Orman
+Nate Berkus
+Morton Downey Jr.|morton downey jr
+Richard Bey
+Joan Lunden
+Leeza Gibbons|leeza
+Gordon Elliott
+Rolonda Watts|rolonda
+Carnie Wilson
+Danny Bonaduce
+Vicki Lawrence
+Roseanne Barr|roseanne
+Howie Mandel|mandel
+Caroline Rhea
+Trisha Goddard
+Jonathan Ross
+Michael Parkinson|parkinson
+Alan Carr|carr
+Donny & Marie Osmond|donny and marie|marie osmond|donny osmond
 """, ['Name a TV talk show host (daytime or late night)'], TV_)
 simple('comedian', """
 Kevin Hart
@@ -1613,6 +2089,21 @@ Princess Eugenie|eugenie
 Sarah Ferguson|fergie|duchess of york
 Sophie|duchess of edinburgh|sophie wessex
 Zara Tindall|zara phillips|zara
+Queen Charlotte
+Wallis Simpson
+Lord Mountbatten|louis mountbatten|mountbatten
+King George IV|george iv
+King Henry VII|henry vii
+King Edward VI|edward vi
+Lady Jane Grey
+William of Orange|william iii
+King James II|james ii
+King Harold|harold godwinson
+Anne of Cleves
+Catherine Howard|howard
+Catherine Parr
+King Edward I|edward i|edward longshanks|longshanks
+Eleanor of Aquitaine
 Mike Tindall
 Peter Phillips
 King George III|george iii
@@ -1620,8 +2111,8 @@ Mary, Queen of Scots|mary queen of scots
 Anne Boleyn
 King Richard III|richard iii
 William the Conqueror
-King John
-King James I|king james
+King John|john
+King James I|king james|james
 King Charles I|charles i
 King Charles II|charles ii
 King George V|george v
@@ -1636,6 +2127,48 @@ Catherine of Aragon
 Jane Seymour
 King Alfred|alfred the great
 King Henry V|henry v
+King William IV|william iv
+Queen Mary (of Teck)|queen mary|mary of teck
+King Henry VI|henry vi
+King Henry IV|henry iv
+King Henry II|henry ii
+King Henry I|henry i
+King Henry III|henry iii
+King Edward II|edward ii
+King Edward III|edward iii
+King Edward IV|edward iv
+King Richard II|richard ii
+Mary II
+King George I|george i
+King George II|george ii
+King Stephen
+Empress Matilda|matilda
+Edward the Confessor
+King Canute|cnut|canute
+Aethelstan|athelstan
+Ethelred the Unready|aethelred
+Robert the Bruce
+Bonnie Prince Charlie
+Elizabeth of York
+Edward the Black Prince|black prince
+John of Gaunt
+Prince Michael of Kent
+Duke of Kent
+Princess Alexandra
+Duke of Gloucester
+Queen Alexandra
+Edoardo Mapelli Mozzi|edoardo|edo
+Jack Brooksbank
+Savannah Phillips
+Isla Phillips
+Mia Tindall
+Lena Tindall
+Lucas Tindall
+Timothy Laurence
+Lord Snowdon|antony armstrong-jones|antony armstrong jones
+Queen Adelaide
+Queen Caroline
+James, Earl of Wessex|viscount severn|james earl of wessex
 """, ['Name a member of the British royal family (past or present)'], HIST if 'HIST' in globals() else MIX)
 simple('director', """
 Steven Spielberg|spielberg

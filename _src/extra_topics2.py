@@ -1207,6 +1207,18 @@ Discord
 Tumblr
 BeReal
 Twitch
+GroupMe
+Musical.ly|musically
+AIM|aol instant messenger
+Lemon8
+Parler
+4chan
+Weibo
+Omegle
+Xanga
+LiveJournal
+Houseparty
+Signal
 Telegram
 Myspace
 Vine
@@ -1227,6 +1239,44 @@ Letterboxd
 Goodreads
 Mastodon
 Periscope
+Viber
+Line
+KakaoTalk
+Slack
+Skype
+RedNote|xiaohongshu
+Douyin
+QQ
+VK|vkontakte
+Orkut
+Bebo
+Kick
+Rumble
+Gab
+Gettr
+Digg
+StumbleUpon
+Foursquare
+DeviantArt
+Imgur
+9GAG
+Dubsmash
+Triller
+Marco Polo
+Whisper
+Ask.fm|ask fm
+Formspring
+Chatroulette
+MSN Messenger|msn
+ICQ
+Classmates.com|classmates
+Meetup
+Vero
+Ello
+Path
+Locket
+Fizz
+Sidechat
 """, ['Name a social media app or site'], MIX)
 simple('streaming', """
 Netflix
@@ -1815,6 +1865,7 @@ Whale
 Octopus
 Sea turtle|turtle
 Jellyfish
+Fish|fishes
 Crab
 Lobster
 Starfish|sea star
@@ -1835,6 +1886,40 @@ Sea otter|otter
 Walrus
 Oyster
 Clam
+Great white shark|great white
+Hammerhead shark|hammerhead
+Whale shark
+Blue whale
+Humpback whale|humpback
+Sperm whale
+Penguin|penguins
+Plankton
+Cod
+Flounder
+Halibut
+Mackerel
+Sardine|sardines
+Anchovy|anchovies
+Grouper
+Red snapper|snapper
+Mahi-mahi|mahi mahi
+Sea bass|bass
+Moray eel|moray
+Blue tang|dory
+Angelfish
+Sailfish
+Flying fish
+Hermit crab
+Horseshoe crab
+Sea snake
+Sea slug|nudibranch
+Conch
+Sand dollar
+Giant squid
+Sea sponge|sponge
+Barnacle|barnacles
+Tiger shark
+Bull shark
 Sea urchin|urchin
 Coral
 Manta ray
@@ -1854,6 +1939,65 @@ Lionfish
 Porpoise
 Nautilus
 Dugong
+Mako shark|mako
+Nurse shark
+Lemon shark
+Reef shark
+Thresher shark
+Goblin shark
+Basking shark
+Greenland shark
+Sawfish
+Stonefish
+Triggerfish
+Parrotfish
+Wrasse
+Tarpon
+Bonefish
+Wahoo
+Bluefish
+Striped bass|rockfish
+Pollock
+Haddock
+Herring
+Sole
+Monkfish
+Oarfish
+Coelacanth
+Hagfish
+Lamprey
+Remora
+Pilot fish
+Sunfish (mola mola)|sunfish|mola mola|ocean sunfish
+Blobfish
+Seadragon|leafy seadragon|sea dragon
+Pipefish
+King crab
+Blue crab
+Prawn|prawns
+Abalone
+Colossal squid
+Portuguese man o' war|man o war|man of war|portuguese man of war
+Giant isopod|isopod
+Tube worm
+Fur seal
+Elephant seal
+Leopard seal
+Harbor seal
+Monk seal
+Marine iguana
+Leatherback turtle|leatherback
+Loggerhead turtle|loggerhead
+Hawksbill turtle|hawksbill
+Gray whale
+Right whale
+Fin whale
+Minke whale
+Bowhead whale
+Pilot whale
+Bottlenose dolphin
+Spinner dolphin
+Vaquita
 """, ['Name an animal that lives in the ocean'], MIX)
 simple('language', """
 English

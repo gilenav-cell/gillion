@@ -190,6 +190,13 @@ Ringgit
 Zloty
 Forint
 Shilling
+Drachma
+Peseta
+Solana
+Litecoin
+XRP|ripple
+Tether|usdt
+Mark|deutsche mark|deutschmark|d-mark
 Koruna
 Naira
 Taka
@@ -228,6 +235,38 @@ Pula
 Kina
 Vatu
 Tala
+Guilder
+Escudo
+Markka
+Schilling
+Punt|irish pound
+Kuna
+Lek
+Denar
+Litas
+Lats
+Kroon
+Pataca
+Ngultrum
+Rufiyaa
+Nakfa
+Ouguiya
+Dobra
+Lilangeni
+Loti
+Sucre
+Cruzeiro
+Pa'anga|paanga
+Somoni
+Cardano
+Monero
+Doubloon
+Ducat
+Denarius
+Guinea
+Thaler
+Piece of eight|pieces of eight
+Florin
 Ethereum|ether
 Dogecoin|doge
 """, ['Name a currency (the money used in some country)'], GEO)

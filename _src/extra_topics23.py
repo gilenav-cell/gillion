@@ -199,11 +199,21 @@ William Brennan|brennan
 Hugo Black
 Felix Frankfurter|frankfurter
 Roger Taney|taney
-Byron White|whizzer white
+Byron White|whizzer white|white
 Lewis Powell|powell
 William O. Douglas|william douglas|douglas
 Benjamin Cardozo|cardozo
 Potter Stewart
+Owen Roberts
+Frank Murphy
+Stanley Reed
+Henry Billings Brown
+Benjamin Curtis
+Sherman Minton|minton
+Harold Burton
+Charles Whittaker
+James McReynolds
+George Sutherland
 Abe Fortas|fortas
 Charles Evans Hughes|hughes
 John Marshall Harlan|harlan
@@ -224,6 +234,55 @@ John Rutledge|rutledge
 Oliver Ellsworth|ellsworth
 James Wilson
 William Cushing|cushing
+Willis Van Devanter|van devanter
+Pierce Butler|butler
+Wiley Rutledge
+Joseph McKenna
+William R. Day|william day|day
+Mahlon Pitney
+John Hessin Clarke|john clarke
+Edward Sanford
+Horace Lurton
+Joseph Lamar
+Lucius Lamar
+David Brewer|brewer
+George Shiras
+Rufus Peckham
+Samuel Miller|miller
+Joseph Bradley
+Noah Swayne
+David Davis
+Nathan Clifford
+John McLean
+Peter Daniel
+John Catron
+Robert Grier
+Levi Woodbury
+Smith Thompson
+Henry Baldwin
+James Wayne
+Philip Barbour
+John Blair
+James Iredell
+William Paterson
+Thomas Johnson
+Alfred Moore
+William Johnson|johnson
+Brockholst Livingston
+Thomas Todd
+Gabriel Duvall
+Robert Trimble
+John McKinley
+Samuel Nelson
+William Strong
+Ward Hunt
+Stanley Matthews
+Horace Gray
+Samuel Blatchford
+Howell Jackson
+William Moody
+James Byrnes
+William Woods
 """, ['Name a US Supreme Court justice (past or present)'], MIX)
 simple('racer', """
 Dale Earnhardt|earnhardt|dale earnhardt sr|the intimidator

@@ -1,0 +1,18 @@
+FIX = {
+ 'sea': {'Sea bass': ['+bass']},
+ 'xmasmovie': {'Four Christmases': ['-christmases'], 'Batman Returns': ['+batman'], 'Scrooge': ['!'], 'Silent Night': ['!']},
+ 'nyc': {'New Dorp': ['!']},
+ 'street': {'K Street': ['!'], 'M Street': ['!'], 'U Street': ['!'], 'E Street': ['!'], 'Road to Hana': ['!'], 'Avenue Q': ['!'], 'Boulevard of Broken Dreams': ['!'],
+            'International Drive': ['-i-drive', '-i drive'], 'River Street': ['!']},
+ 'pasta': {'Lumaconi': ['!'], 'Tortelli': ['!']},
+ 'desert': {'Western Desert': ['-egyptian desert']},
+ 'organ': {'Blood vessels': ['!'], 'Teeth': ['+tooth']},
+ 'greek': {'Nereus': ['!'], 'Crius': ['!']},
+ 'norse': {'Snotra': ['!'], 'Odin': ['+woden', '+wotan']},
+ 'thanksgiving': {'Green bean casserole': ['+casserole'], 'Butternut squash soup': ['+soup'], 'Apple pie': ['+apple']},
+ 'appleprod': {'Dongle (headphone adapter)': ['!']},
+ 'talkhost': {'Nick Cannon': ['+cannon'], 'Steve Allen': ['+allen'], 'Charlie Rose': ['+rose'], 'Steve Harvey': ['+steve'], 'Larry King': ['+larry'], 'David Letterman': ['+david'],
+              'Craig Ferguson': ['+craig'], 'Michael Strahan': ['+michael'], 'Greg Gutfeld': ['+greg']},
+ 'landform': {'Lava field': ['!']},
+ 'scotus': {'Samuel Miller': ['+miller'], 'Pierce Butler': ['+butler'], 'Byron White': ['+white'], 'William R. Day': ['+day'], 'Willis Van Devanter': ['+van devanter'], 'John Hessin Clarke': ['+john clarke']},
+}
