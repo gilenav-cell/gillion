@@ -363,7 +363,7 @@ The Horsehead Nebula|horsehead nebula;1375
 Tabby's Star|tabbys star;1470
 Kepler-452b|kepler 452b;1800
 The Ring Nebula|ring nebula;2570
-Deneb;2600
+Deneb;1500,2600
 VY Canis Majoris;3900
 The Crab Nebula|crab nebula;6500
 The Pillars of Creation (Eagle Nebula)|pillars of creation|eagle nebula;6500
@@ -1347,7 +1347,7 @@ Calvin and Hobbes|calvin|hobbes;1985
 The Gummi Bears|gummi bears;1985
 Chester Cheetah;1986
 Franklin the Turtle|franklin;1986
-Homer Simpson|homer|the simpsons|simpsons|bart simpson|bart;1987
+The Simpsons (Homer, Bart and the family)|homer simpson|homer|the simpsons|simpsons|bart simpson|bart|lisa simpson|marge simpson|marge|maggie simpson;1987
 Waldo (Where's Waldo?)|waldo|wheres waldo;1987
 Venom;1988
 Totoro;1988
@@ -1439,7 +1439,9 @@ Dog Man;2016
 Miguel (Coco)|miguel;2017
 Bluey|bingo;2018
 Mirabel (Encanto)|mirabel|bruno;2021
+A video-game character (video games have their own question)|mario|luigi|sonic|sonic the hedgehog|pikachu|link|zelda|pac-man|pacman|pac man|donkey kong|kirby|yoshi|bowser|princess peach|peach|master chief|lara croft|crash bandicoot|steve|creeper|kratos|samus|ms pac-man;1
 """, POP)
+TNY.pop(max(TNY))   # listed only so they are turned down by name instead of being mistaken for a near spelling
 for _t in (1940, 1962, 1985, 1999, 1928):
     closest(f'Name a famous cartoon, comic or storybook character who first appeared closest to {_t}', POP, 'k-toonyear', 'toonyear', _t, str(_t), TNY,
             lambda v: str(int(v)), 'abs', 25)
