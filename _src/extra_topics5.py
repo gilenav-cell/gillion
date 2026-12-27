@@ -387,6 +387,10 @@ _NEWR = [
  ['Name an animated TV show made for grown-ups or teens (not a little-kid show)', 'Name something people put on a burger', 'Name a famous Canadian',
   'Name a genre or a section you would find in a bookstore or library', 'Name a movie that came out in the 1980s', 'Name a position in baseball, basketball, hockey or soccer',
   'Name a pet peeve (a little thing that drives people crazy)', 'Name something you bring on a camping trip'],
+ ['Name an HBO show (HBO or Max originals count)', 'Name a brand of canned, boxed, bagged or jarred food you keep in the pantry',
+  'Name a king, queen, emperor, pharaoh or other monarch from history (any country, any era)', 'Name a song by Michael Jackson or by Beyonce (solo or with their groups)',
+  'Name a movie starring Leonardo DiCaprio or Brad Pitt', 'Name a play, formation or piece of football lingo (anything except a position or a penalty)',
+  'Name a road sign or something painted or posted along a road', 'Name something people carry in a purse, wallet or pocket'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8

@@ -853,3 +853,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics80.py + one `_NEWR` row: adultcartoon, burgertop, famouscanadian, bookgenre, eightiesmovie, sportspos, petpeeve, campgear (60-130 answers each).
 - Caught before deploy: a scratch line ("... is wrong") left inside a list; grep data.js for "is wrong" now part of the check. Do not leave notes inside list text.
 - Bank: Rare 47, Closest 50. Three Rare rounds to go (48-50). Used from the build-121 idea list: see build 123, plus 80s movie, adult cartoon, burger topping, famous Canadian, book genre, sports position, pet peeve, camping gear.
+
+## Build 125 (28 Dec, ~4:40am ET) — Rare round 48
+- extra_topics81.py + one `_NEWR` row: hboshow, pantrybrand, kingqueen, mjbeyonce, leobrad, footballlingo, roadsign, pursestuff (80-120 answers each).
+- Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 48 800/800, no scratch text in data.js.
+- Bank: Rare 48, Closest 50. Two Rare rounds to go (49, 50). Used from the build-121 idea list: see builds 123 and 124, plus HBO show, pantry brand, monarch from history, MJ/Beyonce song, DiCaprio/Pitt movie, football lingo, road sign, purse or pocket.
