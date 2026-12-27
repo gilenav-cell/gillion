@@ -217,7 +217,7 @@ Folsom|folsom prison
 Leavenworth
 Attica
 Arkham Asylum|arkham
-Tower of London
+Tower of London|london
 The Bastille|bastille
 Litchfield (Orange Is the New Black)|litchfield
 ADX Florence (Supermax)|supermax|adx florence|florence
@@ -254,6 +254,20 @@ Corcoran
 Marion
 Lewisburg
 Terre Haute
+Mayberry jail|mayberry
+Shutter Island|ashecliffe
+Camp Green Lake
+Springfield Penitentiary
+Cold Mountain Penitentiary
+Stateville
+Mansfield Reformatory|ohio state reformatory|mansfield
+Moundsville|west virginia penitentiary
+Brushy Mountain
+Clinton Correctional|dannemora|clinton
+Auburn
+CECOT
+Evin Prison
+Sona
 Danbury
 Butner
 Otisville
@@ -290,6 +304,42 @@ Impel Down
 Nurmengard
 Rura Penthe
 Wentworth
+Marshalsea
+Fleet Prison
+Belmarsh
+Dartmoor
+Crumlin Road Gaol|crumlin road
+Landsberg
+Fremantle Prison
+Pentridge
+Old Melbourne Gaol
+Kingston Penitentiary|kingston pen
+Don Jail
+Millhaven
+Tadmor
+Sednaya
+Bilibid
+Terminal Island
+Allenwood
+Fort Dix
+Raiford|florida state prison
+Menard
+Pontiac
+Green Haven
+Bedford Hills
+Graterford
+Holmesburg
+Walla Walla|washington state penitentiary
+McNeil Island
+Deer Lodge
+Yuma Territorial Prison|yuma
+Mecklenburg
+Lorton
+Stryker's Island|strykers island
+Takron-Galtos
+Butcher Bay
+Fiorina 161
+The Kyln|kyln
 """, ['Name a famous prison or jail (real or fictional)'], MIX)
 simple('outlaw', """
 Al Capone|capone

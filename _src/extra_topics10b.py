@@ -1029,6 +1029,17 @@ Triborough Bridge|rfk bridge|triborough
 Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
 Midtown Tunnel|queens midtown tunnel
 Ravenel Bridge|arthur ravenel|cooper river bridge
+Verrazzano Bridge
+Peace Bridge
+Lions Gate Bridge|lions gate
+Love Canal
+Intracoastal Waterway|intracoastal
+Cape Cod Canal
+Soo Locks
+Welland Canal
+Detroit-Windsor Tunnel
+Bonneville Dam
+James River Bridge
 Ambassador Bridge
 Rainbow Bridge
 Zakim Bridge|zakim
@@ -1064,6 +1075,81 @@ Akashi Kaikyo Bridge|akashi
 Oresund Bridge|oresund
 Kiel Canal
 Corinth Canal
+Vasco da Gama Bridge
+25 de Abril Bridge
+Clifton Suspension Bridge
+Iron Bridge
+Menai Bridge
+Humber Bridge
+Gordie Howe Bridge
+Blue Water Bridge
+Capilano Suspension Bridge|capilano
+Vincent Thomas Bridge
+Richmond-San Rafael Bridge
+Carquinez Bridge
+Astoria-Megler Bridge
+St. Johns Bridge|johns
+Deception Pass Bridge|deception pass
+Longfellow Bridge
+Newport Bridge|pell bridge
+Bourne Bridge
+Sagamore Bridge
+Bayonne Bridge
+Goethals Bridge
+Outerbridge Crossing
+Pulaski Skyway
+Kosciuszko Bridge
+Hell Gate Bridge|hell gate
+High Bridge
+Eads Bridge
+Chain of Rocks Bridge
+Hernando de Soto Bridge
+Huey P. Long Bridge
+Crescent City Connection
+Talmadge Bridge
+Sidney Lanier Bridge
+Dames Point Bridge
+Bridge of Lions
+Rickenbacker Causeway
+Rideau Canal
+Canal du Midi
+Manchester Ship Canal
+Kariba Dam
+Tarbela Dam
+Grand Ethiopian Renaissance Dam
+Vajont Dam
+Teton Dam
+South Fork Dam|johnstown dam
+St. Francis Dam
+Norris Dam
+Fontana Dam
+Wilson Dam
+Fort Peck Dam
+Garrison Dam
+Roosevelt Dam
+Parker Dam
+Davis Dam
+Folsom Dam
+O'Shaughnessy Dam|hetch hetchy
+Sumner Tunnel
+Callahan Tunnel
+Caldecott Tunnel
+Zion-Mount Carmel Tunnel|zion tunnel
+Seikan Tunnel
+Laerdal Tunnel
+Simplon Tunnel
+Blackwall Tunnel
+Thames Tunnel
+Hoosac Tunnel
+Moffat Tunnel
+Squirrel Hill Tunnel
+Fort Pitt Tunnel
+Liberty Tunnel
+Big Walker Mountain Tunnel
+East River Mountain Tunnel
+Cumberland Gap Tunnel
+Anton Anderson Memorial Tunnel|whittier tunnel
+Cu Chi tunnels|cu chi
 """, ['Name a famous bridge, tunnel, dam or canal'], MIX)
 simple('popstar', """
 Taylor Swift

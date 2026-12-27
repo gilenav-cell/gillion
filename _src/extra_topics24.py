@@ -17,7 +17,7 @@ Token|tolkien|token black|tolkien black
 Mr. Mackey|mackey
 Ike|ike broflovski
 Tweek|tweek tweak
-Craig|craig tucker
+Craig|craig tucker|tucker
 Terrance and Phillip|terrance|phillip|terrance and philip
 PC Principal
 Mr. Slave|mr slave
@@ -27,7 +27,7 @@ Liane Cartman|cartmans mom|liane
 Satan
 Officer Barbrady|barbrady
 Sharon Marsh|sharon|stans mom
-Shelly Marsh|shelly
+Shelly Marsh|shelly|shelley|shelley marsh
 Clyde|clyde donovan
 Bebe|bebe stevens
 ManBearPig|man bear pig
@@ -38,7 +38,7 @@ Gerald Broflovski|gerald|kyles dad
 Saddam Hussein|saddam
 Mayor McDaniels|mayor|the mayor
 Scott Tenorman
-Jimbo|jimbo kern|uncle jimbo
+Jimbo|jimbo kern|uncle jimbo|kern
 Ned|ned gerblansky
 Stephen Stotch|butters dad|stephen
 Starvin' Marvin|starvin marvin
@@ -47,12 +47,30 @@ Grandpa Marsh|marvin marsh|grandpa
 Principal Victoria
 Pip
 Damien
+Underpants Gnomes|gnomes
+Karen McCormick|karen
+Sgt. Yates
+AWESOM-O|awesomo
+Captain Hindsight
+Kanye West|kanye
+Tom Cruise
+Mel Gibson
+Michael Jackson|mr jefferson
+Mecha-Streisand|barbra streisand
+Woodland Critters
+Cthulhu
+Loch Ness Monster|tree fiddy
+Jakovasaurs|jakovasaur
+Kyle Schwartz|cousin kyle
+Trent Boyett
+Gregory
+The Mole|christophe|ze mole
 Dr. Mephesto|mephesto
-Heidi Turner|heidi
-Scott Malkinson
+Heidi Turner|heidi|turner
+Scott Malkinson|malkinson
 Member Berries|memberberries|member berry
 The Goth Kids|goth kids
-Sexual Harassment Panda
+Sexual Harassment Panda|panda
 Strong Woman
 Nathan
 Mimsy
@@ -60,7 +78,7 @@ Stuart McCormick|kennys dad
 Linda Stotch|butters mom
 Mrs. Crabtree|crabtree|ms crabtree
 Ms. Choksondik|choksondik
-Father Maxi|priest maxi
+Father Maxi|priest maxi|father
 Kevin Stoley
 Dougie|general disarray
 Sergeant Yates|yates|detective yates
@@ -74,7 +92,7 @@ Santa|santa claus
 God
 Mr. Tweak|richard tweak
 Red|rebecca
-Bradley Biggle|mintberry crunch
+Bradley Biggle|mintberry crunch|mint berry crunch|bradley
 Nurse Gollum
 Thomas|tourettes kid
 Mr. Kitty
@@ -82,6 +100,46 @@ Mephesto's Kevin
 Loogie
 Polly Prissypants
 Clyde Frog
+Dogpoo|dog poo
+Tricia Tucker
+Kevin McCormick
+Carol McCormick|kenny's mom
+Detective Harris
+Fluffy
+Mr. Twig
+Mitch Conner
+Cupid Me
+Rumpertumskin
+Peter Panda
+Bat Dad
+Thad Jarvis
+Thomas Tucker|craig's dad
+Laura Tucker
+Steve Black|token's dad
+Dr. Doctor
+Miss Claridge
+Mr. Derp
+Mr. Adler
+Mark Cotswolds
+Bridon Gueermo
+Gary Harrison
+Farmer Denkins|denkins
+Pete Melman
+Mike Makowski
+Larry Feegan
+Ugly Bob
+Cornwallis
+Cousin Elvin
+Uncle Howard
+Marklar
+Gobbles
+Chinpokomon
+Henrietta|henrietta biggle
+Firkle
+Pete Thelman
+Baahir|bahir
+Jenny Simons
+Sally Turner|powder
 """, ['Name a character from South Park'], POP)
 simple('indian', """
 Naan|garlic naan|nan|naan bread

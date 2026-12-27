@@ -890,6 +890,15 @@ Beis
 Calpak
 Osprey
 Eagle Creek
+Cheapflights
+Rick Steves
+Expedia Cruises
+Kenneth Cole Reaction|kenneth cole
+Ricardo|ricardo beverly hills
+Rockland
+Coolife
+Amazon Basics
+Turo
 Herschel
 Kipling
 Louis Vuitton
@@ -925,6 +934,73 @@ Lonely Planet
 Liberty Travel
 Thomas Cook
 Hipmunk
+Uniworld
+Avalon Waterways
+Tauck
+Ponant
+Crystal Cruises
+Celestyal
+Marella
+AIDA
+TUI
+Star Clippers
+American Queen
+Pullmantur
+Explora Journeys
+Quark Expeditions|quark
+Atlas Ocean Voyages
+Fred. Olsen|fred olsen
+Kiwi.com|kiwi
+eDreams
+Lastminute.com|lastminute
+Rome2Rio
+FlightAware
+SeatGuru
+The Points Guy
+Fodor's|fodors
+Frommer's|frommers
+Atlas Obscura
+Roadtrippers
+Hipcamp
+Sonder
+Vacasa
+Rocketmiles
+Secret Flying
+Apple Vacations
+Funjet
+CheapTickets
+OneTravel
+StudentUniverse
+STA Travel
+Flight Centre
+Webjet
+MakeMyTrip
+Ctrip
+Despegar
+Omio
+Trainline
+Wanderu
+Rentalcars.com|rentalcars
+Bric's|brics
+Antler
+Skyway
+Heys
+Lojel
+Nomatic
+Peak Design
+Cotopaxi
+Bellroy
+Arlo Skye
+Carl Friedrik
+Horizn Studios
+Level8
+Lipault
+Mandarina Duck
+Timbuk2
+Thule
+Solgaard
+Traveler's Choice|travelers choice
+Olympia
 """, ['Name a cruise line, travel website or luggage brand'], MIX)
 
 simple('atairport', """

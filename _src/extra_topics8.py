@@ -2497,11 +2497,31 @@ Soft Scrub
 Bar Keepers Friend
 Easy-Off|easy off
 Formula 409|409
-Simple Green
+Simple Green|green
 Murphy Oil Soap|murphys oil soap|murphy
 Old English
 Glade
 Air Wick|airwick
+Fantastik
+Bon Ami
+Liquid-Plumr|liquid plumber|liquid plumr
+Jet-Dry|jet dry
+Scrub Daddy
+The Pink Stuff|pink stuff
+Spray 'n Wash|spray n wash
+Renuzit
+Suavitel
+Zote
+Fels-Naptha|fels naptha
+Ariel
+Foca
+Endust
+Armor All
+Microban
+Odoban
+Affresh
+Lemi Shine
+Babyganics
 Bissell
 Dyson
 Roomba|irobot
@@ -2538,6 +2558,48 @@ Blueland
 Grove|grove collaborative
 Ecover
 ECOS
+Lestoil
+X-14
+Ivory Snow
+Surf
+Xtra
+Final Touch
+Cling Free
+Static Guard
+Niagara|niagara starch
+Faultless
+Grandma's Secret
+Tru Earth
+Branch Basics
+Puracy
+Better Life
+Biokleen
+Electrasol
+Glisten
+Pinalen
+Mistolin
+Mean Green
+Krud Kutter
+Greased Lightning
+Rejuvenate
+Wright's|wrights silver cream
+Brasso
+Tarn-X|tarnx
+Scott's Liquid Gold|liquid gold
+Guardsman
+Turtle Wax
+Meguiar's|meguiars
+Sprayway
+Vanish
+Harpic
+Domestos
+Dettol
+2000 Flushes
+Ty-D-Bol|tidy bowl
+Sani-Flush
+Whink
+Rid-X|ridx
+Green Gobbler
 Honest|honest company
 Dr. Bronner's|dr bronners
 """, ['Name a brand of cleaning or laundry product'], MIX)
