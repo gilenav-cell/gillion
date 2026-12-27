@@ -218,7 +218,7 @@ Orlando
 Tampa
 Jacksonville
 Tallahassee
-Fort Lauderdale
+Fort Lauderdale|lauderdale
 Key West
 St. Petersburg|st pete
 Daytona Beach|daytona
@@ -249,7 +249,7 @@ Marco Island
 Sanibel
 Port St. Lucie
 The Villages|villages
-Winter Park
+Winter Park|park
 Celebration
 Lake Buena Vista
 Tarpon Springs
@@ -260,8 +260,45 @@ Delray Beach|delray
 Pompano Beach|pompano
 Deerfield Beach|deerfield
 Homestead
-Fort Pierce
+Fort Pierce|pierce
 Stuart
+Parkland
+Port Charlotte
+Sebring
+Lake City
+DeLand
+Palm Bay
+Lehigh Acres
+Weeki Wachee
+Zephyrhills
+Wesley Chapel|chapel
+Leesburg
+Ormond Beach
+Jacksonville Beach
+Starke
+Immokalee
+Belle Glade
+Davie
+Plantation
+Sunrise
+Kendall
+Miami Gardens
+Palm Beach Gardens
+Lake Worth
+Riviera Beach
+Palm Harbor
+New Port Richey
+Spring Hill
+Brooksville
+Altamonte Springs
+Apopka
+Oviedo
+Winter Garden
+St. Cloud
+Haines City
+Bartow
+Navarre
+Apollo Beach
 Apalachicola
 Fernandina Beach|amelia island
 Palm Coast
@@ -271,17 +308,17 @@ Deltona
 Plant City
 Islamorada
 Marathon
-Winter Haven
+Winter Haven|haven
 Coral Springs
 Pembroke Pines
 Miramar
 Boynton Beach
 Venice
 Siesta Key
-Anna Maria Island|anna maria
+Anna Maria Island|anna maria|maria
 New Smyrna Beach|new smyrna
 Ponte Vedra|ponte vedra beach
-Crystal River
+Crystal River|river
 Cedar Key
 Everglades City
 Fort Walton Beach
@@ -299,6 +336,93 @@ Doral
 Aventura
 Bonita Springs
 Estero
+Captiva
+Clewiston
+Live Oak
+Homosassa
+Lutz
+Windermere
+Eustis
+Flagler Beach
+Mexico Beach
+Port St. Joe
+Crestview
+Marianna
+Quincy
+Opa-locka
+North Miami
+Key Biscayne
+Coconut Grove
+Jensen Beach
+Hobe Sound
+Sebastian
+Rockledge
+Cocoa
+Merritt Island
+North Port
+Englewood
+Boca Grande
+Arcadia
+Wauchula
+Davenport
+Poinciana
+Ocoee
+Lake Mary
+Longwood
+Casselberry
+Maitland
+Tavares
+Inverness
+Dade City
+Safety Harbor
+Oldsmar
+Pinellas Park
+St. Pete Beach
+Treasure Island
+Madeira Beach
+Indian Rocks Beach
+Ruskin
+Riverview
+Palmetto
+Longboat Key
+Yeehaw Junction
+Two Egg
+Micanopy
+Chipley
+DeFuniak Springs|defuniak
+Niceville
+Milton
+Gulf Breeze
+Carrabelle
+Steinhatchee
+Dunnellon
+Williston
+Chiefland
+High Springs
+Alachua
+Green Cove Springs
+Orange Park
+Macclenny
+Lake Wales
+Frostproof
+Avon Park
+Lake Placid
+LaBelle
+Moore Haven
+Pahokee
+Indiantown
+Tequesta
+Lantana
+Hallandale Beach|hallandale
+Dania Beach|dania
+Tamarac
+Lauderhill
+Margate
+Coconut Creek
+Cutler Bay
+Pinecrest
+Big Pine Key
+Tavernier
 """, ['Name a city or town in Florida'], MIX)
 simple('nbaplayer', """
 Michael Jordan|jordan|mj

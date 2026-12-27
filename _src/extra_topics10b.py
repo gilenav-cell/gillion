@@ -295,7 +295,7 @@ Key West|florida keys|the keys
 Nags Head
 Jersey Shore|seaside heights|the shore
 The Hamptons|hamptons|east hampton|southampton
-Fort Lauderdale
+Fort Lauderdale|lauderdale
 Rehoboth Beach|rehoboth
 Martha's Vineyard|marthas vineyard
 Nantucket
@@ -331,6 +331,23 @@ Bar Harbor
 Jekyll Island|jekyll
 St. Simons Island|st simons
 Fire Island
+Pompano Beach
+Surfside Beach
+Murrells Inlet
+Kure Beach
+Sullivan's Island|sullivans island
+Buxton
+Rodanthe
+Avon
+Hyannis
+Chatham
+Margate
+Ventnor
+Brigantine
+Ocean Grove
+Long Branch
+Spring Lake
+Manasquan
 Provincetown|p town
 Kennebunkport
 Block Island
@@ -368,6 +385,55 @@ Bald Head Island|bald head
 Holden Beach
 Sunset Beach
 Ocean Isle Beach|ocean isle
+Garden City Beach|garden city
+Litchfield Beach
+Seabrook Island
+Fripp Island
+Hunting Island
+Sea Island
+Neptune Beach
+Ponte Vedra Beach
+Flagler Beach
+Ormond Beach
+Melbourne Beach
+Satellite Beach
+Jensen Beach
+Juno Beach
+Deerfield Beach
+Lauderdale-by-the-Sea
+Hollywood Beach
+Sunny Isles Beach|sunny isles
+Key Biscayne
+Marathon
+Lavallette
+Bay Head
+Long Beach
+Westerly|watch hill
+Misquamicut
+Falmouth
+Oak Bluffs
+Edgartown
+Plymouth
+Revere Beach
+Gloucester
+Rockport
+Salisbury Beach
+Plum Island
+York Beach
+Popham Beach
+Old Saybrook
+Southport
+Beaufort
+Morehead City
+Calabash
+Cherry Grove
+Daufuskie Island|daufuskie
+Carova
+Southern Shores
+Pine Knoll Shores
+Indian Beach
+North Topsail Beach
+Caswell Beach
 """, ['Name a beach town on the US East Coast (Maine to the Florida Keys)'], MIX)
 simple('townbiz', """
 Bank

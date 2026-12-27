@@ -1098,6 +1098,18 @@ Pimento loaf|pickle loaf
 Lebanon bologna
 Guanciale
 Bresaola
+Honey ham
+Black Forest ham
+Smoked turkey
+Buffalo chicken
+Kosher salami|hebrew national|beef salami
+Tongue|beef tongue
+Jamon serrano
+Bangers|banger
+Tavern ham
+Peppered turkey|cracked pepper turkey
+Mesquite turkey
+Oven roasted turkey|roast turkey
 Merguez
 Speck
 Weisswurst
@@ -1135,4 +1147,31 @@ Chipped beef|dried beef
 Montreal smoked meat|smoked meat
 Bierwurst
 Cheddarwurst
+Finocchiona
+Teewurst
+Ring bologna
+Souse
+Peameal bacon
+Beef bacon
+Pemmican
+Salami cotto|cotto salami
+Calabrese
+Fuet
+Butifarra
+Salchichon
+Lomo
+Cecina
+Chistorra
+Zampone
+Luganega
+Saveloy
+Chipolata
+Debrecener
+Kasekrainer
+Nurnberger
+Jagdwurst
+Sai ua
+Loukaniko
+Goetta
+Livermush
 """, ['Name a kind of sausage, deli meat or cured meat'], FOOD)

@@ -152,6 +152,74 @@ Avocado
 Cilantro
 Scallions|green onions
 Pickles|pickle
+Kalamata olives|kalamata
+Red onion|red onions
+Caramelized onions
+Fresh mozzarella|buffalo mozzarella
+BBQ sauce|barbecue sauce
+Buffalo sauce
+Hot sauce|sriracha
+Cherry tomatoes
+Philly cheesesteak|cheesesteak
+Chicken tenders|chicken fingers
+Tater tots
+Salmon|smoked salmon
+Walnuts
+Pine nuts
+Spam
+Brisket
+Carnitas
+Black beans|beans
+Sour cream
+Guacamole
+Salsa
+Spaghetti|pasta
+Mashed potatoes
+Brie
+Cream cheese
+American cheese
+Swiss cheese|swiss
+Pepper jack
+Asiago
+Romano|pecorino|pecorino romano
+Rosemary
+Parsley
+Lemon
+Nutella
+Marshmallows
+Chocolate|chocolate chips
+Cinnamon sugar|cinnamon
+Strawberries
+Sweet potato
+Carrots
+Peas
+Roasted garlic
+Garlic butter|butter
+Sesame seeds
+Vodka sauce
+Vegan cheese|dairy-free cheese
+Sardines
+Calamari
+Lamb
+Duck
+Kielbasa
+Bratwurst
+Sauerkraut
+Kimchi
+Curry
+Coleslaw
+Doritos|tortilla chips
+Pastrami
+Corned beef
+Grapes
+Peanuts
+Gravy
+Mayonnaise|mayo
+M&Ms
+Bean sprouts
+Cranberries
+Italian beef
+Giardiniera
 Mac and cheese
 French fries|fries
 Kale
@@ -177,7 +245,7 @@ Fig|figs
 Pear
 Apple
 Butternut squash|squash
-Brussels sprouts
+Brussels sprouts|brussels|sprouts
 Asparagus
 Tuna
 Crab|lobster
@@ -190,6 +258,47 @@ Tofu
 Peach
 Mango
 Roasted red peppers
+Calabrian chiles|calabrian chili
+Habanero
+Poblano
+Pumpkin
+Leeks
+Shallots
+Fennel
+Mussels
+Scallops
+Octopus
+Squid
+Caviar
+Gold leaf
+Pistachios
+Kebab meat|doner|doner kebab
+Nduja
+Guanciale
+Mortadella
+Speck
+Bresaola
+Lardo
+Short rib
+Chicken tikka
+Paneer
+Tandoori chicken
+Refried beans
+Baked ziti|ziti
+Beets
+Radicchio
+Escarole
+Broccoli rabe|rapini
+Thyme
+Fig jam
+Mascarpone
+Stracciatella
+Scamorza|smoked mozzarella
+Fontina
+Gruyere
+Monterey Jack
+Cotija
+Vegan pepperoni|plant-based sausage|beyond sausage
 """, ['Name a pizza topping'], FOOD)
 simple('dessert', """
 Ice cream

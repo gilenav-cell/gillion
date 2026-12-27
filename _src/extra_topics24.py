@@ -981,7 +981,7 @@ Spiders|arachnophobia|spider
 Heights|acrophobia|height
 Snakes|ophidiophobia|snake
 Clowns|coulrophobia|clown
-Tight spaces|claustrophobia|small spaces|enclosed spaces|confined spaces
+Tight spaces|claustrophobia|small spaces|enclosed spaces|confined spaces|spaces
 The dark|darkness|nyctophobia|dark
 Public speaking|glossophobia|stage fright
 Flying|aerophobia|planes|airplanes
@@ -1008,8 +1008,8 @@ Vomiting|emetophobia|throwing up|vomit
 Commitment|gamophobia
 Rejection
 Strangers and foreigners|xenophobia|strangers|foreigners
-Social situations|social anxiety|social phobia
-Missing out|fomo
+Social situations|social anxiety|social phobia|social|people
+Missing out|fomo|missing
 Friday the 13th|the number 13|triskaidekaphobia|paraskevidekatriaphobia|13
 Birds|ornithophobia
 Doctors|iatrophobia|doctor|hospitals|white coat syndrome
@@ -1025,10 +1025,102 @@ Getting sick|illness|nosophobia|hypochondria|disease
 Being buried alive|taphophobia|buried alive
 Monsters|monster under the bed
 Dolls|pediophobia
+Tunnels|tunnel
+Highways|freeways|the interstate|highway
+Bats|chiroptophobia|bat
+Worms|scoleciphobia|worm
+Moths|mottephobia|moth
+Butterflies|lepidopterophobia|butterfly
+Fish|ichthyophobia
+Lizards|herpetophobia|reptiles|lizard
+Alligators|crocodiles|gators|alligator
+Bears|bear
+Wolves|lupophobia|wolf
+Lice|bed bugs|bedbugs
+Ticks|tick
+Scorpions|scorpion
+Centipedes|millipedes|centipede
+Jellyfish
+Snails and slugs|snails|slugs
+Ants|myrmecophobia|ant
+Mannequins|automatonophobia|mannequin
+Puppets|pupaphobia|ventriloquist dummies|dummies
+Mascots|masklophobia|people in costumes
+Boats|ships|naviphobia
+Car accidents|car crash|crashing|car wreck
+The basement|basements|basement
+Cemeteries|graveyards|coimetrophobia|cemetery|graveyard
+Dead bodies|corpses|necrophobia
+Knives|sharp objects|aichmophobia|knife
+Guns|hoplophobia|gun
+War|nuclear war|nucleomituphobia
+Cancer|carcinophobia
+Heart attack|cardiophobia|heart attacks
+Surgery|tomophobia|anesthesia|going under
+Childbirth|pregnancy|tokophobia|giving birth
+Hell|hadephobia|going to hell
+The devil|satan|demons|demonophobia|devil
+The woods|forest|hylophobia|woods|forests
+Outer space|space|astrophobia
+Love|falling in love|philophobia
+Nightmares|bad dreams|nightmare
+Gaining weight|getting fat|obesophobia|weight gain
+School|didaskaleinophobia|scolionophobia
+Work|ergophobia|working
+Tests|exams|testophobia|test taking
+Going bald|baldness|phalacrophobia|bald
+Being laughed at|embarrassment|humiliation|gelotophobia|being embarrassed
+Being judged|judgment|criticism
+Confrontation|conflict
+Losing a loved one|losing someone|losing family
+Being robbed|burglars|intruders|home invasion|break-in
+Kidnapping|being kidnapped|kidnappers
+Serial killers|murderers|being murdered|murder
+Terrorism|terrorists|terrorist attack
+Going to jail|jail|prison
+Fainting|passing out
+Math|numbers|arithmophobia
+Phone calls|talking on the phone|telephonophobia
+Robots and AI|robots|ai|artificial intelligence|robophobia
+Eye contact
+Ferris wheels|ferris wheel|wheels
+Haunted houses|haunted house
+Scary movies|horror movies
+Hurricanes|hurricane
+Floods|tsunamis|antlophobia|flood|tsunami
+Quicksand
+The end of the world|apocalypse|doomsday|armageddon
+Decisions|decidophobia|making decisions
+Growing up|responsibility|adulting|hypengyophobia
+Trees|dendrophobia
+Flowers|anthophobia
+Paper|papyrophobia
+Books|bibliophobia
+Hair|chaetophobia|trichophobia
+Teeth|odontophobia
+Eyes|ommetaphobia
+Clouds|nephophobia
+Colors|chromophobia
+Wind|ancraophobia|anemophobia
+Rain|ombrophobia
+Stairs|climacophobia|bathmophobia
+Trains|siderodromophobia
+Speed|tachophobia
+God|theophobia
+Church|ecclesiophobia
+Vegetables|lachanophobia
+Cooking|mageirocophobia
+Baths|ablutophobia|bath|taking a bath
+Eggs|ovophobia
+Bananas|bananaphobia
+Dancing|chorophobia
+Pills|swallowing pills|pharmacophobia
+Poison|being poisoned|toxiphobia
+Skeletons|skulls
 Cockroaches|roaches|katsaridaphobia
 Balloons|globophobia
 Being without your phone|nomophobia
-Long words|hippopotomonstrosesquippedaliophobia|sesquipedalophobia
+Long words|hippopotomonstrosesquippedaliophobia|sesquipedalophobia|words
 Technology|technophobia
 Choking
 Pain|algophobia
@@ -1049,7 +1141,7 @@ Buttons|koumpounophobia
 Feet|podophobia
 Beards|pogonophobia
 Chickens|alektorophobia
-Peanut butter sticking to the roof of your mouth|arachibutyrophobia|peanut butter
+Peanut butter sticking to the roof of your mouth|arachibutyrophobia|peanut butter|butter|mouth
 Belly buttons|omphalophobia
 Cheese|turophobia
 Sleep|somniphobia
@@ -1057,9 +1149,35 @@ Women|gynophobia
 Men|androphobia
 Escalators
 Earthquakes
-Public restrooms|paruresis|shy bladder
+Public restrooms|paruresis|shy bladder|restrooms|restroom|bathrooms|public bathrooms
 The number 666|666|hexakosioihexekontahexaphobia
 Snow|chionophobia
 Cotton balls
 Garlic|alliumphobia
+Halloween|samhainophobia
+Mushrooms|mycophobia
+The sun|sunlight|heliophobia
+The moon|selenophobia
+The color yellow|xanthophobia|yellow
+String|linonophobia
+Knees|genuphobia
+Chins|geniophobia
+Kissing|philemaphobia
+Wrinkles|rhytiphobia
+Being forgotten|athazagoraphobia
+Clocks|chronophobia
+Silence|sedatephobia
+Volcanoes|volcano
+Fog|homichlophobia
+Sinkholes|sinkhole
+Whales|cetaphobia
+Geese|goose
+Cows|bovinophobia
+Stickers|pittakionophobia
+Ketchup|mortuusequusphobia
+Feathers|pteronophobia
+Opinions|allodoxaphobia
+Chopsticks|consecotaleophobia
+Mother-in-law|pentheraphobia|in-laws|mother in law
+A duck watching you|anatidaephobia|ducks watching you
 """, ['Name a phobia or a very common fear (the thing or the fancy name)'], MIX)
