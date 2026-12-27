@@ -715,3 +715,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 32 rounds, 256 subjects. Daily 20/20, failures 0, exscan clean for round 32, smoke c 32 = 800/800.
 - From memory: weeks at No. 1 (active players left out on purpose), island counts (rounded, sources differ), film budgets (reported), restaurant founding years.
 - NEXT: Closest round 33. Unused ideas: directors by films directed, receivers by yards, F1 titles, speed limits, tree ages, letter frequency, flight times, Emmy wins.
+
+## Build 102 (27 Dec, ~3:55pm ET) — Closest round 33
+- extra_topics59.py + one `_NEWC` row: parkyear (shown 1930, abs 40), receiving (12,000 yd), sportinvented (1890, abs 60), julyhigh (75 degrees, abs 25), tracks (16), proglangyear (1995, abs 25), speedlimit (55 mph, abs 30), golfclub (150 yd, abs 60).
+- LESSONS: (1) punctuation is stripped when matching, so "C++" and "C#" both read as "C": never list names that differ only by symbols (test_engine2 caught it, 30 failures). (2) "Baseball (note)" with no alias matched Basketball: alias every parenthetical row.
+- Closest 33 rounds, 264 subjects. Daily 20/20, failures 0, exscan clean, smoke c 33 = 800/800.
+- From memory, softer than usual: speed limits, July highs, golf distances (typical amateur), album track counts.
+- NEXT: Closest round 34. Unused ideas: directors by films directed, F1 titles, tree ages, letter frequency, flight times, Emmy wins, Shakespeare plays by year, state national-park counts.
