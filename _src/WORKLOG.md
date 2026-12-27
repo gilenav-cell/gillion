@@ -619,3 +619,37 @@ day-1 Closest questions were word-for-word repeats of day 0, and every Closest s
   (third "famous person" facet), team founding year (teams already have 4 subjects), song tempo (poor spread), album sales (disputed figures).
   Themes used a lot already: animals (10+ facets), landmarks (5), movies (6), athletes (8), cities (8), years (33 subjects). Look for new ground:
   food and drink, music, language, the human body, space, weather, money, household, transport, school, religion and holidays, fashion, law.
+
+## Build 91 (27 Dec, 12:10pm ET) — repeat slots, batch 3 (row r=2)
+- New Closest subjects (extra_topics49.py, extra_topics50.py), each replacing an encore slot via `_FRESH[(lane, 2)]`:
+  deserts (sq mi, ratio 10, shown 50,000), boxwins (ratio 3, shown 50), stairs (ratio 4, shown 300), bodylen (inches, ratio 4, shown 10),
+  legopieces (ratio 3, shown 2,000), brandlife (years, ratio 4, shown 30), carats (ratio 4, shown 45), mpg (ratio 3, shown 10).
+- lockcheck: Closest subjects 193, asked twice 23 (was 31). Daily identical 20/20. Smoke c 9, 10, 11, 15, 18, 20 = 800/800.
+- oldlines.js now skips the two lists retired on purpose (pres, elem) instead of crashing on them.
+- Still to replace (23): r=3: continent, nfl, swift, gestation, runtime, anniv, roman, greekletter; r=4: mountain, (lane 1 teamsize is NOT a repeat, skip), eventyear, bodycount, songnum, holiday, maxscore, temperature; r=5: landmark, seasonlen, console, unitlen, monopoly, zodiac, strings, scoville.
+- Then Closest rounds 28-50 (184 new subjects) and Rare rounds 44-50 (56 new subjects).
+
+## Build 92 (27 Dec, 1:20pm ET) — the rider stays on screen while you type
+Gil: the character scene "gets covered up when you click on the text box and your keyboard pops up". Measured first (kbfit.py): on an iPhone-size
+screen with the keyboard up the scene was hidden on 21% of questions and a 72px strip (rider about 45px) on the rest; smaller iPhones never showed it.
+- index.html `fitScene(keep)`: when the visible height is under 600px the body gets `.kb` (under 350: `.kb2`) and the play screen tightens its spacing;
+  the question's type steps down only as far as it buys scene room (QFIT ladder 23 → 18px, 16px on .kb2); the scene takes all the room left
+  (floor 52px, else hidden as before). It measures the real layout, so a result card or a "try another" line is accounted for.
+  `keep === true` (called from lockIn and after a miss): leave the type alone and never let the scene grow mid-question.
+- In `.kb` the result card borrows the stopped clock's row (timer visibility:hidden, reveal-slot margin-top -30px) and the empty feedback line, so the scene does not move at the reveal.
+- `settle()`: if the browser slid the page up when the keyboard opened and everything now fits, scroll back to the top (140ms after the last fit).
+- scene.js `layout()`: with `opts.crop` (the play scene only) a short strip gives up road (24 → 16 units, viewBox height changes) so the rider keeps its size;
+  coins and the +points text follow the rider's scale and start at the top of what is in view; the speech bubble is clamped inside the strip;
+  `.gs-short` (play scene under 190px) keeps the "new ride" ribbon to the right of the rider (`--rib`).
+- A scene that was hidden when points landed is now brought up to date (it used to show the old rank when it came back).
+- With no keyboard nothing changed: kbsame.py compares every box on home, 8 questions, result cards and results at 4 phone sizes: 0 differences.
+- Tests: test_kb.py (full rounds at 7 phone/keyboard sizes + iPhone SE + open/close + slid page) KEYBOARD OK; kbfit.py after: scene hidden 0% everywhere except
+  the iPhone SE's longest 1% of questions; scene height median 88-181px by phone; answer box never cut off. test_home, test_jump, test_room, test_daily, test_alltime, test_day, locktest all OK.
+- Not tested on real phones (keyboards are simulated by shrinking the visible height). Gil to confirm on his Pixel.
+- Tools: kbshot.py (screenshots of what shows above the keyboard), kbsheet.py (contact sheet).
+
+## Open decision (27 Dec, 1:06pm ET) — which model writes the remaining questions
+Gil asked whether this model level and its usage rate are needed. Told him: not for the question-writing that remains (about 260 new subjects);
+it was worth it for the engineering. Offered: switch the model in this chat, or a fresh chat with a handoff note. New question batches are ON HOLD until he picks.
+Whoever continues: read this whole file first. The rules that must not be broken are in "Build 86" (lock, GREW, append-only rounds), the frozen Daily sets,
+and "the number players see is the SECOND target". Run the full checks routine before every deploy.
