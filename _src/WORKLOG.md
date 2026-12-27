@@ -824,3 +824,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics75.py + one `_NEWC` row: coasteryear (shown 2010, abs 16), careerhigh (50 points, abs 20), kicksyear (1970, abs 20), acceptrate (50 percent, ratio 3), vegasyear (1995, abs 20), sugargrams (12 grams, ratio 2.5), leagueborn (1920, abs 30), fitfad (2005, abs 20).
 - Ideas left for Closest 50: heavyweight champs, Olympic 100m champions, data sizes (ratio), net worths (ratio), continent country counts, Harry Potter chapter counts, Pokemon per generation, Scrabble tile counts, album weeks at No. 1, World Cup goals, flight times from New York (ratio), TV hosts' years on the job, Broadway runs.
 - Bank: Rare 43, Closest 49 (392 subjects).
+
+## Build 120 (28 Dec, ~1:30am ET) — Closest round 50: CLOSEST IS COMPLETE
+- extra_topics76.py + one `_NEWC` row: annualevent (shown 1980, abs 30), heavychamp (1990, abs 20), albumsales (25 million, ratio 2.5), routeyear (1950, abs 40), hostyears (10 years, ratio 2.5), firstgold (1984, abs 16), bookcopies (100 million, ratio 3.5), olydebut (1990, abs 20).
+- Bank: Rare 43, Closest 50 (400 subjects, none asked twice). Do not add more Closest rounds.
+- Rounds 36-50 were written from memory on 27-28 Dec. Softest lists (worth a fact-check pass with web search before heavy use): coastmiles, interstates, shipyear, grandprize, instafollow, headcount, shelfprice, acceptrate, sugargrams, bookcopies, albumsales, hostyears, snlhosts, roomcount, memeyear, dancecraze, babyname, pgawins.
+- Cut-off notes: wcwin stops at 2023 (2026 men's winner unknown to me), cfbchamp/nflmvp stop at the 2024 season, sbmvp at the 2025 game.
+- NEXT: Rare rounds 44-50 (56 new subjects).

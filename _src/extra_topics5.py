@@ -252,6 +252,8 @@ _NEWC = [
   fam('Name someone who has hosted "Saturday'), fam('Name a sports venue that opened'), fam('Name a household item, appliance or car part'), fam('Name an ad slogan, ad mascot')],
  [fam('Name a roller coaster outside the Disney'), fam('Name an NBA player whose highest-scoring'), fam('Name a famous sneaker, shoe or boot'), fam('Name a US college that accepts'),
   fam('Name a Las Vegas resort, casino or big venue'), fam('Name a snack, sweet or drink with closest'), fam('Name a sports league, tour or college'), fam('Name a workout craze, diet plan')],
+ [fam('Name a yearly awards show, pageant'), fam('Name a boxer who won the world heavyweight'), fam('Name an album certified for closest'), fam('Name a famous railway, subway, train service'),
+  fam('Name a TV host who hosted the same show'), fam('Name a famous Olympian who won a first'), fam('Name a single book that has sold'), fam('Name a sport or event that joined the Olympic')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -296,6 +298,7 @@ CAT_OVERRIDE.update({'colorcount': 'Colors', 'roomcount': 'Rooms', 'lapcount': '
 CAT_OVERRIDE.update({'weeksatone': 'Hot 100', 'headcount': 'Big Employers', 'instafollow': 'Instagram', 'mlbborn': 'MLB History', 'sbmvp': 'Super Bowl MVPs', 'podyear': 'Podcasts', 'bandsplit': 'Band Breakups', 'daytona': 'Daytona 500'})
 CAT_OVERRIDE.update({'shelfprice': 'Price Tags', 'snlhosts': 'SNL Hosts', 'wearout': 'Around the House', 'adyear': 'Ads', 'venueyear': 'Stadiums', 'debutyear': 'Debut Albums', 'ufcchamp': 'UFC', 'yulefilm': 'Christmas Movies'})
 CAT_OVERRIDE.update({'acceptrate': 'College Admissions', 'sugargrams': 'Sugar', 'careerhigh': 'Career Highs', 'coasteryear': 'Roller Coasters', 'leagueborn': 'Leagues', 'fitfad': 'Fitness Fads', 'kicksyear': 'Sneakers', 'vegasyear': 'Las Vegas'})
+CAT_OVERRIDE.update({'hostyears': 'TV Hosts', 'albumsales': 'Album Sales', 'bookcopies': 'Bestsellers', 'heavychamp': 'Heavyweights', 'routeyear': 'Rails & Roads', 'olydebut': 'Olympic Sports', 'annualevent': 'Yearly Events', 'firstgold': 'Olympians'})
 CAT_OVERRIDE.update({'booknum': 'Book Titles', 'sbapps': 'Super Bowl', 'olyevents': 'Olympics', 'parkopened': 'Theme Parks', 'bloodtype': 'Blood Types', 'birthstone': 'Birthstones', 'agencyyear': 'Government', 'stanleyyear': 'Stanley Cup'})
 CAT_OVERRIDE.update({'tvnum': 'TV Titles', 'masters': 'The Masters', 'chromosomes': 'Biology', 'docyear': 'Laws & Documents', 'towin': 'Winning Scores', 'natojoin': 'NATO', 'tonys': 'Broadway', 'versions': 'Tech Releases'})
 CAT_OVERRIDE.update({'bardyear': 'Shakespeare', 'statenps': 'National Parks', 'eujoin': 'Europe', 'faces': 'Shapes', 'movienum': 'Movie Titles', 'timezones': 'Time Zones', 'windscale': 'Wind', 'f1titles': 'Formula 1'})
