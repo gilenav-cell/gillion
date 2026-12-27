@@ -819,3 +819,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - `pricetag` was already a list name (extra_topics37); grep caught it before the build. Soft subjects (prices, SNL host counts, replacement ages) use ratio scoring.
 - Ideas left for rounds 49-50: heavyweight champs, Olympic 100m champions, sneaker launch years, roller coasters by opening year (non-Disney; Kings Dominion and Busch Gardens for the Virginia crowd), Roman/Greek? no; data sizes (ratio), net worths (ratio), college acceptance rates (ratio), sugar grams (ratio), continent country counts, Harry Potter chapter counts, Pokemon per generation, Scrabble tile counts, album weeks at No. 1, NBA career-high games, World Cup goals, celebrity kid counts.
 - Bank: Rare 43, Closest 48 (384 subjects).
+
+## Build 119 (28 Dec, ~12:55am ET) — Closest round 49
+- extra_topics75.py + one `_NEWC` row: coasteryear (shown 2010, abs 16), careerhigh (50 points, abs 20), kicksyear (1970, abs 20), acceptrate (50 percent, ratio 3), vegasyear (1995, abs 20), sugargrams (12 grams, ratio 2.5), leagueborn (1920, abs 30), fitfad (2005, abs 20).
+- Ideas left for Closest 50: heavyweight champs, Olympic 100m champions, data sizes (ratio), net worths (ratio), continent country counts, Harry Potter chapter counts, Pokemon per generation, Scrabble tile counts, album weeks at No. 1, World Cup goals, flight times from New York (ratio), TV hosts' years on the job, Broadway runs.
+- Bank: Rare 43, Closest 49 (392 subjects).
