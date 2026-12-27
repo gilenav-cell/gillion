@@ -736,3 +736,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 35 rounds, 280 subjects. Daily 20/20, failures 0, exscan clean for round 35, smoke c 35 = 800/800.
 - From memory: Tony counts for original productions, chromosome counts.
 - NEXT: Closest round 36. Ideas: books with a number in the title, World Cup winners by year, Super Bowl appearances, Stanley Cup/World Series by year, tree ages, Emmy wins, college football titles.
+
+## Build 105 (27 Dec, ~5:05pm ET) — Closest round 36
+- extra_topics62.py + one `_NEWC` row: parkopened (shown 1975, abs 25), sbapps (5, abs 5), agencyyear (1950, abs 50), bloodtype (7 percent, abs 20), booknum (5), olyevents (15), birthstone (month 7, abs 6), stanleyyear (1985, abs 16).
+- LESSON: + and - are stripped, so "O+" and "O-" read the same. Blood types take the words "positive"/"negative"; a bare letter or a sign gets "Spell out positive or negative".
+- Closest 36 rounds, 288 subjects. Daily 20/20, failures 0, exscan clean for round 36, smoke c 36 = 800/800.
+- NEXT: Closest round 37. Ideas: World Cup winners by year, World Series/NBA champions by year (check existing mlb list first), euro adoption, Olympic host counts, tree ages, Emmy wins, college football titles, Disney parks.
