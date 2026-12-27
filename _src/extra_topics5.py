@@ -375,6 +375,9 @@ _NEWR = [
  ['Name a sidekick from a Disney or Pixar animated movie (not the hero, the princess or the main villain)', 'Name a chicken wing flavor, sauce or rub',
   'Name a famous mountain or mountain range', 'Name a game show or reality show host', 'Name a famous baseball player (any era)',
   'Name a horror or scary movie', 'Name an auto parts store, tire, motor oil or car-care brand', "Name something you'd find in a junk drawer"],
+ ['Name a movie starring Will Ferrell or Jim Carrey', 'Name a brand of cookies or crackers', 'Name a country on the continent of Europe', 'Name a genre or style of music',
+  'Name a person from the Bible', 'Name something in outer space (a planet, a moon, a star, a constellation, anything out there)', 'Name a college major or a degree people earn',
+  "Name an animal, crop or thing you'd see on a farm"],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
