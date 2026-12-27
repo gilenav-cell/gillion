@@ -185,6 +185,9 @@ _NEWC = [
  [fam('Name a famous waterfall that drops'), fam('Name a stadium, arena, racetrack or theater'), fam('Name a newspaper, magazine, or TV or radio network'),
   fam('Name a dinosaur that grew'), fam('Name one of the original 151'), fam('Name a movie series with closest to'),
   fam('Name a movie, show, game or book set in the future'), fam('Name something with a pressure closest to')],
+ [fam('Name a US state with closest to'), fam('Name a racetrack (for cars, horses'), fam('Name a college or university founded'),
+  fam('Name something that uses (or puts out)'), fam('Name a TV show that first aired'), fam('Name a kind of animal or plant'),
+  fam('Name a place, attraction or event that draws'), fam('Name a planet, moon or anything else in our solar system')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -216,6 +219,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'collegeyear': 'Colleges', 'tvyear': 'TV', 'species': 'Nature', 'visitors': 'Travel', 'solardiam': 'Space', 'watts': 'Science', 'tracklen': 'Racing'})
 CAT_OVERRIDE.update({'mediayear': 'Media', 'pokedex': 'Pokémon', 'filmcount': 'Movies', 'setyear': 'Sci-Fi', 'psi': 'Science', 'stadiumcap': 'Sports', 'dinolen': 'Dinosaurs'})
 CAT_OVERRIDE.update({'caryear': 'Cars', 'songlen': 'Music', 'paintyear': 'Art', 'zipcode': 'ZIP Codes', 'bridgelen': 'Bridges & Tunnels', 'plantheight': 'Nature', 'wingspan': 'Science'})
 CAT_OVERRIDE.update({'albumyear': 'Music', 'broadwayyear': 'Stage & Screen', 'speakers': 'Languages', 'parkarea': 'National Parks', 'eventfirst': 'What Year', 'mohs': 'Science'})
