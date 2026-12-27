@@ -1387,6 +1387,28 @@ Pumpkin|pumpkin spice
 Peppermint|peppermint stick|candy cane
 Hazelnut
 Red velvet
+Caramel swirl
+Banana split
+Espresso
+Dark chocolate
+White chocolate
+Chocolate peanut butter
+Snickers
+M&M
+Butterfinger
+Watermelon
+Grape
+Sweet cream
+Malt|malted milk|chocolate malt
+Almond|chocolate almond
+Gingerbread
+Mississippi mud
+Death by chocolate
+Tonight Dough
+Thin mint|girl scout cookie
+Maple bacon|bacon
+Vanilla bean
+Strawberry shortcake
 S'mores|smores
 Brownie|brownie batter|chocolate fudge brownie
 Mocha
@@ -1425,6 +1447,30 @@ Fior di latte
 Jamoca Almond Fudge|jamoca
 Durian
 Lime sherbet|lime
+Earl Grey
+Chai
+Cereal milk
+Bear claw
+Gianduja
+Amarena
+Daiquiri ice
+Gold Medal Ribbon
+Marionberry
+Passion fruit
+Guava
+Avocado
+Sweet corn
+Olive oil
+Bourbon|whiskey
+Guinness|stout
+Brown butter
+Playdough
+Kulfi
+Saffron
+Cardamom
+Thai tea
+Jackfruit
+Licorice|black licorice
 """, ['Name an ice cream flavor'], FOOD)
 simple('soda', """
 Coke|coca cola|coca-cola

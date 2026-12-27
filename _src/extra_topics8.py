@@ -1806,7 +1806,7 @@ Dumbo|dumbo the flying elephant
 Mad Tea Party|teacups|tea cups
 Peter Pan's Flight|peter pans flight|peter pan
 Tower of Terror|twilight zone tower of terror
-Rock 'n' Roller Coaster|rock n roller coaster|rockin roller coaster
+Rock 'n' Roller Coaster|rock n roller coaster|rockin roller coaster|coaster
 Expedition Everest|everest
 Soarin'|soarin|soaring
 Test Track
@@ -1840,12 +1840,17 @@ Enchanted Tiki Room|tiki room
 Country Bear Jamboree|country bears
 Hall of Presidents
 Prince Charming Regal Carrousel|carousel|carrousel
-The Many Adventures of Winnie the Pooh|winnie the pooh
+The Many Adventures of Winnie the Pooh|winnie the pooh|pooh
 Under the Sea: Journey of the Little Mermaid|little mermaid
 Na'vi River Journey|navi river journey
 Dinosaur
 Kali River Rapids
 Mickey & Minnie's Runaway Railway|runaway railway
+Snow White's Enchanted Wish
+Fantasmic
+Mark Twain Riverboat
+Journey of Water
+Zootopia: Hot Pursuit|zootopia
 Alien Swirling Saucers
 The Barnstormer|barnstormer
 Magic Carpets of Aladdin|magic carpets
@@ -1857,7 +1862,7 @@ Monsters, Inc. Laugh Floor|laugh floor
 Mickey's PhilharMagic|philharmagic
 Gran Fiesta Tour
 Skyliner
-Mr. Toad's Wild Ride|mr toads wild ride
+Mr. Toad's Wild Ride|mr toads wild ride|wild
 Snow White's Scary Adventures|snow white
 Alice in Wonderland
 Pinocchio's Daring Journey|pinocchio
@@ -1885,6 +1890,49 @@ Muppet Vision 3D|muppets
 Lightning McQueen's Racing Academy
 Star Wars Launch Bay
 Sorcerers of the Magic Kingdom
+Pixar Pal-A-Round|mickey's fun wheel
+Mater's Junkyard Jamboree
+Luigi's Rollickin' Roadsters
+Goofy's Sky School
+Silly Symphony Swings
+Jumpin' Jellyfish
+Golden Zephyr
+Monsters Inc. Mike & Sulley to the Rescue
+Backlot Tour|studio backlot tour
+Honey I Shrunk the Audience
+Captain EO
+World of Motion
+Universe of Energy|ellen's energy adventure
+Skyway
+If You Had Wings
+Mission to Mars
+America Sings
+Adventure Thru Inner Space
+Rocket Rods
+Finding Nemo: The Big Blue and Beyond|finding nemo the musical
+Maharajah Jungle Trek
+Gorilla Falls Exploration Trail|gorilla falls
+Wildlife Express Train
+Impressions de France
+Reflections of China
+The American Adventure|american adventure
+Awesome Planet
+Enchanted Tales with Belle
+Davy Crockett's Explorer Canoes|explorer canoes
+Sailing Ship Columbia
+Tarzan's Treehouse|adventureland treehouse
+Gadget's Go Coaster|chip n dale's gadget coaster
+Great Moments with Mr. Lincoln
+Mystic Manor
+Journey to the Center of the Earth
+Pooh's Hunny Hunt
+Crush's Coaster
+Big Grizzly Mountain
+Phantom Manor
+Sindbad's Storybook Voyage
+Rapunzel's Lantern Festival
+Summit Plummet
+Crush 'n' Gusher
 """, ['Name a ride or attraction at a Disney park'], POP)
 simple('romcom', """
 When Harry Met Sally
@@ -2736,7 +2784,7 @@ New York Life
 Northwestern Mutual
 Esurance
 Erie
-American Family|amfam
+American Family|amfam|american
 Mutual of Omaha
 Lemonade
 The Hartford|hartford
@@ -2748,7 +2796,7 @@ Guardian
 Lincoln Financial
 Transamerica
 John Hancock
-Colonial Penn
+Colonial Penn|colonial|penn
 Gerber Life
 Globe Life
 Amica
@@ -2759,6 +2807,26 @@ Kemper
 Auto-Owners|auto owners
 Farm Bureau
 Elephant
+Erie Insurance
+Guardian Life
+Principal Financial
+Mercury Insurance
+Healthy Paws
+Primerica
+Thrivent
+Physicians Mutual
+Bankers Life
+Colonial Life
+Sun Life
+Oscar Health
+Root Insurance
+Hippo Insurance
+Shelter Insurance
+NJM
+Citizens Property Insurance
+Foremost
+Infinity Insurance
+Grange Insurance|grange
 Markel
 Genworth
 Oscar
@@ -2774,13 +2842,13 @@ Country Financial
 Sentry
 Hagerty
 Dairyland
-Bristol West
+Bristol West|west
 National General
 Direct Auto|direct
 SafeAuto|safe auto
 Infinity
 21st Century
-Plymouth Rock
+Plymouth Rock|rock
 Hippo
 Trupanion
 Zurich
@@ -2800,4 +2868,73 @@ WellCare
 Highmark
 CareFirst
 Optima|sentara
+Auto Club Group
+Arbella
+MAPFRE
+Tower Hill
+Alfa Insurance|alfa
+Tennessee Farmers
+Rockingham Insurance|rockingham
+Northern Neck Insurance|northern neck
+Penn National
+Donegal
+Encompass
+Horace Mann
+Embrace Pet Insurance
+Fetch|petplan
+Figo
+Jewelers Mutual
+Bestow
+Protective Life
+Knights of Columbus
+WoodmenLife|woodmen of the world
+Modern Woodmen
+American Income Life
+Liberty National
+Washington National
+Ameritas
+Securian
+Symetra
+Brighthouse Financial|brighthouse
+Equitable
+Voya
+Manulife
+Aviva
+Legal & General
+Admiral
+Direct Line
+Churchill
+Tokio Marine
+Ping An
+Munich Re
+Swiss Re
+Hiscox
+Clearcover
+Metromile
+Stillwater
+American Modern
+Utica National
+CSAA
+Wawanesa
+Pemco
+Sentry Insurance
+Acuity Insurance
+West Bend
+Frankenmuth
+Premera
+Regence
+Florida Blue
+Excellus
+EmblemHealth
+Healthfirst
+Harvard Pilgrim
+Tufts Health Plan
+Priority Health
+HealthPartners
+SelectHealth
+Geisinger
+UPMC Health Plan|upmc
+Health Net
+Amerigroup
+Virginia Premier
 """, ['Name an insurance company'], MIX)

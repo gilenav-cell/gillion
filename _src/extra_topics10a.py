@@ -101,7 +101,7 @@ Beethoven
 Air Bud|buddy
 Marley
 Old Yeller
-Santa's Little Helper|santas little helper
+Santa's Little Helper|santas little helper|little
 Lady
 Tramp
 Blue|blues clues
@@ -138,6 +138,27 @@ Porkchop
 Hooch
 Eddie
 Shiloh
+Duke
+Fido
+Rover
+McGruff|mcgruff the crime dog
+Bullseye|target dog
+Taco Bell Chihuahua|taco bell dog
+Comet
+Jake the Dog|jake
+Dogbert
+Sandy
+PAW Patrol|paw patrol pups
+Enzo
+Bailey
+Bella
+Skip
+Daisy
+Brandy
+Stella
+Tiger
+Rex
+Cerberus
 Winn-Dixie|winn dixie
 Shadow
 Chance
@@ -166,7 +187,7 @@ Trusty
 Percy
 Milo
 Seymour
-Mr. Peanutbutter|mr peanut butter
+Mr. Peanutbutter|mr peanut butter|butter|peanut butter|peanutbutter
 Snowy
 Sparky
 Poochie
@@ -177,6 +198,45 @@ Spot
 Biscuit
 Harry the Dirty Dog|harry
 Itchy
+Hong Kong Phooey
+Old Dan and Little Ann|old dan|little ann
+Walter the Farting Dog|walter
+Hank the Cowdog
+Dogmeat
+Amaterasu
+Verdell
+Copernicus
+Nanook
+Asta
+Sprocket
+Barkley
+Dynomutt
+Augie Doggie
+Deputy Dawg
+Spuds MacKenzie
+Nipper
+Dreyfuss
+Spunky
+Ladybird
+Ace the Bat-Hound|ace
+Lockjaw
+Cheddar
+Paul Anka
+Wilfred
+Baxter
+Puffy
+Sounder
+Ribsy
+Mudge
+McDuff
+Kipper
+Dog Man
+K.K. Slider|kk slider
+Isabelle
+Duck Hunt dog
+Little Brother
+Gidget
+Argos
 """, ['Name a famous dog from a movie, TV show, cartoon or book'], POP)
 simple('hunger', """
 Katniss Everdeen|katniss

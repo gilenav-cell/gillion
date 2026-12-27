@@ -2144,7 +2144,7 @@ Corn Nuts|cornnuts
 Dot's Pretzels|dots pretzels|dots
 Pretzel Crisps|snack factory
 Boom Chicka Pop|boomchickapop|angies
-Cracker Jack
+Cracker Jack|jack
 Planters|planters peanuts|cheez balls
 Lance|lance crackers|toastchee
 Andy Capp's|andy capps hot fries|andy capps
@@ -2161,6 +2161,22 @@ Pirate's Booty|pirates booty
 Terra
 Miss Vickie's|miss vickies
 Santitas
+Munchies
+Orville Redenbacher's|orville redenbacher
+Pop Secret
+Pepperidge Farm
+Saltines|premium saltines
+Quaker rice cakes|rice cakes
+Trader Joe's|trader joes
+Kirkland
+Great Value
+Act II
+Beanitos
+Food Should Taste Good
+Good Health
+Blue Diamond
+David|david sunflower seeds
+Wonderful Pistachios
 Mission
 Route 11
 Popcorners
@@ -2169,7 +2185,7 @@ Chex Mix
 Combos
 Baked Lay's|baked lays
 Hot Cheetos|flamin hot cheetos
-Cool Ranch Doritos|cool ranch
+Cool Ranch Doritos|cool ranch|ranch
 Lay's Stax|stax
 Old Dutch
 Snyder's|snyders
@@ -2200,6 +2216,42 @@ Good Thins
 Chicken in a Biskit
 Clancy's|clancys
 Mister Bee
+Bachman
+Xochitl
+El Milagro
+Barcel
+Rancheritos
+Churrumais
+Baken-Ets
+Mac's|macs pork rinds
+O'Boisies
+Better Cheddars
+Sociables
+Zesta
+Carr's|carrs
+Mary's Gone Crackers
+Simple Mills
+Lundberg
+Gibble's|gibbles
+Wachusett
+Humpty Dumpty
+Hawaiian Kettle Style|hawaiian chips
+Maui Style
+Lesser Evil
+Tayto
+Smith's|smiths
+Jagabee
+Koikeya
+Want Want
+Jack 'n Jill|jack n jill
+Piattos
+Chippy
+Oishi
+Kurkure
+Haldiram's|haldirams
+Bamba
+Bissli
+Osem
 """, ['Name a brand of chips or crunchy snacks'], FOOD)
 simple('countrysinger', """
 Dolly Parton|dolly

@@ -399,7 +399,7 @@ Tylenol
 Advil
 Benadryl
 NyQuil|dayquil
-Tums
+Tums|antacid|antacids
 Pepto-Bismol|pepto|pepto bismol
 Motrin
 Aleve
@@ -440,6 +440,48 @@ Ex-Lax|ex lax
 Gas-X|gas x
 Lactaid
 Visine
+Cold-Eeze
+Melatonin
+Vagisil
+Azo
+Bactine
+Hydrogen peroxide|peroxide
+Rubbing alcohol
+Calamine lotion|calamine|caladryl
+Lamisil
+A+D ointment|a and d
+Vaseline
+Carmex
+ChapStick|chap stick
+Blistex
+Debrox
+Clear Eyes
+Benefiber
+Colace
+Milk of Magnesia|phillips milk of magnesia
+Gaviscon
+Prevacid
+Tagamet
+NicoDerm|nicotine patch
+Plan B
+Narcan
+Dimetapp
+Zarbee's|zarbees
+Vitamin C
+Zinc
+Epsom salt
+Witch hazel
+Listerine
+Dr. Scholl's|dr scholls
+Selsun Blue
+Nizoral
+Breathe Right|nasal strips
+Saline spray|ocean spray|simply saline
+Tucks
+Blue-Emu|blue emu
+Mederma
+Polident
+Fixodent
 Orajel
 Abreva
 Cortizone|cortizone 10|hydrocortisone
@@ -450,7 +492,7 @@ Delsym
 Chloraseptic
 Cepacol
 Coricidin
-Tiger Balm
+Tiger Balm|balm
 Salonpas
 Aspercreme
 Lotrimin
@@ -478,10 +520,71 @@ Anbesol
 Ecotrin
 Bufferin
 Goody's|goodys powder|bc powder
-Primatene
+Primatene|primatene mist
 Compound W
 Gold Bond
 Desitin
+Stanback
+Anacin
+Percogesic
+Sominex
+Nytol
+NoDoz
+Vivarin
+Dexatrim
+Chlor-Trimeton
+Tavist
+Drixoral
+Actifed
+NasalCrom
+Sucrets
+Fisherman's Friend|fishermans friend
+Luden's|ludens
+Kank-A
+Zilactin
+Gly-Oxide
+Peroxyl
+Auro-Dri
+Murine
+Opcon-A
+Zaditor
+Pataday
+Alaway
+Naphcon-A
+ThermaCare
+Absorbine Jr.|absorbine
+Mineral Ice
+Capzasin
+Zostrix
+Mentholatum
+Ivarest
+Tecnu
+Solarcaine
+Dermoplast
+New-Skin|liquid bandage
+Emetrol
+Nauzene
+Zegerid
+Alavert
+Senokot
+Bonine
+Bronkaid
+Triaminic
+Hyland's|hylands
+Oscillococcinum|boiron
+Sambucol
+Doan's|doans
+Anusol
+Citrucel
+Similasan
+Rohto
+Little Remedies
+Efferdent
+Orabase
+Biotene
+Desenex
+Cortaid
+Eucerin
 Aquaphor
 """, ['Name an over-the-counter medicine or drugstore remedy brand'], MIX)
 simple('gas', """
