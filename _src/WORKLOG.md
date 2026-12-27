@@ -513,3 +513,12 @@ Lessons from these two passes:
 - alias_fix aborts when a "display name" is really an alias of an older line (Tuna tartare, Cheese plate): print the exact display names first, every time.
 
 **Next up (not started):** Closest round 26 seeds that are new kinds of pools with exact or solid data: Pokédex numbers of the original 151 (all known), number of teams or entrants in a league or tournament (as of 2025), dinosaur lengths, waterfall heights. Four more are still needed; do not reuse the "titles won" formula again soon (rings, coachtitles, teamtitles already) or another "area" subject. Rare deepening continues with sportsgear, baking, room, then the next rows of `/tmp/next_lists.txt` (copy saved as `done_today_26dec.txt` for what is done). Disney films: still to add once nobody is playing.
+
+## Build 82 (27 Dec, 03:40 UTC = 10:40pm ET 26 Dec): deepening pass 23, +420 on 2 lists
+
+tennis 96→258, comedian 98→356 (`deepen_23.py`, `fix_23a/b/c.py`, `probe23.json`). Engine failures 0, Daily 20/20, slots 1632/1632, `missing old lines 0`, smoke 800/800 on sampled Rare rounds. Accepted answers across all lists: 58,515. 147 Rare lists deepened on 26 Dec.
+
+Big name lists need three fix rounds, not one: (a) every old surname that a new alias now out-matches gets its own explicit alias on the old line ("hart" vs Hartman, "carrey"/"carey"/"harvey"/"farley" vs Carvey, "rogan" vs Rogen); (b) each alias added in (a) can steal the next look-alike ("farley" then took "ferrell", "simon" took "simona", "karolina" took "caroline"), so rerun regress after every fix file until only first names are left as unknown; (c) probe a full name from outside the list ("tom hanks" landed on Tim Minchin at 90, so Minchin was removed). Also removed: DC Young Fly ("young").
+Known soft spot left in: Dennis Miller and Harvey Korman sit in the rare tail, so "miller" and "korman" score 100. Move them to the middle in a later pass.
+
+**State at the end of 26 Dec:** build 82 live. Bank 43 Rare, 25 Closest. Stopped for the night at Gil's 11pm ET cut-off. Only job left overnight: add the missing Disney films to `disney` when nobody is playing.
