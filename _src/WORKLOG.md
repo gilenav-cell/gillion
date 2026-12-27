@@ -843,3 +843,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics78.py + one `_NEWR` row: marvelvillain, cuisine, uniformjob, karaoke, cruisedenzel, badhabit, gymbrand, bathroom (75-115 answers each).
 - Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 45 800/800.
 - Bank: Rare 45, Closest 50. Five Rare rounds to go (46-50); idea list is under build 121 (used so far from it: uniform job, cuisine, bad habit, gym brand, karaoke song, Marvel villain, Cruise/Denzel movie, bathroom).
+
+## Build 123 (28 Dec, ~3:30am ET) — Rare round 46
+- extra_topics79.py + one `_NEWR` row: hpstuff, icecreambrand, milrank, rnbsinger, actionmovie, cookmethod, phoneapp, roadtrip (80-125 answers each).
+- Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 46 800/800.
+- Bank: Rare 46, Closest 50. Four Rare rounds to go (47-50). Used from the build-121 idea list so far: uniform job, cuisine, bad habit, gym brand, karaoke song, Marvel villain, Cruise/Denzel movie, bathroom, action movie, R&B singer, phone app, cooking method, military rank, Harry Potter things, ice cream brand, road trip.

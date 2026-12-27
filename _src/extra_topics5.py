@@ -381,6 +381,9 @@ _NEWR = [
  ['Name a Marvel villain (comics, movies or shows)', "Name a cuisine (one country's or region's style of food)", 'Name a job where people wear a uniform',
   'Name a song people belt out at karaoke or on a wedding dance floor', 'Name a movie starring Tom Cruise or Denzel Washington', 'Name a bad habit',
   'Name a gym chain, workout class or fitness brand', "Name something you'd find in a bathroom"],
+ ['Name a spell, class, house, shop, creature or place from Harry Potter (anything except a character)', 'Name a brand of ice cream or frozen treat, or an ice cream shop chain',
+  'Name a rank or title in the military or a police department', 'Name an R&B, soul or Motown singer or group', 'Name an action movie (car chases, shootouts, explosions)',
+  'Name a way to cook or prepare food (a cooking method)', 'Name an app on your phone that is NOT social media', 'Name something you see along the highway on a road trip'],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
