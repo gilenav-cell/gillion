@@ -498,3 +498,18 @@ Lane rows appended to `_NEWC` in `extra_topics5.py` (three new rows), labels in 
 **Bank after build 78:** 43 Rare, 25 Closest (19 with all-new subjects), 165 Closest subjects.
 
 **Ideas for round 26+:** waterfall heights, NCAA basketball titles by school (but teamtitles/coachtitles are the same formula, so space it out), league MVP counts, city latitude (cities are already used a lot), lake areas (third "area" subject, so not soon). Still pending: add the missing Disney films to `disney` once the family is done for the night (it moves the bullseye of the live "closest to 1945" question); pass-21 Rare deepening list is in the section above.
+
+## Builds 79 to 81 (27 Dec, 03:21 to 03:33 UTC = 10:21pm to 10:33pm ET 26 Dec)
+
+- **Build 79**: `speakers` updated to the 2025 Ethnologue first-language figures (Mandarin 990M, English 390M, Portuguese 250M, Bengali 242M, Russian 145M, Japanese 124M, Cantonese 85M; Punjabi shown as Western and Eastern together, 120M). Boston on `cityelev` takes either published elevation (19 ft at Logan, 46 ft in the infobox). Nickel Bridge 2,030 ft confirmed.
+- **Build 80, deepening pass 21** (`deepen_21.py`, `fix_21a/b/c.py`, `probe21.json`): composer 94→278, comicstrip 94→212, sneaker 95→250 (+457).
+- **Build 81, deepening pass 22** (`deepen_22.py`, `fix_22a.py`, `probe22.json`): appetizer 94→169, rideship 94→220 (+201).
+
+Both passes: engine failures 0, Daily 20/20, round slots 1632/1632, `missing old lines 0`, smoke 800/800 on sampled Rare rounds. 145 Rare lists deepened on 26 Dec. Accepted answers across all lists: 58,095.
+
+Lessons from these two passes:
+- A new short surname alias steals look-alikes before the unique-word rule runs ("barry" took "parry" and "harry", "weber" vs "webber", "franck" took "frank"). Give both sides their own explicit alias. First names that became ambiguous ("michael", "richard", "steve") are left unknown on purpose.
+- Removed before shipping because a generic word landed on them: F Minus ("funnies"), Bloch ("black"), Mercato ("market"), Slice ("pizza"), Steak tartare ("steak").
+- alias_fix aborts when a "display name" is really an alias of an older line (Tuna tartare, Cheese plate): print the exact display names first, every time.
+
+**Next up (not started):** Closest round 26 seeds that are new kinds of pools with exact or solid data: Pokédex numbers of the original 151 (all known), number of teams or entrants in a league or tournament (as of 2025), dinosaur lengths, waterfall heights. Four more are still needed; do not reuse the "titles won" formula again soon (rings, coachtitles, teamtitles already) or another "area" subject. Rare deepening continues with sportsgear, baking, room, then the next rows of `/tmp/next_lists.txt` (copy saved as `done_today_26dec.txt` for what is done). Disney films: still to add once nobody is playing.
