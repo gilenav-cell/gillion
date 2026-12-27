@@ -679,3 +679,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - LESSON: a display name with a parenthesis and no alias can lose to a similar name ("north carolina" matched South Carolina). Give every "Name (note)" row a plain alias.
 - From memory: SNL season counts, author novel counts (rounded).
 - NEXT: Closest round 29 onward, one `_NEWC` row of 8 per round. Ideas not used yet: stateletters, sales tax, time zones per country, Instagram followers (moving), sugar grams, tree ages, late-night host tenures.
+
+## Build 97 (27 Dec, ~3:55pm ET) — Closest round 29
+- extra_topics55.py + one `_NEWC` row: countryarea (shown 100,000 sq mi), wchost (1990), scotusyears (30 years, abs 12), rainfall (15 in), mcuorder (number 20, abs 12), rushing (12,000 yd), bestpicture (1995 ceremony, abs 20), members (30).
+- DROPPED: a "US state by letters in its name" subject. That question already exists as a hidden alternate on the old state list (the build said duplicate in slot). `scotus` is also an existing list name, so this one is `scotusyears`.
+- Closest 29 rounds, 232 subjects, asked twice 0. Daily 20/20, 0 old slots changed, failures 0, smoke c 29 = 800/800.
+- From memory: country areas (rounded), rainfall (rounded), justice tenures (whole years through 2025).
+- NEXT: Closest round 30. Unused ideas: Super Bowl winner by year, Kentucky Derby winner by year, directors by films directed, NFL receivers by yards, F1 titles, late-night hosts.
