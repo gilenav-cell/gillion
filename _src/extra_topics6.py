@@ -369,7 +369,7 @@ Highlights
 Southern Living
 Esquire
 Fortune
-TV Guide
+TV Guide|guide
 Consumer Reports
 Wired
 The Economist|economist
@@ -381,14 +381,90 @@ National Enquirer|enquirer
 Popular Science
 Popular Mechanics
 Car and Driver
+Spin
+Vibe
+XXL
+The Source
+Hustler
+Penthouse
+FHM
+Men's Journal
+Muscle & Fitness|muscle and fitness
+Self
+Prevention
+Health
+Country Living
+HGTV Magazine
+House Beautiful
+This Old House
+Texas Monthly
+New York|new york magazine
+Conde Nast Traveler
+Discover
+Psychology Today
+National Review
+Mother Jones
+The Week
+U.S. News & World Report|us news
+Harper's
+The Saturday Evening Post|saturday evening post
+Look
+Nylon
+Sassy
+YM
+Teen
+Teen People
+Bop
+Disney Adventures
+American Girl
+Cracked
+National Lampoon
+PC Gamer
+Inc.
+Fast Company
+Entrepreneur
+Money
+OK!
+In Touch
+Star
+Life & Style
+Soap Opera Digest
+Guideposts
+Road & Track|road and track
+Hot Rod
+Lowrider
+Guns & Ammo|guns and ammo
+Outdoor Life
+Bassmaster
+Golf Magazine
+Thrasher
+Slam
+The Ring
+Cigar Aficionado
+Wine Spectator
+Cook's Illustrated
+Cooking Light
+Taste of Home
+Food Network Magazine
+Magnolia Journal
+Brides
+The Knot
+Parenting
+High Times
+Playgirl
+Farmer's Almanac|old farmers almanac
+Scholastic News|weekly reader|scholastic
+Costco Connection
+SkyMall
+Watchtower|awake
 Motor Trend
-Golf Digest
+Golf Digest|golf
 ESPN The Magazine|espn magazine|espn
 The Atlantic|atlantic
 Harper's Bazaar|harpers bazaar
 InStyle
 O, The Oprah Magazine|o|oprah|oprah magazine
-Martha Stewart Living|martha stewart
+Martha Stewart Living|martha stewart|martha
 Bon Appetit
 Food & Wine|food and wine
 Real Simple
@@ -420,13 +496,126 @@ Garden & Gun|garden and gun
 Bloomberg Businessweek|businessweek
 Outside
 Game Informer
-Nintendo Power
+Nintendo Power|power
 Sports Illustrated Kids|si kids|sports illustrated for kids
 Town & Country|town and country
 Family Circle
 Redbook
 Ladies' Home Journal|ladies home journal
 The Hollywood Reporter|hollywood reporter
+NME
+Mojo
+Guitar World
+Guitar Player
+DownBeat
+Kerrang
+Backpacker
+Bicycling
+Yoga Journal
+Dwell
+Elle Decor
+Veranda
+Family Handyman
+Fine Woodworking
+Los Angeles magazine
+Chicago magazine
+Richmond Magazine
+Virginia Living
+Yankee
+Sunset
+Midwest Living
+Coastal Living
+Afar
+New Scientist
+Mental Floss
+The New Republic
+Reason
+Foreign Affairs
+The Paris Review
+Collier's
+McCall's
+i-D
+Dazed
+The Face
+Girls' Life
+Scout Life
+Cobblestone
+Heavy Metal
+Fangoria
+Starlog
+Electronic Gaming Monthly|egm
+GamePro
+Macworld
+Byte
+2600
+Kiplinger's
+Barron's
+Harvard Business Review|hbr
+Black Enterprise
+Latina
+People en Espanol
+Hola
+Christianity Today
+Sojourners
+Hadassah
+Cycle World
+Easyriders
+Four Wheeler
+Trailer Life
+Yachting
+Model Railroader
+American Rifleman
+Sports Afield
+In-Fisherman
+Ducks Unlimited
+Powder
+Surfer
+Transworld Skateboarding
+Black Belt
+Baseball Digest
+The Sporting News|sporting news
+Beckett
+Pro Wrestling Illustrated|pwi
+WWE Magazine
+Whisky Advocate
+Saveur
+Gourmet
+Eating Well
+Martha Stewart Weddings
+FamilyFun
+Working Mother
+Dog Fancy
+Cat Fancy
+Horse & Rider
+Birds & Blooms
+Audubon
+Sierra
+Mother Earth News
+Progressive Farmer
+Successful Farming
+Sky & Telescope
+Astronomy
+Archaeology
+American Heritage
+Military History
+Soldier of Fortune
+The Advocate
+Ms.
+Utne Reader
+Adbusters
+Kinfolk
+Lapham's Quarterly
+McSweeney's
+Granta
+The Believer
+Juxtapoz
+Artforum
+ARTnews
+Aperture
+Popular Photography
+Sound & Vision
+Stereophile
+Realtor Magazine
 """, ['Name a magazine'], POP)
 simple('tvchannel', """
 ESPN|sports

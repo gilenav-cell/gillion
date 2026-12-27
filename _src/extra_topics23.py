@@ -746,7 +746,7 @@ Sun hat|floppy hat|beach hat
 Chef's hat|chef hat|toque
 Party hat|birthday hat
 Witch hat|witches hat|wizard hat
-Bowler|derby|bowler hat
+Bowler|derby|bowler hat|derby hat
 Straw hat
 Trucker hat|snapback|trucker cap
 Helmet|bike helmet|football helmet
@@ -768,6 +768,28 @@ Fascinator
 Pillbox hat|pillbox
 Cloche
 Deerstalker|sherlock holmes hat
+Dad hat
+Fitted cap|fitted|new era
+Flat bill
+Church hat
+Scrub cap|surgical cap
+Motorcycle helmet
+Batting helmet
+Army helmet
+Elf hat
+Flower crown
+Headdress|war bonnet
+Nun's habit|habit|wimple
+Pom-pom hat|bobble hat
+Head wrap|headwrap
+Paper crown|burger king crown|paper hat
+Welding helmet|welding mask
+Umbrella hat
+Beer helmet|beer hat
+Uncle Sam hat
+Aviator cap|aviator hat|pilot helmet
+Riding helmet
+Keffiyeh|shemagh
 Boater
 Porkpie|pork pie hat
 Trilby
@@ -803,7 +825,7 @@ Sorting Hat
 Mickey Mouse ears|mouse ears|mickey ears
 Viking helmet
 Beekeeper hat
-Fireman's helmet|firefighter helmet|fire helmet
+Fireman's helmet|firefighter helmet|fire helmet|fireman hat|fire hat|firefighter hat
 Police cap|police hat
 Captain's hat|captains hat|yacht cap
 Bicorne|napoleon hat
@@ -814,4 +836,30 @@ Gatsby cap
 Slouch hat
 Leprechaun hat
 Rain hat|souwester
+Nurse cap
+Patrol cap
+Green beret
+Knight helmet
+Laurel wreath
+Kufi
+Taqiyah
+Shtreimel
+Biretta
+Mantilla
+Glengarry
+Balmoral
+Busby
+Shako
+Pickelhaube
+Gat
+Papakha
+Chullo
+Cork hat
+Snood
+Sun bonnet
+Miner's helmet
+Space helmet
+Racing helmet
+Jockey cap
+Cowl
 """, ['Name a kind of hat or headwear'], MIX)

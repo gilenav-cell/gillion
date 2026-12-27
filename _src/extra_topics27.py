@@ -138,6 +138,27 @@ Raspberry tea|raspberry
 Peach tea|peach
 Decaf tea|decaf
 Tetley
+Hot tea
+Taro milk tea|taro
+Twisted Tea
+Red Rose
+Peace Tea
+Orange pekoe
+Spearmint
+Cinnamon
+Apple cinnamon
+Orange spice
+Vanilla chai
+London Fog
+Matcha latte
+Blueberry
+Pomegranate
+Mango
+Passion tea|passion fruit|passion tango
+Detox tea
+Sleep tea|bedtime tea
+Breakfast tea
+Hard tea
 Luzianne
 Milo's|milos
 Red Diamond
@@ -171,7 +192,7 @@ PG Tips
 Yorkshire Tea|yorkshire
 Tejava
 Ito En
-Turkey Hill
+Turkey Hill|turkey
 Fuze|fuze tea
 Lemongrass
 Elderberry tea|elderberry
@@ -182,6 +203,45 @@ Russian Caravan
 Gunpowder tea|gunpowder
 Dragon Well|longjing
 Tieguanyin|iron goddess
+Pukka
+Barry's
+Typhoo
+Dilmah
+Ahmad
+Wissotzky
+Tao of Tea
+DavidsTea|david's tea
+Smith Teamaker
+Mighty Leaf
+Good Earth
+Lemon Zinger
+Scottish Breakfast
+Keemun
+Gyokuro
+Silver Needle
+White peony|bai mu dan
+Da Hong Pao
+Guayusa
+Tulsi|holy basil
+Lemon balm
+Raspberry leaf
+Valerian
+Licorice root
+Corn tea
+Buckwheat tea|soba cha
+Chrysanthemum
+Prince of Wales
+Nilgiri
+Kukicha
+Bancha
+Yellow tea
+Cheese tea
+Hong Kong milk tea
+Teh tarik
+Kashmiri chai|noon chai|pink tea
+Sage tea
+Nana tea|nana
+Lemon verbena|louisa
 """, ['Name a kind of tea or a brand of tea'], FOOD)
 simple('natwonder', """
 Niagara Falls|niagara

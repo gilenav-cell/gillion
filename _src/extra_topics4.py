@@ -339,7 +339,23 @@ Pecan Sandies|sandies
 Vienna Fingers
 Hamantaschen|hamentashen|hamantashen
 Rugelach
-Rainbow cookie|italian rainbow cookie|seven layer cookie
+Girl Scout cookies
+Funfetti|birthday cake cookie|confetti cookie
+S'mores cookie|smores
+Cookie cake|cookie pizza|pizookie
+Cookie dough
+Pumpkin cookie|pumpkin spice
+Toffee cookie|heath
+Oatmeal scotchies|butterscotch
+Coconut cookie|coconut
+Almond cookie|chinese almond cookie
+Frosted sugar cookie
+Christmas cookies|cutout cookies|cut-out cookies
+Iced oatmeal
+Golden Oreo
+Brown butter
+Sandwich cookie
+Rainbow cookie|italian rainbow cookie|seven layer cookie|seven layer cookies
 Gingersnap|ginger snap
 Double chocolate
 Black and white
@@ -351,10 +367,10 @@ Do-si-dos|do si dos
 Trefoils|trefoil
 Lorna Doone
 Linzer
-Snowball|wedding cookie|mexican wedding cookie
+Snowball|wedding cookie|mexican wedding cookie|italian wedding cookies|russian tea cakes|wedding cookies|mexican wedding cookies
 Pizzelle
 Madeleine
-No-bake|no bake
+No-bake|no bake|no bake cookie
 Lofthouse
 Teddy Grahams
 Circus Animal cookies|frosted animal crackers|circus animals
@@ -370,7 +386,7 @@ Amaretti
 Mandel bread|mandelbrot
 Cowboy cookie
 Brookie
-Kitchen sink cookie|compost cookie
+Kitchen sink cookie|compost cookie|kitchen|kitchen sink
 Pinwheel|icebox cookie|pinwheel cookies
 Red velvet cookie
 Lemon cookie|lemon cooler|lemonades
@@ -383,6 +399,31 @@ Anzac biscuit|anzac
 Jammie Dodger
 Adventurefuls
 M&M cookie|m and m
+Levain
+Hobnobs
+Custard creams
+Bourbon biscuit
+Jaffa Cakes
+Tuile
+Pignoli
+Cuccidati
+Polvorones
+Kourabiedes
+Kichel
+Lebkuchen
+Zimtsterne
+Vanillekipferl
+Krumkake
+Rosettes
+Sandbakkels
+Kolaczki|kolacky
+Chrusciki|angel wings
+Benne wafers
+Moravian cookies|moravian spice
+Hermits
+Haystacks
+Cranberry orange|cranberry white chocolate
+Grasshopper
 """, ['Name a kind of cookie'], FOOD)
 simple('rapper', """
 Eminem
@@ -1054,9 +1095,9 @@ Taco salad
 Burrito bowl|bowl
 Tostada
 Chips and salsa|chips
-Elote|street corn
+Elote|street corn|corn
 Carnitas
-Carne asada
+Carne asada|carne
 Al pastor
 Mole
 Pozole
@@ -1070,6 +1111,36 @@ Queso fundido|choriqueso
 Arroz con pollo
 Salsa verde
 Esquites
+Street tacos
+Breakfast burrito
+Breakfast taco
+Sour cream
+Jalapenos|jalapeno
+Cilantro
+Lime
+Hot sauce|cholula|tapatio|valentina
+Corn tortilla
+Flour tortilla
+Tortilla chips
+Milanesa
+Albondigas
+Chalupa
+Quesabirria
+Charro beans|frijoles charros
+Fried ice cream
+Jarritos
+Mexican Coke
+Corona|modelo|mexican beer|cerveza
+Tajin
+Crunchwrap|crunchwrap supreme
+Mexican pizza
+Seven-layer dip|7 layer dip|seven layer dip
+Bean dip
+Walking taco
+Shrimp cocktail|coctel de camaron
+Sopa de fideo|fideo
+Chamoy
+Dulce de leche|cajeta
 Tinga|chicken tinga
 Pollo asado|pollo
 Chile verde|chili verde
@@ -1117,6 +1188,45 @@ Crema
 Tortilla
 Tres leches
 Flan
+Tripas
+Cabeza
+Chile colorado
+Picadillo
+Tlacoyo
+Memela
+Panucho
+Salbute
+Pambazo
+Cemita
+Enmoladas
+Papadzules
+Mulita
+Vampiro
+Gringa
+Alambre
+Molcajete
+Parrillada
+Pescado zarandeado
+Huachinango
+Rajas
+Calabacitas
+Frijoles borrachos
+Bolillo
+Raspado
+Capirotada
+Tamarindo
+Tostilocos|dorilocos
+Duros|duritos
+Chiles toreados
+Escamoles
+Chapulines
+Huitlacoche
+Poc chuc
+Sopa de lima
+Rosca de reyes
+Pan de muerto
+Mazapan
+Pulparindo
 """, ['Name a Mexican food'], FOOD)
 simple('winteroly', """
 Skiing|alpine skiing|downhill skiing
@@ -4107,17 +4217,17 @@ Cousin Jeffrey
 simple('coffee', """
 Latte
 Cappuccino
-Espresso
+Espresso|shot|espresso shot
 Americano
-Mocha
+Mocha|mochaccino|chocolate
 Macchiato|caramel macchiato
 Iced coffee
-Cold brew
+Cold brew|cold
 Frappuccino|frappe
 Iced latte
 Vanilla latte|caramel latte|flavored latte
 Flat white
-Black coffee|drip coffee|drip|coffee|regular coffee|brewed coffee|cup of joe
+Black coffee|drip coffee|drip|coffee|regular coffee|brewed coffee|cup of joe|black|hot coffee
 Cortado
 Cafe au lait
 White chocolate mocha|white mocha
@@ -4145,6 +4255,31 @@ Caramel frappuccino
 Java chip frappuccino|java chip
 Half-caff|half caff
 Double double
+Sweet cream cold brew|vanilla sweet cream cold brew
+Blonde roast
+Dark roast
+Light roast
+Medium roast
+French roast
+Breakfast blend
+House blend
+Pike Place
+French vanilla
+Cream and sugar|coffee with cream and sugar|light and sweet
+Baileys and coffee|baileys
+Iced caramel macchiato
+Coolatta
+McCafe
+Eggnog latte
+Pistachio latte
+Kona coffee|kona
+Colombian
+Arabica
+Bottled frappuccino
+Protein coffee|proffee
+Mushroom coffee
+Toffee nut latte
+Maple latte
 Keurig cup|keurig|k cup|k-cup
 Instant coffee|instant
 Doppio
@@ -4182,13 +4317,33 @@ Marocchino
 Bicerin
 Einspänner|einspanner|vienna coffee
 Egg coffee
-Yuenyeung
+Yuenyeung|yuanyang
 Kopi luwak
 Moka pot coffee|moka pot|stovetop espresso
 AeroPress|aeropress
 Percolator coffee|percolator
 Cowboy coffee
 Chicory coffee|chicory
+Chemex
+Siphon coffee
+Greek coffee
+Colada
+Spanish coffee
+Blue Mountain|jamaican blue mountain
+Yirgacheffe|ethiopian
+Robusta
+Espresso Romano
+Shakerato
+Bica
+Gibraltar
+Black eye
+Dead eye
+Shot in the dark
+Canned coffee|boss coffee
+Espresso tonic
+Tiramisu latte
+Raf coffee
+Cafe miel
 """, ['Name a coffee drink'], FOOD)
 simple('composer', """
 Mozart
