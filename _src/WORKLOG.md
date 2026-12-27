@@ -795,3 +795,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Dropped: British PMs (overlaps world leaders), bed sizes (already in the house-measurement list).
 - Ideas left: Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years (soft), comic first-issue numbers (niche), golfer PGA Tour wins, QB Super Bowl wins, movie Oscar nominations, Army officer rank ladder, solfege/rainbow tiny lists.
 - Bank: Rare 43, Closest 44 (352 subjects). NEXT: Rare rounds 44-50 are also owed; consider alternating.
+
+## Build 115 (27 Dec, ~10:35pm ET) — Closest round 45
+- extra_topics71.py + one `_NEWC` row: dancecraze (shown 1990, abs 20), mvpcount (5 MVPs, abs 4), wordyear (2022, abs 8), babyname (number 3, abs 5, SSA 2024 top 10s), emmycomedy (2012, abs 14), pgawins (10 wins, ratio 2.5), festyear (2000, abs 20), nfltop (1998, abs 14).
+- The prefix check printed FAM CLASH ("Name a show that won the Emmy" is round 41's prefix) and the build then failed: STOP at any CLASH line and reword before patching.
+- Ideas left: Best Director, Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years (soft), celebrity kid counts (soft), QB Super Bowl wins, movie Oscar nominations, AKC breed ranks (soft), game of the year (short), solfege/rainbow tiny lists, Army officer ranks.
+- Bank: Rare 43, Closest 45 (360 subjects).
