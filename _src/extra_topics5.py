@@ -162,6 +162,9 @@ _FRESH = {
     (0, 3): fam('Name a flag with closest to'), (1, 3): fam('Name a retired NFL quarterback who threw'), (2, 3): fam('Name a musician or group with closest to'),
     (3, 3): fam('Name an animal or thing with closest to'), (4, 3): fam('Name a TV show with closest to'), (5, 3): fam('Name a book of the Bible with closest to'),
     (6, 3): fam('Name a language (or writing system) whose alphabet'), (7, 3): fam('Name an airport that handles closest to'),
+    (0, 4): fam('Name a city whose subway or metro has'), (2, 4): fam('Name a singer or band who had released closest to'), (3, 4): fam('Name an animal (or kind of person) whose heart beats'),
+    (4, 4): fam('Name an actor with closest to'), (5, 4): fam('Name a gadget, instrument or other thing with closest to'), (6, 4): fam('Name a poem or kind of poem with closest to'),
+    (7, 4): fam('Name something with holes in it that has closest to'),
 }
 _BASE = [list(l) for l in CLOSE_LANES]
 for _li, _lane in enumerate(_BASE):
@@ -233,6 +236,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'subway': 'Subways', 'albums': 'Albums', 'heartrate': 'Heartbeats', 'oscarnoms': 'Oscars', 'keys': 'Buttons', 'poemlines': 'Poetry', 'holes': 'Odd Counts'})
 CAT_OVERRIDE.update({'flagstars': 'Flags', 'tdpasses': 'Football', 'grammys': 'Music', 'legs': 'Creatures', 'episodes': 'TV', 'biblechapters': 'The Bible', 'alphabets': 'Languages', 'airports': 'Airports'})
 CAT_OVERRIDE.update({'deserts': 'Deserts', 'boxwins': 'Boxing', 'stairs': 'Landmarks', 'bodylen': 'The Body', 'legopieces': 'LEGO', 'brandlife': 'Brands', 'carats': 'Jewels', 'mpg': 'Cars'})
 CAT_OVERRIDE.update({'lakearea': 'Lakes', 'careerlen': 'Sports', 'wildcount': 'Wildlife', 'hertz': 'Science', 'gamesales': 'Video Games', 'cityfounded': 'Cities', 'fxrate': 'Money', 'wpm': 'Words'})

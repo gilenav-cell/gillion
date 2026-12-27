@@ -660,3 +660,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - lockcheck: Closest subjects 201, asked twice 15. Daily 20/20, failures 0, smoke c 2, 7, 8, 15, 16, 17, 21 = 800/800, old lines 0.
 - Figures from memory, rounded: Grammy counts (through the 2025 ceremony), episode counts, airport passengers.
 - NEXT: r=4 (mountain, skip lane 1, eventyear, bodycount, songnum, holiday, maxscore, temperature) = 7, then r=5 (landmark, seasonlen, console, unitlen, monopoly, zodiac, strings, scoville) = 8. Then Closest rounds 28-50, Rare 44-50.
+
+## Build 94 (27 Dec, ~2:25pm ET) — repeat slots, batch 5 (row r=4, 7 slots)
+- extra_topics52.py: subway (shown 100 stations), albums (12), heartrate (150 bpm, ratio 4), oscarnoms (8), keys (20), poemlines (14, ratio 4), holes (12). `_FRESH[(lane, 4)]` for lanes 0, 2-7.
+- lockcheck: Closest subjects 208, asked twice 8 (strings, console, seasonlen, zodiac, scoville, monopoly, unitlen, landmark = row r=5). Daily 20/20, failures 0, smoke c 1, 3, 5, 15, 22, 24 = 800/800.
+- From memory, rounded: subway station counts, album counts, heart rates, Oscar acting nominations.
+- NEXT: r=5 (8 slots) clears the last repeats. Then Closest rounds 28-50 (append `_NEWC` rows, 8 new subjects each), then Rare 44-50.
