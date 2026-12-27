@@ -863,3 +863,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics82.py + one `_NEWR` row: tvcouple, coffeebrand, founders, beerstyle, ninetiesmovie, extremesport, lateexcuse, hospital (80-125 answers each).
 - Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 49 800/800, no scratch text in data.js.
 - Bank: Rare 49, Closest 50. ONE Rare round to go (50).
+
+## Build 127 (28 Dec, ~6:00am ET) — Rare round 50: THE BANK IS COMPLETE (50 Rare + 50 Closest)
+- extra_topics83.py + one `_NEWR` row: superheromovie, dinnerside, worldlandmark, famousjohn, bigstore, hoopslingo, birthdayparty, losethings (90-125 answers each).
+- Final pass: engine failures 0; daily identical 20/20; lock unchanged (400 Closest subjects, none asked twice); missing old lines 0; smoke 800/800 on r 1, 12, 27, 38, 44, 47, 50 and c 1, 13, 27, 36, 43, 50; test_home, test_jump, test_room, test_daily, test_alltime, test_kb all OK.
+- Do NOT add more rounds unless Gil asks. Shuffle button and Daily work stay deferred (his call).
+- Open with Gil: fact-check pass on from-memory Closest 36-50 (soft list names under build 120); 2026 men's World Cup winner for `wcwin`; shared themes between Rare and Closest; Rare "Sunshine State" example; older items (Daily top 3 meaning, home-screen spacing).
