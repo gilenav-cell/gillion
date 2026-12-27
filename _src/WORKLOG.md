@@ -709,3 +709,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 31 rounds, 248 subjects. Daily 20/20, failures 0, exscan clean, smoke c 31 = 800/800.
 - From memory: Billboard number-one counts (through 2025, may be off by one for current artists), sea areas (rounded), NBA rebounds.
 - NEXT: Closest round 32. Unused ideas: directors by films directed, receivers by yards, F1 titles, tennis weeks at No. 1, speed limits, tree ages, animal lengths.
+
+## Build 101 (27 Dec, ~3:30pm ET) — Closest round 32
+- extra_topics58.py + one `_NEWC` row: rangelen (shown 750 mi), tennis1 (100 weeks), terms (6 years, abs 6), animallen (10 ft), filmbudget ($10 million), chainfounded (1970, abs 25), tarot (card 13, abs 8), islandscount (1,000, ratio 10).
+- Closest 32 rounds, 256 subjects. Daily 20/20, failures 0, exscan clean for round 32, smoke c 32 = 800/800.
+- From memory: weeks at No. 1 (active players left out on purpose), island counts (rounded, sources differ), film budgets (reported), restaurant founding years.
+- NEXT: Closest round 33. Unused ideas: directors by films directed, receivers by yards, F1 titles, speed limits, tree ages, letter frequency, flight times, Emmy wins.

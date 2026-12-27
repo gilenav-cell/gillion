@@ -216,6 +216,8 @@ _NEWC = [
   fam('Name a James Bond movie that was closest to'), fam('Name a band or group that got together'), fam('Name a number or code people use'), fam('Name a car or motorcycle company')],
  [fam('Name an ocean, sea, gulf or bay'), fam('Name a retired NBA player who grabbed'), fam('Name a person or group that won the Nobel Peace Prize'), fam('Name a volcano whose famous eruption'),
   fam('Name a Walt Disney Animation Studios movie'), fam('Name a horse that won the Kentucky Derby'), fam('Name a US state capital whose name has'), fam('Name a singer or band with closest to')],
+ [fam('Name a mountain range that stretches'), fam('Name a tennis player who spent'), fam('Name an elected or appointed office'), fam('Name a living animal that grows'),
+  fam('Name a movie that cost closest to'), fam('Name a restaurant chain that got its start'), fam('Name the tarot card'), fam('Name a country or island group made up of')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -247,6 +249,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'tennis1': 'Tennis', 'rangelen': 'Mountain Ranges', 'animallen': 'Animal Sizes', 'chainfounded': 'Restaurants', 'filmbudget': 'Movie Budgets', 'islandscount': 'Islands', 'terms': 'Terms of Office', 'tarot': 'Tarot'})
 CAT_OVERRIDE.update({'rebounds': 'Basketball', 'seaarea': 'Seas', 'volcano': 'Volcanoes', 'disneyorder': 'Disney', 'nobelpeace': 'Nobel Peace Prize', 'derby': 'Horse Racing', 'capletters': 'Spelling', 'numberones': 'Number Ones'})
 CAT_OVERRIDE.update({'sbyear': 'Super Bowl', 'capitalpop': 'State Capitals', 'dogweight': 'Dogs', 'bondorder': 'James Bond', 'paris2024': 'Olympics', 'digits': 'Digits', 'bandformed': 'Bands', 'carfounded': 'Car Makers'})
 CAT_OVERRIDE.update({'countryarea': 'Country Sizes', 'wchost': 'World Cup', 'rushing': 'Football', 'scotusyears': 'Supreme Court', 'rainfall': 'Rainfall', 'mcuorder': 'Marvel', 'bestpicture': 'Best Picture', 'members': 'Unions'})
