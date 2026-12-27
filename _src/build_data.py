@@ -2234,6 +2234,7 @@ exec(open('extra_topics34.py').read())
 exec(open('extra_topics37.py').read())
 exec(open('extra_topics40.py').read())
 exec(open('extra_topics41.py').read())
+exec(open('extra_topics42.py').read())
 exec(open('extra_topics5.py').read())
 # ── Daily Challenge: one set of 8 Rare + 8 Closest questions per day, the same for everyone. A day's set is either brand-new
 # questions written for it (DAILY_FRESH) or one question from each lane of the bank. Sets for today and tomorrow are frozen in
