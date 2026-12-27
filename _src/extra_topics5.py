@@ -295,7 +295,11 @@ SIZES = {'r': [len(RARE_LANES[0])], 'c': [len(CLOSE_LANES[0])]}   # everything w
 BORN = {}
 # Rounds added during a day: 'block:turn' -> how many rows that block had when the day began (turn = days since 26 Dec for block 0).
 # Add a line here on every day that gets new rounds, BEFORE the first build of that day, or that day's earlier rounds get re-mixed.
-GREW = {'c': {'0:1': 25}}   # 27 Dec started with 25 Closest rounds
+GREW = {'c': {'0:1': 25}, 'r': {'0:1': 43}}   # 27 Dec started with 25 Closest rounds and 43 Rare rounds
+# 27 Dec, Gil's call: the rounds are locked from day 1 (27 Dec) on. A round number always means the same 8 questions, a subject is
+# asked once with one number, nothing re-deals overnight, and new rounds go on the end. So GREW above stays as it is for good:
+# never add another day to it, and never remove or reorder a row. The number a subject shows is the second one in its list.
+LOCK = 1
 for _m in 'rc':
     _n = len(LANES[_m][0])
     assert len(LANES[_m]) == 8 and all(len(l) == _n for l in LANES[_m]), [len(l) for l in LANES[_m]]

@@ -79,7 +79,7 @@ for (const m of ['r', 'c']) {
     ok(sizes.indexOf(K) >= 0, 'round count is not a block size');
     for (let n = 1; n <= K; n++) {
       const r = E.round(m, n, day), r2 = E2.round(m, n, day);
-      ok(r.prompts.length === 8 && r.count === K && r.id === day * 100 + n, 'round shape');
+      ok(r.prompts.length === 8 && r.count === K && r.id === (typeof D.lock === 'number' && day > D.lock ? D.lock : day) * 100 + n, 'round shape');   // once locked, a round keeps its id
       ok(JSON.stringify(r.prompts.map(p => p.q)) === JSON.stringify(r2.prompts.map(p => p.q)), 'two phones disagree on day ' + day);
       ok(r.prompts.reduce((s, p) => s + Math.max(...p.a.map(a => a[1])), 0) === 800, 'max is not 800');
       ok(new Set(r.slots.map(s => s.split(':')[0])).size === 8, 'a lane appears twice in a round');

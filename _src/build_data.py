@@ -2318,6 +2318,7 @@ if SIZES: out['sizes'] = SIZES
 if ENCORE: out['encore'] = ENCORE
 if BORN: out['born'] = BORN
 if globals().get('GREW'): out['grew'] = GREW
+if globals().get('LOCK') is not None: out['lock'] = LOCK
 print('blocks (rounds per block):', BLOCKS, file=sys.stderr)
 js = 'window.GILLION_DATA = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
 open(sys.argv[1] if len(sys.argv) > 1 else 'data.js', 'w').write(js)

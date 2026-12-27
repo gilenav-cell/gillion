@@ -173,7 +173,11 @@
       return (permCache[key] = p);
     }
     function round(mode, number, day) {
-      var lanes = data.lanes[mode], d = Math.max(0, day | 0), s = schedule(mode, d), blk = blocks(mode)[s.block], k = blk.size;
+      // data.lock: from that day on the rounds stop changing. Round 14 is the same 8 questions every day, each subject keeps the one
+      // number it had on the lock day, and rounds added later go on the end (data.grew keeps the lock day's mix for the older rows).
+      var lanes = data.lanes[mode], d = Math.max(0, day | 0);
+      if (typeof data.lock === 'number' && data.lock >= 0 && d > data.lock) d = data.lock;
+      var s = schedule(mode, d), blk = blocks(mode)[s.block], k = blk.size;
       var j = Math.max(1, Math.min(k, number | 0)) - 1, picks = [], slots = [], i, t;
       for (i = 0; i < lanes.length; i++) {
         var si = blk.start + perm(mode, i, s.block, s.turn)[j], sl = lanes[i][si];
