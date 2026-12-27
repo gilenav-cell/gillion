@@ -82,7 +82,7 @@ _PA = [('George Washington', 'washington', 57), ('John Adams', '', 61), ('Thomas
 PAG = _nl('inaugage', '\n' + '\n'.join(n + ('|' + a if a else '') + ';' + str(v) for n, a, v in _PA) + '\n', 'Presidents',
           ['A general word (name one president)|president|a president', 'Which one? (give a first name)|adams|harrison|johnson|roosevelt|bush|george bush', 'Never president|hillary clinton|al gore|kamala harris|ben franklin|benjamin franklin|alexander hamilton|hamilton|john mccain|mitt romney'])
 for _t in (55, 45, 65, 50, 75):
-    closest(f'Name a US president who was closest to age {_t} when he first took the oath of office (each term start counts for Cleveland and Trump)', 'Presidents', 'k-inaugage', 'inaugage', _t, f'age {_t}', PAG, lambda v: f'age {int(v)}', 'abs', 12)
+    closest(f'Name a US president who was closest to age {_t} when he took the oath of office (a president with two separate stretches in office counts for both)', 'Presidents', 'k-inaugage', 'inaugage', _t, f'age {_t}', PAG, lambda v: f'age {int(v)}', 'abs', 12)
 
 NFB = _nl('nflborn', """
 Chicago Bears|bears|chicago;1920

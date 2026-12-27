@@ -754,3 +754,4 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest bank is very saturated: grepped ~200 existing Closest questions before choosing. Still free after this round: college football champions by year (BCS/CFP era), Best Actor/Actress by year, Indy/Daytona, MLB/NBA team first seasons, Emmy wins, tree ages, letter frequency, flight times, mineral hardness, president children counts.
 - fam('Name a Star Wars') would also match the Rare "Name a Star Wars character": prefix lengthened.
 - Closest 38 rounds, 304 subjects.
+- Build 108: exscan caught 'Cleveland' named in the president-age question (scored 83 at the shown age 45). Reworded without names. Always read exscan BEFORE deploying, not after.
