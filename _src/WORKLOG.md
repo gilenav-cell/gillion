@@ -672,3 +672,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - lockcheck: Closest subjects 216, asked twice 0. All 27 Closest rounds are now 8 unique subjects each. Daily 20/20, failures 0, smoke c 1, 8, 10, 11, 16, 24, 25 = 800/800.
 - Note: a Rare list named `bookseries` already exists, so the Closest one is `seriesbooks`. Several Closest subjects share a theme with a Rare list (quarterbacks, Bible books, airports, languages, book series): same theme, different question. Gil has not objected to that kind of overlap; avoid adding more where there is a choice.
 - NEXT: Closest rounds 28-50 = append `_NEWC` rows of 8 new subjects (see how round 27 was added in extra_topics44.py / extra_topics5.py), then Rare 44-50.
+
+## Build 96 (27 Dec, ~3:25pm ET) — Closest round 28
+- extra_topics54.py + one new `_NEWC` row: statehigh (shown 5,000 ft), nhlgoals (600), symphonies (9), eyes (5), snlseasons (7, abs 6), novels (6), cardhands (7), dialcodes (+50).
+- Closest 28 rounds, 224 subjects, asked twice 0. Daily 20/20, 0 slots changed, failures 0, smoke c 28 = 800/800.
+- LESSON: a display name with a parenthesis and no alias can lose to a similar name ("north carolina" matched South Carolina). Give every "Name (note)" row a plain alias.
+- From memory: SNL season counts, author novel counts (rounded).
+- NEXT: Closest round 29 onward, one `_NEWC` row of 8 per round. Ideas not used yet: stateletters, sales tax, time zones per country, Instagram followers (moving), sugar grams, tree ages, late-night host tenures.
