@@ -204,7 +204,8 @@
 
     var q = function (sel) { return svg.querySelector(sel); }, qa = function (sel) { return Array.prototype.slice.call(svg.querySelectorAll(sel)); };
     var layers = { far: q('.L.far'), mid: q('.L.mid'), lane: q('.L.lane') }, car = q('.car'), bob = q('.bob'), lines = q('.lines'), coinsG = q('.coins'), floats = q('.floats'), puffs = q('.puffs'), conf = q('.conf'), fwG = q('.fw'), jet = q('.jet');
-    var rideEls = qa('.ride'), spins = qa('.spin'), lvls = qa('.lvl'), heaps = qa('.heap');
+    var rideEls = qa('.ride'), spins = qa('.spin'), lvls = qa('.lvl'), heaps = qa('.heap'), dashes = qa('.dash');
+    var roadNow = H - GROUND, kNow = 1, topNow = 0;          // how much road the picture shows, the rider's scale, and the top edge of what is in view, right now
     var st = -1, total = 0, shown = 0, off = 0, v = 0, idle = opts.idle == null ? 16 : opts.idle, last = 0, raf = 0, running = false, ang = 0, t0 = 0, timers = [], fwTimer = 0, jetTimer = 0;
     var reduce = false; try { reduce = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
 
@@ -254,9 +255,9 @@
       if (b) anim(b, [{ transform: 'scale(1)' }, { transform: 'scale(1.22,.86)', offset: 0.3 }, { transform: 'scale(.94,1.08)', offset: 0.65 }, { transform: 'scale(1)' }], { duration: 300, easing: 'ease-out' });
     }
     function coins(pts, from, to, done) {
-      var n = clamp(Math.round(pts / 12), 2, 9), ride = R[st], bx = AX + ride.bagAt[0], by = GROUND + ride.bagAt[1], landed = 0, step = (to - from) / n;
+      var n = clamp(Math.round(pts / 12), 2, 9), ride = R[st], bx = AX + ride.bagAt[0] * kNow, by = GROUND + ride.bagAt[1] * kNow, landed = 0, step = (to - from) / n;
       for (var j = 0; j < n; j++) (function (j) {
-        var sx = bx + 40 + ((j * 37) % 150), sy = -14 - ((j * 23) % 26);
+        var sx = bx + 40 + ((j * 37) % 150), sy = topNow - 14 - ((j * 23) % 26);
         var c = el('g', { opacity: '0' }, coinsG);
         c.innerHTML = '<circle r="5.4" fill="' + COIN + '" stroke="' + COIND + '" stroke-width="1.8"/><path d="M-1.6 -2.2 h3.2 M-1.6 2.2 h3.2 M0 -2.2 v4.4" stroke="' + COIND + '" stroke-width="1.3" stroke-linecap="round"/>';
         var a = anim(c, [{ transform: 'translate(' + sx + 'px,' + sy + 'px) rotate(0deg)', opacity: 1 }, { transform: 'translate(' + ((sx + bx) / 2 + 12) + 'px,' + (by - 44) + 'px) rotate(200deg)', opacity: 1, offset: 0.55 },
@@ -266,7 +267,7 @@
       })(j);
     }
     function floater(text, cls) {
-      var ride = R[Math.max(0, st)], t = el('text', { x: Math.max(52, AX + ride.bagAt[0] - 4), y: GROUND + ride.bagAt[1] - 6, 'text-anchor': 'end', class: 'gs-plus ' + (cls || '') }, floats);
+      var ride = R[Math.max(0, st)], t = el('text', { x: Math.max(52, AX + ride.bagAt[0] * kNow - 4), y: GROUND + ride.bagAt[1] * kNow - 6, 'text-anchor': 'end', class: 'gs-plus ' + (cls || '') }, floats);
       t.textContent = text;
       var a = anim(t, [{ transform: 'translateY(8px) scale(.6)', opacity: 0 }, { transform: 'translateY(-6px) scale(1.15)', opacity: 1, offset: 0.25 }, { transform: 'translateY(-26px) scale(1)', opacity: 0 }], { duration: 1500, easing: 'ease-out' });
       if (a) a.onfinish = function () { t.remove(); }; else later(function () { t.remove(); }, 900);
@@ -309,11 +310,21 @@
     /* Overlays are HTML, so they have to follow the SVG's scale (the art is anchored bottom-left and cropped on the right and top). */
     function layout() {
       var w = container.clientWidth, h = container.clientHeight; if (!w || !h) return;
-      var sc = Math.max(w / W, h / H), ride = R[Math.max(0, st)], hd = ride.headAt;
-      var room = h / sc - (H - GROUND) - 5, k = Math.min(1, room / ride.tall);        // units of sky above the road
+      var ride = R[Math.max(0, st)], hd = ride.headAt, full = H - GROUND;
+      // A short strip (the keyboard is up) would shrink the rider to fit under the road's 24 units. Instead the picture gives up road, down to a kerb's worth, and the rider keeps its size.
+      var road = full, lack = ride.tall + 5 - (h / Math.max(w / W, h / H) - full);
+      if (lack > 0 && opts.crop) road = Math.max(16, full - lack);        // only the play screen's scene asks for this; home and results keep their framing
+      if (road !== roadNow) {
+        roadNow = road; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + (GROUND + road).toFixed(1));
+        var dy = (GROUND + clamp(road - 9.5, 6, 12)).toFixed(1); dashes.forEach(function (d) { d.setAttribute('y', dy); });
+      }
+      var sc = Math.max(w / W, h / (GROUND + road));
+      var room = h / sc - road - (road < full ? 3 : 5), k = Math.min(1, room / ride.tall);        // units of sky above the road
+      kNow = k; topNow = Math.max(0, GROUND + road - h / sc); container.classList.toggle('gs-short', !!opts.crop && h < 190);
+      if (opts.crop) container.style.setProperty('--rib', Math.round((AX + 42) * sc) + 'px');      // where a short scene's "new ride" ribbon starts: just past the rider
       car.setAttribute('transform', 'translate(' + AX + ' ' + GROUND + ') scale(' + k.toFixed(3) + ')');
       bubble.style.left = Math.round((AX + (hd[0] + 15) * k) * sc) + 'px';
-      bubble.style.bottom = Math.round((H - GROUND - (hd[1] + 13) * k) * sc) + 'px';
+      bubble.style.bottom = Math.round(Math.max(8, Math.min((road - (hd[1] + 13) * k) * sc, h - (bubble.offsetHeight || 28) - 4))) + 'px';      // beside the head, and never off the top of a short strip
       bubble.style.maxWidth = Math.max(110, Math.round(w - (AX + (hd[0] + 15) * k) * sc - 8)) + 'px';
     }
     function promote(k) {

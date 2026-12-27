@@ -249,6 +249,31 @@ body[data-screen="results"] .homemark{top:-26px}
 .gs-banner.on{animation:gsban 1.8s cubic-bezier(.2,.9,.2,1) both}
 .gs-banner[data-rank="2"]{background:var(--ice)}.gs-banner[data-rank="4"]{background:#7B5CFF;color:#fff}.gs-banner[data-rank="5"]{background:var(--gold)}
 @keyframes gsban{0%{transform:skewY(-4deg) translateX(-125%)}16%,80%{transform:skewY(-4deg) translateX(0)}100%{transform:skewY(-4deg) translateX(125%)}}
+/* While you type, the keyboard takes half the screen. The play screen tightens its spacing so the street scene keeps its place above the answer box (fitScene sets .kb and sizes it). */
+body.kb[data-screen="play"] .hud{height:40px}
+body.kb[data-screen="play"] .pips{margin-top:6px}
+body.kb[data-screen="play"] .timer{margin-top:8px}
+body.kb[data-screen="play"] .qa{margin:8px 0;min-height:76px}      /* three lines: the result card then fits without moving the scene */
+body.kb[data-screen="play"] .gscene{min-height:52px;margin-bottom:8px}
+body.kb[data-screen="play"] #answer,body.kb[data-screen="play"] #lock{height:52px}
+body.kb[data-screen="play"] .feedback{margin-top:6px;min-height:18px}
+body.kb[data-screen="play"] .miss{font-size:13px;line-height:1.35}
+body.kb[data-screen="play"] .reveal{padding:9px 12px}
+body.kb[data-screen="play"] #play[data-phase="reveal"] .timer{visibility:hidden}      /* the result card borrows the stopped clock's row, so nothing below it moves */
+body.kb[data-screen="play"] #play[data-phase="reveal"] .reveal-slot{margin-top:-30px}
+body.kb[data-screen="play"] #play[data-phase="reveal"] .feedback{display:none}       /* ...and a tall card may use the empty line under the answer box before the scene gives anything up */
+body.kb2[data-screen="play"] .wrap{padding-top:10px}                                  /* the smallest phones: the mark and the pips step aside until the keyboard closes */
+body.kb2[data-screen="play"] .homemark,body.kb2[data-screen="play"] .pips{display:none}
+body.kb2[data-screen="play"] .hud{height:36px}
+body.kb2[data-screen="play"] .timer{margin-top:4px}
+body.kb2[data-screen="play"] .qa{min-height:48px}
+body.kb2[data-screen="play"] #play[data-phase="reveal"] .reveal-slot{margin-top:-26px}
+body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:48px}
+/* in a short strip the "new ride" ribbon keeps to the right, clear of the rider */
+.gs-short .gs-banner{left:var(--rib,44%);right:-8%;top:20%;padding:5px 0 6px;transform:skewY(-4deg) translateX(125%)}
+.gs-short .gs-banner b{font-size:15px}.gs-short .gs-banner small{font-size:8px}
+.gs-short .gs-banner.on{animation-name:gsban2}
+@keyframes gsban2{0%{transform:skewY(-4deg) translateX(125%)}16%,80%{transform:skewY(-4deg) translateX(0)}100%{transform:skewY(-4deg) translateX(125%)}}
 #answer-form{display:grid;grid-template-columns:1fr auto;gap:8px}
 #answer{width:100%;min-width:0;height:58px;padding:0 14px;border:2px solid var(--line);border-radius:14px;background:var(--panel);font:700 19px/1 var(--body);outline:0}
 #answer:focus{border-color:var(--acc)}
@@ -489,9 +514,9 @@ body[data-screen="results"] .homemark{top:-26px}
 </section>
 
 </main>
-<script src="data.js?v=91"></script>
-<script src="engine.js?v=91"></script>
-<script src="scene.js?v=91"></script>
+<script src="data.js?v=92"></script>
+<script src="engine.js?v=92"></script>
+<script src="scene.js?v=92"></script>
 <script>
 (function () {
   'use strict';
@@ -503,7 +528,7 @@ body[data-screen="results"] .homemark{top:-26px}
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 91, updAsked = 0;
+  var BUILD = 92, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -636,18 +661,45 @@ body[data-screen="results"] .homemark{top:-26px}
     if (screen === 'play') fitScene();
   }
   function scene() {
-    if (!SCN && window.GillionScene) { try { SCN = window.GillionScene.create($('scene'), { ranks: G.RANKS, max: G.MAX }); } catch (e) { SCN = null; $('scene').classList.add('off'); } }
+    if (!SCN && window.GillionScene) { try { SCN = window.GillionScene.create($('scene'), { ranks: G.RANKS, max: G.MAX, crop: true }); } catch (e) { SCN = null; $('scene').classList.add('off'); } }
     return SCN;
   }
-  // Give the scene whatever room is left above the keyboard; hide it on screens too short to fit it.
-  function fitScene() {
+  // Everything from the score line down to the answer box has to fit above the keyboard, with the street scene (the rider) on screen the whole round.
+  // With the keyboard up the screen tightens its spacing (.kb; .kb2 on the smallest phones), a long question steps its type down a little,
+  // and the scene takes all the room that is left. Only a screen too short for even a thin strip hides it. keep: leave the question's type as it is.
+  var QFIT = [[23, 100], [22, 100], [21, 100], [20, 92], [19, 84], [18, 76]], QFIT2 = [[17, 64], [16, 56]];      // [type size, the scene height that makes it worth stopping there]
+  function fitScene(keep) {
     var sc = $('scene'); if (!sc || document.body.dataset.screen !== 'play') return;
-    var vv = window.visualViewport, vh = vv ? vv.height : window.innerHeight, was = sc.classList.contains('off');
-    sc.classList.remove('off');
-    var top = sc.getBoundingClientRect().top + window.scrollY, avail = vh - top - 58 - 10 - 28 - 12;
-    if (avail < 60) { sc.classList.add('off'); return; }
-    sc.style.setProperty('--scene-h', Math.round(Math.max(72, Math.min(210, avail))) + 'px');
+    var vv = window.visualViewport, vh = vv ? vv.height : window.innerHeight, B = document.body.classList, pr = $('prompt'), play = $('play');
+    var tight = vh < 600, i, a;
+    B.toggle('kb', tight); B.toggle('kb2', vh < 350);
+    var was = sc.classList.contains('off') ? 0 : parseFloat(sc.style.getPropertyValue('--scene-h')) || 0;
+    sc.classList.remove('off'); sc.style.setProperty('--scene-h', '100px');
+    var room = function () { return 100 + vh - (play.getBoundingClientRect().bottom + window.scrollY) - (tight ? 6 : 12); };       // what the scene can have
+    if (!tight) { pr.style.fontSize = ''; a = room(); if (a < 60) { sc.classList.add('off'); return; } a = Math.max(72, a); }
+    else {
+      var steps = vh < 350 ? QFIT.concat(QFIT2) : QFIT;             // the smallest phones may go two steps further
+      if (keep !== true) {
+        var rooms = [], pick = steps.length - 1;
+        for (i = 0; i < steps.length; i++) { pr.style.fontSize = steps[i][0] + 'px'; rooms[i] = room(); if (rooms[i] >= steps[i][1]) { pick = i; break; } }
+        for (i = 0; i < pick; i++) if (rooms[i] >= rooms[pick] - 2) { pick = i; break; }      // never smaller type than the room it buys
+        pr.style.fontSize = steps[pick][0] + 'px'; a = rooms[pick];
+      } else a = room();
+      settle();
+      if (a < 52) { sc.classList.add('off'); return; }
+    }
+    if (keep === true && was) a = Math.min(a, was);                  // mid-question (a result card, a "try another" line) the scene may give room up, never jump bigger
+    sc.style.setProperty('--scene-h', Math.round(Math.min(210, a)) + 'px');
     if (SCN) SCN.layout();
+  }
+  // Opening the keyboard can leave the page slid up (the browser moves the answer box into view before the screen has tightened). Once it all fits, bring the top back.
+  function settle() {
+    clearTimeout(settle.t);
+    settle.t = setTimeout(function () {
+      if (document.body.dataset.screen !== 'play' || !document.body.classList.contains('kb')) return;
+      var vv = window.visualViewport, vh = vv ? vv.height : window.innerHeight, slid = (vv ? vv.offsetTop : 0) + window.scrollY;
+      if (slid > 1 && $('answer-form').getBoundingClientRect().bottom + window.scrollY <= vh) { try { window.scrollTo(0, 0); } catch (e) {} }
+    }, 140);
   }
   function heat(pts) { return pts >= 100 ? 'top' : (pts > 0 ? 'mid' : 'zero'); }
   // A round's key is unique forever: r-1001 is Rare round 1 of day 0, c-1103 is Closest round 3 of the locked set (day 1 on).
@@ -859,8 +911,10 @@ body[data-screen="results"] .homemark{top:-26px}
     if (entry.best) box.appendChild(el('p', 'best', entry.best));
     $('feedback').textContent = ''; $('reveal-slot').textContent = ''; $('reveal-slot').appendChild(box);
     var line = G.quip(p.m, pts, res.status === 'timeout');
+    fitScene(true);
     try { if (navigator.vibrate) navigator.vibrate(pts >= 100 ? [16, 40, 16] : pts > 0 ? 12 : 0); } catch (e) {}
-    if (SCN && !$('scene').classList.contains('off')) SCN.score(pts, rankPts(), { say: line }); else box.appendChild(el('p', 'quip', line));
+    if (SCN && !$('scene').classList.contains('off')) SCN.score(pts, rankPts(), { say: line });
+    else { box.appendChild(el('p', 'quip', line)); if (SCN) SCN.set(rankPts()); }      // hidden for now: keep it current for when it is back
     $('answer').value = '';
     $('lock').textContent = game.i === game.prompts.length - 1 ? 'RESULTS' : 'NEXT';
     stash();
@@ -880,6 +934,7 @@ body[data-screen="results"] .homemark{top:-26px}
       ? res.display + ' doesn\u2019t fit this one. Try another.'
       : '\u201c' + raw.slice(0, 40) + '\u201d isn\u2019t on the list. Try another.';
     $('feedback').textContent = ''; $('feedback').appendChild(el('p', 'miss', msg));
+    fitScene(true);
     if (SCN) SCN.say(res.status === 'invalid' ? 'Real, but it doesn\u2019t fit.' : 'Not on the list. Keep going!', 'miss', 1500);
     $('answer').value = '';
     var a = $('answer'); a.classList.remove('shake'); void a.offsetWidth; a.classList.add('shake');
@@ -1603,8 +1658,8 @@ body[data-screen="results"] .homemark{top:-26px}
   /* ── Wiring ── */
   $('mode-r').addEventListener('click', function () { setMode('r'); });
   $('mode-c').addEventListener('click', function () { setMode('c'); });
-  window.addEventListener('resize', fitScene);
-  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitScene);
+  window.addEventListener('resize', function () { fitScene(); });
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', function () { fitScene(); });
   $('round-num').addEventListener('click', function () { roundType(true); });
   $('round-num').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); roundType(true); } });
   $('round-type').addEventListener('input', function () { var v = this.value.replace(/\D/g, '').slice(0, 3); if (v !== this.value) this.value = v; });
