@@ -602,3 +602,20 @@ day-1 Closest questions were word-for-word repeats of day 0, and every Closest s
 - Idea pool not used yet: borders (countries by neighbours), heartrate, wpm, athlete weight, stairs/steps of landmarks, alphabet letters, keys and buttons,
   album counts, Oscar acting nominations (moving), World Cup appearances (moving in 2026), sugar grams (too close to calories), brand founding year (too close to tech).
 - Remember: with the lock, the target players see is the SECOND one written for each subject. Put the best number second.
+
+### Build 90 (27 Dec, 11:38am ET) — second repeat-replacement batch (r=1)
+- New files extra_topics47.py (lakearea, careerlen, wildcount, hertz) and extra_topics48.py (gamesales, cityfounded, fxrate, wpm).
+- _FRESH[(lane, 1)] filled for all 8 lanes. lockcheck: Closest subjects 185, asked twice 31 (was 39). Daily 20/20, Rare untouched, smoke 800/800 on rounds 3, 9, 12, 19, 20, 25.
+- DROPPED: a "countries by number of neighbours" subject. The old country slot already holds that question as one of its hidden alternates
+  (the build said "question in two slots"). The old slots keep several question types on one list (state: electoral votes / population;
+  country: population / name letters / neighbours; continent: population / area; planet: orbit / diameter / moons). Do not write a new subject
+  that asks one of those again.
+- fxrate uses late-2025 exchange rates (the question says so). gamesales, boxoffice, nbapoints, wildcount figures are from memory, rounded.
+- NEXT: batch 3 = r=2 slots: (0,2) country repeat, (1,2) jersey, (2,2) war, (3,2) sides, (4,2) gamecount, (5,2) days12, (6,2) numword, (7,2) civics.
+  Then r=3 (continent, nfl, swift, gestation, runtime, anniv, roman, greekletter), r=4 (mountain, [skip lane 1], eventyear, bodycount, songnum,
+  holiday, maxscore, temperature), r=5 (landmark, seasonlen, console, unitlen, monopoly, zodiac, strings, scoville). 31 left in all.
+- Idea pool still unused: heartrate (animals, fuzzy), athlete playing weight, steps/stairs of landmarks, alphabet sizes, keys and buttons on things,
+  sports equipment weight (too close to "weight"), company headcount (moving), minimum wage by state (state list again), death year of famous people
+  (third "famous person" facet), team founding year (teams already have 4 subjects), song tempo (poor spread), album sales (disputed figures).
+  Themes used a lot already: animals (10+ facets), landmarks (5), movies (6), athletes (8), cities (8), years (33 subjects). Look for new ground:
+  food and drink, music, language, the human body, space, weather, money, household, transport, school, religion and holidays, fashion, law.
