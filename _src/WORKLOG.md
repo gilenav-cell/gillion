@@ -694,3 +694,11 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 30 rounds, 240 subjects, asked twice 0. Daily 20/20, failures 0, smoke c 30 = 800/800.
 - From memory, rounded: state capital populations, dog weights, band and car-company founding years.
 - NEXT: Closest round 31. Unused ideas: Kentucky Derby winners by year, directors by films directed, receivers by yards, F1 titles, Disney animated films in order, speed limits, tree ages.
+
+## Build 99 (27 Dec, ~2:40pm ET) — examples no longer give the answer away
+- A player's feedback via Gil: "don't have the example give points" (generation closest to 1940, example was the Baby Boomers, which was the answer).
+- exscan.js (new, part of the checks routine): for every dealt question with an example in parentheses, does the example score? Before: 13 Closest questions where the example scored 43-100.
+- build_data.py `REWORD`: applied to the final question text just before writing (so `fam()` prefixes and slots are untouched). 13 Closest questions got an example far from their number; one Rare question lost its example (sporting events).
+- Left alone: Rare "US state nickname (like the Sunshine State)" (the example explains the format and is worth the 10-point minimum). The other three exscan hits are false matches.
+- RULE for new Closest subjects: no example that is near the shown (second) target. Run `node exscan.js` before every deploy. If the shuffle button is ever built, examples must be chosen per number.
+- Daily 20/20, lock unchanged, failures 0, smoke on all 11 changed rounds = 800/800.

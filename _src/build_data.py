@@ -2315,6 +2315,29 @@ ROUNDS = {m: [[LANES[m][l][i][0] for l in range(8)] for i in range(len(LANES[m][
 json.dump({m: [[PROMPTS[i]['q'] for i in r] for r in ROUNDS[m]] for m in 'rc'}, open('rounds_built.json', 'w'))
 for p in PROMPTS:
     del p['kind']
+# The example inside a question must not be a good answer to it (a player's feedback, 27 Dec: "generation closest to 1940 ... like the Baby Boomers" gave the answer away).
+# These are the questions players are dealt (the locked number); each gets an example that is far from its number. exscan.js checks every dealt question for this.
+REWORD = {
+ 'Name a generation (like the Baby Boomers) whose first birth year is closest to 1940': 'Name a generation (like Gen Z) whose first birth year is closest to 1940',
+ 'Name a lake that covers closest to 500 square miles (Lake Tahoe is about 190)': 'Name a lake that covers closest to 500 square miles (Lake Superior is about 31,700)',
+ 'Name something with a well-known minimum age in the US (like voting or driving), closest to age 19': 'Name something with a well-known minimum age in the US (like collecting Social Security), closest to age 19',
+ 'Name a compass direction closest to 120 degrees (north is 0, east is 90)': 'Name a compass direction closest to 120 degrees (north is 0, west is 270)',
+ 'Name an island with an area closest to 30 square miles (Manhattan is about 23)': 'Name an island with an area closest to 30 square miles (Maui is about 730)',
+ 'Name a common liquid with a typical pH closest to 4 (pure water is 7)': 'Name a common liquid with a typical pH closest to 4 (the scale runs from 0 to 14)',
+ 'Name the NATO phonetic alphabet word (like "Bravo" for B) whose letter comes closest to 8th in the alphabet': 'Name the NATO phonetic alphabet word (like "Zulu" for Z) whose letter comes closest to 8th in the alphabet',
+ 'Name a gem, metal, mineral or other material with a hardness closest to 3 on the Mohs scale (talc is 1, diamond is 10)': 'Name a gem, metal, mineral or other material with a hardness closest to 3 on the Mohs scale (diamond is a 10)',
+ 'Name a famous address, real or fictional (like 221B Baker Street), with a number closest to 100': 'Name a famous address, real or fictional (like 1600 Pennsylvania Avenue), with a number closest to 100',
+ 'Name something famous that comes with a set number (like the 7 deadly sins or 101 Dalmatians), closest to 100': 'Name something famous that comes with a set number (like the 7 deadly sins or the 3 Musketeers), closest to 100',
+ 'Name something the adult human body has an exact number of (like 10 fingers), closest to 8': 'Name something the adult human body has an exact number of (like 206 bones), closest to 8',
+ 'Name what a constitutional amendment did (like "women\'s right to vote"), closest to the 15th Amendment': 'Name what a constitutional amendment did (like "ended Prohibition"), closest to the 15th Amendment',
+ 'Name something sold or packed in a standard count (like a dozen eggs) with closest to 18 in it': 'Name something sold or packed in a standard count (like a pair of socks) with closest to 18 in it',
+ 'Name a major sporting event or championship (like the World Series)': 'Name a major sporting event or championship (any sport, any country)',
+}
+for _old, _new in REWORD.items():
+    _hit = [p_ for p_ in PROMPTS if p_['q'] == _old]
+    assert len(_hit) == 1, 'reword target not found once: ' + _old
+    assert not any(p_['q'] == _new for p_ in PROMPTS), 'reworded text already exists: ' + _new
+    _hit[0]['q'] = _new
 out = {'ds': DS, 'prompts': PROMPTS, 'lanes': LANES, 'perDay': PER_DAY, 'epoch': '2026-12-26'}
 BLOCKS = {}
 for m in 'rc':
