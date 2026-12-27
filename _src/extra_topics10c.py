@@ -33,6 +33,59 @@ Othello|reversi
 Rummikub
 Pandemic
 Ouija|ouija board
+Jenga
+Twister
+Taboo
+Scattergories
+Codenames
+Jumanji
+Dominoes
+Mahjong
+Tic-tac-toe
+Cribbage
+Memory
+Cootie
+Don't Spill the Beans|dont spill the beans
+Ants in the Pants
+Crocodile Dentist
+Pop the Pig
+Pie Face
+Hedbanz|headbanz
+Bananagrams
+Password
+Outburst
+Wits & Wagers|wits and wagers
+Telestrations
+Dixit
+Mysterium
+Wavelength
+Forbidden Island
+Forbidden Desert
+Scotland Yard
+Labyrinth
+Talisman
+Small World
+Dominion
+Lords of Waterdeep
+Villainous
+Machi Koro
+Mystery Date
+Girl Talk
+Careers
+Masterpiece
+Stay Alive
+Dark Tower
+Stop Thief
+Crossbows and Catapults
+Shut the Box
+Guesstures
+Wahoo
+Tripoley
+Michigan Rummy|rummy royal
+Lie Detector
+Thin Ice
+Topple
+Tip It
 Balderdash
 Sequence
 Blokus
@@ -73,6 +126,76 @@ Kingdomino
 Cascadia
 Root
 Scythe
+Everdell
+Ark Nova
+Spirit Island
+Arkham Horror
+Zombicide
+Cosmic Encounter
+Power Grid
+Puerto Rico
+Castles of Burgundy
+Twilight Imperium
+Twilight Struggle
+Memoir '44|memoir 44|memoir
+Crokinole
+Carrom
+Pente
+Abalone
+Quoridor
+Hive
+Santorini
+Patchwork
+Sagrada
+Parks
+Takenoko
+Tokaido
+Stone Age
+Quacks of Quedlinburg|quacks
+Clank!
+Unmatched
+Shogi
+Xiangqi|chinese chess
+221B Baker Street
+Dungeon!
+Brass: Birmingham|brass
+Great Western Trail
+Concordia
+Viticulture
+Terra Mystica
+Gaia Project
+Dune: Imperium|dune imperium
+Lost Ruins of Arnak
+Mage Knight
+Eldritch Horror
+Mansions of Madness
+Dead of Winter
+Blood Rage
+Kemet
+Inis
+Pax Pamir
+El Grande
+Tigris & Euphrates|tigris and euphrates
+Alhambra
+Caylus
+Le Havre
+Through the Ages
+War of the Ring
+Star Wars: Rebellion|star wars rebellion
+Fury of Dracula
+Letters from Whitechapel
+Sherlock Holmes Consulting Detective
+Squad Leader
+PanzerBlitz
+Rail Baron
+Empire Builder
+Fortress America
+Shogun|samurai swords|ikusa
+Feudal
+Senet
+Royal Game of Ur
+Hnefatafl
+Nine Men's Morris|nine mens morris
 """, ['Name a board game'], SP)
 simple('stadium', """
 Madison Square Garden|msg|the garden

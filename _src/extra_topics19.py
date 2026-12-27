@@ -823,9 +823,9 @@ Bite Squad
 simple('chore', """
 Doing the dishes|dishes|washing dishes|wash dishes|wash the dishes|do the dishes
 Laundry|doing laundry|washing clothes|do laundry|wash clothes
-Vacuuming|vacuum|vacuum the floor|vacuuming the carpet
+Vacuuming|vacuum|vacuum the floor|vacuuming the carpet|carpet
 Taking out the trash|trash|take out the trash|garbage|taking out the garbage|take out garbage|take out trash
-Mowing the lawn|mow the lawn|mowing|cutting the grass|cut the grass|yard work|mow
+Mowing the lawn|mow the lawn|mowing|cutting the grass|cut the grass|yard work|mow|lawn
 Making the bed|make the bed|make your bed|making your bed
 Cleaning the bathroom|clean the bathroom|bathroom|cleaning bathrooms
 Sweeping|sweep|sweep the floor|sweeping the floor
@@ -839,19 +839,47 @@ Loading the dishwasher|load the dishwasher|dishwasher
 Unloading the dishwasher|emptying the dishwasher|unload the dishwasher|empty the dishwasher
 Walking the dog|walk the dog|dog walking
 Feeding the pets|feed the dog|feeding the dog|feed the cat|feed the pets|feeding pets
-Raking leaves|rake leaves|raking|rake the leaves
+Raking leaves|rake leaves|raking|rake the leaves|leaves
 Shoveling snow|shovel snow|shoveling|shovel the driveway|shovel
 Cleaning your room|clean your room|tidying up|tidy up|picking up|pick up toys|picking up toys|straightening up
 Wiping the counters|wipe the counters|wipe down counters|cleaning the kitchen|clean the kitchen|counters
 Washing the windows|windows|wash windows|cleaning windows|clean windows
 Ironing|iron|ironing clothes
-Washing the car|wash the car|car wash
+Washing the car|wash the car|car wash|washing
 Watering the plants|water the plants|watering plants|water plants
 Weeding|pulling weeds|weed the garden|weeds
 Setting the table|set the table
-Clearing the table|clear the table
+Clearing the table|clear the table|clearing
 Taking out the recycling|recycling|take out the recycling
 Cleaning the litter box|litter box|scooping the litter|scoop the litter box|cat litter
+Cleaning the house|cleaning
+Drying the dishes|putting away dishes|putting away the dishes
+Cleaning the sink
+Cleaning the stove|cleaning the stovetop
+Wiping the table
+Sorting laundry
+Matching socks
+Running errands|errands
+Babysitting|watching the kids|watching siblings
+Gardening|planting
+Blowing leaves|leaf blowing
+Watering the lawn|watering the grass
+Putting away groceries|unloading groceries
+Organizing the closet|cleaning the closet
+Cleaning the basement
+Cleaning the attic
+Vacuuming the car|cleaning the car
+Cleaning the blinds|dusting the blinds
+Shampooing the carpet|carpet cleaning|steam cleaning the carpet
+Changing the toilet paper roll|restocking toilet paper|replacing the toilet paper
+Unclogging the drain|plunging the toilet
+Home repairs|fixing things|repairs
+Painting
+Feeding the fish
+Brushing the dog
+Making breakfast
+Disinfecting
+Replacing the trash bag
 Changing the sheets|change the sheets|washing the sheets|wash sheets|strip the beds
 Putting away laundry|put away laundry|putting clothes away|put away clothes
 Scrubbing the shower|cleaning the shower|clean the shower|scrub the tub|cleaning the tub
@@ -881,7 +909,7 @@ Polishing the silver|polish silver|polishing furniture
 Shaking out the rugs|beating rugs|rugs
 Defrosting the freezer|defrost the freezer
 Cleaning the fish tank|fish tank|clean the aquarium
-Bathing the dog|wash the dog|dog bath|bathing the kids|bath time
+Bathing the dog|wash the dog|dog bath|bathing the kids|bath time|bathing
 Sewing on buttons|mending|mending clothes
 Chopping firewood|firewood|chopping wood|stacking wood
 Spring cleaning
@@ -889,4 +917,30 @@ Power washing|pressure washing|power wash the deck
 Cleaning the dryer vent|lint trap|emptying the lint trap
 Replacing smoke detector batteries|smoke detector batteries
 Shredding papers|filing papers|filing
+Bagging leaves
+Mulching
+Fertilizing the lawn
+Picking up sticks
+Salting the driveway|salting the sidewalk
+Feeding the chickens|collecting eggs
+Milking the cows
+Mucking stalls|cleaning the barn
+Cleaning the hamster cage|cleaning the cage
+Organizing the pantry
+Washing the walls
+Washing the curtains
+Vacuuming the stairs
+Flipping the mattress
+Vacuuming the couch|cleaning the couch
+Polishing the furniture
+Waxing the floor
+Cleaning the grout
+Emptying the vacuum
+Cleaning the trash cans
+Descaling the coffee maker|cleaning the coffee maker
+Sharpening knives
+Winterizing
+Hanging Christmas lights
+Taking down decorations
+Clipping coupons
 """, ['Name a household chore'], MIX)

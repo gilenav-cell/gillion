@@ -1444,7 +1444,7 @@ Diet Dr Pepper|dr pepper zero
 Sunkist|orange soda
 Mello Yello
 Cherry Coke
-Sierra Mist|starry
+Sierra Mist|starry|mist
 Diet Pepsi
 Crush|orange crush
 Mug Root Beer
@@ -1459,6 +1459,38 @@ Cream soda
 Fresca
 Squirt
 Big Red
+Diet Mountain Dew|diet dew
+Cherry Dr Pepper|dr pepper cherry
+Mexican Coke
+Caffeine Free Coke|caffeine free diet coke
+Sprite Cranberry
+Pepsi Blue
+Cherry 7UP
+San Pellegrino|sanpellegrino|limonata|aranciata
+Strawberry soda
+Pineapple soda
+Peach soda|peach fanta|peach nehi
+Welch's grape soda|welchs
+Mountain Dew Voltage|voltage
+Mountain Dew Live Wire|live wire|livewire
+Kickstart
+Pitch Black
+Dr Thunder
+Sam's Cola|sams cola|sams choice
+Big K
+Hires
+Sprecher
+Virgil's|virgils
+Fever-Tree|fever tree
+Orangina
+Mirinda
+Manzanita Sol
+Sidral Mundet|sidral
+Malta
+Ting
+Cactus Cooler
+Green River
+Polar
 Jarritos
 Cheerwine
 Surge
@@ -1486,7 +1518,7 @@ Poppi
 Moxie
 Ale-8-One|ale 8|ale 8 one
 Nehi
-Inca Kola
+Inca Kola|kola
 Irn-Bru|irn bru
 Ramune
 Bubble Up
@@ -1497,6 +1529,58 @@ NuGrape
 Tahitian Treat
 Bundaberg
 Seagram's|seagrams
+Kickapoo
+Coke Blak|coca-cola blak
+Sprite Remix
+Josta
+OK Soda
+Mist Twst
+Dr. Perky|dr perky
+Mountain Lightning
+Chek
+Vess
+Cott
+White Rock
+Double Cola
+Grapico
+Buffalo Rock
+Red Rock
+Blenheim
+Northern Neck Ginger Ale|northern neck
+Foxon Park
+Manhattan Special
+Cel-Ray|cel ray
+Henry Weinhard's|henry weinhards
+Abita Root Beer|abita
+Sioux City
+Culture Pop
+United Sodas
+Thums Up
+Limca
+Lilt
+Vimto
+Mezzo Mix
+Almdudler
+Club-Mate|club mate
+Rivella
+Kinnie
+Guarana Antarctica|guarana
+Penafiel
+Colombiana
+Postobon
+Materva
+Ironbeer
+Jupina
+Kola Champagne|champagne cola
+Chilsung Cider
+Melon soda
+L&P
+Stoney
+Sparletta
+Appletiser
+Julmust
+Tarhun
+Baikal
 """, ['Name a soda'], FOOD)
 simple('vacity', """
 Richmond

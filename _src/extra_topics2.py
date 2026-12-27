@@ -1997,9 +1997,9 @@ Indoor grill|george foreman grill|electric grill|foreman grill|george foreman
 Coffee grinder|grinder
 Electric skillet|electric frying pan
 Sandwich maker|sandwich press
-Hot plate|induction burner|burner
+Hot plate|induction burner|burner|plate
 Grill|gas grill|bbq grill
-Instant Pot|pressure cooker
+Instant Pot|pressure cooker|instant
 Toaster oven
 Food processor
 Kettle|electric kettle
@@ -2009,11 +2009,49 @@ Garbage disposal|disposal
 Juicer
 Griddle
 Hand mixer
-Espresso machine
+Espresso machine|espresso
 Deep fryer
 Bread maker
 Panini press
 Can opener
+Cooktop
+Convection oven
+Mini fridge
+Chest freezer|deep freezer|deep freeze
+Nespresso
+Vitamix
+NutriBullet|magic bullet
+Ninja|ninja foodi
+Water filter|brita|water purifier
+Induction cooktop|induction
+Electric wok
+Multi-cooker|multicooker
+Meat grinder
+Spice grinder
+Kitchen scale|food scale
+Knife sharpener|electric knife sharpener
+Electric corkscrew|wine opener
+Milkshake maker|milkshake machine
+Slushie machine|slushy machine|slush machine
+Cotton candy machine
+Turkey fryer
+Warming tray|buffet server
+Food chopper|mini chopper|chopper
+Citrus juicer
+Beverage fridge|drink fridge
+Countertop oven
+Broiler
+Pizzelle maker|pizzelle iron
+Omelet maker
+Hot pot|electric hot pot
+Raclette grill
+Soft serve machine
+Baby food maker
+Mug warmer
+Electric composter|lomi|food recycler
+Salad Shooter
+Countertop dishwasher
+Smart display|echo show
 Ice maker
 Range hood|vent hood|hood
 Wine fridge
@@ -2024,7 +2062,7 @@ Trash compactor
 Water dispenser|water cooler
 SodaStream|soda maker
 Egg cooker
-Electric knife|carving knife
+Electric knife|carving knife|knife
 Meat slicer|deli slicer
 Vacuum sealer|foodsaver
 Sous vide|immersion circulator
@@ -2032,7 +2070,7 @@ Milk frother|frother
 Ice cream maker
 Pizza oven|ooni
 Pasta maker
-Warming drawer|food warmer|chafing dish
+Warming drawer|food warmer|chafing dish|drawer
 Smoker|pellet grill|traeger
 Fondue pot|fondue
 Quesadilla maker
@@ -2054,6 +2092,21 @@ Percolator
 Cold brew maker
 Thermomix
 Immersion blender
+S'mores maker|smores maker
+Dough proofer|proofing box
+Noodle maker
+Soy milk maker
+Nut milk maker
+Cocktail machine|bartesian
+Coffee roaster
+Sausage stuffer
+Electric jar opener|jar opener
+Plate warmer
+Heat lamp
+Microwave drawer
+Instant hot water dispenser
+Salamander
+Veg-O-Matic
 """, ['Name a kitchen appliance'], MIX)
 simple('bird', """
 Eagle|bald eagle

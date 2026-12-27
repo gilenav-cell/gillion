@@ -470,7 +470,7 @@ Tee|tee box|tee off
 Putt|putting
 Green
 Fairway
-Bunker|sand trap
+Bunker|sand trap|sand
 Rough
 Mulligan
 Caddie|caddy
@@ -492,6 +492,58 @@ Shank
 Links
 Dogleg
 Scramble
+Tee time
+Swing
+Backswing
+Grip
+Stance
+Golf ball|ball
+Golf bag|bag
+Glove
+Round
+Scorecard
+Pro shop
+Lob wedge
+9 iron|nine iron
+Ball marker|marker
+Tee shot
+Chip-in|chip in
+Up and down
+Penalty stroke|penalty
+Playing through|play through
+Shotgun start
+Three-putt|3 putt|three putt
+Par 3
+Par 5
+Green in regulation|gir
+Under par
+Over par
+The cut|make the cut|missed cut
+Leaderboard
+Playoff
+Green jacket|jacket
+Ryder Cup
+Alternate shot|foursomes
+Sandbagger
+Hacker|duffer
+Skull|blade|thin shot
+Pull
+Push
+Whiff
+Sweet spot
+Shaft
+Carry
+Breakfast ball
+Foot wedge
+Beer cart|cart girl
+Cart path
+Rangefinder
+Pin high
+Dance floor
+Island green
+Amen Corner
+Closest to the pin
+Long drive
 Best ball
 Stroke
 Scratch|scratch golfer
@@ -504,7 +556,7 @@ Lay up
 Backspin
 Yips
 Snowman
-Out of bounds|ob
+Out of bounds|ob|bounds
 Skins
 Match play
 Stroke play
@@ -527,6 +579,47 @@ Stimp
 Bump and run
 Flop shot|flop
 Punch shot|punch
+Gap wedge
+Chipper
+Divot tool
+Sandy
+Greenie
+Barkie
+Fried egg
+Plugged lie|buried lie
+Unplayable lie|unplayable
+Preferred lies|winter rules|lift clean and place
+Honors
+Ready golf
+Waggle
+Lag putt
+Stableford
+Four-ball|fourball
+Nassau
+Wolf
+Bingo bango bongo
+Press
+Dormie
+All square
+Slope rating|slope
+Course rating
+Banana ball
+Snap hook|duck hook
+Chili dip
+Hosel
+Bounce
+Texas wedge
+Stinger
+Knockdown
+Flyer
+Inside the leather
+Frog hair
+False front
+Pot bunker
+Waste area
+Casual water
+Ground under repair
+Forced carry
 Break
 Lie
 Loft

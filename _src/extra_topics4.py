@@ -1521,7 +1521,7 @@ Pencil sharpener|sharpener
 Stapler
 Tape
 Colored pencils
-Index cards|flash cards|notecards
+Index cards|flash cards|notecards|cards
 Protractor
 Compass
 Lunchbox|lunch box
@@ -1532,9 +1532,48 @@ Tissues|kleenex|box of tissues
 Headphones|earbuds
 Construction paper
 Graphing calculator|ti 84|ti-84|scientific calculator
-Sticky notes|post-its|post it notes
+Sticky notes|post-its|post it notes|sticky
 Paper clips
 Planner|agenda
+Spiral notebook
+Charger|laptop charger
+Poster board
+Tri-fold board|science fair board|trifold
+Sketchbook|sketch pad
+Notepad|legal pad
+Staples
+Binder clips
+Masking tape
+Duct tape
+Bookmark
+Workbook
+Sticky tabs|page flags|tabs
+Calendar
+Thermos
+Uniform|school uniform
+Nap mat|rest mat
+Recorder
+Safety goggles|goggles
+Whiteboard|dry erase board
+Dry erase eraser|whiteboard eraser
+Yardstick|meter stick
+Atlas
+Student ID|id card|lanyard
+Hall pass
+Permission slip
+Homework folder|take-home folder
+Band-Aids|bandaids
+Mask|face mask
+Apple for the teacher|apple
+Glitter
+Pipe cleaners
+Popsicle sticks
+Cardstock
+Printer paper|copy paper
+Locker shelf
+Locker mirror|locker decorations|locker magnets
+Stencils
+Kindle
 Textbook
 Laptop|chromebook
 Hole punch
@@ -1556,7 +1595,7 @@ Flash drive|usb drive|thumb drive
 Watercolors|paint|paints|paintbrush
 Chalk
 Push pins|thumbtacks|tacks
-Rubber bands
+Rubber bands|bands
 Sheet protectors|page protectors
 Pencil grips|pencil grip
 Dictionary|thesaurus
@@ -1574,6 +1613,28 @@ Book bag tag|name tag
 Abacus
 Slide rule
 Inkwell|fountain pen|quill
+Glue gun
+Yarn
+Oil pastels
+Tracing paper
+Staple remover
+Brads|paper fasteners
+Rubber cement
+Zipper pouch
+Lab coat
+Lab notebook
+Periodic table
+Set square|triangle ruler
+T-square
+French curve
+Sheet music
+Stylus
+Mouse pad
+Blotter
+Slate
+Hornbook
+Satchel
+Book strap
 """, ['Name a school supply'], MIX)
 simple('island', """
 Hawaii|big island
@@ -2246,6 +2307,41 @@ Ice storm
 Frost
 Humidity|humid
 Polar vortex
+Partly cloudy|partly sunny
+Breezy|breeze
+Gusty|gusts|wind gusts
+Muggy
+Dry
+Mild
+Cool
+Frigid
+Scorching|sweltering|scorcher
+Stormy
+Slush
+Snow squall
+Mudslide|landslide
+Avalanche
+Haboob
+Windstorm
+Sprinkles|sprinkling
+Acid rain
+Cold snap|cold spell
+Arctic blast|deep freeze
+Dew point
+Sea breeze
+Category 5|cat 5
+Northern lights|aurora|aurora borealis
+Pollen|high pollen
+Gloomy|dreary|gray
+Raining cats and dogs|cats and dogs
+Tornado warning|tornado watch
+Heat advisory
+Dog days|dog days of summer
+Marine layer|june gloom
+Alberta clipper
+Blowing snow
+Sun dog|sundog
+Virga
 Cold front|warm front|front
 Heat index
 Wintry mix
@@ -2253,7 +2349,7 @@ Lake-effect snow|lake effect
 Wildfire smoke|smoke
 Gale|gale force winds
 El Niño|el nino|la nina
-Indian summer
+Indian summer|summer
 Funnel cloud
 Storm surge
 Whiteout
@@ -2286,6 +2382,39 @@ Freezing fog
 Trade winds
 Jet stream
 High pressure|low pressure|pressure system
+Stationary front
+Occluded front
+Inversion
+Lake breeze
+Mistral
+Sirocco
+Foehn
+Bora
+Harmattan
+Williwaw
+Zephyr
+Doldrums
+Westerlies
+Panhandle hook
+Tropical wave
+Wall cloud
+Shelf cloud
+Mammatus
+Fogbow
+St. Elmo's fire|st elmos fire
+Ball lightning
+Gustnado
+Landspout
+Macroburst
+Wind shear
+Ground blizzard
+Snow devil
+Diamond dust
+Rime ice
+Ice fog
+Sea smoke|steam fog
+Mizzle
+Scotch mist
 """, ['Name a type of weather'], SCI)
 simple('carmodel', """
 Camry|toyota camry

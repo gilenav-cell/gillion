@@ -84,6 +84,36 @@ Capers
 Tomato
 Red onion|sliced onion
 Avocado
+Cinnamon sugar
+Cinnamon crunch
+Bacon scallion cream cheese|bacon cream cheese
+Maple cream cheese|maple walnut cream cheese
+Cinnamon cream cheese|cinnamon raisin cream cheese
+Pumpkin cream cheese
+Almond butter
+Sprouts
+Dill
+Hot sauce
+Mayo
+Mustard
+Chicken salad
+Roast beef
+Salami
+Pork roll|taylor ham
+Steak, egg and cheese|steak egg and cheese
+BLT
+Bagel chips
+Scooped
+Toasted
+Everything seasoning
+Olive oil
+Guacamole
+Tomato basil
+Parmesan
+Potato
+Chocolate
+Honey wheat|honey grain
+Nine grain|9 grain|ancient grain
 Bacon
 Rainbow|rainbow bagel
 Honey walnut cream cheese|honey walnut|walnut raisin cream cheese
@@ -121,6 +151,29 @@ Apple cinnamon
 Banana nut
 Pumpkin|pumpkin spice
 Oat bran|oat
+St. Louis style|st louis
+Kippered salmon
+Pickled herring|herring
+Chopped liver
+Baked salmon salad
+Gravlax
+Caviar
+Ricotta
+Goat cheese
+Brie
+Muenster
+Provolone
+Labneh
+Tahini
+Arugula
+Pickled onions
+Apple butter
+Egg everything
+Black Russian
+Cragel
+Jerusalem bagel
+Water bagel
+Stuffed bagel|bagel bombs
 """, ['Name a kind of bagel or something you put on one'], FOOD)
 simple('bay', """
 Chesapeake Bay|chesapeake|the chesapeake

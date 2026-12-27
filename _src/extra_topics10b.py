@@ -529,7 +529,7 @@ Viareggio
 Vernazza|monterosso|riomaggiore|manarola
 """, ['Name a city or town in Italy'], MIX)
 simple('dwelling', """
-House
+House|home
 Apartment|flat
 Condo|condominium
 Townhouse|townhome|row house|rowhouse
@@ -560,6 +560,29 @@ Beach house
 Yurt
 Shack|shanty
 Chalet
+Guest house
+Plantation
+High-rise
+Prison|jail
+Parents' basement|moms basement|parents house|moms house
+Vacation home|second home|timeshare
+Airbnb
+Modular home|prefab
+Military base|base housing
+Group home
+Halfway house
+Orphanage
+Projects|public housing|housing project
+Tenement
+Pool house
+Carriage house
+Garage apartment
+Car
+Cruise ship|ship
+Kibbutz
+Commune
+Compound
+Homestead
 Lake house
 Nursing home|assisted living|retirement home
 Hotel|motel
@@ -596,6 +619,38 @@ Barndominium
 Shipping container home|container home
 Shotgun house
 Hogan
+Space station
+Submarine
+Rectory|parsonage
+Earthship
+Geodesic dome|dome home
+Hobbit hole|underground house|earth house
+Stilt house
+Roundhouse
+Sod house|soddy
+Dugout
+Lean-to
+Chickee
+Narrowboat|canal boat
+Bothy
+Croft
+Dacha
+Riad
+Casita
+Finca
+Palazzo
+Maisonette
+Bedsit
+Terraced house|terrace house
+Semi-detached
+Council house|council flat
+Mews
+Pied-a-terre|pied à terre
+Railroad apartment
+Walk-up
+Flophouse
+Squat
+Ashram
 """, ['Name a kind of home or place people live in'], MIX)
 simple('transport', """
 Car

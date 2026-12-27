@@ -245,7 +245,7 @@ The Terminator|terminator|t 800|t800
 Optimus Prime|optimus
 Bumblebee
 Baymax
-Rosie the Robot|rosie|rosey
+Rosie the Robot|rosie|rosey|robot
 Bender
 HAL 9000|hal
 The Iron Giant|iron giant
@@ -270,6 +270,59 @@ K-2SO|k2so|k2
 Sonny
 Chappie
 Roz|rozzum
+Agent Smith
+Doraemon
+BMO
+Daleks|dalek
+Cybermen|cyberman
+The Borg|borg
+Inspector Gadget
+Stepford Wives|stepford wife
+Janet
+Wheatley
+Tron
+Rock 'Em Sock 'Em Robots|rock em sock em robots|rock em sock em
+Battle droids|battle droid|b1 battle droid
+Gundam
+Android 18|android 17
+Butter Robot|ricks butter robot
+F.R.I.D.A.Y.|friday
+Dum-E
+Sentinels|sentinel
+Brainiac
+Grimlock
+Jazz
+Ironhide
+Shockwave
+Unicron
+Metal Sonic
+Proto Man|protoman
+Bastion
+Kryten
+ED-209|ed 209
+VIKI
+Maria (Metropolis)|maschinenmensch
+Rodney Copperbottom|rodney
+Sox
+Dot Matrix
+Weebo
+Omnidroid
+Mr. Handy|codsworth
+Liberty Prime
+L3-37
+IG-88
+BD-1
+D-O
+B2EMO
+R5-D4
+Gonk droid|gonk
+Murderbot
+Maeve
+Max Headroom
+Gigantor
+Mazinger Z
+Hymie
+Lore
 Robby the Robot|robby
 Gort
 Mechagodzilla
@@ -308,6 +361,46 @@ M-O|mo
 WOPR|joshua
 Deep Thought
 Andrew (Bicentennial Man)|andrew|bicentennial man
+B.E.N.
+Bigweld
+Red Tornado
+Amazo
+Tik-Tok
+T-X
+Rachael
+Pris
+Joi
+Master Control Program|mcp
+CLU
+GERTY
+CASE
+R. Daneel Olivaw|daneel olivaw
+Huey, Dewey and Louie (Silent Running)
+V.I.N.CENT
+Maximilian
+D.A.R.Y.L.
+Number Six
+KARR
+Conky 2000|conky
+HK-47
+EDI
+SHODAN
+2B
+Zenyatta
+BT-7274
+Monokuma
+Hedonismbot
+NEPTR
+Gigolo Joe
+Alphie
+Galvatron
+Arcee
+Wheeljack
+Ultra Magnus
+Devastator
+Leader-1
+Cy-Kill
+Huyang
 """, ['Name a famous fictional robot, android or talking computer'], POP)
 simple('bbad', """
 Walter White|walt|walter|heisenberg
@@ -372,13 +465,13 @@ simple('sushi', """
 California roll|california
 Spicy tuna roll|spicy tuna
 Edamame
-Miso soup|miso
+Miso soup|miso|soup
 Sashimi
 Tempura|shrimp tempura|tempura roll|shrimp tempura roll
 Ramen
 Teriyaki|chicken teriyaki|teriyaki chicken
 Gyoza|dumplings|potstickers
-Nigiri
+Nigiri|sushi
 Salmon roll|salmon
 Tuna roll|tuna|maguro|tekka maki
 Philadelphia roll|philly roll
@@ -401,6 +494,36 @@ Volcano roll
 Spider roll
 Crunchy roll|crunch roll
 Katsu|chicken katsu|tonkatsu
+Rice|white rice|steamed rice
+Soy sauce
+Spicy salmon roll
+Vegetable roll|veggie roll
+Sweet potato roll
+Dynamite roll
+Godzilla roll
+Las Vegas roll|vegas roll
+Yum yum sauce|white sauce
+Eel sauce
+Spicy mayo
+Clear soup|onion soup
+Ginger salad|house salad|salad
+Shishito peppers|shishitos
+Tuna tataki|tataki|beef tataki
+Tempura ice cream|fried ice cream
+Green tea ice cream|matcha ice cream
+Sake bomb
+Tonkotsu ramen
+Wagyu|kobe beef
+Teppanyaki
+Hot pot|nabe
+Albacore|white tuna
+Sweet shrimp|amaebi
+Salmon skin roll
+Tuna tartare
+Yellowtail jalapeno|hamachi jalapeno
+Ponzu
+Squid salad
+Ramune
 Bento box|bento
 Hand roll|temaki
 Green tea|matcha
@@ -439,6 +562,37 @@ Okonomiyaki
 Futomaki
 Inari|inari sushi
 Omakase
+Beef teriyaki
+Salmon teriyaki
+Sunomono
+Dorayaki
+Taiyaki
+Shochu
+Japanese whisky|japanese whiskey|highball
+Miso ramen
+Shoyu ramen
+Tempura udon
+Nabeyaki udon
+Unadon|unagi don
+Omurice
+Korokke|croquette
+Chawanmushi
+Oshinko
+Natto
+Negihama
+Gunkan
+Anago
+Kanpachi|amberjack
+Escolar
+Surf clam|hokkigai
+Quail egg
+Tsukune
+Robata|robatayaki
+Yakiniku
+Oden
+Zaru soba
+Tsukemen
+Kaiseki
 """, ['Name something on the menu at a sushi or Japanese restaurant'], FOOD)
 simple('cookout', """
 Hamburger|burger|burgers|cheeseburger|hamburgers
@@ -769,7 +923,7 @@ Llapingachos
 """, ['Name a potato dish or a way potatoes are served'], FOOD)
 simple('southern', """
 Fried chicken
-Biscuits and gravy|biscuits|biscuit|sausage gravy
+Biscuits and gravy|biscuits|biscuit|sausage gravy|gravy
 Grits|shrimp and grits|cheese grits
 Collard greens|collards|greens
 Cornbread
@@ -785,7 +939,7 @@ Fried okra|okra
 Hush puppies|hushpuppies
 Chicken and waffles
 Black-eyed peas|black eyed peas|hoppin john
-Banana pudding
+Banana pudding|pudding
 Fried catfish|catfish
 Chicken fried steak|country fried steak
 Sweet potato pie
@@ -797,8 +951,37 @@ Po' boy|po boy|poboy
 Crawfish|crawfish boil|crawfish etouffee|etouffee
 Candied yams|yams|sweet potato casserole
 Coleslaw
-Potato salad
+Potato salad|salad
 Deviled eggs
+Turnip greens|mustard greens
+Cabbage|fried cabbage
+Rice and gravy
+Smothered chicken
+Chicken livers|fried chicken livers|gizzards|chicken gizzards
+Fried shrimp
+Fried fish|fish fry
+Salmon croquettes|salmon patties|salmon cakes
+Liver and onions
+Creamed corn
+Fried corn
+Squash casserole
+Fried apples
+Boudin
+Pig feet|pigs feet|pickled pigs feet
+Turkey necks
+Turkey wings|smoked turkey wings|smoked turkey legs
+Bread pudding
+Coconut cake
+Caramel cake
+7UP cake|7 up cake
+Fried pies|fried pie
+Fried bologna sandwich|fried bologna
+Tomato sandwich
+Chicken salad
+Pot roast
+Lemonade
+Frog legs
+Fried gator|gator tail|alligator
 Baked beans
 Green beans
 Fried pickles
@@ -835,6 +1018,35 @@ Hoecakes|johnnycakes
 Ambrosia
 Spoonbread
 Peanut soup
+Kool-Aid pickles|koolickles
+Peanuts in Coke
+Tomato aspic
+Pear salad
+Lemon icebox pie
+Blackberry cobbler
+Bananas Foster
+Divinity
+Lane cake
+Sweet potato biscuits
+Angel biscuits
+Cathead biscuits
+Hot water cornbread
+Tomato gravy
+Red-eye gravy|redeye gravy
+Chocolate gravy
+Chow-chow|chow chow
+Pickled okra
+Shrimp Creole
+Deviled crab
+Soft-shell crab
+Oyster stew
+Catfish stew
+Fatback
+Hog maws
+Souse|hog head cheese
+Perloo|chicken bog|purloo
+Benne wafers
+Livermush
 """, ['Name a Southern or soul food dish'], FOOD)
 simple('delimeat', """
 Salami|genoa salami|hard salami

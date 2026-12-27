@@ -145,6 +145,48 @@ Vanguard
 Merrill Lynch|merrill
 Robinhood
 HSBC
+Apple Pay
+Google Pay|google wallet
+Apple Card
+Credit union
+Coinbase
+Rocket Mortgage|quicken loans
+Sallie Mae
+Federal Reserve|the fed
+Greenlight
+Credit One
+Diners Club
+Samsung Pay
+Wise|transferwise
+Revolut
+Acorns
+Betterment
+Wealthfront
+Raymond James
+Ameriprise
+Smith Barney
+Countrywide
+Signature Bank
+FTX
+BBVA
+Frost Bank
+First National Bank|first national
+United Bank
+Fulton Bank
+Fannie Mae
+Freddie Mac
+World Bank
+Lloyds
+NatWest
+ING
+Bank Leumi|leumi
+Bank Hapoalim|hapoalim
+Netspend
+Green Dot
+Varo
+Remitly
+Xoom
+Alipay
 Barclays
 Santander
 KeyBank|key bank
@@ -184,6 +226,69 @@ BNY Mellon|bank of new york
 State Street
 Northern Trust
 Zions
+First Union
+NationsBank
+Signet Bank|signet
+Crestar
+Central Fidelity
+First Virginia
+Chevy Chase Bank
+C&F Bank
+Village Bank
+Burke & Herbert|burke and herbert
+Sandy Spring Bank|sandy spring
+IndyMac
+Paine Webber
+Dean Witter
+Salomon Brothers
+Drexel Burnham Lambert|drexel
+Stifel
+JCB
+UnionPay
+Comenity
+First Premier
+Navient
+Nelnet
+Sezzle
+Skrill
+Payoneer
+M-Pesa
+Paytm
+Monzo
+N26
+Brex
+East West Bank
+Cathay Bank
+Banco Popular
+Flagstar
+Synovus
+Hancock Whitney
+Arvest
+UMB
+Old National
+Wintrust
+Umpqua
+First Hawaiian Bank
+Bank of Hawaii
+Standard Chartered
+BNP Paribas
+Societe Generale
+Rabobank
+UniCredit
+Itau
+Bradesco
+Banorte
+Banamex|citibanamex
+ICBC
+Bank of China
+Mizuho
+Nomura
+Macquarie
+ANZ
+Commonwealth Bank
+Westpac
+CIBC
+Desjardins
 """, ['Name a bank, credit card company or payment app'], MIX)
 simple('electronics', """
 Apple
@@ -873,7 +978,7 @@ Physical therapist|pt|physical therapy
 Neurologist
 Oncologist|cancer doctor
 Radiologist
-Anesthesiologist
+Anesthesiologist|anesthetist
 Podiatrist|foot doctor
 Urologist
 Orthopedist|orthopedic surgeon|orthopedic|orthopaedic surgeon
@@ -889,6 +994,40 @@ Endocrinologist
 Neurosurgeon|brain surgeon
 Internist|internal medicine
 Pulmonologist|lung doctor
+Nurse|rn|registered nurse
+Paramedic|emt
+Dental hygienist|hygienist
+Massage therapist
+Phlebotomist
+Respiratory therapist
+Radiology tech|x-ray tech|x ray tech|x-ray technician
+Ultrasound tech|sonographer
+Pediatric surgeon
+Transplant surgeon
+General surgeon
+Hand surgeon
+Spine surgeon
+Geneticist|genetic counselor
+Social worker
+Doula
+Lactation consultant
+Nurse anesthetist|crna
+Medical assistant
+CNA|nursing assistant|nurse aide
+Home health aide
+Hospice nurse|palliative care doctor|palliative care
+Critical care doctor|intensivist|icu doctor
+Optician
+Pediatric dentist
+Marriage counselor|couples therapist
+Child psychologist
+Athletic trainer
+Witch doctor
+PhD|doctor of philosophy
+Medicine man|shaman
+Herbalist
+Homeopath
+Hypnotherapist
 Rheumatologist
 Nephrologist|kidney doctor
 Heart surgeon|cardiothoracic surgeon|cardiac surgeon
@@ -925,6 +1064,35 @@ Acupuncturist
 Naturopath
 Epidemiologist
 Toxicologist
+Bariatric surgeon
+Thoracic surgeon
+Hepatologist
+Radiation oncologist
+Forensic pathologist
+Perinatologist|maternal fetal medicine|high risk ob
+Andrologist
+Psychoanalyst
+Neuropsychologist
+Addiction specialist|addictionologist
+Wound care specialist|wound care
+Prosthodontist
+Retina specialist
+Otologist
+Laryngologist
+Rhinologist
+Pediatric cardiologist
+Electrophysiologist
+Interventional radiologist
+Nuclear medicine doctor|nuclear medicine
+Flight surgeon
+Reflexologist
+Kinesiologist
+Exercise physiologist
+Orthotist|prosthetist
+Perfusionist
+Dosimetrist
+Embryologist
+Virologist
 """, ['Name a kind of doctor or other health care specialist'], SCI)
 simple('reptile', """
 Snake
@@ -1175,6 +1343,46 @@ Big ones
 Smackers|smackeroos
 K
 Wad
+Hundo|hunnid|hunnids
+Mil|milli|mill
+Knot
+Peanuts
+Gouda
+Feta
+Mozzarella
+Broccoli
+Spinach
+Gravy
+Biscuits
+Dosh
+Wonga
+Gelt
+Jack
+Bundle
+Mint
+Check|a check|cheque
+Ends
+Chicken
+Washingtons
+Lincolns
+Grants
+Jeffersons
+Booty
+Swag
+Capital
+Cold hard cash|hard cash
+Mad money
+Fin
+Deuce
+Two bits
+Plata
+Lana
+Feria
+Folding money|folding stuff
+Long green
+Presidents
+Big faces
+Papes
 C-note|c note
 Chips
 Pesos
@@ -1213,6 +1421,23 @@ Wampum
 Loonie|toonie
 Payola
 Blue faces|blue hundreds
+Lolly
+Brass
+Readies
+Pony
+Score
+Ton
+Bob
+Mazuma
+Boodle
+Rhino
+Do-re-mi|dough-re-mi|do re mi
+Pin money
+Walking-around money|walking around money
+Lucci
+Guala
+Clevelands
+Scrip
 """, ['Name a slang word for money'], MIX)
 simple('punct', """
 Period|dot|full stop

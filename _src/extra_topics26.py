@@ -663,7 +663,7 @@ Bubblicious
 Winterfresh
 Bazooka|bazooka joe
 Dubble Bubble|double bubble
-Big League Chew
+Big League Chew|chew
 Eclipse
 Wrigley's Spearmint|wrigleys|spearmint|wrigleys spearmint
 Bubble Tape
@@ -674,6 +674,17 @@ Certs
 Breath Savers
 Andes|andes mints
 Peppermint Patties|york|york peppermint patty
+Gumballs|gumball|gumball machine
+Blow Pops|blow pop|charms blow pop
+Carefree
+Bubble Jug
+Brach's|brachs
+After Eight
+Butter mints|buttermints|dinner mints
+Binaca
+Trident Vibes
+Freshen Up|freshen-up
+Cinn-A-Burst|cinnaburst
 Junior Mints
 Starlight mints|peppermints|starlight
 Freedent
@@ -710,6 +721,31 @@ Extra Refreshers|refreshers
 Trident Layers
 Project 7
 Mastic|mastic gum
+Chewels
+Bubble Beeper
+Ouch! gum|ouch
+Tidal Wave
+Aspergum
+Jolt Gum
+Run Gum
+Neuro Gum|neuro
+Military Energy Gum
+Quench gum
+Malabar
+Stimorol
+Lotte
+Lakerol
+Frisk
+Wilhelmina peppermints|wilhelmina
+Fox's Glacier Mints|glacier mints|foxs glacier mints
+Trebor|extra strong mints
+Softmints
+Murray Mints
+Kendal Mint Cake
+Myntz
+VerMints
+Hint Mint
+Newman's Own mints|newmans own
 """, ['Name a brand of gum or mints'], MIX)
 simple('carpart', """
 Engine|motor
