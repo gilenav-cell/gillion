@@ -70,3 +70,5 @@ comicstrip
 sneaker
 appetizer
 rideship
+tennis
+comedian

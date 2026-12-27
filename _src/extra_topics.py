@@ -1975,6 +1975,7 @@ Fantasia;1940
 The Fox and the Hound|fox and the hound;1981
 The Sword in the Stone|sword in the stone;1963
 The Rescuers|rescuers;1977
+Winnie the Pooh (the 1977 Many Adventures film and the 2011 film)|winnie the pooh|the many adventures of winnie the pooh|many adventures of winnie the pooh|pooh;1977,2011
 Oliver & Company|oliver and company;1988
 Moana 2;2024
 Zootopia 2;2025
@@ -1989,12 +1990,22 @@ Chicken Little;2005
 The Great Mouse Detective|great mouse detective;1986
 The Black Cauldron|black cauldron;1985
 Ralph Breaks the Internet;2018
-Strange World;2022"""
-dis = [(l.split(';')[0], int(l.split(';')[1])) for l in DIS.split('\n')]
+Strange World;2022
+The Rescuers Down Under|rescuers down under;1990
+Fantasia 2000;1999,2000
+Dinosaur;2000
+Home on the Range;2004
+The Adventures of Ichabod and Mr. Toad|ichabod and mr toad|adventures of ichabod and mr toad|ichabod and mr. toad|ichabod|mr toad|mr. toad|ichabod and mister toad;1949
+Fun and Fancy Free;1947
+Melody Time;1948
+Make Mine Music;1946
+Saludos Amigos;1942,1943
+The Three Caballeros|three caballeros|3 caballeros;1944,1945"""
+dis = [(l.split(';')[0], [int(y) for y in l.split(';')[1].split(',')]) for l in DIS.split('\n')]   # a film can carry two years (premiere abroad, then US release)
 add_ds('disney', [(n.split('|')[0], n.split('|')[1:]) for n, _ in dis])
 rare('Name a Walt Disney Animation movie (Pixar does not count)', POP, 'disney', 'disney', range(len(dis)))
 for t in [1945, 1965, 1985, 2005]:
-    closest(f'Name a Walt Disney Animation movie released closest to {t}', POP, 'k-disney', 'disney', t, str(t), {i: [y] for i, (_, y) in enumerate(dis)}, fmt_yr, 'abs', 20)
+    closest(f'Name a Walt Disney Animation movie released closest to {t}', POP, 'k-disney', 'disney', t, str(t), {i: ys for i, (_, ys) in enumerate(dis)}, fmt_yr, 'abs', 20)
 SWF = """The Empire Strikes Back|empire strikes back|empire|episode 5|episode v;1980
 A New Hope|star wars|episode 4|episode iv;1977
 Return of the Jedi|episode 6|episode vi;1983
