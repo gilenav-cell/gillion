@@ -156,6 +156,9 @@ _FRESH = {
     (0, 1): fam('Name a lake that covers closest to'), (1, 1): fam('Name a retired athlete who played closest to'), (2, 1): fam('Name a wild animal with closest to'),
     (3, 1): fam('Name something that sounds, hums, flickers or broadcasts'), (4, 1): fam('Name a video game that has sold closest to'), (5, 1): fam('Name a city founded closest to'),
     (6, 1): fam('Name a currency (or its country) where one US dollar buys'), (7, 1): fam('Name a person, job or way of putting out words'),
+    (0, 2): fam('Name a desert that covers closest to'), (1, 2): fam('Name a retired boxer who finished with'), (2, 2): fam('Name a tower, monument or famous staircase'),
+    (3, 2): fam('Name a part of the human body that is closest to'), (4, 2): fam('Name a LEGO set with closest to'), (5, 2): fam('Name a company, store, brand or product that is gone now'),
+    (6, 2): fam('Name a famous diamond, gem or ring'), (7, 2): fam('Name a vehicle that gets closest to'),
 }
 _BASE = [list(l) for l in CLOSE_LANES]
 for _li, _lane in enumerate(_BASE):
@@ -227,6 +230,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'deserts': 'Deserts', 'boxwins': 'Boxing', 'stairs': 'Landmarks', 'bodylen': 'The Body', 'legopieces': 'LEGO', 'brandlife': 'Brands', 'carats': 'Jewels', 'mpg': 'Cars'})
 CAT_OVERRIDE.update({'lakearea': 'Lakes', 'careerlen': 'Sports', 'wildcount': 'Wildlife', 'hertz': 'Science', 'gamesales': 'Video Games', 'cityfounded': 'Cities', 'fxrate': 'Money', 'wpm': 'Words'})
 CAT_OVERRIDE.update({'latitude': 'Places', 'nbapoints': 'Sports', 'discovery': 'Discoveries', 'littersize': 'Nature', 'teeth': 'Nature', 'boxoffice': 'Movies', 'eralen': 'History', 'buildtime': 'Landmarks', 'rpm': 'Science', 'sleephours': 'Nature'})
 CAT_OVERRIDE.update({'collegeyear': 'Colleges', 'tvyear': 'TV', 'species': 'Nature', 'visitors': 'Travel', 'solardiam': 'Space', 'watts': 'Science', 'tracklen': 'Racing'})
