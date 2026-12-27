@@ -162,10 +162,13 @@
       var key = mode + lane + ':' + block + ':' + turn;
       if (permCache[key]) return permCache[key];
       var k = blocks(mode)[block].size, p = [], i, t;
+      // Rounds added in the middle of a day must not re-mix the rounds people have already played that day: data.grew says how many
+      // rows the block had when that day began; those keep that day's shuffle and the rows added since follow in their own order.
+      var g = data.grew && data.grew[mode] && data.grew[mode][block + ':' + turn], k0 = (g > 0 && g < k) ? g : k;
       for (i = 0; i < k; i++) p.push(i);
       if (turn > 0) {
         var r = rng(hash('gillion|' + mode + '|' + lane + '|' + block + '|' + turn));
-        for (i = k - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); t = p[i]; p[i] = p[j]; p[j] = t; }
+        for (i = k0 - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); t = p[i]; p[i] = p[j]; p[j] = t; }
       }
       return (permCache[key] = p);
     }

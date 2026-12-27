@@ -2235,6 +2235,7 @@ exec(open('extra_topics37.py').read())
 exec(open('extra_topics40.py').read())
 exec(open('extra_topics41.py').read())
 exec(open('extra_topics42.py').read())
+exec(open('extra_topics43.py').read())
 exec(open('extra_topics5.py').read())
 # ── Daily Challenge: one set of 8 Rare + 8 Closest questions per day, the same for everyone. A day's set is either brand-new
 # questions written for it (DAILY_FRESH) or one question from each lane of the bank. Sets for today and tomorrow are frozen in
@@ -2315,6 +2316,7 @@ out['daily'] = DAILY
 if SIZES: out['sizes'] = SIZES
 if ENCORE: out['encore'] = ENCORE
 if BORN: out['born'] = BORN
+if globals().get('GREW'): out['grew'] = GREW
 print('blocks (rounds per block):', BLOCKS, file=sys.stderr)
 js = 'window.GILLION_DATA = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
 open(sys.argv[1] if len(sys.argv) > 1 else 'data.js', 'w').write(js)

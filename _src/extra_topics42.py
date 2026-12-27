@@ -120,35 +120,25 @@ Montreal Canadiens|canadiens|habs;24
 Boston Celtics|celtics;18
 Los Angeles Lakers|lakers;17
 Toronto Maple Leafs|maple leafs|leafs;13
-St. Louis Cardinals|st louis cardinals|saint louis cardinals;11
+St. Louis Cardinals|st louis cardinals|saint louis cardinals|cardinals;11
 Detroit Red Wings|red wings;11
 Boston Red Sox|red sox;9
 Athletics (Oakland / Philadelphia A's)|athletics|oakland athletics|oakland as|a's;9
 Los Angeles Dodgers|dodgers;9
-San Francisco Giants|sf giants;8
+San Francisco Giants|sf giants|giants;8
 Golden State Warriors|warriors;7
-New England Patriots|patriots|pats;6
-Pittsburgh Steelers|steelers;6
 Chicago Bulls|bulls;6
 Boston Bruins|bruins;6
 Chicago Blackhawks|blackhawks;6
-San Francisco 49ers|49ers|niners;5
-Dallas Cowboys|cowboys;5
 San Antonio Spurs|spurs;5
 Cincinnati Reds|reds;5
 Pittsburgh Pirates|pirates;5
 Edmonton Oilers|oilers;5
 Pittsburgh Penguins|penguins|pens;5
-Kansas City Chiefs|chiefs;4
-New York Giants (NFL)|new york giants|ny giants;4
-Green Bay Packers|packers;4
 Detroit Tigers|tigers;4
 Atlanta Braves|braves;4
 New York Rangers|ny rangers;4
 New York Islanders|islanders;4
-Denver Broncos|broncos;3
-Las Vegas Raiders|raiders|oakland raiders;3
-Washington Commanders|commanders|redskins|washington football team;3
 Philadelphia 76ers|76ers|sixers;3
 Detroit Pistons|pistons;3
 Miami Heat|heat;3
@@ -159,12 +149,6 @@ Chicago White Sox|white sox;3
 New Jersey Devils|devils;3
 Tampa Bay Lightning|lightning;3
 Colorado Avalanche|avalanche|avs;3
-Philadelphia Eagles|eagles;2
-Los Angeles Rams|rams;2
-Baltimore Ravens|ravens;2
-Miami Dolphins|dolphins;2
-Indianapolis Colts|colts;2
-Tampa Bay Buccaneers|buccaneers|bucs;2
 New York Knicks|knicks;2
 Houston Rockets|rockets;2
 Milwaukee Bucks|bucks;2
@@ -178,11 +162,7 @@ Toronto Blue Jays|blue jays|jays;2
 Cleveland Guardians|guardians|cleveland indians|indians;2
 Los Angeles Kings (NHL)|los angeles kings|la kings;2
 Philadelphia Flyers|flyers;2
-Florida Panthers|florida panthers;2
-Seattle Seahawks|seahawks;1
-New Orleans Saints|saints;1
-Chicago Bears|bears;1
-New York Jets|ny jets|new york jets;1
+Florida Panthers|florida panthers|panthers;2
 Cleveland Cavaliers|cavaliers|cavs;1
 Dallas Mavericks|mavericks|mavs;1
 Toronto Raptors|raptors;1
@@ -202,18 +182,6 @@ Anaheim Ducks|ducks;1
 Carolina Hurricanes|hurricanes|canes;1
 Dallas Stars|stars;1
 Calgary Flames|flames;1
-Buffalo Bills|bills;0
-Minnesota Vikings|vikings;0
-Cincinnati Bengals|bengals;0
-Detroit Lions|lions;0
-Cleveland Browns|browns;0
-Houston Texans|texans;0
-Jacksonville Jaguars|jaguars|jags;0
-Carolina Panthers|carolina panthers;0
-Atlanta Falcons|falcons;0
-Tennessee Titans|titans;0
-Los Angeles Chargers|chargers;0
-Arizona Cardinals|arizona cardinals;0
 Phoenix Suns|suns;0
 Utah Jazz|jazz;0
 Brooklyn Nets|nets;0
@@ -234,22 +202,19 @@ Buffalo Sabres|sabres;0
 San Jose Sharks|sharks;0
 Minnesota Wild|wild;0
 Nashville Predators|predators|preds;0
-Winnipeg Jets|winnipeg jets;0
+Winnipeg Jets|winnipeg jets|jets;0
 Ottawa Senators (the modern team)|ottawa senators|senators;0
 Columbus Blue Jackets|blue jackets;0
 Seattle Kraken|kraken;0
-Giants (New York has 4 Super Bowls, San Francisco has 8 World Series)|giants;4,8
-Cardinals (St. Louis has 11 World Series, Arizona has no Super Bowls)|cardinals;11,0
 Rangers (New York has 4 Stanley Cups, Texas has 1 World Series)|rangers;4,1
 Kings (Los Angeles has 2 Stanley Cups, Sacramento has 1 NBA title)|kings;2,1
-Panthers (Florida has 2 Stanley Cups, Carolina has no Super Bowls)|panthers;2,0
-Jets (New York has 1 Super Bowl, Winnipeg has no Stanley Cups)|jets;1,0
-""", SP, ['A general word (name one specific team)|team|a team|nfl|nba|mlb|nhl|football team|baseball team',
+""", SP, ['A general word (name one specific team)|team|a team|nba|mlb|nhl|baseball team|basketball team|hockey team',
+          'An NFL team (the NFL has its own Super Bowl question)|nfl|football team|patriots|pats|new england patriots|steelers|pittsburgh steelers|49ers|niners|san francisco 49ers|cowboys|dallas cowboys|chiefs|kansas city chiefs|packers|green bay packers|broncos|denver broncos|raiders|commanders|washington commanders|redskins|eagles|philadelphia eagles|rams|ravens|baltimore ravens|dolphins|miami dolphins|colts|buccaneers|bucs|seahawks|saints|bears|chicago bears|bills|buffalo bills|vikings|bengals|lions|detroit lions|browns|texans|jaguars|jags|falcons|titans|chargers|new york giants|ny giants|new york jets|ny jets|arizona cardinals|carolina panthers',
           'A city with more than one team (name the team)|dallas|new york|boston|chicago|los angeles|la|philadelphia|philly|washington|washington dc|dc|detroit|miami|denver|houston|atlanta|pittsburgh|cleveland|minnesota|seattle|tampa bay|tampa|arizona|phoenix|baltimore|st louis|kansas city|colorado|carolina|florida|texas|buffalo|new orleans|las vegas|vegas|toronto|san francisco|cincinnati|milwaukee|oakland|new jersey|charlotte|indiana',
           'A college or soccer team (this one sticks to the NFL, NBA, MLB and NHL)|alabama|notre dame|uconn|duke|virginia tech|hokies|uva|real madrid|manchester united|barcelona|liverpool|arsenal|inter miami|dc united|richmond kickers'])
 def _fmt_tmt(v): return 'no championships' if v == 0 else ('1 championship' if v == 1 else f'{int(v)} championships')
 for _t in (1, 3, 6, 11, 18):
-    closest(f'Name a team from the NFL, NBA, MLB or NHL that had won closest to {_t} championship{"" if _t == 1 else "s"} by the end of 2025 (Super Bowls only for the NFL)',
+    closest(f'Name a team from the NBA, MLB or NHL that had won closest to {_t} championship{"" if _t == 1 else "s"} by the end of 2025',
             SP, 'k-teamtitles', 'teamtitles', _t, f'{_t} championship{"" if _t == 1 else "s"}', TMT, _fmt_tmt, 'abs', 8)
 
 CAR = _nl('caryear', """

@@ -179,9 +179,12 @@ _NEWC = [
  [fam('Name a city or town that sits closest to'), fam('Name a famous coach or manager who has won closest to'), fam('Name a major sporting event, championship or tournament'),
   fam('Name a gem, metal, mineral or other material'), fam('Name a famous album released closest to'), fam('Name a US national park that covers closest to'),
   fam('Name a musical that opened on Broadway closest to'), fam('Name a language with closest to')],
- [fam('Name a famous bridge or tunnel'), fam('Name a team from the NFL, NBA, MLB or NHL'), fam('Name a car or truck model'),
+ [fam('Name a famous bridge or tunnel'), fam('Name a team from the NBA, MLB or NHL'), fam('Name a car or truck model'),
   fam('Name a bird, bat, bug, plane'), fam('Name a famous song that runs closest to'), fam('Name a famous painting, sculpture, photograph'),
   fam('Name a US city or town whose ZIP code'), fam('Name a tree, flower, crop or other plant')],
+ [fam('Name a famous waterfall that drops'), fam('Name a stadium, arena, racetrack or theater'), fam('Name a newspaper, magazine, or TV or radio network'),
+  fam('Name a dinosaur that grew'), fam('Name one of the original 151'), fam('Name a movie series with closest to'),
+  fam('Name a movie, show, game or book set in the future'), fam('Name something with a pressure closest to')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -213,6 +216,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'mediayear': 'Media', 'pokedex': 'Pokémon', 'filmcount': 'Movies', 'setyear': 'Sci-Fi', 'psi': 'Science', 'stadiumcap': 'Sports', 'dinolen': 'Dinosaurs'})
 CAT_OVERRIDE.update({'caryear': 'Cars', 'songlen': 'Music', 'paintyear': 'Art', 'zipcode': 'ZIP Codes', 'bridgelen': 'Bridges & Tunnels', 'plantheight': 'Nature', 'wingspan': 'Science'})
 CAT_OVERRIDE.update({'albumyear': 'Music', 'broadwayyear': 'Stage & Screen', 'speakers': 'Languages', 'parkarea': 'National Parks', 'eventfirst': 'What Year', 'mohs': 'Science'})
 CAT_OVERRIDE.update({'duo': 'Famous Pairs', 'gamechar': 'Video Games', 'swiftsong': 'Music'})
@@ -285,6 +289,9 @@ SIZES = {'r': [len(RARE_LANES[0])], 'c': [len(CLOSE_LANES[0])]}   # everything w
 # BORN[mode][b] = the day (0 = 26 Dec) block b is first played. Default: block b on day b. A block added later must be
 # given a day after the one it goes live on, or it would replace the set people are already playing that day.
 BORN = {}
+# Rounds added during a day: 'block:turn' -> how many rows that block had when the day began (turn = days since 26 Dec for block 0).
+# Add a line here on every day that gets new rounds, BEFORE the first build of that day, or that day's earlier rounds get re-mixed.
+GREW = {'c': {'0:1': 25}}   # 27 Dec started with 25 Closest rounds
 for _m in 'rc':
     _n = len(LANES[_m][0])
     assert len(LANES[_m]) == 8 and all(len(l) == _n for l in LANES[_m]), [len(l) for l in LANES[_m]]
