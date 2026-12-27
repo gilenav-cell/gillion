@@ -848,3 +848,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics79.py + one `_NEWR` row: hpstuff, icecreambrand, milrank, rnbsinger, actionmovie, cookmethod, phoneapp, roadtrip (80-125 answers each).
 - Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 46 800/800.
 - Bank: Rare 46, Closest 50. Four Rare rounds to go (47-50). Used from the build-121 idea list so far: uniform job, cuisine, bad habit, gym brand, karaoke song, Marvel villain, Cruise/Denzel movie, bathroom, action movie, R&B singer, phone app, cooking method, military rank, Harry Potter things, ice cream brand, road trip.
+
+## Build 124 (28 Dec, ~4:05am ET) — Rare round 47
+- extra_topics80.py + one `_NEWR` row: adultcartoon, burgertop, famouscanadian, bookgenre, eightiesmovie, sportspos, petpeeve, campgear (60-130 answers each).
+- Caught before deploy: a scratch line ("... is wrong") left inside a list; grep data.js for "is wrong" now part of the check. Do not leave notes inside list text.
+- Bank: Rare 47, Closest 50. Three Rare rounds to go (48-50). Used from the build-121 idea list: see build 123, plus 80s movie, adult cartoon, burger topping, famous Canadian, book genre, sports position, pet peeve, camping gear.
