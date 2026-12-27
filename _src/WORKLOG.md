@@ -369,3 +369,25 @@ movies with a number in the title, car rental/ride/delivery companies, household
 fabrics, TV dramas, college towns/universities, world capitals of states? (statecap exists), famous paintings, newspapers.
 Closest: Oscars won by a movie, celebrity number-one hits, stadium capacities, restaurant chain store counts, state border counts,
 animal heart rates, company founding years (tech exists), famous novels by year, US city founding years.
+
+## Build 60 (26 Dec, 23:48 UTC): the Gillion mark goes home
+Gil: "Make it so that you can click on gillion to go back to the home page at anytime".
+- `#gohome` (`.homemark`, inside `.homebar`, first child of `main.wrap`): a small wordmark shown on play, results, scores and daily. It sits in the top margin (absolute, z-index 7, above the countdown and welcome-back overlays), so the play screen lost no room. The big wordmark on the lobby and home screens is clickable too.
+- `goHome()` → mid-round it opens `#leave` (z-index 8: "Leave this round?" / KEEP PLAYING / Leave to the home screen); anywhere else it goes straight home. While the sheet is open the next question is held back (`nextQuestion` checks `$('leave').hidden`).
+- A round in progress is now kept per round in `localStorage['gillion.left']` (`{roundKey: snapshot}`, written by `stash()`, pruned to today, dropped in `finish()`). `startRound()` restores from it (`restore(g)`, the body of the old `tryResume`) when the stored questions match the round. So a round that was left (by the mark, or by closing the page for more than 3 minutes) carries on instead of dealing the same 8 questions again. The home screen's `#played` line says "This round is in progress, N of 8 answered. START picks it back up."
+- Daily legs need nothing new: `CH` already holds the locked answers and the open question's deadline; the card shows RESUME.
+- `test_home.py` covers all of it (11 scenarios, 4 phone sizes). test_daily, test_room, smoke r7 and c3 pass.
+
+## Build 61 (27 Dec, 00:02 UTC): deepening pass 7, +1,392 answers on 22 lists
+sea 45→139, xmasmovie 55→143, nyc 60→162, currency 66→105, street 66→173, reptile 66→138, pasta 69→102, royal 51→108, nick 50→109, social 35→85, desert 33→85, organ 28→57, greek 36→103, norse 19→56, thanksgiving 30→74, appleprod 30→85, gas 59→104, talkhost 63→159, toy90 64→152, landform 49→120, seas 46→94, scotus 55→114. All lists together: 46,159.
+New tools (all in `_src/`):
+- `deepen2.py spec.py`: like deepen.py but also handles one-line string lists and reports missing lists instead of stopping.
+- `alias_fix.py fixes.py`: `FIX = {ds: {display: ['+alias', '-alias', '!']}}` adds or removes aliases on an existing line, `'!'` drops the line.
+- `regress.js before.js after.js ds…`: every old answer, alias and single word must still land on the same answer; prints what changed. Run it after EVERY deepening pass: new entries quietly break unique-word matches ("stewart", "king", "watch", "sand").
+- `newwords.js before.js ds…`: each word of every new answer typed alone; prints the ones that land on a different answer ("minton" → Vinson).
+- `probe.js file.json`: `{ds: "word, word"}` → what each typed word is accepted as, with [NEW] / [was X].
+- `freeze_check.js before.js`: day 0 and day 1 Daily sets identical (20/20) and every round slot of days 0 to 2 holds the same question (1560/1560).
+Lessons from this pass:
+- The LAST lines of a Rare list score 100, so weak-fit answers must never sit at the tail (dropped generic pies from thanksgiving, features from appleprod, a Moon "sea").
+- Single-letter or generic-word keys are magnets: "K Street" caught every "x street", "Road to Hana" caught "road", "Avenue Q" caught "avenue", "New Dorp" caught "new york" at 100 points, "Lava field" caught "field", "Dongle" caught "google", "Perses"/"Nereus" caught "perseus", "Hermod" caught "hermes", "Snotra" caught "surtur", "Lumaconi" caught "lo mein", "Tortelli" caught "tortilla". All removed or renamed.
+- First-name aliases ("michael", "larry", "harry", "gordon") are magnets for other first names; use surname aliases instead.
