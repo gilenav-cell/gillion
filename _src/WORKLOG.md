@@ -702,3 +702,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Left alone: Rare "US state nickname (like the Sunshine State)" (the example explains the format and is worth the 10-point minimum). The other three exscan hits are false matches.
 - RULE for new Closest subjects: no example that is near the shown (second) target. Run `node exscan.js` before every deploy. If the shuffle button is ever built, examples must be chosen per number.
 - Daily 20/20, lock unchanged, failures 0, smoke on all 11 changed rounds = 800/800.
+
+## Build 100 (27 Dec, ~3:05pm ET) — Closest round 31
+- extra_topics57.py + one `_NEWC` row: seaarea (shown 150,000 sq mi), rebounds (12,000), nobelpeace (1990, abs 30), volcano (1900, abs 60), disneyorder (number 30, abs 20), derby (1975, abs 25), capletters (12, abs 5), numberones (10).
+- DROPPED: US states by area. The old state list already asks that as a hidden alternate (so it holds population, electoral votes, area and letters in the name).
+- Closest 31 rounds, 248 subjects. Daily 20/20, failures 0, exscan clean, smoke c 31 = 800/800.
+- From memory: Billboard number-one counts (through 2025, may be off by one for current artists), sea areas (rounded), NBA rebounds.
+- NEXT: Closest round 32. Unused ideas: directors by films directed, receivers by yards, F1 titles, tennis weeks at No. 1, speed limits, tree ages, animal lengths.
