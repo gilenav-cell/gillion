@@ -553,3 +553,40 @@ Not yet used (ideas): TV premiere year, college founding year, national park fou
 - Checks: engine failures 0; smoke c 27 / c 26 / c 1 / r 5 all 800/800; Daily identical 20/20; today's Closest and all Rare slots unchanged (0 SLOT CHANGED); missing old lines 0; all lists total 60,510.
 - Dropped before building (need dated, moving figures): snlhosts, hot100, careerlen. hot100 would need "by the end of 2025" and a recheck; Taylor Swift and Drake both moved in 2026.
 - Bank: 43 Rare, 27 Closest. 16 Closest rounds to go to match Rare.
+
+## 27 Dec, 10:15–10:55am ET — Gil's feedback and three builds (86, 87, 88)
+Gil's feedback (family): everyone plays the same questions together when they pick a round; they like picking Rare/Closest and a round after each round;
+they are worn out by the same subject coming back with a different number (presidents by number, atomic numbers). His decisions:
+- "I'd rather do it right and have more unique questions": a subject is asked ONCE with ONE number. No reuse with new numbers.
+- Target: 50 Rare + 50 Closest rounds, 8 categories each, all unique. "Don't stop until you get to 50" (replaces the 11pm stop).
+- LATER (do not build yet): a SHUFFLE button for someone who has finished all 50: same subjects and categories, different numbers, start over.
+- New rule from Gil: when he asks a question, answer it BEFORE doing any other work.
+What I found (dupes.js): 47 Closest subjects were asked twice a day (rows 6-11 "encore" rows re-ask rows 0-5 with a new number), 54 of the
+day-1 Closest questions were word-for-word repeats of day 0, and every Closest subject came back daily with a new number. Honest unique count: 21 Closest rounds, not 27.
+
+### Build 86 (10:39am) — ROUNDS LOCKED
+- extra_topics5.py: LOCK = 1; GREW = {'c': {'0:1': 25}, 'r': {'0:1': 43}} and it stays that way for good (never add a day, never remove/reorder a row).
+- engine.js round(): day is clamped to data.lock, so every day from 27 Dec on deals the 27 Dec rounds; new rows go on the end in order.
+  The number a subject shows is index 1 of its slot list (turn 1). For a new subject that is the SECOND target written.
+- index.html: kday() = key day (locked), DAY still drives the Daily. keyFor/isToday/room messages use kday(); "Today's totals" count only rounds whose
+  finish time is today (onToday(ts)); yesterday's "next round" announcements are ignored; S.round is kept across days.
+- Tests: lockcheck.js (later days identical: 280 rounds, 0 different), locktest.py (score under a round still there +1/+3/+40 days), test_day.py rewritten for the lock.
+- test_engine2.js: round id check follows the lock.
+
+### Build 87 (10:48am) — all-time Daily leaderboard
+- Under the World leaderboard: name, cumulative total, days played, average at the right; ranked by total; grouped by name (case and spaces ignored), Gil's call.
+- Each phone keeps its history in localStorage 'gillion.alltime' {h: {day: [points, name, ts]}, s} and publishes it retained at gillion/v1/alltime/<id>.
+  Days 0 and 1 (before histories existed) are also read straight from gillion/v1/daily/0|1 (AT_RAW); a phone copies its own old record into its history.
+  Test days (GILLION_DAY set) use 'gillion.alltime.test' and gillion/v1/alltime-test/ so no test data reaches the real board.
+- test_alltime.py (4 phones, 4 days). test_daily.py: two date-dependent assertions fixed (they assumed "today" was 26 Dec).
+
+### Build 88 (10:55am) — tap the round number to type a round
+- #round-num is tappable; it swaps to #round-type (same size, accent underline, number pad). Enter/blur jumps; past the end lands on the last round.
+- test_jump.py. Note: test_ui.py was already failing before today (stale), not maintained.
+
+### NEXT (in this order)
+1. Replace the 48 repeat slots (rows 6-11) with brand-new subjects via _FRESH[(lane, r)] in extra_topics5.py, and retire pres + elem entirely
+   (their main slots in lanes 5 and 3 too). pres repeat = _FRESH[(5, 0)], elem repeat = _FRESH[(3, 0)]. Track with `node lockcheck.js` ("asked twice" must reach 0).
+2. Then Closest rounds 28-50 (append rows), then Rare 44-50.
+3. Old-lane themes for rows 0-11: 0 geography/places, 1 sports, 2 what year, 3 science and nature, 4 pop culture and games, 5 dates and milestones,
+   6 money, words and everyday numbers, 7 mixed bag.
