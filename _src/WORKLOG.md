@@ -418,3 +418,10 @@ Files: deepen_10.py, deepen_10b.py, fix_10a.py, fix_10b.py, fix_10c.py.
 - Generic words that used to hit a high answer now land on a low one: "robot" → Rosie the Robot (10), "sushi" → Nigiri (15), "home" → House (10).
 - disney NOT done: adding The Three Caballeros (1945) and the other package films would change the bullseye of the existing Closest question "closest to 1945" (Bambi 100 → about 85) while the family is mid-competition. Do it when nobody is playing, and say so in the notes.
 Pass 11 candidates (thinnest open lists not touched today, 74 to 84 answers each): hairstyle, drinkbrand, pastry, beach, soup, superpower, gymex, yoga, streaming, gem, martial, townbiz, indian, shoe, lunchbox, transport, tvchannel, carmodel, tvchef, magazine, cookie, hat, mexfood, coffee, tea, plus babygear, agency, greys. /tmp/done_today.txt holds every list already deepened today (rebuild it from the build 61 to 64 sections above if /tmp is gone).
+
+## Build 65 (27 Dec, about 01:07 UTC): deepening pass 11, +608 answers on 10 lists
+hairstyle 74→148, drinkbrand 74→142, pastry 74→136, beach 74→118, soup 75→138, superpower 75→109, gymex 76→145, yoga 76→140, streaming 77→149, gem 77→135. All lists together: 50,154.
+Files: deepen_11.py, fix_11a.py, fix_11b.py.
+- beach and superpower are merged-idea lists: only new ideas became lines; same-idea wording should be added as aliases (not done yet for superpower: flight, telepathy, regeneration, heat vision, pyrokinesis, magnetism, phasing, invulnerability, elasticity, cloning; run them through alias_if_unknown.js).
+- Magnets removed: Hime cut ("haircut" → 75), Waterzooi ("water" → 90), Y raise ("raise"), Victory+ ("history"), MHz Choice ("music" → 90), Rdio ("radio"), Soup of the day ("soup"), "twisted chair" alias ("twist" → 90).
+- Still open from the pass 11 plan (not started): martial, townbiz, indian, shoe, lunchbox, transport, tvchannel, carmodel, tvchef, magazine, cookie, hat, mexfood, coffee, tea, babygear, agency, greys. Their full contents were printed at the start of pass 11 (townbiz is a merged-idea list).
