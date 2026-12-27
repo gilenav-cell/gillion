@@ -788,3 +788,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - A `;` inside a decoy message also breaks the build (not only inside names).
 - CLOSEST NOW EQUALS RARE: 43 and 43. Seven more of each to reach 50/50.
 - Ideas left (by year): British PMs, Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, women's Wimbledon, Olympic 100m champions, heavyweight champs, Tour de France, aircraft first flights. Non-year: chess piece values, karat/octane, Yahtzee scores, poker chip colors, state Scrabble scores (computed), movie Oscar nominations.
+
+## Build 114 (27 Dec, ~10:00pm ET) — Closest round 44
+- extra_topics70.py + one `_NEWC` row: tvfinale (shown 2015, abs 14), rostersize (25 athletes, ratio 3), rideyear (2000, abs 25), stscrabble (15 points, abs 10, computed from tile values), retiredyear (2016, abs 16), grandprize ($250,000, ratio 4), wimbledonw (1985, abs 16, 1968-2025), worldsfair (1965, abs 30).
+- exscan caught "the whole roster" in the question matching "NHL roster" (92 pts) BEFORE deploy; reworded.
+- Dropped: British PMs (overlaps world leaders), bed sizes (already in the house-measurement list).
+- Ideas left: Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years (soft), comic first-issue numbers (niche), golfer PGA Tour wins, QB Super Bowl wins, movie Oscar nominations, Army officer rank ladder, solfege/rainbow tiny lists.
+- Bank: Rare 43, Closest 44 (352 subjects). NEXT: Rare rounds 44-50 are also owed; consider alternating.
