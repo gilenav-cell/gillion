@@ -1637,16 +1637,58 @@ Frank and Ernest
 Shoe
 Curtis
 Big Nate
-Stone Soup
+Stone Soup|soup
 Rhymes with Orange
 Opus
 Li'l Abner|lil abner
 Pogo
 Krazy Kat
+Ripley's Believe It or Not!|ripleys believe it or not|believe it or not|ripleys
+Love Is...|love is
+Buck Rogers
+Terry and the Pirates
+Steve Canyon
+Mandrake the Magician|mandrake
+Alley Oop
+Mutt and Jeff
+Bringing Up Father|jiggs and maggie|maggie and jiggs
+Little Nemo in Slumberland|little nemo
+The Yellow Kid|yellow kid|hogan's alley
+Buster Brown
+Joe Palooka|palooka
+Hazel
+Sad Sack
+Zippy the Pinhead|zippy
+Outland
+Kudzu
+Tank McNamara
+Gil Thorp
+Frazz
+Monty|robotman
+Adam@Home|adam at home|adam
+Tundra
+The Argyle Sweater|argyle sweater
+Pooch Cafe|pooch café
+Liberty Meadows
+Red and Rover
+Heart of the City
+Agnes
+Candorville
+Prickly City
+Pluggers
+One Big Happy
+Fred Basset
+Maxine
+Brewster Rockit: Space Guy!|brewster rockit
+Overboard
+Grand Avenue
+Breaking Cat News
+Mafalda
+Modesty Blaise|blaise
 Flash Gordon
 Brenda Starr
-Gasoline Alley
-The Katzenjammer Kids|katzenjammer kids
+Gasoline Alley|alley
+The Katzenjammer Kids|katzenjammer kids|kids
 Mark Trail
 Rex Morgan, M.D.|rex morgan
 Judge Parker
@@ -1684,6 +1726,82 @@ xkcd
 The Oatmeal|oatmeal
 Cyanide & Happiness|cyanide and happiness
 Sarah's Scribbles|sarahs scribbles
+Smokey Stover
+Moon Mullins
+Winnie Winkle
+Dondi
+Kerry Drake
+Rip Kirby
+Mary Perkins, On Stage|mary perkins on stage|on stage
+The Heart of Juliet Jones|heart of juliet jones|juliet jones
+Miss Peach
+Short Ribs|ribs
+Eek & Meek|eek and meek
+Priscilla's Pop|priscillas pop
+Freckles and His Friends|freckles
+Out Our Way
+Our Boarding House|major hoople
+Captain Easy|wash tubbs
+The Little King|little king
+Tiger
+Redeye
+Motley's Crew|motleys crew
+John Darling
+Herb and Jamaal
+Wee Pals
+Kevin and Kell
+Safe Havens
+On the Fastrack
+Nest Heads
+The Middletons|middletons
+Big Top
+Cleats
+Soup to Nutz
+Edge City
+Between Friends
+Buckles
+Citizen Dog
+Belvedere
+Howard Huge
+Mister Boffo|mr boffo
+The Piranha Club|piranha club
+Crock
+Ballard Street
+Real Life Adventures
+Reality Check
+Rubes
+Strange Brew|brew
+Loose Parts
+Free Range
+Moderately Confused
+Six Chix
+Brevity
+WuMo
+Off the Mark
+In the Bleachers
+The Fusco Brothers|fusco brothers
+Bound and Gagged
+Pardon My Planet
+Reply All
+Thatababy
+Dog Eat Doug
+Scary Gary
+The Duplex|duplex
+The Buckets|buckets
+Working It Out
+Tom the Dancing Bug
+The K Chronicles|k chronicles
+Ernie Pook's Comeek|ernie pooks comeek
+Dykes to Watch Out For
+Sylvia
+Mama's Boyz|mamas boyz
+Where I'm Coming From|where im coming from
+The Perishers|perishers
+They'll Do It Every Time|theyll do it every time
+Grin and Bear It
+The Dinette Set|dinette set
+Animal Crackers
+Dark Side of the Horse
 """, ['Name a newspaper comic strip'], POP)
 simple('toddlertv', """
 Bluey
@@ -2356,6 +2474,80 @@ Babolat
 Prince
 Altra
 Topo|topo athletic
+Yeezy
+Keds
+Lacoste
+Fred Perry
+Quiksilver|quicksilver
+Billabong
+Rip Curl|ripcurl
+Hurley
+Volcom
+Burton
+O'Neill|oneill
+Roxy
+Airwalk
+Supra
+Helly Hansen
+Spyder
+Rossignol
+Mountain Hardwear
+Black Diamond
+La Sportiva|sportiva
+Cotopaxi
+Smartwool
+Danner
+prAna|prana
+Kuhl|kühl
+Nobull|no bull
+Rogue|rogue fitness
+TYR
+Arena
+Pearl Izumi
+Rapha
+Louisville Slugger
+Marucci
+DeMarini
+Franklin|franklin sports
+FootJoy|foot joy
+Ping
+Cobra|cobra golf
+TravisMathew|travis mathew
+Peter Millar
+Tracksmith
+Big Baller Brand|bbb|baller
+Ewing Athletics|ewing
+Hummel
+Joma
+Slazenger
+Dunlop
+Canterbury
+'47 Brand|47 brand|47
+Shock Doctor
+Schutt
+Title Boxing|title
+Cleto Reyes
+PF Flyers
+Tretorn
+Superga
+Gola
+Karhu
+Inov-8|inov8
+Oboz
+Scarpa
+Lowa
+Vasque
+Hi-Tec|hi tec
+Peak
+361 Degrees|361
+Xtep
+Zella
+All in Motion
+C9|c9 champion
+Danskin
+Capezio
+Body Glove
+2XU
 Allbirds
 Vuori
 Rhone
@@ -2376,7 +2568,7 @@ Warrior
 STX
 Mitre
 Lotto
-Le Coq Sportif
+Le Coq Sportif|sportif
 Onitsuka Tiger
 Li-Ning|li ning
 Anta
@@ -2398,6 +2590,87 @@ Affliction
 Majestic
 Fanatics
 Mitchell & Ness|mitchell and ness
+Admiral
+Macron
+Castore
+Errea|erreà
+Uhlsport
+Kelme
+Sergio Tacchini|tacchini
+Tecnifibre
+Volkl|völkl
+Atomic
+K2
+Nordica
+Descente
+Obermeyer
+RVCA
+Emerica
+Lakai
+DVS
+Vision Street Wear|vision
+Newton|newton running
+Outdoor Research
+Icebreaker
+Janji
+Oiselle
+Zoot
+Dolfin
+Roka
+Orca
+Castelli
+Giro
+Sidi
+Xenith
+McDavid
+Maverik
+Brine
+Cascade
+Gilbert
+Mikasa
+Molten
+Tachikara
+Gray-Nicolls|gray nicolls
+Kookaburra
+Srixon
+G/Fore|g fore|gfore
+Malbon
+Johnnie-O|johnnie o
+Bolle|bollé
+Ringside
+Fairtex
+Twins Special|twins
+Bad Boy
+RDX
+Sanabul
+Shoyoroll
+Tatami|tatami fightwear
+Fuji|fuji sports
+Cliff Keen
+Rudis
+Born Primitive|born
+Alphalete
+YoungLA|young la
+NVGTN
+Ryderwear
+Ten Thousand
+Public Rec
+Beyond Yoga
+Carbon38
+Girlfriend Collective
+Lorna Jane
+Bandier
+Onzie
+Athletic Works
+Jolyn
+Pro-Keds|pro keds
+Etonic
+Starbury
+Way of Wade
+Rigorer
+Augusta Sportswear|augusta
+Badger|badger sport
+Holloway
 New Era
 """, ['Name a sportswear or athletic shoe brand'], SP)
 simple('hotel', """

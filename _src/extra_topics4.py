@@ -4563,7 +4563,7 @@ Schumann
 Gershwin
 Copland
 Bernstein|leonard bernstein
-Andrew Lloyd Webber|lloyd webber
+Andrew Lloyd Webber|lloyd webber|webber
 Danny Elfman|elfman
 Alan Menken|menken
 Ennio Morricone|morricone
@@ -4589,6 +4589,132 @@ Bartók|bartok
 Britten
 Vaughan Williams
 Purcell
+Carl Orff|orff|carl
+Tomaso Albinoni|albinoni
+Luigi Boccherini|boccherini
+Christoph Willibald Gluck|gluck
+Carl Maria von Weber|von weber|weber
+Franz Lehar|lehar|lehár
+Engelbert Humperdinck|humperdinck
+Max Bruch|bruch
+Cesar Franck|franck|césar franck
+Leo Delibes|delibes
+Jules Massenet|massenet
+Ottorino Respighi|respighi
+Pietro Mascagni|mascagni
+Ruggero Leoncavallo|leoncavallo
+Manuel de Falla|de falla|falla
+Isaac Albeniz|albeniz|albéniz
+Joaquin Rodrigo|rodrigo|joaquin
+Heitor Villa-Lobos|villa-lobos|villa lobos
+Astor Piazzolla|piazzolla
+Leos Janacek|janacek|janáček
+Carl Nielsen|nielsen
+Alexander Scriabin|scriabin
+Aram Khachaturian|khachaturian
+Mikhail Glinka|glinka
+Paul Dukas|dukas
+Francis Poulenc|poulenc
+Olivier Messiaen|messiaen
+Paul Hindemith|hindemith
+Alban Berg
+Anton Webern|webern
+Kurt Weill|weill
+William Byrd
+Thomas Tallis|tallis
+Palestrina|giovanni palestrina
+Jean-Baptiste Lully|lully
+Jean-Philippe Rameau|rameau
+Francois Couperin|couperin
+Dieterich Buxtehude|buxtehude
+C.P.E. Bach|cpe bach|carl philipp emanuel bach
+Muzio Clementi|clementi
+Carl Czerny|czerny
+Fanny Mendelssohn|fanny hensel
+Amy Beach|beach
+Stephen Foster
+George M. Cohan|cohan
+Jerome Kern|kern
+Harold Arlen|arlen
+Hoagy Carmichael|carmichael
+Frederick Loewe|loewe|lerner and loewe
+Burt Bacharach|bacharach
+Marvin Hamlisch|hamlisch
+John Kander|kander|kander and ebb
+Jule Styne|styne
+Frank Loesser|loesser
+Meredith Willson
+Stephen Schwartz
+Claude-Michel Schonberg|schonberg|claude-michel schönberg
+Arthur Sullivan (Gilbert and Sullivan)|gilbert and sullivan|arthur sullivan|sullivan
+John Barry|barry
+Elmer Bernstein
+Maurice Jarre|jarre
+Nino Rota|rota
+Max Steiner|steiner
+Erich Wolfgang Korngold|korngold
+Alfred Newman
+Thomas Newman
+Alexandre Desplat|desplat
+Hildur Gudnadottir|hildur guðnadóttir|hildur
+Trent Reznor|reznor|trent reznor and atticus ross
+Jonny Greenwood|greenwood
+Rachel Portman|portman
+Carter Burwell|burwell
+James Newton Howard
+John Powell|powell
+Ramin Djawadi|djawadi
+Mark Mothersbaugh|mothersbaugh
+Vangelis
+Giorgio Moroder|moroder|giorgio
+Lalo Schifrin|schifrin
+Bill Conti|conti
+Michael Kamen|kamen
+Marc Shaiman|shaiman
+Justin Hurwitz|hurwitz
+Nicholas Britell|britell
+Terence Blanchard|blanchard
+Quincy Jones
+Vince Guaraldi|guaraldi
+Max Richter
+Ludovico Einaudi|einaudi
+Eric Whitacre|whitacre
+John Adams
+John Rutter|rutter
+Gorecki|henryk gorecki|górecki
+Krzysztof Penderecki|penderecki
+Gyorgy Ligeti|ligeti|györgy ligeti
+Karlheinz Stockhausen|stockhausen
+Pierre Boulez|boulez
+Tan Dun
+William Grant Still
+Nadia Boulanger|boulanger
+W.C. Handy|wc handy
+Billy Strayhorn|strayhorn
+Antonio Carlos Jobim|jobim
+Ryuichi Sakamoto|sakamoto
+Yann Tiersen|tiersen
+Johann Johannsson|jóhann jóhannsson|johannsson
+Patrick Doyle
+Clint Mansell|mansell
+Angelo Badalamenti|badalamenti
+John Carpenter
+Sherman Brothers|richard sherman|robert sherman|the sherman brothers|sherman
+Robert Lopez|kristen anderson-lopez|the lopezes|bobby lopez
+Pasek and Paul|benj pasek|justin paul
+Jason Robert Brown
+Jeanine Tesori|tesori
+Jonathan Larson|larson
+Jerry Herman|herman
+Charles Strouse|strouse
+Jerry Bock
+Percy Grainger|grainger
+Frederick Delius|delius
+William Walton
+Leroy Anderson
+Edgard Varese|varese|varèse
+Alberto Ginastera|ginastera
+Chevalier de Saint-Georges|joseph bologne|chevalier|saint-georges
 Monteverdi
 Telemann
 Scarlatti
@@ -4609,10 +4735,10 @@ Salieri
 Cole Porter
 Duke Ellington
 Richard Rodgers|rodgers and hammerstein
-Stephen Sondheim|sondheim
+Stephen Sondheim|sondheim|stephen
 John Cage
 Steve Reich
-Arvo Pärt|arvo part
+Arvo Pärt|arvo part|part
 Samuel Barber
 Charles Ives
 Howard Shore
@@ -4621,8 +4747,8 @@ Alan Silvestri
 Jerry Goldsmith
 Henry Mancini|mancini
 Bernard Herrmann
-Randy Newman
-Ludwig Göransson|ludwig goransson
+Randy Newman|newman
+Ludwig Göransson|ludwig goransson|goransson
 Michael Giacchino|giacchino
 Koji Kondo
 Nobuo Uematsu
@@ -4630,6 +4756,64 @@ Joe Hisaishi|hisaishi
 Hildegard von Bingen|hildegard
 Clara Schumann
 Florence Price
+Josquin des Prez|josquin
+Guillaume de Machaut|machaut
+Heinrich Schutz|schutz|schütz
+John Field
+Johann Nepomuk Hummel|hummel
+Leopold Mozart
+Michael Haydn
+Francisco Tarrega|tarrega|tárrega
+Enrique Granados|granados
+Franz von Suppe|suppe|von suppé
+Alexander Glazunov|glazunov
+Darius Milhaud|milhaud|darius
+Edward MacDowell|macdowell
+Samuel Coleridge-Taylor|coleridge-taylor
+Lili Boulanger
+Ethel Smyth|smyth
+Barbara Strozzi|strozzi
+Ferde Grofe|grofe|grofé
+Virgil Thomson
+Elliott Carter
+Milton Babbitt|babbitt
+George Crumb|crumb
+Lou Harrison
+Henry Cowell|cowell
+Harry Partch|partch
+Morton Feldman|feldman
+Iannis Xenakis|xenakis
+Terry Riley
+John Tavener|tavener
+Toru Takemitsu|takemitsu
+Karl Jenkins
+Morten Lauridsen|lauridsen
+Michael Tippett|tippett
+Gerald Finzi|finzi|gerald
+Hubert Parry|parry
+Malcolm Arnold
+Miklos Rozsa|rozsa|rózsa
+Dimitri Tiomkin|tiomkin
+Basil Poledouris|poledouris
+Harry Gregson-Williams|gregson-williams
+Bear McCreary|mccreary
+David Arnold
+Brian Tyler
+Henry Jackman|jackman
+Lorne Balfe|balfe
+Junkie XL (Tom Holkenborg)|junkie xl|tom holkenborg|holkenborg
+Steve Jablonsky|jablonsky
+Shirley Walker|walker
+Germaine Franco
+Mike Post
+Jeremy Soule|soule
+Yoko Shimomura|shimomura
+Martin O'Donnell|marty odonnell|martin odonnell
+Toby Fox
+Tom Kitt
+Cy Coleman
+Mitch Leigh
+Galt MacDermot|macdermot
 """, ['Name a famous composer'], MUS)
 simple('utensil', """
 Spoon
