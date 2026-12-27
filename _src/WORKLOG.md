@@ -653,3 +653,10 @@ Gil asked whether this model level and its usage rate are needed. Told him: not 
 it was worth it for the engineering. Offered: switch the model in this chat, or a fresh chat with a handoff note. New question batches are ON HOLD until he picks.
 Whoever continues: read this whole file first. The rules that must not be broken are in "Build 86" (lock, GREW, append-only rounds), the frozen Daily sets,
 and "the number players see is the SECOND target". Run the full checks routine before every deploy.
+
+## Build 93 (27 Dec, ~2:00pm ET) — repeat slots, batch 4 (row r=3)
+- Gil chose to keep going in this chat (he has a Fable reset). He may lower the effort setting.
+- extra_topics51.py: flagstars (shown 5), tdpasses (250), grammys (20), legs (10), episodes (200), biblechapters (30), alphabets (30, ratio 2), airports (50 million, 2024 figures). `_FRESH[(lane, 3)]`.
+- lockcheck: Closest subjects 201, asked twice 15. Daily 20/20, failures 0, smoke c 2, 7, 8, 15, 16, 17, 21 = 800/800, old lines 0.
+- Figures from memory, rounded: Grammy counts (through the 2025 ceremony), episode counts, airport passengers.
+- NEXT: r=4 (mountain, skip lane 1, eventyear, bodycount, songnum, holiday, maxscore, temperature) = 7, then r=5 (landmark, seasonlen, console, unitlen, monopoly, zodiac, strings, scoville) = 8. Then Closest rounds 28-50, Rare 44-50.
