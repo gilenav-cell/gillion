@@ -729,3 +729,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 34 rounds, 272 subjects. Daily 20/20, failures 0, smoke c 34 = 800/800. exscan's one hit for round 34 is a false match ("touches" read as Texas).
 - NOTE for Gil's quality rule: solid, exact Closest subjects are getting harder to find (272 used). Prefer countable or official figures; say so in chat when a round leans on soft numbers.
 - NEXT: Closest round 35. Ideas: TV shows with a number in the title, books with a number in the title, NATO join year, college football titles, tree ages, Emmy wins, directors by films.
+
+## Build 104 (27 Dec, ~4:40pm ET) — Closest round 35
+- extra_topics61.py + one `_NEWC` row: natojoin (shown 2000, abs 30), masters (1990, abs 25), docyear (1950, abs 60), chromosomes (40), tvnum (20), tonys (8, abs 6), towin (15), versions (2012, abs 12).
+- LESSON: dots are stripped too, so "Windows 1.0" read as "Windows 10" (test_engine2: 15 failures). Renamed to "The first Windows".
+- Closest 35 rounds, 280 subjects. Daily 20/20, failures 0, exscan clean for round 35, smoke c 35 = 800/800.
+- From memory: Tony counts for original productions, chromosome counts.
+- NEXT: Closest round 36. Ideas: books with a number in the title, World Cup winners by year, Super Bowl appearances, Stanley Cup/World Series by year, tree ages, Emmy wins, college football titles.

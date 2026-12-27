@@ -222,6 +222,8 @@ _NEWC = [
   fam('Name a famous album with closest to'), fam('Name a programming language'), fam('Name a road or place with a posted speed limit'), fam('Name the golf club')],
  [fam('Name a country that keeps closest to'), fam('Name a Formula 1 driver'), fam('Name a country that joined the European Union'), fam('Name a storm rating or official wind term'),
   fam('Name a movie with a number in its title'), fam('Name a Shakespeare play written'), fam('Name a solid shape or a ball'), fam('Name a US state that is home to')],
+ [fam('Name a country that joined NATO'), fam('Name a golfer who won'), fam('Name a famous document, treaty'), fam('Name an animal or plant with closest'),
+  fam('Name a TV show with a number'), fam('Name a Broadway musical whose'), fam('Name a game or sport that is played'), fam('Name a version of')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -253,6 +255,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'tvnum': 'TV Titles', 'masters': 'The Masters', 'chromosomes': 'Biology', 'docyear': 'Laws & Documents', 'towin': 'Winning Scores', 'natojoin': 'NATO', 'tonys': 'Broadway', 'versions': 'Tech Releases'})
 CAT_OVERRIDE.update({'bardyear': 'Shakespeare', 'statenps': 'National Parks', 'eujoin': 'Europe', 'faces': 'Shapes', 'movienum': 'Movie Titles', 'timezones': 'Time Zones', 'windscale': 'Wind', 'f1titles': 'Formula 1'})
 CAT_OVERRIDE.update({'receiving': 'Football', 'parkyear': 'National Parks', 'golfclub': 'Golf', 'tracks': 'Albums', 'speedlimit': 'Speed Limits', 'julyhigh': 'Summer Heat', 'sportinvented': 'Sports History', 'proglangyear': 'Tech'})
 CAT_OVERRIDE.update({'tennis1': 'Tennis', 'rangelen': 'Mountain Ranges', 'animallen': 'Animal Sizes', 'chainfounded': 'Restaurants', 'filmbudget': 'Movie Budgets', 'islandscount': 'Islands', 'terms': 'Terms of Office', 'tarot': 'Tarot'})
