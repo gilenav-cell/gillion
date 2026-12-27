@@ -755,3 +755,12 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - fam('Name a Star Wars') would also match the Rare "Name a Star Wars character": prefix lengthened.
 - Closest 38 rounds, 304 subjects.
 - Build 108: exscan caught 'Cleveland' named in the president-age question (scored 83 at the shown age 45). Reworded without names. Always read exscan BEFORE deploying, not after.
+
+## Build 109 (27 Dec, ~7:00pm ET) — Closest round 39
+- extra_topics65.py + one `_NEWC` row: carolyear (shown 1900, abs 50), nflmvp (1995, abs 14, 1970-2024 seasons), coastmiles (300 miles, ratio 3), bestactress (1985, abs 14, 1970-2025), gameparts (9 parts, abs 6), shopborn (1900, abs 40), cfbchamp (1990, abs 14, 1980-2024 seasons), eurotitles (5, abs 5, through 2025).
+- NEAR MISS: a replace-all on fam('Name a US state with closest to') also rewrote the EXISTING counties row. Caught by "question in two slots"; restored, and `diff` against the pushed extra_topics5.py showed only the new row added. RULE: when editing extra_topics5.py, assert count==1 for every replacement and diff against git before building.
+- A new question must not start with an existing fam() prefix either ("Name a school that won" is round 38's March Madness prefix).
+- Taken (found today): city founded, movie running time, sport game clock, number words, cup sizes, units of length/time, car model year, Xmas "Twelve Days" gifts; list name xmassong is a Rare list.
+- /tmp/stems.txt recipe: dump every Closest question stem (360 now) and read it before choosing subjects.
+- Still free: women's suffrage year by country, late-night hosts by start year, NBA regular-season MVP by season, Best Actor by year, kings/queens of England by coronation year, Champions-League-style counts for other sports, MLB/NBA team first seasons.
+- Closest 39 rounds, 312 subjects.
