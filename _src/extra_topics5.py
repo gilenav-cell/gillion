@@ -115,8 +115,7 @@ CLOSE_LANES = [
   fam('Name a Taylor Swift studio album', ['Name a Taylor Swift studio album first released closest to 2015', 'Name a Taylor Swift studio album first released closest to 2011'])],
  # science and nature
  [fam('Name an animal whose pregnancy'), fam('Name something the adult human body'), fam('Name a unit of length'),
-  fam('Name the chemical element with an atomic number', ['Name the chemical element with an atomic number closest to 79', 'Name the chemical element with an atomic number closest to 26',
-                                                         'Name the chemical element with an atomic number closest to 47']) + ['Name a chemical element whose name has closest to 13 letters'],
+  fam('Name an animal with closest to'),      # teeth. 27 Dec: took the place of the atomic-number question, retired after the family tired of it
   ['Name the planet with closest to 20 known moons', 'Name the planet whose trip around the Sun takes closest to 20 Earth years',
    'Name the planet with a diameter closest to 6,000 km (Earth is about 12,700 km)', 'Name the planet whose trip around the Sun takes closest to 2 Earth years',
    'Name the planet that sits closest to 10 times as far from the Sun as Earth does', 'Name the planet with a diameter closest to 50,000 km (Earth is about 12,700 km)',
@@ -132,8 +131,7 @@ CLOSE_LANES = [
  [fam('Name something with a well-known minimum age'), fam('Name the gift from "The Twelve Days of Christmas"'), fam('Name the traditional wedding anniversary gift'),
   fam('Name a holiday or occasion that falls', ['Name a holiday or occasion that falls closest to June 1 (2026 dates)']),
   fam('Name the zodiac sign whose season starts'),
-  fam('Name the US president closest to number', ['Name the US president closest to number 20 in order (Washington is 1)', 'Name the US president closest to number 5 in order (Washington is 1)',
-                                                 'Name the US president closest to number 35 in order (Washington is 1)']) + ['Name a US president whose last name has closest to 10 letters']],
+  fam('Name a famous building, monument or project that took')],      # build time. 27 Dec: took the place of the president-number question, retired too
  # money, words and everyday numbers
  [fam('Name a kind of alcohol or liquor'), fam('Name a US coin or bill'), fam('Name a word that stands for an exact number'), fam('Name the Roman numeral letter'),
   fam('Name a test or game where the highest possible score'), fam('Name a string instrument')],
@@ -148,7 +146,14 @@ def _again(item):
     qs_ = [item] if isinstance(item, str) else list(item)
     assert len(qs_) >= 2, qs_
     return qs_[1:] + qs_[:1]
-_FRESH = {}   # (lane, encore row) -> a subject with its own list of answers; none now, fresh subjects get rounds of their own
+# 27 Dec: Gil's rule is now one subject, one question, ever. Each repeat slot is being replaced by a brand-new subject, a batch at a time:
+# _FRESH[(lane, r)] is the new subject for repeat row r of that lane (it replaces the second asking of base subject (r + lane) % 6).
+# When all 48 are filled, nothing is asked twice (node lockcheck.js says how many are left).
+_FRESH = {
+    (0, 0): fam('Name a city that sits closest to'), (1, 0): fam('Name a retired NBA player who scored'), (2, 0): fam('Name a famous discovery or find'),
+    (3, 0): fam('Name an animal that typically has closest to'), (4, 0): fam('Name a movie that made closest to'), (5, 0): fam('Name an empire, era, dynasty or war'),
+    (6, 0): fam('Name something that spins at closest to'), (7, 0): fam('Name an animal that sleeps closest to'),
+}
 _BASE = [list(l) for l in CLOSE_LANES]
 for _li, _lane in enumerate(_BASE):
     for _r in range(6):
@@ -219,6 +224,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'latitude': 'Places', 'nbapoints': 'Sports', 'discovery': 'Discoveries', 'littersize': 'Nature', 'teeth': 'Nature', 'boxoffice': 'Movies', 'eralen': 'History', 'buildtime': 'Landmarks', 'rpm': 'Science', 'sleephours': 'Nature'})
 CAT_OVERRIDE.update({'collegeyear': 'Colleges', 'tvyear': 'TV', 'species': 'Nature', 'visitors': 'Travel', 'solardiam': 'Space', 'watts': 'Science', 'tracklen': 'Racing'})
 CAT_OVERRIDE.update({'mediayear': 'Media', 'pokedex': 'Pokémon', 'filmcount': 'Movies', 'setyear': 'Sci-Fi', 'psi': 'Science', 'stadiumcap': 'Sports', 'dinolen': 'Dinosaurs'})
 CAT_OVERRIDE.update({'caryear': 'Cars', 'songlen': 'Music', 'paintyear': 'Art', 'zipcode': 'ZIP Codes', 'bridgelen': 'Bridges & Tunnels', 'plantheight': 'Nature', 'wingspan': 'Science'})
