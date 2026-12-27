@@ -1171,6 +1171,26 @@ Guest book|guestbook
 Invitations|invitation|rsvp
 Sparkler send-off|send off|sparklers|grand exit|throwing rice|rice|bubbles|confetti
 Wedding favors|favors|favor
+Wedding singer|singer
+Slow dance|slow dancing
+Grandparents|grandma|grandpa
+Selfies|selfie
+Group photos|family photos|family pictures
+Caterer
+Barn
+Vineyard|winery
+Beach wedding|beach
+Ballroom|banquet hall
+Courthouse|city hall
+Garden
+Bow tie|tie|ties
+Bridesmaid dresses
+High heels|heels|shoes
+Receiving line
+Head table|sweetheart table
+Kippah|yarmulke|yarmulkes
+Tissues|handkerchief
+Bubbly|sparkling cider
 Line dances (Electric Slide, Cupid Shuffle)|electric slide|cupid shuffle|line dance|cha cha slide|wobble
 Just Married getaway car|just married|getaway car|limo
 In-laws|inlaws
@@ -1214,4 +1234,54 @@ Hair and makeup|makeup|hair|getting ready
 Slideshow
 Programs|program
 Pews|chairs
+Aisle runner
+Signature cocktail
+Ice sculpture
+Chocolate fountain
+Groom's cake|grooms cake
+Bustle
+Canon in D|pachelbel's canon|pachelbel
+Organist|organ
+Bagpipes|bagpiper
+Mariachi band|mariachi
+The Chicken Dance|chicken dance
+Anniversary dance
+Shoe game
+Handfasting
+Jumping the broom
+Tea ceremony
+Ketubah
+Seven blessings|sheva brachot
+Bedeken|veiling ceremony
+Tisch
+Yichud
+Circling the groom|seven circles
+Henna|mehndi
+Baraat
+Wedding lasso|lazo
+Wedding coins|arras
+Wedding crowns|stefana
+Saber arch|sword arch
+Dog ring bearer|dog of honor
+Plus-ones|plus one
+Singles table
+Card box
+Trolley|shuttle bus|party bus
+Valet|valet parking
+Coat check
+Disposable cameras
+Drone
+Last dance
+Communion|mass
+Elvis impersonator|elvis
+Pocket square
+Cufflinks
+Cummerbund
+Suspenders
+Sixpence in the shoe|sixpence|penny in the shoe
+Parasols
+Flip-flop basket|flip flops
+Memorial table|empty chair
+Witnesses
+Florist
 """, ['Name something you see or do at a wedding'], MIX)
