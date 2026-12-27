@@ -764,3 +764,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - /tmp/stems.txt recipe: dump every Closest question stem (360 now) and read it before choosing subjects.
 - Still free: women's suffrage year by country, late-night hosts by start year, NBA regular-season MVP by season, Best Actor by year, kings/queens of England by coronation year, Champions-League-style counts for other sports, MLB/NBA team first seasons.
 - Closest 39 rounds, 312 subjects.
+
+## Build 110 (27 Dec, ~7:40pm ET) — Closest round 40
+- extra_topics66.py + one `_NEWC` row: ipoyear (shown 1985, abs 20), latenight (1990, abs 20), presbirth (5 presidents, abs 4), beatlesorder (album 8, abs 6), shipyear (1800, abs 60), newartist (1995, abs 14, 1980-2025), surnamerank (number 10, ratio 3, 2010 census top 50), suffrage (1945, abs 30).
+- Name/prefix check now also tests every fam() prefix in extra_topics5.py against the new question starts (314 prefixes), and extra_topics5.py is diffed against a copy taken before the edit (0 removed lines).
+- Still free: Best Actor by year, NBA regular-season MVP, kings/queens of England by year crowned, airlines founded, golf score terms, baseball position numbers, letter frequency rank, MLB/NBA team first seasons, director film counts (soft).
+- Closest 40 rounds, 320 subjects.
