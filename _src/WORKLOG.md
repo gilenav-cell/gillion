@@ -546,3 +546,10 @@ Gil, 9:37am ET 27 Dec: "Keep going", then "Focus on catching closest up". So tod
 
 Subjects that exist and are easy to forget: fieldsize (league/tournament sizes), nfl (Super Bowl wins by team), mlb and nba (title years by team), sportdist (sports measurements), house (household measurements), altitude (miles up), routes (road/trail lengths), capacity (how many people a vehicle carries), viewers (TV audiences), tvshow (number of seasons), ageat (age at a famous feat), college (undergrad enrollment).
 Not yet used (ideas): TV premiere year, college founding year, national park founding year, state high points, counties per state, SNL hosting counts, F1/NASCAR titles by driver, explorer voyage years, band formation years, steps or floors of landmarks, empire durations.
+
+## Build 85 (27 Dec, 10:11am ET) — Closest round 27
+- New file `extra_topics44.py`: counties (ratio 4), tracklen (ratio 4), collegeyear (abs 50), watts (ratio 10), tvyear (abs 25), species (ratio 10), visitors (ratio 10, millions a year), solardiam (ratio 10).
+- `_NEWC` row 27 and CAT_OVERRIDE labels in extra_topics5.py; exec line after 43 in build_data.py. GREW left at {'c': {'0:1': 25}}.
+- Checks: engine failures 0; smoke c 27 / c 26 / c 1 / r 5 all 800/800; Daily identical 20/20; today's Closest and all Rare slots unchanged (0 SLOT CHANGED); missing old lines 0; all lists total 60,510.
+- Dropped before building (need dated, moving figures): snlhosts, hot100, careerlen. hot100 would need "by the end of 2025" and a recheck; Taylor Swift and Drake both moved in 2026.
+- Bank: 43 Rare, 27 Closest. 16 Closest rounds to go to match Rare.
