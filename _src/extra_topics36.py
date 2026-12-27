@@ -744,11 +744,11 @@ for _pos, _a in enumerate(_p['a']):
 _p['a'][0][1] = 10; _p['a'][-1][1] = 100
 simple('fairytale', """
 Cinderella
-Snow White|snow white and the seven dwarfs
+Snow White|snow white and the seven dwarfs|seven
 Little Red Riding Hood|red riding hood|big bad wolf|wolf
 The Three Little Pigs|three little pigs|3 little pigs
 Goldilocks and the Three Bears|goldilocks|the three bears|goldilocks and the 3 bears
-Jack and the Beanstalk
+Jack and the Beanstalk|giant
 Hansel and Gretel
 Sleeping Beauty
 Rapunzel
@@ -762,7 +762,7 @@ The Gingerbread Man|gingerbread man
 Rumpelstiltskin
 The Princess and the Pea|princess and the pea
 The Frog Prince|frog prince|the princess and the frog
-Aladdin|aladdin and the magic lamp
+Aladdin|aladdin and the magic lamp|magic
 Peter Pan
 Alice in Wonderland
 Humpty Dumpty
@@ -770,7 +770,7 @@ Puss in Boots
 The Emperor's New Clothes|emperors new clothes
 Chicken Little|henny penny|the sky is falling
 The Three Billy Goats Gruff|three billy goats gruff|billy goats gruff
-The Pied Piper|pied piper|pied piper of hamelin
+The Pied Piper|pied piper|pied piper of hamelin|hamelin
 Robin Hood
 The Ballad of Mulan|mulan
 King Arthur|sword in the stone|excalibur
@@ -778,7 +778,7 @@ Thumbelina
 Tom Thumb
 The Snow Queen|snow queen
 The Little Red Hen|little red hen
-Mother Goose
+Mother Goose|mother
 Jack and Jill
 Little Bo Peep
 Little Miss Muffet
@@ -794,6 +794,23 @@ Paul Bunyan
 Johnny Appleseed
 John Henry
 Pecos Bill
+King Midas|midas touch|midas
+The Velveteen Rabbit|velveteen rabbit
+Peter and the Wolf
+Arabian Nights|one thousand and one nights|scheherazade|1001 nights
+The Monkey King|journey to the west|monkey king
+The Golem|golem
+The Scorpion and the Frog|scorpion and the frog
+The Blind Men and the Elephant|blind men and the elephant
+Belling the Cat
+The Dog in the Manger|dog in the manger
+The Fox and the Crow|fox and the crow
+The Happy Prince|happy prince
+The Selfish Giant|selfish giant
+Tikki Tikki Tembo
+The Tooth Fairy|tooth fairy
+The Sandman|sandman
+Davy Crockett
 Rip Van Winkle
 The Legend of Sleepy Hollow|sleepy hollow|headless horseman
 Ali Baba and the Forty Thieves|ali baba
@@ -833,6 +850,63 @@ The Nightingale|nightingale
 The Enormous Turnip|giant turnip|enormous turnip
 La Llorona
 Jack Frost
+Vasilisa the Beautiful|vasilisa
+The Snow Maiden|snegurochka|snow maiden
+Urashima Taro
+The Tale of the Bamboo Cutter|bamboo cutter|princess kaguya
+Yeh-Shen
+Tam Lin
+The Selkie|selkie
+Finn McCool|fionn mac cumhaill
+The Children of Lir|children of lir
+Why Mosquitoes Buzz in People's Ears|why mosquitoes buzz
+Juan Bobo
+Stingy Jack|jack o lantern
+The Wise Men of Chelm|chelm
+It Could Always Be Worse
+Mike Fink
+Febold Feboldson
+Slue-Foot Sue
+Old Stormalong|stormalong
+Joe Magarac
+The Teeny-Tiny Woman|teeny tiny woman
+The Three Sillies|three sillies
+Lazy Jack
+Dick Whittington|dick whittington and his cat
+Molly Whuppie
+Tattercoats
+Cap o' Rushes
+Donkeyskin
+Diamonds and Toads
+Hop-o'-My-Thumb|hop o my thumb
+The Juniper Tree|juniper tree
+Hans in Luck
+Iron Hans|iron john
+Mother Holle|frau holle
+King Thrushbeard
+Jorinde and Joringel
+The Seven Ravens|seven ravens
+The Wolf and the Seven Young Kids|wolf and the seven kids
+Clever Hans
+Clever Gretel
+The Singing Bone|singing bone
+The Robber Bridegroom|robber bridegroom
+Godfather Death
+Fitcher's Bird
+The Magic Porridge Pot|sweet porridge|magic porridge pot
+The Tinderbox|tinderbox
+Little Claus and Big Claus
+The Flying Trunk|flying trunk
+The Swineherd|swineherd
+Reynard the Fox|reynard
+Chanticleer and the Fox|chanticleer
+The Fox and the Stork|fox and the stork
+The Milkmaid and Her Pail|milkmaid and her pail
+The Bundle of Sticks|bundle of sticks
+The Frogs Who Desired a King|frogs who wanted a king
+The Oak and the Reed|oak and the reed
+The Legend of the Bluebonnet|legend of the bluebonnet
+How the Leopard Got His Spots|just so stories
 """, ['Name a fairy tale, fable, nursery story or folk tale'], POP)
 simple('perfume', """
 Chanel No. 5|chanel no 5|chanel number 5|chanel

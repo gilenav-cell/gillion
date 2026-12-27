@@ -1173,12 +1173,12 @@ Let It Be
 Yesterday
 Here Comes the Sun
 Come Together
-I Want to Hold Your Hand
+I Want to Hold Your Hand|hold|hold your hand
 Yellow Submarine
 Twist and Shout
 All You Need Is Love
 Help!|help
-A Hard Day's Night|hard days night
+A Hard Day's Night|hard days night|night
 Eleanor Rigby
 Blackbird
 Strawberry Fields Forever|strawberry fields
@@ -1191,10 +1191,10 @@ Something
 While My Guitar Gently Weeps
 Get Back
 Ob-La-Di, Ob-La-Da|ob la di ob la da|obladi oblada
-With a Little Help from My Friends
+With a Little Help from My Friends|little|little help
 Sgt. Pepper's Lonely Hearts Club Band|sgt peppers|sergeant pepper
 In My Life
-Eight Days a Week
+Eight Days a Week|eight
 Ticket to Ride
 Day Tripper
 Paperback Writer
@@ -1212,7 +1212,7 @@ Nowhere Man
 We Can Work It Out
 Hello, Goodbye|hello goodbye
 I Am the Walrus
-Magical Mystery Tour
+Magical Mystery Tour|mystery
 The Long and Winding Road|long and winding road
 Across the Universe
 Don't Let Me Down|dont let me down
@@ -1220,8 +1220,70 @@ Helter Skelter
 A Day in the Life|day in the life
 Lady Madonna
 Here, There and Everywhere|here there and everywhere
+Carry That Weight
+The End
+Because
+Hey Bulldog
+Martha My Dear
+I'm So Tired
+Sexy Sadie
+Honey Pie|honey
+Good Night
+All Together Now
+Being for the Benefit of Mr. Kite!|mr kite
+Good Morning Good Morning|good morning
+Within You Without You
+She Said She Said
+And Your Bird Can Sing
+For No One
+I'm Only Sleeping
+Think for Yourself
+You Won't See Me
+I'm Looking Through You
+If I Needed Someone
+Run for Your Life
+The Night Before
+I Should Have Known Better
+You Can't Do That
+I'll Be Back
+It Won't Be Long
+Till There Was You
+Please Mister Postman|please mr postman
+Roll Over Beethoven
+Money (That's What I Want)|money
+This Boy
+She's a Woman
+I'm Down
+The Ballad of John and Yoko|ballad of john and yoko
+I've Got a Feeling|feeling
+Her Majesty
+Mean Mr. Mustard
+Polythene Pam
+She Came in Through the Bathroom Window
+You Never Give Me Your Money
+Sun King
+Piggies
+Wait
+Boys
+Chains
+Misery
+Flying
+The Word
+Anna (Go to Him)|anna
+Matchbox
+Bad Boy
+I'm a Loser
+No Reply
+I Need You
+Another Girl
+Tell Me Why
+Any Time at All
+Yes It Is
+Long Tall Sally
+I Call Your Name
+Slow Down
 And I Love Her
-I Feel Fine
+I Feel Fine|feel
 From Me to You
 Got to Get You into My Life
 Good Day Sunshine
@@ -1235,7 +1297,7 @@ Oh! Darling|oh darling
 I Want You (She's So Heavy)|i want you
 Two of Us
 The Fool on the Hill|fool on the hill
-Fixing a Hole
+Fixing a Hole|fixing
 Getting Better
 She's Leaving Home|shes leaving home
 Lovely Rita
@@ -1259,6 +1321,63 @@ Baby You're a Rich Man|baby youre a rich man
 Free as a Bird
 Real Love
 Now and Then
+Dig a Pony
+Dig It
+Maggie Mae
+One After 909
+For You Blue
+Wild Honey Pie
+The Continuing Story of Bungalow Bill|bungalow bill
+Don't Pass Me By
+Why Don't We Do It in the Road?|why dont we do it in the road
+Everybody's Got Something to Hide Except Me and My Monkey|me and my monkey|monkey
+Long, Long, Long|long long long
+Savoy Truffle
+Cry Baby Cry
+Revolution 9|number 9
+It's All Too Much
+Blue Jay Way
+Your Mother Should Know
+Doctor Robert|dr robert
+I Want to Tell You
+Love You To
+What Goes On
+Act Naturally
+It's Only Love
+You Like Me Too Much
+Tell Me What You See
+You're Going to Lose That Girl
+Dizzy Miss Lizzy
+Baby's in Black
+Rock and Roll Music
+Mr. Moonlight
+Kansas City
+Words of Love
+Honey Don't
+Every Little Thing
+I Don't Want to Spoil the Party
+What You're Doing
+Everybody's Trying to Be My Baby
+I'm Happy Just to Dance with You
+I'll Cry Instead
+When I Get Home
+All I've Got to Do
+Don't Bother Me
+Little Child
+Hold Me Tight
+You Really Got a Hold on Me
+I Wanna Be Your Man
+Devil in Her Heart
+Not a Second Time
+Ask Me Why
+Baby It's You
+A Taste of Honey
+There's a Place
+Thank You Girl
+I'll Get You
+The Inner Light
+Old Brown Shoe
+You Know My Name (Look Up the Number)|you know my name
 """, ['Name a song by the Beatles'], MUS)
 simple('kidsong', """
 Twinkle, Twinkle, Little Star|twinkle twinkle little star|twinkle twinkle

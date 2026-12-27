@@ -438,7 +438,7 @@ Stanley Cup|stanley cup final|stanley cup finals
 March Madness|ncaa tournament|final four|sweet sixteen|elite eight
 The Masters|masters
 Wimbledon
-Kentucky Derby
+Kentucky Derby|kentucky
 Daytona 500
 Indy 500|indianapolis 500
 US Open
@@ -480,6 +480,27 @@ MLS Cup
 WNBA Finals
 Frozen Four
 Winter Classic
+Rose Bowl
+Sugar Bowl
+Orange Bowl
+Cotton Bowl
+Fiesta Bowl
+Peach Bowl
+NFC Championship|afc championship|conference championship
+Talladega
+Puppy Bowl
+Big Ten Championship
+Big East Tournament
+Gold Cup
+Turkey Trot
+Tough Mudder
+Spartan Race
+US Women's Open
+NBA Cup|in-season tournament
+Thanksgiving Day games|thanksgiving football
+World Juniors|world junior championship
+Memorial Cup
+Kentucky Oaks
 NBA Draft
 NFL Combine|combine
 NIT
@@ -519,6 +540,93 @@ ADCC|adcc worlds
 Westminster Dog Show|westminster
 Nathan's Hot Dog Eating Contest|hot dog eating contest
 National Spelling Bee|spelling bee
+Pan American Games
+Asian Games
+Laver Cup
+ATP Finals
+Phoenix Open|waste management open
+Pebble Beach Pro-Am
+Red River Rivalry|red river showdown
+Egg Bowl
+Apple Cup
+Maui Invitational
+Millrose Games
+Prefontaine Classic
+World Athletics Championships
+Diamond League
+Arnold Classic
+Mr. Olympia
+Cheyenne Frontier Days
+Brickyard 400
+Southern 500
+Chili Bowl
+Knoxville Nationals
+Baja 1000
+Isle of Man TT
+Pikes Peak Hill Climb
+Rolex 24|24 hours of daytona
+12 Hours of Sebring
+Bathurst 1000
+British Grand Prix
+Italian Grand Prix
+Las Vegas Grand Prix
+Miami Grand Prix
+Royal Ascot
+Epsom Derby
+Melbourne Cup
+Dubai World Cup
+Pegasus World Cup
+Travers Stakes
+Henley Regatta|henley royal regatta
+The Boat Race|oxford cambridge boat race
+Head of the Charles
+Sydney to Hobart
+The International
+Lumberjack World Championship
+Pipeline Masters
+The Eddie
+Winter X Games
+Dew Tour
+Hahnenkamm
+Vasaloppet
+Birkebeiner
+Calder Cup
+Spengler Cup
+4 Nations Face-Off|four nations face-off
+Giro d'Italia|giro
+Vuelta a Espana|vuelta
+Paris-Roubaix
+Tour of Flanders
+Berlin Marathon
+Tokyo Marathon
+Western States 100
+UTMB
+Leadville 100|leadville
+Badwater
+Peachtree Road Race
+Bay to Breakers
+Bolder Boulder
+Richmond Marathon
+Cherry Blossom Ten Mile Run|cherry blossom 10 miler
+Army Ten-Miler
+Broad Street Run
+Red Bull Rampage
+Red Bull Flugtag|flugtag
+Wife Carrying World Championship|wife carrying
+Cheese rolling
+Golden Gloves
+World Chess Championship
+Invictus Games
+Gay Games
+Maccabiah Games|maccabiah
+Goodwill Games
+Youth Olympics
+World Games
+Highland Games
+Senior Games|senior olympics
+Warrior Games
+Deaflympics
+Universiade
 """, ['Name a major sporting event or championship (like the World Series)'], SP)
 simple('nickname', """
 Tigers
