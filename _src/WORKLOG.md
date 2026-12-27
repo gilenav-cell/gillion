@@ -775,3 +775,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics67.py + one `_NEWC` row: sexiestman (shown 1995, abs 14), nbatop (1990, abs 14), crownyear (1800, abs 80), poolball (the 3 ball, abs 4), emmydrama (2015, abs 14), maddencover (Madden 2005, abs 10), timeperson (1980, abs 25, through 2024), bestactor (1985, abs 14).
 - "Winner by year" lists are the easiest firm source left. Unused: NFL/MLB No. 1 picks, Best Director, Emmy comedy, Oscars hosts, NBA regular-season MVP, Cy Young, World Series MVP, Song/Record of the Year, Tony best musical, Pulitzer novels, Daytona/Indy winners, Tour de France, US Open golf/tennis, Ballon d'Or, Miss America, Survivor winners, Roman emperors, British PMs, airlines founded, golf score terms.
 - Closest 41 rounds, 328 subjects.
+
+## Build 112 (27 Dec, ~8:50pm ET) — Closest round 42
+- extra_topics68.py + one `_NEWC` row: wheels (shown 6, ratio 3), teammoved (1960, abs 20), bandnum (40, ratio 3), alsoran (1980, abs 24), golfpar5 (7 strokes, abs 4), rockhall (2015, abs 14), letterrank (number 10, abs 8), sleighorder (number 6, abs 5).
+- The node "names taken" check against data.js does NOT see every list name (`reindeer` was a Rare list and slipped through; the build assert caught it). Check names with: grep -l "'NAME'" *.py  before writing.
+- Five of eight are not by-year. Non-year ideas left: Olympic host-country counts, chess piece values, karat/octane tiny lists, thing-with-N-points (soft), actor recurring-role counts (soft).
+- By-year ideas left: Roman emperors, British PMs, Best Director, Emmy comedy, NFL No. 1 picks, Super Bowl MVP, women's Wimbledon, Olympic 100m champions, Oscars hosts, Best Animated Feature, heavyweight champs, Tour de France, airlines founded.
+- Closest 42 rounds, 336 subjects.
