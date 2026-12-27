@@ -206,6 +206,12 @@ Chipotle|chipotle bbq|chipotle honey
 Carolina Gold (golden BBQ)|carolina gold|gold|golden bbq|mustard bbq|golden|gold fever
 Sweet and sour|sweet & sour
 Garlic butter|butter garlic
+Kung Pao
+Szechuan
+Dill pickle|pickle
+Brown sugar
+Pineapple habanero
+Tequila lime|tequila
 Roasted garlic|garlic
 Habanero
 Hickory smoked BBQ|hickory|hickory smoked|smoked|smoky bbq
@@ -240,6 +246,24 @@ Honey butter
 Flamin' Hot Cheetos|hot cheetos|flamin hot
 Cola glaze|coca-cola glaze|coke|cola
 Harissa
+Hoisin
+Miso
+Wasabi
+Chimichurri
+Mojo
+Scampi
+Pesto
+Za'atar|zaatar
+Berbere
+Suya
+Tamarind
+Sambal
+Furikake
+Fish sauce|vietnamese fish sauce
+Root beer glaze|root beer
+Dr Pepper glaze|dr pepper
+Bloody Mary
+Everything bagel
 """, ['Name a chicken wing flavor, sauce or rub'], FOOD)
 
 _rare_turn('Name a famous mountain or mountain range', GEO, 'mtn', """

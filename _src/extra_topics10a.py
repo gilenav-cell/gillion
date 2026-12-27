@@ -471,6 +471,37 @@ Grilled vegetables|veggies|grilled veggies
 Shrimp|grilled shrimp
 Veggie burger
 Pickles
+Water|bottled water
+Buns
+Ketchup
+Mustard
+Relish
+Cheese
+Bacon
+Soda
+Cake
+Kielbasa
+Chicken legs|drumsticks|chicken thighs
+Jerk chicken
+Hot links
+Beer can chicken
+Cheeseburgers
+Turkey burgers
+Broccoli salad
+Cowboy caviar
+Veggie tray
+Fruit tray
+Pretzels
+Marshmallows
+Strawberry shortcake
+Sangria
+Margaritas
+Hard seltzer|white claw|seltzer
+Wine
+Jell-O shots|jello shots
+Punch
+Kool-Aid
+Juice boxes|capri sun
 Ice cream
 Sweet tea|iced tea
 Popsicles|popsicle
@@ -507,6 +538,19 @@ Oysters|grilled oysters
 Clams|clambake|clam bake
 Tri-tip|tri tip
 Turkey legs|smoked turkey
+Smoked sausage
+Lamb chops
+Fajitas
+Grilled peaches
+Portobello mushrooms|portobello
+Lobster
+Ambrosia
+Watergate salad
+Tomato salad
+Greek salad
+Corn salad
+Pimento cheese
+Corn pudding
 """, ["Name a food you'd find at a backyard cookout or barbecue"], FOOD)
 simple('wine', """
 Merlot
@@ -649,7 +693,7 @@ Potato salad
 Scalloped potatoes|scalloped
 Sweet potato fries
 Roasted potatoes|roasted|roast potatoes
-Potato soup|loaded potato soup
+Potato soup|loaded potato soup|soup
 Home fries|breakfast potatoes
 Potato skins
 Curly fries
@@ -664,6 +708,15 @@ Loaded fries|cheese fries|chili cheese fries
 Steak fries
 Poutine
 Smashed potatoes|smashed
+Garlic fries
+Truffle fries
+Fish and chips
+Instant mashed potatoes|instant potatoes
+Potato leek soup
+Jacket potato
+Animal fries|animal style fries
+Totchos
+JoJo potatoes
 Fried potatoes|pan fried potatoes|skillet potatoes
 Sweet potato casserole|candied yams|yams
 Shepherd's pie|shepherds pie|cottage pie
@@ -694,6 +747,25 @@ Vichyssoise
 Salt potatoes
 Aloo gobi
 Dauphinoise potatoes|dauphinoise
+Disco fries
+Fondant potatoes
+Pommes Anna
+German potato salad
+Kartoffelpuffer
+Potato dumplings
+Raclette
+Tartiflette
+Bubble and squeak
+Champ
+Boxty
+Tattie scones|potato scones
+Aloo tikki
+Bombay potatoes
+Batata harra
+Papas rellenas
+Papa a la huancaina
+Causa
+Llapingachos
 """, ['Name a potato dish or a way potatoes are served'], FOOD)
 simple('southern', """
 Fried chicken

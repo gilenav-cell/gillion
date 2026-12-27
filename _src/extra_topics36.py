@@ -940,46 +940,46 @@ Canoe
 """, ['Name a perfume, cologne or body spray'], MIX)
 simple('resolution', """
 Lose weight|lose 10 pounds|drop pounds|diet|go on a diet|weight loss
-Exercise more|work out|work out more|go to the gym|gym|exercise|get in shape|get fit|workout|go to the gym more
-Eat healthier|eat better|eat healthy|healthy eating|eat less junk food|eat more vegetables
-Save money|save more|spend less|budget|stick to a budget|save|money
+Exercise more|work out|work out more|go to the gym|gym|exercise|get in shape|get fit|workout|go to the gym more|walk every day
+Eat healthier|eat better|eat healthy|healthy eating|eat less junk food|eat more vegetables|less fast food|cut carbs
+Save money|save more|spend less|budget|stick to a budget|save|money|make a budget
 Quit smoking|stop smoking|quit vaping|stop vaping
 Drink less alcohol|drink less|stop drinking|quit drinking|dry january|sobriety
 Read more|read more books|read
-Travel more|travel|take a trip|see the world
+Travel more|travel|take a trip|see the world|take a vacation|vacation|go on vacation
 Get organized|organize|declutter|clean more|be more organized|clean the house
 Spend more time with family|family time|more time with family|spend time with family|more time with friends|see friends more|family
 Get a new job|new job|find a new job|change jobs|get a promotion|get a raise|promotion|job
 Better work-life balance|work less|work life balance|work|balance
-Learn something new|learn|learn a new skill|learn a language|learn spanish|new hobby|learn an instrument|learn guitar|pick up a hobby
+Learn something new|learn|learn a new skill|learn a language|learn spanish|new hobby|learn an instrument|learn guitar|pick up a hobby|start a hobby
 Get more sleep|sleep more|go to bed earlier|sleep
-Less screen time|less phone time|less social media|get off my phone|quit social media|less tv|digital detox|put the phone down
+Less screen time|less phone time|less social media|get off my phone|quit social media|less tv|digital detox|put the phone down|social media
 Drink more water|hydrate|water
 Pay off debt|get out of debt|pay off credit cards|pay off loans
 Be happier|be more positive|be happy|enjoy life|less stress|stress less|worry less|relax more
-Be a better person|be kinder|be nicer|be more patient|patience|be kind|be better
+Be a better person|be kinder|be nicer|be more patient|patience|be kind|be better|be more kind
 Run a marathon|run a 5k|run more|start running|running|run a race|run
 Cook more|cook at home|learn to cook|meal prep|eat out less
 Go to church more|pray more|go to church|read the bible|faith|go to synagogue|god|church
 Volunteer|give back|donate|give to charity|help others
-Quit sugar or caffeine|quit sugar|cut sugar|no soda|quit soda|less sugar|less caffeine|quit caffeine|drink less coffee|give up sweets
+Quit sugar or caffeine|quit sugar|cut sugar|no soda|quit soda|less sugar|less caffeine|quit caffeine|drink less coffee|give up sweets|no sugar|drink less soda
 Wake up earlier|get up earlier|stop hitting snooze
 Stop procrastinating|procrastinate less|be more productive|be on time|stop being late
 Meditate or do yoga|meditate|mindfulness|yoga|start yoga|do yoga
-Lift weights and build muscle|lift weights|get stronger|get abs|six pack|build muscle|get ripped|bulk up
+Lift weights and build muscle|lift weights|get stronger|get abs|six pack|build muscle|get ripped|bulk up|do a pull-up
 Find love|get a boyfriend|get a girlfriend|start dating|fall in love|get married|get engaged
 Buy a house|buy a home|move|move out|house
 Take better care of myself|self care|go to the doctor|go to the dentist|take vitamins|floss|floss more|skincare
-Journal or write a book|write a book|write more|journal|journaling|start a journal
-Spend more time outdoors|go outside more|hike more|get outside|walk more|walk 10000 steps|10000 steps
+Journal or write a book|write a book|write more|journal|journaling|start a journal|keep a journal
+Spend more time outdoors|go outside more|hike more|get outside|walk more|walk 10000 steps|10000 steps|walk
 Start a business|start my own business|side hustle
 Go back to school|finish school|get a degree|graduate
-Invest and build wealth|invest|invest more|save for retirement|make more money|get rich
+Invest and build wealth|invest|invest more|save for retirement|make more money|get rich|start investing
 Call my mom more|call mom|call my parents|call family more|keep in touch
 Stop swearing|swear less|curse less|stop cursing
 Not making any resolutions|none|no resolutions|nothing|dont make resolutions|i dont make resolutions
 Try new things|be more adventurous|say yes more|step out of my comfort zone
-Break a bad habit|stop biting my nails|quit biting nails|bad habits
+Break a bad habit|stop biting my nails|quit biting nails|bad habits|bite my nails less
 Make new friends|meet new people|be more social
 Go to therapy|therapy|work on my mental health|mental health
 Be a better parent or spouse|be a better parent|be a better spouse|be a better husband|be a better wife|more date nights|date night
@@ -989,4 +989,7 @@ Go vegan or vegetarian|go vegan|go vegetarian|eat less meat|veganuary
 Recycle more|go green|waste less|use less plastic
 Take more pictures|take more photos|make memories
 Finish a home project|finish a project|home improvement|renovate|fix up the house|diy
+Make the bed|make my bed
+Say no more often|set boundaries|say no
+Stop complaining|complain less
 """, ["Name a New Year's resolution people make"], MIX)

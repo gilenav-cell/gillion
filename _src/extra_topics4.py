@@ -1461,6 +1461,8 @@ Splash
 Turner & Hooch|turner and hooch
 The 'Burbs|the burbs|burbs
 That Thing You Do!|that thing you do
+Extremely Loud & Incredibly Close|extremely loud and incredibly close
+Toy Story 5
 Road to Perdition
 Bridge of Spies
 A Man Called Otto|man called otto
@@ -1486,6 +1488,18 @@ Asteroid City
 Here
 Dragnet
 Pinocchio
+The Bonfire of the Vanities|bonfire of the vanities
+Punchline
+Nothing in Common
+Volunteers
+The Man with One Red Shoe|man with one red shoe
+The Great Buck Howard|great buck howard
+A Hologram for the King|hologram for the king
+The Circle
+Ithaca
+Every Time We Say Goodbye
+He Knows You're Alone|he knows youre alone
+Mazes and Monsters
 """, ['Name a movie starring Tom Hanks (voice roles count)'], TV_)
 simple('schoolsupply', """
 Pencil|pencils
@@ -3211,7 +3225,7 @@ Bengal
 Sphynx|hairless
 Ragdoll
 Calico
-British Shorthair
+British Shorthair|british
 Scottish Fold
 Black cat
 Orange tabby|orange cat|ginger cat|orange
@@ -3230,6 +3244,8 @@ Cornish Rex
 Exotic Shorthair
 Siberian
 Turkish Angora
+Tuxedo cat
+Domestic longhair
 Bombay
 Munchkin
 Tonkinese
@@ -3250,7 +3266,7 @@ Somali
 Turkish Van
 American Curl
 American Bobtail
-Japanese Bobtail
+Japanese Bobtail|japanese
 LaPerm
 Selkirk Rex
 Lykoi
@@ -3261,6 +3277,33 @@ Cymric
 Khao Manee
 Chausie
 Polydactyl (Hemingway) cat|polydactyl|hemingway cat
+Javanese
+American Wirehair
+British Longhair
+Serengeti
+Highlander
+Kurilian Bobtail
+Sokoke
+Donskoy
+Minskin
+Bambino
+Dwelf
+Ukrainian Levkoy
+Oriental Longhair
+Colorpoint Shorthair
+European Shorthair
+German Rex
+Ojos Azules
+Aegean
+Arabian Mau
+Tiffanie
+York Chocolate
+Mekong Bobtail
+Brazilian Shorthair
+Australian Mist
+Minuet (Napoleon)|napoleon|minuet
+Lambkin
+Kinkalow
 """, ['Name a breed or type of cat'], MIX)
 simple('toy90', """
 Tamagotchi
@@ -4675,9 +4718,9 @@ Orange chicken
 Egg roll|egg rolls
 Sweet and sour chicken|sweet and sour pork|sweet and sour
 Dumplings|potstickers|pot stickers
-Wonton soup|wontons
+Wonton soup|wontons|wonton
 Kung pao chicken|kung pao
-Beef and broccoli|broccoli beef
+Beef and broccoli|broccoli beef|beef
 Crab rangoon
 Chicken and broccoli
 White rice|steamed rice|rice
@@ -4687,17 +4730,33 @@ Egg drop soup
 Hot and sour soup
 Teriyaki chicken|chicken teriyaki|chicken on a stick
 Boneless spare ribs|spare ribs|ribs
-Shrimp with lobster sauce|shrimp in lobster sauce
+Shrimp with lobster sauce|shrimp in lobster sauce|shrimp
 Hunan chicken|hunan beef
 Garlic chicken|chicken with garlic sauce
 Mongolian beef
 Spring roll|spring rolls
-Peking duck
+Peking duck|duck
 Fortune cookie
-Mapo tofu
+Mapo tofu|tofu
 Moo shu pork|moo shu
 Egg foo young
 Cashew chicken
+Chicken fried rice
+Shrimp fried rice
+Pork fried rice
+Shumai|siu mai
+Scallion pancakes
+Chicken with broccoli
+Honey chicken
+Coconut shrimp
+Bok choy
+Duck sauce
+Hot mustard
+Soy sauce
+Crispy noodles|fried noodles
+Hot tea|tea
+Roast pork
+Roast duck
 Pepper steak
 Chicken wings|fried chicken wings|wings
 Orange beef|crispy beef
@@ -4734,6 +4793,23 @@ Pu pu platter|pupu platter
 Chinese donuts|sugar donuts
 Lion's head meatballs|lions head
 Char siu|bbq pork
+Brown rice
+Pan-fried noodles
+Beef with snow peas
+Sweet and sour shrimp
+Kung pao shrimp
+Triple Delight
+Seafood Delight
+Dragon and Phoenix
+Subgum
+Home style tofu|bean curd home style
+Chinese broccoli|gai lan
+Wonton noodle soup
+Beef noodle soup
+House special soup
+Sizzling rice soup
+Zongzi
+Yat gaw mein|yakamein
 """, ['Name a dish from a Chinese takeout menu'], FOOD)
 simple('clothingitem', """
 Shirt|t-shirt|tee

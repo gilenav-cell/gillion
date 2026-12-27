@@ -726,6 +726,11 @@ Kit|kits
 Fledgling|nestling
 Fry|fingerling
 Infant|baby
+Newborn
+Porcupette
+Weanling
+Suckling
+Pupa
 Yearling
 Heifer
 Whelp
@@ -756,4 +761,13 @@ Antling
 Codling
 Spat
 Wriggler
+Alevin
+Cheeper
+Squeaker
+Ephyra
+Zoea
+Nauplius
+Veliger
+Planula
+Leptocephalus
 """, ['Name a word for a baby animal (what the baby is called, not the grown-up)'], MIX)

@@ -186,9 +186,32 @@ King of the hill
 Kick the can
 Sardines
 Monkey in the middle|keep away
+Touch football|football|two hand touch
+Hangman
+Twenty questions|20 questions
+Jinx
+Relay race
+Freeze dance
+Hula hoop
+Flashlight tag
+Knockout
+Around the world
+Water balloon toss|water balloons
+Egg toss
+MASH
+Paper football
+Cootie catcher|fortune teller
+Cooties
+Staring contest
+Bean bag toss
+Wheelbarrow race
+Four corners
+Silent ball
+Butts up
+Blob tag
+Pass the parcel
 Rock paper scissors
 Tic-tac-toe|tic tac toe
-Hangman
 Patty cake|pat a cake
 Limbo
 Tug of war
@@ -218,6 +241,15 @@ Stickball
 Miss Mary Mack
 Cat's cradle|cats cradle
 Statues
+Chinese jump rope
+Drop the handkerchief
+What time is it, Mr. Fox?|mr fox|whats the time mr wolf
+Grounders
+Nation ball|prison ball
+Bombardment
+Slaps|red hands
+Bloody knuckles
+Punchinello
 Scavenger hunt
 Truth or dare
 """, ['Name a playground game or kids\' party game'], POP)
@@ -231,7 +263,7 @@ Charades
 Quarters
 Spin the bottle
 Cards Against Humanity
-Power hour
+Power hour|power
 Rage cage|stack cup|slap cup
 Drunk Jenga|jenga
 Cornhole|bags
@@ -283,10 +315,49 @@ Scattergories
 Codenames
 Jackbox|quiplash
 White elephant|yankee swap|dirty santa
+Poker
+Darts
+Kiss marry kill|f marry kill
+Murder mystery
+Catch Phrase|catchphrase
+Uno|drunk uno
+Bullshit|bs|cheat
+President|asshole
+Spoons
+Secret Santa
+Beer Olympics
+Name that tune
+Limbo
+Blackjack
+Bingo
+Yahtzee
+Dominoes
+Spades
+Euchre
 Left Right Center|lcr
 Bunco
 Liar's dice|liars dice
 Cheers to the Governor
+Century club
+Wizard staff
+Roxanne
+Thunderstruck
+Beersbee
+Snappa
+Stump
+Hammerschlagen
+Louisville chugger
+Bite the bag
+Three man
+Ship captain crew
+Up and down the river
+Irish poker
+Screw your neighbor
+Acey deucey|in between
+Fingers
+Moose
+Telestrations
+Egyptian Ratscrew
 """, ['Name a party game or drinking game for adults'], POP)
 simple('carnival', """
 Ferris wheel
@@ -488,6 +559,11 @@ Hawaii Bowl
 Armed Forces Bowl
 Texas Bowl
 Gasparilla Bowl
+Camping World Bowl
+Russell Athletic Bowl
+Insight Bowl
+GameAbove Sports Bowl
+Xbox Bowl
 Boca Raton Bowl
 Camellia Bowl
 Cure Bowl
@@ -520,6 +596,33 @@ Blockbuster Bowl
 Copper Bowl
 Freedom Bowl
 Bacardi Bowl
+Champs Sports Bowl
+Continental Tire Bowl
+Little Caesars Pizza Bowl|little caesars bowl
+Buffalo Wild Wings Bowl
+Heart of Dallas Bowl
+Dollar General Bowl
+Fight Hunger Bowl
+Foster Farms Bowl
+Redbox Bowl
+Seattle Bowl
+Oahu Bowl
+Silicon Valley Football Classic
+Houston Bowl
+galleryfurniture.com Bowl|gallery furniture bowl
+Fort Worth Bowl
+International Bowl
+St. Petersburg Bowl
+Miami Beach Bowl
+Garden State Bowl
+Cherry Bowl
+California Bowl
+All-American Bowl
+Carquest Bowl
+MicronPC Bowl
+Heritage Bowl
+East-West Shrine Bowl|shrine bowl
+Hula Bowl
 """, ['Name a college football bowl game'], SP)
 simple('pitch', """
 Fastball|four-seam fastball|four seam|heater

@@ -1473,6 +1473,19 @@ Landon Barker|landon
 Alabama Barker|alabama
 Damon Thomas
 Younes Bendjima|younes
+Casey Jenner|cassandra marino
+Linda Thompson
+Harry Styles
+Blake Griffin
+A$AP Rocky|asap rocky
+Jordan Clarkson
+Odell Beckham Jr.|odell beckham|obj
+Nick Cannon|cannon
+Miles Austin
+Rashad McCants
+Adrienne Bailon
+Rita Ora
+Luka Sabbat
 """, ['Name a Kardashian or Jenner (partners, exes and kids count)'], POP)
 simple('explorer', """
 Christopher Columbus|columbus

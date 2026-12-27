@@ -576,10 +576,10 @@ Snorkeling
 Scuba diving|scuba
 Tubing
 Canoeing|canoe
-Boating|pontoon
+Boating|pontoon|boat
 Paddleboarding|paddle boarding|stand up paddleboarding|sup
 Water polo
-Diving|high dive|cliff diving
+Diving|high dive|cliff diving|dive
 Wakeboarding
 Rowing|crew
 White water rafting|rafting|whitewater rafting
@@ -592,6 +592,22 @@ Cannonball|belly flop
 Kiteboarding|kitesurfing
 Synchronized swimming|artistic swimming
 Water aerobics
+Water balloon fight|water balloons
+Water gun fight|squirt guns|super soaker|water guns
+Slip and slide
+Running through the sprinkler|sprinkler|sprinklers
+Skinny dipping
+Cliff jumping
+Pool basketball
+Pontoon boat|pontooning|boat ride
+Shark cage diving|shark diving
+Hot tub|hot tubbing|jacuzzi
+Airboat ride|airboat
+Diving for rings|dive sticks|diving for pennies
+Pool noodles|pool noodle fight
+Treading water
+Handstands|underwater handstand
+Triathlon
 Floating|lazy river|floaties
 Chicken fight|chicken
 Sharks and Minnows
@@ -624,6 +640,28 @@ Open water swimming
 Underwater hockey
 Surf fishing
 Noodling
+Wake skating
+Outrigger canoeing
+Sculling
+Canoe polo
+Kayak fishing
+Canyoneering|canyoning
+Coasteering
+Bog snorkelling|bog snorkeling
+Underwater rugby
+Finswimming
+Jet boating
+Wing foiling|wingfoil
+SUP yoga
+Snuba
+Helmet diving|sea walk
+Mermaiding
+Surf kayaking
+River surfing
+Tow-in surfing
+Riverboarding|hydrospeed
+Packrafting
+Aqua jogging
 """, ['Name a water sport or something fun to do on or in the water'], SP)
 simple('netflix', """
 Stranger Things
