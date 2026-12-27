@@ -722,3 +722,10 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Closest 33 rounds, 264 subjects. Daily 20/20, failures 0, exscan clean, smoke c 33 = 800/800.
 - From memory, softer than usual: speed limits, July highs, golf distances (typical amateur), album track counts.
 - NEXT: Closest round 34. Unused ideas: directors by films directed, F1 titles, tree ages, letter frequency, flight times, Emmy wins, Shakespeare plays by year, state national-park counts.
+
+## Build 103 (27 Dec, ~4:15pm ET) — Closest round 34
+- extra_topics60.py + one `_NEWC` row, picked for exact figures: timezones (shown 4, abs 5), f1titles (3, abs 4), eujoin (1990, abs 30), windscale (130 mph), movienum (50), bardyear (1605, abs 12), faces (12), statenps (5, abs 5).
+- A `fam()` prefix must be unique to its subject: "Name a US state with closest to" also matched the counties question (build: question in two slots). Reworded to "Name a US state that is home to".
+- Closest 34 rounds, 272 subjects. Daily 20/20, failures 0, smoke c 34 = 800/800. exscan's one hit for round 34 is a false match ("touches" read as Texas).
+- NOTE for Gil's quality rule: solid, exact Closest subjects are getting harder to find (272 used). Prefer countable or official figures; say so in chat when a round leans on soft numbers.
+- NEXT: Closest round 35. Ideas: TV shows with a number in the title, books with a number in the title, NATO join year, college football titles, tree ages, Emmy wins, directors by films.

@@ -220,6 +220,8 @@ _NEWC = [
   fam('Name a movie that cost closest to'), fam('Name a restaurant chain that got its start'), fam('Name the tarot card'), fam('Name a country or island group made up of')],
  [fam('Name a US national park that became'), fam('Name a retired NFL receiver or tight end'), fam('Name a sport that was invented'), fam('Name a US city or place where the average July'),
   fam('Name a famous album with closest to'), fam('Name a programming language'), fam('Name a road or place with a posted speed limit'), fam('Name the golf club')],
+ [fam('Name a country that keeps closest to'), fam('Name a Formula 1 driver'), fam('Name a country that joined the European Union'), fam('Name a storm rating or official wind term'),
+  fam('Name a movie with a number in its title'), fam('Name a Shakespeare play written'), fam('Name a solid shape or a ball'), fam('Name a US state that is home to')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -251,6 +253,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'bardyear': 'Shakespeare', 'statenps': 'National Parks', 'eujoin': 'Europe', 'faces': 'Shapes', 'movienum': 'Movie Titles', 'timezones': 'Time Zones', 'windscale': 'Wind', 'f1titles': 'Formula 1'})
 CAT_OVERRIDE.update({'receiving': 'Football', 'parkyear': 'National Parks', 'golfclub': 'Golf', 'tracks': 'Albums', 'speedlimit': 'Speed Limits', 'julyhigh': 'Summer Heat', 'sportinvented': 'Sports History', 'proglangyear': 'Tech'})
 CAT_OVERRIDE.update({'tennis1': 'Tennis', 'rangelen': 'Mountain Ranges', 'animallen': 'Animal Sizes', 'chainfounded': 'Restaurants', 'filmbudget': 'Movie Budgets', 'islandscount': 'Islands', 'terms': 'Terms of Office', 'tarot': 'Tarot'})
 CAT_OVERRIDE.update({'rebounds': 'Basketball', 'seaarea': 'Seas', 'volcano': 'Volcanoes', 'disneyorder': 'Disney', 'nobelpeace': 'Nobel Peace Prize', 'derby': 'Horse Racing', 'capletters': 'Spelling', 'numberones': 'Number Ones'})
