@@ -2455,6 +2455,85 @@ Elantra
 Telluride
 Carnival
 Bronco
+Edge
+Traverse
+Blazer
+Trailblazer
+Colorado
+Cruze
+Avalon
+Yaris
+HR-V|hrv
+Passport
+Versa
+Murano
+Armada
+Frontier
+Titan
+Kona
+Palisade
+Forte
+Sportage
+Legacy
+Crosstrek
+Tiguan
+Atlas
+Range Rover|rover
+Navigator
+Town Car
+G-Wagon|g-class|g wagon
+300|chrysler 300
+Compass
+Renegade
+Liberty
+Gladiator
+Dakota
+Journey
+Neon
+Crown Victoria|crown vic
+Thunderbird|t-bird
+Pinto
+Hummer|h2|h3
+Firebird|trans am
+GTO
+El Camino|camino
+Chevelle
+Monte Carlo
+Bel Air
+Nova
+Mini Cooper|cooper
+DeLorean|dmc-12
+Aventador
+Huracan
+Volt
+Maverick
+Transit
+Sprinter
+F-250|f250|super duty|f-350
+Fiesta
+Cavalier
+Cobalt
+Grand Am
+Grand Prix
+Celica
+Xterra
+Eclipse
+Lancer|evo
+Mustang Mach-E|mach-e|mach e
+Lightning|f-150 lightning
+Excursion
+Avalanche
+S-10|s10
+Acadia
+Terrain
+Enclave
+Town & Country|town and country|country
+Sebring
+Land Rover Defender|defender
+Countach
+Testarossa
+Veyron
+Phantom
 Ranger
 Focus
 Fusion
@@ -2497,6 +2576,155 @@ Leaf|nissan leaf
 Bolt|chevy bolt
 Ridgeline
 Fit|honda fit
+Flex
+EcoSport
+Bronco Sport
+Sonic
+Spark
+Trax
+Astro
+Canyon
+Envoy
+LeSabre
+Regal
+Riviera
+Encore
+Envision
+CTS
+Eldorado
+DeVille
+XT5
+Sunfire
+Aztek
+Bonneville
+G6
+Cutlass|cutlass supreme
+Alero
+Dart
+Avenger
+Stratus
+Intrepid
+Magnum
+Hornet
+LeBaron
+Voyager
+Patriot
+Wagoneer|grand wagoneer
+MR2
+Venza
+C-HR|chr
+Matrix
+Echo
+Tercel
+FJ Cruiser
+GR86
+bZ4X
+Element
+Insight
+Prelude
+S2000
+CR-Z|crz
+NSX
+Integra
+RSX
+TSX
+MDX
+RDX
+Juke
+Kicks
+370Z|350z|400z
+GT-R|gtr|skyline
+Cube
+Quest
+G35|g37
+Q50
+QX60
+QX80
+Accent
+Veloster
+Ioniq|ioniq 5
+Santa Cruz
+Venue
+Rio
+Stinger
+Seltos
+Niro
+EV6
+EV9
+Ascent
+BRZ
+Baja
+CX-9|cx9
+CX-30|cx30
+CX-50|cx50
+RX-7|rx7
+RX-8|rx8
+Outlander
+Galant
+3000GT
+Montero
+Touareg
+Microbus|vw bus|id buzz
+Rabbit
+Karmann Ghia
+ID.4|id4
+A4
+A6
+Q5
+Q7
+R8
+3 Series|328i|330i
+5 Series
+7 Series
+M3
+X5
+X3
+Z4
+C-Class
+E-Class
+S-Class
+GLE
+Cayenne
+Macan
+Boxster
+Cayman
+Panamera
+Taycan
+RX 350|rx350
+ES 350|es350
+XC90
+XC60
+Evoque
+F-Type
+E-Type
+Countryman
+Fiat 500|cinquecento
+Giulia
+Stelvio
+Continental
+Aviator
+MKZ
+Grand Marquis
+Cougar
+Sable
+Diablo
+Urus
+Murcielago
+Gallardo
+F40
+Enzo
+Chiron
+Cullinan
+Bentayga
+Continental GT
+DB5
+Vantage
+Gremlin
+Pacer
+Yugo
+R1T
+R1S
+Lucid Air
 """, ['Name a car model (the model, not the brand)'], MIX)
 simple('reality', """
 Survivor

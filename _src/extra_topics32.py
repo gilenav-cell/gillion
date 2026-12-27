@@ -661,7 +661,7 @@ Dunkaroos
 Fruit snacks|welchs fruit snacks|welchs|scooby doo fruit snacks
 Oatmeal Creme Pies|oatmeal cream pie|oatmeal creme pie|oatmeal cream pies
 Cosmic Brownies|cosmic brownie
-Zebra Cakes|zebra cake
+Zebra Cakes|zebra cake|zebra
 Swiss Rolls|swiss cake rolls|swiss roll
 Nutty Buddy|nutty bars|nutty buddies
 Honey Buns|honey bun
@@ -682,6 +682,49 @@ Fudge Rounds
 Powdered donuts|donettes|mini donuts
 Sno Balls|snoballs
 Zingers
+Goldfish|goldfish crackers
+Cheez-Its|cheez its
+Oreos
+Chips Ahoy
+Teddy Grahams
+Animal crackers|animal
+Graham crackers
+Ritz Bits|ritz crackers|ritz
+Pringles
+Doritos
+Cheetos
+Fritos
+Potato chips|lays|chips
+Pretzels
+Popcorn
+Chex Mix
+Veggie Straws
+Takis
+Flamin' Hot Cheetos|hot cheetos
+PB&J|peanut butter and jelly|pbj
+Apple slices|apple
+Banana
+Grapes
+Baby carrots|carrot sticks|carrots
+Ants on a log|celery and peanut butter
+Babybel|mini babybel
+Yogurt
+Trail mix
+Slim Jim|beef jerky
+Fig Newtons|fig bars
+Nilla Wafers
+Nutter Butters
+Keebler cookies|fudge stripes|el fudge
+Famous Amos
+Little Bites|mini muffins
+Airheads
+Warheads
+Z Bar|clif kid|zbar
+Pirate's Booty
+SunChips
+Funyuns
+Bugles
+Combos
 Suzy Q's|suzy qs
 Tastykake|tastykakes|krimpets|kandy kakes
 Entenmann's|entenmanns
@@ -723,6 +766,23 @@ Yan Yan
 Koala's March|koalas march
 Smucker's Goober|goober
 Fruit leather|stretch island
+Nutella & Go
+Grandma's cookies
+Yankee Doodles
+Chocodiles
+Christmas Tree Cakes
+Pecan Spinwheels
+Banana Twins
+Fancy Cakes
+Mondo
+Tampico
+Wonder Ball
+3D Doritos
+Planters Cheez Balls|cheese balls|cheez balls
+Bug Juice
+Pop Rocks
+Bubble Tape|hubba bubba
+Kind bar
 """, ['Name a lunchbox snack or snack cake (the stuff kids trade at school)'], MIX)
 simple('emotion', """
 Happy|happiness|joy|joyful

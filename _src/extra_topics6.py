@@ -429,7 +429,7 @@ Ladies' Home Journal|ladies home journal
 The Hollywood Reporter|hollywood reporter
 """, ['Name a magazine'], POP)
 simple('tvchannel', """
-ESPN
+ESPN|sports
 HBO
 CNN
 Fox
@@ -454,7 +454,7 @@ PBS
 MSNBC
 Hallmark|hallmark channel
 TLC
-Animal Planet
+Animal Planet|animal
 National Geographic|nat geo
 Lifetime
 A&E|a and e
@@ -468,8 +468,35 @@ Syfy|sci fi
 Showtime
 Starz
 Cinemax
-The Weather Channel|weather channel
+The Weather Channel|weather channel|weather
 C-SPAN|cspan
+ESPNU
+ESPNews
+NHL Network
+CBS Sports Network|cbs sports
+NBC Sports|nbcsn
+Fox Business
+NewsNation
+HLN|headline news
+BBC|bbc america
+WE tv
+Court TV
+MTV2
+FXX
+Cooking Channel
+Science Channel
+Smithsonian Channel
+Nat Geo Wild
+Outdoor Channel
+WGN
+UPN
+The WB|wb
+G4
+TeenNick
+Nicktoons
+PBS Kids
+Lifetime Movie Network|lmn
+Local news|local channel|public access
 CNBC
 QVC
 Freeform|abc family
@@ -508,6 +535,60 @@ Adult Swim
 Nick at Nite
 Tennis Channel
 Bloomberg
+Galavision
+UniMas
+OAN|one america news
+Al Jazeera
+Sky News
+BBC News
+Hallmark Movies & Mysteries
+Epix|mgm+
+The Movie Channel
+Sundance|sundancetv
+FXM
+Destination America
+Sportsman Channel
+MotorTrend|velocity
+Viceland
+Pop TV
+Antenna TV
+Cozi TV
+Grit
+Bounce
+Laff
+Comet
+INSP
+RFD-TV
+TBN|trinity broadcasting
+EWTN
+Daystar
+MyNetworkTV
+TechTV
+Fuse
+Revolt
+TV One
+BET Her
+Logo
+Ovation
+Reelz
+AXS TV
+beIN Sports
+YES Network
+NESN
+MSG
+MASN
+Marquee
+Longhorn Network
+Pac-12 Network
+Olympic Channel
+Discovery Family|the hub|discovery kids
+Universal Kids|sprout
+BabyFirst
+Toon Disney
+Fox Kids
+Playboy Channel
+TV Guide Channel|prevue channel
+The Box
 """, ['Name a TV channel or network'], TV_)
 simple('wrestler', """
 Hulk Hogan|hogan

@@ -88,7 +88,7 @@ Naan|garlic naan|nan|naan bread
 Chicken tikka masala|tikka masala|chicken tikka|tikka
 Curry|chicken curry|lamb curry|goat curry
 Samosa|samosas
-Butter chicken|murgh makhani
+Butter chicken|murgh makhani|butter
 Basmati rice|rice
 Tandoori chicken|tandoori
 Biryani|chicken biryani|lamb biryani
@@ -102,7 +102,7 @@ Dal|daal|dal makhani|lentils|dhal|dal tadka
 Paneer|paneer tikka
 Roti|chapati|chapatti
 Pakora|pakoras|paneer pakora
-Raita
+Raita|yogurt
 Chutney|mango chutney|mint chutney|tamarind chutney
 Aloo gobi
 Dosa|masala dosa
@@ -113,7 +113,7 @@ Papadum|poppadom|papad|papadam
 Kebab|seekh kebab|kabob
 Malai kofta|kofta
 Kheer|rice pudding
-Matar paneer|mutter paneer
+Matar paneer|mutter paneer|mutter
 Jalfrezi|chicken jalfrezi
 Madras|chicken madras
 Bhindi masala|okra
@@ -121,6 +121,20 @@ Baingan bharta
 Onion bhaji|bhaji
 Kulfi|mango kulfi
 Puri|poori
+Butter naan
+Cheese naan
+Peshwari naan
+Shrimp curry|prawn curry
+Egg curry
+Lamb chops
+Kadai chicken|karahi|kadai
+Rajma
+Aloo matar
+Chili paneer|chilli paneer
+Rasgulla
+Fish tikka
+Indian beer|kingfisher|taj mahal beer
+Tandoori roti
 Idli
 Chaat|samosa chaat|papdi chaat
 Pani puri|golgappa
@@ -137,7 +151,7 @@ Jalebi
 Vada|medu vada|vada pav
 Uttapam
 Mulligatawny|mulligatawny soup
-Fish curry|goan fish curry
+Fish curry|goan fish curry|fish
 Saag aloo
 Dum aloo
 Chicken 65
@@ -161,6 +175,27 @@ Kati roll|kathi roll
 Tandoori shrimp|tandoori prawns
 Ladoo|laddu
 Barfi|burfi
+Shami kebab
+Chettinad
+Poha
+Lemon rice
+Curd rice|yogurt rice
+Dhokla
+Kachori
+Paan
+Nimbu pani
+Thums Up
+Mukhwas|fennel seeds|saunf
+Rumali roti
+Appam
+Xacuti
+Dopiaza
+Phaal
+Malai tikka|malai chicken
+Hariyali tikka|hariyali chicken
+Amritsari fish
+Mixed grill|tandoori platter
+Paneer paratha
 """, ['Name something on the menu at an Indian restaurant'], FOOD)
 simple('texas', """
 Houston

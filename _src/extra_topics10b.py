@@ -410,17 +410,44 @@ Dollar store|dollar general|family dollar|dollar tree
 Veterinarian|vet|animal hospital
 Bowling alley
 Florist|flower shop
+Taqueria|taco truck|food truck|taco shop
+Donut shop|doughnut shop|dunkin
+Chinese restaurant|chinese food
+Mexican restaurant
+Sandwich shop|sub shop|deli
+Auto parts store|autozone|oreilly|advance auto|napa
+Jail
+Airport
+College|community college|university
+Credit union
+Animal shelter|humane society|pound|shelter
+Skating rink|roller rink|ice rink
+Arcade
+Toy store
+Cell phone store|phone store|verizon store
+Butcher|butcher shop|meat market
+Sporting goods store|gun shop|bait shop
+Garden center|plant nursery|greenhouse
+Craft store|fabric store|hobby lobby|michaels
+Food bank|food pantry
+Dispensary|weed shop
+Senior center
+Spa|day spa|massage
+Home improvement store|home depot|lowes
+Strip club
+ATM
+Parking lot|parking garage
 Nail salon
 Shopping center|mall|strip mall|shopping mall
 Thrift store|goodwill|consignment shop
 Ice cream shop|ice cream parlor
 Pawn shop
 Storage units|self storage|storage facility
-Real estate office|realtor
+Real estate office|realtor|estate|real estate
 Insurance office|insurance agency
 Law office|lawyer|attorney
 Museum
-Community center|rec center|ymca
+Community center|rec center|ymca|community
 Swimming pool|pool
 Ball field|stadium|football field|baseball field
 Train station|bus station|bus stop
@@ -447,6 +474,58 @@ Brewery|winery
 Antique store|antique shop
 Feed store|tractor supply
 Tanning salon
+Payday lender|payday loans|title loans
+Body shop|collision center
+Junkyard|salvage yard|scrapyard
+Bed and breakfast|inn
+VFW|american legion|vfw hall
+Elks lodge|moose lodge|masonic lodge|lodge
+Tax office|h&r block|tax preparer
+Accountant|cpa
+Title company
+Print shop|ups store|fedex
+Mattress store
+Appliance store
+Lumber yard
+Grain elevator|co-op|silo
+Dump|landfill|recycling center|transfer station
+Water treatment plant|sewage plant
+Radio station
+Newspaper office|newspaper
+Fairgrounds
+Mini golf|putt-putt
+Drive-in theater|drive-in
+Playhouse|community theater
+Art gallery
+Music store|guitar store
+Record store
+Comic book store|game store|hobby shop
+Bridal shop|tuxedo rental
+Tailor|alterations|seamstress
+Shoe repair|cobbler
+Locksmith
+Car rental|enterprise
+U-Haul|uhaul
+Motorcycle shop|harley dealer
+Campground|rv park|trailer park|mobile home park
+Dialysis center
+Plasma center|blood bank
+Dog groomer|groomer|pet groomer
+Kennel|dog boarding|doggy daycare
+Dog park
+Skate park
+Tennis courts
+Basketball court
+Gun range|shooting range
+Distillery
+Steakhouse
+Buffet
+BBQ joint|barbecue restaurant|bbq
+Chamber of commerce
+Visitor center
+War memorial|veterans memorial|monument|statue
+Town square|gazebo|bandstand
+Historical society
 """, ["Name a business or public place found in almost any American town"], MIX)
 simple('italy', """
 Rome
@@ -680,7 +759,7 @@ Sailboat
 Hot air balloon
 Rollerblades|roller skates|skates
 Limo|limousine
-Golf cart
+Golf cart|cart
 Jet ski
 Rocket|spaceship|space shuttle
 Sled|sleigh
@@ -694,6 +773,34 @@ Submarine
 Blimp|zeppelin
 Carriage|horse and buggy|buggy|stagecoach
 Monorail
+SUV
+Jeep
+School bus
+Shuttle|shuttle bus
+Carpool|carpooling|ride share
+Hitchhiking|hitchhike
+Go-kart
+Speedboat|motorboat
+Pontoon boat|pontoon
+Private jet
+Light rail
+Piggyback
+Mobility scooter|power chair
+Shopping cart
+Tow truck
+Fire truck
+Police car
+Self-driving car|waymo|robotaxi
+Party bus
+Double-decker bus
+Riding lawn mower|lawn mower|riding mower
+Side-by-side|utv
+Three-wheeler
+Ice skates
+Crawling
+Magic carpet|flying carpet|carpet
+Teleportation|teleport
+Broomstick|broom
 Cable car|gondola
 Running|run|jogging
 Swimming|swim
@@ -731,6 +838,56 @@ Pogo stick
 Jetpack
 Tuk-tuk|tuk tuk
 Airboat
+Dune buggy
+Covered wagon
+Chariot
+Tugboat
+Barge
+Steamboat|riverboat
+Pedal boat|paddle boat
+Water taxi
+Catamaran
+Dinghy
+Lifeboat
+Aircraft carrier
+Seaplane|floatplane
+Biplane
+Fighter jet
+Drone
+Paraglider|paramotor
+Wingsuit
+Funicular
+Aerial tram
+Maglev
+Handcar
+Moving walkway|people mover
+Crutches
+Walker
+Knee scooter
+Stretcher|gurney
+Wheelbarrow
+Llama
+Oxcart|ox
+Reindeer
+Ostrich
+Yak
+Hearse
+Hyperloop
+Swan boat
+Toboggan
+Bobsled|luge
+Snowcat
+Snowshoes
+Stilts
+Penny-farthing
+Tandem bike
+Recumbent bike
+Longboard
+Onewheel
+Garbage truck
+Mail truck
+Ice cream truck
+Forklift
 """, ['Name a way to get from place to place (a vehicle or other mode of transportation)'], MIX)
 simple('bridge', """
 Golden Gate Bridge|golden gate

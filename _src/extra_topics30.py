@@ -867,6 +867,23 @@ Mules
 Chelsea boots
 Water shoes|aqua socks
 Basketball shoes
+Timberlands|timbs
+Air Force 1s|air force ones|air force 1
+Yeezys
+Cross trainers|training shoes
+Walking shoes
+Nursing shoes|nurse shoes
+Non-slip shoes|slip resistant|kitchen shoes
+Motorcycle boots|biker boots
+Dad shoes|new balance
+Hokas
+Hey Dudes|hey dude
+Toms
+Keds
+Skechers
+Snowboard boots
+Trail runners|trail shoes
+Low tops
 Golf shoes
 Bowling shoes
 Ballet slippers|pointe shoes|ballet shoes
@@ -909,4 +926,21 @@ Skate shoes
 Barefoot shoes|minimalist shoes
 Creepers
 D'Orsay
+Go-go boots
+Moon boots
+Waders
+Diabetic shoes
+Winklepickers
+Elevator shoes|lifts
+Pleasers|stripper heels
+Jika-tabi|tabi
+Jazz shoes
+Character shoes
+Ropers
+Engineer boots
+Jump boots|paratrooper boots
+Jungle boots
+White bucks|bucks
+Allbirds
+Rothys
 """, ['Name a kind of shoe or boot'], MIX)

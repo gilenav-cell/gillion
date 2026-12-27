@@ -1814,7 +1814,7 @@ Tom Colicchio
 Padma Lakshmi|padma
 Duff Goldman
 Andrew Zimmern
-Nigella Lawson
+Nigella Lawson|nigella
 Thomas Keller
 Rick Bayless
 Marcus Samuelsson
@@ -1826,6 +1826,15 @@ Sunny Anderson
 Tyler Florence
 Sandra Lee
 Robert Irvine
+Jeff Mauro
+Katie Lee
+Adam Richman
+Ayesha Curry
+Chrissy Teigen
+Rocco DiSpirito
+Swedish Chef
+Snoop Dogg
+Antonia Lofaso
 Cat Cora
 Curtis Stone
 Jacques Pepin
@@ -1868,6 +1877,62 @@ Joshua Weissman
 Babish|binging with babish|andrew rea
 Graham Elliot
 Joe Bastianich
+Gail Simmons
+Kristen Kish
+Richard Blais
+Michael Voltaggio
+Bryan Voltaggio
+Brooke Williamson
+Tiffani Faison
+Eric Adjepong
+Jose Garces
+Marc Forgione
+Nancy Silverton
+Dominique Ansel
+Nadiya Hussain
+Marco Pierre White
+Heston Blumenthal
+Rick Stein
+Ainsley Harriott
+Martin Yan
+Graham Kerr|galloping gourmet
+Justin Wilson
+Paul Prudhomme
+James Beard|beard
+Jeff Smith|frugal gourmet
+Sara Moulton
+Christopher Kimball
+Bridget Lancaster
+Vivian Howard
+Sean Brock
+Edward Lee
+Tiffani Thiessen
+Damaris Phillips
+Nancy Fuller
+Aarti Sequeira
+Melissa d'Arabian
+Todd English
+Fabio Viviani
+Art Smith
+Pat Neely|the neelys|gina neely
+Brian Malarkey
+Eddie Jackson
+Michael Chiarello|chiarello
+Ellie Krieger
+Hubert Keller
+Susan Feniger
+Mary Sue Milliken
+Nick DiGiovanni
+Kenji Lopez-Alt|kenji
+Molly Baz
+Brad Leone
+Sohla El-Waylly|sohla
+Alison Roman
+Uncle Roger
+Rosanna Pansino
+Sam the Cooking Guy|sam zien
+Kent Rollins
+Action Bronson
 """, ['Name a celebrity chef or TV cook'], FOOD)
 simple('scientist', """
 Albert Einstein|einstein

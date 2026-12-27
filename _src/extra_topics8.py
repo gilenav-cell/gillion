@@ -185,6 +185,11 @@ Wushu|sanda
 Lethwei
 Luta Livre
 Greco-Roman wrestling|greco roman
+Folkstyle wrestling|collegiate wrestling|folkstyle
+Slap fighting|power slap
+Shaolin kung fu
+Lucha libre
+Dutch kickboxing
 Pankration
 Systema
 Vale Tudo
@@ -193,7 +198,7 @@ Glima
 Shaolin
 Iaido
 Bare-knuckle boxing|bare knuckle
-Freestyle wrestling
+Freestyle wrestling|freestyle
 Baguazhang
 Hung Gar
 Praying Mantis
@@ -224,6 +229,19 @@ Qigong
 HEMA (historical European martial arts)|hema|longsword
 Jousting
 Stick fighting
+Kyudo
+Xing Yi|xingyiquan
+Choy Li Fut
+Ssireum
+Kun Khmer|pradal serey
+Singlestick
+Hwa Rang Do
+Shorinji Kempo
+Shootfighting
+Buhurt
+Oil wrestling|yagli gures
+Mongolian wrestling|bokh
+Schwingen
 """, ['Name a martial art or combat sport'], SP)
 simple('playground', """
 Tag|freeze tag|tv tag
