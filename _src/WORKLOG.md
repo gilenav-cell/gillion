@@ -858,3 +858,8 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - extra_topics81.py + one `_NEWR` row: hboshow, pantrybrand, kingqueen, mjbeyonce, leobrad, footballlingo, roadsign, pursestuff (80-120 answers each).
 - Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 48 800/800, no scratch text in data.js.
 - Bank: Rare 48, Closest 50. Two Rare rounds to go (49, 50). Used from the build-121 idea list: see builds 123 and 124, plus HBO show, pantry brand, monarch from history, MJ/Beyonce song, DiCaprio/Pitt movie, football lingo, road sign, purse or pocket.
+
+## Build 126 (28 Dec, ~5:15am ET) — Rare round 49
+- extra_topics82.py + one `_NEWR` row: tvcouple, coffeebrand, founders, beerstyle, ninetiesmovie, extremesport, lateexcuse, hospital (80-125 answers each).
+- Checks: failures 0, daily 20/20, lock unchanged, missing old lines 0, smoke r 49 800/800, no scratch text in data.js.
+- Bank: Rare 49, Closest 50. ONE Rare round to go (50).

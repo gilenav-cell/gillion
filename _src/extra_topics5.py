@@ -391,6 +391,9 @@ _NEWR = [
   'Name a king, queen, emperor, pharaoh or other monarch from history (any country, any era)', 'Name a song by Michael Jackson or by Beyonce (solo or with their groups)',
   'Name a movie starring Leonardo DiCaprio or Brad Pitt', 'Name a play, formation or piece of football lingo (anything except a position or a penalty)',
   'Name a road sign or something painted or posted along a road', 'Name something people carry in a purse, wallet or pocket'],
+ ['Name a famous TV couple', 'Name a brand of coffee or a coffee shop chain', 'Name a Founding Father or another famous figure from the American Revolution',
+  'Name a style or type of beer (a style, not a brand)', 'Name a movie that came out in the 1990s', 'Name an extreme sport or outdoor adventure activity',
+  'Name an excuse people give for being late or for missing work', "Name something you see in a hospital or a doctor's office"],
 ]
 for _row in _NEWR:
     assert len(_row) == 8
