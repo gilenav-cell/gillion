@@ -391,3 +391,13 @@ Lessons from this pass:
 - The LAST lines of a Rare list score 100, so weak-fit answers must never sit at the tail (dropped generic pies from thanksgiving, features from appleprod, a Moon "sea").
 - Single-letter or generic-word keys are magnets: "K Street" caught every "x street", "Road to Hana" caught "road", "Avenue Q" caught "avenue", "New Dorp" caught "new york" at 100 points, "Lava field" caught "field", "Dongle" caught "google", "Perses"/"Nereus" caught "perseus", "Hermod" caught "hermes", "Snotra" caught "surtur", "Lumaconi" caught "lo mein", "Tortelli" caught "tortilla". All removed or renamed.
 - First-name aliases ("michael", "larry", "harry", "gordon") are magnets for other first names; use surname aliases instead.
+
+## Build 62 (27 Dec, 00:22 UTC): deepening pass 8, +1,856 answers on 25 lists
+sponge 22→64, looney 22→62, parks 27→72, stranger 28→74, seinfeld 28→83, office 30→100, toystory 33→81, shrek 33→61, friends 34→92, mario 35→109, dc 38→106, peanuts 40→60, swchar 42→200, got 48→137, simpsons 51→142, marvel 56→171, hp 59→189, villain 36→106, ballsport 37→99, bone 58→64, pie 59→149, vegas 63→118, dcsight 64→160, skiresort 68→256, cake 69→181. All lists together: 48,015.
+Files: deepen_08.py, deepen_08b.py, fix_08a.py, fix_08b.py, fix_08c.py. Same routine as pass 7 (deepen2 → build → test_engine2 → regress → newwords → probe → alias_fix → freeze_check → smoke → deploy).
+What the checks caught this time:
+- Character lists are mostly first names and surnames, so every added relative breaks a unique-word match: "beesly", "hudson", "flenderson", "martin", "hannon" (office), "lannister", "targaryen", "bolton", "tarly", "tyrell" (got), "granger", "longbottom", "lovegood", "black", "dumbledore" (hp), "captain"/"general"/"admiral" (swchar). Each got an explicit alias on the main character.
+- Magnets removed: Nancy Suzy Fish ("fish" → 100), Goofy Gophers ("goofy"), Brett ("burt"), Garbage the cat ("george"), Mr. Mike ("mike"), Vixen ("vision"), Wonder Man and Spider-Woman ("wonder woman"), Harry Strickland ("harry"), H-O-R-S-E ("horseshoes"), Memorial Bridge ("memorial"), St. John's Church ("church"), The School Building ("school").
+- An alias can itself become a magnet: "+star" on Star-Lord caught "stark", "+resort" on Resorts World caught "desert". Re-run regress after every alias_fix.
+- Hogwarts founders moved from the tail to mid-list so typing a house name is not a 90-point answer.
+Lists not yet touched today (candidates for pass 9): modernfam, bigbang, hunger, bbad, familyguy, batvillain, muppet (already have deep tails) and whatever `sizes` shows as thinnest.
