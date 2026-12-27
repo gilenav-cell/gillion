@@ -666,3 +666,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - lockcheck: Closest subjects 208, asked twice 8 (strings, console, seasonlen, zodiac, scoville, monopoly, unitlen, landmark = row r=5). Daily 20/20, failures 0, smoke c 1, 3, 5, 15, 22, 24 = 800/800.
 - From memory, rounded: subway station counts, album counts, heart rates, Oscar acting nominations.
 - NEXT: r=5 (8 slots) clears the last repeats. Then Closest rounds 28-50 (append `_NEWC` rows, 8 new subjects each), then Rare 44-50.
+
+## Build 95 (27 Dec, ~3:00pm ET) — LAST repeat slots replaced (row r=5)
+- extra_topics53.py: canals (shown 50 mi), proteams (4, abs 4), pitcherwins (200), breath (20 min), seriesbooks (7), floors (100), horsepower (150), stateneighbors (7, abs 4). `_FRESH[(lane, 5)]`.
+- lockcheck: Closest subjects 216, asked twice 0. All 27 Closest rounds are now 8 unique subjects each. Daily 20/20, failures 0, smoke c 1, 8, 10, 11, 16, 24, 25 = 800/800.
+- Note: a Rare list named `bookseries` already exists, so the Closest one is `seriesbooks`. Several Closest subjects share a theme with a Rare list (quarterbacks, Bible books, airports, languages, book series): same theme, different question. Gil has not objected to that kind of overlap; avoid adding more where there is a choice.
+- NEXT: Closest rounds 28-50 = append `_NEWC` rows of 8 new subjects (see how round 27 was added in extra_topics44.py / extra_topics5.py), then Rare 44-50.

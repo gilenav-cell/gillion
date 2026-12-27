@@ -165,6 +165,9 @@ _FRESH = {
     (0, 4): fam('Name a city whose subway or metro has'), (2, 4): fam('Name a singer or band who had released closest to'), (3, 4): fam('Name an animal (or kind of person) whose heart beats'),
     (4, 4): fam('Name an actor with closest to'), (5, 4): fam('Name a gadget, instrument or other thing with closest to'), (6, 4): fam('Name a poem or kind of poem with closest to'),
     (7, 4): fam('Name something with holes in it that has closest to'),
+    (0, 5): fam('Name a canal that is closest to'), (1, 5): fam('Name a city or metro area with closest to'), (2, 5): fam('Name a retired pitcher who won closest to'),
+    (3, 5): fam('Name an animal (or person) that can hold its breath'), (4, 5): fam('Name a book series with closest to'), (5, 5): fam('Name a building (real or fictional) with closest to'),
+    (6, 5): fam('Name a car or other vehicle with closest to'), (7, 5): fam('Name a US state that borders closest to'),
 }
 _BASE = [list(l) for l in CLOSE_LANES]
 for _li, _lane in enumerate(_BASE):
@@ -236,6 +239,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'canals': 'Canals', 'proteams': 'Pro Teams', 'pitcherwins': 'Baseball', 'breath': 'Deep Breaths', 'seriesbooks': 'Book Series', 'floors': 'Skyscrapers', 'horsepower': 'Horsepower', 'stateneighbors': 'Neighbors'})
 CAT_OVERRIDE.update({'subway': 'Subways', 'albums': 'Albums', 'heartrate': 'Heartbeats', 'oscarnoms': 'Oscars', 'keys': 'Buttons', 'poemlines': 'Poetry', 'holes': 'Odd Counts'})
 CAT_OVERRIDE.update({'flagstars': 'Flags', 'tdpasses': 'Football', 'grammys': 'Music', 'legs': 'Creatures', 'episodes': 'TV', 'biblechapters': 'The Bible', 'alphabets': 'Languages', 'airports': 'Airports'})
 CAT_OVERRIDE.update({'deserts': 'Deserts', 'boxwins': 'Boxing', 'stairs': 'Landmarks', 'bodylen': 'The Body', 'legopieces': 'LEGO', 'brandlife': 'Brands', 'carats': 'Jewels', 'mpg': 'Cars'})
