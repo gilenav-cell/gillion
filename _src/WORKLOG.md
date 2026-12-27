@@ -401,3 +401,12 @@ What the checks caught this time:
 - An alias can itself become a magnet: "+star" on Star-Lord caught "stark", "+resort" on Resorts World caught "desert". Re-run regress after every alias_fix.
 - Hogwarts founders moved from the tail to mid-list so typing a house name is not a 90-point answer.
 Lists not yet touched today (candidates for pass 9): modernfam, bigbang, hunger, bbad, familyguy, batvillain, muppet (already have deep tails) and whatever `sizes` shows as thinnest.
+
+## Build 63 (27 Dec, 00:30 UTC): deepening pass 9, +343 answers on 13 everyday lists
+hanks 47→61, kardashian 49→62, resolution 50→53, potato 55→83, babyanimal 56→70, catbreed 58→87, bowlgame 59→91, watersport 59→97, playground 63→95, wingflavor 63→87, partygame 65→104, chinese 66→99, cookout 66→110. All lists together: 48,358.
+Files: deepen_09.py, deepen_09b.py, fix_09a.py, fix_09b.py (written by the new `alias_if_unknown.js cand.json out.py`, which only adds aliases that are not accepted today, so no key can clash), fix_09c.py.
+- `resolution` is a curated list of merged ideas ("Quit sugar or caffeine", "Meditate or do yoga"). New separate entries for the same idea were removed again and turned into aliases on the existing lines instead. Do the same for any list whose lines are merged concepts.
+- `disney` is not a `simple()` list (extra_topics.py line ~1864, `dis` pairs of name and year, shared with a Closest subject), so deepen2 cannot touch it. Missing films to add by hand, each WITH its year: Moana 2 (2024), Zootopia 2 (2025), Wish (2023) if absent, Dinosaur (2000), Home on the Range (2004), Fantasia 2000 (1999), The Rescuers Down Under (1990), Ichabod and Mr. Toad (1949), Fun and Fancy Free (1947), Melody Time (1948), Make Mine Music (1946), The Three Caballeros (1944), Saludos Amigos (1942). Check the Closest targets stay valid (freeze_check) before shipping.
+- Removed as magnets: Toyger ("tiger"), Cheetoh ("cheetah"), Butter chicken ("chicken"), Salad Bowl, Borat and Simpsons Movie cameos.
+Pass 10 candidates (untouched today, open-ended): gum, southern, dwelling, doctor, chore, bagel, soda, golfterm, robot, sushi, moneyslang, emotion, schoolsupply, bank, appliance, boardgame, weather, then firstlady, punct, statenick, pitch, greys, agency, babygear and the next rows of the size listing (node snippet in this log: lists sorted by size, skipping the frozen ten and everything in /tmp/l0*.txt).
+Closed sets that cannot be deepened: fellowship, poker, boyband, province, princess, dwarfdeer, acc, nba, nhl, statecap, veep, africa, bible, natpark.
