@@ -173,7 +173,9 @@ _NEWC = [
   fam('Name something sold or packed in a standard count'), fam('Name something (a disc, a gadget, a game, a file)')],
  [fam('Name a river that is closest to'), fam('Name a tennis player or golfer'), fam('Name a famous landmark, building or bridge that was finished'),
   fam('Name an animal whose typical adult weight'), fam('Name a famous toy, board game or fad'), fam("Name a city where the clocks on New Year's Day"),
-  fam('Name a famous purchase, sale, contract, prize or price tag'), fam('Name a ball (from any sport')],
+  fam('Name a famous purchase, sale, contract, prize or price tag'), fam('Name a ball (from any sport')], [fam('Name an island with an area closest to'), fam('Name a famous athlete who had won closest to'), fam('Name a US state that became a state'),
+  fam('Name a star, nebula, galaxy'), fam('Name a famous video game that first came out'), fam('Name a famous person from history or pop culture (no longer living)'),
+  fam('Name a famous novel (or any famous storybook)'), fam('Name a famous cartoon, comic or storybook character')],
 ]
 for _row in _NEWC:
     assert len(_row) == 8
@@ -204,6 +206,7 @@ CAT_OVERRIDE.update({'college': 'Schools', 'ageat': 'People', 'lasts': 'Everyday
 CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
+CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
 CAT_OVERRIDE.update({'duo': 'Famous Pairs', 'gamechar': 'Video Games', 'swiftsong': 'Music'})
 CAT_OVERRIDE.update({'longword': 'Books & Words', 'seconds': 'Everyday Numbers', 'numeral': 'History', 'healthnum': 'Health'})
 CAT_OVERRIDE.update({'casino': 'Sports & Games', 'fabric': 'Everyday', 'oscarwins': 'Pop Culture', 'vehlen': 'Everyday Numbers'})
