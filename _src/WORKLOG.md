@@ -522,3 +522,15 @@ Big name lists need three fix rounds, not one: (a) every old surname that a new 
 Known soft spot left in: Dennis Miller and Harvey Korman sit in the rare tail, so "miller" and "korman" score 100. Move them to the middle in a later pass.
 
 **State at the end of 26 Dec:** build 82 live. Bank 43 Rare, 25 Closest. Stopped for the night at Gil's 11pm ET cut-off. Only job left overnight: add the missing Disney films to `disney` when nobody is playing.
+
+## Build 83 (27 Dec, 08:35 UTC = 3:35am ET): the missing Disney films
+
+`disney` 52→63 rows, which is now the whole Walt Disney Animation Studios list (64 films; the two Winnie the Pooh films share one row). Added in `DIS` in extra_topics.py: Winnie the Pooh (1977 and 2011, inserted after The Rescuers so the obvious title is not a jackpot), then at the end The Rescuers Down Under, Fantasia 2000, Dinosaur, Home on the Range, The Adventures of Ichabod and Mr. Toad, Fun and Fancy Free, Melody Time, Make Mine Music, Saludos Amigos, The Three Caballeros. `dis` now parses a list of years per film (Saludos Amigos 1942/1943, The Three Caballeros 1944/1945, Fantasia 2000 1999/2000, Pooh 1977/2011).
+
+**Correction to the earlier notes (builds 63 and 64 sections):** there is NO live Closest question "Walt Disney Animation movie released closest to 1945". The `closest(... 'k-disney' ...)` calls still run, but `k-disney` belongs to the `movieyear` family and the bank keeps only the `movieyear` subject from that family, so no Disney Closest prompt is in data.js (0 before, 0 after). The list was held back all evening for nothing; it only feeds the one Rare question. Gil was told at 10:40pm that the "closest to 1945" best answer would change; corrected in the 3:35am message.
+
+Checks: engine failures 0; regress on disney 253 checked, 0 changed; Daily identical 20/20; round slots 1632/1632; `missing old lines 0`; smoke 800/800 on all 43 Rare rounds and on c 1 and c 25. All lists together: 58,526.
+
+Known soft spot: single words from the new titles land on them through the one-word rule, at tail scores ("home" and "range" → Home on the Range 90, "music" → Make Mine Music 100, "time" → Melody Time 95). Only "home" is a plausible wrong guess (the DreamWorks film). Left in because the films are real answers.
+
+Nothing else was built overnight and no further check-in is scheduled. Gil's "keep building all day" covered 26 Dec; wait for him.
