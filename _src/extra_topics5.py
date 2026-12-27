@@ -153,6 +153,9 @@ _FRESH = {
     (0, 0): fam('Name a city that sits closest to'), (1, 0): fam('Name a retired NBA player who scored'), (2, 0): fam('Name a famous discovery or find'),
     (3, 0): fam('Name an animal that typically has closest to'), (4, 0): fam('Name a movie that made closest to'), (5, 0): fam('Name an empire, era, dynasty or war'),
     (6, 0): fam('Name something that spins at closest to'), (7, 0): fam('Name an animal that sleeps closest to'),
+    (0, 1): fam('Name a lake that covers closest to'), (1, 1): fam('Name a retired athlete who played closest to'), (2, 1): fam('Name a wild animal with closest to'),
+    (3, 1): fam('Name something that sounds, hums, flickers or broadcasts'), (4, 1): fam('Name a video game that has sold closest to'), (5, 1): fam('Name a city founded closest to'),
+    (6, 1): fam('Name a currency (or its country) where one US dollar buys'), (7, 1): fam('Name a person, job or way of putting out words'),
 }
 _BASE = [list(l) for l in CLOSE_LANES]
 for _li, _lane in enumerate(_BASE):
@@ -224,6 +227,7 @@ CAT_OVERRIDE.update({'superpower': 'Pop Culture'})
 CAT_OVERRIDE.update({'bytes': 'Tech', 'salary': 'Jobs'})
 CAT_OVERRIDE.update({'tzdiff': 'Time Zones', 'pricetag': 'Big Money'})
 CAT_OVERRIDE.update({'gameyear': 'Video Games', 'livedto': 'People', 'bookyear': 'Books & Words', 'toonyear': 'Characters', 'lightyears': 'Science'})
+CAT_OVERRIDE.update({'lakearea': 'Lakes', 'careerlen': 'Sports', 'wildcount': 'Wildlife', 'hertz': 'Science', 'gamesales': 'Video Games', 'cityfounded': 'Cities', 'fxrate': 'Money', 'wpm': 'Words'})
 CAT_OVERRIDE.update({'latitude': 'Places', 'nbapoints': 'Sports', 'discovery': 'Discoveries', 'littersize': 'Nature', 'teeth': 'Nature', 'boxoffice': 'Movies', 'eralen': 'History', 'buildtime': 'Landmarks', 'rpm': 'Science', 'sleephours': 'Nature'})
 CAT_OVERRIDE.update({'collegeyear': 'Colleges', 'tvyear': 'TV', 'species': 'Nature', 'visitors': 'Travel', 'solardiam': 'Space', 'watts': 'Science', 'tracklen': 'Racing'})
 CAT_OVERRIDE.update({'mediayear': 'Media', 'pokedex': 'Pokémon', 'filmcount': 'Movies', 'setyear': 'Sci-Fi', 'psi': 'Science', 'stadiumcap': 'Sports', 'dinolen': 'Dinosaurs'})
