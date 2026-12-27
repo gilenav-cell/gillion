@@ -813,3 +813,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - New approach for soft-but-fun numbers (employees, followers): only with RATIO scoring, where a 10% error costs under 10 points. Flagged to Gil as approximate.
 - Ideas left: heavyweight champs, Olympic 100m champions, sneaker launch years, AKC breed ranks, continent country counts (tiny), Harry Potter chapter counts (tiny), Pokemon per generation, Scrabble tile counts, album weeks at No. 1, everyday prices (ratio), college acceptance rates (ratio), sugar grams (ratio).
 - Bank: Rare 43, Closest 47 (376 subjects).
+
+## Build 118 (28 Dec, ~12:20am ET) — Closest round 48
+- extra_topics74.py + one `_NEWC` row: yulefilm (shown 2003, abs 20), ufcchamp (2015, abs 10), shelfprice ($100, ratio 3), debutyear (2008, abs 16), snlhosts (10 times, ratio 2), venueyear (2000, abs 30), wearout (10 years, ratio 3), adyear (2005, abs 25).
+- `pricetag` was already a list name (extra_topics37); grep caught it before the build. Soft subjects (prices, SNL host counts, replacement ages) use ratio scoring.
+- Ideas left for rounds 49-50: heavyweight champs, Olympic 100m champions, sneaker launch years, roller coasters by opening year (non-Disney; Kings Dominion and Busch Gardens for the Virginia crowd), Roman/Greek? no; data sizes (ratio), net worths (ratio), college acceptance rates (ratio), sugar grams (ratio), continent country counts, Harry Potter chapter counts, Pokemon per generation, Scrabble tile counts, album weeks at No. 1, NBA career-high games, World Cup goals, celebrity kid counts.
+- Bank: Rare 43, Closest 48 (384 subjects).
