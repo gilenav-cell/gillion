@@ -1167,33 +1167,103 @@ simple('office', """
 Michael Scott|michael
 Dwight Schrute|dwight
 Jim Halpert|jim
-Pam Beesly|pam|pam halpert
+Pam Beesly|pam|pam halpert|beesly
 Kevin Malone|kevin
-Angela Martin|angela
+Angela Martin|angela|martin
 Andy Bernard|andy
-Stanley Hudson|stanley
+Stanley Hudson|stanley|hudson
 Creed Bratton|creed
-Oscar Martinez|oscar
-Toby Flenderson|toby
+Oscar Martinez|oscar|martinez
+Toby Flenderson|toby|flenderson
 Kelly Kapoor|kelly
 Ryan Howard|ryan
 Phyllis Vance|phyllis
-Meredith Palmer|meredith
+Meredith Palmer|meredith|palmer
 Darryl Philbin|darryl|daryl
-Erin Hannon|erin
+Erin Hannon|erin|hannon
 Jan Levinson|jan
 Holly Flax|holly
 Gabe Lewis|gabe
 Karen Filippelli|karen
-Roy Anderson|roy
-David Wallace
+Roy Anderson|roy|anderson
+Jo Bennett|jo
+Charles Miner|charles
+Deangelo Vickers|deangelo
+Prison Mike
+Date Mike
+Michael Scarn
+Recyclops
+Hank the security guard|hank
+Carol Stills|carol
+Cece Halpert|cece
+The Scranton Strangler|scranton strangler
+Senator Robert Lipton|the senator|senator|robert lipton
+Nate Nickerson|nate
+Val Johnson|val
+Cathy Simms|cathy
+Josh Porter|josh
+Katy the purse girl|katy|purse girl|katy moore
+Helene Beesly|helene|pams mom
+Sprinkles
+Bandit
+Goldenface
+David Wallace|david
 Todd Packer|packer
-Robert California
+Robert California|robert
 Nellie Bertram|nellie
 Mose Schrute|mose
 Bob Vance|bob vance vance refrigeration
 Pete Miller|pete|plop
 Clark Green|clark
+Danny Cordray|danny
+Jordan Garfield|jordan
+Donna Newton|donna
+Hide|hidetoshi
+Madge
+Lonny
+Glenn
+Nick the IT guy
+Sadiq
+Ed Truck
+Hunter
+Devon
+Tony Gardner
+Martin Nash
+Hannah Smoterich-Barr|hannah
+Isabel Poreba|isabel
+Penny Beesly
+Philip Halpert
+Astrid
+Luke Cooper
+Sasha Flenderson|sasha
+Jada
+Esther Bruegger|esther
+Zeke Schrute|zeke
+Rolf Ahl|rolf
+Trevor
+Gil
+Brian the boom guy|boom guy
+Michael Klump
+Blind Guy McSqueezy
+Samuel L. Chang
+Billy Merchant
+Elizabeth the stripper
+Vikram
+Troy Underbridge
+Kendall
+Kenny Anderson
+Mr. Brown
+David Brent
+Robert Dunder|dunder
+Robert Mifflin
+Princess Lady
+Jake Palmer
+Melissa Hudson
+Cynthia
+Brenda Matlowe|brenda
+Fred Henry
+Merv Bronte
+Aunt Shirley
 """, ['Name a character from The Office (US)'], POP)
 simple('fruit', """
 Apple

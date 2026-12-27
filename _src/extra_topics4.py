@@ -894,9 +894,9 @@ The River Kwai|kwai|river kwai
 Rubicon
 """, ['Name a river'], GEO)
 simple('got', """
-Jon Snow|jon
-Daenerys|daenerys targaryen|khaleesi|dany
-Tyrion|tyrion lannister
+Jon Snow|jon|aegon
+Daenerys|daenerys targaryen|khaleesi|dany|targaryen
+Tyrion|tyrion lannister|lannister
 Cersei|cersei lannister
 Arya|arya stark
 Sansa|sansa stark
@@ -911,7 +911,7 @@ Littlefinger|petyr baelish
 Hodor
 Robb Stark|robb
 Theon|theon greyjoy
-Samwell Tarly|sam|samwell
+Samwell Tarly|sam|samwell|tarly
 Tywin|tywin lannister
 The Night King|night king
 Varys
@@ -919,29 +919,118 @@ Catelyn Stark|catelyn
 Jorah|jorah mormont
 Melisandre|the red woman
 Ygritte
-Margaery|margaery tyrell
+Margaery|margaery tyrell|tyrell
 Davos|davos seaworth
 Stannis|stannis baratheon
 Bronn
-Ramsay|ramsay bolton
+Ramsay|ramsay bolton|bolton
 The Mountain|mountain|gregor clegane
 Tormund
 Missandei
 Grey Worm
-Oberyn|oberyn martell
+Oberyn|oberyn martell|martell
 Gendry
-Robert Baratheon|king robert
+Robert Baratheon|king robert|baratheon
 Olenna|olenna tyrell
+Drogon
+Ghost
+Jaqen H'ghar|jaqen
+Daario Naharis|daario
+Hot Pie
+Walder Frey
+Roose Bolton
+Lysa Arryn|lysa
+Robin Arryn|sweetrobin
+Yara Greyjoy|yara|asha greyjoy
+Qyburn
+Maester Aemon|aemon
+Jeor Mormont|lord commander mormont|the old bear
+Benjen Stark|benjen|uncle benjen
+Meera Reed|meera
+Jojen Reed|jojen
+Osha
+Beric Dondarrion|beric
+Mance Rayder|mance
+Shireen
+Loras Tyrell|loras
+Ellaria Sand|ellaria
+Barristan Selmy|barristan
+Syrio Forel|syrio
+Myrcella
+Septa Unella|shame nun|the shame nun
+The Three-Eyed Raven|three eyed raven
+Wun Wun
+Rhaegal
+Viserion
+Nymeria
+Dolorous Edd|edd tollett
 Podrick
 Euron|euron greyjoy
 Gilly
 Viserys
 Renly
-Lyanna Mormont
+Lyanna Mormont|lyanna
 Shae
 Tommen
 Rickon
 High Sparrow
+Grand Maester Pycelle|pycelle
+Maester Luwin|luwin
+Lyanna Stark
+Rhaegar Targaryen|rhaegar
+The Mad King|aerys|mad king
+Old Nan
+Edmure Tully|edmure
+The Blackfish|brynden tully|blackfish
+Balon Greyjoy|balon
+Thoros of Myr|thoros
+Yoren
+Ros
+Ser Dontos|dontos
+Ilyn Payne
+Meryn Trant
+Janos Slynt
+Alliser Thorne|thorne
+Olly
+Pyp
+Grenn
+Craster
+Rattleshirt|lord of bones
+Styr
+Karsi
+Leaf
+Selyse
+Salladhor Saan
+Xaro Xhoan Daxos
+Pyat Pree
+Illyrio
+Mirri Maz Duur|mirri
+Irri
+Doreah
+Rakharo
+Hizdahr zo Loraq|hizdahr
+Kraznys
+Dickon Tarly|dickon
+Randyll Tarly
+Lancel Lannister|lancel
+Kevan Lannister|kevan
+Septa Mordane
+Rodrik Cassel|rodrik
+Jory Cassel
+Lady Crane
+Locke
+Myranda
+Mace Tyrell
+Doran Martell
+The Sand Snakes|sand snakes|obara|tyene
+The Waif|waif
+Shaggydog
+Grey Wind
+Qhono
+Maester Wolkan
+Archmaester Ebrose
+Lommy
+Anguy
 """, ['Name a character from Game of Thrones'], TV_)
 simple('mexfood', """
 Taco|tacos
@@ -1737,11 +1826,35 @@ Shy Guy
 Birdo
 Boo|king boo
 Kamek
+Koopalings|the koopalings|koopa kids|larry koopa|iggy|lemmy|ludwig|morton|roy koopa|wendy koopa
+Dixie Kong
+Funky Kong
+Cranky Kong
+Baby Peach
+Baby Daisy
+Metal Mario
+Dr. Mario
+Toadsworth
+Professor E. Gadd|e gadd|professor e gadd
+Cheep Cheep
+Blooper
+Thwomp
+Luma|lumas
+King K. Rool|k rool
+Donkey Kong Jr.|dk jr
+Monty Mole
+Buzzy Beetle|buzzy
+Spiny
+Pokey
+Whomp
+Koopa Paratroopa|paratroopa
+Paper Mario
+Lumalee
 Lakitu
 Piranha Plant
 Dry Bones
 Pauline
-Chain Chomp
+Chain Chomp|chomp
 Bob-omb|bobomb
 Bullet Bill
 Hammer Bro|hammer bros
@@ -1752,6 +1865,56 @@ Baby Luigi
 Captain Toad
 Nabbit
 Cappy
+Pink Gold Peach
+Baby Rosalina
+Tanooki Mario
+Boom Boom
+Pom Pom
+Poochy
+Plessie
+Wart
+Tatanga
+Mouser
+Fawful
+Geno
+Mallow
+Count Bleck
+Dimentio
+Vivian
+Goombella
+Starlow
+Cackletta
+Polterpup
+Gooigi
+Foreman Spike
+Prince Florian|florian
+Talking Flower
+Captain Syrup
+Paragoomba
+Fire Bro
+Boomerang Bro
+Chargin' Chuck|charging chuck
+King Bob-omb
+Banzai Bill
+Fuzzy
+Swoop
+Lava Bubble|podoboo
+Ninji
+Snifit
+Mechakoopa
+Reznor
+Angry Sun
+Tiara
+The Broodals|broodals
+Honey Queen
+Lubba
+MIPS
+Dorrie
+Koopa the Quick
+F.L.U.D.D.|fludd
+Shadow Mario
+Gooper Blooper
+Stanley the Bugman
 """, ['Name a character from the Super Mario games'], POP)
 simple('chips', """
 Lay's|lays
@@ -2603,9 +2766,24 @@ Jonathan|jonathan byers
 Eddie|eddie munson
 Robin|robin buckley
 Billy|billy hargrove
-Vecna|henry creel|one
+Vecna|henry creel|one|henry|mr whatsit
 Barb|barbara
 Erica|erica sinclair
+Chrissy Cunningham|chrissy
+Alexei
+Jason Carver|jason
+Dr. Owens|sam owens|owens
+Ted Wheeler|ted
+Holly Wheeler|holly
+Demodogs|demodog
+Tommy H.|tommy
+Vickie
+Dustin's mom (Claudia Henderson)|claudia henderson|claudia|dustins mom
+Benny Hammond|benny
+Lonnie Byers|lonnie
+Neil Hargrove|neil|billys dad
+Yuri
+Enzo (Dmitri)|enzo|dmitri|dmitri antonov
 Murray|murray bauman
 Demogorgon|the demogorgon
 Dr. Brenner|brenner|papa
@@ -2617,6 +2795,37 @@ The Mind Flayer|mind flayer
 Kali|eight
 Mr. Clarke
 Dart|dartagnan
+Victor Creel
+Wayne Munson|uncle wayne|wayne
+Grigori|the russian terminator
+Mayor Kline|larry kline|kline
+Heather Holloway|heather
+Mrs. Driscoll|doris driscoll|driscoll
+Terry Ives
+Becky Ives
+Keith
+Fred Benson
+Patrick McKinney
+Angela
+Eden
+Lt. Colonel Sullivan|sullivan
+Ms. Kelley|ms kelly
+Susan Hargrove
+Officer Powell|powell
+Officer Callahan|callahan
+Flo
+Connie Frazier|connie
+Mr. Sinclair
+Mrs. Sinclair
+Mews
+Chester
+Yertle|yurtle
+Demobats
+Dr. Kay
+Derek Turnbow|derek
+Tom Holloway
+Virginia Creel
+Alice Creel
 """, ['Name a character from Stranger Things'], TV_)
 simple('thanksgiving', """
 Turkey
@@ -3318,7 +3527,7 @@ Cyborg
 Shazam
 Green Arrow|arrow
 Nightwing
-Black Adam
+Black Adam|adam
 Martian Manhunter
 Hawkman
 Hawkgirl
@@ -3329,6 +3538,29 @@ Raven
 Starfire
 Beast Boy
 Constantine|john constantine
+Kid Flash
+Doctor Fate|dr fate|doctor
+Krypto|krypto the superdog
+Mera
+Wonder Twins|zan and jayna
+Stargirl
+Power Girl
+Rorschach
+Doctor Manhattan|dr manhattan
+Aqualad
+Batman Beyond|terry mcginnis
+Arsenal|speedy|roy harper
+Wonder Girl|donna troy
+Mister Miracle|mr miracle
+Captain Atom
+Steel
+Mr. Terrific|mister terrific
+Jonah Hex
+Lobo
+Miss Martian
+The Question
+Katana
+Red Robin
 Swamp Thing
 Batwoman
 Booster Gold
@@ -3341,6 +3573,51 @@ Black Lightning
 Huntress
 Red Hood
 Peacemaker
+Big Barda
+Orion
+Red Tornado
+Elongated Man
+Animal Man
+Deadman
+The Spectre|spectre
+Hawk and Dove
+Metamorpho
+Nite Owl
+Silk Spectre
+Ace the Bat-Hound
+Impulse
+Jay Garrick
+Bumblebee
+Robotman
+Negative Man
+Elasti-Girl
+Atom Smasher
+Hourman
+Wildcat
+Phantom Stranger
+Etrigan the Demon|etrigan|demon
+Adam Strange
+Sgt. Rock
+Mary Marvel
+Spoiler
+Batwing
+Tempest
+Jon Kent
+Icon
+Vigilante
+Starman
+Doctor Mid-Nite|dr midnite
+Jade
+Obsidian
+Jericho
+Apache Chief
+Black Vulcan
+El Dorado
+Zatara
+Ragman
+Judomaster
+Blackhawk
+Gleek
 """, ['Name a DC Comics hero'], POP)
 simple('seinfeld', """
 Jerry|jerry seinfeld
@@ -3357,7 +3634,25 @@ J. Peterman|peterman
 Jackie Chiles
 Babu|babu bhatt
 Kenny Bania|bania
-Susan|susan ross
+Susan|susan ross|ross
+Art Vandelay|vandelay
+Keith Hernandez
+Mulva (Dolores)|mulva|dolores
+The Maestro|maestro|bob cobb
+The Close Talker|close talker
+The Low Talker|low talker
+Man Hands|man hands girl|gillian
+Mr. Wilhelm|wilhelm
+Mr. Kruger|kruger
+Izzy Mandelbaum|mandelbaum|izzy
+H.E. Pennypacker|pennypacker
+Dr. Van Nostrand|van nostrand|martin van nostrand
+Bob Sacamano|sacamano
+Little Jerry Seinfeld (the rooster)|little jerry|little jerry seinfeld
+Nana
+Babs Kramer|babs|kramers mom
+Russell Dalrymple|russell|dalrymple
+Mr. Bookman (the library cop)|bookman|library cop|mr bookman
 Morty Seinfeld|morty
 Helen Seinfeld|helen
 George Steinbrenner|steinbrenner
@@ -3371,6 +3666,43 @@ Sue Ellen Mischke
 Poppie
 Jack Klompus
 Mr. Lippman|lippman
+Mr. Ross|henry ross|susans dad
+Mrs. Ross|susans mom
+Jake Jarmel
+Sally Weaver
+The Drake
+Marla the Virgin|marla|the virgin
+Sidra
+Rabbi Kirschbaum|the rabbi|rabbi
+Darin the intern|darin
+Slippery Pete
+Bob and Cedric|cedric
+Ramon the pool guy|ramon|pool guy
+Mr. Thomassoulo|thomassoulo
+Dr. Reston|reston
+Alton Benes|elaines dad
+Kel Varnsen|varnsen
+The Wig Master|wig master
+The Jimmy
+Donna Chang
+Jean-Paul|jean paul
+Ping
+Noreen
+Dan the High Talker|high talker
+Fragile Frankie Merman|frankie merman|merman|frankie
+Lanette
+Stan the caddy
+Gary Fogel
+Brody
+Sid Fields
+Manya
+Mabel Choate
+Rusty the horse|rusty
+Tor Eckman
+Franklin Delano Romanowski|fdr
+Sal Bass
+Lomez
+Cousin Jeffrey
 """, ['Name a character from Seinfeld'], TV_)
 simple('coffee', """
 Latte
@@ -4222,18 +4554,63 @@ Lil' Sebastian|lil sebastian|little sebastian
 Tammy|tammy 2|tammy two
 Mona-Lisa|mona lisa
 Mark Brendanawicz|mark
+Shauna Malwae-Tweep|shauna
+Marlene Griggs-Knope|marlene|leslies mom
+Jennifer Barkley|jennifer
+Dave Sanderson|dave|sanderson
+Justin Anderson|justin|anderson
+Johnny Karate
+Janet Snakehole
+Ken Hotate
+Dennis Feinstein
+Gayle Gergich|gayle
+DJ Roomba
+Brandi Maxxxx|brandi maxxx|brandi
+Wendy Haverford|wendy
+Kyle
+Tammy Zero|tammy 0|rons mom
 Craig
 Perd Hapley|perd
 Joan Callamezzo|joan
-Councilman Jamm|jamm
+Councilman Jamm|jamm|councilman
 Bobby Newport
-Burt Macklin
+Burt Macklin|burt|bert
 Duke Silver
 Diane
 Orin
 Ethel Beavers
 Dr. Saperstein|saperstein
 Champion
+Greg Pikitis|pikitis
+Lindsay Carlisle Shay|lindsay
+Sewage Joe|joe fantringham
+Councilman Dexhart|bill dexhart|dexhart
+Councilman Howser|howser
+Mayor Gunderson|gunderson
+Ingrid de Forest|ingrid
+Typhoon Montalban|typhoon
+Ron Dunn
+Jessica Wicks
+Nick Newport Sr.|nick newport
+Marcia Langman|marcia
+Marshall Langman
+Annabel Porter|annabel
+Trish Ianetta|trish
+Carl Lorthner
+Paul Iaresco
+Barney Varmn
+Derry Murbles
+August Clementine
+Crazy Ira and The Douche|the douche|crazy ira
+Pistol Pete Disellio|pistol pete
+Tynnyfer
+Dr. Richard Nygard|nygard
+Linda Lonegan
+Millicent Gergich|millicent
+Harris
+Lawrence
+Fielding Milton|councilman milton
+Detlef Schrempf
 """, ['Name a character from Parks and Recreation'], TV_)
 simple('sandler', """
 Happy Gilmore
@@ -4583,12 +4960,52 @@ Speedy Gonzales|speedy
 Pepe Le Pew|pepe
 Lola Bunny|lola
 Granny
+Mac and Tosh|mac|tosh
+Sylvester Jr.|sylvester junior
+Barnyard Dawg
+Petunia Pig|petunia
+Rocky and Mugsy|rocky|mugsy
+Ralph Wolf
+Hector the Bulldog|hector
+Hippety Hopper
+The Monstars|monstars
+Slowpoke Rodriguez|slowpoke
+Miss Prissy|prissy
+Beaky Buzzard|beaky
+Cecil Turtle|cecil
+The Three Bears|three bears
+Hugo the Abominable Snowman|abominable snowman|hugo
+K-9|k9
 Michigan J. Frog|michigan j frog
 Gossamer
 Henery Hawk
 Penelope Pussycat|penelope
 Sam Sheepdog|sam the sheepdog
 Witch Hazel
+Charlie Dog
+Hubie and Bertie|hubie|bertie
+Marc Antony and Pussyfoot|pussyfoot|marc antony
+Claude Cat
+Egghead Jr.|egghead
+Spike and Chester
+Count Blood Count
+Nasty Canasta
+Blacque Jacque Shellacque
+The Crusher|crusher
+Pete Puma
+Playboy Penguin
+Melissa Duck
+Colonel Shuffle
+Gabby Goat
+Cool Cat
+Merlin the Magic Mouse|merlin
+Tina Russo
+Squeaks the Squirrel|squeaks
+Instant Martians
+Mr. Swackhammer|swackhammer
+Goopy Geer
+Foxy
+Bosko
 """, ['Name a Looney Tunes character'], TV_)
 simple('nut', "Peanut|peanuts|butter|peanut butter\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut\nMarcona almond\nButternut\nCandlenut\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut", ['Name a kind of nut'], FOOD)
 simple('bondbat', """

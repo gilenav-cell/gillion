@@ -28,12 +28,17 @@ Encore
 The Palazzo|palazzo
 Hard Rock|hard rock hotel|virgin hotels
 Bally's|ballys|horseshoe
-Resorts World
+Resorts World|resort|resorts
 Sahara|sls
-Park MGM|monte carlo
+Park MGM|monte carlo|monte
 Fontainebleau
 The Cromwell|cromwell|barbary coast
 Circa
+Hooters
+O'Sheas|osheas
+Golden Gate
+Main Street Station
+Durango
 Riviera
 Stardust
 Sands
@@ -41,7 +46,7 @@ Binion's|binions|horseshoe club
 Westgate|las vegas hilton
 The Orleans|orleans
 Red Rock|red rock casino
-Trump International|trump
+Trump International|trump|international
 Vdara
 Four Seasons
 Waldorf Astoria|mandarin oriental
@@ -53,27 +58,77 @@ Four Queens
 The Plaza|plaza
 South Point
 Dunes
-Desert Inn
+Desert Inn|desert
 Aladdin
 Frontier|new frontier
 Casino Royale
 Gold Coast
 Sam's Town|sams town
-Palace Station
+Palace Station|station
 Green Valley Ranch
 Hacienda
 Ellis Island
+Boulder Station
+Texas Station
+Sunset Station
+Santa Fe Station
+Suncoast
+Silverton
+M Resort
+Aliante
+Cannery
+Arizona Charlie's|arizona charlies
+Rampart
+Tuscany
+Silver Sevens
+OYO
+NoMad
+Nobu Hotel|nobu
+Crockfords
+Conrad
+California Hotel|the cal
+Downtown Grand
+Lady Luck
+Fitzgeralds
+Las Vegas Club
+Gold Spike
+The Mint
+Showboat
+Landmark
+Boardwalk
+Bourbon Street
+Westward Ho
+Silver Slipper
+Castaways
+Thunderbird
+El Rancho Vegas|el rancho
+Silver City
+Vegas World
+Klondike
+Marina
+International Hotel
+Holiday Casino
+Maxim
+Moulin Rouge
+Lucky Dragon
+Wild Wild West
+Slots-A-Fun|slots a fun
+Jerry's Nugget|jerrys nugget
+Poker Palace
+Railroad Pass
+Fiesta Rancho
+Bill's Gamblin' Hall|bills gamblin hall
 """, ['Name a Las Vegas hotel or casino (past or present)'], MIX)
 simple('dcsight', """
-Lincoln Memorial
-Washington Monument
-The White House|white house
+Lincoln Memorial|lincoln
+Washington Monument|washington|monument
+The White House|white house|house
 US Capitol|capitol|capitol building|the capitol
 Smithsonian|smithsonian museums
 Jefferson Memorial
 National Air and Space Museum|air and space|air and space museum
 National Mall|the mall
-Vietnam Veterans Memorial|vietnam memorial|vietnam wall|the wall
+Vietnam Veterans Memorial|vietnam memorial|vietnam wall|the wall|vietnam
 National Zoo|the zoo|zoo
 Supreme Court
 World War II Memorial|wwii memorial|ww2 memorial|world war 2 memorial
@@ -87,14 +142,14 @@ Reflecting Pool
 National Archives|archives
 Pentagon|the pentagon
 Kennedy Center
-Ford's Theatre|fords theater
+Ford's Theatre|fords theater|theatre|theater
 Korean War Memorial|korean war veterans memorial
 National Gallery of Art|national gallery
 Museum of American History|american history museum|american history
 Spy Museum|international spy museum
 Tidal Basin|cherry blossoms
 Georgetown
-Union Station
+Union Station|union
 FDR Memorial|franklin delano roosevelt memorial|roosevelt memorial
 Iwo Jima Memorial|marine corps memorial|marine corps war memorial
 National Cathedral|washington national cathedral
@@ -105,6 +160,58 @@ Capital One Arena
 Mount Vernon
 National Portrait Gallery|portrait gallery
 Watergate|watergate hotel
+Arlington House
+Eternal Flame (JFK gravesite)|eternal flame|jfk grave|kennedy grave
+Pentagon Memorial|9/11 memorial|pentagon 9/11 memorial
+Old Town Alexandria|old town|alexandria
+National Harbor
+Capitol Hill|hill
+Adams Morgan
+Eastern Market
+Georgetown University
+Howard University
+FBI Building|j edgar hoover building|fbi headquarters|fbi
+Treasury Building|treasury
+The Ellipse|ellipse
+National Christmas Tree
+Vietnam Women's Memorial
+Three Soldiers statue|three soldiers
+Constitution Gardens
+Grant Memorial|ulysses s grant memorial
+Basilica of the National Shrine|national shrine|basilica
+Udvar-Hazy Center|udvar hazy
+National Geographic Museum|national geographic
+Renwick Gallery|renwick
+Freer Gallery|sackler gallery|national museum of asian art|asian art museum
+Folger Shakespeare Library|folger
+Willard Hotel|the willard
+Old Ebbitt Grill
+Key Bridge
+Potomac River|the potomac|potomac
+RFK Stadium
+Audi Field
+Great Falls
+C&O Canal|c and o canal|the canal
+Navy Memorial
+Frederick Douglass House|cedar hill|frederick douglass home
+Petersen House|house where lincoln died
+Capitol Visitor Center
+Statuary Hall
+Capitol Rotunda|rotunda
+Blair House
+Eisenhower Executive Office Building|old executive office building|eeob
+Meridian Hill Park|malcolm x park
+U Street
+H Street
+K Street
+M Street
+Foggy Bottom
+Navy Yard
+9:30 Club|930 club
+Planet Word
+Dumbarton Oaks
+Lincoln's Cottage|lincoln cottage
+Wolf Trap
 The Wharf|wharf
 Dupont Circle
 Botanic Garden|us botanic garden|botanical gardens
@@ -120,7 +227,7 @@ National Arboretum|arboretum
 Lafayette Square
 Ben's Chili Bowl|bens chili bowl
 Newseum
-Eisenhower Memorial
+Eisenhower Memorial|eisenhower
 World War I Memorial|wwi memorial
 Air Force Memorial
 Einstein Memorial
@@ -129,6 +236,50 @@ Postal Museum
 Phillips Collection
 Exorcist steps|the exorcist steps
 Theodore Roosevelt Island|roosevelt island
+Hains Point|east potomac park
+Netherlands Carillon
+Women in Military Service Memorial
+George Mason Memorial|mason
+DC War Memorial
+Titanic Memorial
+Japanese American Memorial
+National Law Enforcement Memorial|law enforcement memorial
+African American Civil War Memorial
+Emancipation Memorial
+Victims of Communism Memorial
+Garfield Memorial
+Peace Monument
+Bartholdi Fountain
+Taft Memorial
+Belmont-Paul House|sewall-belmont house|belmont paul
+Clara Barton's Missing Soldiers Office|missing soldiers office
+Mary McLeod Bethune Council House|bethune house
+Carter G. Woodson Home
+Woodrow Wilson House
+Decatur House
+Octagon House|the octagon
+Heurich House
+Hillwood Estate|hillwood
+Kreeger Museum|kreeger
+Textile Museum
+National Museum of Women in the Arts|women in the arts
+National Museum of African Art|african art museum
+Anacostia Community Museum
+DAR Constitution Hall|constitution hall
+National Theatre
+Warner Theatre
+Howard Theatre
+Lincoln Theatre
+The Anthem
+Franciscan Monastery
+Kenilworth Aquatic Gardens
+George Washington Masonic Memorial|masonic memorial
+Mansion on O Street|o street mansion
+Gallaudet University|gallaudet
+Union Market
+The Awakening
+Lockkeeper's House|lockkeepers house
+Zero Milestone
 """, ['Name a landmark, monument or museum in or right around Washington, DC'], MIX)
 simple('beachtown', """
 Virginia Beach

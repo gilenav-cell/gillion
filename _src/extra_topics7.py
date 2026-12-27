@@ -17,6 +17,21 @@ King Harold|the king
 Queen Lillian|the queen
 Rumpelstiltskin
 Magic Mirror|mirror
+The Three Bears|three bears|papa bear|mama bear|baby bear
+Ogre babies (Fergus and Felicia)|ogre babies|shrek babies|the babies
+Seven Dwarfs|dwarfs|the dwarves|dwarves
+Peter Pan
+Tinker Bell|tinkerbell
+Geppetto
+Little Red Riding Hood|red riding hood
+Evil Queen
+Pied Piper
+Cyclops
+Death (the Wolf)|death
+Goldilocks|goldi
+Perrito
+Jack Horner|big jack horner
+Jack and Jill
 Arthur|artie
 Merlin
 Doris|ugly stepsister
@@ -33,6 +48,19 @@ Kitty Softpaws
 Mongo
 Dronkeys
 Farkle|fergus|felicia
+Brogan
+Cookie
+Gretched
+Fifi
+Mabel
+Lancelot
+Guinevere
+Headless Horseman
+The Bishop
+Mama Luna
+Imelda
+Golden Goose
+The Ethical Bug|ethical bug
 """, ['Name a character from the Shrek movies'], TV_)
 simple('bread', """
 White bread|white
@@ -1043,7 +1071,7 @@ Steamboat|steamboat springs
 Big Sky
 Mammoth|mammoth mountain
 Heavenly
-Palisades Tahoe|squaw valley|palisades
+Palisades Tahoe|squaw valley|palisades|tahoe
 Sun Valley
 Deer Valley
 Snowbird
@@ -1057,7 +1085,7 @@ Sugarloaf
 Sunday River
 Okemo
 Stratton
-Mount Snow
+Mount Snow|snow
 Jay Peak
 Sugarbush
 Bretton Woods
@@ -1073,9 +1101,46 @@ Mont Tremblant|tremblant
 Zermatt
 Chamonix
 St. Moritz|saint moritz
+Big Bear
+Kirkwood
+Loveland
+Aspen Highlands
+Buttermilk
+Snowbasin
+Sundance
+The Canyons|canyons
+Grand Targhee
+Whitefish|big mountain
+Mount Baker
+Crystal Mountain
+Stevens Pass
+Smugglers' Notch|smuggs|smugglers notch
+Mad River Glen
+Cannon
+Waterville Valley
+Wachusett
+Jiminy Peak
+Mountain Creek
+Hidden Valley
+Roundtop
+Winterplace
+Ober Gatlinburg|ober mountain|gatlinburg
+Cataloochee
+Boyne Mountain|boyne
+Revelstoke
+Val d'Isere|val disere
+Courchevel
+Verbier
+Kitzbuhel
+St. Anton
+Cortina d'Ampezzo|cortina
+Innsbruck
+Niseko
+Davos
+Gstaad
 Bryce|bryce resort
 The Homestead|homestead
-Canaan Valley
+Canaan Valley|canaan
 Timberline
 Northstar
 Mount Bachelor|bachelor
@@ -1094,7 +1159,158 @@ Gore Mountain|gore
 Purgatory
 Wolf Creek
 Schweitzer
-Mount Hood|timberline lodge
+Mount Hood|timberline lodge|hood
+Sugar Bowl
+Alpine Meadows
+Sierra-at-Tahoe
+Diamond Peak
+Homewood
+Boreal
+Mount Rose
+June Mountain
+Mountain High
+Snow Summit
+Snow Valley
+Arizona Snowbowl|snowbowl
+Sunrise Park
+Ski Santa Fe
+Angel Fire
+Red River
+Ski Apache
+Monarch
+Eldora
+Ski Cooper|cooper
+Sunlight
+Powderhorn
+Silverton
+Howelsen Hill
+Granby Ranch
+Brian Head
+Eagle Point
+Beaver Mountain
+Nordic Valley
+Snow King
+Bridger Bowl
+Red Lodge
+Lookout Pass
+Silver Mountain
+Bogus Basin
+Brundage
+Tamarack
+Mount Spokane
+49 Degrees North
+Mission Ridge
+White Pass
+Snoqualmie
+Mount Ashland
+Hoodoo
+Alyeska
+Bolton Valley
+Burke
+Pico
+Bromley
+Magic Mountain
+Saskadena Six|suicide six
+Attitash
+Wildcat
+Cranmore
+Gunstock
+Mount Sunapee|sunapee
+Ragged Mountain
+Pats Peak
+Crotched Mountain
+Saddleback
+Pleasant Mountain|shawnee peak
+Berkshire East
+Ski Butternut|butternut
+Mohawk Mountain
+Mount Southington
+Belleayre
+Holiday Valley
+Bristol Mountain
+Greek Peak
+Catamount
+Plattekill
+Jack Frost
+Big Boulder
+Shawnee Mountain
+Elk Mountain
+Montage
+Bear Creek
+Laurel Mountain
+Blue Knob
+Tussey Mountain
+Appalachian Ski Mountain|app ski mountain
+Wolf Ridge
+Sapphire Valley
+Cloudmont
+Perfect North
+Boyne Highlands
+Nubs Nob
+Mount Bohemia
+Granite Peak
+Lutsen
+Spirit Mountain
+Afton Alps
+Buck Hill
+Wilmot
+Chestnut Mountain
+Terry Peak
+Snow Creek
+Kicking Horse
+Big White
+Sun Peaks
+Fernie
+Red Mountain
+Whitewater
+Panorama
+Silver Star
+Cypress Mountain
+Grouse Mountain
+Mount Seymour
+Le Massif
+Mont-Sainte-Anne|mont sainte anne
+Stoneham
+Marmot Basin|marmot
+Nakiska
+Meribel
+Val Thorens
+Tignes
+Les Arcs
+La Plagne
+Alpe d'Huez|alpe dhuez
+Megeve
+Klosters
+Grindelwald
+Wengen
+Saas-Fee|saas fee
+Laax
+Andermatt
+Lech
+Ischgl
+Solden
+Mayrhofen
+Val Gardena
+Courmayeur
+Cervinia
+Livigno
+Sestriere
+Garmisch
+Are
+Bansko
+Zakopane
+Hakuba
+Nozawa Onsen
+Portillo
+Valle Nevado
+Cerro Catedral|bariloche
+Las Lenas
+The Remarkables|remarkables
+Coronet Peak
+Perisher
+Thredbo
+Gulmarg
+Yongpyong
 """, ['Name a ski resort'], GEO)
 simple('themepark', """
 Disney World|walt disney world|magic kingdom|disney

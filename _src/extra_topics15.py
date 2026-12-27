@@ -79,7 +79,7 @@ Sweet potato pie|sweet potato
 Strawberry rhubarb pie|rhubarb|strawberry rhubarb|strawberry
 Shepherd's pie|shepherds pie
 Boston cream pie|boston cream
-Peanut butter pie|peanut butter
+Peanut butter pie|peanut butter|peanut
 Blackberry pie|blackberry
 French silk pie|french silk
 Raspberry pie|raspberry
@@ -89,8 +89,36 @@ Mud pie|mississippi mud pie
 Oreo pie|cookies and cream
 Dutch apple pie|apple crumb|dutch apple
 Chess pie|chess
-Buttermilk pie|buttermilk
+Buttermilk pie|buttermilk|butter
 Mince pie|mincemeat
+Strawberry pie
+Rhubarb pie
+Butterscotch pie
+Chocolate pecan pie
+Cranberry pie|cranberry
+Lemon icebox pie|icebox pie
+Pumpkin chiffon pie|chiffon pie
+Pudding pie
+Black bottom pie
+Cheeseburger pie
+Taco pie
+Spaghetti pie
+Cutie pie|sweetie pie
+Cow pie
+American Pie
+Pi (3.14)|pi
+Pasty|cornish pasty
+Cream pie
+Cheesecake|cheesecake pie
+Coconut custard pie
+Fudge pie|brownie pie
+Sour cherry pie
+Huckleberry pie
+Maple cream pie|maple pie
+Caramel pie
+Millionaire pie
+Walnut pie
+Oatmeal pie
 Ice cream pie
 Moon Pie
 Whoopie pie
@@ -121,6 +149,68 @@ Bean pie
 Chocolate chess pie
 Lemon chess pie
 Humble pie
+Gooseberry pie
+Boysenberry pie
+Marionberry pie
+Mulberry pie
+Elderberry pie|elderberry
+Grape pie|concord grape pie
+Pineapple pie
+Mango pie
+Green tomato pie
+Zucchini pie
+Squash pie
+Carrot pie
+Corn pie
+Onion pie
+Potato pie
+Cheese pie
+Eggnog pie
+Peppermint pie
+Snickers pie|candy bar pie
+Chocolate mousse pie
+Mocha pie
+Peanut pie
+Margarita pie
+Kool-Aid pie
+Crawfish pie
+Oyster pie
+Lobster pie
+Clam pie
+Salmon pie
+Seafood pie
+Game pie
+Rabbit pie
+Eel pie
+Cheese and onion pie
+Bacon and egg pie
+Butter pie
+Scotch pie
+Ricotta pie|easter pie|pizza rustica|pizzagaina
+Natchitoches meat pie
+Tourtiere
+Burek|borek
+Pastilla|bastilla
+Tiropita
+Karelian pie
+Coulibiac|kulebyaka
+Haupia pie|chocolate haupia pie
+Shaker lemon pie|lemon shaker pie
+Atlantic Beach pie
+Flapper pie
+Nesselrode pie
+Jefferson Davis pie
+Mock apple pie
+Montgomery pie
+Homity pie
+Woolton pie
+Fidget pie
+Water pie
+Vinegar pie
+Sawdust pie
+Transparent pie
+Bob Andy pie
+Stargazy pie
 """, ['Name a kind of pie (sweet or savory)'], FOOD)
 simple('florida', """
 Miami

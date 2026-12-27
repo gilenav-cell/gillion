@@ -558,6 +558,29 @@ Judy Geller|judy
 Frank Jr.|frank
 Estelle
 Mr. Heckles|heckles
+Ugly Naked Guy
+Dr. Drake Ramoray|drake ramoray
+Regina Phalange
+Princess Consuela Banana Hammock|consuela|princess consuela|banana hammock
+Ken Adams
+Crap Bag
+The Chick and the Duck|the chick|the duck|chick and duck
+Hugsy
+Fun Bobby
+Mr. Treeger|treeger
+Chloe the copy girl|chloe|copy girl
+Alice
+Elizabeth
+Janine
+Joshua
+Amy Green|amy
+Jill Green|jill
+Rachel's dad (Dr. Green)|dr green|leonard green|rachels dad
+Nora Bing|chandlers mom
+Chandler's dad (Charles Bing)|charles bing|helena handbasket|chandlers dad
+Will Colbert
+Paul Stevens
+Smelly Cat
 Marcel
 David
 Paolo
@@ -571,6 +594,41 @@ Barry
 Mindy
 Eddie
 Erica
+Bonnie
+Joanna
+Mr. Zelner|zelner
+Gavin
+Sophie
+Parker
+Duncan
+Roy the stripper
+Sandy the nanny|sandy
+Cassie
+Mr. Waltham
+Mrs. Waltham
+Sandra Green|rachels mom
+Gloria Tribbiani|joeys mom
+Joey's sisters|gina|dina|gina tribbiani
+Phoebe Abbott
+Kate Miller
+Cecilia Monroe
+Richard Crosby
+Kip
+Aunt Iris
+Ronni
+Wayne
+C.H.E.E.S.E.
+Missy Goldberg|missy
+Susie Moss|susie
+Stephanie Schiffer
+Julio
+Hoshi
+Clunkers
+Mrs. Whiskerson
+Pat the Dog
+Al Zebooker
+Dr. Ledbetter
+Lowell
 """, ['Name a character from Friends'], POP)
 simple('simpsons', """
 Homer|homer simpson
@@ -606,13 +664,43 @@ Reverend Lovejoy|lovejoy
 Mayor Quimby|quimby
 Kent Brockman
 Troy McClure
-Lionel Hutz
+Lionel Hutz|lionel
 Fat Tony
 Martin|martin prince
 Santa's Little Helper|santas little helper
 Itchy
 Scratchy
 Cletus
+Snake|snake jailbird
+Sideshow Mel
+Bumblebee Man
+Snowball II|snowball
+Kearney
+Dolph
+Sherri and Terri|sherri|terri
+Agnes Skinner|agnes
+Kirk Van Houten|kirk
+Luann Van Houten|luann
+Helen Lovejoy|helen
+Miss Hoover
+Lunchlady Doris|lunch lady doris|doris
+Rainier Wolfcastle|wolfcastle|mcbain
+The Sea Captain|sea captain|captain mccallister
+Crazy Cat Lady|cat lady
+Gil Gunderson|gil|ol gil
+Lou
+Manjula
+Uter
+Frank Grimes|grimey|grimes
+Hank Scorpio|scorpio
+Mr. Teeny
+Bleeding Gums Murphy|bleeding gums
+Poochie
+Rich Texan|the rich texan
+Squeaky-Voiced Teen|squeaky voiced teen|pimply faced teen
+Spider-Pig|spider pig|plopper
+Blinky
+Jasper
 Duffman
 Professor Frink|frink
 Rod
@@ -624,6 +712,67 @@ Kodos
 Disco Stu
 Hans Moleman|moleman
 Superintendent Chalmers|chalmers
+Database
+Wendell
+Lewis
+Janey
+Allison Taylor
+Jessica Lovejoy
+Sanjay
+Dr. Marvin Monroe|marvin monroe|marvin
+Herman
+Lindsey Naegle
+Cookie Kwan
+Sideshow Cecil|cecil
+Artie Ziff
+Lurleen Lumpkin|lurleen
+Mona Simpson
+Herb Powell
+Jacqueline Bouvier
+Ling Bouvier|ling
+Baby Gerald|gerald
+Blue-Haired Lawyer|blue haired lawyer
+Judge Snyder
+Judge Harm
+Eddie
+Drederick Tatum
+Akira
+Luigi Risotto
+Captain Lance Murdock|lance murdock
+Rex Banner
+Ruth Powers
+Laura Powers
+Roger Meyers Jr.
+Arnie Pye
+Bill and Marty
+Radioactive Man
+Fallout Boy
+Mr. Largo
+Mrs. Glick
+Old Jewish Man
+Brandine
+Shauna Chalmers
+Stampy
+Pinchy
+Mr. Sparkle
+Lard Lad
+Jebediah Springfield|jebediah
+Leopold
+Capital City Goofball
+Booberella
+The Yes Guy|yes guy
+Legs and Louie
+Johnny Tightlips
+Larry Burns
+Birch Barlow
+Declan Desmond
+Kumiko
+Mrs. Muntz
+Number One
+Guy Incognito
+Hugo
+Lyle Lanley|lanley
+Jub-Jub|jub jub
 """, ['Name a character from The Simpsons'], POP)
 simple('toystory', """
 Woody
@@ -647,6 +796,26 @@ Barbie
 Ken
 Wheezy
 Sarge|army men|green army men
+Andy's mom|andys mom|mrs davis
+Scud
+Big Baby
+Etch|etch a sketch
+Lenny
+Bo Peep's sheep|sheep|billy goat and gruff
+Buster
+Babyface|baby face|spider baby
+Chuckles
+Combat Carl|carl
+Mrs. Nesbitt|mrs nesbit
+Giggle McDimples|giggle|officer giggle mcdimples
+The Bensons|benson|bensons|the dummies
+Chatter Telephone|telephone|chatter phone
+The Monkey|monkey|cymbal monkey
+Stretch
+Hannah
+Mr. Spell
+Rocky Gibraltar
+Tour Guide Barbie
 Bonnie
 Duke Caboom
 Gabby Gabby
@@ -659,6 +828,34 @@ Dolly
 Al|al mcwhiggin
 RC
 Molly
+Chunk
+Twitch
+Sparks
+Bookworm
+Peas-in-a-Pod|peas in a pod|peas
+Totoro
+Daisy
+Emily
+Geri the Cleaner|the cleaner|geri
+Mr. Shark
+Snake
+Robot
+Troll
+Roly Poly Clown
+Legs
+Hand-in-the-Box|hand in the box
+Harmony
+Margaret
+Dragon the cat
+Karen Beverly|knifey
+Utility Belt Buzz
+Jingle Joe
+Rockmobile
+Old Timer
+Melephant Brooks
+Chairol Burnett
+Bitey White
+Carl Reineroceros
 """, ['Name a character from the Toy Story movies'], POP)
 simple('fellowship', "Frodo|frodo baggins\nGandalf\nAragorn|strider\nLegolas\nSam|samwise|samwise gamgee\nGimli\nMerry\nPippin\nBoromir", ['Name a member of the Fellowship of the Ring'], POP)
 simple('boyband', """
@@ -680,7 +877,7 @@ Maleficent
 Jafar
 Cruella de Vil|cruella|cruella deville
 Gaston
-Captain Hook|hook
+Captain Hook|hook|captain
 The Evil Queen|evil queen|the queen
 Hades
 Mother Gothel|gothel
@@ -694,12 +891,42 @@ Frollo|judge frollo
 Shan Yu
 Governor Ratcliffe|ratcliffe
 Clayton
+Oogie Boogie
+Kaa
+Sid
+Emperor Zurg|zurg
+Stinky Pete|the prospector|prospector
+Mr. Waternoose|waternoose|henry waternoose
+Chick Hicks
+Charles Muntz|muntz
+The Hyenas (Shenzi, Banzai and Ed)|hyenas|shenzi|banzai|the hyenas
+Flotsam and Jetsam|flotsam|jetsam
+Iago
+Kronk
+LeFou
+Pain and Panic
+The stepsisters (Anastasia and Drizella)|stepsisters|anastasia|drizella|ugly stepsisters
+Lucifer
+Sheriff of Nottingham
+Captain Barbossa|barbossa
+Davy Jones
+Winifred Sanderson|sanderson sisters|winifred
+Duke of Weselton|weselton
+Darla
+Anxiety
+King Magnifico|magnifico
+Screenslaver|evelyn deavor
+Jackson Storm
+Chef Skinner|skinner
+AUTO
+Si and Am|siamese cats
+Madame Medusa
 Syndrome
 Lotso
 Randall
 Tamatoa
 Te Ka
-King Candy|turbo
+King Candy|turbo|king
 Bellwether
 Madam Mim
 Prince John
@@ -707,9 +934,49 @@ Edgar
 Stromboli
 Chernabog
 The Horned King|horned king
-Ratigan|professor ratigan
+Ratigan|professor ratigan|professor
 Hopper
 Ernesto de la Cruz|ernesto
+Dr. Hamsterviel|hamsterviel
+Captain Gantu|gantu
+Sir Hiss
+Honest John|foulfellow
+The Coachman|coachman
+Monstro
+The Ringmaster|ringmaster
+Percival McLeach|mcleach
+Amos Slade
+Fidget
+Sykes
+Monsieur D'Arque|d'arque
+Zira
+Sabor
+Commander Rourke|rourke|lyle rourke
+Helga Sinclair
+Long John Silver|john silver
+Scroop
+Alameda Slim
+Bowler Hat Guy|goob
+DOR-15
+Dr. Calico
+The Stabbington Brothers|stabbington brothers
+Yokai|professor callaghan|callaghan
+Kakamora
+Namaari
+The Druun|druun
+Nalo
+Gabby Gabby
+Miles Axlerod|axlerod
+Professor Z
+Mor'du|mordu
+Johnny Worthington
+Dean Hardscrabble|hardscrabble
+Jangles the Clown|jangles
+Thunderclap
+Bomb Voyage
+The Underminer|underminer
+Ercole Visconti|ercole
+Judge Doom
 """, ['Name a Disney or Pixar villain'], POP)
 simple('videogame', """
 Mario|super mario|super mario bros
@@ -1061,6 +1328,30 @@ Croquet
 Tetherball
 Four square
 Wiffle ball
+Mini golf|miniature golf|putt putt|putt-putt
+Beer pong
+Pinball
+Flag football
+T-ball|tee ball|tball
+Catch|playing catch
+Paintball
+Marbles
+Gaga ball|gaga
+Wall ball|wallball
+Hacky sack|footbag
+Quidditch|quadball
+Roulette
+Australian rules football|aussie rules|afl|australian football
+Indoor soccer
+Beach soccer
+Stickball
+Lawn bowling|bowls
+Padel
+Keep away|monkey in the middle
+Jacks
+Bingo
+Pachinko
+Topgolf
 Skee-Ball|skeeball
 Foosball
 Spikeball
@@ -1070,6 +1361,44 @@ Netball
 Snooker
 Futsal
 Hurling
+Gaelic football
+Rounders
+Petanque|boules
+Candlepin bowling|candlepin
+Duckpin bowling|duckpin
+Platform tennis|paddle tennis
+Paddleball
+Sepak takraw
+Teqball
+Footvolley
+Footgolf
+Slamball
+Floorball
+Bandy
+Broomball
+Shinty
+Camogie
+Korfball
+Goalball
+Boccia
+Fistball
+Newcomb ball|newcomb
+Basque pelota|pelota
+Fives
+Real tennis|court tennis
+Rackets|racquets
+Polocrosse
+Cycle ball
+Stoopball
+Punchball
+Kin-Ball|kin ball
+Bossaball
+Baseball5
+Pesapallo
+Cuju
+Kemari
+Calcio storico
+Ulama
 """, ['Name a sport or game played with a ball'], SP)
 simple('airline', """
 Delta

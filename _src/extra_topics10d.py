@@ -753,6 +753,12 @@ Vomer
 Lacrimal bone|lacrimal
 Palatine bone|palatine
 Sesamoid|sesamoid bones
+Manubrium
+Inferior nasal concha|nasal concha|turbinate
+Ossicles|auditory ossicles
+Os coxae|innominate bone
+Wormian bones|sutural bones
+Fabella
 """, ['Name a bone in the human body'], SCI)
 simple('room', """
 Kitchen

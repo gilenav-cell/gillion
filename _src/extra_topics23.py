@@ -19,6 +19,11 @@ Violet
 Patty
 The Great Pumpkin|great pumpkin
 Shermy
+World War I Flying Ace|flying ace|the flying ace
+The cat next door (World War II)|world war ii|cat next door
+Flashbeagle
+The Easter Beagle|easter beagle
+Joe Shlabotnik|shlabotnik
 Frieda
 The Red Baron|red baron
 Miss Othmar|the teacher|teacher
@@ -40,6 +45,21 @@ Crybaby Boobie
 Faron
 Harriet
 Conrad
+Lila
+The Masked Marvel|masked marvel
+Mr. Sack
+Tapioca Pudding
+Poochie
+Floyd
+Joe Agate
+Royanne Hobbs|royanne
+Truffles
+Maynard
+Olivier
+Raymond
+The Head Beagle|head beagle
+Rover
+Cormac
 """, ['Name a character from Peanuts (Charlie Brown)'], POP)
 simple('cake', """
 Chocolate cake|chocolate
@@ -59,7 +79,7 @@ German chocolate cake|german chocolate
 Coffee cake
 Devil's food cake|devils food
 Bundt cake|bundt
-Pineapple upside-down cake|pineapple upside down|upside down cake
+Pineapple upside-down cake|pineapple upside down|upside down cake|pineapple
 Tres leches|tres leches cake
 Sponge cake|victoria sponge
 Coconut cake|coconut
@@ -73,11 +93,45 @@ Strawberry cake|strawberry
 Boston cream pie|boston cream
 King cake
 Rum cake
-Sheet cake|texas sheet cake
+Sheet cake|texas sheet cake|texas
 Flourless chocolate cake|flourless
 Italian cream cake|italian cream
 Hummingbird cake|hummingbird
 Layer cake
+Funfetti cake
+Funnel cake
+Pancake|pancakes|hotcake|hot cake|hotcakes
+Crab cake|crab cakes
+Rice cake
+Crumb cake|new york crumb cake
+Gingerbread|gingerbread cake
+Baked Alaska
+Dirt cake
+Tiramisu
+Zucchini cake
+New York cheesecake|ny cheesecake
+Rainbow cake
+Mocha cake
+Chocolate fudge cake|fudge cake
+Death by chocolate
+Twinkie|twinkies|ding dong|snack cake|little debbie
+Fish cake
+Johnnycake|johnny cake|hoecake
+Gender reveal cake
+Smash cake
+Groom's cake|grooms cake
+Lemon poppy seed cake|poppy seed cake
+Pineapple cake
+Coca-Cola cake|coke cake
+7UP cake|7 up cake
+Mississippi mud cake
+Tea cake|tea cakes
+Panettone
+Babka
+Christmas cake
+Lamington
+Stollen
+Fudgie the Whale
 Cake pops|cake pop
 Swiss roll|jelly roll|roll cake
 Yule log|buche de noel
@@ -111,6 +165,84 @@ Almond cake|almond
 Honey cake|medovik
 Princess cake|prinsesstarta
 Stack cake|apple stack cake
+Cherry cake
+Peach cake
+Pear cake
+Plum cake
+Fig cake
+Date cake
+Prune cake
+Applesauce cake|applesauce
+Jam cake|blackberry jam cake
+Maple cake
+Hazelnut cake
+Walnut cake
+Pecan cake
+Butter pecan cake
+Dulce de leche cake
+S'mores cake|smores cake
+Tuxedo cake
+Eclair cake
+Blackout cake|brooklyn blackout cake
+Chocolate mousse cake
+Chocolate truffle cake
+Chocolate torte
+Champagne cake
+Key lime cake
+Pina colada cake
+Mango cake
+Matcha cake
+Ube cake
+Pandan cake
+Castella
+Japanese cheesecake
+Basque cheesecake
+Wacky cake|depression cake|crazy cake
+Mayonnaise cake
+Tomato soup cake
+Sock it to me cake
+Better than sex cake
+Earthquake cake
+Tunnel of Fudge cake|tunnel of fudge
+Kentucky butter cake
+Punch bowl cake
+Jewish apple cake
+Kuchen
+Checkerboard cake
+Zebra cake
+Naked cake
+Madeira cake
+Dundee cake
+Simnel cake
+Eccles cake
+Welsh cake|welsh cakes
+Bee sting cake|bienenstich
+Baumkuchen
+Linzer torte
+Esterhazy torte
+Kladdkaka
+Kiev cake
+Napoleon cake
+Cassata
+Torta caprese
+Pandoro
+Rum baba|baba au rhum
+Savarin
+Financier
+Madeleine
+Gateau Basque
+Fraisier
+Charlotte
+Dacquoise
+Kouign-amann|kouign amann
+Basbousa
+Revani
+Chocotorta
+Bolo de rolo
+Robert E. Lee cake
+Lord Baltimore cake
+Scripture cake
+Election cake
 """, ['Name a kind of cake'], FOOD)
 simple('africa', """
 Egypt

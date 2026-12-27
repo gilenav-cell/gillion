@@ -5,26 +5,26 @@ NEW_START = len(PROMPTS)
 
 simple('hp', """
 Harry Potter|harry
-Hermione Granger|hermione
+Hermione Granger|hermione|granger
 Ron Weasley|ron
-Albus Dumbledore|dumbledore
+Albus Dumbledore|dumbledore|albus
 Lord Voldemort|voldemort|tom riddle
 Severus Snape|snape
 Rubeus Hagrid|hagrid
 Draco Malfoy|draco|malfoy
-Sirius Black|sirius
+Sirius Black|sirius|black
 Dobby
 Ginny Weasley|ginny
-Neville Longbottom|neville
-Luna Lovegood|luna
+Neville Longbottom|neville|longbottom
+Luna Lovegood|luna|lovegood
 Minerva McGonagall|mcgonagall
 Fred Weasley|fred
 George Weasley|george
 Hedwig
-Bellatrix Lestrange|bellatrix
+Bellatrix Lestrange|bellatrix|lestrange
 Remus Lupin|lupin
 Dolores Umbridge|umbridge
-Cedric Diggory|cedric
+Cedric Diggory|cedric|diggory
 Lucius Malfoy|lucius
 Molly Weasley|molly
 Mad-Eye Moody|moody|alastor moody|mad eye
@@ -38,7 +38,7 @@ Nymphadora Tonks|tonks
 Argus Filch|filch
 Moaning Myrtle|myrtle
 Kreacher
-Fleur Delacour|fleur
+Fleur Delacour|fleur|delacour
 Viktor Krum|krum
 Seamus Finnigan|seamus
 Arthur Weasley
@@ -51,8 +51,58 @@ Buckbeak
 Crookshanks
 Fawkes
 Lily Potter|lily
-James Potter
+James Potter|james
 Oliver Wood
+Vincent Crabbe|crabbe
+Gregory Goyle|goyle
+Professor Flitwick|flitwick|filius flitwick
+Professor Sprout|sprout|pomona sprout
+Madam Pomfrey|pomfrey|poppy pomfrey
+Barty Crouch Jr.|barty crouch|crouch
+Kingsley Shacklebolt|kingsley
+Lee Jordan
+Colin Creevey|colin|creevey
+Parvati Patil|parvati
+Padma Patil|padma
+Pansy Parkinson|pansy
+Katie Bell
+Angelina Johnson|angelina
+Peeves
+The Fat Lady|fat lady
+The Sorting Hat|sorting hat
+Scabbers
+Fang
+Fluffy
+Norbert|norberta
+Mrs. Norris
+Grawp
+Firenze
+Winky
+Ollivander|garrick ollivander
+Gellert Grindelwald|grindelwald
+Aberforth Dumbledore|aberforth
+Xenophilius Lovegood|xenophilius
+Madame Maxime|maxime
+Igor Karkaroff|karkaroff
+Fenrir Greyback|greyback
+Madam Hooch|hooch
+Aunt Marge|marge
+Mundungus Fletcher|mundungus
+Rufus Scrimgeour|scrimgeour
+Nicolas Flamel|flamel
+The Basilisk|basilisk
+Dementors|dementor
+Errol
+Pigwidgeon
+Trevor
+Teddy Lupin
+Albus Severus Potter|albus potter|albus severus
+Scorpius Malfoy|scorpius
+Newt Scamander|newt
+Godric Gryffindor|godric
+Salazar Slytherin|salazar
+Rowena Ravenclaw|rowena
+Helga Hufflepuff|helga
 Cornelius Fudge|fudge
 Rita Skeeter
 Narcissa Malfoy|narcissa
@@ -63,24 +113,104 @@ Charlie Weasley
 Griphook
 Aragog
 Nagini
+Dennis Creevey
+Alicia Spinnet
+Ernie Macmillan
+Hannah Abbott
+Susan Bones|bones
+Justin Finch-Fletchley
+Zacharias Smith
+Cormac McLaggen|mclaggen
+Romilda Vane
+Marcus Flint
+Blaise Zabini|zabini
+Millicent Bulstrode
+Theodore Nott
+Marietta Edgecombe
+Roger Davies
+Penelope Clearwater
+Madam Pince
+Professor Binns|binns
+Professor Sinistra
+Professor Vector
+Professor Grubbly-Plank|grubbly plank
+Bane
+Sir Cadogan
+The Bloody Baron|bloody baron
+The Grey Lady|helena ravenclaw|grey lady
+The Fat Friar|fat friar
+Hokey
+Bogrod
+Barty Crouch Sr.
+Ludo Bagman
+Gabrielle Delacour
+Pius Thicknesse
+Amelia Bones
+Ariana Dumbledore
+Bathilda Bagshot
+Madam Rosmerta|rosmerta
+Stan Shunpike
+Ernie Prang
+Dedalus Diggle
+Elphias Doge
+Arabella Figg|mrs figg
+Piers Polkiss
+Antonin Dolohov|dolohov
+Yaxley
+Walden Macnair|macnair
+Rodolphus Lestrange
+Regulus Black|regulus
+Walburga Black
+Phineas Nigellus Black|phineas nigellus
+Andromeda Tonks
+Ted Tonks
+James Sirius Potter
+Lily Luna Potter
+Rose Granger-Weasley
+Astoria Greengrass
+Merope Gaunt
+Marvolo Gaunt
+Morfin Gaunt|morfin
+Frank Bryce
+Bertha Jorkins
+Amos Diggory
+Frank Longbottom
+Alice Longbottom
+Augusta Longbottom|nevilles grandmother
+Travers
+Alecto Carrow
+Amycus Carrow
+Thorfinn Rowle
+Scabior
+Mr. Borgin|borgin
+Madam Malkin
+Florean Fortescue
+Griselda Marchbanks
+Charity Burbage
+Hepzibah Smith
+Bob Ogden
+Mafalda Hopkirk
+Reg Cattermole
+Albert Runcorn
+Professor Kettleburn
 """, ['Name a character from Harry Potter'], POP)
 simple('marvel', """
-Spider-Man|spiderman|peter parker
-Iron Man|ironman|tony stark
-Captain America|steve rogers
+Spider-Man|spiderman|peter parker|spider
+Iron Man|ironman|tony stark|stark
+Captain America|steve rogers|america
 Thor
 Hulk|incredible hulk|bruce banner
 Black Widow|natasha romanoff
 Black Panther|tchalla
 Wolverine|logan
 Deadpool
-Doctor Strange|dr strange
+Doctor Strange|dr strange|doctor
 Hawkeye|clint barton
 Ant-Man|antman|scott lang
 Captain Marvel|carol danvers
 Scarlet Witch|wanda|wanda maximoff
 Vision
-Star-Lord|starlord|peter quill
+Star-Lord|starlord|peter quill|star
 Groot
 Rocket Raccoon|rocket
 Gamora
@@ -115,12 +245,127 @@ She-Hulk|she hulk
 Ms. Marvel|kamala khan
 Blade
 Ghost Rider
+Miles Morales
+Shuri
+Wong
+Colossus
+Kate Bishop
+Yelena Belova|yelena
+Spider-Gwen|ghost-spider|ghost spider|gwen stacy|spider gwen
+Baymax
+Howard the Duck
+Elektra
+Cable
+Jubilee
+Kitty Pryde|shadowcat
+Namor
+Adam Warlock
+Yondu
+Korg
+Heimdall
+Agent Coulson|phil coulson|coulson
+Peggy Carter|agent carter|captain carter
+Monica Rambeau|photon|spectrum
+America Chavez
+Ironheart|riri williams
+Sentry
+Red Guardian
+Cosmo the Spacedog|cosmo
+Kraglin
+X-23|laura kinney
+Black Cat
+Squirrel Girl
+Angel|archangel
+Psylocke
+Emma Frost
+Domino
+Negasonic Teenage Warhead|negasonic
 Luke Cage
 Jessica Jones
 Iron Fist
 Quicksilver
 Okoye
 Valkyrie
+Bishop
+Havok
+Polaris
+Banshee
+Dazzler
+Magik
+Cannonball
+Sunspot
+Wolfsbane
+Yukio
+Hercules
+Black Bolt
+Medusa
+Crystal
+Lockjaw
+Nova
+Tigra
+Mockingbird
+Spider-Man 2099|miguel ohara
+Spider-Ham
+Silk
+Cloak and Dagger
+Man-Thing
+Echo
+Maria Hill
+Quake|daisy johnson
+Wiccan
+Hulkling
+Patriot
+Cassie Lang|stature
+Sersi
+Ikaris
+Thena
+Kingo
+Makkari
+Druig
+Gilgamesh
+Phastos
+Sprite
+Ajak
+Miek
+Lady Sif|sif
+Beta Ray Bill
+Jane Foster|mighty thor
+The Watcher|uatu
+US Agent|john walker
+Werewolf by Night
+Blue Marvel
+Captain Britain
+Nighthawk
+Quasar
+Darkhawk
+Sleepwalker
+Moon Girl
+Devil Dinosaur
+Starfox
+Pip the Troll
+H.E.R.B.I.E.|herbie
+Franklin Richards
+Ka-Zar
+Longshot
+Forge
+Sunfire
+Thunderbird
+Warpath
+Shatterstar
+Rictor
+Multiple Man
+Strong Guy
+Northstar
+Sasquatch
+Puck
+Morph
+Blink
+Pixie
+Fantomex
+Hope Summers
+Rachel Summers
+Lockheed
+Doop
 """, ['Name a Marvel hero (movies and comics both count)'], POP)
 simple('swchar', """
 Luke Skywalker|luke
@@ -150,13 +395,59 @@ Mace Windu|windu
 Qui-Gon Jinn|qui gon|quigon
 Ahsoka Tano|ahsoka
 Count Dooku|dooku
-General Grievous|grievous
+General Grievous|grievous|general
 Jango Fett|jango
-Admiral Ackbar|ackbar
+Admiral Ackbar|ackbar|admiral
 Wicket
 Grand Moff Tarkin|tarkin
 Greedo
-Captain Phasma|phasma
+Stormtrooper|stormtroopers
+Ewoks|ewok
+Jawa|jawas
+Tusken Raider|sand people|tusken raiders
+Clone trooper|clones|clone troopers
+Aunt Beru|beru
+Uncle Owen|owen lars
+Watto
+Sebulba
+Shmi Skywalker|shmi
+Bo-Katan|bo katan
+Moff Gideon
+Cara Dune
+Greef Karga
+IG-11
+Kuiil
+Fennec Shand|fennec
+Cad Bane
+Captain Rex
+Commander Cody
+Grand Admiral Thrawn|thrawn
+Rose Tico
+General Hux|hux
+Porg|porgs
+Babu Frik
+Bib Fortuna
+The Rancor|rancor
+Max Rebo
+Salacious Crumb
+Nien Nunb
+Bossk
+IG-88
+Lobot
+Wampa
+Tauntaun
+Qi'ra|qira
+Chirrut Imwe|chirrut
+Orson Krennic|krennic|director krennic
+Saw Gerrera
+Ezra Bridger|ezra
+Hera Syndulla
+Sabine Wren|sabine
+Asajj Ventress|ventress
+Cal Kestis
+Darth Revan|revan
+Darth Plagueis|plagueis
+Captain Phasma|phasma|captain
 Supreme Leader Snoke|snoke
 Cassian Andor|andor|cassian
 Jyn Erso|jyn
@@ -165,30 +456,184 @@ Maz Kanata|maz
 Mon Mothma
 Wedge Antilles|wedge
 Bail Organa
+Kanan Jarrus|kanan
+Zeb
+Chopper
+Savage Opress
+Hondo Ohnaka|hondo
+Plo Koon
+Kit Fisto
+Ki-Adi-Mundi
+Aayla Secura
+Shaak Ti
+Luminara Unduli
+Yaddle
+Sifo-Dyas
+Darth Bane
+Darth Malak|malak
+Starkiller
+BD-1
+Kyle Katarn
+Mara Jade
+Reva (Third Sister)|reva|third sister
+The Grand Inquisitor|grand inquisitor
+Breha Organa
+Admiral Piett|piett
+General Veers|veers
+Admiral Ozzel
+Captain Needa
+Moff Jerjerrod
+Crix Madine|madine
+General Dodonna
+General Rieekan
+Biggs Darklighter|biggs
+Porkins
+Dengar
+4-LOM
+Zuckuss
+Sarlacc
+Bantha
+Sy Snootles
+Droopy McCool
+Oola
+EV-9D9
+Malakili
+Ponda Baba
+Dr. Evazan
+Figrin D'an
+Wuher
+Garindan
+Momaw Nadon
+R5-D4
+2-1B
+Chief Chirpa
+Logray
+Paploo
+Teebo
+Nute Gunray
+Boss Nass
+Captain Panaka
+Sio Bibble
+Ric Olie
+Zam Wesell
+Dexter Jettster|dex
+Jocasta Nu
+Lama Su
+Taun We
+Poggle the Lesser
+Wat Tambor
+San Hill
+Tion Medon
+Mas Amedda
+Chancellor Valorum|valorum
+Vice Admiral Holdo|holdo
+DJ
+Zorii Bliss
+Jannah
+L3-37
+Tobias Beckett
+Dryden Vos
+Enfys Nest
+Baze Malbus
+Bodhi Rook
+Galen Erso
+Lyra Erso
+Luthen Rael|luthen
+Dedra Meero
+Syril Karn
+Bix Caleen
+Maarva Andor|maarva
+B2EMO
+Kino Loy
+Kleya Marki
+Vel Sartha
+Cinta Kaz
+Major Partagaz
+Brasso
+The Armorer|armorer
+Peli Motto
+Omega
+Wrecker
+Crosshair
+Fives
+Snap Wexley
+Lor San Tekka
+Unkar Plutt
+Kaydel Connix
+Beaumont Kin
+Temiri Blagg
+Qimir
+Osha Aniseya
+Jod Na Nawood
+SM-33
+Willrow Hood
+Elan Sleazebaggano
 """, ['Name a Star Wars character'], POP)
 simple('sponge', """
 SpongeBob|spongebob squarepants
 Patrick|patrick star
-Squidward|squidward tentacles
+Squidward|squidward tentacles|squid
 Mr. Krabs|krabs|eugene krabs
 Sandy|sandy cheeks
 Plankton|sheldon plankton
-Gary|gary the snail
-Mrs. Puff
+Gary|gary the snail|snail
+Mrs. Puff|puff
 Pearl|pearl krabs
 Karen|karen plankton
 Larry the Lobster|larry
 Mermaid Man|mermaidman
 Barnacle Boy
 The Flying Dutchman|flying dutchman
-Patchy the Pirate|patchy
+Patchy the Pirate|patchy|pirate
+Bubble Buddy
+The French Narrator|narrator|french narrator
+Painty the Pirate|painty|the painting
+Potty the Parrot|potty
+Jellyfish|the jellyfish
+Fred (the "My leg!" guy)|fred|my leg guy|my leg
+Grandma SquarePants|grandma|spongebobs grandma
+Flats the Flounder|flats
+Harold SquarePants|harold|spongebobs dad
+Margaret SquarePants|margaret|spongebobs mom
+Betsy Krabs|mama krabs|mr krabs mom
+Princess Mindy|mindy
+David Hasselhoff|hasselhoff
+The Hash-Slinging Slasher|hash slinging slasher
+Alaskan Bull Worm|bull worm
+Smitty Werbenjagermanjensen|smitty
 Squilliam|squilliam fancyson
-Bubble Bass
+Bubble Bass|bubble
 Man Ray
-King Neptune|neptune
+King Neptune|neptune|king
 Old Man Jenkins
 DoodleBob
 Dirty Bubble
+Kevin the Sea Cucumber|kevin c cucumber|kevin
+Nat Peterson|nat
+Tom (the chocolate guy)|chocolate guy|tom
+Perch Perkins
+Mystery the seahorse|mystery
+Snellie
+Wormy
+Puffy Fluffy
+Spot
+Dennis
+Goofy Goober
+Burger Beard
+Bubbles the dolphin|bubbles
+King Jellyfish
+Queen Jellyfish
+The Tattletale Strangler|tattletale strangler|strangler
+Triton
+Stanley S. SquarePants|stanley
+BlackJack SquarePants|blackjack
+Grandpa Redbeard|redbeard|grandpa
+Atomic Flounder
+Sinister Slug
+Jumbo Shrimp
+Nosferatu
+Squidina
+Lord Royal Highness
 """, ['Name a character from SpongeBob SquarePants'], POP)
 simple('clue', """
 Colonel Mustard|mustard
