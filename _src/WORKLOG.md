@@ -801,3 +801,9 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - The prefix check printed FAM CLASH ("Name a show that won the Emmy" is round 41's prefix) and the build then failed: STOP at any CLASH line and reword before patching.
 - Ideas left: Best Director, Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years (soft), celebrity kid counts (soft), QB Super Bowl wins, movie Oscar nominations, AKC breed ranks (soft), game of the year (short), solfege/rainbow tiny lists, Army officer ranks.
 - Bank: Rare 43, Closest 45 (360 subjects).
+
+## Build 116 (27 Dec, ~11:10pm ET) — Closest round 46
+- extra_topics72.py + one `_NEWC` row: memeyear (shown 2016, abs 8), lapcount (50 laps, ratio 3), weddingyear (2012, abs 20), colorcount (6 colors, ratio 2.5), sportsmoment (2005, abs 20), roomcount (250 rooms, ratio 3), bestdirector (2015, abs 14, 1972-2025), holidayborn (1970, abs 30).
+- Name grep + prefix check ran clean (0 clashes) before any edit this time.
+- Ideas left: Super Bowl MVP, Olympic 100m champions, heavyweight champs, sneaker launch years, sugar grams (soft), AKC breed ranks (soft), celebrity kid counts (overlaps families), Army officer ranks, QB Super Bowl wins (overlaps), movie Oscar nominations (mirror), famous trials (too grim).
+- Bank: Rare 43, Closest 46 (368 subjects).
