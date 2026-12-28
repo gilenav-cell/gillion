@@ -115,6 +115,595 @@ Signed, Sealed, Delivered|signed sealed delivered
 Let's Get It On|lets get it on
 Pink Pony Club
 A Bar Song (Tipsy)|a bar song|tipsy
+Paradise by the Dashboard Light
+You Oughta Know
+Ironic
+Toxic
+Say My Name
+U Can't Touch This|u cant touch this|cant touch this
+Shoop
+Push It
+Jump Around
+Gangsta's Paradise|gangstas paradise
+Lose Yourself
+Umbrella
+Someone like You
+Love Story
+You Belong with Me
+Firework
+Teenage Dream
+Bad Romance
+Poker Face
+Happy
+Shut Up and Dance
+Can't Stop the Feeling!|cant stop the feeling
+Old Town Road
+Truth Hurts
+Good as Hell
+Flowers
+As It Was
+Espresso
+Good Luck, Babe!|good luck babe
+Texas Hold 'Em|texas hold em
+Chicken Fried
+Any Man of Mine
+That Don't Impress Me Much|that dont impress me much
+Redneck Woman
+Fancy
+Goodbye Earl
+Strawberry Wine
+The Gambler|gambler
+Family Tradition
+Folsom Prison Blues
+Ring of Fire
+Achy Breaky Heart
+Boot Scootin' Boogie|boot scootin boogie
+Save a Horse (Ride a Cowboy)|save a horse ride a cowboy
+Cruise
+Fishin' in the Dark|fishin in the dark
+Copperhead Road
+Free Bird
+American Pie
+Hotel California
+Take It Easy
+Under Pressure
+Hold the Line
+Tainted Love
+Your Love
+Summer of '69|summer of 69
+Welcome to the Jungle
+Paradise City
+Wanted Dead or Alive
+You Give Love a Bad Name
+Here I Go Again
+Every Rose Has Its Thorn
+Any Way You Want It
+Faithfully
+Open Arms
+Separate Ways (Worlds Apart)|separate ways
+Eye of the Tiger
+The Final Countdown|final countdown
+Jump
+Panama
+Born to Run
+Dancing in the Dark
+Glory Days
+Born in the U.S.A.|born in the usa
+Pinball Wizard
+Baba O'Riley|baba oriley
+My Generation
+Hey Jude
+Let It Be
+Come Together
+With a Little Help from My Friends
+Yellow Submarine
+I Want to Hold Your Hand
+(I Can't Get No) Satisfaction|satisfaction
+Paint It Black
+Start Me Up
+Roxanne
+Every Breath You Take
+Message in a Bottle
+Don't You (Forget About Me)|dont you forget about me
+Just Like Heaven
+Friday I'm in Love|friday im in love
+Blister in the Sun
+Should I Stay or Should I Go
+London Calling
+I Wanna Be Sedated
+Blitzkrieg Bop
+Basket Case
+Good Riddance (Time of Your Life)|good riddance|time of your life
+All the Small Things
+What's My Age Again?|whats my age again
+Sugar, We're Goin Down|sugar were goin down
+Misery Business
+Welcome to the Black Parade
+I Write Sins Not Tragedies
+The Middle|middle
+Semi-Charmed Life|semi charmed life
+Closing Time
+Santeria
+What I Got
+Fly
+All Star
+Steal My Sunshine
+Tubthumping
+MMMBop|mmmbop
+Torn
+You Learn
+Hand in My Pocket
+Smells Like Teen Spirit
+Come as You Are
+Black Hole Sun
+Plush
+Interstate Love Song
+Alive
+Jeremy
+Even Flow
+Under the Bridge
+Californication
+Scar Tissue
+Buddy Holly
+Say It Ain't So|say it aint so
+Island in the Sun
+Chop Suey!|chop suey
+In the End
+Numb
+Bring Me to Life
+Kryptonite
+How You Remind Me
+Drops of Jupiter
+Hey, Soul Sister|hey soul sister
+Iris
+Slide
+3AM
+Push
+Unwell
+You're Beautiful|youre beautiful
+Bad Day
+Unwritten
+A Thousand Miles|thousand miles
+Complicated
+Sk8er Boi|skater boy
+I'm with You|im with you
+Breakaway
+Miss Independent
+Stronger (What Doesn't Kill You)|stronger|what doesnt kill you
+Because of You
+Behind These Hazel Eyes
+Fighter
+Beautiful
+Genie in a Bottle
+Dirrty
+Lady Marmalade
+Believe
+If I Could Turn Back Time
+Proud Mary
+River Deep – Mountain High|river deep mountain high
+What's Love Got to Do with It|whats love got to do with it
+The Best|simply the best
+Private Dancer
+I'm Every Woman|im every woman
+Ain't Nobody|aint nobody
+I Will Always Love You
+Greatest Love of All
+How Will I Know
+My Heart Will Go On
+The Power of Love|power of love
+It's All Coming Back to Me Now|its all coming back to me now
+Because You Loved Me
+Un-Break My Heart|unbreak my heart
+Vision of Love
+Hero
+Fantasy
+We Belong Together
+Always Be My Baby
+Emotions
+All I Want for Christmas Is You
+Killing Me Softly with His Song|killing me softly
+Doo Wop (That Thing)|doo wop that thing
+No Diggity
+This Is How We Do It
+Poison
+Motownphilly
+End of the Road
+I'll Make Love to You|ill make love to you
+Pony
+Sexual Healing
+What's Going On|whats going on
+Ain't Too Proud to Beg|aint too proud to beg
+I Heard It Through the Grapevine
+(Sittin' On) The Dock of the Bay|sittin on the dock of the bay|dock of the bay
+Ain't No Sunshine|aint no sunshine
+Lovely Day
+Superstition
+Signed, Sealed, Delivered I'm Yours
+Isn't She Lovely|isnt she lovely
+I Just Called to Say I Love You
+Let's Groove|lets groove
+Boogie Wonderland
+Get Down on It
+Brick House
+Easy
+All Night Long (All Night)|all night long
+Hello
+Endless Love
+Beat It
+Man in the Mirror
+The Way You Make Me Feel|way you make me feel
+Don't Stop 'Til You Get Enough|dont stop til you get enough
+Rock with You
+I Want You Back
+ABC
+I'll Be There|ill be there
+Purple Rain
+Kiss
+Little Red Corvette
+1999
+When Doves Cry
+Let's Go Crazy|lets go crazy
+Faith
+Careless Whisper
+Wake Me Up Before You Go-Go|wake me up before you go go
+Freedom! '90|freedom 90
+Karma Chameleon
+Do You Really Want to Hurt Me
+Sweet Dreams (Are Made of This)|sweet dreams
+Time After Time
+True Colors
+Material Girl
+Vogue
+Like a Virgin
+Holiday
+Borderline
+Into the Groove
+Express Yourself
+Walking on Sunshine
+Manic Monday
+Walk Like an Egyptian
+Eternal Flame
+Heaven Is a Place on Earth
+We Got the Beat
+Our Lips Are Sealed
+Love Is a Battlefield
+Heartbreaker
+Bad Reputation
+Barracuda
+Alone
+Crazy on You
+Edge of Seventeen
+Landslide
+Go Your Own Way
+Dreams
+Don't Stop|dont stop
+The Chain|chain
+Rhiannon
+You Make Loving Fun
+Rocket Man
+Bennie and the Jets
+Crocodile Rock
+I'm Still Standing|im still standing
+Can You Feel the Love Tonight
+Uptown Girl
+We Didn't Start the Fire|we didnt start the fire
+Only the Good Die Young
+Scenes from an Italian Restaurant
+You May Be Right
+It's Still Rock and Roll to Me|its still rock and roll to me
+That's Life|thats life
+The Way You Look Tonight|way you look tonight
+Mack the Knife
+Beyond the Sea
+That's Amore|thats amore
+Suspicious Minds
+Jailhouse Rock
+Hound Dog
+Burning Love
+Viva Las Vegas
+Great Balls of Fire
+Johnny B. Goode|johnny b goode
+La Bamba
+Tequila
+Sugar, Sugar|sugar sugar
+I'm a Believer|im a believer
+Daydream Believer
+Happy Together
+California Dreamin'|california dreamin
+You've Lost That Lovin' Feelin'|youve lost that lovin feelin|you've lost that loving feeling
+Bridge over Troubled Water
+The Sound of Silence|sound of silence
+Mrs. Robinson|mrs robinson
+Cecilia
+American Girl
+Free Fallin'|free fallin
+I Won't Back Down|i wont back down
+Mary Jane's Last Dance|mary janes last dance
+Jack & Diane|jack and diane
+Hurts So Good
+Small Town
+Night Moves
+Against the Wind
+More Than a Feeling
+Carry On Wayward Son
+Dust in the Wind
+Come Sail Away
+Renegade
+Mr. Roboto|mr roboto
+Don't Fear the Reaper|dont fear the reaper|(don't fear) the reaper
+Black Betty
+Slow Ride
+Cherry Pie
+Girls, Girls, Girls|girls girls girls
+Kickstart My Heart
+Rock and Roll All Nite|rock and roll all night
+Detroit Rock City
+We're Not Gonna Take It|were not gonna take it
+I Wanna Rock
+Cum On Feel the Noize|come on feel the noise
+Round and Round
+Talk Dirty to Me
+Nothin' but a Good Time|nothin but a good time
+Sister Christian
+More Than Words
+To Be with You
+I Don't Want to Miss a Thing|i dont want to miss a thing
+Dream On
+Walk This Way
+Sweet Emotion
+Enter Sandman
+Nothing Else Matters
+Thunderstruck
+Highway to Hell
+Back in Black
+Crazy Train
+Paranoid
+Iron Man
+Smoke on the Water
+Stairway to Heaven
+Whole Lotta Love
+Immigrant Song
+Purple Haze
+Fortunate Son
+Bad Moon Rising
+Have You Ever Seen the Rain
+Born to Be Wild
+Magic Carpet Ride
+All Right Now
+American Woman
+Takin' Care of Business|takin care of business
+Life Is a Highway
+Tom Sawyer
+If I Had $1000000|if i had a million dollars
+One Week
+Ahead by a Century
+Home for a Rest
+Rockstar
+Photograph
+Girlfriend
+Baby
+Sorry
+Love Yourself
+Despacito
+Bailamos
+Hips Don't Lie|hips dont lie
+Whenever, Wherever|whenever wherever
+Waka Waka
+Suavemente
+Gasolina
+Danza Kuduro
+Bidi Bidi Bom Bom
+Como la Flor
+Amor Prohibido
+Volver, Volver|volver volver
+El Rey
+Cielito Lindo
+Gangnam Style
+Dynamite
+Butter
+Barbie Girl
+Blue (Da Ba Dee)|blue
+What Is Love
+Rhythm of the Night|the rhythm of the night
+Rhythm Is a Dancer
+Everybody Dance Now|gonna make you sweat
+Pump Up the Jam
+Groove Is in the Heart
+Finally
+Show Me Love
+I'm Too Sexy|im too sexy
+Whoomp! (There It Is)|whoomp there it is
+Tootsee Roll
+The Twist|twist
+Macho Man
+In the Navy
+It's Raining Men|its raining men
+I'm So Excited|im so excited
+Hot Stuff
+Last Dance
+Bad Girls
+Stayin' Alive|stayin alive
+Night Fever
+You Should Be Dancing
+How Deep Is Your Love
+Le Freak
+Good Times
+Play That Funky Music
+That's the Way (I Like It)|thats the way i like it
+Get Down Tonight
+Shake Your Booty|(shake, shake, shake) shake your booty
+Disco Inferno
+Funkytown
+Car Wash
+Turn the Beat Around
+Don't Leave Me This Way|dont leave me this way
+Never Can Say Goodbye
+Mamma Mia
+Take a Chance on Me
+Waterloo
+Fernando
+Gimme! Gimme! Gimme!|gimme gimme gimme
+The Winner Takes It All|winner takes it all
+Super Trouper
+Voulez-Vous|voulez vous
+Thank You for the Music
+Defying Gravity
+Popular
+For Good
+Seasons of Love
+One Day More
+I Dreamed a Dream
+On My Own
+Memory
+The Phantom of the Opera|phantom of the opera
+All That Jazz
+Cell Block Tango
+Don't Rain on My Parade|dont rain on my parade
+Tomorrow
+Hopelessly Devoted to You
+Greased Lightnin'|greased lightnin
+Time Warp|the time warp
+Suddenly Seymour
+My Shot
+You'll Be Back|youll be back
+Let It Go
+A Whole New World|whole new world
+Part of Your World
+Under the Sea
+Be Our Guest
+Hakuna Matata
+I'll Make a Man Out of You|ill make a man out of you
+How Far I'll Go|how far ill go
+We Don't Talk About Bruno|we dont talk about bruno
+You've Got a Friend in Me|youve got a friend in me
+A Thousand Years
+Shape of You
+Just the Way You Are
+Grenade
+Locked Out of Heaven
+When I Was Your Man
+Treasure
+24K Magic
+Die with a Smile
+Sugar
+Moves Like Jagger
+This Love
+She Will Be Loved
+Sunday Morning
+Where Is the Love?
+Let's Get It Started|lets get it started
+Boom Boom Pow
+My Humps
+Hollaback Girl
+Don't Speak|dont speak
+Just a Girl
+Spiderwebs
+Hella Good
+Milkshake
+Ride wit Me|ride with me
+Dilemma
+Gold Digger
+Empire State of Mind
+Juicy
+Hypnotize
+Mo Money Mo Problems
+California Love
+Nuthin' but a 'G' Thang|nuthin but a g thang
+Gin and Juice
+Still D.R.E.|still dre
+The Next Episode|next episode
+Regulate
+Bust a Move
+Wild Thing
+Funky Cold Medina
+It Takes Two
+The Humpty Dance|humpty dance
+O.P.P.|opp
+Hip Hop Hooray
+Rapper's Delight|rappers delight
+The Message|message
+Fight for Your Right|(you gotta) fight for your right (to party!)
+Sabotage
+Intergalactic
+No Sleep till Brooklyn
+Just a Friend
+Shots
+Party Rock Anthem
+Sexy and I Know It
+Timber
+Tik Tok|tiktok
+We R Who We R
+Die Young
+Starships
+Super Bass
+Juice
+About Damn Time
+Levitating
+Don't Start Now|dont start now
+New Rules
+drivers license|drivers license
+good 4 u|good 4 u|good for you
+Vampire
+Bad Guy
+What Was I Made For?|what was i made for
+Anti-Hero|anti hero
+Blank Space
+We Are Never Ever Getting Back Together
+I Knew You Were Trouble
+22
+All Too Well
+Cruel Summer
+Our Song
+Mean
+Jesus, Take the Wheel|jesus take the wheel
+Cowboy Take Me Away
+Wide Open Spaces
+I Hope You Dance
+Breathe
+This Kiss
+Amazed
+I Swear
+I Cross My Heart
+Check Yes or No
+Amarillo by Morning
+The Dance|dance
+The Thunder Rolls|thunder rolls
+Callin' Baton Rouge|callin baton rouge
+Chattahoochee
+Gone Country
+Should've Been a Cowboy|shouldve been a cowboy
+How Do You Like Me Now?!|how do you like me now
+Beer for My Horses
+Red Solo Cup
+Drink in My Hand
+Springsteen
+Dirt Road Anthem
+Body Like a Back Road
+Die a Happy Man
+Whiskey Glasses
+Last Night
+Fast Car
+I Had Some Help
+Beautiful Crazy
+Hurricane
+When It Rains It Pours
+Something in the Orange
+Need You Now
+The House That Built Me|house that built me
+Gunpowder & Lead|gunpowder and lead
+Mama's Broken Heart|mamas broken heart
+Girl Crush
+Pontoon
+Stay
+Stuck Like Glue
+Baby Girl
+Follow Your Arrow
+Rainbow
+Country Girl (Shake It for Me)|country girl shake it for me
+Honey Bee
+God's Country|gods country
+Austin
+Ol' Red|ol red
 """, """
 Happy Birthday
 The Star-Spangled Banner|national anthem|star spangled banner

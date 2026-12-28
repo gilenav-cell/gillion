@@ -1081,3 +1081,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 177 - deepen_52: xmasmovie 143->~297, western 104->~333.
 - DONE so far (Rare, regular rounds): popstar popgroup rnbsinger director author tvhost model scientist fighter golfer racer wrestler painter qb nbaplayer nhlplayer olympian coach guitarist mlbplayer nflplayer soccer worldleader influencer childstar eightiesmovie ninetiesmovie sitcom tvdrama actionmovie romcom scarymovie superheromovie sportsmovie comedy animated rapper countrysinger rockband womenathlete reality netflix nick cndisney toddlertv adultcartoon xmassong disneysong xmasmovie western.
 - NEXT: karaoke, onehit, hsmovie, spacemovie, truestory, franchise, hboshow, gameshow, broadway, podcast; people: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; then food/brands/things under 150 (see /tmp/rare_sizes.txt or regenerate), Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 178 - deepen_53: broadway 104->~410, hboshow 106->~236.
+- NEXT: karaoke, onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
