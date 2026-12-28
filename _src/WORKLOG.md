@@ -1090,3 +1090,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 180 - deepen_55: tennis 258->~600.
 - NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, famouscanadian, announcer, tvchef, anchor, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 181 - deepen_56: tvchef 145->~300, anchor 137->~368; tennis fictional names removed (595).
+- NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, famouscanadian, announcer, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.

@@ -3357,7 +3357,6 @@ Francisco Coronado|coronado
 Alan Shepard|shepard
 Jim Lovell|lovell
 Christa McAuliffe|mcauliffe
-Davy Crockett|crockett
 Michael Collins|collins
 Mae Jemison|jemison
 Robert Peary|peary
@@ -3464,6 +3463,315 @@ Frank Rubio
 Doug Hurley
 Bob Behnken
 Jared Isaacman
+Sebastian Cabot
+Louis Jolliet|jolliet
+Pedro Alvares Cabral
+Xuanzang
+Zhang Qian
+Pytheas
+Hanno the Navigator|hanno
+Saint Brendan|brendan the navigator
+Willem Barentsz|barents
+David Thompson
+Simon Fraser
+John Davis
+John Rae
+James Clark Ross
+John Ross
+William Parry|william edward parry
+Robert McClure|mcclure
+Junko Tabei|tabei
+Ed Viesturs|viesturs
+Rob Hall
+Scott Fischer
+Alex Honnold|honnold
+Tommy Caldwell|caldwell
+Conrad Anker|anker
+Jimmy Chin|chin
+Nirmal Purja|nims purja|nimsdai
+Kami Rita Sherpa|kami rita
+Apa Sherpa
+Ranulph Fiennes|sir ranulph fiennes|fiennes
+Bear Grylls|grylls
+Robert Swan
+Borge Ousland|børge ousland|ousland
+Will Steger|steger
+Ann Bancroft
+Colin O'Brady|colin obrady
+Henry Worsley|worsley
+Wally Herbert
+Vivian Fuchs|fuchs
+Tom Crean|crean
+Frank Wild
+Apsley Cherry-Garrard|cherry-garrard
+Lawrence Oates|captain oates|oates
+Adrien de Gerlache|de gerlache
+Carsten Borchgrevink|borchgrevink
+Fabian von Bellingshausen|bellingshausen
+James Weddell|weddell
+Charles Wilkes|wilkes
+Jules Dumont d'Urville|dumont d'urville
+Louis Antoine de Bougainville|bougainville
+Jean-Francois de La Perouse|la pérouse|la perouse
+Matthew Flinders|flinders
+George Bass
+William John Wills|wills
+Charles Sturt|sturt
+John McDouall Stuart|stuart
+Ludwig Leichhardt|leichhardt
+Edward John Eyre|eyre
+William Dampier|dampier
+Willem Janszoon|janszoon
+Dirk Hartog|hartog
+Samuel Baker
+Heinrich Barth|barth
+Rene Caillie|rené caillié|caillie
+Hugh Clapperton|clapperton
+Joseph Thomson
+Verney Lovett Cameron
+Pierre Savorgnan de Brazza|de brazza|brazza
+Frederick Selous|selous
+Alfred Russel Wallace|wallace
+Joseph Banks|banks
+Henry Walter Bates|bates
+Richard Spruce
+Candido Rondon|cândido rondon|rondon
+Francisco de Orellana|orellana
+Lope de Aguirre|aguirre
+Pedro de Alvarado|alvarado
+Diego de Almagro|almagro
+Pedro de Valdivia|valdivia
+Juan Sebastian Elcano|elcano
+Juan de la Cosa
+Vicente Yanez Pinzon|pinzón|pinzon
+Martin Alonso Pinzon
+Alonso de Ojeda|ojeda
+Diego Velazquez de Cuellar
+Panfilo de Narvaez|narváez|narvaez
+Juan de Onate|oñate|onate
+Sebastian Vizcaino|vizcaíno
+Gaspar de Portola|portolá|portola
+Eusebio Kino|father kino
+Estevanico|esteban
+John Colter|colter
+Jim Beckwourth|beckwourth
+Hugh Glass|glass
+Stephen Long
+Manuel Lisa
+Toussaint Charbonneau|charbonneau
+George Rogers Clark
+Pierre Radisson|radisson
+Medard des Groseilliers|groseilliers
+Pierre de La Verendrye|la vérendrye|la verendrye
+Etienne Brule|étienne brûlé|brule
+Jean Nicolet|nicolet
+Henry Kelsey|kelsey
+Samuel Hearne|hearne
+Anthony Henday|henday
+Peter Pond
+Daniel Greysolon Dulhut|duluth
+Antoine de la Mothe Cadillac|cadillac
+Pierre Le Moyne d'Iberville|d'iberville|iberville
+Bartholomew Gosnold|gosnold
+Humphrey Gilbert
+Thomas Cavendish|cavendish
+John Hawkins
+George Anson|anson
+William Bligh|captain bligh|bligh
+John Oxley|oxley
+Auguste Piccard
+William Beebe|beebe
+James Cameron|cameron
+Hans Hass
+Bertrand Piccard
+Felix Baumgartner|baumgartner
+Joseph Kittinger|kittinger
+Wiley Post|post
+Beryl Markham|markham
+Amy Johnson
+Chuck Yeager|yeager
+Alcock and Brown|john alcock
+Umberto Nobile|nobile
+Lincoln Ellsworth|ellsworth
+Hubert Wilkins|wilkins
+Bernt Balchen|balchen
+Floyd Bennett
+Gertrude Bell
+Alexandra David-Neel|david-néel|david-neel
+Ida Pfeiffer|pfeiffer
+Jeanne Baret|baret
+Harriet Chalmers Adams
+Delia Akeley
+Osa Johnson
+Martin Johnson
+Roy Chapman Andrews|andrews
+Sven Hedin|hedin
+Nikolai Przhevalsky|przewalski|przhevalsky
+Aurel Stein|stein
+Francis Younghusband|younghusband
+Heinrich Harrer|harrer
+Wilfred Thesiger|thesiger
+Charles Doughty|doughty
+Johann Ludwig Burckhardt|burckhardt
+Bertram Thomas
+Harry St John Philby|philby
+Carsten Niebuhr|niebuhr
+Giovanni Belzoni|belzoni
+John Lloyd Stephens|stephens
+Frederick Catherwood|catherwood
+Henri Mouhot|mouhot
+Auguste Pavie
+Francis Garnier|garnier
+Yermak Timofeyevich|yermak
+Semyon Dezhnev|dezhnev
+Yerofey Khabarov|khabarov
+Vladimir Atlasov
+Ivan Kruzenshtern|krusenstern
+Otto von Kotzebue|kotzebue
+Adolf Erik Nordenskiold|nordenskiöld|nordenskiold
+Salomon August Andree|andrée|andree
+Knud Rasmussen|rasmussen
+Peter Freuchen|freuchen
+Vilhjalmur Stefansson|stefansson
+Otto Sverdrup|sverdrup
+Elisha Kent Kane|kane
+Charles Francis Hall
+Adolphus Greely|greely
+George W. De Long|de long
+Donald MacMillan
+Robert Bartlett|bob bartlett
+Naomi Uemura|uemura
+Yuichiro Miura|miura
+Ernest Giles
+Tom Avery
+Pen Hadow|hadow
+Ben Saunders
+Felicity Aston|aston
+Preet Chandi|polar preet
+Liv Arnesen|arnesen
+Erling Kagge|kagge
+Mike Horn|horn
+Sarah Marquis
+Levison Wood|wood
+Ed Stafford|stafford
+Benedict Allen
+Steve Backshall|backshall
+Tim Severin|severin
+Robin Knox-Johnston|knox-johnston
+Francis Chichester|chichester
+Joshua Slocum|slocum
+Ellen MacArthur|macarthur
+Bernard Moitessier|moitessier
+Jessica Watson
+Laura Dekker|dekker
+Kay Cottee
+Tracy Edwards
+Gherman Titov|titov
+Roger Chaffee|chaffee
+David Scott
+James Irwin|irwin
+Tom Stafford|thomas stafford
+Rusty Schweickart|schweickart
+Al Worden|worden
+Ken Mattingly|mattingly
+Stuart Roosa|roosa
+Ron Evans
+Dick Gordon|richard gordon
+Vance Brand
+Robert Crippen|crippen
+Ellison Onizuka|onizuka
+Dick Scobee|scobee
+Gregory Jarvis
+Kalpana Chawla|chawla
+Rick Husband|husband
+Laurel Clark
+William McCool|mccool
+Michael Anderson
+David Brown
+Franklin Chang-Diaz|chang-diaz
+Jerry Ross
+Bruce McCandless|mccandless
+Tim Peake|peake
+Helen Sharman|sharman
+Mike Massimino|massimino
+Leland Melvin|melvin
+Charles Bolden|bolden
+Bill Nelson
+Jake Garn|garn
+Jose Hernandez|josé hernández
+Ellen Ochoa|ochoa
+Anne McClain|mcclain
+Jonny Kim
+Kjell Lindgren|lindgren
+Kate Rubins|rubins
+Don Pettit|pettit
+Clayton Anderson
+Terry Virts|virts
+Garrett Reisman|reisman
+Samantha Cristoforetti|cristoforetti
+Thomas Pesquet|pesquet
+Alexander Gerst|gerst
+Luca Parmitano|parmitano
+Andre Kuipers|kuipers
+Ulf Merbold|merbold
+Jean-Loup Chretien|chrétien
+Claudie Haignere|haigneré
+Pedro Duque|duque
+Marc Garneau|garneau
+Roberta Bondar|bondar
+Julie Payette|payette
+David Saint-Jacques
+Koichi Wakata|wakata
+Soichi Noguchi|noguchi
+Mamoru Mohri|mohri
+Chiaki Mukai|mukai
+Liu Yang
+Wang Yaping
+Zhai Zhigang
+Rakesh Sharma
+Shubhanshu Shukla|shukla
+Sultan Al Neyadi|al neyadi
+Hazza Al Mansouri
+Sultan bin Salman Al Saud|sultan bin salman
+Rayyanah Barnawi|barnawi
+Yi So-yeon|yi soyeon
+Sheikh Muszaphar Shukor
+Marcos Pontes|pontes
+Rodolfo Neri Vela|neri vela
+Arnaldo Tamayo Mendez|tamayo méndez
+Sigmund Jahn|jähn
+Vladimir Remek|remek
+Mirosław Hermaszewski|hermaszewski
+Svetlana Savitskaya|savitskaya
+Valeri Polyakov|polyakov
+Sergei Krikalev|krikalev
+Gennady Padalka|padalka
+Vladimir Komarov|komarov
+Andriyan Nikolayev|nikolayev
+Pavel Popovich|popovich
+Valery Bykovsky|bykovsky
+Georgy Beregovoy
+Oleg Kononenko|kononenko
+Yuri Malenchenko|malenchenko
+Anatoly Solovyev|solovyev
+Dennis Tito|tito
+Mark Shuttleworth|shuttleworth
+Anousheh Ansari|ansari
+Charles Simonyi|simonyi
+Richard Garriott|garriott
+Guy Laliberte|laliberté
+Yusaku Maezawa|maezawa
+Wally Funk|funk
+Sian Proctor|proctor
+Hayley Arceneaux|arceneaux
+Chris Sembroski|sembroski
+Sarah Gillis|gillis
+Anna Menon|menon
+Scott Poteet|kidd poteet
+Michael Lopez-Alegria|lópez-alegría|lopez-alegria
+Larry Connor
+Mike Melvill|melvill
+Brian Binnie|binnie
 """, ['Name a famous real-life explorer or astronaut'], MIX)
 simple('golfer', """
 Tiger Woods|tiger

@@ -12,7 +12,7 @@ def apply(spec):
         if not hit:
             hit = [(f, m, 'block') for f, t in files.items() for m in re.finditer(r"_rare_turn\((?:'(?:[^'\\\n]|\\.)*'|\"(?:[^\"\\\n]|\\.)*\"), [^,\n]+, '" + re.escape(ds) + r"', \"\"\"\n(.*?)\n\"\"\"", t, re.S)]
             if len(hit) == 1:
-                f, m, _ = hit[0]; mb = re.compile(r'\s*,\s*\"\"\"\n(.*?)\n?\"\"\"', re.S).match(files[f], m.end())
+                f, m, _ = hit[0]; mb = re.compile(r'(?:\.replace\([^\n]*?\))*\s*,\s*\"\"\"\n(.*?)\n?\"\"\"', re.S).match(files[f], m.end())
                 assert mb, (ds, 'no turned-down block')
                 badkeys = {norm(k) for l in mb.group(1).split('\n') for k in l.split('|')}
         if len(hit) != 1: missing.append((ds, len(hit))); continue

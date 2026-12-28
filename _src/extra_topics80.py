@@ -1212,6 +1212,623 @@ Marshall McLuhan
 Stompin' Tom Connors|stompin tom
 Don Cherry
 Ron MacLean
+Neil Peart|peart
+Alex Lifeson|lifeson
+Burton Cummings|cummings
+Randy Bachman|bachman
+Tom Cochrane|cochrane
+Corey Hart
+Deadmau5|deadmau5|joel zimmerman
+Grimes
+Feist
+Diana Krall|krall
+Buffy Sainte-Marie|buffy sainte marie
+Jann Arden|arden
+Bruce Cockburn|cockburn
+Rita MacNeil
+Loreena McKennitt|mckennitt
+Raffi
+Fred Penner|penner
+Sharon, Lois & Bram|sharon lois and bram
+Tory Lanez|lanez
+PartyNextDoor|partynextdoor
+Kardinal Offishall|kardinal
+Maestro Fresh Wes|maestro
+K'naan|knaan
+Daniel Caesar
+Jessie Reyez|reyez
+bbno$|bbno$|baby no money
+Lights
+Kiesza
+Deborah Cox
+Tamia
+Melanie Fiona
+Fefe Dobson|dobson
+Shawn Desman
+Dallas Green|city and colour
+Matthew Good
+Sam Roberts
+Hawksley Workman
+Ron Sexsmith|sexsmith
+Rufus Wainwright|wainwright
+Martha Wainwright
+Kate McGarrigle
+Mac DeMarco|demarco
+Dan Mangan
+Bahamas|afie jurvanen
+Serena Ryder|ryder
+Chantal Kreviazuk|kreviazuk
+Amanda Marshall
+Kim Mitchell
+David Foster
+Bob Rock
+Daniel Lanois|lanois
+Howard Shore|shore
+Nathan Fillion|fillion
+Jacob Tremblay|tremblay
+Iman Vellani|vellani
+Tatiana Maslany|maslany
+Stephen Amell|amell
+Robbie Amell
+Shay Mitchell
+Emily VanCamp|vancamp
+Taylor Kitsch|kitsch
+Joshua Jackson
+Annie Murphy
+Tommy Chong|chong
+Phil Hartman|hartman
+Dave Foley|foley
+Bruce McCulloch
+Kevin McDonald
+Mark McKinney
+Scott Thompson
+Colin Mochrie|mochrie
+Samantha Bee|bee
+Caroline Rhea|rhea
+Harland Williams
+Jon Lajoie|lajoie
+Rick Mercer|mercer
+Mary Walsh
+Ron James
+Brent Butt|butt
+Gerry Dee
+Shaun Majumder|majumder
+Mae Martin
+Katherine Ryan
+Dave Thomas
+Alan Thicke|thicke
+Monty Hall
+Art Linkletter|linkletter
+Lorne Greene|greene
+Raymond Burr|burr
+James Doohan|doohan
+Michael Ontkean
+Jason Priestley|priestley
+Paul Gross
+Graham Greene
+Tantoo Cardinal
+Adam Beach|beach
+Gordon Pinsent|pinsent
+Colm Feore|feore
+Eric McCormack|mccormack
+Carrie-Anne Moss|carrie anne moss
+Mia Kirshner
+Sarah Polley|polley
+Molly Parker
+Sarah Gadon|gadon
+Mackenzie Davis
+Jessica Lucas
+Laura Vandervoort
+Kristin Kreuk|kreuk
+Tricia Helfer|helfer
+Grace Park
+Amanda Crew
+Emily Hampshire|hampshire
+Missy Peregrym|peregrym
+Meghan Ory
+Lauren Lee Smith
+Erica Durance|durance
+Elisha Cuthbert|cuthbert
+Natasha Henstridge|henstridge
+Estella Warren
+Linda Evangelista|evangelista
+Coco Rocha|rocha
+Winnie Harlow|harlow
+Shalom Harlow
+Daria Werbowy|werbowy
+Jessica Stam|stam
+Stana Katic|katic
+Serinda Swan
+Jewel Staite|staite
+Katheryn Winnick|winnick
+Alexander Ludwig|ludwig
+Devon Bostick
+Munro Chambers
+Shenae Grimes|grimes-beech
+Cassie Steele
+Jake Epstein
+Lauren Collins
+Miriam McDonald
+Avan Jogia|jogia
+Noah Reid
+Dustin Milligan
+Patrick J. Adams|patrick j adams
+Giacomo Gianniotti
+Luke Kirby
+Callum Keith Rennie
+Bruce Greenwood|greenwood
+Michael Ironside|ironside
+Elias Koteas|koteas
+Saul Rubinek
+Maury Chaykin
+Kenneth Welsh
+Nick Mancuso
+Barry Pepper|pepper
+Kim Coates|coates
+Ryan Robbins
+Aaron Ashmore
+Shawn Ashmore|ashmore
+Corey Haim|haim
+Margot Kidder|kidder
+Genevieve Bujold|bujold
+Mary Pickford|pickford
+Fay Wray|wray
+Norma Shearer|shearer
+Marie Dressler
+Glenn Ford
+Walter Huston
+Yvonne De Carlo|de carlo
+Deanna Durbin|durbin
+Raymond Massey|massey
+Jack Warner
+Louis B. Mayer|louis b mayer
+Mack Sennett|sennett
+Norman Jewison|jewison
+Ivan Reitman|reitman
+Jason Reitman
+Atom Egoyan|egoyan
+Xavier Dolan|dolan
+Jean-Marc Vallee|vallée|vallee
+Paul Haggis|haggis
+Guy Maddin|maddin
+Denys Arcand|arcand
+Shawn Levy
+Domee Shi
+Evan Goldberg
+Lucy Maud Montgomery|l.m. montgomery|lm montgomery
+Robert Munsch|munsch
+Michael Ondaatje|ondaatje
+Yann Martel|martel
+Mordecai Richler|richler
+Robertson Davies
+Douglas Coupland|coupland
+Farley Mowat|mowat
+Pierre Berton|berton
+Stephen Leacock|leacock
+Margaret Laurence|laurence
+Carol Shields
+Miriam Toews|toews
+Emily St. John Mandel|emily st john mandel
+Malcolm Gladwell|gladwell
+Naomi Klein|klein
+Jordan Peterson|peterson
+Northrop Frye|frye
+Steven Pinker|pinker
+Rupi Kaur|kaur
+Louise Penny|penny
+William Gibson
+Kelley Armstrong
+Gordon Korman|korman
+Kenneth Oppel|oppel
+Mary Lawson
+Esi Edugyan|edugyan
+Thomas King
+Joseph Boyden
+Lawrence Hill
+Rohinton Mistry|mistry
+Anne Carson
+Dionne Brand
+John McCrae
+Pauline Johnson
+Emily Carr|carr
+Tom Thomson|thomson
+Lawren Harris|harris
+A.Y. Jackson|ay jackson
+Norval Morrisseau|morrisseau
+Bill Reid
+Kenojuak Ashevak|ashevak
+Alex Colville|colville
+Jean-Paul Riopelle|riopelle
+Robert Bateman|bateman
+Maud Lewis
+Yousuf Karsh|karsh
+Frank Gehry|gehry
+Moshe Safdie|safdie
+Arthur Erickson|erickson
+Douglas Cardinal
+Rick Hansen|hansen
+Roberta Bondar|bondar
+Marc Garneau|garneau
+Julie Payette|payette
+Jeremy Hansen
+David Saint-Jacques|saint-jacques
+Charles Best
+Norman Bethune|bethune
+Tommy Douglas|douglas
+Geoffrey Hinton|hinton
+Yoshua Bengio|bengio
+Donna Strickland|strickland
+Arthur McDonald
+Wilder Penfield|penfield
+James Naismith|naismith
+Sandford Fleming|fleming
+Joseph-Armand Bombardier|bombardier
+Elijah McCoy|mccoy
+Reginald Fessenden|fessenden
+James Gosling
+Garrett Camp
+Stewart Butterfield|butterfield
+Tobi Lutke|tobias lütke|lutke
+Ryan Holmes
+Mike Lazaridis|lazaridis
+Jim Balsillie|balsillie
+Robert Herjavec|herjavec
+Arlene Dickinson|dickinson
+Jim Pattison|pattison
+Galen Weston|weston
+Ted Rogers
+Conrad Black
+Guy Laliberte|laliberté|laliberte
+Chip Wilson
+Tim Horton|horton
+Ron Joyce
+Isadore Sharp
+Elizabeth Arden
+Harrison McCain
+K.C. Irving|kc irving
+Max Aitken|lord beaverbrook
+Samuel Bronfman|bronfman
+Edgar Bronfman
+Paul Desmarais|desmarais
+David Thomson
+Frank Stronach|stronach
+John A. Macdonald|sir john a macdonald|john a macdonald
+Jean Chretien|chrétien|chretien
+Brian Mulroney|mulroney
+Paul Martin
+Kim Campbell
+Joe Clark
+John Turner
+Lester B. Pearson|lester pearson|pearson
+John Diefenbaker|diefenbaker
+William Lyon Mackenzie King|mackenzie king
+Wilfrid Laurier|laurier
+Pierre Poilievre|poilievre
+Jagmeet Singh|singh
+Chrystia Freeland|freeland
+Jack Layton|layton
+Elizabeth May
+Doug Ford
+Rob Ford
+Rene Levesque|rené lévesque|levesque
+Louis Riel|riel
+Laura Secord|secord
+Nellie McClung|mcclung
+Viola Desmond|desmond
+Emily Murphy
+Agnes Macphail|macphail
+Romeo Dallaire|roméo dallaire|dallaire
+Billy Bishop|bishop
+Stephen Lewis
+Louise Arbour|arbour
+Beverley McLachlin|mclachlin
+Adrienne Clarkson|clarkson
+Michaelle Jean|michaëlle jean
+Mary Simon
+Roy Romanow
+Ralph Klein
+Danielle Smith
+Francois Legault|legault
+Jean Charest|charest
+Preston Manning|manning
+Peter MacKay|mackay
+Bob Rae|rae
+Kathleen Wynne|wynne
+Naheed Nenshi|nenshi
+Olivia Chow|chow
+Maurice Richard|rocket richard|the rocket
+Jean Beliveau|béliveau|beliveau
+Guy Lafleur|lafleur
+Steve Yzerman|yzerman
+Martin Brodeur|brodeur
+Joe Sakic|sakic
+Jarome Iginla|iginla
+Jonathan Toews
+Nathan MacKinnon|mackinnon
+Cale Makar|makar
+Connor Bedard|bedard
+Macklin Celebrini|celebrini
+Mitch Marner|marner
+John Tavares|tavares
+Steven Stamkos|stamkos
+Brad Marchand|marchand
+P.K. Subban|pk subban|subban
+Eric Lindros|lindros
+Paul Coffey|coffey
+Ray Bourque|bourque
+Phil Esposito|esposito
+Bobby Clarke
+Bobby Hull|hull
+Brett Hull
+Darryl Sittler|sittler
+Doug Gilmour|gilmour
+Wendel Clark
+Tie Domi|domi
+Paul Henderson|henderson
+Ken Dryden|dryden
+Marcel Dionne|dionne
+Mike Bossy|bossy
+Denis Potvin|potvin
+Larry Robinson
+Scott Niedermayer|niedermayer
+Chris Pronger|pronger
+Roberto Luongo|luongo
+Marc-Andre Fleury|marc-andré fleury|fleury
+Hayley Wickenheiser|wickenheiser
+Marie-Philip Poulin|poulin
+Cassie Campbell
+Sarah Nurse
+Scotty Bowman|bowman
+RJ Barrett|barrett
+Tristan Thompson
+Kelly Olynyk|olynyk
+Dillon Brooks
+Lu Dort|luguentz dort|dort
+Zach Edey|edey
+Rick Fox
+Jamaal Magloire|magloire
+Kia Nurse
+Ferguson Jenkins|fergie jenkins
+Justin Morneau|morneau
+Russell Martin
+Eric Gagne|gagné|gagne
+Jason Bay
+Matt Stairs|stairs
+Jonathan David
+Atiba Hutchinson|hutchinson
+Jessie Fleming
+Stephanie Labbe|labbé|labbe
+Andre De Grasse|de grasse
+Ben Johnson
+Bruny Surin|surin
+Perdita Felicien|felicien
+Damian Warner|warner
+Mark Tewksbury|tewksbury
+Alex Baumann|baumann
+Victor Davis
+Clara Hughes|hughes
+Cindy Klassen|klassen
+Catriona Le May Doan|le may doan
+Charles Hamelin|hamelin
+Tessa Virtue|virtue
+Scott Moir|moir
+Kurt Browning|browning
+Elvis Stojko|stojko
+Patrick Chan|chan
+Jamie Sale|salé|sale
+David Pelletier|pelletier
+Joannie Rochette|rochette
+Brian Orser|orser
+Toller Cranston|cranston
+Barbara Ann Scott
+Nancy Greene
+Alexandre Bilodeau|bilodeau
+Mikael Kingsbury|kingsbury
+Jennifer Heil|heil
+Ross Rebagliati|rebagliati
+Mark McMorris|mcmorris
+Jon Montgomery
+Kaillie Humphries|humphries
+Sandra Schmirler|schmirler
+Kevin Martin
+Brad Gushue|gushue
+Jennifer Jones
+Rachel Homan|homan
+Mike Weir|weir
+Brooke Henderson
+Nick Taylor
+Corey Conners|conners
+Denis Shapovalov|shapovalov
+Felix Auger-Aliassime|auger-aliassime
+Eugenie Bouchard|bouchard
+Leylah Fernandez
+Daniel Nestor|nestor
+Lennox Lewis
+George Chuvalo|chuvalo
+Arturo Gatti|gatti
+Owen Hart
+Kenny Omega|omega
+Roddy Piper|rowdy roddy piper
+Kevin Owens
+Sami Zayn|zayn
+Natalya
+Christian|christian cage
+Lance Storm
+Gilles Villeneuve
+Nicholas Latifi|latifi
+Paul Tracy|tracy
+James Hinchcliffe|hinchcliffe
+Greg Moore
+Ned Hanlan
+Silken Laumann|laumann
+Marnie McBean|mcbean
+Adam van Koeverden|van koeverden
+Simon Whitfield|whitfield
+Rosie MacLennan|maclennan
+Kyle Shewfelt|shewfelt
+Ellie Black
+Carol Huynh
+Daniel Igali|igali
+Erica Wiebe|wiebe
+Maggie Mac Neil|maggie macneil
+Kylie Masse|masse
+Ethan Katzberg|katzberg
+Camryn Rogers
+Aaron Brown
+Marco Arop|arop
+Mohammed Ahmed
+Cam Levins
+Evan Dunfee|dunfee
+Phil Wizard|philip kim
+Chuba Hubbard|hubbard
+Chase Claypool|claypool
+Nathan Rourke|rourke
+Russ Jackson
+Mike Vanderjagt|vanderjagt
+Laurent Duvernay-Tardif|duvernay-tardif
+Tyrone Crawford
+Peter Mansbridge|mansbridge
+Lloyd Robertson
+Lisa LaFlamme|laflamme
+Knowlton Nash
+Barbara Frum
+Peter Gzowski|gzowski
+Stuart McLean
+George Stroumboulopoulos|strombo
+Rex Murphy
+Ben Mulroney
+Tyrone Edwards
+Erica Ehm
+Rick Campanelli|rick the temp
+Nardwuar|nardwuar the human serviette
+Ed Mirvish|honest ed
+Red Green|steve smith
+Mr. Dressup|ernie coombs|mr dressup
+The Friendly Giant|bob homme|friendly giant
+Bob McKenzie|bob and doug mckenzie
+Mike Smith
+John Paul Tremblay
+Robb Wells
+Jared Keeso|keeso
+K. Trevor Wilson
+Paul Sun-Hyung Lee|paul sun hyung lee
+Jean Yoon
+Andrew Phung|phung
+Lilly Singh|superwoman
+Linus Sebastian|linus tech tips
+xQc|xqc
+Shroud|shroud
+Typical Gamer
+Lauren Riihimaki|laurdiy
+Gigi Gorgeous
+Elle Mills
+Matthew Santoro
+Corey Vidal
+Peter McKinnon|mckinnon
+Simply Nailogical|cristine rotenberg
+Unbox Therapy|lewis hilsenteger
+AsapSCIENCE|asapscience
+Jus Reign|jusreign
+Mitch Hughes|bajan canadian
+Vanoss|vanossgaming|evan fong
+Azzyland|azzyland
+Kurtis Conner|conner
+Brooke Lynn Hytes|hytes
+Priyanka
+Jimbo
+Tommy Hunter
+Ian Tyson|tyson
+Sylvia Tyson
+Stan Rogers
+Hank Snow|snow
+Wilf Carter
+Terri Clark
+Paul Brandt|brandt
+Dean Brody|brody
+Brett Kissel|kissel
+Tenille Townes|townes
+Lindsay Ell|ell
+Dallas Smith
+Johnny Reid
+Colter Wall|wall
+Orville Peck|peck
+Corb Lund|lund
+Colin James
+Jeff Healey|healey
+Rick Danko|danko
+Garth Hudson|hudson
+Richard Manuel
+Zal Yanovsky
+Denny Doherty|doherty
+John Kay
+David Clayton-Thomas|clayton-thomas
+Gino Vannelli|vannelli
+Dan Hill
+Andy Kim
+Terry Jacks|jacks
+R. Dean Taylor
+Bobby Curtola
+Lenny Breau
+Maynard Ferguson
+Guy Lombardo|lombardo
+Percy Faith
+Moe Koffman
+Gil Evans
+Rob McConnell
+Ben Heppner|heppner
+Measha Brueggergosman|brueggergosman
+Jon Vickers
+Teresa Stratas|stratas
+Yannick Nezet-Seguin|nézet-séguin|nezet-seguin
+Karen Kain|kain
+Evelyn Hart
+Veronica Tennant|tennant
+Louise Lecavalier
+Robert Lepage|lepage
+Michel Tremblay
+Gilles Vigneault|vigneault
+Felix Leclerc|félix leclerc|leclerc
+Robert Charlebois|charlebois
+Ginette Reno|reno
+Roch Voisine|voisine
+Garou
+Mitsou
+Marie-Mai|marie mai
+Coeur de Pirate|cœur de pirate
+Charlotte Cardin|cardin
+Patrick Watson
+Jean Leloup|leloup
+Mylene Farmer|mylène farmer
+Isabelle Boulay|boulay
+Bruno Pelletier
+Daniel Lavoie|lavoie
+Luc Plamondon|plamondon
+Rene Angelil|rené angélil|angelil
+Julie Snyder
+Guy A. Lepage
+Louis-Jose Houde|louis-josé houde
+Sugar Sammy
+Rachid Badouri|badouri
+Mike Ward
+Martin Matte
+Anthony Kavanagh
+Yvon Deschamps|deschamps
+Roy Dupuis|dupuis
+Karine Vanasse|vanasse
+Caroline Dhavernas|dhavernas
+Marc-Andre Grondin|marc-andré grondin
+Antoine Olivier Pilon
+Suzanne Clement|clément
+Anne Dorval|dorval
+Remy Girard|rémy girard
+Pascale Bussieres|bussières
+Jessica Pare|paré|pare
+Francois Arnaud|françois arnaud
+Charlotte Le Bon|le bon
+Sophie Nelisse|nélisse|nelisse
+Jay Du Temple
+Mario Pelchat
+Chantal Petitclerc|petitclerc
 """.replace('Ryan Kwanten is wrong\n', '').replace('Seth MacFarlane is wrong\n', '').replace('Elon Musk is wrong\n', ''), """
 Taylor Swift
 Tom Brady
