@@ -3743,6 +3743,194 @@ Pilot whale
 Bottlenose dolphin
 Spinner dolphin
 Vaquita
+Snail|sea snail
+Dungeness crab
+Snow crab
+Fiddler crab
+Spider Crab|japanese spider crab
+Mantis shrimp
+Tang
+Butterflyfish
+Surgeonfish
+Goby
+Blenny
+Moorish idol
+Damselfish
+Skate
+Electric ray|torpedo ray
+Guitarfish
+Blue shark
+Whitetip|oceanic whitetip
+Leopard shark
+Zebra shark
+Wobbegong
+Angel shark
+Megamouth
+Cookiecutter shark|cookie cutter shark
+Frilled shark
+Dogfish|spiny dogfish
+Porbeagle
+Sei whale
+Beaked whale
+False Killer Whale
+Common Dolphin
+Risso's dolphin
+Harp seal
+Gray seal|grey seal
+Weddell seal
+Ringed Seal
+Steller sea lion
+California sea lion
+Saltwater crocodile
+Green sea turtle|green turtle
+Kemp's ridley|ridley
+Box jellyfish|sea wasp
+Moon jellyfish|moon jelly
+Lion's mane jellyfish|lions mane
+Comb jelly|ctenophore
+Sea nettle
+Siphonophore
+Sea pen
+Sea fan|gorgonian
+Brain coral
+Staghorn coral|elkhorn coral
+Fire coral
+Bristle worm|fireworm
+Christmas tree worm
+Feather duster worm
+Bobbit worm
+Ribbon worm
+Flatworm
+Sea spider
+Amphipod
+Copepod
+Brittle star
+Feather star|crinoid|sea lily
+Sea Pig
+Sea hare
+Sea angel
+Sea butterfly
+Limpet
+Whelk
+Periwinkle
+Cowrie|cowry
+Cone snail
+Murex
+Giant clam
+Geoduck
+Quahog
+Razor clam
+Cockle
+Chiton
+Argonaut|paper nautilus
+Blue-ringed octopus|blue ringed octopus
+Giant Pacific octopus
+Mimic octopus
+Dumbo octopus
+Vampire squid
+Humboldt squid
+Bobtail squid
+Firefly squid
+Lanternfish
+Viperfish
+Gulper eel|pelican eel
+Fangtooth
+Dragonfish
+Hatchetfish
+Barreleye
+Tripod fish
+Snailfish
+Grenadier|rattail
+Orange roughy
+Chilean sea bass|patagonian toothfish
+Wolffish|wolf eel
+Scorpionfish
+Sea robin|gurnard
+Frogfish
+Batfish
+Toadfish
+Lumpfish|lumpsucker
+Cobia
+Amberjack
+Yellowtail
+Pompano
+Permit
+Jack|jack crevalle|trevally|giant trevally
+Bonito
+Skipjack
+Albacore
+Yellowfin tuna|yellowfin|ahi
+King mackerel|kingfish
+Redfish|red drum
+Black drum
+Sheepshead
+Tautog|blackfish
+Porgy|scup
+Croaker
+Weakfish|sea trout|spotted seatrout
+Snook
+Tripletail
+Hogfish
+Tilefish
+Hake
+Whiting
+Ling|lingcod
+Turbot
+Plaice
+John Dory
+Sea bream|bream
+Mullet
+Smelt
+Capelin
+Menhaden|bunker
+Shad
+Sprat
+Pilchard
+Garfish|needlefish
+Halfbeak|ballyhoo
+Sand lance|sand eel
+Conger eel|conger
+Garden eel
+Ribbon eel
+Sturgeon
+Salmon shark
+Chimaera|ghost shark|ratfish
+Opah|moonfish
+Escolar
+Cutlassfish|ribbonfish
+Squirrelfish
+Soldierfish
+Cardinalfish
+Hawkfish
+Anthias
+Basslet|royal gramma
+Dottyback
+Jawfish
+Mandarinfish|mandarin dragonet
+Boxfish|cowfish
+Trunkfish
+Filefish
+Porcupinefish
+Humphead wrasse|napoleon wrasse|maori wrasse
+Cleaner wrasse
+Cleaner shrimp
+Pistol shrimp|snapping shrimp
+Harlequin shrimp
+Ghost Shrimp
+Spiny lobster|rock lobster
+Slipper lobster
+Squat lobster
+Langoustine|norway lobster
+Stone crab
+Decorator crab
+Pom-pom crab|boxer crab
+Arrow crab
+Sally Lightfoot crab|sally lightfoot
+Ghost crab
+Mole crab|sand crab|sand flea
+Yeti crab
+Porcelain Crab
+Brine Shrimp
 """, ['Name an animal that lives in the ocean'], MIX)
 simple('language', """
 English

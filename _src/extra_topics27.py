@@ -319,7 +319,7 @@ Waitomo Caves|waitomo|glowworm caves
 Lascaux
 Wind Cave
 Jewel Cave
-Lechuguilla
+Lechuguilla|lechuguilla cave
 Son Doong|hang son doong
 Meramec Caverns|meramec
 Shenandoah Caverns
@@ -343,6 +343,198 @@ Mount Mayon|mayon
 Mount Merapi|merapi
 Sakurajima
 Santorini caldera|santorini
+Yellowstone Falls|lower falls|lower yellowstone falls
+Amicalola Falls
+Fall Creek Falls
+Taughannock Falls
+Kaaterskill Falls
+Burney Falls|mcarthur-burney falls
+Palouse Falls
+Akaka Falls
+Wailua Falls
+Canyon de Chelly
+Glen Canyon
+Kings Canyon
+Santa Elena Canyon
+Bighorn Canyon
+Columbia River Gorge|columbia gorge
+New River Gorge
+Linville Gorge
+Tallulah Gorge
+Letchworth|letchworth gorge
+Watkins Glen
+Ausable Chasm
+Flume Gorge|the flume
+Lehman Caves
+Howe Caverns
+Lost Sea
+Kartchner Caverns
+Oregon Caves
+Timpanogos Cave
+Natural Bridge Caverns
+Cave of the Winds
+Crystal Cave
+Postojna Cave|postojna
+Škocjan Caves|skocjan
+Chauvet
+Altamira
+Cave of the Crystals|naica
+Reed Flute Cave
+Batu Caves
+Jenolan Caves
+Mulu Caves|deer cave|mulu
+Eisriesenwelt
+Cheddar Gorge
+Krubera Cave|voronya
+Marble Caves|marble caves of chile
+Mendenhall Ice Caves
+Mount Nyiragongo|nyiragongo
+Ol Doinyo Lengai
+Hekla
+Katla
+Surtsey
+Mount Teide|teide
+Cumbre Vieja
+Poás|poas
+Villarrica
+Osorno
+Taal
+Mount Bromo|bromo
+Mount Aso|aso
+Mount Ontake
+Mount Ruapehu|ruapehu
+White Island|whakaari
+Mount Katmai|novarupta|katmai
+Mount Baker
+Mount Mazama
+Sunset Crater
+Capulin|capulin volcano
+Haleakala|haleakalā
+Seljalandsfoss
+Dettifoss
+Goðafoss|godafoss
+Krka
+Reichenbach Falls
+Staubbach Falls
+Trümmelbach|trummelbach falls
+Marmore Falls|cascata delle marmore
+Gavarnie
+High Force
+Aysgarth Falls
+Powerscourt
+Tugela Falls
+Augrabies Falls|augrabies
+Murchison Falls
+Blue Nile Falls|tis issat
+Kalambo Falls
+Jog Falls
+Dudhsagar|dudhsagar falls
+Athirappilly
+Hogenakkal
+Nohkalikai
+Detian Falls|ban gioc|ban gioc-detian
+Huangguoshu
+Kegon Falls
+Nachi Falls
+Kuang Si|kuang si falls
+Erawan Falls|erawan
+Pagsanjan Falls|pagsanjan
+Tumpak Sewu
+Huka Falls
+Wallaman Falls
+Jim Jim Falls
+Mitchell Falls
+Russell Falls
+Ribbon Fall
+Vernal Fall|vernal falls
+Nevada Fall|nevada falls
+Horsetail Fall|firefall
+Takakkaw Falls
+Helmcken Falls
+Athabasca Falls
+Montmorency Falls
+Shannon Falls
+Della Falls
+Salto del Tequendama|tequendama falls
+San Rafael Falls
+Gocta|gocta falls
+Salto Grande
+Sete Quedas|guaíra falls
+Cachoeira da Fumaça|fumaca falls
+Sumidero Canyon|sumidero
+Colca Canyon|colca
+Cotahuasi Canyon
+Blyde River Canyon
+Tiger Leaping Gorge
+Three Gorges
+Yarlung Tsangpo Grand Canyon|yarlung tsangpo
+Taroko Gorge|taroko
+Verdon Gorge|gorges du verdon
+Samariá Gorge|samaria gorge
+Vikos Gorge
+Tara River Canyon|tara canyon
+Kali Gandaki Gorge
+Charyn Canyon
+Katherine Gorge|nitmiluk
+Itaimbezinho
+Todra Gorge|todgha gorge
+Wadi Mujib
+Siq|the siq
+Olduvai Gorge
+Bungle Bungles|purnululu
+Wave Rock
+Twelve Apostles
+Three Sisters
+Pinnacles
+Devil's Marbles|karlu karlu|devils marbles
+Kata Tjuta|the olgas
+Zhangjiajie
+Stone Forest|shilin
+Tsingy|tsingy de bemaraha
+Cappadocia|fairy chimneys
+Meteora
+Old Man of Hoy
+Old Man of Storr
+Durdle Door
+Needles|the needles
+Preikestolen|pulpit rock
+Trolltunga
+Kjeragbolten
+Sugarloaf Mountain|sugarloaf
+El Peñón de Guatapé|guatape|la piedra
+Moeraki Boulders
+Chocolate Hills
+Sigiriya|lion rock
+Mount Augustus
+Balanced Rock
+Shiprock
+Scotts Bluff
+Garden of the Gods
+Hoodoos|thor's hammer
+Goblin Valley
+The Wave|coyote buttes
+Rainbow Bridge
+Landscape Arch
+Mesa Arch
+Window Rock
+Vermilion Cliffs
+Enchanted Rock
+Looking Glass Rock
+Blowing Rock
+Natural Chimneys
+Old Man of the Mountain
+Thunder Hole
+Pictured Rocks
+Apostle Islands sea caves|apostle islands
+Arch Rock
+Turnip Rock
+Haystack Rock
+Morro Rock
+McWay Falls
+Dean's Blue Hole
+Cenotes|cenote|ik kil
+Sótano De Las Golondrinas|cave of swallows
+Mount Roraima|roraima
 """, ['Name a famous waterfall, volcano, cave or canyon (rock formations count)'], GEO)
 simple('influencer', """
 MrBeast|mr beast|jimmy donaldson
