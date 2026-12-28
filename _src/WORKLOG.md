@@ -1232,3 +1232,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 227 - deepen_98: d_pitchers 149->356, d_hitters 193->394.
 - NEXT hand batches: d_nbaguards, d_nbabigs, d_nfldefense, d_rbwr; d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; d_ukbands/usbands; decade song/movie/TV lists; things lists; then Daily 29-32 Rare; final report.
+
+## Build 228 - deepen_99/100: d_nbaguards 166->311, d_nbabigs 209->319, d_nfldefense, d_rbwr deepened.
+- NEXT: d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; d_ukbands/usbands; decade song/movie/TV lists; things lists; then Daily 29-32 Rare; final report.

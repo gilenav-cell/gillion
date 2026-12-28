@@ -477,6 +477,117 @@ Cocteau Twins
 My Bloody Valentine is wrong
 Ride
 Slowdive
+Bastille
+Sleaford Mods
+10cc
+Nazareth
+UFO
+Orchestral Manoeuvres in the Dark|omd
+The Housemartins|housemartins
+The Beautiful South|beautiful south
+Happy Mondays
+The Charlatans|charlatans
+Inspiral Carpets
+Teenage Fanclub
+Belle and Sebastian
+Wet Wet Wet
+Simply Red
+Level 42
+The Mission
+The Sisters of Mercy|sisters of mercy
+Ocean Colour Scene
+Kula Shaker
+Feeder
+Skunk Anansie
+Doves
+The Fratellis|fratellis
+The Wombats|wombats
+Maxïmo Park|maximo park
+The Futureheads|futureheads
+The Vaccines|vaccines
+Nothing But Thieves
+Architects
+Enter Shikari
+You Me at Six
+Don Broco
+Sleep Token
+Funeral for a Friend
+The Struts|struts
+The Hunna
+Blossoms
+The Lathums
+The Last Dinner Party|last dinner party
+Black Country, New Road|black country new road
+Yard Act
+The Big Moon
+The Vamps
+McFly
+Busted
+Manfred Mann
+The Spencer Davis Group|spencer davis group
+The Pretty Things|pretty things
+The Move
+The Waterboys|waterboys
+Del Amitri
+Deacon Blue
+Idlewild
+Mogwai
+Frightened Rabbit
+Chvrches
+Super Furry Animals
+Catatonia
+The Alarm
+Budgie
+Hawkwind
+Gentle Giant
+Van der Graaf Generator
+Soft Machine
+Marillion
+The Alan Parsons Project|alan parsons project
+Wishbone Ash
+Ten Years After
+Savoy Brown
+Talk Talk
+The Fixx|fixx
+Modern English
+The Outfield|outfield
+Cutting Crew
+The La's|las
+The Wedding Present
+The Fall|fall
+Gang of Four
+Public Image Ltd|pil
+Killing Joke
+Carcass
+Cradle of Filth
+Paradise Lost
+Anathema
+DragonForce
+Girlschool
+Diamond Head
+The Subways
+The Pigeon Detectives
+The View
+The Courteeners|courteeners
+Starsailor
+Terrorvision
+The Quireboys
+Asia
+Texas
+James
+Cast
+Squid
+Shame
+Rainbow
+Wire
+Magazine
+Camel
+Caravan
+Thunder
+Embrace
+Athlete
+Reef
+Gomez
 """.replace('Thin Lizzy is wrong\n', '').replace('Traveling Wilburys is wrong\n', '').replace('My Bloody Valentine is wrong\n', ''), """
 U2
 AC/DC|acdc|ac dc
@@ -3710,6 +3821,63 @@ Jiselle
 Joah
 Joss
 Jovie
+Jacques
+Jael
+Jaheim
+Jahlil
+Jai
+Jaleel
+Jamison
+Jancis
+Janis
+Janna
+Jaron
+Jaslyn
+Jayne
+Jayson
+Jem
+Jemima
+Jena
+Jenifer
+Jenni
+Jennie
+Jerod
+Jerrod
+Jezebel
+Jimmie
+Jin
+Joachim
+Jobeth
+Jocelin
+Jock
+Jodie
+Joella
+Joely
+Joetta
+Johann
+Johnathan
+Johnnie
+Joi
+Jolie
+Jomo
+Jonathon
+Jonna
+Jonty
+Jordana
+Jordi
+Jorja
+Josefina
+Josette
+Josue
+Joya
+Joycelyn
+Juana
+Jud
+Judi
+Julienne
+Juna
+Jurgen
+Justina
 """, """
 George
 Gina
@@ -5180,6 +5348,109 @@ Mckinley
 Maren
 Marguerite
 Mirabelle
+Marc
+Marion
+Maci
+Macon
+Madalyn
+Mads
+Magdalena
+Mahala
+Mahlon
+Maia
+Makenna
+Malala
+Malika
+Malina
+Manon
+Mansur
+Marcela
+Marcie
+Marge
+Margery
+Mari
+Marianna
+Maricela
+Mariela
+Marietta
+Marigold
+Marika
+Marilee
+Marisa
+Maritza
+Marius
+Marjory
+Markus
+Marla
+Marlee
+Marlowe
+Marques
+Mars
+Martina
+Marva
+Marvel
+Marybeth
+Marylou
+Masha
+Massimo
+Mathilda
+Maud
+Maurine
+Maxim
+Maxie
+Maybelle
+Maynard
+Meagan
+Meera
+Mehmet
+Meir
+Melba
+Melisa
+Melva
+Mercer
+Merle
+Merrill
+Merritt
+Mervin
+Meyer
+Mica
+Michal
+Micheal
+Michel
+Michele
+Michelina
+Mickie
+Miesha
+Mika
+Mikaela
+Mikael
+Milagros
+Milena
+Miley
+Milford
+Millard
+Miller
+Mills
+Mireille
+Mirella
+Mireya
+Mirna
+Mo
+Modesto
+Moe
+Moises
+Mollie
+Monet
+Montserrat
+Morey
+Moriah
+Morley
+Mortimer
+Morton
+Moss
+Mykel
+Myrna
+Myron
 """, """
 Nathan
 Nancy
@@ -7423,6 +7694,7 @@ Michael O'Donoghue|michael odonoghue
 Peter Aykroyd
 Jim Downey
 Jeremy Culhane
+Patrick Weathers
 """, """
 Kevin Hart
 Dave Chappelle|chappelle
@@ -7844,6 +8116,78 @@ Stu
 Sunil
 Suresh
 Sy
+Sabina
+Sabine
+Sable
+Sacha
+Sadiq
+Saffron
+Said
+Salem
+Salena
+Salim
+Salvatore
+Sami
+Samira
+Sancho
+Sander
+Sandeep
+Sanford
+Sanjay
+Sarita
+Saundra
+Sayid
+Selene
+Selim
+Selina
+Sephora
+September
+Serenity
+Severus
+Seymour
+Shadrach
+Shae
+Shaina
+Shana
+Shanae
+Shandra
+Shaniqua
+Shanna
+Shantel
+Sharla
+Sharlene
+Sharron
+Shasta
+Shaunna
+Shavon
+Shayne
+Shep
+Sherrie
+Sheryll
+Shirin
+Shiv
+Shona
+Shonda
+Sian
+Sibyl
+Siegfried
+Sigourney
+Sione
+Snow
+Socorro
+Soledad
+Sophronia
+Stacie
+Stanford
+Stanton
+Stefani
+Stefanie
+Stefano
+Steffi
+Susana
+Swati
+Syd
+Sylvain
 """, """
 Cindy
 Cynthia
@@ -10693,6 +11037,81 @@ Apple
 Ariadne
 Aylin
 Azul
+Antoine
+Aarav
+Abdullah
+Abner
+Adair
+Adalyn
+Adela
+Adelina
+Aden
+Adria
+Adriano
+Aerin
+Afton
+Aila
+Aja
+Ajay
+Akeem
+Aleah
+Alessia
+Alexei
+Alisa
+Allegra
+Alonso
+Alphonse
+Alva
+Alyce
+Alycia
+Alyson
+Amal
+Ami
+Amie
+Amit
+Amparo
+Anabel
+Ananya
+Andi
+Andie
+Andra
+Andreas
+Angelique
+Angus
+Anissa
+Aniya
+Anjali
+Annabella
+Annamarie
+Annemarie
+Annmarie
+Antony
+Antwan
+Arden
+Aric
+Armand
+Arnav
+Arno
+Arnie
+Aron
+Arrow
+Artemis
+Arvid
+Arya
+Asha
+Ashlee
+Ashleigh
+Auden
+Audrina
+Aurelio
+Austen
+Aviva
+Avis
+Axl
+Ayaan
+Ayana
+Ayesha
+Aziz
 """, """
 Emily
 Eva
