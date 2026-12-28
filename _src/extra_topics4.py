@@ -8555,7 +8555,7 @@ Wonton soup|wontons|wonton
 Kung pao chicken|kung pao
 Beef and broccoli|broccoli beef|beef
 Crab rangoon
-Chicken and broccoli
+Chicken and broccoli|chicken with broccoli
 White rice|steamed rice|rice
 Sesame chicken
 Chow mein
@@ -8578,8 +8578,6 @@ Chicken fried rice
 Shrimp fried rice
 Pork fried rice
 Shumai|siu mai
-Scallion pancakes
-Chicken with broccoli
 Honey chicken
 Coconut shrimp
 Bok choy
@@ -8609,13 +8607,13 @@ Bourbon chicken
 Honey walnut shrimp
 Moo goo gai pan
 Lettuce wraps
-Scallion pancake
+Scallion pancake|scallion pancakes
 Bao|pork bun|bao bun
 Soup dumplings|xiao long bao|xlb
 Dan dan noodles|dan dan
 Hot pot
 Congee|jook
-Twice-cooked pork|twice cooked pork
+Twice-cooked pork|twice cooked pork|double cooked pork
 Salt and pepper shrimp|salt and pepper squid
 Eggplant in garlic sauce|yu xiang eggplant|eggplant
 Buddha's delight|buddhas delight|mixed vegetables
@@ -8623,7 +8621,7 @@ Sesame balls
 Egg tart
 Almond cookie
 Pu pu platter|pupu platter
-Chinese donuts|sugar donuts
+Chinese donuts|sugar donuts|chinese donut|chinese doughnuts
 Lion's head meatballs|lions head
 Char siu|bbq pork
 Brown rice
@@ -8643,6 +8641,88 @@ House special soup
 Sizzling rice soup
 Zongzi
 Yat gaw mein|yakamein
+Wonton strips
+House special fried rice|young chow fried rice|yangzhou fried rice
+Cold sesame noodles|sesame noodles
+Zha jiang mian|zhajiangmian
+General Tso's tofu|sesame tofu
+Walnut shrimp
+Shrimp toast
+Chicken with Mushrooms
+Chicken with mixed vegetables|chicken and vegetables
+Pineapple chicken
+Mushroom chicken
+String bean chicken
+SweetFire chicken|sweetfire chicken breast
+Pork with garlic sauce|shredded pork with garlic sauce|yu xiang pork
+Wor wonton soup|wor wonton
+Chicken corn soup|chicken and corn soup
+Wonton egg drop soup|wonton egg drop mix
+Vegetable Soup
+Har gow|shrimp dumplings
+Pork buns|char siu bao|bbq pork buns|steamed buns
+Sticky rice|lo mai gai|lotus leaf rice
+Turnip cake|lo bak go
+Cheung fun|rice noodle rolls|rice rolls
+Chicken feet|phoenix claws
+Pineapple Chunks
+Sweet and sour sauce
+Chili Oil
+Mongolian chicken
+Szechuan Shrimp
+Kung Pao Tofu
+Sha cha beef|sa cha beef
+Cumin lamb|cumin beef
+Chongqing chicken|la zi ji|mala chicken
+Three cup chicken|san bei ji
+Drunken chicken
+White cut chicken|hainanese chicken
+Soy sauce chicken
+Crispy duck|crispy aromatic duck
+Red braised pork|hong shao rou
+Dongpo pork
+Steamed fish|whole fish|steamed whole fish
+Sweet and sour fish|squirrel fish
+Fish with black bean sauce|black bean sauce
+Clams in black bean sauce
+Lobster Cantonese|lobster with ginger and scallion|ginger scallion lobster
+Typhoon Shelter Crab
+Roast duck noodle soup
+Lanzhou noodles|hand-pulled noodles|lamian
+Biang biang noodles
+Liangpi|cold skin noodles
+Rou jia mo|chinese hamburger
+Jianbing
+Scallion oil noodles
+Chow mein sandwich
+St. Paul sandwich
+Egg fried rice
+Pineapple fried rice
+Combination fried rice|combo fried rice
+Snow pea leaves|pea shoots
+Water spinach|ong choy
+Garlic Broccoli|broccoli with garlic sauce
+Tofu and vegetables|bean curd with vegetables
+Salt and Pepper Tofu
+Vegetable dumplings
+Pork dumplings
+Wontons in chili oil|spicy wontons|red oil wontons
+Bang bang chicken
+Smashed Cucumber|cucumber salad
+Fried chicken|fried half chicken|chinese fried chicken
+Fried Scallops
+Fried shrimp|jumbo shrimp|fried jumbo shrimp
+Fried crab sticks|crab sticks
+Fried fish|fried whiting
+Teriyaki beef|beef teriyaki|beef on a stick
+Chicken fingers|chinese chicken fingers
+Sweet and sour chicken balls|chicken balls
+Ginger beef
+Honey Garlic Wings|honey garlic chicken|honey garlic ribs
+Chinese chicken salad
+Moo Shu Chicken|moo shu vegetables
+War su gai
+Springfield cashew chicken
 """, ['Name a dish from a Chinese takeout menu'], FOOD)
 simple('clothingitem', """
 Shirt|t-shirt|tee

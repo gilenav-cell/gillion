@@ -295,13 +295,13 @@ Nihari
 Haleem
 Upma
 Falooda
-Phall
+Phall|phaal
 Kati roll|kathi roll
 Tandoori shrimp|tandoori prawns
 Ladoo|laddu
 Barfi|burfi
 Shami kebab
-Chettinad
+Chettinad|chicken chettinad
 Poha
 Lemon rice
 Curd rice|yogurt rice
@@ -313,14 +313,106 @@ Thums Up
 Mukhwas|fennel seeds|saunf
 Rumali roti
 Appam
-Xacuti
+Xacuti|chicken xacuti
 Dopiaza
-Phaal
 Malai tikka|malai chicken
-Hariyali tikka|hariyali chicken
+Hariyali tikka|hariyali chicken|hariyali kebab
 Amritsari fish
 Mixed grill|tandoori platter
 Paneer paratha
+Chili chicken|chilli chicken
+Hakka noodles
+Sev puri
+Dahi puri
+Dahi vada|dahi bhalla
+Khandvi
+Pongal
+Tamarind rice|puliyogare
+Bisi bele bath
+Idiyappam|string hoppers
+Malabar parotta|kerala parotta|parotta
+Avial
+Missi roti
+Makki di roti|sarson da saag|sarson ka saag
+Kadhi|kadhi pakora
+Jeera aloo|aloo jeera
+Aloo palak
+Aloo methi
+Chana saag
+Mixed vegetable curry|vegetable curry|veg curry
+Vegetable korma
+Vegetable biryani|veg biryani
+Vegetable jalfrezi
+Mushroom masala|matar mushroom
+Paneer bhurji
+Gobi 65
+Reshmi kebab
+Chapli kebab
+Boti kebab
+Galouti kebab|galawati
+Kakori kebab
+Tangri kebab|tandoori drumsticks
+Paya
+Bhuna gosht|gosht
+Lamb korma
+Laal maas
+Kosha mangsho
+Achari chicken|achari
+Cafreal|chicken cafreal
+Hyderabadi biryani|dum biryani
+Goat Biryani|mutton biryani
+Shrimp biryani|prawn biryani
+Egg biryani
+Kashmiri pulao
+Khichdi|kitchari
+Tomato soup|tomato shorba
+Lentil soup|dal soup
+Mirchi bhaji|mirchi bajji
+Bonda
+Sabudana Vada
+Sabudana khichdi
+Thepla
+Khakhra
+Undhiyu
+Misal Pav
+Dabeli
+Chicken Roll
+Momos|momo
+Thukpa
+Schezwan Fried Rice|schezwan
+Egg Bhurji
+Masala Omelette
+Onion salad|kachumber|lachha pyaz
+Green Chutney
+Salt lassi|sweet lassi
+Mango Shake
+Jal jeera
+Thandai
+Rooh Afza|rose milk
+Limca
+Filter coffee|madras coffee
+Kashmiri chai|noon chai|pink tea
+Moong Dal Halwa
+Kulfi falooda
+Shrikhand
+Payasam
+Phirni
+Shahi tukda
+Malpua
+Sandesh
+Mishti doi
+Peda
+Mysore pak
+Soan papdi
+Kala Jamun
+Mango Ice Cream
+Saffron rice
+Coconut rice
+Tomato rice
+Ghee Rice
+Mirchi Ka Salan
+Boondi Raita|cucumber raita
+Masala Papad
 """, ['Name something on the menu at an Indian restaurant'], FOOD)
 simple('texas', """
 Houston

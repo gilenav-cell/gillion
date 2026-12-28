@@ -1104,9 +1104,111 @@ Catfish stew
 Fatback
 Hog maws
 Souse|hog head cheese
-Perloo|chicken bog|purloo
+Perloo|chicken bog|purloo|chicken perloo|pilau
 Benne wafers
-Livermush
+Livermush|liver pudding
+Brisket
+Pot likker|potlikker
+Field peas|purple hull peas|crowder peas
+Corn pudding
+Shrimp étouffée|shrimp etouffee
+Andouille|andouille sausage
+King cake
+Mississippi mud pie
+Peach pie|peaches
+Moon Pie|moonpie
+RC Cola|rc cola and a moon pie
+Cheerwine
+Coca-Cola|coke
+Bourbon
+Buttermilk
+Buttermilk Biscuits
+Ham biscuit|country ham biscuit
+Sausage biscuit
+Chicken biscuit
+Pulled pork sandwich|bbq sandwich
+Fried turkey|deep fried turkey
+Smoked turkey|turkey legs|smoked turkey necks
+Chicken wings|fried wings
+Chicken spaghetti
+Baked spaghetti|spaghetti
+Burgoo
+Hash|hash and rice
+Country sausage|sausage
+Sawmill gravy|white gravy|country gravy
+Fish and Grits
+Corn pone|cornpone
+Cracklin' bread|crackling cornbread
+Corn Fritters
+Stewed tomatoes|tomatoes and okra|okra and tomatoes
+Fried squash
+Sweet Potato Fries
+Mashed potatoes|mashed potatoes and gravy
+Rice|white rice
+Red rice|charleston red rice|savannah red rice
+Okra Soup
+Crab Rice
+Chicken and Sausage Gumbo
+Tasso|tasso ham
+Maque choux
+Grillades|grillades and grits
+Turtle soup
+Barbecue Shrimp|bbq shrimp|new orleans bbq shrimp
+Catfish courtbouillon|courtbouillon
+Sauce piquante
+Cochon de lait
+Fried quail|quail
+Rabbit|fried rabbit
+Venison|deer
+Duck
+Baked Chicken
+Barbecue chicken|bbq chicken
+Chopped pork|chopped barbecue|whole hog
+Rib tips
+Hot links|hot link|sausage links
+Burnt ends
+Smoked sausage
+Bologna|smoked bologna
+Slaw Dog
+Alabama white sauce|white barbecue sauce
+Vinegar sauce|carolina vinegar sauce
+Mustard sauce|carolina gold
+Comeback sauce
+Hot sauce|tabasco|texas pete|crystal
+Pepper jelly
+Pepper sauce|pepper vinegar
+Bread and butter pickles|pickles
+Watermelon|watermelon rind pickles
+Congealed salad|jello salad
+Seven-layer salad|seven layer salad
+Broccoli salad
+Macaroni salad
+Cucumber salad|cucumbers and onions|cucumber and tomato salad
+Vidalia onion|vidalia onions|onion pie
+Cheese straws
+Sausage balls
+Peanut Brittle
+Coca-Cola cake
+Sock it to me cake
+Tea cakes|teacakes
+Rice pudding
+Peach ice cream|homemade ice cream
+Strawberry shortcake
+Apple Dumplings
+Fig preserves|preserves|jelly
+Sorghum|sorghum syrup|molasses|cane syrup
+Apple Butter
+Chocolate Pie|chocolate meringue pie
+Lemon meringue pie
+Coconut cream pie|coconut pie
+Egg custard pie|egg pie|custard pie
+Bean pie
+Vinegar Pie
+Derby Pie
+Hot brown|kentucky hot brown
+Benedictine
+Beer cheese
+Country captain
 """, ['Name a Southern or soul food dish'], FOOD)
 simple('delimeat', """
 Salami|genoa salami|hard salami
