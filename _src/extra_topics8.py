@@ -1905,6 +1905,453 @@ Small Town Murder
 And That's Why We Drink|and thats why we drink
 Pod Meets World
 Fly on the Wall
+The Dan Bongino Show|dan bongino show
+The Megyn Kelly Show|megyn kelly show
+The Tucker Carlson Show|tucker carlson show
+The Rachel Maddow Show
+The Ezra Klein Show|ezra klein show
+Hard Fork
+On Purpose with Jay Shetty
+Dare to Lead
+Oprah's Super Soul|super soul|super soul conversations
+The School of Greatness|school of greatness
+Impact Theory
+Rich Dad Radio Show
+BiggerPockets Real Estate Podcast
+Masters of Scale
+The Prof G Pod|prof g
+Pivot
+Odd Lots
+Money Rehab
+ChooseFI|choosefi
+Afford Anything
+The Indicator|the indicator from planet money
+Marketplace
+The Journal
+Today, Explained|today explained
+Post Reports
+The Bulwark Podcast|the bulwark
+The Dispatch Podcast
+Stay Tuned with Preet|stay tuned with preet bharara
+Lovett or Leave It
+Pod Save the World
+Chapo Trap House|chapo
+Red Scare
+Breaking Points
+The Glenn Beck Program|glenn beck program
+The Charlie Kirk Show|charlie kirk show
+Louder with Crowder|louder with crowder
+The Michael Knowles Show
+The Matt Walsh Show|matt walsh show
+Verdict with Ted Cruz|verdict
+Bannon's War Room|war room
+The Rubin Report|rubin report
+Triggernometry
+Club Random|club random with bill maher
+The Herd with Colin Cowherd
+The Lowe Post|lowe post
+Nightcap
+All the Smoke
+The Old Man and the Three|old man and the three
+Podcast P with Paul George|podcast p
+The Draymond Green Show|draymond green show
+Mind the Game
+7PM in Brooklyn
+The Pivot Podcast
+I Am Athlete
+The Steam Room
+Green Light with Chris Long|green light
+The Rich Eisen Show|rich eisen show
+The Dan Patrick Show|dan patrick show
+The Ryen Russillo Podcast|ryen russillo podcast
+The Mina Kimes Show
+The Athletic Football Show
+Men in Blazers
+The Tony Kornheiser Show|tony kornheiser show
+30 for 30 Podcasts|30 for 30
+Dateline NBC
+48 Hours
+20/20
+True Crime Garage
+Generation Why
+The Dropout
+Bad Blood: The Final Chapter|bad blood
+Someone Knows Something
+Missing & Murdered|missing and murdered
+Atlanta Monster
+To Live and Die in LA|to live and die in l.a.
+Your Own Backyard
+The Teacher's Pet|teachers pet
+Bear Brook
+Man in the Window
+The Clearing
+Root of Evil
+Over My Dead Body
+The Retrievals
+Wind of Change
+The Coldest Case in Laramie
+The Murdaugh Murders Podcast|murdaugh murders podcast|mmp
+Red Handed|redhanded
+Serial Killers
+Park Predators
+The Deck
+Murder with My Husband
+Crime Stories with Nancy Grace
+Cold Case Files
+Unsolved Mysteries
+Court Junkie
+Wine & Crime|wine and crime
+Buried Bones
+Going West
+Killer Queens
+True Crime Obsessed
+Swindled
+Scam Goddess
+Crimetown
+Slow Burn
+The Trojan Horse Affair
+Nice White Parents
+1619
+Rabbit Hole
+Caliphate
+Code Switch
+Throughline
+Embedded
+Rough Translation
+StoryCorps|storycorps
+StartUp|startup
+Mystery Show
+Homecoming
+Limetown
+The Black Tapes
+The Magnus Archives|magnus archives
+Old Gods of Appalachia
+The NoSleep Podcast|nosleep podcast
+Wolf 359
+The Bright Sessions
+Alice Isn't Dead|alice isnt dead
+Not Another D&d Podcast|naddpod
+Sawbones
+Wonderful!|wonderful
+Judge John Hodgman
+Jordan, Jesse, Go!|jordan jesse go
+Bullseye with Jesse Thorn|bullseye
+Doughboys
+Blank Check|blank check with griffin & david
+The Flop House|flop house
+We Hate Movies
+The Big Picture
+Filmspotting
+Unspooled
+You Must Remember This
+Fake Doctors, Real Friends|fake doctors real friends
+Talking Sopranos
+Drama Queens
+The West Wing Weekly|west wing weekly
+Parks and Recollection
+The Always Sunny Podcast|always sunny podcast
+How Rude, Tanneritos!|how rude tanneritos
+Wizards of Waverly Pod
+Magical Rewind
+Buffering the Vampire Slayer
+Binge Mode
+The Watch
+Keep It!|keep it
+Who? Weekly|who weekly
+Celebrity Memoir Book Club
+The Toast
+Not Skinny But Not Fat|not skinny but not fat
+Bachelor Happy Hour
+Off the Vine|off the vine with kaitlyn bristowe
+Almost Famous
+Chicks in the Office
+Hot Mess with Alix Earle|hot mess
+Cancelled with Tana Mongeau|cancelled
+Anything Goes with Emma Chamberlain|anything goes
+The Comment Section with Drew Afualo|the comment section
+Emergency Intercom
+The Broski Report|broski report
+Therapuss|therapuss with jake shane
+Wild 'Til 9|wild til 9
+The Skinny Confidential Him & Her|skinny confidential|him & her
+Girls Gotta Eat
+U Up?|u up
+We Met at Acme
+Whine Down with Jana Kramer|whine down
+Scheananigans|scheananigans with scheana shay
+Watch What Crappens
+Two Ts in a Pod|two t's in a pod
+Juicy Scoop|juicy scoop with heather mcdonald
+The Bobby Bones Show|bobby bones show
+The Joe Budden Podcast|joe budden podcast|joe budden
+The 85 South Show|85 south show|85 south
+Baby, This Is Keke Palmer|baby this is keke palmer
+The Read
+Bodega Boys
+The Brilliant Idiots|brilliant idiots
+Questlove Supreme
+Broken Record
+Dissect
+All Songs Considered
+Rolling Stone Music Now
+And the Writer Is...|and the writer is
+Bandsplain
+60 Songs That Explain the '90s|60 songs that explain the 90s
+A History of Rock Music in 500 Songs|500 songs
+Cocaine & Rhinestones|cocaine and rhinestones
+Kill Tony
+Bertcast
+Whiskey Ginger
+TigerBelly|tigerbelly
+The Fighter and the Kid|fighter and the kid
+King and the Sting|king and the sting and the wing
+Are You Garbage?|are you garbage
+Matt and Shane's Secret Podcast|matt and shane's secret podcast|mssp
+Stavvy's World|stavvys world
+The Tim Dillon Show|tim dillon show
+Legion of Skanks
+The Bonfire
+The Church of What's Happening Now|church of whats happening now
+Uncle Joey's Joint
+We Might Be Drunk
+Trash Tuesday
+Good for You
+The Honeydew|honeydew
+H3 Podcast|h3|h3h3
+Full Send Podcast|full send|nelk boys podcast
+BFFs|bffs with dave portnoy
+Zane and Heath: Unfiltered|unfiltered
+Views|views with david dobrik
+The Try Pod|try pod
+Smosh Mouth
+Distractible
+The Yard
+Trash Taste
+Cold Ones
+Chuckle Sandwich
+Basement Yard|the basement yard
+Tiny Meat Gang Podcast|tiny meat gang|tmg
+Very Really Good
+Sad Boyz
+Ear Biscuits
+A Hot Dog Is a Sandwich
+Revolutions
+The History of Rome|history of rome
+The Rest Is History|rest is history
+The Rest Is Politics|rest is politics
+The Rest Is Football|rest is football
+History That Doesn't Suck|history that doesnt suck
+American History Tellers
+Behind the Bastards
+You're Wrong About|youre wrong about
+Maintenance Phase
+If Books Could Kill
+5-4|five four
+Strict Scrutiny
+Opening Arguments
+More Perfect
+Against the Rules
+Cautionary Tales
+The Happiness Lab|happiness lab
+No Stupid Questions
+People I (Mostly) Admire|people i mostly admire
+StarTalk|startalk radio
+The Infinite Monkey Cage|infinite monkey cage
+Short Wave
+Science Friday
+Unexplainable
+Overheard at National Geographic
+Stuff to Blow Your Mind
+BrainStuff|brainstuff
+Part-Time Genius|part time genius
+Stuff They Don't Want You to Know|stuff they dont want you to know
+Ridiculous History
+No Such Thing as a Fish|no such thing as a fish
+Answer Me This!|answer me this
+The Allusionist|allusionist
+Lexicon Valley
+A Way with Words
+Grammar Girl
+The Memory Palace|memory palace
+Mobituaries
+This Is Love
+Where Should We Begin?|where should we begin
+Modern Love
+Dear Sugars|dear sugar
+Savage Lovecast
+Death, Sex & Money|death sex and money
+Terrible, Thanks for Asking|terrible thanks for asking
+Ten Percent Happier|10% happier
+On Being
+Feel Better, Live More|feel better live more
+The Peter Attia Drive|the drive
+FoundMyFitness|foundmyfitness
+The Model Health Show
+Mind Pump
+The Rich Roll Podcast|rich roll podcast|rich roll
+The Jordan B. Peterson Podcast|jordan peterson podcast
+Making Sense|making sense with sam harris|waking up
+Philosophize This!|philosophize this
+Very Bad Wizards
+EconTalk|econtalk
+Conversations with Tyler
+The Knowledge Project|knowledge project
+Invest Like the Best
+We Study Billionaires
+Motley Fool Money
+The Money Guy Show|money guy show
+Stacking Benjamins
+So Money
+Her First $100K|her first 100k
+Financial Feminist
+The Clark Howard Podcast|clark howard
+Suze Orman's Women & Money|women & money|suze orman
+Entrepreneurs on Fire|eofire
+The GaryVee Audio Experience|garyvee audio experience|garyvee
+Smart Passive Income
+Online Marketing Made Easy
+The Goal Digger Podcast|goal digger
+RISE Podcast|rise
+The Ed Mylett Show|ed mylett show
+The Tony Robbins Podcast|tony robbins podcast
+Jocko Podcast|jocko
+The Shawn Ryan Show|shawn ryan show
+Cleared Hot
+Mike Drop
+The Meateater Podcast|meateater
+Bear Grease
+Ufc Unfiltered
+The MMA Hour|mma hour
+Something to Wrestle with Bruce Prichard|something to wrestle
+Talk Is Jericho
+The Steve Austin Show|steve austin show
+Busted Open
+83 Weeks
+Grilling JR
+What Happened When
+Accidental Tech Podcast|atp
+The Vergecast|vergecast
+Waveform|waveform: the mkbhd podcast
+WAN Show|the wan show
+Darknet Diaries
+Search Engine
+Decoder|decoder with nilay patel
+Sway
+On with Kara Swisher|on with kara swisher
+Recode Decode
+a16z Podcast|a16z
+This Week in Startups
+This Week in Tech|twit
+Security Now
+Syntax
+The Changelog|changelog
+Software Engineering Daily
+Lenny's Podcast|lennys podcast
+Dwarkesh Podcast|dwarkesh
+Giant Bombcast|giant bombcast
+Kinda Funny Games Daily|kinda funny
+The Besties|besties
+Triple Click
+Good Job, Brain!|good job brain
+Triviality
+Go Fact Yourself
+Ask Me Another
+Says You!|says you
+Car Talk
+The Splendid Table|splendid table
+Milk Street Radio
+Gastropod
+The Sporkful|sporkful
+Home Cooking
+Bon Appetit Foodcast|bon appétit foodcast
+Dish
+Table Manners|table manners with jessie and lennie ware
+Off Menu|off menu with ed gamble and james acaster
+The Dave Chang Show|dave chang show
+Recipe Club
+Wine for Normal People
+Young House Love Has a Podcast|young house love
+The Minimalists Podcast|the minimalists
+A Slob Comes Clean
+Happier with Gretchen Rubin|happier
+Forever35|forever 35
+By the Book
+Bad on Paper
+What Should I Read Next?|what should i read next
+The Book Review
+Overdue
+Levar Burton Reads|levar burton reads
+Selected Shorts
+The New Yorker Radio Hour|new yorker radio hour
+Poetry Unbound
+Harry Potter and the Sacred Text
+MuggleCast|mugglecast
+The Prancing Pony Podcast|prancing pony podcast
+Star Wars Minute
+Rebel Force Radio
+The Weekly Planet|weekly planet
+Fatman Beyond|fatman on batman
+Hollywood Babble-On|hollywood babble on
+SModcast|smodcast
+Jay & Silent Bob Get Old|jay and silent bob get old
+The Nerdist|nerdist|id10t
+Doug Loves Movies
+Never Not Funny
+The Dollop|dollop
+Hello from the Magic Tavern|hello from the magic tavern
+Spontaneanation|spontaneanation
+Improv4Humans|improv4humans
+Hollywood Handbook
+Threedom
+Scott Hasn't Seen|scott hasnt seen
+Inside Conan
+Literally! with Rob Lowe|literally with rob lowe|literally
+Wiser Than Me|wiser than me with julia louis-dreyfus
+Table for Two
+Dinner's on Me|dinners on me
+Where Everybody Knows Your Name|where everybody knows your name with ted danson
+Good Hang with Amy Poehler|good hang
+Films to Be Buried With|films to be buried with with brett goldstein
+The Adam Buxton Podcast|adam buxton podcast
+Grounded with Louis Theroux|grounded
+The Louis Theroux Podcast|louis theroux podcast
+Desert Island Discs
+The Archers
+In Our Time
+Kermode & Mayo's Take|kermode and mayo|wittertainment
+Shagged Married Annoyed|shagged. married. annoyed.
+Parenting Hell|parenting hell with rob beckett and josh widdicombe
+The Peter Crouch Podcast|that peter crouch podcast|peter crouch podcast
+The Overlap
+Football Weekly
+The Totally Football Show|totally football show
+Tailenders
+Test Match Special|tms
+The High Performance Podcast|high performance
+Happy Place|happy place with fearne cotton
+How to Fail with Elizabeth Day|how to fail
+Saving Grace
+ShxtsNGigs|shxtsngigs
+90s Baby Show
+Chunkz & Filly Show|chunkz and filly
+The Fellas
+Hamish & Andy|hamish and andy
+The Imperfects
+Conversations
+Mamamia Out Loud
+Canadaland|canadaland
+The Big Story
+Front Burner
+Under the Influence|under the influence with terry o'reilly
+The Debaters
+Ideas
+Quirks & Quarks|quirks and quarks
+32 Thoughts|32 thoughts: the podcast
+The Vinyl Cafe|vinyl cafe
+Wiretap
+This Is That
+Uncover
+The Secret Life of Canada|secret life of canada
 """, ['Name a podcast'], POP)
 simple('comicstrip', """
 Garfield

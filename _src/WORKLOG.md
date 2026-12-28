@@ -1096,3 +1096,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 182 - deepen_57: famouscanadian 126->743, explorer 143->451, announcer 129->607. deepen2 now handles _rare_turn lists with .replace() chains; droplines.py removes named lines from one list.
 - NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 183 - restored Davy Crockett (explorer) and Chad Johnson (announcer), which droplines had removed although they were already live. RULE: never remove an answer that is already live; droplines.py now refuses (run it BEFORE shipping, it compares with the site clone).

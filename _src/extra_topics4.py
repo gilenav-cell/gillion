@@ -7143,6 +7143,334 @@ University Challenge
 Takeshi's Castle|most extreme elimination challenge|mxc
 HQ Trivia|hq
 You Don't Know Jack|you dont know jack
+Password Plus
+Super Password
+Million Dollar Password
+Wild & Crazy Kids|wild and crazy kids
+What Would You Do?
+American Ninja Warrior|ninja warrior
+Queen for a Day
+Make Me Laugh
+Blockbusters
+Gambit
+The Big Showdown
+Jackpot
+Whew!|whew
+Hot Potato
+Go
+Just Men!
+Child's Play|childs play
+He Said, She Said|he said she said
+Three's a Crowd|threes a crowd
+Treasure Hunt|the new treasure hunt
+The $1.98 Beauty Show|1.98 beauty show
+Studs
+Blind Date
+The Blame Game
+Change of Heart
+ElimiDate|elimidate
+Next
+Room Raiders
+Dismissed
+Shipmates
+Trashed
+Idiot Savants
+Beat the Geeks
+Whammy!|whammy|whammy the all-new press your luck
+Friend or Foe?
+Paranoia
+The Chamber
+The Chair
+Downfall
+Set for Life
+Million Dollar Money Drop|the money drop|money drop
+Show Me the Money
+My Dad Is Better Than Your Dad
+Amne$ia|amnesia
+Catch 21
+Trivial Pursuit: America Plays
+Beat the Chasers
+Tipping Point
+Pointless
+8 Out of 10 Cats Does Countdown|8 out of 10 cats
+Only Connect
+QI
+Would I Lie to You?|would i lie to you
+Have I Got News for You
+Blankety Blank
+Catchphrase|catch phrase
+The Crystal Maze|crystal maze
+Fort Boyard
+Knightmare
+Total Wipeout
+The Generation Game|generation game
+Play Your Cards Right
+Family Fortunes
+Bob's Full House
+Strike It Lucky|strike it rich
+The Krypton Factor|krypton factor
+Going for Gold
+Fifteen to One|15 to 1
+The Million Pound Drop|million pound drop
+Eggheads
+A Question of Sport|question of sport
+They Think It's All Over
+Never Mind the Buzzcocks|buzzcocks
+Richard Osman's House of Games|house of games
+Limitless Win|ant & dec's limitless win
+Michael McIntyre's The Wheel|the wheel
+In for a Penny
+Tenable
+Bridge of Lies
+Impossible
+Golden Balls
+The Bank Job
+Who Dares Wins
+Total Blackout|blackout
+Celebrity Family Feud
+Celebrity Jeopardy!|celebrity jeopardy
+Celebrity Wheel of Fortune
+Rock & Roll Jeopardy!|rock and roll jeopardy
+Jeopardy! Masters|jeopardy masters
+Pop Culture Jeopardy!|pop culture jeopardy
+Sports Jeopardy!|sports jeopardy
+Jep!|jep
+Wheel 2000
+The Titan Games|titan games
+Ultimate Tag
+Holey Moley
+Don't|dont
+Snake Oil
+Game of Talents
+Capital One College Bowl|college bowl|g.e. college bowl
+Small Fortune
+Family Game Fight!|family game fight
+That's My Jam|thats my jam
+Barmageddon
+Switch
+Tug of Words
+Get a Clue
+Divided
+Winsanity
+Emogenius
+Hellevator
+Trust Me I'm a Game Show Host|trust me im a game show host
+Separation Anxiety
+Face the Music
+The Misery Index|misery index
+Cash Cab Music
+Lotería Loca|loteria loca
+99 to Beat
+The Traitors|traitors
+Awake: The Million Dollar Game|awake
+Cheat
+Trivia Quest
+Flinch
+Born Lucky
+The Big Spin|big spin
+Bumper Stumpers
+Definition
+Talk About
+Just Like Mom
+Test Pattern
+Kidstreet
+Uh Oh!|uh oh
+Video & Arcade Top 10|video and arcade top 10
+Reach for the Top
+Front Page Challenge
+Canada's Smartest Person|canadas smartest person
+Family Feud Canada
+Pitfall
+Acting Crazy
+Inside the Box
+Temptation
+Hard Quiz
+Spicks and Specks
+Have You Been Paying Attention?|have you been paying attention
+Millionaire Hot Seat|hot seat
+Thank God You're Here|thank god youre here
+It's a Knockout|its a knockout
+Jeux Sans Frontieres|jeux sans frontières
+Silent Library
+Sasuke
+Running Man
+Wild 'n Out|wild n out
+@midnight|at midnight|after midnight
+You Don't Say|you dont say
+Stump the Schwab
+2 Minute Drill|two minute drill
+Pros Vs. Joes|pros vs joes
+Battle of the Network Stars
+Almost Anything Goes
+Dream House
+Camouflage
+Eye Guess
+The Who, What, or Where Game|who what or where game
+Three on a Match
+Winning Streak
+The Magnificent Marble Machine|magnificent marble machine
+Musical Chairs
+Pay Cards!|pay cards
+Make That Spare
+Bowling for Dollars
+Dialing for Dollars
+Stump the Stars|pantomime quiz
+Masquerade Party
+Juvenile Jury
+Kay Kyser's Kollege of Musical Knowledge|kollege of musical knowledge
+Dr. I.Q.|dr iq
+Winner Take All
+Break the Bank
+Stop the Music
+The Big Payoff
+Dotto
+The $64,000 Challenge|64000 challenge
+Video Village
+Seven Keys
+Play Your Hunch
+Number Please
+Say When!!|say when
+Missing Links
+Get the Message
+Call My Bluff
+Snap Judgment
+PDQ|p.d.q.
+Personality
+It Takes Two
+The Movie Game
+Sports Challenge
+Celebrity Sweepstakes
+The Diamond Head Game|diamond head game
+Rhyme and Reason
+The Cross-Wits|cross-wits|crosswits
+Liars Club|the liars club
+All-Star Blitz|all star blitz
+Wordplay
+Caesars Challenge|caesar's challenge
+Trump Card
+The Challengers
+Quiz Kids Challenge
+Monopoly
+Boggle
+Jumble
+Shuffle
+Debt
+Inquizition
+Quicksilver
+Free 4 All
+Hit Man
+Mindreaders
+Double Talk
+Bargain Hunters
+Bruce Forsyth's Hot Streak|hot streak
+Second Chance
+Second Honeymoon
+Perfect Match
+Couch Potatoes
+Anything for Money
+Fandango
+Top Card
+10 Seconds
+Sandblast
+Rumor Has It
+Think Fast
+Masters of the Maze
+Peer Pressure
+Brains & Brawn|brains and brawn
+Click
+Slime Time
+My Family's Got Guts|my familys got guts
+Webheads
+Moolah Beach
+Who Wants to Be a Super Millionaire|super millionaire
+Splatalot!|splatalot
+The Noise
+Nickelodeon's Unfiltered|unfiltered
+Tooned In
+Keep It Spotless
+Double Dare 2000
+Family Double Dare
+Super Sloppy Double Dare
+Game Changer
+Um, Actually|um actually
+Make Some Noise
+Hot Ones the Game Show|hot ones: the game show
+The Big Fat Quiz of the Year|big fat quiz
+Through the Keyhole
+Give Us a Clue
+Celebrity Squares
+Mr. & Mrs.|mr and mrs|all star mr & mrs
+Take Me Out
+Dale's Supermarket Sweep
+Ninja Warrior UK
+The Void
+Cannonball
+Catchpoint
+The Hit List
+I Literally Just Told You
+Moneyball
+Sitting on a Fortune
+The Answer Run
+Winning Combination
+Unbeatable
+Decimate
+Chase the Case
+The Boss
+Hardball
+Head Hunters
+Britain's Brightest Family|britains brightest family
+Hive Minds
+Two Tribes
+Perfection
+Breakaway
+Pressure Pad
+Secret Fortune
+The Exit List|exit list
+Red or Black?|red or black
+Take on the Twisters
+5 Gold Rings|five gold rings
+Babushka
+Alphabetical
+Rebound
+1000 Heartbeats
+The Edge
+Ejector Seat
+Fifty Fifty|50:50
+Lucky Ladders
+Turnabout
+Today's the Day|todays the day
+Every Second Counts
+Big Break
+3-2-1
+Punchlines
+Winner Takes All
+Odd One Out
+Chain Letters
+Talking Telephone Numbers
+Runway
+Raise the Roof
+The Vault
+Shafted
+Friends Like These
+Touch the Truck
+Without Prejudice?|without prejudice
+Wanted
+Interceptor
+The Adventure Game|adventure game
+Ice Warriors
+Incredible Games
+Get Your Own Back
+Raven
+Jungle Run
+Trapped!|trapped
+Bamzooki
+Crackerjack
+Runaround
+Cheggers Plays Pop
+Screen Test
+Top of the Form
+Ask the Family
+The Great Egg Race|great egg race
 """, ['Name a TV game show'], TV_)
 simple('horror', """
 Freddy Krueger|freddy
