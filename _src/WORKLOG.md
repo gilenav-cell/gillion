@@ -1141,3 +1141,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 196 - deepen_68: hotel 98->170, gas 104->185, coffeebrand 102->168, electronics 102->289.
 - NEXT: dessert, pie, cake, pastry; brands: luxury, fastfood, sitdown, bigstore, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, airline, car, grocery, makeup, toybrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 197 - deepen_69: fastfood 139->327, sitdown 110->272, bigstore 107->292, airline 118->255.
+- NEXT: luxury, car, grocery, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, makeup, toybrand, pantrybrand, kitchenbrand, autobrand, homestore; dessert, pie, cake, pastry; then things/places; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

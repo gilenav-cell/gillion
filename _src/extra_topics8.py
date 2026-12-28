@@ -4600,6 +4600,278 @@ Harry's|harrys
 Dollar Shave Club
 Billie
 Native
+Skkn
+Tom Ford|tom ford beauty
+YSL|yves saint laurent
+Giorgio Armani|armani beauty|armani
+Guerlain
+Givenchy
+Clé de Peau|cle de peau
+SK-II|sk-ii|sk2
+La Mer
+La Prairie
+Sisley
+Clarins
+Rms Beauty|rms
+Jones Road
+Makeup by Mario|mario
+Patrick Ta
+Haus Labs|haus laboratories
+r.e.m. beauty|rem beauty
+Rhode
+Florence by Mills|florence
+About-face|about face
+KVD|kat von d|kvd beauty
+Jeffree Star|jeffree star cosmetics
+BH Cosmetics|bh
+Juvia's Place|juvias place
+Makeup Revolution|revolution
+Max Factor
+Bonne Bell|lip smacker|lip smackers
+Hard Candy
+Essence
+Catrice
+China Glaze
+Orly
+Olive & June|olive and june
+Chapstick|chapstick
+Carmex
+Blistex
+EOS|eos
+Bath & Body Works|bath and body works
+The Body Shop|body shop
+Lush
+Josie Maran
+Dermalogica
+Elemis
+Dr. Jart+|dr jart
+Vichy
+Avène|avene
+Bioderma
+Nuxe
+Caudalie
+L'Occitane|loccitane
+Embryolisse
+Weleda
+Dr. Hauschka|dr hauschka
+Bioré|biore
+St. Ives|st ives
+Simple
+Stridex
+Oxy
+Differin
+PanOxyl|panoxyl
+Hero Cosmetics|mighty patch|hero
+Starface
+Bubble
+Byoma
+Good Molecules
+The Inkey List|inkey list
+Versed
+Naturium
+Cocokind
+Honest Beauty|honest
+Tula
+Coppertone
+Banana Boat
+Hawaiian Tropic
+Sun Bum
+Blue Lizard
+Gold Bond
+Curél|curel
+Palmer's|palmers
+Shea Moisture|sheamoisture
+Cantu
+Carol's Daughter|carols daughter
+Black Opal
+Fashion Fair
+Iman|iman cosmetics
+Black Radiance
+The Lip Bar|lip bar
+Danessa Myricks
+Venus|gillette venus
+Bic
+Barbasol
+Edge
+Nair
+Veet
+Cremo
+Every Man Jack
+Jack Black
+Bulldog
+Brickell
+Duke Cannon
+Dr. Squatch|dr squatch
+Manscaped
+Philips Norelco|norelco
+Braun
+Wahl
+Andis
+Remington
+Conair
+Dyson
+ghd
+Drybar
+T3
+Hot Tools
+Art of Shaving|the art of shaving
+Proraso
+Brut
+Aqua Velva
+English Leather
+Dove Men+care|dove men
+Speed Stick
+Right Guard
+Tom's of Maine|toms of maine
+Garnier Fructis|fructis
+Kérastase|kerastase
+Briogeo
+Amika
+Pureology
+Matrix
+Biolage
+Joico
+Nexxus
+OGX|ogx
+Not Your Mother's|not your mothers
+Aussie
+Mane 'n Tail|mane n tail
+American Crew
+Got2b|got 2b
+Just For Men
+Clairol
+Nice'n Easy|nice n easy
+Manic Panic
+Arctic Fox
+Madison Reed
+Tweezerman
+Beautyblender|beauty blender
+Real Techniques
+Sigma|sigma beauty
+EcoTools|ecotools
+Ardell
+Lilly Lashes
+Kiss
+imPRESS|impress nails
+Glamnetic
+Dashing Diva
+Barry M
+No7|no 7|boots no7
+Soap & Glory|soap and glory
+Boots
+Collection
+Sleek|sleek makeup
+Illamasqua
+Trinny London|trinny
+Rodial
+Kiko|kiko milano
+Pupa
+Collistar
+Bourjois
+Yves Rocher
+Make Up for Ever|mufe
+By Terry
+Chantecaille
+Natasha Denona
+Suqqu
+Shu Uemura
+Canmake
+Heroine Make
+Etude|etude house
+Innisfree
+Missha
+Tony Moly|tonymoly
+The Face Shop|face shop
+Skinfood
+Peripera
+Romand|rom&nd
+3CE|3 concept eyes
+Clio
+Hera
+Sulwhasoo
+Cosrx|cosrx
+Beauty of Joseon
+Anua
+Some By Mi
+Klairs
+Banila Co|banila
+Holika Holika
+Nature Republic
+Mediheal
+Amorepacific
+Lakmé|lakme
+Nykaa
+Sugar|sugar cosmetics
+Mamaearth
+Flower Beauty|flower
+Kora Organics
+Goop|goop beauty
+Victoria Beckham Beauty|victoria beckham
+Rose Inc
+JLo Beauty
+Keys Soulcare
+Humanrace
+Pleasing
+One/Size|one size
+Half Magic
+Byredo
+Hermès Beauty|hermes
+Gucci Beauty|gucci
+Prada Beauty|prada
+Valentino Beauty|valentino
+Dolce & Gabbana Beauty|dolce and gabbana
+Burberry Beauty|burberry
+Marc Jacobs Beauty|marc jacobs
+Louboutin
+Elizabeth Arden
+Helena Rubinstein
+Coty
+Yardley
+Prescriptives
+Borghese
+Orlane
+Erno Laszlo
+Merle Norman
+BeautiControl|beauticontrol
+Jafra
+Arbonne
+Younique
+Rodan + Fields|rodan and fields|rodan & fields
+Nu Skin
+Artistry
+Oriflame
+Natura
+O Boticário|o boticario
+Seint
+Beautycounter|beauty counter
+Thrive Causemetics|thrive
+IL Makiage|il makiage
+Laura Geller
+Pür|pur
+Mally|mally beauty
+Trish McEvoy
+Kevyn Aucoin
+Lorac
+Cargo
+Pixi
+Becca
+Jouer
+Wander Beauty|wander
+Lawless
+Kjaer Weis
+100% Pure
+Tata Harper
+Herbivore
+Farmacy
+OleHenriksen|ole henriksen
+Kate Somerville
+Dr. Brandt|dr brandt
+Perricone MD|perricone
+StriVectin|strivectin
+RoC|roc
+Obagi
+Skinmedica
+Vanicream
 Secret
 Degree
 Suave

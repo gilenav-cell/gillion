@@ -2320,6 +2320,93 @@ Lordstown
 Nikola
 Faraday Future
 Bollinger
+Rambler
+Cord
+Auburn
+Stutz
+International Harvester|international
+Moskvitch
+Maruti|maruti suzuki
+Li Auto
+Zeekr
+Austin
+Morris
+Jensen
+Reliant
+Sunbeam
+Hillman
+Wolseley
+Caterham
+Ariel
+Perodua
+Aptera
+DS|ds automobiles
+Abarth
+De Tomaso|detomaso
+Bizzarrini
+Hispano-Suiza|hispano suiza
+Delahaye
+Talbot
+Simca
+Panhard
+Facel Vega
+Borgward
+NSU
+DKW
+Horch
+Auto Union
+Goggomobil
+Messerschmitt
+Donkervoort
+DAF
+Tatra
+Zastava
+GAZ|volga
+UAZ
+ZIL
+Hongqi
+Wuling
+Roewe
+Lynk & Co|lynk and co
+Ora
+Leapmotor
+Togg
+Vector
+Mosler
+Bricklin
+Avanti
+Excalibur
+Zimmer
+Crosley
+Hupmobile
+Franklin
+Marmon
+Maxwell
+Oakland
+LaSalle|lasalle
+Imperial
+Continental
+Prince
+Hino
+Mitsuoka
+AMG|mercedes-amg
+Brabus
+Alpina
+RUF|ruf
+Apollo
+Wiesmann
+Zenvo
+W Motors|lykan
+Singer
+Radical
+Ginetta
+Lister
+Marcos
+AC|ac cars
+Allard
+Lagonda
+Daimler
+Humber
 """, ['Name a car brand'], MIX, 'MSPL', 'a car brand')
 simple('instr', """
 Guitar|electric guitar|acoustic guitar

@@ -62,7 +62,7 @@ King Soopers
 Market Basket
 Hannaford
 Ukrop's|ukrops
-Martin's|martins
+Martin's|martins|giant martin's
 Farm Fresh
 Ellwood Thompson's|ellwood thompsons|ellwoods
 Tom Leonard's|tom leonards
@@ -143,6 +143,182 @@ Sobeys
 Carrefour
 Woolworths
 Coles
+City Market
+Star Market
+D'Agostino|dagostino
+Associated
+Food Emporium
+Nob Hill
+Save Mart
+FoodMaxx|food maxx
+Andronico's
+Berkeley Bowl
+Mother's Market
+Pavilions
+Market of Choice
+Rosauers
+Super 1 Foods|super one foods
+Market Street
+Wild Oats
+Shop 'n Save|shop n save
+County Market
+Kowalski's|kowalskis
+Sendik's|sendiks
+D&w Fresh Market
+Family Fare
+Busch's|buschs
+Marsh
+Biggs
+Buehler's|buehlers
+Heinen's|heinens
+Dave's|daves
+Marc's|marcs
+Food Bazaar
+Price Rite
+Price Cutter
+Reasor's|reasors
+Homeland
+Crest|crest foods
+Harps
+Schwegmann's|schwegmanns
+Bravo
+Presidente|presidente supermarket
+Kash N' Karry|kash n karry
+Genuardi's|genuardis
+Super Fresh|superfresh
+Karns
+Nugget Markets|nugget
+Vallarta
+Superior Grocers|superior
+Mitsuwa
+Marukai
+Nijiya
+Uwajimaya
+Lotte Plaza|lotte
+Great Wall|great wall supermarket
+Seafood City
+Times Supermarket|times
+Foodland
+KTA
+Carrs
+Metro
+No Frills
+Real Canadian Superstore|superstore
+Food Basics
+FreshCo|freshco
+Farm Boy
+Longo's|longos
+Zehrs
+Fortinos
+Provigo
+Maxi
+Super C
+Save-On-Foods|save on foods
+Thrifty Foods|thrifty
+Co-op|coop
+T&T|t&t supermarket
+Choices
+Morrisons
+Marks & Spencer|m&s|marks and spencer
+Iceland
+Spar
+Budgens
+Booths
+Dunnes|dunnes stores
+SuperValu|supervalu
+Auchan
+Leclerc|e.leclerc
+Intermarché|intermarche
+Casino
+Monoprix
+Picard
+Edeka
+Rewe
+Kaufland
+Penny
+Netto
+Albert Heijn
+Jumbo
+Delhaize
+Colruyt
+Migros
+Denner
+Billa
+Mercadona
+Dia
+Eroski
+Pingo Doce
+Continente
+Esselunga
+Conad
+Ica
+Kiwi
+Rema 1000
+Bilka
+Biedronka
+Żabka|zabka
+Foodworks
+Countdown
+New World
+Pak'nSave|pak n save
+Aeon
+Ito-Yokado
+Seiyu
+Maruetsu
+E-mart|emart
+Lotte Mart
+Homeplus
+Wellcome
+ParknShop|parknshop
+FairPrice|ntuc fairprice|ntuc
+Cold Storage
+Big C
+Lotus's|tesco lotus
+SM Supermarket|sm
+Puregold
+Soriana
+Chedraui
+La Comer
+Bodega Aurrera
+Superama
+Disco
+Coto
+Éxito|exito
+Pão de Açúcar|pao de acucar
+Pick n Pay
+Checkers
+Lulu|lulu hypermarket
+Panda
+Bim
+Shufersal
+Rami Levy
+Reliance Fresh|reliance
+Big Bazaar
+DMart|d-mart|dmart
+Bread & Circus|bread and circus
+Fresh Fields
+Jitney Jungle|jitney-jungle
+Delchamps
+Bruno's|brunos
+Food World
+Big Star
+Colonial Stores|colonial
+Pantry Pride
+Food Fair
+First National|finast
+Purity Supreme
+Alpha Beta
+Hughes|hughes markets
+Furr's|furrs
+Skaggs|skaggs alpha beta
+Eagle|eagle food centers
+National Tea|national
+Red Owl
+Sentry
+Farmer Jack
+Great Scott
+Bohack
+Sloan's|sloans
 """, ['Name a grocery store chain'], MIX)
 simple('fbpos', """
 Quarterback|qb
