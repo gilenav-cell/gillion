@@ -81,7 +81,7 @@ Vesper
 Grasshopper
 Rusty Nail
 Tequila Soda
-Hugo Spritz
+Hugo Spritz|hugo
 Last Word
 Penicillin
 Fireball shot|fireball
@@ -105,7 +105,7 @@ Mexican Mule
 Gold Rush
 Bee's Knees|bees knees
 Aviation
-Corpse Reviver
+Corpse Reviver|corpse reviver no. 2
 Clover Club
 Gin Fizz|ramos gin fizz
 Gin Rickey|rickey
@@ -141,7 +141,7 @@ Godfather
 Stinger
 Vieux Carré|vieux carre
 New York Sour
-Ward 8
+Ward 8|ward eight
 Hanky Panky
 Americano
 Negroni Sbagliato|sbagliato
@@ -162,6 +162,158 @@ Dirty Banana
 Lava Flow
 Chi Chi
 Frosé|frose
+Whiskey Ginger|jameson and ginger|irish mule
+Tequila Sunset
+Fog Cutter
+Navy Grog
+Three Dots and a Dash
+Saturn
+Blue Motorcycle
+Grateful Dead
+Swamp Water
+Hairy Navel
+Malibu Bay Breeze|malibu and pineapple
+Melon Ball
+June Bug
+Tequila Sour
+Vodka Sour
+Boston Sour
+Sloe Gin Fizz
+Pegu Club
+Bijou
+Tuxedo
+Old Pal
+Garibaldi
+Bobby Burns
+Brooklyn
+Bronx
+Remember the Maine
+Toronto
+Whiskey Smash|smash
+Brown Derby
+Lion's Tail|lions tail
+Highball|whiskey highball
+Scotch and Soda
+John Collins
+Horse's Neck|horses neck
+Grog
+Wassail
+Milk Punch|brandy milk punch
+Golden Cadillac
+Vegas Bomb
+Pickleback
+Washington Apple
+Scooby Snack
+Cement Mixer
+Prairie Fire
+Tequila Slammer|tequila popper
+Black Velvet
+Red Eye|red beer
+Bulldog|corona-rita|coronarita
+Batanga
+Cantarito
+Charro Negro
+Vampiro
+Matador
+Tommy's Margarita|tommys margarita
+Frozen Margarita|strawberry margarita
+Mezcal Margarita|mezcalita
+Mezcal Mule
+Mezcal Negroni
+Chilcano
+Caipiroska
+Batida
+Fernet and Coke|fernet con coca|fernandito
+Clericó|clerico
+Terremoto
+Canelazo
+Coquito
+Frozen Daiquiri|banana daiquiri
+El Presidente
+Mary Pickford
+Hotel Nacional
+Airmail
+Queen's Park Swizzle|swizzle
+Rum Swizzle|bermuda rum swizzle
+Yellow Bird
+Electric Lemonade
+Azalea
+Oaks Lily
+Black-Eyed Susan
+Belmont Jewel
+Honey Deuce
+Bucks Fizz|buck's fizz
+Death in the Afternoon
+Seelbach
+Poinsettia
+Rossini
+Limoncello Spritz
+Campari Spritz|campari and soda|campari soda
+Venetian Spritz|select spritz
+Rebujito
+Tinto de Verano
+Kalimotxo|calimocho
+Agua de Valencia
+Porto Tonico|port and tonic
+Shirley Temple
+Roy Rogers
+Virgin Mary
+Virgin Piña Colada|virgin pina colada
+Arnold Palmer
+Vodka Gimlet
+Pomegranate Martini
+Key Lime Martini
+Saketini
+Breakfast Martini
+Flirtini
+Bikini Martini|bikini-tini
+Cable Car
+Monkey Gland
+Scofflaw
+Jack Rose
+Champs-élysées|champs elysees
+De La Louisiane|la louisiane
+Absinthe Frappé|absinthe frappe|absinthe drip
+Hand Grenade
+Shark Attack
+Fishbowl|fish bowl
+Trash Can
+Jungle Juice
+Purple Rain
+Purple Haze
+Incredible Hulk
+Blue Kamikaze
+Colorado Bulldog
+Smith and Kearns|smith & kearns
+Sombrero
+Toasted Almond
+Roasted Toasted Almond
+Nutty Irishman
+Girl Scout Cookie
+Peppermint Patty
+Oatmeal Cookie
+Cinnamon Toast Crunch shot|cinnamon toast crunch
+Apple Pie Shot|apple pie
+Spiked Cider
+Hot Chocolate with Schnapps|spiked hot chocolate
+Bailey's and Coffee|baileys and coffee
+Spanish Coffee
+Mexican Coffee
+Keoke Coffee
+Café Brûlot|cafe brulot
+Sweet Tea Vodka|firefly
+Texas Tea
+Long Beach Iced Tea|long beach
+Walk Me Down
+Strawberry Mojito
+Virgin Mojito|nojito
+Cucumber Collins|cucumber gimlet
+St-germain Spritz|st germain spritz
+Basil Smash|gin basil smash
+Red Snapper
+Oyster Shooter
+London Mule
+Suffering Bastard
 """, ['Name a cocktail'], FOOD)
 simple('currency', """
 Dollar|us dollar|usd|american dollar|canadian dollar|australian dollar

@@ -1330,7 +1330,251 @@ St-Germain|st germain
 Old Crow
 Old Grand-Dad|old grand dad
 Popov
-Malört|malort
+Malört|malort|jeppson's malört
+Don Q
+Ron Zacapa|zacapa
+Diplomático|diplomatico
+Myers's|myers
+Gosling's|goslings
+Cruzan
+Parrot Bay
+El Jimador
+Sauza
+818
+Milagro
+Avión|avion
+Casa Noble
+Olmeca|olmeca altos|altos
+Cazadores
+Tres Agaves
+Lunazul
+Camarena
+Del Maguey
+Montelobos
+Ilegal
+Plymouth
+The Botanist|botanist
+Monkey 47
+Roku
+Empress 1908|empress
+Gilbey's|gilbeys
+Bulldog
+Martell
+D'Ussé|dusse
+E&J|e and j
+Christian Brothers
+Paul Masson
+Korbel
+Booker's|bookers
+Heaven Hill
+Larceny
+Michter's|michters
+Rittenhouse
+Sazerac|sazerac rye
+Templeton
+Uncle Nearest
+George Dickel|dickel
+Gentleman Jack
+Tennessee Honey
+Frangelico
+DeKuyper|dekuyper|peach schnapps
+Drambuie
+Licor 43
+Tia Maria
+Sambuca|romana sambuca
+Limoncello
+Galliano
+Chartreuse
+Bénédictine|benedictine|b&b
+Pernod|ricard
+Pimm's|pimms
+Talisker
+Oban
+Dalmore|the dalmore
+Balvenie|the balvenie
+Highland Park
+Ardbeg
+Bowmore
+Glenmorangie
+Aberlour
+Dalwhinnie
+Cutty Sark
+J&B|j and b
+Famous Grouse|the famous grouse
+Ballantine's|ballantines
+Monkey Shoulder
+Buchanan's|buchanans
+Old Parr
+Grant's|grants
+Teacher's|teachers
+Bell's|bells
+Redbreast
+Powers
+Proper No. Twelve|proper twelve
+Teeling
+Green Spot
+Kilbeggan
+Canadian Mist
+Black Velvet
+Seagram's VO|vo
+Pendleton
+Rich & Rare|rich and rare
+Forty Creek
+Gibson's|gibsons finest
+Wiser's|j.p. wiser's|wisers
+Alberta Premium
+Lot 40
+Hakushu
+Nikka
+Kavalan
+Amrut
+Royal Stag
+McDowell's|mcdowells
+Old Monk
+Tanduay
+Bundaberg|bundy
+Pusser's|pussers
+Wray & Nephew|wray and nephew
+Plantation|planteray
+El Dorado
+Flor de Caña|flor de cana
+Brugal
+Barceló|barcelo
+Bumbu
+Blue Chair Bay
+Cachaça 51|pitu|51
+Leblon
+Barsol
+UV|uv vodka
+Three Olives
+Western Son
+Russian Standard
+Beluga
+Chopin
+Żubrówka|zubrowka|bison grass vodka
+Finlandia
+Reyka
+Crystal Head
+Effen
+Hangar 1|hangar one
+Wheatley
+Haku
+Nemiroff
+Sobieski
+Luksusowa
+Wyborowa
+Kamchatka
+Taaka
+Fleischmann's|fleischmanns
+Barton
+Skol
+Mr. Boston|mr boston
+Hiram Walker
+Bols
+Marie Brizard
+Luxardo
+Fernet-Branca|fernet branca|fernet
+Cynar
+Averna
+Montenegro|amaro montenegro
+Underberg
+Unicum
+Becherovka
+Aquavit|linie|aalborg
+Gammel Dansk
+Brennivín|brennivin
+Soju|jinro|chamisul|chum churum
+Baijiu|moutai|maotai|kweichow moutai
+Wuliangye
+Shochu|iichiko
+Raki|yeni raki
+Metaxa
+Grappa|nonino
+Slivovitz|rakija
+Pálinka|palinka
+Kirsch|kirschwasser
+Calvados|laird's applejack|applejack|lairds
+Pierre Ferrand
+Hine
+Camus
+Louis XIII
+Torres|torres brandy
+Fundador
+Presidente|brandy presidente
+Don Pedro
+Ole Smoky|ole smoky moonshine|moonshine
+Sugarlands
+Midnight Moon
+Sheep Dog|sheep dog peanut butter whiskey
+Dr. McGillicuddy's|dr mcgillicuddys
+99 Brand|99 bananas|99
+Red Stag
+Crown Apple|crown royal apple
+Yukon Jack
+Wild Turkey 101|101
+Rebel Yell|rebel
+Ezra Brooks
+Early Times
+Kentucky Gentleman
+Ten High
+Benchmark
+Very Old Barton|vob
+Old Charter
+Ancient Age
+J.T.S. Brown|jts brown
+Henry McKenna
+Old Fitzgerald
+Willett
+Noah's Mill
+Jefferson's|jeffersons
+Smooth Ambler
+Belle Meade
+Garrison Brothers
+Balcones
+Stranahan's|stranahans
+Westland
+Hudson|hudson baby bourbon
+Koval
+FEW|few spirits
+New Riff
+Rabbit Hole
+Old Elk
+Horse Soldier
+Heaven's Door|heavens door
+Brother's Bond|brothers bond
+Sweetens Cove
+Código 1530|codigo
+Cincoro
+Lobos 1707|lobos
+Dos Hombres
+Tequila Ocho|ocho
+Fortaleza
+G4
+Siete Leguas
+Tapatio
+El Tesoro
+Cascahuín|cascahuin
+Don Fulano
+Pasote
+Mijenta
+LALO|lalo
+Komos
+Volcán|volcan de mi tierra
+Corralejo
+Tres Generaciones
+Gran Centenario|centenario
+Maestro Dobel|dobel
+Cabo Wabo
+Margaritaville
+Two Fingers
+Montezuma
+Pepe Lopez
+Juarez
+Vida|del maguey vida
+400 Conejos
+Bozal
+Madre
+Ojo De Tigre
 """, ['Name a brand of liquor (whiskey, vodka, rum, tequila, gin and the rest)'], FOOD)
 simple('bone', """
 Femur|thigh bone|thighbone

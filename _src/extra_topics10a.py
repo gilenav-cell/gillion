@@ -993,12 +993,142 @@ Moscatel
 Catawba
 Concord
 Chambourcin
-Vidal Blanc
+Vidal Blanc|vidal
 Petit Manseng
 Traminette
 Seyval Blanc
 Baco Noir
 Marquette
+Gavi
+Verdicchio
+Frascati
+Orvieto
+Fortified wine
+País|pais
+Mencía|mencia
+St. Laurent
+Dornfelder
+Spätburgunder|spatburgunder
+Silvaner
+Pinot Meunier
+Pouilly-Fumé|pouilly fume
+Montrachet|puligny-montrachet
+Côte-Rôtie|cote rotie
+Tavel
+Claret
+GSM
+Bordeaux Blend
+Field Blend
+Fumé Blanc|fume blanc
+Pink Moscato
+Sparkling rosé|brut rosé|rosé champagne
+Extra dry
+Demi-sec
+Blanc de blancs
+Blanc de noirs
+Ribera del Duero
+Priorat
+Manzanilla
+Fino
+Amontillado
+Oloroso
+Pedro Ximénez|pedro ximenez|px
+Cream sherry
+Tawny port|tawny
+Ruby port|ruby
+Vintage port
+White port
+Banyuls
+Vin Santo
+Passito
+Recioto
+Moscato d'Asti
+Brachetto|brachetto d'acqui
+Malvasia
+Trebbiano
+Pecorino
+Falanghina
+Fiano
+Greco di Tufo|greco
+Arneis
+Friulano
+Ribolla Gialla
+Lagrein
+Teroldego
+Schiava
+Refosco
+Sagrantino
+Negroamaro
+Frappato
+Nerello Mascalese|etna rosso
+Grillo
+Carricante
+Cannonau
+Xinomavro
+Agiorgitiko
+Moschofilero
+Saperavi
+Rkatsiteli
+Furmint
+Kadarka
+Egri Bikavér|bull's blood|bulls blood
+Plavac Mali
+Graševina|welschriesling
+Vranac
+Feteasca Neagra|fetească neagră
+Portugieser
+Chasselas|fendant
+Scheurebe
+Kerner
+Trollinger
+Niagara
+Frontenac
+Maréchal Foch|marechal foch
+Cayuga
+Roussanne
+Marsanne
+Grenache Blanc
+Picpoul|picpoul de pinet
+Clairette
+Colombard
+Ugni Blanc
+Jurançon|jurancon
+Madiran
+Cahors
+Bergerac
+Chinon
+Anjou
+Saumur
+Alsace
+Jura|vin jaune
+Languedoc
+Minervois
+Corbières|corbieres
+Côtes De Provence|cotes de provence
+Napa Cabernet|napa cab
+Two Buck Chuck|charles shaw
+Boone's Farm|boones farm
+Tinto De Verano
+Spritzer|wine spritzer
+Non-alcoholic wine|dealcoholized wine
+Elderberry wine
+Palm wine
+Tej
+Pommeau
+Table Wine|house wine|vino da tavola
+Chilled red|light red
+Dry White|dry red|dry
+Sweet wine|sweet red|sweet white|sweet
+Off-dry
+Oaked chardonnay|buttery chardonnay|unoaked chardonnay
+Old vine zinfandel|old vine zin
+Reserve|reserva|gran reserva|riserva
+Crianza
+Kabinett
+Spätlese|spatlese
+Auslese
+Beerenauslese
+Trockenbeerenauslese|tba
 """, ['Name a type of wine (a grape or a style)'], FOOD)
 simple('potato', """
 French fries|fries
