@@ -1611,6 +1611,61 @@ Mr. Bean|mr bean
 Keeping Up Appearances
 Father Ted
 The Vicar of Dibley|vicar of dibley
+The Adventures of Pete & Pete|pete and pete
+Saved by the Bell: The College Years|the college years
+Cosby
+Sparks
+Homeboys in Outer Space
+The Parent 'Hood|the parent hood|parent hood
+Roc
+Thea
+On Our Own
+The Torkelsons|torkelsons
+Clueless
+Bob
+Hearts Afire
+Love & War|love and war
+The Naked Truth|naked truth
+Ned and Stacey|ned & stacey
+Pearl
+Ink
+Soul Man
+Working
+The Norm Show|norm
+It's Like, You Know...|its like you know
+Zoe, Duncan, Jack and Jane|zoe duncan jack and jane
+Ladies Man
+Phenom
+All-american Girl|all american girl
+The George Carlin Show|george carlin show
+Doctor Doctor
+Down the Shore
+Red Dwarf
+One Foot in the Grave
+The Red Green Show|red green show
+Women of the House
+Can't Hurry Love|cant hurry love
+Madman of the People
+The Jackie Thomas Show|jackie thomas show
+Tom
+The Mommies|mommies
+George & Leo|george and leo
+Kirk
+Goode Behavior
+Good News
+Between Brothers
+For Your Love
+Linc's|lincs
+Grown Ups
+Shasta McNasty
+Charles in Charge
+Out of This World
+My Two Dads
+Just the Ten of Us
+The Hogan Family|hogan family
+Action
+Weird Science
+Harry and the Hendersons
 Kids in the Hall is wrong
 """.replace('Blossom twice is wrong\n', '').replace('Freaks and Geeks is wrong\n', '').replace('The Secret World of Alex Mack is wrong\n', '').replace('Third Watch is wrong\n', '').replace('Boy Meets World twice is wrong\n', '').replace('Family Ties is wrong\n', '').replace('Seinfeld twice is wrong\n', '').replace('Kids in the Hall is wrong\n', ''), """
 The Office|office
@@ -24269,7 +24324,7 @@ She-Ra: Princess of Power|she-ra|she ra
 Voltron
 Saturday Night Live|snl
 Late Night with David Letterman|letterman|late night
-The Tonight Show|tonight show|johnny carson
+The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
 The Oprah Winfrey Show|oprah
 Donahue
 60 Minutes
@@ -24384,6 +24439,71 @@ North and South
 Shogun|shōgun
 Lonesome Dove
 The Winds of War|winds of war
+Matt Houston
+Quincy, M.E.|quincy
+Alfred Hitchcock Presents
+Geraldo
+The Arsenio Hall Show|arsenio
+The Muppet Show|muppet show
+Card Sharks
+The $25,000 Pyramid|pyramid
+Win, Lose or Draw|win lose or draw
+Love Connection
+The Newlywed Game|newlywed game
+Hollywood Squares
+Remote Control
+My Little Pony
+Chip 'n Dale: Rescue Rangers|rescue rangers
+The Real Ghostbusters|real ghostbusters
+Rainbow Brite
+Strawberry Shortcake
+Gummi Bears|adventures of the gummi bears
+Pound Puppies
+The Snorks|snorks
+Danger Mouse
+M.A.S.K.|mask
+SilverHawks
+Robotech
+Dungeons & Dragons|dungeons and dragons
+Heathcliff
+One Life to Live
+Guiding Light
+As the World Turns
+Another World
+Wide World of Sports
+Cosmos
+Masterpiece Theatre
+Midnight Caller
+Mystery Science Theater 3000|mst3k
+Vega$|vegas
+Cover Up
+Father Dowling Mysteries
+Columbo
+Dear John
+Anything but Love
+The Days and Nights of Molly Dodd|molly dodd
+Frank's Place|franks place
+Hooperman
+Buffalo Bill
+Its a Living|it's a living
+9 to 5
+Private Benjamin
+House Calls
+Archie Bunker's Place|archie bunkers place
+Gloria
+Joanie Loves Chachi
+My Sister Sam
+Day by Day
+The Charmings|charmings
+She's the Sheriff|shes the sheriff
+What's Happening Now!!|whats happening now
+Double Trouble
+It's Your Move|its your move
+Jennifer Slept Here
+We Got It Made
+The Ropers|ropers
+Three's a Crowd|threes a crowd
+Aftermash
 """, """
 Friends
 The Office|office

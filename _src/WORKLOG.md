@@ -1238,3 +1238,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 229 - deepen_101/102: d_jnames/snames/mnames/anames +~300, d_ukbands 144->256 (d_snlmen already deep: +1).
 - NEXT: d_usbands, d_nintendo, d_psxbox, d_twotoms, d_threestars; decade song/movie/TV lists; things lists (livingroom, bedroom, bodyparts, office, concert, classroom...); d_actors/actresses; then Daily 29-32 Rare; final report.
+
+## Build 230 - deepen_103/104: d_usbands 167->~318, d_nintendo 102->220, small adds to d_twotoms/d_threestars (already deep). RULE: do not drop real bands just because the name is a common word.
+- NEXT: d_psxbox; decade lists (d_80ssongs, d_90ssongs, d_2000ssongs..., d_90ssitcom, d_newsitcoms, d_newdramas, d_80stv, d_2000smovies, d_2010smovies, d_pre80movies); things lists; d_actors/actresses; then Daily 29-32 Rare; final report.
