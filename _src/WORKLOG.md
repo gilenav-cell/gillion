@@ -1226,3 +1226,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 225 - deepen_96: 13 d_ first-name letter lists +~580 names.
 - NEXT: d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; position lists (d_pitchers/hitters/nbaguards/nbabigs/nfldefense/rbwr); band lists (d_ukbands/usbands); decade song/movie/TV lists; things lists (livingroom, bedroom, office...); then Daily days 29-32 Rare; final report.
+
+## Build 226 - xfer3.py (hand-reviewed): d_oneword +~780, d_sequels +~165, d_cartoons +250, d_eurocities +~125 (Italian towns), d_twowordcities +154, small adds to d_scities and the colour/number/place/name song lists. NOTE: 'capital' is the only list whose accepted answers are not the first N entries - never carry from it.
+- NEXT: hand batches: d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; position lists; band lists; decade song/movie/TV lists; things lists; then Daily 29-32 Rare; final report.
