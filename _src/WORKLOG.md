@@ -1054,3 +1054,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.
 
 ## Build 169 - favicon (Gil 28 Dec 12:44pm): favicon.svg built from scene.js face(5) (crowned character) on #14141A rounded square; favicon.ico, favicon-32.png, apple-touch-icon.png, icon-192.png; link tags after <title>. deploy.sh now copies them plus deepen_3*.py, cleanday.py, mkday.py, daily_curated.json.
+
+## Build 170 - deepen_39/40: scarymovie 177->~596, superheromovie 115->~228, sportsmovie 109->~390.
+- NEXT title lists: hsmovie, spacemovie, western, animated, xmasmovie, comedy, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
+- People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.
