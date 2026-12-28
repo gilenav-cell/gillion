@@ -1134,3 +1134,4 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 194 - deepen_66: candy 164->247, fruit 139->207, insect 98->210, tree 105->282. shipit's abort caught a wrong-direction merge (Plumcot) before deploy; mergedups.py now swaps automatically when the first name is the older (build-60) answer.
 - NEXT: breakfast, then onward through rare_sizes.txt (smallest open-ended first); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+- (194 follow-up) Plumcot and Pluot were BOTH old answers; restored as separate lines before deploy. mergedups.py now skips pairs where both are old.

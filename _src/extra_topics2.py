@@ -588,12 +588,12 @@ Jachnun
 Malawach
 Sabich
 Kolache|kolaches
-Beignets
+Beignets|beignet
 Dutch baby
 Johnnycakes|hoecakes|johnny cakes
 Popover
 Zucchini bread|pumpkin bread
-Full English breakfast|english breakfast|beans on toast
+Full English breakfast|english breakfast|beans on toast|full english|fry-up
 Black pudding|blood sausage
 Kippers
 Muesli
@@ -602,7 +602,7 @@ Croque madame
 Migas
 Congee
 Miso soup
-Arepa
+Arepa|arepas
 Plantains
 Churros
 Idli|dosa
@@ -611,6 +611,127 @@ Menemen
 Ful medames|ful
 Labneh
 Simit
+Fried eggs|fried egg|sunny side up|over easy
+Poached eggs|poached egg
+Hard-boiled eggs|boiled egg|hard boiled egg|soft boiled egg
+Eggo|eggo waffles|frozen waffles
+Country ham
+Turkey bacon
+Smoothie bowl
+Silver dollar pancakes
+Blueberry pancakes
+Chocolate chip pancakes
+Belgian waffle|belgian waffles
+French toast sticks
+Pigs in a blanket
+Sausage biscuit
+Chicken biscuit
+Chorizo and eggs|chorizo
+Tamales
+Baked beans
+Bubble and squeak
+Kedgeree
+Crumpets|crumpet
+Toast Soldiers|eggs and soldiers|dippy eggs
+Potato Farl
+White pudding
+Ulster Fry
+Dim sum
+Natto
+Tamagoyaki
+Rice|steamed rice
+Onigiri
+Pho
+Upma
+Poha
+Nasi Lemak
+Kaya toast
+Champorado
+Tapsilog|silog
+Longganisa|longanisa
+Spam|spam and eggs|spam musubi
+Loco moco
+Portuguese sausage|linguiça|linguica
+Gallo Pinto
+Mangú|mangu
+Ackee and saltfish
+Fried Dumplings
+Doubles
+Börek|borek
+Manakish|manakeesh
+Bircher muesli
+Quark
+Brötchen|brotchen|cold cuts|cheese and cold cuts
+Weisswurst
+Rye bread|smørrebrød
+Skyr
+Syrniki
+Blini
+Kasha
+Pain au chocolat|chocolate croissant
+Tartine|bread and jam|toast and jam|bread and butter
+Brioche
+Baguette
+Cornetto
+Pan Con Tomate|pan tostado
+Tortilla española|spanish tortilla|spanish omelette
+Pastel de nata|pastéis de nata
+Medialunas
+Molletes
+Pan dulce|concha|conchas
+Atole|champurrado
+Fried Apples
+Red-eye Gravy|red eye gravy
+Liver mush|livermush
+Goetta
+Fried bologna
+Chipped beef on toast|sos|creamed chipped beef
+Cheese grits
+Shrimp and grits
+Salmon Croquettes|salmon patties
+Chicken Fried Steak|country fried steak
+Pork chops|pork chop
+Fried potatoes
+Potato pancakes|latkes
+Hash brown casserole
+Skillet|breakfast skillet|scramble
+Denver omelet|western omelet|denver omelette
+Egg white omelet|egg whites
+Scotch Egg
+Breakfast bowl
+Grain Bowl
+Toast with peanut butter|peanut butter toast
+Cinnamon toast
+Raisin toast
+Fried Bread
+Bear claw
+Long John
+Cruller
+Cronut
+Bran Muffin
+Corn muffin
+Banana nut muffin
+Breakfast cookie
+Rice cake|rice cakes
+Fruit salad
+Applesauce
+Raisins
+Milk
+Chocolate milk
+Hot chocolate|cocoa
+Carnation Instant Breakfast|instant breakfast
+Hot Pocket|breakfast hot pocket
+Malt-O-Meal
+Farina
+Cornmeal Mush|mush|fried mush
+Croissan'wich|croissanwich
+Breakfast Crunchwrap
+French toast casserole|baked french toast
+Stuffed french toast
+Pain Perdu
+Lemon Ricotta Pancakes
+Potato hash|sweet potato hash
+Tofu Scramble
 """, ['Name a breakfast food'], FOOD)
 simple('condiment', """
 Ketchup

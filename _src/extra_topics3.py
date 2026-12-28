@@ -532,7 +532,7 @@ Wonton
 Egg drop
 Butternut squash|squash
 Italian wedding|wedding
-Tortellini soup|tortellini
+Tortellini soup|tortellini|tortellini en brodo|brodo
 Chicken gnocchi
 Beer cheese soup|cheddar ale|beer cheese
 Seafood chowder|fish chowder
@@ -546,7 +546,7 @@ Chicken tortilla soup
 Chicken and wild rice|wild rice soup|chicken wild rice
 Turkey soup|turkey noodle
 Vegetable beef|beef vegetable
-Beef noodle
+Beef noodle|beef noodle soup
 Hamburger soup
 Cheeseburger soup
 White chicken chili
@@ -560,7 +560,7 @@ Corn soup
 Shrimp bisque
 Manhattan clam chowder|manhattan chowder
 Chicken pot pie soup
-Chicken enchilada soup
+Chicken enchilada soup|enchilada soup
 Lemon chicken orzo
 Dumpling soup
 Cup Noodles|cup of noodles|instant noodles|maruchan|cup o noodles
@@ -586,7 +586,7 @@ Corn chowder|corn
 Carrot ginger|carrot
 Pumpkin soup|pumpkin
 Cauliflower soup|cauliflower
-Cream of asparagus|asparagus
+Cream of asparagus|asparagus|asparagus soup
 Cream of celery|celery
 Stuffed pepper soup
 Lasagna soup
@@ -609,7 +609,7 @@ Laksa
 Sancocho
 Caldo verde
 Ribollita
-Turtle soup
+Turtle soup|mock turtle soup
 Scotch broth
 Cock-a-leekie|cock a leekie
 Sopa de lima
@@ -622,7 +622,6 @@ Pepper soup
 Okra soup
 Stracciatella
 Pappa al pomodoro
-Tortellini en brodo|brodo
 Pot-au-feu|pot au feu
 Pistou
 Shchi
@@ -640,6 +639,109 @@ Bird's nest soup|birds nest soup
 Shark fin soup
 Kubbeh soup|kubbeh
 Yemenite soup|marak temani
+Tomato Bisque
+Carrot soup
+Tonkotsu
+Seolleongtang
+Samgyetang
+Doenjang jjigae
+Tteokguk|rice cake soup
+Yukgaejang
+Galbitang
+Tinola
+Bulalo
+Nilaga
+Arroz caldo
+Soto ayam|soto
+Bakso
+Sayur Asem
+Bún riêu|bun rieu
+Canh chua
+Hủ tiếu|hu tieu
+Boat noodles
+Congee
+Winter melon soup
+West Lake beef soup
+Sizzling rice soup
+Crab and corn soup|crab corn soup|chicken corn soup
+Herbal Soup
+Dal|daal|dal soup
+Sambar
+Shorba
+Fasolada
+Sopa de ajo|garlic soup
+Salmorejo
+Ajo blanco|ajoblanco
+Fabada
+Potage
+Garbure
+Pea and Ham|ham and pea
+15 bean soup|bean and bacon
+Turkey chili
+Chili verde|green chili|pork green chili
+Cream of Spinach
+Zucchini soup
+Parsnip soup
+Beet Soup
+Cucumber soup|cold cucumber soup
+Watermelon Gazpacho
+Fruit soup|cherry soup
+Light Soup
+Mannish water
+Chupe|chupe de camarones
+Locro
+Caldo gallego
+Sopa azteca
+Sopa De Frijol
+Birria|birria consomé|consomé
+Conch Chowder
+Fish soup|fish stew
+Ukha
+Rassolnik
+Okroshka
+Kharcho
+Lagman
+Shurpa|chorba|ciorba
+Tarator
+Bob chorba
+Halászlé|fisherman's soup
+Barszcz
+Rosół|rosol
+Flaki
+Kapuśniak|kapusniak|sauerkraut soup
+Pickle soup|dill pickle soup
+Krupnik
+Liver Dumpling Soup
+Kartoffelsuppe|german potato soup
+Gulaschsuppe
+Frittatensuppe|pancake soup
+Waterzooi
+Yellow pea soup|ärtsoppa|artsoppa
+Fiskesuppe|norwegian fish soup
+Lohikeitto|salmon soup
+Lamb Soup|lamb stew|irish stew
+Burgoo
+Oyster Chowder
+Chicken corn chowder
+Ham and potato
+Kielbasa soup|sausage soup
+Sausage and kale|kale soup|portuguese kale soup
+Ravioli Soup
+Chicken vegetable
+Chicken and Stars|chicken & stars
+Tomato basil
+Tomato rice
+Roasted red pepper|red pepper soup
+Barley soup
+Quinoa Soup
+Dashi
+Oden
+Nabe|chanko nabe
+Bak kut teh
+Sup Buntut
+Noodle Soup
+Duck soup
+Venison Stew
 """, ['Name a kind of soup'], FOOD)
 simple('color', """
 Red

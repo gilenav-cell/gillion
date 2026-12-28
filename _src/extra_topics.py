@@ -1858,7 +1858,7 @@ Gingerbread
 Mississippi mud
 Death by chocolate
 Tonight Dough
-Thin mint|girl scout cookie
+Thin mint|girl scout cookie|girl scout thin mint
 Maple bacon|bacon
 Vanilla bean
 Strawberry shortcake
@@ -1874,7 +1874,7 @@ Butter brickle
 Black walnut
 Maple
 Tutti frutti
-Blackberry
+Blackberry|blackberry cobbler
 Lavender|lavender honey
 Tiramisu
 Stracciatella
@@ -1924,6 +1924,95 @@ Cardamom
 Thai tea
 Jackfruit
 Licorice|black licorice
+Pandan
+Vietnamese coffee
+Tres leches
+Snickerdoodle
+Rose|rosewater
+Paan
+Zabaglione|zabaione
+Bacio
+Cannoli
+Cassata
+Java chip|coffee chip|espresso chip
+Cappuccino
+Coconut Almond Fudge|almond fudge
+Chocolate marshmallow|marshmallow
+Graham Cracker|graham central station
+Bananas Foster
+Apple pie
+Carrot cake
+German chocolate cake|german chocolate
+Wedding cake
+Yellow Cake
+Cookie monster
+Monster cookie
+Fruity Pebbles|fruity cereal|lucky charms
+Cinnamon Toast Crunch
+Animal Cookie
+Samoa|caramel delight
+Twix
+Kit Kat
+Milky Way
+Peanut Butter Fudge
+Peanut butter and jelly|pb&j
+Pecan Praline
+Turtle|caramel turtle
+Caramel pecan
+Grasshopper
+Mint Oreo|mint cookies and cream
+Peppermint Bark
+Dutch chocolate|belgian chocolate|swiss chocolate
+Chocolate Orange
+Chocolate cherry|cherry chocolate chip|cherry cordial
+Raspberry Truffle
+Chocolate covered strawberry|chocolate strawberry
+Banana Nut
+Strawberry banana
+Strawberry Swirl
+Blueberry Cheesecake
+Lemon custard|lemon meringue
+Orange creamsicle|dreamsicle
+Pineapple|pineapple coconut|piña colada|pina colada
+Sour Apple
+Blue raspberry
+Tiger tail
+Root beer|root beer float
+Irish Cream|baileys
+Grand Marnier
+Goat cheese|goat cheese and cherry
+Basil
+Garlic
+Lobster
+Wasabi
+Jalapeño
+Chili chocolate|spicy chocolate
+Charcoal|black
+Buttermilk
+Brown sugar|brown sugar cinnamon
+Custard|frozen custard|egg custard
+Butter
+Butter almond
+Toasted almond
+Toasted coconut
+Toasted marshmallow
+Burnt sugar|burnt caramel|crème brûlée|creme brulee
+Rice Pudding|arroz con leche
+Baklava
+Halva|tahini
+Date|date shake
+Fig|fig and honey
+Pear
+Pomegranate
+Cranberry
+Boysenberry
+Violet
+Hokey pokey
+Goody goody gum drops
+Rainbow
+Raspberry ripple
+Clotted cream
+Rhubarb|strawberry rhubarb
 """, ['Name an ice cream flavor'], FOOD)
 simple('soda', """
 Coke|coca cola|coca-cola

@@ -340,11 +340,11 @@ Oatmeal Creme Pie|oatmeal cream pie|little debbie
 Crumbl|crumbl cookie
 Keebler Fudge Stripes|fudge stripes|keebler|el fudge|e l fudge
 Pepperidge Farm|chessmen|sausalito|brussels
-Toll House|nestle toll house
+Toll House|nestle toll house|tollhouse
 Mrs. Fields|mrs fields
 Monster cookie
-Chocolate crinkle|crinkle cookies|crinkles
-Pecan Sandies|sandies
+Chocolate crinkle|crinkle cookies|crinkles|crinkle cookie
+Pecan Sandies|sandies|butter pecan cookie|pecan sandie
 Vienna Fingers
 Hamantaschen|hamentashen|hamantashen
 Rugelach
@@ -358,18 +358,17 @@ Toffee cookie|heath
 Oatmeal scotchies|butterscotch
 Coconut cookie|coconut
 Almond cookie|chinese almond cookie
-Frosted sugar cookie
 Christmas cookies|cutout cookies|cut-out cookies
 Iced oatmeal
 Golden Oreo
-Brown butter
+Brown butter|brown butter cookie
 Sandwich cookie
 Rainbow cookie|italian rainbow cookie|seven layer cookie|seven layer cookies
 Gingersnap|ginger snap
 Double chocolate
-Black and white
+Black and white|black and white cookie|half moon
 Thumbprint
-Molasses
+Molasses|molasses cookie
 Biscoff
 Famous Amos
 Do-si-dos|do si dos
@@ -380,7 +379,7 @@ Snowball|wedding cookie|mexican wedding cookie|italian wedding cookies|russian t
 Pizzelle
 Madeleine
 No-bake|no bake|no bake cookie
-Lofthouse
+Lofthouse|frosted sugar cookie
 Teddy Grahams
 Circus Animal cookies|frosted animal crackers|circus animals
 Whoopie pie
@@ -394,7 +393,7 @@ Florentine|lace cookie
 Amaretti
 Mandel bread|mandelbrot
 Cowboy cookie
-Brookie
+Brookie|brownie cookie
 Kitchen sink cookie|compost cookie|kitchen|kitchen sink
 Pinwheel|icebox cookie|pinwheel cookies
 Red velvet cookie
@@ -409,10 +408,10 @@ Jammie Dodger
 Adventurefuls
 M&M cookie|m and m
 Levain
-Hobnobs
+Hobnobs|hobnob
 Custard creams
 Bourbon biscuit
-Jaffa Cakes
+Jaffa Cakes|jaffa cake
 Tuile
 Pignoli
 Cuccidati
@@ -423,16 +422,89 @@ Lebkuchen
 Zimtsterne
 Vanillekipferl
 Krumkake
-Rosettes
+Rosettes|rosette
 Sandbakkels
 Kolaczki|kolacky
 Chrusciki|angel wings
 Benne wafers
 Moravian cookies|moravian spice
-Hermits
+Hermits|hermit
 Haystacks
 Cranberry orange|cranberry white chocolate
 Grasshopper
+Lemon-ups
+Palmier|elephant ear
+Langue de chat|cat's tongue
+Sablé|sable
+Speculoos|speculaas
+Pepparkakor
+Fattigmann
+Biscochitos|bizcochitos
+Galletas Marías|maria cookies|marie biscuit
+Grandma's cookies|grandmas
+Moon Pie|moonpie
+Pinwheels
+Double Stuf Oreo|double stuf|double stuffed oreo
+SnackWell's|snackwells|devil's food cookie cakes
+Tate's|tates
+Peanut Butter Cup Cookie
+Orange Cookie
+Pumpkin chocolate chip
+Carrot Cake Cookie
+Oatmeal scotchie|oatmeal butterscotch|scotchies
+Butterscotch cookie
+Salted Caramel
+Sesame cookie
+Chocolate cookie|chocolate
+Mint chocolate chip
+Peppermint cookie|peppermint
+Candy cane cookie
+Cut-out cookie|christmas cookie
+Iced sugar cookie|royal icing cookie|decorated cookie
+Stained glass cookie
+Drop cookie
+Bar cookie|cookie bar|blondie
+Magic bar|seven layer bar|hello dolly
+Pirouette|pirouline|rolled wafer
+Tea biscuit|rich tea
+Custard cream
+Ginger nut
+Garibaldi
+Viennese Whirl
+Empire biscuit
+Iced Vovo
+Melting moments|yo-yo biscuit
+Afghan biscuit|afghan
+Melomakarona
+Koulourakia
+Ma'amoul|maamoul
+Ghraybeh|ghorayeba
+Nan khatai|nankhatai
+Parle-G|parle g
+Kahk
+Chocolate-covered Oreo
+Potato chip cookie
+Cornflake cookie
+Ranger cookie
+Joe Frogger
+Jumble|jumbles
+Cinnamon Sugar
+Maple Cookie|maple leaf cookie|maple creme
+Date cookie|date pinwheel
+Fig cookie
+Anise cookie|anisette cookie|italian anise cookie
+Italian Knot Cookie|taralli dolci
+Ricotta cookie
+Sprinkle Cookie|italian sprinkle cookie
+Walnut Cookie
+Hazelnut cookie|baci di dama
+Pistachio cookie|pistachio
+Raisin cookie|raisin filled cookie
+Trail mix cookie
+Breakfast cookie
+Protein cookie|lenny & larry's
+Pillsbury|pillsbury sugar cookies
+Otis Spunkmeyer
 """, ['Name a kind of cookie'], FOOD)
 simple('rapper', """
 Eminem
