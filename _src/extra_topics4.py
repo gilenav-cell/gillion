@@ -483,6 +483,284 @@ Kobold
 Halfling|hobbit
 Ent|treant
 Balrog
+Brownie
+Wyrm
+Skeleton
+Norn
+Sleipnir
+Draugr
+Huldra|hulder
+Nisse|tomte
+Nøkken|nokken|nix|nixie
+Redcap
+Pooka|púca|puca
+Dullahan|headless horseman
+Clurichaun
+Merrow
+Each-uisge|each uisge
+Cait sith|cat sith
+Cu sith|cù sìth
+Black dog|black shuck|barghest|grim
+Hellhound
+Grendel
+Jabberwock|jabberwocky
+Bandersnatch
+Jubjub bird
+Snark
+Questing Beast
+Green Man
+Wild Man|woodwose
+Rakshasa
+Asura
+Yaksha
+Apsara
+Gandharva
+Makara
+Vetala
+Pishacha
+Tanuki
+Yuki-onna|yuki onna
+Jorogumo|jorōgumo
+Nue
+Baku
+Raiju
+Nekomata|bakeneko
+Kodama
+Rokurokubi
+Noppera-bo|noppera-bō
+Gashadokuro
+Umibozu|umibōzu
+Ryu|ryū|japanese dragon
+Chinese dragon|long|lung
+Fenghuang|chinese phoenix
+Pixiu
+Foo dog|fu dog|shishi|guardian lion
+Taotie
+Huli Jing|nine-tailed fox|gumiho|kumiho
+Dokkaebi
+Haetae|xiezhi
+Imugi
+Bulgae
+Manananggal
+Tikbalang
+Kapre
+Duwende
+Tiyanak
+Sigbin
+Bakunawa
+Diwata
+Pontianak|kuntilanak
+Penanggalan
+Orang Pendek
+Drop bear
+Rainbow Serpent
+Taniwha
+Menehune
+Nightmarchers|night marchers
+Mo'o|moo
+Piasa|piasa bird
+Flatwoods Monster
+Dover Demon
+Fresno Nightcrawler
+Kongamato
+Grootslang
+Impundulu|lightning bird
+Anansi
+Mami Wata
+Adze
+Asanbosam
+El Cuco|coco|cucuy|el cucuy
+La Llorona|llorona
+Cadejo|el cadejo
+Duende
+Alux|aluxes
+Nahual|nagual
+Ahuizotl
+Cipactli
+Camazotz
+Curupira
+Saci|saci-pererê
+Boitatá|boitata
+Mapinguari
+Boto|encantado
+Iara
+Luison|luisón
+Pombero
+Yacumama
+Amaru
+Pishtaco
+Tunda
+Patasola|la patasola
+Domovoi|domovoy
+Leshy|leshii
+Rusalka
+Vodyanoy
+Koschei|koschei the deathless
+Zmey|zmey gorynych
+Kikimora
+Strigoi
+Moroi
+Vukodlak
+Vila|vily|veela
+Samodiva
+Ala
+Karakoncolos|kallikantzaros|kallikantzaroi
+Lamia
+Empusa
+Mormo
+Stryx|strix|striga|strzyga
+Perchta
+Belsnickel
+Knecht Ruprecht
+Yule Lads
+Grýla|gryla
+Sandman
+Jack Frost
+Flying Dutchman
+Davy Jones
+Sea monk|sea bishop
+Aspidochelone|island turtle
+Nemean Lion
+Erymanthian boar|calydonian boar
+Stymphalian birds
+Ceryneian hind|golden hind
+Cretan bull
+Mares of Diomedes
+Geryon
+Ladon
+Python
+Echidna
+Orthrus
+Talos
+Argus|argus panoptes
+Antaeus
+Hecatoncheires|hundred-handed ones
+Gigantes
+Laestrygonians
+Lotus-eaters|lotus eaters
+Amazons
+Myrmidons
+Nereid
+Oceanid
+Oread
+Maenad|bacchante
+Fury|erinyes
+Ichthyocentaur
+Catoblepas
+Amphisbaena
+Bonnacon
+Leucrotta|leucrocotta
+Monoceros
+Yale
+Peryton
+Salamander|fire salamander
+Sylph
+Undine|ondine
+Caladrius
+Alicorn|winged unicorn
+Karkadann
+Simurgh|simorgh
+Huma|homa bird
+Anqa
+Bahamut
+Kujata|kuyutha
+Falak
+Buraq
+Shedu|lamassu
+Anzu
+Humbaba
+Tiamat
+Mushussu|mušḫuššu|sirrush
+Apkallu
+Lilith|lilitu
+Shedim
+Ziz
+Tannin
+Ammit|ammut
+Apep|apophis
+Bennu
+Serpopard
+Sha|set animal
+Uraeus
+Ophanim
+Abaddon
+Familiar
+Homunculus
+Tulpa
+Doppelgänger|doppelganger
+Shadow person|shadow people|hat man
+Black-eyed children|black eyed kids
+Siren Head
+Rake|the rake
+Bloody Mary
+Grey Alien|greys|gray aliens|little green men
+Reptilian|reptilians|lizard people
+Indrid Cold
+Loveland Frog|frogman
+Lizard Man|lizard man of scape ore swamp
+Skunk ape
+Fouke Monster|boggy creek monster
+Momo|missouri monster
+Grassman
+Honey Island Swamp Monster
+Beast of Bray Road|dogman|michigan dogman
+Rougarou|loup-garou|loup garou
+Hidebehind
+Splintercat
+Axehandle hound
+Fur-bearing Trout|fur bearing trout
+Wolpertinger
+Skvader
+Rasselbock
+Tatzelwurm
+Lindworm|lindwurm
+Nidhogg|níðhöggr
+Ratatoskr
+Fafnir
+Huginn and Muninn|huginn|muninn
+Gullinbursti
+Dark Elf|svartalf|dökkálfar
+Light elf|ljósálfar
+Sirena
+Melusine
+Lorelei
+Ceasg
+Blue men of the Minch|storm kelpies
+Nuckelavee
+Finfolk
+Trow
+Wulver
+Bean nighe|washerwoman
+Cailleach
+Glaistig
+Baobhan sith
+Sluagh
+Fomorians|fomorian
+Tuatha Dé Danann|tuatha de danann|aos sí|sidhe
+Fear gorta
+Far darrig|fear dearg
+Leanan sídhe|leanan sidhe
+Abhartach
+Oilliphéist|oillipheist
+Afanc
+Gwyllgi
+Cŵn Annwn|cwn annwn
+Tylwyth Teg
+Coblynau|knocker|knockers|tommyknockers
+Bucca
+Spriggan
+Piskie|pisky
+Hob
+Puck|robin goodfellow
+Bugbear
+Erlking|erlkönig
+Lutin
+Tarasque
+Beast of Gévaudan|beast of gevaudan
+Dahu
+Matagot
+Vouivre
+Befana|la befana
 """, ['Name a mythical creature'], MIX)
 simple('cookie', """
 Chocolate chip
