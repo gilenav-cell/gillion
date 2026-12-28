@@ -428,7 +428,7 @@ Gulf of St. Lawrence|gulf of st lawrence
 Gulf of Maine
 Bay of Fundy
 Baffin Bay
-Ligurian Sea
+Ligurian Sea|ligurian
 Alboran Sea
 Balearic Sea
 Levantine Sea
@@ -457,6 +457,48 @@ Amundsen Sea
 Bellingshausen Sea
 Scotia Sea
 Davis Sea
+Salish Sea
+Thracian Sea
+Myrtoan Sea
+Ceram Sea|seram sea
+Halmahera Sea
+Savu Sea
+Natuna Sea
+Sibuyan Sea
+Visayan Sea
+Bohol Sea|mindanao sea
+Camotes Sea
+Samar Sea
+Wandel Sea
+Irminger Sea
+Iceland Sea
+Kattegat
+Skagerrak
+Archipelago Sea
+Sea of Åland|aland sea
+Pechora Sea
+Hebrides Sea|sea of the hebrides
+The Minch
+Mozambique Channel
+Gulf of Carpentaria
+Great Australian Bight
+Cooperation Sea
+Mawson Sea
+Dumont d'Urville Sea|d'urville sea
+Somov Sea
+Lazarev Sea
+Riiser-Larsen Sea
+Cosmonauts Sea|cosmonaut sea
+King Haakon VII Sea
+North Atlantic
+South Atlantic
+North Pacific
+South Pacific
+Tethys|tethys sea|tethys ocean
+Panthalassa
+Iapetus|iapetus ocean
+Western Interior Seaway
+Paratethys
 """, ['Name an ocean or a sea'], GEO)
 simple('desert', """
 Sahara
@@ -494,7 +536,7 @@ White Sands
 Danakil
 Kyzylkum
 Arctic
-Baja Desert|baja
+Baja Desert|baja|baja california desert
 Red Desert
 Anza-Borrego|anza borrego
 Yuma Desert|yuma
@@ -544,6 +586,78 @@ Pedirka
 Tirari
 Eastern Desert
 Bayuda
+Qaidam
+Ustyurt
+Muyunkum|moyynkum
+Bardenas Reales|bardenas
+Monegros
+Accona
+Błędów|bledow desert
+Deliblato Sands|deliblatska peščara
+Highlands of Iceland|icelandic highlands
+Lechuguilla
+Tule
+Nazca|nazca desert
+Salar de Uyuni|uyuni
+Tatacoa
+Médanos De Coro|coro
+Lençóis Maranhenses|lencois maranhenses
+Bolsón de Mapimí|mapimi
+Samalayuca
+High Desert
+San Rafael
+Carson|forty mile desert
+Coachella|coachella valley
+Low Desert
+Tularosa
+Jornada del Muerto
+Trans-Pecos
+Big Bend
+Okanagan Desert|osoyoos
+Carcross|carcross desert
+Kaʻū|kau desert
+Desert of Maine
+Lompoul
+Blue Desert|white desert|black desert
+Great Sand Sea
+Erg Chebbi|merzouga
+Erg Chigaga
+Grand Erg Oriental|grand erg occidental
+Tanezrouft
+Djurab
+Bodélé|bodele
+Guban
+Nyiri|nyika
+Richtersveld
+Succulent Karoo
+Namaqualand
+Skeleton Coast
+Sossusvlei
+Makgadikgadi|makgadikgadi pans
+Moçâmedes|mocamedes
+Nullarbor|nullarbor plain
+Rangipo
+Katpana|cold desert
+Ladakh
+Spiti
+Kutch|rann of kutch|great rann of kutch
+Indus Valley Desert
+Maranjab
+Rig-e Jenn
+Saryesik-Atyrau
+Taukum
+Hami
+Alashan|alxa
+Mu Us|mu us desert
+Hunshandake|otindag
+Horqin
+Gashun Gobi
+Dzungarian Gobi|dzungaria
+Tottori Sand Dunes|tottori
+Mui Ne|mui ne sand dunes
+Polar Desert
+Dry Valleys|mcmurdo dry valleys
+Gerudo Desert
 """, ['Name a desert'], GEO)
 simple('province', "Ontario\nQuebec\nBritish Columbia|bc\nAlberta\nNova Scotia\nManitoba\nSaskatchewan\nNewfoundland and Labrador|newfoundland|labrador\nNew Brunswick\nPrince Edward Island|pei\nYukon\nNorthwest Territories|nwt\nNunavut",
        ['Name a Canadian province or territory'], GEO)

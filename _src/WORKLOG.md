@@ -1163,3 +1163,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 203 - deepen_75: carpart 98->~266, tool 100->~198, utensil 96->~236.
 - NEXT: bathroom, campgear, schoolsupply, appliance, clothingitem, shoe, hat, room, sportsgear, junkdrawer, pursestuff, babygear; places; foods; myth/fiction people; gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 204 - deepen_76: clothingitem 119->261, shoe 111->~174, hat 131->~222.
+- NEXT: appliance, schoolsupply, bathroom, campgear, babygear, room, sportsgear, junkdrawer, pursestuff; places; foods; myth/fiction people; gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
