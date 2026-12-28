@@ -115,7 +115,7 @@ Henrik Lundqvist|lundqvist;205
 """, SP)
 for _t, _s in ((30, '30'), (200, '200'), (10, '10'), (60, '60'), (20, '20')):
     closest(f'Name a famous athlete who was drafted closest to pick number {_s} overall', SP, 'k-draftpick', 'draftpick', _t, 'No. ' + _s, DFT,
-            lambda v: f'No. {int(v):,} overall', 'ratio', 3)
+            lambda v: f'No. {int(v):,} overall', 'ratio', 6)
 AGT = numlist('ageat', """
 Mozart, when he wrote his first music|mozart;5
 Shirley Temple, when she got her Oscar|shirley temple;6
@@ -670,7 +670,7 @@ Icon of the Seas (passengers, when full)|icon of the seas|cruise ship|royal cari
 """, MIX)
 for _t, _s in ((10, '10'), (100, '100'), (1000, '1,000'), (50, '50'), (300, '300')):
     closest(f'Name a vehicle, boat, plane or ride that carries closest to {_s} people at a time', MIX, 'k-capacity', 'capacity', _t, _s + ' people', CAP,
-            lambda v: ('' if v <= 20 else 'about ') + f'{int(v):,}' + (' person' if v == 1 else ' people'), 'ratio', 3.5)
+            lambda v: ('' if v <= 20 else 'about ') + f'{int(v):,}' + (' person' if v == 1 else ' people'), 'ratio', 6)
 COL = numlist('college', """
 Virginia Tech|vt|vpi;30500
 University of Virginia|uva|virginia;17500

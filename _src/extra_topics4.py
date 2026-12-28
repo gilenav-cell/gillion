@@ -5969,7 +5969,7 @@ Goopy Geer
 Foxy
 Bosko
 """, ['Name a Looney Tunes character'], TV_)
-simple('nut', "Peanut|peanuts|butter|peanut butter|monkey nut|groundnut|goober|goobers|ground nut\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts|pinon|pignoli|pinyon\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nBuckeye|horse chestnut\nLug nut\nWing nut\nHex nut\nPalm nut\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut|chufa\nMarcona almond\nButternut\nCandlenut|kukui nut|kukui\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut\nMongongo nut|mongongo\nParadise nut|sapucaia\nKaruka\nYeheb nut|yeheb\nBambara groundnut|bambara\nBreadnut|maya nut|ramon nut\nHican\nBitternut|bitternut hickory\nMockernut\nNangai nut|canarium nut\nOkari nut\nSouari nut\nGabon nut|coula\nRed walnut", ['Name a kind of nut'], FOOD)
+simple('nut', "Peanut|peanuts|butter|peanut butter|monkey nut|groundnut|goober|goobers|ground nut\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts|pinon|pignoli|pinyon\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nLock nut|locknut|lock-nut|cap nut|square nut|t-nut|t nut|coupling nut|flange nut|jam nut\nMixed nuts|honey roasted nuts|honey roasted|trail mix nuts|cocktail nuts\nDoughnut|donut|do-nut\nGrape-Nuts|grape nuts|grape nut\nConker|conkers\nBuckeye|horse chestnut\nLug nut\nWing nut\nHex nut\nPalm nut\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut|chufa\nMarcona almond\nButternut\nCandlenut|kukui nut|kukui\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut\nMongongo nut|mongongo\nParadise nut|sapucaia\nKaruka\nYeheb nut|yeheb\nBambara groundnut|bambara\nBreadnut|maya nut|ramon nut\nHican\nBitternut|bitternut hickory\nMockernut\nNangai nut|canarium nut\nOkari nut\nSouari nut\nGabon nut|coula\nRed walnut", ['Name a kind of nut'], FOOD)
 simple('bondbat', """
 Daniel Craig|craig
 Christian Bale|bale
@@ -6208,7 +6208,7 @@ Futsal;40
 High school football;48
 High school basketball;32
 """, SP)
-closest('Name a sport whose regulation game clock is closest to 45 minutes', SP, 'k-gamelen', 'gamelen', 45, '45 minutes', GL, lambda v: f'{int(v)} min', 'abs', 50)
+closest('Name a sport whose regulation game clock is closest to 45 minutes', SP, 'k-gamelen', 'gamelen', 45, '45 minutes', GL, lambda v: f'{int(v)} min', 'abs', 30)
 UL = numlist('unitlen', """
 Mile|miles;5280
 Foot|feet;1

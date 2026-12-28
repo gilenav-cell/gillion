@@ -51,7 +51,7 @@ Elizabeth II|elizabeth 2|elizabeth the second|queen elizabeth ii|queen elizabeth
 Charles III|charles 3|king charles|king charles iii;2022
 """, 'History', ['A general word (name one king or queen)|king|queen|monarch', 'Which one? Add the number (like "George III")|henry|elizabeth|queen elizabeth|charles|george|edward|william|richard|mary|james|king george|king henry', 'Never on the throne|diana|princess diana|prince william|prince harry|prince philip|philip|kate middleton|camilla|king arthur|macbeth|mary queen of scots|oliver cromwell|cromwell|louis xiv|napoleon'])
 for _t in (1550, 1800, 1100, 1950, 1650):
-    closest(f'Name a king or queen of England (or Britain) who took the throne closest to {_t}', 'History', 'k-crownyear', 'crownyear', _t, str(_t), CRW, lambda v: str(int(v)), 'abs', 80)
+    closest(f'Name a king or queen of England (or Britain) who took the throne closest to {_t}', 'History', 'k-crownyear', 'crownyear', _t, str(_t), CRW, lambda v: str(int(v)), 'abs', 200)
 
 _MAD = [('Eddie George', 2001), ('Daunte Culpepper|culpepper', 2002), ('Marshall Faulk|faulk', 2003), ('Michael Vick|vick|mike vick', 2004), ('Ray Lewis', 2005), ('Donovan McNabb|mcnabb', 2006), ('Shaun Alexander', 2007),
         ('Vince Young', 2008), ('Brett Favre|favre', 2009), ('Troy Polamalu|polamalu', 2010), ('Larry Fitzgerald|fitzgerald|larry fitz', 2010), ('Drew Brees|brees', 2011), ('Peyton Hillis|hillis', 2012),

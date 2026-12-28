@@ -139,7 +139,7 @@ Wonder of the Seas;2022
 Icon of the Seas;2023,2024
 """, 'History', ['A general word (name one ship)|ship|boat|a ship|cruise ship|battleship|submarine', 'A fictional ship (name a real one)|black pearl|pequod|ss minnow|minnow|orca|jolly roger|flying dutchman|millennium falcon|love boat|nautilus from jules verne'])
 for _t in (1900, 1800, 1950, 1600, 2010):
-    closest(f'Name a famous real ship or boat that first set sail closest to {_t} (its launch or its famous first voyage)', 'History', 'k-shipyear', 'shipyear', _t, str(_t), SHY, lambda v: str(int(v)), 'abs', 60)
+    closest(f'Name a famous real ship or boat that first set sail closest to {_t} (its launch or its famous first voyage)', 'History', 'k-shipyear', 'shipyear', _t, str(_t), SHY, lambda v: str(int(v)), 'abs', 150)
 
 _PB = {'Virginia': 8, 'Ohio': 7, 'New York': 5, 'Massachusetts': 4, 'North Carolina': 2, 'Texas': 2, 'Vermont': 2, 'Pennsylvania': 2, 'Arkansas': 1, 'California': 1, 'Connecticut': 1, 'Georgia': 1, 'Hawaii': 1,
        'Illinois': 1, 'Iowa': 1, 'Kentucky': 1, 'Missouri': 1, 'Nebraska': 1, 'New Hampshire': 1, 'New Jersey': 1, 'South Carolina': 1}

@@ -1093,7 +1093,7 @@ Comedian (the banana taped to a wall)|comedian|banana taped to a wall|banana tap
            'A landmark (those have their own question)|statue of liberty|mount rushmore|christ the redeemer|eiffel tower|the sphinx|sphinx|great sphinx'])
 for _t in (1500, 1650, 1830, 1890, 1950):
     closest(f'Name a famous painting, sculpture, photograph or other artwork made closest to {_t}', POP, 'k-paintyear', 'paintyear', _t, str(_t), ART,
-            lambda v: f'about {int(-v):,} BC' if v < 0 else f'about {int(v)}', 'abs', 100)
+            lambda v: f'about {int(-v):,} BC' if v < 0 else f'about {int(v)}', 'abs', 200)
 
 PLT = _nl('plantheight', """
 Hyperion (the tallest tree on Earth)|hyperion;380

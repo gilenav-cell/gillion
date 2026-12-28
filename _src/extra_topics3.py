@@ -1198,6 +1198,18 @@ Diaphragm
 Adrenal glands|adrenal gland|adrenals
 Pituitary gland|pituitary
 Thymus
+Blood vessels|veins|arteries|vein|artery|aorta|capillaries
+Cornea or retina|cornea|retina|iris|lens of the eye
+Vocal cords|voice box cords|vocal folds
+Sinuses|sinus
+Eardrum|inner ear|cochlea
+Cerebellum|brain stem|brainstem|cerebrum|hippocampus|amygdala|frontal lobe
+Hair and nails|hair|nails|fingernails|hair follicle|hair follicles
+Gums|lips|uvula|epiglottis|taste buds
+Tendons and ligaments|tendons|ligaments|tendon|ligament|cartilage|joints
+Scrotum|clitoris|vulva|sex organs|genitals|reproductive organs
+Bile duct|bile ducts
+Blood|plasma
 Larynx|voice box
 Testes|testicles
 Lymph nodes

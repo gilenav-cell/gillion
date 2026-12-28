@@ -980,7 +980,7 @@ Muscat|oman;9
 """, GEO)
 for _t, _s in ((8, '8 hours ahead of'), (-3, '3 hours behind'), (13, '13 hours ahead of'), (2, '2 hours ahead of'), (10, '10 hours ahead of')):
     closest(f"Name a city where the clocks on New Year's Day are closest to {_s} New York", GEO, 'k-tzdiff', 'tzdiff', _t,
-            _s.replace(' of', ''), TZD, _fmt_tz, 'abs', 4)
+            _s.replace(' of', ''), TZD, _fmt_tz, 'abs', 7)
 
 def _fmt_usd(v):
     if v < 1: return '1 cent' if round(v * 100) == 1 else f'{int(round(v * 100))} cents'
@@ -1159,7 +1159,7 @@ A wedding|wedding;5
 for _ in range(2): USD.pop(max(USD))
 for _t, _s in ((1e9, '$1 billion'), (5, '$5'), (10e6, '$10 million'), (50e9, '$50 billion'), (100000, '$100,000')):
     closest(f'Name a famous purchase, sale, contract, prize or price tag closest to {_s} (the price at the time)', 'Big Money', 'k-pricetag', 'pricetag', _t,
-            _s, USD, _fmt_usd, 'ratio', 10)
+            _s, USD, _fmt_usd, 'ratio', 100)
 
 def _fmt_in(v): return ('about 1 inch' if v == 1 else f'about {v:g} inches') if v < 100 else f'about {v / 12:g} feet'
 BLL = numlist('ballsize', """

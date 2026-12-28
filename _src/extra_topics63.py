@@ -89,7 +89,7 @@ Mogadishu (Black Hawk Down)|mogadishu|black hawk down;1993
 Fallujah;2004
 """, 'History', ['A general word (name one battle)|battle|war|fight|a battle', 'A whole war, not a battle (name one battle from it)|civil war|world war 2|world war ii|ww2|world war 1|ww1|vietnam|vietnam war|revolutionary war|korean war|war of 1812|iraq war|cold war|trojan war'])
 for _t in (1863, 1800, 1945, 1500, 1970):
-    closest(f'Name a famous battle fought closest to the year {_t}', 'History', 'k-battleyear', 'battleyear', _t, str(_t), BTL, lambda v: f'{int(-v)} BC' if v < 0 else str(int(v)), 'abs', 60)
+    closest(f'Name a famous battle fought closest to the year {_t}', 'History', 'k-battleyear', 'battleyear', _t, str(_t), BTL, lambda v: f'{int(-v)} BC' if v < 0 else str(int(v)), 'abs', 150)
 
 PLN = _nl('planenum', """
 Boeing 787|787|dreamliner;787

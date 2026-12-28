@@ -615,20 +615,20 @@ Catcher
 Point guard
 Shortstop
 Center
-First base|first baseman
+First base|first baseman|1b|1st base
 Forward
 Outfielder|outfield
-Shooting guard
+Shooting guard|two guard|2 guard|the two|off guard
 Striker
 Second base|second baseman
 Third base|third baseman
-Defender|defenseman|defense|defence
+Defender|defenseman|defense|defence|blue liner|blueliner|left defense|right defense
 Power forward
 Small forward
 Left field|left fielder
 Right field|right fielder
 Center field|center fielder|centerfielder
-Midfielder|midfield
+Midfielder|midfield|center mid|centre mid|central midfielder|center midfielder|cm
 Guard
 Designated hitter|dh
 Winger|wing|left wing|right wing
@@ -659,14 +659,20 @@ Combo guard
 Point forward
 Stretch four|stretch 4
 Big man|the five|the 5
-Middle reliever|long reliever
+Middle reliever|long reliever|long man|bullpen|reliever in the bullpen
+Opener|the opener
+Rim protector|shot blocker
+Floor general
+Role player|3 and d|three and d|3-and-d wing
+Target man|target forward|number 9|number nine
+Backup catcher|corner outfielder|corner infielder|fourth outfielder|platoon player
 Left-handed specialist|lefty specialist|loogy
 Backup goalie|backup
 Rover
 Center forward|centre forward
 Second striker|false nine|false 9
 Ace
-Bench player|substitute|sub
+Bench player|substitute|sub|bench warmer|benchwarmer|bench
 Base runner
 """.replace('Third baseman\n', ''), """
 Quarterback

@@ -968,7 +968,7 @@ Collect Social Security|social security|retire|retirement;62
 Get Medicare|medicare;65
 """, MIX)
 closest('Name something with a well-known minimum age in the US (like voting or driving), closest to age 28', MIX, 'k-legalage', 'legalage', 28, 'age 28', LA,
-        lambda v: f'age {v:g}', 'abs', 30)
+        lambda v: f'age {v:g}', 'abs', 20)
 SN = numlist('songnum', """
 50 Ways to Leave Your Lover|fifty ways to leave your lover|50 ways;50
 50 Ways to Say Goodbye|fifty ways to say goodbye;50

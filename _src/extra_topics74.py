@@ -18,7 +18,7 @@ PRC = _nl('shelfprice', _rows(_PRC), 'Shopping', ['A general word (name one thin
 def _pf(v):
     return f'about ${v:,.2f}' if v < 20 else f'about ${int(v):,}'
 for _t in (5, 100, 1000, 1, 50000):
-    closest(f'Name something you can buy in the US that costs closest to ${_t:,} right now (its usual list price)', 'Shopping', 'k-shelfprice', 'shelfprice', _t, f'${_t:,}', PRC, _pf, 'ratio', 3)
+    closest(f'Name something you can buy in the US that costs closest to ${_t:,} right now (its usual list price)', 'Shopping', 'k-shelfprice', 'shelfprice', _t, f'${_t:,}', PRC, _pf, 'ratio', 6)
 
 _SNH = [('Alec Baldwin|baldwin', 17), ('Steve Martin', 16), ('John Goodman|goodman', 13), ('Tom Hanks|hanks', 10), ('Buck Henry', 10), ('Chevy Chase', 8), ('Christopher Walken|walken', 7), ('Scarlett Johansson|scarjo', 7),
         ('Tina Fey', 6), ('Drew Barrymore', 6), ('Danny DeVito|devito', 6), ('John Mulaney|mulaney', 6), ('Elliott Gould', 6), ('Justin Timberlake|timberlake', 5), ('Bill Murray', 5), ('Will Ferrell|ferrell', 5),

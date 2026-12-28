@@ -1027,7 +1027,7 @@ Get a new job|new job|find a new job|change jobs|get a promotion|get a raise|pro
 Better work-life balance|work less|work life balance|work|balance
 Learn something new|learn|learn a new skill|learn a language|learn spanish|new hobby|learn an instrument|learn guitar|pick up a hobby|start a hobby
 Get more sleep|sleep more|go to bed earlier|sleep
-Less screen time|less phone time|less social media|get off my phone|quit social media|less tv|digital detox|put the phone down|social media
+Less screen time|less phone time|less social media|get off my phone|quit social media|less tv|digital detox|put the phone down|social media|get off social media|delete social media|delete instagram|delete tiktok|off social media|less phone
 Drink more water|hydrate|water
 Pay off debt|get out of debt|pay off credit cards|pay off loans
 Be happier|be more positive|be happy|enjoy life|less stress|stress less|worry less|relax more
@@ -1036,6 +1036,20 @@ Run a marathon|run a 5k|run more|start running|running|run a race|run
 Cook more|cook at home|learn to cook|meal prep|eat out less
 Go to church more|pray more|go to church|read the bible|faith|go to synagogue|god|church
 Volunteer|give back|donate|give to charity|help others
+Pick up a new hobby|get a hobby|hobby|find a hobby
+Stop eating out|quit fast food|no fast food|stop ordering takeout|less takeout
+Start a garden|garden|gardening|grow a garden|plant a garden
+Stop gambling|quit gambling|gamble less|stop betting
+Dress better|new wardrobe|better style|upgrade my wardrobe
+Play fewer video games|play less video games|less video games|less gaming|quit gaming
+Be a better friend|text back|text people back|answer my phone|stop gossiping|gossip less|be a better listener
+Get a promotion or a raise|raise|earn more
+Go to the doctor and dentist|get a checkup|get a physical
+Get married or engaged|propose
+Watch less TV|stop binge watching|less netflix
+Take a class|take a cooking class|learn to dance|dance lessons|learn to swim|learn to code
+Be more confident|confidence|more confidence|believe in myself|love myself|self love
+Live in the moment|be present|be more present|slow down
 Quit sugar or caffeine|quit sugar|cut sugar|no soda|quit soda|less sugar|less caffeine|quit caffeine|drink less coffee|give up sweets|no sugar|drink less soda
 Wake up earlier|get up earlier|stop hitting snooze
 Stop procrastinating|procrastinate less|be more productive|be on time|stop being late

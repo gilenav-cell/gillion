@@ -820,6 +820,17 @@ Sweeper
 Slurve
 Eephus
 Spitball|spitter
+Sinking fastball|sinking fast ball
+Breaking ball|breaking pitch|off-speed pitch|off speed|offspeed|off speed pitch|slow ball|junk ball
+Uncle Charlie|yakker|hook|deuce|the hook
+Submarine pitch|submarine|sidearm|side arm|sidearm pitch|underhand|underhand pitch
+Back-door slider|back door slider|backdoor slider|hard slider|power slider
+Straight change|straight changeup|three-finger change|three finger change
+Power curve|hard curve|hammer curve|hammer
+Drop ball|rise ball|riseball|dropball
+Intentional ball|intentional walk pitch|lob|a lob|soft toss
+Strike or ball|strike|ball|a strike|a ball
+Gas (high heat)|gas|cheese|high cheese|high heat|heat|smoke
 Wild pitch
 Slow curve|slow curveball
 Circle change|circle changeup

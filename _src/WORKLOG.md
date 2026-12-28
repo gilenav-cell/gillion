@@ -886,3 +886,14 @@ Gil: the Daily sets are what most people play, make them the best and deepest.
 - Day 2 (28 Dec) was already frozen and is left as is. NEVER re-run daily_curate.js for days already frozen or played: extend with a
   later FIRST day only (and it must then also skip subjects in existing curated days - add that before extending).
 - read daily_curated.json with encoding utf-8. "Name a major sporting event..." is renamed at output, so it is excluded from curation.
+
+## Build 130 (27 Dec night) - audit pass 2
+- Closest scale retuned (scale argument only): legalage 30->20, gamelen 50->30, famkids 8->5, draftpick x3->x6, capacity x3.5->x6, tzdiff 4->7,
+  pricetag x10->x100, paintyear 100->200, battleyear 60->150, shipyear 60->150, crownyear 80->200, shelfprice x3->x6.
+  Over half the list at the floor: 9 -> 1 (pricetag at $5, by nature). Too easy: 6 -> 4 (bodycount, receiving, bloodtype + 1 left).
+- Rare: deepen_24.py + hand edits in extra_topics80.py (sportspos) + screen-time aliases. resolution 53->67, organ 57->69, pitch 36->47,
+  nut 56->61, trackfield 56->61, sportspos 59->65. Wrong fuzzy matches fixed (get a hobby, garden, sinking fastball, lock nut, center mid).
+- METHOD THAT FOUND REAL BUGS: write 30-40 things a player would type per list into a json and run probe.js; look at wrong matches, not only misses.
+- Checks: failures 0, daily 20/20, lock unchanged, oldlines 0 missing, curated days 0-32 unchanged, smoke c 19/22/40/48 800/800.
+- STILL TO DO: pass 3 web fact-check of from-memory Closest rounds 36-50 (soft list under build 120); probe.js pass on more Rare lists
+  (bbad, hunger, bigbang, modernfam, norse, sandler are near-closed sets); 56 Closest questions with fewer than 2 answers at 90+.

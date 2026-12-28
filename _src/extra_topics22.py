@@ -367,7 +367,7 @@ Yours, Mine and Ours|yours mine and ours;18
 """, POP)
 for _t in (5, 3, 8, 12, 2):
     closest(f'Name a famous family (TV, movie, book or real) with closest to {_t} kids', POP, 'k-famkids', 'famkids', _t, f'{_t} kids', KID,
-            lambda v: f'{int(v)} kid' + ('' if int(v) == 1 else 's'), 'abs', 8)
+            lambda v: f'{int(v)} kid' + ('' if int(v) == 1 else 's'), 'abs', 5)
 FDY = numlist('foodyear', """
 Big Mac;1967
 Coca-Cola|coke|coca cola;1886

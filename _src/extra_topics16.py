@@ -501,6 +501,11 @@ Heptathlon
 Race walk|race walking|20k walk|speed walking|20 km walk
 Half marathon
 Cross country
+Sprints (the dash)|dash|sprints|the dash|running|a race|foot race|distance run|long distance|distance running|long distance running
+Throws|throwing|throw
+Jumps|jumping|jump
+40-yard dash|40 yard dash|forty yard dash|the 40
+Sack race|three-legged race|three legged race|egg and spoon race
 3,000 meters|3k
 3,200 meters (two mile)|two mile|2 mile|3200|3200m|3200 meters|3000 meters|3000m|3000
 60 meters|60m|60 meter dash|55 meters|55m|55 meter dash|60|55
