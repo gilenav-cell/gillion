@@ -159,7 +159,7 @@ Chickpeas|garbanzo beans|chick peas
 Israeli salad|cucumber tomato salad|arabic salad|shirazi salad|chopped salad
 Fattoush|fatoush
 Halva|halvah|halwa|halava
-Kibbeh|kibbe|kubbeh|kubbe
+Kibbeh|kibbe|kubbeh|kubbe|kubba
 Doner kebab|doner|döner
 Flatbread|lavash
 Laffa|lafa|taboon bread
@@ -194,7 +194,7 @@ Avgolemono|lemon soup|egg lemon soup
 Lemon potatoes|greek potatoes
 Keftedes|greek meatballs
 Tiropita|tyropita
-Loukoumades
+Loukoumades|lokma
 Galaktoboureko
 Taramasalata
 Skordalia
@@ -203,7 +203,7 @@ Ouzo
 Arak|raki
 Lahmacun|lahmajoun|lahmajun
 Pide
-Manti
+Manti|mantı
 Simit
 Ayran
 Koobideh|kabob koobideh|kubideh
@@ -213,7 +213,7 @@ Fesenjan
 Mansaf
 Maqluba|makloubeh|maqlubeh|maklouba
 Musakhan
-Stuffed zucchini (kousa mahshi)|stuffed zucchini|stuffed peppers|mahshi|kousa
+Stuffed zucchini (kousa mahshi)|stuffed zucchini|stuffed peppers|mahshi|kousa|kousa mahshi
 Ful medames|ful|foul
 Koshari|kushari|koshary
 Molokhia|mulukhiyah
@@ -225,7 +225,7 @@ Jachnun
 Malawach|malawah
 Ma'amoul|maamoul
 Basbousa|namoura|revani
-Malabi|muhallebi
+Malabi|muhallebi|mahalabia
 Sahlab|salep
 Limonana|mint lemonade
 Bastilla|pastilla|bstilla
@@ -233,6 +233,125 @@ Harira
 Merguez
 Jerusalem mixed grill|meorav yerushalmi
 Mezze|meze
+Adana kebab
+Iskender kebab|iskender
+Joojeh kebab|jujeh
+Barg
+Chelo kebab|chelow kabab
+Zereshk polo
+Ash reshteh
+Mast-o-khiar|mast o khiar
+Kashk-e bademjan|kashke bademjan
+Mirza ghasemi
+Doogh
+Barbari
+Gözleme|gozleme
+Menemen
+Imam bayildi|imam bayıldı
+Sarma
+Çiğ köfte|cig kofte
+Mercimek çorbası|turkish lentil soup
+Kadayıf|kataifi|kadaif
+Qatayef|atayef
+Umm Ali|om ali
+Halawet el jibn
+Rice pudding|roz bel laban|sütlaç
+Ashta
+Jallab
+Qamar Al-din
+Ta'ameya|taameya
+Fatteh|fatta
+Hawawshi
+Feteer|fiteer
+Kabsa|machboos
+Mandi
+Saltah
+Harees|haleem
+Shuwa
+Thareed
+Luqaimat
+Quzi|ouzi
+Masgouf
+Sambousek|sambusak|samboosa
+Fatayer|spinach fatayer
+Sfiha|sfeeha|lahm bi ajin
+Arayes
+Kibbeh nayeh|kibbe nayyeh
+Makdous
+Shanklish
+Akkawi
+Nabulsi cheese|nabulsi
+Jibneh
+Moutabal|mutabbal
+Batata harra
+Loubieh|loubia bi zeit|green beans in oil
+Bamia|okra stew
+Fasolia|fasoulia
+Shish barak
+Riz Bi Sha'riyeh|vermicelli rice
+Hashweh|hashwi
+Malfouf|stuffed cabbage
+Warak Enab
+Chermoula
+Preserved Lemon|preserved lemons
+Zaalouk
+Bissara
+Msemen
+Khobz
+Mechoui
+Brik|brick à l'oeuf
+Lablabi
+Ojja
+Makroud|makrout
+Chebakia
+Ghriba
+Kaab el ghazal|gazelle horns
+Seffa
+Tanjia
+Rfissa
+Gemista|yemista|stuffed tomatoes
+Soutzoukakia
+Kleftiko
+Stifado
+Giouvetsi|youvetsi
+Paidakia
+Gigantes|gigantes plaki
+Fasolada
+Horta
+Tirokafteri|htipiti
+Melitzanosalata
+Fava|santorini fava
+Kolokithokeftedes|zucchini fritters
+Dakos
+Loukaniko
+Octopus|grilled octopus
+Calamari
+Sardines|grilled sardines
+Branzino|whole fish|lavraki
+Shrimp saganaki
+Bougatsa
+Kourabiedes
+Melomakarona
+Koulouri
+Retsina
+Frappé|frappe|greek coffee|freddo
+Pita Wrap|wrap|pita sandwich
+Mixed Grill
+Rotisserie chicken|grilled chicken
+Kokoretsi
+Pastirma|basturma|pastourma
+Sujuk|soujouk|sucuk
+Khachapuri
+Khinkali
+Tolma
+Khorovats
+Lule kebab|lula kebab
+Plov|osh
+Shashlik
+Apricots|dried apricots
+Saffron rice|saffron
+Rose water|rosewater|orange blossom water
+Sage Tea
 """, ['Name a Mediterranean or Middle Eastern food (hummus-and-kebab territory, not Italian)'], FOOD)
 simple('fictplace', """
 Hogwarts

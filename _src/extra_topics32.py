@@ -173,7 +173,7 @@ Clam strips|fried clams
 Clams casino
 Lobster mac and cheese|lobster mac
 Crab imperial
-Shrimp po'boy|po boy|oyster po boy|poboy
+Shrimp po'boy|po boy|oyster po boy|poboy|shrimp po' boy
 Bang bang shrimp
 Salmon cakes|salmon patties
 Blackened redfish|blackened fish|redfish
@@ -201,7 +201,7 @@ Shark|mako
 Conch|conch fritters
 Sea urchin|uni
 Abalone
-Langoustine
+Langoustine|langoustines
 Seafood salad|crab salad|imitation crab
 Shrimp salad
 Bouillabaisse
@@ -213,6 +213,176 @@ Oyster stew
 Skate
 Tilefish
 Sheepshead
+Linguine with clams|linguine alle vongole|clam sauce
+Moules frites|mussels marinara
+Seafood pasta|frutti di mare|seafood linguine
+Shrimp Alfredo|seafood alfredo
+Crab Rangoon
+Dungeness crab
+Stone crab|stone crab claws
+Tuna casserole
+Teriyaki salmon
+Sole|dover sole|sole meunière
+Turbot
+Whiting
+Smelt|fried smelt
+Geoduck
+Razor clams
+Cockles
+Periwinkles
+Barnacles|percebes
+Rock shrimp
+Royal red shrimp|royal reds
+Tiger prawns|tiger shrimp
+Bay scallops|sea scallops
+Bacon-wrapped scallops|scallops wrapped in bacon
+Shrimp skewers
+Shrimp Tempura|tempura
+Shrimp Toast
+Crab Louie|crab louis
+Lobster salad
+Lobster ravioli
+Lobster bake|clam bake
+Lobster Grilled Cheese
+Seafood tower|plateau de fruits de mer|shellfish tower
+Seafood platter|fisherman's platter|captain's platter
+Seafood chowder|fish chowder|corn and crab chowder
+Manhattan clam chowder
+Salt cod|bacalao|bacalhau|baccala
+Brandade
+Fish cakes|codfish cakes|cod cakes
+Fish pie
+Kedgeree
+Kippers
+Smoked Trout
+Smoked whitefish|whitefish salad
+Gefilte fish
+Gravlax
+Lutefisk
+Fish balls
+Fish head curry
+Baby Octopus
+Squid ink pasta|squid ink
+Stuffed squid
+Salt and pepper squid
+Grilled sardines
+Fried anchovies|boquerones
+Whitebait
+Bottarga
+Tobiko|masago|ikura|salmon roe
+Crudo|hamachi crudo
+Carpaccio|tuna carpaccio|octopus carpaccio
+Aguachile
+Tiradito
+Coctel de camarones|mexican shrimp cocktail|campechana
+Camarones a la diabla|shrimp diablo|fra diavolo
+Shrimp fajitas
+Shrimp Tacos
+Pescado zarandeado|whole grilled fish|whole fish
+Fried whole snapper|huachinango
+Escovitch fish
+Saltfish|ackee and saltfish
+Curry Shrimp|shrimp curry
+Fish curry
+Moqueca
+Chupe de camarones
+Cazuela De Mariscos|mariscada
+Arroz con mariscos|seafood rice
+Fideuà|fideua
+Zuppa di pesce
+Fritto misto
+Stoccafisso
+Honey Walnut Shrimp
+Salt and pepper shrimp
+Steamed fish with ginger|steamed whole fish
+Sweet and sour fish
+Sea Cucumber
+Lobster Cantonese
+Chili crab|singapore chili crab
+Black pepper crab
+Garlic Crab
+Crab Fried Rice
+Tom yum goong|tom yum
+Goong Ob Woonsen
+Fish amok
+Cha ca|chả cá
+Grilled eel|unadon
+Miso black cod|black cod|sablefish
+Hamachi kama|yellowtail collar|hamachi
+Chirashi
+Tako|takoyaki
+Ebi|ebi fry
+Kaisendon
+Oyster omelette|oyster pancake
+Haemul pajeon|seafood pancake
+Sannakji
+Ganjang gejang|marinated crab
+Jjamppong
+Seafood Udon
+Fish and grits
+Crawfish pie
+Catfish nuggets
+Fish Burger|salmon burger|tuna burger
+Crab melt
+Shrimp burger
+Oyster Shooter|oyster shooters
+Angels on horseback
+Smoked Fish Dip|fish dip|smoked salmon dip
+Clam Dip
+Seafood Nachos
+Crab-stuffed mushrooms|stuffed mushrooms
+Stuffed flounder|stuffed shrimp|stuffed lobster|baked stuffed shrimp
+Stuffed clams|stuffies|baked clams
+Clam cakes
+Scrod|schrod|baked scrod
+Fish en papillote|en papillote
+Beer-battered fish|beer battered cod
+Almondine|trout almondine|sole almondine
+Salmon Piccata
+Salmon en croute|coulibiac
+Poached salmon
+Fish Boil|door county fish boil
+Friday fish fry
+Shore lunch
+Lake trout
+Steelhead
+Sturgeon
+Carp
+Buffalo fish|buffalo
+Crappie
+Bluegill|bream|panfish
+Mullet|smoked mullet
+Amberjack
+Opah
+Opakapaka
+Monchong
+Triggerfish
+Hogfish
+Lingcod
+Sand Dabs|petrale sole
+Sea bream|dorade|orata
+John Dory
+Kingfish|king mackerel
+Spanish mackerel
+Vermilion Snapper
+Black sea bass
+Tautog
+Porgy
+Fluke
+Drum
+Speckled trout
+Tripletail
+Surimi
+Canned tuna|tuna fish
+Canned salmon
+Tinned fish|conservas
+Kippered snacks
+Smoked oysters
+Shrimp chips|prawn crackers
+Dried squid|dried cuttlefish
+Salmon Jerky|salmon candy
+Seaweed|seaweed salad|nori
+Sea Beans|samphire
 """, ['Name a kind of seafood or a seafood dish on a menu'], FOOD)
 simple('statenick', """
 The Sunshine State (FL)|sunshine state

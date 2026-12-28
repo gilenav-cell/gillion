@@ -617,7 +617,7 @@ Karaage|japanese fried chicken
 Japanese beer|sapporo|asahi|kirin
 Plum wine
 Mackerel|saba
-Red snapper|tai
+Red snapper|tai|snapper
 Okonomiyaki
 Futomaki
 Inari|inari sushi
@@ -637,11 +637,11 @@ Unadon|unagi don
 Omurice
 Korokke|croquette
 Chawanmushi
-Oshinko
-Natto
-Negihama
+Oshinko|oshinko roll|pickled radish roll
+Natto|natto roll
+Negihama|yellowtail scallion roll
 Gunkan
-Anago
+Anago|sea eel
 Kanpachi|amberjack
 Escolar
 Surf clam|hokkigai
@@ -653,6 +653,110 @@ Oden
 Zaru soba
 Tsukemen
 Kaiseki
+Flying fish roe
+Smelt roe
+Halibut|hirame
+Uramaki|inside-out roll
+Hosomaki
+Oshizushi|pressed sushi
+New York roll
+Lion King roll
+Red dragon roll
+Black dragon roll
+Green dragon roll
+Spicy yellowtail roll|spicy yellowtail
+Spicy crab roll|spicy crab|spicy kani
+Spicy scallop roll
+Negitoro
+Salmon avocado roll|salmon avocado
+Tuna avocado roll
+Eel avocado roll|eel avocado
+Eel cucumber roll
+Asparagus roll
+Kanpyo roll|kanpyo
+Ume shiso roll|umeboshi
+Peanut avocado roll
+AAC roll|avocado asparagus cucumber
+Sushi Burrito
+Sushi pizza
+Sushi boat|love boat|sushi platter
+Sushi combo|sushi deluxe|sushi and sashimi combo
+Hamachi kama|yellowtail collar
+Miso Black Cod|black cod
+Kushiyaki|kushikatsu|skewers
+Negimaki|beef negimaki
+Hamburg Steak|hambagu
+Yaki udon
+Shio ramen
+Tantanmen
+Chashu|chashu pork
+Ajitama|ramen egg
+Chahan|japanese fried rice
+Brown Rice
+Ochazuke
+Hijiki
+Goma-ae|gomae|spinach gomae
+Ohitashi
+Tsukemono|japanese pickles|pickles
+Nasu dengaku|miso eggplant
+Japanese Sweet Potato|yaki imo
+Tonjiru|pork miso soup
+Motsunabe
+Teishoku|set meal
+Unaju
+Tendon|tempura bowl|ten don
+Kaisen don|kaisendon
+Tekkadon
+Ikura don
+Salmon don|sake don
+Uni don
+Tempura sauce|tentsuyu
+Shichimi|togarashi
+Hot sake|warm sake
+Nigori|unfiltered sake
+Calpico|calpis
+Genmaicha
+Hojicha
+Mugicha|barley tea
+Red bean ice cream
+Daifuku
+Dango
+Anmitsu
+Japanese Cheesecake
+Fried Banana|banana tempura
+Conveyor belt sushi|kaiten|kaitenzushi
+Ankimo|monkfish liver
+Shirako
+Fugu|blowfish|pufferfish
+Engawa
+Shima aji|striped jack
+Aji|horse mackerel
+Kohada|gizzard shad
+Iwashi|sardine
+Sanma
+Katsuo|bonito|skipjack
+Buri
+Madai
+Kinmedai|golden eye snapper
+Suzuki|sea bass
+Karei|flounder
+Hotaru ika|firefly squid
+Mirugai|geoduck|giant clam
+Akagai|ark shell|red clam
+Awabi|abalone
+Kaki|oysters|oyster
+Kazunoko|herring roe
+Mentaiko|tarako|cod roe
+Shirasu|whitebait
+King Crab
+Lobster Tempura Roll|lobster roll
+Soft-shell crab|soft shell crab
+Baked Scallop Roll|baked roll
+Naruto roll|cucumber wrap
+Sashimi Salad
+Tuna Pizza
+Crispy rice|spicy tuna crispy rice
+Rock shrimp tempura|rock shrimp
 """, ['Name something on the menu at a sushi or Japanese restaurant'], FOOD)
 simple('cookout', """
 Hamburger|burger|burgers|cheeseburger|hamburgers
