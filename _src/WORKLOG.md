@@ -1215,3 +1215,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 221 - deepen_92: dinnerside 93->~114, gum 102->~137, cookout 110->~148, lunchbox 137->~178.
 - NEXT: holidaytreat, drinkbrand, italian, appetizer; then d_ Daily lists, Daily days 29-32 Rare, final report.
+
+## Build 222 - deepen_93: italian 167->~228, appetizer 169->~200, holidaytreat 138->~202, drinkbrand 142->~193.
+- Main Rare deepening of people/food/brand/place lists is done to here. NEXT: the d_ Daily lists (days 3-28) in extra_topics84.py, then Daily days 29-32 Rare, then final report.
