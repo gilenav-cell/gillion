@@ -4,13 +4,13 @@ def _rows(pairs):
     return '\n' + '\n'.join(f'{n};{v}' for n, v in pairs) + '\n'
 
 _PRC = [('A Forever stamp|forever stamp|stamp|postage stamp', 0.78), ('A can of AriZona iced tea|arizona iced tea|arizona tea', 0.99), ('Anything at Dollar Tree|dollar tree|dollar store item', 1.25), ('The Costco hot dog combo|costco hot dog|hot dog', 1.5),
-        ('A Powerball ticket|powerball ticket|powerball|lottery ticket', 2), ('A New York subway ride|subway ride|nyc subway ride|subway fare', 2.9), ('A gallon of gas|gallon of gas|gas', 3.1), ('A Costco rotisserie chicken|costco rotisserie chicken|rotisserie chicken|costco chicken', 4.99),
+        ('A Powerball ticket|powerball ticket|powerball|lottery ticket', 2), ('A New York subway ride|subway ride|nyc subway ride|subway fare', 3), ('A gallon of gas|gallon of gas|gas', 3.1), ('A Costco rotisserie chicken|costco rotisserie chicken|rotisserie chicken|costco chicken', 4.99),
         ('A Starbucks latte|starbucks latte|latte|starbucks coffee|coffee', 5.5), ('A Big Mac|big mac', 5.8), ('A box of Girl Scout cookies|girl scout cookies', 6), ('A Chipotle burrito|chipotle burrito|burrito|chipotle', 10),
-        ('A movie ticket|movie ticket', 11.5), ('A month of Spotify Premium|spotify|spotify premium', 12), ('A month of Netflix (standard)|netflix|netflix subscription', 18), ('A month of ChatGPT Plus|chatgpt plus|chatgpt', 20),
+        ('A movie ticket|movie ticket', 11.5), ('A month of Spotify Premium|spotify|spotify premium', 13), ('A month of Netflix (standard)|netflix|netflix subscription', 18), ('A month of ChatGPT Plus|chatgpt plus|chatgpt', 20),
         ('A Stanley tumbler|stanley cup|stanley tumbler|stanley', 45), ('Classic Crocs|crocs', 50), ('A Costco membership (one year)|costco membership', 65), ('TSA PreCheck (five years)|tsa precheck|precheck', 78),
         ('A month of YouTube TV|youtube tv', 83), ('Nike Air Force 1s|air force 1|air force ones|air force 1s', 115), ('Apple AirPods|airpods', 129), ('A US passport|passport', 130), ('Amazon Prime (one year)|amazon prime|prime', 139),
         ('A one-day Disney World ticket|disney world ticket|disney ticket|disney world', 150), ('Air Jordan 1s|air jordan 1|jordans|air jordans|jordan 1s', 180), ('A Nintendo Switch 2|switch 2|nintendo switch 2|nintendo switch|switch', 450),
-        ('A PlayStation 5|ps5|playstation 5|playstation', 550), ('A new iPhone|iphone|iphone 17', 800), ('A MacBook Air|macbook air|macbook', 1000), ('A Peloton bike|peloton', 1445), ('An Apple Vision Pro|apple vision pro|vision pro', 3500),
+        ('A PlayStation 5|ps5|playstation 5|playstation', 550), ('A new iPhone|iphone|iphone 17', 800), ('A MacBook Air|macbook air|macbook', 1000), ('A Peloton bike|peloton', 1695), ('An Apple Vision Pro|apple vision pro|vision pro', 3500),
         ('A Rolex Submariner|rolex submariner|rolex', 10000), ('A Hermes Birkin bag|birkin bag|birkin', 12000), ('A Toyota Camry|toyota camry|camry', 29000), ('A Ford F-150|ford f-150|f150|f-150', 39000),
         ('A Tesla Model 3|tesla model 3|model 3|tesla', 42000), ('A year of Harvard tuition|harvard tuition|harvard', 59000), ('A Tesla Cybertruck|cybertruck', 80000), ('The typical US house|house|a house|home|median home', 420000),
         ('A 30-second Super Bowl ad|super bowl ad|super bowl commercial', 8000000)]

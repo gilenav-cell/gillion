@@ -905,3 +905,11 @@ Checked: interstates, coastmiles, pgawins, snlhosts, acceptrate, sugargrams, ins
 - Clean: coastmiles (CRS figures), pgawins (through 2025), interstates otherwise. Left as "about": acceptrate, sugargrams, instafollow, headcount
   (moving numbers; not individually web-checked beyond Intel). Jack Black's SNL count is disputed (inducted on his 4th hosting) - left out.
 - STILL TO FACT-CHECK: shipyear, grandprize, shelfprice, bookcopies, albumsales, hostyears, roomcount, memeyear, dancecraze, babyname.
+
+## Build 132 (27 Dec night) - fact-check batch 2 (last from-memory lists)
+Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, memeyear, dancecraze, babyname, shelfprice.
+- Fixed in shelfprice: Spotify Premium $12 -> $13 (raised Jan 2026), Peloton bike $1,445 -> $1,695 (list), NYC subway $2.90 -> $3.00.
+- Drag Race already accepted both $100k and $200k. Everything else matched.
+- UNRESOLVED: bookcopies "Fifty Shades of Grey = about 15 million" - only trilogy figures (150M) are published; no single-book number found.
+- Gil 7:22pm 27 Dec: DAILY RARE -> "Option 1": narrowed versions of deep lists (new question text, e.g. rock band from the 1970s),
+  "make sure the database is deep enough for the variations". Bar set: 80+ accepted answers per narrowed question.
