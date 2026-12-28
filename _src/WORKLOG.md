@@ -935,3 +935,11 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Authoring helper that worked: items separated by ";" in a python heredoc, lines ending " is wrong" stripped before writing.
 - Subjects used by d_ lists now also: baseball pitchers, 90s songs, superhero actors, non-chocolate candy, J names.
 - NEXT: day 6 (1 Jan) onward; 135 questions left.
+
+## Build 136 (27 Dec night) - Daily Rare option 1, day 6 (1 Jan)
+- d_2000smovies 226, d_nbaguards 166, d_guitarists 164, d_realitycomp 133, d_breakfast 128. Day 6 'r' row set.
+- TOOLS: day_template.py (copy, replace the five add(...) blocks, run `python3 copy.py DAY`): asserts the question text and ds are new,
+  drops "is wrong" rows and duplicates, appends to extra_topics84.py, sets the day's 'r' row, bumps BUILD. Then build and
+  `node daycheck.js DAY "ds:typed, typed" ...` (prints ds per prompt - must all say ok - probes answers, lists changed daily rows).
+- Subjects used now also: 2000s movies, NBA guards, guitarists, reality competition shows, breakfast.
+- NEXT: day 7 (2 Jan) onward; 130 questions left.
