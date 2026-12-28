@@ -2283,6 +2283,161 @@ Rosanna Pansino
 Sam the Cooking Guy|sam zien
 Kent Rollins
 Action Bronson
+Hugh Acheson|acheson
+Daphne Oz
+Ludo Lefebvre|ludo
+Eddie Huang|huang
+Casey Webb
+G. Garvin|g garvin
+Jernard Wells
+Gregory Gourdet|gourdet
+Nyesha Arrington|arrington
+Melissa King
+Shirley Chung
+Spike Mendelsohn|mendelsohn
+Dale Talde|talde
+Harold Dieterle
+Hung Huynh
+Paul Qui
+Mei Lin
+Joe Flamm|flamm
+Kelsey Barnard Clark
+Buddha Lo|buddha
+Danny Garcia
+Tristen Epps|epps
+Dione Lucas
+Joyce Chen
+Madhur Jaffrey|jaffrey
+Marcella Hazan|hazan
+Nathalie Dupree|dupree
+Mary Ann Esposito|esposito
+Pati Jinich|jinich
+Marcela Valladolid|valladolid
+Ingrid Hoffmann
+Daisy Martinez
+Julia Collin Davison
+Mashama Bailey|bailey
+Antoni Porowski|antoni
+Selena Gomez
+Stanley Tucci|tucci
+Jon Favreau|favreau
+Phil Rosenthal|rosenthal
+Delia Smith|delia
+Keith Floyd|floyd
+Raymond Blanc|blanc
+Michel Roux Jr.|michel roux
+Monica Galetti|galetti
+Gregg Wallace|wallace
+John Torode|torode
+James Martin
+Gino D'Acampo|gino dacampo
+Fred Sirieix|sirieix
+Tom Kerridge|kerridge
+Hugh Fearnley-Whittingstall|hugh fearnley whittingstall
+Nigel Slater|slater
+Yotam Ottolenghi|ottolenghi
+Ken Hom|hom
+Antony Worrall Thompson|worrall thompson
+Gary Rhodes|rhodes
+Jean-Christophe Novelli|novelli
+The Hairy Bikers|hairy bikers|si king|dave myers
+Two Fat Ladies|clarissa dickson wright|jennifer paterson
+Fanny Cradock|cradock
+Lorraine Pascale|pascale
+Rachel Khoo|khoo
+Rachel Allen
+Darina Allen
+Donal Skehan|skehan
+Clodagh McKenna
+Matt Tebbutt|tebbutt
+Andi Oliver
+Angela Hartnett|hartnett
+Clare Smyth|smyth
+Tom Aikens
+Matt Preston
+George Calombaris|calombaris
+Gary Mehigan|mehigan
+Poh Ling Yeow|poh
+Adam Liaw|liaw
+Maggie Beer|beer
+Manu Feildel|manu
+Pete Evans
+Colin Fassnidge|fassnidge
+Kylie Kwong|kwong
+Luke Nguyen|nguyen
+Neil Perry
+Donna Hay|hay
+Bill Granger|granger
+Peter Kuruvita
+Michael Smith
+Lynn Crawford|crawford
+Susur Lee
+Mark McEwan|mcewan
+Chuck Hughes
+Ricardo Larrivee|ricardo
+Vikram Vij|vij
+Anna Olson|olson
+Massimo Capra|capra
+David Rocco|rocco
+Roger Mooking|mooking
+Bob Blumer|blumer
+Christine Cushing|cushing
+Laura Calder|calder
+Claudio Aprile
+Alvin Leung|demon chef
+Michael Bonacini|bonacini
+Eden Grinshpan
+Mijune Pak
+Paul Bocuse|bocuse
+Jean-Georges Vongerichten|jean-georges|jean georges
+Ferran Adria|adrià|adria
+Dominique Crenn|crenn
+Jiro Ono|jiro
+Francis Mallmann|mallmann
+Alex Atala|atala
+Gaggan Anand|gaggan
+Virgilio Martinez
+Enrique Olvera|olvera
+Niki Nakayama|nakayama
+Magnus Nilsson
+Dan Barber|barber
+Ivan Orkin|ivan ramen
+Jeong Kwan
+Asma Khan
+Vikas Khanna|khanna
+Sanjeev Kapoor|kapoor
+Ranveer Brar|brar
+Kunal Kapur
+Tarla Dalal|dalal
+Chef Wan
+Baek Jong-won|paik jong won
+Anh Sung-jae|ahn sung jae
+Hiroyuki Sakai|sakai
+Chen Kenichi|kenichi
+Rokusaburo Michiba|michiba
+Chairman Kaga|kaga
+CZN Burak|burak
+Chris Morocco|morocco
+Rick Martinez
+Priya Krishna
+Andy Baraghani|baraghani
+Adam Ragusea|ragusea
+Ethan Chlebowski
+Chef John|food wishes
+Laura Vitale|laura in the kitchen
+Emmymade|emmy made
+Maangchi
+Marion Grasby|marion's kitchen
+Emily Mariko
+Tabitha Brown
+Nara Smith
+Owen Han
+Cooking with Lynja|lynja
+QCP
+Remy|remy from ratatouille
+Chef Gusteau|gusteau
+Carmy Berzatto|carmy|carmen berzatto
+Sydney Adamu
 """, ['Name a celebrity chef or TV cook'], FOOD)
 simple('scientist', """
 Albert Einstein|einstein
@@ -3462,11 +3617,6 @@ Renata Zarazua|zarazúa|zarazua
 Teliana Pereira
 Luisa Stefani|stefani
 Laura Pigossi|pigossi
-Richie Tenenbaum
-Tashi Duncan
-Patrick Zweig
-Peter Colt
-Lizzie Bradbury
 """, ['Name a famous tennis player'], SP)
 simple('fighter', """
 Muhammad Ali|ali|cassius clay
