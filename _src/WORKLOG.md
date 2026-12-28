@@ -1071,3 +1071,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 174 - deepen_47/48: reality 167->~540, netflix 171->~464.
 - NEXT: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit; then food/brands/things under 150, Closest, d_ lists, Daily days 29-32.
+
+## Build 175 - deepen_49/50: nick 109->~190, cndisney 118->~288, toddlertv 115->~294, adultcartoon 102->~317.
+- NEXT: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, gameshow, broadway, podcast, karaoke, xmassong, disneysong, onehit; then food/brands/things under 150, Closest, d_ lists, Daily days 29-32.
