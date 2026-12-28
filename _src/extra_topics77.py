@@ -642,6 +642,31 @@ Dark Crimes
 Simon Birch
 Peggy Sue Got Married
 Doing Time on Maple Drive
+The Lego Movie 2: The Second Part|lego movie 2
+Drowning Mona
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me
+The Wendell Baker Story
+Tim and Eric's Billion Dollar Movie
+The Internship|internship
+Despicable Me 4
+Zeroville
+Between Two Ferns: The Movie|between two ferns
+A Deadly Adoption|deadly adoption
+The Suburbans|suburbans
+Boat Trip
+The Goods: Live Hard, Sell Hard|the goods
+Men Seeking Women
+The Thin Pink Line|thin pink line
+The Bad Batch|bad batch
+Jim & Andy: The Great Beyond|jim and andy
+Finders Keepers
+The Dead Pool|dead pool
+Pink Cadillac
+High Strung
+Copper Mountain
+Rubberface|introducing... janet
+All in Good Taste
+Under the Sea 3D|under the sea
 """, """
 Happy Gilmore
 Billy Madison

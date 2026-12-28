@@ -2267,6 +2267,20 @@ Ithaca
 Every Time We Say Goodbye
 He Knows You're Alone|he knows youre alone
 Mazes and Monsters
+Radio Flyer
+The Phoenician Scheme|phoenician scheme
+The Simpsons Movie|simpsons movie
+Cars
+Elvis Has Left the Building
+Borat Subsequent Moviefilm|borat 2
+The David S. Pumpkins Halloween Special|david s pumpkins
+Toy Story of Terror!|toy story of terror
+Toy Story That Time Forgot
+Magnificent Desolation: Walking on the Moon 3D|magnificent desolation
+Freaky Tales
+The Celluloid Closet|celluloid closet
+Return with Honor
+Shooting War
 """, ['Name a movie starring Tom Hanks (voice roles count)'], TV_)
 simple('schoolsupply', """
 Pencil|pencils

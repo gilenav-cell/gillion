@@ -79,6 +79,26 @@ Celebrity
 Critters 3
 Wolfs
 Deadpool 2
+Don's Plum|dons plum
+Poison Ivy
+The 11th Hour|11th hour
+Before the Flood
+Too Young to Die?|too young to die
+Cutting Class
+The Dark Side of the Sun|dark side of the sun
+Across the Tracks
+The Favor|favor
+Full Frontal
+Confessions of a Dangerous Mind
+Being John Malkovich
+Voyage of Time
+The Audition|audition
+The Adventures of Cliff Booth|adventures of cliff booth
+Less Than Zero
+No Way Out
+No Man's Land|no mans land
+Hunk
+The Foot Shooting Party|foot shooting party
 """, """
 Top Gun
 Forrest Gump

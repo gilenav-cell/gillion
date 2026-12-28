@@ -1963,6 +1963,365 @@ Molly Shannon
 Fred Armisen|armisen
 Harvey Korman|korman
 Michael Richards
+Joe List
+Michelle Wolf
+Sommore
+Loni Love
+Totie Fields
+Minnie Pearl
+Jen Kirkman
+Chelsea Peretti|peretti
+Zarna Garg|garg
+Nimesh Patel
+Ahmed Ahmed
+Patrice O'Neal|patrice oneal
+Gracie Allen
+Shelley Berman|berman
+Nipsey Russell
+Slappy White
+Pigmeat Markham
+Rudy Ray Moore|dolemite
+Shawn Wayans
+Earthquake
+Dulce Sloan|sloan
+DeRay Davis|deray
+Affion Crockett
+Gary Owen
+J.B. Smoove|jb smoove|smoove
+Godfrey
+Donnell Rawlings|rawlings
+Charlie Murphy
+Lavell Crawford|crawford
+Bruce Bruce
+Rickey Smiley|smiley
+Tony Rock
+John Witherspoon|witherspoon
+Faizon Love
+Guy Torry
+Joe Torry
+Franklyn Ajaye
+Jimmie Walker
+Garrett Morris
+Marsha Warfield|warfield
+Kim Wayans
+Adele Givens|givens
+Thea Vidale
+Terry Fator|fator
+Rodney Carrington|carrington
+Ralphie May
+Pete Holmes
+Anthony Jeselnik|jeselnik
+Duncan Trussell|trussell
+Big Jay Oakerson|oakerson
+Luis J. Gomez
+Bobby Kelly|robert kelly
+Nick Di Paolo|dipaolo
+Artie Lange|lange
+Kevin Nealon|nealon
+Tim Meadows|meadows
+Cheri Oteri|oteri
+Ana Gasteyer|gasteyer
+Rachel Dratch|dratch
+Ego Nwodim
+Heidi Gardner
+Cecily Strong
+Aidy Bryant
+Kyle Mooney
+Beck Bennett
+Jim Belushi
+Christopher Guest
+Harry Shearer|shearer
+Michael McKean
+Rick Moranis|moranis
+Andrea Martin
+Dave Thomas
+Joe Flaherty
+Harold Ramis|ramis
+Carl Reiner|reiner
+Rob Reiner
+Albert Brooks
+Brett Butler
+Jeff Garlin|garlin
+Susie Essman|essman
+Richard Belzer|belzer
+Judy Gold
+Samantha Bee
+Jordan Klepper|klepper
+Desus Nice|desus
+The Kid Mero|mero
+Brian Posehn|posehn
+David Cross|cross
+Bob Odenkirk|odenkirk
+Nick Kroll|kroll
+Eric Wareheim|wareheim
+Sam Richardson
+Reggie Watts|watts
+Kyle Dunnigan
+Rory Scovel|scovel
+Ron Funches|funches
+Chris Gethard|gethard
+Chris Fleming
+Lee Mack|mack
+Sean Lock|lock
+John Bishop
+Jack Dee
+Lee Evans
+Harry Hill
+Bill Bailey|bailey
+Tommy Tiernan|tiernan
+Ed Byrne|byrne
+Stewart Lee
+Richard Ayoade|ayoade
+Noel Fielding|fielding
+Bob Mortimer|mortimer
+Vic Reeves|reeves
+Rob Beckett|beckett
+Joe Lycett|lycett
+Katherine Ryan
+Sara Pascoe|pascoe
+Jo Brand
+Victoria Wood
+French and Saunders|dawn french|jennifer saunders
+Miranda Hart
+Terry Jones
+Graham Chapman|chapman
+Peter Cook
+Dudley Moore
+Spike Milligan|milligan
+Peter Sellers|sellers
+Tommy Cooper|cooper
+Eric Morecambe|morecambe and wise|morecambe
+Ernie Wise
+Benny Hill
+Les Dawson|dawson
+Frankie Howerd|howerd
+Ken Dodd|dodd
+Bob Monkhouse|monkhouse
+Jasper Carrott|carrott
+Lenny Henry|henry
+Ben Elton|elton
+Rik Mayall|mayall
+Ade Edmondson|adrian edmondson
+Alexei Sayle|sayle
+Paul Merton|merton
+Alan Davies
+Sandi Toksvig|toksvig
+Hugh Laurie|laurie
+Steve Coogan|coogan
+Rob Brydon|brydon
+Simon Pegg|pegg
+Nick Frost|frost
+Matt Lucas|lucas
+David Walliams|walliams
+Catherine Tate|tate
+Greg Davies
+Alex Horne|horne
+Mo Gilligan|gilligan
+Munya Chawawa|chawawa
+Nish Kumar|kumar
+Phil Wang
+Fern Brady
+Daniel Sloss|sloss
+Tim Minchin|minchin
+Kitty Flanagan|flanagan
+Carl Barron|barron
+Wil Anderson
+Dave Hughes|hughesy
+Hamish Blake|blake
+Andy Lee
+Celeste Barber|barber
+Rebel Wilson
+Barry Humphries|dame edna|dame edna everage
+Paul Hogan|hogan
+Taika Waititi|waititi
+Rose Matafeo|matafeo
+Urzila Carlson|carlson
+Loyiso Gola
+Gad Elmaleh|elmaleh
+Jamel Debbouze|debbouze
+Florence Foresti|foresti
+Louis de Funès|louis de funes|de funes
+Coluche
+Roberto Benigni|benigni
+Cantinflas
+Eugenio Derbez|derbez
+Franco Escamilla|escamilla
+Pablo Francisco|francisco
+Al Madrigal|madrigal
+Joel McHale|mchale
+Donald Glover|glover
+Adam Carolla|carolla
+Adam Ray
+Hans Kim
+David Lucas
+Brian Simpson
+Ari Matti
+Casey Rocket
+Rick Glassman|glassman
+Brad Williams
+Chris Distefano|distefano|chrissy d
+Yannis Pappas|pappas
+Sal Vulcano|vulcano
+Joe Gatto|gatto
+Brian Quinn
+James Murray|murr
+Pete Correale
+Jim Florentine|florentine
+Don Jamieson
+Rich Vos|vos
+Bonnie McFarlane
+Robert Schimmel|schimmel
+Otto & George|otto and george
+Jimmy Pardo
+Todd Barry|barry
+Todd Glass
+Eddie Pepitone|pepitone
+Paul F. Tompkins|paul f tompkins|tompkins
+Scott Aukerman|aukerman
+Lauren Lapkus|lapkus
+Jason Mantzoukas|mantzoukas
+Paul Scheer|scheer
+June Diane Raphael
+Rob Huebel|huebel
+Thomas Middleditch|middleditch
+Ben Schwartz|schwartz
+Adam Pally|pally
+Adam Devine|devine
+Blake Anderson
+Anders Holm
+Kyle Gass
+Stephen Lynch|lynch
+Garfunkel and Oates|riki lindhome|kate micucci
+The Lonely Island|lonely island
+Martin and Lewis|dean martin and jerry lewis
+Burns and Allen
+The Smothers Brothers|smothers brothers|tom smothers|dick smothers
+Rowan & Martin|rowan and martin|dan rowan|dick martin
+Nichols and May|mike nichols|elaine may
+Stiller and Meara|jerry stiller|anne meara
+Bob and Ray
+Penn & Teller|penn and teller|penn jillette
+Art Carney|carney
+Phil Silvers|silvers
+Ernie Kovacs|kovacs
+Soupy Sales
+Pat Paulsen|paulsen
+Pee-wee Herman|pee wee herman|paul reubens
+Harold Lloyd
+W.C. Fields|wc fields|fields
+Mae West|west
+Will Rogers|rogers
+Fanny Brice|brice
+Jimmy Durante|durante
+Victor Borge|borge
+Professor Irwin Corey|irwin corey
+Foster Brooks
+Rich Little|little
+Frank Caliendo|caliendo
+Darrell Hammond|hammond
+Jay Pharoah|pharoah
+Kevin Pollak|pollak
+Fred Travalena
+Judy Tenuta|tenuta
+John Pinette|pinette
+Dave Coulier|coulier
+Tom Green
+Harland Williams
+Mike Macdonald
+Brent Butt|butt
+Ron James
+Rick Mercer|mercer
+Gerry Dee
+Jeremy Hotz|hotz
+Sugar Sammy
+Nurse Blake
+Henry Cho
+Killer Beaz
+James Gregory
+Jeanne Robertson|robertson
+Tim Hawkins|hawkins
+Chonda Pierce|pierce
+Mark Lowry|lowry
+John Crist|crist
+Trey Kennedy|kennedy
+Charlie Berens|berens
+Pete Lee
+Jessica Kirson|kirson
+Rachel Feinstein|feinstein
+Jared Freid|freid
+Modi
+Alex Edelman|edelman
+Gary Gulman|gulman
+Mike Vecchione|vecchione
+Vic DiBitetto|dibitetto
+Pat Cooper
+Dom Irrera|irrera
+Joe Piscopo|piscopo
+John Hodgman|hodgman
+Wyatt Cenac|cenac
+Larry Wilmore|wilmore
+Kristen Schaal|schaal
+Aasif Mandvi|mandvi
+Jessica Williams
+Desi Lydic|lydic
+Michael Kosta|kosta
+Jaboukie Young-White|jaboukie
+Ziwe
+Cat Cohen
+Caleb Hearon|hearon
+Brittany Broski|broski
+Benito Skinner|benny drama
+Trixie Mattel
+Bianca Del Rio|bianca del rio
+Randy Rainbow
+Leslie Jordan
+Mario Cantone|cantone
+Scott Thompson
+Matt Besser|besser
+Horatio Sanz|sanz
+Chris Parnell|parnell
+Chris Kattan|kattan
+Finesse Mitchell
+Jay Mohr|mohr
+Sandra Bernhard|bernhard
+Julia Sweeney|sweeney
+Victoria Jackson
+Nora Dunn|dunn
+Jan Hooks|hooks
+Al Franken|franken
+Laraine Newman|newman
+Jane Curtin|curtin
+Tim Kazurinsky|kazurinsky
+Mary Gross
+Julia Louis-dreyfus|julia louis dreyfus
+Robert Townsend|townsend
+Na'im Lynn
+Spank Horton
+Joey Wells
+Chico Bean
+DC Young Fly|dc young fly
+Clayton English
+KevOnStage|kev on stage|kevonstage
+Tony Baker
+Funny Marco
+Jess Hilarious|jess hilarious
+B. Simone|b simone
+Pretty Vee
+King Bach|kingbach
+Red Grant
+Tony Roberts
+Arnez J|arnez j
+Mark Curry|curry
+Shuckey Duckey|shucky ducky
+Ali Siddiq|siddiq
+Rodney Perry
+Nephew Tommy|thomas miles
+J. Anthony Brown|j anthony brown
+A.J. Johnson|aj johnson
+Reynaldo Rey
+LaWanda Page|page
+Godfrey Cambridge|cambridge
+George Kirby
 Conan O'Brien|conan
 Stephen Colbert
 John Candy

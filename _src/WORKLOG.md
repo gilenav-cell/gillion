@@ -1109,3 +1109,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 186 - favicon: earring removed (Gil's request), new sizes (favicon-96, icon-512), site.webmanifest, links use /...?i=2 to beat icon caches. All URLs checked 200 on playgillion.com.
 ## Build 187 - deepen_60: franchise 130->594, truestory 171->612.
 - NEXT: onehit (format 'Song (Act)|song|act'), comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 188 - deepen_61: onehit 172->480 (spec uses 'song ~ act' helper).
+- NEXT: comedian; regenerate size list and do Rare lists under 150 (food/brands/things/places); Closest lists; d_ Daily lists (days 3-28); Daily days 29-32 Rare.
