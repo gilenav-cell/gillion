@@ -68,7 +68,7 @@ Carrot cake|carrot
 Cheesecake
 Vanilla cake|vanilla|white cake|yellow cake
 Birthday cake|funfetti|confetti cake
-Pound cake
+Pound cake|pound
 Angel food cake|angel food
 Ice cream cake
 Strawberry shortcake|shortcake
@@ -81,7 +81,7 @@ Devil's food cake|devils food
 Bundt cake|bundt
 Pineapple upside-down cake|pineapple upside down|upside down cake|pineapple
 Tres leches|tres leches cake
-Sponge cake|victoria sponge
+Sponge cake|victoria sponge|sponge
 Coconut cake|coconut
 Marble cake|marble
 Lava cake|molten chocolate cake|molten lava cake|chocolate lava cake
@@ -94,7 +94,7 @@ Boston cream pie|boston cream
 King cake
 Rum cake
 Sheet cake|texas sheet cake|texas
-Flourless chocolate cake|flourless
+Flourless chocolate cake|flourless|flourless chocolate
 Italian cream cake|italian cream
 Hummingbird cake|hummingbird
 Layer cake
@@ -103,7 +103,7 @@ Funnel cake
 Pancake|pancakes|hotcake|hot cake|hotcakes
 Crab cake|crab cakes
 Rice cake
-Crumb cake|new york crumb cake
+Crumb cake|new york crumb cake|streuselkuchen|streusel
 Gingerbread|gingerbread cake
 Baked Alaska
 Dirt cake
@@ -131,7 +131,7 @@ Babka
 Christmas cake
 Lamington
 Stollen
-Fudgie the Whale
+Fudgie the Whale|carvel cake|cookie puss
 Cake pops|cake pop
 Swiss roll|jelly roll|roll cake
 Yule log|buche de noel
@@ -184,7 +184,7 @@ S'mores cake|smores cake
 Tuxedo cake
 Eclair cake
 Blackout cake|brooklyn blackout cake
-Chocolate mousse cake
+Chocolate mousse cake|mousse cake
 Chocolate truffle cake
 Chocolate torte
 Champagne cake
@@ -221,8 +221,8 @@ Baumkuchen
 Linzer torte
 Esterhazy torte
 Kladdkaka
-Kiev cake
-Napoleon cake
+Kiev cake|kyiv cake
+Napoleon cake|napoleon
 Cassata
 Torta caprese
 Pandoro
@@ -243,6 +243,108 @@ Robert E. Lee cake
 Lord Baltimore cake
 Scripture cake
 Election cake
+Yellow
+White
+Doberge
+Lardy cake
+Parkin
+Pavlova
+Sticky toffee pudding|sticky date pudding
+Gâteau Saint-Honoré|st. honoré|saint honore
+Croquembouche
+Far breton
+Clafoutis
+Kugelhopf|gugelhupf
+Donauwelle
+Frankfurter Kranz
+Käsekuchen|kasekuchen
+Colomba|colomba pasquale
+Zuppa inglese
+Pan di Spagna
+Torta della nonna
+Panforte
+Olive Oil Cake
+Polenta cake
+Ricotta cake|ricotta cheesecake
+Oreo Cheesecake
+Tarta de Santiago|santiago cake
+Roscón de reyes|rosca de reyes
+Chocoflan|impossible cake
+Bolo De Cenoura
+Torta negra|black cake|caribbean black cake|rum fruit cake
+Mochi cake|butter mochi
+Mont Blanc
+Nian gao|new year cake
+Kueh lapis|lapis legit|spekkoek|thousand layer cake
+Bibingka
+Sans rival|sansrival
+Brazo de Mercedes
+Yema cake
+Crema de fruta
+Mawa cake
+Sfouf
+Persian love cake
+Prague cake|praga
+Bird's milk cake|ptichye moloko
+Smetannik
+Kulich
+Sernik
+Makowiec
+Karpatka
+Kremówka|kremowka|napoleonka
+Kvæfjordkake|world's best cake
+Kransekake|kransekage
+Tosca cake|toscakaka
+Blotkake|bløtkake
+Boterkoek|dutch butter cake
+Ontbijtkoek
+Malva pudding|malva
+Lemon drizzle|lemon drizzle cake
+Coffee and walnut|coffee walnut
+Courgette Cake
+Date Nut Loaf
+Bara Brith
+Jaffa cake|jaffa cakes
+Fairy cake|fairy cakes
+Butterfly cake
+Rock cake|rock cakes
+Tiered Cake
+Drip cake
+Cakesicle
+Robert Redford Cake
+Ding Dong cake
+Ho Ho|ho hos
+Hostess cupcake
+Tastykake|krimpets|butterscotch krimpets
+Drake's|ring dings|devil dogs|yodels
+Suzy Q|suzy q's
+Sno Balls|sno ball
+Dq Cake|dairy queen cake
+Chantilly Cake|berry chantilly
+Italian rum cake
+Cannoli cake
+Torte
+Gâteau|gateau
+Entremet
+Truffle cake
+Midnight Cake
+Chocolate stout cake|guinness cake
+Whiskey Cake
+Amaretto Cake
+Limoncello cake
+Mandarin orange cake|pig pickin' cake
+Clementine cake
+Rhubarb cake
+Cranberry cake
+Burnt sugar cake
+Cinnamon Cake|snickerdoodle cake
+Honey Bun Cake
+Harvey Wallbanger Cake
+Watergate cake
+1-2-3-4 cake|1234 cake
+Hot milk cake
+Unicorn cake
+Graduation Cake
 """, ['Name a kind of cake'], FOOD)
 simple('africa', """
 Egypt

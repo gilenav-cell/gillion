@@ -423,10 +423,10 @@ Crepes|crepe
 Tart|fruit tart
 Souffle
 Strawberry shortcake|shortcake
-Jello
+Jello|jell-o|gelatin
 Popsicle
 Frozen yogurt|froyo
-Rice Krispie treats|rice krispie treat|rice crispy treats
+Rice Krispie treats|rice krispie treat|rice crispy treats|rice krispies treats
 Mochi
 Bread pudding
 Panna cotta
@@ -485,7 +485,7 @@ Dulce de leche
 Arroz con leche
 Sopapillas
 Knafeh|kunafa|kanafeh
-Malabi
+Malabi|muhallebi
 Turkish delight|lokum
 Affogato
 Spumoni
@@ -503,13 +503,232 @@ Lamington
 Bingsu
 Taiyaki
 Brigadeiro
-Loukoumades
+Loukoumades|lokma
 Semifreddo
 Zabaglione
 Grasshopper pie
 Shoofly pie
 Hummingbird cake
 Watergate salad
+Sherbet
+Parfait
+Fried ice cream
+Cherries jubilee
+Tartufo
+Sfogliatelle
+Biscotti
+Pizzelle
+Struffoli
+Panettone
+Granita
+Ice cream cone|drumstick
+Klondike bar|klondike
+Choco Taco
+Fudgsicle|fudge pop
+Creamsicle
+Push-Up|push pop
+Malt|malted
+Blizzard|dq blizzard
+McFlurry
+Frosty
+Concrete|frozen custard
+Soft serve
+Dole Whip
+Leche flan
+Turon
+Ube Halaya
+Mango pudding
+Mooncake
+Tangyuan
+Red Bean Soup
+Douhua|tofu pudding
+Hotteok
+Dango
+Daifuku
+Dorayaki
+Anmitsu
+Kakigori|kakigōri
+Castella
+Purin
+Jalebi
+Rasgulla
+Rasmalai|ras malai
+Kheer|payasam
+Halwa|gajar halwa|carrot halwa
+Barfi|burfi
+Ladoo|laddu
+Falooda
+Basbousa
+Ma'amoul|maamoul
+Umm Ali|om ali
+Qatayef|atayef
+Galaktoboureko
+Sholeh Zard
+Faloodeh
+Bastani
+Malva pudding
+Koeksister
+Melktert|milk tart
+Peppermint crisp tart
+Anzac biscuits
+Fairy bread
+Spotted dick
+Treacle tart
+Bakewell tart
+Jam roly-poly|roly poly
+Bread and butter pudding
+Christmas pudding|plum pudding|figgy pudding
+Syllabub
+Posset|lemon posset
+Fool|gooseberry fool
+Junket
+Blancmange
+Summer pudding
+Knickerbocker glory
+Arctic roll
+Victoria sponge
+Scones|scone
+Shortbread
+Cranachan
+Tablet
+Deep-fried Mars bar|deep fried mars bar
+Sachertorte
+Kaiserschmarrn
+Linzer torte
+Rote Grütze|rote grutze
+Stollen
+Lebkuchen
+Stroopwafel
+Poffertjes
+Vla
+Belgian waffle|waffle|waffles
+Speculoos
+Clafoutis
+Île flottante|floating island|ile flottante
+Opera cake
+Paris-Brest
+Pot De Crème|pot de creme
+Crème caramel|creme caramel
+Far Breton
+Canelé|canele
+Kouign-amann
+Natillas
+Crema catalana
+Tarta de Santiago
+Turrón|turron
+Polvorones
+Quindim
+Pudim|pudim de leite
+Chocotorta
+Suspiro limeño|suspiro de limeña
+Picarones
+Mazamorra morada
+Buñuelos|bunuelos
+Capirotada
+Paletas|paleta
+Raspado|raspados
+Mangonada|chamoyada
+Fresas con crema
+Gelatina|gelatina de mosaico|mosaic gelatin
+Cajeta
+Cocada|cocadas
+Pan dulce|conchas
+Rosca de reyes
+Bionico|biónico
+Tembleque
+Arroz con dulce
+Flan De Queso|cheese flan
+Pastelitos|pastelito
+Rum cake
+Black cake
+Gizzada
+Grater cake
+Sweet potato pudding
+Toto
+King cake
+Doberge Cake
+Snowball|sno-ball
+Twinkie|twinkies
+Ding Dong|ding dongs
+Ho Hos|ho ho
+Little Debbie|oatmeal creme pie|swiss rolls|zebra cakes|cosmic brownies
+Pop-Tarts|pop tart
+Oreos|oreo
+Girl Scout cookies|thin mints
+Kettle corn|caramel corn|popcorn
+Saltwater taffy|taffy
+Jell-O salad|jello salad
+Strawberry pretzel salad
+Poke cake
+Texas sheet cake
+Puppy chow|muddy buddies
+No-bake cookies|no bake cookies
+Seven-layer bars|magic bars|seven layer bars
+Scotcheroos
+Haystacks
+Divinity
+Bark|peppermint bark
+Sugar cookies|sugar cookie
+Chocolate chip cookies|chocolate chip cookie
+Snickerdoodles|snickerdoodle
+Cookie cake|pizookie
+Dessert pizza|fruit pizza
+Chocolate fondue|fondue
+Chocolate fountain
+Chocolate-dipped pretzels|chocolate covered pretzels
+Yogurt
+Applesauce
+Baked apple|baked apples
+Poached pear|poached pears
+Peach Melba
+Pear Belle Hélène|poire belle helene
+Grilled Pineapple
+Strawberries and cream
+Whipped Cream
+Turnover|apple turnover
+Hand pie|fried pie
+Dessert Empanada
+Xango|cheesecake chimichanga
+Churro Cheesecake
+Sopapilla cheesecake
+New York Cheesecake
+Birthday cake
+Wedding cake
+German chocolate cake
+Coconut cake
+Chocolate cream pie|chocolate pie
+Strawberry rhubarb pie|rhubarb pie
+Peanut butter pie
+Derby pie
+Sugar cream pie
+Buttermilk pie
+After-dinner Mint|after dinner mints|mints
+Fortune cookie|fortune cookies
+Orange Slices|oranges
+Sesame Balls|sesame ball
+Che|chè
+Pandan Waffle
+Cendol|chendol
+Ais kacang|ice kacang
+Kuih|kueh
+Pisang goreng|fried banana|banana fritter
+Martabak Manis|terang bulan
+Klepon|onde-onde
+Bubur cha cha
+Tub tim krob|red rubies
+Coconut Ice Cream
+Luk chup
+Sangkaya|thai custard
+Black sesame soup
+Almond jelly|almond tofu
+Grass jelly
+Pineapple Cake|pineapple tart|pineapple tarts
+Egg Waffle|bubble waffle|eggette
+Mango pomelo sago|mango sago
+Steamed milk pudding|double skin milk
+Ginger milk curd
+Put chai ko
+Malay Sponge Cake|ma lai go
 """, ['Name a dessert'], FOOD)
 simple('breakfast', """
 Eggs|egg|scrambled eggs

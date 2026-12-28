@@ -116,8 +116,8 @@ French silk pie|french silk
 Raspberry pie|raspberry
 Mixed berry pie|mixed berry|berry
 Custard pie|custard
-Mud pie|mississippi mud pie
-Oreo pie|cookies and cream
+Mud pie|mississippi mud pie|mississippi mud
+Oreo pie|cookies and cream|oreo
 Dutch apple pie|apple crumb|dutch apple
 Chess pie|chess
 Buttermilk pie|buttermilk|butter
@@ -159,8 +159,8 @@ Quiche
 Shoofly pie|shoo fly pie
 Derby pie
 Grasshopper pie
-Caramel apple pie|caramel apple
-Steak and kidney pie|steak pie
+Caramel apple pie|caramel apple|caramel
+Steak and kidney pie|steak pie|steak and kidney
 Pork pie
 Banoffee pie|banoffee
 Frito pie
@@ -170,10 +170,10 @@ Fried pie|hand pie
 Eskimo pie
 S'mores pie|smores pie
 Turtle pie
-Sugar cream pie|hoosier pie
+Sugar cream pie|hoosier pie|sugar cream
 Pear pie|pear
 Apricot pie|apricot
-Raisin pie|raisin
+Raisin pie|raisin|funeral pie
 Fish pie
 Tamale pie
 Bean pie
@@ -221,7 +221,7 @@ Ricotta pie|easter pie|pizza rustica|pizzagaina
 Natchitoches meat pie
 Tourtiere
 Burek|borek
-Pastilla|bastilla
+Pastilla|bastilla|bisteeya|b'stilla
 Tiropita
 Karelian pie
 Coulibiac|kulebyaka
@@ -242,6 +242,75 @@ Sawdust pie
 Transparent pie
 Bob Andy pie
 Stargazy pie
+Shoofly|shoo-fly|shoo fly
+Grasshopper
+Turtle
+Osgood Pie
+Sour cream raisin
+Butterscotch
+Plum
+Grape|concord grape
+Gooseberry
+Huckleberry
+Marionberry
+Boysenberry
+Olallieberry
+Saskatoon|saskatoon berry
+Mulberry
+Persimmon
+Green Tomato
+Mock apple|ritz mock apple
+Pineapple
+Mango
+Coconut custard
+Buko|buko pie
+Chocolate Chess
+Chocolate pecan
+Bourbon pecan
+Maple|maple cream|maple syrup pie|sugar pie|tarte au sucre
+Butter tart
+Treacle Tart|treacle
+Bakewell tart|bakewell
+Custard tart
+Lemon Tart|tarte au citron
+Tarte Tatin|tarte tatin
+Fruit tart
+Galette
+Crostata
+Linzer torte|linzertorte
+Pastiera
+Turnover|apple turnover
+Empanada|empanadas
+Steak and ale
+Chicken and mushroom|chicken and leek
+Bridie|forfar bridie
+Rappie Pie
+Flamiche
+Pirog|pirozhki
+Jamaican patty|beef patty
+Aussie meat pie|four'n twenty
+Pie floater
+Mince and cheese
+Curry pie
+Turkey pot pie
+Beef pot pie
+Pigeon pie|squab pie
+Dirt Pie
+Chiffon|lemon chiffon|pumpkin chiffon
+Black bottom
+Marlborough Pie
+Schnitz pie|schnitz
+Crack Pie|milk bar pie
+Pinto bean pie
+Macadamia nut pie|macadamia
+Chocolate haupia|haupia
+Cookie Pie|chocolate chip cookie pie|toll house pie
+German chocolate pie
+Jell-O pie|jello pie
+Orange Creamsicle Pie
+Tin roof pie
+Deep-dish|deep dish
+Slab Pie
 """, ['Name a kind of pie (sweet or savory)'], FOOD)
 simple('florida', """
 Miami

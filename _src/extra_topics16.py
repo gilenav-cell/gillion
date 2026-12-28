@@ -70,8 +70,8 @@ Boston cream|boston kreme|boston creme
 Cinnamon roll|cinnamon bun|cinnabon
 Danish|cheese danish
 Muffin|blueberry muffin
-Sprinkles doughnut|sprinkle|sprinkles|sprinkled donut
-Powdered doughnut|powdered|powdered sugar
+Sprinkles doughnut|sprinkle|sprinkles|sprinkled donut|sprinkle donut|sprinkled
+Powdered doughnut|powdered|powdered sugar|powdered donut
 Old-fashioned|old fashioned|cake doughnut|cake donut|plain
 Bagel
 Apple fritter|fritter
@@ -90,14 +90,14 @@ Beignet
 Coffee cake
 Churro
 Cream-filled doughnut|cream filled|bavarian cream|custard filled
-Blueberry doughnut|blueberry cake|blueberry
+Blueberry doughnut|blueberry cake|blueberry|blueberry cake donut|blueberry donut
 Toaster Strudel|strudel
 Pain au chocolat|chocolate croissant
 Sticky bun|pecan roll
 Cronut
 Kolache
 Honey bun
-Krispy Kreme|original glazed|krispy kreme doughnut
+Krispy Kreme|original glazed|krispy kreme doughnut|krispy kreme original glazed
 Custard-filled doughnut|custard doughnut|custard
 Maple bacon doughnut
 Chocolate chip muffin
@@ -112,18 +112,18 @@ Pillsbury cinnamon rolls|pillsbury
 Sufganiyot|sufganiyah
 Babka
 Hamantaschen
-Bomboloni
+Bomboloni|bombolone
 Berliner
 Pastelito|guava pastry|guava and cheese pastry
 Fry bread
 Fried dough
-Bunuelos
+Bunuelos|buñuelo
 Cruffin
 Coffee roll
 Oreo doughnut|cookies and cream doughnut
 Homer doughnut|pink sprinkle doughnut|simpsons donut
-Cardamom bun
-Kringle
+Cardamom bun|kardemummabulle
+Kringle|danish kringle
 Egg tart|pastel de nata|portuguese custard tart
 Pineapple bun
 Biscotti
@@ -133,9 +133,9 @@ Mille-feuille|napoleon
 Biscuit
 Banana bread
 Vanilla frosted|vanilla
-Coconut doughnut|coconut
-Sour cream doughnut|sour cream
-Apple cider doughnut|cider donut|apple cider
+Coconut doughnut|coconut|coconut donut
+Sour cream doughnut|sour cream|sour cream donut
+Apple cider doughnut|cider donut|apple cider|apple cider donut
 Lemon-filled doughnut|lemon filled|lemon
 Twist|cinnamon twist
 Elephant ear|palmier
@@ -148,13 +148,13 @@ Kouign-amann|kouign amann
 Cannoli
 Morning bun
 Crumb cake|crumb donut
-Red velvet doughnut|red velvet
-Pumpkin doughnut|pumpkin|pumpkin spice
+Red velvet doughnut|red velvet|red velvet donut
+Pumpkin doughnut|pumpkin|pumpkin spice|pumpkin donut|pumpkin spice donut
 Tiger tail
-Persian
+Persian|pershing
 Malasada
 Sopapilla
-Fastnacht
+Fastnacht|fasnacht
 Rugelach
 Brioche
 Popover
@@ -174,12 +174,11 @@ Morning glory muffin
 Honey dip
 Bismarck
 Jelly stick
-Pershing
 Bow tie doughnut
 Butterhorn
 Schnecken
 Spudnut
-BeaverTail
+BeaverTail|beaver tail|beavertails
 Oliebollen
 Loukoumades
 Sfinge
@@ -198,6 +197,88 @@ Eccles cake
 Iced bun|finger bun
 Chelsea bun
 Klobasnek
+Chocolate cake donut|devil's food donut|double chocolate
+Peanut donut|chopped peanut
+Plain donut
+Chocolate sprinkle
+Birthday Cake Donut
+Cherry Frosted
+Honey cruller
+Sour cream glazed|honey dipped
+Entenmann's Donuts|entenmann's
+Baked Donut
+Filled donut
+Ring donut
+Yeast donut|raised donut|raised
+Jam doughnut
+Belgian bun
+Yum yum|yum yums
+Apple danish
+Raspberry danish
+Blueberry danish
+Cream cheese danish
+Pecan danish|maple pecan plait|pecan plait
+Wienerbrød|wienerbrod|spandauer
+Kanelbulle|kanelbullar|swedish cinnamon bun
+Franzbrötchen|franzbrotchen
+Topfenstrudel
+Cornetto
+Sfogliatella|sfogliatelle|lobster tail
+Maritozzo
+Ciambella
+Ensaimada|ensaymada
+Medialuna|medialunas
+Factura|facturas
+Oreja|orejas
+Cuernito|cuernitos
+Quesito
+Cream Pan
+Taiyaki
+Sesame ball|jian dui
+Jalebi
+Balushahi|badusha
+Vetkoek
+Puff puff|puff-puff
+Bialy
+Cheese Crown
+Pecan twirl|pecan twirls
+Cinnamon raisin biscuit|cinnamon biscuit
+Duffin
+Muffin top|muffin tops
+Lemon poppy seed muffin|lemon poppyseed|poppy seed muffin
+Cranberry orange muffin|cranberry orange
+Pumpkin muffin
+Apple cinnamon muffin
+Coffee Cake Muffin
+Cranberry scone|cranberry orange scone
+Cinnamon scone|cinnamon chip scone
+Maple scone|maple oat scone
+Petite vanilla scone|vanilla scone|vanilla bean scone
+Lemon loaf|iced lemon loaf|lemon pound cake
+Pumpkin bread|pumpkin loaf
+Zucchini bread
+Marble loaf|marble pound cake
+Madeleine|madeleines
+Chouquette|chouquettes
+Religieuse
+Arlette
+Brioche Feuilletée
+Ham and Cheese Croissant|croissant sandwich
+Pain suisse
+Oranais
+Bostock
+Bougatsa
+Tulumba
+Porras
+Xuixo|xuxo
+Rosquilla|rosquillas
+Torrija|torrijas
+Cinnamon stick|cinnamon sticks|cini minis
+Cinnamon Knot|cardamom knot
+Orange roll|orange rolls
+Caramel roll|caramel rolls
+Sweet Roll|sweet rolls
+Cheese Roll|porto's cheese roll
 """, ['Name a kind of doughnut or breakfast pastry'], FOOD)
 simple('museum', """
 The Louvre|louvre
