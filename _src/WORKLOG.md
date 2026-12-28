@@ -1241,3 +1241,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 230 - deepen_103/104: d_usbands 167->~318, d_nintendo 102->220, small adds to d_twotoms/d_threestars (already deep). RULE: do not drop real bands just because the name is a common word.
 - NEXT: d_psxbox; decade lists (d_80ssongs, d_90ssongs, d_2000ssongs..., d_90ssitcom, d_newsitcoms, d_newdramas, d_80stv, d_2000smovies, d_2010smovies, d_pre80movies); things lists; d_actors/actresses; then Daily 29-32 Rare; final report.
+
+## Build 231 - deepen_105/106: d_90ssitcom 119->~174, d_80stv 229->294. RULE (again): only drop a pick when it is truly off-category; shows that ran into the decade count.
+- NEXT: d_newsitcoms, d_newdramas, d_90snotsitcom, d_procedurals, d_realitycomp; d_psxbox; decade songs/movies; things lists; d_actors/actresses; then Daily 29-32 Rare; final report.

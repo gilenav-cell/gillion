@@ -5026,6 +5026,70 @@ The Summit|summit
 Dance 100
 Destination X
 99 to Beat
+A Shot at Love with Tila Tequila|a shot at love
+Tough Enough
+The Ultimate Fighter|ultimate fighter
+The Contender|contender
+Popstars
+The Four|the four: battle for stardom
+American Song Contest
+The Great British Sewing Bee|sewing bee
+Making It
+Skin Wars
+Spring Baking Championship
+The Next Iron Chef|next iron chef
+Top Chef Masters
+The Great Food Truck Race|great food truck race
+The Taste|taste
+Top Design
+Work of Art|work of art: the next great artist
+Shear Genius
+Make Me a Supermodel
+The Face|face
+Scream Queens
+The Glee Project|glee project
+Grease: You're the One That I Want!|grease you're the one that i want
+Solitary
+Unan1mous|unanimous
+Whodunnit?|whodunnit
+Murder in Small Town X
+Culinary Class Wars
+Battlebots
+Robot Wars
+King of the Nerds
+American Grit
+Australian Survivor
+Naked and Afraid: Last One Standing|naked and afraid last one standing
+Outlast
+Exatlon
+Ultimate Beastmaster
+The Weakest Link|weakest link
+The Ultimatum|ultimatum
+Ex on the Beach
+Daisy of Love
+Real Chance of Love
+I Love Money
+Charm School
+Bad Girls All-star Battle
+The Challenge: All Stars|challenge all stars
+Real World/road Rules Challenge
+Canada's Drag Race
+RuPaul's Drag Race All Stars|drag race all stars|all stars
+RuPaul's Drag Race UK|drag race uk
+The Boulet Brothers' Dragula|dragula
+Legendary
+Canadian Idol
+Australian Idol
+Rising Star
+Can You Duet
+I Can See Your Voice
+The Masked Dancer|masked dancer
+Queen of the Universe
+Bring the Funny
+Last One Laughing|lol: last one laughing
+On the Lot
+Rock Star: Supernova
+Pussycat Dolls Present: The Search for the Next Doll|the search for the next doll
 """, """
 Keeping Up with the Kardashians|kardashians|the kardashians
 The Real Housewives|real housewives
@@ -10750,6 +10814,177 @@ Storm Reid
 Yara Shahidi|shahidi
 Marsai Martin
 Tracee Ellis Ross|tracee ellis ross
+Jennifer Connelly
+Gabrielle Union
+Vanessa Kirby
+Rebecca Ferguson
+Juliette Binoche
+Catherine Deneuve
+Brigitte Bardot
+Isabella Rossellini
+Monica Bellucci
+Eiza González|eiza gonzalez
+America Ferrera
+Ashley Tisdale
+Amanda Bynes
+Mary-Kate Olsen|mary-kate and ashley olsen|olsen twins
+Ashley Olsen
+Kate McKinnon
+Kim Cattrall
+Cynthia Nixon
+Kristin Davis
+Teri Hatcher
+Felicity Huffman
+Marcia Cross
+Katherine Heigl
+Alyssa Milano
+Shannen Doherty
+Jennie Garth
+Tori Spelling
+Tiffani Thiessen
+Brittany Murphy
+Leah Remini
+Patricia Heaton
+Roseanne Barr
+Bea Arthur
+Rue McClanahan
+Estelle Getty
+Liza Minnelli
+Laura Linney
+Mary-Louise Parker
+Toni Collette
+Christina Hendricks
+January Jones
+Julia Stiles
+Rachael Leigh Cook
+Mena Suvari
+Tara Reid
+Denise Richards
+Heather Graham
+Liv Tyler
+Kate Bosworth
+Rachel Bilson
+Mischa Barton
+Leighton Meester
+Nina Dobrev
+Lucy Hale
+Ashley Benson
+Shay Mitchell
+Troian Bellisario
+Sophia Bush
+Hilarie Burton
+Bethany Joy Lenz
+Madelaine Petsch
+Alexa Demie
+Emma Mackey
+Daisy Edgar-Jones
+Phoebe Dynevor
+Simone Ashley
+Michaela Coel
+Danai Gurira
+Gugu Mbatha-Raw
+Freida Pinto
+Deepika Padukone
+Aishwarya Rai
+Alia Bhatt
+Zhang Ziyi|ziyi zhang
+Gong Li
+Maggie Cheung
+Fan Bingbing
+Bae Doona|doona bae
+Jung Ho-yeon|hoyeon
+Greta Lee
+Stephanie Hsu
+Gemma Chan
+Olivia Munn
+Ming-Na Wen
+Kelly Marie Tran
+Lana Condor
+Hong Chau
+Ali Macgraw
+Jaclyn Smith
+Kate Jackson
+Cheryl Ladd
+Suzanne Somers
+Loni Anderson
+Ann-Margret
+Jane Russell
+Marlene Dietrich
+Barbara Stanwyck
+Ginger Rogers
+Joan Fontaine
+Deborah Kerr
+Maureen O'Hara
+Donna Reed
+Kim Novak
+Janet Leigh
+Tippi Hedren
+Eva Marie Saint
+Angela Lansbury
+Cicely Tyson
+Diahann Carroll
+Dorothy Dandridge
+Hattie McDaniel
+Pam Grier
+Phylicia Rashad
+Alfre Woodard
+Loretta Devine
+Jenifer Lewis
+Vivica A. Fox
+Nia Long
+Sanaa Lathan
+Regina Hall
+Tiffany Haddish
+Jada Pinkett Smith
+Laverne Cox
+Uzo Aduba
+Danielle Brooks
+Samira Wiley
+Natasha Lyonne
+Taylor Schilling
+Laura Prepon
+Kate Mulgrew
+Linda Hamilton
+Carrie-Anne Moss
+Michelle Monaghan
+Evangeline Lilly
+Cobie Smulders
+Hayley Atwell
+Karen Gillan
+Pom Klementieff
+Tatiana Maslany
+Juno Temple
+Kathryn Hahn
+Catherine O'Hara
+Annie Murphy
+Hannah Einbinder
+Christina Ricci
+Melanie Lynskey
+Juliette Lewis
+Patricia Arquette
+Rosanna Arquette
+Maggie Gyllenhaal
+Amy Schumer
+Ellie Kemper
+Jenna Fischer
+Angela Kinsey
+Alison Brie
+Gillian Jacobs
+Betty Gilpin
+Kaitlyn Dever
+Beanie Feldstein
+Molly Gordon
+Rachel Sennott
+Bella Ramsey
+Emma D'Arcy
+Milly Alcock
+Olivia Cooke
+Emma Myers
+Xochitl Gomez
+Iman Vellani
+Dominique Thorne
+Halle Bailey
+Teyonah Parris
 """, """
 Tom Hanks|hanks
 Leonardo DiCaprio|dicaprio|leo
@@ -11669,6 +11904,124 @@ Jesse Plemons|plemons
 Penn Badgley|badgley
 Milo Ventimiglia|ventimiglia
 Patrick Dempsey|dempsey|mcdreamy
+Jet Li
+Kevin Spacey
+Paul Bettany
+James Franco
+Shia LaBeouf
+Hayden Christensen
+John David Washington
+Terrence Howard
+Ving Rhames
+Danny Glover
+James Earl Jones
+Tyler Perry
+Bernie Mac
+Cedric the Entertainer
+Marlon Wayans
+Damon Wayans
+Keenen Ivory Wayans
+Gary Cooper
+Burt Lancaster
+Yul Brynner
+Tony Curtis
+Rock Hudson
+Montgomery Clift
+Errol Flynn
+Peter Sellers
+Omar Sharif
+Anthony Quinn
+James Cagney
+Edward G. Robinson
+Mickey Rooney
+Bob Hope
+Jerry Lewis
+Dick Van Dyke
+Andy Griffith
+Don Knotts
+Woody Allen
+Corey Feldman
+Corey Haim
+Ralph Macchio
+Matt Dillon
+Judd Nelson
+Anthony Michael Hall
+Andrew McCarthy
+James Spader
+Tim Roth
+Jeremy Irons
+William H. Macy
+Randy Quaid
+Tim Robbins
+Ed Harris
+Sam Rockwell
+Pauly Shore
+Kevin James
+Ray Romano
+Jerry Seinfeld
+Jason Alexander
+Michael Richards
+Kelsey Grammer
+Ted Danson
+Josh Radnor
+Johnny Galecki
+Ed O'Neill
+Ty Burrell
+Matthew Macfadyen
+Jon Bernthal
+Noah Schnapp
+Joe Keery
+Gaten Matarazzo
+Caleb McLaughlin
+Jacob Tremblay
+Xolo Maridueña|xolo mariduena
+Kal Penn
+Lee Jung-jae
+Song Kang-ho
+Ken Watanabe
+Hiroyuki Sanada
+Tony Leung
+Chow Yun-fat
+Donnie Yen
+Shah Rukh Khan
+Aamir Khan
+Amitabh Bachchan
+Irrfan Khan
+Jean Reno
+Gérard Depardieu|gerard depardieu
+Vincent Cassel
+Omar Sy
+Daniel Brühl|daniel bruhl
+Michael Fassbender
+James McAvoy
+Nicholas Hoult
+Taron Egerton
+Richard Madden
+Regé-Jean Page|rege-jean page
+Jonathan Bailey
+Josh O'Connor
+Harris Dickinson
+Mike Faist
+Callum Turner
+Aaron Taylor-Johnson
+Mario Lopez
+Chris O'Donnell
+Luke Wilson
+Ansel Elgort
+Dylan O'Brien
+Noah Centineo
+Cole Sprouse
+KJ Apa
+Chace Crawford
+Ed Westwick
+Ian Somerhalder
+Paul Wesley
+Jensen Ackles
+Jared Padalecki
+Justin Hartley
+Jesse Williams
+Eric Dane
+Justin Chambers
 """, """
 Meryl Streep|streep
 Julia Roberts
@@ -18874,6 +19227,83 @@ Botched
 My 600-lb Life|my 600 lb life
 The Dr. Oz Show|dr oz
 The Doctors|doctors
+Casualty
+Holby City
+The Knick|knick
+FBI: Most Wanted
+Car 54, Where Are You?|car 54 where are you
+The Mod Squad|mod squad
+The Rookies|rookies
+Police Woman
+The Streets of San Francisco|streets of san francisco
+Baretta
+Naked City
+The Untouchables|untouchables
+Crime Story
+Wiseguy
+Law & Order: Trial by Jury|trial by jury
+Law & Order: Uk
+Judging Amy
+Family Law
+The Defenders|defenders
+Shark
+Eli Stone
+Raising the Bar
+The Paper Chase|paper chase
+Petrocelli
+Judd, for the Defense|judd for the defense
+Reasonable Doubts
+Murder One
+The Guardian|guardian
+Dr. Kildare
+Ben Casey
+Medical Center
+Trapper John, M.D.|trapper john
+Rosewood
+Strong Medicine
+Providence
+Everwood
+Becker
+Mercy
+HawthoRNe|hawthorne
+Miami Medical
+Trauma
+Off the Map
+Monday Mornings
+Pure Genius
+Chicago Justice
+Doctor Odyssey
+Watson
+Pulse
+This Is Going to Hurt
+Childrens Hospital|children's hospital
+China Beach
+In Plain Sight
+White Collar
+Medium
+Person of Interest
+Hannibal
+The Fall|fall
+Unforgettable
+The Following|following
+Prodigal Son
+Lucifer
+The X-files|x-files
+Fringe
+Twin Peaks
+East New York
+So Help Me Todd
+Accused
+Alert: Missing Persons Unit|alert
+On Call
+Dark Winds
+Bosch: Legacy
+Ballard
+Your Honor
+Defending Jacob
+The Night of|night of
+American Crime Story|the people v. o.j. simpson
+American Crime
 """, """
 Friends
 Seinfeld
