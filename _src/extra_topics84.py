@@ -779,3 +779,851 @@ Jackie Robinson
 Shohei Ohtani|ohtani
 Travis Kelce|kelce
 """)
+
+# ---- Day 4 (30 Dec) ----
+_rare_turn('Name a live-action TV sitcom that aired new episodes in the 1990s', POP, 'd_90ssitcom', """
+Friends
+Seinfeld
+The Fresh Prince of Bel-Air|fresh prince|fresh prince of bel air
+Full House
+Home Improvement
+Frasier
+Family Matters
+Saved by the Bell
+Boy Meets World
+Everybody Loves Raymond|raymond
+Roseanne
+Cheers
+The Nanny|nanny
+Martin
+Sabrina the Teenage Witch|sabrina
+Will & Grace|will and grace
+That '70s Show|that 70s show
+The Golden Girls|golden girls
+Married... with Children|married with children
+Step by Step
+The King of Queens|king of queens
+3rd Rock from the Sun|3rd rock|third rock from the sun
+Living Single
+Sister, Sister|sister sister
+Moesha
+The Drew Carey Show|drew carey show|drew carey
+Mad About You
+Spin City
+Dharma & Greg|dharma and greg
+Just Shoot Me!|just shoot me
+NewsRadio|news radio
+Wings
+Coach
+Murphy Brown
+Designing Women
+Who's the Boss?|whos the boss
+Growing Pains
+The Wonder Years|wonder years
+A Different World|different world
+The Cosby Show|cosby show
+Blossom
+Clarissa Explains It All|clarissa
+Kenan & Kel|kenan and kel
+The Jamie Foxx Show|jamie foxx show
+The Wayans Bros.|wayans bros|wayans brothers
+The Steve Harvey Show|steve harvey show
+Hangin' with Mr. Cooper|hangin with mr cooper|mr cooper
+The Parkers|parkers
+Smart Guy
+Malcolm & Eddie|malcolm and eddie
+In the House
+Ellen
+Caroline in the City
+Suddenly Susan
+Veronica's Closet|veronicas closet
+Cybill
+Grace Under Fire
+Empty Nest
+Night Court
+Perfect Strangers
+ALF
+Dinosaurs
+Major Dad
+Evening Shade
+Blossom twice is wrong
+Doogie Howser, M.D.|doogie howser
+Parker Lewis Can't Lose|parker lewis
+Hey Dude
+Salute Your Shorts
+Welcome Freshmen
+California Dreams
+Hang Time
+City Guys
+USA High
+Saved by the Bell: The New Class|the new class
+Sports Night
+The Larry Sanders Show|larry sanders show|larry sanders
+Dream On
+Arli$$|arliss
+Sex and the City
+Ally McBeal
+Freaks and Geeks is wrong
+Two Guys, a Girl and a Pizza Place|two guys and a girl|two guys a girl and a pizza place
+The Hughleys|hughleys
+Becker
+Jesse
+Unhappily Ever After
+The Secret World of Alex Mack is wrong
+Herman's Head|hermans head
+Get a Life
+Anything but Love
+The Single Guy
+Boston Common
+Men Behaving Badly
+Third Watch is wrong
+The John Larroquette Show|john larroquette show
+Dave's World|daves world
+Something So Right
+Hope & Gloria|hope and gloria
+Almost Perfect
+The Jeff Foxworthy Show|jeff foxworthy show
+Thunder Alley
+Minor Adjustments
+Brotherly Love
+Boy Meets World twice is wrong
+Teen Angel
+You Wish
+Two of a Kind
+Meego
+Family Ties is wrong
+Mr. Belvedere|mr belvedere
+Head of the Class
+227
+Amen
+Newhart
+The Golden Palace|golden palace
+Nurses
+Dear John
+Davis Rules
+Baby Talk
+Seinfeld twice is wrong
+Absolutely Fabulous|ab fab
+Mr. Bean|mr bean
+Keeping Up Appearances
+Father Ted
+The Vicar of Dibley|vicar of dibley
+Kids in the Hall is wrong
+""".replace('Blossom twice is wrong\n', '').replace('Freaks and Geeks is wrong\n', '').replace('The Secret World of Alex Mack is wrong\n', '').replace('Third Watch is wrong\n', '').replace('Boy Meets World twice is wrong\n', '').replace('Family Ties is wrong\n', '').replace('Seinfeld twice is wrong\n', '').replace('Kids in the Hall is wrong\n', ''), """
+The Office|office
+The Big Bang Theory|big bang theory|big bang
+How I Met Your Mother|himym
+Parks and Recreation|parks and rec
+Modern Family
+The Simpsons|simpsons
+South Park
+Family Guy
+King of the Hill
+I Love Lucy
+The Brady Bunch|brady bunch
+M*A*S*H|mash
+Happy Days
+Scrubs
+Two and a Half Men
+New Girl
+Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
+30 Rock
+Arrested Development
+Malcolm in the Middle
+Curb Your Enthusiasm|curb
+It's Always Sunny in Philadelphia|always sunny|its always sunny
+Community
+Schitt's Creek|schitts creek
+Abbott Elementary
+Family Ties
+Three's Company|threes company
+The Jeffersons|jeffersons
+""")
+
+_rare_turn('Name a solo country music singer who is a man', 'Music', 'd_countrymen', """
+Garth Brooks|garth
+Johnny Cash|cash
+George Strait|strait
+Luke Bryan
+Morgan Wallen|wallen
+Blake Shelton|shelton
+Willie Nelson|willie
+Tim McGraw|mcgraw
+Kenny Chesney|chesney
+Luke Combs|combs
+Chris Stapleton|stapleton
+Alan Jackson
+Toby Keith
+Keith Urban|urban
+Brad Paisley|paisley
+Jason Aldean|aldean
+Zach Bryan
+Kenny Rogers
+Hank Williams|hank williams sr
+Waylon Jennings|waylon
+Merle Haggard|haggard
+George Jones
+Billy Ray Cyrus
+Eric Church
+Thomas Rhett
+Kane Brown
+Jelly Roll
+Post Malone
+Dierks Bentley|bentley
+Sam Hunt
+Darius Rucker|rucker
+Randy Travis
+Travis Tritt|tritt
+Vince Gill
+Clint Black
+Dwight Yoakam|yoakam
+Conway Twitty|twitty
+Charley Pride
+Glen Campbell
+John Denver
+Hank Williams Jr.|hank williams jr|hank jr|bocephus
+Tyler Childers|childers
+Cody Johnson
+Riley Green
+Bailey Zimmerman
+Jordan Davis
+Hardy
+Parker McCollum|mccollum
+Jon Pardi|pardi
+Chris Young
+Cole Swindell|swindell
+Brantley Gilbert
+Lee Brice
+Chase Rice
+Jake Owen
+Justin Moore
+Billy Currington|currington
+Josh Turner
+Scotty McCreery|mccreery
+Easton Corbin
+Dustin Lynch
+Brett Young
+Russell Dickerson
+Michael Ray
+Mitchell Tenpenny|tenpenny
+Chris Janson
+Granger Smith
+Tracy Lawrence
+Joe Diffie|diffie
+John Michael Montgomery
+Mark Chesnutt|chesnutt
+Sammy Kershaw|kershaw
+Tracy Byrd
+Clay Walker
+Neal McCoy
+Trace Adkins|adkins
+Rodney Atkins
+Craig Morgan
+Gary Allan
+Joe Nichols
+Josh Gracin
+Phil Vassar|vassar
+Collin Raye
+Aaron Tippin|tippin
+Ricky Van Shelton
+Ricky Skaggs|skaggs
+Marty Stuart
+Marty Robbins
+Buck Owens
+Roger Miller
+Jim Reeves
+Eddy Arnold
+Ernest Tubb
+Lefty Frizzell|frizzell
+Ray Price
+Porter Wagoner|wagoner
+Don Williams
+Mel Tillis
+Charlie Rich
+Charlie Daniels
+Kris Kristofferson|kristofferson
+David Allan Coe
+Jerry Reed
+Johnny Paycheck|paycheck
+Tom T. Hall|tom t hall
+Eddie Rabbitt|rabbitt
+Ronnie Milsap|milsap
+Lee Greenwood|greenwood
+Earl Thomas Conley
+John Anderson
+George Canyon is wrong
+Sturgill Simpson
+Jason Isbell|isbell
+Colter Wall
+Charley Crockett
+Orville Peck
+Shaboozey
+Ernest
+Warren Zeiders|zeiders
+Koe Wetzel
+Cody Jinks
+Jamey Johnson
+Aaron Lewis
+Kid Rock
+Lyle Lovett|lovett
+Steve Earle
+Townes Van Zandt
+Chris LeDoux|ledoux
+Chris Cagle
+Pat Green
+Robert Earl Keen
+Corey Kent
+Nate Smith
+Tucker Wetmore
+Dylan Scott
+""".replace('George Canyon is wrong\n', ''), """
+Dolly Parton|dolly
+Taylor Swift
+Carrie Underwood
+Shania Twain|shania
+Reba McEntire|reba
+Miranda Lambert
+Faith Hill
+Kacey Musgraves
+Lainey Wilson
+Loretta Lynn
+Patsy Cline
+Kelsea Ballerini
+Brooks & Dunn|brooks and dunn
+Florida Georgia Line
+Rascal Flatts
+Zac Brown Band
+Alabama
+Dan + Shay|dan and shay
+Lady A|lady antebellum
+Old Dominion
+The Chicks|dixie chicks|chicks
+Elvis Presley|elvis
+Beyonce
+Tammy Wynette
+Martina McBride
+""")
+
+_rare_turn('Name a movie sequel by its full title (any part two or later; reboots and remakes do not count)', POP, 'd_sequels', """
+The Empire Strikes Back|empire strikes back|star wars episode v|star wars the empire strikes back
+The Dark Knight|dark knight
+Toy Story 2
+Shrek 2
+The Godfather Part II|godfather part ii|godfather 2|godfather part 2|the godfather 2
+Terminator 2: Judgment Day|terminator 2|t2
+Return of the Jedi|star wars return of the jedi
+Avengers: Endgame|endgame
+Top Gun: Maverick|top gun maverick|maverick
+Frozen II|frozen 2
+Home Alone 2: Lost in New York|home alone 2
+Toy Story 3
+Back to the Future Part II|back to the future 2|back to the future part 2
+Rocky II|rocky 2
+Aliens
+The Lord of the Rings: The Two Towers|the two towers|two towers
+The Lord of the Rings: The Return of the King|return of the king
+Harry Potter and the Chamber of Secrets|chamber of secrets
+Spider-Man 2|spiderman 2|spider man 2
+Avengers: Infinity War|infinity war
+The Dark Knight Rises|dark knight rises
+Inside Out 2
+Avatar: The Way of Water|way of water|avatar 2
+Jurassic World
+The Lost World: Jurassic Park|the lost world|lost world|jurassic park 2
+Indiana Jones and the Temple of Doom|temple of doom
+Indiana Jones and the Last Crusade|last crusade
+Die Hard 2
+Rocky IV|rocky 4
+Rocky III|rocky 3
+Incredibles 2|the incredibles 2
+Finding Dory
+Despicable Me 2
+Cars 2
+Moana 2
+Deadpool 2
+Deadpool & Wolverine|deadpool and wolverine
+Guardians of the Galaxy Vol. 2|guardians of the galaxy 2|guardians 2
+Captain America: The Winter Soldier|winter soldier
+Captain America: Civil War|civil war
+Thor: Ragnarok|ragnarok
+Iron Man 2
+Iron Man 3
+Spider-Man: No Way Home|no way home
+Spider-Man: Across the Spider-Verse|across the spider-verse|across the spiderverse
+John Wick: Chapter 2|john wick 2|john wick chapter 2
+The Matrix Reloaded|matrix reloaded
+The Matrix Revolutions|matrix revolutions
+Star Wars: The Force Awakens|force awakens|the force awakens
+Star Wars: The Last Jedi|last jedi|the last jedi
+Attack of the Clones
+Revenge of the Sith
+The Phantom Menace|phantom menace
+Mad Max: Fury Road|fury road
+The Road Warrior|road warrior|mad max 2
+Blade Runner 2049
+Dune: Part Two|dune part two|dune 2|dune part 2
+Creed II|creed 2
+The Hunger Games: Catching Fire|catching fire
+Mockingjay|the hunger games mockingjay
+The Twilight Saga: New Moon|new moon
+Breaking Dawn|twilight breaking dawn
+Eclipse|twilight eclipse
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
+Harry Potter and the Goblet of Fire|goblet of fire
+Harry Potter and the Deathly Hallows|deathly hallows
+Harry Potter and the Order of the Phoenix|order of the phoenix
+Harry Potter and the Half-Blood Prince|half-blood prince|half blood prince
+Pirates of the Caribbean: Dead Man's Chest|dead mans chest
+Pirates of the Caribbean: At World's End|at worlds end
+2 Fast 2 Furious
+Fast Five|fast 5
+Furious 7|fast and furious 7
+The Fast and the Furious: Tokyo Drift|tokyo drift
+Mission: Impossible 2|mission impossible 2
+Mission: Impossible - Fallout|fallout|mission impossible fallout
+Mission: Impossible - Ghost Protocol|ghost protocol
+The Bourne Supremacy|bourne supremacy
+The Bourne Ultimatum|bourne ultimatum
+Ocean's Twelve|oceans twelve|oceans 12
+Ocean's Thirteen|oceans thirteen|oceans 13
+Bad Boys II|bad boys 2
+Lethal Weapon 2
+Beverly Hills Cop II|beverly hills cop 2
+Ghostbusters II|ghostbusters 2
+Gremlins 2: The New Batch|gremlins 2
+Wayne's World 2|waynes world 2
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
+Austin Powers in Goldmember|goldmember
+The Hangover Part II|hangover 2|the hangover 2|hangover part ii
+22 Jump Street
+Anchorman 2: The Legend Continues|anchorman 2
+Zoolander 2
+Dumb and Dumber To
+Meet the Fockers
+Bill & Ted's Bogus Journey|bill and teds bogus journey|bogus journey
+Christmas Vacation|national lampoon's christmas vacation|national lampoons christmas vacation
+The Santa Clause 2|santa clause 2
+Sister Act 2: Back in the Habit|sister act 2
+The Mighty Ducks 2|d2 the mighty ducks|d2|mighty ducks 2
+The Karate Kid Part II|karate kid 2|karate kid part ii
+Legally Blonde 2
+Pitch Perfect 2
+Mamma Mia! Here We Go Again|mamma mia 2|here we go again
+Magic Mike XXL
+Grown Ups 2
+Paddington 2
+Kung Fu Panda 2
+How to Train Your Dragon 2
+Monsters University
+Toy Story 4
+Shrek the Third|shrek 3
+Ice Age: The Meltdown|ice age 2
+Madagascar: Escape 2 Africa|madagascar 2
+The Lion King II: Simba's Pride|lion king 2
+Halloween II|halloween 2
+Scream 2
+Saw II|saw 2
+Evil Dead II|evil dead 2
+A Quiet Place Part II|a quiet place 2|quiet place 2
+Jaws 2
+Superman II|superman 2
+Batman Returns
+Batman Forever
+X2: X-Men United|x2|x-men 2|x men 2
+Logan
+Star Trek II: The Wrath of Khan|wrath of khan
+Predator 2
+RoboCop 2|robocop 2
+Rambo: First Blood Part II|rambo 2|first blood part ii
+Kill Bill: Volume 2|kill bill 2|kill bill vol 2
+Gladiator II|gladiator 2
+Beetlejuice Beetlejuice
+Wicked: For Good|wicked for good
+Sonic the Hedgehog 2|sonic 2
+Zootopia 2
+Skyfall
+Goldfinger
+Before Sunset
+The Color of Money|color of money
+""", """
+Star Wars|a new hope
+The Godfather|godfather
+Toy Story
+Shrek
+Rocky
+Jaws
+Titanic
+The Matrix|matrix
+Jurassic Park
+Home Alone
+Frozen
+Iron Man
+Die Hard
+Top Gun
+Avatar
+Back to the Future
+Alien
+The Terminator|terminator
+Spider-Man|spiderman|spider man
+Batman Begins
+The Lion King|lion king
+Finding Nemo
+The Avengers|avengers
+Harry Potter and the Sorcerer's Stone|sorcerers stone
+The Fellowship of the Ring|fellowship of the ring
+Raiders of the Lost Ark
+""")
+
+_rare_turn('Name a hit song from the 1980s (the song title)', 'Music', 'd_80ssongs', """
+Billie Jean
+Livin' on a Prayer|livin on a prayer|living on a prayer
+Don't Stop Believin'|dont stop believin|dont stop believing
+Sweet Child o' Mine|sweet child o mine|sweet child of mine
+Thriller
+Girls Just Want to Have Fun
+Like a Virgin
+Take On Me
+Eye of the Tiger
+Another One Bites the Dust
+Beat It
+Purple Rain
+Every Breath You Take
+I Wanna Dance with Somebody|i wanna dance with somebody who loves me
+Africa
+Jump
+Sweet Dreams (Are Made of This)|sweet dreams|sweet dreams are made of this
+Never Gonna Give You Up
+With or Without You
+Pour Some Sugar on Me
+Welcome to the Jungle
+Material Girl
+When Doves Cry
+Footloose
+Wake Me Up Before You Go-Go|wake me up before you go go
+Careless Whisper
+Total Eclipse of the Heart
+I Love Rock 'n' Roll|i love rock n roll|i love rock and roll
+Jessie's Girl|jessies girl
+Come On Eileen
+Tainted Love
+Don't You (Forget About Me)|dont you forget about me|dont you
+Hungry Like the Wolf
+Under Pressure
+Back in Black
+You Shook Me All Night Long
+Start Me Up
+Faith
+Like a Prayer
+Man in the Mirror
+The Way You Make Me Feel|way you make me feel
+Bad
+Smooth Criminal
+Little Red Corvette
+1999
+Kiss
+Let's Go Crazy|lets go crazy
+Walk Like an Egyptian
+Karma Chameleon
+Time After Time
+We Built This City
+The Final Countdown|final countdown
+Here I Go Again
+Every Rose Has Its Thorn
+Paradise City
+You Give Love a Bad Name
+Wanted Dead or Alive
+Summer of '69|summer of 69
+Born in the U.S.A.|born in the usa
+Dancing in the Dark
+Glory Days
+Jack & Diane|jack and diane
+Centerfield
+Walking on Sunshine
+Whip It
+Rock the Casbah
+Should I Stay or Should I Go
+Love Shack
+Just Like Heaven
+Blue Monday
+Don't You Want Me|dont you want me
+Call Me
+Physical
+9 to 5|nine to five
+Islands in the Stream
+Endless Love
+All Night Long
+Hello
+Say You, Say Me|say you say me
+What's Love Got to Do with It|whats love got to do with it
+Private Dancer
+Flashdance... What a Feeling|what a feeling|flashdance
+Maniac
+Fame
+Ghostbusters
+Danger Zone
+Take My Breath Away
+(I've Had) The Time of My Life|the time of my life|time of my life|ive had the time of my life
+The Power of Love|power of love
+Hip to Be Square
+Addicted to Love
+Sledgehammer
+In the Air Tonight
+Against All Odds
+Sussudio
+Don't Stop 'Til You Get Enough is wrong
+Everybody Wants to Rule the World
+Shout
+Relax
+West End Girls
+Down Under
+Who Can It Be Now?|who can it be now
+99 Luftballons|99 red balloons
+Mickey
+Money for Nothing
+Walk of Life
+Push It
+Walk This Way
+Fight for Your Right|you gotta fight for your right to party|fight for your right to party
+It's Tricky|its tricky
+Straight Up
+Rhythm Nation
+Nasty
+Open Your Heart is wrong
+Papa Don't Preach|papa dont preach
+Holiday
+Borderline
+La Isla Bonita
+Heaven Is a Place on Earth
+We Got the Beat
+Manic Monday
+Eternal Flame
+Alone
+The Look|look
+Red Red Wine
+Don't Worry, Be Happy|dont worry be happy
+Kokomo
+La Bamba
+Faithfully
+Open Arms
+Keep On Loving You
+Hold On Loosely
+Rosanna
+Eye in the Sky
+Abracadabra
+Centerfold
+867-5309/Jenny|867-5309|jenny|8675309
+My Sharona is wrong
+I Ran (So Far Away)|i ran
+Safety Dance|the safety dance
+She Blinded Me with Science
+Rio
+Girls on Film
+True
+Uptown Girl
+We Didn't Start the Fire|we didnt start the fire
+It's Still Rock and Roll to Me|its still rock and roll to me
+Free Fallin'|free fallin|free falling
+I Won't Back Down|i wont back down
+Fast Car
+Luka
+Sweet Caroline is wrong
+We Are the World
+Don't Stop Believin twice is wrong
+""".replace("Don't Stop 'Til You Get Enough is wrong\n", '').replace('Open Your Heart is wrong\n', '').replace('My Sharona is wrong\n', '').replace('Sweet Caroline is wrong\n', '').replace("Don't Stop Believin twice is wrong\n", ''), """
+Bohemian Rhapsody
+Video Killed the Radio Star
+Stayin' Alive|stayin alive|staying alive
+Hotel California
+Dancing Queen
+Smells Like Teen Spirit
+Wonderwall
+...Baby One More Time|baby one more time
+I Will Always Love You
+Macarena
+Ice Ice Baby
+U Can't Touch This|u cant touch this|cant touch this
+Vogue
+Sweet Caroline
+My Sharona
+Y.M.C.A.|ymca
+I Will Survive
+September
+Stairway to Heaven
+Hey Jude
+Imagine
+Don't Stop 'Til You Get Enough|dont stop til you get enough
+Losing My Religion
+Nothing Compares 2 U|nothing compares to you
+I Want It That Way
+Wannabe
+""")
+
+_rare_turn('Name a running back or wide receiver who has played in the NFL (any era)', SP, 'd_rbwr', """
+Jerry Rice|rice
+Barry Sanders
+Emmitt Smith|emmitt
+Randy Moss|moss
+Walter Payton|payton
+Christian McCaffrey|mccaffrey|cmc
+Saquon Barkley|saquon|barkley
+Derrick Henry
+Justin Jefferson|jefferson
+Tyreek Hill
+Odell Beckham Jr.|odell beckham|obj|odell
+Terrell Owens|t.o.|owens
+Jim Brown
+Adrian Peterson
+LaDainian Tomlinson|tomlinson|lt
+Marshawn Lynch|beast mode
+Ja'Marr Chase|jamarr chase|chase
+Calvin Johnson|megatron
+Larry Fitzgerald|fitzgerald
+Julio Jones
+Antonio Brown
+Davante Adams
+Cooper Kupp|kupp
+DeAndre Hopkins|hopkins
+Stefon Diggs|diggs
+CeeDee Lamb|ceedee lamb|lamb
+A.J. Brown|aj brown
+Amon-Ra St. Brown|amon ra st brown|st brown
+Mike Evans
+DK Metcalf|metcalf
+Deebo Samuel|deebo
+Jonathan Taylor
+Bijan Robinson|bijan
+Jahmyr Gibbs|gibbs
+Josh Jacobs
+Nick Chubb|chubb
+Alvin Kamara|kamara
+Ezekiel Elliott|zeke|zeke elliott
+Todd Gurley|gurley
+Le'Veon Bell|leveon bell
+Dalvin Cook
+Aaron Jones
+Austin Ekeler|ekeler
+Joe Mixon|mixon
+Bo Jackson
+Eric Dickerson|dickerson
+O.J. Simpson|oj simpson|oj
+Marcus Allen
+Tony Dorsett|dorsett
+Earl Campbell
+Franco Harris
+Gale Sayers|sayers
+Thurman Thomas
+Terrell Davis
+Jerome Bettis|bettis|the bus
+Curtis Martin
+Marshall Faulk|faulk
+Edgerrin James
+Ricky Williams
+Shaun Alexander
+Clinton Portis|portis
+Frank Gore|gore
+Steven Jackson
+Arian Foster
+Chris Johnson
+Jamaal Charles
+LeSean McCoy|shady mccoy
+Matt Forte|forte
+Maurice Jones-Drew|maurice jones drew|mjd
+DeMarco Murray
+Ray Rice
+Reggie Bush
+Darren Sproles|sproles
+Priest Holmes
+Tiki Barber
+Fred Taylor
+Eddie George
+Jamal Lewis
+Corey Dillon
+Herschel Walker
+John Riggins|riggins
+Larry Csonka|csonka
+Roger Craig
+Michael Irvin|irvin
+Cris Carter
+Tim Brown
+Andre Reed
+Art Monk
+Steve Largent|largent
+Lynn Swann|swann
+John Stallworth|stallworth
+Fred Biletnikoff|biletnikoff
+Don Hutson|hutson
+Lance Alworth
+Marvin Harrison
+Reggie Wayne
+Isaac Bruce
+Torry Holt
+Hines Ward
+Steve Smith Sr.|steve smith
+Andre Johnson
+Chad Johnson|ochocinco|chad ochocinco
+Anquan Boldin|boldin
+Wes Welker|welker
+Julian Edelman|edelman
+Victor Cruz
+Plaxico Burress|plaxico
+Keyshawn Johnson|keyshawn
+Brandon Marshall
+Dez Bryant
+A.J. Green|aj green
+Demaryius Thomas
+Jordy Nelson
+DeSean Jackson
+Roddy White
+Keenan Allen
+Amari Cooper
+Tee Higgins
+Jaylen Waddle|waddle
+Garrett Wilson
+Puka Nacua|nacua|puka
+Malik Nabers|nabers
+Brian Thomas Jr.|brian thomas
+Marvin Harrison Jr.
+Terry McLaurin|mclaurin
+DJ Moore
+Nico Collins
+Drake London
+De'Von Achane|devon achane|achane
+Breece Hall
+Kyren Williams
+James Cook
+Ashton Jeanty|jeanty
+Kenneth Walker III|kenneth walker
+Travis Hunter
+Devin Hester|hester
+Larry Johnson
+Ahman Green
+Warrick Dunn
+Mike Alstott|alstott
+""", """
+Tom Brady|brady
+Patrick Mahomes|mahomes
+Peyton Manning
+Joe Montana|montana
+Aaron Rodgers|rodgers
+Josh Allen
+Lamar Jackson
+Travis Kelce|kelce
+Rob Gronkowski|gronk|gronkowski
+Tony Gonzalez
+George Kittle|kittle
+Lawrence Taylor
+Ray Lewis
+Aaron Donald
+J.J. Watt|jj watt
+Deion Sanders|deion|prime time
+Brett Favre|favre
+Dan Marino|marino
+Drew Brees|brees
+John Elway|elway
+Joe Burrow|burrow
+Jalen Hurts|hurts
+Dak Prescott
+Antonio Gates
+Reggie White
+Troy Polamalu|polamalu
+""")

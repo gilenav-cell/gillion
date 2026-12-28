@@ -920,3 +920,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Bar: 80+ accepted answers, ~25 turned-down famous out-of-scope names each. Probe typed answers before shipping.
 - NEXT: days 4-32 rare (145 questions), in batches of 2-3 days, always before the day freezes (a day freezes on the first build made
   the day before it, after 4am ET). Day 4 (30 Dec) must ship before 4am ET 29 Dec. Edit only the 'r' row of the day in daily_curated.json.
+
+## Build 134 (27 Dec night) - Daily Rare option 1, day 4 (30 Dec)
+- extra_topics84.py: d_90ssitcom 119, d_countrymen 134, d_sequels 140, d_80ssongs 149, d_rbwr 140. Day 4 'r' row set in daily_curated.json.
+- Subjects used so far by d_ lists: funny women, US car models, UK bands, Nintendo games, women athletes, 90s sitcoms, male country
+  singers, movie sequels, 80s songs, NFL RB/WR. Don't reuse. Check years/eras on every era-bound row (caught Video Killed the Radio Star = 1979).
+- NEXT: day 5 (31 Dec) before 4am ET 30 Dec, then onward; 140 questions left.
