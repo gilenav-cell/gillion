@@ -1853,4 +1853,487 @@ Trial & Error|trial and error
 Mr. Mayor
 Young Rock
 Kenan
+Father Knows Best
+The Adventures of Ozzie and Harriet|ozzie and harriet
+The Donna Reed Show|donna reed show
+Green Acres
+Petticoat Junction
+Get Smart
+Hogan's Heroes|hogans heroes
+McHale's Navy|mchales navy
+F Troop
+Gomer Pyle, U.S.M.C.|gomer pyle
+My Three Sons
+The Patty Duke Show
+My Favorite Martian
+Mister Ed|mr. ed|mr ed
+The Flying Nun|flying nun
+That Girl
+The Monkees|monkees
+The Partridge Family|partridge family
+The Odd Couple|odd couple
+Rhoda
+Maude
+Soap
+Benson
+Alice
+Chico and the Man
+What's Happening!!|whats happening
+Gimme a Break!|gimme a break
+227
+Amen
+Kate & Allie|kate and allie
+Head of the Class
+Charles in Charge
+Small Wonder
+Out of This World
+My Two Dads
+The Wonder Years|wonder years
+Major Dad
+Doogie Howser, M.D.|doogie howser
+Dinosaurs
+Smart Guy
+In the House
+Clueless
+Sports Night
+Veronica's Closet|veronicas closet
+Two Guys and a Girl|two guys a girl and a pizza place
+Grounded for Life
+Still Standing
+Less than Perfect
+Joey
+Samantha Who?|samantha who
+Suburgatory
+The Millers
+Unbreakable Kimmy Schmidt|kimmy schmidt
+Fleabag
+Barry
+The Marvelous Mrs. Maisel|marvelous mrs maisel
+Grace and Frankie
+The Ranch|ranch
+Fuller House
+Girl Meets World
+Raven's Home|ravens home
+Never Have I Ever
+Hacks
+Shrinking
+Loot
+Mythic Quest
+Lopez vs Lopez
+Animal Control
+St. Denis Medical|st denis medical
+Georgie & Mandy's First Marriage|georgie and mandy's first marriage|georgie and mandy
+Nobody Wants This
+A Man on the Inside|man on the inside
+English Teacher
+Jury Duty
+Reservation Dogs
+Rutherford Falls
+Letterkenny
+Corner Gas
+Trailer Park Boys
+Workin' Moms|workin moms
+Peep Show
+The Inbetweeners|inbetweeners
+Gavin & Stacey|gavin and stacey
+Blackadder
+Only Fools and Horses
+Are You Being Served?|are you being served
+Keeping Up Appearances
+Absolutely Fabulous|ab fab
+The Vicar of Dibley|vicar of dibley
+Father Ted
+Red Dwarf
+Mr. Bean|mr bean
+The Office UK|the office (uk)
+Extras
+Spaced
+Black Books
+Miranda
+Outnumbered
+Friday Night Dinner
+Mrs. Brown's Boys|mrs browns boys
+The Flintstones|flintstones
+The Jetsons|jetsons
+Archer
+BoJack Horseman|bojack horseman
+Big Mouth
+F Is for Family
+The Critic|critic
+Daria
+Beavis and Butt-Head|beavis and butthead
+The Boondocks|boondocks
+Home Movies
+Dr. Katz, Professional Therapist|dr katz
+Duckman
+Clone High
+The PJs|pjs
+Mission Hill
+Sit Down, Shut Up|sit down shut up
+Central Park
+The Great North|great north
+Solar Opposites
+Disenchantment
+Harley Quinn
+Krapopolis
+Wait Till Your Father Gets Home
+Top Cat
+The Larry Sanders Show|larry sanders show
+It's Garry Shandling's Show|its garry shandlings show
+Dream On
+Arli$$|arliss
+Sex and the City
+Entourage
+Bored to Death
+Hung
+Enlightened
+Getting On
+Looking
+Togetherness
+Vice Principals
+The Righteous Gemstones|righteous gemstones
+Ballers
+Divorce
+High Maintenance
+Crashing
+Los Espookys
+The Other Two|other two
+Search Party
+Review
+Another Period
+Louie
+Maron
+Baskets
+Better Things
+You're the Worst|youre the worst
+Wilfred
+Legit
+Married
+Man Seeking Woman
+Weeds
+Nurse Jackie
+United States of Tara
+The Big C|big c
+Californication
+Episodes
+House of Lies
+Shameless
+Kidding
+Black Monday
+On Becoming a God in Central Florida
+Dave
+Ramy
+PEN15|pen15
+Shrill
+Casual
+Difficult People
+Future Man
+Shoresy
+Woke
+Reboot
+How I Met Your Father
+The Great|great
+Dollface
+Life & Beth|life and beth
+Catastrophe
+Red Oaks
+Transparent
+Mozart in the Jungle
+Alpha House
+Betas
+One Mississippi
+Upload
+Jean-claude Van Johnson
+Master of None
+Love
+Lady Dynamite
+Santa Clarita Diet
+Atypical
+Dear White People
+On My Block
+Russian Doll
+Dead to Me
+Emily in Paris
+Space Force
+The Kominsky Method|kominsky method
+Mr. Iglesias|mr iglesias
+Family Reunion
+The Upshaws|upshaws
+Blockbuster
+That '90s Show|that 90s show
+Unstable
+Girls5eva|girls 5 eva
+Killing It
+Bust Down
+Grand Crew
+American Auto
+Home Economics
+Call Me Kat
+B Positive|b positive
+United States of Al
+The Unicorn|unicorn
+Carol's Second Act|carols second act
+Bless This Mess
+Perfect Harmony
+Sunnyside
+Outmatched
+Indebted
+Broke
+Call Your Mother
+Mixed-ish|mixedish
+Grown-ish|grownish
+Schooled
+Splitting Up Together
+The Kids Are Alright|kids are alright
+Alex, Inc.|alex inc
+The Mayor|mayor
+Powerless
+Superior Donuts
+The Great Indoors|great indoors
+9JKL|9jkl
+Me, Myself & I|me myself and i
+Living Biblically
+Happy Together
+Fam
+Angel from Hell
+The McCarthys|mccarthys
+Bad Judge
+Marry Me
+A to Z|a to z
+Selfie
+Manhattan Love Story
+Mulaney
+Undateable
+About a Boy
+Growing Up Fisher
+Sean Saves the World
+The Michael J. Fox Show|michael j fox show
+Welcome to the Family
+Dads
+Enlisted
+Trophy Wife
+Super Fun Night
+Back in the Game
+The Crazy Ones|crazy ones
+We Are Men
+Ground Floor
+Men at Work
+Sullivan & Son|sullivan and son
+Anger Management
+The Exes|exes
+Hot in Cleveland
+Retired at 35
+Happily Divorced
+The Soul Man|soul man
+Kirstie
+Baby Daddy
+Melissa & Joey|melissa and joey
+Young & Hungry|young and hungry
+The Game|game
+Half & Half|half and half
+One on One
+All of Us
+Eve
+The Hughleys|hughleys
+For Your Love
+Malcolm & Eddie|malcolm and eddie
+The Parent 'Hood|the parent hood|parent hood
+Sparks
+Homeboys in Outer Space
+Roc
+Thea
+South Central
+704 Hauser
+Frank's Place|franks place
+Tyler Perry's House of Payne|house of payne
+Meet the Browns
+Are We There Yet?|are we there yet
+Let's Stay Together|lets stay together
+Reed Between the Lines
+The Carmichael Show|carmichael show
+Black Jesus
+Marlon
+Whitney
+Up All Night
+Are You There, Chelsea?|are you there chelsea
+Bent
+Free Agents
+Perfect Couples
+Outsourced
+Running Wilde
+Better with You
+Mr. Sunshine|mr sunshine
+$#*! My Dad Says|shit my dad says
+Accidentally on Purpose
+Gary Unmarried
+Worst Week
+Kath & Kim|kath and kim
+Back to You
+Carpoolers
+Cavemen
+Aliens in America
+Big Day
+The Class|class
+'Til Death|til death
+The War at Home|war at home
+Out of Practice
+Stacked
+Committed
+Listen Up
+Center of the Universe
+Complete Savages
+Quintuplets
+Method & Red|method and red
+Oliver Beene
+Wanda at Large
+Andy Richter Controls the Universe
+Greg the Bunny
+Undeclared
+The Tick
+Bette
+The Geena Davis Show
+Welcome to New York
+Ladies Man
+Stark Raving Mad
+Jesse
+Zoe, Duncan, Jack and Jane|zoe duncan jack and jane
+Action
+Two of a Kind
+Brother's Keeper|brothers keeper
+Meego
+Teen Angel
+You Wish
+Hiller and Diller
+Men Behaving Badly
+The Naked Truth|naked truth
+The Single Guy|single guy
+Boston Common
+Ned and Stacey
+Hope & Gloria|hope and gloria
+The Jeff Foxworthy Show|jeff foxworthy show
+Cybill
+Dave's World|daves world
+Thunder Alley
+Phenom
+The John Larroquette Show|john larroquette show
+Herman's Head|hermans head
+Flying Blind
+Love & War|love and war
+Hearts Afire
+Evening Shade
+Anything but Love
+Dear John
+Just the Ten of Us
+The Hogan Family|valerie|valerie's family
+My Sister Sam
+Duet
+Open House
+Married People
+Baby Talk
+Babes
+Parker Lewis Can't Lose|parker lewis cant lose
+Get a Life
+The Torkelsons|torkelsons
+Nurses
+Carol & Company
+Down the Shore
+Vinnie & Bobby
+Top of the Heap
+Drexell's Class
+Charlie Hoover
+Stand by Your Man
+Woops!
+Camp Wilder
+Getting By
+Where I Live
+On Our Own
+Aliens in the Family
+The Mommies
+Almost Perfect
+Pearl
+Ink
+Townies
+Life's Work|lifes work
+Something So Right
+Temporarily Yours
+Fired Up
+Union Square
+Working
+The Tony Danza Show
+Built to Last
+Jenny
+Alright Already
+Hitz
+Head over Heels
+Between Brothers
+Good News
+The Gregory Hines Show
+Over the Top
+Damon
+Getting Personal
+Holding the Baby
+Costello
+The Secret Diary of Desmond Pfeiffer
+Encore! Encore!|encore encore
+Conrad Bloom
+Maggie Winters
+The Brian Benben Show
+Living in Captivity
+It's Like, You Know...|its like you know
+Thanks
+Oh, Grow Up|oh grow up
+Work with Me
+Then Came You
+Battery Park
+Talk to Me
+M.Y.O.B.|myob
+Normal, Ohio|normal ohio
+The Michael Richards Show
+Tucker
+Cursed|the weber show
+DAG|dag
+Daddio
+Nikki
+The Trouble with Normal
+Madigan Men
+The Fighting Fitzgeralds
+Three Sisters
+Inside Schwartz
+Emeril
+Bob Patterson
+The Ellen Show|ellen show
+Danny
+Maybe It's Me|maybe its me
+Raising Dad
+Off Centre
+Men, Women & Dogs
+What I Like About You
+Hidden Hills
+In-Laws
+Good Morning, Miami|good morning miami
+Do Over
+Bram & Alice
+Life with Bonnie
+A.U.S.A.|ausa
+Happy Family
+Whoopi
+Coupling
+The Tracy Morgan Show|tracy morgan show
+Hope & Faith|hope and faith
+It's All Relative|its all relative
+I'm with Her|im with her
+Married to the Kellys
+The Mullets
+Rock Me Baby
+All About the Andersons
+Like Family
+The Ortegas
+Luis
+A Minute with Stan Hooper
+The Stones
+Cracking Up
+The Help
+Father of the Pride
+Second Time Around
+Rodney
 """, ['Name a TV sitcom (any era, cartoons count)'], POP)
