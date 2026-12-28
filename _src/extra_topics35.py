@@ -363,7 +363,7 @@ Army stew (budae jjigae)|budae jjigae|army stew
 Black bean noodles (jajangmyeon)|jajangmyeon|jjajangmyeon|black bean noodles
 Cold noodles (naengmyeon)|naengmyeon|cold noodles
 Bingsu|bingsoo|shaved ice
-Spicy pork (jeyuk bokkeum)|jeyuk bokkeum|spicy pork
+Spicy pork (jeyuk bokkeum)|jeyuk bokkeum|spicy pork|dwaeji bulgogi|spicy pork bulgogi
 Dakgalbi|dak galbi
 Hotteok
 Makgeolli
@@ -394,11 +394,116 @@ Cao lau
 Banh cuon
 Banh bao
 Nem nuong
-Vietnamese chicken salad (goi ga)|goi ga|vietnamese chicken salad
+Vietnamese chicken salad (goi ga)|goi ga|vietnamese chicken salad|goi|vietnamese salad
 Egg coffee|ca phe trung
 Sugarcane juice|nuoc mia
 Che (Vietnamese sweet soup)|che
 Mee krob|mee grob
+Boba|bubble tea|boba tea
+Thai omelette|kai jeow
+Pad pak|stir-fried vegetables|pad pak ruam
+Cashew chicken|gai pad med mamuang
+Garlic pepper pork|moo gratiem
+Thai chili fish|pla rad prik
+Steamed fish with lime|pla neung manao
+Thai curry puffs|curry puff
+Money bags|thung thong
+Miang kham
+Nam tok|waterfall beef
+Yum woon sen|glass noodle salad
+Yum nua|thai beef salad
+Sour curry|kaeng som
+Kaeng hang le
+Tom saap
+Jok|thai congee
+Khao tom
+Pad cha
+Hor mok
+Thai sausage|sai oua|sai krok isan
+Nam prik|nam prik ong|nam prik noom
+Thai chili|bird's eye chili|prik nam pla
+Kanom krok|coconut pancakes
+Tub tim krob|red rubies
+Fried banana|kluay tod
+Lod chong
+Bua loy
+Sangsom
+Jjamppong|spicy seafood noodle soup
+Kalguksu|knife-cut noodles
+Doenjang jjigae|soybean paste stew
+Galbitang|short rib soup
+Tteokguk|rice cake soup
+Kimchi jeon
+Bindaetteok|mung bean pancake
+Jjimdak|andong jjimdak
+Jokbal
+Dakdoritang|dakbokkeumtang
+La Galbi
+Chadolbaegi|brisket
+Gopchang
+Sundae|soondae|korean blood sausage
+Bungeoppang|fish-shaped pastry
+Yakgwa
+Tteok|songpyeon
+Gyeran-mari|rolled omelette
+Kkakdugi|radish kimchi
+Oi kimchi|cucumber kimchi
+Kongnamul|bean sprouts
+Sigeumchi namul|spinach namul
+Eomuk|fish cake|odeng
+Bokkeumbap
+Samgak Gimbap|triangle kimbap
+Dalgona|dalgona candy|honeycomb candy
+Cass|hite
+Banana milk|korean banana milk
+Sikhye
+Yuja tea|citron tea|yuzu tea
+Barley tea|boricha
+Milkis
+Bun rieu|bún riêu
+Banh canh|bánh canh
+Ca kho to|caramelized fish|clay pot fish
+Thit kho|caramelized pork|thịt kho
+Com ga|chicken rice|cơm gà
+Xoi|xôi
+Chao|cháo|rice porridge
+Banh beo|bánh bèo
+Banh bot loc|bánh bột lọc
+Banh khot|bánh khọt
+Banh chung|bánh chưng
+Nem chua
+Cha lua|chả lụa|vietnamese ham
+Bo la lot|bò lá lốt
+Oc|ốc|snails
+Lau|lẩu|vietnamese hot pot
+Banh flan|bánh flan
+Sinh to|sinh tố|avocado smoothie|smoothie
+Tra da|trà đá|iced tea
+Coconut coffee
+Bia hoi|bia hơi
+333|ba ba ba
+Saigon beer|bia saigon
+Nuoc cham|nước chấm
+Hoisin sauce|hoisin
+Thai Basil
+Rice paper|banh trang
+Jasmine Rice|rice|steamed rice
+Sweet chili sauce
+Thai Wings|fish sauce wings
+Crab Fried Rice
+Tom yum fried rice
+Basil fried rice
+Pad Ped
+Pra ram|rama chicken|swimming rama
+Pad pong karee|curry crab
+Golden triangles|fried tofu
+Thai dumplings|kanom jeeb
+Chive cakes|kanom gui chai
+Shrimp in a blanket|goong hom pha
+Goong Pao
+Pla pao|salt-crusted fish
+Khao Niao|khao niew
+Nam Khao|crispy rice salad
 """, ['Name a Thai, Korean or Vietnamese dish or drink (pad thai territory)'], FOOD)
 simple('londonparis', """
 The Eiffel Tower|eiffel tower|eifel tower|tour eiffel

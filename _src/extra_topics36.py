@@ -148,7 +148,7 @@ Dijon mustard|dijon|mustard
 Hollandaise and béarnaise sauce|hollandaise|bearnaise|hollandaise sauce|bearnaise sauce
 Steak tartare|tartare|beef tartare
 Mussels and fries (moules frites)|moules frites|mussels|moules
-Oysters
+Oysters|huîtres
 Fondue
 Raclette
 Potatoes au gratin (gratin dauphinois)|gratin dauphinois|potatoes au gratin|au gratin potatoes|gratin|scalloped potatoes
@@ -166,7 +166,7 @@ Sole meunière|sole meuniere
 Chateaubriand
 Comté|comte
 Crêpes Suzette|crepes suzette|crepe suzette
-Petit fours|petits fours
+Petit fours|petits fours|petit four
 Meringue
 Yule log (bûche de Noël)|buche de noel|yule log
 King cake (galette des rois)|galette des rois|king cake
@@ -214,6 +214,177 @@ Perrier or Evian|perrier|evian|orangina
 Cider (cidre)|cider|cidre
 Hot chocolate (chocolat chaud)|chocolat chaud|hot chocolate
 Sorbet
+Coquilles Saint-Jacques|coquilles st jacques
+Lobster Thermidor|homard thermidor
+Tournedos Rossini
+Entrecôte|entrecote
+Filet mignon
+Magret de canard|duck breast|canard à l'orange
+Poulet Rôti|roast chicken|poulet roti
+Poule au pot
+Lapin à la moutarde|rabbit|lapin
+Andouillette
+Saucisson|saucisson sec
+Jambon de Bayonne|bayonne ham
+Pistou|soupe au pistou
+Salade Lyonnaise|lyonnaise salad|frisée aux lardons
+Céleri rémoulade|celeri remoulade
+Carottes râpées|carottes rapees
+Oeufs mayonnaise|oeufs mayo
+Oeufs en meurette
+Pipérade|piperade
+Pan bagnat
+Baeckeoffe
+Aligot
+Truffade
+pommes Anna|pommes anna
+Pommes dauphine|pommes duchesse
+Pommes purée|pommes puree|pomme purée
+Hachis Parmentier
+Gougères|gougeres
+Vol-au-vent|vol au vent
+Galette|galette bretonne|buckwheat crepe|galettes
+Far breton
+Chouquette|chouquettes
+Religieuse
+Saint-Honoré|st. honoré|gateau st honore
+Fraisier
+Charlotte
+Riz au lait
+Baba au rhum|rum baba
+Savarin
+Tarte au citron|lemon tart
+Tarte aux pommes
+Tarte aux fraises|strawberry tart
+Calisson|calissons
+Nougat|nougat de montélimar
+Dragées|dragees
+Marrons glacés|marron glace|candied chestnuts
+Pâte de fruits|pate de fruit
+Praline|pralines
+Bêtise De Cambrai
+Pain d'épices|pain d'epices
+Pain de campagne
+Ficelle
+Fougasse
+Pain aux raisins
+Chausson aux pommes|apple turnover
+Merveilleux
+Sablé|sable|sablés bretons
+Tuile|tuiles
+Langue de chat
+Caramel Au Beurre Salé|salted caramel|salted butter caramel
+Velouté|veloute
+Bordelaise
+Rouille
+Rémoulade|remoulade
+Fleur de sel
+Mirepoix
+Gruyère|gruyere
+Reblochon
+Munster
+Époisses|epoisses
+Emmental
+Cantal
+Bleu d'Auvergne
+Fourme d'Ambert
+Morbier
+Mimolette
+Tomme de Savoie|tomme
+Saint-Nectaire
+Pont-l'Évêque|pont l'eveque
+Livarot
+Neufchâtel|neufchatel
+Boursin
+La Vache qui rit|laughing cow
+Beaufort
+Brillat-Savarin
+Saint-André|saint andre
+Vacherin|mont d'or
+Crottin de Chavignol|crottin
+Ossau-iraty
+Chablis
+Sancerre
+Châteauneuf-du-Pape|chateauneuf du pape
+Côtes du Rhône|cotes du rhone
+Rosé|rose|provence rosé
+Sauternes
+Pinot Noir
+Chardonnay
+Merlot
+Cabernet Sauvignon|cabernet
+Sauvignon Blanc
+Muscadet
+Vouvray
+Riesling|alsace riesling
+Gewürztraminer|gewurztraminer
+Crémant|cremant
+Pouilly-Fuissé|pouilly fuisse
+Bénédictine|benedictine
+St-Germain|st germain
+Lillet
+Dubonnet
+Vermouth
+Kronenbourg|1664
+Café crème|cafe creme
+Citron pressé|citron presse
+Diabolo menthe
+Grenadine
+Tisane|verveine
+French 75
+Crudités|crudites
+Amuse-bouche|amuse bouche
+Hors d'oeuvres|hors d'oeuvre
+Canapé|canapes|canapés
+Plateau de fruits de mer|fruits de mer|seafood platter
+Brandade|brandade de morue
+Bourride
+Matelote
+Daube|daube provençale
+Navarin|navarin d'agneau
+Gigot d'agneau|leg of lamb|gigot
+Carré d'agneau|rack of lamb
+Côte de boeuf|cote de boeuf
+Bavette|onglet|hanger steak
+Tête de veau|tete de veau
+Ris de veau|sweetbreads
+Rognons|kidneys
+Tripes à la mode de Caen|tripes
+Pieds de cochon|pied de cochon|pigs feet
+Petit Salé|petit sale aux lentilles
+Lentilles du Puy|lentils|puy lentils
+Flageolets
+Haricots verts|green beans
+Petits pois|peas
+Asperges|asparagus|white asparagus
+Artichaut|artichoke|artichokes
+Endive|endives au jambon
+Poireaux vinaigrette|leeks vinaigrette|leeks
+Champignons|mushrooms
+Cèpes|cepes|porcini
+Morilles|morels
+Radis beurre|radishes with butter|radishes
+Tomates farcies|stuffed tomatoes
+Tian
+Garbure
+Potage|potage parmentier|leek and potato soup
+Soupe de poisson|fish soup
+Crème De Marrons|chestnut cream
+Confiture|jam|bonne maman
+Fromage blanc
+Petit Suisse
+Apéritif|aperitif|apéro|apero
+Taco Français|french tacos|french taco
+Steak haché|steak hache
+Cheval|horse meat
+Pigeon|squab
+Caille|quail
+Pintade|guinea fowl
+Oie|goose
+Sanglier|wild boar
+Chevreuil|venison
+Lièvre à la royale|lievre a la royale|hare
+Ortolan
 """, ['Name a French food or drink'], FOOD)
 simple('honeymoon', """
 Hawaii|maui|oahu|kauai|honolulu|waikiki

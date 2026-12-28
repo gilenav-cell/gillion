@@ -2021,7 +2021,7 @@ Breakfast taco
 Sour cream
 Jalapenos|jalapeno
 Cilantro
-Lime
+Lime|limes|limón
 Hot sauce|cholula|tapatio|valentina
 Corn tortilla
 Flour tortilla
@@ -2041,7 +2041,7 @@ Mexican pizza
 Seven-layer dip|7 layer dip|seven layer dip
 Bean dip
 Walking taco
-Shrimp cocktail|coctel de camaron
+Shrimp cocktail|coctel de camaron|coctel de camarones|campechana
 Sopa de fideo|fideo
 Chamoy
 Dulce de leche|cajeta
@@ -2131,6 +2131,98 @@ Rosca de reyes
 Pan de muerto
 Mazapan
 Pulparindo
+Suadero
+Bistec|bistec ranchero
+Arrachera
+Tampiqueña|carne a la tampiqueña
+Discada
+Cabrito
+Consomé|consome
+Camarones al mojo de ajo|mojo de ajo
+Huachinango a la veracruzana|veracruz-style fish|pescado a la veracruzana
+Garnacha|garnachas
+Torta Ahogada
+Lonche
+Sincronizada|sincronizadas
+Volcán|volcanes|volcan
+Papas con chorizo|papas
+Arroz verde|cilantro lime rice|green rice
+Enchiladas suizas|suizas
+Enchiladas verdes|enchiladas rojas
+Enchiladas Potosinas
+Pipián|pipian
+Mole negro|mole verde|mole amarillo
+Adobo|adobada|carne adobada
+Mixiote|mixiotes
+Caldo Tlalpeño|caldo tlalpeno
+Caldo de camarón|caldo de mariscos|siete mares|caldo de siete mares
+Oaxaca cheese|quesillo|queso oaxaca
+Panela
+Asadero
+Salsa roja|red salsa
+Salsa macha
+Chipotle|chipotle salsa|chipotles in adobo
+Habanero|habanero salsa
+Serrano
+Pickled onions|cebollas encurtidas
+Radishes|rábanos
+Avocado|aguacate
+Tomatillo|tomatillos
+Corn tortillas|flour tortillas|masa
+Totopos
+Taco Shells|hard shell tacos|crispy tacos
+Breakfast tacos
+Wet burrito|smothered burrito|burrito mojado
+California burrito
+Mission burrito
+Carne asada fries
+Puffy tacos|puffy taco
+Tacos dorados
+Tacos de canasta|basket tacos
+Tacos gobernador|gobernador
+Tacos árabes|tacos arabes
+Taco De Adobada
+Machaca con huevo|machacado
+Huevos a la mexicana|huevos con chorizo|chorizo and eggs
+Huevos divorciados
+Huevos motuleños|huevos motulenos
+Polvorones|mexican wedding cookies
+Orejas|orejas pastry
+Marranitos|puerquitos|cochinitos
+Coyotas
+Chongos zamoranos|chongos
+Jericalla
+Gelatina|gelatina de leche
+Pastel de elote|corn cake
+Chocoflan|pastel imposible
+Nieve|nieve de garrafa
+Fresas con crema
+Bionico|biónico
+Fruta con chile|fruit with tajin|mango con chile
+Flor De Calabaza|squash blossoms|squash blossom quesadilla
+Limonada|agua de limón
+Café de olla|cafe de olla
+Tejate
+Tepache
+Pulque
+Tejuino
+Cantarito
+Tequila Sunrise
+Sidral Mundet|sidral
+Sangría Señorial|sangria senorial
+Topo Chico
+Boing
+Rompope
+Ponche|ponche navideño
+Kahlúa|kahlua
+Sopa Seca
+Chili Con Carne|chili
+Sopapilla Cheesecake
+Guisado|guisados|tacos de guisado
+Chicharrón en salsa verde|chicharron en salsa
+Costillas|ribs|costillas en salsa
+Asado De Puerco|asado de boda
+Cortadillo
 """, ['Name a Mexican food'], FOOD)
 simple('winteroly', """
 Skiing|alpine skiing|downhill skiing
