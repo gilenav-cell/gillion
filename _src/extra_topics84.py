@@ -13421,3 +13421,1938 @@ Don Cherry
 Gary Bettman
 Mike Babcock
 """)
+
+# ---- Day 15 ----
+_rare_turn('Name a first name that starts with the letter B (boy or girl)', MIX, 'd_bnames', """
+Brian|bryan
+Benjamin|ben|benny
+Brandon
+Bob|bobby
+Bill|billy
+Brittany|britney
+Barbara|barb
+Betty
+Brad|bradley
+Bruce
+Brenda
+Bella
+Blake
+Bailey
+Brooke
+Brianna|briana
+Beth|bethany
+Bonnie
+Bridget
+Beverly
+Bianca
+Brooklyn
+Brielle
+Beau
+Bennett
+Brody
+Bryce
+Brayden|braden
+Brent
+Brett
+Barry
+Bernard|bernie
+Bart
+Boris
+Booker
+Boyd
+Brock
+Brooks
+Bruno
+Byron
+Baxter
+Beckett
+Benedict
+Benson
+Bentley
+Blaine
+Blair
+Bo
+Bodhi
+Boston
+Bowen
+Brady
+Bram
+Brendan|brenden
+Brennan
+Brice
+Bronson
+Buck
+Bud|buddy
+Burt|bert
+Buster
+Butch
+Barack
+Barney
+Barrett
+Basil
+Bear
+Benicio
+Benito
+Bjorn
+Buzz
+Babette
+Bea|beatrice|beatrix
+Becca
+Belinda
+Belle
+Bernadette
+Bernice
+Bertha
+Bess|bessie
+Betsy
+Bette
+Bettina
+Beulah
+Billie
+Birdie
+Blanche
+Blythe
+Bobbi|bobbie
+Brandi|brandy
+Bree
+Brenna
+Bria
+Briar
+Bridgette
+Brigitte
+Bristol
+Britt
+Bronwyn
+Brynn
+Buffy
+Bunny
+Beatriz
+Bellamy
+Berkley
+Bexley
+Blakely
+Bonita
+Braelyn
+Brinley
+Bambi
+Bao
+Baron
+Bartholomew
+Bastian
+Beckham
+Benji
+Bernardo
+Bishop
+Blaise
+Blaze
+Bode
+Boone
+Brantley
+Braxton
+Braylon
+Breck
+Briggs
+Brixton
+Broderick
+Bryant
+Bryson
+Burke
+Burton
+""", """
+Peter
+Paul
+Patrick
+Pam
+Patricia
+David
+Daniel
+Diana
+Donna
+Vincent
+Victoria
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Will
+Rebecca
+Rob
+Gabe
+Abby
+Deb
+Phil
+""")
+
+_rare_turn('Name something you would find in a bedroom', MIX, 'd_bedroom', """
+Bed
+Pillow|pillows
+Blanket|blankets
+Dresser|chest of drawers
+Closet
+Lamp
+Nightstand|night stand|bedside table
+Sheets|bed sheets
+Mattress
+Alarm clock|clock
+TV|television
+Mirror
+Clothes|clothing
+Comforter|duvet|quilt
+Window
+Curtains|drapes|blinds
+Rug|carpet
+Hangers
+Shoes
+Phone charger|charger
+Books|book
+Desk
+Chair
+Fan|ceiling fan
+Headboard
+Bed frame|box spring
+Pajamas|pjs
+Socks
+Underwear
+Laundry basket|hamper|dirty laundry
+Stuffed animals|teddy bear|stuffed animal
+Pictures|photos|picture frames
+Posters|poster
+Jewelry box|jewelry
+Phone
+Laptop|computer
+Night light|nightlight
+Door
+Light|light switch
+Bookshelf|shelf|shelves
+Toys
+Crib
+Bunk bed
+Throw pillows
+Bedspread
+Pillowcase|pillowcases
+Mattress pad|mattress topper
+Electric blanket|heated blanket
+Weighted blanket
+Sleep mask|eye mask
+Earplugs
+White noise machine|sound machine
+Humidifier
+Air purifier
+Space heater|heater
+Air conditioner|ac
+Thermostat
+Vanity|makeup table
+Makeup
+Perfume|cologne
+Hairbrush|brush
+Watch
+Glasses
+Tissues|kleenex
+Water glass|glass of water|water bottle
+Remote|remote control
+Slippers
+Robe|bathrobe
+Belt|belts
+Ties|tie
+Purse|handbags|bag
+Backpack
+Suitcase|luggage
+Safe
+Trunk|hope chest|chest
+Bench|ottoman
+Armchair|recliner|rocking chair
+Wardrobe|armoire
+Shoe rack
+Drawers
+Candle|candles
+Plants|plant
+Trash can|wastebasket
+Diary|journal
+Bible
+Dog bed|pet bed
+Yoga mat
+Dumbbells|weights
+Guitar
+Game console|video games|xbox|playstation
+Speaker|alexa|echo
+Baby monitor
+Bassinet
+Changing table
+Mobile
+Dollhouse
+Trophy|trophies
+Medals
+Calendar
+Bulletin board|cork board
+Wall art|painting|art
+Tapestry
+String lights|fairy lights|christmas lights
+Canopy
+Dust bunnies|dust
+Smoke detector|smoke alarm
+Outlet
+Vent
+Hooks
+Coat rack
+Ironing board
+Iron
+Lotion
+Medicine|pills
+Retainer|mouth guard
+CPAP machine|cpap
+Heating pad
+Hot water bottle
+Sleeping bag
+Air mattress
+Futon
+Daybed
+Trundle
+Murphy bed
+Waterbed
+""", """
+Stove|oven
+Refrigerator|fridge
+Toilet
+Bathtub
+Shower
+Dishwasher
+Microwave
+Lawn mower
+Car
+Sink
+Washing machine|washer
+Dryer
+Grill
+Toaster
+Blender
+Kitchen table
+Garage door
+Mailbox
+Swing set
+Pool
+Hot tub
+Furnace
+Water heater
+Workbench
+Shovel
+Rake
+Hose
+Pantry
+Counter
+Bicycle
+""")
+
+_rare_turn('Name a movie musical (a film where the characters sing)', POP, 'd_musicals', """
+Grease
+The Sound of Music|sound of music
+The Wizard of Oz|wizard of oz
+Frozen
+Mamma Mia!|mamma mia
+The Lion King|lion king
+Wicked
+La La Land
+The Greatest Showman|greatest showman
+Les Miserables|les misérables|les mis
+Mary Poppins
+West Side Story
+Hairspray
+High School Musical
+Chicago
+Moulin Rouge!|moulin rouge
+Beauty and the Beast
+Aladdin
+The Little Mermaid|little mermaid
+Encanto
+Moana
+Singin' in the Rain|singin in the rain|singing in the rain
+Annie
+Rent
+Hamilton
+Dreamgirls
+The Phantom of the Opera|phantom of the opera
+Cats
+Into the Woods
+Sweeney Todd
+Little Shop of Horrors
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
+Fiddler on the Roof
+My Fair Lady
+Oliver!|oliver
+The King and I|king and i
+Oklahoma!|oklahoma
+South Pacific
+Guys and Dolls
+The Music Man|music man
+Bye Bye Birdie
+Funny Girl
+Hello, Dolly!|hello dolly
+Cabaret
+Evita
+A Star Is Born|star is born
+Fame
+Mamma Mia! Here We Go Again|mamma mia 2|here we go again
+Frozen II|frozen 2
+Tangled
+Coco
+Pocahontas
+Mulan
+Hercules
+The Hunchback of Notre Dame|hunchback of notre dame
+Cinderella
+Snow White and the Seven Dwarfs|snow white
+Sleeping Beauty
+The Jungle Book|jungle book
+Enchanted
+Trolls
+Sing
+The Nightmare Before Christmas|nightmare before christmas
+Willy Wonka & the Chocolate Factory|willy wonka
+Wonka
+Chitty Chitty Bang Bang
+Bedknobs and Broomsticks
+Pete's Dragon|petes dragon
+Newsies
+The Muppet Movie|muppet movie|the muppets
+Meet Me in St. Louis|meet me in st louis
+An American in Paris|american in paris
+White Christmas
+Seven Brides for Seven Brothers
+Gigi
+Carousel
+Kiss Me Kate
+Top Hat
+42nd Street
+Yankee Doodle Dandy
+Easter Parade
+A Chorus Line|chorus line
+All That Jazz
+Jesus Christ Superstar
+Godspell
+Hair
+Tommy
+The Wiz|wiz
+Xanadu
+Grease 2
+Purple Rain
+The Blues Brothers|blues brothers
+Yellow Submarine
+A Hard Day's Night|a hard days night
+The Prince of Egypt|prince of egypt
+Anastasia
+The Swan Princess|swan princess
+South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
+Across the Universe
+Rock of Ages
+Burlesque
+Nine
+Jersey Boys
+The Last Five Years|last five years
+Dear Evan Hansen
+In the Heights
+The Prom|prom
+Tick, Tick... Boom!|tick tick boom
+Matilda the Musical|matilda
+The Color Purple|color purple
+Mean Girls
+Wicked: For Good|wicked for good
+Emilia Perez|emilia pérez
+Joker: Folie a Deux|joker folie a deux|joker 2
+Rocketman
+Sister Act
+School of Rock
+Camp Rock
+Descendants
+Teen Beach Movie
+The Cheetah Girls|cheetah girls
+High School Musical 2
+High School Musical 3
+Annie Get Your Gun
+Calamity Jane
+Brigadoon
+Camelot
+Man of La Mancha
+Paint Your Wagon
+Scrooge
+The Muppet Christmas Carol|muppet christmas carol
+Victor/Victoria|victor victoria
+Yentl
+Dancer in the Dark
+Once
+Sing Street
+Pennies from Heaven
+Cry-Baby|cry baby
+Spirited
+Lyle, Lyle, Crocodile|lyle lyle crocodile
+Vivo
+Over the Moon
+Wish
+KPop Demon Hunters|kpop demon hunters
+Happy Feet
+Corpse Bride
+James and the Giant Peach
+Oliver & Company|oliver and company
+The Princess and the Frog|princess and the frog
+The Aristocats|aristocats
+Alice in Wonderland
+Peter Pan
+Dumbo
+Pinocchio
+""", """
+Titanic
+Star Wars
+The Godfather|godfather
+Jaws
+Jurassic Park
+Forrest Gump
+The Matrix|matrix
+Toy Story
+Shrek
+Finding Nemo
+Home Alone
+Rocky
+Top Gun
+Avatar
+The Dark Knight|dark knight
+Inception
+Gladiator
+Pulp Fiction
+Back to the Future
+E.T.|et
+Ghostbusters
+Die Hard
+Iron Man
+The Avengers|avengers
+Harry Potter|harry potter and the sorcerers stone
+Up
+Cars
+Monsters, Inc.|monsters inc
+The Incredibles|incredibles
+Footloose
+Dirty Dancing
+Pitch Perfect
+Bohemian Rhapsody
+""")
+
+_rare_turn('Name a rock band from the United States', 'Music', 'd_usbands', """
+The Eagles|eagles
+Nirvana
+Aerosmith
+Metallica
+Guns N' Roses|guns n roses|gnr
+The Beach Boys|beach boys
+The Doors|doors
+Van Halen
+Pearl Jam
+Foo Fighters
+Red Hot Chili Peppers|chili peppers|rhcp
+Green Day
+Bon Jovi
+Journey
+Kiss
+Linkin Park
+Lynyrd Skynyrd|skynyrd
+The Killers|killers
+Creedence Clearwater Revival|ccr|creedence
+The Grateful Dead|grateful dead
+Boston
+Chicago
+Kansas
+Styx
+REO Speedwagon|reo speedwagon
+Heart
+Blondie
+Talking Heads
+The Ramones|ramones
+R.E.M.|rem
+Weezer
+Blink-182|blink 182|blink
+The Offspring|offspring
+No Doubt
+Sublime
+311
+Incubus
+System of a Down|soad
+Rage Against the Machine|rage
+Tool
+Korn
+Slipknot
+Limp Bizkit
+Disturbed
+Godsmack
+Staind
+Creed
+3 Doors Down|three doors down
+Matchbox Twenty|matchbox 20
+Goo Goo Dolls
+Third Eye Blind
+Counting Crows
+Hootie & the Blowfish|hootie and the blowfish|hootie
+Dave Matthews Band|dmb
+Phish
+The Black Keys|black keys
+The White Stripes|white stripes
+The Strokes|strokes
+Kings of Leon
+Imagine Dragons
+Twenty One Pilots|21 pilots
+Fall Out Boy
+Panic! at the Disco|panic at the disco
+My Chemical Romance|mcr
+Paramore
+Maroon 5
+OneRepublic|one republic
+The Fray|fray
+Train
+Smashing Pumpkins|the smashing pumpkins
+Soundgarden
+Alice in Chains
+Stone Temple Pilots|stp
+Jane's Addiction|janes addiction
+Motley Crue|mötley crüe
+Poison
+Skid Row
+Twisted Sister
+Quiet Riot
+Ratt
+Cinderella
+Warrant
+Tesla
+Pantera
+Megadeth
+Slayer
+Anthrax
+ZZ Top
+The Allman Brothers Band|allman brothers
+The Doobie Brothers|doobie brothers
+Steely Dan
+Toto
+Cheap Trick
+The Cars|cars
+Tom Petty and the Heartbreakers|tom petty & the heartbreakers|heartbreakers
+Bruce Springsteen and the E Street Band|e street band
+Huey Lewis and the News|huey lewis & the news
+The B-52's|b-52s|b52s
+Devo
+Pixies
+Sonic Youth
+Dinosaur Jr.|dinosaur jr
+The Replacements|replacements
+Husker Du|hüsker dü
+Black Flag
+Dead Kennedys
+Bad Religion
+NOFX
+Rancid
+Misfits
+Social Distortion
+The Velvet Underground|velvet underground
+The Byrds|byrds
+Buffalo Springfield
+Jefferson Airplane
+The Mamas & the Papas|mamas and the papas
+The Monkees|monkees
+Santana
+Grand Funk Railroad|grand funk
+Blue Oyster Cult|blue öyster cult
+The Black Crowes|black crowes
+Live
+Collective Soul
+Candlebox
+Soul Asylum
+Gin Blossoms
+Better Than Ezra
+Everclear
+Eve 6
+Fuel
+Lit
+Sugar Ray
+Smash Mouth
+Hoobastank
+Papa Roach
+P.O.D.|pod
+Evanescence
+Shinedown
+Five Finger Death Punch|ffdp
+Avenged Sevenfold|a7x
+Breaking Benjamin
+Chevelle
+Queens of the Stone Age|qotsa
+Eagles of Death Metal
+Wilco
+The National|national
+Vampire Weekend
+MGMT
+Modest Mouse
+Death Cab for Cutie|death cab
+The Shins|shins
+Yeah Yeah Yeahs
+Interpol
+The Lumineers|lumineers
+Portugal. The Man|portugal the man
+Cage the Elephant
+Foster the People
+Greta Van Fleet
+Jimmy Eat World
+Dashboard Confessional
+Taking Back Sunday
+Brand New
+Good Charlotte
+New Found Glory
+Yellowcard
+All-American Rejects|all american rejects
+Bowling for Soup
+""", """
+The Beatles|beatles
+The Rolling Stones|rolling stones
+Led Zeppelin
+Queen
+Pink Floyd
+The Who|who
+AC/DC|acdc
+U2
+Coldplay
+Oasis
+Radiohead
+Black Sabbath
+Def Leppard
+Rush
+The Police|police
+Iron Maiden
+Nickelback
+Arctic Monkeys
+Muse
+Rammstein
+Scorpions
+INXS
+The Cure|cure
+Genesis
+Deep Purple
+The Clash|clash
+Sum 41
+Three Days Grace
+Barenaked Ladies
+Foreigner
+Fleetwood Mac
+""")
+
+_rare_turn('Name a country that is NOT in Europe', GEO, 'd_noneuro', """
+United States|usa|america|us|united states of america
+China
+Canada
+Mexico
+Japan
+Brazil
+India
+Australia
+Egypt
+South Africa
+Argentina
+South Korea|korea
+Israel
+Saudi Arabia
+Iran
+Iraq
+Thailand
+Vietnam
+Cuba
+New Zealand
+Nigeria
+Kenya
+Colombia
+Peru
+Chile
+Venezuela
+Indonesia
+Philippines
+Pakistan
+Afghanistan
+North Korea
+Turkey|türkiye
+Morocco
+Jamaica
+Ethiopia
+Ghana
+Singapore
+Malaysia
+Taiwan
+United Arab Emirates|uae
+Qatar
+Kuwait
+Jordan
+Lebanon
+Syria
+Yemen
+Oman
+Bahrain
+Bangladesh
+Sri Lanka
+Nepal
+Bhutan
+Myanmar|burma
+Cambodia
+Laos
+Mongolia
+Kazakhstan
+Uzbekistan
+Turkmenistan
+Kyrgyzstan
+Tajikistan
+Algeria
+Tunisia
+Libya
+Sudan
+South Sudan
+Somalia
+Tanzania
+Uganda
+Rwanda
+Burundi
+Democratic Republic of the Congo|congo|drc|republic of the congo
+Angola
+Zambia
+Zimbabwe
+Botswana
+Namibia
+Mozambique
+Madagascar
+Malawi
+Senegal
+Mali
+Niger
+Chad
+Cameroon
+Ivory Coast|cote d'ivoire|côte d'ivoire
+Liberia
+Sierra Leone
+Guinea
+Burkina Faso
+Togo
+Benin
+Gabon
+Mauritania
+Eritrea
+Djibouti
+Lesotho
+Eswatini|swaziland
+Gambia|the gambia
+Mauritius
+Seychelles
+Ecuador
+Bolivia
+Paraguay
+Uruguay
+Guyana
+Suriname
+Panama
+Costa Rica
+Nicaragua
+Honduras
+El Salvador
+Guatemala
+Belize
+Haiti
+Dominican Republic
+Bahamas|the bahamas
+Barbados
+Trinidad and Tobago|trinidad
+Grenada
+Saint Lucia|st lucia
+Antigua and Barbuda|antigua
+Dominica
+Fiji
+Papua New Guinea
+Samoa
+Tonga
+Vanuatu
+Solomon Islands
+Palau
+Micronesia
+Maldives
+Brunei
+East Timor|timor-leste
+Guinea-Bissau
+Equatorial Guinea
+Central African Republic
+Cape Verde|cabo verde
+Comoros
+Sao Tome and Principe|são tomé and príncipe
+Saint Kitts and Nevis|st kitts
+Saint Vincent and the Grenadines|st vincent
+Kiribati
+Tuvalu
+Nauru
+Marshall Islands
+Palestine
+""", """
+France
+Germany
+Italy
+Spain
+United Kingdom|uk|england|great britain|britain
+Ireland
+Portugal
+Greece
+Netherlands|holland
+Belgium
+Switzerland
+Austria
+Sweden
+Norway
+Denmark
+Finland
+Poland
+Ukraine
+Iceland
+Hungary
+Czech Republic|czechia
+Romania
+Croatia
+Scotland
+Russia
+Africa
+Asia
+Hawaii
+Texas
+California
+Puerto Rico
+London
+Antarctica
+""")
+
+# ---- Day 16 ----
+_rare_turn('Name a song with a city, state or country in the title', 'Music', 'd_placesongs', """
+Sweet Home Alabama
+Hotel California
+New York, New York|new york new york
+Empire State of Mind
+California Gurls|california girls
+Georgia on My Mind
+Take Me Home, Country Roads|country roads|take me home country roads
+Born in the U.S.A.|born in the usa
+Africa
+Viva Las Vegas
+Party in the U.S.A.|party in the usa
+California Dreamin'|california dreamin|california dreaming
+Sweet Home Chicago
+Kokomo
+Carolina in My Mind
+California Love
+Walking in Memphis
+Midnight Train to Georgia
+Kansas City
+Chicago
+Philadelphia Freedom
+Streets of Philadelphia
+Detroit Rock City
+Houston
+Miami
+Havana
+London Calling
+Werewolves of London
+Waterloo
+Barcelona
+Budapest
+Paris
+Vienna
+Kashmir
+China Girl
+Back in the U.S.S.R.|back in the ussr
+Ohio
+Oklahoma!|oklahoma
+Tennessee Whiskey
+Georgia
+Texas Hold 'Em|texas hold em
+All My Ex's Live in Texas|all my exs live in texas
+Amarillo by Morning
+Galveston
+Wichita Lineman
+By the Time I Get to Phoenix
+Do You Know the Way to San Jose
+San Francisco (Be Sure to Wear Flowers in Your Hair)|san francisco
+I Left My Heart in San Francisco
+Going to California
+California
+Californication
+Dani California
+L.A. Woman|la woman
+I Love L.A.|i love la
+Hollywood
+Hollywood Nights
+Malibu
+Beverly Hills
+Santa Monica
+Ventura Highway
+Waking Up in Vegas
+Folsom Prison Blues
+Jackson
+Memphis
+Chattanooga Choo Choo
+Tennessee
+Kentucky Rain
+Blue Moon of Kentucky
+My Old Kentucky Home
+Louisiana Saturday Night
+Sweet Virginia
+Carolina
+The Devil Went Down to Georgia|devil went down to georgia
+Rainy Night in Georgia
+Atlanta
+Miami 2017
+Key Largo
+Tallahassee Lassie
+Jersey Girl
+Atlantic City
+New York State of Mind
+New York City
+Manhattan
+Brooklyn
+No Sleep till Brooklyn
+The Boy from New York City
+Autumn in New York
+Fairytale of New York
+Boston
+Massachusetts
+Allentown
+Pennsylvania 6-5000
+Baltimore
+Cleveland Rocks
+Detroit City
+Saginaw, Michigan|saginaw michigan
+Indiana
+Gary, Indiana|gary indiana
+Omaha
+Tulsa Time
+Take Me Back to Tulsa
+Okie from Muskogee
+Texas
+Deep in the Heart of Texas
+The Yellow Rose of Texas|yellow rose of texas
+Luckenbach, Texas|luckenbach texas
+El Paso
+San Antonio Rose
+Dallas
+Albuquerque
+Arizona
+Colorado
+Montana
+Alaska
+North to Alaska
+Hawaii
+Blue Hawaii
+America
+Living in America
+Kids in America
+Surfin' U.S.A.|surfin usa
+R.O.C.K. in the U.S.A.|rock in the usa
+God Bless the U.S.A.|god bless the usa
+God Bless America
+America the Beautiful
+Coming to America
+Mexico
+Tijuana Taxi
+Jamaica Farewell
+Kingston Town
+Panama
+Brazil
+The Girl from Ipanema|girl from ipanema
+Rio
+Copacabana
+Don't Cry for Me Argentina|dont cry for me argentina
+Blame Canada
+O Canada
+London Bridge
+Scotland the Brave
+Galway Girl
+April in Paris
+I Love Paris
+Amsterdam
+Moscow
+Istanbul (Not Constantinople)|istanbul
+Zimbabwe
+China
+Tokyo
+Big in Japan
+Japan
+India
+Bangkok|one night in bangkok
+Vietnam
+Goodnight Saigon
+Australia
+Spain
+Arrivederci Roma
+Belfast
+Jerusalem
+Babylon
+Mesopotamia
+Marrakesh Express
+Casablanca
+Kathmandu|katmandu
+Bali Ha'i|bali hai
+Mississippi
+Mississippi Queen
+Alabama
+Stars Fell on Alabama
+Louisiana
+St. Louis Blues|st louis blues
+Meet Me in St. Louis|meet me in st louis
+Nebraska
+Iowa
+Idaho
+Private Idaho
+Vegas
+Leaving Las Vegas
+Tennessee Waltz
+Kentucky Woman
+Carolina Girls
+Delaware
+Moonlight in Vermont
+Portland, Oregon|portland oregon
+""", """
+Billie Jean
+Thriller
+Bohemian Rhapsody
+Stairway to Heaven
+Imagine
+Hey Jude
+Yesterday
+Smells Like Teen Spirit
+Shake It Off
+Uptown Funk
+Purple Rain
+Like a Rolling Stone
+Respect
+My Girl
+Dancing Queen
+Don't Stop Believin'|dont stop believin|dont stop believing
+Livin' on a Prayer|livin on a prayer
+Sweet Caroline
+Jolene
+Roxanne
+Thunderstruck
+Wonderwall
+Rolling in the Deep
+Bad Guy
+Hello
+Happy
+Old Town Road
+Despacito
+Crazy in Love
+Let It Be
+""")
+
+_rare_turn('Name a TV show about doctors, police or lawyers (a medical, cop or legal show)', POP, 'd_procedurals', """
+Grey's Anatomy|greys anatomy
+Law & Order|law and order
+ER
+House|house md
+CSI|csi crime scene investigation
+Law & Order: SVU|svu|law and order svu|special victims unit
+NCIS
+Scrubs
+Criminal Minds
+Suits
+The Good Doctor|good doctor
+Chicago P.D.|chicago pd
+Chicago Med
+Blue Bloods
+Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
+Better Call Saul
+The Wire|wire
+Cops
+Miami Vice
+Hawaii Five-0|hawaii five o|hawaii 5-0
+Bones
+Castle
+The Mentalist|mentalist
+Monk
+Columbo
+Matlock
+Perry Mason
+NYPD Blue
+Hill Street Blues
+Dragnet
+Adam-12|adam 12
+CHiPs|chips
+T.J. Hooker|tj hooker
+Starsky & Hutch|starsky and hutch
+Kojak
+Cagney & Lacey|cagney and lacey
+Barney Miller
+The Andy Griffith Show|andy griffith show
+Walker, Texas Ranger|walker texas ranger
+In the Heat of the Night
+Homicide: Life on the Street|homicide
+The Shield|shield
+Southland
+The Rookie|rookie
+S.W.A.T.|swat
+9-1-1|911
+Reno 911!|reno 911
+Rizzoli & Isles|rizzoli and isles
+The Closer|closer
+Major Crimes
+Cold Case
+Without a Trace
+Numb3rs|numbers
+CSI: Miami|csi miami
+CSI: NY|csi ny
+NCIS: Los Angeles|ncis la|ncis los angeles
+NCIS: New Orleans|ncis new orleans
+Law & Order: Criminal Intent|criminal intent
+Law & Order: Organized Crime|organized crime
+FBI
+True Detective
+Mindhunter
+Luther
+Broadchurch
+Line of Duty
+Happy Valley
+Bosch
+Justified
+Longmire
+Fargo
+Dexter
+Psych
+Elementary
+Lie to Me
+The Blacklist|blacklist
+Blindspot
+Quantico
+Mare of Easttown
+Will Trent
+High Potential
+Elsbeth
+The Pitt|pitt
+St. Elsewhere|st elsewhere
+M*A*S*H|mash
+Doogie Howser, M.D.|doogie howser
+Chicago Hope
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
+Marcus Welby, M.D.|marcus welby
+General Hospital
+Private Practice
+Nurse Jackie
+Nip/Tuck|nip tuck
+The Resident|resident
+New Amsterdam
+Code Black
+The Night Shift|night shift
+Royal Pains
+Hart of Dixie
+The Mindy Project|mindy project
+Call the Midwife
+Doc Martin
+Doc
+Brilliant Minds
+St. Denis Medical|st denis medical
+Transplant
+Saving Hope
+Emergency!|emergency
+Quincy, M.E.|quincy
+Diagnosis: Murder|diagnosis murder
+Crossing Jordan
+Body of Proof
+The Practice|practice
+Boston Legal
+Ally McBeal
+L.A. Law|la law
+The Good Wife|good wife
+The Good Fight|good fight
+How to Get Away with Murder
+Damages
+The Lincoln Lawyer|lincoln lawyer
+JAG
+Night Court
+Judge Judy
+The People's Court|peoples court
+Bull
+Franklin & Bash|franklin and bash
+Drop Dead Diva
+Harry's Law|harrys law
+Goliath
+Presumed Innocent
+All Rise
+For the People
+Reasonable Doubt
+She-Hulk: Attorney at Law|she-hulk|she hulk
+Daredevil
+Extraordinary Attorney Woo
+Rumpole of the Bailey|rumpole
+Silk
+Ironside
+Hunter
+21 Jump Street
+Nash Bridges
+Third Watch
+The Commish|commish
+Pacific Blue
+Silk Stalkings
+Due South
+Rookie Blue
+Flashpoint
+Shades of Blue
+Gotham
+Life
+Prime Suspect
+Inspector Morse|morse
+Midsomer Murders
+Vera
+Death in Paradise
+The Bill|bill
+Taggart
+A Touch of Frost|touch of frost
+Unforgotten
+The Killing|killing
+The Bridge|bridge
+Live PD|live pd
+On Patrol: Live|on patrol live
+The First 48|first 48
+America's Most Wanted|americas most wanted
+Forensic Files
+Rescue 911
+Trauma: Life in the ER|trauma life in the er
+Untold Stories of the ER|untold stories of the er
+Dr. Pimple Popper|dr pimple popper
+Botched
+My 600-lb Life|my 600 lb life
+The Dr. Oz Show|dr oz
+The Doctors|doctors
+""", """
+Friends
+Seinfeld
+The Office|office
+Game of Thrones
+Stranger Things
+Breaking Bad
+The Simpsons|simpsons
+Survivor
+The Bachelor|bachelor
+Jeopardy!|jeopardy
+Yellowstone
+The Crown|crown
+Succession
+The Big Bang Theory|big bang theory
+Modern Family
+Lost
+The Walking Dead|walking dead
+Mad Men
+The Sopranos|sopranos
+Cheers
+Full House
+SpongeBob SquarePants|spongebob
+American Idol
+Wheel of Fortune
+The West Wing|west wing
+Parks and Recreation|parks and rec
+Ted Lasso
+Chicago Fire
+Station 19
+Firefly
+""")
+
+_rare_turn('Name something you would find in an office or on a desk', MIX, 'd_office', """
+Computer|pc|desktop
+Desk
+Chair|office chair|desk chair
+Pen|pens
+Paper|printer paper
+Stapler
+Phone|telephone|desk phone
+Printer
+Keyboard
+Mouse
+Monitor|screen
+Laptop
+Pencil|pencils
+Notebook|notepad|legal pad
+Paper clips|paperclip|paper clip
+Tape|scotch tape|tape dispenser
+Scissors
+Calendar
+Coffee|coffee mug|coffee cup|mug
+Coffee maker|coffee machine|coffee pot
+Filing cabinet|file cabinet
+Folders|folder|files|file folders
+Sticky notes|post-it notes|post-its|post it notes
+Highlighter|highlighters
+Marker|markers|sharpie
+Whiteboard|dry erase board
+Copier|copy machine|photocopier
+Water cooler
+Trash can|wastebasket|recycling bin
+Lamp|desk lamp
+Calculator
+Stamps|stamp
+Envelopes|envelope
+Rubber bands
+Binder|binders
+Binder clips
+Hole punch
+Ruler
+Eraser
+White-out|wite-out|correction tape|whiteout
+Staples
+Staple remover
+Push pins|thumbtacks|tacks
+Bulletin board|cork board
+Business cards
+Name plate|nameplate|name tag
+Badge|id badge
+Lanyard
+Briefcase
+Backpack|bag
+Clock
+Plant|plants
+Photos|family photos|picture frames|pictures
+Headset|headphones
+Webcam
+Speakerphone|conference phone
+Projector
+Conference table|conference room|meeting room
+Cubicle
+Boss|manager
+Coworkers|employees|people
+Receptionist|secretary
+Fax machine|fax
+Scanner
+Shredder|paper shredder
+Router|wifi
+Server|server room
+Cables|cords|wires
+Power strip|surge protector
+Charger|phone charger
+Mouse pad|mousepad
+USB drive|flash drive|thumb drive
+Hard drive|external hard drive
+Docking station|dock
+Second monitor|dual monitors
+Standing desk
+Footrest
+Desk fan|fan
+Space heater
+Sweater|cardigan|jacket
+Snacks|candy|candy dish|candy jar
+Lunch|lunchbox
+Water bottle
+Tissues|kleenex
+Hand sanitizer
+Lotion
+Mints|gum
+Tea
+Microwave
+Refrigerator|fridge|break room fridge
+Vending machine
+Break room|kitchen
+Elevator
+Window
+Door
+Carpet
+Fluorescent lights|lights
+Thermostat
+Fire extinguisher
+Exit sign
+Mail|inbox|in tray|outbox
+Packages|boxes
+Label maker
+Laminator
+Paper cutter
+Clipboard
+Planner|day planner
+Rolodex
+Letter opener
+Paperweight
+Pen holder|pencil cup|pencil holder
+Desk organizer|drawer organizer
+Drawers|drawer
+Keys
+Safe
+Time clock
+Suggestion box
+Awards|plaque|trophy
+Diploma|degree|certificate
+Motivational poster|poster
+Bookshelf|books
+Manuals|handbook|employee handbook
+Reports|spreadsheets|documents
+Memo|memos
+Email
+Meeting|meetings
+Zoom call|video call
+Presentation|powerpoint
+Paycheck
+Tie
+Stress ball
+Fidget toy|fidget spinner
+Newton's cradle|newtons cradle
+Globe
+Typewriter
+Dictionary
+Coat rack|coat hook
+Umbrella
+Couch|sofa
+Coffee table
+Magazines
+Aquarium|fish tank
+Ping pong table
+""", """
+Bed
+Bathtub
+Shower
+Stove|oven
+Lawn mower
+Toilet
+Swing set
+Pool|swimming pool
+Tractor
+Cow
+Tent
+Campfire
+Surfboard
+Fishing rod
+Barbecue grill|grill
+Roller coaster
+Slide
+Sandbox
+Crib
+Dresser
+Washing machine
+Dryer
+Dishwasher
+Bicycle
+Car
+Garage door
+Chainsaw
+Shovel
+Wheelbarrow
+Hammock
+""")
+
+_rare_turn('Name a famous man singer (a solo artist who is not a rapper)', 'Music', 'd_mensingers', """
+Elvis Presley|elvis
+Michael Jackson|mj
+Frank Sinatra|sinatra
+Prince
+Stevie Wonder
+Elton John|elton
+Justin Bieber|bieber
+Ed Sheeran|sheeran
+Bruno Mars
+The Weeknd|weeknd
+Harry Styles
+Justin Timberlake|timberlake
+Bob Dylan|dylan
+Bruce Springsteen|springsteen
+Billy Joel
+David Bowie|bowie
+Paul McCartney|mccartney
+John Lennon|lennon
+Freddie Mercury
+Johnny Cash
+Garth Brooks
+George Strait
+Usher
+Chris Brown
+John Legend
+Sam Smith
+Shawn Mendes
+Post Malone
+Morgan Wallen
+Luke Combs
+Chris Stapleton
+Marc Anthony
+Enrique Iglesias
+Ricky Martin
+Julio Iglesias
+Luis Miguel
+Michael Buble|michael bublé|buble
+Josh Groban
+Andrea Bocelli|bocelli
+Luciano Pavarotti|pavarotti
+Tony Bennett
+Dean Martin
+Nat King Cole
+Bing Crosby
+Sammy Davis Jr.|sammy davis jr
+Perry Como
+Andy Williams
+Tom Jones
+Engelbert Humperdinck
+Neil Diamond
+Barry Manilow
+Rod Stewart
+Phil Collins
+Sting
+Lionel Richie
+Marvin Gaye
+Otis Redding
+Sam Cooke
+Ray Charles
+James Brown
+Al Green
+Luther Vandross
+Barry White
+Teddy Pendergrass
+Smokey Robinson
+Bill Withers
+Curtis Mayfield
+Isaac Hayes
+Ne-Yo|neyo
+Trey Songz
+Jason Derulo
+Charlie Puth
+Nick Jonas
+Zayn|zayn malik
+Niall Horan
+Louis Tomlinson
+Liam Payne
+Lewis Capaldi
+Hozier
+Benson Boone
+Teddy Swims
+Noah Kahan
+Zach Bryan
+Shaboozey
+Jelly Roll
+Alex Warren
+Conan Gray
+Khalid
+Daniel Caesar
+Frank Ocean
+Miguel
+Giveon
+Bryson Tiller
+Anderson .Paak|anderson paak
+Pharrell Williams|pharrell
+Seal
+Lenny Kravitz
+John Mayer
+Jason Mraz
+Jack Johnson
+James Taylor
+Paul Simon
+Cat Stevens|yusuf
+Jim Croce
+John Denver
+Kenny Rogers
+Willie Nelson
+Waylon Jennings
+Merle Haggard
+Hank Williams
+Tim McGraw
+Kenny Chesney
+Blake Shelton
+Luke Bryan
+Keith Urban
+Brad Paisley
+Alan Jackson
+Toby Keith
+Jason Aldean
+Eric Church
+Thomas Rhett
+Kane Brown
+Sam Hunt
+Darius Rucker
+Randy Travis
+Vince Gill
+Glen Campbell
+Roy Orbison
+Buddy Holly
+Chuck Berry
+Little Richard
+Jerry Lee Lewis
+Fats Domino
+Ricky Nelson
+Bobby Darin
+Paul Anka
+Neil Sedaka
+Frankie Valli
+Tom Petty
+Bryan Adams
+Peter Gabriel
+George Michael
+Rick Astley
+Robbie Williams
+Ozzy Osbourne|ozzy
+Meat Loaf|meatloaf
+Billy Idol
+Bob Seger
+John Mellencamp
+Don Henley
+Glenn Frey
+Eric Clapton
+Van Morrison
+Neil Young
+Leonard Cohen
+Bob Marley
+Harry Belafonte
+Jimmy Buffett
+Kenny Loggins
+Michael Bolton
+Richard Marx
+Huey Lewis
+Rick Springfield
+Bryan Ferry
+Morrissey
+Chris Isaak
+Chris Cornell
+Jack White
+Beck
+Sufjan Stevens
+Father John Misty
+Rob Thomas
+Gavin DeGraw
+Adam Lambert
+Clay Aiken
+Ruben Studdard
+David Cook
+Phillip Phillips
+Scotty McCreery
+Maluma
+J Balvin
+Romeo Santos
+Juanes
+Carlos Vives
+Alejandro Sanz
+Chayanne
+Peso Pluma
+Burna Boy
+Wizkid
+Rema
+Jung Kook|jungkook
+Psy
+Sean Paul
+Shaggy
+Akon
+T-Pain|t pain
+Jeremih
+Mario
+Omarion
+Ginuwine
+Maxwell
+D'Angelo|dangelo
+Babyface
+Bobby Brown
+Brian McKnight
+Keith Sweat
+Johnny Gill
+Peabo Bryson
+Jeffrey Osborne
+James Ingram
+Billy Ocean
+Rick James
+George Benson
+""", """
+Taylor Swift
+Beyonce|beyoncé
+Adele
+Rihanna
+Lady Gaga
+Madonna
+Whitney Houston
+Mariah Carey
+Britney Spears
+Eminem
+Drake
+Jay-Z|jay z
+Kanye West|kanye
+Kendrick Lamar
+Snoop Dogg|snoop
+Tupac|2pac
+The Beatles|beatles
+Queen
+The Rolling Stones|rolling stones
+U2
+Coldplay
+Maroon 5
+One Direction
+BTS
+Backstreet Boys
+NSYNC|*nsync
+Jonas Brothers
+Imagine Dragons
+Bad Bunny
+Travis Scott
+Lil Wayne
+""")
+
+_rare_turn('Name a reptile or an amphibian', SCI, 'd_reptiles', """
+Snake
+Lizard
+Turtle
+Frog
+Alligator|gator
+Crocodile|croc
+Toad
+Iguana
+Chameleon
+Gecko
+Tortoise
+Komodo dragon
+Rattlesnake
+Python
+Cobra|king cobra
+Boa constrictor|boa
+Anaconda
+Salamander
+Newt
+Bullfrog
+Tree frog
+Sea turtle
+Snapping turtle
+Box turtle
+Bearded dragon
+Gila monster
+Monitor lizard|monitor
+Viper
+Copperhead
+Cottonmouth|water moccasin
+Garter snake
+Coral snake
+Black mamba|mamba
+King snake|kingsnake
+Rat snake
+Corn snake
+Milk snake
+Bull snake|gopher snake
+Hognose snake|hognose
+Sidewinder
+Diamondback|diamondback rattlesnake
+Ball python
+Burmese python
+Reticulated python
+Sea snake
+Taipan
+Adder|puff adder
+Asp
+Boomslang
+Bushmaster
+Fer-de-lance|fer de lance
+Krait
+Tiger snake
+Brown snake
+Water snake
+Racer|black racer
+Ribbon snake
+Green snake
+Indigo snake
+Coachwhip
+Anole|green anole
+Skink|blue-tongued skink
+Horned lizard|horned toad|horny toad
+Frilled lizard|frilled-neck lizard|frilled dragon
+Basilisk|jesus lizard
+Chuckwalla
+Thorny devil
+Tegu
+Marine iguana
+Leopard gecko
+Tokay gecko
+Crested gecko
+Day gecko
+Glass lizard|legless lizard
+Slow worm
+Tuatara
+Caiman
+Gharial
+Saltwater crocodile|saltie
+Chinese alligator
+Terrapin|diamondback terrapin
+Painted turtle
+Red-eared slider|slider|red eared slider
+Softshell turtle
+Leatherback|leatherback sea turtle
+Loggerhead
+Green sea turtle|green turtle
+Hawksbill
+Galapagos tortoise|giant tortoise
+Desert tortoise
+Gopher tortoise
+Sulcata|sulcata tortoise|african spurred tortoise
+Russian tortoise
+Alligator snapping turtle
+Musk turtle|stinkpot
+Mud turtle
+Map turtle
+Wood turtle
+Poison dart frog|poison frog|dart frog
+Leopard frog
+Green frog
+Spring peeper|peeper
+Wood frog
+Pickerel frog
+Goliath frog
+Glass frog
+Red-eyed tree frog|red eyed tree frog
+African clawed frog
+Pacman frog|horned frog
+Tomato frog
+Cane toad
+American toad
+Fire-bellied toad|fire bellied toad
+Spadefoot|spadefoot toad
+Surinam toad
+Axolotl
+Hellbender
+Mudpuppy
+Tiger salamander
+Spotted salamander
+Fire salamander
+Giant salamander
+Eastern newt|red eft
+Siren
+Amphiuma
+Caecilian
+Tadpole|pollywog
+Flying dragon|draco
+Jackson's chameleon|jacksons chameleon
+Veiled chameleon
+Panther chameleon
+Uromastyx
+Water dragon|chinese water dragon
+Nile monitor
+Savannah monitor
+""", """
+Dog
+Cat
+Fish|goldfish
+Bird
+Shark
+Whale
+Dolphin
+Bear
+Lion
+Elephant
+Spider
+Scorpion
+Worm|earthworm
+Snail
+Slug
+Eel
+Octopus
+Crab
+Lobster
+Bat
+Mouse
+Rat
+Squirrel
+Dinosaur|t-rex
+Dragon
+Penguin
+Platypus
+Armadillo
+Pangolin
+Centipede
+Leech
+Jellyfish
+Seahorse
+Stingray
+Otter
+""")

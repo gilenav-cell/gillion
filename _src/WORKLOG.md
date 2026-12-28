@@ -981,3 +981,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## RULE from Gil, 27 Dec 8:45pm: "Stop notifying me"
 - Every turn that ends sends him a notification, so NO more per-day wake-ups. Work several days per turn, as few turns as possible, and
   message him only when day 32 is done (or something breaks / needs his decision). Deleted the pending 2-minute wake-up.
+
+## Build 144 - Daily Rare days 13-14 (8-9 Jan). TOOLS: /tmp/days/dNN.py bodies + mkday.py DAY body; shipit.sh runs checks + deploy.
+- d13: cnames, namesongs, bodyparts, twotoms, colleges. d14: scifi, womensingers, fish, costumes, hockey. 90 questions left (days 15-32).
