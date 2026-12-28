@@ -787,7 +787,7 @@ S'mores|smores
 Salad|green salad
 Grilled vegetables|veggies|grilled veggies
 Shrimp|grilled shrimp
-Veggie burger
+Veggie burger|veggie burgers|black bean burger|impossible burger
 Pickles
 Water|bottled water
 Buns
@@ -797,20 +797,19 @@ Relish
 Cheese
 Bacon
 Soda
-Cake
+Cake|flag cake|sheet cake
 Kielbasa
 Chicken legs|drumsticks|chicken thighs
 Jerk chicken
 Hot links
 Beer can chicken
 Cheeseburgers
-Turkey burgers
 Broccoli salad
 Cowboy caviar
 Veggie tray
 Fruit tray
 Pretzels
-Marshmallows
+Marshmallows|roasted marshmallows
 Strawberry shortcake
 Sangria
 Margaritas
@@ -828,14 +827,14 @@ Cookies
 Pie|apple pie
 Guacamole|chips and guac
 Salsa|chips and salsa
-Dip|seven layer dip
+Dip|seven layer dip|chips and dip|french onion dip
 Salmon|grilled salmon|fish
 Pork chops
-Turkey burger
+Turkey burger|turkey burgers
 Sliders
-Baked potato|potatoes
+Baked potato|potatoes|baked potatoes|foil potatoes
 Cupcakes
-Jello|jello salad
+Jello|jello salad|jell-o
 Rolls|garlic bread|bread|texas toast
 Burnt ends
 Collard greens
@@ -869,6 +868,44 @@ Greek salad
 Corn salad
 Pimento cheese
 Corn pudding
+Grilled peppers and onions|peppers and onions|grilled onions
+Spinach dip
+Hummus
+Cheese and crackers
+Caesar salad
+Pea Salad
+Fried chicken
+Corn dogs
+Sloppy joes
+Nachos
+Crawfish|crawfish boil
+Low country boil|shrimp boil|frogmore stew
+Fish fry|fried fish|fried catfish
+French fries|fries
+Onion rings
+Biscuits
+Rice Krispies treats|rice krispie treats
+Key Lime Pie
+Snow cones|sno-cones|shaved ice
+Root beer floats|root beer float
+Cantaloupe|melon|honeydew
+Grapes
+Strawberries|berries
+Peaches
+Cherries
+Tomatoes|lettuce and tomato|lettuce
+Onions|sliced onions
+Sauerkraut
+Jalapeños
+Meatballs
+Charcuterie
+Grilled Asparagus|asparagus
+Whole hog|pig roast|roast pig|whole pig
+Popcorn
+Peanuts
+Sunflower seeds
+Queso
+Tortilla chips
 """, ["Name a food you'd find at a backyard cookout or barbecue"], FOOD)
 simple('wine', """
 Merlot

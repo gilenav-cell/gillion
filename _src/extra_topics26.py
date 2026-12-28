@@ -1585,7 +1585,7 @@ Andes|andes mints
 Peppermint Patties|york|york peppermint patty
 Gumballs|gumball|gumball machine
 Blow Pops|blow pop|charms blow pop
-Carefree
+Carefree|care free
 Bubble Jug
 Brach's|brachs
 After Eight
@@ -1632,7 +1632,7 @@ Project 7
 Mastic|mastic gum
 Chewels
 Bubble Beeper
-Ouch! gum|ouch
+Ouch! gum|ouch|ouch! bubble gum
 Tidal Wave
 Aspergum
 Jolt Gum
@@ -1655,6 +1655,41 @@ Myntz
 VerMints
 Hint Mint
 Newman's Own mints|newmans own
+Trident White
+Orbit White
+Polar Ice
+Hollywood|hollywood chewing gum
+V6
+Chowards|choward's violet|c. howard's
+Fleer|dubble bubble fleer
+Spry
+Xylichew
+Epic|epic dental
+Altoids Smalls
+Mentos Pure Fresh
+Canada Mints|canada mints|necco canada mints
+Bob's Sweet Stripes|soft peppermints
+Red Bird|red bird peppermint puffs
+King Leo
+Sencha Naturals|sencha mints
+Mintia
+Ice Breakers Duo|duo
+Dentyne Fire|fire
+Mint-A-Burst|mintaburst
+Tidal Wave Gum
+Lotte Black Black|black black
+Marukawa
+Vivident
+Daygum
+Brooklyn|brooklyn gum
+Big Babol
+Happydent
+Center Fresh|center fresh
+Boomer
+Chicza
+Adams|adams gum
+Turbo|turbo gum
+Love Is|love is gum
 """, ['Name a brand of gum or mints'], MIX)
 simple('carpart', """
 Engine|motor

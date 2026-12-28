@@ -397,7 +397,7 @@ Green beans
 Onion rings
 Corn|corn on the cob|creamed corn
 Caesar salad
-Bread|rolls|dinner rolls|bread basket
+Bread|rolls|dinner rolls|bread basket|dinner roll
 Sweet potato|sweet potato fries|baked sweet potato
 Soup|soup of the day|french onion soup
 Mushrooms|sauteed mushrooms
@@ -450,7 +450,7 @@ Cauliflower|roasted cauliflower
 Broccolini
 Kale
 Roasted beets|beets
-Peas
+Peas|sugar snap peas|snow peas
 Lima beans
 Edamame
 Fried rice
@@ -477,6 +477,27 @@ Bok choy
 Kimchi
 Naan
 Hummus
+Lyonnaise potatoes
+Black-eyed peas
+Pinto beans
+Wild rice
+Fettuccine Alfredo|alfredo
+Buttered Noodles|egg noodles
+Butternut squash
+Caprese salad|caprese
+Spinach salad
+Greek salad
+Chopped salad
+Corn pudding|corn casserole|corn soufflé
+Elote|street corn|mexican street corn
+Fried apples|cinnamon apples
+Breadsticks
+Loaded mashed potatoes
+Cheesy broccoli|broccoli and cheese|broccoli casserole
+Green bean casserole
+Squash casserole
+Hashbrown casserole
+Red beans and rice
 """, """
 Steak
 Cheesecake

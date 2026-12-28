@@ -1478,7 +1478,7 @@ Juice box|juicy juice|juice boxes
 Hi-C|hi c|ecto cooler
 Kool-Aid Jammers|kool aid bursts|kool aid|kool aid jammers
 Handi-Snacks|handi snacks|cheese and crackers|handi snack
-Applesauce pouch|gogo squeez|applesauce cup|motts
+Applesauce pouch|gogo squeez|applesauce cup|motts|applesauce
 Fruit cup|dole fruit cup|fruit cups
 Star Crunch
 Fudge Rounds
@@ -1522,9 +1522,9 @@ Famous Amos
 Little Bites|mini muffins
 Airheads
 Warheads
-Z Bar|clif kid|zbar
+Z Bar|clif kid|zbar|clif kid zbar
 Pirate's Booty
-SunChips
+SunChips|sun chips
 Funyuns
 Bugles
 Combos
@@ -1534,7 +1534,7 @@ Entenmann's|entenmanns
 Drake's cakes|drakes|devil dogs|ring dings|yodels|funny bones
 MoonPie|moon pie|moon pies
 Nabs (peanut butter crackers)|nabs|peanut butter crackers|austin crackers
-Nutri-Grain bars|nutri grain|nutrigrain
+Nutri-Grain bars|nutri grain|nutrigrain|nutri-grain bar
 Bagel Bites
 Pizza Rolls|totinos pizza rolls|totinos
 Hot Pockets|hot pocket
@@ -1548,11 +1548,11 @@ Little Hugs|hugs|barrel juice
 Squeezit|squeeze it|squeezits
 Trix yogurt
 Danimals
-Jell-O cups|jello cup|jello
+Jell-O cups|jello cup|jello|jell-o cup
 Raisins|sun maid|sunmaid
 Cuties|halos|clementines
 Shark Bites
-String Thing
+String Thing|fruit string thing
 Yogos
 Kudos
 Ring Pops|ring pop
@@ -1586,6 +1586,46 @@ Bug Juice
 Pop Rocks
 Bubble Tape|hubba bubba
 Kind bar
+Gardetto's
+Celery
+Orange|clementine|orange slices
+Nutter Butter
+Keebler Fudge Stripes
+Vienna Fingers
+Soft Batch
+Otis Spunkmeyer muffin|otis spunkmeyer
+Drake's Coffee Cakes|coffee cakes
+Strawberry Shortcake Rolls
+Devil Cremes|devil squares
+Raisin Creme Pies
+Pumpkin Delights
+Pingüinos|pinguinos
+Kit Kat
+Fun-size candy|fun size candy bar|snickers
+M&M's|m&ms
+Mott's Fruit Snacks
+Annie's bunnies|annie's|cheddar bunnies
+Milano
+Veggie Chips
+Sunflower seeds
+Peanuts|planters
+Pb Crisps|p.b. crisps
+Cereal Bar|milk and cereal bar|cereal
+Hostess Pudding Pies|pudding pies
+Keebler Magic Middles|magic middles
+Giggles cookies|giggles
+Hydrox
+Doo Dads
+Cheese Nips
+Better Cheddars
+Chicken in a Biskit
+Wheat Thins
+Triscuits|triscuit
+Club crackers
+Quaker rice cakes|rice cakes
+Belvita|belvita biscuits
+Made Good|madegood
+That's It|that's it fruit bar
 """, ['Name a lunchbox snack or snack cake (the stuff kids trade at school)'], MIX)
 simple('emotion', """
 Happy|happiness|joy|joyful

@@ -1209,3 +1209,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 219 - deepen_90: villain 106->~154, batvillain 60->~144, sidekick 127->324.
 - NEXT: food leftovers (potato, appetizer, gum, cookout, lunchbox + italian/baking/thanksgiving names to look up with node regen.js -> rare_sizes.txt), then d_ Daily lists, Daily days 29-32 Rare, final report.
+
+## Build 220 - deepen_91: thanksgiving 74->~114, potato 83->~153, nut 61->81 (one-line list, edited by hand), baking 93->148.
+- NEXT: dinnerside, gum, cookout, lunchbox, holidaytreat, drinkbrand, italian, appetizer; then d_ Daily lists, Daily days 29-32 Rare, final report.
