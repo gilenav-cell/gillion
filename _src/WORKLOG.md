@@ -977,3 +977,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 142 - Daily Rare day 12 (7 Jan)
 - d_60ssongs 349, d_familyfilms 261, d_eurocities 259, d_jobs 346, d_coaches 350. Used now also: 1960s songs, live-action family films, European cities, jobs, coaches.
 - 100 questions left (days 13-32).
+
+## RULE from Gil, 27 Dec 8:45pm: "Stop notifying me"
+- Every turn that ends sends him a notification, so NO more per-day wake-ups. Work several days per turn, as few turns as possible, and
+  message him only when day 32 is done (or something breaks / needs his decision). Deleted the pending 2-minute wake-up.

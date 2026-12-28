@@ -11459,3 +11459,1965 @@ Mickey Goldmill|mickey
 Gordon Bombay|coach bombay
 Norman Dale
 """)
+
+# ---- Day 13 ----
+_rare_turn('Name a first name that starts with the letter C (boy or girl)', MIX, 'd_cnames', """
+Chris|christopher
+Charles|charlie|chuck
+Christina|christine|chris
+Catherine|cathy|cate
+Chloe
+Charlotte
+Carter
+Caleb
+Cameron
+Connor|conor
+Cody
+Carl
+Carlos
+Chad
+Craig
+Colin|collin
+Cole
+Chase
+Caroline
+Carol|carole
+Cindy|cynthia
+Claire|clare
+Clara
+Crystal
+Courtney
+Cassandra|cassie
+Carrie
+Candace|candice
+Carmen
+Cecilia
+Celeste
+Celine
+Chelsea
+Cheryl
+Christy
+Colleen
+Connie
+Cora
+Camila|camilla
+Callie
+Cali
+Cadence
+Calvin
+Cesar
+Cedric
+Clarence
+Clark
+Clay|clayton
+Clifford|cliff
+Clint|clinton
+Clyde
+Colby
+Colton
+Conrad
+Cooper
+Corey|cory
+Cornelius
+Curtis
+Cyrus
+Cash
+Cason
+Cassius
+Cayden
+Cecil
+Chance
+Chandler
+Channing
+Chester
+Christian
+Cillian
+Claude
+Clement
+Cleveland
+Coby
+Cohen
+Coleman
+Cornell
+Cortez
+Cruz
+Cullen
+Cy
+Calista
+Camille
+Candy
+Cara
+Carissa
+Carla
+Carlotta
+Carly|carlie
+Carolina
+Carolyn
+Casey
+Cat
+Catalina
+Cathleen
+Cayla
+Cece
+Celia
+Chanel
+Chantal|chantel
+Charity
+Charlene
+Charlize
+Charmaine
+Chastity
+Cher
+Cherie
+Cherish
+Cheyenne
+Chiara
+China
+Ciara
+Cierra
+Claudia
+Clementine
+Cleo
+Coco
+Colette
+Constance
+Coral
+Coraline
+Cordelia
+Corinne
+Cosette
+Cristina
+Cybill
+Caden
+Cain
+Cal
+Callum
+Camden
+Carmelo
+Carson
+Casper
+Cassidy
+Cato
+Chet
+Chip
+Clive
+Colt
+Cormac
+Cosmo
+Creed
+Crew
+Cristiano
+Curt
+Cyril
+Caitlyn
+Calliope
+Cambria
+Carys
+Catrina
+Cecily
+Chaya
+Chelsey
+Christa
+Citlali
+Clarissa
+Clarice
+Concetta
+Consuelo
+Corina
+Cyndi
+""", """
+Kevin
+Kyle
+Karen
+Katie
+Kim
+Kayla
+Keith
+Kelly
+Sarah
+Sam
+Steve
+Sophia
+John
+Mary
+Michael
+David
+Jennifer
+James
+Robert
+Linda
+Emily
+Daniel
+Zoe
+Xavier
+Seth
+Kaitlyn
+Kristen
+Kurt
+Kirk
+Karl
+""")
+
+_rare_turn("Name a song with a woman's first name in the title", 'Music', 'd_namesongs', """
+Billie Jean
+Jolene
+Sweet Caroline
+Roxanne
+Hey There Delilah
+Layla
+Come On Eileen
+Jessie's Girl|jessies girl
+Proud Mary
+Mary Had a Little Lamb
+Barbara Ann
+Peggy Sue
+Good Golly, Miss Molly|good golly miss molly
+Rosanna
+Gloria
+Sara|sara smile
+Angie
+Michelle
+Eleanor Rigby
+Lucy in the Sky with Diamonds|lucy in the sky
+Lovely Rita
+Dear Prudence
+Julia
+Martha My Dear
+Carrie|carrie anne
+Rhiannon
+Beth
+Amanda
+Sherry|oh sherrie
+Mandy
+Brandy (You're a Fine Girl)|brandy
+Maggie May
+Lola
+Mony Mony
+Help Me, Rhonda|help me rhonda
+Runaround Sue
+Wake Up Little Susie
+Long Tall Sally
+Lucille
+Maybellene
+Donna
+Diana
+Oh! Carol|oh carol
+Cecilia
+Sweet Jane
+Suzanne
+Alison
+Valerie
+Rosalita
+Oh Sheila
+Jenny from the Block
+867-5309/Jenny|jenny|867-5309
+Stacy's Mom|stacys mom
+Angie Baby
+Delta Dawn
+Sweet Melissa|melissa
+Jessica
+Along Comes Mary
+Mary Jane's Last Dance|mary janes last dance
+Mary, Did You Know?|mary did you know
+The Wind Cries Mary|wind cries mary
+Amie
+Emily
+Georgia on My Mind
+Sweet Georgia Brown
+Sweet Virginia
+Dirty Diana
+Annie's Song|annies song
+Cracklin' Rosie|cracklin rosie
+Ruby Tuesday
+Ruby, Don't Take Your Love to Town|ruby dont take your love to town
+Ruby
+Elvira
+Maria Maria
+Maria
+Ave Maria
+Take a Letter Maria
+Chiquitita
+Nikita
+Athena
+Pictures of Lily
+Mustang Sally
+Lay Down Sally
+My Sharona
+Veronica
+Sweet Lorraine
+Sweet Adeline
+Clementine|oh my darling clementine
+Oh! Susanna|oh susanna
+Goodnight, Irene|goodnight irene
+Hello, Dolly!|hello dolly
+Mame
+Matilda|waltzing matilda
+Bette Davis Eyes
+Elenore
+Windy
+Wendy
+Caroline, No|caroline no
+Iris
+Jane Says
+Janie's Got a Gun|janies got a gun
+Polly
+Rosa Parks
+Kim
+Hailie's Song|hailies song
+Brenda's Got a Baby|brendas got a baby
+Annie
+Sadie Hawkins Dance
+Meet Virginia
+Delilah
+Laura
+Betty
+Dorothea
+Marjorie
+Carolina
+Sweet Annie
+Josephine
+Olivia
+Diane|jack and diane|jack & diane
+Amy
+Barbara Streisand|barbra streisand
+Black Betty
+Judy in Disguise
+Suite: Judy Blue Eyes|judy blue eyes
+Peg
+Josie
+Charlotte Sometimes
+Sheila
+Tracy
+Denise|denis
+Hazel
+Angelina
+Corrina, Corrina|corrina corrina
+Visions of Johanna
+Ophelia
+Evangeline
+Anna (Go to Him)|anna
+Darling Nikki
+""", """
+Hey Jude
+Johnny B. Goode|johnny b goode
+Daniel
+Bennie and the Jets
+Levon
+Fernando
+Stan
+Jeremy
+Hey Joe
+Bad, Bad Leroy Brown|bad bad leroy brown
+Me and Bobby McGee
+Louie Louie
+Tom Sawyer
+Buddy Holly
+Alejandro
+Bohemian Rhapsody
+Thriller
+Yesterday
+Imagine
+Hotel California
+Stairway to Heaven
+Shake It Off
+Uptown Funk
+Smells Like Teen Spirit
+Mickey
+Mrs. Robinson
+Lady Madonna
+Mamma Mia
+Ms. Jackson
+Dear Mama
+""")
+
+_rare_turn('Name a part of the human body you can see from the outside', SCI, 'd_bodyparts', """
+Arm|arms
+Leg|legs
+Head
+Hand|hands
+Foot|feet
+Eye|eyes
+Nose
+Mouth
+Ear|ears
+Finger|fingers
+Toe|toes
+Knee|knees
+Elbow|elbows
+Shoulder|shoulders
+Neck
+Back
+Chest
+Stomach|belly|tummy|abdomen
+Hair
+Face
+Thumb|thumbs
+Wrist|wrists
+Ankle|ankles
+Hip|hips
+Chin
+Cheek|cheeks
+Forehead
+Lips|lip
+Teeth|tooth
+Tongue
+Eyebrow|eyebrows
+Eyelash|eyelashes
+Eyelid|eyelids
+Fingernail|fingernails|nails|nail
+Toenail|toenails
+Heel|heels
+Thigh|thighs
+Calf|calves
+Shin|shins
+Palm|palms
+Knuckle|knuckles
+Belly button|navel|bellybutton
+Butt|buttocks|bottom|rear|backside
+Waist
+Armpit|armpits|underarm
+Forearm|forearms
+Bicep|biceps
+Tricep|triceps
+Skin
+Scalp
+Jaw|jawline
+Nostril|nostrils
+Earlobe|earlobes
+Temple|temples
+Throat
+Adam's apple|adams apple
+Collarbone|clavicle
+Ribs|rib cage|ribcage
+Abs|six pack|abdominals
+Pecs|pectorals
+Breast|breasts
+Nipple|nipples
+Groin
+Pinky|pinkie|little finger
+Index finger|pointer finger
+Ring finger
+Middle finger
+Big toe
+Pinky toe|little toe
+Sole|soles
+Arch
+Instep
+Achilles tendon|achilles heel|achilles
+Hamstring|hamstrings
+Quad|quads|quadriceps
+Glutes
+Lower back
+Spine
+Shoulder blade|shoulder blades
+Nape|back of the neck
+Dimple|dimples
+Freckle|freckles
+Mole
+Birthmark
+Wrinkle|wrinkles
+Beard
+Mustache|moustache
+Sideburns
+Gums
+Pupil|pupils
+Iris
+Cuticle|cuticles
+Fingertip|fingertips
+Fingerprint|fingerprints
+Crown
+Hairline
+Bridge of the nose|bridge
+Upper lip|philtrum
+Cheekbone|cheekbones
+Brow
+Funny bone
+Kneecap
+Trapezius|traps
+Deltoid|delts
+Lats
+Obliques|love handles
+Torso|trunk
+Limb|limbs
+Pores|pore
+Vein|veins
+Tonsils|uvula
+Tear duct|tear ducts
+Whites of the eyes|sclera
+""", """
+Heart
+Brain
+Lungs|lung
+Liver
+Kidney|kidneys
+Stomach lining
+Intestines|intestine
+Pancreas
+Bladder
+Spleen
+Gallbladder
+Appendix
+Esophagus
+Thyroid
+Bone marrow
+Blood
+Skeleton
+Skull
+Femur
+Uterus
+Ovaries
+Prostate
+Spinal cord
+Nerves
+Arteries
+Tail
+Wing|wings
+Paw|paws
+Hoof
+Fin
+Trunk of an elephant
+Beak
+Claw|claws
+Horn|horns
+Antlers
+""")
+
+_rare_turn('Name a movie starring Tom Hanks or Tom Cruise', POP, 'd_twotoms', """
+Forrest Gump
+Top Gun
+Toy Story
+Mission: Impossible|mission impossible
+Cast Away|castaway
+Saving Private Ryan
+Top Gun: Maverick|top gun maverick|maverick
+Big
+Jerry Maguire
+Apollo 13
+The Green Mile|green mile
+Risky Business
+A Few Good Men|few good men
+Rain Man
+Catch Me If You Can
+The Da Vinci Code|da vinci code
+Sleepless in Seattle
+You've Got Mail|youve got mail
+Philadelphia
+A League of Their Own|league of their own
+The Polar Express|polar express
+Captain Phillips
+Sully
+Toy Story 2
+Toy Story 3
+Toy Story 4
+The Terminal|terminal
+Splash
+Turner & Hooch|turner and hooch
+The 'Burbs|the burbs|burbs
+Bachelor Party
+The Money Pit|money pit
+Dragnet
+Joe Versus the Volcano|joe vs the volcano
+That Thing You Do!|that thing you do
+Road to Perdition
+The Ladykillers|ladykillers
+Charlie Wilson's War|charlie wilsons war
+Angels & Demons|angels and demons
+Inferno
+Larry Crowne
+Extremely Loud & Incredibly Close|extremely loud and incredibly close
+Cloud Atlas
+Saving Mr. Banks|saving mr banks
+Bridge of Spies
+The Post|post
+A Beautiful Day in the Neighborhood|beautiful day in the neighborhood
+Greyhound
+News of the World
+Finch
+Elvis
+A Man Called Otto|man called otto
+Pinocchio
+Asteroid City
+Here
+The Circle|circle
+A Hologram for the King|hologram for the king
+Punchline
+Nothing in Common
+Volunteers
+The Man with One Red Shoe|man with one red shoe
+The Bonfire of the Vanities|bonfire of the vanities
+Days of Thunder
+Cocktail
+The Color of Money|color of money
+Born on the Fourth of July
+Far and Away
+The Firm|firm
+Interview with the Vampire
+Mission: Impossible 2|mission impossible 2
+Mission: Impossible III|mission impossible 3|mission impossible iii
+Mission: Impossible - Ghost Protocol|ghost protocol
+Mission: Impossible - Rogue Nation|rogue nation
+Mission: Impossible - Fallout|fallout|mission impossible fallout
+Mission: Impossible - Dead Reckoning|dead reckoning
+Mission: Impossible - The Final Reckoning|final reckoning|the final reckoning
+Eyes Wide Shut
+Magnolia
+Vanilla Sky
+Minority Report
+The Last Samurai|last samurai
+Collateral
+War of the Worlds
+Lions for Lambs
+Valkyrie
+Tropic Thunder
+Knight and Day
+Rock of Ages
+Jack Reacher
+Jack Reacher: Never Go Back|jack reacher never go back|never go back
+Oblivion
+Edge of Tomorrow|live die repeat
+The Mummy|mummy
+American Made
+The Outsiders|outsiders
+Taps
+All the Right Moves
+Legend
+Losin' It|losin it
+Endless Love
+The Simpsons Movie|simpsons movie
+Cars
+Radio Flyer
+The Great Buck Howard|great buck howard
+Ithaca
+The Phoenician Scheme|phoenician scheme
+""", """
+Titanic
+The Shawshank Redemption|shawshank redemption|shawshank
+Jurassic Park
+Star Wars
+The Godfather|godfather
+Pulp Fiction
+The Matrix|matrix
+Gladiator
+Inception
+The Dark Knight|dark knight
+Home Alone
+Rocky
+Die Hard
+Braveheart
+Fight Club
+Ocean's Eleven|oceans eleven
+Good Will Hunting
+The Bourne Identity|bourne identity
+Iron Man
+Avatar
+Jaws
+Back to the Future
+Ghostbusters
+Pretty Woman
+Dirty Dancing
+Footloose
+The Truman Show|truman show
+Men in Black
+Independence Day
+Indiana Jones|raiders of the lost ark
+""")
+
+_rare_turn('Name a college or university in the United States', GEO, 'd_colleges', """
+Harvard|harvard university
+Yale
+Stanford
+Princeton
+MIT|massachusetts institute of technology
+Duke
+Notre Dame|university of notre dame
+Ohio State|ohio state university|osu
+Michigan|university of michigan
+Alabama|university of alabama
+Texas|university of texas|ut austin|ut
+UCLA
+USC|university of southern california
+Florida|university of florida|uf
+Georgia|university of georgia|uga
+Penn State|penn state university
+Columbia
+Cornell
+Brown
+Dartmouth
+Penn|university of pennsylvania|upenn
+North Carolina|unc|university of north carolina|unc chapel hill
+Virginia|uva|university of virginia
+Virginia Tech|vt
+NYU|new york university
+Boston College|bc
+Boston University|bu
+Georgetown
+Northwestern
+Vanderbilt
+Rice
+Johns Hopkins
+Caltech|california institute of technology
+UC Berkeley|berkeley|cal|university of california berkeley
+Chicago|university of chicago
+Clemson
+LSU|louisiana state
+Auburn
+Tennessee|university of tennessee
+Oklahoma|university of oklahoma
+Texas A&M|texas a and m|a&m
+Florida State|fsu
+Miami|university of miami
+Oregon|university of oregon
+Washington|university of washington|uw
+Wisconsin|university of wisconsin
+Michigan State|msu
+Purdue
+Indiana|indiana university|iu
+Illinois|university of illinois
+Iowa|university of iowa
+Minnesota|university of minnesota
+Nebraska
+Kansas|university of kansas|ku
+Kentucky|university of kentucky|uk
+Louisville
+Arkansas
+Ole Miss|university of mississippi
+Mississippi State
+South Carolina|university of south carolina
+Missouri|mizzou
+Colorado|university of colorado|cu boulder
+Arizona|university of arizona
+Arizona State|asu
+Utah|university of utah
+BYU|brigham young
+Baylor
+TCU|texas christian
+Texas Tech
+SMU|southern methodist
+Houston|university of houston
+Syracuse
+Pittsburgh|pitt
+West Virginia|wvu
+Maryland|university of maryland
+Rutgers
+UConn|connecticut|university of connecticut
+Villanova
+Gonzaga
+Marquette
+Xavier
+Butler
+Creighton
+Wake Forest
+NC State|north carolina state
+Georgia Tech
+Tulane
+Emory
+Howard
+Morehouse
+Spelman
+Liberty
+James Madison|jmu
+VCU|virginia commonwealth
+William & Mary|william and mary
+Richmond|university of richmond
+George Mason
+Old Dominion|odu
+Navy|naval academy|us naval academy
+Army|west point
+Air Force|air force academy
+Carnegie Mellon
+Tufts
+Brandeis
+Amherst
+Williams
+Swarthmore
+Wesleyan
+Vassar
+Juilliard
+Berklee
+UC San Diego|ucsd
+UC Davis
+UC Santa Barbara|ucsb
+UC Irvine|uci
+San Diego State|sdsu
+Fresno State
+Boise State
+Oregon State
+Washington State|wsu
+Iowa State
+Kansas State|k-state
+Oklahoma State
+Cincinnati
+Temple
+Drexel
+Fordham
+St. John's|st johns
+Seton Hall
+Providence
+Dayton
+Memphis
+UCF|central florida
+USF|south florida
+UNLV
+Nevada
+Hawaii|university of hawaii
+Alaska
+Montana
+Wyoming
+New Mexico
+Vermont|uvm
+Maine
+New Hampshire|unh
+UMass|massachusetts
+Delaware
+Northeastern
+George Washington|gw
+American|american university
+Grambling
+Florida A&M|famu
+Tuskegee
+Hampton
+Norfolk State
+North Carolina A&T|nc a&t
+Appalachian State|app state
+East Carolina|ecu
+Coastal Carolina
+Marshall
+Toledo
+Akron
+Kent State
+Bowling Green
+Ball State
+Northern Illinois
+Western Michigan
+Central Michigan
+Eastern Michigan
+Colorado State
+Utah State
+San Jose State
+Pepperdine
+Loyola Chicago|loyola
+DePaul
+Saint Louis|slu
+Santa Clara
+""", """
+Oxford
+Cambridge
+McGill
+Toronto|university of toronto
+Sorbonne
+Hogwarts
+Monsters University
+Faber College
+Greendale
+Eton
+London School of Economics|lse
+Trinity College Dublin
+Edinburgh
+Heidelberg
+Tokyo|university of tokyo
+Peking University
+UBC|british columbia
+Waterloo
+Melbourne
+Sydney
+Imperial College
+St Andrews
+Salamanca
+Bologna
+Xavier's School|xavier institute
+Starfleet Academy
+Bayside High
+Rydell High
+Springfield Elementary
+Harvard-Westlake
+""")
+
+# ---- Day 14 ----
+_rare_turn('Name a science fiction movie', POP, 'd_scifi', """
+Star Wars
+The Matrix|matrix
+Avatar
+E.T. the Extra-Terrestrial|et|e.t.
+Jurassic Park
+Back to the Future
+Alien
+The Terminator|terminator
+Interstellar
+Inception
+Star Trek
+Blade Runner
+2001: A Space Odyssey|2001|2001 a space odyssey
+Men in Black
+Independence Day
+The Empire Strikes Back|empire strikes back
+Terminator 2: Judgment Day|terminator 2|t2
+Aliens
+Dune
+The Martian|martian
+Gravity
+Arrival
+Planet of the Apes
+Close Encounters of the Third Kind|close encounters
+War of the Worlds
+Total Recall
+RoboCop|robocop
+Predator
+The Fifth Element|fifth element
+Minority Report
+I, Robot|i robot
+WALL-E|wall-e|walle
+District 9
+Edge of Tomorrow
+Looper
+Ex Machina
+Her
+Gattaca
+Contact
+Armageddon
+Deep Impact
+The Day After Tomorrow|day after tomorrow
+I Am Legend
+A Quiet Place|quiet place
+Signs
+Cloverfield
+Super 8
+Pacific Rim
+Transformers
+Tron
+Tron: Legacy|tron legacy
+The Hunger Games|hunger games
+Divergent
+The Maze Runner|maze runner
+Ready Player One
+Blade Runner 2049
+Mad Max: Fury Road|fury road|mad max
+Guardians of the Galaxy
+Return of the Jedi
+The Force Awakens|force awakens
+Rogue One
+The Phantom Menace|phantom menace
+Star Trek II: The Wrath of Khan|wrath of khan
+Galaxy Quest
+Spaceballs
+Starship Troopers
+Stargate
+Dark City
+The Thing|thing
+They Live
+Escape from New York
+Logan's Run|logans run
+Soylent Green
+Westworld
+Silent Running
+Forbidden Planet
+The Day the Earth Stood Still|day the earth stood still
+Invasion of the Body Snatchers
+Metropolis
+A Clockwork Orange|clockwork orange
+Akira
+Ghost in the Shell
+Children of Men
+Snowpiercer
+Elysium
+Oblivion
+Prometheus
+Moon
+Sunshine
+Solaris
+Annihilation
+Tenet
+Source Code
+Limitless
+Lucy
+Chappie
+Upgrade
+Passengers
+Ad Astra
+Life
+Sphere
+The Abyss|abyss
+Cocoon
+Short Circuit
+Flight of the Navigator
+The Last Starfighter|last starfighter
+Enemy Mine
+Dune: Part Two|dune part two|dune 2
+Avatar: The Way of Water|way of water|avatar 2
+Jurassic World
+The Lost World: Jurassic Park|lost world
+Godzilla
+Honey, I Shrunk the Kids|honey i shrunk the kids
+Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
+Back to the Future Part II|back to the future 2
+Hot Tub Time Machine
+Timecop
+12 Monkeys|twelve monkeys
+Donnie Darko
+Eternal Sunshine of the Spotless Mind|eternal sunshine
+The Truman Show|truman show
+Demolition Man
+Judge Dredd
+Equilibrium
+V for Vendetta
+The Island|island
+Surrogates
+In Time
+The Adjustment Bureau|adjustment bureau
+Paycheck
+A.I. Artificial Intelligence|ai|a.i.
+Bicentennial Man
+The Iron Giant|iron giant
+Lilo & Stitch|lilo and stitch
+Treasure Planet
+Zathura
+Ender's Game|enders game
+Jupiter Ascending
+John Carter
+Battleship
+Cowboys & Aliens|cowboys and aliens
+Paul
+Mars Attacks!|mars attacks
+Coneheads
+The Blob|blob
+The Fly|fly
+Event Horizon
+Pitch Black
+The Chronicles of Riddick|riddick
+Serenity
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+Everything Everywhere All at Once|everything everywhere
+Nope
+Don't Look Up|dont look up
+Free Guy
+The Creator|creator
+M3GAN|megan
+Project Hail Mary
+Mickey 17
+Alien: Romulus|alien romulus
+Predator: Badlands|predator badlands
+The Wild Robot|wild robot
+Big Hero 6
+Meet the Robinsons
+""", """
+Titanic
+The Godfather|godfather
+Forrest Gump
+The Shawshank Redemption|shawshank
+Pulp Fiction
+Home Alone
+The Lion King|lion king
+Frozen
+Toy Story
+Shrek
+Harry Potter|harry potter and the sorcerers stone
+The Lord of the Rings|lord of the rings
+Pirates of the Caribbean
+Rocky
+Jaws
+Gladiator
+Braveheart
+Casablanca
+Gone with the Wind
+The Wizard of Oz|wizard of oz
+Die Hard
+Top Gun
+Mean Girls
+The Notebook|notebook
+Goodfellas
+Saving Private Ryan
+The Hangover|hangover
+Finding Nemo
+Indiana Jones|raiders of the lost ark
+The Exorcist|exorcist
+""")
+
+_rare_turn('Name a famous woman singer (a solo artist, any style)', 'Music', 'd_womensingers', """
+Taylor Swift|taylor
+Beyonce|beyoncé
+Adele
+Rihanna
+Lady Gaga|gaga
+Ariana Grande|ariana
+Whitney Houston|whitney
+Madonna
+Mariah Carey|mariah
+Britney Spears|britney
+Billie Eilish|billie
+Dolly Parton|dolly
+Celine Dion|céline dion|celine
+Aretha Franklin|aretha
+Katy Perry
+Miley Cyrus|miley
+Shakira
+Jennifer Lopez|j lo|jlo
+Christina Aguilera|aguilera
+Pink|p!nk
+Alicia Keys
+Janet Jackson|janet
+Tina Turner|tina
+Cher
+Olivia Rodrigo|olivia
+Dua Lipa|dua
+Sabrina Carpenter|sabrina
+Selena Gomez
+Selena|selena quintanilla
+Carrie Underwood
+Shania Twain|shania
+Kelly Clarkson
+Barbra Streisand|streisand
+Diana Ross
+Stevie Nicks
+Amy Winehouse|winehouse
+Nicki Minaj|nicki
+Cardi B|cardi
+Lizzo
+SZA
+Doja Cat|doja
+Megan Thee Stallion|megan
+Chappell Roan|chappell
+Lorde
+Lana Del Rey|lana
+Halsey
+Camila Cabello
+Demi Lovato|demi
+Avril Lavigne|avril
+Gwen Stefani|gwen
+Alanis Morissette|alanis
+Sheryl Crow
+Norah Jones
+Sade
+Mary J. Blige|mary j blige
+Toni Braxton
+Erykah Badu
+Lauryn Hill
+Missy Elliott|missy
+Aaliyah
+Brandy
+Monica
+Ciara
+Ashanti
+Kelis
+Jennifer Hudson
+Fergie
+Nelly Furtado
+Jewel
+Sarah McLachlan|mclachlan
+Tori Amos
+Fiona Apple
+Bjork|björk
+Enya
+Annie Lennox
+Cyndi Lauper|lauper
+Pat Benatar|benatar
+Joan Jett
+Debbie Harry
+Donna Summer
+Gloria Estefan|estefan
+Paula Abdul
+Olivia Newton-John|olivia newton john
+Linda Ronstadt|ronstadt
+Carole King
+Joni Mitchell
+Carly Simon
+Janis Joplin|joplin
+Patti LaBelle|labelle
+Gladys Knight
+Dionne Warwick|warwick
+Roberta Flack
+Chaka Khan
+Natalie Cole
+Anita Baker
+Etta James
+Ella Fitzgerald|ella
+Billie Holiday
+Nina Simone
+Patsy Cline
+Loretta Lynn
+Tammy Wynette
+Reba McEntire|reba
+Faith Hill
+Martina McBride
+Miranda Lambert
+Kacey Musgraves|kacey
+Lainey Wilson
+Kelsea Ballerini
+Maren Morris
+LeAnn Rimes|leann rimes
+Trisha Yearwood
+Bonnie Raitt
+Emmylou Harris
+Judy Garland
+Doris Day
+Edith Piaf|piaf
+Bette Midler
+Liza Minnelli
+Julie Andrews
+Idina Menzel
+Kristin Chenoweth|chenoweth
+Susan Boyle
+Leona Lewis
+Jessie J
+Ellie Goulding
+Sia
+Kesha|ke$ha
+Carly Rae Jepsen
+Meghan Trainor
+Bebe Rexha
+Charli XCX|charli
+Tate McRae
+Gracie Abrams
+Reneé Rapp|renee rapp
+Phoebe Bridgers
+Mitski
+Kali Uchis
+Karol G
+Rosalia|rosalía
+Becky G
+Anitta
+Jhene Aiko|jhené aiko
+H.E.R.|her
+Summer Walker
+Ella Mai
+Normani
+Victoria Monet|victoria monét
+Tyla
+Ice Spice
+GloRilla
+Latto
+Lil' Kim|lil kim
+Queen Latifah
+Eve
+Iggy Azalea
+M.I.A.|mia
+Robyn
+Kylie Minogue|kylie
+Natalie Imbruglia
+Dido
+Duffy
+Lily Allen
+Kate Bush
+Sinead O'Connor|sinead oconnor|sinéad o'connor
+Tracy Chapman
+Suzanne Vega
+Natalie Merchant
+Liz Phair
+PJ Harvey
+Patti Smith
+Joan Baez
+Judy Collins
+Dusty Springfield
+Petula Clark
+Lesley Gore
+Brenda Lee
+Connie Francis
+Peggy Lee
+Rosemary Clooney
+Lena Horne
+Sarah Vaughan
+Dinah Washington
+Mavis Staples
+Mahalia Jackson
+CeCe Winans|cece winans
+Yolanda Adams
+Amy Grant
+Lauren Daigle
+Jordin Sparks
+Fantasia
+Mandy Moore
+Jessica Simpson
+Hilary Duff
+Vanessa Carlton
+Michelle Branch
+Colbie Caillat
+Sara Bareilles|bareilles
+Ingrid Michaelson
+Regina Spektor
+Feist
+Zara Larsson
+Ava Max
+Anne-Marie|anne marie
+Raye
+Noah Cyrus
+JoJo
+Keyshia Cole
+Tinashe
+""", """
+Elvis Presley|elvis
+Michael Jackson
+Prince
+Drake
+Ed Sheeran
+Justin Bieber|bieber
+Bruno Mars
+The Weeknd|weeknd
+Harry Styles
+Frank Sinatra|sinatra
+Stevie Wonder
+Elton John
+Bob Dylan
+Kanye West|kanye
+Eminem
+The Beatles|beatles
+Destiny's Child|destinys child
+Spice Girls
+TLC
+The Supremes|supremes
+Fleetwood Mac
+ABBA
+Blondie
+No Doubt
+Heart
+The Chicks|dixie chicks
+Paramore
+Fifth Harmony
+Little Mix
+Blackpink
+""")
+
+_rare_turn('Name a kind of fish (one you might catch, keep in a tank or see on a menu)', SCI, 'd_fish', """
+Salmon
+Tuna
+Goldfish
+Shark|great white shark
+Bass|largemouth bass|sea bass|striped bass
+Trout|rainbow trout
+Catfish
+Cod
+Tilapia
+Clownfish|nemo
+Swordfish
+Halibut
+Mahi-mahi|mahi mahi|dorado|dolphinfish
+Flounder
+Carp|koi
+Perch
+Pike|northern pike
+Walleye
+Bluegill|sunfish
+Crappie
+Snapper|red snapper
+Grouper
+Marlin|blue marlin
+Sardine|sardines
+Anchovy|anchovies
+Herring
+Mackerel
+Haddock
+Sole
+Eel|electric eel
+Piranha
+Betta|betta fish|siamese fighting fish
+Guppy|guppies
+Angelfish
+Pufferfish|blowfish|puffer
+Stingray|ray|manta ray
+Barracuda
+Seahorse
+Minnow
+Sturgeon
+Tarpon
+Bonefish
+Sailfish
+Wahoo
+Yellowtail|amberjack
+Pollock
+Whitefish
+Smelt
+Shad
+Gar|alligator gar
+Muskie|muskellunge|musky
+Sucker
+Bullhead
+Drum|redfish|red drum
+Sheepshead
+Pompano
+Snook
+Cobia
+Tilefish
+Monkfish
+Skate
+Branzino
+Turbot
+Orange roughy
+Chilean sea bass
+Arctic char|char
+Steelhead
+Brook trout
+Brown trout
+Lake trout
+Sockeye|sockeye salmon
+Chinook|king salmon
+Coho
+Bluefin tuna|bluefin
+Albacore
+Yellowfin tuna|yellowfin|ahi
+Skipjack
+Bonito
+Kingfish|king mackerel
+Hammerhead shark|hammerhead
+Tiger shark
+Whale shark
+Bull shark
+Mako|mako shark
+Nurse shark
+Dogfish
+Lionfish
+Blue tang|dory|tang
+Parrotfish
+Butterflyfish
+Moray eel|moray
+Triggerfish
+Wrasse
+Goby
+Blenny
+Damselfish
+Tetra|neon tetra
+Molly|mollies
+Platy
+Swordtail
+Oscar
+Cichlid
+Discus
+Gourami
+Pleco|plecostomus
+Loach
+Danio|zebrafish
+Barb
+Arowana
+Lungfish
+Coelacanth
+Anglerfish|angler fish
+Flying fish
+Remora
+Mola mola|ocean sunfish
+Oarfish
+Lamprey
+Hagfish
+Paddlefish
+Bowfin
+Burbot
+Grayling
+Cisco
+Kokanee
+Sauger
+White bass
+Rock bass
+Smallmouth bass|smallmouth
+Peacock bass
+Pacu
+Arapaima
+Nile perch
+Barramundi
+Basa|swai|pangasius
+Croaker
+Spot
+Bluefish
+Weakfish
+Tautog|blackfish
+Scup|porgy
+Fluke
+Hake
+Ling|lingcod
+Rockfish
+Sablefish|black cod
+Opah
+Escolar
+Butterfish
+Mullet
+Menhaden|bunker
+Pinfish
+Grunt
+Hogfish
+Jack|jack crevalle
+Permit
+Roosterfish
+Ladyfish
+Needlefish
+Pipefish
+Stonefish
+Scorpionfish
+Wolffish
+Sculpin
+Stickleback
+Darter
+Shiner
+Chub
+Dace
+Killifish
+Mudskipper
+""", """
+Whale|blue whale|humpback
+Dolphin
+Octopus
+Squid
+Lobster
+Crab
+Shrimp
+Jellyfish
+Starfish|sea star
+Seal
+Sea lion
+Otter
+Turtle|sea turtle
+Clam
+Oyster
+Scallop
+Mussel
+Sea urchin
+Coral
+Sponge
+Manatee
+Walrus
+Penguin
+Orca|killer whale
+Frog
+Alligator
+Crocodile
+Crawfish|crayfish
+Narwhal
+Porpoise
+""")
+
+_rare_turn('Name a Halloween costume people dress up as', MIX, 'd_costumes', """
+Witch
+Ghost
+Vampire|dracula
+Zombie
+Pirate
+Princess
+Superhero
+Skeleton
+Cat|black cat
+Clown
+Devil
+Angel
+Pumpkin|jack-o-lantern
+Mummy
+Werewolf
+Frankenstein|frankensteins monster
+Batman
+Spider-Man|spiderman
+Superman
+Wonder Woman
+Cowboy|cowgirl
+Ninja
+Police officer|cop
+Firefighter|fireman
+Doctor
+Nurse
+Fairy
+Mermaid
+Unicorn
+Dinosaur|t-rex|t rex
+Alien
+Astronaut
+Robot
+Scarecrow
+Elsa
+Harry Potter
+Darth Vader
+Stormtrooper
+Princess Leia
+Yoda|baby yoda
+Barbie
+Ken
+Wednesday Addams|wednesday
+Harley Quinn
+Joker
+Catwoman
+Captain America
+Iron Man
+Hulk
+Black Panther
+Deadpool
+Wolverine
+Mario
+Luigi
+Princess Peach
+Pikachu
+Minion
+Buzz Lightyear
+Woody
+Cinderella
+Snow White
+Belle
+Ariel
+Jasmine
+Moana
+Rapunzel
+Tinker Bell|tinkerbell
+Peter Pan
+Captain Hook
+Maleficent
+Cruella de Vil|cruella
+Ursula
+Mickey Mouse
+Minnie Mouse
+Winnie the Pooh
+Alice in Wonderland|alice
+Mad Hatter
+Dorothy
+Tin Man
+Cowardly Lion
+Little Red Riding Hood|red riding hood
+Big Bad Wolf
+Hippie
+Flapper
+Greaser
+Pink Lady
+Disco dancer|70s disco
+80s workout|80s girl
+Rock star
+Elvis
+Michael Jackson
+Marilyn Monroe
+Taylor Swift
+Cheerleader
+Football player
+Baseball player
+Referee
+Boxer
+Wrestler
+Race car driver
+Soldier|army man
+Sailor
+Pilot
+Flight attendant
+Chef
+Farmer
+Construction worker
+Prisoner|inmate|convict
+Cavewoman|caveman
+Viking
+Knight
+Gladiator
+Roman|toga
+Greek goddess|goddess
+Cleopatra
+Egyptian pharaoh|pharaoh
+King
+Queen
+Prince
+Jester
+Nun
+Priest
+Monk
+Genie
+Fortune teller
+Magician
+Mime
+Lumberjack
+Nerd
+Old man|old lady|grandma
+Baby
+Bride|corpse bride
+Groom
+Doll|rag doll|creepy doll
+Chucky
+Freddy Krueger|freddy
+Jason Voorhees|jason
+Michael Myers
+Ghostface|scream
+Pennywise|it
+Beetlejuice
+Jack Skellington
+Sally
+Edward Scissorhands
+Morticia Addams|morticia
+Gomez Addams|gomez
+Lydia Deetz
+Ghostbuster|ghostbusters
+Grim Reaper|death
+Headless Horseman
+Black widow|spider
+Bat
+Butterfly
+Ladybug
+Bumblebee|bee
+Bunny|rabbit|playboy bunny
+Lion
+Tiger
+Bear|teddy bear
+Dog|puppy
+Cow
+Pig
+Chicken
+Duck
+Frog
+Shark
+Lobster
+Monkey
+Gorilla
+Penguin
+Owl
+Fox
+Deer
+Elephant
+Giraffe
+Zebra
+Panda
+Dragon
+Hot dog
+Banana
+Taco
+Pizza
+Bacon and eggs|bacon
+M&M|m&ms
+Crayon
+Lego|lego brick
+Where's Waldo|waldo|wheres waldo
+Cat in the Hat
+Thing 1 and Thing 2|thing 1|thing one
+Oompa Loompa
+Willy Wonka
+Ninja Turtle|teenage mutant ninja turtle
+Power Ranger
+Transformer|optimus prime
+Sonic
+Minecraft Steve|steve|creeper
+Among Us|among us crewmate
+Squid Game guard|squid game
+Stranger Things Eleven|eleven
+Top Gun pilot|maverick
+Rosie the Riveter
+Bob Ross
+Inflatable dinosaur
+Sumo wrestler
+Tooth fairy
+Santa Claus|santa
+Elf
+Leprechaun
+Cupid
+Uncle Sam
+Statue of Liberty
+Pilgrim
+Tourist
+Lifeguard
+Surfer
+Hula dancer
+Ballerina
+Jockey
+Mad scientist|scientist
+Safari guide|explorer
+Indiana Jones
+James Bond
+Men in Black|agent
+Mobster|gangster
+Burglar|robber
+""", """
+Christmas tree
+Easter egg
+Turkey
+Fireworks
+Valentine
+Birthday cake
+Wedding dress
+Tuxedo
+Business suit
+Pajamas
+Swimsuit
+Jeans
+T-shirt
+Sneakers
+Raincoat
+Sweater
+Scarf
+Uniform
+Bathrobe
+Winter coat
+Graduation gown
+Prom dress
+Sweatpants
+Hoodie
+Flip-flops
+Tie
+Socks
+Belt
+Jacket
+Shorts
+""")
+
+_rare_turn('Name a famous hockey player (NHL or Olympic, any era)', SP, 'd_hockey', """
+Wayne Gretzky|gretzky
+Sidney Crosby|crosby
+Alex Ovechkin|ovechkin|ovi
+Connor McDavid|mcdavid
+Mario Lemieux|lemieux
+Bobby Orr|orr
+Gordie Howe|howe
+Jaromir Jagr|jagr
+Patrick Kane|kane
+Auston Matthews|matthews
+Mark Messier|messier
+Steve Yzerman|yzerman
+Patrick Roy|roy
+Martin Brodeur|brodeur
+Bobby Hull
+Brett Hull
+Maurice Richard|rocket richard
+Jean Beliveau|beliveau
+Guy Lafleur|lafleur
+Phil Esposito|esposito
+Bobby Clarke|clarke
+Eric Lindros|lindros
+Joe Sakic|sakic
+Peter Forsberg|forsberg
+Nicklas Lidstrom|lidstrom
+Sergei Fedorov|fedorov
+Pavel Datsyuk|datsyuk
+Henrik Zetterberg|zetterberg
+Dominik Hasek|hasek
+Ed Belfour|belfour
+Henrik Lundqvist|lundqvist
+Carey Price
+Marc-Andre Fleury|marc andre fleury|fleury
+Jonathan Toews|toews
+Evgeni Malkin|malkin
+Nathan MacKinnon|mackinnon
+Leon Draisaitl|draisaitl
+Nikita Kucherov|kucherov
+Steven Stamkos|stamkos
+Victor Hedman|hedman
+Cale Makar|makar
+Connor Bedard|bedard
+Jack Hughes
+Quinn Hughes
+Matthew Tkachuk|tkachuk
+Brady Tkachuk
+David Pastrnak|pastrnak
+Brad Marchand|marchand
+Patrice Bergeron|bergeron
+Zdeno Chara|chara
+Ray Bourque|bourque
+Cam Neely|neely
+Jarome Iginla|iginla
+Teemu Selanne|selanne
+Paul Kariya|kariya
+Pavel Bure|bure
+Mats Sundin|sundin
+Daniel Sedin|sedin
+Henrik Sedin
+Joe Thornton|thornton
+Patrick Marleau|marleau
+Mike Modano|modano
+Jeremy Roenick|roenick
+Chris Chelios|chelios
+Brian Leetch|leetch
+Scott Stevens
+Scott Niedermayer|niedermayer
+Chris Pronger|pronger
+Al MacInnis|macinnis
+Paul Coffey|coffey
+Denis Potvin|potvin
+Mike Bossy|bossy
+Bryan Trottier|trottier
+Marcel Dionne|dionne
+Stan Mikita|mikita
+Tony Esposito
+Ken Dryden|dryden
+Terry Sawchuk|sawchuk
+Jacques Plante|plante
+Grant Fuhr|fuhr
+Jari Kurri|kurri
+Luc Robitaille|robitaille
+Brendan Shanahan|shanahan
+Ron Francis
+Adam Oates|oates
+Doug Gilmour|gilmour
+Wendel Clark
+Darryl Sittler|sittler
+Tie Domi|domi
+Bob Probert|probert
+Mike Eruzione|eruzione
+Jim Craig
+T.J. Oshie|tj oshie|oshie
+Phil Kessel|kessel
+Zach Parise|parise
+Ryan Miller
+Jonathan Quick|quick
+Tuukka Rask|rask
+Roberto Luongo|luongo
+Curtis Joseph|cujo
+Mike Richter|richter
+Igor Shesterkin|shesterkin
+Andrei Vasilevskiy|vasilevskiy
+Connor Hellebuyck|hellebuyck
+Sergei Bobrovsky|bobrovsky
+Aleksander Barkov|barkov
+Artemi Panarin|panarin
+Mitch Marner|marner
+William Nylander|nylander
+John Tavares|tavares
+Erik Karlsson|karlsson
+Drew Doughty|doughty
+Anze Kopitar|kopitar
+P.K. Subban|pk subban|subban
+Shea Weber
+Duncan Keith
+Marian Hossa|hossa
+Daniel Alfredsson|alfredsson
+Ilya Kovalchuk|kovalchuk
+Alexander Mogilny|mogilny
+Vladislav Tretiak|tretiak
+Valeri Kharlamov|kharlamov
+Kirill Kaprizov|kaprizov
+Jack Eichel|eichel
+Mikko Rantanen|rantanen
+Sebastian Aho|aho
+Elias Pettersson|pettersson
+Macklin Celebrini|celebrini
+Hilary Knight
+Hayley Wickenheiser|wickenheiser
+Cammi Granato|granato
+Marie-Philip Poulin|marie philip poulin|poulin
+Kendall Coyne Schofield|kendall coyne
+Manon Rheaume|rheaume
+Claude Giroux|giroux
+Jamie Benn
+Tyler Seguin|seguin
+Joe Pavelski|pavelski
+Ryan Getzlaf|getzlaf
+Corey Perry|perry
+Rick Nash
+Vincent Lecavalier|lecavalier
+Martin St. Louis|martin st louis|st louis
+Dany Heatley|heatley
+Keith Tkachuk
+Owen Nolan
+Theo Fleury
+Lanny McDonald
+Dale Hawerchuk|hawerchuk
+Pat LaFontaine|lafontaine
+Mark Recchi|recchi
+""", """
+Michael Jordan|jordan
+Tom Brady|brady
+LeBron James|lebron
+Babe Ruth
+Lionel Messi|messi
+Cristiano Ronaldo|ronaldo
+Tiger Woods
+Serena Williams
+Usain Bolt
+Michael Phelps
+Derek Jeter
+Kobe Bryant|kobe
+Patrick Mahomes|mahomes
+Shaquille O'Neal|shaq
+Muhammad Ali
+Mike Tyson
+David Beckham|beckham
+Pele
+Roger Federer|federer
+Peyton Manning
+Gordon Bombay
+Adam Banks
+Happy Gilmore
+Charlie Conway
+Wayne Rooney
+Scotty Bowman
+Herb Brooks
+Don Cherry
+Gary Bettman
+Mike Babcock
+""")
