@@ -902,7 +902,7 @@ British Bulldog|davey boy smith
 Honky Tonk Man
 Junkyard Dog
 Rob Van Dam|rvd
-Goldust
+Goldust|dustin rhodes
 Diamond Dallas Page|ddp
 Jimmy Superfly Snuka|superfly snuka|jimmy snuka
 George The Animal Steele|george steele
@@ -920,7 +920,7 @@ X-Pac|xpac
 Road Dogg|road dog
 Billy Gunn
 Scotty 2 Hotty|scotty too hotty
-The Great Khali|great khali
+The Great Khali|great khali|khali
 Umaga
 JBL|john bradshaw layfield
 Christian
@@ -948,7 +948,6 @@ Nick Bockwinkel|bockwinkel
 Harley Race|race
 Terry Funk|funk
 Dory Funk Jr.|dory funk
-Dustin Rhodes
 Jack Brisco|brisco
 Jerry Brisco
 Bruiser Brody|brody
@@ -1098,7 +1097,6 @@ Carlito
 Chris Masters
 Charlie Haas|haas
 Muhammad Hassan
-Khali
 Santino Marella|santino
 Hornswoggle
 Finlay|fit finlay

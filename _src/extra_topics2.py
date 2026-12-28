@@ -655,17 +655,17 @@ Phoebe|phoebe buffay
 Gunther
 Janice
 Mike|mike hannigan
-Carol
-Emily
+Carol|carol willick
+Emily|emily waltham
 Richard|richard burke
-Ben
-Emma
-Ursula
-Susan
+Ben|ben geller
+Emma|emma geller-green
+Ursula|ursula buffay
+Susan|susan bunch
 Jack Geller|jack
 Judy Geller|judy
-Frank Jr.|frank
-Estelle
+Frank Jr.|frank|frank buffay jr.
+Estelle|estelle leonard
 Mr. Heckles|heckles
 Ugly Naked Guy
 Dr. Drake Ramoray|drake ramoray
@@ -678,10 +678,10 @@ Hugsy
 Fun Bobby
 Mr. Treeger|treeger
 Chloe the copy girl|chloe|copy girl
-Alice
-Elizabeth
-Janine
-Joshua
+Alice|alice knight
+Elizabeth|elizabeth stevens
+Janine|janine lecroix
+Joshua|joshua burgin
 Amy Green|amy
 Jill Green|jill
 Rachel's dad (Dr. Green)|dr green|leonard green|rachels dad
@@ -693,20 +693,20 @@ Smelly Cat
 Marcel
 David
 Paolo
-Tag
+Tag|tag jones
 Pete|pete becker
 Kathy
-Charlie
+Charlie|charlie wheeler
 Mona
 Julie
-Barry
+Barry|barry farber
 Mindy
-Eddie
+Eddie|eddie menuek
 Erica
 Bonnie
 Joanna
 Mr. Zelner|zelner
-Gavin
+Gavin|gavin mitchell
 Sophie
 Parker
 Duncan
@@ -738,6 +738,70 @@ Pat the Dog
 Al Zebooker
 Dr. Ledbetter
 Lowell
+Mark Robinson|mark
+Mr. Tribbiani|joseph tribbiani sr.
+Dina Tribbiani
+Mary Angela
+Frank Buffay Sr.
+Lily Buffay
+Jack and Erica Bing|jack bing|erica bing
+Leslie
+Frank Jr. Jr.
+Roger
+Ryan
+Gary
+Eric
+Rob Donnen
+Danny
+Russ
+Dr. Tim Burke|tim burke
+Molly
+Nana
+Dr. Leedbetter|donald ledbetter
+Dr. Long
+Dr. Oberman
+Terry
+Doug
+Bob|toby
+Steve|the restaurant owner
+Ginger
+Tommy|the screamer
+Jade
+Kim Clozzi|kim
+Nancy
+Melissa Warburton|melissa
+Sergei
+Mischa
+Margha
+Malcolm
+Vince
+Jason Hurley
+Kyle
+Whitney
+Tim|monica's sous chef
+Alan
+Kiki
+Joanne
+Earl
+Hilda
+Zack
+Owen
+Precious
+Benjamin Hobart|benji
+Professor Spafford|spafford
+Wendy
+Clifford Burnett|cliff
+Hope
+Stu
+Carl
+Mackenzie
+Erin
+Kristen Lang|kristen
+Katie
+Mr. Kaplan
+Bitsy Hannigan
+Theodore Hannigan
+Leonard Hayes
 """, ['Name a character from Friends'], POP)
 simple('simpsons', """
 Homer|homer simpson
@@ -748,25 +812,25 @@ Maggie|maggie simpson
 Mr. Burns|burns|montgomery burns
 Ned Flanders|flanders|ned
 Krusty|krusty the clown
-Milhouse
+Milhouse|milhouse van houten
 Moe|moe szyslak
-Apu
+Apu|apu nahasapeemapetilon
 Chief Wiggum|wiggum
 Ralph|ralph wiggum
-Smithers
+Smithers|waylon smithers
 Nelson|nelson muntz
 Principal Skinner|skinner
 Barney|barney gumble
 Sideshow Bob
-Grandpa|abe|abe simpson|grampa
-Patty
-Selma
-Lenny
-Carl
+Grandpa|abe|abe simpson|grampa|grampa simpson|abraham simpson|grandpa simpson
+Patty|patty bouvier
+Selma|selma bouvier
+Lenny|lenny leonard
+Carl|carl carlson
 Comic Book Guy
 Groundskeeper Willie|willie
 Edna Krabappel|mrs krabappel|krabappel
-Otto
+Otto|otto mann
 Dr. Hibbert|hibbert
 Dr. Nick|dr nick riviera
 Reverend Lovejoy|lovejoy
@@ -779,13 +843,13 @@ Martin|martin prince
 Santa's Little Helper|santas little helper
 Itchy
 Scratchy
-Cletus
+Cletus|cletus spuckler|cletus the slack-jawed yokel
 Snake|snake jailbird
 Sideshow Mel
 Bumblebee Man
 Snowball II|snowball
-Kearney
-Dolph
+Kearney|kearney zzyzwicz
+Dolph|dolph starbeam
 Sherri and Terri|sherri|terri
 Agnes Skinner|agnes
 Kirk Van Houten|kirk
@@ -798,8 +862,8 @@ The Sea Captain|sea captain|captain mccallister
 Crazy Cat Lady|cat lady
 Gil Gunderson|gil|ol gil
 Lou
-Manjula
-Uter
+Manjula|manjula nahasapeemapetilon
+Uter|üter zörker
 Frank Grimes|grimey|grimes
 Hank Scorpio|scorpio
 Mr. Teeny
@@ -809,40 +873,40 @@ Rich Texan|the rich texan
 Squeaky-Voiced Teen|squeaky voiced teen|pimply faced teen
 Spider-Pig|spider pig|plopper
 Blinky
-Jasper
+Jasper|jasper beardsley
 Duffman
 Professor Frink|frink
-Rod
-Todd
+Rod|rod flanders
+Todd|todd flanders
 Maude|maude flanders
-Jimbo
+Jimbo|jimbo jones
 Kang
 Kodos
 Disco Stu
 Hans Moleman|moleman
 Superintendent Chalmers|chalmers
 Database
-Wendell
+Wendell|wendell borton
 Lewis
-Janey
+Janey|janey powell
 Allison Taylor
 Jessica Lovejoy
-Sanjay
+Sanjay|sanjay nahasapeemapetilon
 Dr. Marvin Monroe|marvin monroe|marvin
-Herman
+Herman|herman hermann
 Lindsey Naegle
 Cookie Kwan
-Sideshow Cecil|cecil
+Sideshow Cecil|cecil|cecil terwilliger
 Artie Ziff
 Lurleen Lumpkin|lurleen
 Mona Simpson
-Herb Powell
+Herb Powell|herbert powell|herb
 Jacqueline Bouvier
 Ling Bouvier|ling
 Baby Gerald|gerald
 Blue-Haired Lawyer|blue haired lawyer
 Judge Snyder
-Judge Harm
+Judge Harm|judge constance harm
 Eddie
 Drederick Tatum
 Akira
@@ -859,7 +923,7 @@ Fallout Boy
 Mr. Largo
 Mrs. Glick
 Old Jewish Man
-Brandine
+Brandine|brandine spuckler
 Shauna Chalmers
 Stampy
 Pinchy
@@ -875,13 +939,65 @@ Johnny Tightlips
 Larry Burns
 Birch Barlow
 Declan Desmond
-Kumiko
+Kumiko|kumiko albertson
 Mrs. Muntz
 Number One
 Guy Incognito
-Hugo
+Hugo|hugo simpson
 Lyle Lanley|lanley
 Jub-Jub|jub jub
+Richard
+Rabbi Krustofsky|hyman krustofski
+Mindy Simmons
+Princess Kashmir
+Jacques
+Karl
+Mojo
+Laddie
+Funzo
+Malibu Stacy
+Bartman
+El Barto
+Max Power
+Sarcastic Man|sarcastic clerk|raphael
+Very Tall Man|ian
+Doug
+Benjamin
+Gary
+Colin
+Russ Cargill
+Julio
+Grady
+Greta Wolfcastle|greta
+Alex Whitney
+Samantha Stanky
+Becky
+Amber Simpson|amber
+Rachel Jordan
+Mr. Bergstrom|mr bergstrom
+Leon Kompowsky
+Dr. J. Loren Pryor|dr pryor
+Ms. Albright|mrs. albright
+Coach Krupt
+Mrs. Pommelhorst|brunella pommelhorst
+Smilin' Joe Fission|smilin joe fission
+Tom
+Pepi
+Mr. Costington|mr costington
+Chester J. Lampwick|chester lampwick
+Don Vittorio DiMaggio|don vittorio
+Frankie the Squealer
+Molloy
+Llewellyn Sinclair
+Brad Goodman
+Freddy Quimby
+Jay Sherman
+Shelbyville Manhattan|shelbyville
+The Leader|the leader of the movementarians
+Hollis Hurlbut
+Lucius Sweet
+Adil Hoxha|adil
+Evan Conover
 """, ['Name a character from The Simpsons'], POP)
 simple('toystory', """
 Woody

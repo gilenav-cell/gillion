@@ -45,8 +45,8 @@ Starvin' Marvin|starvin marvin
 Tuong Lu Kim|city wok guy|mr kim|city wok owner
 Grandpa Marsh|marvin marsh|grandpa
 Principal Victoria
-Pip
-Damien
+Pip|pip pirrup
+Damien|damien thorn
 Underpants Gnomes|gnomes
 Karen McCormick|karen
 Sgt. Yates
@@ -63,7 +63,7 @@ Loch Ness Monster|tree fiddy
 Jakovasaurs|jakovasaur
 Kyle Schwartz|cousin kyle
 Trent Boyett
-Gregory
+Gregory|gregory of yardale
 The Mole|christophe|ze mole
 Dr. Mephesto|mephesto
 Heidi Turner|heidi|turner
@@ -137,9 +137,76 @@ Chinpokomon
 Henrietta|henrietta biggle
 Firkle
 Pete Thelman
-Baahir|bahir
+Baahir|bahir|baahir hassan abdul hakeem
 Jenny Simons
 Sally Turner|powder
+Jason White|jason
+Francis
+Annie Knitts|annie
+Millie Larsen
+Lola
+The Frog King|frog king
+Sparrow Prince
+Catatafish|catata fish
+Scuzzlebutt
+Robert Smith
+Sally Struthers
+Kathie Lee Gifford
+Paris Hilton
+Jennifer Lopez|cartman's hand
+Ben Affleck
+Russell Crowe
+Bono
+Toolshed
+The Human Kite|human kite
+Mosquito
+Tupperware
+Fastpass|fast pass
+Super Craig
+Wonder Tweek
+Captain Diabetes
+Call Girl
+The Sixth Graders|sixth grader leader
+The Visitors|aliens|visitors
+The Super Best Friends|super best friends
+Seaman|sea man
+Moses
+Joseph Smith
+Buddha
+Krishna
+Lao Tzu
+Grandma Stotch
+Caitlyn Jenner
+The President|president garrison
+Pc Babies|the pc babies
+Classi
+Mr. White|bob white
+Mickey Mouse
+Linda Black|mrs. black
+Mrs. Tweak
+Roger Donovan
+Betsy Donovan
+Ryan Valmer
+Sarah Valmer
+Richard Burch
+Helen Burch
+Mr. Testaburger
+Mrs. Testaburger
+Mr. Stevens
+Mrs. Stevens
+Nellie McElroy
+Thomas McElroy
+Jack Tenorman
+Rebecca Cotswolds
+David Rodriguez|david
+Leslie Meyers|leslie
+Romper Stomper
+Josh Myers
+Kip Drordy
+Corey Lanskin
+Ms. Ellen|miss ellen
+Lizzy
+Celine Dion
 """, ['Name a character from South Park'], POP)
 simple('indian', """
 Naan|garlic naan|nan|naan bread
@@ -564,7 +631,7 @@ Thibaut Courtois|courtois
 Romelu Lukaku|lukaku
 Trent Alexander-Arnold|trent alexander arnold
 Bernardo Silva
-Martin Ødegaard|odegaard
+Martin Ødegaard|odegaard|martin odegaard|ødegaard
 Christian Eriksen|eriksen
 Peter Schmeichel|schmeichel
 Andriy Shevchenko|shevchenko
@@ -1034,7 +1101,6 @@ Victor Lindelof|lindelöf|lindelof
 Ole Gunnar Solskjaer|solskjær|solskjaer
 John Arne Riise|riise
 Tore Andre Flo|flo
-Martin Odegaard|ødegaard
 Alexander Sorloth|sørloth|sorloth
 Jari Litmanen|litmanen
 Sami Hyypia|hyypiä|hyypia
@@ -1225,7 +1291,7 @@ Succession
 Suits
 Criminal Minds
 NCIS
-CSI|csi miami|csi ny
+CSI|csi miami|csi ny|csi: crime scene investigation
 The Wire|wire
 Mad Men
 ER
@@ -1479,7 +1545,6 @@ Angel
 JAG|jag
 Nash Bridges
 Law & Order: Special Victims Unit
-CSI: Crime Scene Investigation
 Roswell
 Without a Trace
 Monk

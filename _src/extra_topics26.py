@@ -1336,7 +1336,7 @@ The Owl House|owl house
 Amphibia
 Star vs. the Forces of Evil|star vs the forces of evil
 Fish Hooks
-Kick Buttowski
+Kick Buttowski|kick buttowski: suburban daredevil
 American Dragon: Jake Long|american dragon|jake long
 The Emperor's New School|emperors new school
 Brandy & Mr. Whiskers|brandy and mr whiskers
@@ -1480,7 +1480,6 @@ Hailey's On It!|haileys on it
 Wizards Beyond Waverly Place
 Bluey
 Randy Cunningham: 9th Grade Ninja|randy cunningham
-Kick Buttowski: Suburban Daredevil
 I'm in the Band|im in the band
 Aaron Stone
 Kid vs. Kat|kid vs kat

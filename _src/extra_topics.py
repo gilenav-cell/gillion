@@ -634,6 +634,55 @@ Jumbo Shrimp
 Nosferatu
 Squidina
 Lord Royal Highness
+Herb Star
+Margie Star
+Mrs. Tentacles
+King Poseidon|poseidon
+Sage
+Otto
+Clem
+Grandma Plankton
+Jim
+Jack M. Crazyfish
+Sergeant Sam Roderick|sergeant roderick
+Scooter
+Don the Whale|don
+Craig Mammalton
+Blue Jellyfish|no name
+Dr. Gill Gilliam|doctor gill gilliam
+Purple Doctorfish|doctor
+Nancy Suzy Fish
+Norma Rechid
+Evelyn
+Fish Head|johnny elaine|the realistic fish head
+Shelley
+Baby Billy
+Monroe Timmy Rechid|timmy
+Sandals
+Angry Jack
+Hieronymus Glove|glove
+Madame Hagfish
+Nobby|nobby and narlene
+Narlene
+Slappy Laszlo
+Yeti Krab|the yeti krab
+Cashina
+Cyclops|the cyclops
+The Sea Bear|sea bear
+Sea Rhinoceros|sea rhino
+The Gorilla|gorilla
+Hans|the hand
+Squidly|squidly the jester
+Spongetron
+Patron
+SpongeGar|spongegar
+Patar
+Squog
+Old Man Walker
+Tony Fast Jr.|tony fast
+The Health Inspector|health inspector
+Mr. Doodles|mr doodles
+Lou
 """, ['Name a character from SpongeBob SquarePants'], POP)
 simple('clue', """
 Colonel Mustard|mustard
@@ -687,7 +736,7 @@ Fred Claus
 Scrooge
 Silent Night
 The Santa Clause 2
-The Santa Clause 3
+The Santa Clause 3|the santa clause 3: the escape clause
 A Christmas Prince
 The Princess Switch
 A Hallmark Christmas movie (any of them)|hallmark movie|hallmark|hallmark christmas movie
@@ -711,7 +760,7 @@ Santa Buddies
 The Knight Before Christmas|knight before christmas
 Falling for Christmas
 Single All the Way
-Jingle Jangle
+Jingle Jangle|jingle jangle: a christmas journey
 Holidate
 Love Hard
 Candy Cane Lane
@@ -803,7 +852,6 @@ The Noel Diary|noel diary
 Christmas with You
 The Search for Santa Paws|santa paws
 Home Alone 3
-The Santa Clause 3: The Escape Clause
 Dr. Seuss' The Grinch|grinch 2018
 Nestor, the Long-Eared Christmas Donkey|nestor the long eared christmas donkey
 Die Hard 2
@@ -828,7 +876,6 @@ Anna and the Apocalypse
 Better Watch Out
 A Christmas Horror Story
 Santa's Slay|santas slay
-Jingle Jangle: A Christmas Journey
 Dolly Parton's Christmas on the Square|christmas on the square
 Your Christmas or Mine?|your christmas or mine
 Something from Tiffany's|something from tiffanys
@@ -976,7 +1023,7 @@ Rocket Power
 The Wild Thornberrys|wild thornberrys|thornberrys
 CatDog
 Rocko's Modern Life|rockos modern life|rocko
-Ren & Stimpy|ren and stimpy
+Ren & Stimpy|ren and stimpy|the ren & stimpy show
 The Amanda Show|amanda show
 Legends of the Hidden Temple|hidden temple
 Are You Afraid of the Dark?|are you afraid of the dark
@@ -986,7 +1033,7 @@ Victorious
 Ned's Declassified School Survival Guide|neds declassified
 Back at the Barnyard|barnyard
 The Penguins of Madagascar|penguins of madagascar
-Kids' Choice Awards|kids choice awards
+Kids' Choice Awards|kids choice awards|nickelodeon kids' choice awards
 Nick Arcade|nickelodeon arcade
 Slime Time Live
 Wild & Crazy Kids|wild and crazy kids
@@ -1006,7 +1053,7 @@ The Brothers Garcia|brothers garcia
 Catscratch
 The Mighty B!|mighty b
 Fanboy & Chum Chum|fanboy and chum chum
-El Tigre
+El Tigre|el tigre: the adventures of manny rivera
 Action League Now!|action league now
 Eureeka's Castle|eureekas castle
 The Angry Beavers|angry beavers
@@ -1067,15 +1114,12 @@ Get the Picture
 Weinerville
 The Nick Cannon Show|nick cannon show
 Renford Rejects
-The Ren & Stimpy Show
-El Tigre: The Adventures of Manny Rivera
 Random! Cartoons
 Fifteen
 Family Double Dare
 Super Sloppy Double Dare
 You're On!|youre on
 Brainsurge
-Nickelodeon Kids' Choice Awards
 U to U
 SNICK|snick
 Nick in the Afternoon|stick stickly

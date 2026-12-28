@@ -1918,7 +1918,7 @@ Ryan Leaf
 JaMarcus Russell
 Tim Couch
 Blake Bortles|bortles
-Mitch Trubisky|trubisky
+Mitch Trubisky|trubisky|mitchell trubisky
 Dwayne Haskins|haskins
 Josh Rosen
 Case Keenum
@@ -2015,7 +2015,6 @@ EJ Manuel|e.j. manuel|manuel
 Mike Glennon|glennon
 Paxton Lynch
 Jacoby Brissett|brissett
-Mitchell Trubisky
 DeShone Kizer|kizer
 Mason Rudolph|rudolph
 Drew Lock|lock
@@ -3411,7 +3410,7 @@ Jedediah Smith
 Mungo Park
 Richard Francis Burton
 John Hanning Speke|speke
-Pedro Cabral|cabral
+Pedro Cabral|cabral|pedro alvares cabral
 Martin Frobisher|frobisher
 William Baffin|baffin
 Alexander Mackenzie|mackenzie
@@ -3466,7 +3465,6 @@ Bob Behnken
 Jared Isaacman
 Sebastian Cabot
 Louis Jolliet|jolliet
-Pedro Alvares Cabral
 Xuanzang
 Zhang Qian
 Pytheas

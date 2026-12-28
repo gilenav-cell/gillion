@@ -22,7 +22,7 @@ Predator
 The Rock|rock
 Con Air
 Face/Off|face off
-Kill Bill
+Kill Bill|kill bill: volume 1|kill bill vol 1
 The Avengers|avengers
 Jurassic Park
 The Expendables|expendables
@@ -99,7 +99,7 @@ San Andreas
 Rampage
 Jumanji
 The Mummy|mummy
-Pirates of the Caribbean
+Pirates of the Caribbean|pirates of the caribbean: the curse of the black pearl
 Zombieland
 Machete
 Desperado
@@ -232,7 +232,6 @@ Kingsman: The Golden Circle|the golden circle
 The King's Man|kings man
 Lara Croft: Tomb Raider|tomb raider
 Charlie's Angels|charlies angels
-Kill Bill: Volume 1|kill bill vol 1
 Kill Bill: Volume 2|kill bill vol 2
 Once Upon a Time in Mexico
 El Mariachi
@@ -339,7 +338,6 @@ National Treasure
 National Treasure: Book of Secrets|national treasure 2
 Uncharted
 Sahara
-Pirates of the Caribbean: The Curse of the Black Pearl
 The Mask of Zorro|mask of zorro
 The Legend of Zorro
 Robin Hood: Prince of Thieves|prince of thieves

@@ -111,7 +111,7 @@ New York, New York|new york new york
 Fly Me to the Moon
 Build Me Up Buttercup
 Ain't No Mountain High Enough|aint no mountain high enough
-Signed, Sealed, Delivered|signed sealed delivered
+Signed, Sealed, Delivered|signed sealed delivered|signed, sealed, delivered i'm yours
 Let's Get It On|lets get it on
 Pink Pony Club
 A Bar Song (Tipsy)|a bar song|tipsy
@@ -318,7 +318,6 @@ I Heard It Through the Grapevine
 Ain't No Sunshine|aint no sunshine
 Lovely Day
 Superstition
-Signed, Sealed, Delivered I'm Yours
 Isn't She Lovely|isnt she lovely
 I Just Called to Say I Love You
 Let's Groove|lets groove
@@ -1273,7 +1272,7 @@ Mission: Impossible - Ghost Protocol|ghost protocol
 Mission: Impossible - Rogue Nation|rogue nation
 Mission: Impossible 2|mission impossible 2|mi2
 Mission: Impossible III|mission impossible 3|mi3
-Mission: Impossible - Dead Reckoning|dead reckoning
+Mission: Impossible - Dead Reckoning|dead reckoning|mission: impossible – dead reckoning part one
 Mission: Impossible - The Final Reckoning|final reckoning
 The Mummy|mummy
 Oblivion
@@ -1315,7 +1314,6 @@ A Soldier's Story|soldiers story
 Ricochet
 Virtuosity
 Mississippi Masala
-Mission: Impossible – Dead Reckoning Part One
 Losin' It|losin it
 Endless Love
 Austin Powers in Goldmember|goldmember

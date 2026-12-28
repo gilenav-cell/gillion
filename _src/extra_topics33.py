@@ -1291,7 +1291,7 @@ Harlem Shake (Baauer)|harlem shake|baauer
 Watch Me (Whip/Nae Nae) (Silentó)|watch me|whip nae nae|whip and nae nae|silento
 Pumped Up Kicks (Foster the People)|pumped up kicks|foster the people
 Friday (Rebecca Black)|friday|rebecca black
-What Does the Fox Say? (Ylvis)|what does the fox say|the fox|ylvis
+What Does the Fox Say? (Ylvis)|what does the fox say|the fox|ylvis|the fox (what does the fox say?) (ylvis)|the fox (what does the fox say?)
 Baby Shark (Pinkfong)|baby shark|pinkfong
 Because I Got High (Afroman)|because i got high|afroman
 Butterfly (Crazy Town)|butterfly|crazy town
@@ -1335,7 +1335,7 @@ Walking on Sunshine (Katrina and the Waves)|walking on sunshine|katrina and the 
 It's Raining Men (The Weather Girls)|its raining men|weather girls
 Somebody's Watching Me (Rockwell)|somebodys watching me|rockwell
 Whip It (Devo)|whip it|devo
-I Ran (A Flock of Seagulls)|i ran|i ran so far away|flock of seagulls
+I Ran (A Flock of Seagulls)|i ran|i ran so far away|flock of seagulls|i ran (so far away) (a flock of seagulls)|a flock of seagulls
 Rock Me Amadeus (Falco)|rock me amadeus|falco
 She Blinded Me with Science (Thomas Dolby)|she blinded me with science|thomas dolby
 I Melt with You (Modern English)|i melt with you|modern english
@@ -1372,7 +1372,7 @@ Cars (Gary Numan)|cars|gary numan
 Pop Muzik (M)|pop muzik|pop music
 Fireflies (Owl City)|fireflies|owl city
 Shut Up and Dance (Walk the Moon)|shut up and dance|walk the moon
-Cups (Anna Kendrick)|cups|when im gone|anna kendrick
+Cups (Anna Kendrick)|cups|when im gone|anna kendrick|cups (when i'm gone) (anna kendrick)|cups (when i'm gone)
 Rude (Magic!)|rude|magic
 Cheerleader (OMI)|cheerleader|omi
 Let Her Go (Passenger)|let her go|passenger
@@ -1396,8 +1396,8 @@ Scatman (Scatman John)|scatman|scatman john
 Better Off Alone (Alice Deejay)|better off alone|alice deejay
 Sandstorm (Darude)|sandstorm|darude
 Kernkraft 400 (Zombie Nation)|kernkraft 400|zombie nation
-Dragostea Din Tei (the Numa Numa song) (O-Zone)|numa numa|dragostea din tei|o zone|ozone
-Axel F (Crazy Frog)|axel f|crazy frog
+Dragostea Din Tei (the Numa Numa song) (O-Zone)|numa numa|dragostea din tei|o zone|ozone|dragostea din tei (o-zone)
+Axel F (Crazy Frog)|axel f|crazy frog|axel f (crazy frog) (crazy frog)
 My Boo (Ghost Town DJ's)|my boo|ghost town djs
 Laffy Taffy (D4L)|laffy taffy|d4l
 This Is Why I'm Hot (Mims)|this is why im hot|mims
@@ -1415,7 +1415,6 @@ Mo Bamba (Sheck Wes)|mo bamba|sheck wes
 Gucci Gang (Lil Pump)|gucci gang|lil pump
 Astronaut in the Ocean (Masked Wolf)|astronaut in the ocean|masked wolf
 Mood (24kGoldn)|mood|24kgoldn
-I Ran (So Far Away) (A Flock of Seagulls)|a flock of seagulls
 Too Shy (Kajagoogoo)|too shy|kajagoogoo
 Der Kommissar (After the Fire)|der kommissar|after the fire
 We're Not Gonna Take It (Twisted Sister)|we're not gonna take it|were not gonna take it|twisted sister
@@ -1425,7 +1424,6 @@ The Humpty Dance (Digital Underground)|the humpty dance|humpty dance|digital und
 Whoot, There It Is (95 South)|whoot, there it is|whoot there it is|95 south
 Blue Monday (Orgy)|blue monday|orgy
 Chasing Cars (Snow Patrol)|chasing cars|snow patrol
-The Fox (What Does the Fox Say?) (Ylvis)|the fox (what does the fox say?)
 Am I Wrong (Nico & Vinz)|am i wrong|nico & vinz|nico and vinz
 Little Talks (Of Monsters and Men)|little talks|of monsters and men
 Tonight Tonight (Hot Chelle Rae)|tonight tonight|hot chelle rae
@@ -1562,7 +1560,6 @@ Crush (Jennifer Paige)|crush|jennifer paige
 Kiss the Rain (Billie Myers)|kiss the rain|billie myers
 Follow Me (Uncle Kracker)|follow me|uncle kracker
 The Ketchup Song (Aserejé) (Las Ketchup)|the ketchup song (aserejé)|ketchup song|asereje|las ketchup
-Dragostea Din Tei (O-Zone)
 Collide (Howie Day)|collide|howie day
 It's Goin' Down (Yung Joc)|it's goin' down|its goin down|yung joc
 Throw Some D's (Rich Boy)|throw some d's|throw some ds|rich boy
@@ -1584,7 +1581,6 @@ Sweet Disposition (The Temper Trap)|sweet disposition|the temper trap|temper tra
 Home (Edward Sharpe and the Magnetic Zeros)|home|edward sharpe and the magnetic zeros|edward sharpe
 Too Close (Alex Clare)|too close|alex clare
 I Love It (Icona Pop)|i love it|icona pop
-Cups (When I'm Gone) (Anna Kendrick)|cups (when i'm gone)
 Classic (MKTO)|classic|mkto
 Geronimo (Sheppard)|geronimo|sheppard
 Renegades (X Ambassadors)|renegades|x ambassadors
@@ -1699,7 +1695,6 @@ Days Go By (Dirty Vegas)|days go by|dirty vegas
 Starry Eyed Surprise (Paul Oakenfold)|starry eyed surprise|paul oakenfold
 Satisfaction (Benny Benassi)|satisfaction|benny benassi
 Call on Me (Eric Prydz)|call on me|eric prydz
-Axel F (Crazy Frog) (Crazy Frog)
 We Like to Party! (The Vengabus) (Vengaboys)|we like to party! (the vengabus)|we like to party|vengabus|vengaboys
 Miss California (Dante Thomas)|miss california|dante thomas
 Headstrong (Trapt)|headstrong|trapt

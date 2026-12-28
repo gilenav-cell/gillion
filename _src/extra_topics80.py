@@ -113,7 +113,7 @@ Star Trek II: The Wrath of Khan|wrath of khan|star trek ii
 The Fly|fly
 The Thing|thing
 Escape from New York
-Mad Max 2: The Road Warrior|road warrior|mad max
+Mad Max 2: The Road Warrior|road warrior|mad max|mad max 2
 Lean on Me
 La Bamba
 Heathers
@@ -152,7 +152,6 @@ On Golden Pond
 The Cannonball Run|cannonball run
 An American Werewolf in London|american werewolf in london
 The Evil Dead|evil dead
-Mad Max 2
 Excalibur
 Clash of the Titans
 Time Bandits
@@ -700,7 +699,7 @@ Home Movies
 Dr. Katz|dr katz professional therapist
 The Critic|critic
 Duckman
-Ren & Stimpy|ren and stimpy
+Ren & Stimpy|ren and stimpy|the ren & stimpy show
 Celebrity Deathmatch
 Clone High
 Drawn Together
@@ -753,7 +752,6 @@ The Head|head
 Undergrads
 Downtown
 Station Zero
-The Ren & Stimpy Show
 Ren & Stimpy "Adult Party Cartoon"|adult party cartoon
 Spawn|todd mcfarlane's spawn
 Baby Blues

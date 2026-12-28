@@ -359,7 +359,7 @@ Mark Carney|carney
 Javier Milei|milei
 Claudia Sheinbaum|sheinbaum
 Bashar al-Assad|assad
-Ayatollah Khamenei|khamenei|ayatollah
+Ayatollah Khamenei|khamenei|ayatollah|ali khamenei
 Recep Tayyip Erdogan|erdogan
 Jair Bolsonaro|bolsonaro
 Hugo Chávez|chavez
@@ -450,7 +450,7 @@ Ferdinand Marcos|marcos
 Sukarno
 Lee Kuan Yew
 Haile Selassie
-F. W. de Klerk|de klerk
+F. W. de Klerk|de klerk|f.w. de klerk
 Paul Kagame|kagame
 Muhammadu Buhari|buhari
 Dalai Lama|the dalai lama
@@ -655,7 +655,6 @@ King Jigme|jigme khesar
 Ashoka
 Akbar
 Shah Jahan
-Ali Khamenei
 Mahmoud Ahmadinejad|ahmadinejad
 Hassan Rouhani|rouhani
 Mohammad Mosaddegh|mosaddegh
@@ -724,7 +723,6 @@ Samora Machel|machel
 Jose Eduardo dos Santos|dos santos
 Seretse Khama|khama
 Sam Nujoma|nujoma
-F.W. de Klerk|fw de klerk
 P.W. Botha|pw botha|botha
 Thabo Mbeki|mbeki
 Jacob Zuma|zuma

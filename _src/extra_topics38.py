@@ -1081,7 +1081,7 @@ Waiting...|waiting
 Grandma's Boy|grandmas boy
 Jackass: The Movie|jackass|jackass the movie
 The Hangover Part II|hangover 2|hangover part 2|the hangover 2
-Anchorman 2
+Anchorman 2|anchorman 2: the legend continues
 Due Date
 Project X
 Game Night
@@ -1227,7 +1227,6 @@ Dickie Roberts: Former Child Star|dickie roberts
 Duplex
 A Guy Thing
 Just Married
-Anchorman 2: The Legend Continues
 Harold & Kumar Escape from Guantanamo Bay|harold and kumar 2
 Along Came Polly
 Envy

@@ -3546,7 +3546,7 @@ Ana Ivanovic|ivanovic
 Jelena Jankovic|jankovic
 Tracy Austin
 Margaret Court
-Evonne Goolagong|goolagong
+Evonne Goolagong|goolagong|evonne goolagong cawley
 Don Budge
 Bill Tilden|tilden
 Ken Rosewall|rosewall
@@ -3817,7 +3817,6 @@ Helen Jacobs|jacobs
 Dorothea Lambert Chambers
 Molla Mallory|mallory
 Hazel Hotchkiss Wightman|wightman
-Evonne Goolagong Cawley
 Wendy Turnbull|turnbull
 Kerry Reid|kerry melville
 Lesley Turner Bowrey|lesley turner
@@ -4063,13 +4062,13 @@ Paddy Pimblett|paddy the baddy
 Laila Ali
 Claressa Shields
 Katie Taylor
-Vasyl Lomachenko|lomachenko
+Vasyl Lomachenko|lomachenko|vasiliy lomachenko|loma
 Oleksandr Usyk|usyk
 Naoya Inoue|inoue
 Max Schmeling|schmeling
 Jake LaMotta|lamotta
 Rubin Carter|hurricane carter
-James Braddock|braddock
+James Braddock|braddock|james j. braddock|cinderella man
 Gene Tunney|tunney
 Ezzard Charles
 Archie Moore
@@ -4079,7 +4078,6 @@ Hector Camacho|camacho
 Prince Naseem Hamed|naseem hamed
 Ricky Hatton|hatton
 Max Baer|baer
-James J. Braddock|cinderella man
 Jersey Joe Walcott|walcott
 Floyd Patterson|patterson
 Ingemar Johansson|johansson
@@ -4162,7 +4160,6 @@ Danny Garcia
 Devin Haney|haney
 Shakur Stevenson|stevenson
 Teofimo Lopez|teófimo lópez|teofimo
-Vasiliy Lomachenko|loma
 Roman Gonzalez|chocolatito
 Dmitry Bivol|bivol
 Artur Beterbiev|beterbiev
@@ -4521,7 +4518,7 @@ Edgar Wright
 Danny Boyle
 Sam Mendes
 Alfonso Cuaron|cuaron
-Alejandro Inarritu|inarritu
+Alejandro Inarritu|inarritu|alejandro gonzalez inarritu
 Pedro Almodovar|almodovar
 Roman Polanski
 Milos Forman
@@ -4546,9 +4543,8 @@ Ari Aster
 Robert Eggers
 The Wachowskis|wachowskis|wachowski
 John Woo
-George Romero|romero
+George Romero|romero|george a. romero
 Walt Disney
-Alejandro Gonzalez Inarritu|alejandro gonzález iñárritu
 Joss Whedon|whedon
 Bryan Singer
 Cameron Crowe|crowe
@@ -4564,7 +4560,6 @@ Sydney Pollack|pollack
 Hal Ashby|ashby
 Barry Levinson|levinson
 Jonathan Demme|demme
-George A. Romero
 Tobe Hooper
 David Cronenberg|cronenberg
 Sam Peckinpah|peckinpah

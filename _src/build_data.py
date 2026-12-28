@@ -1198,7 +1198,7 @@ Prison Mike
 Date Mike
 Michael Scarn
 Recyclops
-Hank the security guard|hank
+Hank the security guard|hank|hank tate
 Carol Stills|carol
 Cece Halpert|cece
 The Scranton Strangler|scranton strangler
@@ -1211,7 +1211,7 @@ Katy the purse girl|katy|purse girl|katy moore
 Helene Beesly|helene|pams mom
 Sprinkles
 Bandit
-Goldenface
+Goldenface|lloyd gross|cherokee jack
 David Wallace|david
 Todd Packer|packer
 Robert California|robert
@@ -1223,7 +1223,7 @@ Clark Green|clark
 Danny Cordray|danny
 Jordan Garfield|jordan
 Donna Newton|donna
-Hide|hidetoshi
+Hide|hidetoshi|hidetoshi hasagawa
 Madge
 Lonny
 Glenn
@@ -1231,14 +1231,14 @@ Nick the IT guy
 Sadiq
 Ed Truck
 Hunter
-Devon
+Devon|devon white
 Tony Gardner
 Martin Nash
 Hannah Smoterich-Barr|hannah
 Isabel Poreba|isabel
 Penny Beesly
 Philip Halpert
-Astrid
+Astrid|astrid levinson
 Luke Cooper
 Sasha Flenderson|sasha
 Jada
@@ -1269,6 +1269,42 @@ Brenda Matlowe|brenda
 Fred Henry
 Merv Bronte
 Aunt Shirley
+Jessica
+Garbage
+Ravi
+A.J.|aj
+Walter Bernard Sr.
+Walter Bernard Jr.|walter jr
+Ellen Bernard
+Justine
+Pete Halpert
+Tom Halpert
+Betsy Halpert
+Gerald Halpert
+William Beesly
+Meemaw|mee-maw
+Teri Hudson
+Casey Dean
+Matt|matt the warehouse guy
+Irene
+Angelo Grotti|grotti
+Deborah Shoshlefski|ben nugent
+Christian
+Julius Erving|dr. j
+W.B. Jones
+Harry Jannerone
+Rachel Wallace
+Teddy Wallace
+Broccoli Rob
+Lefevre|mr. lefevre
+Erik Ward
+Alan Brand
+Dan Gore
+Stu
+Ronni
+Chet Montgomery
+Concierge Marie|marie
+Tom Peets
 """, ['Name a character from The Office (US)'], POP)
 simple('fruit', """
 Apple

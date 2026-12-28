@@ -916,7 +916,7 @@ Money Heist|la casa de papel
 The Witcher|witcher
 13 Reasons Why|thirteen reasons why
 Bird Box
-Dahmer|monster the jeffrey dahmer story
+Dahmer|monster the jeffrey dahmer story|dahmer – monster: the jeffrey dahmer story|monster
 Selling Sunset
 Too Hot to Handle
 Queer Eye
@@ -992,7 +992,7 @@ I Think You Should Leave|itysl
 The Tinder Swindler|tinder swindler
 Don't F**k with Cats|dont f with cats|dont fuck with cats
 Wild Wild Country
-Fyre|fyre fraud
+Fyre|fyre fraud|fyre: the greatest party that never happened
 American Vandal
 Monsters: The Lyle and Erik Menendez Story|monsters|menendez
 Griselda
@@ -1163,7 +1163,6 @@ Luke Cage
 Iron Fist
 The Defenders|defenders
 The Punisher|punisher
-Dahmer – Monster: The Jeffrey Dahmer Story|monster
 Clickbait
 Behind Her Eyes
 The Stranger|stranger
@@ -1264,7 +1263,6 @@ The Keepers|keepers
 Abducted in Plain Sight
 American Murder: The Family Next Door|american murder
 Icarus
-Fyre: The Greatest Party That Never Happened
 The Staircase|staircase
 Evil Genius
 Somebody Feed Phil
@@ -1414,7 +1412,7 @@ Wonderful Christmastime
 Happy Xmas (War Is Over)|happy xmas|war is over|so this is christmas
 Do They Know It's Christmas?|do they know its christmas
 Christmas (Baby Please Come Home)|baby please come home
-The Chipmunk Song|christmas dont be late|chipmunk song
+The Chipmunk Song|christmas dont be late|chipmunk song|the chipmunk song (christmas don't be late)
 Santa Tell Me
 Underneath the Tree
 Mistletoe
@@ -1452,7 +1450,7 @@ The Holly and the Ivy|holly and the ivy
 In the Bleak Midwinter
 Mele Kalikimaka
 My Favorite Things
-Man with the Bag|the man with the bag
+Man with the Bag|the man with the bag|(everybody's waitin' for) the man with the bag
 A Marshmallow World|marshmallow world
 Pretty Paper
 Hard Candy Christmas
@@ -1487,7 +1485,6 @@ When Christmas Comes to Town
 Hot Chocolate
 Somewhere in My Memory
 Wizards in Winter
-The Chipmunk Song (Christmas Don't Be Late)
 Nuttin' for Christmas|nuttin for christmas
 Santa Claus Is Back in Town
 Back Door Santa
@@ -1503,7 +1500,6 @@ Christmas in New Orleans
 'Zat You, Santa Claus?|zat you santa claus
 Cool Yule
 Boogie Woogie Santa Claus
-(Everybody's Waitin' for) The Man with the Bag
 Caroling, Caroling|caroling caroling
 Pine Cones and Holly Berries
 Christmas Waltz|the christmas waltz
@@ -1768,7 +1764,7 @@ Rango
 Sausage Party
 South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
 My Neighbor Totoro|totoro
-Wallace & Gromit|wallace and gromit|curse of the were rabbit
+Wallace & Gromit|wallace and gromit|curse of the were rabbit|wallace & gromit: the curse of the were-rabbit
 Captain Underpants|captain underpants the first epic movie
 Home
 Storks
@@ -1896,7 +1892,6 @@ Legend of the Guardians: The Owls of Ga'Hoole|legend of the guardians
 Cats Don't Dance|cats dont dance
 Looney Tunes: Back in Action|looney tunes back in action
 Missing Link
-Wallace & Gromit: The Curse of the Were-Rabbit
 Wallace & Gromit: Vengeance Most Fowl|vengeance most fowl
 Early Man
 The Adventures of Tintin|adventures of tintin|tintin
@@ -2164,7 +2159,7 @@ Ocean's Eleven|oceans|oceans eleven|oceans 11
 The Hangover|hangover
 Austin Powers
 American Pie
-Bourne|jason bourne|the bourne identity
+Bourne|jason bourne|the bourne identity|the bourne series
 Men in Black
 Ghostbusters
 Rambo
@@ -2260,7 +2255,6 @@ Wolverine|the wolverine
 Fantastic Four
 Hellboy
 Kick-Ass|kick ass
-The Bourne series
 Jack Ryan
 Jack Reacher
 The Transporter|transporter
@@ -2776,7 +2770,7 @@ Feed the Birds
 Zip-a-Dee-Doo-Dah|zip a dee doo dah
 Cruella de Vil
 You Can Fly|you can fly you can fly you can fly
-Everybody Wants to Be a Cat
+Everybody Wants to Be a Cat|ev'rybody wants to be a cat
 Bella Notte
 He's a Tramp|hes a tramp
 Baby Mine
@@ -2813,7 +2807,7 @@ A Guy Like You
 Topsy Turvy
 One Last Hope
 The Gospel Truth|gospel truth
-I'm Still Here|im still here
+I'm Still Here|im still here|i'm still here (jim's theme)
 Why Should I Worry?|why should i worry
 Oo-De-Lally|oo de lally
 The Second Star to the Right|second star to the right
@@ -2854,7 +2848,6 @@ I've Got No Strings|ive got no strings
 Give a Little Whistle
 Hi-Diddle-Dee-Dee|hi diddle dee dee
 Colonel Hathi's March|colonel hathis march
-Ev'rybody Wants to Be a Cat
 Thomas O'Malley Cat|thomas omalley cat
 The Siamese Cat Song|siamese cat song
 A Pirate's Life|a pirates life
@@ -2927,7 +2920,6 @@ Listen with Your Heart
 My Funny Friend and Me
 Perfect World
 Where the Dream Takes You
-I'm Still Here (Jim's Theme)
 He Mele No Lilo
 Great Spirits
 On My Way

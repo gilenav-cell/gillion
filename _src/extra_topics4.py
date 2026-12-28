@@ -635,7 +635,7 @@ Skee-Lo|skee lo
 Chingy
 Plies
 Kevin Gates
-Boosie|lil boosie
+Boosie|lil boosie|boosie badazz
 Moneybagg Yo
 Yo Gotti
 Juicy J
@@ -730,7 +730,6 @@ Mannie Fresh
 Big Tymers
 Curren$y|currensy
 Jay Electronica
-Boosie Badazz
 Webbie
 Fredo Bang
 Rob49
@@ -4058,7 +4057,7 @@ Pimp My Ride
 MTV Cribs|cribs
 My Super Sweet 16
 Road Rules
-Newlyweds
+Newlyweds|newlyweds: nick and jessica
 Flavor of Love
 Rock of Love
 I Love New York
@@ -4122,7 +4121,7 @@ Hardcore Pawn
 Counting Cars
 Squid Game: The Challenge
 Claim to Fame
-Special Forces
+Special Forces|special forces: world's toughest test
 Beat Bobby Flay
 Guy's Grocery Games|guys grocery games
 Worst Cooks in America
@@ -4145,7 +4144,6 @@ Viva La Bam
 Wildboyz
 Rob Dyrdek's Fantasy Factory|fantasy factory
 Ridiculousness
-Newlyweds: Nick and Jessica
 Kourtney and Khloe Take Miami
 Life of Kylie
 The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
@@ -4316,7 +4314,6 @@ Dragons' Den|dragons den
 Race Across the World
 Taskmaster
 SAS: Who Dares Wins|sas who dares wins
-Special Forces: World's Toughest Test
 The Island with Bear Grylls
 Running Wild with Bear Grylls|running wild
 Eco-Challenge|eco challenge
@@ -6270,7 +6267,7 @@ Mr. Wilhelm|wilhelm
 Mr. Kruger|kruger
 Izzy Mandelbaum|mandelbaum|izzy
 H.E. Pennypacker|pennypacker
-Dr. Van Nostrand|van nostrand|martin van nostrand
+Dr. Van Nostrand|van nostrand|martin van nostrand|dr. martin van nostrand
 Bob Sacamano|sacamano
 Little Jerry Seinfeld (the rooster)|little jerry|little jerry seinfeld
 Nana
@@ -6282,7 +6279,7 @@ Helen Seinfeld|helen
 George Steinbrenner|steinbrenner
 Mr. Pitt
 Tim Whatley
-Mickey
+Mickey|mickey abbott
 Lloyd Braun
 Crazy Joe Davola|joe davola
 Bubble Boy
@@ -6327,6 +6324,75 @@ Franklin Delano Romanowski|fdr
 Sal Bass
 Lomez
 Cousin Jeffrey
+Mr. Morgan
+Joe Mayo
+Tony
+Rava
+Ray
+Gene
+Feldman
+Darryl
+Marcelino
+Mr. Tuttle
+Dr. Wexler
+Leland
+Deena
+Shelly
+Gwen
+Patty
+Jenna
+Meryl
+Nina
+Vanessa
+Laura
+Naomi
+Karen
+Ellen
+Jodi
+Tia Van Camp|tia
+Claire|the waitress
+Ruthie Cohen|ruthie
+Larry the Cook|larry
+Kevin|bizarro jerry
+Vargas
+Cheryl
+Donald O'Brien|donald
+Mel Sanger
+Ned Isakoff|ned
+Rudy|rudy's antique boutique
+Steve Gendason|gendason
+Bobby
+Father Curtis
+Sister Roberta
+Ricky
+Earl Haffler
+Katya
+Misha
+Duncan Meyer
+Lola
+Alec Berg
+Alan
+Ada
+Hal Kitzmiller
+Dugan
+Eddie Sherman
+Peggy
+Lou Filerman
+Sam
+Roy
+Dr. Siegel
+Zach
+Tom Pepper
+Stu Chermak
+The Pigman|pigman
+Farfel
+Golden Boy
+Ralph
+The Wiz|nobody beats the wiz
+Susie
+Eric the Clown
+The Cable Guy|nick
+Mr. Marbles|mr marbles
 """, ['Name a character from Seinfeld'], TV_)
 simple('coffee', """
 Latte
@@ -7125,7 +7191,7 @@ Split Second
 Now You See It
 Body Language
 Scattergories
-Trivial Pursuit
+Trivial Pursuit|trivial pursuit: america plays
 Identity
 Power of 10
 Duel
@@ -7202,7 +7268,6 @@ Show Me the Money
 My Dad Is Better Than Your Dad
 Amne$ia|amnesia
 Catch 21
-Trivial Pursuit: America Plays
 Beat the Chasers
 Tipping Point
 Pointless
@@ -7619,9 +7684,9 @@ Gustav Klimt|klimt
 Vermeer
 Basquiat
 Norman Rockwell|rockwell
-Manet
+Manet|edouard manet
 Gauguin
-Botticelli
+Botticelli|sandro botticelli
 Caravaggio
 Goya
 Kandinsky
@@ -7630,18 +7695,18 @@ Roy Lichtenstein|lichtenstein
 Rothko
 Magritte
 Chagall
-Seurat
+Seurat|georges seurat
 Titian
 El Greco
 Velazquez
 Hieronymus Bosch|bosch
-Turner
-Whistler
+Turner|j.m.w. turner
+Whistler|james mcneill whistler
 Andrew Wyeth|wyeth
 Keith Haring|haring
 Hokusai
 Diego Rivera|rivera
-Miro
+Miro|joan miro
 Mondrian
 Donatello
 Thomas Kinkade|kinkade
@@ -7681,7 +7746,7 @@ William Blake
 Peter Paul Rubens|rubens
 Anthony van Dyck|van dyck
 Jan van Eyck|van eyck
-Pieter Bruegel|bruegel|brueghel
+Pieter Bruegel|bruegel|brueghel|pieter bruegel the elder
 Albrecht Dürer|durer|albrecht durer
 Hans Holbein|holbein
 Frans Hals
@@ -7690,22 +7755,22 @@ Fra Angelico
 Tintoretto
 Canaletto
 Artemisia Gentileschi|gentileschi
-Poussin
-Fragonard
+Poussin|nicolas poussin
+Fragonard|jean-honore fragonard
 Jacques-Louis David|jacques louis david
-Ingres
-Delacroix
-Courbet
-Millet
-Pissarro
+Ingres|jean-auguste-dominique ingres
+Delacroix|eugene delacroix
+Courbet|gustave courbet
+Millet|jean-francois millet
+Pissarro|camille pissarro
 Berthe Morisot|morisot
-Toulouse-Lautrec|toulouse lautrec
+Toulouse-Lautrec|toulouse lautrec|henri de toulouse-lautrec
 Henri Rousseau|rousseau
-Modigliani
-Braque
-Duchamp
+Modigliani|amedeo modigliani
+Braque|georges braque
+Duchamp|marcel duchamp
 Max Ernst
-Malevich
+Malevich|kazimir malevich
 Tamara de Lempicka|lempicka
 Fernando Botero|botero
 David Alfaro Siqueiros|siqueiros
@@ -7718,7 +7783,6 @@ Faith Ringgold
 Shepard Fairey
 KAWS|kaws
 Wyland
-Sandro Botticelli
 Masaccio
 Piero della Francesca
 Paolo Uccello|uccello
@@ -7733,7 +7797,6 @@ Guido Reni|reni
 Annibale Carracci|carracci
 Rogier van der Weyden|van der weyden
 Hans Memling|memling
-Pieter Bruegel the Elder
 Lucas Cranach|cranach
 Matthias Grunewald|grünewald|grunewald
 Jan Steen|steen
@@ -7741,32 +7804,22 @@ Pieter de Hooch|de hooch
 Jacob van Ruisdael|ruisdael
 Judith Leyster|leyster
 Rachel Ruysch|ruysch
-Nicolas Poussin
 Claude Lorrain|lorrain
 Georges de La Tour|de la tour
 Jean-Antoine Watteau|watteau
 Francois Boucher|boucher
-Jean-Honore Fragonard
 Jean-Baptiste-Simeon Chardin|chardin
 Elisabeth Vigee Le Brun|vigée le brun|vigee le brun
-Jean-Auguste-Dominique Ingres
 Theodore Gericault|géricault|gericault
-Eugene Delacroix
-Gustave Courbet
-Jean-Francois Millet
 Camille Corot|corot
 Honore Daumier|daumier
 Rosa Bonheur|bonheur
 William-Adolphe Bouguereau|bouguereau
 Jean-Leon Gerome|gérôme|gerome
-Edouard Manet
-Camille Pissarro
 Alfred Sisley|sisley
 Gustave Caillebotte|caillebotte
 Eva Gonzales
-Georges Seurat
 Paul Signac|signac
-Henri de Toulouse-Lautrec
 Pierre Bonnard|bonnard
 Edouard Vuillard|vuillard
 Odilon Redon|redon
@@ -7774,14 +7827,11 @@ Gustave Moreau|moreau
 Andre Derain|derain
 Maurice de Vlaminck|vlaminck
 Raoul Dufy|dufy
-Georges Braque
 Juan Gris|gris
 Fernand Leger|léger|leger
 Robert Delaunay|delaunay
 Sonia Delaunay
-Marcel Duchamp
 Francis Picabia|picabia
-Amedeo Modigliani
 Chaim Soutine|soutine
 Giorgio De Chirico|de chirico
 Umberto Boccioni|boccioni
@@ -7794,9 +7844,7 @@ Emil Nolde|nolde
 Max Beckmann|beckmann
 Otto Dix|dix
 George Grosz|grosz
-Kazimir Malevich
 Theo Van Doesburg|van doesburg
-Joan Miro|joan miró
 Yves Tanguy|tanguy
 Paul Delvaux|delvaux
 Leonora Carrington|carrington
@@ -7807,7 +7855,6 @@ Peter Blake
 Frank Auerbach|auerbach
 L.S. Lowry|ls lowry|lowry
 Stanley Spencer
-J.M.W. Turner|jmw turner
 Joshua Reynolds|reynolds
 William Hogarth|hogarth
 George Stubbs|stubbs
@@ -7818,7 +7865,6 @@ Edward Burne-Jones|burne-jones
 John William Waterhouse|waterhouse
 Lawrence Alma-Tadema|alma-tadema
 Frederic Leighton|leighton
-James McNeill Whistler
 Frederic Edwin Church|frederic church|church
 Thomas Moran|moran
 George Caleb Bingham|bingham

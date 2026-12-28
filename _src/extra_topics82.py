@@ -92,7 +92,7 @@ Hook
 Free Willy
 Babe
 Beethoven
-Homeward Bound
+Homeward Bound|homeward bound: the incredible journey
 Mulan
 Pocahontas
 Hercules
@@ -115,7 +115,7 @@ Unforgiven
 Tombstone
 The Blair Witch Project|blair witch project
 The Mummy|mummy
-Star Wars: The Phantom Menace|phantom menace|episode 1
+Star Wars: The Phantom Menace|phantom menace|episode 1|star wars: episode i – the phantom menace
 The Green Mile|green mile
 Office Space
 Rushmore
@@ -315,7 +315,6 @@ Last Action Hero
 Addams Family Values
 Wayne's World 2|waynes world 2
 Sister Act 2: Back in the Habit|sister act 2
-Homeward Bound: The Incredible Journey
 Dennis the Menace
 Beethoven's 2nd|beethovens 2nd
 The Three Musketeers|three musketeers
@@ -833,7 +832,6 @@ Happiness
 The Opposite of Sex
 Velvet Goldmine
 SLC Punk!|slc punk
-Star Wars: Episode I – The Phantom Menace
 Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
 Big Daddy
 Runaway Bride

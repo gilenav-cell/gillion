@@ -799,7 +799,7 @@ Jeremiah Johnson
 Little Big Man
 The Alamo|alamo
 Cowboys & Aliens|cowboys and aliens
-The Assassination of Jesse James|assassination of jesse james
+The Assassination of Jesse James|assassination of jesse james|the assassination of jesse james by the coward robert ford
 Bone Tomahawk
 Appaloosa
 The Proposition
@@ -898,7 +898,6 @@ Bad Girls
 Posse
 Geronimo: An American Legend|geronimo
 The Missing|missing
-The Assassination of Jesse James by the Coward Robert Ford
 Seraphim Falls
 There Will Be Blood
 Meek's Cutoff|meeks cutoff

@@ -23,12 +23,12 @@ Evil Monkey|the evil monkey
 Death
 Neil Goldman|neil
 Rupert
-Donna Tubbs|donna
-Cleveland Jr.|cleveland junior
+Donna Tubbs|donna|donna tubbs-brown
+Cleveland Jr.|cleveland junior|cleveland brown jr.
 Diane Simmons
 Seamus
 Bruce
-Jillian
+Jillian|jillian russell
 Greased-up Deaf Guy|greased up deaf guy
 Loretta Brown|loretta
 Kevin Swanson
@@ -46,7 +46,7 @@ James Woods
 Jerome
 Vinny
 Muriel Goldman|muriel
-Ida Quagmire
+Ida Quagmire|ida davis|dan quagmire
 Thelma Griffin
 Francis Griffin
 Mickey McFinnigan
@@ -54,12 +54,43 @@ Joyce Kinney
 Jake Tucker
 Buzz Killington
 Bertram
-Olivia
+Olivia|olivia fuller
 Carol Pewterschmidt
 Horace
 Al Harrington
 Jasper
 New Brian
+Jesse|herbert's dog
+Mayor Wild West|wild west
+Patrick Pewterschmidt
+Karen Griffin
+Chip Griffin
+Jeffrey
+Brenda Quagmire
+Tomik and Bellgarde|tomik|bellgarde
+Jim Kaplan
+Conway Twitty
+Paddy Tanniger
+Fouad
+Stella
+Dylan Flannigan|dylan
+Jess
+Esther
+Patty
+Doug|doug the pimple
+Mr. Weed|jonathan weed
+Nate Griffin
+Retep
+Thaddeus Griffin|thaddeus
+Penelope
+Pawtucket Pat
+Bert and Sheila
+Preston Lloyd
+Holt Richter
+Miss Tammy
+Frank Sinatra Jr.|frank sinatra jr
+Judge Dignified Q. Blackman|judge
+Stan Thompson
 """, ['Name a character from Family Guy'], POP)
 simple('pie', """
 Apple pie|apple

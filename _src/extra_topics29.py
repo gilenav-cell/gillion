@@ -542,7 +542,7 @@ Joe Morgan
 Tim McCarver|mccarver
 John Smoltz|smoltz
 Joe Davis
-Mike "Doc" Emrick|doc emrick|emrick
+Mike "Doc" Emrick|doc emrick|emrick|mike emrick
 Don Cherry
 Jim McKay
 Dick Enberg|enberg
@@ -756,7 +756,6 @@ Mike Shannon
 Denny Matthews
 Milo Hamilton
 Eric Nadel|nadel
-Mike Emrick
 Eddie Olczyk|edzo|olczyk
 Pierre McGuire|mcguire
 Ron MacLean|maclean

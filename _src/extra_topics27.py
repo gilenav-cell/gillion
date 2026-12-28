@@ -374,7 +374,7 @@ Rhett & Link|rhett and link|good mythical morning|gmm
 Jacksepticeye
 Pokimane
 xQc
-Dr Disrespect|dr disrespect|the doc
+Dr Disrespect|dr disrespect|the doc|drdisrespect
 Adin Ross
 Bella Poarch
 Dixie D'Amelio|dixie damelio|dixie
@@ -446,7 +446,7 @@ Tfue
 Shroud
 TimTheTatman
 NICKMERCS
-DrLupo
+DrLupo|dr lupo
 Amouranth
 Duke Dennis
 Fanum
@@ -477,7 +477,6 @@ Quackity
 Karl Jacobs
 Disguised Toast|toast
 Corpse Husband|corpse
-DrDisrespect
 Summit1g|summit
 Asmongold
 Mizkif
@@ -924,7 +923,6 @@ Tobuscus|toby turner
 Syndicate|tom cassell|the syndicate project
 Tmartn|trevor martin
 OpTic Gaming|optic|hecz|scump
-Dr Lupo
 CouRage|courage|courageJD
 Typical Gamer|typicalgamer
 Sodapoppin|sodapoppin|soda

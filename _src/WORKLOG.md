@@ -1112,3 +1112,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 188 - deepen_61: onehit 172->480 (spec uses 'song ~ act' helper).
 - NEXT: comedian; regenerate size list and do Rare lists under 150 (food/brands/things/places); Closest lists; d_ Daily lists (days 3-28); Daily days 29-32 Rare.
+
+## Build 189 - deepen_62: comedian 356->715; hanks 61->75, leobrad 79->99, ferrellcarrey 79->104, cruisedenzel 90->106 (filmographies now near complete). anchors.json has every Rare list's anchor (regenerate after each batch for lists already touched).
+- NEXT: open-ended lists in rare_sizes.txt (food, brands, things, places, characters); Closest lists; d_ Daily lists (days 3-28); Daily days 29-32 Rare.

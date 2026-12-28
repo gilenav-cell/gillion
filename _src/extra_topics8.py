@@ -908,7 +908,7 @@ The King and I|king and i
 South Pacific
 Oliver!|oliver
 Mary Poppins
-Matilda
+Matilda|matilda the musical
 Billy Elliot
 School of Rock
 Newsies
@@ -916,7 +916,7 @@ Tarzan
 The Little Mermaid|little mermaid
 Shrek the Musical|shrek
 SpongeBob SquarePants|spongebob
-Back to the Future
+Back to the Future|back to the future: the musical
 Funny Girl
 Hello, Dolly!|hello dolly
 Gypsy
@@ -946,9 +946,9 @@ Once
 Fun Home
 The Band's Visit|bands visit
 Anastasia
-Heathers
+Heathers|heathers: the musical
 Jagged Little Pill
-Tina|tina turner musical
+Tina|tina turner musical|tina: the tina turner musical
 MJ|mj the musical
 & Juliet|and juliet
 Some Like It Hot
@@ -1013,7 +1013,6 @@ Priscilla, Queen of the Desert|priscilla queen of the desert
 Spider-Man: Turn Off the Dark|turn off the dark
 Nice Work If You Can Get It
 Bring It On: The Musical|bring it on
-Matilda the Musical
 A Gentleman's Guide to Love and Murder|gentlemans guide to love and murder
 Beautiful: The Carole King Musical|beautiful
 If/Then|if then
@@ -1036,7 +1035,6 @@ Be More Chill
 King Kong
 Ain't Too Proud|aint too proud
 Tootsie
-Tina: The Tina Turner Musical
 The Lightning Thief|lightning thief
 Girl from the North Country
 Diana
@@ -1046,7 +1044,6 @@ Paradise Square
 Mr. Saturday Night
 Shucked
 New York, New York|new york new york
-Back to the Future: The Musical
 Here Lies Love
 Once Upon a One More Time
 Harmony
@@ -1075,7 +1072,6 @@ Just in Time
 Floyd Collins
 The Queen of Versailles|queen of versailles
 The Last Five Years|last five years
-Heathers: The Musical
 Bat Out of Hell
 Bombay Dreams
 The Woman in White|woman in white
@@ -1813,7 +1809,7 @@ Conan O'Brien Needs a Friend|conan obrien needs a friend|conan
 Freakonomics|freakonomics radio
 Planet Money
 How I Built This
-Dateline
+Dateline|dateline nbc
 Up First
 The Bill Simmons Podcast|bill simmons
 Huberman Lab|huberman
@@ -1844,10 +1840,10 @@ Impaulsive
 Giggly Squad
 The Viall Files|viall files
 We Can Do Hard Things
-On Purpose|jay shetty
+On Purpose|jay shetty|on purpose with jay shetty
 The Mel Robbins Podcast|mel robbins
 The Ramsey Show|dave ramsey|ramsey
-BiggerPockets|bigger pockets
+BiggerPockets|bigger pockets|biggerpockets real estate podcast
 All-In|all in
 Acquired
 My First Million
@@ -1864,7 +1860,7 @@ Sword and Scale
 Morning Brew Daily
 The Dan Le Batard Show|dan le batard|le batard
 The Pat McAfee Show|pat mcafee
-The Herd|colin cowherd
+The Herd|colin cowherd|the herd with colin cowherd
 First Take
 Club Shay Shay
 The Breakfast Club
@@ -1911,13 +1907,11 @@ The Tucker Carlson Show|tucker carlson show
 The Rachel Maddow Show
 The Ezra Klein Show|ezra klein show
 Hard Fork
-On Purpose with Jay Shetty
 Dare to Lead
 Oprah's Super Soul|super soul|super soul conversations
 The School of Greatness|school of greatness
 Impact Theory
 Rich Dad Radio Show
-BiggerPockets Real Estate Podcast
 Masters of Scale
 The Prof G Pod|prof g
 Pivot
@@ -1948,7 +1942,6 @@ Bannon's War Room|war room
 The Rubin Report|rubin report
 Triggernometry
 Club Random|club random with bill maher
-The Herd with Colin Cowherd
 The Lowe Post|lowe post
 Nightcap
 All the Smoke
@@ -1969,7 +1962,6 @@ The Athletic Football Show
 Men in Blazers
 The Tony Kornheiser Show|tony kornheiser show
 30 for 30 Podcasts|30 for 30
-Dateline NBC
 48 Hours
 20/20
 True Crime Garage
@@ -2676,7 +2668,7 @@ Peg + Cat|peg and cat
 Odd Squad
 Martha Speaks
 Cyberchase
-Sagwa
+Sagwa|sagwa, the chinese siamese cat
 Jay Jay the Jet Plane|jay jay
 Veggie Tales|veggietales
 The Magic School Bus|magic school bus
@@ -2694,7 +2686,6 @@ Rosie's Rules|rosies rules
 Work It Out Wombats!|work it out wombats
 Lyla in the Loop
 Carl the Collector
-Sagwa, the Chinese Siamese Cat
 Shining Time Station
 Theodore Tugboat
 Noddy|make way for noddy
@@ -2888,8 +2879,8 @@ Bull Durham
 Coach Carter
 The Waterboy|waterboy
 The Longest Yard|longest yard
-Dodgeball
-Talladega Nights
+Dodgeball|dodgeball: a true underdog story
+Talladega Nights|talladega nights: the ballad of ricky bobby
 Any Given Sunday
 Raging Bull
 Million Dollar Baby
@@ -3070,7 +3061,6 @@ Wimbledon
 Battle of the Sexes
 Borg vs McEnroe|borg vs. mcenroe
 7 Days in Hell
-Talladega Nights: The Ballad of Ricky Bobby
 Senna
 Le Mans
 Grand Prix
@@ -3133,7 +3123,6 @@ Next Goal Wins
 Pelé: Birth of a Legend|pele birth of a legend
 The Game of Their Lives|game of their lives
 Gracie
-Dodgeball: A True Underdog Story
 BASEketball|baseketball
 Balls of Fury
 Bring It On
