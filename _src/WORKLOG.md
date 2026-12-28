@@ -1223,3 +1223,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT: gender-based carry (d_womensingers, d_mensingers, d_countrymen, d_funnywomen) with first-name sets; hand batches for d_ name-letter lists (h,n,g,t,p,e,w,l,r,d,b,k,c,j,s,m,a), d_nintendo, d_twotoms, d_snlmen, position lists (pitchers/hitters/guards/bigs/defense/rbwr), songs/movies/TV decade lists; then Daily days 29-32 Rare; final report.
 
 ## Build 224 - xfer2.py (first-name gender carry, hand-reviewed): d_womensingers +115, d_mensingers +272, d_countrymen +115, d_funnywomen +21.
+
+## Build 225 - deepen_96: 13 d_ first-name letter lists +~580 names.
+- NEXT: d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; position lists (d_pitchers/hitters/nbaguards/nbabigs/nfldefense/rbwr); band lists (d_ukbands/usbands); decade song/movie/TV lists; things lists (livingroom, bedroom, office...); then Daily days 29-32 Rare; final report.
