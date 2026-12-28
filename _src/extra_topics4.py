@@ -650,6 +650,588 @@ Sheck Wes
 Blueface
 Hopsin
 MC Ren
+Melle Mel
+Afrika Bambaataa|bambaataa
+The Sugarhill Gang|sugarhill gang
+Run-DMC|run dmc
+Eric B. & Rakim|eric b and rakim
+Doug E. Fresh|doug e fresh
+Kool G Rap
+Salt-N-Pepa|salt n pepa
+Monie Love
+Roxanne Shante|roxanne shanté
+Heavy D
+Kid 'n Play|kid n play
+DJ Jazzy Jeff & the Fresh Prince
+Fat Boys
+Whodini
+UTFO
+Beastie Boys|ad-rock|mca|mike d
+Public Enemy
+EPMD|erick sermon
+Inspectah Deck
+U-God
+Masta Killa
+Cappadonna
+Wu-Tang Clan|wu tang clan|wu-tang
+A Tribe Called Quest|tribe called quest
+De La Soul
+Jungle Brothers
+Leaders of the New School
+Black Sheep
+Brand Nubian
+Grand Puba
+Pete Rock
+CL Smooth
+Gang Starr|guru
+DJ Premier|premier
+Mobb Deep|prodigy|havoc
+Big L
+Styles P
+Sheek Louch
+The LOX|lox
+Mase|ma$e
+Junior M.A.F.I.A.|junior mafia
+Craig Mack
+Black Rob
+Shyne
+Tony Yayo|yayo
+Young Buck
+G-Unit|g unit
+Memphis Bleek|bleek
+Beanie Sigel|beans
+Freeway
+Young Gunz
+Do or Die
+Crucial Conflict
+Bone Thugs-N-Harmony|bone thugs n harmony|bone thugs|krayzie bone|bizzy bone|layzie bone
+St. Lunatics|murphy lee
+J-Kwon|j kwon
+D12|proof
+Royce da 5'9"|royce da 59|royce
+Obie Trice|obie
+Danny Brown
+Tee Grizzley|grizzley
+Kash Doll
+Icewear Vezzo
+Babyface Ray
+42 Dugg|dugg
+Sada Baby
+Trick Trick
+Insane Clown Posse|icp
+Kid Rock
+Silkk the Shocker|silkk
+C-Murder|c murder
+Mia X
+B.G.|bg
+Turk
+Hot Boys
+Mannie Fresh
+Big Tymers
+Curren$y|currensy
+Jay Electronica
+Boosie Badazz
+Webbie
+Fredo Bang
+Rob49
+UGK
+Geto Boys|willie d|bushwick bill
+Z-Ro|z ro
+Slim Thug
+Lil' Flip|lil flip
+Lil Keke
+Big Moe
+Fat Pat
+DJ Screw|screw
+Trae tha Truth|trae
+Maxo Kream
+Sauce Walka
+That Mexican OT|ot
+BigXthaPlug|bigxthaplug|big x tha plug
+Devin the Dude|devin
+The D.o.c.|doc
+Dorrough
+Yella Beezy
+Three 6 Mafia|three six mafia|dj paul
+Gangsta Boo
+La Chat
+8Ball & MJG|8ball and mjg|eightball
+Young Dolph|dolph
+Key Glock|glock
+Blac Youngsta
+NLE Choppa|choppa
+Pooh Shiesty|shiesty
+Big Scarr
+Duke Deuce
+BlocBoy JB|blocboy
+Al Kapone
+OutKast|outkast
+Big Boi
+Goodie Mob|ceelo green|cee lo
+OJ da Juiceman|oj da juiceman
+Shawty Lo
+D4L|fabo
+Dem Franchize Boyz
+Ying Yang Twins
+Pastor Troy
+Bone Crusher
+Run the Jewels
+Jermaine Dupri|jd
+Kris Kross
+Kilo Ali
+Youngbloodz
+Trillville
+Rich Boy
+Young Dro|dro
+Migos
+Rich Homie Quan|quan
+Rae Sremmurd|slim jxmmi
+EarthGang|earthgang
+6lack
+Baby Tate
+Kali
+Lil Keed
+Lil Gotit
+Nudy|young nudy
+Trouble
+K Camp
+Rocko
+Shop Boyz
+Unk|dj unk
+Roscoe Dash
+Travis Porter
+Cash Out|ca$h out
+Trinidad James
+iLoveMakonnen|ilovemakonnen
+OG Maco
+Bankroll Fresh
+Peewee Longway
+Ralo
+Hoodrich Pablo Juan
+Yung Bans
+Destroy Lonely
+Ken Carson
+Trick Daddy
+Ace Hood
+DJ Khaled|khaled
+Ski Mask the Slump God|ski mask
+Smokepurpp
+Wifisfuneral
+City Girls|jt|yung miami
+Luther Campbell|uncle luke|2 live crew
+JT Money
+Noname
+Flo Milli
+Coi Leray|coi
+Bia
+Young M.A|young ma
+Cupcakke|cupcakke
+Lady of Rage|the lady of rage
+Yo-Yo|yo yo
+Bahamadia
+Jean Grae
+Khia
+Shawnna
+Rah Digga
+Charli Baltimore
+Angie Martinez
+Amil
+Lil Mama
+Dreezy
+Kamaiyah
+Tink
+Leikeli47
+Armani White
+MC Eiht|eiht
+Compton's Most Wanted|comptons most wanted
+DJ Quik|quik
+Kurupt
+Daz Dillinger|daz
+Tha Dogg Pound|dogg pound
+Rbx
+Ras Kass
+Tha Alkaholiks|alkaholiks|tash
+Cypress Hill|b-real|b real
+House of Pain|everlast
+The Pharcyde|pharcyde
+Souls of Mischief
+Del the Funky Homosapien|del
+Hieroglyphics
+Digital Underground|shock g|humpty hump
+Spice 1
+Mac Mall
+Keak da Sneak
+Mistah F.A.B.|mistah fab
+The Jacka
+Andre Nickatina|nickatina
+San Quinn
+Messy Marv
+Richie Rich
+Luniz|yukmouth
+WC|dub c
+Mack 10
+Westside Connection
+King Tee
+Above the Law
+Kid Frost|frost
+Mellow Man Ace
+Lighter Shade of Brown
+Jurassic 5|chali 2na
+Dilated Peoples|evidence
+Madlib
+Aesop Rock
+Atmosphere|slug
+Brother Ali
+Sage Francis
+Murs
+Blu
+People Under the Stairs
+Ty Dolla $ign|ty dolla sign
+Ab-Soul|ab soul
+Jay Rock
+Isaiah Rashad
+Reason
+Domo Genesis
+Hodgy Beats|hodgy
+Odd Future|ofwgkta
+Anderson .Paak|anderson paak
+Dom Kennedy
+Casey Veggies
+Problem
+RJ
+Mozzy
+03 Greedo
+Drakeo the Ruler|drakeo
+Shoreline Mafia|ohgeesy
+Lil B|the based god|based god
+Kreayshawn
+Iamsu!|iamsu
+Sage the Gemini
+Larry June
+P-Lo|p lo
+Guapdad 4000
+Lil Mosey|mosey
+Travis Thompson
+Bubba Sparxxx|bubba
+Nappy Roots
+Jelly Roll
+Struggle Jennings
+Haystak
+Upchurch
+Colt Ford
+Big Smo
+Cowboy Troy
+Vic Mensa
+Saba
+Smino
+Mick Jenkins
+Lil Bibby|bibby
+Fredo Santana
+Lil Reese
+Calboy
+Famous Dex
+Rhymefest
+Freddie Gibbs|gibbs
+Kids See Ghosts
+Shy Glizzy|glizzy
+Goldlink
+IDK|idk
+Cordae|ybn cordae
+YBN Nahmir|nahmir
+No Malice|malice
+Clipse
+Timbaland
+Magoo
+Pharrell|pharrell williams
+N.E.R.D.|nerd
+Skillz|mad skillz
+Nickelus F
+Fam-Lay
+DRAM|d.r.a.m.
+Sheff G
+Sleepy Hallow
+Bobby Shmurda|shmurda
+Rowdy Rebel
+Capital Steez|steez
+Flatbush Zombies|meechy darko
+The Underachievers
+A$AP Mob|asap mob
+Max B
+Chinx
+Dave East
+Troy Ave
+Action Bronson|bronson
+Westside Gunn
+Conway the Machine|conway
+Benny the Butcher|benny
+Griselda
+Roc Marciano
+Ka
+billy woods
+Mach-Hommy
+Your Old Droog
+Skyzoo
+Joell Ortiz
+Joe Budden|budden
+Slaughterhouse|crooked i|kxng crooked
+Papoose
+Saigon
+Uncle Murda
+Maino
+Red Cafe
+Vado
+Smoke DZA
+Peedi Crakk
+Cassidy
+Schoolly D
+The Roots|roots|questlove
+State Property
+PnB Rock|pnb rock
+Kur
+Asher Roth
+Tory Lanez|tory
+Nav
+Belly
+Kardinal Offishall|kardinal
+Maestro Fresh Wes
+k-os|k os
+Shad
+Classified
+Swollen Members
+bbno$|bbno$|baby no money
+Killy
+Pressa
+Smiley
+Dizzee Rascal|dizzee
+Wiley
+Kano
+Giggs
+Dave|santan dave
+AJ Tracey
+Headie One
+Aitch
+Little Simz|simz
+Slowthai|slowthai
+Tinie Tempah|tinie
+Tinchy Stryder
+Chip|chipmunk
+Wretch 32
+Professor Green
+The Streets|mike skinner
+Roots Manuva
+Loyle Carner
+Digga D
+Unknown T
+Russ Millions
+Tion Wayne
+ArrDee|arrdee
+Bugzy Malone
+JME|jme
+Ghetts
+Lethal Bizzle|bizzle
+M.I.A.|mia
+Lady Leshurr
+Stefflon Don
+Ms Banks
+The Kid Laroi|kid laroi
+Hilltop Hoods
+Bliss n Eso
+Onefour
+Residente|calle 13
+Anuel AA|anuel
+Myke Towers
+Eladio Carrion|eladio carrión
+Duki
+Bizarrap|bzrp
+Trueno
+Nicki Nicole
+C. Tangana|c tangana
+MC Solaar|mc solaar
+IAM
+NTM|suprême ntm
+Booba
+PNL
+Nekfeu
+Orelsan
+Die Antwoord
+Nasty C
+Cassper Nyovest
+AKA
+Sarkodie
+M.I Abaga
+Olamide
+Phyno
+Falz
+Sho Madjozi
+Khaligraph Jones
+RM|rap monster
+Suga|agust d
+J-Hope|j hope
+G-Dragon|gd
+Psy
+Jay Park
+Zico
+CL
+Jessi
+Epik High|tablo
+Dok2
+Beenzino
+Keith Ape
+Rich Brian|rich chigga
+Higher Brothers
+KOHH|kohh
+Awich
+Divine
+Raftaar
+Badshah
+Yo Yo Honey Singh|honey singh
+Emiway Bantai|emiway
+Lil Tracy
+Lil Xan
+Lil Skies|skies
+Iann Dior|iann dior
+24kGoldn|24kgoldn
+EST Gee|est gee
+Cochise
+SoFaygo|sofaygo
+Nardo Wick
+Stunna 4 Vegas
+Toosii
+Rod Wave
+Morray
+Lil Loaded
+Big Boogie
+Finesse2tymes|finesse 2 tymes
+Hotboii
+Jackboy
+Rylo Rodriguez|rylo
+NoCap|no cap
+Quando Rondo|quando
+Yungeen Ace
+Foolio
+Spinabenz
+SpotemGottem|spotemgottem
+Luh Tyler
+Real Boston Richey
+Bossman Dlow|bossman dlow|dlow
+Hunxho
+Lil Poppa
+JayDaYoungan|jaydayoungan
+Mo3
+Trapboy Freddy
+BabyTron|babytron
+Veeze
+Skilla Baby
+Rio da Yung OG|rio da yung og
+Peezy
+Payroll Giovanni
+Doughboyz Cashout
+Teejayx6
+Lucki
+Valee
+Comethazine
+Ugly God
+Bhad Bhabie|danielle bregoli
+Matt Ox
+Lola Brooke
+Scar Lip
+Cash Cobain
+Kaliii
+Monaleo
+Anycia
+Karrahbooo|karrahbooo
+Lady London
+Maiya the Don
+Lakeyah
+Erica Banks
+Renni Rucci
+Dess Dior
+KenTheMan|kentheman
+Enchanting
+Asian Doll
+Cuban Doll
+Molly Brazy
+Queen Key
+Katie Got Bandz
+Sasha Go Hard
+Chella H
+Rocky Badd
+Mello Buckzz
+Big30|big 30
+Lil Double 0
+Big Yavo
+Sleazyworld Go|sleazyworld go
+YTB Fatt
+Kyle
+Aminé|amine
+Bas
+Cozz
+Lute
+Omen
+Dreamville
+Lecrae
+Andy Mineo|mineo
+KB|kb
+Trip Lee
+Tedashii
+Hulvey
+Flame
+Da' T.R.U.T.H.|da truth
+Propaganda
+Sho Baraka
+Dee-1|dee 1
+Token
+Dax
+Tom MacDonald|tom macdonald
+Joyner Lucas|joyner
+Chris Webby|webby
+Futuristic
+Hoodie Allen
+Mike Stud
+Sammy Adams
+Cam Meekins
+Huey Mack
+Watsky
+Wax
+Dumbfoundead
+MC Jin|jin
+Traphik|timothy delaghetto
+The Lonely Island|lonely island|andy samberg
+MC Chris|mc chris
+MC Frontalot|frontalot
+Mega Ran
+Open Mike Eagle
+Jpegmafia|peggy
+Death Grips|mc ride
+clipping.|daveed diggs
+Injury Reserve
+Brockhampton|kevin abstract
+Zack Fox
+Tobi Lou
+Duckwrth
+Topaz Jones
+Wiki
+Mike
+Navy Blue
+Medhane
+Pink Siifu
+Quelle Chris
+Elucid
+Armand Hammer
+Boldy James|boldy
+Stove God Cooks
+Rome Streetz
+Jay Worthy
+Ramirez
+Pouya
+Fat Nick
+Bones
+Xavier Wulf
+Chris Travis
+Night Lovell
+Ghostemane
+Scarlxrd
+City Morgue|zillakami|sosmula
 """, ['Name a rapper'], MUS)
 simple('furniture', """
 Couch|sofa
@@ -2508,6 +3090,406 @@ Colt Ford
 Zach Top
 Dasha
 Tucker Wetmore
+The Carter Family|carter family|mother maybelle carter
+Bob Wills|bob wills and his texas playboys
+Gene Autry|autry
+Roy Rogers
+Tex Ritter|ritter
+Eddy Arnold
+Hank Snow|snow
+Lefty Frizzell|frizzell
+Webb Pierce
+Faron Young
+Ray Price
+Don Gibson
+Flatt and Scruggs|flatt & scruggs|lester flatt|earl scruggs
+The Stanley Brothers|ralph stanley
+The Louvin Brothers|louvin brothers
+Hank Thompson
+Ferlin Husky|husky
+Sonny James
+Skeeter Davis
+Jean Shepard
+Wanda Jackson
+Brenda Lee
+Connie Smith
+Dottie West|west
+Lynn Anderson
+Jeannie C. Riley|jeannie c riley
+Bobbie Gentry|gentry
+Jeannie Seely
+Jan Howard
+Norma Jean
+Donna Fargo
+Anne Murray
+Linda Ronstadt|ronstadt
+Juice Newton
+Sylvia
+Janie Fricke|fricke
+Rosanne Cash
+Carlene Carter
+K.T. Oslin|kt oslin
+Kathy Mattea|mattea
+Pam Tillis
+Lorrie Morgan
+Patty Loveless|loveless
+Suzy Bogguss|bogguss
+Mary Chapin Carpenter
+Terri Clark
+Deana Carter
+Mindy McCready|mccready
+Chely Wright
+Jessica Andrews
+Cyndi Thomson
+Jamie O'Neal|jamie oneal
+Julie Roberts
+Danielle Peck
+Jana Kramer|kramer
+RaeLynn|raelynn
+Cassadee Pope
+Danielle Bradbery|bradbery
+Ingrid Andress|andress
+Priscilla Block
+Hailey Whitters|whitters
+Tenille Arts
+Tenille Townes
+Brandi Carlile|carlile
+Brandy Clark
+Elle King
+Michael Ray
+Tyler Farr
+Randy Houser|houser
+Jamey Johnson
+Eric Paslay|paslay
+David Nail
+Whiskey Myers
+Flatland Cavalry
+Koe Wetzel|wetzel
+Wyatt Flores|flores
+Dylan Gossett|gossett
+Sam Barber
+Conner Smith
+Corey Kent
+Chayce Beckham|beckham
+Jackson Dean
+Lukas Nelson
+Brothers Osborne
+LOCASH|locash
+Parmalee
+Eli Young Band
+Gloriana
+Love and Theft
+Thompson Square
+Exile
+Restless Heart
+Blackhawk
+Little Texas
+Confederate Railroad
+The Kentucky Headhunters|kentucky headhunters
+Highway 101
+Ricochet
+Emerson Drive
+Trick Pony
+SHeDAISY|shedaisy
+Pistol Annies
+The Highwomen|highwomen
+The Highwaymen|highwaymen
+Asleep at the Wheel
+Nitty Gritty Dirt Band
+The Mavericks|mavericks|raul malo
+BR549|br5-49
+Riders in the Sky
+Sons of the Pioneers
+The Bellamy Brothers|bellamy brothers
+The Gatlin Brothers|larry gatlin|gatlin brothers
+The Marshall Tucker Band|marshall tucker band
+Hank Williams III|hank 3
+David Allan Coe|coe
+Johnny Paycheck|paycheck
+Jerry Reed
+Tom T. Hall|tom t hall
+Bobby Bare|bare
+Mel Tillis|tillis
+Charlie Rich|rich
+Freddy Fender|fender
+Johnny Rodriguez
+Mickey Gilley|gilley
+Moe Bandy
+Gene Watson
+John Conlee|conlee
+Earl Thomas Conley|conley
+Eddie Rabbitt|rabbitt
+T.G. Sheppard|tg sheppard
+Razzy Bailey
+Lee Greenwood|greenwood
+Gary Morris
+Dan Seals
+Steve Wariner|wariner
+John Anderson
+Keith Whitley|whitley
+Vern Gosdin|gosdin
+Ricky Van Shelton
+Doug Stone
+Ty Herndon|herndon
+Bryan White
+David Lee Murphy
+Rhett Akins|akins
+Wade Hayes
+Daryle Singletary|singletary
+Kevin Sharp
+Billy Dean
+Hal Ketchum|ketchum
+Rodney Crowell|crowell
+Darryl Worley|worley
+Andy Griggs
+Chris Cagle|cagle
+Jack Ingram
+Jerry Jeff Walker
+Guy Clark
+Townes Van Zandt|van zandt
+Billy Joe Shaver|shaver
+Ray Wylie Hubbard|hubbard
+Gary P. Nunn
+Joe Ely|ely
+Jimmie Dale Gilmore
+Butch Hancock
+Radney Foster|foster
+Randy Rogers|randy rogers band
+Wade Bowen|bowen
+Josh Abbott|josh abbott band
+Aaron Watson|watson
+Casey Donahew|donahew
+Kevin Fowler|fowler
+Roger Creager
+Cory Morrow
+Cross Canadian Ragweed|cody canada
+Reckless Kelly
+Stoney LaRue|larue
+William Clark Green
+Shane Smith & the Saints|shane smith and the saints
+Treaty Oak Revival
+Red Clay Strays|the red clay strays
+49 Winchester
+Muscadine Bloodline
+Ole 60
+The Castellows|castellows
+Drake Milligan|milligan
+Kameron Marlowe|marlowe
+Bryan Martin
+Tyler Braden
+Josh Ross
+Tanner Adell|adell
+Brittney Spencer
+Reyna Roberts
+Tiera Kennedy
+Willie Jones
+Breland|breland
+Blanco Brown
+Cowboy Troy
+Rissi Palmer
+Linda Martell|martell
+Stoney Edwards
+O.B. McClinton
+DeFord Bailey|deford bailey
+Ray Charles
+Mac Davis
+B.J. Thomas|bj thomas
+Jimmy Dean
+Patti Page
+Jim Ed Brown|the browns
+Bobby Goldsboro|goldsboro
+Jimmy Buffett|buffett
+Kid Rock
+Uncle Kracker
+Sheryl Crow
+Jewel
+Aaron Lewis
+Paul Brandt|brandt
+Dean Brody
+Brett Kissel|kissel
+Dallas Smith
+Tim Hicks
+Gord Bamford|bamford
+High Valley
+The Reklaws|reklaws
+James Barker Band
+Lindsay Ell|ell
+Jess Moskaluke|moskaluke
+Tebey
+Corb Lund|lund
+Ian Tyson|tyson
+Stompin' Tom Connors|stompin tom connors|stompin tom
+George Canyon|canyon
+Johnny Reid
+Doc Walker
+The Road Hammers|road hammers
+Prairie Oyster
+Blue Rodeo
+Michelle Wright
+Carolyn Dawn Johnson
+Aaron Pritchett|pritchett
+Lee Kernaghan|kernaghan
+Slim Dusty|dusty
+John Williamson
+Kasey Chambers|chambers
+Morgan Evans
+Adam Brand
+Troy Cassar-Daley|troy cassar daley
+The McClymonts|mcclymonts
+Catherine Britt
+James Blundell|blundell
+The Wolfe Brothers|wolfe brothers
+Nathan Carter
+Daniel O'Donnell|daniel odonnell
+The Shires|shires
+Ward Thomas
+Rhonda Vincent
+Dailey & Vincent|dailey and vincent
+Del McCoury|del mccoury band
+Doc Watson
+Tony Rice
+Sam Bush
+Bela Fleck|béla fleck|fleck
+Molly Tuttle|tuttle
+Sierra Hull|hull
+Sierra Ferrell|ferrell
+Old Crow Medicine Show|old crow
+The Avett Brothers|avett brothers
+Trampled by Turtles
+Nickel Creek|chris thile
+Punch Brothers
+Greensky Bluegrass
+Yonder Mountain String Band
+The Steeldrivers|steeldrivers
+Balsam Range
+Blue Highway
+The Infamous Stringdusters|infamous stringdusters
+Steep Canyon Rangers
+Mandolin Orange|watchhouse
+Gillian Welch|welch
+David Rawlings
+Lucinda Williams
+Patty Griffin|griffin
+Nanci Griffith|griffith
+Iris DeMent|dement
+John Prine|prine
+Todd Snider|snider
+Hayes Carll|carll
+James McMurtry|mcmurtry
+Robert Ellis
+Ryan Bingham|bingham
+Chris Knight
+American Aquarium|bj barham
+Drive-By Truckers|drive by truckers|patterson hood
+Lucero
+Uncle Tupelo
+Son Volt
+The Jayhawks|jayhawks
+Old 97's|old 97s|rhett miller
+Ryan Adams
+Whiskeytown
+Gram Parsons|parsons
+The Flying Burrito Brothers|flying burrito brothers
+Poco
+Pure Prairie League
+Nikki Lane
+Lydia Loveless
+Kelsey Waldon|waldon
+Emily Scott Robinson
+Erin Rae
+Caitlyn Smith
+Lori McKenna|mckenna
+Natalie Hemby|hemby
+Angaleena Presley|presley
+Ashley Monroe
+Sunny Sweeney|sweeney
+Jamie Lin Wilson
+Kaitlin Butts|butts
+Summer Dean
+Vincent Neil Emerson
+Paul Cauthen|cauthen
+Joshua Ray Walker
+Dalton Domino
+Charlie Robison|robison
+Bruce Robison
+Kelly Willis|willis
+Jim Lauderdale|lauderdale
+Buddy Miller
+Marty Raybon
+Mark Collie
+Billy Yates
+Ken Mellons
+Jeff Carson
+Ricky Lynn Gregg
+Clinton Gregory
+Tim Rushlow
+Ty England
+Jeff Bates
+Blaine Larsen|larsen
+Josh Gracin|gracin
+Bucky Covington|covington
+Jason Michael Carroll
+Jimmy Wayne
+James Otto|otto
+Jerrod Niemann|niemann
+Josh Thompson
+Steve Holy|holy
+Heartland
+Trent Tomlinson|tomlinson
+Trent Willmon
+Craig Campbell
+Frankie Ballard|ballard
+Canaan Smith
+Chase Bryant
+A Thousand Horses
+The Cadillac Three|cadillac three
+The Swon Brothers|swon brothers
+Niko Moon|moon
+Lily Rose
+Morgan Wade|wade
+Callista Clark
+Restless Road
+Chapel Hart
+Avery Anna
+Redferrin
+George Birge|birge
+Dalton Dover
+Ian Munsick|munsick
+Randall King
+Matt Stell|stell
+Travis Denning|denning
+Jameson Rodgers
+Ryan Hurd|hurd
+Devin Dawson|dawson
+Adam Doleac|doleac
+Lewis Brice
+Filmore
+Chris Bandi
+Seaforth
+Stephen Wilson Jr.|stephen wilson jr
+Charles Wesley Godwin|godwin
+Arlo McKinley
+John R. Miller
+Benjamin Tod|lost dog street band
+Nick Shoulders
+Willi Carlisle
+Drayton Farley|farley
+Chance Peña|chance pena
+Waylon Wyatt
+Hudson Westbrook|westbrook
+Gavin Adcock|adcock
+Braxton Keith
+Ty Myers
+Max McNown|mcnown
+Zach John King
+Vincent Mason
+Josh Meloy|meloy
+Kolby Cooper
+Pecos & the Rooftops|pecos and the rooftops
+Giovannie and the Hired Guns|giovannie & the hired guns
+Read Southall Band|read southall
+Mike Ryan
+Jon Wolfe
 """, ['Name a country music artist'], MUS)
 simple('weather', """
 Rain
