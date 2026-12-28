@@ -913,6 +913,695 @@ David Cone
 David Wells
 Moonlight Graham
 Eddie Gaedel
+Tris Speaker|speaker
+Nap Lajoie|lajoie
+Eddie Collins
+Grover Cleveland Alexander|pete alexander
+George Sisler|sisler
+Mordecai Brown|three finger brown
+Cap Anson|anson
+King Kelly
+Old Hoss Radbourn|radbourn
+Wee Willie Keeler|keeler
+Lefty Grove|grove
+Carl Hubbell|hubbell
+Dizzy Dean|dean
+Pepper Martin
+Joe Medwick|ducky medwick
+Charlie Gehringer|gehringer
+Mickey Cochrane|cochrane
+Bill Dickey|dickey
+Lefty Gomez|gomez
+Red Ruffing|ruffing
+Tony Lazzeri|lazzeri
+Earle Combs
+Bob Meusel
+Waite Hoyt|hoyt
+Herb Pennock
+Pie Traynor|traynor
+Paul Waner|big poison
+Lloyd Waner|little poison
+Arky Vaughan
+Ralph Kiner|kiner
+Lou Boudreau|boudreau
+Larry Doby|doby
+Bob Lemon|lemon
+Early Wynn|wynn
+Cool Papa Bell|cool papa
+Buck Leonard
+Oscar Charleston|charleston
+Buck O'Neil|buck oneil
+Monte Irvin|irvin
+Minnie Minoso|miñoso|minoso
+Don Newcombe|newcombe
+Gil Hodges|hodges
+Carl Furillo|furillo
+Carl Erskine|erskine
+Johnny Podres|podres
+Maury Wills|wills
+Tommy Davis
+Willie Davis
+Steve Garvey|garvey
+Ron Cey|cey|the penguin
+Davey Lopes|lopes
+Bill Russell
+Dusty Baker
+Reggie Smith
+Mike Scioscia|scioscia
+Steve Sax|sax
+Pedro Guerrero
+Eric Karros|karros
+Raul Mondesi|mondesi
+Chan Ho Park
+Shawn Green
+Eric Gagne|gagné|gagne
+Matt Kemp|kemp
+Andre Ethier|ethier
+Yasiel Puig|puig
+Justin Turner
+Walker Buehler|buehler
+Max Muncy|muncy
+Will Smith
+Roki Sasaki|sasaki
+Teoscar Hernandez|teoscar
+Tyler Glasnow|glasnow
+Blake Snell|snell
+Elston Howard
+Bobby Richardson
+Tony Kubek|kubek
+Moose Skowron|skowron
+Hank Bauer
+Billy Martin
+Allie Reynolds
+Vic Raschi
+Eddie Lopat
+Don Larsen|larsen
+Mel Stottlemyre|stottlemyre
+Bobby Murcer|murcer
+Graig Nettles|nettles
+Chris Chambliss|chambliss
+Willie Randolph|randolph
+Bucky Dent|dent
+Lou Piniella|piniella
+Ron Guidry|guidry|louisiana lightning
+Sparky Lyle|lyle
+Dave Righetti|righetti
+Orlando Hernandez|el duque
+Chuck Knoblauch|knoblauch
+Scott Brosius|brosius
+Jason Giambi|giambi
+Curtis Granderson|granderson
+Brett Gardner|gardner
+Nick Swisher|swisher
+Alfonso Soriano|soriano
+Masahiro Tanaka|tanaka
+Gleyber Torres|gleyber
+Anthony Volpe|volpe
+Jazz Chisholm Jr.|jazz chisholm|jazz
+Carlos Rodon|rodón|rodon
+Max Fried|fried
+Luis Severino|severino
+Dellin Betances|betances
+Bobby Doerr|doerr
+Johnny Pesky|pesky
+Dom DiMaggio
+Jimmy Piersall|piersall
+Frank Malzone
+Tony Conigliaro|tony c|conigliaro
+Rico Petrocelli|petrocelli
+Luis Tiant|tiant|el tiante
+Fred Lynn|lynn
+Dwight Evans|dewey
+Bill Buckner|buckner
+Bob Stanley
+Oil Can Boyd|dennis boyd|oil can
+Mike Greenwell|greenwell
+Ellis Burks|burks
+Mo Vaughn|vaughn
+Trot Nixon
+Kevin Millar|millar
+Bill Mueller
+Derek Lowe
+Keith Foulke|foulke
+Jonathan Papelbon|papelbon
+Josh Beckett|beckett
+Jacoby Ellsbury|ellsbury
+Mike Lowell|lowell
+Xander Bogaerts|bogaerts
+Jackie Bradley Jr.|jbj
+Andrew Benintendi|benintendi
+J.D. Martinez|jd martinez
+Jarren Duran|duran
+Roman Anthony
+Garrett Crochet|crochet
+Triston Casas|casas
+Boog Powell|boog
+Paul Blair
+Mark Belanger|belanger
+Dave McNally|mcnally
+Mike Cuellar|cuellar
+Mike Flanagan
+Scott McGregor
+Rick Dempsey|dempsey
+Brady Anderson
+Rafael Palmeiro|palmeiro
+Mike Mussina|mussina|moose
+Melvin Mora|mora
+Miguel Tejada|tejada
+Brian Roberts
+Nick Markakis|markakis
+Adam Jones
+Chris Davis|crush davis
+Matt Wieters|wieters
+Adley Rutschman|rutschman
+Jackson Holliday
+Cedric Mullins|mullins
+Norm Cash|cash
+Willie Horton|horton
+Mickey Lolich|lolich
+Denny McLain|mclain
+Bill Freehan|freehan
+Mark Fidrych|the bird|fidrych
+Alan Trammell|trammell
+Lou Whitaker|whitaker|sweet lou
+Jack Morris|morris
+Lance Parrish
+Chet Lemon
+Darrell Evans
+Travis Fryman|fryman
+Bobby Higginson|higginson
+Magglio Ordonez|ordóñez|ordonez
+Carlos Guillen
+Placido Polanco|polanco
+Victor Martinez|v-mart
+Rick Porcello|porcello
+Riley Greene
+Spencer Torkelson|torkelson
+Luis Aparicio|aparicio
+Nellie Fox
+Billy Pierce
+Dick Allen|allen
+Wilbur Wood
+Harold Baines|baines
+Ozzie Guillen|guillén
+Robin Ventura|ventura
+Jack McDowell|black jack mcdowell
+Paul Konerko|konerko|paulie
+Mark Buehrle|buehrle
+Jermaine Dye|dye
+A.J. Pierzynski|aj pierzynski|pierzynski
+Joe Crede|crede
+Jose Abreu|abreu
+Tim Anderson
+Luis Robert Jr.|luis robert
+Curt Flood|flood
+Orlando Cepeda|cepeda|baby bull
+Tim McCarver|mccarver
+Ken Boyer|boyer
+Red Schoendienst|schoendienst
+Enos Slaughter|slaughter
+Marty Marion
+Joe Torre|torre
+Ted Simmons|simmons
+Bruce Sutter|sutter
+Willie McGee|mcgee
+Vince Coleman
+Tom Herr|herr
+Terry Pendleton|pendleton
+Jack Clark
+John Tudor|tudor
+Lee Smith
+Ray Lankford|lankford
+Jim Edmonds|edmonds
+Scott Rolen|rolen
+Edgar Renteria|rentería|renteria
+Chris Carpenter|carpenter
+Adam Wainwright|wainwright|waino
+David Eckstein|eckstein
+Matt Holliday|holliday
+David Freese|freese
+Matt Carpenter
+Lars Nootbaar|nootbaar
+Masyn Winn
+Billy Williams
+Rick Sutcliffe|sutcliffe
+Mark Grace|grace
+Shawon Dunston|dunston
+Mark Prior|prior
+Carlos Zambrano|zambrano|big z
+Aramis Ramirez
+Derrek Lee
+Moises Alou|alou
+Ryan Dempster|dempster
+Starlin Castro
+Jake Arrieta|arrieta
+Addison Russell
+Willson Contreras|contreras
+Kyle Hendricks|hendricks
+Ben Zobrist|zobrist
+Dexter Fowler|fowler
+Ian Happ|happ
+Nico Hoerner|hoerner
+Dansby Swanson|swanson
+Seiya Suzuki|seiya
+Pete Crow-Armstrong|pca|crow-armstrong
+Shota Imanaga|imanaga
+Kyle Tucker|tucker
+Vada Pinson|pinson
+Ted Kluszewski|kluszewski|big klu
+Tony Perez|pérez|tony perez
+Dave Concepcion|concepción|concepcion
+George Foster|foster
+Ken Griffey Sr.|ken griffey sr
+Cesar Geronimo|geronimo
+Don Gullett|gullett
+Tom Browning
+Eric Davis
+Chris Sabo|sabo
+Jose Rijo|rijo
+Rob Dibble|dibble
+Norm Charlton
+Randy Myers
+Sean Casey|the mayor
+Adam Dunn|dunn|big donkey
+Aaron Harang|harang
+Brandon Phillips
+Jay Bruce|bruce
+Johnny Cueto|cueto
+Todd Frazier|frazier
+Billy Hamilton
+Hunter Greene
+Eddie Mathews|mathews
+Johnny Sain|sain
+Lew Burdette|burdette
+Joe Adcock|adcock
+Del Crandall
+Phil Niekro|niekro|knucksie
+Bob Horner|horner
+David Justice|justice
+Ron Gant|gant
+Javy Lopez
+Ryan Klesko|klesko
+Marquis Grissom|grissom
+Steve Avery|avery
+Mark Wohlers|wohlers
+Rafael Furcal|furcal
+Brian McCann|mccann
+Tim Hudson|hudson
+Jason Heyward|heyward|j-hey
+Andrelton Simmons
+Ozzie Albies|albies
+Austin Riley|riley
+Matt Olson|olson
+Spencer Strider|strider
+Michael Harris II|michael harris
+Marcell Ozuna|ozuna
+Robin Roberts
+Richie Ashburn|ashburn|whitey
+Jim Bunning|bunning
+Greg Luzinski|luzinski|the bull
+Larry Bowa|bowa
+Garry Maddox|maddox
+Bob Boone
+Tug McGraw|mcgraw
+Von Hayes
+Juan Samuel|samuel
+John Kruk|kruk
+Lenny Dykstra|dykstra|nails
+Darren Daulton|daulton|dutch
+Mitch Williams
+Bobby Abreu
+Pat Burrell|burrell|pat the bat
+Shane Victorino|victorino|flyin hawaiian
+Jayson Werth|werth
+Carlos Ruiz|chooch
+Cole Hamels|hamels
+Brad Lidge|lidge
+Cliff Lee
+Roy Oswalt|oswalt
+Aaron Nola|nola
+Zack Wheeler|wheeler
+Rhys Hoskins|hoskins
+J.T. Realmuto|jt realmuto|realmuto
+Alec Bohm|bohm
+Bryson Stott|stott
+Nick Castellanos|castellanos
+Bill Mazeroski|mazeroski|maz
+Dick Groat|groat
+Vern Law
+Roy Face|elroy face
+Bob Friend
+Dave Parker|parker|the cobra
+Al Oliver
+Manny Sanguillen|sanguillén|sanguillen
+Dock Ellis|ellis
+Steve Blass|blass
+Kent Tekulve|tekulve|teke
+John Candelaria|candelaria|candy man
+Bill Madlock|madlock
+Tony Pena
+Andy Van Slyke|van slyke
+Bobby Bonilla|bonilla
+Doug Drabek|drabek
+Jay Bell
+Jason Kendall|kendall
+Brian Giles|giles
+Jason Bay|bay
+Freddy Sanchez
+Neil Walker
+Starling Marte|marte
+Oneil Cruz|cruz
+Bryan Reynolds
+Ke'Bryan Hayes|kebryan hayes
+Juan Marichal|marichal
+Gaylord Perry|perry
+Bobby Bonds
+Kevin Mitchell
+Matt Williams
+Robby Thompson
+Jeff Kent|kent
+J.T. Snow|jt snow|snow
+Rich Aurilia|aurilia
+Robb Nen|nen
+Jason Schmidt
+Matt Cain|cain
+Brandon Crawford|crawford
+Brandon Belt|belt
+Brian Wilson
+Sergio Romo|romo
+Logan Webb|webb
+Jerry Koosman|koosman
+Bud Harrelson|harrelson
+Cleon Jones
+Tommie Agee|agee
+Ed Kranepool|kranepool
+Jerry Grote
+Rusty Staub|staub|le grand orange
+Dave Kingman|kingman|kong
+Lee Mazzilli|mazzilli
+Mookie Wilson
+Wally Backman|backman
+Ray Knight|knight
+Howard Johnson|hojo
+Kevin McReynolds
+Ron Darling|darling
+Sid Fernandez|el sid
+Bob Ojeda|ojeda
+Jesse Orosco|orosco
+Roger McDowell
+John Franco|franco
+Todd Hundley|hundley
+Edgardo Alfonzo|alfonzo|fonzie
+John Olerud|olerud
+Al Leiter|leiter
+Mike Hampton
+R.A. Dickey|ra dickey
+Matt Harvey|harvey|dark knight
+Noah Syndergaard|syndergaard|thor
+Yoenis Cespedes|céspedes|cespedes
+Daniel Murphy
+Michael Conforto|conforto
+Brandon Nimmo|nimmo
+Jeff McNeil|mcneil
+Edwin Diaz|díaz|edwin diaz
+Kodai Senga|senga
+Mark Vientos|vientos
+Francisco Alvarez|alvarez
+Tim Raines|raines|rock raines
+Steve Rogers
+Tim Wallach|wallach
+Jose Vidro|vidro
+Anthony Rendon|rendon
+Patrick Corbin|corbin
+CJ Abrams|abrams
+James Wood
+MacKenzie Gore|gore
+Jeff Conine|conine|mr. marlin
+Charles Johnson
+Livan Hernandez|liván hernández|livan
+Kevin Brown
+Luis Castillo
+Dontrelle Willis|d-train|willis
+A.J. Burnett|aj burnett|burnett
+Hanley Ramirez|hanley
+Dan Uggla|uggla
+Jose Fernandez|josé fernández
+Sandy Alcantara|alcántara|alcantara
+Luis Arraez|arraez
+Eury Perez
+Carl Crawford
+Evan Longoria|longoria|longo
+James Shields|big game james
+David Price|price
+B.J. Upton|bj upton|melvin upton
+Scott Kazmir|kazmir
+Kevin Kiermaier|kiermaier
+Randy Arozarena|arozarena
+Wander Franco
+Yandy Diaz|yandy
+Junior Caminero|caminero
+Shane McClanahan|mcclanahan
+George Bell|bell
+Tony Fernandez
+Lloyd Moseby|moseby
+Jesse Barfield|barfield
+Dave Stieb|stieb
+Tom Henke|henke|terminator
+Duane Ward
+Devon White
+Pat Hentgen|hentgen
+Vernon Wells|wells
+Edwin Encarnacion|encarnación|encarnacion
+Josh Donaldson|donaldson|bringer of rain
+Troy Tulowitzki|tulowitzki|tulo
+Marcus Stroman|stroman
+Bo Bichette|bichette
+Cavan Biggio
+Alek Manoah|manoah
+George Springer|springer
+Kevin Gausman|gausman
+Alejandro Kirk|kirk
+Tony Oliva|oliva
+Bob Allison
+Jim Kaat|kaat|kitty
+Bert Blyleven|blyleven
+Kent Hrbek|hrbek
+Gary Gaetti|gaetti
+Frank Viola|viola|sweet music
+Brad Radke|radke
+Torii Hunter|torii
+Corey Koskie|koskie
+Justin Morneau|morneau
+Joe Nathan|nathan
+Michael Cuddyer|cuddyer
+Brian Dozier|dozier
+Byron Buxton|buxton
+Carlos Correa|correa
+Royce Lewis
+Pablo Lopez|pablo lópez
+Joe Ryan
+Frank White
+Hal McRae|mcrae
+Amos Otis|otis
+Willie Wilson
+Dan Quisenberry|quisenberry|quiz
+Bret Saberhagen|saberhagen
+Kevin Appier|appier
+Mike Sweeney|sweeney
+Alex Gordon
+Eric Hosmer|hosmer
+Mike Moustakas|moustakas
+Salvador Perez|salvy|sal perez
+Lorenzo Cain
+Alcides Escobar|escobar
+Wade Davis
+Greg Holland
+Whit Merrifield|merrifield
+Vinnie Pasquantino|pasquantino|pasquatch
+Cole Ragans|ragans
+Seth Lugo|lugo
+Rocky Colavito|colavito
+Sam McDowell|sudden sam
+Andre Thornton|thornton
+Cory Snyder
+Carlos Baerga|baerga
+Sandy Alomar Jr.|sandy alomar
+Charles Nagy|nagy
+Jose Mesa|mesa
+Travis Hafner|hafner|pronk
+Grady Sizemore|sizemore
+Corey Kluber|kluber|klubot
+Michael Brantley|brantley
+Jason Kipnis|kipnis
+Carlos Carrasco|carrasco|cookie
+Andrew Miller
+Shane Bieber|bieber
+Steven Kwan|kwan
+Emmanuel Clase|clase
+Josh Naylor|naylor
+J.R. Richard|jr richard
+Jose Cruz
+Mike Scott
+Glenn Davis
+Lance Berkman|berkman|big puma
+Brad Ausmus|ausmus
+Dallas Keuchel|keuchel
+Yuli Gurriel|gurriel
+Framber Valdez|framber
+Jeremy Pena|peña|pena
+Yainer Diaz
+Josh Hader|hader
+Isaac Paredes|paredes
+Jim Sundberg|sundberg
+Buddy Bell
+Charlie Hough|hough
+Ruben Sierra|sierra
+Julio Franco
+Rusty Greer|greer
+Michael Young
+Hank Blalock|blalock
+Ian Kinsler|kinsler
+Elvis Andrus|andrus
+Nelson Cruz|boomstick
+Rougned Odor|odor
+Joey Gallo|gallo
+Adolis Garcia|garcía|adolis
+Marcus Semien|semien
+Josh Jung|jung
+Evan Carter
+Wyatt Langford|langford
+Nathan Eovaldi|eovaldi
+Jim Fregosi|fregosi
+Bobby Grich|grich
+Brian Downing|downing
+Wally Joyner|joyner|wally world
+Chuck Finley|finley
+Tim Salmon|salmon|king fish
+Garret Anderson
+Darin Erstad|erstad
+Troy Glaus|glaus
+Troy Percival|percival
+Francisco Rodriguez|k-rod|krod
+John Lackey|lackey
+Jered Weaver|weaver
+Howie Kendrick|kendrick
+Kole Calhoun
+Zach Neto|neto
+Logan O'Hoppe|logan ohoppe
+Bert Campaneris|campaneris|campy campaneris
+Sal Bando|bando
+Joe Rudi|rudi
+Gene Tenace|tenace
+Vida Blue|blue
+Ken Holtzman|holtzman
+Blue Moon Odom|john odom
+Carney Lansford|lansford
+Dave Stewart|stew
+Bob Welch|welch
+Dave Henderson|hendu
+Terry Steinbach|steinbach
+Walt Weiss|weiss
+Eric Chavez|chavez
+Mark Mulder|mulder
+Barry Zito|zito
+Scott Hatteberg|hatteberg
+Coco Crisp|crisp
+Sonny Gray|gray
+Khris Davis|khrush davis
+Matt Chapman
+Brent Rooker|rooker
+Lawrence Butler
+Nick Kurtz|kurtz
+Mason Miller
+Alvin Davis|mr. mariner
+Harold Reynolds|reynolds
+Jay Buhner|buhner|bone
+Dan Wilson
+Jamie Moyer|moyer
+Bret Boone
+Mike Cameron|cameron
+Freddy Garcia
+Kazuhiro Sasaki
+Raul Ibanez|ibañez|ibanez
+Kyle Seager
+James Paxton|paxton|big maple
+Mitch Haniger|haniger
+Logan Gilbert
+George Kirby|kirby
+Bryan Woo
+J.P. Crawford|jp crawford
+Randy Jones
+Nate Colbert|colbert
+Garry Templeton|templeton
+Benito Santiago|santiago
+Ken Caminiti|caminiti
+Steve Finley
+Andy Ashby
+Jake Peavy|peavy
+Adrian Gonzalez|a-gon
+Khalil Greene
+Chase Headley|headley
+Wil Myers|myers
+Fernando Tatis Sr
+Jake Cronenworth|cronenworth
+Ha-Seong Kim|ha seong kim
+Jackson Merrill|merrill
+Dylan Cease|cease
+Joe Musgrove|musgrove
+Andres Galarraga|galarraga|big cat
+Dante Bichette
+Vinny Castilla|castilla
+Eric Young
+Carlos Gonzalez|cargo
+Ubaldo Jimenez|ubaldo
+Charlie Blackmon|blackmon|chuck nazty
+DJ LeMahieu|lemahieu
+Trevor Story|story
+German Marquez|márquez
+Ezequiel Tovar|tovar
+Luis Gonzalez|gonzo
+Brandon Webb
+Mark Reynolds
+Justin Upton|upton
+A.J. Pollock|aj pollock|pollock
+Ketel Marte|ketel
+Corbin Carroll|carroll
+Zac Gallen|gallen
+Corbin Burnes|burnes
+Eugenio Suarez|suárez|geno suarez
+Christian Walker
+Cecil Cooper|cooper
+Gorman Thomas|stormin gorman
+Ben Oglivie|oglivie
+Jim Gantner|gantner
+Teddy Higuera|higuera
+B.J. Surhoff|bj surhoff
+Greg Vaughn
+Jeff Cirillo|cirillo
+Geoff Jenkins
+Richie Sexson|sexson
+Ben Sheets|sheets
+Rickie Weeks|weeks
+Corey Hart
+Yovani Gallardo|gallardo
+Carlos Gomez
+Jonathan Lucroy|lucroy
+Brandon Woodruff|woodruff
+Devin Williams
+Willy Adames|adames
+Jackson Chourio|chourio
+William Contreras
+Jacob Misiorowski|misiorowski|the miz
+Freddy Peralta|peralta
+Nuke LaLoosh|nuke
+Rick Vaughn|wild thing vaughn
+Willie Mays Hayes
+Pedro Cerrano|cerrano
+Jake Taylor
+Roger Dorn|dorn
+Dottie Hinson
+Kit Keller
+Charlie Brown
 """, """
 Benny "The Jet" Rodriguez|benny the jet|benny rodriguez|benny the jet rodriguez
 Roy Hobbs
