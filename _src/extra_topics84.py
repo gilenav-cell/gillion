@@ -22439,3 +22439,2293 @@ London Bridge|tower bridge
 Notre-Dame|notre dame
 Acropolis
 """)
+
+# ---- Day 23 ----
+_rare_turn('Name a first name that starts with the letter G (boy or girl)', MIX, 'd_gnames', """
+George
+Grace|gracie
+Gabriel|gabe
+Gary
+Greg|gregory|gregg
+Gina
+Gabriella|gabriela|gabby|gabrielle
+Grant
+Gavin
+Gerald|gerry
+Gloria
+Gwen|gwendolyn
+Gianna
+Giovanni|gio
+Graham
+Grayson|greyson
+Gordon
+Glenn|glen
+Gilbert|gil
+Geoffrey|geoff
+Gail|gayle
+Georgia
+Geraldine
+Gertrude
+Ginger
+Giselle|gisele
+Gladys
+Glenda
+Greta|gretchen
+Gemma
+Genevieve
+Georgina
+Gia
+Gigi
+Gillian
+Ginny
+Goldie
+Griffin
+Guy
+Garrett
+Gage
+Galen
+Gareth
+Garfield
+Garth
+Gaston
+Gerard|gerardo
+German
+Gideon
+Gino
+Giuseppe
+Godfrey
+Gonzalo
+Grady
+Granger
+Gray|grey
+Gunnar|gunner
+Gunther
+Guillermo
+Gustav
+Gwyneth
+Gaia
+Gala
+Galilea
+Garnet
+Gayla
+Gena
+Geneva
+Genesis
+Georgette
+Georgiana
+Geri
+Germaine
+Ghislaine
+Gilda
+Giada
+Giuliana
+Glory
+Golda
+Graciela
+Greer
+Guadalupe
+Guinevere
+Gussie
+Gypsy
+Gable
+Gael
+Gannon
+Garrison
+Gatlin
+Geo
+Gerson
+Gian
+Gibson
+Gilberto
+Giles
+Giancarlo
+Gianni
+Giorgio
+Golden
+Gordie
+Graydon
+Gregor
+Griffith
+Grover
+Gulliver
+Guthrie
+""", """
+Jerry
+Jill
+Jack
+Joe
+John
+James
+Jennifer
+Jim
+Kevin
+Kyle
+Chris
+Carl
+Michael
+Mary
+Sarah
+Emily
+Robert
+Linda
+William
+David
+Henry
+Hannah
+Frank
+Fiona
+Eugene
+Yvonne
+Zoe
+Quinn
+Walter
+Dan
+""")
+
+_rare_turn('Name a famous person whose first name is Michael or Mike', POP, 'd_michaels', """
+Michael Jordan|jordan
+Michael Jackson|jackson
+Mike Tyson|tyson
+Michael Phelps|phelps
+Michael J. Fox|michael j fox|fox
+Michael Keaton|keaton
+Michael Caine|caine
+Michael Douglas|douglas
+Michael B. Jordan|michael b jordan
+Mike Myers|myers
+Michael Buble|michael bublé|buble
+Mike Pence|pence
+Mike Trout|trout
+Michael Strahan|strahan
+Michael Vick|vick
+Mike Ditka|ditka
+Mike Krzyzewski|coach k|krzyzewski
+Michael Irvin|irvin
+Michael Johnson
+Michael Schumacher|schumacher
+Michael Moore
+Michael Bay
+Michael Cera|cera
+Michael Fassbender|fassbender
+Michael Shannon
+Michael Pena|michael peña
+Michael Che|che
+Michael Stipe|stipe
+Michael McDonald
+Michael Bolton|bolton
+Michael Bloomberg|mike bloomberg|bloomberg
+Michael Dell|dell
+Michael Eisner|eisner
+Michael Collins
+Michael Faraday|faraday
+Mike Tomlin|tomlin
+Mike Piazza|piazza
+Mike Schmidt|schmidt
+Mike Mussina|mussina
+Mike Modano|modano
+Mike Bossy|bossy
+Mike Singletary|singletary
+Mike Evans
+Mike Conley|conley
+Mike Bibby|bibby
+Mike Miller
+Mike D'Antoni|mike dantoni|dantoni
+Mike McCarthy
+Mike Shanahan|shanahan
+Mike Holmgren|holmgren
+Mike Vrabel|vrabel
+Mike Rowe|rowe
+Mike Judge|judge
+Mike Nichols|nichols
+Mike Wallace|wallace
+Mike Huckabee|huckabee
+Mike Johnson
+Mike Pompeo|pompeo
+Mike Love
+Mike Shinoda|shinoda
+Mike Posner|posner
+Mike Birbiglia|birbiglia
+Mike Epps|epps
+Michael Ian Black
+Michael Richards|richards
+Michael Landon|landon
+Michael Gross
+Michael Clarke Duncan
+Michael Madsen|madsen
+Michael Sheen|sheen
+Michael Gambon|gambon
+Michael Palin|palin
+Michael Crichton|crichton
+Michael Lewis
+Michael Pollan|pollan
+Michael Porter Jr.|michael porter jr|mpj
+Michael Thomas
+Michael Penix Jr.|michael penix|penix
+Michael Chang|chang
+Michael Andretti|andretti
+Michael Waltrip|waltrip
+Michael Bisping|bisping
+Michael Buffer|buffer
+Michael Kors|kors
+Michael Symon|symon
+Michael Flatley|flatley
+Michael Crawford
+Michael W. Smith|michael w smith
+Michael Franti|franti
+Michael Nesmith|mike nesmith|nesmith
+Michael Ray
+Michael Dukakis|dukakis
+Michael Cohen|cohen
+Michael Flynn|flynn
+Michael Steele
+Mike DeWine|dewine
+Mike Lee
+Mike Leach|leach
+Mike Gundy|gundy
+Mike Brey|brey
+Mike Woodson|woodson
+Mike Budenholzer|budenholzer
+Mike Brown
+Mike Fratello|fratello
+Mike Dunleavy|dunleavy
+Mike Zimmer|zimmer
+Mike Martz|martz
+Mike Tirico|tirico
+Mike Greenberg|greeny
+Mike Golic|golic
+Mike Francesa|francesa
+Mike Breen|breen
+Mike "Doc" Emrick|mike emrick|doc emrick
+Michael Cooper
+Michael Redd|redd
+Michael Finley|finley
+Michael Beasley|beasley
+Michael Carter-Williams|michael carter williams
+Michael Kidd-Gilchrist|michael kidd gilchrist
+Michael Olowokandi|olowokandi
+Michael Ray Richardson|micheal ray richardson
+Michael Young
+Michael Brantley|brantley
+Michael Conforto|conforto
+Michael Harris II|michael harris
+Michael Wacha|wacha
+Michael Kopech|kopech
+Michael King
+Michael Cuddyer|cuddyer
+Michael Bourn
+Michael Morse
+Mike Lowell|lowell
+Mike Sweeney
+Mike Napoli|napoli
+Mike Moustakas|moustakas
+Mike Zunino
+Mike Clevinger|clevinger
+Mike Soroka|soroka
+Mike Minor
+Mike Fiers
+Mike Leake
+Mike Hampton|hampton
+Mike Scioscia|scioscia
+Mike Matheny|matheny
+Mike Shildt
+Mike Hargrove|hargrove
+Mike Krukow|krukow
+Mike Scott
+Mike Greenwell|greenwell
+Mike Cameron|cameron
+Mike Lieberthal
+Mike Torrez
+Mike Marshall
+Mike Cuellar|cuellar
+Mike Flanagan
+Mike Boddicker
+Mike Witt
+Mike Alstott|alstott
+Mike Vanderjagt|vanderjagt
+Mike Nugent
+Mike Williams
+Mike Gesicki|gesicki
+Mike Glennon|glennon
+Mike White
+Mike Daniels
+Mike Hilton
+Mike Edwards
+Mike Pouncey|pouncey
+Mike Webster|webster
+Mike Munchak|munchak
+Mike Haynes|haynes
+Mike Curtis
+Mike Rozier|rozier
+Mike Garrett
+Mike Quick
+Mike Tice|tice
+Mike Nolan
+Mike Mularkey|mularkey
+Mike Pettine|pettine
+Mike Smith
+Mike Sherman
+Mike Riley
+Mike Bellotti|bellotti
+Mike Norvell|norvell
+Mike Locksley|locksley
+Mike Elko|elko
+Mike London
+Mike Stoops
+Mike Price
+Mike Anderson
+Mike Montgomery
+Mike Davis
+Mike Hopkins
+Mike Boynton
+Mike Rhoades|rhoades
+Mike Young
+Mike Lupica|lupica
+Mike Wilbon|michael wilbon|wilbon
+Michael Kay
+Michael Smith
+Michael Cole
+Michael Rapaport|rapaport
+Michael Imperioli|imperioli
+Michael C. Hall|michael c hall
+Michael Emerson|emerson
+Michael Weatherly|weatherly
+Michael Chiklis|chiklis
+Michael Ealy|ealy
+Michael Vartan|vartan
+Michael Rosenbaum|rosenbaum
+Michael Urie|urie
+Michael Stuhlbarg|stuhlbarg
+Michael Rooker|rooker
+Michael Biehn|biehn
+Michael Ironside|ironside
+Michael York
+Michael Nyqvist
+Michael Winslow|winslow
+Michael McKean|mckean
+Michael Showalter|showalter
+Michael Kosta|kosta
+Michael Longfellow|longfellow
+Michael Blackson|blackson
+Michael Yo
+Mike Dean
+Mike Will Made-It|mike will made it
+Mike Jones
+Mike D|mike diamond
+Mike Patton|patton
+Mike Ness|ness
+Mike Dirnt|dirnt
+Mike McCready|mccready
+Mike Campbell
+Mike Mills
+Mike Rutherford|rutherford
+Mike Oldfield|oldfield
+Mike Portnoy|portnoy
+Mike Mangini
+Mike Inez
+Mike Kroeger
+Mike Einziger
+Mike Herrera
+Michael Hutchence|hutchence
+Michael Anthony
+Michael Schenker|schenker
+Michael Sweet
+Michael Tilson Thomas
+Michael Feinstein|feinstein
+Michael Ball
+Michael Giacchino|giacchino
+Michael Kamen|kamen
+Michael Nyman|nyman
+Michael Mann|mann
+Michael Cimino|cimino
+Michael Curtiz|curtiz
+Michael Haneke|haneke
+Michael Apted|apted
+Michael Schur|schur|mike schur
+Michael Patrick King
+Michael Arndt
+Michael Chabon|chabon
+Michael Connelly|connelly
+Michael Ondaatje|ondaatje
+Michael Cunningham|cunningham
+Michael Morpurgo|morpurgo
+Michael Bond|bond
+Michael Ende|ende
+Mike Lindell|lindell
+Michael Avenatti|avenatti
+Michael Milken|milken
+Michael Burry|burry
+Michael Saylor|saylor
+Michael Rubin|rubin
+Michael Chandler|chandler
+Michael "Venom" Page|michael page|mvp
+Mike Perry
+Mike Swick
+Mike Goldberg|goldberg
+Mike Tenay
+Mike Awesome
+Mike Rotunda|rotunda
+Mike "The Miz" Mizanin|the miz|miz|mike mizanin
+Michael Hayes
+Michael Elgin
+Mike Bennett
+Mike Santana
+Mike Bailey
+""", """
+Michael Scott
+Michael Myers
+Michael Corleone
+Mike Wazowski
+Mike Ehrmantraut
+Michael Knight
+Michael Bluth
+Mike Brady
+Mike Teavee
+Michael Kelso|kelso
+Michael Scofield
+Mike Wheeler
+Mike Ross
+Mike Delfino
+Mike Hannigan
+Michael Banks
+Michael Darling
+Mickey Mouse
+Mick Jagger
+Michelle Obama
+Michelangelo
+LeBron James|lebron
+Tom Brady
+Taylor Swift
+George Michael
+Mikhail Gorbachev|gorbachev
+Miguel Cabrera
+Mitch McConnell
+Mickey Mantle
+Mikhail Baryshnikov
+""")
+
+_rare_turn('Name a food or drink that starts with the letter S', FOOD, 'd_sfoods', """
+Sandwich
+Salad
+Soup
+Steak
+Spaghetti
+Sushi
+Salmon
+Shrimp
+Sausage
+Strawberry|strawberries
+Soda
+Salsa
+Spinach
+Squash
+Sugar
+Salt
+Sauce
+Smoothie
+S'mores|smores
+Sundae|ice cream sundae
+Sherbet|sorbet
+Scone|scones
+Shortbread
+Shortcake|strawberry shortcake
+Snickerdoodle|snickerdoodles
+Sugar cookie|sugar cookies
+Strudel
+Souffle|soufflé
+Sponge cake
+Sticky buns|sticky bun
+Sweet potato|sweet potatoes
+Sweet potato fries
+Sweet potato pie
+Sweet tea
+Sweet corn
+Stuffing
+Stir-fry|stir fry
+Schnitzel
+Sauerkraut
+Sauerbraten
+Salami
+Spam
+Spare ribs|spareribs
+Sirloin|sirloin steak
+Skirt steak
+Short ribs
+Shepherd's pie|shepherds pie
+Sloppy joe|sloppy joes
+Slider|sliders
+Sub|submarine sandwich|sub sandwich
+Scrambled eggs
+Scotch egg
+Scallops|scallop
+Sardines|sardine
+Sea bass
+Snapper
+Sole
+Swordfish
+Squid
+Sashimi
+Spring roll|spring rolls
+Samosa|samosas
+Satay
+Sriracha
+Soy sauce
+Sesame chicken
+Sweet and sour chicken|sweet and sour pork
+Szechuan chicken|szechuan beef
+Shumai|siu mai
+Soba|soba noodles
+Shabu-shabu|shabu shabu
+Sukiyaki
+Spanakopita
+Souvlaki
+Shawarma
+Shakshuka
+Saag paneer|saag
+Scampi|shrimp scampi
+Spaghetti and meatballs
+Stromboli
+Sfogliatelle
+Semifreddo
+Spumoni
+Stracciatella
+Saltimbocca
+Sangria
+Scotch
+Sake
+Sherry
+Shiraz|syrah
+Sauvignon blanc
+Seltzer|sparkling water
+Sprite
+Snapple
+Slurpee|slushie|slushy
+Shirley Temple
+Screwdriver
+Sidecar
+Stout
+Sazerac
+Soy milk
+Skim milk
+Sour cream
+Swiss cheese|swiss
+String cheese
+Stilton
+Smoked salmon
+Smoked sausage
+Sunflower seeds
+Sesame seeds
+Seaweed
+Scallions
+Shallots
+Snow peas
+Snap peas|sugar snap peas
+String beans
+Soybeans|soy
+Swiss chard
+Sage
+Saffron
+Star anise
+Star fruit|starfruit
+Satsuma
+Sultanas
+Saltines|saltine crackers
+Skittles
+Snickers
+Starburst
+Sour Patch Kids
+Swedish Fish
+Smarties
+SweeTarts|sweetarts
+Sixlets
+Sugar Babies
+Sno-Caps|sno caps
+Sprinkles
+Sunny D|sunny delight
+Sun Chips
+Slim Jim
+Spaghetti-Os|spaghettios
+Special K
+Shredded Wheat
+Smacks|honey smacks
+Swiss Miss
+Swiss roll
+Sourdough|sourdough bread
+Soft pretzel
+Sopapilla|sopapillas
+Sope|sopes
+Succotash
+Scalloped potatoes
+Steak fries
+Steak and eggs
+Steak tartare
+Surf and turf
+Seafood
+Shellfish
+Snow crab
+Soft-shell crab|soft shell crab
+Stone crab
+Shrimp cocktail
+Shrimp and grits
+Shrimp fried rice
+She-crab soup|she crab soup
+Split pea soup
+Seafood chowder
+Stock
+Spaetzle|spätzle
+Scrapple
+Summer sausage
+Swedish meatballs
+Salisbury steak
+Sausage gravy
+Sausage roll
+Sausage pizza
+Sicilian pizza
+Stuffed peppers
+Stuffed mushrooms
+Stuffed shells
+Stuffed crust pizza
+Spinach dip|spinach artichoke dip
+Seven-layer dip|seven layer dip
+Salsa verde
+Sofrito
+Sambal
+Slaw
+Side salad
+Spinach salad
+Southwest salad
+Sesame noodles
+Singapore noodles
+Spaghetti squash
+Summer squash
+Stewed tomatoes
+Sun-dried tomatoes|sun dried tomatoes
+Strawberry jam
+Strawberry milk
+Strawberry ice cream
+Strawberry cheesecake
+Sugar plum|sugar plums
+Shoofly pie|shoo fly pie
+Sweet roll|sweet rolls
+Stollen
+Speculoos|speculaas
+Stroopwafel
+Sufganiyot
+Sachertorte
+Smoothie bowl
+Steel-cut oats|steel cut oats
+Sunny-side up eggs|sunny side up
+Soft-boiled egg|soft boiled egg
+Sausage biscuit
+Sausage McMuffin|sausage mcmuffin
+Steak sandwich
+Spicy chicken sandwich
+Salmon burger
+Sushi roll|spicy tuna roll|spider roll
+Seaweed salad
+Shrimp tempura
+Shrimp taco|shrimp tacos
+Street tacos
+Street corn
+Shasta
+Squirt
+Sierra Mist
+Schweppes
+San Pellegrino
+Stella Artois|stella
+Sam Adams|samuel adams
+Sapporo
+Smirnoff
+Southern Comfort
+Sambuca
+Schnapps
+Spritzer|spritz
+Singapore sling
+Salty dog
+Sea breeze
+Sloe gin fizz
+Simple syrup
+""", """
+Pizza
+Burger|hamburger
+Taco
+Chicken
+Apple
+Banana
+Bread
+Rice
+Egg|eggs
+Fish
+Cheese
+Cake
+Cookie
+Ice cream
+Bacon
+Fries|french fries
+Hot dog
+Lasagna
+Tomato
+Carrot
+Broccoli
+Pasta
+Cereal
+Celery
+Cinnamon
+Cider
+Ceviche
+Zucchini
+Champagne
+Chips
+Water
+Milk
+Coffee
+Beer
+""")
+
+_rare_turn('Name something you would find in a school classroom', MIX, 'd_classroom', """
+Desk|desks
+Teacher
+Chalkboard|blackboard
+Whiteboard|dry erase board
+Pencil|pencils
+Books|textbooks|book
+Students|kids|children
+Chair|chairs
+Paper
+Pen|pens
+Computer|computers|laptop|chromebook
+Backpack|backpacks|bookbag
+Clock
+Chalk
+Eraser|erasers
+Markers|marker|dry erase markers
+Crayons
+Notebook|notebooks
+Ruler
+Scissors
+Glue|glue stick|glue sticks
+Globe
+Map|maps
+Flag|american flag
+Calculator
+Projector|smart board|smartboard
+Bulletin board
+Posters|poster
+Pencil sharpener
+Stapler
+Tape
+Folders|folder
+Binder|binders
+Homework
+Tests|test|quiz
+Worksheets|worksheet|handouts
+Calendar
+Alphabet|alphabet chart|abc chart
+Number line
+Bookshelf|bookshelves|library
+Cubbies|cubby
+Lockers
+Coat hooks|coat rack|hooks
+Trash can|wastebasket|recycling bin
+Tissues|kleenex
+Hand sanitizer
+Door
+Windows|window
+Lights
+Rug|carpet|reading rug
+Bean bag|bean bags
+Teacher's desk|teachers desk
+Apple
+Lunchbox|lunch boxes|lunch
+Water bottle|water bottles
+Hall pass|bathroom pass
+Bell
+Intercom|loudspeaker|pa system
+Fire alarm
+Fire extinguisher
+Thermostat
+Sink
+Paper towels
+Paint|paints
+Paintbrushes|paint brushes
+Construction paper
+Colored pencils
+Highlighters|highlighter
+Index cards|flash cards|flashcards
+Sticky notes|post-its
+Stickers
+Stamps
+Gradebook|grade book
+Lesson plans|lesson plan
+Attendance sheet|roll call|attendance
+Seating chart
+Name tags|name tag|nameplates
+Class rules|rules
+Schedule
+Job chart
+Reward chart|sticker chart|behavior chart
+Word wall
+Periodic table
+Microscope|microscopes
+Beakers|test tubes
+Bunsen burner
+Skeleton|skeleton model
+Lab goggles|goggles|safety goggles
+Dictionary|dictionaries
+Thesaurus
+Encyclopedia|encyclopedias
+Atlas
+Protractor
+Compass
+Abacus
+Blocks|building blocks|legos
+Puzzles|puzzle
+Board games|games
+Toys
+Stuffed animals
+Class pet|hamster|fish tank|guinea pig
+Plants|plant
+Art supplies
+Clay|play-doh|playdough
+Musical instruments|instruments|recorder
+Piano
+Headphones
+Tablets|ipads|ipad
+Printer
+Document camera|overhead projector|elmo
+Pointer
+Podium|lectern
+Stool
+Filing cabinet|file cabinet
+Supply closet|closet|cabinet
+Paper cutter
+Hole punch
+Laminator
+Clipboard|clipboards
+Timer
+Whistle
+Speaker|speakers
+TV|television
+Extension cord
+Outlet
+Fan
+Air conditioner|heater|radiator
+Blinds|curtains
+Exit sign
+Emergency plan|fire drill map
+First aid kit
+Band-Aids|bandaids
+Lost and found
+Coats|jackets
+Boots
+Umbrellas
+Pencil case|pencil box|pencil pouch
+Chart paper|easel|flip chart
+Sentence strips
+Pocket chart
+Manipulatives|counters|base ten blocks
+Scale|balance
+Thermometer
+Magnets|magnet
+Magnifying glass
+Weather chart
+Birthday chart
+Student work|artwork|drawings
+Yearbook
+Report cards|report card
+Permission slips
+Substitute|substitute teacher|sub
+Aide|teacher's aide|assistant
+Class photo
+Pledge of Allegiance|pledge
+Morning announcements|announcements
+Gum under the desk|gum
+Spitballs|paper airplanes|notes
+Dunce cap
+""", """
+Bed
+Stove|oven
+Bathtub
+Shower
+Lawn mower
+Car
+Couch|sofa
+Refrigerator|fridge
+Swimming pool|pool
+Tractor
+Cow
+Tent
+Campfire
+Surfboard
+Fishing rod
+Barbecue grill|grill
+Roller coaster
+Washing machine
+Dryer
+Dishwasher
+Garage door
+Chainsaw
+Wheelbarrow
+Hammock
+Cash register
+Slot machine
+Bar
+Altar
+Operating table
+Treadmill
+""")
+
+_rare_turn('Name an animal whose name starts with the letter C', SCI, 'd_canimals', """
+Cat
+Cow
+Chicken
+Camel
+Cheetah
+Crocodile|croc
+Crab
+Chimpanzee|chimp
+Chipmunk
+Cougar
+Coyote
+Caterpillar
+Cockroach
+Cricket
+Crow
+Cardinal
+Canary
+Cobra
+Chameleon
+Clownfish
+Catfish
+Carp
+Cod
+Clam
+Crayfish|crawfish|crawdad
+Centipede
+Cicada
+Chinchilla
+Capybara
+Caribou
+Calf
+Colt
+Cub
+Chick
+Cygnet
+Cockatoo
+Cockatiel
+Condor
+Crane
+Cormorant
+Cuckoo
+Chickadee
+Coot
+Curlew
+Caracal
+Civet
+Coati|coatimundi
+Colobus monkey|colobus
+Capuchin|capuchin monkey
+Cottontail|cottontail rabbit
+Cottonmouth
+Copperhead
+Coral snake
+Corn snake
+Caiman
+Chuckwalla
+Collared lizard
+Cane toad
+Caecilian
+Coelacanth
+Chub
+Crappie
+Cichlid
+Cuttlefish
+Conch
+Cockle
+Coral
+Cone snail
+Cowrie
+Chiton
+Copepod
+Carpenter ant
+Carpenter bee
+Cabbage moth|cabbage white
+Crane fly
+Chigger
+Clydesdale
+Corgi
+Chihuahua
+Cocker spaniel
+Chow chow|chow
+Cane corso
+Cavalier King Charles spaniel|cavalier
+Chesapeake Bay retriever|chessie
+Chinese crested
+Coonhound
+Cairn terrier
+Calico cat|calico
+Cornish Rex
+Chartreux
+Chinook salmon|chinook
+Coho salmon|coho
+Cutthroat trout
+Cownose ray
+Cookiecutter shark
+Carpet shark
+Cat shark|catshark
+Cassowary
+Caracara
+Cedar waxwing
+Chukar
+Chimney swift
+Cowbird
+Catbird
+Creeper
+Crossbill
+Chachalaca
+Cinnamon teal
+Canvasback
+Canada goose
+Clapper rail
+Cape buffalo
+Chamois
+Chital
+Cuscus
+Coypu
+Cavy
+Cotton rat
+Cactus wren
+Cave bear
+Coelophysis
+Compsognathus|compy
+Carnotaurus
+Corythosaurus
+Camarasaurus
+Ceratosaurus
+Crested gecko
+Cuban tree frog
+Clouded leopard
+Crab-eating macaque|crab eating macaque
+Cotton-top tamarin|cotton top tamarin
+Coquerel's sifaka|coquerels sifaka
+Chinese alligator
+Chinese giant salamander
+Crested porcupine
+Collared peccary
+Coywolf
+Coydog
+Cockapoo
+Cavapoo
+Chiweenie
+Chorkie
+Chug
+Cattle egret
+Crowned crane
+Crustacean
+Cetacean
+Canine
+Cephalopod
+""", """
+Dog
+Lion
+Tiger
+Bear
+Elephant
+Zebra
+Giraffe
+Horse
+Pig
+Monkey
+Kangaroo
+Koala
+Shark
+Whale
+Dolphin
+Eagle
+Owl
+Penguin
+Frog
+Turtle
+Rabbit
+Mouse
+Rat
+Deer
+Fox
+Wolf
+Snake
+Sheep
+Seal
+Squirrel
+Kitten
+Kiwi
+Killer whale
+Sea lion
+Salmon
+Centaur
+Chupacabra
+Cerberus
+""")
+
+# ---- Day 24 ----
+_rare_turn('Name a first name that starts with the letter H (boy or girl)', MIX, 'd_hnames', """
+Henry|hank
+Hannah|hanna
+Harry|harold|hal
+Hailey|haley|hayley
+Harper
+Hazel
+Heather
+Helen|helena
+Holly
+Hope
+Hunter
+Hudson
+Harrison
+Hayden
+Howard|howie
+Hector
+Herbert|herb
+Herman
+Homer
+Horace
+Hugh|hugo
+Heidi
+Hillary|hilary
+Harriet
+Hattie
+Heaven
+Henrietta
+Hester
+Hilda
+Honey
+Hadley
+Halle|hallie
+Harley
+Harlow
+Harmony
+Haven
+Hermione
+Hadassah
+Haisley
+Halo
+Hana
+Havana
+Hedy
+Helga
+Heloise
+Hera
+Hollis
+Honor
+Hortense
+Huda
+Hyacinth
+Hakeem
+Hamza
+Hans
+Hansel
+Hardy
+Harlan
+Harris
+Harvey
+Hassan
+Heath
+Hendrix
+Hezekiah
+Hiram
+Holden
+Houston
+Hubert
+Huey
+Humphrey
+Huxley
+Hyrum
+Hale
+Hamilton
+Hampton
+Hart
+Haskell
+Hayes
+Heathcliff
+Henrik
+Hernan|hernán
+Hershel|herschel
+Hideo
+Hilario
+Hobart
+Hogan
+Homero
+Horatio
+Hosea
+Hoyt
+Huck
+Humberto
+Hussein
+Hutch
+Hyatt
+""", """
+Jose
+Juan
+Jorge
+Julio
+George
+Gina
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Amy
+Anna
+Eric
+Ella
+Ian
+Olivia
+Oscar
+Uma
+Wendy
+Walter
+Xavier
+Yolanda
+""")
+
+_rare_turn('Name an item on a fast-food menu (a named item like a Big Mac, or a kind of item)', FOOD, 'd_fastfood', """
+Big Mac
+French fries|fries
+Whopper
+Chicken McNuggets|mcnuggets|chicken nuggets|nuggets
+Cheeseburger
+Hamburger|burger
+Quarter Pounder|quarter pounder with cheese
+McFlurry
+Happy Meal
+Egg McMuffin|mcmuffin
+Chicken sandwich|chick-fil-a sandwich|spicy chicken sandwich
+Frosty
+Baconator
+Crunchwrap Supreme|crunchwrap
+Taco|tacos|crunchy taco|soft taco
+Burrito|bean burrito
+Quesadilla
+Nachos|nachos bellgrande
+Chalupa
+Gordita
+Mexican Pizza
+Doritos Locos Taco|doritos locos tacos
+Baja Blast
+Milkshake|shake
+Soda|coke|soft drink|fountain drink
+Chicken tenders|chicken strips|chicken fingers|tenders
+Waffle fries
+Chick-fil-A Sauce|chick fil a sauce
+Popcorn chicken
+Fried chicken|original recipe chicken|bucket of chicken
+Famous Bowl
+Biscuit|biscuits
+Mashed potatoes|mashed potatoes and gravy
+Coleslaw
+Mac and cheese
+Pizza|pepperoni pizza
+Breadsticks
+Crazy Bread
+Hot-N-Ready|hot n ready
+Stuffed crust pizza|stuffed crust
+Cinnamon sticks|cinnasticks
+Footlong|footlong sub|sub
+Italian B.M.T.|italian bmt|bmt
+Meatball sub|meatball marinara
+Cookie|cookies
+Blizzard
+Dilly Bar
+Ice cream cone|cone|soft serve
+Sundae|hot fudge sundae
+Apple pie
+Hash browns|hash brown
+Hotcakes|pancakes
+Sausage McMuffin|sausage mcmuffin
+McGriddle|mcgriddles
+McChicken
+McDouble
+McRib
+Filet-O-Fish|filet o fish
+Double cheeseburger
+Bacon cheeseburger
+Chili
+Baked potato
+Jr. Bacon Cheeseburger|junior bacon cheeseburger|jbc
+Dave's Single|daves single|dave's double
+Spicy nuggets
+Curly fries
+Roast beef sandwich|roast beef|beef n cheddar
+Jamocha shake
+Onion rings
+Chicken fries
+Impossible Whopper
+Croissan'wich|croissanwich
+Double-Double|double double
+Animal Style fries|animal style
+Slider|sliders
+Chili dog|coney|coney dog
+Corn dog
+Tater tots|tots
+Cherry limeade
+Slush|slushie
+ShackBurger|shackburger
+Cheese fries
+Crinkle-cut fries|crinkle fries
+Butterburger|butter burger
+Cheese curds
+Frozen custard|custard|concrete mixer
+Thickburger
+Famous Star
+Western Bacon Cheeseburger
+Jumbo Jack
+Sourdough Jack
+Egg rolls
+Orange chicken
+Chow mein
+Fried rice
+Beijing beef
+Burrito bowl|bowl
+Chips and guac|guacamole|chips and guacamole
+Chips and queso|queso
+Carnitas
+Barbacoa
+Sofritas
+Gyro
+Lemonade
+Sweet tea|iced tea
+Coffee|iced coffee
+Frappe|frappuccino
+Latte
+Donut|donuts|glazed donut
+Munchkins|donut holes
+Bagel
+Breakfast burrito
+Breakfast sandwich|bacon egg and cheese|sausage egg and cheese
+Chicken biscuit
+Cinnamon roll|cinnabon
+Pretzel|soft pretzel|pretzel bites
+Hot dog
+Chicken wings|wings|boneless wings
+Cajun fries
+Red beans and rice
+Spicy chicken
+Chicken pot pie
+Chicken Little|chicken littles
+Twister|kfc twister
+Zinger
+Double Down
+Cane's Sauce|canes sauce|cane sauce
+Texas toast
+Box combo|the box combo
+Zax Sauce|zax sauce
+Whataburger|whataburger patty melt|patty melt
+Honey Butter Chicken Biscuit
+Spicy ketchup
+Steakburger
+Frisco Melt
+Chili cheese fries
+Slaw dog
+Fish sandwich|fish fillet
+Fish and chips
+Hush puppies
+Clam strips
+Shrimp|popcorn shrimp
+Salad|side salad|caesar salad
+Wrap|snack wrap|chicken wrap
+Grilled chicken sandwich|grilled chicken
+Veggie burger
+Kids meal|kid's meal
+Value meal|combo|combo meal|number 1
+Ketchup|ketchup packets
+Dipping sauce|sauce|bbq sauce|sweet and sour sauce|ranch
+Apple slices|apple dippers
+Yogurt parfait|parfait
+Oatmeal
+Brownie
+Turnover
+Cinnamon Twists|cinnamon twists
+Cinnabon Delights
+Nacho fries
+Cheesy Gordita Crunch
+Chicken quesadilla
+Beefy 5-Layer Burrito|beefy 5 layer burrito|5 layer burrito
+Cheesy Bean and Rice Burrito
+Quesarito
+Enchirito
+Seven-layer burrito|7 layer burrito
+Taco salad
+Fiesta potatoes|cheesy fiesta potatoes
+Tostada
+Power bowl
+Freeze|mountain dew freeze
+Pumpkin spice latte|psl
+Cake pop
+Pup cup
+Shamrock Shake
+Holiday pie
+Chicken Big Mac
+Grimace Shake
+Arch Deluxe
+McDLT
+Supersize fries|supersize
+Szechuan sauce
+Hi-C Orange|hi-c orange lavaburst|hi-c
+Sprite
+Diet Coke
+Root beer|root beer float
+Icee|frozen coke
+Dipped cone
+Oreo shake|oreo mcflurry
+Peach milkshake
+Chick-n-Minis|chick n minis
+Polynesian sauce
+Fruit cup
+Cookies and cream milkshake
+Icedream|icedream cone
+Arby's sauce|arbys sauce|horsey sauce
+Mozzarella sticks
+Jalapeno bites|jalapeño poppers
+Loaded fries
+Potato cakes
+Potato wedges
+""", """
+Sushi
+Lobster
+Filet mignon
+Caviar
+Prime rib
+Escargot
+Foie gras
+Risotto
+Paella
+Souffle|soufflé
+Beef Wellington
+Creme brulee|crème brûlée
+Oysters Rockefeller
+Lasagna
+Pot roast
+Thanksgiving turkey|turkey dinner
+Meatloaf
+Casserole
+Cereal
+Toast
+Home-cooked meal
+Leftovers
+Wine
+Champagne
+Martini
+Tasting menu
+Charcuterie board
+Steak tartare
+Duck confit
+Sashimi
+""")
+
+_rare_turn('Name a US city or town whose name has two or more words (like New York)', GEO, 'd_twowordcities', """
+New York|new york city
+Los Angeles
+San Francisco
+Las Vegas
+New Orleans
+San Diego
+Salt Lake City
+Kansas City
+Oklahoma City
+St. Louis|saint louis|st louis
+San Antonio
+El Paso
+Fort Worth
+Virginia Beach
+Long Beach
+Colorado Springs
+Baton Rouge
+Little Rock
+Des Moines
+Santa Fe
+Palm Springs
+Key West
+Daytona Beach
+Myrtle Beach
+Atlantic City
+Ann Arbor
+Grand Rapids
+Green Bay
+Sioux Falls
+Rapid City
+Cedar Rapids
+Fort Wayne
+South Bend
+Terre Haute
+Bowling Green
+Corpus Christi
+College Station
+Lake Charles
+Hot Springs
+Jefferson City
+Carson City
+Coeur d'Alene|coeur dalene
+Walla Walla
+Santa Barbara
+Santa Monica
+San Jose
+Palo Alto
+Beverly Hills
+West Palm Beach
+Fort Lauderdale
+St. Petersburg|st petersburg|saint petersburg
+Cape Canaveral
+Hilton Head|hilton head island
+Chapel Hill
+Winston-Salem|winston salem
+Rocky Mount
+Newport News
+Silver Spring
+Ocean City
+Cape May
+New Haven
+New London
+New Bedford
+Fall River
+Bar Harbor
+White Plains
+Niagara Falls
+Saratoga Springs
+Lake Placid
+State College
+King of Prussia
+Park City
+St. George|st george
+Grand Junction
+Fort Collins
+Santa Rosa
+Las Cruces
+Los Alamos
+South Lake Tahoe|lake tahoe
+Twin Falls
+Idaho Falls
+Great Falls
+Grand Forks
+Sioux City
+Council Bluffs
+Iowa City
+Rock Island
+East St. Louis|east st louis
+Oak Park
+Cape Girardeau
+Overland Park
+Broken Arrow
+Wichita Falls
+San Marcos
+Round Rock
+Sugar Land
+South Padre Island|south padre
+Port Arthur
+New Braunfels
+Bossier City
+Panama City|panama city beach
+Fort Myers
+Boca Raton
+Coral Gables
+Key Largo
+St. Augustine|st augustine|saint augustine
+Winter Park
+Lake Buena Vista
+Palm Beach
+Vero Beach
+Cocoa Beach
+Miami Beach
+Pompano Beach
+Fort Walton Beach
+Gulf Shores
+Pine Bluff
+West Memphis
+Johnson City
+Oak Ridge
+Pigeon Forge
+Mount Vernon
+Fort Lee
+Jersey City
+Long Branch
+Asbury Park
+Cherry Hill
+New Brunswick
+Sag Harbor
+New Rochelle
+Lake George
+Old Saybrook
+West Hartford
+East Lansing
+Battle Creek
+Traverse City
+Sault Ste. Marie|sault ste marie
+Eau Claire
+La Crosse
+Fond du Lac
+St. Paul|saint paul|st paul
+St. Cloud|st cloud
+International Falls
+Dodge City
+Garden City
+Fort Smith
+Fort Dodge
+Mason City
+Elk Grove
+Thousand Oaks
+Simi Valley
+Mission Viejo
+Rancho Cucamonga
+San Bernardino
+San Luis Obispo
+Santa Cruz
+Santa Clara
+Half Moon Bay
+Walnut Creek
+Daly City
+Redwood City
+Mountain View
+Menlo Park
+Lake Forest
+Big Bear|big bear lake
+Palm Desert
+Apple Valley
+El Cajon
+Chula Vista
+National City
+Bullhead City
+Lake Havasu City|lake havasu
+Sun City
+Casa Grande
+Sierra Vista
+Boulder City
+Coos Bay
+Grants Pass
+Klamath Falls
+Hood River
+Port Angeles
+Gig Harbor
+Federal Way
+New Castle
+Rehoboth Beach
+Bethany Beach
+Ocean Springs
+Bay St. Louis|bay st louis
+Pass Christian
+Lake Geneva
+Wisconsin Dells
+Mackinac Island
+Grand Haven
+Royal Oak
+Grosse Pointe
+West Lafayette
+French Lick
+Fort Knox
+Oak Grove
+Cape Coral
+Port St. Lucie|port st lucie
+Palm Bay
+Punta Gorda
+Marco Island
+Sanibel Island|sanibel
+Amelia Island
+Jekyll Island
+St. Simons Island|st simons
+Tybee Island
+Warner Robins
+Peachtree City
+Sandy Springs
+Stone Mountain
+Mount Pleasant
+Isle of Palms
+Folly Beach
+Rock Hill
+Kitty Hawk
+Nags Head
+Kill Devil Hills
+Wrightsville Beach
+Carolina Beach
+Blowing Rock
+Banner Elk
+Elizabeth City
+Roanoke Rapids
+High Point
+Wake Forest
+Holly Springs
+Falls Church
+Colonial Heights
+Glen Allen
+Front Royal
+Big Stone Gap
+Harpers Ferry
+White Sulphur Springs
+Berkeley Springs
+Ellicott City
+Glen Burnie
+Upper Marlboro
+College Park
+Havre de Grace
+Dewey Beach
+Cape Charles
+West Point
+Hyde Park
+Sleepy Hollow
+Glens Falls
+Watkins Glen
+Seneca Falls
+Shelter Island
+Atlantic Highlands
+Point Pleasant
+Seaside Heights
+Mount Laurel
+Valley Forge
+New Hope
+Jim Thorpe
+Beaver Falls
+New Kensington
+Kennett Square
+Bryn Mawr
+Upper Darby
+West Chester
+Blue Springs
+Lee's Summit|lees summit
+St. Joseph|st joseph
+St. Charles|st charles
+Poplar Bluff
+Eureka Springs
+Siloam Springs
+North Little Rock
+West Monroe
+New Iberia
+Bay City
+Port Huron
+Sterling Heights
+Auburn Hills
+Shaker Heights
+Cuyahoga Falls
+Yellow Springs
+Chagrin Falls
+Put-in-Bay|put in bay
+Upper Arlington
+Grove City
+North Platte
+Grand Island
+Red Cloud
+Junction City
+Medicine Lodge
+Devils Lake
+West Fargo
+Belle Fourche
+Rock Springs
+Green River
+Jackson Hole
+Sun Valley
+West Yellowstone
+Big Sky
+Miles City
+Virginia City
+Lake Oswego
+Cannon Beach
+Friday Harbor
+Port Townsend
+Moses Lake
+Mercer Island
+Bainbridge Island
+Pearl City
+North Pole
+Dutch Harbor
+Santa Claus
+Truth or Consequences
+Elephant Butte
+Silver City
+Los Lunas
+Rio Rancho
+North Las Vegas
+Paradise Valley
+Fountain Hills
+Apache Junction
+Oro Valley
+Show Low
+Cave Creek
+Queen Creek
+Estes Park
+Steamboat Springs
+Glenwood Springs
+Pagosa Springs
+Crested Butte
+Castle Rock
+Wheat Ridge
+Commerce City
+Fort Morgan
+Canon City|cañon city
+Manitou Springs
+Cripple Creek
+Cedar City
+West Jordan
+South Jordan
+American Fork
+Spanish Fork
+Heber City
+Brigham City
+""", """
+Chicago
+Houston
+Miami
+Boston
+Seattle
+Denver
+Dallas
+Atlanta
+Phoenix
+Detroit
+Philadelphia
+Nashville
+Memphis
+Portland
+Austin
+Orlando
+Tampa
+Charlotte
+Richmond
+Honolulu
+Anchorage
+Cleveland
+Pittsburgh
+Milwaukee
+Minneapolis
+Omaha
+Tucson
+Sacramento
+Buffalo
+Albuquerque
+Mexico City
+Hong Kong
+Rio de Janeiro
+Buenos Aires
+Tel Aviv
+Cape Town
+""")
+
+_rare_turn('Name a piece of gym equipment or an exercise people do to work out', SP, 'd_workout', """
+Treadmill
+Push-ups|pushups|push ups|push-up|pushup
+Sit-ups|situps|sit ups|sit-up
+Squats|squat
+Dumbbells|dumbbell|free weights|weights
+Bench press|bench
+Running|jogging|run
+Pull-ups|pullups|pull ups|pull-up|chin-ups|chin ups
+Planks|plank
+Jumping jacks
+Lunges|lunge
+Burpees|burpee
+Crunches|crunch
+Deadlift|deadlifts
+Barbell
+Elliptical|elliptical machine
+Stationary bike|exercise bike|spin bike|peloton|bike|cycling|spinning
+Rowing machine|rower|erg
+Stair climber|stairmaster|stair stepper
+Kettlebell|kettlebells|kettlebell swings
+Yoga|yoga mat
+Jump rope|jumping rope|skipping rope
+Curls|bicep curls|bicep curl
+Leg press
+Leg extensions|leg extension
+Leg curls|hamstring curls
+Lat pulldown|lat pull-down|pulldowns
+Shoulder press|overhead press|military press
+Rows|bent-over rows|bent over row|seated row
+Dips|tricep dips
+Tricep extensions|skull crushers|tricep pushdown
+Chest fly|flyes|flys|pec deck
+Calf raises
+Hip thrusts|hip thrust|glute bridge|glute bridges
+Mountain climbers
+High knees
+Box jumps|box jump|plyo box
+Wall sits|wall sit
+Russian twists
+Leg raises|leg lifts
+Bicycle crunches
+Flutter kicks
+Side planks
+Medicine ball|med ball|slam ball
+Resistance bands|bands|resistance band
+Foam roller|foam rolling
+Exercise ball|stability ball|swiss ball|yoga ball
+Bosu ball|bosu
+Smith machine
+Squat rack|power rack|rack
+Cable machine|cables
+Battle ropes|battle rope
+TRX|suspension trainer
+Punching bag|heavy bag|boxing
+Speed bag
+Pull-up bar
+Dip station|dip bars
+Weight bench
+Weight plates|plates
+EZ bar|curl bar
+Trap bar|hex bar
+Ab wheel|ab roller
+Sled|sled push|prowler
+Tire flip|tire flips
+Farmer's carry|farmers walk|farmers carry
+Clean and jerk|clean
+Snatch
+Power clean
+Front squat
+Goblet squat
+Bulgarian split squat|split squats
+Step-ups|step ups|stepper|step aerobics
+Pilates|reformer
+Zumba
+Aerobics
+CrossFit|crossfit|wod
+HIIT|interval training|hiit
+Stretching|stretch|stretches
+Swimming|laps|swim
+Walking|power walking|walk
+Sprints|sprinting
+Stairs|stair climbing|running stairs
+Hiking
+Dancing|dance
+Barre
+Tai chi
+Kickboxing
+Shadowboxing|shadow boxing
+Jump squats
+Pistol squats
+Handstand|handstand push-ups
+Muscle-ups|muscle up
+Rope climb|climbing rope
+Rock climbing|climbing wall
+Assault bike|air bike|airdyne
+Ski erg|skierg
+VersaClimber|versaclimber
+Jacob's Ladder|jacobs ladder
+Vibration plate
+Inversion table
+Thighmaster|thigh master
+Shake Weight
+Bowflex
+Total Gym
+NordicTrack|nordictrack
+Hand grips|grip trainer
+Ankle weights
+Weighted vest
+Wrist weights
+Sandbag
+Parallettes
+Gymnastic rings|rings
+Balance board
+Agility ladder|ladder drills
+Cones|cone drills
+Hurdles
+Mini trampoline|rebounder|trampoline
+Hula hoop
+Arm circles
+Toe touches
+Windmills
+Good mornings
+Shrugs
+Face pulls
+Lateral raises|side raises
+Front raises
+Reverse fly
+Hammer curls
+Preacher curls
+Concentration curls
+Incline press|incline bench
+Decline press
+Chest press|chest press machine
+Push press
+Arnold press
+Upright rows
+T-bar rows|t bar row
+Hack squat
+Leg abductor|hip abductor|adductor machine
+Glute kickbacks|donkey kicks
+Fire hydrants
+Clamshells
+Bird dog
+Superman
+Dead bug
+Hollow hold
+V-ups|v ups
+Toes-to-bar|toes to bar
+Hanging leg raises
+Wood chops
+Turkish get-up|turkish get up
+Thrusters|thruster
+Wall balls|wall ball
+Bear crawl
+Inchworms
+Skaters
+Star jumps
+Tuck jumps
+Broad jumps
+Fartlek
+Spin class
+Boot camp|bootcamp
+Circuit training
+Warm-up|warm up
+Cool-down|cool down
+""", """
+Couch|sofa
+Recliner
+Television|tv
+Video games
+Napping|sleeping|nap
+Eating
+Pizza
+Donut
+Remote control
+Hammock
+Bed
+Bathtub
+Dinner table
+Desk
+Office chair
+Car
+Elevator
+Escalator
+Golf cart
+Hot tub
+Sauna
+Massage chair
+Vending machine
+Smoothie bar
+Locker room
+Water fountain
+Towel
+Mirror
+Scale
+Parking lot
+""")
+
+_rare_turn('Name a drink that has no alcohol in it', FOOD, 'd_softdrinks', """
+Water
+Coke|coca-cola|coca cola|cola
+Milk
+Coffee
+Tea|hot tea
+Orange juice|oj
+Lemonade
+Pepsi
+Sprite
+Apple juice
+Iced tea|sweet tea
+Dr Pepper|dr. pepper
+Mountain Dew|mtn dew
+Root beer
+Hot chocolate|hot cocoa|cocoa
+Chocolate milk
+Gatorade
+Smoothie
+Milkshake|shake
+Soda|pop|soft drink
+Diet Coke
+Ginger ale
+Fanta|orange soda
+7UP|7 up|seven up
+Red Bull|energy drink
+Monster
+Sparkling water|seltzer|club soda|la croix|lacroix
+Kool-Aid|kool aid
+Capri Sun
+Juice|juice box|fruit juice
+Grape juice
+Cranberry juice
+Pineapple juice
+Tomato juice|v8
+Grapefruit juice
+Fruit punch|hawaiian punch|punch
+Powerade
+Vitaminwater|vitamin water
+Coconut water
+Almond milk
+Oat milk
+Soy milk
+Latte
+Cappuccino
+Espresso
+Iced coffee|cold brew
+Frappuccino|frappe
+Mocha
+Chai|chai latte|chai tea
+Green tea
+Matcha|matcha latte
+Herbal tea|chamomile|peppermint tea
+Kombucha
+Bubble tea|boba|boba tea
+Slurpee|slushie|icee
+Shirley Temple
+Arnold Palmer
+Virgin pina colada|virgin piña colada
+Mocktail|virgin daiquiri|virgin mojito
+Eggnog
+Apple cider|cider
+Horchata
+Agua fresca|jamaica|agua de jamaica
+Limeade|cherry limeade
+Cream soda
+Tonic water
+Cherry Coke|cherry cola
+Vanilla Coke
+Coke Zero|coke zero sugar
+Diet Pepsi
+Sierra Mist|starry
+Mello Yello
+Sunkist
+Crush
+A&W|a&w root beer
+Barq's|barqs
+Mug|mug root beer
+Big Red
+Cheerwine
+Moxie
+RC Cola|rc
+Tab
+Fresca
+Squirt
+Jarritos
+Snapple
+Arizona|arizona iced tea
+Lipton|brisk
+Pure Leaf
+Nestea
+Tang
+Sunny D|sunny delight
+Hi-C
+Minute Maid
+Tropicana
+Ocean Spray
+Welch's|welchs
+Mott's|motts
+Juicy Juice
+Yoo-hoo|yoohoo
+Nesquik
+Ovaltine
+Ensure
+Pedialyte
+Body Armor|bodyarmor
+Prime
+Celsius
+Rockstar
+Bang
+5-hour Energy|5 hour energy
+Liquid I.V.|liquid iv
+Propel
+Smartwater|smart water
+Dasani
+Aquafina
+Evian
+Fiji|fiji water
+Perrier
+San Pellegrino|pellegrino
+Topo Chico
+Tap water
+Ice water
+Hot water with lemon|lemon water
+Milk tea|thai tea|thai iced tea
+Vietnamese coffee
+Turkish coffee
+Americano
+Macchiato
+Flat white
+Cortado
+Decaf|decaf coffee
+Instant coffee
+Yerba mate|mate
+Rooibos
+Earl Grey
+Oolong
+Black tea
+White tea
+Jasmine tea
+Lassi|mango lassi
+Kefir
+Buttermilk
+Skim milk
+Strawberry milk
+Malted milk|malt
+Egg cream
+Italian soda
+Root beer float|float|coke float
+Orange Julius
+Frozen lemonade
+Protein shake
+Carrot juice
+Green juice|celery juice
+Wheatgrass|wheatgrass shot
+Beet juice
+Pomegranate juice|pom
+Prune juice
+Pear nectar|nectar|mango nectar
+Guava juice
+Passion fruit juice|pog
+Tamarind drink|tamarindo
+Sorrel
+Ginger beer
+Birch beer
+Sarsaparilla
+Ayran
+Barley tea
+Yakult
+Calpico|calpis
+Ramune
+Pocari Sweat
+Milo
+Horlicks
+Ribena
+Irn-Bru|irn bru
+Lucozade
+Vimto
+Squash|orange squash
+Non-alcoholic beer|na beer|o'douls|odouls
+Virgin Mary|virgin bloody mary
+Roy Rogers
+Sparkling cider|martinelli's|martinellis
+Sparkling grape juice
+Butterbeer
+""", """
+Beer
+Wine
+Whiskey|whisky|bourbon
+Vodka
+Rum
+Tequila
+Gin
+Champagne
+Margarita
+Martini
+Mojito
+Pina colada|piña colada
+Sangria
+Mimosa
+Bloody Mary
+Old fashioned
+Cosmopolitan
+Daiquiri
+Scotch
+Brandy
+Sake
+Hard seltzer|white claw
+Hard cider
+Mead
+Moonshine
+Long Island iced tea
+Mai tai
+Irish coffee
+Hot toddy
+Jagermeister|jägermeister
+Baileys
+Kahlua
+""")
