@@ -1196,7 +1196,7 @@ Crispus Attucks
 John Paul Jones
 Molly Pitcher
 Baron von Steuben|von steuben
-Lord Cornwallis|cornwallis
+Lord Cornwallis|cornwallis|charles cornwallis
 Nathanael Greene
 Henry Knox|knox
 George Mason
@@ -1226,7 +1226,7 @@ Hercules Mulligan
 John Laurens
 Comte de Rochambeau|rochambeau
 Casimir Pulaski|pulaski
-Thaddeus Kosciuszko|kosciuszko
+Thaddeus Kosciuszko|kosciuszko|tadeusz kościuszko
 Daniel Morgan
 Anthony Wayne|mad anthony wayne
 Israel Putnam
@@ -1266,6 +1266,140 @@ James Armistead Lafayette|james armistead
 Peter Salem
 Nancy Hart
 Lydia Darragh
+Henry Clinton
+John André|john andre|major andre
+Admiral de Grasse|de grasse|comte de grasse
+Bernardo de Gálvez|galvez
+Johann de Kalb|de kalb|baron de kalb
+Richard Montgomery
+William Alexander|lord stirling
+John Sullivan
+Arthur St. Clair|st. clair
+William Moultrie|moultrie
+Thomas Sumter|sumter
+Andrew Pickens|pickens
+Hugh Mercer|mercer
+Samuel Prescott
+John Parker|captain john parker
+Peggy Schuyler|peggy
+Peggy Shippen
+Sally Hemings
+Martha Jefferson
+William Franklin
+Henry Laurens
+Salem Poor
+Prince Hall
+Francis Lightfoot Lee
+Thomas McKean|mckean
+George Read
+George Walton
+Edward Rutledge|rutledge
+Thomas Heyward Jr.|heyward
+Thomas Lynch Jr.|lynch
+Arthur Middleton|middleton
+Charles Cotesworth Pinckney
+William Hooper
+Joseph Hewes
+John Penn
+Carter Braxton
+Benjamin Harrison V|benjamin harrison
+Thomas Nelson Jr.|thomas nelson
+Thomas Stone
+George Clymer
+George Ross
+George Taylor
+James Smith
+John Morton
+Francis Hopkinson|hopkinson
+John Hart
+Abraham Clark
+Richard Stockton|stockton
+Lewis Morris
+Philip Livingston|livingston
+Francis Lewis
+William Floyd
+Samuel Huntington|huntington
+William Williams
+William Ellery|ellery
+Robert Treat Paine
+Josiah Bartlett|bartlett
+William Whipple|whipple
+Matthew Thornton
+John Langdon|langdon
+Nicholas Gilman
+Nathaniel Gorham|gorham
+William Samuel Johnson
+Oliver Ellsworth|ellsworth
+William Paterson|paterson
+David Brearley
+Jonathan Dayton|dayton
+William Livingston
+Jared Ingersoll
+Thomas Fitzsimons
+Gunning Bedford Jr.|gunning bedford
+Richard Bassett
+Jacob Broom
+James McHenry|mchenry
+Daniel Carroll
+Daniel of St. Thomas Jenifer|jenifer
+John Blair
+William Blount|blount
+Richard Dobbs Spaight|spaight
+Hugh Williamson
+Pierce Butler
+William Few
+Abraham Baldwin|baldwin
+Luther Martin
+John Trumbull|trumbull
+Jonathan Trumbull
+Timothy Pickering|pickering
+John Glover|glover
+Thomas Conway|conway
+Tench Tilghman|tilghman
+John Barry|commodore barry
+Esek Hopkins
+Joshua Barney
+David Bushnell|bushnell
+Benjamin Tallmadge|tallmadge
+Abraham Woodhull|woodhull|culper
+Robert Townsend
+Anna Strong
+Caleb Brewster
+Agent 355|355
+James Rivington|rivington
+John Honeyman
+Joseph Brant|thayendanegea
+Cornplanter
+Dragging Canoe
+Lord North|frederick north
+William Pitt|pitt the elder
+Edmund Burke|burke
+Lord Dunmore|dunmore
+Thomas Hutchinson|hutchinson
+John Montagu|earl of sandwich
+Lord Germain|george germain
+Richard Howe|admiral howe
+Charles O'Hara|o'hara
+Patrick Ferguson|ferguson
+Francis Rawdon|lord rawdon
+Guy Carleton|carleton
+Barry St. Leger|st. leger
+Johann Rall|colonel rall|rall
+Wilhelm von Knyphausen|knyphausen
+John Simcoe|simcoe|john graves simcoe
+Robert Rogers|rogers
+Samuel Seabury
+Silas Deane|deane
+Arthur Lee
+Noah Webster
+Charles Willson Peale|peale
+Gilbert Stuart
+John Singleton Copley|copley
+Pierre L'Enfant|l'enfant|pierre charles l'enfant
+Benjamin Banneker|banneker
+David Rittenhouse|rittenhouse
+Daniel Shays|shays
+John Hanson
 """.replace('Francis Scott Key is later\n', ''), """
 Abraham Lincoln|lincoln
 Andrew Jackson

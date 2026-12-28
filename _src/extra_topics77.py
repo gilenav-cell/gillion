@@ -236,6 +236,210 @@ Abigail
 Michal
 Jephthah
 Philemon
+Simon the Zealot|simon
+Thaddeus|jude|judas thaddaeus
+James the Less|james son of alphaeus
+Matthias
+Lot's wife
+Potiphar's wife
+Dan
+Naphtali
+Gad
+Asher
+Issachar
+Zebulun
+Ephraim
+Manasseh
+Balak
+Achan
+Barak
+Jael
+Sisera
+Obed
+Nabal
+Joab
+Abner
+Mephibosheth
+Adonijah
+Rehoboam
+Jeroboam
+Naboth
+Jehu
+Athaliah
+Joash
+Zedekiah
+Jehoshaphat
+Asa
+Uzziah
+Ahaz
+Belshazzar
+Darius
+Cyrus
+Xerxes|ahasuerus
+Vashti
+Zerubbabel
+Gomer
+Joel
+Obadiah
+Nahum
+Habakkuk
+Zephaniah
+Haggai
+Naaman
+Gehazi
+Anna
+Bartimaeus|blind bartimaeus
+Annas
+Simon of Cyrene
+Mary of Bethany
+Herodias
+Herod Antipas
+Herod Agrippa|agrippa
+Felix
+Festus
+Gamaliel
+Ananias|ananias and sapphira
+Sapphira
+Aquila
+Apollos
+Onesimus
+Tabitha|dorcas
+Eutychus
+Demas
+Epaphroditus
+Phoebe
+Junia
+Theophilus
+Rhoda
+Simon Magus|simon the sorcerer
+Elymas|bar-jesus
+Damaris
+Jason
+Crispus
+Sosthenes
+Gaius
+Diotrephes
+Demetrius
+Lois
+Eunice
+Linus
+Michael|archangel michael
+The Three Wise Men|magi|wise men|three kings|balthazar|melchior|caspar
+The shepherds|shepherds
+The Pharisees|pharisees
+The Centurion|centurion
+The woman at the well|samaritan woman
+The rich young ruler|rich young ruler
+The Thief on the Cross|penitent thief|dismas
+Malchus
+Cleopas
+Joanna
+Susanna
+Mary of Clopas
+Zebedee
+Jochebed
+Amram
+Shiphrah|puah
+Bezalel
+Korah
+Nadab|nadab and abihu
+Eleazar
+Phinehas
+Hur
+Og
+Eglon
+Ehud
+Othniel
+Shamgar
+Abimelech
+Jair
+Manoah
+Orpah
+Elimelech
+Elkanah
+Peninnah
+Hophni|hophni and phinehas
+Ichabod
+Kish
+Doeg
+Ahimelech
+Abiathar
+Zadok
+Ahithophel
+Hushai
+Shimei
+Amnon
+Barzillai
+Benaiah
+Asahel
+Abishai
+Uzzah
+Obed-Edom|obed edom
+Hiram|hiram of tyre
+Queen of Sheba|sheba
+Abishag
+Ahijah
+Omri
+Zimri
+Baasha
+Jehoram|joram
+Ahaziah
+Jehoahaz
+Jehoiakim
+Jehoiachin|jeconiah
+Gedaliah
+Baruch
+Hilkiah
+Huldah
+Ebed-melech|ebed melech
+Sennacherib
+Tiglath-Pileser|tiglath pileser
+Shalmaneser
+Rabshakeh
+Necho|pharaoh necho
+Artaxerxes
+Sanballat
+Tobiah
+Eliphaz
+Bildad
+Zophar
+Elihu
+Lemuel|king lemuel
+Agur
+Nimrod
+Lamech
+Tubal-Cain|tubal cain
+Jubal
+Jabal
+Naamah
+Kenan
+Mahalalel
+Jared
+Eber
+Peleg
+Terah
+Nahor
+Haran
+Bilhah
+Zilpah
+Keturah
+Ephron
+Eliezer|eliezer of damascus
+Shechem
+Hamor
+Onan
+Perez
+Zerah
+Asenath
+Gershom
+Nun
+Jannes and Jambres|jannes
+Zelophehad|daughters of zelophehad
+Adoni-bezek
+Jabin
+Lappidoth
+Purah
+Jotham
 """, """
 God
 Satan|the devil|lucifer
