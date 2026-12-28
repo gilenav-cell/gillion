@@ -570,6 +570,7 @@ Joe Tessitore|tessitore
 Dan Orlovsky|orlovsky
 Ryan Clark
 Shannon Sharpe|sharpe
+Chad Johnson|ochocinco
 Emmanuel Acho|acho
 Kendrick Perkins|perk
 JJ Redick|redick

@@ -3357,6 +3357,7 @@ Francisco Coronado|coronado
 Alan Shepard|shepard
 Jim Lovell|lovell
 Christa McAuliffe|mcauliffe
+Davy Crockett|crockett
 Michael Collins|collins
 Mae Jemison|jemison
 Robert Peary|peary

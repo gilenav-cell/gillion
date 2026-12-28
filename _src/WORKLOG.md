@@ -1093,3 +1093,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 181 - deepen_56: tvchef 145->~300, anchor 137->~368; tennis fictional names removed (595).
 - NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, famouscanadian, announcer, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 182 - deepen_57: famouscanadian 126->743, explorer 143->451, announcer 129->607. deepen2 now handles _rare_turn lists with .replace() chains; droplines.py removes named lines from one list.
+- NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
