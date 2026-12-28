@@ -1221,3 +1221,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 223 - xfer.py (new tool): carries accepted answers from deepened regular lists into d_ Daily lists (copy / first-name / first-letter rules, skips anything whose key is already accepted or turned down in the target). deepen_94: +5534 answers across 23 d_ lists (d_hockey 151->578, d_influencers 188->692, d_womenathletes 131->584, d_coaches 350->634, d_cfoods 272->961 ...).
 - NEXT: gender-based carry (d_womensingers, d_mensingers, d_countrymen, d_funnywomen) with first-name sets; hand batches for d_ name-letter lists (h,n,g,t,p,e,w,l,r,d,b,k,c,j,s,m,a), d_nintendo, d_twotoms, d_snlmen, position lists (pitchers/hitters/guards/bigs/defense/rbwr), songs/movies/TV decade lists; then Daily days 29-32 Rare; final report.
+
+## Build 224 - xfer2.py (first-name gender carry, hand-reviewed): d_womensingers +115, d_mensingers +272, d_countrymen +115, d_funnywomen +21.
