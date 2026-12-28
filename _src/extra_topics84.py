@@ -20005,3 +20005,2437 @@ CSI
 The Wire|wire
 Mad Men
 """)
+
+# ---- Day 21 ----
+_rare_turn('Name a first name that starts with the letter T (boy or girl)', MIX, 'd_tnames', """
+Thomas|tom|tommy
+Tyler|ty
+Taylor
+Timothy|tim|timmy
+Tiffany
+Theodore|ted|teddy|theo
+Tony
+Tina
+Tracy|tracey
+Travis
+Trevor
+Tristan
+Troy
+Todd
+Terry|terri
+Teresa|theresa|tess|tessa
+Tara
+Tammy
+Tanya|tonya
+Tatiana
+Tabitha
+Talia
+Tamara
+Tasha
+Tatum
+Thea
+Thelma
+Tia
+Tori
+Trinity
+Trisha|tricia
+Trudy
+Twila
+Tyra
+Tanner
+Tate
+Terrence|terrance|terence
+Thaddeus|thad
+Thatcher
+Tobias|toby
+Trent|trenton
+Trey
+Tucker
+Turner
+Tyrone
+Tyson
+Tariq
+Tavon
+Teagan
+Tevin
+Thor
+Thurman
+Tiberius
+Tiger
+Tito
+Titus
+Tomas
+Torin
+Trace
+Tripp
+Truman
+Tyrell
+Tyree
+Tyrese
+Talon
+Tad
+Taj
+Tahlia
+Taliyah
+Tallulah
+Tamia
+Tamika
+Tandy
+Tania
+Tansy
+Taryn
+Tawny
+Tayla
+Thalia
+Theodora
+Thomasina
+Tierra
+Tilda
+Tillie|tilly
+Tinsley
+Tisha
+Toni
+Topanga
+Tova
+Trina
+Trista
+Trixie
+Tula
+Tyla
+Tavish
+Teo
+Terrell
+Thiago
+Thorne
+Tierney
+Timber
+Tobin
+Townes
+Tremaine
+Tevita
+Trayvon
+Tyrion
+Tyrus
+Tzvi
+""", """
+Dan
+David
+Diana
+Donna
+Peter
+Paul
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Steve
+Sam
+Seth
+Zach
+Jim
+Kim
+Phil
+Charles
+Cheryl
+Shawn
+Stan
+""")
+
+_rare_turn('Name a video game for PlayStation or Xbox', POP, 'd_psxbox', """
+Halo
+Call of Duty|cod|modern warfare|black ops|warzone
+Grand Theft Auto|gta|gta v|gta 5|grand theft auto v
+Fortnite
+Minecraft
+God of War
+The Last of Us|last of us
+Madden|madden nfl
+FIFA|ea fc|ea sports fc
+NBA 2K|2k
+Spider-Man|marvel's spider-man|spiderman
+Red Dead Redemption|red dead redemption 2|red dead
+Uncharted
+Gears of War|gears
+Forza|forza horizon|forza motorsport
+Gran Turismo
+Final Fantasy|final fantasy vii|final fantasy 7
+Elden Ring
+The Elder Scrolls V: Skyrim|skyrim|elder scrolls
+Fallout|fallout 4|fallout 3
+Assassin's Creed|assassins creed
+Resident Evil
+Metal Gear Solid|metal gear
+Crash Bandicoot|crash
+Spyro the Dragon|spyro
+Ratchet & Clank|ratchet and clank
+Jak and Daxter
+Sly Cooper
+Kingdom Hearts
+Tomb Raider
+Tekken
+Mortal Kombat
+Street Fighter
+Destiny|destiny 2
+Overwatch
+Apex Legends|apex
+Rocket League
+Battlefield
+Mass Effect
+BioShock|bioshock
+Borderlands
+Dark Souls
+Bloodborne
+Sekiro
+Horizon Zero Dawn|horizon
+Ghost of Tsushima
+Fable
+Sea of Thieves
+Cyberpunk 2077|cyberpunk
+The Witcher 3|witcher 3|the witcher
+Hogwarts Legacy
+Baldur's Gate 3|baldurs gate 3|baldurs gate
+Diablo
+Doom
+Wolfenstein
+Far Cry
+Watch Dogs
+Rainbow Six Siege|rainbow six
+Splinter Cell
+Ghost Recon
+Hitman
+Tony Hawk's Pro Skater|tony hawk pro skater|tony hawk
+Guitar Hero
+Rock Band
+Need for Speed
+Burnout
+Twisted Metal
+LittleBigPlanet|little big planet
+Astro Bot
+Shadow of the Colossus
+Journey
+Persona 5|persona
+Yakuza|like a dragon
+Devil May Cry
+Silent Hill
+Dead Space
+Left 4 Dead
+Portal|portal 2
+Half-Life|half life
+Batman: Arkham Asylum|batman arkham|arkham city|arkham knight|arkham asylum
+Injustice
+Star Wars Battlefront|battlefront
+Star Wars Jedi: Fallen Order|jedi fallen order|jedi survivor
+Knights of the Old Republic|kotor
+Lego Star Wars
+Dragon Age
+Dishonored
+Starfield
+Psychonauts
+Cuphead
+Hollow Knight
+Hades
+Stardew Valley
+Among Us
+Fall Guys
+Roblox
+PUBG|playerunknown's battlegrounds
+Helldivers 2|helldivers
+Death Stranding
+Returnal
+Demon's Souls|demons souls
+Control
+Alan Wake
+Max Payne
+L.A. Noire|la noire
+Bully
+Saints Row
+Mafia
+Sleeping Dogs
+Just Cause
+Dying Light
+Dead Rising
+Dead Island
+Crysis
+Killzone
+Resistance|resistance fall of man
+Infamous|inFAMOUS
+Days Gone
+Until Dawn
+Heavy Rain
+Detroit: Become Human|detroit become human
+It Takes Two
+A Way Out
+Overcooked
+Castle Crashers
+Plants vs. Zombies|plants vs zombies
+Skylanders
+Disney Infinity
+NHL|nhl 25
+MLB The Show|the show
+UFC|ea sports ufc
+WWE 2K|wwe
+Skate
+SSX|ssx tricky
+PGA Tour|tiger woods pga tour
+Fight Night
+College Football 25|ncaa football|college football
+The Sims|sims
+Monster Hunter
+Nier: Automata|nier automata|nier
+Black Myth: Wukong|black myth wukong
+Stellar Blade
+Clair Obscur: Expedition 33|expedition 33|clair obscur
+Marvel Rivals
+Genshin Impact
+Warframe
+The Division|division
+Titanfall
+Sunset Overdrive
+Crackdown
+Halo Wars
+Ori and the Blind Forest|ori
+State of Decay
+Viva Pinata|viva piñata
+Jet Set Radio
+Ninja Gaiden
+Dead or Alive
+Soulcalibur|soul calibur
+PaRappa the Rapper|parappa the rapper
+Ape Escape
+Medal of Honor
+SOCOM|socom
+Syphon Filter
+Wipeout
+Driver
+Legacy of Kain|soul reaver
+Oddworld|oddworld abe's oddysee
+Tenchu
+Onimusha
+Okami
+Katamari Damacy|katamari
+Dragon Quest
+Chrono Cross
+Ace Combat
+Armored Core
+Ghost of Yotei|ghost of yōtei
+Tetris Effect
+Thief
+Deus Ex
+Prey
+Outer Worlds|the outer worlds
+Avowed
+Indiana Jones and the Great Circle|indiana jones
+Hi-Fi Rush|hi fi rush
+Alan Wake 2
+Lies of P
+Remnant
+Dead Cells
+Celeste
+Inside
+Limbo
+Firewatch
+What Remains of Edith Finch|edith finch
+The Walking Dead|telltale's the walking dead
+Life Is Strange
+God of War Ragnarok|ragnarok
+Sackboy|sackboy a big adventure
+Knack
+The Order: 1886|the order 1886
+Gravity Rush
+Tearaway
+MediEvil|medievil
+Jumping Flash
+Tomba
+Vagrant Story
+Parasite Eve
+Dino Crisis
+Cool Boarders
+Hot Shots Golf|everybody's golf
+Crash Team Racing|ctr
+ModNation Racers
+MotorStorm
+Driveclub
+Project Gotham Racing|pgr
+Blinx
+Perfect Dark Zero|perfect dark
+Kameo
+Lost Odyssey
+Blue Dragon
+Too Human
+Ryse: Son of Rome|ryse
+Quantum Break
+ReCore|recore
+Grounded
+Pentiment
+Hellblade|senua's sacrifice|hellblade senuas sacrifice
+Redfall
+South of Midnight
+Palworld
+Vampire Survivors
+Diablo IV|diablo 4
+""", """
+Super Mario Bros.|mario|super mario
+The Legend of Zelda|zelda
+Pokemon|pokémon
+Super Smash Bros.|smash bros|smash
+Mario Kart
+Animal Crossing
+Metroid
+Kirby
+Donkey Kong
+Splatoon
+Wii Sports
+World of Warcraft|wow
+League of Legends|lol
+Dota 2|dota
+StarCraft|starcraft
+Candy Crush
+Angry Birds
+Pokemon Go
+Solitaire
+Chess
+Monopoly
+Duck Hunt
+Luigi's Mansion|luigis mansion
+Fire Emblem
+Pikmin
+Star Fox
+F-Zero
+Xenoblade Chronicles|xenoblade
+Mario Party
+Wordle
+""")
+
+_rare_turn('Name a room or a built-in part of a house', MIX, 'd_houseparts', """
+Kitchen
+Bedroom
+Bathroom
+Living room
+Dining room
+Garage
+Basement
+Attic
+Closet
+Hallway|hall
+Laundry room
+Porch|front porch
+Deck
+Patio
+Roof
+Door|doors
+Window|windows
+Stairs|staircase|stairway
+Floor|floors
+Wall|walls
+Ceiling
+Chimney
+Fireplace
+Foyer|entryway|entry
+Mudroom
+Pantry
+Office|study|home office
+Den
+Family room
+Guest room|guest bedroom|spare room
+Nursery
+Playroom
+Sunroom
+Master bedroom|primary bedroom
+Master bathroom|master bath
+Half bath|powder room
+Walk-in closet|walk in closet
+Linen closet
+Utility room
+Furnace room|boiler room
+Cellar
+Wine cellar
+Crawl space|crawlspace
+Balcony
+Driveway
+Yard|backyard|front yard
+Fence
+Gate
+Garden
+Shed
+Gutters|gutter
+Siding
+Foundation
+Front door
+Back door
+Doorbell
+Mailbox
+Steps|stoop|front steps
+Breezeway
+Carport
+Loft
+Bonus room
+Game room
+Home theater|theater room|media room
+Home gym|gym
+Library
+Sauna
+Pool|swimming pool
+Hot tub
+Shower
+Bathtub|tub
+Toilet
+Sink
+Counter|countertop|countertops
+Cabinets
+Kitchen island|island
+Hearth
+Mantel
+Banister|railing|handrail
+Landing
+Vestibule
+Lanai
+Veranda
+Courtyard
+Terrace
+Dormer
+Skylight
+Shutters
+Eaves
+Shingles
+Vents|vent
+Ductwork|ducts
+Insulation
+Drywall
+Studs
+Beams|rafters
+Joists
+Baseboard|baseboards
+Crown molding|molding
+Trim
+Threshold
+Doorknob|door knob
+Lock|deadbolt
+Hinges|hinge
+Windowsill|window sill
+Screen door
+Storm door
+Sliding door|sliding glass door
+French doors
+Bay window
+Garage door
+Dumbwaiter
+Laundry chute
+Root cellar
+Storm cellar
+Panic room|safe room
+In-law suite|mother-in-law suite
+Butler's pantry|butlers pantry
+Breakfast nook|nook
+Bar|wet bar
+Parlor
+Drawing room
+Conservatory
+Solarium
+Atrium
+Great room
+Rec room|rumpus room
+Man cave
+Workshop
+Sewing room|craft room
+Dressing room
+Plumbing|pipes
+Wiring|electrical
+Outlet|outlets
+Light switch|switch
+Thermostat
+Furnace
+Water heater
+Air conditioner|ac unit|hvac
+Fuse box|breaker box|electrical panel
+Sump pump
+Septic tank
+Well
+Sprinklers
+Smoke detector
+Ceiling fan
+Light fixture|lights
+Chandelier
+Built-in shelves|built-ins|bookshelves
+Window seat
+Pocket door
+Dutch door
+Transom
+Archway|arch
+Column|columns|pillars
+Portico
+Gable
+Cupola
+Turret
+Widow's walk|widows walk
+Weathervane
+Lightning rod
+Downspout
+Soffit
+Fascia
+Flashing
+Stucco
+Brick|bricks
+Tile
+Hardwood floors|hardwood
+Carpet
+Subfloor
+Newel post
+Balusters|spindles
+Wainscoting
+Chair rail
+Backsplash
+Vanity
+Medicine cabinet
+Garbage disposal
+Range hood
+Attic fan
+Doggy door|dog door|pet door
+Peephole
+Awning
+Pergola
+Gazebo
+Retaining wall
+Walkway|sidewalk|path
+Lawn
+Flower bed|flower beds
+Bulkhead
+Egress window
+Window well
+Storm windows
+Screens|window screens
+""", """
+Car
+Lawn mower
+TV|television
+Couch|sofa
+Bed
+Table
+Chair
+Lamp
+Dog
+Family
+Mortgage
+Rent
+Neighbor
+Street
+City
+Barn
+Church
+School
+Skyscraper
+Tent
+Castle
+Hotel
+Garage sale
+Landlord
+Realtor
+Refrigerator|fridge
+Microwave
+Toaster
+Rug
+Pillow
+Blanket
+Picture frame
+""")
+
+_rare_turn('Name something that rolls on wheels', MIX, 'd_wheels', """
+Car|automobile
+Bicycle|bike
+Truck|pickup truck|pickup
+Bus|school bus
+Motorcycle
+Skateboard
+Wagon|red wagon
+Stroller|baby stroller|pram
+Shopping cart|grocery cart
+Wheelchair
+Train
+Roller skates|skates
+Scooter
+Tricycle|trike
+Unicycle
+Airplane|plane
+Suitcase|luggage|rolling suitcase
+Lawn mower|lawnmower
+Wheelbarrow
+Tractor
+Golf cart
+Go-kart|go kart
+ATV|four wheeler|quad
+RV|motorhome|camper
+Trailer
+Van|minivan
+SUV
+Taxi|cab
+Limousine|limo
+Ambulance
+Fire truck|fire engine
+Police car|cop car
+Garbage truck
+Tow truck
+Dump truck
+Forklift
+Semi|18-wheeler|tractor-trailer|big rig|semi truck
+Stagecoach
+Carriage|horse-drawn carriage|buggy
+Chariot
+Rickshaw
+Cart
+Dolly|hand truck
+Office chair|desk chair|rolling chair
+Gurney|stretcher|hospital bed
+Walker|rollator
+Toy car|hot wheels|matchbox car
+Remote-control car|rc car
+Power Wheels
+Big Wheel
+Roller coaster
+Monster truck
+Race car|nascar|formula 1 car
+Dune buggy
+Moped|vespa
+Segway
+Hoverboard
+Rollerblades|inline skates
+Heelys
+Longboard
+BMX bike|bmx
+Mountain bike
+Tandem bike|tandem
+Pedicab
+Trolley|streetcar|cable car|tram
+Subway|subway train
+Monorail
+Caboose
+Locomotive
+Jeep
+Convertible
+Hearse
+Double-decker bus|double decker bus
+Horse trailer
+Boat trailer
+U-Haul|moving truck
+Cement mixer|cement truck
+Crane
+Backhoe
+Combine|harvester
+Snowblower|snow blower
+Generator
+Grill|barbecue grill
+Cooler|rolling cooler
+Trash can|garbage can|recycling bin|dumpster
+Tool chest|toolbox
+Bar cart|serving cart|tea cart
+Piano
+Vacuum cleaner|vacuum
+IV pole
+Mop bucket
+Luggage cart
+Pallet jack
+Jogging stroller
+Bike trailer
+Sidecar
+Mars rover|rover|lunar rover|moon buggy
+Landing gear
+Baby walker
+Pull toy
+Electric scooter|e-scooter
+E-bike|electric bike
+Dirt bike
+Minibike
+Three-wheeler|trike motorcycle
+Zamboni
+Ice cream truck
+Food truck
+Mail truck
+Delivery truck|ups truck|fedex truck
+Armored truck|armored car
+Steamroller|road roller
+Street sweeper
+Snowplow|plow truck
+Bucket truck|cherry picker
+Tanker|tanker truck|fuel truck
+Flatbed
+Car carrier
+Party bus
+Tour bus
+Shuttle|shuttle bus
+Handcar
+Mine cart
+Soapbox car|soap box derby car
+Pinewood derby car
+Pedal car
+Tonka truck
+Hospital crash cart|crash cart
+Wheeled backpack|rolling backpack
+Camera dolly
+Creeper|mechanic's creeper
+Engine hoist
+Floor jack
+Air compressor
+Pressure washer
+Shop vac
+Knee scooter
+Mobility scooter|rascal
+Golf bag cart|golf push cart
+Beach wagon|beach cart
+Garden cart
+Spreader|fertilizer spreader
+Rolling ladder|library ladder
+Scaffold|rolling scaffold
+Laundry cart|laundry basket on wheels
+Room service cart
+Drink cart|beverage cart|airline cart
+Mail cart
+Book cart|library cart
+TV cart|av cart
+Whiteboard|rolling whiteboard
+Clothing rack|garment rack
+Kitchen island cart|kitchen cart
+Crib
+Bassinet
+Bed frame|bed
+Duffel|rolling duffel
+Penny board
+Waveboard|ripstik
+Roller skis
+Onewheel|one wheel
+Electric unicycle
+Wheelie bin
+Train car|boxcar|freight car
+Handcart|pushcart|hot dog cart
+Tuk-tuk|tuk tuk|auto rickshaw
+Jeepney
+Sulky
+Surrey
+Covered wagon|conestoga wagon
+Hay wagon|hayride
+Oxcart|ox cart
+Cannon
+Trojan horse
+""", """
+Boat
+Sailboat
+Canoe
+Kayak
+Sled
+Snowmobile
+Skis
+Snowboard
+Ice skates
+Surfboard
+Hot air balloon
+Horse
+Elevator
+Escalator
+Submarine
+Raft
+Jet ski
+Hovercraft
+Rocket
+Blimp
+Parachute
+Zipline
+Hang glider
+Toboggan
+Gondola
+Pogo stick
+Swing
+Slide
+Seesaw
+Trampoline
+Ladder
+Ship|cruise ship
+""")
+
+_rare_turn('Name a horror movie that came out in 2000 or later', POP, 'd_newhorror', """
+Saw
+The Ring|ring
+Get Out
+It
+A Quiet Place|quiet place
+The Conjuring|conjuring
+Insidious
+Paranormal Activity
+Hereditary
+Midsommar
+Us
+Nope
+Smile
+M3GAN|megan
+The Babadook|babadook
+It Follows
+The Witch|witch|the vvitch
+Sinister
+Annabelle
+The Nun|nun
+The Grudge|grudge
+Final Destination
+28 Days Later
+28 Weeks Later
+Dawn of the Dead
+Shaun of the Dead
+Zombieland
+World War Z
+Train to Busan
+I Am Legend
+The Descent|descent
+Hostel
+The Hills Have Eyes|hills have eyes
+Freddy vs. Jason|freddy vs jason
+Jeepers Creepers
+The Others|others
+Signs
+The Village|village
+The Cabin in the Woods|cabin in the woods
+Drag Me to Hell
+The Strangers|strangers
+The Purge|purge
+You're Next|youre next
+Don't Breathe|dont breathe
+Lights Out
+The Invisible Man|invisible man
+Barbarian
+Talk to Me
+Longlegs
+Terrifier
+Terrifier 2
+Terrifier 3
+Pearl
+X
+Scream 4
+Scream VI|scream 6
+Happy Death Day
+Truth or Dare
+Ouija
+The Boy|boy
+Orphan
+Mama
+The Possession|possession
+Evil Dead Rise
+The Mist|mist
+1408
+Cloverfield
+REC|[rec]
+Let the Right One In
+The Orphanage|orphanage
+Crimson Peak
+The Shallows|shallows
+47 Meters Down
+Crawl
+Piranha 3D
+Jennifer's Body|jennifers body
+Ready or Not
+The Menu|menu
+Bodies Bodies Bodies
+Fresh
+Malignant
+The Black Phone|black phone
+Sinners
+Weapons
+The Substance|substance
+Abigail
+Late Night with the Devil
+Heretic
+Bring Her Back
+Together
+Final Destination Bloodlines|final destination: bloodlines
+28 Years Later
+The Monkey|monkey
+Companion
+Five Nights at Freddy's|five nights at freddys|fnaf
+Thanksgiving
+The Nun II|the nun 2
+Saw X|saw 10
+Halloween Kills
+Halloween Ends
+Doctor Sleep
+It Chapter Two|it chapter 2
+Annabelle: Creation|annabelle creation
+The Conjuring 2|conjuring 2
+The Curse of La Llorona|la llorona
+The Ritual|ritual
+Bird Box
+Hush
+Gerald's Game|geralds game
+Oculus
+Before I Wake
+The Autopsy of Jane Doe|autopsy of jane doe
+The Babysitter|babysitter
+Creep
+Unfriended
+As Above, So Below|as above so below
+The Visit|visit
+Split
+Old
+Knock at the Cabin
+The Lighthouse|lighthouse
+Saint Maud
+Relic
+His House
+Host
+The Empty Man|empty man
+Antlers
+Men
+Infinity Pool
+Beau Is Afraid
+Skinamarink
+When Evil Lurks
+Oddity
+In a Violent Nature
+Cuckoo
+MaXXXine|maxxxine
+Speak No Evil
+Smile 2
+Alien: Romulus|alien romulus
+Wolf Man
+Presence
+Black Phone 2|the black phone 2
+The Conjuring: Last Rites|conjuring last rites
+Thirteen Ghosts|13 ghosts|thir13en ghosts
+Ghost Ship
+House of Wax
+The Amityville Horror|amityville horror
+When a Stranger Calls
+Prom Night
+My Bloody Valentine 3D|my bloody valentine
+Sorority Row
+The Unborn|unborn
+The Haunting in Connecticut|haunting in connecticut
+The Last Exorcism|last exorcism
+The Devil Inside|devil inside
+Devil
+The Rite|rite
+Deliver Us from Evil
+The Exorcism of Emily Rose|exorcism of emily rose
+Silent Hill
+Resident Evil
+Slither
+Trick 'r Treat|trick r treat
+Tucker & Dale vs. Evil|tucker and dale vs evil
+Krampus
+Mandy
+Color Out of Space
+Wrong Turn
+Cabin Fever
+High Tension
+Martyrs
+Wolf Creek
+Saw II|saw 2
+Saw III|saw 3
+Jigsaw
+Spiral
+Insidious: Chapter 2|insidious 2|insidious chapter 2
+Insidious: The Red Door|insidious the red door
+Sinister 2
+Annabelle Comes Home
+The First Purge|first purge
+The Purge: Anarchy|purge anarchy
+The Purge: Election Year|purge election year
+Paranormal Activity 2
+Paranormal Activity 3
+Scary Stories to Tell in the Dark
+Warm Bodies
+The Dead Don't Die|the dead dont die
+Army of the Dead
+Overlord
+The Crazies|crazies
+Quarantine
+Carriers
+The Bay|bay
+Chernobyl Diaries
+Grave Encounters
+The Taking of Deborah Logan|taking of deborah logan
+V/H/S|vhs
+Lake Mungo
+Blair Witch
+Book of Shadows: Blair Witch 2|blair witch 2
+The Collector|collector
+The Loved Ones|loved ones
+Eden Lake
+The Ruins|ruins
+Vacancy
+P2
+Joy Ride
+Identity
+Gothika
+Dark Water
+The Skeleton Key|skeleton key
+White Noise
+The Messengers|messengers
+The Eye|eye
+Shutter
+One Missed Call
+Pulse
+Mirrors
+The Uninvited|uninvited
+Case 39
+Splice
+Daybreakers
+30 Days of Night
+Let Me In
+Fright Night
+The Wolfman|wolfman
+Thirst
+Stake Land
+Byzantium
+Raw
+Titane
+Possessor
+Censor
+The Night House|night house
+The Dark and the Wicked|dark and the wicked
+The Wailing|wailing
+A Tale of Two Sisters|tale of two sisters
+Ju-On: The Grudge|ju-on|ju on
+I Saw the Devil
+Goodnight Mommy
+Climax
+Suspiria
+The Platform|platform
+Veronica|verónica
+Terrified
+Tigers Are Not Afraid
+Impetigore
+Incantation
+The Medium|medium
+The First Omen|first omen
+Immaculate
+Imaginary
+Night Swim
+Tarot
+The Watchers|watchers
+Arcadian
+Azrael
+Never Let Go
+Salem's Lot|salems lot
+The Deliverance|deliverance
+Apartment 7A
+Hold Your Breath
+Don't Move|dont move
+Y2K
+Werewolves
+Heart Eyes
+Until Dawn
+The Woman in the Yard|woman in the yard
+Clown in a Cornfield
+M3GAN 2.0|megan 2.0|m3gan 2
+Good Boy
+Him
+The Long Walk|long walk
+Keeper
+""", """
+The Exorcist|exorcist
+The Shining|shining
+Psycho
+Jaws
+Alien
+The Sixth Sense|sixth sense
+The Blair Witch Project|blair witch project
+The Silence of the Lambs|silence of the lambs
+Poltergeist
+Rosemary's Baby|rosemarys baby
+Night of the Living Dead
+The Thing|thing
+Misery
+Gremlins
+Beetlejuice
+Ghostbusters
+Hocus Pocus
+Titanic
+Toy Story
+Frozen
+Shrek
+The Notebook|notebook
+Mean Girls
+Elf
+Finding Nemo
+The Fly|fly
+An American Werewolf in London|american werewolf in london
+Evil Dead II|evil dead 2
+Dracula
+Frankenstein
+Tremors
+Arachnophobia
+Se7en|seven
+Coraline
+Goosebumps
+""")
+
+# ---- Day 22 ----
+_rare_turn('Name a first name that starts with the letter E (boy or girl)', MIX, 'd_enames', """
+Emily
+Emma
+Ethan
+Eric|erik|erick
+Edward|ed|eddie|eddy
+Ella
+Evan
+Eli|elijah|elias
+Ellie
+Eva|eve
+Evelyn
+Eleanor|elinor
+Elena
+Erin
+Erica|erika
+Ernest|ernie
+Earl
+Edgar
+Edwin
+Elliot|elliott|eliot
+Elmer
+Elvis
+Emmanuel|emanuel
+Emmett
+Enrique
+Enzo
+Esteban
+Ezra
+Easton
+Eamon
+Edison
+Edmund
+Eduardo
+Efrain
+Egon
+Einar
+Eldon
+Elgin
+Ellis
+Ellison
+Elon
+Elroy
+Elton
+Elwood
+Emerson
+Emery
+Emil
+Emiliano
+Emilio
+Emory
+Ennis
+Enoch
+Ephraim
+Erasmus
+Ernesto
+Errol
+Erwin
+Esau
+Etienne
+Euclid
+Evander
+Everett
+Ewan|euan
+Ezequiel
+Eden
+Edith|edie
+Edna
+Eileen
+Elaine
+Elisa|elise|elyse
+Eliza
+Ellen
+Elle
+Eloise
+Elsa
+Elsie
+Elvira
+Ember
+Emerald
+Emilia
+Emmy|emmie
+Enid
+Erma
+Esme|esmé
+Esmeralda
+Esperanza
+Essence
+Estelle
+Esther
+Ethel
+Etta
+Eugenia|eugenie
+Eunice
+Evangeline
+Everly|everleigh
+Evie
+Evita
+Ebony
+Echo
+Edwina
+Effie
+Elaina
+Eleni
+Eliana
+Elin
+Elodie
+Elora
+Elowen
+Elspeth
+Emani
+Emeline
+Emi
+Emiko
+Emmaline
+Ensley
+Eowyn
+Eris
+Estefania
+Estrella
+Eulalia
+Evanna
+Evelina
+Ever
+Evonne
+Eydie
+""", """
+Amy
+Anna
+Andrew
+Adam
+Ian
+Isabella
+Irene
+Olivia
+Oliver
+Oscar
+Uma
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Kevin
+Robert
+Linda
+William
+Liz
+Gene
+Zeke
+Aaron
+Ava
+Yvonne
+Yvette
+Ivan
+""")
+
+_rare_turn('Name a hit song from the 2020s (2020 or later, the song title)', 'Music', 'd_2020ssongs', """
+Flowers
+As It Was
+Anti-Hero|anti hero
+Espresso
+Drivers License|drivers license
+Good 4 U|good 4 u|good for you
+Levitating
+Not Like Us
+Die with a Smile
+APT.|apt
+Birds of a Feather
+Please Please Please
+Vampire
+Stay
+Heat Waves
+Easy on Me
+About Damn Time
+Unholy
+Kill Bill
+Last Night
+Calm Down
+Peaches
+Leave the Door Open
+Save Your Tears
+Dynamite
+Butter
+Mood
+Savage
+Say So
+Kiss Me More
+Paint the Town Red
+Industry Baby
+Montero (Call Me by Your Name)|montero
+Break My Soul
+Cuff It
+Texas Hold 'Em|texas hold em
+A Bar Song (Tipsy)|a bar song|bar song|tipsy
+I Had Some Help
+Lose Control
+Beautiful Things
+Too Sweet
+Stick Season
+Ordinary
+Golden
+Abracadabra
+Luther
+Taste
+Manchild
+Good Luck, Babe!|good luck babe
+Hot to Go!|hot to go
+Pink Pony Club
+What Was I Made For?|what was i made for
+Bad Idea Right?|bad idea right
+Deja Vu|déjà vu
+Cardigan
+Willow
+Karma
+Fortnight
+Is It Over Now?|is it over now
+The Fate of Ophelia|fate of ophelia
+Lavender Haze
+Bejeweled
+Positions
+Take My Breath
+Creepin'|creepin
+Snooze
+Messy
+Sports Car
+Anxiety
+Stargazing
+Lovin on Me
+Greedy
+Houdini
+Training Season
+Dance the Night
+Barbie World
+I'm Just Ken|im just ken
+We Don't Talk About Bruno|we dont talk about bruno
+Surface Pressure
+Bad Habits
+Shivers
+Enemy
+Ghost
+Rockstar
+Life Goes On
+Laugh Now Cry Later
+What's Poppin|whats poppin
+Go Crazy
+Rich Flex
+First Class
+Jimmy Cooks
+Wait for U|wait for you
+Super Gremlin
+Just Wanna Rock
+Players
+Boy's a Liar Pt. 2|boys a liar
+FE!N|fein
+Like That
+Million Dollar Baby
+Feather
+Nonsense
+Thank God
+Something in the Orange
+You Proof
+Wasted on You
+Sand in My Boots
+Heart Like a Truck
+Tennessee Orange
+The Kind of Love We Make|kind of love we make
+'Til You Can't|til you cant
+Buy Dirt
+Fancy Like
+Forever After All
+Rock and a Hard Place
+Need a Favor
+Save Me
+Son of a Sinner
+Austin
+Pour Me a Drink
+Miles on It
+I Am Not Okay
+Ella Baila Sola
+Titi Me Pregunto|tití me preguntó
+Me Porto Bonito
+Dakiti|dákiti
+Pepas
+TQG
+Seven
+Cupid
+Super Shy
+Ditto
+Pink Venom
+Shut Down
+Permission to Dance
+Left and Right
+abcdefu
+Bam Bam
+Numb Little Bug
+Until I Found You
+Glimpse of Us
+Sunroof
+Late Night Talking
+Music for a Sushi Restaurant
+Snow on the Beach
+Betty
+August
+Exile
+Champagne Problems
+All Too Well (10 Minute Version)|all too well
+Midnight Rain
+Down Bad
+Who's Afraid of Little Old Me?|whos afraid of little old me
+I Can Do It with a Broken Heart
+But Daddy I Love Him
+Opalite
+Elizabeth Taylor
+Traitor
+Happier
+Brutal
+Get Him Back!|get him back
+Therefore I Am
+Happier Than Ever
+Lunch
+Wildflower
+Chihiro
+My Future
+No Time to Die
+Yes, And?|yes and
+We Can't Be Friends|we cant be friends
+The Boy Is Mine
+Rain on Me
+Stupid Love
+Hold My Hand
+Disease
+Don't Go Yet|dont go yet
+Break My Heart
+Physical
+Love Again
+Cold Heart
+Illusion
+Padam Padam
+Rush
+Nasty
+Exes
+Lil Boo Thang
+Water
+Saturn
+Good Days
+I Hate U|i hate you
+Woman
+Need to Know
+Agora Hills
+Vegas
+Jealousy, Jealousy|jealousy jealousy
+Thats What I Want|that's what i want
+Sun Goes Down
+Escapism
+Under the Influence
+Made You Look
+Oh My God
+I Drink Wine
+Hold On
+Lonely
+Holy
+Yummy
+Intentions
+Anyone
+Daisies
+Kings & Queens|kings and queens
+My Head & My Heart|my head and my heart
+Before You Go
+Forget Me
+Wish You the Best
+Wonder
+Monster
+Summer of Love
+If the World Was Ending
+Death Bed (Coffee for Your Head)|death bed
+Roses
+Blueberry Faygo
+The Scotts|scotts
+Franchise
+Family Ties
+N95
+Die Hard
+United in Grief
+TV Off|tv off
+Squabble Up
+Euphoria
+Meet the Grahams
+Push Ups
+Knife Talk
+Way 2 Sexy
+Wants and Needs
+Toosie Slide
+Search & Rescue|search and rescue
+Slime You Out
+First Person Shooter
+IDGAF
+Nokia
+Somebody Loves Me
+Lemonade
+Whoopty
+Every Chance I Get
+Big Energy
+Up
+Bongos
+Hiss
+Body
+Sweetest Pie
+Her
+Special
+2 Be Loved (Am I Ready)|2 be loved
+Pink
+Alien Superstar
+Virgo's Groove|virgos groove
+II Most Wanted|2 most wanted
+16 Carriages
+Tyrant
+Bodyguard
+Carolina
+Chemical
+Mourning
+Overdrive
+Enough Is Enough
+I Like You (A Happier Song)|i like you
+One Right Now
+Cooped Up
+Daylight
+I Ain't Worried|i aint worried
+Sunshine
+Wild Ones
+Cowgirls
+Ain't No Love in Oklahoma|aint no love in oklahoma
+Thinkin' Bout Me|thinkin bout me
+Love Somebody
+Lies Lies Lies
+Smile
+I'm the Problem|im the problem
+Just in Case
+What I Want
+High Road
+Dirt Cheap
+Burn It Down
+Wildflowers and Wild Horses
+Watermelon Moonshine
+Truck Bed
+Where the Wild Things Are
+Next Thing You Know
+Religiously
+Fall in Love
+Wondering Why
+Whiskey Whiskey
+Revival
+I Remember Everything
+Pink Skies
+Oklahoma Smokeshow
+Northern Attitude
+Dial Drunk
+Slow It Down
+The Door|door
+Bad Dreams
+Mystical Magical
+Sorry I'm Here for Someone Else|sorry im here for someone else
+""", """
+Billie Jean
+Hey Ya!|hey ya
+Uptown Funk
+Shake It Off
+Rolling in the Deep
+Old Town Road
+Bad Guy
+Shape of You
+Despacito
+Hello
+Happy
+Call Me Maybe
+Royals
+Thrift Shop
+Closer
+Sorry
+Thank U, Next|thank u next
+7 Rings
+Sicko Mode
+God's Plan|gods plan
+Truth Hurts
+Sunflower
+Senorita|señorita
+Smells Like Teen Spirit
+Bohemian Rhapsody
+Thriller
+Running Up That Hill
+Dreams
+Mr. Brightside|mr brightside
+Toxic
+Umbrella
+Cruel Summer
+Jolene
+""")
+
+_rare_turn('Name a fried food', FOOD, 'd_fried', """
+French fries|fries
+Fried chicken
+Onion rings
+Donuts|doughnuts|donut
+Chicken nuggets
+Chicken tenders|chicken fingers|chicken strips
+Mozzarella sticks|cheese sticks
+Fish and chips
+Fried fish|fish fry
+Fried shrimp
+Calamari|fried calamari
+Corn dog|corn dogs
+Funnel cake
+Churros|churro
+Tater tots
+Hash browns
+Potato chips|chips
+Tortilla chips
+Egg rolls|egg roll
+Spring rolls
+Tempura|tempura shrimp
+Fried rice
+Chicken wings|wings|buffalo wings
+Fried pickles
+Fried okra
+Hush puppies
+Fried green tomatoes
+Chicken fried steak|country fried steak
+Fried catfish|catfish
+Falafel
+Samosa|samosas
+Pakora|pakoras
+Empanada|empanadas
+Chimichanga
+Taquitos|flautas
+Chalupa
+Fried ice cream
+Fried Oreos|deep fried oreos
+Fried Twinkies|deep fried twinkie
+Beignets|beignet
+Fritters|apple fritter|apple fritters|corn fritters
+Crab cakes
+Fish sticks
+Popcorn chicken
+Popcorn shrimp
+Coconut shrimp
+Jalapeno poppers|jalapeño poppers
+Cheese curds|fried cheese curds
+Fried mushrooms
+Fried zucchini
+Blooming onion|bloomin onion
+Latkes|potato pancakes
+Home fries
+Fried eggs|fried egg
+Bacon
+Schnitzel|wiener schnitzel
+Tonkatsu|katsu
+Karaage
+Korean fried chicken
+General Tso's chicken|general tsos chicken
+Orange chicken
+Sweet and sour chicken
+Crab Rangoon|crab rangoon
+Wontons|fried wontons
+Pot stickers|potstickers
+Tostones|fried plantains|plantains
+Sopapillas|sopaipillas
+Elephant ears|elephant ear
+Zeppole
+Crullers|cruller
+Fried dough
+Fry bread|frybread
+Arancini
+Croquettes
+Scotch eggs|scotch egg
+Fried bologna
+Spam|fried spam
+Fried chicken sandwich|chicken sandwich
+Chicken and waffles
+Monte Cristo
+Fried turkey|deep fried turkey
+Frog legs
+Fried oysters
+Fried clams|clam strips
+Soft-shell crab|soft shell crab
+Fried scallops
+Fried ravioli|toasted ravioli
+Fried mac and cheese|mac and cheese bites
+Pork rinds|chicharrones|chicharron
+Fried pork chops|pork chops
+Lumpia
+Bhaji|onion bhaji
+Puri|poori
+Vada
+Jalebi
+Gulab jamun
+Fried tofu|agedashi tofu
+Bunuelos|buñuelos
+Malasadas
+Paczki|pączki
+Loukoumades
+Youtiao
+Banana fritters
+Plantain chips
+Sweet potato fries
+Curly fries
+Waffle fries
+Steak fries
+Cheese fries
+Poutine
+Saganaki|fried cheese
+Fried pies|hand pies|fried apple pie
+Fried gator|gator bites
+Chicken parmesan|chicken parm
+Chicken cutlet|cutlets
+Veal cutlet|veal parmesan
+Eggplant parmesan|fried eggplant
+Fried squash
+Fried cauliflower
+Fried avocado
+Fried cheesecake
+Fried butter
+Fried Snickers|deep fried snickers|deep fried mars bar
+Doughnut holes|donut holes|munchkins
+Bear claw
+Jelly donut
+Johnnycakes|hoecakes
+Corn nuggets
+Cornmeal mush|fried mush
+Fried grits
+Fried polenta
+Fried bread
+French toast
+Grilled cheese
+Quesadilla
+Tostada
+Taco shells|hard taco|crispy tacos
+Gorditas
+Sopes
+Chile relleno|chile rellenos
+Fish tacos
+Fried cod
+Fried haddock
+Fried whiting
+Fried perch
+Fried walleye
+Fried smelt
+Fried tilapia
+Fried flounder
+Fried crawfish|crawfish tails
+Fried lobster
+Fried crab
+Crab puffs
+Shrimp toast
+Shrimp chips|prawn crackers
+Sesame chicken
+Lemon chicken
+Honey walnut shrimp
+Salt and pepper shrimp|salt and pepper squid
+Tempura vegetables
+Kakiage
+Korokke
+Menchi katsu
+Chicken katsu
+Ebi fry
+Kushikatsu
+Milanesa
+Chicken Kiev
+Cordon bleu
+Fried ham
+Fried sausage
+Livermush
+Scrapple
+Fried liver|liver and onions
+Fried gizzards|chicken gizzards
+Fried chicken livers
+Fried chicken skin
+Cracklins|cracklings
+Rocky Mountain oysters
+Fried rattlesnake
+Fried dumplings
+Stir-fry|stir fry
+Fried potatoes
+Potato skins
+Potato wedges|jojos
+Rosti|rösti
+Kettle chips
+Fritos|corn chips
+Funyuns
+Fried peanuts
+Fried chickpeas
+""", """
+Salad
+Soup
+Sushi
+Steamed rice|white rice
+Boiled egg|hard-boiled egg
+Baked potato
+Mashed potatoes
+Grilled chicken
+Spaghetti|pasta
+Pizza
+Sandwich
+Ice cream
+Yogurt
+Cereal
+Oatmeal
+Smoothie
+Fruit salad
+Steamed vegetables
+Baked beans
+Roast beef
+Pot roast
+Boiled lobster
+Poached salmon
+Apple
+Banana
+Bread
+Cake
+Pie
+Steak
+Sashimi
+Coleslaw
+""")
+
+_rare_turn('Name a city or town in Canada or Mexico', GEO, 'd_canmex', """
+Toronto
+Mexico City
+Montreal|montréal
+Vancouver
+Cancun|cancún
+Tijuana
+Calgary
+Ottawa
+Guadalajara
+Quebec City|québec city|quebec
+Edmonton
+Winnipeg
+Acapulco
+Cabo San Lucas|cabo|los cabos
+Puerto Vallarta
+Monterrey
+Niagara Falls
+Halifax
+Victoria
+Playa del Carmen
+Tulum
+Cozumel
+Juarez|ciudad juarez|ciudad juárez
+Oaxaca
+Puebla
+Mazatlan|mazatlán
+Merida|mérida
+Veracruz
+Banff
+Whistler
+Saskatoon
+Regina
+St. John's|st johns
+Hamilton
+Kitchener
+Windsor
+Mississauga
+Brampton
+Surrey
+Burnaby
+Kelowna
+Kamloops
+Nanaimo
+Prince George
+Lethbridge
+Red Deer
+Medicine Hat
+Fort McMurray
+Moose Jaw
+Brandon
+Thunder Bay
+Sudbury
+Sault Ste. Marie|sault ste marie
+Barrie
+Kingston
+Oshawa
+Guelph
+Waterloo
+Cambridge
+St. Catharines|st catharines
+Peterborough
+Belleville
+Laval
+Gatineau
+Sherbrooke
+Trois-Rivieres|trois-rivières|trois rivieres
+Saguenay
+Moncton
+Fredericton
+Saint John
+Charlottetown
+Sydney
+Whitehorse
+Yellowknife
+Iqaluit
+Dawson City
+Jasper
+Churchill
+London
+Markham
+Vaughan
+Richmond Hill
+Oakville
+Burlington
+Richmond
+Abbotsford
+Coquitlam
+Chilliwack
+Vernon
+Penticton
+Tofino
+Squamish
+Canmore
+Lake Louise
+Drumheller
+Grande Prairie
+Lloydminster
+Prince Albert
+Swift Current
+Thompson
+Flin Flon
+Kenora
+Timmins
+North Bay
+Stratford
+Niagara-on-the-Lake|niagara on the lake
+Tobermory
+Cornwall
+Brockville
+Mont-Tremblant|mont tremblant
+Rimouski
+Gaspe|gaspé
+Drummondville
+Granby
+Levis|lévis
+Bathurst
+Miramichi
+Truro
+Lunenburg
+Peggy's Cove|peggys cove
+Corner Brook
+Gander
+Summerside
+Chihuahua
+Leon|león
+Queretaro|querétaro
+San Miguel de Allende
+Guanajuato
+Ensenada
+Mexicali
+Nogales
+Matamoros
+Nuevo Laredo
+Reynosa
+Tampico
+Toluca
+Cuernavaca
+Taxco
+Morelia
+Zacatecas
+Durango
+Hermosillo
+Culiacan|culiacán
+La Paz
+Loreto
+Ixtapa
+Zihuatanejo
+Huatulco
+Campeche
+Villahermosa
+Tuxtla Gutierrez|tuxtla gutiérrez|tuxtla
+San Cristobal de las Casas|san cristóbal de las casas|san cristobal
+Rosarito
+Tecate
+San Felipe
+Puerto Penasco|puerto peñasco|rocky point
+Guaymas
+San Carlos
+Los Mochis
+Torreon|torreón
+Saltillo
+San Luis Potosi|san luis potosí
+Aguascalientes
+Tepic
+Colima
+Manzanillo
+Uruapan
+Patzcuaro|pátzcuaro
+Pachuca
+Tlaxcala
+Xalapa|jalapa
+Cordoba|córdoba
+Orizaba
+Coatzacoalcos
+Chetumal
+Bacalar
+Valladolid
+Progreso
+Isla Mujeres
+Holbox
+Puerto Escondido
+Sayulita
+San Blas
+Todos Santos
+Tequila
+Cholula
+Ciudad Victoria
+Piedras Negras
+Ciudad Acuna|ciudad acuña|acuna
+Agua Prieta
+Ciudad Obregon|ciudad obregón
+Navojoa
+Celaya
+Irapuato
+Salamanca
+Zamora
+Tehuacan|tehuacán
+Tapachula
+Palenque
+Comitan|comitán
+""", """
+New York
+Los Angeles
+Chicago
+Seattle
+Detroit
+Buffalo
+San Diego
+El Paso
+Houston
+Miami
+Havana
+Madrid
+Barcelona
+Buenos Aires
+Bogota|bogotá
+Lima
+Rio de Janeiro|rio
+Guatemala City
+San Juan
+Anchorage
+Honolulu
+Boston
+Minneapolis
+San Antonio
+Phoenix
+Las Vegas
+Santa Fe
+Albuquerque
+Tucson
+Portland
+Denver
+Dallas
+""")
+
+_rare_turn('Name a famous building, monument or landmark in the United States', GEO, 'd_uslandmarks', """
+Statue of Liberty
+Empire State Building
+The White House|white house
+Golden Gate Bridge
+Mount Rushmore|mt rushmore
+Grand Canyon
+Hollywood Sign
+Lincoln Memorial
+Washington Monument
+U.S. Capitol|capitol|capitol building|us capitol
+Gateway Arch|st. louis arch|st louis arch|the arch
+Space Needle
+Times Square
+Brooklyn Bridge
+Central Park
+Niagara Falls
+Hoover Dam
+The Alamo|alamo
+Liberty Bell
+Independence Hall
+The Pentagon|pentagon
+One World Trade Center|freedom tower|world trade center
+Chrysler Building
+Willis Tower|sears tower
+Disney World|walt disney world|cinderella castle|magic kingdom
+Disneyland
+Las Vegas Strip|the strip|vegas strip
+Alcatraz
+Old Faithful|yellowstone
+Yosemite|half dome|el capitan
+Denali|mount mckinley|mt mckinley
+Pearl Harbor|uss arizona memorial
+Jefferson Memorial
+Vietnam Veterans Memorial|vietnam memorial|the wall
+Martin Luther King Jr. Memorial|mlk memorial
+World War II Memorial|wwii memorial
+Arlington National Cemetery|arlington cemetery|tomb of the unknown soldier
+Smithsonian|smithsonian institution|air and space museum
+Supreme Court|supreme court building
+Library of Congress
+Ford's Theatre|fords theatre|fords theater
+Mount Vernon
+Monticello
+Graceland
+Biltmore|biltmore estate
+Hearst Castle
+Fallingwater
+Guggenheim|guggenheim museum
+The Met|metropolitan museum of art|met museum
+MoMA|museum of modern art
+Rockefeller Center|30 rock|top of the rock
+Grand Central Terminal|grand central station|grand central
+Flatiron Building
+Radio City Music Hall|radio city
+Madison Square Garden|msg
+Yankee Stadium
+Fenway Park
+Wrigley Field
+Rose Bowl
+Superdome
+Lambeau Field
+Churchill Downs
+Indianapolis Motor Speedway|indy 500 track|the brickyard
+Kennedy Space Center|cape canaveral
+Rock and Roll Hall of Fame
+Mall of America
+Navy Pier
+Cloud Gate|the bean|bean
+French Quarter|bourbon street
+Bellagio|bellagio fountains
+The Sphere|sphere
+Pike Place Market|pike place
+Fisherman's Wharf|fishermans wharf|pier 39
+Lombard Street
+Painted Ladies
+Coit Tower
+Transamerica Pyramid
+Griffith Observatory
+Santa Monica Pier
+Hollywood Walk of Fame|walk of fame
+TCL Chinese Theatre|graumans chinese theatre|chinese theatre
+Venice Beach
+Rodeo Drive
+Coney Island
+Ellis Island
+9/11 Memorial|ground zero|911 memorial
+Wall Street|charging bull
+The High Line|high line
+Plymouth Rock
+Bunker Hill|bunker hill monument
+Old North Church
+Faneuil Hall
+Gettysburg|gettysburg battlefield
+Fort Sumter
+Fort McHenry
+Jamestown
+Colonial Williamsburg|williamsburg
+Mackinac Bridge
+Crazy Horse Memorial
+Devils Tower
+Badlands
+Carlsbad Caverns
+Mesa Verde
+Monument Valley
+Four Corners|four corners monument
+Antelope Canyon
+Horseshoe Bend
+Zion|zion national park
+Bryce Canyon
+Delicate Arch|arches|arches national park
+Great Salt Lake
+Mount St. Helens|mt st helens
+Mount Rainier|mt rainier
+Crater Lake
+Redwoods|redwood national park
+General Sherman Tree|sequoia national park
+Death Valley
+Lake Tahoe
+Route 66
+Cadillac Ranch
+Wall Drug
+Corn Palace
+Field of Dreams
+Cape Hatteras Lighthouse|outer banks
+Wright Brothers Memorial|kitty hawk
+Stone Mountain
+Everglades
+Southernmost Point|key west
+South Beach
+Epcot|spaceship earth
+Universal Studios
+SeaWorld|sea world
+Kilauea|hawaii volcanoes national park
+Diamond Head
+Waikiki|waikiki beach
+Iolani Palace
+Mammoth Cave
+Great Smoky Mountains|smoky mountains
+Blue Ridge Parkway
+Natural Bridge
+Luray Caverns
+Chesapeake Bay Bridge|chesapeake bay bridge-tunnel
+Verrazzano-Narrows Bridge|verrazano bridge|verrazzano bridge
+George Washington Bridge
+Lincoln Tunnel
+Holland Tunnel
+National Mall
+Watergate
+Kennedy Center
+Lincoln Center
+Carnegie Hall
+Apollo Theater
+Grand Ole Opry
+Ryman Auditorium|ryman
+Sun Studio
+Beale Street
+San Antonio River Walk|river walk|riverwalk
+Dealey Plaza
+Oklahoma City National Memorial
+Union Station
+Astrodome
+AT&T Stadium|jerry world
+Soldier Field
+St. Patrick's Cathedral|st patricks cathedral
+Washington National Cathedral|national cathedral
+Trinity Church
+Mormon Temple|salt lake temple|temple square
+Crystal Cathedral
+Air Force Academy Chapel|cadet chapel
+West Point
+Naval Academy
+Harvard Yard|harvard
+Texas State Capitol
+Mission San Juan Capistrano
+Golden Gate Park
+Balboa Park
+San Diego Zoo
+Hotel del Coronado
+Getty Center|the getty
+Hollywood Bowl
+Dodger Stadium
+Staples Center|crypto.com arena
+The Forum
+Queen Mary
+Winchester Mystery House
+Big Sur|bixby bridge
+Mount Whitney
+Mount Shasta
+Glen Canyon Dam
+Lake Mead
+Lake Powell
+Meteor Crater
+Petrified Forest
+Tombstone|ok corral
+Taos Pueblo
+White Sands
+Area 51
+Bonneville Salt Flats
+Pikes Peak
+Red Rocks|red rocks amphitheatre
+Garden of the Gods
+Royal Gorge Bridge|royal gorge
+Grand Teton|grand tetons
+Glacier National Park
+Little Bighorn|little bighorn battlefield
+Mount Hood
+Multnomah Falls
+Mendenhall Glacier
+Glacier Bay
+Chicago Theatre|chicago theater
+Tribune Tower
+Wrigley Building
+John Hancock Center|hancock tower
+Buckingham Fountain
+Field Museum
+Art Institute of Chicago|art institute
+Shedd Aquarium
+Mackinac Island|grand hotel
+Sleeping Bear Dunes
+Henry Ford Museum|greenfield village
+Renaissance Center
+Motown Museum|hitsville usa
+Pro Football Hall of Fame
+Baseball Hall of Fame|cooperstown
+Basketball Hall of Fame
+Louisville Slugger Museum
+Lookout Mountain|rock city|ruby falls
+Dollywood
+Parthenon in Nashville|nashville parthenon
+National Civil Rights Museum|lorraine motel
+Vulcan statue
+USS Alabama
+Georgia Aquarium
+World of Coca-Cola|world of coke
+Centennial Olympic Park
+Fox Theatre
+Forsyth Park|savannah historic district
+Rainbow Row
+Myrtle Beach Boardwalk|myrtle beach
+Daytona International Speedway|daytona
+Castillo de San Marcos|st. augustine fort
+Busch Gardens
+Sunshine Skyway Bridge|skyway bridge
+Seven Mile Bridge
+Vizcaya
+Art Deco District
+Mar-a-Lago
+The Breakers|breakers
+Hershey Park|hersheypark
+Longwood Gardens
+Philadelphia Museum of Art|rocky steps
+Reading Terminal Market
+Eastern State Penitentiary
+Valley Forge
+Boardwalk|atlantic city boardwalk
+Lucy the Elephant
+Mystic Seaport
+Newport Mansions|newport mansions
+Mount Washington|mount washington cog railway
+Old Man of the Mountain
+Acadia|acadia national park|cadillac mountain
+Portland Head Light
+Ben & Jerry's Factory|ben and jerrys factory
+Cape Cod|cape cod national seashore
+USS Constitution|old ironsides
+Paul Revere House
+Boston Common|boston public garden
+Freedom Trail
+Salem Witch Museum|salem
+Walden Pond
+Lexington Green|lexington and concord
+""", """
+Eiffel Tower
+Big Ben
+Great Wall of China|great wall
+Taj Mahal
+Colosseum
+Pyramids|great pyramid|pyramids of giza
+Stonehenge
+Machu Picchu
+Christ the Redeemer
+Sydney Opera House
+Leaning Tower of Pisa
+Buckingham Palace
+The Louvre|louvre
+The Kremlin|kremlin
+Burj Khalifa
+CN Tower
+Chichen Itza
+Parthenon
+Sagrada Familia
+The Vatican|vatican|st peters basilica
+Tower of London
+Mount Everest
+Angkor Wat
+Petra
+Forbidden City
+Mount Fuji
+Great Barrier Reef
+Matterhorn
+Brandenburg Gate
+London Bridge|tower bridge
+Notre-Dame|notre dame
+Acropolis
+""")

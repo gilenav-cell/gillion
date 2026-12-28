@@ -991,3 +991,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 148 - Daily Rare days 17-18 (12-13 Jan)
 - d17: dnames, threestars, livingroom, subjects, olympics. d18: knames, colorsongs, oneword, influencers, asiacities. 70 questions left (days 19-32).
+
+## Build 150 - Daily Rare days 19-20 (14-15 Jan). TOOL: python3 qcheck.py "question" ... says if a text already exists (run BEFORE writing).
+- d19: lnames, rapsongs, tools, 80stv, cfoods. d20: rnames, bookmovies, sanimals, pfoods, 90snotsitcom. 60 questions left (days 21-32).
+- Scratch rows must END with ' is wrong' as a whole item - never inside an alias list. Bank has 'Name a part of a car'.
