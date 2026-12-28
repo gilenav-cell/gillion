@@ -1229,3 +1229,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 226 - xfer3.py (hand-reviewed): d_oneword +~780, d_sequels +~165, d_cartoons +250, d_eurocities +~125 (Italian towns), d_twowordcities +154, small adds to d_scities and the colour/number/place/name song lists. NOTE: 'capital' is the only list whose accepted answers are not the first N entries - never carry from it.
 - NEXT: hand batches: d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; position lists; band lists; decade song/movie/TV lists; things lists; then Daily 29-32 Rare; final report.
+
+## Build 227 - deepen_98: d_pitchers 149->356, d_hitters 193->394.
+- NEXT hand batches: d_nbaguards, d_nbabigs, d_nfldefense, d_rbwr; d_jnames/snames/mnames/anames; d_nintendo, d_twotoms, d_snlmen, d_threestars; d_ukbands/usbands; decade song/movie/TV lists; things lists; then Daily 29-32 Rare; final report.
