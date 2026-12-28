@@ -1,0 +1,71 @@
+def S(t):
+    return [x.strip() for x in t.replace('\n', ' ').split(';') if x.strip()]
+
+SPEC = {
+ 'childstar': [('Jay North', S("""Jackie Coogan|coogan; Jackie Cooper; Mickey Rooney|rooney; Judy Garland|garland; Elizabeth Taylor; Natalie Wood|wood; Margaret O'Brien|margaret obrien; Roddy McDowall|mcdowall; Dean Stockwell|stockwell; Hayley Mills|mills;
+    Patty Duke|duke; Ron Howard|opie; Jerry Mathers|the beaver|mathers; Tony Dow|dow; Billy Mumy|bill mumy|mumy; Angela Cartwright|cartwright; Johnny Crawford; Annette Funicello|funicello|annette; Kurt Russell; Jodie Foster|foster;
+    Tatum O'Neal|tatum oneal; Brooke Shields|shields; Kristy McNichol|mcnichol; Scott Baio|baio; Leif Garrett; Danny Bonaduce|bonaduce; Susan Dey; Maureen McCormick|marcia brady; Eve Plumb|jan brady; Susan Olsen|cindy brady;
+    Barry Williams|greg brady; Christopher Knight|peter brady; Mike Lookinland|bobby brady; Melissa Gilbert|gilbert; Melissa Sue Anderson; Alison Arngrim|nellie oleson; Rodney Allen Rippy; Adam Rich|rich; Mason Reese; Quinn Cummings;
+    Ricky Schroder|rick schroder|schroder; Todd Bridges|bridges; Dana Plato|plato; Emmanuel Lewis|webster; Soleil Moon Frye|punky brewster|punky; Kim Fields|tootie; Nancy McKeon; Lisa Whelchel|whelchel;
+    Mindy Cohn|cohn; Tempestt Bledsoe|bledsoe; Malcolm-Jamal Warner|malcolm jamal warner; Keshia Knight Pulliam|rudy huxtable|knight pulliam; Raven-Symone|raven symone|raven; Tina Yothers|yothers; Justine Bateman|bateman; Jason Bateman;
+    Kirk Cameron|cameron; Candace Cameron Bure|candace cameron|dj tanner; Jodie Sweetin|sweetin|stephanie tanner; Andrea Barber|kimmy gibbler; Tracey Gold|gold; Jeremy Miller; Alyssa Milano|milano; Danny Pintauro|pintauro; Fred Savage|savage;
+    Danica McKellar|winnie cooper|mckellar; Josh Saviano|paul pfeiffer; Ben Savage|cory matthews; Rider Strong|strong; Danielle Fishel|topanga|fishel; Will Friedle|friedle; Jaleel White|urkel|steve urkel; Kellie Shanygne Williams;
+    Tia Mowry|tia; Tamera Mowry|tamera; Tahj Mowry|tahj; Jonathan Taylor Thomas|jtt; Zachery Ty Bryan|zachery ty bryan; Taran Noah Smith; Mayim Bialik|blossom|bialik; Joey Lawrence|lawrence|whoa; Matthew Lawrence; Andrew Lawrence;
+    Sara Gilbert|darlene; Michael Fishman|dj conner; Alicia Goranson|lecy goranson; Christina Applegate|applegate; David Faustino|bud bundy|faustino; Neil Patrick Harris|doogie howser|nph; Mark-Paul Gosselaar|mark paul gosselaar|zack morris;
+    Tiffani Thiessen|tiffani amber thiessen|thiessen; Mario Lopez|slater; Elizabeth Berkley|berkley; Lark Voorhies|voorhies; Dustin Diamond|screech; Melissa Joan Hart|clarissa|hart; Larisa Oleynik|alex mack|oleynik; Kenan Thompson|kenan;
+    Kel Mitchell|kel; Amanda Bynes|bynes; Drake Bell; Josh Peck|peck; Miranda Cosgrove|icarly|cosgrove; Jennette McCurdy|mccurdy; Nathan Kress|kress; Noah Munck; Victoria Justice|justice; Ariana Grande;
+    Elizabeth Gillies|liz gillies; Avan Jogia; Leon Thomas III|leon thomas; Matt Bennett; Daniella Monet; Jamie Lynn Spears|jamie lynn; Emma Roberts; Keke Palmer|keke; Jace Norman|norman; Kira Kosarin|kosarin; Jack Griffo|griffo;
+    Lizzy Greene; Breanna Yde; Isabela Merced|isabela moner; JoJo Siwa|jojo; Devon Werkheiser|ned bigby; Lindsey Shaw; Devon Sawa|sawa; Jonathan Brandis|brandis; Elijah Wood;
+    Thora Birch|birch; Anna Chlumsky|chlumsky; Christina Ricci|ricci; Mara Wilson; Lacey Chabert|chabert; Jonathan Lipnicki|lipnicki; Emily Osment; Spencer Breslin|breslin;
+    Abigail Breslin; Elle Fanning; Hallie Eisenberg|pepsi girl; Frankie Muniz|muniz|malcolm; Erik Per Sullivan|dewey; Justin Berfield|berfield; Jake Lloyd|lloyd; Daveigh Chase|chase;
+    Alexa Vega|alexa penavega|vega; Daryl Sabara|sabara; Hilary Duff|lizzie mcguire|duff; Lalaine; Jake Thomas; Shia LaBeouf|labeouf|shia; Christy Carlson Romano|ren stevens|romano;
+    Orlando Brown; Kyle Massey|massey; Anneliese van der Pol|van der pol; Dylan Sprouse|dylan and cole sprouse|sprouse twins; Cole Sprouse|sprouse; Brenda Song|song; Ashley Tisdale|tisdale; Vanessa Hudgens|hudgens;
+    Zac Efron|efron; Corbin Bleu|bleu; Monique Coleman; Lucas Grabeel|grabeel; Miley Cyrus|hannah montana; Mitchel Musso|musso; Moises Arias|arias; Selena Gomez|gomez; David Henrie|henrie;
+    Jake T. Austin|jake t austin; Jennifer Stone; Demi Lovato|lovato; Nick Jonas; Joe Jonas; Kevin Jonas; Alyson Stoner|stoner; Bridgit Mendler|mendler; Bradley Steven Perry; Mia Talerico; Jason Dolley|dolley; Debby Ryan;
+    Peyton List; Cameron Boyce|boyce; Karan Brar|brar; Skai Jackson|skai; Zendaya; Bella Thorne|thorne; Ross Lynch|lynch; Laura Marano|marano; Calum Worthy; Raini Rodriguez; Dove Cameron; Sofia Carson; Booboo Stewart;
+    China Anne McClain|mcclain; Sierra McCormick; Jake Short; Olivia Holt; Leo Howard; Kelli Berglund|berglund; Billy Unger|william brent; Spencer Boldman; Rowan Blanchard|blanchard; Sabrina Carpenter; Peyton Meyer; Corey Fogelmanis;
+    Jenna Ortega|ortega; Olivia Rodrigo|rodrigo; Joshua Bassett|bassett; Madison Hu; Sky Katz; Navia Robinson; Issac Ryan Brown; Malachi Barton; Mason Cook; Kieran Culkin; Rory Culkin; Anna Paquin|paquin;
+    Kirsten Dunst|dunst; Natalie Portman|portman; Scarlett Johansson; Christian Bale|bale; River Phoenix|river; Joaquin Phoenix|leaf phoenix; Wil Wheaton|wheaton|wesley crusher; Jerry O'Connell|jerry oconnell;
+    Sean Astin|astin; Ke Huy Quan|short round|data; Jeff Cohen|chunk; Kerri Green; Martha Plimpton|plimpton; Henry Thomas|elliott; Robert MacNaughton; C. Thomas Howell|c thomas howell; Ralph Macchio|macchio|karate kid;
+    Peter Billingsley|ralphie|billingsley; Zack Ward|scut farkus; Barret Oliver|bastian; Noah Hathaway|atreyu; Heather O'Rourke|heather orourke|carol anne;
+    Carrie Henn|newt; Danny Lloyd|danny torrance; Linda Blair|blair; Harvey Stephens|damien; Jay Underwood; Joey Cramer; Lukas Haas|haas; Ethan Hawke|hawke; Jason Presson; Chris Makepeace; Sean Marshall;
+    Kim Richards; Kyle Richards; Ike Eisenmann; Helen Hunt; Sarah Jessica Parker|sjp; Robby Benson; Lance Kerwin; Jimmy Mcnichol; Willie Aames|aames; Philip McKeon; Meeno Peluce;
+    Butch Patrick|eddie munster; Ken Weatherwax|pugsley; Lisa Loring|wednesday addams; Jon Provost|timmy; Tommy Rettig|rettig; Lauren Chapin; Billy Gray; Paul Petersen|petersen; Shelley Fabares|fabares; Tommy Kirk|kirk; Kevin Corcoran|moochie;
+    Bobby Driscoll|driscoll; Luana Patten; Darla Hood|darla; Spanky McFarland|spanky; Alfalfa|carl switzer|alfalfa switzer; Buckwheat|billie thomas; Stymie|matthew beard; Baby Peggy; Baby LeRoy; Freddie Bartholomew|bartholomew;
+    Deanna Durbin|durbin; Jane Withers|withers; Bonita Granville; Virginia Weidler; Scotty Beckett; Dickie Moore; Sabu; Peggy Ann Garner; Bobby Breen; Claude Jarman Jr.|claude jarman; Brandon deWilde|brandon de wilde; Patty McCormack|the bad seed;
+    Mark Lester|oliver; Jack Wild|artful dodger|wild; Peter Ostrum|charlie bucket; Julie Dawn Cole|veruca salt; Paris Themmen|mike teavee; Denise Nickerson|violet beauregarde; Michael Bollner|augustus gloop; Karen Dotrice; Matthew Garber;
+    Pamelyn Ferdin; Johnny Whitaker|whitaker|jody; Anissa Jones|buffy; Kathy Garver; Brian Forster; Suzanne Crough; Erin Moran|joanie; Valerie Bertinelli|bertinelli;
+    Mackenzie Phillips|phillips; Glenn Scarpelli; Missy Gold; Ami Foster; Cherie Johnson; Jaimee Foxworth|judy winslow; Bryton McClure|bryton james|richie crawford; Darius McCrary|eddie winslow; Shawn Harrison;
+    Tatyana Ali|ashley banks|ali; Alfonso Ribeiro|carlton|ribeiro; Ross Bagley|nicky banks; Brandy|brandy norwood|moesha; Countess Vaughn; Marcus T. Paulk; Kyla Pratt|pratt; Jurnee Smollett|smollett; Jake Smollett; Jussie Smollett;
+    Tyler James Williams|everybody hates chris; Imani Hakim; Tequan Richmond; Marsai Martin|martin; Miles Brown; Marcus Scribner|scribner; Yara Shahidi|shahidi; Caleb McLaughlin|mclaughlin; Noah Schnapp|schnapp; Sadie Sink|sink;
+    Priah Ferguson; Jacob Tremblay|tremblay; Iain Armitage|young sheldon|armitage; Raegan Revord; Mckenna Grace|grace; Brooklynn Prince|prince; Julia Butters|butters; Lexi Rabe; Lia McHugh; Storm Reid|reid;
+    Quvenzhane Wallis|quvenzhané wallis|wallis; Jaden Smith|jaden; Willow Smith|willow; Jaeden Martell|jaeden lieberher|martell; Jack Dylan Grazer|grazer; Sophia Lillis|lillis; Wyatt Oleff; Chosen Jacobs; Jeremy Ray Taylor;
+    Asher Angel|angel; Walker Scobell|scobell; Leah Sava Jeffries; Aryan Simhadri; Dior Goodjohn; Xochitl Gomez; Iman Vellani|vellani; Dafne Keen|keen; Maisie Williams|arya;
+    Sophie Turner|sansa; Isaac Hempstead Wright|bran; Jack Gleeson|joffrey; Bella Ramsey|ramsey; Asa Butterfield|butterfield; Chloe Grace Moretz|chloë grace moretz|moretz; Hailee Steinfeld|steinfeld; Saoirse Ronan|ronan;
+    Freddie Highmore|highmore; AnnaSophia Robb|annasophia robb|robb; Josh Hutcherson|hutcherson; Logan Lerman|lerman; Alexander Ludwig; Jimmy Bennett; Dakota Blue Richards; Georgie Henley|henley; Skandar Keynes|keynes; William Moseley|moseley;
+    Anna Popplewell|popplewell; Will Poulter|poulter; Thomas Brodie-Sangster|thomas sangster|brodie-sangster; Nicholas Hoult|hoult; Jamie Bell|billy elliot|bell; Tom Felton|draco malfoy|felton; Matthew Lewis|neville longbottom;
+    Bonnie Wright|ginny weasley; Evanna Lynch|luna lovegood; James and Oliver Phelps|james phelps|oliver phelps|phelps twins; Devon Murray; Alfred Enoch; Harry Melling|dudley; Ty Simpkins|simpkins;
+    Pierce Gagnon|gagnon; Noah Jupe|jupe; Millicent Simmonds|simmonds; Roman Griffin Davis; Archie Yates; Julian Dennison|dennison; Sunny Pawar|pawar; Neel Sethi|sethi; Auli'i Cravalho|aulii cravalho|cravalho;
+    Mackenzie Foy|foy; Kiernan Shipka|shipka|sally draper; Joey King|king; Hunter King; Bailee Madison|madison; Ryan Lee; Riley Griffiths; Joel Courtney|courtney; Gabriel Basso; Ellar Coltrane|boyhood|coltrane; Lorelei Linklater;
+    Dylan Minnette|minnette; Madison Pettis|pettis; Madison De La Garza; Bobb'e J. Thompson|bobbe j thompson; Rico Rodriguez|manny delgado; Nolan Gould|luke dunphy|gould;
+    Ariel Winter|alex dunphy|winter; Aubrey Anderson-Emmons|lily tucker-pritchett; Jeremy Maguire; Atticus Shaffer|brick heck|shaffer; Max Burkholder;
+    Miles Heizer; Mae Whitman|whitman; Alia Shawkat|shawkat; Michael Cera|cera; Seth Green; Jason Hervey|wayne arnold;
+    Brian Bonsall|andy keaton|bonsall; Benji Gregory|brian tanner; Andrea Elson; Jeremy Licht; Danny Cooksey|cooksey; Shavar Ross; Chad Allen; Staci Keanan|keanan; Christine Lakin|lakin;
+    Angela Watson; Josh Byrne; Brandon Call|call; Christopher Castile; Jason Marsden|marsden; Omri Katz|katz; Vinessa Shaw; Ross Malinger|malinger; Gaby Hoffmann|hoffmann; Blake McIver Ewing|blake mciver;
+    Bug Hall|hall; Travis Tedford|tedford; Brittany Ashton Holmes; Kevin Jamal Woods; Jordan Warkol|froggy; Zachary Mabry|porky; Courtland Mead|uh-huh; Michael Oliver|problem child|junior healy;
+    Mason Gamble|dennis the menace|gamble; Brad Renfro|renfro; Miko Hughes|hughes; Blake Foster; Alex D. Linz|alex d linz|linz; Jonathan Jackson; Kimberly J. Brown|kimberly j brown|marnie piper;
+    Emily Roeske; Joey Zimmerman; Kirsten Storms|zenon|storms; Phillip Van Dyke; Ryan Merriman|merriman; Erik von Detten|von detten; A.J. Trauth|aj trauth; Shawn Toovey; Jessica Bowman; Trevor Morgan;
+    Scarlett Pomers|pomers; Mitch Holleman; Steven Anthony Lawrence|beans; Taylor Momsen|cindy lou who|momsen; Josh Ryan Evans|timmy lenox; Raviv Ullman|ricky ullman|phil of the future;
+    Aly Michalka|aly & aj|aly and aj; AJ Michalka; Jesse Mccartney; Aaron Carter|carter; Lil Bow Wow|bow wow; Lil Romeo|romeo miller|romeo; Lil Mama; Lil JJ|james lewis; Jordan Calloway;
+    Kristin Herrera; Sean Flynn; Paul Butcher|dustin brooks; Christopher Massey; Alexa Nikolas|nikolas; Erin Sanders; Matthew Underwood; Austin Butler|butler; Lucas Cruikshank|fred figglehorn;
+    Ciara Bravo|bravo; Kendall Schmidt|schmidt; James Maslow|maslow; Carlos PenaVega|carlos pena; Logan Henderson; Cymphonique Miller|cymphonique; Madisyn Shipman; Benjamin Flores Jr.|lil p-nut; Cree Cicchino|cicchino; Thomas Kuc;
+    Riele Downs|downs; Ella Anderson; Sean Ryan Fox; Casey Simpson; Mace Coronel; Aidan Gallagher|gallagher; Brec Bassinger|bassinger; Coy Stewart; Buddy Handleson; Addison Riecke; Diego Velazquez;
+    Maddie Ziegler|ziegler; Mackenzie Ziegler; Chloe Lukasiak|lukasiak; Nia Sioux|sioux; Kendall Vertes|vertes; Kalani Hilliker|hilliker; Brooke Hyland|hyland; Paige Hyland; Honey Boo Boo|alana thompson; North West;
+    Blue Ivy|blue ivy carter; Prince George; Suri Cruise; Shiloh Jolie|shiloh jolie-pitt; Ryan Kaji|ryan's world; Greta Thunberg|thunberg; Malala|malala yousafzai; Bindi Irwin|bindi; Robert Irwin; Tiger Woods; Michelle Wie|wie;
+    Jennifer Capriati|capriati; Tara Lipinski|lipinski; Nadia Comaneci|comaneci; Dominique Moceanu|moceanu; Mo'ne Davis|mone davis; Freddy Adu|adu; Bobby Fischer|fischer; Wolfgang Amadeus Mozart|mozart; Stevie Wonder|little stevie wonder;
+    Michael Jackson; Donny Osmond|osmond; Marie Osmond; Jimmy Osmond; Tanya Tucker|tucker; Brenda Lee; LeAnn Rimes|rimes; Billy Gilman|gilman; Charlotte Church|church; Jackie Evancho|evancho; Bianca Ryan; Grace VanderWaal|vanderwaal;
+    Darci Lynne|darci lynne farmer; Angelica Hale; Justin Bieber|bieber; Greyson Chance; Rebecca Black; Sophia Grace|sophia grace and rosie; Mason Ramsey|yodeling kid|walmart yodeling kid; Britney Spears|britney; Christina Aguilera|aguilera;
+    Justin Timberlake|timberlake; Ryan Gosling|gosling; Keri Russell|russell; JC Chasez; Mandy Moore; Aaliyah; Monica; Usher; Tevin Campbell; Kris Kross|chris kelly|chris smith; Another Bad Creation|abc;
+    Immature; Hanson|taylor hanson|zac hanson|isaac hanson; The Jackson 5|jackson 5; New Edition; Menudo; Ricky Martin; Joey Mcintyre; Debbie Gibson; Tiffany; Shaun Cassidy; David Cassidy; Frankie Lymon|lymon;
+    Lesley Gore"""))],
+}

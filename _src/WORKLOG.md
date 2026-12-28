@@ -1048,3 +1048,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 167 - deepen_35/36: ninetiesmovie 129->~935, sitcom 183->~660.
 - NEXT title lists: tvdrama, actionmovie, romcom, hsmovie, superheromovie, sportsmovie, spacemovie, western, animated, xmasmovie, comedy, scarymovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
 - People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.
+
+## Build 168 - deepen_37/38: tvdrama 217->~780, actionmovie 112->~550, romcom 135->~408.
+- NEXT title lists: hsmovie, superheromovie, sportsmovie, spacemovie, western, animated, xmasmovie, comedy, scarymovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
+- People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.

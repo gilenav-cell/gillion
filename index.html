@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gillion</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="claude:search" content="Gillion is a party trivia game for phones. Pick Rare mode, where rarer correct answers score more, or Closest mode, where you name the answer nearest a hidden number, then play 8 timed questions in a numbered round so every phone gets the same set. Dark neon look with a money bag that fills as you score, ranks from Broke to Gillionaire, and a live scoreboard. A rarest-answer trivia game in the style of daily web quiz games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -514,9 +518,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=168"></script>
-<script src="engine.js?v=168"></script>
-<script src="scene.js?v=168"></script>
+<script src="data.js?v=169"></script>
+<script src="engine.js?v=169"></script>
+<script src="scene.js?v=169"></script>
 <script>
 (function () {
   'use strict';
@@ -528,7 +532,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 168, updAsked = 0;
+  var BUILD = 169, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
