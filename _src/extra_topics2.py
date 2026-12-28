@@ -3191,6 +3191,319 @@ Skua
 Shearwater
 Rail
 Moorhen
+Prairie chicken
+Merlin
+Goshawk
+Sparrowhawk
+Golden eagle
+Harpy eagle
+Snowy owl
+Barn owl
+Great horned owl
+Barred owl
+Screech owl
+Burrowing owl
+Skimmer
+Guillemot
+Stilt
+Godwit
+Wood duck
+Teal
+Pintail
+Canvasback
+Merganser
+Bufflehead
+Eider
+Wigeon
+Shoveler
+Snow goose
+Trumpeter swan
+Black swan
+Mandarin Duck
+Muscovy|muscovy duck
+Vireo
+Flycatcher
+Phoebe|eastern phoebe
+Kingbird
+Thrasher|brown thrasher
+Shrike
+Cowbird
+Bobolink
+Pipit
+Dipper
+Kinglet
+Gnatcatcher
+Creeper|brown creeper
+Nightjar
+Potoo
+Trogon
+Motmot
+Bee-eater|bee eater
+Roller
+Bird-of-paradise|bird of paradise
+Galah
+Lorikeet|rainbow lorikeet
+Lory
+Conure|sun conure
+Amazon parrot
+Rosella
+Zebra Finch
+Java sparrow
+Bulbul
+Weaver|weaverbird
+Sunbird
+Honeyeater
+Fairywren|fairy wren|superb fairywren
+Currawong
+Drongo
+Oxpecker
+Secretary bird|secretarybird
+Marabou|marabou stork
+Hamerkop
+Turaco
+Francolin
+Bustard|kori bustard
+Crowned Crane|grey crowned crane
+Lammergeier|bearded vulture
+Griffon vulture|griffon
+King vulture
+Andean condor
+Caracara|crested caracara
+Tinamou
+Hoatzin
+Jacana
+Sunbittern
+Trumpeter
+Curassow
+Guan
+Chachalaca
+Cock-of-the-rock|cock of the rock
+Manakin
+Cotinga
+Ovenbird
+Hornero
+Toucanet
+Aracari
+Barbet
+Jacamar
+Hyacinth Macaw
+Blue-and-gold macaw|blue and gold macaw
+Spix's Macaw
+Passenger pigeon
+Great auk
+Carolina parakeet
+Ivory-billed woodpecker|ivory billed woodpecker
+Moa
+Elephant bird
+Archaeopteryx
+Nene|hawaiian goose
+I'iwi|iiwi
+Apapane
+Tui
+Fantail
+Pukeko
+Takahe
+Weka
+Kaka
+Morepork|ruru
+Bellbird
+European Robin
+Blue tit
+Great tit
+Chaffinch
+Bullfinch
+Greenfinch
+Goldcrest
+Dunnock
+Jackdaw
+Rook
+Jay|eurasian jay
+Chough
+Lapwing
+Turnstone
+Dunlin
+Sanderling
+Ruff
+Corncrake
+Capercaillie
+Red kite
+Marsh Harrier
+Tawny owl
+Little owl
+Eagle owl|eurasian eagle-owl
+Song Thrush
+Fieldfare
+Redwing
+Wheatear
+Stonechat
+Redstart
+Wryneck
+Golden oriole
+White stork
+Black stork
+Greater Flamingo
+Gyrfalcon
+Saker Falcon|saker
+Steller's sea eagle|stellers sea eagle
+White-tailed eagle|sea eagle
+Wedge-tailed eagle
+Philippine eagle|monkey-eating eagle
+Martial Eagle
+Fish eagle|african fish eagle
+Bateleur
+Harris's hawk|harris hawk
+Cooper's hawk|coopers hawk
+Sharp-shinned hawk
+Red-shouldered hawk
+Broad-winged hawk
+Swainson's hawk
+Ferruginous hawk
+Rough-legged hawk
+Northern harrier
+Mississippi kite
+Swallow-tailed kite
+Limpkin
+Wood stork
+Reddish Egret
+Snowy egret
+Great egret
+Cattle egret
+Green heron
+Night heron|black-crowned night heron
+Little Blue Heron
+White ibis
+Glossy ibis
+Scarlet ibis
+Brown pelican
+White pelican
+Laughing gull
+Herring gull
+Ring-billed gull
+Kittiwake
+Least Tern
+Piping Plover
+Willet
+Yellowlegs
+Dowitcher
+Whimbrel
+Phalarope
+Steller's jay|stellers jay
+Scrub jay|scrub-jay
+Gray jay|canada jay|whiskey jack
+Clark's nutcracker|nutcracker
+Black-billed magpie
+Western tanager
+Lazuli bunting
+Mountain bluebird
+Western meadowlark
+Lark bunting
+Cactus wren
+Gambel's quail|california quail
+Phainopepla
+Verdin
+Pyrrhuloxia
+Bushtit
+Varied Thrush
+Hermit thrush
+Veery
+American Redstart
+Yellow-rumped Warbler
+Prothonotary warbler
+Common Yellowthroat|yellowthroat
+Chat|yellow-breasted chat
+Rusty Blackbird
+Evening grosbeak
+Pine siskin|siskin
+Redpoll
+Crossbill
+Purple finch
+Snow bunting
+Horned lark
+Lapland longspur|longspur
+Cliff Swallow
+Tree swallow
+Bank swallow
+Anna's Hummingbird|annas hummingbird
+Rufous hummingbird
+Bee hummingbird
+Calliope hummingbird
+Sword-billed Hummingbird
+Sage Grouse|greater sage-grouse
+Spruce grouse
+Sharp-tailed grouse
+Chukar
+Gray partridge|hungarian partridge
+Jungle fowl|junglefowl|red junglefowl
+Rhode Island Red
+Leghorn
+Plymouth Rock|barred rock
+Orpington|buff orpington
+Silkie
+Bantam
+Wyandotte
+Brahma
+Australorp
+Cornish
+Pekin duck|pekin
+Runner duck|indian runner
+Embden
+Homing pigeon|carrier pigeon|racing pigeon
+Wood pigeon|woodpigeon
+Collared dove|eurasian collared dove
+Turtle dove
+White-winged Dove
+Ground dove
+Band-tailed pigeon
+Victoria crowned pigeon|crowned pigeon
+Nicobar pigeon
+Fruit dove
+King penguin
+Adélie penguin|adelie penguin|adelie
+Gentoo penguin|gentoo
+Chinstrap penguin|chinstrap
+Macaroni penguin
+Rockhopper penguin|rockhopper
+Little penguin|fairy penguin|blue penguin
+African penguin|jackass penguin
+Galápagos penguin|galapagos penguin
+Magellanic penguin
+Humboldt penguin
+Wandering albatross
+Laysan albatross
+Atlantic puffin
+Tufted puffin
+Razorbill
+Dovekie|little auk
+Storm petrel
+Fulmar
+Northern gannet
+Red-footed Booby
+Magnificent frigatebird
+Tropicbird
+Great Northern Diver
+Pied-billed Grebe
+Western grebe
+Great crested grebe
+King Eider
+Harlequin duck
+Long-tailed duck|oldsquaw
+Goldeneye
+Scaup
+Redhead
+Ring-necked duck
+Ruddy duck
+Gadwall
+Black duck|american black duck
+Whistling duck
+Shelduck
+Barnacle goose
+Brant|brent goose
+Greylag|greylag goose
+Bar-headed goose
+Egyptian goose
+Cape Barren Goose
+Whooper swan
+Black-necked Swan
 """, ['Name a bird'], MIX)
 simple('sea', """
 Shark

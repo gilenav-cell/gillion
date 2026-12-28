@@ -1694,7 +1694,7 @@ Leatherback
 Loggerhead
 Painted turtle
 Red-eared slider|slider|red eared slider
-Terrapin
+Terrapin|diamondback terrapin
 Basilisk
 Frilled lizard|frilled dragon
 Sidewinder
@@ -1766,6 +1766,167 @@ Siren
 Olm
 Legless lizard
 Draco lizard (flying dragon)|draco|flying dragon
+Green mamba
+Krait
+Ribbon snake
+Pine snake
+Mud snake
+Rainbow snake
+Queen snake
+Rubber boa
+Rosy boa
+Emerald tree boa
+Rainbow boa
+Sand boa
+Rock python|african rock python
+Carpet python
+Blood python
+Woma
+Black-headed python
+Children's python
+Spitting cobra
+Egyptian cobra
+Indian cobra
+Rinkhals
+Russell's viper|russells viper
+Saw-scaled viper
+Eyelash viper
+Horned viper
+Mojave rattlesnake|mojave green
+Pygmy rattlesnake|massasauga
+Western diamondback
+Eastern diamondback
+Prairie rattlesnake
+Vine snake
+Flying snake
+Egg-eating snake
+File snake
+Blind snake|worm snake
+Thread snake
+Kemp's ridley|kemps ridley|ridley
+Olive ridley
+Flatback
+Mud turtle
+Spotted turtle
+Blanding's turtle
+Cooter
+Chicken turtle
+Leopard tortoise
+Red-footed tortoise|redfoot
+Radiated tortoise
+Star tortoise|indian star tortoise
+Hermann's tortoise
+Greek tortoise
+Pancake tortoise
+Matamata|mata mata
+Pig-nosed turtle|fly river turtle
+Snake-necked turtle|long-necked turtle
+Big-headed Turtle
+Rhinoceros iguana|rhino iguana
+Blue iguana
+Desert iguana
+Spiny-tailed iguana|ctenosaur
+Side-blotched lizard
+Whiptail|racerunner
+Alligator lizard
+Worm lizard|amphisbaenian
+Caiman Lizard
+Water dragon|chinese water dragon
+Sailfin lizard|sailfin dragon
+Agama|rainbow agama
+Panther chameleon
+Pygmy chameleon
+Day gecko
+House gecko
+Fat-tailed gecko
+Leaf-tailed gecko
+Flying gecko
+Banded gecko
+Gargoyle gecko
+Water monitor|asian water monitor
+Lace monitor|goanna
+Perentie
+Crocodile monitor
+Ackie|ackie monitor
+Mexican beaded lizard|beaded lizard
+Broad-headed skink
+Fire skink
+Sandfish
+Shingleback|sleepy lizard|bobtail
+Sand lizard
+Wall lizard
+Green lizard
+Common lizard|viviparous lizard
+Jewelled lizard|ocellated lizard
+American crocodile
+American alligator
+Chinese alligator
+Spectacled caiman
+Black caiman
+Dwarf caiman
+Mugger crocodile|mugger
+Cuban crocodile
+Freshwater crocodile|freshie
+False gharial|tomistoma
+Dwarf crocodile
+Orinoco crocodile
+Philippine Crocodile
+Curly-tailed Lizard|curlytail
+Brown anole
+Knight anole
+Green basilisk|plumed basilisk
+Earless lizard
+Zebra-tailed lizard
+Leopard lizard
+Night lizard
+Fringe-toed lizard
+Armadillo lizard|armadillo girdled lizard
+Plated lizard
+Sungazer
+Bengal Monitor
+Sea krait
+Yellow-bellied sea snake
+Mangrove snake
+Cat snake
+Tentacled snake
+Sunbeam snake
+Pipe snake
+Kukri Snake
+Wolf snake
+Keelback
+Cat-eyed snake
+Lyre snake
+Night snake
+Ground snake
+Earth snake
+Crowned snake
+Scarlet snake
+Glossy snake
+Patch-nosed snake
+Long-nosed snake
+Leaf-nosed snake
+Hook-nosed snake
+Shovel-nosed snake
+Sharp-tailed snake
+Red-bellied snake
+DeKay's brown snake|dekays snake
+Fox snake
+Black rat snake|eastern rat snake
+Gray rat snake
+Yellow rat snake
+Texas rat snake
+Trans-Pecos rat snake
+Beauty snake
+Japanese rat snake|aodaisho
+Aesculapian snake
+Grass snake
+Smooth snake
+Whip snake
+Montpellier snake
+Dice snake
+Leopard snake
+Ladder snake
+Horseshoe whip snake
 """, ['Name a reptile or amphibian'], SCI)
 simple('hairstyle', """
 Ponytail|pony tail

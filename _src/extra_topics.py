@@ -2629,6 +2629,175 @@ Trumpet vine
 Corpse flower
 Scabiosa
 Heliotrope
+Bluebonnet
+Apple blossom
+Orange blossom
+Stock
+Easter lily
+Heliconia
+Calendula
+Clover
+Gentian
+Fuchsia
+Bachelor's button|cornflower|bachelor button
+Gaillardia|blanket flower
+Oxeye daisy
+African daisy|osteospermum
+English daisy
+Ageratum
+Amaranth|love-lies-bleeding
+Four o'clock|four o'clocks
+Evening primrose
+Night-blooming cereus|queen of the night
+Stephanotis
+Ylang-ylang|ylang ylang
+Mandevilla
+Ixora
+Bottlebrush
+Banksia
+Waratah
+Kangaroo paw
+Wattle|golden wattle
+Jacaranda
+Rose of Sharon
+Mock orange
+Spirea
+Weigela
+Viburnum|snowball bush
+Butterfly bush|buddleia
+Tree Peony
+Cyclamen
+Kalanchoe
+Christmas cactus
+Gloxinia
+Peace lily
+Phalaenopsis|moth orchid
+Cattleya
+Dendrobium
+Cymbidium
+Vanda
+Oncidium
+Jack-in-the-pulpit|jack in the pulpit
+Bloodroot
+Mayapple
+Dutchman's breeches
+Spring beauty
+Trout lily
+Wood anemone
+Hepatica
+Indian paintbrush|paintbrush
+California poppy
+Mariposa lily
+Fireweed
+Monkshood|aconite|wolfsbane
+Cardinal flower
+Joe-Pye weed|joe pye weed
+Ironweed
+Blazing star|liatris|gayfeather
+Butterfly weed
+Wild rose|dog rose|rugosa
+Tea rose|hybrid tea
+Cabbage Rose
+Climbing Rose
+Cape Jasmine
+Star jasmine|confederate jasmine
+Sweet olive|osmanthus
+Daphne
+Nicotiana|flowering tobacco
+Angel's trumpet|brugmansia|datura
+Astilbe
+Coral bells|heuchera
+Sedum|stonecrop
+Ice Plant
+Red hot poker|torch lily|kniphofia
+Grape hyacinth|muscari
+Scilla|squill
+Fritillaria|crown imperial|checkered lily
+Winter Aconite
+Colchicum|autumn crocus
+Paperwhite|paperwhites
+Ixia
+Crocosmia|montbretia
+Nerine
+Spider lily|lycoris|surprise lily|naked ladies
+Rain lily
+Clivia
+Oxalis|shamrock
+Statice
+Strawflower
+Globe amaranth|gomphrena
+Bells of Ireland
+Love-in-a-mist|nigella
+Sweet rocket|dame's rocket
+Wallflower
+Candytuft
+Rock cress|aubrieta
+Creeping phlox|moss phlox
+Sea thrift|armeria
+Russian Sage
+Catmint|nepeta
+Speedwell|veronica
+Balloon flower|platycodon
+Bellflower|campanula|canterbury bells
+Harebell
+Torenia|wishbone flower
+Nemesia
+Diascia
+Calibrachoa|million bells
+Bacopa
+Scaevola|fan flower
+Gazania
+Felicia|blue daisy
+Marguerite|marguerite daisy
+Feverfew
+Chamomile
+Tansy
+Borage
+Lungwort|pulmonaria
+Siberian Iris
+Bearded iris
+Japanese iris
+Dutch iris
+Louisiana iris
+Flag|blue flag|yellow flag
+Sego lily
+Glacier lily
+Bitterroot
+Pasqueflower|pasque flower
+Prairie smoke
+Shooting star
+Camas
+Flame azalea
+Trailing Arbutus|mayflower
+Yucca|yucca flower
+Saguaro blossom|saguaro cactus blossom
+Ocotillo
+Desert marigold
+Cactus Flower
+Pua Aloalo|yellow hibiscus
+Lehua|ohia lehua
+Pikake
+Naupaka
+Ilima
+Tiare|tahitian gardenia
+Kowhai
+Pohutukawa
+Sturt's desert pea
+Flannel flower
+Cooktown orchid
+King protea
+Strelitzia
+Flame lily|gloriosa
+Sacred Lotus
+Rafflesia|titan arum
+Alpine Rose
+Red Poppy|flanders poppy|corn poppy
+Opium poppy
+Iceland poppy
+Oriental poppy
+Himalayan blue poppy|blue poppy
+Welsh poppy
+Matilija poppy
 """, ['Name a flower'], MIX)
 
 # ── New Closest families ──

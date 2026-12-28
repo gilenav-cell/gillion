@@ -6067,6 +6067,58 @@ Australian Mist
 Minuet (Napoleon)|napoleon|minuet
 Lambkin
 Kinkalow
+Toyger
+European Burmese
+California Spangled
+Chantilly-Tiffany|tiffany|chantilly
+Cheetoh
+Cyprus
+Persian chinchilla|chinchilla
+Russian White
+Scottish Straight
+Seychellois
+Thai|wichienmaat|traditional siamese
+Elf cat|elf
+Skookum
+Genetta
+Foldex
+Neva Masquerade
+Suphalak
+Toybob
+Tennessee Rex
+Desert Lynx
+Safari Cat
+Domestic medium hair
+White cat|white
+Gray cat|grey cat|gray
+Mackerel tabby
+Classic tabby
+Spotted tabby
+Ticked tabby
+Torbie
+Dilute calico
+Dilute tortie
+Bicolor|bi-color
+Harlequin
+Pointed|colorpoint|seal point|blue point|flame point|lynx point
+Barn cat
+Bobcat
+Lynx
+Ocelot
+Serval
+Caracal
+Wildcat|african wildcat|european wildcat
+Sand cat
+Pallas's cat|pallas cat|manul
+Margay
+Fishing cat
+Jungle cat
+Leopard cat|asian leopard cat
+Black-footed cat
+Rusty-spotted cat
+Geoffroy's cat
+Jaguarundi
+Oncilla
 """, ['Name a breed or type of cat'], MIX)
 simple('toy90', """
 Tamagotchi

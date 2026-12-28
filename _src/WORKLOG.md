@@ -1154,3 +1154,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 200 - deepen_72: luxury 105->320, toybrand 114->298, petbrand 96->228.
 - NEXT: cookiebrand, soapbrand, icecreambrand, gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 201 - deepen_73: cookiebrand 92->227, soapbrand 99->236, icecreambrand 99->283.
+- NEXT: gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt, regenerate with node regen.js); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
