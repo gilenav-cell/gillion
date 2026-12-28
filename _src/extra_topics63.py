@@ -232,7 +232,7 @@ for _t in (2, 5, 7, 1, 4):
     closest(f'Name a book that is closest to book number {_t} in its famous series (in the order the books came out)', 'Books', 'k-seriesorder', 'seriesorder', _t, f'book {_t}', SRO, lambda v: f'book {int(v)}', 'abs', 5)
 
 _INT = {95: 15, 90: 13, 80: 11, 70: 10, 10: 8, 40: 8, 94: 7, 75: 6, 20: 6, 81: 6, 64: 6, 35: 6, 55: 6, 15: 6, 85: 5, 77: 5, 65: 4, 59: 4, 24: 4, 29: 4, 5: 3, 25: 3, 26: 3, 44: 3, 49: 3, 91: 3, 93: 3, 78: 3,
-        30: 2, 79: 2, 71: 2, 89: 2, 8: 2, 57: 2, 68: 2, 83: 2, 4: 1, 45: 1, 66: 1, 87: 1, 27: 1, 43: 1, 17: 1, 19: 1, 12: 1, 16: 1, 96: 1, 97: 1}
+        30: 2, 79: 2, 71: 2, 89: 2, 8: 2, 57: 3, 68: 2, 83: 2, 4: 1, 45: 1, 66: 1, 87: 1, 27: 1, 43: 1, 17: 1, 19: 1, 12: 1, 16: 1, 96: 1, 97: 1}
 INT = _nl('interstates', '\n' + '\n'.join(f'Interstate {n}|i-{n}|i {n}|i{n}|{n};{v}' for n, v in _INT.items()) + '\n', GEO,
           ['A general word (name one Interstate by its number)|interstate|highway|freeway|road', 'Not an Interstate|route 66|us 1|route 1|pacific coast highway|blue ridge parkway|autobahn|turnpike|powhite parkway'])
 for _t in (3, 8, 13, 1, 6):

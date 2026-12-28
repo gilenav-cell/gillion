@@ -15,7 +15,7 @@ for _t in (10, 14, 4, 19, 7):
 _EMP = [('Walmart', 2100000), ('Amazon', 1550000), ('Foxconn', 900000), ('Accenture', 780000), ('The US Postal Service|postal service|usps|post office', 640000), ('FedEx', 500000), ('UPS', 490000), ('Home Depot|the home depot', 470000),
         ('Target', 440000), ('Kroger', 410000), ('Berkshire Hathaway|berkshire', 390000), ('Starbucks', 360000), ('Costco', 333000), ('PepsiCo|pepsi', 319000), ('JPMorgan Chase|jpmorgan|jp morgan|chase', 317000),
         ('CVS', 300000), ("Lowe's|lowes", 270000), ('IBM', 270000), ('Disney', 230000), ('Microsoft', 228000), ('Bank of America|bofa', 213000), ('Wells Fargo', 215000), ('Dollar General', 195000), ('Google (Alphabet)|google|alphabet', 185000),
-        ('Boeing', 172000), ('Ford', 171000), ('Apple', 165000), ('General Motors|gm', 162000), ('Tesla', 125000), ('Intel', 100000), ('Nike', 79000), ('Meta (Facebook)|meta|facebook', 75000), ('Coca-Cola|coke|coca cola', 69000),
+        ('Boeing', 172000), ('Ford', 171000), ('Apple', 165000), ('General Motors|gm', 162000), ('Tesla', 125000), ('Intel', 85000), ('Nike', 79000), ('Meta (Facebook)|meta|facebook', 75000), ('Coca-Cola|coke|coca cola', 69000),
         ('ExxonMobil|exxon', 61000), ('Chevron', 45000), ('Nvidia', 36000), ('Uber', 31000), ('Netflix', 14000), ('Spotify', 7500), ('Zoom', 7400), ('Airbnb', 7000), ('Snap (Snapchat)|snap|snapchat', 5000), ('OpenAI|open ai', 4000),
         ('Reddit', 2200)]
 EMP = _nl('headcount', _rows(_EMP), 'Business', ['A general word (name one employer)|company|employer|business|a company', 'Mostly franchise workers who are not on the company payroll (name another employer)|mcdonalds|subway|chick-fil-a|chick fil a|burger king|wendys|taco bell|dunkin|7-eleven'])

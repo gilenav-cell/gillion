@@ -22,8 +22,8 @@ for _t in (5, 100, 1000, 1, 50000):
 
 _SNH = [('Alec Baldwin|baldwin', 17), ('Steve Martin', 16), ('John Goodman|goodman', 13), ('Tom Hanks|hanks', 10), ('Buck Henry', 10), ('Chevy Chase', 8), ('Christopher Walken|walken', 7), ('Scarlett Johansson|scarjo', 7),
         ('Tina Fey', 6), ('Drew Barrymore', 6), ('Danny DeVito|devito', 6), ('John Mulaney|mulaney', 6), ('Elliott Gould', 6), ('Justin Timberlake|timberlake', 5), ('Bill Murray', 5), ('Will Ferrell|ferrell', 5),
-        ('Dwayne Johnson (The Rock)|dwayne johnson|the rock|rock', 5), ('Melissa McCarthy', 5), ('Jonah Hill', 5), ('Paul Rudd|rudd', 5), ('Emma Stone', 5), ('Ben Affleck|affleck', 5), ('Kristen Wiig|wiig', 5),
-        ('Woody Harrelson|harrelson', 5), ('Dave Chappelle|chappelle', 4), ('Adam Driver', 4), ('Ryan Gosling|gosling', 3), ('Jim Carrey', 3), ('Timothee Chalamet|chalamet|timothée chalamet', 3), ('Eddie Murphy', 2),
+        ('Dwayne Johnson (The Rock)|dwayne johnson|the rock|rock', 5), ('Melissa McCarthy', 5), ('Jonah Hill', 5), ('Paul Rudd|rudd', 5), ('Emma Stone', 5), ('Ben Affleck|affleck', 5), ('Kristen Wiig|wiig', 5), ('Martin Short', 5), ('Candice Bergen|bergen', 5),
+        ('Woody Harrelson|harrelson', 5), ('Dave Chappelle|chappelle', 4), ('Adam Driver', 4), ('Ryan Gosling|gosling', 3), ('Jim Carrey', 3), ('Timothee Chalamet|chalamet|timothée chalamet', 3), ('Eddie Murphy', 3),
         ('Donald Trump|trump', 2), ('Bad Bunny', 2), ('Kim Kardashian', 1), ('Elon Musk|elon', 1), ('Taylor Swift', 1), ('Betty White', 1), ('Michael Jordan', 1), ('Tom Brady|brady', 1), ('Travis Kelce|kelce', 1),
         ('Adam Sandler|sandler', 1), ('Peyton Manning|peyton', 1), ('LeBron James|lebron', 1)]
 SNH = _nl('snlhosts', _rows(_SNH), 'TV', ['A general word (name one host)|host|actor|comedian|celebrity', 'Has never hosted (through 2025)|tom cruise|leonardo dicaprio|leo|brad pitt|denzel washington|denzel|oprah|oprah winfrey|beyonce|barack obama|obama|joe biden|meryl streep|keanu reeves|morgan freeman|patrick mahomes|stephen curry|rihanna'])

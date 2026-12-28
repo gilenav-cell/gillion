@@ -897,3 +897,11 @@ Gil: the Daily sets are what most people play, make them the best and deepest.
 - Checks: failures 0, daily 20/20, lock unchanged, oldlines 0 missing, curated days 0-32 unchanged, smoke c 19/22/40/48 800/800.
 - STILL TO DO: pass 3 web fact-check of from-memory Closest rounds 36-50 (soft list under build 120); probe.js pass on more Rare lists
   (bbad, hunger, bigbang, modernfam, norse, sandler are near-closed sets); 56 Closest questions with fewer than 2 answers at 90+.
+
+## Build 131 (27 Dec night) - audit pass 3, batch 1 (fact-check)
+Checked: interstates, coastmiles, pgawins, snlhosts, acceptrate, sugargrams, instafollow, headcount (web for the doubtful rows, the rest re-derived).
+- Fixed: Interstate 57 2 -> 3 states (Arkansas section signed Nov 2024); Eddie Murphy SNL hosts 2 -> 3 (1982, 1984, 2019);
+  Intel 100,000 -> 85,000 employees (85,100 at end of 2025). Added Martin Short (5) and Candice Bergen (5) to snlhosts.
+- Clean: coastmiles (CRS figures), pgawins (through 2025), interstates otherwise. Left as "about": acceptrate, sugargrams, instafollow, headcount
+  (moving numbers; not individually web-checked beyond Intel). Jack Black's SNL count is disputed (inducted on his 4th hosting) - left out.
+- STILL TO FACT-CHECK: shipyear, grandprize, shelfprice, bookcopies, albumsales, hostyears, roomcount, memeyear, dancecraze, babyname.
