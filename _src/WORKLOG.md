@@ -1023,3 +1023,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT batches (open-ended people/titles first): scientist, fighter, golfer, racer, wrestler, painter, influencer, famouscanadian, announcer, olympian | guitarist, childstar, coach, qb, nbaplayer, nhlplayer, tvchef, anchor, explorer, worldleader
   | movie/TV title lists (romcom, hsmovie, actionmovie, superheromovie, sportsmovie, spacemovie, western, 80s/90s movie, animated, xmasmovie, hboshow, netflix, reality, gameshow, broadway, franchise, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong)
   | then food/brand/things lists under 150, then Closest lists, then the d_ Daily lists (days 3-28). Days 29-32 Rare still to write after.
+
+## Build 160 - deepen_26.py: scientist 97->290, fighter 101->345, golfer 105->283, racer 105->313, wrestler 108->399, painter 122->330.
+- NEXT: influencer, famouscanadian, announcer, olympian, guitarist, childstar, coach, qb, nbaplayer, nhlplayer, tvchef, anchor, explorer, worldleader; then title lists.
+- RULE (Gil 28 Dec 11:58am): 'Just report at the end unless something breaks' - no per-batch notes. Work as many batches per turn as possible; closing line minimal.

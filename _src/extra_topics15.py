@@ -568,6 +568,450 @@ Toni Kukoc|kukoc
 Vlade Divac|divac
 Christian Laettner|laettner
 Brian Scalabrine|scalabrine
+George Mikan|mikan
+Bob Pettit|pettit
+Sam Jones
+K.C. Jones|kc jones
+Tom Heinsohn|heinsohn
+Bill Sharman|sharman
+Dolph Schayes|schayes
+Paul Arizin|arizin
+Hal Greer|greer
+Earl Monroe|earl the pearl|monroe
+Dave DeBusschere|debusschere
+Bill Bradley|bradley
+Wes Unseld|unseld
+Elvin Hayes|hayes
+Dave Cowens|cowens
+Nate Archibald|tiny archibald|tiny
+David Thompson|skywalker
+Bob McAdoo|mcadoo
+Bob Lanier|lanier
+Nate Thurmond|thurmond
+Artis Gilmore|gilmore
+Dan Issel|issel
+Alex English|english
+Adrian Dantley|dantley
+Bernard King
+Dennis Johnson|dj
+Danny Ainge|ainge
+Byron Scott
+Michael Cooper|cooper
+A.C. Green|ac green
+Kurt Rambis|rambis
+Vinnie Johnson|the microwave
+Rick Mahorn|mahorn
+John Salley|salley
+Mark Aguirre|aguirre
+Sidney Moncrief|moncrief
+Jack Sikma|sikma
+Mookie Blaylock|blaylock
+Kevin Willis
+Mark Price|price
+Brad Daugherty|daugherty
+Larry Nance|nance
+Ron Harper|harper
+Horace Grant|grant
+B.J. Armstrong|bj armstrong
+John Paxson|paxson
+Luc Longley|longley
+Bill Cartwright|cartwright
+Bill Wennington|wennington
+Jud Buechler
+Tom Chambers|chambers
+Kevin Johnson|kj
+Dan Majerle|thunder dan|majerle
+Jeff Hornacek|hornacek
+Mark Eaton|eaton
+Darrell Griffith|dr. dunkenstein
+Thurl Bailey
+Bryon Russell
+Greg Ostertag|ostertag
+Detlef Schrempf|schrempf
+Nate McMillan|mcmillan
+Xavier McDaniel|x-man
+Dale Ellis
+Sam Perkins
+Hersey Hawkins
+Terry Porter|porter
+Jerome Kersey|kersey
+Buck Williams
+Clifford Robinson|cliff robinson|uncle cliffy
+Kevin Duckworth|duckworth
+Arvydas Sabonis|sabonis
+Damon Stoudamire|mighty mouse|stoudamire
+Bonzi Wells|bonzi
+Zach Randolph|z-bo|zbo
+Brandon Roy|roy
+Greg Oden|oden
+LaMarcus Aldridge|aldridge
+Tim Hardaway Jr.
+Mitch Richmond|richmond
+Glen Rice|rice
+Larry Johnson|grandmama|lj
+Dell Curry
+Kendall Gill
+Jamal Mashburn|mashburn|monster mash
+Glenn Robinson|big dog
+Sam Cassell|cassell
+Vin Baker|baker
+Kenny Anderson
+Derrick Coleman|coleman
+Drazen Petrovic|dražen petrović|petrovic
+Keith Van Horn|van horn
+Kerry Kittles|kittles
+Jayson Williams
+Richard Jefferson|jefferson|rj
+Kenyon Martin|k-mart|martin
+Allan Houston|houston
+John Starks|starks
+Charles Oakley|oakley|oak
+Anthony Mason|mase
+Mark Jackson
+Derek Harper
+Charlie Ward|ward
+Marcus Camby|camby
+Rik Smits|smits|dunking dutchman
+Dale Davis
+Antonio Davis
+Jalen Rose|rose
+Jermaine O'Neal|jermaine oneal
+Stephen Jackson|stack jack
+Jamaal Tinsley|tinsley
+Danny Granger|granger
+Roy Hibbert|hibbert
+Lance Stephenson|born ready
+David West
+George Hill
+Nick Anderson
+Dennis Scott|3-d
+Darrell Armstrong
+Bo Outlaw|outlaw
+Mike Miller
+Hedo Turkoglu|türkoğlu|turkoglu
+Rashard Lewis
+Jameer Nelson|nelson
+Cuttino Mobley|mobley
+Shane Battier|battier
+Kenny Smith|the jet
+Vernon Maxwell|mad max
+Mario Elie|elie
+Otis Thorpe|thorpe
+Rudy Tomjanovich|rudy t|tomjanovich
+Calvin Murphy|murphy
+Sean Elliott|elliott
+Avery Johnson|little general
+Bruce Bowen|bowen
+Michael Finley|finley
+Rolando Blackman|blackman
+Jason Terry|jet terry|terry
+Josh Howard
+Jerry Stackhouse|stackhouse|stack
+Shawn Marion|the matrix|marion
+Tyson Chandler|chandler
+J.J. Barea|jj barea|barea
+DeShawn Stevenson
+Peja Stojakovic|stojaković|peja
+Doug Christie|christie
+Mike Bibby|bibby
+Bobby Jackson
+Jason Williams|white chocolate
+Mahmoud Abdul-Rauf|chris jackson|abdul-rauf
+Antonio McDyess|mcdyess
+Nick Van Exel|nick the quick|van exel
+Eddie Jones
+Cedric Ceballos|ceballos
+Elden Campbell
+Rick Fox|fox
+Devean George
+Andrew Bynum|bynum
+Trevor Ariza|ariza
+Sasha Vujacic|the machine|vujacic
+Luke Walton
+Smush Parker|smush
+Kwame Brown|kwame
+Darko Milicic|miličić|darko
+Michael Olowokandi|olowokandi|the kandi man
+Anthony Bennett
+Hasheem Thabeet|thabeet
+Adam Morrison|morrison
+Sam Bowie|bowie
+Jimmer Fredette|jimmer|fredette
+Nate Robinson|nate rob
+Earl Boykins|boykins
+Gheorghe Muresan|mureșan|muresan
+Shawn Bradley
+Bol Bol
+Boban Marjanovic|boban
+Tacko Fall|tacko
+Wang Zhizhi
+Yi Jianlian|yi
+Rui Hachimura|hachimura
+Yuta Watanabe|watanabe
+Andrei Kirilenko|ak-47|ak47|kirilenko
+Mehmet Okur|okur
+Carlos Boozer|boozer
+Deron Williams|d-will
+Paul Millsap|millsap
+Gordon Hayward|hayward
+Mike Conley|conley
+Marc Gasol
+Tony Allen|grindfather
+Rudy Gay|gay
+O.J. Mayo|oj mayo|mayo
+Shareef Abdur-Rahim|shareef
+Bryant Reeves|big country reeves|big country
+Mike James
+Antawn Jamison|jamison
+Caron Butler|tough juice
+Juwan Howard
+Rod Strickland|strickland
+Michael Adams
+Jeff Malone
+Elton Brand|brand
+Corey Maggette|maggette
+Quentin Richardson|q-rich
+Darius Miles|miles
+DeAndre Jordan
+Lou Williams|lou will|sweet lou
+Jamal Crawford|crawford|j crossover
+Andre Miller
+Thaddeus Young
+Evan Turner
+Markelle Fultz|fultz
+Tobias Harris
+Tyrese Maxey|maxey
+Eric Snow|snow
+Aaron McKie|mckie
+Theo Ratliff|ratliff
+Todd Macculloch
+World B. Free|world b free|lloyd free
+Darryl Dawkins|chocolate thunder|dawkins
+Bobby Jones
+Maurice Cheeks|mo cheeks|cheeks
+Andrew Toney|toney|boston strangler
+Doug Collins
+Billy Cunningham|kangaroo kid|cunningham
+Chet Walker
+Luke Jackson
+Wali Jones
+Joe Bryant|jellybean bryant|jellybean
+Mychal Thompson
+Seth Curry
+Andrew Wiggins|wiggins
+Jordan Poole|poole
+Kevon Looney|looney
+Andrew Bogut|bogut
+Harrison Barnes|barnes
+Shaun Livingston|livingston
+David Lee
+Monta Ellis|ellis
+Jason Richardson|j-rich
+Matt Barnes
+Al Harrington
+Chris Kaman|kaman
+Zach LaVine|lavine
+Lauri Markkanen|markkanen
+Nikola Vucevic|vučević|vucevic
+Fred VanVleet|vanvleet
+Pascal Siakam|siakam|spicy p
+Serge Ibaka|ibaka
+OG Anunoby|anunoby
+Scottie Barnes
+Jose Calderon|calderón|calderon
+Andrea Bargnani|bargnani
+Morris Peterson|mo pete
+Alvin Williams
+Jerome Williams|junkyard dog
+Julius Randle|randle
+Mikal Bridges
+Josh Hart|hart
+RJ Barrett|barrett
+Mitchell Robinson
+Derrick White
+Marcus Smart|smart
+Payton Pritchard|pritchard
+Isaiah Thomas|it4
+Avery Bradley
+Kendrick Perkins|perk|perkins
+Glen Davis|big baby
+Eddie House|house
+James Posey|posey
+Leon Powe|powe
+Antoine Walker|walker|employee number 8
+Reggie Lewis
+Dee Brown
+Dino Radja|radja
+Cedric Maxwell|cornbread maxwell|cornbread
+M.L. Carr|ml carr
+Jo Jo White|jojo white
+Paul Silas|silas
+Don Nelson
+Satch Sanders|tom sanders
+Tyler Herro|herro
+Duncan Robinson
+Udonis Haslem|haslem|ud
+Mario Chalmers|chalmers|rio
+Norris Cole
+Chris Andersen|birdman
+James Jones
+Rony Seikaly|seikaly
+Steve Smith
+Brian Grant
+P.J. Brown|pj brown
+Voshon Lenard|lenard
+Dejounte Murray|murray
+John Collins
+Joe Johnson|iso joe
+Josh Smith|j-smoove
+Kyle Korver|korver
+Jeff Teague|teague
+Dennis Schroder|schröder|schroder
+Darius Garland|garland
+Evan Mobley
+Jarrett Allen
+Tristan Thompson
+Iman Shumpert|shumpert
+Matthew Dellavedova|delly|dellavedova
+Anderson Varejao|varejão|varejao
+Zydrunas Ilgauskas|big z|ilgauskas
+Mo Williams
+Delonte West
+Daniel Gibson|boobie gibson
+Larry Hughes|hughes
+Drew Gooden|gooden
+Ricky Davis
+Cade Cunningham|cade
+Jalen Duren|duren
+Jaden Ivey|ivey
+Andre Drummond|drummond
+Reggie Jackson
+Tayshaun Prince|prince
+Rip Hamilton|richard hamilton|rip
+Corliss Williamson|big nasty
+Lindsey Hunter
+Myles Turner
+Bennedict Mathurin|mathurin
+Andrew Nembhard|nembhard
+T.J. McConnell|tj mcconnell|mcconnell
+Obi Toppin|toppin
+Victor Oladipo|oladipo
+Domantas Sabonis|domas
+Khris Middleton|middleton
+Brook Lopez|lopez|splash mountain
+Robin Lopez
+Bobby Portis|portis
+Jabari Parker|jabari
+Michael Redd|redd
+Brandon Jennings|jennings
+Ersan Ilyasova|ilyasova
+Jaden Mcdaniels
+Naz Reid|naz
+Ricky Rubio|rubio
+Al Jefferson|big al
+Wally Szczerbiak|szczerbiak|wally world
+Terrell Brandon|brandon
+Tom Gugliotta|googs|gugliotta
+Isaiah Rider|j.r. rider|jr rider
+Chet Holmgren|chet|holmgren
+Jalen Williams|j-dub|jdub
+Lu Dort|luguentz dort|dort
+Alex Caruso|caruso|carushow
+Isaiah Hartenstein|hartenstein
+Steven Adams|adams
+Nick Collison|collison
+Thabo Sefolosha|sefolosha
+Enes Kanter|enes freedom|kanter
+Jamal Murray
+Aaron Gordon|ag
+Michael Porter Jr.|mpj
+Kentavious Caldwell-Pope|kcp|caldwell-pope
+Bruce Brown
+Christian Braun|braun
+Nene|nenê hilario
+Kenneth Faried|manimal|faried
+Ty Lawson|lawson
+Danilo Gallinari|gallo|gallinari
+Wilson Chandler
+Fat Lever|lafayette lever|lever
+Kiki Vandeweghe|vandeweghe
+LaPhonso Ellis
+Bryant Stith
+Raef LaFrentz|lafrentz
+Cj Mccollum|c.j. mccollum|mccollum
+Jusuf Nurkic|nurkić|nurkic|bosnian beast
+Anfernee Simons|simons
+Scoot Henderson|scoot
+Shaedon Sharpe|sharpe
+Deni Avdija|avdija
+De'Aaron Fox|deaaron fox|swipa
+Buddy Hield|hield|buddy buckets
+DeMarcus Cousins|boogie cousins|boogie
+Tyreke Evans|tyreke
+Kevin Martin
+Brad Miller
+Keegan Murray
+Malik Monk|monk
+Deandre Ayton|ayton
+Cam Johnson|cameron johnson
+Leandro Barbosa|brazilian blur|barbosa
+Raja Bell
+Boris Diaw|diaw
+Goran Dragic|dragić|dragic
+Channing Frye|frye
+Jared Dudley|dudley
+Brandon Ingram|ingram|bi
+Trey Murphy III|trey murphy
+Herb Jones|herbert jones
+Jonas Valanciunas|valančiūnas|valanciunas
+Paolo Banchero|banchero|paolo
+Franz Wagner|wagner
+Jalen Suggs|suggs
+Wendell Carter Jr.|wendell carter
+Cole Anthony
+LiAngelo Ball|gelo|liangelo
+Brandon Miller
+Miles Bridges
+Gerald Wallace|crash
+Emeka Okafor|okafor
+Terry Rozier|scary terry|rozier
+Stephon Castle|castle
+Devin Vassell|vassell
+Keldon Johnson
+Jeremy Sochan|sochan
+Dylan Harper
+Cooper Flagg|flagg
+Alperen Sengun|şengün|sengun
+Jalen Green
+Amen Thompson|amen
+Ausar Thompson|ausar
+Jabari Smith Jr.|jabari smith
+Dillon Brooks|brooks|dillon the villain
+Tari Eason
+Jaren Jackson Jr.|jaren jackson|jjj
+Desmond Bane|bane
+Zach Edey|edey
+Kyle Kuzma|kuzma|kuz
+Austin Reaves|reaves|ar-15
+D'Angelo Russell|dangelo russell|dlo
+Dalton Knecht|knecht
+Jordan Clarkson|clarkson
+Larry Nance Jr.
+Josh Giddey|giddey
+Coby White
+Patrick Williams
+Ayo Dosunmu|dosunmu
+Matas Buzelis|buzelis
+Joakim Noah|noah
+Luol Deng|deng
+Kirk Hinrich|captain kirk|hinrich
+Ben Gordon|gordon
+Taj Gibson|gibson
+Nikola Mirotic|mirotić|mirotic
+Tyrus Thomas
+Eddy Curry
+Jay Williams
+Ron Mercer
 """, ['Name an NBA player (past or present)'], SP)
 simple('yoga', """
 Downward dog|downward facing dog|down dog
