@@ -802,6 +802,160 @@ A Boy Called Christmas
 The Noel Diary|noel diary
 Christmas with You
 The Search for Santa Paws|santa paws
+Home Alone 3
+The Santa Clause 3: The Escape Clause
+Dr. Seuss' The Grinch|grinch 2018
+Nestor, the Long-Eared Christmas Donkey|nestor the long eared christmas donkey
+Die Hard 2
+Bad Santa 2
+Remember the Night
+The Bells of St. Mary's|bells of st marys
+It Happened on Fifth Avenue
+The Lemon Drop Kid|lemon drop kid
+We're No Angels|were no angels
+March of the Wooden Soldiers
+Santa Claus Conquers the Martians
+The Christmas Toy
+A Muppet Family Christmas|muppet family christmas
+A Claymation Christmas Celebration|claymation christmas
+A Chipmunk Christmas
+Rise of the Guardians
+Dashing Through the Snow
+Genie
+Why Him?|why him
+Rare Exports
+Anna and the Apocalypse
+Better Watch Out
+A Christmas Horror Story
+Santa's Slay|santas slay
+Jingle Jangle: A Christmas Journey
+Dolly Parton's Christmas on the Square|christmas on the square
+Your Christmas or Mine?|your christmas or mine
+Something from Tiffany's|something from tiffanys
+Journey to Bethlehem
+Christmas Eve in Miller's Point
+Trapped in Paradise
+The Ice Harvest|ice harvest
+Go
+The Long Kiss Goodnight|long kiss goodnight
+Eyes Wide Shut
+Ghosts of Girlfriends Past
+Santa Who?|santa who
+Call Me Claus
+The Ultimate Christmas Present|ultimate christmas present
+'Twas the Night|twas the night
+Santa Paws 2: The Santa Pups|santa paws 2
+The Dog Who Saved Christmas|dog who saved christmas
+A Dog Named Christmas
+Christmas Shoes|the christmas shoes
+The Christmas Box|christmas box
+The Christmas Card|christmas card
+A Season for Miracles
+The Christmas Wish|christmas wish
+Mrs. Miracle|mrs miracle
+A Boyfriend for Christmas|boyfriend for christmas
+The Nine Lives of Christmas|nine lives of christmas
+Christmas Under Wraps
+A Royal Christmas|royal christmas
+Crown for Christmas
+The Christmas Train|christmas train
+Switched for Christmas
+Christmas at Graceland
+Three Wise Men and a Baby
+Holiday in Handcuffs
+12 Dates of Christmas
+Snowglobe
+Santa Baby
+Snow
+The Mistle-Tones|mistle-tones|mistle tones
+Christmas Cupid
+Holidaze
+Desperately Seeking Santa
+A Christmas Kiss|christmas kiss
+The Spirit of Christmas|spirit of christmas
+A Cinderella Christmas
+12 Men of Christmas
+Comfort and Joy
+Recipe for a Perfect Christmas
+Eloise at Christmastime
+A Christmas Carol 2009|disney's a christmas carol
+Scrooge 1951|scrooge (1951)
+An American Christmas Carol|american christmas carol
+Ebbie
+A Diva's Christmas Carol|divas christmas carol
+Scrooge: A Christmas Carol
+Barbie in a Christmas Carol
+The Nutcracker and the Four Realms|nutcracker and the four realms
+The Nutcracker Prince|nutcracker prince
+Barbie in the Nutcracker
+Mickey's Twice Upon a Christmas
+Winnie the Pooh: A Very Merry Pooh Year|a very merry pooh year
+Olaf's Frozen Adventure|olafs frozen adventure
+Frozen
+Merry Madagascar
+Kung Fu Panda Holiday
+Ice Age: a Mammoth Christmas|a mammoth christmas
+How Murray Saved Christmas
+Robbie the Reindeer
+The Flight Before Christmas|flight before christmas
+Saving Santa
+Elliot the Littlest Reindeer
+The Elf on the Shelf: An Elf's Story|an elf's story
+Grandma Got Run Over by a Reindeer
+Annabelle's Wish|annabelles wish
+A Wish for Wings That Work|wish for wings that work
+Ziggy's Gift|ziggys gift
+A Family Circus Christmas
+Yogi's First Christmas|yogis first christmas
+Casper's First Christmas
+A Flintstone Christmas|flintstone christmas
+He-man & She-ra: a Christmas Special|he-man and she-ra christmas special
+Pee-wee's Playhouse Christmas Special|pee wees playhouse christmas special
+The Star Wars Holiday Special|star wars holiday special
+A Very Brady Christmas|very brady christmas
+The Homecoming: A Christmas Story|the homecoming
+The House Without a Christmas Tree|house without a christmas tree
+A Christmas Memory|christmas memory
+The Gathering|gathering
+It Happened One Christmas
+A Smoky Mountain Christmas|smoky mountain christmas
+Christmas Comes to Willow Creek
+Christmas Eve
+Tokyo Godfathers
+Carol
+Little Women
+The Apartment|apartment
+3 Godfathers
+Holiday Affair
+The Holly and the Ivy
+Beyond Tomorrow
+Susan Slept Here
+Bell, Book and Candle|bell book and candle
+Desk Set
+Pocketful of Miracles
+The Lion in Winter|lion in winter
+Scrooge 1970|scrooge (1970)
+Christmas Evil
+Fanny and Alexander
+A Christmas Tale|christmas tale
+In Bruges
+The Ice Storm|ice storm
+Metropolitan
+Tangerine
+A Merry Friggin' Christmas|a merry friggin christmas
+Christmas with the Coopers
+Boxing Day
+Nativity!|nativity
+Get Santa
+Nativity 2: Danger in the Manger
+Christmas Carol: the Movie
+Father Christmas
+The Snowman and the Snowdog|snowman and the snowdog
+The Bear|bear
+Stick Man
+Shaun the Sheep: the Flight Before Christmas
+Robin Robin
+Angela's Christmas|angelas christmas
 """, ['Name a Christmas movie'], POP)
 simple('nick', """
 SpongeBob SquarePants|spongebob

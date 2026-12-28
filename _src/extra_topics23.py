@@ -836,6 +836,235 @@ Heaven's Gate|heavens gate
 The Sisters Brothers|sisters brothers
 Slow West
 Old Henry
+Rio Grande
+The Naked Spur|naked spur
+Bend of the River
+The Man from Laramie|man from laramie
+Gunfight at the O.K. Corral|gunfight at the ok corral
+Duck, You Sucker!|a fistful of dynamite|duck you sucker
+The Great Silence|great silence
+My Name Is Nobody
+They Call Me Trinity
+Joe Kidd
+Rooster Cogburn
+The Sons of Katie Elder|sons of katie elder
+Hondo
+Chisum
+The Comancheros|comancheros
+North to Alaska
+A Man Called Horse|man called horse
+Pat Garrett and Billy the Kid|pat garrett & billy the kid
+The Ballad of Cable Hogue|ballad of cable hogue
+Ride the High Country
+Major Dundee
+One-Eyed Jacks|one eyed jacks
+The Professionals|professionals
+Hombre
+Hud
+Cat Ballou
+Support Your Local Sheriff!|support your local sheriff
+Paint Your Wagon
+How the West Was Won
+The Big Country|big country
+Giant
+Vera Cruz
+The Gunfighter|gunfighter
+Destry Rides Again
+Dodge City
+The Westerner|westerner
+Jesse James
+Union Pacific
+Cimarron
+The Plainsman|plainsman
+Duel in the Sun
+Pursued
+Yellow Sky
+Broken Arrow
+The Tin Star|tin star
+Warlock
+Ride Lonesome
+The Tall T|tall t
+Seven Men from Now
+Comanche Station
+Forty Guns
+Rancho Notorious
+Man of the West
+The Hanging Tree|hanging tree
+Two Rode Together
+Cheyenne Autumn
+Sergeant Rutledge
+The Horse Soldiers|horse soldiers
+Bad Girls
+Posse
+Geronimo: An American Legend|geronimo
+The Missing|missing
+The Assassination of Jesse James by the Coward Robert Ford
+Seraphim Falls
+There Will Be Blood
+Meek's Cutoff|meeks cutoff
+The Homesman|homesman
+The Salvation|salvation
+Wind River
+The Rider|rider
+Cry Macho
+Prey
+Dead for a Dollar
+Killers of the Flower Moon
+The Dead Don't Hurt|the dead dont hurt
+The Ridiculous 6|ridiculous 6
+Spirit: Stallion of the Cimarron|spirit
+The Electric Horseman|electric horseman
+Urban Cowboy
+Junior Bonner
+The Misfits|misfits
+Bad Day at Black Rock
+Lonely Are the Brave
+Dead Man
+The Good, the Bad, the Weird|the good the bad the weird
+Sukiyaki Western Django
+El Topo
+Ravenous
+The Keeping Room|keeping room
+Jane Got a Gun
+In a Valley of Violence
+Forsaken
+Diablo
+The Kid|kid
+Never Grow Old
+The Ballad of Lefty Brown|ballad of lefty brown
+Damsel
+First Cow
+Let Him Go
+Concrete Cowboy
+Butcher's Crossing|butchers crossing
+Surrounded
+The Thicket|thicket
+Americana
+Rust
+Cheyenne
+The High Chaparral|high chaparral
+Wanted: Dead or Alive|wanted dead or alive
+The Cisco Kid|cisco kid
+Hopalong Cassidy
+The Roy Rogers Show|roy rogers show
+The Gene Autry Show
+Zorro
+Davy Crockett|davy crockett, king of the wild frontier
+Daniel Boone
+F Troop
+Laredo
+Lancer
+The Guns of Will Sonnett|guns of will sonnett
+Branded
+Death Valley Days
+Tales of Wells Fargo
+The Life and Legend of Wyatt Earp|life and legend of wyatt earp
+Bat Masterson
+Sugarfoot
+Bronco
+Lawman
+Laramie
+The Rebel|rebel
+Johnny Ringo
+Trackdown
+Tombstone Territory
+The Deputy|deputy
+Wichita Town
+Kung Fu
+Alias Smith and Jones
+Centennial
+The Young Riders|young riders
+Paradise|guns of paradise
+The Adventures of Brisco County, Jr.|brisco county jr
+The Son|son
+Outer Range
+The English|english
+Wynonna Earp
+Firefly
+Lawmen: Bass Reeves|bass reeves
+American Primeval
+Territory
+Landman
+Ransom Canyon
+Dark Winds
+Walker: Independence
+Billy the Kid
+The Abandons|abandons
+Return to Lonesome Dove
+Streets of Laredo
+Dead Man's Walk|dead mans walk
+Comanche Moon
+Broken Trail
+Into the West
+Hatfields & McCoys|hatfields and mccoys
+Texas Rising
+Klondike
+The Sacketts|sacketts
+Conagher
+Crossfire Trail
+Monte Walsh
+Last Stand at Saber River
+Purgatory
+The Jack Bull|jack bull
+Riders of the Purple Sage
+Quigley Down Under
+The Man from Snowy River|man from snowy river
+Ned Kelly
+Sweet Country
+Mystery Road
+Lemonade Joe
+Winnetou|the treasure of silver lake
+Sholay
+The Wind|wind
+Buck and the Preacher
+Lightning Jack
+Wagons East
+Almost Heroes
+Rustlers' Rhapsody|rustlers rhapsody
+Lust in the Dust
+The Villain|villain
+Hot Lead and Cold Feet
+The Apple Dumpling Gang|apple dumpling gang
+The Shakiest Gun in the West|shakiest gun in the west
+The Paleface|paleface
+Son of Paleface
+Along Came Jones
+Go West
+Way Out West
+The Frisco Kid|frisco kid
+The Cheyenne Social Club|cheyenne social club
+Support Your Local Gunfighter
+The War Wagon|war wagon
+The Train Robbers|train robbers
+Cahill U.S. Marshal|cahill us marshal
+The Undefeated|undefeated
+Bandolero!|bandolero
+Shenandoah
+The Rare Breed|rare breed
+The Way West
+Will Penny
+Valdez Is Coming
+Ulzana's Raid|ulzanas raid
+Chato's Land|chatos land
+The Culpepper Cattle Co.|culpepper cattle company
+Bad Company
+The Great Northfield Minnesota Raid
+The Long Riders|long riders
+Tom Horn
+The Mountain Men|mountain men
+Barbarosa
+The Grey Fox|grey fox
+The Three Burials of Melquiades Estrada|three burials of melquiades estrada
+Lone Star
+The Hi-Lo Country|hi-lo country
+All the Pretty Horses
+An Unfinished Life
+Down in the Valley
+The Cowboy Way|cowboy way
+8 Seconds
+Pure Country
+My Heroes Have Always Been Cowboys
+Flicka
 """, ['Name a Western (movie or TV show)'], POP)
 simple('soapbrand', """
 Dove
