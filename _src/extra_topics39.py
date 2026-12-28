@@ -88,7 +88,7 @@ Archimedes
 Shenzi, Banzai and Ed (the hyenas)|hyenas|shenzi|banzai|the hyenas
 Flotsam and Jetsam|flotsam|jetsam
 Percy
-Grandmother Willow
+Grandmother Willow|pocahontas's grandmother willow
 Hugo, Victor and Laverne (the gargoyles)|gargoyles|hugo|laverne|the gargoyles
 Djali
 Khan (Mulan's horse)|khan
@@ -127,6 +127,203 @@ Figaro
 Cleo
 Diablo (Maleficent's raven)|diablo
 Angus
+Mrs. Potato Head
+Bo Peep
+Bloat
+Jack-Jack|jack jack
+Dash
+Violet
+Pacha
+Little Brother
+Lady Kluck
+Dodger
+Tito
+Einstein
+Rita
+Francis
+Georgette
+Jock
+Trusty
+Orville
+Wilbur
+Evinrude
+Jake
+Dinky and Boomer|dinky|boomer
+Big Mama
+Dawson|dr. dawson
+Toby|toby the dog
+Gurgi
+Roquefort
+Scat Cat
+Abigail and Amelia Gabble|the gabble sisters
+Uncle Waldo
+Morph
+B.E.N.|ben
+Doctor Doppler|dr. doppler|doppler
+Mole|molière
+Vinny|vinny santorini
+Audrey
+Dr. Sweet|sweet
+Cookie
+Koda
+Rutt and Tuke|rutt|tuke
+Lucky Jack|jack the rabbit
+Buck
+Fish Out of Water
+Runt of the Litter|runt
+Abby Mallard|abby
+Mittens
+Carl|carl the robot
+Fred
+Wasabi
+Honey Lemon
+Go Go Tomago|gogo|go go
+Sergeant Calhoun|calhoun
+Chief Bogo
+Yax
+Tong
+Boun
+Noi|little noi
+Antonio
+Splat
+Legend
+Valentino|valentino the goat
+Star|the star
+Giulia
+Miriam
+Priya
+Sox
+Mo Morrison
+Clod
+Glordon
+Barley|barley lightfoot
+The Manticore|manticore|corey
+Guinevere
+22
+Moonwind
+Mr. Mittens
+Duke Caboom
+Giggle McDimples|giggle
+Wheezy
+Lenny
+RC
+Aliens|little green men|the aliens|squeeze toy aliens
+Mr. Pricklepants|pricklepants
+Trixie
+Buttercup
+Dolly
+Peas-in-a-Pod|peas in a pod
+Chuckles
+Ken
+Barbie
+Doc Hudson
+Ramone
+Flo
+Sheriff
+Lizzie
+Red
+Mack
+Finn McMissile
+Holley Shiftwell
+Cruz Ramirez|cruz
+Smokey
+Slim
+Dim
+Rosie
+Manny
+Gypsy
+Tuck and Roll|tuck|roll
+P.T. Flea|pt flea
+Dot
+Squishy
+Don Carlton|don
+Terri and Terry|terry and terri
+Art
+Roz
+Celia
+George Sanderson|george
+Fungus
+Needleman and Smitty|needleman|smitty
+Anger
+Fear
+Disgust
+Embarrassment
+Ennui
+Envy
+Spot
+Butch
+Merida's brothers|the triplets|harris hubert and hamish
+The Fairy Godmother|fairy godmother
+Major|major the horse
+Friend Owl|owl
+Michael Darling|michael
+John Darling|john
+White Rabbit|the white rabbit
+Cheshire Cat|the cheshire cat
+Mad Hatter|the mad hatter
+March Hare
+Dormouse
+Tweedledee and Tweedledum|tweedle dee and tweedle dum
+Caterpillar|the caterpillar
+Dodo
+Rabbit
+Kanga
+Roo
+Gopher
+Perdita
+Sergeant Tibbs|tibbs
+The Colonel|colonel
+Captain|captain the horse
+Patch
+Lucky
+Rolly
+Marie
+Berlioz
+Toulouse
+Frou-Frou
+Napoleon and Lafayette|napoleon|lafayette
+Hen Wen
+Olivia Flaversham
+Winston
+Grimsby
+Chef Louis|louis the chef
+Carlotta
+Harold the Seahorse
+Philippe|phillipe
+Fifi|babette|feather duster
+The Wardrobe|wardrobe|madame de la grande bouche
+Sultan|footstool
+Nakoma
+Thomas
+Wiggins
+Clopin
+Hermes
+The Muses|muses
+Grandmother Fa|grandma fa
+The Ancestors|first ancestor
+Professor Porter|archimedes q. porter
+Bucky the Squirrel|bucky
+Chicha
+Lawrence
+Charlotte La Bouff|lottie|charlotte
+Big Daddy La Bouff
+Eudora
+Juju
+The Snuggly Duckling Thugs|hook hand|hookhand
+Big Nose
+Vladimir
+Shorty
+Marshmallow
+The Trolls|trolls|grand pabbie|pabbie|bulda
+Gale
+Honeymaren
+Ryder
+Mattias|lieutenant mattias
+Mini Maui
+Moni
+Loto
+Kele
+Simea
 """, """
 Donkey
 Puss in Boots

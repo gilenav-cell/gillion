@@ -1695,7 +1695,7 @@ Yzma
 Shere Khan
 Lady Tremaine|wicked stepmother|stepmother|evil stepmother
 Queen of Hearts
-Frollo|judge frollo
+Frollo|judge frollo|judge claude frollo|claude frollo
 Shan Yu
 Governor Ratcliffe|ratcliffe
 Clayton
@@ -1713,7 +1713,7 @@ Iago
 Kronk
 LeFou
 Pain and Panic
-The stepsisters (Anastasia and Drizella)|stepsisters|anastasia|drizella|ugly stepsisters
+The stepsisters (Anastasia and Drizella)|stepsisters|anastasia|drizella|ugly stepsisters|anastasia and drizella|evil stepsisters
 Lucifer
 Sheriff of Nottingham
 Captain Barbossa|barbossa
@@ -1755,7 +1755,7 @@ The Ringmaster|ringmaster
 Percival McLeach|mcleach
 Amos Slade
 Fidget
-Sykes
+Sykes|bill sykes
 Monsieur D'Arque|d'arque
 Zira
 Sabor
@@ -1764,8 +1764,7 @@ Helga Sinclair
 Long John Silver|john silver
 Scroop
 Alameda Slim
-Bowler Hat Guy|goob
-DOR-15
+Bowler Hat Guy|goob|dor-15
 Dr. Calico
 The Stabbington Brothers|stabbington brothers
 Yokai|professor callaghan|callaghan
@@ -1774,7 +1773,7 @@ Namaari
 The Druun|druun
 Nalo
 Gabby Gabby
-Miles Axlerod|axlerod
+Miles Axlerod|axlerod|sir miles axlerod
 Professor Z
 Mor'du|mordu
 Johnny Worthington
@@ -1785,6 +1784,55 @@ Bomb Voyage
 The Underminer|underminer
 Ercole Visconti|ercole
 Judge Doom
+Aunt Sarah
+Man|the hunter|the hunter in bambi
+Kron
+Morgana
+Sa'luk|saluk
+Abis Mal
+Mozenrath
+Mirage
+Forte|maestro forte
+Mr. Smee|smee
+Horace and Jasper|jasper and horace|jasper|horace
+Diablo|maleficent's raven|diaval
+Benson|bensons
+Al|al mcwhiggin|al of al's toy barn
+Scud
+Thumper
+Molt
+Alpha
+The Barracuda|barracuda
+The Anglerfish|anglerfish
+Terry|terry soul
+Razoul
+Hayabusa
+The Bear
+Nessus
+The Titans|titans
+The Hydra|hydra
+The Fates|fates
+Cerberus
+Cyclops
+The Firebird|firebird
+Pete|peg-leg pete|peg leg pete
+The Headless Horseman|headless horseman
+Brom Bones
+Mr. Winkie|winkie
+The Weasels|weasels
+Willie the Giant|willie
+The Big Bad Wolf|big bad wolf
+Foxy Loxy
+The Walrus|walrus and the carpenter
+King Runeard|runeard
+Ratigan's cat|felicia
+Sykes's dogs|roscoe and desoto|roscoe|desoto
+Cy-Bug|cy-bugs|cybugs
+Arthur|arthur the virus
+Double Dan
+Mr. Yama|yama
+Duke Weaselton|weaselton
+Doug|doug ramses
 """, ['Name a Disney or Pixar villain'], POP)
 simple('videogame', """
 Mario|super mario|super mario bros

@@ -60,6 +60,90 @@ Lock-Up|lock up
 Mr. Bloom
 Nocturna
 The Mutant Leader|mutant leader
+Calculator
+David Cain
+Dr. Hurt|simon hurt
+The Batman Who Laughs|batman who laughs
+Punchline
+Cluemaster
+Catman|cat-man
+Copperhead
+Electrocutioner
+Roxy Rocket
+The Sewer King|sewer king
+Red Claw
+Carl Grissom|grissom
+Bob the Goon|bob
+Fish Mooney
+Jerome Valeska|jerome
+Jeremiah Valeska
+Theo Galavan
+Butch Gilzean|butch
+Dr. Death
+The Monk|mad monk
+Doctor Phosphorus|dr. phosphorus
+Blockbuster
+Black Spider
+Deacon Blackfire
+The Reaper|reaper
+Cornelius Stirk
+Amygdala
+The Great White Shark|great white shark|warren white
+Jane Doe
+Humpty Dumpty
+Prometheus
+Onomatopoeia
+Flamingo
+The Dollmaker|dollmaker
+Joker's Daughter|duela dent
+Mr. Toad
+White Rabbit
+The Wrath|wrath
+Tally Man
+Film Freak
+Magpie
+The Spook|spook
+Signalman
+Zebra-Man|zebra man
+Eraser|the eraser
+Ten-Eyed Man
+King Snake
+Ubu
+The League of Assassins|league of assassins|league of shadows
+Henri Ducard|ducard
+The Sensei|sensei
+Arkham Knight|the arkham knight
+Clayface II|matt hagen
+The Terrible Trio|terrible trio
+Blight|derek powers
+Inque
+Shriek
+Spellbinder
+Curaré|curare
+The Royal Flush Gang|royal flush gang
+Mad Stan
+Louie the Lilac|louie the lilac
+Shame
+The Archer|archer
+False Face
+Minstrel|the minstrel
+Siren|the siren|lorelei circe
+Marsha, Queen of Diamonds|marsha queen of diamonds
+Black Widow|black widow batman 66
+Ma Parker
+Chandell
+Colonel Gumm|colonel gumm
+Lord Ffogg|lord ffogg
+Nora Clavicle
+Dr. Cassandra|cassandra spellcraft
+Olga, Queen of the Cossacks|olga
+Zelda the Great|zelda
+The Puzzler|puzzler
+Sandman|the sandman batman 66
+Minerva
+Lola Lasagne
+The Gentleman Ghost|gentleman ghost
+Music Meister|the music meister
 """, ['Name a Batman villain'], POP)
 simple('pastry', """
 Glazed doughnut|glazed|glazed donut
