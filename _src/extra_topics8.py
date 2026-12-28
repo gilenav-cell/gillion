@@ -2318,6 +2318,279 @@ Fire Island
 The Hating Game|hating game
 Holidate
 Love Hard
+Bridget Jones: The Edge of Reason|edge of reason
+Bridget Jones's Baby|bridget jones baby
+Bridget Jones: Mad About the Boy|mad about the boy
+Blended
+The Back-up Plan|the backup plan
+Second Act
+This Means War
+Home Again
+Practical Magic
+Killers
+One for the Money
+My Big Fat Greek Wedding 2
+Someone Great
+Love, Rosie|love rosie
+Rye Lane
+Bridesmaids
+The 40-Year-Old Virgin|40 year old virgin|the 40 year old virgin
+Fool's Gold|fools gold
+Ghosts of Girlfriends Past
+Meet the Parents
+Shallow Hal
+Did You Hear About the Morgans?|did you hear about the morgans
+Nine Months
+Mickey Blue Eyes
+The Rewrite|rewrite
+America's Sweethearts|americas sweethearts
+Must Love Dogs
+Because I Said So
+Working Girl
+Splash
+Roxanne
+Mannequin
+Boomerang
+The Best Man Holiday
+Love & Basketball|love and basketball
+Think Like a Man Too
+About Last Night
+Just Wright
+The Photograph|photograph
+Breakfast at Tiffany's|breakfast at tiffanys
+The Philadelphia Story|philadelphia story
+It Happened One Night
+Bringing Up Baby
+His Girl Friday
+The Shop Around the Corner|shop around the corner
+Some Like It Hot
+The Apartment|apartment
+Pillow Talk
+Manhattan
+Harold and Maude
+Arthur
+Tootsie
+Big
+Some Kind of Wonderful
+Better Off Dead
+The Sure Thing|sure thing
+Singles
+Reality Bites
+Before Sunrise
+Before Sunset
+Chasing Amy
+The Truth About Cats & Dogs|the truth about cats and dogs
+Only You
+I.Q.|iq
+Benny & Joon|benny and joon
+Frankie and Johnny
+Green Card
+L.A. Story|la story
+Housesitter
+Doc Hollywood
+Mystic Pizza
+Dave
+The American President|american president
+Addicted to Love
+She's the One|shes the one
+Fools Rush In
+'Til There Was You|til there was you
+Sliding Doors
+Shakespeare in Love
+Ever After
+What a Girl Wants
+Raising Helen
+Little Black Book
+Intolerable Cruelty
+Alex & Emma|alex and emma
+View from the Top
+Head over Heels
+Return to Me
+Down to You
+Boys and Girls
+Whatever It Takes
+Get Over It
+Drive Me Crazy
+Simply Irresistible
+Sydney White
+A Lot like Love|a lot like love
+Just My Luck
+Just Friends
+Elizabethtown
+Garden State
+Eternal Sunshine of the Spotless Mind|eternal sunshine
+Punch-Drunk Love|punch drunk love
+Amelie|amélie
+High Fidelity
+(500) Days of Summer|500 days of summer
+Juno
+Scott Pilgrim vs. the World|scott pilgrim
+Nick & Norah's Infinite Playlist|nick and norah's infinite playlist
+Zack and Miri Make a Porno|zack and miri
+Definitely, Maybe|definitely maybe
+The Accidental Husband
+Confessions of a Shopaholic
+New Year's Eve|new years eve
+Mother's Day
+When in Rome
+The Bounty Hunter|bounty hunter
+She's Out of My League|shes out of my league
+Going the Distance
+Love & Other Drugs|love and other drugs
+Something Borrowed
+What's Your Number?|whats your number
+The Five-Year Engagement|five year engagement
+Warm Bodies
+That Awkward Moment
+The Other Woman|other woman
+How to Be Single
+Sleeping with Other People
+Man Up
+Last Christmas
+The Lovebirds|lovebirds
+Yesterday
+Destination Wedding
+I Feel Pretty
+Book Club
+Book Club: The Next Chapter
+Maybe I Do
+Somebody I Used to Know
+At Midnight
+Ghosted
+Love Again
+What's Love Got to Do with It?|whats love got to do with it
+Happiest Season
+Single All the Way
+Crush
+Upgraded
+Players
+Irish Wish
+Mother of the Bride
+A Family Affair|family affair
+Fly Me to the Moon
+Lonely Planet
+My Oxford Year
+Materialists
+The Wedding Banquet|wedding banquet
+You're Cordially Invited|youre cordially invited
+A Nice Indian Boy
+Picture This
+The Life List|life list
+Look Both Ways
+Wedding Season
+The Perfect Find
+Resort to Love
+Love in the Villa
+A Perfect Pairing
+The Royal Treatment
+Falling for Christmas
+A Christmas Prince|christmas prince
+The Princess Switch|princess switch
+The Knight Before Christmas
+Let It Snow
+The Holiday Calendar
+Christmas Inheritance
+Beautiful Disaster
+Find Me Falling
+Hot Frosty
+The Merry Gentlemen
+Our Little Secret
+Meet Me Next Christmas
+Best. Christmas. Ever!|best christmas ever
+Your Christmas or Mine?|your christmas or mine
+Something from Tiffany's|something from tiffanys
+About Fate
+I Want You Back
+The Valet|valet
+Moonshot
+Cha Cha Real Smooth
+Good on Paper
+Desperados
+The Wrong Missy|wrong missy
+Murder Mystery
+Father of the Bride
+Father of the Bride Part II
+The Wedding Ringer
+Under the Tuscan Sun
+Mamma Mia!|mamma mia
+Mamma Mia! Here We Go Again|here we go again
+Shirley Valentine
+Midnight in Paris
+The Perfect Man
+The Perfect Date|perfect date
+Tall Girl
+Sierra Burgess Is a Loser
+The Duff|the DUFF|duff
+The First Time
+Angus, Thongs and Perfect Snogging|angus thongs and perfect snogging
+Wild Child
+What If|the f word
+Life Partners
+Obvious Child
+Enough Said
+Celeste and Jesse Forever|celeste & jesse forever
+Ruby Sparks
+Safety Not Guaranteed
+Seeking a Friend for the End of the World
+Lars and the Real Girl
+Dan in Real Life
+The Family Stone|family stone
+In Her Shoes
+Prime
+Trust the Man
+Catch and Release
+The Switch|switch
+Morning Glory
+How Do You Know
+Spanglish
+Something to Talk About
+It Could Happen to You
+Speechless
+Forget Paris
+Bye Bye Love
+Miami Rhapsody
+Sleep with Me
+The Cutting Edge|cutting edge
+Prelude to a Kiss
+Crossing Delancey
+Baby Boom
+Broadcast News
+Murphy's Romance|murphys romance
+Romantic Comedy
+Starting Over
+The Goodbye Girl|goodbye girl
+Barefoot in the Park
+Cactus Flower
+What's Up, Doc?|whats up doc
+A Touch of Class|touch of class
+Play It Again, Sam|play it again sam
+The Owl and the Pussycat|owl and the pussycat
+Desk Set
+Adam's Rib|adams rib
+Woman of the Year
+The Lady Eve|lady eve
+Ball of Fire
+The Awful Truth|awful truth
+My Man Godfrey
+Trouble in Paradise
+Ninotchka
+The More the Merrier
+I Was a Male War Bride
+Father Goose
+That Touch of Mink
+Lover Come Back
+Send Me No Flowers
+How to Marry a Millionaire
+Gentlemen Prefer Blondes
+The Seven Year Itch|seven year itch
+Funny Face
+Love in the Afternoon
+Indiscreet
+Houseboat
+Operation Petticoat
+Charade
+How to Steal a Million
+Two for the Road
 """, ['Name a romantic comedy'], TV_)
 
 # ── Brands ──

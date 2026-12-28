@@ -1044,3 +1044,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 166 - deepen_34: eightiesmovie 134->634. cleanday now smart-capitalises promoted titles (small words, roman numerals).
 - NEXT title lists: ninetiesmovie, actionmovie, romcom, hsmovie, superheromovie, sportsmovie, spacemovie, western, animated, xmasmovie, comedy, scarymovie, truestory, franchise, sitcom, tvdrama, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
 - Then people left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian. Then food/brands/things, Closest, d_ Daily lists, Daily days 29-32.
+
+## Build 167 - deepen_35/36: ninetiesmovie 129->~935, sitcom 183->~660.
+- NEXT title lists: tvdrama, actionmovie, romcom, hsmovie, superheromovie, sportsmovie, spacemovie, western, animated, xmasmovie, comedy, scarymovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
+- People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.

@@ -112,6 +112,444 @@ The Hunt for Red October|hunt for red october
 The Fall Guy|fall guy
 Twisters
 The Beekeeper|beekeeper
+Die Hard 2
+Die Hard with a Vengeance|die hard 3
+Live Free or Die Hard|die hard 4
+Lethal Weapon 2
+Lethal Weapon 3
+Lethal Weapon 4
+Terminator 3: Rise of the Machines|terminator 3
+Terminator Salvation
+Terminator Genisys
+Terminator: Dark Fate|dark fate
+Rambo: First Blood Part II|rambo 2
+Rambo III|rambo 3
+Predator 2
+Predators
+Prey
+Eraser
+The Running Man|running man
+Raw Deal
+Red Heat
+Last Action Hero
+The 6th Day|6th day
+Collateral Damage
+Cobra
+The Specialist|specialist
+Assassins
+Daylight
+Over the Top
+The Expendables 2
+The Expendables 3
+Escape Plan
+Bullet to the Head
+Under Siege 2: Dark Territory|under siege 2
+Above the Law
+Hard to Kill
+Out for Justice
+Marked for Death
+On Deadly Ground
+Exit Wounds
+Universal Soldier
+Timecop
+Sudden Death
+Double Impact
+Lionheart
+Maximum Risk
+JCVD|jcvd
+Missing in Action
+The Delta Force|delta force
+Lone Wolf McQuade
+Code of Silence
+Invasion U.S.A.|invasion usa
+Speed 2: Cruise Control|speed 2
+Broken Arrow
+The Killer|killer
+A Better Tomorrow|better tomorrow
+Police Story
+Rumble in the Bronx
+Supercop
+Drunken Master
+Rush Hour
+Rush Hour 2
+Shanghai Noon
+Fist of Fury
+The Way of the Dragon|way of the dragon
+Game of Death
+Ip Man
+Hero
+House of Flying Daggers
+Kung Fu Hustle
+Ong-Bak|ong bak
+The Raid 2
+The Night Comes for Us
+Oldboy
+The Man from Nowhere|man from nowhere
+Train to Busan
+RRR|rrr
+Baahubali
+Bad Boys for Life
+Bad Boys: Ride or Die|ride or die
+Beverly Hills Cop II
+The Last Boy Scout|last boy scout
+Enemy of the State
+Training Day
+The Equalizer 2
+The Equalizer 3
+Deja Vu|déjà vu
+Unstoppable
+The Taking of Pelham 123|taking of pelham 123
+Crimson Tide
+Days of Thunder
+Mission: Impossible 2|mission impossible 2
+Mission: Impossible III|mission impossible 3
+Mission: Impossible – Ghost Protocol|ghost protocol
+Mission: Impossible – Rogue Nation|rogue nation
+Mission: Impossible – Dead Reckoning|dead reckoning
+Mission: Impossible – The Final Reckoning|the final reckoning|final reckoning
+Jack Reacher: Never Go Back
+Oblivion
+Knight and Day
+Collateral
+The Bourne Supremacy|bourne supremacy
+The Bourne Ultimatum|bourne ultimatum
+The Bourne Legacy|bourne legacy
+Quantum of Solace
+Spectre
+No Time to Die
+GoldenEye|goldeneye
+Tomorrow Never Dies
+The World Is Not Enough
+Die Another Day
+Dr. No|dr no
+From Russia with Love
+Thunderball
+You Only Live Twice
+The Spy Who Loved Me|spy who loved me
+Moonraker
+Licence to Kill|license to kill
+Kingsman: The Golden Circle|the golden circle
+The King's Man|kings man
+Lara Croft: Tomb Raider|tomb raider
+Charlie's Angels|charlies angels
+Kill Bill: Volume 1|kill bill vol 1
+Kill Bill: Volume 2|kill bill vol 2
+Once Upon a Time in Mexico
+El Mariachi
+Sin City
+Planet Terror
+Death Proof
+From Dusk till Dawn
+Transporter 2
+Transporter 3
+Crank: High Voltage|crank 2
+The Mechanic|mechanic
+Snatch
+Safe
+Parker
+Homefront
+Wrath of Man
+Operation Fortune
+The Meg|meg
+A Working Man|working man
+Death Race
+2 Fast 2 Furious
+The Fast and the Furious: Tokyo Drift|tokyo drift
+Fast & Furious 6|fast and furious 6
+The Fate of the Furious|fate of the furious|fast 8
+F9|fast 9
+Fast X|fast 10
+Hobbs & Shaw|hobbs and shaw
+xXx|xxx|triple x
+xXx: State of the Union
+The Chronicles of Riddick|chronicles of riddick
+Pitch Black
+Riddick
+A Man Apart|man apart
+The Last Witch Hunter
+Bloodshot
+Skyscraper
+Central Intelligence
+The Rundown|rundown
+Walking Tall
+Faster
+Snitch
+G.I. Joe: The Rise of Cobra|gi joe
+G.I. Joe: Retaliation|gi joe retaliation
+Red Notice
+Jungle Cruise
+Black Adam
+The Scorpion King|scorpion king
+Taken 2
+Taken 3
+Non-Stop|non stop
+The Commuter|commuter
+Unknown
+The Grey|grey
+Cold Pursuit
+Run All Night
+A Walk Among the Tombstones|walk among the tombstones
+The A-Team|a-team|a team
+Darkman
+John Wick: Chapter 2|john wick 2
+John Wick: Chapter 3 – Parabellum|john wick 3|parabellum
+John Wick: Chapter 4|john wick 4
+Ballerina
+Nobody 2
+Extraction 2
+6 Underground|six underground
+The Old Guard|old guard
+Triple Frontier
+Bright
+Carry-On|carry on
+Rebel Ridge
+The Matrix Reloaded|matrix reloaded
+The Matrix Revolutions|matrix revolutions
+The Matrix Resurrections|matrix resurrections
+Chain Reaction
+Street Kings
+47 Ronin
+Constantine
+Mad Max 2|the road warrior|road warrior
+Mad Max Beyond Thunderdome|beyond thunderdome
+Furiosa|furiosa: a mad max saga
+Escape from L.A.|escape from la
+Big Trouble in Little China
+They Live
+Assault on Precinct 13
+Magnum Force
+The Enforcer|enforcer
+Sudden Impact
+The Dead Pool|dead pool
+Death Wish
+The Getaway|getaway
+The Great Escape|great escape
+The Dirty Dozen|dirty dozen
+The Magnificent Seven|magnificent seven
+Where Eagles Dare
+The Guns of Navarone|guns of navarone
+Kelly's Heroes|kellys heroes
+Indiana Jones and the Temple of Doom|temple of doom
+Indiana Jones and the Last Crusade|last crusade
+Indiana Jones and the Kingdom of the Crystal Skull|kingdom of the crystal skull
+Indiana Jones and the Dial of Destiny|dial of destiny
+Romancing the Stone
+The Mummy Returns|mummy returns
+National Treasure
+National Treasure: Book of Secrets|national treasure 2
+Uncharted
+Sahara
+Pirates of the Caribbean: The Curse of the Black Pearl
+The Mask of Zorro|mask of zorro
+The Legend of Zorro
+Robin Hood: Prince of Thieves|prince of thieves
+The Three Musketeers|three musketeers
+Gladiator II|gladiator 2
+Troy
+Kingdom of Heaven
+The Last Samurai|last samurai
+The Patriot|patriot
+Apocalypto
+Conan the Barbarian
+Conan the Destroyer
+Highlander
+Red Sonja
+Clash of the Titans
+Wrath of the Titans
+Immortals
+Hercules
+The 13th Warrior|13th warrior
+King Arthur
+Centurion
+Robin Hood
+RoboCop 2|robocop 2
+Judge Dredd
+Dredd
+Starship Troopers
+The Fifth Element|fifth element
+Equilibrium
+Ultraviolet
+Aeon Flux|æon flux
+Underworld
+Resident Evil
+Blade
+Blade II|blade 2
+Blade: Trinity|blade trinity
+Van Helsing
+Hellboy
+The Crow|crow
+Spawn
+Mortal Kombat
+Street Fighter
+Double Dragon
+Executive Decision
+Passenger 57
+Money Train
+U.S. Marshals|us marshals
+Patriot Games
+Clear and Present Danger
+The Sum of All Fears|sum of all fears
+Jack Ryan: Shadow Recruit|shadow recruit
+Behind Enemy Lines
+Tears of the Sun
+13 Hours|13 hours: the secret soldiers of benghazi
+American Sniper
+Act of Valor
+Zero Dark Thirty
+Sicario: Day of the Soldado|sicario 2
+London Has Fallen
+Angel Has Fallen
+Plane
+Den of Thieves
+Den of Thieves 2: Pantera|den of thieves 2
+Law Abiding Citizen
+Gamer
+Geostorm
+Hunter Killer
+Kandahar
+The Town|town
+The Kingdom|kingdom
+Miami Vice
+S.W.A.T.|swat
+The Negotiator|negotiator
+Swordfish
+The Jackal|jackal
+The Peacemaker|peacemaker
+The Long Kiss Goodnight|long kiss goodnight
+Bad Company
+The Replacement Killers|replacement killers
+The Corruptor|corruptor
+Romeo Must Die
+Kiss of the Dragon
+The One|one
+Cradle 2 the Grave|cradle to the grave
+Unleashed|danny the dog
+War
+The Forbidden Kingdom|forbidden kingdom
+Showdown in Little Tokyo
+Rapid Fire
+Bulletproof Monk
+The Big Hit|big hit
+Shoot 'Em Up|shoot em up
+Smokin' Aces|smokin aces
+Lucky Number Slevin
+Domino
+The Punisher|punisher
+Punisher: War Zone
+Max Payne
+Hitman
+Hitman: Agent 47
+Colombiana
+Lucy
+Hanna
+Haywire
+Anna
+Nikita
+Leon: The Professional|léon: the professional|the professional
+The Boondock Saints|boondock saints
+Payback
+Get Carter
+Point Blank
+Drive
+The Driver|driver
+Vanishing Point
+Smokey and the Bandit
+Cannonball Run
+Convoy
+Duel
+Need for Speed
+Death Race 2000
+Speed Racer
+Rush
+Ford v Ferrari|ford vs ferrari
+Le Mans
+Gran Turismo
+F1|f1 the movie
+Ambulance
+The Lost City|lost city
+The Hitman's Bodyguard|hitmans bodyguard
+Hitman's Wife's Bodyguard|hitmans wifes bodyguard
+Free Guy
+The Adam Project|adam project
+Red
+Red 2
+The Losers|losers
+Tropic Thunder
+Pineapple Express
+Hot Fuzz
+21 Jump Street
+22 Jump Street
+The Nice Guys|nice guys
+Kiss Kiss Bang Bang
+The Other Guys|other guys
+Cop Out
+Ride Along
+Spy
+The Man from U.n.c.l.e.|man from uncle
+The Accountant 2
+Triple 9|triple nine
+Sabotage
+End of Watch
+16 Blocks
+Hostage
+Looper
+Surrogates
+G.I. Jane|gi jane
+Elysium
+District 9
+Chappie
+Upgrade
+Monkey Man
+Kill
+Polite Society
+Everything Everywhere All at Once
+Shang-Chi and the Legend of the Ten Rings|shang-chi|shang chi
+Snake Eyes
+Mulan
+The Woman King|woman king
+The 355
+Gunpowder Milkshake
+Kate
+Jolt
+The Protégé|the protege|protege
+Ava
+Peppermint
+Proud Mary
+Red Sparrow
+Black Widow
+Land of Bad
+The Covenant|guy ritchie's the covenant
+The Ministry of Ungentlemanly Warfare|ministry of ungentlemanly warfare
+Argylle
+Heart of Stone
+The Union|union
+Back in Action
+Havoc
+Silent Night
+Sisu
+The Contractor|contractor
+Without Remorse|tom clancy's without remorse
+The Tomorrow War|tomorrow war
+Infinite
+Boss Level
+Mortal Engines
+Alita: Battle Angel|alita
+Ghost in the Shell
+Pacific Rim
+Battleship
+Transformers
+Transformers: Revenge of the Fallen|revenge of the fallen
+Transformers: Dark of the Moon|dark of the moon
+Transformers: Age of Extinction|age of extinction
+Bumblebee
+Godzilla vs. Kong|godzilla vs kong
+Kong: Skull Island|skull island
+Jurassic World
+World War Z
+I Am Legend
+Dawn of the Dead
+Army of the Dead
+Alien vs. Predator|alien vs predator|avp
 """, """
 Titanic
 The Notebook|notebook

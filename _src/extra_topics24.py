@@ -1428,6 +1428,570 @@ Sleepy Hollow
 Poldark
 Victoria
 Zero Day
+Gunsmoke
+Bonanza
+Perry Mason
+The Twilight Zone|twilight zone
+Dragnet
+The Fugitive|fugitive
+Mission: Impossible|mission impossible
+Ironside
+Mannix
+Columbo
+Kojak
+The Rockford Files|rockford files
+The Streets of San Francisco|streets of san francisco
+Charlie's Angels|charlies angels
+Starsky & Hutch|starsky and hutch
+CHiPs|chips
+Emergency!|emergency
+Marcus Welby, M.D.|marcus welby
+The Waltons|waltons
+Little House on the Prairie
+Knots Landing
+Falcon Crest
+Cagney & Lacey|cagney and lacey
+Hart to Hart
+Moonlighting
+Remington Steele
+Simon & Simon|simon and simon
+The A-Team|a-team|a team
+Knight Rider
+MacGyver
+Airwolf
+The Equalizer|equalizer
+Murder, She Wrote|murder she wrote
+Matlock
+thirtysomething
+China Beach
+Quantum Leap
+Northern Exposure
+Homicide: Life on the Street|homicide
+Picket Fences
+My So-Called Life|my so called life
+Touched by an Angel
+Dr. Quinn, Medicine Woman|dr quinn medicine woman
+Walker, Texas Ranger|walker texas ranger
+Baywatch
+Xena: Warrior Princess|xena
+Hercules: The Legendary Journeys|hercules
+Angel
+JAG|jag
+Nash Bridges
+Law & Order: Special Victims Unit
+CSI: Crime Scene Investigation
+Roswell
+Without a Trace
+Monk
+Nip/Tuck|nip tuck
+Cold Case
+Medium
+Numb3rs|numbers
+Weeds
+Ugly Betty
+Brothers & Sisters|brothers and sisters
+Damages
+True Blood
+Leverage
+NCIS: Los Angeles|ncis la
+Glee
+Rizzoli & Isles|rizzoli and isles
+Revenge
+Teen Wolf
+The Killing|killing
+Arrow
+Elementary
+Ray Donovan
+Masters of Sex
+Reign
+The Originals|originals
+Agents of S.H.I.E.L.D.|agents of shield
+The Flash|flash
+Gotham
+Jane the Virgin
+Sense8|sense 8
+The Man in the High Castle|man in the high castle
+Jessica Jones
+Supergirl
+Blindspot
+The Magicians|magicians
+Dark
+The Haunting of Hill House|haunting of hill house
+Bodyguard
+S.W.A.T.|swat
+SEAL Team|seal team
+A Million Little Things|million little things
+FBI|fbi
+When They See Us
+Unbelievable
+Lovecraft Country
+Normal People
+Ratched
+Midnight Mass
+Lupin
+Shadow and Bone
+Sweet Tooth
+Clickbait
+The Old Man|old man
+Bad Sisters
+Black Bird
+The Dropout|dropout
+Pam & Tommy|pam and tommy
+Winning Time
+Beef
+Fallout
+3 Body Problem|three body problem
+Baby Reindeer
+Ripley
+The Gentlemen|gentlemen
+Mr. & Mrs. Smith|mr and mrs smith
+Presumed Innocent
+The Penguin|penguin
+Adolescence
+Lioness|special ops: lioness
+The Agency|agency
+Dune: Prophecy|dune prophecy
+Disclaimer
+Say Nothing
+The Day of the Jackal|day of the jackal
+Black Doves
+Missing You
+American Primeval
+High Potential
+Tracker
+Elsbeth
+Will Trent
+The Irrational|irrational
+Found
+Fire Country
+So Help Me Todd
+The Cleaning Lady|cleaning lady
+Alert: Missing Persons Unit|alert
+Accused
+La Brea
+Big Sky
+Ncis: Hawaii|ncis hawaii
+NCIS: New Orleans|ncis new orleans
+NCIS: Sydney
+NCIS: Origins|ncis origins
+CSI: Cyber
+CSI: Vegas
+Criminal Minds: Evolution
+Law & Order: Criminal Intent|law and order criminal intent
+Law & Order: Organized Crime|organized crime
+FBI: Most Wanted|fbi most wanted
+FBI: International
+9-1-1: Lone Star|911 lone star
+Doctor Odyssey
+Brilliant Minds
+Chicago Justice
+Bull
+Scorpion
+Limitless
+Lethal Weapon
+Rosewood
+Code Black
+Zoo
+Under the Dome
+Extant
+Intelligence
+Hostages
+Unforgettable
+A Gifted Man|gifted man
+The Good Fight|good fight
+Evil
+All Rise
+Clarice
+The Unit|unit
+Jericho
+Ghost Whisperer
+Moonlight
+Close to Home
+Joan of Arcadia
+Judging Amy
+The District|district
+The Guardian|guardian
+Family Law
+Early Edition
+Promised Land
+Diagnosis: Murder|diagnosis murder
+Jake and the Fatman
+In the Heat of the Night
+Father Dowling Mysteries|father dowling
+Hunter
+Spenser: For Hire|spenser for hire
+Scarecrow and Mrs. King
+T.J. Hooker|tj hooker
+The Fall Guy|fall guy
+Riptide
+Hardcastle and McCormick
+Crazy Like a Fox
+Trapper John, M.D.|trapper john md
+Quincy, M.E.|quincy
+Barnaby Jones
+Cannon
+McMillan & Wife|mcmillan and wife
+McCloud
+Baretta
+Police Woman
+The Mod Squad|mod squad
+Adam-12|adam 12
+The Rookies|rookies
+Vega$|vegas
+Fantasy Island
+The Love Boat|love boat
+Hotel
+Lou Grant
+The Paper Chase|paper chase
+Family
+Eight Is Enough
+The White Shadow|white shadow
+Fame
+Highway to Heaven
+Our House
+Life Goes On
+I'll Fly Away|ill fly away
+Sisters
+Homefront
+Christy
+Road to Avonlea|avonlea
+The Young Riders|young riders
+Lonesome Dove
+Rawhide
+Wagon Train
+The Virginian|virginian
+The Big Valley|big valley
+The High Chaparral
+Have Gun – Will Travel|have gun will travel
+The Rifleman|rifleman
+Maverick
+Cheyenne
+Wanted: Dead or Alive|wanted dead or alive
+The Wild Wild West|wild wild west
+Kung Fu
+Daniel Boone
+The Lone Ranger|lone ranger
+Zorro
+Combat!|combat
+The Untouchables|untouchables
+Naked City
+Route 66
+77 Sunset Strip
+Peter Gunn
+The Defenders|defenders
+Ben Casey
+Dr. Kildare|dr kildare
+The Outer Limits|outer limits
+Alfred Hitchcock Presents
+Night Gallery
+The Avengers|avengers
+The Prisoner|prisoner
+The Saint|saint
+Lost in Space
+Voyage to the Bottom of the Sea
+Land of the Giants
+The Time Tunnel|time tunnel
+The Invaders|invaders
+The Six Million Dollar Man|six million dollar man
+The Bionic Woman|bionic woman
+Wonder Woman
+The Incredible Hulk|incredible hulk
+Buck Rogers in the 25th Century|buck rogers
+V
+Alien Nation
+Star Trek: Deep Space Nine|deep space nine|ds9
+Star Trek: Voyager|voyager
+Star Trek: Enterprise|enterprise
+Star Trek: Discovery|discovery
+Star Trek: Picard|picard
+Star Trek: Strange New Worlds|strange new worlds
+Babylon 5
+Stargate SG-1|stargate sg1
+Stargate Atlantis
+Farscape
+Firefly
+Earth 2
+seaQuest DSV|seaquest
+Sliders
+The Pretender|pretender
+Profiler
+Millennium
+La Femme Nikita
+Highlander: The Series|highlander
+Renegade
+Silk Stalkings
+Pacific Blue
+Viper
+Nightman
+Kindred: The Embraced
+Dark Angel
+Tru Calling
+Wonderfalls
+Dead Like Me
+Carnivale|carnivàle
+Eli Stone
+Pushing Daisies
+Chuck
+Life
+Journeyman
+Kyle XY|kyle xy
+The 4400|4400
+Invasion
+Surface
+Threshold
+FlashForward|flashforward
+The Event|event
+Terra Nova
+Revolution
+Falling Skies
+Defiance
+Continuum
+Lost Girl
+Being Human
+Warehouse 13
+Eureka
+Sanctuary
+Haven
+Alphas
+Helix
+Dark Matter
+Killjoys
+12 Monkeys
+Colony
+Timeless
+Travelers
+Altered Carbon
+The Oa|oa
+1899
+See
+Pachinko
+Tehran
+Servant
+Defending Jacob
+Truth Be Told
+Home Before Dark
+The Mosquito Coast|mosquito coast
+Lessons in Chemistry
+Masters of the Air
+Manhunt
+Franklin
+The New Look|new look
+Sugar
+Constellation
+Hijack
+Shining Girls
+Five Days at Memorial
+The Essex Serpent
+Suspicion
+WeCrashed|wecrashed
+The Shrink Next Door|shrink next door
+The Terminal List|terminal list
+Bosch: Legacy
+Goliath
+Hunters
+The Wheel of Time|wheel of time
+The Lord of the Rings: The Rings of Power|rings of power
+Carnival Row
+Hanna
+Homecoming
+Tales from the Loop
+Them
+The Underground Railroad|underground railroad
+Daisy Jones & the Six|daisy jones and the six
+Dead Ringers
+Swarm
+Citadel
+Expats
+Cross
+Maxton Hall
+The Summer I Turned Pretty|summer i turned pretty
+My Lady Jane
+We Were Liars
+The Wilds|wilds
+Panic
+Cruel Summer
+Good Trouble
+The Fosters|fosters
+Switched at Birth
+Greek
+The Secret Life of the American Teenager|secret life of the american teenager
+Make It or Break It
+The Lying Game
+Twisted
+Ravenswood
+Shadowhunters
+Siren
+The Bold Type|bold type
+Famous in Love
+Dead of Summer
+Stitchers
+Beyond
+Motherland: Fort Salem
+Hart of Dixie
+Privileged
+Life Unexpected
+The Secret Circle|secret circle
+Ringer
+Emily Owens, M.D.|emily owens md
+Beauty & the Beast|beauty and the beast
+The Carrie Diaries|carrie diaries
+Star-Crossed|star crossed
+The Tomorrow People|tomorrow people
+iZombie|izombie
+The Messengers
+Legends of Tomorrow|dc's legends of tomorrow
+Containment
+Frequency
+No Tomorrow
+Valor
+Black Lightning
+Life Sentence
+Legacies
+In the Dark
+Roswell, New Mexico|roswell new mexico
+Batwoman
+Nancy Drew
+Katy Keene
+Stargirl
+Superman & Lois|superman and lois
+Walker
+Walker: Independence
+The Winchesters|winchesters
+Gotham Knights
+Naomi
+Tom Swift
+Jack & Bobby|jack and bobby
+Summerland
+The Mountain|mountain
+Popular
+Young Americans
+Glory Days
+Hyperion Bay
+Freaks and Geeks
+Skins
+Degrassi|degrassi: the next generation|degrassi junior high
+Murdoch Mysteries
+Flashpoint
+Rookie Blue
+Saving Hope
+Republic of Doyle
+Due South
+Da Vinci's Inquest|da vincis inquest
+Cardinal
+Frontier
+Anne with an E|anne with an e
+North of 60
+Street Legal
+The Beachcombers|beachcombers
+Happy Valley
+The Fall
+Top Boy
+Gangs of London
+The Night Manager|night manager
+Vigil
+Wolf Hall
+Doc Martin
+Vera
+Midsomer Murders
+Inspector Morse|morse
+Endeavour
+Lewis
+Grantchester
+Father Brown
+Death in Paradise
+Shetland
+Unforgotten
+Marcella
+Prime Suspect
+Cracker
+Spooks|mi-5|mi5
+Hustle
+Life on Mars
+Ashes to Ashes
+Misfits
+Torchwood
+Merlin
+Robin Hood
+Primeval
+The Musketeers|musketeers
+Ripper Street
+Mr Selfridge|mr. selfridge
+Upstairs, Downstairs|upstairs downstairs
+Brideshead Revisited
+I, Claudius|i claudius
+The Jewel in the Crown|jewel in the crown
+Pride and Prejudice
+Bleak House
+Cranford
+North & South|north and south
+War & Peace|war and peace
+Les Miserables|les misérables
+The Durrells|durrells
+All Creatures Great and Small
+Heartbeat
+Casualty
+Holby City
+The Bill|bill
+EastEnders|eastenders
+Coronation Street|corrie
+Emmerdale
+Hollyoaks
+Neighbours
+Home and Away
+General Hospital
+Days of Our Lives
+The Young and the Restless|young and the restless
+The Bold and the Beautiful|bold and the beautiful
+All My Children
+One Life to Live
+As the World Turns
+Guiding Light
+Another World
+Santa Barbara
+Passions
+Port Charles
+Sunset Beach
+Dark Shadows
+Peyton Place
+Borgen
+The Bridge|bridge|bron/broen
+Forbrydelsen
+Babylon Berlin
+Deutschland 83
+Gomorrah
+Call My Agent!|call my agent
+Elite|élite
+Cable Girls
+Velvet
+The Rain|rain
+Ragnarok
+Trapped
+Fauda
+Shtisel
+Prisoners of War|hatufim
+Crash Landing on You
+Kingdom
+All of Us Are Dead
+The Glory|glory
+Extraordinary Attorney Woo
+Itaewon Class
+Descendants of the Sun
+Goblin|guardian: the lonely and great god
+Vincenzo
+Hellbound
+Moving
+Alice in Borderland
+Sacred Games
+Delhi Crime
+Mirzapur
+The Family Man|family man
+La Reina del Sur
+El Chapo
+Griselda
+Who Killed Sara?|who killed sara
+Dark Desire
+Control Z
+Rebelde
 """, ['Name a TV drama (not a sitcom or a reality show)'], POP)
 simple('ship', """
 Titanic|rms titanic
