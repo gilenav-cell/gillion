@@ -969,3 +969,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 140 - Daily Rare day 10 (5 Jan)
 - d_2010ssongs 276, d_newsitcoms 194, d_beachpack 154, d_actresses 263, d_asia 179. Used now also: 2010s songs, sitcoms 2000+, beach packing, actresses, Asian animals.
 - 110 questions left (days 11-32). Bank already has: soccer player, golfer, boxer/MMA, clothing brand, bird, vegetable, hobby, dessert, cocktail, Mexican food.
+
+## Build 141 - Daily Rare day 11 (6 Jan)
+- d_anames 200, d_actors 350, d_70ssongs 308, d_newdramas 271, d_kitchen 205. Used now also: A names, actors (men), 1970s songs, TV dramas 2000+, kitchen.
+- Letter-name lists: aliases must also start with the letter (removed tony/drew). 105 questions left (days 12-32).
