@@ -1198,3 +1198,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - PLAN (context is finite): a few more people/fiction batches (kingqueen, royal, founders, bibleperson, outlaw, horror, dc, marvel, marvelvillain, villain, superpower), italian/appetizer, then deepen the d_ Daily lists (days 3-28), write Daily days 29-32 Rare, then ONE final report listing honestly which lists were not deepened (soft 'things you see' lists, closed sets, remaining character lists, Closest lists).
 
 ## Build 215 - norse is a one-line simple('norse', "..\n..") list in build_data.py; droplines/mergedups cannot see that form (deepen2 can). Removed by hand the giants/creatures added in 214 (norse now 73). Check with grep when droplines prints nothing for a list.
+
+## Build 216 - deepen_87: kingqueen 108->~290, bibleperson 128->332, founders 94->~228.
+- NEXT per PLAN: royal, outlaw, horror, dc, marvel, marvelvillain, villain, superpower; italian/appetizer; d_ Daily lists; Daily days 29-32 Rare; final report.

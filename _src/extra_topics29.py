@@ -34,14 +34,14 @@ Climbing walls|wall crawling|wall climbing|sticking to walls
 Night vision|seeing in the dark
 Super senses|spider sense|heightened senses|spidey sense
 Magic|spells|sorcery
-Water powers|water|hydrokinesis|controlling water|waterbending
-Earth powers|earth|controlling earth|earthbending|geokinesis
-Wind powers|wind|air|controlling air|airbending|aerokinesis
+Water powers|water|hydrokinesis|controlling water|waterbending|water control|water manipulation|water bending
+Earth powers|earth|controlling earth|earthbending|geokinesis|earth control
+Wind powers|wind|air|controlling air|airbending|aerokinesis|air control|wind control|controlling wind
 Controlling metal|magnetism|metal|magnetic powers
 Duplication|cloning yourself|cloning|multiplying|clones
 Super jumping|super jump|jumping|leaping
 Super agility and reflexes|agility|reflexes|super reflexes|super agility
-Never aging|not aging|eternal youth|staying young
+Never aging|not aging|eternal youth|staying young|age manipulation|agelessness
 Wings
 Talking to the dead|seeing ghosts|talking to ghosts
 Lie detection|knowing when people lie|truth powers|lasso of truth
@@ -56,24 +56,24 @@ Creating anything|creation|making things appear
 Surviving in space|breathing in space|space travel
 Camouflage|blending in
 Echolocation|sonar|radar sense
-Steel skin|turning into metal|metal skin
-Levitation
+Steel skin|turning into metal|metal skin|turning to metal|organic steel
+Levitation|hovering|levitating
 Lava powers|lava|magma
-Sand powers|sand
+Sand powers|sand|sand control|turning into sand
 Acid powers|acid spit
 Vampire powers|vampirism
 Werewolf powers|turning into a werewolf
 Disintegration|disintegrating things
-Transmutation|alchemy
+Transmutation|alchemy|matter manipulation|changing matter
 Claws|retractable claws
 Sonic scream|super scream|scream
 Energy blasts|energy beams|blasts|energy
 Super breath|ice breath|freeze breath
-Controlling plants|plant powers|plants|chlorokinesis
-Turning into animals|animal morphing|animorph
+Controlling plants|plant powers|plants|chlorokinesis|plant control
+Turning into animals|animal morphing|animorph|turning into an animal|animal shapeshifting|animal transformation
 Good luck|luck|probability manipulation
 Controlling technology|technopathy|talking to machines|technology
-The Force|force powers|jedi powers
+The Force|force powers|jedi powers|force push
 Absorbing powers|power absorption|stealing powers|copying powers|mimicry|power mimicry
 Body swapping|possession|body switching
 Never getting tired|super stamina|endurance|not needing sleep|no sleep
@@ -87,13 +87,13 @@ Reality warping|changing reality|reality
 Opening portals|portals|portal creation
 Illusions|creating illusions|illusion
 Controlling emotions|empathy|feeling emotions|emotion control
-Granting wishes|wishes
+Granting wishes|wishes|wish granting
 Astral projection
 Dream walking|entering dreams|dreams
 Poison touch|poison|toxic touch|acid
-Shadow powers|shadows|darkness powers|darkness
-Light powers|light|photokinesis
-Sound powers|sound|sound manipulation
+Shadow powers|shadows|darkness powers|darkness|darkness control|shadow manipulation|umbrakinesis
+Light powers|light|photokinesis|light control|light manipulation
+Sound powers|sound|sound manipulation|sound control|silence
 Turning people to stone|turning to stone|petrification|medusa
 Summoning|conjuring
 Super swimming|swimming
@@ -109,6 +109,38 @@ Pocket dimension|bag of holding
 Extra arms|extra limbs
 Tentacles
 Quills and spikes|spikes|quills
+Animal control|controlling animals
+Energy absorption|absorbing energy
+Kinetic energy|kinetic absorption|charging objects
+Vibration|vibrations|shockwaves|earthquakes|seismic powers
+Truth compulsion|making people tell the truth
+Persuasion|compulsion|super persuasion|charm
+Psychometry|reading objects
+Tracking|super tracking
+Super smell|enhanced smell
+Infrared vision|thermal vision|heat sensing
+Microscopic vision
+Bone Claws|bone manipulation
+Sleep inducing|putting people to sleep
+Nuclear Powers|radiation|radioactivity
+Cosmic power|power cosmic|cosmic energy
+Super Speed Reading|speed reading
+Adaptation|reactive adaptation|adapting
+Molecular manipulation|controlling molecules
+Blood control|blood bending|hemokinesis
+Smoke|turning into smoke|smoke form|mist form
+Liquefying|turning into water|liquid form
+Gas form|turning into gas
+Fire breath|breathing fire
+Gliding
+Thunderclap
+Whirlwind|tornado creation|spinning
+Chi|chi manipulation|iron fist
+Symbiote|symbiote powers
+Power ring|green lantern ring|constructs|creating constructs
+Talking to Ants|controlling insects|insect control
+Talking to fish|controlling sea life|talking to sea creatures
+Third Eye
 """, ['Name a superpower'], POP)
 simple('baking', """
 Flour|all purpose flour
@@ -367,11 +399,11 @@ Walter White (Heisenberg)|walter white|heisenberg
 Baby Face Nelson
 Machine Gun Kelly
 Pretty Boy Floyd
-D.B. Cooper|db cooper
+D.B. Cooper|db cooper|d. b. cooper
 Captain Kidd|william kidd
 Long John Silver
 Davy Jones
-Captain Barbossa|barbossa
+Captain Barbossa|barbossa|hector barbossa
 The Dread Pirate Roberts|dread pirate roberts|westley
 Tommy Shelby|thomas shelby
 Henry Hill
@@ -403,7 +435,7 @@ Sam Giancana|giancana
 Paul Castellano|castellano
 Frank Nitti|nitti
 Bugs Moran
-The Kray twins|krays|kray twins
+The Kray twins|krays|kray twins|ronnie and reggie kray|ronnie kray|reggie kray
 Griselda Blanco|griselda
 Gus Fring|gustavo fring
 Stringer Bell
@@ -423,7 +455,7 @@ Ma Barker
 Belle Starr
 Black Bart
 Sam Bass
-The Dalton Gang|daltons|dalton gang
+The Dalton Gang|daltons|dalton gang|bob dalton|emmett dalton
 Cole Younger|younger brothers
 Frank James
 John Wesley Hardin
@@ -436,9 +468,9 @@ Dick Turpin
 Rob Roy
 Stede Bonnet
 Charles Vane
-Sam Bellamy|black sam
+Sam Bellamy|black sam|black sam bellamy|samuel bellamy
 Bartholomew Roberts|black bart roberts
-Redbeard (Barbarossa)|redbeard
+Redbeard (Barbarossa)|redbeard|barbarossa|hayreddin barbarossa
 Grace O'Malley|grace omalley
 Ching Shih|zheng yi sao
 Captain Flint|flint
@@ -447,6 +479,123 @@ Patchy the Pirate|patchy
 Legs Diamond
 Joe Bonanno|bonanno
 Vincent "The Chin" Gigante|vincent gigante|the chin
+Vito Genovese|genovese
+Alvin Karpis
+Johnny Torrio
+Albert Anastasia|anastasia
+Joseph Colombo|joe colombo
+Tommy Lucchese|lucchese
+Carmine Galante
+Joe Valachi|valachi
+Nicky Barnes
+Owney Madden
+Abe Reles
+Louis Lepke|lepke buchalter
+Tony Accardo|accardo
+Tony Spilotro|spilotro
+Frank Rosenthal|lefty rosenthal
+Joe Masseria|masseria
+Salvatore Maranzano|maranzano
+Dean O'Banion|dion o'banion
+Hymie Weiss
+Carlos Marcello|marcello
+Santo Trafficante|trafficante
+Raymond Patriarca
+Angelo Bruno
+Nicky Scarfo|scarfo
+Joey Merlino|skinny joey merlino
+Lefty Ruggiero
+Sonny Black|dominick napolitano
+Jimmy Burke|jimmy the gent
+Tommy DeSimone
+Paul Vario
+Roy DeMeo
+Richard Kuklinski|the iceman
+Frank Sheeran|the irishman
+Russell Bufalino|bufalino
+Joe Gallo|crazy joe gallo
+John Gotti Jr.|junior gotti
+Carmine Persico|persico
+Joe Massino|massino
+Anthony Casso|gaspipe casso
+Bernardo Provenzano|provenzano
+Toto Riina|salvatore riina|riina
+Matteo Messina Denaro|messina denaro
+Tommaso Buscetta|buscetta
+Curly Bill Brocius|curly bill
+Bill Doolin
+Tom Horn
+Cherokee Bill
+Pearl Hart
+Soapy Smith
+Clay Allison
+Dave Rudabaugh|dirty dave rudabaugh
+Tiburcio Vásquez|tiburcio vasquez
+Bill Longley
+Jim Miller|killer miller
+Henry Plummer
+Rube Burrow
+Willie Sutton
+Frank Abagnale|frank abagnale jr.
+Charles Ponzi|ponzi
+Edward Low|ned low
+Henry Every|henry avery|long ben
+Benjamin Hornigold|hornigold
+Edward England
+Thomas Tew
+Israel Hands
+Black Caesar
+François l'Olonnais|l'olonnais
+Olivier Levasseur|la buse
+Will Turner
+Elizabeth Swann
+Captain Feathersword
+Jake
+Smee|mr. smee
+Roronoa Zoro|zoro
+Captain Pugwash
+Guybrush Threepwood
+LeChuck
+Edward Kenway
+Captain Harlock
+The Man with No Name
+Josey Wales
+Django
+Arthur Morgan
+John Marston
+Dutch van der Linde|dutch
+Yosemite Sam
+Liberty Valance
+Angel Eyes
+Tuco
+Tom Hagen
+Luca Brasi
+Clemenza|peter clemenza
+Tessio|sal tessio
+Hyman Roth
+Christopher Moltisanti
+Silvio Dante
+Junior Soprano|uncle junior
+Jimmy Conway
+Paulie Cicero
+Nicky Santoro
+Ace Rothstein|sam rothstein
+Arthur Shelby
+Alfie Solomons
+Tuco Salamanca
+Marlo Stanfield
+Vincent Vega
+Jules Winnfield
+Mr. Blonde
+Johnny Rocco
+Rico Bandello|little caesar
+Tom Powers
+Cody Jarrett
+Neil McCauley
+Carmine Falcone
+Sal Maroni|salvatore maroni
+Big Boy Caprice
+Don Lino
 """, ['Name a famous pirate, outlaw, gangster or mobster (real or fictional)'], MIX)
 simple('announcer', """
 John Madden|madden

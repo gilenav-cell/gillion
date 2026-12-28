@@ -4654,8 +4654,8 @@ Adonis Creed
 Butterbean
 """, ['Name a famous boxer or MMA fighter'], SP)
 simple('royal', """
-Queen Elizabeth II|queen elizabeth|elizabeth
-King Charles III|charles|prince charles|king charles
+Queen Elizabeth II|queen elizabeth|elizabeth|elizabeth ii|the queen
+King Charles III|charles|prince charles|king charles|charles iii
 Princess Diana|diana
 Prince William|william
 Prince Harry|harry
@@ -4692,7 +4692,7 @@ King Edward VI|edward vi
 Lady Jane Grey
 William of Orange|william iii
 King James II|james ii
-King Harold|harold godwinson
+King Harold|harold godwinson|harold ii
 Anne of Cleves
 Catherine Howard|howard
 Catherine Parr
@@ -4714,7 +4714,7 @@ King Edward VII|edward vii
 Prince Albert|albert
 Richard the Lionheart|richard i
 King Arthur
-Lady Louise
+Lady Louise|lady louise windsor
 Queen Anne
 Bloody Mary|mary i|queen mary i
 Catherine of Aragon
@@ -4761,8 +4761,55 @@ Lucas Tindall
 Timothy Laurence
 Lord Snowdon|antony armstrong-jones|antony armstrong jones
 Queen Adelaide
-Queen Caroline
+Queen Caroline|caroline of brunswick
 James, Earl of Wessex|viscount severn|james earl of wessex
+James I|james vi
+Edward V
+William II|william rufus
+Mark Phillips|captain mark phillips
+August Brooksbank
+Sienna Mapelli Mozzi
+Lady Sarah Chatto|sarah chatto
+David Armstrong-Jones|earl of snowdon|viscount linley
+Princess Michael of Kent
+Duchess of Kent|katharine duchess of kent
+Duchess of Gloucester|birgitte
+Lady Gabriella Windsor|lady gabriella kingston
+Lord Frederick Windsor|freddie windsor
+Lady Amelia Windsor
+Prince William of Gloucester
+Prince George, Duke of Kent|duke of kent george
+Princess Marina
+Prince Henry, Duke of Gloucester|henry duke of gloucester
+Princess Alice|alice duchess of gloucester
+Prince John|the lost prince
+Mary, Princess Royal|princess mary
+Princess Alice of Battenberg|princess alice of greece
+Prince Albert Victor|prince eddy
+Princess Louise
+Prince Leopold
+Prince Arthur|duke of connaught
+Prince Alfred
+Princess Helena
+Princess Charlotte of Wales
+The Old Pretender|james francis edward stuart
+Margaret of Anjou
+Elizabeth Woodville
+Margaret Beaufort
+Arthur Tudor|prince arthur tudor
+Margaret Tudor
+Mary Tudor
+Henry Stuart, Lord Darnley|lord darnley|darnley
+Anne of Denmark
+Henrietta Maria
+Catherine of Braganza
+Mary of Modena
+Prince George of Denmark
+Sophia of Hanover
+Caroline of Ansbach
+Frederick, Prince of Wales|prince frederick
+Prince Rupert|rupert of the rhine
+Princes in the Tower
 """, ['Name a member of the British royal family (past or present)'], HIST if 'HIST' in globals() else MIX)
 simple('director', """
 Steven Spielberg|spielberg

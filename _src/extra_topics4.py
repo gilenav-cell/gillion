@@ -8604,7 +8604,7 @@ Art the Clown|art
 M3GAN|megan
 Krampus
 The Nun|valak
-Regan|the exorcist girl
+Regan|the exorcist girl|regan macneil
 Damien
 Patrick Bateman
 Annie Wilkes
@@ -8628,7 +8628,7 @@ Deadites|evil dead|the evil dead
 The Grudge|kayako|toshio
 Pearl
 Longlegs
-The Tethered|red from us|tethered
+The Tethered|red from us|tethered|red|adelaide
 Cocaine Bear
 The Meg|megalodon
 Sharknado
@@ -8672,6 +8672,109 @@ Black Phillip|the witch
 Paimon|hereditary
 Pyramid Head|silent hill
 Djinn|wishmaster
+Sam|sam trick r treat
+Amanda Young
+The Bride in Black|parker crane
+Jean Jacket
+Rose Armitage|the armitages
+Nemesis
+Critters|the critters|krites
+Gage Creed|church
+Randall Flagg
+Kurt Barlow|barlow
+Children of the Corn|isaac|malachai
+Carrie's mother|margaret white
+Blacula
+Claudia
+David|the lost boys|david lost boys
+Jerry Dandrige|jerry dandridge
+Santanico Pandemonium
+Barnabas Collins
+Deacon Frost
+Eli|eli let the right one in
+Cloverfield Monster|clover|cloverfield
+The Host|gwoemul
+Them!|giant ants
+Lake Placid crocodile|crocodile
+Henrietta
+Evil Ed
+Herbert West|re-animator|reanimator
+Dr. Giggles
+Dr. Phibes|the abominable dr. phibes
+Dr. Frankenstein|victor frankenstein|henry frankenstein
+Renfield
+Dr. Moreau
+Dr. Caligari|cesare
+Count Zaroff
+The Golem|golem
+Mrs. Lovett
+John Doe|se7en killer
+Francis Dolarhyde|the tooth fairy|red dragon
+Mason Verger
+Harry Powell|reverend harry powell
+Max Cady
+Baby Jane Hudson|baby jane
+Billy Loomis
+Stu Macher|stu
+Roman Bridger
+Jill Roberts
+The Miner|harry warden
+Angela Baker|angela
+Cropsy
+Madman Marz
+Billy Chapman|killer santa
+Billy|billy black christmas
+Horace Pinker
+Dr. Decker
+Rawhead Rex
+The Cenobites|cenobites
+Julia Cotton
+Frank Cotton
+Daniel Robitaille
+The Hitcher|john ryder
+Mick Taylor|wolf creek
+The Collector
+Otis Driftwood
+Baby Firefly|baby
+Dr. Satan
+Three Finger
+Papa Jupiter|jupiter
+The Sawyer Family|sawyer family|drayton sawyer|chop top|chop-top
+Sheriff Hoyt
+Uber Jason
+Bub
+Tarman|tar man
+The Infected|infected|rage zombies
+The Crawlers|crawlers
+The Facehugger|facehugger
+The Queen|alien queen|xenomorph queen
+Springtrap|william afton
+Chica
+Bonnie
+Foxy
+Vecna
+Demogorgon|the demogorgon
+The Mind Flayer|mind flayer
+Harold the Scarecrow|harold
+The Jangly Man
+The Bye Bye Man|bye bye man
+The Empty Man
+The Gingerdead Man|gingerdead man
+Jack Frost|jack frost killer snowman
+Matilda Dixon
+Diana|lights out
+Glen|glenda
+The Puppets|puppet master|blade puppet master
+Dolly Dearest
+The Ventriloquist dummy|fats
+Zuul|gozer
+Vigo|vigo the carpathian
+Audrey II|audrey 2
+Dr. Frank-N-Furter|frank n furter|frank-n-furter
+Killer Tomatoes|attack of the killer tomatoes
+The Stuff
+Belial
+Sharktopus
 """, ['Name a famous horror movie villain or monster'], TV_)
 simple('painter', """
 Leonardo da Vinci|da vinci|leonardo
