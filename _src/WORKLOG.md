@@ -913,3 +913,10 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - UNRESOLVED: bookcopies "Fifty Shades of Grey = about 15 million" - only trilogy figures (150M) are published; no single-book number found.
 - Gil 7:22pm 27 Dec: DAILY RARE -> "Option 1": narrowed versions of deep lists (new question text, e.g. rock band from the 1970s),
   "make sure the database is deep enough for the variations". Bar set: 80+ accepted answers per narrowed question.
+
+## Build 133 (27 Dec night) - Daily Rare, option 1, day 3 (29 Dec)
+- extra_topics84.py (exec after 83): Daily-only narrowed Rare lists via _rare_turn, ds prefixed d_. NOT slotted in rounds; named by text in
+  daily_curated.json. Day 3 rare = d_funnywomen 108, d_uscars 136, d_ukbands 144, d_nintendo 102, d_womenathletes 131 answers.
+- Bar: 80+ accepted answers, ~25 turned-down famous out-of-scope names each. Probe typed answers before shipping.
+- NEXT: days 4-32 rare (145 questions), in batches of 2-3 days, always before the day freezes (a day freezes on the first build made
+  the day before it, after 4am ET). Day 4 (30 Dec) must ship before 4am ET 29 Dec. Edit only the 'r' row of the day in daily_curated.json.
