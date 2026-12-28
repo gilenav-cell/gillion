@@ -322,14 +322,14 @@ Beef cheeks|cheek
 Tongue
 Back ribs|beef ribs
 Burnt ends
-Sirloin tip
+Sirloin tip|knuckle
 Plate ribs|dino ribs
 Ribeye cap|spinalis
 Cowboy steak|cowboy ribeye
 Strip loin
 Flap steak|flap meat
 Arm roast
-Blade steak
+Blade steak|seven-bone roast|7-bone roast|seven bone
 Minute steak
 Chuck eye
 Plate
@@ -343,24 +343,130 @@ Sweetbreads
 Marrow bones|bone marrow
 Suet
 Tournedos
-Medallions
+Medallions|filet medallions
 Merlot steak
 Petite sirloin
 Ball tip
 Club steak
-Flanken|flanken ribs
+Flanken|flanken ribs|asado de tira|korean short ribs|kalbi|galbi|la galbi
 Short loin
-Shoulder clod|clod
+Shoulder clod|clod|shoulder|shoulder roast
 Mock tender
 Teres major|petite tender
 Spider steak|oyster steak
 Baseball steak|baseball cut
-Seven-bone roast|7-bone roast|seven bone
 Cross rib roast|cross rib
 Silverside
 Topside
 Navel
-Knuckle
+Kidney
+Bottom sirloin
+Tenderloin tips|beef tips|steak tips|sirloin tips
+Rib steak
+Chuck steak
+Corned beef
+Pastrami
+Arrachera
+Suadero
+Outside skirt
+Inside skirt
+Vacío|vacio
+Matambre|rose meat
+Entraña|entrana
+English-cut short ribs|english cut
+Boneless short ribs
+Top blade
+Sizzler|sizzler steak
+Chuck Flap
+Rib Fingers|intercostal|rib finger meat
+Heel|heel of round
+Hind shank
+Fore shank
+Cow Foot|cow heel|beef feet
+Tendon|beef tendon
+Beef bacon
+Bresaola
+Biltong
+Roast beef|deli roast beef
+Carpaccio
+Shaved steak|shaved beef|philly steak|cheesesteak meat
+Stir-fry beef|stir fry strips
+Kabob meat|kebab cubes
+Ground round
+Ground sirloin
+Wagyu|kobe|a5 wagyu|american wagyu
+Veal|veal chop|veal cutlet
+Calf liver|calves liver
+Chuck Short Ribs
+Spare Ribs
+Rump steak
+Scotch fillet
+Eye Fillet
+Feather blade|featherblade
+Onglet
+Entrecôte|entrecote
+Faux-filet|faux filet|contre-filet
+Côte de boeuf|cote de boeuf
+Paleron
+Macreuse
+Jarret
+Bistecca alla Fiorentina|fiorentina|bistecca
+Tagliata
+Lomo|lomo saltado
+Bife de chorizo
+Ojo de bife
+Colita De Cuadril
+Cuadril
+Peceto
+Maminha
+Fraldinha
+Alcatra
+Contrafilé|contrafile
+Cupim
+Costela|beef rib
+Chuleta|chuleton|chuletón
+Solomillo
+Aguja|aguayón
+Diezmillo
+Milanesa|milanesa cut
+Bistec|bistec de res
+Cecina
+Tasajo
+Machaca
+Chamorro de res|chambarete
+Pecho
+Falda
+Carne Para Deshebrar|ropa vieja
+Bulgogi|bulgogi beef
+Chadolbaegi|thin-sliced brisket
+Deungsim|korean sirloin
+Shabu Shabu Beef|shabu-shabu slices|hot pot beef
+Sukiyaki beef|sukiyaki
+Gyutan
+Harami
+Karubi
+Rosu|rōsu
+Misuji
+Zabuton
+Ichibo
+Sankaku
+Beef chuck roll|chuck roll
+Sierra Steak|sierra cut
+Vegas strip|vegas strip steak
+Tri-tip Steak|santa maria steak
+Newport steak
+Spencer Steak
+Market steak
+Shell steak
+Top loin|loin
+Rib|rib primal|ribs
+Sirloin steak|pin bone sirloin|flat bone sirloin
+Ranch Steak
+Swiss steak
+Steak-umm|steakums|frozen sliced steak
+Braising steak|stewing steak
+Gravy beef
+Mince|minced beef
 """, ['Name a cut of beef or steak'], FOOD)
 simple('seas', """
 Atlantic Ocean|atlantic

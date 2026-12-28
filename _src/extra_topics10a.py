@@ -1478,16 +1478,16 @@ Liverwurst|braunschweiger
 Summer sausage
 Pancetta
 Slim Jim|meat stick|beef stick
-Vienna sausage
+Vienna sausage|vienna sausages
 Chicken sausage|turkey sausage
 Country ham|virginia ham|smithfield ham
 Knockwurst|knackwurst
 Olive loaf
-Head cheese
-Blood sausage|black pudding|morcilla
+Head cheese|souse
+Blood sausage|black pudding|morcilla|boudin noir|blutwurst
 Scrapple
 Pork roll|taylor ham
-Serrano ham|jamon|jamon iberico|serrano
+Serrano ham|jamon|jamon iberico|serrano|jamon serrano
 Boudin
 Linguiça|linguica
 Pimento loaf|pickle loaf
@@ -1500,7 +1500,6 @@ Smoked turkey
 Buffalo chicken
 Kosher salami|hebrew national|beef salami
 Tongue|beef tongue
-Jamon serrano
 Bangers|banger
 Tavern ham
 Peppered turkey|cracked pepper turkey
@@ -1532,7 +1531,7 @@ Haggis
 Boerewors
 Droewors
 Kabanos
-Krakowska
+Krakowska|krakauer
 Kishka
 Half-smoke|half smoke
 Leberkase
@@ -1546,7 +1545,6 @@ Cheddarwurst
 Finocchiona
 Teewurst
 Ring bologna
-Souse
 Peameal bacon
 Beef bacon
 Pemmican
@@ -1555,7 +1553,7 @@ Calabrese
 Fuet
 Butifarra
 Salchichon
-Lomo
+Lomo|lomo embutido
 Cecina
 Chistorra
 Zampone
@@ -1570,4 +1568,106 @@ Sai ua
 Loukaniko
 Goetta
 Livermush
+Dutch loaf
+Honey loaf
+Luncheon loaf|lunch meat|luncheon meat
+Chopped ham
+Smoked ham
+Boiled ham
+Spiral ham
+Milano salami|salame milano
+Felino
+Cacciatore|cacciatorini
+Sandwich Pepperoni
+Abruzzese
+Toscano
+Rosette de Lyon
+Andouillette
+Toulouse sausage
+Lincolnshire sausage
+Lorne sausage|square sausage
+Currywurst
+Kaszanka
+Wiejska
+Csabai
+Gyulai
+Hungarian salami|téliszalámi|pick salami
+Lyoner
+Fleischwurst
+Garlic Bologna|german bologna
+Beef bologna
+Turkey Ham
+Turkey pastrami
+Hog Head Cheese
+Potted meat
+Deviled ham|underwood
+Treet
+Canned Ham
+Honey turkey|honey roasted turkey
+Cajun turkey
+Rotisserie chicken
+Chicken roll
+Roast pork|porchetta|porketta
+Pit Ham
+Prosciutto cotto|cooked ham|jambon de paris|parisian ham
+Jambon de Bayonne|bayonne ham
+Westphalian ham
+Schinken|schwarzwälder schinken
+Kassler
+Polish|maxwell street polish
+Chouriço|chourico
+Salchicha
+Naem
+Cevapi|ćevapi
+Kulen
+Pepperettes|pepperette
+Hunter sausage
+Beef summer sausage
+Venison sausage|deer sausage
+Bison Sausage
+Sage sausage
+Maple sausage
+Hot sausage
+Sweet Italian sausage|sweet sausage
+Hot Italian sausage
+Soyrizo
+Mexican chorizo
+Spanish chorizo
+Moronga
+Garlic Sausage
+Smoked brisket|brisket
+Chopped Liver
+Carving Board Turkey
+Nathan's|nathans
+Ball Park|ball park franks
+Vienna Beef
+Sabrett
+Koegel
+Usinger's|usingers
+Schaller & Weber|schaller and weber
+Kayem
+Zweigle's|zweigles|white hot
+Hofmann|hofmann franks
+Coney|coney dog
+Red snapper hot dog|red snappers
+Beer brat
+Jalapeño cheddar sausage|jalapeno cheddar
+Chaurice
+Turkey Leg
+Turkey Jerky
+Pepperoni Stick
+Snack stick
+Streaky bacon|rashers
+Lardons
+Thick-cut bacon|thick cut bacon
+Applewood bacon|applewood smoked bacon
+Jowl bacon|hog jowl
+Pork belly
+Ham steak
+Gammon
+Prosciutto di Parma|parma ham
+San Daniele|prosciutto di san daniele
+Lacón
+Presunto
+Pršut|prsut
 """, ['Name a kind of sausage, deli meat or cured meat'], FOOD)

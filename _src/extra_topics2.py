@@ -268,7 +268,7 @@ Vegan cheese|dairy-free cheese
 Sardines
 Calamari
 Lamb
-Duck
+Duck|peking duck
 Kielbasa
 Bratwurst
 Sauerkraut
@@ -325,7 +325,7 @@ Tofu
 Peach
 Mango
 Roasted red peppers
-Calabrian chiles|calabrian chili
+Calabrian chiles|calabrian chili|calabrian chilies
 Habanero
 Poblano
 Pumpkin
@@ -366,6 +366,71 @@ Gruyere
 Monterey Jack
 Cotija
 Vegan pepperoni|plant-based sausage|beyond sausage
+Green olives
+Banana
+Pomegranate
+Cashews
+Honey
+Chili oil|calabrian chili oil
+Andouille
+Linguiça|linguica
+Butter chicken
+Pico De Gallo
+Elote|street corn
+Pierogi|pierogies
+Bacon Ranch|chicken bacon ranch
+Peanut Sauce
+Teriyaki|teriyaki chicken
+Bulgogi
+Seaweed|nori
+Mochi
+Eel
+Prawns|scampi
+Crème fraîche|creme fraiche
+Taleggio
+Camembert
+Cheese curds
+Halloumi
+Oaxaca Cheese
+Raclette
+Muenster
+Seitan
+Turkey sausage
+Chicken sausage
+Cup and char pepperoni|cup pepperoni|old world pepperoni
+Sausage Crumbles
+Fennel sausage
+Hot sausage|spicy sausage
+Sweet sausage
+Breaded chicken|chicken cutlet|chicken parm
+Eggplant parm|breaded eggplant
+Quail Egg
+Hard-boiled egg|boiled egg
+Pickled onions|pickled red onions
+Pickled Peppers
+Garlic Confit
+San Marzano tomatoes|san marzano
+Roasted tomatoes
+Bruschetta
+Zucchini blossoms|squash blossoms
+Porcini
+Shiitake
+Portobello|portobello mushrooms
+Cremini|baby bella
+Oyster mushrooms
+Wild mushrooms|truffle mushrooms
+Black Truffle|white truffle
+Mint
+Chives
+Microgreens
+Baby Spinach
+Mixed greens|salad|caesar salad
+Everything bagel seasoning
+Cheese Crust
+Apple Pie Filling|apple cinnamon
+Oreo|oreos
+Icing
+Fruit|fresh fruit
 """, ['Name a pizza topping'], FOOD)
 simple('dessert', """
 Ice cream
