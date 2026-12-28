@@ -6931,3 +6931,1263 @@ Fireplace
 Mirror
 Sink
 """)
+
+# ---- Day 10 ----
+_rare_turn('Name a hit song from the 2010s (2010 through 2019, the song title)', 'Music', 'd_2010ssongs', """
+Uptown Funk
+Shake It Off
+Rolling in the Deep
+Call Me Maybe
+Old Town Road
+Happy
+Shape of You
+Despacito
+Bad Guy
+Firework
+Party Rock Anthem
+Somebody That I Used to Know
+Royals
+Baby
+Blank Space
+Hello
+Someone Like You
+Thrift Shop
+Get Lucky
+Radioactive
+Stay with Me
+All of Me
+Thinking Out Loud
+Perfect
+See You Again
+Sorry
+Closer
+Roar
+Wrecking Ball
+Gangnam Style
+Let It Go
+Blinding Lights
+God's Plan|gods plan
+Hotline Bling
+Sicko Mode
+Truth Hurts
+Sunflower
+Thank U, Next|thank u next|thank you next
+7 Rings|seven rings
+Shallow
+Havana
+Senorita|señorita
+Can't Stop the Feeling!|cant stop the feeling
+California Gurls|california girls
+Dynamite
+Just the Way You Are
+Set Fire to the Rain
+Can't Hold Us|cant hold us
+Blurred Lines
+Demons
+Believer
+Thunder
+Love Yourself
+What Do You Mean?|what do you mean
+Don't Let Me Down|dont let me down
+Cheap Thrills
+Chandelier
+Dark Horse
+Teenage Dream
+Last Friday Night (T.G.I.F.)|last friday night
+E.T.|et
+We Can't Stop|we cant stop
+Starships
+Super Bass
+Anaconda
+Bang Bang
+Problem
+One Dance
+In My Feelings
+Started from the Bottom
+Humble|humble.
+Bodak Yellow
+I Like It
+Juice
+Rockstar
+Congratulations
+Circles
+Lucid Dreams
+Mo Bamba
+Bad and Boujee
+Black Beatles
+Panda
+Trap Queen
+Watch Me (Whip/Nae Nae)|watch me|whip nae nae
+Harlem Shake
+Timber
+Wake Me Up
+Levels
+Titanium
+Clarity
+Lean On
+Turn Down for What
+Animals
+Sugar
+Moves Like Jagger
+Payphone
+Girls Like You
+We Are Young
+Some Nights
+Ho Hey
+Little Talks
+Pumped Up Kicks
+Stressed Out
+Ride
+Heathens
+Take Me to Church
+Riptide
+Let Her Go
+Counting Stars
+Pompeii
+Shut Up and Dance
+Mirrors
+Suit & Tie|suit and tie
+Locked Out of Heaven
+Grenade
+The Lazy Song|lazy song
+When I Was Your Man
+24K Magic|24k magic
+That's What I Like|thats what i like
+Treasure
+Finesse
+All About That Bass
+Fancy
+Talk Dirty
+We R Who We R|we are who we are
+Die Young
+DJ Got Us Fallin' in Love|dj got us fallin in love
+OMG
+Love the Way You Lie
+Not Afraid
+The Monster|monster
+Airplanes
+Nothin' on You|nothin on you
+Holy Grail
+All of the Lights
+Formation
+Drunk in Love
+Love on Top
+Run the World (Girls)|run the world
+Work
+We Found Love
+Diamonds
+Only Girl (In the World)|only girl
+What's My Name?|whats my name
+Stay
+There's Nothing Holdin' Me Back|theres nothing holdin me back
+Stitches
+Treat You Better
+Attention
+We Don't Talk Anymore|we dont talk anymore
+Cake by the Ocean
+Sucker
+Jealous
+What Makes You Beautiful
+Story of My Life
+Best Song Ever
+Drag Me Down
+Sign of the Times
+Watermelon Sugar
+Adore You
+New Rules
+Don't Start Now|dont start now
+Ocean Eyes
+Lovely
+Million Reasons
+Born This Way
+The Edge of Glory|edge of glory
+Applause
+Tennessee Whiskey
+Cruise
+Body Like a Back Road
+Meant to Be
+Die a Happy Man
+Wagon Wheel
+Springsteen
+Drunk on a Plane
+Girl Crush
+We Are Never Ever Getting Back Together|we are never getting back together
+I Knew You Were Trouble
+22
+Bad Blood
+Style
+Look What You Made Me Do
+Delicate
+ME!|me
+You Need to Calm Down
+Lover
+Mean
+Can't Feel My Face|cant feel my face
+The Hills|hills
+Starboy
+Earned It
+Heartless
+Location
+Redbone
+This Is America
+Alright
+Swimming Pools (Drank)|swimming pools
+No Role Modelz
+Middle Child
+Mask Off
+Jumpman
+Goosebumps
+Antidote
+XO Tour Llif3|xo tour life
+Gucci Gang
+Lose You to Love Me
+Good for You
+Come & Get It|come and get it
+Same Old Love
+Hands to Myself
+Wolves
+Heart Attack
+Sorry Not Sorry
+Cool for the Summer
+Confident
+Skyscraper
+Give Your Heart a Break
+Fight Song
+Brave
+Stronger (What Doesn't Kill You)|stronger|what doesnt kill you
+Rather Be
+Latch
+Something Just Like This
+Paris
+Roses
+The Middle|middle
+Break Free
+Side to Side
+Into You
+No Tears Left to Cry
+God Is a Woman
+Dangerous Woman
+Love Me Harder
+One Last Time
+Focus
+Hall of Fame
+Glad You Came
+Tonight Tonight
+Good Life
+Good Time
+Home
+Budapest
+Geronimo
+Renegades
+Ex's & Oh's|exs and ohs
+Uma Thurman
+Centuries
+My Songs Know What You Did in the Dark|light em up
+High Hopes
+Feel It Still
+Sweater Weather
+Tongue Tied
+Safe and Sound
+Take a Walk
+Dog Days Are Over
+Shake It Out
+Electric Love
+Stolen Dance
+Best Day of My Life
+On Top of the World
+It's Time|its time
+I Will Wait
+The Cave|cave
+Gone, Gone, Gone|gone gone gone
+Hey Brother
+The Nights|nights
+Don't You Worry Child|dont you worry child
+Summer
+Feel So Close
+This Is What You Came For
+Where Are U Now|where are you now
+Where Them Girls At
+Give Me Everything
+Time of Our Lives
+Fireball
+""", """
+Billie Jean
+Hey Ya!|hey ya
+Mr. Brightside|mr brightside
+Umbrella
+Single Ladies
+Poker Face
+I Gotta Feeling
+Tik Tok|tiktok
+Crazy in Love
+Yeah!|yeah
+Toxic
+In da Club
+Lose Yourself
+Smells Like Teen Spirit
+Wannabe
+...Baby One More Time|baby one more time
+Levitating
+Drivers License|drivers license
+As It Was
+Anti-Hero|anti hero
+Flowers
+Espresso
+Not Like Us
+Thriller
+Don't Stop Believin'|dont stop believin|dont stop believing
+Bohemian Rhapsody
+Sweet Caroline
+Macarena
+Good 4 U|good 4 u
+Heat Waves
+Easy on Me
+About Damn Time
+Unholy
+Vampire
+Love Story
+You Belong with Me
+Bad Romance
+Viva la Vida
+""")
+
+_rare_turn('Name a TV sitcom that first aired in 2000 or later', POP, 'd_newsitcoms', """
+The Office|office
+The Big Bang Theory|big bang theory|big bang
+How I Met Your Mother|himym
+Parks and Recreation|parks and rec
+Modern Family
+Two and a Half Men
+Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
+New Girl
+Schitt's Creek|schitts creek
+Abbott Elementary
+30 Rock
+Scrubs
+Arrested Development
+Community
+It's Always Sunny in Philadelphia|always sunny|its always sunny
+Curb Your Enthusiasm|curb
+Malcolm in the Middle
+Young Sheldon
+The Good Place|good place
+Ted Lasso
+Black-ish|blackish
+The Middle|middle
+The Goldbergs|goldbergs
+Fresh Off the Boat
+Mom
+Mike & Molly|mike and molly
+2 Broke Girls|two broke girls
+Rules of Engagement
+My Name Is Earl
+Everybody Hates Chris
+George Lopez|the george lopez show
+Reba
+According to Jim
+Still Standing
+Yes, Dear|yes dear
+My Wife and Kids
+The Bernie Mac Show|bernie mac show
+Girlfriends
+The Game|game
+Half & Half|half and half
+One on One
+Tyler Perry's House of Payne|house of payne
+Meet the Browns
+Last Man Standing
+The Neighborhood|neighborhood
+Superstore
+Kim's Convenience|kims convenience
+One Day at a Time
+Unbreakable Kimmy Schmidt|kimmy schmidt
+Veep
+Silicon Valley
+The Mindy Project|mindy project
+Happy Endings
+Cougar Town
+Suburgatory
+Raising Hope
+The League|league
+Workaholics
+Broad City
+Letterkenny
+Trailer Park Boys
+Corner Gas
+Derry Girls
+The IT Crowd|it crowd
+Peep Show
+Gavin & Stacey|gavin and stacey
+Miranda
+Flight of the Conchords
+Extras
+Entourage
+Hannah Montana
+Wizards of Waverly Place
+The Suite Life of Zack & Cody|suite life of zack and cody|suite life
+That's So Raven|thats so raven
+Lizzie McGuire
+Drake & Josh|drake and josh
+iCarly|icarly
+Victorious
+Zoey 101
+Good Luck Charlie
+Jessie
+Sam & Cat|sam and cat
+Big Time Rush
+Ned's Declassified School Survival Guide|neds declassified
+Even Stevens
+Girl Meets World
+Fuller House
+The Conners|conners
+Grace and Frankie
+Only Murders in the Building|only murders
+What We Do in the Shadows
+Ghosts
+Shrinking
+Hacks
+The Bear|bear
+Barry
+Atlanta
+Insecure
+Dave
+Never Have I Ever
+Girls
+Louie
+Master of None
+Reno 911!|reno 911
+Party Down
+Eastbound & Down|eastbound and down
+Life in Pieces
+Speechless
+Single Parents
+American Housewife
+Better Off Ted
+Samantha Who?|samantha who
+The New Adventures of Old Christine|old christine|new adventures of old christine
+Hot in Cleveland
+Anger Management
+Wilfred
+You're the Worst|youre the worst
+Younger
+Mythic Quest
+Space Force
+Upload
+Loot
+Platonic
+St. Denis Medical|st denis medical
+Animal Control
+Bob Hearts Abishola|bob hearts abishola
+Call Me Kat
+Man with a Plan
+Kevin Can Wait
+Mr. Mayor|mr mayor
+Rutherford Falls
+Reservation Dogs
+Dead to Me
+Russian Doll
+The Kominsky Method|kominsky method
+Nobody Wants This
+English Teacher
+A Man on the Inside|man on the inside
+The Four Seasons|four seasons
+The Paper|paper
+Georgie & Mandy's First Marriage|georgie and mandys first marriage|georgie and mandy
+Outsourced
+Whitney
+Up All Night
+Go On
+The Crazy Ones|crazy ones
+Trophy Wife
+The Michael J. Fox Show|michael j fox show
+Undateable
+Marry Me
+A to Z
+Selfie
+Ground Floor
+Baby Daddy
+Melissa & Joey|melissa and joey
+Young & Hungry|young and hungry
+Mixed-ish|mixedish
+Grown-ish|grownish
+The Carmichael Show|carmichael show
+Marlon
+Dr. Ken|dr ken
+The Real O'Neals|real oneals
+Schooled
+Superior Donuts
+8 Simple Rules|eight simple rules
+Grounded for Life
+Titus
+What I Like About You
+Hope & Faith|hope and faith
+Less Than Perfect
+Joey
+Out of Practice
+The Class|class
+'Til Death|til death
+Gary Unmarried
+Accidentally on Purpose
+The Ranch|ranch
+Disjointed
+Santa Clarita Diet
+Atypical
+Alexa & Katie|alexa and katie
+Mr. Iglesias|mr iglesias
+Family Reunion
+The Upshaws|upshaws
+Blockbuster
+That '90s Show|that 90s show
+How I Met Your Father
+Lopez vs Lopez|lopez vs. lopez
+Extended Family
+Poppa's House|poppas house
+Happy's Place|happys place
+Shifting Gears
+Going Dutch
+Leanne
+""", """
+Friends
+Seinfeld
+The Fresh Prince of Bel-Air|fresh prince
+Full House
+Frasier
+Cheers
+Home Improvement
+Family Matters
+The Simpsons|simpsons
+Family Guy
+South Park
+The King of Queens|king of queens
+That '70s Show|that 70s show
+Will & Grace|will and grace
+Everybody Loves Raymond
+I Love Lucy
+The Golden Girls|golden girls
+Roseanne
+Boy Meets World
+Saved by the Bell
+Martin
+The Nanny|nanny
+Breaking Bad
+Game of Thrones
+Stranger Things
+Grey's Anatomy|greys anatomy
+Sex and the City
+Becker
+Spin City
+Bob's Burgers|bobs burgers
+Night Court
+M*A*S*H|mash
+The Brady Bunch|brady bunch
+""")
+
+_rare_turn('Name something you would pack for a beach vacation', MIX, 'd_beachpack', """
+Swimsuit|bathing suit|bikini|swim trunks|trunks|swimming suit|swimwear
+Sunscreen|sunblock|sun screen|suntan lotion
+Towel|beach towel|towels
+Sunglasses|shades
+Flip-flops|flip flops|sandals
+Hat|sun hat|sunhat|cap
+Beach umbrella|umbrella
+Cooler
+Book|books|magazine
+Beach chair|chair|chairs
+Shorts
+Snacks|food
+Water bottle|water
+Phone|cell phone
+Charger|phone charger
+Camera|gopro
+Beach bag|tote bag|bag
+Cover-up|cover up|coverup
+Sand toys|bucket and shovel|bucket|pail|shovel|sand bucket
+Boogie board|bodyboard
+Surfboard
+Snorkel|snorkel gear|snorkeling gear|mask and snorkel
+Goggles
+Floaties|floats|pool float|inner tube
+Beach ball
+Frisbee
+Football
+Volleyball
+Speaker|bluetooth speaker
+Headphones|earbuds|airpods
+Aloe vera|aloe
+Bug spray|insect repellent
+Lip balm|chapstick
+T-shirts|t-shirt|shirts|tank tops|tank top
+Sundress|dress
+Underwear
+Pajamas|pjs
+Toothbrush
+Toothpaste
+Deodorant
+Shampoo|conditioner
+Hairbrush|brush|comb
+Razor
+First aid kit|band-aids|bandaids
+Medicine|medication|pills|tylenol|advil
+Passport
+Wallet|cash|money|credit card
+ID|drivers license
+Tickets|boarding pass
+Rash guard|swim shirt
+Water shoes
+Life jacket|life vest
+Beach tent|canopy|pop-up tent
+Beach blanket|blanket
+Wagon|beach cart
+Kite
+Paddleball|paddle ball
+Playing cards|cards|deck of cards
+Kindle|e-reader
+Tablet|ipad
+Laptop
+Drinks|beer|soda
+Sandwiches
+Fruit
+Chips
+Baby powder
+Wet wipes|wipes
+Hand sanitizer
+Tissues
+Ziploc bags|plastic bags
+Trash bags
+Dry bag
+Waterproof phone case|phone pouch
+Portable fan|fan
+Binoculars
+Fishing gear|fishing rod|fishing pole
+Metal detector
+Hammock
+Pool noodle|noodle
+Inflatable raft|raft
+Paddleboard|paddle board
+Kayak
+Wetsuit
+Fins|flippers
+Jacket|hoodie|sweatshirt|sweater
+Jeans|pants
+Sneakers|shoes|tennis shoes
+Socks
+Dress clothes|nice outfit
+Jewelry
+Makeup
+Hair ties|scrunchie
+Glasses|contacts|contact lenses
+Visor
+Bandana
+Backpack
+Suitcase|luggage
+Travel pillow|pillow|neck pillow
+Earplugs
+Sleep mask
+Vitamins
+Motion sickness pills|dramamine
+Swim diapers|diapers
+Stroller
+Dog leash
+Bottle opener|corkscrew
+Thermos|tumbler|yeti
+Ice packs|ice
+Paper plates|utensils|napkins
+Grill
+Lantern
+Flashlight
+Journal|notebook
+Pen
+Map|guidebook
+Keys|car keys
+Sarong
+Romper
+Swim cap
+Hair dryer|blow dryer
+Curling iron|straightener
+Lotion|moisturizer
+After-sun lotion|after sun
+Tanning oil
+Perfume|cologne
+Nail polish
+Tweezers
+Nail clippers
+Tampons|pads
+Sunburn spray|solarcaine
+Antacids|tums
+Allergy medicine|benadryl
+Umbrella anchor|sand anchor
+Towel clips
+Mesh bag
+Wet bag
+Laundry bag
+Beach games|cornhole|spikeball|bocce
+Soccer ball
+Skimboard
+Sand castle molds
+Net|fishing net
+Portable charger|power bank|battery pack
+Selfie stick
+Tripod
+Drone
+Board games|games
+Puzzle
+Coloring books|crayons
+Stuffed animal|teddy bear
+Baby monitor
+Pack 'n Play|pack n play
+Car seat
+Rain jacket|poncho|raincoat
+""", """
+Snow boots
+Winter coat|parka
+Skis
+Snowboard
+Scarf
+Mittens|gloves
+Ice skates
+Snow pants
+Sled
+Wool socks
+Ski goggles
+Snow shovel
+Ice scraper
+Space heater
+Christmas tree
+Fur coat
+Long underwear|thermals
+Earmuffs
+Snowshoes
+Hand warmers
+Vacuum
+Lawn mower
+Couch
+Refrigerator
+Television|tv
+Mattress
+Ski poles
+Snowmobile
+Electric blanket
+Fireplace
+""")
+
+_rare_turn('Name a famous actress (a woman known for movies or TV)', POP, 'd_actresses', """
+Meryl Streep|streep
+Julia Roberts
+Jennifer Lawrence|j law|jlaw
+Scarlett Johansson|scarlett|johansson
+Jennifer Aniston|aniston
+Angelina Jolie|jolie
+Sandra Bullock|bullock
+Margot Robbie|robbie
+Zendaya
+Emma Stone
+Nicole Kidman|kidman
+Anne Hathaway|hathaway
+Natalie Portman|portman
+Reese Witherspoon|witherspoon
+Charlize Theron|theron
+Cate Blanchett|blanchett
+Kate Winslet|winslet
+Viola Davis
+Halle Berry
+Emma Watson
+Jennifer Lopez|j lo|jlo
+Cameron Diaz|diaz
+Drew Barrymore|barrymore
+Julianne Moore
+Amy Adams
+Jessica Chastain|chastain
+Michelle Pfeiffer|pfeiffer
+Sigourney Weaver|weaver
+Jodie Foster|foster
+Meg Ryan
+Demi Moore
+Goldie Hawn|hawn
+Diane Keaton|keaton
+Susan Sarandon|sarandon
+Helen Mirren|mirren
+Judi Dench|dench
+Maggie Smith
+Audrey Hepburn
+Marilyn Monroe|marilyn|monroe
+Elizabeth Taylor|liz taylor
+Katharine Hepburn|katherine hepburn
+Grace Kelly
+Ingrid Bergman|bergman
+Bette Davis
+Judy Garland|garland
+Lucille Ball|lucy
+Betty White
+Sally Field
+Jane Fonda|fonda
+Barbra Streisand|streisand
+Whoopi Goldberg|whoopi
+Glenn Close
+Jessica Lange|lange
+Sissy Spacek|spacek
+Faye Dunaway|dunaway
+Shirley MacLaine|maclaine
+Julie Andrews
+Doris Day
+Sophia Loren|loren
+Lauren Bacall|bacall
+Vivien Leigh
+Olivia de Havilland|de havilland
+Rita Hayworth|hayworth
+Ava Gardner
+Greta Garbo|garbo
+Joan Crawford
+Winona Ryder|winona
+Uma Thurman|thurman
+Gwyneth Paltrow|paltrow
+Kate Hudson
+Keira Knightley|knightley
+Rachel McAdams|mcadams
+Mila Kunis|kunis
+Kristen Stewart
+Emily Blunt|blunt
+Anna Kendrick|kendrick
+Melissa McCarthy
+Kristen Wiig|wiig
+Kristen Bell
+Zooey Deschanel|deschanel
+Jennifer Garner|garner
+Jessica Alba|alba
+Megan Fox
+Blake Lively|lively
+Gal Gadot|gadot
+Brie Larson
+Elizabeth Olsen|olsen
+Florence Pugh|pugh
+Saoirse Ronan|ronan
+Anya Taylor-Joy|anya taylor joy
+Sydney Sweeney|sweeney
+Jenna Ortega|ortega
+Millie Bobby Brown
+Dakota Johnson
+Dakota Fanning
+Elle Fanning
+Lupita Nyong'o|lupita nyongo|lupita
+Octavia Spencer
+Taraji P. Henson|taraji p henson|taraji
+Regina King
+Angela Bassett|bassett
+Kerry Washington
+Zoe Saldana|saldana
+Salma Hayek|hayek
+Penelope Cruz|penélope cruz|cruz
+Sofia Vergara|vergara
+Eva Longoria|longoria
+Jennifer Hudson
+Queen Latifah|latifah
+Michelle Yeoh|yeoh
+Lucy Liu
+Sandra Oh
+Awkwafina
+Constance Wu
+Mindy Kaling|kaling
+Priyanka Chopra|priyanka
+Ana de Armas|de armas
+Rosario Dawson|dawson
+Michelle Rodriguez
+Jamie Lee Curtis|curtis
+Laura Dern|dern
+Frances McDormand|mcdormand
+Tilda Swinton|swinton
+Rachel Weisz|weisz
+Naomi Watts|watts
+Kirsten Dunst|dunst
+Hilary Swank|swank
+Renee Zellweger|renée zellweger|zellweger
+Catherine Zeta-Jones|catherine zeta jones|zeta-jones
+Marion Cotillard|cotillard
+Lea Seydoux|léa seydoux
+Alicia Vikander|vikander
+Felicity Jones
+Carey Mulligan|mulligan
+Rooney Mara
+Emilia Clarke
+Sophie Turner
+Maisie Williams
+Lena Headey|headey
+Daisy Ridley|ridley
+Carrie Fisher
+Sarah Jessica Parker|sjp
+Courteney Cox|courtney cox
+Lisa Kudrow|kudrow
+Julia Louis-Dreyfus|julia louis dreyfus
+Kaley Cuoco|cuoco
+Ellen Pompeo|pompeo
+Mariska Hargitay|hargitay
+Sarah Michelle Gellar|gellar
+Alyson Hannigan|hannigan
+Neve Campbell
+Jennifer Love Hewitt
+Alicia Silverstone|silverstone
+Brooke Shields
+Molly Ringwald|ringwald
+Lindsay Lohan|lohan
+Hilary Duff|duff
+Miley Cyrus
+Selena Gomez
+Vanessa Hudgens|hudgens
+Amanda Seyfried|seyfried
+Lily Collins
+Emma Roberts
+Hailee Steinfeld|steinfeld
+Shailene Woodley|woodley
+Chloe Grace Moretz|chloë grace moretz|moretz
+Abigail Breslin|breslin
+Kathy Bates|bates
+Allison Janney|janney
+Olivia Colman|colman
+Claire Foy
+Emma Thompson
+Helena Bonham Carter|bonham carter
+Kate Beckinsale|beckinsale
+Milla Jovovich|jovovich
+Eva Mendes|mendes
+Rachel Zegler|zegler
+Ariana DeBose|debose
+Cynthia Erivo|erivo
+Ariana Grande
+Lady Gaga|gaga
+Jennifer Coolidge|coolidge
+Jean Smart
+Christina Applegate|applegate
+Bette Midler|midler
+Cher
+Farrah Fawcett|fawcett
+Raquel Welch|welch
+Mia Farrow|farrow
+Diane Lane
+Sharon Stone
+Kim Basinger|basinger
+Geena Davis
+Annette Bening|bening
+Holly Hunter
+Marisa Tomei|tomei
+Rene Russo|russo
+Andie MacDowell|macdowell
+Daryl Hannah
+Melanie Griffith
+Kathleen Turner
+Debra Winger|winger
+Natalie Wood
+Debbie Reynolds
+Shirley Temple
+Mae West
+Zoe Kravitz|kravitz
+Tessa Thompson
+Letitia Wright
+Keke Palmer|keke
+Issa Rae
+Quinta Brunson|brunson
+Aubrey Plaza|plaza
+Rashida Jones
+Olivia Wilde|wilde
+Rose Byrne|byrne
+Isla Fisher
+Elizabeth Banks
+Leslie Mann
+Maya Rudolph|rudolph
+Rebel Wilson
+Julia Garner
+Mikey Madison
+Margaret Qualley|qualley
+Rachel Brosnahan|brosnahan
+Elisabeth Moss|moss
+Claire Danes|danes
+Robin Wright
+Gillian Anderson
+Tina Fey|fey
+Amy Poehler|poehler
+Mary Tyler Moore
+Carol Burnett|burnett
+Candice Bergen|bergen
+Pamela Anderson
+Heather Locklear|locklear
+Jane Seymour
+Michelle Williams
+Katie Holmes|holmes
+Eva Green
+Thandiwe Newton|thandie newton
+Naomie Harris
+Jodie Comer|comer
+Phoebe Waller-Bridge|phoebe waller bridge
+Lily James
+Nicola Coughlan|coughlan
+Ayo Edebiri|edebiri
+Hannah Waddingham|waddingham
+Sarah Paulson|paulson
+Jessica Biel|biel
+Kate Mara
+Evan Rachel Wood
+Lili Reinhart|reinhart
+Camila Mendes
+Madelyn Cline|cline
+Sadie Sink|sink
+Maya Hawke|hawke
+Natalia Dyer
+Hunter Schafer|schafer
+Storm Reid
+Yara Shahidi|shahidi
+Marsai Martin
+Tracee Ellis Ross|tracee ellis ross
+""", """
+Tom Hanks|hanks
+Leonardo DiCaprio|dicaprio|leo
+Brad Pitt|pitt
+Tom Cruise|cruise
+Denzel Washington|denzel
+Will Smith
+Johnny Depp|depp
+Robert Downey Jr.|rdj|robert downey jr
+Dwayne Johnson|the rock
+Morgan Freeman|freeman
+Samuel L. Jackson|samuel l jackson
+Harrison Ford
+George Clooney|clooney
+Matt Damon|damon
+Ryan Reynolds|reynolds
+Ryan Gosling|gosling
+Chris Hemsworth|hemsworth
+Keanu Reeves|keanu
+Al Pacino|pacino
+Robert De Niro|de niro|deniro
+Jack Nicholson|nicholson
+Adam Sandler|sandler
+Jim Carrey|carrey
+Timothee Chalamet|chalamet
+Christian Bale|bale
+Hugh Jackman|jackman
+Chris Pratt|pratt
+Kevin Hart
+Eddie Murphy
+Robin Williams
+Taylor Swift
+Adele
+Oprah Winfrey|oprah
+Serena Williams
+""")
+
+_rare_turn('Name a wild animal that lives in Asia', SCI, 'd_asia', """
+Tiger|bengal tiger|siberian tiger
+Giant panda|panda|panda bear
+Elephant|asian elephant|indian elephant
+Orangutan
+Monkey|macaque|rhesus monkey
+Snow leopard
+Komodo dragon
+King cobra|cobra
+Camel|bactrian camel
+Red panda
+Yak
+Peacock|peafowl
+Water buffalo|buffalo
+Rhinoceros|rhino|indian rhino|javan rhino|sumatran rhino
+Leopard|amur leopard
+Gibbon
+Python|reticulated python|burmese python
+Crocodile|saltwater crocodile|gharial|mugger
+Sun bear
+Sloth bear
+Asiatic black bear|moon bear|black bear
+Brown bear|bear
+Wolf|gray wolf
+Clouded leopard
+Tapir|malayan tapir
+Pangolin
+Mongoose
+Monitor lizard|water monitor
+Gecko|tokay gecko
+Flying fox|fruit bat|bat
+Crane|red-crowned crane|red crowned crane
+Pheasant
+Junglefowl|red junglefowl|jungle fowl
+Hornbill
+Myna|mynah
+Snow monkey|japanese macaque
+Proboscis monkey
+Tarsier
+Slow loris|loris
+Langur
+Golden snub-nosed monkey|snub nosed monkey
+Siamang
+Wild boar|boar
+Sika deer|deer|chital|axis deer|sambar
+Muntjac|barking deer
+Musk deer
+Przewalski's horse|przewalskis horse|wild horse
+Onager|wild ass
+Gaur
+Banteng
+Nilgai
+Blackbuck
+Dhole|asian wild dog
+Jackal|golden jackal
+Lynx
+Pallas's cat|pallas cat|manul
+Fishing cat
+Binturong|bearcat
+Civet
+Raccoon dog|tanuki
+Giant salamander
+Koi|carp
+Mudskipper
+Krait
+Russell's viper|russells viper|viper
+Dugong
+River dolphin|irrawaddy dolphin|ganges river dolphin
+Whale shark
+Sable
+Reindeer
+Ibex
+Markhor
+Argali
+Blue sheep|bharal
+Tibetan antelope|chiru
+Saiga|saiga antelope
+Takin
+Hoopoe
+Kingfisher
+Bulbul
+Mandarin duck
+Swan
+Eagle|philippine eagle|steller's sea eagle
+Vulture
+Owl
+Parrot|parakeet
+Hedgehog
+Porcupine
+Hamster|syrian hamster
+Gerbil|mongolian gerbil
+Jerboa
+Pika
+Marmot
+Flying squirrel|giant squirrel
+Mouse deer|chevrotain
+Babirusa
+Anoa
+Bearded pig
+Asian giant hornet|giant hornet|murder hornet|hornet
+Tarantula
+Scorpion
+Leech
+Firefly
+Cicada
+Mosquito
+Silkworm|silk moth
+Lion|asiatic lion
+Cheetah|asiatic cheetah
+Hyena|striped hyena
+Arctic fox
+Fox|red fox|tibetan fox
+Wolverine
+Moose|elk
+Polar bear
+Walrus
+Seal|baikal seal
+Sea otter|otter
+Snake|rat snake
+Frog|tree frog
+Toad
+Turtle|softshell turtle|sea turtle
+Tortoise
+Lizard|flying lizard|draco
+Flying snake
+Sea snake
+Sturgeon
+Catfish|mekong giant catfish
+Arowana
+Betta|betta fish|siamese fighting fish
+Snakehead
+Archerfish
+Pufferfish|fugu
+Horseshoe crab
+Coconut crab
+Japanese spider crab|spider crab
+Magpie
+Sparrow
+Crow
+Pigeon
+Stork
+Ibis|crested ibis
+Egret
+Heron
+Cormorant
+Pelican
+Flamingo
+Bustard
+Partridge|chukar
+Quail
+Tragopan
+Monal|himalayan monal
+Bee-eater|bee eater
+Sunbird
+Drongo
+Oriole
+Cuckoo|koel
+Falcon|saker falcon
+Kite
+Goral
+Serow
+Tahr|himalayan tahr
+Urial
+Kiang
+Gazelle|goitered gazelle
+Sand cat
+Jungle cat
+Leopard cat
+Marbled cat
+Golden cat|asian golden cat
+Caracal
+Honey badger
+Marten|yellow-throated marten
+Weasel
+Badger|hog badger
+Shrew|tree shrew
+Colugo|flying lemur
+Hoolock|hoolock gibbon
+Douc|douc langur
+Leaf monkey
+""", """
+Kangaroo
+Koala
+Giraffe
+Zebra
+Hippopotamus|hippo
+Gorilla
+Chimpanzee|chimp
+Penguin
+Jaguar
+Sloth
+Llama
+Bison
+Raccoon
+Coyote
+Bald eagle
+Armadillo
+Ostrich
+Emu
+Platypus
+Wombat
+Meerkat
+Wildebeest
+Lemur
+Toucan
+Anaconda
+Capybara
+Skunk
+Grizzly bear|grizzly
+Warthog
+Okapi
+Mandrill
+Aardvark
+Puma|cougar|mountain lion
+Opossum|possum
+Rattlesnake
+Kiwi
+Tasmanian devil
+Dingo
+""")

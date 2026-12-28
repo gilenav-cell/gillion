@@ -965,3 +965,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 139 - Daily Rare day 9 (4 Jan)
 - d_snames 181, d_pre80movies 235, d_nbabigs 209, d_cartoons 215, d_garage 194. Used now also: S names, pre-1980 movies, NBA forwards/centers, cartoon series, garage/shed.
 - 115 questions left (days 10-32).
+
+## Build 140 - Daily Rare day 10 (5 Jan)
+- d_2010ssongs 276, d_newsitcoms 194, d_beachpack 154, d_actresses 263, d_asia 179. Used now also: 2010s songs, sitcoms 2000+, beach packing, actresses, Asian animals.
+- 110 questions left (days 11-32). Bank already has: soccer player, golfer, boxer/MMA, clothing brand, bird, vegetable, hobby, dessert, cocktail, Mexican food.
