@@ -522,6 +522,214 @@ Denny Hulme
 John Force|force
 Travis Pastrana|pastrana
 Ken Block
+Colton Herta|herta
+Scott McLaughlin|mclaughlin
+Marcus Ericsson|ericsson
+Takuma Sato|sato
+Simon Pagenaud|pagenaud
+Ryan Hunter-Reay|ryan hunter reay|hunter-reay
+Alexander Rossi|rossi
+Graham Rahal
+Bobby Rahal|rahal
+Marco Andretti
+Michael Andretti
+Bobby Unser
+Johnny Rutherford|rutherford|lone star jr
+Rick Mears|mears
+Gordon Johncock|johncock
+Tom Sneva|sneva
+Danny Sullivan|sullivan
+Arie Luyendyk|luyendyk
+Eddie Cheever|cheever
+Buddy Lazier|lazier
+Kenny Brack|bräck|brack
+Gil de Ferran|de ferran
+Buddy Rice
+Sam Hornish Jr.|sam hornish|hornish
+Scott Sharp
+Sarah Fisher|fisher
+Lyn St. James|lyn st james
+Janet Guthrie|guthrie
+Simona de Silvestro|de silvestro
+Katherine Legge|legge
+Ed Carpenter
+Conor Daly|daly
+Santino Ferrucci|ferrucci
+Parnelli Jones
+Graham Hill
+Jack Brabham|brabham
+Alberto Ascari|ascari
+Giuseppe Farina|nino farina|farina
+Mike Hawthorn|hawthorn
+Phil Hill
+Dan Gurney|gurney
+John Surtees|surtees
+Bruce McLaren|mclaren
+Jochen Rindt|rindt
+Jacky Ickx|ickx
+Clay Regazzoni|regazzoni
+Ronnie Peterson|peterson
+Jody Scheckter|scheckter
+Alan Jones
+Nelson Piquet|piquet
+Keke Rosberg
+Rene Arnoux|arnoux
+Didier Pironi|pironi
+Riccardo Patrese|patrese
+Michele Alboreto|alboreto
+Gerhard Berger|berger
+Jean Alesi|alesi
+Thierry Boutsen|boutsen
+Mika Salo
+David Coulthard|coulthard|dc
+Eddie Irvine|irvine
+Ralf Schumacher
+Heinz-Harald Frentzen|frentzen
+Giancarlo Fisichella|fisichella
+Jarno Trulli|trulli
+Mark Webber|webber
+Robert Kubica|kubica
+Heikki Kovalainen|kovalainen
+Nick Heidfeld|heidfeld
+Timo Glock|glock
+Kamui Kobayashi|kobayashi
+Pastor Maldonado|maldonado
+Nico Hulkenberg|hülkenberg|hulkenberg|hulk
+Esteban Ocon|ocon
+Daniil Kvyat|kvyat
+Alex Albon|albon
+Yuki Tsunoda|tsunoda
+Zhou Guanyu|guanyu zhou|zhou
+Nyck de Vries|de vries
+Logan Sargeant|sargeant
+Liam Lawson|lawson
+Franco Colapinto|colapinto
+Oliver Bearman|ollie bearman|bearman
+Kimi Antonelli|andrea kimi antonelli|antonelli
+Jack Doohan|doohan
+Isack Hadjar|hadjar
+Gabriel Bortoleto|bortoleto
+Jules Bianchi|bianchi
+Scott Speed
+Johnny Herbert|herbert
+Martin Brundle|brundle
+Derek Warwick
+Anthony Davidson
+Wolfgang von Trips|von trips
+Lella Lombardi|lombardi
+Susie Wolff|wolff
+Jamie Chadwick|chadwick
+Tom Kristensen|kristensen
+Derek Bell
+Hurley Haywood|haywood
+Allan Mcnish|mcnish
+Sebastien Loeb|sébastien loeb|loeb
+Sebastien Ogier|ogier
+Colin McRae|mcrae
+Carlos Sainz Sr.|carlos sainz sr
+Tanner Foust|foust
+Valentino Rossi
+Marc Marquez|márquez|marquez
+Giacomo Agostini|agostini
+Mick Doohan
+Casey Stoner|stoner
+Jorge Lorenzo|lorenzo
+Nicky Hayden|hayden
+Kenny Roberts
+Wayne Rainey|rainey
+Kevin Schwantz|schwantz
+Barry Sheene|sheene
+Ricky Carmichael|carmichael
+Jeremy McGrath|mcgrath
+James Stewart Jr.|bubba stewart
+Evel Knievel|knievel
+Don Garlits|big daddy don garlits|garlits
+Don Prudhomme|prudhomme|the snake
+Shirley Muldowney|muldowney
+Tony Schumacher
+Antron Brown
+Brittany Force
+Ashley Force Hood|ashley force
+Courtney Force
+Erica Enders|enders
+Ron Capps|capps
+Adam Petty
+Buck Baker
+Buddy Baker
+Curtis Turner
+Tim Flock|flock
+Herb Thomas
+Donnie Allison
+Benny Parsons|parsons
+Bobby Isaac
+Geoff Bodine|bodine
+Brett Bodine
+Todd Bodine
+Ernie Irvan|irvan
+Ken Schrader|schrader
+Sterling Marlin|marlin
+Bobby Hamilton
+Ricky Craven|craven
+Jeremy Mayfield|mayfield
+John Andretti
+Kenny Wallace
+Mike Wallace
+Steve Park
+Jimmy Spencer|spencer
+Elliott Sadler|sadler
+Casey Mears
+Brian Vickers|vickers
+David Ragan|ragan
+Regan Smith
+Paul Menard|menard
+Aric Almirola|almirola
+AJ Allmendinger|a.j. allmendinger|allmendinger
+Marcos Ambrose|ambrose
+Trevor Bayne|bayne
+David Reutimann|reutimann
+Ty Dillon
+Erik Jones
+Daniel Suarez|suárez|suarez
+Chase Briscoe|briscoe
+Austin Cindric|cindric
+Cole Custer|custer
+Michael McDowell|mcdowell
+Chris Buescher|buescher
+Ty Gibbs|gibbs
+Noah Gragson|gragson
+Harrison Burton
+Todd Gilliland|gilliland
+Zane Smith
+Carson Hocevar|hocevar
+Josh Berry
+Justin Haley|haley
+Corey LaJoie|lajoie
+Shane van Gisbergen|svg|van gisbergen
+Connor Zilisch|zilisch
+Hailie Deegan|deegan
+Natalie Decker|decker
+Wendell Scott
+Red Byron
+Tiny Lund|lund
+LeeRoy Yarbrough|leeroy yarbrough
+Joe Weatherly|weatherly
+Rex White
+Marvin Panch|panch
+Fred Lorenzen|lorenzen
+Pete Hamilton
+Lake Speed
+Dave Marcis|marcis
+Morgan Shepherd|shepherd
+Dick Trickle|trickle
+Hut Stricklin
+Ron Hornaday Jr.|ron hornaday|hornaday
+Jack Sprague|sprague
+Mike Skinner|skinner
+Ricky Bobby
+Cole Trickle
+Lightning McQueen
+Speed Racer
+Dominic Toretto|dom toretto
 """, ['Name a NASCAR, IndyCar or Formula 1 driver (past or present)'], SP)
 simple('western', """
 Tombstone

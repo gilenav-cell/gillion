@@ -936,6 +936,297 @@ Stacy Keibler
 Torrie Wilson
 Kenny Omega
 MJF
+Bruno Sammartino|sammartino
+Bob Backlund|backlund
+Pedro Morales
+Superstar Billy Graham|billy graham
+Gorgeous George
+Lou Thesz|thesz
+Buddy Rogers|nature boy buddy rogers
+Verne Gagne|gagne
+Nick Bockwinkel|bockwinkel
+Harley Race|race
+Terry Funk|funk
+Dory Funk Jr.|dory funk
+Dustin Rhodes
+Jack Brisco|brisco
+Jerry Brisco
+Bruiser Brody|brody
+Abdullah the Butcher|abdullah
+Stan Hansen|hansen
+Kerry Von Erich|von erich|the von erichs|texas tornado
+Kevin Von Erich
+David Von Erich
+Fritz Von Erich
+Jerry Lawler|jerry the king lawler|the king|lawler
+Don Muraco|muraco
+Greg Valentine|greg the hammer valentine
+Tito Santana|santana
+King Kong Bundy|bundy
+Big John Studd|studd
+Hillbilly Jim
+Koko B. Ware|koko b ware
+Brutus Beefcake|brutus the barber beefcake|beefcake
+Rick Rude|ravishing rick rude
+Bam Bam Bigelow|bigelow
+One Man Gang|akeem
+Big Boss Man|the big boss man
+Earthquake|john tenta
+Typhoon|tugboat
+Tatanka
+Sycho Sid|sid vicious|sid justice|sid
+Jim Neidhart|jim the anvil neidhart|the anvil
+Dynamite Kid
+Bob Holly|hardcore holly
+Bob Orton|cowboy bob orton
+Barry Windham|windham
+Arn Anderson|anderson
+Ole Anderson
+Tully Blanchard|blanchard
+Magnum T.A.|magnum ta
+Nikita Koloff|koloff
+Ivan Koloff
+Road Warrior Animal|animal
+Road Warrior Hawk|hawk
+The Road Warriors|legion of doom|road warriors|lod
+Ron Simmons|faarooq
+Butch Reed
+Scott Steiner|big poppa pump
+Rick Steiner
+The Steiner Brothers|steiner brothers
+Stevie Ray
+Buff Bagwell|bagwell
+Konnan
+Psicosis
+Juventud Guerrera|juventud
+La Parka
+Chavo Guerrero
+Dean Malenko|malenko
+Perry Saturn|saturn
+Billy Kidman|kidman
+Raven
+Sandman|the sandman
+Tommy Dreamer|dreamer
+Sabu
+Taz|tazz
+Bubba Ray Dudley|bully ray
+D-Von Dudley|d von dudley|devon dudley
+The Dudley Boyz|dudley boyz|dudleys
+Spike Dudley
+Rhyno|rhino
+Lance Storm
+Justin Credible
+Shane Douglas
+New Jack
+Balls Mahoney
+Tajiri
+Super Crazy
+Dude Love
+Isaac Yankem
+Val Venis
+The Godfather|godfather|papa shango
+D'Lo Brown|dlo brown
+Ken Shamrock|shamrock
+Dan Severn|severn
+Steve Blackman|blackman
+Al Snow|snow
+Grandmaster Sexay|brian christopher
+Too Cool
+Test
+Albert|a-train|tensai
+Crash Holly
+Gangrel
+The Hardy Boyz|hardy boyz|hardys
+Jazz
+Molly Holly
+Ivory
+Jacqueline
+Sable
+Sunny|tammy sytch
+Victoria
+Gail Kim
+Mickie James|mickie
+Melina
+Beth Phoenix|phoenix
+Michelle McCool|mccool
+Layla
+Kelly Kelly
+Maryse
+Eve Torres|eve
+AJ Lee|aj lee
+Kaitlyn
+Paige
+Natalya
+Naomi|trinity fatu
+Alicia Fox
+Summer Rae
+Emma
+Carmella
+Nia Jax|jax
+Liv Morgan|liv
+Iyo Sky|io shirai
+Dakota Kai
+Shayna Baszler|baszler
+Raquel Rodriguez
+Zelina Vega|vega
+Tiffany Stratton|stratton
+Jade Cargill|cargill
+Toni Storm|timeless toni storm
+Britt Baker|dr. britt baker
+Thunder Rosa
+Jamie Hayter|hayter
+Saraya
+Ruby Soho|ruby riott
+Kris Statlander|statlander
+Willow Nightingale|willow
+Hikaru Shida|shida
+Riho
+Nyla Rose
+Awesome Kong|kharma
+Madusa|alundra blayze
+Bull Nakano|nakano
+The Fabulous Moolah|fabulous moolah|moolah
+Mae Young
+Wendi Richter|richter
+Sensational Sherri|sherri martel
+Miss Elizabeth|elizabeth
+Luna Vachon|luna
+MVP|montel vontavious porter
+Mr. Kennedy|ken kennedy|mr. anderson
+John Morrison|johnny nitro
+Carlito
+Chris Masters
+Charlie Haas|haas
+Muhammad Hassan
+Khali
+Santino Marella|santino
+Hornswoggle
+Finlay|fit finlay
+William Regal|regal
+Cesaro|claudio castagnoli
+Jack Swagger|swagger
+Sin Cara
+Kalisto
+Zack Ryder|matt cardona
+Curt Hawkins
+Xavier Woods|woods
+The New Day|new day
+R-Truth|r truth|ron killings
+Damien Sandow|sandow
+Fandango
+Ryback
+Luke Harper|brodie lee
+Erick Rowan|rowan
+Baron Corbin|corbin
+Rusev|miro
+Big Cass
+Enzo Amore|enzo
+Solo Sikoa|sikoa
+Jacob Fatu|fatu
+Samoa Joe
+Bobby Roode|robert roode
+Austin Aries|aries
+Ilja Dragunov|dragunov
+Damian Priest|priest
+Dominik Mysterio|dominik|dirty dom
+JD McDonagh|mcdonagh
+Bron Breakker|breakker
+Carmelo Hayes|melo
+Trick Williams
+Oba Femi|femi
+Pat McAfee|mcafee
+Bad Bunny
+Karrion Kross|kross
+Austin Theory|theory
+Grayson Waller|waller
+Chad Gable|gable
+Otis
+Ludwig Kaiser|kaiser
+Pete Dunne|butch
+Ridge Holland
+Tyler Bate|bate
+The Young Bucks|young bucks|matt jackson|nick jackson
+Adam Page|hangman adam page|hangman page|hangman
+Adam Cole|cole
+Kyle O'Reilly|kyle oreilly
+Roderick Strong
+Wheeler Yuta|yuta
+Orange Cassidy|cassidy
+Darby Allin|darby
+Jungle Boy|jack perry
+Luchasaurus|killswitch
+Sammy Guevara|guevara
+Ricky Starks|starks
+Will Ospreay|ospreay
+Kazuchika Okada|okada
+Swerve Strickland|swerve
+Keith Lee
+Powerhouse Hobbs|hobbs
+Wardlow
+Eddie Kingston|kingston
+Pac|neville
+Penta|pentagon jr|penta el zero miedo
+Rey Fenix|fénix|fenix
+The Lucha Bros|lucha brothers
+FTR|ftr|dax harwood|cash wheeler|the revival
+The Acclaimed|max caster|anthony bowens
+Hook
+Jeff Jarrett|jarrett|double j
+Christopher Daniels|daniels
+Frankie Kazarian|kazarian
+Abyss
+James Storm
+Chris Sabin|sabin
+Alex Shelley|shelley
+Petey Williams
+Monty Brown
+Hiroshi Tanahashi|tanahashi
+Tetsuya Naito|naito
+Kota Ibushi|ibushi
+Jushin Thunder Liger|jushin liger|liger
+The Great Muta|great muta|keiji mutoh|muta
+Antonio Inoki|inoki
+Giant Baba|baba
+Rikidozan
+Mitsuharu Misawa|misawa
+Kenta Kobashi|kobashi
+Jumbo Tsuruta|tsuruta
+Tiger Mask
+El Santo|santo
+Blue Demon
+Mil Mascaras|mil máscaras
+Mistico|místico
+L.A. Park|la park
+Ultimo Dragon|último dragón
+Hayabusa
+Great Sasuke|the great sasuke
+Onita|atsushi onita
+Minoru Suzuki|suzuki
+Zack Sabre Jr.|zack sabre jr|zsj
+Jay White|switchblade jay white
+Tama Tonga
+Karl Anderson
+Luke Gallows|gallows|doc gallows
+Nacho Libre
+Zeus
+Thunderlips
+Randy "The Ram" Robinson|randy the ram
+Captain Lou Albano|lou albano
+Bobby Heenan|bobby the brain heenan|the brain
+Jimmy Hart|mouth of the south
+Paul Bearer|bearer
+Paul Heyman|heyman
+Mr. Fuji|fuji
+The Grand Wizard
+Freddie Blassie|classy freddie blassie|blassie
+Jim Cornette|cornette
+Mean Gene Okerlund|mean gene|gene okerlund
+Gorilla Monsoon|monsoon
+Jim Ross|good ol jr|jr
+Shane McMahon|shane o mac
+Stephanie McMahon
+Eric Bischoff|bischoff
+Teddy Long|theodore long
 """, ['Name a pro wrestler (WWE, WCW or AEW)'], SP)
 
 # ── Closest ──

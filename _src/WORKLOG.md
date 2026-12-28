@@ -1014,3 +1014,12 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - d27: tvparents, banimals, mfoods, playground, wnames. d28: toms, tfoods, scities, hotelroom, numbersongs. 20 questions left (days 29-32).
 - TOOL: python3 cleanday.py /tmp/days/dNN.py "drop1;drop2" strips note fragments / named items before mkday. Always run it.
 - Dropped from plan: one-word song title, one-word TV title (too open-ended to list).
+
+## Build 159 - DEEPENING PASS (Gil 28 Dec 11:42am: pause Daily days 29-32; deepen all 100 rounds + future Daily lists; 11:44am: go especially deep on RARE, people will type the most obscure answer)
+- deepen_25.py: popstar 135->572, popgroup 101->250, rnbsinger 124->371, director 112->226, author 104->288, tvhost 104->237, model 106->298.
+- deepen2.py now also handles _rare_turn lists (ok block; skips anything in the turned-down block). Run cleanday.py on the spec first (it promotes the next alias when the first part is a note fragment).
+- Anchors: /tmp/anchors.json has last/mid accepted entry per ds (regenerate with the node snippet if /tmp is gone: last accepted idx of prompt.a). Sizes: /tmp/rare_sizes.txt.
+- test_daily.py fails on 28 Dec only because day 2 is the old automatic bank draw (its assert says Daily questions must not be in regular rounds). Not a regression; passes again from day 3.
+- NEXT batches (open-ended people/titles first): scientist, fighter, golfer, racer, wrestler, painter, influencer, famouscanadian, announcer, olympian | guitarist, childstar, coach, qb, nbaplayer, nhlplayer, tvchef, anchor, explorer, worldleader
+  | movie/TV title lists (romcom, hsmovie, actionmovie, superheromovie, sportsmovie, spacemovie, western, 80s/90s movie, animated, xmasmovie, hboshow, netflix, reality, gameshow, broadway, franchise, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong)
+  | then food/brand/things lists under 150, then Closest lists, then the d_ Daily lists (days 3-28). Days 29-32 Rare still to write after.

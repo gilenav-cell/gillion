@@ -2382,6 +2382,199 @@ Brian Cox
 Ptolemy
 Tycho Brahe|brahe
 Francis Bacon
+Edward Teller|teller
+Paul Dirac|dirac
+Wolfgang Pauli|pauli
+Otto Hahn|hahn
+Linus Pauling|pauling
+Alfred Russel Wallace|wallace
+Dian Fossey|fossey
+E.O. Wilson|eo wilson|edward o. wilson
+Richard Dawkins|dawkins
+Stephen Jay Gould|gould
+Brian Greene|greene
+Kip Thorne|thorne
+Roger Penrose|penrose
+Edmond Halley|halley
+William Herschel|herschel
+Caroline Herschel
+Christiaan Huygens|huygens
+Antonie van Leeuwenhoek|leeuwenhoek
+Joseph Lister|lister
+Robert Koch|koch
+Ignaz Semmelweis|semmelweis
+Florence Nightingale|nightingale
+William Harvey|harvey
+Andreas Vesalius|vesalius
+Galen
+Avicenna|ibn sina
+Alhazen|ibn al-haytham
+Al-Khwarizmi|al khwarizmi
+Hypatia
+Eratosthenes
+Democritus
+Thales
+Gottfried Leibniz|leibniz
+Leonhard Euler|euler
+Carl Friedrich Gauss|gauss
+Pierre de Fermat|fermat
+Bernhard Riemann|riemann
+Henri Poincare|poincaré|poincare
+David Hilbert|hilbert
+Kurt Godel|gödel|godel
+Emmy Noether|noether
+Srinivasa Ramanujan|ramanujan
+John von Neumann|von neumann
+Claude Shannon|shannon
+Dorothy Vaughan
+Mary Jackson
+Vint Cerf|cerf
+Dennis Ritchie|ritchie
+Linus Torvalds|torvalds
+Steve Wozniak|wozniak|woz
+George Stephenson|stephenson
+John Deere
+Elias Howe
+Isaac Singer
+Louis Daguerre|daguerre
+The Lumiere Brothers|lumière brothers|lumiere brothers
+John Logie Baird|baird
+Lee de Forest|de forest
+Edwin Armstrong
+William Shockley|shockley
+Jack Kilby|kilby
+Robert Noyce|noyce
+Gordon Moore
+Rudolf Diesel|diesel
+Karl Benz|benz
+Gottlieb Daimler|daimler
+Nikolaus Otto|otto
+Ferdinand Porsche|porsche
+Charles Kettering|kettering
+Igor Sikorsky|sikorsky
+Robert Goddard|goddard
+Wernher von Braun|von braun
+Sergei Korolev|korolev
+Frank Whittle|whittle
+Lewis Latimer|latimer
+Granville Woods
+Elijah McCoy|mccoy
+Madam C.J. Walker|madam cj walker|cj walker
+Lonnie Johnson
+Percy Julian|julian
+Charles Drew
+Daniel Hale Williams
+Benjamin Banneker|banneker
+Josephine Cochrane|cochrane
+Mary Anderson
+Stephanie Kwolek|kwolek
+Ruth Handler|handler
+Margaret Hamilton
+Barbara McClintock|mcclintock
+Dorothy Hodgkin|hodgkin
+Jocelyn Bell Burnell|bell burnell
+Vera Rubin|rubin
+Jennifer Doudna|doudna
+Katalin Kariko|karikó|kariko
+Tu Youyou
+Frances Arnold
+Temple Grandin|grandin
+Sylvia Earle|earle
+Jacques Cousteau|cousteau
+David Attenborough|attenborough
+Louis Leakey|leakey
+Mary Leakey
+Margaret Mead|mead
+Carl Jung|jung
+B.F. Skinner|bf skinner|skinner
+Jean Piaget|piaget
+Alfred Kinsey|kinsey
+Noam Chomsky|chomsky
+Humphry Davy|davy
+Joseph Priestley|priestley
+Henry Cavendish|cavendish
+Amedeo Avogadro|avogadro
+Luigi Galvani|galvani
+James Joule|joule
+Anders Celsius|celsius
+Daniel Fahrenheit|fahrenheit
+Wilhelm Rontgen|röntgen|roentgen|rontgen
+Henri Becquerel|becquerel
+Pierre Curie
+J.J. Thomson|jj thomson
+James Chadwick|chadwick
+Ernest Lawrence|lawrence
+Glenn Seaborg|seaborg
+Hans Bethe|bethe
+Murray Gell-Mann|gell-mann|gell mann
+Peter Higgs|higgs
+Subrahmanyan Chandrasekhar|chandrasekhar
+C.V. Raman|cv raman|raman
+Satyendra Nath Bose|bose
+Jagadish Chandra Bose
+Homi Bhabha|bhabha
+A.P.J. Abdul Kalam|abdul kalam|kalam
+Hideki Yukawa|yukawa
+Shinya Yamanaka|yamanaka
+Andrei Sakharov|sakharov
+Lev Landau|landau
+Mikhail Lomonosov|lomonosov
+Alexander von Humboldt|humboldt
+Georges Cuvier|cuvier
+Jean-Baptiste Lamarck|lamarck
+Charles Lyell|lyell
+James Hutton|hutton
+Alfred Wegener|wegener
+Mary Anning|anning
+Louis Agassiz|agassiz
+John James Audubon|audubon
+Luther Burbank|burbank
+Norman Borlaug|borlaug
+Fritz Haber|haber
+Frederick Banting|banting
+Christiaan Barnard|barnard
+Virginia Apgar|apgar
+Elizabeth Blackwell|blackwell
+Paul Ehrlich|ehrlich
+Walter Reed|reed
+Albert Sabin|sabin
+Craig Venter|venter
+Francis Collins|collins
+Stephen Wolfram|wolfram
+Andrew Wiles|wiles
+Terence Tao|tao
+John Nash|nash
+Benoit Mandelbrot|mandelbrot
+Edward Lorenz|lorenz
+Freeman Dyson|dyson
+James Dyson
+Dean Kamen|kamen
+Ray Kurzweil|kurzweil
+Geoffrey Hinton|hinton
+Demis Hassabis|hassabis
+Fei-Fei Li
+Sam Altman|altman
+Larry Page|page
+Sergey Brin|brin
+Mark Zuckerberg|zuckerberg
+Jeff Bezos|bezos
+Doc Brown|emmett brown
+Dr. Frankenstein|victor frankenstein|frankenstein
+Tony Stark|iron man
+Bruce Banner
+Professor Frink|frink
+Dexter
+Jimmy Neutron
+Rick Sanchez|rick
+Sheldon Cooper|sheldon
+Walter White
+Mr. Wizard|mr wizard|don herbert
+Beakman
+Ms. Frizzle|miss frizzle|the frizz
+Bunsen Honeydew|dr. bunsen honeydew
+Beaker
+Egon Spengler|egon
+Q|q from james bond
 """, ['Name a famous scientist or inventor'], SCI)
 simple('author', """
 Stephen King
@@ -3034,6 +3227,250 @@ Pernell Whitaker|whitaker
 Hector Camacho|camacho
 Prince Naseem Hamed|naseem hamed
 Ricky Hatton|hatton
+Max Baer|baer
+James J. Braddock|cinderella man
+Jersey Joe Walcott|walcott
+Floyd Patterson|patterson
+Ingemar Johansson|johansson
+Ken Norton|norton
+Leon Spinks|spinks
+Michael Spinks
+Gerry Cooney|cooney
+Earnie Shavers|shavers
+Michael Moorer|moorer
+Ray Mercer|mercer
+Tommy Morrison
+Andrew Golota|golota
+Hasim Rahman|rahman
+Shannon Briggs|briggs
+Chris Byrd
+John Ruiz|ruiz
+David Haye|haye
+Dillian Whyte|whyte
+Joseph Parker|parker
+Andy Ruiz Jr.|andy ruiz
+Daniel Dubois|dubois
+Zhilei Zhang
+Jarrell Miller|big baby miller
+Luis Ortiz
+Derek Chisora|chisora
+Alexander Povetkin|povetkin
+Nikolai Valuev|valuev
+Primo Carnera|carnera
+Rocky Graziano|graziano
+Tony Zale|zale
+Carmen Basilio|basilio
+Emile Griffith|griffith
+Carlos Monzon|monzón|monzon
+Jermain Taylor
+Kelly Pavlik|pavlik
+Sergio Martinez
+Miguel Cotto|cotto
+Antonio Margarito|margarito
+Shane Mosley|sugar shane mosley|mosley
+Zab Judah|judah
+Vinny Paz|vinny pazienza|pazienza
+Ray Mancini|boom boom mancini|mancini
+Alexis Arguello|argüello|arguello
+Aaron Pryor|pryor
+Wilfred Benitez|benítez|benitez
+Wilfredo Gomez|gómez
+Salvador Sanchez|sánchez
+Ruben Olivares
+Eder Jofre
+Carlos Zarate
+Julio Cesar Chavez Jr.|chavez jr
+Erik Morales|morales
+Marco Antonio Barrera|barrera
+Juan Manuel Marquez|márquez|marquez
+Israel Vazquez
+Rafael Marquez
+Joe Calzaghe|calzaghe
+Carl Froch|froch
+Chris Eubank|eubank
+Chris Eubank Jr.|eubank jr
+Nigel Benn|benn
+Conor Benn
+Barry McGuigan|mcguigan
+Frank Bruno|bruno
+Henry Cooper|cooper
+Amir Khan|khan
+Kell Brook|brook
+Josh Taylor
+Carl Frampton|frampton
+Amanda Serrano|serrano
+Christy Martin|martin
+Ann Wolfe|wolfe
+Cecilia Braekhus|brækhus
+Mikaela Mayer|mayer
+Savannah Marshall
+Errol Spence Jr.|errol spence|spence
+Shawn Porter|porter
+Keith Thurman|thurman
+Danny Garcia
+Devin Haney|haney
+Shakur Stevenson|stevenson
+Teofimo Lopez|teófimo lópez|teofimo
+Vasiliy Lomachenko|loma
+Roman Gonzalez|chocolatito
+Dmitry Bivol|bivol
+Artur Beterbiev|beterbiev
+David Benavidez|benavidez
+Caleb Plant|plant
+Jermell Charlo|charlo
+Jermall Charlo
+Jaron Ennis|boots ennis
+Tim Tszyu|tszyu
+Kostya Tszyu
+Jeff Fenech|fenech
+Lionel Rose
+Jeff Horn|horn
+Sergey Kovalev|kovalev
+Andre Ward
+Adonis Stevenson
+Jean Pascal|pascal
+Lucian Bute|bute
+George Chuvalo|chuvalo
+Trevor Berbick|berbick
+Donovan Ruddock|razor ruddock
+Tim Witherspoon|witherspoon
+Pinklon Thomas
+Tony Tucker
+Bonecrusher Smith|james bonecrusher smith
+Peter Mcneeley|mcneeley
+Tex Cobb|randall tex cobb
+Chuck Wepner|wepner
+Jerry Quarry|quarry
+Oscar Bonavena|bonavena
+Jimmy Ellis
+Bob Foster
+Dick Tiger
+Nino Benvenuti|benvenuti
+Willie Pep|pep
+Sandy Saddler|saddler
+Benny Leonard
+Harry Greb|greb
+Mickey Walker
+Stanley Ketchel|ketchel
+Jim Corbett|gentleman jim corbett|corbett
+John L. Sullivan|john l sullivan
+Bob Fitzsimmons|fitzsimmons
+Jim Jeffries|james j. jeffries|jeffries
+Jess Willard|willard
+Georges Carpentier|carpentier
+Luis Firpo|firpo
+Logan Paul
+KSI|ksi
+Tommy Fury
+Mike Perry
+Rickson Gracie
+Frank Shamrock
+Dan Severn|severn
+Tank Abbott|abbott
+Mark Coleman|coleman
+Bas Rutten|rutten
+Kazushi Sakuraba|sakuraba
+Wanderlei Silva
+Mirko Cro Cop|cro cop|mirko filipovic
+Antonio Rodrigo Nogueira|minotauro|big nog
+Mauricio Rua|shogun rua|shogun
+Lyoto Machida|machida
+Rashad Evans|evans
+Stephan Bonnar|bonnar
+Vitor Belfort|belfort
+Rich Franklin|franklin
+Matt Serra|serra
+Frank Mir|mir
+Tim Sylvia|sylvia
+Andrei Arlovski|arlovski
+Junior dos Santos|jds|dos santos
+Fabricio Werdum|werdum
+Ciryl Gane|gane
+Tom Aspinall|aspinall
+Derrick Lewis
+Alistair Overeem|overeem
+Mark Hunt|hunt
+Roy Nelson|big country
+Kimbo Slice|kimbo
+Bob Sapp|sapp
+Luke Rockhold|rockhold
+Chris Weidman|weidman
+Robert Whittaker|whittaker
+Sean Strickland|strickland
+Dricus du Plessis|du plessis|dricus
+Khamzat Chimaev|chimaev|khamzat
+Leon Edwards
+Belal Muhammad
+Robbie Lawler|lawler
+Tyron Woodley|woodley
+Stephen Thompson|wonderboy
+Carlos Condit|condit
+Donald Cerrone|cowboy cerrone|cerrone
+Ilia Topuria|topuria
+T.J. Dillashaw|tj dillashaw|dillashaw
+Cody Garbrandt|garbrandt
+Henry Cejudo|cejudo
+Merab Dvalishvili|merab
+Aljamain Sterling|sterling
+Petr Yan|yan
+Brandon Moreno|moreno
+Deiveson Figueiredo|figueiredo
+Benson Henderson
+Anthony Pettis|pettis
+Eddie Alvarez|alvarez
+Michael Chandler|chandler
+Bo Nickal|nickal
+Glover Teixeira|teixeira
+Jan Blachowicz|blachowicz
+Jiri Prochazka|prochazka
+Jamahal Hill
+Magomed Ankalaev|ankalaev
+Alexander Gustafsson|gustafsson
+Anthony Johnson|rumble johnson
+Cris Cyborg|cyborg
+Miesha Tate|tate
+Joanna Jedrzejczyk|joanna
+Rose Namajunas|namajunas|thug rose
+Zhang Weili|weili zhang|weili
+Valentina Shevchenko|shevchenko
+Julianna Pena|peña|pena
+Kayla Harrison|harrison
+Paige VanZant|vanzant
+Gina Carano|carano
+Cat Zingano|zingano
+Carla Esparza|esparza
+Tatiana Suarez
+Alexa Grasso|grasso
+Mackenzie Dern|dern
+Raquel Pennington
+Liz Carmouche|carmouche
+Sage Northcutt|northcutt
+CM Punk|cm punk
+Bobby Lashley
+Herschel Walker
+Jose Canseco
+Buakaw|buakaw banchamek
+Saenchai
+Rodtang|rodtang jitmuangnon
+Giorgio Petrosyan|petrosyan
+Ernesto Hoost|hoost
+Peter Aerts|aerts
+Semmy Schilt|schilt
+Remy Bonjasky|bonjasky
+Badr Hari|hari
+Rico Verhoeven|verhoeven
+Masato
+Andy Hug|hug
+Benny Urquidez|benny the jet
+Bill Wallace|superfoot wallace
+Don Wilson|don the dragon wilson
+Chuck Norris|norris
+Bruce Lee
+Rocky Balboa|rocky
+Apollo Creed|creed
+Ivan Drago|drago
+Clubber Lang
+Adonis Creed
 Butterbean
 """, ['Name a famous boxer or MMA fighter'], SP)
 simple('royal', """

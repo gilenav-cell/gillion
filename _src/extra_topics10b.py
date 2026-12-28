@@ -2715,4 +2715,182 @@ José María Olazábal|olazabal|jose maria olazabal
 Old Tom Morris|tom morris
 Harry Vardon|vardon
 Francis Ouimet|ouimet
+Young Tom Morris
+Tommy Armour|armour
+Henry Cotton
+Peter Thomson
+Bobby Locke|locke
+Roberto De Vicenzo|de vicenzo
+Billy Casper|casper
+Julius Boros|boros
+Cary Middlecoff|middlecoff
+Jimmy Demaret|demaret
+Lloyd Mangrum|mangrum
+Ken Venturi|venturi
+Tony Lema|lema
+Doug Sanders
+Gay Brewer
+Bob Charles
+Tony Jacklin|jacklin
+Lee Elder|elder
+Charlie Sifford|sifford
+Calvin Peete|peete
+Tom Weiskopf|weiskopf
+Hubert Green
+Dave Stockton|stockton
+Larry Nelson
+Paul Azinger|azinger|zinger
+Mark O'Meara|mark omeara|o'meara
+Corey Pavin|pavin
+Steve Elkington|elkington
+Jeff Sluman|sluman
+Lee Janzen|janzen
+Tom Lehman|lehman
+Justin Leonard|leonard
+David Toms|toms
+Rich Beem|beem
+Shaun Micheel|micheel
+Ben Curtis
+Todd Hamilton
+Y.E. Yang|ye yang|yang
+Trevor Immelman|immelman
+Geoff Ogilvy|ogilvy
+Michael Campbell
+Nick Price|price
+Sandy Lyle|lyle
+Ian Woosnam|woosnam|woosie
+Paul McGinley|mcginley
+Graeme McDowell|mcdowell|gmac
+Paul Lawrie|lawrie
+Luke Donald|donald
+Paul Casey|casey
+Tyrrell Hatton|hatton
+Matt Fitzpatrick|fitzpatrick
+Danny Willett|willett
+Robert MacIntyre|macintyre|bob macintyre
+Alex Noren|noren
+Thomas Bjorn|bjørn|bjorn
+Nicolai Hojgaard|højgaard|hojgaard
+Miguel Angel Jimenez|jiménez|jimenez
+Francesco Molinari|molinari
+Edoardo Molinari
+Matteo Manassero|manassero
+Charl Schwartzel|schwartzel
+Branden Grace|grace
+Marc Leishman|leishman
+Stuart Appleby|appleby
+Robert Allenby|allenby
+Steve Stricker|stricker
+Jason Dufner|dufner
+Jimmy Walker
+Kevin Kisner|kisner
+Billy Horschel|horschel
+Brandt Snedeker|snedeker
+Hunter Mahan|mahan
+Gary Woodland|woodland
+Sam Burns|burns
+Sahith Theegala|theegala
+Sungjae Im|im
+Si Woo Kim
+K.J. Choi|kj choi|choi
+Ryo Ishikawa|ishikawa
+Jumbo Ozaki|ozaki
+Isao Aoki|aoki
+Shigeki Maruyama|maruyama
+Thongchai Jaidee|jaidee
+Jeev Milkha Singh
+Anirban Lahiri|lahiri
+Joaquin Niemann|niemann
+Carlos Ortiz
+Abraham Ancer|ancer
+Emiliano Grillo|grillo
+Camilo Villegas|villegas
+Jhonattan Vegas|vegas
+Sepp Straka|straka
+Russell Henley|henley
+Harris English
+Corey Conners|conners
+Nick Taylor
+Mackenzie Hughes
+Adam Hadwin|hadwin
+Taylor Pendrith|pendrith
+Akshay Bhatia|bhatia
+Nick Dunlap|dunlap
+Ben Griffin
+J.J. Spaun|jj spaun|spaun
+Denny McCarthy
+Aaron Rai|rai
+Davis Riley
+Talor Gooch|gooch
+Harold Varner III|harold varner
+Charles Howell III|charles howell
+Pat Perez
+Kevin Na|na
+Anthony Kim
+Boo Weekley|weekley
+John Daly Ii
+Charlie Woods
+Notah Begay III|notah begay|begay
+Casey Martin
+Moe Norman
+Ky Laffoon
+Patty Berg|berg
+Louise Suggs|suggs
+Mickey Wright|wright
+Kathy Whitworth|whitworth
+JoAnne Carner|carner
+Pat Bradley
+Betsy King
+Patty Sheehan|sheehan
+Amy Alcott|alcott
+Beth Daniel
+Juli Inkster|inkster
+Laura Davies|davies
+Dottie Pepper|pepper
+Meg Mallon|mallon
+Morgan Pressel|pressel
+Cristie Kerr|kerr
+Stacy Lewis
+Brittany Lincicome|lincicome
+Jessica Korda
+Danielle Kang|kang
+Jin Young Ko|ko jin-young
+Sei Young Kim
+So Yeon Ryu|ryu
+Na Yeon Choi
+Jiyai Shin|shin
+Ariya Jutanugarn|jutanugarn
+Moriya Jutanugarn
+Atthaya Thitikul|jeeno thitikul|thitikul
+Minjee Lee
+Hannah Green
+Lilia Vu|vu
+Yuka Saso|saso
+Nasa Hataoka|hataoka
+Ayaka Furue|furue
+Ai Miyazato|miyazato
+Yani Tseng|tseng
+Shanshan Feng|feng
+Ruoning Yin|yin
+Celine Boutier|boutier
+Georgia Hall
+Leona Maguire|maguire
+Suzann Pettersen|pettersen
+Anna Nordqvist|nordqvist
+Carlota Ciganda|ciganda
+Azahara Munoz
+Allisen Corpuz|corpuz
+Angel Yin
+Jennifer Kupcho|kupcho
+Ally Ewing
+Megan Khang|khang
+Andrea Lee
+Lauren Coughlin|coughlin
+Happy Gilmore
+Shooter McGavin|shooter
+Tin Cup|roy mcavoy
+Bagger Vance
+Ty Webb
+Carl Spackler
+Judge Smails
 """, ['Name a famous golfer (men or women, any era)'], SP)

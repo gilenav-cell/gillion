@@ -5466,6 +5466,214 @@ Faith Ringgold
 Shepard Fairey
 KAWS|kaws
 Wyland
+Sandro Botticelli
+Masaccio
+Piero della Francesca
+Paolo Uccello|uccello
+Andrea Mantegna|mantegna
+Giovanni Bellini|bellini
+Giorgione
+Correggio
+Parmigianino
+Veronese|paolo veronese
+Tiepolo|giovanni battista tiepolo
+Guido Reni|reni
+Annibale Carracci|carracci
+Rogier van der Weyden|van der weyden
+Hans Memling|memling
+Pieter Bruegel the Elder
+Lucas Cranach|cranach
+Matthias Grunewald|grünewald|grunewald
+Jan Steen|steen
+Pieter de Hooch|de hooch
+Jacob van Ruisdael|ruisdael
+Judith Leyster|leyster
+Rachel Ruysch|ruysch
+Nicolas Poussin
+Claude Lorrain|lorrain
+Georges de La Tour|de la tour
+Jean-Antoine Watteau|watteau
+Francois Boucher|boucher
+Jean-Honore Fragonard
+Jean-Baptiste-Simeon Chardin|chardin
+Elisabeth Vigee Le Brun|vigée le brun|vigee le brun
+Jean-Auguste-Dominique Ingres
+Theodore Gericault|géricault|gericault
+Eugene Delacroix
+Gustave Courbet
+Jean-Francois Millet
+Camille Corot|corot
+Honore Daumier|daumier
+Rosa Bonheur|bonheur
+William-Adolphe Bouguereau|bouguereau
+Jean-Leon Gerome|gérôme|gerome
+Edouard Manet
+Camille Pissarro
+Alfred Sisley|sisley
+Gustave Caillebotte|caillebotte
+Eva Gonzales
+Georges Seurat
+Paul Signac|signac
+Henri de Toulouse-Lautrec
+Pierre Bonnard|bonnard
+Edouard Vuillard|vuillard
+Odilon Redon|redon
+Gustave Moreau|moreau
+Andre Derain|derain
+Maurice de Vlaminck|vlaminck
+Raoul Dufy|dufy
+Georges Braque
+Juan Gris|gris
+Fernand Leger|léger|leger
+Robert Delaunay|delaunay
+Sonia Delaunay
+Marcel Duchamp
+Francis Picabia|picabia
+Amedeo Modigliani
+Chaim Soutine|soutine
+Giorgio De Chirico|de chirico
+Umberto Boccioni|boccioni
+Giorgio Morandi|morandi
+Oskar Kokoschka|kokoschka
+Ernst Ludwig Kirchner|kirchner
+Franz Marc|marc
+August Macke|macke
+Emil Nolde|nolde
+Max Beckmann|beckmann
+Otto Dix|dix
+George Grosz|grosz
+Kazimir Malevich
+Theo Van Doesburg|van doesburg
+Joan Miro|joan miró
+Yves Tanguy|tanguy
+Paul Delvaux|delvaux
+Leonora Carrington|carrington
+Remedios Varo|varo
+Dorothea Tanning|tanning
+Bridget Riley|riley
+Peter Blake
+Frank Auerbach|auerbach
+L.S. Lowry|ls lowry|lowry
+Stanley Spencer
+J.M.W. Turner|jmw turner
+Joshua Reynolds|reynolds
+William Hogarth|hogarth
+George Stubbs|stubbs
+John Everett Millais|millais
+Dante Gabriel Rossetti|rossetti
+William Holman Hunt
+Edward Burne-Jones|burne-jones
+John William Waterhouse|waterhouse
+Lawrence Alma-Tadema|alma-tadema
+Frederic Leighton|leighton
+James McNeill Whistler
+Frederic Edwin Church|frederic church|church
+Thomas Moran|moran
+George Caleb Bingham|bingham
+John Singleton Copley|copley
+Benjamin West
+Charles Willson Peale|peale
+John Trumbull|trumbull
+Emanuel Leutze|leutze
+Frederic Remington|remington
+Charles M. Russell|charles russell
+George Catlin|catlin
+Childe Hassam|hassam
+William Merritt Chase|chase
+Robert Henri|henri
+George Bellows|bellows
+John Sloan|sloan
+Marsden Hartley|hartley
+Charles Demuth|demuth
+Stuart Davis
+Arthur Dove|dove
+John Steuart Curry
+Jamie Wyeth
+Horace Pippin|pippin
+Romare Bearden|bearden
+Alma Thomas
+Kerry James Marshall
+Kara Walker
+Mark Bradford
+Franz Kline|kline
+Robert Motherwell|motherwell
+Barnett Newman|newman
+Clyfford Still|still
+Arshile Gorky|gorky
+Hans Hofmann|hofmann
+Joan Mitchell|mitchell
+Agnes Martin
+James Rosenquist|rosenquist
+Tom Wesselmann|wesselmann
+Wayne Thiebaud|thiebaud
+Ed Ruscha|ruscha
+Richard Diebenkorn|diebenkorn
+Frank Stella|stella
+Ellsworth Kelly|kelly
+Josef Albers|albers
+Ad Reinhardt|reinhardt
+Sol LeWitt|lewitt
+Chuck Close|close
+Alex Katz|katz
+Philip Guston|guston
+Anselm Kiefer|kiefer
+Sigmar Polke|polke
+Georg Baselitz|baselitz
+Neo Rauch|rauch
+Yoshitomo Nara|nara
+Hiroshige|utagawa hiroshige
+Utamaro|kitagawa utamaro
+Sesshu|sesshū toyo
+Zhang Daqian
+Qi Baishi
+Xu Beihong
+Ai Weiwei
+Raja Ravi Varma|ravi varma
+M.F. Husain|mf husain|husain
+Amrita Sher-Gil|sher-gil
+Rufino Tamayo|tamayo
+Wifredo Lam|lam
+Tarsila do Amaral|tarsila
+Roberto Matta|matta
+Joaquin Sorolla|sorolla
+Francisco de Zurbaran|zurbarán|zurbaran
+Bartolome Esteban Murillo|murillo
+Jusepe de Ribera|ribera
+Antoni Tapies|tàpies|tapies
+Ilya Repin|repin
+Ivan Aivazovsky|aivazovsky
+Ivan Shishkin|shishkin
+Andrei Rublev|rublev
+Natalia Goncharova|goncharova
+Caspar David Friedrich|friedrich
+Arnold Bocklin|böcklin
+Ferdinand Hodler|hodler
+Akseli Gallen-Kallela|gallen-kallela
+Anders Zorn|zorn
+Carl Larsson|larsson
+Vilhelm Hammershoi|hammershøi|hammershoi
+Alphonse Mucha|mucha
+Tom Thomson
+Emily Carr|carr
+Lawren Harris
+Sidney Nolan|nolan
+Arthur Boyd
+Damien Hirst|hirst
+Jeff Koons|koons
+Margaret Keane|keane
+Patrick Nagel|nagel
+Alex Grey
+H.R. Giger|hr giger|giger
+Frank Frazetta|frazetta
+Boris Vallejo|vallejo
+George W. Bush|george bush
+Winston Churchill|churchill
+Tony Bennett
+Bob Dylan
+Jim Carrey
+Sylvester Stallone|stallone
+Anthony Hopkins
+William Alexander|bill alexander
 """, ['Name a famous painter'], MIX)
 simple('parks', """
 Leslie Knope|leslie
