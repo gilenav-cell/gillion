@@ -960,6 +960,312 @@ Seussical
 Titanic
 Ragtime
 Show Boat|showboat
+Aida
+Annie Get Your Gun
+Assassins
+Passion
+Starlight Express
+Sunset Boulevard|sunset blvd
+Camelot
+Brigadoon
+How to Succeed in Business Without Really Trying|how to succeed
+The Pajama Game|pajama game
+Purlie
+Ain't Misbehavin'|aint misbehavin
+Sophisticated Ladies
+La Cage aux Folles
+Nine
+Big River
+The Mystery of Edwin Drood|drood
+Me and My Girl
+Chess
+City of Angels
+Grand Hotel
+The Will Rogers Follies|will rogers follies
+The Secret Garden|secret garden
+Crazy for You
+Falsettos
+Kiss of the Spider Woman
+Tommy|the who's tommy
+Parade
+Jekyll & Hyde|jekyll and hyde
+The Scarlet Pimpernel|scarlet pimpernel
+Footloose
+Fosse
+Contact
+The Full Monty|full monty
+Urinetown
+Movin' Out|movin out
+The Light in the Piazza|light in the piazza
+The 25th Annual Putnam County Spelling Bee|25th annual putnam county spelling bee|spelling bee
+Dirty Rotten Scoundrels
+The Drowsy Chaperone|drowsy chaperone
+Grey Gardens
+Curtains
+Xanadu
+Young Frankenstein
+The Addams Family|addams family
+Million Dollar Quartet
+Fela!|fela
+Catch Me If You Can
+Sister Act
+Priscilla, Queen of the Desert|priscilla queen of the desert
+Spider-Man: Turn Off the Dark|turn off the dark
+Nice Work If You Can Get It
+Bring It On: The Musical|bring it on
+Matilda the Musical
+A Gentleman's Guide to Love and Murder|gentlemans guide to love and murder
+Beautiful: The Carole King Musical|beautiful
+If/Then|if then
+The Bridges of Madison County|bridges of madison county
+Something Rotten!|something rotten
+An American in Paris|american in paris
+On Your Feet!|on your feet
+Bright Star
+Shuffle Along
+Natasha, Pierre & the Great Comet of 1812|the great comet|great comet
+Groundhog Day
+Bandstand
+A Bronx Tale|bronx tale
+Charlie and the Chocolate Factory
+Once on This Island
+Summer: The Donna Summer Musical|summer
+Pretty Woman
+The Prom|prom
+Be More Chill
+King Kong
+Ain't Too Proud|aint too proud
+Tootsie
+Tina: The Tina Turner Musical
+The Lightning Thief|lightning thief
+Girl from the North Country
+Diana
+Mrs. Doubtfire
+A Strange Loop|strange loop
+Paradise Square
+Mr. Saturday Night
+Shucked
+New York, New York|new york new york
+Back to the Future: The Musical
+Here Lies Love
+Once Upon a One More Time
+Harmony
+How to Dance in Ohio
+The Notebook|notebook
+Water for Elephants
+Suffs
+The Great Gatsby|great gatsby
+Illinoise
+Lempicka
+The Heart of Rock and Roll|heart of rock and roll
+A Wonderful World|wonderful world
+Tammy Faye
+Death Becomes Her
+Maybe Happy Ending
+Elf|elf the musical
+Swept Away
+Redwood
+Buena Vista Social Club
+Operation Mincemeat
+Smash
+Boop! The Musical|boop
+Real Women Have Curves
+Dead Outlaw
+Just in Time
+Floyd Collins
+The Queen of Versailles|queen of versailles
+The Last Five Years|last five years
+Heathers: The Musical
+Bat Out of Hell
+Bombay Dreams
+The Woman in White|woman in white
+By Jeeves
+Song and Dance
+Aspects of Love
+Bad Cinderella
+The Pirate Queen|pirate queen
+A Tale of Two Cities|tale of two cities
+Dracula, the Musical|dracula the musical
+Wonderland
+Bonnie & Clyde|bonnie and clyde
+Big Fish
+Rocky|rocky the musical
+Doctor Zhivago
+Finding Neverland
+Amazing Grace
+Tuck Everlasting
+American Psycho
+Amelie|amélie
+War Paint
+Escape to Margaritaville|margaritaville
+Head Over Heels
+Gettin' the Band Back Together|gettin the band back together
+The Cher Show|cher show
+Flying Over Sunset
+Caroline, or Change|caroline or change
+The Wild Party|wild party
+Marie Christine
+James Joyce's The Dead|the dead
+Swing!|swing
+Saturday Night Fever
+Jane Eyre
+A Class Act|class act
+Bells Are Ringing
+Sweet Smell of Success
+Thou Shalt Not
+Amour
+A Year with Frog and Toad|year with frog and toad
+Taboo
+The Boy from Oz|boy from oz
+Wonderful Town
+Never Gonna Dance
+Brooklyn
+Good Vibrations
+All Shook Up
+Lennon
+In My Life
+Chitty Chitty Bang Bang
+Lestat
+Hot Feet
+Ring of Fire
+The Wedding Singer|wedding singer
+High Fidelity
+The Times They Are A-Changin'|the times they are a-changin
+LoveMusik|lovemusik
+A Catered Affair|catered affair
+Cry-Baby|cry baby
+13
+[title of show]|title of show
+9 to 5|nine to five
+Come Fly Away
+The Scottsboro Boys|scottsboro boys
+Women on the Verge of a Nervous Breakdown
+The People in the Picture
+Baby It's You!|baby its you
+Lysistrata Jones
+Leap of Faith
+Ghost|ghost the musical
+Chaplin
+Scandalous
+Hands on a Hardbody
+Motown: The Musical|motown the musical|motown
+First Date
+Soul Doctor
+A Night with Janis Joplin|night with janis joplin
+After Midnight
+Bullets Over Broadway
+Holler If Ya Hear Me
+The Last Ship|last ship
+Honeymoon in Vegas
+It Shoulda Been You
+The Visit|visit
+Allegiance
+Disaster!|disaster
+Holiday Inn
+In Transit
+Prince of Broadway
+Rocktopia
+Porgy and Bess
+Of Thee I Sing
+Pal Joey
+Babes in Arms
+On the Town
+Finian's Rainbow|finians rainbow
+Paint Your Wagon
+The Most Happy Fella|most happy fella
+Candide
+Li'l Abner|lil abner
+Flower Drum Song
+Once Upon a Mattress
+Fiorello!|fiorello
+The Unsinkable Molly Brown|unsinkable molly brown
+Carnival!|carnival
+Stop the World – I Want to Get Off|stop the world i want to get off
+She Loves Me
+110 in the Shade
+Half a Sixpence
+On a Clear Day You Can See Forever
+Sweet Charity
+Mame
+The Apple Tree|apple tree
+I Do! I Do!|i do i do
+You're a Good Man, Charlie Brown|youre a good man charlie brown
+Zorba
+Promises, Promises|promises promises
+1776
+Applause
+Two Gentlemen of Verona
+Seesaw
+Raisin
+Shenandoah
+The Rocky Horror Show|rocky horror show|rocky horror
+Pacific Overtures
+On the Twentieth Century
+Barnum
+They're Playing Our Song|theyre playing our song
+Sugar Babies
+Woman of the Year
+The Pirates of Penzance|pirates of penzance
+Baby
+The Tap Dance Kid|tap dance kid
+The Rink|rink
+Singin' in the Rain|singin in the rain
+Smile
+Rags
+Starmites
+Five Guys Named Moe
+Jelly's Last Jam|jellys last jam
+Blood Brothers
+A Grand Night for Singing
+Victor/Victoria|victor victoria
+Big
+Bring in 'da Noise, Bring in 'da Funk|bring in da noise bring in da funk
+State Fair
+Steel Pier
+The Life|life
+Side Show
+Triumph of Love
+High Society
+The Civil War|civil war
+It Ain't Nothin' but the Blues|it aint nothin but the blues
+Riverdance
+Stomp
+Forever Plaid
+Nunsense
+The Fantasticks|fantasticks
+Altar Boyz
+I Love You, You're Perfect, Now Change|i love you youre perfect now change
+Hedwig and the Angry Inch|hedwig
+Bat Boy|bat boy: the musical
+Reefer Madness
+The Toxic Avenger|toxic avenger
+Evil Dead: the Musical|evil dead the musical
+Carrie|carrie the musical
+Dance of the Vampires
+Rebecca
+Elisabeth
+Mozart!|mozart
+Notre-Dame de Paris|notre dame de paris
+Starmania
+We Will Rock You
+Bend It Like Beckham
+Everybody's Talking About Jamie|everybodys talking about jamie
+Standing at the Sky's Edge|standing at the skys edge
+Two Strangers (Carry a Cake Across New York)|two strangers
+The Curious Case of Benjamin Button|benjamin button
+Why Am I So Single?|why am i so single
+The Devil Wears Prada|devil wears prada
+Hercules
+The Lord of the Rings|lord of the rings
+From Here to Eternity
+Betty Blue Eyes
+Made in Dagenham
+The Bodyguard|bodyguard
+Dirty Dancing
+Flashdance|flashdance the musical
+Fame
+Daddy Long Legs
+Anne of Green Gables|anne of green gables: the musical
 """, ['Name a Broadway musical'], TV_)
 simple('kidsbook', """
 The Very Hungry Caterpillar|very hungry caterpillar|hungry caterpillar

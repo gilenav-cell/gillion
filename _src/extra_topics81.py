@@ -197,6 +197,136 @@ Task
 The Franchise|franchise
 Tokyo Vice
 Our Flag Means Death
+How to Make It in America
+In Treatment
+Generation Kill
+Mildred Pierce
+Angels in America
+The Corner|corner
+From the Earth to the Moon
+Olive Kitteridge
+Show Me a Hero
+The Plot Against America|plot against america
+Years and Years
+Gentleman Jack
+The Third Day|third day
+We Own This City
+The Time Traveler's Wife|time travelers wife
+Irma Vep
+The Staircase|staircase
+Love & Death|love and death
+Harley Quinn
+Doom Patrol
+Titans
+Raised by Wolves
+Minx
+Julia
+The Other Two|other two
+Search Party
+South Side
+Rap Sh!t|rap sh!t
+Warrior
+C.B. Strike|cb strike
+The Young Pope|young pope
+The New Pope|new pope
+My Brilliant Friend
+The Tourist|tourist
+Landscapers
+Scenes from a Marriage
+I Know This Much Is True
+We Are Who We Are
+Family Tree
+Hello Ladies
+Doll & Em|doll and em
+The Brink|brink
+Luck
+John from Cincinnati
+Tell Me You Love Me
+Lucky Louie
+Unscripted
+The Mind of the Married Man|mind of the married man
+Tracey Takes On...|tracey takes on
+The Chris Rock Show|chris rock show
+Dennis Miller Live
+Def Comedy Jam
+Def Poetry Jam|def poetry
+The Kids in the Hall|kids in the hall
+Not Necessarily the News
+1st & Ten|1st and ten|first and ten
+The Hitchhiker|hitchhiker
+Fraggle Rock
+The Ray Bradbury Theater|ray bradbury theater
+Tanner '88|tanner 88
+Vietnam War Story
+24/7
+The Vow|vow
+I'll Be Gone in the Dark|ill be gone in the dark
+McMillions|mcmillion$
+Allen v. Farrow|allen v farrow
+Q: Into the Storm|q into the storm
+100 Foot Wave
+Telemarketers
+Ren Faire
+Chimp Crazy
+Pee-wee As Himself|pee wee as himself
+The Defiant Ones|defiant ones
+Tiger
+The Shop|the shop: uninterrupted
+Painting with John
+Pause with Sam Jay
+Fantasmas
+Conan O'Brien Must Go|conan obrien must go
+Animals.|animals
+The Life & Times of Tim|life and times of tim
+The Ricky Gervais Show|ricky gervais show
+Spawn|todd mcfarlane's spawn
+Spicy City
+Happily Ever After: Fairy Tales for Every Child|happily ever after
+Classical Baby
+Sesame Street
+The Not-Too-Late Show with Elmo
+Adventure Time: Distant Lands|distant lands
+Adventure Time: Fionna and Cake|fionna and cake
+Scavengers Reign
+Velma
+Clone High
+Close Enough
+Infinity Train
+Young Justice
+Creature Commandos
+The Head|head
+Dmz
+The Girl Before|girl before
+The Baby|baby
+Starstruck
+Sort Of
+Made for Love
+Love Life
+Generation|genera+ion
+Bookie
+Duster
+The Chair Company|chair company
+I Love LA|i love la
+A Knight of the Seven Kingdoms|knight of the seven kingdoms
+Lanterns
+Get Millie Black
+Like Water for Chocolate
+The Girls on the Bus|girls on the bus
+Full Circle
+White House Plumbers
+Rain Dogs
+Room 104
+Here and Now
+Mosaic
+Sally4Ever|sally4ever
+The No. 1 Ladies' Detective Agency|no 1 ladies detective agency
+Empire Falls
+Elizabeth I
+House of Saddam
+The Casual Vacancy|casual vacancy
+Parade's End|parades end
+Five Days
+Tsunami: The Aftermath
 """, """
 Breaking Bad
 Stranger Things
