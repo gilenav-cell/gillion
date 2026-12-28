@@ -1735,7 +1735,7 @@ Testaroli
 Corzetti|croxetti
 Farfalline
 Quadretti
-Tubettini|tubetti|ditali
+Tubetti|tubettini|ditali
 Zitoni
 Candele
 Bavette

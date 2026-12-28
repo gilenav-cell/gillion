@@ -1120,3 +1120,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - FOUND + FIXED: deepen2 used to add 'Waylon Smithers' as a NEW rare answer when 'Smithers' already existed (alias stripped). deepen2 now merges such names into the existing line as aliases ('merged as aliases' in its output). aliasaudit.py lists every spec item whose alias belongs to another entry; mergedups.py <pairs.json> merges true duplicates. 87 duplicates from builds 159-189 merged (painters, show/movie long titles, etc.); 63 remaining audit hits are different subjects sharing a surname.
 - Run python3 aliasaudit.py after each batch and merge true duplicates.
 - NEXT: more character lists (modernfam, bigbang, hunger, bbad, got, hp, swchar, gamechar, mario, looney, muppet, peanuts, shrek, toystory, batvillain, stranger, parks, greys, xmaschar), then food/brands/things/places; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 191 - deepen_64: cereal 109->199, cheese 101->198, pasta 102->146, veg 97->164, spice 104->157.
+- NEXT: beer, sandwich, bread, condiment, breakfast, candy, fruit, insect, tree, then the rest of rare_sizes.txt (food/brands/things/places), remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
