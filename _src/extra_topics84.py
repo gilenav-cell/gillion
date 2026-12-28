@@ -17485,3 +17485,2523 @@ Vienna
 St. Petersburg|st petersburg
 Las Vegas
 """)
+
+# ---- Day 19 ----
+_rare_turn('Name a first name that starts with the letter L (boy or girl)', MIX, 'd_lnames', """
+Liam
+Lucas|luke
+Logan
+Levi
+Leo|leonardo
+Lincoln
+Landon
+Luca|luka
+Louis|lou|louie
+Larry|lawrence|laurence
+Lee
+Lance
+Leon
+Leonard|lenny
+Leroy
+Lester
+Lewis
+Lloyd
+Lorenzo
+Luis
+Luther
+Lyle
+Lionel
+Linus
+Lamar
+Lane
+Lars
+Lawson
+Layton
+Leland
+Lennox
+Leif
+Lachlan
+Laszlo
+Lucian|lucien
+Lyndon
+Linda
+Lisa
+Laura
+Lauren
+Lily|lillian|lilly
+Lucy
+Layla|leila
+Leah
+Luna
+Lydia
+Lori
+Lynn|lynne
+Leslie|lesley
+Lindsay|lindsey
+Lacey
+Lana
+Lara
+Latoya
+Laurel
+Laurie
+Laverne
+Lea
+Leanne|leann
+Leona
+Leticia
+Lexi|lexie
+Liana
+Libby
+Lila
+Liliana
+Lina
+Liv
+Liz|lizzie|liza
+Lois
+Lola
+London
+Loretta
+Lorraine
+Lottie
+Louise|louisa
+Lucia
+Lucille
+Lucinda
+Lupita
+Lyla
+Lyric
+Lainey
+Lakshmi
+Lani
+Larissa
+Lavender
+Leighton
+Lena
+Lenora|lenore
+Leonie
+Lettie
+Lexa
+Lia
+Lidia
+Lilith
+Linnea
+Lissa
+Lizbeth
+Lorelai|lorelei
+Lorna
+Lourdes
+Luanne|luann
+Lucero
+Ludmila
+Luz
+Lynette
+Lyra
+Laird
+Lando
+Langston
+Lazarus
+Leander
+Ledger
+Legend
+Lemuel
+Lennon
+Leopold
+Lev
+Liev
+Link
+Lito
+Llewellyn
+Loki
+Lonnie
+Loren
+Lowell
+Lucius
+Ludwig
+Lupe
+Lux
+""", """
+Ryan
+Rachel
+Robert
+Rebecca
+Mary
+Michael
+Nancy
+Nick
+John
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+David
+William
+Elizabeth
+Eli
+Ella
+Olivia
+Oliver
+Isabella
+Ian
+Will
+Bill
+Phil
+Paul
+Yolanda
+Wally
+""")
+
+_rare_turn('Name a hit rap or hip-hop song (the song title)', 'Music', 'd_rapsongs', """
+Lose Yourself
+Juicy
+In da Club|in the club
+Gold Digger
+Hotline Bling
+God's Plan|gods plan
+Sicko Mode
+Humble|humble.
+Old Town Road
+Rapper's Delight|rappers delight
+Baby Got Back
+U Can't Touch This|u cant touch this|cant touch this
+Ice Ice Baby
+California Love
+Gin and Juice
+Nuthin' but a 'G' Thang|nuthin but a g thang
+Hypnotize
+Big Poppa
+Mo Money Mo Problems
+It Was a Good Day
+Regulate
+Jump Around
+Jump
+The Message|message
+Walk This Way
+Fight the Power
+Dear Mama
+Changes
+Mama Said Knock You Out
+Push It
+Shoop
+Bust a Move
+Wild Thing
+Funky Cold Medina
+Parents Just Don't Understand|parents just dont understand
+Summertime
+Gettin' Jiggy wit It|gettin jiggy wit it|getting jiggy with it
+Miami
+The Real Slim Shady|real slim shady
+Stan
+Without Me
+My Name Is
+Not Afraid
+Love the Way You Lie
+Empire State of Mind
+99 Problems
+Big Pimpin'|big pimpin
+Hard Knock Life (Ghetto Anthem)|hard knock life
+Izzo (H.O.V.A.)|izzo
+Stronger
+Jesus Walks
+Heartless
+All of the Lights
+Ms. Jackson|ms jackson
+Hey Ya!|hey ya
+The Way You Move|way you move
+So Fresh, So Clean|so fresh so clean
+Hot in Herre|hot in here
+Ride wit Me|ride with me
+Country Grammar
+Dilemma
+Lollipop
+A Milli
+Drop It Like It's Hot|drop it like its hot
+Still D.R.E.|still dre
+Forgot About Dre
+The Next Episode|next episode
+Candy Shop
+P.I.M.P.|pimp
+Many Men
+Get Low
+Yeah!|yeah
+Crank That (Soulja Boy)|crank that
+Low
+Bodak Yellow
+I Like It
+Savage
+Super Bass
+Starships
+Anaconda
+Moment 4 Life|moment for life
+Work It
+Get Ur Freak On|get your freak on
+Lose Control
+Ladies First
+U.N.I.T.Y.|unity
+Doo Wop (That Thing)|doo wop|that thing
+Ready or Not
+Fu-Gee-La|fugeela
+C.R.E.A.M.|cream
+Protect Ya Neck
+N.Y. State of Mind|ny state of mind
+If I Ruled the World
+One Mic
+Shook Ones, Pt. II|shook ones
+Scenario
+Can I Kick It?|can i kick it
+Me Myself and I
+O.P.P.|opp
+Hip Hop Hooray
+Whoomp! (There It Is)|whoomp there it is
+Tootsee Roll|tootsie roll
+Gangsta's Paradise|gangstas paradise
+Tha Crossroads|the crossroads|crossroads
+1st of tha Month|first of the month
+Still Not a Player
+Lean Back
+Ante Up
+Party Up (Up in Here)|party up
+Ruff Ryders' Anthem|ruff ryders anthem
+X Gon' Give It to Ya|x gon give it to ya
+Sucker M.C.'s|sucker mcs
+It's Tricky|its tricky
+Paul Revere
+No Sleep till Brooklyn
+(You Gotta) Fight for Your Right (To Party!)|fight for your right
+Sabotage
+Intergalactic
+Bring the Noise
+Don't Believe the Hype|dont believe the hype
+911 Is a Joke
+Straight Outta Compton
+Express Yourself
+Boyz-n-the-Hood|boyz n the hood
+Colors
+The Humpty Dance|humpty dance
+I Got 5 on It
+Tipsy
+Ridin'|ridin
+Grillz
+Whatever You Like
+Live Your Life
+What You Know
+Rubber Band Man
+Black and Yellow
+No Hands
+Mercy
+Clique
+Started from the Bottom
+Best I Ever Had
+Nice for What
+In My Feelings
+One Dance
+Passionfruit
+Alright
+Swimming Pools (Drank)|swimming pools
+DNA.|dna
+Not Like Us
+Money Trees
+Goosebumps
+Antidote
+Mask Off
+Bad and Boujee
+Stir Fry
+Walk It Talk It
+Panda
+Trap Queen
+Black Beatles
+No Role Modelz
+Middle Child
+Work Out
+Power Trip
+Sunflower
+Rockstar
+Congratulations
+White Iverson
+Lucid Dreams
+XO Tour Llif3|xo tour life
+Gucci Gang
+Mo Bamba
+The Box|box
+Suge
+Industry Baby
+First Class
+What's Poppin|whats poppin
+Laugh Now Cry Later
+Life Is Good
+Rich Flex
+Just Wanna Rock
+Paint the Town Red
+Lovin on Me
+Like That
+Luther
+TV Off|tv off
+Squabble Up
+All the Stars
+Loyalty
+Love Lockdown
+Flashing Lights
+Good Life
+Through the Wire
+Touch the Sky
+Can't Tell Me Nothing|cant tell me nothing
+Power
+Runaway
+Monster
+Otis
+Run This Town
+Dirt Off Your Shoulder
+Public Service Announcement
+Encore
+Numb/Encore|numb encore
+Song Cry
+Renegade
+Sing for the Moment
+Mockingbird
+Till I Collapse|til i collapse
+Rap God
+Godzilla
+Berzerk
+Just Lose It
+Like Toy Soldiers
+When I'm Gone|when im gone
+Hail Mary
+Ambitionz az a Ridah|ambitionz az a ridah
+Keep Ya Head Up
+I Get Around
+Brenda's Got a Baby|brendas got a baby
+2 of Amerikaz Most Wanted|2 of americas most wanted
+Hit 'Em Up|hit em up
+Who Shot Ya?|who shot ya
+One More Chance
+Notorious Thugs
+Going Back to Cali
+Sky's the Limit|skys the limit
+Flava in Ya Ear
+It's All About the Benjamins|its all about the benjamins|all about the benjamins
+I'll Be Missing You|ill be missing you
+Been Around the World
+Victory
+Bad Boy for Life
+Shake Ya Tailfeather
+Air Force Ones
+Over and Over
+E.I.|ei
+Batter Up
+#1|number one
+Flap Your Wings
+Just a Dream
+The Light|light
+I Used to Love H.E.R.|i used to love her
+Electric Relaxation
+Award Tour
+Check the Rhime
+Bonita Applebum
+They Reminisce Over You (T.R.O.Y.)|they reminisce over you|troy
+Passin' Me By|passin me by
+Mass Appeal
+The World Is Yours|world is yours
+Children's Story|childrens story
+La Di Da Di
+The Show|show
+Paid in Full
+Eric B. Is President|eric b is president
+I Ain't No Joke|i aint no joke
+Rebel Without a Pause
+My Adidas
+King of Rock
+Rock Box
+Peter Piper
+The Breaks|breaks
+Planet Rock
+White Lines (Don't Don't Do It)|white lines
+Roxanne, Roxanne|roxanne roxanne
+Just a Friend
+Rump Shaker
+Now That We Found Love
+Around the Way Girl
+I Need Love
+Doin' It|doin it
+Hey Lover
+Loungin|loungin'
+Wild Wild West
+Men in Black
+Switch
+Boom! Shake the Room|boom shake the room
+A Nightmare on My Street|nightmare on my street
+""", """
+Billie Jean
+Bohemian Rhapsody
+Hey Jude
+Sweet Caroline
+Shake It Off
+Jolene
+Hotel California
+Smells Like Teen Spirit
+Thriller
+Purple Rain
+Respect
+Dancing Queen
+Livin' on a Prayer|livin on a prayer
+Don't Stop Believin'|dont stop believin|dont stop believing
+Rolling in the Deep
+Friends in Low Places
+Wonderwall
+Yesterday
+Imagine
+My Girl
+Uptown Funk
+Single Ladies
+Bad Romance
+Hello
+Shape of You
+Let It Go
+Sweet Home Alabama
+Stairway to Heaven
+Piano Man
+Take On Me
+Poison
+Blinding Lights
+""")
+
+_rare_turn('Name a hand tool or power tool', MIX, 'd_tools', """
+Hammer
+Screwdriver|phillips screwdriver|flathead screwdriver|flathead|phillips head
+Wrench|adjustable wrench|crescent wrench
+Drill|power drill|cordless drill
+Saw|hand saw|handsaw
+Pliers
+Tape measure|measuring tape
+Level
+Chainsaw|chain saw
+Circular saw|skil saw|skilsaw
+Axe|ax
+Shovel
+Rake
+Chisel
+File|rasp
+Sander|belt sander|orbital sander|palm sander
+Clamp|c-clamp|clamps
+Vise
+Crowbar|pry bar
+Mallet|rubber mallet
+Sledgehammer
+Hatchet
+Utility knife|box cutter|razor knife
+Wire cutters|side cutters|dikes
+Wire strippers
+Needle-nose pliers|needle nose pliers
+Channel locks|channellocks|tongue and groove pliers
+Vise grips|locking pliers
+Allen wrench|hex key|allen key
+Socket wrench|ratchet|socket set
+Torque wrench
+Pipe wrench|monkey wrench
+Hacksaw
+Jigsaw
+Table saw
+Miter saw|chop saw
+Band saw|bandsaw
+Reciprocating saw|sawzall
+Router
+Planer|hand plane|plane
+Lathe
+Drill press
+Impact driver|impact wrench
+Nail gun|nailer|brad nailer
+Staple gun
+Caulk gun|caulking gun
+Glue gun|hot glue gun
+Heat gun
+Soldering iron
+Welder|welding torch
+Grinder|angle grinder|bench grinder
+Dremel|rotary tool
+Air compressor
+Paint sprayer
+Pressure washer|power washer
+Shop vac|shop-vac
+Stud finder
+Square|speed square|t-square|carpenter's square|framing square
+Chalk line
+Plumb bob
+Awl
+Punch|center punch
+Tin snips|snips
+Bolt cutters
+Putty knife
+Trowel
+Paint brush|paintbrush
+Paint roller|roller
+Scraper
+Wire brush
+Hoe
+Pickaxe|pick
+Post hole digger
+Pruning shears|pruners|shears|clippers
+Loppers
+Hedge trimmer|hedge clippers
+Leaf blower
+Weed whacker|weed eater|string trimmer
+Lawn mower|lawnmower
+Edger
+Tiller|rototiller
+Multimeter|voltmeter
+Pocket knife
+Multitool|leatherman|multi-tool
+Swiss Army knife
+Scissors
+Tweezers
+Calipers
+Micrometer
+Protractor
+Compass
+Pipe cutter
+Plunger
+Drain snake|auger|plumber's snake
+Jack|car jack
+Lug wrench|tire iron
+Grease gun
+Jackhammer
+Tamper
+Tile cutter
+Wet saw
+Nail set
+Rivet gun
+Crimper|crimping tool
+Fish tape
+Voltage tester
+Anvil
+Tongs
+Coping saw
+Bow saw
+Pole saw
+Machete
+Scythe
+Sickle
+Pitchfork
+Spade
+Garden fork
+Cultivator
+Maul|splitting maul|log splitter
+Wedge
+Winch|come-along
+Ladder
+Sawhorse
+Flashlight
+Oscillating tool|oscillating multi-tool
+Biscuit joiner
+Jointer
+Scroll saw
+Tile nippers
+Float|grout float
+Cement mixer|concrete mixer
+Wheelbarrow
+Dolly|hand truck
+Screw gun
+Hammer drill
+Rotary hammer
+Die grinder
+Tap and die|tap
+Reamer
+Deburring tool
+Scribe
+Bevel|sliding bevel
+Marking gauge
+Laser level
+Feeler gauge
+Brace|brace and bit
+Hand drill|eggbeater drill
+Adze
+Drawknife
+Spokeshave
+Froe
+Peavey|cant hook
+Pulaski
+Mattock
+Tamping bar|digging bar
+Snow shovel
+Ice scraper
+Wallpaper steamer
+Blowtorch|torch|propane torch
+Bellows
+Sharpening stone|whetstone
+""", """
+Fork
+Spoon
+Spatula
+Whisk
+Blender
+Toaster
+Pen
+Computer
+Phone
+Car
+Truck
+Toolbox|tool box
+Workbench
+Nail|nails
+Screw|screws
+Bolt
+Nut
+Glue
+Tape|duct tape
+Paint
+Lumber|wood
+Pipe
+Wire
+Key
+Mop
+Vacuum
+Sponge
+Bucket
+Gloves
+Goggles
+""")
+
+_rare_turn('Name a TV show that was on the air in the 1980s', POP, 'd_80stv', """
+Cheers
+The Cosby Show|cosby show
+Family Ties
+The Golden Girls|golden girls
+Miami Vice
+Magnum, P.I.|magnum pi
+The A-Team|a-team|a team
+Knight Rider
+Dallas
+Dynasty
+Full House
+Growing Pains
+Who's the Boss?|whos the boss
+ALF|alf
+Married... with Children|married with children
+Roseanne
+The Wonder Years|wonder years
+Saved by the Bell
+Seinfeld
+The Simpsons|simpsons
+MacGyver|macgyver
+Night Court
+Hill Street Blues
+St. Elsewhere|st elsewhere
+L.A. Law|la law
+Moonlighting
+Murder, She Wrote|murder she wrote
+Matlock
+Cagney & Lacey|cagney and lacey
+Remington Steele
+Simon & Simon|simon and simon
+Hart to Hart
+The Fall Guy|fall guy
+T.J. Hooker|tj hooker
+CHiPs|chips
+M*A*S*H|mash
+Happy Days
+Laverne & Shirley|laverne and shirley
+Three's Company|threes company
+The Jeffersons|jeffersons
+Diff'rent Strokes|diffrent strokes|different strokes
+The Facts of Life|facts of life
+Silver Spoons
+Punky Brewster
+Webster
+Gimme a Break!|gimme a break
+Mr. Belvedere|mr belvedere
+Small Wonder
+Charles in Charge
+Kate & Allie|kate and allie
+Newhart
+Taxi
+WKRP in Cincinnati|wkrp
+Mork & Mindy|mork and mindy
+Benson
+Perfect Strangers
+Head of the Class
+227
+Amen
+A Different World|different world
+Designing Women
+Murphy Brown
+Empty Nest
+Coach
+Doogie Howser, M.D.|doogie howser
+21 Jump Street
+Hunter
+In the Heat of the Night
+Quantum Leap
+Star Trek: The Next Generation|star trek the next generation|tng|star trek tng
+Airwolf
+Riptide
+Hardcastle and McCormick
+Scarecrow and Mrs. King|scarecrow and mrs king
+The Love Boat|love boat
+Fantasy Island
+Falcon Crest
+Knots Landing
+thirtysomething|thirty something
+China Beach
+Tour of Duty
+Fame
+Solid Gold
+Soul Train
+American Bandstand
+Wheel of Fortune
+Jeopardy!|jeopardy
+The Price Is Right|price is right
+Family Feud
+Press Your Luck
+Star Search
+Double Dare
+Pee-wee's Playhouse|pee wees playhouse
+Fraggle Rock
+Sesame Street
+Mister Rogers' Neighborhood|mister rogers|mr rogers
+Reading Rainbow
+He-Man and the Masters of the Universe|he-man|he man
+The Transformers|transformers
+G.I. Joe|gi joe
+ThunderCats|thundercats
+The Smurfs|smurfs
+Care Bears
+DuckTales|duck tales
+Inspector Gadget
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Muppet Babies
+Garfield and Friends
+Alvin and the Chipmunks
+Jem|jem and the holograms
+She-Ra: Princess of Power|she-ra|she ra
+Voltron
+Saturday Night Live|snl
+Late Night with David Letterman|letterman|late night
+The Tonight Show|tonight show|johnny carson
+The Oprah Winfrey Show|oprah
+Donahue
+60 Minutes
+Entertainment Tonight
+Cops
+America's Most Wanted|americas most wanted
+Unsolved Mysteries
+Lifestyles of the Rich and Famous
+The Dukes of Hazzard|dukes of hazzard
+The Incredible Hulk|incredible hulk
+Little House on the Prairie
+The Greatest American Hero|greatest american hero
+V
+Max Headroom
+Tales from the Darkside
+The Twilight Zone|twilight zone
+Amazing Stories
+Highway to Heaven
+Jake and the Fatman
+Spenser: For Hire|spenser for hire
+The Equalizer|equalizer
+Crime Story
+Wiseguy
+Sledge Hammer!|sledge hammer
+Police Squad!|police squad
+It's Garry Shandling's Show|its garry shandlings show
+The Tracey Ullman Show|tracey ullman show
+Square Pegs
+Bosom Buddies
+Too Close for Comfort
+One Day at a Time
+Alice
+Trapper John, M.D.|trapper john
+General Hospital
+Days of Our Lives
+All My Children
+The Young and the Restless|young and the restless
+Baywatch
+Family Matters
+Charlie's Angels|charlies angels
+Dr. Who|doctor who
+EastEnders|eastenders
+Neighbours
+Blackadder
+Only Fools and Horses
+Yes Minister
+The Young Ones|young ones
+'Allo 'Allo!|allo allo
+Degrassi Junior High|degrassi
+You Can't Do That on Television|you cant do that on television
+Kids Incorporated
+The Mickey Mouse Club|mickey mouse club
+Mr. Wizard's World|mr wizards world
+3-2-1 Contact|3 2 1 contact
+Captain Kangaroo
+Romper Room
+Dance Fever
+Puttin' on the Hits|puttin on the hits
+Friday Night Videos
+Hee Haw
+Real People
+That's Incredible!|thats incredible
+Ripley's Believe It or Not!|ripleys believe it or not
+TV's Bloopers & Practical Jokes|bloopers and practical jokes
+Candid Camera
+The People's Court|peoples court
+Divorce Court
+Nightline
+20/20
+Monday Night Football
+WWF Superstars|wwf|saturday night's main event
+American Gladiators
+GLOW
+The Joy of Painting|joy of painting|bob ross
+This Old House
+Mama's Family|mamas family
+Not Necessarily the News
+Fridays
+SCTV
+The Hogan Family|valerie
+My Two Dads
+Just the Ten of Us
+Out of This World
+Mike Hammer
+Street Hawk
+Automan
+Manimal
+Blue Thunder
+The Powers of Matthew Star
+Voyagers!|voyagers
+Buck Rogers in the 25th Century|buck rogers
+Alien Nation
+War of the Worlds
+Beauty and the Beast
+Friday the 13th: The Series
+Freddy's Nightmares|freddys nightmares
+Tales from the Crypt
+Monsters
+Werewolf
+Misfits of Science
+The Wizard|wizard
+Starman
+Sidekicks
+The Master|master
+Tales of the Gold Monkey
+Hotel
+The Colbys|colbys
+Santa Barbara
+Flamingo Road
+The Thorn Birds|thorn birds
+North and South
+Shogun|shōgun
+Lonesome Dove
+The Winds of War|winds of war
+""", """
+Friends
+The Office|office
+Breaking Bad
+Game of Thrones
+The Fresh Prince of Bel-Air|fresh prince
+Frasier
+Home Improvement
+The X-Files|x-files|x files
+ER
+I Love Lucy
+The Brady Bunch|brady bunch
+Gilligan's Island|gilligans island
+Bewitched
+The Andy Griffith Show|andy griffith show
+The Sopranos|sopranos
+Lost
+Stranger Things
+Beverly Hills, 90210|90210|beverly hills 90210
+Twin Peaks
+In Living Color
+Law & Order|law and order
+All in the Family
+Modern Family
+The Big Bang Theory|big bang theory
+SpongeBob SquarePants|spongebob
+Survivor
+American Idol
+Roots
+Fawlty Towers
+Boy Meets World
+Rugrats
+Power Rangers
+""")
+
+_rare_turn('Name a food or drink that starts with the letter C', FOOD, 'd_cfoods', """
+Chicken
+Cheese
+Cake
+Cookie|cookies
+Carrot|carrots
+Corn
+Candy
+Chocolate
+Cereal
+Chips
+Cheeseburger
+Chili
+Coffee
+Coke|cola|coca-cola|coca cola
+Cucumber
+Cabbage
+Celery
+Cauliflower
+Cherry|cherries
+Coconut
+Cantaloupe
+Cranberry|cranberries
+Clementine
+Crab
+Clams|clam
+Cod
+Catfish
+Calamari
+Caviar
+Chowder|clam chowder
+Casserole
+Curry
+Couscous
+Croissant
+Cornbread
+Crackers|cracker
+Cupcake|cupcakes
+Cheesecake
+Cinnamon roll|cinnamon rolls|cinnamon bun
+Churro|churros
+Cobbler
+Custard
+Creme brulee|crème brûlée
+Cannoli
+Caramel
+Cotton candy
+Candy corn
+Candy cane
+Cashews|cashew
+Chestnuts|chestnut
+Chickpeas|chickpea
+Collard greens|collards
+Coleslaw|cole slaw
+Cilantro
+Cinnamon
+Cumin
+Cayenne|cayenne pepper
+Cloves
+Capers
+Chives
+Cream
+Cream cheese
+Cottage cheese
+Cheddar|cheddar cheese
+Colby|colby jack
+Camembert
+Cheese curds
+Chorizo
+Corned beef
+Chicken nuggets|chicken tenders|chicken fingers
+Chicken wings
+Chicken Parmesan|chicken parm
+Chicken salad
+Chicken pot pie
+Chicken noodle soup
+Chicken fried steak|country fried steak
+Cheesesteak
+Club sandwich
+Calzone
+Cannelloni
+Carbonara
+Chow mein
+Chop suey
+Crab Rangoon|crab rangoon
+California roll
+Ceviche
+Chimichanga
+Chalupa
+Carnitas
+Carne asada
+Chilaquiles
+Chile relleno|chili relleno
+Cornflakes|corn flakes
+Cheerios
+Cap'n Crunch|captain crunch|capn crunch
+Cocoa Puffs
+Cheetos
+Cheez-Its|cheez its|cheez-it
+Chex Mix|chex
+Corn dog|corn dogs
+Corn chips
+Caramel corn
+Crepes|crepe
+Crumpets
+Croutons
+Crab cakes|crab cake
+Cioppino
+Coq au vin
+Cassoulet
+Cobb salad
+Caesar salad
+Caprese|caprese salad
+Cranberry sauce
+Cornish hen
+Country ham
+Canadian bacon
+Capicola|capocollo|gabagool
+Chuck roast
+Cutlet|cutlets
+Crawfish|crayfish
+Conch
+Cocoa|hot cocoa
+Champagne
+Chardonnay
+Cabernet|cabernet sauvignon
+Cappuccino
+Chai|chai tea
+Club soda
+Cream soda
+Chocolate milk
+Coconut water
+Capri Sun
+Cosmopolitan|cosmo
+Currants
+Chayote
+Chicory
+Cassava
+Chili pepper|chile|chili peppers
+Corn on the cob
+Creamed corn
+Creamed spinach
+Candied yams
+Carrot cake
+Coffee cake
+Chocolate chip cookies|chocolate chip cookie
+Chocolate cake
+Cake pops
+Cream puff|cream puffs
+Cruller
+Cinnamon toast
+Cheese pizza
+Cheese fries
+Chili dog
+Chili cheese fries
+Cracker Jack
+Clif Bar
+Chips Ahoy
+Crunch bar
+Cadbury egg|cadbury creme egg
+Candy apple|caramel apple
+Canola oil
+Coconut oil
+Corn syrup
+Cornstarch
+Condensed milk
+Cool Whip
+Cream of Wheat
+Cream of mushroom soup
+Cocktail sauce
+Chutney
+Chimichurri
+Caramel sauce
+Chocolate syrup
+Chicken soup
+Chicken and dumplings
+Chicken and waffles
+Chicken sandwich
+Chicken tikka masala
+Chicken Kiev
+Chicken cordon bleu|cordon bleu
+Chicken cacciatore|cacciatore
+Chicken Alfredo
+Chicken teriyaki
+Chicken quesadilla
+Chicken burrito
+Chicken taco
+Chicken fajitas
+Chicken curry
+Chicken stir-fry|chicken stir fry
+Cashew chicken
+Coconut shrimp
+Crab legs
+Clam strips
+Cuban sandwich|cubano
+Croque monsieur
+Cheese sandwich
+Cold cuts
+Cucumber salad
+Carrot sticks
+Celery sticks
+Corn tortilla
+Corn muffin
+Cornmeal
+Cracked wheat
+Ciabatta
+Challah
+Cinnamon raisin bread
+Crostini
+Crescent rolls|crescent roll
+Cheese bread
+Cheese puffs
+Cheese sticks|cheese stick
+Cheese ball
+Cheese plate|cheese board|charcuterie
+Cherry pie
+Coconut cream pie
+Chess pie
+Chiffon cake
+Chocolate mousse
+Chocolate pudding
+Chocolate bar
+Chocolate truffles
+Chocolate-covered strawberries|chocolate covered strawberries
+Cocoa powder
+Cookie dough
+Cookies and cream|cookies n cream
+Cone|ice cream cone
+Cherry cola
+Cranberry juice
+Carrot juice
+Cold brew
+Cortado
+Cafe au lait|café au lait
+Chamomile tea|chamomile
+Cognac
+Chianti
+Corona
+Coors|coors light
+Canada Dry
+Crush
+Crystal Light
+Cactus Cooler
+Chocolate shake
+Cherry limeade
+Clamato
+Cherry tomatoes
+Crimini mushrooms|cremini
+Chanterelles
+Cannellini beans
+Crookneck squash
+Clotted cream
+Curds
+Chicken broth|chicken stock
+Consomme|consommé
+Congee
+Chicken liver
+Chitlins|chitterlings
+Cracklins|cracklings
+Cube steak
+Chateaubriand
+Carpaccio
+Canape|canapés|canapes
+Crudites|crudités
+Compote
+Chocolate fondue
+Circus peanuts
+Charleston Chew
+Chiclets
+Certs
+Cow Tales
+Caramello
+Chunky
+""", """
+Pizza
+Pasta
+Burger|hamburger
+Apple
+Banana
+Steak
+Salad
+Sandwich
+Taco
+Bread
+Rice
+Egg|eggs
+Fish
+Potato
+Tomato
+Lettuce
+Onion
+Kale
+Ketchup
+Kiwi
+Quiche
+Salmon
+Shrimp
+Sushi
+Soup
+Sausage
+Spaghetti
+Strawberry
+Sugar
+Skittles
+Kebab
+Kielbasa
+Kit Kat
+Queso
+Quesadilla
+Water
+Beer
+Milk
+""")
+
+# ---- Day 20 ----
+_rare_turn('Name a first name that starts with the letter R (boy or girl)', MIX, 'd_rnames', """
+Robert|rob|robbie
+Ryan
+Rachel
+Rebecca
+Richard|rich|rick|ricky
+Ronald|ron|ronnie
+Ray|raymond
+Roger
+Russell|russ
+Randy|randall
+Ralph
+Roy
+Rodney|rod
+Ruth
+Rose|rosie
+Ruby
+Riley|reilly|rylee
+Rosa
+Rita
+Renee|renée
+Regina
+Robin|robyn
+Roberta
+Rhonda
+Rochelle
+Roxanne|roxy
+Rosemary
+Rosalind
+Rosalie
+Rowan
+Reese|reece
+Raven
+Reagan|regan
+Remi|remy
+River
+Rory
+Romeo
+Roman
+Ronan
+Rhett
+Reid|reed
+Rex
+Ricardo
+Rafael|raphael
+Ramon
+Raul
+Reggie|reginald
+Reuben|ruben
+Rhys
+Rico
+Rigoberto
+Roberto
+Rocco
+Rocky
+Roderick
+Rodrigo
+Rogelio
+Roland
+Rolando
+Rollo
+Roosevelt
+Roscoe
+Ross
+Royce
+Rudy|rudolph
+Rufus
+Rupert
+Rusty
+Ryder
+Ryker
+Ryland
+Rylan
+Rashad
+Rasheed
+Raheem
+Rahul
+Raj
+Rami
+Ramsey
+Rand
+Ransom
+Rayan
+Raylan
+Redmond
+Remington
+Renaldo
+Rene|rené
+Reynaldo
+Ridge
+Ringo
+Rio
+Ripley
+Rocket
+Rohan
+Romy
+Rori
+Rae
+Raegan
+Raina
+Ramona
+Randi
+Raquel
+Rashida
+Rayna
+Reba
+Rebekah
+Reina|reyna
+Renata
+Rhea
+Rhiannon
+Rihanna
+Rilla
+Rina
+Risa
+Roma
+Romina
+Roni
+Rosalia
+Rosalinda
+Rosalyn
+Rosanna
+Roseanne
+Roselyn
+Rosetta
+Rosita
+Roslyn
+Rowena
+Roxana
+Roz
+Ruthie
+Ryann
+Rylie
+""", """
+Liam
+Lisa
+Linda
+William
+Will
+Bill
+Bob
+Betty
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+David
+Elizabeth
+Wendy
+Walter
+Wayne
+Laura
+Larry
+Dick
+Bobby
+Becky
+Becca
+Lee
+Wade
+""")
+
+_rare_turn('Name a movie that is based on a book', POP, 'd_bookmovies', """
+Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
+The Lord of the Rings|lord of the rings|fellowship of the ring
+The Hunger Games|hunger games
+Twilight
+The Godfather|godfather
+Jaws
+Jurassic Park
+Forrest Gump
+The Shining|shining
+It
+Gone with the Wind
+The Wizard of Oz|wizard of oz
+To Kill a Mockingbird
+The Notebook|notebook
+The Fault in Our Stars|fault in our stars
+The Great Gatsby|great gatsby
+Pride & Prejudice|pride and prejudice
+Little Women
+The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
+Charlie and the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+The Princess Bride|princess bride
+Fight Club
+The Shawshank Redemption|shawshank redemption|shawshank
+The Green Mile|green mile
+Misery
+Carrie
+Stand by Me
+Dune
+The Martian|martian
+Ready Player One
+Ender's Game|enders game
+Divergent
+The Maze Runner|maze runner
+Percy Jackson|the lightning thief|percy jackson and the olympians
+Eragon
+The Golden Compass|golden compass
+A Wrinkle in Time|wrinkle in time
+Bridge to Terabithia
+Holes
+Matilda
+The BFG|bfg
+James and the Giant Peach
+Fantastic Mr. Fox|fantastic mr fox
+Where the Wild Things Are
+The Polar Express|polar express
+Jumanji
+Shrek
+How to Train Your Dragon
+The Lorax|lorax
+Horton Hears a Who!|horton hears a who
+The Cat in the Hat|cat in the hat
+How the Grinch Stole Christmas|the grinch|grinch
+Mary Poppins
+Peter Pan
+Alice in Wonderland
+Pinocchio
+Bambi
+One Hundred and One Dalmatians|101 dalmatians
+The Jungle Book|jungle book
+Winnie the Pooh
+Charlotte's Web|charlottes web
+Stuart Little
+Babe
+Paddington
+The Hobbit|hobbit
+Life of Pi
+The Da Vinci Code|da vinci code
+Angels & Demons|angels and demons
+Gone Girl
+The Girl with the Dragon Tattoo|girl with the dragon tattoo
+The Girl on the Train|girl on the train
+The Help|help
+Water for Elephants
+Where the Crawdads Sing
+The Devil Wears Prada|devil wears prada
+Bridget Jones's Diary|bridget jones diary|bridget jones
+Crazy Rich Asians
+Me Before You
+P.S. I Love You|ps i love you
+A Walk to Remember|walk to remember
+Dear John
+The Time Traveler's Wife|time travelers wife
+The Lovely Bones|lovely bones
+My Sister's Keeper|my sisters keeper
+The Perks of Being a Wallflower|perks of being a wallflower
+The Outsiders|outsiders
+Lord of the Flies
+Of Mice and Men
+The Grapes of Wrath|grapes of wrath
+Great Expectations
+Oliver!|oliver twist|oliver
+A Christmas Carol|scrooge|the muppet christmas carol
+Les Miserables|les misérables|les mis
+The Count of Monte Cristo|count of monte cristo
+The Three Musketeers|three musketeers
+Dracula
+Frankenstein
+Jane Eyre
+Wuthering Heights
+Emma
+Sense and Sensibility
+Anna Karenina
+Doctor Zhivago|dr zhivago
+War and Peace
+Moby Dick
+Treasure Island
+20,000 Leagues Under the Sea|20000 leagues under the sea
+Around the World in 80 Days
+War of the Worlds
+The Time Machine|time machine
+Planet of the Apes
+2001: A Space Odyssey|2001
+Blade Runner
+I, Robot|i robot
+Starship Troopers
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+A Clockwork Orange|clockwork orange
+1984|nineteen eighty-four
+Fahrenheit 451
+One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
+The Color Purple|color purple
+Beloved
+The Kite Runner|kite runner
+Atonement
+The English Patient|english patient
+No Country for Old Men
+The Road|road
+The Silence of the Lambs|silence of the lambs
+Psycho
+The Exorcist|exorcist
+Rosemary's Baby|rosemarys baby
+Interview with the Vampire
+American Psycho
+Trainspotting
+The Bourne Identity|bourne identity
+Casino Royale
+Dr. No|dr no
+Goldfinger
+The Hunt for Red October|hunt for red october
+Patriot Games
+Jack Reacher
+The Firm|firm
+A Time to Kill|time to kill
+The Pelican Brief|pelican brief
+Presumed Innocent
+The Lincoln Lawyer|lincoln lawyer
+Moneyball
+The Blind Side|blind side
+Friday Night Lights
+Seabiscuit
+Unbroken
+Into the Wild
+Wild
+Eat Pray Love
+Julie & Julia|julie and julia
+The Social Network|social network
+The Big Short|big short
+The Wolf of Wall Street|wolf of wall street
+Catch Me If You Can
+Goodfellas
+Schindler's List|schindlers list
+The Pianist|pianist
+Oppenheimer
+Hidden Figures
+12 Years a Slave|twelve years a slave
+The Revenant|revenant
+Killers of the Flower Moon
+Mystic River
+Shutter Island
+The Prestige|prestige
+Stardust
+Coraline
+The Princess Diaries|princess diaries
+Ella Enchanted
+New Moon|twilight new moon
+Fifty Shades of Grey|50 shades of grey
+The Book Thief|book thief
+The Boy in the Striped Pajamas|boy in the striped pajamas
+Wonder
+The Hate U Give|hate u give
+To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+It Ends with Us
+Wicked
+The Wild Robot|wild robot
+Conclave
+Project Hail Mary
+Catching Fire|the hunger games catching fire
+Mockingjay
+The Two Towers|two towers
+The Return of the King|return of the king
+Harry Potter and the Chamber of Secrets|chamber of secrets
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
+Harry Potter and the Goblet of Fire|goblet of fire
+Harry Potter and the Deathly Hallows|deathly hallows
+The Lost World: Jurassic Park|the lost world
+Breakfast at Tiffany's|breakfast at tiffanys
+The Graduate|graduate
+Ben-Hur|ben hur
+Doctor Sleep
+Pet Sematary
+The Dead Zone|dead zone
+Christine
+Cujo
+Firestarter
+Dolores Claiborne
+The Mist|mist
+Rumble Fish
+Tex
+My Side of the Mountain
+Island of the Blue Dolphins
+Old Yeller
+Where the Red Fern Grows
+Sounder
+Shiloh
+Because of Winn-Dixie|because of winn dixie
+Hoot
+Tuck Everlasting
+The Secret Garden|secret garden
+A Little Princess|little princess
+Heidi
+Pollyanna
+Anne of Green Gables
+Black Beauty
+National Velvet
+The Black Stallion|black stallion
+White Fang
+The Call of the Wild|call of the wild
+Swiss Family Robinson
+Robinson Crusoe
+Gulliver's Travels|gullivers travels
+The Neverending Story|neverending story
+Howl's Moving Castle|howls moving castle
+Kiki's Delivery Service|kikis delivery service
+The Secret of NIMH|secret of nimh
+Watership Down
+The Iron Giant|iron giant
+The Tale of Despereaux|tale of despereaux
+Nim's Island|nims island
+Diary of a Wimpy Kid
+Captain Underpants|captain underpants the first epic movie
+Dog Man
+Goosebumps
+The Spiderwick Chronicles|spiderwick chronicles
+Inkheart
+City of Ember
+The Giver|giver
+Hugo
+Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
+The 5th Wave|fifth wave
+If I Stay
+Paper Towns
+Everything, Everything|everything everything
+The Sun Is Also a Star
+Love, Simon|love simon
+Call Me by Your Name
+Brokeback Mountain
+Brooklyn
+Room
+The Remains of the Day|remains of the day
+Never Let Me Go
+Cloud Atlas
+The Hours|hours
+Chocolat
+Like Water for Chocolate
+Memoirs of a Geisha
+The Joy Luck Club|joy luck club
+Fried Green Tomatoes
+Terms of Endearment
+The World According to Garp|world according to garp
+The Cider House Rules|cider house rules
+Sophie's Choice|sophies choice
+Out of Africa
+The Age of Innocence|age of innocence
+A Room with a View|room with a view
+Howards End
+Rebecca
+The Maltese Falcon|maltese falcon
+The Big Sleep|big sleep
+Double Indemnity
+The Postman Always Rings Twice|postman always rings twice
+L.A. Confidential|la confidential
+Get Shorty
+Jackie Brown
+Out of Sight
+The Talented Mr. Ripley|talented mr ripley
+Strangers on a Train
+Vertigo
+Rear Window
+The Birds|birds
+Murder on the Orient Express
+Death on the Nile
+And Then There Were None
+Sherlock Holmes
+The Hound of the Baskervilles|hound of the baskervilles
+Tarzan
+Spartacus
+The Name of the Rose|name of the rose
+""", """
+Star Wars
+Titanic
+Avatar
+The Matrix|matrix
+Toy Story
+Finding Nemo
+The Lion King|lion king
+Inception
+E.T.|et
+Back to the Future
+Raiders of the Lost Ark|indiana jones
+Rocky
+Top Gun
+Home Alone
+Ghostbusters
+Pulp Fiction
+The Terminator|terminator
+Alien
+Gladiator
+Interstellar
+Up
+Cars
+Coco
+Monsters, Inc.|monsters inc
+The Incredibles|incredibles
+Pirates of the Caribbean
+Barbie
+Transformers
+Elf
+La La Land
+""")
+
+_rare_turn('Name an animal whose name starts with the letter S', SCI, 'd_sanimals', """
+Snake
+Shark
+Sheep
+Squirrel
+Spider
+Seal
+Sea lion
+Skunk
+Sloth
+Snail
+Swan
+Salmon
+Starfish|sea star
+Seahorse
+Shrimp
+Scorpion
+Stingray
+Squid
+Sparrow
+Stork
+Seagull
+Salamander
+Slug
+Stag
+Stallion
+Steer
+Sow
+Swine
+Springbok
+Serval
+Siamang
+Sable
+Stoat
+Shrew
+Sugar glider
+Sun bear
+Sloth bear
+Snow leopard
+Siberian tiger
+Sea otter
+Sea turtle
+Sea urchin
+Sea cucumber
+Sea anemone
+Sponge|sea sponge
+Sardine
+Swordfish
+Sturgeon
+Sunfish
+Snapper
+Sole
+Smelt
+Shad
+Sailfish
+Skate
+Sawfish
+Stonefish
+Scallop
+Silkworm
+Stink bug|stinkbug
+Stick insect|stick bug|walking stick
+Scarab|scarab beetle
+Silverfish
+Sandpiper
+Starling
+Swallow
+Swift
+Spoonbill
+Snowy owl
+Screech owl
+Sandhill crane
+Secretary bird
+Shoebill
+Snipe
+Skua
+Shearwater
+Spaniel|springer spaniel
+Schnauzer
+Shih Tzu|shih-tzu
+Saint Bernard|st bernard|st. bernard
+Samoyed
+Shiba Inu|shiba
+Setter
+Sheepdog
+Shepherd|shepherd dog
+Siamese cat|siamese
+Sphynx cat|sphynx
+Scottish fold
+Shetland pony
+Shire horse
+Saola
+Saiga
+Sifaka
+Spider monkey
+Squirrel monkey
+Snub-nosed monkey|snub nosed monkey
+Sperm whale
+Sei whale
+Spinner dolphin
+Sea snake
+Sidewinder
+Skink
+Snapping turtle
+Softshell turtle
+Spadefoot toad|spadefoot
+Spring peeper
+Siren
+Stegosaurus
+Spinosaurus
+Saber-toothed tiger|sabertooth|saber tooth tiger|smilodon
+Sea bass
+Sea cow
+Sea slug
+Sea eagle
+Sea dragon|leafy sea dragon
+Sea spider
+Shiner
+Sculpin
+Stickleback
+Sucker
+Sockeye|sockeye salmon
+Steelhead
+Striped bass|striper
+Spotted owl
+Sage grouse
+Scarlet macaw
+Sun conure
+Sulphur-crested cockatoo|sulphur crested cockatoo
+Song sparrow
+Snow goose
+Snowy egret
+Spotted hyena
+Striped hyena
+Sand cat
+Savannah cat
+Scottish terrier|scottie
+Schipperke
+Saluki
+Shar-Pei|shar pei
+Sheltie|shetland sheepdog
+Siberian husky
+Staffordshire terrier|staffy
+Standard poodle
+Sika deer|sika
+Sambar
+Sitatunga
+Steenbok
+Suni
+Stonefly
+Sawfly
+Spittlebug
+Springtail
+Swallowtail|swallowtail butterfly
+Skipper
+Sphinx moth
+Silk moth
+Soldier ant
+Sweat bee
+Stag beetle
+Sand flea
+Sand dollar
+Shipworm
+Slipper lobster
+Spiny lobster
+Snow crab
+Stone crab
+Spider crab
+Snakehead
+Spotted salamander
+Sharp-shinned hawk|sharp shinned hawk
+Swainson's hawk|swainsons hawk
+Snail kite
+Scissor-tailed flycatcher|scissortail
+Scrub jay
+Steller's jay|stellers jay
+Sapsucker
+Shrike
+Skimmer
+Sanderling
+Scoter
+Shoveler
+Smew
+Sora
+Stilt
+Storm petrel
+Sunbird
+Swamp rabbit
+Snowshoe hare
+Star-nosed mole|star nosed mole
+Spotted skunk
+Striped skunk
+Steller sea lion
+Sumatran tiger
+Sumatran rhino
+Sumatran orangutan
+Spectacled bear
+Springhare
+Sugar ant
+Scorpionfish
+Surgeonfish
+Squirrelfish
+""", """
+Cat
+Dog
+Lion
+Tiger
+Bear
+Elephant
+Zebra
+Giraffe
+Horse
+Cow
+Pig
+Chicken
+Monkey
+Kangaroo
+Cheetah
+Camel
+Crab
+Crocodile
+Whale
+Dolphin
+Eagle
+Owl
+Penguin
+Frog
+Turtle
+Rabbit
+Mouse
+Rat
+Deer
+Fox
+Wolf
+Sasquatch|bigfoot
+Sphinx
+Centipede
+Cicada
+""")
+
+_rare_turn('Name a food or drink that starts with the letter P', FOOD, 'd_pfoods', """
+Pizza
+Pasta
+Pancakes|pancake
+Peanut butter
+Popcorn
+Potato|potatoes
+Pie
+Pickle|pickles
+Pineapple
+Peach|peaches
+Pear|pears
+Plum|plums
+Pumpkin
+Peas|pea
+Pepper|peppers|bell pepper
+Pepperoni
+Pork
+Pork chops|pork chop
+Pulled pork
+Prosciutto
+Pastrami
+Pot roast
+Paella
+Pad thai
+Pho
+Pierogi|pierogies
+Polenta
+Penne
+Pesto
+Parmesan|parmesan cheese
+Provolone
+Pepper jack
+Pretzel|pretzels
+Potato chips
+Pringles
+Pop-Tarts|pop tarts|pop tart
+Pudding
+Popsicle|popsicles
+Parfait
+Pecan pie
+Pumpkin pie
+Peach cobbler
+Pound cake
+Pastry|pastries
+Profiterole|profiteroles
+Praline|pralines
+Peanut brittle
+Peanuts|peanut
+Pecans|pecan
+Pistachios|pistachio
+Pine nuts
+Prunes|prune
+Pomegranate
+Papaya
+Passion fruit|passionfruit
+Persimmon
+Plantain|plantains
+Parsnip|parsnips
+Pumpkin seeds|pepitas
+Portobello|portobello mushroom
+Parsley
+Paprika
+Peppermint
+Poppy seeds
+Pita|pita bread
+Pumpernickel
+Panini
+Po' boy|po boy|poboy
+Philly cheesesteak
+Patty melt
+Pigs in a blanket
+Potato salad
+Pasta salad
+Potato skins
+Poutine
+Pakora
+Paneer
+Pozole|posole
+Pupusa|pupusas
+Picadillo
+Pico de gallo
+Plantain chips
+Pork rinds
+Pork belly
+Pork tenderloin|pork loin
+Prime rib
+Porterhouse|porterhouse steak
+Pheasant
+Perch
+Pike
+Pollock
+Prawns|prawn
+Pate|pâté
+Poke|poke bowl
+Pot stickers|potstickers
+Peking duck
+Pepper steak
+Primavera|pasta primavera
+Pappardelle
+Pumpkin bread
+Popovers|popover
+Pan dulce
+Pain au chocolat
+Panettone
+Pavlova
+Panna cotta
+Petit fours
+Peanut butter cups|peanut butter cup
+Peeps
+PayDay|payday
+Pez
+Pixy Stix|pixie sticks
+Pop Rocks
+Peppermint patty|peppermint pattie
+Pepsi
+Pinot noir|pinot grigio|pinot
+Prosecco
+Port|port wine
+Pina colada|piña colada
+Pale ale
+Pilsner
+Porter
+Protein shake|protein bar
+Powdered sugar
+Pimento cheese|pimento
+Pepperoncini
+Pink lemonade
+Pumpkin spice latte|psl
+Peanut butter and jelly|pb&j|pbj
+Peanut butter cookies
+Peanut butter pie
+Peanut M&M's|peanut m&ms
+Pecan sandies
+Pirate's Booty|pirates booty
+Popcorn chicken
+Popcorn shrimp
+Pork fried rice
+Pork dumplings
+Pork ribs
+Pork sausage
+Pork roast
+Pork shoulder|pork butt
+Pork and beans
+Porchetta
+Pancetta
+Pepperoni pizza
+Pan pizza
+Pizza rolls
+Pizza bagels
+Pasta e fagioli|pasta fagioli
+Penne alla vodka|penne vodka
+Pesto pasta
+Potato soup
+Potato pancakes
+Potatoes au gratin
+Potato wedges
+Potato bread
+Potato rolls
+Pea soup
+Pumpkin soup
+Pepper pot
+Peach pie
+Pear tart
+Plum pudding
+Peach ice cream
+Pistachio ice cream
+Peppermint bark
+Peppermint tea
+Peach tea
+Pomegranate juice
+Pineapple juice
+Prune juice
+Perrier
+Powerade
+Pabst|pabst blue ribbon|pbr
+Peroni
+Patron|patrón
+Pisco sour|pisco
+Paloma
+Painkiller
+Planter's punch|planters punch
+Pimm's cup|pimms
+Pickled eggs
+Pickled onions
+Pickled herring
+Padron peppers|padrón peppers
+Poblano|poblano pepper
+Pinto beans
+Peanut sauce
+Plum sauce
+Pizza sauce
+Pasta sauce
+Parmesan crisps
+Pecorino|pecorino romano
+Pain perdu
+Pita chips
+Pretzel bites
+Puff pastry
+Phyllo|phyllo dough|filo
+Pie crust
+Pizza dough
+Polish sausage
+Pepperoni roll
+Pasty|pasties
+Paratha
+Papadum|poppadom
+Puri
+Pav bhaji
+Palak paneer
+Panang curry|penang curry
+Pad see ew
+Papaya salad
+Pineapple fried rice
+Pineapple upside-down cake|pineapple upside down cake
+Peanut clusters
+Pecan rolls
+Pumpkin roll
+Pumpkin cheesecake
+Pumpkin muffins
+Popcorn balls
+Puppy chow|muddy buddies
+Pocky
+Pirouline|pirouette cookies
+Pizzelle
+Palmiers
+Paczki|pączki
+Pfeffernusse|pfeffernüsse
+Peach rings
+""", """
+Burger|hamburger
+Taco
+Steak
+Chicken
+Salad
+Sandwich
+Apple
+Banana
+Bread
+Rice
+Egg|eggs
+Fish
+Cheese
+Cake
+Cookie
+Ice cream
+Soup
+Sushi
+Bacon
+Fries|french fries
+Hot dog
+Spaghetti
+Lasagna
+Tomato
+Carrot
+Broccoli
+Bologna
+Bagel
+Quesadilla
+Water
+Milk
+Coffee
+Beer
+""")
+
+_rare_turn('Name a TV show from the 1990s that was NOT a sitcom (dramas, cartoons, game shows, reality and the rest)', POP, 'd_90snotsitcom', """
+The X-Files|x-files|x files
+ER
+Law & Order|law and order
+Beverly Hills, 90210|90210|beverly hills 90210
+Baywatch
+Buffy the Vampire Slayer|buffy
+The Simpsons|simpsons
+Rugrats
+Twin Peaks
+NYPD Blue
+Melrose Place
+Dawson's Creek|dawsons creek
+Party of Five
+Walker, Texas Ranger|walker texas ranger
+The Sopranos|sopranos
+The West Wing|west wing
+South Park
+Beavis and Butt-Head|beavis and butthead
+King of the Hill
+Family Guy
+Futurama
+SpongeBob SquarePants|spongebob
+Doug
+Hey Arnold!|hey arnold
+Animaniacs
+Batman: The Animated Series|batman the animated series|batman
+X-Men|x men|x-men the animated series
+Pokemon|pokémon
+Mighty Morphin Power Rangers|power rangers
+Are You Afraid of the Dark?|are you afraid of the dark
+Goosebumps
+Legends of the Hidden Temple
+Double Dare
+Guts|nickelodeon guts
+All That
+The Real World|real world
+Road Rules
+Cops
+America's Funniest Home Videos|americas funniest home videos|afv
+Rescue 911
+Unsolved Mysteries
+Jeopardy!|jeopardy
+Wheel of Fortune
+The Price Is Right|price is right
+Who Wants to Be a Millionaire|millionaire
+Family Feud
+American Gladiators
+Star Trek: The Next Generation|star trek the next generation|tng
+Star Trek: Deep Space Nine|deep space nine|ds9
+Star Trek: Voyager|voyager
+Babylon 5
+Quantum Leap
+Xena: Warrior Princess|xena
+Hercules: The Legendary Journeys|hercules
+Northern Exposure
+Picket Fences
+Chicago Hope
+The Practice|practice
+Ally McBeal
+Touched by an Angel
+7th Heaven|seventh heaven
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
+Lois & Clark: The New Adventures of Superman|lois and clark
+Sliders
+SeaQuest DSV|seaquest
+Highlander
+Nash Bridges
+JAG
+Diagnosis: Murder|diagnosis murder
+Murder, She Wrote|murder she wrote
+Matlock
+In the Heat of the Night
+Homicide: Life on the Street|homicide
+Oz
+Felicity
+Charmed
+Angel
+Roswell
+My So-Called Life|my so called life
+Freaks and Geeks
+The Wonder Years|wonder years
+Life Goes On
+Sisters
+Models Inc.|models inc
+Savannah
+Pacific Blue
+Silk Stalkings
+Renegade
+The Commish|commish
+Law & Order: SVU|svu|law and order svu
+Third Watch
+Profiler
+Millennium
+The Pretender|pretender
+Early Edition
+Promised Land
+Saturday Night Live|snl
+In Living Color
+MADtv|mad tv
+The Tonight Show with Jay Leno|tonight show|jay leno
+Late Show with David Letterman|letterman|late show
+Late Night with Conan O'Brien|conan
+The Oprah Winfrey Show|oprah
+The Jerry Springer Show|jerry springer
+Ricki Lake
+Maury
+Sally Jessy Raphael|sally
+Jenny Jones
+Montel Williams|montel
+The Rosie O'Donnell Show|rosie
+Live with Regis and Kathie Lee|regis and kathie lee
+Judge Judy
+The People's Court|peoples court
+Entertainment Tonight
+MTV Unplugged|unplugged
+Total Request Live|trl
+Singled Out
+Yo! MTV Raps|yo mtv raps
+Behind the Music
+Pop-Up Video|pop up video
+Daria
+Ren & Stimpy|ren and stimpy
+Rocko's Modern Life|rockos modern life
+Aaahh!!! Real Monsters|real monsters
+The Angry Beavers|angry beavers
+CatDog
+The Wild Thornberrys|wild thornberrys
+Dexter's Laboratory|dexters laboratory|dexters lab
+Johnny Bravo
+The Powerpuff Girls|powerpuff girls
+Cow and Chicken
+Ed, Edd n Eddy|ed edd n eddy
+Courage the Cowardly Dog
+Tiny Toon Adventures|tiny toons
+Pinky and the Brain
+Freakazoid!|freakazoid
+Gargoyles
+DuckTales|duck tales
+Darkwing Duck
+TaleSpin|tale spin
+Goof Troop
+Chip 'n Dale: Rescue Rangers|rescue rangers
+Recess
+Pepper Ann
+Arthur
+The Magic School Bus|magic school bus
+Bill Nye the Science Guy|bill nye
+Barney & Friends|barney
+Teletubbies
+Blue's Clues|blues clues
+Wishbone
+Reading Rainbow
+Sesame Street
+Lamb Chop's Play-Along|lamb chop
+Where in the World Is Carmen Sandiego?|carmen sandiego
+Sailor Moon
+Dragon Ball Z|dbz
+Digimon
+Spider-Man|spiderman
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Captain Planet and the Planeteers|captain planet
+Bobby's World|bobbys world
+Garfield and Friends
+The Tick|tick
+Eek! The Cat|eek the cat
+ReBoot|reboot
+Beast Wars
+Street Sharks
+Biker Mice from Mars
+SWAT Kats|swat kats
+The Critic|critic
+Dr. Katz, Professional Therapist|dr katz
+Space Ghost Coast to Coast
+Liquid Television
+Aeon Flux
+Celebrity Deathmatch
+Monday Night Raw|raw|wwf raw
+WCW Monday Nitro|nitro
+Monday Night Football
+SportsCenter|sportscenter
+Dateline NBC|dateline
+20/20
+60 Minutes
+48 Hours
+This Old House
+Antiques Roadshow
+Mystery Science Theater 3000|mst3k
+Tales from the Crypt
+The Outer Limits|outer limits
+Forever Knight
+La Femme Nikita
+Stargate SG-1|stargate
+Farscape
+Young Indiana Jones Chronicles|young indiana jones
+V.I.P.|vip
+Sunset Beach
+Passions
+General Hospital
+Days of Our Lives
+All My Children
+The Young and the Restless|young and the restless
+The Bold and the Beautiful|bold and the beautiful
+One Life to Live
+Guiding Light
+As the World Turns
+Supermarket Sweep
+Shop 'til You Drop|shop til you drop
+Win Ben Stein's Money|win ben steins money
+Nick Arcade
+Figure It Out
+Wild & Crazy Kids|wild and crazy kids
+What Would You Do?|what would you do
+The Secret World of Alex Mack|secret world of alex mack|alex mack
+The Adventures of Pete & Pete|pete and pete
+Space Cases
+The Mystery Files of Shelby Woo|shelby woo
+Animorphs
+So Weird
+The Famous Jett Jackson|jett jackson
+Ghostwriter
+Square One TV|square one
+Zoom
+Kratts' Creatures|kratts creatures
+Zoboomafoo
+Big Comfy Couch|the big comfy couch
+Gullah Gullah Island
+Allegra's Window|allegras window
+Eureeka's Castle|eureekas castle
+Bananas in Pyjamas|bananas in pajamas
+""", """
+Friends
+Seinfeld
+The Fresh Prince of Bel-Air|fresh prince
+Full House
+Frasier
+Home Improvement
+Family Matters
+Boy Meets World
+Saved by the Bell
+Roseanne
+Everybody Loves Raymond
+The Nanny|nanny
+Martin
+Cheers
+Married... with Children|married with children
+Step by Step
+Sabrina the Teenage Witch|sabrina
+Will & Grace|will and grace
+That '70s Show|that 70s show
+The Office|office
+Breaking Bad
+Game of Thrones
+Lost
+Stranger Things
+Grey's Anatomy|greys anatomy
+Survivor
+American Idol
+CSI
+24
+The Wire|wire
+Mad Men
+""")

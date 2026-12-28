@@ -988,3 +988,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 146 - Daily Rare days 15-16 (10-11 Jan)
 - d15: bnames, bedroom, musicals, usbands, noneuro. d16: placesongs, procedurals, office, mensingers, reptiles. 80 questions left (days 17-32).
 - Bank ALREADY HAS (don't reuse): see/do at a wedding, at an airport, at the beach, hospital/doctor, kid's birthday, road trip, camping, new baby, purse/pocket, things people lose/collect, sushi menu, Indian menu, burger toppings, London/Paris sights. /tmp/allq.txt regex misses double-quoted prompts - trust mkday's assert.
+
+## Build 148 - Daily Rare days 17-18 (12-13 Jan)
+- d17: dnames, threestars, livingroom, subjects, olympics. d18: knames, colorsongs, oneword, influencers, asiacities. 70 questions left (days 19-32).
