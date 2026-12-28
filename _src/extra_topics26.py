@@ -163,11 +163,10 @@ Frittata
 Fritto misto
 Muffuletta
 Pasta alla gricia|gricia
-Sicilian pizza
 Fried ravioli|toasted ravioli
 Eggplant rollatini|rollatini
 Pasta primavera|primavera
-Chicken cacciatore|cacciatore
+Chicken cacciatore|cacciatore|pollo alla cacciatora
 Braciole
 Sausage and peppers
 Panna cotta
@@ -177,10 +176,10 @@ Burrata
 Limoncello
 Affogato
 Cioppino
-Frutti di mare|seafood pasta|frutti
+Frutti di mare|seafood pasta|frutti|spaghetti allo scoglio|linguine frutti di mare
 Carpaccio
 Chicken Francese|francese
-Veal Milanese|chicken milanese|milanese
+Veal Milanese|chicken milanese|milanese|veal chop
 Cannelloni
 Italian ice|water ice
 Spumoni
@@ -207,14 +206,14 @@ Bagna cauda
 Gnudi
 Farinata
 Prosciutto e melone
-Cotoletta
+Cotoletta|cotoletta alla milanese
 Panzerotti
 Pandoro
 Cassata
 Torrone
 Granita
 Orecchiette with broccoli rabe|orecchiette con cime di rapa
-Pappardelle al cinghiale|wild boar ragu
+Pappardelle al cinghiale|wild boar ragu|pappardelle with wild boar
 Tagliatelle al ragu
 Trofie al pesto
 Agnolotti
@@ -225,7 +224,7 @@ Risi e bisi
 Frico
 Piadina
 Erbazzone
-Sfincione
+Sfincione|sicilian pizza
 Pasta con le sarde
 Involtini
 Baccala
@@ -272,6 +271,68 @@ Sbrisolona
 Castagnaccio
 Chiacchiere|crostoli
 Seadas
+Tagliatelle al tartufo|truffle pasta
+Lobster ravioli
+Cappelletti
+Tortelloni
+Culurgiones
+Pasta al forno
+Bottarga pasta|spaghetti alla bottarga
+Squid ink pasta|spaghetti al nero di seppia|risotto al nero di seppia
+Peperonata
+Sarde in saor
+Fegato alla veneziana|liver and onions venetian
+Cotechino|zampone
+Pizzaiola|steak pizzaiola|carne alla pizzaiola
+Peposo
+Tagliata
+Scaloppine|veal scaloppine|scaloppini
+Chicken scarpariello|scarpariello
+Zuppa di pesce
+Branzino|grilled branzino
+Pesce spada|swordfish alla siciliana
+Cozze|mussels marinara|impepata di cozze
+Clams casino
+Clams oreganata
+Neapolitan pizza|pizza napoletana
+Pizza al taglio|roman pizza
+Pizza bianca|white pizza
+Pinsa
+Gnocco fritto
+Tigelle|crescentine
+Schiacciata
+Taralli
+Grissini
+Amaretti
+Ricotta cheesecake|italian cheesecake
+Cornetto
+Budino
+Rainbow Cookies|italian rainbow cookies
+Pignoli cookies
+Mortadella
+Salami|salame|soppressata
+Bresaola
+Nduja|'nduja
+Pancetta
+Guanciale
+Giardiniera
+Olive all'ascolana|ascolana olives|stuffed fried olives
+Pasta alla genovese|genovese
+Lobster fra diavolo|fra diavolo|shrimp fra diavolo
+Pasta e ceci
+Pasta e patate
+Bigoli|bigoli in salsa
+Passatelli
+Vincisgrassi
+Crespelle
+Gnocchi alla sorrentina
+Gnocchi alla romana
+Pollo alla diavola|chicken diavola
+Fagioli all'uccelletto
+Broccoli Rabe|rapini
+Insalata tricolore|tricolore salad
+Italian Salad|antipasto salad
+Sunday Gravy|sunday sauce
 """, ['Name an Italian dish (more than just a pasta shape)'], FOOD)
 simple('castle', """
 Buckingham Palace|buckingham

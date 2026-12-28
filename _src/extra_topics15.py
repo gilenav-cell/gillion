@@ -1321,9 +1321,8 @@ Zico
 Roar
 Yerbae
 Jolt
-Mountain Dew Energy|mtn dew energy|mtn dew rise
 Xyience
-3D Energy
+3D Energy|3d
 Kill Cliff
 Raze
 Carabao
@@ -1352,7 +1351,7 @@ LIFEWTR|life water|lifewater
 Great Value
 Member's Mark|members mark
 G Fuel|gfuel
-Mountain Dew Kickstart|kickstart|mountain dew
+Mountain Dew Kickstart|kickstart|mountain dew|mountain dew energy|mtn dew energy|mtn dew rise
 Bucked Up
 Ryse
 Lucozade
@@ -1379,7 +1378,7 @@ Eldorado
 Diamond Springs
 Hinckley Springs
 Sierra Springs
-Ty Nant
+Ty Nant|tynant
 Highland Spring
 Buxton
 Badoit
@@ -1398,4 +1397,56 @@ Relentless
 Krating Daeng
 Lipovitan
 M-150
+Path|pathwater
+Redline
+Burn
+Mother|mother energy
+V|v energy
+Shark|shark energy
+Tiger|tiger energy
+Hell|hell energy
+Effect
+Battery
+XS|xs energy
+Guru
+Hiball
+Bloom|bloom energy
+Gorgie
+Accelerator|a shoc
+Java Monster
+Bawls|bawls guarana
+Hype|hype energy
+Hoist
+100Plus|100 plus
+Isostar
+Staminade
+Oshee
+Cirkul
+Hydrant
+Tailwind
+Barcode
+Accelerade
+Cytomax
+Refreshe
+Absopure
+Hawaiian Springs|hawaii volcanic
+Calistoga
+Aqua Hydrate|aquahydrate
+Proud Source
+Ethos|ethos water
+Cristaline
+Peñafiel|penafiel
+San Benedetto
+Ferrarelle
+Levissima
+Spa|spa water
+Ramlösa|ramlosa
+Selters
+Harrogate
+Mount Franklin
+Nongfu Spring|nongfu
+Wahaha
+Bisleri
+Kinley
+Himalayan
 """, ['Name an energy drink, sports drink or bottled water brand'], MIX)

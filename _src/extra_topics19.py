@@ -81,13 +81,13 @@ Cheese curds|fried cheese curds
 Pigs in a blanket
 Deviled eggs
 Stuffed mushrooms
-Meatballs
+Meatballs|cocktail meatballs|swedish meatballs
 Flatbread
 Bloomin' Onion|blooming onion|onion blossom
 Bang Bang Shrimp
 Coconut shrimp
 Lettuce wraps
-Buffalo cauliflower
+Buffalo cauliflower|cauliflower wings
 Buffalo chicken dip
 Garlic bread|cheesy bread|garlic knots|breadsticks
 Fried mushrooms
@@ -161,7 +161,7 @@ Beef jerky|jerky
 Olives
 Pickled eggs
 Slim Jim
-Corn dogs|mini corn dogs
+Corn dogs|mini corn dogs|corn dog bites
 Mac and cheese bites
 Arancini|risotto balls
 Empanadas
@@ -172,7 +172,7 @@ Baked brie
 Caprese skewers
 Bacon-wrapped dates|bacon wrapped dates|dates
 Bacon-wrapped scallops|scallops
-Cocktail weenies|lil smokies|little smokies
+Cocktail weenies|lil smokies|little smokies|cocktail wieners
 Rocky Mountain oysters
 Scotch egg
 Burnt ends
@@ -197,7 +197,7 @@ Gambas al ajillo|garlic shrimp
 Queso fundido|fundido
 Armadillo eggs
 Boudin balls
-Gator bites|alligator bites|fried alligator
+Gator bites|alligator bites|fried alligator|fried gator
 Frog legs
 Disco fries
 Avocado fries
@@ -217,6 +217,37 @@ Prosciutto and melon
 Smoked fish dip|fish dip|salmon dip
 Onion straws
 Seaweed salad
+Rumaki
+Steak tartare
+Sausage rolls
+Pakora|pakoras
+Halloumi fries|fried halloumi
+Rattlesnake Bites
+Cactus Blossom
+Texas cheese fries|aussie cheese fries
+Irish Nachos
+Reuben egg rolls|reuben rolls
+Cheeseburger egg rolls
+Philly cheesesteak egg rolls|cheesesteak egg rolls
+Buffalo Shrimp
+Firecracker Shrimp
+Fried clams|clam strips
+Fried oysters
+Conch fritters
+Corn fritters|corn nuggets
+Chislic
+Pierogies|pierogi
+Blini|blinis and caviar
+Cheese and Crackers
+Tea sandwiches|finger sandwiches
+Pinwheels|tortilla pinwheels
+Vol-au-vent|puff pastry bites
+Gougères|gougeres
+Mini Quiche|quiche
+Canapés|canapes
+Kielbasa Bites
+Wonton Nachos
+Salt and Pepper Calamari
 """, ['Name an appetizer or bar snack'], FOOD)
 simple('california', """
 Los Angeles|la|l a

@@ -213,7 +213,7 @@ Cheese ball
 Charcuterie board|charcuterie|cheese board|cheese plate
 Shrimp cocktail
 Deviled eggs
-Pigs in a blanket
+Pigs in a blanket|pigs in blankets
 Sausage balls
 Cheese straws
 Breakfast casserole|egg casserole
@@ -277,6 +277,70 @@ Krumkake
 Lutefisk
 Pavlova
 KFC (the Christmas tradition in Japan)|kfc
+Hard candy|christmas hard candy
+Marzipan
+Turrón|turron
+Springerle
+Rosettes
+Kringle
+Kolaczki|kolache
+Oplatek
+Julekake|julekaka
+Risalamande|rice pudding
+Saffron buns|lussekatter|st. lucia buns
+Bibingka
+Puto bumbong
+Rompope
+Pasteles
+Hallacas
+Pan de jamón|pan de jamon
+Bread sauce
+Brandy butter|hard sauce
+Christmas cake
+Tourtière|tourtiere
+Butter tarts
+Nanaimo bars
+Eggnog latte
+White chocolate pretzels|chocolate-covered pretzels|pretzel rods
+Popcorn balls
+Ferrero Rocher
+Lindor truffles|lindt|truffles
+Whitman's Sampler|russell stover
+Danish butter cookies|royal dansk|butter cookies
+Hickory Farms|summer sausage|sausage and cheese
+Coffee cake
+Red velvet cake
+Coconut cake
+Sweet Potato Pie
+Snow cream|snow ice cream
+Oreo Balls|oreo truffles
+Haystacks
+Cornflake wreaths|christmas wreaths|cornflake wreath cookies
+Magic bars|seven-layer bars|hello dolly bars
+Rocky Road
+Bark|almond bark
+Chocolate-covered Oreos
+Cinnamon Candy
+Old-fashioned candy sticks|peppermint sticks
+Chocolate Santa|chocolate santas
+Kourabiedes
+Melomakarona
+Vasilopita
+Bolo rei
+Rabanadas
+Bacalhau|bacalhau da consoada
+Oliebollen
+Speculaas|speculoos
+Banket|kerststol
+Pepernoten
+Vanillekipferl
+Zimtsterne
+Bratapfel|baked apples
+Carp|christmas carp
+Christmas cake Japan|strawberry shortcake
+Black cake|rum cake|caribbean black cake
+Sorrel|sorrel drink
+Malva Pudding
 """, ['Name a Christmas or winter-holiday food, treat or drink'], FOOD)
 
 _rare_turn('Name a country in Asia (the Middle East counts)', GEO, 'asia', """

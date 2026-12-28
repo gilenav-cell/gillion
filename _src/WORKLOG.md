@@ -1212,3 +1212,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 220 - deepen_91: thanksgiving 74->~114, potato 83->~153, nut 61->81 (one-line list, edited by hand), baking 93->148.
 - NEXT: dinnerside, gum, cookout, lunchbox, holidaytreat, drinkbrand, italian, appetizer; then d_ Daily lists, Daily days 29-32 Rare, final report.
+
+## Build 221 - deepen_92: dinnerside 93->~114, gum 102->~137, cookout 110->~148, lunchbox 137->~178.
+- NEXT: holidaytreat, drinkbrand, italian, appetizer; then d_ Daily lists, Daily days 29-32 Rare, final report.
