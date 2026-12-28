@@ -226,7 +226,7 @@ Tulsi|holy basil
 Lemon balm
 Raspberry leaf
 Valerian
-Licorice root
+Licorice root|licorice
 Corn tea
 Buckwheat tea|soba cha
 Chrysanthemum
@@ -242,6 +242,82 @@ Kashmiri chai|noon chai|pink tea
 Sage tea
 Nana tea|nana
 Lemon verbena|louisa
+Lyons
+Brooke Bond
+Rishi
+Tea Forté|tea forte
+Kusmi
+Mariage Frères|mariage freres
+Fortnum & Mason|fortnum and mason
+TWG
+Adagio
+Smith Tea|steven smith teamaker
+Yunnan|dian hong
+Honeybush
+Corn Silk Tea
+Butterfly pea|butterfly pea flower|blue tea
+Rose tea
+Moroccan mint
+Touareg Tea
+Fennel
+Elderflower
+Kahwa|kashmiri kahwa
+Royal milk tea
+Brown sugar milk tea|brown sugar boba|tiger milk tea
+Fruit tea
+Mango tea
+Passion fruit tea
+Lychee tea
+Blueberry tea
+Apple tea|turkish apple tea
+Turkish tea|çay|cay
+Russian Tea|samovar
+Cold brew tea
+Tea latte
+Hojicha Latte
+Builder's tea|builders tea
+Senna
+Passionflower
+Ginkgo
+Ginseng|ginseng tea
+Jujube tea|daechu-cha
+Yuja tea|citron tea|yuzu tea
+Hyeonmi Nokcha
+Pine Needle Tea
+Labrador tea
+Sassafras|sassafras tea
+Yaupon
+Mormon tea|ephedra
+Pau D'Arco
+Moringa
+Mullein
+Marshmallow root
+Slippery elm
+Burdock
+Red clover
+Chaga|chaga tea
+Mushroom Tea
+Cascara|coffee cherry tea
+Kuding|kudingcha
+Jiaogulan
+Milk Oolong
+Oriental Beauty|dongfang meiren
+Dong Ding
+Alishan|ali shan
+Phoenix Dancong|dan cong
+Wuyi|wuyi rock tea
+Liu Bao
+Biluochun|bi luo chun
+Huangshan Maofeng|maofeng
+Taiping Houkui
+Anji Bai Cha
+Kabusecha
+Shincha
+Tamaryokucha
+Kenyan tea|kenya
+Nepali tea|nepal
+Dooars
+Munnar
 """, ['Name a kind of tea or a brand of tea'], FOOD)
 simple('natwonder', """
 Niagara Falls|niagara

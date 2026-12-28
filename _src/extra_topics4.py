@@ -3157,7 +3157,7 @@ Hippeas
 Paqui
 Dirty Chips|dirty potato chips|dirty
 Club crackers|town house|club
-Tato Skins|tgi fridays potato skins
+Tato Skins|tgi fridays potato skins|keebler tato skins
 Pirate's Booty|pirates booty
 Terra
 Miss Vickie's|miss vickies
@@ -3186,7 +3186,7 @@ Chex Mix
 Combos
 Baked Lay's|baked lays
 Hot Cheetos|flamin hot cheetos
-Cool Ranch Doritos|cool ranch|ranch
+Cool Ranch Doritos|cool ranch|ranch|doritos cool ranch
 Lay's Stax|stax
 Old Dutch
 Snyder's|snyders
@@ -3253,6 +3253,132 @@ Haldiram's|haldirams
 Bamba
 Bissli
 Osem
+Pretzels
+Popcorn
+Cheez Doodles|cheese doodles
+Cheese puffs|cheese balls|utz cheese balls
+Pork rinds|chicharrones
+Tortilla chips
+Corn chips
+Potato chips
+Pita chips
+Good's|goods
+Hawaiian|hawaiian kettle chips
+Wavy Lays|lay's wavy
+Cheetos Puffs
+Nacho Cheese Doritos|nacho cheese
+Doritos Dinamita|dinamita
+3d Doritos|doritos 3d
+Tostitos Scoops|scoops
+Way Better
+Have'a|havea corn chips
+Donkey|donkey chips
+Ruffles Queso
+Crujitos
+Totis
+Turbos
+Dipsy Doodles
+Jax
+O-Ke-Doke|okedoke
+Unique Pretzels|unique
+Flipz
+Mister Salty
+Quinlan
+Tom Sturgis
+Wege
+Cheese Nips
+Whales
+Annie's Cheddar Bunnies|cheddar bunnies
+Wilde
+Jackson's|jacksons
+Bare|bare apple chips
+Seaweed snacks|gimme|annie chun's
+Rice chips|rice works
+Plantain chips|chifles|goya plantain chips
+Banana chips
+Yuca chips|cassava chips
+Kale chips
+Beet chips
+Sweet potato chips
+Lentil chips
+Peatos
+Pretz
+Kappa Ebisen
+Turtle Chips
+Honey Butter Chips
+Nongshim
+Nova
+Boy Bawang
+V-cut
+Tyrrells
+McCoy's|mccoys
+Monster Munch
+Wotsits
+Quavers
+Skips
+Frazzles
+Twiglets
+Space Raiders
+Nik Naks|niknaks
+Discos
+Squares
+Pom-bear|pom bear
+Mini Cheddars
+King|king crisps
+Hunky Dorys
+Golden Wonder
+Seabrook
+Burts|burts chips
+Pipers
+Proper|propercorn
+Sensations
+Red Rock Deli
+Thins
+Samboy
+Twisties
+Cheezels
+Burger Rings
+CC's|ccs
+Grain Waves
+Bluebird|bluebird chips
+Simba
+Willards
+Ghost Pops
+Flings
+Bingo|bingo mad angles
+Uncle Chipps|uncle chips
+Balaji
+Lorenz
+Chio
+funny-frisch|funny frisch
+Erdnussflips|flips
+Estrella
+OLW
+Kims
+Maarud
+Bret's|brets
+Vico
+Max
+Hostess|hostess chips
+Hickory Sticks
+Hawkins Cheezies|cheezies
+Ringolos
+Covered Bridge
+Yum Yum|yum yum chips
+Krunchers|krunchers!
+O'Grady's|ogradys
+Doo Dads|doo-dads
+Pizzarias
+Ridged Chips|ripples
+Kettle chips|kettle-cooked chips
+Salt and vinegar|salt & vinegar
+Sour cream and onion|sour cream & onion
+Barbecue|bbq chips|bbq
+Cheddar and sour cream
+Dill pickle chips|dill pickle
+Jalapeño chips|jalapeno
+All Dressed|all-dressed
+Ketchup chips
 """, ['Name a brand of chips or crunchy snacks'], FOOD)
 simple('countrysinger', """
 Dolly Parton|dolly

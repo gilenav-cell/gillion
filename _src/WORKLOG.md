@@ -1181,3 +1181,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 209 - deepen_81: seasian 95->~200, french 112->~283, mexfood 153->~245.
 - NEXT foods: italian, cookout, thanksgiving, potato, wingflavor, burgertop, baking, beefcut, delimeat, tea, wine, liquor, chips, gum, soda, cocktail, appetizer, pizzatop, dinnerside, lunchbox, holidaytreat, coffee; then myth/fiction people; castle/museum/themepark/stadium; household things; brand leftovers; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 210 - deepen_82: liquor 101->345, wine 128->~258, cocktail 162->~314.
+- NEXT: tea, soda, coffee, chips, gum, beefcut, delimeat, wingflavor, burgertop, pizzatop, potato, baking, thanksgiving, cookout, dinnerside, appetizer, italian, lunchbox, holidaytreat; then myth/fiction people; castle/museum/themepark/stadium; household things; brand leftovers; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

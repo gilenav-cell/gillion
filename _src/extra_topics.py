@@ -2249,8 +2249,8 @@ Peach soda|peach fanta|peach nehi
 Welch's grape soda|welchs
 Mountain Dew Voltage|voltage
 Mountain Dew Live Wire|live wire|livewire
-Kickstart
-Pitch Black
+Kickstart|mountain dew kickstart
+Pitch Black|mountain dew pitch black
 Dr Thunder
 Sam's Cola|sams cola|sams choice
 Big K
@@ -2304,7 +2304,7 @@ Frostie
 NuGrape
 Tahitian Treat
 Bundaberg
-Seagram's|seagrams
+Seagram's|seagrams|seagram's ginger ale
 Kickapoo
 Coke Blak|coca-cola blak
 Sprite Remix
@@ -2355,8 +2355,110 @@ Stoney
 Sparletta
 Appletiser
 Julmust
-Tarhun
+Tarhun|tarkhun
 Baikal
+Ski
+Hansen's|hansens
+Lemon-lime|lemon lime soda
+Birch beer
+Sarsaparilla|sasparilla
+Cola
+Black cherry|black cherry soda
+Nesbitt's|nesbitts
+Canfield's|50/50
+Jolly Good
+Dang!|dang
+Wbc|goose island root beer
+Thomas Kemper
+Maine Root
+Fitz's|fitzs
+Red Cream Soda
+Dr. Enuf|dr enuf
+Dr. K
+Big Shot
+Sangria Señorial|sangria senorial
+Topo Chico
+Coco Rico
+D&G|d&g kola champagne
+Bigga
+Pony Malta
+Tizer
+Dandelion and burdock|dandelion & burdock
+R. White's|r whites lemonade
+Lucozade
+Rubicon
+Bitter Lemon
+Chinotto
+Cedrata|tassoni
+Fritz-Kola|fritz kola
+Afri-Cola|afri cola
+Spezi
+Bionade
+Trocadero
+Faxe Kondi
+Solo
+Kvass
+Mitsuya Cider
+Milkis
+Campa Cola
+Pakola
+F&N|f&n
+Sarsi
+Royal Tru-Orange|royal
+Kirks
+Lift
+Passiona
+Iron Brew
+Grapetiser
+Krest
+Bitter Kas|kas
+La Casera
+Spindrift
+LaCroix|la croix
+Bubly
+AHA
+Waterloo
+Humm
+Coca-Cola Starlight|starlight
+Coca-Cola Spiced|coke spiced
+Coca-Cola Life|coke life
+Citra
+Orbitz
+Mountain Dew White Out|white out
+Major Melon
+Spark
+Game Fuel
+Dr Pepper Cream Soda
+Dr Pepper Ten
+Pepsi Throwback|pepsi real sugar
+Pepsi Mango
+Pepsi Nitro|nitro pepsi
+Pepsi Twist
+Pepsi One
+Pepsi Free
+Diet Rite
+Diet 7UP
+dnL|dnl
+Like Cola
+Aspen|aspen soda
+Teem
+Upper 10
+Kick
+Rondo
+Quirst
+Wink
+Delaware Punch
+Minute Maid orange soda|minute maid
+Orange Cream Soda|orange creamsicle soda
+Lime Soda
+Blue cream soda|blue raspberry soda|blue soda
+Cotton Candy Soda
+Egg cream
+Phosphate|cherry phosphate
+Italian soda
+Ice cream soda|ice cream float|root beer float|coke float
+Cherry limeade
+Dirty soda|dirty dr pepper
 """, ['Name a soda'], FOOD)
 simple('vacity', """
 Richmond
