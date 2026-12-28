@@ -3581,3 +3581,1097 @@ Sandwich
 Whiskey
 Candy
 """)
+
+# ---- Day 7 ----
+_rare_turn('Name a first name that starts with the letter M (boy or girl)', MIX, 'd_mnames', """
+Michael
+Mary
+Matthew
+Mark
+Maria
+Michelle
+Megan|meghan
+Melissa
+Mike
+Matt
+Mason
+Mia|mya
+Madison
+Max
+Molly
+Maya
+Morgan
+Margaret
+Martin
+Marcus
+Mackenzie|mckenzie
+Mitchell
+Miles|myles
+Monica
+Maggie
+Mandy
+Melanie
+Miranda
+Marie
+Martha
+Marilyn
+Mario
+Miguel
+Manuel
+Marco
+Mateo
+Maverick
+Milo|mylo
+Micah
+Malcolm
+Marvin
+Melvin
+Maurice
+Muhammad|mohammed|mohammad|mohamed
+Moses
+Mitch
+Mickey
+Marshall
+Maxwell
+Madeline|madelyn|madeleine
+Mariah
+Marissa
+Meredith
+Mila
+Millie
+Mindy
+Minnie
+Miriam
+Missy
+Misty
+Mona
+Monique
+Mabel
+Macy
+Mae|may
+Maisie
+Makayla|mikayla|michaela
+Malia
+Mallory
+Mara
+Margot|margo
+Mariana
+Marina
+Marisol
+Marley
+Marsha|marcia
+Maude
+Maura
+Maureen
+Maeve
+Mavis
+Maxine
+Mckenna
+Meadow
+Melinda
+Melody
+Mercedes
+Mildred
+Moira
+Muriel
+Myra
+Myrtle
+Magnolia
+Marjorie
+Marlene
+Marcella
+Margarita
+Maribel
+Marlo
+Marnie
+Melania
+Melina
+Mercy
+Milan
+Milana
+Millicent
+Mina
+Mira
+Mirabel
+Miracle
+Mitzi
+Moana
+Myla
+Mack|mac
+Maddox
+Malachi
+Malik
+Maximus
+Memphis
+Merlin
+Milton
+Monroe
+Montgomery
+Monty|monte
+Morris
+Murray
+Mordecai
+Mustafa
+Magnus
+Manny
+Marcel
+Marcos
+Mariano
+Marlon
+Marquis
+Marty
+Mathias|matthias
+Mekhi
+Mel
+Merrick
+Mick
+Mikhail
+Misha
+Mort
+Moshe
+Murphy
+Maximilian
+Maximo
+Mauricio
+Marcelo
+Matteo
+Matias
+Messiah
+Major
+Marcellus
+Marek
+Mikey
+Mikel
+Milos
+Madonna
+Maddie
+Madge
+Mamie
+Marcy|marci
+Margie
+Marianne|maryann|mary ann
+Maryam|mariam
+Marta
+Maryjane|mary jane
+Matilda
+Mattie
+Meg
+Mei
+Merry
+Meryl
+Mimi
+Ming
+Minerva
+Montana
+Mckinley
+Maren
+Marguerite
+Mirabelle
+""", """
+Nathan
+Nancy
+Nicole
+Nick
+Noah
+Natalie
+Neil
+Nora
+John
+James
+Jennifer
+Sarah
+David
+Emily
+Chris
+Ashley
+Daniel
+Elizabeth
+Kevin
+Brian
+William
+Robert
+Linda
+Patricia
+Nina
+Naomi
+Ned
+Nicholas
+Nadia
+""")
+
+_rare_turn('Name a movie that came out in the 2010s (2010 through 2019)', POP, 'd_2010smovies', """
+The Avengers|avengers
+Avengers: Endgame|endgame
+Black Panther
+Frozen
+Inception
+Toy Story 3
+The Hunger Games|hunger games
+Star Wars: The Force Awakens|force awakens|the force awakens
+Joker
+Bridesmaids
+The Wolf of Wall Street|wolf of wall street
+Interstellar
+Get Out
+La La Land
+Parasite
+Jurassic World
+Deadpool
+Guardians of the Galaxy|guardians
+Wonder Woman
+The Dark Knight Rises|dark knight rises
+Avengers: Infinity War|infinity war
+The Social Network|social network
+Django Unchained|django
+Mad Max: Fury Road|fury road|mad max fury road
+The Martian|martian
+Gravity
+Moana
+Zootopia
+Coco
+Inside Out
+Despicable Me
+Tangled
+How to Train Your Dragon
+The Lego Movie|lego movie
+Frozen II|frozen 2
+Incredibles 2
+Toy Story 4
+Bohemian Rhapsody
+A Star Is Born|star is born
+The Greatest Showman|greatest showman
+Pitch Perfect
+21 Jump Street
+Ted
+Crazy Rich Asians
+It
+A Quiet Place|quiet place
+The Conjuring|conjuring
+Us
+Gone Girl
+Shutter Island
+Black Swan
+The King's Speech|kings speech
+True Grit
+Moneyball
+The Help|help
+Drive
+Thor
+Iron Man 3
+Man of Steel
+Skyfall
+Lincoln
+Argo
+Life of Pi
+Les Miserables|les misérables|les mis
+Silver Linings Playbook
+12 Years a Slave|twelve years a slave
+American Hustle
+Her
+The Great Gatsby|great gatsby
+World War Z
+Now You See Me
+Pacific Rim
+Birdman
+Whiplash
+The Grand Budapest Hotel|grand budapest hotel
+American Sniper
+Boyhood
+The Imitation Game|imitation game
+John Wick
+The Fault in Our Stars|fault in our stars
+Divergent
+The Maze Runner|maze runner
+Big Hero 6
+The Revenant|revenant
+Spotlight
+The Big Short|big short
+Straight Outta Compton
+Creed
+Furious 7
+Fifty Shades of Grey|50 shades of grey
+Minions
+Ant-Man|ant man|antman
+Rogue One|rogue one a star wars story
+Arrival
+Moonlight
+Hidden Figures
+Hacksaw Ridge
+Sing
+Trolls
+Finding Dory
+Suicide Squad
+Batman v Superman|batman vs superman
+Doctor Strange|dr strange
+Captain America: Civil War|civil war
+Dunkirk
+The Shape of Water|shape of water
+Lady Bird
+Baby Driver
+Logan
+Thor: Ragnarok|ragnarok|thor ragnarok
+Spider-Man: Homecoming|spiderman homecoming|homecoming
+Star Wars: The Last Jedi|last jedi|the last jedi
+Jumanji: Welcome to the Jungle|jumanji welcome to the jungle|jumanji
+Wonder
+I, Tonya|i tonya
+Blade Runner 2049
+Green Book
+Ready Player One
+Mission: Impossible - Fallout|mission impossible fallout|fallout
+Aquaman
+Venom
+Spider-Man: Into the Spider-Verse|into the spider-verse|into the spiderverse|spiderverse
+Captain Marvel
+Once Upon a Time in Hollywood|once upon a time in hollywood
+Knives Out
+1917
+The Irishman|irishman
+Marriage Story
+Little Women
+Ford v Ferrari|ford vs ferrari
+Jojo Rabbit
+Rocketman
+Shazam!|shazam
+Star Wars: The Rise of Skywalker|rise of skywalker
+Hustlers
+Midsommar
+Uncut Gems
+The Town|town
+Easy A
+Grown Ups
+Alice in Wonderland
+Iron Man 2
+Tron: Legacy|tron legacy
+Scott Pilgrim vs. the World|scott pilgrim
+Kick-Ass|kick ass
+Megamind
+Harry Potter and the Deathly Hallows|deathly hallows|harry potter and the deathly hallows part 2
+Breaking Dawn|twilight breaking dawn
+Rango
+Rio
+Crazy, Stupid, Love|crazy stupid love
+Horrible Bosses
+Midnight in Paris
+Super 8
+Rise of the Planet of the Apes|planet of the apes
+X-Men: First Class|x men first class|first class
+Brave
+Wreck-It Ralph|wreck it ralph
+The Hobbit|hobbit|the hobbit an unexpected journey
+Magic Mike
+Project X
+Chronicle
+Looper
+The Perks of Being a Wallflower|perks of being a wallflower
+This Is the End
+We're the Millers|were the millers
+The Heat|heat
+Catching Fire|the hunger games catching fire
+Captain Phillips
+Prisoners
+Lone Survivor
+Neighbors
+22 Jump Street
+Edge of Tomorrow
+Nightcrawler
+Unbroken
+Selma
+Ex Machina
+Trainwreck
+Spy
+Sicario
+Room
+The Intern|intern
+Sully
+Central Intelligence
+Girls Trip
+Call Me by Your Name
+Split
+Eighth Grade
+Love, Simon|love simon
+To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+Bird Box
+Game Night
+Tag
+Blockers
+Booksmart
+Good Boys
+Yesterday
+The Lion King|lion king
+Aladdin
+Beauty and the Beast
+Captain America: The First Avenger|captain america|the first avenger
+Captain America: The Winter Soldier|winter soldier
+Avengers: Age of Ultron|age of ultron
+Spider-Man: Far From Home|far from home
+The Amazing Spider-Man|amazing spider-man|amazing spiderman
+Despicable Me 2
+Monsters University
+Cars 2
+The Secret Life of Pets|secret life of pets
+The Boss Baby|boss baby
+Hotel Transylvania
+The Lorax|lorax
+Kung Fu Panda 2
+Mamma Mia! Here We Go Again|mamma mia here we go again|mamma mia 2
+Mary Poppins Returns
+Pitch Perfect 2
+The Hangover Part II|hangover 2|the hangover part 2
+Ocean's 8|oceans 8|oceans eight
+Fast Five
+The Fate of the Furious|fate of the furious
+Hereditary
+Annabelle
+Insidious
+The Purge|purge
+Happy Death Day
+Zombieland: Double Tap|zombieland double tap
+The Karate Kid|karate kid
+Three Billboards Outside Ebbing, Missouri|three billboards
+The Favourite|favourite|the favorite
+BlacKkKlansman|blackkklansman
+Roma
+Manchester by the Sea
+Dallas Buyers Club
+The Fighter|fighter
+""", """
+Avatar
+The Dark Knight|dark knight
+Titanic
+Top Gun: Maverick|top gun maverick
+Barbie
+Oppenheimer
+Shrek
+The Matrix|matrix
+Finding Nemo
+Iron Man
+Twilight
+The Hangover|hangover
+Up
+Gladiator
+Forrest Gump
+Spider-Man: No Way Home|no way home
+Dune
+Encanto
+Everything Everywhere All at Once|everything everywhere
+Wicked
+Inside Out 2
+Mean Girls
+Superbad
+Elf
+Star Wars
+Jurassic Park
+Home Alone
+Pulp Fiction
+The Notebook|notebook
+Soul
+Tenet
+A Minecraft Movie|minecraft movie
+The Godfather|godfather
+Toy Story
+Step Brothers
+""")
+
+_rare_turn('Name an NFL defensive player, past or present (linemen, linebackers, cornerbacks and safeties)', SP, 'd_nfldefense', """
+Lawrence Taylor|lt
+Ray Lewis
+Aaron Donald|donald
+J.J. Watt|jj watt
+Deion Sanders|deion|prime time
+Reggie White
+Troy Polamalu|polamalu
+Micah Parsons|parsons
+Myles Garrett|garrett
+T.J. Watt|tj watt
+Dick Butkus|butkus
+Mean Joe Greene|joe greene
+Ed Reed
+Nick Bosa
+Von Miller
+Khalil Mack|mack
+Richard Sherman|sherman
+Brian Urlacher|urlacher
+Michael Strahan|strahan
+Joey Bosa
+Darrelle Revis|revis
+Charles Woodson|woodson
+Luke Kuechly|kuechly
+Junior Seau|seau
+Mike Singletary|singletary
+Ronnie Lott|lott
+Bruce Smith
+Warren Sapp|sapp
+Julius Peppers|peppers
+DeMarcus Ware|ware
+Clay Matthews
+James Harrison
+Bobby Wagner|wagner
+Patrick Willis
+Jack Lambert|lambert
+Ndamukong Suh|suh
+Jadeveon Clowney|clowney
+Chris Jones
+Maxx Crosby|crosby
+Fred Warner
+Roquan Smith|roquan
+Sauce Gardner|sauce
+Jalen Ramsey|ramsey
+Patrick Surtain II|pat surtain|patrick surtain|surtain
+Derwin James
+Minkah Fitzpatrick|minkah
+Tyrann Mathieu|honey badger|mathieu
+Kam Chancellor|chancellor
+Earl Thomas
+Brian Dawkins|dawkins
+Sean Taylor
+John Lynch
+Rod Woodson
+Champ Bailey
+Ty Law
+Darrell Green
+Mel Blount|blount
+Charles Haley|haley
+Derrick Thomas
+Kevin Greene
+Derrick Brooks
+Zach Thomas
+Ray Nitschke|nitschke
+Jack Ham
+Chuck Bednarik|bednarik
+Deacon Jones
+Merlin Olsen
+Bob Lilly|lilly
+Randy White
+Alan Page
+Howie Long
+Ed "Too Tall" Jones|too tall jones|ed jones
+William "Refrigerator" Perry|refrigerator perry|the fridge|william perry
+Richard Dent|dent
+Dan Hampton
+Lee Roy Selmon|selmon
+Cortez Kennedy
+Vince Wilfork|wilfork
+Haloti Ngata|ngata
+Terrell Suggs|suggs
+Dwight Freeney|freeney
+Jared Allen
+John Randle|randle
+Jason Taylor
+Tedy Bruschi|bruschi
+Willie McGinest|mcginest
+Rodney Harrison
+Steve Atwater|atwater
+Jack Tatum|tatum
+Lyle Alzado|alzado
+Bubba Smith
+Carl Eller|eller
+Jack Youngblood|youngblood
+Simeon Rice
+Cameron Jordan
+Calais Campbell
+Cameron Heyward|cam heyward
+Fletcher Cox
+Dexter Lawrence
+Quinnen Williams
+Jalen Carter
+Aidan Hutchinson|hutchinson
+Will Anderson Jr.|will anderson
+Trey Hendrickson|hendrickson
+Danielle Hunter
+Brian Burns
+Montez Sweat|sweat
+Chase Young
+Travon Walker
+Kayvon Thibodeaux|thibodeaux
+Jeffery Simmons
+Kyle Hamilton
+Trevon Diggs
+Marshon Lattimore|lattimore
+Denzel Ward
+Xavien Howard
+Stephon Gilmore|gilmore
+Marcus Peters
+Patrick Peterson
+Aqib Talib|talib
+Josh Norman
+Asante Samuel
+Antonio Cromartie|cromartie
+Nnamdi Asomugha|asomugha
+DeAngelo Hall
+Charles Tillman|peanut tillman
+Lance Briggs|briggs
+London Fletcher
+Lavonte David
+C.J. Mosley|cj mosley
+Demario Davis
+Shaquille Leonard|darius leonard
+Devin White
+NaVorro Bowman|bowman
+Bill Romanowski|romanowski
+Brian Bosworth|the boz|bosworth
+Jevon Kearse|kearse|the freak
+Shawne Merriman|merriman
+LaVar Arrington|arrington
+Sean Lee
+Travis Hunter
+Night Train Lane|dick lane
+Lester Hayes
+Mike Haynes
+Aeneas Williams
+Ken Houston
+Elvin Bethea
+Ryan Shazier|shazier
+Josh Hines-Allen|josh allen jaguars|josh hines allen
+Eric Berry
+Bob Sanders
+Budda Baker
+Jessie Bates
+Antoine Winfield Jr.|antoine winfield
+Harrison Smith
+Justin Simmons
+Jaire Alexander
+Tre'Davious White|tredavious white
+Darius Slay|slay
+Chris Harris Jr.|chris harris
+Malcolm Butler
+Devin McCourty|mccourty
+Jamal Adams
+Micah Hyde
+Kevin Byard|byard
+Abdul Carter
+Geno Atkins|atkins
+Gerald McCoy
+Michael Bennett
+Cliff Avril|avril
+Robert Mathis|mathis
+Justin Houston
+Cameron Wake|wake
+Chandler Jones
+Za'Darius Smith|zadarius smith
+Haason Reddick|reddick
+Jonathan Vilma|vilma
+Karlos Dansby
+Thomas Davis
+Dont'a Hightower|donta hightower|hightower
+Jerod Mayo|mayo
+Brian Cushing|cushing
+""", """
+Tom Brady|brady
+Patrick Mahomes|mahomes
+Peyton Manning
+Jerry Rice
+Barry Sanders
+Emmitt Smith
+Randy Moss|moss
+Rob Gronkowski|gronk
+Travis Kelce|kelce
+Walter Payton|payton
+Joe Montana|montana
+Aaron Rodgers|rodgers
+Brett Favre|favre
+Josh Allen
+Lamar Jackson
+Saquon Barkley|saquon
+Christian McCaffrey|mccaffrey
+Justin Jefferson
+Derrick Henry
+Terrell Owens|t.o.
+Dan Marino|marino
+John Elway|elway
+Drew Brees|brees
+Jim Brown
+Tyreek Hill
+Joe Burrow|burrow
+Adam Vinatieri|vinatieri
+Justin Tucker
+Jalen Hurts
+Marshawn Lynch
+""")
+
+_rare_turn('Name a sit-down restaurant chain (a server takes your order at the table)', FOOD, 'd_sitdown', """
+Applebee's|applebees
+Olive Garden
+Chili's|chilis
+Texas Roadhouse
+Outback Steakhouse|outback
+Red Lobster
+The Cheesecake Factory|cheesecake factory
+IHOP|international house of pancakes
+Denny's|dennys
+Cracker Barrel
+TGI Fridays|fridays|tgi friday's|tgif
+Waffle House
+Buffalo Wild Wings|bdubs|bww|b dubs
+Red Robin
+LongHorn Steakhouse|longhorn
+Ruby Tuesday
+P.F. Chang's|pf changs|p f changs
+Benihana
+Hooters
+Bob Evans
+Golden Corral
+Carrabba's|carrabbas|carrabba's italian grill
+Bonefish Grill|bonefish
+Maggiano's|maggianos
+Buca di Beppo|buca
+Romano's Macaroni Grill|macaroni grill
+BJ's|bjs|bj's restaurant
+Yard House
+California Pizza Kitchen|cpk
+Cheddar's|cheddars
+O'Charley's|ocharleys
+Logan's Roadhouse|logans roadhouse|logans
+Perkins
+Ruth's Chris|ruths chris|ruth's chris steak house
+The Capital Grille|capital grille
+Morton's|mortons|morton's the steakhouse
+Fogo de Chao|fogo de chão|fogo
+Texas de Brazil
+The Melting Pot|melting pot
+Dave & Buster's|dave and busters|dave & busters
+Hard Rock Cafe
+Rainforest Cafe
+Bubba Gump Shrimp Co.|bubba gump|bubba gump shrimp
+Joe's Crab Shack|joes crab shack
+Twin Peaks
+Miller's Ale House|millers ale house|ale house
+Chuy's|chuys
+On the Border
+Uno Pizzeria|unos|pizzeria uno|uno
+Friendly's|friendlys
+Shoney's|shoneys
+Huddle House
+Village Inn
+First Watch
+Black Bear Diner
+Bahama Breeze
+Seasons 52
+Fleming's|flemings
+Bennigan's|bennigans
+Chi-Chi's|chi chis
+Ponderosa
+Sizzler
+Big Boy|frisch's big boy|frischs|bobs big boy
+Johnny Rockets
+Steak 'n Shake|steak n shake|steak and shake
+Bar Louie
+Houlihan's|houlihans
+Claim Jumper
+Black Angus
+Saltgrass Steak House|saltgrass
+Cooper's Hawk|coopers hawk
+Brio|brio italian grille
+Bravo|bravo italian kitchen
+North Italia
+Eddie V's|eddie vs
+Del Frisco's|del friscos
+Nobu
+Smith & Wollensky|smith and wollensky
+The Palm|palm
+McCormick & Schmick's|mccormick and schmicks
+Legal Sea Foods|legal seafoods
+Pappadeaux|pappadeaux seafood kitchen
+Pappasito's|pappasitos
+Landry's|landrys
+Chart House
+Hash House A Go Go|hash house
+Snooze
+Another Broken Egg
+The Original Pancake House|original pancake house
+Eat'n Park|eat n park
+Cotton Patch Cafe|cotton patch
+54th Street|54th street grill
+Old Chicago
+Rock Bottom
+Gordon Biersch
+Tilted Kilt
+Margaritaville|jimmy buffett's margaritaville
+Planet Hollywood
+Kura Sushi|kura
+Gen Korean BBQ|gen
+Din Tai Fung
+Lazy Dog
+Mellow Mushroom
+Glory Days Grill|glory days
+Silver Diner
+Ted's Montana Grill|teds montana grill
+Famous Dave's|famous daves
+Smokey Bones
+Sonny's BBQ|sonnys bbq|sonnys
+Red Hot & Blue|red hot and blue
+Quaker Steak & Lube|quaker steak and lube
+Walk-On's|walk ons
+Mimi's Cafe|mimis cafe|mimis
+Marie Callender's|marie callenders
+Steak and Ale
+Western Sizzlin|western sizzlin'
+Ruby's Diner|rubys diner
+World of Beer
+Kona Grill
+STK
+Hofbrauhaus
+Kings
+Le Peep
+Abuelo's|abuelos
+Uncle Julio's|uncle julios
+Rosa Mexicano
+El Torito
+Chevys|chevys fresh mex
+Don Pablo's|don pablos
+Elephant Bar
+Champps
+Fox & Hound|fox and hound
+Carolina Ale House
+Firebirds|firebirds wood fired grill
+J. Alexander's|j alexanders
+Houston's|houstons|hillstone
+Stoney River
+Charleston's|charlestons
+Cheeseburger in Paradise
+Islands
+Lucille's|lucilles
+Wood Ranch
+Mastro's|mastros
+Ocean Prime
+Truluck's|trulucks
+Roy's|roys
+Shogun
+Kobe Japanese Steakhouse|kobe
+Sakura
+Bertucci's|bertuccis
+Ninety Nine|99 restaurant|ninety nine restaurant
+""", """
+McDonald's|mcdonalds
+Burger King
+Wendy's|wendys
+Taco Bell
+Chick-fil-A|chick fil a|chickfila
+Subway
+KFC
+Chipotle
+Starbucks
+Dunkin'|dunkin|dunkin donuts
+Domino's|dominos
+Popeyes
+Sonic
+Arby's|arbys
+Five Guys
+In-N-Out|in n out|in-n-out burger
+Panera|panera bread
+Panda Express
+Shake Shack
+Whataburger
+Jimmy John's|jimmy johns
+Little Caesars
+Papa John's|papa johns
+Dairy Queen|dq
+Wingstop
+Culver's|culvers
+Raising Cane's|raising canes|canes
+Jack in the Box
+Zaxby's|zaxbys
+Qdoba
+Pizza Hut
+Jersey Mike's|jersey mikes
+""")
+
+_rare_turn('Name a wild animal that lives in Africa', SCI, 'd_africa', """
+Lion
+Elephant|african elephant
+Giraffe
+Zebra
+Hippopotamus|hippo
+Rhinoceros|rhino|white rhino|black rhino
+Cheetah
+Leopard
+Hyena|spotted hyena
+Gorilla|mountain gorilla
+Chimpanzee|chimp
+Wildebeest|gnu
+Crocodile|nile crocodile|croc
+Gazelle
+Ostrich
+Meerkat
+Warthog
+Baboon
+Antelope
+Flamingo
+Impala
+Cape buffalo|african buffalo|buffalo|water buffalo
+African wild dog|wild dog|painted dog
+Monkey
+Lemur|ring-tailed lemur|ring tailed lemur
+Camel|dromedary
+Vulture
+Snake
+Python|rock python
+Black mamba|mamba
+Cobra|spitting cobra
+Jackal
+Honey badger
+Aardvark
+Mandrill
+Okapi
+Springbok
+Kudu
+Oryx|gemsbok
+Eland
+Bonobo
+Serval
+Caracal
+Chameleon
+Mongoose
+Porcupine
+Pangolin
+Hornbill
+Parrot|african grey parrot|african grey
+Penguin|african penguin
+Tortoise
+Dung beetle
+Scorpion
+Termite
+Mosquito
+Tsetse fly|tsetse
+Locust
+Bush baby|bushbaby|galago
+Hyrax|rock hyrax|dassie
+Fennec fox|fennec
+Bat-eared fox|bat eared fox
+Dik-dik|dik dik
+Hartebeest
+Topi
+Waterbuck
+Sable antelope|sable
+Bongo
+Secretary bird|secretarybird
+Marabou stork|marabou
+Guinea fowl|guineafowl
+Shoebill|shoebill stork
+Crowned crane|grey crowned crane
+Fish eagle|african fish eagle
+Weaver bird|weaver
+Puff adder
+Nile monitor|monitor lizard
+Colobus monkey|colobus
+Vervet monkey|vervet
+Gelada
+Aye-aye|aye aye
+Fossa
+Tenrec
+Aardwolf
+Bushpig|bush pig
+Pygmy hippo|pygmy hippopotamus
+Manatee|african manatee
+Nile perch
+Tilapia
+Lungfish
+Elephant shrew|sengi
+Naked mole rat|naked mole-rat|mole rat
+Gerbil
+Addax
+Barbary macaque|barbary ape
+Ethiopian wolf
+Civet
+Genet
+Springhare
+Giant forest hog
+Nyala
+Bushbuck
+Lechwe
+Klipspringer
+Duiker
+Steenbok
+Roan antelope|roan
+Gerenuk
+Thomson's gazelle|thomsons gazelle|tommie
+Grant's gazelle|grants gazelle
+Brown hyena
+Striped hyena
+Cape fox
+Zorilla|striped polecat
+Otter|cape clawless otter
+Hedgehog|african pygmy hedgehog
+Bat|fruit bat
+Eagle|martial eagle
+Owl
+Kingfisher
+Bee-eater|bee eater
+Lilac-breasted roller|roller
+Oxpecker
+Egret|cattle egret
+Ibis|sacred ibis
+Pelican
+Stork
+Heron|goliath heron
+Hammerkop|hamerkop
+Sunbird
+Lovebird
+Turaco
+Quelea
+Frog|goliath frog|bullfrog
+Gecko
+Agama|agama lizard
+Tarantula|baboon spider
+Driver ants|army ants|ants|ant
+Butterfly
+Great white shark|shark
+Seal|cape fur seal
+Whale
+Dolphin
+Sea turtle|turtle
+Catfish
+Tigerfish
+Cichlid
+Coelacanth
+Sifaka
+Indri
+Drill
+Patas monkey
+De Brazza's monkey|de brazzas monkey
+Potto
+Sand cat
+African golden cat|golden cat
+Black-footed cat|black footed cat
+Kori bustard|bustard
+Ground hornbill
+Somali wild ass|wild ass
+""", """
+Tiger
+Kangaroo
+Panda|giant panda
+Polar bear
+Grizzly bear|bear|brown bear|black bear
+Koala
+Jaguar
+Sloth
+Wolf|gray wolf
+Moose
+Bison
+Orangutan
+Llama
+Anaconda
+Komodo dragon
+Platypus
+Raccoon
+Bald eagle
+Toucan
+Walrus
+Reindeer|caribou
+Armadillo
+Alligator
+Tapir
+Emu
+Yak
+Snow leopard
+Gibbon
+Capybara
+Wombat
+Tasmanian devil
+Coyote
+Puma|cougar|mountain lion
+Elk
+Beaver
+Skunk
+Red panda
+""")

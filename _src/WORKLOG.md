@@ -943,3 +943,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
   `node daycheck.js DAY "ds:typed, typed" ...` (prints ds per prompt - must all say ok - probes answers, lists changed daily rows).
 - Subjects used now also: 2000s movies, NBA guards, guitarists, reality competition shows, breakfast.
 - NEXT: day 7 (2 Jan) onward; 130 questions left.
+
+## Build 137 (27 Dec night) - Daily Rare option 1, day 7 (2 Jan)
+- d_mnames 183, d_2010smovies 235, d_nfldefense 182, d_sitdown 151, d_africa 159. Day 7 'r' row set. (/tmp/day7.py pattern: head and foot of day_template.py + new add blocks.)
+- Subjects used now also: M names, 2010s movies, NFL defenders, sit-down restaurant chains, African animals. Letter-name questions: J and M used - space them out.
+- NEXT: day 8 (3 Jan) onward; 125 questions left.
