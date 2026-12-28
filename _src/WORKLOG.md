@@ -1201,3 +1201,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 216 - deepen_87: kingqueen 108->~290, bibleperson 128->332, founders 94->~228.
 - NEXT per PLAN: royal, outlaw, horror, dc, marvel, marvelvillain, villain, superpower; italian/appetizer; d_ Daily lists; Daily days 29-32 Rare; final report.
+
+## Build 217 - deepen_88: royal 108->~155, outlaw 105->~222, horror 107->~210, superpower 109->~142.
+- NEXT: dc, marvel, marvelvillain, villain, sidekick; italian/appetizer; d_ Daily lists; Daily days 29-32 Rare; final report.

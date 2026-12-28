@@ -329,7 +329,7 @@ Ajak
 Miek
 Lady Sif|sif
 Beta Ray Bill
-Jane Foster|mighty thor
+Jane Foster|mighty thor|thor (jane foster)
 The Watcher|uatu
 US Agent|john walker
 Werewolf by Night
@@ -341,7 +341,7 @@ Darkhawk
 Sleepwalker
 Moon Girl
 Devil Dinosaur
-Starfox
+Starfox|star fox|eros
 Pip the Troll
 H.E.R.B.I.E.|herbie
 Franklin Richards
@@ -366,6 +366,98 @@ Hope Summers
 Rachel Summers
 Lockheed
 Doop
+Mirage|dani moonstar
+Aurora
+Guardian|vindicator
+Karnak
+Gorgon
+Triton
+Moondragon
+Phyla-Vell
+Spider-Woman|jessica drew
+Spider-Man Noir
+Peni Parker
+Silver Sable
+White Tiger
+Speed|tommy shepherd
+Nakia
+M'Baku
+Wonder Man|simon williams
+Sharon Carter|agent 13
+Black Knight|dane whitman
+Doctor Voodoo|brother voodoo
+Clea
+Elsa Bloodstone
+Hellcat|patsy walker
+Hyperion
+Union Jack
+Spitfire
+Speedball
+Night Thrasher
+Firestar
+Justice
+Namorita
+Penance
+Thunderstrike
+Battlestar
+D-Man|demolition man
+Jack of Hearts
+Stingray
+Living Lightning
+Rocket Racer
+Prowler|hobie brown
+Spider-Punk
+Toxin
+Anti-Venom
+Agent Venom|flash thompson
+Scarlet Spider|ben reilly|kaine
+Amadeus Cho|brawn|totally awesome hulk
+Red Hulk|thunderbolt ross
+Skaar
+A-Bomb|rick jones
+Doc Samson
+Shanna|shanna the she-devil
+Zabu
+Killraven
+Deathlok
+Machine Man
+Jocasta
+VIV Vision
+Human Torch (android)|jim hammond
+Toro
+Whizzer
+Blazing Skull
+3-D Man
+Marvel Boy|noh-varr
+Gladiator
+Corsair
+Captain Mar-Vell|mar-vell
+Genis-Vell
+Throg|frog thor
+Power Pack|alex power
+Valeria Richards
+Nico Minoru
+Chase Stein
+Karolina Dean
+Molly Hayes
+Gert Yorkes|gertrude yorkes
+Old Lace
+X-Man|nate grey
+Armor
+Rockslide
+Hellion
+Surge
+Boom-Boom|boom boom|tabitha smith
+Siryn
+Monet|m|monet st. croix
+Chamber
+Husk
+Synch
+Marrow
+Maggott
+Cecilia Reyes
+Glob Herman
+Quentin Quire|kid omega
 """, ['Name a Marvel hero (movies and comics both count)'], POP)
 simple('swchar', """
 Luke Skywalker|luke

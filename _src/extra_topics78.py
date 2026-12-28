@@ -1022,6 +1022,154 @@ Dreykov
 Valentina|val|contessa valentina
 Sylvie
 He Who Remains
+Blob|the blob
+Avalanche
+Silver Samurai
+Bastion
+Stryfe
+Onslaught
+Selene
+Mojo
+Spiral
+Arcade
+Mesmero
+Mastermind
+Exodus
+Ayesha
+Taserface
+Kurse|algrim
+Fenris
+The Destroyer|destroyer
+Executioner|skurge
+Wrecker|the wrecking crew|wrecking crew
+Supreme Intelligence|the supreme intelligence
+Dar-benn
+Deviants|kro
+Attuma
+Ulysses Klaue|klaw|ulysses klaw
+Chitauri|the chitauri
+A.I.M.|aim
+The Hand|hand
+Ten Rings|the ten rings
+The Owl
+Typhoid Mary
+Purple Man|kilgrave|killgrave
+Cottonmouth|cornell stokes
+Diamondback|willis stryker
+Bushmaster
+Mariah Dillard|black mariah
+Jigsaw|billy russo
+Madame Gao
+Nobu
+Mr. Hyde|calvin zabo
+Hive
+Grant Ward
+Daniel Whitehall|kraken
+Nightmare
+Shuma-Gorath|gargantos
+Morgan le Fay
+Dracula
+Deacon Frost
+Riot
+Shriek
+Jackal|the jackal|miles warren
+Tombstone
+Hammerhead
+Silvermane
+Mister Negative|mr. negative|martin li
+Screwball
+Tinkerer|the tinkerer|phineas mason
+Prowler|aaron davis
+Spot|the spot
+Morlun
+Hydro-Man
+Molten Man
+Swarm
+Beetle|the beetle
+Boomerang
+Speed Demon
+Stilt-Man|stilt man
+Big Wheel
+Spider-Slayer|alistair smythe|spencer smythe
+Demogoblin
+Carrion
+Calypso
+Puppet Master
+Psycho-man
+Blastaar
+Terrax
+The Wizard|wizard
+Trapster|paste-pot pete
+Red Ghost
+Diablo
+Molecule Man
+The Beyonder|beyonder
+Korvac
+Count Nefaria|nefaria
+Graviton
+Grim Reaper
+Masters of Evil
+Radioactive Man
+Whirlwind
+Living Laser
+Crimson Dynamo
+Titanium Man
+Fin Fang Foom
+Madame Masque
+Spymaster
+Blizzard
+Ezekiel Stane
+Wendigo
+Maestro
+Zzzax
+U-foes
+Tiger Shark
+Batroc|batroc the leaper
+Flag-Smasher|karli morgenthau
+Sin|sinthea schmidt
+Serpent Society|king cobra
+Nuke
+Power Broker
+Moonstone
+Sauron
+Dark Beast
+Sugar Man
+Legion|david haller
+Proteus
+Shadow King|amahl farouk
+Vulcan|gabriel summers
+D'Ken
+Deathbird
+The Brood|brood
+Phalanx
+Master Mold
+Nimrod
+Donald Pierce
+Reavers|the reavers
+Daken
+Ogun
+Cyber
+Magus
+Maximus|maximus the mad
+Thane
+Immortus
+Rama-Tut
+Alioth
+Red Goblin
+Madelyne Pryor|goblin queen
+Belasco
+Zarathos
+Lilith
+Umar
+Dweller-in-Darkness|dweller in darkness
+Chthon
+Seth
+Ares
+Pluto|hades
+Cul|the serpent
+Laufey
+Ymir
+Mangog
 """, """
 Joker|the joker
 Lex Luthor

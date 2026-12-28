@@ -7035,6 +7035,106 @@ Ragman
 Judomaster
 Blackhawk
 Gleek
+Damian Wayne
+Alan Scott
+John Stewart
+Guy Gardner
+Kyle Rayner
+Jessica Cruz
+Simon Baz
+Vixen|mari mccabe
+Artemis|artemis crock
+Red Arrow
+Jesse Quick
+Max Mercury
+Highfather
+Sandman|wesley dodds|dream|morpheus
+Black Orchid
+Fire|beatriz da costa
+Ice|tora olafsdotter
+Rocket Red
+Captain Marvel Jr.|freddy freeman
+Bat-mite
+Crazy Jane
+The Chief
+Terra
+Rip Hunter
+White Canary|sara lance
+Vibe|cisco ramon
+Killer Frost|caitlin snow
+Commander Steel|citizen steel
+Cyclone
+Liberty Belle
+Johnny Thunder
+Dr. Occult
+Madame Xanadu
+Blue Devil
+Amethyst|amethyst princess of gemworld
+Warlord|travis morgan
+Kamandi
+OMAC
+The Creeper|creeper|jack ryder
+Nightshade
+Thunder|anissa pierce
+Lightning|jennifer pierce
+Halo
+Geo-Force
+Azrael|jean-paul valley
+Orphan|cassandra cain|black bat
+Signal|the signal|duke thomas
+Bluebird|harper row
+Oracle
+Naomi
+Yara Flor|wonder girl yara flor
+Nubia
+Hippolyta|queen hippolyta
+Antiope
+Saturn Girl
+Cosmic Boy
+Lightning Lad
+Brainiac 5
+Mon-El
+Ultra Boy
+Phantom Girl
+Chameleon Boy
+Shadow Lass
+Wildfire
+Timber Wolf
+Dream Girl
+Bouncing Boy
+Triplicate Girl
+Doctor Light|dr. light kimiyo hoshi
+Captain Comet
+Ambush Bug
+Midnighter
+Apollo
+Grifter
+Rocket|raquel ervin
+Hardware
+Captain Carrot
+Detective Chimp
+Bwana Beast
+Congorilla
+The Ray|ray
+Black Condor
+Phantom Lady
+Uncle Sam
+Human Bomb
+Doll Man
+Resurrection Man
+Aztek
+Zauriel
+Tomorrow Woman
+Maxima
+Agent Liberty
+Gangbuster
+Guardian|jim harper
+Natasha Irons
+Eradicator
+Superwoman|lana lang
+Valor
+Flamebird
+Sideways
 """, ['Name a DC Comics hero'], POP)
 simple('seinfeld', """
 Jerry|jerry seinfeld
