@@ -850,7 +850,6 @@ Kyle Connor|connor
 Nikolaj Ehlers|ehlers
 Josh Morrissey|morrissey
 Thomas Steen|steen
-Bobby Hull Thrice Is Skipped
 Shane Doan|doan
 Oliver Ekman-Larsson|ekman-larsson|oel
 Clayton Keller|keller

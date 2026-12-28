@@ -1030,3 +1030,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 161 - deepen_27/28: qb 140->365, nbaplayer 143->587, nhlplayer 148->581, olympian 131->762.
 - NEXT: guitarist, childstar, coach, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, mlbplayer, nflplayer, soccer, tennis, womenathlete; then title lists.
+
+## Build 162 - deepen_29: coach 145->628, guitarist 138->540. cleanday now also strips 'is skipped'/'thrice'. After each build, scan data.js for fragments (node snippet in this session: / is skipped| twice\b| is not one|is a band|thrice/).
+- NEXT: childstar, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, mlbplayer, nflplayer, soccer, tennis, womenathlete; then title lists.
