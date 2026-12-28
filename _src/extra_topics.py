@@ -1240,7 +1240,7 @@ Cracklin' Oat Bran|cracklin oat bran
 Smart Start
 Basic 4
 Great Grains
-Oh's|honey graham ohs|ohs
+Oh's|honey graham ohs|ohs|quaker oh's
 Shredded Wheat
 Crispix
 Franken Berry|frankenberry
@@ -1249,12 +1249,12 @@ Waffle Crisp
 Oreo O's|oreo os
 Honey Smacks|smacks
 Fiber One
-Kashi
+Kashi|kashi golean|golean
 Alpha-Bits|alpha bits
 French Toast Crunch
 Krave
 Oatmeal Squares
-Puffins
+Puffins|barbara's puffins
 Magic Spoon
 Marshmallow Mateys
 Smorz
@@ -1308,6 +1308,96 @@ Bear Naked
 Catalina Crunch
 Mueslix
 Farina
+Frosted Krispies
+Golden Puffs
+Tootie Fruities|tootie fruities
+Fruity Dyno-Bites|dyno bites|dyno-bites
+Cocoa Dyno-Bites
+Alpen
+Multi Grain Cheerios|multigrain cheerios
+Apple Cinnamon Cheerios
+Chocolate Cheerios
+Fruity Cheerios
+Honey Nut Chex
+Chocolate Chex
+Cinnamon Chex
+Cinnamon Life
+Honey Kix
+S'mores Crunch|s'mores grahams|smores crunch
+Cinnamon Mini Buns|mini buns
+Teenage Mutant Ninja Turtles cereal|ninja turtles cereal
+Donkey Kong cereal
+Gremlins Cereal
+Strawberry Shortcake Cereal
+Nerds cereal
+Ice Cream Cones cereal
+OJ's
+Quake
+Freakies
+Crazy Cow
+Pink Panther Flakes
+Sir Grapefellow
+Baron von Redberry
+Punch Crunch
+Vanilly Crunch
+Christmas Crunch
+Fruity Marshmallow Krispies
+Razzle Dazzle Rice Krispies
+Strawberry Rice Krispies|strawberry krispies
+Bigg Mixx
+Nut & Honey Crunch|nut and honey
+Double Dip Crunch
+100% Bran
+Fruit & Fibre|fruit and fibre
+Ricicles
+Frosties
+Crunchy Nut|crunchy nut cornflakes
+Golden Nuggets
+Chocapic
+Lion cereal
+Cini Minis|cini-minis
+Curiously Cinnamon
+Weetos
+Ready Brek
+Oatibix
+Corn Bran
+Kashi Heart to Heart|heart to heart
+Ezekiel 4:9 cereal|ezekiel cereal
+Special K Red Berries|red berries
+Vector
+Chocolate Lucky Charms
+Chocolate Frosted Flakes
+Cinnamon Frosted Flakes
+Frosted Toast Crunch
+Chocolate Toast Crunch
+Peanut Butter Toast Crunch
+Apple Cinnamon Toast Crunch
+Churros Cereal
+Honey Maid S'mores|honey maid smores
+Wheat Honeys
+Rice Honeys
+Sugar Jets|jets
+Twinkles
+Wackies
+Puffa Puffa Rice
+Concentrate
+Pep|pep wheat flakes
+Grape-Nuts Flakes|grape nuts flakes
+Team Flakes|team
+Heartland
+Halfsies
+Country Morning
+Buc Wheats|buc-wheats
+Clusters
+Triples
+Fingos
+Circus Fun
+Dino Pebbles
+Ripple Crisp
+Wheat Hearts
+Wheatena
+Maypo
+Cocoa Wheats
 """, ['Name a breakfast cereal'], FOOD)
 simple('candy', """
 Snickers

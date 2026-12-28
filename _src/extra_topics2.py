@@ -101,6 +101,73 @@ Delicata squash|delicata
 Kabocha
 Sorrel
 Purslane
+Romaine|romaine lettuce
+Iceberg lettuce|iceberg
+Beet greens
+Red cabbage|purple cabbage
+Savoy cabbage
+Red onion
+Sweet Onion|vidalia onion|vidalia
+Pearl onion|pearl onions
+Garlic scapes
+Plantain|plantains
+Burdock|gobo
+Mizuna
+Tatsoi
+Mâche|mache|lamb's lettuce
+Butter lettuce|bibb lettuce|boston lettuce
+Red leaf lettuce|green leaf lettuce|leaf lettuce
+Cherry tomato|cherry tomatoes|grape tomatoes
+Roma tomato|plum tomato
+Beefsteak Tomato
+Russet potato|russet
+Red potato|red potatoes
+Yukon Gold|yukon gold potato
+Fingerling potato|fingerlings
+New potatoes
+Baby Carrots
+Banana pepper|banana peppers
+Pepperoncini
+Anaheim pepper|anaheim
+Cubanelle
+Shishito|shishito peppers
+Ghost pepper
+Pimento|pimiento
+Hubbard squash
+Winter Melon
+Chinese Broccoli|gai lan
+Choy sum
+Water Spinach|kangkong|morning glory
+Long beans|yardlong beans
+Japanese Eggplant
+Shiitake
+Portobello|portabella
+Cremini|crimini|baby bella
+Oyster mushroom|oyster mushrooms
+Enoki
+Chanterelle
+Morel|morels
+Porcini
+Button mushroom|white mushroom
+Samphire|sea beans
+Celtuce
+Rainbow Chard
+Lacinato kale|dinosaur kale|tuscan kale
+Pigeon Peas|gandules
+Field peas|cowpeas
+Crowder peas
+Pea Shoots
+Corn on the cob|sweet corn
+Malanga|yautia
+Ube|purple yam
+Oca
+Parsley Root
+Chicory
+Puntarelle
+Nettles|stinging nettles
+Amaranth Greens|callaloo
+Moringa|drumstick
+Methi|fenugreek leaves
 """, ['Name a vegetable'], FOOD)
 simple('pizzatop', """
 Pepperoni

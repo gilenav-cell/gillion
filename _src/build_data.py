@@ -1549,6 +1549,103 @@ Piave
 Asadero
 Hoop cheese
 Dubliner
+Longhorn
+Cantal
+Saint-Nectaire|saint nectaire
+Pont-l'évêque|pont l'eveque
+Livarot
+Brillat-Savarin|brillat savarin
+Bleu d'Auvergne|bleu d'auvergne
+Fourme d'Ambert
+Ossau-Iraty|ossau iraty
+Beaufort
+Appenzeller
+Tête de Moine|tete de moine
+Vacherin|vacherin mont d'or
+Sbrinz
+Leerdammer
+Maasdam
+Leyden|leiden
+Old Amsterdam
+Esrom
+Västerbotten|vasterbotten
+Stracciatella
+Montasio
+Ricotta salata
+Pecorino Toscano
+Pecorino Sardo
+Caciotta
+Tetilla
+Zamorano
+Roncal
+Murcia Al Vino|drunken goat
+Serra da Estrela
+São Jorge|sao jorge
+Kefalotyri
+Graviera
+Mizithra|myzithra
+Manouri
+Kashkaval
+Sirene
+Akkawi|ackawi
+Nabulsi
+Shanklish
+Chhena|chenna
+Derby|sage derby
+Cornish Yarg|yarg
+Shropshire Blue
+Stinking Bishop
+Dunlop
+Cashel Blue
+White Stilton
+Cotswold
+Smoked gouda
+Smoked cheddar
+Sharp cheddar
+White cheddar
+Mild Cheddar
+Baby Swiss
+Lacey Swiss|lacy swiss
+Marble cheese|marble cheddar|marble
+Pub cheese
+Port wine cheese|port wine
+Fromage Blanc
+Cup Cheese
+Liederkranz
+Teleme
+Dry Jack
+Point Reyes Blue|point reyes
+Rogue River Blue
+Cougar Gold
+Pinconning
+Bocconcini
+Fior di latte
+Buffalo mozzarella|mozzarella di bufala
+Smoked mozzarella
+Fresh mozzarella
+Quesillo
+Requesón|requeson
+Queso añejo|queso anejo|anejo
+Queso de bola
+Kesong puti
+Yak Cheese|chhurpi
+Bryndza
+Oscypek
+Liptauer
+Tvorog
+Suluguni
+Beyaz Peynir
+Kaşar|kasar
+Herve
+Maroilles
+Chimay
+Passendale
+Aged Gouda
+Goat gouda
+Saga Blue|saga
+Fontal
+Fontinella
+Alpine Cheese
 """, ['Name a type of cheese'], FOOD)
 simple('pasta', """
 Spaghetti
@@ -1606,7 +1703,7 @@ Agnolotti
 Garganelli
 Tagliolini|taglierini
 Cappelletti
-Mezzelune
+Mezzelune|mezzaluna
 Sacchetti
 Calamarata
 Fregola
@@ -1616,7 +1713,6 @@ Trenette
 Maltagliati
 Gigli
 Creste di gallo|creste
-Tubetti|ditali
 Lumache
 Chitarra|spaghetti alla chitarra
 Caramelle
@@ -1639,7 +1735,7 @@ Testaroli
 Corzetti|croxetti
 Farfalline
 Quadretti
-Tubettini
+Tubettini|tubetti|ditali
 Zitoni
 Candele
 Bavette
@@ -1653,6 +1749,51 @@ Anolini
 Fagottini
 Gnudi
 Gnocchetti
+Penne rigate
+Penne Lisce
+Ramen
+Udon
+Soba
+Rice noodles
+Glass noodles|cellophane noodles
+Tonnarelli
+Strangozzi
+Fileja
+Lagane
+Farfalloni
+Fusilli lunghi|long fusilli
+Maccheroni|maccheroncelli
+Sedani|sedanini
+Mezze maniche
+Lumaconi
+Pipe rigate|pipette
+Chifferi
+Gomiti
+Riccioli
+Trottole
+Vesuvio
+Foglie d'ulivo|foglie d'ulivo
+Tortelli
+Plin|agnolotti del plin
+Whole wheat pasta|whole wheat
+Chickpea Pasta
+Tri-color rotini|tricolor rotini
+Squid ink pasta|nero di seppia
+Egg Pasta|pasta all'uovo
+Grattini
+Risoni
+Semi di melone
+Puntalette
+Ditaloni
+Strascinati
+Capunti
+Cicatelli
+Ziti Rigati
+Perciatelli
+Kluski
+Somen
+Mei Fun|rice vermicelli
+Ho Fun|chow fun
 """, ['Name a type of pasta'], FOOD)
 simple('spice', """
 Pepper|black pepper
@@ -1731,7 +1872,7 @@ Ancho|ancho chili
 Aleppo pepper|aleppo
 Gochugaru
 Furikake
-Togarashi|shichimi
+Togarashi|shichimi|shichimi togarashi
 Sichuan peppercorn|szechuan peppercorn
 Pink peppercorn
 Ras el hanout
@@ -1745,7 +1886,7 @@ Makrut lime leaves|kaffir lime leaves|lime leaves
 Curry leaves
 Galangal
 Asafoetida|hing
-Nigella|black cumin|kalonji
+Nigella|black cumin|kalonji|nigella seeds
 Amchur|mango powder
 Filé powder|file powder|sassafras
 Licorice root|licorice
@@ -1759,6 +1900,59 @@ Chamomile
 Grains of paradise
 Long pepper
 Mahlab
+Poultry seasoning
+Garlic salt
+Smoked paprika|pimentón|pimenton
+Ajwain|carom seeds
+Thai basil
+Holy basil|tulsi
+Mexican oregano
+Guajillo
+Tonka Bean
+Peppermint
+Spearmint
+Harissa
+Tandoori Masala|tandoori
+Chaat masala
+Panch phoron|panch phoran
+Quatre épices|quatre epices
+Mixed spice
+Apple pie spice
+Mulling spices
+Pickling spice
+Blackening Seasoning|blackened seasoning
+Fajita seasoning
+Chile De Árbol|chile de arbol
+Black Cardamom
+Black Salt|kala namak
+Sea salt
+Kosher salt
+Himalayan pink salt|pink salt|himalayan salt
+Fleur de sel
+Smoked salt
+Truffle salt
+Dried Onion|minced onion
+Dill seed
+Fennel Pollen
+Angelica
+Rue
+Shiso|perilla
+Culantro|recao
+Vietnamese coriander|rau ram
+Pandan
+Safflower
+Cassia
+Cinnamon Stick|cinnamon sticks
+Vanilla bean
+Garlic pepper
+Peppercorn|peppercorns
+Bouquet garni
+Fines herbes
+Mrs. Dash|mrs dash|dash
+Tony Chachere's|tony chachere's
+Slap Ya Mama
+Rubbed Sage
+Winter savory
 """, ['Name an herb or spice'], FOOD)
 simple('dog', """
 Labrador|lab|labrador retriever

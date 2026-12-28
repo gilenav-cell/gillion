@@ -1115,3 +1115,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 189 - deepen_62: comedian 356->715; hanks 61->75, leobrad 79->99, ferrellcarrey 79->104, cruisedenzel 90->106 (filmographies now near complete). anchors.json has every Rare list's anchor (regenerate after each batch for lists already touched).
 - NEXT: open-ended lists in rare_sizes.txt (food, brands, things, places, characters); Closest lists; d_ Daily lists (days 3-28); Daily days 29-32 Rare.
+
+## Build 190 - deepen_63: simpsons 142->197, southpark 140->207, familyguy 60->93, sponge 64->113, friends 92->156, office 100->139, seinfeld 83->152.
+- FOUND + FIXED: deepen2 used to add 'Waylon Smithers' as a NEW rare answer when 'Smithers' already existed (alias stripped). deepen2 now merges such names into the existing line as aliases ('merged as aliases' in its output). aliasaudit.py lists every spec item whose alias belongs to another entry; mergedups.py <pairs.json> merges true duplicates. 87 duplicates from builds 159-189 merged (painters, show/movie long titles, etc.); 63 remaining audit hits are different subjects sharing a surname.
+- Run python3 aliasaudit.py after each batch and merge true duplicates.
+- NEXT: more character lists (modernfam, bigbang, hunger, bbad, got, hp, swchar, gamechar, mario, looney, muppet, peanuts, shrek, toystory, batvillain, stranger, parks, greys, xmaschar), then food/brands/things/places; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
