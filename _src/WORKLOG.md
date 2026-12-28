@@ -875,3 +875,14 @@ and "the number players see is the SECOND target". Run the full checks routine b
 - Findings before changes: Rare median 112 answers (40 lists under 60, 18 under 40: nearly all closed sets such as the Fellowship, poker hands, provinces). Closest median 46 answers; top score always 100; 115 of 400 questions had over half their list stuck at the 5-point floor.
 - SCORING CHANGE (build_data.py `closest`): past 0.8 of the scale the score now eases from 20 down to 5 at twice the scale (was: flat 5 from 0.95). Near answers score exactly as before. `_DAILY_FROZEN_C` lists keep the old curve, so the 26 and 27 Dec Daily sets are identical (20/20). After: 9 questions with over half the list at the floor.
 - STILL TO DO in the audit: (1) deepen open-ended Rare lists under 60 (resolution, sandler, nut, organ, norse, trackfield, sportspos, bbad, hunger, bigbang, modernfam, pitch, shakes is closed); (2) the 9 Closest questions still floor-heavy and the 6 "too easy" ones (legalage, bodycount, gamelen, famkids, receiving + 1): retune scale; (3) fact-check the from-memory Closest lists from rounds 36-50 with web lookups, softest first (list under build 120); (4) scan upcoming Daily sets with exscan.
+
+## Build 129 (27 Dec evening) - curated Daily sets
+Gil: the Daily sets are what most people play, make them the best and deepest.
+- Before: days beyond tomorrow were a seeded random draw from the bank (120 days computed, only today+tomorrow frozen).
+- Now: `node daily_curate.js FIRST DAYS` writes daily_curated.json; build_data.py uses a curated day as written (build fails if a curated
+  question is missing). Days 3-32 (29 Dec - 27 Jan) curated. Rules: Rare list 100+ answers; Closest from rounds 1-35 only, 40+ answers,
+  3+ answers at 90+, <=35% at floor, a number different from the regular round's, from-memory soft lists excluded; no example that scores;
+  no subject twice in the 30 days; five different categories a day per mode. Result: rare min/median 109/156, closest 40/80.
+- Day 2 (28 Dec) was already frozen and is left as is. NEVER re-run daily_curate.js for days already frozen or played: extend with a
+  later FIRST day only (and it must then also skip subjects in existing curated days - add that before extending).
+- read daily_curated.json with encoding utf-8. "Name a major sporting event..." is renamed at output, so it is excluded from curation.

@@ -2291,6 +2291,10 @@ except Exception: _now = datetime.datetime.utcnow() - datetime.timedelta(hours=5
 _today = max(0, ((_now - datetime.timedelta(hours=4)).date() - datetime.date(2026, 12, 26)).days)
 try: _frozen = json.load(open('daily_frozen.json'))
 except Exception: _frozen = {}
+# 27 Dec, Gil: the Daily sets are what most people play, so upcoming days are picked by rule from the strongest questions
+# (daily_curate.js -> daily_curated.json). A curated day is used as written, like a frozen one.
+try: _curated = json.load(open('daily_curated.json', encoding='utf-8'))
+except Exception: _curated = {}
 DAILY_DAYS, DAILY_N = 120, 5
 def _daily_pool(m, li, d):
     rows = LANES[m][li]
@@ -2306,6 +2310,9 @@ for _d in range(DAILY_DAYS):
     for _m in 'rc':
         if _fz and _d <= _today + 1 and len(_fz[_m]) == DAILY_N and all((_m, q) in QI for q in _fz[_m]):
             qs_ = _fz[_m]
+        elif str(_d) in _curated and len(_curated[str(_d)][_m]) == DAILY_N and all((_m, q) in QI for q in _curated[str(_d)][_m]):
+            qs_ = _curated[str(_d)][_m]
+        elif str(_d) in _curated: raise AssertionError(('curated day not usable', _d, _m, [q for q in _curated[str(_d)][_m] if (_m, q) not in QI]))
         elif _d in DAILY_FRESH:
             qs_ = [q if isinstance(q, str) else q[0] for q in DAILY_FRESH[_d][_m]]
         else:
