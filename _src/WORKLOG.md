@@ -1084,3 +1084,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 178 - deepen_53: broadway 104->~410, hboshow 106->~236.
 - NEXT: karaoke, onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 179 - deepen_54: karaoke 115->~700.
+- NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; people: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
