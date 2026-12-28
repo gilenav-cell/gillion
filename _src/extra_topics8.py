@@ -3830,7 +3830,7 @@ Beck's|becks
 Foster's|fosters
 Red Stripe
 Labatt Blue|labatt
-Molson
+Molson|molson canadian
 Rolling Rock
 Schlitz
 Old Milwaukee
@@ -3869,7 +3869,7 @@ Smithwick's|smithwicks
 Carlsberg
 Tuborg
 Grolsch
-Estrella
+Estrella|estrella damm
 San Miguel
 Presidente
 Medalla
@@ -3904,6 +3904,162 @@ The Veil|veil
 Triple Crossing
 Vasen
 Athletic|athletic brewing
+Miller Genuine Draft|mgd
+Corona Light
+Estrella Jalisco
+Carta Blanca
+St. Pauli Girl|st pauli girl
+Warsteiner
+Bitburger
+Paulaner
+Hofbräu|hofbrau
+Spaten|spaten
+Weihenstephaner
+Erdinger
+Franziskaner
+Hacker-Pschorr|hacker pschorr
+Löwenbräu|lowenbrau
+Krombacher
+Radeberger
+Budweiser Budvar|budvar|czechvar
+Staropramen
+Kozel
+Moretti|birra moretti
+Kronenbourg 1664|kronenbourg|1664
+Delirium Tremens|delirium
+Orval
+Westmalle
+Rochefort
+Westvleteren
+La Chouffe|chouffe
+Lindemans
+Jupiler
+Kingfisher
+Tiger
+Chang
+Hite
+Cass
+Bintang
+Victoria Bitter|vb
+XXXX|four x
+Tooheys|tooheys new
+Coopers
+Steinlager
+Castle Lager|castle
+Tusker
+Windhoek
+Star
+Efes
+Mythos
+Mahou
+Cruzcampo
+Alhambra
+Super Bock
+Sagres
+Quilmes
+Brahma
+Skol
+Antarctica
+Cusqueña|cusquena
+Aguila|águila
+Polar
+Imperial
+Toña|tona
+Gallo
+Banks
+Carib
+Kalik
+Moosehead
+Kokanee
+Alexander Keith's|keiths|alexander keiths
+Sleeman
+Boddingtons
+Murphy's|murphys
+Kilkenny
+Beamish
+Tennent's|tennents
+Fuller's London Pride|london pride|fuller's
+Old Speckled Hen
+Carling
+John Smith's|john smiths
+Voodoo Ranger
+Oberon
+Rainier
+Grain Belt
+Spotted Cow|new glarus
+Schell's|schells
+Olde English 800|olde english|oe
+Colt 45
+Steel Reserve|211
+Mickey's|mickeys
+King Cobra
+Hurricane
+Red Dog
+Killian's Irish Red|killians
+Michelob AmberBock|amberbock
+Longboard
+Firestone Walker|805
+Pliny the Elder|russian river
+Rogue|dead guy ale
+Widmer|widmer hefeweizen
+Pyramid
+Redhook
+Alaskan|alaskan amber
+Odell
+Oskar Blues|dale's pale ale|dales pale ale
+Left Hand|left hand milk stout
+Avery
+Great Divide
+Breckenridge
+Boulevard|boulevard wheat
+Schlafly
+Great Lakes|dortmunder gold|edmund fitzgerald
+60 Minute Ipa
+Heavy Seas
+Terrapin
+Cigar City|jai alai
+Funky Buddha
+Wicked Weed
+Highland|highland gaelic ale
+Shipyard
+The Alchemist|heady topper
+Tree House
+Ommegang
+Saranac
+Blue Point|toasted lager
+Montauk
+Yards
+Three Floyds|zombie dust
+Half Acre|daisy cutter
+Revolution|anti-hero
+Surly|furious
+Summit
+Toppling Goliath
+Kentucky Breakfast Stout|kbs
+Rhinegeist
+Christian Moerlein
+Hudepohl
+Little Kings
+Corona Premier
+Bud Light Lime
+Budweiser Select|bud select
+Bud Light Platinum|platinum
+Heineken 0.0|heineken zero
+Miller64|miller 64
+Select 55
+Utica Club
+Ballantine|ballantine ale
+Blatz
+Falstaff
+Rheingold
+Piels
+Schmidt|schmidt's
+Lucky Lager
+Primo
+Falls City
+Stag
+Stevens Point|point special
+Special Export
 O'Doul's|odouls
 Michelob
 """, ['Name a brand of beer'], FOOD)

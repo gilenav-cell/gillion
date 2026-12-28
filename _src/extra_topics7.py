@@ -90,7 +90,7 @@ Texas toast
 Flatbread
 Italian bread|italian
 Breadstick|breadsticks
-Hawaiian roll|kings hawaiian
+Hawaiian roll|kings hawaiian|hawaiian rolls|hawaiian bread|sweet rolls
 Hamburger bun|hot dog bun|buns
 Hoagie roll|sub roll|hoagie
 Kaiser roll|kaiser
@@ -137,7 +137,7 @@ Milk bread|shokupan|japanese milk bread
 Pandesal|pan de sal
 Spoonbread
 Sally Lunn
-Anadama
+Anadama|anadama bread
 Boston brown bread|brown bread
 Parker House roll|parker house rolls
 Beer bread
@@ -174,6 +174,118 @@ Lahoh
 Tiger bread|dutch crunch
 Melonpan|melon pan
 Hardtack
+Sprouted bread
+Cinnamon Swirl
+Melba Toast
+Zwieback
+Grissini
+Pane Toscano|tuscan bread
+Pugliese
+Filone
+Semolina bread|semolina
+Schiacciata
+Pandoro
+Kugelhopf|gugelhupf
+Kalach
+Pan De Muerto
+Rosca de reyes|king cake
+Telera
+Sopaipilla
+Johnnycake|johnny cake|hoecake
+Crescent roll|crescent rolls
+Bap
+Cob
+Bloomer
+Cottage loaf
+Granary bread|granary
+Malt loaf
+Tea Cake|teacake
+Hot cross bun|hot cross buns
+Chelsea bun
+Stottie|stottie cake
+Farl|soda farl|potato farl
+Boxty
+Wheaten bread
+Oatcake
+Rugbrød|rugbrod|danish rye
+Roggenbrot
+Bauernbrot
+Zopf
+Pain au levain
+Bâtard|batard
+Épi|epi
+Pain Aux Noix|walnut bread
+Tomato Basil Bread
+Onion roll|onion bread
+Simit
+Pide
+Bazlama
+Yufka
+Taftoon
+Khubz
+Manakish|manakeesh
+Markook|saj bread
+Msemen
+Khobz
+Aish Baladi
+Bhatura
+Appam
+Thepla
+Bhakri
+Sheermal
+Shaobing
+Youtiao
+Anpan
+Curry bread|kare pan
+Pineapple bun|bolo bao
+Roti canai|roti prata
+Ensaymada
+Pan sobao
+Mallorca
+Coco Bread
+Hard dough bread|hardo bread
+Bammy
+Bake|bakes
+Dhalpuri
+Portuguese sweet bread|pão doce|massa sovada
+Broa
+Bolo do caco
+Pan De Cristal
+Mollete
+Krentenbollen|currant bun
+Rusk
+Kifli|kifla
+Pogača|pogaca
+Lepinja
+Somun
+Proja
+Cozonac
+Obwarzanek
+Borodinsky|borodinsky bread
+Black bread|russian black bread
+Shoti|shotis puri
+Matnakash
+Lepyoshka|non|uzbek bread
+Baursak|boortsog
+Keto Bread
+Cloud bread
+Flaxseed Bread|flax bread
+Spelt bread|spelt
+Einkorn
+Barley bread
+Rice Bread
+Cassava bread|casabe
+Date Bread|date nut bread
+Cranberry bread|cranberry walnut|cranberry orange bread
+Apple Bread
+Carrot Bread
+Nut bread
+Poppy seed roll|makowiec
+Garlic knots|garlic knot
+Pepperoni roll
+Cheesy bread
+Bread bowl
+Sliced Bread
 """, ['Name a kind of bread'], FOOD)
 simple('beefcut', """
 Ribeye|rib eye

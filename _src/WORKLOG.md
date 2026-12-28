@@ -1123,3 +1123,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 191 - deepen_64: cereal 109->199, cheese 101->198, pasta 102->146, veg 97->164, spice 104->157.
 - NEXT: beer, sandwich, bread, condiment, breakfast, candy, fruit, insect, tree, then the rest of rare_sizes.txt (food/brands/things/places), remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 192 - mergedups had merged the OLD 'Tubetti' into the newer 'Tubettini' (answer stayed accepted as an alias; display name restored). shipit.sh now ABORTS the deploy if an older answer is missing, scratch rows exist or engine tests fail.

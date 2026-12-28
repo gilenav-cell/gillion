@@ -657,7 +657,7 @@ Chili oil
 Oyster sauce
 Tahini
 Cranberry sauce
-Applesauce
+Applesauce|apple sauce
 Nutella
 Balsamic|balsamic vinegar
 Big Mac sauce|special sauce|secret sauce
@@ -697,7 +697,7 @@ Giardiniera
 Sambal|sambal oelek
 Ponzu
 Eel sauce|unagi sauce
-Zhoug|schug|skhug
+Zhoug|schug|skhug|zhug
 Amba
 Chamoy
 Tajín|tajin
@@ -711,6 +711,117 @@ Liquid aminos|coconut aminos
 Nuoc cham
 XO sauce
 Truffle oil
+Dijon|dijon mustard
+Alfredo|alfredo sauce
+Chipotle mayo
+Spicy mayo|sriracha mayo
+Russian dressing
+French dressing
+Green goddess
+Catalina
+Raita
+Tamarind sauce|tamarind chutney
+Mint chutney|mint sauce
+Achar|indian pickle
+Ssamjang
+Chili garlic sauce
+Peanut sauce|satay sauce
+Tonkatsu sauce|katsu sauce
+Kewpie|kewpie mayo|japanese mayo
+Rice Vinegar
+Black vinegar
+Plum sauce
+Maggi|maggi seasoning
+Kecap manis|sweet soy sauce
+Branston Pickle|branston
+Piccalilli
+Salad cream
+English Mustard|colman's
+Whole grain mustard|stone ground mustard|grainy mustard
+Spicy brown mustard|brown mustard|deli mustard|gulden's
+Chinese hot mustard|hot mustard
+Creole mustard
+German Mustard|senf
+Pickled onions|pickled red onions
+Pickled jalapeños|pickled jalapenos|jalapenos
+Banana peppers
+Chow-chow|chow chow|chowchow
+Pepper relish|hot pepper relish
+Corn relish
+Bacon Jam
+Fig Jam
+Marmalade
+Lemon curd
+Ghee
+Salsa verde|green salsa
+Mole
+Enchilada sauce
+Taco sauce
+Crema|mexican crema
+Valentina
+Cholula
+Tapatío|tapatio
+Frank's RedHot|franks red hot|frank's
+Texas Pete
+Louisiana hot sauce|crystal|crystal hot sauce
+Pickapeppa|pickapeppa sauce
+Jerk sauce
+Scotch bonnet sauce|pepper sauce
+Mojo|mojo sauce
+Sofrito
+Ají|aji|aji verde
+Salsa golf|salsa rosada|mayoketchup|mayo ketchup
+Ghost Pepper Sauce
+Apple Cider Vinegar
+Red wine vinegar
+Sesame oil
+Agave|agave nectar
+Molasses
+Sorghum|sorghum syrup
+Golden syrup
+Chocolate syrup|chocolate sauce
+Caramel sauce|caramel
+Hot fudge
+Hollandaise
+Béarnaise|bearnaise
+Au Jus
+Peppercorn Sauce
+Marie Rose|marie rose sauce
+Tkemali
+Ajvar
+Skordalia
+Romesco
+Mojo picón|mojo picon
+Bagna Cauda
+Mostarda
+Tapenade|olive tapenade
+Baba ghanoush|baba ganoush
+Muhammara
+Sweet Baby Ray's|sweet baby rays
+Grey Poupon
+French's|frenchs
+Arby's sauce|arbys sauce
+Horsey sauce
+Szechuan Sauce
+Dill Relish
+Sport Peppers
+Parmesan|grated parmesan
+Red pepper flakes|crushed red pepper
+Furikake
+Nutritional yeast|nooch
+Tamari
+Liquid smoke
+Browning Sauce
+Clotted cream
+Crème fraîche|creme fraiche
+Cream Cheese
+Schmear
+Lingonberry jam|lingonberry sauce|lingonberries
+Curry Sauce
+Maple Butter
+Spicy Ketchup|sriracha ketchup
+Mayochup|mayochup
+Kranch
 """, ['Name a condiment or sauce'], FOOD)
 simple('friends', """
 Rachel|rachel green

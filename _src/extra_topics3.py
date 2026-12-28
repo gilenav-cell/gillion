@@ -307,7 +307,7 @@ Reuben
 Philly cheesesteak|cheesesteak
 Turkey|turkey sandwich
 Ham and cheese|ham
-Tuna|tuna salad|tuna melt
+Tuna|tuna salad|tuna melt|tuna sandwich|tuna salad sandwich|tuna fish
 Chicken|chicken sandwich|fried chicken sandwich
 Bacon, egg and cheese|breakfast sandwich|egg sandwich|bacon egg and cheese|egg mcmuffin|sausage egg and cheese
 Italian sub|italian|sub|hoagie
@@ -327,7 +327,7 @@ Chicken salad
 Roast beef
 Hot dog (if you count it)|hot dog
 Sliders|slider
-Buffalo chicken
+Buffalo chicken|buffalo chicken sandwich
 Brisket sandwich|brisket
 Corned beef
 Salami
@@ -341,7 +341,7 @@ Panini
 Lobster roll
 Pastrami|pastrami on rye
 Chicken bacon ranch
-Pimento cheese
+Pimento cheese|pimento cheese sandwich
 Tomato sandwich
 Peanut butter and banana|elvis sandwich|elvis
 Crab cake sandwich|soft shell crab sandwich
@@ -351,7 +351,7 @@ Muffuletta
 Fluffernutter
 Croque monsieur
 Bologna|baloney
-Caprese
+Caprese|caprese sandwich
 Falafel
 Torta
 Shawarma|doner kebab|chicken shawarma
@@ -374,11 +374,11 @@ Bagel sandwich|bagel with lox|lox and bagel
 Croissant sandwich|croissanwich
 Ice cream sandwich
 Open-faced sandwich|open faced
-Thanksgiving leftover sandwich|gobbler|pilgrim
+Thanksgiving leftover sandwich|gobbler|pilgrim|thanksgiving sandwich|the bobbie
 Meatloaf sandwich
 Chicken cheesesteak
 Roast pork sandwich|roast pork
-Porchetta
+Porchetta|porchetta sandwich
 Pork tenderloin sandwich|tenderloin
 McRib|rib sandwich
 Grilled ham and cheese
@@ -404,11 +404,102 @@ Spiedie
 Pit beef
 Half-smoke|half smoke
 Sailor sandwich|sailor
-Chicken cutlet
+Chicken cutlet|chicken cutlet sandwich
 Eggplant parm
 Veal parm
 Pork roll, egg and cheese|taylor ham egg and cheese|pork roll egg and cheese
 Scrapple sandwich
+Grilled chicken sandwich
+Pita|pita sandwich
+Peanut butter|peanut butter sandwich
+Croque madame
+Jambon-beurre|jambon beurre
+Mortadella sandwich|mortadella
+Pambazo
+Pan con lechón|pan con lechon
+Frita|frita cubana
+Bombay sandwich
+Kati roll|kathi roll
+Tamago sando|egg sando
+Fruit sando|fruit sandwich
+Yakisoba pan
+Roujiamo|rou jia mo
+Bao|gua bao
+Bifana
+Fish finger sandwich
+Ploughman's|ploughmans
+Coronation chicken
+Toastie|cheese toastie
+Loose meat sandwich|loose meat|maid-rite|tavern sandwich
+Gerber
+Fried egg sandwich
+Denver sandwich|western sandwich
+Mother-in-law
+Polish boy
+Shrimp Po' Boy|shrimp po boy
+Fried clam roll|clam roll
+Fried catfish sandwich|catfish sandwich
+Grouper sandwich
+Banana Sandwich|banana and mayo
+Pineapple sandwich
+Fried green tomato BLT|fried green tomato sandwich
+Hot chicken sandwich|nashville hot chicken sandwich
+BBQ sandwich|barbecue sandwich|chopped bbq
+Pulled chicken
+Turkey Avocado
+Turkey Melt
+Hot turkey sandwich|open-faced turkey
+Hot roast beef sandwich|beef manhattan
+Steak bomb
+Prime rib sandwich
+Tri-tip sandwich|tri tip sandwich
+Tongue Sandwich
+Chopped liver
+Veggie burger
+Portobello sandwich|portobello burger
+Hummus wrap|hummus sandwich
+Cheese sandwich|cheese and pickle
+Ham sandwich
+Ham salad
+Deviled ham
+Sardine sandwich
+Onion sandwich
+Sugar sandwich|butter and sugar
+Butter sandwich|bread and butter
+Cream Cheese and Jelly
+Cream cheese and olive|olive sandwich
+Vegemite sandwich|vegemite
+Marmite sandwich|marmite
+Crisp Sandwich
+Manwich
+Triple Decker
+Melt
+Hot ham and cheese
+Hot pastrami
+Turkey Reuben
+Zep
+Wedge
+Spuckie
+Fat Sandwich|fat darrell
+Luther burger
+Juicy Lucy|jucy lucy
+Slugburger
+Butter Burger|butterburger
+Limburger Sandwich
+Leberkäse Sandwich|leberkase
+Fischbrötchen|fischbrotchen
+Broodje Kroket|kroket sandwich
+Mitraillette
+Prawn Sandwich|prawn mayo
+Egg and cress|egg mayo
+Blta
+Chicken Club
+Turkey Burger
+Salmon Sandwich|salmon burger
+Shrimp roll
+Crab roll
+Oyster Loaf|peacemaker
+Roast Beef Po' Boy|roast beef po boy
 """, ['Name a kind of sandwich'], FOOD)
 simple('soup', """
 Chicken noodle|noodle|noodles
