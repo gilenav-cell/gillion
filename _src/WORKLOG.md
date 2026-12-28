@@ -1193,3 +1193,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 213 - deepen_85: coffee 129->~205, wingflavor 87->156, burgertop 101->~195.
 - NEXT: gum, potato, baking, thanksgiving, cookout, dinnerside, appetizer, italian, lunchbox, holidaytreat; then myth/fiction people; castle/museum/themepark/stadium; household things; brand leftovers; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 214 - deepen_86: greek 103->213, norse 56->~91, mythical 131->409.
+- PLAN (context is finite): a few more people/fiction batches (kingqueen, royal, founders, bibleperson, outlaw, horror, dc, marvel, marvelvillain, villain, superpower), italian/appetizer, then deepen the d_ Daily lists (days 3-28), write Daily days 29-32 Rare, then ONE final report listing honestly which lists were not deepened (soft 'things you see' lists, closed sets, remaining character lists, Closest lists).
