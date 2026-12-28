@@ -973,3 +973,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 141 - Daily Rare day 11 (6 Jan)
 - d_anames 200, d_actors 350, d_70ssongs 308, d_newdramas 271, d_kitchen 205. Used now also: A names, actors (men), 1970s songs, TV dramas 2000+, kitchen.
 - Letter-name lists: aliases must also start with the letter (removed tony/drew). 105 questions left (days 12-32).
+
+## Build 142 - Daily Rare day 12 (7 Jan)
+- d_60ssongs 349, d_familyfilms 261, d_eurocities 259, d_jobs 346, d_coaches 350. Used now also: 1960s songs, live-action family films, European cities, jobs, coaches.
+- 100 questions left (days 13-32).

@@ -9707,3 +9707,1755 @@ Hose|garden hose
 Tire
 Bicycle|bike
 """)
+
+# ---- Day 12 ----
+_rare_turn('Name a hit song from the 1960s (the song title)', 'Music', 'd_60ssongs', """
+Hey Jude
+Respect
+(I Can't Get No) Satisfaction|satisfaction|i cant get no satisfaction
+Yesterday
+My Girl
+Twist and Shout
+Good Vibrations
+Sweet Caroline
+Brown Eyed Girl
+I Want to Hold Your Hand
+Stand by Me
+Light My Fire
+Purple Haze
+Come Together
+Here Comes the Sun
+Suspicious Minds
+I Want You Back
+She Loves You
+Help!|help
+A Hard Day's Night|a hard days night|hard days night
+Can't Buy Me Love|cant buy me love
+All You Need Is Love
+Eleanor Rigby
+Yellow Submarine
+Penny Lane
+Strawberry Fields Forever|strawberry fields
+Lucy in the Sky with Diamonds|lucy in the sky
+With a Little Help from My Friends
+Something
+Blackbird
+Ob-La-Di, Ob-La-Da|ob la di ob la da|obladi oblada
+While My Guitar Gently Weeps
+Paint It Black|paint it, black
+Jumpin' Jack Flash|jumpin jack flash|jumping jack flash
+Sympathy for the Devil
+Gimme Shelter
+Honky Tonk Women
+Ruby Tuesday
+Like a Rolling Stone
+Blowin' in the Wind|blowin in the wind|blowing in the wind
+The Times They Are a-Changin'|the times they are a changin|times they are a changin
+Mr. Tambourine Man|mr tambourine man
+The Sound of Silence|sound of silence|sounds of silence
+Mrs. Robinson|mrs robinson
+California Dreamin'|california dreamin|california dreaming
+Monday, Monday|monday monday
+Surfin' U.S.A.|surfin usa
+I Get Around
+California Girls
+Wouldn't It Be Nice|wouldnt it be nice
+God Only Knows
+Fun, Fun, Fun|fun fun fun
+Unchained Melody
+You've Lost That Lovin' Feelin'|youve lost that lovin feelin|youve lost that loving feeling
+Be My Baby
+Then He Kissed Me
+Da Doo Ron Ron
+My Guy
+Stop! In the Name of Love|stop in the name of love
+Baby Love
+Where Did Our Love Go
+You Can't Hurry Love|you cant hurry love
+I Heard It Through the Grapevine|heard it through the grapevine
+Ain't No Mountain High Enough|aint no mountain high enough
+Ain't Too Proud to Beg|aint too proud to beg
+Dancing in the Street
+Heat Wave
+Please Mr. Postman|please mr postman
+The Tracks of My Tears|tracks of my tears
+Shop Around
+Reach Out I'll Be There|reach out ill be there|reach out
+I Can't Help Myself (Sugar Pie Honey Bunch)|i cant help myself|sugar pie honey bunch
+(Sittin' On) The Dock of the Bay|dock of the bay|sittin on the dock of the bay
+Try a Little Tenderness
+Soul Man
+Hold On, I'm Comin'|hold on im comin
+In the Midnight Hour
+Mustang Sally
+When a Man Loves a Woman
+A Change Is Gonna Come|change is gonna come
+Chain of Fools
+Think
+(You Make Me Feel Like) A Natural Woman|natural woman|a natural woman
+I Say a Little Prayer
+Georgia on My Mind
+Hit the Road Jack
+I Got You (I Feel Good)|i feel good|i got you
+Papa's Got a Brand New Bag|papas got a brand new bag
+It's a Man's Man's Man's World|its a mans mans mans world|its a mans world
+What a Wonderful World
+The Twist|twist
+Let's Twist Again|lets twist again
+Louie Louie
+Wild Thing
+Wooly Bully
+Hang On Sloopy
+Gloria
+The House of the Rising Sun|house of the rising sun
+We Gotta Get Out of This Place
+You Really Got Me
+All Day and All of the Night
+My Generation
+I Can't Explain|i cant explain
+Pinball Wizard
+Born to Be Wild
+Magic Carpet Ride
+White Rabbit
+Somebody to Love
+For What It's Worth|for what its worth
+Turn! Turn! Turn!|turn turn turn
+Eight Miles High
+Happy Together
+Daydream Believer
+I'm a Believer|im a believer
+Last Train to Clarksville
+Sugar, Sugar|sugar sugar
+Build Me Up Buttercup
+Can't Take My Eyes Off You|cant take my eyes off you|cant take my eyes off of you
+Sherry
+Big Girls Don't Cry|big girls dont cry
+Walk Like a Man
+Oh, Pretty Woman|pretty woman|oh pretty woman
+Crying
+Only the Lonely
+Can't Help Falling in Love|cant help falling in love
+Return to Sender
+Are You Lonesome Tonight?|are you lonesome tonight
+It's Now or Never|its now or never
+Viva Las Vegas
+In the Ghetto
+Ring of Fire
+A Boy Named Sue|boy named sue
+Crazy
+Stand by Your Man
+King of the Road
+These Boots Are Made for Walkin'|these boots are made for walkin|these boots are made for walking
+Strangers in the Night
+My Way
+That's Life|thats life
+Moon River
+The Girl from Ipanema|girl from ipanema
+Downtown
+To Sir with Love
+Son of a Preacher Man
+You Don't Own Me|you dont own me
+It's My Party|its my party
+Leader of the Pack
+Chapel of Love
+My Boyfriend's Back|my boyfriends back
+Will You Love Me Tomorrow|will you still love me tomorrow
+The Loco-Motion|locomotion|the locomotion
+Runaround Sue
+The Wanderer|wanderer
+Runaway
+Hey! Baby|hey baby
+Do You Love Me
+Twistin' the Night Away|twistin the night away
+Wonderful World
+Cupid
+Under the Boardwalk
+Up on the Roof
+Save the Last Dance for Me
+This Magic Moment
+Spanish Harlem
+Duke of Earl
+Blue Moon
+The Lion Sleeps Tonight|lion sleeps tonight|wimoweh
+Monster Mash
+Puff, the Magic Dragon|puff the magic dragon
+If I Had a Hammer
+Leaving on a Jet Plane
+Both Sides, Now|both sides now
+Proud Mary
+Bad Moon Rising
+Fortunate Son
+Down on the Corner
+Green River
+Whole Lotta Love
+Dazed and Confused
+All Along the Watchtower
+Hey Joe
+Foxy Lady|foxey lady
+Sunshine of Your Love
+White Room
+Crossroads
+A Whiter Shade of Pale|whiter shade of pale
+Nights in White Satin
+Time of the Season
+She's Not There|shes not there
+Space Oddity
+Everyday People
+Dance to the Music
+Aquarius/Let the Sunshine In|aquarius|let the sunshine in
+Crimson and Clover
+Mony Mony
+Hanky Panky
+Crystal Blue Persuasion
+In-A-Gadda-Da-Vida|in a gadda da vida
+Incense and Peppermints
+Piece of My Heart
+Break On Through (To the Other Side)|break on through
+Hello, I Love You|hello i love you
+People Are Strange
+Touch Me
+Good Lovin'|good lovin
+Groovin'|groovin
+Summer in the City
+Do You Believe in Magic
+Daydream
+Wipe Out|wipeout
+Surfin' Safari|surfin safari
+Surf City
+Little Deuce Coupe
+Help Me, Rhonda|help me rhonda
+Barbara Ann
+Sloop John B
+Dead Man's Curve|dead mans curve
+Little Old Lady from Pasadena
+Bus Stop
+Ferry Cross the Mersey
+Glad All Over
+Do Wah Diddy Diddy
+Mrs. Brown, You've Got a Lovely Daughter|mrs brown youve got a lovely daughter
+I'm Henry VIII, I Am|im henry the eighth i am
+A World Without Love
+Needles and Pins
+Time Is on My Side
+The Last Time|last time
+Get Off of My Cloud|get off my cloud
+19th Nervous Breakdown
+Under My Thumb
+Sunny Afternoon
+Waterloo Sunset
+Substitute
+I Can See for Miles
+Magic Bus
+Itchycoo Park
+A Day in the Life|day in the life
+Hello, Goodbye|hello goodbye
+Lady Madonna
+Revolution
+Get Back
+Don't Let Me Down|dont let me down
+Day Tripper
+We Can Work It Out
+Ticket to Ride
+Eight Days a Week
+I Feel Fine
+Love Me Do
+Please Please Me
+From Me to You
+All My Loving
+And I Love Her
+Nowhere Man
+In My Life
+Michelle
+Norwegian Wood
+Paperback Writer
+Hello Dolly!|hello dolly
+Everybody Loves Somebody
+Harper Valley P.T.A.|harper valley pta
+Ode to Billie Joe
+Wichita Lineman
+Gentle on My Mind
+By the Time I Get to Phoenix
+Galveston
+Big Bad John
+I Fall to Pieces
+She's Got You|shes got you
+Walk On By
+Do You Know the Way to San Jose
+Alfie
+What the World Needs Now Is Love|what the world needs now
+This Guy's in Love with You|this guys in love with you
+The Look of Love|look of love
+Raindrops Keep Fallin' on My Head|raindrops keep fallin on my head|raindrops keep falling on my head
+Sugar Shack
+Sukiyaki
+Telstar
+Green Onions
+Classical Gas
+Grazing in the Grass
+Tighten Up
+Cloud Nine
+I Wish It Would Rain
+Get Ready
+The Way You Do the Things You Do|way you do the things you do
+Uptight (Everything's Alright)|uptight
+For Once in My Life
+My Cherie Amour
+I Was Made to Love Her
+Fingertips
+Baby I Need Your Loving
+It's the Same Old Song|its the same old song
+Standing in the Shadows of Love
+Bernadette
+Nowhere to Run
+Jimmy Mack
+You Keep Me Hangin' On|you keep me hangin on
+Love Child
+Someday We'll Be Together|someday well be together
+Reflections
+I Second That Emotion
+Ooo Baby Baby
+Going to a Go-Go|going to a go go
+What Becomes of the Brokenhearted
+Shotgun
+How Sweet It Is (To Be Loved by You)|how sweet it is
+Pride and Joy
+Can I Get a Witness
+Ain't That Peculiar|aint that peculiar
+It Takes Two
+You're All I Need to Get By|youre all i need to get by
+People Get Ready
+It's All Right|its all right
+Gypsy Woman
+Land of 1000 Dances|land of a thousand dances
+Knock on Wood
+Sweet Soul Music
+Expressway to Your Heart
+La-La (Means I Love You)|la la means i love you
+Cowboys to Girls
+Only the Strong Survive
+Oh Happy Day
+Na Na Hey Hey Kiss Him Goodbye|na na hey hey
+In the Year 2525
+Dizzy
+Hooked on a Feeling
+Sweet Cherry Wine
+Hair
+Good Morning Starshine
+Get Together
+Wedding Bell Blues
+Stoned Soul Picnic
+Up, Up and Away|up up and away
+Windy
+Cherish
+Never My Love
+Along Comes Mary
+Georgy Girl
+Winchester Cathedral
+96 Tears
+Kicks
+Dirty Water
+Psychotic Reaction
+Pushin' Too Hard|pushin too hard
+Gimme Some Lovin'|gimme some lovin
+I'm a Man|im a man
+Keep On Running
+""", """
+Billie Jean
+Stayin' Alive|stayin alive
+Bohemian Rhapsody
+Hotel California
+Imagine
+Let It Be
+Stairway to Heaven
+American Pie
+Johnny B. Goode|johnny b goode
+Hound Dog
+Jailhouse Rock
+Great Balls of Fire
+Rock Around the Clock
+Blue Suede Shoes
+La Bamba
+Tutti Frutti
+Shout
+Don't Stop Believin'|dont stop believin|dont stop believing
+Sweet Home Alabama
+Dancing Queen
+Thriller
+Livin' on a Prayer|livin on a prayer
+Bridge over Troubled Water
+ABC
+Layla
+Piano Man
+Dream On
+Superstition
+Free Bird
+Y.M.C.A.|ymca
+Heartbreak Hotel
+Peggy Sue
+That'll Be the Day|thatll be the day
+Lola
+War
+Spirit in the Sky
+""")
+
+_rare_turn("Name a live-action family movie (a kids' or all-ages film that is not a cartoon)", POP, 'd_familyfilms', """
+Home Alone
+E.T. the Extra-Terrestrial|et|e.t.
+Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
+Mary Poppins
+The Wizard of Oz|wizard of oz
+The Sandlot|sandlot
+Elf
+Jumanji
+Mrs. Doubtfire|mrs doubtfire
+The Goonies|goonies
+Honey, I Shrunk the Kids|honey i shrunk the kids
+The Mighty Ducks|mighty ducks
+Hook
+Matilda
+Babe
+Free Willy
+Beethoven
+Air Bud
+The Parent Trap|parent trap
+Spy Kids
+The Santa Clause|santa clause
+Night at the Museum
+Paddington
+Willy Wonka & the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+Charlie and the Chocolate Factory
+Chitty Chitty Bang Bang
+The Sound of Music|sound of music
+The Princess Bride|princess bride
+The NeverEnding Story|neverending story|never ending story
+Labyrinth
+The Karate Kid|karate kid
+Big
+Hocus Pocus
+Casper
+Zathura
+The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
+Bridge to Terabithia
+Holes
+Freaky Friday
+The Princess Diaries|princess diaries
+Enchanted
+Mary Poppins Returns
+Nanny McPhee
+Stuart Little
+Cheaper by the Dozen
+Daddy Day Care
+Dr. Dolittle|doctor dolittle|dr dolittle
+Flubber
+Jingle All the Way
+Home Alone 2: Lost in New York|home alone 2
+How the Grinch Stole Christmas|the grinch|grinch
+A Christmas Story|christmas story
+Miracle on 34th Street
+The Muppet Movie|muppet movie|the muppets
+Muppet Treasure Island
+The Muppet Christmas Carol|muppet christmas carol
+Pete's Dragon|petes dragon
+Bedknobs and Broomsticks
+Swiss Family Robinson
+Old Yeller
+The Love Bug|love bug|herbie|herbie fully loaded
+Homeward Bound: The Incredible Journey|homeward bound
+101 Dalmatians|one hundred and one dalmatians
+The Jungle Book|jungle book
+Cinderella
+Beauty and the Beast
+Aladdin
+Maleficent
+Alice in Wonderland
+Cruella
+Mulan
+Dumbo
+The Little Mermaid|little mermaid
+Peter Pan
+Where the Wild Things Are
+The Cat in the Hat|cat in the hat
+Cool Runnings
+Rookie of the Year
+Little Giants
+Angels in the Outfield
+The Big Green|big green
+Space Jam
+Like Mike
+Richie Rich
+Blank Check
+Dennis the Menace
+The Little Rascals|little rascals
+Problem Child
+Baby's Day Out|babys day out
+Harriet the Spy
+Now and Then
+My Girl
+Camp Nowhere
+Heavyweights
+3 Ninjas|three ninjas
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Mighty Morphin Power Rangers: The Movie|power rangers|power rangers movie
+The Flintstones|flintstones
+Scooby-Doo|scooby doo
+Garfield: The Movie|garfield
+Alvin and the Chipmunks
+Sonic the Hedgehog|sonic
+Detective Pikachu|pokemon detective pikachu
+The Smurfs|smurfs
+Hop
+Peter Rabbit
+Clifford the Big Red Dog|clifford
+Cats & Dogs|cats and dogs
+Marley & Me|marley and me
+Hotel for Dogs
+Because of Winn-Dixie|because of winn dixie
+Shiloh
+My Dog Skip
+Black Beauty
+National Velvet
+Flicka
+Dolphin Tale
+Fly Away Home
+The Secret Garden|secret garden
+A Little Princess|little princess
+Annie
+Oliver!|oliver
+Newsies
+High School Musical
+Camp Rock
+Descendants
+Halloweentown
+Zenon: Girl of the 21st Century|zenon
+Smart House
+Brink!|brink
+The Lizzie McGuire Movie|lizzie mcguire movie
+Hannah Montana: The Movie|hannah montana movie|hannah montana the movie
+Diary of a Wimpy Kid
+Percy Jackson & the Olympians: The Lightning Thief|percy jackson|the lightning thief
+Lemony Snicket's A Series of Unfortunate Events|a series of unfortunate events|series of unfortunate events
+The Spiderwick Chronicles|spiderwick chronicles
+Inkheart
+Eragon
+The Golden Compass|golden compass
+Race to Witch Mountain
+Escape to Witch Mountain|witch mountain
+Sky High
+Agent Cody Banks
+Big Fat Liar
+Max Keeble's Big Move|max keebles big move
+Snow Day
+Good Burger
+Harry and the Hendersons
+Short Circuit
+Flight of the Navigator
+Explorers
+Willow
+The Dark Crystal|dark crystal
+Return to Oz
+The Indian in the Cupboard|indian in the cupboard
+The Borrowers|borrowers
+Jack
+Jumanji: Welcome to the Jungle|jumanji welcome to the jungle
+Wonka
+A Minecraft Movie|minecraft movie|minecraft
+Lilo & Stitch|lilo and stitch
+How to Train Your Dragon
+Christopher Robin
+Tomorrowland
+A Wrinkle in Time|wrinkle in time
+Jungle Cruise
+Pirates of the Caribbean|pirates of the caribbean the curse of the black pearl
+National Treasure
+The Haunted Mansion|haunted mansion
+George of the Jungle
+Inspector Gadget
+The Shaggy Dog|shaggy dog
+The Absent-Minded Professor|absent minded professor
+That Darn Cat!|that darn cat
+Pollyanna
+Paddington 2
+Babe: Pig in the City|babe pig in the city
+Charlotte's Web|charlottes web
+Stuart Little 2
+Kindergarten Cop
+Cop and a Half
+Mr. Nanny|mr nanny
+The Pacifier|pacifier
+The Game Plan|game plan
+Tooth Fairy
+Are We There Yet?|are we there yet
+RV
+Yours, Mine & Ours|yours mine and ours
+The Spy Next Door|spy next door
+Journey to the Center of the Earth
+Journey 2: The Mysterious Island|journey 2
+Nim's Island|nims island
+Bedtime Stories
+Mr. Popper's Penguins|mr poppers penguins
+Night at the Museum: Battle of the Smithsonian|night at the museum 2
+The Nutcracker and the Four Realms|nutcracker and the four realms
+Oz the Great and Powerful
+The BFG|bfg
+Goosebumps
+The House with a Clock in Its Walls|house with a clock in its walls
+Dora and the Lost City of Gold|dora movie
+Aquamarine
+Ella Enchanted
+A Cinderella Story|cinderella story
+Ever After
+Nancy Drew
+Kit Kittredge: An American Girl|kit kittredge
+Ramona and Beezus
+Akeelah and the Bee
+D2: The Mighty Ducks|d2|mighty ducks 2
+Little Big League
+The Bad News Bears|bad news bears
+Ladybugs
+Kicking & Screaming|kicking and screaming
+The Rookie|rookie
+Miracle
+Remember the Titans
+Rudy
+Iron Will
+White Fang
+Call of the Wild|the call of the wild
+Eight Below
+Snow Dogs
+Togo
+Benji
+Lassie|lassie come home
+Honey, I Blew Up the Kid|honey i blew up the kid
+The Rocketeer|rocketeer
+Tuck Everlasting
+The Santa Clause 2|santa clause 2
+Fred Claus
+Noelle
+Home Alone 3
+Jack Frost
+The Christmas Chronicles|christmas chronicles
+Prancer
+Ernest Saves Christmas
+Ernest Goes to Camp
+Pee-wee's Big Adventure|pee wees big adventure
+Batteries Not Included|*batteries not included
+Mac and Me
+Short Circuit 2
+D.A.R.Y.L.|daryl
+Cloak & Dagger|cloak and dagger
+The Last Starfighter|last starfighter
+Young Sherlock Holmes
+Adventures in Babysitting
+Troop Beverly Hills
+Baby Geniuses
+My Favorite Martian
+Mousehunt|mouse hunt
+Paulie
+Andre
+Monkey Trouble
+Dunston Checks In
+Operation Dumbo Drop
+Jungle 2 Jungle
+First Kid
+Man of the House
+Tom and Huck
+Wild America
+""", """
+Toy Story
+Frozen
+Finding Nemo
+Shrek
+Moana
+Cars
+Up
+Coco
+Encanto
+Inside Out
+Zootopia
+Tangled
+Despicable Me
+Minions
+Kung Fu Panda
+Ice Age
+Madagascar
+Monsters, Inc.|monsters inc
+The Incredibles|incredibles
+Ratatouille
+WALL-E|wall-e|walle
+Bambi
+Spirited Away
+The Lego Movie|lego movie
+Sing
+Trolls
+The Godfather|godfather
+Pulp Fiction
+Deadpool
+The Hangover|hangover
+Saw
+It
+The Exorcist|exorcist
+Scarface
+Titanic
+The Dark Knight|dark knight
+""")
+
+_rare_turn('Name a famous city in Europe', GEO, 'd_eurocities', """
+London
+Paris
+Rome
+Barcelona
+Madrid
+Berlin
+Amsterdam
+Venice
+Athens
+Vienna
+Prague
+Dublin
+Lisbon
+Florence
+Milan
+Munich
+Edinburgh
+Brussels
+Budapest
+Copenhagen
+Stockholm
+Oslo
+Helsinki
+Zurich
+Geneva
+Moscow
+St. Petersburg|saint petersburg|st petersburg
+Istanbul
+Warsaw
+Krakow|kraków|cracow
+Kyiv|kiev
+Naples
+Nice
+Monaco|monte carlo
+Marseille|marseilles
+Lyon
+Bordeaux
+Cannes
+Seville|sevilla
+Valencia
+Granada
+Porto|oporto
+Frankfurt
+Hamburg
+Cologne|köln|koln
+Manchester
+Liverpool
+Glasgow
+Belfast
+Cardiff
+Oxford
+Cambridge
+Birmingham
+Reykjavik
+Salzburg
+Bruges|brugge
+Rotterdam
+The Hague|hague
+Antwerp
+Luxembourg|luxembourg city
+Bern|berne
+Lucerne
+Turin|torino
+Bologna
+Pisa
+Verona
+Genoa
+Palermo
+Thessaloniki
+Dubrovnik
+Split
+Zagreb
+Belgrade
+Sarajevo
+Sofia
+Bucharest
+Tallinn
+Riga
+Vilnius
+Minsk
+Bratislava
+Ljubljana
+Gothenburg
+Bergen
+Malmo|malmö
+Aarhus
+Cork
+Galway
+Bath
+York
+Leeds
+Newcastle|newcastle upon tyne
+Bristol
+Nottingham
+Sheffield
+Brighton
+Canterbury
+Stratford-upon-Avon|stratford upon avon|stratford
+Inverness
+Aberdeen
+Toulouse
+Strasbourg
+Nantes
+Lille
+Versailles
+Bilbao
+Malaga|málaga
+Pamplona
+San Sebastian|san sebastián
+Toledo
+Cordoba|córdoba
+Stuttgart
+Dusseldorf|düsseldorf
+Dresden
+Leipzig
+Nuremberg|nürnberg
+Heidelberg
+Bonn
+Hanover|hannover
+Dortmund
+Innsbruck
+Graz
+Basel
+Lausanne
+Interlaken
+Zermatt
+Gdansk|gdańsk
+Wroclaw|wrocław
+Odesa|odessa
+Lviv
+Kharkiv
+Tirana
+Skopje
+Podgorica
+Chisinau
+Valletta
+Nicosia
+Andorra la Vella
+Vaduz
+San Marino
+Vatican City|the vatican|vatican
+Siena
+Amalfi
+Sorrento
+Trieste
+Bari
+Cagliari
+Catania
+Sintra
+Faro
+Braga
+Coimbra
+Ghent
+Liege|liège
+Utrecht
+Eindhoven
+Delft
+Haarlem
+Maastricht
+Turku
+Tampere
+Uppsala
+Tromso|tromsø
+Stavanger
+Trondheim
+Rovaniemi
+Volgograd|stalingrad
+Kazan
+Sochi
+Limerick
+Killarney
+Derry|londonderry
+Dundee
+St Andrews|st. andrews
+Swansea
+Southampton
+Portsmouth
+Plymouth
+Dover
+Windsor
+Leicester
+Coventry
+Blackpool
+Chester
+Durham
+Norwich
+Reims
+Rouen
+Calais
+Dijon
+Avignon
+Montpellier
+Saint-Tropez|st tropez|saint tropez
+Grenoble
+Chamonix
+Lourdes
+Le Mans
+Dunkirk|dunkerque
+Salamanca
+Zaragoza
+Segovia
+Santiago de Compostela
+Palma|palma de mallorca
+Marbella
+Cadiz|cádiz
+Gibraltar
+Bremen
+Potsdam
+Aachen
+Mainz
+Wolfsburg
+Linz
+Hallstatt
+Lugano
+Davos
+St. Moritz|st moritz
+Montreux
+Poznan|poznań
+Lodz|łódź
+Lublin
+Brno
+Pilsen|plzen
+Karlovy Vary
+Debrecen
+Cluj-Napoca|cluj
+Timisoara
+Varna
+Plovdiv
+Kotor
+Mostar
+Novi Sad
+Pristina
+Ohrid
+Heraklion
+Corinth
+Sparta
+Olympia
+Delphi
+Patras
+Rhodes
+Limassol
+Ravenna
+Padua|padova
+Parma
+Modena
+Bergamo
+Como
+Assisi
+Perugia
+Lucca
+Messina
+Syracuse|siracusa
+Taormina
+Lecce
+Matera
+Bolzano
+Rimini
+Ancona
+Livorno
+""", """
+New York|new york city|nyc
+Tokyo
+Sydney
+Dubai
+Cairo
+Beijing
+Toronto
+Los Angeles|la
+Rio de Janeiro|rio
+Mexico City
+Mumbai
+Bangkok
+Singapore
+Hong Kong
+Chicago
+Miami
+Buenos Aires
+Cape Town
+Jerusalem
+Tel Aviv
+Seoul
+Shanghai
+Delhi|new delhi
+Marrakech
+Casablanca
+Vancouver
+Montreal
+Melbourne
+Las Vegas
+Havana
+Washington|washington dc
+Boston
+San Francisco
+""")
+
+_rare_turn('Name a job or profession (anything people do for a living)', MIX, 'd_jobs', """
+Doctor|physician
+Teacher
+Nurse
+Lawyer|attorney
+Police officer|cop|policeman|police
+Firefighter|fireman
+Engineer
+Accountant|cpa
+Chef|cook
+Waiter|waitress|server
+Pilot
+Dentist
+Plumber
+Electrician
+Mechanic
+Farmer
+Construction worker|construction|builder
+Truck driver|trucker
+Cashier
+Salesperson|salesman|sales|sales rep
+Real estate agent|realtor
+Banker
+Pharmacist
+Veterinarian|vet
+Scientist
+Programmer|software engineer|software developer|coder|developer
+Architect
+Artist
+Musician
+Actor|actress
+Writer|author
+Journalist|reporter
+Photographer
+Hairdresser|hair stylist|barber|hairstylist
+Carpenter
+Janitor|custodian
+Secretary|receptionist|administrative assistant
+Manager
+CEO|chief executive
+Flight attendant
+Bartender
+Physical therapist|pt
+Paramedic|emt
+Surgeon
+Psychologist|therapist|psychiatrist|counselor
+Social worker
+Librarian
+Professor
+Principal
+Coach
+Athlete|pro athlete
+Soldier|military|marine|army
+Judge
+Politician
+Mail carrier|mailman|postal worker|postman
+Delivery driver|ups driver
+Bus driver
+Taxi driver|uber driver|cab driver
+Garbage collector|garbage man|sanitation worker|trash collector
+Landscaper|gardener
+Painter|house painter
+Roofer
+Welder
+Mason|bricklayer
+HVAC technician|hvac tech|hvac
+Machinist
+Factory worker
+Miner|coal miner
+Fisherman
+Lumberjack|logger
+Rancher|cowboy
+Butcher
+Baker
+Barista
+Dishwasher
+Housekeeper|maid
+Nanny|babysitter
+Daycare worker|childcare worker
+Personal trainer|trainer
+Dietitian|nutritionist
+Optometrist|eye doctor
+Chiropractor
+Radiologist
+Anesthesiologist
+Pediatrician
+Dermatologist
+Midwife
+Dental hygienist
+Lab technician|lab tech
+X-ray technician|x-ray tech|radiology tech
+Pharmacy technician
+Home health aide|caregiver|cna
+Paralegal
+Court reporter
+Detective
+FBI agent
+Security guard
+Lifeguard
+Park ranger
+Zookeeper
+Marine biologist
+Astronaut
+Astronomer
+Chemist
+Biologist
+Geologist
+Meteorologist|weatherman
+Economist
+Statistician
+Actuary
+Data analyst|analyst
+Financial advisor|financial planner
+Stockbroker|trader
+Insurance agent
+Loan officer
+Bank teller|teller
+Auditor
+Tax preparer
+Human resources manager|hr|human resources
+Recruiter
+Marketing manager|marketing
+Graphic designer
+Web designer|web developer
+Interior designer
+Fashion designer
+Model
+Editor
+Publisher
+Translator|interpreter
+Tour guide
+Travel agent
+Hotel clerk|concierge|front desk clerk
+Bellhop
+Valet
+Event planner|wedding planner
+Florist
+Jeweler
+Tailor|seamstress
+Cobbler|shoemaker
+Locksmith
+Exterminator|pest control
+Pool cleaner
+Window washer
+Mover
+Warehouse worker
+Forklift operator
+Longshoreman|dock worker
+Train conductor|conductor
+Ship captain|captain
+Sailor
+Air traffic controller
+Dispatcher|911 operator
+Telemarketer
+Customer service representative|customer service|call center
+IT support|it|help desk|tech support
+Network administrator|system administrator|sysadmin
+Cybersecurity analyst|cybersecurity
+Game designer|game developer
+Animator
+Film director|director
+Producer
+Cameraman|camera operator
+Sound engineer|audio engineer
+DJ|disc jockey
+Radio host
+News anchor|anchor
+Comedian
+Dancer
+Singer
+Magician
+Clown
+Stunt double|stuntman|stunt performer
+Referee|umpire
+Sports agent|agent
+Scout
+Caddie
+Jockey
+Race car driver
+Mortician|funeral director|undertaker
+Priest|pastor|minister|preacher
+Rabbi
+Nun
+Missionary
+Diplomat|ambassador
+Mayor
+Governor
+Senator
+President
+Lobbyist
+Spy
+Auctioneer
+Appraiser
+Home inspector
+Surveyor
+Urban planner|city planner
+Civil engineer
+Crane operator
+Drywaller|drywall installer
+Tile setter
+Glazier
+Cabinet maker
+Blacksmith
+Farrier
+Beekeeper
+Winemaker|vintner
+Brewer
+Sommelier
+Food critic|critic
+Massage therapist|masseuse
+Esthetician
+Nail technician|nail tech|manicurist
+Makeup artist
+Tattoo artist
+Dog groomer|groomer
+Dog walker|pet sitter
+Horse trainer
+Influencer
+YouTuber|streamer
+Blogger
+Podcaster
+Substitute teacher|sub
+Tutor
+School counselor|guidance counselor
+Speech therapist|speech pathologist
+Occupational therapist|ot
+Respiratory therapist
+Phlebotomist
+Sonographer|ultrasound tech
+Landlord|property manager
+Contractor|general contractor
+Handyman
+Entrepreneur|business owner|small business owner
+Consultant
+Project manager
+Product manager
+Executive assistant
+Office manager
+Bookkeeper
+Buyer|purchasing agent
+Merchandiser
+Store manager
+Stocker|stock clerk
+Bagger
+Greeter
+Host|hostess
+Busboy|busser
+Line cook
+Sous chef
+Pastry chef
+Caterer
+Fry cook
+Pizza delivery driver|pizza delivery
+Paperboy|paper route
+Crossing guard
+Lunch lady|cafeteria worker
+Teacher's aide|teachers aide|paraprofessional
+Superintendent
+Dean
+Researcher
+Museum curator|curator
+Archivist
+Historian
+Archaeologist
+Anthropologist
+Sociologist
+Philosopher
+Mathematician
+Physicist
+Mechanical engineer
+Electrical engineer
+Chemical engineer
+Aerospace engineer
+Nuclear engineer
+Petroleum engineer
+Oil rig worker|roughneck
+Lineman|line worker
+Cable installer|cable guy
+Meter reader
+Toll collector|toll booth operator
+Parking attendant
+Tow truck driver
+Car salesman|car dealer
+Detailer
+Car wash attendant
+Gas station attendant
+Travel nurse
+Nurse practitioner
+Physician assistant|pa
+Orthodontist
+Oral surgeon
+Podiatrist
+Cardiologist
+Neurologist
+Oncologist
+Obstetrician|ob-gyn|obgyn|gynecologist
+Urologist
+Pathologist
+Coroner|medical examiner
+Forensic scientist|csi
+Bailiff
+Probation officer|parole officer
+Corrections officer|prison guard|correctional officer
+Sheriff|deputy
+State trooper
+Border patrol agent|border patrol
+Customs officer
+TSA agent|tsa
+Secret Service agent|secret service
+CIA agent|cia officer
+Bounty hunter
+Private investigator|private eye|pi
+Bodyguard
+Bouncer
+Usher
+Ticket taker
+Projectionist
+Stagehand
+Roadie
+Choreographer
+Composer
+Songwriter
+Screenwriter
+Playwright
+Poet
+Novelist
+Illustrator
+Cartoonist
+Sculptor
+Potter
+Glassblower
+Woodworker
+Upholsterer
+Chimney sweep
+Piano tuner
+Watchmaker
+Gunsmith
+Taxidermist
+Trapper
+Hunting guide|fishing guide
+Ski instructor
+Scuba instructor|dive instructor
+Yoga instructor|yoga teacher
+Dance teacher|dance instructor
+Music teacher
+Driving instructor
+Flight instructor
+""", """
+Student
+Retired|retiree
+Unemployed
+Volunteer
+Hobby
+Baby
+Toddler
+Prisoner|inmate
+Patient
+Customer
+Passenger
+Tourist
+Fan|spectator
+Voter
+Tenant
+Neighbor
+Friend
+Superhero
+Wizard
+Batman
+Vampire
+Zombie
+Ghost
+Alien
+Mermaid
+Dragon
+Robot
+Sleeping
+Vacation
+Nothing
+""")
+
+_rare_turn('Name a famous sports coach or manager (any sport, any era)', SP, 'd_coaches', """
+Bill Belichick|belichick
+Phil Jackson
+Nick Saban|saban
+Andy Reid
+Vince Lombardi|lombardi
+Gregg Popovich|popovich|pop
+Steve Kerr|kerr
+Mike Krzyzewski|coach k|krzyzewski
+John Wooden|wooden
+Pat Summitt|summitt
+Pat Riley|riley
+Mike Tomlin|tomlin
+Sean McVay|mcvay
+Pete Carroll
+Jim Harbaugh|harbaugh
+Deion Sanders|coach prime|deion
+Kirby Smart
+Dabo Swinney|dabo
+Urban Meyer
+Bear Bryant|paul bryant|paul bear bryant
+Joe Paterno|paterno|joepa
+Don Shula|shula
+Tom Landry|landry
+Bill Walsh
+Chuck Noll|noll
+Joe Gibbs|gibbs
+Bill Parcells|parcells
+Jimmy Johnson
+Mike Ditka|ditka
+John Madden|madden
+Red Auerbach|auerbach
+John Harbaugh
+Kyle Shanahan
+Bill Cowher|cowher
+Tony Dungy|dungy
+Sean Payton
+Mike McCarthy
+Dan Campbell
+Nick Sirianni|sirianni
+Doug Pederson|pederson
+Tom Coughlin|coughlin
+Marv Levy|levy
+Bud Grant
+George Halas|halas|papa bear
+Paul Brown
+Hank Stram|stram
+Mike Shanahan
+Mike Holmgren|holmgren
+Jon Gruden|gruden
+Rex Ryan
+Bruce Arians|arians
+Mike Vrabel|vrabel
+Lincoln Riley
+Ryan Day
+Lou Holtz|holtz
+Knute Rockne|rockne
+Woody Hayes
+Bo Schembechler|schembechler
+Tom Osborne|osborne
+Barry Switzer|switzer
+Steve Spurrier|spurrier
+Les Miles
+Jim Tressel|tressel
+Brian Kelly
+Mack Brown
+Bob Stoops|stoops
+Bobby Bowden|bowden
+Frank Beamer|beamer
+Bill Snyder
+Kirk Ferentz|ferentz
+Jim Boeheim|boeheim
+Roy Williams
+Dean Smith
+Bob Knight|bobby knight
+John Calipari|calipari|coach cal
+Rick Pitino|pitino
+Tom Izzo|izzo
+Bill Self
+Jay Wright
+Jim Calhoun|calhoun
+Geno Auriemma|auriemma|geno
+Dawn Staley|staley
+Kim Mulkey|mulkey
+Tara VanDerveer|vanderveer
+Dan Hurley|hurley
+Mark Few
+Jim Valvano|valvano|jimmy v
+Adolph Rupp|rupp
+Larry Brown
+Doc Rivers
+Erik Spoelstra|spoelstra|spo
+Chuck Daly|daly
+Jerry Sloan|sloan
+Don Nelson
+Lenny Wilkens|wilkens
+Mike D'Antoni|mike dantoni|dantoni
+Rick Carlisle|carlisle
+Tyronn Lue|ty lue|lue
+Mark Jackson
+Joe Mazzulla|mazzulla
+Tom Thibodeau|thibodeau|thibs
+Monty Williams
+Billy Donovan
+Brad Stevens
+Joe Torre|torre
+Tony La Russa|la russa|larussa
+Bobby Cox
+Sparky Anderson
+Casey Stengel|stengel
+Tommy Lasorda|lasorda
+Dusty Baker
+Terry Francona|francona|tito
+Joe Maddon|maddon
+Bruce Bochy|bochy
+Dave Roberts
+Aaron Boone|boone
+Billy Martin
+Earl Weaver|weaver
+Connie Mack
+Lou Piniella|piniella
+Jim Leyland|leyland
+Davey Johnson
+Buck Showalter|showalter
+A.J. Hinch|aj hinch|hinch
+Alex Cora|cora
+Craig Counsell|counsell
+Scotty Bowman|bowman
+Herb Brooks
+Joel Quenneville|quenneville
+Mike Babcock|babcock
+Barry Trotz|trotz
+Jon Cooper
+Pep Guardiola|guardiola|pep
+Sir Alex Ferguson|alex ferguson|ferguson
+Jose Mourinho|mourinho|josé mourinho
+Jurgen Klopp|klopp|jürgen klopp
+Carlo Ancelotti|ancelotti
+Zinedine Zidane|zidane
+Arsene Wenger|wenger|arsène wenger
+Mikel Arteta|arteta
+Diego Simeone|simeone
+Johan Cruyff|cruyff
+Jill Ellis
+Bruce Arena|arena
+Jurgen Klinsmann|klinsmann
+Gregg Berhalter|berhalter
+Mauricio Pochettino|pochettino
+Emma Hayes|hayes
+Bela Karolyi|karolyi|béla károlyi
+Cus D'Amato|cus damato
+Freddie Roach
+Angelo Dundee|dundee
+Herman Boone
+Eddie Robinson
+Mike Leach|leach
+Chip Kelly
+Jim Mora
+Dennis Green
+Herm Edwards
+Marty Schottenheimer|schottenheimer
+Dan Reeves|reeves
+Dick Vermeil|vermeil
+Brian Billick|billick
+Jeff Fisher
+John Fox
+Lovie Smith
+Gary Kubiak|kubiak
+Wade Phillips
+Bum Phillips
+Buddy Ryan
+Jim Caldwell
+Marvin Lewis
+Jason Garrett
+Matt LaFleur|lafleur
+Kevin O'Connell|kevin oconnell
+Sean McDermott|mcdermott
+Zac Taylor
+Kevin Stefanski|stefanski
+DeMeco Ryans|demeco ryans
+Dan Quinn
+Raheem Morris
+Todd Bowles
+Ben Johnson
+Brian Daboll|daboll
+Robert Saleh|saleh
+Matt Rhule|rhule
+Josh McDaniels|mcdaniels
+Hue Jackson
+Steve Sarkisian|sarkisian|sark
+Lane Kiffin|kiffin
+James Franklin
+Marcus Freeman
+Dan Lanning|lanning
+Kalen DeBoer|deboer
+Curt Cignetti|cignetti
+Mike Gundy|gundy
+Jimbo Fisher
+Ed Orgeron|coach o|orgeron
+Gus Malzahn|malzahn
+Tommy Tuberville|tuberville
+Pat Dye
+Vince Dooley|dooley
+Mark Richt|richt
+Phillip Fulmer|fulmer
+Johnny Majors
+Darrell Royal
+Bud Wilkinson
+Ara Parseghian|parseghian
+Frank Leahy
+Rich Rodriguez
+Lloyd Carr
+Tony Bennett
+Bruce Pearl|pearl
+Rick Barnes
+Kelvin Sampson
+Scott Drew
+Nate Oats
+Tommy Lloyd
+Matt Painter|painter
+Bo Ryan
+Lute Olson|olson
+Jerry Tarkanian|tarkanian|tark
+John Thompson
+Lou Carnesecca|carnesecca
+Jim Larranaga|larranaga|larrañaga
+Gary Williams
+Lefty Driesell|driesell
+Bob Huggins|huggins
+Nolan Richardson
+Eddie Sutton
+Denny Crum|crum
+Rollie Massimino|massimino
+Pete Carril|carril
+C. Vivian Stringer|c vivian stringer|vivian stringer
+Muffet McGraw|mcgraw
+Kay Yow
+Becky Hammon|hammon
+Cheryl Reeve|reeve
+Mike Budenholzer|budenholzer|coach bud
+Nick Nurse
+Frank Vogel|vogel
+Michael Malone
+Ime Udoka|udoka
+Mark Daigneault|daigneault
+JJ Redick|redick
+Jason Kidd
+Quin Snyder
+Jeff Van Gundy|van gundy
+Stan Van Gundy
+Mike Brown
+Byron Scott
+Flip Saunders|saunders
+George Karl|karl
+Rudy Tomjanovich|tomjanovich|rudy t
+Bill Fitch
+K.C. Jones|kc jones
+Red Holzman|holzman
+Hubie Brown
+Jack Ramsay|dr jack ramsay
+Bill Russell
+Ned Yost|yost
+Mike Scioscia|scioscia
+Bob Melvin|melvin
+Brian Snitker|snitker
+Rob Thomson
+Kevin Cash
+Don Mattingly
+Ozzie Guillen|guillen
+Charlie Manuel
+Whitey Herzog|herzog
+Tom Kelly
+Dick Williams
+Walter Alston|alston
+Leo Durocher|durocher
+John McGraw
+Miller Huggins
+Joe McCarthy
+Gil Hodges
+Yogi Berra
+Davey Martinez|dave martinez
+Mike Sullivan
+Paul Maurice|maurice
+Peter Laviolette|laviolette
+Bruce Cassidy
+Jared Bednar|bednar
+Rod Brind'Amour|rod brindamour
+John Tortorella|tortorella|torts
+Darryl Sutter|sutter
+Ken Hitchcock|hitchcock
+Al Arbour|arbour
+Toe Blake
+Pat Burns
+Jacques Lemaire|lemaire
+Mike Keenan|keenan
+Lindy Ruff|ruff
+Claude Julien
+Alain Vigneault|vigneault
+Gerard Gallant|gallant
+Rick Tocchet|tocchet
+Vicente del Bosque|del bosque
+Luis Enrique
+Xavi
+Thomas Tuchel|tuchel
+Antonio Conte|conte
+Massimiliano Allegri|allegri
+Marcelo Bielsa|bielsa
+Rafa Benitez|rafael benitez|benitez
+Louis van Gaal|van gaal
+Fabio Capello|capello
+Sven-Goran Eriksson|sven goran eriksson|eriksson
+Gareth Southgate|southgate
+Didier Deschamps|deschamps
+Joachim Low|joachim löw|low
+Lionel Scaloni|scaloni
+Luiz Felipe Scolari|scolari
+Roberto Mancini|mancini
+Unai Emery|emery
+Erik ten Hag|ten hag
+Ole Gunnar Solskjaer|solskjaer
+David Moyes|moyes
+Sam Allardyce|big sam|allardyce
+Harry Redknapp|redknapp
+Brian Clough|clough
+Bill Shankly|shankly
+Bob Paisley|paisley
+Matt Busby|busby
+Kenny Dalglish
+Rinus Michels|michels
+Arrigo Sacchi|sacchi
+Giovanni Trapattoni|trapattoni
+Anson Dorrance|dorrance
+Tony DiCicco|dicicco
+Vlatko Andonovski|andonovski
+Bob Bradley
+Bora Milutinovic|bora
+Dan Gable|gable
+Cael Sanderson|sanderson
+John Smith
+Bob Bowman
+Marta Karolyi|márta károlyi
+Nick Bollettieri|bollettieri
+Patrick Mouratoglou|mouratoglou
+Butch Harmon|harmon
+Hank Haney|haney
+Emanuel Steward|manny steward|steward
+Teddy Atlas|atlas
+Javier Mendez
+Greg Jackson
+John Kavanagh
+Firas Zahabi
+""", """
+Tom Brady|brady
+Michael Jordan|jordan
+LeBron James|lebron
+Kobe Bryant|kobe
+Patrick Mahomes|mahomes
+Peyton Manning
+Babe Ruth
+Lionel Messi|messi
+Cristiano Ronaldo|ronaldo
+Serena Williams|serena
+Tiger Woods|tiger
+Shaquille O'Neal|shaq
+Ted Lasso
+Coach Taylor|eric taylor
+Mr. Miyagi|mr miyagi
+Roger Goodell|goodell
+Adam Silver
+Jerry Jones
+Mark Cuban|cuban
+George Steinbrenner|steinbrenner
+Stephen A. Smith|stephen a smith
+Bob Costas|costas
+Al Michaels
+Tony Romo|romo
+Joe Buck
+Muhammad Ali|ali
+Wayne Gretzky|gretzky
+Derek Jeter|jeter
+Mickey Goldmill|mickey
+Gordon Bombay|coach bombay
+Norman Dale
+""")
