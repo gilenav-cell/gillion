@@ -1098,3 +1098,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT: onehit, hsmovie, spacemovie, truestory, franchise, gameshow, podcast; comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
 
 ## Build 183 - restored Davy Crockett (explorer) and Chad Johnson (announcer), which droplines had removed although they were already live. RULE: never remove an answer that is already live; droplines.py now refuses (run it BEFORE shipping, it compares with the site clone).
+
+## Build 184 - deepen_58: gameshow 115->442, podcast 109->556. droplines guard fixed (it had not been applied in 183; Is It Cake? was caught by oldlines BEFORE shipping and put back).
+- ALWAYS run node oldlines.js before shipit; must say missing 0.
+- NEXT: onehit, hsmovie, spacemovie, truestory, franchise; comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.

@@ -1312,6 +1312,201 @@ Drillbit Taylor
 I Love You, Beth Cooper|i love you beth cooper
 The Girl Next Door|girl next door
 Y2K
+Grease 2
+High School Musical 2
+High School Musical 3: Senior Year|high school musical 3
+Blackboard Jungle
+To Sir, with Love|to sir with love
+Freakier Friday
+Another Cinderella Story
+A Walk to Remember|walk to remember
+Bye Bye Birdie
+Prom Night
+Hello Mary Lou: Prom Night II|prom night 2
+Jennifer's Body|jennifers body
+Ginger Snaps
+Tragedy Girls
+Detention
+Freaky
+Totally Killer
+Fear Street Part One: 1994|fear street 1994|fear street
+Fear Street: Prom Queen|fear street prom queen
+Christine
+Class of 1984
+Class of 1999
+Class of Nuke 'Em High|class of nuke em high
+Massacre at Central High
+Slaughter High
+Return to Horror High
+Student Bodies
+Teen Wolf Too
+Teen Witch
+My Bodyguard
+Valley Girl
+The Last American Virgin|last american virgin
+Private School
+Risky Business
+All the Right Moves
+Vision Quest
+Hiding Out
+Plain Clothes
+The Chocolate War|chocolate war
+The Principal|principal
+Teachers
+The Substitute|substitute
+187|one eight seven
+Light It Up
+He Got Game
+Hoop Dreams
+O
+Finding Forrester
+The Hate U Give|hate u give
+Bring It On: All or Nothing|bring it on all or nothing
+Sugar & Spice|sugar and spice
+Pretty Persuasion
+Assassination of a High School President
+Rocket Science
+Elephant
+The Basketball Diaries|basketball diaries
+Wild Things
+The Rage: Carrie 2|carrie 2
+Idle Hands
+Final Destination
+Cherry Falls
+Teaching Mrs. Tingle|teaching mrs tingle
+Outside Providence
+Blockers
+Senior Year
+Tall Girl 2
+Alex Strangelove
+Crush
+Work It
+Let It Snow
+The Perfect Date|perfect date
+Candy Jar
+#Realityhigh|realityhigh|reality high
+Dude
+The Outcasts|outcasts
+F the Prom
+Spontaneous
+The Fallout|fallout
+Plan B
+Incoming
+Lisa Frankenstein
+The Holdovers|holdovers
+The Emperor's Club|emperors club
+School Ties
+Scent of a Woman
+A Separate Peace|separate peace
+Goodbye, Mr. Chips|goodbye mr chips
+Music of the Heart
+The Ron Clark Story|ron clark story
+Detachment
+Chalk
+Fist Fight
+Hamlet 2
+Cheaters
+Bad Education
+October Sky
+McFarland, USA|mcfarland usa|mcfarland
+Radio
+The Blind Side|blind side
+When the Game Stands Tall
+Woodlawn
+Facing the Giants
+Undefeated
+Wildcats
+Johnny Be Good
+Never Back Down
+Only the Strong
+Win Win
+The First Time
+The Miracle Season|miracle season
+A Cinderella Story: Once Upon a Song|once upon a song
+Geek Charming
+Radio Rebel
+Zombies 2|z-o-m-b-i-e-s 2
+Zombies 3
+Princess Protection Program
+Read It and Weep
+Minutemen
+How to Build a Better Boy
+Bad Hair Day
+Invisible Sister
+Spider-Man|spiderman
+The Amazing Spider-Man|amazing spider-man
+Kick-Ass|kick ass
+Chronicle
+Power Rangers
+I Am Number Four
+New Moon|the twilight saga: new moon
+Eclipse|the twilight saga: eclipse
+Vampire Academy
+Vampires Suck
+Beautiful Creatures
+The Craft: Legacy|the craft legacy
+Buffy the Vampire Slayer
+All Cheerleaders Die
+The Loved Ones|loved ones
+Unfriended
+Ma
+Assassination Nation
+The Bling Ring|bling ring
+Angus, Thongs and Perfect Snogging|angus thongs and perfect snogging
+Wild Child
+St. Trinian's|st trinians
+The History Boys|history boys
+Submarine
+If....|if
+Gregory's Girl|gregorys girl
+Sing Street
+Looking for Alibrandi
+Battle Royale
+Crows Zero
+A Silent Voice|silent voice
+Your Name|your name.
+The Girl Who Leapt Through Time|girl who leapt through time
+20th Century Girl
+Sunny
+Over the Edge
+My Science Project
+Zapped!|zapped
+Secret Admirer
+Mischief
+Reckless
+Tuff Turf
+Girls Just Want to Have Fun
+High School U.s.a.|high school usa
+Permanent Record
+River's Edge|rivers edge
+Class
+My Boyfriend's Back|my boyfriends back
+High School High
+Trojan War
+Pleasantville
+The Virgin Suicides|virgin suicides
+Crazy/Beautiful|crazy beautiful
+Confessions of a Teenage Drama Queen
+Bratz|bratz: the movie
+Before I Fall
+Struck by Lightning
+G.B.F.|gbf
+Geography Club
+Date and Switch
+Premature
+Barely Lethal
+Expelled
+Mean Girls 2
+Mean Girls (2024)|mean girls 2024|mean girls musical
+Heathers: The Musical|heathers the musical
+Grease Live!|grease live
+Prom Dates
+Honor Society
+Metal Lords
+A Goofy Movie|goofy movie
+Daria in 'is It College Yet?'|is it college yet
+Daria in 'Is It Fall Yet?'|is it fall yet
+Kim Possible: So the Drama|so the drama
 """, ['Name a movie set in high school'], POP)
 simple('newspaper', """
 The New York Times|new york times|ny times|nyt|the times

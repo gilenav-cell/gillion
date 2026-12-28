@@ -1377,6 +1377,261 @@ Lifeforce
 Dark Star
 Outland
 Dune: Part Two|dune part two|dune 2
+The Phantom Menace|phantom menace
+Attack of the Clones
+Revenge of the Sith
+The Force Awakens|force awakens
+The Last Jedi|last jedi
+The Rise of Skywalker|rise of skywalker
+Alien 3
+Alien Resurrection|alien: resurrection
+Alien: Covenant|alien covenant
+Alien: Romulus|alien romulus
+Predator 2
+Predators
+Prey
+Predator: Badlands|predator badlands
+Alien vs. Predator|avp|alien vs predator
+Aliens vs. Predator: Requiem|avp requiem
+2010: The Year We Make Contact|2010
+Independence Day: Resurgence|independence day resurgence
+Men in Black II|men in black 2
+Men in Black 3
+Men in Black: International|men in black international
+Guardians of the Galaxy Vol. 2|guardians of the galaxy 2
+Guardians of the Galaxy Vol. 3|guardians of the galaxy 3
+Avatar: The Way of Water|avatar 2|the way of water
+Avatar: Fire and Ash|avatar 3|fire and ash
+Star Trek Into Darkness|into darkness
+Star Trek Beyond
+Star Trek: The Motion Picture|star trek the motion picture
+Star Trek II: The Wrath of Khan|wrath of khan|the wrath of khan
+Star Trek III: The Search for Spock|search for spock
+Star Trek IV: The Voyage Home|the voyage home|voyage home
+Star Trek V: The Final Frontier|the final frontier
+Star Trek VI: The Undiscovered Country|undiscovered country
+Star Trek Generations|generations
+Star Trek: First Contact|first contact
+Star Trek: Insurrection|insurrection
+Star Trek: Nemesis|nemesis
+Planet 51
+Megamind
+Escape from Planet Earth
+Space Chimps
+Space Jam: A New Legacy|space jam 2
+Jimmy Neutron: Boy Genius|jimmy neutron
+Over the Moon
+Mars Needs Moms
+Cocoon: The Return|cocoon the return
+Buck Rogers in the 25th Century|buck rogers
+Battle Beyond the Stars
+The Black Hole|black hole
+The Invasion
+The Thing from Another World|thing from another world
+It Came from Outer Space
+This Island Earth
+Earth vs. the Flying Saucers|earth vs the flying saucers
+Invaders from Mars
+The Blob|blob
+Plan 9 from Outer Space|plan 9
+Destination Moon
+When Worlds Collide
+A Trip to the Moon|le voyage dans la lune
+First Men in the Moon
+Robinson Crusoe on Mars
+Marooned
+Countdown
+Capricorn One
+Apollo 11
+For All Mankind
+In the Shadow of the Moon
+The Dish
+Mission to Mars
+Red Planet
+Ghosts of Mars|john carpenter's ghosts of mars
+Doom
+Supernova
+Lost in Space
+Wing Commander
+Battlefield Earth
+High Life
+Aniara
+Proxima
+Lucy in the Sky
+Voyagers
+I.S.S.|iss
+Spaceman
+Slingshot
+Geostorm
+The Wandering Earth|wandering earth
+The Wandering Earth 2|wandering earth 2
+Salyut 7
+The Space Between Us|space between us
+Approaching the Unknown
+The Last Days on Mars|last days on mars
+Battle: Los Angeles|battle los angeles
+Skyline
+Attack the Block
+The World's End|worlds end
+A Quiet Place Part II|a quiet place 2
+A Quiet Place: Day One|a quiet place day one
+10 Cloverfield Lane
+The Cloverfield Paradox|cloverfield paradox
+Annihilation
+Under the Skin
+Color Out of Space
+The Vast of Night|vast of night
+No One Will Save You
+Dark Skies
+The Fourth Kind|fourth kind
+Fire in the Sky
+Communion
+Knowing
+The Forgotten
+The Faculty|faculty
+Species II|species 2
+Critters
+Critters 2
+Killer Klowns from Outer Space|killer klowns
+Night of the Creeps
+Slither
+The Hidden|hidden
+I Come in Peace|dark angel
+Alien Nation
+The Brother from Another Planet|brother from another planet
+The Man Who Fell to Earth|man who fell to earth
+My Stepmother Is an Alien
+Howard the Duck
+Spaced Invaders
+Suburban Commando
+Mom and Dad Save the World
+Morons from Outer Space
+Bad Taste
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+Dude, Where's My Car?|dude wheres my car
+What Planet Are You From?|what planet are you from
+The Adventures of Pluto Nash|pluto nash
+Rocket Man|rocketman 1997
+Space Station 76
+Iron Sky
+Zenon: Girl of the 21st Century|zenon
+Stepsister from Planet Weird
+Can of Worms
+The Cat from Outer Space|cat from outer space
+Escape to Witch Mountain
+Return from Witch Mountain
+Race to Witch Mountain
+Aliens in the Attic
+Earth to Echo
+Stitch! the Movie|stitch the movie
+Leroy & Stitch|leroy and stitch
+Superman
+Man of Steel
+Superman II|superman 2
+Thor
+Thor: The Dark World|thor the dark world
+Thor: Love and Thunder|thor love and thunder
+The Marvels|marvels
+The Avengers|avengers
+Avengers: Infinity War|infinity war
+Avengers: Endgame|endgame
+Eternals
+Venom
+Venom: The Last Dance|venom the last dance
+Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
+The Fantastic Four: First Steps|fantastic four first steps
+Transformers
+Transformers: Revenge of the Fallen|revenge of the fallen
+Transformers: Dark of the Moon|dark of the moon
+Transformers: Age of Extinction|age of extinction
+Transformers: The Last Knight
+Bumblebee
+Transformers One
+The Transformers: The Movie|transformers the movie
+Power Rangers
+The Super Mario Galaxy Movie|super mario galaxy movie
+Rebel Moon|rebel moon part one|rebel moon: part one – a child of fire
+Rebel Moon – Part Two: The Scargiver|rebel moon part two
+The Tomorrow War|tomorrow war
+Beyond Skyline
+Occupation
+Extinction
+The 5th Wave|5th wave|fifth wave
+The Host
+I Am Number Four
+The Darkest Hour|darkest hour
+Monsters
+Monsters: Dark Continent
+Captive State
+Rim of the World
+Kin
+Midnight Special
+K-pax|k pax
+The Astronaut's Wife|astronauts wife
+The Astronaut Farmer|astronaut farmer
+Stargate
+Stargate: Continuum
+Stargate: The Ark of Truth
+Krull
+Ice Pirates|the ice pirates
+Spacehunter: Adventures in the Forbidden Zone|spacehunter
+Starcrash
+Message from Space
+Saturn 3
+Galaxina
+Galaxy of Terror
+Forbidden World
+Queen of Outer Space
+Abbott and Costello Go to Mars
+Santa Claus Conquers the Martians
+The Angry Red Planet|angry red planet
+Planet of the Vampires
+It! The Terror from Beyond Space|it the terror from beyond space
+Invasion of the Saucer Men
+I Married a Monster from Outer Space
+The Man from Planet X|man from planet x
+Teenagers from Outer Space
+Cat-Women of the Moon|cat women of the moon
+The Quatermass Xperiment|quatermass xperiment
+Quatermass and the Pit
+Village of the Damned
+Fantastic Planet
+Heavy Metal
+Space Battleship Yamato
+Cowboy Bebop: The Movie|cowboy bebop the movie
+Galaxy Express 999
+Interstella 5555
+Redline
+The Little Prince|little prince
+A Grand Day Out|wallace & gromit: a grand day out
+A Shaun the Sheep Movie: Farmageddon|farmageddon
+Pinocchio in Outer Space
+The Jetsons: The Movie|jetsons the movie|jetsons: the movie
+Space Dogs
+Ratchet & Clank|ratchet and clank
+Buzz Lightyear of Star Command: The Adventure Begins|buzz lightyear of star command
+Pokemon the Movie: Destiny Deoxys|destiny deoxys
+Good Night Oppy|good night, oppy
+Apollo 10 1/2|apollo 10½: a space age childhood|apollo 10 1/2: a space age childhood
+The Farthest|farthest
+Apollo 13: Survival
+Return to Space
+The Last Man on the Moon|last man on the moon
+Moonshot
+Gagarin: First in Space|gagarin first in space
+Spacewalk|the spacewalker
+The Challenge
+Sputnik
+Ikarie XB-1|ikarie xb 1
+Cargo
+Prospect
+Oxygen
+65
+Chaos Walking
+Cosmic Sin
+Breach
+After Earth
+Lockout
 """, ['Name a movie about outer space or aliens'], POP)
 simple('toybrand', """
 LEGO|legos|lego
