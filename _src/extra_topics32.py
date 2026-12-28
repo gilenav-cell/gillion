@@ -836,6 +836,447 @@ The Boys in the Boat|boys in the boat
 Cocaine Bear
 Sound of Freedom
 Bernie
+Hoosiers
+Eight Men Out
+The Pride of the Yankees|pride of the yankees
+13 Hours|13 hours: the secret soldiers of benghazi
+Tora! Tora! Tora!|tora tora tora
+The Longest Day|longest day
+A Bridge Too Far|bridge too far
+The Bridge on the River Kwai|bridge on the river kwai
+Valkyrie
+Downfall
+Defiance
+The Zone of Interest|zone of interest
+Operation Mincemeat
+United 93
+World Trade Center
+The Finest Hours|finest hours
+Wild
+Thirteen Lives
+The 33|33
+Only the Brave
+First Man
+The Right Stuff|right stuff
+October Sky
+The Man Who Knew Infinity|man who knew infinity
+Radioactive
+The Current War|current war
+Pirates of Silicon Valley
+BlackBerry|blackberry
+The Beanie Bubble|beanie bubble
+21
+The Irishman|irishman
+Black Mass
+Public Enemies
+Butch Cassidy and the Sundance Kid|butch cassidy
+Tombstone
+The Untouchables|untouchables
+Serpico
+The French Connection|french connection
+Extremely Wicked, Shockingly Evil and Vile|extremely wicked shockingly evil and vile
+My Friend Dahmer
+Summer of Sam
+Changeling
+In Cold Blood
+Capote
+Can You Ever Forgive Me?|can you ever forgive me
+The Informant!|the informant|informant
+Detroit
+Mississippi Burning
+Ghosts of Mississippi
+Marshall
+Till
+Men of Honor
+Red Tails
+The Tuskegee Airmen|tuskegee airmen
+All Eyez on Me
+The Buddy Holly Story|buddy holly story
+Great Balls of Fire!|great balls of fire
+Sweet Dreams
+What's Love Got to Do with It|whats love got to do with it
+Get On Up
+Back to Black
+Sid and Nancy
+Control
+The Dirt|dirt
+Amadeus
+Shine
+The Soloist|soloist
+Bird
+Lady Sings the Blues
+The United States vs. Billie Holiday|united states vs billie holiday
+Judy
+Stan & Ollie|stan and ollie
+Chaplin
+Ed Wood
+The Disaster Artist|disaster artist
+Man on the Moon
+Mank
+Trumbo
+Hitchcock
+Saving Mr. Banks
+Finding Neverland
+Shadowlands
+Tolkien
+Becoming Jane
+Miss Potter
+The Aviator|aviator
+Hoffa
+Nixon
+Thirteen Days
+W.
+Bombshell
+The Report|report
+Official Secrets
+Snowden
+The Fifth Estate|fifth estate
+Dark Waters
+A Civil Action|civil action
+The Insider|insider
+North Country
+The Trial of the Chicago 7|trial of the chicago 7
+The People vs. Larry Flynt|people vs larry flynt
+Boys Don't Cry|boys dont cry
+The Danish Girl|danish girl
+Pride
+The Elephant Man|elephant man
+My Left Foot
+The Diving Bell and the Butterfly|diving bell and the butterfly
+Lorenzo's Oil|lorenzos oil
+Something the Lord Made
+The Miracle Worker|miracle worker
+Temple Grandin
+The Intouchables|intouchables|the upside
+Philomena
+The Zookeeper's Wife|zookeepers wife
+The Last King of Scotland|last king of scotland
+Invictus
+Mandela: Long Walk to Freedom|long walk to freedom
+Cry Freedom
+The Killing Fields|killing fields
+Seven Years in Tibet
+Kundun
+Evita
+The Motorcycle Diaries|motorcycle diaries
+Che
+Frida
+City of God
+Argentina, 1985|argentina 1985
+No
+The Two Popes|two popes
+Diana
+Elizabeth
+Mary Queen of Scots
+The Favourite|favourite
+The Young Victoria|young victoria
+Victoria & Abdul|victoria and abdul
+Mrs Brown|mrs. brown
+The Madness of King George|madness of king george
+A Man for All Seasons|man for all seasons
+Anne of the Thousand Days
+The Other Boleyn Girl|other boleyn girl
+Marie Antoinette
+Waterloo
+The Duchess|duchess
+Amazing Grace
+Belle
+The Last Duel|last duel
+Outlaw King
+Rob Roy
+The Messenger: The Story of Joan of Arc|joan of arc|the passion of joan of arc
+Kingdom of Heaven
+El Cid
+Alexander
+Spartacus
+Cleopatra
+The Passion of the Christ|passion of the christ
+Agora
+The New World|new world
+Pocahontas
+Geronimo: an American Legend|geronimo
+Wyatt Earp
+The Assassination of Jesse James by the Coward Robert Ford|assassination of jesse james
+Young Guns
+The Alamo|alamo
+Gods and Generals
+The Conspirator|conspirator
+Matewan
+Newsies
+A Night to Remember|night to remember
+The Hindenburg|hindenburg
+K-19: the Widowmaker|k-19|k19
+Kursk|the command
+Mutiny on the Bounty
+The Bounty|bounty
+In the Heart of the Sea
+Kon-Tiki|kon tiki
+Adrift
+Open Water
+Jungle
+Touching the Void
+Tracks
+Rabbit-Proof Fence|rabbit proof fence
+The Dig|dig
+Breaker Morant
+Ned Kelly
+The Dish|dish
+Red Dog
+Phar Lap
+The Sapphires|sapphires
+Penguin Bloom
+The World's Fastest Indian|worlds fastest indian
+Heavenly Creatures
+Out of the Blue
+The Sound of Music|sound of music
+The King and I|king and i|anna and the king
+Funny Girl
+Gypsy
+Yankee Doodle Dandy
+The Jolson Story|jolson story
+The Glenn Miller Story|glenn miller story
+The Spirit of St. Louis|spirit of st louis
+Sergeant York
+Knute Rockne, All American|knute rockne all american
+Gridiron Gang
+Greater
+My All American
+Woodlawn
+When the Game Stands Tall
+American Underdog
+The Hill|hill
+61*|61
+Cobb
+The Babe|babe
+Fear Strikes Out
+The Jackie Robinson Story|jackie robinson story
+The Way Back|way back
+Pistol: The Birth of a Legend|the pistol
+Rebound: The Legend of Earl 'The Goat' Manigault|rebound
+Bleed for This
+The Hurricane|hurricane
+Hands of Stone
+Cassandro
+Fighting with My Family
+Nyad
+The Swimmers|swimmers
+Young Woman and the Sea
+Race
+Prefontaine
+Without Limits
+The Damned United|damned united
+Pelé: Birth of a Legend|pele birth of a legend|pele
+The Game of Their Lives|game of their lives
+Next Goal Wins
+Borg vs McEnroe|borg mcenroe
+Battle of the Sexes
+The Greatest Game Ever Played|greatest game ever played
+Bobby Jones: Stroke of Genius|stroke of genius
+Seve
+The Phantom of the Open|phantom of the open
+Gran Turismo
+Heart Like a Wheel
+Greased Lightning
+Lords of Dogtown
+Chasing Mavericks
+The Gabby Douglas Story|gabby douglas story
+Nadia
+The Terminal|terminal
+The Great Debaters|great debaters
+Freedom Writers
+Stand and Deliver
+Lean on Me
+Dangerous Minds
+Music of the Heart
+The Ron Clark Story|ron clark story
+Conrack
+Spare Parts
+Queen of Katwe
+The Boy Who Harnessed the Wind|boy who harnessed the wind
+A United Kingdom|united kingdom
+First They Killed My Father
+Rescue Dawn
+We Were Soldiers
+Hamburger Hill
+Born on the Fourth of July
+Good Morning, Vietnam|good morning vietnam
+Heaven & Earth|heaven and earth
+Charlie Wilson's War|charlie wilsons war
+Jarhead
+12 Strong
+The Outpost|outpost
+Thank You for Your Service
+Megan Leavey
+Sgt. Stubby: an American Hero|sgt stubby
+Eight Below
+Togo
+Balto
+Dolphin Tale
+Big Miracle
+Fly Away Home
+Born Free
+Gorillas in the Mist
+Dreamer
+Hidalgo
+Ruffian
+A Street Cat Named Bob|street cat named bob
+We Bought a Zoo
+The Conjuring|conjuring
+The Amityville Horror|amityville horror
+The Exorcism of Emily Rose|exorcism of emily rose
+The Haunting in Connecticut|haunting in connecticut
+The Mothman Prophecies|mothman prophecies
+Fire in the Sky
+The Entity|entity
+Deliver Us from Evil
+The Rite|rite
+Wolf Creek
+Backcountry
+Compliance
+The Stanford Prison Experiment|stanford prison experiment
+Experimenter
+Kinsey
+A Dangerous Method|dangerous method
+Girl, Interrupted|girl interrupted
+Prozac Nation
+The Basketball Diaries|basketball diaries
+Beautiful Boy
+Lords of Chaos
+Party Monster
+Alpha Dog
+Bully
+The Laramie Project|laramie project
+I Love You Phillip Morris|i love you, phillip morris
+Rogue Trader
+Too Big to Fail
+The Wizard of Lies|wizard of lies
+The Laundromat|laundromat
+Gold
+The Eyes of Tammy Faye|eyes of tammy faye
+House of Gucci
+All the Money in the World
+The Old Man & the Gun|old man and the gun|the old man and the gun
+The Mule|mule
+The 15:17 to Paris|15:17 to paris
+J. Edgar|j edgar
+The Mauritanian|mauritanian
+A Mighty Heart|mighty heart
+Hotel Mumbai
+Stronger
+The Walk|walk
+The Program|program
+Big Eyes
+Florence Foster Jenkins
+The Lady in the Van|lady in the van
+Calendar Girls
+Made in Dagenham
+Kinky Boots
+The Duke|duke
+Military Wives
+Fisherman's Friends|fishermans friends
+Dream Horse
+The Lost King|lost king
+The Great Escaper|great escaper
+One Life
+Mr. Jones|mr jones
+The Courier|courier
+Ammonite
+The Professor and the Madman|professor and the madman
+Goodbye Christopher Robin
+The Man Who Invented Christmas|man who invented christmas
+Emily
+Mary Shelley
+Bright Star
+Sylvia
+Iris
+Wilde
+Howl
+Kill Your Darlings
+The End of the Tour|end of the tour
+Rebel in the Rye
+Genius
+Good Night, and Good Luck|good night and good luck
+Kill the Messenger
+Shattered Glass
+Truth
+She Said
+Chappaquiddick
+The Front Runner|front runner
+Game Change
+Recount
+Confirmation
+Southside with You
+Barry
+Reagan
+LBJ
+The Apprentice|apprentice
+Fat Man and Little Boy
+Infinity
+Einstein and Eddington
+The Aeronauts|aeronauts
+The Lost City of Z|lost city of z
+Mountains of the Moon
+Scott of the Antarctic
+Shackleton
+Against the Ice
+The Great Raid|great raid
+To End All Wars
+The Railway Man|railway man
+Empire of the Sun
+Paradise Road
+Farewell to Manzanar
+Emperor
+Letters from Iwo Jima
+Flags of Our Fathers
+Windtalkers
+Pt 109
+MacArthur
+Devotion
+Memphis Belle
+The Dam Busters|dam busters
+Battle of Britain
+Reach for the Sky
+The Wooden Horse|wooden horse
+The Colditz Story|colditz story
+Sink the Bismarck!|sink the bismarck
+The Battle of the River Plate|battle of the river plate
+Anthropoid
+Sophie Scholl: The Final Days|sophie scholl
+The Counterfeiters|counterfeiters
+Woman in Gold
+The Monuments Men|monuments men
+Denial
+Operation Finale
+Judgment at Nuremberg
+Nuremberg
+A Hidden Life|hidden life
+The Diary of Anne Frank|diary of anne frank|anne frank
+Europa Europa
+In Darkness
+The Courageous Heart of Irena Sendler|irena sendler
+Escape from Sobibor
+The Grey Zone|grey zone
+The Resistance Banker|resistance banker
+Soldier of Orange
+Max Manus|max manus: man of war
+The 12th Man|12th man
+The King's Choice|kings choice
+Land of Mine
+The Heroes of Telemark|heroes of telemark
+Enemy at the Gates
+Battle for Sevastopol
+The Death of Stalin|death of stalin
+Balloon
+The Baader Meinhof Complex|baader meinhof complex
+Carlos
+7 Days in Entebbe|entebbe
+Raid on Entebbe
+Golda
+The Angel|angel
+Waltz with Bashir
+Persepolis
+Not Without My Daughter
+The Stoning of Soraya M.|stoning of soraya m
 """, ['Name a movie based on a true story'], POP)
 simple('lunchbox', """
 Twinkies|twinkie
