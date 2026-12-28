@@ -4757,6 +4757,562 @@ Gin Blossoms
 Soul Asylum
 The Wallflowers|wallflowers
 Carbon Leaf
+The Hollies|hollies
+The Dave Clark Five|dave clark five
+Herman's Hermits|hermans hermits
+The Searchers|searchers
+Gerry and the Pacemakers
+The Small Faces|small faces
+Faces
+The Troggs|troggs
+Them
+The Spencer Davis Group|spencer davis group
+Manfred Mann
+Procol Harum
+The Moody Blues|moody blues
+Traffic
+Blind Faith
+Free
+Humble Pie
+Ten Years After
+Jethro Tull
+King Crimson
+Emerson, Lake & Palmer|emerson lake and palmer|elp
+Gentle Giant
+Camel
+Van der Graaf Generator
+10cc
+Slade
+Sweet|the sweet
+Mott the Hoople
+Status Quo
+Thin Lizzy
+UFO
+Uriah Heep
+Nazareth
+Rainbow
+Saxon
+Venom
+Diamond Head
+The Damned|damned
+Buzzcocks
+The Stranglers|stranglers
+Siouxsie and the Banshees|siouxsie & the banshees
+Echo & the Bunnymen|echo and the bunnymen
+Bauhaus
+The Psychedelic Furs|psychedelic furs
+Big Country
+The Alarm|alarm
+The Waterboys|waterboys
+XTC|xtc
+Squeeze
+Madness
+The Specials|specials
+The English Beat|the beat|english beat
+UB40|ub40
+Spandau Ballet
+The Human League|human league
+Orchestral Manoeuvres in the Dark|omd
+Ultravox
+A Flock of Seagulls|flock of seagulls
+Culture Club
+Happy Mondays
+The Charlatans|charlatans
+Inspiral Carpets
+James
+The La's|the las
+Primal Scream
+My Bloody Valentine
+Ride
+Slowdive
+Lush
+The Jesus and Mary Chain|jesus and mary chain
+Cocteau Twins
+Suede
+Elastica
+Supergrass
+Manic Street Preachers|manics
+Stereophonics
+Travis
+Doves
+Elbow
+Kasabian
+The Libertines|libertines
+Babyshambles
+Razorlight
+Kaiser Chiefs
+Bloc Party
+The Kooks|kooks
+Editors
+Maximo Park|maxïmo park
+The Fratellis|fratellis
+The Wombats|wombats
+Two Door Cinema Club
+Foals
+Bastille
+Royal Blood
+Catfish and the Bottlemen
+Wolf Alice
+Idles|idles
+Fontaines D.C.|fontaines dc
+Shame
+Black Midi|black midi
+Black Country, New Road|black country new road
+Squid
+Wet Leg
+The Last Dinner Party|last dinner party
+Inhaler
+Nothing but Thieves
+Biffy Clyro
+Frightened Rabbit
+Mogwai
+Teenage Fanclub
+Belle and Sebastian|belle & sebastian
+The Proclaimers|proclaimers
+Texas
+Del Amitri
+Deacon Blue
+Wet Wet Wet
+The Pogues|pogues
+The Boomtown Rats|boomtown rats
+The Undertones|undertones
+Stiff Little Fingers
+Therapy?|therapy
+Ash
+The Script|script
+Kodaline
+The Corrs|corrs
+Midnight Oil
+Men at Work
+Crowded House
+Split Enz
+Cold Chisel
+The Easybeats|easybeats
+Little River Band
+Air Supply
+Icehouse
+Hoodoo Gurus
+The Church|church
+Silverchair
+Powderfinger
+The Living End|living end
+Jet
+Wolfmother
+The Vines|vines
+King Gizzard & the Lizard Wizard|king gizzard and the lizard wizard|king gizzard
+Gang of Youths
+Amyl and the Sniffers|amyl & the sniffers
+The Temper Trap|temper trap
+The Guess Who|guess who
+Bachman-Turner Overdrive|bto|bachman turner overdrive
+April Wine
+Triumph
+Saga
+The Tragically Hip|tragically hip|the hip
+Our Lady Peace
+The Tea Party|tea party
+I Mother Earth
+Moist
+Sloan
+Big Wreck
+Finger Eleven
+Billy Talent
+Theory of a Deadman
+Default
+Hedley
+Marianas Trench
+Broken Social Scene
+Metric
+The New Pornographers|new pornographers
+Wolf Parade
+Death from Above 1979|death from above
+Alexisonfire
+Silverstein
+Arkells
+The Sheepdogs|sheepdogs
+Mother Mother
+July Talk
+The Beaches|beaches
+Steppenwolf
+Accept
+Helloween
+Rammstein
+Can
+Tokio Hotel
+The Hives|hives
+The Cardigans|cardigans
+Mando Diao
+Opeth
+In Flames
+Sabaton
+Volbeat
+Turbonegro
+HIM|him
+Nightwish
+The Rasmus|rasmus
+Lordi
+Golden Earring
+Focus
+Within Temptation
+Lacuna Coil
+Phoenix
+Indochine
+Telephone|téléphone
+Gojira
+Heroes del Silencio|héroes del silencio
+Mana|maná
+Cafe Tacvba|café tacvba|cafe tacuba
+Caifanes
+Soda Stereo
+Los Fabulosos Cadillacs
+Molotov
+Zoe|zoé
+Sepultura
+Os Mutantes
+X Japan
+B'z|bz
+One OK Rock|one ok rock
+Babymetal
+Asian Kung-Fu Generation|asian kung fu generation
+Buddy Holly and the Crickets|the crickets
+Bill Haley & His Comets|bill haley and his comets
+The Ventures|ventures
+The Turtles|turtles
+The Mamas & the Papas|mamas and the papas
+The Lovin' Spoonful|lovin spoonful
+The Association|association
+Paul Revere & the Raiders|paul revere and the raiders
+The Monkees|monkees
+The Rascals|the young rascals|rascals
+Tommy James and the Shondells
+The Box Tops|box tops
+Buffalo Springfield
+Big Brother and the Holding Company
+Quicksilver Messenger Service
+Moby Grape
+Country Joe and the Fish
+Love
+The Seeds|seeds
+The 13th Floor Elevators|13th floor elevators
+Iron Butterfly
+Vanilla Fudge
+Blue Cheer
+MC5|mc5
+Sly and the Family Stone|sly & the family stone
+Canned Heat
+Three Dog Night
+Grand Funk Railroad|grand funk
+Mountain
+Blood, Sweat & Tears|blood sweat and tears
+The James Gang|james gang
+America
+Bread
+The Marshall Tucker Band|marshall tucker band
+The Outlaws|outlaws
+Molly Hatchet
+.38 Special|38 special
+Blackfoot
+Atlanta Rhythm Section
+Little Feat
+Drive-By Truckers|drive by truckers
+Blue Oyster Cult|blue öyster cult|boc
+Alice Cooper
+New York Dolls
+Television
+The Dictators|dictators
+Patti Smith Group|patti smith
+The Modern Lovers|modern lovers
+Devo
+Pere Ubu
+The B-52's|b-52s|the b52s
+The dB's|the dbs
+Pylon
+Husker Du|hüsker dü
+The Minutemen|minutemen
+Black Flag
+Dead Kennedys
+Circle Jerks
+Bad Brains
+Minor Threat
+Fugazi
+Descendents
+Misfits|the misfits
+X
+The Germs|germs
+Pennywise
+Operation Ivy
+Mxpx
+Lagwagon
+No Use for a Name
+Less Than Jake
+Reel Big Fish
+The Mighty Mighty Bosstones|mighty mighty bosstones
+Goldfinger
+Toad the Wet Sprocket
+Candlebox
+Better Than Ezra
+Fastball
+Marcy Playground
+The Verve Pipe|verve pipe
+Tonic
+Seven Mary Three|7 mary 3
+Dishwalla
+Vertical Horizon
+The Calling|calling
+Cake
+Soul Coughing
+They Might Be Giants|tmbg
+Presidents of the United States of America|the presidents of the united states of america
+Harvey Danger
+Local H
+Hum
+Failure
+Helmet
+Quicksand
+Jawbox
+Jawbreaker
+Sunny Day Real Estate
+The Get Up Kids|get up kids
+The Promise Ring|promise ring
+Saves the Day
+Brand New
+Thursday
+Boys Like Girls
+We the Kings
+Mayday Parade
+The Maine|maine
+Cute Is What We Aim For
+The Academy Is...|the academy is
+Cobra Starship
+Motion City Soundtrack
+The Starting Line|starting line
+Something Corporate
+Jack's Mannequin|jacks mannequin
+Anberlin
+Underoath
+Thrice
+Circa Survive
+Coheed and Cambria
+The Mars Volta|mars volta
+At the Drive-In|at the drive in
+Sparta
+Glassjaw
+Pierce the Veil
+Sleeping with Sirens
+Of Mice & Men|of mice and men
+Asking Alexandria
+Black Veil Brides
+Falling in Reverse
+Escape the Fate
+Bullet for My Valentine
+Trivium
+Killswitch Engage
+Mastodon
+Baroness
+A Perfect Circle|perfect circle
+Deftones
+Stone Sour
+Mudvayne
+Static-X|static x
+Coal Chamber
+Sevendust
+Drowning Pool
+Alter Bridge
+Trapt
+Saliva
+Fuel
+Crossfade
+Flyleaf
+Halestorm
+The Pretty Reckless|pretty reckless
+In This Moment
+Anti-Flag|anti flag
+Alkaline Trio
+The Gaslight Anthem|gaslight anthem
+Against Me!|against me
+The Interrupters|interrupters
+Turnstile
+Knocked Loose
+Code Orange
+Bad Omens
+Spiritbox
+Rival Sons
+The Struts|struts
+Dirty Honey
+Highly Suspect
+Portugal. The Man|portugal the man
+Fun.|fun
+Walk the Moon
+Young the Giant
+Grouplove
+Neon Trees
+AWOLNATION|awolnation
+The Neighbourhood|neighbourhood|the nbhd
+MGMT|mgmt
+Passion Pit
+Built to Spill
+Pavement
+Guided by Voices
+Dinosaur Jr.|dinosaur jr
+The Breeders|breeders
+Throwing Muses
+Yo La Tengo
+Sebadoh
+Superchunk
+Archers of Loaf
+Neutral Milk Hotel
+The Flaming Lips|flaming lips
+Mercury Rev
+Spoon
+TV on the Radio
+LCD Soundsystem|lcd soundsystem
+The Walkmen|walkmen
+The Hold Steady|hold steady
+Grizzly Bear
+Animal Collective
+Fleet Foxes
+Bon Iver
+Band of Horses
+The Raconteurs|raconteurs
+The Dead Weather|dead weather
+Kyuss
+Eagles of Death Metal
+Them Crooked Vultures
+Temple of the Dog
+Mad Season
+Mother Love Bone
+Mudhoney
+Screaming Trees
+Tad
+The Melvins|melvins
+L7|l7
+Babes in Toyland
+Bikini Kill
+Sleater-Kinney|sleater kinney
+Veruca Salt
+Letters to Cleo
+4 Non Blondes|four non blondes
+Joan Jett & the Blackhearts|joan jett and the blackhearts
+Quarterflash
+Missing Persons
+Berlin
+'Til Tuesday|til tuesday
+The Motels|motels
+Scandal
+Lone Justice
+Concrete Blonde
+10,000 Maniacs|10000 maniacs
+The Sundays|sundays
+Mazzy Star
+Cowboy Junkies
+Big Thief
+Alvvays
+Haim|haim
+boygenius|boy genius
+The Linda Lindas|linda lindas
+The Warning|warning
+Huey Lewis and the News|huey lewis & the news
+Asia
+The Knack|knack
+The Romantics|romantics
+The Outfield|outfield
+The Fixx|fixx
+Men Without Hats
+Wang Chung
+Mr. Mister|mr mister
+Cutting Crew
+Glass Tiger
+Honeymoon Suite
+W.A.S.P.|wasp
+Dokken
+Winger
+Tesla
+Great White
+L.A. Guns|la guns
+Slaughter
+Firehouse
+Extreme
+Mr. Big|mr big
+White Lion
+Stryper
+Kix
+Britny Fox
+Bulletboys
+Trixter
+Nelson
+Bang Tango
+Hanoi Rocks
+Vixen
+Living Colour
+King's X|kings x
+Fishbone
+Porno for Pyros
+Testament
+Exodus
+Overkill
+Death Angel
+Machine Head
+Fear Factory
+White Zombie
+Ministry
+Nine Inch Nails|nin
+Marilyn Manson
+Type O Negative
+Danzig
+Corrosion of Conformity
+Clutch
+Monster Magnet
+Fu Manchu
+Sleep
+High on Fire
+Electric Wizard
+Kvelertak
+Dream Theater
+Queensryche|queensrÿche
+Fates Warning
+Symphony X
+Porcupine Tree
+Marillion
+Spock's Beard|spocks beard
+Transatlantic
+Umphrey's McGee|umphreys mcgee
+moe.|moe
+The String Cheese Incident|string cheese incident
+Gov't Mule|govt mule
+Tedeschi Trucks Band
+Goose
+Vulfpeck
+Khruangbin
+The Head and the Heart|head and the heart
+Edward Sharpe and the Magnetic Zeros
+Lord Huron
+Rainbow Kitten Surprise
+Mt. Joy|mt joy
+Caamp
+The Backseat Lovers|backseat lovers
+Wallows
+Peach Pit
+The Driver Era|driver era
+Waterparks
+Palaye Royale
+Nothing More
+Starset
+Badflower
+Dorothy
+The Glorious Sons|glorious sons
+Dead Sara
+Mammoth WVH|mammoth wvh
+Geese
+Wednesday
+Wunderhorse
+English Teacher
+The Lemon Twigs|lemon twigs
+Bleachers
+Japanese Breakfast
+Car Seat Headrest
+Parquet Courts
+Protomartyr
+The Chats|chats
 """, ['Name a rock band'], MUS)
 simple('shape', """
 Circle

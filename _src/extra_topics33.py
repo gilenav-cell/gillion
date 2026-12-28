@@ -825,6 +825,422 @@ Lilly King
 Cat Osterman
 Lisa Fernandez
 Manon Rhéaume|manon rheaume
+Alyssa Thomas
+Aliyah Boston|boston
+Kamilla Cardoso|cardoso
+Kelsey Mitchell
+Cynthia Cooper|cooper
+Tina Thompson
+Lauren Jackson
+Swin Cash|cash
+Seimone Augustus|augustus
+Lindsay Whalen|whalen
+Sylvia Fowles|fowles
+Chamique Holdsclaw|holdsclaw
+Teresa Edwards
+Ann Meyers|ann meyers drysdale
+Nancy Lieberman|lieberman
+Lusia Harris
+Becky Hammon|hammon
+Ticha Penicheiro
+Katie Smith
+Yolanda Griffith
+Cappie Pondexter|pondexter
+Angel McCoughtry|mccoughtry
+Chiney Ogwumike
+Jonquel Jones
+Courtney Vandersloot|vandersloot
+Chelsea Gray
+Jackie Young
+Rhyne Howard
+Hailey Van Lith|van lith
+Flau'jae Johnson|flaujae
+Azzi Fudd|fudd
+Hannah Hidalgo|hidalgo
+Justine Henin|henin
+Kim Clijsters|clijsters
+Li Na
+Victoria Azarenka|azarenka
+Simona Halep|halep
+Angelique Kerber|kerber
+Petra Kvitova|kvitova
+Elena Rybakina|rybakina
+Bianca Andreescu|andreescu
+Ons Jabeur|jabeur
+Jasmine Paolini|paolini
+Zheng Qinwen|qinwen zheng
+Mirra Andreeva|andreeva
+Margaret Court|court
+Evonne Goolagong|goolagong
+Virginia Wade|wade
+Tracy Austin|austin
+Gabriela Sabatini|sabatini
+Arantxa Sanchez Vicario|sánchez vicario|sanchez vicario
+Mary Pierce|pierce
+Amelie Mauresmo|mauresmo
+Ana Ivanovic|ivanovic
+Jelena Jankovic|jankovic
+Svetlana Kuznetsova|kuznetsova
+Garbine Muguruza|muguruza
+Helen Wills|helen wills moody
+Suzanne Lenglen|lenglen
+Maureen Connolly|little mo
+Michelle Akers|akers
+Kristine Lilly|lilly
+Briana Scurry|scurry
+Christie Rampone|rampone
+Sophia Smith|sophia wilson
+Christine Sinclair|sinclair
+Ada Hegerberg|hegerberg
+Lucy Bronze|bronze
+Leah Williamson|williamson
+Mary Earps|earps
+Chloe Kelly
+Beth Mead|mead
+Alessia Russo|russo
+Birgit Prinz|prinz
+Homare Sawa|sawa
+Sun Wen
+Wendie Renard|renard
+Vivianne Miedema|miedema
+Carly Patterson
+Rebeca Andrade|andrade
+Janet Evans|evans
+Summer Sanders
+Jenny Thompson
+Regan Smith
+Torri Huske|huske
+Gretchen Walsh
+Kate Douglass
+Ariarne Titmus|titmus
+Emma McKeon|mckeon
+Mollie O'Callaghan|mollie ocallaghan
+Kaylee McKeown
+Dawn Fraser|fraser
+Federica Pellegrini|pellegrini
+Sarah Sjostrom|sjöström|sjostrom
+Katinka Hosszu|hosszú|hosszu
+Penny Oleksiak|oleksiak
+Diana Nyad|nyad
+Gertrude Ederle|ederle
+Esther Williams
+Gail Devers|devers
+Evelyn Ashford
+Sanya Richards-Ross|sanya richards
+Carmelita Jeter
+Dalilah Muhammad
+Katie Moon
+Sandi Morris
+Valarie Allman|allman
+Masai Russell
+Anna Hall
+Elaine Thompson-Herah|elaine thompson
+Shericka Jackson
+Merlene Ottey|ottey
+Julien Alfred
+Faith Kipyegon|kipyegon
+Sifan Hassan|hassan
+Femke Bol|bol
+Tirunesh Dibaba|dibaba
+Jessica Ennis-Hill|jessica ennis
+Dina Asher-Smith|asher-smith
+Keely Hodgkinson|hodgkinson
+Kelly Holmes
+Cathy Freeman|freeman
+Fanny Blankers-Koen|blankers-koen
+Des Linden|desiree linden|linden
+Molly Seidel|seidel
+Emma Coburn|coburn
+Mary Decker|mary decker slaney
+Caster Semenya|semenya
+Yelena Isinbayeva|isinbayeva
+Yulimar Rojas|rojas
+Yaroslava Mahuchikh|mahuchikh
+Blanka Vlasic|vlašić|vlasic
+Nancy Lopez
+Lorena Ochoa|ochoa
+Karrie Webb|webb
+Se Ri Pak|pak
+Inbee Park
+Jessica Korda
+Paula Creamer|creamer
+Natalie Gulbis|gulbis
+Juli Inkster|inkster
+Laura Davies|davies
+Brooke Henderson|henderson
+Rose Zhang|zhang
+Charley Hull|hull
+Jin Young Ko|ko jin-young
+Atthaya Thitikul|jeeno thitikul
+Minjee Lee
+Mickey Wright
+Kathy Whitworth|whitworth
+Patty Berg
+Julia Mancuso|mancuso
+Hannah Teter|teter
+Lindsey Jacobellis|jacobellis
+Jessie Diggins|diggins
+Erin Jackson
+Brittany Bowe|bowe
+Elana Meyers Taylor|meyers taylor
+Kaillie Humphries|humphries
+Sarah Hughes
+Mao Asada|asada
+Tessa Virtue|virtue
+Meryl Davis
+Madison Chock|chock
+Sonja Henie|henie
+Kamila Valieva|valieva
+Hayley Wickenheiser|wickenheiser
+Marie-Philip Poulin|poulin
+Cammi Granato|granato
+Angela Ruggiero|ruggiero
+Kendall Coyne Schofield|kendall coyne
+Amanda Kessel
+Jocelyne Lamoureux|lamoureux
+Sarah Nurse
+Taylor Heise|heise
+Shirley Muldowney|muldowney
+Lyn St. James|lyn st james
+Hailie Deegan|deegan
+Simona de Silvestro|de silvestro
+Susie Wolff|wolff
+Jamie Chadwick|chadwick
+Brittany Force
+Ashley Force Hood|ashley force
+Erica Enders|enders
+Cris Cyborg|cyborg
+Joanna Jedrzejczyk|joanna
+Zhang Weili|weili zhang
+Katie Taylor
+Amanda Serrano|serrano
+Christy Martin
+Mikaela Mayer|mayer
+Becky Lynch|lynch
+Charlotte Flair|charlotte
+Sasha Banks|mercedes mone|mercedes moné
+Bayley
+Rhea Ripley|ripley
+Bianca Belair|belair
+Trish Stratus|trish
+Lita
+Chyna
+Nikki Bella|the bella twins|brie bella
+Alexa Bliss|bliss
+Asuka
+Liv Morgan
+Tiffany Stratton
+Jade Cargill|cargill
+Logan Tom
+Jordan Larson
+Holly McPeak
+Kelsey Robinson
+Monica Abbott|abbott
+Dot Richardson
+Michele Smith
+Montana Fouts|fouts
+Jocelyn Alo|alo
+Kelsey Stewart
+Sis Bates
+Toni Stone
+Mamie Johnson|peanut johnson
+Dottie Kamenshek|kamenshek
+Ila Borders|borders
+Kelsie Whitmore|whitmore
+Portia Woodman|woodman
+Abby Dow
+Kim Rhode|rhode
+Helen Maroulis|maroulis
+Tamyra Mensah-Stock|mensah-stock
+Amit Elor|elor
+Saori Yoshida|yoshida
+Kaori Icho|icho
+Mariel Zagunis|zagunis
+Lee Kiefer|kiefer
+Ibtihaj Muhammad
+Kristin Armstrong
+Marianne Vos|vos
+Jeannie Longo|longo
+Laura Kenny|laura trott
+Victoria Pendleton|pendleton
+Chloe Dygert|dygert
+Kate Courtney
+Hannah Roberts
+Alise Willoughby
+Stephanie Gilmore|gilmore
+Layne Beachley|beachley
+Lisa Andersen|andersen
+Caroline Marks|marks
+Caity Simmers|caitlin simmers|simmers
+Sky Brown
+Leticia Bufoni|bufoni
+Rayssa Leal|leal
+Lizzie Armanto|armanto
+Elissa Steamer|steamer
+Cara-Beth Burnside|cara beth burnside
+Janja Garnbret|garnbret
+Brooke Raboutou|raboutou
+Lynn Hill|hill
+Ashima Shiraishi|shiraishi
+Sasha DiGiulian|digiulian
+Lisa Carrington
+Birgit Fischer
+Helen Glover|glover
+Katherine Grainger|grainger
+Ellen MacArthur|macarthur
+Charlotte Dujardin|dujardin
+Isabell Werth|werth
+Beezie Madden|madden
+Rachael Blackmore|blackmore
+Rosie Napravnik|napravnik
+Michelle Payne|payne
+Flora Duffy|duffy
+Gwen Jorgensen|jorgensen
+Chrissie Wellington|wellington
+Daniela Ryf|ryf
+Paula Newby-Fraser|newby-fraser
+Mirinda Carfrae|carfrae
+Courtney Dauwalter|dauwalter
+Tatyana McFadden|mcfadden
+Jessica Long|long
+Oksana Masters|masters
+Trischa Zorn|zorn
+Ellie Simmonds|simmonds
+Sarah Storey|storey
+Tanni Grey-Thompson|grey-thompson
+Bebe Vio|beatrice vio|vio
+Nicola Adams
+P.V. Sindhu|pv sindhu|sindhu
+Saina Nehwal|nehwal
+Mary Kom|kom
+Mithali Raj|raj
+Smriti Mandhana|mandhana
+Harmanpreet Kaur|kaur
+Ellyse Perry|perry
+Meg Lanning|lanning
+Sania Mirza|mirza
+P.T. Usha|pt usha|usha
+Hima Das|das
+Dutee Chand|chand
+Deepika Kumari|kumari
+Carolina Marin|marín|marin
+Tai Tzu-ying|tai tzu ying
+An Se-young|an se young
+Deng Yaping
+Sun Yingsha
+Chen Meng
+Guo Jingjing
+Fu Mingxia
+Quan Hongchan
+Lang Ping
+Zhu Ting
+Kim Yeon-koung|kim yeon koung
+An San
+Hidilyn Diaz|diaz
+Ryoko Tani|tani
+Nicol David
+Luciana Aymar|aymar
+Maria Bueno|bueno
+Yusra Mardini|mardini
+Nawal El Moutawakel|el moutawakel
+Hassiba Boulmerka|boulmerka
+Derartu Tulu|tulu
+Tegla Loroupe|loroupe
+Catherine Ndereba|ndereba
+Brigid Kosgei|kosgei
+Peres Jepchirchir|jepchirchir
+Hellen Obiri|obiri
+Vivian Cheruiyot|cheruiyot
+Blessing Okagbare|okagbare
+Tobi Amusan|amusan
+Asisat Oshoala|oshoala
+Barbra Banda|banda
+Chioma Ajunwa|ajunwa
+Maria Mutola|mutola
+Penny Heyns|heyns
+Kirsty Coventry|coventry
+Tatjana Smith|tatjana schoenmaker|schoenmaker
+Natalie du Toit|du toit
+Zola Budd|budd
+Valerie Adams
+Ruby Tui|tui
+Sophie Devine|devine
+Sarah Ulmer|ulmer
+Barbara Kendall
+Susan Devoy|devoy
+Yvette Williams
+Anna Meares|meares
+Sally Pearson|pearson
+Jessica Fox
+Stephanie Rice
+Leisel Jones
+Libby Trickett|trickett
+Cate Campbell
+Liz Cambage|cambage
+Torah Bright|bright
+Lydia Lassila|lassila
+Alisa Camplin|camplin
+Betty Cuthbert|cuthbert
+Shane Gould|gould
+Raelene Boyle|boyle
+Marjorie Jackson
+Heather McKay|mckay
+Clara Hughes
+Cindy Klassen|klassen
+Catriona Le May Doan|le may doan
+Nancy Greene|greene
+Barbara Ann Scott
+Silken Laumann|laumann
+Marnie McBean|mcbean
+Chantal Petitclerc|petitclerc
+Jennifer Jones
+Sandra Schmirler|schmirler
+Rachel Homan|homan
+Kaetlyn Osmond|osmond
+Joannie Rochette|rochette
+Maggie Mac Neil|macneil
+Kylie Masse|masse
+Leylah Fernandez|fernandez
+Eugenie Bouchard|genie bouchard|bouchard
+Kia Nurse
+Natalie Achonwa
+Bridget Carleton
+Jessie Fleming|fleming
+Ashley Lawrence
+Kadeisha Buchanan|buchanan
+Stephanie Labbe|labbé|labbe
+Diana Matheson|matheson
+Charmaine Hooper|hooper
+Melissa Tancredi
+Erin McLeod|mcleod
+Laura Stacey
+Natalie Spooner|spooner
+Brianne Jenner
+Rebecca Johnston
+Emily Clark
+Shannon Szabados|szabados
+Kim St-Pierre|kim st pierre
+Caroline Ouellette|ouellette
+Jayna Hefford|hefford
+Cassie Campbell|cassie campbell-pascall
+Danielle Goyette|goyette
+Geraldine Heaney|heaney
+Angela James
+Meghan Duggan|duggan
+Julie Chu|chu
+Natalie Darwitz|darwitz
+Krissy Wendell|wendell
+Jenny Potter
+A.J. Mleczko|aj mleczko
+Brianna Decker|decker
+Megan Keller
+Abbey Murphy
+Laila Edwards
+Aerin Frankel|frankel
+Maddie Rooney|rooney
+Alex Carpenter
+Noora Raty|räty|raty
+Florence Schelling|schelling
 """, ['Name a famous female athlete (any sport, any era)'], SP)
 simple('onehit', """
 Macarena (Los del Río)|macarena|los del rio

@@ -1062,3 +1062,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 171 - deepen_41/42: comedy 182->~440, animated 129->~405.
 - NEXT title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
 - People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.
+
+## Build 172 - deepen_43/44: rapper 215->~797, countrysinger 188->~588.
+- NEXT: rockband, comedian, tennis, womenathlete, famouscanadian, announcer, tvchef, anchor, explorer; title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
