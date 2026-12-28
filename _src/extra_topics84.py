@@ -27648,3 +27648,3051 @@ Barney
 Cocomelon
 Dora the Explorer|dora
 """)
+
+# ---- Day 27 ----
+_rare_turn('Name a TV mom or dad (a character who is a parent on a TV show)', POP, 'd_tvparents', """
+Homer Simpson|homer
+Marge Simpson|marge
+Peter Griffin
+Phil Dunphy|phil
+Claire Dunphy
+Danny Tanner
+Carol Brady|mrs brady
+Mike Brady|mr brady
+Cliff Huxtable|dr huxtable|heathcliff huxtable
+Clair Huxtable
+Lois Griffin
+Tim Taylor|tim the tool man taylor
+Al Bundy
+Peggy Bundy
+Ray Barone|raymond
+Marie Barone
+Frank Barone
+Debra Barone
+Red Forman|red
+Kitty Forman|kitty
+Uncle Phil|philip banks|phil banks
+Aunt Viv|vivian banks
+Carl Winslow
+Harriette Winslow
+Dan Conner
+Roseanne Conner|roseanne
+Hal|hal wilkerson
+Lois|lois wilkerson|lois from malcolm in the middle
+Tony Soprano
+Carmela Soprano
+Walter White
+Skyler White
+Ned Stark|eddard stark
+Catelyn Stark
+Cersei Lannister|cersei
+Tywin Lannister|tywin
+Jack Pearson
+Rebecca Pearson
+Randall Pearson
+Beth Pearson
+Lorelai Gilmore|lorelai
+Emily Gilmore
+Richard Gilmore
+Fred Flintstone
+Wilma Flintstone|wilma
+George Jetson
+Jane Jetson
+Hank Hill
+Peggy Hill
+Bob Belcher|bob
+Linda Belcher|linda
+Stan Smith
+Francine Smith|francine
+Randy Marsh|randy
+Sharon Marsh
+Bandit Heeler|bandit
+Chilli Heeler|chilli
+Daddy Pig
+Mummy Pig|mommy pig
+Ward Cleaver
+June Cleaver
+Andy Taylor|sheriff andy taylor|sheriff taylor
+Ozzie Nelson
+Harriet Nelson
+Steven Keaton
+Elyse Keaton
+Jason Seaver
+Maggie Seaver
+Howard Cunningham|mr cunningham|mr c
+Marion Cunningham|mrs cunningham|mrs c
+Archie Bunker|archie
+Edith Bunker|edith
+George Jefferson
+Louise Jefferson|weezy
+Fred Sanford
+James Evans
+Florida Evans
+Tony Micelli
+Angela Bower
+Alan Matthews
+Amy Matthews
+Charles Ingalls|pa ingalls
+Caroline Ingalls|ma ingalls
+John Walton
+Olivia Walton
+Morticia Addams|morticia
+Gomez Addams|gomez
+Herman Munster
+Lily Munster
+Darrin Stephens
+Samantha Stephens|samantha
+Rob Petrie
+Laura Petrie
+Lucy Ricardo|lucy
+Ricky Ricardo|ricky
+Michael Bluth
+George Bluth|george bluth sr
+Lucille Bluth
+Frank Reynolds
+Frank Gallagher
+Coach Taylor|eric taylor
+Tami Taylor
+Sandy Cohen
+Kirsten Cohen
+Dan Scott
+Karen Roe
+Rufus Humphrey
+Lily van der Woodsen
+Jim Walsh
+Cindy Walsh
+Burt Hummel
+Dre Johnson|andre johnson
+Rainbow Johnson|bow
+Louis Huang
+Jessica Huang
+Beverly Goldberg
+Murray Goldberg
+Frankie Heck
+Mike Heck
+Mike Baxter
+Vanessa Baxter
+Arthur Spooner
+Martin Crane
+Frasier Crane|frasier
+Jack Geller
+Judy Geller
+Ross Geller|ross
+Rachel Green|rachel
+Monica Geller|monica
+Chandler Bing|chandler
+Marshall Eriksen|marshall
+Lily Aldrin
+Ted Mosby|ted
+Jim Halpert|jim
+Pam Beesly|pam halpert|pam
+Leslie Knope
+Ben Wyatt
+Jerry Gergich
+Joyce Summers
+Joyce Byers
+Jim Hopper|hopper
+Karen Wheeler
+Ted Wheeler
+Rick Grimes
+Lori Grimes
+Jack Bauer
+Don Draper
+Betty Draper
+Logan Roy
+John Dutton
+Jax Teller
+Gemma Teller
+Uncle Jesse|jesse katsopolis
+Aunt Becky|rebecca katsopolis|becky katsopolis
+Alan Harper
+Christy Plunkett
+Bonnie Plunkett
+Lynette Scavo
+Bree Van de Kamp
+Susan Mayer
+Gabrielle Solis
+Meredith Grey
+Miranda Bailey
+Ellis Grey
+Cleveland Brown
+Donna Tubbs
+Joe Swanson
+Bonnie Swanson
+Ned Flanders|flanders
+Maude Flanders
+Abe Simpson|grampa simpson|grandpa simpson
+Kirk Van Houten
+Luann Van Houten
+Chief Wiggum|clancy wiggum
+Gerald Broflovski
+Sheila Broflovski
+Liane Cartman|cartman's mom
+Beth Smith
+Jerry Smith
+Rick Sanchez|rick
+Professor Utonium
+Dexter's Mom|dexters mom
+Mr. Turner|timmy's dad|timmys dad
+Hugh Neutron
+Judy Neutron
+Stu Pickles
+Didi Pickles
+Chas Finster
+Drew Pickles
+Betty DeVille
+Nigel Thornberry
+Marianne Thornberry
+Mr. Krabs|eugene krabs
+Goofy
+Papa Smurf
+Ted Lasso
+Mitch Leery
+Gail Leery
+Keith Mars
+Burt Chance
+Virginia Chance
+Jimmy Chance
+Reba Hart|reba
+Brock Hart
+Darlene Conner|darlene
+Philip Drummond|mr drummond
+George Papadopolis
+Edward Stratton
+Henry Warnimont
+Willie Tanner
+Kate Tanner
+Jim Anderson
+Margaret Anderson
+Steve Douglas
+Tom Corbett
+Ben Cartwright|pa cartwright
+Lucas McCain
+Shirley Partridge
+Ann Romano
+Alice Hyatt
+Maude Findlay|maude
+Tom Bradford
+Blake Carrington
+J.R. Ewing|jr ewing
+Jock Ewing
+Miss Ellie|ellie ewing
+Sophia Petrillo|sophia
+Dorothy Zbornak|dorothy
+Estelle Costanza
+Frank Costanza
+Morty Seinfeld
+Helen Seinfeld
+Tobias Funke|tobias fünke|tobias
+Lindsay Bluth Funke|lindsay funke
+Jay Pritchett|jay
+Gloria Pritchett|gloria
+Cam Tucker|cameron tucker|cam
+Mitchell Pritchett|mitchell
+Ron Swanson
+Jake Peralta
+Amy Santiago
+Terry Jeffords|terry
+Charles Boyle
+Turk|christopher turk
+Carla Espinosa|carla
+J.D.|jd|john dorian
+Dr. Cox|perry cox
+Jordan Sullivan
+Johnny Rose
+Moira Rose|moira
+Roland Schitt
+Michael Kyle
+Janet Kyle|jay kyle
+Julius Rock|julius
+Rochelle Rock|rochelle
+George Lopez
+Angie Lopez
+Benny Lopez
+Frank Lambert
+Carol Foster Lambert|carol lambert
+Paul Hennessy
+Cate Hennessy
+Jim|jim from according to jim
+Cheryl
+Dr. Quinn|michaela quinn
+Elliot Stabler|stabler
+Olivia Benson|benson
+Leroy Jethro Gibbs|gibbs
+Richard Castle|castle
+Michael Dawson
+Claire Littleton
+Noah Bennet
+Mary Cooper
+George Cooper|george cooper sr
+Howard Wolowitz|howard
+Bernadette|bernadette rostenkowski-wolowitz
+Mrs. Wolowitz|howard's mom
+Beverly Hofstadter|leonard's mom
+Marty Byrde
+Wendy Byrde
+Jean Milburn
+Cora Crawley
+Robert Crawley|lord grantham
+Jane Villanueva|jane
+Xiomara Villanueva|xiomara
+Rogelio De La Vega|rogelio
+Lucious Lyon
+Cookie Lyon|cookie
+Jack Donaghy
+Liz Lemon
+Tracy Jordan
+Adam Braverman
+Kristina Braverman
+Zeek Braverman
+Camille Braverman
+Sarah Braverman
+Julia Braverman
+Kevin Arnold's dad|jack arnold
+Norma Arnold
+Dan Humphrey
+Blair Waldorf
+Nathan Scott
+Haley James Scott|haley james
+Brooke Davis
+Peyton Sawyer
+Ryan Atwood
+Seth Cohen
+Summer Roberts
+Brandon Walsh
+Kelly Taylor
+Dylan McKay
+Zack Morris
+Kelly Kapowski
+Cory Matthews|cory
+Topanga Lawrence|topanga
+Shawn Hunter
+D.J. Tanner|dj tanner|dj fuller
+Stephanie Tanner
+Kimmy Gibbler
+Raven Baxter|raven
+Victor Baxter
+Tanya Baxter
+Robby Ray Stewart|robby ray
+Jerry Russo
+Theresa Russo
+Bob Duncan
+Amy Duncan
+Lawrence Fletcher|phineas and ferb's dad
+Linda Flynn-Fletcher|linda flynn
+Dr. Doofenshmirtz|doofenshmirtz
+James Possible|dr. possible|dr possible
+Ann Possible|mrs. dr. possible
+Mr. Diaz|rafael diaz
+Greg Universe|greg
+Rose Quartz
+Harold Berman
+Timmy's Mom|mrs. turner
+Cosmo
+Wanda
+Chuckie's dad|chazz finster
+Lou Pickles|grandpa lou
+Oscar Proud
+Trudy Proud
+Suga Mama
+Felix Boulevardez
+Huey's Granddad|robert freeman|granddad
+Dale Gribble|dale
+Nancy Gribble
+Kahn Souphanousinphone|kahn
+Minh Souphanousinphone|minh
+Cotton Hill|cotton
+Jimmy Pesto
+Lana Kane|lana
+Sterling Archer|archer
+Malory Archer|malory
+Beatrice Horseman
+Butterscotch Horseman
+Princess Carolyn
+""", """
+Mufasa
+Darth Vader
+Atticus Finch
+Mr. Incredible|bob parr
+Marlin
+Mrs. Doubtfire
+Vito Corleone
+Clark Griswold
+George Bailey
+Molly Weasley
+Arthur Weasley
+James Potter
+Elastigirl
+King Triton
+Bart Simpson|bart
+Lisa Simpson|lisa
+Stewie Griffin|stewie
+Meg Griffin|meg
+Luke Dunphy
+Greg Brady
+Theo Huxtable
+Kelly Bundy
+Eric Forman
+Will Smith|the fresh prince
+Steve Urkel|urkel
+Kramer
+Joey Tribbiani|joey
+Barney Stinson|barney
+Dwight Schrute|dwight
+Sheldon Cooper|sheldon
+Eleven
+Jon Snow
+Jesse Pinkman
+Eric Cartman|cartman
+SpongeBob SquarePants|spongebob
+Tina Belcher|tina
+Bobby Hill|bobby
+""")
+
+_rare_turn('Name an animal whose name starts with the letter B', SCI, 'd_banimals', """
+Bear
+Bird
+Bat
+Bee
+Butterfly
+Bull
+Buffalo
+Bison
+Beaver
+Baboon
+Badger
+Bobcat
+Bunny|bunny rabbit
+Beetle
+Blue jay|bluejay
+Blue whale
+Bald eagle
+Boar
+Boa constrictor|boa
+Bass
+Barracuda
+Bulldog
+Beagle
+Boxer
+Border collie
+Basset hound
+Bloodhound
+Bernese mountain dog|bernese
+Bichon frise|bichon
+Boston terrier
+Bull terrier
+Bullmastiff
+Belgian Malinois
+Basenji
+Borzoi
+Briard
+Brittany|brittany spaniel
+Bengal tiger
+Bengal cat|bengal
+Black bear
+Brown bear
+Black widow|black widow spider
+Black mamba
+Blackbird
+Bluebird
+Bluegill
+Blowfish
+Blobfish
+Barnacle|barnacles
+Beluga|beluga whale
+Bighorn sheep|bighorn
+Binturong|bearcat
+Bongo
+Bonobo
+Bandicoot
+Bilby
+Budgie|budgerigar
+Buzzard
+Booby|blue-footed booby|blue footed booby
+Bittern
+Bobolink
+Bunting
+Bobwhite|bobwhite quail
+Barn owl
+Barred owl
+Burrowing owl
+Bantam|bantam chicken
+Bullfrog
+Box turtle
+Bearded dragon
+Basilisk|basilisk lizard
+Bushmaster
+Boomslang
+Bull shark
+Basking shark
+Blue shark
+Blacktip shark|blacktip reef shark
+Bonito
+Bream
+Burbot
+Betta|betta fish
+Butterflyfish|butterfly fish
+Brine shrimp
+Bumblebee|bumble bee
+Bedbug|bed bug
+Botfly|bot fly
+Boll weevil
+Blowfly|blow fly
+Black fly
+Brown recluse|brown recluse spider
+Burro
+Bronco
+Buck
+Billy goat
+Bullock
+Brahman|brahman bull|brahma bull
+Bactrian camel
+Barbary macaque
+Bushbaby|bush baby
+Bush pig|bushpig
+Blesbok
+Bontebok
+Blackbuck
+Bharal|blue sheep
+Banteng
+Babirusa
+Beaked whale
+Bowhead whale|bowhead
+Bottlenose dolphin
+Bearded seal
+Brachiosaurus
+Brontosaurus
+Baryonyx
+Bettong
+Brolga
+Bowerbird
+Bee-eater|bee eater
+Bulbul
+Barbet
+Bushtit
+Brown pelican
+Black swan
+Bufflehead
+Brant|brant goose
+Barnacle goose
+Bluefin tuna|bluefin
+Blue marlin
+Blue crab
+Blue tang
+Banana slug
+Box jellyfish
+Brittle star
+Bobtail squid
+Blue-ringed octopus|blue ringed octopus
+Bird of paradise
+Balinese cat|balinese
+Birman
+Bombay cat|bombay
+British Shorthair
+Burmese python
+Burmese cat|burmese
+Bat-eared fox|bat eared fox
+Black-footed ferret|black footed ferret
+Black panther
+Black rhino|black rhinoceros
+Bush Dog
+Bush elephant|african bush elephant
+Bushbuck
+Brown hyena
+Brown trout
+Brook trout
+Bull trout
+Bowfin
+Bluefish
+Bonefish
+Barramundi
+Boxfish
+Batfish
+Bigeye tuna
+Black sea bass
+Black drum
+Bull snake|bullsnake
+Brown snake
+Black racer
+Black rat snake
+Ball python
+Blue-tongued skink|blue tongue skink
+Banded gecko
+Bog turtle
+Blanding's turtle
+Bullhead|bullhead catfish
+Bichir
+Barb
+Bristlenose pleco
+Bluebottle|bluebottle fly
+Blister beetle
+Bombardier beetle
+Bark beetle
+Black ant
+Bullet ant
+Bagworm
+Backswimmer
+Bush cricket
+Brown bat|little brown bat
+Bulldog bat
+Blue heron
+Black vulture
+Black-capped chickadee|black capped chickadee
+Baltimore oriole
+Barn swallow
+Bank swallow
+Belted kingfisher
+Bohemian waxwing
+Brown thrasher
+Bewick's wren
+Blue grouse
+Black grouse
+Bustard
+Babbler
+Bananaquit
+Bellbird
+Blue-and-yellow macaw|blue and yellow macaw|blue macaw
+Bourke'S Parakeet
+Barbary lion
+Barbary sheep
+Bezoar ibex
+Blue wildebeest
+Bay duiker
+Beisa oryx
+Brocket deer
+Black-tailed deer|blacktail deer
+Black-tailed prairie dog
+Black-tailed jackrabbit
+Brush rabbit
+Brown rat
+Black rat
+Bank vole
+Beach mouse
+Bushy-tailed woodrat
+Bamboo rat
+Bamboo lemur
+Black lemur
+Black howler monkey|black howler
+Bearded saki
+Bald uakari
+Blue monkey
+Bornean orangutan
+Beluga Sturgeon
+Bluntnose Sixgill Shark
+Bamboo shark
+Bonnethead shark|bonnethead
+Blanket Octopus
+Bay scallop
+Blue mussel
+Bubble snail
+Bobbit worm
+Bristle worm
+Blood worm|bloodworm
+Brain coral
+Barrel sponge
+By-the-wind sailor|by the wind sailor
+Bluebottle jellyfish
+""", """
+Dog
+Cat
+Lion
+Tiger
+Elephant
+Zebra
+Giraffe
+Horse
+Pig
+Monkey
+Kangaroo
+Shark
+Whale
+Dolphin
+Eagle
+Owl
+Penguin
+Frog
+Turtle
+Rabbit
+Mouse
+Deer
+Fox
+Wolf
+Snake
+Sheep
+Cow
+Puppy
+Parrot
+Duck
+Bigfoot
+Bugs Bunny
+Bambi
+Big Bird
+Barney
+""")
+
+_rare_turn('Name a food or drink that starts with the letter M', FOOD, 'd_mfoods', """
+Macaroni and cheese|mac and cheese|macaroni|mac n cheese
+Meatballs|meatball
+Milk
+Meatloaf
+Milkshake
+Muffin|muffins
+Mushrooms|mushroom
+Mustard
+Mayonnaise|mayo
+Mango
+Melon
+Mashed potatoes
+Marshmallow|marshmallows
+M&M's|m&ms|m and ms
+Margarita
+Martini
+Mimosa
+Mojito
+Mocha
+Maple syrup
+Marinara|marinara sauce
+Mozzarella
+Mozzarella sticks
+Meat
+Mint|mints
+Molasses
+Miso soup|miso
+Minestrone
+Mousse
+Macaron|macarons
+Macaroon|macaroons
+Mahi-mahi|mahi mahi
+Mackerel
+Mussels
+Mutton
+Mortadella
+Manicotti
+Moussaka
+Masala|masala chai
+Mole|mole sauce
+Menudo
+Migas
+Molletes
+Malt|malted milkshake
+Maltesers|malted milk balls
+Milky Way
+Mars bar|mars
+Mounds
+Mr. Goodbar|mr goodbar
+Mike and Ike
+Milk Duds
+Mentos
+Milano cookies|milanos
+Moon Pie|moonpie
+Mallomars
+Mountain Dew|mtn dew
+Mello Yello
+Minute Maid
+Monster|monster energy
+Mug root beer|mug
+Miller Lite|miller
+Michelob|michelob ultra
+Modelo
+Merlot
+Malbec
+Moscato
+Mead
+Mezcal
+Mai tai
+Manhattan
+Moscow mule
+Mint julep
+Mudslide
+Madeira
+Marsala
+Matcha|matcha latte
+Mate
+Milk tea
+Mineral water
+Mulled wine
+Malt liquor
+Macadamia nuts|macadamia
+Mandarin orange|mandarin|mandarin oranges
+Mulberry|mulberries
+Mangosteen
+Mung beans
+Mustard greens
+Mixed vegetables
+Mixed nuts
+Mesclun
+Marjoram
+Mace
+Margarine
+Mascarpone
+Manchego
+Monterey Jack
+Muenster
+Marble cake
+Marble rye
+Matzo|matzah|matzo ball soup|matzo balls
+Madeleines|madeleine
+Maple bar|maple donut
+Meringue|meringue pie
+Mille-feuille|mille feuille
+Mince pie|mincemeat pie|mincemeat
+Mississippi mud pie|mud pie
+Mochi
+Monkey bread
+Mooncake|moon cake
+Muesli
+Malt-O-Meal|malt o meal
+Mini-Wheats|mini wheats
+McNuggets|mcnugget
+McFlurry
+McMuffin
+McRib
+McChicken
+McDouble
+Monte Cristo|monte cristo sandwich
+Meatball sub|meatball sandwich
+Muffuletta|muffaletta
+Meat pie
+Meat lovers pizza|meat lovers
+Margherita pizza|margherita
+Mexican pizza
+Mexican rice
+Mexican street corn
+Mongolian beef
+Moo shu pork|mu shu pork|moo shu
+Mapo tofu
+Massaman curry
+Mee goreng|mie goreng
+Momos|momo
+Mulligatawny
+Madras curry|madras
+Malai kofta
+Mango lassi
+Mango sticky rice
+Mango salsa
+Maki|maki roll
+Miso ramen
+Musubi
+Mofongo
+Mangu
+Medianoche
+Milanesa
+Morcilla
+Merguez
+Meze|mezze
+Mujadara
+Manakish
+Maqluba
+Mansaf
+Moules frites|moules
+Mash
+Mushy peas
+Marmite
+Marmalade
+Malt vinegar
+Maraschino cherries|maraschino cherry
+Marzipan
+Meat sauce
+Mushroom soup
+Mushroom risotto
+Mushroom pizza
+Macaroni salad|mac salad
+Maple bacon
+Mexican hot chocolate
+Milk chocolate
+Mint chocolate chip|mint chocolate chip ice cream|mint chip
+Mint tea
+Mixed berries
+Mixed greens
+Monkfish
+Mullet
+Marlin
+Moose
+Mango juice
+Mac and cheese bites
+Macchiato
+Mocha Frappuccino|mocha frappe
+Malted waffle|malted waffles
+Maple candy
+Maple cookies
+Marble cheesecake
+Marinated chicken|marinated steak
+Marshmallow fluff|fluff
+Mashed sweet potatoes
+Matzo brei
+Meat and potatoes
+Meatball soup
+Melon balls
+Melba toast
+Mexican coke|mexican coca-cola
+Microgreens
+Milk bread
+Millet
+Mini pizzas|mini pizza
+Mini corn dogs
+Mint sauce|mint jelly
+Mixed grill
+Mocktail
+Montreal Smoked Meat
+Montreal bagel
+Moo goo gai pan
+Morel mushrooms|morels
+Mostaccioli
+Mountain oysters
+Mozzarella salad|mozzarella and tomato
+Muffin top|muffin tops
+Mug cake
+Mulled cider
+Multigrain bread
+Mushroom burger|mushroom swiss burger
+Mustard pretzels
+Mutton curry
+Maize
+Malanga
+Malted milk
+Mamey
+Maple butter
+Marrow|marrow bones
+Masa
+Mayo ketchup
+Medjool dates
+Membrillo
+Mentaiko
+Milk stout
+Mirin
+Mizuna
+Mojo|mojo pork
+Montepulciano
+Mourvedre|mourvèdre
+Muscadet
+Muscat
+Muskmelon
+Mutton biryani
+""", """
+Pizza
+Burger|hamburger
+Taco
+Chicken
+Apple
+Banana
+Bread
+Rice
+Egg|eggs
+Fish
+Cheese
+Cake
+Cookie
+Ice cream
+Bacon
+Fries|french fries
+Hot dog
+Steak
+Salad
+Soup
+Sandwich
+Pasta
+Water
+Coffee
+Beer
+Wine
+Nachos
+Noodles
+Nutella
+Nuts
+Whiskey
+Lasagna
+""")
+
+_rare_turn('Name something you would find at a playground or a neighborhood park', MIX, 'd_playground', """
+Swings|swing|swing set
+Slide|slides
+Monkey bars
+Seesaw|teeter-totter|teeter totter|see saw
+Sandbox|sand|sand pit
+Merry-go-round|merry go round|roundabout
+Jungle gym|climbing frame|play structure
+Kids|children|kid
+Bench|benches|park bench
+Trees|tree
+Grass|lawn|field
+Picnic table|picnic tables
+Basketball court|basketball hoop|hoop
+Baseball field|baseball diamond|ball field
+Soccer field|soccer goals
+Tennis court|tennis courts
+Pond|lake
+Ducks|duck
+Dogs|dog|dog park
+Walking trail|path|trail|sidewalk
+Bikes|bike|bicycle
+Fountain
+Water fountain|drinking fountain
+Trash can|garbage can|trash cans|litter
+Squirrels|squirrel
+Birds|bird
+Pigeons|pigeon
+Flowers|garden|flower beds
+Parents|moms|dads|adults
+Strollers|stroller
+Balls|ball
+Frisbee
+Kite|kites
+Picnic|picnic blanket|picnic basket
+Grill|bbq|barbecue grill|grills
+Pavilion|shelter
+Gazebo
+Bathrooms|restrooms|bathroom
+Parking lot
+Sign|signs|rules sign
+Fence
+Gate
+Statue
+Monument|memorial
+Bridge
+Creek|stream
+Rocks|boulders
+Hill|hills
+Skate park|skateboard ramp
+Splash pad|sprinklers|sprinkler
+Pool|swimming pool
+Tire swing
+Climbing wall|rock wall
+Rope climb|climbing net|cargo net|ropes
+Spring rider|spring riders|bouncy horse
+Tunnel|tunnels|tube
+Zip line|zipline
+Balance beam
+Fireman's pole|fire pole|pole
+Playhouse|fort|castle
+Tic-tac-toe|tic tac toe panel
+Hopscotch
+Four square
+Tetherball
+Chalk|sidewalk chalk
+Jump rope
+Wood chips|mulch
+Rubber mat|rubber mulch
+Mud|puddles
+Bugs|insects
+Bees
+Ants
+Butterflies
+Joggers|runners|jogging
+Walkers|people walking
+Skateboarders|skateboards|skateboard
+Rollerblades|rollerbladers|roller skates
+Scooters|scooter
+Ice cream truck|ice cream
+Balloons
+Birthday party|party
+Bubbles
+Hula hoops|hula hoop
+Shade
+Leaves
+Sticks
+Acorns|pinecones|pine cones
+Bird feeder|birdhouse
+Lamp posts|lights|street lights
+Bike rack
+Dog poop bags|dog poop|poop
+Volleyball net|volleyball court|sand volleyball
+Horseshoes|horseshoe pit
+Disc golf
+Exercise equipment|exercise stations|pull-up bars
+Track|running track
+Bandstand|amphitheater|stage
+Park ranger
+Nannies|babysitters
+Teenagers|teens
+Couples
+Chess tables|chess
+Yoga
+Bleachers
+Dugout
+Backstop
+Scoreboard
+Tennis net
+Carousel
+Paddle boats
+Fishing|fishing pier|dock
+Geese|goose
+Swans
+Turtles
+Fish
+Frogs
+Rabbits
+Deer
+Chipmunks
+Hammock
+Blanket
+Cooler
+Wagon
+Snacks|juice boxes
+Scraped knees|band-aids
+Crying kids|crying
+Tag|playing tag
+Hide and seek
+Catch|playing catch
+Kickball
+Football|touch football
+Soccer ball
+Basketball
+Baseball|softball
+Bat
+Glove|mitt
+Jump|jumping
+Running|run
+Laughing|laughter
+Screaming
+Sand toys|buckets|shovels|pail
+Dump trucks|toy trucks
+Dolls|toys
+Water bottles
+Sunscreen
+Hats
+Sunglasses
+Shoes|lost shoes
+Mittens|lost mittens
+Jackets
+Backpacks
+Diaper bag
+Wipes
+Tricycle|trike
+Training wheels
+Helmet
+Pedal Car
+Rocking horse
+Swing bridge|wobbly bridge
+Steering wheel|ship wheel
+Telescope|periscope
+Talk tube|talking tubes
+Drums|xylophone|chimes
+Spinner|spinning seat
+Stepping stones|stepping pods
+Climbing dome|geodesic dome|dome
+Spider web climber|spider web
+Rings|trapeze rings|trapeze
+Chin-up bar|chin up bar
+Parallel bars
+Ladder|ladders
+Stairs|steps
+Ramp|ramps
+Deck|platform|tower
+Roof|canopy|shade sail
+Baby swings|bucket swing
+Sand digger|digger
+Water table|water pump
+Maze
+Labyrinth
+Sundial
+Flagpole|flag
+Clock
+Plaque
+Community garden
+Greenhouse
+Rose garden
+Arboretum
+Bird bath
+Butterfly garden
+Dog water bowl
+Leash|leashes
+Tennis balls
+Dog toys
+Agility course
+Duck food|bread crumbs|feeding ducks
+Lily pads
+Cattails
+Willow tree
+Oak tree
+Stump|tree stump
+Log|logs
+Sledding hill|sledding
+Ice rink|skating rink
+Snowman
+Christmas lights|holiday lights
+Fireworks
+Concerts|music
+Movies in the park|outdoor movie
+Farmers market|market
+Food trucks|vendors
+Hot dog cart|hot dog stand
+Lemonade stand
+Pretzel cart
+""", """
+Stove|oven
+Bed
+Desk
+Chalkboard
+Cash register
+Slot machine
+Altar
+Surgeon
+Elevator
+Escalator
+Couch|sofa
+Television|tv
+Refrigerator|fridge
+Bathtub
+Washing machine
+Checkout
+Dishwasher
+Microwave
+Office
+Cubicle
+Printer
+Airplane
+Runway
+Baggage claim
+Blackjack table
+Pulpit
+Operating table
+Shopping cart
+Gas pump
+ATM
+Drive-thru
+Bartender
+Judge
+Jury
+""")
+
+_rare_turn('Name a first name that starts with the letter W (boy or girl)', MIX, 'd_wnames', """
+William|will|willie|willy
+Wendy|wendi
+Walter|walt|wally
+Wayne
+Wesley|wes|westley
+Warren
+Wade
+Whitney
+Willow
+Wyatt
+Winston
+Wanda
+Wilma
+Winnie|winifred|winnifred
+Weston|west
+Walker
+Waylon
+Wilson
+Willa
+Wren
+Winter|wynter
+Wilhelmina
+Wallace
+Ward
+Wendell
+Wilbur
+Wilfred|wilf|wilfrid
+Willard
+Willis
+Woodrow|woody
+Wynn|wynne|win
+Waverly
+Wednesday
+Whitley
+Wilder
+Wolfgang
+Warner
+Watson
+Webster
+Weldon
+Wells
+Werner
+Wheeler
+Whit
+Wiley|wylie
+Wilford
+Wilhelm
+Wilmer
+Wilton
+Windsor
+Winslow
+Winfield
+Wolf|wolfe
+Wynton
+Wynonna|winona|wynona
+Wilda
+Willamina
+Wisteria
+Wallis
+Waleed|walid
+Wasim
+Wei
+Wen
+Wyclef
+Wilt
+Wystan
+Wilkie
+Washington
+Waldo
+Wim
+Wout
+Wojciech
+Wladimir
+Witold
+Wiktoria
+Weronika
+Whoopi
+Wanita
+Wava
+Wenona
+Whisper
+Wilhelmine
+Willene
+Willodean
+Wilmot
+Winola
+Wrenley
+Wyla
+Wynema
+Wadsworth
+Wagner
+Wainwright
+Walden
+Waldemar
+Walton
+Warrick|warwick
+Washburn
+Wat
+Waverley
+Wayland
+Webb
+Wendel
+Wenceslas
+Wentworth
+Wesson
+Westin
+Wharton
+Whitaker
+Whitman
+Whitfield
+Wick
+Wilbert
+Wilburn
+Wiles
+Wilkes
+Willem
+Willoughby
+Wing
+Winthrop
+Wolcott
+Woodson
+Worth
+Wray
+Wright
+Wyman
+Wyndham
+""", """
+Victor
+Vanessa
+Vincent
+Valerie
+Michael
+Mary
+John
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+Bill
+Amy
+Anna
+Eric
+Ella
+Ian
+Olivia
+Oscar
+Henry
+Ryan
+Rachel
+Uma
+Xavier
+Yolanda
+Zach
+""")
+
+# ---- Day 28 ----
+_rare_turn('Name a famous person whose first name is Tom, Tommy or Thomas', POP, 'd_toms', """
+Tom Hanks|hanks
+Tom Cruise|cruise
+Tom Brady|brady
+Tom Holland|holland
+Thomas Edison|edison
+Thomas Jefferson|jefferson
+Tom Hardy
+Tom Petty|petty
+Tom Selleck|selleck
+Tom Jones
+Tom Hiddleston|hiddleston
+Tommy Lee Jones
+Tom Felton|felton
+Tommy Lee
+Tom Segura|segura
+Tom Green
+Tom Arnold
+Tom Bergeron|bergeron
+Tom Brokaw|brokaw
+Tom Clancy|clancy
+Tommy Hilfiger|hilfiger
+Tom Ford
+Tom Waits|waits
+Tom Morello|morello
+Tom DeLonge|delonge
+Tom Landry|landry
+Tom Coughlin|coughlin
+Tom Izzo|izzo
+Tom Thibodeau|thibodeau|thibs
+Tom Osborne
+Tom Glavine|glavine
+Tom Seaver|seaver
+Tommy Lasorda|lasorda
+Tom Watson
+Tom Kite
+Tom Lehman
+Tom Kim
+Tom Daley|daley
+Tom Wilkinson
+Tom Hulce|hulce
+Tom Sizemore|sizemore
+Tom Skerritt|skerritt
+Tom Berenger|berenger
+Tom Everett Scott
+Tom Welling|welling
+Tom Ellis
+Tom Payne
+Tom Hollander|hollander
+Tom Courtenay
+Tom Baker
+Tom Kenny
+Tom Papa
+Thomas Lennon
+Thomas Middleditch|middleditch
+Thomas Haden Church
+Thomas Jane
+Thomas Gibson
+Thomas Brodie-Sangster|thomas brodie sangster
+Thomas Mann
+Thomas Hardy
+Thomas Paine|paine
+Thomas More
+Thomas Aquinas|aquinas
+Thomas Hobbes|hobbes
+Thomas Becket|becket
+Thomas Cromwell
+Thomas Malthus|malthus
+Thomas Pynchon|pynchon
+Thomas Wolfe
+Tom Wolfe
+Thomas Keller
+Thomas Rhett
+Thomas Dolby|dolby
+Thomas Muller|thomas müller|muller
+Thomas Tuchel|tuchel
+Thomas Partey|partey
+Thomas Bryant
+Thomas Davis
+Thomas Jones
+Thomas Morstead|morstead
+Thomas Hearns|tommy hearns|hearns
+Thomas Kinkade|kinkade
+Thomas Gainsborough|gainsborough
+Thomas Cole
+Thomas Eakins|eakins
+Thomas Nast|nast
+Thomas Sowell|sowell
+Thomas Friedman|tom friedman
+Thomas Piketty|piketty
+Thomas Massie|massie
+Tom Cotton
+Tom Emmer|emmer
+Tom DeLay|delay
+Tom Daschle|daschle
+Tom Ridge
+Tom Vilsack|vilsack
+Tom Steyer|steyer
+Tom Hayden
+Tom Coburn|coburn
+Thom Tillis|tom tillis|tillis
+Thom Yorke|tom yorke|yorke
+Tom Colicchio|colicchio
+Tom Anderson|myspace tom
+Tom Sandoval|sandoval
+Tom Schwartz
+Colonel Tom Parker|tom parker
+Tom Mison
+Tom Bateman
+Tom Blyth
+Tom Hopper
+Tom Glynn-Carney|tom glynn carney
+Tom Sturridge|sturridge
+Tom Burke
+Tom Cullen
+Tom Mix
+Tom Bosley|bosley
+Tom Poston|poston
+Tom Smothers|tommy smothers
+Tom Snyder
+Tom Joyner|joyner
+Tom Verducci|verducci
+Tom Rinaldi|rinaldi
+Tom Jackson
+Tom Flores|flores
+Tom Moore
+Tom Crean|crean
+Tom Gugliotta|gugliotta
+Tom Chambers
+Tom Heinsohn|tommy heinsohn|heinsohn
+Tom Gola|gola
+Tom Brunansky|brunansky
+Tom Gordon|flash gordon
+Tom Henke|henke
+Tom Candiotti|candiotti
+Tom Browning
+Tom Kelly
+Tom Paciorek
+Tom Barrasso|barrasso
+Tom Wilson
+Tom Ricketts|ricketts
+Tom Benson
+Tom Gores|gores
+Tom Dwan|dwan
+Tom Aspinall|aspinall
+Tom Lawlor
+Tom Zbikowski|zbikowski
+Tom Boonen|boonen
+Tom Dumoulin|dumoulin
+Tom Pidcock|pidcock
+Tom Kristensen
+Tom Sneva|sneva
+Tom Curran
+Tom Latham
+Tom Curry
+Tom Heaton
+Tom Cleverley|cleverley
+Tom Finney|finney
+Tom Huddlestone|huddlestone
+Tom Ince
+Tom Davies
+Tom Cairney|cairney
+Tom Scott
+Tom Fletcher
+Tom Grennan|grennan
+Tom Walker
+Tom Odell|odell
+Tom Chaplin
+Tom Meighan
+Tom Hamilton
+Tom Johnston
+Tom Scholz|scholz
+Tom T. Hall|tom t hall
+Tom Paxton|paxton
+Tom Rush
+Tom Lehrer|lehrer
+Tom Verlaine|verlaine
+Tom Robinson
+Tom Bailey
+Tom Dumont|dumont
+Tom Higgenson
+Tom Keifer|keifer
+Tom Kaulitz|kaulitz
+Tom Misch|misch
+Tom Araya|araya
+Tom Fogerty
+Tom Stoppard|stoppard
+Tom Hooper
+Tom McCarthy
+Tom Tykwer|tykwer
+Tom Shadyac|shadyac
+Tom Holkenborg|junkie xl
+Tom Savini|savini
+Tom Fontana
+Tom Perrotta|perrotta
+Tom Robbins
+Tom Peters
+Tom Llamas|llamas
+Tom Costello
+Tom Skilling|skilling
+Tom Bradley
+Tom Menino|menino
+Tom Kean
+Tom Wolf
+Tom Corbett
+Tom Harkin|harkin
+Tom Carper|carper
+Tom Udall
+Tom Perez
+Tom Homan|homan
+Tom Price
+Tom Tancredo|tancredo
+Tom Suozzi|suozzi
+Tom McClintock|mcclintock
+Tom Foley
+Tom Lantos|lantos
+Tom Herman
+Tom Allen
+Tom Dempsey
+Tom Rathman|rathman
+Tom Nalen
+Tom Mack
+Tom Fears
+Tom Matte
+Tom Rafferty
+Tom Banks
+Tommy Tuberville|tuberville
+Tommy Thompson
+Tommy Chong|chong
+Tommy Davidson
+Tommy Wiseau|wiseau
+Tommy Shaw
+Tommy James
+Tommy Dorsey|dorsey
+Tommy John
+Tommy Pham|pham
+Tommy Edman|edman
+Tommy DeVito|devito
+Tommy Fleetwood|fleetwood
+Tommy Haas|haas
+Tommy Paul
+Tommy Morrison
+Tommy Fury
+Tommy Dreamer
+Tommy Maddox|maddox
+Tommy Kramer
+Tommy Tremble
+Tommy Amaker|amaker
+Tommy Lloyd
+Tommy Bowden
+Tommy Rees|rees
+Tommy Cooper
+Tommy Steele
+Tommy Emmanuel
+Tommy Stinson|stinson
+Tommy Ramone
+Tommy Thayer|thayer
+Tommy Moe
+Tommy Caldwell
+Tommy Kahnle|kahnle
+Tommy La Stella|la stella
+Tommy Hunter
+Tommy Milone|milone
+Tommy Davis
+Tommy Henrich|henrich
+Tommy Herr
+Tommy Nobis|nobis
+Tommy McDonald
+Tommy Armour|armour
+Tommy Bolt
+Tommy Aaron
+Tommy Robredo|robredo
+Tommy Hitchcock
+Tommy Burns
+Tommy Farr
+Tommy Gibbons
+Tommy Loughran|loughran
+Tommy Ford
+Tommy Kirk
+Tommy Rettig|rettig
+Tommy Sands
+Tommy Roe
+Tommy Cash
+Tommy Tune|tune
+Tommy Mottola|mottola
+Tommy Boyce
+Thomas Bangalter|bangalter
+Thomas Newman
+Thomas Tallis|tallis
+Thomas Arne
+Thomas Mars
+Thomas Anders
+Thomas Vinterberg|vinterberg
+Thomas Carter
+Thomas Schlamme|schlamme
+Thomas Kretschmann|kretschmann
+Thomas Sadoski|sadoski
+Thomas Ian Nicholas
+Thomas Dekker
+Thomas Doherty
+Thomas Barbusca
+Thomas F. Wilson|thomas f wilson
+Thomas Carlyle|carlyle
+Thomas Gray
+Thomas Mallory|thomas malory|malory
+Thomas Merton|merton
+Thomas Kuhn|kuhn
+Thomas Nagel|nagel
+Thomas Harris
+Thomas Keneally|keneally
+Thomas Bernhard
+Thomas Middleton
+Thomas Kyd|kyd
+Thomas Wyatt
+Thomas Cranmer|cranmer
+Thomas Wolsey|cardinal wolsey|wolsey
+Thomas Fairfax|fairfax
+Thomas Gage|gage
+Thomas Hooker
+Thomas Hutchinson
+Thomas Pinckney|pinckney
+Thomas Hart Benton
+Thomas Dewey|dewey
+Thomas Marshall
+Thomas Eagleton|eagleton
+Thomas Sankara|sankara
+Thomas Jackson|stonewall jackson
+Thomas Cook
+Thomas Crapper|crapper
+Thomas Newcomen|newcomen
+Thomas Telford|telford
+Thomas Young
+Thomas Huxley|huxley
+Thomas Hunt Morgan
+Thomas Watson|thomas j. watson
+Thomas Lipton|lipton
+Thomas Burberry|burberry
+Thomas Tull|tull
+Thomas Pesquet|pesquet
+Thomas Stafford
+Thomas Mattingly|ken mattingly
+Thomas Bach
+Thomas Bjorn|bjørn
+Thomas Pieters|pieters
+Thomas Detry|detry
+Thomas Enqvist|enqvist
+Thomas Johansson
+Thomas Muster|muster
+Thomas Voeckler|voeckler
+Thomas Frank
+Thomas Lemar|lemar
+Thomas Meunier|meunier
+Thomas Vermaelen|vermaelen
+Thomas Delaney
+Thomas Hitzlsperger|hitzlsperger
+Thomas Gravesen|gravesen
+Thomas Sorensen
+Thomas Hassler|hässler
+Thomas Vanek|vanek
+Thomas Chabot|chabot
+Thomas Greiss|greiss
+Thomas Robinson
+Thomas Welsh
+Thomas Castellanos
+Thomas Dimitroff|dimitroff
+Thomas Brown
+Thomas Hammock
+""", """
+Tom Sawyer
+Tom Riddle
+Tom Haverford
+Tom Cat|tom and jerry|tom from tom and jerry
+Thomas the Tank Engine
+Tommy Pickles
+Tommy Shelby|thomas shelby
+Tom Wambsgans
+Tom Buchanan
+Tom Joad
+Tom Bombadil
+Tom Nook
+Tom Servo
+Tommy Vercetti
+Thomas Magnum
+Tom Paris
+Tommy Oliver
+Tim Allen
+Tim Burton
+Tim Duncan
+Tim Tebow
+Tony Hawk
+Tony Stark
+Tobey Maguire
+Tom Thumb
+Tim McGraw
+Tommy Boy|tommy callahan
+Tom Hagen
+Tony Romo
+Timothee Chalamet|timothée chalamet
+Thor
+""")
+
+_rare_turn('Name a food or drink that starts with the letter T', FOOD, 'd_tfoods', """
+Taco|tacos
+Toast
+Tomato|tomatoes
+Turkey
+Tuna
+Tea
+Tater tots|tots
+Tortilla|tortillas
+Tortilla chips
+Tequila
+Tiramisu
+Tofu
+Tamale|tamales
+T-bone steak|t-bone|t bone
+Teriyaki|teriyaki chicken
+Tempura
+Taquitos|taquito
+Tostada|tostadas
+Torta
+Tikka masala
+Tandoori chicken|tandoori
+Thai tea|thai iced tea
+Tom yum|tom yum soup
+Tom kha|tom kha gai
+Tonkatsu
+Tteokbokki
+Takoyaki
+Tabbouleh|tabouli
+Tahini
+Tzatziki
+Tapenade
+Tapas
+Tapioca|tapioca pudding
+Tart|tarts
+Tarte Tatin
+Truffles|truffle
+Toffee
+Taffy|salt water taffy
+Tootsie Roll|tootsie rolls
+Twix
+Twizzlers
+Twinkie|twinkies
+Three Musketeers|3 musketeers
+Toblerone
+Tic Tac|tic tacs
+Trix
+Triscuit|triscuits
+Teddy Grahams
+Thin Mints
+Tagalongs
+Trefoils
+Toaster Strudel
+Totino's pizza rolls|totinos
+Tostitos
+Takis
+Tang
+Tab
+Tropicana
+Topo Chico
+Tecate
+Tanqueray
+Tito's|titos
+Tom Collins
+Tequila Sunrise
+Tonic water|tonic
+Toddy
+Tempranillo
+Tawny port
+Triple sec
+Turmeric
+Thyme
+Tarragon
+Tabasco
+Tartar sauce
+Tomato sauce
+Tomato soup
+Tomato juice
+Tomatillo|tomatillos
+Turnip|turnips
+Taro
+Tangerine|tangerines
+Tangelo
+Tamarind
+Tuna salad
+Tuna melt
+Tuna casserole|tuna noodle casserole
+Tuna sandwich
+Tuna steak
+Tuna tartare
+Turkey sandwich
+Turkey burger
+Turkey bacon
+Turkey leg|turkey legs
+Turkey club
+Turkey chili
+Tortellini
+Tagliatelle
+Tortilla soup
+Tri-tip|tri tip
+Tenderloin
+Top sirloin
+Tomahawk steak|tomahawk
+Tongue
+Tripe
+Trout
+Tilapia
+Turbot
+Tiger shrimp|tiger prawns
+Tater tot casserole
+Toasted ravioli
+Texas toast
+Trail mix
+Truffle fries
+Turnover|turnovers
+Tres leches|tres leches cake
+Torte
+Trifle
+Tea cakes|teacake
+Tim Tams|tim tam
+Timbits
+Turkish delight
+Turkish coffee
+Turtles|turtle cheesecake
+Tutti frutti
+Thousand Island dressing|thousand island
+Thai curry
+Thai basil chicken
+Tofu scramble
+Tempeh
+Tagine|tajine
+Tamago
+Tekka maki
+Temaki
+Tobiko
+Toro
+Tsukemen
+Tonkotsu ramen|tonkotsu
+Tantanmen
+Taiyaki
+Tanghulu
+Tangyuan|tang yuan
+Turon
+Tocino
+Tapsilog
+Tinga
+Tlayuda
+Tripas
+Taco salad
+Tamale pie
+Tourtiere|tourtière
+Toad in the hole
+Treacle tart|treacle
+Tattie scones
+Tea sandwiches
+Toast points
+Tzimmes
+Tahdig
+Taramasalata|tarama
+Tiropita
+Tuaca
+Tia Maria
+Tokaji|tokay
+Tap water
+Tart cherry juice
+Tootsie Pop|tootsie pops
+Trolli
+Toffifay
+Take 5
+Tastykake
+Toll House cookies|toll house
+Twice-baked potato|twice baked potatoes
+Tenders
+Thighs|chicken thighs
+Turkey sausage
+Turkey meatballs
+Turkey gravy
+Turkey pot pie
+Turkey jerky
+Turkey wrap
+Turkey dinner|thanksgiving turkey
+Tuna poke|tuna roll
+Tuna fish
+Tacos al pastor
+Taco pizza
+Taco soup
+Taco dip
+Tamari
+Tandoori naan
+Tangerine juice
+Tapioca pearls
+Taro milk tea|taro boba
+Tartare
+Tasso ham|tasso
+Tea biscuits
+Tempura shrimp
+Tennessee whiskey
+Teriyaki beef|teriyaki salmon|teriyaki sauce
+Texas chili
+Texas sheet cake
+Thai peanut noodles
+Thai fried rice
+Thin-crust pizza|thin crust pizza
+Thumbprint cookies
+Tiger nuts
+Tikka|chicken tikka
+Tilefish
+Tiramisu latte
+Toasted almonds
+Toasted bagel
+Toasted coconut
+Toasted marshmallow
+Toaster pastry|toaster pastries
+Toffee apple
+Tofu stir-fry|tofu stir fry
+Tomato basil soup
+Tomato bisque
+Tomato paste
+Tomato salad
+Tomato pie
+Tomato sandwich
+Tonic and lime
+Top ramen
+Tortas ahogadas
+Tortilla española|spanish tortilla|tortilla espanola
+Tostones
+Tournedos
+Triple-decker sandwich|triple decker
+Tropical punch
+Tropical smoothie
+Trout almondine
+Truffle oil
+Truffle mac and cheese
+Truffle pasta
+Tuile
+Tuna carpaccio
+Turkish bread
+Turkish tea
+Turmeric latte|turmeric tea
+Turnip greens
+Turtle soup
+Tuscan chicken
+Tuscan bread
+Twist cone|twist
+Twisted tea
+Tzatziki sauce
+""", """
+Pizza
+Burger|hamburger
+Chicken
+Apple
+Banana
+Bread
+Rice
+Egg|eggs
+Fish
+Cheese
+Cake
+Cookie
+Ice cream
+Bacon
+Fries|french fries
+Hot dog
+Steak
+Salad
+Soup
+Sandwich
+Pasta
+Water
+Coffee
+Beer
+Wine
+Milk
+Donut
+Pancakes
+Chips
+Sushi
+Doritos
+Dumplings
+""")
+
+_rare_turn('Name a US city or town that starts with the letter S', GEO, 'd_scities', """
+San Francisco
+Seattle
+San Diego
+San Antonio
+Sacramento
+St. Louis|saint louis|st louis
+Salt Lake City
+San Jose
+Savannah
+Santa Fe
+Scottsdale
+Syracuse
+Spokane
+Springfield
+Sioux Falls
+Scranton
+Sarasota
+Santa Barbara
+Santa Monica
+Santa Cruz
+Santa Ana
+Santa Clara
+Santa Rosa
+Salem
+Shreveport
+St. Paul|saint paul|st paul
+St. Petersburg|saint petersburg|st petersburg|st pete
+Stockton
+Stamford
+Schenectady
+South Bend
+Sedona
+Selma
+Seward
+Sitka
+Skagway
+Sheboygan
+Saginaw
+Sandusky
+Salinas
+San Bernardino
+San Mateo
+San Luis Obispo
+San Marcos
+San Angelo
+San Juan
+Sugar Land
+Spartanburg
+Sumter
+Statesboro
+Smyrna
+Sandy Springs
+Shawnee
+Stillwater
+Salina
+Sioux City
+St. Cloud|st cloud|saint cloud
+St. Joseph|st joseph
+St. Charles|st charles
+St. George|st george
+St. Augustine|st augustine|saint augustine
+Steamboat Springs
+Sun Valley
+Sandpoint
+Sparks
+Simi Valley
+Sunnyvale
+Sausalito
+Solvang
+Sonoma
+South Lake Tahoe
+Stowe
+Saratoga Springs|saratoga
+Sag Harbor
+Southampton
+Scarsdale
+Secaucus
+Summit
+Somerville
+Shelton
+Southington
+Silver Spring
+Salisbury
+Suffolk
+Staunton
+Stafford
+Sterling
+Springdale
+Searcy
+Starkville
+Southaven
+Slidell
+Sylacauga
+Sanford
+Sebring
+Stuart
+Sanibel
+Siesta Key
+Seaside
+St. Pete Beach
+Sunrise
+Spring Hill
+Smithfield
+Southern Pines
+Statesville
+Shelby
+Summerville
+Seneca
+Sevierville
+Shelbyville
+Somerset
+Shepherdsville
+Steubenville
+Strongsville
+Solon
+Sylvania
+Southfield
+Sterling Heights
+Sault Ste. Marie|sault ste marie|sault sainte marie
+St. Clair Shores|st clair shores
+Saugatuck
+Speedway
+Seymour
+Schaumburg
+Skokie
+Superior
+Stevens Point
+Sun Prairie
+Shakopee
+Sturgis
+Spearfish
+Scottsbluff
+Sapulpa
+Sherman
+Seguin
+Sweetwater
+Socorro
+Silver City
+Show Low
+Sierra Vista
+Surprise
+Sun City
+Sandy
+Spanish Fork
+Sheridan
+Sequim
+SeaTac|seatac
+Shoreline
+Snohomish
+Sisters
+Sunriver
+Susanville
+Santa Maria
+Santa Clarita
+San Clemente
+San Rafael
+San Leandro
+San Ramon
+Seal Beach
+South Pasadena
+State College
+Stroudsburg
+Shamokin
+Sharon
+Swarthmore
+Sleepy Hollow
+Smithtown
+Seneca Falls
+Skaneateles
+Saranac Lake
+St. Albans|st albans
+St. Johnsbury|st johnsbury
+Seabrook
+Scarborough
+Saco
+Skowhegan
+Sturbridge
+Stockbridge
+Sandwich
+Stonington
+Storrs
+South Padre Island|south padre
+San Benito
+San Juan Capistrano
+Santa Paula
+Santee
+Saratoga
+Seaside Heights
+Sea Isle City
+Stone Harbor
+Ship Bottom
+Spring Lake
+Sayreville
+Somers Point
+South Orange
+Scotch Plains
+Sparta
+Stony Brook
+Southold
+Shirley
+Seaford
+Saugus
+Scituate
+Sharon Springs
+Sudbury
+Swampscott
+Shrewsbury
+Southbridge
+South Hadley
+Souderton
+Sellersville
+Selinsgrove
+Sunbury
+Shippensburg
+Slippery Rock
+Sewickley
+Stow
+Shaker Heights
+Sidney
+Springboro
+Steelville
+Sikeston
+Sedalia
+Ste. Genevieve|ste genevieve|sainte genevieve
+St. Peters|st peters
+Sullivan
+Spencer
+Storm Lake
+Spirit Lake
+Sioux Center
+Sheldon
+Shenandoah
+South Sioux City
+Scott City
+Sabetha
+Shawnee Mission
+Stilwell
+Sallisaw
+Seminole
+Sand Springs
+Sulphur
+Shamrock
+Snyder
+Stephenville
+San Saba
+Schulenburg
+Sealy
+Spring
+Southlake
+Sachse
+Seagoville
+Sulphur Springs
+Shiner
+Sonora
+Santa Rosa Beach
+Sopchoppy
+Starke
+St. Marys|st marys
+St. Simons Island|st simons
+Sea Island
+Snellville
+Suwanee
+Sugar Hill
+Senoia
+Social Circle
+Swainsboro
+Sylvester
+Sandersville
+Simpsonville
+Surfside Beach
+Sullivan's Island|sullivans island
+Seabrook Island
+Southport
+Sunset Beach
+Surf City
+Swansboro
+Siler City
+Sylva
+Spruce Pine
+South Boston
+South Hill
+Smith Mountain Lake
+Strasburg
+Stephens City
+Shepherdstown
+Summersville
+South Charleston
+Shinnston
+Sistersville
+Scottsville
+Sewanee
+Soddy-Daisy|soddy daisy
+Signal Mountain
+Scottsboro
+Saraland
+Spanish Fort
+Slapout
+Senatobia
+St. Francisville|st francisville
+St. Martinville|st martinville
+Springhill
+Sterlington
+Stuttgart
+Siloam Springs
+Sherwood
+""", """
+New York|new york city
+Los Angeles
+Chicago
+Houston
+Miami
+Boston
+Denver
+Dallas
+Atlanta
+Phoenix
+Detroit
+Philadelphia
+Nashville
+Portland
+Austin
+Charlotte
+Cincinnati
+Cleveland
+Chattanooga
+Columbus
+Sydney
+Seoul
+Shanghai
+Singapore
+Stockholm
+Sao Paulo|são paulo
+Santiago
+Sapporo
+Seville
+Salzburg
+Saskatoon
+South Carolina
+South Dakota
+""")
+
+_rare_turn('Name something you would find in a hotel room', MIX, 'd_hotelroom', """
+Bed|beds
+TV|television
+Pillows|pillow
+Towels|towel
+Mini fridge|minibar|mini bar|fridge|refrigerator
+Bible|gideon bible
+Shampoo|toiletries|conditioner
+Soap|bar of soap
+Key card|room key|key
+Phone|telephone
+Desk
+Chair
+Lamp|lamps
+Closet
+Hangers
+Iron
+Ironing board
+Hair dryer|blow dryer|hairdryer
+Coffee maker|coffee machine|keurig
+Safe
+Bathroom
+Shower
+Bathtub|tub
+Toilet
+Sink
+Mirror
+Sheets|linens
+Blanket|comforter|bedspread|duvet
+Nightstand|bedside table|night stand
+Alarm clock|clock|clock radio
+Remote|remote control|tv remote
+Curtains|drapes|blackout curtains
+Window|windows|view
+Air conditioner|ac|air conditioning|heater
+Thermostat
+Luggage rack
+Suitcase|luggage|bags
+Do Not Disturb sign|do not disturb
+Room service menu|menu|room service
+Notepad|notepad and pen|stationery
+Pen
+Ice bucket
+Glasses|cups|plastic cups
+Robe|bathrobe
+Slippers
+Dresser|drawers
+Couch|sofa|pull-out sofa|sofa bed
+Microwave
+Wi-Fi|wifi|wifi password
+Art|painting|pictures|artwork
+Carpet|rug
+Door
+Peephole
+Deadbolt|chain lock|lock|latch
+Fire escape map|evacuation map|fire exit map
+Smoke detector|smoke alarm
+Sprinkler
+Tissues|kleenex|tissue box
+Toilet paper
+Lotion
+Shower cap
+Sewing kit
+Shoe shine|shoe mitt|shoe horn
+Laundry bag|dry cleaning bag
+Coffee|tea bags|tea|coffee pods
+Water bottles|bottled water
+Snacks|minibar snacks
+Mints|chocolate on the pillow|chocolate|mint on the pillow
+Housekeeping|maid|housekeeper
+Balcony|patio
+Kitchenette|kitchen
+Jacuzzi|hot tub|whirlpool tub
+Extra pillows|extra blanket
+Rollaway bed|cot
+Crib
+Headboard
+Mattress
+Bedbugs|bed bugs
+Light switch|lights|light
+Outlets|usb ports|outlet
+Charger|phone charger
+Guest directory|binder|hotel guide
+Channel guide|tv guide
+Pay-per-view|movies
+Phone book
+Magazines|magazine
+Brochures|pamphlets
+Trash can|wastebasket|garbage can
+Full-length mirror
+Vanity
+Makeup mirror
+Bath mat
+Shower curtain
+Washcloths|washcloth
+Hand towels|hand towel
+Towel rack
+Scale
+Ottoman
+Armchair|recliner
+Coffee table
+Table
+Corkscrew|bottle opener
+Wine glasses
+Coffee mugs|mugs
+Stirrers|sugar packets|creamer
+Kettle|electric kettle
+Connecting door|adjoining door
+Floor lamp
+Ceiling fan|fan
+Envelope|envelopes
+Postcards
+Dry-cleaning form|laundry form
+Comment card
+Tip|tip for housekeeping
+Room number
+Luggage tags
+Bench|luggage bench
+Bed skirt|bed runner
+Throw pillows
+Mouthwash
+Toothbrush|toothpaste|dental kit
+Razor|shaving kit
+Cotton balls|q-tips|cotton swabs
+Makeup remover wipes
+Body wash|shower gel
+Bath salts|bubble bath
+Hand soap
+Soap dish
+Toilet brush
+Plunger
+Bidet
+Heat lamp
+Exhaust fan
+Towel warmer
+Hooks|robe hook
+Umbrella
+Flashlight
+Yoga mat
+Bluetooth speaker|speaker
+iPad|tablet
+Docking station
+Ethernet cable
+Desk lamp
+Desk chair|office chair
+Welcome letter|welcome note
+Fruit basket|welcome basket
+Champagne|wine
+Flowers|vase
+Plant
+Minibar price list|price list
+Breakfast card|breakfast door hanger
+Newspaper
+Checkout time|checkout card
+Green card|towel reuse card
+Energy card slot|key card slot
+Sliding door
+Screen door
+Blinds|shades
+Sheer curtains
+Murphy bed
+Bunk beds
+Daybed
+Chaise lounge|chaise
+Loveseat
+Dining table
+Bar stools
+Stove|stovetop
+Dishwasher
+Dishes|plates|silverware
+Toaster
+Pots and pans
+Dish soap
+Paper towels
+Fireplace
+Washer and dryer
+Game console
+DVD player
+Radio
+Carbon monoxide detector
+Fire extinguisher
+Emergency exit sign
+Door stopper|door stop
+Door hanger
+Doorbell
+Keyhole
+Welcome mat
+Stains|stain
+Hair|stray hair
+Dust
+Previous guest's stuff|lost items
+""", """
+Lawn mower
+Car
+Swing set
+Cow
+Tractor
+Chalkboard
+Pulpit
+Treadmill
+Swimming pool|pool
+Lobby
+Elevator
+Front desk
+Concierge
+Buffet
+Parking garage
+Slot machine
+Cash register
+Grill
+Campfire
+Tent
+Garage
+Attic
+Basement
+Barn
+Altar
+Scoreboard
+Referee
+Shopping cart
+Gas pump
+Operating table
+""")
+
+_rare_turn('Name a song with a number in its title', 'Music', 'd_numbersongs', """
+99 Problems
+9 to 5|nine to five
+One|one by u2|one by metallica
+Summer of '69|summer of 69
+1999
+867-5309/Jenny|867-5309|8675309|jenny
+99 Luftballons|99 red balloons
+50 Ways to Leave Your Lover|fifty ways to leave your lover
+7 Rings|seven rings
+Seven Nation Army
+One Dance
+Two Princes
+Three Little Birds
+Take Five
+Mambo No. 5|mambo number 5|mambo number five
+Love Potion No. 9|love potion number 9
+Eight Days a Week
+When I'm Sixty-Four|when i'm 64|when im 64
+Sixteen Tons|16 tons
+Sweet Sixteen
+Sixteen Candles|16 candles
+Edge of Seventeen|edge of 17
+At Seventeen
+18 and Life
+I'm Eighteen|eighteen|im eighteen
+Hey Nineteen
+19th Nervous Breakdown
+21 Guns
+22
+24K Magic
+25 or 6 to 4
+Pennsylvania 6-5000
+One Way or Another
+One More Night
+One More Time
+One Thing
+One Love
+One Week
+One of Us
+One Headlight
+One Step Closer
+One Last Time
+One Call Away
+One Sweet Day
+One Moment in Time
+One Bourbon, One Scotch, One Beer|one bourbon one scotch one beer
+One Is the Loneliest Number
+Just the Two of Us
+It Takes Two
+Two Tickets to Paradise
+Two Out of Three Ain't Bad|two out of three aint bad
+Two of Us
+Tea for Two
+2 Become 1|two become one
+Two Hearts
+Three Times a Lady
+Three Is a Magic Number
+Knock Three Times
+3AM|3 am
+Three Wooden Crosses
+Gimme Three Steps
+4 Minutes|four minutes
+FourFiveSeconds|four five seconds
+Fourth of July|4th of july
+It's Five O'Clock Somewhere|five o'clock somewhere|5 o'clock somewhere|its 5 oclock somewhere
+I'm Gonna Be (500 Miles)|500 miles|five hundred miles|i would walk 500 miles
+Five to One
+Six Days on the Road
+6 Foot 7 Foot
+Seven Bridges Road
+7 Years|seven years
+Seven Days
+7 Things
+Seven Spanish Angels
+Eight Miles High
+#9 Dream|number 9 dream
+Revolution 9|revolution number 9
+Nine in the Afternoon
+Cloud Nine|cloud 9
+Perfect 10|perfect ten
+10,000 Hours|10000 hours|ten thousand hours
+A Thousand Miles|1000 miles
+A Thousand Years
+100 Years|a hundred years
+1985
+1979
+December, 1963 (Oh, What a Night)|december 1963|oh what a night
+Disco 2000
+In the Year 2525|2525
+2112
+Year 3000
+1, 2 Step|one two step|1 2 step
+1234|1 2 3 4|one two three four
+1-2-3|one two three
+Sixteen Going on Seventeen
+Seventy-Six Trombones|76 trombones
+The Twelve Days of Christmas|12 days of christmas|twelve days of christmas
+We Three Kings
+I Saw Three Ships
+Fifteen|15
+Twenty-Five Miles|25 miles
+25 Minutes to Go
+Thirty-Three|33
+'39|39
+45
+Forty Hour Week|40 hour week
+40 Oz. to Freedom|40 oz to freedom
+Fifty-Mission Cap
+Sixty Minute Man|60 minute man
+Route 66|get your kicks on route 66
+Highway 61 Revisited|highway 61
+Rocket 88
+Rainy Day Women #12 & 35|rainy day women
+Engine Number 9|engine engine number 9
+Beechwood 4-5789
+634-5789
+Positively 4th Street
+A Fifth of Beethoven|fifth of beethoven
+6th Avenue Heartache|sixth avenue heartache
+Seven Wonders
+Seventh Son
+Eight Second Ride|8 second ride
+Ten Years Gone
+12:51
+Twelve Thirty|12:30
+Thirteen|13
+15 Minutes
+17
+17 Again
+Eighteen Wheels and a Dozen Roses
+19|nineteen
+20 Good Reasons
+20th Century Boy
+21 Questions
+21st Century Schizoid Man
+24 Hours from Tulsa|twenty-four hours from tulsa
+Five Years
+One Hundred Ways|100 ways
+100 Bad Days
+100 Miles and Runnin'|100 miles and running
+A Million Dreams|million dreams
+Million Reasons
+If I Had $1000000|if i had a million dollars|if i had 1000000
+A Million Love Songs
+One in a Million
+Million Dollar Man
+Zero
+Less Than Zero
+Zero to Hero
+Love Me Two Times
+Third Rate Romance
+Three Lions
+3|three by britney spears
+Four Out of Five
+Four Walls
+5:15
+Five Foot Two, Eyes of Blue|five foot two eyes of blue
+Six Months in a Leaky Boat
+7|seven by prince
+Seven By Jung Kook
+Seven Seas of Rhye
+Seven Drunken Nights
+9 Crimes
+Nine Million Bicycles|9 million bicycles
+Ten Feet Tall
+10538 Overture
+1 Thing|one thing by amerie
+One Time
+One Kiss
+One Right Now
+One Too Many
+One Man Band
+One Number Away
+One Margarita
+One of Them Girls
+One Thing Right
+One Hell of an Amen
+One More Day
+One More Light
+One More Try
+One More Chance
+One Night in Bangkok
+One Night Only
+One Night Stand
+One Tin Soldier
+One Fine Day
+One Vision
+One Wish
+One Minute Man
+One Piece at a Time
+One Toke Over the Line
+One Particular Harbour
+One Day More
+One Day
+One Step Beyond
+One Step at a Time
+One Step Up
+One in the Same|one and the same
+One Man Army
+One Mic
+One Shot
+One Call
+The One I Love
+The One That Got Away
+You're the One That I Want|youre the one that i want
+Number One|no. 1
+We're Number One
+One on One
+Two Is Better Than One
+2 On|two on
+Two Black Cadillacs
+Two Pina Coladas|two piña coladas
+Two Steps Behind
+Two Less Lonely People in the World
+Two Weeks
+Two Doors Down
+Two Dozen Roses
+Two Ghosts
+Two Divided by Love
+Two of Hearts
+Two Occasions
+Two Sparrows in a Hurricane
+Two Tribes
+Three Marlenas
+Three Chords and the Truth
+Three Nights
+Three Empty Words
+Three Days
+Three Libras
+3 Peat
+Three Coins in the Fountain
+Four Strong Winds
+Four Sticks
+Four Seasons in One Day
+4 Your Eyez Only|for your eyes only by j cole
+4:44
+4th of July, Asbury Park (Sandy)
+Four in the Morning|4 in the morning
+Four Leaf Clover
+4 Ever|4ever
+5 Years Time|five years time
+Five Minutes
+Five More Minutes
+Five More Hours
+Five Feet High and Rising
+Five Guys Named Moe
+Five Colours in Her Hair
+5-4-3-2-1
+Five Get Over Excited
+High 5 (Rock the Catskills)
+6 Underground|six underground
+6 Inch|six inch
+Six Feet Under
+Six Feet Apart
+6's to 9's
+6'1"
+Six Pack Summer
+Six String Orchestra
+Six Degrees of Separation
+7/11
+7 Summers|seven summers
+7 Days|seven days by craig david
+Seven Years in Tibet
+7 and 7 Is
+Seventeen Forever
+Seven Minutes in Heaven
+Seven Little Girls Sitting in the Backseat
+8 Letters
+Eight Easy Steps
+8 Mile
+8 Out of 10
+Eight Line Poem
+Figure 8
+9 to 5 (Morning Train)|morning train
+9 Lives
+Nine Lives
+Ten Duel Commandments
+Ten Rounds with Jose Cuervo
+10/10
+Ten Storey Love Song
+11 Minutes
+Eleven
+11:11
+12 Bar Bruise
+Twelve Gates to the City
+13 Beaches
+14 Years
+Fourteen Carat Mind
+15 Step
+Fifteen Minutes
+16|sixteen by ellie goulding
+16 Shots
+Sixteen Blue
+Strawberry Letter 23
+Seventeen|seventeen by winger
+17 Days
+18|eighteen by one direction
+18 til I Die|18 till i die
+18 Wheeler
+Nineteen Hundred and Eighty-Five|1985 by wings
+19 Somethin'|19 something
+19 You + Me
+20 Dollar Nose Bleed
+Twenty Years
+20/20
+21|twenty one
+21 Things I Want in a Lover
+22 (Over Soon)
+22 Acacia Avenue
+23
+24|twenty four
+24 Hours
+24/7
+24 Frames
+25 Lighters
+26
+27|twenty seven
+28
+29 Palms
+29
+30 for 30
+'03 Bonnie & Clyde|03 bonnie and clyde
+32 Flavors
+34+35
+4 Seasons of Loneliness
+40|forty by u2
+40 Day Dream
+42
+44 More
+45 RPM
+4:20
+50 Ways to Say Goodbye
+5:19
+52 Girls
+53rd & 3rd
+57 Channels (And Nothin' On)|57 channels
+65 Love Affair
+74-75
+78 Eatonwood Green
+88 Lines About 44 Women
+96 Tears
+97 Bonnie & Clyde
+98.6
+99|ninety-nine
+99 Miles from L.A.
+99.9% Sure (I've Never Been Here Before)
+100 Letters
+1000 Times
+1000 Nights
+1,000 Doors
+A Thousand Times
+1001 Nights
+1901
+1921
+1941
+1950
+1957
+1969
+1973
+1977
+1980
+1983
+1984
+1987
+1991
+1994
+1996
+1997
+2002
+2 Phones
+2 Legit 2 Quit|too legit to quit
+2 of Amerikaz Most Wanted
+3 Nights
+3005
+6 God
+8 Ball
+10 Freaky Girls
+100 Grand
+1 Step Forward, 3 Steps Back
+2step|2 step
+80s Mercedes
+90s Country
+'98 Braves|98 braves
+A Thousand Bad Times
+Ten Thousand Words
+Million Years Ago
+A Million Miles Away
+Million Dollar Baby
+Billion Dollar Babies
+Trois Gymnopédies|gymnopedie no. 1
+Symphony No. 5|beethoven's fifth|beethovens 5th|fifth symphony
+Symphony No. 9|beethoven's ninth
+Piano Concerto No. 1
+Brandenburg Concerto No. 3
+Hungarian Dance No. 5
+Hungarian Rhapsody No. 2
+Nocturne No. 2|nocturne op. 9 no. 2
+1812 Overture
+4'33"|4 33
+""", """
+Bohemian Rhapsody
+Hey Jude
+Yesterday
+Thriller
+Billie Jean
+Shake It Off
+Imagine
+Stairway to Heaven
+Hotel California
+Sweet Caroline
+Don't Stop Believin'|dont stop believin
+Smells Like Teen Spirit
+Purple Rain
+Rolling in the Deep
+Hello
+Uptown Funk
+Happy
+Let It Be
+Dancing Queen
+Livin' on a Prayer|livin on a prayer
+Sweet Child o' Mine|sweet child of mine
+Wonderwall
+Respect
+Baby
+Bad Guy
+Blinding Lights
+Old Town Road
+Africa
+Piano Man
+American Pie
+""")

@@ -1005,3 +1005,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
   | d27 TV mom/dad, banimals, mfoods, playground/park, wnames | d28 famous Toms, tfoods, US city starting with S, hotel room, song with a number
   | d29 manimals, US city starting with C, movie theater, song with a man's name, TV show with a person's name | d30 famous Davids, restaurant, one-word song title, movie with a person's name, swimming pool
   | d31 panimals, song title that is a question, movie with an animal in title, one-word TV title, cruise ship | d32 famous Jennifers/Jessicas, band with The, movie with a place in title, gas station, baseball game.
+
+## Build 156 - Daily Rare days 25-26 (20-21 Jan)
+- d25: nnames, chrises, bfoods, concert, foreigncars. d26: pnames, before1900, holidays, footballgame, kidsbooks. 30 questions left (days 27-32).
+- LESSON: do not type note fragments inside lists ("X is not listed|alias"). Grep the body for 'is not|twice|listed' before mkday.
