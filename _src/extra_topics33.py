@@ -1415,6 +1415,314 @@ Mo Bamba (Sheck Wes)|mo bamba|sheck wes
 Gucci Gang (Lil Pump)|gucci gang|lil pump
 Astronaut in the Ocean (Masked Wolf)|astronaut in the ocean|masked wolf
 Mood (24kGoldn)|mood|24kgoldn
+I Ran (So Far Away) (A Flock of Seagulls)|a flock of seagulls
+Too Shy (Kajagoogoo)|too shy|kajagoogoo
+Der Kommissar (After the Fire)|der kommissar|after the fire
+We're Not Gonna Take It (Twisted Sister)|we're not gonna take it|were not gonna take it|twisted sister
+Cum On Feel the Noize (Quiet Riot)|cum on feel the noize|quiet riot
+Puttin' on the Ritz (Taco)|puttin' on the ritz|puttin on the ritz|taco
+The Humpty Dance (Digital Underground)|the humpty dance|humpty dance|digital underground
+Whoot, There It Is (95 South)|whoot, there it is|whoot there it is|95 south
+Blue Monday (Orgy)|blue monday|orgy
+Chasing Cars (Snow Patrol)|chasing cars|snow patrol
+The Fox (What Does the Fox Say?) (Ylvis)|the fox (what does the fox say?)
+Am I Wrong (Nico & Vinz)|am i wrong|nico & vinz|nico and vinz
+Little Talks (Of Monsters and Men)|little talks|of monsters and men
+Tonight Tonight (Hot Chelle Rae)|tonight tonight|hot chelle rae
+Stolen Dance (Milky Chance)|stolen dance|milky chance
+Sail (Awolnation)|sail|awolnation
+Dance Monkey (Tones and I)|dance monkey|tones and i
+abcdefu (Gayle)|abcdefu|gayle
+In the Summertime (Mungo Jerry)|in the summertime|mungo jerry
+Venus (Shocking Blue)|venus|shocking blue
+Na Na Hey Hey Kiss Him Goodbye (Steam)|na na hey hey kiss him goodbye|na na hey hey|steam
+In the Year 2525 (Zager and Evans)|in the year 2525|zager and evans|zager & evans
+Sugar, Sugar (The Archies)|sugar, sugar|sugar sugar|the archies|archies
+Turn the Beat Around (Vicki Sue Robinson)|turn the beat around|vicki sue robinson
+Billy Don't Be a Hero (Bo Donaldson and the Heywoods)|billy don't be a hero|billy dont be a hero|bo donaldson and the heywoods|paper lace
+The Night Chicago Died (Paper Lace)|the night chicago died|night chicago died
+Dancing in the Moonlight (King Harvest)|dancing in the moonlight|king harvest
+Stuck in the Middle with You (Stealers Wheel)|stuck in the middle with you|stealers wheel
+Magic (Pilot)|pilot
+Black Betty (Ram Jam)|black betty|ram jam
+Love Is in the Air (John Paul Young)|love is in the air|john paul young
+Mexican Radio (Wall of Voodoo)|mexican radio|wall of voodoo
+Our House (Madness)|our house|madness
+Major Tom (Coming Home) (Peter Schilling)|major tom (coming home)|major tom|peter schilling
+Tarzan Boy (Baltimora)|tarzan boy|baltimora
+Obsession (Animotion)|obsession|animotion
+The Future's So Bright, I Gotta Wear Shades (Timbuk3)|the future's so bright, i gotta wear shades|the futures so bright i gotta wear shades|future's so bright|timbuk3|timbuk 3
+Life in a Northern Town (The Dream Academy)|life in a northern town|the dream academy|dream academy
+Break My Stride (Matthew Wilder)|break my stride|matthew wilder
+In a Big Country (Big Country)|in a big country|big country
+Voices Carry ('Til Tuesday)|voices carry|'til tuesday|til tuesday
+Shattered Dreams (Johnny Hates Jazz)|shattered dreams|johnny hates jazz
+Keep Your Hands to Yourself (Georgia Satellites)|keep your hands to yourself|georgia satellites|the georgia satellites
+Pump Up the Volume (M/A/R/R/S)|pump up the volume|m/a/r/r/s|marrs
+Just Got Lucky (JoBoxers)|just got lucky|joboxers
+I Know What Boys Like (The Waitresses)|i know what boys like|the waitresses|waitresses
+Valley Girl (Frank Zappa and Moon Zappa)|valley girl|frank zappa and moon zappa|moon zappa
+Pac-Man Fever (Buckner & Garcia)|pac-man fever|pac man fever|buckner & garcia|buckner and garcia
+The Curly Shuffle (Jump 'N the Saddle)|the curly shuffle|curly shuffle|jump 'n the saddle|jump n the saddle
+Fish Heads (Barnes & Barnes)|fish heads|barnes & barnes|barnes and barnes
+Dominique (The Singing Nun)|dominique|the singing nun|singing nun
+They're Coming to Take Me Away, Ha-Haaa! (Napoleon XIV)|they're coming to take me away, ha-haaa!|theyre coming to take me away|napoleon xiv|napoleon xiv
+The Purple People Eater (Sheb Wooley)|the purple people eater|purple people eater|sheb wooley
+Alley Oop (The Hollywood Argyles)|alley oop|the hollywood argyles|hollywood argyles
+96 Tears (? and the Mysterians)|96 tears|? and the mysterians|question mark and the mysterians
+Wooly Bully (Sam the Sham and the Pharaohs)|wooly bully|sam the sham and the pharaohs|sam the sham
+Double Shot (Of My Baby's Love) (Swingin' Medallions)|double shot (of my baby's love)|double shot|swingin' medallions|swingin medallions
+Psychotic Reaction (Count Five)|psychotic reaction|count five
+Friday on My Mind (The Easybeats)|friday on my mind|the easybeats|easybeats
+Green Tambourine (The Lemon Pipers)|green tambourine|the lemon pipers|lemon pipers
+Fire (The Crazy World of Arthur Brown)|fire|the crazy world of arthur brown|arthur brown
+In-A-Gadda-Da-Vida (Iron Butterfly)|in-a-gadda-da-vida|in a gadda da vida|iron butterfly
+Something in the Air (Thunderclap Newman)|something in the air|thunderclap newman
+Israelites (Desmond Dekker)|israelites|desmond dekker
+O-o-h Child (The Five Stairsteps)|o-o-h child|ooh child|the five stairsteps|five stairsteps
+Ride Captain Ride (Blues Image)|ride captain ride|blues image
+Vehicle (The Ides of March)|vehicle|the ides of march|ides of march
+Signs (Five Man Electrical Band)|signs|five man electrical band
+One Toke Over the Line (Brewer & Shipley)|one toke over the line|brewer & shipley|brewer and shipley
+Mr. Big Stuff (Jean Knight)|mr. big stuff|mr big stuff|jean knight
+Hot Rod Lincoln (Commander Cody)|hot rod lincoln|commander cody|commander cody and his lost planet airmen
+Popcorn (Hot Butter)|popcorn|hot butter
+Hold Your Head Up (Argent)|hold your head up|argent
+Why Can't We Live Together (Timmy Thomas)|why can't we live together|why cant we live together|timmy thomas
+Dueling Banjos (Eric Weissberg)|dueling banjos|eric weissberg
+Radar Love (Golden Earring)|radar love|golden earring
+Rock the Boat (The Hues Corporation)|rock the boat|the hues corporation|hues corporation
+Beach Baby (The First Class)|beach baby|the first class|first class
+Life Is a Rock (But the Radio Rolled Me) (Reunion)|life is a rock (but the radio rolled me)|life is a rock|reunion
+Shame, Shame, Shame (Shirley & Company)|shame, shame, shame|shame shame shame|shirley & company|shirley and company
+How Long (Ace)|how long|ace
+Fly, Robin, Fly (Silver Convention)|fly, robin, fly|fly robin fly|silver convention
+Sky High (Jigsaw)|sky high|jigsaw
+Feelings (Morris Albert)|feelings|morris albert
+Wildfire (Michael Martin Murphey)|wildfire|michael martin murphey
+Chevy Van (Sammy Johns)|chevy van|sammy johns
+Moonlight Feels Right (Starbuck)|moonlight feels right|starbuck
+Undercover Angel (Alan O'Day)|undercover angel|alan o'day|alan oday
+Float On (The Floaters)|float on|the floaters|floaters
+Telephone Man (Meri Wilson)|telephone man|meri wilson
+Thunder Island (Jay Ferguson)|thunder island|jay ferguson
+Baby Come Back (Player)|baby come back|player
+Driver's Seat (Sniff 'n' the Tears)|driver's seat|drivers seat|sniff 'n' the tears|sniff n the tears
+Born to Be Alive (Patrick Hernandez)|born to be alive|patrick hernandez
+Makin' It (David Naughton)|makin' it|makin it|david naughton
+Pilot of the Airwaves (Charlie Dore)|pilot of the airwaves|charlie dore
+Steal Away (Robbie Dupree)|steal away|robbie dupree
+Into the Night (Benny Mardones)|into the night|benny mardones
+Sausalito Summernight (Diesel)|sausalito summernight|diesel
+Harden My Heart (Quarterflash)|harden my heart|quarterflash
+Genius of Love (Tom Tom Club)|genius of love|tom tom club
+Words (Missing Persons)|words|missing persons
+I Want Candy (Bow Wow Wow)|i want candy|bow wow wow
+Da Da Da (Trio)|da da da|trio
+Always Something There to Remind Me (Naked Eyes)|always something there to remind me|naked eyes
+Whirly Girl (Oxo)|whirly girl|oxo
+Slipping Away (Dave Edmunds)|slipping away|dave edmunds
+The Politics of Dancing (Re-Flex)|the politics of dancing|politics of dancing|re-flex|re flex
+One Night in Bangkok (Murray Head)|one night in bangkok|murray head
+We Don't Have to Take Our Clothes Off (Jermaine Stewart)|we don't have to take our clothes off|jermaine stewart
+St. Elmo's Fire (Man in Motion) (John Parr)|st. elmo's fire (man in motion)|st elmos fire|man in motion|john parr
+Axel F (Harold Faltermeyer)|harold faltermeyer
+Miami Vice Theme (Jan Hammer)|miami vice theme|jan hammer
+Party All the Time (Eddie Murphy)|party all the time|eddie murphy
+Rumors (Timex Social Club)|rumors|timex social club
+Two of Hearts (Stacey Q)|two of hearts|stacey q
+Heartbeat (Don Johnson)|heartbeat|don johnson
+I Wanna Be a Cowboy (Boys Don't Cry)|i wanna be a cowboy|boys don't cry|boys dont cry
+(I Just) Died in Your Arms (Cutting Crew)|(i just) died in your arms|died in your arms|i just died in your arms|cutting crew
+Heart and Soul (T'Pau)|heart and soul|t'pau|tpau
+What I Am (Edie Brickell & New Bohemians)|what i am|edie brickell & new bohemians|edie brickell
+Hippychick (Soho)|hippychick|soho
+There She Goes (The La's)|there she goes|the la's|the las|la's
+Right Here, Right Now (Jesus Jones)|right here, right now|right here right now|jesus jones
+The One and Only (Chesney Hawkes)|the one and only|one and only|chesney hawkes
+Dizz Knee Land (Dada)|dizz knee land|dada
+Three Little Pigs (Green Jelly)|three little pigs|green jelly
+Cannonball (The Breeders)|cannonball|the breeders|breeders
+Possum Kingdom (Toadies)|possum kingdom|toadies
+Cantaloop (Flip Fantasia) (Us3)|cantaloop (flip fantasia)|cantaloop|us3
+Mmm Mmm Mmm Mmm (Crash Test Dummies)|mmm mmm mmm mmm|crash test dummies
+You Gotta Be (Des'ree)|you gotta be|des'ree|desree
+Missing (Everything but the Girl)|missing|everything but the girl
+Standing Outside a Broken Phone Booth with Money in My Hand (Primitive Radio Gods)|standing outside a broken phone booth with money in my hand|primitive radio gods
+In the Meantime (Spacehog)|in the meantime|spacehog
+Popular (Nada Surf)|popular|nada surf
+Your Woman (White Town)|your woman|white town
+Brimful of Asha (Cornershop)|brimful of asha|cornershop
+Ready to Go (Republica)|ready to go|republica
+Zoot Suit Riot (Cherry Poppin' Daddies)|zoot suit riot|cherry poppin' daddies|cherry poppin daddies
+The Impression That I Get (The Mighty Mighty Bosstones)|the impression that i get|impression that i get|the mighty mighty bosstones|mighty mighty bosstones
+Inside Out (Eve 6)|inside out|eve 6
+Got You (Where I Want You) (The Flys)|got you (where i want you)|got you where i want you|the flys|flys
+Crush (Jennifer Paige)|crush|jennifer paige
+Kiss the Rain (Billie Myers)|kiss the rain|billie myers
+Follow Me (Uncle Kracker)|follow me|uncle kracker
+The Ketchup Song (Aserejé) (Las Ketchup)|the ketchup song (aserejé)|ketchup song|asereje|las ketchup
+Dragostea Din Tei (O-Zone)
+Collide (Howie Day)|collide|howie day
+It's Goin' Down (Yung Joc)|it's goin' down|its goin down|yung joc
+Throw Some D's (Rich Boy)|throw some d's|throw some ds|rich boy
+Stanky Legg (GS Boyz)|stanky legg|gs boyz
+You're a Jerk (New Boyz)|you're a jerk|youre a jerk|new boyz
+Gas Pedal (Sage the Gemini)|gas pedal|sage the gemini
+Hit the Quan (iLoveMemphis)|hit the quan|ilovememphis|ilovememphis|i love memphis
+Juju on That Beat (Zay Hilfigerrr & Zayion McCall)|juju on that beat|juju on that beat (tz anthem)|zay hilfigerrr & zayion mccall|zay hilfigerrr
+Rolex (Ayo & Teo)|rolex|ayo & teo|ayo and teo
+Ransom (Lil Tecca)|ransom|lil tecca
+Roxanne (Arizona Zervas)|roxanne|arizona zervas
+Lottery (Renegade) (K Camp)|lottery (renegade)|lottery|renegade|k camp
+Whoopty (CJ)|whoopty|cj
+Beat Box (SpotemGottem)|beat box|spotemgottem|spotemgottem
+Put Your Records On (Corinne Bailey Rae)|put your records on|corinne bailey rae
+New Soul (Yael Naim)|new soul|yael naim
+Young Folks (Peter Bjorn and John)|young folks|peter bjorn and john
+Sweet Disposition (The Temper Trap)|sweet disposition|the temper trap|temper trap
+Home (Edward Sharpe and the Magnetic Zeros)|home|edward sharpe and the magnetic zeros|edward sharpe
+Too Close (Alex Clare)|too close|alex clare
+I Love It (Icona Pop)|i love it|icona pop
+Cups (When I'm Gone) (Anna Kendrick)|cups (when i'm gone)
+Classic (MKTO)|classic|mkto
+Geronimo (Sheppard)|geronimo|sheppard
+Renegades (X Ambassadors)|renegades|x ambassadors
+Fight Song (Rachel Platten)|fight song|rachel platten
+7 Years (Lukas Graham)|7 years|lukas graham
+Feel It Still (Portugal. The Man)|feel it still|portugal. the man|portugal the man
+Death Bed (Coffee for Your Head) (Powfu)|death bed (coffee for your head)|death bed|powfu
+Supalonely (Benee)|supalonely|benee
+Blueberry Faygo (Lil Mosey)|blueberry faygo|lil mosey
+Buss It (Erica Banks)|buss it|erica banks
+Fancy Like (Walker Hayes)|fancy like|walker hayes
+Meet Me at Our Spot (The Anxiety)|meet me at our spot|the anxiety|willow and tyler cole
+Rich Men North of Richmond (Oliver Anthony)|rich men north of richmond|oliver anthony
+Lil Boo Thang (Paul Russell)|lil boo thang|paul russell
+Million Dollar Baby (Tommy Richman)|million dollar baby|tommy richman
+Tweaker (GELO)|tweaker|gelo|gelo|liangelo ball
+Teen Angel (Mark Dinning)|teen angel|mark dinning
+Last Kiss (J. Frank Wilson and the Cavaliers)|last kiss|j. frank wilson and the cavaliers|j frank wilson
+Tell Laura I Love Her (Ray Peterson)|tell laura i love her|ray peterson
+Angel of the Morning (Merrilee Rush)|angel of the morning|merrilee rush
+Harper Valley P.T.A. (Jeannie C. Riley)|harper valley p.t.a.|harper valley pta|jeannie c. riley|jeannie c riley
+The Ballad of the Green Berets (SSgt. Barry Sadler)|the ballad of the green berets|ballad of the green berets|ssgt. barry sadler|barry sadler
+Eve of Destruction (Barry McGuire)|eve of destruction|barry mcguire
+Elusive Butterfly (Bob Lind)|elusive butterfly|bob lind
+Winchester Cathedral (The New Vaudeville Band)|winchester cathedral|the new vaudeville band|new vaudeville band
+Classical Gas (Mason Williams)|classical gas|mason williams
+Love (Can Make You Happy) (Mercy)|love (can make you happy)|love can make you happy|mercy
+More Today Than Yesterday (Spiral Starecase)|more today than yesterday|spiral starecase
+Smile a Little Smile for Me (The Flying Machine)|smile a little smile for me|the flying machine|flying machine
+Ma Belle Amie (Tee Set)|ma belle amie|tee set
+Little Green Bag (George Baker Selection)|little green bag|george baker selection
+Tighter, Tighter (Alive N Kickin')|tighter, tighter|tighter tighter|alive n kickin'|alive n kickin
+Montego Bay (Bobby Bloom)|montego bay|bobby bloom
+Gimme Dat Ding (The Pipkins)|gimme dat ding|the pipkins|pipkins
+Love Grows (Where My Rosemary Goes) (Edison Lighthouse)|love grows (where my rosemary goes)|love grows|edison lighthouse
+Chick-A-Boom (Don't Ya Jes' Love It) (Daddy Dewdrop)|chick-a-boom (don't ya jes' love it)|chick-a-boom|chick a boom|daddy dewdrop
+Toast and Marmalade for Tea (Tin Tin)|toast and marmalade for tea|tin tin
+Timothy (The Buoys)|timothy|the buoys|buoys
+Put Your Hand in the Hand (Ocean)|put your hand in the hand|ocean
+Resurrection Shuffle (Ashton, Gardner and Dyke)|resurrection shuffle|ashton, gardner and dyke
+Funky Nassau (The Beginning of the End)|funky nassau|the beginning of the end|beginning of the end
+Desiderata (Les Crane)|desiderata|les crane
+Precious and Few (Climax)|precious and few|climax
+Sunshine (Jonathan Edwards)|sunshine|jonathan edwards
+Jungle Fever (The Chakachas)|jungle fever|the chakachas|chakachas
+Troglodyte (Cave Man) (The Jimmy Castor Bunch)|troglodyte (cave man)|troglodyte|the jimmy castor bunch|jimmy castor bunch
+How Do You Do (Mouth & MacNeal)|how do you do|mouth & macneal|mouth and macneal
+Beautiful Sunday (Daniel Boone)|beautiful sunday|daniel boone
+Also Sprach Zarathustra (2001) (Deodato)|also sprach zarathustra (2001)|2001|also sprach zarathustra|deodato
+Playground in My Mind (Clint Holmes)|playground in my mind|clint holmes
+Pillow Talk (Sylvia)|pillow talk|sylvia
+The Americans (Byron MacGregor)|the americans|americans|byron macgregor
+Rock On (David Essex)|rock on|david essex
+The Entertainer (Marvin Hamlisch)|the entertainer|entertainer|marvin hamlisch
+The Lord's Prayer (Sister Janet Mead)|the lord's prayer|lords prayer|sister janet mead
+Tubular Bells (Mike Oldfield)|tubular bells|mike oldfield
+Shaving Cream (Benny Bell)|shaving cream|benny bell
+Mr. Jaws (Dickie Goodman)|mr. jaws|mr jaws|dickie goodman
+Junk Food Junkie (Larry Groce)|junk food junkie|larry groce
+Happy Days (Pratt & McClain)|happy days|pratt & mcclain|pratt and mcclain
+Theme from S.W.A.T. (Rhythm Heritage)|theme from s.w.a.t.|swat theme|theme from swat|rhythm heritage
+A Fifth of Beethoven (Walter Murphy)|a fifth of beethoven|fifth of beethoven|walter murphy
+Shannon (Henry Gross)|shannon|henry gross
+Torn Between Two Lovers (Mary MacGregor)|torn between two lovers|mary macgregor
+Don't Give Up on Us (David Soul)|don't give up on us|dont give up on us|david soul
+Gonna Fly Now (Bill Conti)|gonna fly now|theme from rocky|rocky theme|bill conti
+Star Wars Theme/Cantina Band (Meco)|star wars theme/cantina band|star wars theme|cantina band|meco
+You Light Up My Life (Debby Boone)|you light up my life|debby boone
+Ariel (Dean Friedman)|ariel|dean friedman
+Smoke from a Distant Fire (Sanford-Townsend Band)|smoke from a distant fire|sanford-townsend band|sanford townsend band
+Heaven on the 7th Floor (Paul Nicholas)|heaven on the 7th floor|paul nicholas
+Emotion (Samantha Sang)|emotion|samantha sang
+Werewolves of London (Warren Zevon)|werewolves of london|warren zevon
+King Tut (Steve Martin)|king tut|steve martin
+Magnet and Steel (Walter Egan)|magnet and steel|walter egan
+Hot Child in the City (Nick Gilder)|hot child in the city|nick gilder
+Knock on Wood (Amii Stewart)|knock on wood|amii stewart
+Gold (John Stewart)|gold|john stewart
+Cruel to Be Kind (Nick Lowe)|cruel to be kind|nick lowe
+Romeo's Tune (Steve Forbert)|romeo's tune|romeos tune|steve forbert
+Tired of Toein' the Line (Rocky Burnette)|tired of toein' the line|tired of toein the line|rocky burnette
+Shaddap You Face (Joe Dolce)|shaddap you face|shaddap you face|joe dolce
+General Hospi-Tale (The Afternoon Delights)|general hospi-tale|general hospi-tale|the afternoon delights|afternoon delights
+Theme from The Greatest American Hero (Believe It or Not) (Joey Scarbury)|theme from the greatest american hero (believe it or not)|believe it or not|greatest american hero theme|joey scarbury
+Chariots of Fire (Vangelis)|chariots of fire|vangelis
+Take Off (Bob & Doug McKenzie)|take off|bob & doug mckenzie|bob and doug mckenzie
+I've Never Been to Me (Charlene)|i've never been to me|ive never been to me|charlene
+Key Largo (Bertie Higgins)|key largo|bertie higgins
+Rappin' Rodney (Rodney Dangerfield)|rappin' rodney|rappin rodney|rodney dangerfield
+Breakin'... There's No Stopping Us (Ollie & Jerry)|breakin'... there's no stopping us|breakin there's no stopping us|there's no stopping us|ollie & jerry|ollie and jerry
+Jam on It (Newcleus)|jam on it|newcleus
+Oh Sheila (Ready for the World)|oh sheila|ready for the world
+Baby Love (Regina)|baby love|regina
+Lady in Red (Chris de Burgh)|lady in red|the lady in red|chris de burgh
+Captain of Her Heart (Double)|captain of her heart|the captain of her heart|double
+Boom Boom (Let's Go Back to My Room) (Paul Lekakis)|boom boom (let's go back to my room)|boom boom|paul lekakis
+The Promise (When in Rome)|the promise|promise|when in rome
+Under the Milky Way (The Church)|under the milky way|the church|church
+Beds Are Burning (Midnight Oil)|beds are burning|midnight oil
+What's on Your Mind (Pure Energy) (Information Society)|what's on your mind (pure energy)|what's on your mind|pure energy|information society
+Swing the Mood (Jive Bunny and the Mastermixers)|swing the mood|jive bunny and the mastermixers|jive bunny
+Wiggle It (2 in a Room)|wiggle it|2 in a room
+Dazzey Duks (Duice)|dazzey duks|dazzey duks|duice
+Slam (Onyx)|slam|onyx
+Come Baby Come (K7)|come baby come|k7
+Da' Dip (Freak Nasty)|da' dip|da dip|freak nasty
+Who Dat (JT Money)|who dat|jt money
+Around the World (La La La La La) (ATC)|around the world (la la la la la)|around the world|atc
+Castles in the Sky (Ian Van Dahl)|castles in the sky|ian van dahl
+Heaven (DJ Sammy)|heaven|dj sammy
+Days Go By (Dirty Vegas)|days go by|dirty vegas
+Starry Eyed Surprise (Paul Oakenfold)|starry eyed surprise|paul oakenfold
+Satisfaction (Benny Benassi)|satisfaction|benny benassi
+Call on Me (Eric Prydz)|call on me|eric prydz
+Axel F (Crazy Frog) (Crazy Frog)
+We Like to Party! (The Vengabus) (Vengaboys)|we like to party! (the vengabus)|we like to party|vengabus|vengaboys
+Miss California (Dante Thomas)|miss california|dante thomas
+Headstrong (Trapt)|headstrong|trapt
+I Believe in a Thing Called Love (The Darkness)|i believe in a thing called love|the darkness|darkness
+Wasteland (10 Years)|wasteland|10 years
+Face Down (The Red Jumpsuit Apparatus)|face down|the red jumpsuit apparatus|red jumpsuit apparatus
+Shake It (Metro Station)|shake it|metro station
+Check Yes Juliet (We the Kings)|check yes juliet|we the kings
+Replay (Iyaz)|replay|iyaz
+Barbra Streisand (Duck Sauce)|barbra streisand|duck sauce
+We No Speak Americano (Yolanda Be Cool)|we no speak americano|yolanda be cool
+Stereo Love (Edward Maya)|stereo love|edward maya
+Mr. Saxobeat (Alexandra Stan)|mr. saxobeat|mr saxobeat|alexandra stan
+Ai Se Eu Te Pego (Michel Teló)|ai se eu te pego|michel teló|michel telo
+Chinese Food (Alison Gold)|chinese food|alison gold
+Hot Problems (Double Take)|hot problems|double take
+It's Thanksgiving (Nicole Westbrook)|it's thanksgiving|its thanksgiving|nicole westbrook
+Gummy Bear Song (Gummibär)|gummy bear song|i'm a gummy bear|gummy bear|gummibär|gummibar
+Pen-Pineapple-Apple-Pen (Pikotaro)|pen-pineapple-apple-pen|ppap|pen pineapple apple pen|pikotaro
+Chocolate Rain (Tay Zonday)|chocolate rain|tay zonday
+Peanut Butter Jelly Time (Buckwheat Boyz)|peanut butter jelly time|buckwheat boyz
+Shoes (Kelly)|shoes|kelly
+Bed Intruder Song (Antoine Dodson and the Gregory Brothers)|bed intruder song|bed intruder|antoine dodson and the gregory brothers|antoine dodson
 """, ['Name a one-hit wonder (type the song or the act)'], POP)
 simple('homestore', """
 IKEA|ikea
