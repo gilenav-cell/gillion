@@ -1160,7 +1160,6 @@ Garlic fries
 Truffle fries
 Fish and chips
 Instant mashed potatoes|instant potatoes
-Potato leek soup
 Jacket potato
 Animal fries|animal style fries
 Totchos
@@ -1191,14 +1190,14 @@ Spanish tortilla|tortilla espanola
 Knish
 Potato kugel|kugel
 Colcannon
-Vichyssoise
+Vichyssoise|potato leek soup
 Salt potatoes
 Aloo gobi
 Dauphinoise potatoes|dauphinoise
 Disco fries
 Fondant potatoes
 Pommes Anna
-German potato salad
+German potato salad|kartoffelsalat
 Kartoffelpuffer
 Potato dumplings
 Raclette
@@ -1210,10 +1209,80 @@ Tattie scones|potato scones
 Aloo tikki
 Bombay potatoes
 Batata harra
-Papas rellenas
-Papa a la huancaina
+Papas rellenas|papa rellena
+Papa a la huancaina|papas a la huancaína
 Causa
 Llapingachos
+New potatoes
+Garlic mashed potatoes
+Cajun fries
+Seasoned fries
+Carne asada fries
+Aloo paratha
+Batata vada|vada pav
+Dum aloo
+Potato Curry
+Chip butty
+Rumbledethumps
+Stovies
+Potato doughnuts|spudnuts
+Lefse
+Bratkartoffeln|german fried potatoes
+Aligot
+Pommes frites|frites
+Pommes dauphine
+Pommes soufflées|souffle potatoes
+Papas arrugadas|canarian potatoes
+Salchipapas
+Potato casserole
+Hash brown patty|hash brown patties
+Potato cakes
+Cottage Fries
+Potato pavé|potato pave
+Mashed sweet potatoes
+Sweet potato pie
+Sweet potato tots
+Potato gratin
+Potato galette
+Parmentier potatoes|hachis parmentier
+Potatoes Romanoff
+Delmonico potatoes
+Saratoga chips
+Kettle chips
+Potato nachos|irish nachos
+Potato Pizza
+Potato tacos|tacos de papa
+Stuffed Potatoes
+Potato Puffs|pommes noisettes
+Smiley fries|smiles|potato smiles
+Potato pie
+Potato stew|irish stew
+Potato waffles
+Mashed potato bowl|famous bowl
+Potato boats
+Campfire potatoes|foil packet potatoes|hobo potatoes
+Grilled potatoes
+Accordion Potatoes
+Melting potatoes
+Greek lemon potatoes|lemon potatoes
+Jansson's temptation|janssons frestelse
+Kroppkakor
+Raggmunk
+Draniki
+Kopytka
+Bramboráky|bramboraky
+Halušky|halusky
+Cepelinai|zeppelins
+Gamja jorim|korean braised potatoes
+Gamja-jeon|gamjajeon
+Korokke
+Nikujaga
+Potato Mochi
+Aloo chaat
+Aloo matar
+Jeera aloo
+Saag aloo
+Potato Bhaji|aloo bhaji
 """, ['Name a potato dish or a way potatoes are served'], FOOD)
 simple('southern', """
 Fried chicken

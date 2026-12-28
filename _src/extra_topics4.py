@@ -5578,7 +5578,7 @@ Wine
 Collard greens|greens
 Deviled eggs
 Brussels sprouts
-Carrots
+Carrots|glazed carrots
 Corn pudding
 Sweet potato pie
 Salad
@@ -5588,7 +5588,7 @@ Squash casserole
 Turducken
 Cranberry relish|relish
 Butternut squash soup|soup
-Jello salad|ambrosia|jello
+Jello salad|ambrosia|jello|jell-o salad
 Biscuits
 Pumpkin bread
 Pumpkin roll
@@ -5597,15 +5597,13 @@ Acorn squash|acorn
 Cranberry bread
 Turkey legs|drumstick|turkey leg
 Smoked turkey
-Chestnuts
+Chestnuts|roasted chestnuts
 Relish tray|pickles|olives
 Parsnips
-Rutabaga
-Turnips|turnip greens
+Rutabaga|turnips|turnip greens
 Banana pudding
 Peach cobbler|cobbler
 Chocolate pie|chocolate cream pie
-Glazed carrots
 Waldorf salad
 Cheese ball
 Seven-layer salad|7 layer salad|seven layer salad
@@ -5619,6 +5617,48 @@ Giblet gravy|giblets
 Creamed onions|pearl onions
 Oyster dressing|oyster stuffing
 Mincemeat pie|mince pie
+Butternut squash|squash
+Broccoli casserole|broccoli rice casserole
+Cornbread dressing
+Sausage stuffing
+Cranberry salad
+Roasted potatoes
+Potato salad
+Rice dressing|dirty rice
+Peas|green peas
+Beets
+Cauliflower|cauliflower gratin
+Asparagus
+Coleslaw
+Parker House rolls
+Sweet Potato Biscuits
+Cherry pie
+Bread pudding
+Chess pie
+Buttermilk pie
+Sweet potato soufflé|sweet potato souffle
+Pernil
+Arroz con gandules
+Chitlins|chitterlings
+Stuffed mushrooms
+Spinach dip|spinach artichoke dip
+Shrimp cocktail
+Nuts|mixed nuts
+Wild rice stuffing
+Cornish hens|cornish game hen
+Roast duck|duck
+Roast goose|goose
+Fruit Salad
+Pumpkin cookies
+Popovers
+Spoonbread|spoon bread
+Hashbrown casserole|funeral potatoes
+Pineapple Casserole
+Macaroni Salad
+Watergate salad|pistachio fluff
+Cranberry fluff
+Pretzel salad|strawberry pretzel salad
+Snickers Salad
 """, ['Name a Thanksgiving food'], FOOD)
 simple('rockband', """
 The Beatles|beatles
@@ -9913,7 +9953,7 @@ Goopy Geer
 Foxy
 Bosko
 """, ['Name a Looney Tunes character'], TV_)
-simple('nut', "Peanut|peanuts|butter|peanut butter|monkey nut|groundnut|goober|goobers|ground nut\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut\nBrazil nut\nChestnut\nPine nut|pine nuts|pinon|pignoli|pinyon\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nLock nut|locknut|lock-nut|cap nut|square nut|t-nut|t nut|coupling nut|flange nut|jam nut\nMixed nuts|honey roasted nuts|honey roasted|trail mix nuts|cocktail nuts\nDoughnut|donut|do-nut\nGrape-Nuts|grape nuts|grape nut\nConker|conkers\nBuckeye|horse chestnut\nLug nut\nWing nut\nHex nut\nPalm nut\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut|chufa\nMarcona almond\nButternut\nCandlenut|kukui nut|kukui\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut\nHeartnut\nMongongo nut|mongongo\nParadise nut|sapucaia\nKaruka\nYeheb nut|yeheb\nBambara groundnut|bambara\nBreadnut|maya nut|ramon nut\nHican\nBitternut|bitternut hickory\nMockernut\nNangai nut|canarium nut\nOkari nut\nSouari nut\nGabon nut|coula\nRed walnut", ['Name a kind of nut'], FOOD)
+simple('nut', "Peanut|peanuts|butter|peanut butter|monkey nut|groundnut|goober|goobers|ground nut\nAlmond|almonds\nCashew|cashews\nWalnut|walnuts\nPecan|pecans\nPistachio|pistachios\nHazelnut|hazelnuts|filbert\nMacadamia|macadamia nut|queensland nut\nBrazil nut\nChestnut\nPine nut|pine nuts|pinon|pignoli|pinyon\nWater chestnut\nNutmeg\nCorn nut|corn nuts\nBlack walnut\nAcorn\nLock nut|locknut|lock-nut|cap nut|square nut|t-nut|t nut|coupling nut|flange nut|jam nut\nMixed nuts|honey roasted nuts|honey roasted|trail mix nuts|cocktail nuts\nDoughnut|donut|do-nut\nGrape-Nuts|grape nuts|grape nut\nConker|conkers\nBuckeye|horse chestnut\nLug nut\nWing nut\nHex nut\nPalm nut\nCoconut\nHickory nut\nBeechnut\nKola nut\nTiger nut|chufa\nMarcona almond\nButternut\nCandlenut|kukui nut|kukui\nGinkgo nut\nBaru nut\nPili nut\nSacha inchi\nBetel nut|areca nut\nShea nut\nSoy nut\nLychee nut\nBunya nut\nMalabar chestnut\nChinquapin\nCobnut|cob nut|kentish cob\nHeartnut\nMongongo nut|mongongo\nParadise nut|sapucaia\nKaruka\nYeheb nut|yeheb\nBambara groundnut|bambara\nBreadnut|maya nut|ramon nut\nHican\nBitternut|bitternut hickory\nMockernut\nNangai nut|canarium nut\nOkari nut\nSouari nut\nGabon nut|coula\nRed walnut\nCedar nut|siberian pine nut\nSpanish peanut\nVirginia peanut\nValencia peanut\nBitter Almond\nJapanese Walnut\nOyster Nut\nPequi\nChilean hazelnut|gevuina\nIvory Nut|tagua nut|tagua\nSweet Chestnut|spanish chestnut\nAmerican chestnut\nChinese chestnut\nArgan nut|argan\nKluwak|keluak|pangium\nTropical Almond|indian almond|sea almond\nChironji|charoli\nOgbono|dika nut|african mango nut\nCoquito Nut|coquito|chilean wine palm nut\nBabassu|babassu nut", ['Name a kind of nut'], FOOD)
 simple('bondbat', """
 Daniel Craig|craig
 Christian Bale|bale

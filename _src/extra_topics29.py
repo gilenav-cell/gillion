@@ -228,7 +228,7 @@ Cornmeal
 Ricotta|mascarpone
 Toffee bits|heath bits
 Nutella
-Rum|bourbon|liqueur
+Rum|bourbon|liqueur|rum extract
 Peppermint extract|peppermint
 Malt powder|malted milk powder
 Meringue powder
@@ -236,6 +236,61 @@ Sugar substitute|stevia|splenda
 Agave
 Xanthan gum
 Pectin
+Coconut flour
+Rye flour
+Pastry flour
+Semolina
+Coconut oil
+Olive oil
+Half-and-half|half and half
+Milk chocolate
+Peanut butter chips
+M&M's|m&ms
+Vanilla bean|vanilla bean paste
+Lemon extract
+Orange extract
+Anise|anise extract
+Caraway seeds
+Flaxseed|flax
+Chia seeds
+Cherries|maraschino cherries
+Pineapple|crushed pineapple
+Candied Fruit|candied peel|citron
+Crystallized ginger|candied ginger
+Oreo crumbs|oreos
+Bisquick|baking mix
+Pudding mix|instant pudding
+Jell-O|jello
+Turbinado sugar|raw sugar|demerara sugar
+Coarse sugar|sanding sugar|pearl sugar
+Superfine sugar|caster sugar
+Golden syrup
+Treacle
+Milk powder|powdered milk|dry milk
+Buttermilk powder
+Vital wheat gluten
+Arrowroot
+Tapioca starch|tapioca flour|tapioca
+Potato starch
+Rice flour
+Ammonium Carbonate|baker's ammonia
+Rose Water|rosewater
+Orange blossom water
+Matcha|matcha powder
+Lavender
+Hazelnuts
+Pistachios
+Macadamia nuts
+Peanuts
+Pretzels
+Cereal|rice krispies|cornflakes
+Candy canes|crushed peppermint
+Chocolate syrup
+Marzipan|almond paste
+Edible glitter|luster dust
+Candy melts|almond bark|melting wafers
+Lemon curd
+Mincemeat
 """, ['Name an ingredient you bake with'], FOOD)
 simple('prison', """
 Alcatraz|the rock

@@ -1206,3 +1206,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT: dc, marvel, marvelvillain, villain, sidekick; italian/appetizer; d_ Daily lists; Daily days 29-32 Rare; final report.
 
 ## Build 218 - deepen_89: dc 106->206, marvel 171->~263, marvelvillain 103->251.
+
+## Build 219 - deepen_90: villain 106->~154, batvillain 60->~144, sidekick 127->324.
+- NEXT: food leftovers (potato, appetizer, gum, cookout, lunchbox + italian/baking/thanksgiving names to look up with node regen.js -> rare_sizes.txt), then d_ Daily lists, Daily days 29-32 Rare, final report.
