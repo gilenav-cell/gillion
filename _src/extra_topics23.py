@@ -1267,6 +1267,143 @@ St. Ives|st ives
 Clean & Clear|clean and clear
 Clearasil
 Stridex
+Arrid
+Baby Magic
+T/Gel|neutrogena t/gel
+Salon Selectives
+White Rain
+Breck
+Faberge Organics|fabergé organics
+Gee Your Hair Smells Terrific
+Flex|revlon flex
+Denorex
+Lux
+Palmolive
+Lifebuoy
+Zote
+Kirk's|kirks castile
+Tone
+Cashmere Bouquet
+Basis
+pHisoderm|phisoderm
+The Body Shop|body shop
+Molton Brown
+Crabtree & Evelyn|crabtree and evelyn
+Philosophy
+Sol de Janeiro
+Tree Hut
+Raw Sugar
+Hempz
+Nubian Heritage
+Pattern
+Mielle
+Kérastase|kerastase
+Pureology
+Living Proof
+Ouai
+Prose
+Hello
+Love Beauty and Planet|love beauty & planet
+Maui Moisture
+Hask
+Marc Anthony
+L'Oréal|loreal|elvive
+Clairol
+American Crew
+Cremo
+Art of Sport
+Oars + Alps|oars and alps
+Huron
+Jack Black
+Malin+goetz|malin and goetz
+Le Labo
+Dr. Teal's|dr teals
+Mr. Bubble|mr bubble
+Calgon
+Kirkland
+Everyone|eo
+Alaffia
+Puracy
+Seventh Generation
+Honest|the honest company
+Babyganics
+Mustela
+La Roche-Posay|la roche posay
+Vanicream
+Sebamed
+Hibiclens
+Drysol
+Tussy
+Mum
+Soft & Dri|soft and dri
+Dry Idea
+Crystal|crystal deodorant
+Kopari
+Megababe
+Each & Every|each and every
+Wild
+Salt & Stone|salt and stone
+Humble
+Piperwai
+Sanex
+Imperial Leather
+Radox
+Carex
+Simple
+Original Source
+Soap & Glory|soap and glory
+Lynx
+Rexona
+Fa
+Dusch Das|duschdas
+Le Petit Marseillais|petit marseillais
+Roger & Gallet|roger and gallet
+Marseille Soap|savon de marseille
+Schwarzkopf
+Schauma
+Gliss
+Syoss
+Wella
+Dop
+Klorane
+Phyto
+René Furterer|rene furterer
+Vichy Dercos|vichy
+Sunsilk
+Clear
+Clinic Plus
+Hamam
+Medimix
+Mysore Sandal|mysore sandal soap
+Santoor
+Cinthol
+Liril
+Dettol
+Savlon
+Protex
+Shiseido|tsubaki
+Kao|biore|bioré
+Cow Brand|cow soap|gyunyu
+Ryo
+Kerasys
+Rejoice
+Kojie San|kojic soap
+Silka
+African Black Soap|dudu osun
+Grandpa's|grandpa's pine tar|pine tar soap
+Bronnley
+Pre de Provence|pré de provence
+Caswell-Massey|caswell massey
+Claus Porto
+Fresh
+C.O. Bigelow|co bigelow
+Beekman 1802|beekman
+Zum|zum bar
+One with Nature
+South of France
+Mistral
+Michel Design Works
+Thymes
 """, ['Name a brand of soap, shampoo or deodorant'], MIX)
 simple('hat', """
 Baseball cap|ball cap|cap|baseball hat

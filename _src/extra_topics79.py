@@ -1482,6 +1482,190 @@ United Dairy Farmers|udf
 Jack & Jill|jack and jill
 Hudsonville
 Blue Seal
+Yarnell's|yarnells
+Umpqua
+Alden's|aldens
+Three Twins
+Straus
+Bi-Rite|bi-rite creamery
+Mitchell's|mitchells
+Fosters Freeze
+Farrell's|farrells
+Fentons|fenton's
+Kilwins
+Ghirardelli
+Ted Drewes
+Kopp's|kopps
+Gilles
+Abbott's|abbotts
+Tastee-Freez|tastee freez
+Twistee Treat
+Zesto
+Red Mango
+16 Handles
+Orange Leaf
+Fruttare
+Helados Mexico|helados méxico
+La Michoacana|michoacana
+Mr. Freeze|mr freeze
+Icee|icee
+Slurpee
+Slush Puppie|slush puppy
+Marino's|marinos
+Philly Swirl|phillyswirl
+Budget Saver
+Crunch
+Chipwich
+King Cone
+Cornetto
+Sundae Cone
+Strawberry Shortcake bar|strawberry shortcake
+Chocolate Eclair bar|chocolate eclair
+Toasted Almond bar|toasted almond
+WWE Ice Cream Bar|wwf ice cream bar
+Mickey bar|mickey mouse bar|mickey premium bar
+Dole Whip
+Screwball|two ball screwball
+Bubble Play|spongebob bar|character bar
+Mississippi Mud
+Weight Watchers|ww
+Healthy Choice
+Rebel
+NadaMoo|nadamoo
+Coconut Bliss|luna & larry's
+Tofutti
+Rice Dream
+Cado
+Lactaid
+Carb Smart
+Private Selection
+Favorite Day
+H-E-B Creamy Creations|creamy creations
+Schwan's|schwans
+Blue Ribbon|blue ribbon classics
+Rich's|richs
+Velvet
+Pierre's|pierres
+Borden
+Meadow Gold
+Darigold
+Lucerne
+Safeway Select
+Penn State Creamery|berkey creamery
+Babcock
+Uconn Dairy Bar
+Gifford's|giffords
+Round Top
+Brigham's|brighams
+Richardson's
+Emack & Bolio's|emack and bolios
+J.P. Licks|jp licks
+Toscanini's|toscaninis
+Herrell's|herrells
+Big Gay Ice Cream
+Morgenstern's|morgensterns
+Oddfellows
+Mr Whippy
+Bassetts|bassett's
+Leopold's|leopolds
+Pet
+Maggie Moo's|maggiemoos|maggie moos
+Little Man
+Bonnie Brae
+Molly Moon's|molly moons
+Coolhaus
+Carmela
+Afters
+Creamistry
+Somi Somi|somisomi
+Sub Zero|sub zero nitrogen ice cream
+Smitten
+The Baked Bear|baked bear
+Jeremiah's|jeremiahs italian ice
+Pelican's SnoBalls|pelicans
+Bahama Buck's|bahama bucks
+Kona Ice
+Tropical Sno
+Matsumoto|matsumoto shave ice
+Lappert's|lapperts
+Roselani
+Wall's|walls
+Carte D'Or|carte dor
+Viennetta
+Solero
+Calippo
+Twister
+Feast
+Fab
+Mini Milk
+Rocket
+Mackie's|mackies
+Kelly's of Cornwall|kellys
+Jude's|judes
+HB|hb ice cream
+Mövenpick|movenpick
+Langnese
+Schöller|scholler
+Algida
+Ola
+Frigo|frigo
+Miko
+Eskimo
+GB Glace
+Hjem-Is|hjem is
+Grom
+Amorino
+Venchi
+Giolitti
+Vivoli
+Sammontana
+Motta
+Antica Gelateria del Corso
+Berthillon
+Kibon
+Holanda
+Savory
+Bresler
+D'Onofrio|donofrio
+Pingüino|pinguino
+Streets
+Peters
+Bulla
+Connoisseur
+Golden Gaytime|gaytime
+Paddle Pop
+Splice
+Weis
+Tip Top
+Kapiti
+Deep South
+Parlour
+Scotsburn
+Coaticook
+Kawartha Dairy|kawartha
+Laura Secord
+Meiji
+Lotte
+Glico|papico|giant cone
+Morinaga|pino
+Akagi|garigari-kun|garigarikun
+Yukimi Daifuku|yukimi
+Lady Borden
+Binggrae|melona|samanco
+World Cone
+Selecta
+Magnolia
+Amul
+Kwality Wall's|kwality
+Mother Dairy
+Vadilal
+Natural Ice Cream|naturals
+Havmor
+Arun
+Igloo
+Strauss
+Golda
+Mado
 """, """
 Vanilla
 Chocolate

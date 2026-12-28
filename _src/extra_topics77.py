@@ -442,6 +442,141 @@ Otis Spunkmeyer
 Great Value
 Kirkland|kirkland signature
 Trader Joe's|trader joes|joe joes
+Pirouline
+Stella D'oro|stella doro
+Newman-O's|newman's own
+Ryvita
+Ak-Mak|ak mak
+Finn Crisp
+Toasteds
+Vegetable Thins
+Krispy|sunshine krispy
+Cheese Nips|nips
+Ritz Bits
+Nekot
+Tom's
+Sausalito
+Brussels
+Geneva
+Bordeaux
+Nantucket
+Tahoe
+Jackson's|jacksons
+Bud's Best|buds best
+Benton's|bentons
+Levain|levain bakery
+Cheryl's|cheryls cookies
+David's Cookies|davids cookies
+Great American Cookies|great american cookie company
+Cookies by Design
+Betty Crocker
+Duncan Hines
+Sweet Loren's|sweet lorens
+Partake
+Enjoy Life
+Quest
+Hu
+Emmy's|emmys organics
+Nature's Bakery|natures bakery
+Leibniz
+Hit
+Prince|lu prince
+Bonne Maman
+St Michel|st. michel
+Delacre
+Jules Destrooper|destrooper
+Mulino Bianco
+Pavesi|pavesini
+Lazzaroni
+Matilde Vicenzi|vicenzi
+Gullón|gullon
+Cuétara|cuetara
+Marías Gamesa|gamesa|marias
+Marinela
+Hobnobs
+Jaffa Cakes
+Penguin
+Fox's|foxs biscuits
+Jacob's|jacobs
+Tunnock's|tunnocks
+Burton's|burtons|wagon wheels
+Jammie Dodgers
+Maryland
+Border
+Nairn's|nairns
+Tuc|tuc crackers
+Mini Cheddars
+Huntley & Palmers|huntley and palmers
+Peek Freans|peek frean
+Crawford's|crawfords
+Arnott's|arnotts
+Shapes|arnott's shapes
+Jatz
+Sao
+Griffin's|griffins
+Leclerc|leclerc celebration
+Viva Puffs|whippet
+Mr. Christie|christie
+President's Choice|decadent
+Koala's March|koalas march
+Yan Yan
+Glico
+Meiji
+Lotte|choco pie
+Orion
+Khong Guan
+Julie's|julies
+Hup Seng
+Jack 'n Jill|jack n jill
+SkyFlakes|sky flakes
+Fita
+Rebisco
+Monde|monde nissin
+Parle|parle-g|parle g
+Britannia|good day
+Sunfeast
+Cadbury Biscuits|cadbury fingers
+Milka
+Ülker|ulker
+Eti
+Manner
+Knoppers
+Hanuta
+Bauducco
+Bagley
+Costa
+Noel
+Festival
+Ducales
+Saltín Noel|saltin noel
+Club Social
+Export Sodas|export soda
+Goya Crackers|goya
+Sanissimo
+Kellogg's|kelloggs
+34 Degrees
+Firehook
+Raincoast Crisps|lesley stowe
+La Panzanella|panzanella
+Rustic Bakery
+Blue Diamond Nut-Thins|nut thins|nut-thins
+Crunchmaster
+Good Thins
+Harvest Crisps
+Pretzel Crisps|snack factory
+Stacy's|stacys pita chips
+Ry-Krisp|ry krisp|rykrisp
+Old London|melba toast
+Yehuda
+Kedem|tea biscuits
+Osem
+Uneeda|uneeda biscuit
+Royal Lunch
+Crown Pilot
+Vermont Common Crackers|common crackers
+Pilot Bread|sailor boy
+Diamond Bakery|saloon pilot
+Bremner|bremner wafers
 """, """
 Doritos
 Lays|lay's

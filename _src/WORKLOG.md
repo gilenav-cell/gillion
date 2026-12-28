@@ -1151,3 +1151,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 199 - deepen_71: pie 149->~218, cake 181->~283, pastry 136->~217, dessert 142->~360.
 - NEXT: luxury, toybrand, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 200 - deepen_72: luxury 105->320, toybrand 114->298, petbrand 96->228.
+- NEXT: cookiebrand, soapbrand, icecreambrand, gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
