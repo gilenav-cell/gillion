@@ -1138,3 +1138,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 195 - deepen_67: breakfast 99->~220, soup 138->~240, cookie 124->~196, icecream 134->223.
 - NEXT: dessert, pie, cake, pastry, then onward through rare_sizes.txt; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 196 - deepen_68: hotel 98->170, gas 104->185, coffeebrand 102->168, electronics 102->289.
+- NEXT: dessert, pie, cake, pastry; brands: luxury, fastfood, sitdown, bigstore, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, airline, car, grocery, makeup, toybrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

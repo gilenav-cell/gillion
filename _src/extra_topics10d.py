@@ -110,6 +110,168 @@ Chi-Chi's|chi chis
 Black Angus
 Claim Jumper
 Red Hot & Blue|red hot and blue
+Bonanza
+Ryan's|ryans
+Snooze
+The Original Pancake House|original pancake house
+Black Bear Diner
+Mimi's|mimis cafe
+Coco's|cocos bakery
+Carrows
+Norms
+Bakers Square
+Eat'n Park|eat n park
+99 Restaurants|ninety nine|the 99
+Johnny Carino's|carinos
+Spaghetti Warehouse
+Landry's|landrys
+Pappasito's|pappasitos
+Lone Star Steakhouse|lone star
+Colton's|coltons
+Houlihan's|houlihans
+Ruby's Diner|rubys
+Fuddruckers
+Planet Hollywood
+Giordano's|giordanos
+Lou Malnati's|lou malnatis
+Gino's East|ginos east
+Grimaldi's|grimaldis
+Anthony's Coal Fired Pizza|anthonys
+Shakey's|shakeys
+Mr. Gatti's|mr gattis|gatti's
+Pizza Hut
+Happy Joe's|happy joes
+Peter Piper Pizza|peter piper
+Showbiz Pizza|showbiz
+Chevys|chevys fresh mex
+El Torito
+Abuelo's|abuelos
+Don Pablo's|don pablos
+El Chico
+Mi Cocina
+Cantina Laredo
+Dickey's|dickeys
+Sonny's BBQ|sonnys
+Mission BBQ|mission bbq
+City Barbeque|city bbq
+Rudy's|rudys bbq
+Jim 'N Nick's|jim n nicks
+Corky's|corkys
+Wild Wing Cafe
+Quaker Steak & Lube|quaker steak and lube
+Hurricane Grill & Wings|hurricane grill
+Pluckers
+Ra Sushi
+Kobe|kobe japanese steakhouse
+Shogun
+Genghis Grill
+HuHot|huhot mongolian grill
+bd's Mongolian Grill|bd's mongolian|bds
+Din Tai Fung
+Sugarfish
+Big Bowl
+Lazy Dog
+Elephant Bar
+Islands
+Eureka!|eureka
+Shells
+Damon's|damons
+Max & Erma's|max and ermas
+Champps
+Fox & Hound|fox and hound
+Buffalo Wings & Rings|wings and rings
+Steak and Ale
+Ground Round|the ground round
+Howard Johnson's|hojo's
+Sambo's|sambos
+Country Kitchen
+Happy Chef
+Iron Skillet
+Elmer's|elmers
+Shari's|sharis
+Le Peep
+The Egg & I|egg and i
+Keke's|kekes breakfast cafe
+Maple Street Biscuit Company|maple street
+Ruby Slipper
+Egg Harbor Cafe|egg harbor
+Walker Bros.|walker brothers
+Yolk
+Famous Toastery
+Luby's|lubys
+Piccadilly
+Furr's|furrs
+Morrison's|morrisons cafeteria
+K&W|k&w cafeteria
+Souplantation|sweet tomatoes
+Old Country Buffet|hometown buffet
+Western Sizzlin|western sizzlin'
+Sirloin Stockade
+Quincy's|quincys
+York Steak House
+Mr. Steak|mr steak
+K-bob's|k bobs
+Texas Land & Cattle|texas land and cattle
+Hoss's|hosss
+Charlie Brown's|charlie browns
+Mastro's|mastros
+Ocean Prime
+Truluck's|trulucks
+Oceanaire|the oceanaire
+The Boiling Crab|boiling crab
+Hot N Juicy|hot n juicy crawfish
+Juicy Crab|the juicy crab
+Crab Du Jour
+Angry Crab Shack|angry crab
+Fish City Grill
+Mitchell's Fish Market|mitchells
+Phillips|phillips seafood
+Flanigan's|flanigans
+Duffy's|duffys
+Ker's Winghouse|winghouse
+Sweetwater Tavern
+Taziki's|tazikis
+Aladdin's|aladdins
+Nando's|nandos
+Wagamama
+Pizza Express|pizzaexpress
+Zizzi
+Prezzo
+Bella Italia
+Frankie & Benny's|frankie and bennys
+Harvester
+Toby Carvery
+Beefeater
+Wetherspoons|wetherspoon|spoons
+Swiss Chalet
+St-Hubert|st hubert
+The Keg|keg
+Boston Pizza
+East Side Mario's|east side marios
+Montana's|montanas
+Kelsey's|kelseys
+Jack Astor's|jack astors
+Earls
+Cactus Club|cactus club cafe
+Moxies|moxie's
+Milestones
+White Spot
+Smitty's|smittys
+Cora|cora's
+Sanborns
+Vips
+Toks
+Hog's Breath|hogs breath
+Saizeriya
+Skylark
+Royal Host
+Haidilao|hai di lao
+Kura Sushi|kura
+Genki Sushi
+Gyu-Kaku|gyu kaku
+Ippudo
+Ichiran
+Jinya|jinya ramen bar
 """, ['Name a sit-down chain restaurant (the kind with a server)'], FOOD)
 simple('bank', """
 Bank of America|bofa

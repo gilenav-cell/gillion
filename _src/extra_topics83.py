@@ -666,7 +666,7 @@ Von Maur
 Lord & Taylor|lord and taylor
 Bon-Ton|bon ton
 Montgomery Ward
-Woolworth's|woolworths
+Woolworth's|woolworths|woolworth
 Toys "R" Us|toys r us
 Circuit City
 Mervyn's|mervyns
@@ -719,6 +719,191 @@ Pamida
 Rural King
 Fleet Farm
 Bi-Mart
+Gordmans
+Hills
+Jamesway
+Venture
+Gemco
+Fedco
+Woolco
+Gottschalks
+The Broadway|broadway
+Bullock's|bullocks
+May Company|may co
+Robinsons-May|robinsons may
+Carson Pirie Scott|carson's|carsons
+Dayton's|daytons
+Hudson's|hudsons
+Wanamaker's|wanamakers
+Strawbridge's|strawbridge & clothier|strawbridges
+Abraham & Straus|a&s
+B. Altman|altman's
+Bonwit Teller
+Henri Bendel|bendel's
+Jordan Marsh
+Woodward & Lothrop|woodies
+Kaufmann's|kaufmanns
+Lazarus
+Rich's|richs
+Burdines
+Maas Brothers
+Foley's|foleys
+Joske's|joskes
+Sanger-Harris|sanger harris
+The Emporium|emporium
+I. Magnin|i magnin
+Liberty House
+Meier & Frank|meier and frank
+The Bon Marché|bon marche|the bon
+Frederick & Nelson|frederick and nelson
+ZCMI
+Younkers
+Herberger's|herbergers
+Elder-Beerman|elder beerman
+Bergner's|bergners
+Parisian
+Proffitt's|proffitts
+McRae's|mcraes
+Gayfers
+Maison Blanche
+D.H. Holmes|dh holmes
+Thalhimers
+Miller & Rhoads|miller and rhoads
+Leggett
+Peebles
+Hess's|hess
+Ivey's|iveys
+Stage|stage stores
+Goody's|goodys
+Bealls
+Gander Mountain
+Blain's Farm & Fleet|farm and fleet
+Atwoods
+True Value
+A.C. Moore|ac moore
+Borders
+Babies "R" Us|babies r us
+buybuy Baby|buy buy baby
+Party City
+Lumber Liquidators|ll flooring
+CompUSA
+Conn's|conns
+P.C. Richard & Son|pc richard|p.c. richard
+Nebraska Furniture Mart
+Rc Willey
+Linens 'n Things|linens n things
+Old Time Pottery
+Garden Ridge
+Christmas Tree Shops
+Ocean State Job Lot|job lot
+Building 19
+Bob's Stores|bobs stores
+Odd Job
+99 Cents Only|99 cent store|99 cents only stores
+Fred's|freds
+Roses|roses discount store
+Maxway
+Duckwall-alco|alco|duckwall
+Gibson's|gibsons
+TG&Y|tg&y|t g & y
+Ben Franklin
+McCrory's|mccrory
+S.S. Kresge|kresge|kresge's
+S.H. Kress|kress
+W.T. Grant|grants|w.t. grant
+G.C. Murphy|gc murphy|murphy's
+J.J. Newberry|newberry's|newberrys
+Two Guys
+E.J. Korvette|korvettes
+Alexander's|alexanders
+S. Klein|kleins
+Ohrbach's|ohrbachs
+Fisher's Big Wheel|big wheel
+Gee Bee
+Value City
+Odd Lots
+Gold Circle
+Richway
+Super Target|supertarget
+Walmart Supercenter|supercenter
+Price Club
+Pace|pace membership warehouse
+Bomgaars
+Big R
+Murdoch's|murdochs
+Runnings
+Eaton's|eatons
+Simpsons
+Zellers
+Giant Tiger
+Real Canadian Superstore|superstore
+London Drugs
+Simons|la maison simons
+Holt Renfrew|holts
+Winners
+John Lewis
+Marks & Spencer|marks and spencer|m&s
+Debenhams
+House of Fraser
+Harvey Nichols
+Liberty|liberty london
+Fortnum & Mason|fortnum and mason
+Argos
+B&M
+Poundland
+Primark
+TK Maxx|tk maxx
+Tesco
+Asda
+Printemps
+Le Bon Marché|le bon marche
+La Rinascente|rinascente
+KaDeWe|kadewe
+Karstadt
+Galeria Kaufhof|kaufhof
+De Bijenkorf|bijenkorf
+Hema
+Magasin du Nord|magasin
+NK|nordiska kompaniet
+Stockmann
+GUM
+Myer
+David Jones
+Big W
+Bunnings|bunnings warehouse
+The Warehouse|warehouse
+Farmers
+Takashimaya
+Isetan
+Mitsukoshi
+Daimaru
+Seibu
+Sogo
+Don Quijote|donki
+Daiso
+Muji
+Lotte|lotte department store
+Shinsegae
+Liverpool
+El Palacio de Hierro|palacio de hierro
+Coppel
+Falabella
+Ripley
+Sodimac
+Carrefour
+Auchan
+Metro
+Makro
+Decathlon
+Leroy Merlin
+Fnac
+MediaMarkt|media markt
+Saturn
+Darty
+Castorama
+B&Q|b and q
+Wickes
+Homebase
 """, """
 Amazon
 McDonald's|mcdonalds

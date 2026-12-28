@@ -2043,6 +2043,143 @@ Hooters Air
 Song
 Arkia
 Israir
+Gol
+Azul
+Aerolíneas Argentinas|aerolineas argentinas
+Play|wow air
+Kuwait Airways
+Oman Air
+flydubai|fly dubai
+Air Arabia
+SpiceJet|spicejet
+Vistara
+Jet Airways
+Kingfisher|kingfisher airlines
+PIA|pakistan international airlines
+SriLankan|srilankan airlines
+Lion Air
+Cebu Pacific
+VietJet|vietjet air
+Scoot
+Air Tahiti Nui
+Western|western airlines
+National|national airlines
+Ozark
+Midway|midway airlines
+Ted
+Skybus
+Kiwi|kiwi international
+Laker|laker airways
+British Caledonian
+BOAC
+British Midland|bmi
+Monarch
+Thomas Cook|thomas cook airlines
+Flybe
+Jet2|jet2.com
+TUI|tui airways|thomson
+Eurowings
+Germanwings
+Air Berlin
+Transavia
+Volotea
+Air Europa
+Aegean|aegean airlines
+Olympic|olympic air|olympic airways
+Air Malta
+Air Serbia|jat
+Croatia Airlines
+Czech Airlines|csa
+Tarom
+Airbaltic|air baltic
+Ukraine International|uia
+Belavia
+S7|s7 airlines
+Pegasus|pegasus airlines
+SunExpress|sunexpress
+Middle East Airlines|mea
+Iran Air
+Iraqi Airways
+Air Astana
+Uzbekistan Airways
+Azerbaijan Airlines|azal
+Air Mauritius
+Air Seychelles
+Rwandair
+Arik Air
+Air Peace
+TAAG|taag angola
+Air Algérie|air algerie
+Tunisair
+Cubana
+Air Jamaica
+LIAT
+Cayman Airways
+Sunwing
+Canadian Airlines|canadian
+CP Air|canadian pacific
+Wardair
+Canada 3000
+Lynx|lynx air
+Swoop
+Interjet
+Mexicana
+TACA
+Varig
+VASP
+TAM
+Viasa
+Conviasa
+Sky Airline|sky
+JetSmart|jetsmart
+Wingo
+Flybondi
+Boliviana de Aviación|boa
+Endeavor|delta connection
+Horizon Air|horizon
+Expressjet
+Comair
+Atlantic Southeast|asa
+Pinnacle
+Great Lakes|great lakes airlines
+Ravn|ravn alaska
+PenAir|penair
+Mokulele
+FedEx|fedex express
+UPS|ups airlines
+Atlas Air
+Cargolux
+Flying Tigers|flying tiger line
+Air America
+Jetsgo
+Zoom Airlines|zoom
+Tigerair|tiger airways
+Nok Air
+Bangkok Airways
+Batik Air
+Citilink
+Peach|peach aviation
+Zipair|zipair
+Skymark
+Jeju Air
+Jin Air
+T'way|tway
+Spring Airlines
+Shenzhen Airlines
+Sichuan Airlines
+XiamenAir|xiamen airlines
+Hong Kong Airlines
+Dragonair|cathay dragon
+HK Express
+Air Macau
+Royal Brunei
+Druk Air
+Nepal Airlines
+Air Niugini
+Air Vanuatu
+Ansett|ansett australia
+Rex|regional express
+Bonza
 """, ['Name an airline'], MIX)
 simple('social', """
 Instagram|insta|ig

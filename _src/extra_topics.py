@@ -1788,6 +1788,194 @@ Burgerville
 Mooyah
 Burger Chef
 Greggs
+Chronic Tacos
+Manchu Wok
+Yoshinoya
+Teriyaki Madness
+Round Table|round table pizza
+Godfather's|godfathers pizza
+Cici's|cicis|cici's pizza
+Pieology
+Villa Italian Kitchen|villa pizza
+Pretzelmaker
+Skyline Chili|skyline
+Gold Star Chili|gold star
+Runza
+Braum's|braums
+Dick's Drive-In|dicks
+Swensons
+Kewpee
+Milo's|milos
+Jack's|jacks
+Back Yard Burgers|backyard burgers
+Burgerfi|burgerfi
+Elevation Burger
+Farmer Boys
+Original Tommy's|tommy's|tommys
+Nation's|nations giant hamburgers
+Foster's Freeze|fosters freeze
+Tastee-Freez|tastee freez
+Red Barn
+Druther's|druthers
+G.D. Ritzy's|ritzy's
+Rax
+Arthur Treacher's|arthur treachers
+Kenny Rogers Roasters
+Chicken Express
+Bush's Chicken|bushs
+Lee's Famous Recipe|lees famous recipe|lee's
+Mrs. Winner's|mrs winners
+Pioneer Chicken
+Brown's Chicken|browns chicken
+Harold's Chicken|harolds
+Krispy Krunchy Chicken|krispy krunchy
+Chester's|chesters chicken
+Chowking
+Wimpy
+Leon
+Itsu
+Harvey's|harveys
+Mary Brown's|mary browns
+New York Fries
+Pizza Pizza
+Mr. Sub|mr sub
+Booster Juice
+Hungry Jack's|hungry jacks
+Red Rooster
+Oporto
+Guzman y Gomez|gyg
+Zambrero
+Grill'd
+Quick
+Hesburger
+Max|max burgers
+Nordsee
+Telepizza
+MOS Burger|mos
+Lotteria
+Mom's Touch|moms touch
+Freshness Burger
+Sukiya
+Matsuya
+CoCo Ichibanya|coco curry
+Marugame Udon|marugame
+Dicos
+Café de Coral|cafe de coral
+Fairwood
+Marrybrown
+4fingers
+Chicken Cottage
+Dixy Chicken
+Morley's|morleys
+Steers
+Chicken Licken
+Debonairs|debonairs pizza
+Bob's|bobs
+Habib's|habibs
+Giraffas
+El Corral
+Bembos
+Mostaza
+Kokoriko
+Frisby
+Herfy
+Al Baik|albaik
+Kudu
+Cook Door
+Mo'men|momen
+Teremok
+Vkusno i Tochka|vkusno i tochka
+Rostic's|rostics
+Chopt
+Just Salad
+Saladworks
+Wow Bao
+Bibibop|bibibop asian grill
+Waba Grill|waba
+Flame Broiler
+Pick Up Stix
+Leeann Chin
+Mr. Hero|mr hero
+Lion's Choice|lions choice
+Lenny's|lennys sub shop
+Capriotti's|capriottis
+Cousins Subs|cousins
+Erbert & Gerbert's|erbert and gerberts
+Jreck Subs
+DiBella's|dibellas
+Port of Subs
+Togo's|togos
+Ike's|ikes love and sandwiches
+Primo Hoagies|primohoagies
+Tudor's Biscuit World|tudors
+Maid-Rite|maid rite
+Taco Tico
+Taco Mayo
+Taco Casa
+Taco Time|tacotime
+King Taco
+Pancheros|panchero's
+Freebirds|freebirds world burrito
+Costa Vida
+Barberitos
+Salsarita's|salsaritas
+Torchy's Tacos|torchys
+Velvet Taco
+Fuzzy's|fuzzys taco shop
+Bubbakoo's|bubbakoos
+Zoës Kitchen|zoes kitchen
+Garbanzo
+Naf Naf|naf naf grill
+Daphne's
+Great American Cookies|great american cookie
+Mrs. Fields
+Shipley|shipley do-nuts|shipley donuts
+Daylight Donuts
+Winchell's|winchells
+Yum Yum Donuts
+Honey Dew|honey dew donuts
+Scooter's|scooters
+Biggby
+Pinkberry
+Yogurtland
+Red Mango
+Marble Slab|marble slab creamery
+Andy's|andys frozen custard
+Dippin' Dots|dippin dots
+Häagen-Dazs|haagen-dazs|haagen dazs
+Ben & Jerry's|ben and jerrys
+Kung Fu Tea
+Gong Cha
+Sharetea
+Coco|coco fresh tea
+Robeks
+Planet Smoothie
+Nekter|nekter juice bar
+Wingstreet|wing street
+Wing Zone
+Wings Over
+Pizza Inn
+Pizza Ranch
+Hot 'n Now|hot n now
+Good Times|good times burgers
+Spangles
+Amigos|amigos/kings classic
+Zantigo
+Sneaky Pete's|sneaky petes
+Nedick's|nedicks
+Horn & Hardart|automat
+Gino's|ginos
+Carrols
+Wetson's|wetsons
+Henry's Hamburgers|henrys
+Biff-burger|biff burger
+Royal Castle
+Lum's|lums
+Pup 'n' Taco|pup n taco
+Naugles
+D'Lites|dlites
+Wuv's|wuvs
+Swensen's|swensens
 """, ['Name a fast food chain'], FOOD)
 simple('icecream', """
 Vanilla
