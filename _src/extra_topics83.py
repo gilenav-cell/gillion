@@ -117,6 +117,119 @@ Super
 Brightburn
 The New Mutants|new mutants
 Dark Phoenix
+Superman III|superman 3
+Superman IV: The Quest for Peace|superman 4
+Shazam! Fury of the Gods|fury of the gods
+Joker: Folie a Deux|joker 2|folie à deux
+Batman: The Movie|batman 1966
+Batman: Mask of the Phantasm|mask of the phantasm
+Jonah Hex
+Steel
+Supergirl
+Swamp Thing
+V for Vendetta
+Constantine
+DC League of Super-Pets|super pets
+Ant-Man and the Wasp: Quantumania|quantumania
+The Amazing Spider-Man 2|amazing spider-man 2
+Venom: The Last Dance|the last dance
+X-Men: The Last Stand|the last stand|x-men 3
+X-Men: Apocalypse|apocalypse
+Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
+Fant4stic|fantastic four 2015
+Ghost Rider: Spirit of Vengeance
+Punisher: War Zone
+Blade II|blade 2
+Blade: Trinity|blade trinity
+Howard the Duck
+Split
+Kick-Ass 2
+Defendor
+The Phantom|phantom
+Dick Tracy
+Flash Gordon
+Condorman
+The Toxic Avenger|toxic avenger
+Hellboy II: The Golden Army|hellboy 2
+The Green Hornet|green hornet
+The Spirit|spirit
+Zoom
+Superhero Movie
+Blankman
+The Meteor Man|meteor man
+Captain Underpants: The First Epic Movie|captain underpants
+Teenage Mutant Ninja Turtles|tmnt
+Teenage Mutant Ninja Turtles: Mutant Mayhem|mutant mayhem
+Power Rangers
+Mighty Morphin Power Rangers: The Movie
+The Powerpuff Girls Movie|powerpuff girls movie
+Sharkboy and Lavagirl|the adventures of sharkboy and lavagirl
+We Can Be Heroes
+Thunder Force
+Secret Headquarters
+Samaritan
+Project Power
+The Old Guard|old guard
+Bloodshot
+Fast Color
+Freaks
+Code 8
+Push
+Jumper
+I Am Number Four
+Max Steel
+Bolt
+Up, Up and Away|up up and away
+Underdog
+Krrish
+Ra.One
+Minnal Murali
+My Hero Academia: Two Heroes|my hero academia
+Superman/Batman: Public Enemies
+Justice League: The Flashpoint Paradox|flashpoint paradox
+Batman: Under the Red Hood|under the red hood
+Batman: The Killing Joke|the killing joke
+Batman: The Dark Knight Returns
+All-Star Superman
+Batman Beyond: Return of the Joker|return of the joker
+Hulk Vs.|hulk vs
+Captain America 1990|captain america (1990)
+The Fantastic Four 1994|roger corman's fantastic four
+Nick Fury: Agent of S.H.I.E.L.D.|nick fury agent of shield
+Generation X
+Man-Thing|man thing
+Superman and the Mole Men
+The Return of Swamp Thing|return of swamp thing
+Barb Wire
+Tank Girl
+Judge Dredd
+Dredd
+The League of Extraordinary Gentlemen|league of extraordinary gentlemen
+Son of the Mask
+The Specials|specials
+Sgt. Kabukiman N.y.p.d.|sgt kabukiman
+The Return of Captain Invincible|captain invincible
+Hero at Large
+Pumaman|the pumaman
+Supersonic Man
+Infra-Man|infra man
+Danger: Diabolik|diabolik
+Doc Savage: the Man of Bronze|doc savage
+Sky Captain and the World of Tomorrow|sky captain
+Turbo Kid
+Guardians|zashchitniki
+Psychokinesis
+Rendel
+Antboy
+The Incredible Hulk Returns
+The Trial of the Incredible Hulk
+The Death of the Incredible Hulk
+Dr. Strange 1978|dr. strange (1978)
+Spider-Man 1977|the amazing spider-man (1977)
+American Hero|the greatest american hero
+Black Scorpion
+M.a.n.t.i.s.|mantis
+Lightspeed
 """, """
 Star Wars
 Harry Potter

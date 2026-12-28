@@ -2041,6 +2041,287 @@ Kingpin
 Eddie the Eagle
 Cars
 Unnecessary Roughness
+Rocky II|rocky 2
+Rocky III|rocky 3
+Rocky V|rocky 5
+Rocky Balboa
+Creed III|creed 3
+The Hurricane|hurricane
+Real Steel
+Never Back Down
+The Karate Kid Part II|karate kid 2
+The Karate Kid Part III
+The Next Karate Kid
+Karate Kid: Legends|karate kid legends
+Kickboxer
+Best of the Best
+Win Win
+Ready to Rumble
+No Holds Barred
+Fighting with My Family
+Major League II|major league 2
+Little Big League
+The Pride of the Yankees|pride of the yankees
+61*|61
+Cobb
+The Babe|babe
+Mr. Baseball|mr baseball
+Fever Pitch
+Summer Catch
+The Scout|scout
+Bang the Drum Slowly
+Sugar
+Everybody Wants Some!!|everybody wants some
+The Perfect Game
+Space Jam: A New Legacy|space jam 2
+Above the Rim
+Teen Wolf
+The Basketball Diaries|basketball diaries
+Finding Forrester
+Eddie
+Celtic Pride
+Sunset Park
+The Air Up There|air up there
+The 6th Man|sixth man
+Juwanna Mann
+Uncle Drew
+High Flying Bird
+Thunderstruck
+The Fish That Saved Pittsburgh
+Fast Break
+One on One
+Inside Moves
+Cornbread, Earl and Me|cornbread earl and me
+North Dallas Forty
+All the Right Moves
+Johnny Be Good
+Wildcats
+Lucas
+The Best of Times|best of times
+Woodlawn
+When the Game Stands Tall
+Leatherheads
+Heaven Can Wait
+Knute Rockne, All American|knute rockne all american
+Horse Feathers
+The Freshman|freshman
+Semi-Tough|semi tough
+Brian Banks
+American Underdog
+80 for Brady|eighty for brady
+Safety
+My All American
+Ace Ventura: Pet Detective|ace ventura
+D3: The Mighty Ducks|d3
+Youngblood
+Goon: Last of the Enforcers
+Sudden Death
+Ice Princess
+Downhill Racer
+Without Limits
+Prefontaine
+Race
+Unbroken
+Personal Best
+Running Brave
+Brittany Runs a Marathon
+The Loneliness of the Long Distance Runner
+Caddyshack II
+Happy Gilmore 2
+The Legend of Bagger Vance|legend of bagger vance
+The Greatest Game Ever Played|greatest game ever played
+Seven Days in Utopia
+Tommy's Honour|tommys honour
+The Phantom of the Open|phantom of the open
+The Long Game|long game
+Wimbledon
+Battle of the Sexes
+Borg vs McEnroe|borg vs. mcenroe
+7 Days in Hell
+Talladega Nights: The Ballad of Ricky Bobby
+Senna
+Le Mans
+Grand Prix
+Driven
+Herbie: Fully Loaded|herbie fully loaded
+The Love Bug|love bug
+Speed Racer
+Gran Turismo
+F1|f1 the movie
+Ferrari
+Winning
+Stroker Ace
+Six Pack
+The Last American Hero|last american hero
+Greased Lightning
+Heart Like a Wheel
+Dreamer
+Hidalgo
+National Velvet
+The Black Stallion|black stallion
+Phar Lap
+Let It Ride
+50 to 1
+Breaking Away
+American Flyers
+Rad
+Quicksilver
+The Flying Scotsman|flying scotsman
+Bmx Bandits
+Blue Crush
+Point Break
+North Shore
+Soul Surfer
+Chasing Mavericks
+Surf's Up|surfs up
+Riding Giants
+The Endless Summer|endless summer
+Lords of Dogtown
+Dogtown and Z-Boys|dogtown and z boys
+Grind
+Thrashin'|thrashin
+Gleaming the Cube
+Mid90s|mid 90s
+Brink!|brink
+Johnny Tsunami
+Airborne
+Aspen Extreme
+Hot Dog... The Movie|hot dog the movie
+Ski School
+Ski Patrol
+Out Cold
+Victory|escape to victory
+Goal!|goal|goal! the dream begins
+She's the Man|shes the man
+Shaolin Soccer
+The Damned United|damned united
+Green Street Hooligans|green street
+Mean Machine
+Next Goal Wins
+Pelé: Birth of a Legend|pele birth of a legend
+The Game of Their Lives|game of their lives
+Gracie
+Dodgeball: A True Underdog Story
+BASEketball|baseketball
+Balls of Fury
+Bring It On
+Stick It
+Peaceful Warrior
+American Anthem
+Full Out
+The Bronze|bronze
+Whip It
+Rollerball
+Kansas City Bomber
+Unholy Rollers
+Invictus
+Forever Strong
+The Swimmers|swimmers
+Nyad
+Swimming Upstream
+Pride
+The Boys in the Boat|boys in the boat
+Oxford Blues
+Lagaan
+Chak De! India|chak de india
+Dangal
+M.S. Dhoni: The Untold Story|ms dhoni
+83
+Bhaag Milkha Bhaag
+Mary Kom
+Sultan
+The Color of Money|color of money
+The Hustler|hustler
+Poolhall Junkies
+Searching for Bobby Fischer
+Pawn Sacrifice
+Queen of Katwe
+The Peanut Butter Falcon|peanut butter falcon
+Hands of Stone
+Resurrecting the Champ
+The Boxer|boxer
+Play It to the Bone
+Diggstown
+Tough Enough
+The Great White Hype|great white hype
+Undisputed
+Against the Ropes
+Girlfight
+The Champ|champ
+Somebody Up There Likes Me
+Body and Soul
+Fat City
+Requiem for a Heavyweight
+Gentleman Jim
+When We Were Kings
+Big George Foreman
+Jungleland
+Bruised
+Here Comes the Boom
+The Smashing Machine|smashing machine
+The Fire Inside|fire inside
+Unstoppable
+Young Woman and the Sea
+The Beautiful Game|beautiful game
+Rez Ball
+Shooting Stars
+Champions
+The Mighty Macs|mighty macs
+Believe in Me
+Double Teamed
+Full-Court Miracle|full court miracle
+Motocrossed
+Miracle in Lane 2
+Going to the Mat
+Right on Track
+Go Figure
+Cloud 9
+Eddie's Million Dollar Cook-Off|eddies million dollar cook off
+Rise
+The Underdoggs|underdoggs
+Home Team
+The Longest Yard 1974|the longest yard (1974)
+The Comebacks|comebacks
+The Garbage Picking Field Goal Kicking Philadelphia Phenomenon
+Air Bud: Golden Receiver|air bud golden receiver
+MVP: Most Valuable Primate|most valuable primate
+Ed
+Gus
+The World's Greatest Athlete|worlds greatest athlete
+The Kid from Left Field
+It Happens Every Spring
+Damn Yankees
+Take Me Out to the Ball Game
+The Jackie Robinson Story|jackie robinson story
+Fear Strikes Out
+The Stratton Story|stratton story
+Jim Thorpe – All-American|jim thorpe all american
+Pat and Mike
+The Harder They Fall|harder they fall
+Champion
+The Set-Up|set up
+Golden Boy
+Kid Galahad
+City for Conquest
+Paper Lion
+Number One
+Players
+The Bingo Long Traveling All-stars & Motor Kings|bingo long
+The Slugger's Wife|sluggers wife
+Amazing Grace and Chuck
+Tiger Town
+Long Gone
+Stealing Home
+Blue Skies Again
+Talent for the Game
+Pastime
+Chasing Dreams
+The Fan|fan
+The Winning Season|winning season
+Home Run
+The Phenom|phenom
+The Battered Bastards of Baseball|battered bastards of baseball
+The Hill|hill
 """, ['Name a sports movie'], TV_)
 simple('disneyride', """
 Space Mountain

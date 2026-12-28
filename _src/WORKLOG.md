@@ -1052,3 +1052,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 168 - deepen_37/38: tvdrama 217->~780, actionmovie 112->~550, romcom 135->~408.
 - NEXT title lists: hsmovie, superheromovie, sportsmovie, spacemovie, western, animated, xmasmovie, comedy, scarymovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
 - People left: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian.
+
+## Build 169 - favicon (Gil 28 Dec 12:44pm): favicon.svg built from scene.js face(5) (crowned character) on #14141A rounded square; favicon.ico, favicon-32.png, apple-touch-icon.png, icon-192.png; link tags after <title>. deploy.sh now copies them plus deepen_3*.py, cleanday.py, mkday.py, daily_curated.json.
