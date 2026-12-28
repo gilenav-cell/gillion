@@ -393,6 +393,193 @@ TomTom
 Alpine
 Pebble
 Tile
+Marantz
+Polk Audio|polk
+Kingston
+Crucial
+Emerson
+Dynex
+Westinghouse
+Sylvania
+GE|general electric
+Element
+Sceptre
+Onn|onn.
+Coby
+Craig
+Memorex
+Maxell
+TDK
+Aiwa
+Hitachi
+Fujitsu
+NEC
+Mitsubishi
+Daewoo
+Sansui
+Fisher
+Technics
+Teac
+Akai
+Nakamichi
+Bowers & Wilkins|bowers and wilkins|b&w
+KEF
+Focal
+Beyerdynamic
+AKG
+Plantronics|poly
+HyperX|hyperx
+SteelSeries|steelseries
+Astro|astro gaming
+Elgato
+Blue|blue yeti|blue microphones
+Rode|røde
+Tascam
+Roland
+Korg
+Moog
+Native Instruments
+Wacom
+Valve|steam deck
+Commodore
+Tandy|radioshack|radio shack
+Packard Bell
+eMachines|emachines
+Sun Microsystems|sun
+Silicon Graphics|sgi
+Cray
+DEC|digital equipment
+Wang
+Amiga
+Handspring
+Sinclair
+Amstrad
+Acorn
+Raspberry Pi
+Arduino
+Framework
+System76|system 76
+Origin PC|origin
+CyberPowerPC|cyberpower
+iBuyPower|ibuypower
+NZXT
+Gigabyte
+ASRock|asrock
+EVGA|evga
+Zotac
+Sapphire
+PNY
+G.Skill|g skill|gskill
+Cooler Master
+Thermaltake
+Noctua
+be quiet!|be quiet
+Fractal Design|fractal
+Lian Li
+Phanteks
+Seasonic
+Sk Hynix|hynix
+Micron
+Broadcom
+MediaTek|mediatek
+ARM
+TSMC
+Foxconn
+Realtek
+Creative|creative labs|sound blaster
+3dfx
+ATI
+Matrox
+Hercules
+US Robotics|u.s. robotics
+Iomega|zip drive
+Maxtor
+Quantum
+D-Link|d link
+Ubiquiti|unifi
+Eero|eero
+Arris
+Arlo
+Blink
+SimpliSafe|simplisafe
+Ecobee|ecobee
+Philips Hue|hue
+Kasa
+Govee
+Nanoleaf
+Dyson
+iRobot|roomba
+Eufy
+Ecovacs
+Parrot
+Skydio
+Insta360|insta 360
+Ricoh
+Pentax
+Minolta|konica minolta
+Hasselblad
+Sigma
+Tamron
+Zeiss|carl zeiss
+Blackmagic|blackmagic design
+RED|red digital cinema
+Arri
+Magellan
+Polar
+Suunto
+Whoop
+Oura
+Withings
+Amazfit
+Nothing
+Oppo
+Vivo
+Realme
+Honor
+ZTE
+Alcatel
+Kyocera
+Ericsson|sony ericsson
+Siemens
+Fairphone
+Meizu
+Tecno
+Infinix
+Micromax
+BLU|blu
+Sidekick|danger
+Chromecast
+TiVo|tivo
+Slingbox|sling
+Ouya
+Tiger Electronics|tiger
+Coleco|colecovision
+Mattel Electronics|intellivision
+Magnavox Odyssey|odyssey
+Turbografx
+Neo Geo|snk
+3DO
+Bandai|wonderswan
+VTech|vtech
+LeapFrog|leapfrog
+Crosley
+Victrola
+Audiovox
+Jensen
+Kicker
+Rockford Fosgate
+JL Audio
+Boss Audio|boss
+Monster|monster cable
+Otterbox|otterbox
+Mophie
+PopSockets|popsocket
+Spigen
+Zagg|zagg
+Targus
+Kensington
+Apc|american power conversion
+Tripp Lite
 """, ['Name an electronics or computer brand'], MIX)
 simple('otc', """
 Tylenol
@@ -602,7 +789,7 @@ Texaco
 Marathon
 Valero
 Circle K
-Costco
+Costco|costco gas
 Buc-ee's|bucees|buc ees
 Royal Farms
 QuikTrip|qt|quik trip
@@ -617,7 +804,7 @@ Kwik Trip
 Cumberland Farms
 Hess
 Safeway
-Sam's Club|sams club
+Sam's Club|sams club|sam's club gas
 BJ's|bjs
 Walmart
 QuickChek|quick chek
@@ -630,7 +817,7 @@ Kum & Go|kum and go
 Getty
 Turkey Hill
 GetGo
-Kroger
+Kroger|kroger fuel
 Maverik
 Stewart's|stewarts
 Rutter's|rutters
@@ -653,7 +840,7 @@ Clark
 Irving
 Esso
 Petro-Canada|petro canada
-Meijer
+Meijer|meijer gas
 H-E-B|heb
 Hy-Vee|hyvee
 Road Ranger
@@ -692,6 +879,87 @@ Flash Foods
 The Pantry
 Scotchman
 WilcoHess|wilco hess|wilco
+Quik Stop
+Gate|gate petroleum
+Daily's|dailys
+Husky
+Ultramar
+Co-op|coop
+Pioneer
+Canadian Tire Gas+|canadian tire
+Couche-Tard|couche tard
+Mac's|macs
+Pemex
+Oxxo|oxxo gas
+Petrobras|br
+YPF
+Copec
+Repsol
+Cepsa
+Galp
+TotalEnergies
+Aral
+Agip|eni
+Q8
+Jet
+OMV
+Statoil
+Neste
+Caltex
+Ampol
+Puma
+Engen
+Sasol
+Indian Oil|indianoil
+Bharat Petroleum
+Petronas
+Sinopec
+PetroChina|cnpc
+Eneos
+Idemitsu
+Cosmo
+Gs Caltex
+PTT
+Pertamina
+Petron
+Aramco
+ADNOC|adnoc
+Gazprom
+Skelly
+Humble
+Enco
+Richfield
+Flying a
+Kerr-McGee|kerr mcgee
+Derby
+Bay
+Merit
+Uni-mart|uni mart
+Convenient Food Mart
+White Hen Pantry|white hen
+Majik Market
+Jr. Food Mart|jr food mart
+E-Z Mart|ez mart|e-z mart
+Minit Mart
+Tom Thumb
+Wesco
+Admiral
+Swifty
+MotoMart|motomart
+Break Time
+Little General
+Go-Mart|go mart
+Par Mar
+A-plus|aplus|a plus
+Jacksons
+Plaid Pantry
+Chevron Extramile|extramile|extra mile
+Rotten Robbie
+Terrible Herbst|terrible's
+Rebel
+Aloha|aloha petroleum
+Hele
+Giant|giant gas
 """, ['Name a gas station or convenience store chain'], MIX)
 simple('mascot', """
 Tony the Tiger|tony

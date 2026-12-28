@@ -1381,6 +1381,72 @@ Cameron's|camerons
 Kauai Coffee
 Kona|kona coffee
 Jamaican Blue Mountain|blue mountain
+Country Style
+Van Houtte
+CC's|ccs coffee|cc's coffee house
+French Market
+Luzianne
+Café Pilon|pilon|cafe pilon
+La Llave
+Medaglia D'Oro|medaglia doro
+Carte Noire
+Dallmayr
+Senseo
+Kenco
+Moccona
+Nabob
+Dunn Brothers|dunn bros
+Peace Coffee
+Ritual
+Sightglass
+Equator
+Groundwork
+Alfred|alfred coffee
+Urth Caffe|urth
+Birch Coffee|birch
+Devoción|devocion
+Metropolis
+George Howell
+Toby's Estate
+Bad Ass Coffee|bad ass coffee of hawaii
+Lion Coffee|lion
+Hawaiian Isles
+MJB
+Cafe Britt|café britt
+Bones Coffee|bones
+Fire Dept. Coffee|fire department coffee
+Happy Coffee
+Atlas Coffee Club
+Four Sigmatic
+Super Coffee
+Chameleon
+Wandering Bear
+General Foods International|international coffee
+Luckin|luckin coffee
+Manner
+Pacific Coffee
+Doutor
+Ueshima|ucc
+Café Coffee Day|cafe coffee day|ccd
+Trung Nguyên|trung nguyen|g7
+Highlands Coffee|highlands
+OldTown|oldtown white coffee
+Kopiko
+Gold Blend|nescafé gold
+L'or|lor
+Paulig|juhla mokka
+Löfbergs|lofbergs
+Zoégas|zoegas
+Julius Meinl|meinl
+Caffè Vergnano|vergnano
+Delta Cafés|delta
+Pilão|pilao
+The Coffee Club|coffee club
+Mugg & Bean|mugg and bean
+Vida e Caffè|vida e caffe
+Aroma|aroma espresso bar
+Cofix
+Mikel
 """.replace('Caribou\n', ''), """
 Lipton
 Coca-Cola|coke

@@ -4414,6 +4414,78 @@ Andaz
 Thompson
 1 Hotel|1 hotels
 The Jefferson|jefferson
+Clarion
+Cambria
+Wingate|wingate by wyndham
+Hawthorn Suites
+Hotel Indigo|indigo
+Even Hotels|even
+Avid|avid hotels
+Four Points|four points by sheraton
+Autograph Collection
+Luxury Collection|the luxury collection
+Edition|the edition
+Gaylord|gaylord hotels|gaylord opryland
+Delta Hotels|delta
+Signia
+Hyatt Regency
+Miraval
+Raffles
+Swissôtel|swissotel
+Mövenpick|movenpick
+Accor
+Radisson Blu
+Park Inn
+Park Plaza
+The Standard|standard
+Nobu Hotel|nobu
+Virgin Hotels|virgin
+Kalahari
+Margaritaville
+Sandals
+Beaches
+Club Med
+Red Lion
+Shilo Inn|shilo
+America's Best Value Inn|americas best value inn
+Jameson Inn
+Studio 6
+InTown Suites|intown suites
+My Place
+Belmond
+Six Senses
+Banyan Tree
+One&Only|one and only
+Oberoi
+Taj|taj hotels
+Kempinski
+Jumeirah
+Rotana
+Anantara
+Langham|the langham
+Harrah's|harrahs
+Premier Inn
+Jurys Inn
+Malmaison
+Citizenm
+Hostelling International|hi hostel
+Motel One
+NH Hotels|nh
+Meliá|melia
+Riu
+Barceló|barcelo
+Iberostar
+Scandic
+Toyoko Inn
+APA Hotel|apa
+Hotel Okura|okura
+Oyo
+Jinjiang
+Ibis Budget
+Formule 1|hotel f1|f1
+Sandman
+Coast Hotels
+Sonder
 """, ['Name a hotel chain or hotel brand'], MIX)
 simple('makeup', """
 Maybelline
