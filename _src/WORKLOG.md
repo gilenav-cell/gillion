@@ -1033,3 +1033,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 162 - deepen_29: coach 145->628, guitarist 138->540. cleanday now also strips 'is skipped'/'thrice'. After each build, scan data.js for fragments (node snippet in this session: / is skipped| twice\b| is not one|is a band|thrice/).
 - NEXT: childstar, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, mlbplayer, nflplayer, soccer, tennis, womenathlete; then title lists.
+
+## Build 164 - deepen_30/31: mlbplayer 226->915, nflplayer 206->825 (its list is _NFL_OK in extra_topics36.py - appended by hand script, deepen2 can't find it), soccer 170->807.
+- Sports people done: qb, nba, nhl, mlb, nfl, soccer, olympian, coach, golfer, racer, fighter, wrestler. Still: tennis(258), womenathlete(169), announcer.
+- NEXT: childstar, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, tennis, womenathlete, comedian?, rapper, countrysinger, rockband; then title lists (movies/TV/songs), then food/brand/things under 150, Closest lists, d_ Daily lists.

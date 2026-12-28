@@ -467,6 +467,568 @@ Nikocado Avocado
 Linus Tech Tips|linus
 Unbox Therapy
 Rebecca Black
+TommyInnit|tommy innit
+Technoblade
+GeorgeNotFound|george not found
+Sapnap
+Tubbo
+Ranboo
+Quackity
+Karl Jacobs
+Disguised Toast|toast
+Corpse Husband|corpse
+DrDisrespect
+Summit1g|summit
+Asmongold
+Mizkif
+Myth
+Clix
+Bugha
+SypherPK|sypher
+Lachlan
+Ali-A|ali a
+Stampy|stampylongnose|stampy cat
+SkyDoesMinecraft|sky does minecraft
+Aphmau
+LaurenzSide|laurenzside
+iHasCupquake|ihascupquake
+Game Theory|matpat|mat pat
+The Try Guys|try guys
+Kurzgesagt
+CGP Grey
+Tom Scott
+SmarterEveryDay|smarter every day|destin sandlin
+Physics Girl
+Hank Green
+John Green
+Vlogbrothers|vlog brothers
+CrashCourse|crash course
+Peter McKinnon|mckinnon
+Gabbie Hanna|gabbie
+Julien Solomita|julien
+Jason Nash
+Zane Hijazi|zane
+Heath Hussar|heath
+Corinna Kopf|corinna
+Josh Peck
+The Dolan Twins|dolan twins|ethan dolan|grayson dolan
+Cody Ko
+Noel Miller
+Kurtis Conner|kurtis
+Danny Gonzalez|danny
+Drew Gooden
+Jarvis Johnson
+Eddy Burback|eddy
+Gus Johnson
+Chris Olsen
+Tinx
+Monet McMichael
+Haley Baylee|haley kalil
+Avani Gregg|avani
+Chase Hudson|lil huddy|huddy
+Griffin Johnson
+Tayler Holder
+Nessa Barrett|nessa
+Jaden Hossler|jxdn
+Anthony Reeves
+Michael Le|justmaiko
+Spencer X|spencerx
+Brent Rivera|brent
+Lexi Rivera|lexi
+Ben Azelart|azelart
+Pierson|pierson wodzynski
+Lexi Hensler
+Dom Brack
+Jeremy Hutchins
+Stokes Twins|alan stokes|alex stokes
+Sofie Dossi|sofie
+Hype House|the hype house
+Sway House
+Team 10|team ten
+FaZe Rug|faze rug|rug
+FaZe Banks|ricky banks|banks
+FaZe Adapt|adapt
+100 Thieves|nadeshot|matt haag
+Miniminter|simon minter
+Zerkaa|josh bradley
+Vikkstar123|vikkstar|vik
+TBJZL|tobi
+Behzinga|ethan payne
+W2S|wroetoshaw|harry lewis
+Chunkz
+Yung Filly|filly
+Niko Omilana|niko
+Max Fosh
+Callux
+Calfreezy
+Deji
+Joe Weller|weller
+Caspar Lee|caspar
+Joe Sugg|thatcherjoe
+Alfie Deyes|pointlessblog
+Tanya Burr
+Jim Chapman
+Marcus Butler
+Troye Sivan|troye
+Joey Graceffa|graceffa
+Mamrie Hart|mamrie
+Nerdy Nummies
+Emily Mariko|mariko
+Matty Matheson|matheson
+Epic Meal Time|harley morenstein
+Mukbang|nikocado
+Zach Choi
+Stephanie Soo|soo
+BeardMeatsFood|beard meats food
+Manny MUA|manny mua|manny gutierrez
+Patrick Starrr|patrick starrr
+Jackie Aina|aina
+Tati Westbrook|tati
+Laura Lee
+Nikita Dragun|dragun
+Mikayla Nogueira|mikayla
+Meredith Duxbury|duxbury
+Hyram|skincare by hyram
+Safiya Nygaard|safiya
+Simply Nailogical|simplynailogical|cristine
+Jenn Im|im
+Ingrid Nilsen
+Eva Gutowski|mylifeaseva
+Alisha Marie
+Niki and Gabi|niki demartino|gabi demartino
+LaurDIY|laurdiy|lauren riihimaki
+Remi Cruz|remi
+Aspyn Ovard|aspyn
+Hannah Stocking|stocking
+Inanna Sarkis|sarkis
+Anwar Jibawi|anwar
+Rudy Mancuso|mancuso
+Juanpa Zurita|juanpa
+Amanda Cerny|cerny
+Hayes Grier
+Matthew Espinosa|espinosa
+Jack and Jack|jack & jack|jack gilinsky|jack johnson
+Shawn Mendes
+Thomas Sanders
+Brittany Furlan|furlan
+Christian DelGrosso|delgrosso
+DeStorm Power|destorm
+Jerry Purpdrank|purpdrank
+Alissa Violet|alissa
+Tessa Brooks
+Erika Costell|costell
+Tydus
+Like Nastya|nastya
+Diana and Roma|kids diana show
+Vlad and Niki
+Cocomelon
+Dhar Mann|dhar
+SML|supermariologan|super mario logan
+FGTeeV|fgteev
+The Ace Family|ace family|austin mcbroom
+The LaBrant Fam|labrant family|cole and sav|savannah labrant
+8 Passengers
+Roman Atwood|atwood
+Vitaly|vitalyzdtv
+Prank vs Prank|jesse wellens
+Jack Vale
+Steve-O|steve o
+SteveWillDoIt|steve will do it
+Matt D'Avella|matt davella
+Nas Daily|nuseir yassin
+Drew Binsky|binsky
+Kara and Nate
+Eamon and Bec|eamon & bec
+Lost LeBlanc
+Sailing La Vagabonde
+Mr. Ballen|mrballen|mr ballen
+Bailey Sarian|sarian
+Kendall Rae
+Eleanor Neale
+Buzzfeed Unsolved|ryan bergara|shane madej|watcher
+Loey Lane
+Nexpo
+Wendigoon
+Internet Historian
+penguinz0|moistcr1tikal|cr1tikal|charlie white|moist critical
+Jschlatt|schlatt
+Jacksfilms|jack films|jack douglass
+iDubbbz|idubbbz|ian carter
+h3h3|h3h3productions|ethan klein|hila klein
+Filthy Frank|joji|george miller
+MaxMoeFoe|maxmoefoe
+Pyrocynical
+Leafy|leafyishere
+Keemstar|keem|dramaalert
+Boogie2988|boogie
+AngryJoe|angry joe
+videogamedunkey|dunkey
+Scott the Woz|scott wozniak
+Nostalgia Critic|doug walker
+Angry Video Game Nerd|avgn|james rolfe
+Game Grumps|egoraptor|arin hanson|danny sexbang|dan avidan
+JonTron|jontron|jon jafari
+ProJared
+The Completionist
+PeanutButterGamer|pbg
+Chuggaaconroy|chugga
+NintendoCapriSun
+Achievement Hunter|geoff ramsey|michael jones
+Rooster Teeth|burnie burns|gavin free
+The Slow Mo Guys|slow mo guys
+Corridor Digital|corridor crew
+Freddie Wong|freddiew|rocketjump
+Ryan Higa|nigahiga
+Kevjumba|kevin wu
+Wong Fu Productions|wong fu
+Timothy DeLaGhetto|traphik|timothy delaghetto
+David So
+Anna Akana|akana
+Natalie Tran|communitychannel
+Shay Carl|shaytards
+Charles Trippy|ctfxc
+Mystery Guitar Man|joe penna
+Dave Days
+Tay Zonday|chocolate rain
+Chris Crocker|leave britney alone
+Numa Numa guy|gary brolsma
+Star Wars Kid
+Antoine Dodson|dodson
+Sweet Brown
+Charlie Bit My Finger|charlie bit me
+David After Dentist
+Keyboard Cat
+Grumpy Cat
+Doug the Pug
+Jiffpom|jiff pom
+Lil Bub
+Nala Cat
+Tuna Melts My Heart
+Boo the Pomeranian|boo
+Marnie the Dog
+Maru
+Crusoe the Dachshund
+Hasbulla
+Baby Gronk
+Bhad Bhabie|danielle bregoli|cash me outside
+Lil Tay
+Piper Rockelle|piper
+Salish Matter|jordan matter
+Nidal Wonder|nidal
+Txunamy
+Everleigh Rose|everleigh
+Annie LeBlanc|jules leblanc
+Hayden Summerall
+Mackenzie Ziegler|kenzie ziegler
+Maddie Ziegler|maddie
+Jacob Sartorius|sartorius
+Mark Thomas
+Zach Clayton|bruhitszach
+Carter Reynolds
+Magcon|magcon boys
+Dobre Brothers|dobre twins|lucas and marcus
+Sneako
+Jordan Peterson|peterson
+Ben Shapiro|shapiro
+Joe Rogan|rogan
+Andrew Schulz|schulz
+Bobbi Althoff|althoff
+Sofia Franklyn
+Bert Kreischer|bert
+Tom Segura
+Mike Majlak|majlak
+George Janko|janko
+Lex Fridman|fridman
+Andrew Huberman|huberman
+Jay Shetty|shetty
+Mel Robbins|robbins
+Grant Cardone|cardone
+Alex Hormozi|hormozi
+Graham Stephan|stephan
+Dave Ramsey|ramsey
+Codie Sanchez
+Humphrey Yang
+Kim Kardashian|kim k
+Kylie Jenner|kylie
+Kendall Jenner
+Khloe Kardashian|khloé
+Paris Hilton|paris
+Chiara Ferragni|ferragni
+Camila Coelho
+Aimee Song|song of style
+Danielle Bernstein|weworewhat
+Arielle Charnas|something navy
+Rocky Barnes
+Negin Mirsalehi
+Leonie Hanne
+Matilda Djerf|djerf
+Sofia Richie Grainge|sofia richie
+Nara Smith|nara
+Hannah Neeleman|ballerina farm
+Wishbone Kitchen
+The Pioneer Woman|ree drummond
+Kayla Itsines|itsines
+Cassey Ho|blogilates
+Chloe Ting|ting
+Pamela Reif|reif
+Whitney Simmons
+Sommer Ray
+Jen Selter|selter
+Michelle Lewin
+Joe Wicks|the body coach
+Jeff Nippard|nippard
+Athlean-X|athlean x|jeff cavaliere
+Bradley Martyn|martyn
+Larry Wheels
+Sam Sulek|sulek
+Liver King|brian johnson
+David Goggins|goggins
+Cbum|chris bumstead
+Jesse James West
+Will Tennyson|tennyson
+Greg Doucette|doucette
+Yoga With Adriene|adriene mishler
+Cody Rigsby|rigsby
+Robin Arzon|arzon
+Ally Love
+Emma Lovewell
+Tunde Oyeneyin|tunde
+Matt Rife|rife
+Trevor Wallace
+Kountry Wayne
+Brandon Rogers
+Brandon Farris|farris
+Daniel LaBelle|labelle
+Adam Waheed|adamw
+Sarah Cooper
+Elyse Myers|myers
+The Mcfarlands
+Corey Funk
+Brodie Smith
+Tanner Fox
+Devin Supertramp|devinsupertramp|devin graham
+Shonduras|shaun mcbride
+Ben Brown
+Louis Cole|funforlouis
+Jon Olsson|olsson
+Supercar Blondie|alex hirschi
+Doug DeMuro|demuro
+Whistlindiesel|whistlin diesel
+Cleetus McFarland|cleetus
+ChrisFix|chris fix
+TheStradman|stradman
+Tavarish
+Donut Media|donut
+Adam LZ|adam lz
+Shmee150|shmee
+Good Good|good good golf
+Rick Shiels|shiels
+Grant Horvat|horvat
+Bryson DeChambeau
+Bob Does Sports|bob does sports
+Jesser
+Cash Nasty|cashnasty
+Flight|flightreacts|flight reacts
+Tjass
+Kristopher London
+Jidion|jidion
+Caseoh|caseoh
+Plaqueboymax|plaqueboy max
+DDG|ddg
+Funny Mike|funnymike
+CJ So Cool|cj so cool
+DeShae Frost
+Queen Naija
+Clarence NYC
+De'arra and Ken|dk4l
+Kyle Exum
+Zias|zias and blou
+Berleezy|berlin edmond
+CoryxKenshin|coryxkenshin|cory kenshin
+Dashie|dashiegames
+Kubz Scouts|jay from the kubz scouts
+8-BitRyan|8 bit ryan
+Theodd1Sout|the odd1sout|theodd1sout james|james rallison
+Jaiden Animations|jaiden
+Domics|dominic panganiban
+sWooZie|swoozie|adande thorne
+TimTom|timtom
+Let Me Explain Studios|rebecca parham
+Illymation
+Haminations
+Alex Clark
+Ice Cream Sandwich|sam onella
+OverSimplified|oversimplified
+Bill Wurtz|wurtz
+Casually Explained
+Lemmino
+Wendover Productions|wendover
+RealLifeLore|real life lore
+Johnny Harris
+Cleo Abram
+Simone Giertz|giertz
+Michael Reeves|reeves
+William Osman|osman
+Stuff Made Here|shane wighton
+Colin Furze|furze
+Hacksmith|the hacksmith
+I Did a Thing
+Backyard Scientist|the backyard scientist
+NileRed|nile red
+Styropyro
+ElectroBOOM|electroboom|mehdi sadaghdar
+Steve Mould|mould
+Numberphile
+3Blue1Brown|3blue1brown|grant sanderson
+Vihart|vi hart
+MinutePhysics|minute physics
+SciShow|sci show
+AsapSCIENCE|asap science
+Doctor Mike|dr. mike|mikhail varshavski
+Dr. Pimple Popper|sandra lee|dr pimple popper
+LegalEagle|legal eagle|devin stone
+ContraPoints|contrapoints|natalie wynn
+Lindsay Ellis
+Jenny Nicholson|nicholson
+Hbomberguy|harry brewis
+Folding Ideas|dan olson
+Philosophy Tube|abigail thorn
+Khadija Mbowe
+D'Angelo Wallace|dangelo wallace
+Tiffany Ferguson|tiffanyferg
+Mina Le
+ModernGurlz
+Nick Eh 30|nick eh 30
+LazarBeam|lazarbeam|lannan eacott
+Muselk
+Fresh
+Loserfruit|lufu
+Crayator
+Mully
+Vindooly
+Chilled Chaos
+H2ODelirious|h2o delirious|delirious
+VanossGaming|vanoss
+Lui Calibre
+I AM WILDCAT|wildcat
+Mini Ladd|miniladd
+Daithi De Nogla|nogla
+BasicallyIDoWrk|marcel
+Terroriser
+Moo Snuckel
+Ohmwrecker
+CaRtOoNz|cartoonz
+Bryce Games
+Seananners|sea nanners
+Tobuscus|toby turner
+Syndicate|tom cassell|the syndicate project
+Tmartn|trevor martin
+OpTic Gaming|optic|hecz|scump
+Dr Lupo
+CouRage|courage|courageJD
+Typical Gamer|typicalgamer
+Sodapoppin|sodapoppin|soda
+Lirik
+Forsen
+Tyler1|tyler 1|loltyler1
+Faker
+Doublelift
+Sneaky
+Imaqtpie|qt pie
+Trick2g
+Kripp|kripparrian
+Reckful
+Trainwreckstv|trainwreck|trainwrecks
+Destiny
+Vaush
+Ibai|ibai llanos
+AuronPlay|auronplay
+El Rubius|elrubius|rubius
+Vegetta777|vegetta
+TheGrefg|grefg|the grefg
+Luisito Comunica|luisito
+German Garmendia|germán garmendia|hola soy german
+Whindersson Nunes|whindersson
+Felipe Neto|neto
+Casimiro|cazé
+Squeezie
+Cyprien
+Norman|norman fait des vidéos
+Gronkh
+Rezo
+CarryMinati|carryminati|ajey nagar
+BB Ki Vines|bhuvan bam
+Technical Guruji
+Ashish Chanchlani|chanchlani
+Triggered Insaan
+T-Series|t series
+Hikakin|hikakin
+Hajime Shacho|hajime
+Fischer's
+Kizuna AI|kizuna ai
+Gawr Gura|gura
+Ironmouse
+Kson
+Pekora|usada pekora
+Korone|inugami korone
+Li Ziqi|liziqi
+Papi Jiang
+Austin Li Jiaqi|li jiaqi|lipstick king
+Viya
+Pony|pony syndrome
+Risabae
+Heopop
+Banzz
+Boki|eat with boki
+Tzuyang|tzuyang
+Hamzy
+Dona
+Jessica Kobeissi
+Brandon Woelfel|woelfel
+Murad Osmann|osmann
+Jay Alvarrez|alvarrez
+Alexis Ren|ren
+Dan Bilzerian|bilzerian
+Tai Lopez|here in my garage
+Salt Bae|nusret
+CZN Burak|czn burak|burak özdemir
+Uncle Roger|nigel ng
+Mythical Kitchen|josh scherer
+Sean Evans|hot ones
+Amelia Dimoldenberg|chicken shop date|dimoldenberg
+Ziwe
+Quenlin Blackwell|quenlin
+Enya Umanzor|enjajaja
+Drew Phillips
+Rickey Thompson|rickey
+Denzel Dion
+Larray
+Benny Drama|benito skinner
+Chris Klemens
+Elle Mills
+Antonio Garza|garza
+Hannah Meloche|meloche
+Ellie Thumann|thumann
+Summer McKeen|mckeen
+Haley Pham|pham
+Olivia Jade|olivia jade giannulli
+Sydney Serena
+Mia Maples
+Darcy Mcqueeny
+Katie Fang|fang
+Jake Shane|octopusslover8
+Tefi Pessoa|hellotefi
+Remi Bader|bader
+Victoria Paris
+Reesa Teesa|who tf did i marry
+Keith Lee
+Jordan Howlett|jordan the stallion
+Logan Moffitt|cucumber guy
+Corn Kid|tariq
+Doggface208|nathan apodaca|dogg face
+Jools Lebron|very demure
+Tube Girl|sabrina bahsoon
+Binley Arthur
 """, ['Name a famous YouTuber, streamer or social media star'], POP)
 simple('sportsmascot', """
 Phillie Phanatic|phanatic|the phanatic

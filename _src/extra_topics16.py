@@ -472,6 +472,311 @@ Hideki Tojo|tojo
 Yoon Suk Yeol
 Moon Jae-in
 Nayib Bukele|bukele
+Anthony Eden|eden
+Harold Macmillan|macmillan
+Harold Wilson
+Edward Heath|heath
+James Callaghan|callaghan
+Stanley Baldwin|baldwin
+David Lloyd George|lloyd george
+William Gladstone|gladstone
+William Pitt|pitt the younger
+Robert Walpole|walpole
+Lord Palmerston|palmerston
+Robert Peel|peel
+Duke of Wellington|wellington
+King George VI|george vi
+Edward VIII
+King George V|george v
+Georges Pompidou|pompidou
+Valery Giscard d'Estaing|giscard d'estaing|giscard
+Francois Mitterrand|mitterrand
+Jacques Chirac|chirac
+Francois Hollande|hollande
+Georges Clemenceau|clemenceau
+Philippe Petain|pétain|petain
+Napoleon III
+Robespierre
+Konrad Adenauer|adenauer
+Willy Brandt|brandt
+Helmut Schmidt|schmidt
+Helmut Kohl|kohl
+Gerhard Schroder|schröder|schroeder|schroder
+Paul von Hindenburg|hindenburg
+Erich Honecker|honecker
+Frederick the Great
+Mario Draghi|draghi
+Matteo Renzi|renzi
+Giulio Andreotti|andreotti
+Giuseppe Garibaldi|garibaldi
+Victor Emmanuel II
+King Juan Carlos|juan carlos
+Felipe VI|king felipe
+Pedro Sanchez|pedro sánchez
+Jose Luis Rodriguez Zapatero|zapatero
+Jose Maria Aznar|aznar
+Felipe Gonzalez
+Antonio Salazar|salazar
+Antonio Costa
+Marcelo Rebelo de Sousa
+Leon Trotsky|trotsky
+Yuri Andropov|andropov
+Konstantin Chernenko|chernenko
+Viktor Yanukovych|yanukovych
+Petro Poroshenko|poroshenko
+Leonid Kuchma|kuchma
+Donald Tusk|tusk
+Andrzej Duda|duda
+Jaroslaw Kaczynski|kaczynski
+Josip Broz Tito|tito
+Aleksandar Vucic|vučić|vucic
+Nicolae Ceausescu|ceaușescu|ceausescu
+Enver Hoxha|hoxha
+Alexis Tsipras|tsipras
+Kyriakos Mitsotakis|mitsotakis
+Andreas Papandreou|papandreou
+Olof Palme|palme
+Magdalena Andersson
+Sanna Marin|marin
+Jens Stoltenberg|stoltenberg
+Mette Frederiksen|frederiksen
+Mark Rutte|rutte
+Geert Wilders|wilders
+Leo Varadkar|varadkar
+Eamon de Valera|de valera
+Michael Collins
+Bertie Ahern|ahern
+Mary Robinson
+Micheal Martin|micheál martin
+Ursula von der Leyen|von der leyen
+Jean-Claude Juncker|juncker
+Kurt Waldheim|waldheim
+Sebastian Kurz|kurz
+Jean Chretien|chrétien|chretien
+Brian Mulroney|mulroney
+Paul Martin
+Lester Pearson|lester b. pearson|pearson
+John Diefenbaker|diefenbaker
+William Lyon Mackenzie King|mackenzie king
+John A. Macdonald|sir john a. macdonald
+Wilfrid Laurier|laurier
+Kim Campbell
+Felipe Calderon|calderón|calderon
+Enrique Pena Nieto|peña nieto|pena nieto
+Carlos Salinas|salinas
+Porfirio Diaz|porfirio díaz
+Benito Juarez|juárez|juarez
+Santa Anna
+Pancho Villa|villa
+Emiliano Zapata|zapata
+Fulgencio Batista|batista
+Miguel Diaz-Canel|díaz-canel
+Che Guevara|guevara
+Daniel Ortega|ortega
+Anastasio Somoza|somoza
+Omar Torrijos|torrijos
+Rafael Trujillo|trujillo
+Papa Doc Duvalier|francois duvalier|duvalier
+Jean-Bertrand Aristide|aristide
+Michael Manley|manley
+Mia Mottley|mottley
+Eric Williams
+Alvaro Uribe|uribe
+Juan Manuel Santos|santos
+Gustavo Petro|petro
+Rafael Correa|correa
+Alberto Fujimori|fujimori
+Evo Morales|evo
+Salvador Allende|allende
+Michelle Bachelet|bachelet
+Sebastian Pinera|piñera|pinera
+Gabriel Boric|boric
+Eva Peron|evita|eva perón
+Cristina Fernandez de Kirchner|cristina kirchner|kirchner
+Nestor Kirchner
+Mauricio Macri|macri
+Carlos Menem|menem
+Getulio Vargas|vargas
+Dilma Rousseff|dilma|rousseff
+Fernando Henrique Cardoso|cardoso
+Jose Mujica|pepe mujica|mujica
+Alfredo Stroessner|stroessner
+Junichiro Koizumi|koizumi
+Fumio Kishida|kishida
+Yoshihide Suga|suga
+Shigeru Ishiba|ishiba
+Sanae Takaichi|takaichi
+Emperor Meiji|meiji
+Zhou Enlai|zhou
+Jiang Zemin|jiang
+Hu Jintao|hu
+Li Keqiang
+Puyi|the last emperor
+Empress Dowager Cixi|cixi
+Qin Shi Huang
+Tsai Ing-wen|tsai
+Lai Ching-te|william lai
+Lee Teng-hui
+Syngman Rhee|rhee
+Park Chung-hee|park chung hee
+Park Geun-hye|park geun hye
+Lee Jae-myung|lee jae myung
+Kim Dae-jung|kim dae jung
+Ngo Dinh Diem|diem
+Hun Sen
+Norodom Sihanouk|sihanouk
+Lee Hsien Loong
+Mahathir Mohamad|mahathir
+Najib Razak|najib
+Anwar Ibrahim|anwar
+Suharto
+Joko Widodo|jokowi
+Prabowo Subianto|prabowo
+Bongbong Marcos|ferdinand marcos jr
+Corazon Aquino|cory aquino|aquino
+Thaksin Shinawatra|thaksin
+King Bhumibol|bhumibol
+Rajiv Gandhi
+Manmohan Singh
+Atal Bihari Vajpayee|vajpayee
+Muhammad Ali Jinnah|jinnah
+Zulfikar Ali Bhutto
+Pervez Musharraf|musharraf
+Nawaz Sharif|sharif
+Imran Khan
+Zia-ul-Haq|zia ul haq|zia
+Sheikh Hasina|hasina
+Sheikh Mujibur Rahman|mujib
+Muhammad Yunus|yunus
+Mahinda Rajapaksa|rajapaksa
+Sirimavo Bandaranaike|bandaranaike
+Ashraf Ghani|ghani
+King Jigme|jigme khesar
+Ashoka
+Akbar
+Shah Jahan
+Ali Khamenei
+Mahmoud Ahmadinejad|ahmadinejad
+Hassan Rouhani|rouhani
+Mohammad Mosaddegh|mosaddegh
+Hafez al-Assad
+King Abdullah II|king abdullah|abdullah ii
+King Hussein|hussein of jordan
+King Faisal|faisal
+Ibn Saud|abdulaziz ibn saud
+Mohammed bin Zayed|mbz
+Sheikh Zayed|zayed
+Sheikh Mohammed bin Rashid|sheikh mohammed
+Emir of Qatar|tamim bin hamad|tamim
+Sultan Qaboos|qaboos
+Menachem Begin|begin
+Shimon Peres|peres
+Ariel Sharon|sharon
+Ehud Barak|barak
+Ehud Olmert|olmert
+Naftali Bennett|bennett
+Mahmoud Abbas|abbas
+Gamal Abdel Nasser|nasser
+Mohamed Morsi|morsi
+Abdel Fattah el-Sisi|sisi|el-sisi
+King Farouk|farouk
+King Hassan II
+King Mohammed VI|mohammed vi
+Habib Bourguiba|bourguiba
+Zine El Abidine Ben Ali|ben ali
+Abdelaziz Bouteflika|bouteflika
+Omar al-Bashir|bashir
+Meles Zenawi|zenawi
+Abiy Ahmed|abiy
+Mengistu Haile Mariam|mengistu
+Jomo Kenyatta|kenyatta
+Uhuru Kenyatta
+Daniel arap Moi|moi
+William Ruto|ruto
+Julius Nyerere|nyerere
+Yoweri Museveni|museveni
+Milton Obote|obote
+Mobutu Sese Seko|mobutu
+Patrice Lumumba|lumumba
+Laurent Kabila|kabila
+Kwame Nkrumah|nkrumah
+Jerry Rawlings|rawlings
+Nana Akufo-Addo|akufo-addo
+Olusegun Obasanjo|obasanjo
+Goodluck Jonathan
+Bola Tinubu|tinubu
+Sani Abacha|abacha
+Ellen Johnson Sirleaf|sirleaf
+Charles Taylor
+George Weah|weah
+Leopold Senghor|senghor
+Macky Sall|sall
+Felix Houphouet-Boigny|houphouët-boigny|houphouet-boigny
+Alassane Ouattara|ouattara
+Thomas Sankara|sankara
+Blaise Compaore|compaoré
+Paul Biya|biya
+Omar Bongo|bongo
+Emmerson Mnangagwa|mnangagwa
+Kenneth Kaunda|kaunda
+Hastings Banda|banda
+Samora Machel|machel
+Jose Eduardo dos Santos|dos santos
+Seretse Khama|khama
+Sam Nujoma|nujoma
+F.W. de Klerk|fw de klerk
+P.W. Botha|pw botha|botha
+Thabo Mbeki|mbeki
+Jacob Zuma|zuma
+Cyril Ramaphosa|ramaphosa
+Jan Smuts|smuts
+Shaka Zulu|shaka
+Mansa Musa
+Robert Menzies|menzies
+Gough Whitlam|whitlam
+Malcolm Fraser|fraser
+Bob Hawke|hawke
+Paul Keating|keating
+Kevin Rudd|rudd
+Julia Gillard|gillard
+Tony Abbott|abbott
+Malcolm Turnbull|turnbull
+John Key|key
+Helen Clark
+Christopher Luxon|luxon
+Pope Benedict XVI|benedict xvi
+Kofi Annan|annan
+Ban Ki-moon|ban ki moon
+Antonio Guterres|guterres
+Boutros Boutros-Ghali|boutros-ghali
+Dag Hammarskjold|hammarskjöld
+Hannibal
+Saladin
+Atahualpa
+Queen Isabella|isabella
+King Ferdinand
+Philip II
+Maria Theresa
+Franz Joseph|emperor franz joseph
+Gustavus Adolphus
+Queen Margrethe|margrethe ii
+King Harald|harald v
+King Carl XVI Gustaf|carl gustaf
+King Willem-Alexander|willem-alexander
+Queen Beatrix|beatrix
+King Philippe|philippe of belgium
+Prince Albert|albert ii of monaco
+Prince Rainier|rainier
+Grand Duke Henri
+King Leopold II|leopold ii
+Queen Liliuokalani|liliuokalani
+King Kamehameha|kamehameha
+Toussaint Louverture|toussaint
+Jean-Jacques Dessalines|dessalines
+Bernardo O'Higgins|ohiggins
+Jose de San Martin|san martín|san martin
+Pedro II|dom pedro
+Tupac Amaru|túpac amaru
 """, ['Name a world leader, past or present, who was not American'], MIX)
 simple('trackfield', """
 100 meters|100m|100 meter dash|100m dash|100 dash|100 yard dash|100|100 meter|100 metre|sprint
