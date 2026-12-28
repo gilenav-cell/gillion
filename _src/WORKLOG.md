@@ -1102,3 +1102,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 184 - deepen_58: gameshow 115->442, podcast 109->556. droplines guard fixed (it had not been applied in 183; Is It Cake? was caught by oldlines BEFORE shipping and put back).
 - ALWAYS run node oldlines.js before shipit; must say missing 0.
 - NEXT: onehit, hsmovie, spacemovie, truestory, franchise; comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
+
+## Build 185 - deepen_59: spacemovie 118->373, hsmovie 135->330.
+- NEXT: truestory, franchise, onehit, comedian; then food/brands/things under 150, Closest lists, d_ Daily lists (days 3-28), Daily days 29-32 Rare.
