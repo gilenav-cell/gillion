@@ -998,3 +998,10 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 152 - Daily Rare days 21-22 (16-17 Jan)
 - d21: tnames, psxbox, houseparts, wheels, newhorror. d22: enames, 2020ssongs, fried, canmex, uslandmarks. 50 questions left (days 23-32).
+
+## Build 154 - Daily Rare days 23-24 (18-19 Jan)
+- d23: gnames, michaels, sfoods, classroom, canimals. d24: hnames, fastfood, twowordcities, workout, softdrinks. 40 questions left (days 25-32).
+- PLAN for 25-32 (all qcheck'd new unless noted): d25 nnames, chrises, bfoods, concert, foreign car brands | d26 pnames, history-before-1900, holidays, football game, children's book
+  | d27 TV mom/dad, banimals, mfoods, playground/park, wnames | d28 famous Toms, tfoods, US city starting with S, hotel room, song with a number
+  | d29 manimals, US city starting with C, movie theater, song with a man's name, TV show with a person's name | d30 famous Davids, restaurant, one-word song title, movie with a person's name, swimming pool
+  | d31 panimals, song title that is a question, movie with an animal in title, one-word TV title, cruise ship | d32 famous Jennifers/Jessicas, band with The, movie with a place in title, gas station, baseball game.

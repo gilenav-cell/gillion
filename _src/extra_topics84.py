@@ -24729,3 +24729,2922 @@ Jagermeister|jägermeister
 Baileys
 Kahlua
 """)
+
+# ---- Day 25 ----
+_rare_turn('Name a first name that starts with the letter N (boy or girl)', MIX, 'd_nnames', """
+Nicholas|nick|nicolas|nicky|nikolas
+Nathan|nate
+Noah
+Nicole|nikki|nicki|nichole
+Natalie|nathalie
+Nancy|nan
+Naomi
+Nora|norah
+Neil|neal
+Nolan
+Norman|norm
+Nathaniel|nat
+Nelson
+Ned
+Nina
+Nadia
+Natasha
+Noel
+Noelle
+Norma
+Nell|nellie|nelly
+Nia|nyah
+Nigel
+Niles
+Nash
+Neville
+Newton|newt
+Nico|niko
+Nikolai
+Nixon
+Nehemiah
+Nasir|nas
+Nestor
+Niall
+Norbert
+Norris
+Nova
+Nevaeh
+Nyla|nylah
+Naya
+Nayeli
+Natalia
+Nadine
+Nanette
+Nettie
+Nichelle
+Nicolette
+Nikita
+Nola
+Noreen
+Novalee
+Nala|nahla
+Napoleon
+Navy
+Neo
+Nero
+Nicodemus
+Nils
+Noam
+Noble
+Nima
+Naveen
+Nadim
+Nabil
+Naim
+Najee
+Noe
+Nino
+Nydia
+Nerissa
+Nessa
+Neva
+Niamh
+Nigella
+Ninette
+Nita
+Noa
+Noemi
+Nona
+Noor|nour
+Nyx
+Nyomi
+Neriah
+Nalani
+Nataly
+Navi
+Neha
+Nisha
+Nimrod
+Ninian
+Nevin
+Newell
+Neymar
+Nikhil
+Norwood
+Nunzio
+Nye
+""", """
+Michael
+Mary
+Matthew
+Megan
+Mark
+Maria
+John
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Amy
+Anna
+Eric
+Ella
+Ian
+Olivia
+Oscar
+Henry
+Wendy
+Walter
+Xavier
+Yolanda
+Hannah
+Kyle
+""")
+
+_rare_turn('Name a famous person whose first name is Chris or Christopher', POP, 'd_chrises', """
+Chris Hemsworth|hemsworth
+Chris Evans|evans
+Chris Pratt|pratt
+Chris Rock|rock
+Chris Brown
+Chris Pine|pine
+Christopher Columbus|columbus
+Christopher Nolan|nolan|chris nolan
+Chris Paul|cp3
+Christopher Walken|walken|chris walken
+Chris Farley|farley
+Chris Martin
+Chris Stapleton|stapleton
+Christopher Reeve|reeve|chris reeve
+Christopher Lloyd|chris lloyd
+Chris Christie|christie
+Chris Tucker|tucker
+Chris Cornell|cornell
+Chris Bosh|bosh
+Chris Webber|webber
+Chris Evert|evert
+Chris Cuomo|cuomo
+Chris Wallace
+Chris Berman|berman
+Chris Harrison
+Chris Hansen
+Chris Jericho|jericho
+Chris Sale|sale
+Chris Jones
+Chris Carter|cris carter
+Chris Collinsworth|cris collinsworth|collinsworth
+Chris Johnson
+Chris Godwin|godwin
+Chris Olave|olave
+Chris Long
+Chris Mullin|mullin
+Chris Kattan|kattan
+Chris Parnell|parnell
+Chris Redd
+Chris Elliott
+Chris O'Donnell|chris odonnell
+Chris Cooper
+Chris Messina|messina
+Chris Klein
+Chris Noth|noth
+Christopher Meloni|chris meloni|meloni
+Christopher Lee
+Christopher Plummer|plummer
+Christopher Guest
+Christopher Mintz-Plasse|christopher mintz plasse|mclovin
+Christopher Eccleston|eccleston
+Christopher Abbott
+Christopher McDonald
+Christopher Knight
+Christopher Masterson
+Chris Colfer|colfer
+Chris Lowell
+Chris Sullivan
+Chris Hardwick|hardwick
+Chris Hayes
+Chris Matthews
+Chris Tomlin|tomlin
+Chris Young
+Chris Lane
+Chris Janson|janson
+Chris Isaak|isaak
+Chris Daughtry|daughtry
+Chris Kirkpatrick|kirkpatrick
+Chris Robinson
+Chris Squire|squire
+Chris Rea|rea
+Chris de Burgh|de burgh
+Chris Stein
+Chris Frantz
+Chris Carrabba|carrabba
+Chris Cagle|cagle
+Chris LeDoux|ledoux
+Christopher Cross
+Christopher Wallace|notorious b.i.g.|biggie|biggie smalls
+Chris Columbus
+Chris Miller
+Chris Weitz|weitz
+Chris Sanders
+Chris Buck
+Chris Van Allsburg|van allsburg
+Christopher Paolini|paolini
+Christopher Hitchens|hitchens
+Christopher Marlowe|marlowe
+Christopher Wren|wren
+Chris Kyle
+Chris Hadfield|hadfield
+Chris Gardner
+Chris Sununu|sununu
+Chris Murphy
+Chris Coons|coons
+Chris Van Hollen|van hollen
+Chris Dodd|dodd
+Christopher Wray|chris wray|wray
+Chris Krebs|krebs
+Chris Licht|licht
+Chris Simms|simms
+Chris Fowler|fowler
+Chris Russo|mad dog russo|mad dog
+Chris Broussard|broussard
+Chris Myers
+Chris Rose
+Chris Spielman|spielman
+Chris Doleman|doleman
+Chris Hogan
+Chris Carson
+Chris Ivory
+Chris Cooley|cooley
+Chris Chambers
+Chris Henry
+Chris Weinke|weinke
+Chris Leak
+Chris Petersen|petersen
+Chris Klieman|klieman
+Chris Beard|beard
+Chris Holtmann|holtmann
+Chris Mack
+Chris Collins
+Chris Finch|finch
+Chris Ballard
+Chris Grier
+Chris Duarte|duarte
+Chris Boucher|boucher
+Chris Kaman|kaman
+Chris Andersen|birdman|chris birdman andersen
+Chris Duhon|duhon
+Chris Wilcox|wilcox
+Chris Dudley
+Chris Jackson
+Chris Taylor
+Chris Bassitt|bassitt
+Chris Paddack|paddack
+Chris Carpenter
+Chris Iannetta|iannetta
+Chris Davis
+Chris Coghlan|coghlan
+Chris Owings|owings
+Chris Tillman|tillman
+Chris Hoiles|hoiles
+Chris Sabo|sabo
+Chris Chambliss|chambliss
+Chris Archer|archer
+Chris Osgood|osgood
+Chris Drury|drury
+Chris Neil
+Chris Kunitz|kunitz
+Chris Tanev|tanev
+Chris Chelios|chelios
+Chris Pronger|pronger
+Chris Kreider|kreider
+Chris Eubank|eubank
+Chris Weidman|weidman
+Chris Leben|leben
+Chris Lytle|lytle
+Chris Algieri|algieri
+Chris Arreola|arreola
+Chris Byrd
+Chris Wondolowski|wondolowski|wondo
+Chris Smalling|smalling
+Chris Waddle|waddle
+Chris Wood
+Chris Richards
+Chris Sutton
+Chris Kamara|kamara
+Chris Gayle|gayle
+Chris Woakes|woakes
+Chris Froome|froome
+Chris Hoy|hoy
+Chris Boardman|boardman
+Chris Sharma|sharma
+Chris Kirk
+Chris DiMarco|dimarco
+Chris Gotterup|gotterup
+Chris Buescher|buescher
+Christopher Bell
+Chris Moneymaker|moneymaker
+Chris Ferguson
+Chris Masters
+Chris Sabin|sabin
+Christopher Daniels
+Chris Pontius|pontius
+Chris Soules|soules
+Chris Appleton|appleton
+Chris Olsen
+Chris Stuckmann|stuckmann
+Chris Distefano|distefano
+Chris Fleming
+Chris Gethard|gethard
+Chris Harris Jr.|chris harris jr|chris harris
+Chris Lilley
+Chris Tarrant|tarrant
+Chris Moyles|moyles
+Chris Packham|packham
+Chris Barrie
+Chris O'Dowd|chris odowd|o'dowd
+Chris Penn
+Chris Lemmon
+Chris Sarandon|sarandon
+Chris Bauer
+Chris Diamantopoulos|diamantopoulos
+Chris Marquette
+Chris Zylka|zylka
+Chris Santos
+Chris Cosentino|cosentino
+Chris Bianco|bianco
+Chris Ware
+Chris Claremont|claremont
+Chris Bachalo
+Chris Metzen|metzen
+Chris Roberts
+Chris Sawyer
+Chris Avellone|avellone
+Chris Wedge
+Chris Renaud|renaud
+Chris Williams
+Chris McKay
+Chris Morris
+Chris Marker
+Chris Cunningham
+Chris Blackwell|blackwell
+Chris Thile|thile
+Chris Botti|botti
+Chris Potter
+Chris Whitley
+Chris Knight
+Chris Stamey
+Chris Bell
+Chris Hillman|hillman
+Chris Dreja|dreja
+Chris Slade
+Chris Adler
+Chris Barnes
+Chris Broderick
+Chris Wolstenholme|wolstenholme
+Chris Shiflett|shiflett
+Chris Vrenna
+Chris Kilmore
+Chris Cester
+Chris Cheney
+Chris Lowe
+Chris Difford|difford
+Chris Barber
+Chris Farlowe
+Chris Montez|montez
+Chris Kenner
+Chris Webby|webby
+Chris Travis
+Chris Rivers
+DJ Premier|christopher martin
+""", """
+Chris Griffin
+Christopher Robin
+Chris Traeger
+Chris Redfield
+Christopher Moltisanti
+Chris Keller
+Chris Turk|turk
+Chris Halliwell
+Chris McLean
+Chris Partlow
+Christian Bale
+Christina Aguilera
+Christine Baranski
+Kris Jenner
+Kris Kristofferson
+Kris Bryant
+Kristen Bell
+Christian McCaffrey
+Christian Slater
+Cristiano Ronaldo|ronaldo
+Khris Middleton
+Krist Novoselic
+Criss Angel
+Chrissy Teigen
+Christie Brinkley
+Christoph Waltz
+Kris Kringle|santa claus
+Tom Hanks
+Taylor Swift
+LeBron James|lebron
+""")
+
+_rare_turn('Name a food or drink that starts with the letter B', FOOD, 'd_bfoods', """
+Bacon
+Bread
+Burger
+Banana|bananas
+Burrito
+Butter
+Beans
+Beef
+Broccoli
+Brownie|brownies
+Bagel
+Biscuit|biscuits
+Blueberry|blueberries
+Beer
+Bourbon
+Barbecue|bbq
+Baked potato
+Baked beans|boston baked beans
+BLT
+Brisket
+Bratwurst|brat|brats
+Buffalo wings|buffalo chicken wings
+Banana bread
+Banana split
+Brussels sprouts|brussel sprouts
+Bell pepper|bell peppers
+Black beans
+Blackberry|blackberries
+Bologna|baloney
+Baguette
+Breadsticks
+Breakfast burrito
+Breakfast sandwich|bacon egg and cheese
+Bacon cheeseburger
+Baby back ribs|bbq ribs|barbecue ribs
+Barbecue chicken|bbq chicken
+Barbecue sauce|bbq sauce
+Beef stew
+Beef jerky
+Beef Wellington
+Beef stroganoff
+Beef and broccoli
+Biscuits and gravy
+Birthday cake
+Blueberry muffin|blueberry muffins
+Blueberry pie
+Blueberry pancakes
+Boba|bubble tea|boba tea
+Boiled eggs|boiled egg
+Bloody Mary
+Brandy
+Bellini
+Baklava
+Basil
+Bass
+Beet|beets
+Berries|berry
+Bisque|lobster bisque
+Black-eyed peas|black eyed peas
+Blue cheese|bleu cheese
+Bok choy
+Bolognese|spaghetti bolognese
+Borscht
+Bouillabaisse
+Brie
+Bruschetta
+Bulgogi
+Bundt cake
+Buttermilk
+Butternut squash
+Butterscotch
+Brioche
+Bean dip
+Bean burrito
+Beignet|beignets
+Bibimbap
+Biryani
+Biscotti
+Black coffee
+Black tea
+Black Forest cake
+Blondie|blondies
+Blintz|blintzes
+Bao|bao bun|bao buns
+Banh mi|bánh mì
+Baba ganoush|baba ghanoush
+Babka
+Baked ziti
+Baked Alaska
+Bananas Foster
+Barley
+Bay leaf|bay leaves
+Bean sprouts
+Bear claw
+Bearnaise|béarnaise
+Bechamel|béchamel
+Bison
+Bitters
+Black pudding|blood sausage
+Blood orange
+Bloomin' Onion|blooming onion
+Blue crab
+Boiled peanuts
+Bon bons|bonbons
+Boston cream pie|boston cream donut
+Bouillon|broth
+Boysenberry
+Bran muffin|bran|bran flakes
+Branzino
+Bread pudding
+Bread and butter pickles
+Breadfruit
+Brown rice
+Brown sugar
+Brunswick stew
+Bubble gum|bubblegum
+Buckwheat
+Buffalo chicken dip
+Buffalo chicken sandwich|buffalo chicken
+Bun|buns
+Burrata
+Butter chicken
+Butter pecan|butter pecan ice cream
+Buttered noodles
+Buttered popcorn
+Butterfinger
+Baby Ruth
+Bit-O-Honey|bit o honey
+Bazooka|bazooka gum
+Big Mac
+Bugles
+Butterbeer
+Budweiser|bud|bud light
+Busch|busch light
+Blue Moon
+Bacardi
+Baileys|bailey's
+Bubly
+Barq's|barqs
+Big Red
+Blue Bell
+Ben & Jerry's|ben and jerrys
+Breyers
+Bagel Bites
+Boursin
+Babybel
+Burgundy
+Barolo
+Bordeaux
+Black Russian
+Blue Hawaiian|blue hawaii
+Boilermaker
+Bahama Mama
+B-52
+Bee's Knees|bees knees
+Boulevardier
+Bamboo shoots
+Bitter melon
+Broccolini
+Broccoli rabe
+Butter beans
+Butter lettuce|bibb lettuce
+Banana pepper|banana peppers
+Banana pudding
+Banana cream pie
+Barbacoa
+Birria|birria tacos
+Bolillo
+Bunuelos|buñuelos
+Brazil nuts
+Bubble and squeak
+Bangers and mash|bangers
+Bakewell tart
+Battenberg|battenberg cake
+Bhaji
+Bento|bento box
+Bonito
+Bluefish
+Bluefin tuna
+Barramundi
+Barracuda
+Bagel and lox|bagel with cream cheese
+Bacon bits
+Baked chicken
+Baked ham
+Baked mac and cheese
+Balsamic vinegar|balsamic
+Bamba
+Banana chips
+Bananas and cream|banana smoothie
+Bar nuts
+Barbecue chips|bbq chips
+Batter
+Bavarian cream
+Bean soup|black bean soup
+Beef broth
+Beef ribs
+Beef tacos|beef taco
+Beef tips
+Beer cheese
+Beer brats
+Beer-battered fish|beer battered fish
+Beet salad
+Belgian waffle|belgian waffles
+Berry smoothie
+Bierock
+Bigos
+Bird's nest soup
+Bitter lemon
+Black bean burger
+Black cherry soda|black cherry
+Black licorice
+Black olives
+Black pepper
+Blackened catfish|blackened chicken
+Blanched almonds
+Blue corn chips|blue corn tortillas
+Blue raspberry slushie|blue raspberry
+Blueberry bagel
+Blueberry cobbler
+Blueberry jam
+Boiled potatoes
+Boiled shrimp
+Bone broth
+Bone-in ribeye|bone in ribeye
+Boneless wings
+Borlotti beans
+Boston butt
+Boston lettuce
+Bottled water
+Boudin
+Bourbon chicken
+Braised short ribs|braised beef
+Brandy Alexander
+Bread bowl
+Breaded chicken
+Breakfast casserole
+Breakfast pizza
+Breakfast sausage
+Breakfast taco|breakfast tacos
+Broccoli cheddar soup
+Broccoli salad
+Brown gravy
+Brown butter
+Brown bread
+Bubble waffle
+Bucatini
+Buckeyes
+Buffalo cauliflower
+Buffalo sauce
+Bulgur
+Burnt ends
+Burrito bowl
+Butter cookies
+Butter tart|butter tarts
+Buttercream|buttercream frosting
+Butterfly shrimp
+Buttermilk biscuits
+Buttermilk pancakes
+Butterscotch pudding
+Button mushrooms
+""", """
+Pizza
+Pasta
+Chicken
+Apple
+Taco
+Steak
+Salad
+Soup
+Sandwich
+Cheese
+Egg|eggs
+Rice
+Fish
+Cake
+Cookie
+Ice cream
+Fries|french fries
+Hot dog
+Milk
+Water
+Coffee
+Wine
+Vodka
+Whiskey
+Tea
+Soda
+Peanut butter
+Veal
+Vanilla
+Pepsi
+Donut
+Pancakes
+Waffles
+Orange
+""")
+
+_rare_turn('Name something you see or do at a concert', 'Music', 'd_concert', """
+Stage
+Band|the band|musicians
+Singer|lead singer|the artist|performer
+Sing along|singing|sing
+Dance|dancing
+Lights|light show|stage lights
+Crowd|audience|fans|people
+Music|songs|live music
+Guitar|guitars|guitarist
+Drums|drummer|drum set
+Microphone|mic|mic stand
+Speakers|amps|amplifiers
+Tickets|ticket
+Merch|merchandise|t-shirts|merch table|band shirts
+Beer|drinks|alcohol|bar
+Encore
+Opening act|opener
+Mosh pit|moshing|mosh
+Crowd surfing|crowd surf
+Lighters|phone lights|flashlights
+Scream|screaming|cheer|cheering|yelling
+Clap|clapping|applause
+Security|security guards|bouncers
+Fireworks|pyrotechnics|pyro|flames
+Confetti
+Fog machine|smoke|fog
+Lasers|laser show
+Big screens|jumbotron|video screens|screens
+Setlist|set list
+VIP|vip section
+Backstage|backstage pass
+Roadies|crew|stagehands
+Sound check
+Sound board|sound guy|sound booth
+Keyboard|piano|keyboardist
+Bass|bass player|bassist
+Backup singers|background singers
+Backup dancers|dancers
+DJ
+Tour bus
+Tailgating|parking lot|tailgate
+Lines|waiting in line|long lines
+Wristbands|wristband|light-up wristbands
+Earplugs|ear plugs
+Glow sticks
+Signs|posters|fan signs
+Phones|recording on phones|taking videos|filming
+Selfies|photos|pictures|take pictures
+Standing|stand
+Seats|seating
+Pit|the pit|floor|general admission
+Balcony|nosebleeds|upper deck
+Bathroom lines|bathrooms|restrooms
+Concessions|food|nachos|hot dogs
+Guitar pick|guitar picks
+Drum solo
+Guitar solo|solo
+Stage dive|stage diving
+Head banging|headbanging
+Jumping|jump
+Hands in the air|waving hands|wave
+Costume changes|outfits|costumes
+Autographs|autograph
+Meet and greet
+Ushers|usher
+Scalpers|ticket scalpers
+Spotlight
+Curtain
+Orchestra|symphony
+Conductor
+Choir
+Program
+Intermission
+Devil horns|rock on sign
+Sweat|sweating|heat
+Loud noise|ringing ears|loud music|noise
+Sitting on shoulders|shoulders
+Beach balls|beach ball|inflatables
+T-shirt cannon
+Cowboy hats|cowboy boots
+Friendship bracelets
+Cover song|covers
+Acoustic set
+Hits|greatest hits|favorite song
+New songs
+Band introductions|introduce the band
+Bow|bowing
+Tuning|tune guitars
+Mic drop
+Monitors|cables|wires
+Cameras|photographers|cameraman
+Metal detectors|bag check
+Will call|box office
+Coat check
+Venue|arena|stadium|amphitheater
+Lawn seats|lawn|blankets|lawn chairs
+Traffic
+Chanting|chant
+Whistling|whistle
+Crying|cry|tears
+Hugging|hug
+Kissing|kiss
+Proposal|proposals
+Lose your voice|losing your voice
+Lose your friends|getting lost
+Stage banter|talking to the crowd|stories
+Surprise guest|special guest|guests
+Duet
+Saxophone|horns|trumpet|horn section
+Violin|fiddle|strings
+Harmonica
+Tambourine
+Turntables
+Set|stage set|backdrop|banner
+Runway|catwalk
+Risers|platform
+Trapdoor|flying rig
+Disco ball
+Strobe lights|strobes
+Balloons
+Streamers
+Bubbles
+Barricade|front row|rail
+Tour shirt|tour poster|poster
+Vinyl|records|cds
+Water bottles|water
+Smoking|vape|vaping
+Drunk people|drunks
+Fainting|pass out
+Medics|first aid
+Lost and found
+Porta-potties|porta potties
+Food trucks
+Tents|camping
+Mud
+Rain|ponchos
+Sunburn|sunscreen
+Bandanas|flower crowns|glitter
+Flags
+Totems
+Ferris wheel
+""", """
+Referee
+Touchdown
+Home run
+Goalie
+Scoreboard
+Pulpit
+Teacher
+Desk
+Chalkboard
+Bed
+Pillow
+Stove
+Treadmill
+Surgeon
+Judge
+Jury
+Altar
+Bride
+Swimming pool
+Lifeguard
+Roller coaster
+Slot machine
+Bowling ball
+Penalty flag
+Puck
+Tractor
+Cow
+Textbook
+Homework
+Test
+""")
+
+_rare_turn('Name a car brand that is not American', SCI, 'd_foreigncars', """
+Toyota
+Honda
+BMW
+Mercedes-Benz|mercedes|mercedes benz|benz
+Volkswagen|vw
+Nissan
+Hyundai
+Kia
+Audi
+Subaru
+Mazda
+Lexus
+Ferrari
+Lamborghini|lambo
+Porsche
+Volvo
+Jaguar|jag
+Land Rover|range rover
+Mitsubishi
+Acura
+Infiniti
+Fiat
+Alfa Romeo|alfa
+Maserati
+Bentley
+Rolls-Royce|rolls royce|rolls
+Aston Martin
+McLaren
+Bugatti
+Mini|mini cooper
+Lotus
+Suzuki
+Isuzu
+Genesis
+Peugeot
+Renault
+Citroen|citroën
+Saab
+Skoda|škoda
+SEAT
+Opel
+Vauxhall
+Daihatsu
+Datsun
+Scion
+Smart|smart car
+Maybach
+Koenigsegg
+Pagani
+Lancia
+Tata
+Mahindra
+BYD
+Geely
+NIO
+Polestar
+Daewoo
+SsangYong|ssangyong
+Lada
+Yugo|zastava
+Trabant
+Triumph
+MG
+Austin|austin-healey|austin healey
+Morgan
+TVR
+Rover
+Hillman
+Sunbeam
+Morris
+Jensen
+Caterham
+Noble
+Dacia
+Cupra
+DS|ds automobiles
+Alpine
+Abarth
+De Tomaso|detomaso
+Spyker
+Holden
+Proton
+Perodua
+Chery
+Great Wall|haval
+Xpeng
+Li Auto
+Hongqi
+Wuling
+Zeekr
+Lynk & Co|lynk and co
+VinFast|vinfast
+Togg
+Rimac
+Wiesmann
+Borgward
+NSU
+Auto Union|dkw
+Wartburg
+Tatra
+Moskvitch
+Volga|gaz
+UAZ
+Maruti|maruti suzuki
+Hindustan|hindustan motors
+Daimler
+Horch
+Hispano-Suiza|hispano suiza
+Delahaye
+Talbot
+Simca
+Panhard
+Pininfarina
+Lagonda
+Riley
+Wolseley
+Singer
+Humber
+Reliant|reliant robin
+Ariel
+Ginetta
+Ineos
+Marcos
+Bristol
+Alvis
+Armstrong Siddeley
+Standard
+Frazer Nash
+AC|ac cars
+Allard
+Lister
+Radical
+Gordon Murray|gma
+Zenvo
+Apollo|gumpert
+Ruf
+Alpina
+Brabus
+Mansory
+Isdera
+Melkus
+Glas
+Goggomobil
+Messerschmitt
+Heinkel
+Lloyd
+Hanomag
+Steyr|steyr-puch
+Puch
+Saurer
+Monteverdi
+Sbarro
+DAF
+Donkervoort
+Minerva
+Facel Vega
+Delage
+Ligier
+Venturi
+Matra
+Aixam
+Microcar
+Iso|iso rivolta
+Bizzarrini
+Autobianchi
+Innocenti
+Cizeta
+Fornasari
+Mazzanti
+Dallara
+Zagato
+Bertone
+Italdesign
+Ghia
+Hino
+Mitsuoka
+Eunos
+Autozam
+Efini|ɛ̃fini
+Toyopet
+Prince|prince motor
+Samsung|renault samsung
+KG Mobility
+Luxgen
+Roewe
+SAIC
+Changan
+Dongfeng
+FAW
+GAC|trumpchi
+BAIC
+JAC
+Brilliance
+Lifan
+Haima
+Zotye
+Landwind
+Leapmotor
+Aito
+Avatr
+Denza
+Yangwang
+Ora
+Tank
+Wey
+Jetour
+Omoda
+Jaecoo
+Exeed
+Maxus
+Iran Khodro|ikco
+Saipa
+Tofas|tofaş
+Anadol
+Aro
+Oltcit
+FSO|polski fiat
+Syrena
+Laurin & Klement|laurin and klement
+ZAZ|zaporozhets
+ZIL
+Aurus
+Force Motors|force
+Premier
+Bajaj
+Bufori
+W Motors|lykan
+Laraki
+Elfin
+Bolwell
+""", """
+Ford
+Chevrolet|chevy
+Tesla
+Dodge
+Jeep
+GMC
+Cadillac
+Buick
+Chrysler
+Lincoln
+Ram
+Pontiac
+Oldsmobile
+Saturn
+Hummer
+Mercury
+Plymouth
+Rivian
+Lucid
+DeLorean
+Studebaker
+Packard
+Tucker
+AMC
+Fisker
+Harley-Davidson|harley
+Peterbilt
+John Deere
+Kawasaki
+Yamaha
+Michelin
+Goodyear
+""")
+
+# ---- Day 26 ----
+_rare_turn('Name a first name that starts with the letter P (boy or girl)', MIX, 'd_pnames', """
+Paul
+Peter|pete
+Patrick|pat|paddy
+Patricia|patty|patti|patsy
+Pamela|pam
+Paula
+Paige
+Penelope|penny
+Phillip|philip|phil
+Preston
+Parker
+Peyton|payton
+Pearl|pearlie
+Peggy
+Phoebe
+Phyllis
+Piper
+Polly
+Priscilla
+Priya
+Presley
+Paisley
+Paris
+Patience
+Paulina
+Pauline
+Paulette
+Perla
+Petra
+Philippa|pippa
+Phoenix
+Pia
+Pilar
+Poppy
+Portia
+Precious
+Princess
+Prudence
+Pablo
+Paco
+Paolo
+Pascal
+Pasquale
+Pedro
+Percy|percival
+Perry
+Pierce
+Pierre
+Porter
+Prince
+Palmer
+Paxton|pax
+Pernell
+Pharrell
+Phineas
+Pietro
+Piotr
+Placido
+Plato
+Powell
+Prescott
+Price|pryce
+Parrish
+Patton
+Penn
+Perseus
+Peregrine
+Pike
+Porfirio
+Primo
+Pranav
+Pradeep
+Prakash
+Parvati
+Padma
+Pandora
+Pansy
+Parisa
+Peaches
+Petunia
+Philomena
+Pixie
+Posey|posie
+Primrose
+Promise
+Persephone
+Pepper
+Petal
+Patrice
+Paloma
+Paola
+Pavel
+Per
+Petey
+Philo
+Phinn
+Pierson|pearson
+Pilot
+Poe
+Prentice
+Princeton
+Purnell
+Parth
+Puneet
+Pooja
+Preeti|preethi
+Priyanka
+Purvi
+Palesa
+Paityn
+Pamella
+Patrizia
+Pernilla
+Petronella
+Peony
+Pleasance
+Plum
+Prairie
+""", """
+Bob
+Bill
+Ben
+Brian
+Barbara
+Betty
+Michael
+Mary
+John
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Amy
+Anna
+Eric
+Ella
+Ian
+Olivia
+Oscar
+Henry
+Wendy
+Walter
+Frank
+Fiona
+""")
+
+_rare_turn('Name a famous person from history who died before 1900', GEO, 'd_before1900', """
+George Washington|washington
+Abraham Lincoln|lincoln|abe lincoln
+Napoleon|napoleon bonaparte
+Julius Caesar|caesar
+Cleopatra
+Jesus|jesus christ
+Christopher Columbus|columbus
+William Shakespeare|shakespeare
+Leonardo da Vinci|da vinci|leonardo
+Thomas Jefferson|jefferson
+Benjamin Franklin|ben franklin|franklin
+Alexander the Great
+Michelangelo
+Isaac Newton|newton
+Galileo|galileo galilei
+Mozart|wolfgang amadeus mozart
+Beethoven|ludwig van beethoven
+Henry VIII|henry the 8th|henry the eighth|king henry viii
+Joan of Arc
+Genghis Khan
+Queen Elizabeth I|elizabeth i|elizabeth the first
+Alexander Hamilton|hamilton
+Socrates
+Plato
+Aristotle
+Marie Antoinette
+King Tut|tutankhamun|tut
+Charles Darwin|darwin
+Moses
+Buddha|siddhartha gautama
+Muhammad|mohammed|prophet muhammad
+Confucius
+John Adams
+Andrew Jackson
+Ulysses S. Grant|ulysses grant|grant
+Robert E. Lee|robert e lee
+Frederick Douglass|douglass
+Paul Revere
+John Hancock
+Pocahontas
+Sacagawea
+Davy Crockett|crockett
+Daniel Boone
+Billy the Kid
+Jesse James
+Sitting Bull
+Vincent van Gogh|van gogh
+Bach|johann sebastian bach
+Karl Marx|marx
+Martin Luther
+Charlemagne
+William the Conqueror
+Marco Polo
+Ferdinand Magellan|magellan
+Attila the Hun|attila
+Hannibal
+Augustus|augustus caesar|octavian
+Nero
+Caligula
+Marcus Aurelius
+Constantine|constantine the great
+Homer
+Archimedes
+Pythagoras
+Copernicus|nicolaus copernicus
+Johannes Kepler|kepler
+Johannes Gutenberg|gutenberg
+Rembrandt
+Raphael
+Donatello
+Dante|dante alighieri
+Geoffrey Chaucer|chaucer
+Cervantes|miguel de cervantes
+Voltaire
+Jean-Jacques Rousseau|rousseau
+Rene Descartes|descartes
+John Locke|locke
+Adam Smith
+Immanuel Kant|kant
+Jane Austen|austen
+Charles Dickens|dickens
+Edgar Allan Poe|poe
+Emily Dickinson|dickinson
+Walt Whitman|whitman
+Herman Melville|melville
+Louisa May Alcott|alcott
+Mary Shelley
+Lord Byron|byron
+Charlotte Bronte|charlotte brontë
+Emily Bronte|emily brontë
+Hans Christian Andersen
+Victor Hugo|hugo
+Fyodor Dostoevsky|dostoevsky|dostoyevsky
+Chopin|frederic chopin
+Tchaikovsky|pyotr tchaikovsky
+Richard Wagner|wagner
+Handel|george frideric handel
+Vivaldi|antonio vivaldi
+Haydn|joseph haydn
+Schubert|franz schubert
+James Madison|madison
+James Monroe|monroe
+John Quincy Adams
+Louis XIV|louis the 14th|the sun king
+Louis XVI|louis the 16th
+Catherine the Great
+Peter the Great
+Ivan the Terrible
+Otto von Bismarck|bismarck
+Simon Bolivar|simón bolívar|bolivar
+Montezuma|moctezuma
+Hernan Cortes|hernán cortés|cortes|cortez
+Francisco Pizarro|pizarro
+Vasco da Gama
+Sir Francis Drake|francis drake|drake
+Sir Walter Raleigh|walter raleigh
+Captain Cook|james cook
+Henry Hudson
+Ponce de Leon|juan ponce de león
+Leif Erikson|leif eriksson|leif ericson
+Erik the Red
+Richard the Lionheart|richard i
+King John
+Mary, Queen of Scots|mary queen of scots
+Anne Boleyn
+Oliver Cromwell|cromwell
+King George III|george iii|george the third
+Thomas More
+Guy Fawkes
+Saladin
+Kublai Khan
+Sun Tzu
+Lao Tzu|laozi
+Ramses II|ramesses ii|ramses
+Nefertiti
+Hammurabi
+Cyrus the Great
+Xerxes
+Leonidas
+Pericles
+Hippocrates
+Euclid
+Ptolemy
+Cicero
+Mark Antony|marc antony
+Brutus
+Spartacus
+Pontius Pilate
+King David|david
+King Solomon|solomon
+Abraham
+Saint Paul|st. paul|st paul|paul the apostle
+Saint Peter|st. peter|st peter
+Saint Patrick|st. patrick|st patrick
+Francis of Assisi|st. francis|saint francis
+Thomas Aquinas|aquinas
+Saint Augustine|st. augustine|augustine
+John Calvin|calvin
+Nostradamus
+Machiavelli|niccolo machiavelli
+Lorenzo de' Medici|lorenzo de medici|medici
+Botticelli
+Titian
+Caravaggio
+Vermeer|johannes vermeer
+El Greco
+Velazquez|diego velázquez
+Goya|francisco goya
+Bernini
+Albrecht Durer|dürer|durer
+Blaise Pascal|pascal
+Leibniz
+Euler|leonhard euler
+Gauss|carl friedrich gauss
+Michael Faraday|faraday
+Louis Pasteur|pasteur
+Gregor Mendel|mendel
+Lavoisier|antoine lavoisier
+Eli Whitney
+Robert Fulton
+Samuel Morse|morse
+James Watt|watt
+Martin Van Buren|van buren
+John Tyler
+James K. Polk|james polk|polk
+Zachary Taylor
+Millard Fillmore|fillmore
+Franklin Pierce
+James Buchanan|buchanan
+Andrew Johnson
+Rutherford B. Hayes|rutherford hayes|hayes
+James Garfield|garfield
+Chester A. Arthur|chester arthur
+William Henry Harrison
+John Marshall
+Aaron Burr|burr
+Thomas Paine|paine
+Samuel Adams|sam adams
+Benedict Arnold
+Nathan Hale
+Marquis de Lafayette|lafayette
+Dolley Madison
+Martha Washington
+Abigail Adams
+Mary Todd Lincoln
+Francis Scott Key
+Noah Webster
+Nat Turner
+Dred Scott
+Sojourner Truth
+John Brown
+Harriet Beecher Stowe
+Henry David Thoreau|thoreau
+Ralph Waldo Emerson|emerson
+Nathaniel Hawthorne|hawthorne
+Washington Irving
+Henry Wadsworth Longfellow|longfellow
+P.T. Barnum|pt barnum|barnum
+Brigham Young
+Joseph Smith
+Sam Houston
+Stephen F. Austin|stephen austin
+Jim Bowie
+Santa Anna
+Kit Carson
+Tecumseh
+Squanto
+William Penn
+John Smith|captain john smith
+Crazy Horse
+George Armstrong Custer|custer|general custer
+Wild Bill Hickok
+Doc Holliday
+Johnny Appleseed|john chapman
+Stonewall Jackson
+William Tecumseh Sherman|sherman|general sherman
+John Wilkes Booth|booth
+Jefferson Davis
+Betsy Ross
+Patrick Henry
+Meriwether Lewis|lewis and clark
+William Clark
+Amerigo Vespucci|vespucci
+Hernando de Soto|de soto
+Coronado|francisco coronado
+Samuel de Champlain|champlain
+Jacques Cartier|cartier
+Blackbeard|edward teach
+Captain Kidd|william kidd
+Anne Bonny
+Lord Nelson|horatio nelson|admiral nelson
+Duke of Wellington|wellington
+Robespierre|maximilien robespierre
+Cardinal Richelieu|richelieu
+Louis Braille|braille
+David Livingstone|livingstone
+William Wallace
+Robert the Bruce
+Vlad the Impaler|vlad dracula
+Friedrich Engels|engels
+Garibaldi|giuseppe garibaldi
+Hegel
+Schopenhauer
+Kierkegaard
+Spinoza
+Thomas Hobbes|hobbes
+David Hume|hume
+Francis Bacon
+Erasmus
+Tycho Brahe
+Edmond Halley|halley
+Robert Hooke|hooke
+Robert Boyle|boyle
+Carl Linnaeus|linnaeus
+Edward Jenner|jenner
+Ada Lovelace|lovelace
+Charles Babbage|babbage
+Mary Wollstonecraft
+George Eliot
+John Keats|keats
+Percy Bysshe Shelley|percy shelley
+William Wordsworth|wordsworth
+Samuel Taylor Coleridge|coleridge
+William Blake|blake
+John Milton|milton
+Robert Burns
+Alfred, Lord Tennyson|tennyson
+Robert Browning
+Goethe|johann wolfgang von goethe
+Jacob Grimm|the brothers grimm|brothers grimm|wilhelm grimm
+Alexander Pushkin|pushkin
+Balzac|honore de balzac
+Alexandre Dumas|dumas
+Gustave Flaubert|flaubert
+Moliere|molière
+Montaigne
+Petrarch
+Boccaccio
+Virgil
+Ovid
+Sophocles
+Euripides
+Aeschylus
+Aesop
+Sappho
+Herodotus
+Thucydides
+Plutarch
+Seneca
+Tacitus
+Pliny the Elder|pliny
+Hadrian
+Trajan
+Tiberius
+Claudius
+Justinian
+Theodora
+Boudica|boudicca
+Hypatia
+Alfred the Great
+King Cnut|canute|cnut
+Harold Godwinson|king harold
+Eleanor of Aquitaine
+Thomas Becket|becket
+Edward I|edward longshanks|longshanks
+Richard III|richard the third
+Henry V|henry the fifth
+Henry VII
+Edward VI
+Lady Jane Grey
+Mary I|bloody mary|mary tudor
+James I|king james
+Charles I|king charles i
+Charles II
+William of Orange|william iii
+Queen Anne
+Queen Isabella|isabella of castile|isabella
+King Ferdinand|ferdinand of aragon
+Philip II|philip ii of spain
+Charles V
+Maria Theresa
+Frederick the Great
+Gustavus Adolphus
+Savonarola
+Lucrezia Borgia|cesare borgia|borgia
+Zheng He
+Qin Shi Huang|first emperor of china
+Toyotomi Hideyoshi|hideyoshi
+Oda Nobunaga|nobunaga
+Tokugawa Ieyasu|tokugawa
+Miyamoto Musashi|musashi
+Rumi
+Omar Khayyam
+Avicenna|ibn sina
+Ibn Battuta
+Harun al-Rashid
+Suleiman the Magnificent|suleiman
+Tamerlane|timur
+Ashoka
+Akbar|akbar the great
+Shah Jahan
+Shaka Zulu|shaka
+Mansa Musa
+Hatshepsut
+Khufu|cheops
+Imhotep
+Nebuchadnezzar
+Darius|darius the great
+Philip of Macedon|philip ii of macedon
+Scipio Africanus|scipio
+Vercingetorix
+Atahualpa
+Pachacuti
+Tupac Amaru|túpac amaru
+Toussaint Louverture|toussaint l'ouverture
+Benito Juarez|benito juárez
+Miguel Hidalgo|father hidalgo
+Jose de San Martin|josé de san martín|san martin
+Emperor Maximilian|maximilian
+John the Baptist
+Mary Magdalene
+Virgin Mary|mary mother of jesus|mary
+Judas|judas iscariot
+Herod|king herod
+Noah
+Zoroaster
+Mahavira
+Guru Nanak
+Saint Nicholas|st. nicholas|st nicholas
+Saint George|st. george|st george
+Pope Gregory|gregory the great
+Pope Urban II
+Ignatius of Loyola
+John Wesley|wesley
+John Knox
+Jan Hus
+William Tyndale|tyndale
+Henry the Navigator|prince henry the navigator
+Bartolomeu Dias|dias
+John Cabot|cabot
+Giovanni da Verrazzano|verrazzano
+Vasco Nunez de Balboa|balboa
+Abel Tasman|tasman
+Vitus Bering|bering
+William Bligh|captain bligh
+Fletcher Christian
+Mungo Park
+John Franklin|sir john franklin
+Zebulon Pike|pike
+John C. Fremont|john fremont|fremont
+Jim Bridger|bridger
+Jedediah Smith
+Chief Joseph
+Red Cloud
+Cochise
+Black Hawk
+Pontiac|chief pontiac
+Powhatan
+Massasoit
+Metacomet|king philip
+Sequoyah
+Osceola
+Winfield Scott
+George McClellan|mcclellan
+George Meade|meade
+Philip Sheridan|sheridan
+James Longstreet|longstreet
+J.E.B. Stuart|jeb stuart
+Nathan Bedford Forrest
+P.G.T. Beauregard|beauregard
+Braxton Bragg|bragg
+Joseph Hooker|hooker
+Ambrose Burnside|burnside
+David Farragut|farragut
+Oliver Hazard Perry|commodore perry
+Matthew Perry|commodore matthew perry
+John Paul Jones
+Horatio Gates
+Nathanael Greene
+Henry Knox|knox
+Baron von Steuben|von steuben
+Casimir Pulaski|pulaski
+Lord Cornwallis|cornwallis|charles cornwallis
+General Howe|william howe
+John Jay
+Roger Sherman
+John Dickinson
+George Mason
+James Wilson
+Gouverneur Morris
+Benjamin Rush
+Crispus Attucks
+Phillis Wheatley
+Anne Hutchinson
+Roger Williams
+John Winthrop|winthrop
+William Bradford
+Miles Standish|myles standish
+Peter Stuyvesant|stuyvesant
+Peter Minuit
+James Oglethorpe|oglethorpe
+Lord Baltimore
+John Rolfe
+Henry Clay|clay
+Daniel Webster
+John C. Calhoun|calhoun
+Stephen Douglas|stephen a. douglas
+William Seward|seward
+Edwin Stanton|stanton
+Salmon P. Chase|salmon chase
+Horace Greeley|greeley
+Horace Mann
+Dorothea Dix
+Lucretia Mott
+Elizabeth Blackwell
+Margaret Fuller
+Cornelius Vanderbilt|vanderbilt
+John Jacob Astor|astor
+Samuel Colt|colt
+Cyrus McCormick|mccormick
+Charles Goodyear|goodyear
+Elias Howe
+Isaac Singer
+John Deere
+Levi Strauss
+Jay Gould
+Boss Tweed|william tweed
+Stephen Foster
+John James Audubon|audubon
+Gilbert Stuart
+James Fenimore Cooper
+Hans Holbein|holbein
+Brunelleschi
+Giotto
+Jan van Eyck|van eyck
+Hieronymus Bosch|bosch
+Bruegel|pieter bruegel
+Rubens|peter paul rubens
+Van Dyck|anthony van dyck
+Tintoretto
+Canaletto
+J.M.W. Turner|jmw turner|turner
+John Constable|constable
+Delacroix|eugene delacroix
+Edouard Manet|manet
+Georges Seurat|seurat
+Jacques-Louis David
+Christopher Wren|wren
+Andrea Palladio|palladio
+Stradivari|antonio stradivari|stradivarius
+Monteverdi
+Henry Purcell|purcell
+Franz Liszt|liszt
+Robert Schumann|schumann
+Clara Schumann
+Felix Mendelssohn|mendelssohn
+Hector Berlioz|berlioz
+Rossini|gioachino rossini
+Paganini|niccolo paganini
+Georges Bizet|bizet
+Johannes Brahms|brahms
+Anton Bruckner|bruckner
+Johann Strauss II|johann strauss|strauss
+Bedrich Smetana|smetana
+Modest Mussorgsky|mussorgsky
+Alexander Borodin|borodin
+Salieri|antonio salieri
+Casanova|giacomo casanova
+Marquis de Sade
+Madame de Pompadour
+Madame Tussaud|marie tussaud
+Beau Brummell
+Captain Morgan|henry morgan
+Calico Jack
+Dick Turpin
+Rob Roy|rob roy macgregor
+Bonnie Prince Charlie|charles edward stuart
+Grace O'Malley|grace omalley
+Ned Kelly
+John Snow
+Ignaz Semmelweis|semmelweis
+Andreas Vesalius|vesalius
+William Harvey
+Paracelsus
+Galen
+Antonie van Leeuwenhoek|leeuwenhoek
+Christiaan Huygens|huygens
+Daniel Bernoulli|bernoulli
+Fibonacci
+Pierre de Fermat|fermat
+Evariste Galois|galois
+Bernhard Riemann|riemann
+George Boole|boole
+James Clerk Maxwell|maxwell
+Heinrich Hertz|hertz
+Georg Ohm|ohm
+Andre-Marie Ampere|ampere|ampère
+Alessandro Volta|volta
+Luigi Galvani|galvani
+Humphry Davy|davy
+John Dalton|dalton
+Joseph Priestley|priestley
+Henry Cavendish|cavendish
+Amedeo Avogadro|avogadro
+Anders Celsius|celsius
+Daniel Fahrenheit|fahrenheit
+Alexander von Humboldt|humboldt
+Georges Cuvier|cuvier
+Jean-Baptiste Lamarck|lamarck
+Mary Anning
+Caroline Herschel
+William Herschel|herschel
+Charles Messier|messier
+Pierre-Simon Laplace|laplace
+Joseph Fourier|fourier
+Sadi Carnot|carnot
+James Prescott Joule|joule
+George Stephenson|stephenson
+Isambard Kingdom Brunel|brunel
+Richard Trevithick|trevithick
+Joseph-Michel Montgolfier|montgolfier|montgolfier brothers
+Louis Daguerre|daguerre
+Alfred Nobel|nobel
+Nikolaus Otto
+Friedrich Froebel|froebel
+Johann Pestalozzi|pestalozzi
+""", """
+Queen Victoria
+Mark Twain
+Thomas Edison|edison
+Alexander Graham Bell
+Nikola Tesla
+Albert Einstein|einstein
+Harriet Tubman
+Susan B. Anthony
+Florence Nightingale
+Geronimo
+Wyatt Earp
+Theodore Roosevelt|teddy roosevelt
+Winston Churchill|churchill
+Gandhi|mahatma gandhi
+Adolf Hitler|hitler
+Martin Luther King Jr.|martin luther king|mlk
+John F. Kennedy|jfk
+Wright brothers|orville wright|wilbur wright
+Henry Ford
+Clara Barton
+Leo Tolstoy|tolstoy
+Claude Monet|monet
+Sigmund Freud|freud
+Marie Curie
+Buffalo Bill
+Annie Oakley
+Butch Cassidy
+Booker T. Washington
+Andrew Carnegie|carnegie
+John D. Rockefeller|rockefeller
+Franklin D. Roosevelt|fdr
+Grover Cleveland
+William McKinley|mckinley
+Jules Verne
+Rasputin
+Elvis Presley|elvis
+Marilyn Monroe
+Babe Ruth
+Amelia Earhart
+Helen Keller
+Picasso|pablo picasso
+Stalin|joseph stalin
+Lenin|vladimir lenin
+""")
+
+_rare_turn('Name a holiday or special day on the calendar', MIX, 'd_holidays', """
+Christmas|christmas day|xmas
+Thanksgiving|turkey day
+Halloween
+Easter|easter sunday
+New Year's Day|new years day|new years|new year's|new year
+Fourth of July|independence day|4th of july|july 4th|july fourth
+Valentine's Day|valentines day|valentines
+St. Patrick's Day|st patricks day|saint patrick's day|st pattys day|st paddy's day
+Mother's Day|mothers day
+Father's Day|fathers day
+Memorial Day
+Labor Day
+New Year's Eve|new years eve|nye
+Veterans Day|veteran's day
+Martin Luther King Jr. Day|mlk day|martin luther king day
+Presidents' Day|presidents day|president's day|washington's birthday
+Hanukkah|chanukah|hanukah
+Christmas Eve|nochebuena
+Columbus Day|indigenous peoples' day|indigenous peoples day
+Juneteenth
+Passover|pesach
+Kwanzaa
+Ramadan
+Cinco de Mayo
+Mardi Gras|fat tuesday
+Good Friday
+Black Friday
+Groundhog Day
+April Fools' Day|april fools day|april fools
+Super Bowl Sunday|super bowl
+Earth Day
+Rosh Hashanah|rosh hashana
+Yom Kippur
+Diwali|deepavali
+Chinese New Year|lunar new year
+Day of the Dead|dia de los muertos|día de los muertos
+Eid al-Fitr|eid|eid ul fitr
+Eid al-Adha
+Ash Wednesday
+Palm Sunday
+Lent
+Cyber Monday
+Arbor Day
+Flag Day
+Tax Day
+Election Day
+Inauguration Day
+Leap Day|leap year day|february 29
+Pi Day
+Star Wars Day|may the 4th|may the fourth
+Friday the 13th
+Boxing Day
+Canada Day
+Bastille Day
+Guy Fawkes Night|bonfire night|guy fawkes day
+Oktoberfest
+Purim
+Sukkot
+Shavuot
+Simchat Torah
+Tisha B'Av|tisha bav
+Epiphany|three kings day|dia de los reyes|día de los reyes
+All Saints' Day|all saints day
+All Souls' Day|all souls day
+Pentecost|whitsunday
+Advent
+Maundy Thursday|holy thursday
+Easter Monday
+Ascension Day|ascension
+Assumption|feast of the assumption
+St. Nicholas Day|saint nicholas day
+Orthodox Christmas
+Orthodox Easter
+Vesak|buddha's birthday
+Holi
+Navratri
+Dussehra
+Raksha Bandhan
+Ganesh Chaturthi
+Vaisakhi|baisakhi
+Nowruz|persian new year
+Mawlid
+Ashura
+Mid-Autumn Festival|moon festival
+Dragon Boat Festival
+Qingming|tomb sweeping day
+Golden Week
+Obon
+Children's Day|childrens day
+Songkran
+Chuseok
+Seollal|korean new year
+Tet
+Anzac Day
+Australia Day
+Waitangi Day
+Victoria Day
+Remembrance Day|armistice day
+D-Day
+Pearl Harbor Day|pearl harbor remembrance day
+Patriot Day|9/11|september 11
+Constitution Day
+International Women's Day|womens day
+May Day|international workers' day|workers day
+Mexican Independence Day
+St. George's Day
+St. Andrew's Day
+St. David's Day
+Burns Night
+Hogmanay
+Twelfth Night
+Winter solstice|first day of winter
+Summer solstice|midsummer|first day of summer
+Spring equinox|first day of spring
+Fall equinox|first day of fall|autumn equinox
+Grandparents Day|grandparents' day
+Sweetest Day
+Boss's Day|bosses day
+Administrative Professionals Day|secretary's day|secretaries day
+Teacher Appreciation Day|teacher appreciation week|teachers day
+Nurses Day|nurses week
+Siblings Day|national siblings day
+National Donut Day|donut day
+Talk Like a Pirate Day
+Festivus
+Galentine's Day|galentines day
+Friendsgiving
+Singles' Day|singles day
+Small Business Saturday
+Giving Tuesday
+Patriots' Day|patriots day
+Pioneer Day
+Emancipation Day
+Cesar Chavez Day
+Lincoln's Birthday
+Rosa Parks Day
+Lei Day
+Kamehameha Day
+Seward's Day
+Alaska Day
+Casimir Pulaski Day|pulaski day
+Evacuation Day
+Carnival|carnaval
+Shrove Tuesday|pancake day
+Whit Monday
+Corpus Christi
+St. Lucia Day|saint lucia day
+Walpurgis Night
+Krampusnacht|krampus night
+Las Posadas|posadas
+Lohri
+Pongal
+Onam
+Laylat al-Qadr
+Islamic New Year|muharram
+Lag BaOmer|lag b'omer
+Tu BiShvat|tu b'shvat
+Yom HaShoah|holocaust remembrance day
+Yom Ha'atzmaut|israeli independence day
+Armed Forces Day
+National Day of Prayer
+Women's Equality Day
+Labor Day weekend|labour day
+Daylight saving time|spring forward|fall back
+Opening Day
+Derby Day|kentucky derby day
+National Pizza Day
+National Dog Day
+National Coffee Day
+National Ice Cream Day
+National Hot Dog Day
+National Taco Day|taco day
+National Margarita Day
+National Beer Day
+National Cheeseburger Day
+National Pancake Day
+National Best Friends Day|best friends day
+National Boyfriend Day
+National Girlfriend Day
+National Sons Day|national daughters day
+National Pet Day
+National Cat Day
+National Puppy Day
+World Emoji Day
+World Book Day
+World Health Day
+World AIDS Day
+World Environment Day
+World Oceans Day
+World Kindness Day
+International Day of Peace|peace day
+United Nations Day|un day
+Human Rights Day
+Mandela Day
+Africa Day
+Europe Day
+Commonwealth Day
+Canadian Thanksgiving
+Family Day
+Civic Holiday
+National Day for Truth and Reconciliation|orange shirt day
+St. Jean Baptiste Day|saint-jean-baptiste day
+Heritage Day
+Freedom Day
+Republic Day
+Gandhi Jayanti
+Indian Independence Day|india independence day
+Pakistan Day
+""", """
+Birthday|my birthday
+Anniversary|wedding anniversary
+Wedding
+Graduation
+Weekend
+Monday
+Friday
+Sunday
+Payday
+Vacation|summer vacation
+Summer
+Winter
+January
+December
+Santa Claus
+Easter Bunny
+Turkey
+Fireworks
+Pumpkin
+Snow day
+Full moon
+Eclipse
+World Series
+Olympics
+Oscars
+Prom
+Homecoming
+Spring break
+Garage sale
+Tuesday
+""")
+
+_rare_turn('Name something you see or do at a football game', SP, 'd_footballgame', """
+Touchdown|touchdowns
+Quarterback|qb
+Tailgate|tailgating
+Cheerleaders|cheerleader|cheer|cheering
+Referee|referees|ref|refs|officials
+Field goal
+Kickoff|kick off
+Halftime show|halftime|half time
+Fans|crowd|people
+Hot dogs|hot dog
+Beer|drink beer|drinks
+Scoreboard|score
+Helmets|helmet
+Football|the ball|ball
+Tackle|tackles|tackling
+Pass|passing|throw
+Punt
+Fumble
+Interception
+Penalty flag|flag|penalty|yellow flag
+Coin toss|coin flip
+National anthem|anthem|star-spangled banner
+Mascot
+Marching band|band
+Coach|coaches|head coach
+Players|team|teams
+Goalposts|goal post|uprights
+End zone
+Yard lines|50-yard line|fifty yard line
+First down|chains|chain gang
+Huddle
+Snap
+Sack
+Celebration dance|touchdown dance|end zone dance|celebration
+Gatorade bath|gatorade shower|gatorade
+Instant replay|replay|review
+Challenge flag|red flag|challenge
+Timeout|time out
+Two-minute warning
+Overtime
+Extra point|pat
+Two-point conversion
+Safety
+Onside kick
+Hail Mary
+Blitz
+Handoff|run|running play
+Catch|reception
+Kick return|punt return
+Fair catch
+Face paint|painted faces
+Jerseys|jersey|team colors
+Foam fingers|foam finger
+The wave|wave
+Chanting|chants|yelling|screaming
+Booing|boo
+Jumbotron|big screen|video board
+Kiss cam
+Nachos
+Popcorn
+Peanuts
+Soda|pop|coke
+Pretzels|pretzel
+Concessions|concession stand|food
+Bleachers|seats|stands
+Luxury boxes|suites|skybox
+Press box
+Announcer|commentators|pa announcer
+TV cameras|cameras|cameraman
+Blimp
+Flyover|jets
+Fireworks
+Sideline|sidelines
+Bench
+Water boy|water|water bottles
+Trainers|medics|doctors
+Injury|injuries|cart|injury cart
+Security|police
+Ushers
+Tickets|ticket takers
+Parking lot|parking
+Grills|grilling|burgers|bbq
+Cornhole
+RVs
+Team flags|flags
+Pom-poms|pom poms
+Drumline
+Fight song
+Alma mater
+Student section
+Homecoming|homecoming court|homecoming queen
+Senior night
+Lights|friday night lights|stadium lights
+Field|turf|grass
+Pylons|pylon
+Play clock|game clock|clock
+Whistle
+Pads|shoulder pads
+Cleats
+Mouthguard
+Towel|terrible towel
+Playbook|clipboard
+Headset|headsets
+Kicking net
+Heaters
+Trophy
+Confetti
+Cheesehead|cheeseheads
+Lambeau Leap
+Tunnel|run out of the tunnel
+Smoke
+T-shirt cannon
+Raffle|50/50 raffle
+Vendors|beer vendor
+Program
+Binoculars
+Blankets|blanket
+Hand warmers
+Ponchos|rain
+Snow|cold
+Traffic
+Wings|chili|brats
+Linebacker
+Wide receiver|receiver
+Running back
+Kicker
+Punter
+Linemen|offensive line|lineman
+Defense
+Offense
+Special teams
+Center
+Tight end
+Cornerback
+Stadium
+Spike|spiking the ball
+Kneel|take a knee|victory formation
+Audible|hut|snap count
+Line of scrimmage
+Holding
+Offsides|offside|false start
+Pass interference
+Roughing the passer
+Unsportsmanlike conduct|taunting
+Ejection
+Fight|fights
+Streaker
+Rushing the field|storming the field|tearing down goalposts
+Handshake|handshakes
+Prayer|kneel in prayer
+Postgame interview|interviews
+Sideline reporter
+Super Bowl commercials|commercials
+Fantasy football|check fantasy
+Betting|bet
+Sing|sing along
+Dance cam|dance
+Stand up|stand
+Sit|sit down
+Drone show
+Halftime speech
+Team bus
+Warm-ups|warmups|stretching
+Kicking tee|tee
+Down marker
+Yard marker|first down line
+Team logo|midfield logo
+End zone paint
+Banners|signs
+Retired numbers|ring of honor
+Cannon|cannon fire
+Horse|live mascot
+Tomahawk chop
+Skol chant|skol
+Twelfth Man|12th man
+Dawg Pound
+Black Hole
+Jump Around
+Dotting the i
+Sooner Schooner
+Ralphie's run|ralphie
+Touchdown Jesus
+Victory bell
+""", """
+Home run
+Pitcher
+Bat
+Dugout
+Strikeout
+Seventh-inning stretch
+Basket
+Slam dunk|dunk
+Free throw
+Three-pointer
+Puck
+Goalie
+Zamboni
+Hat trick
+Penalty kick
+Corner kick
+Red card
+Putt
+Caddie
+Ace
+Inning
+Hole in one
+Knockout
+Checkered flag
+Pit stop
+Diving board
+Lifeguard
+Bowling pins
+Ice
+Tennis racket
+""")
+
+_rare_turn("Name a children's book or kids' book series", POP, 'd_kidsbooks', """
+The Cat in the Hat|cat in the hat
+Green Eggs and Ham
+Goodnight Moon
+The Very Hungry Caterpillar|very hungry caterpillar|hungry caterpillar
+Where the Wild Things Are
+Harry Potter|harry potter and the sorcerer's stone
+Charlotte's Web|charlottes web
+The Giving Tree|giving tree
+Curious George
+Winnie-the-Pooh|winnie the pooh
+The Lorax|lorax
+Oh, the Places You'll Go!|oh the places you'll go|oh the places youll go
+How the Grinch Stole Christmas!|how the grinch stole christmas|the grinch
+One Fish Two Fish Red Fish Blue Fish|one fish two fish
+If You Give a Mouse a Cookie
+Brown Bear, Brown Bear, What Do You See?|brown bear brown bear|brown bear
+Chicka Chicka Boom Boom
+The Polar Express|polar express
+Diary of a Wimpy Kid
+Goosebumps
+Captain Underpants
+Dog Man
+Magic Tree House
+Junie B. Jones|junie b jones
+Clifford the Big Red Dog|clifford
+The Berenstain Bears|berenstain bears
+Horton Hears a Who!|horton hears a who
+Hop on Pop
+Fox in Socks
+Corduroy
+Madeline
+The Tale of Peter Rabbit|peter rabbit
+The Little Engine That Could|little engine that could
+Amelia Bedelia
+Frog and Toad|frog and toad are friends
+Little Bear
+Arthur|arthur's nose
+Franklin|franklin the turtle
+The Rainbow Fish|rainbow fish
+Love You Forever
+Guess How Much I Love You
+Pat the Bunny
+The Snowy Day|snowy day
+Make Way for Ducklings
+Blueberries for Sal
+Mike Mulligan and His Steam Shovel|mike mulligan
+Harold and the Purple Crayon
+The Story of Ferdinand|ferdinand
+Caps for Sale
+Alexander and the Terrible, Horrible, No Good, Very Bad Day|alexander and the terrible horrible no good very bad day|alexander and the terrible horrible
+Cloudy with a Chance of Meatballs
+Jumanji
+The Mitten
+Stellaluna
+Strega Nona
+Miss Nelson Is Missing!|miss nelson is missing
+The True Story of the Three Little Pigs|true story of the 3 little pigs
+The Stinky Cheese Man|stinky cheese man
+Don't Let the Pigeon Drive the Bus!|dont let the pigeon drive the bus|pigeon books
+Elephant and Piggie|elephant & piggie
+Knuffle Bunny
+Pete the Cat
+Llama Llama Red Pajama|llama llama
+The Gruffalo|gruffalo
+Room on the Broom
+Paddington|a bear called paddington|paddington bear
+The Wind in the Willows|wind in the willows
+Alice's Adventures in Wonderland|alice in wonderland
+Peter Pan
+The Wonderful Wizard of Oz|the wizard of oz|wizard of oz
+Charlie and the Chocolate Factory
+James and the Giant Peach
+Matilda
+The BFG|bfg
+Fantastic Mr. Fox|fantastic mr fox
+The Witches
+Stuart Little
+The Trumpet of the Swan|trumpet of the swan
+Little House on the Prairie|little house in the big woods|little house
+Anne of Green Gables
+The Secret Garden|secret garden
+A Little Princess
+Heidi
+Pippi Longstocking
+Black Beauty
+Treasure Island
+The Lion, the Witch and the Wardrobe|the lion the witch and the wardrobe|narnia|the chronicles of narnia|chronicles of narnia
+The Hobbit
+A Wrinkle in Time|wrinkle in time
+Bridge to Terabithia
+Tuck Everlasting
+Holes
+Hatchet
+The Giver
+Number the Stars
+Island of the Blue Dolphins
+Where the Red Fern Grows
+Old Yeller
+Sounder
+Shiloh
+Because of Winn-Dixie|because of winn dixie
+The Tale of Despereaux|tale of despereaux
+Ramona Quimby, Age 8|ramona quimby|ramona|beezus and ramona|ramona the pest
+The Mouse and the Motorcycle|mouse and the motorcycle
+Henry Huggins
+Tales of a Fourth Grade Nothing
+Superfudge
+Are You There God? It's Me, Margaret.|are you there god its me margaret
+Freckle Juice
+Harriet the Spy
+From the Mixed-Up Files of Mrs. Basil E. Frankweiler|from the mixed up files|mixed-up files
+The Westing Game|westing game
+The Phantom Tollbooth|phantom tollbooth
+Mrs. Frisby and the Rats of NIMH|rats of nimh|secret of nimh
+The Boxcar Children|boxcar children
+Nancy Drew
+The Hardy Boys|hardy boys
+Encyclopedia Brown
+The Baby-Sitters Club|babysitters club|baby sitters club
+Sweet Valley Twins|sweet valley high|sweet valley
+Animorphs
+A Series of Unfortunate Events|series of unfortunate events|lemony snicket
+Percy Jackson|the lightning thief|percy jackson and the olympians
+Wonder
+The One and Only Ivan|one and only ivan
+Wings of Fire
+Warriors|warrior cats
+The Borrowers|borrowers
+Mary Poppins
+Doctor Dolittle|dr. dolittle|dr dolittle
+The Jungle Book|jungle book
+Just So Stories
+Pinocchio|the adventures of pinocchio
+Bambi
+The Velveteen Rabbit|velveteen rabbit
+The Little Prince|little prince
+Babar|the story of babar
+Eloise
+Olivia
+Lyle, Lyle, Crocodile|lyle lyle crocodile
+Sylvester and the Magic Pebble
+Shrek!|shrek
+The Paper Bag Princess|paper bag princess
+Chrysanthemum
+Lilly's Purple Plastic Purse
+Owl Moon
+Mr. Popper's Penguins|mr poppers penguins
+Sarah, Plain and Tall|sarah plain and tall
+Mrs. Piggle-Wiggle|mrs piggle wiggle
+Little Critter|just me and my dad
+Where's Spot?|wheres spot|spot
+Where's Waldo?|wheres waldo|where's wally
+I Spy
+Good Night, Gorilla|good night gorilla|goodnight gorilla
+Go, Dog. Go!|go dog go
+Are You My Mother?|are you my mother
+Put Me in the Zoo
+The Poky Little Puppy|poky little puppy
+Richard Scarry's Busytown|busytown|richard scarry|cars and trucks and things that go|what do people do all day
+The Monster at the End of This Book|monster at the end of this book
+There's a Wocket in My Pocket!|theres a wocket in my pocket
+Yertle the Turtle
+The Sneetches|sneetches
+Horton Hatches the Egg
+Dr. Seuss's ABC|dr seuss abc
+Mr. Brown Can Moo! Can You?|mr brown can moo
+Ten Apples Up On Top!|ten apples up on top
+The Foot Book|foot book
+Thomas the Tank Engine|the railway series|thomas and friends
+Dragons Love Tacos
+The Day the Crayons Quit|day the crayons quit
+Giraffes Can't Dance|giraffes cant dance
+The Wonky Donkey|wonky donkey
+The Pout-Pout Fish|pout pout fish
+Goodnight, Goodnight, Construction Site|goodnight goodnight construction site
+Little Blue Truck
+Press Here
+We're Going on a Bear Hunt|were going on a bear hunt|going on a bear hunt
+The Tiger Who Came to Tea|tiger who came to tea
+Dear Zoo
+Elmer|elmer the patchwork elephant
+Miffy
+The Snowman
+Fancy Nancy
+Pinkalicious
+Skippyjon Jones
+Splat the Cat
+Froggy Gets Dressed|froggy
+Biscuit
+Henry and Mudge
+Nate the Great
+Cam Jansen
+Flat Stanley
+The Magic School Bus|magic school bus
+Ivy and Bean|ivy + bean
+Judy Moody
+Geronimo Stilton
+Bad Kitty
+Big Nate
+The Bad Guys|bad guys
+Smile
+The Last Kids on Earth|last kids on earth
+I Survived
+Who Was...?|who was|who was books
+Choose Your Own Adventure
+Sideways Stories from Wayside School|wayside school
+How to Eat Fried Worms
+The Indian in the Cupboard|indian in the cupboard
+The Chocolate Touch|chocolate touch
+Stone Fox
+Hank the Cowdog
+Redwall
+Artemis Fowl
+Eragon
+Inkheart
+The Golden Compass|golden compass|his dark materials
+Coraline
+The Graveyard Book|graveyard book
+Howl's Moving Castle|howls moving castle
+Ella Enchanted
+Esperanza Rising
+Maniac Magee
+Frindle
+Bud, Not Buddy|bud not buddy
+Roll of Thunder, Hear My Cry|roll of thunder hear my cry
+The Watsons Go to Birmingham|watsons go to birmingham
+Walk Two Moons
+Hoot
+The Secret of the Old Clock|secret of the old clock
+The Little Mermaid|little mermaid
+The Ugly Duckling|ugly duckling
+Cinderella
+Snow White
+The Three Little Pigs|three little pigs
+Goldilocks and the Three Bears|goldilocks
+Little Red Riding Hood
+Hansel and Gretel
+Jack and the Beanstalk
+Mother Goose|mother goose nursery rhymes
+Aesop's Fables|aesops fables
+The Tortoise and the Hare|tortoise and the hare
+The Night Before Christmas|twas the night before christmas|a visit from st. nicholas
+Rudolph the Red-Nosed Reindeer|rudolph
+The Elf on the Shelf|elf on the shelf
+Frosty the Snowman
+The Nutcracker|nutcracker
+A Christmas Carol|christmas carol
+The Boy Who Cried Wolf
+Stone Soup
+The Gingerbread Man|gingerbread man
+The Little Red Hen|little red hen
+Chicken Little|henny penny
+Three Billy Goats Gruff
+Tikki Tikki Tembo
+The Five Chinese Brothers
+Ping|the story about ping
+Millions of Cats
+The Runaway Bunny|runaway bunny
+Big Red Barn
+The Carrot Seed
+A Hole Is to Dig
+Chicken Soup with Rice
+In the Night Kitchen
+Swimmy
+Frederick
+Leo the Late Bloomer
+Harry the Dirty Dog
+Danny and the Dinosaur
+Sammy the Seal
+Morris the Moose
+A Fish Out of Water
+Robert the Rose Horse
+The Best Nest
+Big Dog... Little Dog|big dog little dog
+The Snail and the Whale|snail and the whale
+Stick Man
+Zog
+The Smartest Giant in Town
+Guess Who?|guess who
+Peepo|peek-a-boo
+Each Peach Pear Plum
+Burglar Bill
+Funnybones
+The Jolly Postman|jolly postman
+Meg and Mog
+Mog the Forgetful Cat|mog
+Mr. Men|mr men|little miss|mr. tickle
+Noddy
+The Famous Five|famous five
+The Secret Seven|secret seven
+The Faraway Tree|magic faraway tree
+Swallows and Amazons
+The Railway Children|railway children
+Five Children and It
+The Water-Babies|water babies
+Tom's Midnight Garden
+Goodnight Mister Tom
+War Horse
+The Iron Man|iron giant|the iron giant
+Stig of the Dump
+The Worst Witch|worst witch
+Horrid Henry
+Tracy Beaker|the story of tracy beaker
+Horrible Histories
+Beast Quest
+Rainbow Magic|rainbow fairies
+How to Train Your Dragon
+Gangsta Granny
+Mr Stink
+Billionaire Boy
+The Boy in the Dress
+Tom Gates
+Dork Diaries
+Timmy Failure
+The 13-Storey Treehouse|13 story treehouse|treehouse series
+Emil and the Detectives
+Moomin|the moomins|finn family moomintroll
+The Neverending Story|neverending story
+Momo
+Struwwelpeter
+Max and Moritz
+Asterix
+Tintin|the adventures of tintin
+The Smurfs|smurfs
+Le Petit Nicolas|little nicholas
+Anpanman
+Guri and Gura
+Totto-Chan|totto chan
+Possum Magic
+Blinky Bill
+The Magic Pudding
+Snugglepot and Cuddlepie
+Hairy Maclary|hairy maclary from donaldson's dairy
+The Very Busy Spider|very busy spider
+The Grouchy Ladybug|grouchy ladybug
+The Very Quiet Cricket
+Papa, Please Get the Moon for Me
+From Head to Toe
+Polar Bear, Polar Bear, What Do You Hear?|polar bear polar bear
+Panda Bear, Panda Bear, What Do You See?|panda bear panda bear
+Time for Bed
+Moo, Baa, La La La!|moo baa la la la
+The Going to Bed Book|going to bed book
+Barnyard Dance
+But Not the Hippopotamus
+Hippos Go Berserk
+Sheep in a Jeep
+Click, Clack, Moo: Cows That Type|click clack moo
+Duck on a Bike
+Giggle, Giggle, Quack
+Bear Snores On
+The Napping House|napping house
+King Bidgood's in the Bathtub
+Tacky the Penguin
+Officer Buckle and Gloria
+No, David!|no david
+David Goes to School
+The Kissing Hand|kissing hand
+First Day Jitters
+The Night Before Kindergarten
+Miss Bindergarten Gets Ready for Kindergarten|miss bindergarten
+The Recess Queen
+A Bad Case of Stripes|bad case of stripes
+Thank You, Mr. Falker
+The Keeping Quilt
+Amazing Grace
+Tar Beach
+The Name Jar
+Last Stop on Market Street
+The Dot
+Ish
+Not a Box
+Iggy Peck, Architect|iggy peck architect
+Rosie Revere, Engineer|rosie revere engineer
+Ada Twist, Scientist|ada twist scientist
+The Bad Seed|bad seed
+The Good Egg|good egg
+The Couch Potato
+Grumpy Monkey
+We Don't Eat Our Classmates
+The Book with No Pictures|book with no pictures
+I Want My Hat Back
+This Is Not My Hat
+Extra Yarn
+Journey
+The Invention of Hugo Cabret|hugo cabret
+Wonderstruck
+The Wild Robot|wild robot
+Flora & Ulysses|flora and ulysses
+The Miraculous Journey of Edward Tulane|edward tulane
+Pax
+Front Desk
+New Kid
+El Deafo
+Roller Girl
+Drama
+Sisters
+Guts
+Ghosts
+Amulet
+Bone
+Hilo
+Lunch Lady
+Babymouse
+Owly
+Narwhal and Jelly|narwhal: unicorn of the sea
+Cat Kid Comic Club
+InvestiGators|investigators
+The Princess in Black|princess in black
+Mercy Watson
+Bink & Gollie|bink and gollie
+Clementine
+Stink
+Horrible Harry
+Marvin Redpost
+The Zack Files|zack files
+Bunnicula
+The Celery Stalks at Midnight
+The Cricket in Times Square|cricket in times square
+Rabbit Hill
+Misty of Chincoteague
+King of the Wind
+The Black Stallion|black stallion
+My Friend Flicka
+Lassie Come-Home|lassie
+The Incredible Journey|incredible journey
+Julie of the Wolves
+My Side of the Mountain
+The Sign of the Beaver|sign of the beaver
+Johnny Tremain
+The Witch of Blackbird Pond|witch of blackbird pond
+Caddie Woodlawn
+Call It Courage
+The Cay
+Summer of the Monkeys
+Rascal
+Gentle Ben
+The Yearling|yearling
+Little Women
+Tom Sawyer|the adventures of tom sawyer
+Swiss Family Robinson|the swiss family robinson
+Robinson Crusoe
+Gulliver's Travels|gullivers travels
+The Chronicles of Prydain|the book of three|the black cauldron
+The Dark Is Rising|dark is rising
+A Wizard of Earthsea|earthsea
+The Mysterious Benedict Society|mysterious benedict society
+The Penderwicks|penderwicks
+Savvy
+The City of Ember|city of ember
+Gregor the Overlander|the underland chronicles
+Fablehaven
+Keeper of the Lost Cities
+The School for Good and Evil|school for good and evil
+The Land of Stories|land of stories
+Spy School
+The 39 Clues|39 clues
+Ranger's Apprentice|rangers apprentice
+Guardians of Ga'Hoole|guardians of ga hoole
+Deltora Quest
+Pendragon
+The Spiderwick Chronicles|spiderwick chronicles
+Septimus Heap
+Charlie Bone|children of the red king
+The Sisters Grimm|sisters grimm
+Whatever After
+The Never Girls
+Magic Kitten
+Puppy Place
+Pony Pals
+The Saddle Club|saddle club
+American Girl|american girl books
+Dear America
+Little Golden Books|little golden book
+Step into Reading
+Bob Books
+Dick and Jane|fun with dick and jane
+Highlights|highlights magazine
+""", """
+The Great Gatsby
+1984
+War and Peace
+Moby-Dick|moby dick
+Pride and Prejudice
+The Da Vinci Code
+Fifty Shades of Grey
+Gone Girl
+The Shining
+It
+A Game of Thrones|game of thrones
+The Godfather
+Catch-22
+Crime and Punishment
+Ulysses
+The Catcher in the Rye
+The Bible
+Dictionary
+Toy Story
+Frozen
+Finding Nemo
+The Lion King
+Moana
+Cars
+SpongeBob SquarePants|spongebob
+Bluey
+Peppa Pig
+Sesame Street
+PAW Patrol|paw patrol
+Mickey Mouse
+Barney
+Cocomelon
+Dora the Explorer|dora
+""")
