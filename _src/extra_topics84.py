@@ -1627,3 +1627,961 @@ Antonio Gates
 Reggie White
 Troy Polamalu|polamalu
 """)
+
+# ---- Day 5 (31 Dec) ----
+_rare_turn('Name a famous baseball pitcher (any era, starters and closers both count)', SP, 'd_pitchers', """
+Nolan Ryan|ryan
+Clayton Kershaw|kershaw
+Cy Young
+Randy Johnson|big unit
+Sandy Koufax|koufax
+Mariano Rivera|rivera|mo rivera
+Roger Clemens|clemens
+Greg Maddux|maddux
+Pedro Martinez|pedro
+Shohei Ohtani|ohtani
+Justin Verlander|verlander
+Max Scherzer|scherzer
+Babe Ruth
+Paul Skenes|skenes
+Gerrit Cole
+Jacob deGrom|degrom
+Tom Seaver|seaver
+Bob Gibson
+Satchel Paige|paige
+Walter Johnson
+CC Sabathia|sabathia
+Roy Halladay|halladay
+John Smoltz|smoltz
+Tom Glavine|glavine
+Curt Schilling|schilling
+Dwight Gooden|doc gooden|gooden
+Andy Pettitte|pettitte
+Madison Bumgarner|bumgarner|madbum
+Tim Lincecum|lincecum
+Zack Greinke|greinke
+Felix Hernandez|king felix
+Tarik Skubal|skubal
+Chris Sale
+Yoshinobu Yamamoto|yamamoto
+Blake Snell|snell
+Orel Hershiser|hershiser
+Fernando Valenzuela|valenzuela|fernando
+Steve Carlton|carlton
+Jim Palmer
+Whitey Ford
+Catfish Hunter
+Warren Spahn|spahn
+Bob Feller|feller
+Christy Mathewson|mathewson
+Don Drysdale|drysdale
+Juan Marichal|marichal
+Dennis Eckersley|eckersley|eck
+Trevor Hoffman|hoffman
+Goose Gossage|gossage
+Rollie Fingers|fingers
+Aroldis Chapman|chapman
+Craig Kimbrel|kimbrel
+David Cone|cone
+Mike Mussina|mussina
+David Wells
+Adam Wainwright|wainwright
+Stephen Strasburg|strasburg
+Jon Lester|lester
+Cole Hamels|hamels
+Cliff Lee
+Johan Santana|santana
+David Price
+Yu Darvish|darvish
+Hideo Nomo|nomo
+Masahiro Tanaka|tanaka
+Corey Kluber|kluber
+Jake Arrieta|arrieta
+Zack Wheeler|wheeler
+Aaron Nola|nola
+Spencer Strider|strider
+Corbin Burnes|burnes
+Sandy Alcantara|alcantara
+Shane Bieber|bieber
+Logan Webb
+Framber Valdez|framber
+Max Fried|fried
+Garrett Crochet|crochet
+Dylan Cease|cease
+Luis Castillo
+Kevin Gausman|gausman
+Sonny Gray
+Roki Sasaki|sasaki
+Hunter Greene
+Kenley Jansen|jansen
+Edwin Diaz
+Josh Hader|hader
+Billy Wagner
+Lee Smith
+Bruce Sutter|sutter
+Jonathan Papelbon|papelbon
+Eric Gagne|gagne
+Francisco Rodriguez|k-rod|krod
+Brad Lidge|lidge
+Chris Carpenter
+Barry Zito|zito
+Tim Hudson
+Mark Mulder|mulder
+Kerry Wood
+Mark Prior|prior
+Carlos Zambrano|zambrano
+Bartolo Colon|colon
+Jamie Moyer|moyer
+Tim Wakefield|wakefield
+R.A. Dickey|ra dickey|dickey
+Josh Beckett|beckett
+John Lackey|lackey
+Nathan Eovaldi|eovaldi
+Charlie Morton
+Rich Hill
+Jack Morris
+Bert Blyleven|blyleven
+Gaylord Perry
+Phil Niekro|niekro
+Fergie Jenkins|ferguson jenkins
+Vida Blue
+Luis Tiant|tiant
+Ron Guidry|guidry
+Bret Saberhagen|saberhagen
+Frank Viola|viola
+Dave Stewart
+Mike Scott
+J.R. Richard|jr richard
+Mark Fidrych|fidrych|the bird
+Denny McLain|mclain
+Mickey Lolich|lolich
+Jim Bunning|bunning
+Robin Roberts
+Early Wynn
+Bob Lemon
+Lefty Grove|grove
+Dizzy Dean
+Hoyt Wilhelm|wilhelm
+Mordecai Brown|three finger brown
+Grover Cleveland Alexander|pete alexander
+Don Larsen|larsen
+Jim Abbott
+Tug McGraw
+Sparky Lyle
+Dan Quisenberry|quisenberry
+Mitch Williams|wild thing
+Kenny Rogers
+Carl Hubbell|hubbell
+Lefty Gomez
+Don Sutton|sutton
+Tommy John
+Jim Kaat|kaat
+Dave Stieb|stieb
+Jose Fernandez
+Chris Archer
+""", """
+Derek Jeter|jeter
+Mike Trout|trout
+Aaron Judge|judge
+Hank Aaron
+Willie Mays|mays
+Barry Bonds|bonds
+Ken Griffey Jr.|griffey|ken griffey jr
+Mickey Mantle|mantle
+Jackie Robinson
+Lou Gehrig|gehrig
+Ted Williams
+Joe DiMaggio|dimaggio
+Albert Pujols|pujols
+Mookie Betts|betts
+Bryce Harper|harper
+Juan Soto|soto
+David Ortiz|big papi|ortiz
+Alex Rodriguez|a-rod|arod
+Ichiro Suzuki|ichiro
+Pete Rose
+Yogi Berra|yogi
+Cal Ripken Jr.|cal ripken|ripken
+Tony Gwynn|gwynn
+Freddie Freeman
+Chipper Jones
+Sammy Sosa|sosa
+Mark McGwire|mcgwire
+""")
+
+_rare_turn('Name a hit song from the 1990s (the song title)', 'Music', 'd_90ssongs', """
+Smells Like Teen Spirit
+...Baby One More Time|baby one more time|hit me baby one more time
+I Will Always Love You
+Wannabe
+I Want It That Way
+Macarena
+No Scrubs
+Waterfalls
+Wonderwall
+Ice Ice Baby
+U Can't Touch This|u cant touch this|cant touch this|you cant touch this
+My Heart Will Go On
+Baby Got Back
+Gangsta's Paradise|gangstas paradise
+Livin' la Vida Loca|livin la vida loca|living la vida loca
+MMMBop|mmmbop|mmm bop
+Jump Around
+Creep
+Vogue
+Believe
+Genie in a Bottle
+Say My Name
+Losing My Religion
+Under the Bridge
+Black Hole Sun
+Enter Sandman
+Nothing Else Matters
+Zombie
+Linger
+Torn
+Iris
+Bitter Sweet Symphony|bittersweet symphony
+Semi-Charmed Life|semi charmed life
+All Star
+What's Up?|whats up|what's going on
+You Oughta Know
+Ironic
+Hand in My Pocket
+Don't Speak|dont speak
+Just a Girl
+Killing Me Softly
+Fantasy
+Hero
+Vision of Love
+Always Be My Baby
+One Sweet Day
+End of the Road
+I'll Make Love to You|ill make love to you
+Motownphilly
+This Is How We Do It
+Poison
+Rhythm Is a Dancer
+What Is Love
+Gonna Make You Sweat (Everybody Dance Now)|everybody dance now|gonna make you sweat
+Groove Is in the Heart
+Whoomp! (There It Is)|whoomp there it is|whoomp
+Tootsee Roll|tootsie roll
+Cotton Eye Joe|cotton eyed joe
+Achy Breaky Heart
+Friends in Low Places
+Man! I Feel Like a Woman!|man i feel like a woman
+You're Still the One|youre still the one
+Barbie Girl
+Blue (Da Ba Dee)|blue|im blue|blue da ba dee
+Mambo No. 5|mambo number 5|mambo no 5
+Tubthumping|i get knocked down
+Closing Time
+Save Tonight
+The Sign|sign
+All That She Wants
+Two Princes
+Mr. Jones|mr jones
+Runaway Train
+Jeremy
+Alive
+Even Flow
+Come as You Are
+Lithium
+Heart-Shaped Box|heart shaped box
+Basket Case
+When I Come Around
+Good Riddance (Time of Your Life)|good riddance|time of your life
+Self Esteem
+Come Out and Play
+What I Got
+Santeria
+Loser
+Buddy Holly
+Say It Ain't So|say it aint so
+1979
+Bullet with Butterfly Wings
+Today
+Champagne Supernova
+Don't Look Back in Anger|dont look back in anger
+Song 2
+Karma Police
+Killing in the Name
+Give It Away
+Scar Tissue
+Californication
+November Rain
+Black or White
+Remember the Time
+You Are Not Alone
+Scream
+Justify My Love
+Ray of Light
+Frozen
+Un-Break My Heart|unbreak my heart|un break my heart
+Because You Loved Me
+I Swear
+All My Life
+Tears in Heaven
+(Everything I Do) I Do It for You|everything i do i do it for you|everything i do
+I Don't Want to Miss a Thing|i dont want to miss a thing
+Crazy
+Cryin'|cryin|crying
+Mo Money Mo Problems
+Hypnotize
+Juicy
+California Love
+Nuthin' but a 'G' Thang|nuthin but a g thang
+Gin and Juice
+Regulate
+It Was a Good Day
+Jump
+O.P.P.|opp
+Shoop
+Whatta Man
+Getting Jiggy wit It|gettin jiggy wit it|getting jiggy with it
+Men in Black
+Summertime
+Miami
+Wild Wild West
+My Name Is
+Hard Knock Life (Ghetto Anthem)|hard knock life
+Doo Wop (That Thing)|doo wop|that thing
+Ready or Not
+No Diggity
+Return of the Mack
+Pony
+Are You That Somebody?|are you that somebody
+The Boy Is Mine|boy is mine
+Unpretty
+Bills, Bills, Bills|bills bills bills
+Everybody (Backstreet's Back)|everybody|backstreets back
+Quit Playing Games (with My Heart)|quit playing games
+As Long as You Love Me
+Tearin' Up My Heart|tearin up my heart
+I Want You Back
+Sometimes
+(You Drive Me) Crazy|you drive me crazy
+Say You'll Be There|say youll be there
+2 Become 1
+Spice Up Your Life
+Truly Madly Deeply
+Kiss Me
+Lovefool
+Foolish Games
+You Were Meant for Me
+Who Will Save Your Soul
+One of Us
+Stay (I Missed You)|stay
+Kiss from a Rose
+Have You Ever Really Loved a Woman?|have you ever really loved a woman
+More Than Words
+To Be with You
+Wind of Change
+Nothing Compares 2 U|nothing compares to you
+Hold On
+Free Your Mind
+My Lovin' (You're Never Gonna Get It)|my lovin|never gonna get it
+Rhythm of the Night
+Show Me Love
+Finally
+Be My Lover
+Smooth
+If You Had My Love
+Waiting for Tonight
+Bailamos
+Thank U|thank you
+""", """
+Billie Jean
+Thriller
+Livin' on a Prayer|livin on a prayer
+Don't Stop Believin'|dont stop believin|dont stop believing
+Sweet Child o' Mine|sweet child o mine
+Take On Me
+Like a Virgin
+Africa
+Bohemian Rhapsody
+Hotel California
+Dancing Queen
+Stayin' Alive|stayin alive
+Hey Ya!|hey ya
+Crazy in Love
+Bye Bye Bye
+Oops!... I Did It Again|oops i did it again
+Yeah!|yeah
+In da Club
+Lose Yourself
+Mr. Brightside|mr brightside
+Since U Been Gone|since you been gone
+Toxic
+It's Gonna Be Me|its gonna be me
+Complicated
+Hot in Herre|hot in here
+Umbrella
+Single Ladies
+I Gotta Feeling
+Uptown Funk
+Shake It Off
+""")
+
+_rare_turn('Name a famous actor who has played a comic-book superhero or supervillain on screen (movies or TV)', POP, 'd_superactors', """
+Robert Downey Jr.|rdj|downey|robert downey jr
+Chris Evans|evans
+Chris Hemsworth|hemsworth
+Christian Bale|bale
+Ryan Reynolds|reynolds
+Hugh Jackman|jackman
+Tom Holland
+Scarlett Johansson|scarlett|johansson
+Heath Ledger|ledger
+Tobey Maguire|maguire
+Henry Cavill|cavill
+Gal Gadot|gadot
+Ben Affleck|affleck
+Michael Keaton|keaton
+Chris Pratt|pratt
+Mark Ruffalo|ruffalo
+Chadwick Boseman|boseman
+Robert Pattinson|pattinson
+Joaquin Phoenix|phoenix
+Jason Momoa|momoa
+Margot Robbie|robbie
+Andrew Garfield|garfield
+Benedict Cumberbatch|cumberbatch
+Paul Rudd|rudd
+Jack Nicholson|nicholson
+Christopher Reeve|reeve
+Dwayne Johnson|the rock|rock
+Brie Larson|larson
+Zoe Saldana|saldana
+Tom Hiddleston|hiddleston
+Samuel L. Jackson|samuel l jackson|sam jackson
+Josh Brolin|brolin
+Tom Hardy|hardy
+Jeremy Renner|renner
+Elizabeth Olsen|olsen
+George Clooney|clooney
+Val Kilmer|kilmer
+Jared Leto|leto
+Dave Bautista|bautista
+Vin Diesel|diesel
+Bradley Cooper
+Willem Dafoe|dafoe
+Michael B. Jordan|michael b jordan
+Anthony Mackie|mackie
+Sebastian Stan|stan
+Don Cheadle|cheadle
+Paul Bettany|bettany
+Patrick Stewart
+Ian McKellen|mckellen
+Halle Berry
+Jennifer Lawrence
+Anne Hathaway|hathaway
+Michelle Pfeiffer|pfeiffer
+Zoe Kravitz|kravitz
+Jim Carrey|carrey
+Arnold Schwarzenegger|arnold|schwarzenegger
+Danny DeVito|devito
+Jamie Foxx|foxx
+Alfred Molina|molina
+Pedro Pascal|pascal
+Simu Liu
+Zachary Levi|levi
+Ezra Miller
+Adam West
+Lynda Carter
+David Corenswet|corenswet
+Brandon Routh|routh
+Tom Welling|welling
+Dean Cain
+Wesley Snipes|snipes
+Nicolas Cage|cage|nic cage
+Eric Bana|bana
+Edward Norton|norton
+Lou Ferrigno|ferrigno
+Jennifer Garner|garner
+Charlie Cox
+Jon Bernthal|bernthal
+Krysten Ritter|ritter
+Grant Gustin|gustin
+Stephen Amell|amell
+Melissa Benoist|benoist
+John Cena|cena
+Idris Elba|elba
+Will Smith
+Colin Farrell|farrell
+Paul Dano|dano
+Gene Hackman|hackman
+Jesse Eisenberg|eisenberg
+Michael Shannon
+Cate Blanchett|blanchett
+Jeff Bridges
+Mickey Rourke|rourke
+Sam Rockwell|rockwell
+Ben Kingsley|kingsley
+James Spader|spader
+Uma Thurman|thurman
+Tommy Lee Jones
+Jessica Alba|alba
+Ioan Gruffudd|gruffudd
+Michael Chiklis|chiklis
+Miles Teller|teller
+Vanessa Kirby|kirby
+Joseph Quinn
+Ebon Moss-Bachrach|ebon moss bachrach|moss-bachrach
+Michael Fassbender|fassbender
+James McAvoy|mcavoy
+Famke Janssen|janssen
+Anna Paquin|paquin
+Channing Tatum|tatum
+Oscar Isaac
+Mahershala Ali
+Kumail Nanjiani|nanjiani
+Angelina Jolie|jolie
+Salma Hayek|hayek
+Richard Madden
+Kit Harington|harington
+Tessa Thompson
+Natalie Portman|portman
+Karen Gillan|gillan
+Evangeline Lilly|lilly
+Letitia Wright
+Winston Duke
+Danai Gurira|gurira
+Lupita Nyong'o|lupita nyongo|lupita
+Hailee Steinfeld|steinfeld
+Florence Pugh|pugh
+David Harbour|harbour
+Wyatt Russell
+Benedict Wong
+Iman Vellani|vellani
+Aaron Taylor-Johnson|aaron taylor johnson
+Dakota Johnson
+Xolo Mariduena|xolo maridueña|xolo
+Sasha Calle
+Billy Crudup|crudup
+Ron Perlman|perlman
+Harrison Ford
+Keanu Reeves|keanu
+Michael Douglas
+Kurt Russell
+Sylvester Stallone|stallone
+Robert Redford|redford
+Terence Stamp|stamp
+Cesar Romero|romero
+Burgess Meredith
+Julie Newmar|newmar
+Eartha Kitt
+Michael Rosenbaum|rosenbaum
+Tyler Hoechlin|hoechlin
+Nicholas Hoult|hoult
+Milly Alcock|alcock
+Aaron Pierre
+Nathan Fillion|fillion
+Isabela Merced|merced
+Anthony Starr|antony starr|homelander actor
+Karl Urban|urban
+Jensen Ackles|ackles
+""", """
+Tom Cruise|cruise
+Leonardo DiCaprio|dicaprio|leo
+Tom Hanks|hanks
+Denzel Washington|denzel
+Meryl Streep|streep
+Julia Roberts
+Johnny Depp|depp
+Adam Sandler|sandler
+Jennifer Aniston|aniston
+Sandra Bullock|bullock
+Daniel Craig|craig
+Timothee Chalamet|chalamet
+Zendaya
+Emma Stone
+Al Pacino|pacino
+Robert De Niro|de niro|deniro
+Will Ferrell|ferrell
+Kevin Hart
+Eddie Murphy
+Morgan Freeman|freeman
+Matthew McConaughey|mcconaughey
+Jennifer Lopez|j lo|jlo
+Steve Carell|carell
+Reese Witherspoon|witherspoon
+Clint Eastwood|eastwood
+""")
+
+_rare_turn('Name a candy that is NOT chocolate (gum and mints count)', FOOD, 'd_notchoc', """
+Skittles
+Starburst
+Sour Patch Kids|sour patch
+Gummy bears|haribo|gummy bear|haribo gummy bears|gummies
+Jolly Rancher|jolly ranchers
+Twizzlers|twizzler
+Swedish Fish
+Nerds
+Lollipop|sucker|lollipops
+Jelly beans|jelly belly|jelly bean
+Candy corn
+Life Savers|lifesavers|lifesaver
+Airheads|airhead
+Laffy Taffy
+Smarties
+Candy cane|candy canes|peppermint stick
+SweeTarts|sweetarts|sweet tarts
+Gummy worms|trolli|gummy worm|sour gummy worms
+Mike and Ike|mike & ike|mike and ikes
+Hot Tamales
+Dum Dums|dum dum|dum-dums
+Blow Pop|blow pops
+Ring Pop|ring pops
+Pop Rocks
+Warheads|warhead
+Bubble gum|gum|bubblegum|chewing gum
+Licorice|red vines|black licorice|red licorice
+Cotton candy
+Saltwater taffy|taffy|salt water taffy
+Tic Tac|tic tacs
+Mentos
+Altoids
+Peppermints|peppermint|starlight mints|mints
+Lemonheads|lemonhead
+Fun Dip
+Pixy Stix|pixie sticks|pixy sticks
+Jawbreaker|jawbreakers
+Gobstopper|everlasting gobstopper|gobstoppers
+Runts
+Dots
+Now and Later|now and laters|now & later
+Good & Plenty|good and plenty
+Red Hots
+Atomic Fireball|fireball|fireballs|atomic fireballs
+Werther's Original|werthers|werthers original
+Butterscotch|butterscotch candy
+Caramel|caramels|kraft caramels
+Peeps
+Pez
+Bottle Caps
+Sour Punch|sour punch straws
+Peach rings|peach ring
+Hi-Chew|hi chew
+Nerds Gummy Clusters|nerds clusters|gummy clusters
+Nerds Rope
+Push Pop|push pops
+Baby Bottle Pop
+Candy necklace
+Rock candy
+Gumdrops|gum drops|spice drops|gumdrop
+Marshmallows|marshmallow
+Circus peanuts
+Orange slices (the candy)|orange slices
+Candy apple|caramel apple|candy apples
+Hubba Bubba
+Bubble Tape
+Big League Chew
+Bazooka
+Dubble Bubble|double bubble
+Bubblicious
+Juicy Fruit
+Trident
+Orbit
+Extra
+Doublemint
+Big Red
+Chiclets
+Razzles
+Fruit Stripe|fruit stripe gum
+PayDay|payday
+Bit-O-Honey|bit o honey
+Mary Jane|mary janes
+Sugar Daddy
+Sugar Babies
+Cow Tales|cow tails
+Chuckles
+Jujubes
+Jujyfruits
+Spree
+Necco Wafers|necco
+Sweethearts|conversation hearts
+Candy buttons|candy dots
+Wax bottles|nik-l-nip|nik l nip
+Zotz
+Toxic Waste
+Cry Baby|cry babies
+Mamba
+Chick-O-Stick|chick o stick
+Abba-Zaba|abba zaba
+Big Hunk
+Salted Nut Roll
+Boston Baked Beans
+Peanut brittle|brittle
+Pralines|praline
+Divinity
+Nougat
+Turkish delight
+Maple candy|maple sugar candy
+Horehound candy|horehound
+Gushers
+Fruit Roll-Ups|fruit roll ups|fruit roll-up
+Fruit by the Foot
+Fruit snacks|welchs fruit snacks|welch's fruit snacks
+Sour Skittles
+Gummy sharks
+Sour belts|airheads xtremes
+Charms
+Brach's hard candy|brachs
+Root beer barrels|root beer barrel
+Cinnamon bears
+Lemon drops|lemon drop
+Ribbon candy
+Hot cinnamon hearts|cinnamon hearts|red hots hearts
+Tangy Taffy
+Ice Breakers|icebreakers
+Certs
+Breath Savers
+""", """
+Snickers
+Reese's Peanut Butter Cups|reeses|reese's|reeses cups
+M&M's|m&ms|m and ms|mms
+Kit Kat|kitkat
+Hershey's bar|hersheys|hershey bar|hershey's
+Twix
+Milky Way
+3 Musketeers|three musketeers
+Butterfinger
+Almond Joy
+Mounds
+Baby Ruth
+Crunch|nestle crunch
+Hershey's Kisses|kisses|hershey kisses
+Milk Duds
+Whoppers
+Junior Mints
+York Peppermint Pattie|york|peppermint patty
+Tootsie Roll|tootsie rolls
+Tootsie Pop|tootsie pops
+Rolo|rolos
+Heath bar|heath
+Kinder|kinder bueno|kinder egg
+Ferrero Rocher|ferrero
+Toblerone
+Lindt|lindor
+Ghirardelli
+Dove
+Raisinets
+Andes mints|andes
+100 Grand
+Mr. Goodbar|mr goodbar
+Take 5
+Fudge
+Sixlets
+""")
+
+_rare_turn('Name a first name that starts with the letter J (boy or girl)', MIX, 'd_jnames', """
+James
+John
+Jessica
+Jennifer
+Joseph
+Joshua
+Jacob
+Jack
+Jason
+Justin
+Jordan
+Julia
+Jake
+Jane
+Jim
+Joe
+Jeff
+Jeremy
+Jonathan
+Jesse
+Jackson
+Julie
+Jill
+Jenna
+Jasmine
+Jayden
+Josh
+Jimmy
+Johnny
+Jerry
+Jamie
+Jenny
+Jackie
+Jared
+Joel
+Juan
+Jose|josé
+Julian
+Jade
+Joy
+Joan
+Janet
+Jay
+Jeffrey|jeffery
+Jacqueline
+Josephine
+Jude
+Jasper
+Jonah
+Joey
+Jon
+Judy
+Jean
+June
+Joanna
+Joyce
+Josie
+Juliet|juliette
+Jorge
+Javier
+Josiah
+Jaxon|jaxson
+Jace
+Jeremiah
+Jamal
+Jerome
+Jalen
+Jaylen
+Jocelyn
+Jillian
+Juliana|julianna
+Jolene
+Judith
+Janice
+Janelle
+Jeanette
+Jeanne
+Jodi|jody
+Jameson
+Jax
+Jett
+Jensen
+Juniper
+Journey
+Jordyn
+Jayla
+Jazmin|jazmine
+Jaclyn
+Jana
+Janine
+Jemma
+Jessie
+Jewel
+Joelle
+Johanna
+Justine
+Justice
+Julius
+Julio
+Judah
+Jonas
+Johan
+Joaquin
+Jericho
+Jedidiah
+Jed
+Jeb
+Jethro
+Jermaine
+Jarvis
+Javon
+Jabari
+Jamar
+Jarrett
+Jarrod|jarod
+Jefferson
+Jagger
+Jairo
+Job
+Jules
+Juno
+Jaime
+Jadon|jaden
+Jakob
+Jan
+Jo
+Jayce
+Jimena
+Joni
+Jacinta
+Jacinda
+Jada
+Jaelyn
+Jaliyah
+Jamila
+Janae
+Janessa
+Janie
+Jazlyn
+Jeannie
+Jenelle
+Jenica
+Jeri
+Jerrica
+Jessa
+Jessamyn
+Jesus|jesús
+Jevon
+Joanie
+Joann|joanne|jo ann
+Joslyn
+Jovan
+Jovani|jovanni
+Jozef
+Juanita
+Judd
+Judson
+Julianne
+Julien
+Julissa
+Junior
+Jupiter
+Justus
+Jaquan
+Jasiah
+Javion
+Jaxton
+Jaylin
+Jazz
+Jeanine
+Jelani
+Jenson
+Jeremias
+Jerald
+Jess
+Jiselle
+Joah
+Joss
+Jovie
+""", """
+George
+Gina
+Geoffrey|geoff
+Gerald
+Gemma
+Giselle
+Gene
+Georgia
+Giovanni
+Gianna
+Ginger
+Gia
+Michael
+Mary
+David
+Chris
+Sarah
+Emily
+Matthew
+Daniel
+Elizabeth
+Kevin
+Brian
+Ashley
+Gerard
+Gillian
+Gino
+""")

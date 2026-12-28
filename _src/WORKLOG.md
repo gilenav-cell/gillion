@@ -926,3 +926,12 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Subjects used so far by d_ lists: funny women, US car models, UK bands, Nintendo games, women athletes, 90s sitcoms, male country
   singers, movie sequels, 80s songs, NFL RB/WR. Don't reuse. Check years/eras on every era-bound row (caught Video Killed the Radio Star = 1979).
 - NEXT: day 5 (31 Dec) before 4am ET 30 Dec, then onward; 140 questions left.
+
+## Build 135 (27 Dec night) - Daily Rare option 1, day 5 (31 Dec)
+- d_pitchers 149, d_90ssongs 181, d_superactors 157, d_notchoc 127, d_jnames 179. Day 5 'r' row set.
+- LESSON: "Name an animated movie that is NOT from Disney or Pixar" already existed as a bank prompt (extra_topics10c.py); QI keeps the first
+  definition, so my new list was silently ignored and turned-down answers came back "unknown". ALWAYS grep the exact question text across
+  *.py before writing, and after the build print each Daily prompt's ds and confirm it starts with d_.
+- Authoring helper that worked: items separated by ";" in a python heredoc, lines ending " is wrong" stripped before writing.
+- Subjects used by d_ lists now also: baseball pitchers, 90s songs, superhero actors, non-chocolate candy, J names.
+- NEXT: day 6 (1 Jan) onward; 135 questions left.
