@@ -134,6 +134,506 @@ Pee-wee's Big Adventure|pee wees big adventure|peewees big adventure
 Police Academy
 Revenge of the Nerds
 Porky's|porkys
+Fame
+Private Benjamin
+Urban Cowboy
+Stir Crazy
+Flash Gordon
+Superman II
+The Elephant Man|elephant man
+Coal Miner's Daughter
+Xanadu
+Popeye
+Used Cars
+The Fog
+Somewhere in Time
+Arthur
+On Golden Pond
+The Cannonball Run|cannonball run
+An American Werewolf in London|american werewolf in london
+The Evil Dead|evil dead
+Mad Max 2
+Excalibur
+Clash of the Titans
+Time Bandits
+History of the World, Part I|history of the world part 1
+Body Heat
+Reds
+Das Boot
+Halloween II
+For Your Eyes Only
+Taps
+Mommie Dearest
+Heavy Metal
+Scanners
+The Howling
+Blow Out
+Thief
+Gallipoli
+My Dinner with Andre
+48 Hrs.|48 hours|48 hrs
+Conan the Barbarian
+Sophie's Choice
+The Verdict
+Annie
+Grease 2
+Night Shift
+Diner
+Pink Floyd – The Wall|the wall|pink floyd the wall
+The Secret of NIMH|secret of nimh
+Creepshow
+The Man from Snowy River|man from snowy river
+Victor/Victoria|victor victoria
+My Favorite Year
+The World According to Garp
+Missing
+Fitzcarraldo
+Koyaanisqatsi
+The Year of Living Dangerously
+Zapped!|zapped
+The Last American Virgin
+The Big Chill|big chill
+Sudden Impact
+Octopussy
+Never Say Never Again
+Staying Alive
+Superman III
+Jaws 3-D|jaws 3
+Psycho II
+Christine
+Cujo
+The Dead Zone|dead zone
+Videodrome
+The Right Stuff|right stuff
+Silkwood
+Yentl
+Valley Girl
+Rumble Fish
+All the Right Moves
+Class
+Easy Money
+Strange Brew
+The Man with Two Brains
+Monty Python's The Meaning of Life|the meaning of life
+Krull
+The King of Comedy|king of comedy
+Zelig
+Local Hero
+Educating Rita
+Tender Mercies
+Something Wicked This Way Comes
+Twilight Zone: The Movie|twilight zone the movie
+Sleepaway Camp
+The Hunger
+Eddie and the Cruisers
+Uncommon Valor
+Romancing the Stone
+This Is Spinal Tap|spinal tap
+Star Trek III: The Search for Spock|search for spock
+Dune
+Bachelor Party
+Breakin'|breakin
+Breakin' 2: Electric Boogaloo|electric boogaloo
+Beat Street
+Blood Simple
+Once Upon a Time in America
+Paris, Texas|paris texas
+The Killing Fields|killing fields
+A Passage to India|passage to india
+Places in the Heart
+Starman
+The Last Starfighter|last starfighter
+Repo Man
+Stop Making Sense
+Children of the Corn
+Firestarter
+Supergirl
+Conan the Destroyer
+Missing in Action
+Top Secret!|top secret
+Johnny Dangerously
+The Muppets Take Manhattan|muppets take manhattan
+Cloak & Dagger|cloak and dagger
+Night of the Comet
+C.H.U.D.|chud
+The Toxic Avenger|toxic avenger
+Body Double
+Against All Odds
+The Woman in Red|woman in red
+Greystoke
+Tightrope
+City Heat
+Micki & Maude
+Protocol
+Irreconcilable Differences
+Moscow on the Hudson
+The Pope of Greenwich Village
+Streets of Fire
+Hot Dog... The Movie|hot dog the movie
+Up the Creek
+Meatballs Part II
+Witness
+Fletch
+Commando
+Mad Max Beyond Thunderdome|beyond thunderdome
+A View to a Kill|view to a kill
+Spies Like Us
+National Lampoon's European Vacation|european vacation
+Brewster's Millions|brewsters millions
+Clue
+Better Off Dead
+Real Genius
+Just One of the Guys
+Vision Quest
+The Sure Thing|sure thing
+Desperately Seeking Susan
+Mask
+Ladyhawke
+Legend
+Return to Oz
+The Black Cauldron|black cauldron
+Young Sherlock Holmes
+Explorers
+Enemy Mine
+Lifeforce
+Day of the Dead
+Re-Animator|reanimator
+Fright Night
+The Return of the Living Dead|return of the living dead
+A Nightmare on Elm Street 2: Freddy's Revenge|freddy's revenge
+Silver Bullet
+Cat's Eye
+Silverado
+Pale Rider
+Prizzi's Honor|prizzis honor
+Kiss of the Spider Woman
+Brazil
+Ran
+After Hours
+Lost in America
+The Purple Rose of Cairo|purple rose of cairo
+My Life as a Dog
+A Room with a View|room with a view
+Jagged Edge
+White Nights
+Runaway Train
+To Live and Die in L.A.|to live and die in la
+Year of the Dragon
+The Last Dragon|last dragon
+Krush Groove
+Gymkata
+American Ninja
+Invasion U.S.A.|invasion usa
+Code of Silence
+Remo Williams: The Adventure Begins|remo williams
+Red Sonja
+Santa Claus: The Movie|santa claus the movie
+One Magic Christmas
+The Care Bears Movie|care bears movie
+Follow That Bird|sesame street presents follow that bird
+Girls Just Want to Have Fun
+Secret Admirer
+My Science Project
+The Heavenly Kid
+Summer Rental
+Volunteers
+The Man with One Red Shoe
+Moving Violations
+Police Academy 2
+Porky's Revenge
+Crocodile Dundee|"crocodile" dundee
+The Karate Kid Part II|karate kid 2
+Star Trek IV: The Voyage Home|the voyage home|star trek 4
+Back to School
+Ruthless People
+Little Shop of Horrors
+Big Trouble in Little China
+Highlander
+The Color of Money|color of money
+Children of a Lesser God
+Hannah and Her Sisters
+Blue Velvet
+Peggy Sue Got Married
+The Great Mouse Detective|great mouse detective
+The Transformers: The Movie|transformers the movie
+Howard the Duck
+Cobra
+Raw Deal
+The Delta Force|delta force
+Iron Eagle
+Heartbreak Ridge
+The Golden Child|golden child
+Running Scared
+Down and Out in Beverly Hills
+Legal Eagles
+Nothing in Common
+The Money Pit|money pit
+Gung Ho
+Wildcats
+Lucas
+Soul Man
+One Crazy Summer
+SpaceCamp|space camp
+The Manhattan Project
+The Boy Who Could Fly
+Youngblood
+The Best of Times
+Rad
+Thrashin'|thrashin
+Maximum Overdrive
+Manhunter
+Psycho III
+Poltergeist II: The Other Side|poltergeist 2
+The Texas Chainsaw Massacre 2
+Friday the 13th Part VI: Jason Lives|jason lives
+April Fool's Day
+Critters
+House
+Troll
+Chopping Mall
+The Hitcher|hitcher
+F/X|fx
+At Close Range
+Salvador
+The Mission|mission
+Sid and Nancy|sid & nancy
+Something Wild
+She's Gotta Have It|shes gotta have it
+Down by Law
+Round Midnight|'round midnight
+Mona Lisa
+The Mosquito Coast|mosquito coast
+9½ Weeks|nine and a half weeks|9 1/2 weeks
+About Last Night|about last night...
+Jumpin' Jack Flash|jumpin jack flash
+Armed and Dangerous
+Club Paradise
+Three Men and a Baby|3 men and a baby
+Beverly Hills Cop II|beverly hills cop 2
+Raising Arizona
+The Witches of Eastwick|witches of eastwick
+Stakeout
+Dragnet
+Throw Momma from the Train
+Overboard
+Roxanne
+Baby Boom
+Broadcast News
+The Secret of My Success|secret of my success
+Summer School
+Harry and the Hendersons
+Innerspace
+The Running Man|running man
+Masters of the Universe
+Superman IV: The Quest for Peace|superman 4|quest for peace
+Jaws: The Revenge|jaws the revenge|jaws 4
+The Living Daylights|living daylights
+Hellraiser
+Evil Dead II|evil dead 2
+Near Dark
+The Monster Squad|monster squad
+A Nightmare on Elm Street 3: Dream Warriors|dream warriors
+Angel Heart
+No Way Out
+Hamburger Hill
+Empire of the Sun
+Cry Freedom
+Hope and Glory
+Au Revoir les Enfants
+Wings of Desire
+Withnail and I|withnail & i
+Barfly
+Ironweed
+Matewan
+River's Edge|rivers edge
+Less Than Zero
+The Pick-up Artist
+Like Father Like Son
+Blind Date
+Outrageous Fortune
+Tin Men
+Nuts
+Suspect
+Black Widow
+The Believers
+Extreme Prejudice
+Over the Top
+Revenge of the Nerds II: Nerds in Paradise|nerds in paradise
+Police Academy 4: Citizens on Patrol|citizens on patrol
+Ernest Goes to Camp
+Teen Wolf Too
+Date with an Angel
+Maid to Order
+Who's That Girl|whos that girl
+Hiding Out
+North Shore
+Three O'Clock High|three oclock high
+Twins
+A Fish Called Wanda|fish called wanda
+The Naked Gun: From the Files of Police Squad!|the naked gun|naked gun
+Scrooged
+Beaches
+Mississippi Burning
+Rambo III|rambo 3
+Crocodile Dundee II|crocodile dundee 2
+Bloodsport
+Midnight Run
+Stand and Deliver
+Hairspray
+Mystic Pizza
+Young Guns
+Colors
+Tequila Sunrise
+Red Heat
+Action Jackson
+Above the Law
+They Live
+Killer Klowns from Outer Space|killer klowns
+The Blob|blob
+Pumpkinhead
+Halloween 4: The Return of Michael Myers|halloween 4
+Elvira: Mistress of the Dark|elvira
+Akira
+My Neighbor Totoro|totoro
+Grave of the Fireflies
+Short Circuit 2
+Big Business
+Dirty Rotten Scoundrels
+Funny Farm
+Caddyshack II|caddyshack 2
+Arthur 2: On the Rocks
+Johnny Be Good
+Mac and Me
+The Accused|accused
+Gorillas in the Mist
+Dangerous Liaisons
+The Accidental Tourist|accidental tourist
+The Unbearable Lightness of Being
+The Last Temptation of Christ|last temptation of christ
+Bird
+Tucker: The Man and His Dream|tucker
+Eight Men Out
+Married to the Mob
+Punchline
+Running on Empty
+Talk Radio
+Cinema Paradiso
+Women on the Verge of a Nervous Breakdown
+Frantic
+Dead Ringers
+The Serpent and the Rainbow
+Moonwalker
+School Daze
+I'm Gonna Git You Sucka|im gonna git you sucka
+Shoot to Kill
+The Presidio
+Alien Nation
+Earth Girls Are Easy
+Lethal Weapon 2
+Look Who's Talking|look whos talking
+Ghostbusters II|ghostbusters 2
+Parenthood
+Born on the Fourth of July
+Glory
+Do the Right Thing
+Road House
+Turner & Hooch|turner and hooch
+Tango & Cash|tango and cash
+The 'Burbs|the burbs|burbs
+Weekend at Bernie's|weekend at bernies
+See No Evil, Hear No Evil|see no evil hear no evil
+Harlem Nights
+The War of the Roses|war of the roses
+My Left Foot
+Sex, Lies, and Videotape|sex lies and videotape
+Crimes and Misdemeanors
+The Abyss|abyss
+Star Trek V: The Final Frontier|the final frontier
+Licence to Kill|license to kill
+Black Rain
+Kickboxer
+Cyborg
+Pet Sematary
+Leviathan
+DeepStar Six
+Friday the 13th Part VIII: Jason Takes Manhattan|jason takes manhattan
+A Nightmare on Elm Street 5: The Dream Child
+Halloween 5
+UHF
+The Wizard|wizard
+Little Monsters
+Troop Beverly Hills
+All Dogs Go to Heaven
+Kiki's Delivery Service|kikis delivery service
+Shirley Valentine
+Always
+Great Balls of Fire!|great balls of fire
+The Fabulous Baker Boys|fabulous baker boys
+Sea of Love
+Casualties of War
+Henry V
+Drugstore Cowboy
+Mystery Train
+Roger & Me|roger and me
+The Adventures of Baron Munchausen|baron munchausen
+Erik the Viking
+She's Out of Control
+Teen Witch
+Dream a Little Dream
+The Karate Kid Part III|karate kid 3
+Police Academy 6
+Fletch Lives
+K-9|k9
+Three Fugitives
+Skin Deep
+Chances Are
+Cousins
+Her Alibi
+Lock Up
+No Holds Barred
+Next of Kin
+The Dream Team|dream team
+Who's Harry Crumb?|whos harry crumb
+Speed Zone
+Ghoulies
+The Last Unicorn|last unicorn
+The Toy
+Nighthawks
+Neighbors
+Private Lessons
+The Great Muppet Caper|great muppet caper
+Dragonslayer
+Tarzan, the Ape Man
+Endless Love
+The Blue Lagoon|blue lagoon
+Little Darlings
+My Bodyguard
+The Final Countdown|final countdown
+Brubaker
+Seems Like Old Times
+Any Which Way You Can
+Bronco Billy
+Smokey and the Bandit II|smokey and the bandit 2
+Cheech & Chong's Next Movie|cheech and chong's next movie
+Nice Dreams
+Where the Buffalo Roam
+Altered States
+Dressed to Kill
+Cruising
+American Gigolo
+Gloria
+Atlantic City
+The Long Riders|long riders
+Heaven's Gate|heavens gate
+The Stunt Man|stunt man
+Breaker Morant
+The Gods Must Be Crazy|gods must be crazy
+The Changeling
+Prom Night
+Terror Train
+Maniac
+Motel Hell
+Inferno
 """, """
 Star Wars|a new hope
 Jaws

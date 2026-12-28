@@ -1037,3 +1037,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 164 - deepen_30/31: mlbplayer 226->915, nflplayer 206->825 (its list is _NFL_OK in extra_topics36.py - appended by hand script, deepen2 can't find it), soccer 170->807.
 - Sports people done: qb, nba, nhl, mlb, nfl, soccer, olympian, coach, golfer, racer, fighter, wrestler. Still: tennis(258), womenathlete(169), announcer.
 - NEXT: childstar, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, tennis, womenathlete, comedian?, rapper, countrysinger, rockband; then title lists (movies/TV/songs), then food/brand/things under 150, Closest lists, d_ Daily lists.
+
+## Build 165 - deepen_32/33: worldleader 154->459, influencer 122->684, childstar 144->621.
+- NEXT: famouscanadian, announcer, tvchef, anchor, explorer, tennis, womenathlete, rapper, countrysinger, rockband, comedian; then title lists.
