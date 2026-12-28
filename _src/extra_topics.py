@@ -1478,7 +1478,7 @@ Sour Punch|sour punch straws
 Peach rings
 Runts
 Bottle Caps
-Spree
+Spree|chewy spree
 Mentos
 Tic Tac|tic tacs
 Andes mints|andes
@@ -1508,13 +1508,13 @@ Whitman's|whitmans|whitmans sampler
 See's Candies|sees candy|sees
 Turtles
 Skor
-Symphony
-Caramello
+Symphony|hershey's symphony
+Caramello|cadbury caramello
 5th Avenue|fifth avenue
 Oh Henry!|oh henry
 Zero bar|zero
 Nutrageous
-Fast Break
+Fast Break|reese's fast break
 Clark Bar|clark
 Zagnut
 Chick-O-Stick|chick o stick
@@ -1564,6 +1564,89 @@ Root beer barrels
 Butterscotch discs|butterscotch
 Altoids
 Wonka Bar|wonka
+Reese's Pieces|reeses pieces
+Cadbury Dairy Milk|dairy milk
+Hershey's Cookies 'n' Creme|cookies and cream|cookies n creme
+Sweethearts|conversation hearts
+Nerds Rope
+Nerds Gummy Clusters|nerds clusters
+Albanese
+Happy Cola|twin snakes
+Gummy sharks
+Cherry sours
+Chunky
+Sky Bar
+Idaho Spud
+Cherry Mash
+Valomilk
+Rocky Road
+U-No|u no
+Marathon Bar|marathon
+Bar None
+PB Max
+Reggie! Bar|reggie bar
+Nestlé Alpine White|alpine white
+Oompas
+Tart N Tinys
+Bonkers
+Botan Rice Candy|botan
+Kasugai
+Flake
+Twirl
+Wispa
+Double Decker
+Curly Wurly
+Lion bar|lion
+Yorkie
+Galaxy
+Milky Bar|milkybar
+Quality Street
+Roses
+Celebrations
+Terry's Chocolate Orange|chocolate orange
+Fruit Pastilles|rowntree's
+Wine gums
+Jelly Babies
+Liquorice Allsorts|licorice allsorts
+Sour Belts|airheads xtremes
+Sour straws
+Pralines|praline
+Divinity
+Bonbons|bon bons
+Chocolate-covered cherries|cordial cherries|chocolate covered cherries
+Chocolate coins|gelt
+Chocolate bunny|chocolate easter bunny
+Malted milk balls|malt balls
+Nonpareils
+Buckeyes
+Bark|peppermint bark
+Jordan Almonds
+French burnt peanuts
+Maple candy|maple sugar candy
+Horehound|horehound candy
+Cinnamon discs|cinnamon candy
+Bubble gum cigars
+Astro Pops
+Satellite wafers|flying saucers
+Mamba
+Juicy Drop Pop
+Melody Pops|whistle pops
+Charms|charms blow pop
+Ice Breakers
+Certs
+Breath Savers
+Brach's|brachs
+Fannie May
+Hershey's Special Dark|special dark
+Hershey's with Almonds|hershey almond
+Peanut M&M's|peanut m&ms
+Pretzel M&ms
+Reese's Sticks|reeses sticks
+Lucas
+Bubu Lubu
+Rockaleta
+Tamarindo candy|tamarind candy
+Salsagheti
 """, ['Name a candy or candy bar'], FOOD)
 simple('fastfood', """
 McDonald's|mcdonalds|micky ds|mickey ds

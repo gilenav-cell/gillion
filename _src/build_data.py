@@ -1446,6 +1446,75 @@ Wax apple|rose apple
 Custard apple|sugar apple|atemoya
 Granadilla
 Nance
+Granny Smith
+Honeycrisp
+Fuji
+Gala
+Red Delicious
+Golden Delicious
+McIntosh
+Pink Lady
+Asian pear|nashi
+Bartlett pear|bartlett
+Bosc
+Anjou
+Bing cherry|bing
+Rainier cherry|rainier
+Maraschino cherry|maraschino
+Sour cherry|tart cherry|morello
+Cotton candy grapes
+Sultana
+Crenshaw
+Galia
+Muskmelon
+Korean Melon
+Santol
+Cashew apple
+Marula
+Baobab
+Thimbleberry
+Olallieberry
+Tayberry
+Wineberry
+Barberry
+Hawthorn|haw
+Red Banana
+Baby Banana
+Ataulfo mango|champagne mango|honey mango
+Alphonso mango|alphonso
+Seville orange|bitter orange
+Sumo orange|sumo citrus|dekopon
+Donut Peach|saturn peach
+Seedless Watermelon
+Golden kiwi
+Black Raspberry
+Pineberry
+Green apple
+Green Grapes
+Medjool date|medjool
+Black mission fig|mission fig
+Naranjilla|lulo
+Guarana
+Maqui|maqui berry
+Lucuma|lúcuma
+Pequi
+Genip|genipap
+Mamoncillo|spanish lime|quenepa
+Canistel|eggfruit
+Black sapote|chocolate pudding fruit
+Star Apple|caimito
+Java plum|jamun
+Bael|wood apple
+Amla|indian gooseberry
+Kokum
+Ber
+Monstera|monstera deliciosa
+Ice cream bean
+Quandong
+Davidson Plum
+Kakadu plum
+Lilly Pilly
+Kiwi Berry|hardy kiwi
 """, ['Name a fruit'], FOOD, 'PBCMG', 'a fruit')
 simple('cheese', """
 Cheddar

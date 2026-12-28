@@ -1125,3 +1125,12 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT: beer, sandwich, bread, condiment, breakfast, candy, fruit, insect, tree, then the rest of rare_sizes.txt (food/brands/things/places), remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
 
 ## Build 192 - mergedups had merged the OLD 'Tubetti' into the newer 'Tubettini' (answer stayed accepted as an alias; display name restored). shipit.sh now ABORTS the deploy if an older answer is missing, scratch rows exist or engine tests fail.
+
+## Build 193 - deepen_65: beer 109->265, sandwich 110->~201, bread 111->~223, condiment 98->~209. New helpers: ./batch.sh deepen_NN.py (anchors+clean+insert) and ./finish.sh deepen_NN.py (build, bump, scan, audit, old-lines); then ./shipit.sh.
+- NEXT: breakfast, candy, fruit, insect, tree, then onward through rare_sizes.txt; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 194 - deepen_66: candy 164->247, fruit 139->207, insect 98->210, tree 105->282.
+- NEXT: breakfast, then onward through rare_sizes.txt (smallest open-ended first); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 194 - deepen_66: candy 164->247, fruit 139->207, insect 98->210, tree 105->282. shipit's abort caught a wrong-direction merge (Plumcot) before deploy; mergedups.py now swaps automatically when the first name is the older (build-60) answer.
+- NEXT: breakfast, then onward through rare_sizes.txt (smallest open-ended first); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

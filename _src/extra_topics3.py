@@ -853,7 +853,7 @@ Ginkgo
 Crape myrtle|crepe myrtle
 Holly
 Redbud
-Locust
+Locust|black locust
 Cottonwood
 Sassafras
 Joshua tree
@@ -880,7 +880,7 @@ Hawthorn
 Rowan|mountain ash
 Hornbeam|ironwood
 Hackberry
-Boxelder
+Boxelder|box elder
 Black gum|tupelo
 Sourwood
 Serviceberry
@@ -913,6 +913,183 @@ Rosewood
 Balsa
 Whomping Willow
 Truffula tree|truffula
+Coconut|coconut palm
+Balsam fir|balsam
+Noble fir
+Blue spruce|colorado blue spruce
+Norway spruce
+Sitka spruce
+White pine|eastern white pine
+Ponderosa pine|ponderosa
+Loblolly pine|loblolly
+Longleaf pine
+Lodgepole pine|lodgepole
+Scots pine|scotch pine
+Sugar pine
+Pinyon|piñon|pinyon pine
+Jack pine
+Red pine|norway pine
+Pitch pine
+Slash pine
+Monterey pine
+Stone pine|umbrella pine
+Red cedar|eastern red cedar|western red cedar
+Bald cypress
+Monterey cypress
+Italian cypress
+Red oak
+White oak
+Live oak
+Pin oak
+Bur oak
+Black oak
+Post oak
+Water oak
+Willow oak
+Chestnut Oak
+English oak
+Sugar maple
+Red maple
+Silver maple
+Japanese maple
+Norway maple
+Bigleaf maple
+Tulip tree|yellow poplar
+Black walnut
+Butternut
+Shagbark hickory|shagbark
+Black cherry
+Honey locust
+American chestnut
+Paper birch|white birch
+River birch
+Yellow birch
+Quaking aspen
+Lombardy poplar
+Pussy willow
+Black willow
+Kentucky coffeetree|coffeetree
+Yoshino Cherry
+Bay laurel|laurel|bay
+Myrtle
+Madrone|madrona
+Manzanita
+Tamarind
+Frangipani|plumeria
+Bodhi Tree|peepal|sacred fig
+Coffee
+Tea tree
+Cinnamon
+Nutmeg
+Clove
+Pistachio
+Apricot
+Nectarine
+Pomegranate
+Quince
+Lime
+Grapefruit
+Tangerine|mandarin
+Kumquat
+Loquat
+Guava
+Papaya
+Breadfruit
+Jackfruit
+Durian
+Lychee
+Date palm
+Royal palm
+Sabal palm|cabbage palm|palmetto
+Queen palm
+Fan palm|mexican fan palm
+Oil Palm
+Sago palm
+Norfolk Island pine|norfolk pine
+Kauri
+Rimu
+Pōhutukawa|pohutukawa
+Wollemi pine|wollemi
+Blue gum
+Ghost gum
+Jarrah
+Karri
+Bottlebrush
+Paperbark|melaleuca
+She-oak|casuarina|australian pine
+Dawn redwood|metasequoia
+Coast redwood
+Hinoki|hinoki cypress
+Sugi|japanese cedar|cryptomeria
+Deodar|deodar cedar
+Cedar of Lebanon|lebanon cedar
+Atlas cedar
+Incense cedar
+Alaska Cedar|yellow cedar
+White fir
+Grand fir
+Silver fir
+Red Fir
+Western hemlock
+Eastern hemlock
+Black spruce
+White spruce
+Red spruce
+Engelmann spruce
+Whitebark pine
+Limber pine
+Shortleaf pine
+Virginia pine
+Sand Pine
+Aleppo pine
+Black pine|japanese black pine|austrian pine
+Mugo pine|mugo
+Korean Pine
+Tōtara|totara
+Bottle tree|boab
+Quiver tree
+Marula
+Mopane
+Sausage tree
+Fever tree
+Umbrella thorn|umbrella acacia
+Shea|shea tree
+Argan
+Carob
+Strawberry Tree|arbutus
+Plane tree|london plane
+Elder|elderberry
+Blackthorn
+Whitebeam
+Wych elm
+Field maple
+Sweet Chestnut
+Copper beech
+Silver birch
+Goat Willow
+White Willow
+Monkeypod|rain tree
+Koa
+Kukui|candlenut
+Ohia|ʻōhiʻa lehua|ohia lehua
+Hala|pandanus|screw pine
+Milo
+Ylang-ylang|ylang ylang
+Ashoka
+Sal
+Chinar
+Golden rain tree|goldenrain tree
+Zelkova
+Katsura
+Franklinia
+Fringe Tree
+Smoke tree|smokebush
+Yellowwood
+Pagoda tree|japanese pagoda tree
+Chinese elm|lacebark elm
+Siberian elm
+American elm
+Slippery elm
 """, ['Name a kind of tree'], MIX)
 simple('insect', """
 Ant
@@ -949,7 +1126,7 @@ Inchworm
 Mealworm
 Silkworm
 Bed bug|bedbug
-Yellow jacket
+Yellow jacket|yellowjacket
 Fruit fly
 June bug
 Locust
@@ -1013,6 +1190,118 @@ Glowworm
 Tarantula hawk
 Velvet ant|cow killer
 Cicada killer
+Maggot
+Grub
+Army ant
+Leafcutter ant|leaf cutter ant
+Bullet ant
+Mason bee
+Sweat bee
+Black fly|blackfly
+Sand fly
+Hoverfly|hover fly
+Robber fly
+Squash bug
+Scale insect|scale
+Longhorn beetle|asian longhorned beetle
+Ground beetle
+Tiger beetle
+Rove beetle
+Darkling beetle
+Goliath beetle
+Cucumber beetle
+Whirligig beetle|whirligig
+Diving beetle|water beetle
+Jerusalem cricket
+Mormon cricket
+Lubber grasshopper|lubber
+Rose Chafer
+Corn earworm|earworm
+Codling moth
+Webworm
+Tussock moth
+Atlas moth
+Cecropia moth|cecropia
+Emperor Moth
+Death's-head hawkmoth|death's head moth
+Blue morpho|morpho
+Red admiral
+Mourning cloak
+Viceroy
+Skipper
+Sulphur butterfly|sulphur
+Buckeye butterfly|buckeye
+Fritillary
+Zebra longwing
+Glasswing
+Birdwing
+Tiger swallowtail
+Peacock Butterfly
+Booklouse|book louse
+Dobsonfly|hellgrammite
+Scorpionfly
+Snakefly
+Horntail|wood wasp
+Gall wasp
+Fig wasp
+Parasitic wasp|ichneumon wasp|ichneumon
+Bald-faced hornet|bald faced hornet
+European hornet
+Honeypot ant|honey ant
+Pharaoh ant
+Sugar ant
+Pavement ant
+Argentine ant
+Harvester ant
+Weaver ant
+Crazy Ant
+Subterranean Termite
+German cockroach
+American cockroach|palmetto bug
+Madagascar hissing cockroach|hissing cockroach
+Backswimmer
+Water boatman
+Water scorpion
+Orchid Mantis
+Giant Weta|weta
+Titan beetle
+Atlas beetle
+Elephant beetle
+Jewel beetle|buprestid
+Fig beetle|figeater beetle
+Soldier beetle
+Leaf Beetle
+Tortoise beetle
+Flea beetle
+Asian Lady Beetle
+Harlequin bug
+Shield bug
+Milkweed bug
+Sand flea|chigoe|jigger
+Greenfly
+Horn Fly
+Stable fly
+Flesh Fly
+Cluster fly
+Drain fly|moth fly
+Fungus gnat
+Bee Fly
+Screwworm|screwworm fly
+Yellow fever mosquito|aedes|aedes aegypti
+Anopheles
+Tiger mosquito|asian tiger mosquito
+Periodical cicada|17-year cicada|brood x
+Treehopper
+Thorn bug
+Woolly Aphid
+Cochineal
+Orchid Bee
+Stingless bee
+Leafcutter bee
+Cuckoo wasp
+Potter wasp
+Spider wasp
+Hornet Moth
 """, ['Name an insect'], MIX)
 simple('dino', """
 T. rex|tyrannosaurus rex|tyrannosaurus|t rex|trex|sharptooth|sharp tooth
