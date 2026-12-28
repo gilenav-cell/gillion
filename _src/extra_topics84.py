@@ -720,6 +720,124 @@ Style Savvy
 Custom Robo
 Star Tropics|startropics
 Mole Mania
+Diddy Kong Racing
+Echoes of Wisdom
+Pokémon Gold and Silver|pokemon gold|pokemon silver
+Metroid Dread
+Kirby and the Forgotten Land
+Kirby Air Ride|kirby air riders
+Super Mario 3D World|3d world
+Super Mario Land
+Mario Paint
+Mario Kart 64
+Mario Kart Wii
+Double Dash|mario kart double dash
+Donkey Kong 64
+Donkey Kong Jr.
+Mario vs. Donkey Kong
+Luigi's Mansion 3
+Yoshi's Story
+Yoshi's Woolly World|woolly world
+Yoshi's Crafted World
+1-2-Switch|1-2 switch|1 2 switch
+Snipperclips
+Wii Party
+Wii Music
+The Wonderful 101|wonderful 101
+Boxboy
+Urban Champion
+Wrecking Crew
+Gyromite
+Hogan's Alley
+Wild Gunman
+Sin & Punishment|sin and punishment
+Fossil Fighters
+Drill Dozer
+The Legendary Starfy|starfy
+Art Academy
+Clubhouse Games|51 worldwide games
+Picross
+Pokémon Mystery Dungeon|pokemon mystery dungeon
+Pokémon Ranger|pokemon ranger
+Pokkén Tournament|pokken tournament|pokken
+Pokémon Colosseum|pokemon colosseum
+Pokemon Unite|pokémon unite
+Pokémon Diamond and Pearl|pokemon diamond|pokemon pearl
+Pokémon Ruby and Sapphire|pokemon ruby|pokemon sapphire
+Pokémon Black and White|pokemon black|pokemon white
+Pokémon X and Y|pokemon x|pokemon y
+Pokémon Sun and Moon|pokemon sun|pokemon moon
+Pokémon Yellow|pokemon yellow
+Pokémon Emerald|pokemon emerald
+Pokémon Crystal|pokemon crystal
+Pokémon Platinum|pokemon platinum
+Let's Go Pikachu|pokemon let's go|let's go eevee
+Pokémon Legends: Z-A|pokemon legends za|legends z-a
+Pokémon Pinball|pokemon pinball
+Hey You, Pikachu!|hey you pikachu
+Detective Pikachu
+Zelda II: The Adventure of Link|zelda 2|adventure of link
+Four Swords|four swords adventures
+The Minish Cap|minish cap
+Phantom Hourglass
+Spirit Tracks
+A Link Between Worlds|link between worlds
+Oracle of Seasons|oracle of ages
+Tri Force Heroes
+Link's Crossbow Training
+Metroid Prime 4|metroid prime 4: beyond
+Metroid Fusion
+Metroid: Zero Mission|zero mission
+Metroid: Other M|other m
+Star Fox Adventures
+Star Fox Zero
+F-Zero X
+F-Zero GX
+F-Zero 99
+Fire Emblem: Three Houses|three houses
+Fire Emblem Awakening|awakening
+Fire Emblem Engage
+Fire Emblem Heroes
+Xenoblade Chronicles 2
+Xenoblade Chronicles 3
+Pikmin 4
+Splatoon 2
+Splatoon 3
+Animal Crossing: New Horizons|new horizons
+Animal Crossing: New Leaf|new leaf
+Animal Crossing: Wild World|wild world
+Pocket Camp
+Super Mario Run
+Mario Kart Tour
+Super Mario All-Stars|mario all-stars
+Super Mario Bros. 2|mario 2
+The Lost Levels|super mario bros.: the lost levels
+Super Mario Galaxy 2
+Super Mario 3D Land
+New Super Mario Bros. Wii
+New Super Mario Bros. U
+Super Mario 3D All-Stars
+Bowser's Fury
+Super Mario Party|super mario party jamboree|jamboree
+Mario Superstar Baseball|mario super sluggers
+Luigi's Mansion: Dark Moon|dark moon
+Wario World
+Wario Land 4
+WarioWare: Smooth Moves|smooth moves
+Donkey Kong Country 2|diddy's kong quest
+Donkey Kong Country Returns
+Donkey Kong Country: Tropical Freeze|tropical freeze
+Donkey Konga
+Donkey Kong Jungle Beat|jungle beat
+Kirby Super Star
+Kirby's Epic Yarn|epic yarn
+Kirby 64|kirby 64: the crystal shards
+Kirby: Planet Robobot|planet robobot
+Kirby's Return to Dream Land
+Kirby Star Allies
+Super Smash Bros. Melee|melee
+Super Smash Bros. Brawl|brawl
+Super Smash Bros. Ultimate|smash ultimate
 """, """
 Sonic the Hedgehog|sonic
 Minecraft
@@ -17933,6 +18051,150 @@ New Found Glory
 Yellowcard
 All-American Rejects|all american rejects
 Bowling for Soup
+The Stooges|stooges
+MC5
+New York Dolls
+Deftones
+Widespread Panic
+Bob Seger & the Silver Bullet Band|silver bullet band
+The Go-Go's|go-gos
+The Bangles|bangles
+Dokken
+Winger
+Extreme
+Slaughter
+Great White
+White Lion
+Testament
+Exodus
+Queensrÿche|queensryche
+Dream Theater
+Mastodon
+Lamb of God
+Puddle of Mudd
+Lifehouse
+The Used|used
+AFI
+Thirty Seconds to Mars|30 seconds to mars
+All Time Low
+Sleeping with Sirens
+Pierce the Veil
+A Day to Remember
+Black Veil Brides
+Fountains of Wayne
+Wheatus
+Toad the Wet Sprocket
+Mudhoney
+Screaming Trees
+Temple of the Dog
+Audioslave
+Kyuss
+Faith No More
+Primus
+Fishbone
+Living Colour
+Blues Traveler
+Spin Doctors
+The Wallflowers|wallflowers
+Young the Giant
+The Head and the Heart|head and the heart
+Fleet Foxes
+Bon Iver
+Uncle Tupelo
+Son Volt
+My Morning Jacket
+Band of Horses
+The War on Drugs|war on drugs
+Spoon
+TV on the Radio
+LCD Soundsystem
+The Gaslight Anthem|gaslight anthem
+Rise Against
+Against Me!|against me
+Alkaline Trio
+The Descendents|descendents
+Minor Threat
+Fugazi
+Bad Brains
+Circle Jerks
+The Cramps|cramps
+The Runaways|runaways
+Joan Jett & the Blackhearts|joan jett and the blackhearts|the blackhearts
+L7
+Bikini Kill
+Sleater-Kinney
+The Breeders|breeders
+Veruca Salt
+Haim
+Crosby, Stills & Nash|csn|csny|crosby stills nash and young
+Big Brother and the Holding Company
+Sly and the Family Stone
+The Lovin' Spoonful|lovin spoonful
+The Turtles|turtles
+The Rascals|young rascals
+Tommy James and the Shondells
+Paul Revere & the Raiders|paul revere and the raiders
+The Kingsmen|kingsmen
+The Ventures|ventures
+Steppenwolf
+Three Dog Night
+The James Gang|james gang
+The J. Geils Band|j. geils band
+The Steve Miller Band|steve miller band
+Little Feat
+Night Ranger
+.38 Special|38 special
+Molly Hatchet
+The Marshall Tucker Band|marshall tucker band
+The Outlaws|outlaws
+Blackfoot
+The Georgia Satellites|georgia satellites
+The Fabulous Thunderbirds|fabulous thunderbirds
+The Romantics|romantics
+The Knack|knack
+The Hooters|hooters
+The Smithereens|smithereens
+Violent Femmes
+They Might Be Giants|tmbg
+Ween
+The Flaming Lips|flaming lips
+Pavement
+Guided by Voices
+Built to Spill
+Neutral Milk Hotel
+Yo La Tengo
+Rival Sons
+Highly Suspect
+Turnstile
+Bad Omens
+Falling in Reverse
+I Prevail
+Motionless in White
+Ice Nine Kills
+Of Mice & Men|of mice and men
+The Neighbourhood|neighbourhood
+Waterparks
+Wallows
+The Backseat Lovers
+Mt. Joy
+Lord Huron
+The Revivalists|revivalists
+Nathaniel Rateliff & the Night Sweats|the night sweats
+Alabama Shakes
+The Avett Brothers|avett brothers
+Drive-by Truckers
+Blackberry Smoke
+Whiskey Myers
+Halestorm
+The Pretty Reckless|pretty reckless
+America
+X
+Cake
+Bread
+Survivor
+Hole
+Television
+Garbage
 """, """
 The Beatles|beatles
 The Rolling Stones|rolling stones
@@ -19948,7 +20210,7 @@ Spider-Man: Far From Home|far from home
 Avengers: Endgame|endgame
 Avengers: Infinity War|infinity war
 The Marvels|marvels
-Star Wars: Episode I - The Phantom Menace|phantom menace|the phantom menace
+Star Wars: Episode I - The Phantom Menace|phantom menace|the phantom menace|star wars: the phantom menace|episode i
 Attack of the Clones
 Revenge of the Sith
 Kingsman: The Secret Service|kingsman
@@ -20020,6 +20282,14 @@ For Queen and Country
 The Mighty Quinn|mighty quinn
 Heart Condition
 Mississippi Masala
+Hitman's Wife's Bodyguard|the hitman's wife's bodyguard
+187|one eight seven
+The Great White Hype|great white hype
+Kiss of Death
+Losing Isaiah
+Fresh
+The Caveman's Valentine|cavemans valentine
+The Kill Room|kill room
 """, """
 Titanic
 Forrest Gump
