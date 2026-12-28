@@ -1260,6 +1260,138 @@ Outward Hound
 Benebone
 Earth Rated
 Wild One
+Petland
+Puppy Chow
+Nature's Recipe|natures recipe
+Mighty Dog
+Tiki Cat
+Weruva
+Solid Gold
+Castor & Pollux|castor and pollux
+Nom Nom|nomnomnow
+JustFoodForDogs|just food for dogs
+Honest Kitchen|the honest kitchen
+Ziwi|ziwi peak
+Primal
+Prescription Diet
+Sportmix
+Authority
+Simply Nourish
+WholeHearted|wholehearted
+Old Mother Hubbard
+Canine Carry Outs
+Snausages
+Milo's Kitchen|milos kitchen
+Waggin' Train|waggin train
+Blue Dog Bakery
+Three Dog Bakery
+Inaba|churu
+Delectables|hartz delectables
+Adams
+Dr. Elsey's|dr elseys
+Feline Pine
+ökocat|okocat
+PrettyLitter|pretty litter
+Litter-Robot|litter robot
+Breeze|tidy cats breeze
+Catit
+Flexi
+Kurgo
+JW Pet|jw
+West Paw
+Goughnuts
+Tuffy
+Petmate
+Midwest|midwest homes for pets
+Frisco
+Sherpa
+Sleepypod
+K&H|k&h pet products
+FurHaven|furhaven
+Big Barker
+Coolaroo
+Thundershirt|thundershirt
+Adaptil
+Zesty Paws
+Cosequin
+Dasuquin
+Pet Naturals
+VetriScience|vetriscience
+NaturVet|naturvet
+PetHonesty|pet honesty
+Earthbath
+TropiClean|tropiclean
+Nature's Miracle|natures miracle
+Simple Solution
+Wahl
+Andis
+Oster
+Safari
+Four Paws
+Coastal|coastal pet
+Lupine
+Blueberry Pet
+Fable
+Tractive
+Whistle
+Fi
+Furbo
+Petcube
+Surefeed|sure petcare
+Invisible Fence
+SportDOG|sportdog
+Dogtra
+Marineland
+API
+Hikari
+Top Fin
+Exo Terra
+Zilla
+Fluker's|flukers
+Carefresh
+Vitakraft
+Higgins
+Prevue|prevue hendryx
+Living World
+Habitrail
+CritterTrail|crittertrail
+Vetco
+Pet Valu|pet valu
+Ren's Pets
+Pets at Home
+Zooplus
+1-800-petmeds|petmeds|1800petmeds
+Petflow
+Hollywood Feed
+Pet Food Express
+Mud Bay
+Kriser's
+Woof Gang Bakery|woof gang
+Petsense|petsense
+Pet Supermarket
+I and Love and You
+Nutrisource|nutrisource
+Farmina
+Annamaet
+Purina Beyond|beyond
+Purina Bella|bella
+Moist & Meaty|moist and meaty
+Chuck Wagon
+Ken-L Ration|ken l ration
+Gaines-Burgers|gaines burgers
+Cycle
+Skippy dog food|skippy
+Strongheart
+Tender Vittles
+Happy Cat
+Puss 'n Boots|puss n boots
+Crave
+American Journey
+Evanger's|evangers
+Koha
+Stewart
+Vital Essentials
+Small Batch|smallbatch
 """, ['Name a brand of pet food, pet supplies or a pet store'], MIX)
 simple('babyanimal', """
 Puppy|pup|puppies

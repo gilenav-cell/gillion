@@ -1148,3 +1148,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 198 - deepen_70: car 129->216, grocery 120->296, makeup 118->390.
 - Gil (28 Dec 3:48pm): 'Just tell me when you're done. You don't have to update me every time you finish a batch' -> do several batches per turn; end turns with nothing but a bare 'Still working.' line; ONE full report at the very end.
 - NEXT: luxury, toybrand, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; dessert, pie, cake, pastry; then things/places; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 199 - deepen_71: pie 149->~218, cake 181->~283, pastry 136->~217, dessert 142->~360.
+- NEXT: luxury, toybrand, cookiebrand, soapbrand, icecreambrand, petbrand, gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

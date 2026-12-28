@@ -5134,6 +5134,221 @@ Vacheron Constantin|vacheron
 IWC
 Panerai
 Richard Mille
+Tudor
+Zenith
+Blancpain
+Breguet
+A. Lange & Söhne|a lange and sohne|lange
+McLaren
+Mercedes-Benz|mercedes
+BMW
+Lexus
+Maybach
+Stuart Weitzman
+Diane von Furstenberg|dvf
+Donna Karan|dkny
+Kiton
+Canali
+Dsquared2|dsquared
+Philipp Plein
+Yohji Yamamoto
+Maison Margiela|margiela
+Jil Sander
+Isabel Marant
+The Row|row
+Khaite
+Jacquemus
+Marni
+Proenza Schouler
+Alexander Wang
+Phillip Lim|3.1 phillip lim
+Rag & Bone|rag and bone
+Theory
+Vince
+Akris
+St. John|st john
+Escada
+Elie Saab
+Zuhair Murad
+Schiaparelli
+Mugler|thierry mugler
+Paco Rabanne|rabanne
+Courrèges|courreges
+Pierre Cardin
+Halston
+Bill Blass
+Perry Ellis
+Rimowa
+Tumi
+Furla
+Mansur Gavriel
+Judith Leiber
+Berluti
+John Lobb
+Church's|churchs
+Aquazzura
+Gianvito Rossi
+Roger Vivier
+Sergio Rossi
+Giuseppe Zanotti|zanotti
+Amina Muaddi
+Common Projects
+Ami|ami paris
+Amiri
+Palm Angels
+Vetements
+Chrome Hearts
+A Bathing Ape|bape
+Baccarat
+Lalique
+Waterford
+Swarovski
+Christofle
+Wedgwood
+Frette
+La Perla
+Agent Provocateur
+Vilebrequin
+Orlebar Brown
+Oliver Peoples
+Persol
+Linda Farrow
+Creed
+Le Labo
+Byredo
+Diptyque
+Jo Malone
+Maison Francis Kurkdjian|mfk|baccarat rouge
+Frederic Malle
+Penhaligon's|penhaligons
+Acqua di Parma
+Amouage
+Clive Christian
+Kilian|by kilian
+La Mer
+La Prairie
+Sisley
+Guerlain
+Clé De Peau|cle de peau
+Moët & Chandon|moet|moet and chandon
+Veuve Clicquot|veuve
+Cristal|louis roederer
+Krug
+Hennessy
+Rémy Martin|remy martin
+Louis XIII
+Macallan|the macallan
+Grey Goose
+Patrón|patron
+Clase Azul
+Don Julio 1942|don julio
+Ritz-Carlton|ritz carlton|the ritz
+Four Seasons
+St. Regis|st regis
+Aman
+Mandarin Oriental
+Waldorf Astoria
+Peninsula|the peninsula
+Rosewood
+Belmond
+NetJets|netjets
+Gulfstream
+Learjet
+Riva
+Sunseeker
+Steinway|steinway & sons
+Fazioli
+Bang & Olufsen|bang and olufsen
+Leica
+Hasselblad
+Vertu
+S.t. Dupont|st dupont
+Dunhill|alfred dunhill
+Asprey
+Smythson
+Fabergé|faberge
+Buccellati
+Pomellato
+Boucheron
+Chaumet
+Messika
+De Beers
+Tacori
+Neil Lane
+Lorraine Schwartz
+Jacob & Co|jacob and co|jacob the jeweler
+Ulysse Nardin
+Girard-Perregaux|girard perregaux
+Franck Muller
+Roger Dubuis
+Parmigiani|parmigiani fleurier
+F.P. Journe|fp journe
+Mb&f
+Glashütte Original|glashutte
+Nomos
+Longines
+Rado
+Grand Seiko
+Bell & Ross|bell and ross
+Neiman Marcus
+Saks Fifth Avenue|saks
+Bergdorf Goodman|bergdorf
+Barneys|barneys new york
+Harrods
+Harvey Nichols
+Holt Renfrew
+Shinola
+Barbour
+Belstaff
+Mackage
+Moose Knuckles
+Brooks Brothers
+Turnbull & Asser|turnbull and asser
+Charvet
+Isaia
+Cesare Attolini|attolini
+Stefano Ricci
+Zilli
+Ralph Lauren Purple Label|purple label
+Pagani
+Koenigsegg
+Range Rover|land rover
+Cadillac
+Lincoln
+Audi
+Jaguar
+Tesla
+Lucid
+Ducati
+Mv Agusta
+Technogym
+Sub-Zero|sub zero
+Wolf
+Viking
+La Cornue
+Miele
+Gaggenau
+Thermador
+SMEG|smeg
+Le Creuset
+Hästens|hastens
+Duxiana|dux
+Vispring
+Restoration Hardware|rh
+Roche Bobois
+B&B Italia
+Poltrona Frau
+Minotti
+Knoll
+Herman Miller
+Ligne Roset
+Riedel
+Saint-louis
+Bernardaud
+Ginori|richard ginori
+Rosenthal
+Meissen
+Herend
 Dom Perignon
 """, ['Name a luxury or designer brand'], MIX)
 simple('insurance', """

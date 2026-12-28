@@ -1731,7 +1731,7 @@ Spin Master
 MGA
 Jakks Pacific|jakks
 Bandai
-Tomy
+Tomy|takara tomy|takara
 Ravensburger
 Green Toys
 Hape
@@ -1748,6 +1748,190 @@ Ertl
 Maisto
 McFarlane|mcfarlane toys
 Bachmann
+Huffy
+Nintendo
+Beanie Babies
+Polly Pocket
+Pokémon|pokemon
+Furby
+Tamagotchi
+Tickle Me Elmo|elmo
+Milton Bradley|mb
+Parker Brothers
+Ideal
+Coleco
+Galoob
+Tiger Electronics|tiger
+Playmates
+Moose Toys|moose
+Zuru|zuru
+Jazwares
+Basic Fun
+Super Soaker
+Koosh|koosh ball
+Skip-It|skip it
+Pogs|pog
+Bop It|bop-it
+Magna Doodle
+Creepy Crawlers
+Little People
+See 'n Say|see n say|see and say
+Chatter Telephone|chatter phone
+Corn Popper
+Flexible Flyer
+Vortex
+Aerobie
+Hacky Sack|hackey sack
+Jarts
+Slip 'N Slide|slip n slide|slip and slide
+Corgi
+Dinky|dinky toys
+Johnny Lightning
+Bburago
+Tamiya
+Revell
+Airfix
+Estes|estes rockets
+Safari Ltd
+Littlest Pet Shop|lps
+Beanie Boos
+Puffalumps
+Ever After High
+Rainbow High
+Betsy Wetsy
+Kewpie
+Blythe
+Jem|jem and the holograms
+She-Ra
+ThunderCats|thundercats
+Voltron
+GoBots|gobots
+M.A.S.K.|mask
+Micronauts
+Mego
+Action Man
+Big Jim
+Evel Knievel|evel knievel stunt cycle
+Major Matt Mason
+Rock 'Em Sock 'Em Robots|rock em sock em robots
+Zoids
+Gundam|gunpla
+Yu-Gi-Oh!|yugioh|yu-gi-oh
+Digimon
+Giga Pet|giga pets
+Poo-chi|poochi
+FurReal|furreal friends
+Zhu Zhu Pets|zhu zhu
+Silly Bandz|silly bandz
+Fidget spinner|fidget spinners
+Pop It|pop-it
+Floam
+Gak
+Moon Sand
+Aqua Dots|bindeez
+Magformers
+Bristle Blocks
+Tegu
+Kapla|keva planks
+Snap Circuits
+Bionicle
+Mindstorms
+Nanoblock|nanoblocks
+Mega Construx|mega
+Kre-O|kreo
+Zoob
+Geomag
+PlanToys|plan toys
+Djeco
+Haba
+Aurora
+Jellycat
+Vermont Teddy Bear
+Boyds Bears|boyds
+Pillow Pets
+My Pet Monster
+Wuzzles
+Smurfs
+Trolls|troll dolls|treasure trolls
+Garbage Pail Kids
+Madballs
+Boglins
+Mighty Max
+Sky Dancers
+Street Sharks
+Socker Boppers|sock'em boppers
+Moon Shoes
+Pogo Ball|pogo bal
+Heelys
+Ripstik
+Air Hogs
+Tyco R/C|tyco rc
+Nikko
+Traxxas
+Scalextric
+Carrera
+AFX|aurora afx
+Hornby
+Märklin|marklin
+American Flyer
+Geotrax
+Imaginext
+Rescue Heroes
+Nylint
+Buddy L|buddy l
+Structo
+Marx|louis marx|marx toys
+Remco
+Topper
+Hubley
+Gilbert|a.c. gilbert
+Ant Farm|uncle milton
+Sea-Monkeys|sea monkeys
+Barrel of Monkeys
+Cootie
+Lakeshore
+Discovery Toys
+Educational Insights
+ThinkFun|thinkfun
+Fat Brain|fat brain toys
+Battat
+B. toys|b toys
+Skip Hop
+Lamaze
+Baby Einstein
+Bright Starts
+Infantino
+Sassy
+Manhattan Toy|manhattan toy company
+KiwiCo|kiwico
+Osmo
+Sphero
+Anki|cozmo
+WowWee|wowwee|robosapien
+Tonies|toniebox
+Yoto
+Kidkraft|kidkraft
+Banzai
+Marvel Legends
+NECA|neca
+Hot Toys
+Sideshow|sideshow collectibles
+Kidrobot|dunny
+Super7|super 7
+Mezco
+Medicom|bearbrick|be@rbrick
+Good Smile|nendoroid
+Sanrio|hello kitty
+Sonny Angel
+Pop Mart|labubu
+Smiski
+Tokidoki
+Ugly Dolls|uglydoll|uglydolls
+Tsum Tsum
+Vinylmation
+Skylanders
+Disney Infinity
+Amiibo|amiibo
 """, ['Name a toy brand or a classic toy line'], MIX)
 simple('shoe', """
 Sneakers|tennis shoes|gym shoes|trainers|athletic shoes
