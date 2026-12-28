@@ -1930,6 +1930,185 @@ The Magic School Bus|magic school bus
 Lazy Town|lazytown
 Postman Pat
 Fireman Sam
+Blue's Clues & You!|blues clues and you
+Wishbone
+WordWorld|wordworld
+The Cat in the Hat Knows a Lot About That!|cat in the hat knows a lot about that
+Ready Jet Go!|ready jet go
+Splash and Bubbles
+Xavier Riddle and the Secret Museum|xavier riddle
+Rosie's Rules|rosies rules
+Work It Out Wombats!|work it out wombats
+Lyla in the Loop
+Carl the Collector
+Sagwa, the Chinese Siamese Cat
+Shining Time Station
+Theodore Tugboat
+Noddy|make way for noddy
+Angelina Ballerina
+Little Bill
+Gullah Gullah Island
+Allegra's Window|allegras window
+Eureeka's Castle|eureekas castle
+PB&J Otter|pb and j otter
+Out of the Box
+Stanley
+JoJo's Circus|jojos circus
+Higglytown Heroes
+My Friends Tigger & Pooh|my friends tigger and pooh
+Imagination Movers
+Jungle Junction
+Sheriff Callie's Wild West|sheriff callie
+Miles from Tomorrowland
+Muppet Babies
+Mira, Royal Detective|mira royal detective
+Mickey Mouse Funhouse
+SuperKitties|superkitties
+Pupstruction
+Ariel
+Kindergarten: The Musical
+Nella the Princess Knight
+Butterbean's Café|butterbeans cafe
+Abby Hatcher
+Santiago of the Seas
+Baby Shark's Big Show!|baby sharks big show|baby shark
+The Tiny Chef Show|tiny chef
+Rubble & Crew|rubble and crew
+Ada Twist, Scientist|ada twist scientist
+Ridley Jones
+Chico Bon Bon
+Go, Dog. Go!|go dog go
+Super Monsters
+Motown Magic
+Bing
+Tweenies
+Balamory
+Pingu
+Timmy Time
+Shaun the Sheep
+Charlie and Lola
+Something Special
+Bananas in Pyjamas|bananas in pajamas
+Play School
+Hi-5|hi 5
+Giggle and Hoot
+Miffy
+Babar
+Madeline
+The Busy World of Richard Scarry|busy world of richard scarry|busytown mysteries
+Rupert
+Paddington|the adventures of paddington
+Peter Rabbit
+Guess with Jess
+Lunar Jim
+Roary the Racing Car
+Chuggington
+Dinotrux
+Dino Dana|dino dan
+Creative Galaxy
+Wishenpoof!|wishenpoof
+If You Give a Mouse a Cookie
+Pete the Cat
+Bug Diaries
+Esme & Roy|esme and roy
+Sesame Street Mecha Builders|mecha builders
+The Not-Too-Late Show with Elmo
+Fraggle Rock
+Fraggle Rock: Back to the Rock
+The Electric Company|electric company
+Captain Kangaroo
+Romper Room
+The Magic Garden|magic garden
+Pinwheel
+Today's Special|todays special
+Sharon, Lois & Bram's Elephant Show|the elephant show
+Mr. Dressup|mr dressup
+The Friendly Giant|friendly giant
+Polka Dot Door
+Fred Penner's Place|fred penners place
+Under the Umbrella Tree
+Sesame Park
+Toopy and Binoo
+The Doodlebops|doodlebops
+4 Square
+Kratts' Creatures|kratts creatures
+Big Bag
+The Upside Down Show|upside down show
+Boohbah
+The Fresh Beat Band|fresh beat band
+Jack's Big Music Show|jacks big music show
+Olivia
+Mike the Knight
+Tickety Toc
+Wallykazam!|wallykazam
+Zack & Quack|zack and quack
+Dora and Friends: Into the City!|dora and friends
+Ryan's Mystery Playdate|ryans mystery playdate
+Morphle
+Sunny Bunnies
+Booba
+Oddbods
+Bebefinn
+Dave and Ava
+Mother Goose Club
+ChuChu TV|chuchu tv
+Little Angel
+Baby Mozart
+Brainy Baby
+LeapFrog|leapfrog letter factory
+Mickey Mouse Mixed-Up Adventures
+Minnie's Bow-Toons|minnies bow toons
+Winnie the Pooh|the new adventures of winnie the pooh
+The Book of Pooh|book of pooh
+Franny's Feet|frannys feet
+It's a Big Big World|its a big big world
+The Berenstain Bears|berenstain bears
+Seven Little Monsters
+George Shrinks
+Timothy Goes to School
+Corduroy
+Elliot Moose
+Marvin the Tap-Dancing Horse
+Jakers! The Adventures of Piggley Winks|jakers
+The Koala Brothers|koala brothers
+Miss Spider's Sunny Patch Friends|miss spider
+Maggie and the Ferocious Beast
+Harold and the Purple Crayon
+Peep and the Big Wide World
+Toot & Puddle|toot and puddle
+Wibbly Pig
+Poppy Cat
+Tilly and Friends
+Raa Raa the Noisy Lion
+Waybuloo
+Twirlywoos
+Tots Tv|tots tv
+Rosie and Jim
+Brum
+Fimbles
+The Hoobs|hoobs
+Rainbow
+Button Moon
+Bagpuss
+The Clangers|clangers
+Mr Benn|mr. benn
+Camberwick Green
+Trumpton
+Andy Pandy
+Bill and Ben|the flower pot men
+Sooty|the sooty show
+Tugs
+Engie Benjy
+Fifi and the Flowertots
+Little Robots
+Zingzillas
+Show Me Show Me
+Go Jetters
+Jojo & Gran Gran|jojo and gran gran
+Supertato
+Kiri and Lou
+Kangaroo Beach
+Ginger & the Vegesaurs|vegesaurs
 """, ['Name a TV show for toddlers and preschoolers'], TV_)
 simple('sportsmovie', """
 Rocky

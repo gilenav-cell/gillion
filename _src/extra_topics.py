@@ -913,6 +913,88 @@ Get the Picture
 Weinerville
 The Nick Cannon Show|nick cannon show
 Renford Rejects
+The Ren & Stimpy Show
+El Tigre: The Adventures of Manny Rivera
+Random! Cartoons
+Fifteen
+Family Double Dare
+Super Sloppy Double Dare
+You're On!|youre on
+Brainsurge
+Nickelodeon Kids' Choice Awards
+U to U
+SNICK|snick
+Nick in the Afternoon|stick stickly
+Bob the Builder
+Maggie and the Ferocious Beast
+Miss Spider's Sunny Patch Friends|miss spider
+Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
+Team Umizoomi
+Blue's Room|blues room
+Rubbadubbers
+Pinky Dinky Doo
+Olivia
+Rupert
+Maisy
+Kipper
+Papa Beaver's Storytime
+Prometheus and Bob
+Life with Loopy
+The Off-Beats|the off beats
+Sniz & Fondue|sniz and fondue
+Angela Anaconda
+Three Delivery
+Edgar & Ellen|edgar and ellen
+Ricky Sprocket: Showbiz Boy|ricky sprocket
+Yakkity Yak
+Martin Mystery
+Skyland
+Shuriken School
+Corneil & Bernie|corneil and bernie|watch my chops
+Speed Racer: The Next Generation|speed racer the next generation
+Iron Man: Armored Adventures|iron man armored adventures
+H2o: Just Add Water|h2o just add water
+Genie in the House
+Dance on Sunset
+Beyond the Break
+South of Nowhere
+Radio Free Roscoe
+Girls v. Boys|girls vs boys
+Scaredy Camp
+Nickelodeon Robot Wars
+Nick Rocks
+Don't Just Sit There|dont just sit there
+Total Panic
+Outta Here!|outta here
+Mr. Wizard's World|mr wizards world
+Pinwheel
+Today's Special|todays special
+Sharon, Lois & Bram's Elephant Show|the elephant show|elephant show
+Fred Penner's Place|fred penners place
+The Mysterious Cities of Gold|mysterious cities of gold
+Belle and Sebastian
+The Little Prince|adventures of the little prince
+Maya the Bee
+Noozles
+The Littl' Bits|the littl bits
+Adventures of the Little Koala|little koala
+Grimm's Fairy Tale Classics|grimms fairy tale classics
+Count Duckula
+Danger Mouse
+Bananaman
+Inspector Gadget
+Heathcliff
+Dennis the Menace
+Looney Tunes on Nickelodeon|looney tunes
+Alvin and the Chipmunks
+Garfield and Friends
+Beetlejuice
+Tiny Toon Adventures|tiny toons
+Hi Honey, I'm Home!|hi honey im home
+Kids Pick the President
+The Big Help|big help
+Wild Side Show
+Launch Box
 """, ['Name a Nickelodeon show from the 1990s or 2000s'], POP)
 simple('sins', "Greed\nLust\nEnvy\nPride\nGluttony\nWrath|anger\nSloth", ['Name one of the seven deadly sins'], MIX)
 simple('czodiac', "Dragon\nTiger\nRat|mouse\nRabbit|hare\nMonkey\nDog\nSnake\nHorse\nPig|boar\nOx|cow|bull\nRooster|chicken\nGoat|sheep|ram", ['Name an animal of the Chinese zodiac'], MIX)

@@ -1382,6 +1382,176 @@ Crash & Bernstein|crash and bernstein
 Mighty Med
 In a Heartbeat
 The Jersey|jersey
+Grim & Evil|grim and evil
+Evil Con Carne
+Hi Hi Puffy AmiYumi|hi hi puffy amiyumi
+The Life and Times of Juniper Lee|juniper lee
+Ben 10: Alien Force|ben 10 alien force
+Ben 10: Ultimate Alien
+Ben 10: Omniverse
+The Secret Saturdays|secret saturdays
+Generator Rex
+Steven Universe Future
+Mighty Magiswords
+OK K.O.! Let's Be Heroes|ok ko|ok k.o.
+Summer Camp Island
+Victor and Valentino
+Infinity Train
+Apple & Onion|apple and onion
+Mao Mao: Heroes of Pure Heart|mao mao
+Justice League
+Justice League Unlimited
+Batman: The Brave and the Bold|the brave and the bold
+Young Justice
+Star Wars: Clone Wars|clone wars
+Star Wars: The Clone Wars
+ThunderCats|thundercats
+ThunderCats Roar
+Sym-Bionic Titan|sym bionic titan
+6teen
+Johnny Test
+George of the Jungle
+Chop Socky Chooks
+Total Drama Action
+Stoked
+The Looney Tunes Show|looney tunes show
+MAD|mad
+Level Up
+Tower Prep
+Destroy Build Destroy
+Dude, What Would Happen|dude what would happen
+Out of Jimmy's Head|out of jimmys head
+Incredible Crew
+Unikitty!|unikitty
+Ninjago|lego ninjago
+Bakugan Battle Brawlers|bakugan
+Pokemon|pokémon
+Gundam Wing
+Tenchi Muyo!|tenchi muyo
+Outlaw Star
+Cowboy Bebop
+One Piece
+Yu Yu Hakusho
+Rurouni Kenshin
+Zatch Bell!|zatch bell
+The Big O|big o
+Cartoon Planet
+What a Cartoon!|what a cartoon
+SWAT Kats: The Radical Squadron|swat kats
+The Real Adventures of Jonny Quest|jonny quest
+Cave Kids
+Big Bag
+The Moxy Show|moxy show
+Tom and Jerry Tales
+What's New, Scooby-Doo?|whats new scooby-doo|whats new scooby doo
+Scooby-Doo! Mystery Incorporated|mystery incorporated
+Be Cool, Scooby-Doo!|be cool scooby doo
+Shaggy & Scooby-Doo Get a Clue!|shaggy and scooby-doo get a clue
+Krypto the Superdog
+Baby Looney Tunes
+Duck Dodgers
+Loonatics Unleashed
+Xiaolin Showdown
+Totally Spies!|totally spies
+Atomic Betty
+Code Lyoko
+Robotboy
+Storm Hawks
+Hero: 108|hero 108
+The Garfield Show|garfield show
+Almost Naked Animals
+Sidekick
+Scaredy Squirrel
+Grojband
+The Buzz on Maggie|buzz on maggie
+So Random!|so random
+Bizaardvark
+Tangled: The Series|rapunzel's tangled adventure
+Sydney to the Max
+Coop & Cami Ask the World|coop and cami
+Gabby Duran & the Unsittables|gabby duran
+Just Roll with It
+Secrets of Sulphur Springs
+The Ghost and Molly McGee|ghost and molly mcgee
+Kiff
+Moon Girl and Devil Dinosaur
+Hamster & Gretel|hamster and gretel
+Hailey's On It!|haileys on it
+Wizards Beyond Waverly Place
+Bluey
+Randy Cunningham: 9th Grade Ninja|randy cunningham
+Kick Buttowski: Suburban Daredevil
+I'm in the Band|im in the band
+Aaron Stone
+Kid vs. Kat|kid vs kat
+Pucca
+Yin Yang Yo!|yin yang yo
+Jimmy Two-Shoes|jimmy two shoes
+Flash Forward
+Totally Circus
+Mad Libs
+Off the Wall
+Kids Incorporated
+The All New Mickey Mouse Club|the mickey mouse club|mickey mouse club|mmc
+Adventures in Wonderland
+Dumbo's Circus|dumbos circus
+Welcome to Pooh Corner
+Under the Umbrella Tree
+You and Me Kid
+Mousercise
+Good Morning, Miss Bliss|good morning miss bliss
+Teen Angel
+Boy Meets World
+Sister, Sister|sister sister
+Brotherly Love
+Disney's Doug|brand spankin' new doug
+Teamo Supremo
+The Legend of Tarzan|legend of tarzan
+Hercules
+Aladdin
+The Little Mermaid|little mermaid the series
+Quack Pack
+Mighty Ducks
+Jungle Cubs
+101 Dalmatians: The Series|101 dalmatians the series
+Bonkers
+Adventures of the Gummi Bears|gummi bears
+The Wuzzles|wuzzles
+The New Adventures of Winnie the Pooh|new adventures of winnie the pooh
+Marsupilami
+Raw Toonage
+Schnookums and Meat
+Nightmare Ned
+Mickey Mouse Works
+Mickey Mouse Clubhouse
+Handy Manny
+Little Einsteins
+Higglytown Heroes
+JoJo's Circus|jojos circus
+Stanley
+Rolie Polie Olie
+PB&J Otter|pb&j otter|pb and j otter
+Bear in the Big Blue House
+Out of the Box
+The Book of Pooh|book of pooh
+My Friends Tigger & Pooh|my friends tigger and pooh
+Imagination Movers
+Special Agent Oso
+Jungle Junction
+Doc McStuffins
+Sofia the First
+Jake and the Never Land Pirates|jake and the neverland pirates
+Elena of Avalor
+The Lion Guard|lion guard
+Mickey and the Roadster Racers
+Puppy Dog Pals
+Vampirina
+Fancy Nancy
+T.O.T.S.|tots
+Mira, Royal Detective|mira royal detective
+Spidey and His Amazing Friends
+Alice's Wonderland Bakery|alices wonderland bakery
+SuperKitties|superkitties
 """, ['Name a Disney Channel or Cartoon Network show'], POP)
 simple('gum', """
 Trident

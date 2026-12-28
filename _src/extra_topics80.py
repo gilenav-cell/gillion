@@ -749,6 +749,221 @@ Star Trek: Lower Decks|lower decks
 What If...?|what if
 Young Justice
 Common Side Effects
+The Head|head
+Undergrads
+Downtown
+Station Zero
+The Ren & Stimpy Show
+Ren & Stimpy "Adult Party Cartoon"|adult party cartoon
+Spawn|todd mcfarlane's spawn
+Baby Blues
+The Oblongs|oblongs
+Family Dog
+Capitol Critters
+Fish Police
+Dilbert
+Bob and Margaret
+The Brak Show|brak show
+Frisky Dingo
+Tom Goes to the Mayor
+12 oz. Mouse|12 oz mouse
+Perfect Hair Forever
+Xavier: Renegade Angel|xavier renegade angel
+Minoriteam
+Stroker & Hoop|stroker and hoop
+Lucy, the Daughter of the Devil|lucy the daughter of the devil
+Titan Maximum
+Mary Shelley's Frankenhole|frankenhole
+China, IL|china il
+Black Dynamite
+Mike Tyson Mysteries
+Tigtone
+The Shivering Truth|shivering truth
+Ballmastrz: 9009|ballmastrz
+Hot Streets
+YOLO: Crystal Fantasy|yolo
+Royal Crackers
+Unicorn: Warriors Eternal|unicorn warriors eternal
+My Adventures with Superman
+Kite Man: Hell Yeah!|kite man
+Creature Commandos
+The Legend of Vox Machina|legend of vox machina
+Farzar
+Hoops
+Chicago Party Aunt
+The Midnight Gospel|midnight gospel
+Carol & the End of the World|carol and the end of the world
+Pantheon
+Undone
+Koala Man
+Hit-Monkey|hit monkey
+M.O.D.O.K.|modok
+Crossing Swords
+HouseBroken|housebroken
+Grimsburg
+Universal Basic Guys
+Praise Petey
+Fired on Mars
+Velma
+Final Space
+Marvel Zombies
+Digman!|digman
+Mulligan
+Captain Fall
+Exploding Kittens
+Everybody Still Hates Chris
+Long Story Short
+Haunted Hotel
+The Second Best Hospital in the Galaxy|second best hospital in the galaxy
+Sausage Party: Foodtopia|foodtopia
+Batman: Caped Crusader|caped crusader
+Twilight of the Gods
+Terminator Zero
+Tomb Raider: The Legend of Lara Croft
+Castlevania: Nocturne|nocturne
+Devil May Cry
+Cyberpunk: Edgerunners|edgerunners
+Dota: Dragon's Blood|dragons blood
+Masters of the Universe: Revelation
+Blood of Zeus
+Trese
+Yasuke
+Agent Elvis
+Q-Force|q force
+Saturday Morning All Star Hits!
+Animals.|animals
+The Life & Times of Tim|life and times of tim
+The Ricky Gervais Show|ricky gervais show
+Spicy City
+Stressed Eric
+Monkey Dust
+2DTV
+Pond Life
+Bromwell High
+Modern Toss
+Crapston Villas
+Rex the Runt
+Angry Kid
+Creature Comforts
+I Am Not an Animal
+Popetown
+Full English
+Bro'town|bro town
+Freak Show
+Kid Notorious
+Gary the Rat
+Shorties Watchin' Shorties
+Lil' Bush|lil bush
+Neighbors from Hell
+Glenn Martin, DDS|glenn martin dds
+Sit Down, Shut Up|sit down shut up
+Allen Gregory
+Napoleon Dynamite
+Bordertown
+Golan the Insatiable
+Axe Cop
+Lucas Bros. Moving Co.|lucas bros moving co
+High School USA!|high school usa
+Major Lazer
+Stone Quackers
+Son of Zorn
+Jeff & Some Aliens|jeff and some aliens
+Legends of Chamberlain Heights
+TripTank|triptank
+Moonbeam City
+Unsupervised
+Chozen
+Good Vibes
+Dan Vs.|dan vs
+The Awesomes|awesomes
+Mother Up!|mother up
+Fugget About It
+Crash Canyon
+The Goode Family|goode family
+Wait Till Your Father Gets Home
+The Flintstones|flintstones
+The Jetsons|jetsons
+Top Cat
+Where's Huddles?|wheres huddles
+Batman Beyond
+Superman: The Animated Series
+Justice League Unlimited
+Gargoyles
+Reboot
+Star Wars Rebels|rebels
+The Bad Batch|star wars: the bad batch
+The Owl House|owl house
+Infinity Train
+Over the Garden Wall
+Invader Zim
+Ghost in the Shell: Stand Alone Complex|stand alone complex
+Trigun
+Samurai Champloo
+One Punch Man|one-punch man
+Naruto Shippuden
+Tokyo Ghoul
+Berserk
+Hellsing
+Black Lagoon
+Code Geass
+Steins
+Gate|steins gate
+Mob Psycho 100
+Vinland Saga
+Dan Da Dan|dandadan
+Solo Leveling
+Frieren|frieren: beyond journey's end
+Sword Art Online|sao
+Re:Zero|re zero
+Konosuba|konosuba
+Kaguya-sama: Love Is War|love is war
+Gintama
+JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
+Fist of the North Star
+Devilman Crybaby
+Parasyte|parasyte: the maxim
+Psycho-Pass|psycho pass
+Monster
+Erased
+Made in Abyss
+The Promised Neverland|promised neverland
+Dorohedoro
+Baki
+Kengan Ashura
+Golden Kamuy
+Dr. Stone|dr stone
+Fire Force
+Black Clover
+Blue Lock
+Haikyu!!|haikyu
+Initial D
+Great Teacher Onizuka|gto
+FLCL|fooly cooly
+Serial Experiments Lain|lain
+Paranoia Agent
+Elfen Lied
+Gantz
+Afro Samurai
+The Big O|big o
+Outlaw Star
+Yu Yu Hakusho
+Rurouni Kenshin
+Inuyasha
+Ranma ½|ranma 1/2
+Lupin the Third|lupin iii
+Space Dandy
+Kill la Kill
+Gurren Lagann
+Aggretsuko
+Beastars
+Odd Taxi
+Ranking of Kings
+Delicious in Dungeon|dungeon meshi
+The Apothecary Diaries|apothecary diaries
+Oshi no Ko
+Bocchi the Rock!|bocchi the rock
+Lycoris Recoil
+Pluto
 """, """
 Bluey
 Paw Patrol
