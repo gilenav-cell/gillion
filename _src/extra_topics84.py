@@ -5721,3 +5721,1213 @@ Coffee
 Pizza
 Burrito
 """)
+
+# ---- Day 9 ----
+_rare_turn('Name a first name that starts with the letter S (boy or girl)', MIX, 'd_snames', """
+Sarah|sara
+Sam|samuel
+Steve|steven|stephen
+Sophia|sofia
+Scott
+Susan
+Sean|shawn|shaun
+Samantha
+Stephanie|stephany
+Sandra
+Sharon
+Stacy|stacey
+Shannon
+Sebastian
+Savannah|savanna
+Sydney|sidney|sydnee
+Stella
+Scarlett|scarlet
+Sadie
+Summer
+Skylar|skyler
+Sierra
+Shelby
+Selena
+Serena
+Simone
+Sasha
+Sabrina
+Sally
+Sandy
+Shirley
+Sheila
+Shelly|shelley
+Sherry|sherri
+Sylvia
+Sue
+Suzanne
+Susie|suzie|suzy
+Sonia|sonya|sonja
+Seth
+Simon
+Spencer
+Stanley|stan
+Stuart|stewart
+Silas
+Sawyer
+Santiago
+Sergio
+Salvador
+Saul
+Solomon
+Samson
+Shane
+Sheldon
+Sherman
+Skip
+Sonny
+Sterling
+Stefan|stephan
+Sven
+Sylvester
+Shaquille|shaq
+Sienna
+Sophie
+Sullivan
+Sutton
+Shiloh
+Saoirse
+Sloane|sloan
+Selma
+Sage|saige
+Salma
+Samara
+Sarai
+Scout
+Selah
+Seraphina
+Shania
+Shakira
+Shanice
+Shayla
+Shea|shay
+Sheena
+Sheryl
+Sky|skye
+Soleil
+Soraya
+Star|starr
+Stevie
+Storm
+Sunny
+Sybil
+Sal
+Sammy
+Samir
+Santino
+Santos
+Scotty
+Seamus
+Sergei
+Shepherd
+Sid
+Sinclair
+Slade
+Soren
+Spike
+Stephon
+Sully
+Syed
+Sana
+Sapphire
+Saskia
+Shoshana
+Sigrid
+Siobhan
+Starla
+Sunshine
+Suri
+Susanna|susannah
+Suzette
+Svetlana
+Shari
+Shauna|shawna
+Shayna
+Shira
+Shreya
+Sidra
+Signe
+Silvia
+Sinead
+Skyla
+Sol
+Solange
+Sondra
+Sookie
+Stormi|stormy
+Sylvie
+Saanvi
+Sade
+Sadia
+Safiya
+Sahara
+Sakura
+Salome
+Sanaa
+Santana
+Saniya|saniyah
+Sarina
+Satchel
+Savion
+Saxon
+Schuyler
+Scottie
+Seb
+Semaj
+Seneca
+Serge
+Sevyn|seven
+Shad
+Shai
+Shamar
+Shaquan
+Sharif|shareef
+Shelton
+Shem
+Sherwood
+Shia
+Shlomo
+Sigmund
+Silvio
+Simeon
+Sixto
+Skeet
+Spiro
+Stavros
+Stetson
+Stone
+Stu
+Sunil
+Suresh
+Sy
+""", """
+Cindy
+Cynthia
+Celeste
+Cecilia
+Cedric
+Cyrus
+Celine
+Cesar
+Zachary|zach
+Zoe
+Xavier
+Tom
+John
+Mary
+Michael
+David
+Jennifer
+Chris
+Ashley
+Emily
+Daniel
+James
+Robert
+Linda
+Kevin
+Cecil
+Cyndi
+Zane
+""")
+
+_rare_turn('Name a movie that came out before 1980', POP, 'd_pre80movies', """
+Star Wars|a new hope|star wars a new hope
+The Godfather|godfather
+Jaws
+The Wizard of Oz|wizard of oz
+Rocky
+Grease
+Gone with the Wind
+Casablanca
+Psycho
+The Sound of Music|sound of music
+It's a Wonderful Life|its a wonderful life
+Snow White and the Seven Dwarfs|snow white
+Cinderella
+Mary Poppins
+Willy Wonka & the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+The Exorcist|exorcist
+Halloween
+Alien
+Citizen Kane
+Bambi
+Pinocchio
+Dumbo
+Peter Pan
+Sleeping Beauty
+The Jungle Book|jungle book
+One Hundred and One Dalmatians|101 dalmatians
+Lady and the Tramp
+Alice in Wonderland
+Fantasia
+Apocalypse Now
+Taxi Driver
+One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
+The Godfather Part II|godfather part ii|godfather 2|the godfather 2
+Chinatown
+A Clockwork Orange|clockwork orange
+2001: A Space Odyssey|2001 a space odyssey|2001
+Planet of the Apes
+The Graduate|graduate
+Butch Cassidy and the Sundance Kid|butch cassidy
+Lawrence of Arabia
+Ben-Hur|ben hur
+The Ten Commandments|ten commandments
+Singin' in the Rain|singin in the rain|singing in the rain
+West Side Story
+My Fair Lady
+Breakfast at Tiffany's|breakfast at tiffanys
+Roman Holiday
+Some Like It Hot
+Vertigo
+Rear Window
+North by Northwest
+The Birds|birds
+King Kong
+Frankenstein
+Dracula
+12 Angry Men|twelve angry men
+To Kill a Mockingbird
+Dr. Strangelove|dr strangelove
+Bonnie and Clyde
+Easy Rider
+Midnight Cowboy
+The Sting|sting
+American Graffiti
+Animal House|national lampoon's animal house|national lampoons animal house
+Blazing Saddles
+Young Frankenstein
+Monty Python and the Holy Grail|holy grail|monty python
+Life of Brian|monty python's life of brian
+Annie Hall
+Saturday Night Fever
+Close Encounters of the Third Kind|close encounters
+Superman
+The Deer Hunter|deer hunter
+Kramer vs. Kramer|kramer vs kramer
+The Muppet Movie|muppet movie
+Smokey and the Bandit
+Rocky II|rocky 2
+Dirty Harry
+The Good, the Bad and the Ugly|the good the bad and the ugly|good bad and ugly
+A Fistful of Dollars|fistful of dollars
+Once Upon a Time in the West
+The Magnificent Seven|magnificent seven
+The Great Escape|great escape
+The Bridge on the River Kwai|bridge on the river kwai
+Patton
+M*A*S*H|mash
+Love Story
+The French Connection|french connection
+Deliverance
+Carrie
+The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre
+Night of the Living Dead
+Rosemary's Baby|rosemarys baby
+The Omen|omen
+Enter the Dragon
+Network
+All the President's Men|all the presidents men
+Dog Day Afternoon
+Serpico
+Mean Streets
+The Bad News Bears|bad news bears
+Charlotte's Web|charlottes web
+Robin Hood
+The Aristocats|aristocats
+The Rescuers|rescuers
+The Sword in the Stone|sword in the stone
+Chitty Chitty Bang Bang
+Miracle on 34th Street
+White Christmas
+Rebel Without a Cause
+On the Waterfront
+A Streetcar Named Desire|streetcar named desire
+Sunset Boulevard|sunset blvd
+All About Eve
+The Maltese Falcon|maltese falcon
+Double Indemnity
+It Happened One Night
+Mr. Smith Goes to Washington|mr smith goes to washington
+Modern Times
+City Lights
+The Great Dictator|great dictator
+Duck Soup
+Doctor Zhivago|dr zhivago
+Cleopatra
+Spartacus
+Oliver!|oliver
+Fiddler on the Roof
+Cabaret
+The King and I|king and i
+Oklahoma!|oklahoma
+An American in Paris|american in paris
+Funny Girl
+Goldfinger
+Dr. No|dr no
+From Russia with Love
+Thunderball
+Live and Let Die
+The Pink Panther|pink panther
+The Apartment|apartment
+Guess Who's Coming to Dinner|guess whos coming to dinner
+In the Heat of the Night
+Cool Hand Luke
+The Dirty Dozen|dirty dozen
+True Grit
+The Searchers|searchers
+High Noon
+Shane
+Stagecoach
+Rio Bravo
+The Longest Day|longest day
+Tora! Tora! Tora!|tora tora tora
+Jaws 2
+The Towering Inferno|towering inferno
+The Poseidon Adventure|poseidon adventure
+Airport
+Earthquake
+Logan's Run|logans run
+Soylent Green
+Westworld
+Star Trek: The Motion Picture|star trek the motion picture|star trek
+Mad Max
+The Warriors|warriors
+Escape from Alcatraz
+The Jerk|jerk
+Up in Smoke
+Heaven Can Wait
+Freaky Friday
+The Love Bug|love bug|herbie
+Old Yeller
+Swiss Family Robinson
+20,000 Leagues Under the Sea|20000 leagues under the sea
+Pete's Dragon|petes dragon
+Bedknobs and Broomsticks
+The Parent Trap|parent trap
+Pollyanna
+The Shaggy Dog|shaggy dog
+A Star Is Born|star is born
+The Way We Were|way we were
+Paper Moon
+The Last Picture Show|last picture show
+Five Easy Pieces
+Harold and Maude
+Barry Lyndon
+The Conversation|conversation
+Nashville
+Being There
+Manhattan
+Norma Rae
+The China Syndrome|china syndrome
+Coming Home
+Midnight Express
+Dawn of the Dead
+Invasion of the Body Snatchers
+The Day the Earth Stood Still|day the earth stood still
+Forbidden Planet
+The Thing from Another World
+Godzilla
+Seven Samurai
+Rashomon
+The Seventh Seal|seventh seal
+La Dolce Vita
+8½|8 1/2
+Bicycle Thieves
+Metropolis
+Nosferatu
+The Jazz Singer|jazz singer
+The Gold Rush|gold rush
+The General|general
+Safety Last!|safety last
+The Kid|kid
+Giant
+East of Eden
+From Here to Eternity
+The African Queen|african queen
+The Treasure of the Sierra Madre|treasure of the sierra madre
+The Third Man|third man
+Notorious
+Rebecca
+Strangers on a Train
+Dial M for Murder
+To Catch a Thief
+Arsenic and Old Lace
+The Philadelphia Story|philadelphia story
+Bringing Up Baby
+His Girl Friday
+Harvey
+The Music Man|music man
+Bye Bye Birdie
+A Hard Day's Night|a hard days night
+Yellow Submarine
+Help!|help
+Woodstock
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
+Tommy
+Hair
+""", """
+The Empire Strikes Back|empire strikes back
+Raiders of the Lost Ark
+E.T.|et
+Back to the Future
+Titanic
+The Shawshank Redemption|shawshank redemption|shawshank
+Forrest Gump
+Pulp Fiction
+Jurassic Park
+The Lion King|lion king
+Toy Story
+The Matrix|matrix
+Top Gun
+Ghostbusters
+The Shining|shining
+Airplane!|airplane
+Caddyshack
+Die Hard
+The Terminator|terminator
+Goodfellas
+Avatar
+The Dark Knight|dark knight
+Home Alone
+The Breakfast Club|breakfast club
+Ferris Bueller's Day Off|ferris buellers day off|ferris bueller
+The Princess Bride|princess bride
+Return of the Jedi
+Blade Runner
+Raging Bull
+Gladiator
+Frozen
+The Avengers|avengers
+Shrek
+Rocky III|rocky 3
+Rocky IV|rocky 4
+""")
+
+_rare_turn('Name an NBA forward or center, past or present (big men and wings, not guards)', SP, 'd_nbabigs', """
+LeBron James|lebron
+Shaquille O'Neal|shaq|shaquille oneal
+Kevin Durant|kd|durant
+Larry Bird|bird
+Giannis Antetokounmpo|giannis
+Kareem Abdul-Jabbar|kareem
+Tim Duncan|duncan
+Nikola Jokic|jokic|joker
+Wilt Chamberlain|wilt
+Charles Barkley|barkley
+Dirk Nowitzki|dirk
+Kevin Garnett|garnett|kg
+Kawhi Leonard|kawhi
+Victor Wembanyama|wemby|wembanyama
+Jayson Tatum|tatum
+Joel Embiid|embiid
+Anthony Davis|ad
+Bill Russell
+Hakeem Olajuwon|hakeem
+Karl Malone
+Scottie Pippen|pippen
+Dennis Rodman|rodman
+Carmelo Anthony|melo|carmelo
+Dwight Howard
+Yao Ming|yao
+Zion Williamson|zion
+Julius Erving|dr j|dr. j
+Patrick Ewing|ewing
+David Robinson|the admiral
+Draymond Green|draymond
+Jimmy Butler
+Paul George|pg13
+Paul Pierce|pierce
+Chris Bosh|bosh
+Pau Gasol|gasol
+Marc Gasol
+Kevin Love
+Blake Griffin|griffin
+Amar'e Stoudemire|amare stoudemire|amare
+Chris Webber|webber
+Grant Hill
+Dominique Wilkins|dominique
+James Worthy|worthy
+Kevin McHale|mchale
+Robert Parish|parish
+Moses Malone
+Elgin Baylor|baylor
+Bob Pettit|pettit
+George Mikan|mikan
+Bill Walton|walton
+Willis Reed
+Wes Unseld|unseld
+Elvin Hayes
+Dave Cowens|cowens
+Bob McAdoo|mcadoo
+Artis Gilmore|gilmore
+Dikembe Mutombo|mutombo
+Alonzo Mourning|mourning|zo
+Ben Wallace
+Rasheed Wallace|sheed
+Shawn Kemp|kemp
+Larry Johnson|grandmama
+Charles Oakley|oakley
+Horace Grant
+Toni Kukoc|kukoc
+Luc Longley|longley
+Bill Laimbeer|laimbeer
+Rick Mahorn|mahorn
+Kurt Rambis|rambis
+A.C. Green|ac green
+Robert Horry|horry|big shot bob
+Lamar Odom|odom
+Andrew Bynum|bynum
+Metta World Peace|ron artest|artest|metta sandiford-artest
+Shane Battier|battier
+Udonis Haslem|haslem
+Chris Andersen|birdman
+Tyson Chandler
+DeAndre Jordan
+Rudy Gobert|gobert
+Karl-Anthony Towns|kat|karl anthony towns
+Bam Adebayo|bam
+Domantas Sabonis|sabonis
+Arvydas Sabonis
+Vlade Divac|divac
+Peja Stojakovic|peja
+Detlef Schrempf|schrempf
+Manute Bol
+Gheorghe Muresan|muresan
+Shawn Bradley
+Rik Smits|smits
+Brad Daugherty|daugherty
+Christian Laettner|laettner
+Glenn Robinson|big dog
+Antawn Jamison|jamison
+Shareef Abdur-Rahim|shareef abdur rahim
+Elton Brand
+Zach Randolph|z-bo|zbo
+LaMarcus Aldridge|aldridge
+Al Horford|horford
+Joakim Noah|noah
+Carlos Boozer|boozer
+Luol Deng|deng
+Andre Iguodala|iguodala|iggy
+Kyle Kuzma|kuzma
+Jaylen Brown
+Pascal Siakam|siakam
+OG Anunoby|anunoby
+Scottie Barnes
+Paolo Banchero|banchero|paolo
+Franz Wagner
+Chet Holmgren|chet|holmgren
+Evan Mobley|mobley
+Jaren Jackson Jr.|jaren jackson|jjj
+Brandon Ingram|ingram
+Julius Randle|randle
+Lauri Markkanen|markkanen
+Kristaps Porzingis|porzingis
+Nikola Vucevic|vucevic
+Brook Lopez
+Jarrett Allen
+Myles Turner
+Clint Capela|capela
+Steven Adams
+Aaron Gordon
+Michael Porter Jr.|mpj|michael porter
+Mikal Bridges
+Khris Middleton|middleton
+Gordon Hayward|hayward
+Tobias Harris
+Harrison Barnes
+Andrew Wiggins|wiggins
+Cooper Flagg|flagg
+Alperen Sengun|sengun
+Zach Edey|edey
+Tacko Fall|tacko
+Boban Marjanovic|boban
+Greg Oden|oden
+Kwame Brown
+Darko Milicic|darko
+Anthony Bennett
+Michael Beasley|beasley
+Kenyon Martin
+Jermaine O'Neal|jermaine oneal
+Antonio McDyess|mcdyess
+Tom Chambers
+Bernard King
+Alex English
+Adrian Dantley|dantley
+Mark Aguirre|aguirre
+Larry Nance
+Xavier McDaniel|x-man
+Buck Williams
+Rick Barry
+John Havlicek|havlicek|hondo
+Dave DeBusschere|debusschere
+Jerry Lucas
+Nate Thurmond|thurmond
+Walt Bellamy|bellamy
+Connie Hawkins
+Spencer Haywood|haywood
+George McGinnis|mcginnis
+Dan Issel|issel
+Jack Sikma|sikma
+Ralph Sampson|sampson
+Sam Bowie|bowie
+Bill Cartwright|cartwright
+Mark Eaton|eaton
+Kevin Willis
+Dale Davis
+Antonio Davis
+Marcus Camby|camby
+Theo Ratliff|ratliff
+Kendrick Perkins|perkins|perk
+Glen Davis|big baby
+Tristan Thompson
+JaVale McGee|mcgee
+DeMarcus Cousins|boogie|cousins
+Andre Drummond|drummond
+Hassan Whiteside|whiteside
+Jusuf Nurkic|nurkic
+Deandre Ayton|ayton
+Mo Bamba|bamba
+Serge Ibaka|ibaka
+Nene
+Anderson Varejao|varejao
+Zydrunas Ilgauskas|ilgauskas|big z
+Shawn Marion|marion|the matrix
+Rashard Lewis
+Hedo Turkoglu|turkoglu
+Josh Smith
+Danny Granger|granger
+Gerald Wallace
+Tayshaun Prince|tayshaun
+Richard Jefferson
+Bruce Bowen|bowen
+Sean Elliott
+Cedric Maxwell|cornbread maxwell
+Jamaal Wilkes|wilkes
+Bobby Jones
+Maurice Lucas
+Bob Lanier|lanier
+Kiki VanDeWeghe|kiki vandeweghe
+Clifford Robinson|uncle cliffy
+Derrick Coleman
+Juwan Howard
+Glen Rice
+Jamal Mashburn|mashburn
+Chris Mullin|mullin
+""", """
+Michael Jordan|jordan|mj
+Stephen Curry|steph curry|curry|steph
+Kobe Bryant|kobe
+Magic Johnson|magic
+Allen Iverson|iverson
+Dwyane Wade|wade|d wade
+James Harden|harden
+Kyrie Irving|kyrie
+Russell Westbrook|westbrook
+Luka Doncic|luka|doncic
+Chris Paul|cp3
+Damian Lillard|lillard|dame
+Klay Thompson|klay
+Shai Gilgeous-Alexander|sga|shai
+Anthony Edwards|ant
+Derrick Rose|d rose
+Steve Nash|nash
+Ja Morant|ja|morant
+Devin Booker|booker
+Donovan Mitchell
+Trae Young|trae
+Jason Kidd|kidd
+John Stockton|stockton
+Isiah Thomas
+Reggie Miller
+Ray Allen
+Jerry West
+Jalen Brunson|brunson
+Tony Parker
+Manu Ginobili|manu|ginobili
+""")
+
+_rare_turn('Name a cartoon or animated TV series (a show, not a movie)', POP, 'd_cartoons', """
+The Simpsons|simpsons
+SpongeBob SquarePants|spongebob
+Family Guy
+Scooby-Doo|scooby doo|scooby-doo where are you
+South Park
+Tom and Jerry|tom & jerry
+Looney Tunes|bugs bunny
+Rugrats
+Bluey
+The Flintstones|flintstones
+Pokemon|pokémon
+Peppa Pig
+PAW Patrol|paw patrol
+Avatar: The Last Airbender|avatar the last airbender|avatar|the last airbender
+Rick and Morty
+Bob's Burgers|bobs burgers
+King of the Hill
+Futurama
+The Jetsons|jetsons
+American Dad!|american dad
+Hey Arnold!|hey arnold
+The Fairly OddParents|fairly oddparents|fairly odd parents
+Dexter's Laboratory|dexters laboratory|dexters lab
+The Powerpuff Girls|powerpuff girls
+Johnny Bravo
+Courage the Cowardly Dog|courage
+Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
+Adventure Time
+Regular Show
+Gravity Falls
+Phineas and Ferb
+Kim Possible
+Teen Titans
+Ben 10
+Arthur
+The Magic School Bus|magic school bus
+Doug
+Recess
+DuckTales|duck tales
+Animaniacs
+Pinky and the Brain
+Tiny Toon Adventures|tiny toons
+Batman: The Animated Series|batman the animated series
+X-Men|x-men the animated series|x men
+Spider-Man|spiderman
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Transformers
+G.I. Joe|gi joe
+He-Man and the Masters of the Universe|he-man|he man
+ThunderCats|thundercats
+The Smurfs|smurfs
+Care Bears
+My Little Pony
+Garfield and Friends|garfield
+Inspector Gadget
+Yogi Bear|the yogi bear show
+Popeye
+Mickey Mouse Clubhouse|mickey mouse
+Dora the Explorer|dora
+Blue's Clues|blues clues
+Caillou
+Curious George
+Daniel Tiger's Neighborhood|daniel tiger
+CoComelon|cocomelon
+Dragon Ball Z|dragon ball|dbz
+Naruto
+One Piece
+Sailor Moon
+Yu-Gi-Oh!|yugioh|yu-gi-oh
+Digimon
+Beavis and Butt-Head|beavis and butthead
+Daria
+The Ren & Stimpy Show|ren and stimpy
+Rocko's Modern Life|rockos modern life
+The Angry Beavers|angry beavers
+CatDog
+The Wild Thornberrys|wild thornberrys
+The Adventures of Jimmy Neutron|jimmy neutron
+Danny Phantom
+Invader Zim
+Rocket Power
+As Told by Ginger
+The Proud Family|proud family
+Steven Universe
+The Amazing World of Gumball|amazing world of gumball|gumball
+We Bare Bears
+Teen Titans Go!|teen titans go
+Samurai Jack
+Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
+Codename: Kids Next Door|kids next door|knd
+The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
+Cow and Chicken
+Archer
+BoJack Horseman|bojack horseman|bojack
+Arcane
+Invincible
+Star Wars: The Clone Wars|the clone wars|clone wars
+Octonauts
+PJ Masks
+Sofia the First
+Doc McStuffins
+Spidey and His Amazing Friends|spidey
+Miraculous: Tales of Ladybug & Cat Noir|miraculous ladybug|miraculous
+Winx Club
+Totally Spies!|totally spies
+Jem|jem and the holograms
+Rainbow Brite
+Strawberry Shortcake
+Alvin and the Chipmunks|the chipmunks
+Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers
+TaleSpin|tale spin
+Darkwing Duck
+Goof Troop
+Gargoyles
+Bobby's World|bobbys world
+Pepper Ann
+The Rocky and Bullwinkle Show|rocky and bullwinkle
+Underdog
+Speed Racer
+Astro Boy
+Jonny Quest
+Space Ghost
+Wacky Races
+The Huckleberry Hound Show|huckleberry hound
+Top Cat
+The Pink Panther Show|pink panther
+Schoolhouse Rock!|schoolhouse rock
+Fat Albert and the Cosby Kids|fat albert
+Super Friends|superfriends
+Josie and the Pussycats
+Captain Planet and the Planeteers|captain planet
+Dragon Tales
+Clifford the Big Red Dog|clifford
+Franklin
+Little Bear
+Bob the Builder
+VeggieTales|veggie tales
+The Backyardigans|backyardigans
+Wonder Pets!|wonder pets
+Go, Diego, Go!|go diego go
+Team Umizoomi
+Bubble Guppies
+Max & Ruby|max and ruby
+Wild Kratts
+Cyberchase
+Hilda
+She-Ra|she-ra princess of power|she ra
+Voltron
+Cowboy Bebop
+Attack on Titan
+Demon Slayer
+My Hero Academia
+Death Note
+Fullmetal Alchemist
+Bleach
+Jujutsu Kaisen
+Spy x Family
+Harley Quinn
+Clarence
+Chowder
+The Marvelous Misadventures of Flapjack|flapjack
+Uncle Grandpa
+Craig of the Creek
+Big City Greens
+The Loud House|loud house
+The Casagrandes|casagrandes
+T.U.F.F. Puppy|tuff puppy
+Back at the Barnyard
+The Penguins of Madagascar|penguins of madagascar
+My Life as a Teenage Robot
+ChalkZone|chalk zone
+Amphibia
+The Owl House|owl house
+Star vs. the Forces of Evil|star vs the forces of evil
+The Legend of Korra|legend of korra|korra
+Justice League|justice league unlimited
+Static Shock
+Batman Beyond
+Superman: The Animated Series|superman the animated series
+Young Justice
+The Boondocks|boondocks
+The Critic|critic
+Home Movies
+Dr. Katz|dr katz
+Aqua Teen Hunger Force|aqua teen
+The Venture Bros.|venture bros|venture brothers
+Robot Chicken
+Metalocalypse
+Duckman
+Life with Louie
+Rolie Polie Olie
+Kipper
+Maisy
+Oswald
+Pocoyo
+Masha and the Bear
+Shaun the Sheep
+Pingu
+Gumby
+Davey and Goliath
+The Tick|tick
+Freakazoid!|freakazoid
+Earthworm Jim
+Sonic the Hedgehog|sonic
+The Super Mario Bros. Super Show!|super mario bros super show
+Reboot|reboot
+Beast Wars
+Street Sharks
+Biker Mice from Mars
+SWAT Kats|swat kats
+Mighty Mouse
+Felix the Cat
+Woody Woodpecker
+Heathcliff
+Muppet Babies
+""", """
+Friends
+Seinfeld
+The Office|office
+Sesame Street
+Mister Rogers' Neighborhood|mister rogers|mr rogers
+Barney & Friends|barney
+Teletubbies
+Full House
+Hannah Montana
+iCarly|icarly
+Drake & Josh|drake and josh
+Stranger Things
+Game of Thrones
+Shrek
+Toy Story
+Frozen
+The Lion King|lion king
+Finding Nemo
+Power Rangers|mighty morphin power rangers
+The Wiggles|wiggles
+The Muppet Show|muppet show|muppets
+Fraggle Rock
+Lizzie McGuire
+Wizards of Waverly Place
+Zoey 101
+Boy Meets World
+Saved by the Bell
+Pee-wee's Playhouse|pee wees playhouse
+Bill Nye the Science Guy|bill nye
+Reading Rainbow
+Thomas & Friends|thomas the tank engine
+Yo Gabba Gabba!|yo gabba gabba
+""")
+
+_rare_turn('Name something you would find in a garage or tool shed', MIX, 'd_garage', """
+Hammer
+Car
+Lawn mower|lawnmower|mower|riding mower
+Screwdriver
+Wrench
+Rake
+Shovel
+Bicycle|bike|bikes
+Ladder
+Drill|power drill
+Saw|hand saw|handsaw
+Toolbox|tool box|tools
+Nails
+Screws
+Pliers
+Garden hose|hose
+Paint|paint cans|paint can
+Workbench|work bench
+Broom
+Leaf blower
+Weed whacker|weed eater|string trimmer|weed wacker
+Hedge trimmer|hedge clippers
+Chainsaw|chain saw
+Axe|ax|hatchet
+Wheelbarrow
+Snow shovel
+Snow blower|snowblower
+Gas can|gasoline|gas
+Extension cord
+Tape measure|measuring tape
+Level
+Duct tape|tape
+WD-40|wd40
+Motor oil|oil
+Jumper cables
+Car jack|jack
+Spare tire|tires|tire
+Air compressor
+Shop vac|shop-vac|wet dry vac
+Trash cans|garbage cans|trash can|garbage can
+Recycling bin|recycling
+Golf clubs
+Basketball|balls|sports equipment
+Baseball bat
+Skis
+Skateboard
+Scooter
+Helmet
+Fishing rods|fishing pole|fishing rod|fishing gear
+Camping gear|tent
+Cooler
+Christmas decorations|holiday decorations|decorations
+Boxes|storage bins|storage boxes
+Garage door opener
+Work gloves|gloves
+Safety glasses|goggles
+Sandpaper
+Paint brushes|paintbrush|paint brush
+Paint roller|roller
+Drop cloth
+Flashlight
+Batteries
+Light bulbs
+Rope
+Bungee cords|bungee cord
+Zip ties
+Chain
+Padlock|lock
+Hoe
+Trowel
+Pruning shears|pruners|clippers|loppers
+Watering can
+Sprinkler
+Fertilizer
+Potting soil|soil|mulch
+Flower pots|pots|planters
+Grass seed
+Weed killer|roundup
+Bug spray|insecticide
+Pitchfork
+Post hole digger
+Sledgehammer
+Crowbar|pry bar
+Chisel
+File
+Clamps|c-clamp
+Vise
+Socket set|sockets|ratchet|socket wrench
+Allen wrench|allen wrenches|hex key
+Utility knife|box cutter
+Staple gun
+Caulk gun|caulk
+Glue|wood glue
+Stud finder
+Circular saw
+Jigsaw
+Table saw
+Sander
+Grinder|angle grinder
+Router
+Pressure washer|power washer
+Generator
+Lawn chairs|folding chairs
+Grill|bbq grill
+Propane tank|propane
+Charcoal
+Firewood
+Kayak
+Canoe
+Motorcycle
+ATV|four wheeler
+Stroller
+Wagon
+Sled
+Pool toys|pool floats
+Freezer|deep freezer|chest freezer
+Shelves|shelving
+Pegboard
+Sawhorses|sawhorse
+Step stool
+Hand truck|dolly
+Tarp
+Mousetrap|mouse trap
+Car wax
+Sponge
+Bucket
+Funnel
+Antifreeze
+Windshield washer fluid|wiper fluid
+Bike pump|tire pump
+Tire iron|lug wrench
+Battery charger
+Welder
+Nail gun
+Miter saw
+Hacksaw
+Bolt cutters
+Wire cutters
+Paint thinner
+Wood stain|stain
+Lumber|scrap wood|wood|2x4
+PVC pipe|pipe
+Edger
+Tiller|rototiller
+Spreader
+Pool chemicals|chlorine
+Oil pan|drain pan
+Rags|shop rags
+Ear protection|earmuffs
+Dust mask|respirator
+Shop light|work light
+Truck|pickup truck
+Boat
+Trailer
+Golf cart
+Push broom
+Dustpan
+Mop
+Vacuum
+Tool chest
+Cabinets
+Hooks
+Bike rack
+Car seat
+Jump starter
+Tire gauge|tire pressure gauge
+Ice scraper
+Road salt|ice melt|rock salt|salt
+Sandbags
+Paint sprayer
+Heat gun
+Soldering iron
+Multimeter|voltmeter
+Wire|electrical wire
+Electrical tape
+Kneepads|knee pads
+Hard hat
+Trash bags
+Kitty litter
+Bird seed
+Dog food
+Pet carrier|dog crate
+Fire extinguisher
+First aid kit
+Water heater
+Furnace
+Washer and dryer|washer|dryer
+Breaker box|fuse box|circuit breaker
+Punching bag
+Weights|dumbbells|weight bench
+Treadmill
+Ping pong table
+Dartboard
+Beer fridge|refrigerator|fridge|second fridge
+""", """
+Bed
+Couch|sofa
+Toilet
+Stove|oven
+Bathtub
+Pillow
+Television|tv
+Dresser
+Crib
+Dining table|dining room table
+Dishwasher
+Shower
+Microwave
+Toaster
+Blender
+Coffee maker
+Nightstand
+Mattress
+Piano
+Chandelier
+Curtains
+Rug
+Shampoo
+Toothbrush
+Silverware
+Plates
+Bookshelf
+Fireplace
+Mirror
+Sink
+""")

@@ -961,3 +961,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
   soccer players; golfers; boxers/UFC; sitcoms 2000s/2010s; 90s cartoons; kids TV; Mexican restaurant order; desserts; cocktails;
   animals of Australia/Asia; birds; large dog breeds; cities in NY / Ohio / Pennsylvania / Georgia / NC; foreign car brands; clothing brands.
 - Gil 8:04pm: "Just finished through 27th then we'll talk" -> finish day 32, then ONE report. 120 questions left (days 9-32).
+
+## Build 139 - Daily Rare day 9 (4 Jan)
+- d_snames 181, d_pre80movies 235, d_nbabigs 209, d_cartoons 215, d_garage 194. Used now also: S names, pre-1980 movies, NBA forwards/centers, cartoon series, garage/shed.
+- 115 questions left (days 10-32).
