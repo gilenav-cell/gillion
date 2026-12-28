@@ -1066,6 +1066,299 @@ Vikings: Valhalla|vikings valhalla
 The Fall of the House of Usher|fall of the house of usher
 Disenchantment
 F Is for Family
+Narcos: Mexico|narcos mexico
+Mank
+Emilia Perez|emilia pérez
+Okja
+The Ballad of Buster Scruggs|ballad of buster scruggs
+Mudbound
+Da 5 Bloods
+The Trial of the Chicago 7|trial of the chicago 7
+Murder Mystery
+Murder Mystery 2
+Enola Holmes 2
+Army of the Dead
+6 Underground|six underground
+Triple Frontier
+Bright
+Spenser Confidential
+Project Power
+The Mother|mother
+Lift
+The Killer|killer
+Damsel
+Atlas
+The Electric State|electric state
+Back in Action
+Happy Gilmore 2
+Nimona
+The Sea Beast|sea beast
+Leo
+Over the Moon
+The Mitchells vs. the Machines|mitchells vs the machines
+Guillermo del Toro's Pinocchio|pinocchio
+Hubie Halloween
+The Do-Over|the do over
+The Ridiculous 6|ridiculous 6
+Sandy Wexler
+The Week Of|week of
+Hustle
+You Are So Not Invited to My Bat Mitzvah
+Holidate
+Love Hard
+Falling for Christmas
+Hot Frosty
+Tall Girl
+The Perfect Date|perfect date
+Sierra Burgess Is a Loser
+The Half of It|half of it
+Fear Street|fear street part one: 1994
+Gerald's Game|geralds game
+1922
+The Platform|platform
+The Babysitter|babysitter
+Hush
+Cam
+Apostle
+His House
+The Perfection|perfection
+I Am Mother
+Annihilation
+The Cloverfield Paradox|cloverfield paradox
+The Haunting of Bly Manor|haunting of bly manor
+The Midnight Club|midnight club
+1899
+Avatar: The Last Airbender|avatar the last airbender
+Cowboy Bebop
+The Recruit|recruit
+Love
+One Day at a Time
+Cyberpunk: Edgerunners|cyberpunk edgerunners
+The Dragon Prince|dragon prince
+She-Ra and the Princesses of Power|she-ra
+Voltron: Legendary Defender|voltron
+Trollhunters
+Hilda
+Kipo and the Age of Wonderbeasts|kipo
+The Cuphead Show!|cuphead show
+Inside Job
+Human Resources
+Tuca & Bertie|tuca and bertie
+Paradise PD
+The Midnight Gospel|midnight gospel
+Carol & the End of the World|carol and the end of the world
+Scott Pilgrim Takes Off
+Pluto
+Devilman Crybaby
+Aggretsuko
+Beastars
+Violet Evergarden
+Baki
+Kengan Ashura
+The Seven Deadly Sins|seven deadly sins
+Delicious in Dungeon|dungeon meshi
+Sakamoto Days
+Jessica Jones
+Luke Cage
+Iron Fist
+The Defenders|defenders
+The Punisher|punisher
+Dahmer – Monster: The Jeffrey Dahmer Story|monster
+Clickbait
+Behind Her Eyes
+The Stranger|stranger
+Safe
+Missing You
+Stay Close
+Bodies
+Ripley
+Eric
+One Day
+Black Doves
+Apple Cider Vinegar
+Forever
+Dept. Q|dept q
+Ransom Canyon
+North of North
+Pulse
+Wayward
+The Beast in Me|beast in me
+Geek Girl
+Survival of the Thickest
+Unstable
+That '90s Show|that 90s show
+Blockbuster
+Space Force
+The Upshaws|upshaws
+Family Reunion
+Mr. Iglesias|mr iglesias
+Alexa & Katie|alexa and katie
+No Good Nick
+The Baby-Sitters Club|babysitters club
+Julie and the Phantoms
+A Series of Unfortunate Events|series of unfortunate events
+Anne with an E|anne with an e
+Alias Grace
+The Get Down|get down
+Marco Polo
+Hemlock Grove
+Lilyhammer
+Longmire
+Arrested Development
+Gilmore Girls: A Year in the Life|a year in the life
+Wet Hot American Summer: First Day of Camp|first day of camp
+Lady Dynamite
+Flaked
+Easy
+Friends from College
+Everything Sucks!|everything sucks
+The Society|society
+I Am Not Okay with This
+The End of the F***ing World|end of the f***ing world
+After Life
+Top Boy
+The Last Kingdom|last kingdom
+Cursed
+The Letter for the King
+Warrior Nun
+Fate: The Winx Saga|fate the winx saga
+The Order|order
+Chilling Adventures of Sabrina|sabrina
+October Faction
+V Wars
+Ragnarok
+The Rain|rain
+Kingdom
+Hellbound
+Sweet Home
+Extraordinary Attorney Woo
+Business Proposal
+Single's Inferno|singles inferno
+Culinary Class Wars
+First Love
+Sanctuary
+Sacred Games
+Delhi Crime
+Heeramandi
+Who Killed Sara?|who killed sara
+Dark Desire
+Control Z
+Cable Girls
+The Snow Girl
+Berlin
+Sky Rojo
+Valeria
+The Empress|empress
+Barbarians
+How to Sell Drugs Online (Fast)|how to sell drugs online fast
+Dear Child
+Marianne
+Baby
+Suburra
+Zero
+Supacell
+Kaos
+Squid Game: The Challenge|squid game the challenge
+Perfect Match
+The Keepers|keepers
+Abducted in Plain Sight
+American Murder: The Family Next Door|american murder
+Icarus
+Fyre: The Greatest Party That Never Happened
+The Staircase|staircase
+Evil Genius
+Somebody Feed Phil
+Ugly Delicious
+Explained
+Abstract
+The Toys That Made Us|toys that made us
+The Movies That Made Us|movies that made us
+High Score
+American Factory
+Crip Camp
+The Great Hack|great hack
+Miss Americana
+Homecoming: A Film by Beyonce|homecoming
+Springsteen on Broadway
+Nanette
+John Mulaney: Kid Gorgeous|kid gorgeous
+Dave Chappelle: Sticks & Stones|sticks and stones
+The Closer|closer
+Bo Burnham: Inside|inside
+Comedians in Cars Getting Coffee
+My Next Guest Needs No Introduction
+Patriot Act|patriot act with hasan minhaj
+Chelsea
+The Break with Michelle Wolf
+Trailer Park Boys
+Travelers
+Frontier
+Between
+Degrassi: Next Class|degrassi next class
+El Chapo
+Ingobernable
+Club de Cuervos
+La Casa de las Flores|the house of flowers
+3%
+Sintonia
+Invisible City
+Good Morning, Veronica|good morning veronica
+The Mechanism|mechanism
+Blood & Water|blood and water
+Queen Sono
+Young, Famous & African|young famous and african
+The Witcher: Blood Origin|blood origin
+Resident Evil
+Jupiter's Legacy|jupiters legacy
+The Irregulars|irregulars
+Archive 81
+First Kill
+Lockwood & Co.|lockwood and co
+Inside Man
+Treason
+Fubar
+Obliterated
+The Brothers Sun|brothers sun
+Kaleidoscope
+Echoes
+Pieces of Her
+Anatomy of a Scandal
+The Woman in the House Across the Street from the Girl in the Window|the woman in the house
+Brand New Cherry Flavor
+Hit & Run|hit and run
+Messiah
+Away
+Another Life
+Living with Yourself
+Maniac
+The Politician|politician
+Hollywood
+Ratched
+Halston
+Self Made
+Unorthodox
+Godless
+The Spy|spy
+Collateral
+Bodyguard
+Giri/Haji|giri haji
+Criminal: UK|criminal
+Black Earth Rising
+Wanderlust
+The Innocents|innocents
+Requiem
+White Lines
+Feel Good
+Special
+Bonding
+Dear White People
+She's Gotta Have It|shes gotta have it
+Seven Seconds
+Raising Dion
+Colin in Black & White|colin in black and white
+#blackaf|blackaf
+The Chair|chair
+Mo
 """, ['Name a Netflix original series or movie'], POP)
 simple('xmassong', """
 Jingle Bells

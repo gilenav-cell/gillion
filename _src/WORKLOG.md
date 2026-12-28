@@ -1065,3 +1065,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 172 - deepen_43/44: rapper 215->~797, countrysinger 188->~588.
 - NEXT: rockband, comedian, tennis, womenathlete, famouscanadian, announcer, tvchef, anchor, explorer; title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit.
+
+## Build 173 - deepen_45/46: rockband 263->~820, womenathlete 169->~585.
+- NEXT: comedian, tennis, famouscanadian, announcer, tvchef, anchor, explorer; title lists: hsmovie, spacemovie, western, xmasmovie, truestory, franchise, hboshow, netflix, reality, gameshow, broadway, podcast, adultcartoon, cndisney, nick, toddlertv, karaoke, xmassong, disneysong, onehit; then food/brands/things under 150, Closest, d_ lists, Daily days 29-32.

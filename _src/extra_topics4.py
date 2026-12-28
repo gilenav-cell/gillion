@@ -4113,6 +4113,378 @@ Beat Bobby Flay
 Guy's Grocery Games|guys grocery games
 Worst Cooks in America
 Restaurant: Impossible|restaurant impossible
+MasterChef Junior
+Iron Chef America
+Cutthroat Kitchen
+Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
+Halloween Wars
+Jersey Shore: Family Vacation
+The City|city
+Siesta Key
+Made
+True Life
+Next
+Room Raiders
+Date My Mom
+Parental Control
+Viva La Bam
+Wildboyz
+Rob Dyrdek's Fantasy Factory|fantasy factory
+Ridiculousness
+Newlyweds: Nick and Jessica
+Kourtney and Khloe Take Miami
+Life of Kylie
+The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
+The Real Housewives of Atlanta|real housewives of atlanta|rhoa
+The Real Housewives of New Jersey|rhonj
+The Real Housewives of New York City|rhony
+The Real Housewives of Orange County|rhoc
+The Real Housewives of Salt Lake City|rhoslc
+The Real Housewives of Potomac|rhop
+The Real Housewives of Miami
+The Real Housewives of Dallas
+Below Deck Mediterranean
+Winter House
+Flipping Out
+The Valley|valley
+Buying Beverly Hills
+Owning Manhattan
+Dating Around
+Sexy Beasts
+Physical: 100|physical 100
+Floor Is Lava
+Rhythm + Flow|rhythm and flow
+Tidying Up with Marie Kondo|tidying up
+The Home Edit|get organized with the home edit
+Dream Home Makeover
+Cheer
+Last Chance U
+America's Sweethearts: Dallas Cowboys Cheerleaders|dallas cowboys cheerleaders
+Drive to Survive|formula 1: drive to survive
+Quarterback
+Full Swing
+Break Point
+Receiver
+Love Island USA
+Love Island UK
+Paradise Hotel
+90 Day Fiance: Happily Ever After
+90 Day: The Other Way
+Four Weddings
+Counting On
+The Little Couple|little couple
+7 Little Johnstons
+OutDaughtered
+Return to Amish
+Long Island Medium
+Hoarding: Buried Alive
+My Strange Addiction
+What Not to Wear
+While You Were Out
+House Hunters International
+Windy City Rehab
+Rehab Addict
+Tiny House Hunters|tiny house nation
+Beachfront Bargain Hunt
+My Lottery Dream Home
+Celebrity IOU
+Rock the Block
+Married to Real Estate
+This Old House
+Holmes on Homes
+Design Star|hgtv design star
+Curb Appeal
+Divine Design
+Survivorman
+Dual Survival
+Alaskan Bush People
+Alaska: The Last Frontier|alaska the last frontier
+Life Below Zero
+Ax Men
+Mountain Men
+Moonshiners
+Street Outlaws
+Fast N' Loud|fast n loud
+Orange County Choppers
+Monster Garage
+Overhaulin'|overhaulin
+Auction Hunters
+Billy the Exterminator
+On Patrol: Live
+Beyond Scared Straight
+60 Days In
+Lockup
+To Catch a Predator
+Cheaters
+The Celebrity Apprentice|celebrity apprentice
+The Profit|profit
+Hotel Hell
+Hotel Impossible
+Tabatha's Salon Takeover|tabatha takes over
+Miami Ink
+LA Ink
+Best Ink
+Face Off
+Skin Wars
+The Great Pottery Throw Down|great pottery throw down
+Making It
+Top Gear
+The Grand Tour|grand tour
+Average Joe
+Who Wants to Marry a Multi-Millionaire?|who wants to marry a multi-millionaire
+The Littlest Groom
+Rock of Love Bus
+Charm School
+Daisy of Love
+Real Chance of Love
+A Shot at Love with Tila Tequila|a shot at love
+For the Love of Ray J
+Celebrity Rehab|celebrity rehab with dr. drew
+Celebrity Fit Club
+Gene Simmons Family Jewels
+Run's House|runs house
+Being Bobby Brown
+Breaking Bonaduce
+My Fair Brady
+Strange Love
+The Two Coreys|two coreys
+Scott Baio Is 45...and Single
+Kendra
+Holly's World
+Paris Hilton's My New BFF|my new bff
+Black Ink Crew
+Growing Up Hip Hop
+Braxton Family Values
+T.I. & Tiny: The Family Hustle|the family hustle
+Keyshia Cole: The Way It Is
+College Hill
+Baldwin Hills
+Pop Stars|popstars
+Star Search
+Nashville Star
+Rock Star: INXS|rock star inxs
+The Sing-Off|sing off
+The Four|the four: battle for stardom
+World of Dance
+America's Best Dance Crew|americas best dance crew|abdc
+Abby's Ultimate Dance Competition
+RuPaul's Drag Race All Stars|drag race all stars
+The Boulet Brothers' Dragula|dragula
+Legendary
+We're Here|were here
+Project Greenlight
+The Glee Project|glee project
+Last Comic Standing
+The Next Food Network Star|food network star
+The Next Iron Chef|next iron chef
+Top Chef Masters
+Top Chef: Just Desserts
+The Taste|taste
+MasterChef Australia
+My Kitchen Rules
+The Block|block
+Married at First Sight Australia
+The Traitors UK
+I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
+Celebrity Big Brother
+Strictly Come Dancing|strictly
+Britain's Got Talent|britains got talent|bgt
+The Great British Sewing Bee|sewing bee
+Gogglebox
+Made in Chelsea
+The Only Way Is Essex|towie
+Geordie Shore
+Come Dine with Me
+First Dates
+Take Me Out
+The Apprentice UK
+Dragons' Den|dragons den
+Race Across the World
+Taskmaster
+SAS: Who Dares Wins|sas who dares wins
+Special Forces: World's Toughest Test
+The Island with Bear Grylls
+Running Wild with Bear Grylls|running wild
+Eco-Challenge|eco challenge
+World's Toughest Race
+The Contender|contender
+The Ultimate Fighter|ultimate fighter
+Hard Knocks
+Welcome to Wrexham
+All or Nothing
+Sunderland 'Til I Die|sunderland til i die
+WAGS|wags
+Total Bellas
+Miz & Mrs|miz and mrs
+Tough Enough
+American Gladiators
+Battle of the Network Stars
+Skating with the Stars
+Dancing on Ice
+Celebrity Mole
+Boy Meets Boy
+Beauty and the Geek
+The Pickup Artist|pickup artist
+Tool Academy
+Bridezillas
+Trading Spouses
+Nanny 911
+30 Days
+The 1900 House|1900 house
+Frontier House
+Colonial House
+Manor House
+The Colony|colony
+Opposite Worlds
+Utopia
+The Glass House|glass house
+Solitary
+Murder in Small Town X
+Whodunnit?|whodunnit
+Hunted
+The Genius|genius
+The Devil's Plan|devils plan
+Single's Inferno|singles inferno
+Terrace House
+Heart Signal
+I Am Solo
+Transit Love|exchange
+Running Man
+Infinite Challenge
+2 Days & 1 Night|2 days and 1 night
+Produce 101
+Boys Planet
+Girls Planet 999
+Street Woman Fighter
+Show Me the Money
+Bigg Boss
+Roadies|mtv roadies
+Splitsvilla
+Indian Idol
+Shark Tank India
+Gran Hermano
+La Casa de los Famosos
+Acapulco Shore
+Exatlon|exatlón
+La Isla De Las Tentaciones
+The Jump|jump
+Shipwrecked
+Castaway 2000
+Ladette to Lady
+Faking It
+How Clean Is Your House?|how clean is your house
+Changing Rooms
+Ground Force
+DIY SOS
+Grand Designs
+Location, Location, Location|location location location
+A Place in the Sun|place in the sun
+Homes Under the Hammer
+Escape to the Country
+Antiques Roadshow
+Bargain Hunt
+Flog It!|flog it
+Cash in the Attic
+The Repair Shop|repair shop
+Clarkson's Farm|clarksons farm
+Gordon Ramsay's 24 Hours to Hell and Back|24 hours to hell and back
+Gordon, Gino and Fred: Road Trip|gordon gino and fred
+The F Word|f word
+Ramsay's Kitchen Nightmares|ramsays kitchen nightmares
+Next Level Chef
+Secret Chef
+Barbecue Showdown|the american barbecue showdown
+Pressure Cooker
+Snack vs. Chef|snack vs chef
+Baking Impossible
+School of Chocolate
+Sugar Rush
+Zumbo's Just Desserts|zumbos just desserts
+Crazy Delicious
+The Big Family Cooking Showdown
+Best Leftovers Ever!|best leftovers ever
+The Final Table|final table
+Somebody Feed Phil
+Chef's Table|chefs table
+Ugly Delicious
+Salt Fat Acid Heat
+Street Food
+Anthony Bourdain: Parts Unknown|parts unknown
+No Reservations|anthony bourdain: no reservations
+Bizarre Foods|bizarre foods with andrew zimmern
+Man v. Food|man vs food|man v food
+Unwrapped
+Good Eats
+Barefoot Contessa
+30 Minute Meals
+The Pioneer Woman|pioneer woman
+Paula's Home Cooking
+Emeril Live
+Throwdown! with Bobby Flay|throwdown with bobby flay
+Ace of Cakes
+Food Network Challenge
+Holiday Baking Championship
+Spring Baking Championship
+Kids Baking Championship
+Halloween Baking Championship
+Tournament of Champions
+Supermarket Stakeout
+The Great Food Truck Race|great food truck race
+Restaurant Stakeout
+Mystery Diners
+Dinner: Impossible|dinner impossible
+24 in 24: Last Chef Standing|last chef standing
+Wildcard Kitchen
+Paranormal State
+A Haunting|haunting
+Most Haunted
+Finding Bigfoot
+Ancient Aliens
+The Curse of Oak Island|curse of oak island
+Expedition Unknown
+Destination Truth
+Bering Sea Gold
+Yukon Men
+The Last Alaskans|last alaskans
+Port Protection
+Homestead Rescue
+Building Off the Grid
+Treehouse Masters
+Tanked
+Pit Bulls & Parolees|pit bulls and parolees
+The Dog Whisperer|dog whisperer
+It's Me or the Dog|its me or the dog
+My Cat from Hell
+Animal Cops
+Crikey! It's the Irwins|crikey its the irwins
+The Crocodile Hunter|crocodile hunter
+Dr. Pol|the incredible dr. pol|the incredible dr pol
+The Zoo|zoo
+Secrets of the Zoo
+Meerkat Manor
+Too Cute
+Puppy Bowl
+Lizard Lick Towing
+Operation Repo
+South Beach Tow
+Parking Wars
+Airline
+Border Security
+To Catch a Smuggler
+Border Wars
+Locked Up Abroad
+World's Wildest Police Videos|worlds wildest police videos
+Rescue 911
+Unsolved Mysteries
+America's Most Wanted|americas most wanted
+Forensic Files
+Judge Judy
+The People's Court|peoples court
+Divorce Court
+Judge Mathis
+Hot Bench
+Paternity Court
+Couples Court
 """, ['Name a reality TV show'], TV_)
 simple('unit', """
 Inch|inches
