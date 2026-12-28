@@ -1674,7 +1674,7 @@ Radiator
 Muffler
 Bumper
 Seat belt|seatbelt|seat belts
-Windshield wipers|wipers|wiper blades
+Windshield wipers|wipers|wiper blades|windshield wiper|wiper
 Mirrors|mirror|side mirror|rearview mirror|rear view mirror
 Alternator
 Spark plugs|spark plug
@@ -1691,7 +1691,7 @@ Dashboard|dash
 Horn
 Radio|stereo|speakers
 Air conditioning|ac|air conditioner|heater
-Tail lights|taillights|brake lights|tail light
+Tail lights|taillights|brake lights|tail light|taillight|brake light
 Turn signal|blinker|turn signals|blinkers
 Windows|window
 Suspension|shocks|struts|shock absorbers
@@ -1749,10 +1749,178 @@ Radiator fan|fan
 Antenna
 Roof rack
 Trailer hitch|hitch|tow hitch
-Mud flaps|mud flap
-Running boards
+Mud flaps|mud flap|splash guard
+Running boards|running board|side step
 Quarter panel
 Rocker panel
 Intercooler
 Chassis|frame
+Tachometer
+Fuel gauge|gas gauge
+Hazard lights|hazards|flashers
+Fog lights
+Shock absorber|strut
+Wheel bearing
+Rotor|brake rotor
+Caliper|brake caliper
+Brake drum|drum
+Master cylinder
+Brake line|brake fluid
+Rack and pinion|steering rack
+Steering column
+Distributor|distributor cap
+Heater core
+AC compressor|a/c
+Condenser
+Cabin air filter
+Vent|vents|air vent
+Speaker
+Carpet
+Headliner
+Dome light|interior light
+Cigarette lighter|12v outlet|power outlet
+Infotainment|touchscreen|screen
+Door handle
+Door lock|lock|locks
+Window crank|window switch
+Cylinder head
+Engine block|block
+Throttle body|throttle
+Torque converter
+Transfer case
+U-joint|universal joint
+Motor mount|engine mount
+Mass airflow sensor|maf sensor|maf
+Relay
+Battery Terminal|battery cable
+Solenoid
+Voltage regulator
+Coil pack
+Glow plug
+EGR valve|egr
+PCV valve|pcv
+Fuel filter
+Fuel line
+Fuel rail
+Gas cap|fuel cap
+Fuel door|gas door
+Resonator
+Exhaust Tip
+Heat shield
+Skid plate
+Hood scoop
+Hood ornament
+Emblem|badge
+Tow hook
+Winch
+Bull bar|brush guard|grille guard
+Tonneau cover|bed cover
+Tailgate
+Truck bed|bed
+Liftgate|hatch|hatchback
+Trunk lid|decklid
+Pillar|a-pillar|b-pillar
+Subframe
+Firewall
+Floor pan
+Wheel well|fender well
+Rear window|back window|rear windshield
+Quarter window|vent window
+Weather stripping|weatherstrip
+Windshield washer|washer fluid|washer fluid reservoir
+Coolant reservoir|overflow tank|coolant
+Oil cap
+Oil pump
+Oil cooler
+Valve cover
+Rocker arm
+Lifter|lifters
+Pushrod
+Connecting rod|rod
+Bearing|bearings|rod bearing
+Harmonic balancer
+Pulley|idler pulley|tensioner
+Leaf spring|leaf springs
+Torsion bar
+Trailing arm
+Bushing|bushings
+Knuckle|steering knuckle|spindle
+Hub|wheel hub
+Wheel stud|studs
+Valve stem
+TPMS sensor|tire pressure sensor|tpms
+Inner Tube
+Brake booster
+ABS|abs module|anti-lock brakes
+Brake Shoe|brake shoes
+Clutch Pedal
+Clutch plate|clutch disc|pressure plate
+Throwout bearing
+Slave cylinder
+Shift knob
+Paddle shifters|paddles
+Cruise control
+Footrest
+Seat adjuster|seat lever
+Heated seats|seat heater
+Rear seat|back seat|bench seat
+Bucket seat
+Third row
+Cargo area|cargo cover
+Trunk release
+Hood latch|hood release
+Hood prop|prop rod
+Gas Strut
+Hinge|door hinge
+Door panel
+Door sill
+Window regulator
+Window motor
+Sunshade
+Drip Rail
+Body panel
+Trim|molding|chrome trim
+Daytime running lights|drl
+High beams|brights|high beam
+Low beams
+Parking lights|marker lights|side marker
+Reverse lights|backup lights
+Third brake light|center brake light
+License plate light
+Light bulb|bulb|headlight bulb
+Lens
+Instrument cluster|gauge cluster
+Check engine light|warning light
+Temperature gauge|temp gauge
+Oil pressure gauge
+Voltmeter
+Clock
+Heads-up Display|hud
+Navigation|gps|nav system
+Cd Player|tape deck|cassette player
+Amplifier|amp
+Subwoofer|sub
+Car alarm|alarm
+Immobilizer
+Remote start
+Push-button start|start button|push start
+Sensor|sensors|parking sensors
+Electric motor
+Battery pack|high-voltage battery
+Inverter
+Charge port|charging port
+Hybrid Battery
+Nitrous|nos
+Roll cage|roll bar
+Strut bar|strut tower brace
+Coilovers
+Lift kit
+Air Suspension|air bags|airbag suspension
+Limited-slip differential|lsd|posi
+Locking hubs|locker
+Snorkel
+Light bar
+Snow Tires|winter tires
+Snow chains|tire chains|chains
+Spinners
 """, ['Name a part of a car'], MIX)

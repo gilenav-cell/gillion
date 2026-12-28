@@ -1157,3 +1157,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 201 - deepen_73: cookiebrand 92->227, soapbrand 99->236, icecreambrand 99->283.
 - NEXT: gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; then things/places (rare_sizes.txt, regenerate with node regen.js); remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 202 - deepen_74: bird 130->443, reptile 138->299, catbreed 87->139, flower 126->295.
+- NEXT: things (tool, utensil, carpart, bathroom, campgear, schoolsupply, appliance, clothingitem, shoe, hat), places (desert, seas, mtn...), foods (seafood, sushi, chinese, indian, french, mideast, seasian, southern, cookout...), myth/fiction people; gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

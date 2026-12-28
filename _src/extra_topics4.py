@@ -7175,9 +7175,9 @@ Piping bag|pastry bag
 Trivet
 Splatter screen
 Steamer basket
-Tea infuser|tea ball
+Tea infuser|tea ball|tea strainer
 French press
-Knife sharpener|whetstone|honing steel
+Knife sharpener|whetstone|honing steel|sharpening steel|sharpening stone
 Kitchen torch
 Kitchen twine|twine
 Cheesecloth
@@ -7202,6 +7202,147 @@ Avocado slicer
 Strawberry huller
 Cherry pitter|olive pitter
 Mezzaluna
+Steak knife
+Butter knife
+Carving knife
+Carving fork
+Teaspoon
+Tablespoon
+Soup spoon
+Salad tongs|salad servers
+Sieve|mesh strainer
+Rubber spatula|scraper|silicone spatula
+Cookie scoop
+Dough Docker
+Biscuit cutter
+Pastry Wheel
+Balloon Whisk
+Egg beater
+Spiralizer
+Julienne peeler
+Pineapple corer
+Corn holders|corn skewers
+Herb Scissors
+Herb stripper
+Garlic peeler
+Ginger grater
+Nutmeg grater
+Oil Mister|oil sprayer
+Fat separator|gravy separator
+Marinade Injector|meat injector
+Meat claws|bear claws|shredding claws
+Grill brush
+Grill Fork|bbq fork
+Burger press
+Chinois
+Drum Sieve
+Pasta fork|spaghetti server|pasta server|spaghetti spoon
+Pasta cutter|ravioli stamp|ravioli cutter
+Gnocchi board
+Dough Whisk|danish dough whisk
+Jar lifter|canning tongs
+Canning funnel
+Bottle brush
+Stirrer|swizzle stick
+Bar spoon
+Hawthorne strainer|cocktail strainer
+Ice tongs
+Ice scoop
+Channel Knife
+Wine stopper|bottle stopper
+Foil cutter
+Aerator
+Coffee scoop
+Tamper
+Milk frother|frother
+Matcha Whisk|chasen
+Sushi mat|bamboo mat|makisu
+Wok spatula|wok chuan|chuan
+Wok ladle|hoak
+Santoku|santoku knife
+Nakiri
+Boning knife
+Fillet knife
+Utility knife
+Tomato knife
+Clam knife
+Grapefruit knife
+Butter spreader
+Butter curler
+Fish scaler
+Seafood fork|cocktail fork|oyster fork|crab pick
+Escargot tongs|snail tongs
+Fondue fork
+Dessert fork
+Salad fork
+Dinner fork
+Dessert spoon
+Demitasse spoon|espresso spoon
+Iced tea spoon
+Sugar spoon
+Serving spoon
+Serving fork
+Slotted turner
+Sauce spoon
+Marrow spoon
+Caviar spoon
+Baby spoon
+Punch Ladle
+Gravy ladle
+Sugar tongs
+Cake tester
+Candy thermometer
+Oven thermometer
+Instant-read thermometer
+Cutting Mat
+Bowl scraper
+Spurtle
+Spoonula
+Tasting spoon
+Mixing spoon
+Molinillo
+Ulu|ulu knife
+Coconut scraper|coconut grater
+Chapati rolling pin|belan
+Hammer
+Screwdriver
+Wrench
+Pliers
+Saw|handsaw
+Tape measure
+Level
+Chisel
+File
+Hacksaw
+Crowbar|pry bar
+Clamp
+Vise
+Awl
+Trowel
+Shovel|spade
+Rake
+Hoe
+Pitchfork
+Axe|hatchet
+Pruning shears|pruners|secateurs
+Hedge clippers|hedge shears
+Loppers
+Wire cutters
+Tin snips
+Box Cutter
+Putty knife
+Plane|hand plane
+Allen wrench|hex key
+Socket wrench|ratchet
+Hand drill
+Staple gun
+Caulk gun
+Paint Scraper
+Paintbrush|paint brush
+Paint roller|roller
+Plunger
+Tweezers
+Pinking Shears
 """, ['Name a kitchen utensil or hand tool (nothing you plug in)'], FOOD)
 simple('mall', """
 Macy's|macys

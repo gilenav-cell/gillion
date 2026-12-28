@@ -2896,7 +2896,7 @@ Sander
 Awl
 Nail set|punch|center punch
 Nail puller|cats paw
-Hand plane|plane
+Hand plane|plane|planer|block plane
 Rasp
 Coping saw
 Hole saw
@@ -2931,6 +2931,104 @@ Epoxy|jb weld
 Threadlocker|loctite
 Tap and die
 Feeler gauge
+Phillips screwdriver|phillips head|phillips
+Box wrench|combination wrench|open-end wrench|box-end wrench
+Breaker Bar
+Extension|socket extension
+Precision screwdrivers|jeweler's screwdriver|jewelers screwdrivers
+Multi-bit screwdriver|6-in-1
+Outlet tester
+Fish tape
+Strap wrench
+Oil filter wrench
+Ruler|straightedge
+Protractor
+Scribe
+Inspection mirror
+Tweezers
+Keyhole saw|drywall saw|jab saw
+Back saw|miter saw|miter box
+Japanese saw|pull saw
+Bow saw
+Circular saw|skilsaw
+Reciprocating saw|sawzall
+Oscillating tool|multi-tool|multitool
+Grinder|angle grinder
+Spokeshave
+Drawknife
+Cold Chisel
+Crimper|crimping tool
+Pop rivets|rivets
+Cotter pins|cotter pin
+O-rings|o rings
+Hooks|picture hangers|picture hanging kit
+Wood filler|putty
+Sanding sponge
+Steel wool
+Rags|rag|shop towels
+Grease
+Silicone|caulk|sealant
+Liquid Nails|construction adhesive
+Gorilla Tape
+Dust mask|respirator|mask
+Ear plugs|ear protection|earmuffs|hearing protection
+Work light|trouble light|drop light
+Charger|battery charger
+Torpedo Level
+Laser level
+Line level
+Angle finder|bevel|sliding bevel|t-bevel
+Contour gauge
+Marking Gauge
+Taping knife|drywall knife|joint knife
+Grout Float
+Glass Cutter
+Linoleum Knife
+Staple Remover|staple puller
+Tack hammer
+Ball-peen hammer|ball peen hammer
+Claw hammer
+Sledgehammer|sledge|mini sledge
+Dead blow hammer|dead blow
+Framing hammer
+Hatchet
+Wedge
+Screw extractor|easy out
+Reamer
+Deburring tool
+Countersink|countersink bit
+Spade bit|paddle bit
+Forstner bit
+Masonry bit
+Step bit|unibit
+Auger bit
+Driver bits|screwdriver bits|bit set
+Bit holder|bit extension
+Chuck key
+Vise
+Hand drill|brace|brace and bit|eggbeater drill
+Push drill|yankee screwdriver
+Gimlet
+Bradawl
+Slip-joint Pliers|slip joint pliers
+Lineman's pliers|linemans pliers
+Snap ring pliers
+End nippers|nippers|end cutters
+Fencing pliers
+Bent-nose Pliers
+Hemostats|hemostat|forceps
+Pick set|picks|hook and pick set
+Sharpening Stone|whetstone
+Pocket knife|knife|jackknife
+Leatherman
+Swiss Army knife
+Spare Keys|keys
+Padlock|lock
+Manual|instruction manual|owner's manual
+Spare parts|spare fuses|fuse
+Band-Aids|bandages|first aid kit
+Tool tray|tray|organizer|parts organizer
+Bubble Level|spirit level
 """, ["Name something you'd find in a toolbox"], MIX)
 simple('appliance', """
 Refrigerator|fridge
