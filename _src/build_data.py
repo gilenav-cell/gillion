@@ -73,6 +73,7 @@ def rare(q, cat, kind, ds, valid_idx, minimum=4, soft=()):
     PROMPTS.append({'m': 'r', 'q': q, 'c': cat, 'kind': kind, 'ds': ds, 'a': ans})
     return True
 
+_DAILY_FROZEN_C = {'celebheight', 'cooktime', 'rings', 'lifespan', 'timeofday', 'vehlen', 'oscarwins', 'volts', 'deep', 'screensize'}
 def closest(q, cat, kind, ds, target, tstr, values, fmt, mode, scale):
     """values: {ei: [numbers]}; mode 'ratio' (scale = factor at which score hits 0) or 'abs'."""
     ans = []
@@ -86,6 +87,10 @@ def closest(q, cat, kind, ds, target, tstr, values, fmt, mode, scale):
             if best is None or err < best[0]:
                 best = (err, v)
         pts = max(5, min(99, round(100 * (1 - best[0]))))
+        # 27 Dec audit: far answers no longer all collapse to 5. Past 0.8 of the scale the score eases from 20 down to 5 at twice the scale,
+        # so a miss by a little more than the scale still beats a wild miss. The two Daily sets already played keep the old curve.
+        if best[0] > 0.8 and ds not in _DAILY_FROZEN_C:
+            pts = max(5, round(20 - (best[0] - 0.8) / 1.2 * 15))
         ans.append([ei, pts, fmt(best[1]), best[0]])
     ans.sort(key=lambda a: a[3])
     top = ans[0][3]
