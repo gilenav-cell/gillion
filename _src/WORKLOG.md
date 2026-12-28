@@ -948,3 +948,16 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - d_mnames 183, d_2010smovies 235, d_nfldefense 182, d_sitdown 151, d_africa 159. Day 7 'r' row set. (/tmp/day7.py pattern: head and foot of day_template.py + new add blocks.)
 - Subjects used now also: M names, 2010s movies, NFL defenders, sit-down restaurant chains, African animals. Letter-name questions: J and M used - space them out.
 - NEXT: day 8 (3 Jan) onward; 125 questions left.
+
+## RULE from Gil, 27 Dec 8:03pm: "Don't update me every time you complete a round"
+- Daily Rare batches: NO per-day report. Closing reply of a batch = one short line at most. Full report only when all 30 curated days
+  (through day 32 = 27 Jan) are done, or if something breaks or needs his decision. This overrides "report to Gil" in older stored prompts.
+- Scope told to Gil: narrowed Rare through 27 Jan (day 32). Days 3-7 done as of build 137.
+
+## Build 138 - Daily Rare day 8 (3 Jan)
+- d_2000ssongs 249, d_hitters 193, d_namerica 178, d_snlmen 108, d_cookout 139.
+- Used now also: 2000s songs, baseball hitters, North American animals, SNL men, cookout food.
+- IDEAS for coming days: names by letter (S, A, C, B - spaced out); movies before 1980; 2010s songs, 1970s songs; NBA forwards/centers;
+  soccer players; golfers; boxers/UFC; sitcoms 2000s/2010s; 90s cartoons; kids TV; Mexican restaurant order; desserts; cocktails;
+  animals of Australia/Asia; birds; large dog breeds; cities in NY / Ohio / Pennsylvania / Georgia / NC; foreign car brands; clothing brands.
+- Gil 8:04pm: "Just finished through 27th then we'll talk" -> finish day 32, then ONE report. 120 questions left (days 9-32).

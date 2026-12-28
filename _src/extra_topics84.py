@@ -4675,3 +4675,1049 @@ Beaver
 Skunk
 Red panda
 """)
+
+# ---- Day 8 ----
+_rare_turn('Name a hit song from the 2000s (2000 through 2009, the song title)', 'Music', 'd_2000ssongs', """
+Hey Ya!|hey ya
+Crazy in Love
+Yeah!|yeah
+In da Club|in the club
+Lose Yourself
+Mr. Brightside|mr brightside
+Since U Been Gone|since you been gone|since youve been gone
+Toxic
+Bye Bye Bye
+Umbrella
+Single Ladies|single ladies put a ring on it
+I Gotta Feeling|i got a feeling
+Poker Face
+Oops!... I Did It Again|oops i did it again
+Complicated
+Hot in Herre|hot in here
+Hollaback Girl
+Gold Digger
+SexyBack|sexy back
+Bad Romance
+Just Dance
+Irreplaceable
+Halo
+Beautiful
+Viva la Vida
+Clocks
+Yellow
+Seven Nation Army
+Boulevard of Broken Dreams
+American Idiot
+In the End
+Numb
+Bring Me to Life
+How You Remind Me
+Drop It Like It's Hot|drop it like its hot
+Get Low
+Low
+Stronger
+Jesus Walks
+Cry Me a River
+Rock Your Body
+It's Gonna Be Me|its gonna be me
+Dirrty|dirty
+Fighter
+Get the Party Started
+So What
+Sk8er Boi|skater boy|sk8er boy
+Girlfriend
+Because of You
+Behind These Hazel Eyes
+Breakaway
+Before He Cheats
+Jesus, Take the Wheel|jesus take the wheel
+Love Story
+You Belong with Me
+Teardrops on My Guitar
+Party in the U.S.A.|party in the usa
+The Climb|climb
+Fix You
+The Scientist|scientist
+Wake Me Up When September Ends
+Crawling
+Kryptonite
+Hanging by a Moment
+Drops of Jupiter
+Hey There Delilah
+Chasing Cars
+How to Save a Life
+You're Beautiful|youre beautiful
+Bad Day
+Unwritten
+Bubbly
+I'm Yours|im yours
+Apologize
+Bleeding Love
+No One
+Fallin'|fallin|falling
+If I Ain't Got You|if i aint got you
+We Belong Together
+Dilemma
+Hips Don't Lie|hips dont lie
+Whenever, Wherever|whenever wherever
+Promiscuous
+Maneater
+I'm Like a Bird|im like a bird
+Crazy
+Hey, Soul Sister|hey soul sister
+Use Somebody
+Sex on Fire
+Fireflies
+Tik Tok|tiktok
+Boom Boom Pow
+Where Is the Love?|where is the love
+Let's Get It Started|lets get it started
+My Humps
+Pump It
+Lean Back
+Ms. Jackson|ms jackson
+The Way You Move|way you move
+So Fresh, So Clean|so fresh so clean
+Stan
+The Real Slim Shady|real slim shady
+Without Me
+Mockingbird
+Candy Shop
+P.I.M.P.|pimp
+21 Questions
+Lollipop
+A Milli
+Live Your Life
+Whatever You Like
+Crank That (Soulja Boy)|crank that|soulja boy
+Buy U a Drink|buy you a drink
+Bartender
+Temperature
+Get Busy
+Gasolina
+Pon de Replay
+SOS
+Disturbia
+Don't Stop the Music|dont stop the music
+Burn
+U Got It Bad|you got it bad
+My Boo
+Let Me Love You
+So Sick
+Lose Control
+Work It
+Get Ur Freak On|get your freak on
+Family Affair
+No More Drama
+Survivor
+Bootylicious
+Independent Women
+Try Again
+Rock the Boat
+Foolish
+Always on Time
+I'm Real|im real
+Jenny from the Block
+Get Right
+Lady Marmalade
+Can't Get You Out of My Head|cant get you out of my head
+Music
+Hung Up
+All the Small Things
+The Middle|middle
+Sugar, We're Goin Down|sugar were going down|sugar were goin down
+Dance, Dance|dance dance
+Welcome to the Black Parade|black parade
+I Write Sins Not Tragedies
+Misery Business
+Teenage Dirtbag
+Stacy's Mom|stacys mom
+1985
+The Anthem|anthem
+Ocean Avenue
+Dirty Little Secret
+Move Along
+Gives You Hell
+Last Resort
+Chop Suey!|chop suey
+Butterfly
+It Wasn't Me|it wasnt me
+Angel
+Who Let the Dogs Out
+Thong Song
+Ride wit Me|ride with me
+Country Grammar
+Hot n Cold|hot and cold
+I Kissed a Girl
+Waking Up in Vegas
+Fergalicious
+Glamorous
+Big Girls Don't Cry|big girls dont cry
+London Bridge
+Don't Cha|dont cha
+Buttons
+Smack That
+Lonely
+Right Round
+Down
+Replay
+Whatcha Say
+Empire State of Mind
+99 Problems
+Izzo (H.O.V.A.)|izzo|hova
+Dirt Off Your Shoulder
+Big Pimpin'|big pimpin
+Beautiful Day
+Vertigo
+Clint Eastwood
+Feel Good Inc.|feel good inc
+Take Me Out
+Somebody Told Me
+When You Were Young
+Float On
+Maps
+Last Nite|last night
+Are You Gonna Be My Girl
+1234|1 2 3 4
+Paper Planes
+Kids
+Electric Feel
+Time to Pretend
+You Found Me
+Over My Head (Cable Car)|over my head|cable car
+Collide
+The Reason|reason
+Wherever You Will Go
+Here Without You
+Photograph
+Rockstar
+Far Away
+It's My Life|its my life
+Who Says You Can't Go Home|who says you cant go home
+Live Like You Were Dying
+Beer for My Horses
+Courtesy of the Red, White and Blue|courtesy of the red white and blue
+Where Were You (When the World Stopped Turning)|where were you
+Chicken Fried
+Need You Now
+Our Song
+Bless the Broken Road
+What Hurts the Most
+Life Is a Highway
+Paparazzi
+A Moment Like This|moment like this
+Check Yes Juliet
+Lifestyles of the Rich and Famous|lifestyles of the rich & famous
+Lip Gloss
+Run It!|run it
+Kiss Kiss
+Forever
+With You
+I Wanna Love You
+Shut Up and Drive
+Pocketful of Sunshine
+Love Song
+Mercy
+Rehab
+Valerie
+American Boy
+Chasing Pavements
+7 Things
+See You Again
+Burnin' Up|burnin up
+Year 3000
+Potential Breakup Song
+""", """
+Billie Jean
+Smells Like Teen Spirit
+Wannabe
+...Baby One More Time|baby one more time
+I Want It That Way
+No Scrubs
+Livin' la Vida Loca|livin la vida loca
+Uptown Funk
+Shake It Off
+Rolling in the Deep
+Call Me Maybe
+Old Town Road
+Blinding Lights
+Happy
+Firework
+California Gurls|california girls
+Party Rock Anthem
+Somebody That I Used to Know
+Royals
+Shape of You
+Despacito
+Bad Guy
+Thriller
+Don't Stop Believin'|dont stop believin|dont stop believing
+Bohemian Rhapsody
+Sweet Caroline
+Macarena
+Gangnam Style
+Baby
+Dynamite
+Just the Way You Are
+Genie in a Bottle
+Believe
+Waterfalls
+Wonderwall
+""")
+
+_rare_turn('Name a famous baseball hitter (a position player, not a pitcher)', SP, 'd_hitters', """
+Babe Ruth|ruth
+Derek Jeter|jeter
+Hank Aaron|aaron
+Aaron Judge|judge
+Shohei Ohtani|ohtani
+Mike Trout|trout
+Willie Mays|mays
+Barry Bonds|bonds
+Ken Griffey Jr.|griffey|ken griffey jr|ken griffey
+Mickey Mantle|mantle
+Jackie Robinson
+Lou Gehrig|gehrig
+Ted Williams
+Joe DiMaggio|dimaggio
+Albert Pujols|pujols
+Mookie Betts|mookie|betts
+Bryce Harper|harper
+Juan Soto|soto
+David Ortiz|big papi|ortiz
+Alex Rodriguez|a-rod|arod
+Ichiro Suzuki|ichiro
+Pete Rose
+Yogi Berra|yogi|berra
+Cal Ripken Jr.|cal ripken|ripken
+Tony Gwynn|gwynn
+Freddie Freeman|freeman
+Chipper Jones|chipper
+Sammy Sosa|sosa
+Mark McGwire|mcgwire
+Ty Cobb|cobb
+Roberto Clemente|clemente
+Reggie Jackson|mr october
+Stan Musial|musial
+Johnny Bench|bench
+Mike Piazza|piazza
+Frank Thomas|big hurt
+Manny Ramirez|manny
+Miguel Cabrera|miggy|cabrera
+Vladimir Guerrero Jr.|vlad jr|vladimir guerrero jr|vlad guerrero jr
+Vladimir Guerrero|vlad guerrero
+Ronald Acuna Jr.|ronald acuña jr|acuna|ronald acuna
+Fernando Tatis Jr.|tatis|fernando tatis
+Jose Altuve|altuve
+Bobby Witt Jr.|bobby witt|witt
+Francisco Lindor|lindor
+Pete Alonso|alonso|polar bear
+Kyle Schwarber|schwarber
+Cal Raleigh|raleigh|big dumper
+Elly De La Cruz|elly|de la cruz
+Julio Rodriguez|j-rod|julio
+Gunnar Henderson|gunnar
+Corey Seager|seager
+Trea Turner
+Manny Machado|machado
+Nolan Arenado|arenado
+Paul Goldschmidt|goldschmidt|goldy
+Jose Ramirez
+Rafael Devers|devers
+Yordan Alvarez|yordan
+Kyle Tucker
+Giancarlo Stanton|stanton
+Joey Votto|votto
+Buster Posey|posey
+Yadier Molina|yadi|molina
+Ivan Rodriguez|pudge|pudge rodriguez
+Joe Mauer|mauer
+Adrian Beltre|beltre
+Robinson Cano|cano
+Dustin Pedroia|pedroia
+Chase Utley|utley
+Ryan Howard
+Jimmy Rollins|rollins
+David Wright
+Jose Reyes
+Carlos Beltran|beltran
+Andruw Jones
+Jim Thome|thome
+Jeff Bagwell|bagwell
+Craig Biggio|biggio
+Larry Walker
+Todd Helton|helton
+Edgar Martinez
+Wade Boggs|boggs
+George Brett|brett
+Mike Schmidt|schmidt
+Rickey Henderson|rickey
+Ozzie Smith|ozzie|wizard of oz
+Ryne Sandberg|sandberg|ryno
+Kirby Puckett|puckett
+Don Mattingly|mattingly|donnie baseball
+Dave Winfield|winfield
+Eddie Murray
+Rod Carew|carew
+Carl Yastrzemski|yaz|yastrzemski
+Frank Robinson
+Brooks Robinson
+Ernie Banks|banks|mr cub
+Harmon Killebrew|killebrew
+Willie McCovey|mccovey
+Willie Stargell|stargell|pops
+Joe Morgan
+Thurman Munson|munson
+Carlton Fisk|fisk
+Gary Carter
+Dale Murphy
+Darryl Strawberry|strawberry
+Jose Canseco|canseco
+Bo Jackson
+Kirk Gibson
+Will Clark
+Fred McGriff|mcgriff|crime dog
+Juan Gonzalez
+Albert Belle|belle
+Mo Vaughn
+Nomar Garciaparra|nomar|garciaparra
+Bernie Williams
+Jorge Posada|posada
+Paul O'Neill|paul oneill
+Tino Martinez
+Hideki Matsui|matsui|godzilla
+Johnny Damon|damon
+Jason Giambi|giambi
+Gary Sheffield|sheffield
+Rafael Palmeiro|palmeiro
+Roberto Alomar|alomar
+Barry Larkin|larkin
+Tim Raines|raines
+Andre Dawson|dawson|the hawk
+Jim Rice
+Roger Maris|maris
+Duke Snider|snider
+Roy Campanella|campanella|campy
+Honus Wagner|wagner
+Rogers Hornsby|hornsby
+Jimmie Foxx|foxx
+Mel Ott|ott
+Hank Greenberg|greenberg
+Shoeless Joe Jackson|shoeless joe|joe jackson
+Josh Gibson
+Tris Speaker|speaker
+Pee Wee Reese|reese
+Phil Rizzuto|rizzuto|scooter
+Christian Yelich|yelich
+Cody Bellinger|bellinger
+Anthony Rizzo|rizzo
+Kris Bryant|bryant
+Javier Baez|baez|javy baez
+Josh Donaldson|donaldson
+Andrew McCutchen|mccutchen|cutch
+Matt Olson
+Austin Riley
+Ozzie Albies|albies
+Marcell Ozuna|ozuna
+J.D. Martinez|jd martinez
+Xander Bogaerts|bogaerts
+Carlos Correa|correa
+Alex Bregman|bregman
+George Springer|springer
+Bo Bichette|bichette
+Adley Rutschman|rutschman
+Corbin Carroll
+Ketel Marte
+Salvador Perez|salvy
+Luis Arraez|arraez
+Steven Kwan|kwan
+Pete Crow-Armstrong|pca|pete crow armstrong
+Jackson Chourio|chourio
+James Wood
+Riley Greene
+Nick Kurtz|kurtz
+Evan Longoria|longoria
+Prince Fielder
+Cecil Fielder
+Josh Hamilton
+Ryan Braun|braun
+Matt Kemp|kemp
+Adrian Gonzalez
+Mark Teixeira|teixeira
+Curtis Granderson|granderson
+Torii Hunter
+Jim Edmonds|edmonds
+Scott Rolen|rolen
+Lance Berkman|berkman
+Miguel Tejada|tejada
+Alfonso Soriano|soriano
+Carlos Delgado|delgado
+Paul Konerko|konerko
+Magglio Ordonez
+Grady Sizemore|sizemore
+Victor Martinez
+Nelson Cruz
+Jose Bautista|joey bats|bautista
+Edwin Encarnacion|encarnacion
+""", """
+Nolan Ryan
+Clayton Kershaw|kershaw
+Cy Young
+Randy Johnson
+Sandy Koufax|koufax
+Mariano Rivera|rivera
+Roger Clemens|clemens
+Greg Maddux|maddux
+Pedro Martinez|pedro
+Justin Verlander|verlander
+Max Scherzer|scherzer
+Paul Skenes|skenes
+Gerrit Cole
+Jacob deGrom|degrom
+Tom Seaver|seaver
+Bob Gibson
+Satchel Paige|paige
+CC Sabathia|sabathia
+Roy Halladay|halladay
+John Smoltz|smoltz
+Tom Glavine|glavine
+Dwight Gooden|gooden
+Tarik Skubal|skubal
+Chris Sale
+Madison Bumgarner|bumgarner
+Tom Brady
+Michael Jordan
+""")
+
+_rare_turn('Name a wild animal that lives in North America', SCI, 'd_namerica', """
+Black bear|bear
+Deer|white-tailed deer|whitetail|white tailed deer|mule deer
+Bald eagle|eagle
+Moose
+Wolf|gray wolf|grey wolf
+Bison|buffalo|american bison
+Grizzly bear|grizzly|brown bear
+Coyote
+Raccoon
+Squirrel|gray squirrel
+Mountain lion|cougar|puma
+Beaver
+Skunk
+Elk
+Fox|red fox
+Rabbit|cottontail|bunny
+Alligator|american alligator|gator
+Rattlesnake|rattler
+Opossum|possum
+Bobcat
+Wild turkey|turkey
+Chipmunk
+Groundhog|woodchuck
+Polar bear
+Caribou|reindeer
+Prairie dog
+Porcupine
+Armadillo
+Canada goose|goose|canadian goose
+Duck|mallard
+Bighorn sheep|bighorn
+Mountain goat
+Pronghorn|pronghorn antelope
+Lynx|canada lynx
+Otter|river otter|sea otter
+Manatee
+Walrus
+Wolverine
+Badger
+Mink
+Weasel
+Marten|pine marten
+Fisher|fisher cat
+Muskrat
+Bat
+Mole
+Mouse|field mouse
+Rat
+Gopher
+Marmot
+Pika
+Javelina|peccary
+Jaguar
+Ocelot
+Coati|coatimundi
+Ringtail|ringtail cat
+Gila monster
+Horned lizard|horny toad|horned toad
+Iguana
+Snapping turtle|turtle
+Box turtle
+Desert tortoise|tortoise
+Bullfrog|frog
+Copperhead
+Cottonmouth|water moccasin
+Coral snake
+Garter snake|snake
+Kingsnake|king snake
+Crocodile|american crocodile
+California condor|condor
+Golden eagle
+Hawk|red-tailed hawk|red tailed hawk
+Osprey
+Peregrine falcon|falcon
+Owl|great horned owl|barn owl
+Snowy owl
+Cardinal
+Blue jay
+Robin
+Crow
+Raven
+Woodpecker
+Hummingbird
+Roadrunner
+Pelican
+Heron|great blue heron
+Sandhill crane|crane
+Whooping crane
+Loon
+Puffin
+Quail
+Pheasant
+Grouse
+Wild horse|mustang
+Feral hog|wild boar|wild hog|wild pig
+Black-footed ferret|black footed ferret|ferret
+Kit fox
+Gray fox|grey fox
+Arctic fox
+Musk ox|muskox
+Dall sheep
+Seal|harbor seal
+Sea lion
+Orca|killer whale
+Whale|gray whale|humpback whale|humpback
+Salmon
+Trout
+Bass
+Catfish
+Monarch butterfly|butterfly|monarch
+Firefly|lightning bug
+Tarantula
+Scorpion
+Black widow|spider
+Bumblebee|bee
+Cicada
+Mosquito
+Tick
+Flying squirrel
+Nutria
+Chickadee
+Mourning dove|dove
+Pigeon
+Seagull|gull
+Vulture|turkey vulture|buzzard
+Mockingbird
+Oriole
+Goldfinch
+Bluebird
+Swan|trumpeter swan
+Wood duck
+Jackrabbit|jack rabbit|hare
+Snowshoe hare
+Kodiak bear
+Florida panther|panther
+Red wolf
+Key deer
+Sea turtle|loggerhead
+Dolphin|bottlenose dolphin
+Shark
+Lobster
+Crab|blue crab
+Crawfish|crayfish
+Salamander|hellbender
+Newt
+Toad
+Lizard|anole|gecko
+Chuckwalla
+Sidewinder
+Bull snake|gopher snake
+Rat snake|black snake
+Hognose snake
+Sparrow
+Wren
+Finch
+Starling
+Grackle
+Red-winged blackbird|blackbird
+Magpie
+Kingfisher
+Egret
+Ibis
+Roseate spoonbill|spoonbill
+Flamingo
+Cormorant
+Kestrel
+Shrew
+Vole
+Lemming
+Ground squirrel
+Kangaroo rat
+Pack rat|woodrat
+Ermine|stoat
+Narwhal
+Beluga|beluga whale
+Bowhead whale
+Harp seal
+Elephant seal
+""", """
+Lion
+Tiger
+Elephant
+Giraffe
+Zebra
+Kangaroo
+Koala
+Panda|giant panda
+Gorilla
+Hippopotamus|hippo
+Rhinoceros|rhino
+Cheetah
+Hyena
+Penguin
+Camel
+Sloth
+Llama
+Orangutan
+Chimpanzee|chimp
+Meerkat
+Komodo dragon
+Platypus
+Toucan
+Lemur
+Anaconda
+Ostrich
+Emu
+Wildebeest
+Leopard
+Yak
+Monkey
+Wombat
+Capybara
+Warthog
+Cobra
+""")
+
+_rare_turn('Name a man who has been a cast member on Saturday Night Live', POP, 'd_snlmen', """
+Will Ferrell|ferrell
+Adam Sandler|sandler
+Eddie Murphy
+Chris Farley|farley
+Bill Murray|murray
+Kenan Thompson|kenan
+Pete Davidson|pete
+Jimmy Fallon|fallon
+Andy Samberg|samberg
+Dan Aykroyd|aykroyd
+John Belushi|belushi
+Chevy Chase|chevy
+Mike Myers|myers
+Dana Carvey|carvey
+Chris Rock
+David Spade|spade
+Phil Hartman|hartman
+Bill Hader|hader
+Jason Sudeikis|sudeikis
+Seth Meyers
+Colin Jost|jost
+Michael Che|che
+Tracy Morgan
+Norm Macdonald|norm
+Will Forte|forte
+Fred Armisen|armisen
+Bowen Yang
+Darrell Hammond|hammond
+Kevin Nealon|nealon
+Jon Lovitz|lovitz
+Rob Schneider|schneider
+Tim Meadows|meadows
+Chris Kattan|kattan
+Colin Quinn
+Jim Breuer|breuer
+Horatio Sanz|sanz
+Chris Parnell|parnell
+Taran Killam|killam
+Bobby Moynihan|moynihan
+Jay Pharoah|pharoah
+Beck Bennett
+Kyle Mooney|mooney
+Mikey Day
+Alex Moffat|moffat
+Chris Redd
+Andrew Dismukes|dismukes
+James Austin Johnson|jaj
+Marcello Hernandez|marcello
+Michael Longfellow|longfellow
+Devon Walker
+Martin Short
+Billy Crystal|crystal
+Christopher Guest
+Harry Shearer|shearer
+Robert Downey Jr.|rdj|robert downey jr
+Ben Stiller|stiller
+Damon Wayans
+Joe Piscopo|piscopo
+Tim Kazurinsky|kazurinsky
+Garrett Morris
+Al Franken|franken
+Dennis Miller
+Jim Belushi|james belushi
+Gilbert Gottfried|gottfried
+Anthony Michael Hall
+Randy Quaid|quaid
+Mark McKinney|mckinney
+Jay Mohr|mohr
+Michael McKean|mckean
+Chris Elliott
+Tim Robinson
+Finesse Mitchell
+Rob Riggle|riggle
+Jerry Minor
+Dean Edwards
+Jeff Richards
+Paul Brittain
+Brooks Wheelan|wheelan
+John Milhiser
+Mike O'Brien|mike obrien
+Jon Rudnitsky|rudnitsky
+Luke Null
+Brian Doyle-Murray|brian doyle murray
+Don Novello|father guido sarducci
+Tom Davis
+Paul Shaffer|shaffer
+Robert Smigel|smigel
+A. Whitney Brown|a whitney brown
+Rich Hall
+Brad Hall
+Gary Kroeger|kroeger
+Tony Rosato|rosato
+Charles Rocket
+Terry Sweeney
+Ben Marshall
+Kam Patterson
+Tommy Brennan
+Emil Wakim|wakim
+Aristotle Athari|athari
+David Koechner|koechner
+Fred Wolf
+Dan Vitale
+Matthew Laurance
+George Coe
+Michael O'Donoghue|michael odonoghue
+Peter Aykroyd
+Jim Downey
+Jeremy Culhane
+""", """
+Kevin Hart
+Dave Chappelle|chappelle
+Jerry Seinfeld|seinfeld
+Jim Carrey|carrey
+Steve Martin
+Alec Baldwin|baldwin
+Tom Hanks
+John Mulaney|mulaney
+Conan O'Brien|conan
+Larry David
+Robin Williams
+Steve Carell|carell
+Stephen Colbert|colbert
+Jack Black
+Kristen Wiig|wiig
+Tina Fey
+Amy Poehler|poehler
+Maya Rudolph
+Kate McKinnon|mckinnon
+Justin Timberlake|timberlake
+Paul Rudd
+Zach Galifianakis|galifianakis
+Keegan-Michael Key|keegan michael key
+Jordan Peele|peele
+Bob Odenkirk|odenkirk
+Seth Rogen|rogen
+Jonah Hill
+Shane Gillis|gillis
+Jon Stewart
+Matt Damon
+""")
+
+_rare_turn('Name something served at a backyard cookout or barbecue', FOOD, 'd_cookout', """
+Hamburgers|burgers|burger|hamburger|cheeseburger|cheeseburgers
+Hot dogs|hot dog|hotdogs|hotdog
+Ribs|bbq ribs|baby back ribs
+Corn on the cob|corn
+Potato salad
+Baked beans|beans
+Coleslaw|cole slaw|slaw
+Watermelon
+Chips|potato chips
+Grilled chicken|chicken|bbq chicken|barbecue chicken
+Steak|steaks
+Bratwurst|brats|brat
+Beer
+Pulled pork
+Brisket
+Mac and cheese|macaroni and cheese
+Pasta salad
+Lemonade
+Soda|pop|coke
+Sweet tea|iced tea|ice tea
+S'mores|smores
+Kebabs|kabobs|shish kebab|kebab|skewers
+Sausage|sausages|italian sausage
+Deviled eggs
+Macaroni salad
+Fruit salad|fruit
+Cornbread
+Pickles
+Ketchup
+Mustard
+Relish
+Buns|hamburger buns|hot dog buns
+Cheese
+Lettuce
+Tomato|tomatoes
+Onion|onions
+Dip|chips and dip
+Guacamole
+Salsa|chips and salsa
+Wings|chicken wings
+Shrimp|grilled shrimp
+Salmon|grilled salmon|fish
+Veggie burger|veggie burgers
+Turkey burger|turkey burgers
+Grilled vegetables|grilled veggies|veggies|vegetables
+Pineapple|grilled pineapple
+Peppers|bell peppers
+Zucchini
+Asparagus
+Baked potato|baked potatoes|potatoes
+Sweet potato|sweet potatoes
+Onion rings
+Green beans
+Collard greens|greens
+Cucumber salad
+Caprese salad|caprese
+Salad|green salad|garden salad
+Jell-O|jello
+Ice cream
+Popsicles|popsicle
+Pie|apple pie
+Brownies
+Cookies
+Cupcakes
+Cake
+Cobbler|peach cobbler
+Banana pudding
+Strawberry shortcake
+Water|bottled water
+Margaritas|margarita
+Wine
+Hard seltzer|white claw|seltzer
+Sangria
+Punch
+Kool-Aid|kool aid
+Juice boxes|juice
+Tri-tip|tri tip
+Lamb chops|lamb
+Pork chops
+Chili
+Hush puppies
+Texas toast|garlic bread
+Rolls|dinner rolls|bread
+Barbecue sauce|bbq sauce
+Hot sauce
+Mayonnaise|mayo
+Ranch|ranch dressing
+Sliders
+Hot links
+Kielbasa
+Burnt ends
+Smoked turkey|turkey legs|turkey leg
+Drumsticks|chicken legs|chicken thighs
+Elote|mexican street corn|street corn
+Grilled peaches|peaches
+Queso
+Seven-layer dip|7 layer dip|seven layer dip
+Veggie tray|vegetable tray|crudites
+Cheese and crackers|crackers
+Pigs in a blanket
+Jalapeno poppers|jalapeño poppers
+Lobster
+Clams|clambake
+Oysters
+Crab|crab legs
+Crawfish|crawfish boil
+Tacos|carne asada
+Portobello mushrooms|mushrooms|portobello
+Tofu
+Ambrosia|ambrosia salad
+Broccoli salad
+Three-bean salad|three bean salad|bean salad
+Cocktails|mixed drinks
+Whiskey|bourbon
+Tequila
+Root beer|root beer floats
+Arnold Palmer
+Strawberries
+Grapes
+Cantaloupe|melon
+Cherries
+Blueberries
+Trifle
+Cheesecake
+Rice Krispies treats|rice krispie treats
+Lemon bars
+Ice|cooler
+French fries|fries
+Tater tots
+Fried chicken
+Fried fish|fish fry|catfish
+Pulled chicken
+Smoked sausage
+Bologna|smoked bologna
+Hummus
+Spinach dip
+Pretzels
+Popcorn
+Nachos
+""", """
+Sushi
+Soup
+Lasagna
+Pancakes
+Cereal
+Spaghetti
+Oatmeal
+Ramen
+Pot roast
+Eggs Benedict
+Waffles
+Fried rice
+Pho
+Meatloaf
+Toast
+Bagel
+Omelet|omelette
+Stir fry
+Curry
+Dumplings
+Chicken noodle soup
+French toast
+Thanksgiving turkey
+Stuffing
+Gravy
+Cranberry sauce
+Pumpkin pie
+Egg rolls
+Coffee
+Pizza
+Burrito
+""")
