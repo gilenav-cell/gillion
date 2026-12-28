@@ -246,6 +246,253 @@ Ari Lennox
 Coco Jones
 Muni Long
 Tems
+Brent Faiyaz|faiyaz
+Leon Thomas
+Tyla
+Snoh Aalegra
+Ledisi
+K. Michelle|k michelle
+Tamar Braxton
+Kelly Price
+Faith Evans
+Deborah Cox
+Tamia
+Mya|mýa
+Amerie
+Tweet
+Christina Milian
+Cassie
+Teyana Taylor
+Tinashe
+Chloe Bailey|chloe|chloe x halle|halle bailey
+Normani
+Michelle Williams
+LeToya Luckett|letoya
+Janelle Monae|janelle monáe
+Angie Stone
+Macy Gray
+Corinne Bailey Rae
+Estelle
+Leela James
+Syleena Johnson
+Lalah Hathaway
+Chrisette Michele
+Marsha Ambrosius
+Melanie Fiona
+Elle Varner
+Sevyn Streeter
+Dawn Richard
+Kelis
+Nivea
+Olivia
+Truth Hurts
+Blu Cantrell|cantrell
+Tatyana Ali
+Shanice
+Karyn White
+Jody Watley
+Stephanie Mills
+Regina Belle
+Miki Howard
+Angela Winbush
+Cherrelle
+Evelyn "Champagne" King|evelyn champagne king|evelyn king
+Teena Marie|lady t
+Phyllis Hyman
+Deniece Williams
+Dionne Warwick
+Nancy Wilson
+Betty Wright
+Millie Jackson
+Denise LaSalle
+Ruth Brown
+LaVern Baker
+Irma Thomas
+Carla Thomas
+Mavis Staples|the staple singers|staple singers
+Tammi Terrell
+Kim Weston
+Brenda Holloway
+The Velvelettes
+Junior Walker|jr. walker|jr walker & the all stars
+Edwin Starr|starr
+Jimmy Ruffin
+David Ruffin|ruffin
+Eddie Kendricks|kendricks
+Dennis Edwards
+Billy Preston|preston
+Bobby Womack|womack
+Johnnie Taylor
+Tyrone Davis
+Z.Z. Hill|zz hill
+Clarence Carter
+Percy Sledge|sledge
+Solomon Burke
+Joe Tex
+Don Covay
+Eddie Floyd
+William Bell
+Rufus Thomas
+Booker T. & the M.G.'s|booker t and the mgs|booker t
+The Bar-Kays|bar kays
+Archie Bell & the Drells|archie bell and the drells
+The Delfonics|delfonics
+The Chi-Lites|chi lites
+The Dramatics|dramatics
+The Manhattans|manhattans
+The Whispers|whispers
+The Dells|dells
+The Impressions|impressions
+Harold Melvin & the Blue Notes|harold melvin and the blue notes|the blue notes
+Blue Magic
+The Main Ingredient|main ingredient
+The Intruders|intruders
+The Moments|ray goodman and brown
+The Persuaders|persuaders
+Tavares
+The Sylvers|sylvers
+DeBarge|debarge|el debarge
+Switch
+Shalamar
+Atlantic Starr
+Midnight Star
+The S.O.S. Band|sos band
+The Gap Band|gap band|charlie wilson
+Cameo
+Con Funk Shun
+Lakeside
+The Dazz Band|dazz band
+Zapp|zapp and roger|roger troutman
+Ready for the World
+Force MDs|force m.d.s
+The Deele|deele
+After 7
+Tony! Toni! Tone!|tony toni tone|raphael saadiq
+Guy|teddy riley
+Hi-Five|hi five
+Troop
+Today
+Riff
+Silk
+Shai
+H-Town|h town
+Intro
+Portrait
+Jade
+Brownstone
+Zhane|zhané
+Total
+702
+Blaque
+Changing Faces
+Allure
+Kut Klose
+Next
+Ideal
+Profyle
+Ruff Endz
+Lucy Pearl
+Floetry
+Groove Theory
+Les Nubians
+Zap Mama
+Soul II Soul|soul 2 soul
+Loose Ends
+Five Star
+Imagination
+Omar
+Lynden David Hall
+Craig David
+Jay Sean
+Taio Cruz
+Lemar
+Beverley Knight
+Gabrielle
+Des'ree|desree
+Mica Paris
+Shola Ama
+Jamelia
+Ms. Dynamite|ms dynamite
+Emeli Sande|emeli sandé
+Jorja Smith
+Mahalia
+Ella Eyre
+Raye
+Cleo Sol
+Sault
+Michael Kiwanuka|kiwanuka
+Sampha
+Thundercat
+Steve Lacy
+Durand Jones|durand jones & the indications
+Black Pumas
+Gary Clark Jr.|gary clark jr
+Eric Benet|eric benét
+Carl Thomas
+Case
+Jon B.|jon b
+Donell Jones
+Avant
+Jaheim
+Bilal
+Dwele
+Raheem DeVaughn|devaughn
+Anthony Hamilton
+Lyfe Jennings
+Robin Thicke|thicke
+Bobby V|bobby valentino
+Lloyd
+J. Holiday|j holiday
+Pleasure P
+Ray J
+Marques Houston
+Sammie
+Mishon
+August Alsina|alsina
+Jacquees
+Ty Dolla $ign|ty dolla sign
+PartyNextDoor|partynextdoor|party next door
+6lack|black
+Eric Bellinger|bellinger
+Tory Lanez
+Jeremih
+Kevin Ross
+Johnny Gill
+Ralph Tresvant|tresvant
+Al B. Sure!|al b sure
+Christopher Williams
+Glenn Jones
+Freddie Jackson
+Jeffrey Osborne|osborne
+Peabo Bryson
+James Ingram
+Howard Hewett
+Alexander O'Neal|alexander oneal
+Aaron Hall
+Montell Jordan|montell
+Mark Morrison
+Tevin Campbell
+Jesse Powell
+Kenny Lattimore
+Rahsaan Patterson
+Van Hunt
+Jon Batiste|batiste
+Kem
+Will Downing
+Gerald Levert|levert
+Eddie Levert
+Glenn Lewis
+Calvin Richardson
+Urban Mystic
+Mario Winans|winans
+BeBe Winans|cece winans|bebe and cece winans
+Kirk Franklin
+Yolanda Adams
+Mary Mary
+Smokie Norful
+Tye Tribbett
+Tasha Cobbs|tasha cobbs leonard
+Fred Hammond
 """, """
 Taylor Swift
 Elvis Presley|elvis

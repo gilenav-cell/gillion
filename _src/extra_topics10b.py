@@ -1300,6 +1300,169 @@ Paula Abdul
 Cyndi Lauper
 Diana Ross
 Donna Summer
+Paul McCartney|mccartney
+John Lennon|lennon
+Frank Sinatra|sinatra
+Rod Stewart
+Sting
+Bruce Springsteen|springsteen
+Neil Diamond
+Barry Manilow|manilow
+Aretha Franklin|aretha
+Amy Winehouse|winehouse
+Post Malone|posty
+Bad Bunny
+Gloria Estefan|estefan
+Annie Lennox|lennox
+Bryan Adams
+Rick Astley|astley
+Seal
+Lenny Kravitz|kravitz
+Norah Jones
+Sade
+Enya
+Bjork|björk
+Kate Bush
+Stevie Nicks|nicks
+Carole King
+James Taylor
+Paul Simon
+Linda Ronstadt|ronstadt
+Bette Midler|midler
+Tom Jones
+Dionne Warwick|warwick
+Luther Vandross|vandross|luther
+Frank Ocean
+Pharrell Williams|pharrell
+Hozier
+Noah Kahan
+Jung Kook|jungkook
+Rosé|rose from blackpink
+Lisa|lisa from blackpink|lalisa
+Jennie|jennie kim
+Jimin
+Tyla
+Laufey
+Alex Warren
+Sombr
+Raye
+Kali Uchis
+Karol G
+Selena|selena quintanilla
+Marc Anthony
+Luis Fonsi|fonsi
+J Balvin|balvin
+Daddy Yankee
+Maluma
+Kelly Rowland|rowland
+Nicole Scherzinger|scherzinger
+Adam Lambert
+Clay Aiken|aiken
+Jennifer Hudson|jhud
+Fantasia|fantasia barrino
+Carrie Underwood|underwood
+Shania Twain|shania
+LeAnn Rimes|rimes
+Joe Jonas
+Nick Carter
+Bobby Brown
+Debbie Gibson|deborah gibson
+Tiffany
+Belinda Carlisle|carlisle
+Pat Benatar|benatar
+Billy Idol
+Peter Gabriel
+Richard Marx
+Michael Bolton|bolton
+Sinead O'Connor|sinéad o'connor|sinead oconnor
+Tracy Chapman
+Fiona Apple
+Tori Amos
+Dido
+Duffy
+Lily Allen
+James Blunt|blunt
+George Ezra|ezra
+James Arthur
+Olly Murs|murs
+Jess Glynne|glynne
+Anne-Marie|anne marie
+Alessia Cara|cara
+Julia Michaels
+Hailee Steinfeld|steinfeld
+Dove Cameron
+Melanie Martinez
+Kim Petras|petras
+Marina|marina and the diamonds|marina diamandis
+Tinashe
+Kehlani
+H.E.R.|her|gabi wilson
+Jhene Aiko|jhené aiko
+Summer Walker
+Victoria Monet|victoria monét
+Janelle Monae|janelle monáe|monae
+Solange|solange knowles
+Lauryn Hill
+Erykah Badu|badu
+Miguel
+Giveon
+Daniel Caesar
+Steve Lacy
+Dominic Fike|fike
+Joji
+Lauv
+Bazzi
+Andy Grammer|grammer
+Gavin DeGraw|degraw
+Rob Thomas
+Adam Levine|levine
+Mika
+Gotye
+Passenger
+Owl City|adam young
+Austin Mahone|mahone
+Cody Simpson
+JoJo Siwa|jojo siwa
+Noah Cyrus
+Rachel Platten|platten
+Christina Perri|perri
+Ingrid Michaelson
+Regina Spektor|spektor
+Feist
+KT Tunstall|tunstall
+Emeli Sande|emeli sandé|sande
+Paloma Faith
+Pixie Lott
+Cher Lloyd
+Ella Henderson
+Birdy
+Florence Welch|florence
+Phoebe Bridgers|bridgers
+Clairo
+Mitski
+Girl in Red
+Beabadoobee
+Lizzy McAlpine|mcalpine
+Maisie Peters
+Holly Humberstone|humberstone
+Olivia Dean
+Lola Young
+Griff
+PinkPantheress|pink pantheress
+Jessie Murph|murph
+Nessa Barrett
+Stephen Sanchez
+JVKE
+David Kushner|kushner
+Myles Smith
+Djo|joe keery
+Role Model
+Omar Apollo
+Rex Orange County
+The Kid Laroi|kid laroi|laroi
+Tones and I|tones & i
+Vance Joy
+Dean Lewis
 Barbra Streisand
 Olivia Newton-John
 John Mayer
@@ -1353,6 +1516,280 @@ Kylie Minogue
 Robbie Williams
 Robyn
 Natalie Imbruglia
+Dean Martin
+Sammy Davis Jr.|sammy davis jr|sammy davis
+Nat King Cole
+Bing Crosby|crosby
+Perry Como|como
+Andy Williams
+Johnny Mathis|mathis
+Bobby Darin|darin
+Paul Anka|anka
+Neil Sedaka|sedaka
+Frankie Avalon|avalon
+Fabian
+Ricky Nelson|rick nelson
+Pat Boone|boone
+Connie Francis
+Brenda Lee
+Lesley Gore|gore
+Dusty Springfield
+Petula Clark
+Engelbert Humperdinck|engelbert
+Tony Bennett|bennett
+Carly Simon
+Karen Carpenter
+Helen Reddy|reddy
+Roberta Flack|flack
+Liza Minnelli|liza
+Judy Garland|garland
+Doris Day
+Peggy Lee
+Rosemary Clooney
+Art Garfunkel|garfunkel
+Cat Stevens|yusuf
+Harry Nilsson|nilsson
+Gilbert O'Sullivan|gilbert osullivan
+Leo Sayer|sayer
+Andy Gibb
+Barry Gibb
+Shaun Cassidy
+David Cassidy
+Donny Osmond|donny
+Marie Osmond
+Leif Garrett
+Bobby Sherman
+Rick Springfield
+Robert Palmer
+Steve Winwood|winwood
+Kim Carnes|carnes
+Laura Branigan|branigan
+Sheena Easton|easton
+Irene Cara
+Deniece Williams
+Taylor Dayne|dayne
+Lisa Stansfield|stansfield
+Jody Watley|watley
+Karyn White
+Vanessa Williams
+Terence Trent D'Arby|terence trent darby
+Peabo Bryson
+James Ingram|ingram
+Anita Baker
+Chaka Khan|chaka
+Natalie Cole
+Gladys Knight
+Patti LaBelle|labelle
+Tevin Campbell
+Jon Secada|secada
+Sophie B. Hawkins|sophie b hawkins
+Des'ree|desree
+Gabrielle
+Amy Grant
+Martika
+Samantha Mumba|mumba
+Billie Piper
+Willa Ford
+Mya|mýa
+Christina Milian|milian
+Amerie
+Keyshia Cole
+Cassie
+Kelis
+Mario
+Omarion
+Trey Songz|songz
+Jeremih
+Akon
+Sean Kingston
+Iyaz
+Jay Sean
+Taio Cruz|cruz
+Craig David
+Daniel Bedingfield
+Will Young
+Gareth Gates
+Shayne Ward
+Amy Macdonald
+Lenka
+Raven-Symone|raven symone|raven-symoné
+Vanessa Hudgens|hudgens
+Ashley Tisdale|tisdale
+Corbin Bleu
+Drake Bell
+JC Chasez|chasez
+Jordan Knight
+Joey McIntyre
+Ronan Keating|keating
+Gary Barlow|barlow
+Geri Halliwell|geri horner|ginger spice
+Mel C|melanie c|melanie chisholm
+Emma Bunton|bunton
+Victoria Beckham
+Cheryl|cheryl cole
+Julio Iglesias
+Luis Miguel
+Juan Gabriel
+Jose Jose|josé josé
+Chayanne
+Alejandro Sanz|sanz
+Pablo Alboran|pablo alborán
+Sebastian Yatra|sebastián yatra|yatra
+Camilo
+Rauw Alejandro|rauw
+Ozuna
+Nicky Jam
+Romeo Santos
+Prince Royce|royce
+Natti Natasha
+Danna Paola|danna
+Belinda
+Lali|lali esposito
+Tini|tini stoessel
+Aitana
+Gloria Trevi|trevi
+Thalia|thalía
+Paulina Rubio
+Anitta
+Becky G
+Juanes
+Stromae
+Angele|angèle
+Loreen
+Conchita Wurst|conchita
+Mahmood
+Laura Pausini|pausini
+Eros Ramazzotti|ramazzotti
+Andrea Bocelli|bocelli
+Nena
+Falco
+Kim Wilde
+Samantha Fox
+Suzanne Vega|vega
+Natalie Merchant|merchant
+Liz Phair|phair
+Paula Cole
+Lisa Loeb|loeb
+Joan Osborne
+Meredith Brooks
+Macy Gray
+Corinne Bailey Rae
+Estelle
+India.Arie|india arie
+Jill Scott
+Ruben Studdard|studdard
+David Archuleta|archuleta
+David Cook
+Kris Allen
+Phillip Phillips
+Katharine McPhee|mcphee
+Susan Boyle|boyle
+Charlotte Church
+Alexandra Burke
+Freya Ridings
+Suki Waterhouse
+Olivia Holt
+Sofia Carson
+Bea Miller
+Daya
+Nate Ruess|ruess
+Brendon Urie|urie
+Greyson Chance
+Johnny Orlando
+Jin
+V|kim taehyung|taehyung
+Suga|agust d
+Jisoo
+IU
+PSY
+Rain|bi rain
+BoA
+Taeyang
+G-Dragon|g dragon|gd
+Jackson Wang
+Dannii Minogue
+Delta Goodrem|goodrem
+Guy Sebastian
+Jessica Mauboy|mauboy
+Kimbra
+Corey Hart
+Anne Murray
+Leonard Cohen|cohen
+Joni Mitchell
+Gordon Lightfoot|lightfoot
+Jack Johnson
+Ben Platt|platt
+Idina Menzel|menzel
+Lea Michele
+Darren Criss|criss
+Cynthia Erivo|erivo
+Bishop Briggs
+Banks
+Hayley Kiyoko|kiyoko
+King Princess
+Fletcher
+Betty Who
+Rina Sawayama|sawayama
+Caroline Polachek|polachek
+Christine and the Queens
+Lykke Li
+Tove Lo
+Sky Ferreira|ferreira
+Foxes
+Becky Hill
+Ella Eyre
+Mabel
+Self Esteem
+Cat Burns
+Sigrid
+Aurora
+MO|mø
+Labrinth
+Sampha
+James Blake
+FKA twigs|fka twigs
+Jorja Smith
+Mahalia
+Arlo Parks
+Dixie D'Amelio|dixie damelio
+Bella Poarch|poarch
+Lauren Jauregui|jauregui
+Dinah Jane
+Ally Brooke
+Leigh-Anne|leigh-anne pinnock
+Jade|jade thirlwall
+Perrie|perrie edwards
+Jesy Nelson
+Nick Lachey|lachey
+Ryan Cabrera|cabrera
+Howie Day
+Teddy Geiger|geiger
+Daniel Powter|powter
+James Morrison
+Paolo Nutini|nutini
+Jamie Cullum|cullum
+James Bay
+Tom Odell|odell
+Tom Grennan|grennan
+Rag'n'Bone Man|rag n bone man|ragnbone man
+Dermot Kennedy
+Calum Scott
+Alec Benjamin
+Ruel
+Keshi
+CeeLo Green|cee lo green|ceelo
+Aloe Blacc|blacc
+Coco Jones
+Muni Long
+Leon Thomas
+Ravyn Lenae|lenae
+Tems
+Ayra Starr
+Artemas
+Tommy Richman|richman
+Lil Nas X
+Marina Sena
+Zendaya
 """, ['Name a solo pop star (not a rapper, a band or a country act)'], POP)
 simple('qb', """
 Tom Brady|brady

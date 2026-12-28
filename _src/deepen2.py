@@ -8,10 +8,17 @@ def apply(spec):
         hit = [(f, m, 'block') for f, t in files.items() for m in re.finditer(r"simple\('" + re.escape(ds) + r"', \"\"\"\n(.*?)\n\"\"\"", t, re.S)]
         if not hit:
             hit = [(f, m, 'line') for f, t in files.items() for m in re.finditer(r"simple\('" + re.escape(ds) + r"', \"((?:[^\"\\]|\\.)*)\"", t)]
+        badkeys = set()
+        if not hit:
+            hit = [(f, m, 'block') for f, t in files.items() for m in re.finditer(r"_rare_turn\((?:'(?:[^'\\\n]|\\.)*'|\"(?:[^\"\\\n]|\\.)*\"), [^,\n]+, '" + re.escape(ds) + r"', \"\"\"\n(.*?)\n\"\"\"", t, re.S)]
+            if len(hit) == 1:
+                f, m, _ = hit[0]; mb = re.compile(r'\s*,\s*\"\"\"\n(.*?)\n?\"\"\"', re.S).match(files[f], m.end())
+                assert mb, (ds, 'no turned-down block')
+                badkeys = {norm(k) for l in mb.group(1).split('\n') for k in l.split('|')}
         if len(hit) != 1: missing.append((ds, len(hit))); continue
         f, m, kind = hit[0]; sep = '\n' if kind == 'block' else '\\n'
         lines = m.group(1).split(sep)
-        keys = {norm(k) for l in lines for k in l.split('|')}
+        keys = {norm(k) for l in lines for k in l.split('|')} | badkeys
         n = 0
         for anchor, new in groups:
             at = [i for i, l in enumerate(lines) if l.split('|')[0] == anchor]

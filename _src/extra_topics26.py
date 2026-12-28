@@ -443,6 +443,155 @@ The Temptations|temptations
 The Four Tops|four tops
 The Osmonds|osmonds
 The Pointer Sisters|pointer sisters
+ABBA
+Bee Gees|the bee gees
+The Beach Boys|beach boys
+The Partridge Family|partridge family
+Bay City Rollers|the bay city rollers
+Wham!|wham
+Hear'Say|hearsay
+Red Velvet
+ITZY|itzy
+aespa
+LE SSERAFIM|le sserafim
+IVE|ive
+(G)I-DLE|g idle|gidle
+Mamamoo
+2NE1|2ne1
+Wonder Girls
+FLO|flo
+XG|xg
+BABYMONSTER|babymonster|baby monster
+TXT|tomorrow x together
+ENHYPEN|enhypen
+ATEEZ|ateez
+SHINee|shinee
+Big Bang|bigbang
+Super Junior
+GOT7|got7
+Monsta X
+TVXQ|tvxq
+2PM|2pm
+Wanna One
+In Real Life
+Union J
+The Vamps|vamps
+The Moffatts|moffatts
+Soul Decision|souldecision
+No Authority
+Plus One
+Youngstown
+C-Note|c note
+Take 5
+Natural
+a1|a 1
+Another Level
+911
+Busted
+McFly|mcfly
+The Jets
+Blackstreet
+Troop
+Guy
+Mint Condition
+Next
+Day26|day 26
+B5
+Pretty Ricky
+Human Nature
+Az Yet
+The Miracles|smokey robinson and the miracles
+The Drifters|drifters
+The Platters|platters
+The Four Seasons|four seasons|frankie valli and the four seasons
+The Shirelles|shirelles
+The Crystals|crystals
+The Chiffons|chiffons
+The Marvelettes|marvelettes
+Martha and the Vandellas|martha reeves and the vandellas|the vandellas
+The Shangri-Las|shangri las
+The Andrews Sisters|andrews sisters
+The McGuire Sisters|mcguire sisters
+The Chordettes|chordettes
+The Emotions|emotions
+LaBelle|labelle
+The Three Degrees|three degrees
+The Cover Girls
+Sweet Sensation
+Seduction
+Company B
+Vanity 6
+Mary Jane Girls
+Klymaxx
+Zhane
+Brownstone
+Jade
+Allure
+Changing Faces
+Cleopatra
+Honeyz
+Eternal
+Mis-Teeq|mis teeq|misteeq
+Liberty X
+Precious
+Scandal'us|scandalus
+Bardot
+Sugar Jones
+Prozzak
+b4-4|b4 4|before four
+VIP
+Girlicious
+Paradiso Girls
+Citizen Queen
+BoyNextDoor|boynextdoor
+RIIZE|riize
+ZEROBASEONE|zerobaseone|zb1
+Treasure
+iKON|ikon
+Winner
+The Boyz
+Astro
+BtoB|btob
+Infinite
+Block B
+B1A4|b1a4
+VIXX|vixx
+SISTAR|sistar
+KARA|kara
+T-ara|t ara|tara
+f(x)|fx
+Apink|a pink
+AOA|aoa
+EXID|exid
+GFriend|gfriend
+Oh My Girl
+Kep1er|kepler
+STAYC|stayc
+NMIXX|nmixx
+ILLIT|illit
+Fromis_9|fromis 9
+Dreamcatcher
+LOONA|loona
+Weki Meki
+Cosmic Girls|wjsn
+IZ*ONE|izone|iz one
+I.O.I|ioi
+Miss A
+After School
+Morning Musume
+AKB48|akb48
+Arashi
+SMAP|smap
+King & Prince|king and prince
+Snow Man
+SixTONES|sixtones
+Perfume
+Babymetal|babymetal
+F4|f4
+SB19|sb19
+BINI|bini
+Now United
+BGYO
 Sister Sledge
 Expose
 Bananarama

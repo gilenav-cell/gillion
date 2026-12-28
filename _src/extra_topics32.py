@@ -373,6 +373,198 @@ David Gandy
 Lucky Blue Smith
 Sean O'Pry|sean opry
 Hansel (Zoolander)|hansel
+Devon Windsor
+Erin Heatherton|heatherton
+Jessica Hart
+Sui He
+Ming Xi
+Fei Fei Sun
+Soo Joo Park
+Anok Yai|yai
+Duckie Thot|thot
+Tess Holliday|holliday
+Iskra Lawrence
+Hunter McGrady
+Denise Bidot
+Imaan Hammam|hammam
+Vittoria Ceretti|ceretti
+Mona Tougaard
+Rianne Van Rompaey
+Grace Elizabeth
+Anwar Hadid
+Yolanda Hadid
+Lila Moss
+Iris Law
+Lily-Rose Depp|lily rose depp
+Leni Klum
+Sofia Richie|sofia richie grainge
+Amelia Gray|amelia hamlin
+Delilah Belle Hamlin|delilah hamlin
+Paris Jackson
+Ireland Baldwin
+Dylan Penn
+Georgia May Jagger|georgia jagger
+Lizzy Jagger
+Marie Helvin
+Penelope Tree
+Peggy Moffitt
+Kim Alexis
+Rachel Hunter
+Vendela|vendela kirsebom
+Tatjana Patitz|patitz
+Karen Mulder|mulder
+Nadja Auermann|auermann
+Yasmeen Ghauri|ghauri
+Veronica Webb
+Beverly Peele
+Pat Cleveland
+Donyale Luna
+Naomi Sims
+Liya Kebede|kebede
+Waris Dirie|dirie
+Oluchi|oluchi onweagba
+Jessica White
+Selita Ebanks|ebanks
+Arlenis Sosa
+Eva Herzigova|herzigova
+Daniela Pestova|pestova
+Ana Beatriz Barros
+Isabeli Fontana|fontana
+Izabel Goulart|goulart
+Raquel Zimmermann|zimmermann
+Caroline Trentini|trentini
+Fernanda Tavares
+Shirley Mallmann
+Luciana Curtis
+Emanuela de Paula
+Lea T
+Sasha Pivovarova|pivovarova
+Natasha Poly|poly
+Anne Vyalitsyna|anne v
+Lily Donaldson|donaldson
+Freja Beha Erichsen|freja beha
+Anja Rubik|rubik
+Magdalena Frackowiak
+Karmen Pedaru
+Abbey Lee Kershaw|abbey lee
+Catherine McNeil
+Jessica Gomes
+Nicole Trunfio|trunfio
+Megan Gale
+Shanina Shaik|shaik
+Bridget Malcolm
+Georgia Fowler
+Maxim Magnus
+Edie Campbell
+Jean Campbell
+Suki Waterhouse|waterhouse
+Immy Waterhouse
+Poppy Delevingne
+Adwoa Aboah|aboah
+Neelam Gill
+Leomie Anderson
+Munroe Bergdorf|bergdorf
+Erin O'Connor|erin oconnor
+Stella Tennant|tennant
+Kristen McMenamy|mcmenamy
+Jodie Kidd|kidd
+Sophie Dahl|dahl
+Jordan|katie price
+Kelly Brook|brook
+Abbey Clancy|clancy
+Rosie Jones
+Lucy Pinder
+Keeley Hazell|hazell
+Danielle Lloyd
+Kendra Wilkinson|wilkinson
+Holly Madison|madison
+Bridget Marquardt|marquardt
+Dita Von Teese|dita
+Bettie Page|page
+Marilyn Monroe
+Farrah Fawcett|fawcett
+Andie MacDowell|macdowell
+Rene Russo|russo
+Geena Davis
+Angie Harmon|harmon
+Charlize Theron|theron
+Cameron Diaz|diaz
+Uma Thurman
+Milla Jovovich|jovovich
+Olivia Dunne|livvy dunne
+Haley Kalil
+Danielle Herrington
+Jasmine Sanders|golden barbie
+Kelsey Merritt|merritt
+Lorena Duran
+Leyna Bloom|bloom
+Valentina Sampaio
+Hunter Schafer|schafer
+Indya Moore
+Geena Rocero|rocero
+Andreja Pejic|pejic
+Hari Nef|nef
+Nathan Westling
+Mark Vanderloo|vanderloo
+Michael Bergin|bergin
+Antonio Sabato Jr.|antonio sabato jr
+Mark Wahlberg|marky mark
+Ashton Kutcher|kutcher
+Channing Tatum|tatum
+Jamie Dornan|dornan
+Travis Fimmel|fimmel
+Jon Kortajarena|kortajarena
+Garrett Neff
+Francisco Lachowski|lachowski
+Jordan Barrett
+Alton Mason|mason
+Simon Nessman|nessman
+Brad Kroenig|kroenig
+Tony Ward
+Noah Mills
+Matthew Noszka|noszka
+Jeremy Meeks|meeks|hot felon
+Shaun Ross
+Nyle DiMarco|dimarco
+Andre J
+RJ King
+Evandro Soldati|soldati
+Baptiste Giabiconi|giabiconi
+River Viiperi|viiperi
+Marlon Teixeira|teixeira
+Chad White
+Eva Marcille|eva pigford
+Adrianne Curry|curry
+Yoanna House
+Naima Mora
+Nicole Linkletter
+Danielle Evans|dani evans
+CariDee English|caridee
+Jaslene Gonzalez|jaslene
+Saleisha Stowers|saleisha
+Whitney Thompson
+McKey Sullivan|mckey
+Teyona Anderson
+Nicole Fox
+Krista White
+Ann Ward
+Brittani Kline
+Lisa D'Amato|lisa damato
+Sophie Sumner
+Laura James
+Jourdan Miller
+Keith Carlos
+India Gants
+Analeigh Tipton|tipton
+Fatima Siad|siad
+Toccara Jones|toccara
+Bre Scullark
+Kim Stolz|stolz
+Elyse Sewell|sewell
+Shandi Sullivan|shandi
+Miss J|j. alexander|j alexander
+Jay Manuel|mr. jay
+Nigel Barker|barker
 """, ['Name a famous model or supermodel'], MIX)
 simple('trophy', """
 The Stanley Cup|stanley cup

@@ -2480,6 +2480,190 @@ Kristin Hannah
 Delia Owens
 John Green
 Veronica Roth
+Taylor Jenkins Reid
+Liane Moriarty|moriarty
+Paula Hawkins
+Freida McFadden|mcfadden
+Lucy Foley
+Ruth Ware
+Tana French
+Harlan Coben|coben
+Michael Connelly|connelly
+Clive Cussler|cussler
+Robert Ludlum|ludlum
+Ken Follett|follett
+Jeffrey Archer|archer
+Sidney Sheldon|sheldon
+Jackie Collins
+Judith Krantz
+Mary Higgins Clark
+Sue Grafton|grafton
+Janet Evanovich|evanovich
+Patricia Cornwell|cornwell
+James Lee Burke
+Elmore Leonard|leonard
+Raymond Chandler|chandler
+Dashiell Hammett|hammett
+Ian Fleming|fleming
+John le Carre|john le carré|le carre
+Frederick Forsyth|forsyth
+Louis L'Amour|louis lamour|l'amour
+Zane Grey
+Larry McMurtry|mcmurtry
+Alice Walker
+James Baldwin|baldwin
+Ralph Ellison|ellison
+Zora Neale Hurston|hurston
+Richard Wright
+Colson Whitehead|whitehead
+Ta-Nehisi Coates|ta nehisi coates|coates
+Chimamanda Ngozi Adichie|adichie
+Chinua Achebe|achebe
+Salman Rushdie|rushdie
+Kazuo Ishiguro|ishiguro
+Haruki Murakami|murakami
+Isabel Allende|allende
+Jorge Luis Borges|borges
+Pablo Neruda|neruda
+Octavio Paz
+Mario Vargas Llosa|vargas llosa
+Umberto Eco|eco
+Italo Calvino|calvino
+Elena Ferrante|ferrante
+Milan Kundera|kundera
+Thomas Mann
+Hermann Hesse|hesse
+Goethe|johann wolfgang von goethe
+Albert Camus|camus
+Jean-Paul Sartre|sartre
+Gustave Flaubert|flaubert
+Marcel Proust|proust
+Antoine de Saint-Exupery|saint-exupéry|saint exupery
+Voltaire
+Moliere|molière
+Anton Chekhov|chekhov
+Vladimir Nabokov|nabokov
+Aleksandr Solzhenitsyn|solzhenitsyn
+Boris Pasternak|pasternak
+Alexander Pushkin|pushkin
+Miguel de Cervantes|cervantes
+Virgil
+John Milton|milton
+William Blake|blake
+William Wordsworth|wordsworth
+Lord Byron|byron
+John Keats|keats
+Percy Bysshe Shelley|percy shelley
+Alfred, Lord Tennyson|tennyson
+Robert Browning
+Elizabeth Barrett Browning
+W.B. Yeats|wb yeats|yeats
+T.S. Eliot|ts eliot|eliot
+Dylan Thomas
+Anne Sexton
+Carl Sandburg|sandburg
+E.E. Cummings|ee cummings|cummings
+Ezra Pound|pound
+Wallace Stevens
+W.H. Auden|wh auden|auden
+Seamus Heaney|heaney
+Allen Ginsberg|ginsberg
+Jack Kerouac|kerouac
+William S. Burroughs|william burroughs|burroughs
+Charles Bukowski|bukowski
+Hunter S. Thompson|hunter s thompson
+Tom Wolfe
+Norman Mailer|mailer
+Gore Vidal|vidal
+Joan Didion|didion
+Susan Sontag|sontag
+Philip Roth|roth
+Saul Bellow|bellow
+John Updike|updike
+John Cheever|cheever
+Raymond Carver|carver
+Flannery O'Connor|flannery oconnor
+Eudora Welty|welty
+Carson McCullers|mccullers
+Tennessee Williams
+Arthur Miller
+Eugene O'Neill|eugene oneill
+Thornton Wilder
+Edith Wharton|wharton
+Henry James
+Willa Cather|cather
+Sinclair Lewis
+Upton Sinclair
+Theodore Dreiser|dreiser
+Stephen Crane|crane
+Washington Irving|irving
+James Fenimore Cooper
+Henry Wadsworth Longfellow|longfellow
+Kate Chopin|chopin
+Thomas Hardy|hardy
+George Eliot
+Anne Bronte|anne brontë
+Elizabeth Gaskell|gaskell
+Wilkie Collins
+Robert Louis Stevenson|stevenson
+Rudyard Kipling|kipling
+Joseph Conrad|conrad
+Daniel Defoe|defoe
+Jonathan Swift|swift
+J.M. Barrie|jm barrie|barrie
+A.A. Milne|aa milne|milne
+Beatrix Potter|potter
+Kenneth Grahame|grahame
+Madeleine L'Engle|madeleine lengle|l'engle
+Maurice Sendak|sendak
+Eric Carle|carle
+Jeff Kinney|kinney
+Dav Pilkey|pilkey
+Lemony Snicket|daniel handler
+Philip Pullman|pullman
+Ursula K. Le Guin|ursula le guin|le guin
+Robert A. Heinlein|robert heinlein|heinlein
+Arthur C. Clarke|arthur c clarke|clarke
+Philip K. Dick|philip k dick|pkd
+William Gibson|gibson
+Orson Scott Card|card
+Octavia Butler|octavia e. butler
+Aldous Huxley|huxley
+Anthony Burgess|burgess
+William Golding|golding
+Patrick Rothfuss|rothfuss
+Robert Jordan
+Terry Brooks
+Anne McCaffrey|mccaffrey
+Diana Gabaldon|gabaldon
+Cassandra Clare|clare
+Leigh Bardugo|bardugo
+James Dashner|dashner
+Debbie Macomber|macomber
+Julia Quinn
+E.L. James|el james
+Jojo Moyes|moyes
+Sally Rooney|rooney
+Zadie Smith
+Ian McEwan|mcewan
+Hilary Mantel|mantel
+Donna Tartt|tartt
+Jonathan Franzen|franzen
+David Foster Wallace|dfw
+Bret Easton Ellis
+Chuck Palahniuk|palahniuk
+John Irving
+Amy Tan|tan
+Yann Martel|martel
+Andy Weir
+Ernest Cline|cline
+Bill Bryson|bryson
+David Sedaris|sedaris
+Jon Krakauer|krakauer
+Erik Larson|larson
+Walter Isaacson|isaacson
+Yuval Noah Harari|harari
+Mitch Albom|albom
 Lois Lowry
 Sylvia Plath
 Langston Hughes
@@ -3076,4 +3260,118 @@ The Wachowskis|wachowskis|wachowski
 John Woo
 George Romero|romero
 Walt Disney
+Alejandro Gonzalez Inarritu|alejandro gonzález iñárritu
+Joss Whedon|whedon
+Bryan Singer
+Cameron Crowe|crowe
+Paul Feig|feig
+Tom Hooper
+Joe Wright
+Steve McQueen
+Kenneth Branagh|branagh
+George Clooney
+Robert Redford
+Warren Beatty|beatty
+Sydney Pollack|pollack
+Hal Ashby|ashby
+Barry Levinson|levinson
+Jonathan Demme|demme
+George A. Romero
+Tobe Hooper
+David Cronenberg|cronenberg
+Sam Peckinpah|peckinpah
+Sergio Leone|leone
+Howard Hawks|hawks
+John Huston|huston
+Elia Kazan|kazan
+William Wyler|wyler
+George Cukor|cukor
+Victor Fleming
+D.W. Griffith|dw griffith
+Buster Keaton
+Fritz Lang
+Ernst Lubitsch|lubitsch
+Michael Curtiz|curtiz
+David Lean|lean
+Carol Reed
+Powell and Pressburger|michael powell
+Federico Fellini|fellini
+Ingmar Bergman|bergman
+Yasujiro Ozu|ozu
+Jean-Luc Godard|godard
+Francois Truffaut|françois truffaut|truffaut
+Werner Herzog|herzog
+Wim Wenders|wenders
+Lars von Trier|von trier
+Luis Bunuel|buñuel|bunuel
+Bernardo Bertolucci|bertolucci
+Vittorio De Sica|de sica
+Michelangelo Antonioni|antonioni
+Andrei Tarkovsky|tarkovsky
+Sergei Eisenstein|eisenstein
+Wong Kar-wai|wong kar wai
+Zhang Yimou
+Park Chan-wook|park chan wook
+Hayao Miyazaki|miyazaki
+Hirokazu Kore-eda|kore-eda|koreeda
+Paolo Sorrentino|sorrentino
+Luca Guadagnino|guadagnino
+Peter Weir|weir
+Jane Campion|campion
+Emerald Fennell|fennell
+Olivia Wilde
+Celine Song
+Sean Baker
+Mike Flanagan
+James Wan|wan
+Charlie Kaufman
+Alexander Payne|payne
+David O. Russell|david o russell
+Noah Baumbach|baumbach
+The Safdie Brothers|safdie brothers|josh safdie|benny safdie
+The Daniels|daniels|daniel kwan|daniel scheinert
+Todd Field
+Todd Haynes|haynes
+Terry Gilliam|gilliam
+John Waters
+Richard Donner|donner
+John McTiernan|mctiernan
+Paul Verhoeven|verhoeven
+Roland Emmerich|emmerich
+Renny Harlin
+Jan de Bont|de bont
+Wolfgang Petersen|petersen
+Barry Sonnenfeld|sonnenfeld
+Jay Roach
+Doug Liman
+Paul Greengrass|greengrass
+Antoine Fuqua|fuqua
+F. Gary Gray|f gary gray
+John Singleton|singleton
+Lee Daniels
+Gina Prince-Bythewood|gina prince bythewood
+Justin Lin
+James Mangold|mangold
+Joseph Kosinski|kosinski
+Chad Stahelski|stahelski
+David Leitch|leitch
+Gareth Edwards
+Shawn Levy|levy
+Jon M. Chu|jon m chu|jon chu
+Pete Docter|docter
+Brad Bird
+Andrew Stanton|stanton
+John Lasseter|lasseter
+Lee Unkrich
+Phil Lord and Chris Miller|lord and miller
+Tim Miller
+Neill Blomkamp|blomkamp
+Alex Garland|garland
+Duncan Jones
+Destin Daniel Cretton
+Nia DaCosta|dacosta
+Cord Jefferson
+Coralie Fargeat|fargeat
+Brady Corbet|corbet
+Zach Cregger|cregger
 """, ['Name a famous movie director'], TV_)

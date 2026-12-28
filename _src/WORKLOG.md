@@ -1009,3 +1009,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 156 - Daily Rare days 25-26 (20-21 Jan)
 - d25: nnames, chrises, bfoods, concert, foreigncars. d26: pnames, before1900, holidays, footballgame, kidsbooks. 30 questions left (days 27-32).
 - LESSON: do not type note fragments inside lists ("X is not listed|alias"). Grep the body for 'is not|twice|listed' before mkday.
+
+## Build 158 - Daily Rare days 27-28 (22-23 Jan)
+- d27: tvparents, banimals, mfoods, playground, wnames. d28: toms, tfoods, scities, hotelroom, numbersongs. 20 questions left (days 29-32).
+- TOOL: python3 cleanday.py /tmp/days/dNN.py "drop1;drop2" strips note fragments / named items before mkday. Always run it.
+- Dropped from plan: one-word song title, one-word TV title (too open-ended to list).

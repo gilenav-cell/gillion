@@ -528,6 +528,139 @@ Mike O'Malley|mike omalley
 Noel Fielding
 Ant and Dec|ant & dec
 Claudia Winkleman
+Tim Gunn|gunn
+Julianne Hough|hough
+Brooke Burke
+Samantha Harris
+Brian Dunkleman|dunkleman
+Terry Bradshaw
+Tom Kennedy
+Jack Barry
+Bert Convy|convy
+Maggie Sajak
+Anthony Anderson
+Leslie Jones
+Craig Ferguson|ferguson
+Adam Carolla|carolla
+Phil Moore
+J.D. Roth|jd roth
+Jenny McCarthy|mccarthy
+Ken Ober|ober
+Dave Holmes
+Bill Bellamy
+Sway|sway calloway
+Ananda Lewis
+La La Anthony|lala
+Johnny Knoxville|knoxville
+Jonny Moseley|moseley
+Dave Mirra
+Mark Long
+Lisa Vanderpump|vanderpump
+Nikki Glaser|glaser
+Mark L. Walberg|mark walberg
+Rob Mariano|boston rob
+Kevin O'Leary|kevin oleary|mr. wonderful
+Daymond John
+Barbara Corcoran|corcoran
+Lori Greiner|greiner
+Robert Herjavec|herjavec
+Martha Stewart
+Adam Levine|levine
+Gwen Stefani
+Christina Aguilera
+John Legend
+Reba McEntire|reba
+Jennifer Lopez|jlo
+Steven Tyler
+Harry Connick Jr.|harry connick jr
+Keith Urban|urban
+Katy Perry
+Luke Bryan
+Lionel Richie|richie
+Sharon Osbourne|osbourne
+Piers Morgan|morgan
+Howard Stern|stern
+David Hasselhoff|hasselhoff
+Mel B|melanie brown
+Sofia Vergara|sofía vergara|vergara
+Len Goodman|goodman
+Carrie Ann Inaba|inaba
+Bruno Tonioli|tonioli
+Derek Hough
+Nigel Lythgoe|lythgoe
+Mary Murphy
+Paul Hollywood|hollywood
+Mary Berry|berry
+Prue Leith|leith
+Sandi Toksvig|toksvig
+Mel and Sue|mel giedroyc|sue perkins
+Matt Lucas|lucas
+Alison Hammond|hammond
+Dermot O'Leary|dermot oleary
+Davina McCall|davina
+Bruce Forsyth|forsyth
+Tess Daly
+Graham Norton|norton
+Bradley Walsh|walsh
+Alexander Armstrong
+Richard Osman|osman
+Jeremy Clarkson|clarkson
+Chris Tarrant|tarrant
+Noel Edmonds|edmonds
+Cilla Black
+Paddy McGuinness|mcguinness
+Rylan Clark|rylan
+Emma Willis
+Maya Jama|jama
+Caroline Flack|flack
+Laura Whitmore|whitmore
+Arielle Vandenberg|vandenberg
+Sarah Hyland|hyland
+Sara Haines|haines
+Leah Remini|remini
+Rocsi Diaz
+Terrence J|terrence jenkins
+Free|free marie
+AJ Calloway|a.j. calloway
+Big Tigger|tigger
+Don Cornelius|cornelius
+Arsenio Hall|arsenio
+Daisy Fuentes|fuentes
+John Fugelsang
+Danielle Fishel
+Jeff Dye
+Chris Jericho|jericho
+Mike "The Miz" Mizanin|the miz|miz
+Zooey Deschanel|deschanel
+Michael Bublé|michael buble|buble
+Niecy Nash|nash
+Jane Krakowski|krakowski
+Nicole Byer|byer
+Jacques Torres|torres
+Kristin Cavallari|cavallari
+Chrishell Stause|stause
+Tan France|france
+Jonathan Van Ness|jvn
+Karamo Brown|karamo
+Antoni Porowski|antoni
+Bobby Berk|berk
+Carson Kressley|kressley
+Chip and Joanna Gaines|chip gaines|joanna gaines
+Drew and Jonathan Scott|property brothers|drew scott|jonathan scott
+Nicole Curtis
+Tarek El Moussa|el moussa
+Christina Hall|christina haack
+Mike Holmes|holmes
+Bob Vila|vila
+Bob Ross|ross
+Steve Irwin|irwin
+Jack Hanna|hanna
+Bill Nye|nye
+LeVar Burton|burton
+Fred Rogers|mr. rogers|mr rogers|mister rogers
+Shari Lewis
+Captain Kangaroo|bob keeshan
+Soupy Sales
 """, """
 Simon Cowell
 Oprah Winfrey|oprah
