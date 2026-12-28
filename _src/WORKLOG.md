@@ -1160,3 +1160,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 202 - deepen_74: bird 130->443, reptile 138->299, catbreed 87->139, flower 126->295.
 - NEXT: things (tool, utensil, carpart, bathroom, campgear, schoolsupply, appliance, clothingitem, shoe, hat), places (desert, seas, mtn...), foods (seafood, sushi, chinese, indian, french, mideast, seasian, southern, cookout...), myth/fiction people; gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 203 - deepen_75: carpart 98->~266, tool 100->~198, utensil 96->~236.
+- NEXT: bathroom, campgear, schoolsupply, appliance, clothingitem, shoe, hat, room, sportsgear, junkdrawer, pursestuff, babygear; places; foods; myth/fiction people; gymbrand, toolbrand, pantrybrand, kitchenbrand, autobrand, homestore; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.

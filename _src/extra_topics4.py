@@ -8764,6 +8764,148 @@ Hijab
 Yarmulke|kippah
 Spats
 Pinafore
+Overcoat|topcoat
+Caftan|kaftan
+Serape
+Hanbok
+Cheongsam|qipao
+Dirndl
+Kurta
+Salwar kameez|shalwar kameez
+Lehenga
+Sherwani
+Abaya
+Burqa|burka
+Thobe|thawb|dishdasha
+Keffiyeh
+Turban
+Slip
+Negligee|nightie
+Lingerie
+Girdle
+Garter|garter belt
+Thong|g-string
+Boxer briefs
+Bib
+Smock
+Lab coat
+Coveralls|boiler suit
+Rash guard
+Board shorts|boardshorts
+Speedo
+Unitard
+Singlet
+Gi|karate gi
+Gauchos
+Palazzo pants
+Corduroys|cords
+Skinny jeans
+Mom jeans
+Bermuda shorts|bermudas
+Hot pants|short shorts|daisy dukes
+Miniskirt|mini skirt
+Maxi dress|maxi skirt
+Pencil skirt
+Poodle skirt
+Cocktail dress
+Wedding dress|wedding gown
+Little black dress|lbd
+Wrap Dress
+Halter top|halter
+Tube top
+Peasant top|peasant blouse
+Raglan|baseball tee
+Long-sleeve shirt|long sleeve
+Muscle shirt|sleeveless shirt
+Hawaiian shirt|aloha shirt
+Guayabera
+Bowling shirt
+Rugby shirt
+Thermal
+Sweater vest
+Twinset
+Ruana
+Duster
+Housecoat|housedress
+Smoking jacket
+Dinner jacket
+Morning coat|tailcoat|tails
+Frock coat
+Bolo tie
+Pocket square|handkerchief|hanky
+Cufflinks
+Headband
+Sweatband|wristband
+Veil
+Hood
+Balaclava|ski mask
+Neck gaiter|gaiter
+Leg warmers
+Gaiters
+Knee socks|knee-highs|knee highs
+Ankle socks|no-show socks
+Crew socks
+Tube socks
+Toe socks
+Compression socks
+Slipper socks
+Flats|ballet flats
+Moccasins
+Snow boots
+Cowboy boots
+Ski jacket
+Rain pants
+Waders
+Hunting vest|camo
+Safety Vest|high-vis vest
+Face Mask
+Maternity clothes|maternity pants
+Nursing bra
+Sports bra
+Bralette
+Training Bra
+Jockstrap|jock strap|athletic supporter|cup
+Compression shorts|bike shorts|spandex
+Basketball shorts|gym shorts|athletic shorts
+Members Only jacket
+Shacket
+Chore coat
+Duffle coat|duffel coat
+Car coat
+Mackintosh|mac
+Barn jacket|field jacket
+Safari jacket
+Nehru jacket
+Mao suit
+Zoot suit
+Leisure suit
+Pantsuit
+Three-piece suit
+Seersucker|seersucker suit
+Morning suit
+Graduation gown|cap and gown
+Judge's Robe|robes
+Cassock
+Habit|nun's habit
+Clerical Collar
+Tallit|prayer shawl
+Bustle
+Bodice
+Chemise
+Pantaloons
+Breeches|knickers|knickerbockers|plus fours
+Doublet
+Codpiece
+Jerkin
+Tabard
+Loincloth
+Grass skirt
+Footie pajamas|footed pajamas|footies
+Nightshirt
+Nightcap
+Bed Jacket
+Union suit
+Ugly Christmas sweater|christmas sweater
 """, ['Name an item of clothing'], MIX)
 simple('appleprod', """
 iPhone

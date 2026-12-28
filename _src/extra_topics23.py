@@ -1450,19 +1450,19 @@ Church hat
 Scrub cap|surgical cap
 Motorcycle helmet
 Batting helmet
-Army helmet
+Army helmet|combat helmet
 Elf hat
 Flower crown
 Headdress|war bonnet
 Nun's habit|habit|wimple
 Pom-pom hat|bobble hat
 Head wrap|headwrap
-Paper crown|burger king crown|paper hat
+Paper crown|burger king crown|paper hat|birthday crown
 Welding helmet|welding mask
 Umbrella hat
 Beer helmet|beer hat
 Uncle Sam hat
-Aviator cap|aviator hat|pilot helmet
+Aviator cap|aviator hat|pilot helmet|pilot's cap|flight cap
 Riding helmet
 Keffiyeh|shemagh
 Boater
@@ -1511,7 +1511,7 @@ Gatsby cap
 Slouch hat
 Leprechaun hat
 Rain hat|souwester
-Nurse cap
+Nurse cap|nurse's cap
 Patrol cap
 Green beret
 Knight helmet
@@ -1531,10 +1531,101 @@ Papakha
 Chullo
 Cork hat
 Snood
-Sun bonnet
+Sun bonnet|poke bonnet|sunbonnet
 Miner's helmet
 Space helmet
 Racing helmet
 Jockey cap
 Cowl
+Outback Hat
+Bolero hat
+Cordobés|cordobes
+Pakol
+Karakul|astrakhan
+Papal tiara
+Coif
+Kokoshnik
+Gele
+Dhaka topi|topi
+Gandhi cap
+Pagri|pagdi
+Rasta cap
+Kofia
+Bombín|bombin
+Montera
+Barretina
+Peaked cap|service cap|officer's cap
+Feather Bonnet
+Custodian helmet|bobby helmet
+Hockey helmet
+Ski helmet
+Climbing helmet
+Diving helmet
+Knight's helmet|great helm|armet
+Spartan helmet|corinthian helmet
+Samurai Helmet|kabuto
+Morion|conquistador helmet
+Tin Hat|brodie helmet
+Stahlhelm
+Cycling cap
+Painter's cap|painter cap
+Welder's cap
+Engineer cap|conductor hat|train conductor hat
+Bellhop hat|bellboy hat
+Soda Jerk Hat
+Rally Cap
+Gambler Hat
+Cattleman
+Open Road
+Tom Mix
+Planter hat|plantation hat
+Skimmer
+Leghorn hat
+Picture hat|cartwheel hat|wide-brim hat|wide brimmed hat
+Garden hat|gardening hat
+Lifeguard hat
+Tilley Hat|tilley
+Bush hat
+Golf Hat|golf cap
+Ascot cap
+Eight-panel cap|eight panel
+Greek fisherman's cap|fisherman cap|breton cap|mariner's cap
+Fiddler cap
+Mao Cap
+Castro cap|cadet cap|military cap
+Five-panel|five panel cap|camp cap
+Rope hat
+Flex fit|flexfit
+Crusher Hat
+Watch cap
+Slouchy beanie
+Earflap hat
+Elmer Fudd hat|hunting cap|stormy kromer
+Camo Hat
+Cocktail hat
+Juliet cap
+Bandeau
+Mob cap
+Easter bonnet
+Baby bonnet
+Hennin|princess hat|cone hat
+Phrygian cap|liberty cap
+Cavalier hat|musketeer hat
+Cocked Hat
+Opera hat|collapsible top hat|gibus
+Wideawake
+Reindeer antlers|antlers
+Bunny ears
+Cat ears
+Nón lá|non la
+Salakot
+Songkok|peci
+Kasa
+Mokorotlo|basotho hat
+Zulu hat|isicholo
+Aso oke hat|fila
+Tarbush
+Tubeteika|tubeteika
+Kalpak
+Doppa
 """, ['Name a kind of hat or headwear'], MIX)

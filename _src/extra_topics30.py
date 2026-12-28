@@ -2002,7 +2002,7 @@ Saddle shoes
 Slingbacks
 Peep-toes|peep toe
 Thigh-high boots|knee high boots|over the knee boots|riding boots
-Derby shoes|derbies
+Derby shoes|derbies|derby|bluchers
 Monk straps
 Driving moccasins|driving shoes
 Huaraches
@@ -2022,7 +2022,7 @@ Mukluks
 Geta
 Opera pumps
 Spats
-Baby booties
+Baby booties|baby shoes
 Tevas|chacos|sport sandals
 Skate shoes
 Barefoot shoes|minimalist shoes
@@ -2030,7 +2030,7 @@ Creepers
 D'Orsay
 Go-go boots
 Moon boots
-Waders
+Waders|hip waders
 Diabetic shoes
 Winklepickers
 Elevator shoes|lifts
@@ -2045,4 +2045,67 @@ Jungle boots
 White bucks|bucks
 Allbirds
 Rothys
+Converse|chuck taylors|chucks|all stars
+Jordans|air jordans
+Steel-toed boots
+Logger boots
+Muck Boots
+Rubber boots
+Hunting boots
+Mountaineering boots
+Approach shoes
+Court Shoes
+Baseball cleats
+Weightlifting shoes|lifters
+Dance shoes
+Ghillies|irish dance shoes
+Shower shoes
+Bunny Slippers
+Clown shoes
+Zori
+Waraji
+Wooden shoes|sabots|dutch clogs|klompen
+Babouches
+Juttis|jutti|mojari
+Kolhapuris|kolhapuri chappals
+Chappals
+Valenki
+Lotus Shoes
+Pattens
+Poulaines|crakows
+Chopines
+Caligae
+T-strap|t-straps
+Block heels
+Spool Heels
+Lucite Heels|clear heels
+Flatforms
+Spectators|spectator shoes
+Smoking slippers|velvet slippers
+Tassel Loafers
+Horsebit loafers|gucci loafers
+Kiltie
+Cap Toe|cap-toes
+Whole Cuts|wholecut
+Jodhpur boots
+Paddock boots
+Harness boots
+Pecos Boots
+Lace-ups|lace up boots
+Pull-on Boots
+Sock boots
+Wedge sneakers
+Slip-on sneakers
+Canvas shoes|plimsolls
+Espadrille Wedges
+Fisherman sandals
+Thong sandals
+T-strap Sandals
+Strappy sandals
+Wedge sandals
+Platform sandals
+Pf Flyers
+Ruby slippers
+Glass slipper|glass slippers
+Blue suede shoes
 """, ['Name a kind of shoe or boot'], MIX)
