@@ -264,6 +264,75 @@ Root beer glaze|root beer
 Dr Pepper glaze|dr pepper
 Bloody Mary
 Everything bagel
+Kansas City|kc bbq
+Mesquite
+Hot garlic
+Parmesan peppercorn|peppercorn
+Tropical Habanero
+Raspberry chipotle|raspberry
+Scorpion pepper|trinidad scorpion
+Cayenne|cayenne pepper
+Frank's RedHot
+Valentina
+Lime pepper
+Lemon garlic|lemon herb
+Cajun ranch|voodoo
+Ranch dry rub|ranch rub|cool ranch
+Taco|taco seasoning
+Chili Verde|salsa verde
+Mole
+Chamoy
+Birria
+Buffalo ranch
+Buffalo garlic|garlic buffalo
+Honey Buffalo
+Buffalo bleu
+Sour cream and onion
+Rosemary garlic|rosemary
+Italian|italian herb
+Greek|lemon oregano|greek seasoning
+Butter chicken|tikka masala|tikka
+Five spice|chinese five spice
+Honey Soy
+Yuzu kosho|yuzu
+Japanese BBQ|yakitori|tare
+Karaage
+Bulgogi
+Soy ginger|ginger soy
+Lemongrass
+Filipino Adobo
+Moroccan
+Guava BBQ|guava
+Chili Mango
+Honey lime
+Whiskey
+Coca-cola|cola bbq
+Coffee rub|espresso rub
+Maple Sriracha
+PB&J|peanut butter and jelly
+Buffalo dry rub|dry buffalo
+Blackened|blackening
+Creole
+Scotch Bonnet
+Pepper sauce|crystal
+Paprika
+Montreal|montreal steak seasoning
+Spicy Korean Q|korean q
+Zesty|zesty citrus|citrus chipotle
+Tangy|tangy gold
+Smoky|smoky chipotle
+Fiery|fire
+Mild sauce|chicago mild sauce
+Boom Boom|bang bang
+Yum yum
+Comeback
+Duck sauce
+Plum sauce
+Apricot|apricot glaze
+Cranberry|cranberry bbq
+Blueberry BBQ|blueberry
+Pomegranate
+Balsamic|balsamic glaze
 """, ['Name a chicken wing flavor, sauce or rub'], FOOD)
 
 _rare_turn('Name a famous mountain or mountain range', GEO, 'mtn', """

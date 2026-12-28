@@ -6937,7 +6937,7 @@ Red eye
 Breve
 Ristretto
 Turkish coffee
-Vietnamese coffee
+Vietnamese coffee|vietnamese iced coffee|ca phe sua da|cà phê sữa đá
 Nitro cold brew|nitro
 Pour over
 French press
@@ -6964,9 +6964,9 @@ House blend
 Pike Place
 French vanilla
 Cream and sugar|coffee with cream and sugar|light and sweet
-Baileys and coffee|baileys
+Baileys and coffee|baileys|bailey's coffee
 Iced caramel macchiato
-Coolatta
+Coolatta|frozen coffee|frozen cappuccino
 McCafe
 Eggnog latte
 Pistachio latte
@@ -7028,7 +7028,7 @@ Greek coffee
 Colada
 Spanish coffee
 Blue Mountain|jamaican blue mountain
-Yirgacheffe|ethiopian
+Yirgacheffe|ethiopian|ethiopian yirgacheffe
 Robusta
 Espresso Romano
 Shakerato
@@ -7042,6 +7042,82 @@ Espresso tonic
 Tiramisu latte
 Raf coffee
 Cafe miel
+Espresso macchiato
+Latte macchiato
+Mélange|wiener melange|melange
+Short black
+Magic
+Babyccino
+Coconut coffee
+Thai iced coffee|oliang
+Kopi|kopi o|kopi c
+Arabic coffee|qahwa|gahwa
+Café Touba|cafe touba
+Ethiopian coffee|buna|jebena
+Qishr
+Kaapi|filter coffee|south indian filter coffee|madras coffee
+Ipoh white coffee|white coffee
+Meia de leite
+Café Pingado|pingado
+Cafezinho
+Tinto
+Crema Di Caffè|crema di caffe
+Caffè Ginseng|ginseng coffee
+Zebra Mocha|tuxedo mocha
+Mexican mocha
+Salted Caramel Mocha
+Chestnut praline latte|chestnut praline
+Sugar cookie latte
+Soy Latte
+Skinny latte|skinny vanilla latte
+Blonde latte|blonde espresso
+Siphon|vacuum pot|syphon
+Nespresso|pod coffee
+Café misto|caffe misto|misto
+Steamer|vanilla steamer
+Coffee Lemonade
+Iced espresso
+Blended coffee|ice blended|coffee frappe
+Mocha Frappuccino
+Coffee milkshake
+Espresso Float
+Kahlúa and Coffee|kahlua coffee
+Jamaican coffee
+Café royal|cafe royale
+Café brûlot|cafe brulot
+Rüdesheimer Kaffee|rudesheimer coffee
+Pharisäer|pharisaer
+Kaffeost
+Kopi tubruk
+Kopi joss
+Guillermo
+Antoccino
+Café allongé|allonge|café allongé
+Café Gourmand|cafe gourmand
+Café liégeois|cafe liegeois
+Eiskaffee|ice cream coffee
+Milchkaffee
+Schümli
+Koffie verkeerd
+Café del tiempo|cafe del tiempo
+Café solo|cafe solo
+Café Manchado|leche manchada
+Barraquito|zaperoco
+Café asiático|cafe asiatico
+Carioca
+Lágrima|lagrima
+Marrón|marron
+Guayoyo
+Negrito|café negro|cafe negro
+Perico
+Tetero
+Coffee Bag
+Sumatra|sumatran
+Java
+Geisha|gesha
+Peaberry
+Swiss Water Decaf
+Christmas Blend
 """, ['Name a coffee drink'], FOOD)
 simple('composer', """
 Mozart

@@ -1057,10 +1057,10 @@ Corned beef
 Brisket
 Chorizo
 Spam
-Beets|beetroot
+Beets|beetroot|pickled beets|beet
 Cucumber
 Carrots|shredded carrots
-Olives
+Olives|olive|olive tapenade|green olives
 Capers
 Garlic|roasted garlic
 Butter
@@ -1075,6 +1075,100 @@ Tomato jam
 Wasabi|wasabi mayo
 Horseradish
 Giardiniera
+Monterey Jack|jack
+Muenster
+Havarti
+Gruyère|gruyere
+Beer cheese
+Cheese Curds
+Fried cheese|mozzarella sticks|fried mozzarella
+Sloppy Joe
+Salami
+Prosciutto
+Canadian bacon
+Pork belly
+Hot dog
+Chicken Tender
+Shrimp|fried shrimp
+Short Rib
+Onion jam
+Pepper jelly
+Honey
+Hot honey
+Spicy mustard|brown mustard
+Tartar sauce
+Remoulade
+Comeback sauce
+Fry sauce
+Russian dressing
+Blue cheese dressing
+Gochujang
+Tortilla Strips|tortilla chips|fritos
+Potato sticks|shoestring potatoes|shoestring fries
+Fried pickles
+Fried jalapeños|jalapeño poppers
+Hot peppers|cherry peppers|pickled peppers
+Poblano|roasted poblano
+Pickled onions|pickled red onions
+Bread and butter pickles|sweet pickles
+Mixed Greens|spring mix
+Shredded lettuce|iceberg
+Romaine|leaf lettuce|butter lettuce
+Roasted tomato|sun-dried tomatoes|sun dried tomato
+Peach
+Anchovies
+Marinara|pizza sauce
+Au Jus
+Hollandaise
+Béarnaise|bearnaise
+Seasoned salt|lawry's
+Fresh Herbs
+Cilantro
+Basil
+Dill
+Sesame seeds
+Texas toast
+Waffle|waffles
+Ramen bun|ramen
+Portobello|portobello mushroom
+Zucchini
+Grilled Zucchini
+Corn|corn salsa|elote
+Black Bean Salsa
+Seaweed
+Furikake
+Katsu sauce|tonkatsu sauce
+Curry|curry sauce
+Chutney|mango chutney
+Raita
+Paneer
+Halloumi
+Camembert
+Burrata
+Parmesan|parmesan crisp
+Crispy Cheese Skirt|cheese skirt
+Candied Bacon|millionaire's bacon
+Turkey bacon
+Pancetta
+Crispy Prosciutto
+Chili cheese
+Frito Pie
+Nacho toppings|nachos
+Taco Meat
+Olive Salad|muffuletta spread
+Spinach Artichoke Dip|artichoke
+Pulled Chicken
+French Onion Dip
+Oklahoma onions|smashed onions
+Wisconsin Butter
+Olive Sauce
+Carolina Style|chili slaw mustard onions
+New Mexico Style
+Peameal Bacon
+Poutine|cheese curds and gravy
+Loco moco|egg and gravy
+Bulgogi
+Banh mi style|pickled carrots and daikon|pickled daikon
 """, """
 Ice cream
 Chocolate

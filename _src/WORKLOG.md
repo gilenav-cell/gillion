@@ -1187,3 +1187,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 211 - deepen_83: soda 154->~256, tea 144->~220, chips 141->~267.
 - NEXT: coffee, gum, beefcut, delimeat, wingflavor, burgertop, pizzatop, potato, baking, thanksgiving, cookout, dinnerside, appetizer, italian, lunchbox, holidaytreat; then myth/fiction people; castle/museum/themepark/stadium; household things; brand leftovers; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
+
+## Build 212 - deepen_84: beefcut 73->~177, delimeat 125->~225, pizzatop 196->~261.
+- NEXT: coffee, gum, wingflavor, burgertop, potato, baking, thanksgiving, cookout, dinnerside, appetizer, italian, lunchbox, holidaytreat; then myth/fiction people; castle/museum/themepark/stadium; household things; brand leftovers; remaining character lists; Closest lists; d_ Daily lists; Daily days 29-32 Rare.
