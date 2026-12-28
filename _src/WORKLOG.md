@@ -1027,3 +1027,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 160 - deepen_26.py: scientist 97->290, fighter 101->345, golfer 105->283, racer 105->313, wrestler 108->399, painter 122->330.
 - NEXT: influencer, famouscanadian, announcer, olympian, guitarist, childstar, coach, qb, nbaplayer, nhlplayer, tvchef, anchor, explorer, worldleader; then title lists.
 - RULE (Gil 28 Dec 11:58am): 'Just report at the end unless something breaks' - no per-batch notes. Work as many batches per turn as possible; closing line minimal.
+
+## Build 161 - deepen_27/28: qb 140->365, nbaplayer 143->587, nhlplayer 148->581, olympian 131->762.
+- NEXT: guitarist, childstar, coach, influencer, famouscanadian, announcer, tvchef, anchor, explorer, worldleader, mlbplayer, nflplayer, soccer, tennis, womenathlete; then title lists.
