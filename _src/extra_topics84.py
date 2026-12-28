@@ -15356,3 +15356,2132 @@ Seahorse
 Stingray
 Otter
 """)
+
+# ---- Day 17 ----
+_rare_turn('Name a first name that starts with the letter D (boy or girl)', MIX, 'd_dnames', """
+David|dave|davey
+Daniel|dan|danny
+Donald|don|donnie
+Diana|diane
+Donna
+Dylan
+Derek|derrick
+Dennis
+Douglas|doug
+Dorothy|dot|dottie
+Deborah|debbie|deb|debra
+Destiny
+Dakota
+Daisy
+Danielle
+Dominic|dominick|dom
+Damian|damien
+Darren|darin
+Dean
+Devin|devon
+Drew
+Dustin
+Dwayne|duane
+Dale
+Dana
+Darlene
+Dawn
+Denise
+Desiree
+Dolly
+Dora
+Doris
+Delilah
+Delaney
+Daphne
+Dahlia
+Darcy
+Daria
+Darla
+Davina
+Dayana
+Deanna
+Dee
+Deirdre
+Delia
+Della
+Demi
+Dina
+Dixie
+Dominique
+Dolores|delores
+Dalton
+Damon
+Dane
+Dante
+Darius
+Darnell
+Darrell|daryl
+Darwin
+Dashiell|dash
+Davis
+Dawson
+Deacon
+Declan
+Demetrius
+Denzel
+Desmond
+Dexter
+Diego
+Dillon
+Dirk
+Dion
+Dmitri|dimitri
+Dolph
+Donovan
+Dorian
+Draco
+Drake
+Dudley
+Duke
+Duncan
+Dwight
+Dax
+Daxton
+DeAndre|deandre
+DeShawn|deshawn
+Deion
+Demarcus
+Denny
+Deon
+Dewey
+Dick
+Diesel
+Dino
+Dixon
+Domingo
+Dov
+Doyle
+Duffy
+Dusty
+Dutch
+Dagny
+Daisha
+Dalia
+Dallas
+Damaris
+Danica
+Danna
+Dara
+Darby
+Dasha
+Davida
+Dayna
+Deandra
+Dede
+Deja
+Delfina
+Delphine
+Demetria
+Dena
+Desi
+Diamond
+Dinah
+Dionne
+Divya
+Dody
+Domenica
+Donatella
+Dory
+Dream
+Drea
+Dulce
+Dyan
+""", """
+Tom
+Tim
+Tina
+Tyler
+Thomas
+Brian
+Bob
+Betty
+Peter
+Paul
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Chris
+Emily
+Kevin
+Robert
+Linda
+William
+Ted
+Todd
+Tara
+Terry
+Gina
+George
+Nick
+Ben
+""")
+
+_rare_turn('Name a movie starring Will Smith, Denzel Washington or Samuel L. Jackson', POP, 'd_threestars', """
+Men in Black
+Pulp Fiction
+Training Day
+Independence Day
+Bad Boys
+Remember the Titans
+The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
+Hitch
+I Am Legend
+The Avengers|avengers
+Aladdin
+Malcolm X
+Django Unchained|django
+Jurassic Park
+Snakes on a Plane
+The Equalizer|equalizer
+Glory
+Man on Fire
+American Gangster
+Ali
+Hancock
+I, Robot|i robot
+Men in Black II|men in black 2
+Men in Black 3
+Bad Boys II|bad boys 2
+Bad Boys for Life
+Bad Boys: Ride or Die|bad boys ride or die
+King Richard
+Suicide Squad
+Wild Wild West
+Enemy of the State
+Shark Tale
+Seven Pounds
+Concussion
+Focus
+Gemini Man
+Bright
+After Earth
+Emancipation
+Six Degrees of Separation
+The Legend of Bagger Vance|legend of bagger vance
+Collateral Beauty
+Spies in Disguise
+Flight
+The Book of Eli|book of eli
+Inside Man
+The Hurricane|hurricane
+Philadelphia
+Crimson Tide
+The Pelican Brief|pelican brief
+John Q|john q.
+Antwone Fisher
+The Great Debaters|great debaters
+Fences
+The Magnificent Seven|magnificent seven
+Unstoppable
+The Taking of Pelham 123|taking of pelham 123
+Deja Vu|déjà vu
+Out of Time
+The Manchurian Candidate|manchurian candidate
+The Bone Collector|bone collector
+The Siege|siege
+Fallen
+Courage Under Fire
+The Preacher's Wife|preachers wife
+Devil in a Blue Dress
+Mo' Better Blues|mo better blues
+He Got Game
+Much Ado About Nothing
+Cry Freedom
+A Soldier's Story|soldiers story
+Safe House
+2 Guns|two guns
+The Equalizer 2|equalizer 2
+The Equalizer 3|equalizer 3
+Roman J. Israel, Esq.|roman j israel esq
+The Little Things|little things
+The Tragedy of Macbeth|tragedy of macbeth|macbeth
+Gladiator II|gladiator 2
+Highest 2 Lowest
+Ricochet
+Virtuosity
+Jackie Brown
+A Time to Kill|time to kill
+Die Hard with a Vengeance|die hard 3
+The Negotiator|negotiator
+Shaft
+Unbreakable
+Glass
+Coach Carter
+The Incredibles|incredibles
+Incredibles 2
+Iron Man
+Iron Man 2
+Captain America: The Winter Soldier|winter soldier
+Avengers: Age of Ultron|age of ultron
+Captain Marvel
+Spider-Man: Far From Home|far from home
+Avengers: Endgame|endgame
+Avengers: Infinity War|infinity war
+The Marvels|marvels
+Star Wars: Episode I - The Phantom Menace|phantom menace|the phantom menace
+Attack of the Clones
+Revenge of the Sith
+Kingsman: The Secret Service|kingsman
+The Hateful Eight|hateful eight
+Kong: Skull Island|kong skull island
+The Hitman's Bodyguard|hitmans bodyguard
+xXx|xxx|triple x
+S.W.A.T.|swat
+Jumper
+Deep Blue Sea
+Goodfellas
+Coming to America
+Do the Right Thing
+Jungle Fever
+Patriot Games
+True Romance
+Sphere
+The Long Kiss Goodnight|long kiss goodnight
+Eve's Bayou|eves bayou
+Rules of Engagement
+Changing Lanes
+Black Snake Moan
+1408
+Lakeview Terrace
+The Other Guys|other guys
+RoboCop|robocop
+Turbo
+Big Game
+The Legend of Tarzan|legend of tarzan
+Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
+The Banker|banker
+Spiral|spiral from the book of saw
+The Protege|the protégé
+Argylle
+The Piano Lesson|piano lesson
+The Garfield Movie|garfield movie
+Kill Bill: Volume 2|kill bill vol 2|kill bill 2
+Juice
+Menace II Society|menace ii society|menace 2 society
+Hard Eight
+Amos & Andrew|amos and andrew
+Loaded Weapon 1|national lampoon's loaded weapon 1
+The Red Violin|red violin
+Formula 51|the 51st state
+Basic
+Twisted
+In My Country
+The Man|man
+Freedomland
+Home of the Brave
+Resurrecting the Champ
+Cleaner
+Soul Men
+The Spirit|spirit
+Mother and Child
+Meeting Evil
+Reasonable Doubt
+Oldboy
+Chi-Raq|chi raq
+Cell
+Made in America
+Where the Day Takes You
+Winter's Tale|winters tale
+Anchorman 2: The Legend Continues|anchorman 2
+Jersey Girl
+Carbon Copy
+Power
+For Queen and Country
+The Mighty Quinn|mighty quinn
+Heart Condition
+Mississippi Masala
+""", """
+Titanic
+Forrest Gump
+The Dark Knight|dark knight
+The Matrix|matrix
+Beverly Hills Cop
+Coming 2 America
+Rush Hour
+Lethal Weapon
+The Nutty Professor|nutty professor
+Black Panther
+Creed
+Get Out
+Top Gun
+Rocky
+Die Hard
+Star Wars|a new hope
+Jaws
+Gladiator
+The Shawshank Redemption|shawshank
+Se7en|seven
+Ray
+Ride Along
+Friday
+Boyz n the Hood|boyz in the hood
+The Fresh Prince of Bel-Air|fresh prince
+Big Momma's House|big mommas house
+Space Jam
+White Men Can't Jump|white men cant jump
+Blade
+The Green Mile|green mile
+""")
+
+_rare_turn('Name something you would find in a living room', MIX, 'd_livingroom', """
+Couch|sofa
+TV|television
+Coffee table
+Chair|armchair|recliner|easy chair
+Lamp|lamps
+Rug|carpet|area rug
+Remote|remote control
+Pillow|throw pillows|pillows|cushions
+Fireplace
+Blanket|throw blanket|throw
+Bookshelf|bookcase|shelves|books
+Pictures|photos|picture frames|family photos
+Curtains|drapes|blinds
+Window|windows
+End table|side table
+TV stand|entertainment center
+Plant|plants|houseplant
+Candle|candles
+Loveseat
+Ottoman|footstool
+Speakers|sound bar|soundbar|stereo
+Game console|video games|xbox|playstation
+Coasters
+Magazines|magazine
+Clock
+Mirror
+Painting|art|wall art|artwork
+Ceiling fan|fan
+Piano
+Vase|flowers
+Toys|toy box
+Dog bed|pet bed|dog|cat
+Mantel
+Firewood|logs
+Fireplace tools|poker
+Rocking chair
+Sectional
+Bean bag|bean bag chair
+Futon
+Cable box|dvr|roku|streaming box|apple tv
+DVD player|blu-ray player|dvds
+Router|wifi
+Light switch|lights
+Outlet
+Thermostat
+Vent
+Door
+Stairs
+Floor|hardwood floor
+Wall
+Ceiling
+Chandelier
+Record player|turntable|records
+Guitar
+Board games|games|puzzles|puzzle
+Playing cards
+Photo album|photo albums
+Trophy|trophies
+Family portrait
+Wedding photo
+Bar cart|liquor cabinet
+Wine rack
+Tray
+Bowl|decorative bowl
+Knickknacks|figurines|trinkets
+Christmas tree
+Stockings
+Aquarium|fish tank
+Bird cage
+Cat tree|scratching post
+Baby gate
+Playpen|pack n play
+Baby swing
+Shoes
+Backpack
+Laptop|computer
+Tablet|ipad
+Phone|cell phone|phone charger|charger
+Headphones
+Newspaper
+Mail
+Tissues|kleenex
+Glasses|reading glasses
+Cup|drink|mug
+Snacks|popcorn
+Crumbs|dust
+Vacuum
+Air purifier
+Humidifier
+Space heater|heater
+Air conditioner|ac
+Smoke detector
+Smart speaker|alexa|echo|google home
+Projector
+Bench
+Console table
+Cabinet|china cabinet|curio cabinet
+Desk
+Slipcover
+Doily
+Basket|baskets
+Storage bins
+Trunk|chest
+Stool
+Floor lamp
+Sconce
+String lights
+Hooks
+Coat rack
+Umbrella stand
+Globe
+Telescope
+Chess set|chess board
+Exercise bike|treadmill|peloton
+Yoga mat
+""", """
+Bed
+Toilet
+Bathtub
+Shower
+Stove|oven
+Refrigerator|fridge
+Dishwasher
+Washing machine|washer
+Dryer
+Lawn mower
+Car
+Sink
+Microwave
+Toaster
+Crib
+Dresser
+Closet
+Garage door
+Mailbox
+Swing set
+Grill
+Hot tub
+Pool
+Workbench
+Shovel
+Mattress
+Shower curtain
+Toothbrush
+Medicine cabinet
+Bunk bed
+""")
+
+_rare_turn('Name a subject or class taught in school or college', MIX, 'd_subjects', """
+Math|mathematics|maths
+English|language arts|ela
+Science
+History
+Gym|pe|physical education|p.e.
+Art
+Music
+Reading
+Writing
+Spelling
+Social studies
+Geography
+Algebra
+Geometry
+Biology
+Chemistry
+Physics
+Spanish
+French
+Calculus
+Health|health class
+Computer science|computers|coding|programming
+Band
+Choir|chorus
+Drama|theater|theatre
+Economics|econ
+Government|civics
+Psychology|psych
+Literature|lit
+Home economics|home ec
+Shop|wood shop|woodshop|shop class
+Typing|keyboarding
+Driver's ed|drivers ed|driver education
+German
+Latin
+Italian
+Chinese|mandarin
+Japanese
+Russian
+American Sign Language|sign language|asl
+Sociology
+Philosophy
+Anthropology
+Political science|poli sci
+Statistics|stats
+Trigonometry|trig
+Pre-calculus|precalculus|pre-calc
+Pre-algebra
+Arithmetic
+Earth science
+Physical science
+Environmental science
+Astronomy
+Geology
+Anatomy|anatomy and physiology
+Zoology
+Botany
+Marine biology
+Ecology
+Genetics
+Microbiology
+Organic chemistry|orgo
+Biochemistry
+Engineering
+Robotics
+Architecture
+Accounting
+Finance
+Marketing
+Business|business administration
+Management
+Entrepreneurship
+Law|business law
+Criminal justice|criminology
+Nursing
+Medicine|pre-med
+Pharmacology
+Kinesiology|exercise science
+Nutrition
+Public health
+Education|teaching
+Journalism
+Communications|communication
+Public speaking|speech
+Debate
+Creative writing
+Poetry
+Grammar
+Composition|english comp
+World history
+U.S. history|us history|american history
+European history
+Ancient history
+Art history
+Religion|theology|religious studies|bible
+Ethics
+Logic
+Linguistics
+Film|film studies
+Photography
+Graphic design
+Ceramics|pottery
+Painting
+Drawing
+Sculpture
+Dance
+Orchestra
+Music theory
+Piano
+Guitar
+Yearbook
+Study hall
+Recess
+Lunch
+Homeroom
+Library
+Handwriting|penmanship|cursive
+Phonics
+Vocabulary|vocab
+Cooking|culinary arts
+Sewing
+Auto shop|auto mechanics
+Welding
+Agriculture|ag|ffa
+Cosmetology
+Carpentry
+Electronics
+Drafting|cad
+Personal finance|financial literacy
+Sex ed|sex education
+ROTC|jrotc
+Swimming
+Weightlifting|weight training
+Yoga
+Greek
+Hebrew
+Arabic
+Portuguese
+Korean
+Hindi
+Gender studies|women's studies|womens studies
+African American studies|black studies
+International relations
+Urban planning
+Social work
+Library science
+Information technology|it
+Cybersecurity
+Data science
+Artificial intelligence|ai|machine learning
+Web design
+Game design
+Animation
+Aerospace engineering
+Mechanical engineering
+Civil engineering
+Electrical engineering
+Chemical engineering
+Neuroscience
+Physiology
+Astrophysics
+Meteorology
+Oceanography
+Paleontology
+Archaeology
+Forensics|forensic science
+Physical therapy
+Occupational therapy
+Speech pathology
+Special education
+Early childhood education
+Counseling
+Hospitality|hotel management
+Sports management
+Fashion design|fashion
+Interior design
+Music production
+Screenwriting
+Acting
+Musical theater|musical theatre
+Jazz band
+Marching band
+Macroeconomics
+Microeconomics
+Human geography
+World religions
+Mythology
+Shakespeare
+Humanities
+Western civilization|western civ
+Classics
+STEM
+Lab|science lab
+""", """
+Detention
+Principal
+Teacher
+Backpack
+Homework
+Locker
+Bus
+Cafeteria
+Pencil
+Desk
+Chalkboard
+Bell
+Hall pass
+Report card
+Graduation
+Prom
+Homecoming
+Football game
+Fire drill
+Field trip
+Summer vacation
+Diploma
+Tuition
+Dorm
+Fraternity
+Sorority
+Mascot
+Janitor
+Nurse's office|nurse
+Textbook
+Test
+Quiz
+Grade
+""")
+
+_rare_turn('Name a sport or event at the Summer or Winter Olympics', SP, 'd_olympics', """
+Swimming
+Gymnastics
+Track and field|athletics|track
+Basketball
+Soccer|football
+Figure skating
+Ice hockey|hockey
+Skiing|alpine skiing|downhill skiing|downhill
+Diving
+Volleyball
+Beach volleyball
+Tennis
+Boxing
+Wrestling
+100 meters|100m|100 meter dash|100-meter dash
+Marathon
+Snowboarding
+Bobsled|bobsleigh
+Curling
+Speed skating
+Weightlifting
+Cycling
+Rowing
+Golf
+Baseball
+Softball
+Archery
+Fencing
+Judo
+Taekwondo
+Karate
+Table tennis|ping pong
+Badminton
+Water polo
+Synchronized swimming|artistic swimming
+Equestrian|horse riding|dressage|show jumping
+Sailing
+Canoeing|kayaking|canoe|kayak
+Surfing
+Skateboarding
+Rugby|rugby sevens
+Field hockey
+Handball|team handball
+Shooting
+Triathlon
+Modern pentathlon|pentathlon
+Decathlon
+Heptathlon
+Pole vault
+High jump
+Long jump
+Triple jump
+Shot put
+Discus|discus throw
+Javelin|javelin throw
+Hammer throw|hammer
+Hurdles|110 hurdles|100 hurdles|400 hurdles
+Relay|4x100 relay|4x400 relay|relay race
+200 meters|200m
+400 meters|400m
+800 meters|800m
+1500 meters|1500m|the mile
+5000 meters|5k|5000m
+10,000 meters|10k|10000m
+Steeplechase
+Race walking|race walk|racewalking
+Luge
+Skeleton
+Biathlon
+Cross-country skiing|cross country skiing|nordic skiing
+Ski jumping|ski jump
+Nordic combined
+Freestyle skiing|moguls|aerials
+Slalom|giant slalom
+Super-G|super g
+Halfpipe
+Slopestyle
+Big air
+Short track speed skating|short track
+Ice dancing|ice dance
+Pairs skating|pairs
+Balance beam|beam
+Floor exercise|floor
+Vault
+Uneven bars|bars
+Pommel horse
+Rings|still rings
+Parallel bars
+High bar|horizontal bar
+Rhythmic gymnastics
+Trampoline
+All-around|gymnastics all-around
+Freestyle|freestyle swimming|100 free|50 free
+Backstroke
+Breaststroke
+Butterfly
+Individual medley|im|medley
+Medley relay
+Platform diving|10 meter platform|platform
+Springboard|3 meter springboard
+Open water swimming|marathon swimming
+BMX|bmx racing|bmx freestyle
+Mountain biking|mountain bike
+Road cycling|road race
+Track cycling|velodrome|keirin
+Sport climbing|climbing|rock climbing
+Breaking|breakdancing
+3x3 basketball|3 on 3 basketball
+Flag football
+Lacrosse
+Cricket
+Squash
+Ski mountaineering
+Greco-Roman wrestling|greco roman wrestling
+Freestyle wrestling
+Skeet shooting|skeet|trap shooting|trap
+Air rifle|rifle
+Air pistol|pistol
+Eventing
+Epee|épée
+Foil
+Sabre|saber
+Sculls|single sculls|double sculls
+Coxed eight|eights
+Canoe slalom|whitewater slalom
+Kayak cross
+Tug of war
+Polo
+Rope climbing|rope climb
+Croquet
+Speed skiing
+Team gymnastics|team final
+Mixed relay
+Snowboard cross|boardercross
+Ski cross
+Parallel giant slalom
+Mass start
+Team pursuit
+Monobob
+Two-man bobsled|two man bobsled
+Four-man bobsled|four man bobsled
+Doubles luge
+Mixed doubles curling
+Team figure skating|team event
+Clean and jerk
+Snatch
+Kiteboarding|kitesurfing
+Windsurfing
+Laser|dinghy sailing
+""", """
+American football|nfl
+Bowling
+Darts
+Chess
+Pool|billiards
+NASCAR|auto racing|formula 1
+Cheerleading
+Ultimate frisbee|frisbee
+Pickleball
+Dodgeball
+Kickball
+Bodybuilding
+Arm wrestling
+Poker
+Esports|video games
+Rodeo|bull riding
+Horse racing|kentucky derby
+Sumo|sumo wrestling
+Mixed martial arts|mma|ufc
+Pro wrestling|wwe
+Fishing
+Hunting
+Cornhole
+Mini golf
+Paintball
+Roller derby
+Australian rules football
+Netball
+Snooker
+Tag
+""")
+
+# ---- Day 18 ----
+_rare_turn('Name a first name that starts with the letter K (boy or girl)', MIX, 'd_knames', """
+Kevin
+Kyle
+Karen
+Katie|kate|katy
+Katherine|kathryn|kathy|katharine
+Kim|kimberly
+Kelly|kelley
+Kayla
+Keith
+Ken|kenneth|kenny
+Kristen|kristin
+Kylie
+Kendall
+Kennedy
+Kaylee|kayleigh
+Kara
+Kari
+Karla
+Katrina
+Kay
+Keira|kiera
+Kelsey
+Kendra
+Kenya
+Kerry|keri
+Khloe
+Kiara
+Kinsley
+Kira
+Kirsten
+Kourtney
+Krista
+Kristina|kristine
+Krystal
+Kyla
+Kyra
+Kai
+Kaden|kayden
+Kaleb
+Kane
+Kareem
+Karl
+Keanu
+Keaton
+Keegan
+Keenan
+Kellen
+Kelvin
+Kendrick
+Kent
+Kenyon
+Kermit
+Kerwin
+Khalil
+Kian
+Kieran
+Killian
+King
+Kingston
+Kip
+Kirby
+Kirk
+Kit
+Klaus
+Knox
+Kobe
+Koda
+Kody
+Kolby
+Kris
+Kristian
+Kristopher
+Kurt
+Kurtis
+Kwame
+Kylan
+Kyler
+Kyree
+Kyrie
+Kaia
+Kailani
+Kaitlin
+Kalani
+Kali
+Kaliyah
+Kallie
+Kamala
+Kamila
+Kamryn
+Karina
+Karissa
+Karlie|karly
+Karma
+Karolina
+Kasey
+Kassandra|kassie
+Katarina
+Kathleen
+Katia|katya
+Kaya
+Kaydence
+Kayleen
+Keely
+Keisha
+Kelis
+Kenia
+Kenna
+Kensington
+Kenzie
+Keziah
+Kiana
+Kiki
+Kimber
+Kimora
+Kinley
+Kitty
+Kora
+Kori
+Kyleigh
+Kylee
+Kaiser
+Kal
+Kamari
+Kamden
+Kannon
+Karson
+Karter
+Kase
+Kash
+Kason
+Kasper
+Kayson
+Keandre
+Keon
+Kelby
+Kemp
+Kenji
+Kenzo
+Keoni
+Kevon
+Khalid
+Khari
+Kiefer
+Kingsley
+Klay
+Kohen
+Konnor
+Korbin
+Kruz
+Kye
+Kylo
+Kyson
+""", """
+Chris
+Carl
+Carol
+Cathy
+Connor
+Caleb
+Chloe
+Claire
+Cindy
+Craig
+Quinn
+Quentin
+Gary
+Greg
+Gina
+Michael
+John
+Mary
+James
+Jennifer
+Sarah
+Emily
+Robert
+Linda
+William
+Cody
+Cameron
+Courtney
+Christina
+Charlie
+""")
+
+_rare_turn('Name a song with a color in the title', 'Music', 'd_colorsongs', """
+Purple Rain
+Yellow
+Yellow Submarine
+Blue Suede Shoes
+Brown Eyed Girl
+Paint It Black|paint it, black
+Back in Black
+Black or White
+Red
+Lady in Red
+Little Red Corvette
+Pink
+Blue (Da Ba Dee)|blue|im blue
+Black Hole Sun
+Blackbird
+White Christmas
+Blue Christmas
+Purple Haze
+Green Onions
+Brown Sugar
+Goodbye Yellow Brick Road
+Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
+Mellow Yellow
+Big Yellow Taxi
+Yellow Rose of Texas|the yellow rose of texas
+Black Dog
+Black Magic Woman
+Black Water
+Black Velvet
+Black Betty
+Fade to Black
+Men in Black
+Black Beatles
+Black Parade|welcome to the black parade
+Black
+Long Black Train
+Black Horse and the Cherry Tree
+Blue Moon
+Blue Bayou
+Blue Velvet
+Blue Monday
+Behind Blue Eyes
+Blue Eyes Crying in the Rain
+Blue Jean Blues|blue jeans
+Forever in Blue Jeans
+Blue Ain't Your Color|blue aint your color
+Blue Hawaii
+Blue Sky|mr. blue sky|mr blue sky
+Blue on Black
+Crystal Blue Persuasion
+Song Sung Blue
+Baby Blue
+Pale Blue Eyes
+Tangled Up in Blue
+Blue Orchid
+Blue
+Blue Kentucky Girl
+Blue Moon of Kentucky
+Red Red Wine
+Red Solo Cup
+Red Rain
+99 Red Balloons
+Red Light Special
+Red House
+Red Barchetta
+Red Dirt Road
+Little Red Wagon
+Little Red Riding Hood|lil red riding hood
+Red High Heels
+Red Ragtop
+Red Roses for a Blue Lady
+Roses Are Red
+Seeing Red
+Pink Cadillac
+Pink Houses
+Pink Pony Club
+Pink + White|pink and white
+Pink Moon
+Pink Skies
+Pretty in Pink
+Think Pink
+Pink Venom
+Green Light
+Green River
+Green, Green Grass of Home|green green grass of home
+Green Eyes
+Green Tambourine
+Greensleeves
+Bein' Green|its not easy being green|bein green
+Little Green Apples
+Orange Crush
+Orange Colored Sky
+Orange Blossom Special
+Purple People Eater|the purple people eater
+Deep Purple
+Purple Hat
+Lavender Haze
+Lavender Blue
+Violet
+Violet Hill
+White Wedding
+White Room
+White Rabbit
+A Whiter Shade of Pale|whiter shade of pale
+Nights in White Satin
+White Flag
+White Lines
+White Horse
+White Iverson
+Black and Yellow
+Ebony and Ivory
+Silver Bells
+Silver Springs
+Hi-Ho Silver Lining|hi ho silver lining
+Gold
+Gold Digger
+Golden
+Fields of Gold
+Heart of Gold
+Band of Gold
+Golden Years
+Golden Slumbers
+After the Gold Rush
+Goldfinger
+Gold on the Ceiling
+Gold Dust Woman
+Golden Hour
+Brown Eyes Blue|don't it make my brown eyes blue|dont it make my brown eyes blue
+Bad, Bad Leroy Brown|bad bad leroy brown
+Brown Skin Girl
+Grey Street|gray street
+Shades of Gray
+Touch of Grey|touch of gray
+Scarlet Begonias
+Crimson and Clover
+Maroon
+Indigo
+Mood Indigo
+Colors
+True Colors
+Colors of the Wind
+Rainbow
+Rainbow Connection|the rainbow connection
+Somewhere Over the Rainbow|over the rainbow
+She's a Rainbow|shes a rainbow
+Black Balloon
+Back to Black
+Black Widow
+Black Magic
+Blacker the Berry|the blacker the berry
+Black Sabbath
+Black Coffee
+Bluer Than Blue
+Blue Morning, Blue Day|blue morning blue day
+Midnight Blue
+Navy Blue
+Electric Blue
+Baby's in Black|babys in black
+Yellow Ledbetter
+Yellow Flicker Beat
+Yellow Bird
+Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini|yellow polka dot bikini
+18 Yellow Roses
+Red Dirt Girl
+The Red
+Orange Sky
+Tangerine
+White Liar
+Black Tears
+Pink Champagne
+Amber
+Silver and Gold
+Silver Lining
+""", """
+Billie Jean
+Thriller
+Bohemian Rhapsody
+Stairway to Heaven
+Imagine
+Hey Jude
+Yesterday
+Smells Like Teen Spirit
+Shake It Off
+Uptown Funk
+Like a Rolling Stone
+Respect
+My Girl
+Dancing Queen
+Sweet Caroline
+Don't Stop Believin'|dont stop believin|dont stop believing
+Livin' on a Prayer|livin on a prayer
+Jolene
+Roxanne
+Hotel California
+Wonderwall
+Rolling in the Deep
+Bad Guy
+Hello
+Happy
+Old Town Road
+Despacito
+Let It Be
+Raspberry Beret
+Cherry Bomb
+Ruby Tuesday
+Peaches
+Lemon
+""")
+
+_rare_turn('Name a movie whose title is just one word', POP, 'd_oneword', """
+Titanic
+Jaws
+Frozen
+Avatar
+Shrek
+Gladiator
+Rocky
+Inception
+Grease
+Psycho
+Alien
+Halloween
+Elf
+Up
+Cars
+Coco
+Moana
+Tangled
+Aladdin
+Bambi
+Dumbo
+Pinocchio
+Cinderella
+Mulan
+Hercules
+Tarzan
+Pocahontas
+Fantasia
+Zootopia
+Encanto
+Ratatouille
+Brave
+Luca
+Soul
+Onward
+Elemental
+Wish
+Wicked
+Barbie
+Oppenheimer
+Interstellar
+Tenet
+Dunkirk
+Memento
+Joker
+Parasite
+Whiplash
+Braveheart
+Goodfellas
+Scarface
+Casino
+Heat
+Casablanca
+Vertigo
+Chinatown
+Network
+Rambo
+Predator
+Aliens
+Robocop|robo cop
+Speed
+Twister
+Armageddon
+Gravity
+Arrival
+Dune
+Looper
+Lucy
+Her
+Juno
+Superbad
+Bridesmaids
+Clueless
+Beetlejuice
+Ghostbusters
+Gremlins
+Footloose
+Flashdance
+Fame
+Big
+Hook
+Jumanji
+Matilda
+Casper
+Babe
+Beethoven
+Flubber
+Holes
+Enchanted
+Maleficent
+Cruella
+Hairspray
+Chicago
+Cabaret
+Annie
+Oliver!|oliver
+Rent
+Cats
+Hamilton
+Dreamgirls
+Evita
+Amadeus
+Gandhi
+Lincoln
+Patton
+Ali
+Ray
+Elvis
+Rocketman
+Selma
+Milk
+Capote
+Frida
+Jackie
+Spencer
+Nixon
+JFK
+Troy
+300
+Spartacus
+Cleopatra
+Ben-Hur|ben hur
+Excalibur
+Willow
+Labyrinth
+Legend
+Stardust
+Eragon
+Twilight
+Divergent
+Insurgent
+Allegiant
+Carrie
+Misery
+It
+Cujo
+Christine
+Scream
+Saw
+Hostel
+Insidious
+Sinister
+Hereditary
+Midsommar
+Us
+Nope
+Smile
+Barbarian
+Pearl
+X
+M3GAN|megan
+Candyman
+Poltergeist
+Piranha
+Anaconda
+Arachnophobia
+Tremors
+Cloverfield
+Godzilla
+Rampage
+Transformers
+Battleship
+Elysium
+Oblivion
+Prometheus
+Moon
+Sunshine
+Contact
+Signs
+Unbreakable
+Split
+Glass
+Old
+Trap
+Taken
+Unknown
+Nonstop|non-stop
+Flightplan
+Flight
+Sully
+Unstoppable
+Skyfall
+Spectre
+Goldfinger
+Thunderball
+Moonraker
+Octopussy
+GoldenEye|goldeneye
+Batman
+Superman
+Hulk
+Thor
+Deadpool
+Logan
+Venom
+Morbius
+Aquaman
+Shazam!|shazam
+Spawn
+Blade
+Daredevil
+Elektra
+Catwoman
+Hancock
+Megamind
+Minions
+Sing
+Trolls
+Rio
+Robots
+Bolt
+Planes
+Turbo
+Home
+Epic
+Storks
+Smallfoot
+Abominable
+Migration
+Leo
+Flow
+Antz
+Madagascar
+Rango
+Coraline
+Frankenweenie
+Hugo
+Paddington
+Wonka
+Hitch
+Click
+Bedazzled
+Zoolander
+Stripes
+Caddyshack
+Airplane!|airplane
+Spaceballs
+Tootsie
+Arthur
+Splash
+Cocktail
+Ghost
+Sabrina
+Notorious
+Rebecca
+Spellbound
+Rope
+Marnie
+Giant
+Shane
+Hud
+Tombstone
+Unforgiven
+Silverado
+Maverick
+Platoon
+Glory
+Midway
+Fury
+Jarhead
+Atonement
+Philadelphia
+Traffic
+Crash
+Babel
+Spotlight
+Moonlight
+CODA|coda
+Nomadland
+Roma
+Birdman
+Argo
+Boyhood
+Room
+Brooklyn
+Carol
+Tár|tar
+Babylon
+Belfast
+Minari
+Mank
+Vice
+Snowden
+Zodiac
+Seven|se7en
+Fargo
+Rushmore
+Magnolia
+Adaptation
+Sideways
+Nebraska
+Election
+Fletch
+Tommy
+Hair
+Help!|help
+Yesterday
+Once
+Selena
+Challengers
+Saltburn
+Anora
+Conclave
+Sinners
+Weapons
+Longlegs
+Twisters
+Napoleon
+Ferrari
+Maestro
+Priscilla
+Air
+Blackberry
+Tetris
+Nyad
+Rustin
+Emma
+Clue
+Mallrats
+Clerks
+Dogma
+Jawbreaker
+Heathers
+Scrooged
+Krampus
+Klaus
+Noelle
+Spirited
+Prancer
+""", """
+Star Wars
+The Godfather|godfather
+The Matrix|matrix
+Toy Story
+Home Alone
+Jurassic Park
+Forrest Gump
+Pulp Fiction
+The Lion King|lion king
+Finding Nemo
+Top Gun
+Die Hard
+Back to the Future
+Iron Man
+The Dark Knight|dark knight
+Harry Potter
+The Avengers|avengers
+Mean Girls
+The Notebook|notebook
+Fight Club
+The Shining|shining
+The Exorcist|exorcist
+The Terminator|terminator
+The Goonies|goonies
+Spider-Man|spiderman
+Black Panther
+La La Land
+Get Out
+Step Brothers
+The Hangover|hangover
+Dirty Dancing
+Pretty Woman
+Monsters, Inc.|monsters inc
+""")
+
+_rare_turn('Name a famous YouTuber, streamer, podcaster or social media influencer', POP, 'd_influencers', """
+MrBeast|mr beast|jimmy donaldson
+PewDiePie|pewdiepie
+Logan Paul
+Jake Paul
+Joe Rogan
+Charli D'Amelio|charli damelio
+Addison Rae
+Khaby Lame
+Kai Cenat
+IShowSpeed|speed|ishowspeed
+Ninja
+Markiplier
+Jacksepticeye
+Dude Perfect
+Ryan Kaji|ryan's world|ryans world
+Emma Chamberlain
+David Dobrik
+James Charles
+Jeffree Star
+Shane Dawson
+Jenna Marbles
+Smosh
+Rhett & Link|rhett and link|good mythical morning
+Lilly Singh|superwoman
+Casey Neistat
+Marques Brownlee|mkbhd
+Mark Rober
+Dream
+DanTDM|dantdm
+Preston
+SSSniperWolf|sssniperwolf
+Pokimane
+Valkyrae
+xQc|xqc
+Dr Disrespect|dr disrespect|dr. disrespect
+Shroud
+Tfue
+Adin Ross
+Hasan Piker|hasanabi|hasan
+Ludwig
+Asmongold
+Sykkuno
+Disguised Toast
+Corpse Husband|corpse
+TommyInnit|tommyinnit
+Technoblade
+GeorgeNotFound|georgenotfound
+CaseOh|caseoh
+Jynxzi
+Nickmercs|nickmercs
+TimTheTatman|timthetatman
+Alex Cooper|call her daddy
+Theo Von
+Andrew Schulz
+Bobbi Althoff
+Marc Maron
+Bill Simmons
+Pat McAfee
+Dave Portnoy|el presidente
+Ben Shapiro
+Hank Green
+John Green
+Vsauce|vsauce|michael stevens
+Veritasium
+Kurzgesagt
+CGP Grey|cgp grey
+Tom Scott
+Linus Tech Tips|linus|linus sebastian
+Unbox Therapy
+iJustine|ijustine
+Zach King
+Brent Rivera
+Lele Pons
+Liza Koshy
+King Bach
+Cameron Dallas
+Nash Grier
+Bella Poarch
+Dixie D'Amelio|dixie damelio
+Loren Gray
+Bryce Hall
+Noah Beck
+Josh Richards
+Tana Mongeau
+Trisha Paytas
+Gabbie Hanna
+Colleen Ballinger|miranda sings
+Tyler Oakley
+Connor Franta
+Troye Sivan
+Zoella|zoe sugg
+Alfie Deyes
+KSI|ksi
+Sidemen
+Miniminter
+Dan and Phil|daniel howell|dan howell|phil lester
+Caspar Lee
+Joe Sugg
+NikkieTutorials|nikkietutorials|nikkie de jager
+Michelle Phan
+Bethany Mota
+Huda Kattan|huda beauty
+Alix Earle
+Mikayla Nogueira
+Dylan Mulvaney
+Brittany Broski
+Chris Olsen
+Drew Afualo
+Tinx
+Nara Smith
+Hannah Neeleman|ballerina farm
+Binging with Babish|babish
+Joshua Weissman
+Nick DiGiovanni
+Rosanna Pansino
+First We Feast|hot ones|sean evans
+Matt Stonie
+Nikocado Avocado
+Coyote Peterson
+Danny Duncan
+FaZe Rug|faze rug
+FaZe Banks|faze banks
+Ricegum|ricegum
+Lance Stewart
+Unspeakable
+Stephen Sharer
+Jordan Matter
+Ninja Kidz TV|ninja kidz
+Kids Diana Show|diana
+Like Nastya|nastya
+Blippi
+Ms. Rachel|ms rachel
+JoJo Siwa
+Salish Matter
+Piper Rockelle
+The Stokes Twins|stokes twins
+Dobre Brothers|dobre twins
+Dolan Twins|dolan twins
+Sturniolo Triplets|sturniolo triplets
+Sam and Colby
+MatPat|matpat|game theory
+Jaiden Animations
+TheOdd1sOut|theodd1sout|odd1sout
+Domics
+Penguinz0|moistcr1tikal|charlie|cr1tikal
+Cody Ko
+Danny Gonzalez
+Drew Gooden
+Kurtis Conner
+Jarvis Johnson
+Ryan Trahan
+Airrack
+Yes Theory
+Sam Sulek
+Bradley Martyn
+Jeff Nippard
+Chloe Ting
+Blogilates|cassey ho
+Yoga with Adriene|adriene mishler
+Ali Abdaal
+Matt D'Avella|matt davella
+Graham Stephan
+Dave Ramsey
+Gary Vaynerchuk|gary vee
+Alex Hormozi|hormozi
+Mel Robbins
+Jay Shetty
+Lex Fridman
+Andrew Huberman|huberman
+Steven Bartlett|diary of a ceo
+Shannon Sharpe
+Druski
+Funny Marco
+Duke Dennis
+Agent 00|agent00
+Fanum
+Sketch
+Plaqueboymax
+Quackity
+Ibai
+AuronPlay|auronplay
+El Rubius|rubius
+CarryMinati|carryminati
+Bhuvan Bam|bb ki vines
+HolaSoyGerman|holasoygerman
+Luisito Comunica
+Whindersson Nunes
+Felipe Neto
+""", """
+Taylor Swift
+Beyonce
+Tom Hanks
+LeBron James|lebron
+Kim Kardashian
+Kylie Jenner
+Elon Musk
+Oprah Winfrey|oprah
+Ellen DeGeneres|ellen
+Jimmy Fallon
+Kevin Hart
+Dwayne Johnson|the rock
+Selena Gomez
+Justin Bieber
+Cristiano Ronaldo|ronaldo
+Donald Trump|trump
+Barack Obama|obama
+Mark Zuckerberg|zuckerberg
+Bill Gates
+Jeff Bezos
+Howard Stern
+Rush Limbaugh
+Ryan Seacrest
+Gordon Ramsay
+Martha Stewart
+Snoop Dogg
+Drake
+Rihanna
+Zendaya
+Tom Brady
+""")
+
+_rare_turn('Name a famous city in Asia', GEO, 'd_asiacities', """
+Tokyo
+Beijing|peking
+Hong Kong
+Shanghai
+Singapore
+Dubai
+Bangkok
+Seoul
+Mumbai|bombay
+Delhi|new delhi
+Jerusalem
+Kyoto
+Osaka
+Hanoi
+Ho Chi Minh City|saigon
+Manila
+Jakarta
+Kuala Lumpur
+Taipei
+Istanbul
+Tel Aviv
+Mecca|makkah
+Baghdad
+Tehran
+Kabul
+Karachi
+Lahore
+Islamabad
+Kolkata|calcutta
+Bangalore|bengaluru
+Chennai|madras
+Hyderabad
+Agra
+Jaipur
+Varanasi
+Kathmandu
+Dhaka
+Colombo
+Yangon|rangoon
+Phnom Penh
+Siem Reap
+Vientiane
+Chiang Mai
+Phuket
+Pattaya
+Denpasar
+Macau|macao
+Guangzhou|canton
+Shenzhen
+Chengdu
+Xi'an|xian
+Wuhan
+Nanjing
+Hangzhou
+Tianjin
+Chongqing
+Harbin
+Lhasa
+Urumqi
+Pyongyang
+Busan
+Incheon
+Hiroshima
+Nagasaki
+Yokohama
+Nagoya
+Sapporo
+Fukuoka
+Kobe
+Nara
+Naha
+Ulaanbaatar|ulan bator
+Vladivostok
+Novosibirsk
+Almaty
+Astana|nur-sultan
+Tashkent
+Samarkand
+Bishkek
+Dushanbe
+Ashgabat
+Baku
+Tbilisi
+Yerevan
+Ankara
+Izmir
+Antalya
+Damascus
+Aleppo
+Beirut
+Amman
+Petra
+Riyadh
+Jeddah
+Medina
+Doha
+Abu Dhabi
+Kuwait City
+Manama
+Muscat
+Sanaa|sana'a
+Aden
+Haifa
+Bethlehem
+Nazareth
+Gaza|gaza city
+Ramallah
+Basra
+Mosul
+Erbil
+Isfahan
+Shiraz
+Mashhad
+Kandahar
+Herat
+Peshawar
+Rawalpindi
+Pune
+Ahmedabad
+Surat
+Lucknow
+Kochi|cochin
+Amritsar
+Darjeeling
+Srinagar
+Thimphu
+Male|malé
+Kandy
+Mandalay
+Naypyidaw
+Luang Prabang
+Da Nang
+Hue
+Hoi An
+Cebu
+Davao
+Quezon City
+Surabaya
+Bandung
+Yogyakarta
+Medan
+Johor Bahru
+Penang|george town
+Malacca|melaka
+Bandar Seri Begawan
+Dili
+Kaohsiung
+Taichung
+Suzhou
+Qingdao
+Dalian
+Shenyang
+Kunming
+Guilin
+Xiamen
+Sanya
+Jeju|jeju city
+Daegu
+Gwangju
+Sendai
+Kanazawa
+Nikko
+Hakone
+Kawasaki
+Saitama
+Chiba
+Pokhara
+Chittagong
+Jaffna
+Bukhara
+Khiva
+""", """
+New York|nyc
+London
+Paris
+Rome
+Sydney
+Los Angeles
+Cairo
+Moscow
+Rio de Janeiro|rio
+Mexico City
+Toronto
+Berlin
+Madrid
+Athens
+Cape Town
+Nairobi
+Lagos
+Chicago
+Miami
+Honolulu
+Melbourne
+Auckland
+Vancouver
+Buenos Aires
+Lima
+Casablanca
+Marrakech
+Johannesburg
+Amsterdam
+Vienna
+St. Petersburg|st petersburg
+Las Vegas
+""")

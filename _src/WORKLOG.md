@@ -984,3 +984,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 144 - Daily Rare days 13-14 (8-9 Jan). TOOLS: /tmp/days/dNN.py bodies + mkday.py DAY body; shipit.sh runs checks + deploy.
 - d13: cnames, namesongs, bodyparts, twotoms, colleges. d14: scifi, womensingers, fish, costumes, hockey. 90 questions left (days 15-32).
+
+## Build 146 - Daily Rare days 15-16 (10-11 Jan)
+- d15: bnames, bedroom, musicals, usbands, noneuro. d16: placesongs, procedurals, office, mensingers, reptiles. 80 questions left (days 17-32).
+- Bank ALREADY HAS (don't reuse): see/do at a wedding, at an airport, at the beach, hospital/doctor, kid's birthday, road trip, camping, new baby, purse/pocket, things people lose/collect, sushi menu, Indian menu, burger toppings, London/Paris sights. /tmp/allq.txt regex misses double-quoted prompts - trust mkday's assert.
