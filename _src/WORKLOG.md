@@ -1536,3 +1536,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT gap pass: nbapoints coaster famkids | careerlen hitsong married celebyear | stadiumcap runtime reign | console songlen | tracks filmcount broadwayyear | days 12-24.
 - Gap pass: nbapoints coaster married fine. reign +18 (extra_topics22.py), console +11 (extra_topics9.py), build 298. **Expected total is now 155809.**
 - NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap runtime songlen tracks filmcount broadwayyear | days 12-24 lists.
+- Gap pass: runtime tracks heisman derby fine. tonys +19 (extra_topics61.py), snlseasons +28 (extra_topics54.py), build 299. **Expected total is now 155856.**
+- NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap songlen filmcount broadwayyear caryear foodyear spaceyear hurricane tech stairs counties(closed 50 ok) albumyear charage indep mediayear toyyear oscarnoms fieldsize collegeyear albums numberones chainfounded grammys bandformed.

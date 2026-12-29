@@ -4543,6 +4543,34 @@ Adobe;1982
 Samsung;1938
 Sony;1946
 Nintendo;1889
+Electronic Arts|ea;1982
+Compaq;1982
+Cisco;1984
+BlackBerry|research in motion|rim;1984
+Activision;1979
+Garmin;1989
+Blizzard|blizzard entertainment;1991
+Craigslist;1995
+Expedia;1996
+Napster;1999
+Pandora;2000
+Tripadvisor|trip advisor;2000
+Skype;2003
+Android;2003
+Palantir;2003
+Flickr;2004
+Vimeo;2004
+Grubhub;2004
+Kayak;2004
+Waze;2006
+Tumblr;2007
+GitHub;2008
+Duolingo;2011
+Instacart;2012
+Coinbase;2012
+Peloton;2012
+Bumble;2014
+Anthropic;2021
 OpenAI;2015
 Dropbox;2007
 Twitch;2011

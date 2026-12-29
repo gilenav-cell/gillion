@@ -271,6 +271,26 @@ Ed Sheeran;2
 Sabrina Carpenter;2
 Fleetwood Mac;1
 ABBA;1
+Barbra Streisand|streisand;5
+Christina Aguilera|aguilera;5
+Justin Timberlake|timberlake;5
+Olivia Newton-John;5
+Boyz II Men;5
+Ludacris;5
+Kanye West|kanye|ye;5
+Paula Abdul;6
+Maroon 5;4
+Pink|p!nk;4
+Jennifer Lopez|j lo|jlo;4
+TLC;4
+Destiny's Child;4
+Blondie;4
+The Jackson 5|jackson 5|jackson five;4
+Jay-Z|jay z;4
+Kelly Clarkson;3
+Chris Brown;2
+Doja Cat;2
+Lizzo;2
 Nirvana (none)|nirvana;0.4
 Bruce Springsteen (none)|bruce springsteen|springsteen;0.4
 Bob Dylan (none)|bob dylan|dylan;0.4

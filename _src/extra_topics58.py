@@ -178,6 +178,25 @@ Raising Cane's|raising canes|canes;1996
 Shake Shack;2004
 Sweetgreen;2007
 Cava;2011
+Church's Chicken|churchs|church's;1952
+Bob Evans;1948
+Shoney's|shoneys;1947
+Sbarro;1956
+Perkins;1958
+Sizzler;1958
+Shakey's Pizza|shakeys|shakey's;1954
+Tastee-Freez|tastee freez;1950
+Steak 'n Shake|steak n shake|steak and shake;1934
+Friendly's|friendlys;1935
+Krystal;1932
+Big Boy|bob's big boy|frisch's big boy;1936
+Wienerschnitzel;1961
+Del Taco;1964
+Long John Silver's|long john silvers;1969
+Red Robin;1969
+Ruby Tuesday;1972
+Golden Corral;1973
+Checkers|rally's|checkers and rally's;1986
 """, 'Food & Drink', ['A general word (name one chain)|restaurant|fast food|chain|a restaurant'])
 for _t in (1950, 1970, 1990, 1925, 2005):
     closest(f'Name a restaurant chain that got its start closest to {_t}', 'Food & Drink', 'k-chainfounded', 'chainfounded', _t, str(_t), CHF, lambda v: str(int(v)), 'abs', 25)

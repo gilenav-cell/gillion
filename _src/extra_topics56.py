@@ -320,6 +320,40 @@ One Direction|1d;2010
 Fifth Harmony;2012
 BTS;2013
 Blackpink;2016
+ZZ Top;1969
+Earth, Wind & Fire|earth wind and fire|earth wind & fire;1969
+The Allman Brothers Band|allman brothers;1969
+Judas Priest;1969
+Thin Lizzy;1969
+Electric Light Orchestra|elo;1970
+The Doobie Brothers|doobie brothers;1970
+Kraftwerk;1970
+Roxy Music;1970
+America;1970
+Steely Dan;1971
+Styx;1972
+Bad Company;1973
+Cheap Trick;1973
+Devo;1973
+Deep Purple;1968
+Yes;1968
+King Crimson;1968
+Crosby, Stills & Nash|crosby stills and nash|csn|csny|crosby stills nash and young;1968
+Chicago;1967
+Genesis;1967
+Jethro Tull;1967
+The Stooges|stooges;1967
+Santana;1966
+Boston;1975
+Iron Maiden;1975
+Motorhead;1975
+Foreigner;1976
+Tom Petty and the Heartbreakers|tom petty|heartbreakers;1976
+The Cars|cars;1976
+The B-52's|b-52s|b52s;1976
+Joy Division;1976
+Dire Straits;1977
+Toto;1977
 """, POP, ['A general word (name one band)|band|group|rock band|boy band', 'A solo artist, not a band|taylor swift|beyonce|drake|elvis|michael jackson|madonna|prince|adele|eminem|bruno mars|ed sheeran|kanye'])
 for _t in (1970, 1985, 2000, 1960, 2012):
     closest(f'Name a band or group that got together closest to {_t}', POP, 'k-bandformed', 'bandformed', _t, str(_t), BFM, lambda v: str(int(v)), 'abs', 16)
