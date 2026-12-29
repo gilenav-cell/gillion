@@ -690,6 +690,8 @@ Around the World in 80 Days|80 days|around the world in eighty days;80
 Friday the 13th|friday the thirteenth;13
 Sweet sixteen|sweet 16|sixteen candles|16 candles;16
 21-gun salute|21 gun salute|twenty one gun salute;21
+Twenty Questions|20 questions|twenty questions;20
+20/20 vision|20 20 vision|2020 vision|20/20|twenty twenty;20
 Catch-22|catch 22;22
 The 27 Club|27 club;27
 Fifteen minutes of fame|15 minutes of fame;15

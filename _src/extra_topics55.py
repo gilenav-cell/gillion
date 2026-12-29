@@ -389,7 +389,7 @@ The European Union|eu|european union;27
 Brazil (26 states and the Federal District)|brazil;27
 Switzerland (cantons)|switzerland|swiss cantons;26
 The Arab League|arab league;22
-The Eurozone|eurozone|euro;20
+The Eurozone|eurozone|euro;21
 The G20|g20|g 20;20
 Germany (states)|germany;16
 The UN Security Council|security council|un security council;15
