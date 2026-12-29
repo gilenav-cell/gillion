@@ -167,6 +167,34 @@ for _t in (2, 5, 8, 100, 20):
 
 SNL = _nl('snlseasons', """
 Kenan Thompson|kenan;23
+Joe Piscopo|piscopo;4
+Julia Sweeney;4
+Ellen Cleghorne;4
+Mary Gross;4
+Abby Elliott;4
+Sasheer Zamata;4
+Punkie Johnson;4
+Jane Curtin|curtin;5
+Garrett Morris;5
+Laraine Newman;5
+Jan Hooks;5
+Nora Dunn;5
+Colin Quinn;5
+Nasim Pedrad;5
+Chris Redd;5
+Dennis Miller;6
+Victoria Jackson;6
+Taran Killam;6
+Jay Pharoah;6
+Melissa Villasenor|melissa villaseñor;6
+Alex Moffat;6
+Tim Kazurinsky;3
+Jim Breuer|breuer;3
+Billy Crystal;1
+Martin Short;1
+Jenny Slate;1
+Chris Kattan|kattan;8
+Horatio Sanz;8
 Darrell Hammond;14
 Seth Meyers;13
 Colin Jost;12

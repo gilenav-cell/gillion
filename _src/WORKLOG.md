@@ -1534,3 +1534,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT gap pass (in Daily order): famkids boxwins nbapoints quake coaster | careerlen hitsong married celebyear | stadiumcap runtime reign | console songlen | homeruns tracks filmcount broadwayyear | ... then days 12-24.
 - Gap pass: boxwins, quake fine. homeruns +26 (extra_topics22.py), build 297. **Expected total is now 155780.**
 - NEXT gap pass: nbapoints coaster famkids | careerlen hitsong married celebyear | stadiumcap runtime reign | console songlen | tracks filmcount broadwayyear | days 12-24.
+- Gap pass: nbapoints coaster married fine. reign +18 (extra_topics22.py), console +11 (extra_topics9.py), build 298. **Expected total is now 155809.**
+- NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap runtime songlen tracks filmcount broadwayyear | days 12-24 lists.

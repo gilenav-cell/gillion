@@ -269,6 +269,25 @@ Hello, Dolly!|hello dolly;10
 South Pacific;10
 Moulin Rouge!|moulin rouge;10
 The Band's Visit|bands visit;10
+The King and I|king and i;5
+The Music Man|music man;5
+Pippin;5
+Nine;5
+Titanic (the musical)|titanic;5
+Company;6
+Dreamgirls;6
+La Cage aux Folles|la cage;6
+City of Angels;6
+The Wiz|wiz;7
+Big River;7
+Memphis;4
+Ragtime;4
+MJ the Musical|mj;4
+A Gentleman's Guide to Love and Murder|gentlemans guide|a gentleman's guide;4
+Bye Bye Birdie;4
+Newsies;2
+Six;2
+A Strange Loop|strange loop;2
 The Book of Mormon|book of mormon;9
 Fiddler on the Roof|fiddler;9
 A Chorus Line|chorus line;9
