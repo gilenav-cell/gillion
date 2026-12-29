@@ -1359,249 +1359,249 @@ The Chair|chair
 Mo
 """, ['Name a Netflix original series or movie'], POP)
 simple('xmassong', """
-Jingle Bells
-Silent Night
 All I Want for Christmas Is You|all i want for christmas
+The Twelve Days of Christmas|12 days of christmas|twelve days of christmas
+Silent Night
+Jingle Bells
+White Christmas
+Last Christmas
+Joy to the World
+Santa Claus Is Comin' to Town|santa claus is coming to town
 Rudolph the Red-Nosed Reindeer|rudolph
 Frosty the Snowman|frosty
-Deck the Halls
-Santa Claus Is Comin' to Town|santa claus is coming to town
-White Christmas
-Joy to the World
-Feliz Navidad
-Jingle Bell Rock
 Rockin' Around the Christmas Tree|rocking around the christmas tree
-Last Christmas
-We Wish You a Merry Christmas
-The Twelve Days of Christmas|12 days of christmas|twelve days of christmas
-Let It Snow|let it snow let it snow let it snow
+Baby, It's Cold Outside|baby its cold outside
 O Holy Night|oh holy night
-Winter Wonderland|walking in a winter wonderland
-The Christmas Song|chestnuts roasting on an open fire|chestnuts roasting
-Have Yourself a Merry Little Christmas
-It's Beginning to Look a Lot Like Christmas|its beginning to look a lot like christmas
+Do They Know It's Christmas?|do they know its christmas
+Feliz Navidad
 The Little Drummer Boy|little drummer boy
-Away in a Manger
+Have Yourself a Merry Little Christmas
+The Christmas Song|chestnuts roasting on an open fire|chestnuts roasting
+Deck the Halls
+Carol of the Bells
+Santa Baby
 O Come, All Ye Faithful|o come all ye faithful|oh come all ye faithful|adeste fideles
 Hark! The Herald Angels Sing|hark the herald angels sing
-The First Noel|first noel
-Santa Baby
-Baby, It's Cold Outside|baby its cold outside
-It's the Most Wonderful Time of the Year|most wonderful time of the year
-Sleigh Ride
-Silver Bells
-I'll Be Home for Christmas|ill be home for christmas
-Blue Christmas
-Holly Jolly Christmas|a holly jolly christmas|have a holly jolly christmas
-Here Comes Santa Claus
-Up on the Housetop|up on the rooftop
+Jingle Bell Rock
+Believe
+Winter Wonderland|walking in a winter wonderland
+Happy Xmas (War Is Over)|happy xmas|war is over|so this is christmas
 O Christmas Tree|oh christmas tree|o tannenbaum
+Fairytale of New York
+Good King Wenceslas
+Sleigh Ride
+God Rest Ye Merry, Gentlemen|god rest ye merry gentlemen
 You're a Mean One, Mr. Grinch|mr grinch|youre a mean one mr grinch
-Grandma Got Run Over by a Reindeer
+The Chipmunk Song|christmas dont be late|chipmunk song|the chipmunk song (christmas don't be late)
+In the Bleak Midwinter
+The First Noel|first noel
+We Wish You a Merry Christmas
+Wonderful Christmastime
 I Saw Mommy Kissing Santa Claus
+Grandma Got Run Over by a Reindeer
+Mary, Did You Know?|mary did you know
+Away in a Manger
+What Child Is This?|what child is this
+I'll Be Home for Christmas|ill be home for christmas
+It's Beginning to Look a Lot Like Christmas|its beginning to look a lot like christmas
+Go Tell It on the Mountain
+Christmas (Baby Please Come Home)|baby please come home
+It's the Most Wonderful Time of the Year|most wonderful time of the year
+My Favorite Things
+Do You Hear What I Hear?|do you hear what i hear
+Santa Tell Me
+Hot Chocolate
+Christmas Island
+Blue Christmas
+Hallelujah Chorus|hallelujah|messiah
+We Three Kings
+O Come, O Come, Emmanuel|o come o come emmanuel
+Auld Lang Syne
+Welcome Christmas
+Please Come Home for Christmas
+Hard Candy Christmas
+Christmas Rappin'|christmas rappin
 O Little Town of Bethlehem|oh little town of bethlehem
 Angels We Have Heard on High
-God Rest Ye Merry, Gentlemen|god rest ye merry gentlemen
-We Three Kings
-What Child Is This?|what child is this
-Do You Hear What I Hear?|do you hear what i hear
-Mary, Did You Know?|mary did you know
-Carol of the Bells
-All I Want for Christmas Is My Two Front Teeth|two front teeth
-Wonderful Christmastime
-Happy Xmas (War Is Over)|happy xmas|war is over|so this is christmas
-Do They Know It's Christmas?|do they know its christmas
-Christmas (Baby Please Come Home)|baby please come home
-The Chipmunk Song|christmas dont be late|chipmunk song|the chipmunk song (christmas don't be late)
-Santa Tell Me
-Underneath the Tree
-Mistletoe
-Run Rudolph Run
-It Came Upon the Midnight Clear
-Good King Wenceslas
-Go Tell It on the Mountain
-Please Come Home for Christmas
-Little Saint Nick
-Christmas Time Is Here
-Where Are You Christmas?|where are you christmas
-I Want a Hippopotamus for Christmas|hippopotamus for christmas
-Dominick the Donkey
-Jolly Old Saint Nicholas|jolly old st nicholas
-Christmas Canon
-Christmas Eve/Sarajevo 12/24|christmas eve sarajevo|sarajevo
-Hallelujah Chorus|hallelujah|messiah
-Believe
-This Christmas
-Someday at Christmas
-What Christmas Means to Me
-Christmas in Hollis
-Christmas Wrapping
-Fairytale of New York
-Step Into Christmas
-Merry Christmas, Darling|merry christmas darling
-Christmas Tree Farm
-The Christmas Shoes|christmas shoes
-Must Be Santa
-Here We Come A-Wassailing|here we come a caroling|wassail
-I Heard the Bells on Christmas Day
-O Come, O Come, Emmanuel|o come o come emmanuel
-Breath of Heaven
-The Holly and the Ivy|holly and the ivy
-I Saw Three Ships
-Ding Dong Merrily on High
-In the Bleak Midwinter
-Once in Royal David's City
-Coventry Carol
-Lo, How a Rose E'er Blooming
-Still, Still, Still
-Bring a Torch, Jeannette, Isabella
-O Come, Little Children
-Ave Maria
-Mele Kalikimaka
-My Favorite Things
-Man with the Bag|the man with the bag|(everybody's waitin' for) the man with the bag
-A Marshmallow World|marshmallow world
-Pretty Paper
-Hard Candy Christmas
-Christmas Lights
-Snowman
-Cozy Little Christmas
-Driving Home for Christmas
-Merry Xmas Everybody
-I Wish It Could Be Christmas Everyday
-Stop the Cavalry
-Mistletoe and Wine
-Lonely This Christmas
-Stay Another Day
-2000 Miles
-Thank God It's Christmas|thank god its christmas
-Christmas Time (Don't Let the Bells End)|dont let the bells end
-Like It's Christmas|like its christmas
-One More Sleep
-Welcome Christmas
-Linus and Lucy
-When Christmas Comes to Town
-Hot Chocolate
-Somewhere in My Memory
-Wizards in Winter
-Nuttin' for Christmas|nuttin for christmas
-Santa Claus Is Back in Town
-Back Door Santa
-Merry Christmas Baby
-Christmas Eve in Washington
-Christmas in Harlem
-Christmas Rappin'|christmas rappin
-Christmas in Dixie
-Tennessee Christmas
-If We Make It Through December
-Christmas in Killarney
-Christmas Island
-Christmas in New Orleans
-'Zat You, Santa Claus?|zat you santa claus
-Cool Yule
-Boogie Woogie Santa Claus
-Caroling, Caroling|caroling caroling
-Pine Cones and Holly Berries
-Christmas Waltz|the christmas waltz
-Christmas Auld Lang Syne
-Auld Lang Syne
-What Are You Doing New Year's Eve?|what are you doing new years eve
-I've Got My Love to Keep Me Warm|ive got my love to keep me warm
-Count Your Blessings (Instead of Sheep)|count your blessings
-Snow
-We Need a Little Christmas
-Toyland
-Parade of the Wooden Soldiers
 Dance of the Sugar Plum Fairy
 Waltz of the Flowers
-For Unto Us a Child Is Born
-Jesu, Joy of Man's Desiring|jesu joy of mans desiring
+Holly Jolly Christmas|a holly jolly christmas|have a holly jolly christmas
+Snow
+Silver Bells
+I Want a Hippopotamus for Christmas|hippopotamus for christmas
+Mistletoe
 Gloria in Excelsis Deo
-Emmanuel
-Welcome to Our World
-A Strange Way to Save the World
-Mary's Boy Child|marys boy child
-When a Child Is Born
-The Gift|gift
-Grown-Up Christmas List|my grown-up christmas list|grown up christmas list
-Same Old Lang Syne
-River
-Song for a Winter's Night|song for a winters night
-Winter Song
-Skating
-Christmas Is Coming
+Underneath the Tree
+Dominick the Donkey
+Run Rudolph Run
 Greensleeves
+Linus and Lucy
+Mele Kalikimaka
+I Heard the Bells on Christmas Day
+Christmas Tree Farm
+Jesu, Joy of Man's Desiring|jesu joy of mans desiring
+Somewhere in My Memory
+Merry Xmas Everybody
+This Christmas
+Little Saint Nick
+Emmanuel
+Breath of Heaven
+Christmas Wrapping
+Stay Another Day
+Here Comes Santa Claus
 Ring Christmas Bells
-The Wexford Carol|wexford carol
-Sussex Carol
-Gabriel's Message
-The Boar's Head Carol|boars head carol
-Gaudete
-Personent Hodie
-Riu Riu Chiu
+2000 Miles
+Same Old Lang Syne
+Coventry Carol
+It Came Upon the Midnight Clear
+I Wish It Could Be Christmas Everyday
+All I Want for Christmas Is My Two Front Teeth|two front teeth
+Driving Home for Christmas
+The Christmas Shoes|christmas shoes
 Stille Nacht
-Petit Papa Noel|petit papa noël
-Il est ne, le divin Enfant|il est né le divin enfant
+Christmas Time Is Here
+Up on the Housetop|up on the rooftop
+Christmas in Hollis
+Where Are You Christmas?|where are you christmas
+I Saw Three Ships
+Stop the Cavalry
+Lo, How a Rose E'er Blooming
+The Holly and the Ivy|holly and the ivy
+Christmas Eve/Sarajevo 12/24|christmas eve sarajevo|sarajevo
+Merry Christmas, Darling|merry christmas darling
+Ring Out, Solstice Bells|ring out solstice bells
+Here We Come A-Wassailing|here we come a caroling|wassail
+Snowman
+Thank God It's Christmas|thank god its christmas
+Step Into Christmas
+Christmas Vacation
+Christmas Time (Don't Let the Bells End)|dont let the bells end
+Toyland
+River
+Jolly Old Saint Nicholas|jolly old st nicholas
+Let It Snow|let it snow let it snow let it snow
+Someday at Christmas
+Ding Dong Merrily on High
+Pretty Paper
+Holiday
+Once in Royal David's City
+Christmas Canon
+Glittery
+Santa Doesn't Know You Like I Do|santa doesnt know you like i do
+Back Door Santa
+When Christmas Comes to Town
+Bring a Torch, Jeannette, Isabella
+Winter Things
+Tennessee Christmas
+Ave Maria
+Mistletoe and Wine
+Lonely This Christmas
+Christmas in New Orleans
+A Nonsense Christmas|nonsense christmas
+Santa Claus Lane
+The Hanukkah Song|chanukah song|the chanukah song
+Gaudete
+Pine Cones and Holly Berries
+The Gift|gift
+Christmas Auld Lang Syne
+Boots
+Welcome to Our World
+What Christmas Means to Me
+Donde Esta Santa Claus?|¿dónde está santa claus?|donde esta santa claus
+Must Be Santa
+Christmas Lights
+I Believe in Father Christmas
+Peace on Earth/little Drummer Boy
+Cozy Little Christmas
+Mary's Boy Child|marys boy child
+For Unto Us a Child Is Born
+If We Make It Through December
+When a Child Is Born
+'Zat You, Santa Claus?|zat you santa claus
+Wrapped in Red
+A Strange Way to Save the World
+A Spaceman Came Travelling|spaceman came travelling
+Christmas Is Coming
+Still, Still, Still
+One More Sleep
+Christmas in Harlem
+Grown-Up Christmas List|my grown-up christmas list|grown up christmas list
+A Marshmallow World|marshmallow world
+Man with the Bag|the man with the bag|(everybody's waitin' for) the man with the bag
+Merry Christmas Baby
+We Need a Little Christmas
+Boogie Woogie Santa Claus
+Oh Santa!|oh santa
+Parade of the Wooden Soldiers
+Dreidel, Dreidel, Dreidel|i have a little dreidel|dreidel song
+The Night Santa Went Crazy|night santa went crazy
+Santa Claus Is Back in Town
+I've Got My Love to Keep Me Warm|ive got my love to keep me warm
+Riu Riu Chiu
+Nuttin' for Christmas|nuttin for christmas
+Christmas at Ground Zero
+O Come, Little Children
+Like It's Christmas|like its christmas
 Los Peces en el Rio|los peces en el río
-Mi Burrito Sabanero|el burrito de belen|burrito sabanero
+Count Your Blessings (Instead of Sheep)|count your blessings
 Campana Sobre Campana
 Noche de Paz
-Donde Esta Santa Claus?|¿dónde está santa claus?|donde esta santa claus
-I Believe in Father Christmas
-Father Christmas
-A Spaceman Came Travelling|spaceman came travelling
-Ring Out, Solstice Bells|ring out solstice bells
-Peace on Earth/little Drummer Boy
-December Will Be Magic Again
-Christmas at Ground Zero
-The Night Santa Went Crazy|night santa went crazy
-The Twelve Pains of Christmas|twelve pains of christmas
-The Hanukkah Song|chanukah song|the chanukah song
-Dreidel, Dreidel, Dreidel|i have a little dreidel|dreidel song
-Oh Chanukah|o hanukkah
+The Boar's Head Carol|boars head carol
+Christmas in Dixie
+White Winter Hymnal
+Christmas Waltz|the christmas waltz
+Wizards in Winter
 Ma'oz Tzur|maoz tzur
-Light One Candle
-Candlelight
-Eight Days of Christmas|8 days of christmas
-Santa Claus Lane
-My Only Wish (This Year)|my only wish
-Merry Christmas, Happy Holidays|merry christmas happy holidays
-Give Love on Christmas Day
-Soulful Christmas
-Santa Claus Go Straight to the Ghetto
-Christmas Just Ain't Christmas Without the One You Love
-Oh Santa!|oh santa
-Christmas Without You
-Shake Up Christmas
-Christmas Saves the Year
-Merry Christmas|merry christmas (ed sheeran & elton john)
-A Nonsense Christmas|nonsense christmas
-Santa Doesn't Know You Like I Do|santa doesnt know you like i do
-Glittery
+Gabriel's Message
 Santa, Can't You Hear Me|santa cant you hear me
-Text Me Merry Christmas
+The Wexford Carol|wexford carol
+What Are You Doing New Year's Eve?|what are you doing new years eve
+Winter Song
+Christmas in Killarney
+Merry Christmas|merry christmas (ed sheeran & elton john)
+Father Christmas
+Christmas Eve in Washington
+Petit Papa Noel|petit papa noël
+My Only Wish (This Year)|my only wish
+Personent Hodie
+Caroling, Caroling|caroling caroling
+Cool Yule
+Il est ne, le divin Enfant|il est né le divin enfant
+Soulful Christmas
+Eight Days of Christmas|8 days of christmas
+Christmas Just Ain't Christmas Without the One You Love
+Christmas All Over Again
+Song for a Winter's Night|song for a winters night
+Santa Claus Go Straight to the Ghetto
+Merry Christmas, Happy Holidays|merry christmas happy holidays
+Sussex Carol
+December Will Be Magic Again
+Skating
+Mi Burrito Sabanero|el burrito de belen|burrito sabanero
+Oi to the World
+The Twelve Pains of Christmas|twelve pains of christmas
 Christmas Isn't Canceled (Just You)|christmas isnt canceled
+Give Love on Christmas Day
+Oh Chanukah|o hanukkah
+I Won't Be Home for Christmas|i wont be home for christmas
 You Make It Feel Like Christmas
-Wrapped in Red
-Winter Things
-Santa's Coming for Us|santas coming for us
-Candy Cane Lane
-Holiday
+That's Christmas to Me|thats christmas to me
+Light One Candle
 One Little Christmas Tree
 Twinkle Twinkle Little Me
-That's Christmas to Me|thats christmas to me
-White Winter Hymnal
-Christmas Vacation
-Christmas All Over Again
+Santa's Coming for Us|santas coming for us
+Shake Up Christmas
+Candlelight
 Christmas Is the Time to Say I Love You
-Oi to the World
+Christmas Saves the Year
+Christmas Without You
 Merry Christmas (I Don't Want to Fight Tonight)|i dont want to fight tonight
 Don't Shoot Me Santa|dont shoot me santa
 Yule Shoot Your Eye Out|yule shoot your eye out
-I Won't Be Home for Christmas|i wont be home for christmas
+Text Me Merry Christmas
 Just Like Christmas
+Candy Cane Lane
 Christmas in L.A.|christmas in la
-Boots
 Maybe This Christmas
 That Was the Worst Christmas Ever!|that was the worst christmas ever
 """, ['Name a Christmas song or carol'], POP)
@@ -2713,357 +2713,357 @@ Atlas Shrugged
 Vegetales|veggietales
 """, ['Name a movie franchise (a series with at least two films)'], POP)
 simple('disneysong', """
+Supercalifragilisticexpialidocious|supercalifragilistic
 Let It Go
 Circle of Life
-Hakuna Matata
-A Whole New World|whole new world
-Under the Sea
-Part of Your World
-Be Our Guest
-We Don't Talk About Bruno|we dont talk about bruno|bruno
-You've Got a Friend in Me|youve got a friend in me
 Beauty and the Beast|tale as old as time
+A Whole New World|whole new world
+We Don't Talk About Bruno|we dont talk about bruno|bruno
 Can You Feel the Love Tonight
-Do You Want to Build a Snowman?|do you want to build a snowman
-How Far I'll Go|how far ill go
-You're Welcome|youre welcome
-I Just Can't Wait to Be King|i just cant wait to be king
-The Bare Necessities|bare necessities
-When You Wish Upon a Star
-Colors of the Wind
-Bibbidi-Bobbidi-Boo|bibbidi bobbidi boo
-Heigh-Ho|heigh ho|hi ho
-Supercalifragilisticexpialidocious|supercalifragilistic
-I'll Make a Man Out of You|ill make a man out of you
-Kiss the Girl
-Friend Like Me
-Reflection
-Into the Unknown
-Love Is an Open Door
-A Spoonful of Sugar|spoonful of sugar
-Whistle While You Work
-Poor Unfortunate Souls
-Be Prepared
-Prince Ali
-Gaston
-Go the Distance
-You'll Be in My Heart|youll be in my heart
-Remember Me
-Surface Pressure
-Zero to Hero
-I Won't Say (I'm in Love)|i wont say im in love|i wont say
-For the First Time in Forever
-Some Day My Prince Will Come|someday my prince will come
-A Dream Is a Wish Your Heart Makes|a dream is a wish
-Once Upon a Dream
-I See the Light
-When Will My Life Begin
-Almost There
-Shiny
-Belle|bonjour
-Something There
-Just Around the Riverbend
-I Wan'na Be Like You|i wanna be like you
-Chim Chim Cher-ee|chim chim cheree|chim chim cher ee
-Let's Go Fly a Kite|lets go fly a kite
-Feed the Birds
-Zip-a-Dee-Doo-Dah|zip a dee doo dah
-Cruella de Vil
-You Can Fly|you can fly you can fly you can fly
 Everybody Wants to Be a Cat|ev'rybody wants to be a cat
-Bella Notte
+You've Got a Friend in Me|youve got a friend in me
+Part of Your World
+You Can Fly|you can fly you can fly you can fly
+Hakuna Matata
+When You Wish Upon a Star
+Cruella de Vil
 He's a Tramp|hes a tramp
-Baby Mine
-Un Poco Loco
-When She Loved Me
-Hellfire
-Out There
-God Help the Outcasts
-The Family Madrigal|family madrigal
-Dos Oruguitas
-What Else Can I Do?|what else can i do
-Show Yourself
-In Summer
-Fixer Upper
-Where You Are
-We Know the Way
-Dig a Little Deeper
-Friends on the Other Side
-Down in New Orleans
-Mother Knows Best
-I've Got a Dream|ive got a dream
-Honor to Us All
-A Girl Worth Fighting For|girl worth fighting for
-Strangers Like Me
-Two Worlds
-Son of Man
-Trashin' the Camp|trashin the camp
-One Jump Ahead
+You'll Be in My Heart|youll be in my heart
+Colors of the Wind
 Arabian Nights
-Kill the Beast|the mob song|mob song
-Les Poissons
-Daughters of Triton
-A Guy Like You
-Topsy Turvy
-One Last Hope
-The Gospel Truth|gospel truth
-I'm Still Here|im still here|i'm still here (jim's theme)
-Why Should I Worry?|why should i worry
-Oo-De-Lally|oo de lally
-The Second Star to the Right|second star to the right
+How Far I'll Go|how far ill go
+Reflection
+Under the Sea
+Bibbidi-Bobbidi-Boo|bibbidi bobbidi boo
 Following the Leader
-I'm Wishing|im wishing
-So This Is Love
-The Unbirthday Song|a very merry unbirthday|unbirthday song
-Painting the Roses Red
-Pink Elephants on Parade
-When I See an Elephant Fly
 Little April Shower
-Trust in Me
-That's What Friends Are For|thats what friends are for
-The Aristocats|aristocats
+Remember Me
 Scales and Arpeggios
-Winnie the Pooh
-The Wonderful Thing About Tiggers|wonderful thing about tiggers
-Life Is a Highway
-Hawaiian Roller Coaster Ride
-Stand Out
-I2I|eye to eye|i 2 i
-Lost in the Woods
-The Next Right Thing|next right thing
-Some Things Never Change
-When I Am Older
-He Lives in You
-Evermore
-Speechless
-True to Your Heart
-The Bells of Notre Dame|bells of notre dame
-I've Got No Strings|ive got no strings
-Give a Little Whistle
-Hi-Diddle-Dee-Dee|hi diddle dee dee
-Colonel Hathi's March|colonel hathis march
-Thomas O'Malley Cat|thomas omalley cat
-The Siamese Cat Song|siamese cat song
-A Pirate's Life|a pirates life
-Never Smile at a Crocodile
-I'm Late|im late
-All in the Golden Afternoon
-In a World of My Own
-Casey Junior
+The Bare Necessities|bare necessities
+Zip-a-Dee-Doo-Dah|zip a dee doo dah
+Oo-De-Lally|oo de lally
+The Aristocats|aristocats
+Go the Distance
+I'll Make a Man Out of You|ill make a man out of you
+The Unbirthday Song|a very merry unbirthday|unbirthday song
+When I See an Elephant Fly
+Be Prepared
 Love Is a Song
-Love
-Nobody Like U|nobody like you
-Le Festin
-If I Didn't Have You|if i didnt have you
-Touch the Sky
-Try Everything
-Lava
-The Phony King of England|phony king of england
+I Just Can't Wait to Be King|i just cant wait to be king
+Into the Unknown
+Once Upon a Dream
+Healing Incantation
+Trashin' the Camp|trashin the camp
+Topsy Turvy
+All in the Golden Afternoon
+What Else Can I Do?|what else can i do
+I Wan'na Be Like You|i wanna be like you
+When She Loved Me
+Be Our Guest
+Heigh-Ho|heigh ho|hi ho
+Casey Junior
 Not in Nottingham
-Heffalumps and Woozles
-Rumbly in My Tumbly
-Up, Down and Touch the Ground|up down touch the ground
-Little Black Rain Cloud
+We Know the Way
+The Wonderful Thing About Tiggers|wonderful thing about tiggers
+Some Day My Prince Will Come|someday my prince will come
+Dos Oruguitas
+I Can't Let You Throw Yourself Away|i cant let you throw yourself away
+Do You Want to Build a Snowman?|do you want to build a snowman
+Lava
+Hellfire
 Someone's Waiting for You|someones waiting for you
-Best of Friends
-Once Upon a Time in New York City
-Perfect Isn't Easy|perfect isnt easy
-Streets of Gold
+Friend Like Me
+I See the Light
+A Dream Is a Wish Your Heart Makes|a dream is a wish
 The World's Greatest Criminal Mind|worlds greatest criminal mind
 Goodbye So Soon
-Let Me Be Good to You
-When We're Human|when were human
-Ma Belle Evangeline
-Gonna Take You There
-Healing Incantation
-I Am Moana|i am moana (song of the ancestors)
-Know Who You Are
-Beyond
-Can I Get a Chee Hoo?|can i get a chee hoo
-Get Lost
-Waiting on a Miracle
-All of You
-Colombia, Mi Encanto|colombia mi encanto
-The World Es Mi Familia|the world es mi familia
-La Llorona
-Proud Corazon|proud corazón
-Everyone Knows Juanita
-I Will Go Sailing No More
-Strange Things
-Woody's Roundup|woodys roundup
-We Belong Together
-I Can't Let You Throw Yourself Away|i cant let you throw yourself away
-The Ballad of the Lonesome Cowboy|ballad of the lonesome cowboy
-Real Gone
-Our Town
-Learn Me Right
-Into the Open Air
-Down to Earth
-Married Life
-Immortals
-When Can I See You Again?|when can i see you again
-Sugar Rush
-A Place Called Slaughter Race|place called slaughter race
-Zero
-Lead the Way
-This Wish
+Chim Chim Cher-ee|chim chim cheree|chim chim cher ee
+Feed the Birds
+Surface Pressure
+I Won't Say (I'm in Love)|i wont say im in love|i wont say
+Kiss the Girl
+For the First Time in Forever
+One Last Hope
 I'm a Star|im a star
 Knowing What I Know Now
-At All Costs
+This Wish
+Dig a Little Deeper
+Up, Down and Touch the Ground|up down touch the ground
+Daughters of Triton
 Welcome to Rosas
-This Is the Thanks I Get?!
-Fathoms Below
-Mine, Mine, Mine|mine mine mine
-Steady as the Beating Drum
-If I Never Knew You
-Listen with Your Heart
-My Funny Friend and Me
-Perfect World
-Where the Dream Takes You
-He Mele No Lilo
-Great Spirits
-On My Way
-No Way Out
-Welcome
-Look Through My Eyes
-Little Patch of Heaven
-Will the Sun Ever Shine Again
-Yodel-Adle-Eedle-Idle-Oo
-One Little Slip
-Little Wonders
+Life Is a Highway
+Why Should I Worry?|why should i worry
+Poor Unfortunate Souls
+A Spoonful of Sugar|spoonful of sugar
+Prince Ali
+Whistle While You Work
+Heffalumps and Woozles
+Rumbly in My Tumbly
+Touch the Sky
+When I Am Older
+Little Black Rain Cloud
+Baby Mine
 Barking at the Moon
+Love Is an Open Door
+Some Things Never Change
+One Little Slip
+I Am Moana|i am moana (song of the ancestors)
+Colombia, Mi Encanto|colombia mi encanto
+Pink Elephants on Parade
+La Llorona
+The World Es Mi Familia|the world es mi familia
+I'm Wishing|im wishing
+Belle|bonjour
+I'm Still Here|im still here|i'm still here (jim's theme)
+Painting the Roses Red
+Proud Corazon|proud corazón
+Un Poco Loco
+Waiting on a Miracle
+Little Patch of Heaven
+Almost There
+God Help the Outcasts
+Yodel-Adle-Eedle-Idle-Oo
+When Will My Life Begin
+Two Worlds
+Out There
+Everyone Knows Juanita
+Speechless
+Strangers Like Me
+Let's Go Fly a Kite|lets go fly a kite
+Old Yeller
+If I Didn't Have You|if i didnt have you
+Bella Notte
+Substitutiary Locomotion
+Show Yourself
+Son of Man
+You're Welcome|youre welcome
+Bop to the Top
+True to Your Heart
+Evermore
+Real Gone
+I Will Go Sailing No More
+Thomas O'Malley Cat|thomas omalley cat
+The Siamese Cat Song|siamese cat song
+Once Upon a Time in New York City
+The Three Caballeros|three caballeros
+I'm Late|im late
+Try Everything
+In a World of My Own
+Perfect Isn't Easy|perfect isnt easy
+He Lives in You
+Higitus Figitus
+After Today
+Le Festin
+Lost in the Woods
+Mad Madam Mim
+Lester's Possum Park|lesters possum park
+Nobody Like U|nobody like you
+So This Is Love
+Zero
+Hawaiian Roller Coaster Ride
+Lavender Blue|lavender blue (dilly dilly)
+Something There
+Saludos Amigos
+It's a Small World|its a small world|it's a small world (after all)
+Mine, Mine, Mine|mine mine mine
+Immortals
+Gaston
+The Family Madrigal|family madrigal
+The Bells of Notre Dame|bells of notre dame
+Winnie the Pooh
+Friends on the Other Side
+Streets of Gold
+Ma Belle Evangeline
+Gonna Take You There
+Mother Knows Best
+Where You Are
+Let's Get Together|lets get together
+He Mele No Lilo
+Can I Get a Chee Hoo?|can i get a chee hoo
+Welcome
+Les Poissons
+Hot Dog!|hot dog song|hot dog
+Our Town
+Mickey Mouse Clubhouse Theme|mickey mouse clubhouse
+Never Smile at a Crocodile
+Scream
+On My Way
+When Can I See You Again?|when can i see you again
+Just Around the Riverbend
+DuckTales Theme|ducktales theme|ducktales
+The Next Right Thing|next right thing
+The Ugly Bug Ball|ugly bug ball
+Darkwing Duck Theme|darkwing duck
+That's What Friends Are For|thats what friends are for
+Perry the Platypus Theme|perry the platypus
+I've Got No Strings|ive got no strings
+Into the Open Air
+Learn Me Right
+I've Got a Dream|ive got a dream
+TaleSpin Theme|talespin
+Little Wonders
+Honor to Us All
+Down in New Orleans
+Down to Earth
+The Ballad of Davy Crockett|ballad of davy crockett|davy crockett
+The Morning Report|morning report
+Gummi Bears Theme|gummi bears
+One Little Spark
+At All Costs
+Fixer Upper
+Mickey Mouse March|mickey mouse club march
+The Climb|climb
+King of New York
+Steady as the Beating Drum
+Kill the Beast|the mob song|mob song
+Home
+One Jump Ahead
+What's My Name|whats my name
+Trust in Me
+We Belong Together
+Great Spirits
+This Is Me
+Hygge
+Shiny
+Start of Something New
+This Is the Thanks I Get?!
+Will the Sun Ever Shine Again
+Get'cha Head in the Game|getcha head in the game
+A Girl Worth Fighting For|girl worth fighting for
+If I Never Knew You
+Love
+Zero to Hero
+Get Lost
+Monster
+What's This?|whats this
+Kidnap the Sandy Claws
+Best of Friends
+The Second Star to the Right|second star to the right
+Making Christmas
+Who's Afraid of the Big Bad Wolf?|whos afraid of the big bad wolf
+A Place Called Slaughter Race|place called slaughter race
+All of You
+My Funny Friend and Me
+In Summer
 I Thought I Lost You
-Never Knew I Needed
-That's How You Know|thats how you know
-True Love's Kiss|true loves kiss
-Happy Working Song
-So Close
-Ever Ever After
-Love Power
-Step in Time
-Jolly Holiday
-I Love to Laugh
-Stay Awake
-Sister Suffragette
-Fidelity Fiduciary Bank
-The Place Where Lost Things Go|place where lost things go
+Hi-Diddle-Dee-Dee|hi diddle dee dee
 Trip a Little Light Fantastic
 Can You Imagine That?|can you imagine that
 A Cover Is Not the Book
-The Age of Not Believing|age of not believing
-Portobello Road
-Substitutiary Locomotion
-The Beautiful Briny|beautiful briny
-Candle on the Water
-Brazzle Dazzle Day
-It's Not Easy|its not easy
-The Ballad of Davy Crockett|ballad of davy crockett|davy crockett
-Old Yeller
-Let's Get Together|lets get together
-The Ugly Bug Ball|ugly bug ball
-Fortuosity
-Mickey Mouse March|mickey mouse club march
-Minnie's Yoo Hoo|minnies yoo hoo
-Who's Afraid of the Big Bad Wolf?|whos afraid of the big bad wolf
-The Three Caballeros|three caballeros
-You Belong to My Heart
-Saludos Amigos
-Lavender Blue|lavender blue (dilly dilly)
-La La Lu
-Peace on Earth
-Higitus Figitus
-That's What Makes the World Go Round|thats what makes the world go round
-Mad Madam Mim
-Yo Ho (A Pirate's Life for Me)|yo ho|yo ho yo ho a pirates life for me
-It's a Small World|its a small world|it's a small world (after all)
-Grim Grinning Ghosts
-The Tiki Tiki Tiki Room|tiki tiki tiki room|in the tiki tiki tiki tiki tiki room
-There's a Great Big Beautiful Tomorrow|theres a great big beautiful tomorrow
-One Little Spark
-Baroque Hoedown
-Happily Ever After
+Someday
+What Time Is It?|what time is it
+A Night to Remember|night to remember
 Wishes
 This Is Halloween
-What's This?|whats this
+Brazzle Dazzle Day
+Colonel Hathi's March|colonel hathis march
+There's a Great Big Beautiful Tomorrow|theres a great big beautiful tomorrow
+Woody's Roundup|woodys roundup
+The Best of Both Worlds|best of both worlds
+Give a Little Whistle
+Breaking Free
+A Guy Like You
+Sugar Rush
+Grim Grinning Ghosts
+The Gospel Truth|gospel truth
+We're All in This Together|were all in this together
+Step in Time
+Sister Suffragette
+La La Lu
+Can I Have This Dance
+The Ballad of the Lonesome Cowboy|ballad of the lonesome cowboy
+That's What Makes the World Go Round|thats what makes the world go round
+Beyond My Wildest Dreams
+Yo Ho (A Pirate's Life for Me)|yo ho|yo ho yo ho a pirates life for me
+So Close
+Call Me, Beep Me!|call me beep me
+The Phony King of England|phony king of england
+A Pirate's Life|a pirates life
+Never Knew I Needed
+Candle on the Water
+Perfect World
+Beyond
+Look Through My Eyes
+That's How You Know|thats how you know
 Jack's Lament|jacks lament
-Kidnap the Sandy Claws
+When We're Human|when were human
 Oogie Boogie's Song|oogie boogies song
 Sally's Song|sallys song
-Making Christmas
-After Today
+Let Me Be Good to You
+The Tiki Tiki Tiki Room|tiki tiki tiki room|in the tiki tiki tiki tiki tiki room
 On the Open Road
-Lester's Possum Park|lesters possum park
-Breaking Free
-We're All in This Together|were all in this together
-Start of Something New
-Get'cha Head in the Game|getcha head in the game
-Stick to the Status Quo
-What I've Been Looking For|what ive been looking for
-Bop to the Top
-Fabulous
-What Time Is It?|what time is it
-You Are the Music in Me
-Bet on It
-Gotta Go My Own Way
-All for One
-Now or Never
-Can I Have This Dance
-Scream
-A Night to Remember|night to remember
-The Climb|climb
-The Best of Both Worlds|best of both worlds
-Nobody's Perfect|nobodys perfect
-This Is Me
-Play My Music
-Wouldn't Change a Thing|wouldnt change a thing
-Rotten to the Core
-If Only
-Chillin' Like a Villain|chillin like a villain
-Ways to Be Wicked
-What's My Name|whats my name
-Queen of Mean
-Night Falls
-Someday
-BAMM|bamm
-Call Me, Beep Me!|call me beep me
-DuckTales Theme|ducktales theme|ducktales
-Chip 'n Dale Rescue Rangers Theme|rescue rangers theme
-Gummi Bears Theme|gummi bears
-Darkwing Duck Theme|darkwing duck
-TaleSpin Theme|talespin
-Hot Dog!|hot dog song|hot dog
-Mickey Mouse Clubhouse Theme|mickey mouse clubhouse
-Time for Your Checkup|time for your check up
-Perry the Platypus Theme|perry the platypus
-Gitchee Gitchee Goo
-Squirrels in My Pants|s.i.m.p.
-Busted
-Hoedown Throwdown
-He Could Be the One
+Minnie's Yoo Hoo|minnies yoo hoo
+Know Who You Are
+Happily Ever After
 Send It On
-Shadowland
-Endless Night
+Strange Things
 They Live in You
-Chow Down
-The Morning Report|morning report
-Home
-If I Can't Love Her|if i cant love her
-Human Again
 Proud of Your Boy
-These Palace Walls
-A Million Miles Away|million miles away
-Beyond My Wildest Dreams
-Positoovity
-She's in Love|shes in love
-Her Voice
-Monster
-Dangerous to Dream
-What Do You Know About Love?|what do you know about love
-Hygge
-Carrying the Banner
-Seize the Day
+No Way Out
+Now or Never
+Ever Ever After
+I Love to Laugh
+Stand Out
+Fathoms Below
+You Belong to My Heart
+Love Power
+Where the Dream Takes You
+Rotten to the Core
+I2I|eye to eye|i 2 i
+Nobody's Perfect|nobodys perfect
+Portobello Road
+Gotta Go My Own Way
+Hoedown Throwdown
 Santa Fe
-King of New York
+Seize the Day
+Wouldn't Change a Thing|wouldnt change a thing
+The Place Where Lost Things Go|place where lost things go
+Baroque Hoedown
+Happy Working Song
+Married Life
+Lead the Way
+Bet on It
+Jolly Holiday
+You Are the Music in Me
+What I've Been Looking For|what ive been looking for
+Listen with Your Heart
+Chip 'n Dale Rescue Rangers Theme|rescue rangers theme
+Stay Awake
+Fidelity Fiduciary Bank
+Queen of Mean
+True Love's Kiss|true loves kiss
+If Only
+Time for Your Checkup|time for your check up
+The Age of Not Believing|age of not believing
+The Beautiful Briny|beautiful briny
+Squirrels in My Pants|s.i.m.p.
+Peace on Earth
+All for One
+It's Not Easy|its not easy
+Busted
+Gitchee Gitchee Goo
+Human Again
+Stick to the Status Quo
+Fortuosity
+Fabulous
+Play My Music
+Ways to Be Wicked
+Chillin' Like a Villain|chillin like a villain
+If I Can't Love Her|if i cant love her
+These Palace Walls
+Shadowland
+A Million Miles Away|million miles away
+Positoovity
+BAMM|bamm
+Her Voice
+He Could Be the One
+Dangerous to Dream
+Endless Night
+Night Falls
+Carrying the Banner
+Chow Down
+She's in Love|shes in love
+What Do You Know About Love?|what do you know about love
 The World Will Know|world will know
 Once and for All
 """, ['Name a song from a Disney or Pixar movie'], POP)

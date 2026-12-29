@@ -359,127 +359,127 @@ Friends
 """)
 
 _rare_turn('Name a song by Michael Jackson or by Beyonce (solo or with their groups)', 'Music', 'mjbeyonce', """
-Thriller
 Billie Jean
-Single Ladies|single ladies put a ring on it
+Thriller
 Beat It
-Crazy in Love
 Smooth Criminal
-Halo
 Bad
 Man in the Mirror
-Formation
-Irreplaceable
-Black or White
 Don't Stop 'Til You Get Enough|dont stop til you get enough
-Rock with You
-Run the World (Girls)|run the world|girls
-The Way You Make Me Feel|way you make me feel
-Drunk in Love
-Texas Hold 'Em|texas hold em
-Say My Name
-Survivor
-Bootylicious
-ABC
-I Want You Back
-I'll Be There|ill be there
-Love on Top
-If I Were a Boy
-Break My Soul
-Cuff It
-Wanna Be Startin' Somethin'|wanna be startin somethin
-P.Y.T. (Pretty Young Thing)|pyt|pretty young thing
+Black or White
+Crazy in Love
+Single Ladies|single ladies put a ring on it
 Human Nature
-Remember the Time
-Heal the World
-You Are Not Alone
+The Way You Make Me Feel|way you make me feel
+Rock with You
+I Want You Back
+Wanna Be Startin' Somethin'|wanna be startin somethin
+Halo
 Dirty Diana
-Sorry
-Hold Up
-Partition
-Naughty Girl
-Baby Boy
-Deja Vu|déjà vu
-Beautiful Liar
-Sweet Dreams
-Diva
-Best Thing I Never Had
-Countdown
-XO
-7/11
-Flawless|***flawless
-Pretty Hurts
-Daddy Lessons
-Freedom
-Lemonade is an album
-Alien Superstar
+Remember the Time
+Irreplaceable
+You Are Not Alone
+ABC
+P.Y.T. (Pretty Young Thing)|pyt|pretty young thing
 Church Girl
-Virgo's Groove|virgos groove
-16 Carriages
+Say My Name
+Heal the World
+I'll Be There|ill be there
 Jolene
-II Most Wanted|ii most wanted
-Bodyguard
-Ya Ya
-Spirit
-Brown Skin Girl
-Black Parade
-Listen
-Me, Myself and I|me myself and i
-Check On It
-Ring the Alarm
-Get Me Bodied
-Upgrade U
-Video Phone
-Ego
-Party
-End of Time
-I Was Here
-Bills, Bills, Bills|bills bills bills
-Jumpin', Jumpin'|jumpin jumpin
-Independent Women|independent women part i
-Lose My Breath
-Soldier
-Cater 2 U|cater to you
-Bug a Boo
-No, No, No|no no no
-Emotion
-Off the Wall
-She's Out of My Life|shes out of my life
-Leave Me Alone
-Another Part of Me
-Liberian Girl
-Jam
-In the Closet
-Will You Be There
-Who Is It
-Scream
+Drunk in Love
+Sorry
+Bootylicious
+Survivor
+Texas Hold 'Em|texas hold em
+If I Were a Boy
+Run the World (Girls)|run the world|girls
+Formation
+Break My Soul
 They Don't Care About Us|they dont care about us
-Earth Song
-Stranger in Moscow
-You Rock My World
-Butterflies
-Ben
-Got to Be There
-Rockin' Robin|rockin robin
-Never Can Say Goodbye
-The Love You Save|love you save
-Dancing Machine
-Shake Your Body (Down to the Ground)|shake your body
-Blame It on the Boogie
-Can You Feel It
-State of Shock
-Say Say Say
-The Girl Is Mine|girl is mine
+Cuff It
+Beautiful Liar
+Baby Boy
 We Are the World
+Liberian Girl
+Earth Song
+Love on Top
+You Rock My World
+Scream
+Deja Vu|déjà vu
+The Girl Is Mine|girl is mine
+Naughty Girl
+Will You Be There
+Say Say Say
+In the Closet
+Lemonade is an album
+Ben
+XO
+Blame It on the Boogie
+Partition
+Leave Me Alone
+Off the Wall
+Freedom
+Sweet Dreams
+She's Out of My Life|shes out of my life
+Check On It
+Hold Up
+Ring the Alarm
+Jam
+Another Part of Me
+Who Is It
+Emotion
+Stranger in Moscow
+Independent Women|independent women part i
+II Most Wanted|ii most wanted
 Love Never Felt So Good
-This Is It
-Blood on the Dance Floor
-Ghosts
-Speed Demon
-Workin' Day and Night|workin day and night
-Savage (Remix)|savage
-Telephone
+No, No, No|no no no
+Never Can Say Goodbye
+Diva
+Can You Feel It
+Bills, Bills, Bills|bills bills bills
 Perfect Duet|perfect
+Best Thing I Never Had
+Flawless|***flawless
+7/11
+Rockin' Robin|rockin robin
+Countdown
+Pretty Hurts
+Listen
+Blood on the Dance Floor
+Telephone
+Brown Skin Girl
+Video Phone
+Me, Myself and I|me myself and i
+Jumpin', Jumpin'|jumpin jumpin
+Shake Your Body (Down to the Ground)|shake your body
+16 Carriages
+Virgo's Groove|virgos groove
+Party
+Alien Superstar
+Get Me Bodied
+Daddy Lessons
+Lose My Breath
+Workin' Day and Night|workin day and night
+Ya Ya
+State of Shock
+Soldier
+Bodyguard
+Got to Be There
+Butterflies
+Spirit
+Black Parade
+Ego
+Upgrade U
+This Is It
+Bug a Boo
+Speed Demon
+End of Time
+Ghosts
+Dancing Machine
+The Love You Save|love you save
+Cater 2 U|cater to you
+I Was Here
+Savage (Remix)|savage
 """.replace('Lemonade is an album\n', ''), """
 Purple Rain
 Umbrella

@@ -1469,3 +1469,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 281 shipped (29 Dec ~7:05pm ET)
 - TV done (blend, --prefer-exact + put-backs): sitcom tvdrama. pvrank now prints "SWITCHED to bare page" for --prefer-exact: read it and put back (via --fix) every one whose bare page is not the show (Atlanta, Titus, Life, Zorro...). Earlier prefer-exact lists (d_80stv d_90snotsitcom d_kidsbooks d_psxbox) audited: fine.
 - NEXT TV: reality gameshow hboshow adultcartoon nick cndisney netflix (EXTRA="--prefer-exact"; add --hints when the question has no TV word); then SONGS, rockband, PLACES, ANIMALS, broadway videogame boardgame podcast, franchise.
+
+## Build 282 shipped (29 Dec ~7:25pm ET)
+- TV done (blend): reality gameshow(no prefer-exact; explicit bare fixes) hboshow adultcartoon nick cndisney. Remaining TV: netflix.
+- NEXT: netflix; SONGS beatles swiftsong mjbeyonce karaoke xmassong disneysong onehit (--hints song,single --blend); rockband (--hints band,group); franchise; PLACES river island lake mtn italy africa asia europe natpark worldlandmark museum castle bridge stadium; ANIMALS bird insect sea dino dog catbreed zoo reptile; broadway videogame boardgame podcast.

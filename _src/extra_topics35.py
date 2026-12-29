@@ -1437,222 +1437,222 @@ Noctis
 Lightning
 """, ['Name a video game character (anyone except the Super Mario crew and Pokémon)'], POP)
 simple('swiftsong', """
-Shake It Off
 Love Story
-Blank Space
-You Belong with Me
-Anti-Hero|anti hero|antihero
+Shake It Off
 Bad Blood
-We Are Never Ever Getting Back Together|we are never getting back together|never ever getting back together
+Blank Space
 Cruel Summer
-I Knew You Were Trouble|trouble|i knew you were trouble when you walked in
-Look What You Made Me Do
-22|twenty two|twenty-two
-Style
-Wildest Dreams
 All Too Well|all too well 10 minute version|all too well ten minute version
-Our Song
-Teardrops on My Guitar
-Mean
-Fifteen|15
-Lover
-Delicate
-ME!|me
-You Need to Calm Down
-Cardigan
-Willow
-Karma
-Lavender Haze
-Fortnight
+You Belong with Me
+Look What You Made Me Do
+Anti-Hero|anti hero|antihero
 The Fate of Ophelia|fate of ophelia
+22|twenty two|twenty-two
+We Are Never Ever Getting Back Together|we are never getting back together|never ever getting back together
+Wildest Dreams
+I Knew You Were Trouble|trouble|i knew you were trouble when you walked in
+Fortnight
+Style
+ME!|me
+Teardrops on My Guitar
+Our Song
+You Need to Calm Down
 Tim McGraw
-Picture to Burn
-Should've Said No|shouldve said no
-White Horse
-Fearless
-Mine
-Back to December
-Sparks Fly
-Enchanted
-Dear John
-Speak Now
-The Story of Us|story of us
-Long Live
-Red
-Everything Has Changed
-Begin Again
-State of Grace
-Welcome to New York
-Out of the Woods
-The Man|man
-The Archer|archer
-...Ready for It?|ready for it
-End Game
-Gorgeous
-Getaway Car
-Call It What You Want
-Don't Blame Me|dont blame me
-Exile
-Betty
-August
-The 1|the one
-Champagne Problems
-Bejeweled
-Is It Over Now?|is it over now
-I Can Do It with a Broken Heart
+Cardigan
 Opalite
+Lavender Haze
+Fearless
+Lover
+White Horse
 Elizabeth Taylor
-The Life of a Showgirl|life of a showgirl
-New Romantics
-Clean
-How You Get the Girl
-This Love
-I Know Places
-Wonderland
-New Year's Day|new years day
-I Did Something Bad
-King of My Heart
-Dress
-Paper Rings
-Cornelia Street
-The Last Great American Dynasty|last great american dynasty
-My Tears Ricochet
-Invisible String
-Mirrorball
-Seven|7
-This Is Me Trying
-Illicit Affairs
-Mad Woman
-Epiphany
-Peace
+Delicate
+Mean
+Karma
+Willow
+Back to December
 Hoax
-The Lakes|lakes
-No Body, No Crime|no body no crime
-'Tis the Damn Season|tis the damn season
+Mine
+The 1|the one
+Fifteen|15
 Gold Rush
-Marjorie
-Evermore
-Ivy
-Cowboy Like Me
-Long Story Short
-Dorothea
-Coney Island
-Tolerate It
-Happiness
-Right Where You Left Me
-Midnight Rain
-Maroon
-Snow on the Beach
-You're on Your Own, Kid|youre on your own kid
-Question...?|question
-Vigilante Shit|vigilante
-Labyrinth
-Sweet Nothing
-Mastermind
-Hits Different
-Would've, Could've, Should've|wouldve couldve shouldve
+This Love
+Betty
+Exile
+Peace
+...Ready for It?|ready for it
+Enchanted
+Picture to Burn
+Out of the Woods
 Slut!|slut
-Say Don't Go|say dont go
-Now That We Don't Talk|now that we dont talk
-I Can See You
-Mr. Perfectly Fine|mr perfectly fine
-Nothing New
+Everything Has Changed
+Seven|7
+New Year's Day|new years day
+The Man|man
+Red
+Dear John
+Should've Said No|shouldve said no
+The Life of a Showgirl|life of a showgirl
+I Can Do It with a Broken Heart
+End Game
+New Romantics
+Begin Again
+Welcome to New York
+Is It Over Now?|is it over now
+Sparks Fly
+August
 Message in a Bottle
-I Bet You Think About Me
-Better Man
-Babe
-Down Bad
-Who's Afraid of Little Old Me?|whos afraid of little old me
-But Daddy I Love Him
-So Long, London|so long london
-My Boy Only Breaks His Favorite Toys
-Florida!!!|florida
-Guilty as Sin?|guilty as sin
-The Tortured Poets Department|tortured poets department
-So High School
-The Alchemy|alchemy
-loml
-The Smallest Man Who Ever Lived|smallest man who ever lived
-Clara Bow
-thanK you aIMee|thank you aimee
-The Black Dog|black dog
-imgonnagetyouback|im gonna get you back
+Gorgeous
 The Prophecy|prophecy
+The Story of Us|story of us
+Getaway Car
+Long Live
+The Last Great American Dynasty|last great american dynasty
+Champagne Problems
 Father Figure
-Wood
-Actually Romantic
-Eldest Daughter
-Ruin the Friendship
-Wi$h Li$t|wish list
-CANCELLED!|cancelled
-Honey
-Today Was a Fairytale
-Safe & Sound|safe and sound
-Eyes Open
-Sweeter Than Fiction
-I Don't Wanna Live Forever|i dont wanna live forever
-Only the Young
-Christmas Tree Farm
-Carolina
-Crazier
-Change
-The Best Day|best day
-Forever & Always|forever and always
-Hey Stephen
-You're Not Sorry|youre not sorry
-The Way I Loved You|way i loved you
-Breathe
-Tell Me Why
-Jump Then Fall
-Untouchable
-Stay Beautiful
-Mary's Song (Oh My My My)|marys song
-A Place in This World|place in this world
-Cold as You
-I'm Only Me When I'm with You|im only me when im with you
-Invisible
-The Outside|outside
-Tied Together with a Smile
-Better Than Revenge
-Haunted
-Innocent
-Never Grow Up
-Last Kiss
-Ours
+Babe
+Bejeweled
 Superman
-If This Was a Movie
-Treacherous
-Holy Ground
-I Almost Do
-Stay Stay Stay
-The Last Time|last time
-Sad Beautiful Tragic
-The Lucky One|lucky one
-Starlight
+I Bet You Think About Me
+Sweet Nothing
+No Body, No Crime|no body no crime
+Don't Blame Me|dont blame me
+Marjorie
+Safe & Sound|safe and sound
+Speak Now
+Breathe
+Better Man
+I'm Only Me When I'm with You|im only me when im with you
+Jump Then Fall
+Tied Together with a Smile
+Last Kiss
+Snow on the Beach
 The Moment I Knew|moment i knew
 Come Back... Be Here|come back be here
-All You Had to Do Was Stay
-I Wish You Would
-You Are in Love
-London Boy
-Miss Americana & the Heartbreak Prince|miss americana and the heartbreak prince|miss americana
-I Forgot That You Existed
-Death by a Thousand Cuts
-Afterglow
-Soon You'll Get Better|soon youll get better
-False God
-I Think He Knows
-It's Nice to Have a Friend|its nice to have a friend
-Daylight
-So It Goes...|so it goes
-Dancing with Our Hands Tied
-This Is Why We Can't Have Nice Things|this is why we cant have nice things
+Clean
+State of Grace
+Actually Romantic
+I Almost Do
+Cornelia Street
+Stay Stay Stay
+Call It What You Want
+Sad Beautiful Tragic
+Wood
+Invisible
+The Archer|archer
+Right Where You Left Me
 Paris
-High Infidelity
-Glitch
-Dear Reader
+I Don't Wanna Live Forever|i dont wanna live forever
+I Can See You
+My Tears Ricochet
+Evermore
+Paper Rings
+The Lakes|lakes
 The Great War|great war
+Dress
+The Last Time|last time
+You're on Your Own, Kid|youre on your own kid
+Coney Island
+I Think He Knows
+Tell Me Why
+I Did Something Bad
+It's Nice to Have a Friend|its nice to have a friend
+Ruin the Friendship
+Cowboy Like Me
+Only the Young
+Ivy
+loml
+CANCELLED!|cancelled
+Invisible String
+Illicit Affairs
+Mirrorball
+thanK you aIMee|thank you aimee
+Midnight Rain
+Afterglow
+Florida!!!|florida
+But Daddy I Love Him
+Guilty as Sin?|guilty as sin
+Would've, Could've, Should've|wouldve couldve shouldve
+Change
+The Black Dog|black dog
+Eyes Open
+Wi$h Li$t|wish list
+Wonderland
+Eldest Daughter
+Epiphany
+Today Was a Fairytale
+Carolina
+Maroon
+This Is Me Trying
+Say Don't Go|say dont go
+The Smallest Man Who Ever Lived|smallest man who ever lived
+Daylight
+Nothing New
+How You Get the Girl
+Vigilante Shit|vigilante
+Christmas Tree Farm
+'Tis the Damn Season|tis the damn season
+Starlight
+Tolerate It
+I Know Places
+Clara Bow
+Honey
+Who's Afraid of Little Old Me?|whos afraid of little old me
+Question...?|question
+Ours
+Dorothea
+Down Bad
+King of My Heart
+Hits Different
+Mad Woman
+So Long, London|so long london
+The Tortured Poets Department|tortured poets department
+Mary's Song (Oh My My My)|marys song
+Labyrinth
+The Best Day|best day
+Haunted
+So High School
+Happiness
+Crazier
+Sweeter Than Fiction
+Long Story Short
+Mr. Perfectly Fine|mr perfectly fine
+My Boy Only Breaks His Favorite Toys
+Mastermind
+Better Than Revenge
+Innocent
+Now That We Don't Talk|now that we dont talk
+imgonnagetyouback|im gonna get you back
+Never Grow Up
+The Alchemy|alchemy
+Stay Beautiful
+Forever & Always|forever and always
 Bigger Than the Whole Sky
+Miss Americana & the Heartbreak Prince|miss americana and the heartbreak prince|miss americana
+Hey Stephen
+The Way I Loved You|way i loved you
+You're Not Sorry|youre not sorry
+Holy Ground
+Untouchable
+If This Was a Movie
+London Boy
+A Place in This World|place in this world
+Soon You'll Get Better|soon youll get better
+You Are in Love
+False God
+All You Had to Do Was Stay
+Treacherous
+Death by a Thousand Cuts
+Cold as You
+The Outside|outside
+The Lucky One|lucky one
+I Wish You Would
+Glitch
+So It Goes...|so it goes
+I Forgot That You Existed
+Dancing with Our Hands Tied
+High Infidelity
+This Is Why We Can't Have Nice Things|this is why we cant have nice things
+Dear Reader
 """, ['Name a Taylor Swift song'], POP)
 simple('kitchenbrand', """
 KitchenAid|kitchen aid

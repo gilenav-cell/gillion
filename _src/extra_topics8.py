@@ -1483,214 +1483,214 @@ A Christmas Carol|christmas carol
 simple('beatles', """
 Hey Jude
 Let It Be
-Yesterday
 Here Comes the Sun
-Come Together
-I Want to Hold Your Hand|hold|hold your hand
 Yellow Submarine
+Come Together
+Yesterday
 Twist and Shout
-All You Need Is Love
-Help!|help
-A Hard Day's Night|hard days night|night
 Eleanor Rigby
-Blackbird
 Strawberry Fields Forever|strawberry fields
-Penny Lane
-Lucy in the Sky with Diamonds|lucy in the sky
-She Loves You
-Can't Buy Me Love|cant buy me love
-Love Me Do
-Something
 While My Guitar Gently Weeps
-Get Back
-Ob-La-Di, Ob-La-Da|ob la di ob la da|obladi oblada
+Blackbird
+All You Need Is Love
+I Want to Hold Your Hand|hold|hold your hand
+Penny Lane
+Something
+Lucy in the Sky with Diamonds|lucy in the sky
 With a Little Help from My Friends|little|little help
-Sgt. Pepper's Lonely Hearts Club Band|sgt peppers|sergeant pepper
+Get Back
+Love Me Do
+Ob-La-Di, Ob-La-Da|ob la di ob la da|obladi oblada
 In My Life
-Eight Days a Week|eight
-Ticket to Ride
-Day Tripper
-Paperback Writer
-Revolution
-Back in the U.S.S.R.|back in the ussr
-Octopus's Garden|octopus garden|octopuss garden
-When I'm Sixty-Four|when im 64|when im sixty four
-All My Loving
-I Saw Her Standing There
-Please Please Me
-Norwegian Wood
-Drive My Car
-Michelle
-Nowhere Man
-We Can Work It Out
-Hello, Goodbye|hello goodbye
-I Am the Walrus
-Magical Mystery Tour|mystery
-The Long and Winding Road|long and winding road
-Across the Universe
-Don't Let Me Down|dont let me down
 Helter Skelter
+Help!|help
+She Loves You
+Revolution
 A Day in the Life|day in the life
+Back in the U.S.S.R.|back in the ussr
+Paperback Writer
+I Am the Walrus
+Octopus's Garden|octopus garden|octopuss garden
+Norwegian Wood
+A Hard Day's Night|hard days night|night
+The Long and Winding Road|long and winding road
+Day Tripper
+Across the Universe
+Ticket to Ride
+Can't Buy Me Love|cant buy me love
+I Saw Her Standing There
+We Can Work It Out
+When I'm Sixty-Four|when im 64|when im sixty four
+Don't Let Me Down|dont let me down
+Hello, Goodbye|hello goodbye
 Lady Madonna
-Here, There and Everywhere|here there and everywhere
-Carry That Weight
+Michelle
+Please Please Me
 The End
-Because
-Hey Bulldog
-Martha My Dear
-I'm So Tired
+Sgt. Pepper's Lonely Hearts Club Band|sgt peppers|sergeant pepper
+Here, There and Everywhere|here there and everywhere
+Nowhere Man
+Eight Days a Week|eight
+All My Loving
+Money (That's What I Want)|money
+The Ballad of John and Yoko|ballad of john and yoko
+Please Mister Postman|please mr postman
+Carry That Weight
+Drive My Car
 Sexy Sadie
-Honey Pie|honey
-Good Night
-All Together Now
+Hey Bulldog
+Till There Was You
+Because
 Being for the Benefit of Mr. Kite!|mr kite
-Good Morning Good Morning|good morning
+Roll Over Beethoven
 Within You Without You
-She Said She Said
+Maxwell's Silver Hammer|maxwells silver hammer
+Dear Prudence
 And Your Bird Can Sing
 For No One
-I'm Only Sleeping
-Think for Yourself
-You Won't See Me
-I'm Looking Through You
-If I Needed Someone
-Run for Your Life
-The Night Before
-I Should Have Known Better
-You Can't Do That
-I'll Be Back
-It Won't Be Long
-Till There Was You
-Please Mister Postman|please mr postman
-Roll Over Beethoven
-Money (That's What I Want)|money
-This Boy
-She's a Woman
-I'm Down
-The Ballad of John and Yoko|ballad of john and yoko
-I've Got a Feeling|feeling
-Her Majesty
-Mean Mr. Mustard
-Polythene Pam
-She Came in Through the Bathroom Window
-You Never Give Me Your Money
-Sun King
-Piggies
-Wait
-Boys
-Chains
-Misery
-Flying
-The Word
-Anna (Go to Him)|anna
-Matchbox
-Bad Boy
-I'm a Loser
-No Reply
-I Need You
-Another Girl
-Tell Me Why
-Any Time at All
-Yes It Is
-Long Tall Sally
-I Call Your Name
-Slow Down
-And I Love Her
-I Feel Fine|feel
-From Me to You
-Got to Get You into My Life
-Good Day Sunshine
-Taxman
-Rocky Raccoon
-Dear Prudence
-Birthday
+She Said She Said
+Good Night
 Golden Slumbers
-Maxwell's Silver Hammer|maxwells silver hammer
-Oh! Darling|oh darling
-I Want You (She's So Heavy)|i want you
-Two of Us
-The Fool on the Hill|fool on the hill
-Fixing a Hole|fixing
-Getting Better
-She's Leaving Home|shes leaving home
-Lovely Rita
-Mother Nature's Son|mother natures son
-Julia
-I Will
-Happiness Is a Warm Gun
-Glass Onion
-Yer Blues
+Got to Get You into My Life
 Tomorrow Never Knows
-Rain
-Girl
-If I Fell
-I'll Follow the Sun|ill follow the sun
-Things We Said Today
-You've Got to Hide Your Love Away|youve got to hide your love away
-I've Just Seen a Face|ive just seen a face
-P.S. I Love You|ps i love you
-Do You Want to Know a Secret
-Baby You're a Rich Man|baby youre a rich man
-Free as a Bird
-Real Love
+Taxman
 Now and Then
-Dig a Pony
-Dig It
-Maggie Mae
-One After 909
-For You Blue
-Wild Honey Pie
-The Continuing Story of Bungalow Bill|bungalow bill
-Don't Pass Me By
-Why Don't We Do It in the Road?|why dont we do it in the road
-Everybody's Got Something to Hide Except Me and My Monkey|me and my monkey|monkey
-Long, Long, Long|long long long
-Savoy Truffle
-Cry Baby Cry
+I'm Only Sleeping
+I Feel Fine|feel
+Two of Us
+You Never Give Me Your Money
+And I Love Her
+Her Majesty
+Martha My Dear
+She Came in Through the Bathroom Window
+Rocky Raccoon
+Happiness Is a Warm Gun
+From Me to You
+Long Tall Sally
+If I Needed Someone
+She's Leaving Home|shes leaving home
+Rain
+Sun King
 Revolution 9|number 9
-It's All Too Much
-Blue Jay Way
-Your Mother Should Know
-Doctor Robert|dr robert
-I Want to Tell You
-Love You To
-What Goes On
+Polythene Pam
+This Boy
+The Fool on the Hill|fool on the hill
+Honey Pie|honey
+Free as a Bird
+Oh! Darling|oh darling
+Think for Yourself
+Good Morning Good Morning|good morning
+Magical Mystery Tour|mystery
+I've Got a Feeling|feeling
+Anna (Go to Him)|anna
+All Together Now
+Piggies
+Do You Want to Know a Secret
+Real Love
+You Won't See Me
+Birthday
+Mean Mr. Mustard
+Run for Your Life
+She's a Woman
+I'm Looking Through You
+You Can't Do That
+Boys
+Baby You're a Rich Man|baby youre a rich man
+Glass Onion
+You've Got to Hide Your Love Away|youve got to hide your love away
+Tell Me Why
+I Need You
+The Night Before
+I'm Down
+I Will
+Getting Better
+I Want You (She's So Heavy)|i want you
 Act Naturally
-It's Only Love
-You Like Me Too Much
-Tell Me What You See
-You're Going to Lose That Girl
-Dizzy Miss Lizzy
-Baby's in Black
-Rock and Roll Music
-Mr. Moonlight
-Kansas City
-Words of Love
-Honey Don't
-Every Little Thing
-I Don't Want to Spoil the Party
-What You're Doing
-Everybody's Trying to Be My Baby
-I'm Happy Just to Dance with You
-I'll Cry Instead
-When I Get Home
-All I've Got to Do
-Don't Bother Me
-Little Child
-Hold Me Tight
-You Really Got a Hold on Me
+Don't Pass Me By
+Julia
+I've Just Seen a Face|ive just seen a face
+I'm So Tired
+Lovely Rita
+Yer Blues
+Good Day Sunshine
+I'll Be Back
 I Wanna Be Your Man
-Devil in Her Heart
-Not a Second Time
-Ask Me Why
-Baby It's You
-A Taste of Honey
-There's a Place
-Thank You Girl
-I'll Get You
-The Inner Light
-Old Brown Shoe
+Maggie Mae
+The Continuing Story of Bungalow Bill|bungalow bill
+Matchbox
+Chains
+It Won't Be Long
 You Know My Name (Look Up the Number)|you know my name
+I Should Have Known Better
+Fixing a Hole|fixing
+Misery
+I Call Your Name
+The Word
+One After 909
+Yes It Is
+It's All Too Much
+If I Fell
+No Reply
+Savoy Truffle
+Bad Boy
+Baby It's You
+Wait
+I'm a Loser
+I'll Follow the Sun|ill follow the sun
+A Taste of Honey
+Girl
+Everybody's Got Something to Hide Except Me and My Monkey|me and my monkey|monkey
+Why Don't We Do It in the Road?|why dont we do it in the road
+Things We Said Today
+Rock and Roll Music
+Long, Long, Long|long long long
+Mother Nature's Son|mother natures son
+Kansas City
+Love You To
+Doctor Robert|dr robert
+You Really Got a Hold on Me
+P.S. I Love You|ps i love you
+For You Blue
+Cry Baby Cry
+Slow Down
+Dig a Pony
+Flying
+Blue Jay Way
+Old Brown Shoe
+What Goes On
+Another Girl
+Wild Honey Pie
+Any Time at All
+The Inner Light
+Your Mother Should Know
+Dig It
+I Want to Tell You
+I'm Happy Just to Dance with You
+Honey Don't
+Dizzy Miss Lizzy
+Every Little Thing
+It's Only Love
+You're Going to Lose That Girl
+Mr. Moonlight
+Baby's in Black
+Don't Bother Me
+I'll Cry Instead
+Ask Me Why
+Tell Me What You See
+You Like Me Too Much
+I Don't Want to Spoil the Party
+There's a Place
+Everybody's Trying to Be My Baby
+Hold Me Tight
+All I've Got to Do
+Words of Love
+What You're Doing
+I'll Get You
+Thank You Girl
+Little Child
+Not a Second Time
+When I Get Home
+Devil in Her Heart
 """, ['Name a song by the Beatles'], MUS)
 simple('kidsong', """
 Twinkle, Twinkle, Little Star|twinkle twinkle little star|twinkle twinkle
