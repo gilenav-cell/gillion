@@ -1381,3 +1381,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 263 shipped (29 Dec ~1:30pm ET)
 - Done day 16 (11 Jan): d_placesongs d_procedurals d_mensingers(--hints singer,musician,entertainer) d_reptiles(wiki; tail has species-name gaps). d_office skipped. aliaschk 0.
 - NEXT: day 17 (d_dnames name, d_threestars films, d_olympics [wiki hints sport?]; d_livingroom, d_subjects skip), day 18 (d_knames, d_colorsongs, d_oneword films (1110!), d_influencers people, d_asiacities), 19...
+
+## Build 264 shipped (29 Dec ~1:50pm ET)
+- Done day 17 (12 Jan): d_dnames(name) d_threestars. Skipped: d_olympics (wiki wrong pages: Snatch film, pro wrestling), d_livingroom, d_subjects.
+- Done part of day 18 (13 Jan): d_knames(name) d_colorsongs d_asiacities(--hints city). STILL TO DO day 18: d_oneword (1110 films), d_influencers (692 people; hints youtuber,streamer,podcaster,internet personality).
+- xXx (threestars): all XXX pages are inflated by search traffic (1.1M/month); entered as estimate #25000 - the one non-measured value; mention in final report.
+- NEXT: finish day 18, then day 19 (d_lnames, d_rapsongs, d_80stv; d_tools, d_cfoods skip), 20 (d_rnames, d_bookmovies, d_sanimals, d_90snotsitcom; d_pfoods skip), 21...
