@@ -1281,3 +1281,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 240 - quality pass step 1: day 4 (30 Dec) hand-ranked: d_90ssitcom, d_countrymen, d_sequels, d_80ssongs (appended block was grouped by artist, not fame: ~70 songs to .28, ~105 to .47), d_rbwr. NEXT: day 5 (31 Dec): node daydump.js 5 > /tmp/day5.txt, review, moveto.py. Then day 6...
 - progress.py now takes 3 args: time, doing, 'hand-checked so far' text. Page retitled 'Gillion quality and scoring progress'.
+
+## Build 241 - day 5 (31 Dec) hand-ranked: d_pitchers, d_90ssongs, d_notchoc, d_jnames (d_superactors reviewed, left as is). NEXT: day 6 (1 Jan): /tmp/day6.txt = d_2000smovies, d_nbaguards, d_guitarists, d_realitycomp, d_breakfast.

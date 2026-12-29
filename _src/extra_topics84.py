@@ -4596,6 +4596,8 @@ A Beautiful Mind|beautiful mind
 Memento
 The Bourne Identity|bourne identity
 Catch Me If You Can
+The Lord of the Rings: The Return of the King|return of the king
+The Lord of the Rings: The Two Towers|two towers|the two towers
 Chicago
 8 Mile
 Minority Report
@@ -4608,6 +4610,8 @@ Bruce Almighty
 Old School
 Dodgeball|dodgeball a true underdog story
 The Passion of the Christ|passion of the christ
+Harry Potter and the Goblet of Fire|goblet of fire
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
 Million Dollar Baby
 Eternal Sunshine of the Spotless Mind|eternal sunshine
 Shrek 2
@@ -4619,6 +4623,8 @@ Hitch
 Mr. & Mrs. Smith|mr and mrs smith
 War of the Worlds
 Charlie and the Chocolate Factory
+How the Grinch Stole Christmas|the grinch|grinch
+Revenge of the Sith|star wars revenge of the sith
 King Kong
 The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
 The Departed|departed
@@ -4630,6 +4636,14 @@ Little Miss Sunshine
 300
 Happy Feet
 Night at the Museum
+Scary Movie
+Bring It On
+Miss Congeniality
+The Princess Diaries|princess diaries
+Attack of the Clones|star wars attack of the clones
+The Polar Express|polar express
+White Chicks
+50 First Dates
 Click
 The Da Vinci Code|da vinci code
 The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
@@ -4641,6 +4655,12 @@ Bee Movie
 The Simpsons Movie|simpsons movie
 Enchanted
 Hairspray
+Pearl Harbor
+The Ring|ring
+Saw
+Troy
+Freaky Friday
+The Matrix Reloaded|matrix reloaded
 Slumdog Millionaire
 Mamma Mia!|mamma mia
 Taken
@@ -4653,6 +4673,17 @@ Hancock
 Inglourious Basterds|inglorious bastards|inglourious basterds
 The Blind Side|blind side
 District 9
+The Day After Tomorrow|day after tomorrow
+I, Robot|i robot
+Holes
+The Prestige|prestige
+She's the Man|shes the man
+The Bourne Ultimatum|bourne ultimatum
+New Moon|twilight new moon
+Sherlock Holmes
+The Proposal|proposal
+Bad Boys II|bad boys 2
+Blades of Glory
 Star Trek
 Zombieland
 Paranormal Activity
@@ -4662,9 +4693,25 @@ Coraline
 Erin Brockovich
 Traffic
 X-Men|x men
-Scary Movie
-Bring It On
-Miss Congeniality
+Cheaper by the Dozen
+Crash
+Walk the Line
+Sin City
+V for Vendetta
+The Longest Yard|longest yard
+Step Up
+Superman Returns
+Shaun of the Dead
+Alvin and the Chipmunks
+Marley & Me|marley and me
+Sex and the City
+The Princess and the Frog|princess and the frog
+2012
+Watchmen
+Lost in Translation
+High School Musical 3|high school musical 3 senior year
+Friday Night Lights
+Coach Carter
 Coyote Ugly
 Almost Famous
 Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon|crouching tiger
@@ -4672,13 +4719,11 @@ O Brother, Where Art Thou?|o brother where art thou
 The Patriot|patriot
 The Perfect Storm|perfect storm
 Gone in 60 Seconds|gone in sixty seconds
-How the Grinch Stole Christmas|the grinch|grinch
 The Emperor's New Groove|emperors new groove
 Chicken Run
-Pearl Harbor
+Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
 Moulin Rouge!|moulin rouge
 Bridget Jones's Diary|bridget jones diary|bridget jones
-The Princess Diaries|princess diaries
 Spy Kids
 Black Hawk Down
 Super Troopers
@@ -4686,96 +4731,51 @@ The Royal Tenenbaums|royal tenenbaums
 Amelie
 Spirited Away
 Donnie Darko
-Attack of the Clones|star wars attack of the clones
-Revenge of the Sith|star wars revenge of the sith
+Bolt
+Semi-Pro|semi pro
 Gangs of New York
 The Pianist|pianist
-The Ring|ring
 28 Days Later
-Saw
 Final Destination
-The Polar Express|polar express
-Troy
-The Day After Tomorrow|day after tomorrow
-I, Robot|i robot
 Collateral
 Ray
 The Aviator|aviator
 Sideways
 Garden State
-White Chicks
-50 First Dates
 13 Going on 30
 A Cinderella Story|cinderella story
-Freaky Friday
-Holes
-Cheaper by the Dozen
 Finding Neverland
-Crash
-Walk the Line
-Sin City
-V for Vendetta
 Pride & Prejudice|pride and prejudice
-The Longest Yard|longest yard
-The Prestige|prestige
 Pan's Labyrinth|pans labyrinth
 Blood Diamond
 Children of Men
-Step Up
-She's the Man|shes the man
 Nacho Libre
 Accepted
 Rocky Balboa
 Dreamgirls
-Superman Returns
-The Bourne Ultimatum|bourne ultimatum
 Zodiac
 Atonement
 American Gangster
 Hot Fuzz
-Shaun of the Dead
 Disturbia
-Alvin and the Chipmunks
 Cloverfield
-Marley & Me|marley and me
 Role Models
 Yes Man
 Wanted
-Bolt
-Sex and the City
-New Moon|twilight new moon
-The Princess and the Frog|princess and the frog
-2012
-Sherlock Holmes
-Watchmen
 Angels & Demons|angels and demons
-The Proposal|proposal
 Up in the Air
 Fantastic Mr. Fox|fantastic mr fox
-The Lord of the Rings: The Return of the King|return of the king
-The Lord of the Rings: The Two Towers|two towers|the two towers
-Harry Potter and the Goblet of Fire|goblet of fire
-Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
-The Matrix Reloaded|matrix reloaded
-Bad Boys II|bad boys 2
 Mystic River
-Lost in Translation
 Monsters vs. Aliens|monsters vs aliens
-High School Musical 3|high school musical 3 senior year
-Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
 The Bucket List|bucket list
 Big Fish
 Seabiscuit
-Friday Night Lights
-Coach Carter
 Miracle
 Glory Road
 Invincible
 We Are Marshall
 The Rookie|rookie
 Radio
-Blades of Glory
-Semi-Pro|semi pro
 Kicking & Screaming|kicking and screaming
 """, """
 Titanic
@@ -4929,6 +4929,39 @@ Ron Harper
 Byron Scott
 Michael Cooper
 Dennis Johnson
+Mark Jackson
+Damon Stoudamire
+Vinnie Johnson|the microwave
+Rolando Blackman
+Derek Harper
+Jo Jo White
+Bill Sharman
+Kyle Korver|korver
+Paul Westphal
+Doug Collins
+Vernon Maxwell
+Steve Smith
+Jalen Rose
+Michael Finley
+Eric Gordon
+Dennis Schroder
+Iman Shumpert
+Markelle Fultz
+Buddy Hield
+Donte DiVincenzo
+Josh Hart
+Kentavious Caldwell-Pope|kcp
+Norman Powell
+Malik Monk
+Jalen Williams
+T.J. McConnell|tj mcconnell
+Payton Pritchard
+Mo Williams
+Larry Hughes
+J.j. Barea|jj barea
+Rex Chapman
+Jerry Sloan
+Bobby Hurley
 Danny Ainge|ainge
 Bob Cousy|cousy
 Walt Frazier|clyde frazier|frazier
@@ -4979,124 +5012,98 @@ Terry Rozier
 Collin Sexton
 Scoot Henderson
 Immanuel Quickley
+Norm Nixon
+Andrew Toney
+Gus Williams
+Micheal Ray Richardson
+Reggie Theus
+Mario Elie
+Nick Anderson
+Dennis Scott
+Dana Barros
+Dee Brown
+Kendall Gill
+Jim Jackson
+Raja Bell
+Jose Calderon
+Tony Allen
+Kevin Martin
+Jeff Teague
+George Hill
+Eric Bledsoe
+Reggie Jackson
+Patty Mills
+Wesley Matthews
+Avery Bradley
+Dion Waiters
+Michael Carter-Williams
+Bogdan Bogdanovic
+Gary Trent Jr.
+Tyus Jones
+Cole Anthony
+Jaden Ivey
+Bennedict Mathurin
+Keyonte George
+Shaedon Sharpe
+Andrew Nembhard
+Jarrett Jack
+Bobby Jackson
+Doug Christie
+Cuttino Mobley
+Ricky Davis
+Quentin Richardson
+Eddie House
+Delonte West
+Sasha Vujacic
+Jordan Farmar
+Smush Parker
+DeShawn Stevenson
+Norm Van Lier
+Ernie DiGregorio|ernie d
+Scott Skiles
+Sleepy Floyd|eric floyd
+Greg Anthony
 Jalen Suggs
 Bronny James|bronny
 Stephon Castle
 Reed Sheppard
 Dyson Daniels
-Mark Jackson
 Tim Hardaway Jr.|tim hardaway jr
 Mookie Blaylock|blaylock
 Terrell Brandon
-Damon Stoudamire
-Vinnie Johnson|the microwave
-Norm Nixon
-Andrew Toney
 Alvin Robertson
 Earl Boykins|boykins
 Hersey Hawkins
 Fat Lever
 Dale Ellis
 Ricky Pierce
-Rolando Blackman
-Derek Harper
-Jo Jo White
 K.C. Jones|kc jones
-Bill Sharman
 O.J. Mayo|oj mayo
-Kyle Korver|korver
 Slater Martin
 Bob Davies
-Paul Westphal
-Doug Collins
 Randy Smith
 Phil Ford
-Gus Williams
-Micheal Ray Richardson
-Reggie Theus
 Otis Birdsong
 Darrell Griffith|dr. dunkenstein
 John Lucas
-Vernon Maxwell
-Mario Elie
-Nick Anderson
-Dennis Scott
-Steve Smith
-Dana Barros
-Dee Brown
 Sherman Douglas
-Kendall Gill
-Jim Jackson
-Jalen Rose
-Michael Finley
-Raja Bell
-Jose Calderon
-Tony Allen
 Rudy Fernandez
-Eric Gordon
-Kevin Martin
-Jeff Teague
-George Hill
-Eric Bledsoe
-Reggie Jackson
-Dennis Schroder
-Patty Mills
-Wesley Matthews
-Avery Bradley
-Iman Shumpert
-Dion Waiters
-Michael Carter-Williams
 Elfrid Payton
 Emmanuel Mudiay
-Markelle Fultz
 Dennis Smith Jr.
-Buddy Hield
 Gary Harris
-Bogdan Bogdanovic
 Luke Kennard
-Donte DiVincenzo
-Josh Hart
-Kentavious Caldwell-Pope|kcp
-Gary Trent Jr.
-Norman Powell
-Malik Monk
 Kevin Huerter
 Tre Jones
-Tyus Jones
 Monte Morris
-Cole Anthony
-Jaden Ivey
-Bennedict Mathurin
-Keyonte George
-Shaedon Sharpe
-Jalen Williams
-Andrew Nembhard
-T.J. McConnell|tj mcconnell
-Payton Pritchard
 Max Christie
 Kris Dunn
 Delon Wright
 Ish Smith
-Jarrett Jack
-Mo Williams
 T.J. Ford|tj ford
 Luke Ridnour
 Speedy Claxton
-Bobby Jackson
-Doug Christie
-Cuttino Mobley
-Larry Hughes
-Ricky Davis
-Quentin Richardson
-Eddie House
-Delonte West
 Daniel Gibson|boobie gibson
-Sasha Vujacic
-Jordan Farmar
-Smush Parker
-J.j. Barea|jj barea
-DeShawn Stevenson
-Rex Chapman
 Hot Rod Hundley
 Slick Watts
 Lucius Allen
@@ -5113,21 +5120,14 @@ Dick Barnett
 Jeff Mullins
 Jimmy Walker
 Archie Clark
-Norm Van Lier
-Jerry Sloan
 Kevin Porter
-Ernie DiGregorio|ernie d
 Brian Winters
 Quinn Buckner
 Johnny Dawkins
-Scott Skiles
 Pooh Richardson
-Sleepy Floyd|eric floyd
 Bimbo Coles
-Greg Anthony
 Vern Fleming
 Travis Best
-Bobby Hurley
 """, """
 LeBron James|lebron
 Shaquille O'Neal|shaq|shaquille oneal
@@ -5219,6 +5219,8 @@ Dick Dale
 Ritchie Blackmore|blackmore
 Ronnie Wood|ron wood
 Peter Frampton|frampton
+Bonnie Raitt|raitt
+Joan Jett
 Joe Walsh|walsh
 Don Felder|felder
 Lindsey Buckingham|buckingham
@@ -5228,6 +5230,13 @@ Gary Moore
 Johnny Marr|marr
 Noel Gallagher
 Jonny Greenwood|greenwood
+Zakk Wylde|wylde
+Dave Mustaine|mustaine
+Richie Sambora|sambora
+Alex Lifeson|lifeson
+Ted Nugent|nugent
+Frank Zappa|zappa
+John Fogerty|fogerty
 Billie Joe Armstrong|billie joe
 Tom DeLonge|delonge
 Dave Navarro|navarro
@@ -5236,31 +5245,28 @@ Jerry Cantrell|cantrell
 Kim Thayil|thayil
 Billy Corgan|corgan
 St. Vincent|st vincent|annie clark
-Bonnie Raitt|raitt
-Joan Jett
+Neal Schon|schon
+Malcolm Young
 Nancy Wilson
 Sister Rosetta Tharpe|rosetta tharpe
 H.E.R.|her
 Gary Clark Jr.|gary clark jr
 Joe Bonamassa|bonamassa
 Derek Trucks|trucks
+Izzy Stradlin|izzy
+Lenny Kravitz|kravitz
 Warren Haynes|haynes
 Dickey Betts|betts
-Zakk Wylde|wylde
-Dave Mustaine|mustaine
 Synyster Gates
 Nuno Bettencourt|nuno
-Richie Sambora|sambora
 Mick Mars
+Dave Matthews
 Steve Howe
 Robert Fripp|fripp
-Alex Lifeson|lifeson
 Steve Lukather|lukather
-Neal Schon|schon
-Ted Nugent|nugent
-Frank Zappa|zappa
 Robby Krieger|krieger
-John Fogerty|fogerty
+Glen Campbell
+Wolfgang Van Halen|wolfgang
 Albert King
 Freddie King
 T-Bone Walker|t bone walker
@@ -5277,8 +5283,7 @@ Nile Rodgers
 Johnny Ramone
 Steve Jones
 Joe Strummer|strummer
-Izzy Stradlin|izzy
-Malcolm Young
+Kenny Wayne Shepherd
 Glenn Tipton|tipton
 K.K. Downing|kk downing
 Adrian Smith
@@ -5301,8 +5306,6 @@ Taylor Swift
 Elvis Presley|elvis
 Paul Simon
 James Taylor
-Dave Matthews
-Lenny Kravitz|kravitz
 Mike Campbell
 Elliot Easton
 Rick Nielsen|nielsen
@@ -5313,19 +5316,16 @@ Scotty Moore
 Carl Perkins
 Duane Eddy
 Roy Clark
-Glen Campbell
 Jerry Reed
 Merle Travis
 Doc Watson
 Tony Rice
 Susan Tedeschi|tedeschi
-Kenny Wayne Shepherd
 Jonny Lang
 Robert Cray|cray
 Kaki King
 Mdou Moctar
 Tosin Abasi|abasi
-Wolfgang Van Halen|wolfgang
 """, """
 Ringo Starr|ringo
 Neil Peart|peart
@@ -5420,6 +5420,9 @@ Face Off
 Forged in Fire
 Blown Away
 Making the Cut
+Strictly Come Dancing|strictly
+Britain's Got Talent|britains got talent|bgt
+The Golden Bachelor|golden bachelor
 Next in Fashion
 Top Shot
 Last Comic Standing
@@ -5430,6 +5433,7 @@ Making the Band
 Nashville Star
 The Sing-Off|sing off|the sing off
 Celebrity Apprentice|the celebrity apprentice
+The Weakest Link|weakest link
 Celebrity Big Brother
 I'm a Celebrity... Get Me Out of Here!|im a celebrity get me out of here|im a celebrity
 Top Chef Masters
@@ -5440,6 +5444,9 @@ Claim to Fame
 Kid Nation
 The Challenge: All Stars|challenge all stars
 Rock the Block
+The Ultimate Fighter|ultimate fighter
+The Ultimatum|ultimatum
+Real World/road Rules Challenge
 Design Star|hgtv design star
 Worst Cooks in America|worst cooks
 Guy's Grocery Games|guys grocery games|triple g
@@ -5450,6 +5457,9 @@ Holiday Baking Championship
 Kids Baking Championship
 MasterChef Junior|masterchef jr
 Next Level Chef
+The Next Iron Chef|next iron chef
+The Great Food Truck Race|great food truck race
+Battlebots
 The Great American Baking Show|great american baking show
 Crime Scene Kitchen
 BBQ Brawl
@@ -5460,16 +5470,22 @@ Physical: 100|physical 100
 The Devil's Plan|devils plan
 Rhythm + Flow|rhythm and flow
 Building the Band
-Strictly Come Dancing|strictly
-Britain's Got Talent|britains got talent|bgt
-A Shot at Love with Tila Tequila|a shot at love
 Tough Enough
-The Ultimate Fighter|ultimate fighter
+Road Rules
+Spring Baking Championship
+The Glee Project|glee project
+Culinary Class Wars
+Naked and Afraid: Last One Standing|naked and afraid last one standing
+Outlast
+Ex on the Beach
+I Love Money
+The Masked Dancer|masked dancer
+A Shot at Love with Tila Tequila|a shot at love
 The Contender|contender
 Pop Idol
-The Golden Bachelor|golden bachelor
 The Golden Bachelorette|golden bachelorette
-Road Rules
+Australian Survivor
+Charm School
 Endurance
 The Titan Games|titan games
 Eco-Challenge|eco challenge
@@ -5479,6 +5495,9 @@ Hunted
 Stars on Mars
 Holey Moley
 Floor Is Lava|the floor is lava
+The Boulet Brothers' Dragula|dragula
+Canadian Idol
+Australian Idol
 Skating with the Stars
 The Glass House|glass house
 Rock Star: INXS|rock star inxs|rock star
@@ -5492,9 +5511,6 @@ The Great British Sewing Bee|sewing bee
 Making It
 Glow Up
 Skin Wars
-Spring Baking Championship
-The Next Iron Chef|next iron chef
-The Great Food Truck Race|great food truck race
 The Taste|taste
 The Big Flower Fight|big flower fight
 School of Chocolate
@@ -5518,40 +5534,24 @@ Shear Genius
 Make Me a Supermodel
 The Face|face
 Scream Queens
-The Glee Project|glee project
 Grease: You're the One That I Want!|grease you're the one that i want
 Solitary
 Unan1mous|unanimous
 Whodunnit?|whodunnit
 Murder in Small Town X
-Culinary Class Wars
-Battlebots
 Robot Wars
 King of the Nerds
 American Grit
-Australian Survivor
-Naked and Afraid: Last One Standing|naked and afraid last one standing
-Outlast
 Exatlon
 Ultimate Beastmaster
-The Weakest Link|weakest link
-The Ultimatum|ultimatum
-Ex on the Beach
 Daisy of Love
 Real Chance of Love
-I Love Money
-Charm School
 Bad Girls All-star Battle
-Real World/road Rules Challenge
 Canada's Drag Race
-The Boulet Brothers' Dragula|dragula
 Legendary
-Canadian Idol
-Australian Idol
 Rising Star
 Can You Duet
 I Can See Your Voice
-The Masked Dancer|masked dancer
 Queen of the Universe
 Bring the Funny
 Last One Laughing|lol: last one laughing
@@ -5641,16 +5641,11 @@ Quiche
 Frittata
 Crepes|crepe
 Parfait|yogurt parfait
-Paratha
-Pain au chocolat|chocolate croissant
 Lox|bagel and lox|smoked salmon
 Steak and eggs
-Labneh
 Chicken and waffles
-Rice cake|rice cakes
 Corned beef hash|hash
 Scrapple
-Cronut
 Pork roll|taylor ham
 Canadian bacon
 Turkey bacon
@@ -5666,80 +5661,98 @@ Mimosa|mimosas
 Corn muffin
 Bloody Mary
 Toaster Strudel|toaster strudels
+Latte
+Iced coffee|cold brew
+Syrup|maple syrup
+Belgian waffle|belgian waffles
 Banana nut muffin
-Salmon Croquettes|salmon patties
 Eggo waffles|eggo|eggos
-Shrimp and grits
 Cream of Wheat|farina
 Granola bar|breakfast bar
 Breakfast pizza
 Huevos rancheros
-Monte Cristo
 Chilaquiles
 Breakfast tacos|breakfast taco
 Migas
-Toast Soldiers|eggs and soldiers|dippy eggs
+Espresso
+Cappuccino
+Butter
+Blueberry pancakes
 Sausage biscuit
-Applesauce
-French toast casserole|baked french toast
 Shakshuka
-Zucchini bread|pumpkin bread
 Congee
 Beignets|beignet
 Danish|cheese danish
-Raisins
 Scone|scones
 Coffee cake
-Sabich
+Strawberries
+Blueberries
+Chocolate chip pancakes
+Denver omelet|western omelet|denver omelette
+Cinnamon toast
 Banana bread
 Jam or jelly|toast with jam|jam|jelly
-Bourekas
 Peanut butter toast|peanut butter
 Cottage cheese
-Smoothie bowl
 Hard-boiled egg|hard boiled egg|boiled egg|hard boiled eggs
 Poached egg|poached eggs
-Manakish|manakeesh
 Overnight oats
 Chia pudding
+Chicken biscuit
 Acai bowl|açaí bowl
 Muesli
 Kolache|kolaches
 Spam
-Dim sum
 Chorizo|chorizo and eggs
 Country ham
 Chicken fried steak|country fried steak
-Idli|dosa
 Dutch baby
 Blintzes|blintz
 Latkes|potato pancakes
+Pain au chocolat|chocolate croissant
+Shrimp and grits
+Applesauce
+Smoothie bowl
+Egg in a hole|toad in the hole|egg in a basket
+Silver dollar pancakes
+Cheese grits
+Breakfast bowl
+Raisin toast
+Skillet|breakfast skillet|scramble
+Croissan'wich|croissanwich
+Stuffed french toast
 Johnnycakes|johnny cakes|hoecakes
 Crumpets|crumpet
 Baked beans|beans on toast
 Black pudding
 Kippers
 Porridge
-Weisswurst
 Miso soup
 Cold pizza|leftover pizza
 Energy drink|red bull
 Water
-Espresso
-Pork chops|pork chop
-Latte
-Cappuccino
-Iced coffee|cold brew
+Rye bread|sm rrebr d
+Hash brown casserole
+Breakfast Crunchwrap
+Potato hash|sweet potato hash
 Chai|chai latte
-Popover
-Butter
-Syrup|maple syrup
 Cream cheese
 Tater tots
-Strawberries
-Bialy
-Molletes
-Blueberries
+Paratha
+Rice cake|rice cakes
+Cronut
+Monte Cristo
+French toast casserole|baked french toast
+Zucchini bread|pumpkin bread
+Raisins
+Pork chops|pork chop
+Scotch Egg
+Plantains
+Croque madame
+Fried bologna
+Carnation Instant Breakfast|instant breakfast
+Hot Pocket|breakfast hot pocket
+Tofu Scramble
 Apple
 Melon|cantaloupe
 Egg whites
@@ -5748,25 +5761,24 @@ Breakfast casserole
 Monkey bread
 Sticky buns|sticky bun
 French toast sticks
-Malt-O-Meal|malt o meal
 Pigs in a blanket
+Dim sum
+Malt-O-Meal|malt o meal
+Loco moco
 Kielbasa
 Fried apples
 Rice
 Tamales
 Pan dulce|conchas
-White pudding
 Churros
 Arepas|arepa
 Bubble and squeak
-Egg in a hole|toad in the hole|egg in a basket
 Onigiri
-Silver dollar pancakes
-Blueberry pancakes
-Chocolate chip pancakes
+Salmon Croquettes|salmon patties
+Toast Soldiers|eggs and soldiers|dippy eggs
+Popover
+Bialy
 Matzo brei
-Belgian waffle|belgian waffles
-Chicken biscuit
 Kedgeree
 Potato Farl
 Simit
@@ -5774,31 +5786,35 @@ Jachnun
 Ulster Fry
 Tamagoyaki
 Malawach
+Labneh
+Idli|dosa
 Nasi Lemak
-Scotch Egg
 Kaya toast
 Upma
 Champorado
 Tapsilog|silog
 Longganisa|longanisa
-Loco moco
 Portuguese sausage|linguica
 Quark
 Gallo Pinto
 Mangú
 Brötchen|cold cuts|cheese and cold cuts
+Bourekas
+Molletes
+White pudding
 Ackee and saltfish
 Fried Dumplings
 Doubles
 Börek
 Bircher muesli
-Rye bread|sm rrebr d
-Plantains
 Skyr
 Ful medames|ful
 Syrniki
 Poha
 Blini
+Sabich
+Manakish|manakeesh
+Weisswurst
 Kasha
 Cornetto
 Pan Con Tomate|pan tostado
@@ -5807,34 +5823,18 @@ Tartine|bread and jam|toast and jam|bread and butter
 Pastel de nata|pasteis de nata
 Medialunas
 Atole|champurrado
-Croque madame
 Liver mush|livermush
-Fried bologna
 Red-eye Gravy|red eye gravy
 Chipped beef on toast|sos|creamed chipped beef
 Natto
-Cheese grits
-Hash brown casserole
-Denver omelet|western omelet|denver omelette
-Breakfast bowl
 Grain Bowl
-Cinnamon toast
-Raisin toast
 Fried Bread
 Breakfast cookie
-Carnation Instant Breakfast|instant breakfast
-Hot Pocket|breakfast hot pocket
 Cornmeal Mush|mush|fried mush
-Skillet|breakfast skillet|scramble
-Croissan'wich|croissanwich
-Breakfast Crunchwrap
 Menemen
-Stuffed french toast
 Pain Perdu
 Lemon Ricotta Pancakes
 Goetta
-Potato hash|sweet potato hash
-Tofu Scramble
 """, """
 Spaghetti
 Burger|hamburger|cheeseburger
