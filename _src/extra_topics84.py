@@ -628,121 +628,202 @@ Animal Crossing
 Wii Sports
 Kirby
 Metroid
-Mario Party
-Splatoon
 Super Mario 64|mario 64
 Breath of the Wild|zelda breath of the wild|botw
+Mario Party
+Splatoon
 Tears of the Kingdom|totk
 Super Mario Odyssey|mario odyssey
-Luigi's Mansion|luigis mansion
-Star Fox|starfox
-Yoshi's Island|yoshis island|yoshi
-Super Mario World|mario world
+Super Smash Bros. Ultimate|smash ultimate
+Mario Kart 8|mario kart 8 deluxe
+Animal Crossing: New Horizons|new horizons
 Ocarina of Time|zelda ocarina of time
-Duck Hunt
-Punch-Out!!|punch out|punch-out|mike tyson's punch-out|mike tysons punch out
-Wii Fit
+Super Mario World|mario world
+Super Mario Bros. 3|mario 3|super mario 3|super mario bros 3
 Super Mario Galaxy|mario galaxy
 Super Mario Sunshine|mario sunshine
+Luigi's Mansion|luigis mansion
+Duck Hunt
 Donkey Kong Country
+Star Fox|starfox
+Punch-Out!!|punch out|punch-out|mike tyson's punch-out|mike tysons punch out
+Wii Fit
+Pokemon Red and Blue|pokemon red|pokemon blue|red and blue
+Super Smash Bros. Melee|melee
+Pokemon Go
+Mario Kart 64
+Mario Kart Wii
+Pokemon Scarlet and Violet|scarlet and violet
+Pokemon Sword and Shield|sword and shield
+New Super Mario Bros.|new super mario bros
+Super Mario Maker|mario maker
+Super Mario Bros. Wonder|mario wonder|super mario wonder
+Yoshi's Island|yoshis island|yoshi
+Tetris (the Game Boy version)|tetris
 Fire Emblem
-Pikmin
-F-Zero|f zero|fzero
 Paper Mario
-Mario Tennis
-Mario Golf
 Dr. Mario|dr mario
+Wii Sports Resort
+Super Smash Bros. Brawl|brawl
+Double Dash|mario kart double dash
+Mario Kart World
+Donkey Kong Bananza|bananza
+Donkey Kong 64
+Majora's Mask|majoras mask
+A Link to the Past|link to the past
+Twilight Princess
+The Wind Waker|wind waker
+Pokémon Gold and Silver|pokemon gold|pokemon silver
+Pokémon Yellow|pokemon yellow
+Pokemon Snap|pokémon snap
+Pokemon Stadium
+Metroid Prime
+Pikmin
 WarioWare|wario ware|warioware
-Wario Land
+F-Zero|f zero|fzero
 Kid Icarus
 EarthBound|earthbound|mother
 Xenoblade Chronicles|xenoblade
 Nintendogs
 Brain Age
-Tetris (the Game Boy version)|tetris
+Mario Tennis
+Mario Golf
+Wario Land
 Excitebike
 Ice Climber|ice climbers
-Balloon Fight
-Super Mario Maker|mario maker
-Super Mario Bros. Wonder|mario wonder|super mario wonder
-New Super Mario Bros.|new super mario bros
-Super Mario Bros. 3|mario 3|super mario 3|super mario bros 3
 Super Mario RPG|mario rpg
 Mario & Luigi|mario and luigi|superstar saga
 Mario Strikers|super mario strikers
-Mario Kart 8|mario kart 8 deluxe
-Mario Kart World
-Donkey Kong Bananza|bananza
-Majora's Mask|majoras mask
-A Link to the Past|link to the past
-Twilight Princess
-The Wind Waker|wind waker
 Skyward Sword
 Link's Awakening|links awakening
-Pokemon Red and Blue|pokemon red|pokemon blue|red and blue
-Pokemon Go
-Pokemon Snap|pokémon snap
-Pokemon Scarlet and Violet|scarlet and violet
-Pokemon Sword and Shield|sword and shield
-Pokemon Stadium
-Metroid Prime
+Star Fox 64
 Super Metroid
 Kirby's Dream Land|kirbys dream land
-Star Fox 64
+Ring Fit Adventure|ring fit
+Nintendo Switch Sports|switch sports
+Wii Play
+Pokemon Legends: Arceus|legends arceus
+Pokémon Diamond and Pearl|pokemon diamond|pokemon pearl
+Pokémon Ruby and Sapphire|pokemon ruby|pokemon sapphire
+Pokémon Black and White|pokemon black|pokemon white
+Pokémon X and Y|pokemon x|pokemon y
+Pokémon Sun and Moon|pokemon sun|pokemon moon
+Let's Go Pikachu|pokemon let's go|let's go eevee
+Pokémon Emerald|pokemon emerald
+Pokémon Crystal|pokemon crystal
+Pokémon Platinum|pokemon platinum
+New Super Mario Bros. Wii
+Super Mario Galaxy 2
+Super Mario Bros. 2|mario 2
+Super Mario All-Stars|mario all-stars
+Super Mario 3D World|3d world
+Super Mario Land
+Super Mario Party|super mario party jamboree|jamboree
+Luigi's Mansion 3
+Splatoon 2
+Splatoon 3
+Animal Crossing: New Leaf|new leaf
+Fire Emblem: Three Houses|three houses
+Metroid Dread
+Kirby and the Forgotten Land
+Echoes of Wisdom
+Diddy Kong Racing
+Mario Paint
+Donkey Kong Jr.
+Donkey Kong Country 2|diddy's kong quest
+Donkey Kong Country Returns
+Donkey Kong Country: Tropical Freeze|tropical freeze
+Captain Toad: Treasure Tracker|captain toad
+Arms
+Nintendo Land
+Nintendo Labo|labo
+1-2-Switch|1-2 switch|1 2 switch
+Wii Party
+Wii Music
+Tomodachi Life
+Miitopia
 Wave Race|wave race 64
 Pilotwings
 1080 Snowboarding|1080
-Wii Sports Resort
-Wii Play
-Nintendo Switch Sports|switch sports
-Ring Fit Adventure|ring fit
-Nintendo Land
-Arms
-Astral Chain
-Bayonetta 2|bayonetta
+Balloon Fight
+Game & Watch|game and watch
 Golden Sun
 Advance Wars
+Bayonetta 2|bayonetta
+Astral Chain
 Rhythm Heaven
-Tomodachi Life
-Miitopia
-Captain Toad: Treasure Tracker|captain toad
 Super Princess Peach|princess peach showtime|princess peach
-Pokemon Legends: Arceus|legends arceus
-Game & Watch|game and watch
-Mach Rider
-Clu Clu Land
 Kid Icarus: Uprising
+Kirby Air Ride|kirby air riders
+Yoshi's Story
+Yoshi's Woolly World|woolly world
+Yoshi's Crafted World
+Mario vs. Donkey Kong
+Super Mario Run
+Mario Kart Tour
+Pocket Camp
+Pokemon Unite|pokémon unite
+Pokémon Legends: Z-A|pokemon legends za|legends z-a
+Detective Pikachu
+Hey You, Pikachu!|hey you pikachu
+Pokémon Pinball|pokemon pinball
+Pokémon Mystery Dungeon|pokemon mystery dungeon
+Pokkén Tournament|pokken tournament|pokken
+Pokémon Ranger|pokemon ranger
+Pokémon Colosseum|pokemon colosseum
+Zelda II: The Adventure of Link|zelda 2|adventure of link
+The Minish Cap|minish cap
+Phantom Hourglass
+Spirit Tracks
+A Link Between Worlds|link between worlds
+Oracle of Seasons|oracle of ages
+Four Swords|four swords adventures
+Tri Force Heroes
+Link's Crossbow Training
+Metroid Prime 4|metroid prime 4: beyond
+Metroid Fusion
+Metroid: Zero Mission|zero mission
+Metroid: Other M|other m
+Star Fox Adventures
+Star Fox Zero
+F-Zero X
+F-Zero GX
+F-Zero 99
+Fire Emblem Awakening|awakening
+Fire Emblem Engage
+Fire Emblem Heroes
+Xenoblade Chronicles 2
+Xenoblade Chronicles 3
+Pikmin 4
+Animal Crossing: Wild World|wild world
+The Lost Levels|super mario bros.: the lost levels
+Super Mario 3D Land
+New Super Mario Bros. U
+Super Mario 3D All-Stars
+Bowser's Fury
+Mario Superstar Baseball|mario super sluggers
+Luigi's Mansion: Dark Moon|dark moon
+Wario World
+Wario Land 4
+WarioWare: Smooth Moves|smooth moves
+Donkey Konga
+Donkey Kong Jungle Beat|jungle beat
+Kirby Super Star
+Kirby's Epic Yarn|epic yarn
+Kirby 64|kirby 64: the crystal shards
+Kirby: Planet Robobot|planet robobot
+Kirby's Return to Dream Land
+Kirby Star Allies
 Chibi-Robo|chibi robo
 Pushmo
-Nintendo Labo|labo
 Big Brain Academy
 Style Savvy
 Custom Robo
 Star Tropics|startropics
 Mole Mania
-Diddy Kong Racing
-Echoes of Wisdom
-Pokémon Gold and Silver|pokemon gold|pokemon silver
-Metroid Dread
-Kirby and the Forgotten Land
-Kirby Air Ride|kirby air riders
-Super Mario 3D World|3d world
-Super Mario Land
-Mario Paint
-Mario Kart 64
-Mario Kart Wii
-Double Dash|mario kart double dash
-Donkey Kong 64
-Donkey Kong Jr.
-Mario vs. Donkey Kong
-Luigi's Mansion 3
-Yoshi's Story
-Yoshi's Woolly World|woolly world
-Yoshi's Crafted World
-1-2-Switch|1-2 switch|1 2 switch
+Mach Rider
+Clu Clu Land
 Snipperclips
-Wii Party
-Wii Music
 The Wonderful 101|wonderful 101
 Boxboy
 Urban Champion
@@ -757,87 +838,6 @@ The Legendary Starfy|starfy
 Art Academy
 Clubhouse Games|51 worldwide games
 Picross
-Pokémon Mystery Dungeon|pokemon mystery dungeon
-Pokémon Ranger|pokemon ranger
-Pokkén Tournament|pokken tournament|pokken
-Pokémon Colosseum|pokemon colosseum
-Pokemon Unite|pokémon unite
-Pokémon Diamond and Pearl|pokemon diamond|pokemon pearl
-Pokémon Ruby and Sapphire|pokemon ruby|pokemon sapphire
-Pokémon Black and White|pokemon black|pokemon white
-Pokémon X and Y|pokemon x|pokemon y
-Pokémon Sun and Moon|pokemon sun|pokemon moon
-Pokémon Yellow|pokemon yellow
-Pokémon Emerald|pokemon emerald
-Pokémon Crystal|pokemon crystal
-Pokémon Platinum|pokemon platinum
-Let's Go Pikachu|pokemon let's go|let's go eevee
-Pokémon Legends: Z-A|pokemon legends za|legends z-a
-Pokémon Pinball|pokemon pinball
-Hey You, Pikachu!|hey you pikachu
-Detective Pikachu
-Zelda II: The Adventure of Link|zelda 2|adventure of link
-Four Swords|four swords adventures
-The Minish Cap|minish cap
-Phantom Hourglass
-Spirit Tracks
-A Link Between Worlds|link between worlds
-Oracle of Seasons|oracle of ages
-Tri Force Heroes
-Link's Crossbow Training
-Metroid Prime 4|metroid prime 4: beyond
-Metroid Fusion
-Metroid: Zero Mission|zero mission
-Metroid: Other M|other m
-Star Fox Adventures
-Star Fox Zero
-F-Zero X
-F-Zero GX
-F-Zero 99
-Fire Emblem: Three Houses|three houses
-Fire Emblem Awakening|awakening
-Fire Emblem Engage
-Fire Emblem Heroes
-Xenoblade Chronicles 2
-Xenoblade Chronicles 3
-Pikmin 4
-Splatoon 2
-Splatoon 3
-Animal Crossing: New Horizons|new horizons
-Animal Crossing: New Leaf|new leaf
-Animal Crossing: Wild World|wild world
-Pocket Camp
-Super Mario Run
-Mario Kart Tour
-Super Mario All-Stars|mario all-stars
-Super Mario Bros. 2|mario 2
-The Lost Levels|super mario bros.: the lost levels
-Super Mario Galaxy 2
-Super Mario 3D Land
-New Super Mario Bros. Wii
-New Super Mario Bros. U
-Super Mario 3D All-Stars
-Bowser's Fury
-Super Mario Party|super mario party jamboree|jamboree
-Mario Superstar Baseball|mario super sluggers
-Luigi's Mansion: Dark Moon|dark moon
-Wario World
-Wario Land 4
-WarioWare: Smooth Moves|smooth moves
-Donkey Kong Country 2|diddy's kong quest
-Donkey Kong Country Returns
-Donkey Kong Country: Tropical Freeze|tropical freeze
-Donkey Konga
-Donkey Kong Jungle Beat|jungle beat
-Kirby Super Star
-Kirby's Epic Yarn|epic yarn
-Kirby 64|kirby 64: the crystal shards
-Kirby: Planet Robobot|planet robobot
-Kirby's Return to Dream Land
-Kirby Star Allies
-Super Smash Bros. Melee|melee
-Super Smash Bros. Brawl|brawl
-Super Smash Bros. Ultimate|smash ultimate
 """, """
 Sonic the Hedgehog|sonic
 Minecraft

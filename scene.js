@@ -224,7 +224,7 @@
     function labels() {
       var rk = ranks[st] || { name: '' }, up = ranks[st + 1];
       tag.textContent = rk.name;
-      nxt.textContent = up ? (up.min - total) + ' to ' + up.name : 'Top of the world';
+      nxt.textContent = up ? Math.max(1, Math.ceil(up.min - total - 1e-6)) + ' to ' + up.name : 'Top of the world';
       fill.style.transform = 'scaleX(' + clamp(total / max, 0, 1) + ')';
       dot.style.left = (100 * clamp(total / max, 0, 1)) + '%';
     }

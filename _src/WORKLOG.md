@@ -1258,3 +1258,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 235 - deepen_111: d_2000ssongs 249->389, d_2010ssongs 276->414.
 - NEXT: d_2020ssongs/60s/70s, d_rapsongs; decade movies; d_newsitcoms/newdramas/90snotsitcom; d_psxbox; things lists; then Daily 29-32 Rare; final report.
+
+## Build 236 - deepen_112: d_newsitcoms and d_newdramas deepened.
+- NEXT: decade movies (d_pre80movies, d_2000smovies, d_2010smovies), d_90snotsitcom, d_psxbox, d_2020ssongs/60s/70s, d_rapsongs; things lists; then Daily 29-32 Rare; final report.
