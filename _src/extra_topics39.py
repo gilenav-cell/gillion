@@ -80,6 +80,8 @@ Tuk Tuk
 Rajah
 Flower
 Timothy Q. Mouse|timothy|timothy mouse
+Mrs. Potato Head
+Bo Peep
 King Louie|louie
 Little John
 Friar Tuck
@@ -111,6 +113,12 @@ Bailey
 Destiny
 Dante (Coco)|dante
 Hector
+Bloat
+Jack-Jack|jack jack
+Dash
+Violet
+Pacha
+Little Brother
 Alberto
 Ducky and Bunny|ducky|bunny
 Bruni
@@ -127,14 +135,6 @@ Figaro
 Cleo
 Diablo (Maleficent's raven)|diablo
 Angus
-Mrs. Potato Head
-Bo Peep
-Bloat
-Jack-Jack|jack jack
-Dash
-Violet
-Pacha
-Little Brother
 Lady Kluck
 Dodger
 Tito
@@ -425,6 +425,10 @@ Sweet heat|sweet and spicy
 Hot BBQ|spicy bbq|hot barbecue
 Thai curry|curry|thai peanut|peanut
 Chili lime|tajin|chile lime|lime
+Buffalo dry rub|dry buffalo
+Buffalo bleu
+Buffalo garlic|garlic buffalo
+Buffalo ranch
 Cilantro lime
 Mumbo sauce|mambo sauce|mumbo
 Alabama white sauce|white bbq|white sauce|alabama white
@@ -432,6 +436,7 @@ Memphis dry rub|memphis
 Grilled (char-buffed)|grilled|char grilled|chargrilled
 Peach habanero|peach|peach bbq
 Maple|maple glaze|maple bourbon|maple bacon
+Cajun ranch|voodoo
 Peri-peri|piri piri|peri peri|nandos
 Tandoori
 Hot lemon pepper|hot lemon|lemon pepper hot
@@ -446,6 +451,7 @@ Harissa
 Hoisin
 Miso
 Wasabi
+Butter chicken|tikka masala|tikka
 Chimichurri
 Mojo
 Scampi
@@ -473,22 +479,17 @@ Frank's RedHot
 Valentina
 Lime pepper
 Lemon garlic|lemon herb
-Cajun ranch|voodoo
 Ranch dry rub|ranch rub|cool ranch
 Taco|taco seasoning
 Chili Verde|salsa verde
 Mole
 Chamoy
 Birria
-Buffalo ranch
-Buffalo garlic|garlic buffalo
 Honey Buffalo
-Buffalo bleu
 Sour cream and onion
 Rosemary garlic|rosemary
 Italian|italian herb
 Greek|lemon oregano|greek seasoning
-Butter chicken|tikka masala|tikka
 Five spice|chinese five spice
 Honey Soy
 Yuzu kosho|yuzu
@@ -507,7 +508,6 @@ Coca-cola|cola bbq
 Coffee rub|espresso rub
 Maple Sriracha
 PB&J|peanut butter and jelly
-Buffalo dry rub|dry buffalo
 Blackened|blackening
 Creole
 Scotch Bonnet
@@ -588,6 +588,7 @@ Diamond Head
 Mont Blanc
 Pyrenees|the pyrenees
 Mount Ararat|ararat
+Berkshires
 Table Mountain
 Atlas Mountains|atlas
 Ural Mountains|urals
@@ -644,9 +645,13 @@ Zugspitze
 Dolomites|the dolomites
 Carpathians|carpathian mountains
 Caucasus Mountains|caucasus
+Apennines
+Scottish Highlands|highlands
 Mount Elbrus|elbrus
 Ben Nevis
 Mount Snowdon|snowdon
+Scafell Pike
+Drakensberg
 Mount Athos
 Mount Zion|zion
 Mount of Olives|mount olive
@@ -674,11 +679,6 @@ Great Dividing Range
 Mount Cook (Aoraki)|mount cook|aoraki
 Mount Erebus|erebus
 Vinson Massif|vinson
-Berkshires
-Apennines
-Scottish Highlands|highlands
-Scafell Pike
-Drakensberg
 Puncak Jaya|carstensz pyramid
 Makalu
 Cho Oyu
@@ -956,19 +956,6 @@ Anne Robinson
 Chris Hardwick
 Alton Brown
 Kristen Kish
-Tiffany Haddish
-Brooke Burns
-Colin Jost
-Nev Schulman|nev
-T.J. Lavin|tj lavin|t j lavin
-Ariana Madix
-Alison Sweeney
-Summer Sanders
-Kirk Fogg
-Mike O'Malley|mike omalley
-Noel Fielding
-Ant and Dec|ant & dec
-Claudia Winkleman
 Tim Gunn|gunn
 Julianne Hough|hough
 Brooke Burke
@@ -983,6 +970,19 @@ Anthony Anderson
 Leslie Jones
 Craig Ferguson|ferguson
 Adam Carolla|carolla
+Tiffany Haddish
+Brooke Burns
+Colin Jost
+Nev Schulman|nev
+T.J. Lavin|tj lavin|t j lavin
+Ariana Madix
+Alison Sweeney
+Summer Sanders
+Kirk Fogg
+Mike O'Malley|mike omalley
+Noel Fielding
+Ant and Dec|ant & dec
+Claudia Winkleman
 Phil Moore
 J.D. Roth|jd roth
 Jenny McCarthy|mccarthy
@@ -1435,6 +1435,7 @@ Hank Bauer
 Billy Martin
 Allie Reynolds
 Vic Raschi
+Willie Mays Hayes
 Eddie Lopat
 Don Larsen|larsen
 Mel Stottlemyre|stottlemyre
@@ -2036,7 +2037,6 @@ Jacob Misiorowski|misiorowski|the miz
 Freddy Peralta|peralta
 Nuke LaLoosh|nuke
 Rick Vaughn|wild thing vaughn
-Willie Mays Hayes
 Pedro Cerrano|cerrano
 Jake Taylor
 Roger Dorn|dorn
@@ -2196,8 +2196,18 @@ Fright Night
 30 Days of Night
 Let the Right One In
 An American Werewolf in London|american werewolf in london
+Evil Dead II|evil dead 2
+Re-Animator|reanimator
+It Chapter Two|it chapter 2
+Scream 2
+Scream 3
+Scream 4
+Scream VI|scream 6
 The Howling|howling
 Sleepy Hollow
+Final Destination 2
+Final Destination 3
+Final Destination 5
 From Dusk Till Dawn
 Resident Evil
 Silent Hill
@@ -2238,16 +2248,6 @@ La Llorona|the curse of la llorona|curse of la llorona
 As Above, So Below|as above so below
 The Human Centipede|human centipede
 The Monkey
-Evil Dead II|evil dead 2
-Re-Animator|reanimator
-It Chapter Two|it chapter 2
-Scream 2
-Scream 3
-Scream 4
-Scream VI|scream 6
-Final Destination 2
-Final Destination 3
-Final Destination 5
 28 Weeks Later
 Cabin Fever
 Saw III|saw 3
@@ -2257,16 +2257,44 @@ The Orphanage|orphanage
 Insidious: Chapter 2|insidious 2
 The Woman in Black|woman in black
 The Conjuring 2
+Halloween 2007|rob zombie's halloween
+The Exorcist III|exorcist 3
+Halloween: Resurrection
+Halloween H20|h20
+A Nightmare on Elm Street 3: Dream Warriors|dream warriors
+A Nightmare on Elm Street 2: Freddy's Revenge|freddys revenge
+Friday the 13th: The Final Chapter|the final chapter
+Friday the 13th Part III|friday the 13th part 3
+Paranormal Activity 4
+The Ring Two|ring 2
+Paranormal Activity 3
+Paranormal Activity 2
+Poltergeist III|poltergeist 3
+Poltergeist II: The Other Side|poltergeist 2
+Friday the 13th Part 2
+Insidious: The Red Door|the red door
+Halloween: The Curse of Michael Myers
+Halloween 5
+Alien: Covenant|alien covenant
+Alien vs. Predator|alien vs predator|avp
+Halloween 4: The Return of Michael Myers|halloween 4
+The Grudge 2
+Sinister 2
+Halloween III: Season of the Witch|halloween 3
+Halloween II|halloween 2
 The Conjuring: The Devil Made Me Do It|the devil made me do it
 The Conjuring: Last Rites|last rites
 Annabelle: Creation|annabelle creation
 Annabelle Comes Home
+Dracula Untold
 The Nun II|nun 2
 The Purge: Anarchy|purge anarchy
 The Purge: Election Year
 The First Purge|first purge
 The Forever Purge
 Oculus
+Scary Movie 3
+Scary Movie 2
 Green Room
 10 Cloverfield Lane
 Happy Death Day 2U
@@ -2290,15 +2318,21 @@ Thanksgiving
 Abigail
 Late Night with the Devil
 Alien: Romulus|alien romulus
+Orphan: First Kill|orphan first kill
 Speak No Evil
 Trap
 Cuckoo
 In a Violent Nature
 Immaculate
 The First Omen|first omen
+Ouija: Origin of Evil|ouija origin of evil
+The Strangers: Prey at Night|strangers prey at night
+The Strangers: Chapter 1|strangers chapter 1
 Imaginary
 Night Swim
 Tarot
+Hostel: Part II|hostel 2
+The Hills Have Eyes 2
 The Watchers|watchers
 Oddity
 Strange Darling
@@ -2367,8 +2401,6 @@ House
 The Hitcher|hitcher
 Maximum Overdrive
 Manhunter
-Poltergeist II: The Other Side|poltergeist 2
-Poltergeist III|poltergeist 3
 Near Dark
 Prince of Darkness
 The Monster Squad|monster squad
@@ -2381,22 +2413,10 @@ They Live
 Dead Ringers
 Night of the Demons
 Phantasm II
-Halloween II|halloween 2
-Halloween III: Season of the Witch|halloween 3
-Halloween 4: The Return of Michael Myers|halloween 4
-Halloween 5
-Halloween: The Curse of Michael Myers
-Halloween H20|h20
-Halloween: Resurrection
-Friday the 13th Part 2
-Friday the 13th Part III|friday the 13th part 3
-Friday the 13th: The Final Chapter|the final chapter
 Jason Lives|friday the 13th part vi: jason lives
 Jason Takes Manhattan
 Jason Goes to Hell
 Jason X
-A Nightmare on Elm Street 2: Freddy's Revenge|freddys revenge
-A Nightmare on Elm Street 3: Dream Warriors|dream warriors
 Wes Craven's New Nightmare|new nightmare
 Child's Play 2|childs play 2
 Child's Play 3
@@ -2409,7 +2429,6 @@ Texas Chainsaw 3D
 Puppet Master
 Wishmaster
 Jacob's Ladder|jacobs ladder
-The Exorcist III|exorcist 3
 Nightbreed
 Tales from the Darkside: the Movie|tales from the darkside
 The People Under the Stairs|people under the stairs
@@ -2444,8 +2463,6 @@ End of Days
 The Ninth Gate|ninth gate
 American Psycho
 The Cell|cell
-Scary Movie 2
-Scary Movie 3
 Hollow Man
 Urban Legends: Final Cut
 Book of Shadows: Blair Witch 2|blair witch 2
@@ -2471,10 +2488,7 @@ A Tale of Two Sisters|tale of two sisters
 The Butterfly Effect|butterfly effect
 Secret Window
 Van Helsing
-Alien vs. Predator|alien vs predator|avp
 Exorcist: The Beginning
-The Grudge 2
-The Ring Two|ring 2
 Boogeyman
 The Skeleton Key|skeleton key
 Constantine
@@ -2485,12 +2499,9 @@ See No Evil
 Pulse
 Stay Alive
 Turistas
-The Hills Have Eyes 2
-Hostel: Part II|hostel 2
 Grindhouse
 Planet Terror
 Death Proof
-Halloween 2007|rob zombie's halloween
 Vacancy
 Disturbia
 The Messengers|messengers
@@ -2522,9 +2533,6 @@ Devil
 Let Me In
 Black Swan
 I Saw the Devil
-Paranormal Activity 2
-Paranormal Activity 3
-Paranormal Activity 4
 The Rite|rite
 Priest
 Don't Be Afraid of the Dark|dont be afraid of the dark
@@ -2544,14 +2552,11 @@ Dark Skies
 The Last Exorcism Part II
 Evil Dead 2013|evil dead remake
 Deliver Us from Evil
-Ouija: Origin of Evil|ouija origin of evil
 The Pyramid|pyramid
 Tusk
 Horns
-Dracula Untold
 The Lazarus Effect|lazarus effect
 The Gallows|gallows
-Sinister 2
 Crimson Peak
 The Boy|boy
 The Forest|forest
@@ -2561,7 +2566,6 @@ Resident Evil: The Final Chapter
 The Bye Bye Man|bye bye man
 A Cure for Wellness|cure for wellness
 Life
-Alien: Covenant|alien covenant
 It Comes at Night
 47 Meters Down
 Wish Upon
@@ -2611,7 +2615,6 @@ Fresh
 Men
 Watcher
 Prey
-Orphan: First Kill|orphan first kill
 The Invitation|invitation
 Deadstream
 Prey for the Devil
@@ -2621,7 +2624,6 @@ Knock at the Cabin
 Cocaine Bear
 Renfield
 The Pope's Exorcist|popes exorcist
-Insidious: The Red Door|the red door
 The Last Voyage of the Demeter|last voyage of the demeter
 No One Will Save You
 When Evil Lurks
@@ -2655,8 +2657,6 @@ Good Boy
 The Long Walk|long walk
 Keeper
 Shelby Oaks
-The Strangers: Chapter 1|strangers chapter 1
-The Strangers: Prey at Night|strangers prey at night
 """, ['Name a horror or scary movie'], POP)
 
 simple('autobrand', """

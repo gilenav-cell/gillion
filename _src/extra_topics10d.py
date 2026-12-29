@@ -106,14 +106,14 @@ World of Beer
 Metro Diner
 Another Broken Egg
 Ponderosa
-Chi-Chi's|chi chis
-Black Angus
-Claim Jumper
-Red Hot & Blue|red hot and blue
 Bonanza
 Ryan's|ryans
 Snooze
 The Original Pancake House|original pancake house
+Chi-Chi's|chi chis
+Black Angus
+Claim Jumper
+Red Hot & Blue|red hot and blue
 Black Bear Diner
 Mimi's|mimis cafe
 Coco's|cocos bakery
@@ -553,13 +553,13 @@ Palm
 HTC
 TomTom
 Alpine
-Pebble
-Tile
 Marantz
 Polk Audio|polk
 Kingston
 Crucial
 Emerson
+Pebble
+Tile
 Dynex
 Westinghouse
 Sylvania
@@ -567,6 +567,7 @@ GE|general electric
 Element
 Sceptre
 Onn|onn.
+Philips Hue|hue
 Coby
 Craig
 Memorex
@@ -665,7 +666,6 @@ Arlo
 Blink
 SimpliSafe|simplisafe
 Ecobee|ecobee
-Philips Hue|hue
 Kasa
 Govee
 Nanoleaf
@@ -1002,6 +1002,7 @@ Clark
 Irving
 Esso
 Petro-Canada|petro canada
+Chevron Extramile|extramile|extra mile
 Meijer|meijer gas
 H-E-B|heb
 Hy-Vee|hyvee
@@ -1033,6 +1034,7 @@ Stop N Go
 Dairy Mart
 United Dairy Farmers|udf
 Kwik Fill
+Quik Stop
 Country Fair
 Cenex
 Enmarket
@@ -1041,7 +1043,6 @@ Flash Foods
 The Pantry
 Scotchman
 WilcoHess|wilco hess|wilco
-Quik Stop
 Gate|gate petroleum
 Daily's|dailys
 Husky
@@ -1115,7 +1116,6 @@ Par Mar
 A-plus|aplus|a plus
 Jacksons
 Plaid Pantry
-Chevron Extramile|extramile|extra mile
 Rotten Robbie
 Terrible Herbst|terrible's
 Rebel
@@ -1324,13 +1324,6 @@ Admiral Nelson|admiral nelsons
 Mount Gay
 Appleton Estate|appleton
 Havana Club
-Midori
-Chambord
-St-Germain|st germain
-Old Crow
-Old Grand-Dad|old grand dad
-Popov
-Malört|malort|jeppson's malört
 Don Q
 Ron Zacapa|zacapa
 Diplomático|diplomatico
@@ -1340,6 +1333,13 @@ Cruzan
 Parrot Bay
 El Jimador
 Sauza
+Midori
+Chambord
+St-Germain|st germain
+Old Crow
+Old Grand-Dad|old grand dad
+Popov
+Malört|malort|jeppson's malört
 818
 Milagro
 Avión|avion
@@ -1363,8 +1363,10 @@ Martell
 D'Ussé|dusse
 E&J|e and j
 Christian Brothers
+Wild Turkey 101|101
 Paul Masson
 Korbel
+Seagram's VO|vo
 Booker's|bookers
 Heaven Hill
 Larceny
@@ -1416,7 +1418,6 @@ Green Spot
 Kilbeggan
 Canadian Mist
 Black Velvet
-Seagram's VO|vo
 Pendleton
 Rich & Rare|rich and rare
 Forty Creek
@@ -1511,7 +1512,6 @@ Dr. McGillicuddy's|dr mcgillicuddys
 Red Stag
 Crown Apple|crown royal apple
 Yukon Jack
-Wild Turkey 101|101
 Rebel Yell|rebel
 Ezra Brooks
 Early Times
@@ -1945,6 +1945,7 @@ Sidewinder
 Adder
 Water snake
 Milk snake
+Green mamba
 Hognose snake|hognose
 Black racer|racer
 Spring peeper
@@ -1967,10 +1968,15 @@ Boomslang
 Fer-de-lance|fer de lance
 Tiger snake
 Brown snake|eastern brown snake
+Krait
 Ringneck snake
+Snake-necked turtle|long-necked turtle
 Green snake
 Coachwhip
+Alligator lizard
+Crocodile monitor
 Indigo snake
+Ribbon snake
 Crested gecko
 Tokay gecko
 Chuckwalla
@@ -1986,6 +1992,7 @@ Jackson's chameleon|jacksons chameleon
 Veiled chameleon
 Hawksbill
 Musk turtle|stinkpot
+Caiman Lizard
 Map turtle
 Wood turtle
 Bog turtle
@@ -2010,9 +2017,6 @@ Siren
 Olm
 Legless lizard
 Draco lizard (flying dragon)|draco|flying dragon
-Green mamba
-Krait
-Ribbon snake
 Pine snake
 Mud snake
 Rainbow snake
@@ -2064,7 +2068,6 @@ Greek tortoise
 Pancake tortoise
 Matamata|mata mata
 Pig-nosed turtle|fly river turtle
-Snake-necked turtle|long-necked turtle
 Big-headed Turtle
 Rhinoceros iguana|rhino iguana
 Blue iguana
@@ -2072,9 +2075,7 @@ Desert iguana
 Spiny-tailed iguana|ctenosaur
 Side-blotched lizard
 Whiptail|racerunner
-Alligator lizard
 Worm lizard|amphisbaenian
-Caiman Lizard
 Water dragon|chinese water dragon
 Sailfin lizard|sailfin dragon
 Agama|rainbow agama
@@ -2090,7 +2091,6 @@ Gargoyle gecko
 Water monitor|asian water monitor
 Lace monitor|goanna
 Perentie
-Crocodile monitor
 Ackie|ackie monitor
 Mexican beaded lizard|beaded lizard
 Broad-headed skink

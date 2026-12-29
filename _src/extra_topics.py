@@ -273,6 +273,7 @@ Red Guardian
 Cosmo the Spacedog|cosmo
 Kraglin
 X-23|laura kinney
+Spider-Woman|jessica drew
 Black Cat
 Squirrel Girl
 Angel|archangel
@@ -280,6 +281,7 @@ Psylocke
 Emma Frost
 Domino
 Negasonic Teenage Warhead|negasonic
+Spider-Man Noir
 Luke Cage
 Jessica Jones
 Iron Fist
@@ -295,6 +297,7 @@ Magik
 Cannonball
 Sunspot
 Wolfsbane
+Mirage|dani moonstar
 Yukio
 Hercules
 Black Bolt
@@ -302,10 +305,12 @@ Medusa
 Crystal
 Lockjaw
 Nova
+Wonder Man|simon williams
 Tigra
 Mockingbird
 Spider-Man 2099|miguel ohara
 Spider-Ham
+Human Torch (android)|jim hammond
 Silk
 Cloak and Dagger
 Man-Thing
@@ -356,8 +361,27 @@ Rictor
 Multiple Man
 Strong Guy
 Northstar
+Aurora
 Sasquatch
 Puck
+Guardian|vindicator
+Karnak
+Gorgon
+Triton
+Moondragon
+Phyla-Vell
+Peni Parker
+Silver Sable
+White Tiger
+Speed|tommy shepherd
+Nakia
+M'Baku
+Sharon Carter|agent 13
+Black Knight|dane whitman
+Doctor Voodoo|brother voodoo
+Clea
+Elsa Bloodstone
+Hellcat|patsy walker
 Morph
 Blink
 Pixie
@@ -366,29 +390,6 @@ Hope Summers
 Rachel Summers
 Lockheed
 Doop
-Mirage|dani moonstar
-Aurora
-Guardian|vindicator
-Karnak
-Gorgon
-Triton
-Moondragon
-Phyla-Vell
-Spider-Woman|jessica drew
-Spider-Man Noir
-Peni Parker
-Silver Sable
-White Tiger
-Speed|tommy shepherd
-Nakia
-M'Baku
-Wonder Man|simon williams
-Sharon Carter|agent 13
-Black Knight|dane whitman
-Doctor Voodoo|brother voodoo
-Clea
-Elsa Bloodstone
-Hellcat|patsy walker
 Hyperion
 Union Jack
 Spitfire
@@ -423,7 +424,6 @@ Deathlok
 Machine Man
 Jocasta
 VIV Vision
-Human Torch (android)|jim hammond
 Toro
 Whizzer
 Blazing Skull
@@ -724,11 +724,12 @@ Atomic Flounder
 Sinister Slug
 Jumbo Shrimp
 Nosferatu
-Squidina
-Lord Royal Highness
 Herb Star
 Margie Star
 Mrs. Tentacles
+Squidina
+Lord Royal Highness
+Nancy Suzy Fish
 King Poseidon|poseidon
 Sage
 Otto
@@ -743,7 +744,6 @@ Craig Mammalton
 Blue Jellyfish|no name
 Dr. Gill Gilliam|doctor gill gilliam
 Purple Doctorfish|doctor
-Nancy Suzy Fish
 Norma Rechid
 Evelyn
 Fish Head|johnny elaine|the realistic fish head
@@ -881,6 +881,8 @@ Red One
 Office Christmas Party
 The Family Man|family man
 Holiday Inn
+Home Alone 3
+Dr. Seuss' The Grinch|grinch 2018
 Trading Places
 Prancer
 Ernest Saves Christmas
@@ -906,14 +908,20 @@ Dear Santa
 Nutcrackers
 The Bishop's Wife|bishops wife
 The Preacher's Wife|preachers wife
+A Christmas Carol 2009|disney's a christmas carol
 Christmas in Connecticut
 The Shop Around the Corner|shop around the corner
 Meet Me in St. Louis
 The Man Who Invented Christmas
 Joyeux Noel
+Scrooge 1970|scrooge (1970)
+Scrooge: A Christmas Carol
+Scrooge 1951|scrooge (1951)
 Kiss Kiss Bang Bang
 Iron Man 3
 Black Christmas
+The Nutcracker Prince|nutcracker prince
+The Nutcracker and the Four Realms|nutcracker and the four realms
 Silent Night, Deadly Night|silent night deadly night
 The Ref
 Mixed Nuts
@@ -922,6 +930,17 @@ The Little Drummer Boy|little drummer boy
 'Twas the Night Before Christmas|twas the night before christmas
 Rudolph's Shiny New Year|rudolphs shiny new year
 Frosty Returns
+Nestor, the Long-Eared Christmas Donkey|nestor the long eared christmas donkey
+Die Hard 2
+Bad Santa 2
+Remember the Night
+The Bells of St. Mary's|bells of st marys
+It Happened on Fifth Avenue
+The Star Wars Holiday Special|star wars holiday special
+The Lemon Drop Kid|lemon drop kid
+We're No Angels|were no angels
+March of the Wooden Soldiers
+Santa Claus Conquers the Martians
 A Garfield Christmas
 Shrek the Halls
 Prep & Landing|prep and landing
@@ -938,23 +957,6 @@ Emmet Otter's Jug-Band Christmas|emmet otter
 Mickey's Once Upon a Christmas|mickeys once upon a christmas
 Beauty and the Beast: The Enchanted Christmas|enchanted christmas
 One Magic Christmas
-Family Switch
-A Boy Called Christmas
-The Noel Diary|noel diary
-Christmas with You
-The Search for Santa Paws|santa paws
-Home Alone 3
-Dr. Seuss' The Grinch|grinch 2018
-Nestor, the Long-Eared Christmas Donkey|nestor the long eared christmas donkey
-Die Hard 2
-Bad Santa 2
-Remember the Night
-The Bells of St. Mary's|bells of st marys
-It Happened on Fifth Avenue
-The Lemon Drop Kid|lemon drop kid
-We're No Angels|were no angels
-March of the Wooden Soldiers
-Santa Claus Conquers the Martians
 The Christmas Toy
 A Muppet Family Christmas|muppet family christmas
 A Claymation Christmas Celebration|claymation christmas
@@ -962,6 +964,7 @@ A Chipmunk Christmas
 Rise of the Guardians
 Dashing Through the Snow
 Genie
+Family Switch
 Why Him?|why him
 Rare Exports
 Anna and the Apocalypse
@@ -969,6 +972,9 @@ Better Watch Out
 A Christmas Horror Story
 Santa's Slay|santas slay
 Dolly Parton's Christmas on the Square|christmas on the square
+A Boy Called Christmas
+The Noel Diary|noel diary
+Christmas with You
 Your Christmas or Mine?|your christmas or mine
 Something from Tiffany's|something from tiffanys
 Journey to Bethlehem
@@ -981,6 +987,7 @@ Eyes Wide Shut
 Ghosts of Girlfriends Past
 Santa Who?|santa who
 Call Me Claus
+The Search for Santa Paws|santa paws
 The Ultimate Christmas Present|ultimate christmas present
 'Twas the Night|twas the night
 Santa Paws 2: The Santa Pups|santa paws 2
@@ -1017,15 +1024,10 @@ A Cinderella Christmas
 Comfort and Joy
 Recipe for a Perfect Christmas
 Eloise at Christmastime
-A Christmas Carol 2009|disney's a christmas carol
-Scrooge 1951|scrooge (1951)
 An American Christmas Carol|american christmas carol
 Ebbie
 A Diva's Christmas Carol|divas christmas carol
-Scrooge: A Christmas Carol
 Barbie in a Christmas Carol
-The Nutcracker and the Four Realms|nutcracker and the four realms
-The Nutcracker Prince|nutcracker prince
 Barbie in the Nutcracker
 Mickey's Twice Upon a Christmas
 Winnie the Pooh: A Very Merry Pooh Year|a very merry pooh year
@@ -1050,7 +1052,6 @@ Casper's First Christmas
 A Flintstone Christmas|flintstone christmas
 He-man & She-ra: a Christmas Special|he-man and she-ra christmas special
 Pee-wee's Playhouse Christmas Special|pee wees playhouse christmas special
-The Star Wars Holiday Special|star wars holiday special
 A Very Brady Christmas|very brady christmas
 The Homecoming: A Christmas Story|the homecoming
 The House Without a Christmas Tree|house without a christmas tree
@@ -1073,7 +1074,6 @@ Bell, Book and Candle|bell book and candle
 Desk Set
 Pocketful of Miracles
 The Lion in Winter|lion in winter
-Scrooge 1970|scrooge (1970)
 Christmas Evil
 Fanny and Alexander
 A Christmas Tale|christmas tale
@@ -1190,6 +1190,8 @@ The X's|the xs
 Kappa Mikey
 Wayside
 Making Fiends
+Random! Cartoons
+Fifteen
 Pelswick
 Butt-Ugly Martians|butt ugly martians
 Allegra's Window|allegras window
@@ -1205,9 +1207,6 @@ Make the Grade
 Get the Picture
 Weinerville
 The Nick Cannon Show|nick cannon show
-Renford Rejects
-Random! Cartoons
-Fifteen
 Family Double Dare
 Super Sloppy Double Dare
 You're On!|youre on
@@ -1219,6 +1218,7 @@ Bob the Builder
 Maggie and the Ferocious Beast
 Miss Spider's Sunny Patch Friends|miss spider
 Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
+Renford Rejects
 Team Umizoomi
 Blue's Room|blues room
 Rubbadubbers
@@ -1364,12 +1364,19 @@ Oops! All Berries|oops all berries
 Peanut Butter Crunch|peanut butter capn crunch
 Raisin Bran Crunch
 Frosted Cheerios
+Special K Red Berries|red berries
 Berry Berry Kix
+Frosted Krispies
 Rice Krispies Treats cereal
+Golden Puffs
+Tootie Fruities|tootie fruities
+Fruity Dyno-Bites|dyno bites|dyno-bites
+Cocoa Dyno-Bites
 Cinnabon cereal
 Chips Ahoy cereal
 Nutter Butter cereal
 Pop-Tarts cereal|pop tarts cereal|pop tarts crunch
+Grape-Nuts Flakes|grape nuts flakes
 Eggo cereal
 Sour Patch Kids cereal
 Reptar Crunch
@@ -1400,11 +1407,6 @@ Bear Naked
 Catalina Crunch
 Mueslix
 Farina
-Frosted Krispies
-Golden Puffs
-Tootie Fruities|tootie fruities
-Fruity Dyno-Bites|dyno bites|dyno-bites
-Cocoa Dyno-Bites
 Alpen
 Multi Grain Cheerios|multigrain cheerios
 Apple Cinnamon Cheerios
@@ -1455,7 +1457,6 @@ Oatibix
 Corn Bran
 Kashi Heart to Heart|heart to heart
 Ezekiel 4:9 cereal|ezekiel cereal
-Special K Red Berries|red berries
 Vector
 Chocolate Lucky Charms
 Chocolate Frosted Flakes
@@ -1474,7 +1475,6 @@ Wackies
 Puffa Puffa Rice
 Concentrate
 Pep|pep wheat flakes
-Grape-Nuts Flakes|grape nuts flakes
 Team Flakes|team
 Heartland
 Halfsies
@@ -1574,13 +1574,19 @@ Spree|chewy spree
 Mentos
 Tic Tac|tic tacs
 Andes mints|andes
+Reese's Sticks|reeses sticks
 Sno-Caps|sno caps
+Hershey's with Almonds|hershey almond
+Hershey's Special Dark|special dark
 Goobers
 Buncha Crunch
 Red Hots
 Atomic Fireball|fireballs|fireball
 Pixy Stix|pixie sticks|pixy sticks
+Nerds Gummy Clusters|nerds clusters
+Nerds Rope
 Push Pop
+Reese's Pieces|reeses pieces
 Baby Bottle Pop
 Hi-Chew|hi chew
 Saltwater taffy|taffy|salt water taffy
@@ -1600,6 +1606,9 @@ Whitman's|whitmans|whitmans sampler
 See's Candies|sees candy|sees
 Turtles
 Skor
+Cadbury Dairy Milk|dairy milk
+Hershey's Cookies 'n' Creme|cookies and cream|cookies n creme
+Sweethearts|conversation hearts
 Symphony|hershey's symphony
 Caramello|cadbury caramello
 5th Avenue|fifth avenue
@@ -1656,12 +1665,6 @@ Root beer barrels
 Butterscotch discs|butterscotch
 Altoids
 Wonka Bar|wonka
-Reese's Pieces|reeses pieces
-Cadbury Dairy Milk|dairy milk
-Hershey's Cookies 'n' Creme|cookies and cream|cookies n creme
-Sweethearts|conversation hearts
-Nerds Rope
-Nerds Gummy Clusters|nerds clusters
 Albanese
 Happy Cola|twin snakes
 Gummy sharks
@@ -1729,11 +1732,8 @@ Certs
 Breath Savers
 Brach's|brachs
 Fannie May
-Hershey's Special Dark|special dark
-Hershey's with Almonds|hershey almond
 Peanut M&M's|peanut m&ms
 Pretzel M&ms
-Reese's Sticks|reeses sticks
 Lucas
 Bubu Lubu
 Rockaleta
@@ -1845,6 +1845,7 @@ Portillo's|portillos
 Habit Burger|the habit
 Fatburger
 Wayback Burgers|wayback
+Burgerfi|burgerfi
 Fuddruckers
 Krystal
 Taco John's|taco johns
@@ -1873,17 +1874,13 @@ Golden Chick
 PDQ
 Guthrie's|guthries
 Pollo Campero
-Hot Dog on a Stick
-Orange Julius
-L&L Hawaiian Barbecue|l and l|l&l
-Burgerville
-Mooyah
-Burger Chef
-Greggs
 Chronic Tacos
 Manchu Wok
 Yoshinoya
 Teriyaki Madness
+Hot Dog on a Stick
+Orange Julius
+L&L Hawaiian Barbecue|l and l|l&l
 Round Table|round table pizza
 Godfather's|godfathers pizza
 Cici's|cicis|cici's pizza
@@ -1891,6 +1888,10 @@ Pieology
 Villa Italian Kitchen|villa pizza
 Pretzelmaker
 Skyline Chili|skyline
+Burgerville
+Mooyah
+Burger Chef
+Greggs
 Gold Star Chili|gold star
 Runza
 Braum's|braums
@@ -1900,7 +1901,6 @@ Kewpee
 Milo's|milos
 Jack's|jacks
 Back Yard Burgers|backyard burgers
-Burgerfi|burgerfi
 Elevation Burger
 Farmer Boys
 Original Tommy's|tommy's|tommys
@@ -2144,22 +2144,38 @@ Vanilla bean
 Strawberry shortcake
 S'mores|smores
 Brownie|brownie batter|chocolate fudge brownie
+Strawberry Swirl
+Strawberry banana
+Chocolate covered strawberry|chocolate strawberry
+Chocolate cherry|cherry chocolate chip|cherry cordial
+Chocolate Orange
+Chocolate marshmallow|marshmallow
 Mocha
 Key lime|key lime pie
 Cheesecake|strawberry cheesecake
 Cookie butter|biscoff
+Peanut butter and jelly|pb&j
+Peanut Butter Fudge
 Banana pudding
 Peach cobbler
 Butter brickle
 Black walnut
 Maple
+Banana Nut
+Coconut Almond Fudge|almond fudge
 Tutti frutti
 Blackberry|blackberry cobbler
+Raspberry ripple
+Blueberry Cheesecake
+Cinnamon Toast Crunch
+Raspberry Truffle
 Lavender|lavender honey
+Lemon custard|lemon meringue
 Tiramisu
 Stracciatella
 Chubby Hubby
 Americone Dream
+Peppermint Bark
 Tin Roof Sundae|tin roof
 Heavenly Hash
 Ube
@@ -2179,6 +2195,7 @@ Amaretto
 Fior di latte
 Jamoca Almond Fudge|jamoca
 Durian
+Pandan
 Lime sherbet|lime
 Earl Grey
 Chai
@@ -2202,9 +2219,6 @@ Kulfi
 Saffron
 Cardamom
 Thai tea
-Jackfruit
-Licorice|black licorice
-Pandan
 Vietnamese coffee
 Tres leches
 Snickerdoodle
@@ -2212,12 +2226,12 @@ Rose|rosewater
 Paan
 Zabaglione|zabaione
 Bacio
+Jackfruit
+Licorice|black licorice
 Cannoli
 Cassata
 Java chip|coffee chip|espresso chip
 Cappuccino
-Coconut Almond Fudge|almond fudge
-Chocolate marshmallow|marshmallow
 Graham Cracker|graham central station
 Bananas Foster
 Apple pie
@@ -2228,30 +2242,17 @@ Yellow Cake
 Cookie monster
 Monster cookie
 Fruity Pebbles|fruity cereal|lucky charms
-Cinnamon Toast Crunch
 Animal Cookie
 Samoa|caramel delight
 Twix
 Kit Kat
 Milky Way
-Peanut Butter Fudge
-Peanut butter and jelly|pb&j
 Pecan Praline
 Turtle|caramel turtle
 Caramel pecan
 Grasshopper
 Mint Oreo|mint cookies and cream
-Peppermint Bark
 Dutch chocolate|belgian chocolate|swiss chocolate
-Chocolate Orange
-Chocolate cherry|cherry chocolate chip|cherry cordial
-Raspberry Truffle
-Chocolate covered strawberry|chocolate strawberry
-Banana Nut
-Strawberry banana
-Strawberry Swirl
-Blueberry Cheesecake
-Lemon custard|lemon meringue
 Orange creamsicle|dreamsicle
 Pineapple|pineapple coconut|piña colada|pina colada
 Sour Apple
@@ -2290,7 +2291,6 @@ Violet
 Hokey pokey
 Goody goody gum drops
 Rainbow
-Raspberry ripple
 Clotted cream
 Rhubarb|strawberry rhubarb
 """, ['Name an ice cream flavor'], FOOD)
@@ -2380,10 +2380,20 @@ Vernors
 Shasta
 Grape soda
 Vanilla Coke
+Pepsi Free
+Dr Pepper Ten
+Mountain Dew White Out|white out
+Dr Pepper Cream Soda
+Pepsi One
+Pepsi Twist
+Pepsi Nitro|nitro pepsi
+Pepsi Mango
+Pepsi Throwback|pepsi real sugar
 Baja Blast
 Olipop
 Poppi
 Moxie
+Ski
 Ale-8-One|ale 8|ale 8 one
 Nehi
 Inca Kola|kola
@@ -2397,6 +2407,12 @@ NuGrape
 Tahitian Treat
 Bundaberg
 Seagram's|seagrams|seagram's ginger ale
+Hansen's|hansens
+Lemon-lime|lemon lime soda
+Birch beer
+Sarsaparilla|sasparilla
+Cola
+Black cherry|black cherry soda
 Kickapoo
 Coke Blak|coca-cola blak
 Sprite Remix
@@ -2411,6 +2427,11 @@ Cott
 White Rock
 Double Cola
 Grapico
+Nesbitt's|nesbitts
+Canfield's|50/50
+Jolly Good
+Dang!|dang
+Wbc|goose island root beer
 Buffalo Rock
 Red Rock
 Blenheim
@@ -2419,7 +2440,16 @@ Foxon Park
 Manhattan Special
 Cel-Ray|cel ray
 Henry Weinhard's|henry weinhards
+Thomas Kemper
+Maine Root
+Fitz's|fitzs
 Abita Root Beer|abita
+Red Cream Soda
+Dr. Enuf|dr enuf
+Dr. K
+Big Shot
+Sangria Señorial|sangria senorial
+Topo Chico
 Sioux City
 Culture Pop
 United Sodas
@@ -2440,6 +2470,11 @@ Materva
 Ironbeer
 Jupina
 Kola Champagne|champagne cola
+Coco Rico
+D&G|d&g kola champagne
+Bigga
+Pony Malta
+Milkis
 Chilsung Cider
 Melon soda
 L&P
@@ -2449,31 +2484,6 @@ Appletiser
 Julmust
 Tarhun|tarkhun
 Baikal
-Ski
-Hansen's|hansens
-Lemon-lime|lemon lime soda
-Birch beer
-Sarsaparilla|sasparilla
-Cola
-Black cherry|black cherry soda
-Nesbitt's|nesbitts
-Canfield's|50/50
-Jolly Good
-Dang!|dang
-Wbc|goose island root beer
-Thomas Kemper
-Maine Root
-Fitz's|fitzs
-Red Cream Soda
-Dr. Enuf|dr enuf
-Dr. K
-Big Shot
-Sangria Señorial|sangria senorial
-Topo Chico
-Coco Rico
-D&G|d&g kola champagne
-Bigga
-Pony Malta
 Tizer
 Dandelion and burdock|dandelion & burdock
 R. White's|r whites lemonade
@@ -2491,7 +2501,6 @@ Faxe Kondi
 Solo
 Kvass
 Mitsuya Cider
-Milkis
 Campa Cola
 Pakola
 F&N|f&n
@@ -2516,18 +2525,9 @@ Coca-Cola Spiced|coke spiced
 Coca-Cola Life|coke life
 Citra
 Orbitz
-Mountain Dew White Out|white out
 Major Melon
 Spark
 Game Fuel
-Dr Pepper Cream Soda
-Dr Pepper Ten
-Pepsi Throwback|pepsi real sugar
-Pepsi Mango
-Pepsi Nitro|nitro pepsi
-Pepsi Twist
-Pepsi One
-Pepsi Free
 Diet Rite
 Diet 7UP
 dnL|dnl
@@ -2722,6 +2722,7 @@ Pansy
 Azalea
 Magnolia
 Wildflowers|wildflower
+Clover
 Tiger lily
 Calla lily
 Daylily|day lily
@@ -2745,6 +2746,7 @@ Bluebell
 Hyacinth
 Morning glory
 Honeysuckle
+Bluebonnet
 Baby's breath|babys breath
 Black-eyed Susan|black eyed susan
 Forget-me-not|forget me not
@@ -2807,6 +2809,10 @@ Cockscomb|celosia
 Canna lily|canna
 Hellebore|lenten rose
 Snowdrop
+Apple blossom
+Orange blossom
+Stock
+Easter lily
 Tuberose
 Oleander
 Lobelia
@@ -2815,22 +2821,15 @@ Portulaca|moss rose
 Allium
 Agapanthus|lily of the nile
 African violet
+Christmas cactus
+Peace lily
 Anthurium
+Heliconia
 Bromeliad
 Vinca|periwinkle
 Hosta
 Trumpet vine
-Corpse flower
-Scabiosa
-Heliotrope
-Bluebonnet
-Apple blossom
-Orange blossom
-Stock
-Easter lily
-Heliconia
 Calendula
-Clover
 Gentian
 Fuchsia
 Bachelor's button|cornflower|bachelor button
@@ -2838,6 +2837,9 @@ Gaillardia|blanket flower
 Oxeye daisy
 African daisy|osteospermum
 English daisy
+Corpse flower
+Scabiosa
+Heliotrope
 Ageratum
 Amaranth|love-lies-bleeding
 Four o'clock|four o'clocks
@@ -2862,9 +2864,7 @@ Butterfly bush|buddleia
 Tree Peony
 Cyclamen
 Kalanchoe
-Christmas cactus
 Gloxinia
-Peace lily
 Phalaenopsis|moth orchid
 Cattleya
 Dendrobium

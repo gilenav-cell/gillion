@@ -69,6 +69,8 @@ Batman Returns
 Batman Forever
 Batman & Robin|batman and robin
 Superman II|superman 2
+Superman III|superman 3
+Superman IV: The Quest for Peace|superman 4
 Superman Returns
 Superman (2025)|james gunn superman
 The Suicide Squad
@@ -76,14 +78,31 @@ Birds of Prey
 Wonder Woman 1984
 Aquaman and the Lost Kingdom|aquaman 2
 The Flash|flash
+Spider-Man 1977|the amazing spider-man (1977)
+Batman Beyond: Return of the Joker|return of the joker
+Superman and the Mole Men
+Superman/Batman: Public Enemies
+Batman: The Dark Knight Returns
+Batman: The Killing Joke|the killing joke
+Batman: Under the Red Hood|under the red hood
+Batman: Mask of the Phantasm|mask of the phantasm
+Batman: The Movie|batman 1966
 Black Adam
+Joker: Folie a Deux|joker 2|folie à deux
 Blue Beetle
+Ant-Man and the Wasp: Quantumania|quantumania
 Green Lantern
 Watchmen
 Kick-Ass|kick ass
 Hancock
+X-Men: Apocalypse|apocalypse
+X-Men: The Last Stand|the last stand|x-men 3
 Unbreakable
+Justice League: The Flashpoint Paradox|flashpoint paradox
 Glass
+Shazam! Fury of the Gods|fury of the gods
+Venom: The Last Dance|the last dance
+The Amazing Spider-Man 2|amazing spider-man 2
 Chronicle
 The Incredibles 2|incredibles 2
 Big Hero 6
@@ -117,12 +136,6 @@ Super
 Brightburn
 The New Mutants|new mutants
 Dark Phoenix
-Superman III|superman 3
-Superman IV: The Quest for Peace|superman 4
-Shazam! Fury of the Gods|fury of the gods
-Joker: Folie a Deux|joker 2|folie à deux
-Batman: The Movie|batman 1966
-Batman: Mask of the Phantasm|mask of the phantasm
 Jonah Hex
 Steel
 Supergirl
@@ -130,11 +143,6 @@ Swamp Thing
 V for Vendetta
 Constantine
 DC League of Super-Pets|super pets
-Ant-Man and the Wasp: Quantumania|quantumania
-The Amazing Spider-Man 2|amazing spider-man 2
-Venom: The Last Dance|the last dance
-X-Men: The Last Stand|the last stand|x-men 3
-X-Men: Apocalypse|apocalypse
 Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
 Fant4stic|fantastic four 2015
 Ghost Rider: Spirit of Vengeance
@@ -185,20 +193,13 @@ Krrish
 Ra.One
 Minnal Murali
 My Hero Academia: Two Heroes|my hero academia
-Superman/Batman: Public Enemies
-Justice League: The Flashpoint Paradox|flashpoint paradox
-Batman: Under the Red Hood|under the red hood
-Batman: The Killing Joke|the killing joke
-Batman: The Dark Knight Returns
 All-Star Superman
-Batman Beyond: Return of the Joker|return of the joker
 Hulk Vs.|hulk vs
 Captain America 1990|captain america (1990)
 The Fantastic Four 1994|roger corman's fantastic four
 Nick Fury: Agent of S.H.I.E.L.D.|nick fury agent of shield
 Generation X
 Man-Thing|man thing
-Superman and the Mole Men
 The Return of Swamp Thing|return of swamp thing
 Barb Wire
 Tank Girl
@@ -225,7 +226,6 @@ The Incredible Hulk Returns
 The Trial of the Incredible Hulk
 The Death of the Incredible Hulk
 Dr. Strange 1978|dr. strange (1978)
-Spider-Man 1977|the amazing spider-man (1977)
 American Hero|the greatest american hero
 Black Scorpion
 M.a.n.t.i.s.|mantis
@@ -401,6 +401,7 @@ Bread|rolls|dinner rolls|bread basket|dinner roll
 Sweet potato|sweet potato fries|baked sweet potato
 Soup|soup of the day|french onion soup
 Mushrooms|sauteed mushrooms
+Creamed corn
 Brussels sprouts
 Steamed vegetables|vegetables|veggies|mixed vegetables
 Baked beans|beans
@@ -425,6 +426,7 @@ Garlic mashed potatoes
 Twice-baked potato|twice baked potato
 Steak fries|wedges|potato wedges
 Truffle fries
+Lyonnaise potatoes
 Lobster mac and cheese|lobster mac
 Risotto
 Pasta|side of pasta|spaghetti
@@ -434,6 +436,7 @@ Mexican rice|spanish rice
 Chips and salsa|chips
 Hush puppies
 Fried okra|okra
+Black-eyed peas
 Mac salad|macaroni salad
 Cucumber salad
 Sliced tomatoes|tomatoes
@@ -443,7 +446,6 @@ Shrimp|grilled shrimp|side of shrimp
 Lobster tail
 Crab cake
 Bacon
-Creamed corn
 Succotash
 Zucchini|squash|grilled zucchini
 Cauliflower|roasted cauliflower
@@ -452,11 +454,15 @@ Kale
 Roasted beets|beets
 Peas|sugar snap peas|snow peas
 Lima beans
+Pinto beans
+Wild rice
 Edamame
 Fried rice
 Quinoa
 Couscous
 Polenta
+Fettuccine Alfredo|alfredo
+Buttered Noodles|egg noodles
 Stuffing|dressing
 Yorkshire pudding
 Popovers
@@ -474,15 +480,6 @@ Hominy
 Fried green tomatoes
 Ratatouille
 Bok choy
-Kimchi
-Naan
-Hummus
-Lyonnaise potatoes
-Black-eyed peas
-Pinto beans
-Wild rice
-Fettuccine Alfredo|alfredo
-Buttered Noodles|egg noodles
 Butternut squash
 Caprese salad|caprese
 Spinach salad
@@ -497,6 +494,9 @@ Cheesy broccoli|broccoli and cheese|broccoli casserole
 Green bean casserole
 Squash casserole
 Hashbrown casserole
+Kimchi
+Naan
+Hummus
 Red beans and rice
 """, """
 Steak
@@ -606,6 +606,9 @@ Tokyo Tower
 Shibuya Crossing
 Fushimi Inari|kyoto temples
 Petronas Towers
+Tokyo Skytree|skytree
+Sheikh Zayed Mosque|sheikh zayed grand mosque
+Hadrian's Wall|hadrians wall
 Marina Bay Sands
 Ha Long Bay
 Borobudur
@@ -613,6 +616,7 @@ Tiger's Nest
 Golden Temple
 Matterhorn
 Mont Blanc
+Sacré-Cœur|sacre coeur|sacre-coeur
 Blue Lagoon
 Northern Lights
 Little Mermaid statue|little mermaid
@@ -621,10 +625,6 @@ Auschwitz
 Charles Bridge
 Prague Castle
 Chernobyl
-Tokyo Skytree|skytree
-Sheikh Zayed Mosque|sheikh zayed grand mosque
-Hadrian's Wall|hadrians wall
-Sacré-Cœur|sacre coeur|sacre-coeur
 Musée d'Orsay|orsay
 Pompidou|centre pompidou
 Catacombs|paris catacombs
@@ -677,6 +677,7 @@ Mount Olympus
 Ephesus
 Cappadocia
 Pamukkale
+Notre-Dame Basilica|notre-dame basilica of montreal
 Topkapi Palace|topkapı
 Grand Bazaar
 Bosphorus|bosporus
@@ -904,7 +905,6 @@ Jasper
 Chateau Frontenac|château frontenac|old quebec
 Parliament Hill
 Rideau Canal
-Notre-Dame Basilica|notre-dame basilica of montreal
 Stanley Park
 Capilano Suspension Bridge|capilano
 Whistler
@@ -1091,20 +1091,21 @@ Ulta
 Sephora
 Old Navy
 Guitar Center
+Walmart Supercenter|supercenter
 GameStop
 Micro Center
 Fry's Electronics|frys
 h.h. gregg|hhgregg
 Service Merchandise
 Stein Mart
+Gordmans
 Shopko
 Pamida
+Hills
+Jamesway
 Rural King
 Fleet Farm
 Bi-Mart
-Gordmans
-Hills
-Jamesway
 Venture
 Gemco
 Fedco
@@ -1208,7 +1209,6 @@ Odd Lots
 Gold Circle
 Richway
 Super Target|supertarget
-Walmart Supercenter|supercenter
 Price Club
 Pace|pace membership warehouse
 Bomgaars

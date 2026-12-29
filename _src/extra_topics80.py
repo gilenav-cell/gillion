@@ -105,6 +105,8 @@ The Last Emperor|last emperor
 Chariots of Fire
 Terms of Endearment
 Ordinary People
+Fame
+Private Benjamin
 The Untouchables|untouchables
 Indiana Jones and the Temple of Doom|temple of doom
 Indiana Jones and the Last Crusade|last crusade
@@ -134,8 +136,6 @@ Pee-wee's Big Adventure|pee wees big adventure|peewees big adventure
 Police Academy
 Revenge of the Nerds
 Porky's|porkys
-Fame
-Private Benjamin
 Urban Cowboy
 Stir Crazy
 Flash Gordon
@@ -210,10 +210,13 @@ Valley Girl
 Rumble Fish
 All the Right Moves
 Class
+Ghostbusters II|ghostbusters 2
 Easy Money
 Strange Brew
 The Man with Two Brains
 Monty Python's The Meaning of Life|the meaning of life
+The Karate Kid Part III|karate kid 3
+The Karate Kid Part II|karate kid 2
 Krull
 The King of Comedy|king of comedy
 Zelig
@@ -223,6 +226,8 @@ Tender Mercies
 Something Wicked This Way Comes
 Twilight Zone: The Movie|twilight zone the movie
 Sleepaway Camp
+Caddyshack II|caddyshack 2
+Beverly Hills Cop II|beverly hills cop 2
 The Hunger
 Eddie and the Cruisers
 Uncommon Valor
@@ -232,6 +237,7 @@ Star Trek III: The Search for Spock|search for spock
 Dune
 Bachelor Party
 Breakin'|breakin
+Lethal Weapon 2
 Breakin' 2: Electric Boogaloo|electric boogaloo
 Beat Street
 Blood Simple
@@ -241,7 +247,14 @@ The Killing Fields|killing fields
 A Passage to India|passage to india
 Places in the Heart
 Starman
+Short Circuit 2
 The Last Starfighter|last starfighter
+A Nightmare on Elm Street 5: The Dream Child
+Friday the 13th Part VIII: Jason Takes Manhattan|jason takes manhattan
+Friday the 13th Part VI: Jason Lives|jason lives
+A Nightmare on Elm Street 3: Dream Warriors|dream warriors
+Poltergeist II: The Other Side|poltergeist 2
+A Nightmare on Elm Street 2: Freddy's Revenge|freddy's revenge
 Repo Man
 Stop Making Sense
 Children of the Corn
@@ -255,6 +268,7 @@ The Muppets Take Manhattan|muppets take manhattan
 Cloak & Dagger|cloak and dagger
 Night of the Comet
 C.H.U.D.|chud
+Teen Wolf Too
 The Toxic Avenger|toxic avenger
 Body Double
 Against All Odds
@@ -284,6 +298,11 @@ Better Off Dead
 Real Genius
 Just One of the Guys
 Vision Quest
+Police Academy 6
+Porky's Revenge
+Police Academy 4: Citizens on Patrol|citizens on patrol
+Revenge of the Nerds II: Nerds in Paradise|nerds in paradise
+Police Academy 2
 The Sure Thing|sure thing
 Desperately Seeking Susan
 Mask
@@ -299,7 +318,6 @@ Day of the Dead
 Re-Animator|reanimator
 Fright Night
 The Return of the Living Dead|return of the living dead
-A Nightmare on Elm Street 2: Freddy's Revenge|freddy's revenge
 Silver Bullet
 Cat's Eye
 Silverado
@@ -338,10 +356,7 @@ Summer Rental
 Volunteers
 The Man with One Red Shoe
 Moving Violations
-Police Academy 2
-Porky's Revenge
 Crocodile Dundee|"crocodile" dundee
-The Karate Kid Part II|karate kid 2
 Star Trek IV: The Voyage Home|the voyage home|star trek 4
 Back to School
 Ruthless People
@@ -382,9 +397,7 @@ Thrashin'|thrashin
 Maximum Overdrive
 Manhunter
 Psycho III
-Poltergeist II: The Other Side|poltergeist 2
 The Texas Chainsaw Massacre 2
-Friday the 13th Part VI: Jason Lives|jason lives
 April Fool's Day
 Critters
 House
@@ -408,7 +421,6 @@ Jumpin' Jack Flash|jumpin jack flash
 Armed and Dangerous
 Club Paradise
 Three Men and a Baby|3 men and a baby
-Beverly Hills Cop II|beverly hills cop 2
 Raising Arizona
 The Witches of Eastwick|witches of eastwick
 Stakeout
@@ -431,7 +443,6 @@ Hellraiser
 Evil Dead II|evil dead 2
 Near Dark
 The Monster Squad|monster squad
-A Nightmare on Elm Street 3: Dream Warriors|dream warriors
 Angel Heart
 No Way Out
 Hamburger Hill
@@ -457,10 +468,7 @@ Black Widow
 The Believers
 Extreme Prejudice
 Over the Top
-Revenge of the Nerds II: Nerds in Paradise|nerds in paradise
-Police Academy 4: Citizens on Patrol|citizens on patrol
 Ernest Goes to Camp
-Teen Wolf Too
 Date with an Angel
 Maid to Order
 Who's That Girl|whos that girl
@@ -495,11 +503,9 @@ Elvira: Mistress of the Dark|elvira
 Akira
 My Neighbor Totoro|totoro
 Grave of the Fireflies
-Short Circuit 2
 Big Business
 Dirty Rotten Scoundrels
 Funny Farm
-Caddyshack II|caddyshack 2
 Arthur 2: On the Rocks
 Johnny Be Good
 Mac and Me
@@ -528,9 +534,7 @@ Shoot to Kill
 The Presidio
 Alien Nation
 Earth Girls Are Easy
-Lethal Weapon 2
 Look Who's Talking|look whos talking
-Ghostbusters II|ghostbusters 2
 Parenthood
 Born on the Fourth of July
 Glory
@@ -555,8 +559,6 @@ Cyborg
 Pet Sematary
 Leviathan
 DeepStar Six
-Friday the 13th Part VIII: Jason Takes Manhattan|jason takes manhattan
-A Nightmare on Elm Street 5: The Dream Child
 Halloween 5
 UHF
 The Wizard|wizard
@@ -579,8 +581,6 @@ Erik the Viking
 She's Out of Control
 Teen Witch
 Dream a Little Dream
-The Karate Kid Part III|karate kid 3
-Police Academy 6
 Fletch Lives
 K-9|k9
 Three Fugitives
@@ -735,6 +735,10 @@ Mission Hill
 The Maxx|maxx
 Aeon Flux|æon flux
 Liquid Television
+The Head|head
+Undergrads
+Downtown
+Station Zero
 The Tick|tick
 Animaniacs
 Fullmetal Alchemist|fullmetal alchemist brotherhood
@@ -748,10 +752,6 @@ Star Trek: Lower Decks|lower decks
 What If...?|what if
 Young Justice
 Common Side Effects
-The Head|head
-Undergrads
-Downtown
-Station Zero
 Ren & Stimpy "Adult Party Cartoon"|adult party cartoon
 Spawn|todd mcfarlane's spawn
 Baby Blues
@@ -767,6 +767,7 @@ Tom Goes to the Mayor
 12 oz. Mouse|12 oz mouse
 Perfect Hair Forever
 Xavier: Renegade Angel|xavier renegade angel
+Naruto Shippuden
 Minoriteam
 Stroker & Hoop|stroker and hoop
 Lucy, the Daughter of the Devil|lucy the daughter of the devil
@@ -774,6 +775,7 @@ Titan Maximum
 Mary Shelley's Frankenhole|frankenhole
 China, IL|china il
 Black Dynamite
+Justice League Unlimited
 Mike Tyson Mysteries
 Tigtone
 The Shivering Truth|shivering truth
@@ -885,7 +887,6 @@ Top Cat
 Where's Huddles?|wheres huddles
 Batman Beyond
 Superman: The Animated Series
-Justice League Unlimited
 Gargoyles
 Reboot
 Star Wars Rebels|rebels
@@ -898,7 +899,6 @@ Ghost in the Shell: Stand Alone Complex|stand alone complex
 Trigun
 Samurai Champloo
 One Punch Man|one-punch man
-Naruto Shippuden
 Tokyo Ghoul
 Berserk
 Hellsing
@@ -1023,9 +1023,16 @@ Feta|goat cheese
 Mozzarella|fresh mozzarella
 Gouda|smoked gouda
 Brie
+Monterey Jack|jack
+Muenster
+Havarti
+Gruyère|gruyere
 Queso|nacho cheese|cheese sauce
 Pimento cheese
 Cream cheese
+Beer cheese
+Cheese Curds
+Fried cheese|mozzarella sticks|fried mozzarella
 Kimchi
 Sauerkraut
 Pastrami
@@ -1034,6 +1041,7 @@ Fig jam|jam
 Honey mustard
 Chipotle mayo|chipotle sauce
 Teriyaki sauce|teriyaki
+Onion jam
 Buffalo sauce
 Pesto
 Hummus
@@ -1042,6 +1050,8 @@ Truffle|truffle oil|truffle aioli
 Foie gras
 Lobster
 Crab|crab cake
+Blue cheese dressing
+Chili cheese
 Fried green tomato|fried green tomatoes
 Potato chips|chips
 Tater tots
@@ -1053,10 +1063,20 @@ Lettuce wrap
 Second patty|double patty|extra patty
 Sausage
 Pepperoni
+Spinach Artichoke Dip|artichoke
 Corned beef
 Brisket
+Sloppy Joe
+Salami
+Prosciutto
+Canadian bacon
+Pork belly
 Chorizo
 Spam
+Hot dog
+Chicken Tender
+Shrimp|fried shrimp
+Short Rib
 Beets|beetroot|pickled beets|beet
 Cucumber
 Carrots|shredded carrots
@@ -1067,6 +1087,8 @@ Butter
 Gravy
 Maple syrup
 Jelly|grape jelly
+Pepper jelly
+Honey
 Mango|mango salsa
 Apple slices|apple
 Pear
@@ -1075,25 +1097,6 @@ Tomato jam
 Wasabi|wasabi mayo
 Horseradish
 Giardiniera
-Monterey Jack|jack
-Muenster
-Havarti
-Gruyère|gruyere
-Beer cheese
-Cheese Curds
-Fried cheese|mozzarella sticks|fried mozzarella
-Sloppy Joe
-Salami
-Prosciutto
-Canadian bacon
-Pork belly
-Hot dog
-Chicken Tender
-Shrimp|fried shrimp
-Short Rib
-Onion jam
-Pepper jelly
-Honey
 Hot honey
 Spicy mustard|brown mustard
 Tartar sauce
@@ -1101,7 +1104,6 @@ Remoulade
 Comeback sauce
 Fry sauce
 Russian dressing
-Blue cheese dressing
 Gochujang
 Tortilla Strips|tortilla chips|fritos
 Potato sticks|shoestring potatoes|shoestring fries
@@ -1151,12 +1153,10 @@ Candied Bacon|millionaire's bacon
 Turkey bacon
 Pancetta
 Crispy Prosciutto
-Chili cheese
 Frito Pie
 Nacho toppings|nachos
 Taco Meat
 Olive Salad|muffuletta spread
-Spinach Artichoke Dip|artichoke
 Pulled Chicken
 French Onion Dip
 Oklahoma onions|smashed onions

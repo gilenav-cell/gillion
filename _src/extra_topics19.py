@@ -183,6 +183,8 @@ Antipasto
 Soup of the day|french onion soup|soup
 Side salad|house salad|salad
 Oysters Rockefeller
+Rumaki
+Steak tartare
 Beef carpaccio|carpaccio
 Bone marrow|roasted bone marrow
 Foie gras
@@ -193,6 +195,7 @@ Dolmas|stuffed grape leaves|dolmades
 Baba ghanoush|baba ganoush
 Patatas bravas
 Croquettes|croquetas
+Sausage rolls
 Gambas al ajillo|garlic shrimp
 Queso fundido|fundido
 Armadillo eggs
@@ -203,6 +206,8 @@ Disco fries
 Avocado fries
 Lumpia
 Shumai|siu mai
+Pakora|pakoras
+Halloumi fries|fried halloumi
 Takoyaki
 Karaage|japanese fried chicken
 Yakitori
@@ -214,16 +219,11 @@ Ham biscuits|country ham biscuits
 Candied bacon|millionaire's bacon
 Tapenade
 Prosciutto and melon
+Rattlesnake Bites
+Cactus Blossom
 Smoked fish dip|fish dip|salmon dip
 Onion straws
 Seaweed salad
-Rumaki
-Steak tartare
-Sausage rolls
-Pakora|pakoras
-Halloumi fries|fried halloumi
-Rattlesnake Bites
-Cactus Blossom
 Texas cheese fries|aussie cheese fries
 Irish Nachos
 Reuben egg rolls|reuben rolls

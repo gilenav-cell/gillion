@@ -48,6 +48,7 @@ Lie detection|knowing when people lie|truth powers|lasso of truth
 Erasing memories|memory wipe|memory erasing
 Explosions|exploding things|making things explode|blowing things up
 Being rich|rich
+Super Speed Reading|speed reading
 Gadgets and tech suits|gadgets|super suit|iron man suit
 Perfect aim|never missing|super aim|accuracy
 Turning into the Hulk|hulking out
@@ -124,7 +125,6 @@ Bone Claws|bone manipulation
 Sleep inducing|putting people to sleep
 Nuclear Powers|radiation|radioactivity
 Cosmic power|power cosmic|cosmic energy
-Super Speed Reading|speed reading
 Adaptation|reactive adaptation|adapting
 Molecular manipulation|controlling molecules
 Blood control|blood bending|hemokinesis
@@ -195,6 +195,7 @@ Applesauce
 Apples|apple
 Blueberries|berries|strawberries
 Ginger
+Vanilla bean|vanilla bean paste
 Cloves
 Almond extract
 Cake flour
@@ -204,10 +205,13 @@ Almond flour
 Self-rising flour|self rising flour
 Gelatin
 Carrots
+Buttermilk powder
 Zucchini
 Yogurt|greek yogurt
 White chocolate|white chocolate chips
+Chocolate syrup
 Butterscotch chips|butterscotch
+Peanut butter chips
 Caramel
 Jam|jelly|preserves
 Pie filling|cherry pie filling
@@ -222,9 +226,16 @@ Sesame seeds
 Dried cranberries|dried fruit|dates
 Orange zest|orange juice
 Pumpkin pie spice
+Coconut flour
 Vinegar
 Sourdough starter|starter
 Cornmeal
+Rye flour
+Pastry flour
+Semolina
+Coconut oil
+Olive oil
+Half-and-half|half and half
 Ricotta|mascarpone
 Toffee bits|heath bits
 Nutella
@@ -236,17 +247,8 @@ Sugar substitute|stevia|splenda
 Agave
 Xanthan gum
 Pectin
-Coconut flour
-Rye flour
-Pastry flour
-Semolina
-Coconut oil
-Olive oil
-Half-and-half|half and half
 Milk chocolate
-Peanut butter chips
 M&M's|m&ms
-Vanilla bean|vanilla bean paste
 Lemon extract
 Orange extract
 Anise|anise extract
@@ -267,7 +269,6 @@ Superfine sugar|caster sugar
 Golden syrup
 Treacle
 Milk powder|powdered milk|dry milk
-Buttermilk powder
 Vital wheat gluten
 Arrowroot
 Tapioca starch|tapioca flour|tapioca
@@ -285,7 +286,6 @@ Peanuts
 Pretzels
 Cereal|rice krispies|cornflakes
 Candy canes|crushed peppermint
-Chocolate syrup
 Marzipan|almond paste
 Edible glitter|luster dust
 Candy melts|almond bark|melting wafers
@@ -481,6 +481,7 @@ Meyer Lansky|lansky
 Frank Costello
 Carlo Gambino|gambino
 Sammy "The Bull" Gravano|sammy the bull|gravano
+Vito Genovese|genovese
 Bumpy Johnson
 Nucky Thompson|nucky johnson|nucky
 Arnold Rothstein|rothstein
@@ -507,8 +508,12 @@ Carlito Brigante|carlito
 Nino Brown
 Bugsy Malone
 Ma Barker
+Alvin Karpis
+Johnny Torrio
+Albert Anastasia|anastasia
 Belle Starr
 Black Bart
+John Gotti Jr.|junior gotti
 Sam Bass
 The Dalton Gang|daltons|dalton gang|bob dalton|emmett dalton
 Cole Younger|younger brothers
@@ -533,14 +538,10 @@ Monkey D. Luffy|luffy
 Patchy the Pirate|patchy
 Legs Diamond
 Joe Bonanno|bonanno
-Vincent "The Chin" Gigante|vincent gigante|the chin
-Vito Genovese|genovese
-Alvin Karpis
-Johnny Torrio
-Albert Anastasia|anastasia
 Joseph Colombo|joe colombo
 Tommy Lucchese|lucchese
 Carmine Galante
+Vincent "The Chin" Gigante|vincent gigante|the chin
 Joe Valachi|valachi
 Nicky Barnes
 Owney Madden
@@ -569,7 +570,6 @@ Richard Kuklinski|the iceman
 Frank Sheeran|the irishman
 Russell Bufalino|bufalino
 Joe Gallo|crazy joe gallo
-John Gotti Jr.|junior gotti
 Carmine Persico|persico
 Joe Massino|massino
 Anthony Casso|gaspipe casso
@@ -774,6 +774,12 @@ Joe Tessitore|tessitore
 Dan Orlovsky|orlovsky
 Ryan Clark
 Shannon Sharpe|sharpe
+Chris Webber|webber
+Bill Raftery|raftery
+Kenny Mayne|mayne
+Tracy Wolfson|wolfson
+Laura Rutledge|rutledge
+Maria Taylor
 Chad Johnson|ochocinco
 Emmanuel Acho|acho
 Kendrick Perkins|perk
@@ -782,12 +788,6 @@ Draymond Green
 Candace Parker
 Rebecca Lobo
 Bob Papa
-Chris Webber|webber
-Bill Raftery|raftery
-Kenny Mayne|mayne
-Tracy Wolfson|wolfson
-Laura Rutledge|rutledge
-Maria Taylor
 Michelle Beadle|beadle
 Sage Steele|steele
 Elle Duncan|duncan
@@ -1418,6 +1418,8 @@ Kirkland
 Gravy Train
 Kal Kan
 Pet Supplies Plus
+Petland
+Puppy Chow
 Diamond
 Fromm
 Victor
@@ -1429,10 +1431,20 @@ Zuke's|zukes
 Bil-Jac|bil jac
 Ollie
 Canidae
+Nature's Recipe|natures recipe
+Mighty Dog
+Tiki Cat
+Weruva
 Zignature
 Earthborn
+Solid Gold
 Nulo
 Halo
+Castor & Pollux|castor and pollux
+Nom Nom|nomnomnow
+JustFoodForDogs|just food for dogs
+Purina Bella|bella
+Purina Beyond|beyond
 Newman's Own|newmans own
 Busy Bone|busy
 Dingo
@@ -1464,16 +1476,6 @@ Outward Hound
 Benebone
 Earth Rated
 Wild One
-Petland
-Puppy Chow
-Nature's Recipe|natures recipe
-Mighty Dog
-Tiki Cat
-Weruva
-Solid Gold
-Castor & Pollux|castor and pollux
-Nom Nom|nomnomnow
-JustFoodForDogs|just food for dogs
 Honest Kitchen|the honest kitchen
 Ziwi|ziwi peak
 Primal
@@ -1577,8 +1579,6 @@ I and Love and You
 Nutrisource|nutrisource
 Farmina
 Annamaet
-Purina Beyond|beyond
-Purina Bella|bella
 Moist & Meaty|moist and meaty
 Chuck Wagon
 Ken-L Ration|ken l ration

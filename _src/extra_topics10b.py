@@ -1422,6 +1422,7 @@ Passenger
 Owl City|adam young
 Austin Mahone|mahone
 Cody Simpson
+Prince Royce|royce
 JoJo Siwa|jojo siwa
 Noah Cyrus
 Rachel Platten|platten
@@ -1640,7 +1641,6 @@ Rauw Alejandro|rauw
 Ozuna
 Nicky Jam
 Romeo Santos
-Prince Royce|royce
 Natti Natasha
 Danna Paola|danna
 Belinda
@@ -1931,9 +1931,9 @@ Billy Kilmer|kilmer
 George Blanda|blanda
 Y.A. Tittle|ya tittle|tittle
 Otto Graham
+Bobby Layne|layne
 Sammy Baugh|baugh
 Sid Luckman|luckman
-Bobby Layne|layne
 Norm Van Brocklin|van brocklin
 Bob Waterfield|waterfield
 Daryle Lamonica|lamonica
@@ -3364,6 +3364,7 @@ David Livingstone|livingstone|dr livingstone
 Zebulon Pike|pike
 John Cabot|cabot
 Erik the Red|eric the red
+Sebastian Cabot
 Chris Hadfield|hadfield
 Scott Kelly
 Charles Darwin|darwin
@@ -3385,6 +3386,7 @@ George Mallory|mallory
 Henry Morton Stanley|stanley
 La Salle|robert de la salle|sieur de la salle
 Marquette and Joliet|jacques marquette|louis joliet|marquette|joliet
+Louis Jolliet|jolliet
 John C. Frémont|fremont|john fremont
 Jim Bridger|bridger
 Christopher Newport|newport
@@ -3411,6 +3413,9 @@ Mungo Park
 Richard Francis Burton
 John Hanning Speke|speke
 Pedro Cabral|cabral|pedro alvares cabral
+Xuanzang
+Zhang Qian
+Pytheas
 Martin Frobisher|frobisher
 William Baffin|baffin
 Alexander Mackenzie|mackenzie
@@ -3421,6 +3426,7 @@ John Franklin|sir john franklin
 Reinhold Messner|messner
 Percy Fawcett
 Hiram Bingham
+Gertrude Bell
 Freya Stark
 Nellie Bly
 Isabella Bird
@@ -3428,6 +3434,7 @@ Mary Kingsley
 Burke and Wills
 Jacques Piccard|piccard
 Don Walsh
+James Cameron|cameron
 Sylvia Earle
 Victor Vescovo
 Steve Fossett
@@ -3463,11 +3470,6 @@ Frank Rubio
 Doug Hurley
 Bob Behnken
 Jared Isaacman
-Sebastian Cabot
-Louis Jolliet|jolliet
-Xuanzang
-Zhang Qian
-Pytheas
 Hanno the Navigator|hanno
 Saint Brendan|brendan the navigator
 Willem Barentsz|barents
@@ -3580,7 +3582,6 @@ William Bligh|captain bligh|bligh
 John Oxley|oxley
 Auguste Piccard
 William Beebe|beebe
-James Cameron|cameron
 Hans Hass
 Bertrand Piccard
 Felix Baumgartner|baumgartner
@@ -3595,7 +3596,6 @@ Lincoln Ellsworth|ellsworth
 Hubert Wilkins|wilkins
 Bernt Balchen|balchen
 Floyd Bennett
-Gertrude Bell
 Alexandra David-Neel|david-néel|david-neel
 Ida Pfeiffer|pfeiffer
 Jeanne Baret|baret
@@ -3871,6 +3871,7 @@ Natalie Gulbis
 Brooke Henderson
 Rose Zhang
 Charley Hull
+John Daly Ii
 Cameron Young
 Tom Kim
 Min Woo Lee
@@ -3991,7 +3992,6 @@ Pat Perez
 Kevin Na|na
 Anthony Kim
 Boo Weekley|weekley
-John Daly Ii
 Charlie Woods
 Notah Begay III|notah begay|begay
 Casey Martin

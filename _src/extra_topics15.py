@@ -46,28 +46,28 @@ James Woods
 Jerome
 Vinny
 Muriel Goldman|muriel
+Jesse|herbert's dog
 Ida Quagmire|ida davis|dan quagmire
 Thelma Griffin
 Francis Griffin
 Mickey McFinnigan
 Joyce Kinney
 Jake Tucker
+Mayor Wild West|wild west
 Buzz Killington
 Bertram
 Olivia|olivia fuller
 Carol Pewterschmidt
-Horace
-Al Harrington
-Jasper
-New Brian
-Jesse|herbert's dog
-Mayor Wild West|wild west
 Patrick Pewterschmidt
 Karen Griffin
 Chip Griffin
+Horace
+Al Harrington
+Jasper
 Jeffrey
 Brenda Quagmire
 Tomik and Bellgarde|tomik|bellgarde
+New Brian
 Jim Kaplan
 Conway Twitty
 Paddy Tanniger
@@ -657,6 +657,7 @@ George Gervin|iceman|gervin
 Moses Malone
 Elgin Baylor
 Bob Cousy|cousy
+Bob Pettit|pettit
 John Havlicek|havlicek
 Walt Frazier|clyde frazier
 Willis Reed
@@ -669,7 +670,6 @@ Vlade Divac|divac
 Christian Laettner|laettner
 Brian Scalabrine|scalabrine
 George Mikan|mikan
-Bob Pettit|pettit
 Sam Jones
 K.C. Jones|kc jones
 Tom Heinsohn|heinsohn
@@ -1383,6 +1383,9 @@ Highland Spring
 Buxton
 Badoit
 Vittel
+Path|pathwater
+Redline
+Burn
 Apollinaris
 Borjomi
 Antipodes
@@ -1397,9 +1400,6 @@ Relentless
 Krating Daeng
 Lipovitan
 M-150
-Path|pathwater
-Redline
-Burn
 Mother|mother energy
 V|v energy
 Shark|shark energy

@@ -359,6 +359,7 @@ Broken rice (com tam)|com tam|broken rice
 Bun bo Hue|bun bo hue
 Bun cha
 Banh xeo|vietnamese crepe|vietnamese pancake
+Boba|bubble tea|boba tea
 Army stew (budae jjigae)|budae jjigae|army stew
 Black bean noodles (jajangmyeon)|jajangmyeon|jjajangmyeon|black bean noodles
 Cold noodles (naengmyeon)|naengmyeon|cold noodles
@@ -370,10 +371,12 @@ Makgeolli
 Boat noodles
 Pad woon sen|glass noodles
 Crying tiger|crying tiger beef
+Kimchi jeon
 Pad prik king|pad prik khing
 Rad na|lad na|rat na
 Thai chicken and rice (khao man gai)|khao man gai|thai chicken rice|chicken and rice
 Grilled pork skewers (moo ping)|moo ping|grilled pork skewers
+Tom yum fried rice
 Thai grilled chicken (gai yang)|gai yang|thai grilled chicken
 Jungle curry
 Thai fish cakes (tod mun)|fish cakes|tod mun|thai fish cakes
@@ -399,7 +402,6 @@ Egg coffee|ca phe trung
 Sugarcane juice|nuoc mia
 Che (Vietnamese sweet soup)|che
 Mee krob|mee grob
-Boba|bubble tea|boba tea
 Thai omelette|kai jeow
 Pad pak|stir-fried vegetables|pad pak ruam
 Cashew chicken|gai pad med mamuang
@@ -433,7 +435,6 @@ Kalguksu|knife-cut noodles
 Doenjang jjigae|soybean paste stew
 Galbitang|short rib soup
 Tteokguk|rice cake soup
-Kimchi jeon
 Bindaetteok|mung bean pancake
 Jjimdak|andong jjimdak
 Jokbal
@@ -491,7 +492,6 @@ Jasmine Rice|rice|steamed rice
 Sweet chili sauce
 Thai Wings|fish sauce wings
 Crab Fried Rice
-Tom yum fried rice
 Basil fried rice
 Pad Ped
 Pra ram|rama chicken|swimming rama

@@ -114,6 +114,7 @@ Bramble
 French Martini
 Passion fruit martini (the Pornstar Martini)|pornstar martini|passion fruit martini
 Gibson
+Whiskey Ginger|jameson and ginger|irish mule
 Chocolate Martini
 Lychee Martini
 Cadillac Margarita
@@ -151,6 +152,11 @@ Tom and Jerry
 Pisco Punch
 Ti' Punch|ti punch
 Harvey Wallbanger
+Tequila Sunset
+Fog Cutter
+Navy Grog
+Three Dots and a Dash
+Saturn
 Bloody Maria
 Caesar|bloody caesar
 Chelada
@@ -162,12 +168,6 @@ Dirty Banana
 Lava Flow
 Chi Chi
 Frosé|frose
-Whiskey Ginger|jameson and ginger|irish mule
-Tequila Sunset
-Fog Cutter
-Navy Grog
-Three Dots and a Dash
-Saturn
 Blue Motorcycle
 Grateful Dead
 Swamp Water

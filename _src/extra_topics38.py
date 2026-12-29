@@ -206,6 +206,7 @@ Baileys|baileys irish cream|irish cream
 Peppermint schnapps|schnapps
 Holiday punch|cranberry punch|punch
 Sparkling cider|martinellis
+Eggnog latte
 Christmas ale|winter ale|christmas beer
 Gingerbread latte
 Chestnut praline latte
@@ -264,6 +265,10 @@ Ribbon candy
 Chocolate-covered cherries|chocolate covered cherries|cherry cordials
 Thumbprint cookies|thumbprints
 Spritz cookies|spritz
+Hard candy|christmas hard candy
+Marzipan
+Turrón|turron
+Springerle
 Linzer cookies|linzer
 Italian rainbow cookies|rainbow cookies
 Pizzelles|pizzelle
@@ -274,16 +279,12 @@ Coconut macaroons|macaroons
 Peppermint ice cream|peppermint stick ice cream
 Lefse
 Krumkake
-Lutefisk
-Pavlova
-KFC (the Christmas tradition in Japan)|kfc
-Hard candy|christmas hard candy
-Marzipan
-Turrón|turron
-Springerle
 Rosettes
 Kringle
 Kolaczki|kolache
+Lutefisk
+Pavlova
+KFC (the Christmas tradition in Japan)|kfc
 Oplatek
 Julekake|julekaka
 Risalamande|rice pudding
@@ -300,7 +301,6 @@ Christmas cake
 Tourtière|tourtiere
 Butter tarts
 Nanaimo bars
-Eggnog latte
 White chocolate pretzels|chocolate-covered pretzels|pretzel rods
 Popcorn balls
 Ferrero Rocher
@@ -540,20 +540,20 @@ Bo Diddley
 Dick Dale
 Link Wray
 Duane Eddy
+Scotty Moore
 Nile Rodgers
 George Benson
 Wes Montgomery
 Pat Metheny
 Django Reinhardt|django
+Charlie Christian|christian
+Howlin' Wolf|howlin wolf
 Andres Segovia|segovia
 Carter Beauford
 Danny Carey
 Mike Portnoy
 Joey Jordison
 Bill Ward
-Scotty Moore
-Charlie Christian|christian
-Howlin' Wolf|howlin wolf
 John Lee Hooker|hooker
 Albert King
 Freddie King
@@ -1126,6 +1126,10 @@ Freaky Friday
 The Princess Diaries|princess diaries
 Night at the Museum
 Meet the Fockers
+Little Fockers
+Scary Movie 2
+Scary Movie 3
+Scary Movie 4
 Bruce Almighty
 Yes Man
 Mr. Deeds|mr deeds
@@ -1166,6 +1170,7 @@ Central Intelligence
 Ride Along
 Barbershop
 Big Momma's House|big mommas house
+Nutty Professor II: The Klumps|the klumps
 Norbit
 Daddy Day Care
 Madea's Family Reunion|madea|madeas family reunion
@@ -1207,6 +1212,7 @@ Are We There Yet?|are we there yet
 Cheaper by the Dozen
 The Pacifier|pacifier
 Let's Be Cops|lets be cops
+The Hangover Part III|hangover 3
 Balls of Fury
 The Benchwarmers|benchwarmers
 The Ringer|ringer
@@ -1220,16 +1226,23 @@ Fred Claus
 The Internship|internship
 The Watch
 Dinner for Schmucks
+Pitch Perfect 3
+Pitch Perfect 2
 The Change-Up|change up|the change up
+Scary Movie 5
 Hall Pass
+Grown Ups 2
 Our Idiot Brother
+Horrible Bosses 2
 Wanderlust
+Neighbors 2: Sorority Rising|neighbors 2
 This Is 40|this is forty
 Funny People
 Bad Teacher
 The Sitter|sitter
 30 Minutes or Less
 Your Highness
+Zombieland: Double Tap|zombieland 2
 Land of the Lost
 Keanu
 The Disaster Artist|disaster artist
@@ -1240,6 +1253,12 @@ O Brother, Where Art Thou?|o brother where art thou
 Burn After Reading
 Jojo Rabbit
 Best in Show
+A Mighty Wind|mighty wind
+Bedazzled
+The Whole Nine Yards|whole nine yards
+Keeping the Faith
+Snatch
+Zoolander 2
 Death at a Funeral
 Wet Hot American Summer
 Clerks II|clerks 2
@@ -1250,17 +1269,6 @@ Dirty Grandpa
 Mike and Dave Need Wedding Dates|mike and dave
 Undercover Brother
 Pootie Tang
-Little Fockers
-Scary Movie 2
-Scary Movie 3
-Scary Movie 4
-Nutty Professor II: The Klumps|the klumps
-A Mighty Wind|mighty wind
-Bedazzled
-The Whole Nine Yards|whole nine yards
-Keeping the Faith
-Snatch
-Zoolander 2
 Super Troopers 2
 Rat Race
 The Animal|animal
@@ -1360,7 +1368,6 @@ Strange Wilderness
 First Sunday
 Welcome Home Roscoe Jenkins
 Soul Men
-The Hangover Part III|hangover 3
 Paul Blart: Mall Cop 2
 Observe and Report
 Year One
@@ -1374,7 +1381,6 @@ Black Dynamite
 Away We Go
 World's Greatest Dad|worlds greatest dad
 Hot Tub Time Machine 2
-Grown Ups 2
 Cop Out
 Lottery Ticket
 Our Family Wedding
@@ -1382,7 +1388,6 @@ Why Did I Get Married Too?
 Four Lions
 Tucker & Dale vs. Evil|tucker and dale vs evil
 Cyrus
-Horrible Bosses 2
 Paul
 Cedar Rapids
 Jack and Jill
@@ -1396,8 +1401,6 @@ Madea's Big Happy Family
 Jumping the Broom
 Ted 2
 That's My Boy|thats my boy
-Pitch Perfect 2
-Pitch Perfect 3
 The Three Stooges|three stooges
 Casa de Mi Padre
 21 and Over|21 & over
@@ -1411,13 +1414,11 @@ Delivery Man
 Movie 43
 A Haunted House|haunted house
 A Haunted House 2
-Scary Movie 5
 Ride Along 2
 Grudge Match
 Last Vegas
 The Incredible Burt Wonderstone|incredible burt wonderstone
 Bad Words
-Neighbors 2: Sorority Rising|neighbors 2
 Tammy
 Sex Tape
 Dumb and Dumber To
@@ -1468,7 +1469,6 @@ Knives Out
 Dolemite Is My Name
 Jumanji: The Next Level|jumanji the next level
 Between Two Ferns: the Movie|between two ferns
-Zombieland: Double Tap|zombieland 2
 Jay and Silent Bob Reboot
 Tyler Perry's A Madea Family Funeral|a madea family funeral
 Walk of Shame

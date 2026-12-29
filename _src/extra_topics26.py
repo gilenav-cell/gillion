@@ -180,10 +180,14 @@ Frutti di mare|seafood pasta|frutti|spaghetti allo scoglio|linguine frutti di ma
 Carpaccio
 Chicken Francese|francese
 Veal Milanese|chicken milanese|milanese|veal chop
+Pizza bianca|white pizza
+Pizza al taglio|roman pizza
 Cannelloni
 Italian ice|water ice
 Spumoni
 Aperol spritz|spritz|negroni
+Gnocchi alla romana
+Gnocchi alla sorrentina
 Chianti|prosecco|wine
 Porchetta
 Ribollita
@@ -237,6 +241,7 @@ Coda alla vaccinara
 Abbacchio
 Carciofi alla giudia|fried artichokes
 Fiori di zucca|fried zucchini blossoms|zucchini flowers
+Peperonata
 Insalata di mare
 Mozzarella in carrozza
 Crostini
@@ -279,7 +284,6 @@ Culurgiones
 Pasta al forno
 Bottarga pasta|spaghetti alla bottarga
 Squid ink pasta|spaghetti al nero di seppia|risotto al nero di seppia
-Peperonata
 Sarde in saor
 Fegato alla veneziana|liver and onions venetian
 Cotechino|zampone
@@ -295,8 +299,6 @@ Cozze|mussels marinara|impepata di cozze
 Clams casino
 Clams oreganata
 Neapolitan pizza|pizza napoletana
-Pizza al taglio|roman pizza
-Pizza bianca|white pizza
 Pinsa
 Gnocco fritto
 Tigelle|crescentine
@@ -325,8 +327,6 @@ Bigoli|bigoli in salsa
 Passatelli
 Vincisgrassi
 Crespelle
-Gnocchi alla sorrentina
-Gnocchi alla romana
 Pollo alla diavola|chicken diavola
 Fagioli all'uccelletto
 Broccoli Rabe|rapini
@@ -503,13 +503,13 @@ The Ronettes|ronettes
 The Temptations|temptations
 The Four Tops|four tops
 The Osmonds|osmonds
+The Partridge Family|partridge family
+Bay City Rollers|the bay city rollers
+Wham!|wham
 The Pointer Sisters|pointer sisters
 ABBA
 Bee Gees|the bee gees
 The Beach Boys|beach boys
-The Partridge Family|partridge family
-Bay City Rollers|the bay city rollers
-Wham!|wham
 Hear'Say|hearsay
 Red Velvet
 ITZY|itzy
@@ -1417,15 +1417,29 @@ I Am Weasel
 Sheep in the Big City
 Mike, Lu & Og|mike lu and og
 Time Squad
+Grim & Evil|grim and evil
+Evil Con Carne
 Whatever Happened to... Robot Jones?|robot jones
 Megas XLR
+Hi Hi Puffy AmiYumi|hi hi puffy amiyumi
+The Life and Times of Juniper Lee|juniper lee
 Camp Lazlo
 My Gym Partner's a Monkey|my gym partners a monkey
+Scooby-Doo! Mystery Incorporated|mystery incorporated
+Ben 10: Alien Force|ben 10 alien force
+Ben 10: Ultimate Alien
+Ben 10: Omniverse
 Squirrel Boy
 Class of 3000
+The Secret Saturdays|secret saturdays
+Generator Rex
+Steven Universe Future
 Clarence
+Tom and Jerry Tales
 Uncle Grandpa
 Over the Garden Wall
+Mighty Magiswords
+OK K.O.! Let's Be Heroes|ok ko|ok k.o.
 Craig of the Creek
 Sailor Moon
 Naruto
@@ -1443,18 +1457,6 @@ Crash & Bernstein|crash and bernstein
 Mighty Med
 In a Heartbeat
 The Jersey|jersey
-Grim & Evil|grim and evil
-Evil Con Carne
-Hi Hi Puffy AmiYumi|hi hi puffy amiyumi
-The Life and Times of Juniper Lee|juniper lee
-Ben 10: Alien Force|ben 10 alien force
-Ben 10: Ultimate Alien
-Ben 10: Omniverse
-The Secret Saturdays|secret saturdays
-Generator Rex
-Steven Universe Future
-Mighty Magiswords
-OK K.O.! Let's Be Heroes|ok ko|ok k.o.
 Summer Camp Island
 Victor and Valentino
 Infinity Train
@@ -1503,9 +1505,7 @@ The Real Adventures of Jonny Quest|jonny quest
 Cave Kids
 Big Bag
 The Moxy Show|moxy show
-Tom and Jerry Tales
 What's New, Scooby-Doo?|whats new scooby-doo|whats new scooby doo
-Scooby-Doo! Mystery Incorporated|mystery incorporated
 Be Cool, Scooby-Doo!|be cool scooby doo
 Shaggy & Scooby-Doo Get a Clue!|shaggy and scooby-doo get a clue
 Krypto the Superdog
@@ -1659,10 +1659,16 @@ Junior Mints
 Starlight mints|peppermints|starlight
 Freedent
 Razzles
+Orbit White
+Trident White
+Altoids Smalls
+Mentos Pure Fresh
 Halls
 Ricola
 Listerine strips|listerine pocketpaks|breath strips|listerine
+Dentyne Fire|fire
 Pur|pur gum
+Ice Breakers Duo|duo
 Glee Gum|glee
 Simply Gum
 Nicorette
@@ -1689,6 +1695,8 @@ Polo
 Fisherman's Friend|fishermans friend
 Extra Refreshers|refreshers
 Trident Layers
+Polar Ice
+Hollywood|hollywood chewing gum
 Project 7
 Mastic|mastic gum
 Chewels
@@ -1703,12 +1711,22 @@ Military Energy Gum
 Quench gum
 Malabar
 Stimorol
+V6
+Chowards|choward's violet|c. howard's
+Fleer|dubble bubble fleer
+Spry
+Xylichew
+Epic|epic dental
 Lotte
 Lakerol
 Frisk
 Wilhelmina peppermints|wilhelmina
 Fox's Glacier Mints|glacier mints|foxs glacier mints
 Trebor|extra strong mints
+Canada Mints|canada mints|necco canada mints
+Bob's Sweet Stripes|soft peppermints
+Red Bird|red bird peppermint puffs
+King Leo
 Softmints
 Murray Mints
 Kendal Mint Cake
@@ -1716,26 +1734,8 @@ Myntz
 VerMints
 Hint Mint
 Newman's Own mints|newmans own
-Trident White
-Orbit White
-Polar Ice
-Hollywood|hollywood chewing gum
-V6
-Chowards|choward's violet|c. howard's
-Fleer|dubble bubble fleer
-Spry
-Xylichew
-Epic|epic dental
-Altoids Smalls
-Mentos Pure Fresh
-Canada Mints|canada mints|necco canada mints
-Bob's Sweet Stripes|soft peppermints
-Red Bird|red bird peppermint puffs
-King Leo
 Sencha Naturals|sencha mints
 Mintia
-Ice Breakers Duo|duo
-Dentyne Fire|fire
 Mint-A-Burst|mintaburst
 Tidal Wave Gum
 Lotte Black Black|black black
@@ -1819,8 +1819,13 @@ Differential
 Turbocharger|turbo|supercharger
 Head gasket|gasket
 Oil pan|dipstick
+Tachometer
+Fuel gauge|gas gauge
+Hazard lights|hazards|flashers
+Fog lights
 Lug nuts|lug nut
 Spare tire|spare|jack
+Shock absorber|strut
 Cup holder|cup holders
 Sun visor|visor
 Headrest
@@ -1835,27 +1840,31 @@ Intake manifold|manifold|exhaust manifold
 CV joint|cv axle
 Tie rod|tie rods
 Ball joint|ball joints
+Engine block|block
 Control arm
 Sway bar
+Battery pack|high-voltage battery
+Windshield washer|washer fluid|washer fluid reservoir
+Battery Terminal|battery cable
 Oxygen sensor|o2 sensor
 Computer (ECU)|ecu|computer
+Trunk release
+Trunk lid|decklid
 Wiring harness|wires
 Hoses|radiator hose|hose
 Radiator fan|fan
 Antenna
 Roof rack
 Trailer hitch|hitch|tow hitch
+Exhaust Tip
 Mud flaps|mud flap|splash guard
+Clutch plate|clutch disc|pressure plate
+Clutch Pedal
 Running boards|running board|side step
 Quarter panel
 Rocker panel
 Intercooler
 Chassis|frame
-Tachometer
-Fuel gauge|gas gauge
-Hazard lights|hazards|flashers
-Fog lights
-Shock absorber|strut
 Wheel bearing
 Rotor|brake rotor
 Caliper|brake caliper
@@ -1866,6 +1875,7 @@ Rack and pinion|steering rack
 Steering column
 Distributor|distributor cap
 Heater core
+License plate light
 AC compressor|a/c
 Condenser
 Cabin air filter
@@ -1880,7 +1890,6 @@ Door handle
 Door lock|lock|locks
 Window crank|window switch
 Cylinder head
-Engine block|block
 Throttle body|throttle
 Torque converter
 Transfer case
@@ -1888,7 +1897,6 @@ U-joint|universal joint
 Motor mount|engine mount
 Mass airflow sensor|maf sensor|maf
 Relay
-Battery Terminal|battery cable
 Solenoid
 Voltage regulator
 Coil pack
@@ -1901,7 +1909,6 @@ Fuel rail
 Gas cap|fuel cap
 Fuel door|gas door
 Resonator
-Exhaust Tip
 Heat shield
 Skid plate
 Hood scoop
@@ -1914,7 +1921,6 @@ Tonneau cover|bed cover
 Tailgate
 Truck bed|bed
 Liftgate|hatch|hatchback
-Trunk lid|decklid
 Pillar|a-pillar|b-pillar
 Subframe
 Firewall
@@ -1923,7 +1929,6 @@ Wheel well|fender well
 Rear window|back window|rear windshield
 Quarter window|vent window
 Weather stripping|weatherstrip
-Windshield washer|washer fluid|washer fluid reservoir
 Coolant reservoir|overflow tank|coolant
 Oil cap
 Oil pump
@@ -1949,8 +1954,6 @@ Inner Tube
 Brake booster
 ABS|abs module|anti-lock brakes
 Brake Shoe|brake shoes
-Clutch Pedal
-Clutch plate|clutch disc|pressure plate
 Throwout bearing
 Slave cylinder
 Shift knob
@@ -1963,7 +1966,6 @@ Rear seat|back seat|bench seat
 Bucket seat
 Third row
 Cargo area|cargo cover
-Trunk release
 Hood latch|hood release
 Hood prop|prop rod
 Gas Strut
@@ -1982,7 +1984,6 @@ Low beams
 Parking lights|marker lights|side marker
 Reverse lights|backup lights
 Third brake light|center brake light
-License plate light
 Light bulb|bulb|headlight bulb
 Lens
 Instrument cluster|gauge cluster
@@ -2002,7 +2003,6 @@ Remote start
 Push-button start|start button|push start
 Sensor|sensors|parking sensors
 Electric motor
-Battery pack|high-voltage battery
 Inverter
 Charge port|charging port
 Hybrid Battery

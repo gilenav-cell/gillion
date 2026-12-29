@@ -57,6 +57,8 @@ Shallot
 Fennel
 Rutabaga
 Swiss chard|chard
+Romaine|romaine lettuce
+Iceberg lettuce|iceberg
 Kohlrabi
 Watercress
 Endive
@@ -79,6 +81,7 @@ Mustard greens
 Turnip greens
 Dandelion greens
 Escarole
+Garlic scapes
 Frisée|frisee
 Romanesco
 Yuca|cassava|yucca
@@ -95,23 +98,20 @@ Ramps
 Cardoon
 Fava beans|broad beans
 Wax beans
-Bitter melon
-Pattypan squash|pattypan
-Delicata squash|delicata
-Kabocha
-Sorrel
-Purslane
-Romaine|romaine lettuce
-Iceberg lettuce|iceberg
 Beet greens
 Red cabbage|purple cabbage
 Savoy cabbage
 Red onion
 Sweet Onion|vidalia onion|vidalia
 Pearl onion|pearl onions
-Garlic scapes
 Plantain|plantains
 Burdock|gobo
+Bitter melon
+Pattypan squash|pattypan
+Delicata squash|delicata
+Kabocha
+Sorrel
+Purslane
 Mizuna
 Tatsoi
 Mâche|mache|lamb's lettuce
@@ -226,6 +226,7 @@ Fresh mozzarella|buffalo mozzarella
 BBQ sauce|barbecue sauce
 Buffalo sauce
 Hot sauce|sriracha
+Honey
 Cherry tomatoes
 Philly cheesesteak|cheesesteak
 Chicken tenders|chicken fingers
@@ -255,8 +256,13 @@ Lemon
 Nutella
 Marshmallows
 Chocolate|chocolate chips
+Sausage Crumbles
 Cinnamon sugar|cinnamon
+Cheese Crust
+Bacon Ranch|chicken bacon ranch
+Cheese curds
 Strawberries
+Chicken sausage
 Sweet potato
 Carrots
 Peas
@@ -265,6 +271,7 @@ Garlic butter|butter
 Sesame seeds
 Vodka sauce
 Vegan cheese|dairy-free cheese
+Garlic Confit
 Sardines
 Calamari
 Lamb
@@ -316,6 +323,7 @@ Brussels sprouts|brussels|sprouts
 Asparagus
 Tuna
 Crab|lobster
+Banana
 Gyro meat|gyro
 Taco meat|taco toppings
 Hot dog|hot dogs
@@ -325,6 +333,7 @@ Tofu
 Peach
 Mango
 Roasted red peppers
+Green olives
 Calabrian chiles|calabrian chili|calabrian chilies
 Habanero
 Poblano
@@ -356,6 +365,15 @@ Beets
 Radicchio
 Escarole
 Broccoli rabe|rapini
+Pomegranate
+Cashews
+Chili oil|calabrian chili oil
+Andouille
+Linguiça|linguica
+Butter chicken
+Pico De Gallo
+Elote|street corn
+Pierogi|pierogies
 Thyme
 Fig jam
 Mascarpone
@@ -365,20 +383,8 @@ Fontina
 Gruyere
 Monterey Jack
 Cotija
+Everything bagel seasoning
 Vegan pepperoni|plant-based sausage|beyond sausage
-Green olives
-Banana
-Pomegranate
-Cashews
-Honey
-Chili oil|calabrian chili oil
-Andouille
-Linguiça|linguica
-Butter chicken
-Pico De Gallo
-Elote|street corn
-Pierogi|pierogies
-Bacon Ranch|chicken bacon ranch
 Peanut Sauce
 Teriyaki|teriyaki chicken
 Bulgogi
@@ -389,16 +395,13 @@ Prawns|scampi
 Crème fraîche|creme fraiche
 Taleggio
 Camembert
-Cheese curds
 Halloumi
 Oaxaca Cheese
 Raclette
 Muenster
 Seitan
 Turkey sausage
-Chicken sausage
 Cup and char pepperoni|cup pepperoni|old world pepperoni
-Sausage Crumbles
 Fennel sausage
 Hot sausage|spicy sausage
 Sweet sausage
@@ -408,7 +411,6 @@ Quail Egg
 Hard-boiled egg|boiled egg
 Pickled onions|pickled red onions
 Pickled Peppers
-Garlic Confit
 San Marzano tomatoes|san marzano
 Roasted tomatoes
 Bruschetta
@@ -425,8 +427,6 @@ Chives
 Microgreens
 Baby Spinach
 Mixed greens|salad|caesar salad
-Everything bagel seasoning
-Cheese Crust
 Apple Pie Filling|apple cinnamon
 Oreo|oreos
 Icing
@@ -491,6 +491,7 @@ Strawberry shortcake|shortcake
 Jello|jell-o|gelatin
 Popsicle
 Frozen yogurt|froyo
+Sherbet
 Rice Krispie treats|rice krispie treat|rice crispy treats|rice krispies treats
 Mochi
 Bread pudding
@@ -512,6 +513,7 @@ Icebox cake
 Dirt cake|dirt pudding
 Rice pudding
 Tapioca
+Parfait
 Sweet potato pie
 Chess pie
 Lemon meringue pie
@@ -556,8 +558,15 @@ Affogato
 Spumoni
 Dippin' Dots|dippin dots
 Fried Oreos|deep fried oreos
+Fried ice cream
+Cherries jubilee
 Elephant ear|fried dough
 Monkey bread
+Chocolate cream pie|chocolate pie
+Chocolate-dipped pretzels|chocolate covered pretzels
+Chocolate fountain
+Chocolate fondue|fondue
+Chocolate chip cookies|chocolate chip cookie
 Dump cake
 Fruit salad|ambrosia
 Fruitcake
@@ -571,17 +580,13 @@ Brigadeiro
 Loukoumades|lokma
 Semifreddo
 Zabaglione
+Tartufo
+Sfogliatelle
+Biscotti
 Grasshopper pie
 Shoofly pie
 Hummingbird cake
 Watergate salad
-Sherbet
-Parfait
-Fried ice cream
-Cherries jubilee
-Tartufo
-Sfogliatelle
-Biscotti
 Pizzelle
 Struffoli
 Panettone
@@ -734,13 +739,9 @@ Haystacks
 Divinity
 Bark|peppermint bark
 Sugar cookies|sugar cookie
-Chocolate chip cookies|chocolate chip cookie
 Snickerdoodles|snickerdoodle
 Cookie cake|pizookie
 Dessert pizza|fruit pizza
-Chocolate fondue|fondue
-Chocolate fountain
-Chocolate-dipped pretzels|chocolate covered pretzels
 Yogurt
 Applesauce
 Baked apple|baked apples
@@ -761,7 +762,6 @@ Birthday cake
 Wedding cake
 German chocolate cake
 Coconut cake
-Chocolate cream pie|chocolate pie
 Strawberry rhubarb pie|rhubarb pie
 Peanut butter pie
 Derby pie
@@ -797,6 +797,9 @@ Malay Sponge Cake|ma lai go
 """, ['Name a dessert'], FOOD)
 simple('breakfast', """
 Eggs|egg|scrambled eggs
+Fried eggs|fried egg|sunny side up|over easy
+Poached eggs|poached egg
+Hard-boiled eggs|boiled egg|hard boiled egg|soft boiled egg
 Bacon
 Pancakes|pancake
 Waffles|waffle
@@ -857,6 +860,9 @@ Breakfast pizza
 Egg bites
 Pork roll|taylor ham
 Grapefruit
+Eggo|eggo waffles|frozen waffles
+Country ham
+Turkey bacon
 Melon|cantaloupe
 Cottage cheese
 Protein shake|protein bar|granola bar
@@ -865,7 +871,14 @@ Apple fritter|fritter
 Sticky buns|sticky bun|monkey bread
 Egg in a hole|toad in the hole|egg in a basket
 Blintzes|blintz
+Smoothie bowl
 Matzo brei
+Toast with peanut butter|peanut butter toast
+Sausage biscuit
+Toast Soldiers|eggs and soldiers|dippy eggs
+French toast casserole|baked french toast
+French toast sticks
+Fruit salad
 Bialy
 Bourekas
 Jachnun
@@ -895,20 +908,11 @@ Menemen
 Ful medames|ful
 Labneh
 Simit
-Fried eggs|fried egg|sunny side up|over easy
-Poached eggs|poached egg
-Hard-boiled eggs|boiled egg|hard boiled egg|soft boiled egg
-Eggo|eggo waffles|frozen waffles
-Country ham
-Turkey bacon
-Smoothie bowl
 Silver dollar pancakes
 Blueberry pancakes
 Chocolate chip pancakes
 Belgian waffle|belgian waffles
-French toast sticks
 Pigs in a blanket
-Sausage biscuit
 Chicken biscuit
 Chorizo and eggs|chorizo
 Tamales
@@ -916,7 +920,6 @@ Baked beans
 Bubble and squeak
 Kedgeree
 Crumpets|crumpet
-Toast Soldiers|eggs and soldiers|dippy eggs
 Potato Farl
 White pudding
 Ulster Fry
@@ -984,7 +987,6 @@ Egg white omelet|egg whites
 Scotch Egg
 Breakfast bowl
 Grain Bowl
-Toast with peanut butter|peanut butter toast
 Cinnamon toast
 Raisin toast
 Fried Bread
@@ -997,7 +999,6 @@ Corn muffin
 Banana nut muffin
 Breakfast cookie
 Rice cake|rice cakes
-Fruit salad
 Applesauce
 Raisins
 Milk
@@ -1010,7 +1011,6 @@ Farina
 Cornmeal Mush|mush|fried mush
 Croissan'wich|croissanwich
 Breakfast Crunchwrap
-French toast casserole|baked french toast
 Stuffed french toast
 Pain Perdu
 Lemon Ricotta Pancakes
@@ -1029,6 +1029,7 @@ Salsa
 Relish
 Sriracha
 Honey mustard
+Dijon|dijon mustard
 Salad dressing|italian dressing|caesar dressing|dressing|vinaigrette
 Butter
 Salt and pepper|salt|pepper
@@ -1087,10 +1088,19 @@ Harissa
 Chutney
 Duck sauce
 Sweet and sour sauce|sweet and sour
+Alfredo|alfredo sauce
+Chipotle mayo
+Spicy mayo|sriracha mayo
+Salsa golf|salsa rosada|mayoketchup|mayo ketchup
+Salsa verde|green salsa
 Chick-fil-A sauce|chick fil a sauce
 Yum yum sauce
 Remoulade
 Fry sauce
+Russian dressing
+French dressing
+Green goddess
+Catalina
 Mumbo sauce|mambo sauce
 Comeback sauce
 Alabama white sauce|white barbecue sauce
@@ -1104,6 +1114,11 @@ Ponzu
 Eel sauce|unagi sauce
 Zhoug|schug|skhug|zhug
 Amba
+Raita
+Tamarind sauce|tamarind chutney
+Mint chutney|mint sauce
+Achar|indian pickle
+Ssamjang
 Chamoy
 Tajín|tajin
 Piri piri|peri peri
@@ -1116,19 +1131,6 @@ Liquid aminos|coconut aminos
 Nuoc cham
 XO sauce
 Truffle oil
-Dijon|dijon mustard
-Alfredo|alfredo sauce
-Chipotle mayo
-Spicy mayo|sriracha mayo
-Russian dressing
-French dressing
-Green goddess
-Catalina
-Raita
-Tamarind sauce|tamarind chutney
-Mint chutney|mint sauce
-Achar|indian pickle
-Ssamjang
 Chili garlic sauce
 Peanut sauce|satay sauce
 Tonkatsu sauce|katsu sauce
@@ -1158,7 +1160,6 @@ Fig Jam
 Marmalade
 Lemon curd
 Ghee
-Salsa verde|green salsa
 Mole
 Enchilada sauce
 Taco sauce
@@ -1175,7 +1176,6 @@ Scotch bonnet sauce|pepper sauce
 Mojo|mojo sauce
 Sofrito
 Ají|aji|aji verde
-Salsa golf|salsa rosada|mayoketchup|mayo ketchup
 Ghost Pepper Sauce
 Apple Cider Vinegar
 Red wine vinegar
@@ -1292,6 +1292,7 @@ Mr. Zelner|zelner
 Gavin|gavin mitchell
 Sophie
 Parker
+Frank Jr. Jr.
 Duncan
 Roy the stripper
 Sandy the nanny|sandy
@@ -1329,7 +1330,6 @@ Frank Buffay Sr.
 Lily Buffay
 Jack and Erica Bing|jack bing|erica bing
 Leslie
-Frank Jr. Jr.
 Roger
 Ryan
 Gary
@@ -1507,6 +1507,8 @@ Mr. Largo
 Mrs. Glick
 Old Jewish Man
 Brandine|brandine spuckler
+Richard
+Rabbi Krustofsky|hyman krustofski
 Shauna Chalmers
 Stampy
 Pinchy
@@ -1528,13 +1530,11 @@ Number One
 Guy Incognito
 Hugo|hugo simpson
 Lyle Lanley|lanley
-Jub-Jub|jub jub
-Richard
-Rabbi Krustofsky|hyman krustofski
 Mindy Simmons
 Princess Kashmir
 Jacques
 Karl
+Jub-Jub|jub jub
 Mojo
 Laddie
 Funzo
@@ -1776,6 +1776,8 @@ Gabby Gabby
 Miles Axlerod|axlerod|sir miles axlerod
 Professor Z
 Mor'du|mordu
+Aunt Sarah
+Man|the hunter|the hunter in bambi
 Johnny Worthington
 Dean Hardscrabble|hardscrabble
 Jangles the Clown|jangles
@@ -1784,8 +1786,6 @@ Bomb Voyage
 The Underminer|underminer
 Ercole Visconti|ercole
 Judge Doom
-Aunt Sarah
-Man|the hunter|the hunter in bambi
 Kron
 Morgana
 Sa'luk|saluk
@@ -2312,6 +2312,9 @@ US Airways
 Volaris
 Viva Aerobus|viva
 Porter
+Gol
+Azul
+Aerolíneas Argentinas|aerolineas argentinas
 Air Transat
 Flair
 JSX|jsx
@@ -2327,6 +2330,7 @@ ITA Airways (Alitalia)|alitalia|ita airways|ita
 Vueling
 Wizz Air|wizz
 Norwegian|norwegian air
+Play|wow air
 Aeroflot
 Air China
 China Eastern
@@ -2346,43 +2350,15 @@ IndiGo
 Saudia
 Gulf Air
 Royal Jordanian
+Kuwait Airways
+Oman Air
+flydubai|fly dubai
+Air Arabia
 EgyptAir|egypt air
 Ethiopian Airlines|ethiopian
 Kenya Airways
 South African Airways
 Royal Air Maroc
-Jetstar
-Virgin Australia
-Fiji Airways
-Caribbean Airlines
-Bahamasair
-Silver Airways
-Cape Air
-SkyWest
-Mesa
-Republic Airways|republic
-Envoy
-PSA Airlines|psa
-Braniff
-ValuJet
-Midwest Express|midwest airlines
-Independence Air
-People Express
-Tower Air
-ATA|ata airlines
-Aloha Airlines|aloha
-Hooters Air
-Song
-Arkia
-Israir
-Gol
-Azul
-Aerolíneas Argentinas|aerolineas argentinas
-Play|wow air
-Kuwait Airways
-Oman Air
-flydubai|fly dubai
-Air Arabia
 SpiceJet|spicejet
 Vistara
 Jet Airways
@@ -2393,12 +2369,36 @@ Lion Air
 Cebu Pacific
 VietJet|vietjet air
 Scoot
+Jetstar
+Virgin Australia
+Fiji Airways
 Air Tahiti Nui
+Caribbean Airlines
+Bahamasair
+Silver Airways
+Cape Air
+SkyWest
+Mesa
+Republic Airways|republic
+Envoy
+PSA Airlines|psa
+Braniff
 Western|western airlines
 National|national airlines
 Ozark
+ValuJet
+Midwest Express|midwest airlines
+Independence Air
+People Express
+Tower Air
+ATA|ata airlines
 Midway|midway airlines
+Aloha Airlines|aloha
+Hooters Air
+Song
 Ted
+Arkia
+Israir
 Skybus
 Kiwi|kiwi international
 Laker|laker airways
@@ -2946,6 +2946,7 @@ Burton
 simple('tool', """
 Hammer
 Screwdriver
+Phillips screwdriver|phillips head|phillips
 Wrench
 Pliers
 Tape measure|measuring tape
@@ -3015,7 +3016,14 @@ Coping saw
 Hole saw
 Calipers
 Plumb bob
+Box wrench|combination wrench|open-end wrench|box-end wrench
+Breaker Bar
+Extension|socket extension
+Precision screwdrivers|jeweler's screwdriver|jewelers screwdrivers
+Multi-bit screwdriver|6-in-1
 Voltage tester|circuit tester
+Outlet tester
+Fish tape
 Soldering iron|solder
 Heat gun
 Glue gun|hot glue gun
@@ -3044,14 +3052,6 @@ Epoxy|jb weld
 Threadlocker|loctite
 Tap and die
 Feeler gauge
-Phillips screwdriver|phillips head|phillips
-Box wrench|combination wrench|open-end wrench|box-end wrench
-Breaker Bar
-Extension|socket extension
-Precision screwdrivers|jeweler's screwdriver|jewelers screwdrivers
-Multi-bit screwdriver|6-in-1
-Outlet tester
-Fish tape
 Strap wrench
 Oil filter wrench
 Ruler|straightedge
@@ -3370,8 +3370,10 @@ Rhea
 Hornbill
 Hoopoe
 Quetzal
+Bird-of-paradise|bird of paradise
 Lyrebird
 Bowerbird
+Secretary bird|secretarybird
 Shoebill
 Spoonbill
 Kite
@@ -3379,6 +3381,8 @@ Harrier
 Nighthawk
 Swift
 Purple martin|martin
+Prairie chicken
+Merlin
 Indigo bunting|bunting
 Grosbeak
 Scarlet tanager|tanager
@@ -3402,8 +3406,6 @@ Skua
 Shearwater
 Rail
 Moorhen
-Prairie chicken
-Merlin
 Goshawk
 Sparrowhawk
 Golden eagle
@@ -3416,6 +3418,7 @@ Screech owl
 Burrowing owl
 Skimmer
 Guillemot
+Eagle owl|eurasian eagle-owl
 Stilt
 Godwit
 Wood duck
@@ -3451,12 +3454,12 @@ Trogon
 Motmot
 Bee-eater|bee eater
 Roller
-Bird-of-paradise|bird of paradise
 Galah
 Lorikeet|rainbow lorikeet
 Lory
 Conure|sun conure
 Amazon parrot
+Swallow-tailed kite
 Rosella
 Zebra Finch
 Java sparrow
@@ -3468,7 +3471,6 @@ Fairywren|fairy wren|superb fairywren
 Currawong
 Drongo
 Oxpecker
-Secretary bird|secretarybird
 Marabou|marabou stork
 Hamerkop
 Turaco
@@ -3541,7 +3543,6 @@ Red kite
 Marsh Harrier
 Tawny owl
 Little owl
-Eagle owl|eurasian eagle-owl
 Song Thrush
 Fieldfare
 Redwing
@@ -3572,7 +3573,6 @@ Ferruginous hawk
 Rough-legged hawk
 Northern harrier
 Mississippi kite
-Swallow-tailed kite
 Limpkin
 Wood stork
 Reddish Egret
@@ -3799,6 +3799,7 @@ Nautilus
 Dugong
 Mako shark|mako
 Nurse shark
+Snail|sea snail
 Lemon shark
 Reef shark
 Thresher shark
@@ -3832,7 +3833,23 @@ Seadragon|leafy seadragon|sea dragon
 Pipefish
 King crab
 Blue crab
+Dungeness crab
+Snow crab
+Fiddler crab
+Spider Crab|japanese spider crab
 Prawn|prawns
+Salmon shark
+Mantis shrimp
+Tang
+Butterflyfish
+Surgeonfish
+Goby
+Blenny
+Moorish idol
+Damselfish
+Skate
+Electric ray|torpedo ray
+Guitarfish
 Abalone
 Colossal squid
 Portuguese man o' war|man o war|man of war|portuguese man of war
@@ -3856,22 +3873,6 @@ Pilot whale
 Bottlenose dolphin
 Spinner dolphin
 Vaquita
-Snail|sea snail
-Dungeness crab
-Snow crab
-Fiddler crab
-Spider Crab|japanese spider crab
-Mantis shrimp
-Tang
-Butterflyfish
-Surgeonfish
-Goby
-Blenny
-Moorish idol
-Damselfish
-Skate
-Electric ray|torpedo ray
-Guitarfish
 Blue shark
 Whitetip|oceanic whitetip
 Leopard shark
@@ -4006,7 +4007,6 @@ Conger eel|conger
 Garden eel
 Ribbon eel
 Sturgeon
-Salmon shark
 Chimaera|ghost shark|ratfish
 Opah|moonfish
 Escolar

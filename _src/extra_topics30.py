@@ -427,23 +427,6 @@ Bob Schieffer|schieffer
 Harry Reasoner
 David Brinkley|brinkley
 Chet Huntley|huntley
-John Dickerson
-Margaret Brennan
-Tony Dokoupil
-Peter Doocy
-Veronica Corningstone
-Brick Tamland
-Perd Hapley|perd
-Joan Callamezzo
-Robin Scherbatsky
-Murphy Brown
-Mary Richards|mary tyler moore
-Ted Baxter
-Will McAvoy
-Howard Beale
-Tricia Takanawa
-Diane Simmons
-Les Nessman
 John Chancellor|chancellor
 Howard K. Smith|howard k smith
 Frank Reynolds
@@ -457,6 +440,9 @@ Sharyn Alfonsi
 Jon Wertheim
 Cecilia Vega
 Charles Gibson|charlie gibson
+John Dickerson
+Margaret Brennan
+Tony Dokoupil
 Maurice DuBois
 Tom Llamas|llamas
 Jeff Glor|glor
@@ -476,6 +462,20 @@ Mo Rocca|rocca
 John King
 Bernard Shaw|shaw
 Aaron Brown
+Peter Doocy
+Veronica Corningstone
+Brick Tamland
+Perd Hapley|perd
+Joan Callamezzo
+Robin Scherbatsky
+Murphy Brown
+Mary Richards|mary tyler moore
+Ted Baxter
+Will McAvoy
+Howard Beale
+Tricia Takanawa
+Diane Simmons
+Les Nessman
 Campbell Brown
 Brooke Baldwin
 Poppy Harlow|harlow
@@ -1383,9 +1383,11 @@ Revenge of the Sith
 The Force Awakens|force awakens
 The Last Jedi|last jedi
 The Rise of Skywalker|rise of skywalker
+Alien Nation
 Alien 3
 Alien Resurrection|alien: resurrection
 Alien: Covenant|alien covenant
+Apollo 13: Survival
 Alien: Romulus|alien romulus
 Predator 2
 Predators
@@ -1396,6 +1398,8 @@ Aliens vs. Predator: Requiem|avp requiem
 2010: The Year We Make Contact|2010
 Independence Day: Resurgence|independence day resurgence
 Men in Black II|men in black 2
+A Quiet Place: Day One|a quiet place day one
+A Quiet Place Part II|a quiet place 2
 Men in Black 3
 Men in Black: International|men in black international
 Guardians of the Galaxy Vol. 2|guardians of the galaxy 2
@@ -1431,6 +1435,7 @@ The Thing from Another World|thing from another world
 It Came from Outer Space
 This Island Earth
 Earth vs. the Flying Saucers|earth vs the flying saucers
+Species II|species 2
 Invaders from Mars
 The Blob|blob
 Plan 9 from Outer Space|plan 9
@@ -1473,8 +1478,6 @@ Battle: Los Angeles|battle los angeles
 Skyline
 Attack the Block
 The World's End|worlds end
-A Quiet Place Part II|a quiet place 2
-A Quiet Place: Day One|a quiet place day one
 10 Cloverfield Lane
 The Cloverfield Paradox|cloverfield paradox
 Annihilation
@@ -1489,7 +1492,6 @@ Communion
 Knowing
 The Forgotten
 The Faculty|faculty
-Species II|species 2
 Critters
 Critters 2
 Killer Klowns from Outer Space|killer klowns
@@ -1497,7 +1499,6 @@ Night of the Creeps
 Slither
 The Hidden|hidden
 I Come in Peace|dark angel
-Alien Nation
 The Brother from Another Planet|brother from another planet
 The Man Who Fell to Earth|man who fell to earth
 My Stepmother Is an Alien
@@ -1614,7 +1615,6 @@ Pokemon the Movie: Destiny Deoxys|destiny deoxys
 Good Night Oppy|good night, oppy
 Apollo 10 1/2|apollo 10½: a space age childhood|apollo 10 1/2: a space age childhood
 The Farthest|farthest
-Apollo 13: Survival
 Return to Space
 The Last Man on the Moon|last man on the moon
 Moonshot
@@ -1686,6 +1686,7 @@ Tinkertoy|tinker toys|tinkertoys
 Duplo
 Mega Bloks|mega blocks
 Step2|step 2
+Huffy
 Frisbee|wham o|wham-o
 Hula Hoop
 Silly Putty
@@ -1723,6 +1724,18 @@ Beyblade
 Bakugan
 Tech Deck
 Razor|razor scooter
+Nintendo
+Beanie Babies
+Polly Pocket
+Pokémon|pokemon
+Furby
+Tamagotchi
+Tickle Me Elmo|elmo
+Milton Bradley|mb
+Parker Brothers
+Ideal
+Coleco
+Galoob
 Kinetic Sand
 Orbeez
 Perler beads|perler
@@ -1748,19 +1761,6 @@ Ertl
 Maisto
 McFarlane|mcfarlane toys
 Bachmann
-Huffy
-Nintendo
-Beanie Babies
-Polly Pocket
-Pokémon|pokemon
-Furby
-Tamagotchi
-Tickle Me Elmo|elmo
-Milton Bradley|mb
-Parker Brothers
-Ideal
-Coleco
-Galoob
 Tiger Electronics|tiger
 Playmates
 Moose Toys|moose
@@ -2002,6 +2002,8 @@ Saddle shoes
 Slingbacks
 Peep-toes|peep toe
 Thigh-high boots|knee high boots|over the knee boots|riding boots
+Converse|chuck taylors|chucks|all stars
+Jordans|air jordans
 Derby shoes|derbies|derby|bluchers
 Monk straps
 Driving moccasins|driving shoes
@@ -2011,6 +2013,7 @@ Track spikes|spikes
 Climbing shoes
 Cycling shoes
 Snowshoes
+Steel-toed boots
 Flippers|fins
 Orthopedic shoes|orthotics
 Light-up shoes|light up shoes
@@ -2041,18 +2044,15 @@ Character shoes
 Ropers
 Engineer boots
 Jump boots|paratrooper boots
-Jungle boots
-White bucks|bucks
-Allbirds
-Rothys
-Converse|chuck taylors|chucks|all stars
-Jordans|air jordans
-Steel-toed boots
 Logger boots
 Muck Boots
 Rubber boots
 Hunting boots
 Mountaineering boots
+Jungle boots
+White bucks|bucks
+Allbirds
+Rothys
 Approach shoes
 Court Shoes
 Baseball cleats

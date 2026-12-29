@@ -111,6 +111,7 @@ Kindergarten Cop
 Total Recall
 Point Break
 Dances with Wolves
+The Hunt for Red October|hunt for red october
 Unforgiven
 Tombstone
 The Blair Witch Project|blair witch project
@@ -129,7 +130,6 @@ Boyz n the Hood
 Menace II Society
 White Men Can't Jump|white men cant jump
 Blade
-The Hunt for Red October|hunt for red october
 Back to the Future Part III|back to the future 3
 Misery
 Awakenings
@@ -310,6 +310,8 @@ Cliffhanger
 In the Line of Fire
 The Pelican Brief|pelican brief
 Rookie of the Year
+The Lion King II: Simba's Pride|simbas pride|lion king 2
+Home Alone 3
 Demolition Man
 Last Action Hero
 Addams Family Values
@@ -320,10 +322,12 @@ Beethoven's 2nd|beethovens 2nd
 The Three Musketeers|three musketeers
 Robin Hood: Men in Tights|men in tights
 Hot Shots! Part Deux|hot shots part deux
+Scream 2
 Coneheads
 So I Married an Axe Murderer
 Dave
 Grumpy Old Men
+The Mask of Zorro|mask of zorro
 The Beverly Hillbillies|beverly hillbillies
 Super Mario Bros.|super mario bros
 Teenage Mutant Ninja Turtles III|tmnt 3
@@ -334,6 +338,7 @@ Carlito's Way|carlitos way
 True Romance
 Falling Down
 Rising Sun
+Speed 2: Cruise Control|speed 2
 Sliver
 Malice
 Striking Distance
@@ -341,16 +346,20 @@ Hard Target
 Nowhere to Run
 Sniper
 Judgment Night
+Seven Years in Tibet
 The Good Son|good son
 The Secret Garden|secret garden
+Ghost in the Shell
 Searching for Bobby Fischer
 The Joy Luck Club|joy luck club
 The Age of Innocence|age of innocence
+Father of the Bride Part II|father of the bride 2
 The Remains of the Day|remains of the day
 The Piano|piano
 In the Name of the Father
 Shadowlands
 What's Eating Gilbert Grape|whats eating gilbert grape
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
 This Boy's Life|this boys life
 Benny & Joon|benny and joon
 Untamed Heart
@@ -358,8 +367,11 @@ Mad Dog and Glory
 Short Cuts
 Six Degrees of Separation
 Much Ado About Nothing
+Free Willy 2
 Like Water for Chocolate
+Homeward Bound II: Lost in San Francisco|homeward bound 2
 Farewell My Concubine
+Pocahontas II
 Three Colors: Blue|blue
 Cronos
 Leprechaun
@@ -400,6 +412,7 @@ Hoop Dreams
 The Air Up There|air up there
 Richie Rich
 Blank Check
+House Party 3
 Baby's Day Out|babys day out
 The Pagemaster|pagemaster
 Thumbelina
@@ -421,6 +434,7 @@ In the Mouth of Madness
 Ed Wood
 Quiz Show
 Nobody's Fool|nobodys fool
+City Slickers II|city slickers 2
 The Madness of King George|madness of king george
 Heavenly Creatures
 Leon: The Professional|léon: the professional|the professional|leon
@@ -447,7 +461,6 @@ On Deadly Ground
 Drop Zone
 Terminal Velocity
 Beverly Hills Cop III|beverly hills cop 3
-City Slickers II|city slickers 2
 Naked Gun 33⅓: The Final Insult|naked gun 33 1/3
 Junior
 North
@@ -466,7 +479,6 @@ Crooklyn
 Fresh
 Sugar Hill
 A Low Down Dirty Shame|low down dirty shame
-House Party 3
 Casino
 Waterworld
 Mortal Kombat
@@ -519,13 +531,11 @@ A Goofy Movie|goofy movie
 Balto
 The Pebble and the Penguin
 Mighty Morphin Power Rangers: The Movie|power rangers the movie
-Free Willy 2
 Man of the House
 Heavyweights
 The Big Green|big green
 Houseguest
 Major Payne
-Father of the Bride Part II|father of the bride 2
 Nine Months
 Grumpier Old Men
 Sabrina
@@ -546,7 +556,6 @@ Smoke
 Nixon
 Richard III
 Othello
-Ghost in the Shell
 La Haine
 The City of Lost Children
 The Nutty Professor|nutty professor
@@ -568,7 +577,6 @@ Mars Attacks!|mars attacks
 Harriet the Spy
 James and the Giant Peach
 Muppet Treasure Island
-Homeward Bound II: Lost in San Francisco|homeward bound 2
 D3: The Mighty Ducks|d3|mighty ducks 3
 The Craft|craft
 From Dusk till Dawn
@@ -651,7 +659,6 @@ L.A. Confidential|la confidential
 Jackie Brown
 The Full Monty|full monty
 I Know What You Did Last Summer
-Scream 2
 Selena
 Soul Food
 Love Jones
@@ -668,7 +675,6 @@ The Peacemaker|peacemaker
 Dante's Peak|dantes peak
 Volcano
 Anaconda
-Speed 2: Cruise Control|speed 2
 Spawn
 Steel
 Alien Resurrection|alien: resurrection
@@ -677,7 +683,6 @@ Gattaca
 Mimic
 The Relic|relic
 Wishmaster
-Seven Years in Tibet
 Kundun
 The Postman|postman
 G.I. Jane|gi jane
@@ -688,7 +693,6 @@ The Ice Storm|ice storm
 The Sweet Hereafter|sweet hereafter
 Life Is Beautiful|la vita è bella
 Princess Mononoke
-Home Alone 3
 Bean
 Romy and Michele's High School Reunion|romy and michele
 Picture Perfect
@@ -740,7 +744,6 @@ Godzilla
 Rush Hour
 Lethal Weapon 4
 Enemy of the State
-The Mask of Zorro|mask of zorro
 Shakespeare in Love
 The Wedding Singer|wedding singer
 Patch Adams
@@ -820,8 +823,6 @@ I'll Be Home for Christmas|ill be home for christmas
 Simon Birch
 Wide Awake
 Quest for Camelot
-Pocahontas II
-The Lion King II: Simba's Pride|simbas pride|lion king 2
 Run Lola Run
 Lock, Stock and Two Smoking Barrels|lock stock and two smoking barrels
 Central Station
@@ -832,7 +833,6 @@ Happiness
 The Opposite of Sex
 Velvet Goldmine
 SLC Punk!|slc punk
-Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
 Big Daddy
 Runaway Bride
 Galaxy Quest
@@ -1240,8 +1240,13 @@ Mercy Otis Warren
 James Otis
 John Burgoyne|burgoyne
 William Howe|general howe
+Henry Clinton
 Thomas Gage
 Banastre Tarleton
+John André|john andre|major andre
+Admiral de Grasse|de grasse|comte de grasse
+Bernardo de Gálvez|galvez
+Johann de Kalb|de kalb|baron de kalb
 Charles Lee
 Philip Schuyler
 George Rogers Clark
@@ -1266,11 +1271,6 @@ James Armistead Lafayette|james armistead
 Peter Salem
 Nancy Hart
 Lydia Darragh
-Henry Clinton
-John André|john andre|major andre
-Admiral de Grasse|de grasse|comte de grasse
-Bernardo de Gálvez|galvez
-Johann de Kalb|de kalb|baron de kalb
 Richard Montgomery
 William Alexander|lord stirling
 John Sullivan
@@ -1424,6 +1424,7 @@ McCafe|mccafé|mcdonalds|mcdonald's
 Dutch Bros|dutch brothers
 Caribou Coffee|caribou
 Nescafe|nescafé
+Caribou
 Green Mountain
 Community Coffee|community
 Cafe Bustelo|café bustelo|bustelo
@@ -1477,7 +1478,6 @@ International Delight
 Coffee Mate|coffee-mate
 Donut Shop|the original donut shop
 Newman's Own|newmans own
-Caribou
 Pike Place
 Mr. Coffee|mr coffee
 Bialetti
@@ -1503,11 +1503,19 @@ Gloria Jean's|gloria jeans
 Second Cup
 Pret|pret a manger
 Cafe Nero|caffè nero|caffe nero
+Country Style
+Van Houtte
+CC's|ccs coffee|cc's coffee house
+French Market
+Luzianne
 Segafredo
 Kimbo
 Melitta
 Tchibo
 New England Coffee
+Café Pilon|pilon|cafe pilon
+La Llave
+Medaglia D'Oro|medaglia doro
 Don Francisco's|don franciscos
 Peerless
 Equal Exchange
@@ -1515,14 +1523,6 @@ Cameron's|camerons
 Kauai Coffee
 Kona|kona coffee
 Jamaican Blue Mountain|blue mountain
-Country Style
-Van Houtte
-CC's|ccs coffee|cc's coffee house
-French Market
-Luzianne
-Café Pilon|pilon|cafe pilon
-La Llave
-Medaglia D'Oro|medaglia doro
 Carte Noire
 Dallmayr
 Senseo

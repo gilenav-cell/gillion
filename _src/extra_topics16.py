@@ -35,6 +35,7 @@ Joe Chill
 Sal Maroni|maroni
 Solomon Grundy|grundy
 Deadshot
+Calculator
 Professor Pyg|pyg
 Anarky
 Max Shreck
@@ -50,7 +51,12 @@ Polka-Dot Man|polka dot man
 Ratcatcher
 KGBeast|kg beast
 Lady Shiva|shiva
+David Cain
+Dr. Hurt|simon hurt
+The Batman Who Laughs|batman who laughs
+Punchline
 Owlman
+Clayface II|matt hagen
 Orca
 Rupert Thorne
 Tony Zucco|zucco
@@ -58,18 +64,13 @@ Roland Daggett
 Baby Doll
 Lock-Up|lock up
 Mr. Bloom
-Nocturna
-The Mutant Leader|mutant leader
-Calculator
-David Cain
-Dr. Hurt|simon hurt
-The Batman Who Laughs|batman who laughs
-Punchline
 Cluemaster
 Catman|cat-man
 Copperhead
 Electrocutioner
 Roxy Rocket
+Nocturna
+The Mutant Leader|mutant leader
 The Sewer King|sewer king
 Red Claw
 Carl Grissom|grissom
@@ -113,7 +114,6 @@ The League of Assassins|league of assassins|league of shadows
 Henri Ducard|ducard
 The Sensei|sensei
 Arkham Knight|the arkham knight
-Clayface II|matt hagen
 The Terrible Trio|terrible trio
 Blight|derek powers
 Inque
@@ -222,6 +222,7 @@ Sour cream doughnut|sour cream|sour cream donut
 Apple cider doughnut|cider donut|apple cider|apple cider donut
 Lemon-filled doughnut|lemon filled|lemon
 Twist|cinnamon twist
+Muffin top|muffin tops
 Elephant ear|palmier
 Zeppole
 Paczki
@@ -233,6 +234,7 @@ Cannoli
 Morning bun
 Crumb cake|crumb donut
 Red velvet doughnut|red velvet|red velvet donut
+Coffee Cake Muffin
 Pumpkin doughnut|pumpkin|pumpkin spice|pumpkin donut|pumpkin spice donut
 Tiger tail
 Persian|pershing
@@ -328,12 +330,10 @@ Cheese Crown
 Pecan twirl|pecan twirls
 Cinnamon raisin biscuit|cinnamon biscuit
 Duffin
-Muffin top|muffin tops
 Lemon poppy seed muffin|lemon poppyseed|poppy seed muffin
 Cranberry orange muffin|cranberry orange
 Pumpkin muffin
 Apple cinnamon muffin
-Coffee Cake Muffin
 Cranberry scone|cranberry orange scone
 Cinnamon scone|cinnamon chip scone
 Maple scone|maple oat scone
@@ -627,7 +627,15 @@ John Howard
 Gordon Brown
 John Major
 Clement Attlee|attlee
+Anthony Eden|eden
+Harold Macmillan|macmillan
+Harold Wilson
+Edward Heath|heath
+James Callaghan|callaghan
+Stanley Baldwin|baldwin
+David Lloyd George|lloyd george
 Benjamin Disraeli|disraeli
+William Gladstone|gladstone
 Oliver Cromwell|cromwell
 Mustafa Kemal Atatürk|ataturk
 Sun Yat-sen|sun yat sen
@@ -637,14 +645,6 @@ Hideki Tojo|tojo
 Yoon Suk Yeol
 Moon Jae-in
 Nayib Bukele|bukele
-Anthony Eden|eden
-Harold Macmillan|macmillan
-Harold Wilson
-Edward Heath|heath
-James Callaghan|callaghan
-Stanley Baldwin|baldwin
-David Lloyd George|lloyd george
-William Gladstone|gladstone
 William Pitt|pitt the younger
 Robert Walpole|walpole
 Lord Palmerston|palmerston

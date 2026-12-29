@@ -598,6 +598,7 @@ Will Power
 Alex Palou|palou
 Pato O'Ward|pato oward|oward
 Tony Kanaan|kanaan
+Colton Herta|herta
 Dan Wheldon|wheldon
 Ricky Stenhouse Jr.|ricky stenhouse|stenhouse
 Austin Dillon|dillon
@@ -624,7 +625,6 @@ Denny Hulme
 John Force|force
 Travis Pastrana|pastrana
 Ken Block
-Colton Herta|herta
 Scott McLaughlin|mclaughlin
 Marcus Ericsson|ericsson
 Takuma Sato|sato
@@ -660,6 +660,7 @@ Santino Ferrucci|ferrucci
 Parnelli Jones
 Graham Hill
 Jack Brabham|brabham
+Carlos Sainz Sr.|carlos sainz sr
 Alberto Ascari|ascari
 Giuseppe Farina|nino farina|farina
 Mike Hawthorn|hawthorn
@@ -728,7 +729,6 @@ Allan Mcnish|mcnish
 Sebastien Loeb|sébastien loeb|loeb
 Sebastien Ogier|ogier
 Colin McRae|mcrae
-Carlos Sainz Sr.|carlos sainz sr
 Tanner Foust|foust
 Valentino Rossi
 Marc Marquez|márquez|marquez
@@ -930,15 +930,9 @@ The Ox-Bow Incident|ox bow incident
 My Darling Clementine
 Fort Apache
 She Wore a Yellow Ribbon
+Rio Grande
 Johnny Guitar
 Winchester '73|winchester 73
-The Treasure of the Sierra Madre|treasure of the sierra madre
-McCabe & Mrs. Miller|mccabe and mrs miller
-Heaven's Gate|heavens gate
-The Sisters Brothers|sisters brothers
-Slow West
-Old Henry
-Rio Grande
 The Naked Spur|naked spur
 Bend of the River
 The Man from Laramie|man from laramie
@@ -949,10 +943,17 @@ My Name Is Nobody
 They Call Me Trinity
 Joe Kidd
 Rooster Cogburn
+Tombstone Territory
 The Sons of Katie Elder|sons of katie elder
 Hondo
 Chisum
 The Comancheros|comancheros
+The Treasure of the Sierra Madre|treasure of the sierra madre
+McCabe & Mrs. Miller|mccabe and mrs miller
+Heaven's Gate|heavens gate
+The Sisters Brothers|sisters brothers
+Slow West
+Old Henry
 North to Alaska
 A Man Called Horse|man called horse
 Pat Garrett and Billy the Kid|pat garrett & billy the kid
@@ -1068,7 +1069,6 @@ Laramie
 The Rebel|rebel
 Johnny Ringo
 Trackdown
-Tombstone Territory
 The Deputy|deputy
 Wichita Town
 Kung Fu
@@ -1210,6 +1210,7 @@ Coast
 Safeguard
 Caress
 Ban
+Arrid
 Sure
 Mitchum
 Tom's of Maine|toms of maine|toms
@@ -1220,6 +1221,7 @@ Schmidt's|schmidts
 Harry's|harrys
 Every Man Jack
 Duke Cannon
+Baby Magic
 Selsun Blue
 Nizoral
 Pert Plus|pert
@@ -1251,6 +1253,7 @@ Briogeo
 Bumble and bumble|bumble and bumble
 Aveda
 Nexxus
+T/Gel|neutrogena t/gel
 Biolage|matrix
 John Frieda
 Not Your Mother's|not your mothers
@@ -1267,9 +1270,6 @@ St. Ives|st ives
 Clean & Clear|clean and clear
 Clearasil
 Stridex
-Arrid
-Baby Magic
-T/Gel|neutrogena t/gel
 Salon Selectives
 White Rain
 Breck
@@ -1511,13 +1511,20 @@ Gatsby cap
 Slouch hat
 Leprechaun hat
 Rain hat|souwester
+Outback Hat
+Bolero hat
+Cordobés|cordobes
 Nurse cap|nurse's cap
 Patrol cap
 Green beret
 Knight helmet
+Cat ears
+Bunny ears
 Laurel wreath
 Kufi
 Taqiyah
+Pakol
+Karakul|astrakhan
 Shtreimel
 Biretta
 Mantilla
@@ -1528,6 +1535,7 @@ Shako
 Pickelhaube
 Gat
 Papakha
+Papal tiara
 Chullo
 Cork hat
 Snood
@@ -1537,12 +1545,6 @@ Space helmet
 Racing helmet
 Jockey cap
 Cowl
-Outback Hat
-Bolero hat
-Cordobés|cordobes
-Pakol
-Karakul|astrakhan
-Papal tiara
 Coif
 Kokoshnik
 Gele
@@ -1615,8 +1617,6 @@ Cocked Hat
 Opera hat|collapsible top hat|gibus
 Wideawake
 Reindeer antlers|antlers
-Bunny ears
-Cat ears
 Nón lá|non la
 Salakot
 Songkok|peci

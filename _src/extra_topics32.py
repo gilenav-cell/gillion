@@ -200,10 +200,27 @@ Barramundi
 Shark|mako
 Conch|conch fritters
 Sea urchin|uni
+Shrimp chips|prawn crackers
+Lobster Cantonese
+Salmon Jerky|salmon candy
+Salmon en croute|coulibiac
+Salmon Piccata
+Lobster Grilled Cheese
+Lobster bake|clam bake
+Lobster ravioli
+Lobster salad
+Shrimp burger
+Shrimp Tacos
+Shrimp fajitas
+Shrimp Toast
+Catfish nuggets
+Shrimp Tempura|tempura
+Shrimp skewers
 Abalone
 Langoustine|langoustines
 Seafood salad|crab salad|imitation crab
 Shrimp salad
+Crawfish pie
 Bouillabaisse
 Tuna tartare
 Lobster thermidor
@@ -236,14 +253,7 @@ Royal red shrimp|royal reds
 Tiger prawns|tiger shrimp
 Bay scallops|sea scallops
 Bacon-wrapped scallops|scallops wrapped in bacon
-Shrimp skewers
-Shrimp Tempura|tempura
-Shrimp Toast
 Crab Louie|crab louis
-Lobster salad
-Lobster ravioli
-Lobster bake|clam bake
-Lobster Grilled Cheese
 Seafood tower|plateau de fruits de mer|shellfish tower
 Seafood platter|fisherman's platter|captain's platter
 Seafood chowder|fish chowder|corn and crab chowder
@@ -276,8 +286,6 @@ Aguachile
 Tiradito
 Coctel de camarones|mexican shrimp cocktail|campechana
 Camarones a la diabla|shrimp diablo|fra diavolo
-Shrimp fajitas
-Shrimp Tacos
 Pescado zarandeado|whole grilled fish|whole fish
 Fried whole snapper|huachinango
 Escovitch fish
@@ -297,7 +305,6 @@ Salt and pepper shrimp
 Steamed fish with ginger|steamed whole fish
 Sweet and sour fish
 Sea Cucumber
-Lobster Cantonese
 Chili crab|singapore chili crab
 Black pepper crab
 Garlic Crab
@@ -320,11 +327,8 @@ Ganjang gejang|marinated crab
 Jjamppong
 Seafood Udon
 Fish and grits
-Crawfish pie
-Catfish nuggets
 Fish Burger|salmon burger|tuna burger
 Crab melt
-Shrimp burger
 Oyster Shooter|oyster shooters
 Angels on horseback
 Smoked Fish Dip|fish dip|smoked salmon dip
@@ -338,8 +342,6 @@ Scrod|schrod|baked scrod
 Fish en papillote|en papillote
 Beer-battered fish|beer battered cod
 Almondine|trout almondine|sole almondine
-Salmon Piccata
-Salmon en croute|coulibiac
 Poached salmon
 Fish Boil|door county fish boil
 Friday fish fry
@@ -378,9 +380,7 @@ Canned salmon
 Tinned fish|conservas
 Kippered snacks
 Smoked oysters
-Shrimp chips|prawn crackers
 Dried squid|dried cuttlefish
-Salmon Jerky|salmon candy
 Seaweed|seaweed salad|nori
 Sea Beans|samphire
 """, ['Name a kind of seafood or a seafood dish on a menu'], FOOD)
@@ -503,6 +503,9 @@ Romee Strijd
 Stella Maxwell
 Martha Hunt
 Lais Ribeiro
+Devon Windsor
+Erin Heatherton|heatherton
+Jessica Hart
 Karolina Kurkova
 Petra Nemcova
 Carol Alt
@@ -533,6 +536,9 @@ Camille Kostek
 Olivia Culpo
 Brooks Nader
 Chanel Iman
+Sui He
+Ming Xi
+Fei Fei Sun
 Hilary Rhoda
 Daria Werbowy
 Jessica Stam
@@ -543,12 +549,6 @@ David Gandy
 Lucky Blue Smith
 Sean O'Pry|sean opry
 Hansel (Zoolander)|hansel
-Devon Windsor
-Erin Heatherton|heatherton
-Jessica Hart
-Sui He
-Ming Xi
-Fei Fei Sun
 Soo Joo Park
 Anok Yai|yai
 Duckie Thot|thot
@@ -897,6 +897,7 @@ Pearl Harbor
 Hotel Rwanda
 The Pianist|pianist
 Spotlight
+Hoosiers
 The Post|post
 All the President's Men|all the presidents men
 JFK
@@ -998,15 +999,6 @@ Notorious
 Love & Mercy|love and mercy
 Jersey Boys
 Rush
-The Theory of Everything|theory of everything
-Monster
-Hachi|hachi a dogs tale
-The Iron Claw|iron claw
-The Boys in the Boat|boys in the boat
-Cocaine Bear
-Sound of Freedom
-Bernie
-Hoosiers
 Eight Men Out
 The Pride of the Yankees|pride of the yankees
 13 Hours|13 hours: the secret soldiers of benghazi
@@ -1015,6 +1007,14 @@ The Longest Day|longest day
 A Bridge Too Far|bridge too far
 The Bridge on the River Kwai|bridge on the river kwai
 Valkyrie
+The Theory of Everything|theory of everything
+Monster
+Hachi|hachi a dogs tale
+The Iron Claw|iron claw
+The Boys in the Boat|boys in the boat
+Cocaine Bear
+Sound of Freedom
+Bernie
 Downfall
 Defiance
 The Zone of Interest|zone of interest
@@ -1549,7 +1549,13 @@ Squeezit|squeeze it|squeezits
 Trix yogurt
 Danimals
 Jell-O cups|jello cup|jello|jell-o cup
+Gardetto's
 Raisins|sun maid|sunmaid
+Celery
+Orange|clementine|orange slices
+Nutter Butter
+Keebler Fudge Stripes
+Vienna Fingers
 Cuties|halos|clementines
 Shark Bites
 String Thing|fruit string thing
@@ -1571,12 +1577,16 @@ Smucker's Goober|goober
 Fruit leather|stretch island
 Nutella & Go
 Grandma's cookies
+Soft Batch
+Otis Spunkmeyer muffin|otis spunkmeyer
 Yankee Doodles
 Chocodiles
+Drake's Coffee Cakes|coffee cakes
 Christmas Tree Cakes
 Pecan Spinwheels
 Banana Twins
 Fancy Cakes
+Strawberry Shortcake Rolls
 Mondo
 Tampico
 Wonder Ball
@@ -1586,16 +1596,6 @@ Bug Juice
 Pop Rocks
 Bubble Tape|hubba bubba
 Kind bar
-Gardetto's
-Celery
-Orange|clementine|orange slices
-Nutter Butter
-Keebler Fudge Stripes
-Vienna Fingers
-Soft Batch
-Otis Spunkmeyer muffin|otis spunkmeyer
-Drake's Coffee Cakes|coffee cakes
-Strawberry Shortcake Rolls
 Devil Cremes|devil squares
 Raisin Creme Pies
 Pumpkin Delights

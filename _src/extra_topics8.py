@@ -914,6 +914,7 @@ School of Rock
 Newsies
 Tarzan
 The Little Mermaid|little mermaid
+Aida
 Shrek the Musical|shrek
 SpongeBob SquarePants|spongebob
 Back to the Future|back to the future: the musical
@@ -926,12 +927,21 @@ Sunday in the Park with George
 A Little Night Music
 Follies
 Carousel
+Annie Get Your Gun
 Kiss Me, Kate|kiss me kate
 Anything Goes
 42nd Street
+Assassins
+Passion
+Starlight Express
+Sunset Boulevard|sunset blvd
 Bye Bye Birdie
 Damn Yankees
 Man of La Mancha
+Camelot
+Brigadoon
+How to Succeed in Business Without Really Trying|how to succeed
+The Pajama Game|pajama game
 Pippin
 The Wiz|wiz
 Dreamgirls
@@ -960,16 +970,6 @@ Seussical
 Titanic
 Ragtime
 Show Boat|showboat
-Aida
-Annie Get Your Gun
-Assassins
-Passion
-Starlight Express
-Sunset Boulevard|sunset blvd
-Camelot
-Brigadoon
-How to Succeed in Business Without Really Trying|how to succeed
-The Pajama Game|pajama game
 Purlie
 Ain't Misbehavin'|aint misbehavin
 Sophisticated Ladies
@@ -1860,6 +1860,12 @@ Sword and Scale
 Morning Brew Daily
 The Dan Le Batard Show|dan le batard|le batard
 The Pat McAfee Show|pat mcafee
+The Dan Bongino Show|dan bongino show
+The Megyn Kelly Show|megyn kelly show
+The Tucker Carlson Show|tucker carlson show
+The Rachel Maddow Show
+The Ezra Klein Show|ezra klein show
+Hard Fork
 The Herd|colin cowherd|the herd with colin cowherd
 First Take
 Club Shay Shay
@@ -1874,6 +1880,10 @@ The Ringer NFL Show|ringer
 Around the NFL
 Talk Tuah
 Unlocking Us|brene brown
+Dare to Lead
+Oprah's Super Soul|super soul|super soul conversations
+The School of Greatness|school of greatness
+Impact Theory
 Ologies
 Stuff You Missed in History Class
 Science Vs
@@ -1901,16 +1911,6 @@ Small Town Murder
 And That's Why We Drink|and thats why we drink
 Pod Meets World
 Fly on the Wall
-The Dan Bongino Show|dan bongino show
-The Megyn Kelly Show|megyn kelly show
-The Tucker Carlson Show|tucker carlson show
-The Rachel Maddow Show
-The Ezra Klein Show|ezra klein show
-Hard Fork
-Dare to Lead
-Oprah's Super Soul|super soul|super soul conversations
-The School of Greatness|school of greatness
-Impact Theory
 Rich Dad Radio Show
 Masters of Scale
 The Prof G Pod|prof g
@@ -2572,6 +2572,7 @@ Blue's Clues|blues clues
 Barney & Friends|barney
 Teletubbies
 Mister Rogers' Neighborhood|mister rogers|mr rogers
+Blue's Clues & You!|blues clues and you
 Thomas & Friends|thomas the tank engine|thomas
 Ms. Rachel|ms rachel|miss rachel
 Blippi
@@ -2604,6 +2605,7 @@ The Big Comfy Couch|big comfy couch
 Zoboomafoo
 Between the Lions
 Reading Rainbow
+Wishbone
 Dinosaur Train
 Sid the Science Kid
 WordGirl
@@ -2655,6 +2657,7 @@ Cory Carson|go go cory carson
 Llama Llama
 Stinky & Dirty|stinky and dirty
 Mighty Express
+Sesame Street Mecha Builders|mecha builders
 Chip and Potato
 True and the Rainbow Kingdom
 Molly of Denali
@@ -2672,11 +2675,6 @@ Sagwa|sagwa, the chinese siamese cat
 Jay Jay the Jet Plane|jay jay
 Veggie Tales|veggietales
 The Magic School Bus|magic school bus
-Lazy Town|lazytown
-Postman Pat
-Fireman Sam
-Blue's Clues & You!|blues clues and you
-Wishbone
 WordWorld|wordworld
 The Cat in the Hat Knows a Lot About That!|cat in the hat knows a lot about that
 Ready Jet Go!|ready jet go
@@ -2685,6 +2683,9 @@ Xavier Riddle and the Secret Museum|xavier riddle
 Rosie's Rules|rosies rules
 Work It Out Wombats!|work it out wombats
 Lyla in the Loop
+Lazy Town|lazytown
+Postman Pat
+Fireman Sam
 Carl the Collector
 Shining Time Station
 Theodore Tugboat
@@ -2755,7 +2756,6 @@ If You Give a Mouse a Cookie
 Pete the Cat
 Bug Diaries
 Esme & Roy|esme and roy
-Sesame Street Mecha Builders|mecha builders
 The Not-Too-Late Show with Elmo
 Fraggle Rock
 Fraggle Rock: Back to the Rock
@@ -2856,6 +2856,8 @@ Ginger & the Vegesaurs|vegesaurs
 """, ['Name a TV show for toddlers and preschoolers'], TV_)
 simple('sportsmovie', """
 Rocky
+Rocky II|rocky 2
+Rocky III|rocky 3
 Remember the Titans
 Rudy
 The Sandlot|sandlot
@@ -2951,7 +2953,14 @@ Trouble with the Curve
 The Way Back|way back
 Bleed for This
 Rocky IV|rocky 4
+Rocky V|rocky 5
+Rocky Balboa
 Creed II|creed 2
+Creed III|creed 3
+The Hurricane|hurricane
+Real Steel
+Never Back Down
+The Karate Kid Part II|karate kid 2
 Challengers
 The Iron Claw|iron claw
 The Wrestler|wrestler
@@ -2964,15 +2973,6 @@ Kingpin
 Eddie the Eagle
 Cars
 Unnecessary Roughness
-Rocky II|rocky 2
-Rocky III|rocky 3
-Rocky V|rocky 5
-Rocky Balboa
-Creed III|creed 3
-The Hurricane|hurricane
-Real Steel
-Never Back Down
-The Karate Kid Part II|karate kid 2
 The Karate Kid Part III
 The Next Karate Kid
 Karate Kid: Legends|karate kid legends
@@ -2989,13 +2989,17 @@ The Pride of the Yankees|pride of the yankees
 Cobb
 The Babe|babe
 Mr. Baseball|mr baseball
+Miracle in Lane 2
 Fever Pitch
+Happy Gilmore 2
+Caddyshack II
 Summer Catch
 The Scout|scout
 Bang the Drum Slowly
 Sugar
 Everybody Wants Some!!|everybody wants some
 The Perfect Game
+The Longest Yard 1974|the longest yard (1974)
 Space Jam: A New Legacy|space jam 2
 Above the Rim
 Teen Wolf
@@ -3029,6 +3033,7 @@ Knute Rockne, All American|knute rockne all american
 Horse Feathers
 The Freshman|freshman
 Semi-Tough|semi tough
+Air Bud: Golden Receiver|air bud golden receiver
 Brian Banks
 American Underdog
 80 for Brady|eighty for brady
@@ -3049,8 +3054,6 @@ Personal Best
 Running Brave
 Brittany Runs a Marathon
 The Loneliness of the Long Distance Runner
-Caddyshack II
-Happy Gilmore 2
 The Legend of Bagger Vance|legend of bagger vance
 The Greatest Game Ever Played|greatest game ever played
 Seven Days in Utopia
@@ -3192,7 +3195,6 @@ Believe in Me
 Double Teamed
 Full-Court Miracle|full court miracle
 Motocrossed
-Miracle in Lane 2
 Going to the Mat
 Right on Track
 Go Figure
@@ -3201,10 +3203,8 @@ Eddie's Million Dollar Cook-Off|eddies million dollar cook off
 Rise
 The Underdoggs|underdoggs
 Home Team
-The Longest Yard 1974|the longest yard (1974)
 The Comebacks|comebacks
 The Garbage Picking Field Goal Kicking Philadelphia Phenomenon
-Air Bud: Golden Receiver|air bud golden receiver
 MVP: Most Valuable Primate|most valuable primate
 Ed
 Gus
@@ -3427,6 +3427,9 @@ My Big Fat Greek Wedding
 Serendipity
 While You Were Sleeping
 Four Weddings and a Funeral
+Bridget Jones: The Edge of Reason|edge of reason
+Bridget Jones's Baby|bridget jones baby
+Bridget Jones: Mad About the Boy|mad about the boy
 Jerry Maguire
 As Good as It Gets
 Something's Gotta Give|somethings gotta give
@@ -3468,6 +3471,7 @@ The Wedding Date|wedding date
 Made of Honor
 What Happens in Vegas
 About Time
+Blended
 Isn't It Romantic|isnt it romantic
 Palm Springs
 Long Shot
@@ -3490,6 +3494,7 @@ Last Holiday
 Win a Date with Tad Hamilton|win a date with tad hamilton!
 Chasing Liberty
 Monster-in-Law|monster in law
+The Back-up Plan|the backup plan
 The Prince & Me|prince and me
 Sabrina
 French Kiss
@@ -3514,17 +3519,6 @@ Red, White & Royal Blue|red white and royal blue
 Purple Hearts
 Your Place or Mine
 Shotgun Wedding
-No Hard Feelings
-Bros
-Fire Island
-The Hating Game|hating game
-Holidate
-Love Hard
-Bridget Jones: The Edge of Reason|edge of reason
-Bridget Jones's Baby|bridget jones baby
-Bridget Jones: Mad About the Boy|mad about the boy
-Blended
-The Back-up Plan|the backup plan
 Second Act
 This Means War
 Home Again
@@ -3533,6 +3527,12 @@ Killers
 One for the Money
 My Big Fat Greek Wedding 2
 Someone Great
+No Hard Feelings
+Bros
+Fire Island
+The Hating Game|hating game
+The Holiday Calendar
+Holidate
 Love, Rosie|love rosie
 Rye Lane
 Bridesmaids
@@ -3558,6 +3558,7 @@ Love & Basketball|love and basketball
 Think Like a Man Too
 About Last Night
 Just Wright
+Love Hard
 The Photograph|photograph
 Breakfast at Tiffany's|breakfast at tiffanys
 The Philadelphia Story|philadelphia story
@@ -3690,7 +3691,6 @@ A Christmas Prince|christmas prince
 The Princess Switch|princess switch
 The Knight Before Christmas
 Let It Snow
-The Holiday Calendar
 Christmas Inheritance
 Beautiful Disaster
 Find Me Falling
@@ -3816,6 +3816,8 @@ Busch|busch light
 Natural Light|natty light|natty
 Coors|coors banquet
 Miller High Life|high life
+Miller Genuine Draft|mgd
+Corona Light
 Keystone Light|keystone
 Sierra Nevada
 Dogfish Head
@@ -3877,9 +3879,17 @@ Victoria
 Sol
 Bohemia
 Negra Modelo
+Estrella Jalisco
+Carta Blanca
 Genesee|genny
 Narragansett
 Lone Star
+Bud Light Platinum|platinum
+Budweiser Select|bud select
+Budweiser Budvar|budvar|czechvar
+Heineken 0.0|heineken zero
+Corona Premier
+Bud Light Lime
 Pearl
 Olympia
 Hamm's|hamms
@@ -3904,10 +3914,6 @@ The Veil|veil
 Triple Crossing
 Vasen
 Athletic|athletic brewing
-Miller Genuine Draft|mgd
-Corona Light
-Estrella Jalisco
-Carta Blanca
 St. Pauli Girl|st pauli girl
 Warsteiner
 Bitburger
@@ -3921,7 +3927,6 @@ Hacker-Pschorr|hacker pschorr
 Löwenbräu|lowenbrau
 Krombacher
 Radeberger
-Budweiser Budvar|budvar|czechvar
 Staropramen
 Kozel
 Moretti|birra moretti
@@ -4040,11 +4045,6 @@ Rhinegeist
 Christian Moerlein
 Hudepohl
 Little Kings
-Corona Premier
-Bud Light Lime
-Budweiser Select|bud select
-Bud Light Platinum|platinum
-Heineken 0.0|heineken zero
 Miller64|miller 64
 Select 55
 Utica Club
@@ -4374,6 +4374,7 @@ SpringHill Suites
 TownePlace Suites
 Staybridge Suites
 Candlewood Suites
+Hyatt Regency
 Hyatt Place
 Hyatt House
 Aloft
@@ -4391,6 +4392,7 @@ Pullman
 Shangri-La|shangri la
 Hard Rock Hotel|hard rock
 Ace Hotel|ace
+Radisson Blu
 Graduate Hotels|graduate
 Sonesta
 Microtel
@@ -4405,15 +4407,6 @@ Rodeway Inn
 Budget Inn
 Scottish Inns
 Tru|tru by hilton
-Canopy
-Curio
-Conrad
-Park Hyatt
-Grand Hyatt
-Andaz
-Thompson
-1 Hotel|1 hotels
-The Jefferson|jefferson
 Clarion
 Cambria
 Wingate|wingate by wyndham
@@ -4427,15 +4420,22 @@ Luxury Collection|the luxury collection
 Edition|the edition
 Gaylord|gaylord hotels|gaylord opryland
 Delta Hotels|delta
+Canopy
+Curio
+Conrad
 Signia
-Hyatt Regency
+Park Hyatt
+Grand Hyatt
+Andaz
+Thompson
 Miraval
 Raffles
 Swissôtel|swissotel
 Mövenpick|movenpick
 Accor
-Radisson Blu
 Park Inn
+1 Hotel|1 hotels
+The Jefferson|jefferson
 Park Plaza
 The Standard|standard
 Nobu Hotel|nobu
@@ -4595,14 +4595,14 @@ Lubriderm
 Old Spice
 Axe
 Gillette
+Skkn
+Tom Ford|tom ford beauty
+YSL|yves saint laurent
 Schick
 Harry's|harrys
 Dollar Shave Club
 Billie
 Native
-Skkn
-Tom Ford|tom ford beauty
-YSL|yves saint laurent
 Giorgio Armani|armani beauty|armani
 Guerlain
 Givenchy
@@ -4657,6 +4657,7 @@ Dr. Hauschka|dr hauschka
 Bioré|biore
 St. Ives|st ives
 Simple
+Garnier Fructis|fructis
 Stridex
 Oxy
 Differin
@@ -4723,7 +4724,6 @@ Dove Men+care|dove men
 Speed Stick
 Right Guard
 Tom's of Maine|toms of maine
-Garnier Fructis|fructis
 Kérastase|kerastase
 Briogeo
 Amika
@@ -5147,6 +5147,7 @@ Maybach
 Stuart Weitzman
 Diane von Furstenberg|dvf
 Donna Karan|dkny
+Ralph Lauren Purple Label|purple label
 Kiton
 Canali
 Dsquared2|dsquared
@@ -5309,7 +5310,6 @@ Isaia
 Cesare Attolini|attolini
 Stefano Ricci
 Zilli
-Ralph Lauren Purple Label|purple label
 Pagani
 Koenigsegg
 Range Rover|land rover

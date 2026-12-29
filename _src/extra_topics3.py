@@ -347,12 +347,14 @@ Peanut butter and banana|elvis sandwich|elvis
 Crab cake sandwich|soft shell crab sandwich
 Cucumber sandwich|tea sandwich
 Patty melt
+Grilled chicken sandwich
 Muffuletta
 Fluffernutter
 Croque monsieur
 Bologna|baloney
 Caprese|caprese sandwich
 Falafel
+Pita|pita sandwich
 Torta
 Shawarma|doner kebab|chicken shawarma
 Rachel
@@ -367,6 +369,11 @@ Spam sandwich|spam
 Bacon butty|bacon sandwich
 Arepa
 Cemita
+Turkey Burger
+Turkey Reuben
+Chicken Club
+Turkey Melt
+Turkey Avocado
 Pan bagnat
 Chivito
 Biscuit sandwich|chicken biscuit|sausage biscuit|ham biscuit
@@ -375,6 +382,7 @@ Croissant sandwich|croissanwich
 Ice cream sandwich
 Open-faced sandwich|open faced
 Thanksgiving leftover sandwich|gobbler|pilgrim|thanksgiving sandwich|the bobbie
+Roast Beef Po' Boy|roast beef po boy
 Meatloaf sandwich
 Chicken cheesesteak
 Roast pork sandwich|roast pork
@@ -406,11 +414,6 @@ Half-smoke|half smoke
 Sailor sandwich|sailor
 Chicken cutlet|chicken cutlet sandwich
 Eggplant parm
-Veal parm
-Pork roll, egg and cheese|taylor ham egg and cheese|pork roll egg and cheese
-Scrapple sandwich
-Grilled chicken sandwich
-Pita|pita sandwich
 Peanut butter|peanut butter sandwich
 Croque madame
 Jambon-beurre|jambon beurre
@@ -418,6 +421,9 @@ Mortadella sandwich|mortadella
 Pambazo
 Pan con lechón|pan con lechon
 Frita|frita cubana
+Veal parm
+Pork roll, egg and cheese|taylor ham egg and cheese|pork roll egg and cheese
+Scrapple sandwich
 Bombay sandwich
 Kati roll|kathi roll
 Tamago sando|egg sando
@@ -446,8 +452,6 @@ Fried green tomato BLT|fried green tomato sandwich
 Hot chicken sandwich|nashville hot chicken sandwich
 BBQ sandwich|barbecue sandwich|chopped bbq
 Pulled chicken
-Turkey Avocado
-Turkey Melt
 Hot turkey sandwich|open-faced turkey
 Hot roast beef sandwich|beef manhattan
 Steak bomb
@@ -476,7 +480,6 @@ Triple Decker
 Melt
 Hot ham and cheese
 Hot pastrami
-Turkey Reuben
 Zep
 Wedge
 Spuckie
@@ -493,13 +496,10 @@ Mitraillette
 Prawn Sandwich|prawn mayo
 Egg and cress|egg mayo
 Blta
-Chicken Club
-Turkey Burger
 Salmon Sandwich|salmon burger
 Shrimp roll
 Crab roll
 Oyster Loaf|peacemaker
-Roast Beef Po' Boy|roast beef po boy
 """, ['Name a kind of sandwich'], FOOD)
 simple('soup', """
 Chicken noodle|noodle|noodles
@@ -581,19 +581,24 @@ Matzo ball
 Lobster bisque|bisque
 Black bean
 Hot and sour
+Tomato rice
+Tomato basil
 Borscht
 Corn chowder|corn
 Carrot ginger|carrot
+Chili verde|green chili|pork green chili
 Pumpkin soup|pumpkin
 Cauliflower soup|cauliflower
 Cream of asparagus|asparagus|asparagus soup
 Cream of celery|celery
+Tomato Bisque
 Stuffed pepper soup
 Lasagna soup
 Peanut soup|virginia peanut soup
 Oyster stew
 Udon
 Chicken and rice
+Carrot soup
 Pozole
 Tom yum
 Menudo
@@ -613,6 +618,7 @@ Turtle soup|mock turtle soup
 Scotch broth
 Cock-a-leekie|cock a leekie
 Sopa de lima
+Tonkotsu
 Ajiaco
 Callaloo
 Pepper pot|pepperpot
@@ -628,6 +634,7 @@ Shchi
 Solyanka
 Zurek
 Snert
+Waterzooi
 Cullen skink
 Booyah
 Senate bean soup
@@ -639,9 +646,6 @@ Bird's nest soup|birds nest soup
 Shark fin soup
 Kubbeh soup|kubbeh
 Yemenite soup|marak temani
-Tomato Bisque
-Carrot soup
-Tonkotsu
 Seolleongtang
 Samgyetang
 Doenjang jjigae
@@ -678,7 +682,6 @@ Garbure
 Pea and Ham|ham and pea
 15 bean soup|bean and bacon
 Turkey chili
-Chili verde|green chili|pork green chili
 Cream of Spinach
 Zucchini soup
 Parsnip soup
@@ -715,7 +718,6 @@ Liver Dumpling Soup
 Kartoffelsuppe|german potato soup
 Gulaschsuppe
 Frittatensuppe|pancake soup
-Waterzooi
 Yellow pea soup|ärtsoppa|artsoppa
 Fiskesuppe|norwegian fish soup
 Lohikeitto|salmon soup
@@ -729,8 +731,6 @@ Sausage and kale|kale soup|portuguese kale soup
 Ravioli Soup
 Chicken vegetable
 Chicken and Stars|chicken & stars
-Tomato basil
-Tomato rice
 Roasted red pepper|red pepper soup
 Barley soup
 Quinoa Soup
@@ -1006,8 +1006,10 @@ Witch hazel
 Hazel|hazelnut
 Almond
 Cashew
+Willow oak
 Macadamia
 Brazil nut
+Cedar of Lebanon|lebanon cedar
 Neem
 Sandalwood
 Ebony
@@ -1022,6 +1024,7 @@ Blue spruce|colorado blue spruce
 Norway spruce
 Sitka spruce
 White pine|eastern white pine
+Chestnut Oak
 Ponderosa pine|ponderosa
 Loblolly pine|loblolly
 Longleaf pine
@@ -1047,8 +1050,6 @@ Bur oak
 Black oak
 Post oak
 Water oak
-Willow oak
-Chestnut Oak
 English oak
 Sugar maple
 Red maple
@@ -1124,7 +1125,6 @@ Coast redwood
 Hinoki|hinoki cypress
 Sugi|japanese cedar|cryptomeria
 Deodar|deodar cedar
-Cedar of Lebanon|lebanon cedar
 Atlas cedar
 Incense cedar
 Alaska Cedar|yellow cedar
@@ -1275,10 +1275,18 @@ Kissing bug|assassin bug
 Water strider
 Damselfly
 Lacewing
+Hornet Moth
 Antlion|doodlebug
 Stonefly
 Caddisfly
 Leaf insect
+Maggot
+Grub
+Army ant
+Leafcutter ant|leaf cutter ant
+Bullet ant
+Mason bee
+Sweat bee
 Mole cricket
 Camel cricket|cave cricket
 Sawfly
@@ -1292,13 +1300,6 @@ Glowworm
 Tarantula hawk
 Velvet ant|cow killer
 Cicada killer
-Maggot
-Grub
-Army ant
-Leafcutter ant|leaf cutter ant
-Bullet ant
-Mason bee
-Sweat bee
 Black fly|blackfly
 Sand fly
 Hoverfly|hover fly
@@ -1403,7 +1404,6 @@ Leafcutter bee
 Cuckoo wasp
 Potter wasp
 Spider wasp
-Hornet Moth
 """, ['Name an insect'], MIX)
 simple('dino', """
 T. rex|tyrannosaurus rex|tyrannosaurus|t rex|trex|sharptooth|sharp tooth

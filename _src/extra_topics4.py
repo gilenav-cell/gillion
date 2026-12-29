@@ -83,9 +83,11 @@ Smith's|smiths
 Fry's|frys
 QFC|qfc
 Dillons
+City Market
 Food 4 Less|food for less
 Pick 'n Save|pick n save
 Mariano's|marianos
+Star Market
 Schnucks
 Dierbergs
 Brookshire's|brookshires
@@ -128,6 +130,13 @@ A&P|a and p
 Waldbaum's|waldbaums
 Grand Union
 Redner's|redners
+D'Agostino|dagostino
+Associated
+Food Emporium
+Nob Hill
+Save Mart
+FoodMaxx|food maxx
+Andronico's
 Bottom Dollar
 Harveys
 Rouses
@@ -143,15 +152,6 @@ Sobeys
 Carrefour
 Woolworths
 Coles
-City Market
-Star Market
-D'Agostino|dagostino
-Associated
-Food Emporium
-Nob Hill
-Save Mart
-FoodMaxx|food maxx
-Andronico's
 Berkeley Bowl
 Mother's Market
 Pavilions
@@ -458,6 +458,7 @@ Scylla
 Charybdis
 Typhon
 Cockatrice
+Brownie
 Wyvern
 Ouroboros
 Quetzalcoatl|feathered serpent
@@ -468,6 +469,7 @@ Snallygaster
 Squonk
 Bunyip
 Yowie
+Drop bear
 Aswang
 Nian
 Jiangshi|hopping vampire
@@ -483,7 +485,6 @@ Kobold
 Halfling|hobbit
 Ent|treant
 Balrog
-Brownie
 Wyrm
 Skeleton
 Norn
@@ -514,6 +515,7 @@ Rakshasa
 Asura
 Yaksha
 Apsara
+Siren Head
 Gandharva
 Makara
 Vetala
@@ -552,7 +554,6 @@ Diwata
 Pontianak|kuntilanak
 Penanggalan
 Orang Pendek
-Drop bear
 Rainbow Serpent
 Taniwha
 Menehune
@@ -690,7 +691,6 @@ Tulpa
 Doppelgänger|doppelganger
 Shadow person|shadow people|hat man
 Black-eyed children|black eyed kids
-Siren Head
 Rake|the rake
 Bloody Mary
 Grey Alien|greys|gray aliens|little green men
@@ -827,8 +827,10 @@ Biscoff
 Famous Amos
 Do-si-dos|do si dos
 Trefoils|trefoil
+Lemon-ups
 Lorna Doone
 Linzer
+Peanut Butter Cup Cookie
 Snowball|wedding cookie|mexican wedding cookie|italian wedding cookies|russian tea cakes|wedding cookies|mexican wedding cookies
 Pizzelle
 Madeleine
@@ -868,6 +870,10 @@ Bourbon biscuit
 Jaffa Cakes|jaffa cake
 Tuile
 Pignoli
+Palmier|elephant ear
+Langue de chat|cat's tongue
+Sablé|sable
+Speculoos|speculaas
 Cuccidati
 Polvorones
 Kourabiedes
@@ -876,23 +882,12 @@ Lebkuchen
 Zimtsterne
 Vanillekipferl
 Krumkake
+Pepparkakor
 Rosettes|rosette
+Fattigmann
 Sandbakkels
 Kolaczki|kolacky
 Chrusciki|angel wings
-Benne wafers
-Moravian cookies|moravian spice
-Hermits|hermit
-Haystacks
-Cranberry orange|cranberry white chocolate
-Grasshopper
-Lemon-ups
-Palmier|elephant ear
-Langue de chat|cat's tongue
-Sablé|sable
-Speculoos|speculaas
-Pepparkakor
-Fattigmann
 Biscochitos|bizcochitos
 Galletas Marías|maria cookies|marie biscuit
 Grandma's cookies|grandmas
@@ -901,7 +896,12 @@ Pinwheels
 Double Stuf Oreo|double stuf|double stuffed oreo
 SnackWell's|snackwells|devil's food cookie cakes
 Tate's|tates
-Peanut Butter Cup Cookie
+Benne wafers
+Moravian cookies|moravian spice
+Hermits|hermit
+Haystacks
+Cranberry orange|cranberry white chocolate
+Grasshopper
 Orange Cookie
 Pumpkin chocolate chip
 Carrot Cake Cookie
@@ -1104,7 +1104,14 @@ Big Daddy Kane
 Kool Moe Dee
 Grandmaster Flash
 Kurtis Blow
+Melle Mel
+Afrika Bambaataa|bambaataa
+The Sugarhill Gang|sugarhill gang
+Run-DMC|run dmc
+Eric B. & Rakim|eric b and rakim
+Doug E. Fresh|doug e fresh
 Biz Markie
+Kool G Rap
 Tone Loc
 Nate Dogg
 E-40|e 40
@@ -1133,6 +1140,10 @@ Remy Ma
 Foxy Brown
 Da Brat
 MC Lyte
+Salt-N-Pepa|salt n pepa
+Monie Love
+Roxanne Shante|roxanne shanté
+Heavy D
 Central Cee
 Stormzy
 Skepta
@@ -1176,17 +1187,6 @@ Sheck Wes
 Blueface
 Hopsin
 MC Ren
-Melle Mel
-Afrika Bambaataa|bambaataa
-The Sugarhill Gang|sugarhill gang
-Run-DMC|run dmc
-Eric B. & Rakim|eric b and rakim
-Doug E. Fresh|doug e fresh
-Kool G Rap
-Salt-N-Pepa|salt n pepa
-Monie Love
-Roxanne Shante|roxanne shanté
-Heavy D
 Kid 'n Play|kid n play
 DJ Jazzy Jeff & the Fresh Prince
 Fat Boys
@@ -2340,6 +2340,8 @@ Menudo
 Gordita
 Sope
 Chile relleno
+Salsa macha
+Salsa roja|red salsa
 Lengua|tacos de lengua
 Cochinita pibil|pibil
 Carne guisada
@@ -2350,6 +2352,7 @@ Tlayuda
 Huarache
 Machaca
 Aguachile
+Carne asada fries
 Camarones a la diabla|camarones
 Chiles en nogada
 Enfrijoladas
@@ -2405,15 +2408,15 @@ Chapulines
 Huitlacoche
 Poc chuc
 Sopa de lima
-Rosca de reyes
-Pan de muerto
-Mazapan
-Pulparindo
 Suadero
 Bistec|bistec ranchero
 Arrachera
 Tampiqueña|carne a la tampiqueña
 Discada
+Rosca de reyes
+Pan de muerto
+Mazapan
+Pulparindo
 Cabrito
 Consomé|consome
 Camarones al mojo de ajo|mojo de ajo
@@ -2437,8 +2440,6 @@ Caldo de camarón|caldo de mariscos|siete mares|caldo de siete mares
 Oaxaca cheese|quesillo|queso oaxaca
 Panela
 Asadero
-Salsa roja|red salsa
-Salsa macha
 Chipotle|chipotle salsa|chipotles in adobo
 Habanero|habanero salsa
 Serrano
@@ -2453,7 +2454,6 @@ Breakfast tacos
 Wet burrito|smothered burrito|burrito mojado
 California burrito
 Mission burrito
-Carne asada fries
 Puffy tacos|puffy taco
 Tacos dorados
 Tacos de canasta|basket tacos
@@ -2849,6 +2849,8 @@ Extremely Loud & Incredibly Close|extremely loud and incredibly close
 Toy Story 5
 Road to Perdition
 Bridge of Spies
+Toy Story That Time Forgot
+Toy Story of Terror!|toy story of terror
 A Man Called Otto|man called otto
 Angels & Demons|angels and demons
 Saving Mr. Banks|saving mr banks
@@ -2885,16 +2887,14 @@ Every Time We Say Goodbye
 He Knows You're Alone|he knows youre alone
 Mazes and Monsters
 Radio Flyer
-The Phoenician Scheme|phoenician scheme
 The Simpsons Movie|simpsons movie
+Borat Subsequent Moviefilm|borat 2
+The Phoenician Scheme|phoenician scheme
+Freaky Tales
 Cars
 Elvis Has Left the Building
-Borat Subsequent Moviefilm|borat 2
 The David S. Pumpkins Halloween Special|david s pumpkins
-Toy Story of Terror!|toy story of terror
-Toy Story That Time Forgot
 Magnificent Desolation: Walking on the Moon 3D|magnificent desolation
-Freaky Tales
 The Celluloid Closet|celluloid closet
 Return with Honor
 Shooting War
@@ -3402,6 +3402,8 @@ Takis
 Funyuns
 Goldfish
 Cheez-It|cheez its|cheezits
+Pretzels
+Popcorn
 Ritz|ritz crackers|ritz bits
 Wheat Thins
 Triscuit|triscuits
@@ -3462,6 +3464,13 @@ Popcorners
 Veggie Straws
 Chex Mix
 Combos
+Cheez Doodles|cheese doodles
+Cheese puffs|cheese balls|utz cheese balls
+Pork rinds|chicharrones
+Tortilla chips
+Corn chips
+Potato chips
+Pita chips
 Baked Lay's|baked lays
 Hot Cheetos|flamin hot cheetos
 Cool Ranch Doritos|cool ranch|ranch|doritos cool ranch
@@ -3469,7 +3478,11 @@ Lay's Stax|stax
 Old Dutch
 Snyder's|snyders
 Rold Gold
+Doritos Dinamita|dinamita
+Cheetos Puffs
+Ruffles Queso
 Garden of Eatin'|garden of eatin
+Tostitos Scoops|scoops
 Golden Flake
 Better Made
 Grippo's|grippos
@@ -3478,6 +3491,7 @@ Middleswarth
 Charles Chips
 Tom's|toms
 Uncle Ray's|uncle rays
+Kettle chips|kettle-cooked chips
 Tim's Cascade|tims
 Boulder Canyon
 Deep River
@@ -3512,10 +3526,21 @@ Mary's Gone Crackers
 Simple Mills
 Lundberg
 Gibble's|gibbles
+Good's|goods
+Hawaiian|hawaiian kettle chips
 Wachusett
 Humpty Dumpty
 Hawaiian Kettle Style|hawaiian chips
 Maui Style
+Wavy Lays|lay's wavy
+Nacho Cheese Doritos|nacho cheese
+3d Doritos|doritos 3d
+Way Better
+Have'a|havea corn chips
+Donkey|donkey chips
+Crujitos
+Totis
+Turbos
 Lesser Evil
 Tayto
 Smith's|smiths
@@ -3531,30 +3556,6 @@ Haldiram's|haldirams
 Bamba
 Bissli
 Osem
-Pretzels
-Popcorn
-Cheez Doodles|cheese doodles
-Cheese puffs|cheese balls|utz cheese balls
-Pork rinds|chicharrones
-Tortilla chips
-Corn chips
-Potato chips
-Pita chips
-Good's|goods
-Hawaiian|hawaiian kettle chips
-Wavy Lays|lay's wavy
-Cheetos Puffs
-Nacho Cheese Doritos|nacho cheese
-Doritos Dinamita|dinamita
-3d Doritos|doritos 3d
-Tostitos Scoops|scoops
-Way Better
-Have'a|havea corn chips
-Donkey|donkey chips
-Ruffles Queso
-Crujitos
-Totis
-Turbos
 Dipsy Doodles
 Jax
 O-Ke-Doke|okedoke
@@ -3648,7 +3649,6 @@ O'Grady's|ogradys
 Doo Dads|doo-dads
 Pizzarias
 Ridged Chips|ripples
-Kettle chips|kettle-cooked chips
 Salt and vinegar|salt & vinegar
 Sour cream and onion|sour cream & onion
 Barbecue|bbq chips|bbq
@@ -3872,6 +3872,7 @@ Brenda Lee
 Connie Smith
 Dottie West|west
 Lynn Anderson
+Hank Williams III|hank 3
 Jeannie C. Riley|jeannie c riley
 Bobbie Gentry|gentry
 Jeannie Seely
@@ -3960,7 +3961,6 @@ Sons of the Pioneers
 The Bellamy Brothers|bellamy brothers
 The Gatlin Brothers|larry gatlin|gatlin brothers
 The Marshall Tucker Band|marshall tucker band
-Hank Williams III|hank 3
 David Allan Coe|coe
 Johnny Paycheck|paycheck
 Jerry Reed
@@ -4792,6 +4792,9 @@ Iron Chef
 Undercover Boss
 So You Think You Can Dance
 The X Factor|x factor
+MasterChef Junior
+Iron Chef America
+Cutthroat Kitchen
 Making the Band
 Lip Sync Battle
 Ink Master
@@ -4868,16 +4871,13 @@ Claim to Fame
 Special Forces|special forces: world's toughest test
 Beat Bobby Flay
 Guy's Grocery Games|guys grocery games
-Worst Cooks in America
-Restaurant: Impossible|restaurant impossible
-MasterChef Junior
-Iron Chef America
-Cutthroat Kitchen
 Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
 Halloween Wars
+Worst Cooks in America
 Jersey Shore: Family Vacation
 The City|city
 Siesta Key
+Restaurant: Impossible|restaurant impossible
 Made
 True Life
 Next
@@ -4888,14 +4888,21 @@ Viva La Bam
 Wildboyz
 Rob Dyrdek's Fantasy Factory|fantasy factory
 Ridiculousness
+Top Chef: Just Desserts
+Shark Tank India
+Top Chef Masters
 Kourtney and Khloe Take Miami
 Life of Kylie
 The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
 The Real Housewives of Atlanta|real housewives of atlanta|rhoa
 The Real Housewives of New Jersey|rhonj
+MasterChef Australia
 The Real Housewives of New York City|rhony
+RuPaul's Drag Race All Stars|drag race all stars
 The Real Housewives of Orange County|rhoc
+Married at First Sight Australia
 The Real Housewives of Salt Lake City|rhoslc
+The Apprentice UK
 The Real Housewives of Potomac|rhop
 The Real Housewives of Miami
 The Real Housewives of Dallas
@@ -4904,6 +4911,7 @@ Winter House
 Flipping Out
 The Valley|valley
 Buying Beverly Hills
+The Traitors UK
 Owning Manhattan
 Dating Around
 Sexy Beasts
@@ -4941,6 +4949,7 @@ House Hunters International
 Windy City Rehab
 Rehab Addict
 Tiny House Hunters|tiny house nation
+Rock of Love Bus
 Beachfront Bargain Hunt
 My Lottery Dream Home
 Celebrity IOU
@@ -4989,7 +4998,6 @@ The Grand Tour|grand tour
 Average Joe
 Who Wants to Marry a Multi-Millionaire?|who wants to marry a multi-millionaire
 The Littlest Groom
-Rock of Love Bus
 Charm School
 Daisy of Love
 Real Chance of Love
@@ -5024,7 +5032,6 @@ The Four|the four: battle for stardom
 World of Dance
 America's Best Dance Crew|americas best dance crew|abdc
 Abby's Ultimate Dance Competition
-RuPaul's Drag Race All Stars|drag race all stars
 The Boulet Brothers' Dragula|dragula
 Legendary
 We're Here|were here
@@ -5033,14 +5040,9 @@ The Glee Project|glee project
 Last Comic Standing
 The Next Food Network Star|food network star
 The Next Iron Chef|next iron chef
-Top Chef Masters
-Top Chef: Just Desserts
 The Taste|taste
-MasterChef Australia
 My Kitchen Rules
 The Block|block
-Married at First Sight Australia
-The Traitors UK
 I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
 Celebrity Big Brother
 Strictly Come Dancing|strictly
@@ -5053,7 +5055,6 @@ Geordie Shore
 Come Dine with Me
 First Dates
 Take Me Out
-The Apprentice UK
 Dragons' Den|dragons den
 Race Across the World
 Taskmaster
@@ -5116,7 +5117,6 @@ Bigg Boss
 Roadies|mtv roadies
 Splitsvilla
 Indian Idol
-Shark Tank India
 Gran Hermano
 La Casa de los Famosos
 Acapulco Shore
@@ -5590,6 +5590,9 @@ Cranberry relish|relish
 Butternut squash soup|soup
 Jello salad|ambrosia|jello|jell-o salad
 Biscuits
+Butternut squash|squash
+Broccoli casserole|broccoli rice casserole
+Cornbread dressing
 Pumpkin bread
 Pumpkin roll
 Wild rice
@@ -5616,10 +5619,6 @@ Succotash
 Giblet gravy|giblets
 Creamed onions|pearl onions
 Oyster dressing|oyster stuffing
-Mincemeat pie|mince pie
-Butternut squash|squash
-Broccoli casserole|broccoli rice casserole
-Cornbread dressing
 Sausage stuffing
 Cranberry salad
 Roasted potatoes
@@ -5634,6 +5633,7 @@ Parker House rolls
 Sweet Potato Biscuits
 Cherry pie
 Bread pudding
+Mincemeat pie|mince pie
 Chess pie
 Buttermilk pie
 Sweet potato soufflé|sweet potato souffle
@@ -5937,6 +5937,7 @@ The Spencer Davis Group|spencer davis group
 Manfred Mann
 Procol Harum
 The Moody Blues|moody blues
+Eagles of Death Metal
 Traffic
 Blind Faith
 Free
@@ -6343,7 +6344,6 @@ Band of Horses
 The Raconteurs|raconteurs
 The Dead Weather|dead weather
 Kyuss
-Eagles of Death Metal
 Them Crooked Vultures
 Temple of the Dog
 Mad Season
@@ -6562,6 +6562,7 @@ Nebelung
 Oriental Shorthair|oriental
 Singapura
 Somali
+Persian chinchilla|chinchilla
 Turkish Van
 American Curl
 American Bobtail
@@ -6571,6 +6572,7 @@ Selkirk Rex
 Lykoi
 Peterbald
 Pixie-bob|pixiebob
+Toyger
 Burmilla
 Cymric
 Khao Manee
@@ -6591,6 +6593,7 @@ Ukrainian Levkoy
 Oriental Longhair
 Colorpoint Shorthair
 European Shorthair
+European Burmese
 German Rex
 Ojos Azules
 Aegean
@@ -6600,16 +6603,13 @@ York Chocolate
 Mekong Bobtail
 Brazilian Shorthair
 Australian Mist
+California Spangled
+Chantilly-Tiffany|tiffany|chantilly
 Minuet (Napoleon)|napoleon|minuet
 Lambkin
 Kinkalow
-Toyger
-European Burmese
-California Spangled
-Chantilly-Tiffany|tiffany|chantilly
 Cheetoh
 Cyprus
-Persian chinchilla|chinchilla
 Russian White
 Scottish Straight
 Seychellois
@@ -7005,6 +7005,7 @@ Power Girl
 Rorschach
 Doctor Manhattan|dr manhattan
 Aqualad
+Vixen|mari mccabe
 Batman Beyond|terry mcginnis
 Arsenal|speedy|roy harper
 Wonder Girl|donna troy
@@ -7029,6 +7030,7 @@ Superboy
 Black Lightning
 Huntress
 Red Hood
+Damian Wayne
 Peacemaker
 Big Barda
 Orion
@@ -7051,6 +7053,12 @@ Elasti-Girl
 Atom Smasher
 Hourman
 Wildcat
+Alan Scott
+John Stewart
+Guy Gardner
+Kyle Rayner
+Jessica Cruz
+Simon Baz
 Phantom Stranger
 Etrigan the Demon|etrigan|demon
 Adam Strange
@@ -7059,11 +7067,20 @@ Mary Marvel
 Spoiler
 Batwing
 Tempest
+Artemis|artemis crock
+Red Arrow
+Jesse Quick
+Max Mercury
+Highfather
 Jon Kent
 Icon
 Vigilante
 Starman
 Doctor Mid-Nite|dr midnite
+Sandman|wesley dodds|dream|morpheus
+Black Orchid
+Fire|beatriz da costa
+Ice|tora olafsdotter
 Jade
 Obsidian
 Jericho
@@ -7075,23 +7092,6 @@ Ragman
 Judomaster
 Blackhawk
 Gleek
-Damian Wayne
-Alan Scott
-John Stewart
-Guy Gardner
-Kyle Rayner
-Jessica Cruz
-Simon Baz
-Vixen|mari mccabe
-Artemis|artemis crock
-Red Arrow
-Jesse Quick
-Max Mercury
-Highfather
-Sandman|wesley dodds|dream|morpheus
-Black Orchid
-Fire|beatriz da costa
-Ice|tora olafsdotter
 Rocket Red
 Captain Marvel Jr.|freddy freeman
 Bat-mite
@@ -7259,10 +7259,10 @@ Tor Eckman
 Franklin Delano Romanowski|fdr
 Sal Bass
 Lomez
-Cousin Jeffrey
 Mr. Morgan
 Joe Mayo
 Tony
+Cousin Jeffrey
 Rava
 Ray
 Gene
@@ -7398,6 +7398,10 @@ Toffee nut latte
 Maple latte
 Keurig cup|keurig|k cup|k-cup
 Instant coffee|instant
+Latte macchiato
+Espresso Float
+Espresso macchiato
+Mocha Frappuccino
 Doppio
 Lungo
 Cuban coffee|cafe cubano|cortadito
@@ -7445,8 +7449,10 @@ Siphon coffee
 Greek coffee
 Colada
 Spanish coffee
+Kopi|kopi o|kopi c
 Blue Mountain|jamaican blue mountain
 Yirgacheffe|ethiopian|ethiopian yirgacheffe
+Sumatra|sumatran
 Robusta
 Espresso Romano
 Shakerato
@@ -7454,21 +7460,18 @@ Bica
 Gibraltar
 Black eye
 Dead eye
+Mélange|wiener melange|melange
 Shot in the dark
 Canned coffee|boss coffee
 Espresso tonic
 Tiramisu latte
 Raf coffee
 Cafe miel
-Espresso macchiato
-Latte macchiato
-Mélange|wiener melange|melange
 Short black
 Magic
 Babyccino
 Coconut coffee
 Thai iced coffee|oliang
-Kopi|kopi o|kopi c
 Arabic coffee|qahwa|gahwa
 Café Touba|cafe touba
 Ethiopian coffee|buna|jebena
@@ -7496,9 +7499,7 @@ Steamer|vanilla steamer
 Coffee Lemonade
 Iced espresso
 Blended coffee|ice blended|coffee frappe
-Mocha Frappuccino
 Coffee milkshake
-Espresso Float
 Kahlúa and Coffee|kahlua coffee
 Jamaican coffee
 Café royal|cafe royale
@@ -7530,7 +7531,6 @@ Negrito|café negro|cafe negro
 Perico
 Tetero
 Coffee Bag
-Sumatra|sumatran
 Java
 Geisha|gesha
 Peaberry
@@ -7866,7 +7866,15 @@ Slotted spoon
 Mandoline
 Salad spinner
 Meat tenderizer|mallet
+Steak knife
+Butter knife
 Cleaver
+Carving knife
+Carving fork
+Teaspoon
+Tablespoon
+Soup spoon
+Salad tongs|salad servers
 Nutcracker
 Melon baller
 Apple corer
@@ -7910,18 +7918,6 @@ Fish spatula
 Offset spatula
 Egg separator
 Egg slicer
-Avocado slicer
-Strawberry huller
-Cherry pitter|olive pitter
-Mezzaluna
-Steak knife
-Butter knife
-Carving knife
-Carving fork
-Teaspoon
-Tablespoon
-Soup spoon
-Salad tongs|salad servers
 Sieve|mesh strainer
 Rubber spatula|scraper|silicone spatula
 Cookie scoop
@@ -7932,6 +7928,10 @@ Balloon Whisk
 Egg beater
 Spiralizer
 Julienne peeler
+Avocado slicer
+Strawberry huller
+Cherry pitter|olive pitter
+Mezzaluna
 Pineapple corer
 Corn holders|corn skewers
 Herb Scissors
@@ -8288,6 +8288,9 @@ Supermarket Sweep
 Name That Tune
 The Newlywed Game|newlywed game
 The Dating Game|dating game
+Password Plus
+Super Password
+Million Dollar Password
 1 vs. 100|1 vs 100|one vs one hundred
 Minute to Win It
 The Wall|wall
@@ -8329,11 +8332,13 @@ Hole in the Wall
 Don't Forget the Lyrics|dont forget the lyrics
 Whose Line Is It Anyway?|whose line is it anyway
 Concentration
+Wild & Crazy Kids|wild and crazy kids
 Singled Out
 Nick Arcade|nickelodeon arcade
 Finders Keepers
 Fun House
 Get the Picture
+What Would You Do?
 Make the Grade
 BrainSurge|brain surge
 Starcade
@@ -8352,6 +8357,12 @@ Russian Roulette
 Dog Eat Dog
 Idiotest
 The Singing Bee|singing bee
+American Ninja Warrior|ninja warrior
+Queen for a Day
+Make Me Laugh
+Blockbusters
+Gambit
+The Big Showdown
 Baggage
 Common Knowledge
 America Says
@@ -8376,17 +8387,6 @@ University Challenge
 Takeshi's Castle|most extreme elimination challenge|mxc
 HQ Trivia|hq
 You Don't Know Jack|you dont know jack
-Password Plus
-Super Password
-Million Dollar Password
-Wild & Crazy Kids|wild and crazy kids
-What Would You Do?
-American Ninja Warrior|ninja warrior
-Queen for a Day
-Make Me Laugh
-Blockbusters
-Gambit
-The Big Showdown
 Jackpot
 Whew!|whew
 Hot Potato
@@ -8406,7 +8406,9 @@ Next
 Room Raiders
 Dismissed
 Shipmates
+Jeopardy! Masters|jeopardy masters
 Trashed
+Family Feud Canada
 Idiot Savants
 Beat the Geeks
 Whammy!|whammy|whammy the all-new press your luck
@@ -8418,6 +8420,7 @@ Downfall
 Set for Life
 Million Dollar Money Drop|the money drop|money drop
 Show Me the Money
+Cash Cab Music
 My Dad Is Better Than Your Dad
 Amne$ia|amnesia
 Catch 21
@@ -8446,6 +8449,7 @@ Fifteen to One|15 to 1
 The Million Pound Drop|million pound drop
 Eggheads
 A Question of Sport|question of sport
+Double Dare 2000
 They Think It's All Over
 Never Mind the Buzzcocks|buzzcocks
 Richard Osman's House of Games|house of games
@@ -8463,7 +8467,6 @@ Celebrity Family Feud
 Celebrity Jeopardy!|celebrity jeopardy
 Celebrity Wheel of Fortune
 Rock & Roll Jeopardy!|rock and roll jeopardy
-Jeopardy! Masters|jeopardy masters
 Pop Culture Jeopardy!|pop culture jeopardy
 Sports Jeopardy!|sports jeopardy
 Jep!|jep
@@ -8490,7 +8493,6 @@ Trust Me I'm a Game Show Host|trust me im a game show host
 Separation Anxiety
 Face the Music
 The Misery Index|misery index
-Cash Cab Music
 Lotería Loca|loteria loca
 99 to Beat
 The Traitors|traitors
@@ -8511,7 +8513,6 @@ Video & Arcade Top 10|video and arcade top 10
 Reach for the Top
 Front Page Challenge
 Canada's Smartest Person|canadas smartest person
-Family Feud Canada
 Pitfall
 Acting Crazy
 Inside the Box
@@ -8620,7 +8621,6 @@ The Noise
 Nickelodeon's Unfiltered|unfiltered
 Tooned In
 Keep It Spotless
-Double Dare 2000
 Family Double Dare
 Super Sloppy Double Dare
 Game Changer
@@ -8783,6 +8783,7 @@ Victor Crowley
 Captain Spaulding|firefly family|otis
 The Strangers|man in the mask|dollface
 Bughuul|sinister|mr boogie
+Carrie's mother|margaret white
 The Lipstick-Face Demon|insidious|red face demon
 Bathsheba|the conjuring
 The Crooked Man
@@ -8793,6 +8794,11 @@ Brahms|the boy
 Slappy|goosebumps dummy
 The Fisherman|ben willis|i know what you did last summer
 Rosemary's baby|rosemarys baby
+Sam|sam trick r treat
+Amanda Young
+The Bride in Black|parker crane
+Jean Jacket
+Rose Armitage|the armitages
 Igor
 Sweeney Todd
 Pod people|body snatchers
@@ -8812,18 +8818,12 @@ Black Phillip|the witch
 Paimon|hereditary
 Pyramid Head|silent hill
 Djinn|wishmaster
-Sam|sam trick r treat
-Amanda Young
-The Bride in Black|parker crane
-Jean Jacket
-Rose Armitage|the armitages
 Nemesis
 Critters|the critters|krites
 Gage Creed|church
 Randall Flagg
 Kurt Barlow|barlow
 Children of the Corn|isaac|malachai
-Carrie's mother|margaret white
 Blacula
 Claudia
 David|the lost boys|david lost boys
@@ -9421,11 +9421,13 @@ Szechuan chicken|szechuan beef
 Bourbon chicken
 Honey walnut shrimp
 Moo goo gai pan
+Sweet and sour chicken balls|chicken balls
 Lettuce wraps
 Scallion pancake|scallion pancakes
 Bao|pork bun|bao bun
 Soup dumplings|xiao long bao|xlb
 Dan dan noodles|dan dan
+Chow mein sandwich
 Hot pot
 Congee|jook
 Twice-cooked pork|twice cooked pork|double cooked pork
@@ -9436,11 +9438,16 @@ Sesame balls
 Egg tart
 Almond cookie
 Pu pu platter|pupu platter
+Wonton strips
 Chinese donuts|sugar donuts|chinese donut|chinese doughnuts
 Lion's head meatballs|lions head
 Char siu|bbq pork
 Brown rice
+House special fried rice|young chow fried rice|yangzhou fried rice
+Soy sauce chicken
 Pan-fried noodles
+Cold sesame noodles|sesame noodles
+Zha jiang mian|zhajiangmian
 Beef with snow peas
 Sweet and sour shrimp
 Kung pao shrimp
@@ -9449,17 +9456,6 @@ Seafood Delight
 Dragon and Phoenix
 Subgum
 Home style tofu|bean curd home style
-Chinese broccoli|gai lan
-Wonton noodle soup
-Beef noodle soup
-House special soup
-Sizzling rice soup
-Zongzi
-Yat gaw mein|yakamein
-Wonton strips
-House special fried rice|young chow fried rice|yangzhou fried rice
-Cold sesame noodles|sesame noodles
-Zha jiang mian|zhajiangmian
 General Tso's tofu|sesame tofu
 Walnut shrimp
 Shrimp toast
@@ -9470,6 +9466,13 @@ Mushroom chicken
 String bean chicken
 SweetFire chicken|sweetfire chicken breast
 Pork with garlic sauce|shredded pork with garlic sauce|yu xiang pork
+Chinese broccoli|gai lan
+Wonton noodle soup
+Beef noodle soup
+House special soup
+Sizzling rice soup
+Zongzi
+Yat gaw mein|yakamein
 Wor wonton soup|wor wonton
 Chicken corn soup|chicken and corn soup
 Wonton egg drop soup|wonton egg drop mix
@@ -9492,7 +9495,6 @@ Chongqing chicken|la zi ji|mala chicken
 Three cup chicken|san bei ji
 Drunken chicken
 White cut chicken|hainanese chicken
-Soy sauce chicken
 Crispy duck|crispy aromatic duck
 Red braised pork|hong shao rou
 Dongpo pork
@@ -9509,7 +9511,6 @@ Liangpi|cold skin noodles
 Rou jia mo|chinese hamburger
 Jianbing
 Scallion oil noodles
-Chow mein sandwich
 St. Paul sandwich
 Egg fried rice
 Pineapple fried rice
@@ -9531,7 +9532,6 @@ Fried crab sticks|crab sticks
 Fried fish|fried whiting
 Teriyaki beef|beef teriyaki|beef on a stick
 Chicken fingers|chinese chicken fingers
-Sweet and sour chicken balls|chicken balls
 Ginger beef
 Honey Garlic Wings|honey garlic chicken|honey garlic ribs
 Chinese chicken salad
@@ -9632,15 +9632,18 @@ Rain boots|galoshes
 Loafers
 Clogs|crocs
 Jorts
+Sweater vest
 Bell-bottoms|bell bottoms
 Henley
 Flannel
+Overcoat|topcoat
 Tunic
 Shawl|wrap
 Cape|cloak
 Kimono
 Sari|saree
 Toga
+Caftan|kaftan
 Lederhosen
 Cummerbund
 Corset
@@ -9659,8 +9662,6 @@ Hijab
 Yarmulke|kippah
 Spats
 Pinafore
-Overcoat|topcoat
-Caftan|kaftan
 Serape
 Hanbok
 Cheongsam|qipao
@@ -9717,7 +9718,6 @@ Guayabera
 Bowling shirt
 Rugby shirt
 Thermal
-Sweater vest
 Twinset
 Ruana
 Duster

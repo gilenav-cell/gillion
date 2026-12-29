@@ -63,6 +63,7 @@ Janeane Garofalo|garofalo
 Sandra Bernhard|bernhard
 Paula Poundstone|poundstone
 Rita Rudner|rudner
+Samantha Bee
 Phyllis Diller|diller
 Moms Mabley
 Mo'Nique|monique
@@ -76,6 +77,8 @@ Maria Bamford|bamford
 Michelle Wolf
 Hannah Gadsby|gadsby
 Ilana Glazer|glazer
+Heather McMahan|mcmahan
+Hannah Berner|berner
 Abbi Jacobson|jacobson
 Jenny Slate|slate
 Natasha Leggero|leggero
@@ -99,15 +102,20 @@ Wendy Liebman|liebman
 Elayne Boosler|boosler
 Jackie Mason is wrong
 Madeline Kahn|kahn
+Nicole Byer|byer
 Jan Hooks|hooks
 Nora Dunn
 Julia Sweeney|sweeney
 Victoria Jackson
+Anjelah Johnson
 Laraine Newman|newman
 Jane Curtin|curtin
 Tracey Ullman|ullman
+Mary Gross
 Jennifer Saunders|saunders
 Dawn French
+Kate Berlant|berlant
+Megan Stalter|stalter|megan
 Miranda Hart
 Catherine Tate|tate
 Mary Tyler Moore
@@ -115,27 +123,19 @@ Bea Arthur|beatrice arthur
 Fran Drescher|drescher
 Megan Mullally|mullally
 Lisa Kudrow|kudrow
-Heather McMahan|mcmahan
-Hannah Berner|berner
-Nicole Byer|byer
-Anjelah Johnson
-Kate Berlant|berlant
-Megan Stalter|stalter|megan
-Sarah Millican|millican
-Patti Harrison
 Minnie Pearl
+Sarah Millican|millican
 Adele Givens|givens
 Judy Gold
-Samantha Bee
 Sara Pascoe|pascoe
 Victoria Wood
 Florence Foresti|foresti
 Bonnie McFarlane
 Lauren Lapkus|lapkus
+Patti Harrison
 Judy Tenuta|tenuta
 Jessica Kirson|kirson
 Rachel Feinstein|feinstein
-Mary Gross
 """.replace("Sebastian's wife Lana is wrong\n", '').replace('Bowen Yang is wrong\n', '').replace("Jo Koy's opener is wrong\n", '').replace('Jackie Mason is wrong\n', ''), """
 Kevin Hart
 Dave Chappelle|chappelle
@@ -435,6 +435,7 @@ Keane
 Kasabian
 The Libertines|libertines
 Bloc Party
+Bastille
 Kaiser Chiefs
 Razorlight
 The Kooks|kooks
@@ -447,6 +448,8 @@ Bullet for My Valentine
 Idles
 Wolf Alice
 Royal Blood
+Sleaford Mods
+10cc
 Glass Animals
 alt-J|alt j
 Foals
@@ -454,6 +457,9 @@ The xx|xx
 Wet Leg
 The Darkness|darkness
 Status Quo
+Nazareth
+Rainbow
+UFO
 Dr. Feelgood|dr feelgood
 Saxon
 Venom
@@ -468,6 +474,7 @@ Wings|paul mccartney and wings
 Traveling Wilburys is wrong
 The Cult|cult
 The Stranglers|stranglers
+Orchestral Manoeuvres in the Dark|omd
 Ultravox
 Japan
 Bauhaus
@@ -477,12 +484,6 @@ Cocteau Twins
 My Bloody Valentine is wrong
 Ride
 Slowdive
-Bastille
-Sleaford Mods
-10cc
-Nazareth
-UFO
-Orchestral Manoeuvres in the Dark|omd
 The Housemartins|housemartins
 The Beautiful South|beautiful south
 Happy Mondays
@@ -578,7 +579,6 @@ James
 Cast
 Squid
 Shame
-Rainbow
 Wire
 Magazine
 Camel
@@ -691,6 +691,44 @@ Mario Golf
 Wario Land
 Excitebike
 Ice Climber|ice climbers
+Mario Kart Tour
+Pokémon Colosseum|pokemon colosseum
+Donkey Kong Jungle Beat|jungle beat
+Animal Crossing: Wild World|wild world
+Kirby Star Allies
+Metroid: Other M|other m
+Metroid: Zero Mission|zero mission
+Metroid Fusion
+Splatoon 3
+Splatoon 2
+Metroid Prime 4|metroid prime 4: beyond
+Metroid Dread
+Kirby's Return to Dream Land
+Kirby: Planet Robobot|planet robobot
+Kirby 64|kirby 64: the crystal shards
+Luigi's Mansion: Dark Moon|dark moon
+Luigi's Mansion 3
+Star Fox Zero
+Star Fox Adventures
+Kirby's Epic Yarn|epic yarn
+Kirby Super Star
+Kirby Air Ride|kirby air riders
+Kirby and the Forgotten Land
+Animal Crossing: New Leaf|new leaf
+New Super Mario Bros. U
+Donkey Kong Country: Tropical Freeze|tropical freeze
+Donkey Kong Country Returns
+Fire Emblem Heroes
+Fire Emblem Engage
+Fire Emblem Awakening|awakening
+Fire Emblem: Three Houses|three houses
+Donkey Kong Country 2|diddy's kong quest
+Donkey Kong Jr.
+Pokémon Ranger|pokemon ranger
+Pokémon Mystery Dungeon|pokemon mystery dungeon
+Pokémon Pinball|pokemon pinball
+Pokémon Legends: Z-A|pokemon legends za|legends z-a
+Pokemon Unite|pokémon unite
 Super Mario RPG|mario rpg
 Mario & Luigi|mario and luigi|superstar saga
 Mario Strikers|super mario strikers
@@ -719,20 +757,9 @@ Super Mario All-Stars|mario all-stars
 Super Mario 3D World|3d world
 Super Mario Land
 Super Mario Party|super mario party jamboree|jamboree
-Luigi's Mansion 3
-Splatoon 2
-Splatoon 3
-Animal Crossing: New Leaf|new leaf
-Fire Emblem: Three Houses|three houses
-Metroid Dread
-Kirby and the Forgotten Land
 Echoes of Wisdom
 Diddy Kong Racing
 Mario Paint
-Donkey Kong Jr.
-Donkey Kong Country 2|diddy's kong quest
-Donkey Kong Country Returns
-Donkey Kong Country: Tropical Freeze|tropical freeze
 Captain Toad: Treasure Tracker|captain toad
 Arms
 Nintendo Land
@@ -754,23 +781,15 @@ Astral Chain
 Rhythm Heaven
 Super Princess Peach|princess peach showtime|princess peach
 Kid Icarus: Uprising
-Kirby Air Ride|kirby air riders
 Yoshi's Story
 Yoshi's Woolly World|woolly world
 Yoshi's Crafted World
 Mario vs. Donkey Kong
 Super Mario Run
-Mario Kart Tour
 Pocket Camp
-Pokemon Unite|pokémon unite
-Pokémon Legends: Z-A|pokemon legends za|legends z-a
 Detective Pikachu
 Hey You, Pikachu!|hey you pikachu
-Pokémon Pinball|pokemon pinball
-Pokémon Mystery Dungeon|pokemon mystery dungeon
 Pokkén Tournament|pokken tournament|pokken
-Pokémon Ranger|pokemon ranger
-Pokémon Colosseum|pokemon colosseum
 Zelda II: The Adventure of Link|zelda 2|adventure of link
 The Minish Cap|minish cap
 Phantom Hourglass
@@ -780,52 +799,33 @@ Oracle of Seasons|oracle of ages
 Four Swords|four swords adventures
 Tri Force Heroes
 Link's Crossbow Training
-Metroid Prime 4|metroid prime 4: beyond
-Metroid Fusion
-Metroid: Zero Mission|zero mission
-Metroid: Other M|other m
-Star Fox Adventures
-Star Fox Zero
 F-Zero X
 F-Zero GX
 F-Zero 99
-Fire Emblem Awakening|awakening
-Fire Emblem Engage
-Fire Emblem Heroes
 Xenoblade Chronicles 2
 Xenoblade Chronicles 3
 Pikmin 4
-Animal Crossing: Wild World|wild world
 The Lost Levels|super mario bros.: the lost levels
 Super Mario 3D Land
-New Super Mario Bros. U
 Super Mario 3D All-Stars
 Bowser's Fury
 Mario Superstar Baseball|mario super sluggers
-Luigi's Mansion: Dark Moon|dark moon
 Wario World
 Wario Land 4
 WarioWare: Smooth Moves|smooth moves
 Donkey Konga
-Donkey Kong Jungle Beat|jungle beat
-Kirby Super Star
-Kirby's Epic Yarn|epic yarn
-Kirby 64|kirby 64: the crystal shards
-Kirby: Planet Robobot|planet robobot
-Kirby's Return to Dream Land
-Kirby Star Allies
 Chibi-Robo|chibi robo
 Pushmo
 Big Brain Academy
 Style Savvy
 Custom Robo
 Star Tropics|startropics
-Mole Mania
-Mach Rider
-Clu Clu Land
 Snipperclips
 The Wonderful 101|wonderful 101
 Boxboy
+Mole Mania
+Mach Rider
+Clu Clu Land
 Urban Champion
 Wrecking Crew
 Gyromite
@@ -942,27 +942,35 @@ Sabrina Ionescu|ionescu
 Brittney Griner|griner
 Paige Bueckers|bueckers
 JuJu Watkins
+Dawn Staley
 Pat Summitt is wrong
 Laila Ali
 Amanda Nunes|nunes
 Holly Holm|holm
+Simona Halep|halep
 Gina Carano|carano
 Claressa Shields|shields
 Katie Taylor
 Missy Franklin
+Victoria Azarenka|azarenka
 Dara Torres|torres
 Natalie Coughlin|coughlin
 Janet Evans
 Amanda Beard|beard
 Summer Sanders
+Lindsay Davenport
 Simone Manuel
 Gretchen Walsh
+Jennifer Capriati
 Sydney McLaughlin-Levrone|sydney mclaughlin|mclaughlin-levrone
 Gabby Thomas
+Sloane Stephens
 Allyson Felix twice is wrong
 Shelly-Ann Fraser-Pryce|shelly ann fraser pryce|fraser-pryce
+Madison Keys
 Elaine Thompson-Herah|elaine thompson
 Marion Jones
+Jessica Pegula
 Joan Benoit Samuelson|joan benoit
 Kathrine Switzer|switzer
 Jennie Finch|finch
@@ -998,66 +1006,12 @@ Caroline Wozniacki|wozniacki
 Ashleigh Barty|ash barty|barty
 Emma Raducanu|raducanu
 Lydia Ko
+Becky Lynch|lynch
 Inbee Park
 Zhang Yufei is wrong
 Rose Lavelle|lavelle
 Tobin Heath|heath
-Jordan Chiles
-McKayla Maroney
-Laurie Hernandez
-Jade Carey
-Dominique Dawes
-Dominique Moceanu
-Shannon Miller
-Dawn Staley
-Tamika Catchings
-Skylar Diggins|skylar diggins smith
-Elena Delle Donne
-Kelsey Plum
-Cameron Brink
-Mallory Swanson|mallory pugh
-Christen Press
-Kelley O'Hara|kelley ohara
-Crystal Dunn
-Lindsey Horan
-Alyssa Naeher
-Lindsay Davenport
-Jennifer Capriati
-Jessica Pegula
-Madison Keys
-Sloane Stephens
-Jessica Mendoza
-Mo'ne Davis|mone davis
-Miesha Tate
-Paige VanZant
-Summer McIntosh
-Sasha Cohen
-Oksana Baiul
-Alysa Liu
-Gabby Reece|gabrielle reece
-Shalane Flanagan
-Katelyn Ohashi
-April Ross
-Kayla Harrison
-Rose Namajunas
-Valentina Shevchenko
-Julie Krone
-Janet Guthrie
-Paula Radcliffe
-Athing Mu
-Tara Davis-Woodhall|tara davis woodhall|tara davis
-Napheesa Collier
-Arike Ogunbowale
-Jewell Loyd
-Nneka Ogwumike
-Lynette Woodard
-Aitana Bonmatí
-Naomi Girma
-Kelly Clark
-Lilly King
-Cat Osterman
-Lisa Fernandez
-Manon Rhéaume
+Charlotte Flair|charlotte
 Alyssa Thomas
 Aliyah Boston|boston
 Kamilla Cardoso|cardoso
@@ -1090,65 +1044,45 @@ Hailey Van Lith|van lith
 Flau'jae Johnson|flaujae johnson|flaujae
 Azzi Fudd|fudd
 Hannah Hidalgo|hidalgo
-Victoria Azarenka|azarenka
-Simona Halep|halep
-Angelique Kerber|kerber
-Petra Kvitova|kvitova
-Elena Rybakina|rybakina
-Bianca Andreescu|andreescu
-Ons Jabeur|jabeur
-Jasmine Paolini|paolini
-Zheng Qinwen|qinwen zheng
-Mirra Andreeva|andreeva
-Evonne Goolagong|goolagong
-Virginia Wade|wade
-Tracy Austin|austin
-Gabriela Sabatini|sabatini
-Arantxa Sanchez Vicario|sanchez vicario
-Mary Pierce|pierce
-Amelie Mauresmo|mauresmo
-Ana Ivanovic|ivanovic
-Jelena Jankovic|jankovic
-Svetlana Kuznetsova|kuznetsova
-Garbine Muguruza|muguruza
 Helen Wills|helen wills moody
-Suzanne Lenglen|lenglen
-Maureen Connolly|little mo
 Michelle Akers|akers
-Kristine Lilly|lilly
 Briana Scurry|scurry
 Christie Rampone|rampone
 Ada Hegerberg|hegerberg
 Lucy Bronze|bronze
 Leah Williamson|williamson
+Jordan Chiles
 Mary Earps|earps
 Chloe Kelly
 Beth Mead|mead
 Alessia Russo|russo
 Birgit Prinz|prinz
 Homare Sawa|sawa
+McKayla Maroney
 Sun Wen
 Wendie Renard|renard
 Vivianne Miedema|miedema
-Carly Patterson
+Laurie Hernandez
 Rebeca Andrade|andrade
 Jenny Thompson
+Jade Carey
 Regan Smith
 Torri Huske|huske
 Kate Douglass
+Dominique Dawes
 Ariarne Titmus|titmus
 Emma McKeon|mckeon
 Mollie O'Callaghan|mollie ocallaghan
+Dominique Moceanu
 Kaylee McKeown
 Dawn Fraser|fraser
 Federica Pellegrini|pellegrini
+Shannon Miller
 Sarah Sjostrom|sjostrom
 Katinka Hosszu|hosszu
-Penny Oleksiak|oleksiak
 Diana Nyad|nyad
 Gertrude Ederle|ederle
 Esther Williams
-Gail Devers|devers
 Evelyn Ashford
 Sanya Richards-Ross|sanya richards ross|sanya richards
 Carmelita Jeter
@@ -1156,22 +1090,31 @@ Dalilah Muhammad
 Katie Moon
 Sandi Morris
 Valarie Allman|allman
+Trish Stratus|trish
 Masai Russell
+Svetlana Kuznetsova|kuznetsova
 Anna Hall
 Shericka Jackson
 Merlene Ottey|ottey
+Lita
 Julien Alfred
+Tamika Catchings
 Faith Kipyegon|kipyegon
 Sifan Hassan|hassan
 Femke Bol|bol
+Skylar Diggins|skylar diggins smith
 Tirunesh Dibaba|dibaba
+Chyna
 Jessica Ennis-Hill|jessica ennis hill|jessica ennis
+Elena Delle Donne
 Dina Asher-Smith|dina asher smith|asher smith
 Keely Hodgkinson|hodgkinson
 Kelly Holmes
+Kelsey Plum
 Cathy Freeman|freeman
 Fanny Blankers-Koen|fanny blankers koen|blankers koen
 Des Linden|desiree linden|linden
+Cameron Brink
 Molly Seidel|seidel
 Emma Coburn|coburn
 Mary Decker|mary decker slaney
@@ -1180,69 +1123,70 @@ Yelena Isinbayeva|isinbayeva
 Yulimar Rojas|rojas
 Yaroslava Mahuchikh|mahuchikh
 Blanka Vlasic|vlasic
-Lorena Ochoa|ochoa
-Karrie Webb|webb
-Se Ri Pak|pak
 Jessica Korda
-Paula Creamer|creamer
-Natalie Gulbis|gulbis
 Juli Inkster|inkster
 Laura Davies|davies
-Brooke Henderson|henderson
-Rose Zhang|zhang
-Charley Hull|hull
+Mallory Swanson|mallory pugh
 Jin Young Ko|ko jin young
+Jasmine Paolini|paolini
 Atthaya Thitikul|jeeno thitikul
+Carly Patterson
 Minjee Lee
+Christen Press
+Zheng Qinwen|qinwen zheng
 Mickey Wright
 Kathy Whitworth|whitworth
 Patty Berg
 Julia Mancuso|mancuso
 Hannah Teter|teter
-Jessie Diggins|diggins
 Erin Jackson
+Kelley O'Hara|kelley ohara
 Brittany Bowe|bowe
 Elana Meyers Taylor|meyers taylor
+Mirra Andreeva|andreeva
 Kaillie Humphries|humphries
-Sarah Hughes
+Crystal Dunn
+Leylah Fernandez|fernandez
 Mao Asada|asada
 Tessa Virtue|virtue
+Eugenie Bouchard|genie bouchard|bouchard
+Lindsey Horan
 Meryl Davis
 Madison Chock|chock
 Sonja Henie|henie
+Alyssa Naeher
 Kamila Valieva|valieva
 Marie-Philip Poulin|marie philip poulin|poulin
 Angela Ruggiero|ruggiero
 Kendall Coyne Schofield|kendall coyne
+Bianca Belair|belair
 Amanda Kessel
 Jocelyne Lamoureux|lamoureux
+Penny Oleksiak|oleksiak
 Sarah Nurse
+Virginia Wade|wade
 Taylor Heise|heise
+Suzanne Lenglen|lenglen
 Hailie Deegan|deegan
+Rhea Ripley|ripley
 Simona de Silvestro|de silvestro
+Summer McIntosh
 Susie Wolff|wolff
 Jamie Chadwick|chadwick
+Maureen Connolly|little mo
 Brittany Force
+Sasha Banks|mercedes mone
 Ashley Force Hood|ashley force
+Sania Mirza|mirza
 Erica Enders|enders
 Cris Cyborg|cyborg
 Joanna Jedrzejczyk|joanna
 Zhang Weili|weili zhang
+Bayley
 Amanda Serrano|serrano
 Christy Martin
 Mikaela Mayer|mayer
-Becky Lynch|lynch
-Charlotte Flair|charlotte
-Sasha Banks|mercedes mone
-Bayley
-Rhea Ripley|ripley
-Bianca Belair|belair
-Trish Stratus|trish
-Lita
-Chyna
-Nikki Bella|bella twins|brie bella
-Alexa Bliss|bliss
-Asuka
+Bianca Andreescu|andreescu
 Liv Morgan
 Tiffany Stratton
 Jade Cargill|cargill
@@ -1255,30 +1199,40 @@ Dot Richardson
 Michele Smith
 Montana Fouts|fouts
 Jocelyn Alo|alo
+Lilly King
 Kelsey Stewart
 Sis Bates
 Toni Stone
+Elena Rybakina|rybakina
 Mamie Johnson|peanut johnson
 Dottie Kamenshek|kamenshek
+Ons Jabeur|jabeur
 Ila Borders|borders
 Kelsie Whitmore|whitmore
+Petra Kvitova|kvitova
 Portia Woodman|woodman
 Abby Dow
+Angelique Kerber|kerber
 Kim Rhode|rhode
-Helen Maroulis|maroulis
 Tamyra Mensah-Stock|tamyra mensah stock|mensah stock
+Garbine Muguruza|muguruza
 Amit Elor|elor
 Saori Yoshida|yoshida
 Kaori Icho|icho
 Mariel Zagunis|zagunis
 Lee Kiefer|kiefer
+Ana Ivanovic|ivanovic
 Ibtihaj Muhammad
 Kristin Armstrong
+Jelena Jankovic|jankovic
 Marianne Vos|vos
 Jeannie Longo|longo
+Tracy Austin|austin
 Laura Kenny|laura trott
 Victoria Pendleton|pendleton
+Kristine Lilly|lilly
 Chloe Dygert|dygert
+Evonne Goolagong|goolagong
 Kate Courtney
 Hannah Roberts
 Alise Willoughby
@@ -1288,26 +1242,36 @@ Lisa Andersen|andersen
 Caroline Marks|marks
 Caity Simmers|caitlin simmers|simmers
 Sky Brown
+Jessica Mendoza
 Leticia Bufoni|bufoni
 Rayssa Leal|leal
 Lizzie Armanto|armanto
+Mo'ne Davis|mone davis
 Elissa Steamer|steamer
+Sarah Hughes
 Cara-Beth Burnside|cara beth burnside
 Janja Garnbret|garnbret
 Brooke Raboutou|raboutou
 Lynn Hill|hill
+Sasha Cohen
+Gabriela Sabatini|sabatini
 Ashima Shiraishi|shiraishi
 Sasha DiGiulian|digiulian
+Arantxa Sanchez Vicario|sanchez vicario
 Lisa Carrington
 Birgit Fischer
+Mary Pierce|pierce
 Helen Glover|glover
 Katherine Grainger|grainger
+Amelie Mauresmo|mauresmo
 Ellen MacArthur|macarthur
 Charlotte Dujardin|dujardin
 Isabell Werth|werth
+Miesha Tate
 Beezie Madden|madden
 Rachael Blackmore|blackmore
 Rosie Napravnik|napravnik
+Paige VanZant
 Michelle Payne|payne
 Flora Duffy|duffy
 Gwen Jorgensen|jorgensen
@@ -1321,6 +1285,7 @@ Jessica Long|long
 Oksana Masters|masters
 Trischa Zorn|zorn
 Ellie Simmonds|simmonds
+Gail Devers|devers
 Sarah Storey|storey
 Tanni Grey-Thompson|tanni grey thompson|grey thompson
 Bebe Vio|beatrice vio|vio
@@ -1333,7 +1298,6 @@ Smriti Mandhana|mandhana
 Harmanpreet Kaur|kaur
 Ellyse Perry|perry
 Meg Lanning|lanning
-Sania Mirza|mirza
 P.T. Usha|pt usha|usha
 Hima Das|das
 Dutee Chand|chand
@@ -1348,94 +1312,127 @@ Guo Jingjing
 Fu Mingxia
 Quan Hongchan
 Lang Ping
+Oksana Baiul
 Zhu Ting
 Kim Yeon-koung|kim yeon koung
 An San
+Alysa Liu
 Hidilyn Diaz|diaz
 Ryoko Tani|tani
 Nicol David
 Luciana Aymar|aymar
-Maria Bueno|bueno
 Yusra Mardini|mardini
 Nawal El Moutawakel|el moutawakel
 Hassiba Boulmerka|boulmerka
+Jennifer Jones
 Derartu Tulu|tulu
 Tegla Loroupe|loroupe
 Catherine Ndereba|ndereba
 Brigid Kosgei|kosgei
+Helen Maroulis|maroulis
 Peres Jepchirchir|jepchirchir
 Hellen Obiri|obiri
 Vivian Cheruiyot|cheruiyot
 Blessing Okagbare|okagbare
 Tobi Amusan|amusan
 Asisat Oshoala|oshoala
+Gabby Reece|gabrielle reece
 Barbra Banda|banda
 Chioma Ajunwa|ajunwa
 Maria Mutola|mutola
+Shalane Flanagan
 Penny Heyns|heyns
 Kirsty Coventry|coventry
 Tatjana Smith|tatjana schoenmaker|schoenmaker
+Katelyn Ohashi
 Natalie du Toit|du toit
 Zola Budd|budd
 Valerie Adams
 Ruby Tui|tui
 Sophie Devine|devine
 Sarah Ulmer|ulmer
+April Ross
 Barbara Kendall
+Lorena Ochoa|ochoa
 Susan Devoy|devoy
+Kayla Harrison
 Yvette Williams
 Anna Meares|meares
 Sally Pearson|pearson
+Rose Namajunas
 Jessica Fox
+Se Ri Pak|pak
 Stephanie Rice
 Leisel Jones
+Valentina Shevchenko
 Libby Trickett|trickett
 Cate Campbell
 Liz Cambage|cambage
+Julie Krone
 Torah Bright|bright
 Lydia Lassila|lassila
 Alisa Camplin|camplin
+Janet Guthrie
 Betty Cuthbert|cuthbert
+Karrie Webb|webb
 Shane Gould|gould
 Raelene Boyle|boyle
 Marjorie Jackson
 Heather McKay|mckay
+Paula Creamer|creamer
 Clara Hughes
 Cindy Klassen|klassen
 Catriona Le May Doan|le may doan
+Paula Radcliffe
 Nancy Greene|greene
 Barbara Ann Scott
+Natalie Gulbis|gulbis
 Silken Laumann|laumann
+Athing Mu
 Marnie McBean|mcbean
 Chantal Petitclerc|petitclerc
-Jennifer Jones
 Sandra Schmirler|schmirler
+Tara Davis-Woodhall|tara davis woodhall|tara davis
+Brooke Henderson|henderson
 Rachel Homan|homan
 Kaetlyn Osmond|osmond
+Jessie Diggins|diggins
 Joannie Rochette|rochette
+Napheesa Collier
 Maggie Mac Neil|macneil
+Maria Bueno|bueno
 Kylie Masse|masse
-Leylah Fernandez|fernandez
-Eugenie Bouchard|genie bouchard|bouchard
+Rose Zhang|zhang
+Arike Ogunbowale
 Kia Nurse
 Natalie Achonwa
 Bridget Carleton
+Jewell Loyd
 Ashley Lawrence
+Charley Hull|hull
 Kadeisha Buchanan|buchanan
 Stephanie Labbe|labbe
+Nneka Ogwumike
 Diana Matheson|matheson
 Charmaine Hooper|hooper
 Melissa Tancredi
+Lynette Woodard
 Erin McLeod|mcleod
+Asuka
 Laura Stacey
+Kelly Clark
 Natalie Spooner|spooner
 Brianne Jenner
 Rebecca Johnston
+Alexa Bliss|bliss
 Emily Clark
+Aitana Bonmatí
 Shannon Szabados|szabados
 Kim St-Pierre|kim st pierre
+Naomi Girma
 Caroline Ouellette|ouellette
 Jayna Hefford|hefford
+Nikki Bella|bella twins|brie bella
 Cassie Campbell|cassie campbell pascall
 Danielle Goyette|goyette
 Geraldine Heaney|heaney
@@ -1448,12 +1445,15 @@ Jenny Potter
 A.J. Mleczko|aj mleczko
 Brianna Decker|decker
 Megan Keller
+Cat Osterman
 Abbey Murphy
 Laila Edwards
 Aerin Frankel|frankel
+Lisa Fernandez
 Maddie Rooney|rooney
 Alex Carpenter
 Noora Raty|raty
+Manon Rhéaume
 Florence Schelling|schelling
 """.replace('Pat Summitt is wrong\n', '').replace('Allyson Felix twice is wrong\n', '').replace('Lindsey Horan is wrong\n', '').replace('Zhang Yufei is wrong\n', ''), """
 Michael Jordan|jordan
@@ -1545,12 +1545,15 @@ Grace Under Fire
 Empty Nest
 Night Court
 Perfect Strangers
+Seinfeld twice is wrong
 ALF
 Dinosaurs
 Major Dad
 Evening Shade
+Boy Meets World twice is wrong
 Blossom twice is wrong
 Doogie Howser, M.D.|doogie howser
+The Adventures of Pete & Pete|pete and pete
 Parker Lewis Can't Lose|parker lewis
 Hey Dude
 Salute Your Shorts
@@ -1560,6 +1563,7 @@ Hang Time
 City Guys
 USA High
 Saved by the Bell: The New Class|the new class
+Saved by the Bell: The College Years|the college years
 Sports Night
 The Larry Sanders Show|larry sanders show|larry sanders
 Dream On
@@ -1577,6 +1581,7 @@ Herman's Head|hermans head
 Get a Life
 Anything but Love
 The Single Guy
+Cosby
 Boston Common
 Men Behaving Badly
 Third Watch is wrong
@@ -1586,10 +1591,15 @@ Something So Right
 Hope & Gloria|hope and gloria
 Almost Perfect
 The Jeff Foxworthy Show|jeff foxworthy show
+Sparks
+Homeboys in Outer Space
+The Parent 'Hood|the parent hood|parent hood
+Roc
+Thea
+On Our Own
 Thunder Alley
 Minor Adjustments
 Brotherly Love
-Boy Meets World twice is wrong
 Teen Angel
 You Wish
 Two of a Kind
@@ -1603,29 +1613,21 @@ Newhart
 The Golden Palace|golden palace
 Nurses
 Dear John
+The Torkelsons|torkelsons
+Clueless
+The Hogan Family|hogan family
+Charles in Charge
+Bob
+Hearts Afire
+Love & War|love and war
+The Naked Truth|naked truth
 Davis Rules
 Baby Talk
-Seinfeld twice is wrong
 Absolutely Fabulous|ab fab
 Mr. Bean|mr bean
 Keeping Up Appearances
 Father Ted
 The Vicar of Dibley|vicar of dibley
-The Adventures of Pete & Pete|pete and pete
-Saved by the Bell: The College Years|the college years
-Cosby
-Sparks
-Homeboys in Outer Space
-The Parent 'Hood|the parent hood|parent hood
-Roc
-Thea
-On Our Own
-The Torkelsons|torkelsons
-Clueless
-Bob
-Hearts Afire
-Love & War|love and war
-The Naked Truth|naked truth
 Ned and Stacey|ned & stacey
 Pearl
 Ink
@@ -1658,11 +1660,9 @@ For Your Love
 Linc's|lincs
 Grown Ups
 Shasta McNasty
-Charles in Charge
 Out of This World
 My Two Dads
 Just the Ten of Us
-The Hogan Family|hogan family
 Action
 Weird Science
 Harry and the Hendersons
@@ -1780,6 +1780,7 @@ Craig Morgan
 Gary Allan
 Joe Nichols
 Josh Gracin
+Chris Lane
 Phil Vassar|vassar
 Collin Raye
 Aaron Tippin|tippin
@@ -1792,6 +1793,7 @@ Roger Miller
 Jim Reeves
 Eddy Arnold
 Ernest Tubb
+Hank Williams III|hank 3
 Lefty Frizzell|frizzell
 Ray Price
 Porter Wagoner|wagoner
@@ -1801,6 +1803,7 @@ Charlie Rich
 Charlie Daniels
 Kris Kristofferson|kristofferson
 David Allan Coe
+Roy Rogers
 Jerry Reed
 Johnny Paycheck|paycheck
 Tom T. Hall|tom t hall
@@ -1834,20 +1837,8 @@ Corey Kent
 Nate Smith
 Tucker Wetmore
 Dylan Scott
-Brett Eldredge
-Jimmie Allen
-Mark Wills
-Roy Acuff
-Jimmie Rodgers
-Bill Monroe
-Billy Strings
-Kip Moore
-Chris Lane
-Tyler Hubbard
-Zach Top
 Bob Wills|bob wills and his texas playboys
 Gene Autry|autry
-Roy Rogers
 Tex Ritter|ritter
 Hank Snow|snow
 Webb Pierce
@@ -1859,7 +1850,7 @@ Eric Paslay|paslay
 David Nail
 Dylan Gossett|gossett
 Jackson Dean
-Hank Williams III|hank 3
+Brett Eldredge
 Bobby Bare|bare
 Johnny Rodriguez
 Gene Watson
@@ -1876,6 +1867,7 @@ Kevin Sharp
 Billy Dean
 Rodney Crowell|crowell
 Darryl Worley|worley
+Jimmie Allen
 Andy Griggs
 Jack Ingram
 Jerry Jeff Walker
@@ -1894,6 +1886,7 @@ Drake Milligan|milligan
 Bryan Martin
 Tyler Braden
 Josh Ross
+Mark Wills
 Willie Jones
 Jimmy Dean
 Jim Ed Brown|browns
@@ -1905,18 +1898,21 @@ Tim Hicks
 George Canyon|canyon
 Johnny Reid
 Aaron Pritchett|pritchett
+Roy Acuff
 John Williamson
 Adam Brand
 James Blundell|blundell
 Daniel O'Donnell|daniel odonnell
 Tony Rice
 David Rawlings
-John Prine|prine
 James McMurtry|mcmurtry
 Robert Ellis
+Jimmie Rodgers
 Ryan Bingham|bingham
+Bill Monroe
 Chris Knight
 Paul Cauthen|cauthen
+Billy Strings
 Bruce Robison
 Jim Lauderdale|lauderdale
 Buddy Miller
@@ -1927,6 +1923,7 @@ Ken Mellons
 Jeff Carson
 Ricky Lynn Gregg
 Tim Rushlow
+John Prine|prine
 Jeff Bates
 Jason Michael Carroll
 Jimmy Wayne
@@ -1934,11 +1931,13 @@ James Otto|otto
 Josh Thompson
 Steve Holy|holy
 Craig Campbell
+Kip Moore
 Frankie Ballard|ballard
 George Birge|birge
 Matt Stell|stell
 Travis Denning|denning
 Ryan Hurd|hurd
+Tyler Hubbard
 Adam Doleac|doleac
 Stephen Wilson Jr.|stephen wilson jr
 Charles Wesley Godwin|godwin
@@ -1946,6 +1945,7 @@ John R. Miller|john r miller
 Nick Shoulders
 Waylon Wyatt
 Zach John King
+Zach Top
 Josh Meloy|meloy
 Mike Ryan
 Jon Wolfe
@@ -2036,6 +2036,7 @@ The Road Warrior|road warrior|mad max 2
 Blade Runner 2049
 Dune: Part Two|dune part two|dune 2|dune part 2
 Creed II|creed 2
+The Santa Clause 3|santa clause 3|santa clause 3 the escape clause
 The Hunger Games: Catching Fire|catching fire
 Mockingjay|the hunger games mockingjay
 The Twilight Saga: New Moon|new moon
@@ -2057,6 +2058,7 @@ Mission: Impossible - Fallout|fallout|mission impossible fallout
 Mission: Impossible - Ghost Protocol|ghost protocol
 The Bourne Supremacy|bourne supremacy
 The Bourne Ultimatum|bourne ultimatum
+Back to the Future Part III|back to the future 3
 Ocean's Twelve|oceans twelve|oceans 12
 Ocean's Thirteen|oceans thirteen|oceans 13
 Bad Boys II|bad boys 2
@@ -2083,18 +2085,22 @@ Legally Blonde 2
 Pitch Perfect 2
 Mamma Mia! Here We Go Again|mamma mia 2|here we go again
 Magic Mike XXL
+American Pie 2|american pie
 Grown Ups 2
 Paddington 2
 Kung Fu Panda 2
 How to Train Your Dragon 2
 Monsters University
 Toy Story 4
+Toy Story 5
 Shrek the Third|shrek 3
 Ice Age: The Meltdown|ice age 2
 Madagascar: Escape 2 Africa|madagascar 2
+Guardians of the Galaxy Vol. 3|guardians of the galaxy vol 3|guardians 3|guardians of the galaxy 3
 The Lion King II: Simba's Pride|lion king 2
 Halloween II|halloween 2
 Scream 2
+Hotel Transylvania 2
 Saw II|saw 2
 Evil Dead II|evil dead 2
 A Quiet Place Part II|a quiet place 2|quiet place 2
@@ -2104,16 +2110,20 @@ Batman Returns
 Batman Forever
 X2: X-Men United|x2|x-men 2|x men 2
 Logan
+The Christmas Chronicles 2|christmas chronicles 2
 Star Trek II: The Wrath of Khan|wrath of khan
 Predator 2
+Murder Mystery 2
 RoboCop 2|robocop 2
 Rambo: First Blood Part II|rambo 2|first blood part ii
 Kill Bill: Volume 2|kill bill 2|kill bill vol 2
 Gladiator II|gladiator 2
 Beetlejuice Beetlejuice
+The Equalizer 2|equalizer 2
 Wicked: For Good|wicked for good
 Sonic the Hedgehog 2|sonic 2
 Zootopia 2
+The Equalizer 3|equalizer 3
 Skyfall
 Goldfinger
 Before Sunset
@@ -2130,10 +2140,13 @@ Star Trek IV: The Voyage Home|star trek iv the voyage home|voyage home|star trek
 Psycho III
 Poltergeist II: The Other Side|poltergeist ii the other side|poltergeist 2
 The Texas Chainsaw Massacre 2|texas chainsaw massacre 2
+Mission: Impossible III|mission impossible iii|mission impossible 3
 Superman IV: The Quest for Peace|superman iv the quest for peace|superman 4|quest for peace
 A Nightmare on Elm Street 3: Dream Warriors|a nightmare on elm street 3 dream warriors|dream warriors
 Revenge of the Nerds II: Nerds in Paradise|revenge of the nerds ii nerds in paradise|nerds in paradise
+Daddy's Home 2|daddys home 2
 Police Academy 4: Citizens on Patrol|police academy 4 citizens on patrol|citizens on patrol
+Spider-Man 3|spider man 3
 Rambo III|rambo 3
 Crocodile Dundee II|crocodile dundee 2
 Halloween 4: The Return of Michael Myers|halloween 4 the return of michael myers|halloween 4
@@ -2144,7 +2157,6 @@ A Nightmare on Elm Street 5: The Dream Child|a nightmare on elm street 5 the dre
 Halloween 5
 The Karate Kid Part III|karate kid part iii|karate kid 3
 Smokey and the Bandit II|smokey and the bandit 2
-Back to the Future Part III|back to the future 3
 The Godfather Part III|godfather part iii|godfather 3|godfather part 3
 The NeverEnding Story II|neverending story ii|neverending story 2
 Child's Play 2|childs play 2
@@ -2160,6 +2172,7 @@ Beverly Hills Cop III|beverly hills cop 3
 City Slickers II|city slickers 2
 House Party 3
 Under Siege 2: Dark Territory|under siege 2 dark territory|under siege 2
+Rush Hour 2
 Free Willy 2
 Father of the Bride Part II|father of the bride 2
 Homeward Bound II: Lost in San Francisco|homeward bound ii lost in san francisco|homeward bound 2
@@ -2170,17 +2183,16 @@ Species II
 The Odd Couple II|odd couple ii
 Pocahontas II
 The Rage: Carrie 2|rage carrie 2|carrie 2
+Sonic the Hedgehog 3|sonic 3
 Terminator 3: Rise of the Machines|terminator 3 rise of the machines|terminator 3
 The Expendables 2|expendables 2
 The Expendables 3|expendables 3
-Rush Hour 2
 The Raid 2|raid 2
-The Equalizer 2|equalizer 2
-The Equalizer 3|equalizer 3
-Mission: Impossible III|mission impossible iii|mission impossible 3
+Kick-Ass 2|kick ass 2
 Transporter 2
 Transporter 3
 Taken 2
+Happy Gilmore 2
 Taken 3
 John Wick: Chapter 4|john wick chapter 4|john wick 4
 Nobody 2
@@ -2192,6 +2204,7 @@ The Accountant 2|accountant 2
 My Big Fat Greek Wedding 2
 Scream 3
 Scream 4
+Cars 3
 Final Destination 2
 Final Destination 3
 Final Destination 5
@@ -2223,15 +2236,9 @@ Paranormal Activity 3
 Paranormal Activity 4
 The Last Exorcism Part II|last exorcism part ii
 Sinister 2
-Guardians of the Galaxy Vol. 3|guardians of the galaxy vol 3|guardians 3|guardians of the galaxy 3
-Spider-Man 3|spider man 3
 The Amazing Spider-Man 2|amazing spider man 2
-Kick-Ass 2|kick ass 2
 Hellboy II: The Golden Army|hellboy ii the golden army|hellboy 2
 Creed III|creed 3
-Happy Gilmore 2
-American Pie 2|american pie
-Clerks II|clerks 2
 Scary Movie 4
 Nutty Professor II: The Klumps|nutty professor ii the klumps|klumps
 Super Troopers 2
@@ -2248,29 +2255,27 @@ A Haunted House 2
 Scary Movie 5
 Ride Along 2
 Neighbors 2: Sorority Rising|neighbors 2 sorority rising|neighbors 2
-Daddy's Home 2|daddys home 2
 Madagascar 3: Europe's Most Wanted|madagascar 3 europes most wanted|madagascar 3
 The Bad Guys 2|bad guys 2
 The Secret Life of Pets 2|secret life of pets 2
 Rio 2
 Cloudy with a Chance of Meatballs 2
-Hotel Transylvania 2
 Hotel Transylvania 3: Summer Vacation|hotel transylvania 3 summer vacation|hotel transylvania 3
 The Angry Birds Movie 2|angry birds movie 2
 The Lego Movie 2: The Second Part|lego movie 2 the second part|lego movie 2
 The Nut Job 2|nut job 2
 The Addams Family 2|addams family 2
 Ne Zha 2|nezha 2
-The Santa Clause 3|santa clause 3|santa clause 3 the escape clause
-The Christmas Chronicles 2|christmas chronicles 2
 Bad Santa 2
 Santa Paws 2: The Santa Pups|santa paws 2 the santa pups|santa paws 2
 Nativity 2: Danger in the Manger|nativity 2 danger in the manger
 Alien 3
 Men in Black II|men in black 2
 Men in Black 3
+Clerks II|clerks 2
 The Wandering Earth 2|wandering earth 2
 Critters 2
+Critters 3
 Rebel Moon – Part Two: The Scargiver|rebel moon part two the scargiver|rebel moon part two
 High School Musical 2
 High School Musical 3: Senior Year|high school musical 3 senior year|high school musical 3
@@ -2279,11 +2284,6 @@ Tall Girl 2
 Zombies 2|z o m b i e s 2
 Zombies 3
 Mean Girls 2
-Cars 3
-Toy Story 5
-Murder Mystery 2
-Critters 3
-Sonic the Hedgehog 3|sonic 3
 Despicable Me 4
 """, """
 Star Wars|a new hope
@@ -2388,6 +2388,7 @@ Blue Monday
 Don't You Want Me|dont you want me
 Call Me
 Physical
+Bette Davis Eyes
 9 to 5|nine to five
 Islands in the Stream
 Endless Love
@@ -2453,22 +2454,11 @@ Abracadabra
 Centerfold
 867-5309/Jenny|867-5309|jenny|8675309
 My Sharona is wrong
+Don't Stop Believin twice is wrong
 I Ran (So Far Away)|i ran
 Safety Dance|the safety dance
 She Blinded Me with Science
 Rio
-Girls on Film
-True
-Uptown Girl
-We Didn't Start the Fire|we didnt start the fire
-It's Still Rock and Roll to Me|its still rock and roll to me
-Free Fallin'|free fallin|free falling
-I Won't Back Down|i wont back down
-Fast Car
-Luka
-Sweet Caroline is wrong
-We Are the World
-Bette Davis Eyes
 Hit Me with Your Best Shot
 Love Is a Battlefield
 I Still Haven't Found What I'm Looking For
@@ -2480,6 +2470,17 @@ Crazy Train
 Patience
 Nothin' but a Good Time|nothing but a good time
 Talk Dirty to Me
+Girls on Film
+True
+Uptown Girl
+We Didn't Start the Fire|we didnt start the fire
+It's Still Rock and Roll to Me|its still rock and roll to me
+Free Fallin'|free fallin|free falling
+I Won't Back Down|i wont back down
+Fast Car
+Luka
+Sweet Caroline is wrong
+We Are the World
 Round and Round
 We're Not Gonna Take It|were not gonna take it
 I Wanna Rock
@@ -2733,7 +2734,6 @@ Don't Believe the Hype|dont believe the hype
 Colors
 6 in the Mornin'|6 in the morning
 Boyz-n-the-Hood|boyz n the hood
-Don't Stop Believin twice is wrong
 """.replace("Don't Stop 'Til You Get Enough is wrong\n", '').replace('Open Your Heart is wrong\n', '').replace('My Sharona is wrong\n', '').replace('Sweet Caroline is wrong\n', '').replace("Don't Stop Believin twice is wrong\n", ''), """
 Bohemian Rhapsody
 Video Killed the Radio Star
@@ -2885,13 +2885,21 @@ Tee Higgins
 Jaylen Waddle|waddle
 Garrett Wilson
 Puka Nacua|nacua|puka
+Chris Olave
+DeVonta Smith
 Malik Nabers|nabers
 Brian Thomas Jr.|brian thomas
 Marvin Harrison Jr.
 Terry McLaurin|mclaurin
 DJ Moore
 Nico Collins
+Ladd McConkey
 Drake London
+Brandin Cooks
+Tyler Lockett
+Michael Thomas
+Jarvis Landry
+Adam Thielen
 De'Von Achane|devon achane|achane
 Breece Hall
 Kyren Williams
@@ -2904,14 +2912,6 @@ Larry Johnson
 Ahman Green
 Warrick Dunn
 Mike Alstott|alstott
-Chris Olave
-DeVonta Smith
-Ladd McConkey
-Brandin Cooks
-Tyler Lockett
-Michael Thomas
-Jarvis Landry
-Adam Thielen
 Danny Amendola
 Deion Branch
 Troy Brown
@@ -3272,11 +3272,11 @@ Lefty Gomez
 Don Sutton|sutton
 Tommy John
 Jim Kaat|kaat
+Hal Newhouser
+Red Ruffing
 Dave Stieb|stieb
 Jose Fernandez
 Chris Archer
-Hal Newhouser
-Red Ruffing
 Ed Walsh
 Addie Joss
 Rube Waddell
@@ -3614,6 +3614,15 @@ Give It Away
 Scar Tissue
 Californication
 November Rain
+Longview
+Dreams
+You Learn
+Slide
+Hey Jealousy
+Walkin' on the Sun|walking on the sun
+Fly
+Every Morning
+Spiderwebs
 Black or White
 Remember the Time
 You Are Not Alone
@@ -3651,6 +3660,20 @@ My Name Is
 Hard Knock Life (Ghetto Anthem)|hard knock life
 Doo Wop (That Thing)|doo wop|that thing
 Ready or Not
+Big Poppa
+Insane in the Brain
+Hip Hop Hooray
+On Bended Knee
+Emotions
+Dreamlover
+Honey
+I'm Every Woman|im every woman
+Exhale (Shoop Shoop)|exhale
+The Power of Love|power of love
+It's All Coming Back to Me Now|its all coming back to me now
+You're Makin' Me High|youre makin me high
+Breathe Again
+Take a Bow
 No Diggity
 Return of the Mack
 Pony
@@ -3663,8 +3686,18 @@ Quit Playing Games (with My Heart)|quit playing games
 As Long as You Love Me
 Tearin' Up My Heart|tearin up my heart
 I Want You Back
+What a Girl Wants
 Sometimes
 (You Drive Me) Crazy|you drive me crazy
+Bug a Boo
+One in a Million
+Real Love
+Not Gon' Cry|not gon cry
+I Believe I Can Fly
+Bump n' Grind|bump n grind
+Red Light Special
+What About Your Friends
+Don't Let Go (Love)|dont let go
 Say You'll Be There|say youll be there
 2 Become 1
 Spice Up Your Life
@@ -3685,6 +3718,10 @@ Nothing Compares 2 U|nothing compares to you
 Hold On
 Free Your Mind
 My Lovin' (You're Never Gonna Get It)|my lovin|never gonna get it
+Weak
+Right Here
+All 4 Love
+Rump Shaker
 Rhythm of the Night
 Show Me Love
 Finally
@@ -3694,43 +3731,6 @@ If You Had My Love
 Waiting for Tonight
 Bailamos
 Thank U|thank you
-Longview
-Dreams
-You Learn
-Slide
-Hey Jealousy
-Walkin' on the Sun|walking on the sun
-Fly
-Every Morning
-Spiderwebs
-Big Poppa
-Insane in the Brain
-Hip Hop Hooray
-On Bended Knee
-Emotions
-Dreamlover
-Honey
-I'm Every Woman|im every woman
-Exhale (Shoop Shoop)|exhale
-The Power of Love|power of love
-It's All Coming Back to Me Now|its all coming back to me now
-You're Makin' Me High|youre makin me high
-Breathe Again
-Take a Bow
-What a Girl Wants
-Bug a Boo
-One in a Million
-Real Love
-Not Gon' Cry|not gon cry
-I Believe I Can Fly
-Bump n' Grind|bump n grind
-Red Light Special
-What About Your Friends
-Don't Let Go (Love)|dont let go
-Weak
-Right Here
-All 4 Love
-Rump Shaker
 Humpin' Around|humpin around
 That's the Way Love Goes|thats the way love goes
 Again
@@ -4444,24 +4444,6 @@ Julianne
 Julien
 Julissa
 Junior
-Jupiter
-Justus
-Jaquan
-Jasiah
-Javion
-Jaxton
-Jaylin
-Jazz
-Jeanine
-Jelani
-Jenson
-Jeremias
-Jerald
-Jess
-Jiselle
-Joah
-Joss
-Jovie
 Jacques
 Jael
 Jaheim
@@ -4472,22 +4454,40 @@ Jamison
 Jancis
 Janis
 Janna
+Jupiter
+Justus
+Jaquan
 Jaron
 Jaslyn
+Jasiah
+Javion
+Jaxton
+Jaylin
 Jayne
 Jayson
+Jazz
+Jeanine
+Jelani
 Jem
 Jemima
 Jena
 Jenifer
 Jenni
 Jennie
+Jenson
+Jeremias
+Jerald
 Jerod
 Jerrod
+Jess
 Jezebel
 Jimmie
 Jin
 Joachim
+Jiselle
+Joah
+Joss
+Jovie
 Jobeth
 Jocelin
 Jock
@@ -4972,17 +4972,6 @@ Shaun Livingston|livingston
 Goran Dragic|dragic
 Ricky Rubio|rubio
 Victor Oladipo|oladipo
-Bronny James|bronny
-Stephon Castle
-Reed Sheppard
-Tim Hardaway Jr.|tim hardaway jr
-Mookie Blaylock|blaylock
-Earl Boykins|boykins
-Hersey Hawkins
-Fat Lever
-K.C. Jones|kc jones
-O.J. Mayo|oj mayo
-Kyle Korver|korver
 Devin Vassell
 Spencer Dinwiddie
 Malcolm Brogdon
@@ -4991,20 +4980,31 @@ Collin Sexton
 Scoot Henderson
 Immanuel Quickley
 Jalen Suggs
+Bronny James|bronny
+Stephon Castle
+Reed Sheppard
 Dyson Daniels
 Mark Jackson
+Tim Hardaway Jr.|tim hardaway jr
+Mookie Blaylock|blaylock
 Terrell Brandon
 Damon Stoudamire
 Vinnie Johnson|the microwave
 Norm Nixon
 Andrew Toney
 Alvin Robertson
+Earl Boykins|boykins
+Hersey Hawkins
+Fat Lever
 Dale Ellis
 Ricky Pierce
 Rolando Blackman
 Derek Harper
 Jo Jo White
+K.C. Jones|kc jones
 Bill Sharman
+O.J. Mayo|oj mayo
+Kyle Korver|korver
 Slater Martin
 Bob Davies
 Paul Westphal
@@ -5432,9 +5432,13 @@ The Sing-Off|sing off|the sing off
 Celebrity Apprentice|the celebrity apprentice
 Celebrity Big Brother
 I'm a Celebrity... Get Me Out of Here!|im a celebrity get me out of here|im a celebrity
+Top Chef Masters
 Special Forces: World's Toughest Test|special forces
+RuPaul's Drag Race UK|drag race uk
+RuPaul's Drag Race All Stars|drag race all stars|all stars
 Claim to Fame
 Kid Nation
+The Challenge: All Stars|challenge all stars
 Rock the Block
 Design Star|hgtv design star
 Worst Cooks in America|worst cooks
@@ -5458,6 +5462,10 @@ Rhythm + Flow|rhythm and flow
 Building the Band
 Strictly Come Dancing|strictly
 Britain's Got Talent|britains got talent|bgt
+A Shot at Love with Tila Tequila|a shot at love
+Tough Enough
+The Ultimate Fighter|ultimate fighter
+The Contender|contender
 Pop Idol
 The Golden Bachelor|golden bachelor
 The Golden Bachelorette|golden bachelorette
@@ -5474,10 +5482,20 @@ Floor Is Lava|the floor is lava
 Skating with the Stars
 The Glass House|glass house
 Rock Star: INXS|rock star inxs|rock star
+Popstars
+The Four|the four: battle for stardom
+American Song Contest
 Lip Sync Battle
 Dancing on Ice
 The Great Pottery Throw Down|pottery throw down
+The Great British Sewing Bee|sewing bee
+Making It
 Glow Up
+Skin Wars
+Spring Baking Championship
+The Next Iron Chef|next iron chef
+The Great Food Truck Race|great food truck race
+The Taste|taste
 The Big Flower Fight|big flower fight
 School of Chocolate
 Baking Impossible
@@ -5486,6 +5504,7 @@ Zumbo's Just Desserts|zumbos just desserts
 The Final Table|final table
 Barbecue Showdown|american barbecue showdown
 Pressure Cooker
+Top Design
 The Trust|the trust a game of greed
 Million Dollar Secret
 The Anonymous
@@ -5494,22 +5513,6 @@ The Summit|summit
 Dance 100
 Destination X
 99 to Beat
-A Shot at Love with Tila Tequila|a shot at love
-Tough Enough
-The Ultimate Fighter|ultimate fighter
-The Contender|contender
-Popstars
-The Four|the four: battle for stardom
-American Song Contest
-The Great British Sewing Bee|sewing bee
-Making It
-Skin Wars
-Spring Baking Championship
-The Next Iron Chef|next iron chef
-Top Chef Masters
-The Great Food Truck Race|great food truck race
-The Taste|taste
-Top Design
 Work of Art|work of art: the next great artist
 Shear Genius
 Make Me a Supermodel
@@ -5539,11 +5542,8 @@ Real Chance of Love
 I Love Money
 Charm School
 Bad Girls All-star Battle
-The Challenge: All Stars|challenge all stars
 Real World/road Rules Challenge
 Canada's Drag Race
-RuPaul's Drag Race All Stars|drag race all stars|all stars
-RuPaul's Drag Race UK|drag race uk
 The Boulet Brothers' Dragula|dragula
 Legendary
 Canadian Idol
@@ -5596,6 +5596,8 @@ _rare_turn('Name something people eat or drink at breakfast', FOOD, 'd_breakfast
 Eggs|egg|scrambled eggs|fried eggs|fried egg|scrambled egg
 Bacon
 Pancakes|pancake|flapjacks|hotcakes
+Baguette
+Pho
 Cereal
 Coffee
 Waffles|waffle
@@ -5611,18 +5613,24 @@ Milk
 Muffin|muffins|blueberry muffin
 Donut|doughnut|donuts|doughnuts
 Fruit|fresh fruit|berries
+Apple fritter|fritter
 Banana
 Tea|hot tea
 Omelet|omelette
 Biscuits and gravy|biscuits & gravy|sausage gravy
+Bear claw
 Biscuit|biscuits
 Grits
 Breakfast burrito
+Cruller
+Brioche
 Breakfast sandwich|egg mcmuffin|mcmuffin|egg sandwich|bacon egg and cheese
 Croissant
+Long John
 English muffin
 Granola
 Smoothie
+Fruit salad
 Ham
 Avocado toast
 Pop-Tarts|pop tarts|pop tart
@@ -5633,11 +5641,16 @@ Quiche
 Frittata
 Crepes|crepe
 Parfait|yogurt parfait
+Paratha
+Pain au chocolat|chocolate croissant
 Lox|bagel and lox|smoked salmon
 Steak and eggs
+Labneh
 Chicken and waffles
+Rice cake|rice cakes
 Corned beef hash|hash
 Scrapple
+Cronut
 Pork roll|taylor ham
 Canadian bacon
 Turkey bacon
@@ -5648,38 +5661,56 @@ Tomato juice|v8
 Hot chocolate|cocoa|hot cocoa
 Chocolate milk
 Protein shake
+Bran Muffin
 Mimosa|mimosas
+Corn muffin
 Bloody Mary
 Toaster Strudel|toaster strudels
+Banana nut muffin
+Salmon Croquettes|salmon patties
 Eggo waffles|eggo|eggos
+Shrimp and grits
 Cream of Wheat|farina
 Granola bar|breakfast bar
 Breakfast pizza
 Huevos rancheros
+Monte Cristo
 Chilaquiles
 Breakfast tacos|breakfast taco
 Migas
+Toast Soldiers|eggs and soldiers|dippy eggs
+Sausage biscuit
+Applesauce
+French toast casserole|baked french toast
 Shakshuka
+Zucchini bread|pumpkin bread
 Congee
 Beignets|beignet
 Danish|cheese danish
+Raisins
 Scone|scones
 Coffee cake
+Sabich
 Banana bread
 Jam or jelly|toast with jam|jam|jelly
+Bourekas
 Peanut butter toast|peanut butter
 Cottage cheese
+Smoothie bowl
 Hard-boiled egg|hard boiled egg|boiled egg|hard boiled eggs
 Poached egg|poached eggs
+Manakish|manakeesh
 Overnight oats
 Chia pudding
 Acai bowl|açaí bowl
 Muesli
 Kolache|kolaches
 Spam
+Dim sum
 Chorizo|chorizo and eggs
 Country ham
 Chicken fried steak|country fried steak
+Idli|dosa
 Dutch baby
 Blintzes|blintz
 Latkes|potato pancakes
@@ -5689,20 +5720,25 @@ Baked beans|beans on toast
 Black pudding
 Kippers
 Porridge
+Weisswurst
 Miso soup
 Cold pizza|leftover pizza
 Energy drink|red bull
 Water
 Espresso
+Pork chops|pork chop
 Latte
 Cappuccino
 Iced coffee|cold brew
 Chai|chai latte
+Popover
 Butter
 Syrup|maple syrup
 Cream cheese
 Tater tots
 Strawberries
+Bialy
+Molletes
 Blueberries
 Apple
 Melon|cantaloupe
@@ -5712,127 +5748,91 @@ Breakfast casserole
 Monkey bread
 Sticky buns|sticky bun
 French toast sticks
+Malt-O-Meal|malt o meal
 Pigs in a blanket
 Kielbasa
 Fried apples
 Rice
 Tamales
 Pan dulce|conchas
+White pudding
 Churros
 Arepas|arepa
 Bubble and squeak
-Apple fritter|fritter
 Egg in a hole|toad in the hole|egg in a basket
-Matzo brei
-Bialy
-Bourekas
-Jachnun
-Malawach
-Sabich
-Popover
-Zucchini bread|pumpkin bread
-Monte Cristo
-Croque madame
-Plantains
-Idli|dosa
-Paratha
-Menemen
-Ful medames|ful
-Labneh
-Simit
-Smoothie bowl
+Onigiri
 Silver dollar pancakes
 Blueberry pancakes
 Chocolate chip pancakes
+Matzo brei
 Belgian waffle|belgian waffles
-Sausage biscuit
 Chicken biscuit
 Kedgeree
-Toast Soldiers|eggs and soldiers|dippy eggs
 Potato Farl
-White pudding
+Simit
+Jachnun
 Ulster Fry
-Dim sum
-Natto
 Tamagoyaki
-Onigiri
-Pho
-Upma
-Poha
+Malawach
 Nasi Lemak
+Scotch Egg
 Kaya toast
+Upma
 Champorado
 Tapsilog|silog
 Longganisa|longanisa
 Loco moco
 Portuguese sausage|linguica
+Quark
 Gallo Pinto
 Mangú
+Brötchen|cold cuts|cheese and cold cuts
 Ackee and saltfish
 Fried Dumplings
 Doubles
 Börek
-Manakish|manakeesh
 Bircher muesli
-Quark
-Brötchen|cold cuts|cheese and cold cuts
-Weisswurst
 Rye bread|sm rrebr d
+Plantains
 Skyr
+Ful medames|ful
 Syrniki
+Poha
 Blini
 Kasha
-Pain au chocolat|chocolate croissant
-Tartine|bread and jam|toast and jam|bread and butter
-Brioche
-Baguette
 Cornetto
 Pan Con Tomate|pan tostado
 Tortilla española|spanish tortilla|spanish omelette
+Tartine|bread and jam|toast and jam|bread and butter
 Pastel de nata|pasteis de nata
 Medialunas
-Molletes
 Atole|champurrado
-Red-eye Gravy|red eye gravy
+Croque madame
 Liver mush|livermush
-Goetta
 Fried bologna
+Red-eye Gravy|red eye gravy
 Chipped beef on toast|sos|creamed chipped beef
+Natto
 Cheese grits
-Shrimp and grits
-Salmon Croquettes|salmon patties
-Pork chops|pork chop
 Hash brown casserole
-Skillet|breakfast skillet|scramble
 Denver omelet|western omelet|denver omelette
-Scotch Egg
 Breakfast bowl
 Grain Bowl
 Cinnamon toast
 Raisin toast
 Fried Bread
-Bear claw
-Long John
-Cruller
-Cronut
-Bran Muffin
-Corn muffin
-Banana nut muffin
 Breakfast cookie
-Rice cake|rice cakes
-Fruit salad
-Applesauce
-Raisins
 Carnation Instant Breakfast|instant breakfast
 Hot Pocket|breakfast hot pocket
-Malt-O-Meal|malt o meal
 Cornmeal Mush|mush|fried mush
+Skillet|breakfast skillet|scramble
 Croissan'wich|croissanwich
 Breakfast Crunchwrap
-French toast casserole|baked french toast
+Menemen
 Stuffed french toast
 Pain Perdu
 Lemon Ricotta Pancakes
+Goetta
 Potato hash|sweet potato hash
 Tofu Scramble
 """, """
@@ -5939,6 +5939,7 @@ Maisie
 Makayla|mikayla|michaela
 Malia
 Mallory
+Marc
 Mara
 Margot|margo
 Mariana
@@ -6036,24 +6037,6 @@ Mamie
 Marcy|marci
 Margie
 Marianne|maryann|mary ann
-Maryam|mariam
-Marta
-Maryjane|mary jane
-Matilda
-Mattie
-Meg
-Mei
-Merry
-Meryl
-Mimi
-Ming
-Minerva
-Montana
-Mckinley
-Maren
-Marguerite
-Mirabelle
-Marc
 Marion
 Maci
 Macon
@@ -6071,9 +6054,26 @@ Manon
 Mansur
 Marcela
 Marcie
+Maryam|mariam
+Marta
+Maryjane|mary jane
+Matilda
+Mattie
+Meg
+Mei
+Merry
+Meryl
+Mimi
+Ming
+Minerva
+Montana
+Mckinley
+Maren
 Marge
 Margery
+Marguerite
 Mari
+Mirabelle
 Marianna
 Maricela
 Mariela
@@ -6524,6 +6524,7 @@ Charles Haley|haley
 Derrick Thomas
 Kevin Greene
 Derrick Brooks
+Ronde Barber
 Zach Thomas
 Ray Nitschke|nitschke
 Jack Ham
@@ -6535,6 +6536,7 @@ Randy White
 Alan Page
 Howie Long
 Ed "Too Tall" Jones|too tall jones|ed jones
+Harvey Martin
 William "Refrigerator" Perry|refrigerator perry|the fridge|william perry
 Richard Dent|dent
 Dan Hampton
@@ -6555,6 +6557,10 @@ Jack Tatum|tatum
 Lyle Alzado|alzado
 Bubba Smith
 Carl Eller|eller
+Jim Marshall
+Willie Davis
+Herb Adderley
+Willie Wood
 Jack Youngblood|youngblood
 Simeon Rice
 Cameron Jordan
@@ -6588,6 +6594,7 @@ Asante Samuel
 Antonio Cromartie|cromartie
 Nnamdi Asomugha|asomugha
 DeAngelo Hall
+Clay Matthews Jr.
 Charles Tillman|peanut tillman
 Lance Briggs|briggs
 London Fletcher
@@ -6605,8 +6612,12 @@ LaVar Arrington|arrington
 Sean Lee
 Travis Hunter
 Night Train Lane|dick lane
+Sam Huff
+Gino Marchetti
+Ted Hendricks
 Lester Hayes
 Mike Haynes
+Willie Brown
 Aeneas Williams
 Ken Houston
 Elvin Bethea
@@ -6645,16 +6656,6 @@ Thomas Davis
 Dont'a Hightower|donta hightower|hightower
 Jerod Mayo|mayo
 Brian Cushing|cushing
-Ronde Barber
-Harvey Martin
-Jim Marshall
-Willie Davis
-Herb Adderley
-Willie Wood
-Sam Huff
-Gino Marchetti
-Ted Hendricks
-Willie Brown
 Steve McMichael
 Wilber Marshall
 Otis Wilson
@@ -6747,7 +6748,6 @@ Michael McCrary
 Chris McAlister
 Bart Scott
 Joe Haden
-Clay Matthews Jr.
 Michael Dean Perry
 Hanford Dixon
 Frank Minnifield
@@ -6867,12 +6867,14 @@ Yard House
 California Pizza Kitchen|cpk
 Cheddar's|cheddars
 O'Charley's|ocharleys
+Bonanza
 Logan's Roadhouse|logans roadhouse|logans
 Perkins
 Ruth's Chris|ruths chris|ruth's chris steak house
 The Capital Grille|capital grille
 Morton's|mortons|morton's the steakhouse
 Fogo de Chao|fogo de chão|fogo
+Shells
 Texas de Brazil
 The Melting Pot|melting pot
 Dave & Buster's|dave and busters|dave & busters
@@ -6900,12 +6902,15 @@ Ponderosa
 Sizzler
 Big Boy|frisch's big boy|frischs|bobs big boy
 Johnny Rockets
+Piccadilly
 Steak 'n Shake|steak n shake|steak and shake
 Bar Louie
+Chuck E. Cheese|chuck e cheese
 Houlihan's|houlihans
 Claim Jumper
 Black Angus
 Saltgrass Steak House|saltgrass
+Eureka!|eureka
 Cooper's Hawk|coopers hawk
 Brio|brio italian grille
 Bravo|bravo italian kitchen
@@ -6986,16 +6991,8 @@ Shogun
 Kobe Japanese Steakhouse|kobe
 Sakura
 Bertucci's|bertuccis
-Ninety Nine|99 restaurant|ninety nine restaurant
-Chuck E. Cheese|chuck e cheese
 Plaza Azteca
-Tony Roma's|tony romas
-The Old Spaghetti Factory|old spaghetti factory
-True Food Kitchen
-Founding Farmers
-Clyde's|clydes
-Metro Diner
-Bonanza
+Ninety Nine|99 restaurant|ninety nine restaurant
 Ryan's|ryans
 Coco's|cocos|cocos bakery
 Carrows
@@ -7005,7 +7002,7 @@ Johnny Carino's|johnny carinos|carinos
 Spaghetti Warehouse
 Lone Star Steakhouse|lone star
 Colton's|coltons
-Fuddruckers
+Tony Roma's|tony romas
 Giordano's|giordanos
 Lou Malnati's|lou malnatis
 Gino's East|ginos east
@@ -7034,13 +7031,10 @@ HuHot|huhot mongolian grill
 bd's Mongolian Grill|bds mongolian grill|bds mongolian|bds
 Sugarfish
 Big Bowl
-Eureka!|eureka
-Shells
 Damon's|damons
 Max & Erma's|max and ermas
 Buffalo Wings & Rings|buffalo wings and rings|wings and rings
 Ground Round
-Howard Johnson's|howard johnsons|hojos
 Sambo's|sambos
 Country Kitchen
 Happy Chef
@@ -7053,15 +7047,17 @@ Maple Street Biscuit Company|maple street
 Ruby Slipper
 Egg Harbor Cafe|egg harbor
 Walker Bros.|walker bros|walker brothers
+Beefeater
 Yolk
+Fuddruckers
 Famous Toastery
 Luby's|lubys
-Piccadilly
 Furr's|furrs
 Morrison's|morrisons|morrisons cafeteria
 K&W|k and w|k and w cafeteria
 Souplantation|sweet tomatoes
 Old Country Buffet|hometown buffet
+The Old Spaghetti Factory|old spaghetti factory
 Sirloin Stockade
 Quincy's|quincys
 York Steak House
@@ -7072,11 +7068,14 @@ Hoss's|hosss
 Charlie Brown's|charlie browns
 Oceanaire
 The Boiling Crab|boiling crab
+True Food Kitchen
 Hot N Juicy|hot n juicy crawfish
 Juicy Crab
+Founding Farmers
 Crab Du Jour
 Angry Crab Shack|angry crab
 Fish City Grill
+Clyde's|clydes
 Mitchell's Fish Market|mitchells fish market|mitchells
 Phillips|phillips seafood
 Flanigan's|flanigans
@@ -7085,21 +7084,21 @@ Ker's Winghouse|kers winghouse|winghouse
 Sweetwater Tavern
 Taziki's|tazikis
 Aladdin's|aladdins
-Nando's|nandos
 Wagamama
 Pizza Express|pizzaexpress
 Zizzi
 Prezzo
 Bella Italia
 Frankie & Benny's|frankie and bennys
+Howard Johnson's|howard johnsons|hojos
 Harvester
 Toby Carvery
-Beefeater
 Wetherspoons|wetherspoon|spoons
 Swiss Chalet
 St-Hubert|st hubert
 The Keg|keg
 Boston Pizza
+Nando's|nandos
 East Side Mario's|east side marios
 Montana's|montanas
 Kelsey's|kelseys
@@ -7108,6 +7107,7 @@ Earls
 Cactus Club|cactus club cafe
 Moxies
 Milestones
+Metro Diner
 White Spot
 Smitty's|smittys
 Cora|coras
@@ -7503,6 +7503,15 @@ I'm Real|im real
 Jenny from the Block
 Get Right
 Lady Marmalade
+Just Like a Pill
+Beautiful Girls
+The Sweet Escape|sweet escape
+Say It Right
+My Love
+What Goes Around... Comes Around|what goes around comes around
+Through the Wire
+Heartless
+Love Lockdown
 Can't Get You Out of My Head|cant get you out of my head
 Music
 Hung Up
@@ -7530,12 +7539,14 @@ Who Let the Dogs Out
 Thong Song
 Ride wit Me|ride with me
 Country Grammar
+No One Knows
 Hot n Cold|hot and cold
 I Kissed a Girl
 Waking Up in Vegas
 Fergalicious
 Glamorous
 Big Girls Don't Cry|big girls dont cry
+Crazy Frog|axel f
 London Bridge
 Don't Cha|dont cha
 Buttons
@@ -7550,6 +7561,17 @@ Empire State of Mind
 Izzo (H.O.V.A.)|izzo|hova
 Dirt Off Your Shoulder
 Big Pimpin'|big pimpin
+Roses
+Air Force Ones
+Grillz
+What's Luv?|whats luv
+Be Without You
+Touch My Body
+You Don't Know My Name|you dont know my name
+U Remind Me|you remind me
+Confessions Part II|confessions
+Ignition (Remix)|ignition
+Step in the Name of Love
 Beautiful Day
 Vertigo
 Clint Eastwood
@@ -7596,39 +7618,6 @@ Run It!|run it
 Kiss Kiss
 Forever
 With You
-I Wanna Love You
-Shut Up and Drive
-Pocketful of Sunshine
-Love Song
-Mercy
-Rehab
-Valerie
-American Boy
-Chasing Pavements
-7 Things
-See You Again
-Burnin' Up|burnin up
-Year 3000
-Potential Breakup Song
-Just Like a Pill
-The Sweet Escape|sweet escape
-Say It Right
-My Love
-What Goes Around... Comes Around|what goes around comes around
-Through the Wire
-Heartless
-Love Lockdown
-Roses
-Air Force Ones
-Grillz
-What's Luv?|whats luv
-Be Without You
-Touch My Body
-You Don't Know My Name|you dont know my name
-U Remind Me|you remind me
-Confessions Part II|confessions
-Ignition (Remix)|ignition
-Step in the Name of Love
 No Air
 Stop and Stare
 A Thousand Miles|thousand miles
@@ -7653,6 +7642,20 @@ Banana Pancakes
 Your Body Is a Wonderland
 Daughters
 Waiting on the World to Change
+I Wanna Love You
+Shut Up and Drive
+Pocketful of Sunshine
+Love Song
+Mercy
+Rehab
+Valerie
+American Boy
+Chasing Pavements
+7 Things
+See You Again
+Burnin' Up|burnin up
+Year 3000
+Potential Breakup Song
 Gravity
 You and Me
 She Will Be Loved
@@ -7696,7 +7699,6 @@ Ms. New Booty|ms new booty
 Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
 I'm N Luv (Wit a Stripper)|im in love with a stripper
 Don't Matter|dont matter
-Beautiful Girls
 Fire Burning
 Tim McGraw
 White Horse
@@ -7723,7 +7725,6 @@ Hate to Say I Told You So
 Jerk It Out
 Steady, As She Goes|steady as she goes
 Icky Thump
-No One Knows
 The Pretender|pretender
 Best of You
 Times Like These
@@ -7747,7 +7748,6 @@ One More Time
 Harder, Better, Faster, Stronger|harder better faster stronger
 The Ketchup Song|ketchup song|asereje
 Dragostea Din Tei|numa numa
-Crazy Frog|axel f
 Cha Cha Slide
 Cupid Shuffle
 """, """
@@ -7928,9 +7928,16 @@ Mel Ott|ott
 Hank Greenberg|greenberg
 Shoeless Joe Jackson|shoeless joe|joe jackson
 Josh Gibson
+Eddie Mathews
+Al Kaline
+Lou Brock
 Tris Speaker|speaker
 Pee Wee Reese|reese
 Phil Rizzuto|rizzuto|scooter
+Robin Yount
+Paul Molitor
+Alan Trammell
+Lou Whitaker
 Christian Yelich|yelich
 Cody Bellinger|bellinger
 Anthony Rizzo|rizzo
@@ -7975,20 +7982,6 @@ Lance Berkman|berkman
 Miguel Tejada|tejada
 Alfonso Soriano|soriano
 Carlos Delgado|delgado
-Paul Konerko|konerko
-Magglio Ordonez
-Grady Sizemore|sizemore
-Victor Martinez
-Nelson Cruz
-Jose Bautista|joey bats|bautista
-Edwin Encarnacion|encarnacion
-Eddie Mathews
-Al Kaline
-Lou Brock
-Robin Yount
-Paul Molitor
-Alan Trammell
-Lou Whitaker
 Kevin Youkilis
 Hanley Ramirez
 Matt Holliday
@@ -7997,6 +7990,13 @@ Jackson Merrill
 Jackson Holliday
 Will Smith
 J.T. Realmuto|jt realmuto
+Paul Konerko|konerko
+Magglio Ordonez
+Grady Sizemore|sizemore
+Victor Martinez
+Nelson Cruz
+Jose Bautista|joey bats|bautista
+Edwin Encarnacion|encarnacion
 Yasiel Puig
 Troy Tulowitzki
 Carlos Gonzalez
@@ -8575,16 +8575,25 @@ Matt Damon
 
 _rare_turn('Name something served at a backyard cookout or barbecue', FOOD, 'd_cookout', """
 Hamburgers|burgers|burger|hamburger|cheeseburger|cheeseburgers
+Caesar salad
 Hot dogs|hot dog|hotdogs|hotdog
+Peanuts
 Ribs|bbq ribs|baby back ribs
+Bacon
 Corn on the cob|corn
 Potato salad
+Key Lime Pie
 Baked beans|beans
 Coleslaw|cole slaw|slaw
 Watermelon
+Marshmallows|roasted marshmallows
+Fajitas
 Chips|potato chips
+Greek salad
 Grilled chicken|chicken|bbq chicken|barbecue chicken
+Jalapeños
 Steak|steaks
+Meatballs
 Bratwurst|brats|brat
 Beer
 Pulled pork
@@ -8602,10 +8611,12 @@ Macaroni salad
 Fruit salad|fruit
 Cornbread
 Pickles
+Pimento cheese
 Ketchup
 Mustard
 Relish
 Buns|hamburger buns|hot dog buns
+Biscuits
 Cheese
 Lettuce
 Tomato|tomatoes
@@ -8619,28 +8630,36 @@ Salmon|grilled salmon|fish
 Veggie burger|veggie burgers
 Turkey burger|turkey burgers
 Grilled vegetables|grilled veggies|veggies|vegetables
+Tortilla chips
 Pineapple|grilled pineapple
 Peppers|bell peppers
 Zucchini
 Asparagus
 Baked potato|baked potatoes|potatoes
 Sweet potato|sweet potatoes
+Charcuterie
 Onion rings
 Green beans
 Collard greens|greens
+Jerk chicken
 Cucumber salad
 Caprese salad|caprese
 Salad|green salad|garden salad
+Sauerkraut
+Beer can chicken
 Jell-O|jello
 Ice cream
 Popsicles|popsicle
 Pie|apple pie
 Brownies
+Cowboy caviar
 Cookies
 Cupcakes
 Cake
+Fruit tray
 Cobbler|peach cobbler
 Banana pudding
+Corn pudding
 Strawberry shortcake
 Water|bottled water
 Margaritas|margarita
@@ -8649,17 +8668,22 @@ Hard seltzer|white claw|seltzer
 Sangria
 Punch
 Kool-Aid|kool aid
+Jell-O shots|jell o shots|jello shots
 Juice boxes|juice
 Tri-tip|tri tip
+Watergate salad
 Lamb chops|lamb
 Pork chops
 Chili
 Hush puppies
 Texas toast|garlic bread
+Pea Salad
 Rolls|dinner rolls|bread
 Barbecue sauce|bbq sauce
+Corn salad
 Hot sauce
 Mayonnaise|mayo
+Low country boil|shrimp boil|frogmore stew
 Ranch|ranch dressing
 Sliders
 Hot links
@@ -8671,6 +8695,7 @@ Elote|mexican street corn|street corn
 Grilled peaches|peaches
 Queso
 Seven-layer dip|7 layer dip|seven layer dip
+Corn dogs
 Veggie tray|vegetable tray|crudites
 Cheese and crackers|crackers
 Pigs in a blanket
@@ -8683,6 +8708,7 @@ Crawfish|crawfish boil
 Tacos|carne asada
 Portobello mushrooms|mushrooms|portobello
 Tofu
+Snow cones|sno cones|shaved ice
 Ambrosia|ambrosia salad
 Broccoli salad
 Three-bean salad|three bean salad|bean salad
@@ -8712,38 +8738,12 @@ Hummus
 Spinach dip
 Pretzels
 Popcorn
-Nachos
-Bacon
-Jerk chicken
-Beer can chicken
-Cowboy caviar
-Fruit tray
-Marshmallows|roasted marshmallows
-Jell-O shots|jell o shots|jello shots
-Fajitas
-Watergate salad
 Tomato salad
-Greek salad
-Corn salad
-Pimento cheese
-Corn pudding
+Nachos
 Grilled peppers and onions|peppers and onions|grilled onions
-Caesar salad
-Pea Salad
-Corn dogs
 Sloppy joes
-Low country boil|shrimp boil|frogmore stew
-Biscuits
-Key Lime Pie
-Snow cones|sno cones|shaved ice
-Sauerkraut
-Jalapeños
-Meatballs
-Charcuterie
 Whole hog|pig roast|roast pig|whole pig
-Peanuts
 Sunflower seeds
-Tortilla chips
 """, """
 Sushi
 Soup
@@ -8918,6 +8918,10 @@ Sookie
 Stormi|stormy
 Sylvie
 Saanvi
+Sabina
+Sabine
+Sable
+Sacha
 Sade
 Sadia
 Safiya
@@ -8961,10 +8965,6 @@ Stu
 Sunil
 Suresh
 Sy
-Sabina
-Sabine
-Sable
-Sacha
 Sadiq
 Saffron
 Said
@@ -9521,6 +9521,7 @@ Andre Drummond|drummond
 Hassan Whiteside|whiteside
 Jusuf Nurkic|nurkic
 Deandre Ayton|ayton
+David West
 Mo Bamba|bamba
 Serge Ibaka|ibaka
 Nene
@@ -9528,11 +9529,13 @@ Anderson Varejao|varejao
 Zydrunas Ilgauskas|ilgauskas|big z
 Shawn Marion|marion|the matrix
 Rashard Lewis
+Andrei Kirilenko|ak-47
 Hedo Turkoglu|turkoglu
 Josh Smith
 Danny Granger|granger
 Gerald Wallace
 Tayshaun Prince|tayshaun
+John Salley
 Richard Jefferson
 Bruce Bowen|bowen
 Sean Elliott
@@ -9546,11 +9549,6 @@ Clifford Robinson|uncle cliffy
 Derrick Coleman
 Juwan Howard
 Glen Rice
-Jamal Mashburn|mashburn
-Chris Mullin|mullin
-David West
-Andrei Kirilenko|ak-47
-John Salley
 Vin Baker
 Anthony Mason
 Kurt Thomas
@@ -9560,6 +9558,8 @@ Bill Bradley
 Tom Heinsohn
 Billy Cunningham
 Marques Johnson
+Jamal Mashburn|mashburn
+Chris Mullin|mullin
 Bobby Dandridge|bob dandridge
 Gus Johnson
 Chet Walker
@@ -9699,18 +9699,22 @@ Scooby-Doo|scooby doo|scooby-doo where are you
 South Park
 Tom and Jerry|tom & jerry
 Looney Tunes|bugs bunny
+Dilbert
 Rugrats
+Monster
 Bluey
 The Flintstones|flintstones
 Pokemon|pokémon
 Peppa Pig
 PAW Patrol|paw patrol
+Pluto
 Avatar: The Last Airbender|avatar the last airbender|avatar|the last airbender
 Rick and Morty
 Bob's Burgers|bobs burgers
 King of the Hill
 Futurama
 The Jetsons|jetsons
+Napoleon Dynamite
 American Dad!|american dad
 Hey Arnold!|hey arnold
 The Fairly OddParents|fairly oddparents|fairly odd parents
@@ -9720,10 +9724,13 @@ Johnny Bravo
 Courage the Cowardly Dog|courage
 Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
 Adventure Time
+Baby Blues
+Gate|steins gate
 Regular Show
 Gravity Falls
 Phineas and Ferb
 Kim Possible
+Mulligan
 Teen Titans
 Ben 10
 Arthur
@@ -9738,10 +9745,12 @@ Batman: The Animated Series|batman the animated series
 X-Men|x-men the animated series|x men
 Spider-Man|spiderman
 Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Big Mouth
 Transformers
 G.I. Joe|gi joe
 He-Man and the Masters of the Universe|he-man|he man
 ThunderCats|thundercats
+The Cleveland Show|cleveland show
 The Smurfs|smurfs
 Care Bears
 My Little Pony
@@ -9766,6 +9775,7 @@ Beavis and Butt-Head|beavis and butthead
 Daria
 The Ren & Stimpy Show|ren and stimpy
 Rocko's Modern Life|rockos modern life
+Solar Opposites
 The Angry Beavers|angry beavers
 CatDog
 The Wild Thornberrys|wild thornberrys
@@ -9819,6 +9829,7 @@ The Huckleberry Hound Show|huckleberry hound
 Top Cat
 The Pink Panther Show|pink panther
 Schoolhouse Rock!|schoolhouse rock
+Castlevania
 Fat Albert and the Cosby Kids|fat albert
 Super Friends|superfriends
 Josie and the Pussycats
@@ -9837,6 +9848,7 @@ Bubble Guppies
 Max & Ruby|max and ruby
 Wild Kratts
 Cyberchase
+Spider-Man: The Animated Series|spider man the animated series
 Hilda
 She-Ra|she-ra princess of power|she ra
 Voltron
@@ -9875,19 +9887,24 @@ Young Justice
 The Boondocks|boondocks
 The Critic|critic
 Home Movies
+Long Story Short
 Dr. Katz|dr katz
 Aqua Teen Hunger Force|aqua teen
 The Venture Bros.|venture bros|venture brothers
 Robot Chicken
 Metalocalypse
 Duckman
+Sealab 2021
+Naruto Shippuden
 Life with Louie
 Rolie Polie Olie
 Kipper
 Maisy
+Harvey Birdman, Attorney at Law|harvey birdman attorney at law|harvey birdman
 Oswald
 Pocoyo
 Masha and the Bear
+Pantheon
 Shaun the Sheep
 Pingu
 Gumby
@@ -9907,122 +9924,84 @@ Felix the Cat
 Woody Woodpecker
 Heathcliff
 Muppet Babies
-Big Mouth
-The Cleveland Show|cleveland show
-Solar Opposites
-Spider-Man: The Animated Series|spider man the animated series
-Sealab 2021
-Harvey Birdman, Attorney at Law|harvey birdman attorney at law|harvey birdman
-Celebrity Deathmatch
-Clone High
-Drawn Together
-Squidbillies
-Tuca & Bertie|tuca and bertie
-F Is for Family
-Disenchantment
-Paradise PD
-Brickleberry
-Central Park
-The Great North|great north
-Duncanville
-Bless the Harts
-Close Enough
-Smiling Friends
-Primal
-Castlevania
-Love, Death & Robots|love death and robots
-Blue Eye Samurai
-Scavengers Reign
-Hazbin Hotel
-Helluva Boss
-Inside Job
-Human Resources
-Krapopolis
-Mr. Pickles|mr pickles
-Superjail!|superjail
-Moral Orel
-Ugly Americans
-The PJs|pjs
-God, the Devil and Bob|god the devil and bob
-Mission Hill
-The Maxx|maxx
-Aeon Flux|on flux
-Liquid Television
-Hunter x Hunter
-Neon Genesis Evangelion|evangelion
-Chainsaw Man
-Star Trek: Lower Decks|star trek lower decks|lower decks
-What If...?|what if
-Common Side Effects
 The Head|head
 Undergrads
-Downtown
+Celebrity Deathmatch
 Station Zero
-Spawn|todd mcfarlanes spawn
-Baby Blues
 The Oblongs|oblongs
 Family Dog
 Capitol Critters
+Clone High
 Fish Police
-Dilbert
 Bob and Margaret
 The Brak Show|brak show
 Frisky Dingo
+Drawn Together
 Tom Goes to the Mayor
 12 oz. Mouse|12 oz mouse
 Perfect Hair Forever
 Xavier: Renegade Angel|xavier renegade angel
+Squidbillies
 Minoriteam
 Stroker & Hoop|stroker and hoop
 Lucy, the Daughter of the Devil|lucy the daughter of the devil
 Titan Maximum
+Tuca & Bertie|tuca and bertie
 Mary Shelley's Frankenhole|mary shelleys frankenhole|frankenhole
 China, IL|china il
 Black Dynamite
 Mike Tyson Mysteries
+F Is for Family
 Tigtone
 The Shivering Truth|shivering truth
 Ballmastrz: 9009|ballmastrz 9009|ballmastrz
 Hot Streets
+Disenchantment
 YOLO: Crystal Fantasy|yolo crystal fantasy|yolo
 Royal Crackers
 Unicorn: Warriors Eternal|unicorn warriors eternal
 My Adventures with Superman
+Paradise PD
 Kite Man: Hell Yeah!|kite man hell yeah|kite man
 Creature Commandos
 The Legend of Vox Machina|legend of vox machina
 Farzar
+Brickleberry
 Hoops
 Chicago Party Aunt
 The Midnight Gospel|midnight gospel
 Carol & the End of the World|carol and the end of the world
-Pantheon
+Central Park
 Undone
 Koala Man
 Hit-Monkey|hit monkey
 M.O.D.O.K.|modok
+The Great North|great north
 Crossing Swords
 HouseBroken
+Human Resources
 Grimsburg
 Universal Basic Guys
+Duncanville
 Praise Petey
 Fired on Mars
 Velma
 Final Space
+Bless the Harts
 Marvel Zombies
 Digman!|digman
-Mulligan
 Captain Fall
-Exploding Kittens
 Everybody Still Hates Chris
-Long Story Short
+Close Enough
 Haunted Hotel
 The Second Best Hospital in the Galaxy|second best hospital in the galaxy
 Sausage Party: Foodtopia|sausage party foodtopia|foodtopia
+Smiling Friends
 Batman: Caped Crusader|batman caped crusader|caped crusader
 Twilight of the Gods
 Terminator Zero
 Tomb Raider: The Legend of Lara Croft|tomb raider the legend of lara croft
+Primal
 Castlevania: Nocturne|castlevania nocturne|nocturne
 Devil May Cry
 Cyberpunk: Edgerunners|cyberpunk edgerunners|edgerunners
@@ -10031,26 +10010,33 @@ Masters of the Universe: Revelation|masters of the universe revelation
 Blood of Zeus
 Trese
 Yasuke
+Love, Death & Robots|love death and robots
 Agent Elvis
 Q-Force|q force
 Saturday Morning All Star Hits!|saturday morning all star hits
 Animals.|animals
+Blue Eye Samurai
 The Life & Times of Tim|life and times of tim
 The Ricky Gervais Show|ricky gervais show
 Spicy City
 Stressed Eric
+Scavengers Reign
 Monkey Dust
 2DTV
 Pond Life
 Bromwell High
+Hazbin Hotel
 Modern Toss
 Crapston Villas
 Rex the Runt
+Exploding Kittens
 Angry Kid
+Helluva Boss
 Creature Comforts
 I Am Not an Animal
 Popetown
 Full English
+Inside Job
 Bro'town|brotown|bro town
 Freak Show
 Kid Notorious
@@ -10059,51 +10045,61 @@ Shorties Watchin' Shorties|shorties watchin shorties
 Lil' Bush|lil bush
 Neighbors from Hell
 Glenn Martin, DDS|glenn martin dds
+Krapopolis
 Sit Down, Shut Up|sit down shut up
 Allen Gregory
-Napoleon Dynamite
 Bordertown
 Golan the Insatiable
+Mr. Pickles|mr pickles
 Axe Cop
 Lucas Bros. Moving Co.|lucas bros moving co
 High School USA!|high school usa
 Major Lazer
+Superjail!|superjail
 Stone Quackers
 Son of Zorn
 Jeff & Some Aliens|jeff and some aliens
 Legends of Chamberlain Heights
+Moral Orel
 TripTank
 Moonbeam City
 Unsupervised
 Chozen
+Ugly Americans
 Good Vibes
 Dan Vs.|dan vs
 The Awesomes|awesomes
 Mother Up!|mother up
+The PJs|pjs
 Fugget About It
 Crash Canyon
 The Goode Family|goode family
 Wait Till Your Father Gets Home
+God, the Devil and Bob|god the devil and bob
 Where's Huddles?|wheres huddles
 Star Wars Rebels|rebels
 The Bad Batch|bad batch|star wars the bad batch
 Infinity Train
-Over the Garden Wall
+Mission Hill
 Ghost in the Shell: Stand Alone Complex|ghost in the shell stand alone complex|stand alone complex
 Trigun
 Samurai Champloo
 One Punch Man
-Naruto Shippuden
+Spawn|todd mcfarlanes spawn
+The Maxx|maxx
+Over the Garden Wall
 Tokyo Ghoul
 Berserk
 Hellsing
+Aeon Flux|on flux
 Black Lagoon
 Code Geass
 Steins
-Gate|steins gate
 Mob Psycho 100
+Liquid Television
 Vinland Saga
 Dan Da Dan|dandadan
+Downtown
 Solo Leveling
 Frieren|frieren beyond journeys end
 Sword Art Online|sao
@@ -10116,13 +10112,13 @@ Fist of the North Star
 Devilman Crybaby
 Parasyte|parasyte the maxim
 Psycho-Pass|psycho pass
-Monster
 Erased
 Made in Abyss
 The Promised Neverland|promised neverland
 Dorohedoro
 Baki
 Kengan Ashura
+Hunter x Hunter
 Golden Kamuy
 Dr. Stone|dr stone
 Fire Force
@@ -10131,6 +10127,7 @@ Blue Lock
 Haikyu!!|haikyu
 Initial D
 Great Teacher Onizuka|gto
+Neon Genesis Evangelion|evangelion
 FLCL|fooly cooly
 Serial Experiments Lain|lain
 Paranoia Agent
@@ -10139,14 +10136,17 @@ Gantz
 Afro Samurai
 The Big O|big o
 Outlaw Star
+Chainsaw Man
 Yu Yu Hakusho
 Rurouni Kenshin
 Inuyasha
 Ranma ½|ranma|ranma 1 2
+Star Trek: Lower Decks|star trek lower decks|lower decks
 Lupin the Third|lupin iii
 Space Dandy
 Kill la Kill
 Gurren Lagann
+What If...?|what if
 Aggretsuko
 Beastars
 Odd Taxi
@@ -10155,8 +10155,8 @@ Delicious in Dungeon|dungeon meshi
 The Apothecary Diaries|apothecary diaries
 Oshi no Ko
 Bocchi the Rock!|bocchi the rock
+Common Side Effects
 Lycoris Recoil
-Pluto
 """, """
 Friends
 Seinfeld
@@ -10521,6 +10521,8 @@ Payphone
 Girls Like You
 We Are Young
 Some Nights
+Sexy and I Know It
+Same Love
 Ho Hey
 Little Talks
 Pumped Up Kicks
@@ -10533,6 +10535,7 @@ Let Her Go
 Counting Stars
 Pompeii
 Shut Up and Dance
+I'm Not the Only One|im not the only one
 Mirrors
 Suit & Tie|suit and tie
 Locked Out of Heaven
@@ -10602,6 +10605,7 @@ Girl Crush
 We Are Never Ever Getting Back Together|we are never getting back together
 I Knew You Were Trouble
 22
+Humble and Kind
 Bad Blood
 Style
 Look What You Made Me Do
@@ -10694,13 +10698,6 @@ Summer
 Feel So Close
 This Is What You Came For
 Where Are U Now|where are you now
-Where Them Girls At
-Give Me Everything
-Time of Our Lives
-Fireball
-Sexy and I Know It
-Same Love
-I'm Not the Only One|im not the only one
 Boyfriend
 Part of Me
 Telephone
@@ -10737,6 +10734,10 @@ Slow Hands
 Pillowtalk
 Strip That Down
 Break Your Heart
+Where Them Girls At
+Give Me Everything
+Time of Our Lives
+Fireball
 Feel This Moment
 On the Floor
 Dance Again
@@ -10834,7 +10835,6 @@ Need You Now
 Just a Kiss
 The House That Built Me|house that built me
 If I Die Young
-Humble and Kind
 Knee Deep
 """, """
 Billie Jean
@@ -10981,6 +10981,7 @@ Never Have I Ever
 Girls
 Louie
 Master of None
+The Office (UK)|the office uk
 Reno 911!|reno 911
 Party Down
 Eastbound & Down|eastbound and down
@@ -11055,26 +11056,8 @@ The Class|class
 Gary Unmarried
 Accidentally on Purpose
 The Ranch|ranch
-Disjointed
-Santa Clarita Diet
-Atypical
-Alexa & Katie|alexa and katie
-Mr. Iglesias|mr iglesias
-Family Reunion
-The Upshaws|upshaws
-Blockbuster
-That '90s Show|that 90s show
-How I Met Your Father
-Lopez vs Lopez|lopez vs. lopez
-Extended Family
-Poppa's House|poppas house
-Happy's Place|happys place
-Shifting Gears
-Going Dutch
-Leanne
 Fleabag
 The Inbetweeners|inbetweeners
-The Office (UK)|the office uk
 Jury Duty
 Not Dead Yet
 B Positive
@@ -11100,10 +11083,27 @@ Married
 Casual
 Catastrophe
 Love
+Disjointed
+Santa Clarita Diet
 The Marvelous Mrs. Maisel|marvelous mrs. maisel|mrs. maisel
 Mozart in the Jungle
 Transparent
 Red Oaks
+Atypical
+Alexa & Katie|alexa and katie
+Mr. Iglesias|mr iglesias
+Family Reunion
+The Upshaws|upshaws
+Blockbuster
+That '90s Show|that 90s show
+How I Met Your Father
+Lopez vs Lopez|lopez vs. lopez
+Extended Family
+Poppa's House|poppas house
+Happy's Place|happys place
+Shifting Gears
+Going Dutch
+Leanne
 Alpha House
 Vice Principals
 The Righteous Gemstones|righteous gemstones
@@ -11668,19 +11668,6 @@ Ayo Edebiri|edebiri
 Hannah Waddingham|waddingham
 Sarah Paulson|paulson
 Jessica Biel|biel
-Kate Mara
-Evan Rachel Wood
-Lili Reinhart|reinhart
-Camila Mendes
-Madelyn Cline|cline
-Sadie Sink|sink
-Maya Hawke|hawke
-Natalia Dyer
-Hunter Schafer|schafer
-Storm Reid
-Yara Shahidi|shahidi
-Marsai Martin
-Tracee Ellis Ross|tracee ellis ross
 Jennifer Connelly
 Gabrielle Union
 Vanessa Kirby
@@ -11701,6 +11688,19 @@ Kim Cattrall
 Cynthia Nixon
 Kristin Davis
 Teri Hatcher
+Kate Mara
+Evan Rachel Wood
+Lili Reinhart|reinhart
+Camila Mendes
+Madelyn Cline|cline
+Sadie Sink|sink
+Maya Hawke|hawke
+Natalia Dyer
+Hunter Schafer|schafer
+Storm Reid
+Yara Shahidi|shahidi
+Marsai Martin
+Tracee Ellis Ross|tracee ellis ross
 Felicity Huffman
 Marcia Cross
 Katherine Heigl
@@ -12256,6 +12256,7 @@ Annabelle|annabel
 Annalise
 Annette
 Annie
+Antoine
 Antoinette
 Antonia
 Anya
@@ -12264,6 +12265,7 @@ Araceli
 Aria
 Arielle
 Arlene
+Aarav
 Ashanti
 Ashlyn|ashlynn
 Asia
@@ -12279,8 +12281,15 @@ Ayla
 Azalea
 Aziza
 Abdul
+Abdullah
+Abner
 Achilles
+Adair
+Adalyn
 Adan
+Adela
+Adelina
+Aden
 Aditya
 Adolfo
 Agustin
@@ -12298,7 +12307,20 @@ Ayanna
 Abril
 Acacia
 Adina
+Adria
+Adriano
+Aerin
+Afton
 Aida
+Aila
+Aja
+Ajay
+Akeem
+Aleah
+Alessia
+Alexei
+Alisa
+Allegra
 Aiko
 Akilah
 Alondra
@@ -12312,28 +12334,6 @@ Apple
 Ariadne
 Aylin
 Azul
-Antoine
-Aarav
-Abdullah
-Abner
-Adair
-Adalyn
-Adela
-Adelina
-Aden
-Adria
-Adriano
-Aerin
-Afton
-Aila
-Aja
-Ajay
-Akeem
-Aleah
-Alessia
-Alexei
-Alisa
-Allegra
 Alonso
 Alphonse
 Alva
@@ -12748,29 +12748,6 @@ Jason Isaacs|isaacs
 David Tennant|tennant
 Matt Smith
 Barry Keoghan|keoghan
-Brendan Gleeson|gleeson
-Domhnall Gleeson
-Brendan Fraser|fraser
-Ethan Hawke|hawke
-River Phoenix
-Christian Slater|slater
-Val Kilmer|kilmer
-Michael Keaton|keaton
-Alec Baldwin|baldwin
-Bill Pullman|pullman
-Jeff Daniels
-Greg Kinnear|kinnear
-Aaron Eckhart|eckhart
-Josh Hartnett|hartnett
-Freddie Prinze Jr.|freddie prinze jr
-Paul Walker|walker
-Tyrese Gibson|tyrese
-Michael Shannon
-Casey Affleck
-Jesse Plemons|plemons
-Penn Badgley|badgley
-Milo Ventimiglia|ventimiglia
-Patrick Dempsey|dempsey|mcdreamy
 Jet Li
 Kevin Spacey
 Paul Bettany
@@ -12795,6 +12772,29 @@ Tony Curtis
 Rock Hudson
 Montgomery Clift
 Errol Flynn
+Brendan Gleeson|gleeson
+Domhnall Gleeson
+Brendan Fraser|fraser
+Ethan Hawke|hawke
+River Phoenix
+Christian Slater|slater
+Val Kilmer|kilmer
+Michael Keaton|keaton
+Alec Baldwin|baldwin
+Bill Pullman|pullman
+Jeff Daniels
+Greg Kinnear|kinnear
+Aaron Eckhart|eckhart
+Josh Hartnett|hartnett
+Freddie Prinze Jr.|freddie prinze jr
+Paul Walker|walker
+Tyrese Gibson|tyrese
+Michael Shannon
+Casey Affleck
+Jesse Plemons|plemons
+Penn Badgley|badgley
+Milo Ventimiglia|ventimiglia
+Patrick Dempsey|dempsey|mcdreamy
 Peter Sellers
 Omar Sharif
 Anthony Quinn
@@ -13363,6 +13363,7 @@ The Flash|flash
 Daredevil
 The Witcher|witcher
 House of the Dragon
+The Bear|bear
 The Rings of Power|rings of power
 Andor
 Wednesday
@@ -13427,6 +13428,7 @@ Nashville
 Parenthood
 Brothers & Sisters|brothers and sisters
 Revenge
+Narcos: Mexico
 Once Upon a Time
 Grimm
 Sleepy Hollow
@@ -13523,26 +13525,6 @@ Law & Order: Criminal Intent|criminal intent
 Law & Order: Organized Crime|organized crime
 The Night Of|night of
 Sharp Objects
-The Undoing|undoing
-Watchmen
-Lovecraft Country
-The Outsider|outsider
-Station Eleven
-Silo
-Foundation
-For All Mankind
-Presumed Innocent
-Bad Sisters
-Black Bird
-Yellowjackets
-Dexter: New Blood|dexter new blood
-Fallout
-The Penguin|penguin
-Adolescence
-Paradise
-Task
-MobLand|mobland
-The Bear|bear
 Mindhunter
 A Million Little Things|million little things
 Dead to Me
@@ -13552,17 +13534,35 @@ Bodyguard
 The Night Manager|night manager
 The Haunting of Hill House|haunting of hill house
 Midnight Mass
+The Undoing|undoing
+Watchmen
+Lovecraft Country
+The Outsider|outsider
+Station Eleven
+Silo
+Foundation
+For All Mankind
 Pachinko
 The Terminal List|terminal list
+Presumed Innocent
+Bad Sisters
+Black Bird
+Yellowjackets
+Dexter: New Blood|dexter new blood
+Fallout
 The Wheel of Time|wheel of time
 His Dark Materials
+The Penguin|penguin
+Adolescence
+Paradise
+Task
+MobLand|mobland
 Shadow and Bone
 The Sandman|sandman
 One Piece
 3 Body Problem|three body problem
 Altered Carbon
 The OA|oa
-Narcos: Mexico
 Queen of the South
 Bel-Air|bel air
 Pose
@@ -15496,6 +15496,7 @@ Joe Paterno|paterno|joepa
 Don Shula|shula
 Tom Landry|landry
 Bill Walsh
+Diego Maradona
 Chuck Noll|noll
 Joe Gibbs|gibbs
 Bill Parcells|parcells
@@ -15529,6 +15530,7 @@ Ryan Day
 Lou Holtz|holtz
 Knute Rockne|rockne
 Woody Hayes
+Wayne Rooney
 Bo Schembechler|schembechler
 Tom Osborne|osborne
 Barry Switzer|switzer
@@ -15536,8 +15538,10 @@ Steve Spurrier|spurrier
 Les Miles
 Jim Tressel|tressel
 Brian Kelly
+Boris Becker|becker
 Mack Brown
 Bob Stoops|stoops
+Ivan Lendl|lendl
 Bobby Bowden|bowden
 Frank Beamer|beamer
 Bill Snyder
@@ -15565,6 +15569,7 @@ Doc Rivers
 Erik Spoelstra|spoelstra|spo
 Chuck Daly|daly
 Jerry Sloan|sloan
+Thierry Henry
 Don Nelson
 Lenny Wilkens|wilkens
 Mike D'Antoni|mike dantoni|dantoni
@@ -15591,6 +15596,7 @@ Aaron Boone|boone
 Billy Martin
 Earl Weaver|weaver
 Connie Mack
+Sue Sylvester
 Lou Piniella|piniella
 Jim Leyland|leyland
 Davey Johnson
@@ -15610,6 +15616,7 @@ Jose Mourinho|mourinho|josé mourinho
 Jurgen Klopp|klopp|jürgen klopp
 Carlo Ancelotti|ancelotti
 Zinedine Zidane|zidane
+Goran Ivanisevic|ivanisevic
 Arsene Wenger|wenger|arsène wenger
 Mikel Arteta|arteta
 Diego Simeone|simeone
@@ -15619,10 +15626,12 @@ Bruce Arena|arena
 Jurgen Klinsmann|klinsmann
 Gregg Berhalter|berhalter
 Mauricio Pochettino|pochettino
+Steven Gerrard|gerrard
 Emma Hayes|hayes
 Bela Karolyi|karolyi|béla károlyi
 Cus D'Amato|cus damato
 Freddie Roach
+Frank Lampard|lampard
 Angelo Dundee|dundee
 Herman Boone
 Eddie Robinson
@@ -15659,6 +15668,7 @@ Brian Daboll|daboll
 Robert Saleh|saleh
 Matt Rhule|rhule
 Josh McDaniels|mcdaniels
+Franz Beckenbauer|beckenbauer
 Hue Jackson
 Steve Sarkisian|sarkisian|sark
 Lane Kiffin|kiffin
@@ -15822,8 +15832,6 @@ Javier Mendez
 Greg Jackson
 John Kavanagh
 Firas Zahabi
-Ron Rivera|rivera
-Kara Lawson
 Curly Lambeau|lambeau
 Weeb Ewbank|ewbank
 Sid Gillman|gillman
@@ -15908,7 +15916,6 @@ Avery Johnson
 Scott Brooks|brooks
 Lionel Hollins|hollins
 Terry Stotts|stotts
-Chauncey Billups
 Jacque Vaughn
 Kenny Atkinson|atkinson
 Steve Clifford|clifford
@@ -15927,6 +15934,7 @@ Sean Miller
 Steve Fisher
 Jud Heathcote|heathcote
 Gene Keady|keady
+Don Cherry|cherry|grapes
 Thad Matta|matta
 Fred Taylor
 Ray Meyer
@@ -15958,6 +15966,7 @@ Jim Fregosi|fregosi
 Felipe Alou|alou
 Art Howe|howe
 Gene Mauch|mauch
+Ron Rivera|rivera
 Chuck Tanner|tanner
 Danny Murtaugh|murtaugh
 Red Schoendienst|schoendienst
@@ -15967,6 +15976,7 @@ Billy Southworth|southworth
 Bucky Harris
 Frank Chance
 Ned Hanlon
+Patrick Vieira
 Dick Irvin|irvin
 Punch Imlach|imlach
 Glen Sather|sather|slats
@@ -15974,9 +15984,9 @@ Fred Shero|shero|fog
 Jacques Demers|demers
 Dan Bylsma|bylsma
 Craig Berube|berube|chief
+Chauncey Billups
 Pete DeBoer
 Bruce Boudreau|boudreau|gabby
-Don Cherry|cherry|grapes
 Pat Quinn
 Roger Neilson|neilson
 Marc Crawford|crawford
@@ -16008,6 +16018,7 @@ Kevin Keegan|keegan
 Steve McClaren|mcclaren
 Graham Taylor
 Jack Charlton
+Javier Mascherano|mascherano
 Frank Rijkaard|rijkaard
 Hansi Flick|flick
 Ernesto Valverde|valverde
@@ -16025,7 +16036,6 @@ Jupp Heynckes|heynckes
 Ottmar Hitzfeld|hitzfeld
 Julian Nagelsmann|nagelsmann
 Ralf Rangnick|rangnick
-Franz Beckenbauer|beckenbauer
 Udo Lattek|lattek
 Aime Jacquet|jacquet
 Laurent Blanc|blanc
@@ -16037,7 +16047,6 @@ Carlos Alberto Parreira|parreira
 Mario Zagallo|zagallo
 Cesar Luis Menotti|menotti
 Carlos Bilardo|bilardo
-Diego Maradona
 Oscar Tabarez|tabarez
 Fernando Santos
 Roberto Martinez
@@ -16052,12 +16061,6 @@ Peter Vermes|vermes
 Jim Curtin
 Wilfried Nancy
 Tata Martino|gerardo martino|martino
-Javier Mascherano|mascherano
-Patrick Vieira
-Thierry Henry
-Wayne Rooney
-Frank Lampard|lampard
-Steven Gerrard|gerrard
 Vincent Kompany|kompany
 Martha Karolyi
 Valeri Liukin
@@ -16074,12 +16077,9 @@ Glen Mills
 Clyde Hart
 Brooks Johnson
 Richard Williams|king richard
+Kara Lawson
 Toni Nadal|uncle toni
-Brad Gilbert|gilbert
 Darren Cahill|cahill
-Ivan Lendl|lendl
-Goran Ivanisevic|ivanisevic
-Boris Becker|becker
 David Leadbetter|leadbetter
 Sean Foley|foley
 Eddie Futch|futch
@@ -16102,10 +16102,10 @@ Morris Buttermaker|buttermaker
 Jimmy Dugan
 Lou Brown
 John Kreese|kreese
+Brad Gilbert|gilbert
 Tony D'Amato|tony damato
 Coach Klein
 Patches O'Houlihan|patches ohoulihan
-Sue Sylvester
 """, """
 Tom Brady|brady
 Michael Jordan|jordan
@@ -16269,6 +16269,7 @@ Cosette
 Cristina
 Cybill
 Caden
+Caitlin
 Cain
 Cal
 Callum
@@ -16288,6 +16289,12 @@ Creed
 Crew
 Cristiano
 Curt
+Cade
+Cael
+Caesar
+Cairo
+Cale
+Calla
 Cyril
 Caitlyn
 Calliope
@@ -16305,13 +16312,6 @@ Concetta
 Consuelo
 Corina
 Cyndi
-Caitlin
-Cade
-Cael
-Caesar
-Cairo
-Cale
-Calla
 Cam
 Camryn
 Canaan
@@ -16455,6 +16455,7 @@ Gloria
 Sara|sara smile
 Angie
 Michelle
+The Fate of Ophelia|fate of ophelia
 Eleanor Rigby
 Lucy in the Sky with Diamonds|lucy in the sky
 Lovely Rita
@@ -16479,6 +16480,7 @@ Lucille
 Maybellene
 Donna
 Diana
+Elizabeth Taylor
 Oh! Carol|oh carol
 Cecilia
 Sweet Jane
@@ -16507,6 +16509,7 @@ Dirty Diana
 Annie's Song|annies song
 Cracklin' Rosie|cracklin rosie
 Ruby Tuesday
+Mary, Mary, Quite Contrary|mary mary quite contrary
 Ruby, Don't Take Your Love to Town|ruby dont take your love to town
 Ruby
 Elvira
@@ -16540,6 +16543,7 @@ Jane Says
 Janie's Got a Gun|janies got a gun
 Polly
 Rosa Parks
+Maggie Mae
 Kim
 Hailie's Song|hailies song
 Brenda's Got a Baby|brendas got a baby
@@ -16566,6 +16570,7 @@ Josie
 Charlotte Sometimes
 Sheila
 Tracy
+Miss Polly Had a Dolly
 Denise|denis
 Hazel
 Angelina
@@ -16576,11 +16581,6 @@ Evangeline
 Anna (Go to Him)|anna
 Darling Nikki
 Linus and Lucy
-Maggie Mae
-The Fate of Ophelia|fate of ophelia
-Elizabeth Taylor
-Mary, Mary, Quite Contrary|mary mary quite contrary
-Miss Polly Had a Dolly
 """, """
 Hey Jude
 Johnny B. Goode|johnny b goode
@@ -17364,6 +17364,7 @@ Lana Del Rey|lana
 Halsey
 Camila Cabello
 Demi Lovato|demi
+JoJo Siwa
 Avril Lavigne|avril
 Gwen Stefani|gwen
 Alanis Morissette|alanis
@@ -17397,6 +17398,7 @@ Joan Jett
 Debbie Harry
 Donna Summer
 Gloria Estefan|estefan
+Wynonna Judd|wynonna|judds|naomi judd
 Paula Abdul
 Olivia Newton-John|olivia newton john
 Linda Ronstadt|ronstadt
@@ -17404,6 +17406,7 @@ Carole King
 Joni Mitchell
 Carly Simon
 Janis Joplin|joplin
+Gretchen Wilson
 Patti LaBelle|labelle
 Gladys Knight
 Dionne Warwick|warwick
@@ -17414,8 +17417,10 @@ Anita Baker
 Etta James
 Ella Fitzgerald|ella
 Billie Holiday
+Megan Moroney
 Nina Simone
 Patsy Cline
+Ella Langley
 Loretta Lynn
 Tammy Wynette
 Reba McEntire|reba
@@ -17438,6 +17443,7 @@ Liza Minnelli
 Julie Andrews
 Idina Menzel
 Kristin Chenoweth|chenoweth
+Alison Krauss
 Susan Boyle
 Leona Lewis
 Jessie J
@@ -17457,6 +17463,7 @@ Kali Uchis
 Karol G
 Rosalia|rosalía
 Becky G
+Brandy Clark
 Anitta
 Jhene Aiko|jhené aiko
 H.E.R.|her
@@ -17485,13 +17492,17 @@ Tracy Chapman
 Suzanne Vega
 Natalie Merchant
 Liz Phair
+Crystal Gayle
 PJ Harvey
 Patti Smith
+Barbara Mandrell
 Joan Baez
+Tanya Tucker
 Judy Collins
 Dusty Springfield
 Petula Clark
 Lesley Gore
+Sara Evans
 Brenda Lee
 Connie Francis
 Peggy Lee
@@ -17500,8 +17511,10 @@ Lena Horne
 Sarah Vaughan
 Dinah Washington
 Mavis Staples
+Hailee Steinfeld|steinfeld
 Mahalia Jackson
 CeCe Winans|cece winans
+Alessia Cara|cara
 Yolanda Adams
 Amy Grant
 Lauren Daigle
@@ -17509,6 +17522,7 @@ Jordin Sparks
 Fantasia
 Mandy Moore
 Jessica Simpson
+Anne Murray
 Hilary Duff
 Vanessa Carlton
 Michelle Branch
@@ -17517,40 +17531,38 @@ Sara Bareilles|bareilles
 Ingrid Michaelson
 Regina Spektor
 Feist
+Carly Pearce
 Zara Larsson
 Ava Max
 Anne-Marie|anne marie
+Gabby Barrett
 Raye
 Noah Cyrus
 JoJo
+Ashlee Simpson
 Keyshia Cole
 Tinashe
-Nicole Scherzinger|scherzinger
 Debbie Gibson|deborah gibson
 Belinda Carlisle|carlisle
-Alessia Cara|cara
 Julia Michaels
-Hailee Steinfeld|steinfeld
 Melanie Martinez
+Mary Wells
 Janelle Monae|monae
-JoJo Siwa
 Rachel Platten|platten
 Christina Perri|perri
 Cher Lloyd
 Ella Henderson
 Olivia Dean
-Ashlee Simpson
-Natasha Bedingfield
-Rita Ora
-Tori Kelly
 Helen Reddy|reddy
 Marie Osmond
 Laura Branigan|branigan
 Sheena Easton|easton
 Irene Cara
 Lisa Stansfield|stansfield
+Nicole Scherzinger|scherzinger
 Vanessa Williams
 Samantha Mumba|mumba
+Rita Ora
 Christina Milian|milian
 Amy Macdonald
 Vanessa Hudgens|hudgens
@@ -17559,31 +17571,28 @@ Gloria Trevi|trevi
 Laura Pausini|pausini
 Samantha Fox
 Paula Cole
+Minnie Riperton
 Lisa Loeb|loeb
 Joan Osborne
 Macy Gray
-Jill Scott
 Katharine McPhee|mcphee
-Charlotte Church
 Olivia Holt
 Jessica Mauboy|mauboy
-Anne Murray
 Lea Michele
+Natasha Bedingfield
 Betty Who
 Caroline Polachek|polachek
 Becky Hill
 Ella Eyre
 Lauren Jauregui|jauregui
 Dinah Jane
-Mary Wells
-Minnie Riperton
-Jazmine Sullivan
 Faith Evans
 Deborah Cox
 Michelle Williams
 Melanie Fiona
 Elle Varner
 Stephanie Mills
+Jazmine Sullivan
 Regina Belle
 Angela Winbush
 Teena Marie|lady t
@@ -17594,18 +17603,6 @@ Millie Jackson
 Ruth Brown
 Carla Thomas
 Brenda Holloway
-Wynonna Judd|wynonna|judds|naomi judd
-Gretchen Wilson
-Megan Moroney
-Ella Langley
-Alison Krauss
-Crystal Gayle
-Barbara Mandrell
-Tanya Tucker
-Sara Evans
-Carly Pearce
-Gabby Barrett
-Lauren Alaina
 Wanda Jackson
 Connie Smith
 Donna Fargo
@@ -17617,6 +17614,7 @@ Patty Loveless|loveless
 Suzy Bogguss|bogguss
 Mary Chapin Carpenter
 Deana Carter
+Tori Kelly
 Mindy McCready|mccready
 Chely Wright
 Jessica Andrews
@@ -17625,16 +17623,18 @@ Julie Roberts
 Danielle Peck
 Cassadee Pope
 Danielle Bradbery|bradbery
+Jill Scott
 Ingrid Andress|andress
 Priscilla Block
-Brandy Clark
 Elle King
 Linda Martell|martell
+Lauren Alaina
 Patti Page
 Michelle Wright
 Catherine Britt
 Molly Tuttle|tuttle
 Lucinda Williams
+Charlotte Church
 Patty Griffin|griffin
 Nikki Lane
 Emily Scott Robinson
@@ -18155,6 +18155,7 @@ Bobby Hull
 Brett Hull
 Maurice Richard|rocket richard
 Jean Beliveau|beliveau
+Will Smith
 Guy Lafleur|lafleur
 Phil Esposito|esposito
 Bobby Clarke|clarke
@@ -18188,13 +18189,16 @@ Brad Marchand|marchand
 Patrice Bergeron|bergeron
 Zdeno Chara|chara
 Ray Bourque|bourque
+Nicklas Backstrom|backstrom
 Cam Neely|neely
 Jarome Iginla|iginla
 Teemu Selanne|selanne
+Tom Wilson
 Paul Kariya|kariya
 Pavel Bure|bure
 Mats Sundin|sundin
 Daniel Sedin|sedin
+Braden Holtby|holtby
 Henrik Sedin
 Joe Thornton|thornton
 Patrick Marleau|marleau
@@ -18237,6 +18241,7 @@ Jonathan Quick|quick
 Tuukka Rask|rask
 Roberto Luongo|luongo
 Curtis Joseph|cujo
+Goldberg|greg goldberg
 Mike Richter|richter
 Igor Shesterkin|shesterkin
 Andrei Vasilevskiy|vasilevskiy
@@ -18288,31 +18293,6 @@ Lanny McDonald
 Dale Hawerchuk|hawerchuk
 Pat LaFontaine|lafontaine
 Mark Recchi|recchi
-Nicklas Backstrom|backstrom
-Tom Wilson
-Braden Holtby|holtby
-John Carlson
-Evgeny Kuznetsov|kuznetsov
-Olaf Kolzig|kolzig|olie the goalie
-Peter Bondra|bondra
-Rod Langway|langway
-Dale Hunter
-Mike Gartner|gartner
-Kris Letang|letang
-Roman Josi|josi
-Johnny Gaudreau|gaudreau|johnny hockey
-Bernie Parent
-Tim Thomas
-Pekka Rinne|rinne
-Gabriel Landeskog|landeskog
-Jason Robertson
-Dustin Byfuglien|byfuglien
-Mark Scheifele|scheifele
-Sam Reinhart
-Mark Stone
-Adam Fox
-Chris Kreider|kreider
-Mika Zibanejad|zibanejad
 Howie Morenz|morenz
 Eddie Shore|shore
 Georges Vezina|vezina
@@ -18376,32 +18356,40 @@ Petr Nedved|nedved
 Marian Gaborik|gaborik
 Ryan Callahan|callahan
 Ryan McDonagh|mcdonagh
+John Carlson
 Derek Stepan|stepan
 Mats Zuccarello|zuccarello
 Vincent Trocheck|trocheck
 Alexis Lafreniere|lafreniere
+Evgeny Kuznetsov|kuznetsov
 Ken Daneyko|daneyko
 Patrik Elias|elias
 Petr Sykora|sykora
 Jason Arnott|arnott
+Olaf Kolzig|kolzig|olie the goalie
 Bobby Holik|holik
 Claude Lemieux
 John MacLean
+Peter Bondra|bondra
 Travis Zajac|zajac
 Taylor Hall|hall
 Nico Hischier|hischier
 Jesper Bratt|bratt
+Rod Langway|langway
 Dougie Hamilton
 Luke Hughes
 Gilbert Perreault|perreault
 Rick Martin
+Dale Hunter
 Rene Robert
 Michael Peca|peca
 Chris Drury|drury
+Mike Gartner|gartner
 Thomas Vanek|vanek
 Jason Pominville|pominville
 Rasmus Dahlin|dahlin
 Tage Thompson|tage
+Kris Letang|letang
 Phil Housley|housley
 Johnny Bucyk|bucyk|chief
 Gerry Cheevers|cheevers
@@ -18443,6 +18431,7 @@ Rogie Vachon|vachon
 Dave Taylor
 Charlie Simmer|simmer
 Bernie Nicholls|nicholls
+Roman Josi|josi
 Rob Blake|blake
 Dustin Brown
 Tyler Toffoli|toffoli
@@ -18473,6 +18462,7 @@ Mike Vernon|vernon
 Tomas Holmstrom|holmstrom
 Johan Franzen|franzen|mule
 Niklas Kronwall|kronwall
+Johnny Gaudreau|gaudreau|johnny hockey
 Jimmy Howard
 Dylan Larkin|larkin
 Lucas Raymond|raymond
@@ -18533,6 +18523,7 @@ Ondrej Palat|palat
 Tyler Johnson
 Alex Killorn|killorn
 Brayden Point|point
+Bernie Parent
 Anthony Cirelli|cirelli
 Mikhail Sergachev|sergachev
 Jake Guentzel|guentzel
@@ -18571,7 +18562,6 @@ Logan Couture|couture
 Brent Burns|burns
 Marc-Edouard Vlasic|marc edouard vlasic|vlasic|pickles
 Tomas Hertl|hertl
-Will Smith
 Timo Meier|meier
 Trevor Linden|linden
 Kirk McLean|mclean
@@ -18580,6 +18570,7 @@ Markus Naslund
 Todd Bertuzzi|bertuzzi
 Ed Jovanovski|jovanovski|jovocop
 Mattias Ohlund|ohlund
+Chris Kreider|kreider
 Ryan Kesler|kesler
 Alex Burrows|burrows
 Kevin Bieksa|bieksa
@@ -18623,6 +18614,7 @@ Alex Tanguay|tanguay
 Paul Stastny
 Matt Duchene|duchene
 Devon Toews
+Tim Thomas
 Valeri Nichushkin|nichushkin
 Artturi Lehkonen|lehkonen
 Alex Tuch|tuch
@@ -18631,6 +18623,7 @@ William Karlsson|wild bill karlsson
 Reilly Smith
 Shea Theodore
 Adin Hill
+Pekka Rinne|rinne
 Ryan Reaves|reaves
 Deryk Engelland|engelland
 Matty Beniers|beniers
@@ -18657,6 +18650,7 @@ Wade Redden|redden
 Chris Phillips
 Chris Neil
 Alexei Yashin|yashin
+Gabriel Landeskog|landeskog
 Radek Bonk|bonk
 Craig Anderson
 Tim Stutzle|stutzle
@@ -18664,6 +18658,7 @@ Jake Sanderson|sanderson
 Thomas Chabot|chabot
 Drake Batherson|batherson
 Chris Kunitz|kunitz
+Jason Robertson
 Pascal Dupuis|dupuis
 Matt Cooke|cooke
 Max Talbot|talbot
@@ -18687,6 +18682,7 @@ Tiger Williams|dave tiger williams
 Stu Grimson|grim reaper|grimson
 Georges Laraque|laraque
 Donald Brashear|brashear
+Dustin Byfuglien|byfuglien
 Derek Boogaard|boogaard|boogeyman
 John Scott
 George Parros|parros
@@ -18694,26 +18690,30 @@ Zenon Konopka|konopka
 Sean Avery|avery
 Matthew Barnaby|barnaby
 Boris Mikhailov|mikhailov
+Mark Scheifele|scheifele
 Sergei Makarov|makarov
 Vladimir Krutov|krutov
 Alexei Kasatonov|kasatonov
 Ken Morrow
+Sam Reinhart
 Mark Johnson
 Dave Christian
 Mark Pavelich|pavelich
+Mark Stone
 Buzz Schneider
 Angela Ruggiero|ruggiero
 Amanda Kessel
 Jocelyne Lamoureux|monique lamoureux|lamoureux twins
+Adam Fox
 Sarah Nurse
 Taylor Heise|heise
 Fulton Reed
-Goldberg|greg goldberg
 Reggie Dunlop|reg dunlop
 The Hanson Brothers|hanson brothers|hansons
 Derek Thompson|tooth fairy
 Doug Glatt|doug the thug|goon
 Shoresy
+Mika Zibanejad|zibanejad
 Youngblood|dean youngblood
 """, """
 Michael Jordan|jordan
@@ -18823,6 +18823,7 @@ Bjorn
 Buzz
 Babette
 Bea|beatrice|beatrix
+Becky
 Becca
 Belinda
 Belle
@@ -18875,6 +18876,7 @@ Bode
 Boone
 Brantley
 Braxton
+Breanna
 Braylon
 Breck
 Briggs
@@ -18882,14 +18884,12 @@ Brixton
 Broderick
 Bryant
 Bryson
-Burke
-Burton
-Becky
-Breanna
 Babs
 Barbie
 Barbra
 Barnaby
+Burke
+Burton
 Barron
 Baylee
 Baylor
@@ -19430,6 +19430,20 @@ Rancid
 Misfits
 Social Distortion
 The Velvet Underground|velvet underground
+The Stooges|stooges
+MC5
+New York Dolls
+Television
+Deftones
+Widespread Panic
+Bob Seger & the Silver Bullet Band|silver bullet band
+The Go-Go's|go-gos
+The Bangles|bangles
+Dokken
+Winger
+Extreme
+Slaughter
+Great White
 The Byrds|byrds
 Buffalo Springfield
 Jefferson Airplane
@@ -19485,19 +19499,6 @@ New Found Glory
 Yellowcard
 All-American Rejects|all american rejects
 Bowling for Soup
-The Stooges|stooges
-MC5
-New York Dolls
-Deftones
-Widespread Panic
-Bob Seger & the Silver Bullet Band|silver bullet band
-The Go-Go's|go-gos
-The Bangles|bangles
-Dokken
-Winger
-Extreme
-Slaughter
-Great White
 White Lion
 Testament
 Exodus
@@ -19530,6 +19531,7 @@ Living Colour
 Blues Traveler
 Spin Doctors
 The Wallflowers|wallflowers
+Cake
 Young the Giant
 The Head and the Heart|head and the heart
 Fleet Foxes
@@ -19623,11 +19625,9 @@ Halestorm
 The Pretty Reckless|pretty reckless
 America
 X
-Cake
 Bread
 Survivor
 Hole
-Television
 Garbage
 """, """
 The Beatles|beatles
@@ -19880,6 +19880,7 @@ Werewolves of London
 Waterloo
 Barcelona
 Budapest
+Florida!!!|florida
 Paris
 Vienna
 Kashmir
@@ -19961,6 +19962,7 @@ San Antonio Rose
 Dallas
 Albuquerque
 Arizona
+So Long, London|so long london
 Colorado
 Montana
 Alaska
@@ -19971,6 +19973,7 @@ America
 Living in America
 Kids in America
 Surfin' U.S.A.|surfin usa
+Down in New Orleans
 R.O.C.K. in the U.S.A.|rock in the usa
 God Bless the U.S.A.|god bless the usa
 God Bless America
@@ -20000,6 +20003,7 @@ Zimbabwe
 China
 Tokyo
 Big in Japan
+Stranger in Moscow
 Japan
 India
 Bangkok|one night in bangkok
@@ -20022,6 +20026,7 @@ Alabama
 Stars Fell on Alabama
 Louisiana
 St. Louis Blues|st louis blues
+London Boy
 Meet Me in St. Louis|meet me in st louis
 Nebraska
 Iowa
@@ -20037,12 +20042,7 @@ Moonlight in Vermont
 Portland, Oregon|portland oregon
 Tennessee Christmas
 Christmas in New Orleans
-Down in New Orleans
 The Phony King of England|phony king of england
-So Long, London|so long london
-Florida!!!|florida
-London Boy
-Stranger in Moscow
 """, """
 Billie Jean
 Thriller
@@ -20161,6 +20161,8 @@ Elsbeth
 The Pitt|pitt
 St. Elsewhere|st elsewhere
 M*A*S*H|mash
+Law & Order: Uk
+Law & Order: Trial by Jury|trial by jury
 Doogie Howser, M.D.|doogie howser
 Chicago Hope
 Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
@@ -20195,6 +20197,9 @@ L.A. Law|la law
 The Good Wife|good wife
 The Good Fight|good fight
 How to Get Away with Murder
+Casualty
+Holby City
+The Knick|knick
 Damages
 The Lincoln Lawyer|lincoln lawyer
 JAG
@@ -20220,6 +20225,7 @@ Hunter
 21 Jump Street
 Nash Bridges
 Third Watch
+FBI: Most Wanted
 The Commish|commish
 Pacific Blue
 Silk Stalkings
@@ -20235,6 +20241,8 @@ Midsomer Murders
 Vera
 Death in Paradise
 The Bill|bill
+Car 54, Where Are You?|car 54 where are you
+The Mod Squad|mod squad
 Taggart
 A Touch of Frost|touch of frost
 Unforgotten
@@ -20253,12 +20261,6 @@ Botched
 My 600-lb Life|my 600 lb life
 The Dr. Oz Show|dr oz
 The Doctors|doctors
-Casualty
-Holby City
-The Knick|knick
-FBI: Most Wanted
-Car 54, Where Are You?|car 54 where are you
-The Mod Squad|mod squad
 The Rookies|rookies
 Police Woman
 The Streets of San Francisco|streets of san francisco
@@ -20267,8 +20269,6 @@ Naked City
 The Untouchables|untouchables
 Crime Story
 Wiseguy
-Law & Order: Trial by Jury|trial by jury
-Law & Order: Uk
 Judging Amy
 Family Law
 The Defenders|defenders
@@ -20602,6 +20602,7 @@ Sam Cooke
 Ray Charles
 James Brown
 Al Green
+Nick Carter
 Luther Vandross
 Barry White
 Teddy Pendergrass
@@ -20620,6 +20621,7 @@ Louis Tomlinson
 Liam Payne
 Lewis Capaldi
 Hozier
+Dierks Bentley
 Benson Boone
 Teddy Swims
 Noah Kahan
@@ -20627,22 +20629,28 @@ Zach Bryan
 Shaboozey
 Jelly Roll
 Alex Warren
+Drake Bell
 Conan Gray
+Tyler Childers
 Khalid
 Daniel Caesar
+Cody Johnson
 Frank Ocean
 Miguel
 Giveon
 Bryson Tiller
+James Blake
 Anderson .Paak|anderson paak
 Pharrell Williams|pharrell
 Seal
+Hank Williams Jr.|hank williams jr|hank jr|bocephus
 Lenny Kravitz
 John Mayer
 Jason Mraz
 Jack Johnson
 James Taylor
 Paul Simon
+Kris Kristofferson
 Cat Stevens|yusuf
 Jim Croce
 John Denver
@@ -20652,6 +20660,7 @@ Waylon Jennings
 Merle Haggard
 Hank Williams
 Tim McGraw
+Trace Adkins
 Kenny Chesney
 Blake Shelton
 Luke Bryan
@@ -20663,8 +20672,10 @@ Jason Aldean
 Eric Church
 Thomas Rhett
 Kane Brown
+Chris Young
 Sam Hunt
 Darius Rucker
+Jake Owen
 Randy Travis
 Vince Gill
 Glen Campbell
@@ -20678,6 +20689,7 @@ Ricky Nelson
 Bobby Darin
 Paul Anka
 Neil Sedaka
+Chris Lane
 Frankie Valli
 Tom Petty
 Bryan Adams
@@ -20686,21 +20698,29 @@ George Michael
 Rick Astley
 Robbie Williams
 Ozzy Osbourne|ozzy
+Cole Swindell
 Meat Loaf|meatloaf
 Billy Idol
+Brantley Gilbert
 Bob Seger
 John Mellencamp
+Billy Currington
 Don Henley
 Glenn Frey
 Eric Clapton
+Dustin Lynch
+James Bay
 Van Morrison
 Neil Young
+Justin Moore
 Leonard Cohen
 Bob Marley
 Harry Belafonte
 Jimmy Buffett
+Joe Diffie
 Kenny Loggins
 Michael Bolton
+Charley Pride
 Richard Marx
 Huey Lewis
 Rick Springfield
@@ -20714,8 +20734,11 @@ Sufjan Stevens
 Father John Misty
 Rob Thomas
 Gavin DeGraw
+Roy Rogers
+George Jones
 Adam Lambert
 Clay Aiken
+Conway Twitty
 Ruben Studdard
 David Cook
 Phillip Phillips
@@ -20725,14 +20748,18 @@ J Balvin
 Romeo Santos
 Juanes
 Carlos Vives
+Billy Ray Cyrus
 Alejandro Sanz
 Chayanne
+Dwight Yoakam
 Peso Pluma
 Burna Boy
+Travis Tritt
 Wizkid
 Rema
 Jung Kook|jungkook
 Psy
+Nick Lachey|lachey
 Sean Paul
 Shaggy
 Akon
@@ -20755,7 +20782,7 @@ Billy Ocean
 Rick James
 George Benson
 Joe Jonas
-Nick Carter
+Jon Pardi
 James Blunt|blunt
 George Ezra|ezra
 James Arthur
@@ -20764,16 +20791,16 @@ Andy Grammer|grammer
 Cody Simpson
 Stephen Sanchez
 David Kushner|kushner
+Clint Black
 Dean Lewis
-Aaron Carter
-Johnny Mathis|mathis
+Chris Janson
 Frankie Avalon|avalon
 Art Garfunkel|garfunkel
+Josh Turner
 Harry Nilsson|nilsson
 Andy Gibb
 Barry Gibb
 David Cassidy
-Donny Osmond|donny
 Bobby Sherman
 Robert Palmer
 Steve Winwood|winwood
@@ -20782,7 +20809,6 @@ Sean Kingston
 Craig David
 Daniel Bedingfield
 Will Young
-Drake Bell
 Joey McIntyre
 Gary Barlow|barlow
 Juan Gabriel
@@ -20790,41 +20816,39 @@ David Archuleta|archuleta
 Kris Allen
 Johnny Orlando
 Jackson Wang
-Gordon Lightfoot|lightfoot
 Ben Platt|platt
-James Blake
-Nick Lachey|lachey
 Ryan Cabrera|cabrera
 Daniel Powter|powter
 James Morrison
-James Bay
 Tom Odell|odell
 Tom Grennan|grennan
+Brett Young
 Leon Thomas
+Ray J
 Tommy Richman|richman
-Ben E. King|ben e king
-Donny Hathaway
-Leon Bridges
+Brett Eldredge
 Edwin Starr|starr
 Jimmy Ruffin
 David Ruffin|ruffin
 Eddie Kendricks|kendricks
 Dennis Edwards
+Easton Corbin
 Billy Preston|preston
 Bobby Womack|womack
 Joe Tex
 Don Covay
 Eddie Floyd
 William Bell
+Russell Dickerson
 Rufus Thomas
+Gordon Lightfoot|lightfoot
 Michael Kiwanuka|kiwanuka
-Gary Clark Jr.|gary clark jr
+Mitchell Tenpenny
 Eric Benet
 Carl Thomas
 Jon B.|jon b
 Anthony Hamilton
 Bobby V|bobby valentino
-Ray J
 Eric Bellinger|bellinger
 Kevin Ross
 Al B. Sure!|al b sure
@@ -20835,90 +20859,34 @@ Mark Morrison
 Kenny Lattimore
 Jon Batiste|batiste
 Will Downing
+Jimmie Allen
 Eddie Levert
 Glenn Lewis
+Joe Nichols
 Calvin Richardson
 Fred Hammond
-Dierks Bentley
-Tyler Childers
-Cody Johnson
-Hank Williams Jr.|hank williams jr|hank jr|bocephus
-Kris Kristofferson
-Trace Adkins
-Chris Young
-Jake Owen
-Cole Swindell
-Brantley Gilbert
-Billy Currington
-Dustin Lynch
-Justin Moore
-Joe Diffie
-Charley Pride
-George Jones
-Conway Twitty
-Billy Ray Cyrus
-Dwight Yoakam
-Travis Tritt
-Jon Pardi
-Clint Black
-Josh Turner
-Chris Janson
-Brett Young
-Brett Eldredge
-Easton Corbin
-Russell Dickerson
-Mitchell Tenpenny
-Jimmie Allen
-Joe Nichols
-Gary Allan
-Phil Vassar
-Rodney Atkins
-Craig Morgan
-John Michael Montgomery
-Mark Chesnutt
-Aaron Tippin
-Clay Walker
-Mark Wills
-Ronnie Milsap
-Don Williams
-Marty Robbins
-Jim Reeves
-Ernest Tubb
-Roy Acuff
-Roger Miller
-Porter Wagoner
-Jimmie Rodgers
-Bill Monroe
-Ricky Skaggs
-Billy Strings
-Marty Stuart
-Steve Earle
-Lyle Lovett
-Robert Earl Keen
-Cody Jinks
-Charley Crockett
-Jason Isbell
-Kip Moore
-Chris Lane
-Granger Smith
-Tyler Hubbard
-Dylan Scott
-Zach Top
 Bob Wills|bob wills and his texas playboys
+Gary Allan
 Gene Autry|autry
-Roy Rogers
 Tex Ritter|ritter
+Phil Vassar
 Eddy Arnold
 Hank Snow|snow
+Rodney Atkins
 Lefty Frizzell|frizzell
 Webb Pierce
+Craig Morgan
 Ray Price
 Don Gibson
+John Michael Montgomery
 Hank Thompson
 Michael Ray
 Tyler Farr
 Randy Houser|houser
+Jerry Reed
+Mark Chesnutt
 Jamey Johnson
+Ben E. King|ben e king
 Eric Paslay|paslay
 David Nail
 Dylan Gossett|gossett
@@ -20926,73 +20894,100 @@ Jackson Dean
 Hank Williams III|hank 3
 David Allan Coe|coe
 Johnny Paycheck|paycheck
-Jerry Reed
 Tom T. Hall|tom t hall
+Aaron Tippin
 Bobby Bare|bare
 Mel Tillis|tillis
+Clay Walker
 Johnny Rodriguez
 Gene Watson
+Mark Wills
 John Conlee|conlee
 Earl Thomas Conley|conley
 Eddie Rabbitt|rabbitt
 Gary Morris
+Donny Hathaway
 Dan Seals
 Steve Wariner|wariner
 John Anderson
 Keith Whitley|whitley
 Vern Gosdin|gosdin
+Ronnie Milsap
 Ricky Van Shelton
 Doug Stone
+Don Williams
 Bryan White
 David Lee Murphy
+Marty Robbins
 Kevin Sharp
 Billy Dean
+Jim Reeves
 Rodney Crowell|crowell
 Darryl Worley|worley
+Ernest Tubb
 Andy Griggs
 Chris Cagle|cagle
 Jack Ingram
+Roy Acuff
 Jerry Jeff Walker
 Billy Joe Shaver|shaver
+Donny Osmond|donny
 Ray Wylie Hubbard|hubbard
 Gary P. Nunn|gary p nunn
+Roger Miller
 Joe Ely|ely
 Jimmie Dale Gilmore
 Randy Rogers|randy rogers band
 Josh Abbott|josh abbott band
+Porter Wagoner
 Aaron Watson|watson
+Aaron Carter
 Kevin Fowler|fowler
 Roger Creager
+Gary Clark Jr.|gary clark jr
 William Clark Green
+Jimmie Rodgers
 Drake Milligan|milligan
 Bryan Martin
+Johnny Mathis|mathis
 Tyler Braden
+Bill Monroe
 Josh Ross
 Willie Jones
+Ricky Skaggs
 Jimmy Dean
 Jim Ed Brown|browns
+Billy Strings
 Bobby Goldsboro|goldsboro
 Aaron Lewis
+Marty Stuart
 Paul Brandt|brandt
 Dean Brody
+Steve Earle
 Brett Kissel|kissel
 Tim Hicks
+Lyle Lovett
 George Canyon|canyon
 Johnny Reid
+Robert Earl Keen
 Aaron Pritchett|pritchett
 John Williamson
 Adam Brand
+Leon Bridges
 James Blundell|blundell
 Daniel O'Donnell|daniel odonnell
+Cody Jinks
 Tony Rice
 David Rawlings
-John Prine|prine
 James McMurtry|mcmurtry
+John Prine|prine
 Robert Ellis
 Ryan Bingham|bingham
 Chris Knight
+Charley Crockett
 Ryan Adams
 Paul Cauthen|cauthen
+Jason Isbell
 Bruce Robison
 Jim Lauderdale|lauderdale
 Buddy Miller
@@ -21000,16 +20995,20 @@ Marty Raybon
 Mark Collie
 Billy Yates
 Ken Mellons
+Kip Moore
 Jeff Carson
 Ricky Lynn Gregg
 Tim Rushlow
 Jeff Bates
+Granger Smith
 Josh Gracin|gracin
 Jason Michael Carroll
 Jimmy Wayne
 James Otto|otto
+Tyler Hubbard
 Josh Thompson
 Steve Holy|holy
+Dylan Scott
 Craig Campbell
 Frankie Ballard|ballard
 George Birge|birge
@@ -21021,6 +21020,7 @@ Stephen Wilson Jr.|stephen wilson jr
 Charles Wesley Godwin|godwin
 John R. Miller|john r miller
 Nick Shoulders
+Zach Top
 Waylon Wyatt
 Zach John King
 Josh Meloy|meloy
@@ -21068,6 +21068,7 @@ Frog
 Alligator|gator
 Crocodile|croc
 Toad
+Pterodactyl|pterosaur
 Iguana
 Chameleon
 Gecko
@@ -21142,8 +21143,10 @@ Gharial
 Saltwater crocodile|saltie
 Chinese alligator
 Terrapin|diamondback terrapin
+Timber rattlesnake
 Painted turtle
 Red-eared slider|slider|red eared slider
+Nile crocodile
 Softshell turtle
 Leatherback|leatherback sea turtle
 Loggerhead
@@ -21158,8 +21161,11 @@ Alligator snapping turtle
 Musk turtle|stinkpot
 Mud turtle
 Map turtle
+Snake-necked turtle|snake necked turtle|long necked turtle
 Wood turtle
 Poison dart frog|poison frog|dart frog
+Crocodile monitor
+Alligator lizard
 Leopard frog
 Green frog
 Spring peeper|peeper
@@ -21196,21 +21202,6 @@ Uromastyx
 Water dragon|chinese water dragon
 Nile monitor
 Savannah monitor
-Timber rattlesnake
-Nile crocodile
-Pterodactyl|pterosaur
-Green tree python
-Pit viper
-Gaboon viper
-Death adder
-Ringneck snake
-Collared lizard
-Fence lizard
-Five-lined skink|five lined skink
-Bog turtle
-Aldabra tortoise
-Chorus frog
-Olm
 Green mamba
 Pine snake
 Mud snake
@@ -21258,24 +21249,27 @@ Red-footed tortoise|red footed tortoise|redfoot
 Radiated tortoise
 Star tortoise|indian star tortoise
 Hermann's tortoise|hermanns tortoise
+Green tree python
 Greek tortoise
 Pancake tortoise
+Pit viper
 Matamata|mata mata
 Pig-nosed turtle|pig nosed turtle|fly river turtle
-Snake-necked turtle|snake necked turtle|long necked turtle
+Gaboon viper
 Big-headed Turtle|big headed turtle
 Rhinoceros iguana|rhino iguana
 Blue iguana
+Death adder
 Desert iguana
 Spiny-tailed iguana|spiny tailed iguana|ctenosaur
 Side-blotched lizard|side blotched lizard
 Whiptail|racerunner
-Alligator lizard
 Worm lizard|amphisbaenian
 Caiman Lizard
 Sailfin lizard|sailfin dragon
 Agama|rainbow agama
 Pygmy chameleon
+Ringneck snake
 House gecko
 Fat-tailed gecko|fat tailed gecko
 Leaf-tailed gecko|leaf tailed gecko
@@ -21285,14 +21279,15 @@ Gargoyle gecko
 Water monitor|asian water monitor
 Lace monitor|goanna
 Perentie
-Crocodile monitor
 Ackie|ackie monitor
 Mexican beaded lizard|beaded lizard
 Broad-headed skink|broad headed skink
 Fire skink
 Sandfish
+Collared lizard
 Shingleback|sleepy lizard|bobtail
 Sand lizard
+Fence lizard
 Wall lizard
 Green lizard
 Common lizard|viviparous lizard
@@ -21306,6 +21301,7 @@ Mugger crocodile|mugger
 Cuban crocodile
 Freshwater crocodile|freshie
 False gharial|tomistoma
+Five-lined skink|five lined skink
 Dwarf crocodile
 Orinoco crocodile
 Philippine Crocodile
@@ -21320,6 +21316,7 @@ Night lizard
 Fringe-toed lizard|fringe toed lizard
 Armadillo lizard|armadillo girdled lizard
 Plated lizard
+Bog turtle
 Sungazer
 Bengal Monitor
 Sea krait
@@ -21329,6 +21326,7 @@ Cat snake
 Tentacled snake
 Sunbeam snake
 Pipe snake
+Aldabra tortoise
 Kukri Snake
 Wolf snake
 Keelback
@@ -21341,6 +21339,7 @@ Crowned snake
 Scarlet snake
 Glossy snake
 Patch-nosed snake|patch nosed snake
+Chorus frog
 Long-nosed snake|long nosed snake
 Leaf-nosed snake|leaf nosed snake
 Hook-nosed snake|hook nosed snake
@@ -21360,6 +21359,7 @@ Aesculapian snake
 Grass snake
 Smooth snake
 Whip snake
+Olm
 Montpellier snake
 Dice snake
 Leopard snake
@@ -21510,6 +21510,10 @@ Dagny
 Daisha
 Dalia
 Dallas
+Daniela
+Darryl
+Denver
+Dianne
 Damaris
 Danica
 Danna
@@ -21528,6 +21532,11 @@ Dena
 Desi
 Diamond
 Dinah
+Doreen
+Dayton
+Deangelo
+Debby
+Dedrick
 Dionne
 Divya
 Dody
@@ -21538,15 +21547,6 @@ Dream
 Drea
 Dulce
 Dyan
-Daniela
-Darryl
-Denver
-Dianne
-Doreen
-Dayton
-Deangelo
-Debby
-Dedrick
 Deena
 Delbert
 Delmar
@@ -22502,6 +22502,10 @@ Kaydence
 Kayleen
 Keely
 Keisha
+Kristy
+Kade
+Kailey
+Kairo
 Kelis
 Kenia
 Kenna
@@ -22519,15 +22523,25 @@ Kori
 Kyleigh
 Kylee
 Kaiser
+Kala
+Kalvin
 Kal
 Kamari
+Kameron
+Kanye
+Karan
+Karim
+Karol
 Kamden
 Kannon
 Karson
 Karter
 Kase
 Kash
+Kasia
 Kason
+Kassidy
+Kat
 Kasper
 Kayson
 Keandre
@@ -22551,20 +22565,6 @@ Kye
 Kylo
 Kyson
 Kaitlyn
-Kristy
-Kade
-Kailey
-Kairo
-Kala
-Kalvin
-Kameron
-Kanye
-Karan
-Karim
-Karol
-Kasia
-Kassidy
-Kat
 Kathie
 Katja
 Katniss
@@ -22637,6 +22637,7 @@ Blue Suede Shoes
 Brown Eyed Girl
 Paint It Black|paint it, black
 Back in Black
+Rudolph the Red-Nosed Reindeer|rudolph the red nosed reindeer|rudolph
 Black or White
 Red
 Lady in Red
@@ -22652,6 +22653,7 @@ Green Onions
 Brown Sugar
 Goodbye Yellow Brick Road
 Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
+Baa, Baa, Black Sheep|baa baa black sheep
 Mellow Yellow
 Big Yellow Taxi
 Yellow Rose of Texas|the yellow rose of texas
@@ -22708,6 +22710,7 @@ Pink Houses
 Pink Pony Club
 Pink + White|pink and white
 Pink Moon
+Gold Rush
 Pink Skies
 Pretty in Pink
 Think Pink
@@ -22737,6 +22740,7 @@ A Whiter Shade of Pale|whiter shade of pale
 Nights in White Satin
 White Flag
 White Lines
+Maxwell's Silver Hammer|maxwells silver hammer
 White Horse
 White Iverson
 Black and Yellow
@@ -22766,6 +22770,7 @@ Touch of Grey|touch of gray
 Scarlet Begonias
 Crimson and Clover
 Maroon
+For You Blue
 Indigo
 Mood Indigo
 Colors
@@ -22775,6 +22780,7 @@ Rainbow
 Rainbow Connection|the rainbow connection
 Somewhere Over the Rainbow|over the rainbow
 She's a Rainbow|shes a rainbow
+Blue Jay Way
 Black Balloon
 Back to Black
 Black Widow
@@ -22783,7 +22789,9 @@ Blacker the Berry|the blacker the berry
 Black Sabbath
 Black Coffee
 Bluer Than Blue
+Painting the Roses Red
 Blue Morning, Blue Day|blue morning blue day
+Pink Elephants on Parade
 Midnight Blue
 Navy Blue
 Electric Blue
@@ -22802,25 +22810,17 @@ Black Tears
 Pink Champagne
 Amber
 Silver and Gold
+Lavender's Blue|lavenders blue
 Silver Lining
 Something in the Orange
+The Green Grass Grew All Around|green grass grew all around
 Ol' Red|ol red
-Rudolph the Red-Nosed Reindeer|rudolph the red nosed reindeer|rudolph
 Wrapped in Red
 White Winter Hymnal
-Painting the Roses Red
-Pink Elephants on Parade
 All in the Golden Afternoon
 Little Black Rain Cloud
-Streets of Gold
-Maxwell's Silver Hammer|maxwells silver hammer
-For You Blue
-Blue Jay Way
 Old Brown Shoe
-Gold Rush
-Baa, Baa, Black Sheep|baa baa black sheep
-Lavender's Blue|lavenders blue
-The Green Grass Grew All Around|green grass grew all around
+Streets of Gold
 """, """
 Billie Jean
 Thriller
@@ -22861,62 +22861,108 @@ _rare_turn('Name a movie whose title is just one word', POP, 'd_oneword', """
 Titanic
 Jaws
 Frozen
+Lion
+Red
+Manhattan
 Avatar
+House
+Sneakers
+Tag
 Shrek
+Sahara
 Gladiator
 Rocky
+Elephant
 Inception
+Snow
 Grease
+E.T.|et|et the extra terrestrial
 Psycho
 Alien
+Salt
 Halloween
+Wildcats
+WALL-E|wall e|walle
+Sugar
 Elf
 Up
+Sunny
+Monster
+Warrior
 Cars
+Anchorman|anchorman the legend of ron burgundy
 Coco
 Moana
 Tangled
+Rudy
+Lassie
 Aladdin
 Bambi
 Dumbo
+Genie
+Rings
 Pinocchio
 Cinderella
 Mulan
+Cobra
 Hercules
 Tarzan
+Bumblebee
+Eraser
 Pocahontas
 Fantasia
+Dodgeball|dodgeball a true underdog story
+Volcano
 Zootopia
+Soldier
 Encanto
 Ratatouille
 Brave
+Wimbledon
 Luca
 Soul
 Onward
+Rebound
 Elemental
+Trouble
 Wish
 Wicked
 Barbie
+War
 Oppenheimer
 Interstellar
+Champion
 Tenet
 Dunkirk
 Memento
 Joker
+Hoosiers
+Prime
 Parasite
+Go
 Whiplash
+Paprika
 Braveheart
 Goodfellas
 Scarface
+Ant-Man|ant man
 Casino
+Kids
 Heat
+Miracle
 Casablanca
 Vertigo
+Goosebumps
 Chinatown
+Highlander
 Network
+Borat
+Paul
+Sting
 Rambo
 Predator
 Aliens
+Lamb
 Robocop|robo cop
 Speed
 Twister
@@ -22924,92 +22970,155 @@ Armageddon
 Gravity
 Arrival
 Dune
+Troll
+Lucas
+Dracula|bram stokers dracula
 Looper
+Supergirl
 Lucy
 Her
 Juno
+RV
 Superbad
+Gold
+Metropolis
 Bridesmaids
 Clueless
+Frankenstein
 Beetlejuice
+Iris
 Ghostbusters
+Congo
 Gremlins
+Kingpin
+Dutch
+Goal!|goal|goal the dream begins
 Footloose
+Duplex
 Flashdance
+CHiPs
 Fame
+Volunteers
 Big
 Hook
+Rush
+Cyborg
 Jumanji
 Matilda
+Houseboat
 Casper
+Life
+Ted
 Babe
+Emily
 Beethoven
 Flubber
 Holes
 Enchanted
+Airheads
 Maleficent
 Cruella
 Hairspray
+Creed
 Chicago
 Cabaret
+Crush
 Annie
+Entourage
 Oliver!|oliver
+Othello
 Rent
 Cats
+Moneyball
 Hamilton
 Dreamgirls
 Evita
 Amadeus
 Gandhi
 Lincoln
+Gettysburg
+Popeye
 Patton
 Ali
 Ray
+Detroit
 Elvis
+Zombies
 Rocketman
 Selma
 Milk
 Capote
+Toys
 Frida
+Bird
 Jackie
+Madeline
 Spencer
+Smoke
+Swordfish
 Nixon
+Annabelle
+Eddie
 JFK
 Troy
 300
 Spartacus
 Cleopatra
+Invincible
 Ben-Hur|ben hur
+Leprechaun
 Excalibur
 Willow
+Ouija
+Belle
 Labyrinth
 Legend
 Stardust
+Ambulance
 Eragon
 Twilight
+Tammy
+Lightyear
 Divergent
+Barry
 Insurgent
 Allegiant
 Carrie
+Scrooge
 Misery
 It
 Cujo
 Christine
+Shang-Chi|shang chi|shang chi and the legend of the ten rings
 Scream
+Uncharted
 Saw
+Chappie
 Hostel
 Insidious
+Mirrors
+Neighbors
+Balto
 Sinister
+Airborne
 Hereditary
+Thumbelina
 Midsommar
 Us
 Nope
+X-Men|x men
+Semi-Pro|semi pro
 Smile
 Barbarian
+Safety
+Wolf
 Pearl
 X
+Eclipse|twilight saga eclipse
 M3GAN|megan
+Mask
 Candyman
+Zoom
 Poltergeist
 Piranha
 Anaconda
@@ -23018,95 +23127,146 @@ Tremors
 Cloverfield
 Godzilla
 Rampage
+Winchester
 Transformers
+Nighthawks
+Marshall
 Battleship
 Elysium
+Unbroken
+Tangerine
 Oblivion
 Prometheus
 Moon
+Hachi|hachi a dogs tale
 Sunshine
 Contact
 Signs
 Unbreakable
+Anastasia
+Nosferatu
+Monsters
 Split
 Glass
 Old
 Trap
+Opus
 Taken
 Unknown
+Hustle
+Commando
+Beowulf
 Nonstop|non-stop
 Flightplan
 Flight
+Submarine
+Constantine
 Sully
 Unstoppable
+Seabiscuit
+Dinosaur
 Skyfall
+Zombieland
 Spectre
 Goldfinger
 Thunderball
+Boogeyman
+Secretariat
 Moonraker
 Octopussy
 GoldenEye|goldeneye
+Ash
 Batman
 Superman
+Joy
 Hulk
 Thor
 Deadpool
 Logan
+Tron
 Venom
+Hellraiser
 Morbius
 Aquaman
+Jack
+Respect
 Shazam!|shazam
+Safe
 Spawn
 Blade
 Daredevil
 Elektra
 Catwoman
 Hancock
+Mafia!|mafia|jane austens mafia
+Nuts
 Megamind
 Minions
 Sing
+Trainwreck
+Watchmen
 Trolls
 Rio
+Panther
 Robots
 Bolt
+Serendipity
+Underdog
 Planes
 Turbo
+Windtalkers
 Home
 Epic
 Storks
 Smallfoot
 Abominable
 Migration
+Collateral
 Leo
 Flow
 Antz
 Madagascar
+Valkyrie
+Booksmart
 Rango
 Coraline
+Solo
 Frankenweenie
 Hugo
 Paddington
 Wonka
+Supernova
 Hitch
 Click
+College
 Bedazzled
 Zoolander
 Stripes
 Caddyshack
+Monster-in-Law|monster in law
 Airplane!|airplane
 Spaceballs
+Munich
 Tootsie
+Bratz|bratz the movie
+Elizabeth
 Arthur
 Splash
 Cocktail
+Extraction
 Ghost
 Sabrina
 Notorious
+Outland
 Rebecca
 Spellbound
+Blended
 Rope
+Radio
+Celebrity
 Marnie
 Giant
+Passengers
 Shane
 Hud
 Tombstone
@@ -23122,10 +23282,14 @@ Atonement
 Philadelphia
 Traffic
 Crash
+Peppermint
 Babel
 Spotlight
+Hush
 Moonlight
+Halloweentown
 CODA|coda
+Beerfest
 Nomadland
 Roma
 Birdman
@@ -23133,48 +23297,66 @@ Argo
 Boyhood
 Room
 Brooklyn
+Beloved
 Carol
 Tár|tar
 Babylon
+Hitman
+Holidate
 Belfast
 Minari
+EuroTrip|euro trip
 Mank
 Vice
+Countdown
 Snowden
 Zodiac
 Seven|se7en
 Fargo
 Rushmore
+Amistad
 Magnolia
+Pixels
 Adaptation
+Crank
 Sideways
 Nebraska
+Steel
 Election
 Fletch
 Tommy
 Hair
 Help!|help
+Accepted
 Yesterday
 Once
 Selena
 Challengers
+Waiting...|waiting
 Saltburn
 Anora
 Conclave
 Sinners
 Weapons
 Longlegs
+Snatch
 Twisters
+Eternals
 Napoleon
 Ferrari
 Maestro
 Priscilla
+Kon-Tiki|kon tiki
 Air
+Push
 Blackberry
+Terrifier
 Tetris
 Nyad
+Rosewood
 Rustin
 Emma
+Overboard
 Clue
 Mallrats
 Clerks
@@ -23182,725 +23364,548 @@ Dogma
 Jawbreaker
 Heathers
 Scrooged
+WarGames|war games
 Krampus
 Klaus
 Noelle
 Spirited
 Prancer
-E.T.|et|et the extra terrestrial
-WarGames|war games
-Tron
-Hoosiers
-Moonstruck
-Mannequin
-Cocoon
-Porky's|porkys
-Xanadu
-Popeye
 Reds
-Taps
 Scanners
 Thief
-Gallipoli
 Diner
-Creepshow
+Blockers
 Missing
 Fitzcarraldo
 Koyaanisqatsi
 Zapped!|zapped
+Zathura
+Southpaw
 Videodrome
-Silkwood
+Jolt
+Heretic
 Yentl
+Moonstruck
 Class
+Adventureland
 Krull
 Zelig
 Breakin'|breakin
-Starman
 Firestarter
-Supergirl
+Bulletproof
 C.H.U.D.|chud
 Greystoke
 Tightrope
 Protocol
+Ferdinand
 Witness
-Commando
-Mask
+Happiness
 Ladyhawke
-Explorers
-Lifeforce
 Re-Animator|re animator|reanimator
 Brazil
-Ran
 Gymkata
-Volunteers
-Highlander
-Cobra
-Wildcats
-Lucas
-SpaceCamp|space camp
+Spy
 Youngblood
 Rad
 Thrashin'|thrashin
+SpaceCamp|space camp
 Manhunter
-Critters
-House
-Troll
 Salvador
+Zookeeper
+Blow
 Stakeout
-Dragnet
-Overboard
-Roxanne
 Innerspace
-Hellraiser
+Pleasantville
 Barfly
 Ironweed
 Matewan
-Nuts
+Domino
+Doom
 Suspect
 Twins
+Infinity
 Beaches
-Bloodsport
-Colors
-Pumpkinhead
-Akira
-Bird
-Punchline
 Frantic
 Moonwalker
-Parenthood
-Kickboxer
-Cyborg
-Leviathan
 UHF
 Always
 Cousins
 Ghoulies
-Nighthawks
-Neighbors
 Dragonslayer
 Brubaker
+Sisters
 Cruising
 Gloria
 Maniac
-Inferno
-Rudy
-Trainspotting
-Friday
-Awakenings
-Flatliners
-Cry-Baby|cry baby
-Darkman
+Leviathan
 Lionheart
+Bloodsport
+Pumpkinhead
 Mermaids
 Nikita|la femme nikita
 Backdraft
 Bugsy
 Soapdish
-Dutch
 Rock-a-Doodle|rock a doodle
-Ricochet
+Orphan
 Slacker
-Rush
+Quicksilver
 Shattered
 Delicatessen
+Solaris
+Jumper
 Housesitter
-Boomerang
+Mama
 Juice
-Singles
-Newsies
-Ladybugs
 Kuffs
-Sneakers
 Chaplin
 Hoffa
-Toys
 Braindead|dead alive
-Cliffhanger
-Coneheads
 Dave
+Barbershop
 Sliver
 Malice
+Newsies
 Sniper
+Boomerang
 Shadowlands
+BlacKkKlansman|black klansman
 Cronos
-Leprechaun
-Airborne
 Stargate
-Thumbelina
-Lassie
 Andre
+Cliffhanger
 Timecop
-Wolf
-Airheads
+Norbit
 PCU
 Threesome
 Disclosure
 Junior
+Moonfall
 North
 I.Q.|iq
-Speechless
 Crooklyn
-Fresh
 Waterworld
 Outbreak
-Desperado
-Congo
-Species
+Harriet
 Hackers
-Virtuosity
 Assassins
 Copycat
+Wanderlust
 Showgirls
-Kids
-Balto
+Loving
 Heavyweights
 Houseguest
+Ava
 Clockers
-Panther
-Smoke
-Othello
+Barnyard
+Ran
+Bewitched
 Ransom
-Eraser
 Swingers
-Kingpin
-Daylight
+Devotion
+Cuckoo
+Oxygen
 Dragonheart
+Anna
 Phenomenon
 Michael
-Eddie
-Sleepers
 Striptease
 Shine
 Bound
 Bio-Dome|bio dome
+Moxie
 Ed
+Kickboxer
+Togo
 Flipper
-Jack
+Instinct
 Multiplicity
+Unfriended
 Thinner
-Anastasia
-Amistad
-Volcano
-Steel
 Gattaca
 Mimic
 Wishmaster
 Kundun
+Vacation
 Bean
 B.A.P.S.|baps
+Waterloo
+Gallipoli
 Hoodlum
-Rosewood
 Breakdown
 Metro
-Ronin
 Stepmom
-Pleasantville
-Elizabeth
-Rounders
 Bulworth
+Spanglish
+Sisu
 Sphere
-Soldier
 BASEketball
-Mafia!|mafia|jane austens mafia
 Belly
 Woo
-Beloved
 Paulie
-Madeline
 Pi
-Happiness
 Entrapment
+Drop
 Payback
-8mm|eight millimeter
+Coneheads
 Stigmata
 Bowfinger
+Colors
 EDtv|ed tv
-Life
-Dick
-Superstar
-Go
-Topsy-Turvy|topsy turvy
-Instinct
+Singles
 Virus
-Crank
-Bullitt
-Wanted
-Salt
-Extraction
-Nobody
-Sicario
-Zombieland
-Machete
-Shooter
+Gypsy
+Everest
 Predators
 Prey
+Cocoon
 JCVD
 Supercop
 Hero
+Brick
 Ong-Bak|ong bak
 Oldboy
+Bullitt
 RRR
 Baahubali
-Collateral
-Snatch
-Safe
-Parker
+Alive
+Starman
+Raw
+Kick-Ass|kick ass
 Homefront
 xXx|triple x
+Alexander
 Riddick
 Bloodshot
 Skyscraper
 Faster
+Rounders
 Snitch
-Ballerina
+8mm|eight millimeter
 Bright
-Carry-On|carry on
-Constantine
 Furiosa|furiosa a mad max saga
-Uncharted
-Sahara
 Apocalypto
 Immortals
-Centurion
+Ronin
+Nutcrackers
 Dredd
 Equilibrium
 Ultraviolet
-Underworld
-Hellboy
+Phantasm
 Plane
 Gamer
 Geostorm
+Idiocracy
+Awakenings
 Kandahar
+Trainspotting
+Dope
 S.W.A.T.|swat
-Swordfish
 Unleashed|danny the dog
-War
-Domino
-Hitman
-Colombiana
 Hanna
+Sleepers
 Haywire
-Anna
 Drive
 Convoy
-Duel
-Ambulance
-Red
-Spy
+FernGully|ferngully the last rainforest
 Sabotage
+Explorers
 Hostage
+Concussion
+Azrael
 Surrogates
-Chappie
 Upgrade
 Kill
+MacGruber
 Kate
-Jolt
-Ava
-Peppermint
+Man-Thing|man thing
+Foxcatcher
+Inferno
 Argylle
 Havoc
-Sisu
 Infinite
-Bumblebee
-Trainwreck
-Serendipity
-Monster-in-Law|monster in law
-Wimbledon
-Bros
-Holidate
-Blended
 Killers
-Manhattan
 Elizabethtown
 Amelie
+Bully
 Ghosted
-Crush
 Upgraded
+Wanted
 Players
+Carry-On|carry on
 Materialists
 Moonshot
 Desperados
-Prime
-Spanglish
+Parker
 Ninotchka
 Indiscreet
-Houseboat
+Species
 Charade
-Annabelle
-Dracula|bram stokers dracula
-Frankenstein
-Goosebumps
-Halloweentown
-Terrifier
-Nosferatu
-Heretic
-Orphan
-Mama
-Hush
-Ouija
-Unfriended
-Suspiria
-Phantasm
-Malignant
+Taps
+Bruno
 Spiral
 REC
 Oculus
+Chalk
 Freaky
+Parenthood
 MaXXXine
 Thanksgiving
-Abigail
-Cuckoo
+Bottoms
 Immaculate
+Hoodwinked!|hoodwinked
+Minutemen
 Imaginary
 Tarot
 Oddity
 Companion
 Together
 Presence
-Drop
 Him
 Freaks
 Them!|them
 Repulsion
+Saved!|saved
 Eraserhead
 Demons
 Nightbreed
+Hustlers
 Ringu|ring 1998
 Audition
 Frailty
 Dreamcatcher
-Identity
 Gothika
-Boogeyman
+Chronicle
 Slither
+Nobody
 Pulse
 Turistas
 Grindhouse
 Vacancy
 Disturbia
 Quarantine
-Mirrors
+Spaceman
 Shutter
 Antichrist
+Sleepover
 Thirst
 Daybreakers
+Barbarella
 Splice
 Devil
+Identity
 Priest
+Changeling
 Tusk
 Horns
-Rings
 Mother!|mother
-Raw
 Veronica
-Winchester
+Underworld
 Mandy
+Akira
 Overlord
+Descendants
 Apostle
 Climax
-Brightburn
 Ma
+Nimona
 Crawl
-Countdown
 Antebellum
 Host
-Run
+Duel
+Superstar
+Allied
 Antlers
 Titane
-Lamb
-Men
+Hidalgo
 Watcher
 Deadstream
 Renfield
+Topsy-Turvy|topsy turvy
 Stopmotion
 Arcadian
+Downfall
 Infested
 Exhuma
 Humane
-Sting
-Azrael
+Ladybugs
 AfrAId
 Werewolves
-Opus
-Ash
 Keeper
-Ant-Man|ant man
-X-Men|x men
-Shang-Chi|shang chi|shang chi and the legend of the ten rings
-Eternals
-Watchmen
-Kick-Ass|kick ass
-Chronicle
-Thunderbolts
-Super
 Fant4stic|fantastic four 2015
 Defendor
+Ballerina
 Condorman
-Zoom
 Blankman
 Samaritan
-Push
-Jumper
-Underdog
 Krrish
+Dragnet
 Ra.One|raone
-Man-Thing|man thing
+ParaNorman
 Pumaman
+Defiance
 Infra-Man|infra man
 Guardians|zashchitniki
 Psychokinesis
+Kursk|command
 Rendel
 Antboy
 M.a.n.t.i.s.|mantis
 Lightspeed
-Miracle
-Creed
-Moneyball
-Dodgeball|dodgeball a true underdog story
-Invincible
-Seabiscuit
-Secretariat
-Warrior
-Southpaw
-Semi-Pro|semi pro
-Hustle
-Concussion
-Goon
-Hardball
-Radio
-Greater
-Foxcatcher
 Cobb
-Sugar
-Thunderstruck
-Woodlawn
 Leatherheads
+Goon
 Semi-Tough|semi tough
-Safety
 Prefontaine
+Hellboy
 Race
-Unbroken
 Senna
 Driven
 Winning
+Elio
 Dreamer
-Hidalgo
-Quicksilver
 Grind
 Mid90s|mid 90s
 Brink!|brink
-Victory|escape to victory
-Goal!|goal|goal the dream begins
 Gracie
+Cry-Baby|cry baby
 Rollerball
 Invictus
 Pride
 Lagaan
 Dangal
 Sultan
+Critters
 Diggstown
+Ponyo
 Undisputed
 Girlfight
 Jungleland
 Bruised
 Champions
 Motocrossed
+Sicario
 Rise
+Igor
 Gus
-Champion
+Punchline
 Pastime
-Anchorman|anchorman the legend of ron burgundy
-Borat
-Ted
-Beerfest
-EuroTrip|euro trip
-Accepted
-Waiting...|waiting
-Blockers
-Booksmart
-Tag
-Sisters
-Barbershop
-Norbit
-Vacation
-Idiocracy
-MacGruber
-Bruno
-RV
-Wanderlust
-Keanu
-Adventureland
 Tomcats
+Hardball
 Slackers
-Duplex
+Roxanne
 Envy
-Bewitched
-Rebound
-College
 Extract
+Men
 Cyrus
-Paul
-Zookeeper
-Tammy
-Entourage
-Pixels
-Dope
 Masterminds
 Grimsby|brothers grimsby
 Baywatch
+Porky's|porkys
 Snatched
-CHiPs
+Thunderstruck
+Kalifornia
 Stuber
 Little
 PK
-Ferdinand
-Barnyard
-FernGully|ferngully the last rainforest
-Hoodwinked!|hoodwinked
-Nimona
-ParaNorman
-Ponyo
 Hop
 Vivo
 Scoob!|scoob
-Beowulf
-Igor
 UglyDolls|ugly dolls
+Silkwood
 Suzume
-Paprika
 Mirai
-Belle
 Redline
-Metropolis
 Steamboy
 Tekkonkinkreet
 Promare
 Persepolis
+Serenity
 Wolfwalkers
 Valiant
 Wizards
+Darkman
 Anomalisa
 Entergalactic
+Dick
 Appleseed
+Pandorum
 Delgo
 Foodfight!|foodfight
+Speechless
 Khumba
+Suspiria
 Zambezia|adventures in zambezia
-Trouble
 Inu-Oh|inu oh
-Scrooge
-Nutcrackers
-Fatman
-Godmothered
-Genie
 Snowglobe
-Snow
+Fresh
 Holidaze
+Angus
 Ebbie
 Metropolitan
-Tangerine
 Nativity!|nativity
-WALL-E|wall e|walle
-Lightyear
-Passengers
-Zathura
-Solaris
-Moonfall
-Barbarella
-Solo
-Elio
-Serenity
-Pandorum
-Stowaway
-Evolution
-Outland
+Run
 Marooned
-Doom
-Supernova
 Aniara
+Greater
 Proxima
 Voyagers
 I.S.S.|iss
-Spaceman
 Slingshot
 Skyline
 Annihilation
-Communion
+Downhill
 Knowing
 Occupation
 Extinction
-Monsters
 Kin
+Keanu
 K-pax|k pax
+Thunderbolts
 Starcrash
 Galaxina
 Spacewalk|spacewalker
 Sputnik
+Strays
 Cargo
+Colombiana
+Machete
+Mannequin
 Prospect
-Oxygen
 Breach
 Lockout
-Moxie
-Bottoms
-Saved!|saved
-Sleepover
-Descendants
-Zombies
-Brick
-Angus
-Y2K
+Stowaway
 Detention
 Teachers
 O
-Elephant
 Dude
+Desperado
 Spontaneous
 Incoming
 Detachment
-Chalk
 Cheaters
 Undefeated
-Minutemen
-Eclipse|twilight saga eclipse
-Submarine
 If....|if
-Sunny
+Shooter
 Mischief
 Reckless
-Bratz|bratz the movie
+Fatman
 G.B.F.|gbf
 Premature
+Communion
 Expelled
-Blow
-Lion
-BlacKkKlansman|black klansman
-Harriet
-Loving
-Gettysburg
-Munich
-Everest
-Alive
-Hustlers
-Joy
-Respect
-Monster
-Hachi|hachi a dogs tale
-Bernie
-Valkyrie
-Downfall
-Defiance
+Victory|escape to victory
 Wild
 Radioactive
+Godmothered
 Serpico
-Changeling
-Detroit
-Marshall
 Till
 Control
 Judy
 Trumbo
+Creepshow
 Hitchcock
+Woodlawn
 Tolkien
 W.|w
 Bombshell
@@ -23908,64 +23913,59 @@ Philomena
 Che
 No
 Diana
-Waterloo
-Alexander
 Agora
-Kursk|command
-Kon-Tiki|kon tiki
 Adrift
 Jungle
 Tracks
-Gypsy
+Daylight
 Cassandro
+Flatliners
 Seve
 Nadia
+Sylvia
 Conrack
-Togo
+Evolution
 Ruffian
 Backcountry
 Compliance
+Friday
 Experimenter
+Bros
 Kinsey
-Bully
-Gold
+Malignant
 Stronger
+Super
+Lifeforce
 Ammonite
-Emily
-Sylvia
-Iris
 Wilde
+Ricochet
+Abigail
 Howl
 Genius
 Truth
 Chappaquiddick
+Brightburn
 Recount
 Confirmation
-Barry
+Centurion
+Wolfs
 Reagan
 LBJ
-Infinity
+Virtuosity
 Shackleton
+Hoppers
 Emperor
-Windtalkers
 MacArthur
-Devotion
 Anthropoid
 Denial
 Nuremberg
 Balloon
 Carlos
 Golda
-Hoppers
-Dinosaur
-Bulletproof
-Allied
-Kalifornia
-Celebrity
-Wolfs
 Hunk
-Downhill
-Strays
+Y2K
+Xanadu
+Bernie
 Zeroville
 Rubberface|introducing janet
 """, """
@@ -24021,10 +24021,12 @@ Jacksepticeye
 Dude Perfect
 Ryan Kaji|ryan's world|ryans world
 Emma Chamberlain
+Khloe Kardashian|khloe
 David Dobrik
 James Charles
 Jeffree Star
 Shane Dawson
+Cocomelon
 Jenna Marbles
 Smosh
 Rhett & Link|rhett and link|good mythical morning
@@ -24045,6 +24047,7 @@ Tfue
 Adin Ross
 Hasan Piker|hasanabi|hasan
 Ludwig
+Kendall Jenner
 Asmongold
 Sykkuno
 Disguised Toast
@@ -24052,19 +24055,23 @@ Corpse Husband|corpse
 TommyInnit|tommyinnit
 Technoblade
 GeorgeNotFound|georgenotfound
+Bryson DeChambeau
 CaseOh|caseoh
 Jynxzi
 Nickmercs|nickmercs
 TimTheTatman|timthetatman
 Alex Cooper|call her daddy
+Tom Segura
 Theo Von
 Andrew Schulz
+Bert Kreischer|bert
 Bobbi Althoff
 Marc Maron
 Bill Simmons
 Pat McAfee
 Dave Portnoy|el presidente
 Ben Shapiro
+Matt Rife|rife
 Hank Green
 John Green
 Vsauce|vsauce|michael stevens
@@ -24085,6 +24092,7 @@ Nash Grier
 Bella Poarch
 Dixie D'Amelio|dixie damelio
 Loren Gray
+Ice Cream Sandwich|sam onella
 Bryce Hall
 Noah Beck
 Josh Richards
@@ -24096,6 +24104,7 @@ Tyler Oakley
 Connor Franta
 Troye Sivan
 Zoella|zoe sugg
+Shawn Mendes
 Alfie Deyes
 KSI|ksi
 Sidemen
@@ -24110,7 +24119,9 @@ Huda Kattan|huda beauty
 Alix Earle
 Mikayla Nogueira
 Dylan Mulvaney
+Flight|flightreacts|flight reacts
 Brittany Broski
+Destiny
 Chris Olsen
 Drew Afualo
 Tinx
@@ -24152,6 +24163,7 @@ Domics
 Penguinz0|moistcr1tikal|charlie|cr1tikal
 Cody Ko
 Danny Gonzalez
+Josh Peck
 Drew Gooden
 Kurtis Conner
 Jarvis Johnson
@@ -24193,37 +24205,19 @@ HolaSoyGerman|holasoygerman
 Luisito Comunica
 Whindersson Nunes
 Felipe Neto
-Livvy Dunne|olivia dunne
-The Rizzler|rizzler
-Nelk Boys|nelk
-FaZe Clan|faze
-Andrew Tate|tate
-Tabitha Brown
-Baby Ariel
-Bretman Rock
-Grace Helbig
-Hannah Hart
-CaptainSparklez
-DrLupo|dr lupo
-Amouranth
-Paige Spiranac
-Philip DeFranco
-Ray William Johnson|3
-FouseyTube|fousey
-Rebecca Black
 Sapnap
 Tubbo
 Ranboo
 Karl Jacobs
 Summit1g|summit
 Mizkif
+Gus Johnson
 Myth
 Clix
 Bugha
 SypherPK|sypher
 Lachlan
 Ali-A|ali a
-Stampy|stampylongnose|stampy cat
 SkyDoesMinecraft|sky does minecraft
 Aphmau
 LaurenzSide
@@ -24239,13 +24233,12 @@ Jason Nash
 Zane Hijazi|zane
 Heath Hussar|heath
 Corinna Kopf|corinna
-Josh Peck
 Noel Miller
 Eddy Burback|eddy
-Gus Johnson
 Monet McMichael
 Haley Baylee|haley kalil
 Avani Gregg|avani
+Pony|pony syndrome
 Chase Hudson|lil huddy|huddy
 Griffin Johnson
 Tayler Holder
@@ -24253,6 +24246,7 @@ Nessa Barrett|nessa
 Jaden Hossler|jxdn
 Anthony Reeves
 Michael Le|justmaiko
+Livvy Dunne|olivia dunne
 Spencer X|spencerx
 Lexi Rivera|lexi
 Ben Azelart|azelart
@@ -24263,18 +24257,23 @@ Jeremy Hutchins
 Sofie Dossi|sofie
 Hype House
 Sway House
+The Rizzler|rizzler
 Team 10|team ten
 FaZe Adapt|adapt
+Paris Hilton|paris
 100 Thieves|nadeshot|matt haag
 Zerkaa|josh bradley
 Vikkstar123|vikkstar|vik
+Rooster Teeth|burnie burns|gavin free
 TBJZL|tobi
 Behzinga|ethan payne
+Matty Matheson|matheson
 W2S|wroetoshaw|harry lewis
 Chunkz
 Yung Filly|filly
 Niko Omilana|niko
 Max Fosh
+Salt Bae|nusret
 Callux
 Calfreezy
 Deji
@@ -24285,8 +24284,8 @@ Marcus Butler
 Joey Graceffa|graceffa
 Mamrie Hart|mamrie
 Nerdy Nummies
+Nelk Boys|nelk
 Emily Mariko|mariko
-Matty Matheson|matheson
 Epic Meal Time|harley morenstein
 Mukbang|nikocado
 Zach Choi
@@ -24296,6 +24295,7 @@ Manny MUA|manny gutierrez
 Patrick Starrr
 Jackie Aina|aina
 Tati Westbrook|tati
+FaZe Clan|faze
 Laura Lee
 Nikita Dragun|dragun
 Meredith Duxbury|duxbury
@@ -24305,8 +24305,10 @@ Simply Nailogical|simplynailogical|cristine
 Jenn Im|im
 Ingrid Nilsen
 Eva Gutowski|mylifeaseva
+Dr. Pimple Popper|dr pimple popper|sandra lee
 Alisha Marie
 Niki and Gabi|niki demartino|gabi demartino
+Andrew Tate|tate
 LaurDIY|lauren riihimaki
 Remi Cruz|remi
 Aspyn Ovard|aspyn
@@ -24319,7 +24321,6 @@ Amanda Cerny|cerny
 Hayes Grier
 Matthew Espinosa|espinosa
 Jack and Jack|jack gilinsky|jack johnson
-Shawn Mendes
 Thomas Sanders
 Brittany Furlan|furlan
 Christian DelGrosso|delgrosso
@@ -24329,8 +24330,8 @@ Alissa Violet|alissa
 Tessa Brooks
 Erika Costell|costell
 Tydus
+Tabitha Brown
 Vlad and Niki
-Cocomelon
 Dhar Mann|dhar
 SML|supermariologan|super mario logan
 FGTeeV
@@ -24360,6 +24361,7 @@ Wendigoon
 Internet Historian
 Jschlatt|schlatt
 Jacksfilms|jack films|jack douglass
+Paige Spiranac
 iDubbbz|ian carter
 h3h3|h3h3productions|ethan klein|hila klein
 Filthy Frank|joji|george miller
@@ -24369,6 +24371,7 @@ Leafy|leafyishere
 Keemstar|keem|dramaalert
 Boogie2988|boogie
 AngryJoe|angry joe
+The Pioneer Woman|pioneer woman|ree drummond
 videogamedunkey|dunkey
 Scott the Woz|scott wozniak
 Nostalgia Critic|doug walker
@@ -24381,7 +24384,6 @@ PeanutButterGamer|pbg
 Chuggaaconroy|chugga
 NintendoCapriSun
 Achievement Hunter|geoff ramsey|michael jones
-Rooster Teeth|burnie burns|gavin free
 The Slow Mo Guys|slow mo guys
 Corridor Digital|corridor crew
 Freddie Wong|freddiew|rocketjump
@@ -24390,11 +24392,13 @@ Kevjumba|kevin wu
 Wong Fu Productions|wong fu
 Timothy DeLaGhetto|traphik
 David So
+Baby Ariel
 Anna Akana|akana
 Natalie Tran|communitychannel
 Shay Carl|shaytards
 Charles Trippy|ctfxc
 Mystery Guitar Man|joe penna
+Bretman Rock
 Dave Days
 Tay Zonday|chocolate rain
 Chris Crocker|leave britney alone
@@ -24434,28 +24438,24 @@ Magcon|magcon boys
 Sneako
 Jordan Peterson|peterson
 Sofia Franklyn
-Bert Kreischer|bert
-Tom Segura
 Mike Majlak|majlak
 George Janko|janko
 Grant Cardone|cardone
 Codie Sanchez
 Humphrey Yang
-Kendall Jenner
-Khloe Kardashian|khloe
-Paris Hilton|paris
 Chiara Ferragni|ferragni
 Camila Coelho
 Aimee Song|song of style
 Danielle Bernstein|weworewhat
+Grace Helbig
 Arielle Charnas|something navy
 Rocky Barnes
 Negin Mirsalehi
 Leonie Hanne
 Matilda Djerf|djerf
+Hannah Hart
 Sofia Richie Grainge|sofia richie
 Wishbone Kitchen
-The Pioneer Woman|pioneer woman|ree drummond
 Kayla Itsines|itsines
 Pamela Reif|reif
 Whitney Simmons
@@ -24476,9 +24476,6 @@ Robin Arzon|arzon
 Ally Love
 Emma Lovewell
 Tunde Oyeneyin|tunde
-Matt Rife|rife
-Trevor Wallace
-Kountry Wayne
 Brandon Rogers
 Brandon Farris|farris
 Daniel LaBelle|labelle
@@ -24507,11 +24504,9 @@ Shmee150|shmee
 Good Good|good good golf
 Rick Shiels|shiels
 Grant Horvat|horvat
-Bryson DeChambeau
 Bob Does Sports
 Jesser
 Cash Nasty|cashnasty
-Flight|flightreacts|flight reacts
 Tjass
 Kristopher London
 Jidion
@@ -24535,11 +24530,11 @@ Let Me Explain Studios|rebecca parham
 Illymation
 Haminations
 Alex Clark
-Ice Cream Sandwich|sam onella
 OverSimplified
 Bill Wurtz|wurtz
 Casually Explained
 Lemmino
+CaptainSparklez
 Wendover Productions|wendover
 RealLifeLore|real life lore
 Johnny Harris
@@ -24563,7 +24558,6 @@ MinutePhysics|minute physics
 SciShow|sci show
 AsapSCIENCE|asap science
 Doctor Mike|dr mike|mikhail varshavski
-Dr. Pimple Popper|dr pimple popper|sandra lee
 LegalEagle|legal eagle|devin stone
 ContraPoints|natalie wynn
 Lindsay Ellis
@@ -24579,17 +24573,18 @@ ModernGurlz
 Nick Eh 30
 LazarBeam|lannan eacott
 Muselk
-Fresh
 Loserfruit|lufu
 Crayator
 Mully
 Vindooly
+DrLupo|dr lupo
 Chilled Chaos
 H2ODelirious|h2o delirious|delirious
 VanossGaming|vanoss
 Lui Calibre
 I AM WILDCAT|wildcat
 Mini Ladd|miniladd
+Amouranth
 Daithi De Nogla|nogla
 BasicallyIDoWrk|marcel
 Terroriser
@@ -24600,6 +24595,7 @@ Bryce Games
 Seananners|sea nanners
 Tobuscus|toby turner
 Syndicate|tom cassell|syndicate project
+Stampy|stampylongnose|stampy cat
 Tmartn|trevor martin
 OpTic Gaming|optic|hecz|scump
 CouRage|couragejd
@@ -24614,9 +24610,9 @@ Sneaky
 Imaqtpie|qt pie
 Trick2g
 Kripp|kripparrian
+Fresh
 Reckful
 Trainwreckstv|trainwreck|trainwrecks
-Destiny
 Vaush
 Vegetta777|vegetta
 TheGrefg|grefg
@@ -24644,12 +24640,13 @@ Li Ziqi|liziqi
 Papi Jiang
 Austin Li Jiaqi|li jiaqi|lipstick king
 Viya
-Pony|pony syndrome
+Philip DeFranco
 Risabae
 Heopop
 Banzz
 Boki|eat with boki
 Tzuyang
+Ray William Johnson|3
 Hamzy
 Dona
 Jessica Kobeissi
@@ -24659,24 +24656,26 @@ Jay Alvarrez|alvarrez
 Alexis Ren|ren
 Dan Bilzerian|bilzerian
 Tai Lopez|here in my garage
-Salt Bae|nusret
 CZN Burak|burak ozdemir
-Uncle Roger|nigel ng
 Mythical Kitchen|josh scherer
 Amelia Dimoldenberg|chicken shop date|dimoldenberg
 Ziwe
 Quenlin Blackwell|quenlin
 Enya Umanzor|enjajaja
+Trevor Wallace
 Drew Phillips
 Rickey Thompson|rickey
 Denzel Dion
 Larray
 Benny Drama|benito skinner
 Chris Klemens
+Kountry Wayne
 Elle Mills
+FouseyTube|fousey
 Antonio Garza|garza
 Hannah Meloche|meloche
 Ellie Thumann|thumann
+Uncle Roger|nigel ng
 Summer McKeen|mckeen
 Haley Pham|pham
 Olivia Jade|olivia jade giannulli
@@ -24695,6 +24694,7 @@ Logan Moffitt|cucumber guy
 Corn Kid|tariq
 Doggface208|nathan apodaca|dogg face
 Jools Lebron|very demure
+Rebecca Black
 Tube Girl|sabrina bahsoon
 Binley Arthur
 """, """
@@ -25064,12 +25064,6 @@ Lito
 Llewellyn
 Loki
 Lonnie
-Loren
-Lowell
-Lucius
-Ludwig
-Lupe
-Lux
 Laila
 Lakeisha
 Lamont
@@ -25092,6 +25086,12 @@ Letitia
 Lex
 Liberty
 Lida
+Loren
+Lowell
+Lucius
+Ludwig
+Lupe
+Lux
 Liesel
 Lilah
 Lilliana
@@ -25862,6 +25862,8 @@ Fridays
 SCTV
 The Hogan Family|valerie
 My Two Dads
+Matt Houston
+Quincy, M.E.|quincy
 Just the Ten of Us
 Out of This World
 Mike Hammer
@@ -25887,16 +25889,6 @@ Sidekicks
 The Master|master
 Tales of the Gold Monkey
 Hotel
-The Colbys|colbys
-Santa Barbara
-Flamingo Road
-The Thorn Birds|thorn birds
-North and South
-Shogun|shōgun
-Lonesome Dove
-The Winds of War|winds of war
-Matt Houston
-Quincy, M.E.|quincy
 Alfred Hitchcock Presents
 Geraldo
 The Arsenio Hall Show|arsenio
@@ -25911,6 +25903,14 @@ Remote Control
 My Little Pony
 Chip 'n Dale: Rescue Rangers|rescue rangers
 The Real Ghostbusters|real ghostbusters
+The Colbys|colbys
+Santa Barbara
+Flamingo Road
+The Thorn Birds|thorn birds
+North and South
+Shogun|shōgun
+Lonesome Dove
+The Winds of War|winds of war
 Rainbow Brite
 Strawberry Shortcake
 Gummi Bears|adventures of the gummi bears
@@ -25999,6 +25999,8 @@ _rare_turn('Name a food or drink that starts with the letter C', FOOD, 'd_cfoods
 Chicken
 Cheese
 Cake
+Chicken noodle|noodle|noodles
+Chocolate chip
 Cookie|cookies
 Carrot|carrots
 Corn
@@ -26006,12 +26008,14 @@ Candy
 Chocolate
 Cereal
 Chips
+Chopin
 Cheeseburger
 Chili
 Coffee
 Coke|cola|coca-cola|coca cola
 Cucumber
 Cabbage
+Christmas cookies|cutout cookies|cut out cookies
 Celery
 Cauliflower
 Cherry|cherries
@@ -26023,13 +26027,18 @@ Crab
 Clams|clam
 Cod
 Catfish
+Captain Morgan
 Calamari
 Caviar
 Chowder|clam chowder
 Casserole
+Chocolate cream pie|chocolate pie
 Curry
+Cookie monster
 Couscous
+Chipotle|chipotle powder
 Croissant
+Chips and guacamole|guacamole|guac|chips and guac
 Cornbread
 Crackers|cracker
 Cupcake|cupcakes
@@ -26042,6 +26051,7 @@ Creme brulee|crème brûlée
 Cannoli
 Caramel
 Cotton candy
+Cream of chicken
 Candy corn
 Candy cane
 Cashews|cashew
@@ -26058,15 +26068,21 @@ Capers
 Chives
 Cream
 Cream cheese
+Champs-élysées|champs elysees
+Charlotte
 Cottage cheese
 Cheddar|cheddar cheese
 Colby|colby jack
 Camembert
 Cheese curds
 Chorizo
+Chana masala|chole|chickpea curry|channa masala
 Corned beef
+Coconut cake
+Crown Royal|crown
 Chicken nuggets|chicken tenders|chicken fingers
 Chicken wings
+Chicken and broccoli|chicken with broccoli
 Chicken Parmesan|chicken parm
 Chicken salad
 Chicken pot pie
@@ -26078,29 +26094,36 @@ Calzone
 Cannelloni
 Carbonara
 Chow mein
+Cafe con leche
 Chop suey
 Crab Rangoon|crab rangoon
+Catalina
 California roll
 Ceviche
 Chimichanga
 Chalupa
 Carnitas
+Chrysanthemum
 Carne asada
 Chilaquiles
 Chile relleno|chili relleno
 Cornflakes|corn flakes
+Chicken Marsala|marsala|veal marsala
 Cheerios
 Cap'n Crunch|captain crunch|capn crunch
 Cocoa Puffs
 Cheetos
 Cheez-Its|cheez its|cheez-it
 Chex Mix|chex
+Curly fries
 Corn dog|corn dogs
 Corn chips
 Caramel corn
 Crepes|crepe
 Crumpets
+Cacio e pepe|pepe
 Croutons
+Casamigos
 Crab cakes|crab cake
 Cioppino
 Coq au vin
@@ -26110,15 +26133,21 @@ Caesar salad
 Caprese|caprese salad
 Cranberry sauce
 Cornish hen
+Cajun seasoning|creole seasoning|tonys
 Country ham
 Canadian bacon
+Cava
 Capicola|capocollo|gabagool
 Chuck roast
+Cucumber roll|kappa maki
 Cutlet|cutlets
 Crawfish|crayfish
+Celestial Seasonings|sleepytime|sleepytime tea
 Conch
 Cocoa|hot cocoa
+Chicken piccata|piccata|veal piccata
 Champagne
+Cream-filled doughnut|cream filled doughnut|cream filled|bavarian cream|custard filled
 Chardonnay
 Cabernet|cabernet sauvignon
 Cappuccino
@@ -26128,134 +26157,357 @@ Cream soda
 Chocolate milk
 Coconut water
 Capri Sun
+Chocolate pecan pie
 Cosmopolitan|cosmo
+Chunky Monkey
 Currants
+Chiffon|lemon chiffon|pumpkin chiffon
 Chayote
 Chicory
 Cassava
 Chili pepper|chile|chili peppers
+Chicken gnocchi
 Corn on the cob
+Chartreuse
+Crumb cake|new york crumb cake|streuselkuchen|streusel
+Crumbl|crumbl cookie
 Creamed corn
 Creamed spinach
+Crunchy roll|crunch roll
 Candied yams
 Carrot cake
 Coffee cake
 Chocolate chip cookies|chocolate chip cookie
+Cronut
 Chocolate cake
 Cake pops
 Cream puff|cream puffs
 Cruller
+Chow-chow|chow chow
+Cabernet Franc|cab franc
 Cinnamon toast
 Cheese pizza
 Cheese fries
+Cheese and Crackers
 Chili dog
 Chili cheese fries
 Cracker Jack
 Clif Bar
 Chips Ahoy
+Cheeseburger pie
 Crunch bar
+Cinnamon Sugar
 Cadbury egg|cadbury creme egg
+Caramelized onions
 Candy apple|caramel apple
 Canola oil
 Coconut oil
 Corn syrup
+Chenin Blanc
 Cornstarch
 Condensed milk
 Cool Whip
 Cream of Wheat
+Chicken sausage|turkey sausage
 Cream of mushroom soup
 Cocktail sauce
+Chocolate crinkle|crinkle cookies|crinkles|crinkle cookie
+Cutie pie|sweetie pie
+Cream of mushroom|mushroom
+Chocolate fudge cake|fudge cake
+Cavatappi
 Chutney
 Chimichurri
+Cîroc
+Caramel frappuccino
+Chocolate chip muffin
 Caramel sauce
+Chicken livers|fried chicken livers|gizzards|chicken gizzards
 Chocolate syrup
+Cow pie
 Chicken soup
 Chicken and dumplings
 Chicken and waffles
 Chicken sandwich
 Chicken tikka masala
+Chicken tortilla soup
 Chicken Kiev
 Chicken cordon bleu|cordon bleu
 Chicken cacciatore|cacciatore
 Chicken Alfredo
+Chicken and wild rice|wild rice soup|chicken wild rice
 Chicken teriyaki
 Chicken quesadilla
 Chicken burrito
 Chicken taco
 Chicken fajitas
+Chicken fried rice
 Chicken curry
 Chicken stir-fry|chicken stir fry
+Cream pie
+Cherry Danish
 Cashew chicken
 Coconut shrimp
 Crab legs
+Crème caramel
 Clam strips
 Cuban sandwich|cubano
+Concord grape
 Croque monsieur
 Cheese sandwich
 Cold cuts
+Coconut custard pie
 Cucumber salad
+Crumpet
 Carrot sticks
 Celery sticks
 Corn tortilla
+Clear soup|onion soup
 Corn muffin
+Coca-Cola cake|coca cola cake|coke cake
 Cornmeal
 Cracked wheat
+Cheeseburger soup
 Ciabatta
 Challah
 Cinnamon raisin bread
 Crostini
+Cookie cake|cookie pizza|pizookie
+Charro beans|frijoles charros
+Cheese naan
 Crescent rolls|crescent roll
+Cutty Sark
 Cheese bread
 Cheese puffs
 Cheese sticks|cheese stick
+Cardamom
 Cheese ball
+Cheese soup|cheddar soup
 Cheese plate|cheese board|charcuterie
 Cherry pie
 Coconut cream pie
 Chess pie
+Cream of broccoli
+Caramel pie
 Chiffon cake
+Coriander
 Chocolate mousse
+Caipirinha
 Chocolate pudding
 Chocolate bar
 Chocolate truffles
+Cream of potato
+Christmas cake
 Chocolate-covered strawberries|chocolate covered strawberries
+Crab dip
 Cocoa powder
 Cookie dough
 Cookies and cream|cookies n cream
 Cone|ice cream cone
 Cherry cola
+Caramel swirl
+Chicken bacon ranch
 Cranberry juice
 Carrot juice
 Cold brew
+Crunchwrap|crunchwrap supreme
 Cortado
 Cafe au lait|café au lait
+Chicken Tender
+Cheese Crust
+Chocolate chip pancakes
+Cookie butter|biscoff
+Carrot pie
+Candy cane cookie
+Chocolate covered strawberry|chocolate strawberry
+Chocolate cherry|cherry chocolate chip|cherry cordial
+Cheeseburger egg rolls
+Chili cheese
+Coffee Bag
+Cucumber Collins|cucumber gimlet
+Cucumber soup|cold cucumber soup
+Celery root|celeriac
+Cherry Frosted
+Coconut Almond Fudge|almond fudge
+Cranberry fluff
+Clementine cake
+Clams oreganata
+Clams in black bean sauce
+Catfish stew
+Catfish courtbouillon|courtbouillon
+Catfish nuggets
+Clams casino
+Curry Sauce
+Curry ketchup
+Chipotle mayo
+Croissant sandwich|croissanwich
+Cornbread dressing|dressing
+Curry leaves
+Curry Shrimp|shrimp curry
+Curry pie
+Churro Cheesecake
+Custard apple|sugar apple|atemoya
+Cannoli cake
+Caramel pecan
+Cotton candy grape
+Caramel Au Beurre Salé|salted caramel|salted butter caramel
+Caramel brulée latte
+Caramel roll|caramel rolls
+Custard creams
+Custard tart
+Custard cream
+Cinnamon Toast Crunch shot|cinnamon toast crunch
+Cumin lamb|cumin beef
+Cinnamon dolce latte
+Cinnamon Knot|cardamom knot
+Cream sherry
+Cream of asparagus|asparagus|asparagus soup
+Cream Pan
+Cream cheese danish
+Cream of Spinach
+Cinnamon scone|cinnamon chip scone
+Cinnamon raisin biscuit|cinnamon biscuit
+Cinnamon Cake|snickerdoodle cake
+Cinnamon Swirl
+Curry bread|kare pan
+Cranberry salad
+Cranberry orange|cranberry white chocolate
+Cranberry Jell-O mold|cranberry jell o mold|cranberry mold|jello mold
+Cranberry bread|cranberry walnut|cranberry orange bread
+Cranberry scone|cranberry orange scone
+Cranberry cake
+Cranberry relish|relish
+Coconut Ice Cream
+Chow mein sandwich
+Coconut coffee
+Coconut rice
+Coconut custard
+Cherry cake
+Celery salt
+Celery seed
+Carne asada fries
+Coffee milkshake
+Coffee Lemonade
+Coffee milk
+Coffee Cake Muffin
+Coffee and walnut|coffee walnut
+Chili garlic sauce
+Chili chocolate|spicy chocolate
+Chili chicken|chilli chicken
+Chili crisp
+Crêpes Suzette|crepe suzette
+Chili crab|singapore chili crab
+Chili sauce
+Chili verde|green chili|pork green chili
+Chocolate Orange
+Chocolate marshmallow|marshmallow
+Chocolate gravy
+Caprese skewers
+Cereal milk
+Chocolate long john
+Chocolate mousse pie
+Chocolate fountain
+Chocolate Martini
+Chocolate torte
+Chocolate truffle cake
+Crawfish pie
+Conch fritters
+Conch Chowder
+Champagne cake
+Champagne cocktail
+Chocolate mousse cake|mousse cake
+Chocolate-dipped pretzels|chocolate dipped pretzels|chocolate covered pretzels
+Chocolate sprinkle
+Chocolate cake donut|devils food donut|double chocolate
+Chocolate stout cake|guinness cake
+Chocolate chess pie
+Chocolate haupia|haupia
+Chocolate pecan
+Chocolate Chess
+Chocolate-covered Oreo|chocolate covered oreo
+Cassava bread|casabe
+Carrot Cake Cookie
+Carrot soup
+Carrot Bread
+Cookie Pie|chocolate chip cookie pie|toll house pie
+Cheese grits
+Chicken cutlet|chicken cutlet sandwich
+Cheese tea
+Chicken scarpariello|scarpariello
+Chicken tikka
+Cheese and onion pie
+Chicken and Sausage Gumbo
+Chicken cheesesteak
+Chicken spaghetti
+Chicken biscuit
+Chicken Roll
+Cheese pie
+Chicken feet|phoenix claws
+Chicken with mixed vegetables|chicken and vegetables
+Chicken with Mushrooms
+Chicken and rice
+Chicken 65
+Cheese Roll|portos cheese roll
+Cheese Crown
+Chicken and mushroom|chicken and leek
+Cheese straws
+Chicken and Stars
+Chicken vegetable
+Chicken corn chowder
+Chicken Club
 Chamomile tea|chamomile
+Charcoal|black
 Cognac
 Chianti
 Corona
+Cream and sugar|coffee with cream and sugar|light and sweet
+Currant|blackcurrant|black currant|red currant
 Coors|coors light
 Canada Dry
+Cooking wine
+Corn soup
 Crush
+Campanelle
 Crystal Light
 Cactus Cooler
 Chocolate shake
+Cotija
 Cherry limeade
+Communion wine|sacramental wine
 Clamato
+Caramel cake
 Cherry tomatoes
 Crimini mushrooms|cremini
 Chanterelles
+Corned beef hash|hash
 Cannellini beans
 Crookneck squash
+Cottage pie
+Chili Oil
+Crab cake sandwich|soft shell crab sandwich
 Clotted cream
+Chocolate peanut butter
+Coolatta|frozen coffee|frozen cappuccino
+Chili paneer|chilli paneer
+Cruffin
 Curds
+Cavatelli
+Chicken pot pie soup
 Chicken broth|chicken stock
 Consomme|consommé
+Concord
 Congee
 Chicken liver
+Cucumber sandwich|tea sandwich
+Coffee roll
 Chitlins|chitterlings
+Chicken enchilada soup|enchilada soup
+Cheerwine
 Cracklins|cracklings
 Cube steak
+Chamoy
 Chateaubriand
+Crispy noodles|fried noodles
 Carpaccio
 Canape|canapés|canapes
 Crudites|crudités
@@ -26265,698 +26517,446 @@ Circus peanuts
 Charleston Chew
 Chiclets
 Certs
+Cardamom bun|kardemummabulle
+Caraway
 Cow Tales
+Cable Car
+Cup Noodles|cup of noodles|instant noodles|maruchan|cup o noodles
+Casarecce
+Chicken Francese|francese
 Caramello
 Chunky
-Cotija
-Comté
-Chihuahua cheese|queso chihuahua|chihuahua
-Cheshire
-Caerphilly
-Cambozola
-Cabrales
-Caciocavallo
+Chablis
 Cantal
 Caciotta
+Colombian
 Chhena|chenna
 Cornish Yarg|yarg
+Crêpe cake|mille crepe
 Cashel Blue
 Cotswold
 Cup Cheese
 Cougar Gold
-Chimay
-Cavatappi
-Campanelle
-Cavatelli
-Casarecce
-Cappelletti
-Calamarata
-Creste di gallo|creste
-Chitarra|spaghetti alla chitarra
-Caramelle
-Conchigliette
-Cencioni
-Culurgiones
-Corzetti|croxetti
-Candele
-Casoncelli
 Chifferi
 Chickpea Pasta
+Corn pudding
 Capunti
+Concha|pan dulce
 Cicatelli
-Celery root|celeriac
-Cardoon
+Chaat|samosa chaat|papdi chaat
+Catawba
 Cubanelle
-Chinese Broccoli|gai lan
 Choy sum
 Chanterelle
+Caldo de res
 Celtuce
+Crinkle-cut fries|crinkle cut fries|crinkle fries|crinkle cut
+Chicken skewers|kebabs|kabobs|skewers
 Crowder peas
-Cajun seasoning|creole seasoning|tonys
-Cardamom
-Coriander
-Caraway
-Celery seed
-Chervil
-Chipotle|chipotle powder
-Celery salt
-Curry leaves
 Chaat masala
 Chile De Árbol
 Culantro|recao
+Caldo de pollo
+Constant Comment
 Cassia
 Cinnamon Stick|cinnamon sticks
-Concord grape
-Currant|blackcurrant|black currant|red currant
-Cherimoya
-Cloudberry
-Crabapple|crab apple
-Citron
-Chokeberry|aronia
-Camu camu
-Cupuacu
-Calamansi|calamondin
-Cara Cara orange|cara cara
-Cotton candy grape
-Casaba
-Crenshaw melon
-Canary melon
-Custard apple|sugar apple|atemoya
 Cotton candy grapes
+Cheesy potatoes|funeral potatoes|hash brown casserole
 Crenshaw
 Cashew apple
+Comté
 Canistel|eggfruit
-Chicken bacon ranch
-Crab cake sandwich|soft shell crab sandwich
-Cucumber sandwich|tea sandwich
-Chopped cheese
-Cemita
-Chivito
-Croissant sandwich|croissanwich
-Chicken cheesesteak
-Chip butty
-Choripán
-Chicken cutlet|chicken cutlet sandwich
-Croque madame
 Coronation chicken
-Chopped liver
+Cane's sauce|canes sauce|zaxbys sauce|zax sauce
 Cream Cheese and Jelly
 Cream cheese and olive|olive sandwich
 Crisp Sandwich
-Chicken Club
 Crab roll
-Crumpet
-Cuban bread
-Concha|pan dulce
-Chapati
-Country loaf|boule|pain de campagne
-Crispbread|knackebrod
-Cinnamon Swirl
+Chestnut praline latte|chestnut praline
 Cob
 Cottage loaf
-Chelsea bun
-Curry bread|kare pan
+Cherimoya
+Cuban bread
+Clase Azul
 Coco Bread
 Cozonac
 Cloud bread
-Cassava bread|casabe
-Cranberry bread|cranberry walnut|cranberry orange bread
-Carrot Bread
+Cowboy steak|cowboy ribeye
 Cheesy bread
-Chicken noodle|noodle|noodles
-Cream of chicken
-Chicken gnocchi
-Cream of mushroom|mushroom
-Chicken tortilla soup
-Chicken and wild rice|wild rice soup|chicken wild rice
-Cheeseburger soup
-Cheese soup|cheddar soup
-Cream of broccoli
-Cream of potato
-Corn soup
-Chicken pot pie soup
-Chicken enchilada soup|enchilada soup
-Cup Noodles|cup of noodles|instant noodles|maruchan|cup o noodles
-Caldo de res
-Caldo de pollo
-Cream of asparagus|asparagus|asparagus soup
-Chicken and rice
-Caldo verde
-Cock-a-leekie|cock a leekie
-Callaloo
-Cullen skink
-Carrot soup
+Côtes du Rhône
 Canh chua
 Crab and corn soup|crab corn soup|chicken corn soup
-Chili verde|green chili|pork green chili
-Cream of Spinach
-Cucumber soup|cold cucumber soup
+Chivas Regal|chivas
 Chupe|chupe de camarones
+Ceylon
 Caldo gallego
-Conch Chowder
-Chicken corn chowder
-Chicken vegetable
-Chicken and Stars
-Chocolate chip
-Crumbl|crumbl cookie
-Chocolate crinkle|crinkle cookies|crinkles|crinkle cookie
-Cookie cake|cookie pizza|pizookie
-Christmas cookies|cutout cookies|cut out cookies
-Circus Animal cookies|frosted animal crackers|circus animals
-Cowboy cookie
-Custard creams
-Cuccidati
-Chrusciki|angel wings
-Cranberry orange|cranberry white chocolate
-Carrot Cake Cookie
-Candy cane cookie
+Cappelletti
+Carménère
+Cuban coffee|cafe cubano|cortadito
+Chole bhature|bhatura
+Creamsicle
+Chopped cheese
 Cut-out cookie|cut out cookie|christmas cookie
-Custard cream
-Chocolate-covered Oreo|chocolate covered oreo
+Cloudberry
+Chai latte|dirty chai
 Cornflake cookie
-Cinnamon Sugar
-Chocolate pecan pie
-Cheeseburger pie
-Cutie pie|sweetie pie
-Cow pie
-Cream pie
-Coconut custard pie
-Caramel pie
-Cottage pie
-Chocolate chess pie
-Carrot pie
-Corn pie
-Cheese pie
-Chocolate mousse pie
-Crawfish pie
-Clam pie
-Cheese and onion pie
-Coulibiac|kulebyaka
-Coconut custard
-Chocolate Chess
-Chocolate pecan
-Custard tart
-Crostata
-Chicken and mushroom|chicken and leek
-Curry pie
-Chiffon|lemon chiffon|pumpkin chiffon
+Chihuahua cheese|queso chihuahua|chihuahua
+Cochinita pibil|pibil
 Crack Pie|milk bar pie
-Chocolate haupia|haupia
-Cookie Pie|chocolate chip cookie pie|toll house pie
-Crumb cake|new york crumb cake|streuselkuchen|streusel
-Chocolate fudge cake|fudge cake
-Coca-Cola cake|coca cola cake|coke cake
-Christmas cake
-Caramel cake
-Crêpe cake|mille crepe
-Cherry cake
-Chocolate mousse cake|mousse cake
-Chocolate truffle cake
-Chocolate torte
-Champagne cake
-Castella
-Checkerboard cake
-Cassata
-Charlotte
-Chocotorta
-Croquembouche
-Clafoutis
+Calamarata
 Colomba|colomba pasquale
+Carne guisada
+Caponata
 Chocoflan|impossible cake
 Crema de fruta
-Coffee and walnut|coffee walnut
 Courgette Cake
 Cakesicle
 Chantilly Cake|berry chantilly
-Cannoli cake
-Chocolate stout cake|guinness cake
-Clementine cake
-Cranberry cake
-Cinnamon Cake|snickerdoodle cake
-Cream-filled doughnut|cream filled doughnut|cream filled|bavarian cream|custard filled
-Cronut
-Chocolate chip muffin
-Cherry Danish
-Cruffin
-Coffee roll
-Cardamom bun|kardemummabulle
-Chocolate long john
-Chausson aux pommes
-Canele
-Chocolate cake donut|devils food donut|double chocolate
-Chocolate sprinkle
-Cherry Frosted
-Cream cheese danish
+Crabapple|crab apple
+Courvoisier
+Cervelat
+Choco Taco
 Cornetto
 Ciambella
+Circus Animal cookies|frosted animal crackers|circus animals
+Citron
 Cuernito|cuernitos
-Cream Pan
-Cheese Crown
-Cinnamon raisin biscuit|cinnamon biscuit
-Coffee Cake Muffin
-Cranberry scone|cranberry orange scone
-Cinnamon scone|cinnamon chip scone
+Chuck eye
+Cotechino
+Châteauneuf-du-Pape|chateauneuf du pape
+Chapati
+Cafe bombon
+Chimay
+Chervil
+Chow fun
+Crab imperial
+Culatello
 Chouquette|chouquettes
-Cinnamon Knot|cardamom knot
-Caramel roll|caramel rolls
-Cheese Roll|portos cheese roll
+Croquembouche
 Cherries jubilee
-Choco Taco
-Creamsicle
+Cemita
+Cotoletta|cotoletta alla milanese
 Concrete|frozen custard
 Christmas pudding|plum pudding|figgy pudding
 Cranachan
-Crème caramel
+Camarones a la diabla|shrimp diablo|fra diavolo
+Campari
 Crema catalana
-Capirotada
 Cajeta
 Cocada|cocadas
-Chocolate fountain
-Chocolate-dipped pretzels|chocolate dipped pretzels|chocolate covered pretzels
-Churro Cheesecake
-Coconut cake
-Chocolate cream pie|chocolate pie
+Chiles en nogada
 Che
+Canadian Club
 Cendol|chendol
-Coconut Ice Cream
-Crab dip
-Clams casino
-Crab imperial
-Croaker|spot
-Cobia
-Clambake
 Cockles
-Crab Louie|crab louis
+Cassata
+Chivito
+Creste di gallo|creste
 Crudo|hamachi crudo
 Coctel de camarones|mexican shrimp cocktail|campechana
-Camarones a la diabla|shrimp diablo|fra diavolo
-Curry Shrimp|shrimp curry
+Chokeberry|aronia
 Cazuela De Mariscos|mariscada
-Chili crab|singapore chili crab
+Canele
 Crab Fried Rice
 Cha ca
-Chirashi
-Catfish nuggets
 Crab melt
+Crab Louie|crab louis
 Clam Dip
 Crab-stuffed mushrooms|crab stuffed mushrooms|stuffed mushrooms
 Clam cakes
+Corpse Reviver|corpse reviver no 2
+Cold pizza|leftover pizza
+Cumberland sausage
 Carp
 Crappie
 Canned tuna|tuna fish
+Champ
 Canned salmon
-Cucumber roll|kappa maki
-Crunchy roll|crunch roll
-Clear soup|onion soup
-Caterpillar roll
-Chawanmushi
+Clover Club
 Chashu|chashu pork
+Caterpillar roll
+Chubby Hubby
 Chahan|japanese fried rice
+Chitarra|spaghetti alla chitarra
 Calpico|calpis
+Cold foam cold brew|cold foam
 Conveyor belt sushi|kaiten|kaitenzushi
+Clafoutis
 Crispy rice|spicy tuna crispy rice
-Chicken and broccoli|chicken with broccoli
-Chicken fried rice
-Crispy noodles|fried noodles
-Chow fun
-Chinese donuts|sugar donuts|chinese donut|chinese doughnuts
-Char siu|bbq pork
 Cold sesame noodles|sesame noodles
-Chicken with Mushrooms
-Chicken with mixed vegetables|chicken and vegetables
+Corn pie
+Champurrado|atole
+Caramelle
 Cheung fun|rice noodle rolls|rice rolls
-Chicken feet|phoenix claws
-Chili Oil
-Cumin lamb|cumin beef
+Chirashi
 Chongqing chicken|la zi ji|mala chicken
+Cheshire
 Crispy duck|crispy aromatic duck
-Clams in black bean sauce
-Chow mein sandwich
+Chemex
+Cowboy cookie
 Combination fried rice|combo fried rice
 Chinese chicken salad
-Chana masala|chole|chickpea curry|channa masala
-Cheese naan
-Chili paneer|chilli paneer
-Chaat|samosa chaat|papdi chaat
-Chole bhature|bhatura
-Chicken 65
-Chettinad|chicken chettinad
-Curd rice|yogurt rice
-Chili chicken|chilli chicken
+Canederli
+Caerphilly
 Chana saag
+Crying tiger|crying tiger beef
 Chapli kebab
 Cafreal|chicken cafreal
-Chicken Roll
-Coconut rice
-Chicken livers|fried chicken livers|gizzards|chicken gizzards
-Cornbread dressing|dressing
-Cathead biscuits
-Chocolate gravy
-Chow-chow|chow chow
-Catfish stew
-Corn pudding
-Cheerwine
-Chicken biscuit
-Chicken spaghetti
+Chicharrón|chicharrones
 Corn pone|cornpone
+Café de olla
 Cracklin' bread|cracklin bread|crackling cornbread
 Corn Fritters
 Crab Rice
-Chicken and Sausage Gumbo
-Catfish courtbouillon|courtbouillon
+Camu camu
+Chick-fil-A sauce|chick fil a sauce
+Carajillo
 Cochon de lait
 Chopped pork|chopped barbecue|whole hog
-Comeback sauce
 Congealed salad|jello salad
-Cheese straws
 Country captain
+Cupuacu
+Colcannon
 Chelo kebab|chelow kabab
+Caffè corretto|corretto
 Çiğ köfte
+Choucroute
+Cadillac Margarita
 Chermoula
 Chebakia
-Crying tiger|crying tiger beef
-Cao lau
+Crema
 Chadolbaegi|brisket
 Cass|hite
+Country loaf|boule|pain de campagne
 Ca kho to|caramelized fish|clay pot fish
 Com ga|chicken rice
 Chao|rice porridge
 Cha lua|vietnamese ham
-Coconut coffee
+Castella
 Chive cakes|kanom gui chai
-Crêpes Suzette|crepe suzette
-Choucroute
-Crème fraîche
-Cornichons|pickles|gherkins
-Calvados
-Chartreuse
-Cointreau or Grand Marnier|cointreau|grand marnier|triple sec
+Cocktail weenies|lil smokies|little smokies|cocktail wieners
 Coquilles Saint-Jacques|coquilles st jacques
 Céleri rémoulade
 Carottes râpées
+Croaker|spot
 Calisson|calissons
-Caramel Au Beurre Salé|salted caramel|salted butter caramel
 Crottin de Chavignol|crottin
-Chablis
-Châteauneuf-du-Pape|chateauneuf du pape
-Côtes du Rhône
-Crémant
-Café crème
 Citron pressé
+Café crème
 Carré d'agneau|carre dagneau|rack of lamb
 Côte de boeuf
+Cacciucco
 Champignons|mushrooms
 Cèpes|porcini
+Cabeza
 Crème De Marrons|chestnut cream
+Chipped beef|dried beef
 Confiture|jam|bonne maman
 Cheval|horse meat
+Conchigliette
+Cobia
 Caille|quail
-Chevreuil|venison
-Charro beans|frijoles charros
-Crunchwrap|crunchwrap supreme
-Chamoy
-Cochinita pibil|pibil
-Carne guisada
-Chiles en nogada
-Champurrado|atole
-Chicharrón|chicharrones
-Crema
-Cabeza
+Comeback sauce
 Chile colorado
-Calabacitas
-Chiles toreados
-Chapulines
+Chevreuil|venison
 Cabrito
+Caldo verde
 Consomé
 Camarones al mojo de ajo|mojo de ajo
 Caldo Tlalpeño
+Clam pie
+Cencioni
 Caldo de camarón|caldo de mariscos|siete mares|caldo de siete mares
 Corn tortillas|flour tortillas|masa
+Coquito
 California burrito
-Carne asada fries
+Coda alla vaccinara
 Coyotas
+Crémant
 Chongos zamoranos|chongos
-Café de olla
 Cantarito
+Cheddarwurst
+Carolina Gold|mustard sauce
 Chicharrón en salsa verde|chicharron en salsa
 Costillas|ribs|costillas en salsa
 Cortadillo
-Caipirinha
-Champagne cocktail
-Corpse Reviver|corpse reviver no 2
-Clover Club
-Chocolate Martini
-Cadillac Margarita
-Caesar|bloody caesar
-Chelada
-Carajillo
-Chi Chi
 Cement Mixer
+Carciofi alla giudia|fried artichokes
 Charro Negro
 Chilcano
 Caipiroska
 Clericó
+Calabrian chiles|calabrian chili|calabrian chilies
+Cock-a-leekie|cock a leekie
 Canelazo
-Coquito
+Calamansi|calamondin
+Chip butty
 Campari Spritz|campari and soda|campari soda
-Cable Car
-Champs-élysées|champs elysees
 Colorado Bulldog
-Cinnamon Toast Crunch shot|cinnamon toast crunch
+Culurgiones
 Café Brûlot
-Cucumber Collins|cucumber gimlet
-Cava
-Cabernet Franc|cab franc
-Chenin Blanc
-Cooking wine
-Communion wine|sacramental wine
-Carménère
-Carignan
-Cinsault
-Catawba
-Concord
-Chambourcin
+Chinese donuts|sugar donuts|chinese donut|chinese doughnuts
 Côte-Rôtie|cote rotie
 Claret
-Cream sherry
+Checkerboard cake
 Carricante
 Cannonau
 Chasselas|fendant
 Cayuga
+Club steak
+Callaloo
 Clairette
+Cara Cara orange|cara cara
 Colombard
 Cahors
 Chinon
 Corbières
+Char siu|bbq pork
+Crispbread|knackebrod
 Côtes De Provence
+Chettinad|chicken chettinad
 Chilled red|light red
 Crianza
-Captain Morgan
-Crown Royal|crown
-Casamigos
-Cîroc
-Clase Azul
-Chivas Regal|chivas
-Courvoisier
-Campari
-Canadian Club
-Chambord
 Cruzan
 Casa Noble
+Carignan
 Cazadores
+Cowboy coffee
 Camarena
 Christian Brothers
-Cutty Sark
 Canadian Mist
+Corzetti|croxetti
+Chopped liver
 Cachaça 51|pitu|51
-Chopin
+Cinsault
 Crystal Head
+Cotechino con lenticchie
 Cynar
+Crème fraîche
 Camus
 Crown Apple|crown royal apple
 Código 1530|codigo
 Cincoro
 Cascahuín
+Calabrese
 Corralejo
+Curd rice|yogurt rice
+Cornichons|pickles|gherkins
 Cabo Wabo
-Celestial Seasonings|sleepytime|sleepytime tea
-Constant Comment
-Ceylon
-Corn tea
-Chrysanthemum
-Cheese tea
+Croquettes|croquetas
 Corn Silk Tea
+Cambozola
 Cold brew tea
+Cuccidati
+Choripán
 Chaga|chaga tea
+Cathead biscuits
 Cascara|coffee cherry tea
-Cafe con leche
-Caramel frappuccino
-Cream and sugar|coffee with cream and sugar|light and sweet
-Coolatta|frozen coffee|frozen cappuccino
-Colombian
-Cuban coffee|cafe cubano|cortadito
-Chai latte|dirty chai
-Cafe bombon
-Cinnamon dolce latte
-Caramel brulée latte
-Cold foam cold brew|cold foam
-Coffee milk
-Caffè corretto|corretto
-Cowboy coffee
-Chemex
-Colada
-Canned coffee|boss coffee
-Cafe miel
 Café Touba
 Café Pingado|pingado
 Cafezinho
 Crema Di Caffè
 Caffè Ginseng|ginseng coffee
-Chestnut praline latte|chestnut praline
 Café misto|caffe misto|misto
-Coffee Lemonade
-Coffee milkshake
+Colada
+Croque madame
+Chawanmushi
 Café royal|cafe royale
 Café allongé|allonge
 Café Gourmand
 Café liégeois
 Café del tiempo
+Coulibiac|kulebyaka
 Café solo
+Calabacitas
 Café Manchado|leche manchada
+Cabrales
+Candele
 Café asiático
 Carioca
-Coffee Bag
+Cecina
 Christmas Blend
-Cowboy steak|cowboy ribeye
-Chuck eye
-Club steak
-Cross rib roast|cross rib
 Chuck steak
 Chuck Flap
 Cow Foot|cow heel|beef feet
 Calf liver|calves liver
+Corn tea
+Chistorra
 Chuck Short Ribs
 Colita De Cuadril
 Cuadril
 Contrafilé
 Cupim
 Costela|beef rib
+Cao lau
 Chuleta|chuleton
-Cecina
+Capirotada
 Chamorro de res|chambarete
+Cardoon
+Crostata
 Carne Para Deshebrar|ropa vieja
-Chicken sausage|turkey sausage
-Cervelat
-Cotechino
-Culatello
-Cumberland sausage
-Chipped beef|dried beef
-Cheddarwurst
-Calabrese
-Chistorra
-Chipolata
 Chopped ham
 Currywurst
 Csabai
 Canned Ham
 Cajun turkey
 Chouriço
+Cullen skink
 Cevapi
+Caciocavallo
 Carving Board Turkey
 Coney|coney dog
+Chausson aux pommes
 Chaurice
-Chicken Marsala|marsala|veal marsala
-Cacio e pepe|pepe
-Chicken piccata|piccata|veal piccata
-Chicken Francese|francese
-Caponata
-Cotoletta|cotoletta alla milanese
-Canederli
-Cacciucco
-Coda alla vaccinara
-Carciofi alla giudia|fried artichokes
-Cotechino con lenticchie
-Cantucci
-Castagnaccio
-Chiacchiere|crostoli
-Chicken scarpariello|scarpariello
+Casaba
+Chipolata
+Calvados
 Cozze|mussels marinara|impepata di cozze
-Clams oreganata
+Chinese Broccoli|gai lan
 Crespelle
-Chips and guacamole|guacamole|guac|chips and guac
-Curly fries
-Chicken skewers|kebabs|kabobs|skewers
-Caprese skewers
-Cocktail weenies|lil smokies|little smokies|cocktail wieners
-Croquettes|croquetas
-Candied bacon|millionaires bacon
+Chiles toreados
+Cross rib roast|cross rib
 Cactus Blossom
-Cheeseburger egg rolls
-Conch fritters
+Crenshaw melon
+Caesar|bloody caesar
+Cantucci
 Chislic
-Cheese and Crackers
-Crinkle-cut fries|crinkle cut fries|crinkle fries|crinkle cut
-Cheesy potatoes|funeral potatoes|hash brown casserole
-Corned beef hash|hash
-Colcannon
-Champ
-Causa
 Cajun fries
+Chambord
 Cottage Fries
+Chelada
+Chrusciki|angel wings
 Campfire potatoes|foil packet potatoes|hobo potatoes
+Chambourcin
 Cepelinai|zeppelins
-Chunky Monkey
-Caramel swirl
-Chocolate peanut butter
-Cookie butter|biscoff
-Chubby Hubby
-Cereal milk
-Coconut Almond Fudge|almond fudge
-Chocolate marshmallow|marshmallow
-Cookie monster
-Caramel pecan
-Chocolate Orange
-Chocolate cherry|cherry chocolate chip|cherry cordial
-Chocolate covered strawberry|chocolate strawberry
-Chili chocolate|spicy chocolate
-Charcoal|black
-Cold pizza|leftover pizza
-Chocolate chip pancakes
+Chapulines
+Canary melon
+Casoncelli
+Clambake
+Cointreau or Grand Marnier|cointreau|grand marnier|triple sec
+Canned coffee|boss coffee
 Champorado
+Creamed onions|pearl onions
 Chipped beef on toast|sos|creamed chipped beef
-Cheese grits
+Candied bacon|millionaires bacon
+Chocotorta
 Carnation Instant Breakfast|instant breakfast
 Cornmeal Mush|mush|fried mush
-Cane's sauce|canes sauce|zaxbys sauce|zax sauce
-Chili sauce
-Chili crisp
-Chick-fil-A sauce|chick fil a sauce
-Carolina Gold|mustard sauce
-Curry ketchup
-Chipotle mayo
-Catalina
-Chili garlic sauce
 Chinese hot mustard|hot mustard
 Creole mustard
 Corn relish
 Cholula
-Curry Sauce
-Caramelized onions
-Calabrian chiles|calabrian chili|calabrian chilies
-Chicken tikka
+Causa
 Cup and char pepperoni|cup pepperoni|old world pepperoni
-Cheese Crust
-Chicken Tender
+Castagnaccio
 Crispy Cheese Skirt|cheese skirt
+Chelsea bun
 Crispy Prosciutto
-Chili cheese
+Chi Chi
+Chiacchiere|crostoli
 Carolina Style|chili slaw mustard onions
-Cranberry relish|relish
-Cranberry Jell-O mold|cranberry jell o mold|cranberry mold|jello mold
-Creamed onions|pearl onions
-Cranberry salad
+Cafe miel
 Cornish hens|cornish game hen
-Cranberry fluff
 """, """
 Pizza
 Pasta
@@ -27102,6 +27102,9 @@ Raina
 Ramona
 Randi
 Raquel
+Rachael
+Raelynn
+Rafe
 Rashida
 Rayna
 Reba
@@ -27132,9 +27135,6 @@ Roz
 Ruthie
 Ryann
 Rylie
-Rachael
-Raelynn
-Rafe
 Rainer
 Raleigh
 Ralphie
@@ -27616,6 +27616,7 @@ Spaniel|springer spaniel
 Schnauzer
 Shih Tzu|shih-tzu
 Saint Bernard|st bernard|st. bernard
+Saltwater crocodile|saltie
 Samoyed
 Shiba Inu|shiba
 Setter
@@ -27626,11 +27627,14 @@ Sphynx cat|sphynx
 Scottish fold
 Shetland pony
 Shire horse
+Snake-necked turtle|snake necked turtle|long necked turtle
 Saola
 Saiga
+Spider wasp
 Sifaka
 Spider monkey
 Squirrel monkey
+Salmon shark
 Snub-nosed monkey|snub nosed monkey
 Sperm whale
 Sei whale
@@ -27702,10 +27706,12 @@ Slipper lobster
 Spiny lobster
 Snow crab
 Stone crab
+Slow worm
 Spider crab
 Snakehead
 Spotted salamander
 Sharp-shinned hawk|sharp shinned hawk
+Spongy moth|gypsy moth
 Swainson's hawk|swainsons hawk
 Snail kite
 Scissor-tailed flycatcher|scissortail
@@ -27737,7 +27743,6 @@ Sugar ant
 Scorpionfish
 Surgeonfish
 Squirrelfish
-Scarlet tanager|tanager
 Sparrowhawk
 Sunbittern
 Spix's Macaw|spixs macaw
@@ -27750,27 +27755,26 @@ Scarlet ibis
 Snow bunting
 Sword-billed Hummingbird|sword billed hummingbird
 Spruce grouse
+Sheepshead
+Savannah monitor
 Sharp-tailed grouse|sharp tailed grouse
 Silkie
 Scaup
 Shelduck
-Saltwater crocodile|saltie
-Slow worm
-Savannah monitor
-Sulcata tortoise|sulcata
 Sand boa
 Spitting cobra
 Saw-scaled viper|saw scaled viper
 Spotted turtle
 Star tortoise|indian star tortoise
-Snake-necked turtle|snake necked turtle|long necked turtle
 Spiny-tailed iguana|spiny tailed iguana|ctenosaur
 Side-blotched lizard|side blotched lizard
 Sailfin lizard|sailfin dragon
 Sandfish
 Shingleback|sleepy lizard|bobtail
+Scarlet tanager|tanager
 Sand lizard
 Spectacled caiman
+Sulcata tortoise|sulcata
 Sungazer
 Sea krait
 Sunbeam snake
@@ -27778,7 +27782,6 @@ Scarlet snake
 Shovel-nosed snake|shovel nosed snake
 Sharp-tailed snake|sharp tailed snake
 Smooth snake
-Spongy moth|gypsy moth
 Sand fly
 Squash bug
 Scale insect|scale
@@ -27791,7 +27794,6 @@ Shield bug
 Stable fly
 Screwworm|screwworm fly
 Stingless bee
-Spider wasp
 Sea nettle
 Siphonophore
 Sea pen
@@ -27804,12 +27806,10 @@ Sea butterfly
 Snailfish
 Sea robin|gurnard
 Skipjack
-Sheepshead
 Snook
 Sea bream|bream
 Sprat
 Sand lance|sand eel
-Salmon shark
 Soldierfish
 Squat lobster
 Sally Lightfoot crab|sally lightfoot
@@ -27854,12 +27854,14 @@ Cicada
 _rare_turn('Name a food or drink that starts with the letter P', FOOD, 'd_pfoods', """
 Pizza
 Pasta
+Push-Up|push up|push pop
 Pancakes|pancake
 Peanut butter
 Popcorn
 Potato|potatoes
 Pie
 Pickle|pickles
+Persian|pershing
 Pineapple
 Peach|peaches
 Pear|pears
@@ -27879,8 +27881,10 @@ Pad thai
 Pho
 Pierogi|pierogies
 Polenta
+Pigeon|squab
 Penne
 Pesto
+Poppy seed
 Parmesan|parmesan cheese
 Provolone
 Pepper jack
@@ -27891,11 +27895,13 @@ Pop-Tarts|pop tarts|pop tart
 Pudding
 Popsicle|popsicles
 Parfait
+Peanut butter blossom|blossoms|hershey kiss cookie|kiss cookies
 Pecan pie
 Pumpkin pie
 Peach cobbler
 Pound cake
 Pastry|pastries
+Philadelphia roll|philly roll
 Profiterole|profiteroles
 Praline|pralines
 Peanut brittle
@@ -27909,13 +27915,16 @@ Papaya
 Passion fruit|passionfruit
 Persimmon
 Plantain|plantains
+Polish|maxwell street polish
 Parsnip|parsnips
 Pumpkin seeds|pepitas
 Portobello|portobello mushroom
 Parsley
 Paprika
 Peppermint
+Pepperidge Farm|chessmen|sausalito|brussels
 Poppy seeds
+Patty|beef patty|meat|beef
 Pita|pita bread
 Pumpernickel
 Panini
@@ -27928,9 +27937,11 @@ Pasta salad
 Potato skins
 Poutine
 Pakora
+Potato leek|leek and potato|leek
 Paneer
 Pozole|posole
 Pupusa|pupusas
+Pure Leaf
 Picadillo
 Pico de gallo
 Plantain chips
@@ -27947,24 +27958,32 @@ Prawns|prawn
 Pate|pâté
 Poke|poke bowl
 Pot stickers|potstickers
+Pour over
 Peking duck
 Pepper steak
+Pennette
 Primavera|pasta primavera
 Pappardelle
+Peppermint mocha
 Pumpkin bread
+Pumpkin pie spice|pumpkin spice
 Popovers|popover
 Pan dulce
 Pain au chocolat
 Panettone
 Pavlova
+Phish Food
 Panna cotta
 Petit fours
 Peanut butter cups|peanut butter cup
+Pillsbury|pillsbury sugar cookies
 Peeps
 PayDay|payday
+Pumpkin chiffon pie|chiffon pie
 Pez
 Pixy Stix|pixie sticks
 Pop Rocks
+Pudding pie
 Peppermint patty|peppermint pattie
 Pepsi
 Pinot noir|pinot grigio|pinot
@@ -27975,6 +27994,7 @@ Pale ale
 Pilsner
 Porter
 Protein shake|protein bar
+Plantation|planteray
 Powdered sugar
 Pimento cheese|pimento
 Pepperoncini
@@ -27986,7 +28006,9 @@ Peanut butter pie
 Peanut M&M's|peanut m&ms
 Pecan sandies
 Pirate's Booty|pirates booty
+Puttanesca
 Popcorn chicken
+Petite Sirah
 Popcorn shrimp
 Pork fried rice
 Pork dumplings
@@ -27995,6 +28017,7 @@ Pork sausage
 Pork roast
 Pork shoulder|pork butt
 Pork and beans
+Peace Tea
 Porchetta
 Pancetta
 Pepperoni pizza
@@ -28004,506 +28027,483 @@ Pizza bagels
 Pasta e fagioli|pasta fagioli
 Penne alla vodka|penne vodka
 Pesto pasta
+Pineapple cake
 Potato soup
+Pork roll|taylor ham
 Potato pancakes
 Potatoes au gratin
 Potato wedges
 Potato bread
+Peel-and-eat shrimp|peel and eat shrimp
 Potato rolls
 Pea soup
+Pasta alla gricia|gricia
 Pumpkin soup
 Pepper pot
 Peach pie
 Pear tart
+Peshwari naan
 Plum pudding
 Peach ice cream
 Pistachio ice cream
 Peppermint bark
+Picanha|coulotte
 Peppermint tea
+Plum wine
+Pig feet|pigs feet|pickled pigs feet
+Pimento loaf|pickle loaf
 Peach tea
 Pomegranate juice
 Pineapple juice
 Prune juice
 Perrier
+Pike Place
 Powerade
 Pabst|pabst blue ribbon|pbr
 Peroni
 Patron|patrón
 Pisco sour|pisco
+Pastelito|guava pastry|guava and cheese pastry
 Paloma
 Painkiller
 Planter's punch|planters punch
+Pasta e patate
+Pasta e ceci
+Peanut Butter Fudge
+Peanut butter and honey
+Potato sticks|shoestring potatoes|shoestring fries
+Pickle soup|dill pickle soup
+Pineapple Casserole
+Peach Melba
+Peach cake
+Pumpkin cookies
+Pepper relish|hot pepper relish
+Pepperoni Stick
+Pepper soup
+Pulled pork sliders
+Prosciutto and melon
+Prosciutto di Parma|parma ham
+Prosciutto cotto|cooked ham|jambon de paris|parisian ham
+Prosciutto e melone
+Polenta cake
+Pigeon pie|squab pie
+Penne Lisce
+Poppy seed roll|makowiec
+Pigeon Peas|gandules
+Pulled pork sandwich|bbq sandwich
+Pretzel salad|strawberry pretzel salad
+Pretzel mix|chex mix|snack mix
+Pretzel roll|pretzel bun
+Pepper jelly
+Pepper sauce|pepper vinegar
+Pumpkin muffin
+Pumpkin chocolate chip
+Pineapple Chunks
+Pineapple chicken
+Persian love cake
+Pineapple pie
+Peanuts in Coke
+Pineapple sandwich
+Potato hash|sweet potato hash
+Potato Farl
+Pomegranate Martini
+Passion fruit tea
+Potato Bhaji|aloo bhaji
+Polish boy
+Parsnip soup
+Portobello sandwich|portobello burger
+Parsley Root
+Peppermint pie
+Peppermint crisp tart
+Potato Mochi
+Potato boats
+Potato waffles
+Philly cheesesteak egg rolls|cheesesteak egg rolls
+Potato stew|irish stew
+Potato Puffs|pommes noisettes
+Potato tacos|tacos de papa
+Potato Pizza
+Potato nachos|irish nachos
+Paneer paratha
+Paneer bhurji
+Potato galette
+Potato gratin
+Potato pavé
+Potato cakes
+Pork tenderloin sandwich|tenderloin
+Prime rib sandwich
+Potato casserole
+Potato doughnuts|spudnuts
+Potato Curry
+Potato dumplings
+Potato kugel|kugel
+Potato pie
+Potato chip cookie
+Potato croquettes|croquettes
+Peanut Butter Cup Cookie
+Pappardelle al cinghiale|wild boar ragu|pappardelle with wild boar
+Pasta alla genovese|genovese
+Pizza bianca|white pizza
+Pizza al taglio|roman pizza
+Pizza fritta
+Pizza rustica|easter pie
+Pasta al forno
+Pasta con le sarde
+Pasta alla Norma|alla norma
 Pimm's cup|pimms
 Pickled eggs
 Pickled onions
 Pickled herring
 Padron peppers|padrón peppers
 Poblano|poblano pepper
+Peanut butter and banana|elvis sandwich|elvis
 Pinto beans
+Pina colada cake
 Peanut sauce
 Plum sauce
 Pizza sauce
 Pasta sauce
+Poke cake
 Parmesan crisps
 Pecorino|pecorino romano
+Pomelo
 Pain perdu
+Paper Plane
 Pita chips
 Pretzel bites
 Puff pastry
+Plymouth
 Phyllo|phyllo dough|filo
+Piccolo
 Pie crust
 Pizza dough
+Paccheri
 Polish sausage
+Pistachio latte
 Pepperoni roll
 Pasty|pasties
 Paratha
+Peanut butter cake
 Papadum|poppadom
+Pollo asado|pollo
 Puri
 Pav bhaji
 Palak paneer
+Ponzu
 Panang curry|penang curry
+Poinsettia
 Pad see ew
 Papaya salad
+Pork pie
 Pineapple fried rice
 Pineapple upside-down cake|pineapple upside down cake
 Peanut clusters
+Pastina
+Pineapple bun|bolo bao
 Pecan rolls
+Peppered turkey|cracked pepper turkey
 Pumpkin roll
+Pappy Van Winkle|pappy
 Pumpkin cheesecake
 Pumpkin muffins
 Popcorn balls
+Protein coffee|proffee
+Pani puri|golgappa
 Puppy chow|muddy buddies
 Pocky
 Pirouline|pirouette cookies
 Pizzelle
+Plate ribs|dino ribs
+Pulao|pilau|pilaf
 Palmiers
 Paczki|pączki
 Pfeffernusse|pfeffernüsse
 Peach rings
-Panela
-Provel
-Port Salut
-Piave
 Pont-l'évêque|pont leveque
 Pecorino Toscano
 Pecorino Sardo
+Panzanella
 Pub cheese
 Point Reyes Blue|point reyes
+Polynesian sauce
 Pinconning
 Passendale
-Pennette
-Paccheri
-Pastina
-Pici
-Pizzoccheri
-Passatelli
-Pansotti
 Penne rigate
-Penne Lisce
+Petit Verdot
 Pipe rigate|pipette
+Penicillin
 Plin|agnolotti del plin
 Puntalette
 Perciatelli
-Pattypan squash|pattypan
-Purslane
 Pearl onion|pearl onions
 Porcini
-Pigeon Peas|gandules
+Prickly pear|cactus pear
 Pea Shoots
-Parsley Root
 Puntarelle
-Pumpkin pie spice|pumpkin spice
-Poppy seed
-Pink peppercorn
+Pão de queijo|brazilian cheese bread
 Poultry seasoning
 Panch phoron|panch phoran
+Panela
 Pickling spice
 Pandan
+Pu-erh|pu erh|puerh
 Peppercorn|peppercorns
-Pomelo
-Prickly pear|cactus pear
-Pawpaw|paw paw
-Pitanga|surinam cherry
-Pepino melon|pepino
-Pluot
-Plumcot
-Pink Lady
 Pineberry
 Pequi
-Peanut butter and banana|elvis sandwich|elvis
-Pan bagnat
-Pork tenderloin sandwich|tenderloin
-Peanut butter and honey
-Primanti's sandwich|primantis sandwich|primanti
-Pit beef
-Pork roll, egg and cheese|pork roll egg and cheese|taylor ham egg and cheese
-Pambazo
 Pan con lechón
 Ploughman's|ploughmans
-Polish boy
-Pineapple sandwich
+Pawpaw|paw paw
+Primitivo
+Provel
+Princess cake|prinsesstarta
 Pulled chicken
-Prime rib sandwich
-Portobello sandwich|portobello burger
 Prawn Sandwich|prawn mayo
-Pão de queijo|brazilian cheese bread
-Pretzel roll|pretzel bun
-Pandesal|pan de sal
-Parker House roll|parker house rolls
-Pain de mie|pullman loaf
-Piadina
-Pane carasau
-Paska
 Pane Toscano|tuscan bread
 Pugliese
-Pandoro
-Pan De Muerto
 Pain au levain
 Pain Aux Noix|walnut bread
-Pide
-Pineapple bun|bolo bao
 Pan sobao
 Portuguese sweet bread|pao doce|massa sovada
+Pinotage
 Pan De Cristal
+Pear cake
+Pici
+Potatoes O'Brien|potatoes obrien|obrien
 Pogača
 Proja
-Poppy seed roll|makowiec
-Potato leek|leek and potato|leek
-Peanut soup|virginia peanut soup
-Pepper soup
-Pappa al pomodoro
-Pot-au-feu|pot au feu
-Pistou
+Plum cake
+Pastitsio
 Potage
 Pea and Ham|ham and pea
-Parsnip soup
-Pickle soup|dill pickle soup
-Peanut butter blossom|blossoms|hershey kiss cookie|kiss cookies
-Pepperidge Farm|chessmen|sausalito|brussels
-Pinwheel|icebox cookie|pinwheel cookies
-Pignoli
-Polvorones
 Palmier|elephant ear
 Pepparkakor
 Pinwheels
-Peanut Butter Cup Cookie
-Pumpkin chocolate chip
+Prune cake
+Plate
 Parle-G|parle g
-Potato chip cookie
 Protein cookie|lenny and larrys
-Pillsbury|pillsbury sugar cookies
-Pumpkin chiffon pie|chiffon pie
-Pudding pie
-Pork pie
-Pineapple pie
-Potato pie
-Peppermint pie
-Peanut pie
-Pastilla|bastilla|bisteeya|bstilla
-Pastiera
 Pirog|pirozhki
 Pie floater
-Pigeon pie|squab pie
+Panzerotti
+Pan bagnat
 Pinto bean pie
-Pineapple cake
-Poke cake
-Peanut butter cake
-Princess cake|prinsesstarta
-Peach cake
-Pear cake
-Plum cake
-Prune cake
-Pecan cake
-Pina colada cake
-Pandan cake
-Punch bowl cake
+Pandoro
 Parkin
 Pan di Spagna
-Panforte
-Polenta cake
-Persian love cake
+PG Tips
 Prague cake|praga
-Pastelito|guava pastry|guava and cheese pastry
-Persian|pershing
-Pain aux raisins
-Paris-Brest|paris brest
 Peanut donut|chopped peanut
+Pecan cake
 Plain donut
 Pecan danish|maple pecan plait|pecan plait
+Peanut soup|virginia peanut soup
 Puff puff
+Pandesal|pan de sal
 Pecan twirl|pecan twirls
-Pumpkin muffin
+Paris-Brest|paris brest
 Petite vanilla scone|vanilla scone|vanilla bean scone
 Pain suisse
 Porras
-Push-Up|push up|push pop
 Purin
-Peppermint crisp tart
+Pinot Blanc
 Posset|lemon posset
 Poffertjes
-Pot De Crème
 Pudim|pudim de leite
 Picarones
+Patatas bravas
 Paletas|paleta
 Poached pear|poached pears
-Peach Melba
 Pear Belle Hélène|poire belle helene
 Pandan Waffle
 Pisang goreng|fried banana|banana fritter
+Pad woon sen|glass noodles
+Pizzoccheri
 Put chai ko
-Pompano
 Periwinkles
-Pescado zarandeado|whole grilled fish|whole fish
+Pot-au-feu|pot au feu
 Poached salmon
 Porgy
-Philadelphia roll|philly roll
-Ponzu
-Plum wine
 Peanut avocado roll
-Pu pu platter|pupu platter
-Pan-fried noodles|pan fried noodles
-Pineapple chicken
+Parker House roll|parker house rolls
+Pouilly-Fuissé|pouilly fuisse
 Pork with garlic sauce|shredded pork with garlic sauce|yu xiang pork
+Pitanga|surinam cherry
 Pork buns|char siu bao|bbq pork buns|steamed buns
-Pineapple Chunks
-Peshwari naan
-Pani puri|golgappa
-Pulao|pilau|pilaf
-Pasanda
-Phall|phaal
-Poha
-Paan
-Paneer paratha
+Purple Rain
 Pongal
-Paneer bhurji
+Pad prik king|pad prik khing
+Presidente|brandy presidente
 Paya
+Pinwheel|icebox cookie|pinwheel cookies
 Payasam
+Pomerol
+Port Salut
 Phirni
+Piadina
+Pasanda
 Peda
-Pig feet|pigs feet|pickled pigs feet
-Peanuts in Coke
-Pear salad
-Pickled okra
+Pide
 Pot likker|potlikker
-Pulled pork sandwich|bbq sandwich
-Pepper jelly
-Pepper sauce|pepper vinegar
-Pastitsio
 Preserved Lemon|preserved lemons
 Paidakia
 Pita Wrap|wrap|pita sandwich
 Pastirma|basturma|pastourma
+Pandan cake
+Pinnacle
+Peanut pie
 Plov|osh
-Pad woon sen|glass noodles
-Pad prik king|pad prik khing
 Pad pak|stir fried vegetables|pad pak ruam
 Pad cha
+Pukka
 Pad Ped
 Pra ram|rama chicken|swimming rama
+Pauillac
 Pad pong karee|curry crab
 Pla pao|salt crusted fish
-Pissaladière
-Pastis|ricard|pernod
+Pain de mie|pullman loaf
 Poulet Rôti|roast chicken
 Poule au pot
 Pipérade
-pommes Anna
 Pommes dauphine|pommes duchesse
 Pommes purée|pomme puree
 Pâte de fruits|pate de fruit
+Pink peppercorn
 Pain d'épices|pain depices
 Pain de campagne
-Pouilly-Fuissé|pouilly fuisse
 Plateau de fruits de mer|fruits de mer|seafood platter
 Petit Salé|petit sale aux lentilles
 Poireaux vinaigrette|leeks vinaigrette|leeks
+Pepino melon|pepino
 Petit Suisse
-Pigeon|squab
 Pintade|guinea fowl
-Pollo asado|pollo
-Panucho
-Papadzules
-Parrillada
-Poc chuc
-Pulparindo
+Pane carasau
 Papas con chorizo|papas
+Phall|phaal
 Pipián
 Puffy tacos|puffy taco
 Pastel de elote|corn cake
-Pulque
 Ponche|ponche navideno
-Paper Plane
-Penicillin
-Pink Squirrel
-Pisco Punch
+Pulque
 Pegu Club
 Pickleback
 Prairie Fire
-Poinsettia
+Panucho
+Petite sirloin
 Porto Tonico|port and tonic
-Pomegranate Martini
-Purple Rain
+Pompano
+Pissaladière
+Punch bowl cake
+Pu pu platter|pupu platter
 Purple Haze
-Petite Sirah
-Petit Verdot
-Primitivo
-Pinotage
-Pinot Blanc
-Pomerol
-Pauillac
-Pet-nat|pet nat
-Petit Manseng
 País
+Pear salad
 Pinot Meunier
 Pouilly-Fumé|pouilly fume
+Pambazo
+Pet-nat|pet nat
+pommes Anna
 Pink Moscato
 Priorat
+Pink Squirrel
 Pedro Ximénez|px
 Passito
 Plavac Mali
+Pink Lady
 Portugieser
 Picpoul|picpoul de pinet
+Pappa al pomodoro
 Palm wine
+Passatelli
 Pommeau
-Pappy Van Winkle|pappy
-Pinnacle
-Popov
+Peameal bacon
+Papadzules
 Parrot Bay
-Plymouth
 Paul Masson
+Percolator coffee|percolator
 Powers
 Proper No. Twelve|proper no twelve|proper twelve
+Passionflower
 Pendleton
 Pusser's|pussers
-Plantation|planteray
 Pálinka
+Poha
+Pemmican
 Pierre Ferrand
-Presidente|brandy presidente
 Pasote
 Pepe Lopez
-Pure Leaf
-Peace Tea
-Pu-erh|pu erh|puerh
-PG Tips
-Pukka
-Prince of Wales
-Passion fruit tea
-Passionflower
+Pan-fried noodles|pan fried noodles
 Pine Needle Tea
+Polpettone
 Pau D'Arco|pau darco
 Phoenix Dancong|dan cong
-Pour over
-Peppermint mocha
-Pike Place
-Pistachio latte
-Protein coffee|proffee
-Piccolo
-Percolator coffee|percolator
+Pignoli
 Pharisäer
+Pluot
 Perico
 Peaberry
-Picanha|coulotte
-Plate ribs|dino ribs
-Plate
-Petite sirloin
 Paleron
+Parrillada
 Peceto
+Pastilla|bastilla|bisteeya|bstilla
 Pecho
-Pork roll|taylor ham
-Pimento loaf|pickle loaf
-Peppered turkey|cracked pepper turkey
-Peameal bacon
-Pemmican
 Potted meat
+Pescado zarandeado|whole grilled fish|whole fish
+Plumcot
+Polvorones
 Pit Ham
-Prosciutto cotto|cooked ham|jambon de paris|parisian ham
-Polish|maxwell street polish
 Pepperettes|pepperette
-Pepperoni Stick
-Prosciutto di Parma|parma ham
 Presunto
+Paska
+Paan
 Pršut
-Puttanesca
-Pasta alla gricia|gricia
-Panzanella
-Pasta alla Norma|alla norma
-Prosciutto e melone
-Panzerotti
-Pappardelle al cinghiale|wild boar ragu|pappardelle with wild boar
-Pasta con le sarde
-Polpettone
-Pizza rustica|easter pie
-Pizza fritta
-Pasta al forno
 Peperonata
+Primanti's sandwich|primantis sandwich|primanti
 Pizzaiola|steak pizzaiola|carne alla pizzaiola
+Pistou
 Peposo
 Pesce spada|swordfish alla siciliana
-Pizza al taglio|roman pizza
-Pizza bianca|white pizza
+Pulparindo
+Pot De Crème
 Pinsa
 Pignoli cookies
-Pasta alla genovese|genovese
-Pasta e ceci
-Pasta e patate
+Piri piri|peri peri
+Pickled okra
 Pollo alla diavola|chicken diavola
-Peel-and-eat shrimp|peel and eat shrimp
-Pretzel mix|chex mix|snack mix
-Pulled pork sliders
-Patatas bravas
-Prosciutto and melon
-Philly cheesesteak egg rolls|cheesesteak egg rolls
-Potato croquettes|croquettes
-Potatoes O'Brien|potatoes obrien|obrien
-Potato kugel|kugel
-Potato dumplings
-Papas rellenas|papa rellena
-Papa a la huancaina|papas a la huancaina
-Potato Curry
-Potato doughnuts|spudnuts
+Pastis|ricard|pernod
+Pisco Punch
 Pommes frites|frites
 Pommes soufflées|souffle potatoes
+Prince of Wales
 Papas arrugadas|canarian potatoes
-Potato casserole
-Potato cakes
-Potato pavé
-Potato gratin
-Potato galette
+Pain aux raisins
+Pit beef
 Parmentier potatoes|hachis parmentier
 Potatoes Romanoff
-Potato nachos|irish nachos
-Potato Pizza
-Potato tacos|tacos de papa
-Potato Puffs|pommes noisettes
-Potato stew|irish stew
-Potato waffles
-Potato boats
-Potato Mochi
-Potato Bhaji|aloo bhaji
-Phish Food
+Pastiera
+Pansotti
 Playdough
-Peanut Butter Fudge
+Pattypan squash|pattypan
+Panforte
+Papas rellenas|papa rellena
 Pecan Praline
 Poached eggs|poached egg
-Potato Farl
+Poc chuc
+Petit Manseng
+Piave
 Portuguese sausage|linguica
 Pan Con Tomate|pan tostado
+Papa a la huancaina|papas a la huancaina
 Pastel de nata|pasteis de nata
-Potato hash|sweet potato hash
-Polynesian sauce
-Piri piri|peri peri
 Piccalilli
 Pickled jalapeños|jalapenos
-Pepper relish|hot pepper relish
 Pickapeppa|pickapeppa sauce
+Pan De Muerto
 Peppercorn Sauce
+Popov
+Pork roll, egg and cheese|pork roll egg and cheese|taylor ham egg and cheese
 Pickled Peppers
-Patty|beef patty|meat|beef
-Potato sticks|shoestring potatoes|shoestring fries
 Pernil
-Pumpkin cookies
-Pineapple Casserole
-Pretzel salad|strawberry pretzel salad
+Purslane
 """, """
 Burger|hamburger
 Taco
@@ -28903,19 +28903,12 @@ Tyla
 Tavish
 Teo
 Terrell
+Tiana
 Thiago
 Thorne
 Tierney
 Timber
 Tobin
-Townes
-Tremaine
-Tevita
-Trayvon
-Tyrion
-Tyrus
-Tzvi
-Tiana
 Torrance
 Tristen
 Takoda
@@ -28928,6 +28921,13 @@ Tamra
 Tanisha
 Tavares
 Tavis
+Townes
+Tremaine
+Tevita
+Trayvon
+Tyrion
+Tyrus
+Tzvi
 Taye
 Tayshaun
 Tea
@@ -30090,6 +30090,7 @@ Eileen
 Elaine
 Elisa|elise|elyse
 Eliza
+Elizabeth
 Ellen
 Elle
 Eloise
@@ -30109,18 +30110,25 @@ Essence
 Estelle
 Esther
 Ethel
+Eugene
 Etta
 Eugenia|eugenie
 Eunice
+Ezekiel
+Earnest
 Evangeline
 Everly|everleigh
 Evie
 Evita
 Ebony
 Echo
+Edmond
 Edwina
 Effie
+Egbert
+Eilish
 Elaina
+Elan
 Eleni
 Eliana
 Elin
@@ -30144,14 +30152,6 @@ Evelina
 Ever
 Evonne
 Eydie
-Elizabeth
-Eugene
-Ezekiel
-Earnest
-Edmond
-Egbert
-Eilish
-Elan
 Elbert
 Eldridge
 Eleanora
@@ -31366,6 +31366,8 @@ Goldie
 Griffin
 Guy
 Garrett
+Gene
+Gus
 Gage
 Galen
 Gareth
@@ -31375,6 +31377,9 @@ Gaston
 Gerard|gerardo
 German
 Gideon
+Gale
+Garland
+Garry
 Gino
 Giuseppe
 Godfrey
@@ -31425,23 +31430,16 @@ Giles
 Giancarlo
 Gianni
 Giorgio
+Glenna
+Glynis
+Graeme
 Golden
 Gordie
 Graydon
 Gregor
+Griselda
 Griffith
 Grover
-Gulliver
-Guthrie
-Gene
-Gus
-Gale
-Garland
-Garry
-Glenna
-Glynis
-Graeme
-Griselda
 Guido
 Gustavo
 Gabi
@@ -31450,6 +31448,8 @@ Garret
 Gavriel
 Gaynor
 Geena
+Gulliver
+Guthrie
 Gennaro
 Geno
 Gentry
@@ -31649,11 +31649,13 @@ Mike Matheny|matheny
 Mike Shildt
 Mike Hargrove|hargrove
 Mike Krukow|krukow
+Michael Stich|stich
 Mike Scott
 Mike Greenwell|greenwell
 Mike Cameron|cameron
 Mike Lieberthal
 Mike Torrez
+Mike Gartner|gartner
 Mike Marshall
 Mike Cuellar|cuellar
 Mike Flanagan
@@ -31665,12 +31667,14 @@ Mike Nugent
 Mike Williams
 Mike Gesicki|gesicki
 Mike Glennon|glennon
+Michael Owen|owen
 Mike White
 Mike Daniels
 Mike Hilton
 Mike Edwards
 Mike Pouncey|pouncey
 Mike Webster|webster
+Michael McIntyre|mcintyre
 Mike Munchak|munchak
 Mike Haynes|haynes
 Mike Curtis
@@ -31704,6 +31708,7 @@ Michael Kay
 Michael Smith
 Michael Cole
 Michael Rapaport|rapaport
+Michael Bradley
 Michael Imperioli|imperioli
 Michael C. Hall|michael c hall
 Michael Emerson|emerson
@@ -31727,6 +31732,7 @@ Michael Longfellow|longfellow
 Michael Blackson|blackson
 Michael Yo
 Mike Dean
+Michael Voltaggio
 Mike Will Made-It|mike will made it
 Mike Jones
 Mike D|mike diamond
@@ -31749,8 +31755,10 @@ Michael Anthony
 Michael Schenker|schenker
 Michael Sweet
 Michael Tilson Thomas
+Mike Weir|weir
 Michael Feinstein|feinstein
 Michael Ball
+Mike Eruzione|eruzione
 Michael Giacchino|giacchino
 Michael Kamen|kamen
 Michael Nyman|nyman
@@ -31768,6 +31776,7 @@ Michael Ondaatje|ondaatje
 Michael Cunningham|cunningham
 Michael Morpurgo|morpurgo
 Michael Bond|bond
+Mike Richter|richter
 Michael Ende|ende
 Mike Lindell|lindell
 Michael Avenatti|avenatti
@@ -31790,12 +31799,10 @@ Mike Bennett
 Mike Santana
 Mike Bailey
 Michael Kiwanuka|kiwanuka
-Mike O'Malley|mike omalley
 Mike Holmes|holmes
 Michael Bergin|bergin
 Michael Spinks
 Michael Moorer|moorer
-Mike Weir|weir
 Michael Campbell
 Mike Hawthorn|hawthorn
 Michael McDowell|mcdowell
@@ -31806,28 +31813,24 @@ Mike Livingston
 Mike Kafka
 Mike James
 Michael Adams
-Mike Gartner|gartner
-Mike Richter|richter
 Mike Richards
 Michael Peca|peca
 Mike Vernon|vernon
 Mike Green
 Mike Fisher|fisher
-Mike Eruzione|eruzione
 Mike Powell|powell
 Michael Norman|norman
 Michael Jung|jung
-Mike Babcock|babcock
 Mike Malone|michael malone|malone
+Michael Oher
 Mike Keenan|keenan|iron mike
 Mike Sullivan|sullivan
 Michael Amott|amott
 Mike Stern|stern
+Michael Chiarello|chiarello
 Michael Hedges|hedges
 Mike Joyce
-Michael Oher
-Michael Owen|owen
-Michael Bradley
+Mike Babcock|babcock
 Michael Ballack|ballack
 Mike Maignan|maignan
 Michael Olise|olise
@@ -31844,9 +31847,6 @@ Michael Bollner|augustus gloop
 Michael Oliver|problem child|junior healy
 Mike Stud
 Mike Ryan
-Michael Stich|stich
-Michael Voltaggio
-Michael Chiarello|chiarello
 Michael Bonacini|bonacini
 Michael Smerconish|smerconish
 Mike Horn|horn
@@ -31855,6 +31855,7 @@ Mike Massimino|massimino
 Michael Lopez-Alegria|michael lopez alegria|lopez alegria
 Mike Melvill|melvill
 Mike Florio|florio
+Mike O'Malley|mike omalley
 Mike Shannon
 Mike Milbury|milbury
 Mike Joy|joy
@@ -31864,7 +31865,6 @@ Mike Pereira|pereira
 Mike Clay
 Mike Garafolo|garafolo
 Mike Patrick
-Michael McIntyre|mcintyre
 Mike Macdonald
 Mike Vecchione|vecchione
 """, """
@@ -31903,12 +31903,14 @@ Mikhail Baryshnikov
 _rare_turn('Name a food or drink that starts with the letter S', FOOD, 'd_sfoods', """
 Sandwich
 Salad
+Shark|mako
 Soup
 Steak
 Spaghetti
 Sushi
 Salmon
 Shrimp
+Superman
 Sausage
 Strawberry|strawberries
 Soda
@@ -31918,6 +31920,7 @@ Squash
 Sugar
 Salt
 Sauce
+Sesame|sesame seed
 Smoothie
 S'mores|smores
 Sundae|ice cream sundae
@@ -31929,10 +31932,12 @@ Snickerdoodle|snickerdoodles
 Sugar cookie|sugar cookies
 Strudel
 Souffle|soufflé
+Sombrero
 Sponge cake
 Sticky buns|sticky bun
 Sweet potato|sweet potatoes
 Sweet potato fries
+Saturn
 Sweet potato pie
 Sweet tea
 Sweet corn
@@ -31956,30 +31961,39 @@ Scotch egg
 Scallops|scallop
 Sardines|sardine
 Sea bass
+Strawberry rhubarb pie|rhubarb pie
 Snapper
 Sole
 Swordfish
 Squid
 Sashimi
 Spring roll|spring rolls
+Salted Caramel
 Samosa|samosas
 Satay
 Sriracha
 Soy sauce
 Sesame chicken
+Salad dressing|italian dressing|caesar dressing|dressing|vinaigrette
 Sweet and sour chicken|sweet and sour pork
 Szechuan chicken|szechuan beef
+Sparkling wine|sparkling
 Shumai|siu mai
 Soba|soba noodles
+Samoas|samoa|caramel delites
 Shabu-shabu|shabu shabu
+Split pea|pea
+Shaken espresso|iced shaken espresso|brown sugar shaken espresso
 Sukiyaki
 Spanakopita
 Souvlaki
+Shells|conchiglie|shell
 Shawarma
 Shakshuka
 Saag paneer|saag
 Scampi|shrimp scampi
 Spaghetti and meatballs
+Spice cake
 Stromboli
 Sfogliatelle
 Semifreddo
@@ -31989,44 +32003,61 @@ Saltimbocca
 Sangria
 Scotch
 Sake
+Snow cone|shaved ice|italian ice|water ice
 Sherry
 Shiraz|syrah
 Sauvignon blanc
 Seltzer|sparkling water
 Sprite
+Sumatra|sumatran
 Snapple
 Slurpee|slushie|slushy
 Shirley Temple
 Screwdriver
+Special sauce|secret sauce|big mac sauce|burger sauce
+Sheet cake|texas sheet cake|texas
 Sidecar
+Shank
 Stout
+Seasoned salt|seasoning salt|lawrys
 Sazerac
 Soy milk
 Skim milk
 Sour cream
 Swiss cheese|swiss
 String cheese
+Sprouts|bean sprouts|alfalfa sprouts|microgreens
 Stilton
 Smoked salmon
 Smoked sausage
 Sunflower seeds
+Summer rolls|fresh spring rolls|goi cuon|rice paper rolls
 Sesame seeds
+Strawberry pie
 Seaweed
 Scallions
 Shallots
+Shredded Mexican blend|mexican blend|shredded cheese|taco cheese
 Snow peas
 Snap peas|sugar snap peas
+Soppressata
 String beans
 Soybeans|soy
 Swiss chard
+Stew meat|stew beef
 Sage
 Saffron
+Sangiovese
 Star anise
 Star fruit|starfruit
+Steak frites
 Satsuma
 Sultanas
+Spray cheese|easy cheese|cheese spread
 Saltines|saltine crackers
+Stone soup
 Skittles
+Steak seasoning|montreal steak seasoning
 Snickers
 Starburst
 Sour Patch Kids
@@ -32038,24 +32069,36 @@ Sugar Babies
 Sno-Caps|sno caps
 Sprinkles
 Sunny D|sunny delight
+Sazón
 Sun Chips
 Slim Jim
+Spicy Margarita
+Sweet potato casserole|candied yams|yams
 Spaghetti-Os|spaghettios
+Sno Balls|sno ball
 Special K
 Shredded Wheat
 Smacks|honey smacks
+Seven and Seven|7 and 7
 Swiss Miss
+Sticky rice|lo mai gai|lotus leaf rice
 Swiss roll
+Steak sauce|a1
 Sourdough|sourdough bread
 Soft pretzel
+Spicy salmon roll
 Sopapilla|sopapillas
 Sope|sopes
 Succotash
 Scalloped potatoes
+Spaghetti pie
 Steak fries
+Svedka
 Steak and eggs
 Steak tartare
+Smothered chicken
 Surf and turf
+Sweet potato roll
 Seafood
 Shellfish
 Snow crab
@@ -32065,8 +32108,10 @@ Shrimp cocktail
 Shrimp and grits
 Shrimp fried rice
 She-crab soup|she crab soup
+Smashed potatoes|smashed
 Split pea soup
 Seafood chowder
+Shandy
 Stock
 Spaetzle|spätzle
 Scrapple
@@ -32075,13 +32120,18 @@ Swedish meatballs
 Salisbury steak
 Sausage gravy
 Sausage roll
+Smash cake
 Sausage pizza
+Sausage and peppers|sausage and pepper sub
+Sweet cream cold brew|vanilla sweet cream cold brew
 Sicilian pizza
 Stuffed peppers
 Stuffed mushrooms
 Stuffed shells
 Stuffed crust pizza
+Spearmint
 Spinach dip|spinach artichoke dip
+Spicy mayo
 Seven-layer dip|seven layer dip
 Salsa verde
 Sofrito
@@ -32090,629 +32140,579 @@ Slaw
 Side salad
 Spinach salad
 Southwest salad
+Sour cherry pie
+Squash casserole
 Sesame noodles
+Seagram's|seagrams
 Singapore noodles
 Spaghetti squash
 Summer squash
 Stewed tomatoes
 Sun-dried tomatoes|sun dried tomatoes
 Strawberry jam
+Soju
 Strawberry milk
 Strawberry ice cream
 Strawberry cheesecake
 Sugar plum|sugar plums
 Shoofly pie|shoo fly pie
+Shrimp curry|prawn curry
 Sweet roll|sweet rolls
 Stollen
 Speculoos|speculaas
 Stroopwafel
 Sufganiyot
 Sachertorte
+Sweet chili sauce
 Smoothie bowl
+Soda bread|irish soda bread
 Steel-cut oats|steel cut oats
 Sunny-side up eggs|sunny side up
+Sandwich Pepperoni
+Salad cream
+Shark fin soup
+Steak-umm|steak umm|steakums|frozen sliced steak
+Sushi combo|sushi deluxe|sushi and sashimi combo
+Salmon pie
+Shrimp Toast
+Sausage stuffing
+Strawberry pretzel salad
+Salsa golf|salsa rosada|mayoketchup|mayo ketchup
+Salsa macha
+Sugar cookie latte
+Squash pie
+Sesame oil
+Sesame balls
+S'mores cake|smores cake
+S'mores pie|smores pie
+Sauce piquante
+Sesame ball|jian dui
+Sesame cookie
+Sugar cream pie|hoosier pie|sugar cream
+Sugar sandwich|butter and sugar
+Salsa roja|red salsa
+Sweet potato soufflé
+Sweet potato tots
+Sweet potato rolls
+Sweet Tea Vodka|firefly
+Sweet potato biscuits
+Stir-fry beef|stir fry beef|stir fry strips
+Sweet potato pudding
+Strawberry Swirl
+Salami cotto|cotto salami
+Strawberry banana
+Strawberry Mojito
+Sausage Crumbles
+Sausage rolls
+Sausage and kale|kale soup|portuguese kale soup
+Sausage balls
+Shrimp salad
+Shrimp in a blanket|goong hom pha
+Shrimp saganaki
+Shrimp étouffée
+Shrimp biryani|prawn biryani
+Shrimp Creole
+Sashimi Salad
+Salted Caramel Mocha
+Shrimp chips|prawn crackers
+Shrimp burger
+Soy sauce chicken
+Shrimp fajitas
+Sweet and sour chicken balls|chicken balls
+Shrimp Po' Boy|shrimp po boy
+Shrimp skewers
+Shrimp Alfredo|seafood alfredo
+Shabu Shabu Beef|shabu shabu slices|hot pot beef
+Shrimp roll
+Salmon teriyaki
+Salmon don|sake don
+Salmon avocado roll|salmon avocado
+Salmon Jerky|salmon candy
+Salmon en croute|coulibiac
+Salmon Piccata
+Salmon cakes|salmon patties
+Sushi boat|love boat|sushi platter
+Sushi pizza
+Sushi Burrito
+Steak haché
+Scotch bonnet sauce|pepper sauce
+Scotch fillet
+Scotch pie
+Scotch and Soda
+Sangría Señorial
+Scotch broth
+Steak and ale
+Steak au poivre|pepper steak
+Shark Attack
+Steamed shrimp|peel and eat shrimp|old bay shrimp
+Sake bomb
 Soft-boiled egg|soft boiled egg
+Sidral Mundet|sidral
 Sausage biscuit
+Skyy
+Sour cream glazed|honey dipped
+Sour cream raisin
 Sausage McMuffin|sausage mcmuffin
+Sabich
 Steak sandwich
 Spicy chicken sandwich
+Seafood boil|low country boil|shrimp boil
 Salmon burger
+Seaweed soup|miyeok guk
+Sweet potato soup
 Sushi roll|spicy tuna roll|spider roll
 Seaweed salad
+Stoli|stolichnaya
 Shrimp tempura
 Shrimp taco|shrimp tacos
 Street tacos
+Saffron rice
 Street corn
 Shasta
 Squirt
+Shrimp bisque
 Sierra Mist
 Schweppes
+Sleep tea|bedtime tea
+Snickers Salad
+Snickers pie|candy bar pie
 San Pellegrino
 Stella Artois|stella
 Sam Adams|samuel adams
+Smoked turkey|turkey legs|smoked turkey necks
 Sapporo
 Smirnoff
 Southern Comfort
 Sambuca
 Schnapps
+Sopa de fideo|fideo
 Spritzer|spritz
 Singapore sling
+Sweet shrimp|amaebi
 Salty dog
 Sea breeze
 Sloe gin fizz
 Simple syrup
-Shredded Mexican blend|mexican blend|shredded cheese|taco cheese
-Spray cheese|easy cheese|cheese spread
-Saint-André|st andre|triple cream
-Scamorza
-Stracchino|crescenza
+Sailor Jerry
+Salmon skin roll
 Saint-Nectaire|st nectaire
+Super Tuscan
 Sbrinz
+Southwest egg rolls|southwestern egg rolls
 Serra da Estrela
 São Jorge
+Sandwich cookie
 Sirene
 Shanklish
+Sea urchin|uni
 Shropshire Blue
 Stinking Bishop
 Smoked gouda
 Smoked cheddar
 Sharp cheddar
 Smoked mozzarella
+Sassafras|sassafras tea
+Steak and kidney pie|steak pie|steak and kidney
 Suluguni
 Saga Blue|saga
-Shells|conchiglie|shell
 Stelline|stars
-Strozzapreti
-Sacchetti
-Scialatielli
-Spaghettoni
 Strangozzi
+Sweet cream
 Sedani|sedanini
 Squid ink pasta|nero di seppia
+Squid salad
 Semi di melone
 Strascinati
 Somen
-Scallion|green onion|green onions
-Shallot
-Sprouts|bean sprouts|alfalfa sprouts|microgreens
-Sunchoke|jerusalem artichoke
-Salsify
-Sorrel
+Shish tawook|shish taouk|tawook
 Savoy cabbage
 Sweet Onion|vidalia onion|vidalia
+Soursop
 Shishito|shishito peppers
+Sirloin tip|knuckle
+SnackWell's|snackwells|devils food cookie cakes
 Shiitake
 Samphire|sea beans
-Seasoned salt|seasoning salt|lawrys
-Steak seasoning|montreal steak seasoning
-Sazón
-Sesame|sesame seed
-Sumac
-Savory
-Sichuan peppercorn|szechuan peppercorn
 Smoked paprika|pimenton
-Spearmint
 Sea salt
 Smoked salt
 Shiso|perilla
+Smith Island cake|smith island
 Safflower
+Strozzapreti
 Slap Ya Mama
-Soursop
-Salmonberry
-Serviceberry|juneberry|saskatoon
-Sea buckthorn
-Sapodilla
-Sapote|mamey
-Salak|snake fruit
-Sudachi
-Sloe
 Sour cherry|tart cherry|morello
-Sultana
 Santol
 Seville orange|bitter orange
 Sumo orange|sumo citrus|dekopon
+Sumac
 Seedless Watermelon
 Star Apple|caimito
-Sausage and peppers|sausage and pepper sub
-Sabich
-Smørrebrød|sm rrebr d|smorrebrod
-St. Paul sandwich|st paul sandwich
-Spiedie
-Sailor sandwich|sailor
-Scrapple sandwich
-Shrimp Po' Boy|shrimp po boy
 Steak bomb
+Scallion|green onion|green onions
+Speck
 Sardine sandwich
-Sugar sandwich|butter and sugar
+Sancerre
+Shahi paneer|kadai paneer|paneer butter masala
 Spuckie
 Slugburger
-Shrimp roll
-Soda bread|irish soda bread
-Spoonbread
-Sally Lunn
-Sangak
+Sea Cucumber
 Sprouted bread
+Shallot
 Semolina bread|semolina
+Shoestring fries|shoestring|potato sticks
 Schiacciata
 Sopaipilla
 Stottie|stottie cake
-Simit
+Sinigang
 Sheermal
 Shaobing
 Somun
 Shoti|shotis puri
 Spelt bread|spelt
+Seven-layer salad|seven layer salad
+Strip loin
 Sliced Bread
-Split pea|pea
-Sweet potato soup
-Shrimp bisque
-Sopa de fideo|fideo
-Stone soup
-Sinigang
-Seaweed soup|miyeok guk
-Stuffed pepper soup
-Sancocho
-Scotch broth
-Sopa de lima
-Shchi
-Solyanka
-Snert
-Senate bean soup
-Soft tofu stew|sundubu
-Shark fin soup
 Seolleongtang
+Sambar
 Samgyetang
 Soto ayam|soto
 Sayur Asem
-Sizzling rice soup
-Sambar
 Shorba
+Sencha
 Sopa de ajo|garlic soup
+Sole meunière
 Salmorejo
 Sopa azteca
 Sopa De Frijol
-Shurpa|chorba|ciorba
-Sausage and kale|kale soup|portuguese kale soup
-Sup Buntut
-Samoas|samoa|caramel delites
-Sandwich cookie
 Snowball|wedding cookie|mexican wedding cookie|italian wedding cookies|russian tea cakes|wedding cookies|mexican wedding cookies
-Springerle
-Sandbakkels
-Sablé
-SnackWell's|snackwells|devils food cookie cakes
-Salted Caramel
-Sesame cookie
+Shurpa|chorba|ciorba
+Seafood salad|crab salad|imitation crab
+Sup Buntut
 Stained glass cookie
+Struffoli
+Sacchetti
 Sprinkle Cookie|italian sprinkle cookie
-Strawberry pie
-Spaghetti pie
-Sour cherry pie
-Steak and kidney pie|steak pie|steak and kidney
-S'mores pie|smores pie
-Sugar cream pie|hoosier pie|sugar cream
-Squash pie
-Snickers pie|candy bar pie
-Salmon pie
-Seafood pie
-Scotch pie
-Shaker lemon pie|lemon shaker pie
-Sawdust pie
-Stargazy pie
 Shoofly|shoo fly
-Sour cream raisin
-Steak and ale
+Saltwater taffy|taffy
 Schnitz pie|schnitz
 Slab Pie
-Spice cake
-Sheet cake|texas sheet cake|texas
-Smash cake
-Smith Island cake|smith island
-Stack cake|apple stack cake
-S'mores cake|smores cake
-Sock it to me cake
-Simnel cake
-Savarin
-Scripture cake
-Sticky toffee pudding|sticky date pudding
+Snakebite
 Sans rival|sansrival
+Stack cake|apple stack cake
 Sfouf
+Sizzler|sizzler steak
 Smetannik
 Sernik
 Suzy Q|suzy qs
-Sno Balls|sno ball
-Schnecken
-Spudnut
-Sfinge
-Struffoli
-Semla
-Sour cream glazed|honey dipped
-Sesame ball|jian dui
-Snow cone|shaved ice|italian ice|water ice
+Sauternes
 Soft serve
+Sun tea
 Sholeh Zard
+Saganaki|flaming cheese
 Spotted dick
 Syllabub
+Supplì
 Summer pudding
 Suspiro limeño|suspiro de limena
-Sweet potato pudding
-Saltwater taffy|taffy
-Strawberry pretzel salad
+Saucisson|saucisson sec
+Soave
 Seven-layer bars|seven layer bars|magic bars
+Savory
 Scotcheroos
 Strawberries and cream
 Sopapilla cheesecake
-Strawberry rhubarb pie|rhubarb pie
 Sangkaya|thai custard
 Steamed milk pudding|double skin milk
-Steamed shrimp|peel and eat shrimp|old bay shrimp
-Seafood boil|low country boil|shrimp boil
-Salmon cakes|salmon patties
-Shrimp Creole
-Shad|shad roe
-Shark|mako
-Sea urchin|uni
-Seafood salad|crab salad|imitation crab
-Shrimp salad
-Skate
-Sheepshead
 Seafood pasta|frutti di mare|seafood linguine
-Shrimp Alfredo|seafood alfredo
 Smelt|fried smelt
-Shrimp skewers
-Shrimp Toast
+Stash
 Seafood tower|plateau de fruits de mer|shellfish tower
 Seafood platter|fishermans platter|captains platter
+Saag aloo
 Salt cod|bacalao|bacalhau|baccala
 Smoked Trout
 Smoked whitefish|whitefish salad
 Stuffed squid
 Salt and pepper squid
-Shrimp fajitas
+Sobrasada
+Salmonberry
 Saltfish|ackee and saltfish
 Stoccafisso
-Salt and pepper shrimp
+Stuffed pepper soup
 Steamed fish with ginger|steamed whole fish
+Sujuk|soujouk|sucuk
 Sweet and sour fish
-Sea Cucumber
+Serviceberry|juneberry|saskatoon
 Sannakji
 Seafood Udon
-Shrimp burger
-Smoked Fish Dip|fish dip|smoked salmon dip
 Seafood Nachos
 Stuffed flounder|stuffed shrimp|stuffed lobster|baked stuffed shrimp
 Stuffed clams|stuffies|baked clams
 Scrod|schrod|baked scrod
-Salmon Piccata
-Salmon en croute|coulibiac
 Shore lunch
 Steelhead
 Sturgeon
 Sand Dabs|petrale sole
+Spoonbread
 Sea bream|dorade|orata
+Spanish latte
 Spanish mackerel
 Speckled trout
+Sea buckthorn
 Surimi
 Smoked oysters
-Shrimp chips|prawn crackers
-Salmon Jerky|salmon candy
-Spicy salmon roll
-Sweet potato roll
-Spicy mayo
-Sake bomb
-Sweet shrimp|amaebi
-Salmon skin roll
-Squid salad
-Salmon teriyaki
-Sunomono
-Shochu
-Shoyu ramen
-Surf clam|hokkigai
+Scallion pancake|scallion pancakes
+Sally Lunn
+Skordalia
 Smelt roe
+Semillon
 Spicy yellowtail roll|spicy yellowtail
 Spicy crab roll|spicy crab|spicy kani
 Spicy scallop roll
-Salmon avocado roll|salmon avocado
-Sushi Burrito
-Sushi pizza
-Sushi boat|love boat|sushi platter
-Sushi combo|sushi deluxe|sushi and sashimi combo
+Sapodilla
+Southside
+Sapote|mamey
+Spanish tortilla|tortilla espanola
+Soup dumplings|xiao long bao|xlb
 Shio ramen
-Salmon don|sake don
 Shichimi|togarashi
 Shirako
 Shima aji|striped jack
 Sanma
 Shirasu|whitebait
-Sashimi Salad
-Scallion pancake|scallion pancakes
-Soup dumplings|xiao long bao|xlb
-Sesame balls
-Sweet and sour shrimp
-Seafood Delight
-Subgum
 String bean chicken
-SweetFire chicken|sweetfire chicken breast
-Sticky rice|lo mai gai|lotus leaf rice
+Senna tea|smooth move
 Sweet and sour sauce
+SweetFire chicken|sweetfire chicken breast
 Szechuan Shrimp
 Sha cha beef|sa cha beef
-Soy sauce chicken
+Sweetbreads
 Scallion oil noodles
 Snow pea leaves|pea shoots
 Salt and Pepper Tofu
 Smashed Cucumber|cucumber salad
-Sweet and sour chicken balls|chicken balls
+Saint-Emilion|st emilion
 Springfield cashew chicken
-Shrimp curry|prawn curry
-Shahi paneer|kadai paneer|paneer butter masala
-Saag aloo
-Shami kebab
 Sev puri
-Shrimp biryani|prawn biryani
+Skrewball|screwball
 Sabudana Vada
 Sabudana khichdi
 Schezwan Fried Rice|schezwan
 Salt lassi|sweet lassi
 Shrikhand
 Shahi tukda
+Salak|snake fruit
+Simit
 Sandesh
+Salt pork
+Salt and pepper shrimp
+Suet
 Soan papdi
-Saffron rice
-Smothered chicken
-Squash casserole
-Sweet potato biscuits
-Souse|hog head cheese
-Shrimp étouffée
-Smoked turkey|turkey legs|smoked turkey necks
 Sawmill gravy|white gravy|country gravy
-Sauce piquante
+Salt potatoes
 Slaw Dog
-Seven-layer salad|seven layer salad
-Sausage balls
+Sticky toffee pudding|sticky date pudding
 Sorghum|sorghum syrup|molasses|cane syrup
-Shish tawook|shish taouk|tawook
-Saganaki|flaming cheese
-Skordalia
-Sahlab|salep
+Stinger
+Sichuan peppercorn|szechuan peppercorn
 Sarma
 Saltah
+Sablé
 Shuwa
+Shad|shad roe
 Sambousek|sambusak|samboosa
 Sfiha|sfeeha|lahm bi ajin
 Shish barak
 Seffa
+Sancocho
+Second patty|double patty|extra patty
 Soutzoukakia
 Stifado
-Shrimp saganaki
-Sujuk|soujouk|sucuk
+Springerle
 Shashlik
-Sage Tea
-Summer rolls|fresh spring rolls|goi cuon|rice paper rolls
-Soju
-Sugarcane juice|nuoc mia
+Sock it to me cake
 Steamed fish with lime|pla neung manao
 Sour curry|kaeng som
+Skate
+Scorpion Bowl|scorpion
 Sangsom
 Sigeumchi namul|spinach namul
 Samgak Gimbap|triangle kimbap
 Sikhye
 Saigon beer|bia saigon
-Sweet chili sauce
-Shrimp in a blanket|goong hom pha
-Steak frites
-Steak au poivre|pepper steak
-Sole meunière
-Socca
-Saucisson|saucisson sec
 Salade Lyonnaise|lyonnaise salad|frisee aux lardons
+Socca
+Seafood pie
 Saint-Honoré|st honore|gateau st honore
-Sancerre
-Sauternes
-St-Germain|st germain
+Sunomono
 Soupe de poisson|fish soup
-Steak haché
+Sheepshead
 Sanglier|wild boar
-Salbute
+Smith Teamaker
 Suadero
 Sincronizada|sincronizadas
-Salsa roja|red salsa
-Salsa macha
+Sekt
+Salbute
 Serrano
-Sidral Mundet|sidral
-Sangría Señorial
 Sopa Seca
-Spicy Margarita
-Seven and Seven|7 and 7
-Shandy
-Snakebite
-Southside
-Scorpion Bowl|scorpion
-Stinger
-Saturn
+Sopa de lima
 Swamp Water
-Scotch and Soda
+Shochu
 Scooby Snack
 Seelbach
 Saketini
 Scofflaw
-Shark Attack
+Souse|hog head cheese
 Smith and Kearns
-Sombrero
+Scottish Breakfast
 Spiked Cider
-Spanish Coffee
-Sweet Tea Vodka|firefly
-Strawberry Mojito
+Shami kebab
 St-germain Spritz|st germain spritz
 Suffering Bastard
-Sparkling wine|sparkling
-Sangiovese
-Super Tuscan
-Soave
-Semillon
-Saint-Emilion|st emilion
-Sekt
-Seyval Blanc
 St. Laurent|st laurent
 Spätburgunder
+Shoyu ramen
 Silvaner
 Sparkling rosé|brut rose|rose champagne
+Smørrebrød|sm rrebr d|smorrebrod
 Schiava
 Sagrantino
 Saperavi
+Saint-André|st andre|triple cream
+Silver Needle
+Simnel cake
 Scheurebe
 Saumur
 Sweet wine|sweet red|sweet white|sweet
+Short loin
 Spätlese
-Svedka
-Seagram's|seagrams
-Skyy
-Stoli|stolichnaya
-Sailor Jerry
-Skrewball|screwball
-Suntory|hibiki|yamazaki
 Sauza
+Sudachi
 Seagram's VO|seagrams vo|vo
 Sobieski
+Schnecken
 Skol
 Slivovitz|rakija
+Spiedini
 Sugarlands
 Sheep Dog|sheep dog peanut butter whiskey
+Shoulder clod|clod|shoulder|shoulder roast
+Suntory|hibiki|yamazaki
+Siphon coffee
+Spudnut
 Smooth Ambler
 Stranahan's|stranahans
 Sweetens Cove
 Siete Leguas
-Sleep tea|bedtime tea
-Sencha
-Sun tea
-Stash
-Senna tea|smooth move
-Smith Teamaker
-Scottish Breakfast
-Silver Needle
+Sweet and sour shrimp
 Smith Tea|steven smith teamaker
+Sartu
 Senna
-Sassafras|sassafras tea
 Slippery elm
 Shincha
-Shaken espresso|iced shaken espresso|brown sugar shaken espresso
-Sweet cream cold brew|vanilla sweet cream cold brew
-Spanish latte
-Siphon coffee
-Shakerato
-Shot in the dark
+Sunchoke|jerusalem artichoke
 Short black
-Salted Caramel Mocha
-Sugar cookie latte
+Salchichon
 Soy Latte
 Skinny latte|skinny vanilla latte
+Spanish Coffee
 Siphon|vacuum pot|syphon
+Salsify
 Steamer|vanilla steamer
 Schümli
-Sumatra|sumatran
+Sfinge
 Swiss Water Decaf
-Stew meat|stew beef
-Shank
-Sirloin tip|knuckle
-Strip loin
-Sweetbreads
-Suet
-Short loin
-Shoulder clod|clod|shoulder|shoulder roast
-Spider steak|oyster steak
-Silverside
-Sizzler|sizzler steak
 Shaved steak|shaved beef|philly steak|cheesesteak meat
-Stir-fry beef|stir fry beef|stir fry strips
-Scotch fillet
+Sultana
 Solomillo
-Shabu Shabu Beef|shabu shabu slices|hot pot beef
+Seafood Delight
+Shchi
+Sloe
+Shaker lemon pie|lemon shaker pie
+Spider steak|oyster steak
 Sankaku
 Sierra Steak|sierra cut
+Short rib
 Spencer Steak
+Solyanka
 Shell steak
 Swiss steak
-Steak-umm|steak umm|steakums|frozen sliced steak
-Soppressata
-Speck
-Sobrasada
-Salt pork
-Salami cotto|cotto salami
-Salchichon
-Saveloy
-Sai ua
+St. Paul sandwich|st paul sandwich
+Scialatielli
 Smoked ham
 Spiral ham
-Sandwich Pepperoni
 Schinken|schwarzwalder schinken
+Subgum
+Savarin
 Salchicha
+Scamorza
+Spaghettoni
+Snert
 Sage sausage
+Shakerato
 Sweet Italian sausage|sweet sausage
 Soyrizo
 Spanish chorizo
+Spiedie
+Sangak
+Saveloy
 Smoked brisket|brisket
 Sabrett
 Schaller & Weber|schaller and weber
 Snack stick
+Sandbakkels
 Streaky bacon|rashers
 San Daniele|prosciutto di san daniele
-Supplì
-Spiedini
-Sartu
-Sbrisolona
-Seadas
+Surf clam|hokkigai
 Sarde in saor
+Stracchino|crescenza
 Scaloppine|veal scaloppine|scaloppini
+Senate bean soup
+Sahlab|salep
 Sunday Gravy|sunday sauce
-Southwest egg rolls|southwestern egg rolls
-Sausage rolls
 Salt and Pepper Calamari
-Smashed potatoes|smashed
-Sweet potato casserole|candied yams|yams
-Shoestring fries|shoestring|potato sticks
-Spanish tortilla|tortilla espanola
-Salt potatoes
 Seasoned fries
 Stovies
 Salchipapas
-Sweet potato tots
+Sailor sandwich|sailor
 Saratoga chips
+Silverside
+Soft tofu stew|sundubu
 Stuffed Potatoes
 Smiley fries|smiles|potato smiles
-Sweet cream
-Superman
-Strawberry banana
-Strawberry Swirl
+St-Germain|st germain
+Skillet|breakfast skillet|scramble
+Sorrel
+Shot in the dark
 Sour Apple
 Silver dollar pancakes
 Skyr
 Syrniki
-Skillet|breakfast skillet|scramble
+Semla
 Stuffed french toast
-Salad dressing|italian dressing|caesar dressing|dressing|vinaigrette
-Steak sauce|a1
 Ssamjang
-Salad cream
+Sai ua
 Spicy brown mustard|brown mustard|deli mustard|guldens
-Scotch bonnet sauce|pepper sauce
-Salsa golf|salsa rosada|mayoketchup|mayo ketchup
-Sesame oil
+Sugarcane juice|nuoc mia
+Sizzling rice soup
+Sawdust pie
+Sbrisolona
 Sweet Baby Ray's|sweet baby rays
+Seyval Blanc
 Szechuan Sauce
+Sage Tea
 Sport Peppers
+Smoked Fish Dip|fish dip|smoked salmon dip
 Schmear
 Spicy Ketchup|sriracha ketchup
-Short rib
 Seitan
-Sausage Crumbles
+Scripture cake
 San Marzano tomatoes|san marzano
-Special sauce|secret sauce|big mac sauce|burger sauce
-Second patty|double patty|extra patty
 Shredded lettuce|iceberg
-Sweet potato rolls
-Sausage stuffing
-Sweet potato soufflé
-Snickers Salad
+Scrapple sandwich
+Stargazy pie
+Seadas
 """, """
 Pizza
 Burger|hamburger
@@ -33014,6 +33014,9 @@ Coral
 Cone snail
 Cowrie
 Chiton
+Chicken turtle
+Camel cricket|cave cricket
+Crocodile monitor
 Copepod
 Carpenter ant
 Carpenter bee
@@ -33027,6 +33030,7 @@ Cocker spaniel
 Chow chow|chow
 Cane corso
 Cavalier King Charles spaniel|cavalier
+Cicada killer
 Chesapeake Bay retriever|chessie
 Chinese crested
 Coonhound
@@ -33036,6 +33040,7 @@ Cornish Rex
 Chartreux
 Chinook salmon|chinook
 Coho salmon|coho
+Cuckoo wasp
 Cutthroat trout
 Cownose ray
 Cookiecutter shark
@@ -33068,6 +33073,7 @@ Coelophysis
 Compsognathus|compy
 Carnotaurus
 Corythosaurus
+Cooper's hawk|coopers hawk
 Camarasaurus
 Ceratosaurus
 Crested gecko
@@ -33084,7 +33090,9 @@ Coywolf
 Coydog
 Cockapoo
 Cavapoo
+Click beetle
 Chiweenie
+Coachwhip
 Chorkie
 Chug
 Cattle egret
@@ -33092,10 +33100,12 @@ Crowned crane
 Crustacean
 Cetacean
 Canine
+Croaker
 Cephalopod
 Conure|sun conure
 Currawong
 Curassow
+Cobia
 Cock-of-the-rock|cock of the rock
 Cotinga
 Carolina parakeet
@@ -33103,7 +33113,6 @@ Chaffinch
 Chough
 Corncrake
 Capercaillie
-Cooper's hawk|coopers hawk
 Clark's nutcracker|clarks nutcracker|nutcracker
 Common Yellowthroat|yellowthroat
 Chat|yellow breasted chat
@@ -33112,41 +33121,32 @@ Calliope hummingbird
 Collared dove|eurasian collared dove
 Chinstrap penguin|chinstrap
 Cape Barren Goose
-Coachwhip
-Chorus frog
 Carpet python
 Children's python|childrens python
+Colossal squid
 Cooter
-Chicken turtle
+Caddisfly
 Caiman Lizard
-Crocodile monitor
 Common lizard|viviparous lizard
 Cuban crocodile
 Curly-tailed Lizard|curly tailed lizard|curlytail
 Cat snake
 Cat-eyed snake|cat eyed snake
 Crowned snake
-Click beetle
-Caddisfly
-Camel cricket|cave cricket
-Carpet beetle
-Cicada killer
 Cucumber beetle
 Corn earworm|earworm
 Codling moth
 Cecropia moth|cecropia
+Chorus frog
 Crazy Ant
+Carpet beetle
 Cluster fly
 Cochineal
-Cuckoo wasp
-Colossal squid
 Common Dolphin
 California sea lion
 Comb jelly|ctenophore
 Christmas tree worm
 Chilean sea bass|patagonian toothfish
-Cobia
-Croaker
 Capelin
 Conger eel|conger
 Chimaera|ghost shark|ratfish
@@ -33287,10 +33287,6 @@ Horatio
 Hosea
 Hoyt
 Huck
-Humberto
-Hussein
-Hutch
-Hyatt
 Hamish
 Hari
 Hasan
@@ -33300,11 +33296,15 @@ Hedwig
 Henri
 Hilde
 Hildegard
+Humberto
+Hussein
 Hyman
 Habib
 Hafsa
 Hagar
 Haim
+Hutch
+Hyatt
 Halston
 Haniel
 Hanley
@@ -33626,6 +33626,7 @@ Fort Worth
 Virginia Beach
 Long Beach
 Colorado Springs
+Santa Maria
 Baton Rouge
 Little Rock
 Des Moines
@@ -33644,6 +33645,7 @@ Cedar Rapids
 Fort Wayne
 South Bend
 Terre Haute
+Treasure Island
 Bowling Green
 Corpus Christi
 College Station
@@ -33656,18 +33658,23 @@ Walla Walla
 Santa Barbara
 Santa Monica
 San Jose
+Newport Beach
 Palo Alto
 Beverly Hills
+Huntington Beach
 West Palm Beach
 Fort Lauderdale
+Laguna Beach|laguna
 St. Petersburg|st petersburg|saint petersburg
 Cape Canaveral
+Joshua Tree
 Hilton Head|hilton head island
 Chapel Hill
 Winston-Salem|winston salem
 Rocky Mount
 Newport News
 Silver Spring
+The Villages|villages
 Ocean City
 Cape May
 New Haven
@@ -33675,40 +33682,59 @@ New London
 New Bedford
 Fall River
 Bar Harbor
+Tarpon Springs
 White Plains
+La Jolla
 Niagara Falls
 Saratoga Springs
 Lake Placid
+Santa Ana
 State College
 King of Prussia
 Park City
+Delray Beach|delray
 St. George|st george
+The Woodlands|woodlands
 Grand Junction
 Fort Collins
+Mount Shasta|shasta
+Deerfield Beach|deerfield
 Santa Rosa
 Las Cruces
 Los Alamos
+Fort Pierce|pierce
 South Lake Tahoe|lake tahoe
 Twin Falls
 Idaho Falls
 Great Falls
 Grand Forks
+Port Charlotte
 Sioux City
 Council Bluffs
 Iowa City
+Lake City
 Rock Island
 East St. Louis|east st louis
 Oak Park
 Cape Girardeau
 Overland Park
+Lehigh Acres
 Broken Arrow
 Wichita Falls
+Weeki Wachee
+Pismo Beach|pismo
 San Marcos
+Jacksonville Beach
 Round Rock
+Big Sur
 Sugar Land
+Wesley Chapel|chapel
 South Padre Island|south padre
+Grand Prairie
 Port Arthur
+Mammoth Lakes|mammoth
 New Braunfels
+Ormond Beach
 Bossier City
 Panama City|panama city beach
 Fort Myers
@@ -33716,146 +33742,225 @@ Boca Raton
 Coral Gables
 Key Largo
 St. Augustine|st augustine|saint augustine
+Belle Glade
 Winter Park
 Lake Buena Vista
 Palm Beach
+Redondo Beach
 Vero Beach
 Cocoa Beach
+Manhattan Beach
+League City
 Miami Beach
+Hermosa Beach
 Pompano Beach
 Fort Walton Beach
+Miami Gardens
+Culver City
 Gulf Shores
 Pine Bluff
+West Hollywood|weho
+Palm Beach Gardens
 West Memphis
+Santa Clarita|valencia
+Lake Worth
 Johnson City
 Oak Ridge
+Riviera Beach
 Pigeon Forge
 Mount Vernon
+Palm Harbor
+San Angelo
 Fort Lee
+New Port Richey
 Jersey City
 Long Branch
+Spring Hill
 Asbury Park
 Cherry Hill
 New Brunswick
+Altamonte Springs
 Sag Harbor
 New Rochelle
+Twentynine Palms|29 palms
 Lake George
 Old Saybrook
 West Hartford
+Winter Garden
 East Lansing
+San Rafael
 Battle Creek
 Traverse City
+Haines City
 Sault Ste. Marie|sault ste marie
 Eau Claire
 La Crosse
 Fond du Lac
 St. Paul|saint paul|st paul
+Apollo Beach
 St. Cloud|st cloud
 International Falls
+Cedar Park
 Dodge City
 Garden City
 Fort Smith
+Palm Coast
 Fort Dodge
 Mason City
 Elk Grove
+San Mateo
 Thousand Oaks
 Simi Valley
 Mission Viejo
 Rancho Cucamonga
+Plant City
 San Bernardino
 San Luis Obispo
 Santa Cruz
 Santa Clara
+Winter Haven|haven
 Half Moon Bay
+Del Rio
 Walnut Creek
+Coral Springs
 Daly City
+Eagle Pass
 Redwood City
+Pembroke Pines
 Mountain View
 Menlo Park
 Lake Forest
+Boynton Beach
 Big Bear|big bear lake
 Palm Desert
 Apple Valley
+Siesta Key
 El Cajon
 Chula Vista
+Anna Maria Island|anna maria|maria
 National City
 Bullhead City
+New Smyrna Beach|new smyrna
+Moreno Valley
 Lake Havasu City|lake havasu
+Ponte Vedra|ponte vedra beach
 Sun City
 Casa Grande
+Crystal River|river
+Colonial Beach
 Sierra Vista
+Cedar Key
 Boulder City
+Costa Mesa
 Coos Bay
+Everglades City
 Grants Pass
+Garden Grove
 Klamath Falls
 Hood River
 Port Angeles
 Gig Harbor
+Mount Dora
 Federal Way
+San Clemente
 New Castle
+St. Helena|st helena
+Dana Point
 Rehoboth Beach
 Bethany Beach
+San Juan Capistrano
 Ocean Springs
 Bay St. Louis|bay st louis
+Flower Mound
 Pass Christian
+Del Mar
 Lake Geneva
 Wisconsin Dells
 Mackinac Island
+Short Pump
 Grand Haven
+Missouri City
 Royal Oak
 Grosse Pointe
 West Lafayette
+Texas City
 French Lick
+El Segundo
 Fort Knox
+Port Aransas
 Oak Grove
 Cape Coral
+Bonita Springs
 Port St. Lucie|port st lucie
 Palm Bay
 Punta Gorda
 Marco Island
 Sanibel Island|sanibel
 Amelia Island
+Live Oak
 Jekyll Island
 St. Simons Island|st simons
+Big Spring
+Crescent City
 Tybee Island
 Warner Robins
 Peachtree City
 Sandy Springs
+Bodega Bay
 Stone Mountain
 Mount Pleasant
 Isle of Palms
+Flagler Beach
 Folly Beach
+South Hill
+Mexico Beach
 Rock Hill
 Kitty Hawk
+Port St. Joe|port st joe
+Paso Robles
 Nags Head
 Kill Devil Hills
 Wrightsville Beach
+Morro Bay
 Carolina Beach
 Blowing Rock
 Banner Elk
 Elizabeth City
 Roanoke Rapids
+North Miami
 High Point
 Wake Forest
+Key Biscayne
 Holly Springs
+Coconut Grove
+Grass Valley
 Falls Church
 Colonial Heights
+Nevada City
+Jensen Beach
 Glen Allen
 Front Royal
+Hobe Sound
 Big Stone Gap
 Harpers Ferry
 White Sulphur Springs
+Dripping Springs
 Berkeley Springs
+El Centro
 Ellicott City
 Glen Burnie
+Merritt Island
 Upper Marlboro
 College Park
+North Port
 Havre de Grace
 Dewey Beach
 Cape Charles
+Boca Grande
 West Point
 Hyde Park
 Sleepy Hollow
+Yuba City
 Glens Falls
 Watkins Glen
 Seneca Falls
@@ -33863,73 +33968,114 @@ Shelter Island
 Atlantic Highlands
 Point Pleasant
 Seaside Heights
+San Leandro
+Lake Mary
 Mount Laurel
 Valley Forge
 New Hope
 Jim Thorpe
+Los Gatos
 Beaver Falls
 New Kensington
 Kennett Square
 Bryn Mawr
+Morgan Hill
 Upper Darby
 West Chester
+Dade City
 Blue Springs
+Safety Harbor
 Lee's Summit|lees summit
+Pacific Grove
 St. Joseph|st joseph
 St. Charles|st charles
 Poplar Bluff
+Pinellas Park
 Eureka Springs
+St. Pete Beach|st pete beach
 Siloam Springs
+Santa Ynez
 North Little Rock
 West Monroe
+Madeira Beach
 New Iberia
+Highland Springs
 Bay City
+Indian Rocks Beach
 Port Huron
+Agoura Hills
 Sterling Heights
 Auburn Hills
 Shaker Heights
+Lake Jackson
+Sherman Oaks
 Cuyahoga Falls
 Yellow Springs
+Van Nuys
 Chagrin Falls
+Longboat Key
 Put-in-Bay|put in bay
+Yorba Linda
+Yeehaw Junction
 Upper Arlington
 Grove City
+Two Egg
 North Platte
 Grand Island
 Red Cloud
 Junction City
+Aliso Viejo
 Medicine Lodge
+DeFuniak Springs|defuniak
 Devils Lake
+Laguna Niguel
+Cedar Hill
 West Fargo
 Belle Fourche
 Rock Springs
 Green River
+Gulf Breeze
 Jackson Hole
 Sun Valley
+La Mesa
 West Yellowstone
 Big Sky
 Miles City
+Imperial Beach
+Little Elm
 Virginia City
 Lake Oswego
 Cannon Beach
+The Colony|colony
 Friday Harbor
+High Springs
 Port Townsend
+Lake Elsinore
+New Market
 Moses Lake
 Mercer Island
 Bainbridge Island
+North Richland Hills
+Green Cove Springs
 Pearl City
+Orange Park
 North Pole
+Haltom City
 Dutch Harbor
+Chino Hills
 Santa Claus
 Truth or Consequences
+Lake Wales
 Elephant Butte
 Silver City
 Los Lunas
+Avon Park
 Rio Rancho
 North Las Vegas
 Paradise Valley
 Fountain Hills
 Apache Junction
+Moore Haven
 Oro Valley
 Show Low
 Cave Creek
@@ -33938,175 +34084,29 @@ Estes Park
 Steamboat Springs
 Glenwood Springs
 Pagosa Springs
+Hallandale Beach|hallandale
 Crested Butte
 Castle Rock
+Dania Beach|dania
+Round Top
 Wheat Ridge
 Commerce City
 Fort Morgan
 Canon City|cañon city
 Manitou Springs
+Van Horn
 Cripple Creek
+Coconut Creek
 Cedar City
 West Jordan
+Cutler Bay
+Red Bluff
 South Jordan
 American Fork
 Spanish Fork
+Big Pine Key
 Heber City
 Brigham City
-Short Pump
-South Hill
-Highland Springs
-Colonial Beach
-New Market
-The Woodlands|woodlands
-Grand Prairie
-League City
-San Angelo
-Cedar Park
-Del Rio
-Eagle Pass
-Flower Mound
-Missouri City
-Texas City
-Port Aransas
-Big Spring
-Dripping Springs
-Lake Jackson
-Cedar Hill
-Little Elm
-The Colony|colony
-North Richland Hills
-Haltom City
-Round Top
-Van Horn
-The Villages|villages
-Tarpon Springs
-Delray Beach|delray
-Deerfield Beach|deerfield
-Fort Pierce|pierce
-Port Charlotte
-Lake City
-Lehigh Acres
-Weeki Wachee
-Wesley Chapel|chapel
-Ormond Beach
-Jacksonville Beach
-Belle Glade
-Miami Gardens
-Palm Beach Gardens
-Lake Worth
-Riviera Beach
-Palm Harbor
-New Port Richey
-Spring Hill
-Altamonte Springs
-Winter Garden
-Haines City
-Apollo Beach
-Palm Coast
-Plant City
-Winter Haven|haven
-Coral Springs
-Pembroke Pines
-Boynton Beach
-Siesta Key
-Anna Maria Island|anna maria|maria
-New Smyrna Beach|new smyrna
-Ponte Vedra|ponte vedra beach
-Crystal River|river
-Cedar Key
-Everglades City
-Mount Dora
-Bonita Springs
-Live Oak
-Flagler Beach
-Mexico Beach
-Port St. Joe|port st joe
-North Miami
-Key Biscayne
-Coconut Grove
-Jensen Beach
-Hobe Sound
-Merritt Island
-North Port
-Boca Grande
-Lake Mary
-Dade City
-Safety Harbor
-Pinellas Park
-St. Pete Beach|st pete beach
-Treasure Island
-Madeira Beach
-Indian Rocks Beach
-Longboat Key
-Yeehaw Junction
-Two Egg
-DeFuniak Springs|defuniak
-Gulf Breeze
-High Springs
-Green Cove Springs
-Orange Park
-Lake Wales
-Avon Park
-Moore Haven
-Hallandale Beach|hallandale
-Dania Beach|dania
-Coconut Creek
-Cutler Bay
-Big Pine Key
-Newport Beach
-Huntington Beach
-Laguna Beach|laguna
-La Jolla
-Santa Ana
-Pismo Beach|pismo
-Big Sur
-Mammoth Lakes|mammoth
-Redondo Beach
-Manhattan Beach
-Hermosa Beach
-Culver City
-West Hollywood|weho
-Santa Clarita|valencia
-San Rafael
-San Mateo
-Moreno Valley
-Costa Mesa
-Garden Grove
-San Clemente
-Dana Point
-San Juan Capistrano
-Del Mar
-El Segundo
-St. Helena|st helena
-Crescent City
-Bodega Bay
-Paso Robles
-Santa Maria
-Grass Valley
-Nevada City
-Mount Shasta|shasta
-El Centro
-Twentynine Palms|29 palms
-Joshua Tree
-Yuba City
-San Leandro
-Los Gatos
-Morgan Hill
-Pacific Grove
-Morro Bay
-Santa Ynez
-Agoura Hills
-Sherman Oaks
-Van Nuys
-Yorba Linda
-Aliso Viejo
-Laguna Niguel
-La Mesa
-Imperial Beach
-Lake Elsinore
-Chino Hills
-Red Bluff
 """, """
 Chicago
 Houston
@@ -34348,6 +34348,7 @@ Parking lot
 _rare_turn('Name a drink that has no alcohol in it', FOOD, 'd_softdrinks', """
 Water
 Coke|coca-cola|coca cola|cola
+Aspen|aspen soda
 Milk
 Coffee
 Tea|hot tea
@@ -34368,13 +34369,17 @@ Milkshake|shake
 Soda|pop|soft drink
 Diet Coke
 Ginger ale
+Pepsi Zero|pepsi max|pepsi zero sugar
 Fanta|orange soda
+Diet Dr Pepper|dr pepper zero
 7UP|7 up|seven up
+Orbitz
 Red Bull|energy drink
 Monster
 Sparkling water|seltzer|club soda|la croix|lacroix
 Kool-Aid|kool aid
 Capri Sun
+Slice
 Juice|juice box|fruit juice
 Grape juice
 Cranberry juice
@@ -34383,17 +34388,23 @@ Tomato juice|v8
 Grapefruit juice
 Fruit punch|hawaiian punch|punch
 Powerade
+Wild Cherry Pepsi|cherry pepsi|pepsi wild cherry
 Vitaminwater|vitamin water
 Coconut water
+Code Red|mountain dew code red
 Almond milk
+Schweppes
 Oat milk
 Soy milk
+Sprite Zero
 Latte
 Cappuccino
 Espresso
+Mr. Pibb|mr pibb|pibb|pibb xtra
 Iced coffee|cold brew
 Frappuccino|frappe
 Mocha
+Malta
 Chai|chai latte|chai tea
 Green tea
 Matcha|matcha latte
@@ -34402,73 +34413,126 @@ Kombucha
 Bubble tea|boba|boba tea
 Slurpee|slushie|icee
 Shirley Temple
+Diet Mountain Dew|diet dew
 Arnold Palmer
+Cherry Dr Pepper|dr pepper cherry
+Kick
 Virgin pina colada|virgin piña colada
 Mocktail|virgin daiquiri|virgin mojito
+Mexican Coke
 Eggnog
 Apple cider|cider
+Caffeine Free Coke|caffeine free diet coke
 Horchata
+Sprite Cranberry
 Agua fresca|jamaica|agua de jamaica
 Limeade|cherry limeade
+Pepsi Blue
 Cream soda
 Tonic water
+Cherry 7UP
+Bubly
 Cherry Coke|cherry cola
 Vanilla Coke
 Coke Zero|coke zero sugar
+Strawberry soda
 Diet Pepsi
 Sierra Mist|starry
+Pineapple soda
 Mello Yello
 Sunkist
+Peach soda|peach fanta|peach nehi
 Crush
 A&W|a&w root beer
 Barq's|barqs
+Mountain Dew Voltage|voltage
 Mug|mug root beer
 Big Red
+Mountain Dew Live Wire|live wire|livewire
 Cheerwine
+Kickstart|mountain dew kickstart
 Moxie
+Solo
 RC Cola|rc
+Pitch Black|mountain dew pitch black
 Tab
 Fresca
+Dr Thunder
 Squirt
+Sam's Cola|sams cola|sams choice
 Jarritos
+Black cherry|black cherry soda
 Snapple
+Game Fuel
+Big K
 Arizona|arizona iced tea
 Lipton|brisk
+Hires
 Pure Leaf
+Sprecher
 Nestea
+Seagram's|seagrams|seagrams ginger ale
 Tang
+Virgil's|virgils
 Sunny D|sunny delight
 Hi-C
+Fever-Tree|fever tree
 Minute Maid
 Tropicana
+Orangina
 Ocean Spray
+Pepsi Free
+Pepsi One
+Dr Pepper Ten
+Mountain Dew White Out|white out
+Dr Pepper Cream Soda
+Pepsi Twist
+Pepsi Nitro|nitro pepsi
+Pepsi Mango
+Pepsi Throwback|pepsi real sugar
+Sprite Remix
+Mirinda
 Welch's|welchs
 Mott's|motts
+Manzanita Sol
 Juicy Juice
 Yoo-hoo|yoohoo
+Sidral Mundet|sidral
 Nesquik
+Red Rock
 Ovaltine
 Ensure
+Ting
 Pedialyte
 Body Armor|bodyarmor
+Cactus Cooler
 Prime
+Green River
 Celsius
 Rockstar
+Polar
 Bang
 5-hour Energy|5 hour energy
 Liquid I.V.|liquid iv
 Propel
+Stewart's|stewarts
 Smartwater|smart water
+Surge
 Dasani
 Aquafina
+Jones Soda|jones
 Evian
 Fiji|fiji water
+Faygo
 Perrier
 San Pellegrino|pellegrino
+Jolt|jolt cola
 Topo Chico
+IBC|ibc root beer
 Tap water
 Ice water
 Hot water with lemon|lemon water
+Crystal Pepsi
 Milk tea|thai tea|thai iced tea
 Vietnamese coffee
 Turkish coffee
@@ -34476,269 +34540,205 @@ Americano
 Macchiato
 Flat white
 Cortado
+Izze
 Decaf|decaf coffee
 Instant coffee
+Dr. Brown's|dr browns
 Yerba mate|mate
 Rooibos
+Zevia
 Earl Grey
+New Coke
 Oolong
 Black tea
+Sun Drop|sundrop
 White tea
 Jasmine tea
+Vernors
+Spark
 Lassi|mango lassi
+Shasta
 Kefir
 Buttermilk
+Grape soda
 Skim milk
 Strawberry milk
 Malted milk|malt
+Baja Blast
 Egg cream
 Italian soda
+Olipop
 Root beer float|float|coke float
 Orange Julius
+Poppi
 Frozen lemonade
 Protein shake
 Carrot juice
+Spindrift
+Ale-8-One|ale 8 one|ale 8
 Green juice|celery juice
 Wheatgrass|wheatgrass shot
+Nehi
+Waterloo
 Beet juice
 Pomegranate juice|pom
+Inca Kola|kola
 Prune juice
 Pear nectar|nectar|mango nectar
 Guava juice
 Passion fruit juice|pog
 Tamarind drink|tamarindo
+Bubble Up
 Sorrel
+Boylan
 Ginger beer
 Birch beer
+Dad's Root Beer|dads root beer|dads
 Sarsaparilla
 Ayran
+Frostie
 Barley tea
+NuGrape
 Yakult
 Calpico|calpis
+AHA
+Tahitian Treat
 Ramune
 Pocari Sweat
+Bundaberg
 Milo
 Horlicks
 Ribena
+Kickapoo
 Irn-Bru|irn bru
 Lucozade
+Coke Blak|coca cola blak
 Vimto
 Squash|orange squash
 Non-alcoholic beer|na beer|o'douls|odouls
+Josta
 Virgin Mary|virgin bloody mary
 Roy Rogers
+OK Soda
 Sparkling cider|martinelli's|martinellis
 Sparkling grape juice
-Butterbeer
-Pepsi Zero|pepsi max|pepsi zero sugar
-Diet Dr Pepper|dr pepper zero
-Wild Cherry Pepsi|cherry pepsi|pepsi wild cherry
-Code Red|mountain dew code red
-Schweppes
-Sprite Zero
-Mr. Pibb|mr pibb|pibb|pibb xtra
-Diet Mountain Dew|diet dew
-Cherry Dr Pepper|dr pepper cherry
-Mexican Coke
-Caffeine Free Coke|caffeine free diet coke
-Sprite Cranberry
-Pepsi Blue
-Cherry 7UP
-Strawberry soda
-Pineapple soda
-Peach soda|peach fanta|peach nehi
-Mountain Dew Voltage|voltage
-Mountain Dew Live Wire|live wire|livewire
-Kickstart|mountain dew kickstart
-Pitch Black|mountain dew pitch black
-Dr Thunder
-Sam's Cola|sams cola|sams choice
-Big K
-Hires
-Sprecher
-Virgil's|virgils
-Fever-Tree|fever tree
-Orangina
-Mirinda
-Manzanita Sol
-Sidral Mundet|sidral
-Malta
-Ting
-Cactus Cooler
-Green River
-Polar
-Surge
-Jones Soda|jones
-Faygo
-IBC|ibc root beer
-Stewart's|stewarts
-Crystal Pepsi
-Jolt|jolt cola
-Slice
-Izze
-Dr. Brown's|dr browns
-Zevia
-New Coke
-Sun Drop|sundrop
-Vernors
-Shasta
-Grape soda
-Baja Blast
-Olipop
-Poppi
-Ale-8-One|ale 8 one|ale 8
-Nehi
-Inca Kola|kola
-Bubble Up
-Boylan
-Dad's Root Beer|dads root beer|dads
-Frostie
-NuGrape
-Tahitian Treat
-Bundaberg
-Seagram's|seagrams|seagrams ginger ale
-Kickapoo
-Coke Blak|coca cola blak
-Sprite Remix
-Josta
-OK Soda
 Mist Twst
+Butterbeer
 Dr. Perky|dr perky
+Ski
+Hansen's|hansens
 Mountain Lightning
+Lemon-lime|lemon lime|lemon lime soda
+Nesbitt's|nesbitts
 Chek
+Canfield's|canfields|50 50
 Vess
+Jolly Good
+Dang!|dang
 Cott
+Wbc|goose island root beer
+Lift
+Thomas Kemper
 White Rock
+Maine Root
+Fitz's|fitzs
 Double Cola
+Red Cream Soda
 Grapico
+Dr. Enuf|dr enuf
+Dr. K|dr k
 Buffalo Rock
-Red Rock
+Big Shot
+Sangria Señorial
+Coco Rico
 Blenheim
+D&G|d and g|d and g kola champagne
+Bigga
 Northern Neck Ginger Ale|northern neck
+Pony Malta
+Tizer
 Foxon Park
+Dandelion and burdock
 Manhattan Special
+R. White's|r whites|r whites lemonade
+Bitter Lemon
 Cel-Ray|cel ray
+Chinotto
+Cedrata|tassoni
 Henry Weinhard's|henry weinhards
+Fritz-Kola|fritz kola
+Afri-Cola|afri cola
 Abita Root Beer|abita
+Spezi
 Sioux City
+Bionade
+Trocadero
 Culture Pop
+Faxe Kondi
+Mitsuya Cider
 United Sodas
+Milkis
 Thums Up
+Campa Cola
+Pakola
 Limca
+F&N|f and n
+Sarsi
 Lilt
+Royal Tru-Orange|royal tru orange|royal
+Kirks
+Passiona
 Mezzo Mix
+Iron Brew
+Grapetiser
 Almdudler
+Krest
 Club-Mate|club mate
+Bitter Kas|kas
+La Casera
 Rivella
+Humm
+Coca-Cola Starlight|coca cola starlight|starlight
 Kinnie
+Coca-Cola Spiced|coca cola spiced|coke spiced
+Coca-Cola Life|coca cola life|coke life
 Guarana Antarctica|guarana
+Citra
 Penafiel
+Major Melon
 Colombiana
 Postobon
+Kvass
 Materva
 Ironbeer
 Jupina
 Kola Champagne|champagne cola
-Chilsung Cider
-Melon soda
-L&P|l and p
-Stoney
-Sparletta
-Appletiser
-Julmust
-Tarhun|tarkhun
-Baikal
-Ski
-Hansen's|hansens
-Lemon-lime|lemon lime|lemon lime soda
-Black cherry|black cherry soda
-Nesbitt's|nesbitts
-Canfield's|canfields|50 50
-Jolly Good
-Dang!|dang
-Wbc|goose island root beer
-Thomas Kemper
-Maine Root
-Fitz's|fitzs
-Red Cream Soda
-Dr. Enuf|dr enuf
-Dr. K|dr k
-Big Shot
-Sangria Señorial
-Coco Rico
-D&G|d and g|d and g kola champagne
-Bigga
-Pony Malta
-Tizer
-Dandelion and burdock
-R. White's|r whites|r whites lemonade
-Rubicon
-Bitter Lemon
-Chinotto
-Cedrata|tassoni
-Fritz-Kola|fritz kola
-Afri-Cola|afri cola
-Spezi
-Bionade
-Trocadero
-Faxe Kondi
-Solo
-Kvass
-Mitsuya Cider
-Milkis
-Campa Cola
-Pakola
-F&N|f and n
-Sarsi
-Royal Tru-Orange|royal tru orange|royal
-Kirks
-Lift
-Passiona
-Iron Brew
-Grapetiser
-Krest
-Bitter Kas|kas
-La Casera
-Spindrift
-Bubly
-AHA
-Waterloo
-Humm
-Coca-Cola Starlight|coca cola starlight|starlight
-Coca-Cola Spiced|coca cola spiced|coke spiced
-Coca-Cola Life|coca cola life|coke life
-Citra
-Orbitz
-Mountain Dew White Out|white out
-Major Melon
-Spark
-Game Fuel
-Dr Pepper Cream Soda
-Dr Pepper Ten
-Pepsi Throwback|pepsi real sugar
-Pepsi Mango
-Pepsi Nitro|nitro pepsi
-Pepsi Twist
-Pepsi One
-Pepsi Free
 Diet Rite
 Diet 7UP
+Chilsung Cider
 dnL
 Like Cola
-Aspen|aspen soda
+Melon soda
 Teem
+L&P|l and p
 Upper 10
-Kick
 Rondo
+Stoney
 Quirst
 Wink
+Sparletta
 Delaware Punch
 Orange Cream Soda|orange creamsicle soda
+Appletiser
 Lime Soda
+Julmust
 Blue cream soda|blue raspberry soda|blue soda
 Cotton Candy Soda
+Tarhun|tarkhun
 Phosphate|cherry phosphate
 Dirty soda|dirty dr pepper
+Baikal
+Rubicon
 """, """
 Beer
 Wine
@@ -34852,6 +34852,7 @@ Niamh
 Nigella
 Ninette
 Nita
+Nicola
 Noa
 Noemi
 Nona
@@ -34870,12 +34871,11 @@ Nevin
 Newell
 Neymar
 Nikhil
+Nya
+Nadav
 Norwood
 Nunzio
 Nye
-Nicola
-Nya
-Nadav
 Nader
 Naila
 Nannie
@@ -35073,6 +35073,7 @@ Chris Duarte|duarte
 Chris Boucher|boucher
 Chris Kaman|kaman
 Chris Andersen|birdman|chris birdman andersen
+Christopher Newport|newport
 Chris Duhon|duhon
 Chris Wilcox|wilcox
 Chris Dudley
@@ -35101,6 +35102,7 @@ Chris Kreider|kreider
 Chris Eubank|eubank
 Chris Weidman|weidman
 Chris Leben|leben
+Chris D'Elia|chris delia|delia
 Chris Lytle|lytle
 Chris Algieri|algieri
 Chris Arreola|arreola
@@ -35157,6 +35159,7 @@ Chris Ware
 Chris Claremont|claremont
 Chris Bachalo
 Chris Metzen|metzen
+Christopher Kimball
 Chris Roberts
 Chris Sawyer
 Chris Avellone|avellone
@@ -35208,18 +35211,15 @@ Chris Crocker|leave britney alone
 Chris Klemens
 Chris Makepeace
 Christopher Castile
+Chris Eubanks|eubanks
 Christopher Massey
 Chris Bandi
-Chris Eubanks|eubanks
-Christopher Kimball
 Chris Morocco|morocco
 Chris Jansing|jansing
-Christopher Newport|newport
 Chris Sembroski|sembroski
 Chris Mortensen|mort|mortensen
 Chris Cuthbert|cuthbert
 Chris Schenkel|schenkel
-Chris D'Elia|chris delia|delia
 """, """
 Chris Griffin
 Christopher Robin
@@ -35257,8 +35257,10 @@ _rare_turn('Name a food or drink that starts with the letter B', FOOD, 'd_bfoods
 Bacon
 Bread
 Burger
+Bake|bakes
 Banana|bananas
 Burrito
+Brooklyn
 Butter
 Beans
 Beef
@@ -35271,9 +35273,12 @@ Beer
 Bourbon
 Barbecue|bbq
 Baked potato
+Boston cream|boston kreme|boston creme
 Baked beans|boston baked beans
 BLT
 Brisket
+Bulldog|corona rita|coronarita
+Broccoli cheddar|broccoli cheese
 Bratwurst|brat|brats
 Buffalo wings|buffalo chicken wings
 Banana bread
@@ -35300,6 +35305,7 @@ Biscuits and gravy
 Birthday cake
 Blueberry muffin|blueberry muffins
 Blueberry pie
+Bow tie|bowtie|farfalle|bow ties
 Blueberry pancakes
 Boba|bubble tea|boba tea
 Boiled eggs|boiled egg
@@ -35312,12 +35318,14 @@ Bass
 Beet|beets
 Berries|berry
 Bisque|lobster bisque
+Bismarck
 Black-eyed peas|black eyed peas
 Blue cheese|bleu cheese
 Bok choy
 Bolognese|spaghetti bolognese
 Borscht
 Bouillabaisse
+Blizzard|dq blizzard
 Brie
 Bruschetta
 Bulgogi
@@ -35330,23 +35338,30 @@ Bean dip
 Bean burrito
 Beignet|beignets
 Bibimbap
+Beef bourguignon|boeuf bourguignon|beef burgundy
 Biryani
 Biscotti
 Black coffee
 Black tea
 Black Forest cake
+Breve
 Blondie|blondies
 Blintz|blintzes
 Bao|bao bun|bao buns
 Banh mi|bánh mì
+Black Raspberry
 Baba ganoush|baba ghanoush
 Babka
 Baked ziti
 Baked Alaska
 Bananas Foster
+Buttermilk pie
 Barley
+Boneless spare ribs|spare ribs|ribs
 Bay leaf|bay leaves
+Blue cheese dressing
 Bean sprouts
+Bigelow
 Bear claw
 Bearnaise|béarnaise
 Bechamel|béchamel
@@ -35357,8 +35372,11 @@ Blood orange
 Bloomin' Onion|blooming onion
 Blue crab
 Boiled peanuts
+Butterscotch pie
+Brisk
 Bon bons|bonbons
 Boston cream pie|boston cream donut
+Bang bang shrimp
 Bouillon|broth
 Boysenberry
 Bran muffin|bran|bran flakes
@@ -35366,16 +35384,23 @@ Branzino
 Bread pudding
 Bread and butter pickles
 Breadfruit
+Brut
 Brown rice
+Bombay Sapphire|bombay
 Brown sugar
 Brunswick stew
+Black and white|black and white cookie|half moon
 Bubble gum|bubblegum
+Black walnut
+Blush
 Buckwheat
 Buffalo chicken dip
+Bulleit
 Buffalo chicken sandwich|buffalo chicken
 Bun|buns
 Burrata
 Butter chicken
+Black bottom pie
 Butter pecan|butter pecan ice cream
 Buttered noodles
 Buttered popcorn
@@ -35393,71 +35418,143 @@ Bacardi
 Baileys|bailey's
 Bubly
 Barq's|barqs
+Beaujolais
 Big Red
 Blue Bell
+Bhindi masala|okra
 Ben & Jerry's|ben and jerrys
 Breyers
 Bagel Bites
 Boursin
+Barry's|barrys
+Baingan bharta
 Babybel
 Burgundy
 Barolo
+Banana nut muffin
 Bordeaux
 Black Russian
 Blue Hawaiian|blue hawaii
 Boilermaker
 Bahama Mama
 B-52
+Boxed wine|box wine|franzia
 Bee's Knees|bees knees
 Boulevardier
+Biscoff
+Blonde roast
+Buffalo Trace
 Bamboo shoots
+Beef noodle|beef noodle soup
 Bitter melon
 Broccolini
 Broccoli rabe
 Butter beans
 Butter lettuce|bibb lettuce
 Banana pepper|banana peppers
+Butter naan
 Banana pudding
 Banana cream pie
 Barbacoa
 Birria|birria tacos
 Bolillo
 Bunuelos|buñuelos
+Baobab
 Brazil nuts
 Bubble and squeak
 Bangers and mash|bangers
 Bakewell tart
 Battenberg|battenberg cake
 Bhaji
+Breakfast blend
+Belvedere
 Bento|bento box
 Bonito
 Bluefish
 Bluefin tuna
 Barramundi
+Bomboloni|bombolone
 Barracuda
 Bagel and lox|bagel with cream cheese
 Bacon bits
+Blue Mountain|jamaican blue mountain
 Baked chicken
+Berliner
+Bacon Ranch|chicken bacon ranch
+Bread cheese|juustoleipa
+Bread and butter pudding
+Banana ketchup
+Banana Nut
+Butter almond
+Butter pie
+Broccoli casserole|broccoli rice casserole
+Bagel sandwich|bagel with lox|lox and bagel
+Blueberry Cheesecake
+Blueberry tea
+Bourbon biscuit
+Barbecue Shrimp|bbq shrimp|new orleans bbq shrimp
+Bourbon pecan
+Blueberry danish
+Brisket flat
+Brisket point
+Biscuit sandwich|chicken biscuit|sausage biscuit|ham biscuit
+Blueberry cake|blueberry buckle
+Butter pecan cake
+Butter brickle
+Blackberry cobbler
+Butter Burger|butterburger
+Butter sandwich|bread and butter
+Butter tea
+Banana milk|korean banana milk
+Banana Sandwich|banana and mayo
+Bacon and egg pie
+Bacon-wrapped scallops|bacon wrapped scallops|scallops wrapped in bacon
+Bacon-wrapped dates|bacon wrapped dates|dates
+Bacon butty|bacon sandwich
+Bacon Jam
+Birthday Cake Donut
 Baked ham
+Bow tie doughnut
+Braciole
 Baked mac and cheese
 Balsamic vinegar|balsamic
 Bamba
+Basil Smash|gin basil smash
+Basil fried rice
+Bresaola
 Banana chips
+Bavette
 Bananas and cream|banana smoothie
+Bourekas
 Bar nuts
+Black-Eyed Susan|black eyed susan
 Barbecue chips|bbq chips
 Batter
+Bay Breeze
+Buttermilk bar
+Butterscotch cookie
+Brioche Feuilletée
 Bavarian cream
 Bean soup|black bean soup
+Burnett's|burnetts
 Beef broth
+Black Forest ham
 Beef ribs
 Beef tacos|beef taco
 Beef tips
 Beer cheese
+Banh mi style|pickled carrots and daikon|pickled daikon
+Breakfast tea
 Beer brats
 Beer-battered fish|beer battered fish
 Beet salad
+Barley soup
+Barley bread
+Barley tea|boricha
+Bell's|bells
+Beef cheeks|cheek
 Belgian waffle|belgian waffles
+Bison Sausage
 Berry smoothie
 Bierock
 Bigos
@@ -35465,30 +35562,43 @@ Bird's nest soup
 Bitter lemon
 Black bean burger
 Black cherry soda|black cherry
+Baby Carrots
+Boysenberry pie
 Black licorice
 Black olives
 Black pepper
+Brunello|brunello di montalcino
 Blackened catfish|blackened chicken
+Brown sugar milk tea|brown sugar boba|tiger milk tea
 Blanched almonds
 Blue corn chips|blue corn tortillas
 Blue raspberry slushie|blue raspberry
+Buckwheat tea|soba cha
 Blueberry bagel
 Blueberry cobbler
 Blueberry jam
 Boiled potatoes
 Boiled shrimp
+Basil Hayden|basil haydens
 Bone broth
 Bone-in ribeye|bone in ribeye
+Baked sweet potato|sweet potato
 Boneless wings
+Banoffee pie|banoffee
 Borlotti beans
+Banchan|side dishes
+Bottled frappuccino
 Boston butt
 Boston lettuce
 Bottled water
 Boudin
 Bourbon chicken
+Beluga
 Braised short ribs|braised beef
 Brandy Alexander
+Blueberry scone
 Bread bowl
+Big Mac sauce|special sauce|secret sauce
 Breaded chicken
 Breakfast casserole
 Breakfast pizza
@@ -35499,6 +35609,7 @@ Broccoli salad
 Brown gravy
 Brown butter
 Brown bread
+Bistecca alla Fiorentina|fiorentina|bistecca
 Bubble waffle
 Bucatini
 Buckeyes
@@ -35510,436 +35621,325 @@ Burrito bowl
 Butter cookies
 Butter tart|butter tarts
 Buttercream|buttercream frosting
+Buttery nipple
 Butterfly shrimp
 Buttermilk biscuits
 Buttermilk pancakes
 Butterscotch pudding
 Button mushrooms
-Brick cheese|brick
-Butterkäse
-Bread cheese|juustoleipa
-Bel Paese
 Brillat-Savarin|brillat savarin
+Biltong
+Baby Guinness
+Black pepper chicken
 Bleu d'Auvergne|bleu dauvergne
-Beaufort
+Beer nuts
 Baby Swiss
+Buri
 Bocconcini
 Buffalo mozzarella|mozzarella di bufala
 Bryndza
+Beef on weck
+Beijing beef
+Barbera
 Beyaz Peynir
-Bow tie|bowtie|farfalle|bow ties
-Bigoli
-Busiate
-Bavette
-Baby corn
+Black and Tan
+Bun bo Hue
 Beet greens
 Burdock|gobo
+Bockwurst
 Beefsteak Tomato
-Baby Carrots
 Button mushroom|white mushroom
-Berbere
-Baharat
-Borage
+Bean pie
+Black bean
 Blackening Seasoning|blackened seasoning
+Bun cha
 Black Cardamom
 Black Salt|kala namak
 Bouquet garni
-Bergamot
-Bilberry
-Buddha's hand|buddhas hand
+Blade steak|seven bone roast|7 bone roast|seven bone
+Brick cheese|brick
+Bulletproof coffee|butter coffee
 Bartlett pear|bartlett
 Bosc
+Banh xeo|vietnamese crepe|vietnamese pancake
 Bing cherry|bing
-Baobab
 Barberry
 Baby Banana
-Black Raspberry
 Black mission fig|mission fig
+Bialy
 Black sapote|chocolate pudding fruit
 Bael|wood apple
+Bergamot
 Ber
-Beef on weck
-Bacon butty|bacon sandwich
-Biscuit sandwich|chicken biscuit|sausage biscuit|ham biscuit
-Bagel sandwich|bagel with lox|lox and bagel
-Bocadillo
 Bombay sandwich
+Bagna cauda
 Bifana
-Banana Sandwich|banana and mayo
+Bigoli
 BBQ sandwich|barbecue sandwich|chopped bbq
-Butter sandwich|bread and butter
-Butter Burger|butterburger
 Broodje Kroket|kroket sandwich
 Blta
-Bialy
-Beer bread
-Brötchen
-Bannock
-Barmbrack
-Bara brith
-Barbari
 Bap
 Bloomer
-Boxty
 Bauernbrot
 Bâtard
 Bazlama
 Bhatura
+Bingsu
 Bhakri
 Bammy
-Bake|bakes
+Barbaresco
 Broa
 Bolo do caco
 Borodinsky|borodinsky bread
 Black bread|russian black bread
 Baursak|boortsog
-Barley bread
-Broccoli cheddar|broccoli cheese
-Beef noodle|beef noodle soup
-Black bean
-Booyah
-Bun bo Hue
 Bulalo
+Basturma|pastirma
 Bakso
 Bún riêu
-Boat noodles
 Beet Soup
+Blackened redfish|blackened fish|redfish
 Bob chorba
+Bilberry
 Barszcz
+Boston roll
 Burgoo
-Barley soup
+Bushmills
 Bak kut teh
-Black and white|black and white cookie|half moon
-Biscoff
-Brookie|brownie cookie
-Bourbon biscuit
-Benne wafers
+Bundaberg|bundy
 Biscochitos|bizcochitos
-Butterscotch cookie
 Breakfast cookie
-Butterscotch pie
-Black bottom pie
-Banoffee pie|banoffee
-Bean pie
-Boysenberry pie
-Bacon and egg pie
-Butter pie
-Burek|borek
-Bob Andy pie
 Buko|buko pie
-Bourbon pecan
 Bridie|forfar bridie
 Beef pot pie
 Black bottom
-Blueberry cake|blueberry buckle
-Butter pecan cake
-Blackout cake|brooklyn blackout cake
-Basque cheesecake
-Bee sting cake|bienenstich
-Baumkuchen
-Basbousa
-Bolo de rolo
+Boat noodles
 Bolo De Cenoura
+Blackout cake|brooklyn blackout cake
 Bibingka
 Brazo de Mercedes
 Bird's milk cake|birds milk cake|ptichye moloko
+Boerewors
 Blotkake|bl tkake
 Boterkoek|dutch butter cake
 Butterfly cake
+Bramble
+Bhel puri
 Burnt sugar cake
-Boston cream|boston kreme|boston creme
-Banana nut muffin
-Bomboloni|bombolone
-Berliner
-Blueberry scone
-Buttermilk bar
-Bismarck
-Bow tie doughnut
-Butterhorn
-BeaverTail|beaver tail|beavertails
-Birthday Cake Donut
 Baked Donut
+Brookie|brownie cookie
 Belgian bun
-Blueberry danish
+Blanquette de veau|blanquette
 Balushahi|badusha
-Brioche Feuilletée
+Beer bread
 Bostock
 Bougatsa
-Bingsu
-Brigadeiro
-Blizzard|dq blizzard
-Barfi|burfi
 Bastani
-Bread and butter pudding
 Blancmange
 Bionico
 Black cake
 Bark|peppermint bark
+Baked brie
 Baked apple|baked apples
-Buttermilk pie
+Baby corn
 Bubur cha cha
+Bone marrow|roasted bone marrow
+Butterkäse
+Bhuna
 Black sesame soup
-Bang bang shrimp
-Blackened redfish|blackened fish|redfish
+Beaufort
 Barnacles|percebes
 Bay scallops|sea scallops
-Bacon-wrapped scallops|bacon wrapped scallops|scallops wrapped in bacon
 Brandade
 Baby Octopus
+Balti
 Bottarga
 Black pepper crab
 Buffalo fish|buffalo
 Bluegill|bream|panfish
 Black sea bass
-Boston roll
-Beef teriyaki
+Baccala
 Black dragon roll
-Buri
 Baked Scallop Roll|baked roll
-Boneless spare ribs|spare ribs|ribs
-Black pepper chicken
-Beijing beef
-Buddha's delight|buddhas delight|mixed vegetables
-Beef with snow peas
+Black sesame
+Basque cheesecake
 Biang biang noodles
 Bang bang chicken
-Bhindi masala|okra
-Baingan bharta
-Butter naan
-Bhel puri
-Bhuna
-Balti
+Beefeater
 Bisi bele bath
 Boti kebab
 Bhuna gosht|gosht
+Buddha's delight|buddhas delight|mixed vegetables
 Bonda
 Boondi Raita|cucumber raita
-Blackberry cobbler
+Brodetto
 Baked spaghetti|spaghetti
-Barbecue Shrimp|bbq shrimp|new orleans bbq shrimp
 Benedictine
-Bastilla|pastilla|bstilla
 Barg
-Batata harra
 Bamia|okra stew
+Beef teriyaki
 Bissara
+Bandol
 Brik|brick a loeuf
-Banchan|side dishes
-Bun cha
-Banh xeo|vietnamese crepe|vietnamese pancake
-Bossam
-Banh cuon
-Banh bao
+Bicerin
+Bierwurst
 Bua loy
+Berbere
+Blue Lagoon
 Bindaetteok|mung bean pancake
 Bungeoppang|fish shaped pastry
 Bokkeumbap
-Banana milk|korean banana milk
-Barley tea|boricha
+Busiate
 Banh canh
+Baharat
 Banh beo
 Banh bot loc
+Buddha's hand|buddhas hand
+Brötchen
 Banh khot
 Banh chung
 Bo la lot
 Banh flan
 Bia hoi
-Basil fried rice
-Beef bourguignon|boeuf bourguignon|beef burgundy
-Blanquette de veau|blanquette
-Beurre blanc
+Ball tip
 Baeckeoffe
+Beef carpaccio|carpaccio
 Baba au rhum|rum baba
+Bossam
 Bêtise De Cambrai
+Blanton's|blantons
 Bordelaise
+Barfi|burfi
 Bourride
 Bistec|bistec ranchero
 Boing
-Bay Breeze
-Buttery nipple
-Baby Guinness
-Black and Tan
-Bramble
-Blue Lagoon
-Between the Sheets
-Blood and Sand
-Bloody Maria
-Bushwacker
 Blue Motorcycle
+Beurre blanc
 Boston Sour
 Bijou
 Bobby Burns
-Brooklyn
+Bocadillo
+Between the Sheets
 Bronx
+Blini and caviar|caviar
 Brown Derby
+Beef bacon
 Black Velvet
-Bulldog|corona rita|coronarita
+Brasato al Barolo|brasato
 Batanga
 Batida
-Black-Eyed Susan|black eyed susan
+Bannock
 Belmont Jewel
+Bollito misto
 Bucks Fizz
 Breakfast Martini
 Bikini Martini|bikini tini
+Butterhorn
+Blood and Sand
 Blue Kamikaze
 Bailey's and Coffee|baileys and coffee
-Basil Smash|gin basil smash
-Brut
-Blush
-Beaujolais
-Boxed wine|box wine|franzia
-Brunello|brunello di montalcino
-Barbera
-Barbaresco
-Bandol
-Blaufrankisch
-Bonarda
-Baco Noir
 Bordeaux Blend
 Blanc de blancs
+Barmbrack
 Blanc de noirs
+Beef with snow peas
+Bee sting cake|bienenstich
 Banyuls
+Blaufrankisch
+Burek|borek
 Brachetto|brachetto dacqui
+Baumkuchen
 Bergerac
+Bara brith
 Boone's Farm|boones farm
 Beerenauslese
-Bombay Sapphire|bombay
-Bulleit
-Buffalo Trace
-Belvedere
-Burnett's|burnetts
-Basil Hayden|basil haydens
-Bushmills
-Beefeater
-Blanton's|blantons
+BeaverTail|beaver tail|beavertails
 The Botanist|botanist
 Booker's|bookers
+Butifarra
 Balvenie
 Bowmore
 Ballantine's|ballantines
 Buchanan's|buchanans
-Bell's|bells
-Bundaberg|bundy
 Brugal
+Boudin balls
 Barceló
 Bumbu
 Blue Chair Bay
 Barsol
-Beluga
+Bonarda
 Barton
 Bols
 Becherovka
 Brennivín
 Baijiu|moutai|maotai|kweichow moutai
+Boxty
 Benchmark
 Belle Meade
 Balcones
 Brother's Bond|brothers bond
 Bozal
-Bigelow
-Brisk
-Breakfast tea
-Butter tea
-Barry's|barrys
-Buckwheat tea|soba cha
-Bancha
 Brooke Bond
+Baseball steak|baseball cut
 Butterfly pea|butterfly pea flower|blue tea
-Brown sugar milk tea|brown sugar boba|tiger milk tea
-Blueberry tea
+Brown sauce|hp sauce
+Barbari
 Builder's tea|builders tea
+Borage
 Biluochun|bi luo chun
-Breve
-Blonde roast
-Breakfast blend
-Bottled frappuccino
-Bulletproof coffee|butter coffee
-Bicerin
-Blue Mountain|jamaican blue mountain
-Bica
-Black eye
+Basbousa
+Banh cuon
 Babyccino
 Blonde latte|blonde espresso
 Blended coffee|ice blended|coffee frappe
+Bica
 Barraquito|zaperoco
-Beef cheeks|cheek
-Blade steak|seven bone roast|7 bone roast|seven bone
-Brisket point
-Brisket flat
-Ball tip
-Baseball steak|baseball cut
 Bottom sirloin
+Baba al rum|baba
+Booyah
+Banh bao
 Boneless short ribs
-Beef bacon
-Bresaola
-Biltong
-Bistecca alla Fiorentina|fiorentina|bistecca
+Bombay potatoes
 Bife de chorizo
+Bloody Maria
 Beef chuck roll|chuck roll
 Braising steak|stewing steak
-Black Forest ham
-Bockwurst
-Basturma|pastirma
-Boerewors
-Bierwurst
-Butifarra
 Boiled ham
+Bancha
+Black eye
 Beef bologna
 Beef summer sausage
-Bison Sausage
+Batata harra
+Brigadeiro
 Ball Park|ball park franks
 Beer brat
-Braciole
-Bagna cauda
-Baccala
-Brodetto
-Brasato al Barolo|brasato
-Bollito misto
-Baba al rum|baba
-Baci di dama
-Bonet
 Bottarga pasta|spaghetti alla bottarga
 Budino
-Beer nuts
-Baked brie
-Bacon-wrapped dates|bacon wrapped dates|dates
-Beef carpaccio|carpaccio
-Bone marrow|roasted bone marrow
-Blini and caviar|caviar
-Boudin balls
+Bel Paese
+Benne wafers
 Buffalo Shrimp
+Bastilla|pastilla|bstilla
 Blini|blinis and caviar
-Baked sweet potato|sweet potato
-Bombay potatoes
 Batata vada|vada pav
+Baci di dama
 Bratkartoffeln|german fried potatoes
 Bramboráky
-Butter brickle
-Black walnut
-Black sesame
+Bushwacker
 Bacio
-Banana Nut
-Blueberry Cheesecake
-Butter almond
+Bonet
 Burnt sugar|burnt caramel|creme brulee
-Bourekas
+Bolo de rolo
 Bircher muesli
 Breakfast bowl
 Breakfast Crunchwrap
-Big Mac sauce|special sauce|secret sauce
-Brown sauce|hp sauce
-Banana ketchup
 Black vinegar
 Branston Pickle|branston
-Bacon Jam
 Browning Sauce
-Bacon Ranch|chicken bacon ranch
+Baco Noir
 Black Truffle|white truffle
+Bob Andy pie
 Baby Spinach
-Blue cheese dressing
 Black Bean Salsa
-Banh mi style|pickled carrots and daikon|pickled daikon
-Broccoli casserole|broccoli rice casserole
 """, """
 Pizza
 Pasta
@@ -36510,11 +36510,29 @@ Pepper
 Petal
 Patrice
 Paloma
+Paulo
+Posy
+Padraig
+Page
 Paola
+Paquita
+Paresh
+Pascale
+Paulie
 Pavel
+Pavlos
+Peder
+Pelham
 Per
 Petey
+Petros
+Phaedra
+Phelan
+Philippe
 Philo
+Piero
+Pieter
+Pip
 Phinn
 Pierson|pearson
 Pilot
@@ -36525,8 +36543,11 @@ Purnell
 Parth
 Puneet
 Pooja
+Praveen
 Preeti|preethi
 Priyanka
+Prosper
+Prue
 Purvi
 Palesa
 Paityn
@@ -36538,27 +36559,6 @@ Peony
 Pleasance
 Plum
 Prairie
-Paulo
-Posy
-Padraig
-Page
-Paquita
-Paresh
-Pascale
-Paulie
-Pavlos
-Peder
-Pelham
-Petros
-Phaedra
-Phelan
-Philippe
-Piero
-Pieter
-Pip
-Praveen
-Prosper
-Prue
 Purnima
 Paxtyn
 Perrin
@@ -36955,6 +36955,9 @@ Rumi
 Omar Khayyam
 Avicenna|ibn sina
 Ibn Battuta
+Abraham Woodhull|woodhull|culper
+Abraham Baldwin|baldwin
+Abraham Clark
 Harun al-Rashid
 Suleiman the Magnificent|suleiman
 Tamerlane|timur
@@ -37286,7 +37289,6 @@ James Smith
 John Morton
 Francis Hopkinson|hopkinson
 John Hart
-Abraham Clark
 Richard Stockton|stockton
 Lewis Morris
 Philip Livingston|livingston
@@ -37322,7 +37324,6 @@ Richard Dobbs Spaight|spaight
 Hugh Williamson
 Pierce Butler
 William Few
-Abraham Baldwin|baldwin
 Luther Martin
 John Trumbull|trumbull
 Jonathan Trumbull
@@ -37335,7 +37336,6 @@ Esek Hopkins
 Joshua Barney
 David Bushnell|bushnell
 Benjamin Tallmadge|tallmadge
-Abraham Woodhull|woodhull|culper
 Robert Townsend
 Anna Strong
 Caleb Brewster
@@ -38009,6 +38009,7 @@ The Borrowers|borrowers
 Mary Poppins
 Doctor Dolittle|dr. dolittle|dr dolittle
 The Jungle Book|jungle book
+Where the Sidewalk Ends
 Just So Stories
 Pinocchio|the adventures of pinocchio
 Bambi
@@ -38231,6 +38232,7 @@ Giggle, Giggle, Quack
 Bear Snores On
 The Napping House|napping house
 King Bidgood's in the Bathtub
+Bark, George|bark george
 Tacky the Penguin
 Officer Buckle and Gloria
 No, David!|no david
@@ -38335,6 +38337,7 @@ The School for Good and Evil|school for good and evil
 The Land of Stories|land of stories
 Spy School
 The 39 Clues|39 clues
+Owl Babies
 Ranger's Apprentice|rangers apprentice
 Guardians of Ga'Hoole|guardians of ga hoole
 Deltora Quest
@@ -38345,23 +38348,20 @@ Charlie Bone|children of the red king
 The Sisters Grimm|sisters grimm
 Whatever After
 The Never Girls
+On the Night You Were Born
 Magic Kitten
 Puppy Place
 Pony Pals
 The Saddle Club|saddle club
+The Wonderful Things You Will Be|wonderful things you will be
 American Girl|american girl books
 Dear America
 Little Golden Books|little golden book
 Step into Reading
 Bob Books
+I Love You to the Moon and Back
 Dick and Jane|fun with dick and jane
 Highlights|highlights magazine
-Where the Sidewalk Ends
-Bark, George|bark george
-Owl Babies
-On the Night You Were Born
-The Wonderful Things You Will Be|wonderful things you will be
-I Love You to the Moon and Back
 """, """
 The Great Gatsby
 1984
@@ -38946,6 +38946,7 @@ Black panther
 Black rhino|black rhinoceros
 Bush Dog
 Bush elephant|african bush elephant
+Boxelder bug
 Bushbuck
 Brown hyena
 Brown trout
@@ -39064,7 +39065,6 @@ Black caiman
 Brown anole
 Bengal Monitor
 Beauty snake
-Boxelder bug
 Blue morpho|morpho
 Buckeye butterfly|buckeye
 Birdwing
@@ -39119,6 +39119,7 @@ Milk
 Meatloaf
 Milkshake
 Muffin|muffins
+Maple|maple cream|maple syrup pie|sugar pie|tarte au sucre
 Mushrooms|mushroom
 Mustard
 Mayonnaise|mayo
@@ -39130,6 +39131,7 @@ M&M's|m&ms|m and ms
 Margarita
 Martini
 Mimosa
+Malibu
 Mojito
 Mocha
 Maple syrup
@@ -39148,10 +39150,12 @@ Mahi-mahi|mahi mahi
 Mackerel
 Mussels
 Mutton
+McCafe
 Mortadella
 Manicotti
 Moussaka
 Masala|masala chai
+Moose Tracks
 Mole|mole sauce
 Menudo
 Migas
@@ -39173,15 +39177,18 @@ Mello Yello
 Minute Maid
 Monster|monster energy
 Mug root beer|mug
+Mixed berry pie|mixed berry|berry
 Miller Lite|miller
 Michelob|michelob ultra
 Modelo
 Merlot
+Maker's Mark|makers mark
 Malbec
 Moscato
 Mead
 Mezcal
 Mai tai
+Milano
 Manhattan
 Moscow mule
 Mint julep
@@ -39193,9 +39200,11 @@ Mate
 Milk tea
 Mineral water
 Mulled wine
+Multigrain
 Malt liquor
 Macadamia nuts|macadamia
 Mandarin orange|mandarin|mandarin oranges
+Mallorca
 Mulberry|mulberries
 Mangosteen
 Mung beans
@@ -39205,6 +39214,7 @@ Mixed nuts
 Mesclun
 Marjoram
 Mace
+Mrs. Fields|mrs fields
 Margarine
 Mascarpone
 Manchego
@@ -39218,15 +39228,20 @@ Maple bar|maple donut
 Meringue|meringue pie
 Mille-feuille|mille feuille
 Mince pie|mincemeat pie|mincemeat
+MSG|accent
 Mississippi mud pie|mud pie
 Mochi
 Monkey bread
 Mooncake|moon cake
+Matar paneer|mutter paneer|mutter
 Muesli
 Malt-O-Meal|malt o meal
 Mini-Wheats|mini wheats
+Monster cookie
 McNuggets|mcnugget
+Mocha cake
 McFlurry
+Maple bacon doughnut
 McMuffin
 McRib
 McChicken
@@ -39240,6 +39255,7 @@ Margherita pizza|margherita
 Mexican pizza
 Mexican rice
 Mexican street corn
+Magic
 Mongolian beef
 Moo shu pork|mu shu pork|moo shu
 Mapo tofu
@@ -39248,31 +39264,63 @@ Mee goreng|mie goreng
 Momos|momo
 Mulligatawny
 Madras curry|madras
+Muscadine|scuppernong
 Malai kofta
 Mango lassi
+Maple walnut
 Mango sticky rice
 Mango salsa
 Maki|maki roll
 Miso ramen
 Musubi
 Mofongo
+Medium roast
+Mississippi mud cake
 Mangu
 Medianoche
 Milanesa
+Maple cream pie|maple pie
 Morcilla
 Merguez
 Meze|mezze
 Mujadara
 Manakish
+Millionaire pie
 Maqluba
 Mansaf
 Moules frites|moules
+Mont Blanc
+Michelada
 Mash
 Mushy peas
+Meatloaf sandwich
 Marmite
+Maple sausage
+Mustard sauce|carolina gold
+Mayonnaise cake
+Mango tea
+Melon Ball
+Marshmallow root
+Margarita pie
+Mango Ice Cream
+Malibu Bay Breeze|malibu and pineapple
+Mocha pie
+Mango Shake
+Mozzarella in carrozza
+Mango cake
+Mango pomelo sago|mango sago
+Mango pudding
+Mango pie
+Maple scone|maple oat scone
+Maple Cookie|maple leaf cookie|maple creme
+Maple cake
+Mushroom barley
 Marmalade
+Miracle Whip
 Malt vinegar
 Maraschino cherries|maraschino cherry
+Masala Papad
+Masala Omelette
 Marzipan
 Meat sauce
 Mushroom soup
@@ -39282,18 +39330,33 @@ Macaroni salad|mac salad
 Maple bacon
 Mexican hot chocolate
 Milk chocolate
+Manhattan clam chowder|manhattan chowder
 Mint chocolate chip|mint chocolate chip ice cream|mint chip
+Montezuma
 Mint tea
 Mixed berries
 Mixed greens
 Monkfish
+Merlot steak
 Mullet
+Moscato d'Asti|moscato dasti
+Mezcal Negroni
+Milano salami|salame milano
+Mezcal Mule
+Mezcal Margarita|mezcalita
 Marlin
+Madeira cake
+Matcha cake
+Mafaldine|mafalda
 Moose
 Mango juice
 Mac and cheese bites
+Mandarin orange cake|pig pickin cake
+Milo's|milos
+Mulberry pie
 Macchiato
 Mocha Frappuccino|mocha frappe
+Matbucha
 Malted waffle|malted waffles
 Maple candy
 Maple cookies
@@ -39301,25 +39364,34 @@ Marble cheesecake
 Marinated chicken|marinated steak
 Marshmallow fluff|fluff
 Mashed sweet potatoes
+Matzo ball
 Matzo brei
 Meat and potatoes
 Meatball soup
 Melon balls
+Mochi doughnut|mochi donut
+Mochi cake|butter mochi
 Melba toast
 Mexican coke|mexican coca-cola
 Microgreens
 Milk bread
 Millet
+Mesquite turkey
 Mini pizzas|mini pizza
 Mini corn dogs
 Mint sauce|mint jelly
+Mushroom coffee
 Mixed grill
 Mocktail
+Mississippi mud
 Montreal Smoked Meat
 Montreal bagel
 Moo goo gai pan
+Miami Vice
+Margaritaville
 Morel mushrooms|morels
 Mostaccioli
+Maple latte
 Mountain oysters
 Mozzarella salad|mozzarella and tomato
 Muffin top|muffin tops
@@ -39338,321 +39410,249 @@ Marrow|marrow bones
 Masa
 Mayo ketchup
 Medjool dates
+Mezzelune|mezzaluna
 Membrillo
+Mettwurst
 Mentaiko
 Milk stout
 Mirin
 Mizuna
 Mojo|mojo pork
+Macallan
 Montepulciano
 Mourvedre|mourvèdre
 Muscadet
 Muscat
 Muskmelon
 Mutton biryani
-Morbier
-Mimolette
-Maytag blue
-Mahón
 Maasdam
 Montasio
 Murcia Al Vino|drunken goat
+Minute steak
 Mizithra|myzithra
 Manouri
 Mild Cheddar
 Marble cheese|marble cheddar|marble
 Maroilles
-Mafaldine|mafalda
-Mezzelune|mezzaluna
-Maltagliati
-Mezze penne
-Mezzi rigatoni
-Malloreddus
 Maccheroni|maccheroncelli
 Mezze maniche
 Mei Fun|rice vermicelli
+Marionberry pie
+Marionberry
 Mâche|lambs lettuce
+Mumbo sauce|mambo sauce
 Moringa|drumstick
+Machaca
 Methi|fenugreek leaves
-MSG|accent
-Makrut lime leaves|kaffir lime leaves|lime leaves
-Mahlab
+Mazagran
 Mexican oregano
 Mixed spice
+Maltagliati
 Mulling spices
 Mrs. Dash|mrs dash|dash
-Muscadine|scuppernong
-Marionberry
-Medlar
-Miracle fruit|miracle berry
-Meyer lemon
-Makrut lime|kaffir lime
-Mirabelle
-Mayhaw
 McIntosh
+Morning bun
 Marula
 Medjool date|medjool
+Mantou
 Maqui|maqui berry
+Mexican Mule
 Mamoncillo|spanish lime|quenepa
 Monstera|monstera deliciosa
-Meatloaf sandwich
-Mayo sandwich|mayonnaise sandwich
-Mother-in-law|mother in law
 Manwich
 Melt
 Mitraillette
-Multigrain
-Mantou
-Malawach
-Melonpan|melon pan
 Malt loaf
 Markook|saj bread
 Msemen
-Mallorca
 Mollete
 Matnakash
-Mushroom barley
-Manhattan clam chowder|manhattan chowder
-Matzo ball
-Mondongo
 Mannish water
-Milano
-Mrs. Fields|mrs fields
-Monster cookie
-Mandel bread|mandelbrot
-M&M cookie|m and m cookie|m and m
-Moravian cookies|moravian spice
 Magic bar|seven layer bar|hello dolly
 Melting moments|yo yo biscuit
+Makgeolli
 Melomakarona
-Ma'amoul|maamoul
-Maple Cookie|maple leaf cookie|maple creme
-Mixed berry pie|mixed berry|berry
-Maple cream pie|maple pie
-Millionaire pie
-Marionberry pie
-Mulberry pie
-Mango pie
-Mocha pie
-Margarita pie
-Mock apple pie
-Montgomery pie
 Mock apple|ritz mock apple
-Maple|maple cream|maple syrup pie|sugar pie|tarte au sucre
+Malasada
+Medlar
 Mince and cheese
 Marlborough Pie
-Mocha cake
-Mississippi mud cake
-Maple cake
-Mango cake
-Matcha cake
-Mayonnaise cake
-Madeira cake
-Mochi cake|butter mochi
-Mont Blanc
+Mandel bread|mandelbrot
 Mawa cake
 Makowiec
 Malva pudding|malva
 Midnight Cake
-Mandarin orange cake|pig pickin cake
-Maple bacon doughnut
-Morning bun
-Malasada
-Mochi doughnut|mochi donut
-Morning glory muffin
-Mandazi
 Maritozzo
 Medialuna|medialunas
-Maple scone|maple oat scone
-Marble loaf|marble pound cake
-Malabi|muhallebi
-Mango pudding
-Melktert|milk tart
-Mazamorra morada
 Mangonada|chamoyada
+Mexican Coffee
+Marble loaf|marble pound cake
+Melktert|milk tart
+Meursault
+Mazamorra morada
 Martabak Manis|terang bulan
-Mango pomelo sago|mango sago
 Malay Sponge Cake|ma lai go
+Mezze penne
 Moqueca
 Miso black cod|black cod|sablefish
 Monchong
 Motsunabe
+Mezzi rigatoni
 Mugicha|barley tea
+Manti|mant
+Medoc
 Madai
 Mirugai|geoduck|giant clam
 Mushroom chicken
+Margaux
 Mongolian chicken
 Moo Shu Chicken|moo shu vegetables
-Matar paneer|mutter paneer|mutter
-Mukhwas|fennel seeds|saunf
-Malai tikka|malai chicken
 Malabar parotta|kerala parotta|parotta
 Missi roti
 Makki di roti|sarson da saag|sarson ka saag
+Malawach
 Mixed vegetable curry|vegetable curry|veg curry
 Mushroom masala|matar mushroom
 Mirchi bhaji|mirchi bajji
 Misal Pav
-Masala Omelette
-Mango Shake
+Montenegro|amaro montenegro
+Miracle fruit|miracle berry
 Moong Dal Halwa
 Malpua
+Medallions|filet medallions
 Mishti doi
+Marocchino
 Mysore pak
-Mango Ice Cream
 Mirchi Ka Salan
-Masala Papad
 Maque choux
-Mustard sauce|carolina gold
-Matbucha
-Manti|mant
-Musakhan
-Molokhia|mulukhiyah
-Muhammara
 Mast-o-khiar|mast o khiar
+Mexican chocolate
+Midori Sour
+Memela
 Mirza ghasemi
-Menemen
 Mercimek çorbası|turkish lentil soup
+Mayo sandwich|mayonnaise sandwich
 Mandi
 Masgouf
+Malloreddus
 Makdous
 Moutabal|mutabbal
+M&M cookie|m and m cookie|m and m
+Mighty Leaf
 Malfouf|stuffed cabbage
+Morning glory muffin
 Mechoui
 Makroud|makrout
+Meyer lemon
 Melitzanosalata
-Makgeolli
-Mi quang
-Mee krob|mee grob
 Money bags|thung thong
+Musakhan
 Miang kham
+Moka pot coffee|moka pot|stovetop espresso
 Milkis
 Magret de canard|duck breast|canard a lorange
 Marrons glacés|marron glace|candied chestnuts
+Morbier
 Merveilleux
 Mirepoix
 Munster
 Matelote
-Machaca
-Michelada
-Memela
+Mimolette
 Mulita
-Molcajete
-Mazapan
+Malabi|muhallebi
 Mole negro|mole verde|mole amarillo
+Mondongo
 Mixiote|mixiotes
+Martinez
+Makrut lime leaves|kaffir lime leaves|lime leaves
 Mission burrito
 Machaca con huevo|machacado
 Marranitos|puerquitos|cochinitos
-Mexican Mule
-Miami Vice
-Midori Sour
-Martinez
-Malibu Bay Breeze|malibu and pineapple
-Melon Ball
+Makrut lime|kaffir lime
+Molokhia|mulukhiyah
 Milk Punch|brandy milk punch
 Matador
-Mezcal Margarita|mezcalita
-Mezcal Mule
-Mezcal Negroni
-Mary Pickford
+Molcajete
 Monkey Gland
-Mexican Coffee
-Meursault
-Medoc
-Margaux
-Muller-Thurgau|muller thurgau
-Moscatel
-Marquette
 Mencía
 Montrachet|puligny montrachet
+Muller-Thurgau|muller thurgau
 Manzanilla
-Moscato d'Asti|moscato dasti
 Malvasia
+Mock tender
 Moschofilero
 Maréchal Foch
 Marsanne
+Maytag blue
 Madiran
 Minervois
-Maker's Mark|makers mark
-Malibu
-Macallan
-Mount Gay
-Midori
-Malört|jeppsons malort
+Muhammara
 Myers's|myerss|myers
 Milagro
 Montelobos
+Mirabelle
 Monkey 47
 Martell
 Michter's|michters
 Monkey Shoulder
+Mazapan
+Mi quang
 McDowell's|mcdowells
 Mr. Boston|mr boston
 Marie Brizard
-Montenegro|amaro montenegro
+Mahón
+Mount Gay
+Mukhwas|fennel seeds|saunf
 Metaxa
+Mandazi
 Midnight Moon
+Ma'amoul|maamoul
 Mijenta
 Maestro Dobel|dobel
-Margaritaville
-Montezuma
+Mayhaw
 Madre
-Milo's|milos
-Mighty Leaf
 Mariage Frères
 Moroccan mint
-Mango tea
+Moscatel
 Mormon tea|ephedra
+Mock apple pie
 Mullein
-Marshmallow root
 Mushroom Tea
+Midori
+Montgomery pie
 Milk Oolong
 Munnar
-Medium roast
-McCafe
-Mushroom coffee
-Maple latte
-Mazagran
-Marocchino
-Moka pot coffee|moka pot|stovetop espresso
 Mélange|wiener melange
-Magic
 Meia de leite
 Mexican mocha
 Milchkaffee
 Marrón
-Minute steak
-Medallions|filet medallions
-Merlot steak
-Mock tender
 Matambre|rose meat
 Macreuse
 Maminha
+Malai tikka|malai chicken
 Misuji
 Market steak
+Moravian cookies|moravian spice
+Menemen
 Mince|minced beef
-Mesquite turkey
-Mettwurst
-Milano salami|salame milano
-Maple sausage
 Mexican chorizo
 Moronga
-Mozzarella in carrozza
 Mini Quiche|quiche
+Mary Pickford
 Mashed potato bowl|famous bowl
 Melting potatoes
-Moose Tracks
-Maple walnut
-Mississippi mud
-Mexican chocolate
 Mint Oreo|mint cookies and cream
-Miracle Whip
-Mumbo sauce|mambo sauce
+Melonpan|melon pan
 Maggi|maggi seasoning
 Marie Rose|marie rose sauce
+Mother-in-law|mother in law
 Mojo picón
+Mee krob|mee grob
+Malört|jeppsons malort
 Mostarda
+Mahlab
+Marquette
 Mayochup
 """, """
 Pizza
@@ -40051,13 +40051,17 @@ Westin
 Wharton
 Whitaker
 Whitman
+Wilber
 Whitfield
 Wick
 Wilbert
+Wilfredo
 Wilburn
 Wiles
 Wilkes
 Willem
+Winfred
+Winn
 Willoughby
 Wing
 Winthrop
@@ -40066,18 +40070,14 @@ Woodson
 Worth
 Wray
 Wright
-Wyman
-Wyndham
-Wilber
-Wilfredo
-Winfred
-Winn
 Waqar
 Wassily
 Waymon
 Weaver
 Wilkins
 Willette
+Wyman
+Wyndham
 """, """
 Victor
 Vanessa
@@ -40205,6 +40205,7 @@ Thomas Piketty|piketty
 Thomas Massie|massie
 Tom Cotton
 Tom Emmer|emmer
+Tom Tucker
 Tom DeLay|delay
 Tom Daschle|daschle
 Tom Ridge
@@ -40308,6 +40309,7 @@ Tom Savini|savini
 Tom Fontana
 Tom Perrotta|perrotta
 Tom Robbins
+Tom Clark
 Tom Peters
 Tom Llamas|llamas
 Tom Costello
@@ -40449,6 +40451,7 @@ Thomas Hunt Morgan
 Thomas Watson|thomas j. watson
 Thomas Lipton|lipton
 Thomas Burberry|burberry
+Thomas Mifflin
 Thomas Tull|tull
 Thomas Pesquet|pesquet
 Thomas Stafford
@@ -40501,11 +40504,9 @@ Tom MacDonald
 Tom Okker|okker
 Tom Kerridge|kerridge
 Tom Aikens
-Tom Tucker
 Tom Jarriel
 Thomas Roberts
 Tom Bradby|bradby
-Tom Clark
 Tom Grunick
 Thomas Cavendish|cavendish
 Tom Avery
@@ -40514,7 +40515,6 @@ Tom Hammond|hammond
 Tom Pelissero|pelissero
 Tom Durkin|durkin
 Tommy Tiernan|tiernan
-Thomas Mifflin
 Thomas Sumter|sumter
 Thomas McKean|mckean
 Thomas Heyward Jr.|thomas heyward jr|heyward
@@ -40561,11 +40561,13 @@ _rare_turn('Name a food or drink that starts with the letter T', FOOD, 'd_tfoods
 Taco|tacos
 Toast
 Tomato|tomatoes
+Tom and Jerry
 Turkey
 Tuna
 Tea
 Tater tots|tots
 Tortilla|tortillas
+Turtle
 Tortilla chips
 Tequila
 Tiramisu
@@ -40576,6 +40578,7 @@ Teriyaki|teriyaki chicken
 Tempura
 Taquitos|taquito
 Tostada|tostadas
+Toto
 Torta
 Tikka masala
 Tandoori chicken|tandoori
@@ -40621,28 +40624,35 @@ Tecate
 Tanqueray
 Tito's|titos
 Tom Collins
+Tuxedo
 Tequila Sunrise
 Tonic water|tonic
 Toddy
+Taco seasoning
 Tempranillo
 Tawny port
 Triple sec
 Turmeric
 Thyme
+Thin spaghetti|spaghettini
 Tarragon
 Tabasco
 Tartar sauce
 Tomato sauce
 Tomato soup
 Tomato juice
+Twinings
 Tomatillo|tomatillos
 Turnip|turnips
+Trash Can
 Taro
 Tangerine|tangerines
 Tangelo
 Tamarind
 Tuna salad
+Tortiglioni
 Tuna melt
+Tazo
 Tuna casserole|tuna noodle casserole
 Tuna sandwich
 Tuna steak
@@ -40652,6 +40662,7 @@ Turkey burger
 Turkey bacon
 Turkey leg|turkey legs
 Turkey club
+Tequila shot|shot of tequila|shots|shot
 Turkey chili
 Tortellini
 Tagliatelle
@@ -40668,10 +40679,12 @@ Turbot
 Tiger shrimp|tiger prawns
 Tater tot casserole
 Toasted ravioli
+Taco pie
 Texas toast
 Trail mix
 Truffle fries
 Turnover|turnovers
+Tetley
 Tres leches|tres leches cake
 Torte
 Trifle
@@ -40686,10 +40699,13 @@ Thousand Island dressing|thousand island
 Thai curry
 Thai basil chicken
 Tofu scramble
+Turkey soup|turkey noodle
+Tate's|tates
 Tempeh
 Tagine|tajine
 Tamago
 Tekka maki
+Tofurky|tofurkey
 Temaki
 Tobiko
 Toro
@@ -40705,25 +40721,62 @@ Tapsilog
 Tinga
 Tlayuda
 Tripas
+Tuna tataki|tataki|beef tataki
 Taco salad
 Tamale pie
 Tourtiere|tourtière
+Tempura ice cream|fried ice cream
 Toad in the hole
 Treacle tart|treacle
+Toffee cookie|heath
 Tattie scones
 Tea sandwiches
+Turkey necks
 Toast points
+Toast with peanut butter|peanut butter toast
+Toast Soldiers|eggs and soldiers|dippy eggs
+Turkey pastrami
+Turkey Ham
+Turkey Reuben
+Turtle pie
+Tequila Ocho|ocho
+Tequila Slammer|tequila popper
+Tequila Sour
+Tequila Sunset
+Tempura udon
+Tempura sauce|tentsuyu
+Tequila Soda
+Torta della nonna
+Torta caprese
+Torta pasqualina
+Tom yum fried rice
+Tonkatsu sauce|katsu sauce
+Torta Ahogada
+Torta negra|black cake|caribbean black cake|rum fruit cake
+Turkey Melt
+Turkey Avocado
+Tomato jam
+Tomato gravy
+Tomato aspic
+Tomato soup cake
+Tomato rice
+Tomato Basil Bread
 Tzimmes
+Tajín
 Tahdig
+Turkey wings|smoked turkey wings|smoked turkey legs
 Taramasalata|tarama
 Tiropita
 Tuaca
 Tia Maria
 Tokaji|tokay
+Totchos
 Tap water
 Tart cherry juice
 Tootsie Pop|tootsie pops
 Trolli
+Teppanyaki
+Tuxedo cake
 Toffifay
 Take 5
 Tastykake
@@ -40736,8 +40789,11 @@ Turkey meatballs
 Turkey gravy
 Turkey pot pie
 Turkey jerky
+Turnip cake|lo bak go
 Turkey wrap
 Turkey dinner|thanksgiving turkey
+Tamarind sauce|tamarind chutney
+Tamarind rice|puliyogare
 Tuna poke|tuna roll
 Tuna fish
 Tacos al pastor
@@ -40745,9 +40801,20 @@ Taco pizza
 Taco soup
 Taco dip
 Tamari
+Tandoori roti
 Tandoori naan
+Transfusion
+Tagliatelle al ragu
+Tri-tip Steak|tri tip steak|santa maria steak
+Tenderloin tips|beef tips|steak tips|sirloin tips
+Tri-tip sandwich|tri tip sandwich
+Tongue Sandwich
+Teavana
 Tangerine juice
+Toum|garlic sauce
 Tapioca pearls
+Tomato basil
+Tavern ham
 Taro milk tea|taro boba
 Tartare
 Tasso ham|tasso
@@ -40755,36 +40822,48 @@ Tea biscuits
 Tempura shrimp
 Tennessee whiskey
 Teriyaki beef|teriyaki salmon|teriyaki sauce
+Trofie
 Texas chili
 Texas sheet cake
+Thumbprint
 Thai peanut noodles
 Thai fried rice
 Thin-crust pizza|thin crust pizza
 Thumbprint cookies
+Throat Coat|traditional medicinals
 Tiger nuts
+Toffee nut latte
 Tikka|chicken tikka
+Tortelloni
 Tilefish
 Tiramisu latte
+Teremana
 Toasted almonds
 Toasted bagel
+Tonight Dough
 Toasted coconut
 Toasted marshmallow
+Thai iced coffee
 Toaster pastry|toaster pastries
+Thin mint|girl scout cookie|girl scout thin mint
 Toffee apple
 Tofu stir-fry|tofu stir fry
 Tomato basil soup
 Tomato bisque
 Tomato paste
+Tagliolini|taglierini
 Tomato salad
 Tomato pie
 Tomato sandwich
 Tonic and lime
 Top ramen
+Tartufo
 Tortas ahogadas
 Tortilla española|spanish tortilla|tortilla espanola
 Tostones
 Tournedos
 Triple-decker sandwich|triple decker
+Turducken
 Tropical punch
 Tropical smoothie
 Trout almondine
@@ -40795,221 +40874,175 @@ Tuile
 Tuna carpaccio
 Turkish bread
 Turkish tea
+Thuringer
 Turmeric latte|turmeric tea
 Turnip greens
+Timpano|timballo
 Turtle soup
 Tuscan chicken
+Teaberry
 Tuscan bread
 Twist cone|twist
 Twisted tea
 Tzatziki sauce
-Taleggio
-Tilsit
-Tomme
 Tête de Moine
 Tetilla
 Teleme
+Taleggio
 Tvorog
-Thin spaghetti|spaghettini
-Tortiglioni
-Trofie
-Tortelloni
-Tagliolini|taglierini
-Trenette
-Torchio
-Testaroli
-Tubetti|tubettini|ditali
 Tonnarelli
+Trenette
 Trottole
 Tortelli
 Tri-color rotini|tri color rotini|tricolor rotini
 Tatsoi
-Taco seasoning
-Tajín
-Togarashi|shichimi|shichimi togarashi
 Thai basil
 Tonka Bean
 Truffle salt
 Tony Chachere's|tony chacheres
-Tamarillo
 Thimbleberry
 Tayberry
-Thanksgiving leftover sandwich|gobbler|pilgrim|thanksgiving sandwich|bobbie
-Tramezzino
-Tripleta
 Tamago sando|egg sando
 Toastie|cheese toastie
-Turkey Avocado
-Turkey Melt
-Tri-tip sandwich|tri tip sandwich
-Tongue Sandwich
-Turkey Reuben
-Taralli
-Tsoureki
-Taftan
-Tiger bread|dutch crunch
+Tornado potato|spiral potato
+Torrone
+Tullamore Dew
+Tubetti|tubettini|ditali
+Tejava
 Telera
-Tomato Basil Bread
+Tiger tail
+Triggerfish
 Taftoon
 Thepla
-Turkey soup|turkey noodle
 Tteokguk|rice cake soup
 Tinola
 Tarator
-Tomato basil
-Tomato rice
-Toffee cookie|heath
-Thumbprint
-Tate's|tates
 Tea biscuit|rich tea
+Trofie al pesto
+Tiger roll
 Trail mix cookie
-Taco pie
-Turtle pie
-Transparent pie
-Turtle
 Tin roof pie
-Tuxedo cake
-Tomato soup cake
-Tunnel of Fudge cake|tunnel of fudge
-Torta caprese
-Torta della nonna
 Tarta de Santiago|santiago cake
-Torta negra|black cake|caribbean black cake|rum fruit cake
+Tin Roof Sundae|tin roof
 Tosca cake|toscakaka
 Tiered Cake
 Truffle cake
-Tiger tail
 Topfenstrudel
+Thanksgiving leftover sandwich|gobbler|pilgrim|thanksgiving sandwich|bobbie
 Tulumba
 Torrija|torrijas
-Tartufo
+Thali
 Tablet
 Turrón
 Tembleque
-Toto
 Tub tim krob|red rubies
+Torchio
 Tiradito
-Triggerfish
 Tautog
 Tripletail
 Tinned fish|conservas
-Tuna tataki|tataki|beef tataki
-Tempura ice cream|fried ice cream
-Teppanyaki
-Tiger roll
-Tempura udon
-Tsukune
+Tartiflette
 Tuna avocado roll
 Tsukemono|japanese pickles|pickles
 Tonjiru|pork miso soup
 Teishoku|set meal
 Tendon|tempura bowl|ten don
-Tekkadon
-Tempura sauce|tentsuyu
-Tuna Pizza
 Twice-cooked pork|twice cooked pork|double cooked pork
-Triple Delight
-Turnip cake|lo bak go
+Tekkadon
+Tieguanyin|iron goddess
+Tilsit
+Tuna Pizza
 Three cup chicken|san bei ji
+Togarashi|shichimi|shichimi togarashi
 Typhoon Shelter Crab
 Tofu and vegetables|bean curd with vegetables
-Tandoori roti
-Thali
-Tandoori shrimp|tandoori prawns
-Thums Up
-Tamarind rice|puliyogare
 Tangri kebab|tandoori drumsticks
+Terrine
 Thukpa
+Typhoo
 Thandai
-Turkey necks
-Turkey wings|smoked turkey wings|smoked turkey legs
-Tomato aspic
-Tomato gravy
-Toum|garlic sauce
 Ta'ameya|taameya
+Taco meat|taco toppings
 Thareed
 Tanjia
 Tirokafteri|htipiti
 Tolma
-Thai iced coffee
-Thai banana roti|thai roti|banana roti|roti
 Thai omelette|kai jeow
+Trippa|trippa alla romana
 Thai chili fish|pla rad prik
 Thai curry puffs|curry puff
 Tom saap
 Thai sausage|sai oua|sai krok isan
+Tamarillo
+Thai banana roti|thai roti|banana roti|roti
+Tao of Tea
+Tlacoyo
 Thai chili|birds eye chili|prik nam pla
 Tteok|songpyeon
+Taralli
 Thit kho|caramelized pork
+Tunnel of Fudge cake|tunnel of fudge
 Tra da|tra a|iced tea
 Thai Wings|fish sauce wings
-Tom yum fried rice
+Tokyo Tea
+Tomme
 Thai dumplings|kanom jeeb
-Tartiflette
-Terrine
-Tartine|tartines
-Tarte flambée|flammekueche
+Tandoori shrimp|tandoori prawns
 Tournedos Rossini
 Truffade
+Teewurst
 Tarte au citron|lemon tart
 Tarte aux pommes
 Tarte aux fraises|strawberry tart
 Tisane|verveine
 Tête de veau
+Txakoli
 Tripes à la mode de Caen|tripes
 Tomates farcies|stuffed tomatoes
 Tian
 Taco Français|french tacos|french taco
-Tlacoyo
-Tamarindo
-Tostilocos|dorilocos
 Tampiqueña|carne a la tampiquena
-Torta Ahogada
 Totopos
 Taco Shells|hard shell tacos|crispy tacos
 Tacos dorados
+Testaroli
 Tacos de canasta|basket tacos
 Tacos gobernador|gobernador
+Thums Up
 Tacos árabes
 Taco De Adobada
 Tejate
 Tepache
 Tejuino
-Tequila shot|shot of tequila|shots|shot
-Transfusion
-Tequila Soda
-Tokyo Tea
-Tom and Jerry
-Ti' Punch|ti punch
-Tequila Sunset
 Three Dots and a Dash
-Tequila Sour
-Tuxedo
+Tramezzino
 Toronto
-Tequila Slammer|tequila popper
 Tommy's Margarita|tommys margarita
+Tartine|tartines
 Terremoto
 Tinto de Verano
-Trash Can
+Tulsi|holy basil
 Toasted Almond
 Texas Tea
-Txakoli
+Tsoureki
+Tarte flambée|flammekueche
 Torrontes
-Tannat
-Touriga Nacional
-Traminette
 Tavel
 Trebbiano
 Teroldego
+Tripleta
+Tannat
 Trollinger
 Two Buck Chuck|charles shaw
+Teres major|petite tender
 Tej
+Triple Delight
 Table Wine|house wine|vino da tavola
 Trockenbeerenauslese|tba
-Teremana
-Tullamore Dew
 Tres Agaves
 Templeton
+Touriga Nacional
+Tramezzini
 Tennessee Honey
 Talisker
 Teacher's|teachers
@@ -41019,74 +41052,41 @@ Three Olives
 Taaka
 Torres|torres brandy
 Ten High
-Tequila Ocho|ocho
+Tamarindo
 Tapatio
 Tres Generaciones
+Ti' Punch|ti punch
+Tostilocos|dorilocos
 Two Fingers
-Twinings
-Tazo
-Tetley
-Teavana
-Throat Coat|traditional medicinals
-Tejava
-Tieguanyin|iron goddess
-Typhoo
-Tao of Tea
-Tulsi|holy basil
-Teh tarik
 Tea Forté
 TWG
 Touareg Tea
+Taftan
 Tea latte
 Taiping Houkui
 Tamaryokucha
-Toffee nut latte
 Tinto
 Tetero
-Teres major|petite tender
-Topside
-Tenderloin tips|beef tips|steak tips|sirloin tips
 Top blade
+Tsukune
 Tagliata
 Tasajo
-Tri-tip Steak|tri tip steak|santa maria steak
 Top loin|loin
-Tavern ham
-Thuringer
-Teewurst
 Toscano
 Toulouse sausage
-Turkey Ham
-Turkey pastrami
+Topside
+Teh tarik
 Treet
+Traminette
 Thick-cut bacon|thick cut bacon
-Timpano|timballo
-Torrone
-Tagliatelle al ragu
-Trofie al pesto
-Trippa|trippa alla romana
-Torta pasqualina
-Tramezzini
 Tigelle|crescentine
+Tiger bread|dutch crunch
 Texas cheese fries|aussie cheese fries
-Totchos
-Tornado potato|spiral potato
-Tonight Dough
-Thin mint|girl scout cookie|girl scout thin mint
-Tin Roof Sundae|tin roof
-Teaberry
-Toast Soldiers|eggs and soldiers|dippy eggs
 Tamagoyaki
-Toast with peanut butter|peanut butter toast
-Tamarind sauce|tamarind chutney
-Tonkatsu sauce|katsu sauce
+Transparent pie
 Taco sauce
 Texas Pete
 Tkemali
-Taco meat|taco toppings
-Tomato jam
-Tofurky|tofurkey
-Turducken
 """, """
 Pizza
 Burger|hamburger
@@ -41134,6 +41134,7 @@ San Jose
 Savannah
 Santa Fe
 Scottsdale
+Sebastian
 Syracuse
 Spokane
 Springfield
@@ -41285,6 +41286,7 @@ Seal Beach
 South Pasadena
 State College
 Stroudsburg
+St. Helena|st helena
 Shamokin
 Sharon
 Swarthmore
@@ -41293,6 +41295,7 @@ Smithtown
 Seneca Falls
 Skaneateles
 Saranac Lake
+Short Pump
 St. Albans|st albans
 St. Johnsbury|st johnsbury
 Seabrook
@@ -41358,11 +41361,14 @@ Shenandoah
 South Sioux City
 Scott City
 Sabetha
+Safety Harbor
 Shawnee Mission
 Stilwell
 Sallisaw
 Seminole
 Sand Springs
+Sandston
+Santa Ynez
 Sulphur
 Shamrock
 Snyder
@@ -41371,6 +41377,7 @@ San Saba
 Schulenburg
 Sealy
 Spring
+Sherman Oaks
 Southlake
 Sachse
 Seagoville
@@ -41387,6 +41394,7 @@ Snellville
 Suwanee
 Sugar Hill
 Senoia
+Steinhatchee
 Social Circle
 Swainsboro
 Sylvester
@@ -41400,6 +41408,7 @@ Sunset Beach
 Surf City
 Swansboro
 Siler City
+Schertz
 Sylva
 Spruce Pine
 South Boston
@@ -41428,15 +41437,6 @@ Sterlington
 Stuttgart
 Siloam Springs
 Sherwood
-Short Pump
-Sandston
-Schertz
-Sebastian
-Safety Harbor
-Steinhatchee
-St. Helena|st helena
-Santa Ynez
-Sherman Oaks
 """, """
 New York|new york city
 Los Angeles
@@ -41769,6 +41769,7 @@ Six Days on the Road
 6 Foot 7 Foot
 Seven Bridges Road
 7 Years|seven years
+Five Little Monkeys|five little monkeys jumping on the bed
 Seven Days
 7 Things
 Seven Spanish Angels
@@ -41783,6 +41784,7 @@ A Thousand Miles|1000 miles
 A Thousand Years
 100 Years|a hundred years
 1985
+Three Blind Mice
 1979
 December, 1963 (Oh, What a Night)|december 1963|oh what a night
 Disco 2000
@@ -41828,9 +41830,11 @@ Thirteen|13
 17
 17 Again
 Eighteen Wheels and a Dozen Roses
+Five Little Ducks
 19|nineteen
 20 Good Reasons
 20th Century Boy
+For No One
 21 Questions
 21st Century Schizoid Man
 24 Hours from Tulsa|twenty-four hours from tulsa
@@ -41850,6 +41854,7 @@ Zero to Hero
 Love Me Two Times
 Third Rate Romance
 Three Lions
+You're a Mean One, Mr. Grinch|youre a mean one mr grinch|mr grinch
 3|three by britney spears
 Four Out of Five
 Four Walls
@@ -41890,11 +41895,13 @@ One Minute Man
 One Piece at a Time
 One Toke Over the Line
 One Particular Harbour
+16 Carriages
 One Day More
 One Day
 One Step Beyond
 One Step at a Time
 One Step Up
+All I Want for Christmas Is My Two Front Teeth|two front teeth
 One in the Same|one and the same
 One Man Army
 One Mic
@@ -41977,12 +41984,15 @@ Nine Lives
 Ten Duel Commandments
 Ten Rounds with Jose Cuervo
 10/10
+One, Two, Buckle My Shoe|one two buckle my shoe
 Ten Storey Love Song
 11 Minutes
 Eleven
+Christmas Eve/Sarajevo 12/24|christmas eve sarajevo 12 24|christmas eve sarajevo|sarajevo
 11:11
 12 Bar Bruise
 Twelve Gates to the City
+Two Worlds
 13 Beaches
 14 Years
 Fourteen Carat Mind
@@ -41993,6 +42003,7 @@ Fifteen Minutes
 Sixteen Blue
 Strawberry Letter 23
 Seventeen|seventeen by winger
+One Jump Ahead
 17 Days
 18|eighteen by one direction
 18 til I Die|18 till i die
@@ -42006,16 +42017,20 @@ Twenty Years
 21|twenty one
 21 Things I Want in a Lover
 22 (Over Soon)
+One After 909
 22 Acacia Avenue
 23
 24|twenty four
+...Baby One More Time|baby one more time|hit me baby one more time
 24 Hours
 24/7
+Six Little Ducks
 24 Frames
 25 Lighters
 26
 27|twenty seven
 28
+One Last Hope
 29 Palms
 29
 30 for 30
@@ -42063,6 +42078,7 @@ A Thousand Times
 1984
 1987
 1991
+The Lucky One|lucky one
 1994
 1996
 1997
@@ -42071,6 +42087,7 @@ A Thousand Times
 2 Legit 2 Quit|too legit to quit
 2 of Amerikaz Most Wanted
 3 Nights
+Ten in the Bed|roll over
 3005
 6 God
 8 Ball
@@ -42082,6 +42099,7 @@ A Thousand Times
 90s Country
 '98 Braves|98 braves
 A Thousand Bad Times
+Death by a Thousand Cuts
 Ten Thousand Words
 Million Years Ago
 A Million Miles Away
@@ -42097,12 +42115,8 @@ Hungarian Rhapsody No. 2
 Nocturne No. 2|nocturne op. 9 no. 2
 1812 Overture
 4'33"|4 33
-...Baby One More Time|baby one more time|hit me baby one more time
 Freedom! '90|freedom 90
 good 4 u|good for you
-You're a Mean One, Mr. Grinch|youre a mean one mr grinch|mr grinch
-All I Want for Christmas Is My Two Front Teeth|two front teeth
-Christmas Eve/Sarajevo 12/24|christmas eve sarajevo 12 24|christmas eve sarajevo|sarajevo
 2000 Miles
 One More Sleep
 Christmas at Ground Zero
@@ -42111,25 +42125,11 @@ Light One Candle
 Eight Days of Christmas|8 days of christmas
 Christmas Just Ain't Christmas Without the One You Love|christmas just aint christmas without the one you love
 One Little Christmas Tree
-Two Worlds
-One Jump Ahead
-One Last Hope
 One Little Slip
 The Three Caballeros|three caballeros
 One Little Spark
 All for One
 He Could Be the One
-For No One
-One After 909
-The Lucky One|lucky one
-Death by a Thousand Cuts
-16 Carriages
-Five Little Monkeys|five little monkeys jumping on the bed
-Three Blind Mice
-Five Little Ducks
-One, Two, Buckle My Shoe|one two buckle my shoe
-Six Little Ducks
-Ten in the Bed|roll over
 """, """
 Bohemian Rhapsody
 Hey Jude
