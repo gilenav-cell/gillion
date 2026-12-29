@@ -1369,3 +1369,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 260 shipped (29 Dec ~12:45pm ET) - FIX (build 259 went out without the fix because the edit failed inside a ; chain - never chain ship after an edit with ;)
 - Build 258 dropped "Chris|christopher" from d_cnames: re-ranking put "Christina|christine|chris" ahead of it and the build's first-come dedupe skipped the whole Chris line (oldlines did not catch it because "chris" still resolved). Fixed by removing the chris alias from Christina (it never owned it before). Live for ~15 minutes on a list not played until 8 Jan.
 - NEW CHECK, run after every pvrank --write + build: ./aliaschk.sh must print "alias differences 0" (compares answers + alias ownership of all metric lists with build 248). Also watch "all lists total" = 155413 in finish.sh output.
+
+## Build 261 shipped (29 Dec ~1:00pm ET)
+- Done day 14 (9 Jan): d_scifi d_womensingers(--hints singer,musician,rapper,entertainer) d_fish(--hints fish + species fixes) d_hockey(--hints ice hockey). d_costumes skipped. aliaschk 0.
+- NEXT: day 15 (d_bnames name, d_musicals, d_usbands --hints band, d_noneuro wiki no hints; d_bedroom skip), day 16 (d_placesongs, d_procedurals, d_mensingers, d_reptiles; d_office skip), 17...

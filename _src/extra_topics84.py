@@ -18750,190 +18750,190 @@ Mike Babcock
 
 # ---- Day 15 ----
 _rare_turn('Name a first name that starts with the letter B (boy or girl)', MIX, 'd_bnames', """
-Brian|bryan
 Benjamin|ben|benny
+Brian|bryan
 Brandon
-Bob|bobby
-Bill|billy
-Brittany|britney
-Barbara|barb
-Betty
-Brad|bradley
-Bruce
-Brenda
-Bella
 Blake
-Bailey
-Brooke
-Brianna|briana
-Beth|bethany
-Bonnie
-Bridget
-Beverly
-Bianca
-Brooklyn
-Brielle
-Beau
-Bennett
-Brody
-Bryce
-Brayden|braden
-Brent
+Brenda
+Bruce
 Brett
-Barry
-Bernard|bernie
-Bart
-Boris
-Booker
-Boyd
-Brock
-Brooks
-Bruno
-Byron
-Baxter
-Beckett
-Benedict
-Benson
-Bentley
-Blaine
-Blair
-Bo
-Bodhi
-Boston
-Bowen
+Bryce
+Brooke
+Bridget
+Brent
+Barbara|barb
 Brady
-Bram
+Byron
 Brendan|brenden
-Brennan
-Brice
-Bronson
-Buck
-Bud|buddy
-Burt|bert
-Buster
-Butch
-Barack
-Barney
-Barrett
-Basil
-Bear
-Benicio
-Benito
-Bjorn
-Buzz
-Babette
-Bea|beatrice|beatrix
-Becky
-Becca
-Belinda
-Belle
-Bernadette
-Bernice
-Bertha
-Bess|bessie
-Betsy
-Bette
-Bettina
-Beulah
-Billie
-Birdie
-Blanche
-Blythe
-Bobbi|bobbie
-Brandi|brandy
-Bree
-Brenna
-Bria
-Briar
-Bridgette
-Brigitte
-Bristol
-Britt
-Bronwyn
-Brynn
-Buffy
-Bunny
-Beatriz
-Bellamy
-Berkley
-Bexley
-Blakely
-Bonita
-Braelyn
-Brinley
-Bambi
-Bao
-Baron
-Bartholomew
-Bastian
-Beckham
-Benji
-Bernardo
-Bishop
-Blaise
-Blaze
-Bode
-Boone
-Brantley
-Braxton
-Breanna
-Braylon
-Breck
-Briggs
-Brixton
-Broderick
 Bryant
+Bonnie
+Brianna|briana
+Barry
+Brad|bradley
+Bernard|bernie
+Beth|bethany
+Bianca
+Brock
+Beau
+Brittany|britney
+Bennett
+Blaine
+Bailey
+Beverly
+Betty
+Belinda
+Brooks
 Bryson
-Babs
-Barbie
-Barbra
-Barnaby
-Burke
-Burton
-Barron
+Becky
+Brandi|brandy
+Brooklyn
+Bradford
+Brody
+Billie
+Breanna
+Brayden|braden
+Braxton
+Bill|billy
+Blanca
+Betsy
+Bernadette
+Brennan
+Barrett
+Bobbi|bobbie
+Bridgette
+Brenna
+Bennie
+Bella
+Brielle
+Bob|bobby
+Blair
+Bart
+Brynn
+Bertha
+Bernice
+Brice
+Brenton
+Benito
+Bonita
 Baylee
+Boyd
+Bentley
+Bo
+Beckett
+Beatriz
+Braylon
+Brantley
+Benita
+Bruno
+Beckham
+Bria
+Blakely
+Burton
+Barney
+Bernardo
+Brinley
+Boston
+Bodhi
+Bristol
+Bowen
+Bronson
+Benson
+Brodie
+Braelyn
+Broderick
+Bernadine
+Briggs
+Burt|bert
+Brigitte
+Barbra
+Bette
 Baylor
+Blaze
+Blanche
+Britt
+Basil
+Butch
+Bambi
+Briar
+Boone
+Bud|buddy
+Bettye
+Booker
+Branson
+Buffy
+Berry
+Benedict
+Brixton
+Buford
+Beulah
+Baron
+Bettina
+Bree
+Bridger
+Blaise
+Bellamy
+Bertram
+Barron
+Burl
+Benicio
+Bode
+Bjorn
+Benton
+Buster
+Birdie
+Bear
+Barbie
+Beryl
+Berkley
+Brandt
+Bexley
+Buck
+Babette
+Benji
+Boris
+Belle
+Brea
+Bartholomew
+Boaz
+Britta
+Bishop
 Beck
+Brigid
+Bowie
+Burke
+Baxter
+Bram
+Barack
+Buzz
+Bea|beatrice|beatrix
+Becca
+Bess|bessie
+Blythe
+Bronwyn
+Bunny
+Bao
+Bastian
+Breck
+Babs
+Barnaby
 Bee
 Bela
-Benita
-Bennie
-Benton
 Berit
 Berkeley
-Bernadine
-Berry
 Bertie
-Bertram
 Bertrand
-Beryl
-Bettye
 Bevan
 Bijou
 Bijan
 Birgit
-Blanca
 Blossom
 Blue
-Boaz
 Bohdan
 Bolivar
-Bowie
-Bradford
-Brandt
-Branson
-Brea
-Brenton
-Bridger
-Brigid
 Briony
-Britta
-Brodie
 Bruna
 Brunhilde
 Bubba
-Buford
-Burl
 """, """
 Peter
 Paul
@@ -19127,160 +19127,160 @@ Bicycle
 """)
 
 _rare_turn('Name a movie musical (a film where the characters sing)', POP, 'd_musicals', """
-Grease
-The Sound of Music|sound of music
-The Wizard of Oz|wizard of oz
-Frozen
-Mamma Mia!|mamma mia
-The Lion King|lion king
-Wicked
-La La Land
-The Greatest Showman|greatest showman
-Les Miserables|les misérables|les mis
-Mary Poppins
-West Side Story
-Hairspray
-High School Musical
-Chicago
-Moulin Rouge!|moulin rouge
-Beauty and the Beast
-Aladdin
-The Little Mermaid|little mermaid
-Encanto
-Moana
-Singin' in the Rain|singin in the rain|singing in the rain
-Annie
-Rent
-Hamilton
-Dreamgirls
-The Phantom of the Opera|phantom of the opera
-Cats
-Into the Woods
-Sweeney Todd
-Little Shop of Horrors
+KPop Demon Hunters|kpop demon hunters
 The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Fiddler on the Roof
-My Fair Lady
-Oliver!|oliver
-The King and I|king and i
-Oklahoma!|oklahoma
-South Pacific
-Guys and Dolls
-The Music Man|music man
-Bye Bye Birdie
-Funny Girl
-Hello, Dolly!|hello dolly
-Cabaret
-Evita
-A Star Is Born|star is born
-Fame
-Mamma Mia! Here We Go Again|mamma mia 2|here we go again
-Frozen II|frozen 2
-Tangled
+The Wizard of Oz|wizard of oz
+La La Land
+The Sound of Music|sound of music
 Coco
-Pocahontas
+Wicked
+The Greatest Showman|greatest showman
+Mamma Mia!|mamma mia
+Joker: Folie a Deux|joker folie a deux|joker 2
+Wicked: For Good|wicked for good
+Frozen
+Grease
+Moana
+Mary Poppins
+Beauty and the Beast
+The Blues Brothers|blues brothers
+Willy Wonka & the Chocolate Factory|willy wonka
 Mulan
+Anastasia
+Moulin Rouge!|moulin rouge
+Les Miserables|les misérables|les mis
+The Nightmare Before Christmas|nightmare before christmas
+Encanto
+The Prince of Egypt|prince of egypt
+Aladdin
+A Star Is Born|star is born
 Hercules
 The Hunchback of Notre Dame|hunchback of notre dame
-Cinderella
-Snow White and the Seven Dwarfs|snow white
-Sleeping Beauty
-The Jungle Book|jungle book
-Enchanted
-Trolls
-Sing
-The Nightmare Before Christmas|nightmare before christmas
-Willy Wonka & the Chocolate Factory|willy wonka
+The Little Mermaid|little mermaid
+The Princess and the Frog|princess and the frog
+The Lion King|lion king
 Wonka
-Chitty Chitty Bang Bang
-Bedknobs and Broomsticks
-Pete's Dragon|petes dragon
-Newsies
-The Muppet Movie|muppet movie|the muppets
-Meet Me in St. Louis|meet me in st louis
-An American in Paris|american in paris
-White Christmas
-Seven Brides for Seven Brothers
-Gigi
-Carousel
-Kiss Me Kate
-Top Hat
-42nd Street
-Yankee Doodle Dandy
-Easter Parade
-A Chorus Line|chorus line
-All That Jazz
-Jesus Christ Superstar
-Godspell
-Hair
-Tommy
-The Wiz|wiz
-Xanadu
-Grease 2
-Purple Rain
-The Blues Brothers|blues brothers
-Yellow Submarine
-A Hard Day's Night|a hard days night
-The Prince of Egypt|prince of egypt
-Anastasia
-The Swan Princess|swan princess
-South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
-Across the Universe
-Rock of Ages
-Burlesque
-Nine
-Jersey Boys
-The Last Five Years|last five years
-Dear Evan Hansen
-In the Heights
-The Prom|prom
-Tick, Tick... Boom!|tick tick boom
-Matilda the Musical|matilda
+Alice in Wonderland
+Snow White and the Seven Dwarfs|snow white
+Mamma Mia! Here We Go Again|mamma mia 2|here we go again
+Little Shop of Horrors
+West Side Story
+Frozen II|frozen 2
 The Color Purple|color purple
-Mean Girls
-Wicked: For Good|wicked for good
-Emilia Perez|emilia pérez
-Joker: Folie a Deux|joker folie a deux|joker 2
-Rocketman
-Sister Act
 School of Rock
-Camp Rock
+Hairspray
+Sing
+Chitty Chitty Bang Bang
+Singin' in the Rain|singin in the rain|singing in the rain
+Rocketman
+Pocahontas
+The Jungle Book|jungle book
+Annie
+High School Musical
+Tangled
+Wish
+Chicago
+The Phantom of the Opera|phantom of the opera
+Corpse Bride
+Happy Feet
+The Aristocats|aristocats
+Tick, Tick... Boom!|tick tick boom
+Enchanted
+Into the Woods
+Cabaret
+Cinderella
+Sleeping Beauty
+Mean Girls
+Pinocchio
+Oliver & Company|oliver and company
+Cats
 Descendants
-Teen Beach Movie
-The Cheetah Girls|cheetah girls
-High School Musical 2
+Trolls
+My Fair Lady
+Peter Pan
+All That Jazz
+Sister Act
+Dancer in the Dark
+Emilia Perez|emilia pérez
+Purple Rain
+Xanadu
+The Wiz|wiz
+James and the Giant Peach
+Sweeney Todd
+Dreamgirls
+Oliver!|oliver
+Yellow Submarine
+Meet Me in St. Louis|meet me in st louis
+Fiddler on the Roof
+Rock of Ages
+Newsies
+Tommy
+South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
+Burlesque
+The Swan Princess|swan princess
+Rent
+Fame
+Once
+Bedknobs and Broomsticks
+Cry-Baby|cry baby
+Grease 2
+Seven Brides for Seven Brothers
+Dumbo
+In the Heights
+A Hard Day's Night|a hard days night
+Evita
+Gigi
+The Muppet Movie|muppet movie|the muppets
+Dear Evan Hansen
+Nine
+Matilda the Musical|matilda
+Funny Girl
 High School Musical 3
+Hello, Dolly!|hello dolly
+Camp Rock
+Hamilton
+Pete's Dragon|petes dragon
+Sing Street
+Teen Beach Movie
+Vivo
+Across the Universe
+Jesus Christ Superstar
+Brigadoon
+Bye Bye Birdie
+High School Musical 2
+Yentl
+Spirited
+An American in Paris|american in paris
+The King and I|king and i
+The Muppet Christmas Carol|muppet christmas carol
+The Music Man|music man
+Over the Moon
+Top Hat
+Hair
+Lyle, Lyle, Crocodile|lyle lyle crocodile
+Paint Your Wagon
+The Cheetah Girls|cheetah girls
+South Pacific
+Oklahoma!|oklahoma
+Victor/Victoria|victor victoria
+White Christmas
+Guys and Dolls
+Camelot
+The Prom|prom
+Yankee Doodle Dandy
+Jersey Boys
+Kiss Me Kate
+A Chorus Line|chorus line
+Pennies from Heaven
 Annie Get Your Gun
 Calamity Jane
-Brigadoon
-Camelot
-Man of La Mancha
-Paint Your Wagon
+42nd Street
+The Last Five Years|last five years
+Carousel
+Godspell
 Scrooge
-The Muppet Christmas Carol|muppet christmas carol
-Victor/Victoria|victor victoria
-Yentl
-Dancer in the Dark
-Once
-Sing Street
-Pennies from Heaven
-Cry-Baby|cry baby
-Spirited
-Lyle, Lyle, Crocodile|lyle lyle crocodile
-Vivo
-Over the Moon
-Wish
-KPop Demon Hunters|kpop demon hunters
-Happy Feet
-Corpse Bride
-James and the Giant Peach
-Oliver & Company|oliver and company
-The Princess and the Frog|princess and the frog
-The Aristocats|aristocats
-Alice in Wonderland
-Peter Pan
-Dumbo
-Pinocchio
+Man of La Mancha
+Easter Parade
 """, """
 Titanic
 Star Wars
@@ -19319,316 +19319,316 @@ Bohemian Rhapsody
 
 _rare_turn('Name a rock band from the United States', 'Music', 'd_usbands', """
 The Eagles|eagles
-Nirvana
-Aerosmith
+Linkin Park
+Bruce Springsteen and the E Street Band|e street band
 Metallica
-Guns N' Roses|guns n roses|gnr
+Lynyrd Skynyrd|skynyrd
+My Chemical Romance|mcr
 The Beach Boys|beach boys
-The Doors|doors
-Van Halen
-Pearl Jam
 Foo Fighters
 Red Hot Chili Peppers|chili peppers|rhcp
-Green Day
-Bon Jovi
-Journey
-Kiss
-Linkin Park
-Lynyrd Skynyrd|skynyrd
-The Killers|killers
-Creedence Clearwater Revival|ccr|creedence
-The Grateful Dead|grateful dead
-Boston
-Chicago
-Kansas
-Styx
-REO Speedwagon|reo speedwagon
-Heart
-Blondie
-Talking Heads
-The Ramones|ramones
-R.E.M.|rem
-Weezer
-Blink-182|blink 182|blink
-The Offspring|offspring
-No Doubt
-Sublime
-311
-Incubus
-System of a Down|soad
-Rage Against the Machine|rage
-Tool
-Korn
 Slipknot
-Limp Bizkit
-Disturbed
-Godsmack
-Staind
-Creed
-3 Doors Down|three doors down
-Matchbox Twenty|matchbox 20
-Goo Goo Dolls
-Third Eye Blind
-Counting Crows
-Hootie & the Blowfish|hootie and the blowfish|hootie
-Dave Matthews Band|dmb
-Phish
-The Black Keys|black keys
-The White Stripes|white stripes
-The Strokes|strokes
-Kings of Leon
-Imagine Dragons
-Twenty One Pilots|21 pilots
-Fall Out Boy
-Panic! at the Disco|panic at the disco
-My Chemical Romance|mcr
-Paramore
-Maroon 5
-OneRepublic|one republic
-The Fray|fray
-Train
+Guns N' Roses|guns n roses|gnr
+Nirvana
 Smashing Pumpkins|the smashing pumpkins
-Soundgarden
+Queens of the Stone Age|qotsa
+The Strokes|strokes
 Alice in Chains
-Stone Temple Pilots|stp
-Jane's Addiction|janes addiction
 Motley Crue|mötley crüe
-Poison
-Skid Row
-Twisted Sister
-Quiet Riot
-Ratt
-Cinderella
-Warrant
-Tesla
-Pantera
-Megadeth
-Slayer
-Anthrax
-ZZ Top
-The Allman Brothers Band|allman brothers
-The Doobie Brothers|doobie brothers
 Steely Dan
-Toto
-Cheap Trick
-The Cars|cars
-Tom Petty and the Heartbreakers|tom petty & the heartbreakers|heartbreakers
-Bruce Springsteen and the E Street Band|e street band
-Huey Lewis and the News|huey lewis & the news
-The B-52's|b-52s|b52s
-Devo
-Pixies
-Sonic Youth
-Dinosaur Jr.|dinosaur jr
-The Replacements|replacements
-Husker Du|hüsker dü
-Black Flag
-Dead Kennedys
-Bad Religion
-NOFX
-Rancid
-Misfits
-Social Distortion
-The Velvet Underground|velvet underground
-The Stooges|stooges
-MC5
-New York Dolls
-Television
-Deftones
-Widespread Panic
-Bob Seger & the Silver Bullet Band|silver bullet band
-The Go-Go's|go-gos
-The Bangles|bangles
-Dokken
-Winger
-Extreme
-Slaughter
-Great White
-The Byrds|byrds
-Buffalo Springfield
-Jefferson Airplane
+Journey
+Creedence Clearwater Revival|ccr|creedence
+Kiss
 The Mamas & the Papas|mamas and the papas
+Green Day
+Pearl Jam
+Evanescence
+System of a Down|soad
+Korn
+Rage Against the Machine|rage
+Van Halen
+The Ramones|ramones
+Weezer
+Deftones
+Bob Seger & the Silver Bullet Band|silver bullet band
+R.E.M.|rem
+Toto
+The Grateful Dead|grateful dead
+ZZ Top
+Chicago
+Talking Heads
+Goo Goo Dolls
+Paramore
+Tool
+Limp Bizkit
+Blink-182|blink 182|blink
+Twenty One Pilots|21 pilots
+Sublime
+Stone Temple Pilots|stp
+Bon Jovi
+The Offspring|offspring
+The Killers|killers
 The Monkees|monkees
+Heart
+Aerosmith
+The Doors|doors
+Megadeth
+Joan Jett & the Blackhearts|joan jett and the blackhearts|the blackhearts
+Soundgarden
+Pantera
+The B-52's|b-52s|b52s
+Blondie
+Greta Van Fleet
+The Velvet Underground|velvet underground
+Turnstile
+The Doobie Brothers|doobie brothers
+Anthrax
+Fall Out Boy
+Avenged Sevenfold|a7x
+Imagine Dragons
+Primus
+The White Stripes|white stripes
+The Allman Brothers Band|allman brothers
+Pixies
+Creed
+Slayer
+Faith No More
+Audioslave
+Maroon 5
+Crosby, Stills & Nash|csn|csny|crosby stills nash and young
+Panic! at the Disco|panic at the disco
+The Cars|cars
+Styx
+America
+The Bangles|bangles
+Jefferson Airplane
+The Byrds|byrds
 Santana
-Grand Funk Railroad|grand funk
+Misfits
 Blue Oyster Cult|blue öyster cult
 The Black Crowes|black crowes
-Live
-Collective Soul
-Candlebox
-Soul Asylum
-Gin Blossoms
-Better Than Ezra
-Everclear
-Eve 6
-Fuel
-Lit
-Sugar Ray
-Smash Mouth
-Hoobastank
-Papa Roach
-P.O.D.|pod
-Evanescence
-Shinedown
-Five Finger Death Punch|ffdp
-Avenged Sevenfold|a7x
-Breaking Benjamin
-Chevelle
-Queens of the Stone Age|qotsa
-Eagles of Death Metal
-Wilco
-The National|national
-Vampire Weekend
-MGMT
-Modest Mouse
-Death Cab for Cutie|death cab
-The Shins|shins
-Yeah Yeah Yeahs
-Interpol
-The Lumineers|lumineers
-Portugal. The Man|portugal the man
-Cage the Elephant
-Foster the People
-Greta Van Fleet
-Jimmy Eat World
-Dashboard Confessional
-Taking Back Sunday
-Brand New
 Good Charlotte
-New Found Glory
-Yellowcard
-All-American Rejects|all american rejects
-Bowling for Soup
-White Lion
-Testament
-Exodus
-Queensrÿche|queensryche
-Dream Theater
-Mastodon
-Lamb of God
-Puddle of Mudd
-Lifehouse
-The Used|used
-AFI
-Thirty Seconds to Mars|30 seconds to mars
-All Time Low
-Sleeping with Sirens
-Pierce the Veil
-A Day to Remember
-Black Veil Brides
-Fountains of Wayne
-Wheatus
-Toad the Wet Sprocket
-Mudhoney
-Screaming Trees
-Temple of the Dog
-Audioslave
-Kyuss
-Faith No More
-Primus
-Fishbone
-Living Colour
-Blues Traveler
-Spin Doctors
-The Wallflowers|wallflowers
-Cake
-Young the Giant
-The Head and the Heart|head and the heart
-Fleet Foxes
-Bon Iver
-Uncle Tupelo
-Son Volt
-My Morning Jacket
-Band of Horses
-The War on Drugs|war on drugs
-Spoon
-TV on the Radio
-LCD Soundsystem
-The Gaslight Anthem|gaslight anthem
-Rise Against
-Against Me!|against me
-Alkaline Trio
-The Descendents|descendents
-Minor Threat
-Fugazi
-Bad Brains
-Circle Jerks
-The Cramps|cramps
-The Runaways|runaways
-Joan Jett & the Blackhearts|joan jett and the blackhearts|the blackhearts
-L7
-Bikini Kill
-Sleater-Kinney
-The Breeders|breeders
-Veruca Salt
-Haim
-Crosby, Stills & Nash|csn|csny|crosby stills nash and young
-Big Brother and the Holding Company
-Sly and the Family Stone
-The Lovin' Spoonful|lovin spoonful
-The Turtles|turtles
-The Rascals|young rascals
-Tommy James and the Shondells
-Paul Revere & the Raiders|paul revere and the raiders
-The Kingsmen|kingsmen
-The Ventures|ventures
-Steppenwolf
-Three Dog Night
-The James Gang|james gang
-The J. Geils Band|j. geils band
-The Steve Miller Band|steve miller band
-Little Feat
-Night Ranger
-.38 Special|38 special
-Molly Hatchet
-The Marshall Tucker Band|marshall tucker band
-The Outlaws|outlaws
-Blackfoot
-The Georgia Satellites|georgia satellites
-The Fabulous Thunderbirds|fabulous thunderbirds
-The Romantics|romantics
-The Knack|knack
-The Hooters|hooters
-The Smithereens|smithereens
-Violent Femmes
-They Might Be Giants|tmbg
+Devo
+3 Doors Down|three doors down
+Hootie & the Blowfish|hootie and the blowfish|hootie
+No Doubt
+Incubus
+Smash Mouth
+Black Flag
 Ween
-The Flaming Lips|flaming lips
-Pavement
-Guided by Voices
-Built to Spill
-Neutral Milk Hotel
-Yo La Tengo
-Rival Sons
-Highly Suspect
-Turnstile
-Bad Omens
-Falling in Reverse
-I Prevail
+Kings of Leon
+Shinedown
+MGMT
+Boston
+Three Dog Night
+Temple of the Dog
+Sonic Youth
+Dream Theater
+Five Finger Death Punch|ffdp
+REO Speedwagon|reo speedwagon
 Motionless in White
-Ice Nine Kills
-Of Mice & Men|of mice and men
+Breaking Benjamin
+Modest Mouse
+Cheap Trick
+Thirty Seconds to Mars|30 seconds to mars
+Mastodon
+Eagles of Death Metal
 The Neighbourhood|neighbourhood
-Waterparks
-Wallows
-The Backseat Lovers
-Mt. Joy
+Counting Crows
+Interpol
+LCD Soundsystem
+Buffalo Springfield
+Death Cab for Cutie|death cab
+Kansas
+Dave Matthews Band|dmb
+The Go-Go's|go-gos
+Garbage
+Bon Iver
+Papa Roach
+Hole
+Third Eye Blind
+Lamb of God
+The Black Keys|black keys
+The Runaways|runaways
+Disturbed
+Pierce the Veil
+Quiet Riot
+Fugazi
+Jane's Addiction|janes addiction
+The Pretty Reckless|pretty reckless
+OneRepublic|one republic
+Staind
+Phish
+Yeah Yeah Yeahs
+Wilco
+Haim
+Skid Row
+The Marshall Tucker Band|marshall tucker band
+Matchbox Twenty|matchbox 20
+They Might Be Giants|tmbg
+Foster the People
+Hoobastank
+The Wallflowers|wallflowers
+All-American Rejects|all american rejects
+Grand Funk Railroad|grand funk
+AFI
+Little Feat
+Twisted Sister
+Poison
+Gin Blossoms
+Dead Kennedys
+.38 Special|38 special
+Kyuss
+The Fray|fray
+Blues Traveler
+Godsmack
+P.O.D.|pod
+The Cramps|cramps
+The Steve Miller Band|steve miller band
+Falling in Reverse
+Train
+Steppenwolf
+Queensrÿche|queensryche
+Violent Femmes
+Taking Back Sunday
+Bad Religion
+Fuel
+Jimmy Eat World
+311
+Huey Lewis and the News|huey lewis & the news
+Cake
+The Flaming Lips|flaming lips
+The Stooges|stooges
+Cage the Elephant
+Bad Omens
+The Replacements|replacements
+Bread
+Dinosaur Jr.|dinosaur jr
+Collective Soul
+Great White
+Extreme
+New York Dolls
+The War on Drugs|war on drugs
+Tom Petty and the Heartbreakers|tom petty & the heartbreakers|heartbreakers
+Live
+Bowling for Soup
 Lord Huron
-The Revivalists|revivalists
-Nathaniel Rateliff & the Night Sweats|the night sweats
-Alabama Shakes
+Portugal. The Man|portugal the man
+Everclear
+Social Distortion
+Sugar Ray
+Chevelle
+Rise Against
 The Avett Brothers|avett brothers
+Sly and the Family Stone
+Vampire Weekend
+Whiskey Myers
+Pavement
+Neutral Milk Hotel
+The Lovin' Spoonful|lovin spoonful
+NOFX
+Bad Brains
+Ice Nine Kills
+Husker Du|hüsker dü
+Brand New
+Molly Hatchet
+L7
+The National|national
+The Turtles|turtles
+Alabama Shakes
+The Breeders|breeders
+The Lumineers|lumineers
+Black Veil Brides
+Testament
+Sleeping with Sirens
+Screaming Trees
+New Found Glory
+Sleater-Kinney
+Ratt
+Survivor
+Living Colour
+Yellowcard
+The J. Geils Band|j. geils band
+Minor Threat
+Veruca Salt
+Rancid
+Puddle of Mudd
+Wheatus
+Dashboard Confessional
+A Day to Remember
+MC5
+Night Ranger
+The Used|used
+Spin Doctors
+Television
+Exodus
+The James Gang|james gang
+Halestorm
+Fountains of Wayne
+Tommy James and the Shondells
+Warrant
+Cinderella
+The Descendents|descendents
+Bikini Kill
+All Time Low
+I Prevail
+Paul Revere & the Raiders|paul revere and the raiders
+Tesla
+Dokken
+The Rascals|young rascals
+Built to Spill
+TV on the Radio
+Soul Asylum
+Widespread Panic
+The Knack|knack
+Candlebox
+The Shins|shins
+Alkaline Trio
+Fleet Foxes
 Drive-by Truckers
 Blackberry Smoke
-Whiskey Myers
-Halestorm
-The Pretty Reckless|pretty reckless
-America
 X
-Bread
-Survivor
-Hole
-Garbage
+Lifehouse
+Yo La Tengo
+Of Mice & Men|of mice and men
+Circle Jerks
+Toad the Wet Sprocket
+Band of Horses
+My Morning Jacket
+Mudhoney
+The Ventures|ventures
+The Head and the Heart|head and the heart
+Blackfoot
+Better Than Ezra
+Lit
+Against Me!|against me
+Young the Giant
+Big Brother and the Holding Company
+The Romantics|romantics
+White Lion
+Spoon
+Guided by Voices
+Fishbone
+Mt. Joy
+Nathaniel Rateliff & the Night Sweats|the night sweats
+The Hooters|hooters
+The Fabulous Thunderbirds|fabulous thunderbirds
+Uncle Tupelo
+Wallows
+The Smithereens|smithereens
+Eve 6
+Winger
+Slaughter
+The Revivalists|revivalists
+Son Volt
+The Georgia Satellites|georgia satellites
+The Kingsmen|kingsmen
+Rival Sons
+Highly Suspect
+The Gaslight Anthem|gaslight anthem
+Waterparks
+The Backseat Lovers
+The Outlaws|outlaws
 """, """
 The Beatles|beatles
 The Rolling Stones|rolling stones
@@ -19665,152 +19665,152 @@ Fleetwood Mac
 
 _rare_turn('Name a country that is NOT in Europe', GEO, 'd_noneuro', """
 United States|usa|america|us|united states of america
-China
-Canada
-Mexico
-Japan
-Brazil
 India
-Australia
-Egypt
-South Africa
-Argentina
-South Korea|korea
+China
 Israel
-Saudi Arabia
-Iran
-Iraq
-Thailand
-Vietnam
-Cuba
-New Zealand
-Nigeria
-Kenya
-Colombia
-Peru
-Chile
-Venezuela
-Indonesia
-Philippines
-Pakistan
-Afghanistan
-North Korea
-Turkey|türkiye
-Morocco
-Jamaica
-Ethiopia
-Ghana
+Australia
+Canada
 Singapore
-Malaysia
+Japan
+Turkey|türkiye
 Taiwan
-United Arab Emirates|uae
-Qatar
-Kuwait
-Jordan
-Lebanon
-Syria
-Yemen
-Oman
-Bahrain
+Iran
+Pakistan
+Philippines
+Indonesia
+Brazil
+New Zealand
+South Africa
 Bangladesh
-Sri Lanka
-Nepal
-Bhutan
-Myanmar|burma
-Cambodia
-Laos
-Mongolia
+North Korea
 Kazakhstan
-Uzbekistan
-Turkmenistan
-Kyrgyzstan
-Tajikistan
-Algeria
-Tunisia
-Libya
-Sudan
-South Sudan
-Somalia
-Tanzania
-Uganda
-Rwanda
-Burundi
-Democratic Republic of the Congo|congo|drc|republic of the congo
-Angola
-Zambia
-Zimbabwe
-Botswana
-Namibia
-Mozambique
-Madagascar
-Malawi
-Senegal
-Mali
-Niger
-Chad
-Cameroon
-Ivory Coast|cote d'ivoire|côte d'ivoire
-Liberia
-Sierra Leone
-Guinea
-Burkina Faso
-Togo
-Benin
-Gabon
-Mauritania
-Eritrea
-Djibouti
-Lesotho
-Eswatini|swaziland
-Gambia|the gambia
+Mexico
+Vietnam
+Myanmar|burma
 Mauritius
-Seychelles
-Ecuador
-Bolivia
-Paraguay
-Uruguay
-Guyana
-Suriname
-Panama
-Costa Rica
-Nicaragua
-Honduras
-El Salvador
-Guatemala
-Belize
-Haiti
-Dominican Republic
-Bahamas|the bahamas
-Barbados
-Trinidad and Tobago|trinidad
-Grenada
-Saint Lucia|st lucia
-Antigua and Barbuda|antigua
-Dominica
-Fiji
-Papua New Guinea
-Samoa
-Tonga
-Vanuatu
-Solomon Islands
-Palau
-Micronesia
-Maldives
-Brunei
-East Timor|timor-leste
-Guinea-Bissau
-Equatorial Guinea
-Central African Republic
-Cape Verde|cabo verde
-Comoros
-Sao Tome and Principe|são tomé and príncipe
-Saint Kitts and Nevis|st kitts
-Saint Vincent and the Grenadines|st vincent
-Kiribati
-Tuvalu
-Nauru
-Marshall Islands
+Malaysia
+Saudi Arabia
+Sri Lanka
+Afghanistan
+United Arab Emirates|uae
+South Korea|korea
+Argentina
 Palestine
+Thailand
+Morocco
+Egypt
+Democratic Republic of the Congo|congo|drc|republic of the congo
+Nigeria
+Uzbekistan
+Kyrgyzstan
+Nepal
+Ethiopia
+Oman
+Syria
+Algeria
+Colombia
+Cape Verde|cabo verde
+Guyana
+Maldives
+Mongolia
+Lebanon
+Haiti
+Burkina Faso
+Bhutan
+El Salvador
+Eswatini|swaziland
+Cuba
+Turkmenistan
+Papua New Guinea
+Madagascar
+Dominican Republic
+Cambodia
+Tanzania
+Bahamas|the bahamas
+Iraq
+Eritrea
+Brunei
+Venezuela
+Ghana
+Zimbabwe
+Jordan
+Fiji
+Chile
+Libya
+Seychelles
+Jamaica
+Nauru
+Somalia
+Liberia
+Bahrain
+Suriname
+Uganda
+Namibia
+Yemen
+Peru
+Sudan
+East Timor|timor-leste
+Tunisia
+Rwanda
+Laos
+Kiribati
+Uruguay
+Mauritania
+Kenya
+Qatar
+Ivory Coast|cote d'ivoire|côte d'ivoire
+Belize
+Kuwait
+Trinidad and Tobago|trinidad
+Tajikistan
+Barbados
+South Sudan
+Bolivia
+Senegal
+Vanuatu
+Angola
+Guatemala
+Cameroon
+Costa Rica
+Niger
+Ecuador
+Equatorial Guinea
+Botswana
+Nicaragua
+Mali
+Samoa
+Paraguay
+Sierra Leone
+Gambia|the gambia
+Mozambique
+Panama
+Benin
+Grenada
+Palau
+Tuvalu
+Chad
+Zambia
+Lesotho
+Tonga
+Central African Republic
+Saint Lucia|st lucia
+Djibouti
+Marshall Islands
+Gabon
+Honduras
+Burundi
+Dominica
+Antigua and Barbuda|antigua
+Guinea
+Malawi
+Saint Kitts and Nevis|st kitts
+Solomon Islands
+Sao Tome and Principe|são tomé and príncipe
+Comoros
+Togo
+Guinea-Bissau
+Saint Vincent and the Grenadines|st vincent
+Micronesia
 """, """
 France
 Germany
