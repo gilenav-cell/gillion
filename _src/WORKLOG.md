@@ -1401,3 +1401,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 267 shipped (29 Dec ~2:45pm ET)
 - Done day 20 (15 Jan): d_bookmovies d_sanimals d_90snotsitcom(--prefer-exact + put-backs) (+ d_rnames earlier). Skipped d_pfoods.
 - NEXT: day 21 (d_psxbox [video game hints auto], d_newhorror; skip d_houseparts, d_wheels), day 22 (d_enames, d_2020ssongs, d_canmex --hints city, d_uslandmarks no hints; skip d_fried), day 23 (d_gnames, d_michaels people no hints?, d_canimals; skip d_sfoods, d_classroom), 24...
+
+## Build 268 shipped (29 Dec ~3:00pm ET)
+- Done day 21 (16 Jan): d_psxbox(--prefer-exact = franchise pages) d_newhorror (+ d_tnames). Skipped d_houseparts, d_wheels.
+- Also done all remaining name lists: d_enames d_gnames d_hnames d_nnames d_pnames d_wnames (days 22-27).
+- NEXT: day 22 (d_2020ssongs, d_canmex --hints city, d_uslandmarks; skip d_fried), day 23 (d_michaels, d_canimals; skip d_sfoods, d_classroom), day 24 (d_twowordcities --hints city; skip d_fastfood, d_workout, d_softdrinks), day 25 (d_chrises, d_foreigncars [hints car,automobile,marque?]; skip d_bfoods, d_concert), 26 (d_before1900 people, d_kidsbooks [hints book,novel,series]; skip d_holidays?, d_footballgame), 27 (d_tvparents?, d_banimals; skip d_mfoods, d_playground), 28 (d_toms, d_scities, d_numbersongs; skip d_tfoods, d_hotelroom). Then days 29-32 regular lists, then today's day-3 lists (after 30 Dec), then regular rounds.

@@ -30215,310 +30215,310 @@ Ivan
 """)
 
 _rare_turn('Name a hit song from the 2020s (2020 or later, the song title)', 'Music', 'd_2020ssongs', """
-Flowers
-As It Was
-Anti-Hero|anti hero
-Espresso
-Drivers License|drivers license
-Good 4 U|good 4 u|good for you
-Levitating
-Not Like Us
-Die with a Smile
-APT.|apt
-Birds of a Feather
-Please Please Please
-Vampire
-Stay
-Heat Waves
-Easy on Me
-About Damn Time
-Unholy
-Kill Bill
-Last Night
-Calm Down
-Peaches
-Leave the Door Open
-Save Your Tears
-Dynamite
-Butter
-Mood
-Savage
-Say So
-Kiss Me More
-Paint the Town Red
-Industry Baby
-Montero (Call Me by Your Name)|montero
-Break My Soul
-Cuff It
-Texas Hold 'Em|texas hold em
-A Bar Song (Tipsy)|a bar song|bar song|tipsy
-I Had Some Help
-Lose Control
-Beautiful Things
-Too Sweet
-Stick Season
-Ordinary
-Golden
-Abracadabra
-Luther
-Taste
-Manchild
-Good Luck, Babe!|good luck babe
-Hot to Go!|hot to go
-Pink Pony Club
-What Was I Made For?|what was i made for
-Bad Idea Right?|bad idea right
-Deja Vu|déjà vu
-Cardigan
-Willow
-Karma
-Fortnight
-Is It Over Now?|is it over now
-The Fate of Ophelia|fate of ophelia
-Lavender Haze
-Bejeweled
-Positions
-Take My Breath
-Creepin'|creepin
-Snooze
-Messy
-Sports Car
-Anxiety
-Stargazing
-Lovin on Me
-Greedy
-Houdini
-Training Season
-Dance the Night
-Barbie World
-I'm Just Ken|im just ken
-We Don't Talk About Bruno|we dont talk about bruno
-Surface Pressure
-Bad Habits
-Shivers
-Enemy
-Ghost
-Rockstar
-Life Goes On
-Laugh Now Cry Later
-What's Poppin|whats poppin
-Go Crazy
-Rich Flex
-First Class
-Jimmy Cooks
-Wait for U|wait for you
-Super Gremlin
-Just Wanna Rock
-Players
-Boy's a Liar Pt. 2|boys a liar
-FE!N|fein
-Like That
-Million Dollar Baby
-Feather
-Nonsense
-Thank God
-Something in the Orange
-You Proof
-Wasted on You
-Sand in My Boots
-Heart Like a Truck
-Tennessee Orange
-The Kind of Love We Make|kind of love we make
-'Til You Can't|til you cant
-Buy Dirt
-Fancy Like
-Forever After All
-Rock and a Hard Place
-Need a Favor
-Save Me
-Son of a Sinner
-Austin
-Pour Me a Drink
-Miles on It
-I Am Not Okay
-Ella Baila Sola
-Titi Me Pregunto|tití me preguntó
-Me Porto Bonito
-Dakiti|dákiti
-Pepas
-TQG
-Seven
-Cupid
-Super Shy
-Ditto
-Pink Venom
-Shut Down
-Permission to Dance
-Left and Right
-abcdefu
-Bam Bam
-Numb Little Bug
-Until I Found You
-Glimpse of Us
-Sunroof
-Late Night Talking
-Music for a Sushi Restaurant
-Snow on the Beach
-Betty
-August
-Exile
-Champagne Problems
-All Too Well (10 Minute Version)|all too well
-Midnight Rain
-Down Bad
-Who's Afraid of Little Old Me?|whos afraid of little old me
-I Can Do It with a Broken Heart
-But Daddy I Love Him
-Opalite
-Elizabeth Taylor
-Traitor
-Happier
-Brutal
-Get Him Back!|get him back
-Therefore I Am
-Happier Than Ever
-Lunch
-Wildflower
-Chihiro
-My Future
-No Time to Die
-Yes, And?|yes and
-We Can't Be Friends|we cant be friends
-The Boy Is Mine
-Rain on Me
-Stupid Love
-Hold My Hand
-Disease
-Don't Go Yet|dont go yet
-Break My Heart
-Physical
-Love Again
-Cold Heart
-Illusion
-Padam Padam
-Rush
-Nasty
-Exes
-Lil Boo Thang
-Water
-Saturn
-Good Days
-I Hate U|i hate you
-Woman
-Need to Know
-Agora Hills
-Vegas
-Jealousy, Jealousy|jealousy jealousy
-Thats What I Want|that's what i want
-Sun Goes Down
-Escapism
-Under the Influence
-Made You Look
-Oh My God
-I Drink Wine
-Hold On
-Lonely
-Holy
-Yummy
-Intentions
-Anyone
-Daisies
-Kings & Queens|kings and queens
-My Head & My Heart|my head and my heart
-Before You Go
-Forget Me
-Wish You the Best
-Wonder
-Monster
-Summer of Love
-If the World Was Ending
-Death Bed (Coffee for Your Head)|death bed
-Roses
-Blueberry Faygo
-The Scotts|scotts
-Franchise
-Family Ties
-N95
-Die Hard
-United in Grief
-TV Off|tv off
-Squabble Up
-Euphoria
-Meet the Grahams
-Push Ups
-Knife Talk
-Way 2 Sexy
-Wants and Needs
-Toosie Slide
-Search & Rescue|search and rescue
-Slime You Out
-First Person Shooter
-IDGAF
-Nokia
-Somebody Loves Me
-Lemonade
-Whoopty
-Every Chance I Get
-Big Energy
-Up
-Bongos
-Hiss
-Body
-Sweetest Pie
-Her
-Special
-2 Be Loved (Am I Ready)|2 be loved
-Pink
-Alien Superstar
-Virgo's Groove|virgos groove
-II Most Wanted|2 most wanted
-16 Carriages
-Tyrant
-Bodyguard
-Carolina
-Chemical
-Mourning
-Overdrive
-Enough Is Enough
-I Like You (A Happier Song)|i like you
-One Right Now
-Cooped Up
-Daylight
-I Ain't Worried|i aint worried
-Sunshine
-Wild Ones
-Cowgirls
-Ain't No Love in Oklahoma|aint no love in oklahoma
-Thinkin' Bout Me|thinkin bout me
-Love Somebody
-Lies Lies Lies
-Smile
-I'm the Problem|im the problem
-Just in Case
-What I Want
-High Road
-Dirt Cheap
-Burn It Down
-Wildflowers and Wild Horses
-Watermelon Moonshine
-Truck Bed
-Where the Wild Things Are
-Next Thing You Know
 Religiously
-Fall in Love
-Wondering Why
-Whiskey Whiskey
-Revival
-I Remember Everything
-Pink Skies
-Oklahoma Smokeshow
-Northern Attitude
-Dial Drunk
-Slow It Down
-The Door|door
-Bad Dreams
+Golden
+Jealousy, Jealousy|jealousy jealousy
+APT.|apt
+Die with a Smile
+The Fate of Ophelia|fate of ophelia
+Pink Pony Club
+Not Like Us
+Summer of Love
+Ordinary
+Opalite
+United in Grief
+Espresso
+Flowers
+A Bar Song (Tipsy)|a bar song|bar song|tipsy
+Lose Control
+Stick Season
+Please Please Please
+Beautiful Things
+All Too Well (10 Minute Version)|all too well
+Abracadabra
+Levitating
+As It Was
+Birds of a Feather
+Manchild
+Anxiety
+Good Luck, Babe!|good luck babe
+Drivers License|drivers license
+Until I Found You
+Training Season
+Dynamite
+Elizabeth Taylor
+Good 4 U|good 4 u|good for you
+No Time to Die
+Unholy
+Save Your Tears
+Hold On
+We Don't Talk About Bruno|we dont talk about bruno
+Meet the Grahams
+Cold Heart
+Fortnight
+Thinkin' Bout Me|thinkin bout me
+Yes, And?|yes and
+Smile
+Stay
+What Was I Made For?|what was i made for
+Luther
+Heat Waves
+Padam Padam
+Anti-Hero|anti hero
+Deja Vu|déjà vu
+Messy
+Calm Down
+Rain on Me
+Wildflower
+Water
+Taste
+Vampire
+Sports Car
+The Boy Is Mine
+Hot to Go!|hot to go
+FE!N|fein
+Houdini
+Texas Hold 'Em|texas hold em
+Butter
+Daisies
+Mourning
+Say So
+Kill Bill
+Paint the Town Red
+Like That
+I Had Some Help
+Too Sweet
+Greedy
+Easy on Me
+Seven
+Her
+Escapism
+Break My Heart
+Break My Soul
+abcdefu
+Glimpse of Us
+Feather
+Cupid
+Happier
 Mystical Magical
+Leave the Door Open
+Dance the Night
+Industry Baby
+Snooze
+Bad Habits
+Stargazing
+Bad Idea Right?|bad idea right
+Disease
+Death Bed (Coffee for Your Head)|death bed
+Cuff It
+Kings & Queens|kings and queens
+Montero (Call Me by Your Name)|montero
+Chihiro
+What I Want
+Cardigan
+Euphoria
+TV Off|tv off
+Lil Boo Thang
+Hold My Hand
+Rush
+Positions
+I'm Just Ken|im just ken
+Betty
+Love Again
+Lavender Haze
+I Ain't Worried|i aint worried
+Kiss Me More
+Million Dollar Baby
+Wondering Why
+Wild Ones
+Ghost
+Exile
+Life Goes On
+II Most Wanted|2 most wanted
+Physical
+Enemy
+Peaches
+Daylight
+Brutal
+Last Night
+Agora Hills
+Nasty
+Karma
+Saturn
+Squabble Up
+Creepin'|creepin
+I Remember Everything
+Mood
+Austin
+Nokia
+Where the Wild Things Are
+Happier Than Ever
+Burn It Down
+Get Him Back!|get him back
+Shivers
+Nonsense
+Barbie World
+Permission to Dance
+Tennessee Orange
+Willow
+Yummy
+Lunch
+Savage
+Big Energy
+About Damn Time
+Illusion
+Woman
+I Can Do It with a Broken Heart
+IDGAF
+Ditto
+TQG
+Traitor
+Way 2 Sexy
+Is It Over Now?|is it over now
+Something in the Orange
+Pink Venom
+Laugh Now Cry Later
+August
+Boy's a Liar Pt. 2|boys a liar
+Snow on the Beach
+Love Somebody
+Hiss
+Lonely
+Stupid Love
+Titi Me Pregunto|tití me preguntó
+Take My Breath
+The Door|door
+First Person Shooter
+Under the Influence
+Bad Dreams
+Good Days
+Bam Bam
+Northern Attitude
+Roses
+Pink Skies
+Shut Down
+If the World Was Ending
+Before You Go
+Ain't No Love in Oklahoma|aint no love in oklahoma
+Up
+Lovin on Me
+Son of a Sinner
+Intentions
+Pink
+First Class
+Pepas
+Sunroof
 Sorry I'm Here for Someone Else|sorry im here for someone else
+Push Ups
+Body
+Carolina
+Toosie Slide
+Therefore I Am
+'Til You Can't|til you cant
+Made You Look
+16 Carriages
+Wait for U|wait for you
+Family Ties
+Virgo's Groove|virgos groove
+Champagne Problems
+Super Shy
+I Drink Wine
+Fancy Like
+Need to Know
+Go Crazy
+Thats What I Want|that's what i want
+Players
+Rockstar
+Surface Pressure
+Just Wanna Rock
+Oh My God
+Anyone
+Lemonade
+Sunshine
+What's Poppin|whats poppin
+Blueberry Faygo
+Bejeweled
+Alien Superstar
+Ella Baila Sola
+Whoopty
+Left and Right
+Need a Favor
+Music for a Sushi Restaurant
+I'm the Problem|im the problem
+Holy
+My Head & My Heart|my head and my heart
+I Like You (A Happier Song)|i like you
+Late Night Talking
+Jimmy Cooks
+My Future
+Sweetest Pie
+Dial Drunk
+The Scotts|scotts
+But Daddy I Love Him
+I Am Not Okay
+Exes
+Dakiti|dákiti
+I Hate U|i hate you
+Vegas
+Save Me
+Tyrant
+You Proof
+N95
+Bodyguard
+Numb Little Bug
+Forget Me
+Midnight Rain
+Slow It Down
+Slime You Out
+Pour Me a Drink
+Who's Afraid of Little Old Me?|whos afraid of little old me
+Chemical
+One Right Now
+Monster
+Down Bad
+Just in Case
+Miles on It
+Franchise
+Cowgirls
+Wish You the Best
+Don't Go Yet|dont go yet
+Sand in My Boots
+Super Gremlin
+High Road
+Bongos
+Lies Lies Lies
+Knife Talk
+Watermelon Moonshine
+Rich Flex
+Buy Dirt
+Die Hard
+Wasted on You
+2 Be Loved (Am I Ready)|2 be loved
+Overdrive
+Rock and a Hard Place
+Somebody Loves Me
+Search & Rescue|search and rescue
+Me Porto Bonito
+Heart Like a Truck
+Next Thing You Know
+Sun Goes Down
+Forever After All
+Special
+Whiskey Whiskey
+We Can't Be Friends|we cant be friends
+Thank God
+Cooped Up
+Revival
+Wonder
+Enough Is Enough
+Oklahoma Smokeshow
+Wants and Needs
+Truck Bed
+Wildflowers and Wild Horses
+The Kind of Love We Make|kind of love we make
+Every Chance I Get
+Fall in Love
+Dirt Cheap
 """, """
 Billie Jean
 Hey Ya!|hey ya
@@ -30786,201 +30786,201 @@ Toronto
 Mexico City
 Montreal|montréal
 Vancouver
-Cancun|cancún
-Tijuana
-Calgary
 Ottawa
-Guadalajara
-Quebec City|québec city|quebec
+Calgary
+Halifax
 Edmonton
 Winnipeg
-Acapulco
-Cabo San Lucas|cabo|los cabos
-Puerto Vallarta
-Monterrey
-Niagara Falls
-Halifax
+Quebec City|québec city|quebec
 Victoria
-Playa del Carmen
-Tulum
-Cozumel
-Juarez|ciudad juarez|ciudad juárez
-Oaxaca
-Puebla
-Mazatlan|mazatlán
-Merida|mérida
-Veracruz
-Banff
-Whistler
-Saskatoon
-Regina
 St. John's|st johns
-Hamilton
-Kitchener
-Windsor
-Mississauga
-Brampton
-Surrey
-Burnaby
-Kelowna
-Kamloops
-Nanaimo
-Prince George
-Lethbridge
-Red Deer
-Medicine Hat
-Fort McMurray
-Moose Jaw
-Brandon
-Thunder Bay
-Sudbury
-Sault Ste. Marie|sault ste marie
-Barrie
-Kingston
-Oshawa
-Guelph
-Waterloo
-Cambridge
-St. Catharines|st catharines
-Peterborough
-Belleville
-Laval
-Gatineau
-Sherbrooke
-Trois-Rivieres|trois-rivières|trois rivieres
-Saguenay
-Moncton
-Fredericton
-Saint John
-Charlottetown
-Sydney
-Whitehorse
-Yellowknife
-Iqaluit
-Dawson City
-Jasper
-Churchill
+Guadalajara
 London
+Monterrey
+Hamilton
+Banff
+Iqaluit
+Saskatoon
+Mississauga
+Whitehorse
+Tijuana
+Yellowknife
+Regina
+Cancun|cancún
+Kelowna
+Juarez|ciudad juarez|ciudad juárez
+Windsor
+Brampton
+Thunder Bay
+Puerto Vallarta
+Cabo San Lucas|cabo|los cabos
+Kingston
+Acapulco
+Sudbury
+Moncton
+Merida|mérida
+Culiacan|culiacán
+Kitchener
+San Miguel de Allende
+Kamloops
+Sault Ste. Marie|sault ste marie
+Surrey
+Saint John
+Dawson City
+Puebla
+Cozumel
+Churchill
 Markham
-Vaughan
-Richmond Hill
+Medicine Hat
+Charlottetown
+Mexicali
+Toluca
+Oaxaca
+Prince George
+Nanaimo
+Burnaby
+Guelph
+Saguenay
+Zihuatanejo
+Fredericton
+Gander
+Mazatlan|mazatlán
+Barrie
+Niagara Falls
+St. Catharines|st catharines
 Oakville
-Burlington
-Richmond
+Waterloo
+Gatineau
+Trois-Rivieres|trois-rivières|trois rivieres
+Fort McMurray
+Veracruz
+Laval
 Abbotsford
-Coquitlam
-Chilliwack
-Vernon
-Penticton
-Tofino
+Queretaro|querétaro
+Lethbridge
+Oshawa
+Peterborough
+Isla Mujeres
+Burlington
+Timmins
+Sydney
+Sherbrooke
+Vaughan
+La Paz
+Richmond
+Belleville
+Matamoros
+Stratford
+Cuernavaca
+Red Deer
+Hermosillo
+Playa del Carmen
+Whistler
 Squamish
-Canmore
-Lake Louise
-Drumheller
+Chihuahua
+North Bay
 Grande Prairie
+Moose Jaw
+Ensenada
+Brandon
+Guanajuato
+Lunenburg
+Niagara-on-the-Lake|niagara on the lake
+Leon|león
+San Luis Potosi|san luis potosí
+Richmond Hill
+Chilliwack
+Cornwall
+Kenora
+Penticton
+Cambridge
+Tulum
+Lake Louise
+Coquitlam
 Lloydminster
 Prince Albert
-Swift Current
-Thompson
+Canmore
 Flin Flon
-Kenora
-Timmins
-North Bay
-Stratford
-Niagara-on-the-Lake|niagara on the lake
-Tobermory
-Cornwall
-Brockville
-Mont-Tremblant|mont tremblant
-Rimouski
-Gaspe|gaspé
-Drummondville
-Granby
-Levis|lévis
-Bathurst
-Miramichi
-Truro
-Lunenburg
-Peggy's Cove|peggys cove
-Corner Brook
-Gander
-Summerside
-Chihuahua
-Leon|león
-Queretaro|querétaro
-San Miguel de Allende
-Guanajuato
-Ensenada
-Mexicali
-Nogales
-Matamoros
-Nuevo Laredo
-Reynosa
-Tampico
-Toluca
-Cuernavaca
-Taxco
+Colima
 Morelia
-Zacatecas
+Tampico
+Saltillo
+Tobermory
+Aguascalientes
+Drumheller
+Torreon|torreón
+Vernon
+Pachuca
+Peggy's Cove|peggys cove
+Tofino
+Puerto Penasco|puerto peñasco|rocky point
 Durango
-Hermosillo
-Culiacan|culiacán
-La Paz
-Loreto
-Ixtapa
-Zihuatanejo
-Huatulco
-Campeche
-Villahermosa
+Brockville
+Zacatecas
+Piedras Negras
+Nuevo Laredo
+Jasper
+Cholula
+Thompson
+Xalapa|jalapa
+Nogales
+Reynosa
+Rimouski
+Swift Current
+Miramichi
+Corner Brook
+Truro
+Holbox
+Los Mochis
 Tuxtla Gutierrez|tuxtla gutiérrez|tuxtla
 San Cristobal de las Casas|san cristóbal de las casas|san cristobal
-Rosarito
-Tecate
-San Felipe
-Puerto Penasco|puerto peñasco|rocky point
-Guaymas
-San Carlos
-Los Mochis
-Torreon|torreón
-Saltillo
-San Luis Potosi|san luis potosí
-Aguascalientes
-Tepic
-Colima
-Manzanillo
-Uruapan
-Patzcuaro|pátzcuaro
-Pachuca
-Tlaxcala
-Xalapa|jalapa
-Cordoba|córdoba
-Orizaba
+Gaspe|gaspé
+Drummondville
 Coatzacoalcos
-Chetumal
-Bacalar
-Valladolid
-Progreso
-Isla Mujeres
-Holbox
-Puerto Escondido
-Sayulita
-San Blas
-Todos Santos
-Tequila
-Cholula
-Ciudad Victoria
-Piedras Negras
-Ciudad Acuna|ciudad acuña|acuna
-Agua Prieta
-Ciudad Obregon|ciudad obregón
-Navojoa
-Celaya
-Irapuato
-Salamanca
-Zamora
-Tehuacan|tehuacán
+Levis|lévis
+Rosarito
+Summerside
+Bathurst
 Tapachula
+Loreto
+Ciudad Obregon|ciudad obregón
+Puerto Escondido
+San Felipe
+Mont-Tremblant|mont tremblant
+Manzanillo
+Huatulco
+Bacalar
+Agua Prieta
+Tecate
+Campeche
+Tequila
+Ciudad Acuna|ciudad acuña|acuna
+Guaymas
+Taxco
+Villahermosa
+Patzcuaro|pátzcuaro
+Ciudad Victoria
+Tepic
+Chetumal
+Valladolid
+Todos Santos
+Uruapan
+Granby
+Sayulita
+Celaya
+Tlaxcala
+Progreso
+Irapuato
+San Carlos
+Ixtapa
+Orizaba
+Zamora
+Navojoa
+Tehuacan|tehuacán
 Palenque
+San Blas
+Cordoba|córdoba
+Salamanca
 Comitan|comitán
 """, """
 New York
@@ -31019,276 +31019,276 @@ Dallas
 
 _rare_turn('Name a famous building, monument or landmark in the United States', GEO, 'd_uslandmarks', """
 Statue of Liberty
+Area 51
+Mount St. Helens|mt st helens
+Mount Rushmore|mt rushmore
 Empire State Building
 The White House|white house
-Golden Gate Bridge
-Mount Rushmore|mt rushmore
-Grand Canyon
-Hollywood Sign
-Lincoln Memorial
-Washington Monument
-U.S. Capitol|capitol|capitol building|us capitol
-Gateway Arch|st. louis arch|st louis arch|the arch
-Space Needle
-Times Square
-Brooklyn Bridge
-Central Park
-Niagara Falls
-Hoover Dam
-The Alamo|alamo
-Liberty Bell
-Independence Hall
-The Pentagon|pentagon
+Denali|mount mckinley|mt mckinley
+Route 66
 One World Trade Center|freedom tower|world trade center
-Chrysler Building
+Mar-a-Lago
+Rock and Roll Hall of Fame
+The Pentagon|pentagon
+Niagara Falls
+Mount Rainier|mt rainier
+Golden Gate Bridge
+Field of Dreams
+Hollywood Walk of Fame|walk of fame
 Willis Tower|sears tower
 Disney World|walt disney world|cinderella castle|magic kingdom
-Disneyland
-Las Vegas Strip|the strip|vegas strip
-Alcatraz
-Old Faithful|yellowstone
-Yosemite|half dome|el capitan
-Denali|mount mckinley|mt mckinley
-Pearl Harbor|uss arizona memorial
-Jefferson Memorial
-Vietnam Veterans Memorial|vietnam memorial|the wall
-Martin Luther King Jr. Memorial|mlk memorial
-World War II Memorial|wwii memorial
-Arlington National Cemetery|arlington cemetery|tomb of the unknown soldier
-Smithsonian|smithsonian institution|air and space museum
-Supreme Court|supreme court building
-Library of Congress
-Ford's Theatre|fords theatre|fords theater
-Mount Vernon
-Monticello
-Graceland
-Biltmore|biltmore estate
-Hearst Castle
-Fallingwater
-Guggenheim|guggenheim museum
-The Met|metropolitan museum of art|met museum
-MoMA|museum of modern art
-Rockefeller Center|30 rock|top of the rock
-Grand Central Terminal|grand central station|grand central
-Flatiron Building
-Radio City Music Hall|radio city
-Madison Square Garden|msg
-Yankee Stadium
-Fenway Park
-Wrigley Field
-Rose Bowl
-Superdome
-Lambeau Field
-Churchill Downs
-Indianapolis Motor Speedway|indy 500 track|the brickyard
-Kennedy Space Center|cape canaveral
-Rock and Roll Hall of Fame
-Mall of America
-Navy Pier
-Cloud Gate|the bean|bean
-French Quarter|bourbon street
-Bellagio|bellagio fountains
-The Sphere|sphere
-Pike Place Market|pike place
-Fisherman's Wharf|fishermans wharf|pier 39
-Lombard Street
-Painted Ladies
-Coit Tower
-Transamerica Pyramid
-Griffith Observatory
-Santa Monica Pier
-Hollywood Walk of Fame|walk of fame
-TCL Chinese Theatre|graumans chinese theatre|chinese theatre
-Venice Beach
-Rodeo Drive
-Coney Island
-Ellis Island
-9/11 Memorial|ground zero|911 memorial
-Wall Street|charging bull
-The High Line|high line
-Plymouth Rock
-Bunker Hill|bunker hill monument
-Old North Church
-Faneuil Hall
-Gettysburg|gettysburg battlefield
-Fort Sumter
-Fort McHenry
-Jamestown
-Colonial Williamsburg|williamsburg
-Mackinac Bridge
-Crazy Horse Memorial
-Devils Tower
-Badlands
-Carlsbad Caverns
-Mesa Verde
-Monument Valley
-Four Corners|four corners monument
-Antelope Canyon
-Horseshoe Bend
-Zion|zion national park
-Bryce Canyon
-Delicate Arch|arches|arches national park
-Great Salt Lake
-Mount St. Helens|mt st helens
-Mount Rainier|mt rainier
-Crater Lake
-Redwoods|redwood national park
-General Sherman Tree|sequoia national park
-Death Valley
-Lake Tahoe
-Route 66
-Cadillac Ranch
-Wall Drug
-Corn Palace
-Field of Dreams
-Cape Hatteras Lighthouse|outer banks
-Wright Brothers Memorial|kitty hawk
-Stone Mountain
-Everglades
-Southernmost Point|key west
-South Beach
-Epcot|spaceship earth
-Universal Studios
-SeaWorld|sea world
-Kilauea|hawaii volcanoes national park
-Diamond Head
-Waikiki|waikiki beach
-Iolani Palace
-Mammoth Cave
-Great Smoky Mountains|smoky mountains
-Blue Ridge Parkway
-Natural Bridge
-Luray Caverns
-Chesapeake Bay Bridge|chesapeake bay bridge-tunnel
-Verrazzano-Narrows Bridge|verrazano bridge|verrazzano bridge
-George Washington Bridge
-Lincoln Tunnel
-Holland Tunnel
-National Mall
-Watergate
-Kennedy Center
-Lincoln Center
-Carnegie Hall
-Apollo Theater
-Grand Ole Opry
-Ryman Auditorium|ryman
-Sun Studio
-Beale Street
-San Antonio River Walk|river walk|riverwalk
-Dealey Plaza
-Oklahoma City National Memorial
-Union Station
-Astrodome
-AT&T Stadium|jerry world
-Soldier Field
-St. Patrick's Cathedral|st patricks cathedral
-Washington National Cathedral|national cathedral
-Trinity Church
-Mormon Temple|salt lake temple|temple square
-Crystal Cathedral
-Air Force Academy Chapel|cadet chapel
-West Point
-Naval Academy
-Harvard Yard|harvard
-Texas State Capitol
-Mission San Juan Capistrano
-Golden Gate Park
-Balboa Park
-San Diego Zoo
-Hotel del Coronado
-Getty Center|the getty
-Hollywood Bowl
-Dodger Stadium
-Staples Center|crypto.com arena
-The Forum
 Queen Mary
-Winchester Mystery House
-Big Sur|bixby bridge
-Mount Whitney
-Mount Shasta
-Glen Canyon Dam
-Lake Mead
-Lake Powell
-Meteor Crater
-Petrified Forest
-Tombstone|ok corral
-Taos Pueblo
-White Sands
-Area 51
-Bonneville Salt Flats
-Pikes Peak
-Red Rocks|red rocks amphitheatre
-Garden of the Gods
-Royal Gorge Bridge|royal gorge
-Grand Teton|grand tetons
-Glacier National Park
-Little Bighorn|little bighorn battlefield
-Mount Hood
-Multnomah Falls
-Mendenhall Glacier
-Glacier Bay
-Chicago Theatre|chicago theater
-Tribune Tower
-Wrigley Building
-John Hancock Center|hancock tower
-Buckingham Fountain
-Field Museum
-Art Institute of Chicago|art institute
-Shedd Aquarium
-Mackinac Island|grand hotel
-Sleeping Bear Dunes
-Henry Ford Museum|greenfield village
-Renaissance Center
-Motown Museum|hitsville usa
-Pro Football Hall of Fame
-Baseball Hall of Fame|cooperstown
-Basketball Hall of Fame
-Louisville Slugger Museum
-Lookout Mountain|rock city|ruby falls
-Dollywood
-Parthenon in Nashville|nashville parthenon
-National Civil Rights Museum|lorraine motel
-Vulcan statue
-USS Alabama
-Georgia Aquarium
-World of Coca-Cola|world of coke
-Centennial Olympic Park
-Fox Theatre
-Forsyth Park|savannah historic district
-Rainbow Row
-Myrtle Beach Boardwalk|myrtle beach
-Daytona International Speedway|daytona
-Castillo de San Marcos|st. augustine fort
-Busch Gardens
-Sunshine Skyway Bridge|skyway bridge
-Seven Mile Bridge
-Vizcaya
-Art Deco District
-Mar-a-Lago
-The Breakers|breakers
-Hershey Park|hersheypark
-Longwood Gardens
-Philadelphia Museum of Art|rocky steps
-Reading Terminal Market
-Eastern State Penitentiary
-Valley Forge
-Boardwalk|atlantic city boardwalk
-Lucy the Elephant
-Mystic Seaport
-Newport Mansions|newport mansions
-Mount Washington|mount washington cog railway
-Old Man of the Mountain
-Acadia|acadia national park|cadillac mountain
-Portland Head Light
-Ben & Jerry's Factory|ben and jerrys factory
-Cape Cod|cape cod national seashore
+Grand Canyon
+Hoover Dam
+Arlington National Cemetery|arlington cemetery|tomb of the unknown soldier
+Madison Square Garden|msg
+Lake Tahoe
+Death Valley
+Disneyland
+West Point
+Jamestown
+Biltmore|biltmore estate
+Brooklyn Bridge
+Central Park
 USS Constitution|old ironsides
-Paul Revere House
-Boston Common|boston public garden
-Freedom Trail
-Salem Witch Museum|salem
+Kennedy Center
+U.S. Capitol|capitol|capitol building|us capitol
+Yosemite|half dome|el capitan
+Graceland
+Fallingwater
+Washington Monument
+TCL Chinese Theatre|graumans chinese theatre|chinese theatre
+Alcatraz
+Flatiron Building
+Big Sur|bixby bridge
+Chrysler Building
+Mount Whitney
+Wrigley Field
+Devils Tower
+The Met|metropolitan museum of art|met museum
+Times Square
+Yankee Stadium
+Soldier Field
+Cape Cod|cape cod national seashore
+Fenway Park
+AT&T Stadium|jerry world
+Southernmost Point|key west
+Epcot|spaceship earth
+Acadia|acadia national park|cadillac mountain
+Gateway Arch|st. louis arch|st louis arch|the arch
+Mackinac Island|grand hotel
+Smithsonian|smithsonian institution|air and space museum
+Crazy Horse Memorial
+Coney Island
+Library of Congress
+Dodger Stadium
+Crater Lake
+Cloud Gate|the bean|bean
+Staples Center|crypto.com arena
+Dollywood
+Hearst Castle
+Grand Ole Opry
+Ellis Island
+Wall Street|charging bull
+Mount Vernon
+Pearl Harbor|uss arizona memorial
+Las Vegas Strip|the strip|vegas strip
+Winchester Mystery House
+General Sherman Tree|sequoia national park
+Great Salt Lake
+Grand Central Terminal|grand central station|grand central
+Space Needle
+Rockefeller Center|30 rock|top of the rock
+Mammoth Cave
+Stone Mountain
+Rose Bowl
+Everglades
+Liberty Bell
+Monument Valley
+Newport Mansions|newport mansions
+Hollywood Sign
+Mall of America
+Mount Shasta
+Pikes Peak
+Baseball Hall of Fame|cooperstown
+Lake Powell
+Great Smoky Mountains|smoky mountains
+9/11 Memorial|ground zero|911 memorial
+Mount Washington|mount washington cog railway
+Verrazzano-Narrows Bridge|verrazano bridge|verrazzano bridge
+Meteor Crater
+Plymouth Rock
+Naval Academy
+Chesapeake Bay Bridge|chesapeake bay bridge-tunnel
+Kilauea|hawaii volcanoes national park
+Superdome
+Zion|zion national park
+Guggenheim|guggenheim museum
+Pro Football Hall of Fame
+Lake Mead
+Monticello
+Basketball Hall of Fame
+The Forum
+Mount Hood
+Tombstone|ok corral
+Badlands
+Kennedy Space Center|cape canaveral
+George Washington Bridge
+Astrodome
+MoMA|museum of modern art
+Sunshine Skyway Bridge|skyway bridge
+Venice Beach
+Lincoln Memorial
+The Breakers|breakers
+Indianapolis Motor Speedway|indy 500 track|the brickyard
+Four Corners|four corners monument
+Fort Sumter
+Glacier National Park
+St. Patrick's Cathedral|st patricks cathedral
+Carnegie Hall
+Washington National Cathedral|national cathedral
+Daytona International Speedway|daytona
+Mackinac Bridge
+Red Rocks|red rocks amphitheatre
+Watergate
+John Hancock Center|hancock tower
+Valley Forge
+Lambeau Field
+Hollywood Bowl
+Vietnam Veterans Memorial|vietnam memorial|the wall
+The Alamo|alamo
+The High Line|high line
+Lombard Street
+SeaWorld|sea world
+Trinity Church
+Radio City Music Hall|radio city
+National Mall
+Mesa Verde
+Bellagio|bellagio fountains
+Redwoods|redwood national park
+Old Faithful|yellowstone
+Griffith Observatory
+Bonneville Salt Flats
+Mormon Temple|salt lake temple|temple square
+Bryce Canyon
+Art Institute of Chicago|art institute
+Independence Hall
+USS Alabama
+Ford's Theatre|fords theatre|fords theater
+Dealey Plaza
+Seven Mile Bridge
+Transamerica Pyramid
+Old Man of the Mountain
+Lincoln Center
+Georgia Aquarium
+Renaissance Center
+Gettysburg|gettysburg battlefield
+Hershey Park|hersheypark
+Waikiki|waikiki beach
+Apollo Theater
+Parthenon in Nashville|nashville parthenon
+White Sands
+Taos Pueblo
+Eastern State Penitentiary
+Field Museum
+Blue Ridge Parkway
+Carlsbad Caverns
+Ryman Auditorium|ryman
+French Quarter|bourbon street
+Glen Canyon Dam
+Holland Tunnel
+San Diego Zoo
+Multnomah Falls
+Golden Gate Park
+The Sphere|sphere
+Antelope Canyon
+Petrified Forest
+Crystal Cathedral
+Wall Drug
+Getty Center|the getty
+Lincoln Tunnel
+Diamond Head
+Hotel del Coronado
+Painted Ladies
+Henry Ford Museum|greenfield village
+Grand Teton|grand tetons
+Philadelphia Museum of Art|rocky steps
+Sleeping Bear Dunes
+Faneuil Hall
+Colonial Williamsburg|williamsburg
+Cadillac Ranch
+Supreme Court|supreme court building
+Busch Gardens
+Pike Place Market|pike place
+Fort McHenry
+Union Station
 Walden Pond
+Castillo de San Marcos|st. augustine fort
+Coit Tower
+Iolani Palace
+Texas State Capitol
+Freedom Trail
+Longwood Gardens
+Universal Studios
+Rodeo Drive
+Garden of the Gods
+World War II Memorial|wwii memorial
+Old North Church
+Balboa Park
+Bunker Hill|bunker hill monument
+National Civil Rights Museum|lorraine motel
+Oklahoma City National Memorial
+Little Bighorn|little bighorn battlefield
+Lookout Mountain|rock city|ruby falls
+Vizcaya
+South Beach
+Santa Monica Pier
+Churchill Downs
+Tribune Tower
+Boston Common|boston public garden
+Jefferson Memorial
+Royal Gorge Bridge|royal gorge
+Mendenhall Glacier
+Beale Street
+Navy Pier
+Shedd Aquarium
+Horseshoe Bend
+Buckingham Fountain
+Motown Museum|hitsville usa
+Glacier Bay
+Delicate Arch|arches|arches national park
+Lucy the Elephant
+Mission San Juan Capistrano
+Boardwalk|atlantic city boardwalk
+Martin Luther King Jr. Memorial|mlk memorial
+Luray Caverns
+San Antonio River Walk|river walk|riverwalk
+Art Deco District
+Corn Palace
+Wrigley Building
+World of Coca-Cola|world of coke
+Cape Hatteras Lighthouse|outer banks
+Vulcan statue
+Portland Head Light
+Fisherman's Wharf|fishermans wharf|pier 39
+Fox Theatre
+Chicago Theatre|chicago theater
+Sun Studio
+Natural Bridge
+Centennial Olympic Park
+Harvard Yard|harvard
+Paul Revere House
+Reading Terminal Market
+Wright Brothers Memorial|kitty hawk
+Ben & Jerry's Factory|ben and jerrys factory
+Mystic Seaport
+Rainbow Row
 Lexington Green|lexington and concord
+Louisville Slugger Museum
+Air Force Academy Chapel|cadet chapel
+Myrtle Beach Boardwalk|myrtle beach
+Forsyth Park|savannah historic district
+Salem Witch Museum|salem
 """, """
 Eiffel Tower
 Big Ben
