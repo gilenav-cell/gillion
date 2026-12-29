@@ -1531,6 +1531,9 @@ Kenan & Kel|kenan and kel
 The Jamie Foxx Show|jamie foxx show
 The Wayans Bros.|wayans bros|wayans brothers
 The Steve Harvey Show|steve harvey show
+Night Court
+Perfect Strangers
+ALF
 Hangin' with Mr. Cooper|hangin with mr cooper|mr cooper
 The Parkers|parkers
 Smart Guy
@@ -1540,15 +1543,14 @@ Ellen
 Caroline in the City
 Suddenly Susan
 Veronica's Closet|veronicas closet
+Sex and the City
 Cybill
 Grace Under Fire
 Empty Nest
-Night Court
-Perfect Strangers
 Seinfeld twice is wrong
-ALF
 Dinosaurs
 Major Dad
+Ally McBeal
 Evening Shade
 Boy Meets World twice is wrong
 Blossom twice is wrong
@@ -1567,15 +1569,20 @@ Saved by the Bell: The College Years|the college years
 Sports Night
 The Larry Sanders Show|larry sanders show|larry sanders
 Dream On
+Mr. Belvedere|mr belvedere
+Newhart
+Clueless
+Charles in Charge
 Arli$$|arliss
-Sex and the City
-Ally McBeal
 Freaks and Geeks is wrong
 Two Guys, a Girl and a Pizza Place|two guys and a girl|two guys a girl and a pizza place
 The Hughleys|hughleys
 Becker
 Jesse
 Unhappily Ever After
+Head of the Class
+227
+Amen
 The Secret World of Alex Mack is wrong
 Herman's Head|hermans head
 Get a Life
@@ -1585,6 +1592,9 @@ Cosby
 Boston Common
 Men Behaving Badly
 Third Watch is wrong
+The Hogan Family|hogan family
+Mr. Bean|mr bean
+My Two Dads
 The John Larroquette Show|john larroquette show
 Dave's World|daves world
 Something So Right
@@ -1594,6 +1604,11 @@ The Jeff Foxworthy Show|jeff foxworthy show
 Sparks
 Homeboys in Outer Space
 The Parent 'Hood|the parent hood|parent hood
+Absolutely Fabulous|ab fab
+The Norm Show|norm
+Out of This World
+Weird Science
+Harry and the Hendersons
 Roc
 Thea
 On Our Own
@@ -1603,28 +1618,21 @@ Brotherly Love
 Teen Angel
 You Wish
 Two of a Kind
+Just the Ten of Us
 Meego
 Family Ties is wrong
-Mr. Belvedere|mr belvedere
-Head of the Class
-227
-Amen
-Newhart
 The Golden Palace|golden palace
 Nurses
+Red Dwarf
+Action
 Dear John
 The Torkelsons|torkelsons
-Clueless
-The Hogan Family|hogan family
-Charles in Charge
 Bob
 Hearts Afire
 Love & War|love and war
 The Naked Truth|naked truth
 Davis Rules
 Baby Talk
-Absolutely Fabulous|ab fab
-Mr. Bean|mr bean
 Keeping Up Appearances
 Father Ted
 The Vicar of Dibley|vicar of dibley
@@ -1633,7 +1641,6 @@ Pearl
 Ink
 Soul Man
 Working
-The Norm Show|norm
 It's Like, You Know...|its like you know
 Zoe, Duncan, Jack and Jane|zoe duncan jack and jane
 Ladies Man
@@ -1642,7 +1649,6 @@ All-american Girl|all american girl
 The George Carlin Show|george carlin show
 Doctor Doctor
 Down the Shore
-Red Dwarf
 One Foot in the Grave
 The Red Green Show|red green show
 Women of the House
@@ -1660,12 +1666,6 @@ For Your Love
 Linc's|lincs
 Grown Ups
 Shasta McNasty
-Out of This World
-My Two Dads
-Just the Ten of Us
-Action
-Weird Science
-Harry and the Hendersons
 Kids in the Hall is wrong
 """.replace('Blossom twice is wrong\n', '').replace('Freaks and Geeks is wrong\n', '').replace('The Secret World of Alex Mack is wrong\n', '').replace('Third Watch is wrong\n', '').replace('Boy Meets World twice is wrong\n', '').replace('Family Ties is wrong\n', '').replace('Seinfeld twice is wrong\n', '').replace('Kids in the Hall is wrong\n', ''), """
 The Office|office
@@ -1774,6 +1774,8 @@ Sammy Kershaw|kershaw
 Tracy Byrd
 Clay Walker
 Neal McCoy
+Keith Whitley|whitley
+Zach Top
 Trace Adkins|adkins
 Rodney Atkins
 Craig Morgan
@@ -1787,6 +1789,9 @@ Aaron Tippin|tippin
 Ricky Van Shelton
 Ricky Skaggs|skaggs
 Marty Stuart
+Gene Autry|autry
+Brett Eldredge
+Kip Moore
 Marty Robbins
 Buck Owens
 Roger Miller
@@ -1799,6 +1804,16 @@ Ray Price
 Porter Wagoner|wagoner
 Don Williams
 Mel Tillis
+Bob Wills|bob wills and his texas playboys
+Hank Snow|snow
+Randy Houser|houser
+Jimmie Allen
+Jimmy Dean
+Roy Acuff
+Jimmie Rodgers
+Billy Strings
+John Prine|prine
+Tyler Hubbard
 Charlie Rich
 Charlie Daniels
 Kris Kristofferson|kristofferson
@@ -1812,6 +1827,13 @@ Ronnie Milsap|milsap
 Lee Greenwood|greenwood
 Earl Thomas Conley
 John Anderson
+Tex Ritter|ritter
+Tyler Farr
+Bobby Bare|bare
+Steve Wariner|wariner
+Rodney Crowell|crowell
+Jerry Jeff Walker
+Bill Monroe
 George Canyon is wrong
 Sturgill Simpson
 Jason Isbell|isbell
@@ -1824,6 +1846,11 @@ Warren Zeiders|zeiders
 Koe Wetzel
 Cody Jinks
 Jamey Johnson
+Doug Stone
+Bryan White
+Darryl Worley|worley
+Mark Wills
+Ryan Hurd|hurd
 Aaron Lewis
 Kid Rock
 Lyle Lovett|lovett
@@ -1837,40 +1864,32 @@ Corey Kent
 Nate Smith
 Tucker Wetmore
 Dylan Scott
-Bob Wills|bob wills and his texas playboys
-Gene Autry|autry
-Tex Ritter|ritter
-Hank Snow|snow
+Ryan Bingham|bingham
+Frankie Ballard|ballard
+Matt Stell|stell
 Webb Pierce
 Don Gibson
 Hank Thompson
-Tyler Farr
-Randy Houser|houser
 Eric Paslay|paslay
 David Nail
 Dylan Gossett|gossett
+Daniel O'Donnell|daniel odonnell
+Jimmy Wayne
+James Otto|otto
+Steve Holy|holy
+Craig Campbell
 Jackson Dean
-Brett Eldredge
-Bobby Bare|bare
 Johnny Rodriguez
 Gene Watson
 John Conlee|conlee
 Gary Morris
 Dan Seals
-Steve Wariner|wariner
-Keith Whitley|whitley
 Vern Gosdin|gosdin
-Doug Stone
-Bryan White
 David Lee Murphy
 Kevin Sharp
 Billy Dean
-Rodney Crowell|crowell
-Darryl Worley|worley
-Jimmie Allen
 Andy Griggs
 Jack Ingram
-Jerry Jeff Walker
 Billy Joe Shaver|shaver
 Ray Wylie Hubbard|hubbard
 Gary P. Nunn|gary p nunn
@@ -1886,9 +1905,7 @@ Drake Milligan|milligan
 Bryan Martin
 Tyler Braden
 Josh Ross
-Mark Wills
 Willie Jones
-Jimmy Dean
 Jim Ed Brown|browns
 Bobby Goldsboro|goldsboro
 Paul Brandt|brandt
@@ -1898,21 +1915,15 @@ Tim Hicks
 George Canyon|canyon
 Johnny Reid
 Aaron Pritchett|pritchett
-Roy Acuff
 John Williamson
 Adam Brand
 James Blundell|blundell
-Daniel O'Donnell|daniel odonnell
 Tony Rice
 David Rawlings
 James McMurtry|mcmurtry
 Robert Ellis
-Jimmie Rodgers
-Ryan Bingham|bingham
-Bill Monroe
 Chris Knight
 Paul Cauthen|cauthen
-Billy Strings
 Bruce Robison
 Jim Lauderdale|lauderdale
 Buddy Miller
@@ -1923,21 +1934,11 @@ Ken Mellons
 Jeff Carson
 Ricky Lynn Gregg
 Tim Rushlow
-John Prine|prine
 Jeff Bates
 Jason Michael Carroll
-Jimmy Wayne
-James Otto|otto
 Josh Thompson
-Steve Holy|holy
-Craig Campbell
-Kip Moore
-Frankie Ballard|ballard
 George Birge|birge
-Matt Stell|stell
 Travis Denning|denning
-Ryan Hurd|hurd
-Tyler Hubbard
 Adam Doleac|doleac
 Stephen Wilson Jr.|stephen wilson jr
 Charles Wesley Godwin|godwin
@@ -1945,7 +1946,6 @@ John R. Miller|john r miller
 Nick Shoulders
 Waylon Wyatt
 Zach John King
-Zach Top
 Josh Meloy|meloy
 Mike Ryan
 Jon Wolfe
@@ -2024,6 +2024,7 @@ Iron Man 3
 Spider-Man: No Way Home|no way home
 Spider-Man: Across the Spider-Verse|across the spider-verse|across the spiderverse
 John Wick: Chapter 2|john wick 2|john wick chapter 2
+The Godfather Part III|godfather part iii|godfather 3|godfather part 3
 The Matrix Reloaded|matrix reloaded
 The Matrix Revolutions|matrix revolutions
 Star Wars: The Force Awakens|force awakens|the force awakens
@@ -2039,6 +2040,7 @@ Creed II|creed 2
 The Santa Clause 3|santa clause 3|santa clause 3 the escape clause
 The Hunger Games: Catching Fire|catching fire
 Mockingjay|the hunger games mockingjay
+Spider-Man 3|spider man 3
 The Twilight Saga: New Moon|new moon
 Breaking Dawn|twilight breaking dawn
 Eclipse|twilight eclipse
@@ -2055,6 +2057,7 @@ Furious 7|fast and furious 7
 The Fast and the Furious: Tokyo Drift|tokyo drift
 Mission: Impossible 2|mission impossible 2
 Mission: Impossible - Fallout|fallout|mission impossible fallout
+John Wick: Chapter 4|john wick chapter 4|john wick 4
 Mission: Impossible - Ghost Protocol|ghost protocol
 The Bourne Supremacy|bourne supremacy
 The Bourne Ultimatum|bourne ultimatum
@@ -2070,6 +2073,17 @@ Wayne's World 2|waynes world 2
 Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
 Austin Powers in Goldmember|goldmember
 The Hangover Part II|hangover 2|the hangover 2|hangover part ii
+Grease 2
+Mission: Impossible III|mission impossible iii|mission impossible 3
+Lethal Weapon 3
+Rush Hour 2
+Terminator 3: Rise of the Machines|terminator 3 rise of the machines|terminator 3
+Happy Gilmore 2
+Cars 3
+The Amazing Spider-Man 2|amazing spider man 2
+Creed III|creed 3
+Men in Black II|men in black 2
+High School Musical 2
 22 Jump Street
 Anchorman 2: The Legend Continues|anchorman 2
 Zoolander 2
@@ -2085,6 +2099,22 @@ Legally Blonde 2
 Pitch Perfect 2
 Mamma Mia! Here We Go Again|mamma mia 2|here we go again
 Magic Mike XXL
+Superman III
+Star Trek IV: The Voyage Home|star trek iv the voyage home|voyage home|star trek 4
+Rambo III|rambo 3
+Speed 2: Cruise Control|speed 2 cruise control|speed 2
+Home Alone 3
+Lethal Weapon 4
+Sonic the Hedgehog 3|sonic 3
+Taken 2
+Scream 3
+The Conjuring 2|conjuring 2
+Scary Movie 2
+The Hangover Part III|hangover part iii|hangover 3
+Alien 3
+Men in Black 3
+High School Musical 3: Senior Year|high school musical 3 senior year|high school musical 3
+Despicable Me 4
 American Pie 2|american pie
 Grown Ups 2
 Paddington 2
@@ -2101,6 +2131,20 @@ The Lion King II: Simba's Pride|lion king 2
 Halloween II|halloween 2
 Scream 2
 Hotel Transylvania 2
+Star Trek III: The Search for Spock|star trek iii the search for spock|search for spock
+Daddy's Home 2|daddys home 2
+Crocodile Dundee II|crocodile dundee 2
+The Karate Kid Part III|karate kid part iii|karate kid 3
+Teenage Mutant Ninja Turtles II: The Secret of the Ooze|teenage mutant ninja turtles ii the secret of the ooze|secret of the ooze
+Beverly Hills Cop III|beverly hills cop 3
+Father of the Bride Part II|father of the bride 2
+The Expendables 2|expendables 2
+My Big Fat Greek Wedding 2
+Scream 4
+Friday the 13th Part 2
+Scary Movie 3
+Ted 2
+Madagascar 3: Europe's Most Wanted|madagascar 3 europes most wanted|madagascar 3
 Saw II|saw 2
 Evil Dead II|evil dead 2
 A Quiet Place Part II|a quiet place 2|quiet place 2
@@ -2116,6 +2160,21 @@ Predator 2
 Murder Mystery 2
 RoboCop 2|robocop 2
 Rambo: First Blood Part II|rambo 2|first blood part ii
+Police Academy 2
+Caddyshack II|caddyshack 2
+Child's Play 2|childs play 2
+Major League II|major league 2
+Kick-Ass 2|kick ass 2
+Taken 3
+Final Destination 2
+Saw III|saw 3
+Insidious: Chapter 2|insidious chapter 2|insidious 2
+Smile 2
+Paranormal Activity 2
+Cheaper by the Dozen 2
+Pitch Perfect 3
+Hotel Transylvania 3: Summer Vacation|hotel transylvania 3 summer vacation|hotel transylvania 3
+The Lego Movie 2: The Second Part|lego movie 2 the second part|lego movie 2
 Kill Bill: Volume 2|kill bill 2|kill bill vol 2
 Gladiator II|gladiator 2
 Beetlejuice Beetlejuice
@@ -2128,163 +2187,104 @@ Skyfall
 Goldfinger
 Before Sunset
 The Color of Money|color of money
-Grease 2
-Superman III
 Psycho II
-Star Trek III: The Search for Spock|star trek iii the search for spock|search for spock
+Terrifier 2
+Halloween III: Season of the Witch|halloween iii season of the witch|halloween 3
+Nutty Professor II: The Klumps|nutty professor ii the klumps|klumps
+Big Momma's House 2|big mommas house 2
+Paul Blart: Mall Cop 2|paul blart mall cop 2
+Horrible Bosses 2
+Ride Along 2
+Neighbors 2: Sorority Rising|neighbors 2 sorority rising|neighbors 2
+The Secret Life of Pets 2|secret life of pets 2
+Rio 2
+Cloudy with a Chance of Meatballs 2
+Clerks II|clerks 2
 Breakin' 2: Electric Boogaloo|breakin 2 electric boogaloo|electric boogaloo
 Meatballs Part II
 A Nightmare on Elm Street 2: Freddy's Revenge|a nightmare on elm street 2 freddys revenge|freddys revenge
-Police Academy 2
-Star Trek IV: The Voyage Home|star trek iv the voyage home|voyage home|star trek 4
 Psycho III
 Poltergeist II: The Other Side|poltergeist ii the other side|poltergeist 2
 The Texas Chainsaw Massacre 2|texas chainsaw massacre 2
-Mission: Impossible III|mission impossible iii|mission impossible 3
 Superman IV: The Quest for Peace|superman iv the quest for peace|superman 4|quest for peace
 A Nightmare on Elm Street 3: Dream Warriors|a nightmare on elm street 3 dream warriors|dream warriors
 Revenge of the Nerds II: Nerds in Paradise|revenge of the nerds ii nerds in paradise|nerds in paradise
-Daddy's Home 2|daddys home 2
 Police Academy 4: Citizens on Patrol|police academy 4 citizens on patrol|citizens on patrol
-Spider-Man 3|spider man 3
-Rambo III|rambo 3
-Crocodile Dundee II|crocodile dundee 2
+Bad Santa 2
+Zombies 2|z o m b i e s 2
 Halloween 4: The Return of Michael Myers|halloween 4 the return of michael myers|halloween 4
 Short Circuit 2
-Caddyshack II|caddyshack 2
 Arthur 2: On the Rocks|arthur 2 on the rocks
 A Nightmare on Elm Street 5: The Dream Child|a nightmare on elm street 5 the dream child
 Halloween 5
-The Karate Kid Part III|karate kid part iii|karate kid 3
 Smokey and the Bandit II|smokey and the bandit 2
-The Godfather Part III|godfather part iii|godfather 3|godfather part 3
 The NeverEnding Story II|neverending story ii|neverending story 2
-Child's Play 2|childs play 2
 Young Guns II|young guns 2
-Teenage Mutant Ninja Turtles II: The Secret of the Ooze|teenage mutant ninja turtles ii the secret of the ooze|secret of the ooze
 Problem Child 2
 House Party 2
 Child's Play 3|childs play 3
-Lethal Weapon 3
 Teenage Mutant Ninja Turtles III|tmnt 3
-Major League II|major league 2
-Beverly Hills Cop III|beverly hills cop 3
 City Slickers II|city slickers 2
 House Party 3
 Under Siege 2: Dark Territory|under siege 2 dark territory|under siege 2
-Rush Hour 2
 Free Willy 2
-Father of the Bride Part II|father of the bride 2
 Homeward Bound II: Lost in San Francisco|homeward bound ii lost in san francisco|homeward bound 2
-Speed 2: Cruise Control|speed 2 cruise control|speed 2
-Home Alone 3
-Lethal Weapon 4
 Species II
 The Odd Couple II|odd couple ii
 Pocahontas II
 The Rage: Carrie 2|rage carrie 2|carrie 2
-Sonic the Hedgehog 3|sonic 3
-Terminator 3: Rise of the Machines|terminator 3 rise of the machines|terminator 3
-The Expendables 2|expendables 2
 The Expendables 3|expendables 3
 The Raid 2|raid 2
-Kick-Ass 2|kick ass 2
 Transporter 2
 Transporter 3
-Taken 2
-Happy Gilmore 2
-Taken 3
-John Wick: Chapter 4|john wick chapter 4|john wick 4
 Nobody 2
 Extraction 2
 Blade II|blade 2
 Den of Thieves 2: Pantera|den of thieves 2 pantera|den of thieves 2
 Red 2
 The Accountant 2|accountant 2
-My Big Fat Greek Wedding 2
-Scream 3
-Scream 4
-Cars 3
-Final Destination 2
 Final Destination 3
 Final Destination 5
-Saw III|saw 3
-Insidious: Chapter 2|insidious chapter 2|insidious 2
-The Conjuring 2|conjuring 2
 The Nun II|nun ii|nun 2
-Smile 2
 Black Phone 2
-Terrifier 2
 Terrifier 3
 Zombi 2|zombie
 Creepshow 2
 Poltergeist III|poltergeist 3
 Phantasm II
-Halloween III: Season of the Witch|halloween iii season of the witch|halloween 3
-Friday the 13th Part 2
 Friday the 13th Part III|friday the 13th part 3
 Hellbound: Hellraiser II|hellbound hellraiser ii|hellraiser 2
 The Exorcist III|exorcist iii|exorcist 3
-Scary Movie 2
-Scary Movie 3
 Book of Shadows: Blair Witch 2|book of shadows blair witch 2|blair witch 2
 The Grudge 2|grudge 2
 The Hills Have Eyes 2|hills have eyes 2
 Hostel: Part II|hostel part ii|hostel 2
-Paranormal Activity 2
 Paranormal Activity 3
 Paranormal Activity 4
 The Last Exorcism Part II|last exorcism part ii
 Sinister 2
-The Amazing Spider-Man 2|amazing spider man 2
 Hellboy II: The Golden Army|hellboy ii the golden army|hellboy 2
-Creed III|creed 3
 Scary Movie 4
-Nutty Professor II: The Klumps|nutty professor ii the klumps|klumps
 Super Troopers 2
 Barbershop 2: Back in Business|barbershop 2 back in business|barbershop 2
-Cheaper by the Dozen 2
-Big Momma's House 2|big mommas house 2
-The Hangover Part III|hangover part iii|hangover 3
-Paul Blart: Mall Cop 2|paul blart mall cop 2
 Hot Tub Time Machine 2
-Horrible Bosses 2
-Ted 2
-Pitch Perfect 3
 A Haunted House 2
 Scary Movie 5
-Ride Along 2
-Neighbors 2: Sorority Rising|neighbors 2 sorority rising|neighbors 2
-Madagascar 3: Europe's Most Wanted|madagascar 3 europes most wanted|madagascar 3
 The Bad Guys 2|bad guys 2
-The Secret Life of Pets 2|secret life of pets 2
-Rio 2
-Cloudy with a Chance of Meatballs 2
-Hotel Transylvania 3: Summer Vacation|hotel transylvania 3 summer vacation|hotel transylvania 3
 The Angry Birds Movie 2|angry birds movie 2
-The Lego Movie 2: The Second Part|lego movie 2 the second part|lego movie 2
 The Nut Job 2|nut job 2
 The Addams Family 2|addams family 2
 Ne Zha 2|nezha 2
-Bad Santa 2
 Santa Paws 2: The Santa Pups|santa paws 2 the santa pups|santa paws 2
 Nativity 2: Danger in the Manger|nativity 2 danger in the manger
-Alien 3
-Men in Black II|men in black 2
-Men in Black 3
-Clerks II|clerks 2
 The Wandering Earth 2|wandering earth 2
 Critters 2
 Critters 3
 Rebel Moon – Part Two: The Scargiver|rebel moon part two the scargiver|rebel moon part two
-High School Musical 2
-High School Musical 3: Senior Year|high school musical 3 senior year|high school musical 3
 Hello Mary Lou: Prom Night II|hello mary lou prom night ii|prom night 2
 Tall Girl 2
-Zombies 2|z o m b i e s 2
 Zombies 3
 Mean Girls 2
-Despicable Me 4
 """, """
 Star Wars|a new hope
 The Godfather|godfather
@@ -2432,6 +2432,76 @@ Nasty
 Open Your Heart is wrong
 Papa Don't Preach|papa dont preach
 Holiday
+We're Not Gonna Take It|were not gonna take it
+Photograph
+Kickstart My Heart
+Panama
+Hot for Teacher
+Sister Christian
+Can't Fight This Feeling|cant fight this feeling
+Separate Ways (Worlds Apart)|separate ways
+Any Way You Want It
+You Make My Dreams|you make my dreams come true
+Maneater
+Up Where We Belong
+Lady
+Wanna Be Startin' Somethin'|wanna be startin something
+P.Y.T. (Pretty Young Thing)|pyt
+Human Nature
+Raspberry Beret
+How Will I Know
+Greatest Love of All
+Lucky Star
+Into the Groove
+Express Yourself
+She Bop
+True Colors
+Our Lips Are Sealed
+Vacation
+I Think We're Alone Now|i think were alone now
+Bust a Move
+Fight the Power
+Straight Outta Compton
+Just a Friend
+It Takes Two
+Super Freak
+Celebration
+Let's Groove|lets groove
+Ain't Nobody|aint nobody
+I'm Coming Out|im coming out
+Upside Down
+Word Up!|word up
+My Prerogative
+Pump Up the Jam
+Conga
+Electric Avenue
+Need You Tonight
+Don't Dream It's Over|dont dream its over
+Our House
+Mad World
+You Spin Me Round (Like a Record)|you spin me round
+Cruel Summer
+I Just Called to Say I Love You
+I'm Still Standing|im still standing
+Little Lies
+Everywhere
+Edge of Seventeen
+The Boys of Summer|boys of summer
+Radio Ga Ga
+I Want to Break Free
+Crazy Little Thing Called Love
+Let's Dance|lets dance
+Higher Love
+Axel F
+Holding Out for a Hero
+Its Raining Men|it's raining men
+Gloria
+Burning Down the House
+Once in a Lifetime
+It's the End of the World as We Know It (And I Feel Fine)|its the end of the world as we know it
+I Melt with You
+Somebody's Watching Me|somebodys watching me
+No Sleep till Brooklyn|no sleep til brooklyn
 Borderline
 La Isla Bonita
 Heaven Is a Place on Earth
@@ -2482,145 +2552,57 @@ Luka
 Sweet Caroline is wrong
 We Are the World
 Round and Round
-We're Not Gonna Take It|were not gonna take it
 I Wanna Rock
 Cum On Feel the Noize|come on feel the noise
-Photograph
 Love Bites
 Rock of Ages
 Dr. Feelgood
 Girls, Girls, Girls|girls girls girls
 Home Sweet Home
-Kickstart My Heart
-Panama
-Hot for Teacher
-Sister Christian
 Heat of the Moment
-Can't Fight This Feeling|cant fight this feeling
-Separate Ways (Worlds Apart)|separate ways
-Any Way You Want It
-You Make My Dreams|you make my dreams come true
-Maneater
 Private Eyes
 Out of Touch
 I Can't Go for That (No Can Do)|i cant go for that
 Kiss on My List
-Up Where We Belong
-Lady
 Dancing on the Ceiling
-Wanna Be Startin' Somethin'|wanna be startin something
-P.Y.T. (Pretty Young Thing)|pyt
-Human Nature
-Raspberry Beret
-I Would Die 4 U|i would die for you
-Control
-What Have You Done for Me Lately
-Miss You Much
-Forever Your Girl
-Opposites Attract
-Cold Hearted
-How Will I Know
-Greatest Love of All
-Saving All My Love for You
-So Emotional
-Didn't We Almost Have It All
-Lucky Star
-Into the Groove
-Open Your Heart
-Express Yourself
-Cherish
-Crazy for You
-Live to Tell
-True Blue
-Who's That Girl|whos that girl
-She Bop
-True Colors
-All Through the Night
-Our Lips Are Sealed
-Vacation
-Mad About You
-I Think We're Alone Now|i think were alone now
-Shake Your Love
-Only in My Dreams
-Lost in Your Eyes
-Electric Youth
-Toy Soldiers
-Wild Thing
-Funky Cold Medina
-Bust a Move
 Parents Just Don't Understand
 The Message|message
-Fight the Power
-Straight Outta Compton
 Me Myself and I
-Just a Friend
-It Takes Two
-Super Freak
 Give It to Me Baby
-Celebration
 Get Down on It
-Let's Groove|lets groove
-Ain't Nobody|aint nobody
-I'm Coming Out|im coming out
-Upside Down
 Let's Hear It for the Boy|lets hear it for the boy
 I Feel for You
 Rhythm of the Night
-Word Up!|word up
-Oh Sheila
 Candy Girl
 Cool It Now
-Mr. Telephone Man
-My Prerogative
 Every Little Step
 Don't Be Cruel|dont be cruel
-Roni
-Rock Steady
-Just Got Paid
-Pump Up the Jam
 Rhythm Is Gonna Get You
-Conga
 1-2-3
 Anything for You
-Don't Wanna Lose You
 Pass the Dutchie
-Electric Avenue
-Need You Tonight
 Never Tear Us Apart
 New Sensation
-What You Need
-Don't Dream It's Over|dont dream its over
-Our House
 Town Called Malice
-Ghost Town
-Two Tribes
 The Reflex|reflex
 Save a Prayer
 Gold
-Don't Go|dont go
 Only You
-Situation
 Bizarre Love Triangle
 People Are People
 Personal Jesus
 Head over Heels
-Mad World
 It's a Sin|its a sin
 Always on My Mind
-You Spin Me Round (Like a Record)|you spin me round
 Together Forever
-I Should Be So Lucky
 The Loco-Motion|locomotion
 Venus
-Cruel Summer
 Here Comes the Rain Again
 Would I Lie to You?|would i lie to you
-There Must Be an Angel
 Rock Me Amadeus
 Der Kommissar
 Listen to Your Heart
 The Lady in Red|lady in red
-I Just Called to Say I Love You
 Part-Time Lover|part time lover
 Ebony and Ivory
 Say Say Say
@@ -2629,58 +2611,32 @@ Tell Her About It
 You May Be Right
 The Longest Time|longest time
 Allentown
-I'm Still Standing|im still standing
 I Guess That's Why They Call It the Blues
-Sad Songs (Say So Much)|sad songs
-Nikita
-Little Lies
-Everywhere
-Big Love
 Gypsy
-Edge of Seventeen
 Stand Back
 Stop Draggin' My Heart Around|stop draggin my heart around
 Runnin' Down a Dream|running down a dream
 Refugee
 Don't Come Around Here No More
-The Boys of Summer|boys of summer
 Dirty Laundry
 The Heat Is On|heat is on
 You Belong to the City
-Smuggler's Blues
-Brothers in Arms
-Radio Ga Ga
-I Want to Break Free
-Crazy Little Thing Called Love
 A Kind of Magic|kind of magic
 Who Wants to Live Forever
-Let's Dance|lets dance
 Modern Love
 China Girl
 Ashes to Ashes
-Higher Love
 Simply Irresistible
 Roll with It
-Valerie
 Missing You
-The Search Is Over|search is over
-I Can't Hold Back
 Burning Heart
-No Easy Way Out
 St. Elmo's Fire (Man in Motion)|st. elmos fire|man in motion
-Axel F
 Neutron Dance
 Shakedown
 The NeverEnding Story|neverending story
-Holding Out for a Hero
-Its Raining Men|it's raining men
-Gloria
 Self Control
-Burning Down the House
-Once in a Lifetime
 Road to Nowhere
 And She Was
-It's the End of the World as We Know It (And I Feel Fine)|its the end of the world as we know it
 The One I Love|one i love
 Stand
 Orange Crush
@@ -2690,50 +2646,94 @@ Boys Don't Cry|boys dont cry
 How Soon Is Now?|how soon is now
 This Charming Man
 There Is a Light That Never Goes Out
-I Melt with You
 Pretty in Pink
 If You Leave
-Somebody's Watching Me|somebodys watching me
 Cars
 Turning Japanese
-Mexican Radio
-Space Age Love Song
-Send Me an Angel
 Obsession
 Voices Carry
-The Promise|promise
 Forever Young
-Big in Japan
-Lips Like Sugar
-Under the Milky Way
-Whats on Your Mind (pure Energy)|what's on your mind
 Pump Up the Volume
 Rockit
 Planet Rock
 White Lines (Don't Don't Do It)|white lines
 The Breaks|breaks
+Paul Revere
+Brass Monkey
+My Adidas
+I Need Love
+Going Back to Cali
+Paid in Full
+Children's Story|childrens story
+Supersonic
+Bring the Noise
+Don't Believe the Hype|dont believe the hype
+Boyz-n-the-Hood|boyz n the hood
+I Would Die 4 U|i would die for you
+Control
+What Have You Done for Me Lately
+Miss You Much
+Forever Your Girl
+Opposites Attract
+Cold Hearted
+Saving All My Love for You
+So Emotional
+Didn't We Almost Have It All
+Open Your Heart
+Cherish
+Crazy for You
+Live to Tell
+True Blue
+Who's That Girl|whos that girl
+All Through the Night
+Mad About You
+Shake Your Love
+Only in My Dreams
+Lost in Your Eyes
+Electric Youth
+Toy Soldiers
+Wild Thing
+Funky Cold Medina
+Oh Sheila
+Mr. Telephone Man
+Roni
+Rock Steady
+Just Got Paid
+Don't Wanna Lose You
+What You Need
+Ghost Town
+Two Tribes
+Don't Go|dont go
+Situation
+I Should Be So Lucky
+There Must Be an Angel
+Sad Songs (Say So Much)|sad songs
+Nikita
+Big Love
+Smuggler's Blues
+Brothers in Arms
+Valerie
+The Search Is Over|search is over
+I Can't Hold Back
+No Easy Way Out
+Mexican Radio
+Space Age Love Song
+Send Me an Angel
+The Promise|promise
+Big in Japan
+Lips Like Sugar
+Under the Milky Way
+Whats on Your Mind (pure Energy)|what's on your mind
 Jam on It
 Roxanne, Roxanne|roxanne roxanne
 La Di Da Di
-Paul Revere
-No Sleep till Brooklyn|no sleep til brooklyn
-Brass Monkey
 Rock Box
-My Adidas
 King of Rock
-I Need Love
-Going Back to Cali
 I'm Bad|im bad
-Paid in Full
-Children's Story|childrens story
 Tramp
-Supersonic
 Rebel Without a Pause
-Bring the Noise
-Don't Believe the Hype|dont believe the hype
 Colors
 6 in the Mornin'|6 in the morning
-Boyz-n-the-Hood|boyz n the hood
 """.replace("Don't Stop 'Til You Get Enough is wrong\n", '').replace('Open Your Heart is wrong\n', '').replace('My Sharona is wrong\n', '').replace('Sweet Caroline is wrong\n', '').replace("Don't Stop Believin twice is wrong\n", ''), """
 Bohemian Rhapsody
 Video Killed the Radio Star
@@ -2870,6 +2870,39 @@ Anquan Boldin|boldin
 Wes Welker|welker
 Julian Edelman|edelman
 Victor Cruz
+Tyler Lockett
+Michael Thomas
+Jarvis Landry
+Adam Thielen
+T.Y. Hilton|ty hilton
+Drew Pearson
+Bob Hayes|bullet bob hayes
+Rod Smith
+Greg Jennings
+Donald Driver
+Sterling Sharpe
+James Lofton
+Paul Warfield
+Raymond Berry
+Marques Colston
+Dwight Clark
+George Pickens
+Jaxon Smith-Njigba|jsn
+Tony Pollard
+David Montgomery
+Najee Harris
+Travis Etienne
+James Conner
+Leonard Fournette
+Kareem Hunt
+Melvin Gordon
+Mark Ingram
+Ricky Watters
+Paul Hornung
+Brian Westbrook
+Red Grange
+Jim Thorpe
+Frank Gifford
 Plaxico Burress|plaxico
 Keyshawn Johnson|keyshawn
 Brandon Marshall
@@ -2896,10 +2929,6 @@ Nico Collins
 Ladd McConkey
 Drake London
 Brandin Cooks
-Tyler Lockett
-Michael Thomas
-Jarvis Landry
-Adam Thielen
 De'Von Achane|devon achane|achane
 Breece Hall
 Kyren Williams
@@ -2917,19 +2946,67 @@ Deion Branch
 Troy Brown
 Santonio Holmes
 Hakeem Nicks
-T.Y. Hilton|ty hilton
 T.J. Houshmandzadeh|tj houshmandzadeh
-Drew Pearson
-Bob Hayes|bullet bob hayes
 Miles Austin
 Emmanuel Sanders
-Rod Smith
 Ed McCaffrey
-Greg Jennings
-Donald Driver
-Sterling Sharpe
-James Lofton
 Randall Cobb
+Percy Harvin
+Josh Gordon
+Allen Robinson
+JuJu Smith-Schuster
+Courtland Sutton
+Jerry Jeudy
+Zay Flowers
+Rashee Rice
+Xavier Worthy
+Jameson Williams
+Bucky Irving
+Chuba Hubbard
+Rhamondre Stevenson
+Isiah Pacheco
+Deuce McAllister
+Willis McGahee
+Brandon Jacobs
+Ahmad Bradshaw
+Ottis Anderson|o.j. anderson
+Garrison Hearst
+Darren McFadden
+Mercury Morris
+Ickey Woods
+Cadillac Williams
+Doug Martin|muscle hamster
+Jamal Anderson
+Michael Turner
+Devonta Freeman
+Stephen Davis
+DeAngelo Williams
+Jonathan Stewart
+Thomas Jones
+Dorsey Levens
+Eddie Lacy
+Jim Taylor
+Lenny Moore
+Marion Motley
+Peyton Hillis
+Trent Richardson
+Fred Jackson
+C.J. Spiller|cj spiller
+Curt Warner
+Steve Van Buren
+Duce Staley
+Billy Sims
+Christian Okoye|the nigerian nightmare
+Alfred Morris
+Floyd Little
+Knowshon Moreno
+Javonte Williams
+James White
+LeGarrette Blount
+Sony Michel
+Bronko Nagurski
+Elroy Hirsch|crazy legs hirsch
+Charley Taylor
 Vincent Jackson
 Jeremy Maclin
 Alshon Jeffery
@@ -2937,9 +3014,7 @@ Golden Tate
 Doug Baldwin
 Gary Clark
 Cliff Branch
-Paul Warfield
 Charlie Joiner
-Raymond Berry
 Don Maynard
 Harold Carmichael
 Mark Clayton
@@ -2948,7 +3023,6 @@ Irving Fryar
 Andre Rison
 Herman Moore
 Joe Horn
-Marques Colston
 Muhsin Muhammad
 Jimmy Smith
 Keenan McCardell
@@ -2961,137 +3035,63 @@ Santana Moss
 Wayne Chrebet
 Al Toon
 Ahmad Rashad
-Dwight Clark
 John Taylor
-Percy Harvin
-Josh Gordon
-Allen Robinson
 Mike Williams
-JuJu Smith-Schuster
-George Pickens
 Diontae Johnson
-Courtland Sutton
-Jerry Jeudy
-Zay Flowers
-Rashee Rice
-Xavier Worthy
-Jaxon Smith-Njigba|jsn
-Jameson Williams
 Rome Odunze
 Tetairoa McMillan
 Emeka Egbuka
-Bucky Irving
-Chuba Hubbard
-Tony Pollard
-David Montgomery
-Najee Harris
-Travis Etienne
-Rhamondre Stevenson
-Isiah Pacheco
-James Conner
-Leonard Fournette
-Kareem Hunt
-Melvin Gordon
-Mark Ingram
-Deuce McAllister
 Ronnie Brown
-Willis McGahee
-Brandon Jacobs
-Ahmad Bradshaw
 Rodney Hampton
-Ottis Anderson|o.j. anderson
 Joe Morris
-Ricky Watters
-Garrison Hearst
-Darren McFadden
-Mercury Morris
 Jim Kiick
 Rudi Johnson
-Ickey Woods
 James Brooks
-Cadillac Williams
-Doug Martin|muscle hamster
-Jamal Anderson
-Michael Turner
-Devonta Freeman
 Tevin Coleman
 William Andrews
 Gerald Riggs
-Stephen Davis
-DeAngelo Williams
-Jonathan Stewart
-Thomas Jones
 Neal Anderson
 Rashaan Salaam
-Dorsey Levens
 Ryan Grant
-Eddie Lacy
-Paul Hornung
-Jim Taylor
 Chuck Foreman
 Robert Smith
 Natrone Means
 Chuck Muncie
 Lydell Mitchell
-Lenny Moore
 Eric Metcalf
 Kevin Mack
 Earnest Byner
 Leroy Kelly
-Marion Motley
-Peyton Hillis
-Trent Richardson
 Domanick Williams|domanick davis
-Fred Jackson
-C.J. Spiller|cj spiller
 Travis Henry
 Cookie Gilchrist
 Joe Cribbs
-Curt Warner
 Chris Warren
 Ollie Matson
 Hugh McElhenny
 Joe Perry
-Steve Van Buren
 Wilbert Montgomery
-Brian Westbrook
-Duce Staley
-Billy Sims
 Kevin Jones
-Christian Okoye|the nigerian nightmare
 Mike Garrett
 Larry Brown
 Terry Allen
-Alfred Morris
-Floyd Little
 Otis Armstrong
 Sammy Winder
-Knowshon Moreno
 Phillip Lindsay
-Javonte Williams
 Freeman McNeil
 Matt Snell
 Emerson Boozer
 Craig James
 Sam Cunningham
 Kevin Faulk
-James White
-LeGarrette Blount
 BenJarvus Green-Ellis|the law firm
 Danny Woodhead
-Sony Michel
 Jim Nance
-Red Grange
-Bronko Nagurski
-Jim Thorpe
 Ernie Nevers
 Doak Walker
-Frank Gifford
-Elroy Hirsch|crazy legs hirsch
 Tom Fears
 Del Shofner
 Otis Taylor
-Charley Taylor
 Bobby Mitchell
 Dante Lavelli
 Mac Speedie

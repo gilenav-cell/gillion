@@ -1269,3 +1269,12 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 238 - rerank.py (new): A=2000 'famous but missing' answers merged up by spec order (only where the spec neighbourhood was mostly existing answers), V=907 longer-forms of a well-known answer moved to a third of the way, B=1503 carried Daily answers placed by their build-158 parent fraction. 14,915 of 122,304 answers changed points; varaudit 792 -> 156. Backups of sources: /tmp/prererank_*.py. rerank.py is idempotent-ish (only moves new answers earlier) - rerun with --write after future batches.
 - Still to do on scoring: hand-check top tiers (>=85) of the most-played lists for famous answers (popstar, d_womensingers, d_mensingers, actors, songs by decade, movies) and fix with reorder.py; new batches must run rerank.py before shipping.
 - Then resume deepening: decade movies, d_90snotsitcom, d_psxbox, remaining songs, things lists; Daily 29-32 Rare; final report.
+
+## Build 239 (Gil 5:50am 'fix todays set of questions first'): hand-ranked today's (29 Dec, day 3) Rare lists with new tool moveto.py (ds 'Name=fraction;...'): d_funnywomen, d_ukbands, d_uscars (was grouped by brand, not fame), d_womenathletes; d_nintendo done in 237. NEXT: do the same hand check for tomorrow's set (day 4) and onward day by day, then resume deepening.
+
+## DIRECTIVE (Gil 29 Dec 5:56am): 'more attention needs to be spent on quality... focus on quality and grading of answers before we continue deepening'. DEEPENING IS PAUSED. Order of work now:
+ 1. Hand-check the ranking (points) of every Daily Rare list in date order: day 4 (30 Dec) next, then 5, 6 ... 28, using /tmp/today.txt style dump + moveto.py/reorder.py. Check both directions: famous answers scored rare, and obscure answers scored common.
+ 2. Look at what real players typed in the Daily that scored 0 (relay board data) to find good answers that were not accepted; add them and fix spelling misses.
+ 3. Closest lists of each Daily day: thin lists (e.g. tvshow 79, rushing 47) need looked-up numbers before adding.
+ 4. Then the same hand check for the 50+50 regular rounds.
+ Only after that: resume deepening (with rerank.py + hand placement, never plain append), Daily 29-32 Rare, final report. Progress page should show this quality pass.
