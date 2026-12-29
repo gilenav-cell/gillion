@@ -465,56 +465,56 @@ Sonora
 Mariposa
 """, ['Name a city or town in California'], MIX)
 simple('veep', """
-Kamala Harris|harris|kamala
 Joe Biden|biden
-Mike Pence|pence
 JD Vance|vance|j d vance
-Dick Cheney|cheney
-Al Gore|gore
+Kamala Harris|harris|kamala
 George H. W. Bush|george bush|bush|george hw bush|george h w bush|bush sr
-Thomas Jefferson|jefferson
-John Adams|adams
-Lyndon B. Johnson|lbj|lyndon johnson|johnson
-Richard Nixon|nixon
 Theodore Roosevelt|teddy roosevelt|roosevelt
-Gerald Ford|ford
+Richard Nixon|nixon
+Thomas Jefferson|jefferson
+Lyndon B. Johnson|lbj|lyndon johnson|johnson
+Dick Cheney|cheney
 Harry Truman|truman
-Dan Quayle|quayle
-Aaron Burr|burr
-Andrew Johnson
+John Adams|adams
+Al Gore|gore
+Gerald Ford|ford
+Mike Pence|pence
 Calvin Coolidge|coolidge
-Walter Mondale|mondale
-Spiro Agnew|agnew
-Hubert Humphrey|humphrey
-Nelson Rockefeller|rockefeller
-Martin Van Buren|van buren
-John Tyler|tyler
-Millard Fillmore|fillmore
+Andrew Johnson
+Aaron Burr|burr
 Chester A. Arthur|chester arthur|arthur
+Dan Quayle|quayle
+Martin Van Buren|van buren
+Nelson Rockefeller|rockefeller
+Spiro Agnew|agnew
+John Tyler|tyler
+Walter Mondale|mondale
+Hubert Humphrey|humphrey
+Millard Fillmore|fillmore
 John C. Calhoun|calhoun|john calhoun
-Henry Wallace|wallace
-Alben Barkley|barkley
-John Nance Garner|garner
 Charles Curtis|curtis
-Charles Dawes|dawes
-Thomas Marshall
-James Sherman
-Charles Fairbanks|fairbanks
-Garret Hobart|hobart
-Adlai Stevenson|stevenson
-Levi Morton|morton
-Thomas Hendricks|hendricks
-William Wheeler|wheeler
-Henry Wilson
-Schuyler Colfax|colfax
-Hannibal Hamlin|hamlin
+John Nance Garner|garner
+Alben Barkley|barkley
 John C. Breckinridge|breckinridge|john breckinridge
-William R. King|william king|rufus king
-George M. Dallas|george dallas|dallas
-Richard M. Johnson|richard johnson|richard mentor johnson
-Daniel Tompkins|tompkins
-Elbridge Gerry|gerry
+Adlai Stevenson|stevenson
+Hannibal Hamlin|hamlin
+Garret Hobart|hobart
+Charles Fairbanks|fairbanks
+Henry Wallace|wallace
+Levi Morton|morton
 George Clinton
+Schuyler Colfax|colfax
+William R. King|william king|rufus king
+James Sherman
+Elbridge Gerry|gerry
+Thomas Marshall
+Charles Dawes|dawes
+Thomas Hendricks|hendricks
+Henry Wilson
+Richard M. Johnson|richard johnson|richard mentor johnson
+William Wheeler|wheeler
+George M. Dallas|george dallas|dallas
+Daniel Tompkins|tompkins
 """, ['Name a US vice president (past or present)'], MIX)
 simple('penalty', """
 Offside|offsides|off sides

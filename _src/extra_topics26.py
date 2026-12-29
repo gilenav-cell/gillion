@@ -444,255 +444,255 @@ Boldt Castle
 """, ['Name a famous castle or palace (real or fictional)'], MIX)
 simple('popgroup', """
 Spice Girls|the spice girls
-NSYNC|n sync|*nsync
-Backstreet Boys|bsb
-Destiny's Child|destinys child
-One Direction|1d
-Jonas Brothers|jobros
-TLC
 BTS
-New Kids on the Block|nkotb|new kids
-Boyz II Men|boys ii men|boyz 2 men|boys 2 men
+Backstreet Boys|bsb
 The Jackson 5|jackson 5|jackson five|the jacksons
-98 Degrees|98°
-Pussycat Dolls|the pussycat dolls
-Fifth Harmony|5th harmony
-Hanson
+One Direction|1d
+NSYNC|n sync|*nsync
+New Kids on the Block|nkotb|new kids
+Destiny's Child|destinys child
 Blackpink
-The Supremes|supremes
-O-Town|o town|otown
-New Edition
-En Vogue
-Salt-N-Pepa|salt n pepa|salt and pepa
-Little Mix
-The Cheetah Girls|cheetah girls
-5 Seconds of Summer|5sos
-Big Time Rush|btr
-Danity Kane
-B2K
-LFO
+TLC
+Jonas Brothers|jobros
 The Monkees|monkees
-Menudo
-SWV
-Dream
-3LW
-Bell Biv DeVoe|bbd
-Color Me Badd
-All-4-One|all 4 one
-Jodeci
-Dru Hill
-112
-Jagged Edge
-Xscape
-Total
-702
-Blaque
-The Wanted|wanted
+Hanson
+Pussycat Dolls|the pussycat dolls
+Boyz II Men|boys ii men|boyz 2 men|boys 2 men
+5 Seconds of Summer|5sos
+The Supremes|supremes
 Westlife
-Take That
-S Club 7|s club
-BBMak
-Dream Street
-Mindless Behavior
-Immature|imx
-Another Bad Creation|abc
-Wilson Phillips
-The Bangles|bangles
-The Go-Go's|go gos|the go gos
-The Ronettes|ronettes
-The Temptations|temptations
-The Four Tops|four tops
-The Osmonds|osmonds
-The Partridge Family|partridge family
-Bay City Rollers|the bay city rollers
-Wham!|wham
-The Pointer Sisters|pointer sisters
 ABBA
-Bee Gees|the bee gees
+Little Mix
+Fifth Harmony|5th harmony
 The Beach Boys|beach boys
-Hear'Say|hearsay
-Red Velvet
-ITZY|itzy
-aespa
+Bee Gees|the bee gees
+En Vogue
+Take That
+New Edition
+Salt-N-Pepa|salt n pepa|salt and pepa
+Wilson Phillips
+The Temptations|temptations
+S Club 7|s club
+The Bangles|bangles
+The Ronettes|ronettes
 LE SSERAFIM|le sserafim
-IVE|ive
-(G)I-DLE|g idle|gidle
-Mamamoo
-2NE1|2ne1
-Wonder Girls
-FLO|flo
-XG|xg
-BABYMONSTER|babymonster|baby monster
-TXT|tomorrow x together
-ENHYPEN|enhypen
-ATEEZ|ateez
-SHINee|shinee
+aespa
 Big Bang|bigbang
-Super Junior
-GOT7|got7
-Monsta X
-TVXQ|tvxq
-2PM|2pm
-Wanna One
-In Real Life
-Union J
-The Vamps|vamps
-The Moffatts|moffatts
-Soul Decision|souldecision
-No Authority
-Plus One
-Youngstown
-C-Note|c note
-Take 5
-Natural
-a1|a 1
-Another Level
-911
-Busted
-McFly|mcfly
-The Jets
-Blackstreet
-Troop
-Guy
-Mint Condition
-Next
-Day26|day 26
-B5
-Pretty Ricky
-Human Nature
-Az Yet
-The Miracles|smokey robinson and the miracles
-The Drifters|drifters
-The Platters|platters
+Wham!|wham
+LFO
+The Go-Go's|go gos|the go gos
+Big Time Rush|btr
+98 Degrees|98°
+ATEEZ|ateez
+Total
+ENHYPEN|enhypen
+Dream
+Xscape
+Bay City Rollers|the bay city rollers
+The Osmonds|osmonds
+BABYMONSTER|babymonster|baby monster
+IVE|ive
+Menudo
+The Pointer Sisters|pointer sisters
+The Partridge Family|partridge family
+Jodeci
 The Four Seasons|four seasons|frankie valli and the four seasons
-The Shirelles|shirelles
-The Crystals|crystals
-The Chiffons|chiffons
-The Marvelettes|marvelettes
-Martha and the Vandellas|martha reeves and the vandellas|the vandellas
-The Shangri-Las|shangri las
-The Andrews Sisters|andrews sisters
-The McGuire Sisters|mcguire sisters
-The Chordettes|chordettes
-The Emotions|emotions
-LaBelle|labelle
-The Three Degrees|three degrees
-The Cover Girls
-Sweet Sensation
-Seduction
-Company B
-Vanity 6
-Mary Jane Girls
-Klymaxx
-Zhane
-Brownstone
-Jade
-Allure
-Changing Faces
+The Wanted|wanted
+O-Town|o town|otown
+TXT|tomorrow x together
+Red Velvet
+SWV
+(G)I-DLE|g idle|gidle
 Cleopatra
-Honeyz
-Eternal
-Mis-Teeq|mis teeq|misteeq
-Liberty X
+The Four Tops|four tops
+FLO|flo
+Bell Biv DeVoe|bbd
+Dru Hill
+ITZY|itzy
+XG|xg
+B2K
+The Cheetah Girls|cheetah girls
+2PM|2pm
+SHINee|shinee
+2NE1|2ne1
+Next
+Jagged Edge
 Precious
-Scandal'us|scandalus
-Bardot
-Sugar Jones
-Prozzak
-b4-4|b4 4|before four
-VIP
-Girlicious
-Paradiso Girls
-Citizen Queen
-BoyNextDoor|boynextdoor
-RIIZE|riize
-ZEROBASEONE|zerobaseone|zb1
-Treasure
-iKON|ikon
-Winner
-The Boyz
-Astro
-BtoB|btob
-Infinite
-Block B
-B1A4|b1a4
-VIXX|vixx
-SISTAR|sistar
+Super Junior
+Color Me Badd
 KARA|kara
-T-ara|t ara|tara
-f(x)|fx
-Apink|a pink
-AOA|aoa
-EXID|exid
-GFriend|gfriend
-Oh My Girl
-Kep1er|kepler
-STAYC|stayc
-NMIXX|nmixx
+Wonder Girls
+3LW
+All-4-One|all 4 one
+702
+Wanna One
+Mamamoo
+Dream Street
+Human Nature
+Danity Kane
+GOT7|got7
+112
+911
+McFly|mcfly
+Monsta X
 ILLIT|illit
-Fromis_9|fromis 9
-Dreamcatcher
-LOONA|loona
-Weki Meki
-Cosmic Girls|wjsn
-IZ*ONE|izone|iz one
-I.O.I|ioi
-Miss A
-After School
-Morning Musume
-AKB48|akb48
-Arashi
-SMAP|smap
-King & Prince|king and prince
-Snow Man
-SixTONES|sixtones
-Perfume
-Babymetal|babymetal
-F4|f4
-SB19|sb19
-BINI|bini
-Now United
-BGYO
-Sister Sledge
-Expose
-Bananarama
+The Andrews Sisters|andrews sisters
+Busted
+TVXQ|tvxq
+Guy
+Jade
+Blaque
+Katseye
+Hear'Say|hearsay
+Natural
+The Jets
+The Platters|platters
+The Drifters|drifters
+Stray Kids
 TWICE
 NewJeans|new jeans
-Stray Kids
+ZEROBASEONE|zerobaseone|zb1
+Babymetal|babymetal
+IZ*ONE|izone|iz one
+Mindless Behavior
+Bananarama
+The Miracles|smokey robinson and the miracles
+Infinite
+The Three Degrees|three degrees
+The Vamps|vamps
 Seventeen
-EXO
-NCT|nct 127|nct dream
+BBMak
 Girls' Generation|girls generation|snsd
-Katseye
-Why Don't We|why dont we
-PrettyMuch
-CNCO
-Eden's Crush|edens crush
-No Secrets
-Play
-Steps
-Atomic Kitten
+Blackstreet
+Another Bad Creation|abc
+Brownstone
+I.O.I|ioi
+Dreamcatcher
+The Shangri-Las|shangri las
+EXO
 Sugababes
-Girls Aloud
-All Saints
-B*Witched|bwitched
-A*Teens|a teens
+The Moffatts|moffatts
+The Shirelles|shirelles
+Pretty Ricky
+a1|a 1
+NCT|nct 127|nct dream
 Boyzone
-Five|5ive
-Blue
-JLS
-The Saturdays|saturdays
-Aly & AJ|aly and aj
+The Chordettes|chordettes
+Take 5
+RIIZE|riize
+Liberty X
+NMIXX|nmixx
+Immature|imx
 Haim
-Hi-5|hi five
-Soul for Real
-Shai
+AKB48|akb48
+Union J
+Girls Aloud
+Mint Condition
+f(x)|fx
+The Crystals|crystals
+BoyNextDoor|boynextdoor
+Blue
+Steps
+BINI|bini
+Eternal
+The McGuire Sisters|mcguire sisters
+SB19|sb19
+Seduction
+Martha and the Vandellas|martha reeves and the vandellas|the vandellas
+LOONA|loona
+VIP
+Plus One
+T-ara|t ara|tara
+LaBelle|labelle
+Treasure
+Sister Sledge
+All Saints
+Mis-Teeq|mis teeq|misteeq
 Silk
-H-Town|h town
-Tony! Toni! Toné!|tony toni tone
-Bros
+Astro
+Perfume
+In Real Life
+iKON|ikon
+The Marvelettes|marvelettes
+Another Level
+Fromis_9|fromis 9
+Vanity 6
+The Emotions|emotions
+Apink|a pink
+The Boyz
+Soul Decision|souldecision
+Kep1er|kepler
+Atomic Kitten
+Allure
+F4|f4
+Mary Jane Girls
+Troop
+C-Note|c note
+The Chiffons|chiffons
+Youngstown
+No Authority
+B5
+Az Yet
+BtoB|btob
+Cosmic Girls|wjsn
+Play
+Klymaxx
+Day26|day 26
+GFriend|gfriend
+The Cover Girls
+Zhane
+AOA|aoa
+Winner
+B*Witched|bwitched
+Honeyz
+SISTAR|sistar
+Oh My Girl
+After School
+Aly & AJ|aly and aj
+STAYC|stayc
 East 17
+JLS
+Sweet Sensation
+EXID|exid
+Bardot
+Block B
+Tony! Toni! Toné!|tony toni tone
+Expose
+Prozzak
+Girlicious
+Changing Faces
+Miss A
+The Saturdays|saturdays
+Company B
+VIXX|vixx
+Paradiso Girls
+Bros
+Arashi
+Why Don't We|why dont we
+A*Teens|a teens
+b4-4|b4 4|before four
+Morning Musume
+B1A4|b1a4
+Sugar Jones
+Scandal'us|scandalus
+Snow Man
+Citizen Queen
+SMAP|smap
+Five|5ive
+BGYO
+Now United
+Hi-5|hi five
+Weki Meki
+CNCO
+No Secrets
+SixTONES|sixtones
+H-Town|h town
+King & Prince|king and prince
+Soul for Real
+Eden's Crush|edens crush
 2gether
+PrettyMuch
+Shai
 """, ['Name a boy band or girl group (any era)'], MUS)
 simple('coach', """
 Bill Belichick|belichick

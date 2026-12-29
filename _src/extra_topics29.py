@@ -430,225 +430,225 @@ The Kyln|kyln
 """, ['Name a famous prison or jail (real or fictional)'], MIX)
 simple('outlaw', """
 Al Capone|capone
-Blackbeard|edward teach
-Jesse James
-Billy the Kid
 Bonnie and Clyde|bonnie parker|clyde barrow|bonnie|clyde
-Captain Jack Sparrow|jack sparrow
-Captain Hook|hook
 Pablo Escobar|escobar
 El Chapo|joaquin guzman|chapo
-Tony Soprano
-Vito Corleone|the godfather|don corleone|godfather
-Robin Hood
-John Dillinger|dillinger
-Butch Cassidy
-The Sundance Kid|sundance kid|sundance
-Tony Montana|scarface
-Michael Corleone
+Billy the Kid
+Blackbeard|edward teach
+Jesse James
 John Gotti|gotti
-Whitey Bulger|bulger
-Lucky Luciano|luciano
-Bugsy Siegel|bugsy
-Walter White (Heisenberg)|walter white|heisenberg
-Baby Face Nelson
-Machine Gun Kelly
-Pretty Boy Floyd
+Robin Hood
 D.B. Cooper|db cooper|d. b. cooper
-Captain Kidd|william kidd
-Long John Silver
-Davy Jones
-Captain Barbossa|barbossa|hector barbossa
-The Dread Pirate Roberts|dread pirate roberts|westley
-Tommy Shelby|thomas shelby
-Henry Hill
+John Dillinger|dillinger
+Lucky Luciano|luciano
+Whitey Bulger|bulger
+Bugsy Siegel|bugsy
 Frank Lucas
 Doc Holliday
-Pancho Villa
-Zorro
-Han Solo
-Jabba the Hutt|jabba
-Fat Tony
+Tony Soprano
+Davy Jones
+Henry Hill
 One-Eyed Willy|one eyed willy
-Calico Jack|jack rackham
-Anne Bonny
-Mary Read
-Henry Morgan|captain morgan
-Sir Francis Drake|francis drake|drake
-Jean Lafitte|lafitte
-Ned Kelly
-Meyer Lansky|lansky
-Frank Costello
-Carlo Gambino|gambino
-Sammy "The Bull" Gravano|sammy the bull|gravano
-Vito Genovese|genovese
-Bumpy Johnson
-Nucky Thompson|nucky johnson|nucky
-Arnold Rothstein|rothstein
-Dutch Schultz
-Mickey Cohen
-Sam Giancana|giancana
-Paul Castellano|castellano
-Frank Nitti|nitti
-Bugs Moran
+Walter White (Heisenberg)|walter white|heisenberg
+Butch Cassidy
 The Kray twins|krays|kray twins|ronnie and reggie kray|ronnie kray|reggie kray
+Tommy Shelby|thomas shelby
+Bumpy Johnson
+Pancho Villa
+Ned Kelly
+Vito Corleone|the godfather|don corleone|godfather
+Meyer Lansky|lansky
+Sir Francis Drake|francis drake|drake
+Frank Costello
+Sammy "The Bull" Gravano|sammy the bull|gravano
+Captain Jack Sparrow|jack sparrow
 Griselda Blanco|griselda
-Gus Fring|gustavo fring
-Stringer Bell
-Avon Barksdale
-Omar Little|omar
-Marsellus Wallace
-Sonny Corleone|sonny
-Fredo Corleone|fredo
-Paulie Walnuts|paulie
-Tommy DeVito (Goodfellas)|tommy devito
-Keyser Söze|keyser soze
-Danny Ocean
-Carlito Brigante|carlito
-Nino Brown
-Bugsy Malone
-Ma Barker
-Alvin Karpis
-Johnny Torrio
-Albert Anastasia|anastasia
-Belle Starr
-Black Bart
+Baby Face Nelson
 John Gotti Jr.|junior gotti
-Sam Bass
-The Dalton Gang|daltons|dalton gang|bob dalton|emmett dalton
-Cole Younger|younger brothers
-Frank James
-John Wesley Hardin
-Johnny Ringo
-Ike Clanton|the clantons
-Black Jack Ketchum
-Kid Curry
-Joaquin Murrieta
-Dick Turpin
-Rob Roy
-Stede Bonnet
-Charles Vane
-Sam Bellamy|black sam|black sam bellamy|samuel bellamy
-Bartholomew Roberts|black bart roberts
-Redbeard (Barbarossa)|redbeard|barbarossa|hayreddin barbarossa
-Grace O'Malley|grace omalley
-Ching Shih|zheng yi sao
-Captain Flint|flint
-Monkey D. Luffy|luffy
-Patchy the Pirate|patchy
-Legs Diamond
-Joe Bonanno|bonanno
-Joseph Colombo|joe colombo
-Tommy Lucchese|lucchese
-Carmine Galante
+Vito Genovese|genovese
+Carlo Gambino|gambino
+Zorro
+Anne Bonny
+Paul Castellano|castellano
+Machine Gun Kelly
+Tony Montana|scarface
+Pretty Boy Floyd
+Michael Corleone
+Captain Kidd|william kidd
+The Sundance Kid|sundance kid|sundance
+Tommy DeVito (Goodfellas)|tommy devito
+Gus Fring|gustavo fring
+Sam Giancana|giancana
+Arnold Rothstein|rothstein
+Captain Hook|hook
+Mickey Cohen
+Albert Anastasia|anastasia
+Long John Silver
+Mary Read
+Calico Jack|jack rackham
 Vincent "The Chin" Gigante|vincent gigante|the chin
-Joe Valachi|valachi
-Nicky Barnes
-Owney Madden
-Abe Reles
-Louis Lepke|lepke buchalter
-Tony Accardo|accardo
+Dutch Schultz
+Paulie Walnuts|paulie
+Frank Nitti|nitti
+Joseph Colombo|joe colombo
+Henry Morgan|captain morgan
+Jabba the Hutt|jabba
+Monkey D. Luffy|luffy
+Grace O'Malley|grace omalley
+Keyser Söze|keyser soze
 Tony Spilotro|spilotro
+Marsellus Wallace
+Johnny Ringo
+Captain Barbossa|barbossa|hector barbossa
 Frank Rosenthal|lefty rosenthal
-Joe Masseria|masseria
+Frank Abagnale|frank abagnale jr.
+Patchy the Pirate|patchy
+Han Solo
+Joe Gallo|crazy joe gallo
+Nino Brown
+Stede Bonnet
+Joe Bonanno|bonanno
+Ching Shih|zheng yi sao
+Omar Little|omar
+Tommy DeSimone
 Salvatore Maranzano|maranzano
-Dean O'Banion|dion o'banion
+John Wesley Hardin
+Richard Kuklinski|the iceman
+Jean Lafitte|lafitte
+Fredo Corleone|fredo
+The Dread Pirate Roberts|dread pirate roberts|westley
+Ma Barker
+Bugsy Malone
+Joey Merlino|skinny joey merlino
+Jim Miller|killer miller
+Roy DeMeo
+Kid Curry
+Stringer Bell
+Bartholomew Roberts|black bart roberts
+Johnny Torrio
+Lefty Ruggiero
+Paul Vario
+Belle Starr
+Sonny Corleone|sonny
+Carmine Galante
+Nucky Thompson|nucky johnson|nucky
+Avon Barksdale
+Joe Masseria|masseria
+Dick Turpin
+Russell Bufalino|bufalino
+Ike Clanton|the clantons
+Joe Massino|massino
+Joe Valachi|valachi
+Ace Rothstein|sam rothstein
+Tony Accardo|accardo
+Carmine Persico|persico
+Bugs Moran
+Angelo Bruno
+Frank James
+Tommy Lucchese|lucchese
+Charles Vane
+Nicky Scarfo|scarfo
+Fat Tony
+Frank Sheeran|the irishman
+Alvin Karpis
+Nicky Barnes
+The Dalton Gang|daltons|dalton gang|bob dalton|emmett dalton
+Rob Roy
+Sam Bellamy|black sam|black sam bellamy|samuel bellamy
+Henry Every|henry avery|long ben
+Raymond Patriarca
+Louis Lepke|lepke buchalter
+Cole Younger|younger brothers
+Joaquin Murrieta
+Christopher Moltisanti
+Charles Ponzi|ponzi
+Toto Riina|salvatore riina|riina
+Black Jack Ketchum
+Black Bart
+Anthony Casso|gaspipe casso
+Danny Ocean
+Sam Bass
+Captain Flint|flint
+Silvio Dante
+Carlito Brigante|carlito
 Hymie Weiss
 Carlos Marcello|marcello
-Santo Trafficante|trafficante
-Raymond Patriarca
-Angelo Bruno
-Nicky Scarfo|scarfo
-Joey Merlino|skinny joey merlino
-Lefty Ruggiero
-Sonny Black|dominick napolitano
-Jimmy Burke|jimmy the gent
-Tommy DeSimone
-Paul Vario
-Roy DeMeo
-Richard Kuklinski|the iceman
-Frank Sheeran|the irishman
-Russell Bufalino|bufalino
-Joe Gallo|crazy joe gallo
-Carmine Persico|persico
-Joe Massino|massino
-Anthony Casso|gaspipe casso
-Bernardo Provenzano|provenzano
-Toto Riina|salvatore riina|riina
+Legs Diamond
+Dean O'Banion|dion o'banion
+Owney Madden
+Tom Horn
+The Man with No Name
+Abe Reles
+Junior Soprano|uncle junior
+Cherokee Bill
+Benjamin Hornigold|hornigold
+Curly Bill Brocius|curly bill
+Django
+Liberty Valance
+Roronoa Zoro|zoro
+Arthur Morgan
+Redbeard (Barbarossa)|redbeard|barbarossa|hayreddin barbarossa
 Matteo Messina Denaro|messina denaro
 Tommaso Buscetta|buscetta
-Curly Bill Brocius|curly bill
-Bill Doolin
-Tom Horn
-Cherokee Bill
-Pearl Hart
-Soapy Smith
-Clay Allison
-Dave Rudabaugh|dirty dave rudabaugh
-Tiburcio Vásquez|tiburcio vasquez
-Bill Longley
-Jim Miller|killer miller
-Henry Plummer
-Rube Burrow
-Willie Sutton
-Frank Abagnale|frank abagnale jr.
-Charles Ponzi|ponzi
-Edward Low|ned low
-Henry Every|henry avery|long ben
-Benjamin Hornigold|hornigold
-Edward England
-Thomas Tew
-Israel Hands
-Black Caesar
-François l'Olonnais|l'olonnais
-Olivier Levasseur|la buse
-Will Turner
-Elizabeth Swann
-Captain Feathersword
-Jake
-Smee|mr. smee
-Roronoa Zoro|zoro
-Captain Pugwash
-Guybrush Threepwood
-LeChuck
-Edward Kenway
-Captain Harlock
-The Man with No Name
-Josey Wales
-Django
-Arthur Morgan
-John Marston
-Dutch van der Linde|dutch
 Yosemite Sam
-Liberty Valance
-Angel Eyes
-Tuco
+Bernardo Provenzano|provenzano
 Tom Hagen
+Angel Eyes
+Edward Kenway
+Soapy Smith
+Edward Low|ned low
+Dave Rudabaugh|dirty dave rudabaugh
+Captain Pugwash
 Luca Brasi
-Clemenza|peter clemenza
-Tessio|sal tessio
+Bill Doolin
+Elizabeth Swann
+Santo Trafficante|trafficante
+Carmine Falcone
+Captain Feathersword
+John Marston
 Hyman Roth
-Christopher Moltisanti
-Silvio Dante
-Junior Soprano|uncle junior
-Jimmy Conway
+Sonny Black|dominick napolitano
+Clemenza|peter clemenza
+Willie Sutton
+LeChuck
+Olivier Levasseur|la buse
+Pearl Hart
+Jimmy Burke|jimmy the gent
+Israel Hands
+Marlo Stanfield
+Will Turner
+Alfie Solomons
+Dutch van der Linde|dutch
+Clay Allison
+Tessio|sal tessio
+Bill Longley
+Tiburcio Vásquez|tiburcio vasquez
+Edward England
+François l'Olonnais|l'olonnais
+Henry Plummer
+Thomas Tew
+Smee|mr. smee
+Captain Harlock
+Black Caesar
+Rube Burrow
+Sal Maroni|salvatore maroni
 Paulie Cicero
 Nicky Santoro
-Ace Rothstein|sam rothstein
+Guybrush Threepwood
 Arthur Shelby
-Alfie Solomons
+Jake
 Tuco Salamanca
-Marlo Stanfield
+Josey Wales
 Vincent Vega
 Jules Winnfield
 Mr. Blonde
-Johnny Rocco
 Rico Bandello|little caesar
-Tom Powers
+Tuco
+Jimmy Conway
 Cody Jarrett
 Neil McCauley
-Carmine Falcone
-Sal Maroni|salvatore maroni
+Tom Powers
+Johnny Rocco
 Big Boy Caprice
 Don Lino
 """, ['Name a famous pirate, outlaw, gangster or mobster (real or fictional)'], MIX)

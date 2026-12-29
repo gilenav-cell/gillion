@@ -561,812 +561,812 @@ Nederland
 Orange
 """, ['Name a city or town in Texas'], GEO)
 simple('soccer', """
-Lionel Messi|messi|leo messi
 Cristiano Ronaldo|ronaldo|cr7|christiano ronaldo
-David Beckham|beckham
-Pelé|pele
-Neymar|neymar jr
+Lionel Messi|messi|leo messi
 Kylian Mbappé|mbappe|kylian mbappe
-Diego Maradona|maradona
-Mia Hamm|hamm
-Megan Rapinoe|rapinoe
-Alex Morgan
-Christian Pulisic|pulisic
-Zinedine Zidane|zidane
-Ronaldinho
+Neymar|neymar jr
+David Beckham|beckham
 Erling Haaland|haaland
-Landon Donovan|donovan
-Wayne Rooney|rooney
 Mohamed Salah|mo salah|salah
-Hope Solo
-Abby Wambach|wambach
-Carli Lloyd
-Zlatan Ibrahimović|zlatan|ibrahimovic|zlatan ibrahimovic
-Luis Suárez|suarez|luis suarez
+Ronaldinho
 Harry Kane|kane
-Tim Howard
-Clint Dempsey|dempsey
-Thierry Henry|henry
-Kaká|kaka
-Brandi Chastain|chastain
-Ronaldo Nazário|ronaldo nazario|r9|brazilian ronaldo|el fenomeno|ronaldo brazil
+Diego Maradona|maradona
+Pelé|pele
+Zlatan Ibrahimović|zlatan|ibrahimovic|zlatan ibrahimovic
+Zinedine Zidane|zidane
+Wayne Rooney|rooney
 Robert Lewandowski|lewandowski
-Kevin De Bruyne|de bruyne
-Luka Modrić|modric|luka modric
-Sergio Ramos|ramos
-Andrés Iniesta|iniesta|andres iniesta
-Xavi
-Gareth Bale|bale
-Vinícius Júnior|vinicius jr|vini jr|vinicius|vinicius junior
-Jude Bellingham|bellingham
-Karim Benzema|benzema
-Didier Drogba|drogba
-Steven Gerrard|gerrard
-Frank Lampard|lampard
+Ronaldo Nazário|ronaldo nazario|r9|brazilian ronaldo|el fenomeno|ronaldo brazil
 Lamine Yamal|yamal
-Son Heung-min|son|heung min son|son heung min
-Antoine Griezmann|griezmann
-Paul Pogba|pogba
-Sergio Agüero|aguero|sergio aguero|kun aguero
-Gianluigi Buffon|buffon
-Manuel Neuer|neuer
-Trinity Rodman
-Johan Cruyff|cruyff
-Franz Beckenbauer|beckenbauer
-George Best
-Alexi Lalas|lalas
-Freddy Adu|adu
-Jozy Altidore|altidore
-Weston McKennie|mckennie
-Marta
-Bukayo Saka|saka
+Jude Bellingham|bellingham
+Thierry Henry|henry
+Luis Suárez|suarez|luis suarez
+Vinícius Júnior|vinicius jr|vini jr|vinicius|vinicius junior
 Marcus Rashford|rashford
-Virgil van Dijk|van dijk
-Sadio Mané|mane|sadio mane
-Eden Hazard|hazard
-Ángel Di María|di maria|angel di maria
-Chicharito|javier hernandez
-Roberto Carlos
-Romário|romario
-Rivaldo
-Cafu
-Andrea Pirlo|pirlo
-Paolo Maldini|maldini
-Roberto Baggio|baggio
-Francesco Totti|totti
-Iker Casillas|casillas
+Sergio Ramos|ramos
+Luka Modrić|modric|luka modric
+Karim Benzema|benzema
+Kevin De Bruyne|de bruyne
+Frank Lampard|lampard
+Kaká|kaka
+Gareth Bale|bale
 Gerard Piqué|pique|gerard pique
-Carles Puyol|puyol
-Fernando Torres|torres
-David Villa
-Michael Owen|owen
-Alan Shearer|shearer
-Gary Lineker|lineker
-Eric Cantona|cantona
-Ryan Giggs|giggs
-Paul Scholes|scholes
-Roy Keane
-Rio Ferdinand
-John Terry
-Phil Foden|foden
-Jack Grealish|grealish
-Declan Rice
+Manuel Neuer|neuer
 Raheem Sterling|sterling
+Bukayo Saka|saka
+Paul Pogba|pogba
+Didier Drogba|drogba
+Antoine Griezmann|griezmann
 Bruno Fernandes
-Pedri
+Michael Owen|owen
+Virgil van Dijk|van dijk
+Son Heung-min|son|heung min son|son heung min
+Christian Pulisic|pulisic
+Johan Cruyff|cruyff
+Steven Gerrard|gerrard
 Rodri
-Gio Reyna|giovanni reyna|reyna
-Tyler Adams
-Tim Weah|timothy weah
-Michael Bradley
-DaMarcus Beasley|beasley
-Cobi Jones
-Rose Lavelle|lavelle
-Sophia Smith|sophia wilson
-Mallory Swanson|mallory pugh
-Tobin Heath
-Christen Press
-Crystal Dunn
-Alyssa Naeher|naeher
-Julie Foudy|foudy
-Kristine Lilly
-Sam Kerr
-Alexia Putellas|putellas
-Michel Platini|platini
-Bobby Charlton
-Eusébio|eusebio
-Ferenc Puskás|puskas
-Alfredo Di Stéfano|di stefano
-Gerd Müller|gerd muller
-Lothar Matthäus|matthaus
-Marco van Basten|van basten
-Ruud Gullit|gullit
-Dennis Bergkamp|bergkamp
-Arjen Robben|robben
-Robin van Persie|van persie
-Wesley Sneijder|sneijder
-Thomas Müller|thomas muller|muller
-Toni Kroos|kroos
-Mesut Özil|ozil|mesut ozil
-Miroslav Klose|klose
-Bastian Schweinsteiger|schweinsteiger
-Samuel Eto'o|etoo|samuel etoo
-Yaya Touré|yaya toure
-George Weah
-N'Golo Kanté|kante|ngolo kante
-Olivier Giroud|giroud
-Franck Ribéry|ribery
-Patrick Vieira|vieira
-Luís Figo|figo|luis figo
-Diego Forlán|forlan
-Edinson Cavani|cavani
-James Rodríguez|james rodriguez
-Carlos Tevez|tevez
-Gabriel Batistuta|batistuta
+Xavi
+Jack Grealish|grealish
+Roy Keane
+Paolo Maldini|maldini
+Declan Rice
+Trinity Rodman
+Eden Hazard|hazard
+George Best
 Julián Álvarez|julian alvarez
+Ángel Di María|di maria|angel di maria
 Emiliano Martínez|emi martinez|dibu martinez
-Lautaro Martínez|lautaro martinez
-Paulo Dybala|dybala
-Javier Mascherano|mascherano
-Carlos Valderrama|valderrama
-Hugo Sánchez|hugo sanchez
-Rafael Márquez|rafa marquez|rafael marquez
-Cuauhtémoc Blanco|cuauhtemoc blanco
-Dani Alves
-Marcelo
-Thiago Silva
-Casemiro
-Philippe Coutinho|coutinho
-Roberto Firmino|firmino
-Alisson|alisson becker
-Thibaut Courtois|courtois
+Alan Shearer|shearer
+Sergio Agüero|aguero|sergio aguero|kun aguero
+Andrés Iniesta|iniesta|andres iniesta
+Phil Foden|foden
 Romelu Lukaku|lukaku
-Trent Alexander-Arnold|trent alexander arnold
 Bernardo Silva
+Gianluigi Buffon|buffon
+Fernando Torres|torres
+N'Golo Kanté|kante|ngolo kante
+Sadio Mané|mane|sadio mane
+Ryan Giggs|giggs
+Pedri
+Romário|romario
+Casemiro
+Franz Beckenbauer|beckenbauer
+Samuel Eto'o|etoo|samuel etoo
+Thomas Müller|thomas muller|muller
+Paulo Dybala|dybala
+Eric Cantona|cantona
+Iker Casillas|casillas
+Chicharito|javier hernandez
+Gary Lineker|lineker
+Lautaro Martínez|lautaro martinez
 Martin Ødegaard|odegaard|martin odegaard|ødegaard
-Christian Eriksen|eriksen
-Peter Schmeichel|schmeichel
-Andriy Shevchenko|shevchenko
-Hristo Stoichkov|stoichkov
-Riyad Mahrez|mahrez
-Achraf Hakimi|hakimi
-Victor Osimhen|osimhen
-Garrincha
-Lev Yashin|yashin
-Bobby Moore
-Geoff Hurst|hurst
-Gordon Banks|banks
-Jimmy Greaves|greaves
-Stanley Matthews|matthews
-Denis Law|law
-Sepp Maier|maier
-Paul Breitner|breitner
-Karl-Heinz Rummenigge|rummenigge
-Jurgen Klinsmann|jürgen klinsmann|klinsmann
-Rudi Voller|völler|voller
-Andreas Brehme|brehme
-Matthias Sammer|sammer
-Oliver Kahn|kahn
-Michael Ballack|ballack
-Philipp Lahm|lahm
-Lukas Podolski|podolski|poldi
-Mario Gotze|götze|gotze
-Marco Reus|reus
-Mats Hummels|hummels
-Jerome Boateng|boateng
-Sami Khedira|khedira
-Ilkay Gundogan|gündoğan|gundogan
-Joshua Kimmich|kimmich
-Leroy Sane|sané|sane
-Serge Gnabry|gnabry
-Kai Havertz|havertz
+Mesut Özil|ozil|mesut ozil
+Roberto Carlos
+Robin van Persie|van persie
+Thibaut Courtois|courtois
+Olivier Giroud|giroud
 Jamal Musiala|musiala
-Florian Wirtz|wirtz
-Antonio Rudiger|rüdiger|rudiger
-Marc-Andre ter Stegen|ter stegen
-Timo Werner|werner
-Johan Neeskens|neeskens
-Ruud Krol|krol
-Frank Rijkaard|rijkaard
-Ronald Koeman|koeman
-Patrick Kluivert|kluivert
-Edgar Davids|davids
-Clarence Seedorf|seedorf
-Frank de Boer|de boer
-Marc Overmars|overmars
-Edwin van der Sar|van der sar
-Ruud van Nistelrooy|van nistelrooy
-Rafael van der Vaart|van der vaart
-Klaas-Jan Huntelaar|huntelaar
-Frenkie de Jong|de jong
-Matthijs de Ligt|de ligt
-Memphis Depay|memphis|depay
-Cody Gakpo|gakpo
-Xavi Simons|simons
-Just Fontaine|fontaine
-Raymond Kopa|kopa
-Jean-Pierre Papin|papin
-Didier Deschamps|deschamps
-Laurent Blanc|blanc
-Marcel Desailly|desailly
-Lilian Thuram|thuram
-Fabien Barthez|barthez
-Emmanuel Petit|petit
-Robert Pires|pirès|pires
-David Trezeguet|trezeguet
-Nicolas Anelka|anelka
-Claude Makelele|makélélé|makelele
-Hugo Lloris|lloris
-Raphael Varane|varane
-Ousmane Dembele|dembélé|dembele
-Kingsley Coman|coman
-Aurelien Tchouameni|tchouaméni|tchouameni
-Eduardo Camavinga|camavinga
-William Saliba|saliba
-Theo Hernandez
-Mike Maignan|maignan
-Marcus Thuram
-Randal Kolo Muani|kolo muani
-Desire Doue|désiré doué|doue
+Patrick Vieira|vieira
+Rio Ferdinand
+Roberto Baggio|baggio
+Luís Figo|figo|luis figo
+Alisson|alisson becker
 Michael Olise|olise
-Dino Zoff|zoff
-Gianni Rivera|rivera
-Sandro Mazzola|mazzola
-Giacinto Facchetti|facchetti
-Gigi Riva|luigi riva|riva
-Gaetano Scirea|scirea
-Marco Tardelli|tardelli
-Paolo Rossi
-Franco Baresi|baresi
-Giuseppe Bergomi|bergomi
-Roberto Donadoni|donadoni
-Gianluca Vialli|vialli
-Roberto Mancini|mancini
-Gianfranco Zola|zola
-Alessandro Del Piero|del piero
-Christian Vieri|vieri
-Filippo Inzaghi|pippo inzaghi|inzaghi
-Alessandro Nesta|nesta
-Fabio Cannavaro|cannavaro
-Gennaro Gattuso|gattuso
-Daniele De Rossi|de rossi
-Luca Toni|toni
-Marco Materazzi|materazzi
-Gianluca Zambrotta|zambrotta
-Giorgio Chiellini|chiellini
-Leonardo Bonucci|bonucci
-Mario Balotelli|balotelli|super mario
-Marco Verratti|verratti
-Lorenzo Insigne|insigne
-Ciro Immobile|immobile
-Federico Chiesa|chiesa
-Gianluigi Donnarumma|donnarumma
-Nicolo Barella|barella
-Jorginho
-Sandro Tonali|tonali
-Emilio Butragueno|butragueño|butragueno
-Raul|raúl gonzález|raul gonzalez
-Fernando Hierro|hierro
+Trent Alexander-Arnold|trent alexander arnold
+John Terry
+Andrea Pirlo|pirlo
+Yaya Touré|yaya toure
+Kai Havertz|havertz
 Pep Guardiola
-Luis Enrique
-Fernando Morientes|morientes
+Marc-Andre ter Stegen|ter stegen
+Ousmane Dembele|dembélé|dembele
+Victor Osimhen|osimhen
+David Villa
+James Rodríguez|james rodriguez
 Xabi Alonso|alonso
-Sergio Busquets|busquets
+Toni Kroos|kroos
+Rivaldo
+Paul Scholes|scholes
+Achraf Hakimi|hakimi
+Riyad Mahrez|mahrez
+Philippe Coutinho|coutinho
+Alexia Putellas|putellas
+Carlos Tevez|tevez
+Megan Rapinoe|rapinoe
+Francesco Totti|totti
+Ruud Gullit|gullit
 Cesc Fabregas|fàbregas|fabregas
-David Silva|silva
-Juan Mata|mata
-Santi Cazorla|cazorla
-Jordi Alba|alba
-Dani Carvajal|carvajal
-Isco
-Alvaro Morata|morata
-Diego Costa|costa
-Koke
-Thiago Alcantara|thiago
-Gavi
-Nico Williams
-Dani Olmo|olmo
-Mikel Oyarzabal|oyarzabal
-Unai Simon
-Fabian Ruiz
-Marc Cucurella|cucurella
-Rui Costa
-Deco
-Pauleta
-Nani
-Ricardo Carvalho|carvalho
-Pepe
-Ricardo Quaresma|quaresma
-Joao Moutinho|moutinho
-Joao Felix|joão félix|felix
-Ruben Dias|rúben dias|dias
-Diogo Jota|jota
-Rafael Leao|leão|leao
+George Weah
+Nicolas Anelka|anelka
+Edinson Cavani|cavani
+Memphis Depay|memphis|depay
+Marco van Basten|van basten
+Florian Wirtz|wirtz
+Landon Donovan|donovan
+Arjen Robben|robben
+Diego Forlán|forlan
 Joao Cancelo|cancelo
-Vitinha
-Nuno Mendes
-Joao Neves
-Zico
+Luis Enrique
+Mario Balotelli|balotelli|super mario
+Bobby Charlton
+Andriy Shevchenko|shevchenko
 Socrates|sócrates
-Falcao|paulo roberto falcão
-Carlos Alberto
-Jairzinho
-Rivellino|rivelino
-Tostao|tostão
-Gerson
-Didi
-Vava|vavá
-Nilton Santos
-Djalma Santos
-Bebeto
-Dunga
-Juninho
-Denilson
-Adriano
-Robinho
-Dida
-Lucio|lúcio
-Maicon
-David Luiz|luiz
-Fernandinho
-Willian
-Oscar
-Hulk
-Fred
+Desire Doue|désiré doué|doue
+Tim Howard
+Gianluigi Donnarumma|donnarumma
+Ruud van Nistelrooy|van nistelrooy
+Peter Schmeichel|schmeichel
+Alfredo Di Stéfano|di stefano
+Mia Hamm|hamm
+Roberto Firmino|firmino
+Michel Platini|platini
 Gabriel Jesus|jesus
-Ederson
-Fabinho
-Marquinhos
-Richarlison
+Gabriel Batistuta|batistuta
 Raphinha
-Rodrygo
-Endrick
-Bruno Guimaraes|guimarães
+Carles Puyol|puyol
+Gio Reyna|giovanni reyna|reyna
+Cafu
+Ferenc Puskás|puskas
+Randal Kolo Muani|kolo muani
+Thiago Silva
+Ilkay Gundogan|gündoğan|gundogan
+William Saliba|saliba
+Dennis Bergkamp|bergkamp
+Frenkie de Jong|de jong
+Franck Ribéry|ribery
+Dani Alves
+Joao Felix|joão félix|felix
+Alvaro Morata|morata
+Dani Carvajal|carvajal
 Gabriel Martinelli|martinelli
-Antony
-Estevao|estêvão
-Mario Kempes|kempes
-Daniel Passarella|passarella
-Osvaldo Ardiles|ossie ardiles|ardiles
-Marcelo Balboa|balboa
-Marcelo Salas|salas
-Jorge Valdano|valdano
-Claudio Caniggia|caniggia
-Diego Simeone|simeone
-Fernando Redondo|redondo
-Juan Sebastian Veron|verón|veron
-Hernan Crespo|crespo
-Javier Zanetti|zanetti
-Roberto Ayala|ayala
-Pablo Aimar|aimar
-Juan Roman Riquelme|riquelme
-Esteban Cambiasso|cambiasso
-Gonzalo Higuain|higuaín|higuain
-Ezequiel Lavezzi|lavezzi
-Javier Pastore|pastore
-Mauro Icardi|icardi
-Rodrigo De Paul|de paul
-Enzo Fernandez|enzo
-Alexis Mac Allister|mac allister
-Nicolas Otamendi|otamendi
-Cristian Romero|cuti romero
-Lisandro Martinez|licha martinez
-Alejandro Garnacho|garnacho
-Enzo Francescoli|francescoli
-Alvaro Recoba|recoba
-Diego Godin|godín|godin
-Federico Valverde|valverde
-Darwin Nunez|núñez|darwin nunez
-Ronald Araujo|araujo
-Rodrigo Bentancur|bentancur
-Rene Higuita|higuita
-Faustino Asprilla|asprilla
-Radamel Falcao|falcao garcia
-Juan Cuadrado|cuadrado
-Luis Diaz|lucho diaz
-Ivan Zamorano|zamorano
+Rafael Leao|leão|leao
+Matthijs de Ligt|de ligt
+Lev Yashin|yashin
+Marc Cucurella|cucurella
+Wesley Sneijder|sneijder
+Christian Eriksen|eriksen
+Lothar Matthäus|matthaus
+Bastian Schweinsteiger|schweinsteiger
+Clarence Seedorf|seedorf
+Frank Rijkaard|rijkaard
+Miroslav Klose|klose
+Edwin van der Sar|van der sar
+Clint Dempsey|dempsey
+Alex Morgan
+Javier Mascherano|mascherano
+Richarlison
 Alexis Sanchez|alexis
-Arturo Vidal|vidal
-Claudio Bravo|bravo
-Teofilo Cubillas|cubillas
-Paolo Guerrero|guerrero
-Jorge Campos|campos
-Guillermo Ochoa|memo ochoa|ochoa
-Andres Guardado|guardado
-Carlos Vela|vela
-Giovani dos Santos|dos santos
-Hirving Lozano|chucky lozano|lozano
-Raul Jimenez|jiménez|raul jimenez
-Santiago Gimenez|santi gimenez
-Edson Alvarez
-Keylor Navas|navas
-Bryan Ruiz
-Paulo Wanchope|wanchope
-Alphonso Davies|davies
-Jonathan David|david
-Christine Sinclair|sinclair
-Atiba Hutchinson
-Dwayne De Rosario|de rosario
-Brad Friedel|friedel
-Kasey Keller|keller
-Tony Meola|meola
-Eric Wynalda|wynalda
-Tab Ramos
-John Harkes|harkes
-Claudio Reyna
-Brian McBride|mcbride
-Carlos Bocanegra|bocanegra
-Oguchi Onyewu|gooch|onyewu
-Tim Ream
-DeAndre Yedlin|yedlin
-Yunus Musah|musah
-Sergino Dest|sergiño dest|dest
-Antonee Robinson|jedi robinson
+Enzo Fernandez|enzo
+Freddy Adu|adu
+Gerd Müller|gerd muller
+Hope Solo
+Eusébio|eusebio
+Alejandro Garnacho|garnacho
+Timo Werner|werner
+Weston McKennie|mckennie
+Diogo Jota|jota
+Nico Williams
+Marco Reus|reus
+Marcelo
+Gavi
+Cody Gakpo|gakpo
+Tim Weah|timothy weah
+Sandro Tonali|tonali
+Roberto Mancini|mancini
+Leroy Sane|sané|sane
+Unai Simon
+Darwin Nunez|núñez|darwin nunez
+Antonio Rudiger|rüdiger|rudiger
+Juan Mata|mata
+Alessandro Del Piero|del piero
+Diego Simeone|simeone
+Thiago Alcantara|thiago
+Eduardo Camavinga|camavinga
+Xavi Simons|simons
+Fabio Cannavaro|cannavaro
+Diego Luna
+Didier Deschamps|deschamps
+Ruben Dias|rúben dias|dias
+Joshua Kimmich|kimmich
+Raphael Varane|varane
+Deco
+Fabian Ruiz
+Patrick Kluivert|kluivert
+Sam Kerr
+Dani Olmo|olmo
+Marquinhos
+David Silva|silva
+Lukas Podolski|podolski|poldi
+Edgar Davids|davids
+Alexis Mac Allister|mac allister
+Aurelien Tchouameni|tchouaméni|tchouameni
+Nani
+Federico Valverde|valverde
+Antony
+Michael Carrick|carrick
+Hulk
+Gennaro Gattuso|gattuso
+Diego Costa|costa
+Filippo Inzaghi|pippo inzaghi|inzaghi
+Sergio Busquets|busquets
+Mario Gotze|götze|gotze
+Theo Hernandez
+Endrick
 Folarin Balogun|balogun
+Hristo Stoichkov|stoichkov
+Robinho
+Abby Wambach|wambach
+Kingsley Coman|coman
+Oliver Kahn|kahn
+Jamie Vardy|vardy
+Claude Makelele|makélélé|makelele
+Bobby Moore
+Sun Wen
+Ronald Koeman|koeman
+Jurgen Klinsmann|jürgen klinsmann|klinsmann
+Ronald Araujo|araujo
+Isco
+Michael Ballack|ballack
+Rodrygo
+Sami Khedira|khedira
+Fabinho
+Philipp Lahm|lahm
+Marta
+Jorginho
+Jadon Sancho|sancho
+Anthony Gordon
+Tyler Adams
+Hugo Sánchez|hugo sanchez
+Karl-Heinz Rummenigge|rummenigge
+Jordan Henderson|henderson
+Ian Wright
+Dele Alli|dele
+Vitinha
+Hugo Lloris|lloris
+Ederson
+Mikel Oyarzabal|oyarzabal
+Rodrigo De Paul|de paul
+David Luiz|luiz
+Morgan Rogers
+Ollie Watkins|watkins
+Stanley Matthews|matthews
+Cole Palmer|palmer|cold palmer
+Denis Law|law
+John Stones|stones
+Kyle Walker
+Kenny Dalglish|dalglish
+Geoff Hurst|hurst
+Mauro Icardi|icardi
+Rafael Márquez|rafa marquez|rafael marquez
+Cristian Romero|cuti romero
+Federico Chiesa|chiesa
+Jimmy Greaves|greaves
+Marcus Thuram
+Fabien Barthez|barthez
+Franco Baresi|baresi
+Peter Crouch|crouch
+Christian Vieri|vieri
+Mallory Swanson|mallory pugh
+Harry Maguire|maguire
+Jozy Altidore|altidore
+Robert Pires|pirès|pires
+Koke
+Jordi Alba|alba
+Alexi Lalas|lalas
+Ezri Konsa
+Lisandro Martinez|licha martinez
+Lilian Thuram|thuram
+Radamel Falcao|falcao garcia
+Alessandro Nesta|nesta
+Mike Maignan|maignan
+Serge Gnabry|gnabry
+Alexander Isak|isak
+John McGinn|mcginn
+Ciro Immobile|immobile
+Gonzalo Higuain|higuaín|higuain
+Gianfranco Zola|zola
+Bruno Guimaraes|guimarães
+Garrincha
+Luis Diaz|lucho diaz
+Jerome Boateng|boateng
+Viktor Gyokeres|gyökeres|gyokeres
+Gary Neville|neville
+Mats Hummels|hummels
+Raul Jimenez|jiménez|raul jimenez
+James Milner|milner
+DaMarcus Beasley|beasley
+Ricardo Quaresma|quaresma
+Rasmus Hojlund|højlund|hojlund
+Emmanuel Petit|petit
+Marcel Desailly|desailly
+Joao Neves
+Carli Lloyd
+Mason Mount|mount
+Oscar
+Jordan Pickford|pickford
+Jonathan David|david
+Danny Welbeck|welbeck
+Hernan Crespo|crespo
+Jarrod Bowen|bowen
+Andy Robertson|robertson|robbo
+Nuno Mendes
+Luke Shaw
+Jamie Carragher|carragher|carra
+Laurent Blanc|blanc
+Adriano
+Pepe
+Carlos Valderrama|valderrama
+Kevin Keegan|keegan
+David Trezeguet|trezeguet
+Ashley Cole
+Rafael van der Vaart|van der vaart
+Kieran Trippier|trippier
+Brandi Chastain|chastain
+Marco Materazzi|materazzi
+Paolo Rossi
+Santiago Gimenez|santi gimenez
+Nicolas Otamendi|otamendi
+Eberechi Eze|eze
+Ivan Toney|toney
+Marco Verratti|verratti
+Klaas-Jan Huntelaar|huntelaar
+Gianluca Vialli|vialli
+Daniele De Rossi|de rossi
+Joe Cole
+Zico
+Jack Wilshere|wilshere
+Matthias Sammer|sammer
+Jesse Lingard|lingard
+Paul Gascoigne|gazza|gascoigne
+Jean-Pierre Papin|papin
+Scott McTominay|mctominay|mcsauce
+Dwight Yorke|yorke
+Gordon Banks|banks
+Khvicha Kvaratskhelia|kvaratskhelia|kvara
+Luca Toni|toni
+Marc Guehi|guéhi|guehi
+Rose Lavelle|lavelle
+Robbie Keane
+Keylor Navas|navas
+Frank de Boer|de boer
+Rudi Voller|völler|voller
+Michael Bradley
+Willian
+Edson Alvarez
+Giorgio Chiellini|chiellini
+Ricardo Carvalho|carvalho
+Tobin Heath
+Leandro Trossard|trossard
+James Maddison|maddison
+Haji Wright
+Alphonso Davies|davies
+Javier Zanetti|zanetti
+Leonardo Bonucci|bonucci
+Lorenzo Insigne|insigne
+Marc Overmars|overmars
+Phil Neville
+Sol Campbell|campbell
+Cobi Jones
+Santi Cazorla|cazorla
+Reece James
+Arturo Vidal|vidal
+Juan Sebastian Veron|verón|veron
+Daniel Sturridge|sturridge
+Youri Tielemans|tielemans
+Christen Press
+Adam Wharton
+Rui Costa
+Nicolo Barella|barella
+Wojciech Szczesny|szczęsny|szczesny
+Fernando Morientes|morientes
+Cuauhtémoc Blanco|cuauhtemoc blanco
+Dino Zoff|zoff
+Ian Rush|rush
+Kalvin Phillips
+Juan Roman Riquelme|riquelme
+Fernando Hierro|hierro
+Mateo Kovacic|kovačić|kovacic
+Bryan Mbeumo|mbeumo
+Brennan Johnson
+Just Fontaine|fontaine
+Benjamin Sesko|šeško|sesko
+Conor Gallagher
+Robbie Fowler
+Mario Kempes|kempes
+Mark Hughes|sparky hughes
+Aaron Ramsdale|ramsdale
+Pierre-Emerick Aubameyang|aubameyang|auba
+Julie Foudy|foudy
+Andy Cole
+Arda Guler|güler|guler
+Fred
+Andreas Brehme|brehme
+Peter Shilton|shilton
+Gianluca Zambrotta|zambrotta
+Kristine Lilly
+Aitana Bonmati|bonmatí|bonmati
+Paul Breitner|breitner
+Petr Cech|čech|cech
+Joao Moutinho|moutinho
+Edin Dzeko|džeko|dzeko
+Mykhailo Mudryk|mudryk
+Jermain Defoe|defoe
+Teddy Sheringham|sheringham
+Antoine Semenyo|semenyo
+Nicolas Jackson
+Sepp Maier|maier
+Guillermo Ochoa|memo ochoa|ochoa
+Alyssa Naeher|naeher
+Vincent Kompany|kompany
+Raymond Kopa|kopa
+Kobbie Mainoo|mainoo
+Graeme Souness|souness
+Steve McManaman|mcmanaman
+Crystal Dunn
+David Alaba|alaba
+Dida
+Temwa Chawinga|chawinga
+Kasper Schmeichel
+Bebeto
+Aaron Ramsey|ramsey
+Alexander Sorloth|sørloth|sorloth
+Sophia Smith|sophia wilson
+Lucio|lúcio
+Eric Dier|dier
+Hirving Lozano|chucky lozano|lozano
+Antonee Robinson|jedi robinson
+Johan Neeskens|neeskens
+Theo Walcott|walcott
+David Seaman|seaman
+Ole Gunnar Solskjaer|solskjær|solskjaer
+Gigi Riva|luigi riva|riva
+Andre Onana|onana
+Pablo Aimar|aimar
+Fernandinho
+Joe Hart|hart
+Granit Xhaka|xhaka
+Maicon
+Jairzinho
+Javier Pastore|pastore
+Gianni Rivera|rivera
+Emilio Butragueno|butragueño|butragueno
+Gaetano Scirea|scirea
+Ben Chilwell
+Bryan Robson|robson
+Brenden Aaronson|aaronson
+Claudio Caniggia|caniggia
+Emile Heskey|heskey
+Esteban Cambiasso|cambiasso
+Dunga
+Ruud Krol|krol
+Paul Ince|ince
+Sergino Dest|sergiño dest|dest
+Giuseppe Bergomi|bergomi
+Brad Friedel|friedel
+Rodrigo Bentancur|bentancur
+Rivellino|rivelino
+Kenan Yildiz|yıldız|yildiz
+Yunus Musah|musah
+Jeremy Doku|doku
+Juan Cuadrado|cuadrado
+Dimitar Berbatov|berbatov
+Owen Hargreaves|hargreaves
+Craig Bellamy|bellamy
+Roberto Donadoni|donadoni
+Lee Kang-In|lee kang in
+John Barnes|barnes
+Dominic Solanke|solanke
+Omar Marmoush|marmoush
+Henrik Larsson|larsson
+Mary Earps|earps
+Alessia Russo|russo
+Leah Williamson|williamson
+Carlos Vela|vela
+Dusan Vlahovic|vlahović|vlahovic
+Nicky Butt|butt
+Victor Lindelof|lindelöf|lindelof
+Billy Gilmour|gilmour
+Giovani dos Santos|dos santos
+Fernando Redondo|redondo
+Chloe Kelly
+Osvaldo Ardiles|ossie ardiles|ardiles
+Malik Tillman|tillman
+Giacinto Facchetti|facchetti
+Tony Adams
+Tim Ream
+Harry Wilson
+Marco Tardelli|tardelli
+Josko Gvardiol|gvardiol
+Evan Ferguson
+Didi
+Henrikh Mkhitaryan|mkhitaryan
+Gylfi Sigurdsson|sigurdsson
+Denilson
+Ally Mccoist|mccoist
+Matt Le Tissier|le tissier
+Pauleta
+Sandro Mazzola|mazzola
+Daniel Passarella|passarella
+Nemanja Vidic|vidić|vidic
+Gordon Strachan|strachan
+Gareth Barry
+Claudio Bravo|bravo
+Manuel Akanji|akanji
+Seamus Coleman|coleman
+Wilfried Zaha|zaha
+Ivan Perisic|perišić|perisic
+Enzo Francescoli|francescoli
+Khadija Shaw|bunny shaw
+Jay-Jay Okocha|jay jay okocha|okocha
+Lucy Bronze|bronze
+Ivan Zamorano|zamorano
+Gary Speed|speed
+Peter Beardsley|beardsley
+Denis Irwin|irwin
+Ezequiel Lavezzi|lavezzi
+Falcao|paulo roberto falcão
+Diego Godin|godín|godin
+Pavel Nedved|nedvěd|nedved
+Josh Sargent|sargent
+Chris Richards
+Rene Higuita|higuita
+Roberto Ayala|ayala
+Faustino Asprilla|asprilla
+Ademola Lookman|lookman
+Stuart Pearce|psycho
+Jorge Campos|campos
+Oleksandr Zinchenko|zinchenko
+Marcelo Salas|salas
+Glenn Hoddle|hoddle
+Alvaro Recoba|recoba
+Kieran Tierney|tierney
+Yann Sommer|sommer
+Raul|raúl gonzález|raul gonzalez
+Andres Guardado|guardado
+Emmanuel Adebayor|adebayor
+Tostao|tostão
 Ricardo Pepi|pepi
 Matt Turner
-Chris Richards
-Brenden Aaronson|aaronson
-Josh Sargent|sargent
-Haji Wright
-Malik Tillman|tillman
-Walker Zimmerman
-Diego Luna
-Michelle Akers|akers
-Briana Scurry|scurry
-Christie Rampone|christie pearce|rampone
-Heather O'Reilly|heather oreilly
-Shannon Boxx|boxx
-Kelley O'Hara|kelley ohara
-Becky Sauerbrunn|sauerbrunn
-Julie Ertz|julie johnston|ertz
-Lindsey Horan|horan
-Sam Mewis|mewis
-Naomi Girma|girma
-Lynn Williams
-Emily Fox
-Jaedyn Shaw
-Lily Yohannes|yohannes
-Formiga
-Cristiane
-Debinha
-Birgit Prinz|prinz
-Nadine Angerer|angerer
-Dzsenifer Marozsan|marozsán|marozsan
-Alexandra Popp|popp
-Homare Sawa|sawa
-Aya Miyama|miyama
-Sun Wen
-Kelly Smith
-Steph Houghton|houghton
-Lucy Bronze|bronze
-Leah Williamson|williamson
-Beth Mead|mead
-Alessia Russo|russo
-Lauren James
-Mary Earps|earps
-Chloe Kelly
-Ella Toone|toone
-Lauren Hemp|hemp
-Keira Walsh|walsh
-Millie Bright|bright
-Aitana Bonmati|bonmatí|bonmati
-Jenni Hermoso|hermoso
-Salma Paralluelo|paralluelo
-Irene Paredes
-Caitlin Foord|foord
-Mary Fowler|fowler
-Ellie Carpenter
-Ada Hegerberg|hegerberg
-Caroline Graham Hansen|graham hansen
-Pernille Harder|harder
-Vivianne Miedema|miedema
-Lieke Martens|martens
-Wendie Renard|renard
-Eugenie Le Sommer|le sommer
-Amandine Henry
-Kadidiatou Diani|diani
-Marie-Antoinette Katoto|katoto
-Asisat Oshoala|oshoala
-Barbra Banda|banda
-Racheal Kundananji|kundananji
-Temwa Chawinga|chawinga
-Linda Caicedo|caicedo
-Khadija Shaw|bunny shaw
-Peter Shilton|shilton
-Kevin Keegan|keegan
-Kenny Dalglish|dalglish
-Graeme Souness|souness
-Ian Rush|rush
-Bryan Robson|robson
-Glenn Hoddle|hoddle
-Peter Beardsley|beardsley
-John Barnes|barnes
-Chris Waddle|waddle
-Paul Gascoigne|gazza|gascoigne
-Stuart Pearce|psycho
-Tony Adams
-David Seaman|seaman
-Ian Wright
-Teddy Sheringham|sheringham
-Paul Ince|ince
-Matt Le Tissier|le tissier
-Les Ferdinand
-Robbie Fowler
-Steve McManaman|mcmanaman
-Andy Cole
-Dwight Yorke|yorke
-Denis Irwin|irwin
-Gary Neville|neville
-Phil Neville
-Nicky Butt|butt
-Sol Campbell|campbell
-Ashley Cole
-Joe Cole
-Jamie Carragher|carragher|carra
-Michael Carrick|carrick
-Owen Hargreaves|hargreaves
-Peter Crouch|crouch
-Jermain Defoe|defoe
-Emile Heskey|heskey
-Joe Hart|hart
-Theo Walcott|walcott
-James Milner|milner
-Gareth Barry
-Leighton Baines|baines
-Jack Wilshere|wilshere
-Daniel Sturridge|sturridge
-Danny Welbeck|welbeck
-Jamie Vardy|vardy
-Dele Alli|dele
-Eric Dier|dier
-Kyle Walker
-John Stones|stones
-Harry Maguire|maguire
-Jordan Henderson|henderson
-Jordan Pickford|pickford
-Kieran Trippier|trippier
-Luke Shaw
-Jesse Lingard|lingard
-Jadon Sancho|sancho
-Mason Mount|mount
-Reece James
-Ben Chilwell
-Kalvin Phillips
-Cole Palmer|palmer|cold palmer
-Kobbie Mainoo|mainoo
-Ollie Watkins|watkins
-Ivan Toney|toney
-Anthony Gordon
-Eberechi Eze|eze
-Morgan Rogers
-Marc Guehi|guéhi|guehi
-Ezri Konsa
-Adam Wharton
-Dominic Solanke|solanke
-Jarrod Bowen|bowen
-James Maddison|maddison
-Conor Gallagher
-Aaron Ramsdale|ramsdale
-Ally Mccoist|mccoist
-Gordon Strachan|strachan
-Andy Robertson|robertson|robbo
-Scott McTominay|mctominay|mcsauce
-John McGinn|mcginn
-Billy Gilmour|gilmour
-Kieran Tierney|tierney
-Mark Hughes|sparky hughes
-Neville Southall|southall
-Gary Speed|speed
-Craig Bellamy|bellamy
-Aaron Ramsey|ramsey
-Joe Allen
-Ben Davies
-Daniel James
-Harry Wilson
-Brennan Johnson
-Pat Jennings|jennings
-Liam Brady|brady
-Paul McGrath|mcgrath
-Niall Quinn
-Robbie Keane
-Damien Duff|duff
-Shay Given|given
-John O'Shea|john oshea
-Seamus Coleman|coleman
-Evan Ferguson
-Caoimhin Kelleher|kelleher
-Michael Laudrup|laudrup
-Brian Laudrup
-Kasper Schmeichel
-Simon Kjaer|kjær|kjaer
-Pierre-Emile Hojbjerg|højbjerg|hojbjerg
-Rasmus Hojlund|højlund|hojlund
-Henrik Larsson|larsson
-Freddie Ljungberg|ljungberg
-Tomas Brolin|brolin
-Alexander Isak|isak
-Viktor Gyokeres|gyökeres|gyokeres
-Dejan Kulusevski|kulusevski
-Emil Forsberg|forsberg
-Victor Lindelof|lindelöf|lindelof
-Ole Gunnar Solskjaer|solskjær|solskjaer
-John Arne Riise|riise
-Tore Andre Flo|flo
-Alexander Sorloth|sørloth|sorloth
-Jari Litmanen|litmanen
-Sami Hyypia|hyypiä|hyypia
-Teemu Pukki|pukki
-Eidur Gudjohnsen|guðjohnsen|gudjohnsen
-Gylfi Sigurdsson|sigurdsson
-Jan Koller|koller
-Pavel Nedved|nedvěd|nedved
-Tomas Rosicky|rosický|rosicky
-Petr Cech|čech|cech
-Patrik Schick|schick
-Marek Hamsik|hamšík|hamsik
-Milan Skriniar|škriniar|skriniar
-Zbigniew Boniek|boniek
-Grzegorz Lato|lato
-Wojciech Szczesny|szczęsny|szczesny
-Piotr Zielinski|zieliński
-Jakub Blaszczykowski|kuba
-Gheorghe Hagi|hagi
-Adrian Mutu|mutu
-Dimitar Berbatov|berbatov
-Davor Suker|šuker|suker
-Zvonimir Boban|boban
-Robert Prosinecki|prosinečki
 Ivan Rakitic|rakitić|rakitic
-Mario Mandzukic|mandžukić|mandzukic
-Ivan Perisic|perišić|perisic
-Mateo Kovacic|kovačić|kovacic
-Josko Gvardiol|gvardiol
-Dejan Savicevic|savićević
-Predrag Mijatovic|mijatović
-Dragan Stojkovic|stojković|piksi
-Nemanja Vidic|vidić|vidic
-Dejan Stankovic
-Aleksandar Mitrovic|mitrović|mitrovic
-Dusan Vlahovic|vlahović|vlahovic
-Dusan Tadic|tadić|tadic
-Edin Dzeko|džeko|dzeko
-Miralem Pjanic|pjanić|pjanic
-Jan Oblak|oblak
-Benjamin Sesko|šeško|sesko
-Samir Handanovic
-Goran Pandev|pandev
-Xherdan Shaqiri|shaqiri
-Granit Xhaka|xhaka
-Yann Sommer|sommer
-Manuel Akanji|akanji
-David Alaba|alaba
-Marko Arnautovic|arnautović|arnautovic
-Marcel Sabitzer|sabitzer
-Hans Krankl|krankl
-Enzo Scifo|scifo
-Jean-Marie Pfaff|pfaff
-Vincent Kompany|kompany
-Jan Vertonghen|vertonghen
-Toby Alderweireld|alderweireld
-Marouane Fellaini|fellaini
-Axel Witsel|witsel
-Dries Mertens|mertens
-Yannick Carrasco
-Youri Tielemans|tielemans
-Jeremy Doku|doku
-Leandro Trossard|trossard
-Oleg Blokhin|blokhin
-Igor Belanov|belanov
-Oleksandr Zinchenko|zinchenko
-Mykhailo Mudryk|mudryk
-Rinat Dasaev|dasaev
-Andrey Arshavin|arshavin
-Igor Akinfeev|akinfeev
-Khvicha Kvaratskhelia|kvaratskhelia|kvara
-Georgi Kinkladze|kinkladze
-Henrikh Mkhitaryan|mkhitaryan
-Hakan Sukur|şükür|sukur
-Arda Turan|turan
-Hakan Calhanoglu|çalhanoğlu|calhanoglu
-Arda Guler|güler|guler
-Kenan Yildiz|yıldız|yildiz
-Theodoros Zagorakis|zagorakis
-Angelos Charisteas|charisteas
-Giorgos Karagounis|karagounis
-Roger Milla|milla
-Rigobert Song|song
-Thomas N'Kono|nkono
-Vincent Aboubakar|aboubakar
-Andre Onana|onana
-Bryan Mbeumo|mbeumo
-Abedi Pele|abedi ayew
-Tony Yeboah|yeboah
-Michael Essien|essien
-Asamoah Gyan|gyan
-Andre Ayew
-Thomas Partey|partey
-Mohammed Kudus|kudus
-Antoine Semenyo|semenyo
-Jay-Jay Okocha|jay jay okocha|okocha
-Nwankwo Kanu|kanu
-Rashidi Yekini|yekini
-Sunday Oliseh|oliseh
-John Obi Mikel|mikel
-Ahmed Musa
-Alex Iwobi|iwobi
-Ademola Lookman|lookman
+Jorge Valdano|valdano
+Claudio Reyna
+DeAndre Yedlin|yedlin
+Les Ferdinand
+Daniel James
+Chris Waddle|waddle
 Kolo Toure|kolo touré
-Gervinho
-Wilfried Zaha|zaha
-Franck Kessie|kessié|kessie
-Sebastien Haller|haller
-El Hadji Diouf|diouf
-Kalidou Koulibaly|koulibaly
-Edouard Mendy|mendy
-Nicolas Jackson
-Frederic Kanoute|kanouté|kanoute
-Seydou Keita
-Rabah Madjer|madjer
-Islam Slimani|slimani
-Hakim Ziyech|ziyech
-Yassine Bounou|bono|bounou
-Youssef En-Nesyri|en-nesyri
-Sofyan Amrabat|amrabat
-Mohamed Aboutrika|aboutrika
-Essam El-Hadary|el hadary
-Omar Marmoush|marmoush
-Pierre-Emerick Aubameyang|aubameyang|auba
-Emmanuel Adebayor|adebayor
-Benni McCarthy|mccarthy
-Lucas Radebe|radebe
-Steven Pienaar|pienaar
-Bruce Grobbelaar|grobbelaar
-Kalusha Bwalya|bwalya
-Naby Keita
-Serhou Guirassy|guirassy
-Wilfred Ndidi|ndidi
-Victor Wanyama|wanyama
-Mbwana Samatta|samatta
-Ali Daei|daei
-Mehdi Taremi|taremi
-Sardar Azmoun|azmoun
-Hidetoshi Nakata|nakata
-Shunsuke Nakamura|nakamura
-Keisuke Honda|honda
-Shinji Kagawa|kagawa
-Shinji Okazaki|okazaki
-Kaoru Mitoma|mitoma
-Takefusa Kubo|kubo
-Wataru Endo|endo
-Takumi Minamino|minamino
-Kazuyoshi Miura|king kazu|miura
-Cha Bum-kun|cha bum kun
-Park Ji-sung|park ji sung|ji-sung park
-Lee Kang-In|lee kang in
-Kim Min-jae|kim min jae
-Hwang Hee-chan|hwang hee chan
-Ki Sung-yueng
-Tim Cahill|cahill
-Harry Kewell|kewell
-Mark Viduka|viduka
-Mark Schwarzer|schwarzer
-Mile Jedinak|jedinak
-Mathew Ryan|mat ryan
+Gerson
+Jan Oblak|oblak
+Beth Mead|mead
+Vava|vavá
+Carlos Alberto
+Hakan Calhanoglu|çalhanoğlu|calhanoglu
+Lindsey Horan|horan
+Gheorghe Hagi|hagi
+Caoimhin Kelleher|kelleher
+Juninho
+John Obi Mikel|mikel
+Dejan Kulusevski|kulusevski
+Millie Bright|bright
+Mary Fowler|fowler
+Djalma Santos
+Jenni Hermoso|hermoso
+Nilton Santos
+Miralem Pjanic|pjanić|pjanic
+Pierre-Emile Hojbjerg|højbjerg|hojbjerg
+Paolo Guerrero|guerrero
+Jess Bhamra|bend it like beckham
+Thomas Partey|partey
+Michael Laudrup|laudrup
+Aleksandar Mitrovic|mitrović|mitrovic
+Christine Sinclair|sinclair
+Ella Toone|toone
+Davor Suker|šuker|suker
+Shay Given|given
+Damien Duff|duff
+Xherdan Shaqiri|shaqiri
 Chris Wood|wood
-Wynton Rufer|rufer
+Lauren James
+Nwankwo Kanu|kanu
+Ben Davies
+Steph Houghton|houghton
+Kelley O'Hara|kelley ohara
+Paul McGrath|mcgrath
+Salma Paralluelo|paralluelo
+Lily Yohannes|yohannes
+Teofilo Cubillas|cubillas
+Kasey Keller|keller
 Sunil Chhetri|chhetri
+Paulo Wanchope|wanchope
+Andrey Arshavin|arshavin
+Vivianne Miedema|miedema
+Marouane Fellaini|fellaini
+Emily Fox
+Bryan Ruiz
+Brian McBride|mcbride
+Michael Essien|essien
+Marcelo Balboa|balboa
+Leighton Baines|baines
+Arda Turan|turan
+Estevao|estêvão
+Liam Brady|brady
+Keira Walsh|walsh
+Julie Ertz|julie johnston|ertz
+Oguchi Onyewu|gooch|onyewu
+John Harkes|harkes
+Park Ji-sung|park ji sung|ji-sung park
+John O'Shea|john oshea
+Mario Mandzukic|mandžukić|mandzukic
+Jari Litmanen|litmanen
+Alex Iwobi|iwobi
+Patrik Schick|schick
+Freddie Ljungberg|ljungberg
+Franck Kessie|kessié|kessie
+Atiba Hutchinson
+Eric Wynalda|wynalda
+Kaoru Mitoma|mitoma
+Mohammed Kudus|kudus
+Lauren Hemp|hemp
+Michelle Akers|akers
+Caroline Graham Hansen|graham hansen
+Kelly Smith
+Dejan Stankovic
+Ellie Carpenter
+Kim Min-jae|kim min jae
+Carlos Bocanegra|bocanegra
+Dwayne De Rosario|de rosario
+Marko Arnautovic|arnautović|arnautovic
+Serhou Guirassy|guirassy
+Caitlin Foord|foord
+Hakim Ziyech|ziyech
+Kazuyoshi Miura|king kazu|miura
+Wataru Endo|endo
+Naomi Girma|girma
+Tony Meola|meola
+Dusan Tadic|tadić|tadic
+Brian Laudrup
+El Hadji Diouf|diouf
+Tab Ramos
+Walker Zimmerman
+Teemu Pukki|pukki
+Yassine Bounou|bono|bounou
+Neville Southall|southall
+Piotr Zielinski|zieliński
+Ada Hegerberg|hegerberg
+Milan Skriniar|škriniar|skriniar
+Harry Kewell|kewell
+Axel Witsel|witsel
+Jaedyn Shaw
+Alexandra Popp|popp
+Marek Hamsik|hamšík|hamsik
+Pat Jennings|jennings
+Sami Hyypia|hyypiä|hyypia
+Sofyan Amrabat|amrabat
+Briana Scurry|scurry
+Sam Mewis|mewis
+Takefusa Kubo|kubo
+Barbra Banda|banda
+Adrian Mutu|mutu
+Asisat Oshoala|oshoala
+John Arne Riise|riise
+Marcel Sabitzer|sabitzer
+Christie Rampone|christie pearce|rampone
+Kalidou Koulibaly|koulibaly
+Debinha
+Niall Quinn
+Wendie Renard|renard
+Pernille Harder|harder
+Benni McCarthy|mccarthy
+Birgit Prinz|prinz
+Heather O'Reilly|heather oreilly
+Becky Sauerbrunn|sauerbrunn
+Formiga
+Irene Paredes
+Shannon Boxx|boxx
+Jan Koller|koller
+Edouard Mendy|mendy
+Keisuke Honda|honda
+Tomas Rosicky|rosický|rosicky
+Homare Sawa|sawa
+Jan Vertonghen|vertonghen
+Cristiane
+Lynn Williams
+Dzsenifer Marozsan|marozsán|marozsan
+Nadine Angerer|angerer
+Marie-Antoinette Katoto|katoto
+Kadidiatou Diani|diani
+Shinji Kagawa|kagawa
+Aya Miyama|miyama
+Linda Caicedo|caicedo
+Toby Alderweireld|alderweireld
+Robert Prosinecki|prosinečki
+Hakan Sukur|şükür|sukur
+Joe Allen
+Tore Andre Flo|flo
+Mehdi Taremi|taremi
+Lieke Martens|martens
+Eugenie Le Sommer|le sommer
+Yannick Carrasco
+Dries Mertens|mertens
+Emil Forsberg|forsberg
+Predrag Mijatovic|mijatović
+Takumi Minamino|minamino
+Racheal Kundananji|kundananji
+Tim Cahill|cahill
+Amandine Henry
+Gervinho
+Sebastien Haller|haller
+Jakub Blaszczykowski|kuba
+Tomas Brolin|brolin
+Hidetoshi Nakata|nakata
+Dejan Savicevic|savićević
+Zvonimir Boban|boban
+Andre Ayew
+Simon Kjaer|kjær|kjaer
+Bruce Grobbelaar|grobbelaar
+Abedi Pele|abedi ayew
+Naby Keita
+Dragan Stojkovic|stojković|piksi
+Goran Pandev|pandev
+Santiago Munez|santiago muñez|goal
+Oleg Blokhin|blokhin
+Asamoah Gyan|gyan
+Igor Akinfeev|akinfeev
+Mark Viduka|viduka
+Ali Daei|daei
+Samir Handanovic
+Zbigniew Boniek|boniek
+Youssef En-Nesyri|en-nesyri
+Roger Milla|milla
+Victor Wanyama|wanyama
+Hwang Hee-chan|hwang hee chan
+Mathew Ryan|mat ryan
+Vincent Aboubakar|aboubakar
+Igor Belanov|belanov
+Mark Schwarzer|schwarzer
+Grzegorz Lato|lato
+Wilfred Ndidi|ndidi
+Ahmed Musa
+Steven Pienaar|pienaar
+Enzo Scifo|scifo
+Shunsuke Nakamura|nakamura
+Seydou Keita
+Tony Yeboah|yeboah
+Rigobert Song|song
+Angelos Charisteas|charisteas
+Theodoros Zagorakis|zagorakis
+Georgi Kinkladze|kinkladze
+Giorgos Karagounis|karagounis
+Rashidi Yekini|yekini
+Jean-Marie Pfaff|pfaff
+Eidur Gudjohnsen|guðjohnsen|gudjohnsen
+Shinji Okazaki|okazaki
+Hans Krankl|krankl
+Cha Bum-kun|cha bum kun
+Rinat Dasaev|dasaev
+Frederic Kanoute|kanouté|kanoute
 Salem Al-Dawsari|al dawsari
-Sami Al-Jaber
-Almoez Ali
-Akram Afif|afif
+Sardar Azmoun|azmoun
+Lucas Radebe|radebe
+Islam Slimani|slimani
+Sunday Oliseh|oliseh
+Mohamed Aboutrika|aboutrika
+Thomas N'Kono|nkono
 Wu Lei
+Mbwana Samatta|samatta
+Ki Sung-yueng
+Rabah Madjer|madjer
+Essam El-Hadary|el hadary
+Akram Afif|afif
+Mile Jedinak|jedinak
+Kalusha Bwalya|bwalya
+Almoez Ali
 Roy Kent
 Jamie Tartt|tartt
-Sam Obisanya
+Wynton Rufer|rufer
 Dani Rojas
-Santiago Munez|santiago muñez|goal
-Jess Bhamra|bend it like beckham
+Sami Al-Jaber
+Sam Obisanya
 """, ['Name a famous soccer player (men or women, any era)'], SP)
 simple('tvdrama', """
 Breaking Bad

@@ -437,304 +437,304 @@ The Peace Garden State (ND)|peace garden state|roughrider state
 The Mount Rushmore State (SD)|mount rushmore state|coyote state
 """, ['Name a US state nickname (like "the Sunshine State" - type the nickname, not the state)'], GEO)
 simple('model', """
-Cindy Crawford
-Tyra Banks|tyra
-Naomi Campbell|naomi
 Heidi Klum|heidi
-Kate Moss
-Gisele Bündchen|gisele|gisele bundchen
 Kendall Jenner|kendall
-Gigi Hadid|gigi
-Bella Hadid
-Kate Upton
-Chrissy Teigen
 Hailey Bieber|hailey baldwin
-Christie Brinkley
-Claudia Schiffer
-Emily Ratajkowski|emrata
-Adriana Lima
-Miranda Kerr
-Cara Delevingne|cara delevigne
-Ashley Graham
+Gigi Hadid|gigi
 Kaia Gerber
-Linda Evangelista
-Christy Turlington
-Twiggy
+Cindy Crawford
 Brooke Shields
-Elle Macpherson
-Alessandra Ambrosio
+Gisele Bündchen|gisele|gisele bundchen
+Cara Delevingne|cara delevigne
+Kate Moss
+Bella Hadid
+Naomi Campbell|naomi
 Karlie Kloss
-Candice Swanepoel
-Winnie Harlow
-Iman
-Irina Shayk
+Miranda Kerr
 Rosie Huntington-Whiteley|rosie huntington whiteley
-Behati Prinsloo
-Bar Refaeli
-Derek Zoolander|zoolander
-Fabio
-Tyson Beckford
-Kathy Ireland
-Cheryl Tiegs
 Rebecca Romijn
-Molly Sims
-Brooklyn Decker
-Marisa Miller
-Paulina Porizkova
-Stephanie Seymour
-Helena Christensen
-Anna Nicole Smith
+Emily Ratajkowski|emrata
+Christie Brinkley
+Tyra Banks|tyra
 Pamela Anderson
-Carmen Electra
+Kate Upton
+Irina Shayk
+Iman
 Jenny McCarthy
+Anna Nicole Smith
+Chrissy Teigen
+Linda Evangelista
+Adriana Lima
+Twiggy
+Barbara Palvin
+Claudia Schiffer
+Carmen Electra
+Elle Macpherson
+Derek Zoolander|zoolander
+Grace Jones
+Christy Turlington
+Paulina Porizkova
+Brooklyn Decker
+Helena Christensen
+Jerry Hall
+Behati Prinsloo
+Winnie Harlow
+Stephanie Seymour
+Fabio
+Kathy Ireland
+Paris Jackson
+Devon Aoki
+Candice Swanepoel
+Alessandra Ambrosio
+Molly Sims
+Olivia Culpo
+Ashley Graham
+Stella Maxwell
 Janice Dickinson
+Brooks Nader
+Bar Refaeli
+Lily-Rose Depp|lily rose depp
+Sara Sampaio
+Yolanda Hadid
+Anwar Hadid
+Cheryl Tiegs
+Lauren Hutton
+Vittoria Ceretti|ceretti
+Camille Kostek
+Amber Valletta
+Tyson Beckford
+Chanel Iman
+Hansel (Zoolander)|hansel
+Liu Wen
+Leni Klum
+Shalom Harlow
+Nina Agdal
+Natalia Vodianova
 Lily Aldridge
 Doutzen Kroes
-Joan Smalls
-Jourdan Dunn
-Liu Wen
-Barbara Palvin
-Sara Sampaio
-Taylor Hill
-Josephine Skriver
-Elsa Hosk
-Jasmine Tookes
-Romee Strijd
-Stella Maxwell
-Martha Hunt
-Lais Ribeiro
-Devon Windsor
-Erin Heatherton|heatherton
-Jessica Hart
-Karolina Kurkova
-Petra Nemcova
-Carol Alt
-Beverly Johnson
-Lauren Hutton
-Jerry Hall
-Grace Jones
-Niki Taylor
-Amber Valletta
-Shalom Harlow
-Carolyn Murphy
-Alek Wek
-Devon Aoki
-Agyness Deyn
-Coco Rocha
-Gemma Ward
-Lily Cole
-Natalia Vodianova
-Lara Stone
-Halima Aden
-Adut Akech
-Paloma Elsesser
-Precious Lee
-Emily DiDonato
-Nina Agdal
-Hannah Jeter|hannah davis
-Camille Kostek
-Olivia Culpo
-Brooks Nader
-Chanel Iman
-Sui He
-Ming Xi
-Fei Fei Sun
-Hilary Rhoda
-Daria Werbowy
-Jessica Stam
-Veruschka
-Jean Shrimpton
-Marcus Schenkenberg
-David Gandy
-Lucky Blue Smith
-Sean O'Pry|sean opry
-Hansel (Zoolander)|hansel
-Soo Joo Park
-Anok Yai|yai
-Duckie Thot|thot
-Tess Holliday|holliday
-Iskra Lawrence
-Hunter McGrady
-Denise Bidot
-Imaan Hammam|hammam
-Vittoria Ceretti|ceretti
-Mona Tougaard
-Rianne Van Rompaey
-Grace Elizabeth
-Anwar Hadid
-Yolanda Hadid
-Lila Moss
-Iris Law
-Lily-Rose Depp|lily rose depp
-Leni Klum
-Sofia Richie|sofia richie grainge
-Amelia Gray|amelia hamlin
-Delilah Belle Hamlin|delilah hamlin
-Paris Jackson
-Ireland Baldwin
-Dylan Penn
-Georgia May Jagger|georgia jagger
-Lizzy Jagger
-Marie Helvin
-Penelope Tree
-Peggy Moffitt
-Kim Alexis
-Rachel Hunter
-Vendela|vendela kirsebom
-Tatjana Patitz|patitz
-Karen Mulder|mulder
-Nadja Auermann|auermann
-Yasmeen Ghauri|ghauri
-Veronica Webb
-Beverly Peele
-Pat Cleveland
-Donyale Luna
-Naomi Sims
-Liya Kebede|kebede
-Waris Dirie|dirie
-Oluchi|oluchi onweagba
-Jessica White
-Selita Ebanks|ebanks
-Arlenis Sosa
-Eva Herzigova|herzigova
-Daniela Pestova|pestova
-Ana Beatriz Barros
-Isabeli Fontana|fontana
-Izabel Goulart|goulart
-Raquel Zimmermann|zimmermann
-Caroline Trentini|trentini
-Fernanda Tavares
-Shirley Mallmann
-Luciana Curtis
-Emanuela de Paula
-Lea T
-Sasha Pivovarova|pivovarova
-Natasha Poly|poly
-Anne Vyalitsyna|anne v
-Lily Donaldson|donaldson
-Freja Beha Erichsen|freja beha
-Anja Rubik|rubik
-Magdalena Frackowiak
-Karmen Pedaru
-Abbey Lee Kershaw|abbey lee
-Catherine McNeil
-Jessica Gomes
-Nicole Trunfio|trunfio
-Megan Gale
-Shanina Shaik|shaik
-Bridget Malcolm
-Georgia Fowler
-Maxim Magnus
-Edie Campbell
-Jean Campbell
 Suki Waterhouse|waterhouse
-Immy Waterhouse
-Poppy Delevingne
-Adwoa Aboah|aboah
-Neelam Gill
-Leomie Anderson
-Munroe Bergdorf|bergdorf
-Erin O'Connor|erin oconnor
-Stella Tennant|tennant
-Kristen McMenamy|mcmenamy
-Jodie Kidd|kidd
-Sophie Dahl|dahl
-Jordan|katie price
-Kelly Brook|brook
-Abbey Clancy|clancy
-Rosie Jones
-Lucy Pinder
-Keeley Hazell|hazell
-Danielle Lloyd
-Kendra Wilkinson|wilkinson
-Holly Madison|madison
-Bridget Marquardt|marquardt
-Dita Von Teese|dita
-Bettie Page|page
+Lucky Blue Smith
+Ireland Baldwin
+Beverly Johnson
+Marisa Miller
+Sofia Richie|sofia richie grainge
+Taylor Hill
+Jasmine Tookes
+Agyness Deyn
+Anok Yai|yai
+Ming Xi
 Marilyn Monroe
-Farrah Fawcett|fawcett
-Andie MacDowell|macdowell
-Rene Russo|russo
-Geena Davis
-Angie Harmon|harmon
+Rachel Hunter
+Gemma Ward
+Dylan Penn
 Charlize Theron|theron
+Lily Cole
 Cameron Diaz|diaz
-Uma Thurman
-Milla Jovovich|jovovich
-Olivia Dunne|livvy dunne
-Haley Kalil
-Danielle Herrington
-Jasmine Sanders|golden barbie
-Kelsey Merritt|merritt
-Lorena Duran
-Leyna Bloom|bloom
-Valentina Sampaio
+Geena Davis
+Elsa Hosk
+Georgia May Jagger|georgia jagger
+Hannah Jeter|hannah davis
+Carol Alt
+Carolyn Murphy
+Karolina Kurkova
+Jordan|katie price
 Hunter Schafer|schafer
-Indya Moore
-Geena Rocero|rocero
-Andreja Pejic|pejic
-Hari Nef|nef
-Nathan Westling
-Mark Vanderloo|vanderloo
-Michael Bergin|bergin
-Antonio Sabato Jr.|antonio sabato jr
+Uma Thurman
+David Gandy
+Jean Shrimpton
+Andie MacDowell|macdowell
+Milla Jovovich|jovovich
+Farrah Fawcett|fawcett
+Niki Taylor
+Lara Stone
+Lais Ribeiro
+Joan Smalls
 Mark Wahlberg|marky mark
-Ashton Kutcher|kutcher
+Iris Law
+Lila Moss
+Lizzy Jagger
+Romee Strijd
 Channing Tatum|tatum
+Ashton Kutcher|kutcher
+Angie Harmon|harmon
+Sean O'Pry|sean opry
+Kelly Brook|brook
+Karen Mulder|mulder
+Martha Hunt
+Denise Bidot
+Veruschka
+Coco Rocha
+Josephine Skriver
+Rene Russo|russo
+Erin Heatherton|heatherton
+Jourdan Dunn
+Paloma Elsesser
+Devon Windsor
+Waris Dirie|dirie
+Sui He
+Petra Nemcova
 Jamie Dornan|dornan
+Dita Von Teese|dita
+Kendra Wilkinson|wilkinson
+Olivia Dunne|livvy dunne
+Holly Madison|madison
+Sophie Dahl|dahl
+Tatjana Patitz|patitz
+Adut Akech
+Alek Wek
+Hilary Rhoda
+Yasmeen Ghauri|ghauri
 Travis Fimmel|fimmel
-Jon Kortajarena|kortajarena
-Garrett Neff
-Francisco Lachowski|lachowski
-Jordan Barrett
-Alton Mason|mason
-Simon Nessman|nessman
-Brad Kroenig|kroenig
-Tony Ward
-Noah Mills
-Matthew Noszka|noszka
+Donyale Luna
+Abbey Lee Kershaw|abbey lee
+Kim Alexis
+Imaan Hammam|hammam
+Bettie Page|page
+Keeley Hazell|hazell
+Emily DiDonato
+Rosie Jones
+Iskra Lawrence
+Lucy Pinder
+Delilah Belle Hamlin|delilah hamlin
+Tess Holliday|holliday
+Jessica Stam
+Abbey Clancy|clancy
+Grace Elizabeth
+Jessica Hart
+Selita Ebanks|ebanks
+Daria Werbowy
+Poppy Delevingne
+Eva Herzigova|herzigova
+Antonio Sabato Jr.|antonio sabato jr
+Halima Aden
+Mona Tougaard
+Marcus Schenkenberg
 Jeremy Meeks|meeks|hot felon
-Shaun Ross
+Fei Fei Sun
+Stella Tennant|tennant
+Jon Kortajarena|kortajarena
+Megan Gale
+Izabel Goulart|goulart
+Danielle Lloyd
+Liya Kebede|kebede
+Bridget Marquardt|marquardt
+Haley Kalil
+Indya Moore
+Jessica Gomes
+Pat Cleveland
+Jodie Kidd|kidd
+Anne Vyalitsyna|anne v
+Precious Lee
+Isabeli Fontana|fontana
+Marie Helvin
+Hari Nef|nef
+Immy Waterhouse
+Analeigh Tipton|tipton
+Anja Rubik|rubik
+Adwoa Aboah|aboah
+Penelope Tree
+Adrianne Curry|curry
+Leomie Anderson
+Michael Bergin|bergin
+Peggy Moffitt
+Shanina Shaik|shaik
+Duckie Thot|thot
+Veronica Webb
+Eva Marcille|eva pigford
+Hunter McGrady
+Rianne Van Rompaey
+Lily Donaldson|donaldson
+Jessica White
+Soo Joo Park
+Nadja Auermann|auermann
+Nicole Trunfio|trunfio
+Sasha Pivovarova|pivovarova
+Francisco Lachowski|lachowski
+Ana Beatriz Barros
+Natasha Poly|poly
+Valentina Sampaio
+Daniela Pestova|pestova
+Kristen McMenamy|mcmenamy
+Jordan Barrett
+Jasmine Sanders|golden barbie
+Munroe Bergdorf|bergdorf
+Alton Mason|mason
+Amelia Gray|amelia hamlin
+Beverly Peele
+Raquel Zimmermann|zimmermann
+Freja Beha Erichsen|freja beha
+Naomi Sims
+Kelsey Merritt|merritt
+Erin O'Connor|erin oconnor
+Lorena Duran
+Caroline Trentini|trentini
 Nyle DiMarco|dimarco
-Andre J
+Matthew Noszka|noszka
+Magdalena Frackowiak
+Andreja Pejic|pejic
+Vendela|vendela kirsebom
+Noah Mills
+Neelam Gill
+Arlenis Sosa
+Miss J|j. alexander|j alexander
+Lea T
+Oluchi|oluchi onweagba
+Catherine McNeil
+Edie Campbell
+Fernanda Tavares
+Georgia Fowler
+Emanuela de Paula
+Laura James
+Mark Vanderloo|vanderloo
+Jay Manuel|mr. jay
+Shirley Mallmann
+Tony Ward
+Leyna Bloom|bloom
+Luciana Curtis
+Jean Campbell
+Bridget Malcolm
+Karmen Pedaru
+Nigel Barker|barker
+Maxim Magnus
+Simon Nessman|nessman
+Geena Rocero|rocero
+Shaun Ross
+Yoanna House
+River Viiperi|viiperi
+Lisa D'Amato|lisa damato
+Chad White
+Danielle Herrington
+Nicole Linkletter
+Naima Mora
+Elyse Sewell|sewell
+Toccara Jones|toccara
+Marlon Teixeira|teixeira
+CariDee English|caridee
+McKey Sullivan|mckey
+Saleisha Stowers|saleisha
+Jaslene Gonzalez|jaslene
+Ann Ward
+Teyona Anderson
+Nathan Westling
+Krista White
+Brad Kroenig|kroenig
+Whitney Thompson
+Baptiste Giabiconi|giabiconi
+Garrett Neff
+Nicole Fox
+Sophie Sumner
+Brittani Kline
 RJ King
 Evandro Soldati|soldati
-Baptiste Giabiconi|giabiconi
-River Viiperi|viiperi
-Marlon Teixeira|teixeira
-Chad White
-Eva Marcille|eva pigford
-Adrianne Curry|curry
-Yoanna House
-Naima Mora
-Nicole Linkletter
-Danielle Evans|dani evans
-CariDee English|caridee
-Jaslene Gonzalez|jaslene
-Saleisha Stowers|saleisha
-Whitney Thompson
-McKey Sullivan|mckey
-Teyona Anderson
-Nicole Fox
-Krista White
-Ann Ward
-Brittani Kline
-Lisa D'Amato|lisa damato
-Sophie Sumner
-Laura James
-Jourdan Miller
-Keith Carlos
-India Gants
-Analeigh Tipton|tipton
-Fatima Siad|siad
-Toccara Jones|toccara
-Bre Scullark
 Kim Stolz|stolz
-Elyse Sewell|sewell
+Andre J
+Fatima Siad|siad
+Jourdan Miller
+India Gants
+Keith Carlos
+Danielle Evans|dani evans
+Bre Scullark
 Shandi Sullivan|shandi
-Miss J|j. alexander|j alexander
-Jay Manuel|mr. jay
-Nigel Barker|barker
 """, ['Name a famous model or supermodel'], MIX)
 simple('trophy', """
 The Stanley Cup|stanley cup

@@ -403,119 +403,119 @@ Comoros
 São Tomé and Príncipe|sao tome and principe|sao tome
 """, ['Name an African country'], MIX)
 simple('scotus', """
-Ruth Bader Ginsburg|rbg|ginsburg|ruth bader ginsberg
 Clarence Thomas|thomas
+Ruth Bader Ginsburg|rbg|ginsburg|ruth bader ginsberg
 John Roberts|roberts
-Brett Kavanaugh|kavanaugh
-Amy Coney Barrett|barrett|amy coney barret
-Sonia Sotomayor|sotomayor
 Ketanji Brown Jackson|ketanji jackson|jackson
-Antonin Scalia|scalia
-Neil Gorsuch|gorsuch
+Brett Kavanaugh|kavanaugh
+Sonia Sotomayor|sotomayor
+Amy Coney Barrett|barrett|amy coney barret
 Samuel Alito|alito
-Elena Kagan|kagan
 Thurgood Marshall|marshall|justice marshall
+Antonin Scalia|scalia
+William Howard Taft|taft
+Elena Kagan|kagan
+Neil Gorsuch|gorsuch
 Sandra Day O'Connor|sandra day oconnor|oconnor
+Earl Warren|warren
 Stephen Breyer|breyer
 Anthony Kennedy|kennedy
-John Marshall
-Earl Warren|warren
 William Rehnquist|rehnquist
-David Souter|souter
-John Paul Stevens|stevens
-William Howard Taft|taft
-Oliver Wendell Holmes|holmes|oliver wendell holmes jr
+John Marshall
 John Jay|jay
-Louis Brandeis|brandeis
+John Paul Stevens|stevens
+David Souter|souter
 Warren Burger|burger
-Harry Blackmun|blackmun
-William Brennan|brennan
-Hugo Black
-Felix Frankfurter|frankfurter
+Louis Brandeis|brandeis
+William O. Douglas|william douglas|douglas
 Roger Taney|taney
+Hugo Black
+Harry Blackmun|blackmun
 Byron White|whizzer white|white
 Lewis Powell|powell
-William O. Douglas|william douglas|douglas
+Felix Frankfurter|frankfurter
+Robert H. Jackson|robert jackson
+Salmon P. Chase|salmon chase|chase
+Charles Evans Hughes|hughes
 Benjamin Cardozo|cardozo
 Potter Stewart
-Owen Roberts
+Abe Fortas|fortas
 Frank Murphy
-Stanley Reed
-Henry Billings Brown
-Benjamin Curtis
-Sherman Minton|minton
+John Marshall Harlan|harlan
+James Wilson
+Harlan Fiske Stone|stone
 Harold Burton
 Charles Whittaker
-James McReynolds
-George Sutherland
-Abe Fortas|fortas
-Charles Evans Hughes|hughes
-John Marshall Harlan|harlan
-Salmon P. Chase|salmon chase|chase
-Joseph Story|story
-Arthur Goldberg|goldberg
-Harlan Fiske Stone|stone
 Fred Vinson|vinson
-Robert H. Jackson|robert jackson
-Tom Clark
+Owen Roberts
+Arthur Goldberg|goldberg
+James McReynolds
+John Rutledge|rutledge
 Bushrod Washington
 Samuel Chase
+Joseph Story|story
+Sherman Minton|minton
+Benjamin Curtis
+George Sutherland
+Henry Billings Brown
+Edward Douglass White
+Melville Fuller|fuller
 Stephen Field
 Morrison Waite|waite
-Melville Fuller|fuller
-Edward Douglass White
-John Rutledge|rutledge
 Oliver Ellsworth|ellsworth
-James Wilson
-William Cushing|cushing
-Willis Van Devanter|van devanter
-Pierce Butler|butler
-Wiley Rutledge
-Joseph McKenna
-William R. Day|william day|day
-Mahlon Pitney
-John Hessin Clarke|john clarke
-Edward Sanford
-Horace Lurton
-Joseph Lamar
-Lucius Lamar
-David Brewer|brewer
-George Shiras
-Rufus Peckham
-Samuel Miller|miller
-Joseph Bradley
-Noah Swayne
 David Davis
-Nathan Clifford
+William R. Day|william day|day
+Lucius Lamar
+Stanley Matthews
+Pierce Butler|butler
+Oliver Wendell Holmes|holmes|oliver wendell holmes jr
+Mahlon Pitney
+Willis Van Devanter|van devanter
+William Brennan|brennan
+Wiley Rutledge
+William Cushing|cushing
 John McLean
+Edward Sanford
+Joseph McKenna
+Tom Clark
+James Byrnes
+Stanley Reed
+George Shiras
+William Paterson
+Rufus Peckham
+Levi Woodbury
 Peter Daniel
+Nathan Clifford
+Joseph Bradley
+Thomas Johnson
+Horace Lurton
 John Catron
 Robert Grier
-Levi Woodbury
-Smith Thompson
-Henry Baldwin
-James Wayne
-Philip Barbour
-John Blair
+Joseph Lamar
+John Hessin Clarke|john clarke
 James Iredell
-William Paterson
-Thomas Johnson
+Henry Baldwin
+Philip Barbour
+Smith Thompson
+Noah Swayne
+David Brewer|brewer
+William Moody
+Brockholst Livingston
+Horace Gray
+Samuel Miller|miller
+Samuel Nelson
+John McKinley
+Gabriel Duvall
 Alfred Moore
 William Johnson|johnson
-Brockholst Livingston
-Thomas Todd
-Gabriel Duvall
-Robert Trimble
-John McKinley
-Samuel Nelson
-William Strong
-Ward Hunt
-Stanley Matthews
-Horace Gray
+John Blair
 Samuel Blatchford
+James Wayne
+Thomas Todd
 Howell Jackson
-William Moody
-James Byrnes
+William Strong
+Robert Trimble
+Ward Hunt
 William Woods
 """, ['Name a US Supreme Court justice (past or present)'], MIX)
 simple('racer', """

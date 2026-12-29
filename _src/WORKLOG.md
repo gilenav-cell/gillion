@@ -1440,3 +1440,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - ALWAYS use --blend for wiki lists from now on. TELL GIL in the final report: the score is half measured, half judged fit; pure measurement alone was worse.
 - Regular lists done (blend, --hints zzznone --maxname --share): rapper countrysinger comedian popstar director author scientist painter composer talkhost. ./peoplebatch.sh prints the review (add --blend to its pvrank line - TODO edit the script).
 - NEXT regular people lists: wrestler snl tvchef tennis fighter royal qb firstlady billionaire olympian golfer nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband. Then films, TV, songs, places, animals.
+
+## Build 275 shipped (29 Dec ~5:20pm ET)
+- Regular lists done (blend): wrestler snl tvchef tennis fighter royal qb firstlady billionaire golfer. Gil was told about the blend at ~5:05pm ET (no reply yet; continue unless he objects).
+- NEXT people: olympian nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband. Then films, TV, songs, places, animals (all with --blend).
