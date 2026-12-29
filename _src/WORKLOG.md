@@ -1278,3 +1278,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
  3. Closest lists of each Daily day: thin lists (e.g. tvshow 79, rushing 47) need looked-up numbers before adding.
  4. Then the same hand check for the 50+50 regular rounds.
  Only after that: resume deepening (with rerank.py + hand placement, never plain append), Daily 29-32 Rare, final report. Progress page should show this quality pass.
+
+## Build 240 - quality pass step 1: day 4 (30 Dec) hand-ranked: d_90ssitcom, d_countrymen, d_sequels, d_80ssongs (appended block was grouped by artist, not fame: ~70 songs to .28, ~105 to .47), d_rbwr. NEXT: day 5 (31 Dec): node daydump.js 5 > /tmp/day5.txt, review, moveto.py. Then day 6...
+- progress.py now takes 3 args: time, doing, 'hand-checked so far' text. Page retitled 'Gillion quality and scoring progress'.

@@ -3243,6 +3243,41 @@ Fergie Jenkins|ferguson jenkins
 Vida Blue
 Luis Tiant|tiant
 Ron Guidry|guidry
+Kevin Brown
+Roy Oswalt
+Matt Cain
+Dontrelle Willis
+Mark Buehrle
+Jake Peavy
+Daisuke Matsuzaka|dice-k
+Hyun-jin Ryu
+Joe Nathan
+Andrew Miller
+Emmanuel Clase
+Robbie Ray
+Zac Gallen
+Walker Buehler
+Julio Urias
+Tyler Glasnow
+Carlos Rodon
+Luis Severino
+Noah Syndergaard|thor
+Matt Harvey
+Dallas Keuchel
+Jered Weaver
+Derek Lowe
+A.J. Burnett|aj burnett
+Al Leiter
+Don Newcombe
+Marcus Stroman
+Trevor Bauer
+Johnny Cueto
+James Shields|big game james
+Joba Chamberlain
+Brian Wilson
+Jason Isringhausen
+Keith Foulke
+Dave Righetti
 Bret Saberhagen|saberhagen
 Frank Viola|viola
 Dave Stewart
@@ -3295,25 +3330,71 @@ Red Faber
 Ted Lyons
 Sam McDowell
 Jimmy Key
-Kevin Brown
-Roy Oswalt
-Matt Cain
-Dontrelle Willis
-Mark Buehrle
-Jake Peavy
 Brandon Webb
-Daisuke Matsuzaka|dice-k
 Kodai Senga
 Shota Imanaga
-Hyun-jin Ryu
 Chan Ho Park
-Joe Nathan
 John Franco
 Jeff Reardon
-Tom Henke
 John Wetteland
 Robb Nen
 Troy Percival
+Dellin Betances
+Wade Davis
+Devin Williams
+Felix Bautista
+Mason Miller
+Shane McClanahan
+Freddy Peralta
+Logan Gilbert
+George Kirby
+Joe Ryan
+Pablo Lopez
+Lance Lynn
+Kyle Hendricks
+Dan Haren
+Bronson Arroyo
+Chien-Ming Wang
+Mike Hampton
+Livan Hernandez
+Orlando Hernandez|el duque
+Chuck Finley
+Jack McDowell
+Doug Drabek
+Bill Lee|spaceman
+Johnny Vander Meer
+Sal Maglie
+Allie Reynolds
+Carl Erskine
+Johnny Podres
+Smoky Joe Wood
+Jack Chesbro
+Bullet Rogan
+Smokey Joe Williams
+Rube Foster
+Koji Uehara
+Kenta Maeda
+Yusei Kikuchi
+Ubaldo Jimenez
+Rick Porcello
+Gio Gonzalez
+Patrick Corbin
+Jose Berrios
+Nestor Cortes
+Jack Flaherty
+Brandon Woodruff
+Ben Sheets
+Scott Kazmir
+Phil Hughes
+David Robertson
+Fernando Rodney
+Jose Valverde
+Heath Bell
+Sergio Romo
+Tom Gordon|flash gordon
+Mike Marshall
+Al Hrabosky|the mad hungarian
+Tom Henke
 Rod Beck
 Kent Tekulve
 Jesse Orosco
@@ -3322,75 +3403,28 @@ Jose Mesa
 Armando Benitez
 Huston Street
 Zack Britton|zach britton
-Andrew Miller
-Dellin Betances
-Wade Davis
 Greg Holland
-Emmanuel Clase
-Devin Williams
 Liam Hendriks
-Felix Bautista
 Ryan Helsley
-Mason Miller
-Robbie Ray
-Zac Gallen
-Walker Buehler
-Julio Urias
-Tyler Glasnow
-Shane McClanahan
 Hunter Brown
 Cristopher Sanchez
-Freddy Peralta
-Logan Gilbert
-George Kirby
-Joe Ryan
-Pablo Lopez
-Carlos Rodon
-Luis Severino
-Noah Syndergaard|thor
-Matt Harvey
-Dallas Keuchel
 Lance McCullers Jr.|lance mccullers
-Lance Lynn
-Kyle Hendricks
-Jered Weaver
-Dan Haren
-Derek Lowe
-Bronson Arroyo
-A.J. Burnett|aj burnett
-Chien-Ming Wang
-Mike Hampton
-Al Leiter
-Livan Hernandez
-Orlando Hernandez|el duque
 Kevin Appier
-Chuck Finley
 Mark Langston
-Jack McDowell
-Doug Drabek
 John Tudor
-Bill Lee|spaceman
 Jim Lonborg
 Mel Stottlemyre
-Johnny Vander Meer
 Harvey Haddix
 Lew Burdette
-Don Newcombe
-Sal Maglie
-Allie Reynolds
 Vic Raschi
 Eddie Lopat
 Preacher Roe
-Carl Erskine
-Johnny Podres
 Ralph Terry
 Moe Drabowsky
 Elroy Face
-Smoky Joe Wood
 Eppa Rixey
 Jesse Haines
 Rube Marquard
-Jack Chesbro
 Vic Willis
 Joe McGinnity|iron man mcginnity
 Amos Rusie
@@ -3398,82 +3432,48 @@ Mickey Welch
 Monte Ward
 Al Spalding
 Candy Cummings
-Bullet Rogan
-Smokey Joe Williams
 Leon Day
 Hilton Smith
 Martin Dihigo
 Ray Brown
 Andy Cooper
 Jose Mendez
-Rube Foster
-Koji Uehara
 Hideki Kuroda|hiroki kuroda
 Kazuhiro Sasaki
 Takashi Saito
-Kenta Maeda
-Yusei Kikuchi
-Ubaldo Jimenez
 Francisco Liriano
 Ervin Santana
 Anibal Sanchez
 Doug Fister
-Rick Porcello
 Jordan Zimmermann
-Gio Gonzalez
-Patrick Corbin
-Marcus Stroman
-Jose Berrios
 Jose Quintana
 Michael Wacha
-Trevor Bauer
 Mike Clevinger
 Carlos Carrasco
 James Paxton
 Jameson Taillon
-Nestor Cortes
 Luis Gil
-Jack Flaherty
 Miles Mikolas
 Jordan Montgomery
 Merrill Kelly
-Brandon Woodruff
-Ben Sheets
 Yovani Gallardo
-Johnny Cueto
 Edinson Volquez
 Homer Bailey
 Aaron Harang
 Matt Garza
-Scott Kazmir
-James Shields|big game james
 Ian Kennedy
-Phil Hughes
-Joba Chamberlain
-David Robertson
 Rafael Soriano
-Fernando Rodney
-Jose Valverde
-Heath Bell
-Brian Wilson
-Sergio Romo
 Trevor Rosenthal
-Jason Isringhausen
 Billy Koch
 Ugueth Urbina
-Keith Foulke
 Bob Wickman
 Todd Jones
-Tom Gordon|flash gordon
 Jeff Montgomery
 Rick Aguilera
 Doug Jones
 Bobby Thigpen
-Dave Righetti
 Willie Hernandez
 Gene Garber
-Mike Marshall
-Al Hrabosky|the mad hungarian
 Dick Radatz
 Ron Perranoski
 Lindy McDaniel
@@ -3571,6 +3571,7 @@ Groove Is in the Heart
 Whoomp! (There It Is)|whoomp there it is|whoomp
 Tootsee Roll|tootsie roll
 Cotton Eye Joe|cotton eyed joe
+November Rain
 Achy Breaky Heart
 Friends in Low Places
 Man! I Feel Like a Woman!|man i feel like a woman
@@ -3590,6 +3591,7 @@ Jeremy
 Alive
 Even Flow
 Come as You Are
+California Love
 Lithium
 Heart-Shaped Box|heart shaped box
 Basket Case
@@ -3609,11 +3611,13 @@ Champagne Supernova
 Don't Look Back in Anger|dont look back in anger
 Song 2
 Karma Police
+Mo Money Mo Problems
+Hypnotize
+Juicy
 Killing in the Name
 Give It Away
 Scar Tissue
 Californication
-November Rain
 Longview
 Dreams
 You Learn
@@ -3628,6 +3632,54 @@ Remember the Time
 You Are Not Alone
 Scream
 Justify My Love
+I Believe I Can Fly
+Pretty Fly (for a White Guy)|pretty fly for a white guy
+What's My Age Again?|whats my age again
+All the Small Things
+My Own Worst Enemy
+Sex and Candy
+The Way|way
+You Get What You Give
+Steal My Sunshine
+One Week
+If It Makes You Happy
+All I Wanna Do
+Angel
+Enjoy the Silence
+Friday I'm in Love|friday im in love
+I'll Be There for You|ill be there for you
+I'll Be Missing You|ill be missing you
+Mama Said Knock You Out
+Still D.R.E.|still dre
+Forgot About Dre
+Dear Mama
+Changes
+C.R.E.A.M.|cream
+Tha Crossroads|crossroads
+Back That Azz Up|back that thang up
+The Power|power
+Sandstorm
+Around the World
+Praise You
+The Dance|dance
+Boot Scootin' Boogie|boot scootin boogie
+Chattahoochee
+That Don't Impress Me Much|that dont impress me much
+How Do I Live
+This Kiss
+Amazed
+Mmm Mmm Mmm Mmm
+Informer
+Here Comes the Hotstepper
+Bad Boys
+I'm Too Sexy|im too sexy
+Unbelievable
+Right Here, Right Now|right here right now
+Zoot Suit Riot
+I Knew I Loved You
+Back for Good
+Angels
+Stop
 Ray of Light
 Frozen
 Un-Break My Heart|unbreak my heart|un break my heart
@@ -3639,10 +3691,6 @@ Tears in Heaven
 I Don't Want to Miss a Thing|i dont want to miss a thing
 Crazy
 Cryin'|cryin|crying
-Mo Money Mo Problems
-Hypnotize
-Juicy
-California Love
 Nuthin' but a 'G' Thang|nuthin but a g thang
 Gin and Juice
 Regulate
@@ -3693,7 +3741,45 @@ Bug a Boo
 One in a Million
 Real Love
 Not Gon' Cry|not gon cry
-I Believe I Can Fly
+Rump Shaker
+That's the Way Love Goes|thats the way love goes
+Change the World
+Man in the Box
+Plush
+Interstate Love Song
+Tonight, Tonight|tonight tonight
+Dammit
+Flagpole Sitta
+Lump
+Peaches
+Inside Out
+Sunny Came Home
+Building a Mystery
+I Will Remember You
+There She Goes
+Live Forever
+Common People
+Paranoid Android
+It's All About the Benjamins|its all about the benjamins
+Ruff Ryders' Anthem|ruff ryders anthem
+Keep Ya Head Up
+I Get Around
+Hit 'Em Up|hit em up
+Shimmy Shimmy Ya
+Scenario
+Can I Kick It?|can i kick it
+The Rain (supa Dupa Fly)|the rain|supa dupa fly
+Another Night
+Better Off Alone
+Firestarter
+The Rockafeller Skank|rockafeller skank
+Any Man of Mine
+Strawberry Wine
+Wide Open Spaces
+Should've Been a Cowboy|shouldve been a cowboy
+Fancy
+Boombastic
+The Impression That I Get|impression that i get
 Bump n' Grind|bump n grind
 Red Light Special
 What About Your Friends
@@ -3721,7 +3807,6 @@ My Lovin' (You're Never Gonna Get It)|my lovin|never gonna get it
 Weak
 Right Here
 All 4 Love
-Rump Shaker
 Rhythm of the Night
 Show Me Love
 Finally
@@ -3732,87 +3817,39 @@ Waiting for Tonight
 Bailamos
 Thank U|thank you
 Humpin' Around|humpin around
-That's the Way Love Goes|thats the way love goes
 Again
 Together Again
 If
-Change the World
 Livin' on the Edge|livin on the edge
-Man in the Box
 Would?|would
 Rooster
-Plush
-Interstate Love Song
 Vasoline
 Spoonman
 Fell on Black Days
 Hunger Strike
-Tonight, Tonight|tonight tonight
 Disarm
 Where It's At|where its at
 Undone – The Sweater Song|undone|the sweater song
-Pretty Fly (for a White Guy)|pretty fly for a white guy
-What's My Age Again?|whats my age again
-All the Small Things
-Dammit
-My Own Worst Enemy
-Flagpole Sitta
-Sex and Candy
-Lump
-Peaches
-Inside Out
-The Way|way
-You Get What You Give
-Steal My Sunshine
-One Week
-If It Makes You Happy
-All I Wanna Do
 Everyday Is a Winding Road
-Sunny Came Home
-Building a Mystery
 Adia
-Angel
-I Will Remember You
-There She Goes
-Live Forever
 Girls & Boys|girls and boys
-Common People
-Paranoid Android
 High and Dry
 Fake Plastic Trees
 No Surprises
-Enjoy the Silence
 Policy of Truth
-Friday I'm in Love|friday im in love
 Step by Step
-I'll Be There for You|ill be there for you
-I'll Be Missing You|ill be missing you
 Can't Nobody Hold Me Down|cant nobody hold me down
 Been Around the World
-It's All About the Benjamins|its all about the benjamins
 Feel So Good
-Mama Said Knock You Out
 Around the Way Girl
 Doin' It|doin it
 Can I Get A...|can i get a
-Ruff Ryders' Anthem|ruff ryders anthem
 Guilty Conscience
-Still D.R.E.|still dre
-Forgot About Dre
-Dear Mama
-Keep Ya Head Up
-I Get Around
-Changes
-Hit 'Em Up|hit em up
-C.R.E.A.M.|cream
 Protect Ya Neck
-Shimmy Shimmy Ya
 N.Y. State of Mind|ny state of mind
 The World Is Yours|world is yours
 If I Ruled the World (Imagine That)|if i ruled the world
 Shook Ones, Pt. II|shook ones
-Scenario
-Can I Kick It?|can i kick it
 Check the Rhime
 Award Tour
 Electric Relaxation
@@ -3822,10 +3859,8 @@ Mass Appeal
 Rosa Parks
 Elevators (Me & You)|elevators
 Player's Ball|players ball
-Tha Crossroads|crossroads
 1st of tha Month|first of the month
 Thuggish Ruggish Bone
-Back That Azz Up|back that thang up
 Ha
 Bling Bling
 Make 'Em Say Uhh!|make em say uhh
@@ -3834,65 +3869,30 @@ People Everyday
 Mr. Wendal
 Rebirth of Slick (Cool Like Dat)|cool like dat|rebirth of slick
 Fu-Gee-La
-The Rain (supa Dupa Fly)|the rain|supa dupa fly
 Sock It 2 Me
 Supermodel (you Better Work)|supermodel
-The Power|power
 Strike It Up
 100% Pure Love
-Another Night
 Mr. Vain
 This Is Your Night
-Better Off Alone
-Sandstorm
 Children
-Around the World
 Da Funk
-Firestarter
 Breathe
 Born Slippy
 Block Rockin' Beats|block rockin beats
-Praise You
-The Rockafeller Skank|rockafeller skank
-The Dance|dance
 The Thunder Rolls|thunder rolls
-Boot Scootin' Boogie|boot scootin boogie
-Chattahoochee
-Any Man of Mine
-That Don't Impress Me Much|that dont impress me much
-Strawberry Wine
-How Do I Live
-This Kiss
-Amazed
-Wide Open Spaces
 There's Your Trouble|theres your trouble
 Check Yes or No
-Should've Been a Cowboy|shouldve been a cowboy
-Fancy
 Independence Day
 Watermelon Crawl
 John Deere Green
 I Like It, I Love It|i like it i love it
 Don't Take the Girl|dont take the girl
 Indian Outlaw
-Mmm Mmm Mmm Mmm
-Informer
-Here Comes the Hotstepper
-Boombastic
 Sweat (a La La La La Long)|sweat
-Bad Boys
-I'm Too Sexy|im too sexy
-Unbelievable
-Right Here, Right Now|right here right now
-The Impression That I Get|impression that i get
 Sell Out
-Zoot Suit Riot
 Jump, Jive an' Wail|jump jive an wail
 I Need to Know
-I Knew I Loved You
-Back for Good
-Angels
-Stop
 Viva Forever
 Never Ever
 C'est la Vie|cest la vie
@@ -4161,6 +4161,11 @@ Now and Later|now and laters|now & later
 Good & Plenty|good and plenty
 Red Hots
 Atomic Fireball|fireball|fireballs|atomic fireballs
+Hubba Bubba
+Juicy Fruit
+Trident
+Orbit
+Extra
 Werther's Original|werthers|werthers original
 Butterscotch|butterscotch candy
 Caramel|caramels|kraft caramels
@@ -4168,6 +4173,8 @@ Peeps
 Pez
 Bottle Caps
 Sour Punch|sour punch straws
+Doublemint
+Big Red
 Peach rings|peach ring
 Hi-Chew|hi chew
 Nerds Gummy Clusters|nerds clusters|gummy clusters
@@ -4181,18 +4188,18 @@ Marshmallows|marshmallow
 Circus peanuts
 Orange slices (the candy)|orange slices
 Candy apple|caramel apple|candy apples
-Hubba Bubba
+Sour Skittles
+Lemon drops|lemon drop
 Bubble Tape
 Big League Chew
 Bazooka
 Dubble Bubble|double bubble
 Bubblicious
-Juicy Fruit
-Trident
-Orbit
-Extra
-Doublemint
-Big Red
+Peanut brittle|brittle
+Gushers
+Fruit Roll-Ups|fruit roll ups|fruit roll-up
+Fruit snacks|welchs fruit snacks|welch's fruit snacks
+Ice Breakers|icebreakers
 Chiclets
 Razzles
 Fruit Stripe|fruit stripe gum
@@ -4206,6 +4213,9 @@ Chuckles
 Jujubes
 Jujyfruits
 Spree
+Root beer barrels|root beer barrel
+Certs
+Breath Savers
 Necco Wafers|necco
 Sweethearts|conversation hearts
 Candy buttons|candy dots
@@ -4219,31 +4229,21 @@ Abba-Zaba|abba zaba
 Big Hunk
 Salted Nut Roll
 Boston Baked Beans
-Peanut brittle|brittle
 Pralines|praline
 Divinity
 Nougat
 Turkish delight
 Maple candy|maple sugar candy
 Horehound candy|horehound
-Gushers
-Fruit Roll-Ups|fruit roll ups|fruit roll-up
 Fruit by the Foot
-Fruit snacks|welchs fruit snacks|welch's fruit snacks
-Sour Skittles
 Gummy sharks
 Sour belts|airheads xtremes
 Charms
 Brach's hard candy|brachs
-Root beer barrels|root beer barrel
 Cinnamon bears
-Lemon drops|lemon drop
 Ribbon candy
 Hot cinnamon hearts|cinnamon hearts|red hots hearts
 Tangy Taffy
-Ice Breakers|icebreakers
-Certs
-Breath Savers
 """, """
 Snickers
 Reese's Peanut Butter Cups|reeses|reese's|reeses cups
@@ -4366,6 +4366,11 @@ Jax
 Jett
 Jensen
 Juniper
+Jaime
+Jan
+Jo
+Jada
+Jesus|jesús
 Journey
 Jordyn
 Jayla
@@ -4377,6 +4382,7 @@ Jemma
 Jessie
 Jewel
 Joelle
+Juanita
 Johanna
 Justine
 Justice
@@ -4389,6 +4395,11 @@ Joaquin
 Jericho
 Jedidiah
 Jed
+Janie
+Jeannie
+Joann|joanne|jo ann
+Julianne
+Junior
 Jeb
 Jethro
 Jermaine
@@ -4401,50 +4412,54 @@ Jarrod|jarod
 Jefferson
 Jagger
 Jairo
+Joanie
+Jacques
+Janis
+Jayne
+Jennie
+Jess
+Jimmie
+Jodie
+Johnathan
+Johnnie
+Jolie
+Jonathon
+Josefina
+Juana
+Judi
 Job
 Jules
 Juno
-Jaime
 Jadon|jaden
 Jakob
-Jan
-Jo
 Jayce
 Jimena
 Joni
 Jacinta
+Jeanine
 Jacinda
-Jada
 Jaelyn
 Jaliyah
 Jamila
 Janae
 Janessa
-Janie
 Jazlyn
-Jeannie
 Jenelle
 Jenica
+Jerald
 Jeri
 Jerrica
 Jessa
 Jessamyn
-Jesus|jesús
 Jevon
-Joanie
-Joann|joanne|jo ann
 Joslyn
 Jovan
 Jovani|jovanni
 Jozef
-Juanita
 Judd
 Judson
-Julianne
 Julien
 Julissa
-Junior
-Jacques
 Jael
 Jaheim
 Jahlil
@@ -4452,7 +4467,6 @@ Jai
 Jaleel
 Jamison
 Jancis
-Janis
 Janna
 Jupiter
 Justus
@@ -4463,25 +4477,19 @@ Jasiah
 Javion
 Jaxton
 Jaylin
-Jayne
 Jayson
 Jazz
-Jeanine
 Jelani
 Jem
 Jemima
 Jena
 Jenifer
 Jenni
-Jennie
 Jenson
 Jeremias
-Jerald
 Jerod
 Jerrod
-Jess
 Jezebel
-Jimmie
 Jin
 Joachim
 Jiselle
@@ -4491,30 +4499,22 @@ Jovie
 Jobeth
 Jocelin
 Jock
-Jodie
 Joella
 Joely
 Joetta
 Johann
-Johnathan
-Johnnie
 Joi
-Jolie
 Jomo
-Jonathon
 Jonna
 Jonty
 Jordana
 Jordi
 Jorja
-Josefina
 Josette
 Josue
 Joya
 Joycelyn
-Juana
 Jud
-Judi
 Julienne
 Juna
 Jurgen
