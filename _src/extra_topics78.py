@@ -1372,111 +1372,111 @@ Treadmill
 """)
 
 _rare_turn('Name a movie starring Tom Cruise or Denzel Washington', POP, 'cruisedenzel', """
-Top Gun
-Mission: Impossible|mission impossible
-Training Day
-Jerry Maguire
-Remember the Titans
 Top Gun: Maverick|top gun maverick|maverick
-Risky Business
+Top Gun
 A Few Good Men|few good men
-Rain Man
-Malcolm X
-The Equalizer|equalizer
-Glory
-American Gangster
-Man on Fire
-Flight
 Gladiator II|gladiator 2
-Edge of Tomorrow
+Training Day
+Flight
+Man on Fire
+American Gangster
+Remember the Titans
 Minority Report
-The Firm|firm
-Jack Reacher
-The Last Samurai|last samurai
-War of the Worlds
-Cocktail
-Days of Thunder
-Interview with the Vampire
-Vanilla Sky
-Collateral
-Tropic Thunder
-Magnolia
+Mission: Impossible|mission impossible
+Jerry Maguire
+Edge of Tomorrow
 Eyes Wide Shut
-Philadelphia
-The Hurricane|hurricane
-Crimson Tide
-The Pelican Brief|pelican brief
-Inside Man
-Fences
-The Book of Eli|book of eli
-Unstoppable
-John Q|john q.
-Deja Vu|déjà vu
-The Bone Collector|bone collector
-The Equalizer 2|equalizer 2
-The Equalizer 3|equalizer 3
-Mission: Impossible - Fallout|fallout
-Mission: Impossible - Ghost Protocol|ghost protocol
-Mission: Impossible - Rogue Nation|rogue nation
-Mission: Impossible 2|mission impossible 2|mi2
-Mission: Impossible III|mission impossible 3|mi3
-Mission: Impossible - Dead Reckoning|dead reckoning|mission: impossible – dead reckoning part one
+The Equalizer|equalizer
+Rain Man
+Tropic Thunder
+Cocktail
+Interview with the Vampire
+War of the Worlds
+Vanilla Sky
+The Last Samurai|last samurai
 Mission: Impossible - The Final Reckoning|final reckoning
+Jack Reacher
+Magnolia
 The Mummy|mummy
-Oblivion
-Knight and Day
-Valkyrie
-American Made
-The Color of Money|color of money
-Born on the Fourth of July
-Far and Away
+Collateral
+The Firm|firm
+Glory
+Risky Business
+Days of Thunder
+Mission: Impossible - Dead Reckoning|dead reckoning|mission: impossible – dead reckoning part one
 The Outsiders|outsiders
+Philadelphia
+Digger
+Malcolm X
+Crimson Tide
+Mission: Impossible - Fallout|fallout
+Oblivion
+The Book of Eli|book of eli
+Mission: Impossible - Ghost Protocol|ghost protocol
+The Equalizer 3|equalizer 3
+Inside Man
+Mission: Impossible III|mission impossible 3|mi3
+Unstoppable
+The Pelican Brief|pelican brief
 Legend
-All the Right Moves
-Taps
-Rock of Ages
-Lions for Lambs
+Mission: Impossible - Rogue Nation|rogue nation
+John Q|john q.
+The Equalizer 2|equalizer 2
+Mission: Impossible 2|mission impossible 2|mi2
+Fences
+American Made
+Deja Vu|déjà vu
+The Hurricane|hurricane
+Valkyrie
+The Color of Money|color of money
+The Bone Collector|bone collector
+Born on the Fourth of July
+Knight and Day
 Jack Reacher: Never Go Back|never go back
-Losin' It|losin it
-Endless Love
 Austin Powers in Goldmember|goldmember
+The Magnificent Seven|magnificent seven
+Far and Away
+Rock of Ages
+Endless Love
+The Manchurian Candidate|manchurian candidate
+All the Right Moves
+Highest 2 Lowest|highest to lowest
+Roman J. Israel, Esq.|roman j israel
+Taps
+Fallen
+The Siege|siege
+The Little Things|little things
+The Taking of Pelham 123|taking of pelham 123|pelham 123
+The Tragedy of Macbeth|macbeth
+Out of Time
+Lions for Lambs
+Much Ado About Nothing
+Courage Under Fire
+2 Guns|two guns
+Antwone Fisher
+He Got Game
+The Great Debaters|great debaters
+Devil in a Blue Dress
+Losin' It|losin it
+Safe House
+The Preacher's Wife|preachers wife
+Mississippi Masala
+Cry Freedom
 Space Station 3D
 Stanley Kubrick: A Life in Pictures
-Digger
-The Great Debaters|great debaters
-Antwone Fisher
-Out of Time
-The Manchurian Candidate|manchurian candidate
-The Siege|siege
-Fallen
-Courage Under Fire
-The Preacher's Wife|preachers wife
-Devil in a Blue Dress
-Much Ado About Nothing
 Mo' Better Blues|mo better blues
-Cry Freedom
-He Got Game
-The Taking of Pelham 123|taking of pelham 123|pelham 123
-Safe House
-2 Guns|two guns
-The Magnificent Seven|magnificent seven
-Roman J. Israel, Esq.|roman j israel
-The Little Things|little things
-The Tragedy of Macbeth|macbeth
-Highest 2 Lowest|highest to lowest
-A Soldier's Story|soldiers story
-Ricochet
 Virtuosity
-Heart Condition
-The Mighty Quinn|mighty quinn
-For Queen and Country|for queen & country
-Mississippi Masala
-Power
-Carbon Copy
-Hard Lessons|the george mckenna story
-License to Kill
+A Soldier's Story|soldiers story
 Wilma
+Ricochet
 Flesh & Blood|flesh and blood
+Power
+The Mighty Quinn|mighty quinn
+Heart Condition
+Carbon Copy
+For Queen and Country|for queen & country
+License to Kill
+Hard Lessons|the george mckenna story
 """, """
 Forrest Gump
 Titanic

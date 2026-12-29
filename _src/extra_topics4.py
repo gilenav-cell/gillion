@@ -2824,78 +2824,78 @@ Moose
 """, ["Name an animal you'd see at a zoo"], MIX)
 simple('hanks', """
 Forrest Gump
-Cast Away|castaway
-Toy Story
 Saving Private Ryan
-Big
-Apollo 13
+Toy Story
 The Green Mile|green mile
-Sleepless in Seattle
-You've Got Mail|youve got mail
-A League of Their Own|league of their own
-The Polar Express|polar express
+Cast Away|castaway
 Catch Me If You Can
-Philadelphia
+Apollo 13
 The Terminal|terminal
+A League of Their Own|league of their own
+Toy Story 5
 The Da Vinci Code|da vinci code
-Captain Phillips
+Philadelphia
+You've Got Mail|youve got mail
+Sleepless in Seattle
+Big
 Sully
 Elvis
-Splash
-Turner & Hooch|turner and hooch
-The 'Burbs|the burbs|burbs
-That Thing You Do!|that thing you do
-Extremely Loud & Incredibly Close|extremely loud and incredibly close
-Toy Story 5
-Road to Perdition
-Bridge of Spies
-Toy Story That Time Forgot
-Toy Story of Terror!|toy story of terror
+Captain Phillips
 A Man Called Otto|man called otto
-Angels & Demons|angels and demons
-Saving Mr. Banks|saving mr banks
-The Post
-A Beautiful Day in the Neighborhood|beautiful day in the neighborhood
+Splash
+The Polar Express|polar express
+Bridge of Spies
 Greyhound
-News of the World
-Finch
+The Post
+Toy Story 4
 Cloud Atlas
+Toy Story 3
+Road to Perdition
+The 'Burbs|the burbs|burbs
+Toy Story 2
+Angels & Demons|angels and demons
+That Thing You Do!|that thing you do
 Charlie Wilson's War|charlie wilsons war
+Saving Mr. Banks|saving mr banks
+Turner & Hooch|turner and hooch
+Cars
+Asteroid City
+Extremely Loud & Incredibly Close|extremely loud and incredibly close
+The Phoenician Scheme|phoenician scheme
+Inferno
+A Beautiful Day in the Neighborhood|beautiful day in the neighborhood
+Finch
+News of the World
+Pinocchio
+The Ladykillers|ladykillers
 The Money Pit|money pit
+Here
+Toy Story of Terror!|toy story of terror
+Toy Story That Time Forgot
+Larry Crowne
 Joe Versus the Volcano|joe vs the volcano
 Bachelor Party
-Larry Crowne
-Inferno
-The Ladykillers|ladykillers
-Toy Story 2
-Toy Story 3
-Toy Story 4
-Asteroid City
-Here
-Dragnet
-Pinocchio
 The Bonfire of the Vanities|bonfire of the vanities
-Punchline
+Borat Subsequent Moviefilm|borat 2
+The Simpsons Movie|simpsons movie
+Radio Flyer
+The Circle
+Dragnet
 Nothing in Common
+Freaky Tales
+A Hologram for the King|hologram for the king
 Volunteers
+Punchline
+Ithaca
+He Knows You're Alone|he knows youre alone
 The Man with One Red Shoe|man with one red shoe
 The Great Buck Howard|great buck howard
-A Hologram for the King|hologram for the king
-The Circle
-Ithaca
-Every Time We Say Goodbye
-He Knows You're Alone|he knows youre alone
 Mazes and Monsters
-Radio Flyer
-The Simpsons Movie|simpsons movie
-Borat Subsequent Moviefilm|borat 2
-The Phoenician Scheme|phoenician scheme
-Freaky Tales
-Cars
+Every Time We Say Goodbye
 Elvis Has Left the Building
-The David S. Pumpkins Halloween Special|david s pumpkins
-Magnificent Desolation: Walking on the Moon 3D|magnificent desolation
 The Celluloid Closet|celluloid closet
+Magnificent Desolation: Walking on the Moon 3D|magnificent desolation
+The David S. Pumpkins Halloween Special|david s pumpkins
 Return with Honor
 Shooting War
 """, ['Name a movie starring Tom Hanks (voice roles count)'], TV_)
@@ -9304,56 +9304,56 @@ Fielding Milton|councilman milton
 Detlef Schrempf
 """, ['Name a character from Parks and Recreation'], TV_)
 simple('sandler', """
-Happy Gilmore
-Billy Madison
-The Waterboy|waterboy
-Big Daddy
-The Wedding Singer|wedding singer
-50 First Dates|fifty first dates
 Grown Ups
-Click
-Mr. Deeds
-Anger Management
-The Longest Yard|longest yard
 Uncut Gems
-Hustle
-Murder Mystery
-Little Nicky
-Punch-Drunk Love|punch drunk love
+Click
+50 First Dates|fifty first dates
+Happy Gilmore
+Big Daddy
+The Waterboy|waterboy
 Just Go with It
-Blended
-Jack and Jill
+Punch-Drunk Love|punch drunk love
 That's My Boy|thats my boy
+The Longest Yard|longest yard
+The Wedding Singer|wedding singer
+Billy Madison
+Anger Management
 Pixels
-Hotel Transylvania 2
-Hotel Transylvania 3
-Murder Mystery 2
-Bulletproof
-Zookeeper
+Blended
+Hustle
 Hotel Transylvania
-You Don't Mess with the Zohan|zohan|dont mess with the zohan
-Bedtime Stories
-Funny People
-I Now Pronounce You Chuck & Larry|chuck and larry
-Spanglish
-Eight Crazy Nights
-Hubie Halloween
-The Do-Over|do over
-Grown Ups 2
-Happy Gilmore 2
 Leo
-Spaceman
-Airheads
-The Ridiculous 6|ridiculous six
-Sandy Wexler
-Reign Over Me
-You Are So Not Invited to My Bat Mitzvah|bat mitzvah
-The Week Of
-The Meyerowitz Stories|meyerowitz stories
-Men, Women & Children|men women and children
-The Cobbler|cobbler
+Happy Gilmore 2
+Mr. Deeds
+Murder Mystery
+You Don't Mess with the Zohan|zohan|dont mess with the zohan
+Grown Ups 2
+Jack and Jill
 Jay Kelly
+Little Nicky
+Hotel Transylvania 3
+Hubie Halloween
+Hotel Transylvania 2
+Spanglish
+Zookeeper
+You Are So Not Invited to My Bat Mitzvah|bat mitzvah
+Spaceman
+Murder Mystery 2
+Funny People
+Bedtime Stories
+Reign Over Me
+I Now Pronounce You Chuck & Larry|chuck and larry
+Bulletproof
+The Ridiculous 6|ridiculous six
+Eight Crazy Nights
 Coneheads
+Airheads
+The Do-Over|do over
+Men, Women & Children|men women and children
+The Meyerowitz Stories|meyerowitz stories
+Sandy Wexler
+The Cobbler|cobbler
+The Week Of
 Mixed Nuts
 Going Overboard
 Shakes the Clown

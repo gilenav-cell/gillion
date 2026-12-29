@@ -902,110 +902,110 @@ Kindergarten
 """)
 
 _rare_turn('Name a movie starring Will Ferrell or Jim Carrey', POP, 'ferrellcarrey', """
-Elf
-Anchorman|anchorman the legend of ron burgundy
-Step Brothers|stepbrothers
-The Mask|mask
-Dumb and Dumber|dumb & dumber
-Ace Ventura: Pet Detective|ace ventura|pet detective
-Talladega Nights|talladega nights the ballad of ricky bobby
-Liar Liar
-Bruce Almighty
-How the Grinch Stole Christmas|the grinch|grinch
-Old School
 The Truman Show|truman show
-Blades of Glory
-The Other Guys|other guys
-Anchorman 2|anchorman 2 the legend continues
-Semi-Pro|semi pro
-Daddy's Home|daddys home
-Kicking & Screaming|kicking and screaming
-The Cable Guy|cable guy
+Dumb and Dumber|dumb & dumber
+The Mask|mask
+Ace Ventura: Pet Detective|ace ventura|pet detective
+Old School
 Eternal Sunshine of the Spotless Mind|eternal sunshine
-Yes Man
-Sonic the Hedgehog|sonic
-Me, Myself & Irene|me myself and irene
-Ace Ventura: When Nature Calls|when nature calls|ace ventura 2
-Zoolander
-Megamind
-The Campaign|campaign
-Get Hard
+How the Grinch Stole Christmas|the grinch|grinch
+Talladega Nights|talladega nights the ballad of ricky bobby
+Step Brothers|stepbrothers
+Anchorman|anchorman the legend of ron burgundy
+Elf
+The Other Guys|other guys
 Batman Forever
-A Series of Unfortunate Events|lemony snicket|lemony snickets a series of unfortunate events
-Dumb and Dumber To
 Barbie
-Stranger Than Fiction
+Bruce Almighty
+Sonic the Hedgehog|sonic
+Zoolander
+Liar Liar
+Megamind
 The Lego Movie|lego movie
-Wedding Crashers
-A Night at the Roxbury|night at the roxbury
-Fun with Dick and Jane
-Horton Hears a Who|horton hears a who!
-Mr. Popper's Penguins|mr poppers penguins
-The Number 23|number 23
-Man on the Moon
-A Christmas Carol
-Daddy's Home 2|daddys home 2
-The Lego Movie 2: The Second Part|lego movie 2
-Land of the Lost
-Bewitched
-Eurovision Song Contest: The Story of Fire Saga|eurovision
-Spirited
-Holmes & Watson|holmes and watson
-The House|house
-Casa de Mi Padre
-Everything Must Go
-Sonic the Hedgehog 2|sonic 2
+The Cable Guy|cable guy
+A Series of Unfortunate Events|lemony snicket|lemony snickets a series of unfortunate events
+Me, Myself & Irene|me myself and irene
+Anchorman 2|anchorman 2 the legend continues
 Sonic the Hedgehog 3|sonic 3
-Kick-Ass 2|kick ass 2
-The Incredible Burt Wonderstone|burt wonderstone
-I Love You Phillip Morris
-The Majestic|majestic
-Earth Girls Are Easy
-Once Bitten
-Superstar
+Yes Man
+Wedding Crashers
 Austin Powers|austin powers international man of mystery
-The Ladies Man|ladies man
-Jay and Silent Bob Strike Back
-Starsky & Hutch|starsky and hutch
-Curious George
-The Producers
-Winter Passing
-Melinda and Melinda
-Dick
-Zoolander 2
-Drowning Mona
-Austin Powers: The Spy Who Shagged Me|the spy who shagged me
-The Wendell Baker Story
-Tim and Eric's Billion Dollar Movie
-The Internship|internship
-Downhill
-Strays
-Quiz Lady
+Daddy's Home|daddys home
+Horton Hears a Who|horton hears a who!
+Dumb and Dumber To
+The Lego Movie 2: The Second Part|lego movie 2
+Man on the Moon
+Holmes & Watson|holmes and watson
+Ace Ventura: When Nature Calls|when nature calls|ace ventura 2
+Stranger Than Fiction
+Blades of Glory
+A Night at the Roxbury|night at the roxbury
+Sonic the Hedgehog 2|sonic 2
 Despicable Me 4
-You're Cordially Invited|youre cordially invited
-Will & Harper|will and harper
-Dark Crimes
-Simon Birch
+The Campaign|campaign
+The Producers
+Eurovision Song Contest: The Story of Fire Saga|eurovision
+A Christmas Carol
+The Number 23|number 23
+Get Hard
+Fun with Dick and Jane
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me
+Semi-Pro|semi pro
+I Love You Phillip Morris
+Kicking & Screaming|kicking and screaming
+Daddy's Home 2|daddys home 2
+Kick-Ass 2|kick ass 2
+Land of the Lost
+Spirited
+Mr. Popper's Penguins|mr poppers penguins
+Bewitched
+The Internship|internship
+The Majestic|majestic
 Peggy Sue Got Married
-Doing Time on Maple Drive
-Zeroville
+You're Cordially Invited|youre cordially invited
+Jay and Silent Bob Strike Back
+Zoolander 2
+The Incredible Burt Wonderstone|burt wonderstone
+Starsky & Hutch|starsky and hutch
+The House|house
+Curious George
+Earth Girls Are Easy
+Simon Birch
+Everything Must Go
+Once Bitten
+Strays
+Dick
+Superstar
+The Dead Pool|dead pool
+The Ladies Man|ladies man
+Casa de Mi Padre
+Downhill
+The Bad Batch|bad batch
+Will & Harper|will and harper
+Quiz Lady
+Tim and Eric's Billion Dollar Movie
+Melinda and Melinda
+Drowning Mona
+Dark Crimes
+The Wendell Baker Story
 Between Two Ferns: The Movie|between two ferns
-A Deadly Adoption|deadly adoption
-The Suburbans|suburbans
+Winter Passing
+Zeroville
 Boat Trip
 The Goods: Live Hard, Sell Hard|the goods
-Men Seeking Women
+Pink Cadillac
+Doing Time on Maple Drive
+A Deadly Adoption|deadly adoption
 The Thin Pink Line|thin pink line
-The Bad Batch|bad batch
+The Suburbans|suburbans
+High Strung
 Jim & Andy: The Great Beyond|jim and andy
 Finders Keepers
-The Dead Pool|dead pool
-Pink Cadillac
-High Strung
-Copper Mountain
-Rubberface|introducing... janet
-All in Good Taste
 Under the Sea 3D|under the sea
+Men Seeking Women
+Copper Mountain
+All in Good Taste
+Rubberface|introducing... janet
 """, """
 Happy Gilmore
 Billy Madison

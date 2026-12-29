@@ -1,104 +1,104 @@
 # Batch 81 (28 Dec): Rare round 48. Lists run from the most obvious answer to the rarest. _rare_turn comes from extra_topics38.py.
 _rare_turn('Name a movie starring Leonardo DiCaprio or Brad Pitt', POP, 'leobrad', """
-Titanic
-Fight Club
-Inception
-The Wolf of Wall Street|wolf of wall street
 Once Upon a Time in Hollywood|once upon a time... in hollywood
-Ocean's Eleven|oceans eleven|oceans 11
-The Departed|departed
-Se7en|seven
-The Revenant|revenant
-Catch Me If You Can
-Django Unchained|django
-The Great Gatsby|great gatsby
+Titanic
+Inception
+Fight Club
 Troy
-Mr. & Mrs. Smith|mr and mrs smith
+The Departed|departed
 Shutter Island
-Moneyball
+The Wolf of Wall Street|wolf of wall street
+Se7en|seven
 Inglourious Basterds|inglorious bastards
-World War Z
-Romeo + Juliet|romeo and juliet
-The Curious Case of Benjamin Button|benjamin button
-Killers of the Flower Moon
+Catch Me If You Can
+The Revenant|revenant
+Ocean's Eleven|oceans eleven|oceans 11
+Django Unchained|django
 F1|f1 the movie
-Bullet Train
-Blood Diamond
-Gangs of New York
-The Aviator|aviator
-What's Eating Gilbert Grape|whats eating gilbert grape|gilbert grape
+Killers of the Flower Moon
+Moneyball
 Don't Look Up|dont look up
-Interview with the Vampire
-Legends of the Fall
-Thelma & Louise|thelma and louise
-12 Monkeys|twelve monkeys
-Snatch
-Fury
-The Big Short|big short
-Ad Astra
-Babel
-Ocean's Twelve|oceans twelve|oceans 12
-Ocean's Thirteen|oceans thirteen|oceans 13
-The Beach|beach
-Revolutionary Road
-Body of Lies
-J. Edgar|j edgar
-The Man in the Iron Mask|man in the iron mask
-The Basketball Diaries|basketball diaries
-This Boy's Life|this boys life
-The Quick and the Dead|quick and the dead
 One Battle After Another
-A River Runs Through It|river runs through it
-Meet Joe Black
-Seven Years in Tibet
+Gangs of New York
+Bullet Train
+The Curious Case of Benjamin Button|benjamin button
+Romeo + Juliet|romeo and juliet
+World War Z
+The Great Gatsby|great gatsby
+The Big Short|big short
+Thelma & Louise|thelma and louise
+The Aviator|aviator
+Interview with the Vampire
+Mr. & Mrs. Smith|mr and mrs smith
+What's Eating Gilbert Grape|whats eating gilbert grape|gilbert grape
 Sleepers
-The Mexican|mexican
-Spy Game
-Burn After Reading
-The Tree of Life|tree of life
-Killing Them Softly
-The Counselor|counselor
-12 Years a Slave|twelve years a slave
-Allied
 War Machine
-By the Sea
+Fury
+12 Monkeys|twelve monkeys
+Legends of the Fall
+Blood Diamond
+Snatch
+Ad Astra
+Revolutionary Road
+Ocean's Twelve|oceans twelve|oceans 12
+Meet Joe Black
 Babylon
-The Lost City|lost city
-Megamind
-Happy Feet Two
-Kalifornia
+12 Years a Slave|twelve years a slave
+Ocean's Thirteen|oceans thirteen|oceans 13
+Burn After Reading
+The Adventures of Cliff Booth|adventures of cliff booth
+Babel
 True Romance
-Cool World
-Johnny Suede
-The Devil's Own|devils own
-Sinbad: Legend of the Seven Seas|sinbad
-The Assassination of Jesse James|assassination of jesse james by the coward robert ford
-Marvin's Room|marvins room
-Total Eclipse
-Celebrity
-Don's Plum|dons plum
-Critters 3
-Poison Ivy
-The 11th Hour|11th hour
-Before the Flood
+The Beach|beach
+The Man in the Iron Mask|man in the iron mask
+Body of Lies
+The Basketball Diaries|basketball diaries
+A River Runs Through It|river runs through it
+The Quick and the Dead|quick and the dead
+The Tree of Life|tree of life
+The Lost City|lost city
+Seven Years in Tibet
+The Counselor|counselor
+This Boy's Life|this boys life
+Megamind
+J. Edgar|j edgar
+Killing Them Softly
+Spy Game
+Allied
+Deadpool 2
+The Mexican|mexican
 Wolfs
-Too Young to Die?|too young to die
+Being John Malkovich
+The Assassination of Jesse James|assassination of jesse james by the coward robert ford
+Sinbad: Legend of the Seven Seas|sinbad
+Happy Feet Two
+Cool World
+The Devil's Own|devils own
+Kalifornia
+By the Sea
+Marvin's Room|marvins room
+Less Than Zero
+Poison Ivy
+Don's Plum|dons plum
+Celebrity
+Total Eclipse
+No Way Out
+Confessions of a Dangerous Mind
+Johnny Suede
+The Foot Shooting Party|foot shooting party
+Critters 3
+Before the Flood
+Full Frontal
 Cutting Class
 The Dark Side of the Sun|dark side of the sun
-Across the Tracks
-Deadpool 2
-The Favor|favor
-Full Frontal
-Confessions of a Dangerous Mind
-Being John Malkovich
+Too Young to Die?|too young to die
+The 11th Hour|11th hour
 Voyage of Time
 The Audition|audition
-The Adventures of Cliff Booth|adventures of cliff booth
-Less Than Zero
-No Way Out
 No Man's Land|no mans land
+Across the Tracks
+The Favor|favor
 Hunk
-The Foot Shooting Party|foot shooting party
 """, """
 Top Gun
 Forrest Gump

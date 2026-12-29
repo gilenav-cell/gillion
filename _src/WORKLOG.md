@@ -1448,3 +1448,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 276 shipped (29 Dec ~5:40pm ET)
 - Regular lists done (blend): olympian nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym.
 - NEXT people: guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband(--hints band,group no maxname). Then films, TV, songs, places, animals (all with --blend).
+
+## Build 277 shipped (29 Dec ~5:55pm ET)
+- Regular lists done (blend): guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete mlbplayer kingqueen founders explorer tvjudge. kardashian reverted (kids resolve to parents). nflplayer NOT done: defined as _NFL_OK + _NFL_QB variables in extra_topics36.py (pvrank can't find the block) - needs manual handling later.
+- NEXT: rockband (--hints band,group --blend), then FILMS: actionmovie ninetiesmovie romcom xmasmovie animated hsmovie spacemovie truestory comedy scarymovie western superheromovie ferrellcarrey cruisedenzel leobrad hanks sandler pixar disney bondfilm bestpic nummovie franchise; TV: sitcom tvdrama reality gameshow hboshow adultcartoon nick cndisney netflix; SONGS: beatles swiftsong mjbeyonce karaoke xmassong disneysong onehit; PLACES: river island lake mtn italy africa asia europe natpark worldlandmark museum castle bridge stadium; ANIMALS: bird insect sea dino dog catbreed zoo reptile; OTHER: broadway videogame boardgame podcast. All with --blend.

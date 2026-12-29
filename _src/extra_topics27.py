@@ -1443,336 +1443,336 @@ Chance
 Buoy
 """, ['Name a sports team mascot by name (pro or college)'], SP)
 simple('hsmovie', """
-Mean Girls
-The Breakfast Club|breakfast club
-Clueless
-High School Musical|hsm
-Ferris Bueller's Day Off|ferris bueller|ferris buellers day off
-Grease
-Grease 2
-High School Musical 2
-High School Musical 3: Senior Year|high school musical 3
 10 Things I Hate About You|ten things i hate about you
-Superbad
+Grease
+The Breakfast Club|breakfast club
+Ferris Bueller's Day Off|ferris bueller|ferris buellers day off
 American Pie
-She's All That|shes all that
-Sixteen Candles|16 candles
-Napoleon Dynamite
-Bring It On
-Easy A
-Pretty in Pink
-Fast Times at Ridgemont High|fast times
-Dazed and Confused
-Remember the Titans
-Friday Night Lights
-Varsity Blues
-Twilight
-21 Jump Street
+Superbad
 The Princess Diaries|princess diaries
-Freaky Friday
-A Cinderella Story|cinderella story
-Never Been Kissed
-Can't Hardly Wait|cant hardly wait
-Cruel Intentions
-Not Another Teen Movie
-John Tucker Must Die
-She's the Man|shes the man
-17 Again|seventeen again
-Juno
-Carrie
-Heathers
-Footloose
+Dazed and Confused
+Clueless
+Napoleon Dynamite
 Dead Poets Society
-School of Rock
+Twilight
 Back to the Future
-The Karate Kid|karate kid
-Booksmart
-Lady Bird
+Cruel Intentions
+High School Musical|hsm
+Juno
+Remember the Titans
+Fast Times at Ridgemont High|fast times
 The Perks of Being a Wallflower|perks of being a wallflower
-To All the Boys I've Loved Before|to all the boys
-The Kissing Booth|kissing booth
-Love, Simon|love simon
-The Edge of Seventeen|edge of seventeen
-Election
-Save the Last Dance
-Step Up
-Coach Carter
-Hairspray
-Billy Madison
+Carrie
+21 Jump Street
+Easy A
+Lady Bird
+Mean Girls
 Scream
-The Faculty|faculty
-The Craft|craft
-Jawbreaker
-Drive Me Crazy
-Get Over It
-Whatever It Takes
-The Hot Chick|hot chick
-The New Guy|new guy
-Sky High
-Bill & Ted's Excellent Adventure|bill and ted
-Weird Science
-Say Anything
-Better Off Dead
-Some Kind of Wonderful
-Can't Buy Me Love|cant buy me love
-License to Drive
-Teen Wolf
-Encino Man
-Romy and Michele's High School Reunion|romy and michele
-Peggy Sue Got Married
-Rebel Without a Cause
-American Graffiti
+Pretty in Pink
+Bring It On
+Heathers
+School of Rock
+Sixteen Candles|16 candles
 The Outsiders|outsiders
-Stand and Deliver
-Dangerous Minds
-Freedom Writers
-Lean on Me
-Rushmore
+Booksmart
+She's All That|shes all that
+Friday Night Lights
+A Cinderella Story|cinderella story
 Donnie Darko
-The DUFF|duff
-Paper Towns
-The Spectacular Now|spectacular now
-Me and Earl and the Dying Girl
-Dope
-The Half of It|half of it
-Moxie
-Tall Girl
-He's All That|hes all that
-Do Revenge
-Bottoms
-Project X
-Saved!|saved
-Orange County
-What a Girl Wants
-Sleepover
-Camp Rock
-Descendants
-Zombies
-Teen Beach Movie
-Lemonade Mouth
-The Prom|prom
-Mean Girls (2024)|mean girls 2024|mean girls musical
-Mean Girls 2
-Dear Evan Hansen
-Sierra Burgess Is a Loser|sierra burgess
-Grease Live!|grease live
+Hairspray
+The Craft|craft
+Not Another Teen Movie
+The Faculty|faculty
+American Graffiti
+Jawbreaker
+Freaky Friday
+17 Again|seventeen again
+She's the Man|shes the man
+The Karate Kid|karate kid
+Varsity Blues
 Spider-Man: Homecoming|spiderman homecoming|spider man homecoming
-Love & Basketball|love and basketball
-Hoosiers
-Blackboard Jungle
-To Sir, with Love|to sir with love
-Bring It On: All or Nothing|bring it on all or nothing
-Freakier Friday
-Another Cinderella Story
-A Walk to Remember|walk to remember
-Lucas
-Just One of the Guys
-Three O'Clock High|three oclock high
-Porky's|porkys
-A Cinderella Story: Once Upon a Song|once upon a song
-Rock 'n' Roll High School|rock n roll high school
-Cry-Baby|cry baby
-Brick
-Detroit Rock City
-Angus
-Mr. Holland's Opus|mr hollands opus
-Heathers: The Musical|heathers the musical
-Cooley High
-House Party
-Pump Up the Volume
-Class Act
-Disturbing Behavior
-Fired Up!|fired up
-Fame
-Bye Bye Birdie
-Prom Night
-Hello Mary Lou: Prom Night II|prom night 2
-Summer School
-Charlie Bartlett
-Nick & Norah's Infinite Playlist|nick and norah
-The Craft: Legacy|the craft legacy
-Superstar
-Drillbit Taylor
-I Love You, Beth Cooper|i love you beth cooper
-The Girl Next Door|girl next door
-Y2K
+The Edge of Seventeen|edge of seventeen
+John Tucker Must Die
+To All the Boys I've Loved Before|to all the boys
+Grease 2
+Can't Hardly Wait|cant hardly wait
+Sky High
+Bottoms
+Encino Man
+Weird Science
+Love, Simon|love simon
+Coach Carter
+The Hot Chick|hot chick
+Rebel Without a Cause
+The Kissing Booth|kissing booth
+Say Anything
+High School Musical 3: Senior Year|high school musical 3
 Jennifer's Body|jennifers body
-Ginger Snaps
-Tragedy Girls
-Detention
-Freaky
-Totally Killer
-Fear Street Part One: 1994|fear street 1994|fear street
-Fear Street: Prom Queen|fear street prom queen
-Christine
-Class of 1984
-Class of 1999
-Class of Nuke 'Em High|class of nuke em high
-Massacre at Central High
-Slaughter High
-Return to Horror High
-Student Bodies
-Teen Wolf Too
-Teen Witch
-My Bodyguard
-Valley Girl
-The Last American Virgin|last american virgin
-Private School
-Risky Business
-All the Right Moves
-Vision Quest
-Hiding Out
-Plain Clothes
-The Chocolate War|chocolate war
-The Principal|principal
-Teachers
-The Substitute|substitute
-187|one eight seven
-Light It Up
-He Got Game
-Hoop Dreams
-O
-Finding Forrester
-The Hate U Give|hate u give
-Sugar & Spice|sugar and spice
-Pretty Persuasion
-Assassination of a High School President
-Rocket Science
-Elephant
-The Basketball Diaries|basketball diaries
-Wild Things
-The Rage: Carrie 2|carrie 2
-Idle Hands
-Final Destination
-Cherry Falls
-Teaching Mrs. Tingle|teaching mrs tingle
-Outside Providence
-Blockers
-Senior Year
-Tall Girl 2
-Alex Strangelove
-Crush
-Work It
-Let It Snow
-The Perfect Date|perfect date
-Candy Jar
-#Realityhigh|realityhigh|reality high
+Project X
+Bill & Ted's Excellent Adventure|bill and ted
+Billy Madison
+Romy and Michele's High School Reunion|romy and michele
+Step Up
+Freakier Friday
+Descendants
+Rushmore
+High School Musical 2
+Save the Last Dance
+A Walk to Remember|walk to remember
+Peggy Sue Got Married
+Never Been Kissed
+The Girl Next Door|girl next door
+Freedom Writers
+Footloose
+Some Kind of Wonderful
+Election
+Heathers: The Musical|heathers the musical
+The Spectacular Now|spectacular now
+Dangerous Minds
+Teen Wolf
+Paper Towns
+Can't Buy Me Love|cant buy me love
+Stand and Deliver
+Do Revenge
+Lean on Me
 Dude
-The Outcasts|outcasts
-F the Prom
-Spontaneous
-The Fallout|fallout
-Plan B
-Incoming
-Lisa Frankenstein
+Christine
+Totally Killer
+Porky's|porkys
+Risky Business
+Me and Earl and the Dying Girl
+Wild Things
+What a Girl Wants
+Better Off Dead
+Final Destination
 The Holdovers|holdovers
-The Emperor's Club|emperors club
-School Ties
+Zombies
+Brick
+Elephant
+Drive Me Crazy
+Cry-Baby|cry baby
+Mean Girls (2024)|mean girls 2024|mean girls musical
+Dear Evan Hansen
+Camp Rock
+Fame
 Scent of a Woman
-A Separate Peace|separate peace
-Goodbye, Mr. Chips|goodbye mr chips
-Music of the Heart
-The Ron Clark Story|ron clark story
-Detachment
-Chalk
-Fist Fight
-Hamlet 2
-Cheaters
-Bad Education
-October Sky
-McFarland, USA|mcfarland usa|mcfarland
-Radio
-The Blind Side|blind side
-When the Game Stands Tall
-Woodlawn
-Facing the Giants
-Undefeated
-Wildcats
-Johnny Be Good
-Never Back Down
-Only the Strong
-Win Win
-The First Time
-The Miracle Season|miracle season
-Geek Charming
-Radio Rebel
-Zombies 2|z-o-m-b-i-e-s 2
-Zombies 3
-Princess Protection Program
-Read It and Weep
-Minutemen
-How to Build a Better Boy
-Bad Hair Day
-Invisible Sister
+The New Guy|new guy
+Teen Beach Movie
+The Basketball Diaries|basketball diaries
+The Craft: Legacy|the craft legacy
+Moxie
+Lemonade Mouth
+The DUFF|duff
 Spider-Man|spiderman
+The Blind Side|blind side
+Mean Girls 2
+He's All That|hes all that
+The Half of It|half of it
+Finding Forrester
+Dope
+Hoosiers
+Bring It On: All or Nothing|bring it on all or nothing
+Tall Girl
+The Hate U Give|hate u give
+Saved!|saved
+Love & Basketball|love and basketball
+To Sir, with Love|to sir with love
+Get Over It
+Radio
+Vision Quest
+Fear Street: Prom Queen|fear street prom queen
+Y2K
 The Amazing Spider-Man|amazing spider-man
+Freaky
+Ginger Snaps
+The Fallout|fallout
+Orange County
+Lucas
+License to Drive
+The Last American Virgin|last american virgin
+Mr. Holland's Opus|mr hollands opus
+I Love You, Beth Cooper|i love you beth cooper
+Bye Bye Birdie
+Whatever It Takes
+Another Cinderella Story
 Kick-Ass|kick ass
-Chronicle
-Power Rangers
-I Am Number Four
-New Moon|the twilight saga: new moon
-Eclipse|the twilight saga: eclipse
-Vampire Academy
-Vampires Suck
-Beautiful Creatures
-Buffy the Vampire Slayer
-All Cheerleaders Die
-The Loved Ones|loved ones
-Unfriended
-Ma
-Assassination Nation
-The Bling Ring|bling ring
-Angus, Thongs and Perfect Snogging|angus thongs and perfect snogging
-Wild Child
-St. Trinian's|st trinians
-The History Boys|history boys
-Submarine
-If....|if
-Gregory's Girl|gregorys girl
-Sing Street
-Looking for Alibrandi
-Battle Royale
-Crows Zero
-A Silent Voice|silent voice
+Charlie Bartlett
+The Ron Clark Story|ron clark story
 Your Name|your name.
-The Girl Who Leapt Through Time|girl who leapt through time
-20th Century Girl
-Sunny
-Over the Edge
-My Science Project
-Zapped!|zapped
-Secret Admirer
-Mischief
-Reckless
-Tuff Turf
-Girls Just Want to Have Fun
-High School U.s.a.|high school usa
-Permanent Record
-River's Edge|rivers edge
-Class
-My Boyfriend's Back|my boyfriends back
-High School High
-Trojan War
-Pleasantville
+Sleepover
+If....|if
+Detroit Rock City
+Blackboard Jungle
+The Prom|prom
+All the Right Moves
+Chronicle
+October Sky
+Disturbing Behavior
+Just One of the Guys
+Detachment
+Lisa Frankenstein
+Fear Street Part One: 1994|fear street 1994|fear street
+St. Trinian's|st trinians
+He Got Game
 The Virgin Suicides|virgin suicides
-Crazy/Beautiful|crazy beautiful
-Confessions of a Teenage Drama Queen
-Bratz|bratz: the movie
-Before I Fall
-Struck by Lightning
-G.B.F.|gbf
-Geography Club
-Date and Switch
-Premature
-Barely Lethal
-Expelled
-Prom Dates
-Honor Society
-Metal Lords
+Valley Girl
+House Party
+Cooley High
+Drillbit Taylor
+Prom Night
+School Ties
+Nick & Norah's Infinite Playlist|nick and norah
+A Silent Voice|silent voice
+Power Rangers
+Pump Up the Volume
+Rock 'n' Roll High School|rock n roll high school
+A Cinderella Story: Once Upon a Song|once upon a song
+Three O'Clock High|three oclock high
+McFarland, USA|mcfarland usa|mcfarland
+Blockers
+Hoop Dreams
+Battle Royale
+Ma
+I Am Number Four
+Bad Education
+Incoming
+My Bodyguard
+Fired Up!|fired up
+Sierra Burgess Is a Loser|sierra burgess
+Idle Hands
+Summer School
+The Rage: Carrie 2|carrie 2
+187|one eight seven
+Class of 1984
+Buffy the Vampire Slayer
+Grease Live!|grease live
+The Bling Ring|bling ring
+Superstar
+Class Act
+Angus
+Senior Year
 A Goofy Movie|goofy movie
-Daria in 'is It College Yet?'|is it college yet
-Daria in 'Is It Fall Yet?'|is it fall yet
+Pleasantville
+Chalk
+Teen Witch
+O
+Wild Child
+Class of 1999
+Beautiful Creatures
+Never Back Down
+Private School
+Tragedy Girls
+20th Century Girl
+Let It Snow
+Fist Fight
+Crush
+Submarine
+Teen Wolf Too
+Angus, Thongs and Perfect Snogging|angus thongs and perfect snogging
+Hello Mary Lou: Prom Night II|prom night 2
+Unfriended
+Sing Street
+River's Edge|rivers edge
+Spontaneous
+Sugar & Spice|sugar and spice
+Tall Girl 2
+Detention
+Princess Protection Program
+Class of Nuke 'Em High|class of nuke em high
+Teachers
+Outside Providence
+The Perfect Date|perfect date
+Work It
+Music of the Heart
+The Principal|principal
+Cherry Falls
+When the Game Stands Tall
+Teaching Mrs. Tingle|teaching mrs tingle
+The Girl Who Leapt Through Time|girl who leapt through time
+Facing the Giants
+Student Bodies
+Vampire Academy
+Slaughter High
+Goodbye, Mr. Chips|goodbye mr chips
+Massacre at Central High
+Before I Fall
+Vampires Suck
+The Emperor's Club|emperors club
+The Loved Ones|loved ones
+Return to Horror High
+Wildcats
+The Chocolate War|chocolate war
+Hiding Out
+Eclipse|the twilight saga: eclipse
+New Moon|the twilight saga: new moon
+Assassination of a High School President
+Light It Up
+Zombies 3
+Over the Edge
+Assassination Nation
+Confessions of a Teenage Drama Queen
+Rocket Science
+Geek Charming
+Plan B
+Zombies 2|z-o-m-b-i-e-s 2
+Plain Clothes
+Johnny Be Good
+The Outcasts|outcasts
+Alex Strangelove
+The Substitute|substitute
+The First Time
+Pretty Persuasion
+Honor Society
+The History Boys|history boys
+Minutemen
+Candy Jar
+Woodlawn
+Hamlet 2
+F the Prom
+Bratz|bratz: the movie
+Only the Strong
+Trojan War
+Class
+Read It and Weep
+Barely Lethal
+Radio Rebel
+The Miracle Season|miracle season
+Tuff Turf
+#Realityhigh|realityhigh|reality high
+Metal Lords
+Sunny
+Win Win
+Girls Just Want to Have Fun
+Gregory's Girl|gregorys girl
+Cheaters
+How to Build a Better Boy
+A Separate Peace|separate peace
+Crows Zero
+High School High
+Undefeated
+Looking for Alibrandi
+Reckless
+Mischief
+Secret Admirer
+Zapped!|zapped
+Invisible Sister
+Bad Hair Day
+My Boyfriend's Back|my boyfriends back
+Crazy/Beautiful|crazy beautiful
+My Science Project
+All Cheerleaders Die
+G.B.F.|gbf
+High School U.s.a.|high school usa
 Kim Possible: So the Drama|so the drama
+Struck by Lightning
+Permanent Record
+Premature
+Expelled
+Date and Switch
+Prom Dates
+Geography Club
+Daria in 'Is It Fall Yet?'|is it fall yet
+Daria in 'is It College Yet?'|is it college yet
 """, ['Name a movie set in high school'], POP)
 simple('newspaper', """
 The New York Times|new york times|ny times|nyt|the times

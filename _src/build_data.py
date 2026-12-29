@@ -1233,36 +1233,36 @@ Raya
 simple('dwarf', "Dopey\nGrumpy\nSleepy\nHappy\nSneezy\nBashful\nDoc", ['Name one of the Seven Dwarfs'], POP)
 simple('pixar', """
 Toy Story
-Finding Nemo|nemo
-The Incredibles|incredibles
 Cars
-Up
-Monsters, Inc.|monsters inc|monsters incorporated
-Inside Out
+Finding Nemo|nemo
 Coco
+Monsters, Inc.|monsters inc|monsters incorporated
 Ratatouille|ratatoullie
+Up
+The Incredibles|incredibles
+Toy Story 4
+Toy Story 3
 WALL-E|wall e|walle
 Toy Story 2
-Toy Story 3
-Finding Dory|dory
 A Bug's Life|bugs life
-Toy Story 4
-Incredibles 2|the incredibles 2
-Inside Out 2
-Monsters University
-Brave
-Soul
-Luca
-Cars 2
-Cars 3
-Turning Red
-Onward
-Elemental
-Lightyear
-The Good Dinosaur|good dinosaur
-Elio
 Toy Story 5
+Inside Out 2
+Inside Out
 Hoppers
+Soul
+Brave
+Incredibles 2|the incredibles 2
+Finding Dory|dory
+Luca
+Cars 3
+Cars 2
+Elemental
+Elio
+Monsters University
+Turning Red
+Lightyear
+Onward
+The Good Dinosaur|good dinosaur
 """, ['Name a Pixar movie'], POP)
 simple('swift', """
 1989

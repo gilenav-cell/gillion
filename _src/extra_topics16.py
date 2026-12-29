@@ -1005,32 +1005,32 @@ Club throw
 Octathlon
 """, ['Name a track and field event'], SP)
 simple('bondfilm', """
-Skyfall
 Casino Royale
-Goldfinger
-GoldenEye|golden eye
+Skyfall
 No Time to Die
 Spectre
-Dr. No|doctor no
+GoldenEye|golden eye
 Quantum of Solace
 Die Another Day
-From Russia with Love
-Tomorrow Never Dies
+Dr. No|doctor no
+Goldfinger
 The World Is Not Enough|world is not enough
-Thunderball
-Diamonds Are Forever
-Live and Let Die
-Moonraker
-The Spy Who Loved Me|spy who loved me
-You Only Live Twice
+Tomorrow Never Dies
 Octopussy
-For Your Eyes Only
-A View to a Kill|view to a kill
-The Man with the Golden Gun|man with the golden gun
-Licence to Kill|license to kill
-The Living Daylights|living daylights
-On Her Majesty's Secret Service|on her majestys secret service
+The Spy Who Loved Me|spy who loved me
 Never Say Never Again
+For Your Eyes Only
+Moonraker
+From Russia with Love
+Live and Let Die
+Licence to Kill|license to kill
+The Man with the Golden Gun|man with the golden gun
+Thunderball
+A View to a Kill|view to a kill
+Diamonds Are Forever
+You Only Live Twice
+On Her Majesty's Secret Service|on her majestys secret service
+The Living Daylights|living daylights
 """, ['Name a James Bond movie'], POP)
 simple('toolbrand', """
 DeWalt

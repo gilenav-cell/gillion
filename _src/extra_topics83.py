@@ -1,234 +1,234 @@
 # Batch 83 (28 Dec): Rare round 50, the last round of the bank. Lists run from the most obvious answer to the rarest. _rare_turn comes from extra_topics38.py.
 _rare_turn('Name a superhero movie', POP, 'superheromovie', """
+The Batman
+Avengers: Endgame|endgame
+The Dark Knight|dark knight
+Superman
 The Avengers|avengers
 Iron Man
-The Dark Knight|dark knight
-Black Panther
-Spider-Man|spiderman
-Avengers: Endgame|endgame
-Batman
-Superman
-Wonder Woman
-Guardians of the Galaxy
-Deadpool
-Captain America: The First Avenger|captain america
-Thor
-Avengers: Infinity War|infinity war
 Spider-Man: No Way Home|no way home
 Batman Begins
-The Incredibles|incredibles
-Man of Steel
-Logan
-Joker
-Spider-Man: Into the Spider-Verse|into the spider-verse|spider verse|into the spiderverse
-Doctor Strange|dr strange
-Ant-Man|ant man
-Aquaman
-Black Widow
-Captain Marvel
-Thor: Ragnarok|ragnarok
-Captain America: The Winter Soldier|winter soldier
-Captain America: Civil War|civil war
-X-Men|x men
-The Batman
+Avengers: Infinity War|infinity war
+Spider-Man|spiderman
 Deadpool & Wolverine|deadpool and wolverine
-Spider-Man 2
 The Dark Knight Rises|dark knight rises
-Justice League
-Batman v Superman|batman vs superman|batman v superman dawn of justice
-Suicide Squad
-Shazam!|shazam
-Venom
-The Amazing Spider-Man|amazing spider-man
-Spider-Man: Homecoming|homecoming
-Spider-Man: Far From Home|far from home
-Iron Man 2
-Iron Man 3
-Avengers: Age of Ultron|age of ultron
-Guardians of the Galaxy Vol. 2|guardians 2|guardians of the galaxy 2
-Guardians of the Galaxy Vol. 3|guardians 3|guardians of the galaxy 3
-Shang-Chi|shang chi|shang-chi and the legend of the ten rings
-Eternals
-Black Panther: Wakanda Forever|wakanda forever
-Thor: Love and Thunder|love and thunder
-Thor: The Dark World|dark world
+Spider-Man: Into the Spider-Verse|into the spider-verse|spider verse|into the spiderverse
+Black Panther
+Batman
+Guardians of the Galaxy
+X-Men|x men
+Joker
+Black Widow
 Doctor Strange in the Multiverse of Madness|multiverse of madness
-Ant-Man and the Wasp
+Shang-Chi|shang chi|shang-chi and the legend of the ten rings
+Logan
+Captain America: Civil War|civil war
+Avengers: Age of Ultron|age of ultron
+Man of Steel
+Captain America: The First Avenger|captain america
+Black Panther: Wakanda Forever|wakanda forever
+Spider-Man: Homecoming|homecoming
 The Marvels|marvels
-The Incredible Hulk|incredible hulk
-Hulk
-Fantastic Four|the fantastic four first steps|fantastic 4
-X2|x2 x-men united|x-men 2
-X-Men: Days of Future Past|days of future past
-X-Men: First Class|first class
-The Wolverine|wolverine|x-men origins wolverine
-Deadpool 2
-Spider-Man 3
-Spider-Man: Across the Spider-Verse|across the spider-verse
-Batman Returns
-Batman Forever
-Batman & Robin|batman and robin
-Superman II|superman 2
-Superman III|superman 3
-Superman IV: The Quest for Peace|superman 4
-Superman Returns
+Eternals
+Guardians of the Galaxy Vol. 3|guardians 3|guardians of the galaxy 3
+Thor: Love and Thunder|love and thunder
+The Incredibles|incredibles
 Superman (2025)|james gunn superman
+Spider-Man: Across the Spider-Verse|across the spider-verse
+Captain Marvel
+Thor
+Spider-Man: Far From Home|far from home
+Batman v Superman|batman vs superman|batman v superman dawn of justice
+X-Men: Days of Future Past|days of future past
+X2|x2 x-men united|x-men 2
+Deadpool
+Thor: Ragnarok|ragnarok
+Spider-Man 2
+Captain America: The Winter Soldier|winter soldier
 The Suicide Squad
-Birds of Prey
-Wonder Woman 1984
-Aquaman and the Lost Kingdom|aquaman 2
-The Flash|flash
-Spider-Man 1977|the amazing spider-man (1977)
-Batman Beyond: Return of the Joker|return of the joker
-Superman and the Mole Men
-Superman/Batman: Public Enemies
-Batman: The Dark Knight Returns
-Batman: The Killing Joke|the killing joke
-Batman: Under the Red Hood|under the red hood
-Batman: Mask of the Phantasm|mask of the phantasm
-Batman: The Movie|batman 1966
-Black Adam
+X-Men: First Class|first class
+Doctor Strange|dr strange
+Suicide Squad
+Justice League
+The Incredible Hulk|incredible hulk
+Batman Forever
+The Amazing Spider-Man|amazing spider-man
+Spider-Man 3
+Iron Man 2
 Joker: Folie a Deux|joker 2|folie à deux
-Blue Beetle
-Ant-Man and the Wasp: Quantumania|quantumania
-Green Lantern
-Watchmen
-Kick-Ass|kick ass
-Hancock
-X-Men: Apocalypse|apocalypse
+Aquaman
+Shazam!|shazam
+Thunderbolts|thunderbolts*
+Ant-Man|ant man
+Wonder Woman
 X-Men: The Last Stand|the last stand|x-men 3
-Unbreakable
-Justice League: The Flashpoint Paradox|flashpoint paradox
+Iron Man 3
+Batman & Robin|batman and robin
+Batman Returns
+The Wolverine|wolverine|x-men origins wolverine
+Captain America: Brave New World|brave new world
+Fantastic Four|the fantastic four first steps|fantastic 4
+Venom
+Ant-Man and the Wasp: Quantumania|quantumania
+Supergirl
+X-Men: Apocalypse|apocalypse
+Guardians of the Galaxy Vol. 2|guardians 2|guardians of the galaxy 2
+Watchmen
+Thor: The Dark World|dark world
+The Flash|flash
+Black Adam
+Deadpool 2
+Spider-Man 1977|the amazing spider-man (1977)
 Glass
-Shazam! Fury of the Gods|fury of the gods
+Hulk
+Ant-Man and the Wasp
+Superman Returns
+Madame Web
+Aquaman and the Lost Kingdom|aquaman 2
 Venom: The Last Dance|the last dance
-The Amazing Spider-Man 2|amazing spider-man 2
-Chronicle
-The Incredibles 2|incredibles 2
+Hancock
+Wonder Woman 1984
+Dark Phoenix
+Unbreakable
 Big Hero 6
-Megamind
-The Lego Batman Movie|lego batman
-Teen Titans Go! To the Movies|teen titans go
-Sky High
+The Crow|crow
+Kraven the Hunter|kraven
+Split
+The Amazing Spider-Man 2|amazing spider-man 2
+Birds of Prey
 The Mask|mask
+Constantine
+V for Vendetta
+Kick-Ass|kick ass
+The Punisher|punisher
+Blue Beetle
+The Incredibles 2|incredibles 2
+Zack Snyder's Justice League|snyder cut
 Blade
-Hellboy
+Chronicle
 Daredevil
+Megamind
+The New Mutants|new mutants
+Fant4stic|fantastic four 2015
+Green Lantern
+Shazam! Fury of the Gods|fury of the gods
+Ghost Rider
+Superman II|superman 2
+The Lego Batman Movie|lego batman
+Superman III|superman 3
+Morbius
+Sky High
+Superman IV: The Quest for Peace|superman 4
+Super
+Batman: The Movie|batman 1966
+Batman: Mask of the Phantasm|mask of the phantasm
+Venom: Let There Be Carnage|let there be carnage
+Hellboy
+Brightburn
+Spawn
+Batman: Under the Red Hood|under the red hood
+Batman: The Dark Knight Returns
+Batman Beyond: Return of the Joker|return of the joker
+The Rocketeer|rocketeer
+Mystery Men
+Batman: The Killing Joke|the killing joke
+Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
+Punisher: War Zone
 Elektra
 Catwoman
-Ghost Rider
-The Punisher|punisher
-Spawn
-The Crow|crow
 Darkman
-The Rocketeer|rocketeer
-The Shadow|shadow
-Mystery Men
-Thunderbolts|thunderbolts*
-Captain America: Brave New World|brave new world
-Morbius
-Madame Web
-Kraven the Hunter|kraven
-Venom: Let There Be Carnage|let there be carnage
-Zack Snyder's Justice League|snyder cut
-My Super Ex-Girlfriend
-Super
-Brightburn
-The New Mutants|new mutants
-Dark Phoenix
-Jonah Hex
-Steel
-Supergirl
-Swamp Thing
-V for Vendetta
-Constantine
-DC League of Super-Pets|super pets
-Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
-Fant4stic|fantastic four 2015
-Ghost Rider: Spirit of Vengeance
-Punisher: War Zone
-Blade II|blade 2
-Blade: Trinity|blade trinity
-Howard the Duck
-Split
-Kick-Ass 2
-Defendor
-The Phantom|phantom
 Dick Tracy
+Justice League: The Flashpoint Paradox|flashpoint paradox
+Superman/Batman: Public Enemies
+Ghost Rider: Spirit of Vengeance
+Blade: Trinity|blade trinity
+Blade II|blade 2
+Teen Titans Go! To the Movies|teen titans go
+Howard the Duck
 Flash Gordon
-Condorman
-The Toxic Avenger|toxic avenger
-Hellboy II: The Golden Army|hellboy 2
-The Green Hornet|green hornet
-The Spirit|spirit
-Zoom
-Superhero Movie
-Blankman
-The Meteor Man|meteor man
-Captain Underpants: The First Epic Movie|captain underpants
+Superman and the Mole Men
+Dredd
 Teenage Mutant Ninja Turtles|tmnt
+The League of Extraordinary Gentlemen|league of extraordinary gentlemen
+The Old Guard|old guard
 Teenage Mutant Ninja Turtles: Mutant Mayhem|mutant mayhem
 Power Rangers
-Mighty Morphin Power Rangers: The Movie
-The Powerpuff Girls Movie|powerpuff girls movie
-Sharkboy and Lavagirl|the adventures of sharkboy and lavagirl
-We Can Be Heroes
-Thunder Force
-Secret Headquarters
-Samaritan
-Project Power
-The Old Guard|old guard
-Bloodshot
-Fast Color
-Freaks
-Code 8
-Push
 Jumper
-I Am Number Four
-Max Steel
+Sharkboy and Lavagirl|the adventures of sharkboy and lavagirl
+The Shadow|shadow
+Jonah Hex
+Hellboy II: The Golden Army|hellboy 2
+Superhero Movie
+The Toxic Avenger|toxic avenger
+Kick-Ass 2
+DC League of Super-Pets|super pets
 Bolt
-Up, Up and Away|up up and away
-Underdog
-Krrish
+We Can Be Heroes
+My Super Ex-Girlfriend
+Swamp Thing
+The Green Hornet|green hornet
 Ra.One
+Freaks
+The Phantom|phantom
+Steel
+I Am Number Four
+Captain Underpants: The First Epic Movie|captain underpants
+Mighty Morphin Power Rangers: The Movie
+Bloodshot
+Zoom
+Krrish
+The Spirit|spirit
+Samaritan
+Push
+Son of the Mask
 Minnal Murali
-My Hero Academia: Two Heroes|my hero academia
-All-Star Superman
+The Powerpuff Girls Movie|powerpuff girls movie
+The Meteor Man|meteor man
+Judge Dredd
+Secret Headquarters
+Tank Girl
+Blankman
+Project Power
 Hulk Vs.|hulk vs
+Defendor
+Condorman
+Thunder Force
+Code 8
+Underdog
 Captain America 1990|captain america (1990)
 The Fantastic Four 1994|roger corman's fantastic four
-Nick Fury: Agent of S.H.I.E.L.D.|nick fury agent of shield
-Generation X
-Man-Thing|man thing
-The Return of Swamp Thing|return of swamp thing
+Max Steel
+My Hero Academia: Two Heroes|my hero academia
 Barb Wire
-Tank Girl
-Judge Dredd
-Dredd
-The League of Extraordinary Gentlemen|league of extraordinary gentlemen
-Son of the Mask
+Nick Fury: Agent of S.H.I.E.L.D.|nick fury agent of shield
+All-Star Superman
+Sky Captain and the World of Tomorrow|sky captain
+Up, Up and Away|up up and away
+Fast Color
+Man-Thing|man thing
+Generation X
+The Return of Swamp Thing|return of swamp thing
+The Trial of the Incredible Hulk
 The Specials|specials
+Guardians|zashchitniki
+Danger: Diabolik|diabolik
+The Incredible Hulk Returns
+Psychokinesis
 Sgt. Kabukiman N.y.p.d.|sgt kabukiman
-The Return of Captain Invincible|captain invincible
 Hero at Large
+Turbo Kid
+The Death of the Incredible Hulk
+Doc Savage: the Man of Bronze|doc savage
+The Return of Captain Invincible|captain invincible
+Infra-Man|infra man
+Antboy
 Pumaman|the pumaman
 Supersonic Man
-Infra-Man|infra man
-Danger: Diabolik|diabolik
-Doc Savage: the Man of Bronze|doc savage
-Sky Captain and the World of Tomorrow|sky captain
-Turbo Kid
-Guardians|zashchitniki
-Psychokinesis
-Rendel
-Antboy
-The Incredible Hulk Returns
-The Trial of the Incredible Hulk
-The Death of the Incredible Hulk
-Dr. Strange 1978|dr. strange (1978)
-American Hero|the greatest american hero
-Black Scorpion
 M.a.n.t.i.s.|mantis
+Dr. Strange 1978|dr. strange (1978)
+Rendel
+Black Scorpion
+American Hero|the greatest american hero
 Lightspeed
 """, """
 Star Wars
