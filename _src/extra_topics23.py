@@ -347,60 +347,60 @@ Unicorn cake
 Graduation Cake
 """, ['Name a kind of cake'], FOOD)
 simple('africa', """
-Egypt
 South Africa
-Nigeria
-Kenya
+Egypt
 Morocco
+Nigeria
 Ethiopia
-Ghana
 Madagascar
-Uganda
-Zimbabwe
-Tanzania
-Somalia
-Algeria
-Libya
-Sudan
 Democratic Republic of the Congo|congo|drc|dr congo|zaire|democratic republic of congo
+Algeria
+Ghana
+Tanzania
+Zimbabwe
+Uganda
+Libya
+Somalia
+Kenya
+Sudan
 Rwanda
-Senegal
 Tunisia
-Cameroon
-Ivory Coast|cote divoire|côte d'ivoire
-Angola
-Mozambique
-Zambia
-Botswana
-Namibia
-Mali
-Niger
-Chad
-Liberia
-Sierra Leone
-South Sudan
-Republic of the Congo|congo brazzaville|republic of congo
-Gabon
-Togo
-Benin
 Burkina Faso
-Guinea
-Malawi
-Burundi
-Eritrea
-Djibouti
-Mauritania
-The Gambia|gambia
-Guinea-Bissau|guinea bissau
-Equatorial Guinea
-Central African Republic|car
-Lesotho
-Eswatini|swaziland
+Namibia
+Senegal
+Ivory Coast|cote divoire|côte d'ivoire
+Liberia
 Mauritius
-Seychelles
+Cameroon
+Angola
+Eritrea
+Eswatini|swaziland
+Botswana
 Cape Verde|cabo verde
-Comoros
+South Sudan
+Niger
+Mozambique
+Mali
+Zambia
+Sierra Leone
+Seychelles
+Mauritania
+Chad
+Benin
+Equatorial Guinea
+Gabon
+The Gambia|gambia
+Republic of the Congo|congo brazzaville|republic of congo
+Guinea
+Burundi
+Djibouti
+Malawi
+Togo
+Lesotho
+Central African Republic|car
+Guinea-Bissau|guinea bissau
 São Tomé and Príncipe|sao tome and principe|sao tome
+Comoros
 """, ['Name an African country'], MIX)
 simple('scotus', """
 Clarence Thomas|thomas

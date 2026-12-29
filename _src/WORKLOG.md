@@ -1473,3 +1473,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 282 shipped (29 Dec ~7:25pm ET)
 - TV done (blend): reality gameshow(no prefer-exact; explicit bare fixes) hboshow adultcartoon nick cndisney. Remaining TV: netflix.
 - NEXT: netflix; SONGS beatles swiftsong mjbeyonce karaoke xmassong disneysong onehit (--hints song,single --blend); rockband (--hints band,group); franchise; PLACES river island lake mtn italy africa asia europe natpark worldlandmark museum castle bridge stadium; ANIMALS bird insect sea dino dog catbreed zoo reptile; broadway videogame boardgame podcast.
+
+## Build 283 shipped (29 Dec ~7:45pm ET)
+- Songs done (blend, --hints song,single --share + artist fixes): beatles swiftsong mjbeyonce xmassong disneysong. Album tracks without their own page stay unresolved (hand slot). Song lists are the weakest fit for page views; the blend keeps them sane.
+- NEXT: karaoke onehit netflix rockband(--hints band,group) franchise; PLACES river island lake mtn italy africa asia europe natpark worldlandmark museum castle bridge stadium; ANIMALS bird insect sea dino dog catbreed zoo reptile; broadway videogame boardgame podcast.

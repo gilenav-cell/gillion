@@ -1920,201 +1920,201 @@ Garden bench
 Sun lounger
 """, ['Name a piece of furniture'], MIX)
 simple('river', """
+Missouri
+Ohio
+Colorado
 Mississippi
 Nile
-Amazon
-Colorado
-Missouri
-Hudson
-Thames
-Ohio
-Rio Grande
-Potomac
-James
-Seine
 Danube
+Amazon
 Ganges
-Yangtze
-Columbia
-Tennessee
-Rhine
-Jordan
-Congo
-Yukon
-Snake
+Thames
 Arkansas
+Rhine
+Hudson
+Rio Grande
+Yukon
+Yangtze
 Red
-Delaware
-Mekong
-Euphrates
-Tigris
+Columbia
+Seine
+Congo
 Volga
-Niger
-Zambezi
-Yellow|huang he
+Jordan
+Potomac
+Euphrates
 Indus
+Yellow|huang he
+Mekong
+York
+Snake
 St. Lawrence|saint lawrence
+Tigris
+Illinois
+Zambezi
+Kentucky
+Niger
 Susquehanna
-Shenandoah
-Rappahannock
-Savannah
-Chattahoochee
-Sacramento
-Platte
-Cumberland
-Brazos
-Allegheny
-Connecticut
-Charles
+Tennessee
+Delaware
+Elbe
 Tiber
 Po
-Loire
-Elbe
-Orinoco
-Murray
-Mackenzie
-Appomattox
-York
-Chickahominy
-Pamunkey
-Mattaponi
-Rivanna
-Roanoke
-New River|new
 Dan
-Elizabeth
-Anacostia
-Niagara
-Schuylkill
-Suwannee|swanee
-Willamette
-Yellowstone
-Illinois
-Avon
-Chicago
-Cuyahoga
-Wabash
-Kentucky
-Pecos
-Nansemond
-Clinch
-Holston
-Maury
-Cowpasture
-Patapsco
-Patuxent
-Monongahela
-Kanawha
-Greenbrier
-Gauley
-Cape Fear
-Neuse
-Yadkin
-French Broad
-Catawba
-Santee
-Cooper
-Ashley
-St. Johns|saint johns
-Kissimmee
-Apalachicola
-Alabama
-Tombigbee
-Pearl
-Yazoo
-Sabine
-Trinity
-Guadalupe
-San Antonio
-Nueces
-Canadian
-Cimarron
-Kansas|kaw
-Republican
-Niobrara
-Minnesota
+Orinoco
+Chattahoochee
+James
 Wisconsin
-Des Moines
-Iowa
-Rock
-Fox
+Mackenzie
 Detroit
-St. Clair
-Genesee
-Mohawk
-East River
+San Antonio
+Loire
+Fox
+Murray
+Brazos
+Chicago
+Avon
+Connecticut
+Des Moines
+Cumberland
+Shenandoah
+Charles
+Schuylkill
+Allegheny
+Platte
 Harlem
-Housatonic
-Merrimack
-Kennebec
-Penobscot
-St. Croix
-Green
-Gila
-Salt
-Humboldt
-Truckee
-American
-Russian
-Klamath
-Rogue
-Deschutes
-Spokane
-Yakima
-Skagit
-Fraser
-Bow
-Athabasca
-Peace
-Saskatchewan
+Cuyahoga
+Sacramento
+New River|new
 Ottawa
-Bighorn
-Powder
-Madison
-Gallatin
-Jefferson
-Salmon
-Clearwater
-Boise
+Spokane
+Wabash
+Savannah
+Green
+St. Croix
+Canadian
+Sabine
+Kissimmee
 Bear
-Severn
-Clyde
-Shannon
-Liffey
+Niagara
+Monongahela
+Willamette
+Rappahannock
+Yellowstone
+Pamunkey
+Pearl
+Bighorn
+East River
+Pecos
+Suwannee|swanee
+St. Johns|saint johns
+Cape Fear
 Rhône|rhone
-Garonne
-Douro
-Tagus
-Ebro
-Arno
-Vistula
-Oder
-Dnieper
-Don
-Ural
-Ob
-Yenisei
-Lena
-Amur
+French Broad
+Severn
 Brahmaputra
-Irrawaddy
-Chao Phraya
-Han
-Yalu
-Darling
-Limpopo
-Orange
-Senegal
-Paraná|parana
-Paraguay
-Uruguay
-Magdalena
-Madeira
-Rio Negro
-Xingu
-The River Styx|styx|river styx
-The River Kwai|kwai|river kwai
+Trinity
+Truckee
+Vistula
+Anacostia
+Dnieper
+Roanoke
+Kanawha
+Douro
+Elizabeth
+Mattaponi
+Fraser
+Penobscot
+Nueces
 Rubicon
+Amur
+Neuse
+Yenisei
+Guadalupe
+Tagus
+Rock
+Salt
+St. Clair
+Chickahominy
+Appomattox
+Ebro
+Patapsco
+Catawba
+Don
+Ob
+Gila
+Rivanna
+Apalachicola
+Clinch
+Oder
+Patuxent
+Limpopo
+Mohawk
+Kansas|kaw
+Minnesota
+Paraná|parana
+Holston
+Nansemond
+Shannon
+Russian
+Lena
+Clyde
+Merrimack
+Santee
+Alabama
+Han
+Ural
+Tombigbee
+Ashley
+Housatonic
+Yazoo
+Cooper
+Yadkin
+Genesee
+Klamath
+Kennebec
+Yalu
+Bow
+American
+Cowpasture
+Maury
+Gauley
+Irrawaddy
+Greenbrier
+Liffey
+Chao Phraya
+Madison
+Republican
+Arno
+Humboldt
+Cimarron
+Rogue
+Garonne
+Salmon
+Peace
+Orange
+Saskatchewan
+Deschutes
+Niobrara
+Iowa
+Rio Negro
+Athabasca
+Powder
+Yakima
+Magdalena
+Senegal
+Skagit
+Paraguay
+Darling
+Jefferson
+Gallatin
+Boise
+Clearwater
+Uruguay
+Madeira
+Xingu
+The River Kwai|kwai|river kwai
+The River Styx|styx|river styx
 """, ['Name a river'], GEO)
 simple('got', """
 Jon Snow|jon|aegon
@@ -3036,247 +3036,247 @@ Book strap
 """, ['Name a school supply'], MIX)
 simple('island', """
 Hawaii|big island
-Maui
-Cuba
-Jamaica
 Puerto Rico
-Manhattan
-Long Island
-Bahamas
-Bermuda
-Iceland
+Cuba
 Ireland
-Oahu
-Kauai
-Sicily
-Bali
+Iceland
+Bahamas
+Jamaica
 Madagascar
-Great Britain|britain|england|scotland|wales
 Greenland
+Manhattan
 Fiji
-Tahiti
-Bora Bora
-Santorini
-Mykonos
-Ibiza
-Crete
+Bermuda
+Singapore
+Taiwan
+Bali
+Sri Lanka
+Malta
+Sicily
+Cyprus
 Guam
 Aruba
-Barbados
-Key West
-Nantucket
-Martha's Vineyard|marthas vineyard
-Hilton Head
-Alcatraz
-Catalina|santa catalina
-Staten Island
-Galapagos|galapagos islands
-Easter Island
-Tasmania
-Sri Lanka
-Java
-Sumatra
-Borneo
-Taiwan
-Singapore
-Malta
-Cyprus
-Sardinia
-Corsica
-Mallorca|majorca
-Capri
-Zanzibar
-Cayman Islands|grand cayman|caymans
-Turks and Caicos|providenciales
-Virgin Islands|us virgin islands|usvi|british virgin islands|bvi
-St. Thomas|st thomas
-St. Martin|sint maarten|st maarten|saint martin
 Curacao
+Barbados
+Great Britain|britain|england|scotland|wales
+Crete
+Easter Island
+Long Island
 Canary Islands|canaries
-Florida Keys|the keys|keys
+Sardinia
+Maldives
+Tasmania
+Corsica
+Zanzibar
+Seychelles
+Galapagos|galapagos islands
+Tahiti
+Martha's Vineyard|marthas vineyard
+Borneo
+Mallorca|majorca
+Ibiza
+Isle of Man
+Cayman Islands|grand cayman|caymans
+Santorini
+Staten Island
+Turks and Caicos|providenciales
+Oahu
+Faroe Islands|faroes
+Newfoundland
+Java
+Bora Bora
+Alcatraz
+Maui
+Cape Verde
+St. Lucia|saint lucia
+Kauai
+Jersey
 Outer Banks|obx
-Coney Island
+Nantucket
+Svalbard
+Key West
 Rikers Island|rikers
-Belle Isle
-Padre Island|south padre
-Parris Island
+Catalina|santa catalina
+Azores
+Sumatra
+Falkland Islands|falklands
+St. Martin|sint maarten|st maarten|saint martin
+Shetland
+Little St. James|little saint james|epstein island
+Madeira
+Tristan da Cunha
+Tenerife
+Mykonos
+Prince Edward Island|pei
+Isle of Wight
+Okinawa
+Hispaniola
+St. Helena|st helena
+Coney Island
+Capri
+Antigua
+Florida Keys|the keys|keys
+Guernsey
+St. Thomas|st thomas
+Corfu
+Rhodes
+Nauru
+Kiribati
+Grenada
+Orkney
+Pitcairn
+Mauritius
 Galveston
-Sanibel
+Vanuatu
+Hilton Head
+Mackinac|mackinac island
+Samoa
+Guadeloupe
+Montserrat
+Palau
+Vancouver Island
+Ellis Island
+Dominica
+New Caledonia
+Martinique
+Lanai
+Tonga
+Tuvalu
+Skye|isle of skye
+Virgin Islands|us virgin islands|usvi|british virgin islands|bvi
+St. Vincent|st vincent
+Bahrain
+American Samoa
+Fire Island
+Anguilla
+Ascension
+Trinidad
+Australia
+Midway
+Japan
+Lesbos
+New Zealand
+Solomon Islands
+Block Island
+Molokai
+St. Barts|saint barthelemy|st barths
+Elba
+Cozumel
+Hokkaido
+Saipan
+Reunion
+South Georgia
+Phuket
+Menorca|minorca
+New Guinea|papua new guinea
+Bonaire
+Tierra del Fuego
+Jekyll Island|jekyll
+Gotland
+Niihau
+Lanzarote
+Gran Canaria
+Norfolk Island
+Ischia
+Ocracoke
+Roatan
+Gozo
+Roanoke Island
+Parris Island
+Naxos
+Hatteras
 Marco Island
+Kos
+St. Croix|st croix
+Kodiak
+Comoros
+Zakynthos|zante
+Fuerteventura
+Wake Island
+Socotra
+Jeju
+St. Kitts|st kitts
+Sanibel
+Padre Island|south padre
+Tangier Island|tangier
+Assateague
 Tybee Island|tybee
 Kiawah
-Jekyll Island|jekyll
-Block Island
-Fire Island
-Hatteras
-Ocracoke
-Tangier Island|tangier
-Maldives
-Seychelles
-St. Lucia|saint lucia
-Antigua
-Trinidad
-Hispaniola
-Cozumel
-Okinawa
-Newfoundland
-Vancouver Island
-Prince Edward Island|pei
-Chincoteague
-Assateague
-Roanoke Island
-Mackinac|mackinac island
-Kodiak
-Ellis Island
-Molokai
-Lanai
-Phuket
-Rhodes
-Corfu
-Tenerife
-Isle of Man
-Isle of Wight
-Little St. James|little saint james|epstein island
-Skye|isle of skye
-Orkney
-Shetland
-Jersey
-Guernsey
-Faroe Islands|faroes
-Svalbard
-Gotland
-Elba
-Ischia
-Lampedusa
-Naxos
-Paros
-Zakynthos|zante
-Kos
-Lesbos
-Menorca|minorca
-Formentera
-Gran Canaria
-Lanzarote
-Fuerteventura
-Madeira
-Azores
-Cape Verde
-Hvar
-Gozo
-St. Helena|st helena
-Ascension
-Tristan da Cunha
-Falkland Islands|falklands
-South Georgia
-Tierra del Fuego
-Roatan
-Ambergris Caye
-Isla Mujeres
-Holbox
-Vieques
-Culebra
-St. John|st john
-St. Croix|st croix
-Tortola
-Virgin Gorda
-Anguilla
-St. Barts|saint barthelemy|st barths
-St. Kitts|st kitts
-Nevis
-Montserrat
-Guadeloupe
-Martinique
-Dominica
-Grenada
-St. Vincent|st vincent
-Tobago
-Bonaire
-Exuma
-Eleuthera
-Bimini
-Niihau
-Midway
-Wake Island
-Saipan
-Palau
-Tonga
-Samoa
-American Samoa
-Tuvalu
-Kiribati
-Nauru
-Vanuatu
-New Caledonia
-Solomon Islands
-New Guinea|papua new guinea
-Moorea
-Rarotonga|cook islands
-Pitcairn
-Norfolk Island
-Kangaroo Island
-Fraser Island|k gari
-Honshu
-Hokkaido
+Treasure Island
 Kyushu
-Shikoku
-Jeju
+Belle Isle
+Honshu
 Hainan
-Hong Kong Island|hong kong
-Luzon
-Mindanao
-Cebu
-Boracay
-Palawan
-Sulawesi
-Lombok
-Komodo
-Timor
-Langkawi
-Penang
-Koh Samui|samui
-Koh Phi Phi|phi phi
-Andaman Islands|andamans
-Socotra
-Bahrain
-Mauritius
-Reunion
-Comoros
-Sao Tome
+Lampedusa
+Chincoteague
+Channel Islands
 Sakhalin
-Baffin Island|baffin
-Ellesmere Island|ellesmere
-Victoria Island
-Cape Breton
+Paros
+Bimini
+Nevis
+Mindanao
 Aleutian Islands|aleutians
-Whidbey Island|whidbey
+Isla Mujeres
+Penang
+Formentera
+Cebu
+Shikoku
+Hvar
+Sulawesi
+Tobago
+Luzon
+Andaman Islands|andamans
+Tortola
+Palawan
+Exuma
+Vieques
+Langkawi
+Hong Kong Island|hong kong
+Roosevelt Island
+Holbox
+Baffin Island|baffin
+Moorea
+Ambergris Caye
+Koh Samui|samui
+Boracay
+Rarotonga|cook islands
+Eleuthera
+St. John|st john
+Timor
+Virgin Gorda
+Lombok
+Culebra
+Cape Breton
+Komodo
+Fraser Island|k gari
+Ellesmere Island|ellesmere
+Kangaroo Island
 San Juan Islands|san juan island|orcas island
 Bainbridge Island|bainbridge
-Angel Island|angel
-Treasure Island
-Coronado
-Channel Islands
-Captiva
-Amelia Island
-Anna Maria Island|anna maria
-Key Largo
-Islamorada
+Whidbey Island|whidbey
 Dry Tortugas
-St. Simons Island|st simons
-Isle of Palms
-Bald Head Island|bald head
-Smith Island
-Kent Island
-Shelter Island
-Roosevelt Island
+Anna Maria Island|anna maria
+Sao Tome
+Koh Phi Phi|phi phi
+Victoria Island
 Governors Island
+Islamorada
+Key Largo
 Liberty Island
+Bald Head Island|bald head
+Angel Island|angel
+St. Simons Island|st simons
+Amelia Island
+Shelter Island
 Mount Desert Island
-Put-in-Bay|south bass island|put in bay
-Brown's Island|browns island
+Coronado
+Captiva
+Isle of Palms
+Kent Island
 Mayo Island
-Australia
-New Zealand
-Japan
+Put-in-Bay|south bass island|put in bay
+Smith Island
+Brown's Island|browns island
 """, ['Name an island'], GEO)
 simple('mario', """
 Mario
@@ -5304,169 +5304,169 @@ Dozen
 Day|days
 """, ['Name a unit of measurement'], SCI)
 simple('lake', """
-Lake Michigan|michigan
 Lake Superior|superior
-Lake Erie|erie
 Lake Tahoe|tahoe
-Lake Huron|huron
 Lake Ontario|ontario
-Great Salt Lake|salt lake
+Lake Michigan|michigan
 Loch Ness
-Lake Victoria|victoria
-Lake Champlain|champlain
-Lake Okeechobee|okeechobee
-Lake Powell|powell
-Lake Mead|mead
-Crater Lake
-Lake Geneva|geneva
-Lake Como|como
-Lake Titicaca|titicaca
-Lake Baikal|baikal
 Caspian Sea|caspian
+Lake Baikal|baikal
+Lake Erie|erie
 Dead Sea
+Lake Como|como
+Lake Victoria|victoria
+Great Salt Lake|salt lake
+Crater Lake
+Lake Powell|powell
+Lake Titicaca|titicaca
 Lake Placid|placid
-Lake George
+Lake Mead|mead
+Lake Huron|huron
+Lake Okeechobee|okeechobee
+Lake Champlain|champlain
 Lake Lanier|lanier
-Smith Mountain Lake|smith mountain
-Lake Anna|anna
-Lake Havasu|havasu
-Lake Pontchartrain|pontchartrain
 Lake Tanganyika|tanganyika
-Lake Winnipesaukee|winnipesaukee
+Lake Geneva|geneva
 Lake of the Ozarks|ozarks
-Lake Norman|norman
-Lake Travis|travis
-Flathead Lake|flathead
-Yellowstone Lake
-Lake Louise|louise
-Lake Gaston|gaston
-Lake Winnipeg|winnipeg
-Great Bear Lake
+Lake Pontchartrain|pontchartrain
 Great Slave Lake
-Seneca Lake|seneca
-Cayuga Lake|cayuga
-Lake Chelan|chelan
-Lake Malawi|malawi
-Lake Nicaragua|nicaragua
 Lake Garda|garda
-Lake Lucerne|lucerne
+Lake George
+Lake Havasu|havasu
+Lake Malawi|malawi
+Lake Winnipesaukee|winnipesaukee
+Lake Norman|norman
+Great Bear Lake
+Flathead Lake|flathead
+Lake Winnipeg|winnipeg
+Smith Mountain Lake|smith mountain
+The Finger Lakes|finger lakes
+Caddo Lake
 Walden Pond|walden
-Lake Texoma|texoma
-Lake Okoboji|okoboji
-Buggs Island Lake|kerr lake|buggs island
-Claytor Lake
-Lake Moomaw
-Philpott Lake
-Swift Creek Reservoir|swift creek|swift creek lake
-Lake Chesdin
-Lake Lure
+Lake Nicaragua|nicaragua
+Lake Louise|louise
+Lake Chelan|chelan
+Lake Lucerne|lucerne
+Seneca Lake|seneca
+Yellowstone Lake
+Lake Travis|travis
+Lake Anna|anna
+Salton Sea
+Lake of the Woods
+Lake St. Clair
+Lake Itasca
 Lake Jocassee
 Lake Hartwell
-Lake Murray
-Lake Marion
-Lake Wylie
-High Rock Lake
-Jordan Lake|jordan
-Falls Lake
-Deep Creek Lake
-Raystown Lake
-Lake Wallenpaupack
-Chautauqua Lake
-Oneida Lake
-The Finger Lakes|finger lakes
-Lake Sunapee
-Moosehead Lake
-Sebago Lake
-Candlewood Lake
-Lake Hopatcong
-Saratoga Lake
-Lake St. Clair
+Lake Lure
+Cayuga Lake|cayuga
 Torch Lake
-Higgins Lake
-Houghton Lake
-Lake Charlevoix
-Lake Minnetonka
-Mille Lacs
-Lake of the Woods
-Leech Lake
-Lake Itasca
-Devils Lake
-Lake Winnebago
-Lake Mendota
-Table Rock Lake
-Lake Ouachita
-Beaver Lake
-Bull Shoals Lake
-Caddo Lake
-Toledo Bend
-Lake Conroe
-Lake Lewisville
-Possum Kingdom Lake
-Lake Eufaula
-Lake Martin
-Lake Guntersville
-Reelfoot Lake
-Norris Lake
-Kentucky Lake
-Lake Barkley
-Lake Cumberland
-Dale Hollow Lake
-Lake Burton
-Lake Oconee
-Lake Allatoona
-Lake Seminole
-Lake Tohopekaliga|lake toho
-Lake Apopka
-Shasta Lake
-Mono Lake
-Big Bear Lake
-Lake Arrowhead
-Clear Lake
-Salton Sea
-Pyramid Lake
-Lake Pend Oreille
-Lake Coeur d'Alene|coeur d'alene
-Priest Lake
-Bear Lake
-Utah Lake
-Jackson Lake
-Jenny Lake
-Lake McDonald
-Lake Washington
-Lake Union
-Lake Crescent
-Diablo Lake
-Moraine Lake
-Emerald Lake
-Peyto Lake
-Lake Athabasca
-Lake Manitoba
-Lake Simcoe
-Lake Nipissing
-Lake Maracaibo
-Lake Atitlán|lake atitlan
-Lake Chapala
-Lake Windermere|windermere
-Loch Lomond
-Lake Constance
-Lake Maggiore
-Lake Bled
-Lake Balaton
-Lake Ladoga
+Lake Texoma|texoma
+Lake Gaston|gaston
+Lake Murray
 Aral Sea
+Lake Wallenpaupack
+Mono Lake
+Lake Minnetonka
+Table Rock Lake
+Raystown Lake
+Lake Marion
+Buggs Island Lake|kerr lake|buggs island
 Sea of Galilee|lake kinneret|kinneret
+Lake Winnebago
+Pyramid Lake
+Candlewood Lake
+Moosehead Lake
+Mille Lacs
+Lake Constance
 Lake Chad
-Lake Turkana
-Lake Kariba
-Lake Nasser
+Loch Lomond
 Lake Toba
-Dal Lake
-Lake Biwa
-Lake Taupo
-Lake Wakatipu
-Lake Eyre
+Lake Bled
+Chautauqua Lake
+Deep Creek Lake
+Lake Maggiore
+Lake Maracaibo
+Lake Pend Oreille
+Oneida Lake
+Lake Balaton
+Lake Windermere|windermere
+Reelfoot Lake
 Lake Vostok
+Lake Ladoga
+Lake Washington
+Possum Kingdom Lake
+Clear Lake
+Lake Hopatcong
+Sebago Lake
+Toledo Bend
+Jordan Lake|jordan
+Lake Cumberland
+Devils Lake
+Higgins Lake
+Lake Wylie
+Lake Eyre
+Lake Atitlán|lake atitlan
+Bear Lake
+Lake Turkana
+Lake Martin
+High Rock Lake
+Claytor Lake
+Lake Eufaula
+Lake Coeur d'Alene|coeur d'alene
+Lake Okoboji|okoboji
+Swift Creek Reservoir|swift creek|swift creek lake
+Philpott Lake
+Lake Oconee
+Lake Biwa
+Lake Chesdin
+Lake Moomaw
+Moraine Lake
+Beaver Lake
+Lake Nasser
+Kentucky Lake
+Norris Lake
+Lake Ouachita
+Lake Kariba
+Falls Lake
+Utah Lake
+Lake Mendota
+Leech Lake
+Big Bear Lake
+Lake Sunapee
+Lake Crescent
+Lake Chapala
+Houghton Lake
 Lake Wobegon
+Dal Lake
+Shasta Lake
+Lake Taupo
+Lake Lewisville
+Bull Shoals Lake
+Saratoga Lake
+Lake Conroe
+Lake Charlevoix
+Lake Guntersville
+Lake Simcoe
+Dale Hollow Lake
+Lake Allatoona
+Lake Athabasca
+Lake Burton
+Lake McDonald
+Lake Barkley
+Peyto Lake
+Lake Seminole
+Lake Union
+Emerald Lake
+Lake Apopka
+Jenny Lake
+Lake Tohopekaliga|lake toho
+Lake Wakatipu
+Priest Lake
+Lake Nipissing
+Jackson Lake
+Diablo Lake
+Lake Manitoba
+Lake Arrowhead
 """, ['Name a famous lake'], GEO)
 simple('stranger', """
 Eleven|el|jane

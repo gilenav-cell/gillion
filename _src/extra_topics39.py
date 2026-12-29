@@ -534,321 +534,321 @@ Balsamic|balsamic glaze
 
 _rare_turn('Name a famous mountain or mountain range', GEO, 'mtn', """
 Mount Everest|everest|mt everest
-Rocky Mountains|rockies|the rockies|rocky mountain|canadian rockies
-Alps|the alps|swiss alps
 Appalachian Mountains|appalachians|appalachian|appalachia
-Himalayas|himalaya|the himalayas
-Mount Kilimanjaro|kilimanjaro|mt kilimanjaro
 Mount Rushmore|rushmore|mt rushmore
-Mount Fuji|fuji|mt fuji
-Andes|the andes
-Blue Ridge Mountains|blue ridge|the blue ridge
-Great Smoky Mountains|smoky mountains|smokies|smoky|great smokies|the smokies
 Mount St. Helens|st helens|mount saint helens|mt st helens
-Denali (Mount McKinley)|denali|mount mckinley|mckinley|mt mckinley
+Mount Kilimanjaro|kilimanjaro|mt kilimanjaro
+Himalayas|himalaya|the himalayas
 K2
-Matterhorn|the matterhorn
-Mount Olympus|olympus|mt olympus
-Mount Rainier|rainier|mt rainier
+Rocky Mountains|rockies|the rockies|rocky mountain|canadian rockies
+Mount Fuji|fuji|mt fuji
+Denali (Mount McKinley)|denali|mount mckinley|mckinley|mt mckinley
 Mount Vesuvius|vesuvius|mt vesuvius
-Sierra Nevada|sierras|the sierras|sierra nevadas
-Pikes Peak|pike's peak
-Mount Washington|mt washington
-Mount Hood|mt hood
+Alps|the alps|swiss alps
+Mount Rainier|rainier|mt rainier
+Mount Olympus|olympus|mt olympus
+Andes|the andes
 Mount Etna|etna
-Grand Tetons|tetons|teton range|grand teton
-Cascades|cascade range|the cascades
 Ozarks|ozark mountains|the ozarks
-Catskills|catskill mountains|the catskills
-Adirondacks|adirondack mountains
-Poconos|pocono mountains|the poconos
+Matterhorn|the matterhorn
+Blue Ridge Mountains|blue ridge|the blue ridge
+Sierra Nevada|sierras|the sierras|sierra nevadas
 Mount Whitney|whitney
-Mount Shasta|shasta
-Stone Mountain
+Great Smoky Mountains|smoky mountains|smokies|smoky|great smokies|the smokies
 Mount Sinai|sinai
-Half Dome
-El Capitan
-Old Rag|old rag mountain
-Massanutten|massanutten mountain
-Shenandoah Mountain|shenandoah|shenandoah mountains|shenandoah national park
-Mount Rogers
-Mount Mitchell
-Grandfather Mountain
-Clingmans Dome|kuwohi|clingman's dome
-Peaks of Otter|sharp top
-McAfee Knob|mcafee's knob
-Alleghenies|allegheny mountains
-Black Hills
-Green Mountains
-White Mountains
-Mauna Kea
-Mauna Loa
-Kilauea
-Diamond Head
 Mont Blanc
-Pyrenees|the pyrenees
-Mount Ararat|ararat
-Berkshires
-Table Mountain
-Atlas Mountains|atlas
-Ural Mountains|urals
+Catskills|catskill mountains|the catskills
+Cascades|cascade range|the cascades
+Pikes Peak|pike's peak
+Adirondacks|adirondack mountains
 Krakatoa|krakatau
-Rock of Gibraltar|gibraltar
+Mount Washington|mt washington
+El Capitan
+Mauna Kea
+Stone Mountain
+Mount Ararat|ararat
+Mount Shasta|shasta
+Mount Hood|mt hood
+Ural Mountains|urals
 Devils Tower|devil's tower
-Mount Katahdin|katahdin
-Mount Baker
-Mount Adams
-Lookout Mountain
-Sugarloaf Mountain|sugarloaf
-Camelback Mountain|camelback
-Mammoth Mountain|mammoth
-Bear Mountain
-Cadillac Mountain
-Mount Marcy
-Mount Monadnock|monadnock
-Spruce Knob
-Mount Elbert
-Longs Peak
-Maroon Bells
-Mount Evans (Mount Blue Sky)|mount evans|mount blue sky
-Wasatch Range|wasatch
-Sangre de Cristo Mountains|sangre de cristo|sangre de cristos
-Superstition Mountains|superstitions
-Sandia Mountains|sandias|sandia peak|sandia
-San Gabriel Mountains|san gabriels
-Santa Monica Mountains
-Mount Baldy|mt baldy
-Mount Charleston
-Lassen Peak|mount lassen
-Three Sisters
-Olympic Mountains
-Brooks Range
-Alaska Range
-Mount Logan
-Mount Robson
-Laurentian Mountains|laurentians
-Mount Royal
-Cumberland Mountains|cumberland plateau|cumberlands
-Ouachita Mountains|ouachitas
-Guadalupe Peak
-Sierra Madre
-Popocatepetl
+Pyrenees|the pyrenees
+Poconos|pocono mountains|the poconos
+Mauna Loa
+Atlas Mountains|atlas
+Kilauea
+Half Dome
+Rock of Gibraltar|gibraltar
+Mount Mitchell
 Aconcagua
-Cotopaxi
-Chimborazo
-Mount Roraima|roraima
-Fitz Roy|mount fitz roy
-Torres del Paine
-Eiger
-Jungfrau
-Zugspitze
+Black Hills
 Dolomites|the dolomites
 Carpathians|carpathian mountains
-Caucasus Mountains|caucasus
-Apennines
 Scottish Highlands|highlands
-Mount Elbrus|elbrus
-Ben Nevis
-Mount Snowdon|snowdon
-Scafell Pike
-Drakensberg
-Mount Athos
-Mount Zion|zion
-Mount of Olives|mount olive
-Mount Nebo
-Mount Carmel
-Mount Hermon
-Mount Kenya
-Rwenzori Mountains|rwenzori|mountains of the moon
-Hindu Kush
-Karakoram
-Annapurna
 Kangchenjunga
-Lhotse
-Nanga Parbat
-Zagros Mountains|zagros
-Pamir Mountains|pamir|pamirs
-Mount Paektu|paektu|baekdu
-Huangshan|yellow mountain
-Mount Kinabalu|kinabalu
-Mount Pinatubo|pinatubo
-Mount Mayon|mayon
-Mount Kosciuszko|kosciuszko
-Blue Mountains
-Great Dividing Range
-Mount Cook (Aoraki)|mount cook|aoraki
-Mount Erebus|erebus
-Vinson Massif|vinson
-Puncak Jaya|carstensz pyramid
-Makalu
-Cho Oyu
-Dhaulagiri
-Manaslu
-Gasherbrum
-Broad Peak
-Shishapangma
-Ama Dablam
-Machapuchare|fishtail
-Nanda Devi
-Mount Kailash|kailash
-Tian Shan|tien shan
-Altai|altai mountains
-Kunlun
-Alborz|elburz
-Mount Damavand|damavand
-Taurus Mountains|taurus
-Mount Tabor
-Mount Parnassus|parnassus
-Pindus
+Table Mountain
+Diamond Head
+Ben Nevis
+Mount Elbrus|elbrus
+Annapurna
+Mount Athos
+Clingmans Dome|kuwohi|clingman's dome
+Chimborazo
 Balkans|balkan mountains
-Rila
-Tatras|tatra mountains
-Sudetes
-Harz
+Mount Kailash|kailash
+Three Sisters
+Grand Tetons|tetons|teton range|grand teton
+Caucasus Mountains|caucasus
+Karakoram
+Hindu Kush
+Nanga Parbat
+Mount Baker
+Mount Elbert
+Alleghenies|allegheny mountains
+Mount Logan
+Berkshires
+Mount Zion|zion
+Mount Snowdon|snowdon
+Eiger
+Mount Katahdin|katahdin
+Scafell Pike
 Black Forest
-Vosges
-Jura
-Massif Central
-Mönch|monch
-Grossglockner
-Monte Rosa
-Gran Paradiso
-Mont Ventoux|ventoux
-Alpe d'Huez
-Teide|mount teide
-Mulhacén|mulhacen
-Picos de Europa
-Serra Da Estrela
-Galdhøpiggen|galdhopiggen
-Kebnekaise
-Trollveggen
-Hekla
-Eyjafjallajökull|eyjafjallajokull
-Mount Stromboli|stromboli
-Mount Tambora|tambora
-Mount Apo
-Mount Bromo|bromo
-Mount Merapi|merapi
-Mount Agung|agung
-Mount Rinjani|rinjani
-Mount Aso|aso
-Sakurajima
-Japanese Alps
-Hallasan|halla
-Mount Tai|taishan
-Mount Emei|emei
-Wudang
-Zhangjiajie|avatar mountains
-Jade Dragon Snow Mountain
-Mount Hua|huashan
-Haleakala|haleakalā
-Mount Taranaki|taranaki|mount egmont
-Ruapehu
-Tongariro
-Ngauruhoe
-Southern Alps
+Pamir Mountains|pamir|pamirs
+Apennines
+Mount Kosciuszko|kosciuszko
+Lhotse
+Zagros Mountains|zagros
+Mount Hermon
+Popocatepetl
+Broad Peak
+Puncak Jaya|carstensz pyramid
+Zugspitze
+Mount of Olives|mount olive
+Mount Pinatubo|pinatubo
+Mount Erebus|erebus
+Mount Mayon|mayon
+Mount Adams
+Sugarloaf Mountain|sugarloaf
+Drakensberg
+Tian Shan|tien shan
+Cotopaxi
+Mount Paektu|paektu|baekdu
+Mount Royal
+San Gabriel Mountains|san gabriels
+Mount Carmel
+Mount Roraima|roraima
+White Mountains
+Vinson Massif|vinson
 Uluru|ayers rock
-Snowy Mountains
-Transantarctic Mountains
-Huascarán|huascaran
-Cerro Torre
+Lassen Peak|mount lassen
+Wasatch Range|wasatch
+Ouachita Mountains|ouachitas
+Mount Kenya
+Mount Cook (Aoraki)|mount cook|aoraki
+Mount Kinabalu|kinabalu
+Sangre de Cristo Mountains|sangre de cristo|sangre de cristos
+Altai|altai mountains
+Teide|mount teide
+Cho Oyu
+Mount Marcy
+Nanda Devi
+Manaslu
+Lookout Mountain
+Mount Stromboli|stromboli
+Fitz Roy|mount fitz roy
+Mount Nebo
+Mount Tambora|tambora
+Mount Evans (Mount Blue Sky)|mount evans|mount blue sky
+Great Dividing Range
+Mount Robson
+Jungfrau
+Blue Mountains
+Santa Monica Mountains
+Dhaulagiri
+Makalu
+Guadalupe Peak
+Kunlun
+Mount Monadnock|monadnock
+Huangshan|yellow mountain
+Tatras|tatra mountains
+Machapuchare|fishtail
+Eyjafjallajökull|eyjafjallajokull
+Olympic Mountains
+Mount Rogers
+Longs Peak
+Vosges
+Taurus Mountains|taurus
+Ama Dablam
+Superstition Mountains|superstitions
+Mount Damavand|damavand
+Zhangjiajie|avatar mountains
+Mammoth Mountain|mammoth
+Shishapangma
+Green Mountains
+Jura
+Rwenzori Mountains|rwenzori|mountains of the moon
+Cadillac Mountain
+Maroon Bells
+Grandfather Mountain
+Laurentian Mountains|laurentians
+Aïr|air mountains
+Trollveggen
+Sandia Mountains|sandias|sandia peak|sandia
+Alaska Range
+Sakurajima
+Olympus Mons
+Spruce Knob
+Brooks Range
+Mount Parnassus|parnassus
+Sierra Madre
+Old Rag|old rag mountain
+Harz
 Ojos del Salado
-Illimani
-Corcovado
-Pico da Neblina
-Pico Bolívar|pico bolivar
-Iztaccíhuatl|iztaccihuatl
-Pico de Orizaba|orizaba|citlaltépetl
+Picos de Europa
 Paricutín|paricutin
-Pico Duarte
-El Yunque
+Pico de Orizaba|orizaba|citlaltépetl
+Mount Bromo|bromo
+Jebel Musa
+Mount Charleston
+Camelback Mountain|camelback
+Massanutten|massanutten mountain
+Alborz|elburz
+Grossglockner
+Massif Central
+Mont Ventoux|ventoux
+Mount Rinjani|rinjani
+Peaks of Otter|sharp top
+Shenandoah Mountain|shenandoah|shenandoah mountains|shenandoah national park
+Mount Tai|taishan
+Mount Tabor
+Calvary|golgotha
+Mount Hua|huashan
+McAfee Knob|mcafee's knob
+Mount Apo
+Cumberland Mountains|cumberland plateau|cumberlands
+Hallasan|halla
+Japanese Alps
 Mount Pelée|pelee|mount pelee
-Soufrière|la soufriere|soufriere hills
-Mount Assiniboine
-Coast Mountains
-Mount Jefferson
-Mount Bachelor
 Mount Mazama|crater lake
-Mount Tamalpais|mount tam
-Mount Diablo
-Mount Wilson
-San Jacinto
-Wheeler Peak
-Ruby Mountains
-Uinta Mountains|uintas
-Mount Timpanogos|timpanogos
-Kings Peak
-Sawtooths|sawtooth range
-Bitterroots|bitterroot range
-Beartooths|beartooth mountains
-Absarokas
-Wind River Range|wind rivers
-Bighorn Mountains|bighorns
-Mount of the Holy Cross
-San Juan Mountains|san juans
-Chisos
-Franklin Mountains
-Humphreys Peak|san francisco peaks
-Mount Lemmon
+Mulhacén|mulhacen
+Mount Merapi|merapi
+Haleakala|haleakalā
+Bear Mountain
+Mount Meru|meru
+Mount Agung|agung
+Cerro Torre
+Mount Taranaki|taranaki|mount egmont
+Galdhøpiggen|galdhopiggen
+Jade Dragon Snow Mountain
+Monte Rosa
+Mount Emei|emei
+Sudetes
+Mount Baldy|mt baldy
+Ruapehu
+Torres del Paine
+Alpe d'Huez
+Mount Aso|aso
+Snowy Mountains
+Southern Alps
+Hekla
+Wudang
+Jabal al-Nour|jabal an-nour
+Huascarán|huascaran
+Pindus
 Chiricahua
-Spanish Peaks
-Capitol Peak
-Mount Sneffels
-Uncompahgre
-Mount Le Conte|leconte
-Kennesaw Mountain
+Mount Gerizim
+Mount Tamalpais|mount tam
+Rila
+Sierra Madre Occidental
+Kebnekaise
+Transantarctic Mountains
+Gasherbrum
+Mount Diablo
+Toubkal|jebel toubkal
+Serra Da Estrela
+Humphreys Peak|san francisco peaks
+Ngauruhoe
+Iztaccíhuatl|iztaccihuatl
+San Juan Mountains|san juans
+Coast Mountains
+Rif
+Wheeler Peak
+Gran Paradiso
+Pico da Neblina
+Corcovado
+Mount Nyiragongo|nyiragongo
+Pico Duarte
 Brasstown Bald
+Wind River Range|wind rivers
+Mönch|monch
+Mount Greylock|greylock
+Absarokas
+Whiteface
+Mount Lebanon
+Kings Peak
+Ethiopian Highlands|simien mountains|simien
+Uinta Mountains|uintas
+Mount Saint Elias|mount st. elias|st elias
+Illimani
+Soufrière|la soufriere|soufriere hills
+Ahaggar|hoggar
+Tongariro
+Ruby Mountains
+Tibesti
+Mount Arafat|arafat
+Bighorn Mountains|bighorns
+Mount Lemmon
+Mount Jefferson
+Mount Assiniboine
+Mount Le Conte|leconte
+Mount Timpanogos|timpanogos
+Guiana Highlands|tepuis
+Mount Cameroon
+Mount Mansfield|mansfield
+Pico Bolívar|pico bolivar
+Ol Doinyo Lengai
+Mount Augustine
+Sawtooths|sawtooth range
+Mount Wilson
+Mount Bachelor
+San Jacinto
 Cheaha
 Mount Magazine
-Seneca Rocks
-Mount Mansfield|mansfield
-Whiteface
-Mount Greylock|greylock
-Presidential Range|presidentials
-Storm King
-Slide Mountain
-Hunter Mountain
-Mount Pocono
-Chugach|chugach mountains
-Wrangell Mountains|wrangells
-Mount Foraker|foraker
-Mount Saint Elias|mount st. elias|st elias
-Mount Redoubt|redoubt
-Mount Augustine
-Mount Si
-Mount Constitution
-Sierra Madre Occidental
 Sierra Madre Oriental
-Guiana Highlands|tepuis
-Serra Do Mar
-Ethiopian Highlands|simien mountains|simien
-Ras Dashen
-Mount Cameroon
-Mount Nyiragongo|nyiragongo
-Virunga|virunga mountains
-Mount Meru|meru
-Ol Doinyo Lengai
-Mount Elgon|elgon
 Mount Stanley|margherita peak
-Ahaggar|hoggar
-Tibesti
-Aïr|air mountains
-Toubkal|jebel toubkal
-Rif
-Jebel Musa
-Mount Catherine|jabal katrina
-Jabal al-Nour|jabal an-nour
-Mount Arafat|arafat
-Jebel Shams
-Jabal Akhdar
+Bitterroots|bitterroot range
+El Yunque
+Presidential Range|presidentials
+Beartooths|beartooth mountains
+Seneca Rocks
 Hajar Mountains
-Mount Lebanon
+Mount of the Holy Cross
+Chisos
+Mount Redoubt|redoubt
+Virunga|virunga mountains
+Chugach|chugach mountains
+Franklin Mountains
 Anti-Lebanon
-Mount Gerizim
-Mount Moriah|temple mount
-Calvary|golgotha
-Olympus Mons
+Slide Mountain
+Uncompahgre
+Mount Catherine|jabal katrina
+Mount Elgon|elgon
+Ras Dashen
+Spanish Peaks
+Kennesaw Mountain
+Capitol Peak
+Mount Pocono
+Serra Do Mar
+Mount Sneffels
+Storm King
+Jabal Akhdar
+Mount Si
+Mount Foraker|foraker
+Jebel Shams
+Hunter Mountain
+Wrangell Mountains|wrangells
+Mount Constitution
 Maxwell Montes
+Mount Moriah|temple mount
 """, """
 Space Mountain
 Splash Mountain

@@ -1021,60 +1021,60 @@ Shrek
 """)
 
 _rare_turn('Name a country on the continent of Europe', GEO, 'europe', """
-France
-Italy
-Germany
-Spain
 United Kingdom|uk|england|britain|great britain
-Ireland
-Greece
-Portugal
-Switzerland
+Germany
+France
+Spain
+Italy
 Netherlands|holland|the netherlands
-Sweden
-Norway
-Poland
-Belgium
-Austria
-Denmark
 Russia
-Ukraine
-Finland
-Iceland
-Scotland
-Croatia
-Czech Republic|czechia
-Hungary
+Switzerland
+Poland
 Turkey|turkiye
-Romania
-Wales
-Bulgaria
-Serbia
-Luxembourg
+Sweden
+Greece
+Norway
+Ukraine
+Czech Republic|czechia
+Portugal
+Croatia
 Monaco
-Vatican City|vatican|the vatican
-Slovakia
-Slovenia
-Albania
-Estonia
-Latvia
-Lithuania
-Belarus
-Bosnia and Herzegovina|bosnia|bosnia herzegovina
-Montenegro
-North Macedonia|macedonia
+Belgium
 Malta
+Scotland
+Ireland
+Denmark
+Finland
+Serbia
+Austria
 Cyprus
-Liechtenstein
-Andorra
-San Marino
-Moldova
-Kosovo
-Northern Ireland
-Georgia
-Armenia
-Azerbaijan
+Romania
+Iceland
+Albania
 Kazakhstan
+Montenegro
+Georgia
+Bosnia and Herzegovina|bosnia|bosnia herzegovina
+Hungary
+Bulgaria
+Armenia
+Luxembourg
+Wales
+Kosovo
+Belarus
+Liechtenstein
+Slovenia
+Lithuania
+Slovakia
+Vatican City|vatican|the vatican
+Azerbaijan
+Estonia
+North Macedonia|macedonia
+Latvia
+Northern Ireland
+Andorra
+Moldova
+San Marino
 """, """
 Egypt
 Morocco

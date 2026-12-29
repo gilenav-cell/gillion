@@ -345,55 +345,55 @@ Malva Pudding
 
 _rare_turn('Name a country in Asia (the Middle East counts)', GEO, 'asia', """
 China
-Japan
 India
-South Korea|korea|republic of korea
-Vietnam
-Thailand|siam
-North Korea
+Japan
 Russia (most of it is in Asia)|russia
-Philippines|the philippines
-Indonesia
-Pakistan
-Iran|persia
-Iraq
-Saudi Arabia
 Israel
+Philippines|the philippines
+Iran|persia
+Pakistan
 Turkey (most of it is in Asia)|turkey|turkiye
-Afghanistan
-Taiwan
+North Korea
 Singapore
-Malaysia
-Mongolia
-Nepal
+Indonesia
+Vietnam
+Taiwan
+South Korea|korea|republic of korea
 Bangladesh
-Cambodia
-Syria
-United Arab Emirates|uae|emirates
-Sri Lanka|ceylon
-Myanmar (Burma)|myanmar|burma
-Laos
+Saudi Arabia
+Thailand|siam
+Malaysia
+Afghanistan
 Kazakhstan
-Jordan
+Myanmar (Burma)|myanmar|burma
+Sri Lanka|ceylon
+United Arab Emirates|uae|emirates
+Nepal
+Iraq
+Mongolia
+Syria
+Palestine
+Cyprus
+Georgia
+Uzbekistan
+Cambodia
+Armenia
+Oman
 Lebanon
+Kyrgyzstan
+Maldives|the maldives
+Azerbaijan
+Jordan
+Bhutan
+Laos
+Yemen
 Qatar
 Kuwait
-Yemen
-Palestine
-Oman
-Uzbekistan
-Bhutan
-Maldives|the maldives
 Bahrain
-Armenia
-Georgia
-Azerbaijan
-Brunei
-Kyrgyzstan
-Tajikistan
 Turkmenistan
+Brunei
 East Timor (Timor-Leste)|east timor|timor leste|timor-leste
-Cyprus
+Tajikistan
 """, """
 Hong Kong
 Tibet
