@@ -17118,170 +17118,170 @@ Harvard-Westlake
 
 # ---- Day 14 ----
 _rare_turn('Name a science fiction movie', POP, 'd_scifi', """
-Star Wars
-The Matrix|matrix
-Avatar
-E.T. the Extra-Terrestrial|et|e.t.
-Jurassic Park
-Back to the Future
-Alien
-The Terminator|terminator
+Project Hail Mary
 Interstellar
-Inception
-Star Trek
-Blade Runner
-2001: A Space Odyssey|2001|2001 a space odyssey
-Men in Black
-Independence Day
-The Empire Strikes Back|empire strikes back
-Terminator 2: Judgment Day|terminator 2|t2
-Aliens
 Dune
-The Martian|martian
-Gravity
-Arrival
-Planet of the Apes
-Close Encounters of the Third Kind|close encounters
-War of the Worlds
-Total Recall
-RoboCop|robocop
-Predator
-The Fifth Element|fifth element
-Minority Report
-I, Robot|i robot
-WALL-E|wall-e|walle
-District 9
-Edge of Tomorrow
-Looper
-Ex Machina
-Her
-Gattaca
-Contact
-Armageddon
-Deep Impact
-The Day After Tomorrow|day after tomorrow
-I Am Legend
-A Quiet Place|quiet place
-Signs
-Cloverfield
-Super 8
-Pacific Rim
-Transformers
-Tron
-Tron: Legacy|tron legacy
-The Hunger Games|hunger games
-Divergent
-The Maze Runner|maze runner
-Ready Player One
-Blade Runner 2049
-Mad Max: Fury Road|fury road|mad max
-Guardians of the Galaxy
-Return of the Jedi
-The Force Awakens|force awakens
-Rogue One
-The Phantom Menace|phantom menace
-Star Trek II: The Wrath of Khan|wrath of khan
-Galaxy Quest
-Spaceballs
-Starship Troopers
-Stargate
-Dark City
-The Thing|thing
-They Live
-Escape from New York
-Logan's Run|logans run
-Soylent Green
-Westworld
-Silent Running
-Forbidden Planet
-The Day the Earth Stood Still|day the earth stood still
-Invasion of the Body Snatchers
-Metropolis
-A Clockwork Orange|clockwork orange
-Akira
-Ghost in the Shell
-Children of Men
-Snowpiercer
-Elysium
-Oblivion
-Prometheus
-Moon
-Sunshine
-Solaris
-Annihilation
 Tenet
-Source Code
-Limitless
-Lucy
-Chappie
-Upgrade
+Dune: Part Two|dune part two|dune 2
+Blade Runner 2049
+Blade Runner
+The Martian|martian
+The Force Awakens|force awakens
+Jurassic Park
+The Matrix|matrix
+Mickey 17
+2001: A Space Odyssey|2001|2001 a space odyssey
+Inception
+Avatar
+Star Wars
+Arrival
+I, Robot|i robot
+Everything Everywhere All at Once|everything everywhere
+The Truman Show|truman show
+Alien
+A Clockwork Orange|clockwork orange
+The Terminator|terminator
+The Thing|thing
+Prometheus
+Alien: Romulus|alien romulus
+The Hunger Games|hunger games
+Back to the Future
+Donnie Darko
+The Fifth Element|fifth element
+Terminator 2: Judgment Day|terminator 2|t2
+Don't Look Up|dont look up
+Eternal Sunshine of the Spotless Mind|eternal sunshine
+Annihilation
+A Quiet Place|quiet place
+Nope
+E.T. the Extra-Terrestrial|et|e.t.
+Avatar: The Way of Water|way of water|avatar 2
 Passengers
+Snowpiercer
+Aliens
+Minority Report
+Predator: Badlands|predator badlands
+Sunshine
+Mad Max: Fury Road|fury road|mad max
+Jurassic World
+Rogue One
+I Am Legend
+Event Horizon
+Ready Player One
+Guardians of the Galaxy
+Starship Troopers
+The Phantom Menace|phantom menace
+Deep Impact
+Children of Men
+Edge of Tomorrow
+Independence Day
+A.I. Artificial Intelligence|ai|a.i.
+Looper
+Predator
+The Wild Robot|wild robot
+Contact
+WALL-E|wall-e|walle
+They Live
+Ex Machina
+Akira
+The Empire Strikes Back|empire strikes back
+Transformers
+V for Vendetta
+War of the Worlds
+The Lost World: Jurassic Park|lost world
+Total Recall
+Spaceballs
+Her
+Armageddon
+12 Monkeys|twelve monkeys
+Oblivion
+Close Encounters of the Third Kind|close encounters
+Cloverfield
+Soylent Green
+Lilo & Stitch|lilo and stitch
+The Day After Tomorrow|day after tomorrow
+Men in Black
+Return of the Jedi
+The Maze Runner|maze runner
+The Fly|fly
+Godzilla
+Pacific Rim
 Ad Astra
-Life
-Sphere
+Big Hero 6
+District 9
 The Abyss|abyss
+Star Trek
+Gattaca
+John Carter
+Signs
+Metropolis
+The Creator|creator
+In Time
+Zathura
+Lucy
+Mars Attacks!|mars attacks
+Serenity
+Invasion of the Body Snatchers
+Treasure Planet
+Meet the Robinsons
+Stargate
+Escape from New York
+Free Guy
+Divergent
+Limitless
+Gravity
+The Iron Giant|iron giant
+Life
+Dark City
+Planet of the Apes
+Battleship
+M3GAN|megan
+Demolition Man
+The Day the Earth Stood Still|day the earth stood still
+Back to the Future Part II|back to the future 2
+The Island|island
+Tron: Legacy|tron legacy
+Cowboys & Aliens|cowboys and aliens
+Jupiter Ascending
+Tron
+Ghost in the Shell
+Galaxy Quest
+Super 8
+Elysium
+Moon
+Logan's Run|logans run
+Solaris
+Honey, I Shrunk the Kids|honey i shrunk the kids
+Pitch Black
+The Adjustment Bureau|adjustment bureau
+The Chronicles of Riddick|riddick
+Star Trek II: The Wrath of Khan|wrath of khan
+Bicentennial Man
+Equilibrium
+Upgrade
 Cocoon
 Short Circuit
-Flight of the Navigator
-The Last Starfighter|last starfighter
-Enemy Mine
-Dune: Part Two|dune part two|dune 2
-Avatar: The Way of Water|way of water|avatar 2
-Jurassic World
-The Lost World: Jurassic Park|lost world
-Godzilla
-Honey, I Shrunk the Kids|honey i shrunk the kids
+Forbidden Planet
 Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
-Back to the Future Part II|back to the future 2
-Hot Tub Time Machine
-Timecop
-12 Monkeys|twelve monkeys
-Donnie Darko
-Eternal Sunshine of the Spotless Mind|eternal sunshine
-The Truman Show|truman show
-Demolition Man
-Judge Dredd
-Equilibrium
-V for Vendetta
-The Island|island
-Surrogates
-In Time
-The Adjustment Bureau|adjustment bureau
-Paycheck
-A.I. Artificial Intelligence|ai|a.i.
-Bicentennial Man
-The Iron Giant|iron giant
-Lilo & Stitch|lilo and stitch
-Treasure Planet
-Zathura
-Ender's Game|enders game
-Jupiter Ascending
-John Carter
-Battleship
-Cowboys & Aliens|cowboys and aliens
 Paul
-Mars Attacks!|mars attacks
-Coneheads
-The Blob|blob
-The Fly|fly
-Event Horizon
-Pitch Black
-The Chronicles of Riddick|riddick
-Serenity
 The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
-Everything Everywhere All at Once|everything everywhere
-Nope
-Don't Look Up|dont look up
-Free Guy
-The Creator|creator
-M3GAN|megan
-Project Hail Mary
-Mickey 17
-Alien: Romulus|alien romulus
-Predator: Badlands|predator badlands
-The Wild Robot|wild robot
-Big Hero 6
-Meet the Robinsons
+Source Code
+Westworld
+Chappie
+Ender's Game|enders game
+Sphere
+Coneheads
+Hot Tub Time Machine
+Paycheck
+Flight of the Navigator
+Judge Dredd
+The Blob|blob
+RoboCop|robocop
+The Last Starfighter|last starfighter
+Silent Running
+Enemy Mine
+Timecop
+Surrogates
 """, """
 Titanic
 The Godfather|godfather
@@ -17316,329 +17316,329 @@ The Exorcist|exorcist
 """)
 
 _rare_turn('Name a famous woman singer (a solo artist, any style)', 'Music', 'd_womensingers', """
-Taylor Swift|taylor
-Beyonce|beyoncé
-Adele
-Rihanna
-Lady Gaga|gaga
+Ella Langley
 Ariana Grande|ariana
-Whitney Houston|whitney
+Zara Larsson
 Madonna
-Mariah Carey|mariah
-Britney Spears|britney
-Billie Eilish|billie
-Dolly Parton|dolly
-Celine Dion|céline dion|celine
-Aretha Franklin|aretha
-Katy Perry
 Miley Cyrus|miley
+Dua Lipa|dua
+Taylor Swift|taylor
+Phoebe Bridgers
+Olivia Rodrigo|olivia
+Dolly Parton|dolly
 Shakira
 Jennifer Lopez|j lo|jlo
-Christina Aguilera|aguilera
-Pink|p!nk
-Alicia Keys
-Janet Jackson|janet
-Tina Turner|tina
+Rihanna
+Olivia Dean
+Hailee Steinfeld|steinfeld
+Hilary Duff
 Cher
-Olivia Rodrigo|olivia
-Dua Lipa|dua
-Sabrina Carpenter|sabrina
-Selena Gomez
-Selena|selena quintanilla
-Carrie Underwood
-Shania Twain|shania
-Kelly Clarkson
-Barbra Streisand|streisand
-Diana Ross
 Stevie Nicks
+Julie Andrews
+Katy Perry
+Whitney Houston|whitney
+Diana Ross
+Britney Spears|britney
+Raye
+Lady Gaga|gaga
+Janet Jackson|janet
+Sabrina Carpenter|sabrina
+Beyonce|beyoncé
+Gracie Abrams
+Charli XCX|charli
+Selena Gomez
+Barbra Streisand|streisand
+Billie Eilish|billie
+Judy Garland
+Rosalia|rosalía
 Amy Winehouse|winehouse
-Nicki Minaj|nicki
-Cardi B|cardi
-Lizzo
-SZA
-Doja Cat|doja
-Megan Thee Stallion|megan
-Chappell Roan|chappell
-Lorde
+Mariah Carey|mariah
 Lana Del Rey|lana
-Halsey
-Camila Cabello
-Demi Lovato|demi
-JoJo Siwa
-Avril Lavigne|avril
-Gwen Stefani|gwen
-Alanis Morissette|alanis
-Sheryl Crow
-Norah Jones
-Sade
-Mary J. Blige|mary j blige
-Toni Braxton
-Erykah Badu
-Lauryn Hill
-Missy Elliott|missy
-Aaliyah
-Brandy
-Monica
-Ciara
-Ashanti
-Kelis
-Jennifer Hudson
-Fergie
-Nelly Furtado
-Jewel
-Sarah McLachlan|mclachlan
-Tori Amos
-Fiona Apple
-Bjork|björk
-Enya
-Annie Lennox
-Cyndi Lauper|lauper
-Pat Benatar|benatar
-Joan Jett
-Debbie Harry
-Donna Summer
-Gloria Estefan|estefan
-Wynonna Judd|wynonna|judds|naomi judd
-Paula Abdul
+Kylie Minogue|kylie
+Celine Dion|céline dion|celine
+Shania Twain|shania
+Tina Turner|tina
 Olivia Newton-John|olivia newton john
+Sinead O'Connor|sinead oconnor|sinéad o'connor
+Lainey Wilson
+Sade
+Avril Lavigne|avril
+Aaliyah
+Liza Minnelli
+Nicole Scherzinger|scherzinger
+Queen Latifah
+Nicki Minaj|nicki
+Gwen Stefani|gwen
+Mandy Moore
+Tate McRae
+Cardi B|cardi
+Adele
+Fergie
+Alanis Morissette|alanis
 Linda Ronstadt|ronstadt
-Carole King
-Joni Mitchell
-Carly Simon
+Halsey
+Demi Lovato|demi
+Bjork|björk
+Aretha Franklin|aretha
+Kacey Musgraves|kacey
 Janis Joplin|joplin
-Gretchen Wilson
+Susan Boyle
+Selena|selena quintanilla
+Vanessa Williams
+Reba McEntire|reba
+Christina Aguilera|aguilera
+Vanessa Hudgens|hudgens
+Lauryn Hill
+Pink|p!nk
+Chappell Roan|chappell
+Rita Ora
+Joni Mitchell
+Megan Thee Stallion|megan
+Kesha|ke$ha
+Chaka Khan
+Doja Cat|doja
+Debbie Harry
+Carrie Underwood
+JoJo Siwa
+Sheryl Crow
+Kelly Clarkson
+Bette Midler
+Carole King
+Lily Allen
+Patti Smith
+Idina Menzel
+Sia
+Cyndi Lauper|lauper
+LeAnn Rimes|leann rimes
+SZA
+Jennifer Hudson
+Joan Baez
+Tyla
+Tracy Chapman
+Enya
+Kate Bush
+Miranda Lambert
+Carly Simon
+Victoria Beckham
+Katharine McPhee|mcphee
+Alicia Keys
+Karol G
+Brandy
+Noah Cyrus
+Annie Lennox
+M.I.A.|mia
+Lorde
+Norah Jones
+Jessica Simpson
+Paula Abdul
+Donna Summer
+Dionne Warwick|warwick
+Doris Day
+Camila Cabello
+Reneé Rapp|renee rapp
+Megan Moroney
+Laura Branigan|branigan
+Faith Hill
+Kristin Chenoweth|chenoweth
+Belinda Carlisle|carlisle
+Bebe Rexha
+Amy Grant
+Ashlee Simpson
+Joan Jett
+Fiona Apple
+Ciara
+Minnie Riperton
+Pat Benatar|benatar
+Ellie Goulding
+Natalie Imbruglia
+Carly Rae Jepsen
+Dusty Springfield
+Dido
+Tori Amos
+JoJo
+Patsy Cline
+Mary J. Blige|mary j blige
+Lea Michele
+Nelly Furtado
+Janelle Monae|monae
+Iggy Azalea
+Nina Simone
+Jewel
+Robyn
+Loretta Lynn
+Erykah Badu
+Billie Holiday
+Ashanti
+Maren Morris
 Patti LaBelle|labelle
 Gladys Knight
-Dionne Warwick|warwick
-Roberta Flack
-Chaka Khan
-Natalie Cole
-Anita Baker
-Etta James
-Ella Fitzgerald|ella
-Billie Holiday
-Megan Moroney
-Nina Simone
-Patsy Cline
-Ella Langley
-Loretta Lynn
-Tammy Wynette
-Reba McEntire|reba
-Faith Hill
-Martina McBride
-Miranda Lambert
-Kacey Musgraves|kacey
-Lainey Wilson
-Kelsea Ballerini
-Maren Morris
-LeAnn Rimes|leann rimes
-Trisha Yearwood
-Bonnie Raitt
-Emmylou Harris
-Judy Garland
-Doris Day
-Edith Piaf|piaf
-Bette Midler
-Liza Minnelli
-Julie Andrews
-Idina Menzel
-Kristin Chenoweth|chenoweth
-Alison Krauss
-Susan Boyle
-Leona Lewis
-Jessie J
-Ellie Goulding
-Sia
-Kesha|ke$ha
-Carly Rae Jepsen
-Meghan Trainor
-Bebe Rexha
-Charli XCX|charli
-Tate McRae
-Gracie Abrams
-Reneé Rapp|renee rapp
-Phoebe Bridgers
-Mitski
 Kali Uchis
-Karol G
-Rosalia|rosalía
+Nancy Wilson
 Becky G
-Brandy Clark
-Anitta
+Elle King
+Jessie J
+Petula Clark
+Edith Piaf|piaf
+Michelle Branch
+Emmylou Harris
+Tammy Wynette
+Wynonna Judd|wynonna|judds|naomi judd
+Faith Evans
+Alison Krauss
+Meghan Trainor
+Ice Spice
+Latto
+Tinashe
 Jhene Aiko|jhené aiko
 H.E.R.|her
-Summer Walker
-Ella Mai
-Normani
-Victoria Monet|victoria monét
-Tyla
-Ice Spice
-GloRilla
-Latto
-Lil' Kim|lil kim
-Queen Latifah
-Eve
-Iggy Azalea
-M.I.A.|mia
-Robyn
-Kylie Minogue|kylie
-Natalie Imbruglia
-Dido
-Duffy
-Lily Allen
-Kate Bush
-Sinead O'Connor|sinead oconnor|sinéad o'connor
-Tracy Chapman
-Suzanne Vega
+Debbie Gibson|deborah gibson
+Lesley Gore
 Natalie Merchant
-Liz Phair
-Crystal Gayle
+Gloria Estefan|estefan
+Connie Francis
+Rosemary Clooney
+Sara Bareilles|bareilles
+Marie Osmond
+Lena Horne
+Ella Fitzgerald|ella
+Helen Reddy|reddy
+Melanie Martinez
+Bonnie Raitt
+Toni Braxton
+Sarah McLachlan|mclachlan
 PJ Harvey
-Patti Smith
-Barbara Mandrell
-Joan Baez
+Christina Milian|milian
+Sheena Easton|easton
+Missy Elliott|missy
+Vanessa Carlton
+Tori Kelly
+Etta James
+Lil' Kim|lil kim
+Olivia Holt
+Lorrie Morgan
+Irene Cara
+Mitski
+Lizzo
+GloRilla
+Rosanne Cash
+Anne-Marie|anne marie
+Natasha Bedingfield
+Samantha Fox
+Natalie Cole
 Tanya Tucker
 Judy Collins
-Dusty Springfield
-Petula Clark
-Lesley Gore
-Sara Evans
-Brenda Lee
-Connie Francis
-Peggy Lee
-Rosemary Clooney
-Lena Horne
-Sarah Vaughan
-Dinah Washington
-Mavis Staples
-Hailee Steinfeld|steinfeld
-Mahalia Jackson
-CeCe Winans|cece winans
-Alessia Cara|cara
-Yolanda Adams
-Amy Grant
-Lauren Daigle
-Jordin Sparks
-Fantasia
-Mandy Moore
-Jessica Simpson
-Anne Murray
-Hilary Duff
-Vanessa Carlton
-Michelle Branch
-Colbie Caillat
-Sara Bareilles|bareilles
-Ingrid Michaelson
-Regina Spektor
-Feist
-Carly Pearce
-Zara Larsson
-Ava Max
-Anne-Marie|anne marie
-Gabby Barrett
-Raye
-Noah Cyrus
-JoJo
-Ashlee Simpson
-Keyshia Cole
-Tinashe
-Debbie Gibson|deborah gibson
-Belinda Carlisle|carlisle
-Julia Michaels
-Melanie Martinez
-Mary Wells
-Janelle Monae|monae
-Rachel Platten|platten
-Christina Perri|perri
-Cher Lloyd
-Ella Henderson
-Olivia Dean
-Helen Reddy|reddy
-Marie Osmond
-Laura Branigan|branigan
-Sheena Easton|easton
-Irene Cara
-Lisa Stansfield|stansfield
-Nicole Scherzinger|scherzinger
-Vanessa Williams
-Samantha Mumba|mumba
-Rita Ora
-Christina Milian|milian
-Amy Macdonald
-Vanessa Hudgens|hudgens
-Victoria Beckham
-Gloria Trevi|trevi
-Laura Pausini|pausini
-Samantha Fox
-Paula Cole
-Minnie Riperton
-Lisa Loeb|loeb
-Joan Osborne
-Macy Gray
-Katharine McPhee|mcphee
-Olivia Holt
-Jessica Mauboy|mauboy
-Lea Michele
-Natasha Bedingfield
-Betty Who
-Caroline Polachek|polachek
-Becky Hill
-Ella Eyre
-Lauren Jauregui|jauregui
-Dinah Jane
-Faith Evans
-Deborah Cox
-Michelle Williams
-Melanie Fiona
-Elle Varner
+Duffy
+Leona Lewis
+Crystal Gayle
 Stephanie Mills
-Jazmine Sullivan
-Regina Belle
-Angela Winbush
+Brenda Lee
+Jill Scott
+Kelsea Ballerini
 Teena Marie|lady t
-Phyllis Hyman
-Nancy Wilson
-Betty Wright
-Millie Jackson
-Ruth Brown
-Carla Thomas
-Brenda Holloway
-Wanda Jackson
-Connie Smith
-Donna Fargo
-Rosanne Cash
-Kathy Mattea|mattea
-Pam Tillis
-Lorrie Morgan
-Patty Loveless|loveless
-Suzy Bogguss|bogguss
-Mary Chapin Carpenter
-Deana Carter
-Tori Kelly
+Anitta
+Ava Max
+Jordin Sparks
+Eve
+Anne Murray
+Roberta Flack
+Lisa Loeb|loeb
+Michelle Williams
+Normani
+Lauren Alaina
+Barbara Mandrell
+Macy Gray
+CeCe Winans|cece winans
+Monica
+Charlotte Church
 Mindy McCready|mccready
+Trisha Yearwood
+Alessia Cara|cara
+Suzanne Vega
+Ella Mai
+Lauren Daigle
+Carly Pearce
+Becky Hill
+Peggy Lee
+Christina Perri|perri
+Caroline Polachek|polachek
+Feist
+Kelis
+Victoria Monet|victoria monét
+Sara Evans
+Fantasia
+Keyshia Cole
+Anita Baker
+Lucinda Williams
+Lisa Stansfield|stansfield
+Cassadee Pope
+Regina Spektor
+Mahalia Jackson
+Liz Phair
+Martina McBride
+Molly Tuttle|tuttle
+Cher Lloyd
+Gretchen Wilson
+Summer Walker
+Colbie Caillat
+Mary Chapin Carpenter
+Paula Cole
+Connie Smith
+Lauren Jauregui|jauregui
+Ella Eyre
+Ingrid Michaelson
+Samantha Mumba|mumba
+Amy Macdonald
+Joan Osborne
+Mavis Staples
+Sarah Vaughan
+Jessica Mauboy|mauboy
+Julia Michaels
+Deana Carter
+Phyllis Hyman
+Patty Loveless|loveless
+Dinah Washington
+Laura Pausini|pausini
+Patti Page
+Rachel Platten|platten
 Chely Wright
+Patty Griffin|griffin
+Dinah Jane
+Deborah Cox
+Gabby Barrett
+Mary Wells
+Pam Tillis
+Jazmine Sullivan
+Millie Jackson
+Wanda Jackson
+Gloria Trevi|trevi
+Kathy Mattea|mattea
+Suzy Bogguss|bogguss
+Angela Winbush
+Ella Henderson
+Betty Wright
+Yolanda Adams
+Ruth Brown
+Natalie Hemby|hemby
+Nikki Lane
+Regina Belle
+Donna Fargo
+Ingrid Andress|andress
+Melanie Fiona
+Priscilla Block
+Danielle Bradbery|bradbery
+Brandy Clark
+Carla Thomas
 Jessica Andrews
-Cyndi Thomson
+Betty Who
+Brenda Holloway
+Linda Martell|martell
+Michelle Wright
+Elle Varner
 Julie Roberts
 Danielle Peck
-Cassadee Pope
-Danielle Bradbery|bradbery
-Jill Scott
-Ingrid Andress|andress
-Priscilla Block
-Elle King
-Linda Martell|martell
-Lauren Alaina
-Patti Page
-Michelle Wright
-Catherine Britt
-Molly Tuttle|tuttle
-Lucinda Williams
-Charlotte Church
-Patty Griffin|griffin
-Nikki Lane
+Cyndi Thomson
 Emily Scott Robinson
-Natalie Hemby|hemby
+Catherine Britt
 Lily Rose
 """, """
 Elvis Presley|elvis
@@ -17674,176 +17674,176 @@ Blackpink
 """)
 
 _rare_turn('Name a kind of fish (one you might catch, keep in a tank or see on a menu)', SCI, 'd_fish', """
-Salmon
-Tuna
-Goldfish
 Shark|great white shark
-Bass|largemouth bass|sea bass|striped bass
-Trout|rainbow trout
+Whale shark
+Coelacanth
+Mola mola|ocean sunfish
+Anglerfish|angler fish
+Bull shark
+Lionfish
 Catfish
+Seahorse
+Mahi-mahi|mahi mahi|dorado|dolphinfish
+Sturgeon
 Cod
+Tiger shark
+Salmon
+Barracuda
+Eel|electric eel
+Stingray|ray|manta ray
+Oarfish
+Hammerhead shark|hammerhead
+Tuna
 Tilapia
-Clownfish|nemo
+Lamprey
+Piranha
+Mackerel
 Swordfish
 Halibut
-Mahi-mahi|mahi mahi|dorado|dolphinfish
-Flounder
-Carp|koi
-Perch
-Pike|northern pike
-Walleye
-Bluegill|sunfish
-Crappie
-Snapper|red snapper
-Grouper
-Marlin|blue marlin
-Sardine|sardines
-Anchovy|anchovies
-Herring
-Mackerel
-Haddock
-Sole
-Eel|electric eel
-Piranha
-Betta|betta fish|siamese fighting fish
-Guppy|guppies
-Angelfish
 Pufferfish|blowfish|puffer
-Stingray|ray|manta ray
-Barracuda
-Seahorse
-Minnow
-Sturgeon
-Tarpon
-Bonefish
-Sailfish
-Wahoo
-Yellowtail|amberjack
-Pollock
-Whitefish
-Smelt
-Shad
-Gar|alligator gar
-Muskie|muskellunge|musky
-Sucker
-Bullhead
-Drum|redfish|red drum
-Sheepshead
-Pompano
-Snook
-Cobia
-Tilefish
-Monkfish
-Skate
-Branzino
-Turbot
-Orange roughy
-Chilean sea bass
-Arctic char|char
-Steelhead
-Brook trout
-Brown trout
-Lake trout
-Sockeye|sockeye salmon
-Chinook|king salmon
-Coho
-Bluefin tuna|bluefin
-Albacore
-Yellowfin tuna|yellowfin|ahi
-Skipjack
-Bonito
-Kingfish|king mackerel
-Hammerhead shark|hammerhead
-Tiger shark
-Whale shark
-Bull shark
-Mako|mako shark
-Nurse shark
-Dogfish
-Lionfish
-Blue tang|dory|tang
-Parrotfish
-Butterflyfish
+Goldfish
+Barramundi
+Sardine|sardines
+Clownfish|nemo
 Moray eel|moray
-Triggerfish
-Wrasse
-Goby
-Blenny
-Damselfish
-Tetra|neon tetra
-Molly|mollies
-Platy
-Swordtail
-Oscar
-Cichlid
-Discus
-Gourami
-Pleco|plecostomus
-Loach
-Danio|zebrafish
-Barb
-Arowana
-Lungfish
-Coelacanth
-Anglerfish|angler fish
-Flying fish
-Remora
-Mola mola|ocean sunfish
-Oarfish
-Lamprey
 Hagfish
+Grouper
+Anchovy|anchovies
+Lungfish
+Trout|rainbow trout
+Basa|swai|pangasius
+Arctic char|char
+Remora
+Hake
+Arapaima
+Walleye
+Haddock
+Carp|koi
+Chilean sea bass
+Herring
+Monkfish
+Guppy|guppies
+Flying fish
+Pollock
+Marlin|blue marlin
+Wahoo
+Mudskipper
+Gar|alligator gar
+Nurse shark
+Stonefish
+Sockeye|sockeye salmon
+Turbot
+Muskie|muskellunge|musky
+Flounder
+Yellowfin tuna|yellowfin|ahi
+Branzino
+Shad
+Chinook|king salmon
+Bluegill|sunfish
+Cichlid
+Skate
+Sailfish
+Bass|largemouth bass|sea bass|striped bass
+Bonito
+Triggerfish
+Brown trout
+Mullet
+Parrotfish
+Skipjack
 Paddlefish
+Sole
+Sablefish|black cod
+Drum|redfish|red drum
+Perch
 Bowfin
+Steelhead
+Bluefish
 Burbot
+Tarpon
+Blue tang|dory|tang
+Albacore
+Needlefish
+Pompano
+Whitefish
+Brook trout
+Opah
+Nile perch
+Arowana
+Smallmouth bass|smallmouth
+Orange roughy
+Coho
+Escolar
+Oscar
+Pipefish
+Cobia
+Minnow
+Wrasse
+Scorpionfish
+Smelt
+Rockfish
+Pacu
+Lake trout
+Crappie
+Loach
+Gourami
+Angelfish
+Betta|betta fish|siamese fighting fish
+Snook
+Sheepshead
+Butterflyfish
+Kokanee
+Ling|lingcod
+Yellowtail|amberjack
+Menhaden|bunker
+Peacock bass
+Sculpin
+Tilefish
+Jack|jack crevalle
+Rock bass
+Discus
+Croaker
+Bullhead
+Stickleback
+Bonefish
+Tetra|neon tetra
+Killifish
+Goby
+Wolffish
+Hogfish
+White bass
+Platy
+Darter
+Damselfish
+Tautog|blackfish
+Pike|northern pike
+Bluefin tuna|bluefin
+Dace
+Sauger
+Molly|mollies
+Roosterfish
+Permit
+Sucker
 Grayling
 Cisco
-Kokanee
-Sauger
-White bass
-Rock bass
-Smallmouth bass|smallmouth
-Peacock bass
-Pacu
-Arapaima
-Nile perch
-Barramundi
-Basa|swai|pangasius
-Croaker
-Spot
-Bluefish
-Weakfish
-Tautog|blackfish
-Scup|porgy
-Fluke
-Hake
-Ling|lingcod
-Rockfish
-Sablefish|black cod
-Opah
-Escolar
-Butterfish
-Mullet
-Menhaden|bunker
-Pinfish
-Grunt
-Hogfish
-Jack|jack crevalle
-Permit
-Roosterfish
-Ladyfish
-Needlefish
-Pipefish
-Stonefish
-Scorpionfish
-Wolffish
-Sculpin
-Stickleback
-Darter
-Shiner
+Dogfish
 Chub
-Dace
-Killifish
-Mudskipper
+Danio|zebrafish
+Weakfish
+Ladyfish
+Barb
+Kingfish|king mackerel
+Grunt
+Blenny
+Spot
+Swordtail
+Mako|mako shark
+Butterfish
+Fluke
+Scup|porgy
+Pleco|plecostomus
+Snapper|red snapper
+Shiner
+Pinfish
 """, """
 Whale|blue whale|humpback
 Dolphin
@@ -18139,582 +18139,582 @@ Shorts
 _rare_turn('Name a famous hockey player (NHL or Olympic, any era)', SP, 'd_hockey', """
 Wayne Gretzky|gretzky
 Sidney Crosby|crosby
-Alex Ovechkin|ovechkin|ovi
 Connor McDavid|mcdavid
-Mario Lemieux|lemieux
-Bobby Orr|orr
-Gordie Howe|howe
-Jaromir Jagr|jagr
-Patrick Kane|kane
-Auston Matthews|matthews
-Mark Messier|messier
-Steve Yzerman|yzerman
-Patrick Roy|roy
-Martin Brodeur|brodeur
-Bobby Hull
-Brett Hull
-Maurice Richard|rocket richard
-Jean Beliveau|beliveau
-Will Smith
-Guy Lafleur|lafleur
-Phil Esposito|esposito
-Bobby Clarke|clarke
-Eric Lindros|lindros
-Joe Sakic|sakic
-Peter Forsberg|forsberg
-Nicklas Lidstrom|lidstrom
-Sergei Fedorov|fedorov
-Pavel Datsyuk|datsyuk
-Henrik Zetterberg|zetterberg
-Dominik Hasek|hasek
-Ed Belfour|belfour
-Henrik Lundqvist|lundqvist
+Alex Ovechkin|ovechkin|ovi
 Carey Price
-Marc-Andre Fleury|marc andre fleury|fleury
-Jonathan Toews|toews
-Evgeni Malkin|malkin
-Nathan MacKinnon|mackinnon
-Leon Draisaitl|draisaitl
-Nikita Kucherov|kucherov
-Steven Stamkos|stamkos
-Victor Hedman|hedman
-Cale Makar|makar
-Connor Bedard|bedard
+Macklin Celebrini|celebrini
+Jaromir Jagr|jagr
+Shoresy
+Sean Avery|avery
+Johnny Gaudreau|gaudreau|johnny hockey
 Jack Hughes
 Quinn Hughes
-Matthew Tkachuk|tkachuk
-Brady Tkachuk
-David Pastrnak|pastrnak
-Brad Marchand|marchand
-Patrice Bergeron|bergeron
-Zdeno Chara|chara
-Ray Bourque|bourque
-Nicklas Backstrom|backstrom
-Cam Neely|neely
-Jarome Iginla|iginla
-Teemu Selanne|selanne
-Tom Wilson
-Paul Kariya|kariya
-Pavel Bure|bure
-Mats Sundin|sundin
-Daniel Sedin|sedin
-Braden Holtby|holtby
-Henrik Sedin
-Joe Thornton|thornton
-Patrick Marleau|marleau
-Mike Modano|modano
-Jeremy Roenick|roenick
-Chris Chelios|chelios
-Brian Leetch|leetch
-Scott Stevens
-Scott Niedermayer|niedermayer
-Chris Pronger|pronger
-Al MacInnis|macinnis
-Paul Coffey|coffey
-Denis Potvin|potvin
-Mike Bossy|bossy
-Bryan Trottier|trottier
-Marcel Dionne|dionne
-Stan Mikita|mikita
-Tony Esposito
-Ken Dryden|dryden
-Terry Sawchuk|sawchuk
-Jacques Plante|plante
-Grant Fuhr|fuhr
-Jari Kurri|kurri
-Luc Robitaille|robitaille
-Brendan Shanahan|shanahan
-Ron Francis
-Adam Oates|oates
-Doug Gilmour|gilmour
-Wendel Clark
-Darryl Sittler|sittler
-Tie Domi|domi
-Bob Probert|probert
-Mike Eruzione|eruzione
-Jim Craig
-T.J. Oshie|tj oshie|oshie
-Phil Kessel|kessel
-Zach Parise|parise
-Ryan Miller
-Jonathan Quick|quick
-Tuukka Rask|rask
-Roberto Luongo|luongo
-Curtis Joseph|cujo
-Goldberg|greg goldberg
-Mike Richter|richter
-Igor Shesterkin|shesterkin
-Andrei Vasilevskiy|vasilevskiy
+Connor Bedard|bedard
+Mario Lemieux|lemieux
+Cale Makar|makar
+Gordie Howe|howe
+Patrick Kane|kane
+Auston Matthews|matthews
 Connor Hellebuyck|hellebuyck
-Sergei Bobrovsky|bobrovsky
-Aleksander Barkov|barkov
-Artemi Panarin|panarin
-Mitch Marner|marner
-William Nylander|nylander
-John Tavares|tavares
-Erik Karlsson|karlsson
-Drew Doughty|doughty
-Anze Kopitar|kopitar
-P.K. Subban|pk subban|subban
-Shea Weber
-Duncan Keith
-Marian Hossa|hossa
-Daniel Alfredsson|alfredsson
-Ilya Kovalchuk|kovalchuk
-Alexander Mogilny|mogilny
-Vladislav Tretiak|tretiak
-Valeri Kharlamov|kharlamov
-Kirill Kaprizov|kaprizov
-Jack Eichel|eichel
-Mikko Rantanen|rantanen
-Sebastian Aho|aho
-Elias Pettersson|pettersson
-Macklin Celebrini|celebrini
-Hilary Knight
-Hayley Wickenheiser|wickenheiser
-Cammi Granato|granato
-Marie-Philip Poulin|marie philip poulin|poulin
-Kendall Coyne Schofield|kendall coyne
-Manon Rheaume|rheaume
-Claude Giroux|giroux
-Jamie Benn
-Tyler Seguin|seguin
-Joe Pavelski|pavelski
-Ryan Getzlaf|getzlaf
-Corey Perry|perry
-Rick Nash
-Vincent Lecavalier|lecavalier
-Martin St. Louis|martin st louis|st louis
-Dany Heatley|heatley
-Keith Tkachuk
-Owen Nolan
-Theo Fleury
-Lanny McDonald
-Dale Hawerchuk|hawerchuk
-Pat LaFontaine|lafontaine
-Mark Recchi|recchi
-Howie Morenz|morenz
-Eddie Shore|shore
-Georges Vezina|vezina
-Glenn Hall
-Johnny Bower|bower
-Gump Worsley|worsley
-Doug Harvey
-Red Kelly
-Ted Lindsay|lindsay
-Alex Delvecchio|delvecchio
-Sid Abel|abel
-Henri Richard|pocket rocket
-Bernie Geoffrion|boom boom geoffrion|geoffrion
-Dickie Moore
-Pierre Pilote|pilote
-Frank Mahovlich|mahovlich|big m
-Dave Keon|keon
 Tim Horton|horton
-Borje Salming|salming
-Felix Potvin
-Darcy Tucker|tucker
-Dion Phaneuf|phaneuf
-Morgan Rielly|rielly
-Bill Barber
-Reggie Leach|leach
-Dave Schultz|hammer schultz|schultz
-Rick MacLeish|macleish
-Tim Kerr
-Ron Hextall|hextall
-Mark Howe
-Eric Desjardins|desjardins
-John LeClair|leclair
-Rod Brind'Amour|rod brindamour|brindamour
-Simon Gagne|gagne
-Keith Primeau|primeau
-Danny Briere|briere
-Mike Richards
-Jeff Carter
-Wayne Simmonds|simmonds
-Jakub Voracek|voracek
-Sean Couturier|couturier
-Travis Konecny|konecny
-Matvei Michkov|michkov
-Clark Gillies|gillies
-Billy Smith
-Bob Nystrom|nystrom
-Butch Goring|goring
-Pierre Turgeon|turgeon
-Zigmund Palffy|palffy
-Mathew Barzal|barzal
-Ilya Sorokin|sorokin
-Bo Horvat|horvat
-Rod Gilbert
-Jean Ratelle|ratelle
-Brad Park|park
-Ed Giacomin|giacomin
-Vic Hadfield|hadfield
-Adam Graves|graves
-Alexei Kovalev|kovalev
-Petr Nedved|nedved
-Marian Gaborik|gaborik
-Ryan Callahan|callahan
-Ryan McDonagh|mcdonagh
-John Carlson
-Derek Stepan|stepan
-Mats Zuccarello|zuccarello
-Vincent Trocheck|trocheck
-Alexis Lafreniere|lafreniere
-Evgeny Kuznetsov|kuznetsov
-Ken Daneyko|daneyko
-Patrik Elias|elias
-Petr Sykora|sykora
-Jason Arnott|arnott
-Olaf Kolzig|kolzig|olie the goalie
-Bobby Holik|holik
-Claude Lemieux
-John MacLean
-Peter Bondra|bondra
-Travis Zajac|zajac
-Taylor Hall|hall
-Nico Hischier|hischier
-Jesper Bratt|bratt
-Rod Langway|langway
-Dougie Hamilton
-Luke Hughes
-Gilbert Perreault|perreault
-Rick Martin
-Dale Hunter
-Rene Robert
-Michael Peca|peca
-Chris Drury|drury
-Mike Gartner|gartner
-Thomas Vanek|vanek
-Jason Pominville|pominville
-Rasmus Dahlin|dahlin
-Tage Thompson|tage
-Kris Letang|letang
-Phil Housley|housley
-Johnny Bucyk|bucyk|chief
-Gerry Cheevers|cheevers
-Terry O'Reilly|terry oreilly
-Rick Middleton|middleton|nifty
-Barry Pederson
-Andy Moog|moog
-Don Sweeney
-Sergei Samsonov|samsonov
-Milan Lucic|lucic
-David Krejci|krejci
-Torey Krug|krug
-Charlie McAvoy|mcavoy
-Jeremy Swayman|swayman
-Linus Ullmark|ullmark
-Larry Robinson|big bird
-Serge Savard|savard
-Guy Lapointe|lapointe
-Yvan Cournoyer|cournoyer|roadrunner
-Jacques Lemaire|lemaire
-Steve Shutt|shutt
-Bob Gainey|gainey
-Guy Carbonneau|carbonneau
-Mats Naslund|naslund
-Stephane Richer|richer
-Kirk Muller|muller
-Vincent Damphousse|damphousse
-Saku Koivu|koivu
-Jose Theodore|theodore
-Andrei Markov|markov
-Max Pacioretty|pacioretty
-Brendan Gallagher|gallagher
-Nick Suzuki|suzuki
-Cole Caufield|caufield
-Juraj Slafkovsky|slafkovsky
-Lane Hutson|hutson
-Ivan Demidov|demidov
-Rogie Vachon|vachon
-Dave Taylor
-Charlie Simmer|simmer
-Bernie Nicholls|nicholls
-Roman Josi|josi
-Rob Blake|blake
-Dustin Brown
-Tyler Toffoli|toffoli
-Adrian Kempe|kempe
-Quinton Byfield|byfield
-Denis Savard
-Doug Wilson
-Steve Larmer|larmer
-Tony Amonte|amonte
-Eric Daze|daze
-Patrick Sharp|sharp
-Brent Seabrook|seabrook
-Corey Crawford|crawford
-Niklas Hjalmarsson|hjalmarsson
-Andrew Shaw
-Alex Debrincat|debrincat|cat
-Frank Nazar|nazar
-Igor Larionov|larionov|professor
-Slava Fetisov|viacheslav fetisov|fetisov
-Vladimir Konstantinov|konstantinov
-Slava Kozlov|vyacheslav kozlov|kozlov
-Kris Draper|draper
-Kirk Maltby|maltby
-Darren McCarty|mccarty
-Joe Kocur|kocur
-Chris Osgood|osgood|ozzie
-Mike Vernon|vernon
-Tomas Holmstrom|holmstrom
-Johan Franzen|franzen|mule
-Niklas Kronwall|kronwall
-Johnny Gaudreau|gaudreau|johnny hockey
-Jimmy Howard
-Dylan Larkin|larkin
-Lucas Raymond|raymond
-Moritz Seider|seider
-John Ogrodnick
-Bernie Federko|federko
-Brian Sutter
-Pavol Demitra|demitra
-Doug Weight|weight
-Barret Jackman
-David Backes|backes
-Alex Pietrangelo|pietrangelo
-Vladimir Tarasenko|tarasenko
-Ryan O'Reilly|ryan oreilly|oreilly
-Jordan Binnington|binnington
-Robert Thomas
-Jordan Kyrou|kyrou
-Dino Ciccarelli|ciccarelli
-Neal Broten|broten
-Bobby Smith
-Brian Bellows|bellows
-Derian Hatcher|hatcher
-Jere Lehtinen|lehtinen
-Sergei Zubov|zubov
-Marty Turco|turco
-Brenden Morrow|morrow
-Roope Hintz|hintz
-Miro Heiskanen|heiskanen
-Jake Oettinger|oettinger|otter
-Wyatt Johnston|johnston
-Mikko Koivu
-Niklas Backstrom
-Ryan Suter|suter
-Matt Boldy|boldy
-Calle Johansson
-Mike Green
-Alexander Semin|semin
-Dylan Strome|strome
-Kevin Dineen|dineen
-Pat Verbeek|verbeek
-Sean Burke
-Glen Wesley|wesley
-Eric Staal|staal
-Jordan Staal
-Marc Staal
-Cam Ward
-Justin Williams|mr game 7
-Jeff Skinner|skinner
-Andrei Svechnikov|svechnikov
-Jaccob Slavin|slavin
-Seth Jarvis|jarvis
-Brad Richards|richards
-Dave Andreychuk|andreychuk
-Nikolai Khabibulin|khabibulin|bulin wall
-Dan Boyle
-Ryan Malone
-Ondrej Palat|palat
-Tyler Johnson
-Alex Killorn|killorn
-Brayden Point|point
-Bernie Parent
-Anthony Cirelli|cirelli
-Mikhail Sergachev|sergachev
-Jake Guentzel|guentzel
-Brandon Hagel|hagel
-Scott Mellanby|mellanby
-John Vanbiesbrouck|vanbiesbrouck|beezer
-Rob Niedermayer
-Olli Jokinen|jokinen
-Jay Bouwmeester|bouwmeester
-Aaron Ekblad|ekblad
-Jonathan Huberdeau|huberdeau
-Sam Bennett
-Carter Verhaeghe|verhaeghe
-Gustav Forsling|forsling
-Seth Jones
-Blake Wheeler|wheeler
-Patrik Laine|laine
-Kyle Connor|connor
-Nikolaj Ehlers|ehlers
-Josh Morrissey|morrissey
-Thomas Steen|steen
-Shane Doan|doan
-Oliver Ekman-Larsson|oliver ekman larsson|ekman larsson|oel
-Clayton Keller|keller
-Logan Cooley|cooley
-Steve Rucchin
-Jean-Sebastien Giguere|jean sebastien giguere|giguere|jiggy
-Bobby Ryan
-Cam Fowler|fowler
-John Gibson|gibson
-Trevor Zegras|zegras
-Leo Carlsson|carlsson
-Mason McTavish|mctavish
-Evgeni Nabokov|nabokov
-Logan Couture|couture
-Brent Burns|burns
-Marc-Edouard Vlasic|marc edouard vlasic|vlasic|pickles
-Tomas Hertl|hertl
-Timo Meier|meier
-Trevor Linden|linden
-Kirk McLean|mclean
-Stan Smyl|smyl
-Markus Naslund
-Todd Bertuzzi|bertuzzi
-Ed Jovanovski|jovanovski|jovocop
-Mattias Ohlund|ohlund
-Chris Kreider|kreider
-Ryan Kesler|kesler
-Alex Burrows|burrows
-Kevin Bieksa|bieksa
-Brock Boeser|boeser
-J.T. Miller|jt miller
-Thatcher Demko|demko
-Joe Nieuwendyk|nieuwendyk
-Joe Mullen|mullen
-Gary Roberts
-Hakan Loob|loob
-Joel Otto|otto
-Miikka Kiprusoff|kiprusoff|kipper
-Robyn Regehr|regehr
-Mark Giordano|giordano
-Sean Monahan|monahan
-Elias Lindholm|lindholm
-Jacob Markstrom|markstrom
-Nazem Kadri|kadri
-Dustin Wolf
-Glenn Anderson
-Kevin Lowe|lowe
-Esa Tikkanen|tikkanen
-Craig MacTavish|mactavish
-Bill Ranford|ranford
-Ryan Smyth|smyth|captain canada
-Ales Hemsky|hemsky
-Dwayne Roloson|roloson
-Shawn Horcoff|horcoff
-Jordan Eberle|eberle
-Ryan Nugent-Hopkins|ryan nugent hopkins|rnh|nugent hopkins
-Zach Hyman|hyman
-Evan Bouchard|bouchard
-Darnell Nurse|nurse
-Stuart Skinner
-Peter Stastny|stastny
-Michel Goulet|goulet
-Anton Stastny
-Milan Hejduk|hejduk
-Adam Foote|foote
-Alex Tanguay|tanguay
-Paul Stastny
-Matt Duchene|duchene
-Devon Toews
-Tim Thomas
-Valeri Nichushkin|nichushkin
-Artturi Lehkonen|lehkonen
-Alex Tuch|tuch
-Jonathan Marchessault|marchessault
-William Karlsson|wild bill karlsson
-Reilly Smith
-Shea Theodore
-Adin Hill
-Pekka Rinne|rinne
-Ryan Reaves|reaves
-Deryk Engelland|engelland
-Matty Beniers|beniers
-Jared McCann|mccann
-Philipp Grubauer|grubauer
-Vince Dunn|dunn
-Yanni Gourde|gourde
-Filip Forsberg
-Ryan Johansen|johansen
-Juuse Saros|saros
+Bobby Orr|orr
 Mike Fisher|fisher
-David Legwand|legwand
-Kimmo Timonen|timonen
-Tomas Vokoun|vokoun
-Zach Werenski|werenski
-Cam Atkinson|atkinson
-Nick Foligno|foligno
-Boone Jenner|jenner
-Adam Fantilli|fantilli
-Kent Johnson
-Kirill Marchenko|marchenko
-Jason Spezza|spezza
-Wade Redden|redden
-Chris Phillips
-Chris Neil
-Alexei Yashin|yashin
-Gabriel Landeskog|landeskog
-Radek Bonk|bonk
-Craig Anderson
-Tim Stutzle|stutzle
-Jake Sanderson|sanderson
-Thomas Chabot|chabot
-Drake Batherson|batherson
-Chris Kunitz|kunitz
-Jason Robertson
-Pascal Dupuis|dupuis
-Matt Cooke|cooke
-Max Talbot|talbot
-Bryan Rust|rust
-Tristan Jarry|jarry
-Matt Murray
-Rickard Rakell|rakell
-Kevin Stevens
-Rick Tocchet|tocchet
-Tom Barrasso|barrasso
-Larry Murphy
-Ulf Samuelsson|samuelsson
-Martin Straka|straka
-Robert Lang
-Jean Pronovost|pronovost
-Syl Apps
-Pierre Larouche|larouche
-Dave Semenko|semenko
-Marty McSorley|mcsorley
-Tiger Williams|dave tiger williams
-Stu Grimson|grim reaper|grimson
-Georges Laraque|laraque
-Donald Brashear|brashear
-Dustin Byfuglien|byfuglien
-Derek Boogaard|boogaard|boogeyman
-John Scott
-George Parros|parros
-Zenon Konopka|konopka
-Sean Avery|avery
-Matthew Barnaby|barnaby
-Boris Mikhailov|mikhailov
-Mark Scheifele|scheifele
-Sergei Makarov|makarov
-Vladimir Krutov|krutov
-Alexei Kasatonov|kasatonov
-Ken Morrow
-Sam Reinhart
-Mark Johnson
-Dave Christian
-Mark Pavelich|pavelich
-Mark Stone
-Buzz Schneider
-Angela Ruggiero|ruggiero
-Amanda Kessel
-Jocelyne Lamoureux|monique lamoureux|lamoureux twins
-Adam Fox
-Sarah Nurse
-Taylor Heise|heise
-Fulton Reed
+Nick Suzuki|suzuki
+Lane Hutson|hutson
+Dion Phaneuf|phaneuf
+Cole Caufield|caufield
+Nikita Kucherov|kucherov
+Martin St. Louis|martin st louis|st louis
+Marc-Andre Fleury|marc andre fleury|fleury
+Matthew Tkachuk|tkachuk
+Brad Marchand|marchand
+Brady Tkachuk
+Will Smith
 Reggie Dunlop|reg dunlop
-The Hanson Brothers|hanson brothers|hansons
-Derek Thompson|tooth fairy
+Marie-Philip Poulin|marie philip poulin|poulin
+Brett Hull
+Leon Draisaitl|draisaitl
+Pavel Bure|bure
+Patrick Roy|roy
+Zdeno Chara|chara
+Patrik Laine|laine
+Phil Kessel|kessel
+P.K. Subban|pk subban|subban
+Evgeni Malkin|malkin
+Mark Messier|messier
+Chris Chelios|chelios
+Taylor Hall|hall
+Nathan MacKinnon|mackinnon
+Corey Perry|perry
+John Tavares|tavares
+Steve Yzerman|yzerman
+Jarome Iginla|iginla
+Kirill Kaprizov|kaprizov
+Rick Tocchet|tocchet
+Steven Stamkos|stamkos
+Rod Brind'Amour|rod brindamour|brindamour
+Jonathan Toews|toews
+Eric Lindros|lindros
+Luke Hughes
+Keith Tkachuk
+Henrik Lundqvist|lundqvist
+Joe Sakic|sakic
+Bob Probert|probert
 Doug Glatt|doug the thug|goon
-Shoresy
+Dominik Hasek|hasek
+Hilary Knight
+Teemu Selanne|selanne
+William Nylander|nylander
+Martin Brodeur|brodeur
+David Pastrnak|pastrnak
+Brent Burns|burns
+Ken Dryden|dryden
+Joe Thornton|thornton
+Juraj Slafkovsky|slafkovsky
+Chris Pronger|pronger
+Bobby Hull
+Ray Bourque|bourque
+Erik Karlsson|karlsson
+Sergei Fedorov|fedorov
+Sebastian Aho|aho
+Mike Bossy|bossy
+Cam Neely|neely
+Jack Eichel|eichel
+Mitch Marner|marner
+Gabriel Landeskog|landeskog
+Phil Esposito|esposito
+Nazem Kadri|kadri
+Kris Letang|letang
+Paul Kariya|kariya
+Patrice Bergeron|bergeron
+Vladimir Konstantinov|konstantinov
+Jordan Staal
+Jamie Benn
+Claude Lemieux
+Guy Lafleur|lafleur
+Peter Forsberg|forsberg
+Tage Thompson|tage
+T.J. Oshie|tj oshie|oshie
+Maurice Richard|rocket richard
+Evan Bouchard|bouchard
+Claude Giroux|giroux
+Pavel Datsyuk|datsyuk
+Matvei Michkov|michkov
+Jason Robertson
+Doug Gilmour|gilmour
+Jake Guentzel|guentzel
+Jacques Plante|plante
+Matt Boldy|boldy
+Mark Scheifele|scheifele
+Vladimir Tarasenko|tarasenko
+Brendan Shanahan|shanahan
+Leo Carlsson|carlsson
+Reilly Smith
+Marian Hossa|hossa
+Luc Robitaille|robitaille
+Mike Modano|modano
+Theo Fleury
+Sergei Bobrovsky|bobrovsky
+Nick Foligno|foligno
+Wendel Clark
+Logan Cooley|cooley
+Tie Domi|domi
+Dany Heatley|heatley
+Tyler Seguin|seguin
+Darnell Nurse|nurse
+Artemi Panarin|panarin
+Ryan Nugent-Hopkins|ryan nugent hopkins|rnh|nugent hopkins
+Chris Kreider|kreider
+Aleksander Barkov|barkov
+Todd Bertuzzi|bertuzzi
+Mats Sundin|sundin
+Paul Coffey|coffey
+Anze Kopitar|kopitar
+Tyler Toffoli|toffoli
+Ryan Reaves|reaves
+Hayley Wickenheiser|wickenheiser
+Trevor Zegras|zegras
+The Hanson Brothers|hanson brothers|hansons
+J.T. Miller|jt miller
+Charlie McAvoy|mcavoy
+Grant Fuhr|fuhr
+Dylan Larkin|larkin
+Seth Jarvis|jarvis
+Shea Weber
+Alex Tuch|tuch
+Jeremy Swayman|swayman
+Andrei Vasilevskiy|vasilevskiy
+Marty McSorley|mcsorley
+Clayton Keller|keller
+Jim Craig
+Mason McTavish|mctavish
+Ilya Kovalchuk|kovalchuk
+Dustin Byfuglien|byfuglien
+Brendan Gallagher|gallagher
+Mats Zuccarello|zuccarello
+Elias Pettersson|pettersson
+Ryan Miller
+Terry Sawchuk|sawchuk
+Vladislav Tretiak|tretiak
+Ryan O'Reilly|ryan oreilly|oreilly
+Jeremy Roenick|roenick
+Nicklas Lidstrom|lidstrom
+Sarah Nurse
+Danny Briere|briere
+Borje Salming|salming
+Max Pacioretty|pacioretty
+Patrick Marleau|marleau
+Alexis Lafreniere|lafreniere
+Mathew Barzal|barzal
+Morgan Rielly|rielly
+Tom Wilson
+Scott Stevens
+Ivan Demidov|demidov
+Adam Fantilli|fantilli
+Tuukka Rask|rask
+Ron Francis
+Valeri Kharlamov|kharlamov
+Mikko Rantanen|rantanen
+Bryan Trottier|trottier
+Matt Duchene|duchene
+Nico Hischier|hischier
+Mike Eruzione|eruzione
+Matty Beniers|beniers
+Marcel Dionne|dionne
+Mark Stone
+Kevin Bieksa|bieksa
+Manon Rheaume|rheaume
+Bobby Clarke|clarke
+Seth Jones
+Donald Brashear|brashear
+Zach Werenski|werenski
+Roberto Luongo|luongo
+Dino Ciccarelli|ciccarelli
+Taylor Heise|heise
+Jordan Binnington|binnington
+Jeff Skinner|skinner
+Adam Fox
+Sam Reinhart
+Ed Belfour|belfour
+Roman Josi|josi
+John Carlson
+Scott Niedermayer|niedermayer
+Alexander Mogilny|mogilny
+Stuart Skinner
+Jean Beliveau|beliveau
+Stan Mikita|mikita
+Pat LaFontaine|lafontaine
+Darren McCarty|mccarty
+Moritz Seider|seider
+Andrei Svechnikov|svechnikov
+Zach Hyman|hyman
+Vincent Trocheck|trocheck
+Henrik Sedin
+Pekka Rinne|rinne
+Brian Leetch|leetch
+Travis Konecny|konecny
+Craig MacTavish|mactavish
+Dale Hawerchuk|hawerchuk
+Slava Fetisov|viacheslav fetisov|fetisov
+Mark Recchi|recchi
+Milan Lucic|lucic
+Derek Boogaard|boogaard|boogeyman
+Jari Kurri|kurri
+Saku Koivu|koivu
 Mika Zibanejad|zibanejad
+Darryl Sittler|sittler
+Mikhail Sergachev|sergachev
+Eric Staal|staal
+Shane Doan|doan
+Jordan Eberle|eberle
+Clark Gillies|gillies
+Lanny McDonald
+Dave Semenko|semenko
+Drew Doughty|doughty
+Ron Hextall|hextall
+Curtis Joseph|cujo
+Adam Oates|oates
+Quinton Byfield|byfield
+Jonathan Quick|quick
+Brandon Hagel|hagel
+Tony Esposito
+Devon Toews
+Sam Bennett
+Filip Forsberg
+Victor Hedman|hedman
+Jaccob Slavin|slavin
+Denis Potvin|potvin
+Sean Couturier|couturier
+Chris Drury|drury
+Tristan Jarry|jarry
+Nicklas Backstrom|backstrom
+Nikolaj Ehlers|ehlers
+Peter Stastny|stastny
+Logan Couture|couture
+Georges Laraque|laraque
+Vincent Lecavalier|lecavalier
+Rasmus Dahlin|dahlin
+Daniel Alfredsson|alfredsson
+Linus Ullmark|ullmark
+Timo Meier|meier
+Henri Richard|pocket rocket
+Mark Johnson
+Artturi Lehkonen|lehkonen
+Joe Pavelski|pavelski
+Larry Robinson|big bird
+Pavol Demitra|demitra
+Frank Mahovlich|mahovlich|big m
+Aaron Ekblad|ekblad
+Brock Boeser|boeser
+Daniel Sedin|sedin
+Duncan Keith
+Owen Nolan
+Mike Richards
+Tim Thomas
+Ryan Getzlaf|getzlaf
+Dylan Strome|strome
+Mark Howe
+Trevor Linden|linden
+Jonathan Huberdeau|huberdeau
+Bo Horvat|horvat
+Justin Williams|mr game 7
+Tiger Williams|dave tiger williams
+Zach Parise|parise
+Jake Oettinger|oettinger|otter
+Bobby Ryan
+Henrik Zetterberg|zetterberg
+Valeri Nichushkin|nichushkin
+Rick Nash
+Phil Housley|housley
+Chris Osgood|osgood|ozzie
+Joe Kocur|kocur
+Igor Larionov|larionov|professor
+Lucas Raymond|raymond
+Philipp Grubauer|grubauer
+Oliver Ekman-Larsson|oliver ekman larsson|ekman larsson|oel
+Craig Anderson
+Igor Shesterkin|shesterkin
+Tim Stutzle|stutzle
+William Karlsson|wild bill karlsson
+Jonathan Marchessault|marchessault
+Kyle Connor|connor
+Joe Nieuwendyk|nieuwendyk
+Ryan Kesler|kesler
+Elias Lindholm|lindholm
+Alexei Kovalev|kovalev
+Evgeny Kuznetsov|kuznetsov
+Matthew Barnaby|barnaby
+Mike Richter|richter
+Al MacInnis|macinnis
+Robert Thomas
+Ryan McDonagh|mcdonagh
+Ryan Suter|suter
+Cammi Granato|granato
+Alex Debrincat|debrincat|cat
+Neal Broten|broten
+Jake Sanderson|sanderson
+Dave Andreychuk|andreychuk
+Drake Batherson|batherson
+Brad Park|park
+Johnny Bucyk|bucyk|chief
+Blake Wheeler|wheeler
+Adam Foote|foote
+Kirk Muller|muller
+Gilbert Perreault|perreault
+Dave Schultz|hammer schultz|schultz
+Braden Holtby|holtby
+Jose Theodore|theodore
+Dougie Hamilton
+Guy Carbonneau|carbonneau
+Paul Stastny
+Jason Spezza|spezza
+Derian Hatcher|hatcher
+John Vanbiesbrouck|vanbiesbrouck|beezer
+Pierre Turgeon|turgeon
+Dustin Brown
+Stu Grimson|grim reaper|grimson
+Jean-Sebastien Giguere|jean sebastien giguere|giguere|jiggy
+Matt Murray
+Alexei Yashin|yashin
+Bob Gainey|gainey
+Alex Pietrangelo|pietrangelo
+Frank Nazar|nazar
+Juuse Saros|saros
+Dustin Wolf
+Kris Draper|draper
+Ryan Smyth|smyth|captain canada
+Gump Worsley|worsley
+Miikka Kiprusoff|kiprusoff|kipper
+John Scott
+Jeff Carter
+John Gibson|gibson
+Mike Gartner|gartner
+Larry Murphy
+Torey Krug|krug
+Yvan Cournoyer|cournoyer|roadrunner
+Glenn Hall
+Eddie Shore|shore
+Sean Monahan|monahan
+John LeClair|leclair
+Jordan Kyrou|kyrou
+Matt Cooke|cooke
+Denis Savard
+George Parros|parros
+Boone Jenner|jenner
+Tyler Johnson
+Mikko Koivu
+Tom Barrasso|barrasso
+Radek Bonk|bonk
+Thomas Vanek|vanek
+Kendall Coyne Schofield|kendall coyne
+Marian Gaborik|gaborik
+Gary Roberts
+Rob Blake|blake
+Mark Pavelich|pavelich
+Glenn Anderson
+Adrian Kempe|kempe
+Markus Naslund
+Jacob Markstrom|markstrom
+Tomas Hertl|hertl
+Esa Tikkanen|tikkanen
+Bernie Parent
+Brad Richards|richards
+Olaf Kolzig|kolzig|olie the goalie
+Dave Keon|keon
+Kevin Lowe|lowe
+Stephane Richer|richer
+Ken Morrow
+Adin Hill
+Marc Staal
+Serge Savard|savard
+Jakub Voracek|voracek
+Gerry Cheevers|cheevers
+Pat Verbeek|verbeek
+Brayden Point|point
+Michael Peca|peca
+Bryan Rust|rust
+Tony Amonte|amonte
+Peter Bondra|bondra
+Dale Hunter
+Mark Giordano|giordano
+Darcy Tucker|tucker
+Billy Smith
+Rickard Rakell|rakell
+Patrick Sharp|sharp
+Jacques Lemaire|lemaire
+Sergei Makarov|makarov
+Georges Vezina|vezina
+Howie Morenz|morenz
+Cam Fowler|fowler
+Johnny Bower|bower
+Felix Potvin
+Mike Vernon|vernon
+Kent Johnson
+Ulf Samuelsson|samuelsson
+Wyatt Johnston|johnston
+Olli Jokinen|jokinen
+Rod Langway|langway
+Ken Daneyko|daneyko
+Wayne Simmonds|simmonds
+Evgeni Nabokov|nabokov
+Patrik Elias|elias
+Ed Jovanovski|jovanovski|jovocop
+Kevin Stevens
+Ilya Sorokin|sorokin
+Butch Goring|goring
+Marc-Edouard Vlasic|marc edouard vlasic|vlasic|pickles
+Amanda Kessel
+Joe Mullen|mullen
+Rogie Vachon|vachon
+Thatcher Demko|demko
+Nikolai Khabibulin|khabibulin|bulin wall
+Andy Moog|moog
+Doug Harvey
+Terry O'Reilly|terry oreilly
+Vince Dunn|dunn
+Alex Killorn|killorn
+Miro Heiskanen|heiskanen
+Ted Lindsay|lindsay
+Chris Kunitz|kunitz
+Shawn Horcoff|horcoff
+Vincent Damphousse|damphousse
+Adam Graves|graves
+Corey Crawford|crawford
+Yanni Gourde|gourde
+Rod Gilbert
+Reggie Leach|leach
+Carter Verhaeghe|verhaeghe
+Roope Hintz|hintz
+Zigmund Palffy|palffy
+Cam Ward
+Bernie Geoffrion|boom boom geoffrion|geoffrion
+Sergei Zubov|zubov
+Shea Theodore
+Jean Ratelle|ratelle
+Red Kelly
+Slava Kozlov|vyacheslav kozlov|kozlov
+Brent Seabrook|seabrook
+Dave Christian
+Keith Primeau|primeau
+Jason Arnott|arnott
+Jared McCann|mccann
+Doug Weight|weight
+Alex Delvecchio|delvecchio
+Bob Nystrom|nystrom
+Sid Abel|abel
+Guy Lapointe|lapointe
+Michel Goulet|goulet
+Ryan Callahan|callahan
+Marty Turco|turco
+Alex Tanguay|tanguay
+Jay Bouwmeester|bouwmeester
+Buzz Schneider
+Bernie Federko|federko
+Bernie Nicholls|nicholls
+Josh Morrissey|morrissey
+Simon Gagne|gagne
+Bill Ranford|ranford
+Steve Shutt|shutt
+Ryan Johansen|johansen
+Thomas Chabot|chabot
+Vladimir Krutov|krutov
+Anthony Cirelli|cirelli
+Wade Redden|redden
+Ondrej Palat|palat
+Sean Burke
+David Backes|backes
+Brian Sutter
+Doug Wilson
+Boris Mikhailov|mikhailov
+Rick Middleton|middleton|nifty
+David Krejci|krejci
+Ryan Malone
+Dan Boyle
+Petr Nedved|nedved
+Kirill Marchenko|marchenko
+Don Sweeney
+Niklas Kronwall|kronwall
+Kevin Dineen|dineen
+Brenden Morrow|morrow
+Milan Hejduk|hejduk
+Rob Niedermayer
+Syl Apps
+Mike Green
+Brian Bellows|bellows
+Alex Burrows|burrows
+Bobby Smith
+Rick Martin
+Ed Giacomin|giacomin
+Petr Sykora|sykora
+Max Talbot|talbot
+Chris Phillips
+Jimmy Howard
+Andrei Markov|markov
+Scott Mellanby|mellanby
+Bill Barber
+Cam Atkinson|atkinson
+Kirk Maltby|maltby
+Dwayne Roloson|roloson
+Mats Naslund|naslund
+Vic Hadfield|hadfield
+Jesper Bratt|bratt
+Chris Neil
+Kirk McLean|mclean
+Niklas Backstrom
+Derek Stepan|stepan
+Steve Larmer|larmer
+Robyn Regehr|regehr
+Ales Hemsky|hemsky
+Gustav Forsling|forsling
+Andrew Shaw
+Tomas Holmstrom|holmstrom
+Charlie Simmer|simmer
+Kimmo Timonen|timonen
+Zenon Konopka|konopka
+Tim Kerr
+Hakan Loob|loob
+Barry Pederson
+John MacLean
+Stan Smyl|smyl
+Bobby Holik|holik
+Dave Taylor
+Johan Franzen|franzen|mule
+Tomas Vokoun|vokoun
+Rene Robert
+Alexander Semin|semin
+David Legwand|legwand
+Robert Lang
+Thomas Steen|steen
+Pierre Larouche|larouche
+Eric Desjardins|desjardins
+Angela Ruggiero|ruggiero
+Sergei Samsonov|samsonov
+Jere Lehtinen|lehtinen
+Rick MacLeish|macleish
+Travis Zajac|zajac
+Pierre Pilote|pilote
+Pascal Dupuis|dupuis
+Dickie Moore
+Barret Jackman
+Glen Wesley|wesley
+Jason Pominville|pominville
+Joel Otto|otto
+Anton Stastny
+Eric Daze|daze
+Alexei Kasatonov|kasatonov
+Martin Straka|straka
+Deryk Engelland|engelland
+Jocelyne Lamoureux|monique lamoureux|lamoureux twins
 Youngblood|dean youngblood
+Niklas Hjalmarsson|hjalmarsson
+Fulton Reed
+Mattias Ohlund|ohlund
+Jean Pronovost|pronovost
+John Ogrodnick
+Steve Rucchin
+Goldberg|greg goldberg
+Calle Johansson
+Derek Thompson|tooth fairy
 """, """
 Michael Jordan|jordan
 Tom Brady|brady
