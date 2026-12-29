@@ -1340,3 +1340,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 8 (3 Jan): d_2000ssongs d_hitters d_namerica d_snlmen(--hints actor,comedian). d_cookout skipped (things list, hand-ranked).
 - Animal lists: wiki with no hints, then fix generic names to the species page (Black bear=American_black_bear etc.).
 - NEXT: day 9 (d_snames name, d_pre80movies, d_nbabigs, d_cartoons, d_garage skip), day 10, 11, 12 ... through day 28; then today's day 3 after 30 Dec starts; then regular rounds.
+
+## Build 254 shipped (29 Dec ~11:05am ET)
+- Done day 9 (4 Jan): d_snames(name) d_pre80movies d_nbabigs d_cartoons(--hints tv series,animated,anime,tv programme,cartoon,manga,series; franchise shows switched to main page where AMBIG exact title == answer). d_garage skipped (things).
+- Pre-1980 films: decade filter picks obscure early remakes; fix from AMBIG to the bare-title page.
+- NEXT: day 10 onward (list each day's ds with the node one-liner on D.daily.r[d]). Skipped things lists so far: d_notchoc d_breakfast d_sitdown d_cookout d_garage.
