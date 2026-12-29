@@ -1365,3 +1365,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 13 (8 Jan): d_cnames(name) d_namesongs d_twotoms d_colleges(--hints university,college -> college() resolver tries "X University", "University of X", "X College"...). d_bodyparts skipped.
 - Sweet Annie views entered as an estimate (#800) - no exact page found; revisit.
 - NEXT: day 14 (d_scifi, d_womensingers --hints singer,musician,rapper,entertainer, d_fish [wiki no hints + fixes], d_hockey [hints ice hockey]; d_costumes skip), day 15 (d_bnames, d_musicals, d_usbands [hints band], d_noneuro [countries wiki no hints]; d_bedroom skip), 16...
+
+## Build 259 shipped (29 Dec ~12:40pm ET) - FIX
+- Build 258 dropped "Chris|christopher" from d_cnames: re-ranking put "Christina|christine|chris" ahead of it and the build's first-come dedupe skipped the whole Chris line (oldlines did not catch it because "chris" still resolved). Fixed by removing the chris alias from Christina (it never owned it before). Live for ~15 minutes on a list not played until 8 Jan.
+- NEW CHECK, run after every pvrank --write + build: ./aliaschk.sh must print "alias differences 0" (compares answers + alias ownership of all metric lists with build 248). Also watch "all lists total" = 155413 in finish.sh output.
