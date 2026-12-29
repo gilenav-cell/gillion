@@ -31502,371 +31502,371 @@ Dan
 """)
 
 _rare_turn('Name a famous person whose first name is Michael or Mike', POP, 'd_michaels', """
-Michael Jordan|jordan
 Michael Jackson|jackson
-Mike Tyson|tyson
-Michael Phelps|phelps
-Michael J. Fox|michael j fox|fox
-Michael Keaton|keaton
-Michael Caine|caine
+Michael Jordan|jordan
+Michael Carrick|carrick
 Michael Douglas|douglas
 Michael B. Jordan|michael b jordan
-Mike Myers|myers
-Michael Buble|michael bublé|buble
-Mike Pence|pence
-Mike Trout|trout
-Michael Strahan|strahan
-Michael Vick|vick
-Mike Ditka|ditka
-Mike Krzyzewski|coach k|krzyzewski
-Michael Irvin|irvin
-Michael Johnson
-Michael Schumacher|schumacher
-Michael Moore
-Michael Bay
-Michael Cera|cera
-Michael Fassbender|fassbender
-Michael Shannon
-Michael Pena|michael peña
-Michael Che|che
-Michael Stipe|stipe
-Michael McDonald
-Michael Bolton|bolton
-Michael Bloomberg|mike bloomberg|bloomberg
-Michael Dell|dell
-Michael Eisner|eisner
-Michael Collins
-Michael Faraday|faraday
-Mike Tomlin|tomlin
-Mike Piazza|piazza
-Mike Schmidt|schmidt
-Mike Mussina|mussina
-Mike Modano|modano
-Mike Bossy|bossy
-Mike Singletary|singletary
-Mike Evans
-Mike Conley|conley
-Mike Bibby|bibby
-Mike Miller
-Mike D'Antoni|mike dantoni|dantoni
-Mike McCarthy
-Mike Shanahan|shanahan
-Mike Holmgren|holmgren
-Mike Vrabel|vrabel
-Mike Rowe|rowe
-Mike Judge|judge
-Mike Nichols|nichols
-Mike Wallace|wallace
-Mike Huckabee|huckabee
-Mike Johnson
-Mike Pompeo|pompeo
-Mike Love
-Mike Shinoda|shinoda
-Mike Posner|posner
-Mike Birbiglia|birbiglia
-Mike Epps|epps
-Michael Ian Black
-Michael Richards|richards
-Michael Landon|landon
-Michael Gross
-Michael Clarke Duncan
-Michael Madsen|madsen
+Mike Tyson|tyson
+Michael J. Fox|michael j fox|fox
+Michael Caine|caine
 Michael Sheen|sheen
-Michael Gambon|gambon
-Michael Palin|palin
-Michael Crichton|crichton
-Michael Lewis
-Michael Pollan|pollan
-Michael Porter Jr.|michael porter jr|mpj
-Michael Thomas
-Michael Penix Jr.|michael penix|penix
-Michael Chang|chang
-Michael Andretti|andretti
-Michael Waltrip|waltrip
-Michael Bisping|bisping
-Michael Buffer|buffer
-Michael Kors|kors
-Michael Symon|symon
-Michael Flatley|flatley
-Michael Crawford
-Michael W. Smith|michael w smith
-Michael Franti|franti
-Michael Nesmith|mike nesmith|nesmith
-Michael Ray
-Michael Dukakis|dukakis
-Michael Cohen|cohen
-Michael Flynn|flynn
-Michael Steele
-Mike DeWine|dewine
-Mike Lee
-Mike Leach|leach
-Mike Gundy|gundy
-Mike Brey|brey
-Mike Woodson|woodson
-Mike Budenholzer|budenholzer
-Mike Brown
-Mike Fratello|fratello
-Mike Dunleavy|dunleavy
-Mike Zimmer|zimmer
-Mike Martz|martz
-Mike Tirico|tirico
-Mike Greenberg|greeny
-Mike Golic|golic
-Mike Francesa|francesa
-Mike Breen|breen
-Mike "Doc" Emrick|mike emrick|doc emrick
-Michael Cooper
-Michael Redd|redd
-Michael Finley|finley
-Michael Beasley|beasley
-Michael Carter-Williams|michael carter williams
-Michael Kidd-Gilchrist|michael kidd gilchrist
-Michael Olowokandi|olowokandi
-Michael Ray Richardson|micheal ray richardson
-Michael Young
-Michael Brantley|brantley
-Michael Conforto|conforto
-Michael Harris II|michael harris
-Michael Wacha|wacha
-Michael Kopech|kopech
-Michael King
-Michael Cuddyer|cuddyer
-Michael Bourn
-Michael Morse
-Mike Lowell|lowell
-Mike Sweeney
-Mike Napoli|napoli
-Mike Moustakas|moustakas
-Mike Zunino
-Mike Clevinger|clevinger
-Mike Soroka|soroka
-Mike Minor
-Mike Fiers
-Mike Leake
-Mike Hampton|hampton
-Mike Scioscia|scioscia
-Mike Matheny|matheny
-Mike Shildt
-Mike Hargrove|hargrove
-Mike Krukow|krukow
-Michael Stich|stich
-Mike Scott
-Mike Greenwell|greenwell
-Mike Cameron|cameron
-Mike Lieberthal
-Mike Torrez
-Mike Gartner|gartner
-Mike Marshall
-Mike Cuellar|cuellar
-Mike Flanagan
-Mike Boddicker
-Mike Witt
-Mike Alstott|alstott
-Mike Vanderjagt|vanderjagt
-Mike Nugent
-Mike Williams
-Mike Gesicki|gesicki
-Mike Glennon|glennon
-Michael Owen|owen
-Mike White
-Mike Daniels
-Mike Hilton
-Mike Edwards
-Mike Pouncey|pouncey
-Mike Webster|webster
-Michael McIntyre|mcintyre
-Mike Munchak|munchak
-Mike Haynes|haynes
-Mike Curtis
-Mike Rozier|rozier
-Mike Garrett
-Mike Quick
-Mike Tice|tice
-Mike Nolan
-Mike Mularkey|mularkey
-Mike Pettine|pettine
-Mike Smith
-Mike Sherman
-Mike Riley
-Mike Bellotti|bellotti
-Mike Norvell|norvell
-Mike Locksley|locksley
-Mike Elko|elko
-Mike London
-Mike Stoops
-Mike Price
-Mike Anderson
-Mike Montgomery
-Mike Davis
-Mike Hopkins
-Mike Boynton
-Mike Rhoades|rhoades
-Mike Young
-Mike Lupica|lupica
-Mike Wilbon|michael wilbon|wilbon
-Michael Kay
-Michael Smith
-Michael Cole
-Michael Rapaport|rapaport
-Michael Bradley
-Michael Imperioli|imperioli
-Michael C. Hall|michael c hall
-Michael Emerson|emerson
-Michael Weatherly|weatherly
-Michael Chiklis|chiklis
-Michael Ealy|ealy
-Michael Vartan|vartan
-Michael Rosenbaum|rosenbaum
-Michael Urie|urie
-Michael Stuhlbarg|stuhlbarg
-Michael Rooker|rooker
-Michael Biehn|biehn
-Michael Ironside|ironside
-Michael York
-Michael Nyqvist
-Michael Winslow|winslow
-Michael McKean|mckean
-Michael Showalter|showalter
-Michael Kosta|kosta
-Michael Longfellow|longfellow
-Michael Blackson|blackson
-Michael Yo
-Mike Dean
-Michael Voltaggio
-Mike Will Made-It|mike will made it
-Mike Jones
-Mike D|mike diamond
-Mike Patton|patton
-Mike Ness|ness
-Mike Dirnt|dirnt
-Mike McCready|mccready
-Mike Campbell
-Mike Mills
-Mike Rutherford|rutherford
-Mike Oldfield|oldfield
-Mike Portnoy|portnoy
-Mike Mangini
-Mike Inez
-Mike Kroeger
-Mike Einziger
-Mike Herrera
+Michael Fassbender|fassbender
+Michael Schumacher|schumacher
+Michael Keaton|keaton
+Mike Myers|myers
+Michael Olise|olise
 Michael Hutchence|hutchence
-Michael Anthony
-Michael Schenker|schenker
-Michael Sweet
-Michael Tilson Thomas
-Mike Weir|weir
-Michael Feinstein|feinstein
-Michael Ball
-Mike Eruzione|eruzione
-Michael Giacchino|giacchino
-Michael Kamen|kamen
-Michael Nyman|nyman
+Michael Landon|landon
+Michael Owen|owen
+Michael Clarke Duncan
+Mike Flanagan
+Michael Cera|cera
+Michael McKean|mckean
+Michael Imperioli|imperioli
+Michael Madsen|madsen
+Michael Shannon
+Michael Crichton|crichton
+Michael Weatherly|weatherly
+Michael C. Hall|michael c hall
 Michael Mann|mann
-Michael Cimino|cimino
-Michael Curtiz|curtiz
-Michael Haneke|haneke
-Michael Apted|apted
-Michael Schur|schur|mike schur
-Michael Patrick King
-Michael Arndt
-Michael Chabon|chabon
-Michael Connelly|connelly
-Michael Ondaatje|ondaatje
-Michael Cunningham|cunningham
-Michael Morpurgo|morpurgo
-Michael Bond|bond
-Mike Richter|richter
-Michael Ende|ende
-Mike Lindell|lindell
-Michael Avenatti|avenatti
-Michael Milken|milken
+Michael Gambon|gambon
+Michael McDonald
+Michael Pena|michael peña
+Michael Rapaport|rapaport
+Michael Phelps|phelps
+Michael Richards|richards
+Michael Bloomberg|mike bloomberg|bloomberg
+Mike Johnson
+Mike McCarthy
+Michael Buble|michael bublé|buble
+Mike Trout|trout
+Mike Tomlin|tomlin
+Michael Palin|palin
+Mike Pence|pence
+Mike Kroeger
+Mike Vrabel|vrabel
+Michael Bay
+Michael Biehn|biehn
+Michael Emerson|emerson
+Mike Shinoda|shinoda
+Michael Oher
 Michael Burry|burry
-Michael Saylor|saylor
-Michael Rubin|rubin
-Michael Chandler|chandler
-Michael "Venom" Page|michael page|mvp
-Mike Perry
-Mike Swick
-Mike Goldberg|goldberg
-Mike Tenay
-Mike Awesome
-Mike Rotunda|rotunda
-Mike "The Miz" Mizanin|the miz|miz|mike mizanin
-Michael Hayes
-Michael Elgin
-Mike Bennett
+Michael Vick|vick
+Michael Che|che
+Mike D|mike diamond
+Michael Stipe|stipe
+Mike Patton|patton
+Michael Strahan|strahan
+Mike Nichols|nichols
+Mike Love
+Mike Judge|judge
+Michael Nesmith|mike nesmith|nesmith
+Mike Macdonald
+Michael Rooker|rooker
+Michael Dell|dell
+Michael Urie|urie
+Michael Ironside|ironside
+Mike Rowe|rowe
+Michael Dukakis|dukakis
+Michael Bolton|bolton
+Michael Chiklis|chiklis
+Michael Schur|schur|mike schur
+Mike Evans
+Mike White
+Mike Pompeo|pompeo
+Michael Collins
+Michael York
 Mike Santana
+Mike Tirico|tirico
+Mike Epps|epps
+Michael Faraday|faraday
+Michael Stuhlbarg|stuhlbarg
+Michael Moore
+Mike Lindell|lindell
+Michael Rosenbaum|rosenbaum
+Mike "The Miz" Mizanin|the miz|miz|mike mizanin
+Michael Connelly|connelly
+Mike O'Malley|mike omalley
+Michael Porter Jr.|michael porter jr|mpj
+Michael Ealy|ealy
+Michael "Venom" Page|michael page|mvp
+Michael Beasley|beasley
+Michael Irvin|irvin
+Mike Conley|conley
+Mike Perry
+Mike DeWine|dewine
+Michael Crawford
+Michael Cohen|cohen
+Mike Huckabee|huckabee
+Mike Portnoy|portnoy
+Michael Gross
+Mike Oldfield|oldfield
+Michael Penix Jr.|michael penix|penix
+Michael Vartan|vartan
+Michael Chandler|chandler
+Michael Bisping|bisping
+Michael Ball
+Michael Eisner|eisner
+Michael Nyqvist
+Michael McIntyre|mcintyre
+Michael Giacchino|giacchino
+Michael Rubin|rubin
+Mike Ditka|ditka
+Mike Smith
+Michael Ballack|ballack
+Michael Haneke|haneke
+Mike Brown
+Michael Lewis
+Mike Fisher|fisher
+Mike Webster|webster
+Michael Cimino|cimino
+Michael Buffer|buffer
+Mike Piazza|piazza
+Michael Essien|essien
+Mike Maignan|maignan
+Mike Posner|posner
+Mike Malone|michael malone|malone
+Michael Flatley|flatley
+Michael Thomas
+Michael Chang|chang
+Michael Steele
+Michael Milken|milken
+Michael Flynn|flynn
+Mike Rotunda|rotunda
+Mike Rutherford|rutherford
+Michael Kors|kors
+Michael Spinks
+Michael Pollan|pollan
+Mike Wallace|wallace
+Mike Campbell
+Mike Norvell|norvell
+Mike Dirnt|dirnt
+Mike Shanahan|shanahan
+Mike McCready|mccready
+Michael Anthony
+Michael Showalter|showalter
+Michael Laudrup|laudrup
+Michael Voltaggio
+Mike Lookinland|bobby brady
+Michael Saylor|saylor
+Michael Schenker|schenker
+Mike Dunleavy|dunleavy
+Mike D'Antoni|mike dantoni|dantoni
+Mike Krzyzewski|coach k|krzyzewski
+Michael Hayes
+Mike Jones
+Michael W. Smith|michael w smith
+Michael Ian Black
+Mike Birbiglia|birbiglia
+Michael Apted|apted
+Michael Winslow|winslow
+Mike Dean
+Mike Babcock|babcock
+Michael Morpurgo|morpurgo
+Mike Singletary|singletary
+Mike Schmidt|schmidt
+Mike Inez
+Mike Lee
+Mike Ness|ness
+Michael Bergin|bergin
+Mike Alstott|alstott
+Michael Avenatti|avenatti
+Michael Kopech|kopech
+Michael Andretti|andretti
+Michael Chabon|chabon
+Michael Kosta|kosta
+Mike Bibby|bibby
+Mike Leach|leach
+Michael Cooper
+Mike Wilbon|michael wilbon|wilbon
+Mike Skinner|skinner
+Michael Johnson
+Michael Longfellow|longfellow
+Michael Fishman|dj conner
+Mike Majlak|majlak
+Mike Mills
+Mike Scott
+Michael Kamen|kamen
+Michael Conforto|conforto
+Mike Will Made-It|mike will made it
+Michael Reeves|reeves
+Mike Holmgren|holmgren
+Mike Richards
+Michael Cole
+Michael Blackson|blackson
+Michael Symon|symon
 Mike Bailey
 Michael Kiwanuka|kiwanuka
-Mike Holmes|holmes
-Michael Bergin|bergin
-Michael Spinks
+Michael Curtiz|curtiz
+Mike Awesome
+Michael Ray
+Mike Gundy|gundy
+Mike Bossy|bossy
 Michael Moorer|moorer
-Michael Campbell
-Mike Hawthorn|hawthorn
-Michael McDowell|mcdowell
-Mike Skinner|skinner
-Mike Tomczak|tomczak
-Mike Pagel
-Mike Livingston
-Mike Kafka
-Mike James
-Michael Adams
-Mike Richards
-Michael Peca|peca
-Mike Vernon|vernon
-Mike Green
-Mike Fisher|fisher
-Mike Powell|powell
-Michael Norman|norman
-Michael Jung|jung
-Mike Malone|michael malone|malone
-Michael Oher
-Mike Keenan|keenan|iron mike
-Mike Sullivan|sullivan
-Michael Amott|amott
-Mike Stern|stern
-Michael Chiarello|chiarello
-Michael Hedges|hedges
+Michael Ondaatje|ondaatje
 Mike Joyce
-Mike Babcock|babcock
-Michael Ballack|ballack
-Mike Maignan|maignan
-Michael Olise|olise
-Michael Carrick|carrick
-Michael Laudrup|laudrup
-Michael Essien|essien
-Michael Manley|manley
-Michael Le|justmaiko
-Mike Majlak|majlak
-Michael Reeves|reeves
-Mike Lookinland|bobby brady
-Michael Fishman|dj conner
-Michael Bollner|augustus gloop
-Michael Oliver|problem child|junior healy
-Mike Stud
-Mike Ryan
-Michael Bonacini|bonacini
+Mike Budenholzer|budenholzer
+Mike Hawthorn|hawthorn
+Mike Herrera
 Michael Smerconish|smerconish
-Mike Horn|horn
-Michael Anderson
+Michael Harris II|michael harris
+Michael Waltrip|waltrip
+Mike Golic|golic
+Michael Patrick King
+Michael Feinstein|feinstein
+Mike Holmes|holmes
+Mike Mussina|mussina
+Michael Bond|bond
+Mike James
+Mike Modano|modano
+Michael Ende|ende
+Michael Carter-Williams|michael carter williams
+Michael Manley|manley
+Mike Elko|elko
+Mike Miller
+Michael Wacha|wacha
+Michael Bradley
+Mike Williams
+Mike Mangini
+Mike Scioscia|scioscia
+Michael Franti|franti
+Mike Locksley|locksley
+Michael Redd|redd
+Michael Oliver|problem child|junior healy
+Mike Krukow|krukow
+Michael Bollner|augustus gloop
+Mike Stern|stern
+Michael Yo
+Michael Kidd-Gilchrist|michael kidd gilchrist
+Mike Sullivan|sullivan
+Mike Minor
+Michael Arndt
+Michael Olowokandi|olowokandi
+Michael King
+Mike Kafka
+Michael Ray Richardson|micheal ray richardson
+Mike Eruzione|eruzione
+Mike Nolan
+Michael Finley|finley
+Mike Greenberg|greeny
+Mike Soroka|soroka
+Mike Einziger
+Mike Zimmer|zimmer
+Michael Sweet
+Mike Glennon|glennon
+Mike Breen|breen
+Michael McDowell|mcdowell
+Mike Woodson|woodson
+Mike Pouncey|pouncey
+Mike Gesicki|gesicki
+Mike Bennett
+Mike Keenan|keenan|iron mike
+Mike Martz|martz
+Michael Amott|amott
+Mike Tomczak|tomczak
+Michael Nyman|nyman
+Mike Sherman
+Mike Tice|tice
+Mike Clevinger|clevinger
 Mike Massimino|massimino
-Michael Lopez-Alegria|michael lopez alegria|lopez alegria
-Mike Melvill|melvill
+Mike Rozier|rozier
+Mike Napoli|napoli
+Mike Davis
+Mike Vanderjagt|vanderjagt
+Michael Tilson Thomas
+Michael Anderson
+Mike Lowell|lowell
+Mike Boynton
+Michael Cunningham|cunningham
+Mike Weir|weir
 Mike Florio|florio
-Mike O'Malley|mike omalley
+Mike Powell|powell
+Mike Sweeney
+Michael Elgin
+Mike Francesa|francesa
+Michael Hedges|hedges
+Mike Stud
+Michael Stich|stich
+Mike Fiers
+Mike Cameron|cameron
+Mike Price
+Mike Stoops
+Michael Smith
+Mike Matheny|matheny
+Mike Richter|richter
+Mike Hargrove|hargrove
+Mike Riley
+Mike Moustakas|moustakas
+Mike Monaco|monaco
+Michael Bonacini|bonacini
+Michael Young
+Mike Shildt
+Mike Goldberg|goldberg
+Mike Hampton|hampton
+Michael Chiarello|chiarello
+Mike Fratello|fratello
+Michael Brantley|brantley
+Mike Pettine|pettine
+Michael Campbell
+Mike Gartner|gartner
+Mike Lupica|lupica
+Mike Tenay
+Michael Kay
+Mike Haynes|haynes
+Mike "Doc" Emrick|mike emrick|doc emrick
+Mike Munchak|munchak
+Mike Garrett
+Mike Brey|brey
+Mike Horn|horn
+Mike Green
+Mike Edwards
+Mike Montgomery
+Michael Peca|peca
+Mike Greenwell|greenwell
+Mike Mularkey|mularkey
+Mike Vernon|vernon
+Mike Marshall
 Mike Shannon
+Mike Zunino
+Mike Pereira|pereira
+Mike Bellotti|bellotti
+Michael Norman|norman
+Mike Cuellar|cuellar
+Mike Nugent
+Mike London
+Michael Adams
+Mike Swick
+Michael Cuddyer|cuddyer
+Mike Curtis
+Mike Young
+Mike Hilton
+Michael Morse
+Mike Quick
 Mike Milbury|milbury
 Mike Joy|joy
-Mike Monaco|monaco
+Mike Witt
+Mike Anderson
+Mike Hopkins
+Mike Torrez
+Michael Lopez-Alegria|michael lopez alegria|lopez alegria
+Mike Leake
+Mike Patrick
+Mike Boddicker
+Mike Daniels
+Mike Lieberthal
+Michael Bourn
+Mike Rhoades|rhoades
 Mike Gorman|gorman
-Mike Pereira|pereira
+Mike Ryan
+Mike Melvill|melvill
+Mike Pagel
+Michael Jung|jung
 Mike Clay
 Mike Garafolo|garafolo
-Mike Patrick
-Mike Macdonald
+Michael Le|justmaiko
 Mike Vecchione|vecchione
+Mike Livingston
 """, """
 Michael Scott
 Michael Myers
@@ -32945,215 +32945,215 @@ Treadmill
 
 _rare_turn('Name an animal whose name starts with the letter C', SCI, 'd_canimals', """
 Cat
-Cow
-Chicken
-Camel
-Cheetah
-Crocodile|croc
-Crab
-Chimpanzee|chimp
-Chipmunk
-Cougar
-Coyote
-Caterpillar
-Cockroach
-Cricket
-Crow
-Cardinal
-Canary
-Cobra
-Chameleon
-Clownfish
-Catfish
-Carp
-Cod
-Clam
-Crayfish|crawfish|crawdad
-Centipede
-Cicada
-Chinchilla
 Capybara
-Caribou
-Calf
-Colt
-Cub
-Chick
-Cygnet
-Cockatoo
-Cockatiel
-Condor
-Crane
-Cormorant
-Cuckoo
-Chickadee
-Coot
-Curlew
-Caracal
-Civet
-Coati|coatimundi
-Colobus monkey|colobus
-Capuchin|capuchin monkey
-Cottontail|cottontail rabbit
-Cottonmouth
-Copperhead
-Coral snake
-Corn snake
-Caiman
-Chuckwalla
-Collared lizard
-Cane toad
-Caecilian
-Coelacanth
-Chub
-Crappie
-Cichlid
-Cuttlefish
-Conch
-Cockle
-Coral
-Cone snail
-Cowrie
-Chiton
-Chicken turtle
-Camel cricket|cave cricket
-Crocodile monitor
-Copepod
-Carpenter ant
-Carpenter bee
-Cabbage moth|cabbage white
-Crane fly
-Chigger
-Clydesdale
-Corgi
-Chihuahua
-Cocker spaniel
-Chow chow|chow
 Cane corso
-Cavalier King Charles spaniel|cavalier
-Cicada killer
-Chesapeake Bay retriever|chessie
-Chinese crested
-Coonhound
-Cairn terrier
+Chicken
+Cow
+Cougar
+Cheetah
+Coyote
+Cassowary
+Colossal squid
+Coelacanth
+Coypu
+Chimpanzee|chimp
+Cetacean
+Crocodile|croc
+Centipede
+Cockroach
+Caracal
+Cicada
+Coati|coatimundi
+Camel
+Caribou
 Calico cat|calico
-Cornish Rex
-Chartreux
+Catfish
+Cephalopod
+Cottonmouth
+Cuttlefish
+Canada goose
+Chow chow|chow
+Crane fly
+Cod
+Crow
+Crayfish|crawfish|crawdad
+Cavalier King Charles spaniel|cavalier
+Crustacean
+Chameleon
+Cormorant
+Cocker spaniel
+Chinchilla
+Cygnet
+Cuckoo
+Corgi
+Coral
+Caiman
+Civet
+Crab
+Carpenter bee
+Chipmunk
+Cockatiel
+Cape buffalo
+Corn snake
+Comb jelly|ctenophore
+Cane toad
+Cockatoo
+Cooper's hawk|coopers hawk
+Clownfish
+Caterpillar
+Clouded leopard
+Carnotaurus
+Cochineal
+Cone snail
+Cookiecutter shark
+Condor
+Capuchin|capuchin monkey
+Copepod
+Conch
+Coral snake
+Cockapoo
+Chamois
+Carp
+Clam
+Chilean sea bass|patagonian toothfish
+Caecilian
+Cairn terrier
+Chiton
+Carolina parakeet
+Cricket
+Chinese alligator
+Carpenter ant
+Chital
+Cavapoo
+Cobra
+Chimaera|ghost shark|ratfish
+Chiweenie
+Chorkie
+Cecropia moth|cecropia
+Clydesdale
+Cowrie
 Chinook salmon|chinook
+Crab-eating macaque|crab eating macaque
+Cichlid
+Coywolf
+Caddisfly
+Camel cricket|cave cricket
+Cottontail|cottontail rabbit
+Ceratosaurus
+Chartreux
+Cave bear
+Click beetle
+Compsognathus|compy
+Chinese crested
+Chinese giant salamander
+Coelophysis
+Crested gecko
+Chukar
+California sea lion
+Cavy
+Cedar waxwing
+Coonhound
 Coho salmon|coho
+Chough
+Coot
+Cornish Rex
+Cobia
+Chesapeake Bay retriever|chessie
+Carpet shark
+Cleaner wrasse
+Conure|sun conure
+Collared peccary
+Curlew
+Chaffinch
+Chigger
+Crappie
+Common Dolphin
+Cattle egret
 Cuckoo wasp
+Cuban crocodile
+Common lizard|viviparous lizard
+Chimney swift
+Chinstrap penguin|chinstrap
+Crowned crane
+Capelin
+Crocodile monitor
+Catbird
+Currawong
+Cluster fly
+Chickadee
+Conger eel|conger
+Cowbird
+Carpet python
+Corncrake
+Crested porcupine
+Cock-of-the-rock|cock of the rock
+Camarasaurus
+Coydog
 Cutthroat trout
 Cownose ray
-Cookiecutter shark
-Carpet shark
-Cat shark|catshark
-Cassowary
-Caracara
-Cedar waxwing
-Chukar
-Chimney swift
-Cowbird
-Catbird
-Creeper
-Crossbill
-Chachalaca
-Cinnamon teal
-Canvasback
-Canada goose
-Clapper rail
-Cape buffalo
-Chamois
-Chital
-Cuscus
-Coypu
-Cavy
-Cotton rat
-Cactus wren
-Cave bear
-Coelophysis
-Compsognathus|compy
-Carnotaurus
 Corythosaurus
-Cooper's hawk|coopers hawk
-Camarasaurus
-Ceratosaurus
-Crested gecko
-Cuban tree frog
-Clouded leopard
-Crab-eating macaque|crab eating macaque
-Cotton-top tamarin|cotton top tamarin
-Coquerel's sifaka|coquerels sifaka
-Chinese alligator
-Chinese giant salamander
-Crested porcupine
-Collared peccary
-Coywolf
-Coydog
-Cockapoo
-Cavapoo
-Click beetle
-Chiweenie
-Coachwhip
-Chorkie
-Chug
-Cattle egret
-Crowned crane
-Crustacean
-Cetacean
-Canine
+Chuckwalla
 Croaker
-Cephalopod
-Conure|sun conure
-Currawong
-Curassow
-Cobia
-Cock-of-the-rock|cock of the rock
-Cotinga
-Carolina parakeet
-Chaffinch
-Chough
-Corncrake
-Capercaillie
+Coquerel's sifaka|coquerels sifaka
+Colobus monkey|colobus
+Coachwhip
+Cotton-top tamarin|cotton top tamarin
+Cape Barren Goose
+Cuscus
+Chachalaca
 Clark's nutcracker|clarks nutcracker|nutcracker
-Common Yellowthroat|yellowthroat
-Chat|yellow breasted chat
-Cliff Swallow
+Cuban tree frog
 Calliope hummingbird
 Collared dove|eurasian collared dove
-Chinstrap penguin|chinstrap
-Cape Barren Goose
-Carpet python
+Codling moth
+Cardinal
+Capercaillie
+Collared lizard
+Cotinga
+Copperhead
 Children's python|childrens python
-Colossal squid
-Cooter
-Caddisfly
-Caiman Lizard
-Common lizard|viviparous lizard
-Cuban crocodile
+Cleaner shrimp
+Cactus wren
+Cliff Swallow
+Curassow
+Chat|yellow breasted chat
+Canvasback
+Crossbill
+Cutlassfish|ribbonfish
+Chick
+Cinnamon teal
+Christmas tree worm
+Canine
+Canary
+Chihuahua
 Curly-tailed Lizard|curly tailed lizard|curlytail
 Cat snake
-Cat-eyed snake|cat eyed snake
-Crowned snake
-Cucumber beetle
-Corn earworm|earworm
-Codling moth
-Cecropia moth|cecropia
+Cabbage moth|cabbage white
+Caiman Lizard
+Crane
+Cotton rat
+Chub
 Chorus frog
-Crazy Ant
+Common Yellowthroat|yellowthroat
+Colt
+Cucumber beetle
 Carpet beetle
-Cluster fly
-Cochineal
-Common Dolphin
-California sea lion
-Comb jelly|ctenophore
-Christmas tree worm
-Chilean sea bass|patagonian toothfish
-Capelin
-Conger eel|conger
-Chimaera|ghost shark|ratfish
-Cutlassfish|ribbonfish
+Cicada killer
 Cardinalfish
-Cleaner wrasse
-Cleaner shrimp
+Calf
+Clapper rail
+Chicken turtle
+Cub
+Cat shark|catshark
+Creeper
+Cat-eyed snake|cat eyed snake
+Cockle
+Crazy Ant
+Caracara
+Cooter
+Crowned snake
+Chug
+Corn earworm|earworm
 """, """
 Dog
 Lion
@@ -34944,282 +34944,282 @@ Kyle
 """)
 
 _rare_turn('Name a famous person whose first name is Chris or Christopher', POP, 'd_chrises', """
-Chris Hemsworth|hemsworth
-Chris Evans|evans
-Chris Pratt|pratt
-Chris Rock|rock
-Chris Brown
-Chris Pine|pine
-Christopher Columbus|columbus
-Christopher Nolan|nolan|chris nolan
-Chris Paul|cp3
-Christopher Walken|walken|chris walken
-Chris Farley|farley
-Chris Martin
-Chris Stapleton|stapleton
-Christopher Reeve|reeve|chris reeve
-Christopher Lloyd|chris lloyd
-Chris Christie|christie
-Chris Tucker|tucker
-Chris Cornell|cornell
-Chris Bosh|bosh
-Chris Webber|webber
-Chris Evert|evert
-Chris Cuomo|cuomo
-Chris Wallace
-Chris Berman|berman
-Chris Harrison
 Chris Hansen
-Chris Jericho|jericho
-Chris Sale|sale
-Chris Jones
-Chris Carter|cris carter
-Chris Collinsworth|cris collinsworth|collinsworth
-Chris Johnson
-Chris Godwin|godwin
-Chris Olave|olave
-Chris Long
-Chris Mullin|mullin
-Chris Kattan|kattan
-Chris Parnell|parnell
-Chris Redd
-Chris Elliott
-Chris O'Donnell|chris odonnell
-Chris Cooper
-Chris Messina|messina
-Chris Klein
-Chris Noth|noth
-Christopher Meloni|chris meloni|meloni
-Christopher Lee
-Christopher Plummer|plummer
-Christopher Guest
-Christopher Mintz-Plasse|christopher mintz plasse|mclovin
-Christopher Eccleston|eccleston
+Christopher Nolan|nolan|chris nolan
+Chris Pratt|pratt
 Christopher Abbott
-Christopher McDonald
-Christopher Knight
-Christopher Masterson
-Chris Colfer|colfer
-Chris Lowell
-Chris Sullivan
-Chris Hardwick|hardwick
-Chris Hayes
-Chris Matthews
-Chris Tomlin|tomlin
-Chris Young
-Chris Lane
-Chris Janson|janson
-Chris Isaak|isaak
-Chris Daughtry|daughtry
-Chris Kirkpatrick|kirkpatrick
-Chris Robinson
-Chris Squire|squire
-Chris Rea|rea
-Chris de Burgh|de burgh
-Chris Stein
-Chris Frantz
-Chris Carrabba|carrabba
-Chris Cagle|cagle
-Chris LeDoux|ledoux
-Christopher Cross
-Christopher Wallace|notorious b.i.g.|biggie|biggie smalls
-Chris Columbus
-Chris Miller
-Chris Weitz|weitz
-Chris Sanders
-Chris Buck
-Chris Van Allsburg|van allsburg
-Christopher Paolini|paolini
-Christopher Hitchens|hitchens
-Christopher Marlowe|marlowe
-Christopher Wren|wren
+Chris Hemsworth|hemsworth
+Chris Cornell|cornell
+Chris Evans|evans
 Chris Kyle
-Chris Hadfield|hadfield
+Christopher Columbus|columbus
+Christopher Lee
+Christopher Walken|walken|chris walken
+Chris Brown
+Christopher Wallace|notorious b.i.g.|biggie|biggie smalls
+Christopher Reeve|reeve|chris reeve
+Chris Martin
+Christopher Lloyd|chris lloyd
+Christopher Plummer|plummer
+Chris Pine|pine
+Chris Farley|farley
+Chris Rock|rock
+Christopher Guest
+Chris O'Dowd|chris odowd|o'dowd
+Chris O'Donnell|chris odonnell
+Christopher Masterson
+Christopher Hitchens|hitchens
+Chris Paul|cp3
+Chris Tucker|tucker
+Christopher McDonald
+Christopher Cross
+Chris Elliott
+Chris Stapleton|stapleton
+Chris Penn
+Chris Sarandon|sarandon
+Christopher Mintz-Plasse|christopher mintz plasse|mclovin
+Christopher Meloni|chris meloni|meloni
+Christopher Eccleston|eccleston
+Chris Isaak|isaak
+Chris Jericho|jericho
+Chris Cooper
+Chris Columbus
+Chris Noth|noth
 Chris Gardner
-Chris Sununu|sununu
-Chris Murphy
-Chris Coons|coons
+Chris Kattan|kattan
 Chris Van Hollen|van hollen
-Chris Dodd|dodd
-Christopher Wray|chris wray|wray
-Chris Krebs|krebs
-Chris Licht|licht
-Chris Simms|simms
-Chris Fowler|fowler
-Chris Russo|mad dog russo|mad dog
-Chris Broussard|broussard
-Chris Myers
-Chris Rose
-Chris Spielman|spielman
-Chris Doleman|doleman
-Chris Hogan
-Chris Carson
-Chris Ivory
-Chris Cooley|cooley
-Chris Chambers
-Chris Henry
-Chris Weinke|weinke
-Chris Leak
-Chris Petersen|petersen
-Chris Klieman|klieman
-Chris Beard|beard
-Chris Holtmann|holtmann
-Chris Mack
-Chris Collins
-Chris Finch|finch
-Chris Ballard
-Chris Grier
-Chris Duarte|duarte
-Chris Boucher|boucher
-Chris Kaman|kaman
-Chris Andersen|birdman|chris birdman andersen
-Christopher Newport|newport
-Chris Duhon|duhon
-Chris Wilcox|wilcox
-Chris Dudley
-Chris Jackson
-Chris Taylor
-Chris Bassitt|bassitt
-Chris Paddack|paddack
-Chris Carpenter
-Chris Iannetta|iannetta
-Chris Davis
-Chris Coghlan|coghlan
-Chris Owings|owings
-Chris Tillman|tillman
-Chris Hoiles|hoiles
-Chris Sabo|sabo
-Chris Chambliss|chambliss
-Chris Archer|archer
-Chris Osgood|osgood
-Chris Drury|drury
-Chris Neil
-Chris Kunitz|kunitz
-Chris Tanev|tanev
-Chris Chelios|chelios
-Chris Pronger|pronger
-Chris Kreider|kreider
-Chris Eubank|eubank
-Chris Weidman|weidman
-Chris Leben|leben
+Chris Messina|messina
+Chris Kilmore
+Chris Robinson
 Chris D'Elia|chris delia|delia
-Chris Lytle|lytle
-Chris Algieri|algieri
-Chris Arreola|arreola
-Chris Byrd
-Chris Wondolowski|wondolowski|wondo
-Chris Smalling|smalling
-Chris Waddle|waddle
-Chris Wood
-Chris Richards
-Chris Sutton
-Chris Kamara|kamara
-Chris Gayle|gayle
-Chris Woakes|woakes
-Chris Froome|froome
-Chris Hoy|hoy
-Chris Boardman|boardman
-Chris Sharma|sharma
-Chris Kirk
-Chris DiMarco|dimarco
+Chris Parnell|parnell
+Chris Sale|sale
+Chris Diamantopoulos|diamantopoulos
+Chris Klein
+Chris Bosh|bosh
+Christopher Luxon|luxon
 Chris Gotterup|gotterup
-Chris Buescher|buescher
+Chris Berman|berman
+Chris Evert|evert
+Chris Bauer
+Chris Murphy
+Christopher Marlowe|marlowe
+Chris Rea|rea
+Chris Johnson
+Chris Wood
+Chris Pontius|pontius
+Chris Packham|packham
+Chris Hardwick|hardwick
+Chris Christie|christie
+Chris Henry
+Chris Marquette
+Chris Kirkpatrick|kirkpatrick
+Chris Colfer|colfer
+Chris Appleton|appleton
+Christopher Knight
+Chris Lowell
+Chris Webber|webber
+Chris de Burgh|de burgh
+Chris Smalling|smalling
+Chris Sununu|sununu
+Chris Daughtry|daughtry
+Chris Fleming
+Chris Weidman|weidman
+Chris Coons|coons
+Chris Morris
+Chris Cuomo|cuomo
+Chris Shiflett|shiflett
+Chris Sullivan
+Chris Hayes
+Chris Kamara|kamara
+Chris Eubank|eubank
+Chris Collinsworth|cris collinsworth|collinsworth
+Chris Lowe
+Chris Gayle|gayle
+Chris Squire|squire
+Chris Mullin|mullin
+Chris Barrie
+Chris Long
+Chris Olave|olave
+Chris Tarrant|tarrant
+Chris Distefano|distefano
+Christopher Paolini|paolini
+Chris Sutton
+Chris Wolstenholme|wolstenholme
+Chris Lilley
+Chris Potter
+Chris Eubank Jr.|chris eubank jr|eubank jr
+Chris Stein
+Chris Chelios|chelios
+Christopher Wren|wren
+Chris Thile|thile
+Chris Frantz
+Chris Sanders
+Chris Williams
+Chris Dodd|dodd
+Chris Waddle|waddle
+Chris Froome|froome
+Chris Wallace
+Chris Andersen|birdman|chris birdman andersen
+Chris Crocker|leave britney alone
+Chris Blackwell|blackwell
+Chris Carter|cris carter
+Chris Lemmon
+Christopher Williams
+DJ Premier|christopher martin
+Chris Tomlin|tomlin
+Christopher Massey
+Chris Richards
+Chris Roberts
+Chris Jones
+Chris Hoy|hoy
+Chris Hadfield|hadfield
+Chris LeDoux|ledoux
+Chris Simms|simms
+Chris Moyles|moyles
+Chris Hillman|hillman
+Chris Pronger|pronger
+Chris Barnes
+Chris Avellone|avellone
+Christopher Daniels
+Chris Godwin|godwin
+Chris Weitz|weitz
+Christopher Wray|chris wray|wray
+Chris Carrabba|carrabba
+Chris Weinke|weinke
+Chris Matthews
+Chris Bell
+Chris Sawyer
 Christopher Bell
 Chris Moneymaker|moneymaker
-Chris Ferguson
-Chris Masters
-Chris Sabin|sabin
-Christopher Daniels
-Chris Pontius|pontius
-Chris Soules|soules
-Chris Appleton|appleton
-Chris Olsen
-Chris Stuckmann|stuckmann
-Chris Distefano|distefano
-Chris Fleming
-Chris Gethard|gethard
-Chris Harris Jr.|chris harris jr|chris harris
-Chris Lilley
-Chris Tarrant|tarrant
-Chris Moyles|moyles
-Chris Packham|packham
-Chris Barrie
-Chris O'Dowd|chris odowd|o'dowd
-Chris Penn
-Chris Lemmon
-Chris Sarandon|sarandon
-Chris Bauer
-Chris Diamantopoulos|diamantopoulos
-Chris Marquette
+Chris Davis
+Chris Van Allsburg|van allsburg
 Chris Zylka|zylka
-Chris Santos
-Chris Cosentino|cosentino
-Chris Bianco|bianco
-Chris Ware
-Chris Claremont|claremont
-Chris Bachalo
-Chris Metzen|metzen
-Christopher Kimball
-Chris Roberts
-Chris Sawyer
-Chris Avellone|avellone
-Chris Wedge
-Chris Renaud|renaud
-Chris Williams
-Chris McKay
-Chris Morris
-Chris Marker
-Chris Cunningham
-Chris Blackwell|blackwell
-Chris Thile|thile
-Chris Botti|botti
-Chris Potter
-Chris Whitley
-Chris Knight
-Chris Stamey
-Chris Bell
-Chris Hillman|hillman
-Chris Dreja|dreja
-Chris Slade
+Chris Finch|finch
 Chris Adler
-Chris Barnes
-Chris Broderick
-Chris Wolstenholme|wolstenholme
-Chris Shiflett|shiflett
-Chris Vrenna
-Chris Kilmore
-Chris Cester
-Chris Cheney
-Chris Lowe
+Chris Redd
+Chris Claremont|claremont
 Chris Difford|difford
-Chris Barber
-Chris Farlowe
-Chris Montez|montez
-Chris Kenner
-Chris Webby|webby
-Chris Travis
-Chris Rivers
-DJ Premier|christopher martin
-Christopher Williams
-Chris Eubank Jr.|chris eubank jr|eubank jr
-Chris Chandler|chandler
-Chris Phillips
-Christopher Parkening|parkening
-Chris Hanburger|hanburger
-Christopher Luxon|luxon
-Chris Crocker|leave britney alone
-Chris Klemens
-Chris Makepeace
+Chris Renaud|renaud
+Chris Slade
+Chris Leben|leben
+Chris Kreider|kreider
+Chris Wedge
+Chris Young
+Chris Miller
+Chris Masters
+Chris Boucher|boucher
+Chris Wondolowski|wondolowski|wondo
+Chris Janson|janson
 Christopher Castile
-Chris Eubanks|eubanks
-Christopher Massey
-Chris Bandi
-Chris Morocco|morocco
+Chris Botti|botti
+Chris Gethard|gethard
 Chris Jansing|jansing
-Chris Sembroski|sembroski
-Chris Mortensen|mort|mortensen
+Chris Broussard|broussard
+Chris Byrd
+Chris Sabin|sabin
+Chris Farlowe
+Chris Harrison
+Chris Bassitt|bassitt
+Christopher Kimball
+Chris Makepeace
+Chris Cunningham
+Chris Webby|webby
+Chris Metzen|metzen
+Chris Fowler|fowler
+Chris Olsen
+Chris Duarte|duarte
+Chris Broderick
+Chris Eubanks|eubanks
+Chris Spielman|spielman
+Chris Stuckmann|stuckmann
+Chris Buck
+Chris Klieman|klieman
+Chris Rivers
+Chris Marker
+Chris Dreja|dreja
+Chris Petersen|petersen
+Chris Rose
+Chris McKay
+Chris Kaman|kaman
+Chris Vrenna
+Chris Russo|mad dog russo|mad dog
+Chris Taylor
+Chris Dudley
+Chris Kirk
+Chris Drury|drury
+Chris Sharma|sharma
 Chris Cuthbert|cuthbert
+Chris Carpenter
+Chris Montez|montez
+Chris Buescher|buescher
+Chris Collins
+Chris Leak
+Chris Hogan
+Chris Woakes|woakes
+Chris Cooley|cooley
+Chris Carson
+Chris Chandler|chandler
+Chris Osgood|osgood
+Chris Sabo|sabo
+Chris Ballard
+Chris Doleman|doleman
+Chris Chambliss|chambliss
+Chris Harris Jr.|chris harris jr|chris harris
+Chris Cagle|cagle
+Chris Algieri|algieri
+Chris Arreola|arreola
+Chris Myers
+Chris Lane
+Chris Tanev|tanev
+Chris Krebs|krebs
+Chris Archer|archer
+Chris Ware
+Christopher Newport|newport
+Chris Ferguson
+Chris Boardman|boardman
 Chris Schenkel|schenkel
+Chris Lytle|lytle
+Chris Whitley
+Chris Travis
+Chris Mortensen|mort|mortensen
+Chris Paddack|paddack
+Chris Duhon|duhon
+Chris Knight
+Chris Phillips
+Chris Soules|soules
+Chris Barber
+Chris Ivory
+Chris Hanburger|hanburger
+Chris Kunitz|kunitz
+Chris Iannetta|iannetta
+Chris DiMarco|dimarco
+Chris Chambers
+Chris Cester
+Chris Grier
+Chris Beard|beard
+Chris Cheney
+Chris Mack
+Chris Stamey
+Chris Santos
+Chris Wilcox|wilcox
+Chris Bianco|bianco
+Chris Coghlan|coghlan
+Chris Licht|licht
+Chris Kenner
+Chris Morocco|morocco
+Chris Klemens
+Chris Cosentino|cosentino
+Chris Neil
+Christopher Parkening|parkening
+Chris Bachalo
+Chris Bandi
+Chris Holtmann|holtmann
+Chris Hoiles|hoiles
+Chris Tillman|tillman
+Chris Sembroski|sembroski
+Chris Jackson
+Chris Owings|owings
 """, """
 Chris Griffin
 Christopher Robin
@@ -38799,280 +38799,280 @@ Bobby Hill|bobby
 """)
 
 _rare_turn('Name an animal whose name starts with the letter B', SCI, 'd_banimals', """
-Bear
 Bird
-Bat
-Bee
-Butterfly
-Bull
-Buffalo
-Bison
-Beaver
-Baboon
-Badger
-Bobcat
-Bunny|bunny rabbit
-Beetle
-Blue jay|bluejay
 Blue whale
-Bald eagle
-Boar
-Boa constrictor|boa
-Bass
-Barracuda
-Bulldog
-Beagle
-Boxer
-Border collie
-Basset hound
-Bloodhound
-Bernese mountain dog|bernese
-Bichon frise|bichon
-Boston terrier
-Bull terrier
-Bullmastiff
-Belgian Malinois
-Basenji
-Borzoi
-Briard
-Brittany|brittany spaniel
-Bengal tiger
-Bengal cat|bengal
-Black bear
-Brown bear
-Black widow|black widow spider
-Black mamba
-Blackbird
-Bluebird
-Bluegill
-Blowfish
-Blobfish
-Barnacle|barnacles
-Beluga|beluga whale
-Bighorn sheep|bighorn
+Bunny|bunny rabbit
 Binturong|bearcat
-Bongo
+Bald eagle
+Brown bear
+Bat
+Bear
+Bobcat
+Bedbug|bed bug
+Brown recluse|brown recluse spider
+Belgian Malinois
+Burro
+Brittany|brittany spaniel
+Boar
+Beaver
+Billy goat
+Black widow|black widow spider
+Black panther
+Blue-ringed octopus|blue ringed octopus
 Bonobo
-Bandicoot
-Bilby
-Budgie|budgerigar
-Buzzard
-Booby|blue-footed booby|blue footed booby
-Bittern
-Bobolink
-Bunting
-Bobwhite|bobwhite quail
-Barn owl
-Barred owl
-Burrowing owl
-Bantam|bantam chicken
-Bullfrog
-Box turtle
-Bearded dragon
-Basilisk|basilisk lizard
-Bushmaster
-Boomslang
+Bernese mountain dog|bernese
+Bee
+Border collie
+Barnacle|barnacles
+Bumblebee|bumble bee
+Bengal tiger
+Butterfly
+Badger
+Bison
+Beagle
 Bull shark
 Basking shark
-Blue shark
-Blacktip shark|blacktip reef shark
-Bonito
-Bream
-Burbot
-Betta|betta fish
-Butterflyfish|butterfly fish
-Brine shrimp
-Bumblebee|bumble bee
-Bedbug|bed bug
-Botfly|bot fly
-Boll weevil
-Blowfly|blow fly
-Black fly
-Brown recluse|brown recluse spider
-Burro
-Bronco
-Buck
-Billy goat
-Bullock
-Brahman|brahman bull|brahma bull
-Bactrian camel
-Barbary macaque
-Bushbaby|bush baby
-Bush pig|bushpig
-Blesbok
-Bontebok
-Blackbuck
-Bharal|blue sheep
-Banteng
-Babirusa
-Beaked whale
-Bowhead whale|bowhead
-Bottlenose dolphin
-Bearded seal
-Brachiosaurus
-Brontosaurus
-Baryonyx
-Bettong
-Brolga
-Bowerbird
-Bee-eater|bee eater
-Bulbul
-Barbet
-Bushtit
-Brown pelican
-Black swan
-Bufflehead
-Brant|brant goose
-Barnacle goose
-Bluefin tuna|bluefin
-Blue marlin
-Blue crab
-Blue tang
-Banana slug
-Box jellyfish
-Brittle star
-Bobtail squid
-Blue-ringed octopus|blue ringed octopus
-Bird of paradise
-Balinese cat|balinese
-Birman
-Bombay cat|bombay
-British Shorthair
-Burmese python
-Burmese cat|burmese
-Bat-eared fox|bat eared fox
-Black-footed ferret|black footed ferret
-Black panther
-Black rhino|black rhinoceros
-Bush Dog
+Bengal cat|bengal
+Black mamba
+Beetle
 Bush elephant|african bush elephant
-Boxelder bug
-Bushbuck
-Brown hyena
+Brahma
+Barbary lion
+British Shorthair
+Blue jay|bluejay
+Bulldog
+Barracuda
+Bull terrier
+Box jellyfish
+Borzoi
+Baboon
+Burmese python
+Basilisk|basilisk lizard
+Bichon frise|bichon
+Bowhead whale|bowhead
+Botfly|bot fly
+Bombay cat|bombay
+Brachiosaurus
+Basenji
+Barred owl
+Basset hound
+Blowfish
+Barramundi
+Bactrian camel
+Brahman|brahman bull|brahma bull
+Bloodhound
+Brown rat
+Bushbaby|bush baby
+Ball python
+Bird of paradise
+Brontosaurus
+Bullet ant
+Boomslang
+Boston terrier
+Bull
+Beluga Sturgeon
+Boxer
+Black rhino|black rhinoceros
+Barn owl
+Bighorn sheep|bighorn
+Boa constrictor|boa
+Black rat
+Bald-faced hornet|bald faced hornet
+Bottlenose dolphin
+Barn swallow
+Bluntnose Sixgill Shark
+Bullmastiff
+Bandicoot
+Bearded dragon
+By-the-wind sailor|by the wind sailor
+Bornean orangutan
+Blackbuck
+Black swan
+Bombardier beetle
+Burrowing owl
+Booby|blue-footed booby|blue footed booby
+Bush Dog
+Black caiman
+Burmese cat|burmese
+Bee hummingbird
+Bush cricket
+Black fly
+Bobbit worm
+Black-footed ferret|black footed ferret
+Black vulture
+Bluegill
+Blue shark
+Barbary macaque
+Bat-eared fox|bat eared fox
+Beaked whale
+Babirusa
+Bonito
+Black-billed magpie|black billed magpie
 Brown trout
-Brook trout
-Bull trout
+Blue-tongued skink|blue tongue skink
+Baryonyx
+Banana slug
+Brine shrimp
+Bristle worm
+Barnacle goose
+Bluebird
+Blue-and-yellow macaw|blue and yellow macaw|blue macaw
+Blue-and-gold macaw|blue and gold macaw
+Barreleye
+Birman
+Buffalo
 Bowfin
 Bluefish
-Bonefish
-Barramundi
-Boxfish
-Batfish
+Burbot
+Black-tailed jackrabbit
+Black-capped chickadee|black capped chickadee
+Banteng
+Blue tang
+Blue tit
+Brown hyena
+Blobfish
+Bream
+Bull snake|bullsnake
+Bongo
+Brook trout
+Brown pelican
+Blue wildebeest
+Baltimore oriole
+Bowerbird
+Bagworm
+Blacktip shark|blacktip reef shark
+Boll weevil
+Brittle star
+Bustard
+Blister beetle
+Balinese cat|balinese
+Bee Fly
+Belted kingfisher
+Brown anole
+Bulbul
+Bee-eater|bee eater
+Booklouse|book louse
+Barbary sheep
+Bengal Monitor
+Bufflehead
+Brown bat|little brown bat
+Black-tailed deer|blacktail deer
+Bichir
+Buzzard
+Betta|betta fish
+Brant|brant goose
+Bush pig|bushpig
+Bharal|blue sheep
+Bilby
+Bearded seal
+Bonnethead shark|bonnethead
+Box turtle
+Banded gecko
+Brown thrasher
+Bar-headed goose|bar headed goose
+Bittern
+Butterflyfish|butterfly fish
+Black grouse
+Briard
+Black-tailed prairie dog
+Bateleur
+Bluebottle jellyfish
+Broad-winged hawk|broad winged hawk
+Bohemian waxwing
+Bark beetle
+Black stork
+Blanket Octopus
 Bigeye tuna
+Bullhead|bullhead catfish
+Blanding's turtle
+Brolga
+Bonefish
+Bezoar ibex
+Bronco
+Bank swallow
+Black bear
+Bobolink
+Blue mussel
+Bamboo rat
+Bank vole
+Bull trout
 Black sea bass
 Black drum
-Bull snake|bullsnake
-Brown snake
-Black racer
-Black rat snake
-Ball python
-Blue-tongued skink|blue tongue skink
-Banded gecko
-Bog turtle
-Blanding's turtle
-Bullhead|bullhead catfish
-Bichir
-Barb
-Bristlenose pleco
-Bluebottle|bluebottle fly
-Blister beetle
-Bombardier beetle
-Bark beetle
-Black ant
-Bullet ant
-Bagworm
-Backswimmer
-Bush cricket
-Brown bat|little brown bat
-Bulldog bat
-Blue heron
-Black vulture
-Black-capped chickadee|black capped chickadee
-Baltimore oriole
-Barn swallow
-Bank swallow
-Belted kingfisher
-Bohemian waxwing
-Brown thrasher
-Bewick's wren
-Blue grouse
-Black grouse
-Bustard
-Babbler
-Bananaquit
-Bellbird
-Blue-and-yellow macaw|blue and yellow macaw|blue macaw
-Bourke'S Parakeet
-Barbary lion
-Barbary sheep
-Bezoar ibex
-Blue wildebeest
-Bay duiker
-Beisa oryx
-Brocket deer
-Black-tailed deer|blacktail deer
-Black-tailed prairie dog
-Black-tailed jackrabbit
-Brush rabbit
-Brown rat
-Black rat
-Bank vole
-Beach mouse
-Bushy-tailed woodrat
-Bamboo rat
-Bamboo lemur
-Black lemur
-Black howler monkey|black howler
-Bearded saki
-Bald uakari
+Blue iguana
+Blackbird
 Blue monkey
-Bornean orangutan
-Beluga Sturgeon
-Bluntnose Sixgill Shark
-Bamboo shark
-Bonnethead shark|bonnethead
-Blanket Octopus
-Bay scallop
-Blue mussel
-Bubble snail
-Bobbit worm
-Bristle worm
-Blood worm|bloodworm
-Brain coral
-Barrel sponge
-By-the-wind sailor|by the wind sailor
-Bluebottle jellyfish
-Blue-and-gold macaw|blue and gold macaw
-Blue tit
-Bullfinch
-Black stork
-Bateleur
-Broad-winged hawk|broad winged hawk
-Black-billed magpie|black billed magpie
-Bee hummingbird
-Brahma
+Bananaquit
+Backswimmer
+Bass
+Blesbok
+Bald uakari
+Bontebok
 Band-tailed pigeon|band tailed pigeon
-Black duck|american black duck
-Bar-headed goose|bar headed goose
-Black-necked Swan|black necked swan
-Blood python
+Bobtail squid
 Black-headed python|black headed python
 Blind snake|worm snake
-Big-headed Turtle|big headed turtle
-Blue iguana
-Broad-headed skink|broad headed skink
-Black caiman
-Brown anole
-Bengal Monitor
+Bushy-tailed woodrat
+Boxfish
+Boxelder bug
+Bristlenose pleco
+Bamboo shark
+Bourke'S Parakeet
+Bettong
+Bluefin tuna|bluefin
+Black-necked Swan|black necked swan
+Beisa oryx
+Bewick's wren
+Brush rabbit
+Bullfrog
+Blood python
+Bushtit
 Beauty snake
-Blue morpho|morpho
-Buckeye butterfly|buckeye
+Bog turtle
+Broad-headed skink|broad headed skink
+Brain coral
+Black howler monkey|black howler
+Brocket deer
+Big-headed Turtle|big headed turtle
+Blue marlin
+Bubble snail
 Birdwing
-Booklouse|book louse
-Bald-faced hornet|bald faced hornet
-Bee Fly
+Blood worm|bloodworm
+Bay scallop
+Bluebottle|bluebottle fly
+Barrel sponge
+Bay duiker
+Buckeye butterfly|buckeye
+Bullfinch
 Blenny
-Barreleye
+Black rat snake
+Black racer
+Buck
+Barb
+Bamboo lemur
+Bearded saki
+Blue crab
+Bulldog bat
+Black lemur
+Budgie|budgerigar
+Blue grouse
+Beluga|beluga whale
+Bobwhite|bobwhite quail
+Blue heron
+Bunting
+Bullock
+Bushmaster
+Brown snake
+Blue morpho|morpho
+Bantam|bantam chicken
+Beach mouse
+Bushbuck
+Batfish
+Bellbird
+Blowfly|blow fly
+Barbet
+Black ant
+Babbler
+Black duck|american black duck
 Basslet|royal gramma
 """, """
 Dog
@@ -40113,416 +40113,416 @@ Zach
 
 # ---- Day 28 ----
 _rare_turn('Name a famous person whose first name is Tom, Tommy or Thomas', POP, 'd_toms', """
-Tom Hanks|hanks
-Tom Cruise|cruise
-Tom Brady|brady
-Tom Holland|holland
-Thomas Edison|edison
-Thomas Jefferson|jefferson
-Tom Hardy
-Tom Petty|petty
-Tom Selleck|selleck
-Tom Jones
-Tom Hiddleston|hiddleston
-Tommy Lee Jones
-Tom Felton|felton
-Tommy Lee
-Tom Segura|segura
-Tom Green
-Tom Arnold
-Tom Bergeron|bergeron
-Tom Brokaw|brokaw
-Tom Clancy|clancy
-Tommy Hilfiger|hilfiger
-Tom Ford
-Tom Waits|waits
-Tom Morello|morello
-Tom DeLonge|delonge
-Tom Landry|landry
-Tom Coughlin|coughlin
-Tom Izzo|izzo
-Tom Thibodeau|thibodeau|thibs
-Tom Osborne
-Tom Glavine|glavine
-Tom Seaver|seaver
-Tommy Lasorda|lasorda
-Tom Watson
-Tom Kite
-Tom Lehman
-Tom Kim
-Tom Daley|daley
-Tom Wilkinson
-Tom Hulce|hulce
-Tom Sizemore|sizemore
-Tom Skerritt|skerritt
-Tom Berenger|berenger
-Tom Everett Scott
-Tom Welling|welling
-Tom Ellis
-Tom Payne
-Tom Hollander|hollander
-Tom Courtenay
-Tom Baker
-Tom Kenny
-Tom Papa
-Thomas Lennon
-Thomas Middleditch|middleditch
-Thomas Haden Church
-Thomas Jane
-Thomas Gibson
-Thomas Brodie-Sangster|thomas brodie sangster
-Thomas Mann
-Thomas Hardy
-Thomas Paine|paine
-Thomas More
-Thomas Aquinas|aquinas
-Thomas Hobbes|hobbes
-Thomas Becket|becket
-Thomas Cromwell
-Thomas Malthus|malthus
-Thomas Pynchon|pynchon
-Thomas Wolfe
-Tom Wolfe
-Thomas Keller
-Thomas Rhett
-Thomas Dolby|dolby
-Thomas Muller|thomas müller|muller
-Thomas Tuchel|tuchel
-Thomas Partey|partey
-Thomas Bryant
-Thomas Davis
-Thomas Jones
-Thomas Morstead|morstead
-Thomas Hearns|tommy hearns|hearns
-Thomas Kinkade|kinkade
-Thomas Gainsborough|gainsborough
-Thomas Cole
-Thomas Eakins|eakins
-Thomas Nast|nast
-Thomas Sowell|sowell
-Thomas Friedman|tom friedman
-Thomas Piketty|piketty
 Thomas Massie|massie
-Tom Cotton
-Tom Emmer|emmer
-Tom Tucker
-Tom DeLay|delay
-Tom Daschle|daschle
-Tom Ridge
-Tom Vilsack|vilsack
-Tom Steyer|steyer
-Tom Hayden
-Tom Coburn|coburn
-Thom Tillis|tom tillis|tillis
-Thom Yorke|tom yorke|yorke
-Tom Colicchio|colicchio
-Tom Anderson|myspace tom
-Tom Sandoval|sandoval
-Tom Schwartz
-Colonel Tom Parker|tom parker
-Tom Mison
-Tom Bateman
-Tom Blyth
-Tom Hopper
-Tom Glynn-Carney|tom glynn carney
+Tom Holland|holland
+Tom Cruise|cruise
+Tom Hardy
+Tom Hanks|hanks
+Tom Brady|brady
+Thomas Jefferson|jefferson
+Tom Hiddleston|hiddleston
+Tom Selleck|selleck
+Tommy Lee Jones
+Tom Jones
+Tom Petty|petty
+Tommy Lee
+Thomas Haden Church
 Tom Sturridge|sturridge
+Thomas Brodie-Sangster|thomas brodie sangster
 Tom Burke
-Tom Cullen
-Tom Mix
-Tom Bosley|bosley
-Tom Poston|poston
-Tom Smothers|tommy smothers
-Tom Snyder
-Tom Joyner|joyner
-Tom Verducci|verducci
-Tom Rinaldi|rinaldi
-Tom Jackson
-Tom Flores|flores
-Tom Moore
-Tom Crean|crean
-Tom Gugliotta|gugliotta
-Tom Chambers
-Tom Heinsohn|tommy heinsohn|heinsohn
-Tom Gola|gola
-Tom Brunansky|brunansky
-Tom Gordon|flash gordon
-Tom Henke|henke
-Tom Candiotti|candiotti
-Tom Browning
-Tom Kelly
-Tom Paciorek
-Tom Barrasso|barrasso
-Tom Wilson
-Tom Ricketts|ricketts
-Tom Benson
-Tom Gores|gores
-Tom Dwan|dwan
-Tom Aspinall|aspinall
-Tom Lawlor
-Tom Zbikowski|zbikowski
-Tom Boonen|boonen
-Tom Dumoulin|dumoulin
-Tom Pidcock|pidcock
-Tom Kristensen
-Tom Sneva|sneva
-Tom Curran
-Tom Latham
-Tom Curry
-Tom Heaton
-Tom Cleverley|cleverley
-Tom Finney|finney
-Tom Huddlestone|huddlestone
-Tom Ince
-Tom Davies
-Tom Cairney|cairney
-Tom Scott
-Tom Fletcher
-Tom Grennan|grennan
-Tom Walker
-Tom Odell|odell
-Tom Chaplin
-Tom Meighan
-Tom Hamilton
-Tom Johnston
-Tom Scholz|scholz
-Tom T. Hall|tom t hall
-Tom Paxton|paxton
-Tom Rush
-Tom Lehrer|lehrer
-Tom Verlaine|verlaine
-Tom Robinson
-Tom Bailey
-Tom Dumont|dumont
-Tom Higgenson
-Tom Keifer|keifer
+Tom Waits|waits
 Tom Kaulitz|kaulitz
-Tom Misch|misch
-Tom Araya|araya
-Tom Fogerty
-Tom Stoppard|stoppard
-Tom Hooper
-Tom McCarthy
-Tom Tykwer|tykwer
-Tom Shadyac|shadyac
-Tom Holkenborg|junkie xl
-Tom Savini|savini
-Tom Fontana
-Tom Perrotta|perrotta
-Tom Robbins
-Tom Clark
-Tom Peters
-Tom Llamas|llamas
-Tom Costello
-Tom Skilling|skilling
-Tom Bradley
-Tom Menino|menino
-Tom Kean
-Tom Wolf
-Tom Corbett
-Tom Harkin|harkin
-Tom Carper|carper
-Tom Udall
-Tom Perez
-Tom Homan|homan
-Tom Price
-Tom Tancredo|tancredo
-Tom Suozzi|suozzi
-Tom McClintock|mcclintock
-Tom Foley
-Tom Lantos|lantos
-Tom Herman
-Tom Allen
-Tom Dempsey
-Tom Rathman|rathman
-Tom Nalen
-Tom Mack
-Tom Fears
-Tom Matte
-Tom Rafferty
-Tom Banks
-Tommy Tuberville|tuberville
-Tommy Thompson
-Tommy Chong|chong
-Tommy Davidson
-Tommy Wiseau|wiseau
-Tommy Shaw
-Tommy James
-Tommy Dorsey|dorsey
-Tommy John
-Tommy Pham|pham
-Tommy Edman|edman
-Tommy DeVito|devito
-Tommy Fleetwood|fleetwood
-Tommy Haas|haas
-Tommy Paul
-Tommy Morrison
-Tommy Fury
-Tommy Dreamer
-Tommy Maddox|maddox
-Tommy Kramer
-Tommy Tremble
-Tommy Amaker|amaker
-Tommy Lloyd
-Tommy Bowden
-Tommy Rees|rees
-Tommy Cooper
-Tommy Steele
-Tommy Emmanuel
-Tommy Stinson|stinson
-Tommy Ramone
-Tommy Thayer|thayer
-Tommy Moe
-Tommy Caldwell
-Tommy Kahnle|kahnle
-Tommy La Stella|la stella
-Tommy Hunter
-Tommy Milone|milone
-Tommy Davis
-Tommy Henrich|henrich
-Tommy Herr
-Tommy Nobis|nobis
-Tommy McDonald
-Tommy Armour|armour
-Tommy Bolt
-Tommy Aaron
-Tommy Robredo|robredo
-Tommy Hitchcock
-Tommy Burns
-Tommy Farr
-Tommy Gibbons
-Tommy Loughran|loughran
-Tommy Ford
-Tommy Kirk
-Tommy Rettig|rettig
-Tommy Sands
-Tommy Roe
-Tommy Cash
-Tommy Tune|tune
+Tom Welling|welling
+Thomas Cromwell
+Thomas Edison|edison
+Tom Sizemore|sizemore
+Tom Ellis
+Tom Bateman
+Tom Skerritt|skerritt
+Tom Segura|segura
+Thomas More
+Tom Blyth
+Tom Berenger|berenger
+Tom Felton|felton
+Thomas Aquinas|aquinas
+Thomas Jane
+Tom Hollander|hollander
+Tom Clancy|clancy
+Thomas Muller|thomas müller|muller
+Tom Aspinall|aspinall
 Tommy Mottola|mottola
-Tommy Boyce
-Thomas Bangalter|bangalter
-Thomas Newman
-Thomas Tallis|tallis
-Thomas Arne
-Thomas Mars
-Thomas Anders
-Thomas Vinterberg|vinterberg
-Thomas Carter
-Thomas Schlamme|schlamme
-Thomas Kretschmann|kretschmann
+Tom Morello|morello
+Thomas Mann
 Thomas Sadoski|sadoski
-Thomas Ian Nicholas
-Thomas Dekker
-Thomas Doherty
-Thomas Barbusca
-Thomas F. Wilson|thomas f wilson
-Thomas Carlyle|carlyle
-Thomas Gray
-Thomas Mallory|thomas malory|malory
-Thomas Merton|merton
-Thomas Kuhn|kuhn
-Thomas Nagel|nagel
-Thomas Harris
-Thomas Keneally|keneally
-Thomas Bernhard
-Thomas Middleton
-Thomas Kyd|kyd
-Thomas Wyatt
-Thomas Cranmer|cranmer
+Thom Yorke|tom yorke|yorke
+Tommy Chong|chong
+Tommy Morrison
+Tom Ford
+Thomas Sowell|sowell
+Tom Kenny
+Tommy Paul
 Thomas Wolsey|cardinal wolsey|wolsey
+Tommy Wiseau|wiseau
+Tommy Tuberville|tuberville
+Thomas Sankara|sankara
+Tom Wilkinson
+Thomas Tuchel|tuchel
+Thomas Bangalter|bangalter
+Thomas Pynchon|pynchon
+Tom Green
+Tommy DeVito|devito
+Thomas Paine|paine
+Tom Hulce|hulce
+Tom DeLonge|delonge
+Thomas Gibson
+Thomas Lennon
+Thomas Becket|becket
+Colonel Tom Parker|tom parker
+Tommy Fury
+Thomas Doherty
+Thom Tillis|tom tillis|tillis
+Tom Arnold
+Tom Hopper
+Tom Baker
+Thomas Hardy
+Tom Everett Scott
+Tommy Fleetwood|fleetwood
+Thomas Hobbes|hobbes
+Thomas Frank
+Tom Sandoval|sandoval
+Tommy Hilfiger|hilfiger
+Tom Cotton
+Thomas Middleditch|middleditch
+Thomas F. Wilson|thomas f wilson
+Tom Cullen
+Tom Stoppard|stoppard
+Tom Hayden
+Thomas Hearns|tommy hearns|hearns
+Tom Fogerty
+Thomas Kretschmann|kretschmann
+Tom Grennan|grennan
+Thomas Partey|partey
+Tom Brokaw|brokaw
+Thomas Ian Nicholas
+Tommy Davidson
+Tom Tucker
+Thomas Cranmer|cranmer
+Tom Lehrer|lehrer
+Thomas Dewey|dewey
+Tom Bosley|bosley
+Tom Heaton
+Tom MacDonald
+Tom Homan|homan
+Tom Fletcher
+Tom Glynn-Carney|tom glynn carney
+Thomas Castellanos
+Tom Steyer|steyer
+Tom Courtenay
+Tom Payne
+Tommy Cooper
+Tom Wolfe
+Thomas Rhett
+Tom Daley|daley
+Tommy John
+Thomas Carlyle|carlyle
+Thomas Meunier|meunier
+Thomas Keller
+Tommy Ramone
+Tommy Shaw
+Tom Higgenson
+Tom Bergeron|bergeron
+Thomas Mars
+Tom Scott
+Tom Scholz|scholz
+Tom Jackson
+Thomas Dolby|dolby
+Tom Seaver|seaver
+Thomas Wolfe
+Thomas Merton|merton
+Tom Odell|odell
+Tom Poston|poston
+Tom Allen
+Thomas Tallis|tallis
+Tom Osborne
+Thomas Harris
+Thomas Anders
+Thomas Newman
+Tom McCarthy
+Tom Landry|landry
+Thomas Kinkade|kinkade
+Tom Araya|araya
+Tom Savini|savini
+Tom Cleverley|cleverley
+Tommy Steele
+Tom Llamas|llamas
+Tom Smothers|tommy smothers
+Tommy Lasorda|lasorda
+Tom Ince
+Tommy Kirk
+Tom Kerridge|kerridge
+Thomas Mattingly|ken mattingly
+Thomas Dekker
+Tommy Sands
+Thomas Kuhn|kuhn
+Tom Anderson|myspace tom
+Tommy James
+Thomas Malthus|malthus
+Thomas Crapper|crapper
+Tom Davies
+Thomas Lemar|lemar
+Tommy Rettig|rettig
+Tom Meighan
+Tom Glavine|glavine
+Tom Bradley
+Tom Verlaine|verlaine
+Tom Mix
+Thomas Gravesen|gravesen
+Tom Johnston
+Tom Keifer|keifer
+Tom Hooper
+Tommy Aldridge|aldridge
+Tom Watson
+Tommy Emmanuel
+Tom Snyder
+Tom Mison
+Tom Cairney|cairney
+Tom Emmer|emmer
+Tom Chaplin
+Thomas Piketty|piketty
+Tom Suozzi|suozzi
+Tom T. Hall|tom t hall
+Tommy Caldwell
+Thomas Huxley|huxley
+Tom Daschle|daschle
+Tommy Edman|edman
+Tom Kean
+Tommy Dorsey|dorsey
+Tommy Rees|rees
+Thomas Wyatt
+Tom Pidcock|pidcock
+Thomas Vermaelen|vermaelen
+Tommy Dreamer
+Thomas Nagel|nagel
+Thomas Eagleton|eagleton
+Tommy Davis
+Tommy Thayer|thayer
 Thomas Fairfax|fairfax
 Thomas Gage|gage
-Thomas Hooker
-Thomas Hutchinson
-Thomas Pinckney|pinckney
-Thomas Hart Benton
-Thomas Dewey|dewey
-Thomas Marshall
-Thomas Eagleton|eagleton
-Thomas Sankara|sankara
-Thomas Jackson|stonewall jackson
+Thomas Tull|tull
+Tom Coughlin|coughlin
+Tom Thibodeau|thibodeau|thibs
+Tommy Pham|pham
+Tom Schwartz
+Thomas Vinterberg|vinterberg
+Tom Flores|flores
+Tom Bailey
+Tom Kim
+Thomas Cole
+Thomas Nast|nast
+Thomas Gainsborough|gainsborough
+Tom Chambers
+Tommy Tiernan|tiernan
+Tom Robbins
+Tom Herman
+Tom Gores|gores
+Tom Moore
+Tom Hamilton
+Tom Colicchio|colicchio
+Thomas Kuc
+Thomas Bernhard
+Tommy Tune|tune
+Tom Wolf
+Thomas Friedman|tom friedman
+Tom Heinsohn|tommy heinsohn|heinsohn
+Tommy Cash
+Tommy Thompson
+Tom Harkin|harkin
+Tommy Richman|richman
+Thomas Hitzlsperger|hitzlsperger
+Thomas Bryant
+Tommy Haas|haas
+Tom Kennedy
+Tom Benson
+Tom DeLay|delay
+Tom Huddlestone|huddlestone
+Tom Shadyac|shadyac
+Tom Papa
+Thomas Jones
+Tom Tykwer|tykwer
+Tom Curran
+Thomas Mallory|thomas malory|malory
+Tom Paxton|paxton
 Thomas Cook
-Thomas Crapper|crapper
-Thomas Newcomen|newcomen
+Tom Robinson
+Tom Vilsack|vilsack
+Tom Holkenborg|junkie xl
+Tom Ridge
+Tommy Stinson|stinson
+Tom Dwan|dwan
+Tom Thomson
+Tommy Boyce
+Tom Perrotta|perrotta
+Tom Crean|crean
+Tom Wilson
+Tom Foley
+Tom Dempsey
+Thomas Schlamme|schlamme
 Thomas Telford|telford
 Thomas Young
-Thomas Huxley|huxley
-Thomas Hunt Morgan
-Thomas Watson|thomas j. watson
-Thomas Lipton|lipton
-Thomas Burberry|burberry
-Thomas Mifflin
-Thomas Tull|tull
-Thomas Pesquet|pesquet
-Thomas Stafford
-Thomas Mattingly|ken mattingly
-Thomas Bach
-Thomas Bjorn|bjørn
-Thomas Pieters|pieters
-Thomas Detry|detry
-Thomas Enqvist|enqvist
-Thomas Johansson
-Thomas Muster|muster
-Thomas Voeckler|voeckler
-Thomas Frank
-Thomas Lemar|lemar
-Thomas Meunier|meunier
-Thomas Vermaelen|vermaelen
-Thomas Delaney
-Thomas Hitzlsperger|hitzlsperger
-Thomas Gravesen|gravesen
-Thomas Sorensen
-Thomas Hassler|hässler
-Thomas Vanek|vanek
-Thomas Chabot|chabot
-Thomas Greiss|greiss
-Thomas Robinson
-Thomas Welsh
-Thomas Castellanos
-Thomas Dimitroff|dimitroff
-Thomas Brown
+Tom Perez
+Tom Lehman
+Tom McClintock|mcclintock
+Tommy Roe
+Tom Finney|finney
+Tom Misch|misch
 Thomas Hammock
-Tommy Richman|richman
-Tom Kennedy
-Tom Weiskopf|weiskopf
-Thomas Moran|moran
-Tom Wesselmann|wesselmann
-Tom Thomson
-Tom Tupa|tupa
-Thomas Steen|steen
-Tom Jager|jager
-Thomas Rohler
-Tom Walsh
-Tommy Kono|kono
-Tom Brands|brands
-Tommy Aldridge|aldridge
-Tom Herr|herr
-Thomas N'Kono|thomas nkono|nkono
-Thomas Sanders
-Thomas Kuc
-Tom MacDonald
-Tom Okker|okker
-Tom Kerridge|kerridge
-Tom Aikens
-Tom Jarriel
-Thomas Roberts
+Thomas Hart Benton
+Tom Izzo|izzo
+Tom Joyner|joyner
+Tom Lantos|lantos
 Tom Bradby|bradby
-Tom Grunick
-Thomas Cavendish|cavendish
-Tom Avery
-Tom Cheek|cheek
-Tom Hammond|hammond
+Tom Gugliotta|gugliotta
+Tom Fontana
+Thomas Barbusca
+Tom Curry
+Thomas Eakins|eakins
+Thomas Sanders
+Thomas Muster|muster
+Thomas Keneally|keneally
+Tom Rush
+Tom Kristensen
+Thomas Robinson
+Thomas Bach
+Tom Dumont|dumont
+Tom Price
+Tom Carper|carper
+Tom Kite
+Thomas Delaney
+Tom Udall
+Tommy Burns
+Tom Menino|menino
+Tom Corbett
+Thomas Hassler|hässler
+Tommy Maddox|maddox
+Tom Skilling|skilling
+Tom Weiskopf|weiskopf
+Thomas Newcomen|newcomen
+Tommy Bowden
 Tom Pelissero|pelissero
-Tom Durkin|durkin
-Tommy Tiernan|tiernan
+Tom Gordon|flash gordon
+Thomas Lipton|lipton
+Thomas Gray
 Thomas Sumter|sumter
+Tom Aikens
+Tom Walker
+Thomas Morstead|morstead
+Tom Coburn|coburn
+Thomas Carter
+Tom Kelly
 Thomas McKean|mckean
-Thomas Heyward Jr.|thomas heyward jr|heyward
-Thomas Lynch Jr.|thomas lynch jr|lynch
+Tom Lawlor
+Thomas Hutchinson
+Thomas Sorensen
+Thomas N'Kono|thomas nkono|nkono
+Tommy Lloyd
+Thomas Mifflin
+Thomas Pinckney|pinckney
+Tommy Kramer
+Thomas Burberry|burberry
+Tom Latham
+Tom Rathman|rathman
+Thomas Hunt Morgan
+Thomas Hooker
+Tom Barrasso|barrasso
+Thomas Vanek|vanek
+Thomas Johansson
+Tom Tupa|tupa
+Thomas Moran|moran
+Thomas Brown
+Tom Costello
+Tom Tancredo|tancredo
+Thomas Pesquet|pesquet
+Tommy Tremble
+Thomas Kyd|kyd
+Tom Dumoulin|dumoulin
+Tom Zbikowski|zbikowski
+Tommy Nobis|nobis
 Thomas Nelson Jr.|thomas nelson jr|thomas nelson
-Thomas Stone
-Thomas Fitzsimons
+Tommy Kahnle|kahnle
+Tommy McDonald
+Tom Browning
+Thomas Enqvist|enqvist
+Tom Brands|brands
+Thomas Cavendish|cavendish
+Tom Boonen|boonen
+Thomas Middleton
+Tom Rinaldi|rinaldi
+Tom Candiotti|candiotti
+Tommy Armour|armour
+Tom Fears
+Tom Peters
+Tommy Amaker|amaker
+Tom Henke|henke
+Tom Paciorek
+Tommy Herr
+Tom Herr|herr
+Thomas Arne
+Thomas Chabot|chabot
+Thomas Roberts
+Tom Sneva|sneva
+Thomas Watson|thomas j. watson
+Tom Gola|gola
+Tommy La Stella|la stella
+Thomas Lynch Jr.|thomas lynch jr|lynch
+Tommy Hunter
+Tom Hammond|hammond
+Tom Verducci|verducci
+Tommy Aaron
 Thomas Conway|conway
+Thomas Bjorn|bjørn
+Tommy Robredo|robredo
+Tom Cheek|cheek
+Tom Matte
+Tommy Farr
+Tom Wesselmann|wesselmann
+Thomas Stone
+Tom Brunansky|brunansky
+Tommy Loughran|loughran
+Thomas Davis
+Thomas Detry|detry
+Thomas Heyward Jr.|thomas heyward jr|heyward
+Thomas Welsh
+Thomas Rohler
+Tom Nalen
+Tom Okker|okker
+Thomas Steen|steen
+Thomas Dimitroff|dimitroff
+Tom Mack
+Thomas Pieters|pieters
+Tom Walsh
+Thomas Voeckler|voeckler
+Tommy Henrich|henrich
+Thomas Stafford
+Tommy Milone|milone
+Tommy Bolt
+Tommy Kono|kono
+Tom Ricketts|ricketts
+Tom Grunick
+Tommy Hitchcock
+Tom Durkin|durkin
+Tom Clark
+Tommy Gibbons
+Thomas Greiss|greiss
+Thomas Fitzsimons
+Tom Rafferty
+Thomas Jackson|stonewall jackson
+Tom Banks
+Tom Jager|jager
+Tommy Moe
+Thomas Marshall
+Tom Jarriel
+Tom Avery
+Tommy Ford
 """, """
 Tom Sawyer
 Tom Riddle
