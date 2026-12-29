@@ -19849,200 +19849,200 @@ Antarctica
 
 # ---- Day 16 ----
 _rare_turn('Name a song with a city, state or country in the title', 'Music', 'd_placesongs', """
-Sweet Home Alabama
-Hotel California
-New York, New York|new york new york
-Empire State of Mind
-California Gurls|california girls
-Georgia on My Mind
-Take Me Home, Country Roads|country roads|take me home country roads
-Born in the U.S.A.|born in the usa
-Africa
-Viva Las Vegas
-Party in the U.S.A.|party in the usa
-California Dreamin'|california dreamin|california dreaming
-Sweet Home Chicago
-Kokomo
-Carolina in My Mind
-California Love
-Walking in Memphis
-Midnight Train to Georgia
-Kansas City
-Chicago
-Philadelphia Freedom
-Streets of Philadelphia
-Detroit Rock City
-Houston
-Miami
-Havana
-London Calling
-Werewolves of London
-Waterloo
-Barcelona
-Budapest
-Florida!!!|florida
-Paris
-Vienna
-Kashmir
-China Girl
-Back in the U.S.S.R.|back in the ussr
-Ohio
-Oklahoma!|oklahoma
-Tennessee Whiskey
-Georgia
-Texas Hold 'Em|texas hold em
-All My Ex's Live in Texas|all my exs live in texas
-Amarillo by Morning
-Galveston
-Wichita Lineman
-By the Time I Get to Phoenix
-Do You Know the Way to San Jose
+India
+New York City
+Japan
+Hawaii
+Spain
+Vietnam
+Tokyo
 San Francisco (Be Sure to Wear Flowers in Your Hair)|san francisco
-I Left My Heart in San Francisco
-Going to California
-California
-Californication
-Dani California
-L.A. Woman|la woman
-I Love L.A.|i love la
-Hollywood
-Hollywood Nights
-Malibu
-Beverly Hills
-Santa Monica
-Ventura Highway
-Waking Up in Vegas
-Folsom Prison Blues
-Jackson
-Memphis
-Chattanooga Choo Choo
-Tennessee
-Kentucky Rain
-Blue Moon of Kentucky
-My Old Kentucky Home
-Louisiana Saturday Night
-Sweet Virginia
-Carolina
-The Devil Went Down to Georgia|devil went down to georgia
-Rainy Night in Georgia
+Zimbabwe
+Mesopotamia
+Jerusalem
 Atlanta
+Moscow
+Louisiana
+Colorado
+Baltimore
+Houston
+Gary, Indiana|gary indiana
+Bangkok|one night in bangkok
+Indiana
+Idaho
+Boston
+Omaha
+Casablanca
+Hotel California
+Kathmandu|katmandu
+Coming to America
+O Canada
+Take Me Home, Country Roads|country roads|take me home country roads
+Africa
+California Dreamin'|california dreamin|california dreaming
+Meet Me in St. Louis|meet me in st louis
+Sweet Home Alabama
+Kokomo
+Iowa
+St. Louis Blues|st louis blues
+Wichita Lineman
+The Girl from Ipanema|girl from ipanema
+America the Beautiful
+Party in the U.S.A.|party in the usa
+Tennessee Whiskey
+California Love
+Empire State of Mind
+New York, New York|new york new york
+The Devil Went Down to Georgia|devil went down to georgia
+Copacabana
+Werewolves of London
+Back in the U.S.S.R.|back in the ussr
+Fairytale of New York
+Don't Cry for Me Argentina|dont cry for me argentina
+Waterloo
+Istanbul (Not Constantinople)|istanbul
+Kashmir
+Georgia on My Mind
+Walking in Memphis
+Big in Japan
+Folsom Prison Blues
+Kids in America
+California Gurls|california girls
+God Bless America
+Ventura Highway
+China Girl
+Born in the U.S.A.|born in the usa
+Ohio
+Stranger in Moscow
+Havana
+Georgia
+Midnight Train to Georgia
+Surfin' U.S.A.|surfin usa
+Mississippi Queen
+Vienna
+Californication
+Atlantic City
+Streets of Philadelphia
+Amarillo by Morning
+Scotland the Brave
+God Bless the U.S.A.|god bless the usa
+Barcelona
+The Yellow Rose of Texas|yellow rose of texas
+Dani California
+El Paso
+Philadelphia Freedom
+London Calling
+America
+Texas Hold 'Em|texas hold em
+Chattanooga Choo Choo
+Albuquerque
+Galway Girl
+Jackson
+Panama
+Luckenbach, Texas|luckenbach texas
+Living in America
+No Sleep till Brooklyn
+New York State of Mind
+By the Time I Get to Phoenix
+Tennessee Waltz
+Beverly Hills
+California
+London Bridge
+Okie from Muskogee
+Rio
+Kansas City
+Hollywood
+I Left My Heart in San Francisco
+Allentown
+Carolina in My Mind
+Blame Canada
+Detroit Rock City
+Private Idaho
+Miami
+I Love L.A.|i love la
+Sweet Home Chicago
+My Old Kentucky Home
+Budapest
+Viva Las Vegas
+Massachusetts
+Brazil
+All My Ex's Live in Texas|all my exs live in texas
+Babylon
+Do You Know the Way to San Jose
+Galveston
+Going to California
+Santa Monica
+Deep in the Heart of Texas
+Jersey Girl
+Goodnight Saigon
+L.A. Woman|la woman
+Rainy Night in Georgia
+Marrakesh Express
+Hollywood Nights
+Memphis
+Kentucky Rain
+Kingston Town
+Mississippi
+Malibu
+Cleveland Rocks
+Tulsa Time
+Waking Up in Vegas
+Bali Ha'i|bali hai
+Blue Moon of Kentucky
+Alaska
 Miami 2017
 Key Largo
-Tallahassee Lassie
-Jersey Girl
-Atlantic City
-New York State of Mind
-New York City
+Paris
+Tijuana Taxi
+Tennessee
 Manhattan
-Brooklyn
-No Sleep till Brooklyn
-The Boy from New York City
-Autumn in New York
-Fairytale of New York
-Boston
-Massachusetts
-Allentown
+Sweet Virginia
+Carolina
 Pennsylvania 6-5000
-Baltimore
-Cleveland Rocks
-Detroit City
-Saginaw, Michigan|saginaw michigan
-Indiana
-Gary, Indiana|gary indiana
-Omaha
-Tulsa Time
-Take Me Back to Tulsa
-Okie from Muskogee
+The Boy from New York City
+Kentucky Woman
+North to Alaska
+Nebraska
+R.O.C.K. in the U.S.A.|rock in the usa
+Moonlight in Vermont
+Belfast
+Stars Fell on Alabama
+Florida!!!|florida
+April in Paris
 Texas
-Deep in the Heart of Texas
-The Yellow Rose of Texas|yellow rose of texas
-Luckenbach, Texas|luckenbach texas
-El Paso
-San Antonio Rose
+Jamaica Farewell
+Oklahoma!|oklahoma
+China
+Vegas
+Amsterdam
+Detroit City
+Autumn in New York
+Mexico
+Montana
 Dallas
-Albuquerque
+Louisiana Saturday Night
+San Antonio Rose
+Leaving Las Vegas
+Chicago
+Alabama
 Arizona
 So Long, London|so long london
-Colorado
-Montana
-Alaska
-North to Alaska
-Hawaii
-Blue Hawaii
-America
-Living in America
-Kids in America
-Surfin' U.S.A.|surfin usa
-Down in New Orleans
-R.O.C.K. in the U.S.A.|rock in the usa
-God Bless the U.S.A.|god bless the usa
-God Bless America
-America the Beautiful
-Coming to America
-Mexico
-Tijuana Taxi
-Jamaica Farewell
-Kingston Town
-Panama
-Brazil
-The Girl from Ipanema|girl from ipanema
-Rio
-Copacabana
-Don't Cry for Me Argentina|dont cry for me argentina
-Blame Canada
-O Canada
-London Bridge
-Scotland the Brave
-Galway Girl
-April in Paris
-I Love Paris
-Amsterdam
-Moscow
-Istanbul (Not Constantinople)|istanbul
-Zimbabwe
-China
-Tokyo
-Big in Japan
-Stranger in Moscow
-Japan
-India
-Bangkok|one night in bangkok
-Vietnam
-Goodnight Saigon
-Australia
-Spain
-Arrivederci Roma
-Belfast
-Jerusalem
-Babylon
-Mesopotamia
-Marrakesh Express
-Casablanca
-Kathmandu|katmandu
-Bali Ha'i|bali hai
-Mississippi
-Mississippi Queen
-Alabama
-Stars Fell on Alabama
-Louisiana
-St. Louis Blues|st louis blues
 London Boy
-Meet Me in St. Louis|meet me in st louis
-Nebraska
-Iowa
-Idaho
-Private Idaho
-Vegas
-Leaving Las Vegas
-Tennessee Waltz
-Kentucky Woman
-Carolina Girls
-Delaware
-Moonlight in Vermont
 Portland, Oregon|portland oregon
+Brooklyn
+Arrivederci Roma
+Tallahassee Lassie
+Delaware
+Saginaw, Michigan|saginaw michigan
+Blue Hawaii
+I Love Paris
+Australia
+Down in New Orleans
+The Phony King of England|phony king of england
+Take Me Back to Tulsa
 Tennessee Christmas
 Christmas in New Orleans
-The Phony King of England|phony king of england
+Carolina Girls
 """, """
 Billie Jean
 Thriller
@@ -20077,259 +20077,259 @@ Let It Be
 """)
 
 _rare_turn('Name a TV show about doctors, police or lawyers (a medical, cop or legal show)', POP, 'd_procedurals', """
+The Rookie|rookie
+The Pitt|pitt
 Grey's Anatomy|greys anatomy
-Law & Order|law and order
-ER
-House|house md
-CSI|csi crime scene investigation
+The Mentalist|mentalist
+The Wire|wire
+Twin Peaks
 Law & Order: SVU|svu|law and order svu|special victims unit
-NCIS
-Scrubs
+Better Call Saul
+Person of Interest
 Criminal Minds
 Suits
-The Good Doctor|good doctor
-Chicago P.D.|chicago pd
-Chicago Med
-Blue Bloods
-Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
-Better Call Saul
-The Wire|wire
-Cops
-Miami Vice
-Hawaii Five-0|hawaii five o|hawaii 5-0
+NCIS
+House|house md
+The X-files|x-files
+Daredevil
+Fargo
+True Detective
+High Potential
+The Blacklist|blacklist
+ER
+The Lincoln Lawyer|lincoln lawyer
+Dexter
+Law & Order|law and order
+9-1-1|911
+Dark Winds
+Death in Paradise
 Bones
-Castle
-The Mentalist|mentalist
-Monk
-Columbo
+Will Trent
+The Good Doctor|good doctor
+Mindhunter
+M*A*S*H|mash
 Matlock
-Perry Mason
-NYPD Blue
-Hill Street Blues
-Dragnet
-Adam-12|adam 12
-CHiPs|chips
-T.J. Hooker|tj hooker
-Starsky & Hutch|starsky and hutch
-Kojak
-Cagney & Lacey|cagney and lacey
-Barney Miller
-The Andy Griffith Show|andy griffith show
-Walker, Texas Ranger|walker texas ranger
-In the Heat of the Night
+Midsomer Murders
+Brooklyn Nine-Nine|brooklyn 99|brooklyn nine nine
+Elsbeth
+The Good Wife|good wife
+Mare of Easttown
+FBI
+Chicago P.D.|chicago pd
+Miami Vice
+Blue Bloods
+Lucifer
+Broadchurch
+Columbo
+Castle
+Judge Judy
+S.W.A.T.|swat
+Hannibal
+Presumed Innocent
+Justified
+Chicago Med
+Fringe
+St. Denis Medical|st denis medical
+Bosch
+Line of Duty
+Call the Midwife
+Hawaii Five-0|hawaii five o|hawaii 5-0
+Unforgettable
+Doc
+CSI|csi crime scene investigation
+Rizzoli & Isles|rizzoli and isles
+Everwood
+General Hospital
+Gotham
+Boston Legal
+Elementary
+The Closer|closer
+The Resident|resident
+The Night of|night of
+Extraordinary Attorney Woo
+Unforgotten
+Psych
+Doc Martin
+Southland
 Homicide: Life on the Street|homicide
 The Shield|shield
-Southland
-The Rookie|rookie
-S.W.A.T.|swat
-9-1-1|911
-Reno 911!|reno 911
-Rizzoli & Isles|rizzoli and isles
-The Closer|closer
-Major Crimes
-Cold Case
-Without a Trace
-Numb3rs|numbers
-CSI: Miami|csi miami
-CSI: NY|csi ny
-NCIS: Los Angeles|ncis la|ncis los angeles
-NCIS: New Orleans|ncis new orleans
-Law & Order: Criminal Intent|criminal intent
-Law & Order: Organized Crime|organized crime
-FBI
-True Detective
-Mindhunter
-Luther
-Broadchurch
-Line of Duty
-Happy Valley
-Bosch
-Justified
-Longmire
-Fargo
-Dexter
-Psych
-Elementary
-Lie to Me
-The Blacklist|blacklist
-Blindspot
-Quantico
-Mare of Easttown
-Will Trent
-High Potential
-Elsbeth
-The Pitt|pitt
-St. Elsewhere|st elsewhere
-M*A*S*H|mash
-Law & Order: Uk
-Law & Order: Trial by Jury|trial by jury
-Doogie Howser, M.D.|doogie howser
-Chicago Hope
-Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
-Marcus Welby, M.D.|marcus welby
-General Hospital
-Private Practice
-Nurse Jackie
-Nip/Tuck|nip tuck
-The Resident|resident
-New Amsterdam
-Code Black
-The Night Shift|night shift
-Royal Pains
-Hart of Dixie
-The Mindy Project|mindy project
-Call the Midwife
-Doc Martin
-Doc
-Brilliant Minds
-St. Denis Medical|st denis medical
-Transplant
-Saving Hope
-Emergency!|emergency
-Quincy, M.E.|quincy
-Diagnosis: Murder|diagnosis murder
-Crossing Jordan
-Body of Proof
-The Practice|practice
-Boston Legal
-Ally McBeal
-L.A. Law|la law
-The Good Wife|good wife
-The Good Fight|good fight
-How to Get Away with Murder
-Casualty
-Holby City
-The Knick|knick
-Damages
-The Lincoln Lawyer|lincoln lawyer
-JAG
-Night Court
-Judge Judy
-The People's Court|peoples court
-Bull
-Franklin & Bash|franklin and bash
-Drop Dead Diva
-Harry's Law|harrys law
-Goliath
-Presumed Innocent
-All Rise
-For the People
-Reasonable Doubt
-She-Hulk: Attorney at Law|she-hulk|she hulk
-Daredevil
-Extraordinary Attorney Woo
-Rumpole of the Bailey|rumpole
-Silk
-Ironside
-Hunter
-21 Jump Street
-Nash Bridges
-Third Watch
-FBI: Most Wanted
-The Commish|commish
-Pacific Blue
-Silk Stalkings
-Due South
-Rookie Blue
-Flashpoint
-Shades of Blue
-Gotham
-Life
-Prime Suspect
-Inspector Morse|morse
-Midsomer Murders
-Vera
-Death in Paradise
-The Bill|bill
-Car 54, Where Are You?|car 54 where are you
-The Mod Squad|mod squad
-Taggart
-A Touch of Frost|touch of frost
-Unforgotten
+The Andy Griffith Show|andy griffith show
 The Killing|killing
-The Bridge|bridge
-Live PD|live pd
-On Patrol: Live|on patrol live
-The First 48|first 48
-America's Most Wanted|americas most wanted
-Forensic Files
-Rescue 911
-Trauma: Life in the ER|trauma life in the er
-Untold Stories of the ER|untold stories of the er
-Dr. Pimple Popper|dr pimple popper
-Botched
-My 600-lb Life|my 600 lb life
-The Dr. Oz Show|dr oz
-The Doctors|doctors
-The Rookies|rookies
-Police Woman
-The Streets of San Francisco|streets of san francisco
-Baretta
-Naked City
-The Untouchables|untouchables
-Crime Story
-Wiseguy
-Judging Amy
-Family Law
-The Defenders|defenders
-Shark
-Eli Stone
-Raising the Bar
-The Paper Chase|paper chase
-Petrocelli
-Judd, for the Defense|judd for the defense
-Reasonable Doubts
-Murder One
-The Guardian|guardian
-Dr. Kildare
-Ben Casey
-Medical Center
-Trapper John, M.D.|trapper john
-Rosewood
-Strong Medicine
-Providence
-Everwood
-Becker
-Mercy
-HawthoRNe|hawthorne
-Miami Medical
-Trauma
-Off the Map
-Monday Mornings
-Pure Genius
-Chicago Justice
-Doctor Odyssey
-Watson
-Pulse
-This Is Going to Hurt
-Childrens Hospital|children's hospital
-China Beach
-In Plain Sight
+Ally McBeal
+Monk
+The Practice|practice
+Happy Valley
+How to Get Away with Murder
+The Good Fight|good fight
+Scrubs
+NCIS: Los Angeles|ncis la|ncis los angeles
 White Collar
-Medium
-Person of Interest
-Hannibal
+Goliath
 The Fall|fall
-Unforgettable
-The Following|following
-Prodigal Son
-Lucifer
-The X-files|x-files
-Fringe
-Twin Peaks
-East New York
-So Help Me Todd
-Accused
-Alert: Missing Persons Unit|alert
-On Call
-Dark Winds
-Bosch: Legacy
+NYPD Blue
+JAG
+Walker, Texas Ranger|walker texas ranger
+Inspector Morse|morse
 Ballard
+21 Jump Street
+Nurse Jackie
+Longmire
+Vera
+Reno 911!|reno 911
+In the Heat of the Night
+Accused
+Emergency!|emergency
+Watson
+Private Practice
+American Crime Story|the people v. o.j. simpson
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
+The Following|following
+Nip/Tuck|nip tuck
+Major Crimes
+FBI: Most Wanted
+Law & Order: Criminal Intent|criminal intent
+My 600-lb Life|my 600 lb life
+Luther
+New Amsterdam
+CSI: Miami|csi miami
+Law & Order: Organized Crime|organized crime
+She-Hulk: Attorney at Law|she-hulk|she hulk
+St. Elsewhere|st elsewhere
+Perry Mason
+Casualty
+Hill Street Blues
+Bosch: Legacy
+Brilliant Minds
+Blindspot
+Prodigal Son
+Cold Case
+CHiPs|chips
+Starsky & Hutch|starsky and hutch
+Barney Miller
+Hart of Dixie
+Family Law
+Doogie Howser, M.D.|doogie howser
+Bull
+Without a Trace
+The Bill|bill
+Night Court
+NCIS: New Orleans|ncis new orleans
+Cagney & Lacey|cagney and lacey
+Cops
+CSI: NY|csi ny
+Drop Dead Diva
+This Is Going to Hurt
+Doctor Odyssey
+Damages
+The Bridge|bridge
+L.A. Law|la law
+The Knick|knick
+Lie to Me
+Nash Bridges
+Numb3rs|numbers
+The Guardian|guardian
+Becker
+Prime Suspect
+Third Watch
 Your Honor
 Defending Jacob
-The Night of|night of
-American Crime Story|the people v. o.j. simpson
+A Touch of Frost|touch of frost
+Quantico
+The Mindy Project|mindy project
+China Beach
+Kojak
+Reasonable Doubt
+Pulse
+Rookie Blue
+Diagnosis: Murder|diagnosis murder
+Medium
+Life
+Trapper John, M.D.|trapper john
+Royal Pains
+In Plain Sight
+The Mod Squad|mod squad
+America's Most Wanted|americas most wanted
+Crossing Jordan
+Flashpoint
+Adam-12|adam 12
+Hunter
+Judging Amy
+Chicago Hope
+Wiseguy
+Body of Proof
+Ironside
+Alert: Missing Persons Unit|alert
+Saving Hope
+Holby City
+Rosewood
+Forensic Files
+The Streets of San Francisco|streets of san francisco
+T.J. Hooker|tj hooker
+Taggart
+Rumpole of the Bailey|rumpole
+On Call
+Chicago Justice
+The Doctors|doctors
+Due South
+Silk Stalkings
+Childrens Hospital|children's hospital
+All Rise
+The Rookies|rookies
+The People's Court|peoples court
+The Untouchables|untouchables
+Crime Story
+Car 54, Where Are You?|car 54 where are you
+Quincy, M.E.|quincy
+Silk
+Law & Order: Trial by Jury|trial by jury
+Law & Order: Uk
+Baretta
+Dr. Pimple Popper|dr pimple popper
+Franklin & Bash|franklin and bash
+The Night Shift|night shift
 American Crime
+Code Black
+Botched
+Providence
+Shades of Blue
+Eli Stone
+East New York
+Marcus Welby, M.D.|marcus welby
+Murder One
+HawthoRNe|hawthorne
+The First 48|first 48
+Police Woman
+Transplant
+For the People
+Pacific Blue
+Dragnet
+Naked City
+The Commish|commish
+Harry's Law|harrys law
+So Help Me Todd
+On Patrol: Live|on patrol live
+Dr. Kildare
+Strong Medicine
+Shark
+The Paper Chase|paper chase
+Petrocelli
+Ben Casey
+Rescue 911
+Live PD|live pd
+Medical Center
+The Dr. Oz Show|dr oz
+The Defenders|defenders
+Monday Mornings
+Mercy
+Untold Stories of the ER|untold stories of the er
+Off the Map
+Reasonable Doubts
+Raising the Bar
+Trauma
+Pure Genius
+Judd, for the Defense|judd for the defense
+Miami Medical
+Trauma: Life in the ER|trauma life in the er
 """, """
 Friends
 Seinfeld
@@ -20541,491 +20541,491 @@ Hammock
 """)
 
 _rare_turn('Name a famous man singer (a solo artist who is not a rapper)', 'Music', 'd_mensingers', """
-Elvis Presley|elvis
 Michael Jackson|mj
-Frank Sinatra|sinatra
-Prince
-Stevie Wonder
-Elton John|elton
-Justin Bieber|bieber
-Ed Sheeran|sheeran
-Bruno Mars
-The Weeknd|weeknd
-Harry Styles
-Justin Timberlake|timberlake
+Elvis Presley|elvis
+Phil Collins
 Bob Dylan|dylan
-Bruce Springsteen|springsteen
-Billy Joel
-David Bowie|bowie
 Paul McCartney|mccartney
-John Lennon|lennon
 Freddie Mercury
+Prince
+David Bowie|bowie
+John Lennon|lennon
+Harry Styles
+Noah Kahan
+Bruno Mars
+George Michael
+Frank Sinatra|sinatra
+Chris Cornell
 Johnny Cash
-Garth Brooks
-George Strait
-Usher
+Elton John|elton
+Stevie Wonder
+Willie Nelson
+Ozzy Osbourne|ozzy
+Eric Clapton
+Billy Joel
+The Weeknd|weeknd
+Lenny Kravitz
+Neil Diamond
+Justin Bieber|bieber
+James Blunt|blunt
+Nick Jonas
+Rod Stewart
+Billy Ray Cyrus
+Bruce Springsteen|springsteen
+Liam Payne
+Justin Timberlake|timberlake
 Chris Brown
-John Legend
-Sam Smith
-Shawn Mendes
-Post Malone
+Bob Marley
+Ed Sheeran|sheeran
+Paul Simon
+Sting
+Neil Young
 Morgan Wallen
-Luke Combs
-Chris Stapleton
-Marc Anthony
+Marvin Gaye
+Teddy Swims
+Zayn|zayn malik
+John Denver
+Robbie Williams
+Lionel Richie
+Dean Martin
+Tom Jones
+Kris Kristofferson
+Barry Gibb
+Aaron Carter
+Peter Gabriel
+Jelly Roll
+Tom Petty
+Benson Boone
+Don Henley
+Meat Loaf|meatloaf
+Jung Kook|jungkook
+Buddy Holly
+Jack White
+James Brown
+Ryan Adams
+Morrissey
+Tim McGraw
+Seal
+Cat Stevens|yusuf
+Billy Idol
+Jon Batiste|batiste
+Usher
+Keith Urban
+Leonard Cohen
+Akon
+Bryan Adams
+Roy Orbison
+Post Malone
+Ray Charles
+Waylon Jennings
+Joe Jonas
 Enrique Iglesias
+James Taylor
+Vince Gill
+Glenn Frey
+Sammy Davis Jr.|sammy davis jr
+Frank Ocean
+Toby Keith
+Frankie Valli
+Kenny Rogers
+Barry Manilow
+David Cassidy
+Blake Shelton
+Alex Warren
+Bob Seger
+Marc Anthony
+Engelbert Humperdinck
+Paul Anka
+Bobby Brown
+Sam Smith
+Drake Bell
+John Mayer
+Chuck Berry
+Lewis Capaldi
+Glen Campbell
+Jim Croce
+Van Morrison
+Randy Travis
+Andrea Bocelli|bocelli
+Little Richard
+Jimmy Buffett
+Josh Groban
+Pharrell Williams|pharrell
+Luke Combs
+Nick Lachey|lachey
+Garth Brooks
+Andy Gibb
+Jerry Lee Lewis
+Steve Winwood|winwood
+Shawn Mendes
+John Mellencamp
+Zach Bryan
+Art Garfunkel|garfunkel
+Robert Palmer
+Ricky Nelson
+Michael Buble|michael bublé|buble
+Chris Stapleton
+Sam Cooke
+Luther Vandross
+Hank Williams
+Bing Crosby
+Nick Carter
+Bobby Darin
 Ricky Martin
 Julio Iglesias
-Luis Miguel
-Michael Buble|michael bublé|buble
-Josh Groban
-Andrea Bocelli|bocelli
-Luciano Pavarotti|pavarotti
-Tony Bennett
-Dean Martin
-Nat King Cole
-Bing Crosby
-Sammy Davis Jr.|sammy davis jr
-Perry Como
-Andy Williams
-Tom Jones
-Engelbert Humperdinck
-Neil Diamond
-Barry Manilow
-Rod Stewart
-Phil Collins
-Sting
-Lionel Richie
-Marvin Gaye
-Otis Redding
-Sam Cooke
-Ray Charles
-James Brown
-Al Green
-Nick Carter
-Luther Vandross
-Barry White
-Teddy Pendergrass
-Smokey Robinson
-Bill Withers
-Curtis Mayfield
-Isaac Hayes
-Ne-Yo|neyo
-Trey Songz
-Jason Derulo
-Charlie Puth
-Nick Jonas
-Zayn|zayn malik
-Niall Horan
-Louis Tomlinson
-Liam Payne
-Lewis Capaldi
-Hozier
-Dierks Bentley
-Benson Boone
-Teddy Swims
-Noah Kahan
-Zach Bryan
-Shaboozey
-Jelly Roll
-Alex Warren
-Drake Bell
-Conan Gray
-Tyler Childers
-Khalid
-Daniel Caesar
-Cody Johnson
-Frank Ocean
-Miguel
-Giveon
-Bryson Tiller
-James Blake
-Anderson .Paak|anderson paak
-Pharrell Williams|pharrell
-Seal
-Hank Williams Jr.|hank williams jr|hank jr|bocephus
-Lenny Kravitz
-John Mayer
-Jason Mraz
-Jack Johnson
-James Taylor
-Paul Simon
-Kris Kristofferson
-Cat Stevens|yusuf
-Jim Croce
-John Denver
-Kenny Rogers
-Willie Nelson
-Waylon Jennings
-Merle Haggard
-Hank Williams
-Tim McGraw
-Trace Adkins
-Kenny Chesney
-Blake Shelton
-Luke Bryan
-Keith Urban
-Brad Paisley
-Alan Jackson
-Toby Keith
-Jason Aldean
-Eric Church
-Thomas Rhett
-Kane Brown
-Chris Young
-Sam Hunt
-Darius Rucker
-Jake Owen
-Randy Travis
-Vince Gill
-Glen Campbell
-Roy Orbison
-Buddy Holly
-Chuck Berry
-Little Richard
-Jerry Lee Lewis
-Fats Domino
-Ricky Nelson
-Bobby Darin
-Paul Anka
-Neil Sedaka
-Chris Lane
-Frankie Valli
-Tom Petty
-Bryan Adams
-Peter Gabriel
-George Michael
-Rick Astley
-Robbie Williams
-Ozzy Osbourne|ozzy
-Cole Swindell
-Meat Loaf|meatloaf
-Billy Idol
-Brantley Gilbert
-Bob Seger
-John Mellencamp
-Billy Currington
-Don Henley
-Glenn Frey
-Eric Clapton
-Dustin Lynch
-James Bay
-Van Morrison
-Neil Young
-Justin Moore
-Leonard Cohen
-Bob Marley
-Harry Belafonte
-Jimmy Buffett
-Joe Diffie
-Kenny Loggins
-Michael Bolton
-Charley Pride
-Richard Marx
-Huey Lewis
-Rick Springfield
-Bryan Ferry
-Morrissey
-Chris Isaak
-Chris Cornell
-Jack White
 Beck
-Sufjan Stevens
-Father John Misty
-Rob Thomas
-Gavin DeGraw
-Roy Rogers
-George Jones
-Adam Lambert
-Clay Aiken
-Conway Twitty
-Ruben Studdard
-David Cook
-Phillip Phillips
-Scotty McCreery
-Maluma
-J Balvin
-Romeo Santos
-Juanes
-Carlos Vives
-Billy Ray Cyrus
-Alejandro Sanz
-Chayanne
-Dwight Yoakam
-Peso Pluma
-Burna Boy
-Travis Tritt
-Wizkid
-Rema
-Jung Kook|jungkook
-Psy
-Nick Lachey|lachey
-Sean Paul
-Shaggy
-Akon
-T-Pain|t pain
-Jeremih
-Mario
-Omarion
-Ginuwine
-Maxwell
-D'Angelo|dangelo
-Babyface
-Bobby Brown
-Brian McKnight
-Keith Sweat
-Johnny Gill
-Peabo Bryson
-Jeffrey Osborne
-James Ingram
-Billy Ocean
+Charlie Puth
 Rick James
-George Benson
-Joe Jonas
-Jon Pardi
-James Blunt|blunt
-George Ezra|ezra
-James Arthur
-Steve Lacy
-Andy Grammer|grammer
-Cody Simpson
-Stephen Sanchez
-David Kushner|kushner
-Clint Black
-Dean Lewis
-Chris Janson
-Frankie Avalon|avalon
-Art Garfunkel|garfunkel
-Josh Turner
-Harry Nilsson|nilsson
-Andy Gibb
-Barry Gibb
-David Cassidy
-Bobby Sherman
-Robert Palmer
-Steve Winwood|winwood
-Jon Secada|secada
-Sean Kingston
-Craig David
-Daniel Bedingfield
-Will Young
-Joey McIntyre
-Gary Barlow|barlow
-Juan Gabriel
-David Archuleta|archuleta
-Kris Allen
-Johnny Orlando
-Jackson Wang
-Ben Platt|platt
-Ryan Cabrera|cabrera
-Daniel Powter|powter
-James Morrison
-Tom Odell|odell
-Tom Grennan|grennan
-Brett Young
-Leon Thomas
-Ray J
-Tommy Richman|richman
-Brett Eldredge
-Edwin Starr|starr
-Jimmy Ruffin
-David Ruffin|ruffin
-Eddie Kendricks|kendricks
-Dennis Edwards
-Easton Corbin
-Billy Preston|preston
-Bobby Womack|womack
-Joe Tex
-Don Covay
-Eddie Floyd
-William Bell
-Russell Dickerson
-Rufus Thomas
+Chris Isaak
 Gordon Lightfoot|lightfoot
-Michael Kiwanuka|kiwanuka
-Mitchell Tenpenny
-Eric Benet
-Carl Thomas
-Jon B.|jon b
-Anthony Hamilton
-Bobby V|bobby valentino
-Eric Bellinger|bellinger
-Kevin Ross
-Al B. Sure!|al b sure
-Glenn Jones
-Howard Hewett
-Aaron Hall
-Mark Morrison
-Kenny Lattimore
-Jon Batiste|batiste
-Will Downing
-Jimmie Allen
-Eddie Levert
-Glenn Lewis
-Joe Nichols
-Calvin Richardson
-Fred Hammond
-Bob Wills|bob wills and his texas playboys
-Gary Allan
-Gene Autry|autry
-Tex Ritter|ritter
-Phil Vassar
-Eddy Arnold
-Hank Snow|snow
-Rodney Atkins
-Lefty Frizzell|frizzell
-Webb Pierce
-Craig Morgan
-Ray Price
-Don Gibson
-John Michael Montgomery
-Hank Thompson
-Michael Ray
-Tyler Farr
-Randy Houser|houser
-Jerry Reed
-Mark Chesnutt
-Jamey Johnson
-Ben E. King|ben e king
-Eric Paslay|paslay
-David Nail
-Dylan Gossett|gossett
-Jackson Dean
-Hank Williams III|hank 3
-David Allan Coe|coe
-Johnny Paycheck|paycheck
-Tom T. Hall|tom t hall
-Aaron Tippin
-Bobby Bare|bare
-Mel Tillis|tillis
-Clay Walker
-Johnny Rodriguez
-Gene Watson
-Mark Wills
-John Conlee|conlee
-Earl Thomas Conley|conley
-Eddie Rabbitt|rabbitt
-Gary Morris
-Donny Hathaway
-Dan Seals
-Steve Wariner|wariner
-John Anderson
+Niall Horan
+Anderson .Paak|anderson paak
+Luke Bryan
+Ray J
+Alan Jackson
+Darius Rucker
+Brad Paisley
+Hank Williams Jr.|hank williams jr|hank jr|bocephus
+Jason Derulo
+Al Green
+Adam Lambert
+George Strait
+Bryan Ferry
+Harry Belafonte
+Luciano Pavarotti|pavarotti
 Keith Whitley|whitley
-Vern Gosdin|gosdin
-Ronnie Milsap
-Ricky Van Shelton
-Doug Stone
-Don Williams
-Bryan White
-David Lee Murphy
-Marty Robbins
-Kevin Sharp
-Billy Dean
-Jim Reeves
-Rodney Crowell|crowell
-Darryl Worley|worley
-Ernest Tubb
-Andy Griggs
-Chris Cagle|cagle
-Jack Ingram
-Roy Acuff
-Jerry Jeff Walker
-Billy Joe Shaver|shaver
-Donny Osmond|donny
-Ray Wylie Hubbard|hubbard
-Gary P. Nunn|gary p nunn
-Roger Miller
-Joe Ely|ely
-Jimmie Dale Gilmore
-Randy Rogers|randy rogers band
-Josh Abbott|josh abbott band
-Porter Wagoner
-Aaron Watson|watson
-Aaron Carter
-Kevin Fowler|fowler
-Roger Creager
-Gary Clark Jr.|gary clark jr
-William Clark Green
-Jimmie Rodgers
-Drake Milligan|milligan
-Bryan Martin
-Johnny Mathis|mathis
-Tyler Braden
-Bill Monroe
-Josh Ross
-Willie Jones
-Ricky Skaggs
-Jimmy Dean
-Jim Ed Brown|browns
+Sean Paul
+David Allan Coe|coe
+Nat King Cole
+Otis Redding
+Billy Preston|preston
 Billy Strings
-Bobby Goldsboro|goldsboro
-Aaron Lewis
-Marty Stuart
-Paul Brandt|brandt
-Dean Brody
-Steve Earle
-Brett Kissel|kissel
-Tim Hicks
+Harry Nilsson|nilsson
+Steve Lacy
+Stephen Wilson Jr.|stephen wilson jr
+John Legend
+D'Angelo|dangelo
+Rick Astley
+Isaac Hayes
+Smokey Robinson
+Jack Johnson
 Lyle Lovett
-George Canyon|canyon
-Johnny Reid
-Robert Earl Keen
-Aaron Pritchett|pritchett
-John Williamson
-Adam Brand
+Donny Osmond|donny
+Andy Williams
+Tony Bennett
+Dwight Yoakam
+Kenny Loggins
+Neil Sedaka
+Hozier
+John Prine|prine
+Richard Marx
+Sufjan Stevens
+Rob Thomas
+Ne-Yo|neyo
+Merle Haggard
+Kenny Chesney
+Shaboozey
+Louis Tomlinson
+Shaggy
+Huey Lewis
+Barry White
+Michael Bolton
+Ben Platt|platt
+James Blake
+Daniel Caesar
+Cody Simpson
+Ryan Bingham|bingham
+Zach Top
+Bill Withers
+Jason Aldean
+Sean Kingston
+T-Pain|t pain
+George Jones
+Billy Ocean
+Rick Springfield
+Conan Gray
+David Ruffin|ruffin
+Burna Boy
+Steve Earle
+Leon Thomas
+Jerry Reed
+Johnny Mathis|mathis
+Babyface
+Gene Autry|autry
+Frankie Avalon|avalon
+Clay Aiken
+George Benson
+Marty Robbins
+Psy
+Bobby Womack|womack
+Teddy Pendergrass
+Tyler Childers
+Conway Twitty
+Donny Hathaway
+Luis Miguel
+Gary Barlow|barlow
+Trace Adkins
+Aaron Lewis
+Kane Brown
+Khalid
+Curtis Mayfield
+Eric Benet
+Jackson Wang
+Jason Mraz
+Ryan Cabrera|cabrera
+Rema
+Roy Rogers
+Tom Grennan|grennan
+Jason Isbell
+Trey Songz
+Charley Crockett
+Miguel
+James Ingram
+Romeo Santos
+Ronnie Milsap
+Hank Williams III|hank 3
+Joey McIntyre
+Clint Black
+David Archuleta|archuleta
+Charley Pride
+Perry Como
+Cody Johnson
+Marty Stuart
+Maluma
+Father John Misty
+Eddie Rabbitt|rabbitt
+Fats Domino
+Scotty McCreery
+Roger Miller
+Jimmy Dean
+Thomas Rhett
+Ginuwine
 Leon Bridges
-James Blundell|blundell
+George Ezra|ezra
+Juan Gabriel
+Tex Ritter|ritter
+James Morrison
+John Anderson
+Wizkid
+Eric Church
+Keith Sweat
+Craig David
+Tom Odell|odell
+Eddie Kendricks|kendricks
+Porter Wagoner
+Omarion
+Don Williams
+Johnny Paycheck|paycheck
+Daniel Bedingfield
+Dan Seals
+Travis Tritt
+Stephen Sanchez
+Andy Grammer|grammer
+Ruben Studdard
+Peabo Bryson
+James Arthur
+Bobby Sherman
+Jim Reeves
+Ben E. King|ben e king
+Phillip Phillips
+Russell Dickerson
+Jamey Johnson
+Dierks Bentley
+Peso Pluma
+Al B. Sure!|al b sure
+Chayanne
+Gavin DeGraw
+J Balvin
+David Kushner|kushner
+Mario
+Josh Turner
+Kenny Lattimore
+Dennis Edwards
+Maxwell
+Jon Secada|secada
+Craig Morgan
+Will Young
+Jimmie Rodgers
+Brian McKnight
+Jon Pardi
+Mark Morrison
+Bryson Tiller
+Johnny Gill
+Ricky Skaggs
+Jerry Jeff Walker
+Jeffrey Osborne
+Bobby Goldsboro|goldsboro
+Gary Clark Jr.|gary clark jr
+Brantley Gilbert
+Rodney Crowell|crowell
+Eric Bellinger|bellinger
+Tom T. Hall|tom t hall
+Eddie Levert
+Giveon
+Billy Currington
+Michael Kiwanuka|kiwanuka
+Lefty Frizzell|frizzell
+Michael Ray
+Edwin Starr|starr
+Joe Diffie
+Jon B.|jon b
+Cole Swindell
+Daniel Powter|powter
+Ryan Hurd|hurd
+Tyler Hubbard
+Mel Tillis|tillis
+Bob Wills|bob wills and his texas playboys
+James McMurtry|mcmurtry
+Dean Lewis
+Bill Monroe
+John Michael Montgomery
+Juanes
+James Bay
+Hank Snow|snow
 Daniel O'Donnell|daniel odonnell
+Bobby Bare|bare
+Billy Joe Shaver|shaver
+Mark Chesnutt
+Mark Collie
+Sam Hunt
+Anthony Hamilton
+Clay Walker
+Howard Hewett
+Joe Nichols
+David Cook
+Roy Acuff
+Gary Allan
+Eddy Arnold
+Alejandro Sanz
+Tommy Richman|richman
+Justin Moore
+Drake Milligan|milligan
+Bobby V|bobby valentino
+Jimmy Ruffin
+Brett Eldredge
+Chris Young
+Kris Allen
+Robert Earl Keen
+Jeremih
+Chris Janson
+Jake Owen
+John Conlee|conlee
 Cody Jinks
+Rodney Atkins
+Ray Price
+Brett Young
+Josh Ross
+Dylan Scott
+Kip Moore
+Dustin Lynch
+Aaron Hall
+Ernest Tubb
 Tony Rice
 David Rawlings
-James McMurtry|mcmurtry
-John Prine|prine
-Robert Ellis
-Ryan Bingham|bingham
-Chris Knight
-Charley Crockett
-Ryan Adams
-Paul Cauthen|cauthen
-Jason Isbell
-Bruce Robison
-Jim Lauderdale|lauderdale
-Buddy Miller
-Marty Raybon
-Mark Collie
-Billy Yates
-Ken Mellons
-Kip Moore
-Jeff Carson
-Ricky Lynn Gregg
-Tim Rushlow
-Jeff Bates
-Granger Smith
-Josh Gracin|gracin
-Jason Michael Carroll
-Jimmy Wayne
-James Otto|otto
-Tyler Hubbard
-Josh Thompson
-Steve Holy|holy
-Dylan Scott
-Craig Campbell
-Frankie Ballard|ballard
-George Birge|birge
-Matt Stell|stell
-Travis Denning|denning
-Ryan Hurd|hurd
-Adam Doleac|doleac
-Stephen Wilson Jr.|stephen wilson jr
-Charles Wesley Godwin|godwin
-John R. Miller|john r miller
-Nick Shoulders
-Zach Top
+Gene Watson
 Waylon Wyatt
+Aaron Tippin
+Charles Wesley Godwin|godwin
+Carlos Vives
+Vern Gosdin|gosdin
+Joe Tex
+Randy Houser|houser
+Ray Wylie Hubbard|hubbard
+Granger Smith
+Johnny Rodriguez
+Phil Vassar
+Jimmie Allen
+Jackson Dean
+Mitchell Tenpenny
+Ricky Van Shelton
+Fred Hammond
+Earl Thomas Conley|conley
+Steve Wariner|wariner
+Joe Ely|ely
+Paul Cauthen|cauthen
+Eddie Floyd
+Jim Lauderdale|lauderdale
+Mark Wills
+Jimmie Dale Gilmore
+Billy Dean
+Don Gibson
+Easton Corbin
+Rufus Thomas
+Bryan White
+David Lee Murphy
+Doug Stone
+Carl Thomas
+Aaron Watson|watson
 Zach John King
-Josh Meloy|meloy
+Willie Jones
+Dylan Gossett|gossett
+Marty Raybon
+James Otto|otto
+John Williamson
+Johnny Orlando
+Chris Cagle|cagle
+Jim Ed Brown|browns
+Will Downing
+Webb Pierce
+Brett Kissel|kissel
+Chris Lane
+Gary Morris
+Dean Brody
+George Birge|birge
+Hank Thompson
+Randy Rogers|randy rogers band
+Bruce Robison
+William Bell
+Darryl Worley|worley
+Glenn Jones
+David Nail
+Buddy Miller
+Glenn Lewis
+Chris Knight
+Kevin Sharp
+Tyler Braden
+Jack Ingram
+Paul Brandt|brandt
+Johnny Reid
+Kevin Ross
+Gary P. Nunn|gary p nunn
+Nick Shoulders
+Craig Campbell
+Josh Gracin|gracin
+Kevin Fowler|fowler
+Tyler Farr
+George Canyon|canyon
+Don Covay
+Jimmy Wayne
+Travis Denning|denning
+Jason Michael Carroll
+Josh Abbott|josh abbott band
+Bryan Martin
+Frankie Ballard|ballard
+Andy Griggs
+Calvin Richardson
+Roger Creager
+Ken Mellons
+Jeff Bates
+Tim Rushlow
+James Blundell|blundell
+William Clark Green
+Aaron Pritchett|pritchett
+Matt Stell|stell
+Eric Paslay|paslay
+Tim Hicks
+Josh Thompson
 Mike Ryan
+Jeff Carson
+Steve Holy|holy
+Adam Brand
+Adam Doleac|doleac
+Billy Yates
+Robert Ellis
+Ricky Lynn Gregg
+Josh Meloy|meloy
 Jon Wolfe
+John R. Miller|john r miller
 """, """
 Taylor Swift
 Beyonce|beyoncé
@@ -21061,310 +21061,310 @@ Lil Wayne
 """)
 
 _rare_turn('Name a reptile or an amphibian', SCI, 'd_reptiles', """
-Snake
-Lizard
-Turtle
-Frog
-Alligator|gator
-Crocodile|croc
-Toad
-Pterodactyl|pterosaur
-Iguana
-Chameleon
-Gecko
-Tortoise
-Komodo dragon
-Rattlesnake
-Python
-Cobra|king cobra
-Boa constrictor|boa
-Anaconda
-Salamander
-Newt
-Bullfrog
-Tree frog
-Sea turtle
-Snapping turtle
-Box turtle
-Bearded dragon
-Gila monster
-Monitor lizard|monitor
-Viper
-Copperhead
-Cottonmouth|water moccasin
-Garter snake
-Coral snake
-Black mamba|mamba
-King snake|kingsnake
-Rat snake
-Corn snake
-Milk snake
-Bull snake|gopher snake
-Hognose snake|hognose
-Sidewinder
-Diamondback|diamondback rattlesnake
-Ball python
-Burmese python
-Reticulated python
-Sea snake
-Taipan
-Adder|puff adder
-Asp
-Boomslang
-Bushmaster
-Fer-de-lance|fer de lance
-Krait
-Tiger snake
-Brown snake
-Water snake
-Racer|black racer
-Ribbon snake
-Green snake
-Indigo snake
-Coachwhip
-Anole|green anole
-Skink|blue-tongued skink
-Horned lizard|horned toad|horny toad
-Frilled lizard|frilled-neck lizard|frilled dragon
-Basilisk|jesus lizard
-Chuckwalla
-Thorny devil
-Tegu
-Marine iguana
-Leopard gecko
-Tokay gecko
-Crested gecko
-Day gecko
-Glass lizard|legless lizard
-Slow worm
-Tuatara
-Caiman
-Gharial
-Saltwater crocodile|saltie
-Chinese alligator
-Terrapin|diamondback terrapin
-Timber rattlesnake
-Painted turtle
-Red-eared slider|slider|red eared slider
-Nile crocodile
-Softshell turtle
-Leatherback|leatherback sea turtle
-Loggerhead
-Green sea turtle|green turtle
-Hawksbill
-Galapagos tortoise|giant tortoise
-Desert tortoise
-Gopher tortoise
-Sulcata|sulcata tortoise|african spurred tortoise
-Russian tortoise
-Alligator snapping turtle
-Musk turtle|stinkpot
-Mud turtle
-Map turtle
-Snake-necked turtle|snake necked turtle|long necked turtle
-Wood turtle
-Poison dart frog|poison frog|dart frog
-Crocodile monitor
-Alligator lizard
-Leopard frog
-Green frog
-Spring peeper|peeper
-Wood frog
-Pickerel frog
-Goliath frog
-Glass frog
-Red-eyed tree frog|red eyed tree frog
-African clawed frog
-Pacman frog|horned frog
-Tomato frog
-Cane toad
-American toad
-Fire-bellied toad|fire bellied toad
-Spadefoot|spadefoot toad
-Surinam toad
 Axolotl
+Komodo dragon
+Snake
+Saltwater crocodile|saltie
+Frog
+Crocodile|croc
+Pterodactyl|pterosaur
+Turtle
+Monitor lizard|monitor
+Cottonmouth|water moccasin
+Black mamba|mamba
+Anaconda
+Alligator|gator
+Tuatara
+Gila monster
+Salamander
+American alligator
+Nile crocodile
+Adder|puff adder
+Chameleon
+Gharial
+Garter snake
+Rattlesnake
+Lizard
+Reticulated python
+Russell's viper|russells viper
+Gecko
+Burmese python
+Tortoise
+Poison dart frog|poison frog|dart frog
+American crocodile
+Caiman
+Basilisk|jesus lizard
+Corn snake
+Cane toad
+Leatherback|leatherback sea turtle
+Ball python
+Viper
+Slow worm
+Timber rattlesnake
+Indian cobra
+Boomslang
+Skink|blue-tongued skink
+Water monitor|asian water monitor
+Sea turtle
+Newt
+Olm
+Pit viper
+Galapagos tortoise|giant tortoise
+Green sea turtle|green turtle
+Boa constrictor|boa
+Iguana
+Alligator snapping turtle
+Coral snake
+Gaboon viper
+Red-eared slider|slider|red eared slider
+Mugger crocodile|mugger
+Grass snake
+Caecilian
+Bearded dragon
+Eastern diamondback
+Chinese alligator
+Yellow-bellied sea snake|yellow bellied sea snake
+Ringneck snake
+Rat snake
+Cobra|king cobra
+Tokay gecko
+Tiger snake
+King snake|kingsnake
 Hellbender
-Mudpuppy
+Toad
+Black caiman
+Sea snake
+Leopard gecko
+Hawksbill
+Tadpole|pollywog
+Milk snake
+Sulcata|sulcata tortoise|african spurred tortoise
+Western diamondback
+Sea krait
+Aldabra tortoise
+Frilled lizard|frilled-neck lizard|frilled dragon
+Horned lizard|horned toad|horny toad
+DeKay's brown snake|dekays brown snake|dekays snake
+Terrapin|diamondback terrapin
+Krait
+Asp
+Hognose snake|hognose
+Marine iguana
+Saw-scaled viper|saw scaled viper
+Crested gecko
+Taipan
+Painted turtle
+Thorny devil
+False gharial|tomistoma
+Bull snake|gopher snake
+Siren
+Spectacled caiman
+American toad
 Tiger salamander
-Spotted salamander
+Python
+Softshell turtle
+Egyptian cobra
+Tegu
+Eastern newt|red eft
+Hermann's tortoise|hermanns tortoise
+Brown anole
+Nile monitor
+Goliath frog
+Flying dragon|draco
+Gopher tortoise
+Orinoco crocodile
 Fire salamander
 Giant salamander
-Eastern newt|red eft
-Siren
-Amphiuma
-Caecilian
-Tadpole|pollywog
-Flying dragon|draco
-Jackson's chameleon|jacksons chameleon
-Veiled chameleon
-Panther chameleon
-Uromastyx
-Water dragon|chinese water dragon
-Nile monitor
-Savannah monitor
-Green mamba
-Pine snake
-Mud snake
-Rainbow snake
-Queen snake
-Rubber boa
-Rosy boa
-Emerald tree boa
-Rainbow boa
-Sand boa
-Rock python|african rock python
-Carpet python
-Blood python
-Woma
-Black-headed python|black headed python
-Children's python|childrens python
-Spitting cobra
-Egyptian cobra
-Indian cobra
-Rinkhals
-Russell's viper|russells viper
-Saw-scaled viper|saw scaled viper
-Eyelash viper
-Horned viper
-Mojave rattlesnake|mojave green
-Pygmy rattlesnake|massasauga
-Western diamondback
-Eastern diamondback
-Prairie rattlesnake
-Vine snake
-Flying snake
-Egg-eating snake|egg eating snake
-File snake
-Blind snake|worm snake
-Thread snake
-Kemp's ridley|kemps ridley|ridley
+Surinam toad
+Freshwater crocodile|freshie
+Wood frog
+Tree frog
+Perentie
+Desert tortoise
+Bengal Monitor
 Olive ridley
-Flatback
-Spotted turtle
-Blanding's turtle|blandings turtle
-Cooter
-Chicken turtle
-Leopard tortoise
+Cuban crocodile
+Rinkhals
+Glass frog
+Common lizard|viviparous lizard
+Sidewinder
+Spitting cobra
+Aesculapian snake
+Uromastyx
+Dwarf caiman
+Crocodile monitor
+Philippine Crocodile
+Mudpuppy
 Red-footed tortoise|red footed tortoise|redfoot
-Radiated tortoise
-Star tortoise|indian star tortoise
-Hermann's tortoise|hermanns tortoise
+Spring peeper|peeper
+Flying snake
+Kemp's ridley|kemps ridley|ridley
+Spotted salamander
+Carpet python
+Box turtle
+Smooth snake
 Green tree python
+Mojave rattlesnake|mojave green
+Pacman frog|horned frog
+Lace monitor|goanna
+Russian tortoise
 Greek tortoise
-Pancake tortoise
-Pit viper
-Matamata|mata mata
-Pig-nosed turtle|pig nosed turtle|fly river turtle
-Gaboon viper
-Big-headed Turtle|big headed turtle
-Rhinoceros iguana|rhino iguana
-Blue iguana
-Death adder
-Desert iguana
-Spiny-tailed iguana|spiny tailed iguana|ctenosaur
-Side-blotched lizard|side blotched lizard
-Whiptail|racerunner
+Green basilisk|plumed basilisk
+Jackson's chameleon|jacksons chameleon
+Panther chameleon
+Gray rat snake
 Worm lizard|amphisbaenian
-Caiman Lizard
-Sailfin lizard|sailfin dragon
-Agama|rainbow agama
-Pygmy chameleon
-Ringneck snake
+Shingleback|sleepy lizard|bobtail
+Woma
+African clawed frog
+Snapping turtle
+Dwarf crocodile
+Anole|green anole
+Mexican beaded lizard|beaded lizard
+Star tortoise|indian star tortoise
+Veiled chameleon
+Prairie rattlesnake
+Rubber boa
+Armadillo lizard|armadillo girdled lizard
+Chuckwalla
+Pig-nosed turtle|pig nosed turtle|fly river turtle
+Blanding's turtle|blandings turtle
+Fence lizard
+Coachwhip
+Leopard tortoise
+Sand lizard
+Dice snake
+Emerald tree boa
 House gecko
-Fat-tailed gecko|fat tailed gecko
-Leaf-tailed gecko|leaf tailed gecko
+Rainbow boa
+Pickerel frog
+Wolf snake
+Pygmy rattlesnake|massasauga
+Flatback
+Eyelash viper
+Blue iguana
+Texas rat snake
+Montpellier snake
+Radiated tortoise
+Desert iguana
+Collared lizard
+Rhinoceros iguana|rhino iguana
+Copperhead
+Black-headed python|black headed python
+Blind snake|worm snake
+Wood turtle
+Leopard frog
+Children's python|childrens python
+Matamata|mata mata
+Savannah monitor
+Green lizard
+Red-bellied snake|red bellied snake
+Queen snake
+Japanese rat snake|aodaisho
+Ackie|ackie monitor
+Amphiuma
+Sand boa
+Gargoyle gecko
+Bullfrog
+Blood python
+Glass lizard|legless lizard
+Sailfin lizard|sailfin dragon
+Jewelled lizard|ocellated lizard
+Spotted turtle
+Sunbeam snake
+Beauty snake
 Flying gecko
 Banded gecko
-Gargoyle gecko
-Water monitor|asian water monitor
-Lace monitor|goanna
-Perentie
-Ackie|ackie monitor
-Mexican beaded lizard|beaded lizard
-Broad-headed skink|broad headed skink
-Fire skink
-Sandfish
-Collared lizard
-Shingleback|sleepy lizard|bobtail
-Sand lizard
-Fence lizard
-Wall lizard
-Green lizard
-Common lizard|viviparous lizard
-Jewelled lizard|ocellated lizard
-American crocodile
-American alligator
-Spectacled caiman
-Black caiman
-Dwarf caiman
-Mugger crocodile|mugger
-Cuban crocodile
-Freshwater crocodile|freshie
-False gharial|tomistoma
-Five-lined skink|five lined skink
-Dwarf crocodile
-Orinoco crocodile
-Philippine Crocodile
+Day gecko
+Fire-bellied toad|fire bellied toad
+Indigo snake
 Curly-tailed Lizard|curly tailed lizard|curlytail
-Brown anole
-Knight anole
-Green basilisk|plumed basilisk
-Earless lizard
-Zebra-tailed lizard|zebra tailed lizard
-Leopard lizard
-Night lizard
-Fringe-toed lizard|fringe toed lizard
-Armadillo lizard|armadillo girdled lizard
-Plated lizard
+Ladder snake
 Bog turtle
-Sungazer
-Bengal Monitor
-Sea krait
-Yellow-bellied sea snake|yellow bellied sea snake
-Mangrove snake
 Cat snake
-Tentacled snake
-Sunbeam snake
-Pipe snake
-Aldabra tortoise
-Kukri Snake
-Wolf snake
-Keelback
-Cat-eyed snake|cat eyed snake
-Lyre snake
-Night snake
-Ground snake
-Earth snake
-Crowned snake
+Mud snake
+Broad-headed skink|broad headed skink
+File snake
+Horseshoe whip snake
+Caiman Lizard
+Big-headed Turtle|big headed turtle
+Alligator lizard
+Snake-necked turtle|snake necked turtle|long necked turtle
+Sungazer
+Knight anole
 Scarlet snake
-Glossy snake
-Patch-nosed snake|patch nosed snake
+Water snake
+Whip snake
 Chorus frog
+Spiny-tailed iguana|spiny tailed iguana|ctenosaur
+Map turtle
+Pancake tortoise
+Tentacled snake
+Leopard snake
+Thread snake
+Mud turtle
+Tomato frog
+Black rat snake|eastern rat snake
+Kukri Snake
+Fox snake
+Fer-de-lance|fer de lance
 Long-nosed snake|long nosed snake
+Leaf-tailed gecko|leaf tailed gecko
+Night lizard
+Side-blotched lizard|side blotched lizard
+Vine snake
+Zebra-tailed lizard|zebra tailed lizard
+Chicken turtle
+Sharp-tailed snake|sharp tailed snake
+Musk turtle|stinkpot
+Plated lizard
+Glossy snake
+Rosy boa
+Diamondback|diamondback rattlesnake
+Lyre snake
+Bushmaster
+Fire skink
+Red-eyed tree frog|red eyed tree frog
+Horned viper
+Brown snake
+Cat-eyed snake|cat eyed snake
+Racer|black racer
+Pygmy chameleon
+Fringe-toed lizard|fringe toed lizard
+Trans-Pecos rat snake|trans pecos rat snake
+Wall lizard
+Ground snake
+Green mamba
+Fat-tailed gecko|fat tailed gecko
+Green frog
+Agama|rainbow agama
+Patch-nosed snake|patch nosed snake
+Rock python|african rock python
+Earth snake
 Leaf-nosed snake|leaf nosed snake
 Hook-nosed snake|hook nosed snake
 Shovel-nosed snake|shovel nosed snake
-Sharp-tailed snake|sharp tailed snake
-Red-bellied snake|red bellied snake
-DeKay's brown snake|dekays brown snake|dekays snake
-Fox snake
-Black rat snake|eastern rat snake
-Gray rat snake
+Whiptail|racerunner
+Leopard lizard
+Cooter
+Keelback
+Death adder
+Crowned snake
 Yellow rat snake
-Texas rat snake
-Trans-Pecos rat snake|trans pecos rat snake
-Beauty snake
-Japanese rat snake|aodaisho
-Aesculapian snake
-Grass snake
-Smooth snake
-Whip snake
-Olm
-Montpellier snake
-Dice snake
-Leopard snake
-Ladder snake
-Horseshoe whip snake
+Five-lined skink|five lined skink
+Water dragon|chinese water dragon
+Pine snake
+Loggerhead
+Night snake
+Sandfish
+Earless lizard
+Mangrove snake
+Egg-eating snake|egg eating snake
+Green snake
+Ribbon snake
+Rainbow snake
+Spadefoot|spadefoot toad
+Pipe snake
 """, """
 Dog
 Cat
