@@ -372,6 +372,90 @@ South Africa;27
 Egypt;20
 Russia;7
 The United States and Canada|usa|us|united states|america|canada|jamaica|puerto rico;1
+Romania;40
+Austria;43
+Hungary;36
+The Czech Republic|czech republic|czechia;420
+Slovakia;421
+Finland;358
+Croatia;385
+Serbia;381
+Bulgaria;359
+Slovenia;386
+Luxembourg;352
+Malta;356
+Cyprus;357
+Lithuania;370
+Latvia;371
+Estonia;372
+Belarus;375
+Moldova;373
+Albania;355
+Bosnia and Herzegovina|bosnia;387
+North Macedonia|macedonia;389
+Montenegro;382
+Kosovo;383
+Monaco;377
+Liechtenstein;423
+Greenland;299
+Georgia;995
+Armenia;374
+Azerbaijan;994
+Kazakhstan;7
+Uzbekistan;998
+Afghanistan;93
+Bangladesh;880
+Sri Lanka;94
+Nepal;977
+Myanmar|burma;95
+Cambodia;855
+Laos;856
+Mongolia;976
+North Korea;850
+Iraq;964
+Jordan;962
+Lebanon;961
+Syria;963
+Kuwait;965
+Qatar;974
+Bahrain;973
+Oman;968
+Yemen;967
+Algeria;213
+Tunisia;216
+Libya;218
+Ghana;233
+Ethiopia;251
+Tanzania;255
+Uganda;256
+Senegal;221
+Ivory Coast|cote d'ivoire;225
+Cameroon;237
+DR Congo|democratic republic of the congo|congo;243
+Angola;244
+Zimbabwe;263
+Zambia;260
+Sudan;249
+Rwanda;250
+Somalia;252
+Mozambique;258
+Madagascar;261
+Namibia;264
+Botswana;267
+Ecuador;593
+Bolivia;591
+Paraguay;595
+Uruguay;598
+Guyana;592
+Guatemala;502
+El Salvador;503
+Honduras;504
+Nicaragua;505
+Costa Rica;506
+Panama;507
+Belize;501
+Haiti;509
+Fiji;679
 """, GEO, ['A general word (name one country)|country|a country|phone'])
 for _t in (40, 50, 90, 350, 1):
     closest(f'Name a country whose international calling code is closest to +{_t}', GEO, 'k-dialcodes', 'dialcodes', _t, f'+{_t}', DCD, lambda v: f'+{int(v)}', 'ratio', 3)

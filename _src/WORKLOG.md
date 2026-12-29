@@ -1519,3 +1519,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Days 10-11 reviewed (homeruns tracks filmcount brandlife broadwayyear caryear buildtime tracklen foodyear waterfall): all top 26 check out. One edit (not yet shipped, goes with next build): Kalambo Falls now accepts 725 or 772 ft (sources differ) in extra_topics43.py.
 - Days 12-13 reviewed (mpg spaceyear hurricane sleephours visitors bridgelen state-area teeth decibel salary): all check out, no changes.
 - Days 14-15 reviewed (latitude tech boxoffice stairs tonys counties albumyear gamesales plantheight charage): all check out, no changes. NEXT: node cdump.js 16 17 24 onward.
+- Days 16-18 reviewed (indep snlseasons viewers legopieces mediayear cityelev toyyear livedto house oscarnoms mountain fieldsize wingspan rainfall lasts): all check out, no changes. NEXT: node cdump.js 19 21 22 onward.
+- Days 19-21 reviewed (heisman speakers bookyear derby collegeyear pokedex airports albums builtyear lakearea zipcode paintyear ballsize toonyear latitude): all check out, no changes. NEXT: node cdump.js 22 24 22 onward.
