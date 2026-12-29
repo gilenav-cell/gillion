@@ -33615,498 +33615,498 @@ Los Angeles
 San Francisco
 Las Vegas
 New Orleans
-San Diego
-Salt Lake City
-Kansas City
-Oklahoma City
 St. Louis|saint louis|st louis
+San Diego
+Kansas City
+Salt Lake City
+Palo Alto
 San Antonio
+San Jose
 El Paso
-Fort Worth
-Virginia Beach
-Long Beach
-Colorado Springs
-Santa Maria
-Baton Rouge
-Little Rock
-Des Moines
 Santa Fe
-Palm Springs
-Key West
-Daytona Beach
-Myrtle Beach
-Atlantic City
+Fort Worth
+Oklahoma City
+Des Moines
 Ann Arbor
+Santa Monica
+Beverly Hills
+Baton Rouge
+The Villages|villages
+Big Sur
+Palm Springs
+Long Beach
+Little Rock
+Fort Lauderdale
+St. Augustine|st augustine|saint augustine
 Grand Rapids
-Green Bay
+Atlantic City
+Key West
+Colorado Springs
+New Haven
+St. Petersburg|st petersburg|saint petersburg
+Boca Raton
+St. Paul|saint paul|st paul
+Santa Barbara
+Coeur d'Alene|coeur dalene
+Jersey City
+Corpus Christi
 Sioux Falls
+Virginia Beach
+Fort Knox
+Palm Beach
+Green Bay
+Winston-Salem|winston salem
+Santa Clara
+Carson City
+San Bernardino
+Truth or Consequences
+Santa Cruz
+Fort Wayne
+Culver City
+West Palm Beach
+Los Alamos
+San Luis Obispo
+Sherman Oaks
+Cape Coral
+Harpers Ferry
+St. George|st george
+Mountain View
+Newport Beach
+Myrtle Beach
+Thousand Oaks
+White Plains
+South Bend
+College Station
+King of Prussia
+Miami Beach
+Fort Collins
+Las Cruces
+Sleepy Hollow
+Van Nuys
+Saratoga Springs
 Rapid City
 Cedar Rapids
-Fort Wayne
-South Bend
-Terre Haute
-Treasure Island
-Bowling Green
-Corpus Christi
-College Station
-Lake Charles
-Hot Springs
-Jefferson City
-Carson City
-Coeur d'Alene|coeur dalene
-Walla Walla
-Santa Barbara
-Santa Monica
-San Jose
-Newport Beach
-Palo Alto
-Beverly Hills
-Huntington Beach
-West Palm Beach
-Fort Lauderdale
-Laguna Beach|laguna
-St. Petersburg|st petersburg|saint petersburg
-Cape Canaveral
-Joshua Tree
-Hilton Head|hilton head island
-Chapel Hill
-Winston-Salem|winston salem
-Rocky Mount
-Newport News
-Silver Spring
-The Villages|villages
-Ocean City
-Cape May
-New Haven
-New London
-New Bedford
-Fall River
-Bar Harbor
-Tarpon Springs
-White Plains
-La Jolla
-Niagara Falls
-Saratoga Springs
-Lake Placid
-Santa Ana
-State College
-King of Prussia
-Park City
-Delray Beach|delray
-St. George|st george
-The Woodlands|woodlands
-Grand Junction
-Fort Collins
-Mount Shasta|shasta
-Deerfield Beach|deerfield
-Santa Rosa
-Las Cruces
-Los Alamos
-Fort Pierce|pierce
-South Lake Tahoe|lake tahoe
-Twin Falls
-Idaho Falls
-Great Falls
-Grand Forks
-Port Charlotte
-Sioux City
-Council Bluffs
-Iowa City
-Lake City
-Rock Island
-East St. Louis|east st louis
-Oak Park
-Cape Girardeau
-Overland Park
-Lehigh Acres
-Broken Arrow
-Wichita Falls
-Weeki Wachee
-Pismo Beach|pismo
-San Marcos
-Jacksonville Beach
-Round Rock
-Big Sur
-Sugar Land
-Wesley Chapel|chapel
-South Padre Island|south padre
-Grand Prairie
-Port Arthur
-Mammoth Lakes|mammoth
-New Braunfels
-Ormond Beach
-Bossier City
-Panama City|panama city beach
-Fort Myers
-Boca Raton
-Coral Gables
-Key Largo
-St. Augustine|st augustine|saint augustine
-Belle Glade
-Winter Park
-Lake Buena Vista
-Palm Beach
-Redondo Beach
-Vero Beach
-Cocoa Beach
-Manhattan Beach
-League City
-Miami Beach
-Hermosa Beach
-Pompano Beach
-Fort Walton Beach
-Miami Gardens
-Culver City
-Gulf Shores
-Pine Bluff
-West Hollywood|weho
-Palm Beach Gardens
-West Memphis
-Santa Clarita|valencia
-Lake Worth
-Johnson City
-Oak Ridge
-Riviera Beach
-Pigeon Forge
-Mount Vernon
-Palm Harbor
-San Angelo
-Fort Lee
-New Port Richey
-Jersey City
-Long Branch
-Spring Hill
-Asbury Park
-Cherry Hill
-New Brunswick
-Altamonte Springs
-Sag Harbor
-New Rochelle
-Twentynine Palms|29 palms
-Lake George
-Old Saybrook
-West Hartford
-Winter Garden
-East Lansing
-San Rafael
-Battle Creek
-Traverse City
-Haines City
-Sault Ste. Marie|sault ste marie
-Eau Claire
-La Crosse
-Fond du Lac
-St. Paul|saint paul|st paul
-Apollo Beach
-St. Cloud|st cloud
-International Falls
-Cedar Park
 Dodge City
-Garden City
-Fort Smith
-Palm Coast
-Fort Dodge
-Mason City
-Elk Grove
-San Mateo
-Thousand Oaks
-Simi Valley
-Mission Viejo
-Rancho Cucamonga
-Plant City
-San Bernardino
-San Luis Obispo
-Santa Cruz
-Santa Clara
-Winter Haven|haven
-Half Moon Bay
-Del Rio
-Walnut Creek
-Coral Springs
-Daly City
-Eagle Pass
-Redwood City
-Pembroke Pines
-Mountain View
+Sault Ste. Marie|sault ste marie
+La Jolla
+Santa Clarita|valencia
+Round Rock
+Fort Myers
+Newport News
 Menlo Park
-Lake Forest
-Boynton Beach
-Big Bear|big bear lake
-Palm Desert
-Apple Valley
-Siesta Key
-El Cajon
-Chula Vista
-Anna Maria Island|anna maria|maria
-National City
-Bullhead City
-New Smyrna Beach|new smyrna
-Moreno Valley
-Lake Havasu City|lake havasu
-Ponte Vedra|ponte vedra beach
-Sun City
-Casa Grande
-Crystal River|river
-Colonial Beach
-Sierra Vista
-Cedar Key
-Boulder City
-Costa Mesa
-Coos Bay
-Everglades City
-Grants Pass
-Garden Grove
-Klamath Falls
-Hood River
-Port Angeles
-Gig Harbor
-Mount Dora
-Federal Way
-San Clemente
-New Castle
-St. Helena|st helena
-Dana Point
-Rehoboth Beach
-Bethany Beach
-San Juan Capistrano
-Ocean Springs
-Bay St. Louis|bay st louis
-Flower Mound
-Pass Christian
-Del Mar
-Lake Geneva
-Wisconsin Dells
-Mackinac Island
-Short Pump
-Grand Haven
-Missouri City
-Royal Oak
-Grosse Pointe
-West Lafayette
-Texas City
-French Lick
-El Segundo
-Fort Knox
-Port Aransas
-Oak Grove
-Cape Coral
-Bonita Springs
-Port St. Lucie|port st lucie
-Palm Bay
-Punta Gorda
-Marco Island
-Sanibel Island|sanibel
-Amelia Island
-Live Oak
-Jekyll Island
-St. Simons Island|st simons
-Big Spring
-Crescent City
-Tybee Island
-Warner Robins
-Peachtree City
-Sandy Springs
-Bodega Bay
-Stone Mountain
-Mount Pleasant
-Isle of Palms
-Flagler Beach
-Folly Beach
-South Hill
-Mexico Beach
-Rock Hill
-Kitty Hawk
-Port St. Joe|port st joe
-Paso Robles
-Nags Head
-Kill Devil Hills
-Wrightsville Beach
-Morro Bay
-Carolina Beach
-Blowing Rock
-Banner Elk
-Elizabeth City
-Roanoke Rapids
-North Miami
-High Point
-Wake Forest
-Key Biscayne
-Holly Springs
-Coconut Grove
-Grass Valley
-Falls Church
-Colonial Heights
-Nevada City
-Jensen Beach
-Glen Allen
-Front Royal
-Hobe Sound
-Big Stone Gap
-Harpers Ferry
-White Sulphur Springs
-Dripping Springs
-Berkeley Springs
-El Centro
-Ellicott City
-Glen Burnie
-Merritt Island
-Upper Marlboro
-College Park
-North Port
-Havre de Grace
-Dewey Beach
-Cape Charles
-Boca Grande
-West Point
-Hyde Park
-Sleepy Hollow
-Yuba City
-Glens Falls
-Watkins Glen
-Seneca Falls
-Shelter Island
-Atlantic Highlands
-Point Pleasant
-Seaside Heights
-San Leandro
-Lake Mary
-Mount Laurel
-Valley Forge
-New Hope
-Jim Thorpe
-Los Gatos
-Beaver Falls
-New Kensington
-Kennett Square
-Bryn Mawr
-Morgan Hill
-Upper Darby
+Santa Ana
+Traverse City
+Huntington Beach
+Santa Rosa
+New Rochelle
+Daytona Beach
+West Hollywood|weho
+Oak Ridge
+Fall River
+Jefferson City
+Rancho Cucamonga
+Mount Vernon
+Sag Harbor
+Terre Haute
+San Mateo
+Grand Junction
+New Brunswick
+Wichita Falls
+The Woodlands|woodlands
+Jackson Hole
+Walla Walla
 West Chester
-Dade City
-Blue Springs
-Safety Harbor
-Lee's Summit|lees summit
-Pacific Grove
+Agoura Hills
+Overland Park
+Iowa City
+Crescent City
+Niagara Falls
+Port St. Lucie|port st lucie
+West Point
+Silver Spring
+East St. Louis|east st louis
+Walnut Creek
+Oak Park
+Bowling Green
+Hilton Head|hilton head island
+Bainbridge Island
+Estes Park
 St. Joseph|st joseph
-St. Charles|st charles
-Poplar Bluff
-Pinellas Park
-Eureka Springs
-St. Pete Beach|st pete beach
-Siloam Springs
+Anna Maria Island|anna maria|maria
+Hyde Park
+State College
+Palm Desert
+Hot Springs
+Coral Gables
+Bar Harbor
+Miami Gardens
+El Segundo
+Chula Vista
+Stone Mountain
+Council Bluffs
+Idaho Falls
+Bay City
+Great Falls
+Chapel Hill
+Bryn Mawr
+Sioux City
+Sugar Land
+Simi Valley
+Fort Smith
+Pigeon Forge
+Laguna Beach|laguna
+Panama City|panama city beach
+New Bedford
+Johnson City
+Redwood City
+Los Gatos
+New Braunfels
+Park City
+Lake Placid
+Lake Charles
+Costa Mesa
+Cherry Hill
+Jim Thorpe
+San Marcos
+Pine Bluff
+Pompano Beach
+Lake Havasu City|lake havasu
+Falls Church
+Daly City
+Manhattan Beach
+Battle Creek
+Eau Claire
+Yorba Linda
+La Crosse
+Port Angeles
+New London
+San Angelo
+Morro Bay
+Twentynine Palms|29 palms
+San Rafael
+Garden Grove
+Big Bear|big bear lake
+Treasure Island
+Rock Hill
+Port Townsend
+Klamath Falls
+Jekyll Island
+Dutch Harbor
+Grand Prairie
+Mercer Island
+Grand Forks
+Redondo Beach
+Twin Falls
+St. Cloud|st cloud
+Flower Mound
+Vero Beach
+Asbury Park
+Port Arthur
+Grants Pass
+Cape Girardeau
+El Centro
+Lake Forest
+Garden City
+Yellow Springs
+Dripping Springs
+Mission Viejo
+Shaker Heights
+Paso Robles
+Ocean City
+Fort Lee
+Deerfield Beach|deerfield
+Wisconsin Dells
+Mammoth Lakes|mammoth
+Palm Beach Gardens
+Gig Harbor
+South Padre Island|south padre
+Coconut Grove
+Santa Maria
+Sandy Springs
+San Clemente
+Winter Park
+Dana Point
+Delray Beach|delray
+Lake Elsinore
+Royal Oak
+Cape May
 Santa Ynez
+Plant City
+Virginia City
+Pismo Beach|pismo
+French Lick
+Marco Island
+High Point
+Coral Springs
+San Juan Capistrano
+Grand Island
+Grosse Pointe
+St. Simons Island|st simons
+Silver City
+Sun Valley
+Mackinac Island
+Mount Pleasant
+Rock Island
+New Hope
+Rocky Mount
+West Lafayette
+Amelia Island
+Paradise Valley
+Canon City|cañon city
+Kitty Hawk
+Grass Valley
+Yuba City
+Cedar City
+Boulder City
+Kill Devil Hills
+Point Pleasant
+Havre de Grace
+Elk Grove
+Hermosa Beach
+New Castle
+Joshua Tree
+Glens Falls
+American Fork
+Broken Arrow
+Upper Darby
+North Pole
+Ellicott City
+Fond du Lac
+Del Rio
+El Cajon
+Tarpon Springs
+Fort Pierce|pierce
+Sierra Vista
+St. Charles|st charles
+Shelter Island
+North Platte
+Moses Lake
+Eureka Springs
+Apple Valley
+Castle Rock
+Boynton Beach
+Sanibel Island|sanibel
+Half Moon Bay
+Nevada City
+College Park
+Rehoboth Beach
+Chino Hills
+Merritt Island
+Coos Bay
+Pembroke Pines
+Del Mar
+Long Branch
+Lee's Summit|lees summit
+Rio Rancho
+Siesta Key
+Bossier City
+New Smyrna Beach|new smyrna
+Port Huron
+Lake City
+Texas City
+Winter Haven|haven
+West Memphis
+Moreno Valley
+East Lansing
+Glenwood Springs
+Punta Gorda
+Show Low
+Steamboat Springs
+Auburn Hills
+Missouri City
+Cocoa Beach
+Lake Oswego
+Lake Jackson
+Lake Geneva
+Rock Springs
+Ormond Beach
+Bullhead City
+New Iberia
+Pagosa Springs
+Crested Butte
+Cripple Creek
+Mason City
+Palm Coast
+Palm Bay
+Tybee Island
+Lake Worth
+Watkins Glen
+Big Sky
+Mount Shasta|shasta
+Casa Grande
+Elizabeth City
+Warner Robins
+La Mesa
+Eagle Pass
+Blue Springs
+Winter Garden
+San Leandro
+Gulf Shores
+Fort Walton Beach
+Cuyahoga Falls
+Federal Way
+South Lake Tahoe|lake tahoe
+Key Largo
+Miles City
+Everglades City
+Altamonte Springs
+Aliso Viejo
+Cannon Beach
+Lake Buena Vista
+International Falls
+Fort Dodge
+Red Bluff
+Spring Hill
+Friday Harbor
+Ocean Springs
+White Sulphur Springs
+Sterling Heights
+Peachtree City
+Belle Glade
+Big Spring
+Laguna Niguel
+Port Charlotte
+North Las Vegas
+Pacific Grove
+Wake Forest
+Seaside Heights
+New Port Richey
+Cedar Park
+League City
+Santa Claus
+Sun City
+Hood River
+Coconut Creek
+Wesley Chapel|chapel
+North Port
+Valley Forge
+Queen Creek
+Bay St. Louis|bay st louis
+Put-in-Bay|put in bay
+Front Royal
+Chagrin Falls
+Old Saybrook
+Cape Charles
+Upper Marlboro
+Beaver Falls
+Poplar Bluff
+West Hartford
+Bodega Bay
+Kennett Square
+Morgan Hill
+Mount Dora
+Key Biscayne
+Lake Wales
+Van Horn
+Gulf Breeze
+Dade City
+West Yellowstone
+Spanish Fork
+Elephant Butte
+Roanoke Rapids
+Berkeley Springs
+Belle Fourche
+Hallandale Beach|hallandale
+DeFuniak Springs|defuniak
+Upper Arlington
+Commerce City
+Nags Head
+Hobe Sound
+Lehigh Acres
+Mount Laurel
+Palm Harbor
+Longboat Key
+Holly Springs
+Big Stone Gap
+The Colony|colony
+Bonita Springs
+St. Helena|st helena
+Apollo Beach
+Apache Junction
+Heber City
+Dania Beach|dania
+Boca Grande
+Port St. Joe|port st joe
+Fort Morgan
+National City
+Blowing Rock
+Seneca Falls
+Manitou Springs
+Oro Valley
+Cedar Hill
+Fountain Hills
+Colonial Beach
+Green River
+Port Aransas
 North Little Rock
 West Monroe
-Madeira Beach
-New Iberia
-Highland Springs
-Bay City
-Indian Rocks Beach
-Port Huron
-Agoura Hills
-Sterling Heights
-Auburn Hills
-Shaker Heights
-Lake Jackson
-Sherman Oaks
-Cuyahoga Falls
-Yellow Springs
-Van Nuys
-Chagrin Falls
-Longboat Key
-Put-in-Bay|put in bay
-Yorba Linda
-Yeehaw Junction
-Upper Arlington
-Grove City
-Two Egg
-North Platte
-Grand Island
-Red Cloud
-Junction City
-Aliso Viejo
-Medicine Lodge
-DeFuniak Springs|defuniak
-Devils Lake
-Laguna Niguel
-Cedar Hill
-West Fargo
-Belle Fourche
-Rock Springs
-Green River
-Gulf Breeze
-Jackson Hole
-Sun Valley
-La Mesa
-West Yellowstone
-Big Sky
-Miles City
-Imperial Beach
+Cedar Key
+Glen Burnie
+Lake Mary
+Banner Elk
+Grand Haven
 Little Elm
-Virginia City
-Lake Oswego
-Cannon Beach
-The Colony|colony
-Friday Harbor
-High Springs
-Port Townsend
-Lake Elsinore
-New Market
-Moses Lake
-Mercer Island
-Bainbridge Island
-North Richland Hills
-Green Cove Springs
+Haines City
+Crystal River|river
+Cape Canaveral
+Pass Christian
+Junction City
+Wrightsville Beach
+Jensen Beach
+Imperial Beach
 Pearl City
-Orange Park
-North Pole
-Haltom City
-Dutch Harbor
-Chino Hills
-Santa Claus
-Truth or Consequences
-Lake Wales
-Elephant Butte
-Silver City
-Los Lunas
-Avon Park
-Rio Rancho
-North Las Vegas
-Paradise Valley
-Fountain Hills
-Apache Junction
-Moore Haven
-Oro Valley
-Show Low
 Cave Creek
-Queen Creek
-Estes Park
-Steamboat Springs
-Glenwood Springs
-Pagosa Springs
-Hallandale Beach|hallandale
-Crested Butte
-Castle Rock
-Dania Beach|dania
-Round Top
-Wheat Ridge
-Commerce City
-Fort Morgan
-Canon City|cañon city
-Manitou Springs
-Van Horn
-Cripple Creek
-Coconut Creek
-Cedar City
+Grove City
+Live Oak
+Siloam Springs
+Riviera Beach
+Orange Park
+North Richland Hills
+Devils Lake
+Green Cove Springs
+Mexico Beach
+Colonial Heights
+Bethany Beach
+Carolina Beach
+Safety Harbor
 West Jordan
-Cutler Bay
-Red Bluff
-South Jordan
-American Fork
-Spanish Fork
-Big Pine Key
-Heber City
+Isle of Palms
 Brigham City
+Yeehaw Junction
+North Miami
+Los Lunas
+South Jordan
+Wheat Ridge
+Weeki Wachee
+Avon Park
+Glen Allen
+Folly Beach
+Pinellas Park
+Indian Rocks Beach
+Jacksonville Beach
+New Kensington
+Round Top
+Flagler Beach
+High Springs
+St. Pete Beach|st pete beach
+Dewey Beach
+West Fargo
+Cutler Bay
+Big Pine Key
+Short Pump
+Haltom City
+Red Cloud
+Atlantic Highlands
+Madeira Beach
+South Hill
+Moore Haven
+Medicine Lodge
+Two Egg
+New Market
+Oak Grove
+Ponte Vedra|ponte vedra beach
+Highland Springs
+Lake George
 """, """
 Chicago
 Houston
@@ -36600,778 +36600,778 @@ Fiona
 """)
 
 _rare_turn('Name a famous person from history who died before 1900', GEO, 'd_before1900', """
+Cleopatra
+Napoleon|napoleon bonaparte
+Henry VIII|henry the 8th|henry the eighth|king henry viii
 George Washington|washington
 Abraham Lincoln|lincoln|abe lincoln
-Napoleon|napoleon bonaparte
-Julius Caesar|caesar
-Cleopatra
-Jesus|jesus christ
-Christopher Columbus|columbus
-William Shakespeare|shakespeare
-Leonardo da Vinci|da vinci|leonardo
-Thomas Jefferson|jefferson
-Benjamin Franklin|ben franklin|franklin
 Alexander the Great
-Michelangelo
-Isaac Newton|newton
-Galileo|galileo galilei
-Mozart|wolfgang amadeus mozart
-Beethoven|ludwig van beethoven
-Henry VIII|henry the 8th|henry the eighth|king henry viii
-Joan of Arc
-Genghis Khan
 Queen Elizabeth I|elizabeth i|elizabeth the first
-Alexander Hamilton|hamilton
-Socrates
-Plato
-Aristotle
+William Shakespeare|shakespeare
+Genghis Khan
+Jesus|jesus christ
 Marie Antoinette
-King Tut|tutankhamun|tut
-Charles Darwin|darwin
-Moses
-Buddha|siddhartha gautama
-Muhammad|mohammed|prophet muhammad
-Confucius
-John Adams
-Andrew Jackson
-Ulysses S. Grant|ulysses grant|grant
-Robert E. Lee|robert e lee
-Frederick Douglass|douglass
-Paul Revere
-John Hancock
-Pocahontas
-Sacagawea
-Davy Crockett|crockett
-Daniel Boone
-Billy the Kid
-Jesse James
-Sitting Bull
-Vincent van Gogh|van gogh
-Bach|johann sebastian bach
-Karl Marx|marx
-Martin Luther
-Charlemagne
-William the Conqueror
-Marco Polo
-Ferdinand Magellan|magellan
-Attila the Hun|attila
-Hannibal
-Augustus|augustus caesar|octavian
-Nero
-Caligula
-Marcus Aurelius
-Constantine|constantine the great
-Homer
-Archimedes
-Pythagoras
-Copernicus|nicolaus copernicus
-Johannes Kepler|kepler
-Johannes Gutenberg|gutenberg
-Rembrandt
-Raphael
-Donatello
-Dante|dante alighieri
-Geoffrey Chaucer|chaucer
-Cervantes|miguel de cervantes
-Voltaire
-Jean-Jacques Rousseau|rousseau
-Rene Descartes|descartes
-John Locke|locke
-Adam Smith
-Immanuel Kant|kant
-Jane Austen|austen
-Charles Dickens|dickens
-Edgar Allan Poe|poe
-Emily Dickinson|dickinson
-Walt Whitman|whitman
-Herman Melville|melville
-Louisa May Alcott|alcott
-Mary Shelley
-Lord Byron|byron
-Charlotte Bronte|charlotte brontë
-Emily Bronte|emily brontë
-Hans Christian Andersen
-Victor Hugo|hugo
-Fyodor Dostoevsky|dostoevsky|dostoyevsky
-Chopin|frederic chopin
-Tchaikovsky|pyotr tchaikovsky
-Richard Wagner|wagner
-Handel|george frideric handel
-Vivaldi|antonio vivaldi
-Haydn|joseph haydn
-Schubert|franz schubert
-James Madison|madison
-James Monroe|monroe
-John Quincy Adams
-Louis XIV|louis the 14th|the sun king
-Louis XVI|louis the 16th
-Catherine the Great
-Peter the Great
-Ivan the Terrible
-Otto von Bismarck|bismarck
-Simon Bolivar|simón bolívar|bolivar
-Montezuma|moctezuma
-Hernan Cortes|hernán cortés|cortes|cortez
-Francisco Pizarro|pizarro
-Vasco da Gama
-Sir Francis Drake|francis drake|drake
-Sir Walter Raleigh|walter raleigh
-Captain Cook|james cook
-Henry Hudson
-Ponce de Leon|juan ponce de león
-Leif Erikson|leif eriksson|leif ericson
-Erik the Red
-Richard the Lionheart|richard i
-King John
-Mary, Queen of Scots|mary queen of scots
-Anne Boleyn
-Oliver Cromwell|cromwell
 King George III|george iii|george the third
-Thomas More
-Guy Fawkes
-Saladin
-Kublai Khan
-Sun Tzu
-Lao Tzu|laozi
-Ramses II|ramesses ii|ramses
-Nefertiti
-Hammurabi
-Cyrus the Great
-Xerxes
-Leonidas
-Pericles
-Hippocrates
-Euclid
-Ptolemy
-Cicero
-Mark Antony|marc antony
-Brutus
-Spartacus
-Pontius Pilate
-King David|david
-King Solomon|solomon
-Abraham
-Saint Paul|st. paul|st paul|paul the apostle
-Saint Peter|st. peter|st peter
-Saint Patrick|st. patrick|st patrick
-Francis of Assisi|st. francis|saint francis
-Thomas Aquinas|aquinas
-Saint Augustine|st. augustine|augustine
-John Calvin|calvin
-Nostradamus
-Machiavelli|niccolo machiavelli
-Lorenzo de' Medici|lorenzo de medici|medici
-Botticelli
-Titian
-Caravaggio
-Vermeer|johannes vermeer
-El Greco
-Velazquez|diego velázquez
-Goya|francisco goya
-Bernini
-Albrecht Durer|dürer|durer
-Blaise Pascal|pascal
-Leibniz
-Euler|leonhard euler
-Gauss|carl friedrich gauss
-Michael Faraday|faraday
-Louis Pasteur|pasteur
-Gregor Mendel|mendel
-Lavoisier|antoine lavoisier
-Eli Whitney
-Robert Fulton
-Samuel Morse|morse
-James Watt|watt
-Martin Van Buren|van buren
-John Tyler
-James K. Polk|james polk|polk
-Zachary Taylor
-Millard Fillmore|fillmore
-Franklin Pierce
-James Buchanan|buchanan
-Andrew Johnson
-Rutherford B. Hayes|rutherford hayes|hayes
+Matthew Perry|commodore matthew perry
+Anne Boleyn
+Julius Caesar|caesar
+Muhammad|mohammed|prophet muhammad
+Mary I|bloody mary|mary tudor
+Alexander Hamilton|hamilton
+Mary, Queen of Scots|mary queen of scots
+Augustus|augustus caesar|octavian
+Thomas Jefferson|jefferson
+Karl Marx|marx
+Christopher Columbus|columbus
+Isaac Newton|newton
+Fyodor Dostoevsky|dostoevsky|dostoyevsky
 James Garfield|garfield
-Chester A. Arthur|chester arthur
-William Henry Harrison
-John Marshall
-Aaron Burr|burr
-Thomas Paine|paine
-Samuel Adams|sam adams
-Benedict Arnold
-Nathan Hale
-Marquis de Lafayette|lafayette
-Dolley Madison
-Martha Washington
-Abigail Adams
-Mary Todd Lincoln
-Francis Scott Key
-Noah Webster
-Nat Turner
-Dred Scott
-Sojourner Truth
-John Brown
-Harriet Beecher Stowe
-Henry David Thoreau|thoreau
-Ralph Waldo Emerson|emerson
-Nathaniel Hawthorne|hawthorne
-Washington Irving
-Henry Wadsworth Longfellow|longfellow
-P.T. Barnum|pt barnum|barnum
-Brigham Young
-Joseph Smith
-Sam Houston
-Stephen F. Austin|stephen austin
-Jim Bowie
-Santa Anna
-Kit Carson
-Tecumseh
-Squanto
-William Penn
-John Smith|captain john smith
-Crazy Horse
-George Armstrong Custer|custer|general custer
-Wild Bill Hickok
-Doc Holliday
-Johnny Appleseed|john chapman
-Stonewall Jackson
-William Tecumseh Sherman|sherman|general sherman
-John Wilkes Booth|booth
-Jefferson Davis
-Betsy Ross
-Patrick Henry
-Meriwether Lewis|lewis and clark
-William Clark
-Amerigo Vespucci|vespucci
-Hernando de Soto|de soto
-Coronado|francisco coronado
-Samuel de Champlain|champlain
-Jacques Cartier|cartier
-Blackbeard|edward teach
-Captain Kidd|william kidd
-Anne Bonny
-Lord Nelson|horatio nelson|admiral nelson
-Duke of Wellington|wellington
-Robespierre|maximilien robespierre
-Cardinal Richelieu|richelieu
-Louis Braille|braille
-David Livingstone|livingstone
-William Wallace
-Robert the Bruce
+Joan of Arc
+Ulysses S. Grant|ulysses grant|grant
+Homer
+Benjamin Franklin|ben franklin|franklin
 Vlad the Impaler|vlad dracula
-Friedrich Engels|engels
-Garibaldi|giuseppe garibaldi
-Hegel
+Buddha|siddhartha gautama
+Mozart|wolfgang amadeus mozart
+Vincent van Gogh|van gogh
+Marcus Aurelius
+Louis XIV|louis the 14th|the sun king
+William the Conqueror
+Leonardo da Vinci|da vinci|leonardo
+Catherine the Great
+Andrew Jackson
+John Adams
+Lady Jane Grey
+Charlemagne
+Henry VII
+Jane Austen|austen
+Richard the Lionheart|richard i
+Oliver Cromwell|cromwell
+Louis XVI|louis the 16th
+Nero
+Edgar Allan Poe|poe
+Richard III|richard the third
+Edward VI
+Beethoven|ludwig van beethoven
+Saladin
+Martin Luther
+Caligula
+Edward I|edward longshanks|longshanks
+Machiavelli|niccolo machiavelli
+Saint Paul|st. paul|st paul|paul the apostle
+Socrates
+John Brown
+Saint Augustine|st. augustine|augustine
+Pocahontas
+Saint Peter|st. peter|st peter
+Aristotle
+Chester A. Arthur|chester arthur
+Alfred the Great
+Tamerlane|timur
+Robert E. Lee|robert e lee
+Charles Dickens|dickens
+Plato
+Billy the Kid
+King Tut|tutankhamun|tut
+Hannibal
+King David|david
+Blackbeard|edward teach
+Andrew Johnson
+Mary Shelley
+Mary Magdalene
+Joseph Smith
+William Henry Harrison
+Otto von Bismarck|bismarck
+Michelangelo
+Ada Lovelace|lovelace
+Virgin Mary|mary mother of jesus|mary
+Galileo|galileo galilei
+King Cnut|canute|cnut
+Martin Van Buren|van buren
+Doc Holliday
+John Quincy Adams
+Lord Byron|byron
+Robert the Bruce
+James Buchanan|buchanan
+William Wallace
+Cyrus the Great
+Charles Darwin|darwin
+Jefferson Davis
+Jesse James
+James Madison|madison
+Ramses II|ramesses ii|ramses
+Thomas More
+Attila the Hun|attila
+King Solomon|solomon
+Alexandre Dumas|dumas
+Frederick Douglass|douglass
+Duke of Wellington|wellington
+Mark Antony|marc antony
+Dante|dante alighieri
+Mansa Musa
+Peter the Great
+Immanuel Kant|kant
+Abraham
+Aaron Burr|burr
+Suleiman the Magnificent|suleiman
+Captain Cook|james cook
+Marquis de Lafayette|lafayette
+Tiberius
+Robespierre|maximilien robespierre
+Thomas Aquinas|aquinas
+Bach|johann sebastian bach
+Moses
+Harold Godwinson|king harold
+Francis of Assisi|st. francis|saint francis
+Eleanor of Aquitaine
+Ivan the Terrible
+Marquis de Sade
+John Wilkes Booth|booth
+Chopin|frederic chopin
+Justinian
+Lord Nelson|horatio nelson|admiral nelson
+Benedict Arnold
+Boudica|boudicca
+Davy Crockett|crockett
+Judas|judas iscariot
+John the Baptist
+Pontius Pilate
+William Alexander|lord stirling
+John Tyler
+Zachary Taylor
+Kublai Khan
+Mary Todd Lincoln
+Miyamoto Musashi|musashi
+Cicero
+Emily Bronte|emily brontë
+James K. Polk|james polk|polk
+Victor Hugo|hugo
+Hadrian
+Ferdinand Magellan|magellan
+Maria Theresa
+Voltaire
+Akbar|akbar the great
+Tchaikovsky|pyotr tchaikovsky
+John Paul Jones
+Qin Shi Huang|first emperor of china
+Frederick the Great
+Goethe|johann wolfgang von goethe
+Confucius
+Marco Polo
+Constantine|constantine the great
+Spartacus
+Nebuchadnezzar
+George Armstrong Custer|custer|general custer
+Richard Wagner|wagner
+Ned Kelly
+Guy Fawkes
+Stonewall Jackson
+P.T. Barnum|pt barnum|barnum
+Claudius
+Rene Descartes|descartes
+Oda Nobunaga|nobunaga
+Ashoka
+Franklin Pierce
+Simon Bolivar|simón bolívar|bolivar
+Wild Bill Hickok
+John Locke|locke
+Hernan Cortes|hernán cortés|cortes|cortez
+Rutherford B. Hayes|rutherford hayes|hayes
+Tokugawa Ieyasu|tokugawa
+William Tecumseh Sherman|sherman|general sherman
+Shah Jahan
+Caravaggio
+Millard Fillmore|fillmore
+Rumi
 Schopenhauer
 Kierkegaard
-Spinoza
-Thomas Hobbes|hobbes
-David Hume|hume
-Francis Bacon
-Erasmus
-Tycho Brahe
-Edmond Halley|halley
-Robert Hooke|hooke
-Robert Boyle|boyle
-Carl Linnaeus|linnaeus
-Edward Jenner|jenner
-Ada Lovelace|lovelace
-Charles Babbage|babbage
-Mary Wollstonecraft
-George Eliot
-John Keats|keats
-Percy Bysshe Shelley|percy shelley
-William Wordsworth|wordsworth
-Samuel Taylor Coleridge|coleridge
-William Blake|blake
-John Milton|milton
-Robert Burns
-Alfred, Lord Tennyson|tennyson
-Robert Browning
-Goethe|johann wolfgang von goethe
-Jacob Grimm|the brothers grimm|brothers grimm|wilhelm grimm
-Alexander Pushkin|pushkin
-Balzac|honore de balzac
-Alexandre Dumas|dumas
-Gustave Flaubert|flaubert
-Moliere|molière
-Montaigne
-Petrarch
-Boccaccio
-Virgil
-Ovid
-Sophocles
-Euripides
-Aeschylus
-Aesop
-Sappho
-Herodotus
-Thucydides
-Plutarch
-Seneca
-Tacitus
-Pliny the Elder|pliny
-Hadrian
-Trajan
-Tiberius
-Claudius
-Justinian
-Theodora
-Boudica|boudicca
-Hypatia
-Alfred the Great
-King Cnut|canute|cnut
-Harold Godwinson|king harold
-Eleanor of Aquitaine
-Thomas Becket|becket
-Edward I|edward longshanks|longshanks
-Richard III|richard the third
-Henry V|henry the fifth
-Henry VII
-Edward VI
-Lady Jane Grey
-Mary I|bloody mary|mary tudor
-James I|king james
-Charles I|king charles i
-Charles II
-William of Orange|william iii
-Queen Anne
-Queen Isabella|isabella of castile|isabella
-King Ferdinand|ferdinand of aragon
-Philip II|philip ii of spain
-Charles V
-Maria Theresa
-Frederick the Great
-Gustavus Adolphus
-Savonarola
-Lucrezia Borgia|cesare borgia|borgia
-Zheng He
-Qin Shi Huang|first emperor of china
-Toyotomi Hideyoshi|hideyoshi
-Oda Nobunaga|nobunaga
-Tokugawa Ieyasu|tokugawa
-Miyamoto Musashi|musashi
-Rumi
-Omar Khayyam
-Avicenna|ibn sina
-Ibn Battuta
-Abraham Woodhull|woodhull|culper
-Abraham Baldwin|baldwin
-Abraham Clark
-Harun al-Rashid
-Suleiman the Magnificent|suleiman
-Tamerlane|timur
-Ashoka
-Akbar|akbar the great
-Shah Jahan
-Shaka Zulu|shaka
-Mansa Musa
-Hatshepsut
-Khufu|cheops
-Imhotep
-Nebuchadnezzar
-Darius|darius the great
-Philip of Macedon|philip ii of macedon
-Scipio Africanus|scipio
-Vercingetorix
-Atahualpa
-Pachacuti
-Tupac Amaru|túpac amaru
-Toussaint Louverture|toussaint l'ouverture
-Benito Juarez|benito juárez
-Miguel Hidalgo|father hidalgo
-Jose de San Martin|josé de san martín|san martin
-Emperor Maximilian|maximilian
-John the Baptist
-Mary Magdalene
-Virgin Mary|mary mother of jesus|mary
-Judas|judas iscariot
-Herod|king herod
-Noah
-Zoroaster
-Mahavira
-Guru Nanak
-Saint Nicholas|st. nicholas|st nicholas
-Saint George|st. george|st george
-Pope Gregory|gregory the great
-Pope Urban II
-Ignatius of Loyola
-John Wesley|wesley
-John Knox
-Jan Hus
-William Tyndale|tyndale
-Henry the Navigator|prince henry the navigator
-Bartolomeu Dias|dias
-John Cabot|cabot
-Giovanni da Verrazzano|verrazzano
-Vasco Nunez de Balboa|balboa
-Abel Tasman|tasman
-Vitus Bering|bering
-William Bligh|captain bligh
-Fletcher Christian
-Mungo Park
-John Franklin|sir john franklin
-Zebulon Pike|pike
-John C. Fremont|john fremont|fremont
-Jim Bridger|bridger
-Jedediah Smith
-Chief Joseph
-Red Cloud
-Cochise
-Black Hawk
-Pontiac|chief pontiac
-Powhatan
-Massasoit
-Metacomet|king philip
-Sequoyah
-Osceola
-Winfield Scott
-George McClellan|mcclellan
-George Meade|meade
-Philip Sheridan|sheridan
-James Longstreet|longstreet
-J.E.B. Stuart|jeb stuart
-Nathan Bedford Forrest
-P.G.T. Beauregard|beauregard
-Braxton Bragg|bragg
-Joseph Hooker|hooker
-Ambrose Burnside|burnside
-David Farragut|farragut
-Oliver Hazard Perry|commodore perry
-Matthew Perry|commodore matthew perry
-John Paul Jones
-Horatio Gates
-Nathanael Greene
-Henry Knox|knox
-Baron von Steuben|von steuben
-Casimir Pulaski|pulaski
-Lord Cornwallis|cornwallis|charles cornwallis
-General Howe|william howe
-John Jay
-Roger Sherman
-John Dickinson
-George Mason
-James Wilson
-Gouverneur Morris
-Benjamin Rush
-Crispus Attucks
-Phillis Wheatley
-Anne Hutchinson
-Roger Williams
-John Winthrop|winthrop
-William Bradford
-Miles Standish|myles standish
-Peter Stuyvesant|stuyvesant
-Peter Minuit
-James Oglethorpe|oglethorpe
-Lord Baltimore
-John Rolfe
-Henry Clay|clay
-Daniel Webster
-John C. Calhoun|calhoun
-Stephen Douglas|stephen a. douglas
-William Seward|seward
-Edwin Stanton|stanton
-Salmon P. Chase|salmon chase
-Horace Greeley|greeley
-Horace Mann
-Dorothea Dix
-Lucretia Mott
-Elizabeth Blackwell
-Margaret Fuller
-Cornelius Vanderbilt|vanderbilt
-John Jacob Astor|astor
-Samuel Colt|colt
-Cyrus McCormick|mccormick
-Charles Goodyear|goodyear
-Elias Howe
-Isaac Singer
-John Deere
-Levi Strauss
-Jay Gould
-Boss Tweed|william tweed
-Stephen Foster
-John James Audubon|audubon
-Gilbert Stuart
-James Fenimore Cooper
-Hans Holbein|holbein
-Brunelleschi
-Giotto
-Jan van Eyck|van eyck
-Hieronymus Bosch|bosch
-Bruegel|pieter bruegel
-Rubens|peter paul rubens
-Van Dyck|anthony van dyck
-Tintoretto
-Canaletto
-J.M.W. Turner|jmw turner|turner
-John Constable|constable
-Delacroix|eugene delacroix
-Edouard Manet|manet
-Georges Seurat|seurat
-Jacques-Louis David
-Christopher Wren|wren
-Andrea Palladio|palladio
-Stradivari|antonio stradivari|stradivarius
-Monteverdi
-Henry Purcell|purcell
-Franz Liszt|liszt
-Robert Schumann|schumann
-Clara Schumann
-Felix Mendelssohn|mendelssohn
-Hector Berlioz|berlioz
-Rossini|gioachino rossini
-Paganini|niccolo paganini
-Georges Bizet|bizet
-Johannes Brahms|brahms
-Anton Bruckner|bruckner
-Johann Strauss II|johann strauss|strauss
-Bedrich Smetana|smetana
-Modest Mussorgsky|mussorgsky
-Alexander Borodin|borodin
-Salieri|antonio salieri
-Casanova|giacomo casanova
-Marquis de Sade
-Madame de Pompadour
-Madame Tussaud|marie tussaud
-Beau Brummell
-Captain Morgan|henry morgan
-Calico Jack
-Dick Turpin
-Rob Roy|rob roy macgregor
-Bonnie Prince Charlie|charles edward stuart
-Grace O'Malley|grace omalley
-Ned Kelly
-John Snow
-Ignaz Semmelweis|semmelweis
-Andreas Vesalius|vesalius
-William Harvey
-Paracelsus
-Galen
-Antonie van Leeuwenhoek|leeuwenhoek
-Christiaan Huygens|huygens
-Daniel Bernoulli|bernoulli
-Fibonacci
-Pierre de Fermat|fermat
-Evariste Galois|galois
-Bernhard Riemann|riemann
-George Boole|boole
-James Clerk Maxwell|maxwell
-Heinrich Hertz|hertz
-Georg Ohm|ohm
-Andre-Marie Ampere|ampere|ampère
-Alessandro Volta|volta
-Luigi Galvani|galvani
-Humphry Davy|davy
-John Dalton|dalton
-Joseph Priestley|priestley
-Henry Cavendish|cavendish
-Amedeo Avogadro|avogadro
-Anders Celsius|celsius
-Daniel Fahrenheit|fahrenheit
-Alexander von Humboldt|humboldt
-Georges Cuvier|cuvier
-Jean-Baptiste Lamarck|lamarck
-Mary Anning
-Caroline Herschel
-William Herschel|herschel
-Charles Messier|messier
-Pierre-Simon Laplace|laplace
-Joseph Fourier|fourier
-Sadi Carnot|carnot
-James Prescott Joule|joule
-George Stephenson|stephenson
-Isambard Kingdom Brunel|brunel
-Richard Trevithick|trevithick
-Joseph-Michel Montgolfier|montgolfier|montgolfier brothers
-Louis Daguerre|daguerre
-Alfred Nobel|nobel
-Nikolaus Otto
-Friedrich Froebel|froebel
-Johann Pestalozzi|pestalozzi
-Molly Pitcher
-Richard Henry Lee
-Ethan Allen
-Francis Marion|swamp fox
-Robert Morris
-Elbridge Gerry
-Edmund Randolph
-Charles Carroll
-Button Gwinnett
-Caesar Rodney
-John Witherspoon
-Robert Livingston
-Eliza Hamilton|elizabeth schuyler|eliza schuyler
-Angelica Schuyler
-Hercules Mulligan
-John Laurens
-Comte de Rochambeau|rochambeau
-Thaddeus Kosciuszko|kosciuszko|tadeusz kosciuszko
-Daniel Morgan
-Anthony Wayne|mad anthony wayne
-Israel Putnam
-William Prescott
-Joseph Warren
-William Dawes
-Sybil Ludington
-Deborah Sampson
-Mercy Otis Warren
-James Otis
-John Burgoyne|burgoyne
-Thomas Gage
-Banastre Tarleton
-Charles Lee
-Philip Schuyler
-George Rogers Clark
-John Stark
-Benjamin Lincoln
-Light-Horse Harry Lee|light horse harry lee|henry lee
-George Wythe
-Thomas Mifflin
-Charles Thomson
-Oliver Wolcott
-Samuel Chase
-William Paca
-Lyman Hall
-Stephen Hopkins
-Peyton Randolph
-John Rutledge
-Charles Pinckney
-Rufus King
-Haym Salomon
-James Armistead Lafayette|james armistead
-Peter Salem
-Nancy Hart
-Lydia Darragh
-Henry Clinton
-John André|major andre
-Admiral de Grasse|de grasse|comte de grasse
-Bernardo de Gálvez|galvez
-Johann de Kalb|de kalb|baron de kalb
-Richard Montgomery
-William Alexander|lord stirling
-John Sullivan
-Arthur St. Clair|arthur st clair|st clair
-William Moultrie|moultrie
-Thomas Sumter|sumter
-Andrew Pickens|pickens
-Hugh Mercer|mercer
-Samuel Prescott
-John Parker|captain john parker
-Peggy Schuyler|peggy
-Peggy Shippen
+Goya|francisco goya
+Copernicus|nicolaus copernicus
+Hegel
 Sally Hemings
+Charlotte Bronte|charlotte brontë
+Percy Bysshe Shelley|percy shelley
+Spinoza
+James Monroe|monroe
+Euler|leonhard euler
+Sir Francis Drake|francis drake|drake
+Vasco da Gama
+Sacagawea
+William Blake|blake
+Hans Christian Andersen
+Trajan
+Rembrandt
+Zoroaster
+Saint George|st. george|st george
+Carl Linnaeus|linnaeus
+Leif Erikson|leif eriksson|leif ericson
+Garibaldi|giuseppe garibaldi
+Sitting Bull
+Archimedes
+Jean-Jacques Rousseau|rousseau
+Brigham Young
+Nostradamus
+Daniel Boone
+Friedrich Engels|engels
+Cornelius Vanderbilt|vanderbilt
+Bonnie Prince Charlie|charles edward stuart
+George Eliot
+Henry David Thoreau|thoreau
+Emily Dickinson|dickinson
+Walt Whitman|whitman
+Virgil
+Adam Smith
+Francis Bacon
+Martha Washington
+Alexander Pushkin|pushkin
+Thomas Paine|paine
+Toyotomi Hideyoshi|hideyoshi
+Sir Walter Raleigh|walter raleigh
+Samuel Adams|sam adams
+Crazy Horse
+Paul Revere
+Leonidas
+Herman Melville|melville
+Herodotus
+Hieronymus Bosch|bosch
+Franz Liszt|liszt
+Nathan Bedford Forrest
+Gauss|carl friedrich gauss
+Nefertiti
+Cardinal Richelieu|richelieu
+Ralph Waldo Emerson|emerson
+Louis Pasteur|pasteur
+Eliza Hamilton|elizabeth schuyler|eliza schuyler
+Saint Nicholas|st. nicholas|st nicholas
+Pythagoras
+Thomas Becket|becket
+Pliny the Elder|pliny
+Geoffrey Chaucer|chaucer
+Raphael
+Erasmus
+Squanto
+Avicenna|ibn sina
+David Hume|hume
+Amerigo Vespucci|vespucci
+Lucrezia Borgia|cesare borgia|borgia
+Brutus
+Philip of Macedon|philip ii of macedon
+Sappho
+Vivaldi|antonio vivaldi
+Leibniz
+Sam Houston
+Guru Nanak
+Michael Faraday|faraday
+Anne Bonny
+Scipio Africanus|scipio
+John C. Calhoun|calhoun
+John Keats|keats
+Grace O'Malley|grace omalley
+Mary Wollstonecraft
+Charles Babbage|babbage
+Hypatia
+Henry Clay|clay
+Alfred Nobel|nobel
+Salieri|antonio salieri
+Vermeer|johannes vermeer
+Nat Turner
+John Milton|milton
+Schubert|franz schubert
+J.M.W. Turner|jmw turner|turner
+Isambard Kingdom Brunel|brunel
+Hatshepsut
+Noah
+Plutarch
+John Calvin|calvin
+Louisa May Alcott|alcott
+Lao Tzu|laozi
+Johnny Appleseed|john chapman
+Saint Patrick|st. patrick|st patrick
+David Livingstone|livingstone
+Thomas Hobbes|hobbes
+Cervantes|miguel de cervantes
+Ignatius of Loyola
+Casanova|giacomo casanova
+William Wordsworth|wordsworth
+Abigail Adams
+Ptolemy
+John Hancock
+Ibn Battuta
+Toussaint Louverture|toussaint l'ouverture
+John Wesley|wesley
+Sun Tzu
+Handel|george frideric handel
+Blaise Pascal|pascal
+Benito Juarez|benito juárez
+Tecumseh
+Gustavus Adolphus
+Edmund Burke|burke
+Meriwether Lewis|lewis and clark
+Shaka Zulu|shaka
+Tycho Brahe
+Nathaniel Hawthorne|hawthorne
+Balzac|honore de balzac
+Albrecht Durer|dürer|durer
+Lorenzo de' Medici|lorenzo de medici|medici
+Johannes Gutenberg|gutenberg
+Rubens|peter paul rubens
+Alfred, Lord Tennyson|tennyson
+Jan Hus
+John Smith|captain john smith
+James Longstreet|longstreet
+George McClellan|mcclellan
+James Clerk Maxwell|maxwell
+Ponce de Leon|juan ponce de león
+John Deere
+Hippocrates
+Euclid
+Johannes Brahms|brahms
+William Penn
+Aeschylus
+Zheng He
+Francis Marion|swamp fox
+Lord Cornwallis|cornwallis|charles cornwallis
+Felix Mendelssohn|mendelssohn
+John Barry|commodore barry
+Ovid
+Pericles
+Francisco Pizarro|pizarro
+Johannes Kepler|kepler
+Paracelsus
+Vercingetorix
+Aesop
+John Witherspoon
+William Tyndale|tyndale
+Thucydides
+Kit Carson
+Robert Burns
+Haydn|joseph haydn
+Captain Kidd|william kidd
+John Glover|glover
+Madame de Pompadour
+Washington Irving
+Pontiac|chief pontiac
+John Rolfe
+Khufu|cheops
+John Cabot|cabot
+Gregor Mendel|mendel
+Hammurabi
+Samuel Taylor Coleridge|coleridge
+Winfield Scott
+Botticelli
+Levi Strauss
+Tacitus
+Ignaz Semmelweis|semmelweis
+Euripides
+Sophocles
+John Jacob Astor|astor
+Robert Schumann|schumann
+Imhotep
+Fibonacci
+John Jay
+Harriet Beecher Stowe
+Calico Jack
+Boss Tweed|william tweed
+William Seward|seward
+Titian
+Petrarch
+Edouard Manet|manet
+Bernini
+John C. Fremont|john fremont|fremont
+Mahavira
+Thaddeus Kosciuszko|kosciuszko|tadeusz kosciuszko
+Lavoisier|antoine lavoisier
+Theodora
+Sojourner Truth
+Jim Bridger|bridger
+Erik the Red
+Jim Bowie
+Alexander von Humboldt|humboldt
+John Knox
+J.E.B. Stuart|jeb stuart
+Baron von Steuben|von steuben
 Martha Jefferson
+Jan van Eyck|van eyck
+Daniel Webster
+Jacques-Louis David
+Georges Seurat|seurat
+Patrick Henry
+Paganini|niccolo paganini
+John Marshall
+El Greco
+Henry Wadsworth Longfellow|longfellow
+Montaigne
+Henry Hudson
+William Clark
+Dick Turpin
+Robert Hooke|hooke
+Henry the Navigator|prince henry the navigator
+Stephen Douglas|stephen a. douglas
+Philip Sheridan|sheridan
+Salmon P. Chase|salmon chase
+Robert Townsend
+George Meade|meade
+Edward Jenner|jenner
+Charles Lee
+Galen
+P.G.T. Beauregard|beauregard
+Omar Khayyam
+Banastre Tarleton
+James Watt|watt
+Moliere|molière
+Mary Anning
+Jacques Cartier|cartier
+Gustave Flaubert|flaubert
+Nathan Hale
+William Bligh|captain bligh
+Casimir Pulaski|pulaski
+Jay Gould
+Nathanael Greene
+Dred Scott
+Henry Knox|knox
+Pierre-Simon Laplace|laplace
+Harun al-Rashid
+Antonie van Leeuwenhoek|leeuwenhoek
+Angelica Schuyler
+James Wilson
+Betsy Ross
+Giotto
+Elbridge Gerry
+John Franklin|sir john franklin
+Francis Scott Key
+Donatello
+Horace Mann
 William Franklin
-Henry Laurens
-Salem Poor
-Prince Hall
-Francis Lightfoot Lee
-Thomas McKean|mckean
-George Read
-George Walton
-Edward Rutledge|rutledge
-Thomas Heyward Jr.|thomas heyward jr|heyward
-Thomas Lynch Jr.|thomas lynch jr|lynch
-Arthur Middleton|middleton
-Charles Cotesworth Pinckney
-William Hooper
-Joseph Hewes
-John Penn
-Carter Braxton
-Benjamin Harrison V|benjamin harrison
-Thomas Nelson Jr.|thomas nelson jr|thomas nelson
-Thomas Stone
-George Clymer
-George Ross
-George Taylor
-James Smith
-John Morton
-Francis Hopkinson|hopkinson
-John Hart
-Richard Stockton|stockton
-Lewis Morris
-Philip Livingston|livingston
-Francis Lewis
-William Floyd
+Fletcher Christian
+Atahualpa
+Christopher Wren|wren
+Delacroix|eugene delacroix
+Robert Browning
+Samuel de Champlain|champlain
+Rossini|gioachino rossini
+Hernando de Soto|de soto
+Johann Strauss II|johann strauss|strauss
+Horace Greeley|greeley
+Braxton Bragg|bragg
+Light-Horse Harry Lee|light horse harry lee|henry lee
+Stephen Foster
+Boccaccio
+Stephen F. Austin|stephen austin
+William Herschel|herschel
+Clara Schumann
+Dolley Madison
+Beau Brummell
+Crispus Attucks
+Edwin Stanton|stanton
+Evariste Galois|galois
+Eli Whitney
+Ethan Allen
+John Laurens
+Rob Roy|rob roy macgregor
+Samuel Morse|morse
+Abel Tasman|tasman
+Powhatan
+Modest Mussorgsky|mussorgsky
+John Snow
+Bernhard Riemann|riemann
+Pope Urban II
+James Fenimore Cooper
+Philip Schuyler
+Alessandro Volta|volta
+Hector Berlioz|berlioz
+George Boole|boole
+Roger Williams
+Daniel Morgan
+Phillis Wheatley
+Georges Bizet|bizet
+John Constable|constable
+Jose de San Martin|josé de san martín|san martin
+Joseph Warren
+John Dalton|dalton
+Miguel Hidalgo|father hidalgo
+Robert Morris
+Madame Tussaud|marie tussaud
+Ambrose Burnside|burnside
+William Bradford
+Henry V|henry the fifth
+John James Audubon|audubon
+John André|major andre
+Hercules Mulligan
+Benjamin Rush
+Christiaan Huygens|huygens
+Anne Hutchinson
+Horatio Gates
+Cochise
+Anthony Wayne|mad anthony wayne
+Henry Purcell|purcell
+Sequoyah
+Red Cloud
+Peggy Shippen
+Roger Sherman
+Peter Stuyvesant|stuyvesant
+John Dickinson
+Brunelleschi
+Daniel Fahrenheit|fahrenheit
+Gouverneur Morris
+Bedrich Smetana|smetana
+Van Dyck|anthony van dyck
+David Farragut|farragut
+Samuel Colt|colt
+Joseph Brant|thayendanegea
+George Mason
+Bartolomeu Dias|dias
+Louis Braille|braille
+Joseph Fourier|fourier
+Anton Bruckner|bruckner
+Richard Henry Lee
+Joseph Priestley|priestley
+Joseph Hooker|hooker
+Comte de Rochambeau|rochambeau
+Thomas Gage
 Samuel Huntington|huntington
-William Williams
-William Ellery|ellery
-Robert Treat Paine
-Josiah Bartlett|bartlett
-William Whipple|whipple
-Matthew Thornton
-John Langdon|langdon
-Nicholas Gilman
-Nathaniel Gorham|gorham
-William Samuel Johnson
+Robert Boyle|boyle
+John Simcoe|simcoe|john graves simcoe
+Vasco Nunez de Balboa|balboa
+Chief Joseph
+Humphry Davy|davy
+Tupac Amaru|túpac amaru
+Lord North|frederick north
+Pachacuti
+Peggy Schuyler|peggy
+George Rogers Clark
+James Smith
+Stradivari|antonio stradivari|stradivarius
+Pierre de Fermat|fermat
+Edmond Halley|halley
+Andreas Vesalius|vesalius
+Metacomet|king philip
+Captain Morgan|henry morgan
+General Howe|william howe
+Jedediah Smith
+Henry Cavendish|cavendish
+Arthur Lee
+George Stephenson|stephenson
+Robert Fulton
+John Sullivan
+Noah Webster
+Jacob Grimm|the brothers grimm|brothers grimm|wilhelm grimm
+Jean-Baptiste Lamarck|lamarck
+John Hanson
+Oliver Hazard Perry|commodore perry
+Miles Standish|myles standish
+Black Hawk
+John Winthrop|winthrop
+Tintoretto
+Alexander Borodin|borodin
+Monteverdi
+Haym Salomon
+Daniel Bernoulli|bernoulli
+Heinrich Hertz|hertz
+John Trumbull|trumbull
+Isaac Singer
+Pierre L'Enfant|pierre lenfant|lenfant|pierre charles lenfant
+Elizabeth Blackwell
+Dorothea Dix
+Margaret Fuller
+Benjamin Banneker|banneker
+John Burgoyne|burgoyne
+Benjamin Harrison V|benjamin harrison
+Richard Trevithick|trevithick
+Peyton Randolph
+Giovanni da Verrazzano|verrazzano
+Amedeo Avogadro|avogadro
+Robert Rogers|rogers
+William Harvey
+Osceola
+Zebulon Pike|pike
+Henry Clinton
+Israel Putnam
+John Rutledge
+Deborah Sampson
+Benjamin Lincoln
+James Oglethorpe|oglethorpe
+Anders Celsius|celsius
+Bernardo de Gálvez|galvez
+Georges Cuvier|cuvier
+Caesar Rodney
+Sadi Carnot|carnot
+Abraham Woodhull|woodhull|culper
+Louis Daguerre|daguerre
+Andrea Palladio|palladio
+John Hart
+Sybil Ludington
+Edward Rutledge|rutledge
+Vitus Bering|bering
+Canaletto
+Richard Montgomery
+Georg Ohm|ohm
+Stephen Hopkins
+James Prescott Joule|joule
+Andre-Marie Ampere|ampere|ampère
+Rufus King
+Charles Goodyear|goodyear
+Gilbert Stuart
+Benjamin Tallmadge|tallmadge
+John Stark
+Charles Cotesworth Pinckney
+Molly Pitcher
+Lucretia Mott
+Mungo Park
+Joseph-Michel Montgolfier|montgolfier|montgolfier brothers
+Richard Howe|admiral howe
+Edmund Randolph
+Arthur St. Clair|arthur st clair|st clair
+Massasoit
+Button Gwinnett
+King John
+Samuel Chase
+Caroline Herschel
+Friedrich Froebel|froebel
+Mercy Otis Warren
+Luigi Galvani|galvani
+Cyrus McCormick|mccormick
+John Singleton Copley|copley
+Prince Hall
+Hugh Mercer|mercer
+Peter Minuit
+James Armistead Lafayette|james armistead
+Patrick Ferguson|ferguson
+Samuel Seabury
 Oliver Ellsworth|ellsworth
-William Paterson|paterson
-David Brearley
-Jonathan Dayton|dayton
+Thomas Sumter|sumter
+Josiah Bartlett|bartlett
+Francis Rawdon|lord rawdon
+Daniel Shays|shays
+William Blount|blount
+Admiral de Grasse|de grasse|comte de grasse
+Charles O'Hara|charles ohara|ohara
+Charles Willson Peale|peale
+Thomas McKean|mckean
+Thomas Hutchinson|hutchinson
+Timothy Pickering|pickering
+George Wythe
+Johann Pestalozzi|pestalozzi
+Henry Laurens
+Thomas Mifflin
+Elias Howe
+Anna Strong
+Nikolaus Otto
+Johann de Kalb|de kalb|baron de kalb
+John Morton
+Richard Stockton|stockton
+Charles Messier|messier
+Lord Germain|george germain
 William Livingston
+Agent 355|355
+Cornplanter
+Oliver Wolcott
+Francis Hopkinson|hopkinson
+John Parker|captain john parker
+Francis Lightfoot Lee
+Philip Livingston|livingston
+William Prescott
+Dragging Canoe
+Charles Pinckney
+Charles II
+David Rittenhouse|rittenhouse
+Charles Thomson
+Johann Rall|colonel rall|rall
+Robert Treat Paine
+Silas Deane|deane
+Darius|darius the great
+Xerxes
+Thomas Nelson Jr.|thomas nelson jr|thomas nelson
+Jonathan Dayton|dayton
+Caleb Brewster
+Charles I|king charles i
+Queen Anne
+John Langdon|langdon
+Andrew Pickens|pickens
+William Dawes
+William Floyd
+Wilhelm von Knyphausen|knyphausen
+William Paterson|paterson
+William Whipple|whipple
+James McHenry|mchenry
+Nancy Hart
+Pierce Butler
+Abraham Baldwin|baldwin
+William Ellery|ellery
+Lyman Hall
+Jonathan Trumbull
+William of Orange|william iii
+Robert Livingston
+Philip II|philip ii of spain
+Carter Braxton
+William Moultrie|moultrie
+George Read
+Seneca
+Esek Hopkins
+William Paca
+Samuel Prescott
+Francis Lewis
+Thomas Lynch Jr.|thomas lynch jr|lynch
+Lewis Morris
+Montezuma|moctezuma
+Arthur Middleton|middleton
+George Walton
+Thomas Conway|conway
+David Bushnell|bushnell
+Joseph Hewes
+Bruegel|pieter bruegel
+Daniel Carroll
+Peter Salem
+Nathaniel Gorham|gorham
+George Clymer
+Thomas Stone
+Charles V
+Matthew Thornton
+Salem Poor
+Thomas Heyward Jr.|thomas heyward jr|heyward
 Jared Ingersoll
+William Samuel Johnson
+William Williams
+Lord Dunmore|dunmore
+Santa Anna
+William Hooper
+Luther Martin
+Lord Baltimore
+Velazquez|diego velázquez
+Lydia Darragh
+John Penn
+George Ross
+Richard Bassett
+Herod|king herod
+William Pitt|pitt the elder
+Abraham Clark
+Joshua Barney
+William Few
+Tench Tilghman|tilghman
+Hugh Williamson
+Daniel of St. Thomas Jenifer|daniel of st thomas jenifer|jenifer
+Pope Gregory|gregory the great
+James Rivington|rivington
+Nicholas Gilman
+George Taylor
+Richard Dobbs Spaight|spaight
+James I|king james
 Thomas Fitzsimons
 Gunning Bedford Jr.|gunning bedford jr|gunning bedford
-Richard Bassett
-Jacob Broom
-James McHenry|mchenry
-Daniel Carroll
-Daniel of St. Thomas Jenifer|daniel of st thomas jenifer|jenifer
-John Blair
-William Blount|blount
-Richard Dobbs Spaight|spaight
-Hugh Williamson
-Pierce Butler
-William Few
-Luther Martin
-John Trumbull|trumbull
-Jonathan Trumbull
-Timothy Pickering|pickering
-John Glover|glover
-Thomas Conway|conway
-Tench Tilghman|tilghman
-John Barry|commodore barry
-Esek Hopkins
-Joshua Barney
-David Bushnell|bushnell
-Benjamin Tallmadge|tallmadge
-Robert Townsend
-Anna Strong
-Caleb Brewster
-Agent 355|355
-James Rivington|rivington
-John Honeyman
-Joseph Brant|thayendanegea
-Cornplanter
-Dragging Canoe
-Lord North|frederick north
-William Pitt|pitt the elder
-Edmund Burke|burke
-Lord Dunmore|dunmore
-Thomas Hutchinson|hutchinson
-John Montagu|earl of sandwich
-Lord Germain|george germain
-Richard Howe|admiral howe
-Charles O'Hara|charles ohara|ohara
-Patrick Ferguson|ferguson
-Francis Rawdon|lord rawdon
-Guy Carleton|carleton
+Savonarola
 Barry St. Leger|barry st leger|st leger
-Johann Rall|colonel rall|rall
-Wilhelm von Knyphausen|knyphausen
-John Simcoe|simcoe|john graves simcoe
-Robert Rogers|rogers
-Samuel Seabury
-Silas Deane|deane
-Arthur Lee
-Charles Willson Peale|peale
-John Singleton Copley|copley
-Pierre L'Enfant|pierre lenfant|lenfant|pierre charles lenfant
-Benjamin Banneker|banneker
-David Rittenhouse|rittenhouse
-Daniel Shays|shays
-John Hanson
+Jacob Broom
+John Blair
+David Brearley
+Coronado|francisco coronado
+John Honeyman
+Charles Carroll
+Queen Isabella|isabella of castile|isabella
+John Montagu|earl of sandwich
+King Ferdinand|ferdinand of aragon
+Hans Holbein|holbein
+James Otis
+Emperor Maximilian|maximilian
+Guy Carleton|carleton
 """, """
 Queen Victoria
 Mark Twain
@@ -41125,318 +41125,318 @@ Dumplings
 _rare_turn('Name a US city or town that starts with the letter S', GEO, 'd_scities', """
 San Francisco
 Seattle
-San Diego
-San Antonio
-Sacramento
 St. Louis|saint louis|st louis
+San Diego
 Salt Lake City
+Sacramento
+San Antonio
 San Jose
-Savannah
 Santa Fe
-Scottsdale
-Sebastian
-Syracuse
+Savannah
 Spokane
-Springfield
+Santa Monica
+Sitka
+Syracuse
+St. Augustine|st augustine|saint augustine
+Salem
+St. Petersburg|saint petersburg|st petersburg|st pete
+St. Paul|saint paul|st paul
+Santa Barbara
 Sioux Falls
 Scranton
-Sarasota
-Santa Barbara
-Santa Monica
-Santa Cruz
-Santa Ana
 Santa Clara
-Santa Rosa
-Salem
-Shreveport
-St. Paul|saint paul|st paul
-St. Petersburg|saint petersburg|st petersburg|st pete
-Stockton
-Stamford
-Schenectady
-South Bend
-Sedona
-Selma
-Seward
-Sitka
-Skagway
-Sheboygan
-Saginaw
-Sandusky
-Salinas
 San Bernardino
-San Mateo
+Shreveport
+Stockton
+Springfield
+Santa Cruz
+Scottsdale
+Stamford
 San Luis Obispo
-San Marcos
-San Angelo
-San Juan
-Sugar Land
-Spartanburg
-Sumter
-Statesboro
-Smyrna
-Sandy Springs
-Shawnee
-Stillwater
-Salina
-Sioux City
-St. Cloud|st cloud|saint cloud
-St. Joseph|st joseph
-St. Charles|st charles
+Sherman Oaks
+Schenectady
 St. George|st george
-St. Augustine|st augustine|saint augustine
-Steamboat Springs
-Sun Valley
-Sandpoint
-Sparks
-Simi Valley
-Sunnyvale
-Sausalito
-Solvang
-Sonoma
-South Lake Tahoe
-Stowe
-Saratoga Springs|saratoga
-Sag Harbor
-Southampton
-Scarsdale
-Secaucus
-Summit
-Somerville
-Shelton
-Southington
-Silver Spring
-Salisbury
+Sedona
+Sarasota
 Suffolk
-Staunton
-Stafford
-Sterling
-Springdale
-Searcy
-Starkville
-Southaven
-Slidell
-Sylacauga
-Sanford
-Sebring
-Stuart
-Sanibel
-Siesta Key
-Seaside
-St. Pete Beach
-Sunrise
-Spring Hill
-Smithfield
-Southern Pines
-Statesville
-Shelby
-Summerville
-Seneca
-Sevierville
-Shelbyville
-Somerset
-Shepherdsville
-Steubenville
-Strongsville
-Solon
-Sylvania
-Southfield
-Sterling Heights
+South Bend
+Salinas
+Sleepy Hollow
+Saratoga Springs|saratoga
 Sault Ste. Marie|sault ste marie|sault sainte marie
-St. Clair Shores|st clair shores
-Saugatuck
-Speedway
-Seymour
+Santa Clarita
+Santa Ana
+Santa Rosa
+Sunnyvale
+Sag Harbor
+San Mateo
+Saginaw
+Skagway
+Solvang
+Sausalito
+Silver Spring
+St. Joseph|st joseph
+State College
+Sioux City
+Sugar Land
+Simi Valley
+Stephenville
+Spartanburg
+Scarsdale
+San Marcos
+Steubenville
+Somerville
+San Angelo
+Sandusky
+San Rafael
+Staunton
+Stillwater
+St. Cloud|st cloud|saint cloud
 Schaumburg
+Southampton
+Sunrise
+Shaker Heights
+Sheboygan
+South Padre Island|south padre
+Sandpoint
+Santa Maria
+Sandy Springs
+San Clemente
+Summit
+Sheridan
+Seaside
+Santa Ynez
+Shawnee
+San Juan Capistrano
+St. Simons Island|st simons
+Silver City
+Sun Valley
+Sulphur Springs
+Spring
+Sonoma
+Salisbury
+Sparks
 Skokie
+Starkville
 Superior
-Stevens Point
-Sun Prairie
-Shakopee
-Sturgis
-Spearfish
-Scottsbluff
-Sapulpa
+Salina
+Sierra Vista
+St. Charles|st charles
+Sebring
+Stony Brook
+Stuart
+Seymour
+South Boston
+Springdale
+Sanford
+Sequim
+Sanibel
+Southfield
+Siesta Key
+Seward
+Selma
+Statesboro
+Seal Beach
+Saranac Lake
+Summerville
+Show Low
+SeaTac|seatac
+Steamboat Springs
+Sumter
+Saratoga
+Susanville
+Southaven
 Sherman
+Sevierville
+Shelby
+Strongsville
+San Saba
+Secaucus
+Southport
+Skaneateles
+Sullivan's Island|sullivans island
+Sandy
+Smith Mountain Lake
+San Leandro
+Suwanee
+Scottsbluff
+San Ramon
+South Lake Tahoe
+Scituate
+South Orange
+Sonora
+Southlake
+Slidell
+Spearfish
+Sharon
+Surprise
+Smithtown
+Spring Hill
+Speedway
+Shirley
+Sterling Heights
+Stowe
+Snohomish
+Stevens Point
+Seaside Heights
+Saugatuck
+Sturgis
+Seneca
+Sun City
+Socorro
+Smyrna
+Sudbury
+Sedalia
+Stockbridge
 Seguin
 Sweetwater
-Socorro
-Silver City
-Show Low
-Sierra Vista
-Surprise
-Sun City
-Sandy
-Spanish Fork
-Sheridan
-Sequim
-SeaTac|seatac
-Shoreline
-Snohomish
-Sisters
-Sunriver
-Susanville
-Santa Maria
-Santa Clarita
-San Clemente
-San Rafael
-San Leandro
-San Ramon
-Seal Beach
-South Pasadena
-State College
-Stroudsburg
-St. Helena|st helena
-Shamokin
-Sharon
-Swarthmore
-Sleepy Hollow
-Smithtown
-Seneca Falls
-Skaneateles
-Saranac Lake
-Short Pump
-St. Albans|st albans
-St. Johnsbury|st johnsbury
-Seabrook
-Scarborough
-Saco
-Skowhegan
-Sturbridge
-Stockbridge
-Sandwich
-Stonington
-Storrs
-South Padre Island|south padre
-San Benito
-San Juan Capistrano
-Santa Paula
-Santee
-Saratoga
-Seaside Heights
-Sea Isle City
-Stone Harbor
-Ship Bottom
-Spring Lake
-Sayreville
-Somers Point
-South Orange
-Scotch Plains
-Sparta
-Stony Brook
-Southold
-Shirley
-Seaford
-Saugus
-Scituate
-Sharon Springs
-Sudbury
-Swampscott
-Shrewsbury
-Southbridge
-South Hadley
-Souderton
-Sellersville
-Selinsgrove
-Sunbury
-Shippensburg
-Slippery Rock
-Sewickley
-Stow
-Shaker Heights
-Sidney
-Springboro
-Steelville
-Sikeston
-Sedalia
-Ste. Genevieve|ste genevieve|sainte genevieve
-St. Peters|st peters
-Sullivan
-Spencer
-Storm Lake
-Spirit Lake
-Sioux Center
-Sheldon
-Shenandoah
-South Sioux City
-Scott City
-Sabetha
-Safety Harbor
-Shawnee Mission
-Stilwell
-Sallisaw
-Seminole
-Sand Springs
-Sandston
-Santa Ynez
-Sulphur
-Shamrock
-Snyder
-Stephenville
-San Saba
-Schulenburg
-Sealy
-Spring
-Sherman Oaks
-Southlake
-Sachse
-Seagoville
-Sulphur Springs
-Shiner
-Sonora
-Santa Rosa Beach
-Sopchoppy
-Starke
-St. Marys|st marys
-St. Simons Island|st simons
 Sea Island
-Snellville
-Suwanee
-Sugar Hill
-Senoia
-Steinhatchee
-Social Circle
-Swainsboro
-Sylvester
-Sandersville
-Simpsonville
-Surfside Beach
-Sullivan's Island|sullivans island
-Seabrook Island
-Southport
-Sunset Beach
-Surf City
-Swansboro
-Siler City
-Schertz
-Sylva
+Santa Rosa Beach
+Statesville
 Spruce Pine
-South Boston
-South Hill
-Smith Mountain Lake
-Strasburg
-Stephens City
+Stroudsburg
+Spanish Fork
+Ste. Genevieve|ste genevieve|sainte genevieve
+Swampscott
+Shoreline
+Sandwich
+Sisters
+Shelbyville
+Storrs
+Sylva
+Sterling
+Santa Paula
+Somerset
+St. Helena|st helena
+St. Albans|st albans
+Snellville
+Searcy
+Seneca Falls
+Sikeston
+Sebastian
+Shakopee
+Sewickley
+Sayreville
+Shelton
+Simpsonville
+Sparta
+Smithfield
+Sylacauga
+South Pasadena
+San Benito
 Shepherdstown
-Summersville
-South Charleston
-Shinnston
-Sistersville
-Scottsville
+St. Johnsbury|st johnsbury
 Sewanee
-Soddy-Daisy|soddy daisy
-Signal Mountain
 Scottsboro
-Saraland
-Spanish Fort
-Slapout
-Senatobia
+Siler City
+Southern Pines
+St. Marys|st marys
+Stonington
+Seminole
+Starke
+Soddy-Daisy|soddy daisy
+Seabrook
+Snyder
+Scarborough
+Shamokin
+St. Clair Shores|st clair shores
+Solon
 St. Francisville|st francisville
-St. Martinville|st martinville
-Springhill
-Sterlington
-Stuttgart
+Stone Harbor
+Shippensburg
+Shrewsbury
 Siloam Springs
+Spring Lake
+St. Martinville|st martinville
+Sulphur
+Saco
+Sunbury
+Santee
+Swarthmore
+Stafford
+Saugus
+Sapulpa
+Skowhegan
+Senoia
+Safety Harbor
+Sun Prairie
+Storm Lake
+Senatobia
+Seaford
+Scotch Plains
+Social Circle
+Sidney
+Sandersville
+Schertz
+Sylvania
+Southington
+Stow
+Spanish Fort
+Shenandoah
+Signal Mountain
+Southold
+Stuttgart
+Sturbridge
+Seabrook Island
+Selinsgrove
+Sealy
+Slippery Rock
+South Hadley
+Sea Isle City
+Shiner
+St. Peters|st peters
+St. Pete Beach
+Sallisaw
+Shamrock
+Somers Point
+Sunset Beach
+Shepherdsville
+Short Pump
+Surf City
 Sherwood
+Surfside Beach
+Schulenburg
+Spencer
+Sugar Hill
+Summersville
+Scottsville
+Springboro
+Sullivan
+Strasburg
+Seagoville
+Swainsboro
+Spirit Lake
+Sunriver
+Saraland
+Sachse
+Steinhatchee
+South Hill
+Sellersville
+Sand Springs
+South Charleston
+Souderton
+Sioux Center
+Swansboro
+Stilwell
+Southbridge
+San Juan
+Stephens City
+South Sioux City
+Sharon Springs
+Sopchoppy
+Scott City
+Springhill
+Shawnee Mission
+Steelville
+Sylvester
+Sheldon
+Slapout
+Sabetha
+Ship Bottom
+Sandston
+Sistersville
+Shinnston
+Sterlington
 """, """
 New York|new york city
 Los Angeles

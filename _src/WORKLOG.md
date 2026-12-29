@@ -1410,3 +1410,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 269 shipped (29 Dec ~3:20pm ET)
 - Done day 22 (17 Jan): d_2020ssongs d_canmex(--hints city --place = tries "X <province/state>") d_uslandmarks(no hints; many disambiguation fixes, tail may still hold a few). Skipped d_fried.
 - NEXT: day 23 (d_michaels, d_canimals; skip d_sfoods, d_classroom), day 24 (d_twowordcities --hints city; skip d_fastfood, d_workout, d_softdrinks), day 25 (d_chrises, d_foreigncars; skip d_bfoods, d_concert), 26 (d_before1900, d_kidsbooks; skip d_holidays, d_footballgame), 27 (d_tvparents?, d_banimals; skip d_mfoods, d_playground), 28 (d_toms, d_scities, d_numbersongs; skip d_tfoods, d_hotelroom).
+
+## Build 270 shipped (29 Dec ~3:40pm ET)
+- Done: d_michaels d_chrises d_toms (--hints zzznone --maxname = most-read page with exactly that name, incl. redirect target), d_canimals, d_banimals (--hints zzznone + fixes).
+- Remaining Daily lists with a usable measure: d_twowordcities, d_scities (US cities: need "X, State" resolver - extend place() REGIONS with US states via a flag), d_foreigncars, d_before1900 (--maxname), d_kidsbooks, d_tvparents (characters - probably skip), d_numbersongs, d_holidays (wiki ok?). Then days 29-32 regular lists (childstar, eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmascot?, disneyride?, sportsmovie, vegas...) - NOTE coach is frozen? (frozen list names: oscaractor salad sleuth wrestlemove warmovie milbase casino instr fabric telecom) -> coach is fine.
+- Then today's day-3 lists once 30 Dec starts: d_funnywomen d_uscars d_ukbands d_nintendo d_womenathletes.
