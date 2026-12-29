@@ -2118,599 +2118,599 @@ Lu Over the Wall
 Okko's Inn|okkos inn
 """, ['Name an animated movie that is NOT from Disney or Pixar'], POP)
 simple('franchise', """
-Star Wars
-Harry Potter
 Marvel|mcu|marvel cinematic universe|avengers|the avengers
-The Lord of the Rings|lord of the rings|lotr
 Fast & Furious|fast and furious|the fast and the furious
-James Bond|007|bond
+Star Wars
 Jurassic Park|jurassic world
-Mission: Impossible|mission impossible
-Indiana Jones
+The Lord of the Rings|lord of the rings|lotr
+James Bond|007|bond
 Rocky|creed
-Toy Story
-Batman|the dark knight|dark knight
-Spider-Man|spiderman
-Shrek
-Pirates of the Caribbean
-The Hunger Games|hunger games
-Twilight
-Transformers
+Harry Potter
 The Matrix|matrix
-Terminator|the terminator
-Die Hard
-John Wick
-Back to the Future
 The Godfather|godfather
-Home Alone
+Toy Story
+Terminator|the terminator
+Indiana Jones
+Alien|aliens
+The Hunger Games|hunger games
+Superman
 X-Men|x men
+Back to the Future
+Avatar
+Shrek
+Spider-Man|spiderman
 Iron Man
 Jaws
-Alien|aliens
-Star Trek
-Planet of the Apes
-The Karate Kid|karate kid
-Scream
-Halloween
-Friday the 13th
-A Nightmare on Elm Street|nightmare on elm street
-Saw
-Ocean's Eleven|oceans|oceans eleven|oceans 11
-The Hangover|hangover
-Austin Powers
-American Pie
-Bourne|jason bourne|the bourne identity|the bourne series
-Men in Black
-Ghostbusters
-Rambo
-Mad Max
-Lethal Weapon
-Taken
-The Hobbit|hobbit
-Avatar
-Superman
-Deadpool
-Guardians of the Galaxy
-Thor
-Captain America
-Despicable Me|minions
-Ice Age
-Madagascar
-Kung Fu Panda
-How to Train Your Dragon
-Cars
-Frozen
-The Lion King|lion king
-Pitch Perfect
-High School Musical
-Step Up
+John Wick
 Scary Movie
-Final Destination
-The Conjuring|conjuring
-Paranormal Activity
-The Purge|purge
-Insidious
-Predator
+Home Alone
+Batman|the dark knight|dark knight
+Pirates of the Caribbean
+Bourne|jason bourne|the bourne identity|the bourne series
 The Mummy|mummy
-Night at the Museum
-Meet the Parents|meet the fockers
-Jumanji
-The Chronicles of Narnia|narnia
-Fantastic Beasts
-Divergent
-The Maze Runner|maze runner
-Kingsman
-The Expendables|expendables
-Bad Boys
-Beverly Hills Cop
-Police Academy
-The Naked Gun|naked gun
-Jackass
-Bill & Ted|bill and ted
-The Mighty Ducks|mighty ducks
-Major League
-Air Bud
-Free Willy
-The Santa Clause|santa clause
-Magic Mike
+Cars
 Resident Evil
-Underworld
-Blade
-Sonic the Hedgehog|sonic
-Paddington
-Bridget Jones
-Legally Blonde
-Hotel Transylvania
-The Godzilla movies|godzilla|king kong|monsterverse
-Child's Play|chucky|childs play
-Teenage Mutant Ninja Turtles|tmnt|ninja turtles
-Robocop
-Top Gun
+Twilight
+Scream
+Ocean's Eleven|oceans|oceans eleven|oceans 11
 Dune
-Wonder Woman
-Ant-Man|ant man
-Black Panther
-Doctor Strange
-Venom
-Wolverine|the wolverine
-Kill Bill
-Big Momma's House|big mommas house
-Madea|tyler perrys madea
-Spy Kids
-Honey, I Shrunk the Kids|honey i shrunk the kids
-Look Who's Talking|look whos talking
-Crocodile Dundee
-National Lampoon's Vacation|vacation|national lampoons vacation
-Before Sunrise|before trilogy
-The Kissing Booth|kissing booth
-To All the Boys|to all the boys ive loved before
+The Conjuring|conjuring
+Guardians of the Galaxy
+American Pie
+Insidious
+Transformers
+Frozen
+Jumanji
 Knives Out
-A Quiet Place|quiet place
-The Equalizer|equalizer
-Now You See Me
-Zoolander
-Anchorman
-Ted
-21 Jump Street|jump street
-Fantastic Four
-Hellboy
-Kick-Ass|kick ass
-Jack Ryan
-Jack Reacher
-The Transporter|transporter
-Percy Jackson
-Tron
+Mission: Impossible|mission impossible
+Top Gun
+Austin Powers
 Blade Runner
-Independence Day
-Pacific Rim
-Cloverfield
-Annabelle
-The Texas Chainsaw Massacre|texas chainsaw massacre
-Hellraiser
-The Exorcist|exorcist
-The Omen|omen
-Poltergeist
-I Know What You Did Last Summer
-Evil Dead|the evil dead
+The Hobbit|hobbit
+How to Train Your Dragon
+Die Hard
+Saw
+The Godzilla movies|godzilla|king kong|monsterverse
+Night at the Museum
+A Nightmare on Elm Street|nightmare on elm street
+Predator
+A Quiet Place|quiet place
+Kill Bill
 It
-Candyman
-Jeepers Creepers
-Hostel
-The Ring|ring
-The Grudge|grudge
-Sinister
-Smile
-Terrifier
-M3GAN|megan
-Happy Death Day
-The Strangers|strangers
-Wrong Turn
-Children of the Corn
-Leprechaun
-Puppet Master
-Tremors
-Critters
-Gremlins
-Sharknado
-Piranha
-Anaconda
-Lake Placid
-Ace Ventura
-Wayne's World|waynes world
-Dumb and Dumber
-Horrible Bosses
-Neighbors
-Sex and the City
+The Hangover|hangover
+Thor
+Halloween
+Black Panther
+Legally Blonde
+Men in Black
+Meet the Parents|meet the fockers
+The Exorcist|exorcist
+Star Trek
+Fantastic Beasts
+Captain America
+Deadpool
+Independence Day
+Taken
+Paranormal Activity
+The Lion King|lion king
+The Maze Runner|maze runner
+The Chronicles of Narnia|narnia
+Evil Dead|the evil dead
+Friday the 13th
+Kingsman
 Mamma Mia!|mamma mia
-Bring It On
-Grease
-Dirty Dancing
-Sister Act
-Father of the Bride
-Cheaper by the Dozen
-Beethoven
-Babe
-Dr. Dolittle|doctor dolittle
-The Nutty Professor|nutty professor
-Barbershop
-Friday
-48 Hrs.|48 hours|48 hrs
-Rush Hour
-Airplane!|airplane
-Hot Shots!|hot shots
-The Bad News Bears|bad news bears
-Space Jam
-Finding Nemo|finding dory
-Monsters, Inc.|monsters inc
-The Incredibles|incredibles
-Inside Out
 Moana
-Zootopia
-Wreck-It Ralph|wreck it ralph
-Aladdin
-The Little Mermaid|little mermaid
-Mulan
-Maleficent
-Alice in Wonderland
-The Jungle Book|jungle book
-Mary Poppins
-Fantasia
-The Rescuers|rescuers
-101 Dalmatians|one hundred and one dalmatians|cruella
-Lilo & Stitch|lilo and stitch
-Tinker Bell
-Planes
-Trolls
-The Boss Baby|boss baby
-The Croods|croods
-Puss in Boots
-Sing
-The Secret Life of Pets|secret life of pets
-Cloudy with a Chance of Meatballs
-The Smurfs|smurfs
-Alvin and the Chipmunks|the chipmunks
-Garfield
-Scooby-Doo|scooby doo
-Peter Rabbit
-Pokémon|pokemon
-The Lego Movie|lego movie|lego
-The SpongeBob SquarePants Movie|spongebob
-Rugrats
-Power Rangers
-G.I. Joe|gi joe
+Sinister
+The Naked Gun|naked gun
+Wolverine|the wolverine
+The Equalizer|equalizer
+Madagascar
+Doctor Strange
+Planet of the Apes
+Grease
 Mortal Kombat
-Tomb Raider|lara croft
-Silent Hill
-Five Nights at Freddy's|fnaf|five nights at freddys
-The Super Mario Bros. Movie|super mario|mario
-Angry Birds|the angry birds movie
-Rio
-Happy Feet
-Open Season
-Surf's Up|surfs up
-Agent Cody Banks
-National Treasure
-The Scorpion King|scorpion king
-The Da Vinci Code|da vinci code|robert langdon
-Sherlock Holmes
+The Ring|ring
 Sicario
-Sin City
-300
-Clash of the Titans
-Conan|conan the barbarian
+Cloverfield
+Smile
+I Know What You Did Last Summer
+Anaconda
+Before Sunrise|before trilogy
+Despicable Me|minions
+High School Musical
+Ice Age
+Finding Nemo|finding dory
+Divergent
+Power Rangers
+Fantastic Four
+Final Destination
+The Super Mario Bros. Movie|super mario|mario
+Now You See Me
+Mad Max
+Monsters, Inc.|monsters inc
+Pacific Rim
+Five Nights at Freddy's|fnaf|five nights at freddys
+Mary Poppins
+Jeepers Creepers
 Highlander
-The NeverEnding Story|neverending story
-The Crow|crow
-Zorro|the mask of zorro
-The Three Musketeers|three musketeers
-The Pink Panther|pink panther
-Dirty Harry
-Death Wish
-The Dollars Trilogy|dollars trilogy|man with no name
-The Magnificent Seven|magnificent seven
-Young Guns
-Smokey and the Bandit
-The Cannonball Run|cannonball run
-Herbie|the love bug
-Caddyshack
-Porky's|porkys
-Revenge of the Nerds
-Weekend at Bernie's|weekend at bernies
-Three Men and a Baby
-Short Circuit
-Cocoon
-The Gods Must Be Crazy|gods must be crazy
-Problem Child
-Teen Wolf
-Fletch
-Grumpy Old Men
-City Slickers
-Addams Family|the addams family
-The Brady Bunch Movie|brady bunch
-Charlie's Angels|charlies angels
-XXX|triple x
-The Chronicles of Riddick|riddick
-Bad Santa
-Harold & Kumar|harold and kumar
-Borat
-Super Troopers
-Clerks|view askewniverse
-Jay and Silent Bob
-Cheech & Chong|cheech and chong
-Hot Tub Time Machine
-Zombieland
+Kung Fu Panda
+Zootopia
+Airplane!|airplane
+The Incredibles|incredibles
+Mulan
+Jack Reacher
+Ted
+Ant-Man|ant man
+Sonic the Hedgehog|sonic
+Dirty Dancing
+Venom
+Terrifier
+300
+Blade
 28 Days Later|28 years later
-Train to Busan
-The Raid|raid
-Ip Man
-Police Story
-Once Upon a Time in China
-Ong-Bak|ong bak
-Baahubali|bahubali
-Dhoom
-Krrish
-Don
-Singham
-KGF|k.g.f
-Pushpa
-Dragon Ball
-Evangelion|rebuild of evangelion
-Ghost in the Shell
-Zatoichi
-Gamera
-Lone Wolf and Cub
-Asterix|asterix & obelix
-Taxi
-Fantomas|fantômas
-OSS 117
+Zoolander
+Aladdin
+Scooby-Doo|scooby doo
+Pitch Perfect
+21 Jump Street|jump street
+The Karate Kid|karate kid
 The Girl with the Dragon Tattoo|millennium|girl with the dragon tattoo
-Carry On|carry on films
-St. Trinian's|st trinians
-Johnny English
-Mr. Bean|bean
-Nanny McPhee
-Wallace & Gromit|wallace and gromit
-Shaun the Sheep
-The Inbetweeners|inbetweeners
-The Three Colours trilogy|three colors|three colours
-Cornetto Trilogy|three flavours cornetto|the cornetto trilogy
-Apu Trilogy|the apu trilogy
-Pusher
-Fifty Shades|fifty shades of grey
-After
+Dumb and Dumber
+Poltergeist
+Rambo
+Lethal Weapon
+Lilo & Stitch|lilo and stitch
+Beverly Hills Cop
+Gremlins
+Ghostbusters
+Child's Play|chucky|childs play
+The Little Mermaid|little mermaid
+The Expendables|expendables
+Kick-Ass|kick ass
+Hellraiser
+Wonder Woman
+Alice in Wonderland
+Annabelle
+Free Willy
+Rush Hour
+The NeverEnding Story|neverending story
+Tremors
+Maleficent
+Crocodile Dundee
+The Crow|crow
+The Da Vinci Code|da vinci code|robert langdon
+Space Jam
+Friday
+Hostel
 Princess Diaries|the princess diaries
-The Sisterhood of the Traveling Pants|sisterhood of the traveling pants
+Barbie
+Hotel Transylvania
+Train to Busan
+Babe
+M3GAN|megan
+Mr. Bean|bean
+Fantasia
+Magic Mike
+Borat
+National Lampoon's Vacation|vacation|national lampoons vacation
+Tron
+National Treasure
+Sing
+Baahubali|bahubali
+Pokémon|pokemon
+Jack Ryan
+Honey, I Shrunk the Kids|honey i shrunk the kids
+Major League
+Silent Hill
+Inside Out
+Ace Ventura
+Paddington
+The Purge|purge
+Fifty Shades|fifty shades of grey
+Teenage Mutant Ninja Turtles|tmnt|ninja turtles
+Rugrats
+The Jungle Book|jungle book
+Bad Boys
+Dragon Ball
+The Thing|thing
+Bring It On
+Wreck-It Ralph|wreck it ralph
+Anchorman
+The Lego Movie|lego movie|lego
+Sex and the City
+The Parent Trap|parent trap
+Sin City
+Underworld
+X|x trilogy|pearl|maxxxine
+Police Academy
+Candyman
+101 Dalmatians|one hundred and one dalmatians|cruella
+Beauty and the Beast
+The Magnificent Seven|magnificent seven
+Wayne's World|waynes world
+Winnie the Pooh
+The Texas Chainsaw Massacre|texas chainsaw massacre
+Garfield
+Madea|tyler perrys madea
+Father of the Bride
+Rio
+Angry Birds|the angry birds movie
+The Strangers|strangers
+Sherlock Holmes
+The Mighty Ducks|mighty ducks
+Psycho
+The Dark Knight trilogy|dark knight trilogy
+Spider-Verse|spider-man: into the spider-verse|into the spider-verse|spiderverse
+Step Up
+The Scorpion King|scorpion king
+Hellboy
+Happy Feet
+The Lost Boys|lost boys
+The Accountant|accountant
+Air Bud
+Tomb Raider|lara croft
+Wallace & Gromit|wallace and gromit
+Nobody
+Smokey and the Bandit
+Zorro|the mask of zorro
+Spy Kids
+Wrong Turn
+The Human Centipede|human centipede
+The Boss Baby|boss baby
+Ip Man
+Happy Death Day
+Dirty Harry
+Sister Act
+Conan|conan the barbarian
+Dracula
+Carry On|carry on films
+Joker
+Cheaper by the Dozen
+DCEU|dc extended universe|dc
+Lake Placid
+Weekend at Bernie's|weekend at bernies
+Frankenstein
+The Kissing Booth|kissing booth
+Jackass
+Trolls
+Enola Holmes
+The Bad News Bears|bad news bears
+Clash of the Titans
+Death Wish
+Children of the Corn
+Cloudy with a Chance of Meatballs
+The Nutty Professor|nutty professor
+The Emperor's New Groove|emperors new groove
+Robocop
+The Three Stooges|three stooges
+Delta Force|the delta force
+The Inbetweeners|inbetweeners
+Don't Breathe|dont breathe
+The Raid|raid
+The Shining|doctor sleep
+The Fly|fly
+Captain Marvel
+Puss in Boots
+The Croods|croods
+Tarzan
+Pushpa
+From Dusk Till Dawn
+Horrible Bosses
+Cheech & Chong|cheech and chong
+The SpongeBob SquarePants Movie|spongebob
+Look Who's Talking|look whos talking
+Grown Ups
+All Dogs Go to Heaven
+Percy Jackson
+The Transporter|transporter
+Charlie's Angels|charlies angels
+Rebel Moon
+St. Trinian's|st trinians
+Alvin and the Chipmunks|the chipmunks
+Unbreakable|eastrail 177 trilogy|glass|split
+Zombieland
+The Secret Life of Pets|secret life of pets
+To All the Boys|to all the boys ive loved before
+Pocahontas
+Suicide Squad|the suicide squad
+The Rescuers|rescuers
+Ghost in the Shell
+Sharknado
+Starship Troopers
+Justice League
+Caddyshack
+The Fox and the Hound|fox and the hound
+The Descent|descent
+The Santa Clause|santa clause
+Beethoven
+The Amazing Spider-Man|amazing spider-man
+Asterix|asterix & obelix
+Big Momma's House|big mommas house
+Trainspotting|t2 trainspotting
+G.I. Joe|gi joe
+Neighbors
+Cruel Intentions
+The Chronicles of Riddick|riddick
+Bill & Ted|bill and ted
+Surf's Up|surfs up
+Planes
+Nanny McPhee
+Cocoon
+An American Tail|american tail
+Super Troopers
+The Dollars Trilogy|dollars trilogy|man with no name
+The Grudge|grudge
+Hocus Pocus
+The Black Phone|black phone
+48 Hrs.|48 hours|48 hrs
 My Big Fat Greek Wedding
+Shazam!|shazam
+Jay and Silent Bob
+Dr. Dolittle|doctor dolittle
+The Cannonball Run|cannonball run
+Stuart Little
+The Land Before Time|land before time
+My Little Pony
+The Punisher|punisher
+Bambi
+XXX|triple x
+Carrie
+The Nun|nun
+Clerks|view askewniverse
+The Blues Brothers|blues brothers
+The Three Musketeers|three musketeers
+Short Circuit
+The Omen|omen
+Enchanted
+The Pink Panther|pink panther
+Chinatown|the two jakes
+Shaun the Sheep
+Hercule Poirot|poirot|murder on the orient express
+Descendants
+Leprechaun
+Aquaman
+Young Guns
+The Invisible Man|invisible man
+Sleepaway Camp
+Terms of Endearment|the evening star
+Revenge of the Nerds
+Den of Thieves
+Hot Shots!|hot shots
+Diary of a Wimpy Kid|wimpy kid
+The Brady Bunch Movie|brady bunch
+Chicken Run
+Saturday Night Fever|staying alive
+The Gods Must Be Crazy|gods must be crazy
+Porky's|porkys
+Open Season
+KGF|k.g.f
+After
+The Smurfs|smurfs
+The Old Guard|old guard
+Don
+Bridget Jones
+Hulk|the incredible hulk
+Creep
+Critters
+The Marx Brothers|marx brothers
+The Blue Lagoon|blue lagoon
+Peter Pan
+Three Men and a Baby
+Red|red (film)
+The Sandlot|sandlot
+Extraction
+Brother Bear
+Peter Rabbit
+Lady and the Tramp
+Escape Plan
+Piranha
+Johnny English
+Wolf Creek
+Grumpy Old Men
+Teen Wolf
+Homeward Bound
+Ghost Rider
+Hot Tub Time Machine
+Harold & Kumar|harold and kumar
+Orphan
+Addams Family|the addams family
+Puppet Master
+Laurel and Hardy
+Evangelion|rebuild of evangelion
+Stargate
+Meg|the meg
+The Mask|mask|son of the mask
+Cornetto Trilogy|three flavours cornetto|the cornetto trilogy
+Krrish
+A Dog's Purpose|a dogs purpose
+Deep Blue Sea
+My Girl
+Agent Cody Banks
+The Mechanic|mechanic
+Barbershop
+The Sisterhood of the Traveling Pants|sisterhood of the traveling pants
+City Slickers
+Atlas Shrugged
+Spirit|spirit: stallion of the cimarron
+Tinker Bell
+Wild Things
+The Hills Have Eyes|hills have eyes
+Problem Child
+Dhoom
+Hoodwinked!|hoodwinked
+Our Gang|the little rascals|little rascals
+Singham
+House of 1000 Corpses|firefly trilogy|the devil's rejects
+Balto
+The Bad Guys|bad guys
+The Muppets|muppets|the muppet movie
+Pusher
+The Swan Princess|swan princess
+Gamera
+Crank
+Daddy's Home|daddys home
+Coming to America|coming 2 america
+Goosebumps
+Herbie|the love bug
+Universal Monsters|universal classic monsters
+Bad Santa
+Fletch
+Cube
+Creepshow
+Rec|[rec]
+The Three Colours trilogy|three colors|three colours
+Care Bears
+Ong-Bak|ong bak
+Paul Blart: Mall Cop|paul blart|mall cop
+Nemesis
+Zombies|z-o-m-b-i-e-s
+Halloweentown
+V/h/s|vhs
+Taxi
+Scanners
+Camp Rock
+Police Story
+Lone Wolf and Cub
+The Babysitter|babysitter
+Pet Sematary
+Olympus Has Fallen|has fallen|fallen
+Teen Beach Movie|teen beach
 Think Like a Man
 The Best Man|best man
-Ride Along
-Daddy's Home|daddys home
-Grown Ups
-Paul Blart: Mall Cop|paul blart|mall cop
-Diary of a Wimpy Kid|wimpy kid
-Goosebumps
-Hocus Pocus
-Halloweentown
-Zenon
-The Cheetah Girls|cheetah girls
-Camp Rock
-Descendants
-Zombies|z-o-m-b-i-e-s
-Teen Beach Movie|teen beach
-Twitches
-Air Buddies|buddies
-Homeward Bound
-The Parent Trap|parent trap
-The Shaggy Dog|shaggy dog
-Escape to Witch Mountain|witch mountain
-Benji
-Lassie
-The Muppets|muppets|the muppet movie
-Care Bears
-My Little Pony
-Barbie
-The Land Before Time|land before time
-An American Tail|american tail
-All Dogs Go to Heaven
-The Swan Princess|swan princess
-Balto
-Bambi
-Lady and the Tramp
-Peter Pan
-Pocahontas
-Tarzan
-The Emperor's New Groove|emperors new groove
-Brother Bear
-Winnie the Pooh
-The Fox and the Hound|fox and the hound
-Beauty and the Beast
-Enchanted
-Curious George
-Stuart Little
-Cats & Dogs|cats and dogs
-A Dog's Purpose|a dogs purpose
-Dolphin Tale
-Black Stallion|the black stallion
-Red|red (film)
-The Mechanic|mechanic
-Crank
-Escape Plan
-Olympus Has Fallen|has fallen|fallen
-Den of Thieves
-The Accountant|accountant
-Nobody
-Extraction
-The Old Guard|old guard
-Enola Holmes
 Murder Mystery
-The Princess Switch|princess switch
-A Christmas Prince|christmas prince
-The Christmas Chronicles|christmas chronicles
-Fear Street
-Rebel Moon
-Unbreakable|eastrail 177 trilogy|glass|split
-Creepshow
-Pet Sematary
-Psycho
-The Fly|fly
-The Thing|thing
-Phantasm
-Re-Animator|re animator
-Scanners
-Basket Case
-Sleepaway Camp
-Prom Night
-Silent Night, Deadly Night|silent night deadly night
-Black Christmas
-My Bloody Valentine
-The Howling|howling
-Ginger Snaps
-Fright Night
-The Lost Boys|lost boys
-From Dusk Till Dawn
-V/h/s|vhs
-The ABCs of Death|abcs of death
-Rec|[rec]
-Cube
-The Human Centipede|human centipede
-The Hills Have Eyes|hills have eyes
-House of 1000 Corpses|firefly trilogy|the devil's rejects
-Hatchet
-Wolf Creek
-Feast
-The Descent|descent
-Open Water
-47 Meters Down
-Deep Blue Sea
-Meg|the meg
-Unfriended
-The Boy|boy
-Ouija
-Escape Room
-Don't Breathe|dont breathe
-The Nun|nun
-The Black Phone|black phone
-X|x trilogy|pearl|maxxxine
-Orphan
-The Babysitter|babysitter
-Creep
-The Bad Guys|bad guys
-Spirit|spirit: stallion of the cimarron
-Chicken Run
-The Nut Job|nut job
-Hoodwinked!|hoodwinked
-Spider-Verse|spider-man: into the spider-verse|into the spider-verse|spiderverse
-The Dark Knight trilogy|dark knight trilogy
-DCEU|dc extended universe|dc
-Justice League
-Aquaman
-Shazam!|shazam
-Suicide Squad|the suicide squad
-Joker
-The Amazing Spider-Man|amazing spider-man
-Ghost Rider
-The Punisher|punisher
-Hulk|the incredible hulk
-Captain Marvel
-Sinbad
-Hercule Poirot|poirot|murder on the orient express
-Miss Marple
-Charlie Chan
-The Thin Man|thin man
-Andy Hardy
-Ma and Pa Kettle
-Francis the Talking Mule|francis
 Abbott and Costello
-The Three Stooges|three stooges
-Laurel and Hardy
-The Marx Brothers|marx brothers
-Road to...|road to|road pictures|bob hope and bing crosby road movies
-Bowery Boys|the bowery boys
-Our Gang|the little rascals|little rascals
-Blondie
-Dr. Kildare|dr kildare
-Flash Gordon
-The Invisible Man|invisible man
-Dracula
-Frankenstein
-The Wolf Man|wolf man|wolfman
-Creature from the Black Lagoon|the creature from the black lagoon
-Universal Monsters|universal classic monsters
-Quatermass
-Doctor in the House|doctor
-Beach Party|beach party films
-Gidget
-Tammy
-Billy Jack
-Walking Tall
-Shaft
-Super Fly|superfly
-Blacula
-Dolemite
-Cleopatra Jones
-Airport
+Apu Trilogy|the apu trilogy
+Escape Room
+Cats & Dogs|cats and dogs
+Bruce Almighty|evan almighty
+Once Upon a Time in China
+Miss Congeniality
+Miss Marple
+Lassie
+Black Christmas
 The Poseidon Adventure|poseidon adventure
-Oh, God!|oh god
-Meatballs
-Iron Eagle
-Missing in Action
-Delta Force|the delta force
-American Ninja
-Kickboxer
+Ride Along
+Flash Gordon
+The Cheetah Girls|cheetah girls
+Wall Street
+Open Water
+Curious George
+Zenon
+Ginger Snaps
+The Last Picture Show|texasville
 Bloodsport
-Best of the Best
-No Retreat, No Surrender|no retreat no surrender
-Universal Soldier
-Nemesis
-Trancers
-Subspecies
-Ghoulies
-Troll
-Warlock
-Wishmaster
-The Prophecy|prophecy
-Mimic
+Airport
+Re-Animator|re animator
+Phantasm
+Escape to Witch Mountain|witch mountain
+Zatoichi
+Road Trip
+Air Buddies|buddies
+OSS 117
+Fantomas|fantômas
+The Boy|boy
+Shaft
+Happy Gilmore
+Fear Street
+The Shaggy Dog|shaggy dog
+Silent Night, Deadly Night|silent night deadly night
+Fright Night
+Twitches
+Black Stallion|the black stallion
 Species
-Starship Troopers
-Stargate
-The Skulls|skulls
-Cruel Intentions
-Wild Things
+Ouija
+The Howling|howling
+The Whole Nine Yards|whole nine yards
+Unfriended
+Mimic
+Romancing the Stone|the jewel of the nile
+Benji
+47 Meters Down
+Dolphin Tale
+Wishmaster
+The Trip|trip
+Universal Soldier
+Creature from the Black Lagoon|the creature from the black lagoon
+Prom Night
+Charlie Chan
+Walking Tall
+My Bloody Valentine
+Basket Case
+The Christmas Chronicles|christmas chronicles
+Get Shorty|be cool
+Angels in the Outfield
+Vegetales|veggietales
+The Princess Switch|princess switch
+Subspecies
+Slap Shot
+The Prophecy|prophecy
+Hatchet
+A Christmas Prince|christmas prince
+Hitman
+The Hustler|the color of money
+The Thin Man|thin man
+Daddy Day Care
+The ABCs of Death|abcs of death
+Why Did I Get Married?|why did i get married
+Bad Moms
+Feast
+Van Wilder|national lampoon's van wilder
+Kickboxer
+The Nut Job|nut job
+Billy Jack
+Save the Last Dance
 Poison Ivy
 Urban Legend
-Road Trip
-Van Wilder|national lampoon's van wilder
-The Sandlot|sandlot
-3 Ninjas|three ninjas
-Angels in the Outfield
-Slap Shot
-Goon
-Wall Street
-Trainspotting|t2 trainspotting
-The Shining|doctor sleep
-Chinatown|the two jakes
-The Hustler|the color of money
-Carrie
-The Last Picture Show|texasville
-Terms of Endearment|the evening star
-Saturday Night Fever|staying alive
-Romancing the Stone|the jewel of the nile
-The Blue Lagoon|blue lagoon
-Coming to America|coming 2 america
-The Blues Brothers|blues brothers
-My Girl
-The Whole Nine Yards|whole nine yards
-Analyze This|analyze that
-Miss Congeniality
-Get Shorty|be cool
-Bruce Almighty|evan almighty
-The Mask|mask|son of the mask
-Joe Dirt
+The Wolf Man|wolf man|wolfman
 Deuce Bigalow
-Happy Gilmore
-Bad Moms
+Joe Dirt
+Iron Eagle
+Meatballs
+Tammy
+Analyze This|analyze that
+Andy Hardy
+Oh, God!|oh god
+3 Ninjas|three ninjas
 The Best Exotic Marigold Hotel|best exotic marigold hotel
-Book Club
-The Trip|trip
+Bowery Boys|the bowery boys
+Ma and Pa Kettle
+Troll
+Road to...|road to|road pictures|bob hope and bing crosby road movies
+Super Fly|superfly
+Goon
+Francis the Talking Mule|francis
+Dolemite
+Sinbad
+Gidget
+Blacula
+Best of the Best
+American Ninja
+Dr. Kildare|dr kildare
+Warlock
+The Skulls|skulls
+Beach Party|beach party films
 The Hitman's Bodyguard|hitmans bodyguard
-Hitman
-Daddy Day Care
-Are We There Yet?|are we there yet
-Like Mike
-Why Did I Get Married?|why did i get married
-House Party
-Undisputed
+Quatermass
 Never Back Down
-Stomp the Yard
-You Got Served
-Honey
-Save the Last Dance
-Center Stage
-StreetDance|streetdance
-God's Not Dead|gods not dead
+Missing in Action
+Blondie
+No Retreat, No Surrender|no retreat no surrender
+Like Mike
+Doctor in the House|doctor
 Left Behind
-Atlas Shrugged
-Vegetales|veggietales
+Cleopatra Jones
+Trancers
+Ghoulies
+Are We There Yet?|are we there yet
+Honey
+God's Not Dead|gods not dead
+Undisputed
+Book Club
+House Party
+Center Stage
+You Got Served
+Stomp the Yard
+StreetDance|streetdance
 """, ['Name a movie franchise (a series with at least two films)'], POP)
 simple('disneysong', """
 Supercalifragilisticexpialidocious|supercalifragilistic
