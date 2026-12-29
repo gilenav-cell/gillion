@@ -646,189 +646,189 @@ Lane infringement|stepping out of your lane
 """, ['Name a penalty, foul or violation in any sport'], SP)
 simple('nummovie', """
 Se7en|seven|se7en
-12 Angry Men|twelve angry men
-21 Jump Street|22 jump street
-300
-Ocean's Eleven|oceans 11|oceans eleven|oceans twelve|oceans thirteen|oceans 8|oceans 12|oceans 13
-101 Dalmatians|one hundred and one dalmatians|102 dalmatians
-50 First Dates|fifty first dates
-10 Things I Hate About You|ten things i hate about you
 The Sixth Sense|sixth sense|6th sense
-8 Mile|eight mile
-Fantastic Four|fantastic 4|the fantastic four
-Apollo 13
-13 Going on 30|thirteen going on thirty
-The 40-Year-Old Virgin|40 year old virgin|forty year old virgin
-Friday the 13th|friday the thirteenth
+10 Things I Hate About You|ten things i hate about you
+300
 2001: A Space Odyssey|2001|2001 a space odyssey
+Ocean's Eleven|oceans 11|oceans eleven|oceans twelve|oceans thirteen|oceans 8|oceans 12|oceans 13
+One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
 1917
 Fifty Shades of Grey|50 shades of grey|fifty shades|50 shades
-17 Again|seventeen again
-27 Dresses
-Sixteen Candles|16 candles
-One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
-Snow White and the Seven Dwarfs|snow white and the 7 dwarfs|snow white
-Big Hero 6|big hero six
-The Hateful Eight|hateful eight|hateful 8
-The Magnificent Seven|magnificent seven|magnificent 7
-Three Amigos|the three amigos|3 amigos
-9 to 5|nine to five
-2 Fast 2 Furious|fast five|furious 7|fast 5|furious seven
 28 Days Later|28 weeks later|28 years later
+Apollo 13
 The Fifth Element|fifth element|5th element
-District 9
-12 Years a Slave|twelve years a slave
-Miracle on 34th Street
-(500) Days of Summer|500 days of summer
-127 Hours
-42
-Zero Dark Thirty
-Rogue One|rogue one a star wars story
-Air Force One
-Ready Player One
+Fantastic Four|fantastic 4|the fantastic four
 One Battle After Another
-Four Weddings and a Funeral|4 weddings and a funeral
-Four Christmases|4 christmases
-Three Men and a Baby|3 men and a baby
-The Three Musketeers|three musketeers|3 musketeers
+The Hateful Eight|hateful eight|hateful 8
+13 Going on 30|thirteen going on thirty
+21 Jump Street|22 jump street
+8 Mile|eight mile
 Three Billboards Outside Ebbing, Missouri|three billboards|3 billboards
-The Three Stooges|three stooges
-Two Weeks Notice
-Seven Pounds|7 pounds
-Seven Years in Tibet
-Seven Samurai|the seven samurai
-Seven Brides for Seven Brothers
-Seven Psychopaths
-Six Days, Seven Nights|six days seven nights|6 days 7 nights
-Five Feet Apart
+Rogue One|rogue one a star wars story
+Snow White and the Seven Dwarfs|snow white and the 7 dwarfs|snow white
+Ready Player One
+12 Years a Slave|twelve years a slave
+The 40-Year-Old Virgin|40 year old virgin|forty year old virgin
+Big Hero 6|big hero six
+101 Dalmatians|one hundred and one dalmatians|102 dalmatians
+27 Dresses
+Friday the 13th|friday the thirteenth
+50 First Dates|fifty first dates
+Zero Dark Thirty
+(500) Days of Summer|500 days of summer
+District 9
 Five Nights at Freddy's|five nights at freddys|fnaf
-The Whole Nine Yards|whole nine yards|the whole ten yards
-Eight Crazy Nights|8 crazy nights
-Eight Below|8 below
-Eight Men Out
-8 Seconds
-Nine Months|9 months
-The Ten Commandments|ten commandments|10 commandments
-10 Cloverfield Lane
+The Magnificent Seven|magnificent seven|magnificent 7
+9 to 5|nine to five
+Sixteen Candles|16 candles
+2 Fast 2 Furious|fast five|furious 7|fast 5|furious seven
+17 Again|seventeen again
 12 Monkeys|twelve monkeys
-12 Strong
-The Dirty Dozen|dirty dozen
-Cheaper by the Dozen
+Four Weddings and a Funeral|4 weddings and a funeral
+Seven Samurai|the seven samurai
+Air Force One
+127 Hours
+10 Cloverfield Lane
+Three Amigos|the three amigos|3 amigos
+Seven Psychopaths
 13 Hours
-Thirteen Days
-Thir13en Ghosts|thirteen ghosts|13 ghosts
-The 13th Warrior|13th warrior
-16 Blocks
-Stalag 17
-21
-21 Grams
-21 Bridges
-Catch-22|catch 22
-The Number 23|number 23
-25th Hour
-30 Days of Night
-30 Minutes or Less
-The 39 Steps|39 steps
-This Is 40
-40 Days and 40 Nights
-47 Ronin
-47 Meters Down
-48 Hrs.|48 hours|48 hrs
-50/50|fifty fifty
-Passenger 57
-Gone in 60 Seconds|gone in sixty seconds
-61*|61
-Around the World in 80 Days
-80 for Brady
-88 Minutes
-9½ Weeks|nine and a half weeks|9 1 2 weeks
-99 Homes
-The Hundred-Foot Journey|hundred foot journey
-200 Cigarettes
-Fahrenheit 451
-Fahrenheit 9/11|fahrenheit 911
-2012
-1408
-1941
-1776
-1984|nineteen eighty four
+The Ten Commandments|ten commandments|10 commandments
 Blade Runner 2049
-Death Race 2000|death race
-10,000 BC
-20,000 Leagues Under the Sea|20000 leagues under the sea
+Seven Pounds|7 pounds
+42
+1408
+2012
+Seven Years in Tibet
 Million Dollar Baby
-A Million Ways to Die in the West|million ways to die in the west
-Million Dollar Arm
-3:10 to Yuma|310 to yuma
-Super 8
-8MM
-Plan 9 from Outer Space|plan 9
-Slaughterhouse-Five|slaughterhouse five
-Five Easy Pieces
-I Am Number Four|i am number 4
-The Seven Year Itch|seven year itch
-The Seventh Seal|seventh seal
-The Third Man|third man
-The Fourth Kind|fourth kind
-The 6th Day|6th day|sixth day
-The Sixth Man|sixth man
-Seventh Son
-Born on the Fourth of July|born on the 4th of july
-Three Kings|3 kings
-3 Ninjas|three ninjas
-3 Idiots
+The Dirty Dozen|dirty dozen
+The Three Musketeers|three musketeers|3 musketeers
+The 13th Warrior|13th warrior
+The Whole Nine Yards|whole nine yards|the whole ten yards
+Cheaper by the Dozen
+This Is 40
+Three Men and a Baby|3 men and a baby
+Two Weeks Notice
+The Three Stooges|three stooges
+Thir13en Ghosts|thirteen ghosts|13 ghosts
+Five Feet Apart
+47 Ronin
+21
 The Two Towers|two towers|lord of the rings the two towers
-It Takes Two
-One Hour Photo
-One Fine Day
-One Night in Miami
-The One
-Top Five
-Triple 9
-Nine Lives
-Nine
-9
-10
+Seven Brides for Seven Brothers
+Miracle on 34th Street
+30 Days of Night
+3 Idiots
+Super 8
+The Third Man|third man
+Gone in 60 Seconds|gone in sixty seconds
+12 Angry Men|twelve angry men
+1941
+The Seventh Seal|seventh seal
 Thirteen
-54
-2 Guns
-15 Minutes
-20 Feet from Stardom
-20th Century Women
-44 Inch Chest
-Summer of '42|summer of 42
-Apollo 18
-2010: The Year We Make Contact|2010
-2046
-1922
-1492: Conquest of Paradise|1492
-Area 51
-District 13
-Assault on Precinct 13
-Naked Gun 33⅓|naked gun 33 1 3
-Zero Effect
-Less Than Zero
+8MM
+Six Days, Seven Nights|six days seven nights|6 days 7 nights
+12 Strong
+50/50|fifty fifty
+40 Days and 40 Nights
+3:10 to Yuma|310 to yuma
+9½ Weeks|nine and a half weeks|9 1 2 weeks
+25th Hour
+It Takes Two
+The 39 Steps|39 steps
+48 Hrs.|48 hours|48 hrs
+The Number 23|number 23
+21 Grams
+Eight Below|8 below
+A Million Ways to Die in the West|million ways to die in the west
+Thirteen Days
+9
+Catch-22|catch 22
+Born on the Fourth of July|born on the 4th of july
+Eight Crazy Nights|8 crazy nights
+Fahrenheit 9/11|fahrenheit 911
+Four Christmases|4 christmases
+Eight Men Out
+Around the World in 80 Days
+Nine Months|9 months
+I Am Number Four|i am number 4
+Three Kings|3 kings
+10,000 BC
+Stalag 17
+8 Seconds
+Five Easy Pieces
+21 Bridges
+47 Meters Down
 The Six Million Dollar Man|six million dollar man
-Hundreds of Beavers
-Two Mules for Sister Sara
-Two for the Money
-Second Hand Lions|secondhand lions
-The Twelve Chairs|twelve chairs
-8½|8 1 2
-7 Days in Entebbe
+The Fourth Kind|fourth kind
+One Hour Photo
+80 for Brady
+Plan 9 from Outer Space|plan 9
+Passenger 57
+Death Race 2000|death race
+Fahrenheit 451
 The 5th Wave|5th wave|fifth wave
-Session 9
-Ten Thousand Saints
-A Thousand Words|thousand words
-Seven Days in May
-Three Days of the Condor|3 days of the condor
-Sweet Sixteen
-18 Again!|18 again
-Four Rooms
-Four Brothers
-Four Lions
-Three Identical Strangers
+2010: The Year We Make Contact|2010
+30 Minutes or Less
+Less Than Zero
+The Seven Year Itch|seven year itch
+16 Blocks
+20,000 Leagues Under the Sea|20000 leagues under the sea
+The Hundred-Foot Journey|hundred foot journey
 Three Thousand Years of Longing
+Four Brothers
+Three Days of the Condor|3 days of the condor
+8½|8 1 2
+The 6th Day|6th day|sixth day
+Assault on Precinct 13
+Second Hand Lions|secondhand lions
+Million Dollar Arm
+2046
+Nine
+88 Minutes
+2 Guns
+61*|61
+Four Lions
+3 Ninjas|three ninjas
+200 Cigarettes
+99 Homes
+1492: Conquest of Paradise|1492
+1776
+The One
+Hundreds of Beavers
+10
+Three Identical Strangers
+Slaughterhouse-Five|slaughterhouse five
+Naked Gun 33⅓|naked gun 33 1 3
+1922
+Seventh Son
+1984|nineteen eighty four
+Triple 9
+Seven Days in May
+One Night in Miami
+Two Mules for Sister Sara
+54
+One Fine Day
+The Sixth Man|sixth man
+Apollo 18
+20th Century Women
+Nine Lives
+Summer of '42|summer of 42
+Session 9
+Top Five
+District 13
+Four Rooms
+20 Feet from Stardom
+15 Minutes
+Two for the Money
+44 Inch Chest
+18 Again!|18 again
+Area 51
+A Thousand Words|thousand words
+7 Days in Entebbe
+Zero Effect
+The Twelve Chairs|twelve chairs
+Ten Thousand Saints
+Sweet Sixteen
 """, ['Name a movie with a number in its title (sequel numbers like "Part 2" do not count)'], POP)
 simple('rideship', """
 Uber

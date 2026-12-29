@@ -1713,409 +1713,409 @@ Hercule Poirot|poirot
 """, ['Name a famous book series (for kids, teens or adults)'], POP)
 simple('animated', """
 Shrek|shrek 2|shrek the third|shrek forever after
-Despicable Me|despicable me 2|despicable me 3|despicable me 4
-Minions|minions the rise of gru
-Kung Fu Panda|kung fu panda 2|kung fu panda 3|kung fu panda 4
-How to Train Your Dragon
-Madagascar
-Ice Age
-The Lego Movie|lego movie|lego batman movie
 Spider-Man: Into the Spider-Verse|into the spider verse|spider verse|across the spider verse
 The Super Mario Bros. Movie|super mario bros movie|mario movie
-Trolls|trolls world tour
-Sing|sing 2
-The Secret Life of Pets|secret life of pets
-The Polar Express|polar express
-The Grinch|how the grinch stole christmas
-Puss in Boots|puss in boots the last wish
-The Lorax|lorax
-Megamind
-Bee Movie
-Shark Tale
-Happy Feet
-Rio
-Hotel Transylvania
-Cloudy with a Chance of Meatballs
-The Boss Baby|boss baby
-Space Jam
-The Land Before Time|land before time
-The SpongeBob SquarePants Movie|spongebob movie|sponge out of water
-The Croods|croods
-Anastasia
-The Iron Giant|iron giant
-The Prince of Egypt|prince of egypt
-An American Tail|american tail|fievel goes west
-All Dogs Go to Heaven
-Chicken Run
-Coraline
+How to Train Your Dragon
+Minions|minions the rise of gru
 Spirited Away
-The Simpsons Movie|simpsons movie
-The Rugrats Movie|rugrats movie|rugrats in paris
-Rudolph the Red-Nosed Reindeer|rudolph
+Madagascar
+Anastasia
+Coraline
+Sing|sing 2
+Despicable Me|despicable me 2|despicable me 3|despicable me 4
+The Lego Movie|lego movie|lego batman movie
+The Prince of Egypt|prince of egypt
+Ice Age
 The Wild Robot|wild robot
-The Bad Guys|bad guys
-The Peanuts Movie|peanuts movie|a charlie brown christmas|charlie brown christmas|its the great pumpkin charlie brown|charlie brown
-Horton Hears a Who!|horton hears a who
+Kung Fu Panda|kung fu panda 2|kung fu panda 3|kung fu panda 4
+Space Jam
+My Neighbor Totoro|totoro
+Rio
+Leo
+The Iron Giant|iron giant
+All Dogs Go to Heaven
+The Lorax|lorax
+Happy Feet
+Wallace & Gromit|wallace and gromit|curse of the were rabbit|wallace & gromit: the curse of the were-rabbit
+Chicken Run
+Shark Tale
+Megamind
+Rango
+The Land Before Time|land before time
+An American Tail|american tail|fievel goes west
+Fantastic Mr. Fox
+Bee Movie
+The Polar Express|polar express
+Trolls|trolls world tour
+The Boss Baby|boss baby
+Hotel Transylvania
+The Road to El Dorado|road to el dorado
+Howl's Moving Castle|howls moving castle
+The Boy and the Heron|boy and the heron
+Robots
+Cloudy with a Chance of Meatballs
+Princess Mononoke
+The Simpsons Movie|simpsons movie
+Sausage Party
+The Book of Life|book of life
+Monster House
+Grave of the Fireflies
+Akira
+Your Name
+Puss in Boots|puss in boots the last wish
+The Angry Birds Movie|angry birds
+Corpse Bride
+Flushed Away
+The SpongeBob SquarePants Movie|spongebob movie|sponge out of water
+Flow
+Ponyo
+Kiki's Delivery Service|kikis delivery service
+The Secret Life of Pets|secret life of pets
+Antz
 Over the Hedge
+Kubo and the Two Strings|kubo
+The Croods|croods
+The Bad Guys|bad guys
+Transformers One|transformers the movie
+Isle of Dogs
+The Garfield Movie|garfield
+Home
+Spirit: Stallion of the Cimarron|spirit
+Spider-Man: Across the Spider-Verse
+The Secret of NIMH|secret of nimh
 Monsters vs. Aliens|monsters vs aliens
 Rise of the Guardians
-Antz
-Rango
-Sausage Party
-South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
-My Neighbor Totoro|totoro
-Wallace & Gromit|wallace and gromit|curse of the were rabbit|wallace & gromit: the curse of the were-rabbit
-Captain Underpants|captain underpants the first epic movie
-Home
-Storks
-Smallfoot
-Ferdinand
-Abominable
 The Mitchells vs. the Machines|mitchells vs the machines
+Hoodwinked!|hoodwinked
+Osmosis Jones
 KPop Demon Hunters|k pop demon hunters
-Mr. Peabody & Sherman|mr peabody and sherman
-The Book of Life|book of life
-Curious George
-Paw Patrol: The Movie|paw patrol
-Klaus
-Leo
-Robots
-Open Season
+Ghost in the Shell
+Teenage Mutant Ninja Turtles: Mutant Mayhem|mutant mayhem|tmnt
+FernGully|ferngully the last rainforest
+Horton Hears a Who!|horton hears a who
+Dog Man
 Surf's Up|surfs up
-Monster House
-Jimmy Neutron: Boy Genius|jimmy neutron
+How to Train Your Dragon 2
+Heavy Metal
+The Grinch|how the grinch stole christmas
+Nimona
+ParaNorman
 Barnyard
-Flushed Away
-Corpse Bride
-Fantastic Mr. Fox
-The Angry Birds Movie|angry birds
+South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
+Mr. Peabody & Sherman|mr peabody and sherman
+Ferdinand
+Pokémon: The First Movie|pokemon the first movie|pokemon movie
+The Adventures of Tintin|adventures of tintin|tintin
 The Emoji Movie|emoji movie
-The Road to El Dorado|road to el dorado
-Spirit: Stallion of the Cimarron|spirit
+Ice Age: Collision Course
+The Bad Guys 2
+The Peanuts Movie|peanuts movie|a charlie brown christmas|charlie brown christmas|its the great pumpkin charlie brown|charlie brown
+Jimmy Neutron: Boy Genius|jimmy neutron
+Migration
+Open Season
 Balto
 The Swan Princess|swan princess
-Thumbelina
-The Secret of NIMH|secret of nimh
-FernGully|ferngully the last rainforest
-Quest for Camelot
-Osmosis Jones
-Frosty the Snowman|frosty
-Arthur Christmas
-Hoodwinked!|hoodwinked
-Pokémon: The First Movie|pokemon the first movie|pokemon movie
-Beavis and Butt-Head Do America|beavis and butthead do america
-Teenage Mutant Ninja Turtles: Mutant Mayhem|mutant mayhem|tmnt
-The Garfield Movie|garfield
-Migration
-Dog Man
-Nimona
-The Sea Beast|sea beast
-Isle of Dogs
-Kubo and the Two Strings|kubo
-ParaNorman
-The Boxtrolls|boxtrolls
-Howl's Moving Castle|howls moving castle
-Princess Mononoke
-Kiki's Delivery Service|kikis delivery service
-Ponyo
-The Boy and the Heron|boy and the heron
-Your Name
-Akira
-Demon Slayer: Mugen Train|demon slayer
-Flow
-Shaun the Sheep Movie|shaun the sheep
-Charlotte's Web|charlottes web
-The Last Unicorn|last unicorn
-Watership Down
-Yellow Submarine
-Grave of the Fireflies
-Ghost in the Shell
-Transformers One|transformers the movie
-Turbo
 Epic
-The Powerpuff Girls Movie|powerpuff girls movie
-Hey Arnold!: The Movie|hey arnold the movie
-The Wild Thornberrys Movie|wild thornberrys movie
-We're Back! A Dinosaur's Story|were back
-The Care Bears Movie|care bears movie
-My Little Pony: The Movie|my little pony
-The Pagemaster|pagemaster
-Heavy Metal
-Madagascar: Escape 2 Africa|madagascar 2
+The Boxtrolls|boxtrolls
 Madagascar 3: Europe's Most Wanted|madagascar 3
-Penguins of Madagascar
-How to Train Your Dragon 2
-How to Train Your Dragon: The Hidden World|the hidden world
-Chicken Run: Dawn of the Nugget
-Sinbad: Legend of the Seven Seas|sinbad
-The Croods: A New Age|croods 2
-Trolls Band Together
-The Boss Baby: Family Business|boss baby 2
-Spirit Untamed
-The Bad Guys 2
-Ruby Gillman, Teenage Kraken|ruby gillman
-Orion and the Dark
-Hop
-The Secret Life of Pets 2
 Ice Age: The Meltdown|ice age 2
-Ice Age: Dawn of the Dinosaurs|ice age 3
-Ice Age: Continental Drift|ice age 4
-Ice Age: Collision Course
-Rio 2
-Spies in Disguise
-Cloudy with a Chance of Meatballs 2
-Hotel Transylvania 2
-Hotel Transylvania 3: Summer Vacation|hotel transylvania 3
-An American Tail: Fievel Goes West
-Hotel Transylvania: Transformania
-The Smurfs|smurfs
-Smurfs: The Lost Village
-The Pirates! Band of Misfits|the pirates
-Rudolph the Red-Nosed Reindeer: The Movie
+Penguins of Madagascar
+Captain Underpants|captain underpants the first epic movie
 The Angry Birds Movie 2
-Spider-Man: Across the Spider-Verse
-Vivo
-The Willoughbys|willoughbys
-Over the Moon
-Wish Dragon
-Back to the Outback
-Guillermo del Toro's Pinocchio|pinocchio 2022
-Wendell & Wild|wendell and wild
-The Magician's Elephant
-Ultraman: Rising
-Spellbound
-The Lego Movie 2: The Second Part|lego movie 2
-The Lego Ninjago Movie|lego ninjago movie
-Scoob!|scoob
-Happy Feet Two|happy feet 2
-Beowulf
-The Ant Bully|ant bully
-Legend of the Guardians: The Owls of Ga'Hoole|legend of the guardians
-Cats Don't Dance|cats dont dance
-Looney Tunes: Back in Action|looney tunes back in action
-Missing Link
-Wallace & Gromit: Vengeance Most Fowl|vengeance most fowl
-Early Man
-The Adventures of Tintin|adventures of tintin|tintin
-The SpongeBob Movie: Sponge Out of Water
-The SpongeBob Movie: Sponge on the Run|sponge on the run
-Rugrats in Paris: The Movie
-Rugrats Go Wild
-Wonder Park
-PAW Patrol: The Mighty Movie
-G.I. Joe: The Movie|gi joe the movie
-Sherlock Gnomes
-Gnomeo & Juliet|gnomeo and juliet
-The Tale of Despereaux|tale of despereaux
-Hoodwinked Too! Hood vs. Evil|hoodwinked too
-Happily N'Ever After|happily never after
-Igor
-9
-Planet 51
-Astro Boy
-Alpha and Omega
-The Nut Job|nut job
-The Nut Job 2
-Free Birds
-Escape from Planet Earth
-Norm of the North
-Rock Dog
-UglyDolls|uglydolls|ugly dolls
-Playmobil: The Movie|playmobil the movie
-The Addams Family|addams family 2019
-The Addams Family 2
-Paws of Fury: The Legend of Hank|paws of fury
-DC League of Super-Pets|super-pets|super pets
-The Tiger's Apprentice|tigers apprentice
-Thelma the Unicorn
-Saving Bikini Bottom: The Sandy Cheeks Movie|sandy cheeks movie
-Plankton: The Movie
-That Christmas
-Robot Dreams
+Yellow Submarine
+The Last Unicorn|last unicorn
+How to Train Your Dragon: The Hidden World|the hidden world
+Klaus
+Ice Age: Continental Drift|ice age 4
 Castle in the Sky|laputa
-Nausicaa of the Valley of the Wind|nausicaä|nausicaa
-Porco Rosso
-The Wind Rises|wind rises
-Whisper of the Heart
-The Cat Returns|cat returns
-The Secret World of Arrietty|arrietty
-The Tale of the Princess Kaguya|princess kaguya
-When Marnie Was There
-Pom Poko
-Only Yesterday
-From Up on Poppy Hill
-Weathering with You
-Suzume
-A Silent Voice|silent voice
 Perfect Blue
+Storks
+Nausicaa of the Valley of the Wind|nausicaä|nausicaa
+Madagascar: Escape 2 Africa|madagascar 2
+The Wind Rises|wind rises
+Hotel Transylvania: Transformania
+The Rugrats Movie|rugrats movie|rugrats in paris
 Paprika
-Millennium Actress
-Tokyo Godfathers
-The Girl Who Leapt Through Time|girl who leapt through time
-Summer Wars
-Wolf Children
-Mirai
-Belle
-Cowboy Bebop: The Movie|cowboy bebop the movie
-Jujutsu Kaisen 0
-Dragon Ball Super: Broly|broly
-Dragon Ball Z: Resurrection 'F'
-One Piece Film: Red|one piece film red
-Pokemon: The Movie 2000|pokemon 2000
-Yu-Gi-Oh! The Movie|yugioh the movie
-Digimon: The Movie|digimon the movie
-The First Slam Dunk|first slam dunk
-Redline
-Ninja Scroll
-Vampire Hunter D
+Beowulf
+Guillermo del Toro's Pinocchio|pinocchio 2022
+Sinbad: Legend of the Seven Seas|sinbad
+Trolls Band Together
+Watership Down
+Ice Age: Dawn of the Dinosaurs|ice age 3
+9
+Turbo
+Missing Link
 Metropolis
-Steamboy
-Tekkonkinkreet
-Mind Game
-Promare
-Lupin III: The Castle of Cagliostro|castle of cagliostro
-Barefoot Gen
-Night on the Galactic Railroad
-The Triplets of Belleville|triplets of belleville
-The Illusionist|illusionist
-Persepolis
-Waltz with Bashir
-Ernest & Celestine|ernest and celestine
-A Cat in Paris|cat in paris
-The Secret of Kells|secret of kells
-Song of the Sea
-Wolfwalkers
+Spellbound
+Demon Slayer: Mugen Train|demon slayer
+Quest for Camelot
 The Breadwinner|breadwinner
-My Life as a Zucchini
-The Red Turtle|red turtle
-Loving Vincent
-I Lost My Body
-Fantastic Planet
-The Plague Dogs|plague dogs
+The Addams Family|addams family 2019
+Thumbelina
+The Lego Movie 2: The Second Part|lego movie 2
+Porco Rosso
+Whisper of the Heart
+The Secret World of Arrietty|arrietty
+The Sea Beast|sea beast
+Spies in Disguise
+A Silent Voice|silent voice
+Scoob!|scoob
+The Secret Life of Pets 2
 Animal Farm
-The Snowman|snowman
+Charlotte's Web|charlottes web
+Suzume
+Chicken Run: Dawn of the Nugget
+Rio 2
+Abominable
+Smallfoot
+The Croods: A New Age|croods 2
+Wendell & Wild|wendell and wild
+The Pagemaster|pagemaster
+An American Tail: Fievel Goes West
+We're Back! A Dinosaur's Story|were back
+The Boss Baby: Family Business|boss baby 2
+Hotel Transylvania 3: Summer Vacation|hotel transylvania 3
+Hop
+The Tale of the Princess Kaguya|princess kaguya
+Wish Dragon
+Ruby Gillman, Teenage Kraken|ruby gillman
+Rudolph the Red-Nosed Reindeer|rudolph
+Wallace & Gromit: Vengeance Most Fowl|vengeance most fowl
+Weathering with You
+Looney Tunes: Back in Action|looney tunes back in action
+The Smurfs|smurfs
+Shaun the Sheep Movie|shaun the sheep
+The Pirates! Band of Misfits|the pirates
+Legend of the Guardians: The Owls of Ga'Hoole|legend of the guardians
+Happy Feet Two|happy feet 2
+Hotel Transylvania 2
+The Cat Returns|cat returns
+Beavis and Butt-Head Do America|beavis and butthead do america
+Orion and the Dark
+Arthur Christmas
+Mirai
+Spirit Untamed
+Only Yesterday
+Vivo
+The Lego Ninjago Movie|lego ninjago movie
+Ballerina|leap!|leap
 When the Wind Blows
-Ethel & Ernest|ethel and ernest
-Valiant
-The Magic Roundabout|doogal
-Rock-a-Doodle|rock a doodle
-A Troll in Central Park|troll in central park
-The Pebble and the Penguin|pebble and the penguin
-Bartok the Magnificent
-Titan A.E.|titan ae
-Once Upon a Forest
+Cloudy with a Chance of Meatballs 2
+My Little Pony: The Movie|my little pony
+Gnomeo & Juliet|gnomeo and juliet
+When Marnie Was There
+The SpongeBob Movie: Sponge Out of Water
+Ne Zha 2|nezha 2
+From Up on Poppy Hill
+Fritz the Cat
+Astro Boy
+Paw Patrol: The Movie|paw patrol
+The Wild Thornberrys Movie|wild thornberrys movie
+PAW Patrol: The Mighty Movie
+The Illusionist|illusionist
+The Powerpuff Girls Movie|powerpuff girls movie
+The Ant Bully|ant bully
+Curious George
+Over the Moon
 The Thief and the Cobbler|thief and the cobbler
-Tom and Jerry: The Movie|tom and jerry the movie
-Rainbow Brite and the Star Stealer
-The Chipmunk Adventure|chipmunk adventure
+Back to the Outback
+Pom Poko
+Jujutsu Kaisen 0
 The Brave Little Toaster|brave little toaster
-The Flight of Dragons|flight of dragons
+Planet 51
+Titan A.E.|titan ae
+DC League of Super-Pets|super-pets|super pets
+Rugrats in Paris: The Movie
+The SpongeBob Movie: Sponge on the Run|sponge on the run
+Frosty the Snowman|frosty
+Smurfs: The Lost Village
+Wolfwalkers
+Belle
+The Tale of Despereaux|tale of despereaux
+Cats Don't Dance|cats dont dance
+The Willoughbys|willoughbys
+Ne Zha|nezha
+Fantastic Planet
+Hey Arnold!: The Movie|hey arnold the movie
+Millennium Actress
+Sherlock Gnomes
+Song of the Sea
+The Care Bears Movie|care bears movie
+Rugrats Go Wild
+The Red Turtle|red turtle
+The Addams Family 2
+Ultraman: Rising
+UglyDolls|uglydolls|ugly dolls
+Wizards
+Persepolis
+Hoodwinked Too! Hood vs. Evil|hoodwinked too
+Lupin III: The Castle of Cagliostro|castle of cagliostro
+A Scanner Darkly|scanner darkly
+The Girl Who Leapt Through Time|girl who leapt through time
+Early Man
+The Snowman|snowman
+Redline
+Pokemon: The Movie 2000|pokemon 2000
+Cool World
+Wonder Park
+Alpha and Omega
+The Secret of Kells|secret of kells
+Mad God
+Wolf Children
+Paws of Fury: The Legend of Hank|paws of fury
+The Nut Job|nut job
+Fly Me to the Moon
+Ninja Scroll
+Tokyo Godfathers
+Robot Dreams
+Summer Wars
+Thelma the Unicorn
+Batman: Mask of the Phantasm|mask of the phantasm
+Igor
+One Piece Film: Red|one piece film red
+Free Birds
+Happily N'Ever After|happily never after
+Dragon Ball Super: Broly|broly
+That Christmas
+Ethel & Ernest|ethel and ernest
+Plankton: The Movie
+Escape from Planet Earth
+Final Fantasy: The Spirits Within|final fantasy the spirits within
+The Magician's Elephant
+The Triplets of Belleville|triplets of belleville
+Rudolph the Red-Nosed Reindeer: The Movie
+Rock-a-Doodle|rock a doodle
+Tom and Jerry: The Movie|tom and jerry the movie
+Cowboy Bebop: The Movie|cowboy bebop the movie
+G.I. Joe: The Movie|gi joe the movie
+The Nut Job 2
+Fire and Ice
+Saving Bikini Bottom: The Sandy Cheeks Movie|sandy cheeks movie
+Playmobil: The Movie|playmobil the movie
+Digimon: The Movie|digimon the movie
+The Tiger's Apprentice|tigers apprentice
+Valiant
+Joseph: King of Dreams|joseph king of dreams
+The First Slam Dunk|first slam dunk
+Norm of the North
+The Secret of the Sword
+The Plague Dogs|plague dogs
+Loving Vincent
+American Pop
+Vampire Hunter D
+The Magic Roundabout|doogal
+Mind Game
+Rock Dog
+Bartok the Magnificent
+Anomalisa
+Tekkonkinkreet
+Batman: Under the Red Hood|under the red hood
 The Hobbit 1977|the hobbit (1977)
 The Lord of the Rings 1978|the lord of the rings (1978)|bakshi lord of the rings
-Wizards
-Fritz the Cat
-American Pop
-Fire and Ice
-Cool World
-Rock & Rule|rock and rule
-Heavy Metal 2000
-Starchaser: The Legend of Orin
-A Boy Named Charlie Brown|boy named charlie brown
-Snoopy Come Home
-Race for Your Life, Charlie Brown|race for your life charlie brown
-Bon Voyage, Charlie Brown
-Gay Purr-ee|gay purr ee
-Hey There, It's Yogi Bear!|hey there its yogi bear
-The Man Called Flintstone|man called flintstone
-Jetsons: The Movie|jetsons the movie
-The Phantom Tollbooth|phantom tollbooth
-Gulliver's Travels|gullivers travels
-Mr. Bug Goes to Town
-Raggedy Ann & Andy: A Musical Adventure|raggedy ann and andy
-The Mouse and His Child
-Twice Upon a Time
-The Secret of the Sword
-Gobots: Battle of the Rock Lords
-Pound Puppies and the Legend of Big Paw
-BraveStarr: The Movie
-Little Nemo: Adventures in Slumberland|little nemo
-The Nutcracker Prince|nutcracker prince
-The Princess and the Goblin|princess and the goblin
-Happily Ever After
-Freddie as F.R.O.7|freddie as fro7
-The Magic Voyage
-The King and I
-The Trumpet of the Swan|trumpet of the swan
-Joseph: King of Dreams|joseph king of dreams
-Jonah: A VeggieTales Movie|jonah a veggietales movie|jonah
-The Pirates Who Don't Do Anything|the pirates who dont do anything
-The Star|star
-Eight Crazy Nights
-The Bob's Burgers Movie|bobs burgers movie
-Waking Life
-A Scanner Darkly|scanner darkly
-Anomalisa
-Mary and Max
-Chico and Rita|chico & rita
-Mad God
-The Spine of Night
-Entergalactic
-Batman: Mask of the Phantasm|mask of the phantasm
-Superman: Doomsday
-Justice League: The Flashpoint Paradox|flashpoint paradox
-Batman: Under the Red Hood|under the red hood
-Final Fantasy: The Spirits Within|final fantasy the spirits within
 Final Fantasy VII: Advent Children|advent children
-Resident Evil: Degeneration
-Appleseed
-Sky Blue|wonderful days
-Everyone's Hero|everyones hero
-Space Chimps
-Fly Me to the Moon
-Delgo
-Battle for Terra|terra
-Roadside Romeo
+Waltz with Bashir
+The King and I
+Waking Life
+Promare
+Steamboy
+Gulliver's Travels|gullivers travels
+Barefoot Gen
+Yu-Gi-Oh! The Movie|yugioh the movie
+The Pebble and the Penguin|pebble and the penguin
+Look Back
+Eight Crazy Nights
+Ernest & Celestine|ernest and celestine
+Once Upon a Forest
+The Bob's Burgers Movie|bobs burgers movie
+The Chipmunk Adventure|chipmunk adventure
+Dragon Ball Z: Resurrection 'F'
+Little Nemo: Adventures in Slumberland|little nemo
+Justice League: The Flashpoint Paradox|flashpoint paradox
+Heavy Metal 2000
 Foodfight!|foodfight
-Khumba
-Zambezia|adventures in zambezia
-Sammy's Adventures|a turtle's tale
-Tad, the Lost Explorer|tad the lost explorer
-Justin and the Knights of Valour
-Capture the Flag
-Ballerina|leap!|leap
+Seoul Station
+A Troll in Central Park|troll in central park
 The Little Prince|little prince
-Sgt. Stubby: An American Hero|sgt stubby
+My Life as a Zucchini
+Rock & Rule|rock and rule
+The Flight of Dragons|flight of dragons
+Night on the Galactic Railroad
+Mary and Max
+I Want to Eat Your Pancreas
+Jetsons: The Movie|jetsons the movie
+I Lost My Body
+The Star|star
+A Cat in Paris|cat in paris
+Resident Evil: Degeneration
+Snoopy Come Home
+A Boy Named Charlie Brown|boy named charlie brown
+Superman: Doomsday
+In This Corner of the World
+Jonah: A VeggieTales Movie|jonah a veggietales movie|jonah
+Happily Ever After
+The Phantom Tollbooth|phantom tollbooth
+The Princess and the Goblin|princess and the goblin
+Gay Purr-ee|gay purr ee
+Raggedy Ann & Andy: A Musical Adventure|raggedy ann and andy
+Everyone's Hero|everyones hero
+Maquia: When the Promised Flower Blooms|maquia
+Entergalactic
+The Monkey King|monkey king
+Space Chimps
+Bon Voyage, Charlie Brown
+Rainbow Brite and the Star Stealer
+Twice Upon a Time
+Race for Your Life, Charlie Brown|race for your life charlie brown
+The Pirates Who Don't Do Anything|the pirates who dont do anything
+Appleseed
+Starchaser: The Legend of Orin
+The Man Called Flintstone|man called flintstone
+Hey There, It's Yogi Bear!|hey there its yogi bear
+The Spine of Night
+Mr. Bug Goes to Town
+The Nutcracker Prince|nutcracker prince
+Inu-Oh|inu oh
 The Queen's Corgi|queens corgi
+The Trumpet of the Swan|trumpet of the swan
+Gobots: Battle of the Rock Lords
+Sammy's Adventures|a turtle's tale
 Arctic Dogs
-Trouble
-Luis and the Aliens
-The Son of Bigfoot|son of bigfoot
-Monster Family
-Maya the Bee Movie|maya the bee
-Ooops! Noah Is Gone...|two by two
-Niko & the Way to the Stars|the flight before christmas
-Moomins on the Riviera
-Ne Zha|nezha
-Ne Zha 2|nezha 2
+Josee, the Tiger and the Fish
+Mary and the Witch's Flower|mary and the witchs flower
+Sgt. Stubby: An American Hero|sgt stubby
+Delgo
+Freddie as F.R.O.7|freddie as fro7
+The Mouse and His Child
+Pound Puppies and the Legend of Big Paw
 White Snake
+Trouble
+BraveStarr: The Movie
+The Magic Voyage
+Roadside Romeo
+Tad, the Lost Explorer|tad the lost explorer
+Battle for Terra|terra
+Khumba
+Chico and Rita|chico & rita
+Ride Your Wave
+The Son of Bigfoot|son of bigfoot
+Zambezia|adventures in zambezia
+The Colors Within
+Sky Blue|wonderful days
+Monster Family
 Big Fish & Begonia|big fish and begonia
 Monkey King: Hero Is Back|monkey king hero is back
-The Monkey King|monkey king
-I Am What I Am
-Leafie, a Hen into the Wild|leafie
-Seoul Station
-Inu-Oh|inu oh
-The Colors Within
-Look Back
-Maquia: When the Promised Flower Blooms|maquia
-I Want to Eat Your Pancreas
-Josee, the Tiger and the Fish
-Ride Your Wave
-Lu Over the Wall
+Justin and the Knights of Valour
 Penguin Highway
+Maya the Bee Movie|maya the bee
+I Am What I Am
+Ooops! Noah Is Gone...|two by two
+Capture the Flag
+Niko & the Way to the Stars|the flight before christmas
+Luis and the Aliens
+Leafie, a Hen into the Wild|leafie
+Moomins on the Riviera
+Lu Over the Wall
 Okko's Inn|okkos inn
-Mary and the Witch's Flower|mary and the witchs flower
-In This Corner of the World
 """, ['Name an animated movie that is NOT from Disney or Pixar'], POP)
 simple('franchise', """
 Star Wars

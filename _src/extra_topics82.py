@@ -2,938 +2,938 @@
 _rare_turn('Name a movie that came out in the 1990s', POP, 'ninetiesmovie', """
 Titanic
 Jurassic Park
-Forrest Gump
-The Lion King|lion king
-Home Alone
-Pulp Fiction
-The Matrix|matrix
-Toy Story
-Pretty Woman
 The Shawshank Redemption|shawshank redemption|shawshank
-Clueless
-Space Jam
-Mrs. Doubtfire|mrs doubtfire
-Independence Day
-Men in Black
-Goodfellas
+The Matrix|matrix
+Pulp Fiction
+Forrest Gump
 The Silence of the Lambs|silence of the lambs
-Braveheart
+The Lion King|lion king
 Saving Private Ryan
+Toy Story
 Fight Club
-Good Will Hunting
-Scream
-Aladdin
-Beauty and the Beast
-Terminator 2: Judgment Day|terminator 2|t2
+Goodfellas
 The Sixth Sense|sixth sense
-Jerry Maguire
-Dumb and Dumber
-Ace Ventura: Pet Detective|ace ventura
-The Mask|mask
-Liar Liar
-Happy Gilmore
-Billy Madison
-The Waterboy|waterboy
-The Big Lebowski|big lebowski
-American Pie
-10 Things I Hate About You|ten things i hate about you
-She's All That|shes all that
-The Sandlot|sandlot
-Hocus Pocus
-Jumanji
-The Mighty Ducks|mighty ducks
-Rudy
-A League of Their Own|league of their own
-Cool Runnings
-Speed
-Twister
-Armageddon
-Con Air
-Face/Off|face off
-The Rock|rock
-Bad Boys
-Die Hard 2|die hard with a vengeance
-Mission: Impossible|mission impossible
-GoldenEye|goldeneye
-The Fugitive|fugitive
+Home Alone
+Good Will Hunting
+Terminator 2: Judgment Day|terminator 2|t2
 Heat
-Seven|se7en
+Independence Day
+Pretty Woman
 Schindler's List|schindlers list
-Apollo 13
-Philadelphia
+10 Things I Hate About You|ten things i hate about you
+Scream
+The Big Lebowski|big lebowski
+Seven|se7en
+Braveheart
+Jumanji
+Beauty and the Beast
+Mrs. Doubtfire|mrs doubtfire
 A Few Good Men|few good men
-Ghost
-Sleepless in Seattle
-You've Got Mail|youve got mail
-Notting Hill
-My Best Friend's Wedding|my best friends wedding
-There's Something About Mary|theres something about mary
-Father of the Bride
-Sister Act
-The Bodyguard|bodyguard
-Edward Scissorhands
-The Nightmare Before Christmas|nightmare before christmas
-Batman Returns
-Batman Forever
-Wayne's World|waynes world
-Tommy Boy
-Austin Powers|austin powers international man of mystery
-Dazed and Confused
-Clerks
-Reservoir Dogs
-The Usual Suspects|usual suspects
-Fargo
-Trainspotting
-Boogie Nights
-American Beauty
+American Pie
 The Truman Show|truman show
-Groundhog Day
-Hook
-Free Willy
-Babe
-Beethoven
-Homeward Bound|homeward bound: the incredible journey
-Mulan
-Pocahontas
-Hercules
-Tarzan
-A Bug's Life|bugs life
-Toy Story 2
-The Santa Clause|santa clause
-Jingle All the Way
+GoldenEye|goldeneye
+American Beauty
+Fargo
+The Usual Suspects|usual suspects
 Home Alone 2|home alone 2 lost in new york
-The Parent Trap|parent trap
-Matilda
-Casper
-The Addams Family|addams family
-Teenage Mutant Ninja Turtles
-Kindergarten Cop
-Total Recall
-Point Break
-Dances with Wolves
-The Hunt for Red October|hunt for red october
-Unforgiven
-Tombstone
-The Blair Witch Project|blair witch project
+Aladdin
+Trainspotting
+Batman Forever
+A League of Their Own|league of their own
+Men in Black
+Jerry Maguire
 The Mummy|mummy
-Star Wars: The Phantom Menace|phantom menace|episode 1|star wars: episode i – the phantom menace
+Boogie Nights
+Armageddon
 The Green Mile|green mile
-Office Space
-Rushmore
-Election
+Dazed and Confused
+The Blair Witch Project|blair witch project
+Twister
+The Nightmare Before Christmas|nightmare before christmas
+Austin Powers|austin powers international man of mystery
+Tombstone
+Matilda
+Clueless
+Mission: Impossible|mission impossible
+Dumb and Dumber
+The Rock|rock
+Star Wars: The Phantom Menace|phantom menace|episode 1|star wars: episode i – the phantom menace
+Mulan
+Reservoir Dogs
+The Parent Trap|parent trap
+The Mask|mask
+Speed
+The Sandlot|sandlot
+Apollo 13
+Batman Returns
 Cruel Intentions
-Never Been Kissed
-Can't Hardly Wait|cant hardly wait
-Varsity Blues
-Friday
-Boyz n the Hood
-Menace II Society
-White Men Can't Jump|white men cant jump
-Blade
-Back to the Future Part III|back to the future 3
-Misery
-Awakenings
-The Godfather Part III|godfather 3|the godfather part 3
-Dick Tracy
-Days of Thunder
-Another 48 Hrs.|another 48 hours
-Presumed Innocent
-Flatliners
-Arachnophobia
-Tremors
-Gremlins 2: The New Batch|gremlins 2
-RoboCop 2|robocop 2
-Predator 2
-Rocky V|rocky 5
-Problem Child
-Look Who's Talking Too|look whos talking too
-Three Men and a Little Lady
-Bird on a Wire
-Joe Versus the Volcano
-The Rescuers Down Under|rescuers down under
-DuckTales the Movie|ducktales the movie
-Jetsons: The Movie|jetsons the movie
-The Witches|witches
-The NeverEnding Story II|neverending story 2
-House Party
-Cry-Baby|cry baby
-Pump Up the Volume
-Miller's Crossing|millers crossing
-Wild at Heart
-Jacob's Ladder|jacobs ladder
-Darkman
-Child's Play 2|childs play 2
-Hard to Kill
-Marked for Death
-Lionheart
-Air America
-Navy SEALs|navy seals
-Young Guns II|young guns 2
-Quigley Down Under
-The Freshman|freshman
-My Blue Heaven
-Postcards from the Edge
-Reversal of Fortune
-The Grifters|grifters
-Internal Affairs
-Pacific Heights
-Mermaids
-Green Card
-Men at Work
-Ernest Goes to Jail
-Mo' Better Blues|mo better blues
-King of New York
-State of Grace
-Nikita|la femme nikita
-Cyrano de Bergerac
-Europa Europa
-Robin Hood: Prince of Thieves|prince of thieves
-City Slickers
-JFK
+Space Jam
+The Hunt for Red October|hunt for red october
+Hook
+The Fugitive|fugitive
+Edward Scissorhands
+Point Break
 Cape Fear
-Backdraft
+Ghost
+Total Recall
+Notting Hill
+A Bug's Life|bugs life
+Hercules
+Unforgiven
+The Godfather Part III|godfather 3|the godfather part 3
+Con Air
+Toy Story 2
+Philadelphia
+Groundhog Day
+The Bodyguard|bodyguard
+You've Got Mail|youve got mail
+Dances with Wolves
+Ace Ventura: Pet Detective|ace ventura
+Office Space
+Sleepless in Seattle
+Face/Off|face off
 Thelma & Louise|thelma and louise
-Sleeping with the Enemy
-Hot Shots!|hot shots
-The Naked Gun 2½: The Smell of Fear|naked gun 2 1/2|naked gun 2
-What About Bob?|what about bob
-My Girl
+Tarzan
+Misery
+Boyz n the Hood
+Babe
+Rudy
+Hocus Pocus
+Pocahontas
+There's Something About Mary|theres something about mary
 Fried Green Tomatoes
-The Prince of Tides|prince of tides
-Bugsy
-Star Trek VI: The Undiscovered Country|the undiscovered country
-The Rocketeer|rocketeer
-Teenage Mutant Ninja Turtles II: The Secret of the Ooze|secret of the ooze
-Bill & Ted's Bogus Journey|bill and ted's bogus journey|bogus journey
-Don't Tell Mom the Babysitter's Dead|dont tell mom the babysitters dead
-Drop Dead Fred
-Soapdish
-Doc Hollywood
-Dutch
-Curly Sue
-Only the Lonely
-Career Opportunities
-Problem Child 2
-Ernest Scared Stupid
-An American Tail: Fievel Goes West|fievel goes west
-Rock-a-Doodle|rock a doodle
-The Doors|doors
-The Commitments|commitments
-New Jack City
-Jungle Fever
-The Five Heartbeats|five heartbeats
-House Party 2
-Ricochet
-The Last Boy Scout|last boy scout
-Out for Justice
-Double Impact
-Showdown in Little Tokyo
-Stone Cold
-Harley Davidson and the Marlboro Man
-Hudson Hawk
-The Fisher King|fisher king
-Barton Fink
-My Own Private Idaho
-Slacker
-Dead Again
-Defending Your Life
-L.A. Story|la story
-Regarding Henry
-Dying Young
-Frankie and Johnny
-Grand Canyon
-Rush
-Shattered
-Child's Play 3
-Freddy's Dead: The Final Nightmare|freddys dead
-The People Under the Stairs|people under the stairs
-Delicatessen
-Raise the Red Lantern
-Lethal Weapon 3
+My Best Friend's Wedding|my best friends wedding
+She's All That|shes all that
+Friday
+Days of Thunder
+Awakenings
+Jacob's Ladder|jacobs ladder
+Father of the Bride
+Tremors
+Happy Gilmore
+Blade
+Liar Liar
+Wayne's World|waynes world
+Wild at Heart
+Free Willy
+Kindergarten Cop
 Basic Instinct
-The Last of the Mohicans|last of the mohicans
-My Cousin Vinny
-Scent of a Woman
-Malcolm X
+My Girl
+Casper
+Bad Boys
+Sister Act
+Sleeping with the Enemy
 Bram Stoker's Dracula|dracula
-Patriot Games
-Under Siege
-The Hand That Rocks the Cradle|hand that rocks the cradle
-Single White Female
+The Waterboy|waterboy
+Rocky V|rocky 5
 Death Becomes Her
-Honey, I Blew Up the Kid|honey i blew up the kid
-The Muppet Christmas Carol|muppet christmas carol
-Encino Man
-Buffy the Vampire Slayer
-Candyman
-Alien 3|alien³
-Universal Soldier
-Passenger 57
-Far and Away
-Housesitter
-Boomerang
-The Distinguished Gentleman
-Mo' Money|mo money
-Juice
-Deep Cover
-Singles
-Newsies
-FernGully: The Last Rainforest|ferngully
-Tom and Jerry: The Movie|tom and jerry the movie
-Ladybugs
-3 Ninjas|three ninjas
-Kuffs
-Captain Ron
-Medicine Man
-Sneakers
-The Player|player
-Glengarry Glen Ross
-Howards End
-The Crying Game|crying game
-Chaplin
-Hoffa
-A River Runs Through It|river runs through it
-Of Mice and Men
-Lorenzo's Oil|lorenzos oil
-Forever Young
-Mr. Saturday Night
-Toys
-Stop! Or My Mom Will Shoot|stop or my mom will shoot
-Army of Darkness
-Braindead|dead alive
-El Mariachi
-Strictly Ballroom
-Hard Boiled
-The Firm|firm
+Cool Runnings
+The Addams Family|addams family
+Clerks
+Dick Tracy
+My Cousin Vinny
 Indecent Proposal
-Cliffhanger
-In the Line of Fire
-The Pelican Brief|pelican brief
-Rookie of the Year
-The Lion King II: Simba's Pride|simbas pride|lion king 2
-Home Alone 3
-Demolition Man
-Last Action Hero
-Addams Family Values
-Wayne's World 2|waynes world 2
-Sister Act 2: Back in the Habit|sister act 2
-Dennis the Menace
-Beethoven's 2nd|beethovens 2nd
-The Three Musketeers|three musketeers
-Robin Hood: Men in Tights|men in tights
-Hot Shots! Part Deux|hot shots part deux
-Scream 2
-Coneheads
-So I Married an Axe Murderer
-Dave
-Grumpy Old Men
-The Mask of Zorro|mask of zorro
-The Beverly Hillbillies|beverly hillbillies
-Super Mario Bros.|super mario bros
-Teenage Mutant Ninja Turtles III|tmnt 3
-Poetic Justice
-What's Love Got to Do with It|whats love got to do with it
+The Last of the Mohicans|last of the mohicans
 A Bronx Tale|bronx tale
-Carlito's Way|carlitos way
+The Mighty Ducks|mighty ducks
+Homeward Bound|homeward bound: the incredible journey
+Die Hard 2|die hard with a vengeance
 True Romance
-Falling Down
-Rising Sun
-Speed 2: Cruise Control|speed 2
-Sliver
-Malice
-Striking Distance
-Hard Target
-Nowhere to Run
-Sniper
-Judgment Night
-Seven Years in Tibet
-The Good Son|good son
-The Secret Garden|secret garden
-Ghost in the Shell
-Searching for Bobby Fischer
-The Joy Luck Club|joy luck club
-The Age of Innocence|age of innocence
-Father of the Bride Part II|father of the bride 2
-The Remains of the Day|remains of the day
-The Piano|piano
-In the Name of the Father
-Shadowlands
-What's Eating Gilbert Grape|whats eating gilbert grape
-Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
-This Boy's Life|this boys life
-Benny & Joon|benny and joon
-Untamed Heart
-Mad Dog and Glory
-Short Cuts
-Six Degrees of Separation
-Much Ado About Nothing
-Free Willy 2
-Like Water for Chocolate
-Homeward Bound II: Lost in San Francisco|homeward bound 2
-Farewell My Concubine
-Pocahontas II
-Three Colors: Blue|blue
-Cronos
-Leprechaun
-Jason Goes to Hell: The Final Friday|jason goes to hell
-Body of Evidence
-Boxing Helena
-CB4
-Who's the Man?|whos the man
-Loaded Weapon 1|national lampoon's loaded weapon 1
-Fatal Instinct
-Airborne
-Surf Ninjas
-The Meteor Man|meteor man
-Once Upon a Forest
-We're Back! A Dinosaur's Story|were back a dinosaurs story
-Batman: Mask of the Phantasm|mask of the phantasm
-True Lies
+Scent of a Woman
+JFK
+Robin Hood: Prince of Thieves|prince of thieves
+Alien 3|alien³
+Billy Madison
+The Hand That Rocks the Cradle|hand that rocks the cradle
+Rushmore
+Teenage Mutant Ninja Turtles
+King of New York
+Flatliners
+The Rescuers Down Under|rescuers down under
+Back to the Future Part III|back to the future 3
 Interview with the Vampire
-Clear and Present Danger
-The Flintstones|flintstones
-Stargate
-Legends of the Fall
-Maverick
-The Client|client
-Four Weddings and a Funeral
-Natural Born Killers
-The Crow|crow
-Reality Bites
-Little Women
-The Little Rascals|little rascals
-Angels in the Outfield
-Little Giants
-D2: The Mighty Ducks|d2|mighty ducks 2
-Major League II|major league 2
-Blue Chips
-Above the Rim
-Hoop Dreams
-The Air Up There|air up there
-Richie Rich
-Blank Check
-House Party 3
-Baby's Day Out|babys day out
-The Pagemaster|pagemaster
-Thumbelina
-The Swan Princess|swan princess
-Miracle on 34th Street
-The Jungle Book|rudyard kipling's the jungle book
-Lassie
-Black Beauty
-Andre
-Timecop
-Street Fighter
-Double Dragon
-The Shadow|shadow
-Star Trek Generations|generations
-Wes Craven's New Nightmare|new nightmare
-Mary Shelley's Frankenstein|frankenstein
-Wolf
-In the Mouth of Madness
-Ed Wood
-Quiz Show
-Nobody's Fool|nobodys fool
-City Slickers II|city slickers 2
-The Madness of King George|madness of king george
-Heavenly Creatures
+Varsity Blues
+The Last Boy Scout|last boy scout
+Army of Darkness
+The Firm|firm
+Falling Down
+What's Eating Gilbert Grape|whats eating gilbert grape
 Leon: The Professional|léon: the professional|the professional|leon
-Chungking Express
-Il Postino
-Three Colors: Red|red
-Eat Drink Man Woman
-The Adventures of Priscilla, Queen of the Desert|priscilla queen of the desert
-Muriel's Wedding|muriels wedding
-Once Were Warriors
-Bullets over Broadway
-The Hudsucker Proxy|hudsucker proxy
-Serial Mom
-Airheads
-PCU
-Threesome
-With Honors
-The Paper|paper
-Disclosure
-The River Wild|river wild
-Blown Away
-The Specialist|specialist
-On Deadly Ground
-Drop Zone
-Terminal Velocity
-Beverly Hills Cop III|beverly hills cop 3
-Naked Gun 33⅓: The Final Insult|naked gun 33 1/3
-Junior
-North
-It Could Happen to You
-When a Man Loves a Woman
-Only You
-I.Q.|iq
-Speechless
-Corrina, Corrina
-Renaissance Man
-In the Army Now
-Cabin Boy
-The Chase|chase
-Jason's Lyric|jasons lyric
-Crooklyn
-Fresh
-Sugar Hill
-A Low Down Dirty Shame|low down dirty shame
+Glengarry Glen Ross
+Menace II Society
+Miller's Crossing|millers crossing
+Predator 2
+Beethoven
+Patriot Games
+My Own Private Idaho
+Presumed Innocent
+The Crow|crow
+The Fisher King|fisher king
+The Pelican Brief|pelican brief
 Casino
-Waterworld
-Mortal Kombat
-Ace Ventura: When Nature Calls|when nature calls|ace ventura 2
-Crimson Tide
-Outbreak
+Demolition Man
+Can't Hardly Wait|cant hardly wait
+Legends of the Fall
+Encino Man
+The Rocketeer|rocketeer
+Carlito's Way|carlitos way
+Malcolm X
+The Age of Innocence|age of innocence
+Cliffhanger
+The Mask of Zorro|mask of zorro
+A River Runs Through It|river runs through it
+The Witches|witches
+Super Mario Bros.|super mario bros
+Clear and Present Danger
+Under Siege
+State of Grace
+Candyman
+The Crying Game|crying game
+Barton Fink
+Stargate
+FernGully: The Last Rainforest|ferngully
+True Lies
+Chaplin
+Tommy Boy
+Robin Hood: Men in Tights|men in tights
+The Commitments|commitments
+Scream 2
+In the Name of the Father
 Twelve Monkeys|12 monkeys
-Dangerous Minds
-Mr. Holland's Opus|mr hollands opus
-While You Were Sleeping
-The American President|american president
-Sense and Sensibility
-Leaving Las Vegas
-Dead Man Walking
-The Bridges of Madison County|bridges of madison county
-Waiting to Exhale
-Get Shorty
-Desperado
-Congo
-Species
-Judge Dredd
-Johnny Mnemonic
-Hackers
-The Net|net
-Virtuosity
-Strange Days
-Under Siege 2: Dark Territory|under siege 2
-Money Train
-Assassins
-Sudden Death
-Fair Game
-Nick of Time
-Copycat
-Kiss of Death
-The Quick and the Dead|quick and the dead
-Rob Roy
-First Knight
-Cutthroat Island
-Showgirls
-Mallrats
+Ghost in the Shell
+Darkman
+Backdraft
 Kids
-The Basketball Diaries|basketball diaries
-Before Sunrise
-Empire Records
-Now and Then
-The Baby-Sitters Club|babysitters club
-A Little Princess|little princess
-The Indian in the Cupboard|indian in the cupboard
-A Goofy Movie|goofy movie
-Balto
-The Pebble and the Penguin
-Mighty Morphin Power Rangers: The Movie|power rangers the movie
-Man of the House
-Heavyweights
-The Big Green|big green
-Houseguest
-Major Payne
-Nine Months
-Grumpier Old Men
-Sabrina
-Forget Paris
-French Kiss
-To Wong Foo, Thanks for Everything! Julie Newmar|to wong foo
-The Brady Bunch Movie|brady bunch movie
-Higher Learning
-Dead Presidents
-Clockers
-Devil in a Blue Dress
-Panther
-Tales from the Hood
-Vampire in Brooklyn
-Don't Be a Menace to South Central While Drinking Your Juice in the Hood|dont be a menace
-Four Rooms
-Smoke
-Nixon
-Richard III
-Othello
-La Haine
-The City of Lost Children
-The Nutty Professor|nutty professor
-Ransom
-101 Dalmatians
-The Birdcage|birdcage
+Star Trek VI: The Undiscovered Country|the undiscovered country
+Natural Born Killers
+Waterworld
+The Doors|doors
+Postcards from the Edge
+In the Line of Fire
+Four Weddings and a Funeral
+Bugsy
+Single White Female
 A Time to Kill|time to kill
-The First Wives Club|first wives club
-Eraser
-The Hunchback of Notre Dame|hunchback of notre dame
-Star Trek: First Contact|first contact
-The English Patient|english patient
-Romeo + Juliet|romeo and juliet
-Sling Blade
-Swingers
-Kingpin
-The Cable Guy|cable guy
-Mars Attacks!|mars attacks
-Harriet the Spy
-James and the Giant Peach
-Muppet Treasure Island
-D3: The Mighty Ducks|d3|mighty ducks 3
-The Craft|craft
-From Dusk till Dawn
-Broken Arrow
-Executive Decision
-Daylight
-The Long Kiss Goodnight|long kiss goodnight
-Chain Reaction
-The Glimmer Man
-Maximum Risk
-The Quest|quest
-Escape from L.A.|escape from la
-The Phantom|phantom
-Barb Wire
-The Island of Dr. Moreau|island of dr moreau
-Dragonheart
-The Frighteners|frighteners
-Phenomenon
-Michael
-The Preacher's Wife|preachers wife
-Set It Off
-A Thin Line Between Love and Hate|thin line between love and hate
-The Great White Hype
-Eddie
-Celtic Pride
-Sunset Park
-Tin Cup
-The Fan|fan
+Election
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
+The Little Rascals|little rascals
+Cry-Baby|cry baby
 Primal Fear
+The Good Son|good son
+Chungking Express
+The Piano|piano
+Rookie of the Year
+The Flintstones|flintstones
+The Remains of the Day|remains of the day
+Striking Distance
 Sleepers
-Courage Under Fire
-The Ghost and the Darkness|ghost and the darkness
-Striptease
-Up Close & Personal|up close and personal
-One Fine Day
-The Mirror Has Two Faces|mirror has two faces
-The Truth About Cats & Dogs|the truth about cats and dogs
-Emma
-That Thing You Do!|that thing you do
-Evita
-Shine
-Secrets & Lies|secrets and lies
-Breaking the Waves
-The People vs. Larry Flynt|people vs larry flynt
-Lone Star
-Bound
-Bottle Rocket
-Welcome to the Dollhouse
-Flirting with Disaster
-Waiting for Guffman
-Beavis and Butt-Head Do America|beavis and butthead do america
-Black Sheep
-Bio-Dome|bio dome
-Down Periscope
-Spy Hard
-Dunston Checks In
-Ed
-Flipper
-Fly Away Home
-Jack
-Mr. Wrong
-Multiplicity
-Sgt. Bilko|sgt bilko
-The Stupids
-Thinner
-Hellraiser: Bloodline
-The Crow: City of Angels
-The Lost World: Jurassic Park|the lost world|jurassic park 2
-Air Force One
-As Good as It Gets
+White Men Can't Jump|white men cant jump
+New Jack City
+Last Action Hero
+The Client|client
+Mermaids
+Nikita|la femme nikita
+Street Fighter
+Seven Years in Tibet
+Before Sunrise
+Jingle All the Way
+Crimson Tide
+Addams Family Values
+Home Alone 3
+Romeo + Juliet|romeo and juliet
+Arachnophobia
+Newsies
+Gremlins 2: The New Batch|gremlins 2
+Sense and Sensibility
+RoboCop 2|robocop 2
+Jungle Fever
+Showgirls
 The Fifth Element|fifth element
-Anastasia
-George of the Jungle
-Flubber
-Batman & Robin|batman and robin
-Tomorrow Never Dies
-Starship Troopers
-Contact
-L.A. Confidential|la confidential
-Jackie Brown
-The Full Monty|full monty
-I Know What You Did Last Summer
-Selena
-Soul Food
-Love Jones
-Eve's Bayou|eves bayou
-Amistad
-Donnie Brasco
+Heavenly Creatures
+The Hunchback of Notre Dame|hunchback of notre dame
+Never Been Kissed
+An American Tail: Fievel Goes West|fievel goes west
+Career Opportunities
+Muriel's Wedding|muriels wedding
+Sister Act 2: Back in the Habit|sister act 2
 The Devil's Advocate|devils advocate
-The Game|game
-Conspiracy Theory
-Cop Land
-Kiss the Girls
-The Jackal|jackal
-The Peacemaker|peacemaker
-Dante's Peak|dantes peak
-Volcano
-Anaconda
-Spawn
-Steel
-Alien Resurrection|alien: resurrection
+In the Mouth of Madness
+From Dusk till Dawn
+The Lion King II: Simba's Pride|simbas pride|lion king 2
+Leaving Las Vegas
+Starship Troopers
+Howards End
+Ed Wood
+City Slickers
+Child's Play 2|childs play 2
+Universal Soldier
+Farewell My Concubine
+Poetic Justice
+Mortal Kombat
+Far and Away
+El Mariachi
+While You Were Sleeping
+Waiting to Exhale
+Buffy the Vampire Slayer
+Anastasia
 Event Horizon
-Gattaca
-Mimic
-The Relic|relic
-Wishmaster
-Kundun
-The Postman|postman
-G.I. Jane|gi jane
-In & Out|in and out
-Grosse Pointe Blank
-Chasing Amy
-The Ice Storm|ice storm
-The Sweet Hereafter|sweet hereafter
-Life Is Beautiful|la vita è bella
+Dying Young
+Desperado
+Contact
+What About Bob?|what about bob
+Problem Child
+Mars Attacks!|mars attacks
+To Wong Foo, Thanks for Everything! Julie Newmar|to wong foo
+The Santa Clause|santa clause
+The Lost World: Jurassic Park|the lost world|jurassic park 2
+The Bridges of Madison County|bridges of madison county
+The English Patient|english patient
+Batman & Robin|batman and robin
+Coneheads
+Braindead|dead alive
+Hot Shots!|hot shots
+L.A. Confidential|la confidential
+The Prince of Tides|prince of tides
+Sneakers
+Juice
+Lorenzo's Oil|lorenzos oil
+The Craft|craft
+Frankie and Johnny
 Princess Mononoke
-Bean
-Romy and Michele's High School Reunion|romy and michele
-Picture Perfect
-Fools Rush In
-Private Parts
-Vegas Vacation
-Nothing to Lose
-Money Talks
-Booty Call
-B.A.P.S.|baps
-How to Be a Player
-Hoodlum
-Rosewood
-Good Burger
-Air Bud
-The Borrowers|borrowers
-Cats Don't Dance|cats dont dance
-Mouse Hunt|mousehunt
-Jungle 2 Jungle
-RocketMan|rocket man
-That Darn Cat
-Leave It to Beaver
-Wild America
-Fairy Tale: A True Story
-Turbo: A Power Rangers Movie
-McHale's Navy|mchales navy
-Mr. Magoo|mr magoo
-Father's Day|fathers day
-Out to Sea
-'Til There Was You
-Addicted to Love
-The Saint|saint
-Absolute Power
-Murder at 1600
-Breakdown
-Fire Down Below
-Double Team
-Most Wanted
-Metro
-Red Corner
-U Turn
-The Rainmaker|rainmaker
-Wag the Dog
-Deconstructing Harry
-Mrs. Brown
-The Wings of the Dove
+The Birdcage|birdcage
+The Three Musketeers|three musketeers
+Grumpy Old Men
+Hard Boiled
+The Basketball Diaries|basketball diaries
+101 Dalmatians
+Dennis the Menace
+The Player|player
+Drop Dead Fred
+Boomerang
+Toys
 Deep Impact
-Godzilla
-Rush Hour
-Lethal Weapon 4
-Enemy of the State
-Shakespeare in Love
-The Wedding Singer|wedding singer
-Patch Adams
-Dr. Dolittle|doctor dolittle
-Antz
-The Prince of Egypt|prince of egypt
-The Rugrats Movie|rugrats movie
-Small Soldiers
-Lost in Space
-The X-Files|the x-files: fight the future|x-files movie
-Star Trek: Insurrection|insurrection
-The Negotiator|negotiator
-Ronin
-Out of Sight
-Snake Eyes
-The Siege|siege
-U.S. Marshals|us marshals
-Mercury Rising
-The Replacement Killers
-The Big Hit
-Hard Rain
-Six Days, Seven Nights|six days seven nights
-City of Angels
-Meet Joe Black
-Stepmom
-Hope Floats
-How Stella Got Her Groove Back
-Ever After
+Donnie Brasco
+Reversal of Fortune
+Jackie Brown
+Hard Target
+This Boy's Life|this boys life
+Hackers
+Tomorrow Never Dies
+Young Guns II|young guns 2
+Outbreak
+The Quick and the Dead|quick and the dead
+Internal Affairs
+Lionheart
+The Game|game
+Sabrina
+Sling Blade
+Speed 2: Cruise Control|speed 2
+The Adventures of Priscilla, Queen of the Desert|priscilla queen of the desert
+Gattaca
+A Goofy Movie|goofy movie
+Richie Rich
+Batman: Mask of the Phantasm|mask of the phantasm
+Life Is Beautiful|la vita è bella
+Strange Days
+The NeverEnding Story II|neverending story 2
+Don't Tell Mom the Babysitter's Dead|dont tell mom the babysitters dead
+Singles
+Of Mice and Men
+My Blue Heaven
 Practical Magic
-Sliding Doors
-The Horse Whisperer|horse whisperer
-Great Expectations
-Pleasantville
+Slacker
+Honey, I Blew Up the Kid|honey i blew up the kid
+Joe Versus the Volcano
+Star Trek Generations|generations
+Quigley Down Under
+The Swan Princess|swan princess
+Angels in the Outfield
+The People Under the Stairs|people under the stairs
+The Prince of Egypt|prince of egypt
+Teenage Mutant Ninja Turtles II: The Secret of the Ooze|secret of the ooze
+Pacific Heights
+Child's Play 3
+La Haine
+Reality Bites
+As Good as It Gets
+Freddy's Dead: The Final Nightmare|freddys dead
+The Secret Garden|secret garden
+Bound
+I Know What You Did Last Summer
+Species
+The Cable Guy|cable guy
 American History X
-Fear and Loathing in Las Vegas
-The Thin Red Line|thin red line
-Elizabeth
-Gods and Monsters
-A Simple Plan|simple plan
-Rounders
-He Got Game
-Bulworth
-Primary Colors
-A Civil Action|civil action
-The Faculty|faculty
-Urban Legend
-Halloween H20: 20 Years Later|halloween h20|h20
-I Still Know What You Did Last Summer
-Bride of Chucky
-Disturbing Behavior
-Dark City
-Sphere
-Deep Rising
-Species II
-Soldier
-Half Baked
-BASEketball|baseketball
-Dirty Work
-A Night at the Roxbury|night at the roxbury
-The Odd Couple II
-Mafia!|jane austen's mafia
-Wrongfully Accused
-Major League: Back to the Minors
-The Players Club|players club
-Belly
-I Got the Hook-Up|i got the hook up
-Woo
-Why Do Fools Fall in Love
-Down in the Delta
-Beloved
-Paulie
-Madeline
-Babe: Pig in the City|babe 2
-Mighty Joe Young
-Jack Frost
-I'll Be Home for Christmas|ill be home for christmas
-Simon Birch
-Wide Awake
-Quest for Camelot
-Run Lola Run
-Lock, Stock and Two Smoking Barrels|lock stock and two smoking barrels
-Central Station
-The Celebration|festen
-Pi|π
-Buffalo '66|buffalo 66
-Happiness
-The Opposite of Sex
-Velvet Goldmine
-SLC Punk!|slc punk
-Big Daddy
-Runaway Bride
-Galaxy Quest
-The Iron Giant|iron giant
-South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
-Stuart Little
-Inspector Gadget
-Wild Wild West
-The World Is Not Enough
-Sleepy Hollow
-The Talented Mr. Ripley|talented mr ripley
 Eyes Wide Shut
-Magnolia
-Being John Malkovich
-Three Kings
-The Insider|insider
-The Cider House Rules|cider house rules
-Girl, Interrupted|girl interrupted
-Boys Don't Cry|boys dont cry
-Any Given Sunday
-The Hurricane|hurricane
-For Love of the Game
-October Sky
+Boxing Helena
+Doc Hollywood
+Cutthroat Island
+Rock-a-Doodle|rock a doodle
+The Rainmaker|rainmaker
+Don't Be a Menace to South Central While Drinking Your Juice in the Hood|dont be a menace
+Strictly Ballroom
+Air Force One
+The Nutty Professor|nutty professor
+The Grifters|grifters
+Meet Joe Black
+What's Love Got to Do with It|whats love got to do with it
+Get Shorty
+Swingers
+Alien Resurrection|alien: resurrection
+Sliver
+Hudson Hawk
+Anaconda
+Congo
+Welcome to the Dollhouse
+Ransom
+Dangerous Minds
+Rush Hour
+House Party
+Dave
+Lethal Weapon 3
+The Brady Bunch Movie|brady bunch movie
+James and the Giant Peach
+Three Men and a Little Lady
+Passenger 57
 Double Jeopardy
-The Bone Collector|bone collector
-Entrapment
-The Thomas Crown Affair|thomas crown affair
-Payback
-The General's Daughter|generals daughter
-Arlington Road
-8mm|eight millimeter
-Stigmata
-End of Days
-The Haunting|haunting
-House on Haunted Hill
-Stir of Echoes
-Lake Placid
-Deep Blue Sea
-The 13th Warrior|13th warrior
-Bicentennial Man
-Blast from the Past
-Analyze This
-Bowfinger
-EDtv|ed tv
-Life
-Blue Streak
-The Best Man|best man
-The Wood|wood
-In Too Deep
-Deuce Bigalow: Male Gigolo|deuce bigalow
-Mystery Men
+Much Ado About Nothing
+Bill & Ted's Bogus Journey|bill and ted's bogus journey|bogus journey
+So I Married an Axe Murderer
+The Talented Mr. Ripley|talented mr ripley
+Little Women
+Mary Shelley's Frankenstein|frankenstein
+The Muppet Christmas Carol|muppet christmas carol
+3 Ninjas|three ninjas
+Wolf
+Dead Man Walking
+Tom and Jerry: The Movie|tom and jerry the movie
+A Little Princess|little princess
+Maverick
+The Jungle Book|rudyard kipling's the jungle book
+The Pagemaster|pagemaster
+We're Back! A Dinosaur's Story|were back a dinosaurs story
+Regarding Henry
+Stop! Or My Mom Will Shoot|stop or my mom will shoot
+The American President|american president
+Amistad
+Balto
+Escape from L.A.|escape from la
+Hard to Kill
+Fear and Loathing in Las Vegas
+City of Angels
+The Naked Gun 2½: The Smell of Fear|naked gun 2 1/2|naked gun 2
+Pump Up the Volume
+The Thin Red Line|thin red line
+Johnny Mnemonic
+That Thing You Do!|that thing you do
+The Frighteners|frighteners
+Sleepy Hollow
+Empire Records
+Look Who's Talking Too|look whos talking too
+Double Impact
+Short Cuts
+Magnolia
+Mo' Better Blues|mo better blues
+Star Trek: First Contact|first contact
+Another 48 Hrs.|another 48 hours
+Judge Dredd
+Bird on a Wire
+Enemy of the State
+The Freshman|freshman
+Jason Goes to Hell: The Final Friday|jason goes to hell
+DuckTales the Movie|ducktales the movie
+Baby's Day Out|babys day out
+Green Card
+The Hudsucker Proxy|hudsucker proxy
+Godzilla
+Curly Sue
+Defending Your Life
+The Joy Luck Club|joy luck club
+Jetsons: The Movie|jetsons the movie
+When a Man Loves a Woman
+Disclosure
+The Island of Dr. Moreau|island of dr moreau
+Now and Then
+With Honors
+The World Is Not Enough
+Forever Young
+Cronos
+Searching for Bobby Fischer
+Major Payne
+Navy SEALs|navy seals
+Leprechaun
 Dogma
-Detroit Rock City
+The Jackal|jackal
+The Thomas Crown Affair|thomas crown affair
+Wes Craven's New Nightmare|new nightmare
+Cop Land
+Dragonheart
+The Faculty|faculty
+Shadowlands
+Air America
+North
+Stepmom
+Dead Again
+Dark City
+The River Wild|river wild
+Being John Malkovich
+Thumbelina
+Hoffa
+Raise the Red Lantern
+The Long Kiss Goodnight|long kiss goodnight
+Ace Ventura: When Nature Calls|when nature calls|ace ventura 2
+Showdown in Little Tokyo
+The First Wives Club|first wives club
+Rush
+Marked for Death
+Girl, Interrupted|girl interrupted
+Junior
+George of the Jungle
+Untamed Heart
+Soapdish
+Six Degrees of Separation
+Under Siege 2: Dark Territory|under siege 2
+Quiz Show
+Naked Gun 33⅓: The Final Insult|naked gun 33 1/3
+The Indian in the Cupboard|indian in the cupboard
+L.A. Story|la story
+Harley Davidson and the Marlboro Man
+Shakespeare in Love
+Wayne's World 2|waynes world 2
+Mallrats
+Happiness
+Dante's Peak|dantes peak
+Antz
+Phenomenon
+Spawn
+Out for Justice
+Father of the Bride Part II|father of the bride 2
+Ernest Scared Stupid
+Miracle on 34th Street
+Blank Check
+Lock, Stock and Two Smoking Barrels|lock stock and two smoking barrels
+D2: The Mighty Ducks|d2|mighty ducks 2
+Broken Arrow
+The Iron Giant|iron giant
+Deep Cover
+Benny & Joon|benny and joon
+Romy and Michele's High School Reunion|romy and michele
+Patch Adams
+Only the Lonely
+Malice
+Problem Child 2
+Loaded Weapon 1|national lampoon's loaded weapon 1
+Kundun
+Ricochet
+Europa Europa
+The Five Heartbeats|five heartbeats
+Kiss the Girls
+First Knight
+The X-Files|the x-files: fight the future|x-files movie
+The Beverly Hillbillies|beverly hillbillies
+G.I. Jane|gi jane
+Only You
+Delicatessen
+Mimic
+Serial Mom
+Stuart Little
+Breaking the Waves
+Corrina, Corrina
+Flubber
+Three Colors: Blue|blue
+Captain Ron
+Bean
+Dead Presidents
+Hoop Dreams
+Small Soldiers
+Little Giants
+Ernest Goes to Jail
+The Distinguished Gentleman
+Teenage Mutant Ninja Turtles III|tmnt 3
+Rising Sun
+The Ghost and the Darkness|ghost and the darkness
+Airheads
+Men at Work
+Timecop
+Galaxy Quest
+Hot Shots! Part Deux|hot shots part deux
+Elizabeth
+Once Were Warriors
+Jack
+It Could Happen to You
+Bottle Rocket
+Pocahontas II
+Mighty Morphin Power Rangers: The Movie|power rangers the movie
+Eraser
+Sliding Doors
+The Full Monty|full monty
+Mr. Holland's Opus|mr hollands opus
+The Insider|insider
 Drop Dead Gorgeous
+Wishmaster
+The Shadow|shadow
 Jawbreaker
-Dick
-Superstar
-Go
-Teaching Mrs. Tingle
-Idle Hands
-The Rage: Carrie 2|carrie 2
-Baby Geniuses
-My Favorite Martian
-Dudley Do-Right|dudley do right
-Pokemon: The First Movie|pokémon: the first movie|pokemon the first movie
-Doug's 1st Movie|dougs first movie
-The King and I|king and i
-Muppets from Space
-The Adventures of Elmo in Grouchland|elmo in grouchland
-Fantasia 2000
-The Straight Story
-All About My Mother
+Cyrano de Bergerac
+Stone Cold
+Shattered
+Dutch
+Air Bud
+Free Willy 2
+Nixon
+Mo' Money|mo money
+Breakdown
+Evita
+Kingpin
+Bullets over Broadway
+Beethoven's 2nd|beethovens 2nd
+Chasing Amy
+The Postman|postman
+Like Water for Chocolate
+Hope Floats
+Tales from the Hood
+The Wedding Singer|wedding singer
+The Madness of King George|madness of king george
+Ronin
+Higher Learning
+Good Burger
+Big Daddy
+Grand Canyon
+A Simple Plan|simple plan
+Body of Evidence
+Executive Decision
+Ladybugs
+Beverly Hills Cop III|beverly hills cop 3
+Rob Roy
+Nowhere to Run
+Heavyweights
+Boys Don't Cry|boys dont cry
+Mouse Hunt|mousehunt
+Deep Blue Sea
+8mm|eight millimeter
+Judgment Night
+Striptease
+Selena
+Buffalo '66|buffalo 66
+Pleasantville
+The Ice Storm|ice storm
+Medicine Man
+Set It Off
+The 13th Warrior|13th warrior
+Nobody's Fool|nobodys fool
+Rounders
+U.S. Marshals|us marshals
+Out of Sight
+Wag the Dog
 The Boondock Saints|boondock saints
-The Limey|limey
-Bringing Out the Dead
-Summer of Sam
+Michael
+Down Periscope
+Bicentennial Man
+House Party 2
+The Specialist|specialist
+Four Rooms
+Housesitter
+Major League II|major league 2
+Snake Eyes
+Eat Drink Man Woman
+Sniper
+Father's Day|fathers day
+The Cider House Rules|cider house rules
+Lake Placid
+Blue Chips
+Assassins
+Thinner
+October Sky
+Homeward Bound II: Lost in San Francisco|homeward bound 2
+Once Upon a Forest
+Virtuosity
+Harriet the Spy
+Sphere
+Grosse Pointe Blank
+Muppet Treasure Island
+Renaissance Man
+Il Postino
+Runaway Bride
+Above the Rim
+In & Out|in and out
+Wild Wild West
+The People vs. Larry Flynt|people vs larry flynt
+Ever After
+Go
+Copycat
+The Straight Story
+Fresh
+The City of Lost Children
+Three Colors: Red|red
+Devil in a Blue Dress
+Grumpier Old Men
+Absolute Power
+The Siege|siege
+Kuffs
+Blast from the Past
+Three Kings
+Airborne
+Lost in Space
+The Phantom|phantom
+Dr. Dolittle|doctor dolittle
+Secrets & Lies|secrets and lies
+Bride of Chucky
+CB4
+Blown Away
+Mr. Saturday Night
+Pokemon: The First Movie|pokémon: the first movie|pokemon the first movie
+Hellraiser: Bloodline
+Conspiracy Theory
+Daylight
+Pi|π
+The Meteor Man|meteor man
+South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
+Money Train
+Volcano
+Payback
+Mystery Men
+The Net|net
+The Paper|paper
+The Haunting|haunting
+Double Dragon
+Lone Star
+Crooklyn
+Mad Dog and Glory
+Lethal Weapon 4
+The Horse Whisperer|horse whisperer
+Fly Away Home
+Shine
+Fools Rush In
+Fatal Instinct
+Eve's Bayou|eves bayou
+Courage Under Fire
+Vampire in Brooklyn
+The Fan|fan
+Surf Ninjas
+Nine Months
+Bio-Dome|bio dome
+On Deadly Ground
+Who's the Man?|whos the man
+Great Expectations
 Man on the Moon
-Cradle Will Rock
-Topsy-Turvy|topsy turvy
-Angela's Ashes|angelas ashes
-Anna and the King
-The Messenger: The Story of Joan of Arc|the messenger
-Mansfield Park
-An Ideal Husband|ideal husband
+Run Lola Run
+A Night at the Roxbury|night at the roxbury
+Black Beauty
+Sudden Death
+The Big Green|big green
+Clockers
+Vegas Vacation
+Inspector Gadget
+Bringing Out the Dead
+Richard III
+PCU
+The Negotiator|negotiator
+Any Given Sunday
+The Preacher's Wife|preachers wife
+SLC Punk!|slc punk
+Hoodlum
+Private Parts
+House Party 3
+Soldier
+Emma
+Beloved
+In the Army Now
+The Pebble and the Penguin
+Simon Birch
+I Still Know What You Did Last Summer
+Waiting for Guffman
+D3: The Mighty Ducks|d3|mighty ducks 3
+The Baby-Sitters Club|babysitters club
+Threesome
+The Hurricane|hurricane
+French Kiss
+Andre
+Halloween H20: 20 Years Later|halloween h20|h20
+House on Haunted Hill
+Beavis and Butt-Head Do America|beavis and butthead do america
+Mighty Joe Young
+Star Trek: Insurrection|insurrection
+The Mirror Has Two Faces|mirror has two faces
+Six Days, Seven Nights|six days seven nights
+Soul Food
+He Got Game
+Lassie
 Tea with Mussolini
-Music of the Heart
+The Bone Collector|bone collector
+The Air Up There|air up there
+A Low Down Dirty Shame|low down dirty shame
+The Peacemaker|peacemaker
+Nick of Time
+Deep Rising
+Jason's Lyric|jasons lyric
+Gods and Monsters
+Nothing to Lose
+End of Days
+Drop Zone
+Tin Cup
+Cabin Boy
+Money Talks
+City Slickers II|city slickers 2
+Life
+The Rugrats Movie|rugrats movie
+Chain Reaction
+The General's Daughter|generals daughter
+Primary Colors
+Kiss of Death
+Fantasia 2000
+Black Sheep
+Urban Legend
+Man of the House
+The Chase|chase
+Smoke
+Sugar Hill
+Terminal Velocity
+I.Q.|iq
+Quest for Camelot
+Babe: Pig in the City|babe 2
+Deuce Bigalow: Male Gigolo|deuce bigalow
+Dirty Work
+Jungle 2 Jungle
+The Relic|relic
+Speechless
+Multiplicity
+Arlington Road
+The Crow: City of Angels
+Cats Don't Dance|cats dont dance
+The Borrowers|borrowers
+Flirting with Disaster
+U Turn
+One Fine Day
+The Quest|quest
+Belly
+Entrapment
+Spy Hard
+Fair Game
+The Saint|saint
+Barb Wire
+Up Close & Personal|up close and personal
+Flipper
+Analyze This
+The Big Hit
+A Thin Line Between Love and Hate|thin line between love and hate
+Mercury Rising
+Panther
+Forget Paris
+Othello
+Maximum Risk
+The Glimmer Man
+The Celebration|festen
+Houseguest
+Bulworth
+Rosewood
+Dunston Checks In
+For Love of the Game
+The Stupids
+Deconstructing Harry
+The Best Man|best man
+Sgt. Bilko|sgt bilko
+The Truth About Cats & Dogs|the truth about cats and dogs
+Half Baked
+The Messenger: The Story of Joan of Arc|the messenger
+The Sweet Hereafter|sweet hereafter
+Velvet Goldmine
+Eddie
+Disturbing Behavior
+How Stella Got Her Groove Back
+Steel
+The Replacement Killers
+Love Jones
+BASEketball|baseketball
+Summer of Sam
+The Great White Hype
 Message in a Bottle
-Forces of Nature
-The Other Sister|other sister
-Three to Tango
-The Bachelor|bachelor
-Mickey Blue Eyes
-The Out-of-Towners|out of towners
-Random Hearts
-Instinct
+A Civil Action|civil action
+Jack Frost
+Blue Streak
+Paulie
+Turbo: A Power Rangers Movie
+Celtic Pride
+Hard Rain
+The Players Club|players club
+Wild America
+Mrs. Brown
+Why Do Fools Fall in Love
+RocketMan|rocket man
+Sunset Park
+B.A.P.S.|baps
+Wide Awake
+Bowfinger
+Ed
+All About My Mother
+Species II
+Idle Hands
+Detroit Rock City
+'Til There Was You
+Stigmata
+Mr. Wrong
+Leave It to Beaver
+Double Team
+Picture Perfect
+Stir of Echoes
+Madeline
+Mansfield Park
+Booty Call
+Dick
+Mr. Magoo|mr magoo
+The Rage: Carrie 2|carrie 2
+Fire Down Below
+The Wings of the Dove
+Fairy Tale: A True Story
+Angela's Ashes|angelas ashes
+Murder at 1600
+That Darn Cat
+Addicted to Love
 The Astronaut's Wife|astronauts wife
-Universal Soldier: The Return
-Chill Factor
+Out to Sea
+Red Corner
+How to Be a Player
+Most Wanted
+McHale's Navy|mchales navy
+Metro
+Topsy-Turvy|topsy turvy
+Major League: Back to the Minors
+Anna and the King
+The Odd Couple II
+Forces of Nature
+Muppets from Space
 Virus
+Wrongfully Accused
+EDtv|ed tv
+In Too Deep
+The Adventures of Elmo in Grouchland|elmo in grouchland
+The Wood|wood
+The Limey|limey
+The Opposite of Sex
+Central Station
+Music of the Heart
+Mafia!|jane austen's mafia
+I'll Be Home for Christmas|ill be home for christmas
+Superstar
+Woo
+I Got the Hook-Up|i got the hook up
+My Favorite Martian
+Baby Geniuses
+Down in the Delta
+Universal Soldier: The Return
+The King and I|king and i
+Dudley Do-Right|dudley do right
+Random Hearts
+Mickey Blue Eyes
+Teaching Mrs. Tingle
+Cradle Will Rock
 Wing Commander
+Doug's 1st Movie|dougs first movie
+Instinct
+The Other Sister|other sister
+An Ideal Husband|ideal husband
+The Bachelor|bachelor
+Three to Tango
+The Out-of-Towners|out of towners
 The Mod Squad|mod squad
+Chill Factor
 """, """
 Back to the Future
 E.T.|et

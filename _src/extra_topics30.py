@@ -1259,379 +1259,379 @@ Jocelyne Lamoureux|monique lamoureux|lamoureux twins
 Goldberg|greg goldberg
 """, ['Name an NHL player (past or present)'], SP)
 simple('spacemovie', """
-Star Wars|a new hope|the empire strikes back|return of the jedi
-E.T. the Extra-Terrestrial|et|e t
-Alien|aliens
 Interstellar
+Star Wars|a new hope|the empire strikes back|return of the jedi
 Avatar
-Star Trek
-Independence Day
-Men in Black|mib
-Apollo 13
 The Martian|martian
-Gravity
-Guardians of the Galaxy
-2001: A Space Odyssey|2001|2001 a space odyssey|space odyssey
-WALL-E|wall e|walle
-Armageddon
-Space Jam
-Arrival
-Close Encounters of the Third Kind|close encounters
+Alien|aliens
 Dune
-Spaceballs
-Lightyear
-Predator
-War of the Worlds
-Signs
+2001: A Space Odyssey|2001|2001 a space odyssey|space odyssey
+Arrival
+E.T. the Extra-Terrestrial|et|e t
+Guardians of the Galaxy
+Independence Day
 A Quiet Place|quiet place
-Galaxy Quest
-Mars Attacks!|mars attacks
-Planet of the Apes
-Contact
-Deep Impact
-Hidden Figures
-First Man
-The Right Stuff|right stuff
 The Fifth Element|fifth element
-Total Recall
-District 9
-Lilo & Stitch|lilo and stitch
-Rogue One
-Ad Astra
-Passengers
 Prometheus
-Nope
 Don't Look Up|dont look up
-Edge of Tomorrow
+WALL-E|wall e|walle
+Nope
+Deep Impact
+Predator
+Passengers
+Hidden Figures
+Rogue One
+Apollo 13
+Armageddon
+Men in Black|mib
+Spaceballs
+War of the Worlds
+Contact
+Close Encounters of the Third Kind|close encounters
 Starship Troopers
-Ender's Game|enders game
-Super 8
-Cloverfield
-Paul
-Home
-Monsters vs. Aliens|monsters vs aliens
-Chicken Little
-Treasure Planet
-Zathura
-Flight of the Navigator
-Space Cowboys
-SpaceCamp|space camp
-Moon
+Star Trek
+Edge of Tomorrow
+Total Recall
+Project Hail Mary
 Sunshine
 Event Horizon
-Life
-Solaris
+The Thing|thing
+Lilo & Stitch|lilo and stitch
+Mickey 17
+Signs
+Space Jam
+Cloverfield
+Ad Astra
+District 9
+Mars Attacks!|mars attacks
+Gravity
+Dune: Part Two|dune part two|dune 2
 Oblivion
-Elysium
-Moonfall
-Moonraker
-Jupiter Ascending
+First Man
+The Force Awakens|force awakens
+They Live
+Zathura
+Planet of the Apes
+Lightyear
+The Rise of Skywalker|rise of skywalker
+Treasure Planet
+Captain Marvel
 John Carter
-Valerian and the City of a Thousand Planets|valerian
-Battleship
-Cowboys & Aliens|cowboys and aliens
-Coneheads
-Cocoon
-Starman
+Avatar: Fire and Ash|avatar 3|fire and ash
+Alien: Romulus|alien romulus
+Galaxy Quest
 The Abyss|abyss
-The Last Starfighter|last starfighter
+Thor: Ragnarok|thor ragnarok
+The Phantom Menace|phantom menace
+Elio
+Predator: Badlands|predator badlands
+Life
+The Last Jedi|last jedi
+Moonraker
+Alien: Covenant|alien covenant
+Moonfall
+Super 8
+Guardians of the Galaxy Vol. 3|guardians of the galaxy 3
+Invasion of the Body Snatchers|body snatchers
+Avatar: The Way of Water|avatar 2|the way of water
+Battleship
+Moon
+A Quiet Place: Day One|a quiet place day one
+Valerian and the City of a Thousand Planets|valerian
+The Right Stuff|right stuff
+Jupiter Ascending
+A Quiet Place Part II|a quiet place 2
+Serenity
+Elysium
+Revenge of the Sith
+Cowboys & Aliens|cowboys and aliens
+Solaris
+Home
+Chicken Little
+The Iron Giant|iron giant
+The Day the Earth Stood Still|day the earth stood still
+Monsters vs. Aliens|monsters vs aliens
+Attack of the Clones
+Paul
+RocketMan
+Alien 3
+Ender's Game|enders game
+Cocoon
+Prey
+Alien Resurrection|alien: resurrection
 Flash Gordon
+Pitch Black|chronicles of riddick|riddick
+Guardians of the Galaxy Vol. 2|guardians of the galaxy 2
+Forbidden Planet
+Species
+Annihilation
+Titan A.E.|titan ae
+Flight of the Navigator
+Predators
+Pixels
+Green Lantern
+Barbarella
+Independence Day: Resurgence|independence day resurgence
+Coneheads
+Star Trek Beyond
+Star Trek Into Darkness|into darkness
+Alien vs. Predator|avp|alien vs predator
+Space Cowboys
+October Sky
+Men in Black 3
+Superman
+Fly Me to the Moon
+Starman
+Avengers: Endgame|endgame
+Men in Black II|men in black 2
+Evolution
+Megamind
+Pandorum
+Apollo 13: Survival
+The Fantastic Four: First Steps|fantastic four first steps
+Lifeforce
+The Last Starfighter|last starfighter
+The Avengers|avengers
+Under the Skin
+Men in Black: International|men in black international
+2010: The Year We Make Contact|2010
+Avengers: Infinity War|infinity war
+The Marvels|marvels
+The Super Mario Galaxy Movie|super mario galaxy movie
+10 Cloverfield Lane
+Star Trek II: The Wrath of Khan|wrath of khan|the wrath of khan
+Predator 2
+Thor: Love and Thunder|thor love and thunder
+Space Jam: A New Legacy|space jam 2
+Enemy Mine
+Star Trek: The Motion Picture|star trek the motion picture
+Eternals
+Silent Running
+Aliens vs. Predator: Requiem|avp requiem
 Explorers
 Batteries Not Included
-Enemy Mine
-Species
-They Live
-The Thing|thing
-Invasion of the Body Snatchers|body snatchers
-The Day the Earth Stood Still|day the earth stood still
-Forbidden Planet
-Barbarella
-Silent Running
-Titan A.E.|titan ae
-My Favorite Martian
+Man of Steel
+The Cloverfield Paradox|cloverfield paradox
 Mac and Me
-Earth Girls Are Easy
-Solo
-Project Hail Mary
-Elio
-Mickey 17
-The Iron Giant|iron giant
-Thor: Ragnarok|thor ragnarok
-Captain Marvel
-Green Lantern
-Pitch Black|chronicles of riddick|riddick
-Serenity
-Pandorum
-Europa Report
-Apollo 18
-Space Sweepers
-The Midnight Sky|midnight sky
-Stowaway
-Fly Me to the Moon
-October Sky
-RocketMan
-Muppets from Space
-Pixels
-Evolution
-Lifeforce
-Dark Star
-Outland
-Dune: Part Two|dune part two|dune 2
-The Phantom Menace|phantom menace
-Attack of the Clones
-Revenge of the Sith
-The Force Awakens|force awakens
-The Last Jedi|last jedi
-The Rise of Skywalker|rise of skywalker
-Alien Nation
-Alien 3
-Alien Resurrection|alien: resurrection
-Alien: Covenant|alien covenant
-Apollo 13: Survival
-Alien: Romulus|alien romulus
-Predator 2
-Predators
-Prey
-Predator: Badlands|predator badlands
-Alien vs. Predator|avp|alien vs predator
-Aliens vs. Predator: Requiem|avp requiem
-2010: The Year We Make Contact|2010
-Independence Day: Resurgence|independence day resurgence
-Men in Black II|men in black 2
-A Quiet Place: Day One|a quiet place day one
-A Quiet Place Part II|a quiet place 2
-Men in Black 3
-Men in Black: International|men in black international
-Guardians of the Galaxy Vol. 2|guardians of the galaxy 2
-Guardians of the Galaxy Vol. 3|guardians of the galaxy 3
-Avatar: The Way of Water|avatar 2|the way of water
-Avatar: Fire and Ash|avatar 3|fire and ash
-Star Trek Into Darkness|into darkness
-Star Trek Beyond
-Star Trek: The Motion Picture|star trek the motion picture
-Star Trek II: The Wrath of Khan|wrath of khan|the wrath of khan
-Star Trek III: The Search for Spock|search for spock
-Star Trek IV: The Voyage Home|the voyage home|voyage home
-Star Trek V: The Final Frontier|the final frontier
-Star Trek VI: The Undiscovered Country|undiscovered country
-Star Trek Generations|generations
-Star Trek: First Contact|first contact
-Star Trek: Insurrection|insurrection
-Star Trek: Nemesis|nemesis
-Planet 51
-Megamind
-Escape from Planet Earth
-Space Chimps
-Space Jam: A New Legacy|space jam 2
-Jimmy Neutron: Boy Genius|jimmy neutron
-Over the Moon
-Mars Needs Moms
-Cocoon: The Return|cocoon the return
-Buck Rogers in the 25th Century|buck rogers
-Battle Beyond the Stars
-The Black Hole|black hole
 The Invasion
-The Thing from Another World|thing from another world
-It Came from Outer Space
-This Island Earth
-Earth vs. the Flying Saucers|earth vs the flying saucers
-Species II|species 2
-Invaders from Mars
-The Blob|blob
-Plan 9 from Outer Space|plan 9
-Destination Moon
-When Worlds Collide
+Dark Star
+The World's End|worlds end
+Star Trek: Nemesis|nemesis
+Thor
+SpaceCamp|space camp
+Star Trek: First Contact|first contact
+Star Trek VI: The Undiscovered Country|undiscovered country
+Earth Girls Are Easy
+No One Will Save You
+Transformers
+The Faculty|faculty
+Star Trek IV: The Voyage Home|the voyage home|voyage home
+The Midnight Sky|midnight sky
+High Life
+Star Trek Generations|generations
+Venom: The Last Dance|venom the last dance
+Jimmy Neutron: Boy Genius|jimmy neutron
+Star Trek III: The Search for Spock|search for spock
+Transformers: The Last Knight
 A Trip to the Moon|le voyage dans la lune
+Apollo 18
+Transformers: Age of Extinction|age of extinction
+Solo
+Knowing
+Star Trek V: The Final Frontier|the final frontier
+Europa Report
+Fire in the Sky
+Thor: The Dark World|thor the dark world
+Doom
+Transformers One
+Transformers: Dark of the Moon|dark of the moon
+Bumblebee
+Rebel Moon|rebel moon part one|rebel moon: part one – a child of fire
+Battlefield Earth
+Slither
+Rebel Moon – Part Two: The Scargiver|rebel moon part two
+The Blob|blob
+Star Trek: Insurrection|insurrection
+Venom
+The Thing from Another World|thing from another world
+Stowaway
+Plan 9 from Outer Space|plan 9
+Outland
+Planet 51
+Transformers: Revenge of the Fallen|revenge of the fallen
+Ghosts of Mars|john carpenter's ghosts of mars
+Spaceman
+Aniara
+Countdown
+My Favorite Martian
+Lost in Space
+The Black Hole|black hole
+Muppets from Space
+Mars Needs Moms
+Over the Moon
+Stargate
+The Wandering Earth|wandering earth
+Mission to Mars
+The Tomorrow War|tomorrow war
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+Geostorm
+Howard the Duck
+Color Out of Space
+The Fourth Kind|fourth kind
+Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
+In the Shadow of the Moon
+Alien Nation
+Space Sweepers
+Dude, Where's My Car?|dude wheres my car
+Killer Klowns from Outer Space|killer klowns
+The Man Who Fell to Earth|man who fell to earth
+Battle: Los Angeles|battle los angeles
+Capricorn One
+The 5th Wave|5th wave|fifth wave
+Power Rangers
+The Host
+Voyagers
+Species II|species 2
+Escape from Planet Earth
+The Transformers: The Movie|transformers the movie
+It Came from Outer Space
+The Wandering Earth 2|wandering earth 2
+I.S.S.|iss
+Battle Beyond the Stars
+Attack the Block
+Space Chimps
+Slingshot
+The Vast of Night|vast of night
+Skyline
+Heavy Metal
+Superman II|superman 2
+Invaders from Mars
+Red Planet
+The Space Between Us|space between us
+Lucy in the Sky
+Cocoon: The Return|cocoon the return
+Supernova
+Critters
+I Am Number Four
+Race to Witch Mountain
+Iron Sky
+Dark Skies
+When Worlds Collide
+This Island Earth
+Bad Taste
+The Forgotten
+My Stepmother Is an Alien
+Marooned
+The Adventures of Pluto Nash|pluto nash
+Wing Commander
+After Earth
+The Dish
+Earth vs. the Flying Saucers|earth vs the flying saucers
+The Hidden|hidden
+Extinction
+Zenon: Girl of the 21st Century|zenon
+Destination Moon
+Buck Rogers in the 25th Century|buck rogers
+Escape to Witch Mountain
+65
+Monsters
+Apollo 11
 First Men in the Moon
 Robinson Crusoe on Mars
-Marooned
-Countdown
-Capricorn One
-Apollo 11
-For All Mankind
-In the Shadow of the Moon
-The Dish
-Mission to Mars
-Red Planet
-Ghosts of Mars|john carpenter's ghosts of mars
-Doom
-Supernova
-Lost in Space
-Wing Commander
-Battlefield Earth
-High Life
-Aniara
-Proxima
-Lucy in the Sky
-Voyagers
-I.S.S.|iss
-Spaceman
-Slingshot
-Geostorm
-The Wandering Earth|wandering earth
-The Wandering Earth 2|wandering earth 2
-Salyut 7
-The Space Between Us|space between us
-Approaching the Unknown
-The Last Days on Mars|last days on mars
-Battle: Los Angeles|battle los angeles
-Skyline
-Attack the Block
-The World's End|worlds end
-10 Cloverfield Lane
-The Cloverfield Paradox|cloverfield paradox
-Annihilation
-Under the Skin
-Color Out of Space
-The Vast of Night|vast of night
-No One Will Save You
-Dark Skies
-The Fourth Kind|fourth kind
-Fire in the Sky
-Communion
-Knowing
-The Forgotten
-The Faculty|faculty
-Critters
-Critters 2
-Killer Klowns from Outer Space|killer klowns
-Night of the Creeps
-Slither
-The Hidden|hidden
-I Come in Peace|dark angel
-The Brother from Another Planet|brother from another planet
-The Man Who Fell to Earth|man who fell to earth
-My Stepmother Is an Alien
-Howard the Duck
-Spaced Invaders
-Suburban Commando
-Mom and Dad Save the World
-Morons from Outer Space
-Bad Taste
-The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
-Dude, Where's My Car?|dude wheres my car
-What Planet Are You From?|what planet are you from
-The Adventures of Pluto Nash|pluto nash
-Rocket Man|rocketman 1997
-Space Station 76
-Iron Sky
-Zenon: Girl of the 21st Century|zenon
-Stepsister from Planet Weird
-Can of Worms
-The Cat from Outer Space|cat from outer space
-Escape to Witch Mountain
-Return from Witch Mountain
-Race to Witch Mountain
-Aliens in the Attic
-Earth to Echo
-Stitch! the Movie|stitch the movie
-Leroy & Stitch|leroy and stitch
-Superman
-Man of Steel
-Superman II|superman 2
-Thor
-Thor: The Dark World|thor the dark world
-Thor: Love and Thunder|thor love and thunder
-The Marvels|marvels
-The Avengers|avengers
-Avengers: Infinity War|infinity war
-Avengers: Endgame|endgame
-Eternals
-Venom
-Venom: The Last Dance|venom the last dance
-Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
-The Fantastic Four: First Steps|fantastic four first steps
-Transformers
-Transformers: Revenge of the Fallen|revenge of the fallen
-Transformers: Dark of the Moon|dark of the moon
-Transformers: Age of Extinction|age of extinction
-Transformers: The Last Knight
-Bumblebee
-Transformers One
-The Transformers: The Movie|transformers the movie
-Power Rangers
-The Super Mario Galaxy Movie|super mario galaxy movie
-Rebel Moon|rebel moon part one|rebel moon: part one – a child of fire
-Rebel Moon – Part Two: The Scargiver|rebel moon part two
-The Tomorrow War|tomorrow war
-Beyond Skyline
-Occupation
-Extinction
-The 5th Wave|5th wave|fifth wave
-The Host
-I Am Number Four
-The Darkest Hour|darkest hour
-Monsters
-Monsters: Dark Continent
-Captive State
-Rim of the World
-Kin
-Midnight Special
 K-pax|k pax
-The Astronaut's Wife|astronauts wife
-The Astronaut Farmer|astronaut farmer
-Stargate
-Stargate: Continuum
-Stargate: The Ark of Truth
-Krull
-Ice Pirates|the ice pirates
-Spacehunter: Adventures in the Forbidden Zone|spacehunter
-Starcrash
-Message from Space
-Saturn 3
-Galaxina
-Galaxy of Terror
-Forbidden World
-Queen of Outer Space
-Abbott and Costello Go to Mars
-Santa Claus Conquers the Martians
-The Angry Red Planet|angry red planet
-Planet of the Vampires
-It! The Terror from Beyond Space|it the terror from beyond space
-Invasion of the Saucer Men
-I Married a Monster from Outer Space
-The Man from Planet X|man from planet x
-Teenagers from Outer Space
-Cat-Women of the Moon|cat women of the moon
-The Quatermass Xperiment|quatermass xperiment
-Quatermass and the Pit
-Village of the Damned
+Proxima
+Communion
+For All Mankind
+The Darkest Hour|darkest hour
 Fantastic Planet
-Heavy Metal
-Space Battleship Yamato
-Cowboy Bebop: The Movie|cowboy bebop the movie
-Galaxy Express 999
+Night of the Creeps
+Krull
+Aliens in the Attic
+I Come in Peace|dark angel
+Village of the Damned
 Interstella 5555
+The Last Days on Mars|last days on mars
+Chaos Walking
+Critters 2
+The Astronaut's Wife|astronauts wife
+Leroy & Stitch|leroy and stitch
+The Brother from Another Planet|brother from another planet
+Captive State
+Suburban Commando
+Approaching the Unknown
 Redline
+Salyut 7
+Beyond Skyline
+Stitch! the Movie|stitch the movie
+What Planet Are You From?|what planet are you from
+The Last Man on the Moon|last man on the moon
 The Little Prince|little prince
+Midnight Special
+The Cat from Outer Space|cat from outer space
+Mom and Dad Save the World
+Spaced Invaders
+Return from Witch Mountain
+Spacewalk|the spacewalker
+Rim of the World
+Earth to Echo
+Stargate: The Ark of Truth
+Stargate: Continuum
+Can of Worms
+Cargo
 A Grand Day Out|wallace & gromit: a grand day out
-A Shaun the Sheep Movie: Farmageddon|farmageddon
-Pinocchio in Outer Space
-The Jetsons: The Movie|jetsons the movie|jetsons: the movie
+Space Station 76
+Stepsister from Planet Weird
+Oxygen
+Kin
+Cowboy Bebop: The Movie|cowboy bebop the movie
+Morons from Outer Space
 Space Dogs
-Ratchet & Clank|ratchet and clank
+The Quatermass Xperiment|quatermass xperiment
+A Shaun the Sheep Movie: Farmageddon|farmageddon
 Buzz Lightyear of Star Command: The Adventure Begins|buzz lightyear of star command
-Pokemon the Movie: Destiny Deoxys|destiny deoxys
-Good Night Oppy|good night, oppy
+Galaxy of Terror
+Rocket Man|rocketman 1997
+Monsters: Dark Continent
+Saturn 3
+Starcrash
+Prospect
+Ratchet & Clank|ratchet and clank
+The Jetsons: The Movie|jetsons the movie|jetsons: the movie
+Quatermass and the Pit
+The Astronaut Farmer|astronaut farmer
+Planet of the Vampires
 Apollo 10 1/2|apollo 10½: a space age childhood|apollo 10 1/2: a space age childhood
+Moonshot
+Spacehunter: Adventures in the Forbidden Zone|spacehunter
+Forbidden World
+Occupation
+Sputnik
+Galaxina
+Pokemon the Movie: Destiny Deoxys|destiny deoxys
+Santa Claus Conquers the Martians
+Breach
+It! The Terror from Beyond Space|it the terror from beyond space
+Queen of Outer Space
+Message from Space
+The Angry Red Planet|angry red planet
+Space Battleship Yamato
+Teenagers from Outer Space
+I Married a Monster from Outer Space
+Lockout
+Galaxy Express 999
+Ice Pirates|the ice pirates
+The Man from Planet X|man from planet x
+Abbott and Costello Go to Mars
+Cat-Women of the Moon|cat women of the moon
+Invasion of the Saucer Men
+Cosmic Sin
+The Challenge
+Pinocchio in Outer Space
+Good Night Oppy|good night, oppy
+Ikarie XB-1|ikarie xb 1
 The Farthest|farthest
 Return to Space
-The Last Man on the Moon|last man on the moon
-Moonshot
 Gagarin: First in Space|gagarin first in space
-Spacewalk|the spacewalker
-The Challenge
-Sputnik
-Ikarie XB-1|ikarie xb 1
-Cargo
-Prospect
-Oxygen
-65
-Chaos Walking
-Cosmic Sin
-Breach
-After Earth
-Lockout
 """, ['Name a movie about outer space or aliens'], POP)
 simple('toybrand', """
 LEGO|legos|lego

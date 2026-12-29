@@ -1,553 +1,553 @@
 # Batch 79 (28 Dec): Rare round 46. Lists run from the most obvious answer to the rarest. _rare_turn comes from extra_topics38.py.
 _rare_turn('Name an action movie (car chases, shootouts, explosions)', POP, 'actionmovie', """
-Die Hard
-Mission: Impossible|mission impossible
-John Wick
-The Fast and the Furious|fast and furious|fast and the furious|fast & furious
-Terminator 2: Judgment Day|terminator 2|t2
-The Terminator|terminator
-Top Gun
-The Matrix|matrix
-Mad Max: Fury Road|mad max fury road|fury road|mad max
-Rambo|first blood
-Lethal Weapon
-Speed
-Taken
 The Dark Knight|dark knight
+The Matrix|matrix
 Gladiator
-Indiana Jones|raiders of the lost ark|indiana jones and the raiders of the lost ark
-The Bourne Identity|bourne identity|bourne|jason bourne
-Bad Boys
-Predator
-The Rock|rock
-Con Air
-Face/Off|face off
-Kill Bill|kill bill: volume 1|kill bill vol 1
-The Avengers|avengers
+The Terminator|terminator
 Jurassic Park
-The Expendables|expendables
-Commando
-Total Recall
-Point Break
 Heat
-True Lies
-RoboCop|robocop
-Aliens
-Rocky
 Top Gun: Maverick|top gun maverick
+Top Gun
+Terminator 2: Judgment Day|terminator 2|t2
+John Wick
+The Avengers|avengers
+Indiana Jones|raiders of the lost ark|indiana jones and the raiders of the lost ark
 Casino Royale
+Rocky
 Skyfall
-Goldfinger
-Bullet Train
-Baby Driver
-Atomic Blonde
-The Equalizer|equalizer
-Man on Fire
-Crank
-The Transporter|transporter
-The Raid|raid
-Hard Boiled
-Enter the Dragon
-Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon
-300
-Braveheart
-The Fugitive|fugitive
-Air Force One
-Independence Day
-Armageddon
-Bad Boys II|bad boys 2
-Beverly Hills Cop
-48 Hrs.|48 hours|48 hrs
-Tango & Cash|tango and cash
-Demolition Man
-Cliffhanger
-Under Siege
-Hard Target
-Bloodsport
-Kickboxer
-Road House
-Escape from New York
-The Warriors|warriors
-Dirty Harry
-Bullitt
-The French Connection|french connection
-Ronin
-Gone in 60 Seconds|gone in sixty seconds
-The Italian Job|italian job
-Mr. & Mrs. Smith|mr and mrs smith
-Wanted
-Salt
-Edge of Tomorrow
-Extraction
-The Gray Man|gray man
-Nobody
-Kingsman: The Secret Service|kingsman
-Deadpool
-Logan
-Black Panther
-Iron Man
-Wonder Woman
-Mission: Impossible - Fallout|fallout
-Furious 7|fast 7
-Fast Five|fast 5
+Mad Max: Fury Road|mad max fury road|fury road|mad max
+Kill Bill|kill bill: volume 1|kill bill vol 1
+Aliens
+The Bourne Identity|bourne identity|bourne|jason bourne
 Tenet
+Man on Fire
+Predator
+The Fast and the Furious|fast and furious|fast and the furious|fast & furious
 Inception
+Die Hard
+300
+Mission: Impossible|mission impossible
 Sicario
-Olympus Has Fallen
-White House Down
-San Andreas
-Rampage
-Jumanji
+Bullet Train
+Point Break
+Iron Man
+Independence Day
+Braveheart
+Total Recall
 The Mummy|mummy
-Pirates of the Caribbean|pirates of the caribbean: the curse of the black pearl
-Zombieland
-Machete
-Desperado
-Shooter
-The Accountant|accountant
-Jack Reacher
-Lone Survivor
-Black Hawk Down
-The Hunt for Red October|hunt for red october
-The Fall Guy|fall guy
-Twisters
-The Beekeeper|beekeeper
-Die Hard 2
-Die Hard with a Vengeance|die hard 3
-Live Free or Die Hard|die hard 4
-Lethal Weapon 2
-Lethal Weapon 3
-Lethal Weapon 4
-Terminator 3: Rise of the Machines|terminator 3
-Terminator Salvation
-Terminator Genisys
-Terminator: Dark Fate|dark fate
-Rambo: First Blood Part II|rambo 2
-Rambo III|rambo 3
-Predator 2
-Predators
-Prey
-Eraser
+The Rock|rock
+Speed
+The Equalizer|equalizer
 The Running Man|running man
-Raw Deal
-Red Heat
-Last Action Hero
-The 6th Day|6th day
-Collateral Damage
-Cobra
-The Specialist|specialist
-Assassins
-Daylight
-Over the Top
-The Expendables 2
-The Expendables 3
-Escape Plan
-Bullet to the Head
-Under Siege 2: Dark Territory|under siege 2
-Above the Law
-Hard to Kill
-Out for Justice
-Marked for Death
-On Deadly Ground
-Exit Wounds
-Universal Soldier
-Timecop
-Sudden Death
-Double Impact
-Lionheart
-Maximum Risk
-JCVD|jcvd
-Missing in Action
-The Delta Force|delta force
-Lone Wolf McQuade
-Code of Silence
-Invasion U.S.A.|invasion usa
-Speed 2: Cruise Control|speed 2
-Broken Arrow
-The Killer|killer
-A Better Tomorrow|better tomorrow
-Police Story
-Rumble in the Bronx
-Supercop
-Drunken Master
-Rush Hour
-Rush Hour 2
-Shanghai Noon
-Fist of Fury
-The Way of the Dragon|way of the dragon
-Game of Death
-Ip Man
-Hero
-House of Flying Daggers
-Kung Fu Hustle
-Ong-Bak|ong bak
-The Raid 2
-John Wick: Chapter 4|john wick 4
-John Wick: Chapter 3 – Parabellum|john wick 3|parabellum
-John Wick: Chapter 2|john wick 2
-The Matrix Resurrections|matrix resurrections
-The Matrix Revolutions|matrix revolutions
-The Matrix Reloaded|matrix reloaded
-Speed Racer
-Taken 3
+Jumanji
+Edge of Tomorrow
+Black Panther
+Armageddon
+Logan
+Taken
+Pirates of the Caribbean|pirates of the caribbean: the curse of the black pearl
+The Beekeeper|beekeeper
+The Fall Guy|fall guy
+Nobody
+Black Hawk Down
+Twisters
+Road House
+Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon
+The Fugitive|fugitive
+The Accountant|accountant
+The Hunt for Red October|hunt for red october
+The Gray Man|gray man
+Con Air
+Baby Driver
 Gladiator II|gladiator 2
+Furious 7|fast 7
+Deadpool
+The Warriors|warriors
+Kingsman: The Secret Service|kingsman
+Mission: Impossible - Fallout|fallout
+Terminator: Dark Fate|dark fate
+John Wick: Chapter 4|john wick 4
 Indiana Jones and the Dial of Destiny|dial of destiny
-Indiana Jones and the Kingdom of the Crystal Skull|kingdom of the crystal skull
-Indiana Jones and the Last Crusade|last crusade
-Indiana Jones and the Temple of Doom|temple of doom
-Taken 2
-The Fast and the Furious: Tokyo Drift|tokyo drift
-The Night Comes for Us
-Oldboy
-The Man from Nowhere|man from nowhere
-Train to Busan
-RoboCop 2|robocop 2
 RRR|rrr
-Baahubali
-Bad Boys for Life
-Bad Boys: Ride or Die|ride or die
-Beverly Hills Cop II
-The Last Boy Scout|last boy scout
-Enemy of the State
-Training Day
-The Equalizer 2
-The Equalizer 3
-Deja Vu|déjà vu
-Unstoppable
-The Taking of Pelham 123|taking of pelham 123
-Crimson Tide
-Days of Thunder
-Mission: Impossible 2|mission impossible 2
-Mission: Impossible III|mission impossible 3
-Mission: Impossible – Ghost Protocol|ghost protocol
-Mission: Impossible – Rogue Nation|rogue nation
-Mission: Impossible – Dead Reckoning|dead reckoning
-Mission: Impossible – The Final Reckoning|the final reckoning|final reckoning
-Jack Reacher: Never Go Back
-Oblivion
-Knight and Day
-Collateral
-The Bourne Supremacy|bourne supremacy
-The Bourne Ultimatum|bourne ultimatum
-The Bourne Legacy|bourne legacy
-Quantum of Solace
-Spectre
+True Lies
+Face/Off|face off
 No Time to Die
-Extraction 2
-Nobody 2
-GoldenEye|goldeneye
-Tomorrow Never Dies
-The World Is Not Enough
-Die Another Day
-Dr. No|dr no
-From Russia with Love
-Thunderball
-Sicario: Day of the Soldado|sicario 2
-You Only Live Twice
-The Spy Who Loved Me|spy who loved me
-Moonraker
-The Mummy Returns|mummy returns
-Licence to Kill|license to kill
-Kingsman: The Golden Circle|the golden circle
-The King's Man|kings man
-The Accountant 2
-Lara Croft: Tomb Raider|tomb raider
-Charlie's Angels|charlies angels
-Kill Bill: Volume 2|kill bill vol 2
-Once Upon a Time in Mexico
-El Mariachi
-Sin City
-Planet Terror
-Death Proof
-From Dusk till Dawn
-Transporter 2
-Transporter 3
-Crank: High Voltage|crank 2
-The Mechanic|mechanic
-Snatch
-Safe
-Parker
-Homefront
-Wrath of Man
-Operation Fortune
-The Meg|meg
-A Working Man|working man
-Death Race
-2 Fast 2 Furious
-Fast & Furious 6|fast and furious 6
-The Fate of the Furious|fate of the furious|fast 8
-F9|fast 9
-Fast X|fast 10
-Hobbs & Shaw|hobbs and shaw
-xXx|xxx|triple x
+Goldfinger
+The Matrix Resurrections|matrix resurrections
+Mission: Impossible – The Final Reckoning|the final reckoning|final reckoning
+Oldboy
+Jack Reacher
+The Killer|killer
+Escape from New York
+Spectre
+Terminator Salvation
+Quantum of Solace
+Terminator 3: Rise of the Machines|terminator 3
 xXx: State of the Union
-The Chronicles of Riddick|chronicles of riddick
-Pitch Black
-Riddick
-A Man Apart|man apart
-The Last Witch Hunter
-Bloodshot
-Skyscraper
-Central Intelligence
-The Rundown|rundown
-Walking Tall
-Faster
-Snitch
-G.I. Joe: The Rise of Cobra|gi joe
-G.I. Joe: Retaliation|gi joe retaliation
-Red Notice
-Jungle Cruise
-Black Adam
-The Scorpion King|scorpion king
-Non-Stop|non stop
-The Commuter|commuter
-Unknown
-The Grey|grey
-Cold Pursuit
-Run All Night
-A Walk Among the Tombstones|walk among the tombstones
-The A-Team|a-team|a team
-Darkman
+Mr. & Mrs. Smith|mr and mrs smith
+Train to Busan
+The Raid|raid
+Demolition Man
+Air Force One
+The Expendables|expendables
+Rambo|first blood
+Terminator Genisys
+Baahubali
+Lethal Weapon
+Indiana Jones and the Temple of Doom|temple of doom
+Dirty Harry
+The French Connection|french connection
+GoldenEye|goldeneye
+Mission: Impossible – Dead Reckoning|dead reckoning
+Beverly Hills Cop
+Training Day
+Enter the Dragon
+Fast X|fast 10
+Rambo: First Blood Part II|rambo 2
+Indiana Jones and the Last Crusade|last crusade
+Prey
+Cliffhanger
+Die Another Day
+Atomic Blonde
+Bad Boys: Ride or Die|ride or die
+Lone Survivor
+The Italian Job|italian job
+Oblivion
+Rush Hour
+Wonder Woman
+Olympus Has Fallen
+John Wick: Chapter 3 – Parabellum|john wick 3|parabellum
+Indiana Jones and the Kingdom of the Crystal Skull|kingdom of the crystal skull
+Bad Boys
+Commando
+Nobody 2
+Desperado
 Ballerina
-6 Underground|six underground
-The Old Guard|old guard
-Triple Frontier
-Bright
-Carry-On|carry on
-Rebel Ridge
-Chain Reaction
-Street Kings
-47 Ronin
-Constantine
-Mad Max 2|the road warrior|road warrior
-Mad Max Beyond Thunderdome|beyond thunderdome
-Furiosa|furiosa: a mad max saga
-Escape from L.A.|escape from la
-Big Trouble in Little China
-They Live
-Assault on Precinct 13
-Magnum Force
-The Enforcer|enforcer
-Sudden Impact
-The Dead Pool|dead pool
-Death Wish
-The Getaway|getaway
-The Great Escape|great escape
-The Dirty Dozen|dirty dozen
-The Magnificent Seven|magnificent seven
-Where Eagles Dare
-The Guns of Navarone|guns of navarone
-Kelly's Heroes|kellys heroes
-Romancing the Stone
-National Treasure
-National Treasure: Book of Secrets|national treasure 2
-Uncharted
-Sahara
-The Mask of Zorro|mask of zorro
-The Legend of Zorro
-Robin Hood: Prince of Thieves|prince of thieves
-The Three Musketeers|three musketeers
 Troy
+Shooter
+The Matrix Reloaded|matrix reloaded
 Kingdom of Heaven
-The Last Samurai|last samurai
-The Patriot|patriot
+The Fast and the Furious: Tokyo Drift|tokyo drift
+Extraction
+Predators
+The World Is Not Enough
 Apocalypto
-Conan the Barbarian
-Conan the Destroyer
-Highlander
-Red Sonja
-Clash of the Titans
-Wrath of the Titans
-Immortals
-Hercules
-The 13th Warrior|13th warrior
-King Arthur
-Centurion
-Robin Hood
-Judge Dredd
-Dredd
-Starship Troopers
-The Fifth Element|fifth element
-Equilibrium
-Ultraviolet
-Aeon Flux|æon flux
-Underworld
+Fast Five|fast 5
+The Mummy Returns|mummy returns
+The Equalizer 3
+The King's Man|kings man
+Collateral
+Bullitt
 Resident Evil
-Blade
-Blade II|blade 2
-Blade: Trinity|blade trinity
-Van Helsing
-Hellboy
-The Crow|crow
-Spawn
-Mortal Kombat
+Mission: Impossible – Ghost Protocol|ghost protocol
+Mission: Impossible III|mission impossible 3
+John Wick: Chapter 2|john wick 2
+Zombieland
+Wrath of Man
+Under Siege
+From Dusk till Dawn
+Furiosa|furiosa: a mad max saga
 Street Fighter
-Double Dragon
-Executive Decision
-Passenger 57
-Money Train
-U.S. Marshals|us marshals
-Patriot Games
-Clear and Present Danger
-The Sum of All Fears|sum of all fears
-Jack Ryan: Shadow Recruit|shadow recruit
-Behind Enemy Lines
-Tears of the Sun
-13 Hours|13 hours: the secret soldiers of benghazi
+Rampage
+Speed Racer
+San Andreas
+Death Proof
+The Bourne Supremacy|bourne supremacy
+Rebel Ridge
+Highlander
+Salt
+Days of Thunder
+Tomorrow Never Dies
+F9|fast 9
+The Bourne Legacy|bourne legacy
+Die Hard with a Vengeance|die hard 3
+Kung Fu Hustle
+Crimson Tide
+The Fifth Element|fifth element
+Black Adam
+Snatch
+Wanted
+Gone in 60 Seconds|gone in sixty seconds
+The Matrix Revolutions|matrix revolutions
+Bloodsport
+Crank
+Constantine
+The Spy Who Loved Me|spy who loved me
+The Bourne Ultimatum|bourne ultimatum
+Dr. No|dr no
+Mortal Kombat
+They Live
+Live Free or Die Hard|die hard 4
+Sicario: Day of the Soldado|sicario 2
+Licence to Kill|license to kill
+Unstoppable
+Mission: Impossible – Rogue Nation|rogue nation
+Mission: Impossible 2|mission impossible 2
+Starship Troopers
+Ronin
+The Equalizer 2
+Escape Plan
+A Working Man|working man
+The Accountant 2
+Sin City
+Rambo III|rambo 3
+Enemy of the State
+Bad Boys II|bad boys 2
+RoboCop|robocop
+Moonraker
+White House Down
+The Expendables 3
+Kill Bill: Volume 2|kill bill vol 2
+Hard Boiled
+The Transporter|transporter
+The Last Samurai|last samurai
+48 Hrs.|48 hours|48 hrs
 American Sniper
-Act of Valor
-Zero Dark Thirty
-London Has Fallen
-Angel Has Fallen
-Plane
-Den of Thieves
-Den of Thieves 2: Pantera|den of thieves 2
-Law Abiding Citizen
-Gamer
-Geostorm
-Hunter Killer
-Kandahar
+Hercules
+Hard Target
+Last Action Hero
+Die Hard 2
+The Fate of the Furious|fate of the furious|fast 8
+Hobbs & Shaw|hobbs and shaw
+National Treasure
+Bad Boys for Life
+Rush Hour 2
+The Last Boy Scout|last boy scout
+Predator 2
 The Town|town
-The Kingdom|kingdom
-Miami Vice
-S.W.A.T.|swat
-The Negotiator|negotiator
-Swordfish
-The Jackal|jackal
-The Peacemaker|peacemaker
-The Long Kiss Goodnight|long kiss goodnight
-Bad Company
-The Replacement Killers|replacement killers
-The Corruptor|corruptor
-Romeo Must Die
-Kiss of the Dragon
-The One|one
-Cradle 2 the Grave|cradle to the grave
-Unleashed|danny the dog
-War
-The Forbidden Kingdom|forbidden kingdom
-Showdown in Little Tokyo
-Rapid Fire
-Bulletproof Monk
-The Big Hit|big hit
-Shoot 'Em Up|shoot em up
-Smokin' Aces|smokin aces
-Lucky Number Slevin
-Domino
-The Punisher|punisher
-Punisher: War Zone
-Max Payne
-Hitman
-Hitman: Agent 47
-Colombiana
-Lucy
-Hanna
-Haywire
-Anna
-Nikita
-Leon: The Professional|léon: the professional|the professional
-The Boondock Saints|boondock saints
-Payback
-Get Carter
-Point Blank
-Drive
-The Driver|driver
-Vanishing Point
-Smokey and the Bandit
-Cannonball Run
-Convoy
-Duel
-Need for Speed
-Death Race 2000
-Rush
-Ford v Ferrari|ford vs ferrari
-Le Mans
-Gran Turismo
+The Great Escape|great escape
+You Only Live Twice
 F1|f1 the movie
-Ambulance
-The Lost City|lost city
-The Hitman's Bodyguard|hitmans bodyguard
-Hitman's Wife's Bodyguard|hitmans wifes bodyguard
-Free Guy
-The Adam Project|adam project
-Red
-Red 2
-The Losers|losers
-Tropic Thunder
-Pineapple Express
-Hot Fuzz
-21 Jump Street
-22 Jump Street
-The Nice Guys|nice guys
-Kiss Kiss Bang Bang
-The Other Guys|other guys
-Cop Out
-Ride Along
-Spy
-The Man from U.n.c.l.e.|man from uncle
-Triple 9|triple nine
-Sabotage
-End of Watch
-16 Blocks
-Hostage
-Looper
-Surrogates
-G.I. Jane|gi jane
-Elysium
-District 9
-Chappie
-Upgrade
-Monkey Man
-Kill
-Polite Society
+Kingsman: The Golden Circle|the golden circle
+Tango & Cash|tango and cash
+The Crow|crow
+Fast & Furious 6|fast and furious 6
+The Expendables 2
+Uncharted
+The Patriot|patriot
+Drive
+Carry-On|carry on
+Zero Dark Thirty
+2 Fast 2 Furious
+Leon: The Professional|léon: the professional|the professional
+Cobra
+From Russia with Love
+Machete
+The Guns of Navarone|guns of navarone
+Jack Reacher: Never Go Back
+Dredd
 Everything Everywhere All at Once
+Deja Vu|déjà vu
+Kickboxer
+The Magnificent Seven|magnificent seven
+Thunderball
+The Scorpion King|scorpion king
 Shang-Chi and the Legend of the Ten Rings|shang-chi|shang chi
-Snake Eyes
-Mulan
-The Woman King|woman king
-The 355
-Gunpowder Milkshake
-Kate
-Jolt
-The Protégé|the protege|protege
-Ava
-Peppermint
-Proud Mary
-Red Sparrow
-Black Widow
-Land of Bad
-The Covenant|guy ritchie's the covenant
+Tropic Thunder
 The Ministry of Ungentlemanly Warfare|ministry of ungentlemanly warfare
-Argylle
-Heart of Stone
-The Union|union
-Back in Action
-Havoc
-Silent Night
-Sisu
-The Contractor|contractor
-Without Remorse|tom clancy's without remorse
-The Tomorrow War|tomorrow war
-Infinite
-Boss Level
-Mortal Engines
-Alita: Battle Angel|alita
-Ghost in the Shell
-Pacific Rim
-Battleship
-Transformers
-Transformers: Revenge of the Fallen|revenge of the fallen
-Transformers: Dark of the Moon|dark of the moon
-Transformers: Age of Extinction|age of extinction
-Bumblebee
-Godzilla vs. Kong|godzilla vs kong
-Kong: Skull Island|skull island
+Lethal Weapon 2
+Charlie's Angels|charlies angels
+Law Abiding Citizen
+Ford v Ferrari|ford vs ferrari
+Immortals
+Big Trouble in Little China
+The Meg|meg
+Conan the Barbarian
+Lethal Weapon 4
+Universal Soldier
+Hero
+13 Hours|13 hours: the secret soldiers of benghazi
+The Nice Guys|nice guys
+Van Helsing
+Clear and Present Danger
+Black Widow
+Broken Arrow
+Lara Croft: Tomb Raider|tomb raider
+Eraser
+Looper
+Extraction 2
+Pitch Black
+Operation Fortune
+Under Siege 2: Dark Territory|under siege 2
+Riddick
+Once Upon a Time in Mexico
+Over the Top
+The Old Guard|old guard
+The Mask of Zorro|mask of zorro
+The Punisher|punisher
+Speed 2: Cruise Control|speed 2
+The Chronicles of Riddick|chronicles of riddick
+Death Wish
+Blade
+A Better Tomorrow|better tomorrow
+The 6th Day|6th day
+Mulan
+Taken 3
+The Mechanic|mechanic
+Robin Hood: Prince of Thieves|prince of thieves
+Lethal Weapon 3
+Red Heat
 Jurassic World
-World War Z
+The Taking of Pelham 123|taking of pelham 123
 I Am Legend
+Robin Hood
+Jungle Cruise
+Knight and Day
+xXx|xxx|triple x
+Homefront
+Lucy
+Game of Death
+Clash of the Titans
+Red Sonja
+Daylight
+Above the Law
+Miami Vice
+Non-Stop|non stop
+Death Race
+The Raid 2
+Assassins
+Godzilla vs. Kong|godzilla vs kong
+47 Ronin
+Red Notice
+Taken 2
+The Dirty Dozen|dirty dozen
+The Delta Force|delta force
+Transformers
+National Treasure: Book of Secrets|national treasure 2
+District 9
+Hot Fuzz
+The Way of the Dragon|way of the dragon
+Lionheart
+Timecop
+G.I. Joe: The Rise of Cobra|gi joe
+Unknown
+The Sum of All Fears|sum of all fears
+King Arthur
+Drunken Master
+Ip Man
+Collateral Damage
+The Specialist|specialist
+RoboCop 2|robocop 2
+Fist of Fury
+El Mariachi
+Patriot Games
+Mad Max 2|the road warrior|road warrior
+Central Intelligence
+World War Z
+Rumble in the Bronx
+Argylle
+Raw Deal
+Den of Thieves
+Ong-Bak|ong bak
+Beverly Hills Cop II
+Jack Ryan: Shadow Recruit|shadow recruit
+G.I. Joe: Retaliation|gi joe retaliation
+House of Flying Daggers
+Police Story
+Triple Frontier
+Free Guy
+Shanghai Noon
+The 13th Warrior|13th warrior
+Pacific Rim
+Double Impact
+Rush
+Hard to Kill
+Exit Wounds
+21 Jump Street
+Escape from L.A.|escape from la
+Kong: Skull Island|skull island
+Kelly's Heroes|kellys heroes
+Smokey and the Bandit
+The Grey|grey
+Out for Justice
+Transformers: Age of Extinction|age of extinction
+Alita: Battle Angel|alita
+Sudden Death
+Equilibrium
+On Deadly Ground
+The Night Comes for Us
+The Man from Nowhere|man from nowhere
+The Lost City|lost city
+Mad Max Beyond Thunderdome|beyond thunderdome
+6 Underground|six underground
+Marked for Death
+Bullet to the Head
+The A-Team|a-team|a team
+Romancing the Stone
+Bumblebee
+Lone Wolf McQuade
+The Man from U.n.c.l.e.|man from uncle
+War
+The Getaway|getaway
+Angel Has Fallen
+Planet Terror
+Gran Turismo
+Crank: High Voltage|crank 2
+Kill
+Bloodshot
+Supercop
+Missing in Action
+The Three Musketeers|three musketeers
+Darkman
+Maximum Risk
+Assault on Precinct 13
+Bright
+Street Kings
+Spy
+Underworld
+Aeon Flux|æon flux
+Transformers: Dark of the Moon|dark of the moon
+JCVD|jcvd
+Monkey Man
+Invasion U.S.A.|invasion usa
+Code of Silence
+Punisher: War Zone
+The Rundown|rundown
+The Boondock Saints|boondock saints
+Hellboy
+Walking Tall
+Sahara
+The Commuter|commuter
+Den of Thieves 2: Pantera|den of thieves 2
+The Other Guys|other guys
+Duel
+Where Eagles Dare
+Transformers: Revenge of the Fallen|revenge of the fallen
+Skyscraper
+22 Jump Street
+The Adam Project|adam project
+Spawn
+Cold Pursuit
+Blade: Trinity|blade trinity
+The Last Witch Hunter
+The Jackal|jackal
+Blade II|blade 2
 Dawn of the Dead
+Behind Enemy Lines
+Snitch
+Battleship
+The Dead Pool|dead pool
+The Tomorrow War|tomorrow war
+Parker
+Red
+Elysium
+The Legend of Zorro
+The Woman King|woman king
+Faster
+Anna
+Safe
+Conan the Destroyer
+Transporter 2
+Magnum Force
+U.S. Marshals|us marshals
+Judge Dredd
+Ambulance
+Havoc
+Transporter 3
+Tears of the Sun
+Wrath of the Titans
+Sisu
 Army of the Dead
+S.W.A.T.|swat
+Sudden Impact
+London Has Fallen
+Kiss Kiss Bang Bang
+Ghost in the Shell
+Swordfish
+End of Watch
+Cannonball Run
+Romeo Must Die
+Plane
+Red Sparrow
+The Long Kiss Goodnight|long kiss goodnight
+Colombiana
+Upgrade
+Payback
+Land of Bad
 Alien vs. Predator|alien vs predator|avp
+Hitman
+The Enforcer|enforcer
+Geostorm
+A Man Apart|man apart
+Hanna
+Mortal Engines
+Executive Decision
+Chain Reaction
+Lucky Number Slevin
+The Kingdom|kingdom
+A Walk Among the Tombstones|walk among the tombstones
+Point Blank
+Snake Eyes
+Run All Night
+Nikita
+Hunter Killer
+Smokin' Aces|smokin aces
+Without Remorse|tom clancy's without remorse
+G.I. Jane|gi jane
+Passenger 57
+The Negotiator|negotiator
+Kandahar
+Silent Night
+Chappie
+Back in Action
+Centurion
+Pineapple Express
+The Forbidden Kingdom|forbidden kingdom
+Ultraviolet
+The One|one
+Hitman: Agent 47
+Death Race 2000
+Cradle 2 the Grave|cradle to the grave
+Money Train
+Act of Valor
+Need for Speed
+Max Payne
+Haywire
+The Peacemaker|peacemaker
+Gamer
+Double Dragon
+The Covenant|guy ritchie's the covenant
+Red 2
+The Contractor|contractor
+Infinite
+Domino
+The Big Hit|big hit
+The 355
+The Losers|losers
+The Replacement Killers|replacement killers
+The Hitman's Bodyguard|hitmans bodyguard
+Unleashed|danny the dog
+Peppermint
+Kiss of the Dragon
+Showdown in Little Tokyo
+Vanishing Point
+Bad Company
+Shoot 'Em Up|shoot em up
+Convoy
+Hitman's Wife's Bodyguard|hitmans wifes bodyguard
+The Corruptor|corruptor
+Bulletproof Monk
+Heart of Stone
+Get Carter
+Sabotage
+The Driver|driver
+Rapid Fire
+The Union|union
+Surrogates
+Ride Along
+Kate
+Triple 9|triple nine
+The Protégé|the protege|protege
+Cop Out
+Gunpowder Milkshake
+Boss Level
+Le Mans
+Ava
+Hostage
+16 Blocks
+Jolt
+Polite Society
+Proud Mary
 """, """
 Titanic
 The Notebook|notebook

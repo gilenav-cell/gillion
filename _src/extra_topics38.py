@@ -1068,445 +1068,445 @@ Memphis
 """)
 
 _rare_turn("Name a comedy movie from the 2000s or 2010s (rom-coms and cartoons don't count)", POP, 'comedy', """
-The Hangover|hangover
 Superbad
-Step Brothers|stepbrothers
-Anchorman|anchorman the legend of ron burgundy
-Bridesmaids
-Elf
 Mean Girls
-Wedding Crashers|wedding
-Napoleon Dynamite
-Dodgeball|dodgeball a true underdog story
-Zoolander
-Talladega Nights|talladega nights the ballad of ricky bobby|ricky bobby
-21 Jump Street
-Borat
-Pineapple Express
 Tropic Thunder
-Old School
-Meet the Parents
-The 40-Year-Old Virgin|40 year old virgin|forty year old virgin
-Knocked Up
-Ted
-Pitch Perfect
-Legally Blonde
-School of Rock
-White Chicks
+The Hangover|hangover
+Napoleon Dynamite
+Bridesmaids
 Scary Movie
-Austin Powers in Goldmember|goldmember|austin powers
-Harold & Kumar Go to White Castle|harold and kumar|harold & kumar|white castle|harold and kumar go to white castle
-Grown Ups
-Click
-We're the Millers|were the millers
-Horrible Bosses
-The Other Guys|other guys
-This Is the End
-Neighbors
-22 Jump Street
-Role Models
-I Love You, Man|i love you man
-Forgetting Sarah Marshall
-Get Him to the Greek
-Hot Rod
-Blades of Glory
-Semi-Pro|semi pro
-Nacho Libre
-Zombieland
-Shaun of the Dead
-Hot Fuzz
-Deadpool
-Juno
-Little Miss Sunshine
-Easy A
-Bring It On
-Miss Congeniality
+Borat
+Legally Blonde
+Meet the Parents
 The Devil Wears Prada|devil wears prada
-Freaky Friday
+White Chicks
+Juno
+Ted
 The Princess Diaries|princess diaries
+Zoolander
+Old School
+The 40-Year-Old Virgin|40 year old virgin|forty year old virgin
+21 Jump Street
+School of Rock
 Night at the Museum
-Meet the Fockers
-Little Fockers
+Deadpool
+Knocked Up
+We're the Millers|were the millers
 Scary Movie 2
-Scary Movie 3
-Scary Movie 4
-Bruce Almighty
-Yes Man
-Mr. Deeds|mr deeds
-The Longest Yard|longest yard
-You Don't Mess with the Zohan|you dont mess with the zohan|zohan|dont mess with the zohan
-Bad Santa
-Super Troopers
-Beerfest
-American Pie 2|american pie
-Road Trip
+Step Brothers|stepbrothers
+Little Miss Sunshine
+Meet the Fockers
+Hot Fuzz
+Grown Ups
+Talladega Nights|talladega nights the ballad of ricky bobby|ricky bobby
+Shaun of the Dead
+Pitch Perfect
+Click
+Anchorman|anchorman the legend of ron burgundy
+Little Fockers
+The Other Guys|other guys
+Wedding Crashers|wedding
+22 Jump Street
 EuroTrip|euro trip
-Dude, Where's My Car?|dude wheres my car
-Van Wilder|national lampoons van wilder
-Not Another Teen Movie
-Accepted
-Waiting...|waiting
-Grandma's Boy|grandmas boy
-Jackass: The Movie|jackass|jackass the movie
-The Hangover Part II|hangover 2|hangover part 2|the hangover 2
-Anchorman 2|anchorman 2: the legend continues
-Due Date
-Project X
-Game Night
-Blockers
-Booksmart
-Good Boys
-Tag
-The Heat
-Spy
-Girls Trip
-Bad Moms
-Identity Thief
-Trainwreck
-Sisters
-Baby Mama
-Date Night
-Central Intelligence
-Ride Along
-Barbershop
-Big Momma's House|big mommas house
-Nutty Professor II: The Klumps|the klumps
-Norbit
-Daddy Day Care
-Madea's Family Reunion|madea|madeas family reunion
-Soul Plane
-How High
-Starsky & Hutch|starsky and hutch
-The Campaign
-Daddy's Home|daddys home
-Vacation
-Paul Blart: Mall Cop|paul blart|mall cop|paul blart mall cop
-Hot Tub Time Machine
-She's the Man|shes the man
-John Tucker Must Die
-The House Bunny|house bunny
-Scott Pilgrim vs. the World|scott pilgrim|scott pilgrim vs the world
-Kick-Ass|kick ass|kickass
-Rush Hour 2
-Shanghai Noon
-Johnny English
+Dodgeball|dodgeball a true underdog story
+Elf
+Forgetting Sarah Marshall
+Easy A
+Austin Powers in Goldmember|goldmember|austin powers
+Bring It On
+Zombieland
 Idiocracy
-Team America: World Police|team america|team america world police
+This Is the End
+Nacho Libre
+Norbit
+Booksmart
+Game Night
+Scott Pilgrim vs. the World|scott pilgrim|scott pilgrim vs the world
+Miss Congeniality
+Bruce Almighty
+Spy
+Scary Movie 3
+Not Another Teen Movie
+Freaky Friday
+Horrible Bosses
+Super Troopers
+Kick-Ass|kick ass|kickass
+The Longest Yard|longest yard
+The Grand Budapest Hotel|grand budapest hotel
+Jojo Rabbit
+O Brother, Where Art Thou?|o brother where art thou
+The Dictator|dictator
+Scary Movie 4
+You Don't Mess with the Zohan|you dont mess with the zohan|zohan|dont mess with the zohan
+The Nice Guys|nice guys
+Road Trip
+The Hangover Part II|hangover 2|hangover part 2|the hangover 2
+Harold & Kumar Go to White Castle|harold and kumar|harold & kumar|white castle|harold and kumar go to white castle
+Pineapple Express
+Waiting...|waiting
+Burn After Reading
+Neighbors
+She's the Man|shes the man
+Shallow Hal
+Get Him to the Greek
+Snatch
+Rush Hour 2
+Yes Man
+The Royal Tenenbaums|royal tenenbaums
+Due Date
+The Heat
+Tag
+The Interview
+Dude, Where's My Car?|dude wheres my car
+The Disaster Artist|disaster artist
+Central Intelligence
+Grown Ups 2
+Trainwreck
+Cheaper by the Dozen
+This Is 40|this is forty
+Johnny English
+The Girl Next Door|girl next door
 Walk Hard: The Dewey Cox Story|walk hard
+Anchorman 2|anchorman 2: the legend continues
+Evan Almighty
+Bad Moms
+The House Bunny|house bunny
+John Tucker Must Die
+Team America: World Police|team america|team america world police
+Zombieland: Double Tap|zombieland 2
+Daddy Day Care
+I Love You, Man|i love you man
+Me, Myself & Irene|me myself and irene|me myself & irene
+The Hangover Part III|hangover 3
+Jackass: The Movie|jackass|jackass the movie
+Scary Movie 5
+Hot Tub Time Machine
+Mr. Deeds|mr deeds
+Bruno
+American Pie 2|american pie
+Van Wilder|national lampoons van wilder
+American Reunion
+Hot Rod
+Kung Pow: Enter the Fist|kung pow
+Bad Teacher
+Role Models
+Blades of Glory
+The Whole Nine Yards|whole nine yards
+Daddy's Home|daddys home
+Rat Race
+Hall Pass
+The Change-Up|change up|the change up
+Keanu
+Best in Show
+Accepted
+The Internship|internship
+The Hot Chick|hot chick
+Date Night
+The Pacifier|pacifier
+The Campaign
+Blockers
+Paul Blart: Mall Cop|paul blart|mall cop|paul blart mall cop
+Freddy Got Fingered
+In Bruges
+Pitch Perfect 2
+Bad Santa
+Dinner for Schmucks
+Joe Dirt
+Identity Thief
+Wild Hogs
+Kiss Kiss Bang Bang
+Starsky & Hutch|starsky and hutch
+Grandma's Boy|grandmas boy
+Big Momma's House|big mommas house
+Anger Management
+Fun with Dick and Jane
+Pitch Perfect 3
+Wet Hot American Summer
+Girls Trip
 MacGruber
 Popstar: Never Stop Never Stopping|popstar
-The Interview
-The Dictator|dictator
-Bruno
-Tenacious D in The Pick of Destiny|tenacious d|pick of destiny
-Kung Pow: Enter the Fist|kung pow
-Joe Dirt
-Orange County
-Saving Silverman
-Shallow Hal
-Me, Myself & Irene|me myself and irene|me myself & irene
-Without a Paddle
-Wild Hogs
-RV
-Are We There Yet?|are we there yet
-Cheaper by the Dozen
-The Pacifier|pacifier
-Let's Be Cops|lets be cops
-The Hangover Part III|hangover 3
-Balls of Fury
-The Benchwarmers|benchwarmers
-The Ringer|ringer
-Stuck on You
-Employee of the Month
-Fun with Dick and Jane
-Evan Almighty
-Couples Retreat
-Four Christmases
-Fred Claus
-The Internship|internship
-The Watch
-Dinner for Schmucks
-Pitch Perfect 3
-Pitch Perfect 2
-The Change-Up|change up|the change up
-Scary Movie 5
-Hall Pass
-Grown Ups 2
-Our Idiot Brother
-Horrible Bosses 2
-Wanderlust
-Neighbors 2: Sorority Rising|neighbors 2
-This Is 40|this is forty
-Funny People
-Bad Teacher
-The Sitter|sitter
-30 Minutes or Less
-Your Highness
-Zombieland: Double Tap|zombieland 2
-Land of the Lost
-Keanu
-The Disaster Artist|disaster artist
-The Nice Guys|nice guys
-The Grand Budapest Hotel|grand budapest hotel
-The Royal Tenenbaums|royal tenenbaums
-O Brother, Where Art Thou?|o brother where art thou
-Burn After Reading
-Jojo Rabbit
-Best in Show
-A Mighty Wind|mighty wind
+Sex Drive
+Good Boys
+Movie 43
 Bedazzled
-The Whole Nine Yards|whole nine yards
-Keeping the Faith
-Snatch
-Zoolander 2
-Death at a Funeral
-Wet Hot American Summer
-Clerks II|clerks 2
-Jay and Silent Bob Strike Back
-Adventureland
-Office Christmas Party
-Dirty Grandpa
-Mike and Dave Need Wedding Dates|mike and dave
-Undercover Brother
-Pootie Tang
-Super Troopers 2
-Rat Race
-The Animal|animal
-Tomcats
-Freddy Got Fingered
-Out Cold
-American Wedding
-American Reunion
-The Master of Disguise|master of disguise
-The Hot Chick|hot chick
-Sorority Boys
-Barbershop 2: Back in Business|barbershop 2
-Friday After Next
-Next Friday
-Like Mike
-Juwanna Mann
-Big Fat Liar
-The New Guy|new guy
-Slackers
-Anger Management
-Bringing Down the House
-Head of State
-Malibu's Most Wanted|malibus most wanted
-National Security
-Kangaroo Jack
-Dumb and Dumberer: When Harry Met Lloyd|dumb and dumberer
-Dickie Roberts: Former Child Star|dickie roberts
-Duplex
-A Guy Thing
-Just Married
-Harold & Kumar Escape from Guantanamo Bay|harold and kumar 2
 Along Came Polly
-Envy
-The Girl Next Door|girl next door
-The Ladykillers|ladykillers
-Club Dread
-Johnson Family Vacation
-My Baby's Daddy
-Fat Albert
-Christmas with the Kranks
-Surviving Christmas
-Kicking & Screaming|kicking and screaming
-Guess Who
-Be Cool
-Deuce Bigalow: European Gigolo
-Bewitched
-Yours, Mine & Ours|yours mine and ours
-Cheaper by the Dozen 2
-Rebound
-The Honeymooners|honeymooners
-Beauty Shop
-King's Ransom
-The Man|man
-Kiss Kiss Bang Bang
-Thank You for Smoking
-You, Me and Dupree|you me and dupree
-Jackass Number Two|jackass 2
-Jackass 3D
-Bad Grandpa|jackass presents: bad grandpa
-Date Movie
-Epic Movie
-Meet the Spartans
-Disaster Movie
-Superhero Movie
-Vampires Suck
-Dance Flick
-Little Man
-School for Scoundrels
-Let's Go to Prison|lets go to prison
-The Pink Panther|pink panther
-Big Momma's House 2
+Knives Out
+Jumanji: Welcome to the Jungle|jumanji welcome to the jungle
+The World's End|worlds end
+Nutty Professor II: The Klumps|the klumps
 Diary of a Mad Black Woman
-Why Did I Get Married?|why did i get married
-Madea Goes to Jail
-Boo! A Madea Halloween|boo a madea halloween
-I Now Pronounce You Chuck & Larry|chuck and larry
-The Heartbreak Kid|heartbreak kid
-Reno 911!: Miami|reno 911 miami
-Mr. Bean's Holiday|mr beans holiday
-Are We Done Yet?|are we done yet
-Daddy Day Camp
-License to Wed
-Good Luck Chuck
-The Comebacks|comebacks
-Who's Your Caddy?|whos your caddy
-Zack and Miri Make a Porno|zack and miri
 Get Smart
+Seven Psychopaths
+Zoolander 2
+RV
+Jumanji: The Next Level|jumanji the next level
+Super Troopers 2
+Funny People
+Madea's Family Reunion|madea|madeas family reunion
+Moonrise Kingdom
+Big Fat Liar
+Couples Retreat
+Semi-Pro|semi pro
+Sisters
+Tenacious D in The Pick of Destiny|tenacious d|pick of destiny
+Superhero Movie
+The Heartbreak Kid|heartbreak kid
+Stuck on You
+Shanghai Noon
+Neighbors 2: Sorority Rising|neighbors 2
+The Pink Panther|pink panther
+The Ladykillers|ladykillers
+Beerfest
+Kangaroo Jack
+Ride Along
+Ted 2
+Jay and Silent Bob Strike Back
+Dirty Grandpa
+Without a Paddle
+Horrible Bosses 2
+Sausage Party
+What We Do in the Shadows
+The Death of Stalin|death of stalin
+Why Did I Get Married?|why did i get married
+The Master of Disguise|master of disguise
+Zack and Miri Make a Porno|zack and miri
+Soul Plane
+Epic Movie
+Saving Silverman
+Friday After Next
+Employee of the Month
+Land of the Lost
+Baby Mama
+Are We There Yet?|are we there yet
+The Watch
+American Wedding
+Baywatch
+Adventureland
+The Benchwarmers|benchwarmers
+Be Cool
+Next Friday
+The Ringer|ringer
+Sorry to Bother You
+Thank You for Smoking
+Barbershop
+Orange County
+3 Idiots|three idiots
+Cheaper by the Dozen 2
+Four Lions
+Balls of Fury
+Pootie Tang
+Little Man
+Good Luck Chuck
+Kung Fu Hustle
+A Million Ways to Die in the West|million ways to die in the west
+Mr. Bean's Holiday|mr beans holiday
+St Trinian's|st. trinian's
+How High
+Death at a Funeral
+Clerks II|clerks 2
+Tower Heist
+Like Mike
+Hail, Caesar!|hail caesar
+Logan Lucky
+Tucker & Dale vs. Evil|tucker and dale vs evil
+Why Did I Get Married Too?
+Jackass Number Two|jackass 2
+Instant Family
+Hunt for the Wilderpeople
+Disaster Movie
+Holmes & Watson|holmes and watson
+PK
+Your Highness
+Mike and Dave Need Wedding Dates|mike and dave
+Ali G Indahouse
+The Three Stooges|three stooges
+A Mighty Wind|mighty wind
+30 Minutes or Less
+Jackass 3D
+Fat Albert
+Bewitched
+Dumb and Dumber To
+Sex Tape
+Let's Be Cops|lets be cops
+Jumping the Broom
+Entourage
+Black Dynamite
+The Invention of Lying|invention of lying
+You, Me and Dupree|you me and dupree
+Four Christmases
+Harold & Kumar Escape from Guantanamo Bay|harold and kumar 2
+Guess Who
+The New Guy|new guy
+Project X
+Rough Night
+Year One
+Why Him?|why him
+Yours, Mine & Ours|yours mine and ours
+Zookeeper
+Meet the Spartans
+Grimsby|the brothers grimsby
+Vacation
+Dumb and Dumberer: When Harry Met Lloyd|dumb and dumberer
+Keeping the Faith
+Fred Claus
+Malibu's Most Wanted|malibus most wanted
+Miss March
+Undercover Brother
+I Now Pronounce You Chuck & Larry|chuck and larry
+Office Christmas Party
+Shaolin Soccer
+The Ridiculous 6|ridiculous 6
+About a Boy
+The Animal|animal
+The to Do List|the to-do list
+Bad Grandpa|jackass presents: bad grandpa
+Our Idiot Brother
+Bringing Down the House
+Daddy's Home 2
+Get Hard
+Christmas with the Kranks
+The Hustle|hustle
+Beauty Shop
+The Sitter|sitter
+Let's Go to Prison|lets go to prison
+Kicking & Screaming|kicking and screaming
+National Security
+Date Movie
+Paul Blart: Mall Cop 2
+Club Dread
+Deuce Bigalow: European Gigolo
 The Love Guru|love guru
 Drillbit Taylor
-Sex Drive
-College
-Meet Dave
-Be Kind Rewind
-In Bruges
-Hamlet 2
-Strange Wilderness
-First Sunday
-Welcome Home Roscoe Jenkins
-Soul Men
-Paul Blart: Mall Cop 2
-Observe and Report
-Year One
-The Invention of Lying|invention of lying
-Old Dogs
-The Goods: Live Hard, Sell Hard|the goods
-Extract
-Fired Up!|fired up
-Miss March
-Black Dynamite
-Away We Go
-World's Greatest Dad|worlds greatest dad
-Hot Tub Time Machine 2
-Cop Out
-Lottery Ticket
-Our Family Wedding
-Why Did I Get Married Too?
-Four Lions
-Tucker & Dale vs. Evil|tucker and dale vs evil
-Cyrus
-Paul
-Cedar Rapids
-Jack and Jill
-Zookeeper
-The Dilemma|dilemma
-Tower Heist
-A Very Harold & Kumar 3D Christmas|a very harold and kumar christmas
-50/50
-Big Mommas: Like Father, Like Son
-Madea's Big Happy Family
-Jumping the Broom
-Ted 2
-That's My Boy|thats my boy
-The Three Stooges|three stooges
-Casa de Mi Padre
-21 and Over|21 & over
-Parental Guidance
-Here Comes the Boom
-The Guilt Trip|guilt trip
-Seven Psychopaths
-Moonrise Kingdom
-The World's End|worlds end
-Delivery Man
-Movie 43
-A Haunted House|haunted house
-A Haunted House 2
-Ride Along 2
-Grudge Match
-Last Vegas
-The Incredible Burt Wonderstone|incredible burt wonderstone
-Bad Words
-Tammy
-Sex Tape
-Dumb and Dumber To
-Top Five
-A Million Ways to Die in the West|million ways to die in the west
-The Wedding Ringer|wedding ringer
-Get Hard
-Daddy's Home 2
-The Night Before|night before
-Hot Pursuit
-Unfinished Business
-Entourage
-Pixels
-The Ridiculous 6|ridiculous 6
-Dope
-Ghostbusters 2016|ghostbusters: answer the call
-A Bad Moms Christmas|bad moms christmas
-Sausage Party
-Why Him?|why him
-Masterminds
-The Boss|boss
-Barbershop: The Next Cut
-The Do-Over|the do over
-Grimsby|the brothers grimsby
-War Dogs
-Hail, Caesar!|hail caesar
-Baywatch
-Rough Night
-The House|house
-Snatched
-Fist Fight
-CHiPs|chips
-Jumanji: Welcome to the Jungle|jumanji welcome to the jungle
-Logan Lucky
-Life of the Party
-Night School
-The Spy Who Dumped Me|spy who dumped me
-Uncle Drew
-The Happytime Murders|happytime murders
-Holmes & Watson|holmes and watson
-Instant Family
-Sorry to Bother You
-Stuber
-The Hustle|hustle
-Little
-What Men Want
-Knives Out
+Dickie Roberts: Former Child Star|dickie roberts
+Juwanna Mann
+Wanderlust
 Dolemite Is My Name
-Jumanji: The Next Level|jumanji the next level
-Between Two Ferns: the Movie|between two ferns
-Jay and Silent Bob Reboot
-Tyler Perry's A Madea Family Funeral|a madea family funeral
-Walk of Shame
-The to Do List|the to-do list
-They Came Together
-The Little Hours|little hours
-In a World...|in a world
-What We Do in the Shadows
-Hunt for the Wilderpeople
-The Death of Stalin|death of stalin
-In the Loop
-The Trip|trip
-Alan Partridge: Alpha Papa|alpha papa
-The Inbetweeners Movie|inbetweeners movie
-Johnny English Reborn
-Johnny English Strikes Again
-Run Fatboy Run
-Kinky Boots
-Calendar Girls
-About a Boy
-St Trinian's|st. trinian's
-Kevin & Perry Go Large|kevin and perry go large
-Ali G Indahouse
-The Boat That Rocked|pirate radio
-Cuban Fury
-Kung Fu Hustle
-Shaolin Soccer
-OSS 117: Cairo, Nest of Spies|oss 117
-Welcome to the Sticks
-Good Bye, Lenin!|good bye lenin
-Toni Erdmann
-Instructions Not Included
-Nosotros los Nobles
-3 Idiots|three idiots
+21 and Over|21 & over
+Old Dogs
+Vampires Suck
+Head of State
 Munna Bhai M.B.B.S.|munna bhai mbbs
-PK
+Pixels
+Johnny English Strikes Again
+Envy
 Hera Pheri
+Out Cold
+Tomcats
+Barbershop 2: Back in Business|barbershop 2
+The Incredible Burt Wonderstone|incredible burt wonderstone
+Madea Goes to Jail
+Johnny English Reborn
+The Dilemma|dilemma
+Duplex
+Slackers
+What Men Want
+School for Scoundrels
+Observe and Report
+Sorority Boys
+Jack and Jill
+Madea's Big Happy Family
+World's Greatest Dad|worlds greatest dad
+Extract
+The Spy Who Dumped Me|spy who dumped me
+Meet Dave
+The Happytime Murders|happytime murders
+Big Momma's House 2
+Just Married
+Johnson Family Vacation
+Good Bye, Lenin!|good bye lenin
+Dope
+A Guy Thing
+The Boat That Rocked|pirate radio
+Rebound
+Hot Tub Time Machine 2
+Who's Your Caddy?|whos your caddy
+Be Kind Rewind
+A Haunted House|haunted house
+Delivery Man
+Are We Done Yet?|are we done yet
+In the Loop
+The Wedding Ringer|wedding ringer
+The Little Hours|little hours
+Surviving Christmas
+The Inbetweeners Movie|inbetweeners movie
+The Honeymooners|honeymooners
+Jay and Silent Bob Reboot
+Dance Flick
+Here Comes the Boom
+The Do-Over|the do over
+Daddy Day Camp
+A Very Harold & Kumar 3D Christmas|a very harold and kumar christmas
+Soul Men
+Tammy
+My Baby's Daddy
+Welcome Home Roscoe Jenkins
+Boo! A Madea Halloween|boo a madea halloween
+Grudge Match
+Walk of Shame
+The Man|man
+Fist Fight
+Fired Up!|fired up
+Strange Wilderness
+A Bad Moms Christmas|bad moms christmas
+Last Vegas
+First Sunday
+King's Ransom
+License to Wed
+Ride Along 2
+Away We Go
+Reno 911!: Miami|reno 911 miami
+CHiPs|chips
+Kinky Boots
+The Comebacks|comebacks
+They Came Together
+Big Mommas: Like Father, Like Son
 Extreme Job
+A Haunted House 2
+The Goods: Live Hard, Sell Hard|the goods
+Hamlet 2
+The Guilt Trip|guilt trip
+College
+Lottery Ticket
+Barbershop: The Next Cut
+Cedar Rapids
+Bad Words
+Paul
+Parental Guidance
+Our Family Wedding
+Cyrus
+Little
+Top Five
+Casa de Mi Padre
+Cop Out
+Between Two Ferns: the Movie|between two ferns
+Stuber
+50/50
+Calendar Girls
+Run Fatboy Run
+That's My Boy|thats my boy
+Uncle Drew
+Tyler Perry's A Madea Family Funeral|a madea family funeral
+Instructions Not Included
+Toni Erdmann
+Hot Pursuit
+Kevin & Perry Go Large|kevin and perry go large
+The Boss|boss
+The Night Before|night before
+Masterminds
+Unfinished Business
+Ghostbusters 2016|ghostbusters: answer the call
+War Dogs
+Night School
+Welcome to the Sticks
+The House|house
+Life of the Party
+Alan Partridge: Alpha Papa|alpha papa
+Snatched
+In a World...|in a world
+OSS 117: Cairo, Nest of Spies|oss 117
+The Trip|trip
+Cuban Fury
+Nosotros los Nobles
 """, """
 Dumb and Dumber
 Ace Ventura|ace ventura pet detective

@@ -2061,602 +2061,602 @@ Rookie of the Year|henry rowengartner
 """)
 
 simple('scarymovie', """
-Halloween|michael myers
-The Exorcist|exorcist
-Scream|ghostface
-It|pennywise|it chapter one|stephen kings it|clown
 The Shining|shining
-A Nightmare on Elm Street|nightmare on elm street|nightmare on elm st|elm street|freddy|freddy krueger|nightmare
-Friday the 13th|friday the thirteenth|jason|jason voorhees|friday
-Saw|jigsaw|saw 2|saw ii|saw x
-Jaws|shark
-Psycho
-Get Out
-The Conjuring|conjuring
-Paranormal Activity
-The Ring|ring
-The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre|texas chainsaw|leatherface
-Child's Play (Chucky)|childs play|chucky
-The Blair Witch Project|blair witch project|blair witch
-The Silence of the Lambs|silence of the lambs|hannibal
-Poltergeist
-Carrie
-A Quiet Place|quiet place
 Hereditary
-Insidious
-Us
-Nope
+Get Out
+It|pennywise|it chapter one|stephen kings it|clown
+The Silence of the Lambs|silence of the lambs|hannibal
 The Sixth Sense|sixth sense
+The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre|texas chainsaw|leatherface
+The Exorcist|exorcist
+Jaws|shark
 Alien|aliens
-Annabelle
-The Purge|purge
-Final Destination|final destination bloodlines
-I Know What You Did Last Summer
-The Grudge|grudge
-The Nun|nun
-Sinister
 Midsommar
-Smile
-M3GAN|megan
-Rosemary's Baby|rosemarys baby
-The Omen|omen
-The Thing|thing
-Night of the Living Dead
-Dawn of the Dead
-28 Days Later
-Dracula|bram stokers dracula
-Frankenstein
-Candyman
-Hellraiser|pinhead
-Pet Sematary|pet cemetery
-Misery
-Cujo
-Children of the Corn
-The Amityville Horror|amityville horror|amityville
-The Birds|birds
+The Blair Witch Project|blair witch project|blair witch
 Scary Movie
-Hocus Pocus
-Beetlejuice
-Ghostbusters
-The Nightmare Before Christmas|nightmare before christmas
-Coraline
-Goosebumps
-The Addams Family|addams family
-Casper
-Monster House
-Halloweentown
-Zombieland
-Shaun of the Dead
-I Am Legend
-World War Z
-Bird Box
-The Witch|witch|the vvitch
-It Follows
-The Babadook|babadook
-Barbarian
-Talk to Me
-Terrifier
-Longlegs
+The Conjuring|conjuring
+A Quiet Place|quiet place
+Scream|ghostface
+Nope
+The Thing|thing
+Insidious
+28 Days Later
 Sinners
 Weapons
+Dracula|bram stokers dracula
+Psycho
+Barbarian
+Frankenstein
 Nosferatu
-The Substance|substance
-Heretic
+Us
 28 Years Later
-The Black Phone|black phone
-Five Nights at Freddy's|fnaf|five nights at freddys
+Heretic
+Carrie
+The Substance|substance
+The Witch|witch|the vvitch
+The Ring|ring
+Saw|jigsaw|saw 2|saw ii|saw x
 X
-Pearl
-The Visit
-Split
-Signs
-The Village|village
-The Others|others
-Orphan
-Mama
-Lights Out
-Don't Breathe|dont breathe
-Hush
-The Invisible Man|invisible man
+Sinister
+A Nightmare on Elm Street|nightmare on elm street|nightmare on elm st|elm street|freddy|freddy krueger|nightmare
 Ready or Not
-You're Next|youre next
-Happy Death Day
-Truth or Dare
-Ouija
-Unfriended
-The Strangers|strangers
-The Cabin in the Woods|cabin in the woods
-The Evil Dead|evil dead
-Army of Darkness
-Drag Me to Hell
-Jeepers Creepers
-The Descent|descent
-Hostel
-The Hills Have Eyes|hills have eyes
-Wrong Turn
-House of 1000 Corpses|house of a thousand corpses
-Cloverfield
-Train to Busan
-The Exorcism of Emily Rose|exorcism of emily rose
-Thirteen Ghosts|13 ghosts
-House on Haunted Hill
-Ghost Ship
-The Mist|mist
-Christine
-Doctor Sleep
-1408
-Salem's Lot|salems lot
-The Fly|fly
-The Mummy|mummy
-The Wolf Man|wolf man|wolfman
-Creature from the Black Lagoon
-Interview with the Vampire
-The Lost Boys|lost boys
-Fright Night
-30 Days of Night
-Let the Right One In
-An American Werewolf in London|american werewolf in london
-Evil Dead II|evil dead 2
-Re-Animator|reanimator
-It Chapter Two|it chapter 2
-Scream 2
-Scream 3
-Scream 4
-Scream VI|scream 6
-The Howling|howling
-Sleepy Hollow
-Final Destination 2
-Final Destination 3
-Final Destination 5
-From Dusk Till Dawn
+Halloween|michael myers
+I Am Legend
+Longlegs
+Coraline
+It Follows
+Smile
+I Know What You Did Last Summer
+Paranormal Activity
+Five Nights at Freddy's|fnaf|five nights at freddys
+Rosemary's Baby|rosemarys baby
+Split
+Pearl
+Beetlejuice
 Resident Evil
-Silent Hill
-Freddy vs. Jason|freddy vs jason
-Bride of Chucky
-Leprechaun
-Gremlins
-Critters
-Tremors
-Arachnophobia
-Anaconda
-Lake Placid
-Deep Blue Sea
-Piranha
-Open Water
-The Shallows|shallows
+The Nightmare Before Christmas|nightmare before christmas
+The Mummy|mummy
+Talk to Me
+Friday the 13th|friday the thirteenth|jason|jason voorhees|friday
+Poltergeist
+The Visit
+World War Z
+Misery
+The Others|others
+The Evil Dead|evil dead
+The Nun|nun
+Night of the Living Dead
+Don't Breathe|dont breathe
+The Lost Boys|lost boys
+Bird Box
+Train to Busan
+Final Destination|final destination bloodlines
+Terrifier
+1408
+Dawn of the Dead
+Annabelle
+The Mist|mist
+Shaun of the Dead
+Hellraiser|pinhead
+Interview with the Vampire
 Event Horizon
-Suspiria
+Cloverfield
+The Black Phone|black phone
+M3GAN|megan
+Signs
+Jeepers Creepers
+The Village|village
+Child's Play (Chucky)|childs play|chucky
+The Invisible Man|invisible man
+Doctor Sleep
+The Babadook|babadook
 The Wicker Man|wicker man
-Black Christmas
-Prom Night
-My Bloody Valentine
-Sleepaway Camp
-Urban Legend
-The Faculty|faculty
-The Craft|craft
-Idle Hands
-Krampus
-Trick 'r Treat|trick r treat
-Creepshow
-Phantasm
-The Fog|fog
-Flatliners
-What Lies Beneath
-Malignant
-Bodies Bodies Bodies
-La Llorona|the curse of la llorona|curse of la llorona
-As Above, So Below|as above so below
+The Cabin in the Woods|cabin in the woods
+The Descent|descent
+Anaconda
+The Fly|fly
+Sleepy Hollow
+Monster House
+The Birds|birds
 The Human Centipede|human centipede
-The Monkey
-28 Weeks Later
-Cabin Fever
-Saw III|saw 3
-Spiral
-REC|[rec]
-The Orphanage|orphanage
-Insidious: Chapter 2|insidious 2
-The Woman in Black|woman in black
-The Conjuring 2
-Halloween 2007|rob zombie's halloween
-The Exorcist III|exorcist 3
-Halloween: Resurrection
-Halloween H20|h20
-A Nightmare on Elm Street 3: Dream Warriors|dream warriors
-A Nightmare on Elm Street 2: Freddy's Revenge|freddys revenge
-Friday the 13th: The Final Chapter|the final chapter
-Friday the 13th Part III|friday the 13th part 3
-Paranormal Activity 4
-The Ring Two|ring 2
-Paranormal Activity 3
-Paranormal Activity 2
-Poltergeist III|poltergeist 3
-Poltergeist II: The Other Side|poltergeist 2
-Friday the 13th Part 2
-Insidious: The Red Door|the red door
-Halloween: The Curse of Michael Myers
-Halloween 5
-Alien: Covenant|alien covenant
-Alien vs. Predator|alien vs predator|avp
-Halloween 4: The Return of Michael Myers|halloween 4
-The Grudge 2
-Sinister 2
-Halloween III: Season of the Witch|halloween 3
-Halloween II|halloween 2
-The Conjuring: The Devil Made Me Do It|the devil made me do it
-The Conjuring: Last Rites|last rites
-Annabelle: Creation|annabelle creation
-Annabelle Comes Home
-Dracula Untold
-The Nun II|nun 2
-The Purge: Anarchy|purge anarchy
-The Purge: Election Year
-The First Purge|first purge
-The Forever Purge
-Oculus
-Scary Movie 3
-Scary Movie 2
-Green Room
-10 Cloverfield Lane
-Happy Death Day 2U
-A Quiet Place Part II|quiet place 2
-A Quiet Place: Day One|day one
-Halloween Kills
-Halloween Ends
-The Lighthouse|lighthouse
-Freaky
-Last Night in Soho
-MaXXXine|maxxxine
-Smile 2
-Black Phone 2
+From Dusk Till Dawn
+It Chapter Two|it chapter 2
+Mama
+Hocus Pocus
 The Menu|menu
-Terrifier 2
-Terrifier 3
-M3GAN 2.0|megan 2.0
+Scream VI|scream 6
+Army of Darkness
 Evil Dead Rise
-The Exorcist: Believer|exorcist believer
-Thanksgiving
-Abigail
-Late Night with the Devil
-Alien: Romulus|alien romulus
-Orphan: First Kill|orphan first kill
-Speak No Evil
+The Lighthouse|lighthouse
 Trap
-Cuckoo
-In a Violent Nature
-Immaculate
-The First Omen|first omen
-Ouija: Origin of Evil|ouija origin of evil
-The Strangers: Prey at Night|strangers prey at night
-The Strangers: Chapter 1|strangers chapter 1
-Imaginary
-Night Swim
-Tarot
-Hostel: Part II|hostel 2
-The Hills Have Eyes 2
-The Watchers|watchers
-Oddity
-Strange Darling
-Blink Twice
+The Conjuring: Last Rites|last rites
+Casper
+Drag Me to Hell
+Candyman
+Alien: Covenant|alien covenant
+Ghost Ship
+Zombieland
+The Monkey
+Silent Hill
+Orphan
+The Addams Family|addams family
+The Purge|purge
+Alien: Romulus|alien romulus
+Hostel
+Ghostbusters
+Gremlins
+Smile 2
+28 Weeks Later
+Evil Dead II|evil dead 2
+Speak No Evil
+MaXXXine|maxxxine
+A Quiet Place: Day One|day one
+A Quiet Place Part II|quiet place 2
+Tremors
+Abigail
 Companion
-Bring Her Back
+Children of the Corn
+Christine
+The Craft|craft
+An American Werewolf in London|american werewolf in london
+The Faculty|faculty
 Until Dawn
-The Ugly Stepsister|ugly stepsister
+The Strangers|strangers
+Scary Movie 2
+Bring Her Back
+Thanksgiving
+The Hills Have Eyes|hills have eyes
+Sleepaway Camp
+Happy Death Day
+Scream 2
+Lights Out
+10 Cloverfield Lane
+Suspiria
+Scream 4
+Insidious: The Red Door|the red door
+Wrong Turn
+Insidious: Chapter 2|insidious 2
+House of 1000 Corpses|house of a thousand corpses
+Hush
+What Lies Beneath
 Together
-Presence
-Heart Eyes
-Drop
-The Woman in the Yard|woman in the yard
-Clown in a Cornfield
+Blink Twice
+Cape Fear
+As Above, So Below|as above so below
+The Conjuring 2
+The Amityville Horror|amityville horror|amityville
+Truth or Dare
+Pet Sematary|pet cemetery
+Deep Blue Sea
+Salem's Lot|salems lot
 Him
-Bride of Frankenstein
-The Cabinet of Dr. Caligari|cabinet of dr caligari
-The Phantom of the Opera|phantom of the opera
-Freaks
+Thirteen Ghosts|13 ghosts
+Terrifier 3
+The Watchers|watchers
+Freddy vs. Jason|freddy vs jason
+Late Night with the Devil
+Scream 3
+Se7en|seven
+Final Destination 2
+Final Destination 5
+Black Phone 2
+Malignant
+Lake Placid
 King Kong
-Cat People
+Cujo
+30 Days of Night
+You're Next|youre next
+American Psycho
+Alien vs. Predator|alien vs predator|avp
+Final Destination 3
+Goosebumps
+They Live
+Oculus
+The Grudge|grudge
+Bodies Bodies Bodies
 Invasion of the Body Snatchers
+The Exorcism of Emily Rose|exorcism of emily rose
+Green Room
+Oddity
+Eraserhead
+The Nun II|nun 2
+Immaculate
+Last Night in Soho
+The Conjuring: The Devil Made Me Do It|the devil made me do it
+M3GAN 2.0|megan 2.0
+Halloween 2007|rob zombie's halloween
+Let the Right One In
+The Woman in Black|woman in black
+Scary Movie 3
+REC|[rec]
+Halloweentown
+Shutter Island
+The Phantom of the Opera|phantom of the opera
+Terrifier 2
+House on Haunted Hill
+Creepshow
+Manhunter
+Drop
+Halloween Ends
+Sinister 2
+Bride of Chucky
+The Exorcist: Believer|exorcist believer
+The Strangers: Chapter 1|strangers chapter 1
+Trick 'r Treat|trick r treat
+Jennifer's Body|jennifers body
+The Omen|omen
+The Exorcist III|exorcist 3
+Spiral
+The Ugly Stepsister|ugly stepsister
+Jacob's Ladder|jacobs ladder
+Creature from the Black Lagoon
+Annabelle: Creation|annabelle creation
+Prometheus
+Dracula Untold
+Ouija
+Constantine
+Open Water
+The Woman in the Yard|woman in the yard
+The Forever Purge
+Unfriended
+Red Dragon
+Heart Eyes
+The Butterfly Effect|butterfly effect
 House of Wax
-The Blob|blob
-Them!|them
-The Tingler|tingler
-Peeping Tom
-Eyes Without a Face
-Village of the Damned
+Black Christmas
+Flatliners
+A Nightmare on Elm Street 3: Dream Warriors|dream warriors
+Cabin Fever
+Arachnophobia
+Re-Animator|reanimator
+Black Swan
+Halloween Kills
+Annabelle Comes Home
+Blade
+Death Proof
+The First Omen|first omen
+Friday the 13th Part 2
+Strange Darling
+Cuckoo
+Saw III|saw 3
+The Ring Two|ring 2
+Halloween III: Season of the Witch|halloween 3
+Videodrome
+The Hunt|hunt
+Fright Night
+Van Helsing
+The Return of the Living Dead|return of the living dead
+Hollow Man
+The Last House on the Left|last house on the left
+Presence
+Friday the 13th: The Final Chapter|the final chapter
+Don't Look Now|dont look now
+The Long Walk|long walk
+Paranormal Activity 2
+Angel Heart
+Halloween H20|h20
+Hostel: Part II|hostel 2
+Phantasm
+Old
+Tusk
+The Howling|howling
+A Nightmare on Elm Street 2: Freddy's Revenge|freddys revenge
+Good Boy
+Freaks
+Leprechaun
+Ouija: Origin of Evil|ouija origin of evil
+The Cell|cell
+The Cabinet of Dr. Caligari|cabinet of dr caligari
+Urban Legend
+Glass
+In the Mouth of Madness
 The Haunting|haunting
-The Innocents|innocents
+Friday the 13th Part III|friday the 13th part 3
+Splice
+The First Purge|first purge
+The Gorge|gorge
+The Killing of a Sacred Deer|killing of a sacred deer
+The Ninth Gate|ninth gate
+Prince of Darkness
+Freaky
+Orphan: First Kill|orphan first kill
+I Saw the TV Glow|i saw the tv glow
+The Ritual|ritual
+The Shallows|shallows
+Clown in a Cornfield
+Scanners
+Wolf Creek
+The Purge: Election Year
+The Skeleton Key|skeleton key
+Godzilla Minus One
+Audition
+Lifeforce
+The Orphanage|orphanage
+The Purge: Anarchy|purge anarchy
+Halloween II|halloween 2
+The Wolf Man|wolf man|wolfman
+Critters
+Paranormal Activity 4
+The Gift|gift
+Battle Royale
+The Blob|blob
+The Dead Zone|dead zone
+Slither
+Bride of Frankenstein
+Night Swim
+Idle Hands
+Crimson Peak
+Happy Death Day 2U
+Paranormal Activity 3
+Life
+Halloween: The Curse of Michael Myers
+Identity
+Queen of the Damned
+Knock at the Cabin
+The Empty Man|empty man
+The Frighteners|frighteners
+The Fog|fog
+Resident Evil: The Final Chapter
+Species
+Halloween 4: The Return of Michael Myers|halloween 4
+Piranha
+Joy Ride
+Halloween: Resurrection
+Gothika
+Prom Night
+Day of the Dead
+Wishmaster
+Mimic
+Antichrist
+Frailty
+Village of the Damned
+Cat People
+My Bloody Valentine
+Killer Klowns from Outer Space|killer klowns
+Violent Night
+I Saw the Devil
+Maximum Overdrive
+Krampus
+The Texas Chainsaw Massacre 2
+House
+The House That Jack Built|house that jack built
+Grindhouse
+Prey
+Gerald's Game|geralds game
+From Hell
+Hellbound: Hellraiser II|hellraiser 2
+Cocaine Bear
+Brightburn
+Run
+Braindead|dead alive
+The Strangers: Prey at Night|strangers prey at night
+Disturbia
+Pulse
+In a Violent Nature
+The Devil's Rejects|devils rejects
+Jason X
+Poltergeist II: The Other Side|poltergeist 2
+The Meg|meg
+Them!|them
+No One Will Save You
+Imaginary
+Keeper
+Shutter
+The Grudge 2
+Fresh
+Cat's Eye|cats eye
+Bones and All
+A Cure for Wellness|cure for wellness
+Tarot
+Halloween 5
+Mary Shelley's Frankenstein
+Wolf
+Curse of Chucky
+Seed of Chucky
+Dead Ringers
+A Tale of Two Sisters|tale of two sisters
+Texas Chainsaw 3D
 Carnival of Souls
-Black Sunday
-Black Sabbath
+The Hitcher|hitcher
+The Hills Have Eyes 2
+Dreamcatcher
+The Innocents|innocents
+Child's Play 2|childs play 2
+Wes Craven's New Nightmare|new nightmare
+Poltergeist III|poltergeist 3
+Cult of Chucky
+Near Dark
+When Evil Lurks
+The Invitation|invitation
+La Llorona|the curse of la llorona|curse of la llorona
+Exhuma
+End of Days
+Silent Night, Deadly Night|silent night deadly night
+Death of a Unicorn
+The Entity|entity
+Jason Lives|friday the 13th part vi: jason lives
+Dangerous Animals
+V/H/S|vhs
+I Still Know What You Did Last Summer
+Arcadian
+The Ruins|ruins
+Ginger Snaps
+Totally Killer
+Thinner
+Jason Goes to Hell
+The Brood|brood
+Priest
+Warm Bodies
+Eyes Without a Face
+Peeping Tom
+Mother!|mother
+Piranha 3D
+Let Me In
+Child's Play 3
+The People Under the Stairs|people under the stairs
+Ma
+Daybreakers
+When a Stranger Calls
+Men
+Scary Stories to Tell in the Dark
+Land of the Dead
+Vacancy
+Ju-On: The Grudge|ju-on
 Repulsion
 Wait Until Dark
-Don't Look Now|dont look now
-The Last House on the Left|last house on the left
-It's Alive|its alive
-Deep Red
-The Sentinel|sentinel
-Eraserhead
-The Brood|brood
-When a Stranger Calls
-Zombi 2|zombie
-Terror Train
-The Burning|burning
-Scanners
-The Funhouse|funhouse
-Happy Birthday to Me
-The Entity|entity
-Creepshow 2
-The Dead Zone|dead zone
-Videodrome
-Firestarter
-Night of the Comet
-Silent Night, Deadly Night|silent night deadly night
-Day of the Dead
-The Return of the Living Dead|return of the living dead
-Silver Bullet
-Cat's Eye|cats eye
-Lifeforce
-Demons
-April Fool's Day|april fools day
-House
-The Hitcher|hitcher
-Maximum Overdrive
-Manhunter
-Near Dark
-Prince of Darkness
+Climax
 The Monster Squad|monster squad
-The Gate|gate
-Angel Heart
-The Serpent and the Rainbow|serpent and the rainbow
-Killer Klowns from Outer Space|killer klowns
-Pumpkinhead
-They Live
-Dead Ringers
-Night of the Demons
-Phantasm II
-Jason Lives|friday the 13th part vi: jason lives
-Jason Takes Manhattan
-Jason Goes to Hell
-Jason X
-Wes Craven's New Nightmare|new nightmare
-Child's Play 2|childs play 2
-Child's Play 3
-Seed of Chucky
-Curse of Chucky
-Cult of Chucky
-Hellbound: Hellraiser II|hellraiser 2
-The Texas Chainsaw Massacre 2
-Texas Chainsaw 3D
-Puppet Master
-Wishmaster
-Jacob's Ladder|jacobs ladder
-Nightbreed
-Tales from the Darkside: the Movie|tales from the darkside
-The People Under the Stairs|people under the stairs
-Cape Fear
-Braindead|dead alive
-Dr. Giggles|dr giggles
-Needful Things
-The Dark Half|dark half
-Body Snatchers
 Cronos
-Wolf
-Mary Shelley's Frankenstein
-In the Mouth of Madness
+Planet Terror
+The Burning|burning
+Mandy
+The Pope's Exorcist|popes exorcist
+Secret Window
+Jason Takes Manhattan
+The Serpent and the Rainbow|serpent and the rainbow
+Escape Room
+Titane
+It Comes at Night
+Silver Bullet
+Firestarter
+Black Sunday
+Nightbreed
+Deep Red
+Creepshow 2
+The Night House|night house
+Zombi 2|zombie
+Night of the Comet
+The Devil's Backbone|devils backbone
+The Last Voyage of the Demeter|last voyage of the demeter
 Tales from the Crypt: Demon Knight|demon knight
-Bordello of Blood
-Lord of Illusions
-Se7en|seven
-Species
-The Frighteners|frighteners
-Thinner
-Mimic
-The Relic|relic
-I Still Know What You Did Last Summer
+Overlord
+Dead Silence
+Apostle
+Body Snatchers
+Black Sabbath
+The Sentinel|sentinel
+Session 9
+Book of Shadows: Blair Witch 2|blair witch 2
+Pumpkinhead
+Host
+The Crazies|crazies
+The Tingler|tingler
+The Boy|boy
+The Funhouse|funhouse
+The Prodigy|prodigy
+The Uninvited|uninvited
+Dog Soldiers
+It's Alive|its alive
+Lisa Frankenstein
+Terror Train
 Disturbing Behavior
-Blade
-Ringu|ring 1998
-Audition
-Stir of Echoes
+Evil Dead 2013|evil dead remake
+Quarantine
+Happy Birthday to Me
+House at the End of the Street
+Azrael
+Infested
+Demons
+The Relic|relic
 The Rage: Carrie 2|carrie 2
 Stigmata
-End of Days
-The Ninth Gate|ninth gate
-American Psycho
-The Cell|cell
-Hollow Man
-Urban Legends: Final Cut
-Book of Shadows: Blair Witch 2|blair witch 2
-Ginger Snaps
-Battle Royale
-The Gift|gift
-From Hell
-Joy Ride
-Session 9
-The Devil's Backbone|devils backbone
-Frailty
-Dog Soldiers
-Queen of the Damned
-Red Dragon
-Darkness Falls
-Dreamcatcher
-The Devil's Rejects|devils rejects
-Identity
-Gothika
-High Tension|haute tension
-Ju-On: The Grudge|ju-on
-A Tale of Two Sisters|tale of two sisters
-The Butterfly Effect|butterfly effect
-Secret Window
-Van Helsing
-Exorcist: The Beginning
-Boogeyman
-The Skeleton Key|skeleton key
-Constantine
-Land of the Dead
-Wolf Creek
-Slither
-See No Evil
-Pulse
-Stay Alive
-Turistas
-Grindhouse
-Planet Terror
-Death Proof
-Vacancy
-Disturbia
-The Messengers|messengers
-Dead Silence
-The Reaping|reaping
-The Ruins|ruins
-Quarantine
-Mirrors
-The Eye|eye
-One Missed Call
-Shutter
-The Unborn|unborn
-My Bloody Valentine 3D
-The Uninvited|uninvited
-The Haunting in Connecticut|haunting in connecticut
-Jennifer's Body|jennifers body
-Sorority Row
-The Stepfather|stepfather
-Antichrist
-Thirst
-The House of the Devil|house of the devil
-Daybreakers
-The Crazies|crazies
-Shutter Island
-Splice
-Piranha 3D
-The Last Exorcism|last exorcism
-Devil
-Let Me In
-Black Swan
-I Saw the Devil
-The Rite|rite
-Priest
-Don't Be Afraid of the Dark|dont be afraid of the dark
-Apollo 18
-Red State
-The Innkeepers|innkeepers
-The Devil Inside|devil inside
-Chernobyl Diaries
-Prometheus
-The Possession|possession
-House at the End of the Street
-V/H/S|vhs
-The Collection|collection
-The Collector|collector
-Warm Bodies
-Dark Skies
-The Last Exorcism Part II
-Evil Dead 2013|evil dead remake
-Deliver Us from Evil
-The Pyramid|pyramid
-Tusk
-Horns
-The Lazarus Effect|lazarus effect
-The Gallows|gallows
-Crimson Peak
-The Boy|boy
-The Forest|forest
-The Other Side of the Door
-Rings
-Resident Evil: The Final Chapter
-The Bye Bye Man|bye bye man
-A Cure for Wellness|cure for wellness
-Life
-It Comes at Night
-47 Meters Down
-Wish Upon
-Mother!|mother
-Gerald's Game|geralds game
-1922
-The Killing of a Sacred Deer|killing of a sacred deer
-Raw
-The Ritual|ritual
-Veronica
-Winchester
-Slender Man
-The Meg|meg
-Mandy
-Overlord
-Apostle
-The House That Jack Built|house that jack built
-Climax
-Escape Room
-Glass
-The Prodigy|prodigy
-Brightburn
-Ma
-Crawl
-Scary Stories to Tell in the Dark
 Countdown
-Gretel & Hansel|gretel and hansel
-Fantasy Island
-The Hunt|hunt
-Antebellum
-His House
-Host
-The Empty Man|empty man
-Run
-Come Play
-Saint Maud
-The Unholy|unholy
-A Classic Horror Story
-Fear Street|fear street part one: 1994|fear street 1994
-Old
-The Night House|night house
-Antlers
-Titane
+The Gate|gate
 The Medium|medium
-Lamb
-Fresh
-Men
-Watcher
-Prey
-The Invitation|invitation
-Deadstream
-Prey for the Devil
-Bones and All
-Violent Night
-Knock at the Cabin
-Cocaine Bear
-Renfield
-The Pope's Exorcist|popes exorcist
-The Last Voyage of the Demeter|last voyage of the demeter
-No One Will Save You
-When Evil Lurks
-Totally Killer
-It Lives Inside
-Godzilla Minus One
-Lisa Frankenstein
-Stopmotion
-Arcadian
-Infested
-Exhuma
-Humane
-I Saw the TV Glow|i saw the tv glow
-Sting
+Devil
 Never Let Go
-Azrael
-Apartment 7A
-V/H/S/Beyond
-The Front Room|front room
-AfrAId|afraid
-Werewolves
-The Gorge|gorge
-Opus
-Death of a Unicorn
-Ash
-Hell of a Summer
-The Rule of Jenny Pen
-Dangerous Animals
-The Home|home
-Good Boy
-The Long Walk|long walk
-Keeper
+Stir of Echoes
+The Lazarus Effect|lazarus effect
+Puppet Master
+Night of the Demons
+April Fool's Day|april fools day
+Renfield
+Lord of Illusions
+Tales from the Darkside: the Movie|tales from the darkside
+The Messengers|messengers
+High Tension|haute tension
+Exorcist: The Beginning
+Bordello of Blood
+Needful Things
+Phantasm II
+Crawl
+The Rite|rite
+Raw
+Rings
+1922
+Mirrors
+Veronica
+The Haunting in Connecticut|haunting in connecticut
+The Dark Half|dark half
 Shelby Oaks
+Darkness Falls
+Horns
+Deliver Us from Evil
+47 Meters Down
+Saint Maud
+Urban Legends: Final Cut
+Antlers
+Fantasy Island
+Dr. Giggles|dr giggles
+The Collector|collector
+Thirst
+My Bloody Valentine 3D
+Red State
+Opus
+The House of the Devil|house of the devil
+See No Evil
+Boogeyman
+Stay Alive
+Come Play
+One Missed Call
+Ash
+Apollo 18
+Ringu|ring 1998
+Slender Man
+The Eye|eye
+The Unborn|unborn
+Don't Be Afraid of the Dark|dont be afraid of the dark
+Antebellum
+Fear Street|fear street part one: 1994|fear street 1994
+The Stepfather|stepfather
+His House
+Sorority Row
+V/H/S/Beyond
+Dark Skies
+Turistas
+The Possession|possession
+Apartment 7A
+The Reaping|reaping
+Watcher
+Lamb
+The Forest|forest
+The Collection|collection
+The Last Exorcism|last exorcism
+Gretel & Hansel|gretel and hansel
+The Devil Inside|devil inside
+The Innkeepers|innkeepers
+Chernobyl Diaries
+Wish Upon
+The Bye Bye Man|bye bye man
+AfrAId|afraid
+The Pyramid|pyramid
+The Last Exorcism Part II
+The Home|home
+Sting
+The Other Side of the Door
+The Gallows|gallows
+Winchester
+The Unholy|unholy
+Hell of a Summer
+A Classic Horror Story
+Deadstream
+Werewolves
+The Front Room|front room
+Prey for the Devil
+Stopmotion
+The Rule of Jenny Pen
+It Lives Inside
+Humane
 """, ['Name a horror or scary movie'], POP)
 
 simple('autobrand', """

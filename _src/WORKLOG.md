@@ -1458,3 +1458,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - ./filmbatch.sh ds... = blend run + AMBIG + mismatch line. If the question has no "movie/film" word pass EXTRA='--hints film,movie'.
 - Pattern: AMBIG where HINT is a year-tagged obscure film and EXACT is the same bare title -> switch to exact (but not when the bare page is a place/person/thing).
 - NEXT films: actionmovie ninetiesmovie animated spacemovie truestory comedy scarymovie nummovie franchise; TV: sitcom tvdrama reality gameshow hboshow adultcartoon nick cndisney netflix; SONGS: beatles swiftsong mjbeyonce karaoke xmassong disneysong onehit; rockband; PLACES; ANIMALS; broadway videogame boardgame podcast.
+
+## Build 279 shipped (29 Dec ~6:25pm ET) - FIX
+- Build 278 swapped "Batman"/"The Batman" and "Suicide Squad"/"The Suicide Squad" in superheromovie (same key after dropping "the"; first one in the list wins). aliaschk reported it but the && chain did not stop because the script exited 0. Fixed by swapping the lines back; aliaschk.sh now exits non-zero unless "alias differences 0", so `./aliaschk.sh && ... && ./shipit.sh` stops. Live ~10 min; regular list only.
