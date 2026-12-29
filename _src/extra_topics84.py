@@ -4551,232 +4551,232 @@ Gino
 
 # ---- Day 6 ----
 _rare_turn('Name a movie that came out in the 2000s (2000 through 2009)', POP, 'd_2000smovies', """
-Avatar
+The Devil Wears Prada|devil wears prada
+Troy
 The Dark Knight|dark knight
+No Country for Old Men
+The Prestige|prestige
 Gladiator
-Finding Nemo
-Shrek
-Mean Girls
-The Hangover|hangover
-Superbad
-Twilight
-Iron Man
-Spider-Man|spiderman|spider man
-Elf
-The Notebook|notebook
-Pirates of the Caribbean: The Curse of the Black Pearl|pirates of the caribbean|curse of the black pearl
+Inglourious Basterds|inglorious bastards|inglourious basterds
+Memento
+Avatar
+Batman Begins
+Casino Royale
+I, Robot|i robot
+The Departed|departed
+There Will Be Blood
+Catch Me If You Can
+X-Men|x men
 The Lord of the Rings: The Fellowship of the Ring|lord of the rings|fellowship of the ring|lotr
-Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
-Napoleon Dynamite
-Anchorman|anchorman the legend of ron burgundy
-Step Brothers
-Wedding Crashers
-The Incredibles|incredibles
+Cars
+Donnie Darko
+Mystic River
+The Notebook|notebook
+Iron Man
+Eternal Sunshine of the Spotless Mind|eternal sunshine
+Spirited Away
+Brokeback Mountain
+Shrek
+A Beautiful Mind|beautiful mind
+Spider-Man|spiderman|spider man
+Ratatouille
+Mamma Mia!|mamma mia
+Kill Bill|kill bill volume 1
+The Princess Diaries|princess diaries
+Atonement
+Minority Report
+Charlie and the Chocolate Factory
+Tropic Thunder
+Scary Movie
+I Am Legend
+O Brother, Where Art Thou?|o brother where art thou
+300
+Pirates of the Caribbean: The Curse of the Black Pearl|pirates of the caribbean|curse of the black pearl
+American Gangster
+The Lord of the Rings: The Return of the King|return of the king
+Juno
+Black Hawk Down
+Ocean's Eleven|oceans eleven|oceans 11
+Mean Girls
+The Bourne Identity|bourne identity
+Children of Men
+Zodiac
+The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
+Coraline
+Gangs of New York
+Legally Blonde
+Superbad
+Finding Nemo
+Twilight
+The Curious Case of Benjamin Button|benjamin button
+Pride & Prejudice|pride and prejudice
+Night at the Museum
+Million Dollar Baby
+Slumdog Millionaire
+Monsters, Inc.|monsters inc
+Crash
+Erin Brockovich
+Cast Away|castaway
 Up
 WALL-E|wall-e|walle
-Ratatouille
-Cars
-Monsters, Inc.|monsters inc
-Kung Fu Panda
-Madagascar
-Ice Age
-Lilo & Stitch|lilo and stitch
-Cast Away|castaway
-Remember the Titans
-Meet the Parents
-Ocean's Eleven|oceans eleven|oceans 11
-Legally Blonde
-Zoolander
-The Fast and the Furious|fast and the furious|fast and furious
-The 40-Year-Old Virgin|40 year old virgin
-Knocked Up
-Juno
-Training Day
-A Beautiful Mind|beautiful mind
-Memento
-The Bourne Identity|bourne identity
-Catch Me If You Can
-The Lord of the Rings: The Return of the King|return of the king
-The Lord of the Rings: The Two Towers|two towers|the two towers
-Chicago
-8 Mile
-Minority Report
-Signs
-My Big Fat Greek Wedding
-Kill Bill|kill bill volume 1
-School of Rock
-Love Actually
-Bruce Almighty
-Old School
-Dodgeball|dodgeball a true underdog story
-The Passion of the Christ|passion of the christ
-Harry Potter and the Goblet of Fire|goblet of fire
-Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
-Million Dollar Baby
-Eternal Sunshine of the Spotless Mind|eternal sunshine
-Shrek 2
-Spider-Man 2|spiderman 2
-National Treasure
-Batman Begins
-Brokeback Mountain
-Hitch
-Mr. & Mrs. Smith|mr and mrs smith
-War of the Worlds
-Charlie and the Chocolate Factory
-How the Grinch Stole Christmas|the grinch|grinch
-Revenge of the Sith|star wars revenge of the sith
-King Kong
-The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
-The Departed|departed
-Casino Royale
-Borat
-Talladega Nights
-The Devil Wears Prada|devil wears prada
-Little Miss Sunshine
-300
-Happy Feet
-Night at the Museum
-Scary Movie
-Bring It On
-Miss Congeniality
-The Princess Diaries|princess diaries
-Attack of the Clones|star wars attack of the clones
-The Polar Express|polar express
-White Chicks
-50 First Dates
-Click
-The Da Vinci Code|da vinci code
-The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
-Transformers
-No Country for Old Men
-There Will Be Blood
-I Am Legend
-Bee Movie
-The Simpsons Movie|simpsons movie
-Enchanted
-Hairspray
-Pearl Harbor
-The Ring|ring
-Saw
-Troy
-Freaky Friday
-The Matrix Reloaded|matrix reloaded
-Slumdog Millionaire
-Mamma Mia!|mamma mia
-Taken
-Tropic Thunder
-Pineapple Express
-Forgetting Sarah Marshall
-Gran Torino
-The Curious Case of Benjamin Button|benjamin button
-Hancock
-Inglourious Basterds|inglorious bastards|inglourious basterds
-The Blind Side|blind side
-District 9
-The Day After Tomorrow|day after tomorrow
-I, Robot|i robot
-Holes
-The Prestige|prestige
-She's the Man|shes the man
-The Bourne Ultimatum|bourne ultimatum
-New Moon|twilight new moon
-Sherlock Holmes
-The Proposal|proposal
-Bad Boys II|bad boys 2
-Blades of Glory
-Star Trek
-Zombieland
-Paranormal Activity
-The Hurt Locker|hurt locker
-Coraline
-(500) Days of Summer|500 days of summer
-Erin Brockovich
-Traffic
-X-Men|x men
-Cheaper by the Dozen
-Crash
-Walk the Line
-Sin City
-V for Vendetta
-The Longest Yard|longest yard
-Step Up
-Superman Returns
-Shaun of the Dead
-Alvin and the Chipmunks
-Marley & Me|marley and me
-Sex and the City
-The Princess and the Frog|princess and the frog
-2012
-Watchmen
-Lost in Translation
-High School Musical 3|high school musical 3 senior year
-Friday Night Lights
-Coach Carter
-Coyote Ugly
-Almost Famous
-Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon|crouching tiger
-O Brother, Where Art Thou?|o brother where art thou
-The Patriot|patriot
-The Perfect Storm|perfect storm
-Gone in 60 Seconds|gone in sixty seconds
-The Emperor's New Groove|emperors new groove
-Chicken Run
-Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
-Moulin Rouge!|moulin rouge
-Bridget Jones's Diary|bridget jones diary|bridget jones
-Spy Kids
-Black Hawk Down
-Super Troopers
-The Royal Tenenbaums|royal tenenbaums
-Amelie
-Spirited Away
-Donnie Darko
-Bolt
-Semi-Pro|semi pro
-Gangs of New York
-The Pianist|pianist
-28 Days Later
-Final Destination
-Collateral
-Ray
 The Aviator|aviator
-Sideways
-Garden State
-13 Going on 30
-A Cinderella Story|cinderella story
-Finding Neverland
-Pride & Prejudice|pride and prejudice
+Moulin Rouge!|moulin rouge
+Watchmen
+The Incredibles|incredibles
+Almost Famous
+The Ring|ring
+Transformers
+2012
+Pearl Harbor
+V for Vendetta
+Spider-Man 2|spiderman 2
+Meet the Parents
+Borat
+Training Day
+Napoleon Dynamite
+Saw
+War of the Worlds
+Harry Potter and the Goblet of Fire|goblet of fire
+Remember the Titans
+Love Actually
 Pan's Labyrinth|pans labyrinth
-Blood Diamond
-Children of Men
-Nacho Libre
-Accepted
-Rocky Balboa
-Dreamgirls
-Zodiac
-Atonement
-American Gangster
-Hot Fuzz
-Disturbia
+28 Days Later
+The Fast and the Furious|fast and the furious|fast and furious
+The Lord of the Rings: The Two Towers|two towers|the two towers
 Cloverfield
-Role Models
-Yes Man
-Wanted
-Angels & Demons|angels and demons
-Up in the Air
+The Blind Side|blind side
+The Hangover|hangover
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
+The Day After Tomorrow|day after tomorrow
+(500) Days of Summer|500 days of summer
+The Da Vinci Code|da vinci code
+Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
 Fantastic Mr. Fox|fantastic mr fox
-Mystic River
-Monsters vs. Aliens|monsters vs aliens
-The Bucket List|bucket list
+The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
+Gran Torino
+Paranormal Activity
+White Chicks
+The Pianist|pianist
+Hancock
+The Princess and the Frog|princess and the frog
+Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon|crouching tiger
+Revenge of the Sith|star wars revenge of the sith
+Amelie
+National Treasure
+District 9
+King Kong
+Star Trek
+The Patriot|patriot
 Big Fish
-Seabiscuit
-Miracle
-Glory Road
-Invincible
-We Are Marshall
-The Rookie|rookie
+Taken
+Collateral
+Lost in Translation
+Signs
+Little Miss Sunshine
+Lilo & Stitch|lilo and stitch
+Rocky Balboa
+13 Going on 30
+Hot Fuzz
+Holes
+The Matrix Reloaded|matrix reloaded
+Shrek 2
+Attack of the Clones|star wars attack of the clones
+The Proposal|proposal
+School of Rock
+Shaun of the Dead
+Hairspray
+8 Mile
+The 40-Year-Old Virgin|40 year old virgin
+Blood Diamond
+Sin City
+Madagascar
+The Bourne Ultimatum|bourne ultimatum
+Superman Returns
+Old School
+The Perfect Storm|perfect storm
+Zoolander
+The Royal Tenenbaums|royal tenenbaums
+Knocked Up
+Chicken Run
+Mr. & Mrs. Smith|mr and mrs smith
+Final Destination
+Ice Age
+Sherlock Holmes
+Chicago
 Radio
+Kung Fu Panda
+Up in the Air
+Click
+The Hurt Locker|hurt locker
+Happy Feet
+How the Grinch Stole Christmas|the grinch|grinch
+Bring It On
+Sex and the City
+Enchanted
+Friday Night Lights
+Talladega Nights
+50 First Dates
+Angels & Demons|angels and demons
+Forgetting Sarah Marshall
+My Big Fat Greek Wedding
+Bee Movie
+Step Brothers
+Coyote Ugly
+The Simpsons Movie|simpsons movie
+The Polar Express|polar express
+Bruce Almighty
+Nacho Libre
+Seabiscuit
+Miss Congeniality
+Anchorman|anchorman the legend of ron burgundy
+Traffic
+Bolt
+Hitch
+Wedding Crashers
+Dodgeball|dodgeball a true underdog story
+Bridget Jones's Diary|bridget jones diary|bridget jones
+We Are Marshall
+She's the Man|shes the man
+Super Troopers
+Elf
+The Bucket List|bucket list
+Cheaper by the Dozen
+Walk the Line
+The Longest Yard|longest yard
+Freaky Friday
+Wanted
+Gone in 60 Seconds|gone in sixty seconds
+Alvin and the Chipmunks
+Monsters vs. Aliens|monsters vs aliens
+Ray
+Sideways
+Dreamgirls
+Disturbia
+Coach Carter
+Marley & Me|marley and me
+Spy Kids
+The Rookie|rookie
+Finding Neverland
+Invincible
+Yes Man
+Bad Boys II|bad boys 2
+Step Up
+Garden State
+Pineapple Express
+High School Musical 3|high school musical 3 senior year
+Accepted
+Miracle
+Blades of Glory
+Role Models
+Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
+Glory Road
 Kicking & Screaming|kicking and screaming
+Semi-Pro|semi pro
+New Moon|twilight new moon
+The Passion of the Christ|passion of the christ
+A Cinderella Story|cinderella story
+The Emperor's New Groove|emperors new groove
+Zombieland
 """, """
 Titanic
 The Matrix|matrix
@@ -4820,314 +4820,314 @@ _rare_turn('Name an NBA guard, past or present (point guards and shooting guards
 Michael Jordan|jordan|mj
 Stephen Curry|steph curry|curry|steph
 Kobe Bryant|kobe
+Luka Doncic|luka|doncic
 Magic Johnson|magic
-Allen Iverson|iverson|ai
-Dwyane Wade|d wade|wade|dwayne wade
+Russell Westbrook|westbrook
+Klay Thompson|klay
+Bronny James|bronny
+LaMelo Ball|lamelo
+Jason Williams|white chocolate
 James Harden|harden
 Kyrie Irving|kyrie
-Russell Westbrook|westbrook
-Luka Doncic|luka|doncic
-Chris Paul|cp3
-Damian Lillard|lillard|dame
-Klay Thompson|klay
+Lonzo Ball|lonzo
+Allen Iverson|iverson|ai
+Jalen Brunson|brunson
+Muggsy Bogues|muggsy
 Shai Gilgeous-Alexander|sga|shai|shai gilgeous alexander
-Anthony Edwards|ant|ant edwards
+Tyrese Maxey|maxey
+Chris Paul|cp3
+Iman Shumpert
+Dwyane Wade|d wade|wade|dwayne wade
+Ja Morant|morant|ja
+Donovan Mitchell
+Dennis Schroder
+Cade Cunningham|cade
 Derrick Rose|d rose
 Steve Nash|nash
-Ja Morant|morant|ja
-Devin Booker|booker
-Donovan Mitchell
-Trae Young|trae
-Jason Kidd|kidd
-John Stockton|stockton
-Isiah Thomas
-Reggie Miller
-Ray Allen
-Jerry West
-Oscar Robertson|big o
-Pete Maravich|pistol pete|maravich
-Gary Payton|payton|the glove
-Clyde Drexler|drexler
-Penny Hardaway|anfernee hardaway|penny
-Vince Carter
-Tracy McGrady|t-mac|tmac|mcgrady
-Manu Ginobili|ginobili|manu
 Tony Parker
-Jalen Brunson|brunson
-Tyrese Haliburton|haliburton
-Tyrese Maxey|maxey
-LaMelo Ball|lamelo
-Lonzo Ball|lonzo
-De'Aaron Fox|deaaron fox|fox
-Zach LaVine|lavine
-Bradley Beal|beal
-CJ McCollum|mccollum
-Jrue Holiday|holiday
-Kyle Lowry|lowry
-DeMar DeRozan|derozan
-John Wall
-Rajon Rondo|rondo
-Chauncey Billups|billups
-Rip Hamilton|richard hamilton
-Baron Davis
-Gilbert Arenas|arenas|agent zero
-Stephon Marbury|marbury
-Steve Francis
-Deron Williams
-Kemba Walker|kemba
-Isaiah Thomas
-Mike Conley|conley
+Anthony Edwards|ant|ant edwards
+Damian Lillard|lillard|dame
 Jeremy Lin|lin
-Derek Fisher|fisher
-Tim Hardaway
-Mitch Richmond
-Joe Dumars|dumars
-Mark Price
-Kevin Johnson
-Muggsy Bogues|muggsy
-Spud Webb
-Nate Robinson
-Jason Williams|white chocolate
-Mike Bibby|bibby
-Sam Cassell|cassell
-Nick Van Exel|van exel
-Latrell Sprewell|sprewell
-Michael Redd|redd
-Joe Johnson
-Jason Terry
-Jamal Crawford
-Lou Williams
-J.R. Smith|jr smith
-JJ Redick|redick
-Danny Green
-Marcus Smart|smart
-Fred VanVleet|vanvleet
-Dejounte Murray
-Jamal Murray
-Darius Garland|garland
-Cade Cunningham|cade
-Jalen Green
-Josh Giddey|giddey
-Austin Reaves|reaves
-D'Angelo Russell|dangelo russell
-Jordan Clarkson|clarkson
-Jordan Poole|poole
-Tyler Herro|herro
-Desmond Bane|bane
-Anfernee Simons|simons
-Coby White
-Cam Thomas
-Derrick White
-Alex Caruso|caruso
-Patrick Beverley|beverley|pat bev
-Seth Curry
-Dell Curry
 Steve Kerr|kerr
-John Paxson|paxson
-B.J. Armstrong|bj armstrong
-Ron Harper
-Byron Scott
-Michael Cooper
-Dennis Johnson
-Mark Jackson
-Damon Stoudamire
-Vinnie Johnson|the microwave
-Rolando Blackman
-Derek Harper
-Jo Jo White
-Bill Sharman
-Kyle Korver|korver
-Paul Westphal
-Doug Collins
-Vernon Maxwell
-Steve Smith
-Jalen Rose
-Michael Finley
-Eric Gordon
-Dennis Schroder
-Iman Shumpert
+Jason Kidd|kidd
+Austin Reaves|reaves
+Devin Booker|booker
+DeMar DeRozan|derozan
+Trae Young|trae
+Tyrese Haliburton|haliburton
+Pete Maravich|pistol pete|maravich
+Jeff Teague
+Jerry West
+JJ Redick|redick
+John Stockton|stockton
+Tracy McGrady|t-mac|tmac|mcgrady
+Rajon Rondo|rondo
+Vince Carter
+Jrue Holiday|holiday
+Ray Allen
+Gilbert Arenas|arenas|agent zero
+Mike Conley|conley
+Seth Curry
 Markelle Fultz
-Buddy Hield
-Donte DiVincenzo
-Josh Hart
-Kentavious Caldwell-Pope|kcp
-Norman Powell
-Malik Monk
-Jalen Williams
-T.J. McConnell|tj mcconnell
-Payton Pritchard
-Mo Williams
-Larry Hughes
-J.j. Barea|jj barea
-Rex Chapman
-Jerry Sloan
-Bobby Hurley
-Danny Ainge|ainge
-Bob Cousy|cousy
-Walt Frazier|clyde frazier|frazier
-Earl Monroe|earl the pearl
-Dave Bing|bing
-Nate Archibald|tiny archibald
-George Gervin|gervin|iceman
-David Thompson
-Sidney Moncrief|moncrief
-Maurice Cheeks|mo cheeks
-Lenny Wilkens|wilkens
-Hal Greer
-Sam Jones
-Gail Goodrich|goodrich
-Calvin Murphy
-World B. Free|world b free
-Rod Strickland|strickland
-Terry Porter
-Kenny Anderson
+Jalen Green
+Penny Hardaway|anfernee hardaway|penny
+Gary Payton|payton|the glove
+Stephon Castle
+Isiah Thomas
+Jordan Clarkson|clarkson
 Kenny Smith|the jet
-Avery Johnson
+Isaiah Thomas
+Kyle Lowry|lowry
+Delonte West
+Marcus Smart|smart
+Joe Johnson
+Ron Harper
+Josh Giddey|giddey
+Dell Curry
+Cole Anthony
+Bob Cousy|cousy
+Reggie Miller
+D'Angelo Russell|dangelo russell
+J.R. Smith|jr smith
+Jamal Murray
+Derek Fisher|fisher
+Zach LaVine|lavine
+Manu Ginobili|ginobili|manu
+Chauncey Billups|billups
+John Wall
+Oscar Robertson|big o
+Payton Pritchard
+Clyde Drexler|drexler
+Kentavious Caldwell-Pope|kcp
+Jordan Poole|poole
+Jalen Rose
+Baron Davis
+Stephon Marbury|marbury
+Victor Oladipo|oladipo
+Patrick Beverley|beverley|pat bev
+Dejounte Murray
+Josh Hart
+Bradley Beal|beal
+Fred VanVleet|vanvleet
+Dyson Daniels
+Norman Powell
+Jamal Crawford
+Derrick White
+Donte DiVincenzo
+De'Aaron Fox|deaaron fox|fox
+Jaden Ivey
+Vernon Maxwell
+Buddy Hield
+Tyler Herro|herro
+Scoot Henderson
+Kemba Walker|kemba
+Ricky Rubio|rubio
+World B. Free|world b free
+Kyle Korver|korver
+Alex Caruso|caruso
+Bennedict Mathurin
+Collin Sexton
+Tony Allen
+Jalen Williams
+Nate Robinson
+CJ McCollum|mccollum
+Walt Frazier|clyde frazier|frazier
+Reed Sheppard
+Danny Green
+Cam Thomas
+Kevin Johnson
+Lou Williams
+Deron Williams
+Tim Hardaway
+Anfernee Simons|simons
+Darius Garland|garland
+Norm Nixon
+Byron Scott
+Patty Mills
+Brandon Jennings
+Spud Webb
+Mark Jackson
+Bogdan Bogdanovic
+Danny Ainge|ainge
+Malcolm Brogdon
+Mike Bibby|bibby
+Michael Cooper
+George Gervin|gervin|iceman
+Kevin Huerter
+Tim Hardaway Jr.|tim hardaway jr
 Mahmoud Abdul-Rauf|mahmoud abdul rauf|chris jackson
-Allan Houston
-John Starks|starks
+Luke Kennard
+Jalen Suggs
+Kevin Porter
+O.J. Mayo|oj mayo
+Latrell Sprewell|sprewell
+Brandon Roy
+Dennis Johnson
+Jerry Stackhouse|stackhouse
+Lenny Wilkens|wilkens
+Kenny Anderson
+Desmond Bane|bane
+Terry Rozier
+T.J. McConnell|tj mcconnell
+Sam Cassell|cassell
+Steve Francis
+Damon Stoudamire
+Maurice Cheeks|mo cheeks
+David Thompson
+Keyonte George
+Immanuel Quickley
+Monta Ellis
+Jason Terry
+Doug Collins
+Malik Monk
+Mark Price
+Devin Vassell
+Mitch Richmond
+Ish Smith
+Shaun Livingston|livingston
+Doug Christie
+Andrew Nembhard
+Tyreke Evans
+Joe Dumars|dumars
+Earl Monroe|earl the pearl
+Coby White
+Sasha Vujacic
+Rip Hamilton|richard hamilton
 Jeff Hornacek|hornacek
+Dennis Smith Jr.
+Tre Jones
+Tyus Jones
+Mo Williams
+K.C. Jones|kc jones
+Bobby Hurley
+Eric Gordon
+Nick Van Exel|van exel
+John Starks|starks
+Nate Archibald|tiny archibald
+Jerry Sloan
+Goran Dragic|dragic
+Calvin Murphy
+J.j. Barea|jj barea
+Andre Miller
+Larry Hughes
+Michael Carter-Williams
+Mookie Blaylock|blaylock
+Dion Waiters
+Shaedon Sharpe
+Sidney Moncrief|moncrief
 Dan Majerle|majerle
 Eddie Jones
-Jerry Stackhouse|stackhouse
-Brandon Roy
-Monta Ellis
-Tyreke Evans
-Brandon Jennings
-Jameer Nelson
-Raymond Felton|felton
-Devin Harris
-Andre Miller
-Kirk Hinrich|hinrich
-Ben Gordon
-Leandro Barbosa|barbosa
-Shaun Livingston|livingston
-Goran Dragic|dragic
-Ricky Rubio|rubio
-Victor Oladipo|oladipo
-Devin Vassell
-Spencer Dinwiddie
-Malcolm Brogdon
-Terry Rozier
-Collin Sexton
-Scoot Henderson
-Immanuel Quickley
-Norm Nixon
-Andrew Toney
-Gus Williams
-Micheal Ray Richardson
-Reggie Theus
-Mario Elie
-Nick Anderson
-Dennis Scott
-Dana Barros
-Dee Brown
-Kendall Gill
-Jim Jackson
-Raja Bell
-Jose Calderon
-Tony Allen
-Kevin Martin
-Jeff Teague
-George Hill
-Eric Bledsoe
-Reggie Jackson
-Patty Mills
-Wesley Matthews
-Avery Bradley
-Dion Waiters
-Michael Carter-Williams
-Bogdan Bogdanovic
-Gary Trent Jr.
-Tyus Jones
-Cole Anthony
-Jaden Ivey
-Bennedict Mathurin
-Keyonte George
-Shaedon Sharpe
-Andrew Nembhard
-Jarrett Jack
-Bobby Jackson
-Doug Christie
-Cuttino Mobley
-Ricky Davis
-Quentin Richardson
-Eddie House
-Delonte West
-Sasha Vujacic
-Jordan Farmar
-Smush Parker
-DeShawn Stevenson
-Norm Van Lier
-Ernie DiGregorio|ernie d
-Scott Skiles
-Sleepy Floyd|eric floyd
-Greg Anthony
-Jalen Suggs
-Bronny James|bronny
-Stephon Castle
-Reed Sheppard
-Dyson Daniels
-Tim Hardaway Jr.|tim hardaway jr
-Mookie Blaylock|blaylock
-Terrell Brandon
-Alvin Robertson
-Earl Boykins|boykins
-Hersey Hawkins
-Fat Lever
-Dale Ellis
-Ricky Pierce
-K.C. Jones|kc jones
-O.J. Mayo|oj mayo
-Slater Martin
-Bob Davies
-Randy Smith
-Phil Ford
-Otis Birdsong
-Darrell Griffith|dr. dunkenstein
-John Lucas
-Sherman Douglas
-Rudy Fernandez
-Elfrid Payton
-Emmanuel Mudiay
-Dennis Smith Jr.
-Gary Harris
-Luke Kennard
-Kevin Huerter
-Tre Jones
-Monte Morris
-Max Christie
+Rod Strickland|strickland
+Sam Jones
 Kris Dunn
-Delon Wright
-Ish Smith
-T.J. Ford|tj ford
-Luke Ridnour
-Speedy Claxton
+Ben Gordon
+Allan Houston
+Avery Johnson
+Emmanuel Mudiay
+Jameer Nelson
+Michael Redd|redd
+Jo Jo White
 Daniel Gibson|boobie gibson
-Hot Rod Hundley
-Slick Watts
-Lucius Allen
-Walt Hazzard
-Guy Rodgers
-Larry Costello
-Richie Guerin
-Dick McGuire
-Carl Braun
-Andy Phillip
-Frank Ramsey
-Don Chaney
-Dick Barnett
-Jeff Mullins
+Max Christie
+Dave Bing|bing
+Avery Bradley
+Leandro Barbosa|barbosa
+Spencer Dinwiddie
+Bill Sharman
+Paul Westphal
+Reggie Theus
+Kirk Hinrich|hinrich
+B.J. Armstrong|bj armstrong
+Jim Jackson
+Eddie House
+Micheal Ray Richardson
+John Paxson|paxson
+Alvin Robertson
+Michael Finley
+Gail Goodrich|goodrich
+Raymond Felton|felton
+George Hill
+Elfrid Payton
+Reggie Jackson
+Greg Anthony
+Sleepy Floyd|eric floyd
+Eric Bledsoe
+Gary Trent Jr.
+Gary Harris
+Scott Skiles
+John Lucas
+Earl Boykins|boykins
+Fat Lever
+Nick Anderson
+Steve Smith
+Wesley Matthews
+Jordan Farmar
+Rex Chapman
+Ricky Davis
+Raja Bell
+Kevin Martin
+Jose Calderon
+Andrew Toney
 Jimmy Walker
-Archie Clark
-Kevin Porter
-Brian Winters
-Quinn Buckner
+Smush Parker
+Quentin Richardson
+Monte Morris
+Kendall Gill
+Dennis Scott
+Hal Greer
+Derek Harper
+Dale Ellis
+Cuttino Mobley
+T.J. Ford|tj ford
+Rolando Blackman
+Jarrett Jack
+Dee Brown
+Terry Porter
+Vinnie Johnson|the microwave
+Devin Harris
+Gus Williams
+Mario Elie
+Speedy Claxton
+Phil Ford
+Dana Barros
+Delon Wright
 Johnny Dawkins
+Rudy Fernandez
+DeShawn Stevenson
+Don Chaney
+Quinn Buckner
+Hersey Hawkins
+Luke Ridnour
+Darrell Griffith|dr. dunkenstein
+Terrell Brandon
+Otis Birdsong
+Frank Ramsey
+Larry Costello
+Ricky Pierce
+Dick Barnett
+Walt Hazzard
+Bobby Jackson
+Brian Winters
+Travis Best
+Richie Guerin
+Ernie DiGregorio|ernie d
+Randy Smith
+Sherman Douglas
+Norm Van Lier
+Guy Rodgers
+Hot Rod Hundley
+Lucius Allen
+Slick Watts
 Pooh Richardson
 Bimbo Coles
+Dick McGuire
+Bob Davies
 Vern Fleming
-Travis Best
+Carl Braun
+Slater Martin
+Jeff Mullins
+Andy Phillip
+Archie Clark
 """, """
 LeBron James|lebron
 Shaquille O'Neal|shaq|shaquille oneal
@@ -5162,170 +5162,170 @@ Draymond Green|draymond
 """)
 
 _rare_turn('Name a famous guitarist (lead, rhythm or acoustic - not a drummer or a bass player)', 'Music', 'd_guitarists', """
-Jimi Hendrix|hendrix
+Elvis Presley|elvis
+Taylor Swift
+Bob Dylan|dylan
+Prince
+John Lennon|lennon
+George Harrison|harrison
+Johnny Cash|cash
+Willie Nelson
 Eric Clapton|clapton
-Eddie Van Halen|van halen|evh
+Kurt Cobain|cobain
+Lenny Kravitz|kravitz
+Jimi Hendrix|hendrix
+Bruce Springsteen|springsteen
+Ed Sheeran|sheeran
+Paul Simon
+Neil Young
+Lindsey Buckingham|buckingham
 Jimmy Page|page
+Brian May
+Joe Walsh|walsh
+Tom Petty|petty
 Slash
 Keith Richards|richards
-Carlos Santana|santana
-B.B. King|bb king
-Prince
-Chuck Berry
-Stevie Ray Vaughan|srv|stevie ray vaughn
-John Mayer|mayer
-Kurt Cobain|cobain
-Brian May
-George Harrison|harrison
-Angus Young|angus
-David Gilmour|gilmour
-The Edge|edge
-Jeff Beck|beck
-Pete Townshend|townshend
-Tony Iommi|iommi
-Jerry Garcia|garcia
-Randy Rhoads|rhoads
-Duane Allman
-Les Paul
-John Lennon|lennon
-Bruce Springsteen|springsteen
-Tom Petty|petty
-Neil Young
-Jack White
-Tom Morello|morello
-Kirk Hammett|hammett
-James Hetfield|hetfield
-Joe Perry
-Dimebag Darrell|dimebag
-Buddy Guy
-Robert Johnson
-Muddy Waters
-Chet Atkins|atkins
-Joe Satriani|satriani
-Steve Vai|vai
-Yngwie Malmsteen|yngwie|malmsteen
-John Frusciante|frusciante
-Ace Frehley|frehley
-Mark Knopfler|knopfler
-Billy Gibbons|gibbons
-Keith Urban
-Brad Paisley|paisley
-Vince Gill
-Willie Nelson
-Bo Diddley
-Buddy Holly
-Link Wray
-Dick Dale
-Ritchie Blackmore|blackmore
-Ronnie Wood|ron wood
-Peter Frampton|frampton
-Bonnie Raitt|raitt
-Joan Jett
-Joe Walsh|walsh
-Don Felder|felder
-Lindsey Buckingham|buckingham
-Peter Green
-Rory Gallagher
-Gary Moore
-Johnny Marr|marr
-Noel Gallagher
-Jonny Greenwood|greenwood
-Zakk Wylde|wylde
-Dave Mustaine|mustaine
-Richie Sambora|sambora
-Alex Lifeson|lifeson
-Ted Nugent|nugent
 Frank Zappa|zappa
-John Fogerty|fogerty
-Billie Joe Armstrong|billie joe
-Tom DeLonge|delonge
-Dave Navarro|navarro
-Mike McCready|mccready
-Jerry Cantrell|cantrell
-Kim Thayil|thayil
-Billy Corgan|corgan
-St. Vincent|st vincent|annie clark
-Neal Schon|schon
-Malcolm Young
-Nancy Wilson
-Sister Rosetta Tharpe|rosetta tharpe
-H.E.R.|her
-Gary Clark Jr.|gary clark jr
-Joe Bonamassa|bonamassa
-Derek Trucks|trucks
-Izzy Stradlin|izzy
-Lenny Kravitz|kravitz
-Warren Haynes|haynes
-Dickey Betts|betts
-Synyster Gates
-Nuno Bettencourt|nuno
-Mick Mars
-Dave Matthews
-Steve Howe
-Robert Fripp|fripp
-Steve Lukather|lukather
-Robby Krieger|krieger
-Glen Campbell
-Wolfgang Van Halen|wolfgang
-Albert King
-Freddie King
-T-Bone Walker|t bone walker
-John Lee Hooker|hooker
-Django Reinhardt|django
-Wes Montgomery
-George Benson|benson
-Pat Metheny|metheny
-Andres Segovia|segovia
-Tommy Emmanuel
-Tim Henson
-Ed Sheeran|sheeran
-Nile Rodgers
-Johnny Ramone
-Steve Jones
-Joe Strummer|strummer
-Kenny Wayne Shepherd
-Glenn Tipton|tipton
-K.K. Downing|kk downing
-Adrian Smith
-Dave Murray
-Kerry King
-Scott Ian
-Trey Anastasio|trey|anastasio
-John Petrucci|petrucci
-Eric Johnson
-Lita Ford
-Orianthi
-Brian Setzer|setzer
-Chris Stapleton|stapleton
-Billy Strings
-Marcus King
-Mick Taylor
-Bob Dylan|dylan
-Johnny Cash|cash
-Taylor Swift
-Elvis Presley|elvis
-Paul Simon
+Buddy Holly
+Jack White
+Eddie Van Halen|van halen|evh
+Mark Knopfler|knopfler
+Keith Urban
 James Taylor
-Mike Campbell
-Elliot Easton
-Rick Nielsen|nielsen
-Tom Scholz|scholz
-Mick Ronson|ronson
-Steve Cropper|cropper
-Scotty Moore
-Carl Perkins
-Duane Eddy
-Roy Clark
+Vince Gill
+James Hetfield|hetfield
+Billy Corgan|corgan
+Jeff Beck|beck
+David Gilmour|gilmour
+John Fogerty|fogerty
+John Mayer|mayer
+Chuck Berry
+Carlos Santana|santana
+Glen Campbell
+John Frusciante|frusciante
+Billie Joe Armstrong|billie joe
+Stevie Ray Vaughan|srv|stevie ray vaughn
+Chris Stapleton|stapleton
+Tom Morello|morello
+Ronnie Wood|ron wood
+Dimebag Darrell|dimebag
+Joan Jett
+Angus Young|angus
+Pete Townshend|townshend
+Noel Gallagher
+Richie Sambora|sambora
+Dave Navarro|navarro
+Dave Mustaine|mustaine
+Peter Green
+Brad Paisley|paisley
+Jerry Garcia|garcia
+Robert Johnson
+St. Vincent|st vincent|annie clark
+Billy Strings
+Nancy Wilson
+Peter Frampton|frampton
+Don Felder|felder
+Kirk Hammett|hammett
+Johnny Marr|marr
+Ace Frehley|frehley
+Tony Iommi|iommi
+Steve Lukather|lukather
+Dave Matthews
+Nile Rodgers
+Ted Nugent|nugent
+Alex Lifeson|lifeson
+H.E.R.|her
+Joe Bonamassa|bonamassa
+Jerry Cantrell|cantrell
+Ritchie Blackmore|blackmore
+Gary Moore
+Robert Fripp|fripp
+Joe Strummer|strummer
+Billy Gibbons|gibbons
+Steve Vai|vai
+Mick Mars
+Zakk Wylde|wylde
+Tom DeLonge|delonge
+B.B. King|bb king
+Bonnie Raitt|raitt
+Wolfgang Van Halen|wolfgang
+Randy Rhoads|rhoads
+Mick Taylor
+Rory Gallagher
+Duane Allman
 Jerry Reed
-Merle Travis
-Doc Watson
-Tony Rice
+Neal Schon|schon
+The Edge|edge
+Marcus King
+Buddy Guy
+George Benson|benson
+Derek Trucks|trucks
+Johnny Ramone
+Muddy Waters
+Izzy Stradlin|izzy
+Malcolm Young
+Yngwie Malmsteen|yngwie|malmsteen
+Lita Ford
+Nuno Bettencourt|nuno
+Roy Clark
 Susan Tedeschi|tedeschi
+Jonny Greenwood|greenwood
+Joe Satriani|satriani
+Joe Perry
+Django Reinhardt|django
+Orianthi
+Tim Henson
+Robby Krieger|krieger
+Mick Ronson|ronson
+Bo Diddley
+Steve Cropper|cropper
+Pat Metheny|metheny
+Dickey Betts|betts
+Steve Jones
+Scott Ian
+Les Paul
+Tom Scholz|scholz
+Mike Campbell
+Eric Johnson
+Mike McCready|mccready
+Brian Setzer|setzer
+Steve Howe
+Sister Rosetta Tharpe|rosetta tharpe
+John Lee Hooker|hooker
+Chet Atkins|atkins
+Trey Anastasio|trey|anastasio
+Carl Perkins
+Adrian Smith
+Kim Thayil|thayil
+Dave Murray
+Warren Haynes|haynes
+Synyster Gates
+Kerry King
+Link Wray
+Rick Nielsen|nielsen
+Albert King
+Kenny Wayne Shepherd
+Dick Dale
+Gary Clark Jr.|gary clark jr
+Tommy Emmanuel
 Jonny Lang
-Robert Cray|cray
-Kaki King
-Mdou Moctar
+John Petrucci|petrucci
+Duane Eddy
+Doc Watson
+Elliot Easton
+Glenn Tipton|tipton
+Wes Montgomery
+Freddie King
+K.K. Downing|kk downing
 Tosin Abasi|abasi
+Robert Cray|cray
+T-Bone Walker|t bone walker
+Merle Travis
+Andres Segovia|segovia
+Scotty Moore
+Tony Rice
+Mdou Moctar
+Kaki King
 """, """
 Ringo Starr|ringo
 Neil Peart|peart
@@ -5361,203 +5361,203 @@ Alex Van Halen
 """)
 
 _rare_turn('Name a reality competition show where contestants are voted off, cut or eliminated', POP, 'd_realitycomp', """
-Survivor
-The Bachelor|bachelor
-American Idol
-The Voice|voice
 Dancing with the Stars|dwts
-Big Brother
-The Amazing Race|amazing race
-The Bachelorette|bachelorette
-America's Got Talent|americas got talent|agt
-Top Chef
+The Traitors|traitors
+The Great British Bake Off|great british bake off|great british baking show|bake off
+Survivor
+The Voice|voice
+Strictly Come Dancing|strictly
 Hell's Kitchen|hells kitchen
 MasterChef|master chef
-The Masked Singer|masked singer
 RuPaul's Drag Race|rupauls drag race|drag race
-Project Runway
-America's Next Top Model|americas next top model|antm
-The Apprentice|apprentice
-Love Island
-Love Is Blind
+American Idol
+America's Got Talent|americas got talent|agt
 The Challenge|challenge
-The Traitors|traitors
-Squid Game: The Challenge|squid game the challenge
-Fear Factor
-The Biggest Loser|biggest loser
-So You Think You Can Dance|sytycd
-The X Factor|x factor
-Bachelor in Paradise
-Too Hot to Handle
-The Circle|circle
-Chopped
-The Great British Bake Off|great british bake off|great british baking show|bake off
-American Ninja Warrior|ninja warrior
-Wipeout
-Beast Games
-Cupcake Wars
-Iron Chef|iron chef america
-Beat Bobby Flay
-Nailed It!|nailed it
-Is It Cake?|is it cake
-Lego Masters
-Tough as Nails
-Alone
-The Mole|mole
-Temptation Island
-Are You the One?|are you the one
-Flavor of Love
-Rock of Love
-I Love New York
-Joe Millionaire
-Average Joe
-Beauty and the Geek
-Paradise Hotel
-Perfect Match
-FBoy Island|fboy island
-Ink Master
-Face Off
-Forged in Fire
-Blown Away
-Making the Cut
-Strictly Come Dancing|strictly
+Real World/road Rules Challenge
+Love Island
+The Masked Singer|masked singer
+The Amazing Race|amazing race
 Britain's Got Talent|britains got talent|bgt
-The Golden Bachelor|golden bachelor
-Next in Fashion
-Top Shot
-Last Comic Standing
-Star Search
-America's Best Dance Crew|americas best dance crew|abdc
-World of Dance
-Making the Band
-Nashville Star
-The Sing-Off|sing off|the sing off
-Celebrity Apprentice|the celebrity apprentice
-The Weakest Link|weakest link
-Celebrity Big Brother
+Alone
+Project Runway
+Love Is Blind
+The X Factor|x factor
+Big Brother
+The Apprentice|apprentice
+America's Next Top Model|americas next top model|antm
+RuPaul's Drag Race All Stars|drag race all stars|all stars
 I'm a Celebrity... Get Me Out of Here!|im a celebrity get me out of here|im a celebrity
-Top Chef Masters
 Special Forces: World's Toughest Test|special forces
 RuPaul's Drag Race UK|drag race uk
-RuPaul's Drag Race All Stars|drag race all stars|all stars
-Claim to Fame
-Kid Nation
-The Challenge: All Stars|challenge all stars
-Rock the Block
-The Ultimate Fighter|ultimate fighter
-The Ultimatum|ultimatum
-Real World/road Rules Challenge
-Design Star|hgtv design star
-Worst Cooks in America|worst cooks
-Guy's Grocery Games|guys grocery games|triple g
+Scream Queens
+Temptation Island
 Tournament of Champions
-Food Network Star|the next food network star
-Halloween Baking Championship
-Holiday Baking Championship
-Kids Baking Championship
-MasterChef Junior|masterchef jr
-Next Level Chef
-The Next Iron Chef|next iron chef
-The Great Food Truck Race|great food truck race
-Battlebots
-The Great American Baking Show|great american baking show
-Crime Scene Kitchen
-BBQ Brawl
-Chopped Junior
-Cutthroat Kitchen
-Deal or No Deal Island
-Physical: 100|physical 100
-The Devil's Plan|devils plan
-Rhythm + Flow|rhythm and flow
-Building the Band
-Tough Enough
-Road Rules
-Spring Baking Championship
-The Glee Project|glee project
+Top Chef
+The Bachelor|bachelor
+Fear Factor
+Canada's Drag Race
+The Great Pottery Throw Down|pottery throw down
 Culinary Class Wars
-Naked and Afraid: Last One Standing|naked and afraid last one standing
+American Ninja Warrior|ninja warrior
+Ink Master
+The Devil's Plan|devils plan
+Beat Bobby Flay
+Iron Chef|iron chef america
+The Bachelorette|bachelorette
+Australian Survivor
+So You Think You Can Dance|sytycd
+Million Dollar Secret
+Celebrity Big Brother
+Too Hot to Handle
+Physical: 100|physical 100
+Perfect Match
+Beast Games
+The Ultimate Fighter|ultimate fighter
+House of Villains
+Forged in Fire
+Robot Wars
+The Great American Baking Show|great american baking show
+The Biggest Loser|biggest loser
 Outlast
+Next Level Chef
+The Great British Sewing Bee|sewing bee
+Battlebots
+Squid Game: The Challenge|squid game the challenge
+Lip Sync Battle
+The Mole|mole
+Chopped
+Destination X
+Worst Cooks in America|worst cooks
+Wipeout
+The Circle|circle
+Deal or No Deal Island
+Building the Band
+Star Search
+Last One Laughing|lol: last one laughing
+American Song Contest
+Lego Masters
+Pop Idol
+Last Comic Standing
+Is It Cake?|is it cake
+Are You the One?|are you the one
+Hunted
+Celebrity Apprentice|the celebrity apprentice
+The Boulet Brothers' Dragula|dragula
+Dancing on Ice
+Flavor of Love
+The Great Food Truck Race|great food truck race
+Kid Nation
+Tough Enough
+The Glee Project|glee project
+FBoy Island|fboy island
+Rock of Love
+MasterChef Junior|masterchef jr
+The Weakest Link|weakest link
+The Ultimatum|ultimatum
+BBQ Brawl
+Road Rules
+Australian Idol
+Kids Baking Championship
 Ex on the Beach
+Food Network Star|the next food network star
+Claim to Fame
+Legendary
+99 to Beat
+Crime Scene Kitchen
+The Summit|summit
+Average Joe
+Glow Up
+Next in Fashion
+Barbecue Showdown|american barbecue showdown
+Making the Band
+Blown Away
+Bachelor in Paradise
+Nailed It!|nailed it
+America's Best Dance Crew|americas best dance crew|abdc
+Joe Millionaire
+Naked and Afraid: Last One Standing|naked and afraid last one standing
+The Final Table|final table
+Canadian Idol
+Daisy of Love
+The Challenge: All Stars|challenge all stars
+World of Dance
+Guy's Grocery Games|guys grocery games|triple g
+Paradise Hotel
+The Golden Bachelor|golden bachelor
+Holey Moley
+Face Off
+Making It
+Sugar Rush
+Cutthroat Kitchen
+Race to Survive: Alaska|race to survive alaska|race to survive
+Making the Cut
+Rising Star
+A Shot at Love with Tila Tequila|a shot at love
+Ultimate Beastmaster
+Popstars
+The Trust|the trust a game of greed
+Nashville Star
+Rhythm + Flow|rhythm and flow
+Floor Is Lava|the floor is lava
+The Sing-Off|sing off|the sing off
+I Can See Your Voice
+Rock Star: INXS|rock star inxs|rock star
 I Love Money
 The Masked Dancer|masked dancer
-A Shot at Love with Tila Tequila|a shot at love
-The Contender|contender
-Pop Idol
-The Golden Bachelorette|golden bachelorette
-Australian Survivor
-Charm School
 Endurance
-The Titan Games|titan games
-Eco-Challenge|eco challenge
-Race to Survive: Alaska|race to survive alaska|race to survive
-Snake in the Grass
-Hunted
-Stars on Mars
-Holey Moley
-Floor Is Lava|the floor is lava
-The Boulet Brothers' Dragula|dragula
-Canadian Idol
-Australian Idol
-Skating with the Stars
-The Glass House|glass house
-Rock Star: INXS|rock star inxs|rock star
-Popstars
-The Four|the four: battle for stardom
-American Song Contest
-Lip Sync Battle
-Dancing on Ice
-The Great Pottery Throw Down|pottery throw down
-The Great British Sewing Bee|sewing bee
-Making It
-Glow Up
-Skin Wars
-The Taste|taste
-The Big Flower Fight|big flower fight
-School of Chocolate
-Baking Impossible
-Sugar Rush
-Zumbo's Just Desserts|zumbos just desserts
-The Final Table|final table
-Barbecue Showdown|american barbecue showdown
-Pressure Cooker
-Top Design
-The Trust|the trust a game of greed
-Million Dollar Secret
-The Anonymous
-House of Villains
-The Summit|summit
-Dance 100
-Destination X
-99 to Beat
-Work of Art|work of art: the next great artist
-Shear Genius
-Make Me a Supermodel
-The Face|face
-Scream Queens
-Grease: You're the One That I Want!|grease you're the one that i want
-Solitary
-Unan1mous|unanimous
-Whodunnit?|whodunnit
-Murder in Small Town X
-Robot Wars
-King of the Nerds
-American Grit
-Exatlon
-Ultimate Beastmaster
-Daisy of Love
-Real Chance of Love
-Bad Girls All-star Battle
-Canada's Drag Race
-Legendary
-Rising Star
-Can You Duet
-I Can See Your Voice
 Queen of the Universe
-Bring the Funny
-Last One Laughing|lol: last one laughing
-On the Lot
+The Contender|contender
+I Love New York
+Beauty and the Geek
+Exatlon
+Halloween Baking Championship
+Snake in the Grass
+The Taste|taste
+Shear Genius
+Cupcake Wars
+Baking Impossible
+Eco-Challenge|eco challenge
 Rock Star: Supernova
+Real Chance of Love
+The Next Iron Chef|next iron chef
+Solitary
+Spring Baking Championship
+Whodunnit?|whodunnit
+Top Chef Masters
+Skin Wars
+School of Chocolate
+Dance 100
+The Titan Games|titan games
+Design Star|hgtv design star
+Top Shot
+Holiday Baking Championship
+The Golden Bachelorette|golden bachelorette
+King of the Nerds
+Tough as Nails
+Murder in Small Town X
+Grease: You're the One That I Want!|grease you're the one that i want
+The Face|face
+Stars on Mars
+Charm School
+Skating with the Stars
+American Grit
 Pussycat Dolls Present: The Search for the Next Doll|the search for the next doll
+The Glass House|glass house
+Bring the Funny
+Work of Art|work of art: the next great artist
+Pressure Cooker
+Zumbo's Just Desserts|zumbos just desserts
+Bad Girls All-star Battle
+Chopped Junior
+The Anonymous
+The Big Flower Fight|big flower fight
+On the Lot
+The Four|the four: battle for stardom
+Rock the Block
+Make Me a Supermodel
+Top Design
+Can You Duet
+Unan1mous|unanimous
 """, """
 Keeping Up with the Kardashians|kardashians|the kardashians
 The Real Housewives|real housewives

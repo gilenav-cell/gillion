@@ -1318,3 +1318,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - pvrank.py: hinted match accepts redirect target whose base equals/contains the answer (same()); people rule = exact only if >=5x hinted and same base; --fix "Answer=Wiki_Title;..." stores manual title overrides in pv_overrides.json (falls back to grep in enwiki_med.tsv); --write saves metrics/<ds>.json. Don't pipe pvrank to head (BrokenPipe).
 - After --write ALWAYS run the mismatch check (answer vs source title base) and fix wrong pages with --fix. Known blind spot: same-title namesakes (songs sharing a title) are not flagged.
 - Done (day 4 = 30 Dec): d_90ssitcom d_countrymen d_sequels d_80ssongs d_rbwr. NEXT: day 5 onward, then days 3 (today, already being played - leave?) ; word lists via --kind word; names via SSA.
+
+## Build 250 shipped (29 Dec ~9:25am ET)
+- pvrank additions: AMBIG output (exact page >=3x hinted page; hinted is used, switch with --fix), MULTI output (several hinted pages, e.g. same-title songs; fix by decade knowledge), --hints persisted in pv_hints.json, --kind name (SSA top-1000 rank points 1950-2025 from /home/claude/names/names.json, max of boy/girl; never-ranked = 0 = rarest).
+- Done day 5 (31 Dec): d_pitchers d_90ssongs d_superactors(--hints actor,actress) d_jnames(name). d_notchoc NOT done: Wikipedia views are a bad measure for candy (Cry Baby->film, Push Pop->stack); stays hand-ranked until player-answer frequency exists. Same will apply to other everyday "things" lists (try --kind word for single-word lists).
+- Day 4 lists re-run with AMBIG/MULTI fixes.
+- NEXT: day 6 (d_2000smovies d_nbaguards d_guitarists d_realitycomp d_breakfast), 7, 8, 9... For each: run, read AMBIG/MULTI/mismatch, --fix, --write, ship per day or two. Name lists: d_mnames d_snames --kind name.
