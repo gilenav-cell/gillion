@@ -519,319 +519,319 @@ Ward Hunt
 William Woods
 """, ['Name a US Supreme Court justice (past or present)'], MIX)
 simple('racer', """
-Dale Earnhardt|earnhardt|dale earnhardt sr|the intimidator
-Jeff Gordon|gordon
 Lewis Hamilton|hamilton
-Dale Earnhardt Jr.|dale jr|dale earnhardt jr|junior|earnhardt jr|dale junior
-Richard Petty|petty|the king
-Danica Patrick|danica
-Jimmie Johnson
 Max Verstappen|verstappen
 Michael Schumacher|schumacher
-Kyle Busch|busch
-Tony Stewart
-Mario Andretti|andretti
 Ayrton Senna|senna
-Bubba Wallace|bubba
-Chase Elliott|elliott
-Denny Hamlin|hamlin
-Kevin Harvick|harvick
-Kyle Larson|larson
-Joey Logano|logano
-Lando Norris|norris
+Kyle Busch|busch
+Dale Earnhardt|earnhardt|dale earnhardt sr|the intimidator
+Danica Patrick|danica
 Charles Leclerc|leclerc
-Sebastian Vettel|vettel
+Lando Norris|norris
+Mario Andretti|andretti
+Jeff Gordon|gordon
 Fernando Alonso|alonso
+Richard Petty|petty|the king
+Kyle Larson|larson
+Dale Earnhardt Jr.|dale jr|dale earnhardt jr|junior|earnhardt jr|dale junior
+Sebastian Vettel|vettel
 Daniel Ricciardo|ricciardo
-Jeff Burton|burton
-Rusty Wallace
-Darrell Waltrip|waltrip
-Michael Waltrip
-Bill Elliott
-Mark Martin
-Carl Edwards
-Kurt Busch
-Brad Keselowski|keselowski
-Martin Truex Jr.|martin truex|truex
-Ryan Blaney|blaney
-William Byron|byron
-Ross Chastain|chastain
-Matt Kenseth|kenseth
-Bobby Labonte|labonte|terry labonte
-Cale Yarborough|yarborough
-Bobby Allison|davey allison|allison
-A.J. Foyt|aj foyt|foyt
-Al Unser|al unser jr|unser
-Helio Castroneves|castroneves
-Scott Dixon|dixon
-Juan Pablo Montoya|montoya
-Dario Franchitti|franchitti
 Niki Lauda|lauda
 James Hunt
-Alain Prost|prost
-Nigel Mansell|mansell
-Jackie Stewart
-Kimi Räikkönen|kimi raikkonen|raikkonen|kimi
-Nico Rosberg|rosberg
-Jenson Button|button
-Valtteri Bottas|bottas
-Sergio Pérez|sergio perez|checo|perez
-Carlos Sainz|sainz
 George Russell|russell
 Oscar Piastri|piastri
-Pierre Gasly|gasly
+Kimi Räikkönen|kimi raikkonen|raikkonen|kimi
 Lance Stroll|stroll
+Jimmie Johnson
+Denny Hamlin|hamlin
+Joey Logano|logano
+Jenson Button|button
 Mick Schumacher
-Juan Manuel Fangio|fangio
-Jim Clark
-Stirling Moss|moss
-Damon Hill
-Mika Häkkinen|mika hakkinen|hakkinen
-Rubens Barrichello|barrichello
-Felipe Massa|massa
-Emerson Fittipaldi|fittipaldi
+Tony Stewart
+Alain Prost|prost
+Sergio Pérez|sergio perez|checo|perez
 Jacques Villeneuve|villeneuve|gilles villeneuve
-Romain Grosjean|grosjean
-Kevin Magnussen|magnussen
-Josef Newgarden|newgarden
-Will Power
+Valtteri Bottas|bottas
+Nico Rosberg|rosberg
+Nigel Mansell|mansell
 Alex Palou|palou
-Pato O'Ward|pato oward|oward
-Tony Kanaan|kanaan
+Bubba Wallace|bubba
+Kurt Busch
+Ryan Blaney|blaney
+Chase Elliott|elliott
+Jackie Stewart
+Juan Pablo Montoya|montoya
+Dario Franchitti|franchitti
+Romain Grosjean|grosjean
+Emerson Fittipaldi|fittipaldi
+Pierre Gasly|gasly
+Mika Häkkinen|mika hakkinen|hakkinen
+Damon Hill
+Darrell Waltrip|waltrip
+Juan Manuel Fangio|fangio
 Colton Herta|herta
-Dan Wheldon|wheldon
-Ricky Stenhouse Jr.|ricky stenhouse|stenhouse
-Austin Dillon|dillon
-Christopher Bell
-Tyler Reddick|reddick
-Alex Bowman|bowman
-Clint Bowyer|bowyer
-Greg Biffle|biffle
-Kasey Kahne|kahne
-Ryan Newman|newman
-Jamie McMurray|mcmurray
-Dale Jarrett|jarrett|ned jarrett
-Ricky Rudd|rudd
-Harry Gant
-Junior Johnson
-David Pearson|pearson
-Fireball Roberts
-Alan Kulwicki|kulwicki
-Tim Richmond
-Neil Bonnett|bonnett
-Kyle Petty|lee petty
-Ward Burton
-Denny Hulme
-John Force|force
-Travis Pastrana|pastrana
 Ken Block
-Scott McLaughlin|mclaughlin
-Marcus Ericsson|ericsson
-Takuma Sato|sato
-Simon Pagenaud|pagenaud
-Ryan Hunter-Reay|ryan hunter reay|hunter-reay
-Alexander Rossi|rossi
-Graham Rahal
-Bobby Rahal|rahal
-Marco Andretti
-Michael Andretti
-Bobby Unser
-Johnny Rutherford|rutherford|lone star jr
-Rick Mears|mears
-Gordon Johncock|johncock
-Tom Sneva|sneva
-Danny Sullivan|sullivan
-Arie Luyendyk|luyendyk
-Eddie Cheever|cheever
-Buddy Lazier|lazier
-Kenny Brack|bräck|brack
-Gil de Ferran|de ferran
-Buddy Rice
-Sam Hornish Jr.|sam hornish|hornish
-Scott Sharp
-Sarah Fisher|fisher
-Lyn St. James|lyn st james
-Janet Guthrie|guthrie
-Simona de Silvestro|de silvestro
-Katherine Legge|legge
-Ed Carpenter
-Conor Daly|daly
-Santino Ferrucci|ferrucci
-Parnelli Jones
-Graham Hill
-Jack Brabham|brabham
-Carlos Sainz Sr.|carlos sainz sr
-Alberto Ascari|ascari
-Giuseppe Farina|nino farina|farina
-Mike Hawthorn|hawthorn
-Phil Hill
-Dan Gurney|gurney
-John Surtees|surtees
-Bruce McLaren|mclaren
-Jochen Rindt|rindt
-Jacky Ickx|ickx
-Clay Regazzoni|regazzoni
-Ronnie Peterson|peterson
-Jody Scheckter|scheckter
-Alan Jones
-Nelson Piquet|piquet
-Keke Rosberg
-Rene Arnoux|arnoux
-Didier Pironi|pironi
-Riccardo Patrese|patrese
-Michele Alboreto|alboreto
-Gerhard Berger|berger
-Jean Alesi|alesi
-Thierry Boutsen|boutsen
-Mika Salo
-David Coulthard|coulthard|dc
-Eddie Irvine|irvine
-Ralf Schumacher
-Heinz-Harald Frentzen|frentzen
-Giancarlo Fisichella|fisichella
-Jarno Trulli|trulli
-Mark Webber|webber
-Robert Kubica|kubica
-Heikki Kovalainen|kovalainen
-Nick Heidfeld|heidfeld
-Timo Glock|glock
-Kamui Kobayashi|kobayashi
-Pastor Maldonado|maldonado
-Nico Hulkenberg|hülkenberg|hulkenberg|hulk
-Esteban Ocon|ocon
-Daniil Kvyat|kvyat
-Alex Albon|albon
-Yuki Tsunoda|tsunoda
-Zhou Guanyu|guanyu zhou|zhou
-Nyck de Vries|de vries
-Logan Sargeant|sargeant
-Liam Lawson|lawson
-Franco Colapinto|colapinto
-Oliver Bearman|ollie bearman|bearman
+Mark Martin
+Rusty Wallace
+William Byron|byron
+Jim Clark
+A.J. Foyt|aj foyt|foyt
+Brad Keselowski|keselowski
+Ross Chastain|chastain
+Bill Elliott
+Pato O'Ward|pato oward|oward
+Rubens Barrichello|barrichello
+Scott Dixon|dixon
+Stirling Moss|moss
+Travis Pastrana|pastrana
+Felipe Massa|massa
+Will Power
+Helio Castroneves|castroneves
+Kevin Magnussen|magnussen
+Michael Waltrip
+Kevin Harvick|harvick
 Kimi Antonelli|andrea kimi antonelli|antonelli
-Jack Doohan|doohan
-Isack Hadjar|hadjar
-Gabriel Bortoleto|bortoleto
+Marcus Ericsson|ericsson
+Greg Biffle|biffle
+Dan Wheldon|wheldon
+Kyle Petty|lee petty
+Josef Newgarden|newgarden
+Carl Edwards
+Nelson Piquet|piquet
+Mark Webber|webber
+Michael Andretti
+Cale Yarborough|yarborough
+Tim Richmond
+Bruce McLaren|mclaren
+Jeff Burton|burton
+Bobby Labonte|labonte|terry labonte
+Franco Colapinto|colapinto
+Alex Albon|albon
+Graham Hill
+Martin Truex Jr.|martin truex|truex
 Jules Bianchi|bianchi
-Scott Speed
-Johnny Herbert|herbert
-Martin Brundle|brundle
-Derek Warwick
-Anthony Davidson
-Wolfgang von Trips|von trips
-Lella Lombardi|lombardi
-Susie Wolff|wolff
-Jamie Chadwick|chadwick
-Tom Kristensen|kristensen
-Derek Bell
-Hurley Haywood|haywood
-Allan Mcnish|mcnish
-Sebastien Loeb|sébastien loeb|loeb
-Sebastien Ogier|ogier
-Colin McRae|mcrae
-Tanner Foust|foust
+Dale Jarrett|jarrett|ned jarrett
+Liam Lawson|lawson
+Ralf Schumacher
+Bobby Allison|davey allison|allison
+Christopher Bell
+Matt Kenseth|kenseth
 Valentino Rossi
+Isack Hadjar|hadjar
+David Coulthard|coulthard|dc
+Alex Bowman|bowman
+Graham Rahal
+Austin Dillon|dillon
+Nico Hulkenberg|hülkenberg|hulkenberg|hulk
 Marc Marquez|márquez|marquez
-Giacomo Agostini|agostini
-Mick Doohan
-Casey Stoner|stoner
-Jorge Lorenzo|lorenzo
-Nicky Hayden|hayden
-Kenny Roberts
-Wayne Rainey|rainey
-Kevin Schwantz|schwantz
-Barry Sheene|sheene
-Ricky Carmichael|carmichael
-Jeremy McGrath|mcgrath
-James Stewart Jr.|bubba stewart
+Yuki Tsunoda|tsunoda
+Kasey Kahne|kahne
+Oliver Bearman|ollie bearman|bearman
+Daniil Kvyat|kvyat
 Evel Knievel|knievel
-Don Garlits|big daddy don garlits|garlits
-Don Prudhomme|prudhomme|the snake
-Shirley Muldowney|muldowney
-Tony Schumacher
-Antron Brown
-Brittany Force
-Ashley Force Hood|ashley force
-Courtney Force
-Erica Enders|enders
-Ron Capps|capps
+Esteban Ocon|ocon
+Bobby Rahal|rahal
+Scott McLaughlin|mclaughlin
+Tyler Reddick|reddick
+Jody Scheckter|scheckter
+Keke Rosberg
+Jochen Rindt|rindt
+Susie Wolff|wolff
+Robert Kubica|kubica
+Alexander Rossi|rossi
+Denny Hulme
+Carlos Sainz Sr.|carlos sainz sr
+Jack Brabham|brabham
+Alan Jones
+Junior Johnson
+Al Unser|al unser jr|unser
+Ryan Newman|newman
+Ricky Stenhouse Jr.|ricky stenhouse|stenhouse
+Alberto Ascari|ascari
+Colin McRae|mcrae
+Martin Brundle|brundle
+Neil Bonnett|bonnett
+Nyck de Vries|de vries
+Mike Hawthorn|hawthorn
+Gabriel Bortoleto|bortoleto
+Marco Andretti
+Takuma Sato|sato
+Clay Regazzoni|regazzoni
+John Surtees|surtees
+John Force|force
+Jack Doohan|doohan
+Santino Ferrucci|ferrucci
+Eddie Irvine|irvine
+Jamie Chadwick|chadwick
+Tony Kanaan|kanaan
+Nicky Hayden|hayden
+Ronnie Peterson|peterson
+Logan Sargeant|sargeant
+Giuseppe Farina|nino farina|farina
+Ricky Rudd|rudd
+Giancarlo Fisichella|fisichella
+Alan Kulwicki|kulwicki
+Heinz-Harald Frentzen|frentzen
+Jean Alesi|alesi
+Phil Hill
+Gerhard Berger|berger
+Jacky Ickx|ickx
+Zhou Guanyu|guanyu zhou|zhou
+Katherine Legge|legge
+Riccardo Patrese|patrese
+Harry Gant
+David Pearson|pearson
+Jamie McMurray|mcmurray
+Didier Pironi|pironi
+Carson Hocevar|hocevar
+Ward Burton
+Dan Gurney|gurney
+Mike Wallace
+Sebastien Ogier|ogier
+Clint Bowyer|bowyer
+Pastor Maldonado|maldonado
+Speed Racer
+Timo Glock|glock
+Sebastien Loeb|sébastien loeb|loeb
+Ty Gibbs|gibbs
+Barry Sheene|sheene
+Conor Daly|daly
+Heikki Kovalainen|kovalainen
+Jarno Trulli|trulli
+Ricky Bobby
+Kamui Kobayashi|kobayashi
+Fireball Roberts
+Arie Luyendyk|luyendyk
 Adam Petty
-Buck Baker
+Ryan Hunter-Reay|ryan hunter reay|hunter-reay
+Lightning McQueen
+Rick Mears|mears
+Michele Alboreto|alboreto
+Casey Stoner|stoner
+Kenny Brack|bräck|brack
+Giacomo Agostini|agostini
+Carlos Sainz|sainz
+Bobby Unser
+Gordon Johncock|johncock
+Eddie Cheever|cheever
+Jorge Lorenzo|lorenzo
+Nick Heidfeld|heidfeld
+Danny Sullivan|sullivan
+Mick Doohan
+Simon Pagenaud|pagenaud
+Connor Zilisch|zilisch
+Sam Hornish Jr.|sam hornish|hornish
+Lella Lombardi|lombardi
+Shane van Gisbergen|svg|van gisbergen
+Johnny Herbert|herbert
+Scott Speed
+Gil de Ferran|de ferran
+Johnny Rutherford|rutherford|lone star jr
+Rene Arnoux|arnoux
+Ed Carpenter
+Mika Salo
+Sarah Fisher|fisher
+Shirley Muldowney|muldowney
+Tom Sneva|sneva
+Mike Skinner|skinner
+Parnelli Jones
+James Stewart Jr.|bubba stewart
+Anthony Davidson
+Dominic Toretto|dom toretto
+Sterling Marlin|marlin
+Janet Guthrie|guthrie
+Ricky Carmichael|carmichael
+Wolfgang von Trips|von trips
+Daniel Suarez|suárez|suarez
+Tom Kristensen|kristensen
+Thierry Boutsen|boutsen
+Simona de Silvestro|de silvestro
+Ken Schrader|schrader
+Lyn St. James|lyn st james
+Don Garlits|big daddy don garlits|garlits
+Natalie Decker|decker
+Buddy Lazier|lazier
+Allan Mcnish|mcnish
+Kenny Roberts
+Brittany Force
+Scott Sharp
+Buddy Rice
+Dick Trickle|trickle
+Chase Briscoe|briscoe
+Hailie Deegan|deegan
+Derek Warwick
+John Andretti
+Elliott Sadler|sadler
+Ernie Irvan|irvan
+Brian Vickers|vickers
+Kevin Schwantz|schwantz
+Jeremy Mayfield|mayfield
+AJ Allmendinger|a.j. allmendinger|allmendinger
+Courtney Force
+Geoff Bodine|bodine
+Jeremy McGrath|mcgrath
+Wayne Rainey|rainey
+Austin Cindric|cindric
+Casey Mears
+Tanner Foust|foust
+Derek Bell
+Trevor Bayne|bayne
+Michael McDowell|mcdowell
+Erik Jones
+Ty Dillon
+Kenny Wallace
+Harrison Burton
+Hurley Haywood|haywood
+Noah Gragson|gragson
+Ashley Force Hood|ashley force
+Don Prudhomme|prudhomme|the snake
+Jimmy Spencer|spencer
+Paul Menard|menard
 Buddy Baker
-Curtis Turner
-Tim Flock|flock
+Josh Berry
+Erica Enders|enders
+Benny Parsons|parsons
+Steve Park
+Chris Buescher|buescher
+Cole Custer|custer
+Zane Smith
+Tony Schumacher
 Herb Thomas
 Donnie Allison
-Benny Parsons|parsons
-Bobby Isaac
-Geoff Bodine|bodine
-Brett Bodine
-Todd Bodine
-Ernie Irvan|irvan
-Ken Schrader|schrader
-Sterling Marlin|marlin
-Bobby Hamilton
-Ricky Craven|craven
-Jeremy Mayfield|mayfield
-John Andretti
-Kenny Wallace
-Mike Wallace
-Steve Park
-Jimmy Spencer|spencer
-Elliott Sadler|sadler
-Casey Mears
-Brian Vickers|vickers
-David Ragan|ragan
-Regan Smith
-Paul Menard|menard
-Aric Almirola|almirola
-AJ Allmendinger|a.j. allmendinger|allmendinger
-Marcos Ambrose|ambrose
-Trevor Bayne|bayne
-David Reutimann|reutimann
-Ty Dillon
-Erik Jones
-Daniel Suarez|suárez|suarez
-Chase Briscoe|briscoe
-Austin Cindric|cindric
-Cole Custer|custer
-Michael McDowell|mcdowell
-Chris Buescher|buescher
-Ty Gibbs|gibbs
-Noah Gragson|gragson
-Harrison Burton
 Todd Gilliland|gilliland
-Zane Smith
-Carson Hocevar|hocevar
-Josh Berry
 Justin Haley|haley
-Corey LaJoie|lajoie
-Shane van Gisbergen|svg|van gisbergen
-Connor Zilisch|zilisch
-Hailie Deegan|deegan
-Natalie Decker|decker
+Bobby Isaac
+Antron Brown
+Bobby Hamilton
 Wendell Scott
-Red Byron
-Tiny Lund|lund
-LeeRoy Yarbrough|leeroy yarbrough
-Joe Weatherly|weatherly
-Rex White
-Marvin Panch|panch
-Fred Lorenzen|lorenzen
-Pete Hamilton
-Lake Speed
-Dave Marcis|marcis
+Aric Almirola|almirola
+Todd Bodine
+Ricky Craven|craven
+Brett Bodine
+Tim Flock|flock
+David Ragan|ragan
+Curtis Turner
+Buck Baker
+Ron Capps|capps
+Marcos Ambrose|ambrose
+Regan Smith
+Corey LaJoie|lajoie
 Morgan Shepherd|shepherd
-Dick Trickle|trickle
-Hut Stricklin
+David Reutimann|reutimann
+Dave Marcis|marcis
+Lake Speed
+Tiny Lund|lund
 Ron Hornaday Jr.|ron hornaday|hornaday
-Jack Sprague|sprague
-Mike Skinner|skinner
-Ricky Bobby
+Red Byron
+LeeRoy Yarbrough|leeroy yarbrough
+Fred Lorenzen|lorenzen
+Joe Weatherly|weatherly
+Hut Stricklin
+Marvin Panch|panch
 Cole Trickle
-Lightning McQueen
-Speed Racer
-Dominic Toretto|dom toretto
+Rex White
+Pete Hamilton
+Jack Sprague|sprague
 """, ['Name a NASCAR, IndyCar or Formula 1 driver (past or present)'], SP)
 simple('western', """
 Tombstone

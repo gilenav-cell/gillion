@@ -492,296 +492,296 @@ Renaissance
 """)
 
 _rare_turn('Name a king, queen, emperor, pharaoh or other monarch from history (any country, any era)', 'History', 'kingqueen', """
-Henry VIII|henry the 8th|henry 8|henry the eighth
 Queen Elizabeth II|elizabeth ii|queen elizabeth|elizabeth 2
-Queen Victoria|victoria
 Cleopatra
-King Tut|tutankhamun|tut
-Julius Caesar|caesar
-Napoleon|napoleon bonaparte
+Queen Victoria|victoria
+Henry VIII|henry the 8th|henry 8|henry the eighth
 King Charles III|king charles|charles iii
+Napoleon|napoleon bonaparte
 Alexander the Great|alexander
-Louis XIV|louis the 14th|sun king
-King George III|george iii|george the third|king george
+Julius Caesar|caesar
 Elizabeth I|queen elizabeth i|elizabeth 1
-King Arthur|arthur
-Marie Antoinette
+King George III|george iii|george the third|king george
 Genghis Khan
-Louis XVI|louis the 16th
-Charlemagne
-William the Conqueror
-Richard the Lionheart|richard i
-Catherine the Great
-Nero
+Marie Antoinette
+Louis XIV|louis the 14th|sun king
 Augustus|caesar augustus
-King David|david
-King Solomon|solomon
-Ramses II|ramesses|ramses|ramses the great
-Mary, Queen of Scots|mary queen of scots
-Bloody Mary|mary i|mary tudor
-Peter the Great
-Ivan the Terrible
-Nicholas II|tsar nicholas|czar nicholas
-Queen Anne|anne
-King John
-Richard III
-Henry V
-Edward VIII
+William the Conqueror
 George VI
-James I|king james
-Charles I
-Charles II
-Alfred the Great
-Macbeth
-Robert the Bruce
-Kublai Khan
-Attila the Hun|attila
-Montezuma|moctezuma
-Atahualpa
+Mary, Queen of Scots|mary queen of scots
+Charlemagne
+Edward VIII
+Catherine the Great
+Louis XVI|louis the 16th
+Richard the Lionheart|richard i
+Nicholas II|tsar nicholas|czar nicholas
+King Arthur|arthur
+King Tut|tutankhamun|tut
+Nero
+Richard III
+King David|david
 Hirohito|emperor hirohito
-Qin Shi Huang|first emperor of china
-Puyi|the last emperor
-Akbar
-Shah Jahan
-Suleiman the Magnificent|suleiman
-Saladin
-Xerxes
-Cyrus the Great|cyrus
-Darius
-Nebuchadnezzar
-Hammurabi
-Nefertiti
-Hatshepsut
-Akhenaten
-Khufu|cheops
-Constantine|constantine the great
 Marcus Aurelius
-Caligula
-Hadrian
-Trajan
-Justinian
-Frederick the Great
+Ramses II|ramesses|ramses|ramses the great
+Alfred the Great
+King Solomon|solomon
+Saladin
+Peter the Great
+Puyi|the last emperor
+Robert the Bruce
 Kaiser Wilhelm II|kaiser wilhelm|wilhelm ii
+Ivan the Terrible
+Caligula
+Attila the Hun|attila
 Franz Joseph
-Maria Theresa
-Isabella of Castile|queen isabella|isabella
-Ferdinand of Aragon|king ferdinand|ferdinand
-Philip II of Spain|philip ii
-Juan Carlos
-Louis XV
-Francis I
-Henry IV of France|henry iv
-Clovis
-Gustavus Adolphus
-Christina of Sweden|queen christina|christina
-Haile Selassie
-Shaka Zulu|shaka
-Mansa Musa
-Kamehameha|king kamehameha
-Liliuokalani|queen liliuokalani
-Sejong the Great|king sejong
-Ashoka
-Tamerlane|timur
-Boudica|boudicca
-Canute|cnut
-Harold Godwinson|king harold
-Edward the Confessor
-Edward I|longshanks
-Edward III
-Henry II
-Eleanor of Aquitaine
-Lady Jane Grey
-Napoleon III
-William III|william of orange
-George I
-George II
 George V
-George IV
+Cyrus the Great|cyrus
 Edward VII
-Edward VI
+Macbeth
+Suleiman the Magnificent|suleiman
+Kublai Khan
+Lady Jane Grey
+George IV
+Louis XV
+Philip II of Spain|philip ii
+Tamerlane|timur
+Haile Selassie
 Henry VII
-Henry VI
-Richard II
-Æthelstan|athelstan
-James V
+Edward III
+Edward I|longshanks
 William IV
-Herod|king herod
-King Midas|midas
-Leonidas
-Priam
+Akbar
+Qin Shi Huang|first emperor of china
+Juan Carlos
+Justinian
+Richard II
+Napoleon III
 Agamemnon
-Thutmose III|thutmose
-Amenhotep III|amenhotep
-Seti I|seti
-Djoser
-Sneferu
-Khafre
-Menkaure
-Narmer|menes
+Edward VI
+Canute|cnut
+Mansa Musa
+Hadrian
+Nebuchadnezzar
+Shah Jahan
+Constantine|constantine the great
+Henry IV of France|henry iv
+Maria Theresa
+Frederick the Great
+Harold Godwinson|king harold
+Boudica|boudicca
+Eleanor of Aquitaine
+Edward the Confessor
+Akhenaten
+Trajan
+Bloody Mary|mary i|mary tudor
+Isabella of Castile|queen isabella|isabella
+Nefertiti
+Ashoka
+Hatshepsut
+Æthelstan|athelstan
+Commodus
+Tiberius
+Naruhito
+Vlad the Impaler|vlad iii|vlad dracula
+Felipe VI|king felipe
+Hammurabi
+Gustavus Adolphus
+Khufu|cheops
+Caracalla
+Liliuokalani|queen liliuokalani
+James V
+Shaka Zulu|shaka
+Akihito
+Mehmed II|mehmed the conqueror
+Claudius
+Leonidas
+Aurangzeb
+Henry V
+Atahualpa
+Christina of Sweden|queen christina|christina
+Septimius Severus
+Diocletian
+Carl XVI Gustaf|king carl gustaf
+Vespasian
 Ptolemy|ptolemy i
-Cambyses
-Sargon|sargon of akkad
-Ashurbanipal
-Sennacherib
+Babur
+King John
+Sejong the Great|king sejong
+Titus
+Emperor Meiji|meiji
+King Midas|midas
+Empress Wu|wu zetian
+Domitian
 Saul|king saul
-Ahab
+Willem-Alexander|king willem-alexander
+Harald V
+Empress Dowager Cixi|cixi
+Louis-Philippe|louis philippe
+Queen Anne|anne
+Charles II
+Vajiralongkorn|rama x
+Tipu Sultan
+Louis XVIII
+Charles I
+Louis XIII
+Queen of Sheba|sheba
+Ragnar Lodbrok|ragnar
+Catherine de' Medici|catherine de medici
+Margrethe II|queen margrethe
+Antoninus Pius
+Narmer|menes
+Frederick Barbarossa|barbarossa
+Montezuma|moctezuma
+Xerxes
+Julian|julian the apostate
+Thutmose III|thutmose
+Darius
+Hongwu
+Seti I|seti
+Qianlong
+Ibn Saud|abdulaziz
+James I|king james
+Nerva
+Amenhotep III|amenhotep
+Louis IX|saint louis|st. louis
+Romulus Augustulus
+Abdullah II|king abdullah
+Harald Hardrada
+Ashurbanipal
+Priam
+Yongle
+Theodora
+Clovis
 Hezekiah
 Josiah
-Tiberius
-Claudius
-Constantine II
-Theodora
-Commodus
-Vespasian
-Titus
-Domitian
-Diocletian
-Septimius Severus
-Caracalla
-Nerva
-Antoninus Pius
-Theodosius
-Julian|julian the apostate
-Romulus Augustulus
-Tarquin|tarquin the proud
-Mehmed II|mehmed the conqueror
-Harun al-Rashid
-Aurangzeb
-Babur
-Chandragupta|chandragupta maurya
-Tipu Sultan
-Empress Wu|wu zetian
-Empress Dowager Cixi|cixi
-Kangxi
-Qianlong
-Yongle
-Hongwu
-Emperor Meiji|meiji
-Akihito
-Naruhito
-Pachacuti
-Cuauhtémoc|cuauhtemoc
-Menelik II|menelik
-Queen of Sheba|sheba
-Alexander II
-Alexander I
-Alexander III
-Charles V|holy roman emperor charles v
 Otto the Great|otto i
-Frederick Barbarossa|barbarossa
-Felipe VI|king felipe
-Louis XIII
-Louis IX|saint louis|st. louis
-Louis XVIII
-Louis-Philippe|louis philippe
-Pepin the Short|pepin
-Hugh Capet
-Philip Augustus|philip ii of france
-Philip IV|philip the fair
-Charles VII
-Catherine de' Medici|catherine de medici
-Charles XII
-Carl XVI Gustaf|king carl gustaf
-Margrethe II|queen margrethe
-Harald Bluetooth|bluetooth
-Harald Hardrada
-Harald V
-Olaf|saint olaf|olaf ii
-Sweyn Forkbeard|sweyn
-Ragnar Lodbrok|ragnar
-Leopold II|king leopold
-Baudouin
-Willem-Alexander|king willem-alexander
-Beatrix|queen beatrix
-Wilhelmina|queen wilhelmina
-Juliana
-Victor Emmanuel II|victor emmanuel
-Umberto I
-King Zog|zog
-Carol II|king carol
-Vlad the Impaler|vlad iii|vlad dracula
-Stephen I|saint stephen
-Matthias Corvinus
-John III Sobieski|jan sobieski|sobieski
-Casimir the Great|casimir iii
-Wenceslas|good king wenceslas|wenceslaus
-Charles IV
-Rudolf II
 Ludwig II|mad king ludwig|ludwig
-Farouk|king farouk
-Faisal|king faisal
-Abdullah II|king abdullah
-Hussein|king hussein
-Salman|king salman
-Ibn Saud|abdulaziz
-Shah of Iran|mohammad reza pahlavi|the shah|reza shah
-Hassan II
-Mohammed VI|king mohammed vi
+Harald Bluetooth|bluetooth
+Kangxi
+Sennacherib
+Charles XII
+Philip Augustus|philip ii of france
+Djoser
+Victor Emmanuel II|victor emmanuel
+Ahab
+Pepin the Short|pepin
+Harun al-Rashid
+Sweyn Forkbeard|sweyn
+Sneferu
 Bhumibol|king bhumibol|rama ix
-Mongkut|rama iv|king mongkut
-Chulalongkorn|rama v
-Vajiralongkorn|rama x
-Sihanouk|norodom sihanouk
-Gyanendra
+Khafre
+Kamehameha|king kamehameha
+Henry II
+Henry VI
+Menkaure
+Constantine II
+Francis I
 Jigme Khesar Namgyel Wangchuck|king of bhutan|dragon king
-Sultan of Brunei|hassanal bolkiah
-Tupou VI|king of tonga|taufa'ahau tupou iv
+Ferdinand of Aragon|king ferdinand|ferdinand
+King Zog|zog
+George I
+Menelik II|menelik
+Hugh Capet
 Mswati III|king mswati
-Zwelithini|goodwill zwelithini
-Cetshwayo
-Moshoeshoe
-Lobengula
-Osei Tutu
-Sundiata Keita|sundiata
-Askia the Great|askia
-Sonni Ali
-Ezana
-Lalibela
-Tewodros II|tewodros
-Ranavalona
-Nzinga|queen nzinga
-Amina|queen amina
-Zenobia
-Tomyris
-Artemisia
-Semiramis
-Sobekneferu
-Philip II of Macedon|philip of macedon
-Pyrrhus
-Croesus
-Mithridates|mithridates vi
-Antiochus|antiochus iv
-Seleucus
-Herod Antipas
-Tigranes|tigranes the great
-Shapur|shapur i
-Khosrow|khosrau|chosroes
-Ardashir
-Abbas the Great|shah abbas|abbas i
-Nader Shah
-Osman|osman i
-Selim|selim the grim|selim i
-Bayezid
-Murad
-Abdul Hamid II|abdulhamid
-Mieszko
-Rurik
-Vladimir the Great|vladimir i|saint vladimir
-Yaroslav the Wise|yaroslav
-Alexander Nevsky
-Ivan III|ivan the great
-Boris Godunov
-Michael Romanov|mikhail romanov
-Elizabeth of Russia|empress elizabeth
-Paul I
-Nicholas I
+George II
+Farouk|king farouk
+Sihanouk|norodom sihanouk
+Umberto I
 Alexandra Feodorovna|tsarina alexandra
+Herod|king herod
+John III Sobieski|jan sobieski|sobieski
+William III|william of orange
+Philip II of Macedon|philip of macedon
+Cuauhtémoc|cuauhtemoc
+Matthias Corvinus
+Pachacuti
+Nicholas I
+Carol II|king carol
+Hassan II
+Paul I
+Shah of Iran|mohammad reza pahlavi|the shah|reza shah
+Sargon|sargon of akkad
+Abdul Hamid II|abdulhamid
+Theodosius
+Rudolf II
+Selim|selim the grim|selim i
+Elizabeth of Russia|empress elizabeth
+Chulalongkorn|rama v
+Cambyses
+Olaf|saint olaf|olaf ii
+Sultan of Brunei|hassanal bolkiah
+Nader Shah
+Casimir the Great|casimir iii
+Gyanendra
+Tarquin|tarquin the proud
+Herod Antipas
+Mongkut|rama iv|king mongkut
+Alexander II
+Chandragupta|chandragupta maurya
+Charles V|holy roman emperor charles v
+Zenobia
 Pedro II|dom pedro ii|pedro i
-Maximilian|maximilian i of mexico|emperor maximilian
-Agustín de Iturbide|iturbide
-Henri Christophe|king henri
+Wenceslas|good king wenceslas|wenceslaus
+Tupou VI|king of tonga|taufa'ahau tupou iv
+Vladimir the Great|vladimir i|saint vladimir
+Wilhelmina|queen wilhelmina
+Beatrix|queen beatrix
+Alexander III
+Alexander I
+Artemisia
+Moshoeshoe
+Semiramis
+Hussein|king hussein
+Cetshwayo
+Croesus
 Jean-Jacques Dessalines|dessalines
+Sundiata Keita|sundiata
+Juliana
+Tomyris
+Rurik
+Zwelithini|goodwill zwelithini
+Michael Romanov|mikhail romanov
 Bokassa|emperor bokassa
+Tewodros II|tewodros
+Leopold II|king leopold
+Philip IV|philip the fair
+Lalibela
+Charles VII
+Amina|queen amina
+Alexander Nevsky
+Askia the Great|askia
+Abbas the Great|shah abbas|abbas i
+Faisal|king faisal
+Ezana
+Baudouin
+Salman|king salman
+Osei Tutu
+Yaroslav the Wise|yaroslav
+Lobengula
+Ivan III|ivan the great
+Sobekneferu
+Murad
+Bayezid
+Agustín de Iturbide|iturbide
+Charles IV
+Sonni Ali
+Boris Godunov
+Stephen I|saint stephen
+Mohammed VI|king mohammed vi
+Antiochus|antiochus iv
+Henri Christophe|king henri
+Pyrrhus
+Osman|osman i
+Mithridates|mithridates vi
+Maximilian|maximilian i of mexico|emperor maximilian
+Khosrow|khosrau|chosroes
+Shapur|shapur i
+Nzinga|queen nzinga
+Tigranes|tigranes the great
+Ranavalona
+Seleucus
+Mieszko
+Ardashir
 """, """
 George Washington
 Abraham Lincoln

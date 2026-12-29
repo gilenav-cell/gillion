@@ -558,377 +558,377 @@ Mean Girls
 """)
 
 _rare_turn('Name an R&B, soul or Motown singer or group', 'Music', 'rnbsinger', """
-Beyonce|beyoncé
-Usher
-Whitney Houston|whitney
-Stevie Wonder|stevie
-Aretha Franklin|aretha
 Michael Jackson|mj
-Marvin Gaye
+Whitney Houston|whitney
+Beyonce|beyoncé
 Rihanna
-Alicia Keys
+Stevie Wonder|stevie
+Prince
 Mariah Carey|mariah
-Boyz II Men|boys ii men|boyz 2 men
-SZA
 The Weeknd|weeknd
+Marvin Gaye
+Aretha Franklin|aretha
+Diana Ross
+Usher
 Chris Brown
-Mary J. Blige|mary j blige
-The Temptations|temptations
-The Supremes|supremes|diana ross and the supremes
+Bruno Mars
+Janet Jackson|janet
+R. Kelly|r kelly
+SZA
+Lionel Richie
+Alicia Keys
+Tina Turner
+James Brown
+Aaliyah
+Ray Charles
 Destiny's Child|destinys child
 TLC
-R. Kelly|r kelly
-Prince
-Lionel Richie
-Diana Ross
-Smokey Robinson|smokey|the miracles
-Ray Charles
-James Brown
-Al Green
-Luther Vandross|luther
-Otis Redding
-Sam Cooke
-Tina Turner
-Janet Jackson|janet
-Bruno Mars
-John Legend
-Ne-Yo|neyo|ne yo
-Aaliyah
-Brandy
-Monica
-Toni Braxton
 Lauryn Hill
-Erykah Badu
-D'Angelo|dangelo
+Mary J. Blige|mary j blige
+Luther Vandross|luther
+Al Green
+Sam Cooke
+The Temptations|temptations
 Frank Ocean
-Summer Walker
-H.E.R.|her
-Jhene Aiko|jhené aiko
-Khalid
-Daniel Caesar
-Giveon
-Bryson Tiller
-Miguel
-Trey Songz
-Mario
-Ginuwine
-Keith Sweat
-Babyface
-Jodeci
-New Edition
-Bobby Brown
-Bell Biv DeVoe|bbd
-En Vogue
-SWV
-Xscape
-112
-Jagged Edge
-Dru Hill
-Sisqo
-Maxwell
-Anita Baker
 Sade
-Chaka Khan
-Gladys Knight|gladys knight and the pips
-Patti LaBelle
-Teddy Pendergrass
-Barry White
-Isaac Hayes
-Curtis Mayfield
-Bill Withers
+Otis Redding
+Boyz II Men|boys ii men|boyz 2 men
+Smokey Robinson|smokey|the miracles
+Bobby Brown
+Erykah Badu
 The Jackson 5|jackson 5|jackson five
-The Four Tops|four tops
-The Isley Brothers|isley brothers
+John Legend
+The Supremes|supremes|diana ross and the supremes
+Chaka Khan
+D'Angelo|dangelo
+Ne-Yo|neyo|ne yo
+Jhene Aiko|jhené aiko
+H.E.R.|her
+Toni Braxton
 Earth, Wind & Fire|earth wind and fire
-The O'Jays|ojays
-The Commodores|commodores
-The Spinners|spinners
-The Stylistics|stylistics
-Martha and the Vandellas|martha reeves
-The Marvelettes|marvelettes
-Mary Wells
-Wilson Pickett
-Etta James
-Ben E. King
-Jackie Wilson
-The Drifters|drifters
-The Platters|platters
-Roberta Flack
-Donny Hathaway
-Minnie Riperton
-Natalie Cole
+Brandy
+Mario
+Daniel Caesar
+Patti LaBelle
+Gladys Knight|gladys knight and the pips
 Jennifer Hudson
-Fantasia
 Kelly Rowland
-Ciara
-Ashanti
-Keyshia Cole
-Jazmine Sullivan
-Victoria Monet|victoria monét
+Isaac Hayes
 Kehlani
-Ella Mai
-Brent Faiyaz|faiyaz
-Lucky Daye
-Leon Thomas
-Leon Bridges
-Anderson .Paak|anderson paak|silk sonic
-Tyrese
-Tank
-Joe
-Brian McKnight
-Musiq Soulchild|musiq
-Jill Scott
-India.Arie|india arie
-Solange
-Ari Lennox
-Coco Jones
-Muni Long
-Tyla
-Snoh Aalegra
-Ledisi
-Tems
-K. Michelle|k michelle
-Tamar Braxton
-Kelly Price
-Faith Evans
-Deborah Cox
-Tamia
-Mya|mýa
-Amerie
-Tweet
-Christina Milian
-Cassie
+Minnie Riperton
+Babyface
+Ciara
+Barry White
 Teyana Taylor
+Monica
+Khalid
+Coco Jones
+Michelle Williams
+Ashanti
+Tyla
+Bill Withers
+Anderson .Paak|anderson paak|silk sonic
+En Vogue
+Trey Songz
+Miguel
+New Edition
+Teddy Pendergrass
+The Isley Brothers|isley brothers
+Etta James
+Fantasia
+Tyrese
+Xscape
+Curtis Mayfield
+The Commodores|commodores
+Ginuwine
+Sisqo
+Natalie Cole
+Keith Sweat
+Donny Hathaway
+Janelle Monae|janelle monáe
+Roberta Flack
+Leon Thomas
+Jill Scott
+Jodeci
+Faith Evans
+Summer Walker
+Anita Baker
 Tinashe
+Jackie Wilson
+Dionne Warwick
+The Four Tops|four tops
+Christina Milian
+K. Michelle|k michelle
+Ella Mai
+SWV
+Tatyana Ali
+Bryson Tiller
+Mya|mýa
+Tems
+Victoria Monet|victoria monét
+Keyshia Cole
+The O'Jays|ojays
+Maxwell
+Bell Biv DeVoe|bbd
+Ben E. King
+The Stylistics|stylistics
+Dru Hill
+Nancy Wilson
+The Spinners|spinners
+Leon Bridges
 Chloe Bailey|chloe|chloe x halle|halle bailey
 Normani
-Michelle Williams
-LeToya Luckett|letoya
-Janelle Monae|janelle monáe
-Angie Stone
-Macy Gray
-Corinne Bailey Rae
-Estelle
-Leela James
-Syleena Johnson
-Lalah Hathaway
-Chrisette Michele
-Marsha Ambrosius
-Melanie Fiona
-Mario Winans|winans
-Elle Varner
-Sevyn Streeter
-Dawn Richard
-Kelis
-Nivea
-Olivia
-Truth Hurts
-Blu Cantrell|cantrell
-Tatyana Ali
-Shanice
-Karyn White
-Jody Watley
-Stephanie Mills
-Regina Belle
-Miki Howard
-Angela Winbush
-Cherrelle
-Evelyn "Champagne" King|evelyn champagne king|evelyn king
-Teena Marie|lady t
-Phyllis Hyman
-Deniece Williams
-Dionne Warwick
-Nancy Wilson
-Betty Wright
-Millie Jackson
-Denise LaSalle
-Ruth Brown
-LaVern Baker
-Irma Thomas
-Carla Thomas
-Mavis Staples|the staple singers|staple singers
-Tammi Terrell
-Kim Weston
-Brenda Holloway
-The Velvelettes
-Junior Walker|jr. walker|jr walker & the all stars
-Edwin Starr|starr
-Jimmy Ruffin
-David Ruffin|ruffin
-Eddie Kendricks|kendricks
-Dennis Edwards
+The Platters|platters
+The Drifters|drifters
 Billy Preston|preston
+Tank
+Macy Gray
+Giveon
+Brent Faiyaz|faiyaz
+Stephanie Mills
+Jagged Edge
+Wilson Pickett
+Teena Marie|lady t
+Tammi Terrell
+LeToya Luckett|letoya
+David Ruffin|ruffin
+Angie Stone
+Amerie
+112
+Kelis
+Brian McKnight
 Bobby Womack|womack
-Johnnie Taylor
-Tyrone Davis
-Z.Z. Hill|zz hill
-Clarence Carter
-Percy Sledge|sledge
-Solomon Burke
-Joe Tex
-Don Covay
-Eddie Floyd
-William Bell
-Rufus Thomas
-Booker T. & the M.G.'s|booker t and the mgs|booker t
-The Bar-Kays|bar kays
-Archie Bell & the Drells|archie bell and the drells
-The Delfonics|delfonics
-The Chi-Lites|chi lites
-The Dramatics|dramatics
-The Manhattans|manhattans
-The Whispers|whispers
-The Dells|dells
-The Impressions|impressions
-Harold Melvin & the Blue Notes|harold melvin and the blue notes|the blue notes
-Blue Magic
-The Main Ingredient|main ingredient
-The Intruders|intruders
-The Moments|ray goodman and brown
-The Persuaders|persuaders
-Tavares
-The Sylvers|sylvers
-DeBarge|debarge|el debarge
-Switch
-Shalamar
-Atlantic Starr
-Midnight Star
-The S.O.S. Band|sos band
-The Gap Band|gap band|charlie wilson
-Cameo
-Con Funk Shun
-Lakeside
-The Dazz Band|dazz band
-Zapp|zapp and roger|roger troutman
-Ready for the World
-Force MDs|force m.d.s
-The Deele|deele
-After 7
-Tony! Toni! Tone!|tony toni tone|raphael saadiq
-Guy|teddy riley
-Hi-Five|hi five
-Troop
-Today
-Riff
-Silk
-Shai
-H-Town|h town
-Intro
-Portrait
-Jade
-Brownstone
-Zhane|zhané
-Total
-702
-Blaque
-Changing Faces
-Allure
-Kut Klose
-Next
-Ideal
-Profyle
-Ruff Endz
-Lucy Pearl
-Floetry
-Groove Theory
-Les Nubians
-Zap Mama
-Soul II Soul|soul 2 soul
-Loose Ends
-Five Star
-Imagination
-Omar
-Lynden David Hall
-Craig David
-Jay Sean
-Taio Cruz
-Lemar
-Beverley Knight
-Gabrielle
-Des'ree|desree
-Mica Paris
-Shola Ama
-Jamelia
-Ms. Dynamite|ms dynamite
-Emeli Sande|emeli sandé
-Jorja Smith
-Mahalia
-Ella Eyre
 Raye
-Cleo Sol
-Sault
-Michael Kiwanuka|kiwanuka
-Sampha
-Thundercat
+Corinne Bailey Rae
+Joe
+Tamar Braxton
+Mary Wells
+Muni Long
+Tamia
+Estelle
+Snoh Aalegra
+Martha and the Vandellas|martha reeves
+Nivea
+Jazmine Sullivan
+India.Arie|india arie
+Eddie Kendricks|kendricks
+Jody Watley
+Deborah Cox
 Steve Lacy
-Durand Jones|durand jones & the indications
-Black Pumas
-Gary Clark Jr.|gary clark jr
-Eric Benet|eric benét
-Carl Thomas
-Case
-Jon B.|jon b
-Donell Jones
-Avant
-Jaheim
-Bilal
-Dwele
-Raheem DeVaughn|devaughn
-Anthony Hamilton
-Lyfe Jennings
+Booker T. & the M.G.'s|booker t and the mgs|booker t
+Deniece Williams
+Dennis Edwards
+Silk
+Lucky Daye
 Robin Thicke|thicke
-Bobby V|bobby valentino
-Lloyd
-J. Holiday|j holiday
-Pleasure P
+Shanice
 Ray J
-Marques Houston
-Sammie
-Mishon
-August Alsina|alsina
-Jacquees
-Ty Dolla $ign|ty dolla sign
-PartyNextDoor|partynextdoor|party next door
-6lack|black
-Eric Bellinger|bellinger
-Tory Lanez
-Jeremih
-Kevin Ross
-Johnny Gill
-Ralph Tresvant|tresvant
-Al B. Sure!|al b sure
-Christopher Williams
-Glenn Jones
-Freddie Jackson
-Jeffrey Osborne|osborne
-Peabo Bryson
-James Ingram
-Howard Hewett
-Alexander O'Neal|alexander oneal
-Aaron Hall
-Montell Jordan|montell
-Mark Morrison
-Tevin Campbell
-Jesse Powell
-Kenny Lattimore
-Rahsaan Patterson
-Van Hunt
+Mavis Staples|the staple singers|staple singers
+Phyllis Hyman
+The Marvelettes|marvelettes
+DeBarge|debarge|el debarge
+Jade
+Today
 Jon Batiste|batiste
-Kem
-Will Downing
-Gerald Levert|levert
-Eddie Levert
-Glenn Lewis
-Calvin Richardson
-Urban Mystic
-BeBe Winans|cece winans|bebe and cece winans
+Next
+Jorja Smith
+Blu Cantrell|cantrell
+The Gap Band|gap band|charlie wilson
+Tweet
+Ari Lennox
+Musiq Soulchild|musiq
+Guy|teddy riley
+Kelly Price
+Tory Lanez
+Lalah Hathaway
+Ledisi
+Karyn White
+Edwin Starr|starr
+Marsha Ambrosius
+Jay Sean
+Harold Melvin & the Blue Notes|harold melvin and the blue notes|the blue notes
+Eric Benet|eric benét
+Millie Jackson
+Solomon Burke
+Craig David
+Angela Winbush
+Thundercat
+Shalamar
+Dawn Richard
+Cameo
+Percy Sledge|sledge
+Clarence Carter
+Van Hunt
+Evelyn "Champagne" King|evelyn champagne king|evelyn king
+Tony! Toni! Tone!|tony toni tone|raphael saadiq
+Betty Wright
+Brownstone
+Tavares
+The Chi-Lites|chi lites
+Ty Dolla $ign|ty dolla sign
+Jimmy Ruffin
+Miki Howard
+The Whispers|whispers
+Ella Eyre
+Mario Winans|winans
+Melanie Fiona
+Syleena Johnson
+The S.O.S. Band|sos band
+James Ingram
+Zapp|zapp and roger|roger troutman
+The Delfonics|delfonics
+Ruth Brown
+Jamelia
+PartyNextDoor|partynextdoor|party next door
+Cleo Sol
+Regina Belle
+Emeli Sande|emeli sandé
+After 7
+Tevin Campbell
+702
+Chrisette Michele
+The Bar-Kays|bar kays
+Hi-Five|hi five
+Sevyn Streeter
+The Persuaders|persuaders
+Truth Hurts
+Taio Cruz
+Johnnie Taylor
+Switch
+August Alsina|alsina
+Marques Houston
+The Sylvers|sylvers
+Gabrielle
+Peabo Bryson
+Cherrelle
+Olivia
+Beverley Knight
+Junior Walker|jr. walker|jr walker & the all stars
+Solange
+The Manhattans|manhattans
+Al B. Sure!|al b sure
+Leela James
+Irma Thomas
+Cassie
+Joe Tex
+Soul II Soul|soul 2 soul
+Gary Clark Jr.|gary clark jr
+The Impressions|impressions
+Atlantic Starr
+Sault
+Blaque
+Michael Kiwanuka|kiwanuka
+Total
+LaVern Baker
 Kirk Franklin
-Yolanda Adams
+Kenny Lattimore
+The Dramatics|dramatics
+Elle Varner
+Lloyd
+Imagination
+Five Star
+Johnny Gill
+Eddie Floyd
+Intro
+The Main Ingredient|main ingredient
+Carla Thomas
+Jon B.|jon b
+Mark Morrison
+Christopher Williams
+H-Town|h town
+Des'ree|desree
+Omar
+Gerald Levert|levert
+Allure
+Jeffrey Osborne|osborne
+The Dells|dells
+Rufus Thomas
+Denise LaSalle
+Force MDs|force m.d.s
+Eric Bellinger|bellinger
+Montell Jordan|montell
+Ready for the World
+Kim Weston
+Tyrone Davis
+Brenda Holloway
+Anthony Hamilton
+Alexander O'Neal|alexander oneal
+Jacquees
+Portrait
+Ralph Tresvant|tresvant
+Midnight Star
+The Velvelettes
+Ideal
+The Deele|deele
+Black Pumas
+William Bell
+Z.Z. Hill|zz hill
+Floetry
+Blue Magic
+The Dazz Band|dazz band
+Archie Bell & the Drells|archie bell and the drells
+Con Funk Shun
+Eddie Levert
+Avant
+Riff
+The Intruders|intruders
+Lemar
+Kevin Ross
+Don Covay
+Bobby V|bobby valentino
+Mica Paris
+Lakeside
+Ms. Dynamite|ms dynamite
+Zhane|zhané
+Howard Hewett
+Loose Ends
+Freddie Jackson
+Shai
+Bilal
+6lack|black
+Sampha
+Lucy Pearl
+Jaheim
+Troop
+Jeremih
+Durand Jones|durand jones & the indications
+The Moments|ray goodman and brown
+Donell Jones
+Groove Theory
+BeBe Winans|cece winans|bebe and cece winans
+Kut Klose
+Changing Faces
+Jesse Powell
+Lyfe Jennings
+Case
+Shola Ama
 Mary Mary
-Smokie Norful
-Tye Tribbett
+Aaron Hall
+Mahalia
+Yolanda Adams
+Ruff Endz
+Carl Thomas
+Les Nubians
+Profyle
+Zap Mama
+Lynden David Hall
+Raheem DeVaughn|devaughn
+Pleasure P
+Sammie
+Dwele
+Kem
+J. Holiday|j holiday
 Tasha Cobbs|tasha cobbs leonard
 Fred Hammond
+Glenn Jones
+Mishon
+Tye Tribbett
+Will Downing
+Rahsaan Patterson
+Glenn Lewis
+Smokie Norful
+Calvin Richardson
+Urban Mystic
 """, """
 Taylor Swift
 Elvis Presley|elvis

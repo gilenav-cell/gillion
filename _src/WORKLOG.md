@@ -1444,3 +1444,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 275 shipped (29 Dec ~5:20pm ET)
 - Regular lists done (blend): wrestler snl tvchef tennis fighter royal qb firstlady billionaire golfer. Gil was told about the blend at ~5:05pm ET (no reply yet; continue unless he objects).
 - NEXT people: olympian nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband. Then films, TV, songs, places, animals (all with --blend).
+
+## Build 276 shipped (29 Dec ~5:40pm ET)
+- Regular lists done (blend): olympian nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym.
+- NEXT people: guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband(--hints band,group no maxname). Then films, TV, songs, places, animals (all with --blend).

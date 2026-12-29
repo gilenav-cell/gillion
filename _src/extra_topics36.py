@@ -490,133 +490,133 @@ Cyprus
 Montenegro
 """, ['Name a classic honeymoon or dream-vacation destination'], GEO)
 simple('tvjudge', """
-Simon Cowell
-Judge Judy|judy sheindlin|judge judy sheindlin
-Gordon Ramsay|gordon ramsey
-Paula Abdul
-Randy Jackson
-Blake Shelton
-Kelly Clarkson
-Adam Levine
 Katy Perry
-Howie Mandel
+Gordon Ramsay|gordon ramsey
 Heidi Klum
-Mark Cuban
-Lionel Richie
-Luke Bryan
 Sofia Vergara
-Mr. Wonderful (Kevin O'Leary)|mr wonderful|kevin oleary|kevin o'leary
-Barbara Corcoran
-Lori Greiner
-Daymond John
-Robert Herjavec
-Tyra Banks
-Carrie Ann Inaba
-Len Goodman
-Bruno Tonioli
-Derek Hough
-Paul Hollywood
-Guy Fieri
-RuPaul|ru paul
+Randy Jackson
+Simon Cowell
 Jennifer Lopez|j lo|jlo|jennifer
-Steven Tyler
+Lionel Richie
 Mariah Carey
-Nicki Minaj
-Harry Connick Jr.|harry connick jr|harry connick
-Keith Urban
-Christina Aguilera
-CeeLo Green|ceelo|cee lo green|cee lo
-Usher
+Mark Cuban
+Kelly Clarkson
 Shakira
-Pharrell Williams|pharrell
-Gwen Stefani
+Blake Shelton
 Miley Cyrus
-Alicia Keys
-John Legend
 Ariana Grande
+Nicki Minaj
+Paula Abdul
+Steven Tyler
+Gwen Stefani
+Adam Levine
+Judge Judy|judy sheindlin|judge judy sheindlin
 Nick Jonas
-Reba McEntire|reba
+Christina Aguilera
 Snoop Dogg|snoop
-Padma Lakshmi
-Tom Colicchio
-Prue Leith
-Mary Berry
-Julianne Hough
-Niall Horan
-Michael Bublé|michael buble
-Jennifer Hudson
-Camila Cabello
-Chance the Rapper
-Sharon Osbourne
-Piers Morgan
-David Hasselhoff|the hoff
-Mel B|scary spice
-Howard Stern
+Usher
+Keith Urban
+Luke Bryan
+Howie Mandel
+Reba McEntire|reba
+RuPaul|ru paul
+Alicia Keys
 Ellen DeGeneres|ellen
-Judge Joe Brown|joe brown
-Judge Mathis|greg mathis
-Judge Wapner|joseph wapner
-Judge Marilyn Milian (The People's Court)|marilyn milian|judge milian|peoples court judge
-Jerry Springer|judge jerry
+Julianne Hough
+Pharrell Williams|pharrell
+Guy Fieri
+Tyra Banks
+Mel B|scary spice
+Robert Herjavec
+Jennifer Hudson
+Prue Leith
 Steve Harvey|judge steve harvey
-Judge Jeanine Pirro|jeanine pirro
-Judge Alex|alex ferrer
-Judge Hatchett|glenda hatchett
-Judge Lynn Toler (Divorce Court)|lynn toler|judge toler|judge lynn toler
-Judge Faith|faith jenkins
-Tim Gunn
-Nina Garcia
-Michael Kors
-Zac Posen
-Joe Bastianich
-Graham Elliot
-Christina Tosi
-Aarón Sánchez|aaron sanchez
-Bobby Flay
-Alton Brown
-Alex Guarnaschelli
-Geoffrey Zakarian
-Marcus Samuelsson
-Scott Conant
-Amanda Freitag
-Chris Santos
-Marc Murphy
-Maneet Chauhan
-Robin Thicke
-Jenny McCarthy
-Ken Jeong
+Derek Hough
+Lori Greiner
+Paul Hollywood
+Barbara Corcoran
+Harry Connick Jr.|harry connick jr|harry connick
+Mary Berry
+David Hasselhoff|the hoff
+Michael Bublé|michael buble
+Camila Cabello
+John Legend
+CeeLo Green|ceelo|cee lo green|cee lo
+Daymond John
+Niall Horan
+Padma Lakshmi
 Nicole Scherzinger
-Rita Ora
-Mary Murphy
-Nigel Lythgoe
-Michelle Visage
-Ross Mathews
-Carson Kressley
-Demi Lovato
+Bruno Tonioli
+Jenny McCarthy
+Len Goodman
 Britney Spears
-L.A. Reid|la reid
-Kelly Rowland
+Howard Stern
+Carrie Ann Inaba
+Sharon Osbourne
+Mr. Wonderful (Kevin O'Leary)|mr wonderful|kevin oleary|kevin o'leary
+Demi Lovato
+Rita Ora
+Piers Morgan
+Bobby Flay
+Jerry Springer|judge jerry
+Chance the Rapper
+Ken Jeong
+Martha Stewart
 Cheryl Cole|cheryl
+Robin Thicke
+Kelly Rowland
+Tom Colicchio
+Joe Bastianich
+Michael Kors
+Judge Marilyn Milian (The People's Court)|marilyn milian|judge milian|peoples court judge
+Alton Brown
 Amanda Holden
-Alesha Dixon
+Tim Gunn
+Michelle Visage
+Alex Guarnaschelli
 David Walliams
 Ne-Yo|neyo|ne yo
-Kara DioGuardi
-Wolfgang Puck
-Martha Stewart
-Curtis Stone
-Gail Simmons
-Kristen Kish
-Emeril Lagasse|emeril
+Christina Tosi
+Graham Elliot
+Geoffrey Zakarian
+Zac Posen
+Alesha Dixon
+Judge Wapner|joseph wapner
+Judge Mathis|greg mathis
+Aarón Sánchez|aaron sanchez
+Judge Lynn Toler (Divorce Court)|lynn toler|judge toler|judge lynn toler
+Judge Joe Brown|joe brown
+Ross Mathews
+Marcus Samuelsson
+Nina Garcia
 Anne Burrell
-Tyler Florence
+Judge Jeanine Pirro|jeanine pirro
+Carson Kressley
+Emeril Lagasse|emeril
+Curtis Stone
+Scott Conant
+Maneet Chauhan
+Judge Hatchett|glenda hatchett
+Judge Alex|alex ferrer
+Kristen Kish
+Amanda Freitag
+Judge Faith|faith jenkins
 Giada De Laurentiis|giada
-Duff Goldman
+Wolfgang Puck
+L.A. Reid|la reid
+Nigel Lythgoe
+Mary Murphy
+Marc Murphy
+Chris Santos
 Buddy Valastro|cake boss
-Nancy Fuller
+Kara DioGuardi
 Carla Hall
-Candace Nelson
+Duff Goldman
+Gail Simmons
+Tyler Florence
 Jacques Torres
+Candace Nelson
+Nancy Fuller
 """, ['Name a judge on a TV talent, cooking, business or court show'], MIX)
 _NFL_OK = """
 Jerry Rice

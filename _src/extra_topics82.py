@@ -1172,234 +1172,234 @@ Whiskey
 
 _rare_turn('Name a Founding Father or another famous figure from the American Revolution', 'History', 'founders', """
 George Washington|washington
-Benjamin Franklin|ben franklin|franklin
-Thomas Jefferson|jefferson
 Alexander Hamilton|hamilton
+Thomas Jefferson|jefferson
+Benjamin Franklin|ben franklin|franklin
 John Adams
-Paul Revere|revere
-John Hancock|hancock
-James Madison|madison
-Samuel Adams|sam adams
-Betsy Ross
-Benedict Arnold
-Patrick Henry
 King George III|king george|george iii
+James Madison|madison
+Benedict Arnold
 Aaron Burr|burr
-Thomas Paine|paine
+Paul Revere|revere
 Marquis de Lafayette|lafayette
-John Jay
+Samuel Adams|sam adams
+John Hancock|hancock
 James Monroe|monroe
-Abigail Adams
-Martha Washington
-Nathan Hale
-Crispus Attucks
+Thomas Paine|paine
 John Paul Jones
-Molly Pitcher
-Baron von Steuben|von steuben
+Martha Washington
+Abigail Adams
+Patrick Henry
+John Jay
+Daniel Boone
 Lord Cornwallis|cornwallis|charles cornwallis
+Betsy Ross
+Baron von Steuben|von steuben
+Francis Marion|swamp fox
+Nathan Hale
 Nathanael Greene
+Eliza Hamilton|elizabeth schuyler|eliza schuyler
 Henry Knox|knox
+John Witherspoon
+Francis Scott Key is later
+Crispus Attucks
+John Marshall
+Ethan Allen
+Thaddeus Kosciuszko|kosciuszko|tadeusz kościuszko
+Elbridge Gerry
+Angelica Schuyler
+Casimir Pulaski|pulaski
+Robert Morris
+Benjamin Rush
+Horatio Gates
+Dolley Madison
 George Mason
 Richard Henry Lee
-Francis Scott Key is later
-Ethan Allen
-Daniel Boone
-Francis Marion|swamp fox
-Horatio Gates
-Benjamin Rush
 Roger Sherman
-Robert Morris
-Gouverneur Morris
-John Dickinson
-Elbridge Gerry
-Edmund Randolph
-Charles Carroll
-Button Gwinnett
-Caesar Rodney
-John Witherspoon
-Robert Livingston
-John Marshall
-Dolley Madison
-Eliza Hamilton|elizabeth schuyler|eliza schuyler
-Angelica Schuyler
-Hercules Mulligan
 John Laurens
-Comte de Rochambeau|rochambeau
-Casimir Pulaski|pulaski
-Thaddeus Kosciuszko|kosciuszko|tadeusz kościuszko
-Daniel Morgan
-Anthony Wayne|mad anthony wayne
-Israel Putnam
-William Prescott
-Joseph Warren
-William Dawes
-Sybil Ludington
-Deborah Sampson
-Phillis Wheatley
-Mercy Otis Warren
-James Otis
-John Burgoyne|burgoyne
-William Howe|general howe
-Henry Clinton
-Thomas Gage
+John Dickinson
+Gouverneur Morris
 Banastre Tarleton
-John André|john andre|major andre
-Admiral de Grasse|de grasse|comte de grasse
-Bernardo de Gálvez|galvez
-Johann de Kalb|de kalb|baron de kalb
+Daniel Morgan
+Hercules Mulligan
 Charles Lee
-Philip Schuyler
-George Rogers Clark
-John Stark
-Benjamin Lincoln
-Light-Horse Harry Lee|henry lee|light horse harry lee
-George Wythe
-Thomas Mifflin
-Charles Thomson
-James Wilson
-Oliver Wolcott
-Samuel Chase
-William Paca
-Lyman Hall
-Stephen Hopkins
-Peyton Randolph
-John Rutledge
-Charles Pinckney
-Rufus King
-Haym Salomon
-James Armistead Lafayette|james armistead
-Peter Salem
-Nancy Hart
-Lydia Darragh
-Richard Montgomery
-William Alexander|lord stirling
-John Sullivan
-Arthur St. Clair|st. clair
-William Moultrie|moultrie
-Thomas Sumter|sumter
-Andrew Pickens|pickens
-Hugh Mercer|mercer
-Samuel Prescott
-John Parker|captain john parker
-Peggy Schuyler|peggy
-Peggy Shippen
+Joseph Warren
+Phillis Wheatley
+Anthony Wayne|mad anthony wayne
 Sally Hemings
+Comte de Rochambeau|rochambeau
+James Wilson
+Light-Horse Harry Lee|henry lee|light horse harry lee
+Philip Schuyler
+John André|john andre|major andre
+Molly Pitcher
+Caesar Rodney
+Thomas Gage
 Martha Jefferson
+Israel Putnam
+Edmund Randolph
+John Burgoyne|burgoyne
+George Rogers Clark
+Deborah Sampson
+Button Gwinnett
 William Franklin
-Henry Laurens
-Salem Poor
-Prince Hall
-Francis Lightfoot Lee
-Thomas McKean|mckean
-George Read
-George Walton
-Edward Rutledge|rutledge
-Thomas Heyward Jr.|heyward
-Thomas Lynch Jr.|lynch
-Arthur Middleton|middleton
-Charles Cotesworth Pinckney
-William Hooper
-Joseph Hewes
-John Penn
-Carter Braxton
-Benjamin Harrison V|benjamin harrison
-Thomas Nelson Jr.|thomas nelson
-Thomas Stone
-George Clymer
-George Ross
-George Taylor
-James Smith
-John Morton
-Francis Hopkinson|hopkinson
-John Hart
-Abraham Clark
-Richard Stockton|stockton
-Lewis Morris
-Philip Livingston|livingston
-Francis Lewis
-William Floyd
-Samuel Huntington|huntington
-William Williams
-William Ellery|ellery
-Robert Treat Paine
-Josiah Bartlett|bartlett
-William Whipple|whipple
-Matthew Thornton
-John Langdon|langdon
-Nicholas Gilman
-Nathaniel Gorham|gorham
-William Samuel Johnson
-Oliver Ellsworth|ellsworth
-William Paterson|paterson
-David Brearley
-Jonathan Dayton|dayton
-William Livingston
-Jared Ingersoll
-Thomas Fitzsimons
-Gunning Bedford Jr.|gunning bedford
-Richard Bassett
-Jacob Broom
-James McHenry|mchenry
-Daniel Carroll
-Daniel of St. Thomas Jenifer|jenifer
-John Blair
-William Blount|blount
-Richard Dobbs Spaight|spaight
-Hugh Williamson
-Pierce Butler
-William Few
-Abraham Baldwin|baldwin
+Henry Clinton
+Sybil Ludington
+Bernardo de Gálvez|galvez
+Peggy Shippen
+Benjamin Lincoln
+Haym Salomon
+Peyton Randolph
+John Sullivan
+Mercy Otis Warren
 Luther Martin
-John Trumbull|trumbull
-Jonathan Trumbull
-Timothy Pickering|pickering
+John Rutledge
+Peggy Schuyler|peggy
+John Stark
+Stephen Hopkins
+Rufus King
+Richard Montgomery
+Samuel Chase
+Admiral de Grasse|de grasse|comte de grasse
 John Glover|glover
-Thomas Conway|conway
-Tench Tilghman|tilghman
 John Barry|commodore barry
-Esek Hopkins
-Joshua Barney
-David Bushnell|bushnell
-Benjamin Tallmadge|tallmadge
-Abraham Woodhull|woodhull|culper
+William Prescott
+James Smith
+Johann de Kalb|de kalb|baron de kalb
+Arthur St. Clair|st. clair
+James Armistead Lafayette|james armistead
+Benjamin Harrison V|benjamin harrison
+Samuel Huntington|huntington
+George Wythe
+Edmund Burke|burke
+Thomas Mifflin
+Edward Rutledge|rutledge
 Robert Townsend
+Hugh Mercer|mercer
+Robert Livingston
+William Dawes
+Thomas Sumter|sumter
+Charles Cotesworth Pinckney
+William Alexander|lord stirling
+Prince Hall
+Oliver Wolcott
+John Hart
+Charles Thomson
+William Pitt|pitt the elder
+Charles Pinckney
+Thomas McKean|mckean
+Henry Laurens
+John Parker|captain john parker
+John Trumbull|trumbull
+Joseph Brant|thayendanegea
+John Montagu|earl of sandwich
+Lyman Hall
+Francis Lightfoot Lee
+Charles Carroll
+Nancy Hart
+Andrew Pickens|pickens
+William Paca
+Lord North|frederick north
+Josiah Bartlett|bartlett
+John Morton
+Oliver Ellsworth|ellsworth
+Richard Stockton|stockton
+William Moultrie|moultrie
+Abraham Woodhull|woodhull|culper
+John Simcoe|simcoe|john graves simcoe
+Francis Hopkinson|hopkinson
+Peter Salem
+Samuel Prescott
+Thomas Nelson Jr.|thomas nelson
+Benjamin Tallmadge|tallmadge
+Arthur Lee
+Philip Livingston|livingston
+James Otis
+William Howe|general howe
+Noah Webster
+William Blount|blount
+George Read
+Robert Rogers|rogers
+Lydia Darragh
+Pierre L'Enfant|l'enfant|pierre charles l'enfant
+William Livingston
+John Hanson
+Benjamin Banneker|banneker
+Robert Treat Paine
+Carter Braxton
+Thomas Lynch Jr.|lynch
+George Walton
+Lord Dunmore|dunmore
+William Floyd
+Arthur Middleton|middleton
+Timothy Pickering|pickering
+Richard Howe|admiral howe
+Salem Poor
+John Langdon|langdon
+Joseph Hewes
+William Whipple|whipple
+Jonathan Dayton|dayton
+Thomas Heyward Jr.|heyward
+William Ellery|ellery
+Gilbert Stuart
+William Paterson|paterson
+Patrick Ferguson|ferguson
 Anna Strong
-Caleb Brewster
+Francis Lewis
+Lewis Morris
+George Clymer
+Thomas Stone
+William Hooper
+Francis Rawdon|lord rawdon
+John Penn
+Charles O'Hara|o'hara
+Thomas Hutchinson|hutchinson
+Samuel Seabury
+John Singleton Copley|copley
+James McHenry|mchenry
 Agent 355|355
+George Ross
+Cornplanter
+Pierce Butler
+Lord Germain|george germain
+Charles Willson Peale|peale
+Abraham Baldwin|baldwin
+Abraham Clark
+Nathaniel Gorham|gorham
+Matthew Thornton
+William Williams
+Dragging Canoe
+Daniel Shays|shays
+Guy Carleton|carleton
+George Taylor
+Caleb Brewster
+Jonathan Trumbull
+William Samuel Johnson
+Daniel Carroll
+Jared Ingersoll
+Esek Hopkins
+Johann Rall|colonel rall|rall
+Nicholas Gilman
+Thomas Conway|conway
+Richard Bassett
+Silas Deane|deane
+David Bushnell|bushnell
+David Rittenhouse|rittenhouse
+Wilhelm von Knyphausen|knyphausen
+Thomas Fitzsimons
+Daniel of St. Thomas Jenifer|jenifer
+David Brearley
+Gunning Bedford Jr.|gunning bedford
+William Few
+Hugh Williamson
+Jacob Broom
+Richard Dobbs Spaight|spaight
+John Blair
+Tench Tilghman|tilghman
+Joshua Barney
 James Rivington|rivington
 John Honeyman
-Joseph Brant|thayendanegea
-Cornplanter
-Dragging Canoe
-Lord North|frederick north
-William Pitt|pitt the elder
-Edmund Burke|burke
-Lord Dunmore|dunmore
-Thomas Hutchinson|hutchinson
-John Montagu|earl of sandwich
-Lord Germain|george germain
-Richard Howe|admiral howe
-Charles O'Hara|o'hara
-Patrick Ferguson|ferguson
-Francis Rawdon|lord rawdon
-Guy Carleton|carleton
 Barry St. Leger|st. leger
-Johann Rall|colonel rall|rall
-Wilhelm von Knyphausen|knyphausen
-John Simcoe|simcoe|john graves simcoe
-Robert Rogers|rogers
-Samuel Seabury
-Silas Deane|deane
-Arthur Lee
-Noah Webster
-Charles Willson Peale|peale
-Gilbert Stuart
-John Singleton Copley|copley
-Pierre L'Enfant|l'enfant|pierre charles l'enfant
-Benjamin Banneker|banneker
-David Rittenhouse|rittenhouse
-Daniel Shays|shays
-John Hanson
 """.replace('Francis Scott Key is later\n', ''), """
 Abraham Lincoln|lincoln
 Andrew Jackson
