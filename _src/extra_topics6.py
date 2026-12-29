@@ -980,403 +980,403 @@ TV Guide Channel|prevue channel
 The Box
 """, ['Name a TV channel or network'], TV_)
 simple('wrestler', """
-Hulk Hogan|hogan
-The Rock|rock|dwayne johnson
 John Cena|cena
-Stone Cold Steve Austin|stone cold|steve austin
-The Undertaker|undertaker
-Ric Flair|flair
-Macho Man Randy Savage|macho man|randy savage
-Andre the Giant|andre
-Triple H|hhh
+Hulk Hogan|hogan
 Roman Reigns
-Shawn Michaels|hbk
-Rey Mysterio
-Randy Orton|orton
-Batista|dave bautista
 Brock Lesnar|lesnar
-Bret Hart|bret the hitman hart|hitman
-Mick Foley|mankind|cactus jack
-Kane
-Big Show|the big show
-Goldberg|bill goldberg
+Andre the Giant|andre
+Ric Flair|flair
+The Undertaker|undertaker
+Triple H|hhh
 Sting
-Edge
-Chris Jericho|jericho
 CM Punk|punk
-Kurt Angle|angle
-Ultimate Warrior|the ultimate warrior
+Stone Cold Steve Austin|stone cold|steve austin
+Rey Mysterio
+Macho Man Randy Savage|macho man|randy savage
 Cody Rhodes
-Jeff Hardy
-Seth Rollins
-Becky Lynch
-Charlotte Flair
+Kane
+Edge
+Shawn Michaels|hbk
+The Rock|rock|dwayne johnson
+Randy Orton|orton
 Ronda Rousey
+Charlotte Flair
+Chris Jericho|jericho
+Big Show|the big show
+Kurt Angle|angle
+Seth Rollins
 Eddie Guerrero
-Booker T
-Rowdy Roddy Piper|roddy piper
-Jake the Snake Roberts|jake the snake|jake roberts
-AJ Styles
-The Miz|miz
-Daniel Bryan|bryan danielson
-Kevin Nash|diesel
-Scott Hall|razor ramon
-Dusty Rhodes
-Sgt. Slaughter|sgt slaughter|sergeant slaughter
-The Iron Sheik|iron sheik
-Yokozuna
-Ricky Steamboat|ricky the dragon steamboat
-Trish Stratus
-Lita
-Chyna
-Matt Hardy
+Bret Hart|bret the hitman hart|hitman
 Rikishi
-Mark Henry
-Sheamus
-Bobby Lashley
-Drew McIntyre
-Bray Wyatt|the fiend
-Jon Moxley|dean ambrose
-Bianca Belair
-Rhea Ripley
-Sasha Banks|mercedes mone
-Bayley
-Kofi Kingston
-Big E
+Rowdy Roddy Piper|roddy piper
 Jesse Ventura|jesse the body ventura
-Hacksaw Jim Duggan|jim duggan
-Mr. Perfect|mr perfect|curt hennig
-Ted DiBiase|million dollar man
-Lex Luger
-Vader|big van vader
-Owen Hart
-British Bulldog|davey boy smith
-Honky Tonk Man
-Junkyard Dog
-Rob Van Dam|rvd
-Goldust|dustin rhodes
-Diamond Dallas Page|ddp
-Jimmy Superfly Snuka|superfly snuka|jimmy snuka
-George The Animal Steele|george steele
-Dolph Ziggler
-The Usos|jey uso|jimmy uso|usos
-Sami Zayn
-Kevin Owens
-LA Knight
-Gunther
-Logan Paul
-Bad News Barrett|wade barrett
-Shelton Benjamin
+Chyna
+Kofi Kingston
+Rhea Ripley
+Mick Foley|mankind|cactus jack
+Becky Lynch
 Vince McMahon|mr mcmahon
-X-Pac|xpac
-Road Dogg|road dog
-Billy Gunn
-Scotty 2 Hotty|scotty too hotty
-The Great Khali|great khali|khali
+Jeff Hardy
+Dusty Rhodes
+Ultimate Warrior|the ultimate warrior
+Bray Wyatt|the fiend
+Daniel Bryan|bryan danielson
 Umaga
-JBL|john bradshaw layfield
-Christian
-Alberto Del Rio
-Jinder Mahal
-Braun Strowman
-Finn Balor
-Shinsuke Nakamura|nakamura
-Asuka
-Alexa Bliss
+Jon Moxley|dean ambrose
+Kevin Nash|diesel
+Logan Paul
+Scott Hall|razor ramon
+Sasha Banks|mercedes mone
+Yokozuna
+Goldust|dustin rhodes
+The Miz|miz
+Drew McIntyre
+Mark Henry
+AJ Styles
+Owen Hart
+Sami Zayn
 Nikki Bella|brie bella|bella twins
-Stacy Keibler
-Torrie Wilson
-Kenny Omega
-MJF
-Bruno Sammartino|sammartino
-Bob Backlund|backlund
-Pedro Morales
-Superstar Billy Graham|billy graham
-Gorgeous George
-Lou Thesz|thesz
-Buddy Rogers|nature boy buddy rogers
-Verne Gagne|gagne
-Nick Bockwinkel|bockwinkel
-Harley Race|race
-Terry Funk|funk
-Dory Funk Jr.|dory funk
-Jack Brisco|brisco
-Jerry Brisco
-Bruiser Brody|brody
-Abdullah the Butcher|abdullah
-Stan Hansen|hansen
+Booker T
+Bayley
+The Great Khali|great khali|khali
+Gunther
+Lita
+Alexa Bliss
+Matt Hardy
+LA Knight
+Bianca Belair
+Lex Luger
+Trish Stratus
+Jake the Snake Roberts|jake the snake|jake roberts
+Sheamus
+Dolph Ziggler
+Big E
+The Iron Sheik|iron sheik
+Kevin Owens
+The Godfather|godfather|papa shango
+Braun Strowman
 Kerry Von Erich|von erich|the von erichs|texas tornado
-Kevin Von Erich
-David Von Erich
-Fritz Von Erich
+Bobby Lashley
+Christian
+Stacy Keibler
+Finn Balor
 Jerry Lawler|jerry the king lawler|the king|lawler
-Don Muraco|muraco
-Greg Valentine|greg the hammer valentine
-Tito Santana|santana
-King Kong Bundy|bundy
-Big John Studd|studd
-Hillbilly Jim
-Koko B. Ware|koko b ware
-Brutus Beefcake|brutus the barber beefcake|beefcake
-Rick Rude|ravishing rick rude
-Bam Bam Bigelow|bigelow
-One Man Gang|akeem
-Big Boss Man|the big boss man
-Earthquake|john tenta
-Typhoon|tugboat
-Tatanka
-Sycho Sid|sid vicious|sid justice|sid
-Jim Neidhart|jim the anvil neidhart|the anvil
-Dynamite Kid
-Bob Holly|hardcore holly
-Bob Orton|cowboy bob orton
-Barry Windham|windham
-Arn Anderson|anderson
-Ole Anderson
-Tully Blanchard|blanchard
-Magnum T.A.|magnum ta
-Nikita Koloff|koloff
-Ivan Koloff
-Road Warrior Animal|animal
-Road Warrior Hawk|hawk
-The Road Warriors|legion of doom|road warriors|lod
-Ron Simmons|faarooq
-Butch Reed
+Diamond Dallas Page|ddp
+Ted DiBiase|million dollar man
+Jimmy Superfly Snuka|superfly snuka|jimmy snuka
+Sgt. Slaughter|sgt slaughter|sergeant slaughter
+Kevin Von Erich
+Rob Van Dam|rvd
+Kenny Omega
+X-Pac|xpac
 Scott Steiner|big poppa pump
-Rick Steiner
-The Steiner Brothers|steiner brothers
-Stevie Ray
-Buff Bagwell|bagwell
-Konnan
-Psicosis
-Juventud Guerrera|juventud
-La Parka
-Chavo Guerrero
-Dean Malenko|malenko
-Perry Saturn|saturn
-Billy Kidman|kidman
-Raven
+Vader|big van vader
+Terry Funk|funk
+Earthquake|john tenta
+The Usos|jey uso|jimmy uso|usos
+Paige
+Asuka
+Hacksaw Jim Duggan|jim duggan
+Ricky Steamboat|ricky the dragon steamboat
 Sandman|the sandman
-Tommy Dreamer|dreamer
+Liv Morgan|liv
+Billy Gunn
+Rick Rude|ravishing rick rude
+Bruno Sammartino|sammartino
+Sycho Sid|sid vicious|sid justice|sid
+Torrie Wilson
+Rick Steiner
+Alberto Del Rio
+MJF
+David Von Erich
+Sable
+Shinsuke Nakamura|nakamura
+Bruiser Brody|brody
+JBL|john bradshaw layfield
+Jazz
+Superstar Billy Graham|billy graham
+Fritz Von Erich
+AJ Lee|aj lee
+Tiffany Stratton|stratton
+Bad News Barrett|wade barrett
+Harley Race|race
+Jacob Fatu|fatu
+Victoria
+Ken Shamrock|shamrock
+Bam Bam Bigelow|bigelow
+Raven
+Junkyard Dog
+Big Boss Man|the big boss man
+Emma
+Bad Bunny
+Oba Femi|femi
+Shelton Benjamin
+Naomi|trinity fatu
+Pat McAfee|mcafee
+Test
+Road Dogg|road dog
+Chavo Guerrero
+Abdullah the Butcher|abdullah
+Typhoon|tugboat
+King Kong Bundy|bundy
+Bron Breakker|breakker
+The New Day|new day
+Bob Backlund|backlund
+Iyo Sky|io shirai
+Jade Cargill|cargill
+Solo Sikoa|sikoa
+Chad Gable|gable
+Xavier Woods|woods
+Miss Elizabeth|elizabeth
+Brutus Beefcake|brutus the barber beefcake|beefcake
+Arn Anderson|anderson
+Trick Williams
+Jinder Mahal
+Layla
+Big John Studd|studd
+Ron Simmons|faarooq
+Michelle McCool|mccool
+Powerhouse Hobbs|hobbs
+Verne Gagne|gagne
+Barry Windham|windham
+Dynamite Kid
 Sabu
-Taz|tazz
-Bubba Ray Dudley|bully ray
-D-Von Dudley|d von dudley|devon dudley
-The Dudley Boyz|dudley boyz|dudleys
-Spike Dudley
-Rhyno|rhino
-Lance Storm
-Justin Credible
-Shane Douglas
+Dean Malenko|malenko
+Jim Neidhart|jim the anvil neidhart|the anvil
+George The Animal Steele|george steele
+Buff Bagwell|bagwell
+Ludwig Kaiser|kaiser
+Dominik Mysterio|dominik|dirty dom
+The Road Warriors|legion of doom|road warriors|lod
+Road Warrior Animal|animal
+Dory Funk Jr.|dory funk
+La Parka
+Raquel Rodriguez
+Nia Jax|jax
+Lou Thesz|thesz
+Greg Valentine|greg the hammer valentine
+Bob Holly|hardcore holly
 New Jack
-Balls Mahoney
-Tajiri
-Super Crazy
+Mr. Perfect|mr perfect|curt hennig
+Penta|pentagon jr|penta el zero miedo
+Mickie James|mickie
+Hook
+Zelina Vega|vega
+Bubba Ray Dudley|bully ray
+Grandmaster Sexay|brian christopher
+Zeus
+Road Warrior Hawk|hawk
+Damian Priest|priest
+Tama Tonga
+Konnan
+Scotty 2 Hotty|scotty too hotty
+Zack Ryder|matt cardona
+Batista|dave bautista
 Dude Love
 Isaac Yankem
-Val Venis
-The Godfather|godfather|papa shango
-D'Lo Brown|dlo brown
-Ken Shamrock|shamrock
-Dan Severn|severn
-Steve Blackman|blackman
-Al Snow|snow
-Grandmaster Sexay|brian christopher
-Too Cool
-Test
-Albert|a-train|tensai
-Crash Holly
-Gangrel
-The Hardy Boyz|hardy boyz|hardys
-Jazz
-Molly Holly
-Ivory
-Jacqueline
-Sable
-Sunny|tammy sytch
-Victoria
-Gail Kim
-Mickie James|mickie
-Melina
-Beth Phoenix|phoenix
-Michelle McCool|mccool
-Layla
 Kelly Kelly
-Maryse
-Eve Torres|eve
-AJ Lee|aj lee
-Kaitlyn
-Paige
-Natalya
-Naomi|trinity fatu
-Alicia Fox
-Summer Rae
-Emma
-Carmella
-Nia Jax|jax
-Liv Morgan|liv
-Iyo Sky|io shirai
-Dakota Kai
-Shayna Baszler|baszler
-Raquel Rodriguez
-Zelina Vega|vega
-Tiffany Stratton|stratton
-Jade Cargill|cargill
-Toni Storm|timeless toni storm
-Britt Baker|dr. britt baker
-Thunder Rosa
-Jamie Hayter|hayter
-Saraya
-Ruby Soho|ruby riott
-Kris Statlander|statlander
-Willow Nightingale|willow
-Hikaru Shida|shida
-Riho
-Nyla Rose
-Awesome Kong|kharma
-Madusa|alundra blayze
-Bull Nakano|nakano
-The Fabulous Moolah|fabulous moolah|moolah
-Mae Young
-Wendi Richter|richter
-Sensational Sherri|sherri martel
-Miss Elizabeth|elizabeth
-Luna Vachon|luna
-MVP|montel vontavious porter
-Mr. Kennedy|ken kennedy|mr. anderson
-John Morrison|johnny nitro
-Carlito
-Chris Masters
-Charlie Haas|haas
-Muhammad Hassan
-Santino Marella|santino
-Hornswoggle
-Finlay|fit finlay
-William Regal|regal
-Cesaro|claudio castagnoli
-Jack Swagger|swagger
-Sin Cara
-Kalisto
-Zack Ryder|matt cardona
-Curt Hawkins
-Xavier Woods|woods
-The New Day|new day
-R-Truth|r truth|ron killings
-Damien Sandow|sandow
-Fandango
-Ryback
-Luke Harper|brodie lee
-Erick Rowan|rowan
-Baron Corbin|corbin
-Rusev|miro
-Big Cass
+Taz|tazz
 Enzo Amore|enzo
-Solo Sikoa|sikoa
-Jacob Fatu|fatu
+Goldberg|bill goldberg
+R-Truth|r truth|ron killings
 Samoa Joe
-Bobby Roode|robert roode
-Austin Aries|aries
-Ilja Dragunov|dragunov
-Damian Priest|priest
-Dominik Mysterio|dominik|dirty dom
-JD McDonagh|mcdonagh
-Bron Breakker|breakker
-Carmelo Hayes|melo
-Trick Williams
-Oba Femi|femi
-Pat McAfee|mcafee
-Bad Bunny
-Karrion Kross|kross
-Austin Theory|theory
-Grayson Waller|waller
-Chad Gable|gable
-Otis
-Ludwig Kaiser|kaiser
-Pete Dunne|butch
-Ridge Holland
-Tyler Bate|bate
-The Young Bucks|young bucks|matt jackson|nick jackson
-Adam Page|hangman adam page|hangman page|hangman
-Adam Cole|cole
-Kyle O'Reilly|kyle oreilly
-Roderick Strong
-Wheeler Yuta|yuta
-Orange Cassidy|cassidy
-Darby Allin|darby
-Jungle Boy|jack perry
-Luchasaurus|killswitch
-Sammy Guevara|guevara
-Ricky Starks|starks
+Don Muraco|muraco
+Val Venis
+Dan Severn|severn
+John Morrison|johnny nitro
+Baron Corbin|corbin
+Gorgeous George
 Will Ospreay|ospreay
-Kazuchika Okada|okada
-Swerve Strickland|swerve
-Keith Lee
-Powerhouse Hobbs|hobbs
-Wardlow
-Eddie Kingston|kingston
-Pac|neville
-Penta|pentagon jr|penta el zero miedo
-Rey Fenix|fénix|fenix
-The Lucha Bros|lucha brothers
-FTR|ftr|dax harwood|cash wheeler|the revival
-The Acclaimed|max caster|anthony bowens
-Hook
-Jeff Jarrett|jarrett|double j
-Christopher Daniels|daniels
-Frankie Kazarian|kazarian
-Abyss
-James Storm
-Chris Sabin|sabin
-Alex Shelley|shelley
-Petey Williams
-Monty Brown
-Hiroshi Tanahashi|tanahashi
-Tetsuya Naito|naito
-Kota Ibushi|ibushi
-Jushin Thunder Liger|jushin liger|liger
-The Great Muta|great muta|keiji mutoh|muta
-Antonio Inoki|inoki
-Giant Baba|baba
-Rikidozan
-Mitsuharu Misawa|misawa
-Kenta Kobashi|kobashi
-Jumbo Tsuruta|tsuruta
-Tiger Mask
-El Santo|santo
-Blue Demon
-Mil Mascaras|mil máscaras
-Mistico|místico
-L.A. Park|la park
-Ultimo Dragon|último dragón
-Hayabusa
-Great Sasuke|the great sasuke
-Onita|atsushi onita
-Minoru Suzuki|suzuki
-Zack Sabre Jr.|zack sabre jr|zsj
-Jay White|switchblade jay white
-Tama Tonga
-Karl Anderson
-Luke Gallows|gallows|doc gallows
-Nacho Libre
-Zeus
-Thunderlips
-Randy "The Ram" Robinson|randy the ram
-Captain Lou Albano|lou albano
-Bobby Heenan|bobby the brain heenan|the brain
-Jimmy Hart|mouth of the south
-Paul Bearer|bearer
-Paul Heyman|heyman
-Mr. Fuji|fuji
-The Grand Wizard
-Freddie Blassie|classy freddie blassie|blassie
-Jim Cornette|cornette
-Mean Gene Okerlund|mean gene|gene okerlund
-Gorilla Monsoon|monsoon
-Jim Ross|good ol jr|jr
-Shane McMahon|shane o mac
+Magnum T.A.|magnum ta
+Beth Phoenix|phoenix
+Toni Storm|timeless toni storm
+Tito Santana|santana
+Britt Baker|dr. britt baker
+Cesaro|claudio castagnoli
+Tatanka
+Ilja Dragunov|dragunov
+One Man Gang|akeem
 Stephanie McMahon
+Rey Fenix|fénix|fenix
+Carmella
+British Bulldog|davey boy smith
+Tully Blanchard|blanchard
+D-Von Dudley|d von dudley|devon dudley
+Stan Hansen|hansen
+Willow Nightingale|willow
+Darby Allin|darby
+Jerry Brisco
+Ole Anderson
+Austin Theory|theory
+The Hardy Boyz|hardy boyz|hardys
+Hillbilly Jim
+Perry Saturn|saturn
+Nick Bockwinkel|bockwinkel
+Buddy Rogers|nature boy buddy rogers
+Gangrel
+Luke Harper|brodie lee
+Al Snow|snow
+Jamie Hayter|hayter
+Honky Tonk Man
+William Regal|regal
+Big Cass
+Billy Kidman|kidman
+Ivory
+Hornswoggle
+Rhyno|rhino
+Tommy Dreamer|dreamer
+Kazuchika Okada|okada
+Gail Kim
+Pedro Morales
+Shayna Baszler|baszler
+Stevie Ray
+Nikita Koloff|koloff
+Jeff Jarrett|jarrett|double j
+Koko B. Ware|koko b ware
+Jack Brisco|brisco
+Jack Swagger|swagger
+Kris Statlander|statlander
+Crash Holly
+Paul Heyman|heyman
+The Dudley Boyz|dudley boyz|dudleys
+The Fabulous Moolah|fabulous moolah|moolah
+Adam Cole|cole
+Shane Douglas
+The Young Bucks|young bucks|matt jackson|nick jackson
+Antonio Inoki|inoki
+Nacho Libre
+Bob Orton|cowboy bob orton
+Molly Holly
+Lance Storm
+Shane McMahon|shane o mac
+Sensational Sherri|sherri martel
+Tajiri
+The Steiner Brothers|steiner brothers
+Luna Vachon|luna
+Ruby Soho|ruby riott
+Ivan Koloff
+Sin Cara
+Santino Marella|santino
+D'Lo Brown|dlo brown
+Curt Hawkins
+Juventud Guerrera|juventud
+Rusev|miro
+Ryback
+Dakota Kai
+Grayson Waller|waller
+Swerve Strickland|swerve
+Butch Reed
+Spike Dudley
+Mr. Kennedy|ken kennedy|mr. anderson
+Randy "The Ram" Robinson|randy the ram
+Sunny|tammy sytch
+Madusa|alundra blayze
+Keith Lee
+Mistico|místico
+Steve Blackman|blackman
+Alicia Fox
+Carmelo Hayes|melo
+Psicosis
+Carlito
+Eve Torres|eve
+Awesome Kong|kharma
+Jim Ross|good ol jr|jr
+Paul Bearer|bearer
+JD McDonagh|mcdonagh
+Erick Rowan|rowan
+Balls Mahoney
+Justin Credible
+Nyla Rose
+Karrion Kross|kross
+Jimmy Hart|mouth of the south
+Mae Young
+Ricky Starks|starks
+Super Crazy
+Kaitlyn
+Thunder Rosa
+Otis
+Austin Aries|aries
+Jim Cornette|cornette
+Roderick Strong
+L.A. Park|la park
+Summer Rae
+Pete Dunne|butch
+Bobby Roode|robert roode
+Too Cool
+Tyler Bate|bate
+Orange Cassidy|cassidy
+Albert|a-train|tensai
+Jacqueline
+Hikaru Shida|shida
+Muhammad Hassan
+Captain Lou Albano|lou albano
 Eric Bischoff|bischoff
+Kyle O'Reilly|kyle oreilly
+Giant Baba|baba
+Chris Masters
+Bobby Heenan|bobby the brain heenan|the brain
+Melina
+Adam Page|hangman adam page|hangman page|hangman
+Riho
+Wendi Richter|richter
+Fandango
+Natalya
+Maryse
+Charlie Haas|haas
+Christopher Daniels|daniels
+Sammy Guevara|guevara
+Bull Nakano|nakano
+Kalisto
+Hiroshi Tanahashi|tanahashi
+Saraya
+Rikidozan
+Luchasaurus|killswitch
+Gorilla Monsoon|monsoon
+Jay White|switchblade jay white
+FTR|ftr|dax harwood|cash wheeler|the revival
+El Santo|santo
+Luke Gallows|gallows|doc gallows
+Wheeler Yuta|yuta
+MVP|montel vontavious porter
+The Great Muta|great muta|keiji mutoh|muta
+Eddie Kingston|kingston
+Mean Gene Okerlund|mean gene|gene okerlund
+Wardlow
+Finlay|fit finlay
+Abyss
+Frankie Kazarian|kazarian
+Zack Sabre Jr.|zack sabre jr|zsj
+Tetsuya Naito|naito
+Damien Sandow|sandow
+Ridge Holland
+Kota Ibushi|ibushi
+Mitsuharu Misawa|misawa
+Alex Shelley|shelley
+Chris Sabin|sabin
+Mr. Fuji|fuji
+Jushin Thunder Liger|jushin liger|liger
+James Storm
+Kenta Kobashi|kobashi
+Mil Mascaras|mil máscaras
+The Acclaimed|max caster|anthony bowens
+Thunderlips
+The Lucha Bros|lucha brothers
+Jungle Boy|jack perry
+Freddie Blassie|classy freddie blassie|blassie
+Monty Brown
+Ultimo Dragon|último dragón
+Pac|neville
+Petey Williams
+Tiger Mask
+Minoru Suzuki|suzuki
+Blue Demon
+Jumbo Tsuruta|tsuruta
+Karl Anderson
+Hayabusa
 Teddy Long|theodore long
+Onita|atsushi onita
+Great Sasuke|the great sasuke
+The Grand Wizard
 """, ['Name a pro wrestler (WWE, WCW or AEW)'], SP)
 
 # ── Closest ──

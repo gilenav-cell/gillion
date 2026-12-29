@@ -1433,3 +1433,10 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - pvrank --share: a match whose page title shares no word (3+ letters) with the answer is treated as unresolved (keeps hand slot) - use for people lists so kids/characters are not scored by a parent's or film's page.
 - DAILY SETS DONE through 27 Jan except today's day-3 lists (after 05:00 UTC 30 Dec): d_funnywomen d_ukbands d_nintendo d_womenathletes.
 - NEXT BIG STEP: the regular-round Rare lists (about 400). List them with categories; do people/film/TV/song/place/animal lists the same way; things lists stay hand-ranked. Frozen (never touch): oscaractor salad sleuth wrestlemove warmovie milbase casino instr fabric telecom.
+
+## Build 274 shipped (29 Dec ~5:00pm ET) - BLEND
+- FOUND: pure page views mis-score answers that are famous for something else (painter list: Stallone, Bob Dylan, George W. Bush came out as the most COMMON painters; SNL men: Robert Downey Jr.; guitarists: Elvis, Taylor Swift). That is the same kind of unfairness Gil reported with Nintendo.
+- FIX: blended measure = half rank by page views + half hand-ranked position from build 248 (category fit). pvrank --blend; reblend.py --all re-ordered all 87 wiki lists from saved values. Name lists stay pure SSA. Spot checks look right (painters: da Vinci, van Gogh, Picasso...; guitarists: Clapton, Prince, Hendrix...).
+- ALWAYS use --blend for wiki lists from now on. TELL GIL in the final report: the score is half measured, half judged fit; pure measurement alone was worse.
+- Regular lists done (blend, --hints zzznone --maxname --share): rapper countrysinger comedian popstar director author scientist painter composer talkhost. ./peoplebatch.sh prints the review (add --blend to its pvrank line - TODO edit the script).
+- NEXT regular people lists: wrestler snl tvchef tennis fighter royal qb firstlady billionaire olympian golfer nbaplayer worldleader veep scotus soccer popgroup outlaw model mononym guitarist tvhost rnbsinger racer announcer nhlplayer womenathlete nflplayer mlbplayer kingqueen founders explorer tvjudge kardashian rockband. Then films, TV, songs, places, animals.

@@ -1793,360 +1793,360 @@ Marina Sena
 """, ['Name a solo pop star (not a rapper, a band or a country act)'], POP)
 simple('qb', """
 Tom Brady|brady
-Patrick Mahomes|mahomes
-Peyton Manning
 Aaron Rodgers|rodgers
+Patrick Mahomes|mahomes
 Josh Allen
-Lamar Jackson
-Joe Montana|montana
-Brett Favre|favre
-Drew Brees|brees
-Eli Manning
+Peyton Manning
 Joe Burrow|burrow
-Jalen Hurts|hurts
-Dak Prescott|dak
-Russell Wilson
-Dan Marino|marino
-John Elway|elway
-Ben Roethlisberger|roethlisberger|big ben
-Michael Vick|vick
 Jayden Daniels
-Troy Aikman|aikman
-Cam Newton
-Tim Tebow|tebow
-Colin Kaepernick|kaepernick
-Justin Herbert|herbert
+Drew Brees|brees
+Russell Wilson
+Lamar Jackson
 Baker Mayfield|baker
-Matthew Stafford|stafford
 Kirk Cousins|cousins
-Tony Romo|romo
-Steve Young
-Joe Namath|namath|broadway joe
-Terry Bradshaw|bradshaw
-Brock Purdy|purdy
-Tua Tagovailoa|tua
-Trevor Lawrence
-Philip Rivers|rivers
-C.J. Stroud|cj stroud|stroud
-Caleb Williams
-Jared Goff|goff
-Kyler Murray
+Justin Herbert|herbert
+Jalen Hurts|hurts
+Eli Manning
 Deshaun Watson
-Matt Ryan
-Robert Griffin III|rg3|rgiii|robert griffin
-Andrew Luck|luck
-Carson Wentz|wentz
-Donovan McNabb|mcnabb
-Kurt Warner|warner
-Johnny Manziel|manziel|johnny football
-Jordan Love
-Bo Nix
-Drake Maye
+Kyler Murray
+Matthew Stafford|stafford
+Tim Tebow|tebow
+Cam Newton
+Michael Vick|vick
+Brett Favre|favre
+Tua Tagovailoa|tua
+Colin Kaepernick|kaepernick
+Dak Prescott|dak
+Joe Montana|montana
+Tony Romo|romo
+Troy Aikman|aikman
+Ben Roethlisberger|roethlisberger|big ben
 Sam Darnold|darnold
-Daniel Jones
-Geno Smith
-Justin Fields
-Derek Carr
-Jimmy Garoppolo|garoppolo|jimmy g
+Kurt Warner|warner
 Joe Flacco|flacco
-Nick Foles|foles
-Alex Smith
-Jay Cutler|cutler
-Ryan Fitzpatrick|fitzpatrick|fitzmagic
-Mark Sanchez|sanchez
-Jameis Winston|jameis
-Marcus Mariota|mariota
-Carson Palmer
-Johnny Unitas|unitas
-Bart Starr|starr
-Roger Staubach|staubach
-Jim Kelly
-Warren Moon
-Joe Theismann|theismann
-Doug Williams
-Fran Tarkenton|tarkenton
-Dan Fouts|fouts
-Steve McNair|mcnair
-Drew Bledsoe|bledsoe
-Randall Cunningham
-Boomer Esiason|esiason|boomer
-Phil Simms|simms
-Mark Rypien|rypien
-Taylor Heinicke|heinicke
-Tyrod Taylor
-Sam Howell
-Mac Jones
-Zach Wilson
-Trey Lance
-Bryce Young
-Anthony Richardson
-Michael Penix Jr.|penix|michael penix
+Johnny Manziel|manziel|johnny football
+John Elway|elway
+Justin Fields
+Caleb Williams
+Joe Namath|namath|broadway joe
+Dan Marino|marino
+Geno Smith
+Terry Bradshaw|bradshaw
+Carson Wentz|wentz
+Andrew Luck|luck
+Brock Purdy|purdy
+Drake Maye
+Philip Rivers|rivers
 J.J. McCarthy|jj mccarthy
+C.J. Stroud|cj stroud|stroud
+Jimmy Garoppolo|garoppolo|jimmy g
+Jameis Winston|jameis
+Jared Goff|goff
+Bo Nix
+Trevor Lawrence
 Cam Ward
-Shedeur Sanders|shedeur
+Steve Young
 Jaxson Dart
-Will Levis
-Kenny Pickett
+Shedeur Sanders|shedeur
+Derek Carr
+Steve McNair|mcnair
+Jordan Love
+Robert Griffin III|rg3|rgiii|robert griffin
+Trey Lance
+Jay Cutler|cutler
+Zach Wilson
+Matt Ryan
+Marcus Mariota|mariota
 Gardner Minshew|minshew
+Tyrod Taylor
+Bryce Young
+Daniel Jones
+Mark Sanchez|sanchez
+Andy Dalton|dalton
+Donovan McNabb|mcnabb
+Ryan Fitzpatrick|fitzpatrick|fitzmagic
+Mac Jones
+Nick Foles|foles
+Anthony Richardson
+Doug Flutie|flutie
+Sam Howell
+Wade Wilson
+Will Levis
+Warren Moon
+Roger Staubach|staubach
+Carson Palmer
+Drew Bledsoe|bledsoe
+Alex Smith
+Johnny Unitas|unitas
+Michael Penix Jr.|penix|michael penix
+Kenny Pickett
+Boomer Esiason|esiason|boomer
+Joe Theismann|theismann
+Jim Kelly
+Archie Manning
+Fran Tarkenton|tarkenton
+Jeff Garcia
+Randall Cunningham
+Vince Young
+Jim Harbaugh|harbaugh
+Doug Williams
+Daunte Culpepper|culpepper
+Case Keenum
+Mitch Trubisky|trubisky|mitchell trubisky
+Phil Simms|simms
 Teddy Bridgewater
 Ryan Tannehill|tannehill
-Andy Dalton|dalton
-Matt Hasselbeck|hasselbeck
-Vince Young
-Doug Flutie|flutie
-Jim McMahon|mcmahon
-Ken Stabler|stabler
-Sonny Jurgensen|jurgensen
-Archie Manning
-Bob Griese|griese
-Len Dawson
-Bernie Kosar|kosar
-Vinny Testaverde|testaverde
-Daunte Culpepper|culpepper
-Jake Delhomme|delhomme
-Chad Pennington
-Matt Schaub
-Brad Johnson
-Trent Dilfer|dilfer
-Rich Gannon
-Jeff Garcia
-Jake Plummer|plummer
-Mark Brunell|brunell
-Kerry Collins
-Jeff George
-Ryan Leaf
-JaMarcus Russell
-Tim Couch
-Blake Bortles|bortles
-Mitch Trubisky|trubisky|mitchell trubisky
 Dwayne Haskins|haskins
+Bart Starr|starr
+Dan Fouts|fouts
+JaMarcus Russell
+Jim McMahon|mcmahon
+Matt Hasselbeck|hasselbeck
+Ken Stabler|stabler
 Josh Rosen
-Case Keenum
-Jason Campbell
-Rex Grossman
-Kyle Orton
-Matt Cassel
-Jim Plunkett|plunkett
-Billy Kilmer|kilmer
-George Blanda|blanda
-Y.A. Tittle|ya tittle|tittle
-Otto Graham
-Bobby Layne|layne
-Sammy Baugh|baugh
-Sid Luckman|luckman
-Norm Van Brocklin|van brocklin
-Bob Waterfield|waterfield
-Daryle Lamonica|lamonica
-John Hadl|hadl
-Roman Gabriel|gabriel
-Earl Morrall|morrall
-Craig Morton|morton
-Jim Hart
-Bert Jones
-Brian Sipe|sipe
-Steve Grogan|grogan
-Jim Zorn|zorn
-Dan Pastorini|pastorini
-Joe Ferguson
-Ron Jaworski|jaworski|jaws
-Steve Bartkowski|bartkowski
-Tommy Kramer
-Danny White
-Lynn Dickey|dickey
-Richard Todd
-Neil Lomax|lomax
-Dave Krieg|krieg
-Ken O'Brien|ken obrien
-Tony Eason|eason
-Jay Schroeder|schroeder
-Jim Everett|everett
-Bobby Hebert|hebert
-Wade Wilson
-Jeff Hostetler|hostetler
-Neil O'Donnell|neil odonnell
-Stan Humphries|humphries
-Jim Harbaugh|harbaugh
-Chris Miller
-Scott Mitchell
-Erik Kramer
-Dave Brown
-Brian Griese
-Elvis Grbac|grbac
-Trent Green
-Gus Frerotte|frerotte
-Tony Banks
-Steve Beuerlein|beuerlein
-Jeff Blake
-Chris Chandler|chandler
-Aaron Brooks
-Marc Bulger|bulger
-Akili Smith
-Cade McNown|mcnown
-Heath Shuler|shuler
-Rick Mirer|mirer
-Todd Marinovich|marinovich
-Andre Ware|ware
-David Klingler|klingler
-Dan McGwire
-Kelly Stouffer
-Jim Druckenmiller|druckenmiller
-Brady Quinn|quinn
-Matt Leinart|leinart
-David Carr
-Joey Harrington|harrington
-Patrick Ramsey
-Byron Leftwich|leftwich
-Kyle Boller|boller
-J.P. Losman|jp losman|losman
-Chad Henne|henne
-Matt Moore
-Josh McCown|mccown
-Luke McCown
-Josh Freeman
-Sam Bradford|bradford
-Colt McCoy|mccoy
-Jimmy Clausen|clausen
-Jake Locker|locker
-Blaine Gabbert|gabbert
-Christian Ponder|ponder
-Brandon Weeden|weeden
-Brock Osweiler|osweiler
-EJ Manuel|e.j. manuel|manuel
-Mike Glennon|glennon
-Paxton Lynch
-Jacoby Brissett|brissett
-DeShone Kizer|kizer
-Mason Rudolph|rudolph
-Drew Lock|lock
-Davis Mills
-Desmond Ridder|ridder
-Malik Willis
-Aidan O'Connell|aidan oconnell
-Spencer Rattler|rattler
-Tyler Shough|shough
-Dillon Gabriel
-Jalen Milroe|milroe
-Ryan Mallett|mallett
-Matt Flynn|flynn
-Kevin Kolb|kolb
-Charlie Whitehurst|whitehurst
-Brian Hoyer|hoyer
+Bernie Kosar|kosar
+Mark Rypien|rypien
+Taylor Heinicke|heinicke
+Vinny Testaverde|testaverde
+Blake Bortles|bortles
+Rich Gannon
 Josh Johnson
-Chase Daniel
-Cooper Rush|rush
-Tyler Huntley|huntley
-Joshua Dobbs|josh dobbs|dobbs
-Jake Browning|browning
+Drew Lock|lock
+Trent Dilfer|dilfer
+Jim Plunkett|plunkett
+Malik Willis
+Brad Johnson
+Matt Leinart|leinart
+Chad Pennington
+Ryan Leaf
+Tyler Shough|shough
+Bob Griese|griese
+Jake Plummer|plummer
+George Blanda|blanda
+Sonny Jurgensen|jurgensen
+Mason Rudolph|rudolph
+Jacoby Brissett|brissett
+Kerry Collins
 Tommy DeVito|devito
-Bailey Zappe|zappe
-Skylar Thompson
-Easton Stick
-Jarrett Stidham|stidham
-Nathan Peterman|peterman
-Brandon Allen
-Trevor Siemian|siemian
-C.J. Beathard|cj beathard|beathard
-Nick Mullens|mullens
-Jeff Driskel
-Doug Pederson|pederson
-Frank Reich|reich
-Gary Kubiak|kubiak
-Jason Garrett
+Jim Everett|everett
+Jake Delhomme|delhomme
+Matt Schaub
+Roman Gabriel|gabriel
+Joshua Dobbs|josh dobbs|dobbs
+Otto Graham
+Tim Couch
+Mark Brunell|brunell
+Len Dawson
+Matt Cassel
+Richard Todd
+Rex Grossman
+Y.A. Tittle|ya tittle|tittle
+Jalen Milroe|milroe
+David Carr
+Jeff George
+Sam Bradford|bradford
+Tony Banks
 Sean Payton
+Brady Quinn|quinn
+Trent Green
+Colt McCoy|mccoy
+Bert Jones
+Craig Morton|morton
 Kellen Moore
-Koy Detmer
-Ty Detmer|detmer
-Bubby Brister|brister
-Mike Tomczak|tomczak
-Steve Fuller
-Mike Pagel
-Babe Laufenberg
-Steve DeBerg|deberg
-Don Majkowski|majkowski|majik man
-Scott Brunner
-Dieter Brock
-Vince Ferragamo|ferragamo
-Pat Haden|haden
-James Harris
-Joe Gilliam|jefferson street joe
-Marlin Briscoe|briscoe
-Jack Kemp|kemp
-Babe Parilli|parilli
-Tobin Rote|rote
-Frank Ryan
-Milt Plum|plum
-Charley Johnson
-Bill Nelsen
-Don Meredith|dandy don meredith|meredith
-Eddie LeBaron|lebaron
-Charlie Conerly|conerly
-Tommy Thompson
-Frankie Albert
-Paul Christman
-Arnie Herber|herber
-Cecil Isbell|isbell
-Ace Parker
-Benny Friedman|friedman
-Dutch Clark
-Tom Flores
-Cotton Davidson
-Pete Beathard
-Greg Landry|landry
-Bill Munson
-Gary Danielson|danielson
-Eric Hipple|hipple
-Chuck Long
-Rodney Peete|peete
-Charlie Batch|batch
-Jon Kitna|kitna
+Gary Kubiak|kubiak
+Spencer Rattler|rattler
+Sammy Baugh|baugh
+Cooper Rush|rush
+Ron Jaworski|jaworski|jaws
+Dillon Gabriel
+Jason Campbell
+Norm Van Brocklin|van brocklin
+Kyle Orton
+Chris Miller
+Brock Osweiler|osweiler
+Brian Griese
+Todd Marinovich|marinovich
+Bob Waterfield|waterfield
+Bobby Layne|layne
+Earl Morrall|morrall
+Tyler Huntley|huntley
+Chase Daniel
+Aidan O'Connell|aidan oconnell
+Byron Leftwich|leftwich
+Frank Reich|reich
+Josh McCown|mccown
+Bobby Hebert|hebert
+Daryle Lamonica|lamonica
+Bailey Zappe|zappe
+Brian Sipe|sipe
+Brian Hoyer|hoyer
+Cade McNown|mcnown
+Desmond Ridder|ridder
+Jim Miller
+Jake Browning|browning
+Billy Kilmer|kilmer
+Danny White
+Jeff Hostetler|hostetler
+Dan Pastorini|pastorini
+Ryan Mallett|mallett
+Jim Zorn|zorn
+Jason Garrett
+Heath Shuler|shuler
+Jimmy Clausen|clausen
+Christian Ponder|ponder
+DeShone Kizer|kizer
+Blaine Gabbert|gabbert
+Nick Mullens|mullens
+Kyle Boller|boller
+Sid Luckman|luckman
+Elvis Grbac|grbac
+John Hadl|hadl
+EJ Manuel|e.j. manuel|manuel
+Steve Grogan|grogan
+Joey Harrington|harrington
+Dave Krieg|krieg
 Dan Orlovsky|orlovsky
-Shaun Hill
-Jeff Kemp
-Mike Livingston
-Bill Kenney
-Steve Bono|bono
-Damon Huard|huard
-Tyler Thigpen|thigpen
-Brodie Croyle|croyle
-Rob Johnson
-Todd Collins
-Alex Van Pelt|van pelt
-Trent Edwards
-Kelly Holcomb|holcomb
-Derek Anderson
-Charlie Frye|frye
-Seneca Wallace
-Tarvaris Jackson|tarvaris
-Brad Smith
+Doug Pederson|pederson
+Jarrett Stidham|stidham
+Paxton Lynch
+Matt Flynn|flynn
+Brandon Weeden|weeden
+Jack Kemp|kemp
+Jay Schroeder|schroeder
+Steve Beuerlein|beuerlein
+Chad Henne|henne
+Akili Smith
+Neil O'Donnell|neil odonnell
+Ken O'Brien|ken obrien
+Marc Bulger|bulger
 Kordell Stewart|kordell|slash
-Tommy Maddox|maddox
-Quincy Carter
+Davis Mills
+Tommy Kramer
+Aaron Brooks
+Jim Hart
+Andre Ware|ware
+Gus Frerotte|frerotte
+Steve Bartkowski|bartkowski
+Skylar Thompson
+Chris Chandler|chandler
+Mike Glennon|glennon
+Josh Freeman
+Don Meredith|dandy don meredith|meredith
+Jake Locker|locker
+Tony Eason|eason
+Joe Ferguson
+Brandon Allen
+Nathan Peterman|peterman
+Jeff Blake
+Rick Mirer|mirer
+Lynn Dickey|dickey
+Rodney Peete|peete
+Neil Lomax|lomax
+Tom Flores
+Stan Humphries|humphries
+C.J. Beathard|cj beathard|beathard
+Trevor Siemian|siemian
+Tommy Thompson
+Ty Detmer|detmer
+Scott Mitchell
+J.P. Losman|jp losman|losman
+Dan McGwire
+Erik Kramer
+Easton Stick
+Dave Brown
+Matt Moore
+Charlie Whitehurst|whitehurst
+Chris Simms
+Luke McCown
+Mike Tomczak|tomczak
+David Klingler|klingler
+Kevin Kolb|kolb
+Jeff Driskel
+Jon Kitna|kitna
+Shaun King
+Koy Detmer
+Charlie Batch|batch
+Jim Druckenmiller|druckenmiller
+Patrick Ramsey
+Steve DeBerg|deberg
+Bubby Brister|brister
+Kelly Stouffer
+Vince Ferragamo|ferragamo
+Tarvaris Jackson|tarvaris
+Joe Gilliam|jefferson street joe
 Drew Henson|henson
+Mike Kafka
+Pat Haden|haden
+Don Majkowski|majkowski|majik man
+Quincy Carter
+Brad Smith
+Derek Anderson
+Danny Wuerffel|wuerffel
+Babe Laufenberg
+Steve Fuller
+Tommy Maddox|maddox
+Jeff Lewis
+Eddie LeBaron|lebaron
+Chuck Long
+Scott Zolak|zolak
+Frank Ryan
+Alex Van Pelt|van pelt
+Babe Parilli|parilli
+David Garrard|garrard
+Marlin Briscoe|briscoe
+Shaun Hill
+Tobin Rote|rote
+Steve Bono|bono
+Dieter Brock
+Seneca Wallace
+Damon Huard|huard
+Greg Landry|landry
+Brodie Croyle|croyle
+Charlie Conerly|conerly
+Gary Danielson|danielson
+Danny Kanell|kanell
+Bruce Gradkowski|gradkowski
+Charlie Frye|frye
+Mike Pagel
+Rob Johnson
+Milt Plum|plum
+Scott Brunner
+Benny Friedman|friedman
+Charley Johnson
+Henry Burris|burris
+Bill Nelsen
+Dutch Clark
+Arnie Herber|herber
+Trent Edwards
+Todd Collins
+James Harris
+Jeff Kemp
+Tom Tupa|tupa
+Frankie Albert
+Ace Parker
+Eric Hipple|hipple
+Paul Christman
+Cecil Isbell|isbell
+Tyler Thigpen|thigpen
+A.J. Feeley|aj feeley|feeley
+Kelly Holcomb|holcomb
+Pete Beathard
+Bill Munson
+Cotton Davidson
+Bobby Hoying|hoying
 Chad Hutchinson
-Ray Lucas
+Bill Kenney
+Craig Krenzel|krenzel
+Billy Joe Tolliver|tolliver
+Quinn Gray
+Mike Livingston
+Shane Matthews
 Browning Nagle|nagle
 Glenn Foley
-David Garrard|garrard
-Quinn Gray
-Shaun King
-Chris Simms
-Bruce Gradkowski|gradkowski
-Mike Kafka
-A.J. Feeley|aj feeley|feeley
-Bobby Hoying|hoying
-Jeff Lewis
-Hugh Millen|millen
-Scott Zolak|zolak
-Tom Tupa|tupa
-Billy Joe Tolliver|tolliver
-Billy Joe Hobert|hobert
+Ray Lucas
 Stoney Case
-Danny Kanell|kanell
-Danny Wuerffel|wuerffel
-Shane Matthews
-Jim Miller
-Henry Burris|burris
-Craig Krenzel|krenzel
+Billy Joe Hobert|hobert
+Hugh Millen|millen
 Jonathan Quinn
 Uncle Rico
 Paul Crewe
@@ -2922,227 +2922,227 @@ John Stephen Akhwari|akhwari
 Jamaican Bobsled Team|cool runnings
 """, ['Name a famous Olympic athlete (Summer or Winter Games)'], SP)
 simple('firstlady', """
-Michelle Obama|michelle
 Melania Trump|melania
-Jill Biden|jill
-Hillary Clinton|hillary
+Michelle Obama|michelle
 Jackie Kennedy|jacqueline kennedy|jackie onassis|jackie o|jacqueline kennedy onassis
-Laura Bush|laura
-Barbara Bush|barbara
-Nancy Reagan|nancy
+Hillary Clinton|hillary
+Jill Biden|jill
 Eleanor Roosevelt|eleanor
-Martha Washington|martha
+Nancy Reagan|nancy
+Barbara Bush|barbara
+Laura Bush|laura
 Mary Todd Lincoln|mary lincoln|mary todd
-Dolley Madison|dolly madison|dolley
-Abigail Adams|abigail
+Martha Washington|martha
 Lady Bird Johnson|lady bird|claudia johnson
+Abigail Adams|abigail
 Betty Ford|betty
 Rosalynn Carter|rosalynn|rosalyn carter
-Pat Nixon|pat
 Mamie Eisenhower|mamie
-Bess Truman|bess
-Edith Wilson
-Grace Coolidge|grace
-Lou Hoover|lou henry hoover
+Pat Nixon|pat
+Dolley Madison|dolly madison|dolley
 Edith Roosevelt
-Florence Harding|florence
-Helen Taft|nellie taft
+Edith Wilson
+Bess Truman|bess
 Frances Cleveland|frances
+Lou Hoover|lou henry hoover
+Grace Coolidge|grace
 Julia Grant
+Florence Harding|florence
+Louisa Adams|louisa
+Lucretia Garfield
+Helen Taft|nellie taft
 Ida McKinley|ida
 Lucy Hayes|lemonade lucy
-Louisa Adams|louisa
-Elizabeth Monroe
 Sarah Polk
 Ellen Wilson
-Caroline Harrison
-Lucretia Garfield
-Eliza Johnson
 Julia Tyler
+Elizabeth Monroe
 Harriet Lane
-Abigail Fillmore
 Jane Pierce
-Margaret Taylor
+Caroline Harrison
+Eliza Johnson
 Anna Harrison
+Abigail Fillmore
 Letitia Tyler
+Margaret Taylor
 """, ['Name a First Lady of the United States'], MIX)
 simple('billionaire', """
-Elon Musk|musk|elon
 Jeff Bezos|bezos
-Bill Gates|gates
-Mark Zuckerberg|zuckerberg|zuck
-Warren Buffett|buffett|buffet|warren buffet
+Elon Musk|musk|elon
 Donald Trump|trump
-Oprah Winfrey|oprah
-Steve Jobs|jobs
-Jay-Z|jay z|shawn carter
-Mark Cuban|cuban
 Taylor Swift
-Michael Jordan
-Kim Kardashian
-Rihanna
 LeBron James|lebron
-Tiger Woods
-Michael Bloomberg|bloomberg
-Richard Branson|branson
-John D. Rockefeller|rockefeller
-Jerry Jones
+Steve Jobs|jobs
+Mark Zuckerberg|zuckerberg|zuck
+Michael Jordan
+Warren Buffett|buffett|buffet|warren buffet
+Bill Gates|gates
+Rihanna
+Kim Kardashian
 Kanye West|kanye|ye
-Larry Ellison|ellison
-Bernard Arnault|arnault
-Larry Page
-Sergey Brin|brin
-Steve Ballmer|ballmer
-George Soros|soros
-Sam Walton|walton|waltons|alice walton|jim walton|rob walton
-Charles Koch|koch|koch brothers|david koch
-Robert Kraft|kraft
-George Lucas
+Jay-Z|jay z|shawn carter
 Steven Spielberg
-Tyler Perry
-Magic Johnson|johnson
+Larry Ellison|ellison
+Oprah Winfrey|oprah
+Jensen Huang|huang|jensen
+Tiger Woods
+John D. Rockefeller|rockefeller
 J.K. Rowling|jk rowling
-Phil Knight
+Mark Cuban|cuban
+Peter Thiel|thiel
+Sam Altman|altman
+George Soros|soros
+Paul McCartney
 Rupert Murdoch|murdoch
-Andrew Carnegie|carnegie
-Cornelius Vanderbilt|vanderbilt
+Arnold Schwarzenegger
+Magic Johnson|johnson
+Selena Gomez
+George Lucas
+Sergey Brin|brin
+Larry Page
+Howard Hughes
+Tyler Perry
+Richard Branson|branson
+Michael Bloomberg|bloomberg
+Bruce Springsteen
+Bernard Arnault|arnault
+Roger Federer
+Tim Cook
+Vivek Ramaswamy
 Henry Ford
 J.P. Morgan|jp morgan
-Howard Hughes
-Ted Turner
-Michael Dell|dell
-Jensen Huang|huang|jensen
-Sam Altman|altman
-Tim Cook
-Peter Thiel|thiel
-Jack Dorsey|dorsey
-Selena Gomez
-Sam Bankman-Fried|sbf|sam bankman fried|bankman
 MacKenzie Scott|mackenzie bezos
-Charles Schwab
-Paul McCartney
-Bruce Springsteen
-Jerry Seinfeld
-Roger Federer
-Arnold Schwarzenegger
-Sheryl Sandberg
-Marc Benioff
-Eric Schmidt
-Reid Hoffman
-Marc Andreessen
+Ted Turner
+Jerry Jones
 Elizabeth Holmes
-Bill Ackman|ackman
-Barry Diller
-Tom Steyer
-Vivek Ramaswamy
-Michael Rubin
-Tilman Fertitta
-Woody Johnson
-Jacqueline Mars|mars family
-Aristotle Onassis|onassis
-William Randolph Hearst|hearst
-John Jacob Astor|astor
-Peter Jackson
+Steve Ballmer|ballmer
 James Cameron
-Sundar Pichai
-Melinda French Gates|melinda gates
-Dan Snyder|daniel snyder
-Josh Harris
-Stan Kroenke|kroenke
-Charlie Munger|munger
-Carl Icahn|icahn
+Jerry Seinfeld
+Andrew Carnegie|carnegie
+Phil Knight
+Sam Bankman-Fried|sbf|sam bankman fried|bankman
+Sam Walton|walton|waltons|alice walton|jim walton|rob walton
+Peter Jackson
+Eric Schmidt
+Cornelius Vanderbilt|vanderbilt
+Aristotle Onassis|onassis
+Bill Ackman|ackman
 Ken Griffin
-Ray Dalio|dalio
-Jamie Dimon|dimon
-Howard Schultz|schultz
-Ralph Lauren
-Giorgio Armani|armani
-Carlos Slim|slim
-Jack Ma
+Michael Dell|dell
+Sheryl Sandberg
+Vince McMahon
+Sundar Pichai
+Tilman Fertitta
+Robert Kraft|kraft
 Mukesh Ambani|ambani
-Amancio Ortega|ortega
+Jack Dorsey|dorsey
+Jamie Dimon|dimon
+Marc Andreessen
+Ralph Lauren
+William Randolph Hearst|hearst
+Charles Koch|koch|koch brothers|david koch
+Stan Kroenke|kroenke
+Reid Hoffman
+Melinda French Gates|melinda gates
 J. Paul Getty|getty
 Ross Perot|perot
-Paul Allen
-Sheldon Adelson|adelson|miriam adelson
-Steve Wynn
-Vince McMahon
 Evan Spiegel|spiegel
-Travis Kalanick
-Brian Chesky
-Reed Hastings
-Winklevoss twins|winklevoss
-Laurene Powell Jobs
-Sara Blakely
-Steve Cohen
-David Tepper|tepper
-Shahid Khan|shad khan
-Arthur Blank|blank
-Ted Leonsis|leonsis
-Dan Gilbert
-Roman Abramovich|abramovich
-J.B. Pritzker|pritzker|jb pritzker
-David Geffen|geffen
-T. Boone Pickens|pickens
-Les Wexner|wexner
-Julia Koch
+Charlie Munger|munger
 Eduardo Saverin
-Dustin Moskovitz
-Vinod Khosla
-John Doerr
-Masayoshi Son
-Li Ka-shing
-Gautam Adani
-Francoise Bettencourt Meyers
-John Mars
-Gina Rinehart
-Abigail Johnson
-Ingvar Kamprad
-Alisher Usmanov
-Oleg Deripaska
-Mikhail Prokhorov
-Prince Alwaleed|alwaleed bin talal
-Sultan of Brunei
-Aliko Dangote
+Paul Allen
+Jack Ma
+Josh Harris
+Ray Dalio|dalio
+J.B. Pritzker|pritzker|jb pritzker
+Roman Abramovich|abramovich
+Michael Rubin
+Woody Johnson
+Tom Steyer
+Marc Benioff
+Shahid Khan|shad khan
+Barry Diller
+David Geffen|geffen
+Laurene Powell Jobs
+Travis Kalanick
+Amancio Ortega|ortega
+Carl Icahn|icahn
 Mohamed Al-Fayed|al fayed
-Leland Stanford
-Andrew Mellon|mellon
-Henry Clay Frick|frick
-Barron Hilton
-Penny Pritzker
-Sumner Redstone
-John Malone|malone
-James Dolan
-Micky Arison
-Leon Black|black
-Stephen Schwarzman
-Henry Kravis
-David Rubenstein
-Jim Simons
-George Kaiser
-Harold Hamm
-Leon Cooperman
-Paul Tudor Jones
-Stanley Druckenmiller
-John Paulson
-Mat Ishbia
-Joe Tsai
-Jimmy Haslam
-Terry Pegula
-Clark Hunt
+John Jacob Astor|astor
+Carlos Slim|slim
+Alex Karp
+Howard Schultz|schultz
+Sheldon Adelson|adelson|miriam adelson
+Les Wexner|wexner
+Steve Cohen
+Steve Wynn
+Giorgio Armani|armani
+Dustin Moskovitz
+Gautam Adani
+Palmer Luckey
 Mark Walter
+Gina Rinehart
+Aliko Dangote
+Charles Schwab
+Vinod Khosla
+Reed Hastings
+Arthur Blank|blank
+Sara Blakely
+Brian Chesky
+Jacqueline Mars|mars family
+Masayoshi Son
+Leon Black|black
+Dan Gilbert
+Julia Koch
+David Tepper|tepper
+Dan Snyder|daniel snyder
+Jim Simons
+Stephen Schwarzman
+Barron Hilton
+Li Ka-shing
+Prince Alwaleed|alwaleed bin talal
 John Henry
+Doug Burgum
+David Rubenstein
+Winklevoss twins|winklevoss
+Abigail Johnson
+Changpeng Zhao|cz
+Sultan of Brunei
+Terry Pegula
+T. Boone Pickens|pickens
+Jimmy Haslam
+James Dolan
+Ingvar Kamprad
+Francoise Bettencourt Meyers
+Ted Leonsis|leonsis
+Stanley Druckenmiller
+Henry Clay Frick|frick
+Alisher Usmanov
+Andrew Mellon|mellon
+Leland Stanford
+Joe Tsai
+Oleg Deripaska
+Henry Kravis
+John Doerr
+Mikhail Prokhorov
+John Malone|malone
+Mat Ishbia
+Paul Tudor Jones
+John Mars
+Tory Burch
+Sumner Redstone
+Penny Pritzker
+Micky Arison
+Michael Saylor
+Clark Hunt
+John Paulson
 Bill Koch
 Miuccia Prada
-Tory Burch
-Diane Hendricks
-Meg Whitman
-Changpeng Zhao|cz
+Harold Hamm
+George Kaiser
 Brian Armstrong
-Michael Saylor
-Palmer Luckey
-Alex Karp
-Doug Burgum
+Meg Whitman
+Leon Cooperman
+Diane Hendricks
 Steve Bisciotti
 """, ['Name a famous billionaire (real people, living or dead)'], MIX)
 simple('chris', """
@@ -3774,285 +3774,285 @@ Brian Binnie|binnie
 """, ['Name a famous real-life explorer or astronaut'], MIX)
 simple('golfer', """
 Tiger Woods|tiger
-Phil Mickelson|mickelson|lefty
+Scottie Scheffler|scheffler
 Rory McIlroy|rory|mcilroy
 Jack Nicklaus|nicklaus|golden bear
-Arnold Palmer|palmer|arnie
-Scottie Scheffler|scheffler
-Jordan Spieth|spieth
 Bryson DeChambeau|dechambeau|bryson
 John Daly|daly
-Brooks Koepka|koepka
-Dustin Johnson
-Bubba Watson|bubba
+Jordan Spieth|spieth
+Phil Mickelson|mickelson|lefty
+Arnold Palmer|palmer|arnie
 Rickie Fowler|fowler
-Justin Thomas
-Jon Rahm|rahm
-Greg Norman|norman|the shark
-Sergio Garcia|sergio
-Ben Hogan|hogan
 Gary Player
-Sam Snead|snead
+Brooks Koepka|koepka
+Adam Scott
+Jon Rahm|rahm
+Payne Stewart
+Nelly Korda|korda
+Greg Norman|norman|the shark
+Dustin Johnson
 Lee Trevino|trevino
+Justin Thomas
+Bubba Watson|bubba
+Ben Hogan|hogan
+Tommy Fleetwood|fleetwood
+Collin Morikawa|morikawa
+Justin Rose
+Wyndham Clark
+Bobby Jones
+Xander Schauffele|schauffele|xander
+Michelle Wie|wie|michelle wie west
+Vijay Singh|vijay
+Sam Snead|snead
+Paige Spiranac|spiranac
 Tom Watson
 Ernie Els|els
-Vijay Singh|vijay
-Fred Couples|couples
-Payne Stewart
 Annika Sörenstam|annika sorenstam|annika
-Michelle Wie|wie|michelle wie west
-Nelly Korda|korda
-Xander Schauffele|schauffele|xander
-Collin Morikawa|morikawa
-Patrick Reed
-Justin Rose
-Adam Scott
-Jason Day
-Bobby Jones
-Seve Ballesteros|seve|ballesteros
 Nick Faldo|faldo
-Hideki Matsuyama|matsuyama|hideki
+Seve Ballesteros|seve|ballesteros
+Fred Couples|couples
+Sergio Garcia|sergio
 Viktor Hovland|hovland
-Tommy Fleetwood|fleetwood
-Cameron Smith|cam smith
-Max Homa|homa
-Tony Finau|finau
-Patrick Cantlay|cantlay
-Shane Lowry|lowry
-Matt Kuchar|kuchar
-Zach Johnson
-Jim Furyk|furyk
-Davis Love III|davis love
-David Duval|duval
-Lexi Thompson
-Nancy Lopez
-Paige Spiranac|spiranac
 Ludvig Åberg|aberg|ludvig aberg
-Keegan Bradley
-Wyndham Clark
-Brian Harman
+Patrick Cantlay|cantlay
+Patrick Reed
 Will Zalatoris|zalatoris
-Webb Simpson
-Lucas Glover
-Stewart Cink|cink
-Padraig Harrington|harrington
-Lee Westwood|westwood
-Ian Poulter|poulter
-Henrik Stenson|stenson
-Louis Oosthuizen|oosthuizen
-Martin Kaymer|kaymer
-Colin Montgomerie|monty|montgomerie
-Bernhard Langer|langer
-Darren Clarke
-Retief Goosen|goosen
-Angel Cabrera|cabrera
-Mike Weir|weir
-Curtis Strange|strange
-Lanny Wadkins|wadkins
-Tom Kite|kite
-Ben Crenshaw|crenshaw
-Hale Irwin
-Raymond Floyd|ray floyd
-Johnny Miller
-Craig Stadler|the walrus|stadler
-Fuzzy Zoeller|fuzzy
-Chi Chi Rodriguez|chi chi
-Byron Nelson
-Walter Hagen|hagen
-Gene Sarazen|sarazen
-Babe Didrikson Zaharias|babe zaharias|babe didrikson
-Lydia Ko
-Lorena Ochoa|ochoa
-Se Ri Pak
-Inbee Park
-Karrie Webb
-Paula Creamer
-Natalie Gulbis
-Brooke Henderson
-Rose Zhang
-Charley Hull
-John Daly Ii
+Hideki Matsuyama|matsuyama|hideki
+Jason Day
 Cameron Young
-Tom Kim
+Tony Finau|finau
+Colin Montgomerie|monty|montgomerie
+Zach Johnson
+Ian Poulter|poulter
+Cameron Smith|cam smith
+Lee Westwood|westwood
+Jim Furyk|furyk
+Charley Hull
 Min Woo Lee
-José María Olazábal|olazabal|jose maria olazabal
-Old Tom Morris|tom morris
-Harry Vardon|vardon
+Padraig Harrington|harrington
+Lydia Ko
+Nancy Lopez
+Shane Lowry|lowry
+Babe Didrikson Zaharias|babe zaharias|babe didrikson
+Stewart Cink|cink
+Brian Harman
+Matt Kuchar|kuchar
 Francis Ouimet|ouimet
-Young Tom Morris
-Tommy Armour|armour
-Henry Cotton
-Peter Thomson
-Bobby Locke|locke
-Roberto De Vicenzo|de vicenzo
-Billy Casper|casper
-Julius Boros|boros
-Cary Middlecoff|middlecoff
-Jimmy Demaret|demaret
-Lloyd Mangrum|mangrum
-Ken Venturi|venturi
-Tony Lema|lema
-Doug Sanders
-Gay Brewer
-Bob Charles
-Tony Jacklin|jacklin
-Lee Elder|elder
-Charlie Sifford|sifford
-Calvin Peete|peete
-Tom Weiskopf|weiskopf
-Hubert Green
-Dave Stockton|stockton
-Larry Nelson
-Paul Azinger|azinger|zinger
-Mark O'Meara|mark omeara|o'meara
-Corey Pavin|pavin
-Steve Elkington|elkington
-Jeff Sluman|sluman
-Lee Janzen|janzen
-Tom Lehman|lehman
-Justin Leonard|leonard
-David Toms|toms
-Rich Beem|beem
-Shaun Micheel|micheel
-Ben Curtis
-Todd Hamilton
-Y.E. Yang|ye yang|yang
-Trevor Immelman|immelman
-Geoff Ogilvy|ogilvy
-Michael Campbell
-Nick Price|price
-Sandy Lyle|lyle
-Ian Woosnam|woosnam|woosie
-Paul McGinley|mcginley
-Graeme McDowell|mcdowell|gmac
-Paul Lawrie|lawrie
-Luke Donald|donald
-Paul Casey|casey
-Tyrrell Hatton|hatton
+Keegan Bradley
+Raymond Floyd|ray floyd
+Bernhard Langer|langer
+Lexi Thompson
+David Duval|duval
+Walter Hagen|hagen
+Tom Kim
+Davis Love III|davis love
+Johnny Miller
+Chi Chi Rodriguez|chi chi
+Henrik Stenson|stenson
+Webb Simpson
+Max Homa|homa
+Fuzzy Zoeller|fuzzy
+Byron Nelson
+Brooke Henderson
+Ben Crenshaw|crenshaw
+Mike Weir|weir
+Louis Oosthuizen|oosthuizen
+Tom Kite|kite
+Darren Clarke
+Angel Cabrera|cabrera
+Harry Vardon|vardon
+Gene Sarazen|sarazen
 Matt Fitzpatrick|fitzpatrick
-Danny Willett|willett
-Robert MacIntyre|macintyre|bob macintyre
-Alex Noren|noren
-Thomas Bjorn|bjørn|bjorn
-Nicolai Hojgaard|højgaard|hojgaard
-Miguel Angel Jimenez|jiménez|jimenez
-Francesco Molinari|molinari
-Edoardo Molinari
-Matteo Manassero|manassero
-Charl Schwartzel|schwartzel
-Branden Grace|grace
-Marc Leishman|leishman
-Stuart Appleby|appleby
-Robert Allenby|allenby
-Steve Stricker|stricker
-Jason Dufner|dufner
-Jimmy Walker
 Kevin Kisner|kisner
-Billy Horschel|horschel
-Brandt Snedeker|snedeker
-Hunter Mahan|mahan
-Gary Woodland|woodland
-Sam Burns|burns
-Sahith Theegala|theegala
-Sungjae Im|im
+Lucas Glover
+Old Tom Morris|tom morris
+Hale Irwin
+Trevor Immelman|immelman
+Craig Stadler|the walrus|stadler
+Tyrrell Hatton|hatton
+Young Tom Morris
+Paula Creamer
+Martin Kaymer|kaymer
 Si Woo Kim
-K.J. Choi|kj choi|choi
-Ryo Ishikawa|ishikawa
-Jumbo Ozaki|ozaki
-Isao Aoki|aoki
-Shigeki Maruyama|maruyama
-Thongchai Jaidee|jaidee
-Jeev Milkha Singh
-Anirban Lahiri|lahiri
-Joaquin Niemann|niemann
-Carlos Ortiz
-Abraham Ancer|ancer
-Emiliano Grillo|grillo
-Camilo Villegas|villegas
-Jhonattan Vegas|vegas
-Sepp Straka|straka
-Russell Henley|henley
-Harris English
-Corey Conners|conners
-Nick Taylor
-Mackenzie Hughes
-Adam Hadwin|hadwin
-Taylor Pendrith|pendrith
-Akshay Bhatia|bhatia
-Nick Dunlap|dunlap
-Ben Griffin
-J.J. Spaun|jj spaun|spaun
-Denny McCarthy
-Aaron Rai|rai
-Davis Riley
-Talor Gooch|gooch
-Harold Varner III|harold varner
-Charles Howell III|charles howell
-Pat Perez
-Kevin Na|na
-Anthony Kim
-Boo Weekley|weekley
+Curtis Strange|strange
+Lorena Ochoa|ochoa
+Gary Woodland|woodland
+Retief Goosen|goosen
+Tom Lehman|lehman
+Rose Zhang
+Sahith Theegala|theegala
 Charlie Woods
-Notah Begay III|notah begay|begay
-Casey Martin
-Moe Norman
-Ky Laffoon
-Patty Berg|berg
-Louise Suggs|suggs
-Mickey Wright|wright
-Kathy Whitworth|whitworth
-JoAnne Carner|carner
-Pat Bradley
-Betsy King
-Patty Sheehan|sheehan
-Amy Alcott|alcott
-Beth Daniel
-Juli Inkster|inkster
-Laura Davies|davies
-Dottie Pepper|pepper
-Meg Mallon|mallon
-Morgan Pressel|pressel
-Cristie Kerr|kerr
-Stacy Lewis
-Brittany Lincicome|lincicome
-Jessica Korda
-Danielle Kang|kang
-Jin Young Ko|ko jin-young
-Sei Young Kim
-So Yeon Ryu|ryu
-Na Yeon Choi
-Jiyai Shin|shin
-Ariya Jutanugarn|jutanugarn
-Moriya Jutanugarn
+Robert MacIntyre|macintyre|bob macintyre
+John Daly Ii
+Sam Burns|burns
+Tony Jacklin|jacklin
+Anthony Kim
+J.J. Spaun|jj spaun|spaun
+Tom Weiskopf|weiskopf
+Luke Donald|donald
+Nick Price|price
+Joaquin Niemann|niemann
+Lanny Wadkins|wadkins
+Akshay Bhatia|bhatia
+Inbee Park
+Ken Venturi|venturi
+Brandt Snedeker|snedeker
+José María Olazábal|olazabal|jose maria olazabal
+Natalie Gulbis
+Ian Woosnam|woosnam|woosie
+Karrie Webb
+Aaron Rai|rai
+Billy Casper|casper
+Miguel Angel Jimenez|jiménez|jimenez
+Se Ri Pak
+Nicolai Hojgaard|højgaard|hojgaard
+Calvin Peete|peete
 Atthaya Thitikul|jeeno thitikul|thitikul
-Minjee Lee
-Hannah Green
-Lilia Vu|vu
-Yuka Saso|saso
-Nasa Hataoka|hataoka
-Ayaka Furue|furue
-Ai Miyazato|miyazato
-Yani Tseng|tseng
-Shanshan Feng|feng
-Ruoning Yin|yin
-Celine Boutier|boutier
-Georgia Hall
-Leona Maguire|maguire
-Suzann Pettersen|pettersen
-Anna Nordqvist|nordqvist
-Carlota Ciganda|ciganda
-Azahara Munoz
-Allisen Corpuz|corpuz
-Angel Yin
-Jennifer Kupcho|kupcho
-Ally Ewing
-Megan Khang|khang
-Andrea Lee
-Lauren Coughlin|coughlin
-Happy Gilmore
+Mark O'Meara|mark omeara|o'meara
+Jimmy Walker
 Shooter McGavin|shooter
-Tin Cup|roy mcavoy
+Corey Pavin|pavin
+Peter Thomson
+Alex Noren|noren
+Happy Gilmore
+Paul Casey|casey
+Jeev Milkha Singh
+Jason Dufner|dufner
+Henry Cotton
+Paul Azinger|azinger|zinger
+Dottie Pepper|pepper
+Moe Norman
+Michael Campbell
 Bagger Vance
+Tommy Armour|armour
+Graeme McDowell|mcdowell|gmac
+Russell Henley|henley
+Steve Stricker|stricker
+Jimmy Demaret|demaret
+Sandy Lyle|lyle
+Danny Willett|willett
+Geoff Ogilvy|ogilvy
+Doug Sanders
+Y.E. Yang|ye yang|yang
+Hunter Mahan|mahan
+Justin Leonard|leonard
+Billy Horschel|horschel
+Rich Beem|beem
+Laura Davies|davies
+Larry Nelson
+Bob Charles
+Ben Griffin
+Paul McGinley|mcginley
+Ben Curtis
+Bobby Locke|locke
+Tony Lema|lema
+Jessica Korda
+Stuart Appleby|appleby
+Julius Boros|boros
+Francesco Molinari|molinari
+Lee Janzen|janzen
+Hubert Green
+Cary Middlecoff|middlecoff
+Roberto De Vicenzo|de vicenzo
+Sungjae Im|im
+Minjee Lee
+Charlie Sifford|sifford
+Tin Cup|roy mcavoy
+David Toms|toms
+Steve Elkington|elkington
+Pat Perez
+Nick Dunlap|dunlap
+Lee Elder|elder
+Charl Schwartzel|schwartzel
+Paul Lawrie|lawrie
+Harold Varner III|harold varner
+Camilo Villegas|villegas
+Kevin Na|na
+Morgan Pressel|pressel
+K.J. Choi|kj choi|choi
+Georgia Hall
+Lloyd Mangrum|mangrum
+Talor Gooch|gooch
+Gay Brewer
+Dave Stockton|stockton
+Todd Hamilton
+Marc Leishman|leishman
+Boo Weekley|weekley
+Sepp Straka|straka
+Harris English
+Davis Riley
+Thomas Bjorn|bjørn|bjorn
+Jeff Sluman|sluman
+Notah Begay III|notah begay|begay
+Ruoning Yin|yin
+Shaun Micheel|micheel
+Edoardo Molinari
+Abraham Ancer|ancer
+Branden Grace|grace
+Denny McCarthy
+Robert Allenby|allenby
+Corey Conners|conners
+Charles Howell III|charles howell
+Celine Boutier|boutier
+Juli Inkster|inkster
+Nick Taylor
+Danielle Kang|kang
+Carlos Ortiz
+Casey Martin
+Anirban Lahiri|lahiri
+Kathy Whitworth|whitworth
+Emiliano Grillo|grillo
+Jumbo Ozaki|ozaki
+Ryo Ishikawa|ishikawa
+Matteo Manassero|manassero
+Isao Aoki|aoki
+Mickey Wright|wright
+Cristie Kerr|kerr
+Patty Berg|berg
+Jin Young Ko|ko jin-young
+Pat Bradley
+Adam Hadwin|hadwin
+Thongchai Jaidee|jaidee
+Andrea Lee
+Shigeki Maruyama|maruyama
+Lilia Vu|vu
+Mackenzie Hughes
+Jhonattan Vegas|vegas
+Taylor Pendrith|pendrith
+Megan Khang|khang
+Jennifer Kupcho|kupcho
+Hannah Green
+Stacy Lewis
+Amy Alcott|alcott
+Anna Nordqvist|nordqvist
+Leona Maguire|maguire
+Louise Suggs|suggs
+Yani Tseng|tseng
+Sei Young Kim
+Meg Mallon|mallon
+Beth Daniel
+Patty Sheehan|sheehan
+Betsy King
+Ariya Jutanugarn|jutanugarn
+JoAnne Carner|carner
+Suzann Pettersen|pettersen
+Brittany Lincicome|lincicome
+Angel Yin
+Yuka Saso|saso
+Ky Laffoon
+Carlota Ciganda|ciganda
+Jiyai Shin|shin
+So Yeon Ryu|ryu
+Allisen Corpuz|corpuz
+Na Yeon Choi
+Moriya Jutanugarn
+Ai Miyazato|miyazato
+Shanshan Feng|feng
+Ayaka Furue|furue
+Nasa Hataoka|hataoka
+Lauren Coughlin|coughlin
+Azahara Munoz
+Ally Ewing
 Ty Webb
 Carl Spackler
 Judge Smails

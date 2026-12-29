@@ -2659,476 +2659,476 @@ Shuckey Duckey|shucky ducky
 A.J. Johnson|aj johnson
 """, ['Name a famous comedian'], TV_)
 simple('snl', """
+Adam Sandler
 Will Ferrell
 Eddie Murphy|murphy
-Adam Sandler
-Tina Fey
+Pete Davidson
+Jason Sudeikis
+Amy Poehler
+Bill Murray|murray
+Mike Myers
 Kristen Wiig
 Chris Farley
-Bill Murray|murray
-Kate McKinnon
-Amy Poehler
-Andy Samberg
-Pete Davidson
-Kenan Thompson|kenan
-Mike Myers
-Dana Carvey
-Chevy Chase
-Jimmy Fallon|fallon
-John Belushi|belushi
-Dan Aykroyd|aykroyd
-Chris Rock
-David Spade
-Maya Rudolph
-Bill Hader
-Jason Sudeikis
-Seth Meyers
-Fred Armisen
-Tracy Morgan
-Molly Shannon
-Phil Hartman
+Tina Fey
 Colin Jost
-Michael Che
-Cecily Strong
-Aidy Bryant
-Leslie Jones
-Bowen Yang
-Gilda Radner
-Jane Curtin
+John Belushi|belushi
+Chevy Chase
+Maya Rudolph
+Dan Aykroyd|aykroyd
+Andy Samberg
+Phil Hartman
 Norm Macdonald
-Rob Schneider
-Cheri Oteri
-Ana Gasteyer
-Chris Kattan
-Darrell Hammond
-Will Forte
-Rachel Dratch|rachel
-Horatio Sanz
-Tim Meadows
-Kevin Nealon
-Jon Lovitz
-Dennis Miller
-Julia Louis-Dreyfus
+Fred Armisen
+Chris Rock
 Robert Downey Jr.
+Jimmy Fallon|fallon
 Ben Stiller
-Christopher Guest
+Julia Louis-Dreyfus
+Bill Hader
+Kenan Thompson|kenan
+Kate McKinnon
+Rob Schneider
+David Spade
 Joan Cusack
-Rob Riggle
-Tim Robinson
-Jim Belushi
-Gilbert Gottfried
-Harry Shearer
-Laurie Metcalf
-Julia Sweeney|sweeney
-David Koechner
-Jay Mohr
-Chris Elliott
-Michael McKean
-Randy Quaid
-Anthony Michael Hall
-Mark McKinney
-Finesse Mitchell
-Billy Crystal
+Will Forte
+Seth Meyers
 Martin Short
-Joe Piscopo
-Garrett Morris
-Laraine Newman
-Vanessa Bayer
-Bobby Moynihan
-Taran Killam
-Jay Pharoah
-Kyle Mooney
-Beck Bennett
-Heidi Gardner
-Chloe Fineman
-Ego Nwodim
-Mikey Day
+Tracy Morgan
+Laurie Metcalf
+Christopher Guest
+Gilda Radner
+Molly Shannon
+Michael Che
+Michael McKean
+Anthony Michael Hall
+Dana Carvey
+Jim Belushi
 Marcello Hernandez
+Randy Quaid
+Cecily Strong
+Bowen Yang
+Chris Kattan
+Jane Curtin
+Jon Lovitz
+Laraine Newman
+Rob Riggle
+Billy Crystal
+Chris Elliott
+Gilbert Gottfried
+Ana Gasteyer
+Rachel Dratch|rachel
+Leslie Jones
+Taran Killam
+Jay Mohr
+Cheri Oteri
+Ashley Padilla
 Sarah Sherman
-James Austin Johnson
-Sasheer Zamata
-Abby Elliott
-Nasim Pedrad
+Tim Robinson
+Aidy Bryant
+Sarah Silverman
+Tim Meadows
+Harry Shearer
 Jenny Slate
-Casey Wilson
-Michaela Watkins
+Kevin Nealon
+Heidi Gardner
+David Koechner
+Damon Wayans
+Chloe Fineman
+Bobby Moynihan
+Dennis Miller
+Mikey Day
+Darrell Hammond
+Janeane Garofalo
+Jane Wickline
+Veronika Slowikowska
+Vanessa Bayer
+Abby Elliott
+Garrett Morris
+James Austin Johnson
+Horatio Sanz
+Jeremy Culhane
 Chris Parnell
+Ben Marshall
+Ego Nwodim
+Joe Piscopo
+Julia Sweeney|sweeney
+Mark McKinney
+Nasim Pedrad
+Kyle Mooney
+Jay Pharoah
+Sasheer Zamata
+Al Franken
+Beck Bennett
+Casey Wilson
+Nancy Walls|nancy carell
+Kam Patterson
+Jan Hooks
+Andrew Dismukes
+Victoria Jackson
+Michaela Watkins
 Jim Breuer
 Colin Quinn
-Victoria Jackson
-Jan Hooks
-Nora Dunn
-Al Franken
-Chris Redd
-Melissa Villasenor
-Alex Moffat
-Punkie Johnson
-Andrew Dismukes
-Devon Walker
-Michael Longfellow
-Molly Kearney
-Chloe Troast
-Ashley Padilla
-Emil Wakim
-Jane Wickline
-Ben Marshall
 Tommy Brennan
-Jeremy Culhane
-Kam Patterson
-Veronika Slowikowska
-Paul Brittain
-Brooks Wheelan
-John Milhiser
-Noel Wells
-Mike O'Brien
-Jon Rudnitsky
-Luke Null
-Lauren Holt
-Aristotle Athari
-Jerry Minor
-Dean Edwards
-Jeff Richards
-Ellen Cleghorne
-Melanie Hutsell
-Siobhan Fallon
-Beth Cahill
-Laura Kightlinger
-Morwenna Banks
-Fred Wolf
-Nancy Walls|nancy carell
-Mary Gross
-Tim Kazurinsky
-Brad Hall
-Gary Kroeger
-Robin Duke
-Tony Rosato
+Melissa Villasenor
+Finesse Mitchell
 Brian Doyle-Murray
+Nora Dunn
+Brad Hall
+Chloe Troast
+Alex Moffat
+Michael Longfellow
 Christine Ebersole
-Charles Rocket
-Denny Dillon
-Gail Matthius
-Ann Risley
-Rich Hall
-Pamela Stephenson
-Terry Sweeney
-Danitra Vance
-Don Novello|father guido sarducci
-Paul Shaffer
+Chris Redd
+Laura Kightlinger
+Punkie Johnson
+Molly Kearney
+Jon Rudnitsky
+Devon Walker
 Tom Davis
+Emil Wakim
+Paul Shaffer
+Morwenna Banks
+Pamela Stephenson
+Charles Rocket
+Siobhan Fallon
+Aristotle Athari
+Noel Wells
+Paul Brittain
+Jeff Richards
+Mike O'Brien
+Mary Gross
+Jerry Minor
+Brooks Wheelan
+Ellen Cleghorne
+Lauren Holt
+John Milhiser
+Don Novello|father guido sarducci
+Rich Hall
+Robin Duke
+Luke Null
 Peter Aykroyd
+Tim Kazurinsky
 George Coe
+Tony Rosato
+Dean Edwards
+Fred Wolf
 Michael O'Donoghue
+Melanie Hutsell
+Terry Sweeney
+Beth Cahill
+Denny Dillon
+Gary Kroeger
+Danitra Vance
+Gail Matthius
+Matthew Laurance
+Ann Risley
+A. Whitney Brown
 Tom Schiller
 Yvonne Hudson
-Matthew Laurance
-Patrick Weathers
 Dan Vitale
-A. Whitney Brown
-Sarah Silverman
-Damon Wayans
-Janeane Garofalo
+Patrick Weathers
 """, ['Name a Saturday Night Live cast member (past or present)'], TV_)
 simple('tvchef', """
 Gordon Ramsay|ramsay
-Guy Fieri
+Anthony Bourdain|bourdain
+Martha Stewart
 Bobby Flay
 Julia Child
+Guy Fieri
+Jamie Oliver
+Ina Garten|barefoot contessa
 Emeril Lagasse|emeril
 Rachael Ray
-Martha Stewart
-Anthony Bourdain|bourdain
-Wolfgang Puck
-Ina Garten|barefoot contessa
-Giada De Laurentiis|giada
-Paula Deen
-Alton Brown
-Jamie Oliver
-Chef Boyardee|boyardee
-Ree Drummond|pioneer woman
-Mario Batali
-Buddy Valastro|cake boss
-Jose Andres
-David Chang
-Masaharu Morimoto|morimoto
-Carla Hall
-Tom Colicchio
 Padma Lakshmi|padma
-Duff Goldman
-Andrew Zimmern
 Nigella Lawson|nigella
-Thomas Keller
-Rick Bayless
-Marcus Samuelsson
-Michael Symon
-Anne Burrell
-Geoffrey Zakarian
-Alex Guarnaschelli
-Sunny Anderson
-Tyler Florence
-Sandra Lee
-Robert Irvine
-Jeff Mauro
-Katie Lee
-Adam Richman
-Ayesha Curry
-Chrissy Teigen
-Rocco DiSpirito
-Swedish Chef
+Alton Brown
+Paula Deen
+Giada De Laurentiis|giada
+Mario Batali
 Snoop Dogg
-Antonia Lofaso
-Cat Cora
-Curtis Stone
-Jacques Pepin
-Nobu Matsuhisa|nobu
-Alice Waters
-Samin Nosrat
-Roy Choi
-Matty Matheson
-Salt Bae|nusret
-Molly Yeh
-Christina Tosi
-Ming Tsai
-Lidia Bastianich|lidia
-Trisha Yearwood
+Anne Burrell
+Chrissy Teigen
+Jose Andres
+Ayesha Curry
+Katie Lee
+Ree Drummond|pioneer woman
 Valerie Bertinelli
-Kardea Brown
-Jet Tila
-Aaron Sanchez
-Scott Conant
-Amanda Freitag
-Maneet Chauhan
-Marc Murphy
-Chris Santos
-Ted Allen
-Paul Hollywood
-Mary Berry
+Sandra Lee
+Wolfgang Puck
 Prue Leith
-Joel Robuchon
-Alain Ducasse
-Daniel Boulud
-Eric Ripert
-Grant Achatz
-Rene Redzepi
-Massimo Bottura
-Stephanie Izard
-Kwame Onwuachi
-Carla Lalli Music
-Claire Saffitz
-Joshua Weissman
-Babish|binging with babish|andrew rea
-Graham Elliot
-Joe Bastianich
-Gail Simmons
-Kristen Kish
-Richard Blais
-Michael Voltaggio
-Bryan Voltaggio
+Thomas Keller
+Matty Matheson
+Mary Berry
+Antonia Lofaso
+Andrew Zimmern
+Curtis Stone
+Adam Richman
+Paul Hollywood
+David Chang
+Jacques Pepin
+Trisha Yearwood
+Alex Guarnaschelli
+Buddy Valastro|cake boss
+Salt Bae|nusret
+Geoffrey Zakarian
 Brooke Williamson
-Tiffani Faison
-Eric Adjepong
-Hugh Acheson|acheson
-Daphne Oz
-Jose Garces
-Marc Forgione
-Nancy Silverton
-Ludo Lefebvre|ludo
-Eddie Huang|huang
-Casey Webb
-G. Garvin|g garvin
-Dominique Ansel
-Nadiya Hussain
+Eric Ripert
 Marco Pierre White
-Heston Blumenthal
-Rick Stein
-Ainsley Harriott
-Martin Yan
-Graham Kerr|galloping gourmet
-Justin Wilson
-Paul Prudhomme
-James Beard|beard
-Jeff Smith|frugal gourmet
-Sara Moulton
-Christopher Kimball
-Bridget Lancaster
-Vivian Howard
-Sean Brock
-Edward Lee
+Molly Yeh
+Joe Bastianich
+Robert Irvine
+Lidia Bastianich|lidia
+Michael Symon
+Chef Boyardee|boyardee
 Tiffani Thiessen
-Damaris Phillips
-Nancy Fuller
-Aarti Sequeira
-Melissa d'Arabian
-Todd English
-Fabio Viviani
-Art Smith
-Pat Neely|the neelys|gina neely
-Brian Malarkey
-Eddie Jackson
-Jernard Wells
-Gregory Gourdet|gourdet
-Nyesha Arrington|arrington
-Michael Chiarello|chiarello
-Ellie Krieger
-Hubert Keller
-Susan Feniger
-Mary Sue Milliken
-Nick DiGiovanni
-Kenji Lopez-Alt|kenji
-Molly Baz
-Brad Leone
-Sohla El-Waylly|sohla
-Alison Roman
-Uncle Roger
-Rosanna Pansino
-Chef John|food wishes
-Sam the Cooking Guy|sam zien
-Kent Rollins
-Action Bronson
-Selena Gomez
+Joel Robuchon
+Carla Hall
+Marcus Samuelsson
+Kristen Kish
+Rick Bayless
+Masaharu Morimoto|morimoto
+Christina Tosi
+Rick Stein
+Michael Voltaggio
 Stanley Tucci|tucci
+Heston Blumenthal
+Selena Gomez
 Jon Favreau|favreau
-Melissa King
-Shirley Chung
-Spike Mendelsohn|mendelsohn
-Dale Talde|talde
-Harold Dieterle
-Hung Huynh
-Paul Qui
-Mei Lin
-Joe Flamm|flamm
-Kelsey Barnard Clark
-Buddha Lo|buddha
-Danny Garcia
-Tristen Epps|epps
-Dione Lucas
-Joyce Chen
-Madhur Jaffrey|jaffrey
-Marcella Hazan|hazan
-Nathalie Dupree|dupree
-Mary Ann Esposito|esposito
-Pati Jinich|jinich
-Marcela Valladolid|valladolid
-Ingrid Hoffmann
-Daisy Martinez
-Julia Collin Davison
-Mashama Bailey|bailey
-Antoni Porowski|antoni
+Eddie Huang|huang
+Aaron Sanchez
+Tom Colicchio
+Nick DiGiovanni
+Duff Goldman
+Alice Waters
+Nobu Matsuhisa|nobu
+Sunny Anderson
+Alain Ducasse
+Graham Elliot
+Jet Tila
+Daphne Oz
+Ainsley Harriott
+Rene Redzepi
+Ming Tsai
+Cat Cora
+Jeff Mauro
+Daniel Boulud
+Nadiya Hussain
+Kwame Onwuachi
+Action Bronson
+Ted Allen
+Rosanna Pansino
+Grant Achatz
+Maneet Chauhan
+Scott Conant
+Bryan Voltaggio
+Roy Choi
+Swedish Chef
+Jeff Smith|frugal gourmet
 Phil Rosenthal|rosenthal
-Delia Smith|delia
-Keith Floyd|floyd
-Raymond Blanc|blanc
-Michel Roux Jr.|michel roux
-Monica Galetti|galetti
-Gregg Wallace|wallace
-John Torode|torode
-James Martin
+Tiffani Faison
+Rocco DiSpirito
+Tyler Florence
+Samin Nosrat
+Stephanie Izard
 Gino D'Acampo|gino dacampo
-Fred Sirieix|sirieix
-Tom Kerridge|kerridge
-Hugh Fearnley-Whittingstall|hugh fearnley whittingstall
-Nigel Slater|slater
+Kardea Brown
+Joshua Weissman
+Amanda Freitag
+G. Garvin|g garvin
+Claire Saffitz
+Richard Blais
+Kenji Lopez-Alt|kenji
+Marcela Valladolid|valladolid
+James Beard|beard
+Gregg Wallace|wallace
+Justin Wilson
+Damaris Phillips
+Paul Prudhomme
+Nancy Silverton
 Yotam Ottolenghi|ottolenghi
-Ken Hom|hom
-Antony Worrall Thompson|worrall thompson
-Gary Rhodes|rhodes
-Jean-Christophe Novelli|novelli
-The Hairy Bikers|hairy bikers|si king|dave myers
-Two Fat Ladies|clarissa dickson wright|jennifer paterson
-Fanny Cradock|cradock
-Lorraine Pascale|pascale
-Rachel Khoo|khoo
-Rachel Allen
-Darina Allen
-Donal Skehan|skehan
-Clodagh McKenna
-Matt Tebbutt|tebbutt
-Andi Oliver
+Martin Yan
+Antoni Porowski|antoni
+James Martin
 Angela Hartnett|hartnett
-Clare Smyth|smyth
-Tom Aikens
-Matt Preston
-George Calombaris|calombaris
-Gary Mehigan|mehigan
+Massimo Bottura
+Madhur Jaffrey|jaffrey
+Tom Kerridge|kerridge
+Fred Sirieix|sirieix
+Michel Roux Jr.|michel roux
+Graham Kerr|galloping gourmet
+Jean-Christophe Novelli|novelli
+Danny Garcia
+Carla Lalli Music
+Nigel Slater|slater
+Aarti Sequeira
+Eric Adjepong
+Brian Malarkey
+Gary Rhodes|rhodes
+Jernard Wells
+Vivian Howard
 Poh Ling Yeow|poh
-Adam Liaw|liaw
-Maggie Beer|beer
-Manu Feildel|manu
-Pete Evans
-Colin Fassnidge|fassnidge
-Kylie Kwong|kwong
-Luke Nguyen|nguyen
-Neil Perry
-Donna Hay|hay
-Bill Granger|granger
-Peter Kuruvita
-Michael Smith
-Lynn Crawford|crawford
-Susur Lee
-Mark McEwan|mcewan
-Chuck Hughes
-Ricardo Larrivee|ricardo
-Vikram Vij|vij
-Anna Olson|olson
-Massimo Capra|capra
-David Rocco|rocco
-Roger Mooking|mooking
-Bob Blumer|blumer
-Christine Cushing|cushing
-Laura Calder|calder
-Claudio Aprile
-Alvin Leung|demon chef
-Michael Bonacini|bonacini
-Eden Grinshpan
-Mijune Pak
-Paul Bocuse|bocuse
-Jean-Georges Vongerichten|jean-georges|jean georges
-Ferran Adria|adrià|adria
+Gail Simmons
+Christopher Kimball
+Rachel Khoo|khoo
+Edward Lee
+Marc Murphy
+Pati Jinich|jinich
+Antony Worrall Thompson|worrall thompson
+Matt Preston
 Dominique Crenn|crenn
-Jiro Ono|jiro
-Francis Mallmann|mallmann
-Alex Atala|atala
-Gaggan Anand|gaggan
-Virgilio Martinez
-Enrique Olvera|olvera
-Niki Nakayama|nakayama
-Magnus Nilsson
-Dan Barber|barber
-Ivan Orkin|ivan ramen
-Jeong Kwan
-Asma Khan
+Casey Webb
+Bridget Lancaster
+Uncle Roger
+Clodagh McKenna
+John Torode|torode
+Matt Tebbutt|tebbutt
+Kent Rollins
+Hugh Fearnley-Whittingstall|hugh fearnley whittingstall
+Eddie Jackson
+Fanny Cradock|cradock
+Nara Smith
+Andi Oliver
+Hugh Acheson|acheson
+Monica Galetti|galetti
+Keith Floyd|floyd
+Alison Roman
+Two Fat Ladies|clarissa dickson wright|jennifer paterson
+Nyesha Arrington|arrington
+Chuck Hughes
+Joe Flamm|flamm
+Delia Smith|delia
+Buddha Lo|buddha
+Chris Santos
+Tristen Epps|epps
+Sean Brock
 Vikas Khanna|khanna
-Sanjeev Kapoor|kapoor
+Susur Lee
+Molly Baz
+Alvin Leung|demon chef
+Jose Garces
+Raymond Blanc|blanc
+Dominique Ansel
+Marc Forgione
+Susan Feniger
+Julia Collin Davison
+Paul Bocuse|bocuse
+Sara Moulton
+Sohla El-Waylly|sohla
+Mei Lin
+Lorraine Pascale|pascale
+Todd English
+The Hairy Bikers|hairy bikers|si king|dave myers
+Michael Chiarello|chiarello
+Ludo Lefebvre|ludo
+Jiro Ono|jiro
+Kelsey Barnard Clark
+Melissa King
+Fabio Viviani
+Brad Leone
+Shirley Chung
+George Calombaris|calombaris
+Art Smith
+Clare Smyth|smyth
+Babish|binging with babish|andrew rea
+Marcella Hazan|hazan
+Gregory Gourdet|gourdet
+Pete Evans
+Dale Talde|talde
+Melissa d'Arabian
+Nancy Fuller
+Chef John|food wishes
+Gary Mehigan|mehigan
+Mary Sue Milliken
 Ranveer Brar|brar
-Kunal Kapur
-Tarla Dalal|dalal
-Chef Wan
-Baek Jong-won|paik jong won
+Pat Neely|the neelys|gina neely
+Adam Liaw|liaw
+Sanjeev Kapoor|kapoor
+Spike Mendelsohn|mendelsohn
+Ferran Adria|adrià|adria
+Colin Fassnidge|fassnidge
+Carmy Berzatto|carmy|carmen berzatto
+Manu Feildel|manu
+Maggie Beer|beer
+Hubert Keller
+Sam the Cooking Guy|sam zien
+Tom Aikens
 Anh Sung-jae|ahn sung jae
-Hiroyuki Sakai|sakai
+Paul Qui
+Donal Skehan|skehan
+Ellie Krieger
+Hung Huynh
+Harold Dieterle
+Michael Smith
+Rachel Allen
+Ken Hom|hom
+Baek Jong-won|paik jong won
+Luke Nguyen|nguyen
+Joyce Chen
+Jean-Georges Vongerichten|jean-georges|jean georges
+Darina Allen
+Asma Khan
+Bill Granger|granger
+Mary Ann Esposito|esposito
+Mashama Bailey|bailey
+Cooking with Lynja|lynja
+Francis Mallmann|mallmann
+Claudio Aprile
+Anna Olson|olson
+Michael Bonacini|bonacini
+Dione Lucas
+Nathalie Dupree|dupree
+Tabitha Brown
+Gaggan Anand|gaggan
+Mijune Pak
 Chen Kenichi|kenichi
-Rokusaburo Michiba|michiba
-Chairman Kaga|kaga
+Daisy Martinez
+Ingrid Hoffmann
+Kylie Kwong|kwong
+Roger Mooking|mooking
 CZN Burak|burak
-Chris Morocco|morocco
-Rick Martinez
+Neil Perry
+Chef Wan
+Virgilio Martinez
 Priya Krishna
-Andy Baraghani|baraghani
-Adam Ragusea|ragusea
+David Rocco|rocco
+Hiroyuki Sakai|sakai
+Sydney Adamu
+QCP
+Kunal Kapur
+Dan Barber|barber
+Donna Hay|hay
+Magnus Nilsson
+Rokusaburo Michiba|michiba
+Peter Kuruvita
+Vikram Vij|vij
+Tarla Dalal|dalal
+Lynn Crawford|crawford
+Enrique Olvera|olvera
+Mark McEwan|mcewan
+Marion Grasby|marion's kitchen
+Remy|remy from ratatouille
+Chairman Kaga|kaga
+Ricardo Larrivee|ricardo
+Eden Grinshpan
+Rick Martinez
+Laura Calder|calder
+Massimo Capra|capra
+Christine Cushing|cushing
 Ethan Chlebowski
 Laura Vitale|laura in the kitchen
-Emmymade|emmy made
-Maangchi
-Marion Grasby|marion's kitchen
+Jeong Kwan
 Emily Mariko
-Tabitha Brown
-Nara Smith
+Bob Blumer|blumer
+Alex Atala|atala
+Adam Ragusea|ragusea
+Emmymade|emmy made
 Owen Han
-Cooking with Lynja|lynja
-QCP
-Remy|remy from ratatouille
+Andy Baraghani|baraghani
+Ivan Orkin|ivan ramen
+Maangchi
 Chef Gusteau|gusteau
-Carmy Berzatto|carmy|carmen berzatto
-Sydney Adamu
+Niki Nakayama|nakayama
+Chris Morocco|morocco
 """, ['Name a celebrity chef or TV cook'], FOOD)
 simple('scientist', """
 Albert Einstein|einstein
@@ -3713,1103 +3713,1103 @@ Debbie Macomber|macomber
 Ernest Cline|cline
 """, ['Name a famous author or poet'], MIX)
 simple('tennis', """
-Serena Williams|serena
-Roger Federer|federer
-Rafael Nadal|nadal|rafa
 Novak Djokovic|djokovic
-Venus Williams|venus
-Andre Agassi|agassi
-Pete Sampras|sampras
-John McEnroe|mcenroe
-Maria Sharapova|sharapova
-Andy Murray|murray
-Coco Gauff|gauff|coco
-Naomi Osaka|osaka
+Rafael Nadal|nadal|rafa
+Roger Federer|federer
+Serena Williams|serena
 Carlos Alcaraz|alcaraz
-Andy Roddick|roddick
-Billie Jean King
-Steffi Graf|graf
-Martina Navratilova|navratilova
-Chris Evert|evert
-Bjorn Borg|borg
-Jimmy Connors|connors
-Arthur Ashe|ashe
-Anna Kournikova|kournikova
+Naomi Osaka|osaka
+Andre Agassi|agassi
+Coco Gauff|gauff|coco
+Venus Williams|venus
 Jannik Sinner|sinner
+Steffi Graf|graf
+Billie Jean King
 Iga Swiatek|swiatek
-Monica Seles|seles
-Martina Hingis|hingis
-Boris Becker|becker
-Ivan Lendl|lendl
-Stefan Edberg|edberg
-Rod Laver|laver
-Lleyton Hewitt|hewitt
-Stan Wawrinka|wawrinka
-Juan Martin del Potro|del potro
-Nick Kyrgios|kyrgios
-Daniil Medvedev|medvedev
+Maria Sharapova|sharapova
+John McEnroe|mcenroe
+Andy Murray|murray
 Alexander Zverev|zverev
-Stefanos Tsitsipas|tsitsipas
-Taylor Fritz|fritz
-Frances Tiafoe|tiafoe
-Ben Shelton|shelton
 Aryna Sabalenka|sabalenka
-Ashleigh Barty|ash barty|barty
-Simona Halep|halep|simona
-Caroline Wozniacki|wozniacki|caroline
-Victoria Azarenka|azarenka
-Kim Clijsters|clijsters
-Justine Henin|henin
-Lindsay Davenport|davenport
-Jennifer Capriati|capriati
-Sloane Stephens
-Madison Keys
-Jessica Pegula|pegula
+Pete Sampras|sampras
+Monica Seles|seles
+Anna Kournikova|kournikova
+Stan Wawrinka|wawrinka
+Ben Shelton|shelton
+Andy Roddick|roddick
+Martina Navratilova|navratilova
+Frances Tiafoe|tiafoe
+Daniil Medvedev|medvedev
+Bjorn Borg|borg
+Chris Evert|evert
+Arthur Ashe|ashe
+Stefanos Tsitsipas|tsitsipas
+Boris Becker|becker
+Taylor Fritz|fritz
+Nick Kyrgios|kyrgios
 Emma Raducanu|raducanu
-Althea Gibson|gibson
-Jim Courier|courier
-Michael Chang
-Pat Rafter|rafter
-Goran Ivanisevic|ivanisevic
-Marat Safin|safin
-James Blake
-John Isner|isner
-Mardy Fish
-The Bryan brothers|bryan brothers|bob bryan|mike bryan
 Gael Monfils|monfils
-Jo-Wilfried Tsonga|tsonga
-David Ferrer|ferrer
-Tomas Berdych|berdych|tomas
-Marin Cilic|cilic
-Kei Nishikori|nishikori
-Gustavo Kuerten|kuerten|guga
-Carlos Moya|moya
-Juan Carlos Ferrero|ferrero
-Yevgeny Kafelnikov|kafelnikov
-Tim Henman|henman
-Mark Philippoussis|philippoussis
-David Nalbandian|nalbandian
-Robin Soderling|soderling
-Milos Raonic|raonic
-Kevin Anderson|kevin|anderson
+Jimmy Connors|connors
+Jessica Pegula|pegula
+Martina Hingis|hingis
+Madison Keys
+James Blake
+Sloane Stephens
 Grigor Dimitrov|dimitrov
-Matteo Berrettini|berrettini
-Andrey Rublev|rublev
-Hubert Hurkacz|hurkacz|hubert
-Felix Auger-Aliassime|auger-aliassime|felix auger aliassime|faa
-Denis Shapovalov|shapovalov
-Alex de Minaur|de minaur|deminaur
+Ivan Lendl|lendl
 Tommy Paul|paul
-Sebastian Korda|korda
-Lorenzo Musetti|musetti
-Jack Draper|draper
-Reilly Opelka|opelka
-Sam Querrey|querrey
-Jack Sock
-Stan Smith
-Fred Perry
-Rene Lacoste|lacoste|rené lacoste
-Roy Emerson|emerson
-Bobby Riggs|riggs
-Vitas Gerulaitis|gerulaitis|vitas
-Pancho Gonzales|pancho gonzalez
-Jack Kramer|kramer
-Pat Cash
-Tommy Haas|haas
-Fernando Verdasco|verdasco
-Feliciano Lopez
-Richard Gasquet|gasquet
-Thomas Muster|muster
-Michael Stich|stich
-Richard Krajicek|krajicek
-Hana Mandlikova|mandlikova
-Jana Novotna|novotna
-Svetlana Kuznetsova|kuznetsova|svetlana
-Elena Dementieva|dementieva
-Dinara Safina|safina
-Marion Bartoli|bartoli
-Samantha Stosur|stosur|sam stosur
-Agnieszka Radwanska|radwanska
-Karolina Pliskova|pliskova|karolina
-Barbora Krejcikova|krejcikova
-Marketa Vondrousova|vondrousova
-Belinda Bencic|bencic
-Jelena Ostapenko|ostapenko|jelena
-Sofia Kenin|kenin
-Danielle Collins
-Amanda Anisimova|anisimova
-Emma Navarro|navarro
-Jasmine Paolini|paolini
-Zheng Qinwen|qinwen zheng|zheng
-Paula Badosa|badosa
-Maria Sakkari|sakkari
+Felix Auger-Aliassime|auger-aliassime|felix auger aliassime|faa
+Simona Halep|halep|simona
+Andrey Rublev|rublev
+Caroline Wozniacki|wozniacki|caroline
+Juan Martin del Potro|del potro
+Ashleigh Barty|ash barty|barty
+Lleyton Hewitt|hewitt
+Michael Chang
+Victoria Azarenka|azarenka
 Elina Svitolina|svitolina|elina
 Mirra Andreeva|andreeva|mirra
-Leylah Fernandez
-Eugenie Bouchard|bouchard|genie bouchard
-CoCo Vandeweghe|vandeweghe
-Mary Joe Fernandez
-Zina Garrison|garrison
-Pam Shriver|shriver
-Virginia Wade
-Suzanne Lenglen|lenglen
-Helen Wills Moody|helen wills
-Maureen Connolly|little mo
-Sania Mirza|mirza
-Leander Paes|paes
-Johanna Konta|konta
-Cameron Norrie|norrie
-Laura Robson|robson
-Jamie Murray
-Renee Richards
-Joao Fonseca|fonseca
-Peng Shuai
-Dominic Thiem|thiem
-Casper Ruud|ruud
-Holger Rune|rune
-Steve Johnson
-Robby Ginepri|ginepri
+Rod Laver|laver
+Alex de Minaur|de minaur|deminaur
+Matteo Berrettini|berrettini
+Kei Nishikori|nishikori
+Stefan Edberg|edberg
+Marin Cilic|cilic
+Amanda Anisimova|anisimova
+Jennifer Capriati|capriati
+Emma Navarro|navarro
+Justine Henin|henin
+Marat Safin|safin
 Elena Rybakina|rybakina|elena
-Ons Jabeur|jabeur
-Petra Kvitova|kvitova
-Angelique Kerber|kerber
-Garbine Muguruza|muguruza
-Bianca Andreescu|andreescu|bianca
-Li Na
-Ana Ivanovic|ivanovic
-Jelena Jankovic|jankovic
-Tracy Austin
-Margaret Court
-Evonne Goolagong|goolagong|evonne goolagong cawley
-Don Budge
-Bill Tilden|tilden
-Ken Rosewall|rosewall
-John Newcombe|newcombe
-Ilie Nastase|nastase
-Guillermo Vilas|vilas
-Mats Wilander|wilander
-Yannick Noah
-Gabriela Sabatini|sabatini
-Arantxa Sanchez Vicario|sanchez vicario
-Mary Pierce
-Amelie Mauresmo|mauresmo
-Petr Korda
-Gaston Gaudio|gaudio
-Sergi Bruguera|bruguera
-Albert Costa
-Thomas Johansson
-Greg Rusedski|rusedski
-Nikolay Davydenko|davydenko
-Fernando Gonzalez
-Gilles Simon|simon
-Fabio Fognini|fognini
-David Goffin|goffin
-Diego Schwartzman|schwartzman
-Karen Khachanov|khachanov
-Jakub Mensik|mensik
-Arthur Fils
-Ugo Humbert|humbert
+Belinda Bencic|bencic
+Kim Clijsters|clijsters
+Lorenzo Musetti|musetti
+Goran Ivanisevic|ivanisevic
+Jim Courier|courier
+Lindsay Davenport|davenport
+Zheng Qinwen|qinwen zheng|zheng
+Jack Draper|draper
+John Isner|isner
+Maria Sakkari|sakkari
+Leylah Fernandez
+Hubert Hurkacz|hurkacz|hubert
+Sania Mirza|mirza
+Bobby Riggs|riggs
+Juan Carlos Ferrero|ferrero
+Jo-Wilfried Tsonga|tsonga
+Althea Gibson|gibson
+Denis Shapovalov|shapovalov
+Eugenie Bouchard|bouchard|genie bouchard
+Leander Paes|paes
+Jasmine Paolini|paolini
+Carlos Moya|moya
+Karolina Pliskova|pliskova|karolina
+Jelena Ostapenko|ostapenko|jelena
 Learner Tien|tien
-MaliVai Washington|malivai washington
-Roscoe Tanner|tanner
-Tony Trabert|trabert
-Lew Hoad|hoad
-Tony Roche|roche
-Manuel Santana
-Vijay Amritraj|amritraj
-Henri Leconte|leconte
-Cedric Pioline|pioline
-Alex Corretja|corretja
-Tommy Robredo
-Roberto Bautista Agut|bautista agut
-Pablo Carreno Busta|carreno busta
-Ivo Karlovic|karlovic
-Ivan Ljubicic|ljubicic
-Borna Coric|coric|borna
-Radek Stepanek|stepanek|radek
-Jonas Bjorkman|bjorkman
-Magnus Norman
-Thomas Enqvist|enqvist
-Mikhail Youzhny|youzhny
-Marcos Baghdatis|baghdatis
-Paradorn Srichaphan|srichaphan
-Hyeon Chung
-Conchita Martinez
-Iva Majoli|majoli
-Anastasia Myskina|myskina
-Vera Zvonareva|zvonareva
-Francesca Schiavone|schiavone
-Flavia Pennetta|pennetta
-Roberta Vinci
-Sara Errani|errani
-Dominika Cibulkova|cibulkova
-Karolina Muchova|muchova
-Melanie Oudin|oudin
-Gigi Fernandez
-Chanda Rubin
+Joao Fonseca|fonseca
+Barbora Krejcikova|krejcikova
+Kevin Anderson|kevin|anderson
+Pat Rafter|rafter
+Casper Ruud|ruud
+Milos Raonic|raonic
+Mark Philippoussis|philippoussis
+Bianca Andreescu|andreescu|bianca
+Jakub Mensik|mensik
+Gabriela Sabatini|sabatini
+Gustavo Kuerten|kuerten|guga
+Ana Ivanovic|ivanovic
+Arthur Fils
+Margaret Court
+Jack Sock
+Paula Badosa|badosa
+Fred Perry
+Tim Henman|henman
+Dominic Thiem|thiem
+David Ferrer|ferrer
+Sofia Kenin|kenin
+David Nalbandian|nalbandian
+Vitas Gerulaitis|gerulaitis|vitas
+Danielle Collins
+Holger Rune|rune
+Pam Shriver|shriver
+Rene Lacoste|lacoste|rené lacoste
+Sebastian Korda|korda
+Evonne Goolagong|goolagong|evonne goolagong cawley
+Stan Smith
+Cameron Norrie|norrie
+Tomas Berdych|berdych|tomas
+Mardy Fish
+Ons Jabeur|jabeur
+Tommy Haas|haas
+Marion Bartoli|bartoli
 Taylor Townsend
+Sam Querrey|querrey
+Yevgeny Kafelnikov|kafelnikov
+Angelique Kerber|kerber
+Brandon Nakashima|nakashima
+Yannick Noah
+Tracy Austin
+Reilly Opelka|opelka
+Robin Soderling|soderling
+The Bryan brothers|bryan brothers|bob bryan|mike bryan
+Li Na
+CoCo Vandeweghe|vandeweghe
+Renee Richards
+Marketa Vondrousova|vondrousova
+Agnieszka Radwanska|radwanska
+Garbine Muguruza|muguruza
+Jamie Murray
+Jana Novotna|novotna
+Conchita Martinez
+Petra Kvitova|kvitova
+Karen Khachanov|khachanov
+Mats Wilander|wilander
+Pat Cash
+Pancho Gonzales|pancho gonzalez
+Ilie Nastase|nastase
+Arantxa Sanchez Vicario|sanchez vicario
+Karolina Muchova|muchova
+Dinara Safina|safina
+Thomas Muster|muster
+Mary Pierce
+Sara Errani|errani
+Richard Gasquet|gasquet
+Svetlana Kuznetsova|kuznetsova|svetlana
+Hana Mandlikova|mandlikova
+Samantha Stosur|stosur|sam stosur
+Richard Krajicek|krajicek
+Thanasi Kokkinakis|kokkinakis
+Greg Rusedski|rusedski
+Roger Taylor
+Michael Stich|stich
+Roy Emerson|emerson
+Jelena Jankovic|jankovic
+Vijay Amritraj|amritraj
+Peng Shuai
+Virginia Wade
+Guillermo Vilas|vilas
+Alex Michelsen|michelsen
+Ugo Humbert|humbert
+Alejandro Tabilo|tabilo
+Laura Robson|robson
+Amelie Mauresmo|mauresmo
+Flavio Cobolli|cobolli
+Elena Dementieva|dementieva
+Sue Barker|barker
+Steve Johnson
+Petr Korda
+Alexei Popyrin|popyrin
+Ken Rosewall|rosewall
+Feliciano Lopez
+Fernando Verdasco|verdasco
+Zina Garrison|garrison
+Mahesh Bhupathi|bhupathi
+Bernard Tomic|tomic
+Pablo Carreno Busta|carreno busta
+Jelena Dokic|dokic
+Maureen Connolly|little mo
+John Newcombe|newcombe
+Bill Tilden|tilden
+Jiri Lehecka|lehecka
+Iva Jovic|jovic
+Jack Kramer|kramer
+Johanna Konta|konta
+Mary Joe Fernandez
+Diego Schwartzman|schwartzman
+Ajla Tomljanovic|tomljanovic
+Fabio Fognini|fognini
+Suzanne Lenglen|lenglen
+Diana Shnaider|shnaider
+Jenson Brooksby|brooksby
+Borna Coric|coric|borna
+Nikolay Davydenko|davydenko
+Helen Wills Moody|helen wills
+Marcos Baghdatis|baghdatis
+Chris Eubanks|eubanks
+Fernando Gonzalez
+Ivo Karlovic|karlovic
+Tomas Machac|machac
+Giovanni Mpetshi Perricard|mpetshi perricard
+Miomir Kecmanovic|kecmanovic
+Jan-Lennard Struff|struff
+Heather Watson
+Magnus Norman
+Roscoe Tanner|tanner
+Roberto Bautista Agut|bautista agut
+Gaston Gaudio|gaudio
+Alejandro Davidovich Fokina|davidovich fokina
+Donna Vekic|vekić|vekic
+Brad Gilbert
+Flavia Pennetta|pennetta
+Francisco Cerundolo|cerúndolo|cerundolo
+Caty McNally|mcnally
+Alex Corretja|corretja
+Thomas Johansson
+Hyeon Chung
+Don Budge
+Daria Kasatkina|kasatkina
+Chanda Rubin
+David Goffin|goffin
+Alexander Bublik|bublik
+Katie Boulter|boulter
+Sergi Bruguera|bruguera
+Tallon Griekspoor|griekspoor
+Alycia Parks|parks
+Vera Zvonareva|zvonareva
+Paradorn Srichaphan|srichaphan
+Gigi Fernandez
+Linda Noskova|nosková|noskova
+Ivan Ljubicic|ljubicic
+Tony Roche|roche
+Francesca Schiavone|schiavone
+Katerina Siniakova|siniaková|siniakova
+Marta Kostyuk|kostyuk
+Marcelo Rios|ríos|rios
+Dustin Brown
+Viktor Troicki|troicki
+Peyton Stearns|stearns
+Sebastian Baez|baez
+Radek Stepanek|stepanek|radek
+Anna Kalinskaya|kalinskaya
 Bethanie Mattek-Sands|mattek-sands
+Zizou Bergs|bergs
+Thomas Enqvist|enqvist
+Dominika Cibulkova|cibulkova
+Rohan Bopanna|bopanna
+MaliVai Washington|malivai washington
+Lew Hoad|hoad
+Gilles Simon|simon
+Harriet Dart|dart
+Rajeev Ram|ram
+Rosie Casals|casals
+Henri Leconte|leconte
+Iva Majoli|majoli
+Alexandra Eala|alex eala|eala
+McCartney Kessler
+Neal Skupski|skupski
+Sorana Cirstea|cîrstea|cirstea
+Botic van de Zandschulp|van de zandschulp
+Anastasia Potapova|potapova
+Albert Costa
+Roberta Vinci
+Ekaterina Alexandrova|alexandrova
+Justin Gimelstob|gimelstob
+Robby Ginepri|ginepri
+Marcos Giron|giron
+John Lloyd
+Tennys Sandgren|sandgren
+Mikhail Youzhny|youzhny
+Eva Lys|lys
+Anastasia Myskina|myskina
+Mariano Puerta|puerta
+Alison Riske|riske
+Marie Bouzkova|bouzkova
+Bjorn Fratangelo|fratangelo
+Todd Martin
+Sumit Nagal|nagal
+Jonas Bjorkman|bjorkman
+Liudmila Samsonova|samsonova
+Dan Evans
+Andrei Medvedev
+Kyle Edmund
+Jean Borotra|borotra
+Andres Gomez
+Magdalena Frech|frech
+Cedric Pioline|pioline
+Magda Linette|linette
+Maria Bueno
+Elise Mertens|mertens
+Robin Montgomery
+Guy Forget|forget
+Jordan Thompson
+Ashlyn Krueger|krueger
+Zhang Zhizhen|zhizhen zhang
+Guillermo Coria|coria
+Janko Tipsarevic|tipsarević|tipsarevic
+Aaron Krickstein|krickstein
+Tommy Robredo
+Pierre-Hugues Herbert|herbert
+Lucas Pouille|pouille
+Kristina Mladenovic|mladenovic
 Kimiko Date|kimiko date-krumm
 Ai Sugiyama|sugiyama
-Maria Bueno
-Sue Barker|barker
-Rosie Casals|casals
-The Woodies (Woodbridge and Woodforde)|woodies|todd woodbridge|mark woodforde
-Heather Watson
-Kyle Edmund
-Jelena Dokic|dokic
-Thanasi Kokkinakis|kokkinakis
-Bernard Tomic|tomic
-Alexei Popyrin|popyrin
-Ajla Tomljanovic|tomljanovic
-Brandon Nakashima|nakashima
-Jenson Brooksby|brooksby
-Chris Eubanks|eubanks
-Alex Michelsen|michelsen
-Tennys Sandgren|sandgren
-Vince Spadea|spadea
-Jan-Michael Gambill|gambill
-Justin Gimelstob|gimelstob
-Taylor Dent
-Todd Martin
-Jeff Tarango|tarango
-Brad Gilbert
-Brian Gottfried|gottfried
-Harold Solomon
-Eddie Dibbs|dibbs
-Ellsworth Vines|vines
-Henri Cochet|cochet
-Jean Borotra|borotra
-Neale Fraser
-Frank Sedgman|sedgman
-Jordan Thompson
-John Millman|millman
-Manuel Orantes|orantes
-Adriano Panatta|panatta
-Jan Kodes|kodeš
-Guy Forget|forget
-Sebastien Grosjean|grosjean
-Lucas Pouille|pouille
-Giovanni Mpetshi Perricard|mpetshi perricard
-Miloslav Mecir|mečíř|mecir
-Jiri Lehecka|lehecka
-Tomas Machac|machac
-Jurgen Melzer|melzer
-Nicolas Kiefer|kiefer
-Rainer Schuttler|schüttler
-Philipp Kohlschreiber|kohlschreiber
-Jan-Lennard Struff|struff
-Mario Ancic|ančić|ancic
-Janko Tipsarevic|tipsarević|tipsarevic
-Viktor Troicki|troicki
-Miomir Kecmanovic|kecmanovic
-Jerzy Janowicz|janowicz
-Wojtek Fibak|fibak
-Andrei Chesnokov|chesnokov
-Andrei Medvedev
-Alexandr Dolgopolov|dolgopolov
-Sergiy Stakhovsky|stakhovsky
-Joachim Johansson
-Magnus Larsson
-Anders Jarryd|järryd
-Joakim Nystrom|nyström
-Mikael Pernfors|pernfors
-Kent Carlsson
-Jarkko Nieminen|nieminen
-Nicolas Almagro|almagro
-Alejandro Davidovich Fokina|davidovich fokina
-Andres Gimeno|gimeno
-Guillermo Coria|coria
-Aaron Krickstein|krickstein
-Guillermo Canas|cañas|canas
-Mariano Puerta|puerta
-Francisco Cerundolo|cerúndolo|cerundolo
-Sebastian Baez|baez
-Jose Luis Clerc|clerc
-Marcelo Rios|ríos|rios
+Wang Xinyu
 Nicolas Massu|massú|massu
-Nicolas Jarry|jarry
-Alejandro Tabilo|tabilo
-Thomaz Bellucci|bellucci
-Andres Gomez
-Pancho Segura|segura
-Alex Olmedo|olmedo
-Rafael Osuna|osuna
-Raul Ramirez
-Yoshihito Nishioka|nishioka
-Lu Yen-hsun|lu yen hsun
-Zhang Zhizhen|zhizhen zhang
-Mahesh Bhupathi|bhupathi
-Rohan Bopanna|bopanna
-Sumit Nagal|nagal
-Aisam-ul-Haq Qureshi|qureshi
-Younes El Aynaoui|el aynaoui
-Hicham Arazi|arazi
-Karim Alami
-Malek Jaziri|jaziri
-Wayne Ferreira|ferreira
-Kevin Curren|curren
-Johan Kriek|kriek
-Cliff Drysdale|drysdale
-Lloyd Harris
-Vasek Pospisil|pospisil
-Daniel Nestor|nestor
-Dan Evans
-Jeremy Bates
-John Lloyd
-Roger Taylor
-Bunny Austin
-Marc Rosset|rosset
-Jakob Hlasek|hlasek
-Andreas Seppi|seppi
-Flavio Cobolli|cobolli
-Nicola Pietrangeli|pietrangeli
-Tom Okker|okker
-Paul Haarhuis|haarhuis
-Jacco Eltingh|eltingh
-Sjeng Schalken|schalken
-Robin Haase|haase
-Tallon Griekspoor|griekspoor
-Botic van de Zandschulp|van de zandschulp
-Xavier Malisse|malisse
-Olivier Rochus|rochus
-Steve Darcis|darcis
-Zizou Bergs|bergs
-Max Mirnyi|mirnyi
-Nenad Zimonjic|zimonjić
-Mate Pavic|pavić|pavic
-Rajeev Ram|ram
-Joe Salisbury|salisbury
-Neal Skupski|skupski
-Wesley Koolhof|koolhof
-Nikola Mektic|mektić
-Horia Tecau|tecău|tecau
-Jean-Julien Rojer|rojer
-Marcelo Melo|melo
-Bruno Soares|soares
-Lukasz Kubot|kubot
-Pierre-Hugues Herbert|herbert
-Nicolas Mahut|mahut
-Alexander Bublik|bublik
-Aslan Karatsev|karatsev
-Nikoloz Basilashvili|basilashvili
-Denis Istomin|istomin
-Dudi Sela|sela
-Harel Levy
-Benoit Paire|paire
-Dustin Brown
-Ernests Gulbis|gulbis
-Lukas Rosol|rosol
-Marcos Giron|giron
-Mackenzie McDonald|mcdonald
-Denis Kudla|kudla
-Donald Young
-Ryan Harrison
-Bjorn Fratangelo|fratangelo
-Daria Kasatkina|kasatkina
 Veronika Kudermetova|kudermetova
-Liudmila Samsonova|samsonova
+Miloslav Mecir|mečíř|mecir
+Jan-Michael Gambill|gambill
+Caroline Garcia|garcia
 Anastasia Pavlyuchenkova|pavlyuchenkova
-Ekaterina Alexandrova|alexandrova
-Diana Shnaider|shnaider
-Beatriz Haddad Maia|haddad maia
-Donna Vekic|vekić|vekic
-Jennifer Brady|brady
-Alison Riske|riske
-Shelby Rogers
-Bernarda Pera|pera
-Peyton Stearns|stearns
-McCartney Kessler
+Tony Trabert|trabert
+Mario Ancic|ančić|ancic
+Annabel Croft|croft
+Victoria Mboko|mboko
+Sebastien Grosjean|grosjean
+Frank Sedgman|sedgman
+Harold Solomon
+Adriano Panatta|panatta
+Ryan Harrison
+Manuel Orantes|orantes
+Nicolas Jarry|jarry
+Alexandr Dolgopolov|dolgopolov
 Hailey Baptiste|baptiste
-Alycia Parks|parks
-Caty McNally|mcnally
-Ashlyn Krueger|krueger
-Iva Jovic|jovic
-Robin Montgomery
+Joe Salisbury|salisbury
+Jerzy Janowicz|janowicz
+Philipp Kohlschreiber|kohlschreiber
+Jennifer Brady|brady
+Mate Pavic|pavić|pavic
+Pancho Segura|segura
+Zeynep Sonmez|sönmez|sonmez
+Younes El Aynaoui|el aynaoui
+Manuel Santana
+Lloyd Harris
+Beatriz Haddad Maia|haddad maia
+Wayne Ferreira|ferreira
+Daniel Nestor|nestor
+Viktorija Golubic|golubic
+Max Mirnyi|mirnyi
+Vasek Pospisil|pospisil
+Mackenzie McDonald|mcdonald
+Yoshihito Nishioka|nishioka
+Donald Young
+Marcelo Melo|melo
+Storm Hunter|storm sanders
+Aisam-ul-Haq Qureshi|qureshi
+Taylor Dent
+Jan Kodes|kodeš
+Andrea Petkovic|petkovic
+Nicolas Mahut|mahut
+Camila Giorgi|giorgi
+Andrea Jaeger|jaeger
+Kevin Curren|curren
+Andreas Seppi|seppi
+Aslan Karatsev|karatsev
+Zhang Shuai
+Yulia Putintseva|putintseva
+Nikoloz Basilashvili|basilashvili
+Johan Kriek|kriek
+Camila Osorio|osorio
+Elisabetta Cocciaretto|cocciaretto
+Alexandra Stevenson
+Brian Gottfried|gottfried
+Rainer Schuttler|schüttler
+Benoit Paire|paire
+Jurgen Melzer|melzer
+Melanie Oudin|oudin
+Sergiy Stakhovsky|stakhovsky
+Andrei Chesnokov|chesnokov
+Jose Luis Clerc|clerc
+Ernests Gulbis|gulbis
+Nikola Mektic|mektić
+Alex Olmedo|olmedo
+Hsieh Su-wei|hsieh su wei|hsieh
+John Millman|millman
+Dayana Yastremska|yastremska
+Cliff Drysdale|drysdale
+Nicolas Almagro|almagro
+Wojtek Fibak|fibak
+Jeff Tarango|tarango
+Vince Spadea|spadea
+Daria Saville|daria gavrilova|saville
+Daniela Hantuchova|hantuchová|hantuchova
+Olga Danilovic|danilović|danilovic
+The Woodies (Woodbridge and Woodforde)|woodies|todd woodbridge|mark woodforde
+Tatjana Maria|maria
+Henri Cochet|cochet
+Robin Haase|haase
+Ellsworth Vines|vines
+Mikael Pernfors|pernfors
+Marc Rosset|rosset
+Lu Yen-hsun|lu yen hsun
+Anders Jarryd|järryd
+Nicolas Kiefer|kiefer
+Clara Tauson|tauson
+Maria Kirilenko|kirilenko
+Aliaksandra Sasnovich|sasnovich
+Gabriela Dabrowski|dabrowski
+Jarkko Nieminen|nieminen
+Anhelina Kalinina|kalinina
+Linda Fruhvirtova|fruhvirtová
+Guillermo Canas|cañas|canas
+Xavier Malisse|malisse
+Pauline Betz|betz
+Alize Cornet|alizé cornet|cornet
+Laura Siegemund|siegemund
+Neale Fraser
+Eddie Dibbs|dibbs
+Ann Jones
+Raul Ramirez
+Tom Okker|okker
+Natasha Zvereva|natalia zvereva|zvereva
+Molla Mallory|mallory
+Nathalie Tauziat|tauziat
+Anett Kontaveit|kontaveit
+Lisa Raymond|raymond
+Shelby Rogers
+Wesley Koolhof|koolhof
+Nenad Zimonjic|zimonjić
+Nicola Pietrangeli|pietrangeli
+Lucie Safarova|šafářová|safarova
+Rafael Osuna|osuna
+Denis Istomin|istomin
+Joachim Johansson
+Wang Qiang
+Meghann Shaughnessy|shaughnessy
 Clervie Ngounoue
 Lauren Davis
-Christina McHale|mchale
-Vania King
-Alexandra Stevenson
-Lisa Raymond|raymond
-Meghann Shaughnessy|shaughnessy
-Amy Frazier|frazier
-Lori McNeil|mcneil
-Kathy Rinaldi|rinaldi
-Andrea Jaeger|jaeger
-Kathy Jordan
-Nancy Richey|richey
-Darlene Hard|hard
-Doris Hart|hart
-Louise Brough|brough
-Margaret Osborne duPont|margaret dupont
-Pauline Betz|betz
-Alice Marble|marble
-Helen Jacobs|jacobs
-Dorothea Lambert Chambers
-Molla Mallory|mallory
-Hazel Hotchkiss Wightman|wightman
-Wendy Turnbull|turnbull
-Kerry Reid|kerry melville
-Lesley Turner Bowrey|lesley turner
+Joakim Nystrom|nyström
+Sabine Lisicki|lisicki
+Thomaz Bellucci|bellucci
+Bunny Austin
+Lucia Bronzetti|bronzetti
+Jean-Julien Rojer|rojer
+Magnus Larsson
+Monica Puig|puig
+Nicole Vaidisova|vaidišová|vaidisova
+Jeremy Bates
+Dudi Sela|sela
+Andres Gimeno|gimeno
+Lukas Rosol|rosol
+Karim Alami
+Kent Carlsson
+Olivier Rochus|rochus
+Bruno Soares|soares
+Amanda Coetzer|coetzer
+Moyuka Uchijima|uchijima
+Tatiana Golovin|golovin
 Alicia Molik|molik
-Casey Dellacqua|dellacqua
-Daria Saville|daria gavrilova|saville
-Storm Hunter|storm sanders
+Urszula Radwanska
+Mayar Sherif|sherif
+Lori McNeil|mcneil
+Denis Kudla|kudla
+Elena Vesnina|vesnina
+Hicham Arazi|arazi
+Jaqueline Cristian|cristian
+Nadia Petrova|petrova
+Nadia Podoroska|podoroska
+Sjeng Schalken|schalken
+Helena Sukova|suková|sukova
+Paul Haarhuis|haarhuis
+Doris Hart|hart
+Jakob Hlasek|hlasek
+Malek Jaziri|jaziri
+Alice Marble|marble
+Bernarda Pera|pera
+Christina McHale|mchale
+Lukasz Kubot|kubot
+Horia Tecau|tecău|tecau
+Carla Suarez Navarro|suárez navarro|suarez navarro
+Margaret Osborne duPont|margaret dupont
 Jo Durie|durie
-Annabel Croft|croft
-Katie Boulter|boulter
-Harriet Dart|dart
-Ann Jones
+Casey Dellacqua|dellacqua
+Barbora Strycova|strýcová|strycova
+Renata Zarazua|zarazúa|zarazua
+Martina Trevisan|trevisan
+Steve Darcis|darcis
+Wendy Turnbull|turnbull
+Luisa Stefani|stefani
+Nancy Richey|richey
+Ekaterina Makarova|makarova
+Irina-Camelia Begu|begu
+Lesia Tsurenko|tsurenko
+Jacco Eltingh|eltingh
+Carling Bassett-Seguso|carling bassett
+Anna Chakvetadze|chakvetadze
+Kiki Bertens|bertens
+Virginia Ruzici|ruzici
+Arantxa Rus|rus
+Gisela Dulko|dulko
+Darlene Hard|hard
+Betty Stove|stöve|stove
+Anke Huber|huber
+Anna Karolina Schmiedlova|schmiedlova
+Cara Black
+Petra Martic|martić|martic
+Vania King
+Harel Levy
+Kathy Jordan
+Jil Teichmann|teichmann
+Yuan Yue
 Angela Mortimer|mortimer
+Kerry Reid|kerry melville
+Kathy Rinaldi|rinaldi
+Varvara Gracheva|gracheva
+Julia Goerges|görges|goerges
+Dorothea Lambert Chambers
+Kaia Kanepi|kanepi
+Magdalena Maleeva|maleeva
+Francoise Durr|françoise dürr|durr
+Manuela Maleeva
+Helen Jacobs|jacobs
 Christine Truman|truman
-Nathalie Tauziat|tauziat
+Shahar Peer|pe'er|peer
+Anastasija Sevastova|sevastova
+Mirjana Lucic-Baroni|lučić-baroni|lucic
+Paola Suarez|suárez
+Patty Schnyder|schnyder
+Louise Brough|brough
+Amy Frazier|frazier
+Laura Pigossi|pigossi
+Cagla Buyukakcay|büyükakçay
+Lesley Turner Bowrey|lesley turner
+Yayuk Basuki|basuki
+Hazel Hotchkiss Wightman|wightman
+Tsvetana Pironkova|pironkova
+Zarina Diyas|diyas
+Olga Morozova|morozova
+Chan Yung-jan|latisha chan
+Anabel Medina Garrigues|medina garrigues
+Viktoriya Tomova|tomova
+Monica Niculescu|niculescu
+Virginia Ruano Pascual|ruano pascual
+Ana Konjuh|konjuh
+Yanina Wickmayer|wickmayer
 Julie Halard-Decugis|halard-decugis
 Sandrine Testud|testud
-Tatiana Golovin|golovin
-Alize Cornet|alizé cornet|cornet
-Caroline Garcia|garcia
-Kristina Mladenovic|mladenovic
-Francoise Durr|françoise dürr|durr
-Carla Suarez Navarro|suárez navarro|suarez navarro
-Anabel Medina Garrigues|medina garrigues
-Virginia Ruano Pascual|ruano pascual
-Lili de Alvarez|lilí álvarez
-Paola Suarez|suárez
-Gisela Dulko|dulko
-Nadia Podoroska|podoroska
-Camila Giorgi|giorgi
-Martina Trevisan|trevisan
-Lucia Bronzetti|bronzetti
-Elisabetta Cocciaretto|cocciaretto
-Helena Sukova|suková|sukova
-Nicole Vaidisova|vaidišová|vaidisova
-Lucie Safarova|šafářová|safarova
-Barbora Strycova|strýcová|strycova
-Katerina Siniakova|siniaková|siniakova
-Linda Noskova|nosková|noskova
-Marie Bouzkova|bouzkova
-Linda Fruhvirtova|fruhvirtová
-Daniela Hantuchova|hantuchová|hantuchova
-Anna Karolina Schmiedlova|schmiedlova
-Urszula Radwanska
-Magda Linette|linette
-Magdalena Frech|frech
-Nadia Petrova|petrova
-Maria Kirilenko|kirilenko
-Elena Vesnina|vesnina
-Ekaterina Makarova|makarova
-Anna Chakvetadze|chakvetadze
-Elena Likhovtseva|likhovtseva
-Olga Morozova|morozova
-Natasha Zvereva|natalia zvereva|zvereva
-Larisa Neiland|larisa savchenko
-Anna Kalinskaya|kalinskaya
-Anastasia Potapova|potapova
-Varvara Gracheva|gracheva
-Aliaksandra Sasnovich|sasnovich
-Yulia Putintseva|putintseva
-Zarina Diyas|diyas
-Olga Danilovic|danilović|danilovic
-Mirjana Lucic-Baroni|lučić-baroni|lucic
-Petra Martic|martić|martic
-Ana Konjuh|konjuh
-Sorana Cirstea|cîrstea|cirstea
-Irina-Camelia Begu|begu
-Monica Niculescu|niculescu
-Virginia Ruzici|ruzici
-Jaqueline Cristian|cristian
-Tsvetana Pironkova|pironkova
-Magdalena Maleeva|maleeva
-Manuela Maleeva
-Katerina Maleeva
-Viktoriya Tomova|tomova
-Marta Kostyuk|kostyuk
-Dayana Yastremska|yastremska
-Anhelina Kalinina|kalinina
-Lesia Tsurenko|tsurenko
-Kateryna Bondarenko
-Alona Bondarenko|bondarenko
-Anett Kontaveit|kontaveit
-Kaia Kanepi|kanepi
-Anastasija Sevastova|sevastova
-Elise Mertens|mertens
-Kirsten Flipkens|flipkens
-Yanina Wickmayer|wickmayer
-Sabine Appelmans|appelmans
-Dominique Monami|dominique van roost
-Kiki Bertens|bertens
-Betty Stove|stöve|stove
-Brenda Schultz-McCarthy|brenda schultz
 Michaella Krajicek
-Arantxa Rus|rus
-Anke Huber|huber
-Sabine Lisicki|lisicki
-Andrea Petkovic|petkovic
-Julia Goerges|görges|goerges
-Tatjana Maria|maria
-Laura Siegemund|siegemund
-Eva Lys|lys
-Jule Niemeier|niemeier
-Claudia Kohde-Kilsch|kohde-kilsch
-Sylvia Hanika|hanika
-Helga Masthoff
-Cilly Aussem|aussem
-Patty Schnyder|schnyder
-Timea Bacsinszky|bacsinszky
-Viktorija Golubic|golubic
-Jil Teichmann|teichmann
-Barbara Schett|schett
-Sybille Bammer|bammer
-Tamira Paszek|paszek
-Clara Tauson|tauson
-Sofia Arvidsson|arvidsson
-Rebecca Peterson
-Catarina Lindqvist|lindqvist
-Zheng Jie
-Zhang Shuai
-Wang Qiang
-Wang Xinyu
-Zhu Lin
-Yuan Yue
-Yan Zi
-Hsieh Su-wei|hsieh su wei|hsieh
-Chan Yung-jan|latisha chan
-Misaki Doi|doi
-Nao Hibino|hibino
-Moyuka Uchijima|uchijima
+Lili de Alvarez|lilí álvarez
+Larisa Neiland|larisa savchenko
 Shuko Aoyama|aoyama
-Ena Shibahara|shibahara
+Jule Niemeier|niemeier
+Elena Likhovtseva|likhovtseva
+Zheng Jie
+Kateryna Bondarenko
+Barbara Schett|schett
+Kirsten Flipkens|flipkens
+Timea Bacsinszky|bacsinszky
+Katerina Maleeva
 Tamarine Tanasugarn|tanasugarn
-Luksika Kumkhum|kumkhum
-Alexandra Eala|alex eala|eala
-Yayuk Basuki|basuki
-Shahar Peer|pe'er|peer
-Anna Smashnova|smashnova
-Cagla Buyukakcay|büyükakçay
-Zeynep Sonmez|sönmez|sonmez
-Mayar Sherif|sherif
-Selima Sfar|sfar
-Amanda Coetzer|coetzer
+Alona Bondarenko|bondarenko
 Liezel Huber
-Cara Black
-Chanelle Scheepers|scheepers
-Gabriela Dabrowski|dabrowski
+Claudia Kohde-Kilsch|kohde-kilsch
+Nao Hibino|hibino
+Ena Shibahara|shibahara
+Dominique Monami|dominique van roost
+Rebecca Peterson
+Zhu Lin
+Brenda Schultz-McCarthy|brenda schultz
+Sylvia Hanika|hanika
+Sabine Appelmans|appelmans
 Aleksandra Wozniak|wozniak
-Carling Bassett-Seguso|carling bassett
-Helen Kelesi|kelesi
-Victoria Mboko|mboko
+Tamira Paszek|paszek
+Helga Masthoff
+Anna Smashnova|smashnova
+Cilly Aussem|aussem
+Catarina Lindqvist|lindqvist
+Sofia Arvidsson|arvidsson
+Sybille Bammer|bammer
+Misaki Doi|doi
+Yan Zi
 Marina Stakusic|stakusic
-Monica Puig|puig
-Camila Osorio|osorio
+Luksika Kumkhum|kumkhum
+Helen Kelesi|kelesi
+Selima Sfar|sfar
+Chanelle Scheepers|scheepers
 Fabiola Zuluaga|zuluaga
-Renata Zarazua|zarazúa|zarazua
 Teliana Pereira
-Luisa Stefani|stefani
-Laura Pigossi|pigossi
 """, ['Name a famous tennis player'], SP)
 simple('fighter', """
 Muhammad Ali|ali|cassius clay
 Mike Tyson|tyson
 Conor McGregor|mcgregor
-Floyd Mayweather|mayweather
-Rocky Marciano|marciano
-Manny Pacquiao|pacquiao
 Jon Jones
-Ronda Rousey|rousey
 Khabib Nurmagomedov|khabib
-George Foreman|foreman
-Joe Frazier|frazier
-Evander Holyfield|holyfield
-Sugar Ray Leonard
-Oscar De La Hoya|de la hoya
-Canelo Alvarez|canelo
 Tyson Fury|fury
-Anderson Silva
-Georges St-Pierre|gsp|georges st pierre
-Chuck Liddell|liddell
-Jake Paul
-Lennox Lewis
-Joe Louis
-Jack Dempsey|dempsey
-Sugar Ray Robinson
-Roy Jones Jr.|roy jones
-Marvin Hagler|hagler
-Thomas Hearns|hearns
-Roberto Duran|duran
-Julio Cesar Chavez|chavez
-Larry Holmes
-Sonny Liston|liston
-Jack Johnson
-Deontay Wilder|wilder
-Anthony Joshua
-Gennady Golovkin|ggg|golovkin
-Terence Crawford|crawford
+Floyd Mayweather|mayweather
+Canelo Alvarez|canelo
+George Foreman|foreman
 Wladimir Klitschko|klitschko|vitali klitschko
-Bernard Hopkins
-Riddick Bowe|bowe
-Buster Douglas
-Micky Ward
-Arturo Gatti|gatti
+Manny Pacquiao|pacquiao
+Anthony Joshua
+Jake Paul
+Ronda Rousey|rousey
+Georges St-Pierre|gsp|georges st pierre
+Brock Lesnar|lesnar
+Rocky Marciano|marciano
+Terence Crawford|crawford
+Evander Holyfield|holyfield
+Lennox Lewis
+Anderson Silva
+Islam Makhachev|makhachev
 Ryan Garcia
 Gervonta Davis|tank davis
-Royce Gracie|gracie
-Randy Couture|couture
-Tito Ortiz
-Brock Lesnar|lesnar
-Daniel Cormier|cormier
-Stipe Miocic|miocic
+Joe Frazier|frazier
+Sugar Ray Leonard
 Israel Adesanya|adesanya
-Nate Diaz|nick diaz|diaz
-Dustin Poirier|poirier
-Jorge Masvidal|masvidal
 Amanda Nunes|nunes
-Holly Holm
-Jose Aldo|aldo
-Max Holloway|holloway
-Alexander Volkanovski|volkanovski
-Islam Makhachev|makhachev
-Francis Ngannou|ngannou
-Kamaru Usman|usman
-Fedor Emelianenko|fedor
-BJ Penn
-Matt Hughes
-Ken Shamrock|shamrock
-Forrest Griffin
-Rampage Jackson|quinton jackson|rampage
-Michael Bisping|bisping
-Demetrious Johnson|mighty mouse
-Charles Oliveira|oliveira
+Gennady Golovkin|ggg|golovkin
 Justin Gaethje|gaethje
-Sean O'Malley|omalley
-Alex Pereira|pereira
-Cain Velasquez|velasquez
-Urijah Faber|faber
-Dominick Cruz
-Frankie Edgar
-Chael Sonnen|sonnen
-Colby Covington|covington
-Tony Ferguson
-Paddy Pimblett|paddy the baddy
-Laila Ali
-Claressa Shields
-Katie Taylor
-Vasyl Lomachenko|lomachenko|vasiliy lomachenko|loma
+Deontay Wilder|wilder
+Oscar De La Hoya|de la hoya
+Dustin Poirier|poirier
+Jack Johnson
+Alexander Volkanovski|volkanovski
+Max Holloway|holloway
 Oleksandr Usyk|usyk
-Naoya Inoue|inoue
-Max Schmeling|schmeling
-Jake LaMotta|lamotta
-Rubin Carter|hurricane carter
-James Braddock|braddock|james j. braddock|cinderella man
-Gene Tunney|tunney
-Max Baer|baer
-Jersey Joe Walcott|walcott
-Ezzard Charles
-Archie Moore
-Henry Armstrong
-Pernell Whitaker|whitaker
-Hector Camacho|camacho
+Alex Pereira|pereira
+Joe Louis
+Sonny Liston|liston
+Charles Oliveira|oliveira
+Larry Holmes
+Francis Ngannou|ngannou
+Daniel Cormier|cormier
+Marvin Hagler|hagler
+Roy Jones Jr.|roy jones
 Prince Naseem Hamed|naseem hamed
-Ricky Hatton|hatton
-Floyd Patterson|patterson
-Ingemar Johansson|johansson
-Ken Norton|norton
-Leon Spinks|spinks
-Michael Spinks
-Gerry Cooney|cooney
-Earnie Shavers|shavers
-Michael Moorer|moorer
-Ray Mercer|mercer
-Tommy Morrison
-Andrew Golota|golota
-Hasim Rahman|rahman
-Shannon Briggs|briggs
-Chris Byrd
-John Ruiz|ruiz
-David Haye|haye
-Dillian Whyte|whyte
-Joseph Parker|parker
-Andy Ruiz Jr.|andy ruiz
+Sugar Ray Robinson
+Paddy Pimblett|paddy the baddy
+Cain Velasquez|velasquez
+Fedor Emelianenko|fedor
+Sean O'Malley|omalley
+Demetrious Johnson|mighty mouse
+Roberto Duran|duran
+Naoya Inoue|inoue
+Kamaru Usman|usman
+Rampage Jackson|quinton jackson|rampage
+Chuck Liddell|liddell
+Randy Couture|couture
 Daniel Dubois|dubois
+Laila Ali
+Nate Diaz|nick diaz|diaz
+Stipe Miocic|miocic
+Buster Douglas
+Jack Dempsey|dempsey
+Thomas Hearns|hearns
+Tito Ortiz
+Tommy Morrison
+Rubin Carter|hurricane carter
+Ken Shamrock|shamrock
+Tony Ferguson
+Vasyl Lomachenko|lomachenko|vasiliy lomachenko|loma
+Riddick Bowe|bowe
+Julio Cesar Chavez|chavez
+BJ Penn
+Bernard Hopkins
+Jorge Masvidal|masvidal
+Ricky Hatton|hatton
+Royce Gracie|gracie
+Matt Hughes
+Holly Holm
+Claressa Shields
+Chael Sonnen|sonnen
+Jose Aldo|aldo
+Colby Covington|covington
+Michael Bisping|bisping
+Micky Ward
+Max Baer|baer
 Zhilei Zhang
-Jarrell Miller|big baby miller
-Luis Ortiz
-Derek Chisora|chisora
-Alexander Povetkin|povetkin
-Nikolai Valuev|valuev
-Primo Carnera|carnera
-Rocky Graziano|graziano
-Tony Zale|zale
-Carmen Basilio|basilio
-Emile Griffith|griffith
-Carlos Monzon|monzón|monzon
-Jermain Taylor
-Kelly Pavlik|pavlik
-Sergio Martinez
-Miguel Cotto|cotto
-Antonio Margarito|margarito
-Shane Mosley|sugar shane mosley|mosley
-Zab Judah|judah
-Vinny Paz|vinny pazienza|pazienza
-Ray Mancini|boom boom mancini|mancini
-Alexis Arguello|argüello|arguello
-Aaron Pryor|pryor
-Wilfred Benitez|benítez|benitez
-Wilfredo Gomez|gómez
-Salvador Sanchez|sánchez
-Ruben Olivares
-Eder Jofre
-Carlos Zarate
-Julio Cesar Chavez Jr.|chavez jr
-Erik Morales|morales
-Marco Antonio Barrera|barrera
-Juan Manuel Marquez|márquez|marquez
-Israel Vazquez
-Rafael Marquez
-Joe Calzaghe|calzaghe
-Carl Froch|froch
-Chris Eubank|eubank
-Chris Eubank Jr.|eubank jr
-Nigel Benn|benn
-Conor Benn
-Barry McGuigan|mcguigan
-Frank Bruno|bruno
-Henry Cooper|cooper
-Amir Khan|khan
-Kell Brook|brook
-Josh Taylor
-Carl Frampton|frampton
-Amanda Serrano|serrano
+Andy Ruiz Jr.|andy ruiz
 Christy Martin|martin
-Ann Wolfe|wolfe
-Cecilia Braekhus|brækhus
-Mikaela Mayer|mayer
-Savannah Marshall
-Errol Spence Jr.|errol spence|spence
-Shawn Porter|porter
-Keith Thurman|thurman
-Danny Garcia
+David Benavidez|benavidez
+Joseph Parker|parker
+Dmitry Bivol|bivol
+Katie Taylor
+Urijah Faber|faber
+Ken Norton|norton
+Arturo Gatti|gatti
+Dillian Whyte|whyte
+Artur Beterbiev|beterbiev
+Michael Spinks
+Logan Paul
+David Haye|haye
+Floyd Patterson|patterson
 Devin Haney|haney
 Shakur Stevenson|stevenson
+Amir Khan|khan
+Derek Chisora|chisora
+Sean Strickland|strickland
+Khamzat Chimaev|chimaev|khamzat
+Leon Spinks|spinks
+Forrest Griffin
+Joe Calzaghe|calzaghe
+Hector Camacho|camacho
+Max Schmeling|schmeling
+Conor Benn
+Andrew Golota|golota
+Ciryl Gane|gane
+KSI|ksi
+Earnie Shavers|shavers
+Tom Aspinall|aspinall
+Ilia Topuria|topuria
+Merab Dvalishvili|merab
+Dominick Cruz
+Nikolai Valuev|valuev
+Amanda Serrano|serrano
+Errol Spence Jr.|errol spence|spence
+Tommy Fury
+Frankie Edgar
+Jake LaMotta|lamotta
+Chris Eubank|eubank
+Shannon Briggs|briggs
+Rafael Marquez
+Hasim Rahman|rahman
+Frank Bruno|bruno
+CM Punk|cm punk
+Mike Perry
+Jim Corbett|gentleman jim corbett|corbett
+Archie Moore
+Marco Antonio Barrera|barrera
+Ray Mancini|boom boom mancini|mancini
+Bruce Lee
+Belal Muhammad
+Dricus du Plessis|du plessis|dricus
+Shane Mosley|sugar shane mosley|mosley
 Teofimo Lopez|teófimo lópez|teofimo
-Roman Gonzalez|chocolatito
-Dmitry Bivol|bivol
-Artur Beterbiev|beterbiev
-David Benavidez|benavidez
-Caleb Plant|plant
-Jermell Charlo|charlo
-Jermall Charlo
-Jaron Ennis|boots ennis
-Tim Tszyu|tszyu
-Kostya Tszyu
-Jeff Fenech|fenech
-Lionel Rose
-Jeff Horn|horn
-Sergey Kovalev|kovalev
-Andre Ward
-Adonis Stevenson
-Jean Pascal|pascal
-Lucian Bute|bute
-George Chuvalo|chuvalo
-Trevor Berbick|berbick
-Donovan Ruddock|razor ruddock
-Tim Witherspoon|witherspoon
-Pinklon Thomas
-Tony Tucker
-Bonecrusher Smith|james bonecrusher smith
-Peter Mcneeley|mcneeley
-Tex Cobb|randall tex cobb
+Chuck Norris|norris
+Carl Froch|froch
+Pernell Whitaker|whitaker
+Miguel Cotto|cotto
+Kimbo Slice|kimbo
+Petr Yan|yan
+Derrick Lewis
+Ray Mercer|mercer
+Ezzard Charles
+Gina Carano|carano
 Chuck Wepner|wepner
-Jerry Quarry|quarry
+Jarrell Miller|big baby miller
+Gerry Cooney|cooney
+Cris Cyborg|cyborg
+Leon Edwards
+Chris Eubank Jr.|eubank jr
+Kell Brook|brook
+Mirko Cro Cop|cro cop|mirko filipovic
+Michael Moorer|moorer
+Vinny Paz|vinny pazienza|pazienza
+Jaron Ennis|boots ennis
+Bas Rutten|rutten
+Tex Cobb|randall tex cobb
+Tim Tszyu|tszyu
+Gene Tunney|tunney
+Andre Ward
+Julio Cesar Chavez Jr.|chavez jr
+Jersey Joe Walcott|walcott
+Luis Ortiz
+Valentina Shevchenko|shevchenko
+Rico Verhoeven|verhoeven
+Mark Coleman|coleman
+Donovan Ruddock|razor ruddock
+Aljamain Sterling|sterling
+Robert Whittaker|whittaker
+Salvador Sanchez|sánchez
+Kayla Harrison|harrison
+Trevor Berbick|berbick
+Henry Cooper|cooper
+Sergio Martinez
+Nigel Benn|benn
+John Ruiz|ruiz
+Alexander Povetkin|povetkin
+Alistair Overeem|overeem
+Rodtang|rodtang jitmuangnon
+Lyoto Machida|machida
+Magomed Ankalaev|ankalaev
+Juan Manuel Marquez|márquez|marquez
+Rocky Graziano|graziano
+Primo Carnera|carnera
+Chris Byrd
+Henry Armstrong
+Peter Mcneeley|mcneeley
+Rocky Balboa|rocky
+Tank Abbott|abbott
+Bob Sapp|sapp
+Jan Blachowicz|blachowicz
+Jermain Taylor
+Michael Chandler|chandler
+Kostya Tszyu
+Chris Weidman|weidman
+Mackenzie Dern|dern
+Ingemar Johansson|johansson
+Tyron Woodley|woodley
+Jiri Prochazka|prochazka
+Antonio Margarito|margarito
+Emile Griffith|griffith
 Oscar Bonavena|bonavena
+Herschel Walker
+Zab Judah|judah
+Deiveson Figueiredo|figueiredo
+Andrei Arlovski|arlovski
+Caleb Plant|plant
+Danny Garcia
+Wilfred Benitez|benítez|benitez
+Shawn Porter|porter
+Josh Taylor
+Carlos Monzon|monzón|monzon
+James Braddock|braddock|james j. braddock|cinderella man
+Jermell Charlo|charlo
+Barry McGuigan|mcguigan
+Erik Morales|morales
+Wanderlei Silva
+Dan Severn|severn
+Alexis Arguello|argüello|arguello
+Kelly Pavlik|pavlik
+Anthony Johnson|rumble johnson
+Stephen Thompson|wonderboy
+Keith Thurman|thurman
+Vitor Belfort|belfort
+Jose Canseco
+Cody Garbrandt|garbrandt
+Aaron Pryor|pryor
+Roy Nelson|big country
+Tony Tucker
+Bo Nickal|nickal
+Jermall Charlo
+Wilfredo Gomez|gómez
+Carmen Basilio|basilio
+Bobby Lashley
+Henry Cejudo|cejudo
+Julianna Pena|peña|pena
+Donald Cerrone|cowboy cerrone|cerrone
+Frank Mir|mir
+Ann Wolfe|wolfe
+Paige VanZant|vanzant
+Rashad Evans|evans
+Sergey Kovalev|kovalev
+Tony Zale|zale
+Carl Frampton|frampton
+Frank Shamrock
+Bonecrusher Smith|james bonecrusher smith
+Stephan Bonnar|bonnar
+George Chuvalo|chuvalo
+Luke Rockhold|rockhold
+Rose Namajunas|namajunas|thug rose
+Mauricio Rua|shogun rua|shogun
+Rickson Gracie
+Junior dos Santos|jds|dos santos
+Jerry Quarry|quarry
+Ruben Olivares
+Robbie Lawler|lawler
+Mark Hunt|hunt
+Matt Serra|serra
+Mikaela Mayer|mayer
+Carlos Zarate
+Fabricio Werdum|werdum
+T.J. Dillashaw|tj dillashaw|dillashaw
+Eder Jofre
+Adonis Stevenson
+Brandon Moreno|moreno
+Zhang Weili|weili zhang|weili
+Apollo Creed|creed
+Antonio Rodrigo Nogueira|minotauro|big nog
+John L. Sullivan|john l sullivan
+Savannah Marshall
+Israel Vazquez
+Kazushi Sakuraba|sakuraba
+Tim Witherspoon|witherspoon
+Roman Gonzalez|chocolatito
+Alexander Gustafsson|gustafsson
+Jeff Horn|horn
+Cecilia Braekhus|brækhus
+Ivan Drago|drago
+Anthony Pettis|pettis
+Benny Urquidez|benny the jet
+Alexa Grasso|grasso
+Eddie Alvarez|alvarez
+Glover Teixeira|teixeira
+Jean Pascal|pascal
+Cat Zingano|zingano
+Rich Franklin|franklin
+Jeff Fenech|fenech
+Buakaw|buakaw banchamek
+Jamahal Hill
+Miesha Tate|tate
+Lionel Rose
+Pinklon Thomas
+Harry Greb|greb
+Lucian Bute|bute
+Sage Northcutt|northcutt
+Benson Henderson
 Jimmy Ellis
+Willie Pep|pep
+Bob Fitzsimmons|fitzsimmons
+Tim Sylvia|sylvia
 Bob Foster
 Dick Tiger
-Nino Benvenuti|benvenuti
-Willie Pep|pep
-Sandy Saddler|saddler
-Benny Leonard
-Harry Greb|greb
-Mickey Walker
-Stanley Ketchel|ketchel
-Jim Corbett|gentleman jim corbett|corbett
-John L. Sullivan|john l sullivan
-Bob Fitzsimmons|fitzsimmons
-Jim Jeffries|james j. jeffries|jeffries
-Jess Willard|willard
-Georges Carpentier|carpentier
-Luis Firpo|firpo
-Logan Paul
-KSI|ksi
-Tommy Fury
-Mike Perry
-Rickson Gracie
-Frank Shamrock
-Dan Severn|severn
-Tank Abbott|abbott
-Mark Coleman|coleman
-Bas Rutten|rutten
-Kazushi Sakuraba|sakuraba
-Wanderlei Silva
-Mirko Cro Cop|cro cop|mirko filipovic
-Antonio Rodrigo Nogueira|minotauro|big nog
-Mauricio Rua|shogun rua|shogun
-Lyoto Machida|machida
-Rashad Evans|evans
-Stephan Bonnar|bonnar
-Vitor Belfort|belfort
-Rich Franklin|franklin
-Matt Serra|serra
-Frank Mir|mir
-Tim Sylvia|sylvia
-Andrei Arlovski|arlovski
-Junior dos Santos|jds|dos santos
-Fabricio Werdum|werdum
-Ciryl Gane|gane
-Tom Aspinall|aspinall
-Derrick Lewis
-Alistair Overeem|overeem
-Mark Hunt|hunt
-Roy Nelson|big country
-Kimbo Slice|kimbo
-Bob Sapp|sapp
-Luke Rockhold|rockhold
-Chris Weidman|weidman
-Robert Whittaker|whittaker
-Sean Strickland|strickland
-Dricus du Plessis|du plessis|dricus
-Khamzat Chimaev|chimaev|khamzat
-Leon Edwards
-Belal Muhammad
-Robbie Lawler|lawler
-Tyron Woodley|woodley
-Stephen Thompson|wonderboy
-Carlos Condit|condit
-Donald Cerrone|cowboy cerrone|cerrone
-Ilia Topuria|topuria
-T.J. Dillashaw|tj dillashaw|dillashaw
-Cody Garbrandt|garbrandt
-Henry Cejudo|cejudo
-Merab Dvalishvili|merab
-Aljamain Sterling|sterling
-Petr Yan|yan
-Brandon Moreno|moreno
-Deiveson Figueiredo|figueiredo
-Benson Henderson
-Anthony Pettis|pettis
-Eddie Alvarez|alvarez
-Michael Chandler|chandler
-Bo Nickal|nickal
-Glover Teixeira|teixeira
-Jan Blachowicz|blachowicz
-Jiri Prochazka|prochazka
-Jamahal Hill
-Magomed Ankalaev|ankalaev
-Alexander Gustafsson|gustafsson
-Anthony Johnson|rumble johnson
-Cris Cyborg|cyborg
-Miesha Tate|tate
-Joanna Jedrzejczyk|joanna
-Rose Namajunas|namajunas|thug rose
-Zhang Weili|weili zhang|weili
-Valentina Shevchenko|shevchenko
-Julianna Pena|peña|pena
-Kayla Harrison|harrison
-Paige VanZant|vanzant
-Gina Carano|carano
-Cat Zingano|zingano
-Carla Esparza|esparza
-Tatiana Suarez
-Alexa Grasso|grasso
-Mackenzie Dern|dern
-Raquel Pennington
-Liz Carmouche|carmouche
-Sage Northcutt|northcutt
-CM Punk|cm punk
-Bobby Lashley
-Herschel Walker
-Jose Canseco
-Buakaw|buakaw banchamek
-Saenchai
-Rodtang|rodtang jitmuangnon
-Giorgio Petrosyan|petrosyan
-Ernesto Hoost|hoost
-Peter Aerts|aerts
-Semmy Schilt|schilt
-Remy Bonjasky|bonjasky
-Badr Hari|hari
-Rico Verhoeven|verhoeven
-Masato
-Andy Hug|hug
-Benny Urquidez|benny the jet
-Bill Wallace|superfoot wallace
-Don Wilson|don the dragon wilson
-Chuck Norris|norris
-Bruce Lee
-Rocky Balboa|rocky
-Apollo Creed|creed
-Ivan Drago|drago
-Clubber Lang
-Adonis Creed
 Butterbean
+Jess Willard|willard
+Nino Benvenuti|benvenuti
+Carlos Condit|condit
+Joanna Jedrzejczyk|joanna
+Benny Leonard
+Georges Carpentier|carpentier
+Stanley Ketchel|ketchel
+Sandy Saddler|saddler
+Luis Firpo|firpo
+Mickey Walker
+Badr Hari|hari
+Jim Jeffries|james j. jeffries|jeffries
+Tatiana Suarez
+Saenchai
+Semmy Schilt|schilt
+Raquel Pennington
+Adonis Creed
+Bill Wallace|superfoot wallace
+Liz Carmouche|carmouche
+Clubber Lang
+Ernesto Hoost|hoost
+Giorgio Petrosyan|petrosyan
+Peter Aerts|aerts
+Carla Esparza|esparza
+Don Wilson|don the dragon wilson
+Andy Hug|hug
+Remy Bonjasky|bonjasky
+Masato
 """, ['Name a famous boxer or MMA fighter'], SP)
 simple('royal', """
 Queen Elizabeth II|queen elizabeth|elizabeth|elizabeth ii|the queen
 King Charles III|charles|prince charles|king charles|charles iii
 Princess Diana|diana
 Prince William|william
-Prince Harry|harry
-Kate Middleton|kate|catherine|princess kate|princess of wales
-Meghan Markle|meghan
-Prince Philip|philip
-Prince George|george
-Princess Charlotte|charlotte
-Prince Louis|louis
-Camilla|queen camilla
-Prince Andrew|andrew
-Princess Anne|anne
 Queen Victoria|victoria
 King Henry VIII|henry viii|henry the eighth|henry 8
-Prince Edward|edward
-The Queen Mother|queen mother
-Princess Margaret|margaret
-Archie|prince archie
-Lilibet|princess lilibet
+Prince Philip|philip
+Meghan Markle|meghan
+Kate Middleton|kate|catherine|princess kate|princess of wales
 King George VI|george vi
+Prince Harry|harry
 Edward VIII|king edward viii
 Queen Elizabeth I|elizabeth i
-Princess Beatrice|beatrice
-Princess Eugenie|eugenie
-Sarah Ferguson|fergie|duchess of york
-Sophie|duchess of edinburgh|sophie wessex
-Zara Tindall|zara phillips|zara
-Queen Charlotte
-Wallis Simpson
+Prince Andrew|andrew
+Princess Margaret|margaret
+The Queen Mother|queen mother
+Princess Anne|anne
 Lord Mountbatten|louis mountbatten|mountbatten
-King George IV|george iv
-King Henry VII|henry vii
-King Edward VI|edward vi
-Lady Jane Grey
-William of Orange|william iii
-King James II|james ii
-King Harold|harold godwinson|harold ii
-Anne of Cleves
-Catherine Howard|howard
-Catherine Parr
-King Edward I|edward i|edward longshanks|longshanks
-Eleanor of Aquitaine
-Mike Tindall
-Peter Phillips
 King George III|george iii
-Mary, Queen of Scots|mary queen of scots
+King George IV|george iv
+Lady Jane Grey
 Anne Boleyn
-King Richard III|richard iii
-William the Conqueror
-King John|john
-King James I|king james|james
-Prince William of Gloucester
-King Charles I|charles i
-King Charles II|charles ii
-Prince George of Denmark
-Princess Charlotte of Wales
-Prince George, Duke of Kent|duke of kent george
+Mary, Queen of Scots|mary queen of scots
 King George V|george v
+King James II|james ii
+Wallis Simpson
 King Edward VII|edward vii
-Prince Albert|albert
-Richard the Lionheart|richard i
+King Edward VI|edward vi
+Princess Eugenie|eugenie
+William the Conqueror
+Princess Beatrice|beatrice
 King Arthur
-Lady Louise|lady louise windsor
-Queen Anne
-Bloody Mary|mary i|queen mary i
-Catherine of Aragon
-Jane Seymour
-King Alfred|alfred the great
-King Henry V|henry v
+Queen Charlotte
+King Richard III|richard iii
+Catherine Howard|howard
+King Edward I|edward i|edward longshanks|longshanks
+Sarah Ferguson|fergie|duchess of york
+Catherine Parr
+Richard the Lionheart|richard i
+Anne of Cleves
 King William IV|william iv
+Zara Tindall|zara phillips|zara
+Catherine of Aragon
+Eleanor of Aquitaine
+King Stephen
+Jane Seymour
 Queen Mary (of Teck)|queen mary|mary of teck
-King Henry VI|henry vi
-King Henry IV|henry iv
-King Henry II|henry ii
-King Henry I|henry i
-King Henry III|henry iii
-King Edward II|edward ii
+King Henry V|henry v
+Sophie|duchess of edinburgh|sophie wessex
+King Richard II|richard ii
+King Alfred|alfred the great
+Prince George, Duke of Kent|duke of kent george
+Princess Charlotte of Wales
 King Edward III|edward iii
 King Edward IV|edward iv
-King Richard II|richard ii
-Mary II
-King George I|george i
-King George II|george ii
-King Stephen
-Empress Matilda|matilda
-Edward the Confessor
+King Edward II|edward ii
+Peter Phillips
 King Canute|cnut|canute
-Aethelstan|athelstan
-Ethelred the Unready|aethelred
+Camilla|queen camilla
+Archie|prince archie
 Robert the Bruce
-Bonnie Prince Charlie
-Elizabeth of York
+Lady Louise|lady louise windsor
+Mary II
+Lilibet|princess lilibet
+Edward the Confessor
+Prince George|george
+Aethelstan|athelstan
+Princess Charlotte|charlotte
 Edward the Black Prince|black prince
-John of Gaunt
-Prince Michael of Kent
-Duke of Kent
-Princess Alexandra
-Duke of Gloucester
+Prince Albert|albert
+Mike Tindall
+Elizabeth of York
+Prince Edward|edward
+Prince William of Gloucester
 Queen Alexandra
-Edoardo Mapelli Mozzi|edoardo|edo
+King Henry VII|henry vii
+William of Orange|william iii
+Empress Matilda|matilda
+Bloody Mary|mary i|queen mary i
+Ethelred the Unready|aethelred
+Prince Louis|louis
+Lord Snowdon|antony armstrong-jones|antony armstrong jones
+Prince George of Denmark
+King John|john
+Mia Tindall
+King Charles II|charles ii
+King Charles I|charles i
+Lena Tindall
+John of Gaunt
+Lucas Tindall
+Edward V
+King Harold|harold godwinson|harold ii
+Bonnie Prince Charlie
+Prince Michael of Kent
+King James I|king james|james
 Jack Brooksbank
+Princess Alice of Battenberg|princess alice of greece
+James, Earl of Wessex|viscount severn|james earl of wessex
+Queen Anne
 Savannah Phillips
 Isla Phillips
-Mia Tindall
-Lena Tindall
-Lucas Tindall
-Timothy Laurence
-Lord Snowdon|antony armstrong-jones|antony armstrong jones
-Queen Adelaide
-Queen Caroline|caroline of brunswick
-James, Earl of Wessex|viscount severn|james earl of wessex
-James I|james vi
-Edward V
-William II|william rufus
-Mark Phillips|captain mark phillips
-August Brooksbank
-Sienna Mapelli Mozzi
+Edoardo Mapelli Mozzi|edoardo|edo
 Lady Sarah Chatto|sarah chatto
 David Armstrong-Jones|earl of snowdon|viscount linley
-Princess Michael of Kent
-Duchess of Kent|katharine duchess of kent
-Duchess of Gloucester|birgitte
-Lady Gabriella Windsor|lady gabriella kingston
-Lord Frederick Windsor|freddie windsor
-Lady Amelia Windsor
-Princess Marina
+King Henry VI|henry vi
+Timothy Laurence
+King Henry II|henry ii
+King Henry IV|henry iv
+Mark Phillips|captain mark phillips
+Elizabeth Woodville
+King Henry III|henry iii
 Prince Henry, Duke of Gloucester|henry duke of gloucester
-Princess Alice|alice duchess of gloucester
-Prince John|the lost prince
-Mary, Princess Royal|princess mary
-Princess Alice of Battenberg|princess alice of greece
+Queen Adelaide
+Margaret Tudor
+King Henry I|henry i
+Duke of Kent
+King George I|george i
+August Brooksbank
+Sienna Mapelli Mozzi
+Margaret Beaufort
 Prince Albert Victor|prince eddy
+Duke of Gloucester
+King George II|george ii
+Princess Michael of Kent
+Lord Frederick Windsor|freddie windsor
+Arthur Tudor|prince arthur tudor
+Lady Gabriella Windsor|lady gabriella kingston
+Princess Marina
+The Old Pretender|james francis edward stuart
+Henry Stuart, Lord Darnley|lord darnley|darnley
+Lady Amelia Windsor
+Margaret of Anjou
+Princess Helena
+James I|james vi
+Princes in the Tower
+Princess Alexandra
+Henrietta Maria
+Frederick, Prince of Wales|prince frederick
+Sophia of Hanover
+Anne of Denmark
+Catherine of Braganza
+Duchess of Kent|katharine duchess of kent
+William II|william rufus
+Duchess of Gloucester|birgitte
+Queen Caroline|caroline of brunswick
+Prince Rupert|rupert of the rhine
+Mary of Modena
+Caroline of Ansbach
+Prince John|the lost prince
+Princess Alice|alice duchess of gloucester
+Mary, Princess Royal|princess mary
 Princess Louise
-Prince Leopold
+Mary Tudor
 Prince Arthur|duke of connaught
 Prince Alfred
-Princess Helena
-The Old Pretender|james francis edward stuart
-Margaret of Anjou
-Elizabeth Woodville
-Margaret Beaufort
-Arthur Tudor|prince arthur tudor
-Margaret Tudor
-Mary Tudor
-Henry Stuart, Lord Darnley|lord darnley|darnley
-Anne of Denmark
-Henrietta Maria
-Catherine of Braganza
-Mary of Modena
-Sophia of Hanover
-Caroline of Ansbach
-Frederick, Prince of Wales|prince frederick
-Prince Rupert|rupert of the rhine
-Princes in the Tower
+Prince Leopold
 """, ['Name a member of the British royal family (past or present)'], HIST if 'HIST' in globals() else MIX)
 simple('director', """
 Christopher Nolan|nolan
