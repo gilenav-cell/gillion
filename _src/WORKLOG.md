@@ -1477,3 +1477,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 283 shipped (29 Dec ~7:45pm ET)
 - Songs done (blend, --hints song,single --share + artist fixes): beatles swiftsong mjbeyonce xmassong disneysong. Album tracks without their own page stay unresolved (hand slot). Song lists are the weakest fit for page views; the blend keeps them sane.
 - NEXT: karaoke onehit netflix rockband(--hints band,group) franchise; PLACES river island lake mtn italy africa asia europe natpark worldlandmark museum castle bridge stadium; ANIMALS bird insect sea dino dog catbreed zoo reptile; broadway videogame boardgame podcast.
+
+## Build 284 shipped (29 Dec ~8:05pm ET)
+- Places done (blend): river(--affix River) island(--maxname --affix Island,Islands) lake(--maxname --affix Lake) mtn(--maxname --affix Mountains,Mountain,Range) africa asia europe(--hints country).
+- pvrank --affix "Word,...": also tries "X Word"/"Word X" pages (most-read real page with exactly that title) and keeps the better of that and the normal lookup.
+- NEXT: italy(--hints city), natpark(--affix "National Park"), worldlandmark, museum, castle, bridge, stadium; karaoke onehit netflix rockband franchise; ANIMALS bird insect sea dino dog catbreed zoo reptile (--hints zzznone + species fixes); broadway videogame boardgame podcast.

@@ -2134,171 +2134,171 @@ Rubbed Sage
 Winter savory
 """, ['Name an herb or spice'], FOOD)
 simple('dog', """
-Labrador|lab|labrador retriever
 Golden Retriever|golden
+Labrador|lab|labrador retriever
 German Shepherd|german shepard
-Poodle
-Terrier
-Retriever
-Bulldog|english bulldog
-Spaniel
-Setter
-Beagle
-Chihuahua|chiwawa|chihuaha|chiuaua
-Pug
-Husky|siberian husky
 Dachshund|wiener dog|weiner dog|dachsund
+Chihuahua|chiwawa|chihuaha|chiuaua
 Rottweiler|rottie
+Poodle
+Beagle
+Shih Tzu|shitzu
 Great Dane
-Boxer
+Border Collie
+Doberman|doberman pinscher
+Bulldog|english bulldog
 Pit Bull|pitbull|pit
+Pomeranian
+Shiba Inu|shiba
+Bernese Mountain Dog|bernese
+Pug
+Australian Shepherd|aussie
+Jack Russell|jack russell terrier
+French Bulldog|frenchie
+Akita
 Corgi|welsh corgi
 Dalmatian|dalmation
-Doberman|doberman pinscher
-Yorkie|yorkshire terrier
-Shih Tzu|shitzu
-French Bulldog|frenchie
-Border Collie
-Australian Shepherd|aussie
-Greyhound
-Saint Bernard
-Pomeranian
-Cocker Spaniel
-Maltese
-Boston Terrier
-Jack Russell|jack russell terrier
-Bernese Mountain Dog|bernese
-Shiba Inu|shiba
-Akita
-Mastiff
-Newfoundland|newfie
-Bloodhound
-Basset Hound|basset
 Chow Chow|chow
-Collie
-Mutt|mixed breed|mixed|rescue dog|rescue
-Sheltie|shetland sheepdog
-Miniature Pinscher|min pin
-Staffordshire Terrier|staffy|amstaff|staffordshire bull terrier
-Italian Greyhound
-Cairn Terrier|toto
+Cocker Spaniel
 American Bully|bully
-Bernedoodle
-Aussiedoodle
-Cavapoo
-Maltipoo
-Puggle
-Pomsky
-Sheepadoodle
-American Foxhound|foxhound
-Sheepdog|old english sheepdog
+Greyhound
+Yorkie|yorkshire terrier
+Staffordshire Terrier|staffy|amstaff|staffordshire bull terrier
+Newfoundland|newfie
+Cane Corso
+Maltese
+Samoyed
+Terrier
+Belgian Malinois|malinois
+Boxer
+Vizsla
+Basset Hound|basset
+Cavalier King Charles Spaniel|cavalier|king charles spaniel
+Bloodhound
+Rhodesian Ridgeback|ridgeback
+Mastiff
+Boston Terrier
+Husky|siberian husky
 Schnauzer
 Bichon Frise|bichon
-Havanese
-Cavalier King Charles Spaniel|cavalier|king charles spaniel
-Great Pyrenees|pyrenees
-Weimaraner
-Vizsla
-Whippet
-Samoyed
-Malamute|alaskan malamute
-Irish Setter
-Pointer|german shorthaired pointer
-Springer Spaniel|english springer spaniel
-Papillon
-Pekingese
-Lhasa Apso
-Rhodesian Ridgeback|ridgeback
-Shar Pei|sharpei
-Scottish Terrier|scottie
-Westie|west highland terrier|west highland white terrier
-Airedale|airedale terrier
-Bull Terrier
-Cane Corso
-Belgian Malinois|malinois
-Irish Wolfhound|wolfhound
-Afghan Hound|afghan
-Saluki
-Borzoi
-Basenji
-Bullmastiff
-Chesapeake Bay Retriever|chessie
-Goldendoodle
-Labradoodle
-Cockapoo
 Blue Heeler|australian cattle dog|heeler
-Brittany|brittany spaniel
-Coonhound
-Wheaten Terrier|wheaten
-Portuguese Water Dog
-Keeshond
-Leonberger
-Komondor
+Havanese
+Great Pyrenees|pyrenees
+Aussiedoodle
+Irish Wolfhound|wolfhound
+Malamute|alaskan malamute
+Bull Terrier
+Pomsky
+Mutt|mixed breed|mixed|rescue dog|rescue
+Weimaraner
+Spaniel
+Borzoi
+Miniature Pinscher|min pin
+Cairn Terrier|toto
 Xoloitzcuintli|xolo
-Chiweenie
-Yorkipoo|yorkie poo
-Schnoodle
-Morkie
-Shih-poo|shihpoo
-Rat Terrier
-Fox Terrier
-Norfolk Terrier
-Norwich Terrier
-Border Terrier
-Welsh Terrier
-Kerry Blue Terrier
-Bedlington Terrier
-Chinese Crested
-Japanese Chin
-Brussels Griffon
-Affenpinscher
-Coton de Tulear|coton
-Lagotto Romagnolo|lagotto
-English Setter
-Gordon Setter
-Flat-Coated Retriever|flat coated retriever
-Nova Scotia Duck Tolling Retriever|toller|duck toller
-Boykin Spaniel
-Clumber Spaniel
-English Foxhound
-Plott Hound
-Treeing Walker Coonhound|walker hound
-Redbone Coonhound|redbone
-Bluetick Coonhound|bluetick
-Otterhound
-Scottish Deerhound|deerhound
-Pharaoh Hound
-Ibizan Hound
-Norwegian Elkhound|elkhound
-American Eskimo Dog|eskie|american eskimo
-Alaskan Klee Kai|klee kai
-Kuvasz
+Labradoodle
+Pekingese
+Whippet
+Sheltie|shetland sheepdog
+Lhasa Apso
+Basenji
+Saluki
+Shar Pei|sharpei
+Cavapoo
+Bernedoodle
+Goldendoodle
+Retriever
+Maltipoo
+Italian Greyhound
+Springer Spaniel|english springer spaniel
 Anatolian Shepherd
 Kangal
-Tibetan Mastiff
-Neapolitan Mastiff
-Dogue de Bordeaux|french mastiff
-Boerboel
-Presa Canario
-Dogo Argentino
-Giant Schnauzer
-Bouvier des Flandres|bouvier
-Briard
-Bearded Collie
-Puli
+Sheepadoodle
+Collie
+Irish Setter
+Afghan Hound|afghan
+Airedale|airedale terrier
+Westie|west highland terrier|west highland white terrier
 Belgian Tervuren|tervuren
-Dutch Shepherd
+Leonberger
+Scottish Terrier|scottie
+Cockapoo
+Bullmastiff
+Setter
+Saint Bernard
+Sheepdog|old english sheepdog
+Boerboel
+Rat Terrier
+Pointer|german shorthaired pointer
+Lagotto Romagnolo|lagotto
+Nova Scotia Duck Tolling Retriever|toller|duck toller
+Chiweenie
+Yorkipoo|yorkie poo
+Portuguese Water Dog
+American Foxhound|foxhound
+Dogo Argentino
+Schnoodle
+Coton de Tulear|coton
+Morkie
+Keeshond
+Shih-poo|shihpoo
+Puggle
+Presa Canario
+Tibetan Mastiff
+Wheaten Terrier|wheaten
+Brittany|brittany spaniel
+Border Terrier
 Kelpie
 Catahoula Leopard Dog|catahoula
+Chesapeake Bay Retriever|chessie
+Coonhound
+Komondor
+Bedlington Terrier
+Alaskan Klee Kai|klee kai
+Brussels Griffon
+Flat-Coated Retriever|flat coated retriever
+Chinese Crested
+Papillon
+Fox Terrier
+Scottish Deerhound|deerhound
+Boykin Spaniel
 Carolina Dog
-Mountain Cur|cur
-Tibetan Terrier
+Affenpinscher
+Dogue de Bordeaux|french mastiff
+English Setter
+Giant Schnauzer
+Plott Hound
+Dutch Shepherd
+Norfolk Terrier
+Norwich Terrier
+Neapolitan Mastiff
+American Eskimo Dog|eskie|american eskimo
+Bluetick Coonhound|bluetick
+Clumber Spaniel
+Norwegian Elkhound|elkhound
+Redbone Coonhound|redbone
 Schipperke
-Cardigan Welsh Corgi|cardigan corgi
-Greater Swiss Mountain Dog|swissy
-Thai Ridgeback
-Jindo
+Welsh Terrier
+Treeing Walker Coonhound|walker hound
+Japanese Chin
+Kerry Blue Terrier
+Pharaoh Hound
+Gordon Setter
 Tosa
+Otterhound
+Jindo
+Kuvasz
+English Foxhound
+Puli
+Bouvier des Flandres|bouvier
+Ibizan Hound
+Tibetan Terrier
+Mountain Cur|cur
+Briard
+Bearded Collie
+Greater Swiss Mountain Dog|swissy
+Cardigan Welsh Corgi|cardigan corgi
+Thai Ridgeback
 """, ['Name a dog breed'], MIX, 'BSPC', 'a dog breed')
 simple('car', """
 Toyota

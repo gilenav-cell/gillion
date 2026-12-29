@@ -2649,178 +2649,178 @@ Fixedsys
 """, ['Name a font'], MIX)
 simple('zoo', """
 Lion
-Elephant
-Giraffe
 Tiger
-Monkey
-Zebra
-Gorilla
-Bear|grizzly bear|black bear|brown bear
-Penguin
+Elephant
 Hippo|hippopotamus
-Rhino|rhinoceros
-Kangaroo
 Panda|giant panda
 Polar bear
-Flamingo
-Crocodile
-Alligator
+Bear|grizzly bear|black bear|brown bear
+Gorilla
 Snake
-Chimpanzee|chimp
-Orangutan
-Leopard
 Cheetah
-Koala
-Sloth
-Meerkat
-Otter
+Wolf
+Giraffe
+Penguin
+Leopard
+Orangutan
+Kangaroo
+Horse|pony|donkey
+Cougar|mountain lion|puma
+Chimpanzee|chimp
+Deer
+Rhino|rhinoceros
+Monkey
+Crocodile
+Capybara
+Shark
+Bat|fruit bat
+Komodo dragon
 Seal
-Sea lion
+Jaguar
+Koala
+Hyena
 Peacock
 Parrot
-Tortoise
-Camel
-Llama
-Ostrich
-Wolf
-Deer
-Elk
-Turtle|sea turtle
-Frog|poison dart frog
-Lizard|gecko|chameleon
-Bat|fruit bat
-Owl
-Eagle|bald eagle
-Goat
-Shark
-Dolphin
-Stingray|ray
-Cougar|mountain lion|puma
-Panther|black panther
-Snow leopard
-Walrus
-Horse|pony|donkey
 Red panda
-Lemur
-Hyena
-Warthog
-Gazelle
-Bison|buffalo
-Jaguar
-Anteater
-Armadillo
-Porcupine
-Tapir
-Okapi
-Capybara
-Komodo dragon
-Iguana
-Baboon
-Wallaby
-Tasmanian devil
-Toucan
-Emu
+Snow leopard
+Goat
+Frog|poison dart frog
+Meerkat
 Fox
-Antelope
-Mandrill
-Gibbon
-Bonobo
-Marmoset
-Tamarin
-Howler monkey
-Spider monkey
-Capuchin
-Lynx|bobcat
-Ocelot
-Serval
-Caracal
-Clouded leopard
-Sun bear
-Sloth bear
-Spectacled bear|andean bear
-Gila monster
-Monitor lizard
-Tarantula|spider
-Scorpion
-Butterfly
-Hawk
-Vulture|condor
-Falcon
-Crane
-Stork
-Pelican
-Swan
-Heron
-Ibis
-Spoonbill
-Hornbill
-Cockatoo
-Kookaburra
-Cassowary
-Rhea
-Kiwi
-Puffin
-Prairie dog
-Beaver
+Camel
+Owl
+Zebra
+Dolphin
+Alligator
+Otter
+Turtle|sea turtle
+Sloth
+Elk
+Tasmanian devil
+Flamingo
+Armadillo
 Raccoon
-Skunk
-Badger
+Walrus
+Okapi
+Bonobo
+Sea lion
 Wolverine
-Mongoose
-Aardvark
-Pangolin
-Hedgehog
-Naked mole-rat|naked mole rat
-Bush baby|galago
-Aye-aye|aye aye
-Fossa
+Bison|buffalo
+Ostrich
+Llama
+Cassowary
+Caracal
+Porcupine
 Binturong|bearcat
-Coati
-Kinkajou
-Peccary|javelina
+Lynx|bobcat
+Lemur
+Scorpion
+Eagle|bald eagle
+Tortoise
+Emu
+Beaver
+Lizard|gecko|chameleon
+Stingray|ray
+Tapir
+Pangolin
+Monitor lizard
+Mongoose
+Butterfly
+Tarantula|spider
 Wild boar|boar
-Red river hog
-Pygmy hippo
+Platypus
+Coyote
+Serval
+Ocelot
+Hedgehog
+Anteater
+Dingo
+Gila monster
+Baboon
+Sloth bear
+Badger
+Coati
+Puffin
+Gibbon
+Skunk
+Moose
+Quokka
+Aardvark
+Wallaby
+Antelope
+Vulture|condor
+Mandrill
+Toucan
+Echidna
+Sun bear
+Warthog
+Iguana
+Reindeer|caribou
+Prairie dog
+Heron
+Falcon
+Panther|black panther
+Peccary|javelina
+Gazelle
+Swan
+Spectacled bear|andean bear
+Clouded leopard
+Manatee
+Przewalski's horse|przewalskis horse|wild horse
+Capuchin
+Kinkajou
+Pelican
+Marmoset
+Fossa
+Water buffalo
+Spider monkey
+Kookaburra
+Hawk
+Crane
+Alpaca
+African wild dog|painted dog|wild dog
+Cockatoo
+Stork
+Howler monkey
+Maned wolf
+Wombat
+Tamarin
+Arctic fox
+Yak
+Naked mole-rat|naked mole rat
+Ibis
 Wildebeest|gnu
+Bush baby|galago
+Rhea
+Hornbill
+Aye-aye|aye aye
+Musk ox
+Sugar glider
+Spoonbill
+Mountain goat
+Gharial
+Kiwi
+Fennec fox
+Pygmy hippo
+Dik-dik|dik dik
+Macaque
 Impala
-Kudu
+Bighorn sheep
+Caiman
 Oryx
+Springbok
+Guanaco
+Ibex
 Eland
 Bongo
+Kudu
+Red river hog
 Addax
-Springbok
-Dik-dik|dik dik
-Water buffalo
-Yak
-Musk ox
-Reindeer|caribou
-Bighorn sheep
-Mountain goat
-Ibex
-Alpaca
-Guanaco
-Przewalski's horse|przewalskis horse|wild horse
-Dingo
-African wild dog|painted dog|wild dog
-Maned wolf
-Coyote
-Arctic fox
-Fennec fox
-Wombat
-Echidna
-Platypus
-Tree kangaroo
-Quokka
-Sugar glider
-Manatee
-Siamang
 Proboscis monkey
+Tree kangaroo
+Siamang
 Gelada
 Colobus
-Macaque
-Gharial
-Caiman
-Moose
 """, ["Name an animal you'd see at a zoo"], MIX)
 simple('hanks', """
 Forrest Gump
@@ -6516,145 +6516,145 @@ Torus
 Spiral
 """, ['Name a shape'], SCI)
 simple('catbreed', """
-Siamese
-Persian
-Maine Coon
 Tabby
-Bengal
-Sphynx|hairless
-Ragdoll
-Calico
-British Shorthair|british
-Scottish Fold
-Black cat
+Maine Coon
 Orange tabby|orange cat|ginger cat|orange
-Domestic shorthair|house cat|alley cat|mutt|domestic short hair
-Russian Blue
-American Shorthair
+Siamese
+Ragdoll
+Bengal
+Persian
+Calico
+Sphynx|hairless
+British Shorthair|british
+Black cat
 Abyssinian
-Burmese
-Himalayan
-Norwegian Forest Cat|norwegian forest
-Savannah
 Manx
-Birman
-Devon Rex
-Cornish Rex
-Exotic Shorthair
+Norwegian Forest Cat|norwegian forest
+Scottish Fold
 Siberian
-Turkish Angora
-Tuxedo cat
-Domestic longhair
-Bombay
-Munchkin
-Tonkinese
-Balinese
-Tuxedo
+Savannah
+Russian Blue
 Tortoiseshell|tortie
-Ragamuffin
-Chartreux
-Snowshoe
-Ocicat
-Egyptian Mau
-Havana Brown
-Korat
-Nebelung
-Oriental Shorthair|oriental
-Singapura
-Somali
+Domestic shorthair|house cat|alley cat|mutt|domestic short hair
+Tuxedo cat
+Bombay
+Tuxedo
+Burmese
 Persian chinchilla|chinchilla
-Turkish Van
-American Curl
-American Bobtail
-Japanese Bobtail|japanese
-LaPerm
-Selkirk Rex
-Lykoi
-Peterbald
-Pixie-bob|pixiebob
-Toyger
-Burmilla
-Cymric
-Khao Manee
-Chausie
-Polydactyl (Hemingway) cat|polydactyl|hemingway cat
-Javanese
-American Wirehair
+American Shorthair
+Domestic longhair
+Turkish Angora
+Munchkin
 British Longhair
-Serengeti
-Highlander
-Kurilian Bobtail
-Sokoke
-Donskoy
-Minskin
-Bambino
-Dwelf
-Ukrainian Levkoy
-Oriental Longhair
-Colorpoint Shorthair
-European Shorthair
-European Burmese
-German Rex
-Ojos Azules
-Aegean
-Arabian Mau
-Tiffanie
-York Chocolate
-Mekong Bobtail
-Brazilian Shorthair
-Australian Mist
-California Spangled
-Chantilly-Tiffany|tiffany|chantilly
+Devon Rex
+Himalayan
+Birman
 Minuet (Napoleon)|napoleon|minuet
-Lambkin
-Kinkalow
-Cheetoh
+Egyptian Mau
+Oriental Shorthair|oriental
 Cyprus
-Russian White
-Scottish Straight
-Seychellois
-Thai|wichienmaat|traditional siamese
-Elf cat|elf
-Skookum
-Genetta
-Foldex
-Neva Masquerade
-Suphalak
-Toybob
-Tennessee Rex
-Desert Lynx
-Safari Cat
-Domestic medium hair
-White cat|white
-Gray cat|grey cat|gray
+Chartreux
+Cornish Rex
+Turkish Van
+Polydactyl (Hemingway) cat|polydactyl|hemingway cat
+Exotic Shorthair
+Nebelung
+Tonkinese
 Mackerel tabby
-Classic tabby
+Balinese
+Snowshoe
 Spotted tabby
-Ticked tabby
-Torbie
-Dilute calico
-Dilute tortie
-Bicolor|bi-color
-Harlequin
-Pointed|colorpoint|seal point|blue point|flame point|lynx point
-Barn cat
+Japanese Bobtail|japanese
+American Wirehair
+Aegean
 Bobcat
-Lynx
-Ocelot
-Serval
+Ragamuffin
+Lykoi
+Ocicat
+European Burmese
 Caracal
-Wildcat|african wildcat|european wildcat
-Sand cat
+Lynx
+Scottish Straight
+Selkirk Rex
+Singapura
+Havana Brown
+Torbie
 Pallas's cat|pallas cat|manul
-Margay
-Fishing cat
-Jungle cat
-Leopard cat|asian leopard cat
+American Bobtail
+Serval
+Korat
+Dilute calico
+Ocelot
+Khao Manee
+Dwelf
+Harlequin
+Pixie-bob|pixiebob
+Somali
+American Curl
+Peterbald
+Bicolor|bi-color
+Toyger
+Genetta
+Chausie
+LaPerm
+Donskoy
+Highlander
+Kinkalow
 Black-footed cat
-Rusty-spotted cat
-Geoffroy's cat
+Cymric
+European Shorthair
+Elf cat|elf
+Leopard cat|asian leopard cat
+Sand cat
+Thai|wichienmaat|traditional siamese
+Foldex
+Cheetoh
+Javanese
 Jaguarundi
+Burmilla
+Kurilian Bobtail
+Desert Lynx
+Arabian Mau
+Fishing cat
+Safari Cat
+Sokoke
+Serengeti
+Jungle cat
+Colorpoint Shorthair
+Tennessee Rex
+Oriental Longhair
+Wildcat|african wildcat|european wildcat
+Domestic medium hair
+Neva Masquerade
+Gray cat|grey cat|gray
+Ojos Azules
+Classic tabby
+Chantilly-Tiffany|tiffany|chantilly
+Ticked tabby
+Minskin
+Rusty-spotted cat
+Dilute tortie
+Margay
+Ukrainian Levkoy
+Australian Mist
+German Rex
+Bambino
+York Chocolate
+Seychellois
+Tiffanie
+Russian White
+Brazilian Shorthair
+Mekong Bobtail
+California Spangled
+Skookum
 Oncilla
+Lambkin
+Barn cat
+Toybob
+Suphalak
+Geoffroy's cat
+White cat|white
+Pointed|colorpoint|seal point|blue point|flame point|lynx point
 """, ['Name a breed or type of cat'], MIX)
 simple('toy90', """
 Tamagotchi

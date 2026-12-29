@@ -1194,456 +1194,456 @@ American elm
 Slippery elm
 """, ['Name a kind of tree'], MIX)
 simple('insect', """
-Ant
-Bee|honeybee|bumblebee
-Fly|housefly
 Mosquito
+Bee|honeybee|bumblebee
+Cockroach|roach
+Ant
+Cricket
 Butterfly
 Ladybug
-Grasshopper
-Cockroach|roach
-Beetle
-Wasp
-Moth
-Dragonfly
-Cricket
-Firefly|lightning bug
-Flea
-Termite
 Praying mantis|mantis
-Stink bug
-Hornet
+Wasp
+Dragonfly
+Beetle
 Cicada
-Caterpillar
-Gnat
-Fire ant|carpenter ant|fire ants
-Water bug|waterbug
-Japanese beetle
-Carpenter bee
-Love bug|lovebugs|lovebug
-No-see-um|midge|midges|no see um
-Murder hornet|asian giant hornet
-Killer bee|africanized bee
-Inchworm
-Mealworm
-Silkworm
+Fly|housefly
+Moth
+Hornet
+Firefly|lightning bug
 Bed bug|bedbug
-Yellow jacket|yellowjacket
-Fruit fly
-June bug
-Locust
-Earwig
-Aphid
-Weevil
-Lice|louse
+Murder hornet|asian giant hornet
+Grasshopper
+Termite
 Silverfish
-Katydid
-Stick bug|walking stick
-Mayfly
-Horsefly
-Lanternfly|spotted lanternfly
-Dung beetle
-Monarch|monarch butterfly
-Mud dauber
-Paper wasp
-Boxelder bug
-Deer fly
+Locust
+Flea
+Yellow jacket|yellowjacket
+Carpenter bee
+Earwig
+Caterpillar
+Silkworm
+Love bug|lovebugs|lovebug
+Fire ant|carpenter ant|fire ants
 Crane fly|mosquito hawk
+Aphid
+Horsefly
+Mayfly
+Killer bee|africanized bee
+Gnat
+Luna moth
+No-see-um|midge|midges|no see um
+Weevil
 Botfly|bot fly
 Tsetse fly
-Blowfly|bottle fly
-Tent caterpillar|bagworm
-Woolly bear|woolly worm
-Luna moth
-Spongy moth|gypsy moth
-Hawk moth|hummingbird moth|sphinx moth
-Swallowtail
-Painted lady
-Emerald ash borer
-Scarab
-Rhinoceros beetle|hercules beetle|stag beetle
-Click beetle
-Bombardier beetle
-Blister beetle
-Potato beetle|colorado potato beetle
-Leafhopper
-Spittlebug
-Whitefly
-Thrips
-Mealybug
-Kissing bug|assassin bug
-Water strider
-Damselfly
-Lacewing
-Hornet Moth
+Stick bug|walking stick
+Paper wasp
 Antlion|doodlebug
-Stonefly
-Caddisfly
-Leaf insect
-Maggot
-Grub
-Army ant
-Leafcutter ant|leaf cutter ant
-Bullet ant
-Mason bee
-Sweat bee
-Mole cricket
-Camel cricket|cave cricket
-Sawfly
-Springtail
-Bark beetle|pine beetle
-Carpet beetle
-Pantry moth|clothes moth
-Hornworm|tomato hornworm|cabbage worm
-Armyworm|cutworm
-Glowworm
+Mealworm
+Dung beetle
+Katydid
+Inchworm
+Lice|louse
+Japanese beetle
 Tarantula hawk
-Velvet ant|cow killer
-Cicada killer
-Black fly|blackfly
-Sand fly
+Monarch|monarch butterfly
+Damselfly
+Bombardier beetle
+Bullet ant
+Thrips
+Hawk moth|hummingbird moth|sphinx moth
+Springtail
+Maggot
+Swallowtail
+Rhinoceros beetle|hercules beetle|stag beetle
+Painted lady
+Kissing bug|assassin bug
+Click beetle
 Hoverfly|hover fly
-Robber fly
-Squash bug
-Scale insect|scale
-Longhorn beetle|asian longhorned beetle
-Ground beetle
-Tiger beetle
-Rove beetle
-Darkling beetle
-Goliath beetle
-Cucumber beetle
-Whirligig beetle|whirligig
-Diving beetle|water beetle
-Jerusalem cricket
-Mormon cricket
-Lubber grasshopper|lubber
-Rose Chafer
-Corn earworm|earworm
-Codling moth
-Webworm
-Tussock moth
-Atlas moth
-Cecropia moth|cecropia
-Emperor Moth
-Death's-head hawkmoth|death's head moth
-Blue morpho|morpho
-Red admiral
-Mourning cloak
-Viceroy
-Skipper
-Sulphur butterfly|sulphur
-Buckeye butterfly|buckeye
-Fritillary
-Zebra longwing
-Glasswing
-Birdwing
-Tiger swallowtail
-Peacock Butterfly
-Booklouse|book louse
+Blowfly|bottle fly
+Mole cricket
+Caddisfly
+Mealybug
+Mud dauber
+Emerald ash borer
+Hornworm|tomato hornworm|cabbage worm
+Black fly|blackfly
+Sawfly
+Camel cricket|cave cricket
+Water strider
+Blister beetle
+Sand fly
+Velvet ant|cow killer
+Tent caterpillar|bagworm
 Dobsonfly|hellgrammite
-Scorpionfly
-Snakefly
-Horntail|wood wasp
-Gall wasp
-Fig wasp
-Parasitic wasp|ichneumon wasp|ichneumon
-Bald-faced hornet|bald faced hornet
 European hornet
-Honeypot ant|honey ant
-Pharaoh ant
-Sugar ant
-Pavement ant
-Argentine ant
-Harvester ant
-Weaver ant
-Crazy Ant
+Potato beetle|colorado potato beetle
+Stink bug
+Spongy moth|gypsy moth
 Subterranean Termite
+Death's-head hawkmoth|death's head moth
+Cecropia moth|cecropia
+Army ant
+Deer fly
+Robber fly
+Leafhopper
+Leafcutter ant|leaf cutter ant
+Water bug|waterbug
+Pantry moth|clothes moth
 German cockroach
+Scale insect|scale
+Viceroy
+Bald-faced hornet|bald faced hornet
+Mason bee
+Whitefly
+Longhorn beetle|asian longhorned beetle
+Jerusalem cricket
+June bug
+Fruit fly
 American cockroach|palmetto bug
-Madagascar hissing cockroach|hissing cockroach
-Backswimmer
-Water boatman
-Water scorpion
-Orchid Mantis
-Giant Weta|weta
-Titan beetle
-Atlas beetle
-Elephant beetle
-Jewel beetle|buprestid
-Fig beetle|figeater beetle
-Soldier beetle
-Leaf Beetle
-Tortoise beetle
-Flea beetle
+Spittlebug
+Grub
+Lanternfly|spotted lanternfly
+Glowworm
+Parasitic wasp|ichneumon wasp|ichneumon
+Fig wasp
+Boxelder bug
+Rove beetle
+Stonefly
+Atlas moth
+Leaf insect
+Ground beetle
 Asian Lady Beetle
-Harlequin bug
-Shield bug
-Milkweed bug
-Sand flea|chigoe|jigger
-Greenfly
-Horn Fly
-Stable fly
-Flesh Fly
-Cluster fly
-Drain fly|moth fly
-Fungus gnat
-Bee Fly
-Screwworm|screwworm fly
-Yellow fever mosquito|aedes|aedes aegypti
-Anopheles
+Bark beetle|pine beetle
+Diving beetle|water beetle
+Darkling beetle
 Tiger mosquito|asian tiger mosquito
+Tiger beetle
+Cochineal
+Goliath beetle
+Mourning cloak
+Lacewing
+Yellow fever mosquito|aedes|aedes aegypti
+Scarab
+Drain fly|moth fly
+Woolly bear|woolly worm
+Hornet Moth
+Honeypot ant|honey ant
+Argentine ant
+Booklouse|book louse
+Pharaoh ant
+Mormon cricket
+Orchid Mantis
+Shield bug
+Webworm
+Flesh Fly
+Weaver ant
+Gall wasp
+Carpet beetle
+Scorpionfly
+Fungus gnat
+Madagascar hissing cockroach|hissing cockroach
+Codling moth
+Sweat bee
+Whirligig beetle|whirligig
+Glasswing
+Cicada killer
+Giant Weta|weta
 Periodical cicada|17-year cicada|brood x
+Stingless bee
+Anopheles
+Armyworm|cutworm
+Tussock moth
+Cucumber beetle
+Bee Fly
+Snakefly
+Squash bug
+Spider wasp
+Emperor Moth
+Horntail|wood wasp
+Zebra longwing
+Fig beetle|figeater beetle
+Water scorpion
+Jewel beetle|buprestid
+Skipper
+Lubber grasshopper|lubber
+Cluster fly
+Harvester ant
+Birdwing
+Buckeye butterfly|buckeye
+Atlas beetle
+Blue morpho|morpho
+Titan beetle
+Rose Chafer
+Backswimmer
+Leaf Beetle
+Corn earworm|earworm
+Cuckoo wasp
+Peacock Butterfly
+Sand flea|chigoe|jigger
+Red admiral
+Flea beetle
+Sulphur butterfly|sulphur
+Elephant beetle
+Soldier beetle
+Fritillary
+Potter wasp
+Leafcutter bee
+Screwworm|screwworm fly
 Treehopper
 Thorn bug
+Pavement ant
+Tiger swallowtail
+Sugar ant
+Stable fly
 Woolly Aphid
-Cochineal
+Crazy Ant
+Tortoise beetle
+Water boatman
+Milkweed bug
 Orchid Bee
-Stingless bee
-Leafcutter bee
-Cuckoo wasp
-Potter wasp
-Spider wasp
+Horn Fly
+Greenfly
+Harlequin bug
 """, ['Name an insect'], MIX)
 simple('dino', """
 T. rex|tyrannosaurus rex|tyrannosaurus|t rex|trex|sharptooth|sharp tooth
-Triceratops|three horn|threehorn
 Velociraptor|raptor
-Stegosaurus
-Brontosaurus|long neck|longneck
 Pterodactyl
-Brachiosaurus
+Triceratops|three horn|threehorn
 Spinosaurus
+Stegosaurus
+Allosaurus
 Ankylosaurus
+Brachiosaurus
+Brontosaurus|long neck|longneck
+Dilophosaurus
+Quetzalcoatlus
+Mosasaurus
+Giganotosaurus
+Archaeopteryx
+Parasaurolophus
+Dimetrodon
 Diplodocus
 Apatosaurus
-Allosaurus
-Dilophosaurus
 Iguanodon
-Parasaurolophus
-Giganotosaurus
-Mosasaurus
-Indominus rex|indominus
-Dimetrodon
-Barney
-Quetzalcoatlus
-Albertosaurus
-Troodon
-Microraptor
-Archaeopteryx
-Pachycephalosaurus
 Carnotaurus
-Compsognathus|compy
-Gallimimus
-Utahraptor
 Therizinosaurus
-Baryonyx
-Pteranodon
-Argentinosaurus
-Styracosaurus
-Oviraptor
+Pachycephalosaurus
 Deinonychus
+Utahraptor
+Argentinosaurus
+Indominus rex|indominus
+Pteranodon
 Megalosaurus
-Protoceratops
-Plesiosaurus|plesiosaur
-Ichthyosaurus|ichthyosaur
-Elasmosaurus
-Kronosaurus
-Liopleurodon
-Dimorphodon
-Rhamphorhynchus
-Indoraptor
-Gorgosaurus
-Tarbosaurus
-Daspletosaurus
+Baryonyx
+Troodon
+Compsognathus|compy
+Microraptor
+Albertosaurus
 Ceratosaurus
+Indoraptor
+Styracosaurus
+Tarbosaurus
+Liopleurodon
+Plesiosaurus|plesiosaur
 Acrocanthosaurus
-Eoraptor
-Saltasaurus
-Alamosaurus
-Giraffatitan
-Barosaurus
-Dromaeosaurus
-Nanotyrannus
-Deinocheirus
-Zuul
-Sinosauropteryx
-Gigantoraptor
 Carcharodontosaurus
-Suchomimus
-Ornithomimus
-Struthiomimus
-Coelophysis
-Herrerasaurus
-Plateosaurus
-Camarasaurus
-Mamenchisaurus
-Titanosaurus|titanosaur
+Gallimimus
+Elasmosaurus
+Protoceratops
 Patagotitan
-Dreadnoughtus
-Supersaurus
-Sauroposeidon
-Amargasaurus
-Kentrosaurus
-Euoplocephalus
-Nodosaurus
-Edmontosaurus
-Maiasaura
-Corythosaurus
-Lambeosaurus
-Hadrosaurus
-Ouranosaurus
-Psittacosaurus
-Pentaceratops
-Torosaurus
-Centrosaurus
-Pachyrhinosaurus
-Chasmosaurus
-Stygimoloch
+Nanotyrannus
+Kronosaurus
+Coelophysis
+Oviraptor
 Dracorex
-Yutyrannus
-Majungasaurus
-Cryolophosaurus
-Mapusaurus
-Sarcosuchus
+Gorgosaurus
+Herrerasaurus
+Ichthyosaurus|ichthyosaur
+Deinocheirus
+Suchomimus
+Titanosaurus|titanosaur
+Edmontosaurus
+Rhamphorhynchus
 Deinosuchus
-Tylosaurus
-Tanystropheus
-Polacanthus
-Einiosaurus
-Hypsilophodon
-Dryosaurus
-Camptosaurus
-Saurolophus
-Shantungosaurus
+Alamosaurus
+Dreadnoughtus
+Yutyrannus
+Sinosauropteryx
+Daspletosaurus
 Nigersaurus
-Cetiosaurus
-Postosuchus
-Tyrannotitan
-Rajasaurus
-Abelisaurus
-Rugops
-Monolophosaurus
-Yangchuanosaurus
-Sinraptor
+Dimorphodon
+Sarcosuchus
+Plateosaurus
+Sauroposeidon
+Psittacosaurus
+Eoraptor
+Amargasaurus
+Maiasaura
+Mamenchisaurus
+Camarasaurus
+Dromaeosaurus
+Tylosaurus
+Giraffatitan
+Majungasaurus
+Ornithomimus
+Supersaurus
+Barosaurus
+Gigantoraptor
+Hadrosaurus
+Struthiomimus
+Cryolophosaurus
+Kentrosaurus
+Pachyrhinosaurus
 Torvosaurus
-Saurophaganax
-Deltadromeus
-Megaraptor
-Australovenator
-Neovenator
-Concavenator
+Tanystropheus
+Mapusaurus
+Torosaurus
+Postosuchus
+Saurolophus
 Irritator
-Ichthyovenator
-Saurornitholestes
-Atrociraptor
-Pyroraptor
-Dakotaraptor
-Austroraptor
-Buitreraptor
-Sinornithosaurus
-Caudipteryx
-Anchiornis
-Dilong
-Guanlong
-Lythronax
-Teratophoneus
-Alioramus
-Qianzhousaurus
-Citipati
-Anzu
-Pelecanimimus
-Mononykus
-Shuvuuia
-Alvarezsaurus
-Nothronychus
-Beipiaosaurus
-Segnosaurus
-Erlikosaurus
-Scelidosaurus
-Scutellosaurus
-Huayangosaurus
-Tuojiangosaurus
-Wuerhosaurus
-Miragaia
-Gastonia
-Sauropelta
-Edmontonia
+Corythosaurus
+Zuul
+Lambeosaurus
+Saltasaurus
 Borealopelta
-Pinacosaurus
-Saichania
-Minmi
-Stegoceras
-Leptoceratops
-Zuniceratops
-Kosmoceratops
-Diabloceratops
-Nasutoceratops
-Sinoceratops
-Medusaceratops
-Anchiceratops
-Arrhinoceratops
-Thescelosaurus
-Leaellynasaura
+Anzu
+Tyrannotitan
+Euoplocephalus
+Chasmosaurus
+Centrosaurus
+Hypsilophodon
+Rajasaurus
+Ouranosaurus
+Pyroraptor
+Shantungosaurus
+Concavenator
+Megaraptor
+Stygimoloch
+Saurophaganax
+Austroraptor
+Anchiornis
+Australovenator
+Pentaceratops
+Dakotaraptor
+Yangchuanosaurus
+Dryosaurus
+Barney
+Hatzegopteryx
+Camptosaurus
+Monolophosaurus
+Neovenator
+Nodosaurus
+Atrociraptor
+Alioramus
+Guanlong
+Sinraptor
+Abelisaurus
+Deltadromeus
+Ichthyovenator
+Einiosaurus
+Lythronax
+Rugops
+Scelidosaurus
+Sinornithosaurus
+Polacanthus
+Qianzhousaurus
+Cetiosaurus
+Pliosaurus
+Saurornitholestes
+Teratophoneus
+Edmontonia
+Archelon
 Muttaburrasaurus
+Citipati
+Thescelosaurus
+Beipiaosaurus
+Mononykus
 Tenontosaurus
-Brachylophosaurus
-Gryposaurus
-Kritosaurus
-Prosaurolophus
-Olorotitan
-Tsintaosaurus
-Charonosaurus
-Hypacrosaurus
-Massospondylus
-Anchisaurus
-Riojasaurus
-Melanorosaurus
-Vulcanodon
+Diabloceratops
+Caudipteryx
+Stegoceras
+Sinoceratops
+Nothronychus
+Leaellynasaura
+Buitreraptor
+Kosmoceratops
+Tupandactylus
+Nasutoceratops
+Wuerhosaurus
+Pinacosaurus
+Shonisaurus
+Nothosaurus
+Scutellosaurus
+Tuojiangosaurus
 Shunosaurus
-Omeisaurus
-Jobaria
-Europasaurus
-Brontomerus
-Futalognkosaurus
+Brachylophosaurus
+Massospondylus
+Huayangosaurus
+Ornithocheirus
+Hypacrosaurus
+Sauropelta
+Shuvuuia
+Zuniceratops
+Segnosaurus
+Olorotitan
+Saichania
+Pelecanimimus
+Ophthalmosaurus
+Vulcanodon
+Leptoceratops
+Nyctosaurus
+Charonosaurus
+Dilong
+Gryposaurus
+Minmi
+Alvarezsaurus
+Erlikosaurus
+Anchisaurus
 Puertasaurus
-Paralititan
+Tsintaosaurus
 Rapetosaurus
+Europasaurus
+Anhanguera
+Prognathodon
+Temnodontosaurus
+Paralititan
+Anchiceratops
+Globidens
+Thalassodromeus
+Arrhinoceratops
+Gastonia
+Desmatosuchus
+Medusaceratops
+Miragaia
 Isisaurus
-Opisthocoelicaudia
-Nemegtosaurus
-Dicraeosaurus
-Brachytrachelopan
+Futalognkosaurus
 Bajadasaurus
+Kritosaurus
+Pterodaustro
+Omeisaurus
+Brachytrachelopan
+Opisthocoelicaudia
 Rebbachisaurus
+Jobaria
+Prosaurolophus
+Nemegtosaurus
+Melanorosaurus
+Riojasaurus
+Dicraeosaurus
+Dsungaripterus
+Jeholopterus
+Brontomerus
+Styxosaurus
+Henodus
 Limaysaurus
 Haplocanthosaurus
-Hatzegopteryx
 Tapejara
-Tupandactylus
-Dsungaripterus
-Pterodaustro
-Anhanguera
-Ornithocheirus
-Nyctosaurus
-Thalassodromeus
-Jeholopterus
-Shonisaurus
-Ophthalmosaurus
-Temnodontosaurus
-Nothosaurus
-Placodus
-Henodus
-Pliosaurus
-Styxosaurus
-Thalassomedon
-Globidens
-Prognathodon
 Platecarpus
-Clidastes
-Archelon
-Desmatosuchus
+Placodus
 Rutiodon
+Thalassomedon
+Clidastes
 """, ['Name a dinosaur (famous prehistoric reptiles count)'], SCI)
 simple('organ', """
 Heart

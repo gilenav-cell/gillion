@@ -3272,778 +3272,778 @@ Salamander
 Veg-O-Matic
 """, ['Name a kitchen appliance'], MIX)
 simple('bird', """
-Eagle|bald eagle
-Robin
-Cardinal
-Blue jay|bluejay
-Owl
-Hawk
-Crow
-Pigeon
-Sparrow
-Duck
-Goose
-Swan
-Parrot
-Penguin
-Flamingo
-Hummingbird
-Woodpecker
-Seagull|gull
 Turkey
+Pigeon
+Owl
 Chicken
-Ostrich
+Hummingbird
+Penguin
+Parrot
+Duck
 Peacock
-Pelican
-Falcon
-Raven
-Dove
-Blackbird|red-winged blackbird|red winged blackbird
-Grackle
-Lark|meadowlark
-Thrush
-Warbler
-Whippoorwill|whip-poor-will
-Sandpiper
+Crow
+Blue jay|bluejay
 Dodo
-Cockatiel
-Lovebird
-Buzzard
-Kestrel
-Grouse
-Partridge
-Finch
-Canary
-Parakeet|budgie
-Oriole
-Bluebird
-Mockingbird
-Vulture
-Heron
-Crane
-Stork
+Dove
+Robin
+Eagle|bald eagle
+Flamingo
+Cardinal
+Ostrich
+Swan
+Seagull|gull
+Goose
 Emu
-Toucan
-Macaw
-Cockatoo
-Quail
-Pheasant
+Falcon
+Osprey
+Raven
+Kiwi
 Puffin
 Albatross
-Kiwi
-Wren
-Chickadee
-Starling
-Swallow
-Magpie
-Kingfisher
-Osprey
-Condor
-Egret
-Ibis
-Loon
-Roadrunner
-Nightingale
-Goldfinch
-Cuckoo
-Kookaburra
+Vulture
 Cassowary
-Nuthatch
-Titmouse|tufted titmouse
-Junco
-Cedar waxwing|waxwing
-Catbird
-Killdeer
-Plover
-Tern
-Cormorant
-Gannet
-Blue-footed booby|booby
-Frigatebird
-Petrel
-Ptarmigan
-Guinea fowl
-African grey parrot|african grey
-Kea
-Kakapo
-Rhea
-Hornbill
-Hoopoe
-Quetzal
-Bird-of-paradise|bird of paradise
-Lyrebird
-Bowerbird
-Secretary bird|secretarybird
+Pelican
+Woodpecker
+Hawk
+Magpie
+Roadrunner
+Heron
+Cockatiel
+Condor
+Quail
+Kestrel
 Shoebill
-Spoonbill
-Kite
-Harrier
-Nighthawk
-Swift
-Purple martin|martin
-Prairie chicken
+Toucan
+Kakapo
+Kingfisher
+Cockatoo
+Cormorant
+Blackbird|red-winged blackbird|red winged blackbird
+Cuckoo
+Loon
 Merlin
-Indigo bunting|bunting
-Grosbeak
-Scarlet tanager|tanager
-Towhee
-Flicker
-Sapsucker
-Mynah|myna
-Wagtail
-Coot
-Grebe
-Bittern
-Anhinga
-Oystercatcher
-Avocet
-Curlew
-Snipe
-Woodcock
-Auk
-Murre
-Skua
-Shearwater
-Rail
-Moorhen
-Goshawk
-Sparrowhawk
+Finch
+Secretary bird|secretarybird
+Crane
+Thrush
+Macaw
+Kookaburra
+Swallow
+Stork
+Rhea
+Grouse
+Starling
+Guinea fowl
+Pheasant
 Golden eagle
+Lovebird
+Parakeet|budgie
+Mockingbird
+Hoopoe
 Harpy eagle
-Snowy owl
-Barn owl
-Great horned owl
-Barred owl
-Screech owl
-Burrowing owl
-Skimmer
-Guillemot
-Eagle owl|eurasian eagle-owl
-Stilt
-Godwit
-Wood duck
-Teal
-Pintail
-Canvasback
-Merganser
-Bufflehead
-Eider
-Wigeon
-Shoveler
-Snow goose
-Trumpeter swan
+Nightingale
 Black swan
-Mandarin Duck
-Muscovy|muscovy duck
-Vireo
-Flycatcher
-Phoebe|eastern phoebe
-Kingbird
-Thrasher|brown thrasher
-Shrike
-Cowbird
-Bobolink
-Pipit
-Dipper
-Kinglet
-Gnatcatcher
-Creeper|brown creeper
+Bird-of-paradise|bird of paradise
+Whippoorwill|whip-poor-will
+Ibis
+Wren
+African grey parrot|african grey
+Blue-footed booby|booby
+Partridge
+Great horned owl
+Sandpiper
+Bluebird
+Egret
+Barred owl
+Kea
+Lark|meadowlark
+Frigatebird
+Hornbill
+Swift
+Barn owl
+Snowy owl
+Kite
+Auk
+Gannet
+Killdeer
 Nightjar
-Potoo
-Trogon
-Motmot
-Bee-eater|bee eater
-Roller
-Galah
-Lorikeet|rainbow lorikeet
-Lory
-Conure|sun conure
-Amazon parrot
-Swallow-tailed kite
-Rosella
-Zebra Finch
-Java sparrow
-Bulbul
-Weaver|weaverbird
-Sunbird
-Honeyeater
-Fairywren|fairy wren|superb fairywren
-Currawong
-Drongo
-Oxpecker
-Marabou|marabou stork
-Hamerkop
-Turaco
-Francolin
-Bustard|kori bustard
-Crowned Crane|grey crowned crane
+Mynah|myna
+Quetzal
 Lammergeier|bearded vulture
-Griffon vulture|griffon
-King vulture
-Andean condor
-Caracara|crested caracara
-Tinamou
-Hoatzin
-Jacana
-Sunbittern
-Trumpeter
-Curassow
-Guan
-Chachalaca
-Cock-of-the-rock|cock of the rock
-Manakin
-Cotinga
-Ovenbird
-Hornero
-Toucanet
-Aracari
-Barbet
-Jacamar
-Hyacinth Macaw
-Blue-and-gold macaw|blue and gold macaw
-Spix's Macaw
-Passenger pigeon
-Great auk
-Carolina parakeet
-Ivory-billed woodpecker|ivory billed woodpecker
+Tern
+Lyrebird
+Shrike
+Cedar waxwing|waxwing
+Burrowing owl
 Moa
-Elephant bird
+Passenger pigeon
+Andean condor
+Plover
+Buzzard
+Anhinga
+Teal
 Archaeopteryx
-Nene|hawaiian goose
-I'iwi|iiwi
-Apapane
-Tui
-Fantail
-Pukeko
-Takahe
-Weka
-Kaka
-Morepork|ruru
-Bellbird
+Purple martin|martin
+Great auk
+Snipe
+Toucanet
+Grebe
+Nuthatch
+Bowerbird
+Skua
+Harrier
+Mandarin Duck
+Rail
+Petrel
+Spix's Macaw
+Elephant bird
+Chickadee
+Sparrow
+Phoebe|eastern phoebe
+Woodcock
+Trumpeter
+Coot
+Catbird
+Hoatzin
+Spoonbill
+Potoo
+Trumpeter swan
 European Robin
-Blue tit
+Curlew
+Galah
 Great tit
-Chaffinch
-Bullfinch
-Greenfinch
-Goldcrest
-Dunnock
-Jackdaw
+Carolina parakeet
+Moorhen
 Rook
-Jay|eurasian jay
-Chough
-Lapwing
-Turnstone
-Dunlin
-Sanderling
-Ruff
-Corncrake
-Capercaillie
-Red kite
-Marsh Harrier
+Indigo bunting|bunting
+Nighthawk
+Hyacinth Macaw
+Wood duck
+Warbler
+Snow goose
+Jackdaw
+Junco
+Cooper's hawk|coopers hawk
+Griffon vulture|griffon
+Guillemot
+White-tailed eagle|sea eagle
+Creeper|brown creeper
+Eagle owl|eurasian eagle-owl
+Ptarmigan
+Ivory-billed woodpecker|ivory billed woodpecker
+Wagtail
+Philippine eagle|monkey-eating eagle
+Blue-and-gold macaw|blue and gold macaw
+Bittern
 Tawny owl
+Red kite
+Grackle
+Bufflehead
+Steller's sea eagle|stellers sea eagle
+Oystercatcher
+Conure|sun conure
+Jay|eurasian jay
+Screech owl
+Tinamou
+Bee-eater|bee eater
+Great egret
+Takahe
+Nene|hawaiian goose
+Gyrfalcon
+Bustard|kori bustard
+Sunbird
+Shearwater
+Brahma
+Bulbul
+White stork
+Wedge-tailed eagle
+Oxpecker
+Swallow-tailed kite
+Thrasher|brown thrasher
+Cowbird
+Martial Eagle
+Hamerkop
+Scarlet tanager|tanager
+Blue tit
 Little owl
-Song Thrush
+Canary
+Goldeneye
+Eider
+Titmouse|tufted titmouse
+Steller's jay|stellers jay
+Fish eagle|african fish eagle
+Zebra Finch
+Avocet
+Crowned Crane|grey crowned crane
+King vulture
+Currawong
+Turaco
+Pukeko
+Chough
+Plymouth Rock|barred rock
+Red-shouldered hawk
+Greater Flamingo
+Chaffinch
+Amazon parrot
+Redhead
+Trogon
+Oriole
+Harris's hawk|harris hawk
+Homing pigeon|carrier pigeon|racing pigeon
 Fieldfare
+Goldcrest
+Goldfinch
+Black-billed magpie
+Ruff
+Prairie chicken
+Caracara|crested caracara
+Godwit
+Tui
+Cock-of-the-rock|cock of the rock
+Java sparrow
+Sparrowhawk
+Silkie
+Bobolink
+Atlantic puffin
+Honeyeater
+Scarlet ibis
+Bee hummingbird
+Barbet
+Ovenbird
+Mississippi kite
+Dipper
+Marabou|marabou stork
+Brown pelican
+Flicker
+Rosella
+Drongo
+Green heron
+Lorikeet|rainbow lorikeet
+Dunnock
+Lory
+Little penguin|fairy penguin|blue penguin
+Sapsucker
+Grosbeak
+Pipit
+Saker Falcon|saker
+Gray jay|canada jay|whiskey jack
+Goshawk
+Merganser
+Murre
+Adélie penguin|adelie penguin|adelie
+Weka
+Great Northern Diver
+Corncrake
+Towhee
+Song Thrush
+Morepork|ruru
+African penguin|jackass penguin
+Canvasback
+Wigeon
+Cattle egret
+Nicobar pigeon
+Motmot
+Gentoo penguin|gentoo
+Muscovy|muscovy duck
+Wandering albatross
+King penguin
+Golden oriole
+Rhode Island Red
+Chachalaca
+Sharp-shinned hawk
+Leghorn
+Runner duck|indian runner
+Chukar
+Razorbill
+Sunbittern
+Northern harrier
+Vireo
 Redwing
+Sanderling
+Jungle fowl|junglefowl|red junglefowl
+Rufous hummingbird
+Lapwing
+Kinglet
+Stilt
+Fairywren|fairy wren|superb fairywren
+Piping Plover
+Bateleur
+Anna's Hummingbird|annas hummingbird
+Bantam
+Cotinga
+Skimmer
+Kingbird
+Wood stork
+Glossy ibis
+Ferruginous hawk
+Snowy egret
+Black stork
+I'iwi|iiwi
+Shoveler
+Broad-winged hawk
+Barnacle goose
+Curassow
+Aracari
+Northern gannet
+Flycatcher
+Pintail
+Macaroni penguin
+Fantail
+Gnatcatcher
+Galápagos penguin|galapagos penguin
+Capercaillie
+Dunlin
+Laughing gull
+Francolin
+Roller
+Limpkin
+Greylag|greylag goose
+Jacana
+Rough-legged hawk
+Tufted puffin
+Egyptian goose
+Orpington|buff orpington
+Kittiwake
+Weaver|weaverbird
+Swainson's hawk
+Manakin
+Guan
+Wryneck
+Night heron|black-crowned night heron
+Western meadowlark
+Greenfinch
+Magnificent frigatebird
+Mountain bluebird
+Chinstrap penguin|chinstrap
+Magellanic penguin
+Apapane
+Gambel's quail|california quail
+Pine siskin|siskin
+Humboldt penguin
+Rockhopper penguin|rockhopper
+Wyandotte
+Little Blue Heron
+Australorp
+Great crested grebe
+Jacamar
+Hornero
+Redpoll
+Marsh Harrier
+Gray partridge|hungarian partridge
+Clark's nutcracker|nutcracker
+Bellbird
+Victoria crowned pigeon|crowned pigeon
+Purple finch
+Turnstone
+Western tanager
+Chat|yellow-breasted chat
+Bank swallow
+Whooper swan
+Bullfinch
+Ring-billed gull
+Brant|brent goose
+Verdin
+Kaka
+Hermit thrush
+Red-footed Booby
+Pyrrhuloxia
+Phalarope
 Wheatear
+Reddish Egret
+Yellow-rumped Warbler
+Snow bunting
+Cactus wren
+Bar-headed goose
+White-winged Dove
+Scrub jay|scrub-jay
+Calliope hummingbird
+Embden
+Willet
+Laysan albatross
+Spruce grouse
+Dovekie|little auk
+Lark bunting
+Ground dove
 Stonechat
 Redstart
-Wryneck
-Golden oriole
-White stork
-Black stork
-Greater Flamingo
-Gyrfalcon
-Saker Falcon|saker
-Steller's sea eagle|stellers sea eagle
-White-tailed eagle|sea eagle
-Wedge-tailed eagle
-Philippine eagle|monkey-eating eagle
-Martial Eagle
-Fish eagle|african fish eagle
-Bateleur
-Harris's hawk|harris hawk
-Cooper's hawk|coopers hawk
-Sharp-shinned hawk
-Red-shouldered hawk
-Broad-winged hawk
-Swainson's hawk
-Ferruginous hawk
-Rough-legged hawk
-Northern harrier
-Mississippi kite
-Limpkin
-Wood stork
-Reddish Egret
-Snowy egret
-Great egret
-Cattle egret
-Green heron
-Night heron|black-crowned night heron
-Little Blue Heron
-White ibis
-Glossy ibis
-Scarlet ibis
-Brown pelican
-White pelican
-Laughing gull
-Herring gull
-Ring-billed gull
-Kittiwake
-Least Tern
-Piping Plover
-Willet
-Yellowlegs
-Dowitcher
-Whimbrel
-Phalarope
-Steller's jay|stellers jay
-Scrub jay|scrub-jay
-Gray jay|canada jay|whiskey jack
-Clark's nutcracker|nutcracker
-Black-billed magpie
-Western tanager
-Lazuli bunting
-Mountain bluebird
-Western meadowlark
-Lark bunting
-Cactus wren
-Gambel's quail|california quail
-Phainopepla
-Verdin
-Pyrrhuloxia
-Bushtit
-Varied Thrush
-Hermit thrush
-Veery
-American Redstart
-Yellow-rumped Warbler
-Prothonotary warbler
-Common Yellowthroat|yellowthroat
-Chat|yellow-breasted chat
-Rusty Blackbird
-Evening grosbeak
-Pine siskin|siskin
-Redpoll
-Crossbill
-Purple finch
-Snow bunting
 Horned lark
-Lapland longspur|longspur
-Cliff Swallow
-Tree swallow
-Bank swallow
-Anna's Hummingbird|annas hummingbird
-Rufous hummingbird
-Bee hummingbird
-Calliope hummingbird
-Sword-billed Hummingbird
-Sage Grouse|greater sage-grouse
-Spruce grouse
-Sharp-tailed grouse
-Chukar
-Gray partridge|hungarian partridge
-Jungle fowl|junglefowl|red junglefowl
-Rhode Island Red
-Leghorn
-Plymouth Rock|barred rock
-Orpington|buff orpington
-Silkie
-Bantam
-Wyandotte
-Brahma
-Australorp
-Cornish
-Pekin duck|pekin
-Runner duck|indian runner
-Embden
-Homing pigeon|carrier pigeon|racing pigeon
-Wood pigeon|woodpigeon
-Collared dove|eurasian collared dove
-Turtle dove
-White-winged Dove
-Ground dove
-Band-tailed pigeon
-Victoria crowned pigeon|crowned pigeon
-Nicobar pigeon
-Fruit dove
-King penguin
-Adélie penguin|adelie penguin|adelie
-Gentoo penguin|gentoo
-Chinstrap penguin|chinstrap
-Macaroni penguin
-Rockhopper penguin|rockhopper
-Little penguin|fairy penguin|blue penguin
-African penguin|jackass penguin
-Galápagos penguin|galapagos penguin
-Magellanic penguin
-Humboldt penguin
-Wandering albatross
-Laysan albatross
-Atlantic puffin
-Tufted puffin
-Razorbill
-Dovekie|little auk
-Storm petrel
+Varied Thrush
 Fulmar
-Northern gannet
-Red-footed Booby
-Magnificent frigatebird
-Tropicbird
-Great Northern Diver
-Pied-billed Grebe
-Western grebe
-Great crested grebe
-King Eider
-Harlequin duck
-Long-tailed duck|oldsquaw
-Goldeneye
-Scaup
-Redhead
-Ring-necked duck
-Ruddy duck
-Gadwall
+Tree swallow
 Black duck|american black duck
-Whistling duck
-Shelduck
-Barnacle goose
-Brant|brent goose
-Greylag|greylag goose
-Bar-headed goose
-Egyptian goose
+Collared dove|eurasian collared dove
+Bushtit
+Cliff Swallow
+Herring gull
+Crossbill
+Lazuli bunting
+Least Tern
+American Redstart
+Harlequin duck
+Gadwall
+Sharp-tailed grouse
+Long-tailed duck|oldsquaw
+Storm petrel
+Prothonotary warbler
+Yellowlegs
+Band-tailed pigeon
+Evening grosbeak
+Phainopepla
+White ibis
+Ruddy duck
+Dowitcher
 Cape Barren Goose
-Whooper swan
+White pelican
+Common Yellowthroat|yellowthroat
+Sword-billed Hummingbird
+Veery
+Whimbrel
+King Eider
+Pied-billed Grebe
+Tropicbird
+Sage Grouse|greater sage-grouse
+Rusty Blackbird
+Lapland longspur|longspur
+Whistling duck
+Fruit dove
 Black-necked Swan
+Ring-necked duck
+Pekin duck|pekin
+Cornish
+Western grebe
+Turtle dove
+Wood pigeon|woodpigeon
+Shelduck
+Scaup
 """, ['Name a bird'], MIX)
 simple('sea', """
 Shark
-Dolphin
-Whale
 Octopus
-Sea turtle|turtle
-Jellyfish
 Fish|fishes
-Crab
-Lobster
-Starfish|sea star
-Seal
-Squid
-Clownfish
-Seahorse
-Stingray
-Sea lion
+Jellyfish
 Orca|killer whale
-Shrimp
-Eel
-Tuna
-Salmon
-Swordfish
-Manatee
-Sea otter|otter
-Walrus
-Oyster
-Clam
+Dolphin
+Seal
 Great white shark|great white
-Hammerhead shark|hammerhead
-Whale shark
-Blue whale
-Humpback whale|humpback
 Sperm whale
+Blue whale
+Whale
+Whale shark
+Manatee
+Seahorse
 Penguin|penguins
-Plankton
-Cod
-Flounder
-Halibut
-Mackerel
-Sardine|sardines
-Anchovy|anchovies
-Grouper
-Red snapper|snapper
-Mahi-mahi|mahi mahi
-Sea bass|bass
-Moray eel|moray
-Blue tang|dory
-Angelfish
-Sailfish
-Flying fish
-Hermit crab
-Horseshoe crab
-Sea snake
-Sea slug|nudibranch
-Conch
-Sand dollar
+Walrus
+Lobster
+Humpback whale|humpback
+Sea lion
+Salmon
 Giant squid
-Sea sponge|sponge
-Barnacle|barnacles
-Tiger shark
-Bull shark
-Sea urchin|urchin
-Coral
-Manta ray
-Barracuda
+Stingray
+Squid
+Eel
+Starfish|sea star
+Horseshoe crab
+Cod
+Sea otter|otter
+Tuna
+Crab
 Narwhal
-Beluga
-Pufferfish|blowfish
+Mahi-mahi|mahi mahi
+Barnacle|barnacles
+Hammerhead shark|hammerhead
+Bull shark
+Oyster
 Anglerfish
-Marlin
-Sea cucumber
-Sea anemone|anemone
-Krill
-Scallop
-Mussel
-Cuttlefish
-Lionfish
-Porpoise
-Nautilus
-Dugong
-Mako shark|mako
-Nurse shark
-Snail|sea snail
-Lemon shark
-Reef shark
-Thresher shark
-Goblin shark
-Basking shark
+Swordfish
 Greenland shark
-Sawfish
-Stonefish
-Triggerfish
-Parrotfish
-Wrasse
-Tarpon
-Bonefish
-Wahoo
-Bluefish
-Striped bass|rockfish
-Pollock
-Haddock
-Herring
-Sole
-Monkfish
-Oarfish
+Sea sponge|sponge
+Shrimp
+Clownfish
+Sea turtle|turtle
+Tiger shark
+Lionfish
+Sea urchin|urchin
+Mackerel
+Cuttlefish
+Halibut
+Dugong
+Barracuda
+Scallop
+Basking shark
+Sardine|sardines
+Nautilus
 Coelacanth
-Hagfish
-Lamprey
-Remora
-Pilot fish
-Sunfish (mola mola)|sunfish|mola mola|ocean sunfish
-Blobfish
-Seadragon|leafy seadragon|sea dragon
-Pipefish
-King crab
-Blue crab
-Dungeness crab
-Snow crab
-Fiddler crab
-Spider Crab|japanese spider crab
-Prawn|prawns
-Salmon shark
-Mantis shrimp
-Tang
-Butterflyfish
-Surgeonfish
-Goby
-Blenny
-Moorish idol
-Damselfish
-Skate
-Electric ray|torpedo ray
-Guitarfish
-Abalone
-Colossal squid
+Manta ray
+Coral
+Grouper
+Plankton
+Sea cucumber
+Moray eel|moray
+Hermit crab
+Anchovy|anchovies
+Porpoise
+Pufferfish|blowfish
+Clam
+Sand dollar
 Portuguese man o' war|man o war|man of war|portuguese man of war
-Giant isopod|isopod
-Tube worm
-Fur seal
-Elephant seal
+Sea anemone|anemone
+Colossal squid
+Snail|sea snail
+Krill
+Mantis shrimp
+Oarfish
+Conch
+Lamprey
+Flying fish
+Flounder
 Leopard seal
-Harbor seal
-Monk seal
-Marine iguana
-Leatherback turtle|leatherback
-Loggerhead turtle|loggerhead
-Hawksbill turtle|hawksbill
-Gray whale
-Right whale
-Fin whale
-Minke whale
-Bowhead whale
-Pilot whale
-Bottlenose dolphin
-Spinner dolphin
+Goblin shark
+Mussel
+Lemon shark
+Thresher shark
+Sea snake
+Saltwater crocodile
+Marlin
+Hagfish
+Sailfish
+Abalone
+Nurse shark
+Haddock
 Vaquita
-Blue shark
-Whitetip|oceanic whitetip
-Leopard shark
-Zebra shark
-Wobbegong
-Angel shark
+Remora
+Sea bass|bass
+Elephant seal
+Herring
+Stonefish
+Pollock
+Wahoo
+Bowhead whale
+Monkfish
+Leatherback turtle|leatherback
+Siphonophore
+Box jellyfish|sea wasp
+False Killer Whale
+Sea slug|nudibranch
+Sawfish
+Prawn|prawns
+Blue-ringed octopus|blue ringed octopus
+King crab
+Triggerfish
+Mako shark|mako
+Fin whale
+Parrotfish
+Harbor seal
 Megamouth
 Cookiecutter shark|cookie cutter shark
-Frilled shark
-Dogfish|spiny dogfish
-Porbeagle
-Sei whale
-Beaked whale
-False Killer Whale
-Common Dolphin
-Risso's dolphin
-Harp seal
-Gray seal|grey seal
-Weddell seal
-Ringed Seal
-Steller sea lion
-California sea lion
-Saltwater crocodile
-Green sea turtle|green turtle
-Kemp's ridley|ridley
-Box jellyfish|sea wasp
-Moon jellyfish|moon jelly
-Lion's mane jellyfish|lions mane
 Comb jelly|ctenophore
-Sea nettle
-Siphonophore
-Sea pen
-Sea fan|gorgonian
-Brain coral
-Staghorn coral|elkhorn coral
-Fire coral
-Bristle worm|fireworm
-Christmas tree worm
-Feather duster worm
-Bobbit worm
-Ribbon worm
-Flatworm
-Sea spider
-Amphipod
-Copepod
-Brittle star
-Feather star|crinoid|sea lily
-Sea Pig
-Sea hare
-Sea angel
-Sea butterfly
-Limpet
-Whelk
-Periwinkle
-Cowrie|cowry
-Cone snail
-Murex
-Giant clam
+Pilot whale
+Striped bass|rockfish
+Bottlenose dolphin
+Giant isopod|isopod
+Sole
+Bluefish
+Loggerhead turtle|loggerhead
+Tarpon
+Dungeness crab
+Lion's mane jellyfish|lions mane
+Green sea turtle|green turtle
+Salmon shark
+Minke whale
 Geoduck
-Quahog
-Razor clam
-Cockle
-Chiton
-Argonaut|paper nautilus
-Blue-ringed octopus|blue ringed octopus
+Gray whale
+Hawksbill turtle|hawksbill
 Giant Pacific octopus
-Mimic octopus
-Dumbo octopus
-Vampire squid
+Right whale
+Blobfish
+Wrasse
+Blue shark
+Cone snail
+Copepod
+Feather star|crinoid|sea lily
+Sea spider
+Flatworm
+Pipefish
+Steller sea lion
+Red snapper|snapper
+Fur seal
+Marine iguana
+Porbeagle
+Beaked whale
+Fiddler crab
+Sturgeon
+Bobbit worm
+Moon jellyfish|moon jelly
+Gray seal|grey seal
+Chiton
+Electric ray|torpedo ray
+Bonefish
+Frilled shark
+Angelfish
+Cowrie|cowry
 Humboldt squid
+Pilot fish
+Harp seal
+Moorish idol
+Whelk
+Amphipod
+Chilean sea bass|patagonian toothfish
+Wobbegong
+Bristle worm|fireworm
+Butterflyfish
+Snow crab
+Sei whale
+Leopard shark
+California sea lion
+Surgeonfish
+Monk seal
+Pilchard
+Risso's dolphin
+Reef shark
+Blue tang|dory
+Guitarfish
+Vampire squid
+Ringed Seal
+Beluga
+Skate
+Sunfish (mola mola)|sunfish|mola mola|ocean sunfish
+Hake
+Goby
+Zebra shark
+Limpet
+Common Dolphin
+Giant clam
+Angel shark
+Weddell seal
+Damselfish
+Spider Crab|japanese spider crab
+Yellowfin tuna|yellowfin|ahi
+Sea angel
+Grenadier|rattail
+Brittle star
+Dumbo octopus
+Barreleye
+Turbot
+Spinner dolphin
+Kemp's ridley|ridley
+Bonito
+Tang
+Blue crab
+Skipjack
+Seadragon|leafy seadragon|sea dragon
+John Dory
+Tube worm
+Shad
+Blenny
+Chimaera|ghost shark|ratfish
+Quahog
+Ribbon worm
+Sea pen
+Orange roughy
+Argonaut|paper nautilus
+Lanternfish
+Pompano
+Amberjack
+Albacore
+Pistol shrimp|snapping shrimp
+Frogfish
+Mimic octopus
+Sea hare
+Cobia
+Ling|lingcod
+Scorpionfish
+Fire coral
+Dogfish|spiny dogfish
+Snailfish
+Sea butterfly
+King mackerel|kingfish
+Murex
+Squirrelfish
+Yellowtail
+Sea fan|gorgonian
+Christmas tree worm
+Brain coral
+Viperfish
+Sea nettle
+Opah|moonfish
+Staghorn coral|elkhorn coral
+Whitetip|oceanic whitetip
+Brine Shrimp
+Escolar
+Spiny lobster|rock lobster
+Garfish|needlefish
 Bobtail squid
 Firefly squid
-Lanternfish
-Viperfish
-Gulper eel|pelican eel
-Fangtooth
-Dragonfish
-Hatchetfish
-Barreleye
-Tripod fish
-Snailfish
-Grenadier|rattail
-Orange roughy
-Chilean sea bass|patagonian toothfish
+Razor clam
 Wolffish|wolf eel
-Scorpionfish
-Sea robin|gurnard
-Frogfish
-Batfish
-Toadfish
-Lumpfish|lumpsucker
-Cobia
-Amberjack
-Yellowtail
-Pompano
-Permit
-Jack|jack crevalle|trevally|giant trevally
-Bonito
-Skipjack
-Albacore
-Yellowfin tuna|yellowfin|ahi
-King mackerel|kingfish
-Redfish|red drum
-Black drum
-Sheepshead
-Tautog|blackfish
-Porgy|scup
-Croaker
-Weakfish|sea trout|spotted seatrout
-Snook
-Tripletail
-Hogfish
-Tilefish
-Hake
-Whiting
-Ling|lingcod
-Turbot
-Plaice
-John Dory
-Sea bream|bream
-Mullet
-Smelt
-Capelin
-Menhaden|bunker
-Shad
 Sprat
-Pilchard
-Garfish|needlefish
-Halfbeak|ballyhoo
-Sand lance|sand eel
-Conger eel|conger
-Garden eel
-Ribbon eel
-Sturgeon
-Chimaera|ghost shark|ratfish
-Opah|moonfish
-Escolar
-Cutlassfish|ribbonfish
-Squirrelfish
-Soldierfish
-Cardinalfish
-Hawkfish
-Anthias
-Basslet|royal gramma
-Dottyback
-Jawfish
-Mandarinfish|mandarin dragonet
-Boxfish|cowfish
-Trunkfish
-Filefish
-Porcupinefish
-Humphead wrasse|napoleon wrasse|maori wrasse
-Cleaner wrasse
-Cleaner shrimp
-Pistol shrimp|snapping shrimp
-Harlequin shrimp
-Ghost Shrimp
-Spiny lobster|rock lobster
-Slipper lobster
-Squat lobster
+Feather duster worm
+Jack|jack crevalle|trevally|giant trevally
+Capelin
+Sea robin|gurnard
 Langoustine|norway lobster
-Stone crab
-Decorator crab
-Pom-pom crab|boxer crab
-Arrow crab
-Sally Lightfoot crab|sally lightfoot
-Ghost crab
-Mole crab|sand crab|sand flea
-Yeti crab
+Sea bream|bream
+Fangtooth
+Periwinkle
+Croaker
+Sea Pig
+Plaice
+Tilefish
+Redfish|red drum
+Cleaner wrasse
+Humphead wrasse|napoleon wrasse|maori wrasse
+Lumpfish|lumpsucker
+Conger eel|conger
+Menhaden|bunker
+Black drum
+Hogfish
+Tautog|blackfish
+Permit
+Porcupinefish
+Toadfish
+Cockle
+Slipper lobster
+Dragonfish
+Gulper eel|pelican eel
 Porcelain Crab
-Brine Shrimp
+Garden eel
+Squat lobster
+Ribbon eel
+Ghost crab
+Tripod fish
+Weakfish|sea trout|spotted seatrout
+Hatchetfish
+Batfish
+Sand lance|sand eel
+Sally Lightfoot crab|sally lightfoot
+Boxfish|cowfish
+Cutlassfish|ribbonfish
+Trunkfish
+Sheepshead
+Halfbeak|ballyhoo
+Snook
+Cleaner shrimp
+Filefish
+Mullet
+Whiting
+Porgy|scup
+Tripletail
+Cardinalfish
+Decorator crab
+Harlequin shrimp
+Smelt
+Jawfish
+Anthias
+Yeti crab
+Hawkfish
+Dottyback
+Mole crab|sand crab|sand flea
+Pom-pom crab|boxer crab
+Soldierfish
+Mandarinfish|mandarin dragonet
+Arrow crab
+Basslet|royal gramma
+Ghost Shrimp
+Stone crab
 """, ['Name an animal that lives in the ocean'], MIX)
 simple('language', """
 English
