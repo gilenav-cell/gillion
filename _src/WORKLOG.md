@@ -1427,3 +1427,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - pvrank byreal fallback grep fixed (was matching the first line CONTAINING the title).
 - Daily days 3-28: every list with a usable measure is now done except today's day-3 lists (do after 30 Dec 00:00 ET = 05:00 UTC): d_funnywomen d_ukbands d_nintendo d_womenathletes (d_uscars skip).
 - NEXT: days 29-32 regular lists: childstar (--maxname?), eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmovie, vegas, sportsmascot, disneyride. NOTE these are REGULAR round lists too (shared) - reordering changes regular-round points for that list, which is intended, but "rounds checked ... different 0" must still hold (question text/numbers), verify.
+
+## Build 273 shipped (29 Dec ~4:35pm ET)
+- Done (days 29-32, also regular-round lists): childstar, famouscanadian, anchor (--hints zzznone --maxname --share), eightiesmovie, sportsmovie, toddlertv, coach (--share). vegas tried and reverted (unrank). Skipped things lists (tea, hairstyle, dessert, doctor, schoolsupply, pastry, autobrand, babygear, sandwich, gymex) and sportsmascot, disneyride.
+- pvrank --share: a match whose page title shares no word (3+ letters) with the answer is treated as unresolved (keeps hand slot) - use for people lists so kids/characters are not scored by a parent's or film's page.
+- DAILY SETS DONE through 27 Jan except today's day-3 lists (after 05:00 UTC 30 Dec): d_funnywomen d_ukbands d_nintendo d_womenathletes.
+- NEXT BIG STEP: the regular-round Rare lists (about 400). List them with categories; do people/film/TV/song/place/animal lists the same way; things lists stay hand-ranked. Frozen (never touch): oscaractor salad sleuth wrestlemove warmovie milbase casino instr fabric telecom.

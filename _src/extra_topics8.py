@@ -2560,689 +2560,689 @@ Animal Crackers
 Dark Side of the Horse
 """, ['Name a newspaper comic strip'], POP)
 simple('toddlertv', """
-Ms. Rachel|ms rachel|miss rachel
 Bluey
-The Wiggles|wiggles
 Sesame Street
-Winnie the Pooh|the new adventures of winnie the pooh
 Paw Patrol
 Peppa Pig
-Teletubbies
 Cocomelon
+Ms. Rachel|ms rachel|miss rachel
+Teletubbies
+The Wiggles|wiggles
+Barney & Friends|barney
 Thomas & Friends|thomas the tank engine|thomas
 Arthur
-Barney & Friends|barney
-Spidey and His Amazing Friends|spidey
-Lazy Town|lazytown
-Pingu
 Blippi
-The Magic School Bus|magic school bus
-Miffy
-Caillou
-Sofia the First
-Shaun the Sheep
-Gabby's Dollhouse|gabbys dollhouse
-Mister Rogers' Neighborhood|mister rogers|mr rogers
 Blue's Clues|blues clues
-Bob the Builder
-Masha and the Bear
-Veggie Tales|veggietales
-Wild Kratts
+Mister Rogers' Neighborhood|mister rogers|mr rogers
 Mickey Mouse Clubhouse
 Daniel Tiger's Neighborhood|daniel tiger
-Fraggle Rock
-Yo Gabba Gabba!|yo gabba gabba
+Caillou
+Bob the Builder
+Sofia the First
+Dora the Explorer|dora
+Wild Kratts
 Octonauts
+Yo Gabba Gabba!|yo gabba gabba
+Spidey and His Amazing Friends|spidey
 The Backyardigans|backyardigans
-Ryan's World|ryans world
+PJ Masks
+Gabby's Dollhouse|gabbys dollhouse
+Bubble Guppies
 Bear in the Big Blue House
-SuperKitties|superkitties
+Max & Ruby|max and ruby
+Zoboomafoo
+Super Why!|super why
+Blue's Clues & You!|blues clues and you
 Wishbone
 Reading Rainbow
-Zoboomafoo
-Dora the Explorer|dora
-Cyberchase
-Max & Ruby|max and ruby
-Odd Squad
-Captain Kangaroo
-PJ Masks
-Rubble & Crew|rubble and crew
-Bubble Guppies
-In the Night Garden
+Curious George
 Franklin
-Balamory
-Kiri and Lou
-The Lion Guard|lion guard
-Super Why!|super why
-Numberblocks
 Little Bear
 Dragon Tales
-Shining Time Station
-Hey Bear Sensory|hey bear
-Elena of Avalor
-Pocoyo
-Fireman Sam
-The Big Comfy Couch|big comfy couch
-Postman Pat
-Curious George
-Little Bill
-Little Einsteins
-Oswald
-Jake and the Never Land Pirates|jake and the neverland pirates
-Ben & Holly's Little Kingdom|ben and holly
-Blue's Clues & You!|blues clues and you
-Ariel
-Blaze and the Monster Machines|blaze
-Bananas in Pyjamas|bananas in pajamas
-Wonder Pets
 Clifford the Big Red Dog|clifford
+Little Einsteins
 Doc McStuffins
-Pete the Cat
-Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
-Dinosaur Train
-Puffin Rock
-Pinkfong
-Rolie Polie Olie
-Muppet Babies
-Ni Hao, Kai-Lan|ni hao kai lan
+The Big Comfy Couch|big comfy couch
+Wonder Pets
+Masha and the Bear
+Ryan's World|ryans world
 Handy Manny
-WordGirl
-Brum
-Rainbow
-Gullah Gullah Island
-Vampirina
-Between the Lions
+Dinosaur Train
 Go, Diego, Go!|go diego go|diego
-Hey Duggee
-Trash Truck
+The Lion Guard|lion guard
 Team Umizoomi
-Romper Room
+Oswald
+Puffin Rock
+WordGirl
+Between the Lions
+Elena of Avalor
+In the Night Garden
+Numberblocks
+Hey Bear Sensory|hey bear
+Jake and the Never Land Pirates|jake and the neverland pirates
+Rolie Polie Olie
 Sid the Science Kid
-The Tiny Chef Show|tiny chef
-Something Special
-Carl the Collector
-Bing
-Tweenies
-Pupstruction
-Special Agent Oso
-Peep and the Big Wide World
-Babar
-The Clangers|clangers
-Madeline
-Jay Jay the Jet Plane|jay jay
+Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
+Trash Truck
+Pocoyo
+Ni Hao, Kai-Lan|ni hao kai lan
+Blaze and the Monster Machines|blaze
+Odd Squad
+Ben & Holly's Little Kingdom|ben and holly
+Lazy Town|lazytown
+The Magic School Bus|magic school bus
 Puppy Dog Pals
-The Cat in the Hat Knows a Lot About That!|cat in the hat knows a lot about that
-Boohbah
-The Busy World of Richard Scarry|busy world of richard scarry|busytown mysteries
+Vampirina
+Veggie Tales|veggietales
+Pinkfong
+Special Agent Oso
+Hey Duggee
+SuperKitties|superkitties
+Shining Time Station
+Fireman Sam
+Pingu
+Postman Pat
 Mickey and the Roadster Racers
-Mickey Mouse Mixed-Up Adventures
-Minnie's Bow-Toons|minnies bow toons
-Timmy Time
-Molly of Denali
-Work It Out Wombats!|work it out wombats
-Angelina Ballerina
-The Berenstain Bears|berenstain bears
-Chuggington
-Rosie's Rules|rosies rules
-Baby Shark's Big Show!|baby sharks big show|baby shark
-Booba
-PB&J Otter|pb and j otter
-Higglytown Heroes
-Mickey Mouse Funhouse
-Rosie and Jim
-The Electric Company|electric company
-Miss Spider's Sunny Patch Friends|miss spider
-Bagpuss
-Charlie and Lola
-Twirlywoos
-Shimmer and Shine
-LeapFrog|leapfrog letter factory
+Cyberchase
+Shaun the Sheep
+Little Bill
+Miffy
 Baby Einstein
-Baby Mozart
-Harold and the Purple Crayon
+Rubble & Crew|rubble and crew
 Kipper
-Bug Diaries
-JoJo's Circus|jojos circus
-Martha Speaks
-Pinwheel
-Mr Benn|mr. benn
-Lyla in the Loop
-Xavier Riddle and the Secret Museum|xavier riddle
-Play School
 Lamb Chop's Play-Along|lamb chop
-Dora and Friends: Into the City!|dora and friends
-Let's Go Luna!|lets go luna
-My Friends Tigger & Pooh|my friends tigger and pooh
-Nature Cat
-Kratts' Creatures|kratts creatures
+Shimmer and Shine
+Gullah Gullah Island
 Elmo's World|elmos world
-Oddbods
-Donkey Hodie
-Hi-5|hi 5
-Tayo the Little Bus|tayo
-The Fresh Beat Band|fresh beat band
-Chico Bon Bon
-Jakers! The Adventures of Piggley Winks|jakers
-Eureeka's Castle|eureekas castle
-Peg + Cat|peg and cat
-Fancy Nancy
-Mr. Dressup|mr dressup
-StoryBots|ask the storybots
-Elinor Wonders Why
-Maggie and the Ferocious Beast
-Stanley
-Trumpton
-Out of the Box
-Roary the Racing Car
-Jungle Junction
-Fifi and the Flowertots
-Pinky Dinky Doo
-Alma's Way|almas way
-Tugs
-WordWorld|wordworld
-The Doodlebops|doodlebops
+Balamory
+Molly of Denali
+Jay Jay the Jet Plane|jay jay
+Ariel
+Carl the Collector
+Muppet Babies
+The Cat in the Hat Knows a Lot About That!|cat in the hat knows a lot about that
+Fraggle Rock
+Work It Out Wombats!|work it out wombats
 Super Simple Songs
+Rosie's Rules|rosies rules
+Fancy Nancy
+Captain Kangaroo
+Winnie the Pooh|the new adventures of winnie the pooh
+Pinky Dinky Doo
+Bananas in Pyjamas|bananas in pajamas
+Angelina Ballerina
 Maisy
+StoryBots|ask the storybots
+Tayo the Little Bus|tayo
+Pupstruction
+The Tiny Chef Show|tiny chef
+PB&J Otter|pb and j otter
+Let's Go Luna!|lets go luna
+Nature Cat
+Donkey Hodie
+Higglytown Heroes
+Xavier Riddle and the Secret Museum|xavier riddle
+Lyla in the Loop
+Bing
 Alphablocks
-Fraggle Rock: Back to the Rock
+Tweenies
+Pete the Cat
+Elinor Wonders Why
+Mickey Mouse Funhouse
+Something Special
+Peg + Cat|peg and cat
+Sarah & Duck|sarah and duck
+JoJo's Circus|jojos circus
+T.O.T.S.|tots
+Baby Shark's Big Show!|baby sharks big show|baby shark
+Alma's Way|almas way
+Little Baby Bum
+Babar
+Timmy Time
+Madeline
+True and the Rainbow Kingdom
+My Friends Tigger & Pooh|my friends tigger and pooh
+WordWorld|wordworld
+Martha Speaks
+Tumble Leaf
+Eureeka's Castle|eureekas castle
+The Busy World of Richard Scarry|busy world of richard scarry|busytown mysteries
+Romper Room
+Stanley
+Word Party
+Out of the Box
+Charlie and Lola
+Pinkalicious & Peterrific|pinkalicious
+Chuggington
 Noddy|make way for noddy
 Theodore Tugboat
-Sarah & Duck|sarah and duck
-True and the Rainbow Kingdom
-Timothy Goes to School
-Sooty|the sooty show
-Camberwick Green
-Sheriff Callie's Wild West|sheriff callie
-Rupert
-Mira, Royal Detective|mira royal detective
-Peter Rabbit
-The Book of Pooh|book of pooh
-Imagination Movers
-The Hoobs|hoobs
-Miles from Tomorrowland
-The Koala Brothers|koala brothers
-Olivia
-ChuChu TV|chuchu tv
-Pinkalicious & Peterrific|pinkalicious
-Tots Tv|tots tv
-Dino Dana|dino dan
-T.O.T.S.|tots
-Andy Pandy
-4 Square
-George Shrinks
-Franny's Feet|frannys feet
-Ready Jet Go!|ready jet go
-Mike the Knight
-Dinotrux
-Today's Special|todays special
-The Upside Down Show|upside down show
-Sunny Bunnies
-Abby Hatcher
-Go Jetters
-Ridley Jones
-Allegra's Window|allegras window
-Jack's Big Music Show|jacks big music show
-Toopy and Binoo
-Little Baby Bum
-Paddington|the adventures of paddington
-Seven Little Monsters
-Santiago of the Seas
-Fimbles
-Kindergarten: The Musical
-Polka Dot Door
-It's a Big Big World|its a big big world
-Sharon, Lois & Bram's Elephant Show|the elephant show
-Bebefinn
-Dave and Ava
-Go, Dog. Go!|go dog go
-Wallykazam!|wallykazam
-Butterbean's Café|butterbeans cafe
-Tumble Leaf
-Brainy Baby
-Chip and Potato
-Waybuloo
-Poppy Cat
-Little Robots
-Super Monsters
-The Friendly Giant|friendly giant
-Sesame Street Mecha Builders|mecha builders
+Jungle Junction
+Play School
 Rusty Rivets
-Tickety Toc
-Morphle
-Corduroy
-Button Moon
-Nella the Princess Knight
+Ready Jet Go!|ready jet go
+The Electric Company|electric company
+Chico Bon Bon
+Boohbah
+Sheriff Callie's Wild West|sheriff callie
 Top Wing
-The Magic Garden|magic garden
-Esme & Roy|esme and roy
-Word Party
-If You Give a Mouse a Cookie
-Ada Twist, Scientist|ada twist scientist
-Elliot Moose
-Toot & Puddle|toot and puddle
-Ryan's Mystery Playdate|ryans mystery playdate
-Marvin the Tap-Dancing Horse
-Tilly and Friends
+Imagination Movers
+Hi-5|hi 5
+Bug Diaries
+Mira, Royal Detective|mira royal detective
+Chip and Potato
+Miles from Tomorrowland
+Kiri and Lou
+Sesame Street Mecha Builders|mecha builders
+Pinwheel
+Allegra's Window|allegras window
+Brum
+Mickey Mouse Mixed-Up Adventures
+Booba
+Minnie's Bow-Toons|minnies bow toons
 Mighty Express
 Stinky & Dirty|stinky and dirty
-Jojo & Gran Gran|jojo and gran gran
-Splash and Bubbles
-Engie Benjy
-Zingzillas
-Lunar Jim
-The Not-Too-Late Show with Elmo
-Guess with Jess
+Rainbow
+Roary the Racing Car
+Peep and the Big Wide World
 Cory Carson|go go cory carson
-Big Bag
-Raa Raa the Noisy Lion
-Wibbly Pig
+The Berenstain Bears|berenstain bears
 Llama Llama
-Mother Goose Club
-Zack & Quack|zack and quack
-Bill and Ben|the flower pot men
-Under the Umbrella Tree
-Creative Galaxy
-Show Me Show Me
+Kratts' Creatures|kratts creatures
+Mr. Dressup|mr dressup
+Abby Hatcher
+Rupert
+LeapFrog|leapfrog letter factory
+Baby Mozart
+Dora and Friends: Into the City!|dora and friends
+Splash and Bubbles
+Peter Rabbit
+The Fresh Beat Band|fresh beat band
+Ridley Jones
+Kindergarten: The Musical
+The Clangers|clangers
+Fraggle Rock: Back to the Rock
+Santiago of the Seas
+Miss Spider's Sunny Patch Friends|miss spider
+Oddbods
+Butterbean's Café|butterbeans cafe
+The Doodlebops|doodlebops
+Dino Dana|dino dan
+Go, Dog. Go!|go dog go
+Rosie and Jim
+Harold and the Purple Crayon
+Sagwa|sagwa, the chinese siamese cat
+Twirlywoos
+Nella the Princess Knight
+Dinotrux
+Super Monsters
+Bagpuss
+Paddington|the adventures of paddington
+Jakers! The Adventures of Piggley Winks|jakers
+Ada Twist, Scientist|ada twist scientist
+Today's Special|todays special
+Mr Benn|mr. benn
+Olivia
+4 Square
+Maggie and the Ferocious Beast
+The Upside Down Show|upside down show
+Mike the Knight
+Toopy and Binoo
+Sharon, Lois & Bram's Elephant Show|the elephant show
+ChuChu TV|chuchu tv
+Polka Dot Door
+Timothy Goes to School
+The Book of Pooh|book of pooh
+Bebefinn
+Dave and Ava
+Jack's Big Music Show|jacks big music show
+Sunny Bunnies
+If You Give a Mouse a Cookie
+Esme & Roy|esme and roy
+Brainy Baby
+Trumpton
+The Friendly Giant|friendly giant
+Motown Magic
+Lunar Jim
+Guess with Jess
+The Magic Garden|magic garden
+The Koala Brothers|koala brothers
+Franny's Feet|frannys feet
 Giggle and Hoot
+George Shrinks
+Fifi and the Flowertots
+Wallykazam!|wallykazam
+Tugs
+The Not-Too-Late Show with Elmo
+Camberwick Green
+The Hoobs|hoobs
+Tickety Toc
+Creative Galaxy
+Sooty|the sooty show
+Tots Tv|tots tv
+Seven Little Monsters
+Morphle
+It's a Big Big World|its a big big world
+Tilly and Friends
+Wishenpoof!|wishenpoof
+Andy Pandy
+Ryan's Mystery Playdate|ryans mystery playdate
+Big Bag
+Under the Umbrella Tree
 Fred Penner's Place|fred penners place
 Sesame Park
-Kangaroo Beach
-Wishenpoof!|wishenpoof
-Ginger & the Vegesaurs|vegesaurs
-Supertato
-Motown Magic
+Fimbles
+Corduroy
+Poppy Cat
+Zack & Quack|zack and quack
+Waybuloo
+Go Jetters
+Elliot Moose
+Mother Goose Club
+Marvin the Tap-Dancing Horse
+Toot & Puddle|toot and puddle
+Button Moon
+Little Robots
 Little Angel
-Sagwa|sagwa, the chinese siamese cat
+Wibbly Pig
+Raa Raa the Noisy Lion
+Engie Benjy
+Jojo & Gran Gran|jojo and gran gran
+Zingzillas
+Bill and Ben|the flower pot men
+Supertato
+Show Me Show Me
+Kangaroo Beach
+Ginger & the Vegesaurs|vegesaurs
 """, ['Name a TV show for toddlers and preschoolers'], TV_)
 simple('sportsmovie', """
-F1|f1 the movie
 Rocky
-Cars
-Dangal
-Moneyball
-Ford v Ferrari|ford vs ferrari
-Million Dollar Baby
-Challengers
-Point Break
-A League of Their Own|league of their own
 Remember the Titans
-Creed
-The Smashing Machine|smashing machine
-Creed III|creed 3
-The Blind Side|blind side
-Jerry Maguire
-The Iron Claw|iron claw
-Field of Dreams
 The Sandlot|sandlot
-Happy Gilmore 2
-Rocky Balboa
-Karate Kid: Legends|karate kid legends
-Ferrari
-Rocky IV|rocky 4
-Air
-Days of Thunder
+Moneyball
+Field of Dreams
+The Blind Side|blind side
+Creed
+A League of Their Own|league of their own
 Space Jam
-Raging Bull
-Creed II|creed 2
-Speed Racer
-Rush
-Unstoppable
+Jerry Maguire
 Rocky III|rocky 3
-Warrior
-Chariots of Fire
+Million Dollar Baby
 Rocky II|rocky 2
-Ace Ventura: Pet Detective|ace ventura
-Radio
-Gran Turismo
-Lords of Dogtown
-Rocky V|rocky 5
-Bring It On
-Bend It Like Beckham
 Rudy
+Raging Bull
 Friday Night Lights
-Talladega Nights|talladega nights: the ballad of ricky bobby
-Unbroken
-Lagaan
-I, Tonya|i tonya
-King Richard
-The Basketball Diaries|basketball diaries
-Nacho Libre
-Space Jam: A New Legacy|space jam 2
-Seabiscuit
+Ford v Ferrari|ford vs ferrari
 The Karate Kid|karate kid
-Sultan
-The Fighter|fighter
-Dodgeball|dodgeball: a true underdog story
-We Are Marshall
+Talladega Nights|talladega nights: the ballad of ricky bobby
 Caddyshack
-The Color of Money|color of money
-Major League
-She's the Man|shes the man
-The Bad News Bears|bad news bears
-The Longest Yard|longest yard
-Draft Day
-Cinderella Man
+Chariots of Fire
 Happy Gilmore
-83
-Southpaw
-Finding Forrester
-Real Steel
-The Wrestler|wrestler
-Rookie of the Year
-Ali
-Champion
-Surf's Up|surfs up
-Bloodsport
+Air
+Major League
+Warrior
+Dodgeball|dodgeball: a true underdog story
+Days of Thunder
+The Longest Yard|longest yard
+Rush
+We Are Marshall
 Cool Runnings
-The Waterboy|waterboy
-42
-Coach Carter
-Varsity Blues
-The Boys in the Boat|boys in the boat
-Green Street Hooligans|green street
-The Rookie|rookie
 The Mighty Ducks|mighty ducks
-Trouble with the Curve
-Mid90s|mid 90s
+Seabiscuit
+Bend It Like Beckham
+I, Tonya|i tonya
+The Waterboy|waterboy
+Coach Carter
+The Fighter|fighter
+Rookie of the Year
+King Richard
+Challengers
+Creed III|creed 3
+Cinderella Man
+Rocky Balboa
+Southpaw
+Varsity Blues
+The Rookie|rookie
+The Iron Claw|iron claw
+Ali
+Radio
 Invincible
-Shaolin Soccer
-The Harder They Fall|harder they fall
-Foxcatcher
-M.S. Dhoni: The Untold Story|ms dhoni
-The Natural|natural
-Fighting with My Family
-Bhaag Milkha Bhaag
-Invictus
-Air Bud
-Pawn Sacrifice
-Hustle
-Vision Quest
-Next Goal Wins
-The Legend of Bagger Vance|legend of bagger vance
-Angels in the Outfield
-The Game Plan|game plan
-The Replacements|replacements
+Karate Kid: Legends|karate kid legends
 Any Given Sunday
-Everybody Wants Some!!|everybody wants some
-Teen Wolf
-The Peanut Butter Falcon|peanut butter falcon
-Battle of the Sexes
-Slap Shot
-McFarland, USA|mcfarland usa|mcfarland
-The Hurricane|hurricane
-The Hustler|hustler
-Concussion
-The Karate Kid Part III
-Pride
-Breaking Away
-Victory|escape to victory
-Hardball
-Bull Durham
-Chak De! India|chak de india
-The Karate Kid Part II|karate kid 2
-Goal!|goal|goal! the dream begins
-The Longest Yard 1974|the longest yard (1974)
-Over the Top
-All the Right Moves
-Fever Pitch
-Kingpin
-He Got Game
-Herbie: Fully Loaded|herbie fully loaded
+Rocky V|rocky 5
+Draft Day
+Angels in the Outfield
+The Replacements|replacements
 Hoosiers
-Greater
-Kickboxer
-Hidalgo
+42
+Bull Durham
+The Bad News Bears|bad news bears
 Miracle
-Young Woman and the Sea
+Happy Gilmore 2
+The Natural|natural
+Hustle
+Real Steel
+He Got Game
+Air Bud
+Trouble with the Curve
 Love & Basketball|love and basketball
-Soul Surfer
-80 for Brady|eighty for brady
-The Greatest Game Ever Played|greatest game ever played
+Concussion
+Space Jam: A New Legacy|space jam 2
+The Basketball Diaries|basketball diaries
+Cars
+The Game Plan|game plan
+Slap Shot
 Blades of Glory
-Never Back Down
-Heaven Can Wait
-D2: The Mighty Ducks|d2
-Driven
-Searching for Bobby Fischer
-Brian's Song|brians song
-Like Mike
-For Love of the Game
-Lucas
-Fat City
-Home Team
-Goon
-American Underdog
-Gridiron Gang
-Million Dollar Arm
-Stick It
-The Fan|fan
-The Next Karate Kid
-Secretariat
-Hoop Dreams
-Race
 Little Giants
-Ice Princess
-Glory Road
-Youngblood
-Queen of Katwe
-The Benchwarmers|benchwarmers
-Nyad
-Mean Machine
-The Cutting Edge|cutting edge
-Rollerball
-The Black Stallion|black stallion
-BASEketball|baseketball
-Balls of Fury
-Eight Men Out
-Little Big League
+Foxcatcher
+McFarland, USA|mcfarland usa|mcfarland
+Hardball
+Hoop Dreams
+Secretariat
+Vision Quest
+Finding Forrester
+Rocky IV|rocky 4
+Ace Ventura: Pet Detective|ace ventura
+Fighting with My Family
+The Hurricane|hurricane
+F1|f1 the movie
+For Love of the Game
+Creed II|creed 2
+D2: The Mighty Ducks|d2
+Brian's Song|brians song
 White Men Can't Jump|white men cant jump
-Undisputed
-Eddie the Eagle
-Number One
-Wimbledon
-The Damned United|damned united
-Safety
-D3: The Mighty Ducks|d3
-Here Comes the Boom
-National Velvet
-Tin Cup
-Kicking & Screaming|kicking and screaming
-The Big Green|big green
-The Way Back|way back
-Shooting Stars
-Major League II|major league 2
-Dreamer
-Whip It
-Semi-Pro|semi pro
-Grand Prix
-Rez Ball
+Greater
+Like Mike
+The Karate Kid Part II|karate kid 2
+The Karate Kid Part III
+Unbroken
+Glory Road
+Over the Top
+Goon
+Ferrari
 Blue Chips
-Sudden Death
-Blue Crush
+Tin Cup
+Everybody Wants Some!!|everybody wants some
+Eight Men Out
+Speed Racer
+Nacho Libre
+Gridiron Gang
+Never Back Down
+Point Break
+Kicking & Screaming|kicking and screaming
+Teen Wolf
+Kickboxer
+Million Dollar Arm
+The Cutting Edge|cutting edge
+Semi-Pro|semi pro
+Gran Turismo
+The Benchwarmers|benchwarmers
+Fever Pitch
+The Longest Yard 1974|the longest yard (1974)
+The Wrestler|wrestler
+The Big Green|big green
+Bloodsport
+The Next Karate Kid
+The Program|program
+Lords of Dogtown
+All the Right Moves
+The Way Back|way back
+Eddie the Eagle
 Facing the Giants
-Champions
-The Bronze|bronze
+Dangal
+Mystery, Alaska|mystery alaska
+Little Big League
+The Legend of Bagger Vance|legend of bagger vance
+Ladybugs
+Necessary Roughness
+Heaven Can Wait
+Lucas
+Bring It On
+80 for Brady|eighty for brady
+Major League II|major league 2
+Battle of the Sexes
+Surf's Up|surfs up
+She's the Man|shes the man
+Kingpin
+Best of the Best
+American Underdog
+Ready to Rumble
+Lagaan
+The Smashing Machine|smashing machine
+Mid90s|mid 90s
+The Greatest Game Ever Played|greatest game ever played
+Herbie: Fully Loaded|herbie fully loaded
+Bleed for This
 Above the Rim
-The Freshman|freshman
+Youngblood
+Ice Princess
+Green Street Hooligans|green street
+Race
+Breaking Away
+Sultan
+Shaolin Soccer
+No Holds Barred
+The Babe|babe
+The Color of Money|color of money
+Driven
+Unstoppable
+Summer Catch
+Safety
+Hidalgo
+83
+Caddyshack II
+The Express|express
+D3: The Mighty Ducks|d3
+Next Goal Wins
+Juwanna Mann
+The Boys in the Boat|boys in the boat
+61*|61
 Leatherheads
 When the Game Stands Tall
-Goon: Last of the Enforcers
-The Program|program
-Best of the Best
-Ready to Rumble
-Players
-Brink!|brink
-Air Bud: Golden Receiver|air bud golden receiver
-Mystery, Alaska|mystery alaska
-The Boxer|boxer
-The Hill|hill
-The Long Game|long game
-Airborne
-Juwanna Mann
-Grind
-Wildcats
-Chasing Mavericks
-Ladybugs
-The Champ|champ
-Summer Catch
-The Swimmers|swimmers
-Johnny Tsunami
-The Babe|babe
-Dogtown and Z-Boys|dogtown and z boys
-Caddyshack II
-The Endless Summer|endless summer
-No Holds Barred
-Gleaming the Cube
-The Flying Scotsman|flying scotsman
 The Perfect Game
-Necessary Roughness
-Big George Foreman
-The Best of Times|best of times
+The Freshman|freshman
+Mr. Baseball|mr baseball
+The Pride of the Yankees|pride of the yankees
+Invictus
+Victory|escape to victory
+Soul Surfer
+Sudden Death
+Wildcats
+Goal!|goal|goal! the dream begins
+M.S. Dhoni: The Untold Story|ms dhoni
+Air Bud: Golden Receiver|air bud golden receiver
+Wimbledon
 The 6th Man|sixth man
-Johnny Be Good
-Le Mans
-Rad
+Goon: Last of the Enforcers
+Bhaag Milkha Bhaag
 Uncle Drew
 High Flying Bird
-Bleed for This
-61*|61
-Mr. Baseball|mr baseball
-Downhill Racer
-North Dallas Forty
-Peaceful Warrior
-Double Teamed
-The Pride of the Yankees|pride of the yankees
-Out Cold
-Prefontaine
-Eddie
-The Beautiful Game|beautiful game
-Girlfight
-Somebody Up There Likes Me
-Bruised
-Senna
-Without Limits
-When We Were Kings
 Bang the Drum Slowly
-Brittany Runs a Marathon
-Jungleland
-The Loneliness of the Long Distance Runner
+Pawn Sacrifice
+Eddie
+The Black Stallion|black stallion
+Johnny Be Good
+The Best of Times|best of times
+Pride
+Grand Prix
+North Dallas Forty
+The Peanut Butter Falcon|peanut butter falcon
+The Hustler|hustler
+Chak De! India|chak de india
+National Velvet
+Dreamer
+The Long Game|long game
+The Scout|scout
+Cobb
+Stick It
+Downhill Racer
+Win Win
+Mean Machine
+Champion
+Celtic Pride
+Blue Crush
+Prefontaine
 Brian Banks
+BASEketball|baseketball
+Balls of Fury
+The Damned United|damned united
+Without Limits
+Thunderstruck
+Searching for Bobby Fischer
+Woodlawn
+Sugar
+Miracle in Lane 2
+The Harder They Fall|harder they fall
+Rollerball
+Le Mans
+Nyad
+Knute Rockne, All American|knute rockne all american
+The Air Up There|air up there
+The Fish That Saved Pittsburgh
+Brittany Runs a Marathon
+Young Woman and the Sea
+Brink!|brink
+Chasing Mavericks
+The Loneliness of the Long Distance Runner
+Semi-Tough|semi tough
+Fat City
+Grind
+Queen of Katwe
+Senna
+Cornbread, Earl and Me|cornbread earl and me
+The Flying Scotsman|flying scotsman
+Whip It
+Airborne
+Inside Moves
+Sunset Park
+Dogtown and Z-Boys|dogtown and z boys
+The Endless Summer|endless summer
+Rad
+One on One
+The Bronze|bronze
+Johnny Tsunami
 The Love Bug|love bug
-American Flyers
-Stroker Ace
-Six Pack
-The Fire Inside|fire inside
-The Underdoggs|underdoggs
-The Express|express
-Oxford Blues
-Thrashin'|thrashin
+Gleaming the Cube
 7 Days in Hell
 Borg vs McEnroe|borg vs. mcenroe
-The Great White Hype|great white hype
-Mary Kom
-Stealing Home
-Hands of Stone
-Rise
-Greased Lightning
-Woodlawn
-Motocrossed
-Knute Rockne, All American|knute rockne all american
-Bmx Bandits
-Quicksilver
-Damn Yankees
-The Comebacks|comebacks
-Celtic Pride
-The Scout|scout
-Thunderstruck
-Diggstown
-Semi-Tough|semi tough
-Eddie's Million Dollar Cook-Off|eddies million dollar cook off
 Personal Best
-The Phantom of the Open|phantom of the open
-Hot Dog... The Movie|hot dog the movie
-Cobb
-Pelé: Birth of a Legend|pele birth of a legend
-Ed
-Let It Ride
-Cloud 9
-The Fish That Saved Pittsburgh
-Poolhall Junkies
-The Air Up There|air up there
-Go Figure
-The Last American Hero|last american hero
-Seven Days in Utopia
-Play It to the Bone
-Cornbread, Earl and Me|cornbread earl and me
-Right on Track
-Sugar
-Win Win
-Inside Moves
-Full-Court Miracle|full court miracle
-MVP: Most Valuable Primate|most valuable primate
 Horse Feathers
+Undisputed
+Stroker Ace
+Six Pack
+Home Team
 My All American
-Miracle in Lane 2
-The Bingo Long Traveling All-stars & Motor Kings|bingo long
-Gus
-One on One
-The Slugger's Wife|sluggers wife
-Heart Like a Wheel
-Forever Strong
-Sunset Park
-Ski School
-North Shore
-Unnecessary Roughness
-The Game of Their Lives|game of their lives
-Aspen Extreme
-American Anthem
-Tommy's Honour|tommys honour
-The Set-Up|set up
-Body and Soul
-Going to the Mat
-Resurrecting the Champ
-Kansas City Bomber
-The Battered Bastards of Baseball|battered bastards of baseball
-Pat and Mike
-Gracie
-The World's Greatest Athlete|worlds greatest athlete
-Requiem for a Heavyweight
-Winning
-The Stratton Story|stratton story
-Ski Patrol
-Tiger Town
-Golden Boy
-Fear Strikes Out
-Against the Ropes
+American Flyers
+The Phantom of the Open|phantom of the open
 Fast Break
-Jim Thorpe – All-American|jim thorpe all american
-The Jackie Robinson Story|jackie robinson story
-Paper Lion
-Amazing Grace and Chuck
-Take Me Out to the Ball Game
-Phar Lap
-The Garbage Picking Field Goal Kicking Philadelphia Phenomenon
-Kid Galahad
-The Mighty Macs|mighty macs
-Gentleman Jim
-Swimming Upstream
-Tough Enough
-Riding Giants
+Greased Lightning
+Here Comes the Boom
+The Swimmers|swimmers
+Out Cold
+Seven Days in Utopia
+Shooting Stars
+The Boxer|boxer
+Quicksilver
+Peaceful Warrior
+Thrashin'|thrashin
+Bmx Bandits
+Rez Ball
+The Last American Hero|last american hero
+Let It Ride
+Champions
+Tommy's Honour|tommys honour
+The Fan|fan
+The Champ|champ
+Number One
+Heart Like a Wheel
+Hot Dog... The Movie|hot dog the movie
 Running Brave
-Long Gone
+Big George Foreman
+Oxford Blues
+Winning
+Pelé: Birth of a Legend|pele birth of a legend
+North Shore
+Girlfight
+Somebody Up There Likes Me
+Mary Kom
+Players
+Bruised
+When We Were Kings
+The Beautiful Game|beautiful game
+Ski School
+Double Teamed
+Hands of Stone
+Aspen Extreme
+Phar Lap
+Jungleland
+The Great White Hype|great white hype
+The Fire Inside|fire inside
 50 to 1
+The Game of Their Lives|game of their lives
+The Hill|hill
+Diggstown
+Ski Patrol
+Poolhall Junkies
+American Anthem
+Riding Giants
+Forever Strong
+Gracie
+The Underdoggs|underdoggs
+Play It to the Bone
+Kansas City Bomber
+Motocrossed
+Rise
+Unnecessary Roughness
+The Comebacks|comebacks
+Eddie's Million Dollar Cook-Off|eddies million dollar cook off
+Damn Yankees
+Resurrecting the Champ
 Full Out
-City for Conquest
+Cloud 9
+Go Figure
+Swimming Upstream
+Ed
+Right on Track
+Body and Soul
+Full-Court Miracle|full court miracle
+Stealing Home
+Unholy Rollers
+Requiem for a Heavyweight
+Against the Ropes
+MVP: Most Valuable Primate|most valuable primate
+Gus
+Tough Enough
+Going to the Mat
+Gentleman Jim
+The Bingo Long Traveling All-stars & Motor Kings|bingo long
+The World's Greatest Athlete|worlds greatest athlete
+The Mighty Macs|mighty macs
+The Slugger's Wife|sluggers wife
+The Set-Up|set up
+Pat and Mike
+The Stratton Story|stratton story
+The Garbage Picking Field Goal Kicking Philadelphia Phenomenon
+Fear Strikes Out
+The Jackie Robinson Story|jackie robinson story
+Jim Thorpe – All-American|jim thorpe all american
+Take Me Out to the Ball Game
+Golden Boy
+Believe in Me
+Tiger Town
+Paper Lion
+The Battered Bastards of Baseball|battered bastards of baseball
 It Happens Every Spring
+Kid Galahad
+Amazing Grace and Chuck
+The Kid from Left Field
+City for Conquest
+Long Gone
 Talent for the Game
-The Phenom|phenom
-Home Run
 Blue Skies Again
 Chasing Dreams
-Unholy Rollers
-The Kid from Left Field
-Believe in Me
-The Winning Season|winning season
+The Phenom|phenom
+Home Run
 Pastime
+The Winning Season|winning season
 """, ['Name a sports movie'], TV_)
 simple('disneyride', """
 Space Mountain

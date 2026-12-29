@@ -695,634 +695,634 @@ East 17
 2gether
 """, ['Name a boy band or girl group (any era)'], MUS)
 simple('coach', """
-José Mourinho|mourinho|jose mourinho
-Pep Guardiola|guardiola|pep
-Enzo Maresca|maresca
-Ted Lasso
-Xabi Alonso
-Diego Maradona
-Wayne Rooney
-Thierry Henry
-Zinedine Zidane|zidane
-Sir Alex Ferguson|alex ferguson|ferguson
-Mauricio Pochettino|pochettino
-Mikel Arteta|arteta
-Roberto De Zerbi|de zerbi
-Frank Lampard|lampard
 Bill Belichick|belichick
 Deion Sanders|coach prime|deion
+Phil Jackson
+Mike Tomlin|tomlin
+Nick Saban|saban
+John Madden|madden
+Steve Kerr|kerr
+Jim Harbaugh|harbaugh
+John Harbaugh
+Pep Guardiola|guardiola|pep
+José Mourinho|mourinho|jose mourinho
+Pat Riley|riley
+Sir Alex Ferguson|alex ferguson|ferguson
+Andy Reid|reid
 Jürgen Klopp|klopp|jurgen klopp
 Carlo Ancelotti|ancelotti
-Johan Cruyff|cruyff
-Luis Enrique
-Unai Emery|emery
-Steven Gerrard|gerrard
-Phil Jackson
-Xavi
-Lane Kiffin|kiffin
-Mike McCarthy
-Mike Tomlin|tomlin
-Kenny Dalglish|dalglish
-David Moyes|moyes
-Antonio Conte|conte
-Mike Vrabel|vrabel
-Patrick Vieira
-Hansi Flick|flick
-Diego Simeone|simeone
-Bill Russell
-Ruben Amorim|rúben amorim|amorim
-Arsène Wenger|wenger|arsene wenger
-John Madden|madden
-Arne Slot|slot
-Jim Harbaugh|harbaugh
-Brian Clough|clough
-Steve Kerr|kerr
-Jason Kidd
-Nick Saban|saban
-Franz Beckenbauer|beckenbauer
-John Harbaugh
-Thomas Tuchel|tuchel
-Curt Cignetti|cignetti
-Vincent Kompany|kompany
-Kevin Keegan|keegan
-Sean McDermott|mcdermott
-Rafa Benitez|rafael benítez|benitez
-Matt LaFleur|lafleur
-Doc Rivers
-Ed Orgeron|coach o|orgeron
-Pat Riley|riley
-Roberto Mancini|mancini
-Erik ten Hag|ten hag
-Ange Postecoglou|postecoglou|big ange
-Jon Gruden|gruden
-Frank Rijkaard|rijkaard
-Robert Saleh|saleh
-Eddie Howe
-JJ Redick|redick
-Yogi Berra|yogi
-Phil Neville
-Ole Gunnar Solskjaer|solskjær|solskjaer
 Pete Carroll|carroll
-Louis van Gaal|van gaal
-Didier Deschamps|deschamps
-Sean Payton|payton
-Joe Paterno|paterno|joepa
-Boris Becker|becker
-Brian Kelly
-Bobby Robson|robson
-Javier Mascherano|mascherano
-Andy Reid|reid
-Julian Nagelsmann|nagelsmann
 Gregg Popovich|popovich|pop
-Bill Parcells|parcells
 Sean McVay|mcvay
-Massimiliano Allegri|max allegri|allegri
+Doc Rivers
+Sean Payton|payton
+Bill Parcells|parcells
+Lane Kiffin|kiffin
 Kyle Shanahan|shanahan
-Dave Roberts
-Brendan Rodgers|rodgers
-Kevin Stefanski|stefanski
-Roberto Martinez
-Ime Udoka|udoka
-Gary Kubiak|kubiak
-Harry Redknapp|redknapp
-Joe Torre|torre
-Terry Francona|francona|tito
-Lionel Scaloni|scaloni
-Jimmy Johnson
-Ronald Koeman|koeman
-Erik Spoelstra|spoelstra|spo
-Billy Donovan
 Urban Meyer
-Bobby Petrino|petrino
-Chip Kelly|kelly
-Mike Ditka|ditka
-Jurgen Klinsmann|jürgen klinsmann|klinsmann
-Aaron Boone|boone
-Nick Nurse|nurse
-Geno Auriemma|geno|auriemma
-Mike Brown
-Matt Busby|busby
-Kyle Whittingham|whittingham
-Claudio Ranieri|ranieri
-Sam Allardyce|big sam|allardyce
-Ralf Rangnick|rangnick
-Dan Campbell
 Vince Lombardi|lombardi
-Luciano Spalletti|spalletti
-Chauncey Billups
-Steve Spurrier|spurrier
-Craig Counsell|counsell
-Simone Inzaghi|inzaghi
+Jimmy Johnson
+Geno Auriemma|geno|auriemma
+Mike Ditka|ditka
+Mike McCarthy
+Curt Cignetti|cignetti
+Mike Vrabel|vrabel
+Joe Paterno|paterno|joepa
+Ed Orgeron|coach o|orgeron
+Dave Roberts
+Joe Torre|torre
 Bear Bryant|paul bryant|bryant
-Richard Williams|king richard
-Roy Hodgson|hodgson
-Mike Malone|michael malone|malone
-Kevin O'Connell|kevin oconnell
-Gareth Southgate|southgate
-Joe Mazzulla|mazzulla
-Lincoln Riley
-Bill Shankly|shankly
-Bill Cowher|cowher
-Dusty Baker
-Jeff Fisher|fisher
-Don Cherry|cherry|grapes
-James Naismith|naismith
-Mr. Miyagi|miyagi
-Gian Piero Gasperini|gasperini
-James Franklin|franklin
-Sean Dyche|dyche
-Cus D'Amato|cus damato
-Lou Holtz|holtz
-Alex Cora|cora
-Maurizio Sarri|sarri
-Adam Gase|gase
-Marcelo Bielsa|bielsa|el loco
-Billy Martin
-Kirby Smart
+Zinedine Zidane|zidane
+Mauricio Pochettino|pochettino
+Erik Spoelstra|spoelstra|spo
+Dan Campbell
+Terry Francona|francona|tito
+Jon Gruden|gruden
+Brian Kelly
 Joe Gibbs|gibbs
-Vicente del Bosque|del bosque
-Fabio Capello|capello
-Mike Shanahan
-Marv Levy|levy
-Ivan Lendl|lendl
-Joe Girardi|girardi
-Frank Reich|reich
-Steve Sarkisian|sarkisian|sark
-Tom Osborne
-Sven-Goran Eriksson|sven göran eriksson|eriksson
-Ryan Day
-Dan Lanning|lanning
-Laurent Blanc|blanc
-DeMeco Ryans|ryans
-Tom Landry|landry
-Ernesto Valverde|valverde
-Don Nelson
-Tony La Russa|la russa|larussa
-Rick Pitino|pitino
-Tyronn Lue|ty lue|lue
-Kalen DeBoer|deboer
-Jack Charlton
-Marcus Freeman
-Luke Walton
-Dawn Staley|staley
-Dan Mullen|mullen
-Tony Dungy|dungy
-Jim Tressel|tressel
-Dick Vermeil|vermeil
-John Calipari|calipari
-Glenn Hoddle|hoddle
-Nick Sirianni|sirianni
-Mike D'Antoni|dantoni
+Matt LaFleur|lafleur
+Kirby Smart
+Aaron Boone|boone
+Diego Simeone|simeone
+Arsène Wenger|wenger|arsene wenger
 Mike Krzyzewski (Coach K)|coach k|krzyzewski|mike krzyzewski
-Knute Rockne|rockne
-George Graham
-Tommy Lasorda|lasorda
-Marty Schottenheimer|schottenheimer
-Rick Carlisle|carlisle
-Lou Piniella|piniella|sweet lou
-Dan Quinn
-Barry Switzer|switzer
-Mario Cristobal|cristobal
-Brian Daboll|daboll
-Toni Nadal|uncle toni
-Mike Babcock|babcock
-Bobby Bowden|bowden
-Red Auerbach|auerbach
-Josh McDaniels|mcdaniels
-Don Shula|shula
+Dusty Baker
+Tom Landry|landry
+Steve Spurrier|spurrier
+Dawn Staley|staley
+Tony Dungy|dungy
+Rick Pitino|pitino
+Lincoln Riley
+Sean McDermott|mcdermott
+Lou Holtz|holtz
 Dabo Swinney|dabo
-Will Muschamp|muschamp
-Bob Knight|bobby knight|knight
-Bill Bowerman|bowerman
+John Calipari|calipari
+Tony La Russa|la russa|larussa
+Billy Donovan
 Pat Summitt|summitt
-Billy Napier|napier
-Gary Patterson
-Taylor Jenkins
-Byron Scott
-Bruce Bochy|bochy
+Don Shula|shula
+Bill Cowher|cowher
+Robert Saleh|saleh
+Tom Osborne
+Tommy Lasorda|lasorda
+Ryan Day
+Mike Shanahan
+Steve Sarkisian|sarkisian|sark
+Bob Knight|bobby knight|knight
+Red Auerbach|auerbach
+John Wooden|wooden
+Marv Levy|levy
+Joe Mazzulla|mazzulla
+Kevin Stefanski|stefanski
+Marcus Freeman
+Knute Rockne|rockne
+Kalen DeBoer|deboer
+Bill Walsh|walsh
 Bobby Cox
-Zac Taylor
-Bob Paisley|paisley
-Pat Fitzgerald
+Jim Tressel|tressel
+Bobby Bowden|bowden
+Barry Switzer|switzer
+Bruce Bochy|bochy
+Gary Kubiak|kubiak
+Billy Martin
+Dick Vermeil|vermeil
 Scotty Bowman|bowman
 Herb Brooks
-Arrigo Sacchi|sacchi
-Goran Ivanisevic|ivanišević|ivanisevic
-Hugh Freeze|freeze
-Mark Jackson
-Terry Venables|venables
-Mike Leach|leach
-George Halas|halas
-Dusty May
-Juwan Howard
-John Wooden|wooden
-Todd Bowles|bowles
-Rich Rodriguez|rich rod|rodriguez
-Rod Brind'Amour|rod brindamour
-Jupp Heynckes|heynckes
-Art Briles|briles
-Larry Brown
-Bill Walsh|walsh
-A.J. Hinch|aj hinch|hinch
-Herman Boone
-Lenny Wilkens|wilkens
-Gordon Bombay|coach bombay
-Gregg Berhalter|berhalter
+Don Nelson
+Cus D'Amato|cus damato
 Dan Hurley|hurley
-Mark Richt|richt
-Guus Hiddink|hiddink
-Bill O'Brien|bill obrien
-Gus Malzahn|malzahn
-Wilfried Nancy
-Luiz Felipe Scolari|scolari|felipao
-Connie Mack
-Tony Pulis|pulis
-Joachim Low|löw|joachim loew|low
-Rinus Michels|michels
-Marcello Lippi|lippi
-Patrick Mouratoglou|mouratoglou
-Don Revie|revie
-Mike Holmgren|holmgren
-John Tortorella|tortorella|torts
-Jimbo Fisher|jimbo
-Luis Aragones|aragonés
+Tyronn Lue|ty lue|lue
+Nick Sirianni|sirianni
+Bill Russell
+Kevin O'Connell|kevin oconnell
+Jeff Fisher|fisher
+Chip Kelly|kelly
+Mike D'Antoni|dantoni
+Dan Quinn
+Mike Leach|leach
 Joe Maddon|maddon
-Paul Brown
-Derek Dooley
-Steve McClaren|mcclaren
+Kim Mulkey|mulkey
+George Halas|halas
+Mike Babcock|babcock
+DeMeco Ryans|ryans
+Bobby Petrino|petrino
+Frank Reich|reich
+Jason Kidd
+Adam Gase|gase
+Kyle Whittingham|whittingham
+Mark Jackson
+Marty Schottenheimer|schottenheimer
 Mack Brown
-Giovanni Trapattoni|trapattoni
-Cael Sanderson|sanderson
+Larry Brown
+Ime Udoka|udoka
+Jim Valvano|jimmy v|valvano
+James Franklin|franklin
+Mike Holmgren|holmgren
+Brian Daboll|daboll
+Paul Brown
+JJ Redick|redick
+Nick Nurse|nurse
 Rex Ryan
 Bruce Arians|arians
+Dan Lanning|lanning
+Zac Taylor
+Connie Mack
 Ron Rivera|rivera
-Quin Snyder
-Doug Collins
-Ara Parseghian|parseghian
-Kirk Ferentz|ferentz
-Dick Advocaat|advocaat
-Mike Gundy|gundy
-Kim Mulkey|mulkey
-Helenio Herrera|herrera
-Julen Lopetegui|lopetegui
-Floyd Mayweather Sr.|floyd mayweather sr
-Ken Carter|coach carter
-Mario Zagallo|zagallo
-Matt Patricia|patricia
-Jim Leyland|leyland
-Tata Martino|gerardo martino|martino
-Ozzie Guillen|guillén|guillen
-Casey Stengel|stengel
-Frank Vogel|vogel
-Kevin Cash|cash
-Dan Devine|devine
-Mike Budenholzer|coach bud|budenholzer
-Dan Gable|gable
-Leo Durocher|durocher|leo the lip
-Lloyd Carr|carr
-Doug Pederson|pederson
-Tom Coughlin|coughlin
-Tom Thibodeau|thibodeau|thibs
-Emma Hayes
-Tom Flores|flores
-Brad Stevens|stevens
-Mark Daigneault|daigneault
-Chuck Daly|daly
-Rudy Tomjanovich|rudy t
-Art Howe|howe
-Darren Cahill|cahill
-Jim Valvano|jimmy v|valvano
-K.C. Jones|kc jones
-Pop Warner|glenn pop warner
-Bruce Cassidy|cassidy
-Kara Lawson
-Joel Quenneville|quenneville
-Chuck Noll|noll
-Stan Van Gundy
-Les Miles
-Bob Stoops|stoops
-Woody Hayes
-Bret Bielema|bielema
-Herve Renard|renard
-Dan Reeves|reeves
-Jon Scheyer|scheyer
-Jerry Sloan|sloan
-Buddy Ryan
-Herm Edwards|herman edwards
-P.J. Fleck|pj fleck|fleck
-Teddy Atlas|atlas
-Mickey Goldmill|mickey
-Freddie Roach
-Tommy Heinsohn|heinsohn
-Sparky Anderson
-John Fox
-Jeff Van Gundy|van gundy
-Sarina Wiegman|wiegman
-Dennis Green|denny green
-Bela Karolyi|karolyi
-John Heisman|heisman
-Bruce Arena|arena
-Brian Billick|billick
-Mark Few|few
-Steve Mariucci|mariucci|mooch
-Gil Hodges|hodges
-Peter Laviolette|laviolette
-Mike Scioscia|scioscia
-Davey Johnson
-Howard Schnellenberger|schnellenberger
-Chuck Pagano|pagano
-Graham Taylor
-Billy Cunningham
-Earl Weaver|weaver
-Bo Schembechler|schembechler
-Bruce Boudreau|boudreau|gabby
 Dean Smith
-Buck Showalter|showalter
-Scott Brooks|brooks
-Bud Grant
-Darvin Ham|ham
-Craig Berube|berube|chief
-Manny Diaz
-Alf Ramsey|ramsey
-George Karl|karl
-Jon Cooper|cooper
-Bill Snyder|snyder
-Kenny Atkinson|atkinson
+Woody Hayes
+Mike Brown
+Josh McDaniels|mcdaniels
+Bob Stoops|stoops
+Todd Bowles|bowles
+Tom Coughlin|coughlin
 Frank Beamer|beamer
-Lovie Smith|lovie
-Angelo Dundee|dundee
-Jack Del Rio|del rio
-Firas Zahabi|zahabi
-Bruce Pearl|pearl
-John McGraw
-Todd Haley
-Jerry Tarkanian|tark the shark|tarkanian|tark
-Paul Maurice|maurice
-Will Hardy|hardy
-Dennis Erickson|erickson
-Mike Sullivan|sullivan
-Eric Mangini|mangini
-Pete DeBoer
-Curly Lambeau|lambeau
-John Thompson|big john thompson
-Paul Westphal|westphal
-Wade Phillips
-Monty Williams
-Bobby Valentine|bobby v|valentine
-Darrell Royal|royal
+Les Miles
+Doug Pederson|pederson
+Chuck Noll|noll
+Casey Stengel|stengel
+Mike Malone|michael malone|malone
+Dan Mullen|mullen
+Chuck Daly|daly
+Chauncey Billups
+Brad Stevens|stevens
 Roy Williams
-Torey Lovullo|lovullo
-Hubert Davis
-George Seifert|seifert
+Bo Schembechler|schembechler
+Bill O'Brien|bill obrien
+Emma Hayes
+Hugh Freeze|freeze
 Jay Wright
-David Blatt|blatt
-Butch Davis
-Marvin Lewis
-Fernando Santos
-Nick Bollettieri|bollettieri
-Sheldon Keefe|keefe
-Sue Sylvester
-Dana Holgorsen|holgorsen
-Rob Thomson|thomson
+Mario Cristobal|cristobal
+Jerry Sloan|sloan
+Gary Patterson
+Joel Quenneville|quenneville
+Will Muschamp|muschamp
+Pat Fitzgerald
+Yogi Berra|yogi
 Bill Self
-Mike Zimmer|zimmer
 Tom Izzo|izzo
-Nate Mcmillan|mcmillan
-Felipe Alou|alou
-Whitey Herzog|herzog|white rat
-John Kreese|kreese
-Mark Pope|pope
-Del Harris
-Brad Gilbert|gilbert
-Butch Jones
-Mike Keenan|keenan|iron mike
-Ottmar Hitzfeld|hitzfeld
-Ken Whisenhunt|whisenhunt
-Brian Snitker|snitker
-Bob Bradley
-Mike Martz|martz
-Mark Dantonio|dantonio
-Kris Knoblauch|knoblauch
-Chris Petersen|petersen
-Carlos Alberto Parreira|parreira
-Adolph Rupp|rupp
-Charlie Manuel|manuel
-George Allen
-Rob Ryan
-Alberto Salazar|salazar
-Lindy Ruff|ruff
-Vince Dooley|dooley
-Bob Melvin|melvin
-Flip Saunders|saunders
-Jared Bednar|bednar
-Gary Gaines|gaines
-P.J. Carlesimo|pj carlesimo|carlesimo
-Tite
-Romeo Crennel|crennel
-Jim Caldwell|caldwell
-Nolan Richardson|richardson
-Aime Jacquet|jacquet
-Dave Martinez
-Walid Regragui|regragui
-Bob Bowman
-Walter Camp|camp
-Bum Phillips
-Rick Barnes|barnes
-Jerry Glanville|glanville
-Phillip Fulmer|fulmer
-Hank Stram|stram
-Lute Olson|olson
-Kelvin Sampson|sampson
-Frank Leahy|leahy
-Cesar Luis Menotti|menotti
-Bora Milutinovic|bora|milutinović
-Larry Coker|coker
-Carlos Bilardo|bilardo
-John McKay|mckay
-Red Holzman|holzman
-Amos Alonzo Stagg|stagg
-Dick Williams
-Hayden Fry|fry
-Jim Calhoun|calhoun
-Johnny Majors|majors
-Ned Yost
+Billy Napier|napier
+Kara Lawson
+Mark Richt|richt
+Rick Carlisle|carlisle
+Tom Flores|flores
+Bud Grant
+Gus Malzahn|malzahn
+Sparky Anderson
+James Naismith|naismith
+Rich Rodriguez|rich rod|rodriguez
+Art Briles|briles
+Jimbo Fisher|jimbo
+Bruce Arena|arena
+Luke Walton
+Dan Reeves|reeves
+Freddie Roach
+Ara Parseghian|parseghian
+Matt Patricia|patricia
+Earl Weaver|weaver
+Buddy Ryan
+Bela Karolyi|karolyi
+Enzo Maresca|maresca
+Mikel Arteta|arteta
+Mike Gundy|gundy
+Kenny Dalglish|dalglish
+Byron Scott
+Roberto De Zerbi|de zerbi
+David Moyes|moyes
+Dan Devine|devine
+Kirk Ferentz|ferentz
+Brian Billick|billick
+Unai Emery|emery
+Brian Clough|clough
+Derek Dooley
+Taylor Jenkins
 Tony Bennett
-Jim Montgomery|montgomery
-John Beilein|beilein
-Trevor Wittman|wittman
-Pat Quinn
-Emanuel Steward|steward
-Joe McCarthy
-Barry Alvarez|alvarez
-Walter Alston|alston
-Red Schoendienst|schoendienst
+Antonio Conte|conte
+Lloyd Carr|carr
+John Fox
+Lenny Wilkens|wilkens
+Xabi Alonso
+Craig Counsell|counsell
+Herm Edwards|herman edwards
+Johan Cruyff|cruyff
+Luis Enrique
+Ruben Amorim|rúben amorim|amorim
+Arne Slot|slot
+Thomas Tuchel|tuchel
+Dennis Green|denny green
 Jim Boeheim|boeheim
-Martha Karolyi
-Lionel Hollins|hollins
-Clint Hurdle|hurdle
-Willie Green
-Don Coryell|coryell
-Darryl Sutter|sutter
-Miller Huggins
-Jim Fregosi|fregosi
-Jack Ramsay|dr. jack ramsay|ramsay
-Bud Wilkinson|wilkinson
-Phog Allen|forrest phog allen
-John Smith
-Eddie Robinson
-Weeb Ewbank|ewbank
-Kevin Ollie|ollie
-Bob Huggins|huggins|huggy bear
-Tommy Lloyd
-Nate Oats|oats
-Pat Burns
-Sam Wyche|wyche
-Vahid Halilhodzic|halilhodžić
-Matt Painter|painter
-Shaka Smart|shaka
-John Robinson
-Brad Childress|childress
-Avery Johnson
-Dwane Casey|casey
-LaVell Edwards
-Bill Fitch|fitch
+Rafa Benitez|rafael benítez|benitez
+Xavi
+Chuck Pagano|pagano
+Curly Lambeau|lambeau
+Steve Mariucci|mariucci|mooch
+Alex Cora|cora
+Erik ten Hag|ten hag
+Hansi Flick|flick
+Bobby Robson|robson
+Lovie Smith|lovie
+Ange Postecoglou|postecoglou|big ange
+Jack Del Rio|del rio
+Joe Girardi|girardi
+Kevin Keegan|keegan
+Eddie Howe
+Ole Gunnar Solskjaer|solskjær|solskjaer
+Diego Maradona
+Bret Bielema|bielema
+Louis van Gaal|van gaal
+George Seifert|seifert
+Hank Stram|stram
+Doug Collins
+P.J. Fleck|pj fleck|fleck
+Harry Redknapp|redknapp
+Brendan Rodgers|rodgers
+Pop Warner|glenn pop warner
+Wade Phillips
+Frank Rijkaard|rijkaard
+Quin Snyder
+Tom Thibodeau|thibodeau|thibs
+K.C. Jones|kc jones
+Matt Busby|busby
+Todd Haley
+Franz Beckenbauer|beckenbauer
+Roberto Mancini|mancini
+Eric Mangini|mangini
+Wayne Rooney
+Thierry Henry
+Lou Piniella|piniella|sweet lou
+Marvin Lewis
+Dusty May
+Juwan Howard
+Rudy Tomjanovich|rudy t
+Frank Vogel|vogel
+George Allen
+Mike Budenholzer|coach bud|budenholzer
+Bill Snyder|snyder
 Barry Trotz|trotz
-John Gagliardi|gagliardi
-Tubby Smith|tubby
-Terry Stotts|stotts
-Jacque Vaughn
-Ralph Houk|houk
-Duke Roufus|roufus
-Frank Broyles|broyles
-Tom Kelly
-Gerard Gallant|gallant
-Sean Miller
+Don Cherry|cherry|grapes
+Sam Allardyce|big sam|allardyce
+Frank Lampard|lampard
+Mike Martz|martz
+Stan Van Gundy
+Rob Ryan
+Bill Shankly|shankly
+Darrell Royal|royal
+Tommy Heinsohn|heinsohn
+John Heisman|heisman
+Steven Gerrard|gerrard
+Mike Zimmer|zimmer
+Howard Schnellenberger|schnellenberger
+Mark Daigneault|daigneault
+Roy Hodgson|hodgson
+Massimiliano Allegri|max allegri|allegri
+Patrick Vieira
+Didier Deschamps|deschamps
+Jeff Van Gundy|van gundy
+Julian Nagelsmann|nagelsmann
+Ken Whisenhunt|whisenhunt
+Manny Diaz
+Gareth Southgate|southgate
+Vincent Kompany|kompany
+Jim Caldwell|caldwell
+Bum Phillips
+Phil Neville
+Claudio Ranieri|ranieri
+Dennis Erickson|erickson
+Jerry Glanville|glanville
+Sean Dyche|dyche
+A.J. Hinch|aj hinch|hinch
+Ted Lasso
+Ronald Koeman|koeman
+Billy Cunningham
+George Karl|karl
+Roberto Martinez
+Luciano Spalletti|spalletti
+Romeo Crennel|crennel
+Marcelo Bielsa|bielsa|el loco
+Vince Dooley|dooley
+Lionel Scaloni|scaloni
+Don Coryell|coryell
+Ralf Rangnick|rangnick
+Simone Inzaghi|inzaghi
+Dana Holgorsen|holgorsen
+Javier Mascherano|mascherano
+Weeb Ewbank|ewbank
+Butch Davis
+Fabio Capello|capello
+Sven-Goran Eriksson|sven göran eriksson|eriksson
+Mark Dantonio|dantonio
+George Graham
+Butch Jones
+Jurgen Klinsmann|jürgen klinsmann|klinsmann
+Phillip Fulmer|fulmer
+Vicente del Bosque|del bosque
+Darvin Ham|ham
+Gian Piero Gasperini|gasperini
+Chris Petersen|petersen
+Scott Brooks|brooks
+Paul Westphal|westphal
+Maurizio Sarri|sarri
+Frank Leahy|leahy
 Tara VanDerveer|vanderveer
-Mike Brey|brey
-Lefty Driesell|driesell
-Glen Sather|sather|slats
+Jim Leyland|leyland
+Leo Durocher|durocher|leo the lip
+Jack Charlton
+Boris Becker|becker
+Johnny Majors|majors
+Ernesto Valverde|valverde
+Rod Brind'Amour|rod brindamour
+Will Hardy|hardy
+Kenny Atkinson|atkinson
+Ozzie Guillen|guillén|guillen
+Mark Few|few
+Bob Paisley|paisley
+Glenn Hoddle|hoddle
+Monty Williams
 Sid Gillman|gillman
-Oscar Tabarez|tabárez|tabarez
-Toe Blake|blake
-Eddie Sutton|sutton
+Sam Wyche|wyche
+John McKay|mckay
+David Blatt|blatt
 Chuck Knox|knox
-Al Arbour|arbour
-James Borrego
-Jim Curtin
-Jacques Lemaire|lemaire
-Udo Lattek|lattek
-Mike Mularkey
-Butch Harmon|harmon
-Bob Hurley
-Don James
-Fielding Yost|yost
-Ron Gardenhire|gardenhire
-Gene Keady|keady
-Gary Williams
-Tom Brands|brands
-Dan Bylsma|bylsma
-Doug Moe|moe
+Jon Scheyer|scheyer
+Kevin Cash|cash
+Del Harris
+John Tortorella|tortorella|torts
 Muffet McGraw|mcgraw
-Alain Vigneault|vigneault
-Ken Hitchcock|hitchcock
-Mick Cronin|cronin
-Scott Drew|drew
-Claude Julien|julien
-Danny Murtaugh|murtaugh
-Jacques Demers|demers
-Glen Mills
-Valeri Liukin
-Thad Matta|matta
-Al McGuire|mcguire
-Frank Chance
-Bob Kersee|kersee
-Viktor Tikhonov|tikhonov
-Digger Phelps|digger|phelps
-John Chaney|chaney
-Dick Motta|motta
+Bud Wilkinson|wilkinson
+Hayden Fry|fry
+Laurent Blanc|blanc
+Brad Childress|childress
+Flip Saunders|saunders
+John Thompson|big john thompson
 Jill Ellis
+Walter Camp|camp
+Barry Alvarez|alvarez
+Larry Coker|coker
+Jerry Tarkanian|tark the shark|tarkanian|tark
+Eddie Robinson
+Art Howe|howe
+Richard Williams|king richard
+Amos Alonzo Stagg|stagg
+Terry Venables|venables
+Don Revie|revie
+Nate Mcmillan|mcmillan
+Tony Pulis|pulis
+Frank Broyles|broyles
+Gil Hodges|hodges
+Mike Mularkey
+Bruce Pearl|pearl
+John Robinson
+Davey Johnson
+Mike Scioscia|scioscia
+Arrigo Sacchi|sacchi
+LaVell Edwards
+Mark Pope|pope
+Adolph Rupp|rupp
+C. Vivian Stringer|vivian stringer|stringer
+Buck Showalter|showalter
+Red Holzman|holzman
+John McGraw
+Ivan Lendl|lendl
+Bruce Cassidy|cassidy
+Rinus Michels|michels
+Hubert Davis
+Jupp Heynckes|heynckes
+Steve McClaren|mcclaren
+Don James
+Marcello Lippi|lippi
+Luis Aragones|aragonés
+Jack Ramsay|dr. jack ramsay|ramsay
+Bill Fitch|fitch
+Nolan Richardson|richardson
+Dwane Casey|casey
+Mr. Miyagi|miyagi
+Bobby Valentine|bobby v|valentine
+Joachim Low|löw|joachim loew|low
+Guus Hiddink|hiddink
+Giovanni Trapattoni|trapattoni
+Peter Laviolette|laviolette
+Willie Green
+Luiz Felipe Scolari|scolari|felipao
+Lute Olson|olson
+Lionel Hollins|hollins
+Jim Calhoun|calhoun
+Toni Nadal|uncle toni
+Bill Bowerman|bowerman
+Whitey Herzog|herzog|white rat
+Julen Lopetegui|lopetegui
+Torey Lovullo|lovullo
+Jim Mora
+Gregg Berhalter|berhalter
+Fielding Yost|yost
+Bruce Boudreau|boudreau|gabby
+Helenio Herrera|herrera
+Rob Thomson|thomson
+Jon Cooper|cooper
+Craig Berube|berube|chief
+Rick Barnes|barnes
+Avery Johnson
+Dick Advocaat|advocaat
+P.J. Carlesimo|pj carlesimo|carlesimo
+Kelvin Sampson|sampson
+Wilfried Nancy
+Brian Snitker|snitker
+Felipe Alou|alou
+Mike Sullivan|sullivan
+Goran Ivanisevic|ivanišević|ivanisevic
+Charlie Manuel|manuel
+Paul Maurice|maurice
+Phog Allen|forrest phog allen
+Terry Stotts|stotts
+John Beilein|beilein
+Mario Zagallo|zagallo
+Jacque Vaughn
+Doug Moe|moe
+Alf Ramsey|ramsey
+Pete DeBoer
+Bob Melvin|melvin
+Tommy Lloyd
+Terry Donahue
+Tubby Smith|tubby
+Lefty Driesell|driesell
+Mike Keenan|keenan|iron mike
+Earl "Red" Blaik|red blaik|blaik
+Matt Painter|painter
+Dick Williams
+James Borrego
+Dave Martinez
+Bob Huggins|huggins|huggy bear
+Dick Motta|motta
 Cotton Fitzsimmons|fitzsimmons
-Chris Beard|beard
-Eddie Futch|futch
-Punch Imlach|imlach
-Gene Mauch|mauch
-Al Lopez
-Chuck Tanner|tanner
-Marc Crawford|crawford
-Pia Sundhage|sundhage
-Billy Gillispie
-Denny Crum|crum
-Phil Martelli|martelli
+Patrick Mouratoglou|mouratoglou
+Graham Taylor
+Jake Gaither|gaither
+Joe McCarthy
+Tata Martino|gerardo martino|martino
+Nate Oats|oats
+Sean Miller
+Sheldon Keefe|keefe
+Walter Alston|alston
+Kevin Ollie|ollie
+Eddie Sutton|sutton
+Bob Hurley
+Gary Williams
+Miller Huggins
+Herman Boone
+Shaka Smart|shaka
+Lindy Ruff|ruff
+Herve Renard|renard
+Ned Yost
+Mike Brey|brey
+Gordon Bombay|coach bombay
+Jared Bednar|bednar
+Kris Knoblauch|knoblauch
+Bernie Bierman
+Alex Hannum|hannum
+Gene Keady|keady
+Clint Hurdle|hurdle
+Cael Sanderson|sanderson
+Red Schoendienst|schoendienst
+Floyd Mayweather Sr.|floyd mayweather sr
+Jim Fregosi|fregosi
+Sarina Wiegman|wiegman
+Steve Clifford|clifford
 Rollie Massimino|massimino
 Lou Carnesecca|carnesecca|looie
-Anson Dorrance|dorrance
-Earl "Red" Blaik|red blaik|blaik
-Roger Neilson|neilson
-Bob Hartley|hartley
-Steve Clifford|clifford
-Guy Boucher
-Steve Fisher
-Leonard Hamilton
-Vlatko Andonovski|andonovski
+Thad Matta|matta
+Darren Cahill|cahill
+Denny Crum|crum
+Billy Gillispie
+Al McGuire|mcguire
 Frank Mcguire
-Bucky Harris
-Peter Vermes|vermes
-Sigi Schmid|schmid
-C. Vivian Stringer|vivian stringer|stringer
-Jim Larranaga|larrañaga|larranaga
-Alex Hannum|hannum
-Bo Ryan
-Michel Therrien|therrien
-Hank Iba|henry iba|iba
-Anatoli Tarasov|tarasov
-Ben Howland|howland
-Cecile Landi|landi
-Steve Lavin|lavin
-Larry Kehres|kehres
-Dick Irvin|irvin
-Abel Sanchez
-David Leadbetter|leadbetter
-Billy Southworth|southworth
-Terry Donahue
-Ray Meyer
-Jud Heathcote|heathcote
-Tony DiCicco|dicicco
-Pete Carril|carril
-Fred Shero|shero|the fog
-Norm Sloan
-Eddy Reynoso|reynoso
-Hank Haney|haney
-Ned Hanlon
-Fran Dunphy|dunphy
-Aimee Boorman|boorman
-Bernie Bierman
-Robert Garcia
-Eddie Reese|reese
-Kevin Rooney
-Doc Counsilman|counsilman
-Fred Taylor
-Jake Gaither|gaither
-Teri McKeever
-Mark Schubert|schubert
-Jim Mora
-Bill Yoast|yoast
-Greg Jackson
+Ken Carter|coach carter
+Scott Drew|drew
 Mike Dunleavy
-Norman Dale
-Javier Mendez|mendez
-Coach Beard
+Digger Phelps|digger|phelps
+Dan Gable|gable
+Darryl Sutter|sutter
+Mick Cronin|cronin
+Pat Quinn
+Tom Kelly
+Pat Burns
+Steve Fisher
+Jim Montgomery|montgomery
+Chris Beard|beard
+Ralph Houk|houk
+Hank Iba|henry iba|iba
+Norm Sloan
+Teddy Atlas|atlas
+John Chaney|chaney
+Bo Ryan
+Ottmar Hitzfeld|hitzfeld
+Fernando Santos
+Ron Gardenhire|gardenhire
+Toe Blake|blake
+Glen Sather|sather|slats
+Phil Martelli|martelli
+Leonard Hamilton
+Jud Heathcote|heathcote
+Al Arbour|arbour
+Ray Meyer
+Jim Larranaga|larrañaga|larranaga
+Jacques Lemaire|lemaire
+Carlos Alberto Parreira|parreira
+Gerard Gallant|gallant
+Danny Murtaugh|murtaugh
+Mickey Goldmill|mickey
+Ben Howland|howland
+Steve Lavin|lavin
+Fred Taylor
+Bob Bradley
+Angelo Dundee|dundee
+Aime Jacquet|jacquet
+Tite
+Frank Chance
+Ken Hitchcock|hitchcock
+Gene Mauch|mauch
+Alain Vigneault|vigneault
+Dan Bylsma|bylsma
+Jacques Demers|demers
+Chuck Tanner|tanner
+Claude Julien|julien
+Firas Zahabi|zahabi
+Al Lopez
+Pete Carril|carril
+Nick Bollettieri|bollettieri
+Fran Dunphy|dunphy
+Punch Imlach|imlach
+Walid Regragui|regragui
+Cesar Luis Menotti|menotti
+Carlos Bilardo|bilardo
+Brad Gilbert|gilbert
+Bora Milutinovic|bora|milutinović
+Bucky Harris
+Alberto Salazar|salazar
+Viktor Tikhonov|tikhonov
+Bob Bowman
+Billy Southworth|southworth
+Marc Crawford|crawford
+Dick Irvin|irvin
+Roger Neilson|neilson
+Ned Hanlon
+Bob Hartley|hartley
+Fred Shero|shero|the fog
+Guy Boucher
+Sue Sylvester
+Vahid Halilhodzic|halilhodžić
+John Kreese|kreese
+Michel Therrien|therrien
+Martha Karolyi
+Anatoli Tarasov|tarasov
+Gary Gaines|gaines
+Udo Lattek|lattek
+Oscar Tabarez|tabárez|tabarez
+John Smith
+Emanuel Steward|steward
+Trevor Wittman|wittman
+Jim Curtin
+Valeri Liukin
+Pia Sundhage|sundhage
+David Leadbetter|leadbetter
+John Gagliardi|gagliardi
+Duke Roufus|roufus
+Butch Harmon|harmon
+Anson Dorrance|dorrance
+Glen Mills
+Vlatko Andonovski|andonovski
+Bob Kersee|kersee
+Peter Vermes|vermes
+Eddy Reynoso|reynoso
+Sigi Schmid|schmid
+Tom Brands|brands
+Tony DiCicco|dicicco
+Eddie Futch|futch
+Cecile Landi|landi
+Aimee Boorman|boorman
+Eddie Reese|reese
+Doc Counsilman|counsilman
+Mark Schubert|schubert
+Teri McKeever
+Abel Sanchez
+Hank Haney|haney
 Clyde Hart
 Brooks Johnson
+Bill Yoast|yoast
+Larry Kehres|kehres
+Robert Garcia
+Norman Dale
+Kevin Rooney
+Coach Beard
+Sean Foley|foley
+Greg Jackson
 Morris Buttermaker|buttermaker
 Jimmy Dugan
+Javier Mendez|mendez
 John Kavanagh|kavanagh
+John Danaher|danaher
 Eric Taylor|coach taylor
-Sean Foley|foley
-Lou Brown
 Tony D'Amato|tony damato
 Coach Klein
 Patches O'Houlihan|patches ohoulihan
-John Danaher|danaher
+Lou Brown
 """, ['Name a famous coach or manager (any sport, real people)'], SP)
 simple('cndisney', """
 Hannah Montana

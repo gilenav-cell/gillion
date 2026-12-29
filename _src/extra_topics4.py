@@ -962,801 +962,801 @@ Otis Spunkmeyer
 """, ['Name a kind of cookie'], FOOD)
 simple('rapper', """
 Eminem
-Drake
-Jay-Z|jay z|jayz
 Kanye West|kanye|ye
-Kendrick Lamar|kendrick
-Snoop Dogg|snoop
+Drake
 Tupac|2pac|tupac shakur
-The Notorious B.I.G.|biggie|notorious big|biggie smalls
-Lil Wayne
+Jay-Z|jay z|jayz
+Snoop Dogg|snoop
+Travis Scott
 Nicki Minaj|nicki
+The Notorious B.I.G.|biggie|notorious big|biggie smalls
 Cardi B
 50 Cent|fifty cent
-Dr. Dre|dre
-Travis Scott
-J. Cole|j cole
-Nas
-Ice Cube
-Post Malone
-Megan Thee Stallion|megan
-Future
-DMX
-Ludacris
-Missy Elliott|missy
-Nelly
-Busta Rhymes
-LL Cool J
-Wiz Khalifa
-Kid Cudi
-Tyler, the Creator|tyler the creator
+Kendrick Lamar|kendrick
 A$AP Rocky|asap rocky
-21 Savage
-Lil Baby
-Pitbull
 Will Smith|fresh prince
-Queen Latifah
-Macklemore
+Lil Wayne
+Ice Cube
+Dr. Dre|dre
 Mac Miller
-Chance the Rapper|chance
-Big Sean
-Rick Ross
-2 Chainz|two chainz
-Juice WRLD|juice world
-Doja Cat
-Lil Nas X
-Jack Harlow
-Eazy-E|eazy e
+Queen Latifah
+Megan Thee Stallion|megan
 Diddy|puff daddy|p diddy
-Coolio
-Bad Bunny
-Machine Gun Kelly|mgk
-Pop Smoke
-DaBaby|da baby
 XXXTentacion
+Post Malone
+Pitbull
+Nas
+DMX
+LL Cool J
+Tyler, the Creator|tyler the creator
+Bad Bunny
+Ludacris
+Doja Cat
+Juice WRLD|juice world
+J. Cole|j cole
+Nelly
+Kid Cudi
+Wiz Khalifa
+Eazy-E|eazy e
+Future
+Busta Rhymes
 Playboi Carti|carti
-Fetty Wap
-Warren G
-Master P
-Lupe Fiasco
-B.o.B|bob
-Iggy Azalea
-Ice Spice
-Lil Yachty
-Bow Wow|lil bow wow
-Sir Mix-a-Lot|sir mix a lot
-Xzibit
-The Game|game
-Nipsey Hussle|nipsey
-French Montana
-Young Jeezy|jeezy
-Waka Flocka Flame|waka flocka
-Chief Keef
-Lil Durk
-Kodak Black
-NBA YoungBoy|youngboy
-GloRilla
-Sexyy Red
-Doechii
-Gunna
-Wale
-Fat Joe
-Rakim
-Flavor Flav
-Method Man
-Flo Rida
-Ja Rule
+Coolio
 Lauryn Hill
+Rick Ross
 Ice-T|ice t
-Vanilla Ice
-MC Hammer|hammer
-T.I.|ti
-Andre 3000
-Lil Uzi Vert
-Gucci Mane
-Young Thug
-Meek Mill
-Lil Jon
-Soulja Boy
-Pusha T
-Logic
-Quavo
-Offset
-Lil Kim
-Eve
-Common
-Mos Def
 Childish Gambino|donald glover
-Tyga
-Roddy Ricch
-Polo G
-Lil Peep
-6ix9ine|tekashi
-G-Eazy|g eazy
-Russ
-NF
-Yelawolf
-Tech N9ne|tech nine
-Twista
-Big Pun
-Fabolous
-Jadakiss
-Cam'ron|camron
-Juelz Santana
+Lil Durk
+Lil Nas X
+21 Savage
+Iggy Azalea
+Nipsey Hussle|nipsey
+Missy Elliott|missy
+NBA YoungBoy|youngboy
+Lil Yachty
 Jim Jones
-Lloyd Banks
-Yung Joc
-Chamillionaire
-Paul Wall
-Mike Jones
-Bun B
-Pimp C
+Tyga
+Fetty Wap
+Ice Spice
+Pop Smoke
+Common
+Chief Keef
+The Game|game
+Lil Uzi Vert
+Kodak Black
+T.I.|ti
 Scarface
-Mystikal
-Juvenile
-Birdman
-Trina
-KRS-One|krs one
-Chuck D
-Rev Run
-Slick Rick
-Big Daddy Kane
-Kool Moe Dee
-Grandmaster Flash
-Kurtis Blow
-Melle Mel
-Afrika Bambaataa|bambaataa
-The Sugarhill Gang|sugarhill gang
-Run-DMC|run dmc
-Eric B. & Rakim|eric b and rakim
-Doug E. Fresh|doug e fresh
-Biz Markie
-Kool G Rap
-Tone Loc
-Nate Dogg
-E-40|e 40
-Too Short
-Mac Dre
-YG
-ScHoolboy Q|schoolboy q
-Vince Staples
-Earl Sweatshirt
-Denzel Curry
-JID
-Joey Badass|joey bada$$
-A$AP Ferg|asap ferg
-Desiigner
-Swae Lee
-Takeoff
-Trippie Redd
-Lil Tecca
-Lil Pump
-Lil Dicky
-Saweetie
-Latto
-Rico Nasty
-Azealia Banks
-Remy Ma
-Foxy Brown
-Da Brat
-MC Lyte
-Salt-N-Pepa|salt n pepa
-Monie Love
-Roxanne Shante|roxanne shanté
-Heavy D
-Central Cee
-Stormzy
-Skepta
-Daddy Yankee
-Yeat
-Don Toliver
-Baby Keem
-Tierra Whack
-Rapsody
-Killer Mike
-El-P|el p
+Method Man
+Andre 3000
+Jack Harlow
+Macklemore
+Big Sean
+Lil Peep
+Bow Wow|lil bow wow
+Master P
+Flavor Flav
+Sexyy Red
+Chance the Rapper|chance
+Fat Joe
+Young Thug
+Doechii
+6ix9ine|tekashi
+Vanilla Ice
+GloRilla
+Lil Baby
+MC Hammer|hammer
+Offset
+Lil Jon
+French Montana
+2 Chainz|two chainz
+Ja Rule
 MF DOOM|doom
-Ghostface Killah|ghostface
-Raekwon
-RZA
-GZA
-Ol' Dirty Bastard|odb|ol dirty bastard
-Redman
-Q-Tip|q tip
-Phife Dawg
-Talib Kweli
-Black Thought
-Lil Romeo|romeo
-Young MC
-Skee-Lo|skee lo
-Chingy
-Plies
-Kevin Gates
-Boosie|lil boosie|boosie badazz
-Moneybagg Yo
-Yo Gotti
-Juicy J
-Project Pat
-G Herbo
+Gucci Mane
+Lil Kim
 King Von
-Kid Ink
-A Boogie wit da Hoodie|a boogie
-Lil Tjay
-Fivio Foreign
-Sheck Wes
-Blueface
-Hopsin
-MC Ren
-Kid 'n Play|kid n play
-DJ Jazzy Jeff & the Fresh Prince
-Fat Boys
-Whodini
-UTFO
+Machine Gun Kelly|mgk
+Flo Rida
+Birdman
+Quavo
+Logic
+DaBaby|da baby
+Soulja Boy
+RZA
+Don Toliver
+Young Jeezy|jeezy
+G-Eazy|g eazy
+Mos Def
 Beastie Boys|ad-rock|mca|mike d
-Public Enemy
-EPMD|erick sermon
-Inspectah Deck
-U-God
-Masta Killa
-Cappadonna
+Lupe Fiasco
+Eve
+Xzibit
+Takeoff
+Latto
+Nate Dogg
+Ol' Dirty Bastard|odb|ol dirty bastard
 Wu-Tang Clan|wu tang clan|wu-tang
-A Tribe Called Quest|tribe called quest
-De La Soul
-Jungle Brothers
-Leaders of the New School
-Black Sheep
-Brand Nubian
-Grand Puba
-Pete Rock
-CL Smooth
-Gang Starr|guru
-DJ Premier|premier
-Mobb Deep|prodigy|havoc
-Big L
-Styles P
-Sheek Louch
-The LOX|lox
-Mase|ma$e
-Junior M.A.F.I.A.|junior mafia
-Craig Mack
-Black Rob
-Shyne
-Tony Yayo|yayo
-Young Buck
-G-Unit|g unit
-Memphis Bleek|bleek
-Beanie Sigel|beans
-Freeway
-Young Gunz
-Do or Die
-Crucial Conflict
-Bone Thugs-N-Harmony|bone thugs n harmony|bone thugs|krayzie bone|bizzy bone|layzie bone
-St. Lunatics|murphy lee
-J-Kwon|j kwon
-D12|proof
-Royce da 5'9"|royce da 59|royce
-Obie Trice|obie
-Danny Brown
-Tee Grizzley|grizzley
-Kash Doll
-Icewear Vezzo
-Babyface Ray
-42 Dugg|dugg
-Sada Baby
-Trick Trick
-Insane Clown Posse|icp
+Big Pun
+Waka Flocka Flame|waka flocka
+Meek Mill
+Run-DMC|run dmc
+B.o.B|bob
+Rakim
+Central Cee
+Pusha T
+Gunna
+Heavy D
+Azealia Banks
+Paul Wall
+Warren G
+Q-Tip|q tip
+Blueface
 Kid Rock
-Silkk the Shocker|silkk
-C-Murder|c murder
-Mia X
-B.G.|bg
-Turk
-Hot Boys
-Mannie Fresh
-Big Tymers
-Curren$y|currensy
-Jay Electronica
-Webbie
-Fredo Bang
-Rob49
-UGK
-Geto Boys|willie d|bushwick bill
-Z-Ro|z ro
-Slim Thug
-Lil' Flip|lil flip
-Lil Keke
-Big Moe
-Fat Pat
-DJ Screw|screw
-Trae tha Truth|trae
-Maxo Kream
-Sauce Walka
-That Mexican OT|ot
-BigXthaPlug|bigxthaplug|big x tha plug
-Devin the Dude|devin
-The D.o.c.|doc
-Dorrough
-Yella Beezy
-Three 6 Mafia|three six mafia|dj paul
-Gangsta Boo
-La Chat
-8Ball & MJG|8ball and mjg|eightball
-Young Dolph|dolph
-Key Glock|glock
-Blac Youngsta
-NLE Choppa|choppa
-Pooh Shiesty|shiesty
-Big Scarr
-Duke Deuce
-BlocBoy JB|blocboy
-Al Kapone
+Boosie|lil boosie|boosie badazz
+Swae Lee
+Earl Sweatshirt
+Lil Dicky
+KRS-One|krs one
+Daddy Yankee
+Vince Staples
+Rev Run
+Ghostface Killah|ghostface
+Skepta
+Trippie Redd
+Denzel Curry
+Salt-N-Pepa|salt n pepa
+GZA
+Foxy Brown
+Biz Markie
+A Tribe Called Quest|tribe called quest
+Tone Loc
+Saweetie
+Tech N9ne|tech nine
+NF
+Public Enemy
+Wale
+Cam'ron|camron
+Fabolous
+Chamillionaire
+Insane Clown Posse|icp
+Joey Badass|joey bada$$
+YG
+Afrika Bambaataa|bambaataa
+Raekwon
+Mystikal
+Yeat
+Stormzy
+E-40|e 40
+Jadakiss
+Remy Ma
+Slick Rick
+Sir Mix-a-Lot|sir mix a lot
+Kevin Gates
+Yelawolf
+Lil Pump
+Pimp C
+Inspectah Deck
+Bone Thugs-N-Harmony|bone thugs n harmony|bone thugs|krayzie bone|bizzy bone|layzie bone
+Chuck D
+De La Soul
+Lil Romeo|romeo
 OutKast|outkast
-Big Boi
-Goodie Mob|ceelo green|cee lo
-OJ da Juiceman|oj da juiceman
-Shawty Lo
-D4L|fabo
-Dem Franchize Boyz
-Ying Yang Twins
-Pastor Troy
-Bone Crusher
-Run the Jewels
-Jermaine Dupri|jd
-Kris Kross
-Kilo Ali
-Youngbloodz
-Trillville
-Rich Boy
-Young Dro|dro
-Migos
-Rich Homie Quan|quan
-Rae Sremmurd|slim jxmmi
-EarthGang|earthgang
-6lack
-Baby Tate
+Mike Jones
+Roddy Ricch
+Da Brat
+Mobb Deep|prodigy|havoc
+The Sugarhill Gang|sugarhill gang
 Kali
-Lil Keed
-Lil Gotit
-Nudy|young nudy
-Trouble
-K Camp
-Rocko
-Shop Boyz
-Unk|dj unk
-Roscoe Dash
-Travis Porter
-Cash Out|ca$h out
-Trinidad James
-iLoveMakonnen|ilovemakonnen
-OG Maco
-Bankroll Fresh
-Peewee Longway
-Ralo
-Hoodrich Pablo Juan
-Yung Bans
-Destroy Lonely
-Ken Carson
-Trick Daddy
-Ace Hood
+Redman
+D12|proof
+Juicy J
+Too Short
+Grandmaster Flash
+Killer Mike
+Lloyd Banks
+Juvenile
+Three 6 Mafia|three six mafia|dj paul
+Young Dolph|dolph
 DJ Khaled|khaled
-Ski Mask the Slump God|ski mask
-Smokepurpp
-Wifisfuneral
-City Girls|jt|yung miami
-Luther Campbell|uncle luke|2 live crew
-JT Money
-Noname
-Flo Milli
-Coi Leray|coi
-Bia
-Young M.A|young ma
-Cupcakke|cupcakke
-Lady of Rage|the lady of rage
-Yo-Yo|yo yo
-Bahamadia
-Jean Grae
-Khia
-Shawnna
-Rah Digga
-Charli Baltimore
-Angie Martinez
-Amil
-Lil Mama
-Dreezy
-Kamaiyah
-Tink
-Leikeli47
-Armani White
-MC Eiht|eiht
-Compton's Most Wanted|comptons most wanted
-DJ Quik|quik
-Kurupt
-Daz Dillinger|daz
-Tha Dogg Pound|dogg pound
-Rbx
-Ras Kass
-Tha Alkaholiks|alkaholiks|tash
-Cypress Hill|b-real|b real
-House of Pain|everlast
-The Pharcyde|pharcyde
-Souls of Mischief
-Del the Funky Homosapien|del
-Hieroglyphics
-Digital Underground|shock g|humpty hump
-Spice 1
-Mac Mall
-Keak da Sneak
-Mistah F.A.B.|mistah fab
-The Jacka
-Andre Nickatina|nickatina
-San Quinn
-Messy Marv
-Richie Rich
-Luniz|yukmouth
-WC|dub c
-Mack 10
-Westside Connection
-King Tee
-Above the Law
-Kid Frost|frost
-Mellow Man Ace
-Lighter Shade of Brown
-Jurassic 5|chali 2na
-Dilated Peoples|evidence
-Madlib
-Aesop Rock
-Atmosphere|slug
-Brother Ali
-Sage Francis
-Murs
-Blu
-People Under the Stairs
-Ty Dolla $ign|ty dolla sign
-Ab-Soul|ab soul
-Jay Rock
-Isaiah Rashad
-Reason
-Domo Genesis
-Hodgy Beats|hodgy
-Odd Future|ofwgkta
-Anderson .Paak|anderson paak
-Dom Kennedy
-Casey Veggies
-Problem
-RJ
-Mozzy
-03 Greedo
-Drakeo the Ruler|drakeo
-Shoreline Mafia|ohgeesy
-Lil B|the based god|based god
-Kreayshawn
-Iamsu!|iamsu
-Sage the Gemini
-Larry June
-P-Lo|p lo
-Guapdad 4000
-Lil Mosey|mosey
-Travis Thompson
-Bubba Sparxxx|bubba
-Nappy Roots
+Russ
+Big L
+Big Daddy Kane
+Trina
+ScHoolboy Q|schoolboy q
+BigXthaPlug|bigxthaplug|big x tha plug
+Migos
+Pooh Shiesty|shiesty
+Jermaine Dupri|jd
+Baby Keem
+The D.o.c.|doc
+Rico Nasty
+Polo G
+Kris Kross
+Project Pat
 Jelly Roll
-Struggle Jennings
-Haystak
-Upchurch
-Colt Ford
-Big Smo
-Cowboy Troy
-Vic Mensa
-Saba
-Smino
-Mick Jenkins
-Lil Bibby|bibby
-Fredo Santana
-Lil Reese
-Calboy
-Famous Dex
-Rhymefest
-Freddie Gibbs|gibbs
-Kids See Ghosts
-Shy Glizzy|glizzy
-Goldlink
-IDK|idk
-Cordae|ybn cordae
-YBN Nahmir|nahmir
-No Malice|malice
-Clipse
-Timbaland
-Magoo
+Eric B. & Rakim|eric b and rakim
+JID
+Black Thought
+A$AP Ferg|asap ferg
+MC Lyte
+Freeway
+Lil Tecca
+MC Ren
+Mac Dre
+Shyne
+Twista
+Anderson .Paak|anderson paak
+Juelz Santana
+Rapsody
+Phife Dawg
+Doug E. Fresh|doug e fresh
+Kid 'n Play|kid n play
+Mase|ma$e
+NLE Choppa|choppa
+Talib Kweli
+Rich Homie Quan|quan
+Big Boi
+Cypress Hill|b-real|b real
+G-Unit|g unit
+Bun B
+Melle Mel
+Chingy
 Pharrell|pharrell williams
-N.E.R.D.|nerd
-Skillz|mad skillz
-Nickelus F
-Fam-Lay
-DRAM|d.r.a.m.
-Sheff G
-Sleepy Hallow
-Bobby Shmurda|shmurda
-Rowdy Rebel
-Capital Steez|steez
-Flatbush Zombies|meechy darko
-The Underachievers
-A$AP Mob|asap mob
-Max B
-Chinx
-Dave East
-Troy Ave
-Action Bronson|bronson
-Westside Gunn
-Conway the Machine|conway
-Benny the Butcher|benny
-Griselda
-Roc Marciano
-Ka
-billy woods
-Mach-Hommy
-Your Old Droog
-Skyzoo
-Joell Ortiz
-Joe Budden|budden
-Slaughterhouse|crooked i|kxng crooked
-Papoose
-Saigon
-Uncle Murda
-Maino
-Red Cafe
-Vado
-Smoke DZA
-Peedi Crakk
-Cassidy
-Schoolly D
-The Roots|roots|questlove
-State Property
-PnB Rock|pnb rock
-Kur
-Asher Roth
-Tory Lanez|tory
-Nav
-Belly
-Kardinal Offishall|kardinal
-Maestro Fresh Wes
-k-os|k os
-Shad
-Classified
-Swollen Members
-bbno$|bbno$|baby no money
-Killy
-Pressa
-Smiley
-Dizzee Rascal|dizzee
-Wiley
-Kano
-Giggs
-Dave|santan dave
-AJ Tracey
-Headie One
-Aitch
-Little Simz|simz
-Slowthai|slowthai
-Tinie Tempah|tinie
-Tinchy Stryder
-Chip|chipmunk
-Wretch 32
-Professor Green
-The Streets|mike skinner
-Roots Manuva
-Loyle Carner
-Digga D
-Unknown T
-Russ Millions
-Tion Wayne
-ArrDee|arrdee
-Bugzy Malone
-JME|jme
-Ghetts
-Lethal Bizzle|bizzle
+Kool G Rap
+El-P|el p
+C-Murder|c murder
+Gang Starr|guru
+A Boogie wit da Hoodie|a boogie
+Masta Killa
+Yella Beezy
+Geto Boys|willie d|bushwick bill
+Jay Electronica
+Danny Brown
+Desiigner
+Kurtis Blow
+DJ Premier|premier
+Yung Joc
+Rae Sremmurd|slim jxmmi
+Moneybagg Yo
+Cappadonna
+G Herbo
+Gangsta Boo
+Timbaland
+U-God
+House of Pain|everlast
+Tony Yayo|yayo
+Fat Boys
+Coi Leray|coi
+Roxanne Shante|roxanne shanté
+Kool Moe Dee
+Lil Tjay
+Yo Gotti
+Plies
+Odd Future|ofwgkta
+DJ Screw|screw
+Sheck Wes
+Craig Mack
 M.I.A.|mia
-Lady Leshurr
-Stefflon Don
-Ms Banks
+bbno$|bbno$|baby no money
+Tory Lanez|tory
+Vic Mensa
+Ty Dolla $ign|ty dolla sign
+Del the Funky Homosapien|del
+Run the Jewels
+Charli Baltimore
+Young Buck
+Cupcakke|cupcakke
+DJ Jazzy Jeff & the Fresh Prince
+Ken Carson
+Richie Rich
+Pete Rock
+Black Sheep
+Styles P
+Hopsin
+Beanie Sigel|beans
 The Kid Laroi|kid laroi
-Hilltop Hoods
-Bliss n Eso
-Onefour
-Residente|calle 13
-Anuel AA|anuel
-Myke Towers
-Eladio Carrion|eladio carrión
-Duki
-Bizarrap|bzrp
-Trueno
-Nicki Nicole
-C. Tangana|c tangana
-MC Solaar|mc solaar
-IAM
-NTM|suprême ntm
-Booba
-PNL
-Nekfeu
-Orelsan
-Die Antwoord
-Nasty C
-Cassper Nyovest
-AKA
-Sarkodie
-M.I Abaga
-Olamide
-Phyno
-Falz
-Sho Madjozi
-Khaligraph Jones
+UGK
 RM|rap monster
 Suga|agust d
+Royce da 5'9"|royce da 59|royce
+Key Glock|glock
+Young MC
+Ying Yang Twins
+Cordae|ybn cordae
+EPMD|erick sermon
+Isaiah Rashad
+Kash Doll
+The Roots|roots|questlove
+The LOX|lox
+Kurupt
 J-Hope|j hope
-G-Dragon|gd
-Psy
-Jay Park
-Zico
-CL
-Jessi
-Epik High|tablo
-Dok2
-Beenzino
-Keith Ape
-Rich Brian|rich chigga
-Higher Brothers
-KOHH|kohh
-Awich
+Junior M.A.F.I.A.|junior mafia
+City Girls|jt|yung miami
+Monie Love
+Obie Trice|obie
+Fivio Foreign
+Die Antwoord
+Digital Underground|shock g|humpty hump
+Dave|santan dave
+Tee Grizzley|grizzley
+Luther Campbell|uncle luke|2 live crew
+The Pharcyde|pharcyde
+Skee-Lo|skee lo
+Ski Mask the Slump God|ski mask
+B.G.|bg
+Saba
 Divine
-Raftaar
-Badshah
+Silkk the Shocker|silkk
+Cash Out|ca$h out
+Freddie Gibbs|gibbs
+Tierra Whack
+G-Dragon|gd
+Trick Daddy
+Action Bronson|bronson
+Mannie Fresh
+Daz Dillinger|daz
+A$AP Mob|asap mob
+Bobby Shmurda|shmurda
+St. Lunatics|murphy lee
+Aesop Rock
+Yo-Yo|yo yo
+Young M.A|young ma
+Whodini
+iLoveMakonnen|ilovemakonnen
+Atmosphere|slug
+Nudy|young nudy
+Lil B|the based god|based god
+42 Dugg|dugg
+Bhad Bhabie|danielle bregoli
+Memphis Bleek|bleek
+Clipse
+DJ Quik|quik
+Above the Law
+Slim Thug
+Bia
+Fat Pat
+Psy
+N.E.R.D.|nerd
+Smiley
+Slowthai|slowthai
+Joe Budden|budden
+Angie Martinez
+Hot Boys
+That Mexican OT|ot
+Madlib
+Kid Ink
+Brand Nubian
+Aitch
+MC Eiht|eiht
+Goodie Mob|ceelo green|cee lo
+Curren$y|currensy
+Kano
+Destroy Lonely
+Jungle Brothers
+8Ball & MJG|8ball and mjg|eightball
+Jay Park
+Leaders of the New School
+Westside Gunn
+Black Rob
+Reason
 Yo Yo Honey Singh|honey singh
-Emiway Bantai|emiway
-Lil Tracy
-Lil Xan
-Lil Skies|skies
-Iann Dior|iann dior
-24kGoldn|24kgoldn
-EST Gee|est gee
-Cochise
-SoFaygo|sofaygo
-Nardo Wick
-Stunna 4 Vegas
-Toosii
-Rod Wave
-Morray
-Lil Loaded
-Big Boogie
-Finesse2tymes|finesse 2 tymes
-Hotboii
-Jackboy
-Rylo Rodriguez|rylo
-NoCap|no cap
+Khia
+Max B
+Larry June
+Tinie Tempah|tinie
+6lack
+Lil Mama
+Sauce Walka
 Quando Rondo|quando
-Yungeen Ace
+PnB Rock|pnb rock
+Badshah
+Bubba Sparxxx|bubba
+Sheek Louch
+Big Scarr
+Bones
+Lady of Rage|the lady of rage
+Little Simz|simz
+Shawty Lo
+Tha Dogg Pound|dogg pound
+Nicki Nicole
+Griselda
+J-Kwon|j kwon
+Drakeo the Ruler|drakeo
+Lil Keed
+Grand Puba
+Zico
+Mack 10
+Conway the Machine|conway
+Flo Milli
+Lil' Flip|lil flip
 Foolio
-Spinabenz
-SpotemGottem|spotemgottem
-Luh Tyler
-Real Boston Richey
-Bossman Dlow|bossman dlow|dlow
-Hunxho
-Lil Poppa
-JayDaYoungan|jaydayoungan
+Slaughterhouse|crooked i|kxng crooked
+Fredo Santana
+Benny the Butcher|benny
+Anuel AA|anuel
+Rbx
+Lil Reese
+OG Maco
+Peewee Longway
+Hodgy Beats|hodgy
+Do or Die
+Z-Ro|z ro
+Dizzee Rascal|dizzee
+Hieroglyphics
+Noname
+Kids See Ghosts
+Big Tymers
+Asian Doll
+Bankroll Fresh
+Trouble
+Dave East
+Struggle Jennings
+Jurassic 5|chali 2na
 Mo3
-Trapboy Freddy
-BabyTron|babytron
-Veeze
+Belly
+Souls of Mischief
+The Streets|mike skinner
+Webbie
+Mia X
+Trae tha Truth|trae
+Professor Green
+Smokepurpp
+Devin the Dude|devin
+Rod Wave
+Loyle Carner
+Raftaar
+Sada Baby
+Shoreline Mafia|ohgeesy
+Rah Digga
+Brother Ali
+Youngbloodz
+Pastor Troy
+Blac Youngsta
+Death Grips|mc ride
+Lil Mosey|mosey
+Jay Rock
+Papoose
+UTFO
+Trinidad James
+Turk
+Big Moe
+Kreayshawn
+CL Smooth
+JME|jme
+billy woods
+Ka
+Propaganda
+Trick Trick
+Rocko
+Shawnna
+Ab-Soul|ab soul
+Bone Crusher
+Lil Xan
+Nav
+WC|dub c
+Capital Steez|steez
+Ace Hood
+Lil Loaded
+Travis Thompson
+The Lonely Island|lonely island|andy samberg
+Stefflon Don
+Tom MacDonald|tom macdonald
+Rob49
+Icewear Vezzo
+Babyface Ray
+Lil Bibby|bibby
+No Malice|malice
+Mellow Man Ace
+Lil Keke
+Fredo Bang
+Armand Hammer
+Dax
+C. Tangana|c tangana
+CL
+La Chat
+Dem Franchize Boyz
+Westside Connection
+Spice 1
+EarthGang|earthgang
+Bugzy Malone
+Baby Tate
+Asher Roth
+Young Dro|dro
+Young Gunz
+Crucial Conflict
+Maxo Kream
+Maino
+Amil
+IDK|idk
+Ras Kass
+Lute
+BlocBoy JB|blocboy
+K Camp
+Fam-Lay
+Yungeen Ace
+Luniz|yukmouth
+Jpegmafia|peggy
+Rich Boy
+Dilated Peoples|evidence
+D4L|fabo
+Mozzy
+Famous Dex
+Wiley
+Unk|dj unk
+Brockhampton|kevin abstract
+Compton's Most Wanted|comptons most wanted
+Mach-Hommy
+Ghetts
+Cochise
+Smino
+Jean Grae
+Digga D
+Nappy Roots
+Cassidy
+Andre Nickatina|nickatina
+OJ da Juiceman|oj da juiceman
+Epik High|tablo
+Jessi
+Roscoe Dash
+Upchurch
+Giggs
+Schoolly D
+Saigon
+Dorrough
+YBN Nahmir|nahmir
+Rich Brian|rich chigga
+Kid Frost|frost
+Domo Genesis
+Travis Porter
+Residente|calle 13
+AJ Tracey
+Keak da Sneak
+Casey Veggies
+Kardinal Offishall|kardinal
+Kur
+Calboy
+Lil Gotit
+Roc Marciano
+JayDaYoungan|jaydayoungan
+Murs
+People Under the Stairs
+Tha Alkaholiks|alkaholiks|tash
+Shad
+Tink
+Bahamadia
+Eladio Carrion|eladio carrión
+Sage the Gemini
+Zack Fox
+03 Greedo
+Lil Poppa
+Classified
+Trillville
+Flatbush Zombies|meechy darko
+Lucki
+Blu
+JT Money
+Duke Deuce
+Chip|chipmunk
+Aminé|amine
+Al Kapone
+Sheff G
+Goldlink
+Tinchy Stryder
+DRAM|d.r.a.m.
+The Jacka
+Booba
+Lil Tracy
+Lecrae
+Ralo
+Lighter Shade of Brown
+Kilo Ali
+Chinx
+P-Lo|p lo
+Armani White
+Hilltop Hoods
+Shop Boyz
+Colt Ford
+Wifisfuneral
+ArrDee|arrdee
+Haystak
+Sleepy Hallow
+Joyner Lucas|joyner
+24kGoldn|24kgoldn
+King Tee
+Hoodrich Pablo Juan
+Uncle Murda
+AKA
+Shy Glizzy|glizzy
+Yung Bans
+Lady Leshurr
+Guapdad 4000
+Dom Kennedy
+Olamide
+Bossman Dlow|bossman dlow|dlow
+Leikeli47
+Kamaiyah
+Myke Towers
+Dreezy
+Flame
+Sage Francis
+Headie One
+Monaleo
 Skilla Baby
+Mistah F.A.B.|mistah fab
+k-os|k os
+Finesse2tymes|finesse 2 tymes
+Ghostemane
+Rylo Rodriguez|rylo
+Messy Marv
+clipping.|daveed diggs
+Emiway Bantai|emiway
+Awich
+Mac Mall
+Omen
+BabyTron|babytron
+Roots Manuva
+MC Jin|jin
+Lil Skies|skies
+Rhymefest
+Mick Jenkins
+Wax
+Swollen Members
+Cowboy Troy
+Hunxho
+SpotemGottem|spotemgottem
+Navy Blue
+KOHH|kohh
+San Quinn
+Ugly God
+Bizarrap|bzrp
+Dumbfoundead
+Tion Wayne
+EST Gee|est gee
+Iamsu!|iamsu
+Rowdy Rebel
+Boldy James|boldy
+SoFaygo|sofaygo
+Dreamville
+Iann Dior|iann dior
+Nardo Wick
+Toosii
+MC Solaar|mc solaar
+Chris Webby|webby
+Nasty C
+Problem
+Big Smo
+Mike
+Big Boogie
+Joell Ortiz
+PNL
+Jackboy
+RJ
+Skillz|mad skillz
+State Property
+Kyle
+Token
+Troy Ave
+Your Old Droog
+NoCap|no cap
+Big30|big 30
+Wretch 32
+Onefour
+Maestro Fresh Wes
 Rio da Yung OG|rio da yung og
+Stunna 4 Vegas
+Trapboy Freddy
+Trueno
+The Underachievers
+Comethazine
+Traphik|timothy delaghetto
 Peezy
 Payroll Giovanni
 Doughboyz Cashout
-Teejayx6
-Lucki
-Valee
-Comethazine
-Ugly God
-Bhad Bhabie|danielle bregoli
-Matt Ox
-Lola Brooke
+Pressa
+Peedi Crakk
+Red Cafe
+Nickelus F
+Lethal Bizzle|bizzle
+Smoke DZA
+Russ Millions
+Magoo
 Scar Lip
+Vado
+Cassper Nyovest
+Hoodie Allen
+Sarkodie
+Skyzoo
 Cash Cobain
-Kaliii
-Monaleo
-Anycia
-Karrahbooo|karrahbooo
-Lady London
-Maiya the Don
-Lakeyah
-Erica Banks
-Renni Rucci
+Matt Ox
+Rome Streetz
+Phyno
+Stove God Cooks
 Dess Dior
-KenTheMan|kentheman
-Enchanting
-Asian Doll
-Cuban Doll
+MC Chris|mc chris
+Orelsan
+Real Boston Richey
+Unknown T
 Molly Brazy
 Queen Key
-Katie Got Bandz
-Sasha Go Hard
+Pouya
+Luh Tyler
 Chella H
 Rocky Badd
 Mello Buckzz
-Big30|big 30
-Lil Double 0
+KenTheMan|kentheman
+Injury Reserve
 Big Yavo
-Sleazyworld Go|sleazyworld go
-YTB Fatt
-Kyle
-Aminé|amine
+Ms Banks
+Keith Ape
+Duki
+Higher Brothers
 Bas
-Cozz
-Lute
-Omen
-Dreamville
-Lecrae
-Andy Mineo|mineo
-KB|kb
-Trip Lee
-Tedashii
-Hulvey
-Flame
-Da' T.R.U.T.H.|da truth
-Propaganda
-Sho Baraka
-Dee-1|dee 1
-Token
-Dax
-Tom MacDonald|tom macdonald
-Joyner Lucas|joyner
-Chris Webby|webby
-Futuristic
-Hoodie Allen
+Killy
+IAM
+Jay Worthy
+Bliss n Eso
 Mike Stud
-Sammy Adams
+Veeze
+Renni Rucci
+Karrahbooo|karrahbooo
+Lola Brooke
+M.I Abaga
+Sho Madjozi
+Falz
+Dok2
+Watsky
+YTB Fatt
+Hotboii
+Nekfeu
+Open Mike Eagle
+Morray
+Andy Mineo|mineo
+Futuristic
+Beenzino
+Cuban Doll
+Spinabenz
 Cam Meekins
 Huey Mack
-Watsky
-Wax
-Dumbfoundead
-MC Jin|jin
-Traphik|timothy delaghetto
-The Lonely Island|lonely island|andy samberg
-MC Chris|mc chris
-MC Frontalot|frontalot
-Mega Ran
-Open Mike Eagle
-Jpegmafia|peggy
-Death Grips|mc ride
-clipping.|daveed diggs
-Injury Reserve
-Brockhampton|kevin abstract
-Zack Fox
-Tobi Lou
-Duckwrth
-Topaz Jones
-Wiki
-Mike
-Navy Blue
-Medhane
-Pink Siifu
-Quelle Chris
-Elucid
-Armand Hammer
-Boldy James|boldy
-Stove God Cooks
-Rome Streetz
-Jay Worthy
-Ramirez
-Pouya
-Fat Nick
-Bones
 Xavier Wulf
-Chris Travis
-Night Lovell
-Ghostemane
-Scarlxrd
+KB|kb
 City Morgue|zillakami|sosmula
+NTM|suprême ntm
+Tobi Lou
+Enchanting
+Erica Banks
+Khaligraph Jones
+Mega Ran
+Kaliii
+Teejayx6
+Fat Nick
+Hulvey
+Anycia
+Lady London
+Sammy Adams
+Elucid
+Trip Lee
+Scarlxrd
+Wiki
+Lakeyah
+Dee-1|dee 1
+Night Lovell
+Duckwrth
+Valee
+Chris Travis
+Sleazyworld Go|sleazyworld go
+Lil Double 0
+Maiya the Don
+Katie Got Bandz
+MC Frontalot|frontalot
+Sasha Go Hard
+Cozz
+Tedashii
+Da' T.R.U.T.H.|da truth
+Sho Baraka
+Quelle Chris
+Ramirez
+Pink Siifu
+Topaz Jones
+Medhane
 """, ['Name a rapper'], MUS)
 simple('furniture', """
 Couch|sofa
@@ -3660,592 +3660,592 @@ Ketchup chips
 """, ['Name a brand of chips or crunchy snacks'], FOOD)
 simple('countrysinger', """
 Dolly Parton|dolly
-Johnny Cash
-Garth Brooks
 Taylor Swift
-Carrie Underwood
-Luke Bryan
-Morgan Wallen
-George Strait
-Tim McGraw
+Johnny Cash
 Shania Twain|shania
-Kenny Chesney
-Blake Shelton
-Miranda Lambert
+Morgan Wallen
 Willie Nelson|willie
+Carrie Underwood
+Tim McGraw
 Reba McEntire|reba
-Luke Combs
-Chris Stapleton
-Keith Urban
-Brad Paisley
-Alan Jackson
-Toby Keith
-Faith Hill
-Zach Bryan
-Kacey Musgraves
-Jason Aldean
-Eric Church
-Thomas Rhett
-Kane Brown
 Lainey Wilson
+Kacey Musgraves
+Keith Urban
+Blake Shelton
+Garth Brooks
+Miranda Lambert
+Toby Keith
+Luke Combs
+Luke Bryan
+Jelly Roll
+John Denver
+Waylon Jennings
+Chris Stapleton
+Kris Kristofferson
+Zach Bryan
+Ella Langley
+Kenny Rogers
+Faith Hill
+George Strait
+Alan Jackson
+Brad Paisley
+Randy Travis
 Hank Williams
 Patsy Cline
-Loretta Lynn
-Merle Haggard
-Waylon Jennings
-Kenny Rogers
-Randy Travis
-Dierks Bentley
-Darius Rucker
-Sam Hunt
-Jelly Roll
-Tyler Childers
-Cody Johnson
-Maren Morris
-Kelsea Ballerini
-Hank Williams Jr.|hank jr|hank williams jr|bocephus
-John Denver
 Glen Campbell
-Kris Kristofferson
-Tammy Wynette
-Charlie Daniels|charlie daniels band
-Wynonna Judd|wynonna|the judds|naomi judd
-Trace Adkins
-Sugarland|jennifer nettles
-Little Big Town
-Big & Rich|big and rich
-Gretchen Wilson
-Chris Young
-Jake Owen
-Hardy
-Jordan Davis
-Parker McCollum
-Megan Moroney
-Ella Langley
-Shaboozey
+Kenny Chesney
+Loretta Lynn
 Post Malone
-Oliver Anthony
-Lee Brice
-Cole Swindell
-Brantley Gilbert
-Billy Currington
-Dustin Lynch
-Justin Moore
-Lonestar
-Joe Diffie
-Charley Pride
-Emmylou Harris
-Alison Krauss
-June Carter Cash|june carter
-The Oak Ridge Boys|oak ridge boys
-The Statler Brothers|statler brothers
-George Jones
-Conway Twitty
-Trisha Yearwood
-Martina McBride
-LeAnn Rimes
+Darius Rucker
 Billy Ray Cyrus
-Dwight Yoakam
-Travis Tritt
-Vince Gill
-Brooks & Dunn|brooks and dunn
-Rascal Flatts
-Zac Brown Band|zac brown
-Florida Georgia Line
-Alabama
-The Chicks|dixie chicks
-Lady A|lady antebellum
-Sturgill Simpson
+Hank Williams Jr.|hank jr|hank williams jr|bocephus
+Maren Morris
 Riley Green
-Bailey Zimmerman
-Jon Pardi
-Old Dominion
-Dan + Shay|dan and shay
-Tracy Lawrence
-Clint Black
-Josh Turner
-Scotty McCreery
-Crystal Gayle
-Barbara Mandrell
+Megan Moroney
+Merle Haggard
+Jason Aldean
+LeAnn Rimes
+June Carter Cash|june carter
+Vince Gill
+Tammy Wynette
+Wynonna Judd|wynonna|the judds|naomi judd
+Alabama
+Kane Brown
+Tyler Childers
+Shaboozey
+The Chicks|dixie chicks
+Emmylou Harris
+Kelsea Ballerini
+Alison Krauss
+Dwight Yoakam
+Trace Adkins
+George Jones
+Thomas Rhett
+Cody Johnson
+Brooks & Dunn|brooks and dunn
+Eric Church
+Sugarland|jennifer nettles
+Charlie Daniels|charlie daniels band
+Conway Twitty
+Sturgill Simpson
+Little Big Town
+Trisha Yearwood
+Charley Pride
 Tanya Tucker
-Lee Ann Womack
-Sara Evans
-Jo Dee Messina
-Montgomery Gentry
+Crystal Gayle
+Lady A|lady antebellum
+Hardy
+Dierks Bentley
 The Band Perry
-Chase Rice
-Chris Janson
-Brett Young
-Brett Eldredge
-Hunter Hayes
-Easton Corbin
-Midland
-Ernest
-Russell Dickerson
-Mitchell Tenpenny
-Nate Smith
-Warren Zeiders
+Gretchen Wilson
+Barbara Mandrell
+Orville Peck
+Billy Strings
+Clint Black
+The Oak Ridge Boys|oak ridge boys
+Lyle Lovett
+Rascal Flatts
+Linda Ronstadt|ronstadt
+Martina McBride
+Scotty McCreery
+Sara Evans
+Marty Robbins
+Travis Tritt
 Carly Pearce
+The Statler Brothers|statler brothers
+Steve Earle
 Ashley McBryde
+Zac Brown Band|zac brown
+Oliver Anthony
+Kellie Pickler
+Jordan Davis
+Florida Georgia Line
+Zach Top
+Ronnie Milsap
+Brandi Carlile|carlile
+Gene Autry|autry
+Buck Owens
+Brantley Gilbert
+Montgomery Gentry
+Lee Ann Womack
+Josh Turner
+Jason Isbell
+Charley Crockett
+Dan + Shay|dan and shay
+Marty Stuart
+Parker McCollum
+Lauren Alaina
+Jo Dee Messina
+Russell Dickerson
+Roger Miller
+Jon Pardi
+Tucker Wetmore
+Bailey Zimmerman
+Don Williams
+Tracy Lawrence
+Billy Currington
+Roy Rogers
+Brenda Lee
+Porter Wagoner
+Lee Brice
+Lorrie Morgan
+Rosanne Cash
+Sam Hunt
+Jim Reeves
+Elle King
+Cole Swindell
+Anne Murray
+Craig Morgan
+Joe Diffie
+Lonestar
+Tennessee Ernie Ford
+Jana Kramer|kramer
+Hank Williams III|hank 3
+Tex Ritter|ritter
+Bobbie Gentry|gentry
+Juice Newton
+Big & Rich|big and rich
+Mindy McCready|mccready
+Jimmie Rodgers
+Sammy Kershaw
+Chris Young
+David Allan Coe|coe
+Jake Owen
+Justin Moore
+Ricky Skaggs
+Turnpike Troubadours
+The Highwaymen|highwaymen
+Midland
+The Carter Family|carter family|mother maybelle carter
+Neal McCoy
+Keith Whitley|whitley
+Colter Wall
+Chase Rice
 Gabby Barrett
 Mickey Guyton
-Jimmie Allen
-Joe Nichols
-Gary Allan
-Phil Vassar
-Rodney Atkins
-Craig Morgan
-John Michael Montgomery
-Tracy Byrd
-Mark Chesnutt
-Sammy Kershaw
-Collin Raye
-Neal McCoy
-Aaron Tippin
-Clay Walker
-Mark Wills
-Diamond Rio
-Shenandoah
-Sawyer Brown
-Ronnie Milsap
-Don Williams
-Marty Robbins
-Jim Reeves
-Ernest Tubb
-Roy Acuff
-Buck Owens
-Roger Miller
-Tennessee Ernie Ford
-Porter Wagoner
-Kitty Wells
-Jimmie Rodgers
-Bill Monroe
-Ricky Skaggs
-Billy Strings
-Marty Stuart
-Steve Earle
-Lyle Lovett
-Robert Earl Keen
-Pat Green
-Cody Jinks
-Turnpike Troubadours
-Colter Wall
-Charley Crockett
-Jason Isbell
-Margo Price
-Orville Peck
-Kip Moore
-Chris Lane
-Granger Smith
-Walker Hayes
-Tyler Hubbard
-Dylan Scott
-Lauren Alaina
-Kellie Pickler
-Maddie & Tae|maddie and tae
-Colt Ford
-Zach Top
-Dasha
-Tucker Wetmore
-The Carter Family|carter family|mother maybelle carter
-Bob Wills|bob wills and his texas playboys
-Gene Autry|autry
-Roy Rogers
-Tex Ritter|ritter
-Eddy Arnold
-Hank Snow|snow
-Lefty Frizzell|frizzell
-Webb Pierce
-Faron Young
-Ray Price
-Don Gibson
-Flatt and Scruggs|flatt & scruggs|lester flatt|earl scruggs
-The Stanley Brothers|ralph stanley
-The Louvin Brothers|louvin brothers
-Hank Thompson
-Ferlin Husky|husky
-Sonny James
-Skeeter Davis
-Jean Shepard
-Wanda Jackson
-Brenda Lee
 Connie Smith
-Dottie West|west
-Lynn Anderson
-Hank Williams III|hank 3
-Jeannie C. Riley|jeannie c riley
-Bobbie Gentry|gentry
-Jeannie Seely
-Jan Howard
-Norma Jean
-Donna Fargo
-Anne Murray
-Linda Ronstadt|ronstadt
-Juice Newton
-Sylvia
-Janie Fricke|fricke
-Rosanne Cash
-Carlene Carter
-K.T. Oslin|kt oslin
-Kathy Mattea|mattea
-Pam Tillis
-Lorrie Morgan
-Patty Loveless|loveless
-Suzy Bogguss|bogguss
-Mary Chapin Carpenter
-Terri Clark
-Deana Carter
-Mindy McCready|mccready
-Chely Wright
-Jessica Andrews
-Cyndi Thomson
-Jamie O'Neal|jamie oneal
-Julie Roberts
-Danielle Peck
-Jana Kramer|kramer
-RaeLynn|raelynn
 Cassadee Pope
-Danielle Bradbery|bradbery
-Ingrid Andress|andress
-Priscilla Block
-Hailey Whitters|whitters
-Tenille Arts
-Tenille Townes
-Brandi Carlile|carlile
-Brandy Clark
-Elle King
-Michael Ray
-Tyler Farr
-Randy Houser|houser
-Jamey Johnson
-Eric Paslay|paslay
-David Nail
+Dustin Lynch
+Jerry Reed
 Whiskey Myers
-Flatland Cavalry
-Koe Wetzel|wetzel
-Wyatt Flores|flores
-Dylan Gossett|gossett
-Sam Barber
-Conner Smith
-Corey Kent
-Chayce Beckham|beckham
-Jackson Dean
+Sawyer Brown
+Ernest
+Dasha
+The Marshall Tucker Band|marshall tucker band
+Shenandoah
 Lukas Nelson
+John Michael Montgomery
+Mary Chapin Carpenter
+Mark Chesnutt
+Ray Charles
+Joe Nichols
+Hunter Hayes
+Brett Eldredge
+Sheryl Crow
+Townes Van Zandt|van zandt
+Chris Janson
+Gary Allan
+Red Clay Strays|the red clay strays
+Walker Hayes
+Clay Walker
+Skeeter Davis
+Bill Monroe
+Kid Rock
+Diamond Rio
+Old Dominion
+Jamey Johnson
+Brett Young
+Carlene Carter
+Lefty Frizzell|frizzell
+Jimmy Buffett|buffett
+Warren Zeiders
+Roy Acuff
+Tyler Hubbard
+Deana Carter
+Patty Loveless|loveless
+Rodney Atkins
+Ricochet
+Norma Jean
+Lynn Anderson
+Eddie Rabbitt|rabbitt
+Kitty Wells
+Jewel
+Bob Wills|bob wills and his texas playboys
+Dottie West|west
+Johnny Paycheck|paycheck
+Freddy Fender|fender
+Nitty Gritty Dirt Band
+Hank Snow|snow
+Terri Clark
+Robert Earl Keen
+John Anderson
+Koe Wetzel|wetzel
+The Highwomen|highwomen
+Cody Jinks
+Dan Seals
+Ernest Tubb
+Aaron Tippin
+Jeannie C. Riley|jeannie c riley
+Chely Wright
+Eddy Arnold
+Nate Smith
+Phil Vassar
+Wanda Jackson
+Sam Barber
+Jimmie Allen
+Mitchell Tenpenny
+Kip Moore
+Michael Ray
+Mac Davis
+Tracy Byrd
+Pam Tillis
+Lee Greenwood|greenwood
+Mickey Gilley|gilley
+Dylan Scott
+Faron Young
+Exile
 Brothers Osborne
-LOCASH|locash
+The Bellamy Brothers|bellamy brothers
+Ryan Adams
+The Mavericks|mavericks|raul malo
+Aaron Lewis
+Collin Raye
+Ray Price
+Kathy Mattea|mattea
+Easton Corbin
+Suzy Bogguss|bogguss
+Granger Smith
+Charlie Rich|rich
+Rhett Akins|akins
+K.T. Oslin|kt oslin
+Jimmy Dean
+Tom T. Hall|tom t hall
+Jean Shepard
+Maddie & Tae|maddie and tae
+Margo Price
+Mark Wills
+John Prine|prine
+B.J. Thomas|bj thomas
+Flatland Cavalry
+Sierra Ferrell|ferrell
+Jerry Jeff Walker
+Ryan Bingham|bingham
+Gram Parsons|parsons
+Rodney Crowell|crowell
+Uncle Kracker
+Guy Clark
+Mel Tillis|tillis
+Jeannie Seely
+Flatt and Scruggs|flatt & scruggs|lester flatt|earl scruggs
+Bobby Bare|bare
+Wyatt Flores|flores
+The Avett Brothers|avett brothers
+Donna Fargo
+Treaty Oak Revival
+Pat Green
+Don Gibson
+Sylvia
+The Castellows|castellows
+Randy Houser|houser
+Asleep at the Wheel
+Molly Tuttle|tuttle
+Bobby Goldsboro|goldsboro
+The Gatlin Brothers|larry gatlin|gatlin brothers
+Ferlin Husky|husky
+Lucinda Williams
+Blue Rodeo
+RaeLynn|raelynn
+Janie Fricke|fricke
+Ingrid Andress|andress
+Heartland
+Billy Joe Shaver|shaver
+Colt Ford
+John Conlee|conlee
+Chris Lane
+Chayce Beckham|beckham
+Poco
+Stephen Wilson Jr.|stephen wilson jr
+Patti Page
+The Louvin Brothers|louvin brothers
+Old Crow Medicine Show|old crow
+Pistol Annies
+Jackson Dean
+Webb Pierce
+Sonny James
+The Stanley Brothers|ralph stanley
+Priscilla Block
+Restless Heart
+The Flying Burrito Brothers|flying burrito brothers
+Gillian Welch|welch
+Gene Watson
+Ty Herndon|herndon
+Nanci Griffith|griffith
+Danielle Bradbery|bradbery
+The Steeldrivers|steeldrivers
+Blackhawk
+Hank Thompson
+Johnny Rodriguez
+Sons of the Pioneers
+T.G. Sheppard|tg sheppard
+The Kentucky Headhunters|kentucky headhunters
+Daryle Singletary|singletary
+Pure Prairie League
+Love and Theft
+Morgan Evans
+Drake Milligan|milligan
+Vern Gosdin|gosdin
+Doc Watson
+Jan Howard
+Brandy Clark
+SHeDAISY|shedaisy
+Confederate Railroad
+Jessica Andrews
 Parmalee
 Eli Young Band
-Gloriana
-Love and Theft
-Thompson Square
-Exile
-Restless Heart
-Blackhawk
-Little Texas
-Confederate Railroad
-The Kentucky Headhunters|kentucky headhunters
-Highway 101
-Ricochet
-Emerson Drive
-Trick Pony
-SHeDAISY|shedaisy
-Pistol Annies
-The Highwomen|highwomen
-The Highwaymen|highwaymen
-Asleep at the Wheel
-Nitty Gritty Dirt Band
-The Mavericks|mavericks|raul malo
-BR549|br5-49
-Riders in the Sky
-Sons of the Pioneers
-The Bellamy Brothers|bellamy brothers
-The Gatlin Brothers|larry gatlin|gatlin brothers
-The Marshall Tucker Band|marshall tucker band
-David Allan Coe|coe
-Johnny Paycheck|paycheck
-Jerry Reed
-Tom T. Hall|tom t hall
-Bobby Bare|bare
-Mel Tillis|tillis
-Charlie Rich|rich
-Freddy Fender|fender
-Johnny Rodriguez
-Mickey Gilley|gilley
-Moe Bandy
-Gene Watson
-John Conlee|conlee
-Earl Thomas Conley|conley
-Eddie Rabbitt|rabbitt
-T.G. Sheppard|tg sheppard
-Razzy Bailey
-Lee Greenwood|greenwood
-Gary Morris
-Dan Seals
-Steve Wariner|wariner
-John Anderson
-Keith Whitley|whitley
-Vern Gosdin|gosdin
-Ricky Van Shelton
-Doug Stone
-Ty Herndon|herndon
-Bryan White
-David Lee Murphy
-Rhett Akins|akins
-Wade Hayes
-Daryle Singletary|singletary
-Kevin Sharp
-Billy Dean
-Hal Ketchum|ketchum
-Rodney Crowell|crowell
-Darryl Worley|worley
-Andy Griggs
-Chris Cagle|cagle
-Jack Ingram
-Jerry Jeff Walker
-Guy Clark
-Townes Van Zandt|van zandt
-Billy Joe Shaver|shaver
-Ray Wylie Hubbard|hubbard
-Gary P. Nunn
-Joe Ely|ely
-Jimmie Dale Gilmore
-Butch Hancock
-Radney Foster|foster
-Randy Rogers|randy rogers band
-Wade Bowen|bowen
-Josh Abbott|josh abbott band
-Aaron Watson|watson
-Casey Donahew|donahew
-Kevin Fowler|fowler
-Roger Creager
-Cory Morrow
-Cross Canadian Ragweed|cody canada
-Reckless Kelly
-Stoney LaRue|larue
-William Clark Green
-Shane Smith & the Saints|shane smith and the saints
-Treaty Oak Revival
-Red Clay Strays|the red clay strays
-49 Winchester
-Muscadine Bloodline
-Ole 60
-The Castellows|castellows
-Drake Milligan|milligan
-Kameron Marlowe|marlowe
-Bryan Martin
-Tyler Braden
-Josh Ross
-Tanner Adell|adell
-Brittney Spencer
-Reyna Roberts
-Tiera Kennedy
-Willie Jones
-Breland|breland
-Blanco Brown
-Cowboy Troy
-Rissi Palmer
-Linda Martell|martell
-Stoney Edwards
-O.B. McClinton
-DeFord Bailey|deford bailey
-Ray Charles
-Mac Davis
-B.J. Thomas|bj thomas
-Jimmy Dean
-Patti Page
-Jim Ed Brown|the browns
-Bobby Goldsboro|goldsboro
-Jimmy Buffett|buffett
-Kid Rock
-Uncle Kracker
-Sheryl Crow
-Jewel
-Aaron Lewis
-Paul Brandt|brandt
-Dean Brody
-Brett Kissel|kissel
-Dallas Smith
-Tim Hicks
-Gord Bamford|bamford
-High Valley
-The Reklaws|reklaws
-James Barker Band
-Lindsay Ell|ell
-Jess Moskaluke|moskaluke
-Tebey
-Corb Lund|lund
-Ian Tyson|tyson
-Stompin' Tom Connors|stompin tom connors|stompin tom
-George Canyon|canyon
-Johnny Reid
-Doc Walker
-The Road Hammers|road hammers
-Prairie Oyster
-Blue Rodeo
-Michelle Wright
-Carolyn Dawn Johnson
-Aaron Pritchett|pritchett
-Lee Kernaghan|kernaghan
-Slim Dusty|dusty
-John Williamson
-Kasey Chambers|chambers
-Morgan Evans
-Adam Brand
-Troy Cassar-Daley|troy cassar daley
-The McClymonts|mcclymonts
-Catherine Britt
-James Blundell|blundell
-The Wolfe Brothers|wolfe brothers
-Nathan Carter
-Daniel O'Donnell|daniel odonnell
-The Shires|shires
-Ward Thomas
-Rhonda Vincent
-Dailey & Vincent|dailey and vincent
-Del McCoury|del mccoury band
-Doc Watson
-Tony Rice
-Sam Bush
-Bela Fleck|béla fleck|fleck
-Molly Tuttle|tuttle
-Sierra Hull|hull
-Sierra Ferrell|ferrell
-Old Crow Medicine Show|old crow
-The Avett Brothers|avett brothers
-Trampled by Turtles
-Nickel Creek|chris thile
-Punch Brothers
-Greensky Bluegrass
-Yonder Mountain String Band
-The Steeldrivers|steeldrivers
-Balsam Range
-Blue Highway
-The Infamous Stringdusters|infamous stringdusters
-Steep Canyon Rangers
-Mandolin Orange|watchhouse
-Gillian Welch|welch
-David Rawlings
-Lucinda Williams
-Patty Griffin|griffin
-Nanci Griffith|griffith
-Iris DeMent|dement
-John Prine|prine
-Todd Snider|snider
-Hayes Carll|carll
-James McMurtry|mcmurtry
-Robert Ellis
-Ryan Bingham|bingham
-Chris Knight
-American Aquarium|bj barham
 Drive-By Truckers|drive by truckers|patterson hood
-Lucero
-Uncle Tupelo
-Son Volt
+LOCASH|locash
+Dylan Gossett|gossett
+Bela Fleck|béla fleck|fleck
+Vincent Mason
+Tenille Townes
+49 Winchester
+Hal Ketchum|ketchum
+Ray Wylie Hubbard|hubbard
+Josh Ross
+Earl Thomas Conley|conley
+Kameron Marlowe|marlowe
+Corey Kent
+Punch Brothers
+Sierra Hull|hull
+Steve Wariner|wariner
+Ricky Van Shelton
+Iris DeMent|dement
+Conner Smith
+Daniel O'Donnell|daniel odonnell
+Avery Anna
+Riders in the Sky
+Patty Griffin|griffin
+Todd Snider|snider
+Moe Bandy
+Muscadine Bloodline
+David Nail
+Little Texas
+The Shires|shires
+Billy Dean
+Joe Ely|ely
+Julie Roberts
+Cross Canadian Ragweed|cody canada
+James McMurtry|mcmurtry
+Morgan Wade|wade
+Bryan White
+Doug Stone
+David Lee Murphy
+Highway 101
 The Jayhawks|jayhawks
+Jimmie Dale Gilmore
+Hailey Whitters|whitters
+Uncle Tupelo
+Thompson Square
+Stompin' Tom Connors|stompin tom connors|stompin tom
+Jamie O'Neal|jamie oneal
+Tyler Farr
+The Reklaws|reklaws
+Danielle Peck
+Gloriana
+Trampled by Turtles
+Gary Morris
+Aaron Watson|watson
+Max McNown|mcnown
+Chris Cagle|cagle
+Rhonda Vincent
+Tony Rice
+Lucero
+Corb Lund|lund
+BR549|br5-49
+Son Volt
+Mandolin Orange|watchhouse
+Ty Myers
+Cyndi Thomson
+Ole 60
+Mark Collie
+Trick Pony
+Tenille Arts
+Wade Hayes
+Eric Paslay|paslay
+David Rawlings
+Darryl Worley|worley
+Slim Dusty|dusty
+Willie Jones
+Gavin Adcock|adcock
+Shane Smith & the Saints|shane smith and the saints
+Ian Tyson|tyson
+Charlie Robison|robison
+Kevin Sharp
+Prairie Oyster
+Radney Foster|foster
+Brittney Spencer
+Dallas Smith
+Randy Rogers|randy rogers band
+Nickel Creek|chris thile
+Ryan Hurd|hurd
+Emerson Drive
 Old 97's|old 97s|rhett miller
-Ryan Adams
+Jack Ingram
 Whiskeytown
-Gram Parsons|parsons
-The Flying Burrito Brothers|flying burrito brothers
-Poco
-Pure Prairie League
+Del McCoury|del mccoury band
+Jim Ed Brown|the browns
+Casey Donahew|donahew
 Nikki Lane
-Lydia Loveless
-Kelsey Waldon|waldon
-Emily Scott Robinson
-Erin Rae
-Caitlyn Smith
-Lori McKenna|mckenna
+Sam Bush
 Natalie Hemby|hemby
-Angaleena Presley|presley
-Ashley Monroe
+Stoney LaRue|larue
+Gary P. Nunn
+Reckless Kelly
+Kasey Chambers|chambers
+Wade Bowen|bowen
+Tyler Braden
+Brett Kissel|kissel
 Sunny Sweeney|sweeney
-Jamie Lin Wilson
-Kaitlin Butts|butts
-Summer Dean
-Vincent Neil Emerson
+Troy Cassar-Daley|troy cassar daley
+Dean Brody
+John Williamson
+Andy Griggs
+Hudson Westbrook|westbrook
+Kevin Fowler|fowler
+Hayes Carll|carll
+Nathan Carter
+Josh Abbott|josh abbott band
+Tanner Adell|adell
+Niko Moon|moon
+Linda Martell|martell
+Cowboy Troy
+Ashley Monroe
+Blanco Brown
+Razzy Bailey
+Paul Brandt|brandt
+Roger Creager
+Breland|breland
+Bryan Martin
+Butch Hancock
+Lindsay Ell|ell
+Dailey & Vincent|dailey and vincent
+William Clark Green
 Paul Cauthen|cauthen
+James Barker Band
+Johnny Reid
+Kaitlin Butts|butts
+DeFord Bailey|deford bailey
+Charles Wesley Godwin|godwin
+Jim Lauderdale|lauderdale
+Michelle Wright
+Waylon Wyatt
+Steep Canyon Rangers
+Cory Morrow
+Greensky Bluegrass
+George Canyon|canyon
+Angaleena Presley|presley
+High Valley
+Gord Bamford|bamford
+Yonder Mountain String Band
+Lee Kernaghan|kernaghan
+Lori McKenna|mckenna
+Rissi Palmer
+American Aquarium|bj barham
+Carolyn Dawn Johnson
+Emily Scott Robinson
+Marty Raybon
+Reyna Roberts
+Jess Moskaluke|moskaluke
+Chris Knight
+Tim Hicks
+Chapel Hart
+Ward Thomas
+Jamie Lin Wilson
+James Otto|otto
+Summer Dean
+Doc Walker
+Tiera Kennedy
 Joshua Ray Walker
 Dalton Domino
-Charlie Robison|robison
-Bruce Robison
-Kelly Willis|willis
-Jim Lauderdale|lauderdale
-Buddy Miller
-Marty Raybon
-Mark Collie
-Billy Yates
-Ken Mellons
-Jeff Carson
-Ricky Lynn Gregg
-Clinton Gregory
-Tim Rushlow
-Ty England
-Jeff Bates
-Blaine Larsen|larsen
-Josh Gracin|gracin
-Bucky Covington|covington
-Jason Michael Carroll
-Jimmy Wayne
-James Otto|otto
-Jerrod Niemann|niemann
-Josh Thompson
-Steve Holy|holy
-Heartland
-Trent Tomlinson|tomlinson
-Trent Willmon
-Craig Campbell
-Frankie Ballard|ballard
-Canaan Smith
-Chase Bryant
-A Thousand Horses
-The Cadillac Three|cadillac three
-The Swon Brothers|swon brothers
-Niko Moon|moon
-Lily Rose
-Morgan Wade|wade
-Callista Clark
-Restless Road
-Chapel Hart
-Avery Anna
-Redferrin
-George Birge|birge
-Dalton Dover
+Aaron Pritchett|pritchett
 Ian Munsick|munsick
-Randall King
-Matt Stell|stell
+The Road Hammers|road hammers
+Stoney Edwards
+James Blundell|blundell
+The Infamous Stringdusters|infamous stringdusters
+The Wolfe Brothers|wolfe brothers
+Bruce Robison
+O.B. McClinton
+Kelly Willis|willis
+Buddy Miller
+Tebey
+Jerrod Niemann|niemann
+Ty England
+Catherine Britt
+Adam Brand
+Zach John King
+The McClymonts|mcclymonts
+Blue Highway
+George Birge|birge
+Bucky Covington|covington
+Benjamin Tod|lost dog street band
+Lydia Loveless
+Redferrin
+Josh Gracin|gracin
+Robert Ellis
+Read Southall Band|read southall
+Craig Campbell
+Jimmy Wayne
+Jason Michael Carroll
+Ken Mellons
+The Cadillac Three|cadillac three
+Balsam Range
+Caitlyn Smith
+Tim Rushlow
+Lily Rose
+Jeff Bates
+Frankie Ballard|ballard
+Vincent Neil Emerson
+Willi Carlisle
+Kelsey Waldon|waldon
 Travis Denning|denning
-Jameson Rodgers
-Ryan Hurd|hurd
-Devin Dawson|dawson
-Adam Doleac|doleac
+Nick Shoulders
+Dalton Dover
+Jeff Carson
+Erin Rae
+Josh Thompson
+Restless Road
+Trent Tomlinson|tomlinson
+A Thousand Horses
+Steve Holy|holy
+Billy Yates
 Lewis Brice
 Filmore
 Chris Bandi
-Seaforth
-Stephen Wilson Jr.|stephen wilson jr
-Charles Wesley Godwin|godwin
-Arlo McKinley
-John R. Miller
-Benjamin Tod|lost dog street band
-Nick Shoulders
-Willi Carlisle
-Drayton Farley|farley
+Matt Stell|stell
+Canaan Smith
+Ricky Lynn Gregg
+Blaine Larsen|larsen
+Trent Willmon
+Devin Dawson|dawson
+The Swon Brothers|swon brothers
+Clinton Gregory
+Chase Bryant
 Chance Peña|chance pena
-Waylon Wyatt
-Hudson Westbrook|westbrook
-Gavin Adcock|adcock
+Giovannie and the Hired Guns|giovannie & the hired guns
+Jameson Rodgers
+Callista Clark
+Adam Doleac|doleac
+Mike Ryan
+Arlo McKinley
 Braxton Keith
-Ty Myers
-Max McNown|mcnown
-Zach John King
-Vincent Mason
+Randall King
 Josh Meloy|meloy
 Kolby Cooper
 Pecos & the Rooftops|pecos and the rooftops
-Giovannie and the Hired Guns|giovannie & the hired guns
-Read Southall Band|read southall
-Mike Ryan
+John R. Miller
+Seaforth
+Drayton Farley|farley
 Jon Wolfe
 """, ['Name a country music artist'], MUS)
 simple('weather', """
@@ -7541,281 +7541,281 @@ simple('composer', """
 Mozart
 Beethoven
 Bach
-Tchaikovsky
+Hans Zimmer|zimmer
+John Williams|williams
 Chopin
+Tchaikovsky
+Wagner
+Danny Elfman|elfman
 Vivaldi
+Lin-Manuel Miranda|lin manuel miranda
+Andrew Lloyd Webber|lloyd webber|webber
+Liszt
+Debussy
+Schubert
+Mahler
+Rachmaninoff
+Bernstein|leonard bernstein
 Handel
 Brahms
-Schubert
-Haydn
-John Williams|williams
-Debussy
-Wagner
-Hans Zimmer|zimmer
-Liszt
-Stravinsky
-Mahler
-Verdi
-Puccini
-Rachmaninoff
-Strauss
-Mendelssohn
-Dvorak
-Schumann
 Gershwin
-Copland
-Bernstein|leonard bernstein
-Andrew Lloyd Webber|lloyd webber|webber
-Danny Elfman|elfman
-Alan Menken|menken
 Ennio Morricone|morricone
-Lin-Manuel Miranda|lin manuel miranda
-Scott Joplin|joplin
-Irving Berlin|berlin
+Stravinsky
+Haydn
+Engelbert Humperdinck|humperdinck
+Alan Menken|menken
+Mendelssohn
+Shostakovich
+Dvorak
 Philip Glass
+Verdi
+Irving Berlin|berlin
+Schumann
+Puccini
 Ravel
-Rossini
-Bizet
-Pachelbel
-Sousa
+Scott Joplin|joplin
+Satie
+Prokofiev
+Elgar
+Copland
 Holst
 Grieg
-Shostakovich
-Prokofiev
-Satie
-Berlioz
-Elgar
 Sibelius
-Schoenberg
-Bartók|bartok
+Burt Bacharach|bacharach
+Rossini
+Trent Reznor|reznor|trent reznor and atticus ross
 Britten
 Vaughan Williams
-Purcell
-Carl Orff|orff|carl
-Tomaso Albinoni|albinoni
-Luigi Boccherini|boccherini
-Christoph Willibald Gluck|gluck
-Carl Maria von Weber|von weber|weber
-Franz Lehar|lehar|lehár
-Engelbert Humperdinck|humperdinck
-Max Bruch|bruch
-Cesar Franck|franck|césar franck
-Leo Delibes|delibes
-Jules Massenet|massenet
-Ottorino Respighi|respighi
-Pietro Mascagni|mascagni
-Ruggero Leoncavallo|leoncavallo
-Manuel de Falla|de falla|falla
-Isaac Albeniz|albeniz|albéniz
-Joaquin Rodrigo|rodrigo|joaquin
-Heitor Villa-Lobos|villa-lobos|villa lobos
-Astor Piazzolla|piazzolla
-Leos Janacek|janacek|janáček
-Carl Nielsen|nielsen
-Alexander Scriabin|scriabin
-Aram Khachaturian|khachaturian
-Mikhail Glinka|glinka
-Paul Dukas|dukas
-Francis Poulenc|poulenc
-Olivier Messiaen|messiaen
-Paul Hindemith|hindemith
-Alban Berg
-Anton Webern|webern
-Kurt Weill|weill
-William Byrd
-Thomas Tallis|tallis
-Palestrina|giovanni palestrina
-Jean-Baptiste Lully|lully
-Jean-Philippe Rameau|rameau
-Francois Couperin|couperin
-Dieterich Buxtehude|buxtehude
-C.P.E. Bach|cpe bach|carl philipp emanuel bach
-Muzio Clementi|clementi
-Carl Czerny|czerny
-Fanny Mendelssohn|fanny hensel
-Amy Beach|beach
-Stephen Foster
-George M. Cohan|cohan
-Jerome Kern|kern
-Harold Arlen|arlen
-Hoagy Carmichael|carmichael
-Frederick Loewe|loewe|lerner and loewe
-Burt Bacharach|bacharach
-Marvin Hamlisch|hamlisch
-John Kander|kander|kander and ebb
-Jule Styne|styne
-Frank Loesser|loesser
-Meredith Willson
-Stephen Schwartz
-Claude-Michel Schonberg|schonberg|claude-michel schönberg
-Arthur Sullivan (Gilbert and Sullivan)|gilbert and sullivan|arthur sullivan|sullivan
-John Barry|barry
-Elmer Bernstein
-Maurice Jarre|jarre
-Nino Rota|rota
-Max Steiner|steiner
-Erich Wolfgang Korngold|korngold
-Alfred Newman
-Thomas Newman
-Alexandre Desplat|desplat
-Hildur Gudnadottir|hildur guðnadóttir|hildur
-Trent Reznor|reznor|trent reznor and atticus ross
-Jonny Greenwood|greenwood
-Rachel Portman|portman
-Carter Burwell|burwell
-James Newton Howard
-John Powell|powell
-Ramin Djawadi|djawadi
-Mark Mothersbaugh|mothersbaugh
-Vangelis
-Giorgio Moroder|moroder|giorgio
-Lalo Schifrin|schifrin
-Bill Conti|conti
-Michael Kamen|kamen
-Marc Shaiman|shaiman
-Justin Hurwitz|hurwitz
-Nicholas Britell|britell
-Terence Blanchard|blanchard
+Schoenberg
+Bartók|bartok
 Quincy Jones
-Vince Guaraldi|guaraldi
-Max Richter
-Ludovico Einaudi|einaudi
-Eric Whitacre|whitacre
-John Adams
-John Rutter|rutter
-Gorecki|henryk gorecki|górecki
-Krzysztof Penderecki|penderecki
-Gyorgy Ligeti|ligeti|györgy ligeti
-Karlheinz Stockhausen|stockhausen
-Pierre Boulez|boulez
-Tan Dun
-William Grant Still
-Nadia Boulanger|boulanger
-W.C. Handy|wc handy
-Billy Strayhorn|strayhorn
-Antonio Carlos Jobim|jobim
-Ryuichi Sakamoto|sakamoto
-Yann Tiersen|tiersen
-Johann Johannsson|jóhann jóhannsson|johannsson
-Patrick Doyle
-Clint Mansell|mansell
-Angelo Badalamenti|badalamenti
+Bizet
+Berlioz
+Giorgio Moroder|moroder|giorgio
+Hoagy Carmichael|carmichael
+John Barry|barry
+Thomas Tallis|tallis
+Pachelbel
+Mark Mothersbaugh|mothersbaugh
+Jonny Greenwood|greenwood
 John Carpenter
-Sherman Brothers|richard sherman|robert sherman|the sherman brothers|sherman
-Robert Lopez|kristen anderson-lopez|the lopezes|bobby lopez
-Pasek and Paul|benj pasek|justin paul
-Jason Robert Brown
-Jeanine Tesori|tesori
+Vangelis
+Purcell
+Arthur Sullivan (Gilbert and Sullivan)|gilbert and sullivan|arthur sullivan|sullivan
+Carl Orff|orff|carl
+Alexander Scriabin|scriabin
+Stephen Schwartz
+Ryuichi Sakamoto|sakamoto
 Jonathan Larson|larson
-Jerry Herman|herman
-Charles Strouse|strouse
-Jerry Bock
+Marvin Hamlisch|hamlisch
+Stephen Foster
+James Newton Howard
+Ramin Djawadi|djawadi
+Thomas Newman
+Kurt Weill|weill
+Aram Khachaturian|khachaturian
+Robert Lopez|kristen anderson-lopez|the lopezes|bobby lopez
+Stephen Sondheim|sondheim|stephen
+Astor Piazzolla|piazzolla
+Olivier Messiaen|messiaen
+Max Richter
+John Powell|powell
+Ludovico Einaudi|einaudi
+Carl Maria von Weber|von weber|weber
+Ludwig Göransson|ludwig goransson|goransson
+Christoph Willibald Gluck|gluck
+Randy Newman|newman
+Salieri
+Duke Ellington
+Elmer Bernstein
+George M. Cohan|cohan
+Joaquin Rodrigo|rodrigo|joaquin
+Cole Porter
+Vince Guaraldi|guaraldi
+Hildegard von Bingen|hildegard
+Jean-Baptiste Lully|lully
+James Horner
+Lalo Schifrin|schifrin
+Maurice Jarre|jarre
+Francis Poulenc|poulenc
+Michael Kamen|kamen
+Bill Conti|conti
+Alan Silvestri
+Antonio Carlos Jobim|jobim
+Harold Arlen|arlen
+Jerome Kern|kern
+Paul Hindemith|hindemith
+Leos Janacek|janacek|janáček
+Alfred Newman
+Alexandre Desplat|desplat
+Johann Johannsson|jóhann jóhannsson|johannsson
+Ottorino Respighi|respighi
+Pasek and Paul|benj pasek|justin paul
+C.P.E. Bach|cpe bach|carl philipp emanuel bach
+Hildur Gudnadottir|hildur guðnadóttir|hildur
+Saint-Saëns|saint saens
+Jean-Philippe Rameau|rameau
+Howard Shore
+Paganini
+Michael Giacchino|giacchino
+Strauss
+Manuel de Falla|de falla|falla
+Claude-Michel Schonberg|schonberg|claude-michel schönberg
+Carter Burwell|burwell
+John Cage
+Meredith Willson
+Palestrina|giovanni palestrina
+Alban Berg
+Jules Massenet|massenet
+Fanny Mendelssohn|fanny hensel
+Justin Hurwitz|hurwitz
+Nino Rota|rota
+Cesar Franck|franck|césar franck
+Henry Mancini|mancini
+Joe Hisaishi|hisaishi
+Luigi Boccherini|boccherini
+Karlheinz Stockhausen|stockhausen
+Richard Rodgers|rodgers and hammerstein
+Chevalier de Saint-Georges|joseph bologne|chevalier|saint-georges
+Max Bruch|bruch
+Anton Webern|webern
+John Kander|kander|kander and ebb
+Tomaso Albinoni|albinoni
+Angelo Badalamenti|badalamenti
+Marc Shaiman|shaiman
+Isaac Albeniz|albeniz|albéniz
+Jerry Goldsmith
+William Byrd
+Leo Delibes|delibes
+Toby Fox
+Sherman Brothers|richard sherman|robert sherman|the sherman brothers|sherman
+John Adams
+Heitor Villa-Lobos|villa-lobos|villa lobos
+Max Steiner|steiner
+Mussorgsky
+Billy Strayhorn|strayhorn
+Rimsky-Korsakov|rimsky korsakov
+Erich Wolfgang Korngold|korngold
+Frank Loesser|loesser
+Samuel Barber
+Nadia Boulanger|boulanger
+Gyorgy Ligeti|ligeti|györgy ligeti
+Mikhail Glinka|glinka
+Nicholas Britell|britell
+Franz Lehar|lehar|lehár
+Bernard Herrmann
+Arvo Pärt|arvo part|part
+Steve Reich
+Fauré|faure
+Amy Beach|beach
+Dieterich Buxtehude|buxtehude
+Koji Kondo
+Smetana
+Bellini
+Carl Czerny|czerny
+Jule Styne|styne
+Sousa
+Martin O'Donnell|marty odonnell|martin odonnell
+Carl Nielsen|nielsen
+Clara Schumann
+Terence Blanchard|blanchard
+Ruggero Leoncavallo|leoncavallo
+Pietro Mascagni|mascagni
+Nobuo Uematsu
+W.C. Handy|wc handy
+Monteverdi
+Bruckner
+Patrick Doyle
+John Rutter|rutter
+Muzio Clementi|clementi
+Paul Dukas|dukas
+Rachel Portman|portman
+Francois Couperin|couperin
+Krzysztof Penderecki|penderecki
+Borodin
+Offenbach
+Clint Mansell|mansell
+Eric Whitacre|whitacre
+Pierre Boulez|boulez
+Scarlatti
+Bear McCreary|mccreary
+Frederick Loewe|loewe|lerner and loewe
+Jason Robert Brown
+Leopold Mozart
+Charles Ives
+Jeremy Soule|soule
+Karl Jenkins
+Telemann
+Yann Tiersen|tiersen
+Brian Tyler
+Edgard Varese|varese|varèse
+Gorecki|henryk gorecki|górecki
 Percy Grainger|grainger
 Frederick Delius|delius
-William Walton
-Leroy Anderson
-Edgard Varese|varese|varèse
-Alberto Ginastera|ginastera
-Chevalier de Saint-Georges|joseph bologne|chevalier|saint-georges
-Monteverdi
-Telemann
-Scarlatti
-Corelli
-Paganini
-Offenbach
-Saint-Saëns|saint saens
-Fauré|faure
-Gounod
-Donizetti
-Bellini
-Smetana
-Mussorgsky
-Rimsky-Korsakov|rimsky korsakov
-Borodin
-Bruckner
-Salieri
-Cole Porter
-Duke Ellington
-Richard Rodgers|rodgers and hammerstein
-Stephen Sondheim|sondheim|stephen
-John Cage
-Steve Reich
-Arvo Pärt|arvo part|part
-Samuel Barber
-Charles Ives
-Howard Shore
-James Horner
-Alan Silvestri
-Jerry Goldsmith
-Henry Mancini|mancini
-Bernard Herrmann
-Randy Newman|newman
-Ludwig Göransson|ludwig goransson|goransson
-Michael Giacchino|giacchino
-Koji Kondo
-Nobuo Uematsu
-Joe Hisaishi|hisaishi
-Hildegard von Bingen|hildegard
-Clara Schumann
-Florence Price
-Josquin des Prez|josquin
-Guillaume de Machaut|machaut
-Heinrich Schutz|schutz|schütz
-John Field
-Johann Nepomuk Hummel|hummel
-Leopold Mozart
-Michael Haydn
-Francisco Tarrega|tarrega|tárrega
-Enrique Granados|granados
-Franz von Suppe|suppe|von suppé
-Alexander Glazunov|glazunov
-Darius Milhaud|milhaud|darius
-Edward MacDowell|macdowell
 Samuel Coleridge-Taylor|coleridge-taylor
-Lili Boulanger
-Ethel Smyth|smyth
-Barbara Strozzi|strozzi
-Ferde Grofe|grofe|grofé
-Virgil Thomson
-Elliott Carter
-Milton Babbitt|babbitt
-George Crumb|crumb
-Lou Harrison
-Henry Cowell|cowell
-Harry Partch|partch
-Morton Feldman|feldman
-Iannis Xenakis|xenakis
-Terry Riley
-John Tavener|tavener
-Toru Takemitsu|takemitsu
-Karl Jenkins
-Morten Lauridsen|lauridsen
-Michael Tippett|tippett
-Gerald Finzi|finzi|gerald
-Hubert Parry|parry
-Malcolm Arnold
-Miklos Rozsa|rozsa|rózsa
-Dimitri Tiomkin|tiomkin
-Basil Poledouris|poledouris
 Harry Gregson-Williams|gregson-williams
-Bear McCreary|mccreary
-David Arnold
-Brian Tyler
-Henry Jackman|jackman
-Lorne Balfe|balfe
-Junkie XL (Tom Holkenborg)|junkie xl|tom holkenborg|holkenborg
-Steve Jablonsky|jablonsky
-Shirley Walker|walker
-Germaine Franco
-Mike Post
-Jeremy Soule|soule
+Florence Price
+William Grant Still
+Donizetti
 Yoko Shimomura|shimomura
-Martin O'Donnell|marty odonnell|martin odonnell
-Toby Fox
-Tom Kitt
-Cy Coleman
-Mitch Leigh
+Gounod
+William Walton
+Corelli
+David Arnold
+Lorne Balfe|balfe
+Jerry Herman|herman
+Tan Dun
+Charles Strouse|strouse
+Mike Post
+John Field
+Jeanine Tesori|tesori
+Junkie XL (Tom Holkenborg)|junkie xl|tom holkenborg|holkenborg
+Terry Riley
+Josquin des Prez|josquin
+Leroy Anderson
+Jerry Bock
+Henry Jackman|jackman
+Francisco Tarrega|tarrega|tárrega
+Basil Poledouris|poledouris
+Lili Boulanger
+Iannis Xenakis|xenakis
+Alberto Ginastera|ginastera
+Johann Nepomuk Hummel|hummel
+Dimitri Tiomkin|tiomkin
+John Tavener|tavener
+Guillaume de Machaut|machaut
+Darius Milhaud|milhaud|darius
+Alexander Glazunov|glazunov
+Steve Jablonsky|jablonsky
+Morton Feldman|feldman
+Harry Partch|partch
+Miklos Rozsa|rozsa|rózsa
+Ethel Smyth|smyth
+Toru Takemitsu|takemitsu
+Heinrich Schutz|schutz|schütz
+Michael Haydn
+Henry Cowell|cowell
+Enrique Granados|granados
+Hubert Parry|parry
+Franz von Suppe|suppe|von suppé
+Gerald Finzi|finzi|gerald
+Elliott Carter
+Malcolm Arnold
 Galt MacDermot|macdermot
+Edward MacDowell|macdowell
+Morten Lauridsen|lauridsen
+Ferde Grofe|grofe|grofé
+George Crumb|crumb
+Virgil Thomson
+Barbara Strozzi|strozzi
+Milton Babbitt|babbitt
+Lou Harrison
+Michael Tippett|tippett
+Tom Kitt
+Shirley Walker|walker
+Cy Coleman
+Germaine Franco
+Mitch Leigh
 """, ['Name a famous composer'], MUS)
 simple('utensil', """
 Spoon
@@ -8918,315 +8918,315 @@ Sharktopus
 """, ['Name a famous horror movie villain or monster'], TV_)
 simple('painter', """
 Leonardo da Vinci|da vinci|leonardo
-Pablo Picasso|picasso
 Vincent van Gogh|van gogh
+Pablo Picasso|picasso
+Frida Kahlo|frida|kahlo
+Andy Warhol|warhol
 Michelangelo
+Salvador Dali|dali
+Bob Ross
 Claude Monet|monet
 Rembrandt
-Salvador Dali|dali
-Andy Warhol|warhol
-Frida Kahlo|frida|kahlo
-Bob Ross
-Henri Matisse|matisse
-Renoir
-Jackson Pollock|pollock
-Georgia O'Keeffe|okeeffe|georgia okeeffe
-Raphael
 Banksy
-Cezanne
-Degas
-Edvard Munch|munch
-Gustav Klimt|klimt
-Vermeer
+Jackson Pollock|pollock
 Basquiat
-Norman Rockwell|rockwell
-Manet|edouard manet
-Gauguin
-Botticelli|sandro botticelli
+Georgia O'Keeffe|okeeffe|georgia okeeffe
+Gustav Klimt|klimt
 Caravaggio
 Goya
-Kandinsky
-Edward Hopper|hopper
-Roy Lichtenstein|lichtenstein
-Rothko
+Henri Matisse|matisse
+Raphael
+Edvard Munch|munch
+Norman Rockwell|rockwell
 Magritte
-Chagall
-Seurat|georges seurat
-Titian
-El Greco
-Velazquez
-Hieronymus Bosch|bosch
-Turner|j.m.w. turner
-Whistler|james mcneill whistler
-Andrew Wyeth|wyeth
+Gauguin
+Vermeer
+Renoir
 Keith Haring|haring
-Hokusai
+Hieronymus Bosch|bosch
+Rothko
+Kandinsky
+Cezanne
 Diego Rivera|rivera
-Miro|joan miro
-Mondrian
-Donatello
-Thomas Kinkade|kinkade
-Grandma Moses
-John Singer Sargent|sargent
-Winslow Homer
-Mary Cassatt|cassatt
-Paul Klee|klee
-Egon Schiele|schiele
-Francis Bacon
+Degas
+Edward Hopper|hopper
 Lucian Freud
+Francis Bacon
+Botticelli|sandro botticelli
+Hokusai
+Chagall
+Roy Lichtenstein|lichtenstein
+Manet|edouard manet
+Yayoi Kusama|kusama
+John Singer Sargent|sargent
+Titian
 David Hockney|hockney
+William Blake
+Mondrian
+Velazquez
+Seurat|georges seurat
+Egon Schiele|schiele
+Miro|joan miro
+El Greco
+Thomas Kinkade|kinkade
+Andrew Wyeth|wyeth
+Peter Paul Rubens|rubens
+Mary Cassatt|cassatt
+Albrecht Dürer|durer|albrecht durer
+Donatello
+Millet|jean-francois millet
+Paul Klee|klee
+Toulouse-Lautrec|toulouse lautrec|henri de toulouse-lautrec
+Artemisia Gentileschi|gentileschi
+Willem de Kooning|de kooning
+Jan van Eyck|van eyck
+Grandma Moses
+Takashi Murakami|murakami
+Duchamp|marcel duchamp
+Hans Holbein|holbein
 Jasper Johns|johns
 Robert Rauschenberg|rauschenberg
-Willem de Kooning|de kooning
-Cy Twombly|twombly
-Gerhard Richter
-Yayoi Kusama|kusama
-Takashi Murakami|murakami
-Kehinde Wiley
-Amy Sherald
-Jacob Lawrence
-Grant Wood
-Thomas Hart Benton
-Thomas Cole
-Albert Bierstadt|bierstadt
-John James Audubon|audubon
-Gilbert Stuart|stuart
-Thomas Eakins|eakins
-Maxfield Parrish
-N.C. Wyeth|nc wyeth
-LeRoy Neiman
-Peter Max
-Thomas Gainsborough|gainsborough
-John Constable|constable
-William Blake
-Peter Paul Rubens|rubens
-Anthony van Dyck|van dyck
-Jan van Eyck|van eyck
-Pieter Bruegel|bruegel|brueghel|pieter bruegel the elder
-Albrecht Dürer|durer|albrecht durer
-Hans Holbein|holbein
-Frans Hals
-Giotto
-Fra Angelico
-Tintoretto
-Canaletto
-Artemisia Gentileschi|gentileschi
-Poussin|nicolas poussin
-Fragonard|jean-honore fragonard
+Winslow Homer
 Jacques-Louis David|jacques louis david
-Ingres|jean-auguste-dominique ingres
+Max Ernst
+Hilma af Klint
+Giotto
+John James Audubon|audubon
+Grant Wood
+John Constable|constable
+Cy Twombly|twombly
+Thomas Cole
 Delacroix|eugene delacroix
 Courbet|gustave courbet
-Millet|jean-francois millet
-Pissarro|camille pissarro
-Berthe Morisot|morisot
-Toulouse-Lautrec|toulouse lautrec|henri de toulouse-lautrec
-Henri Rousseau|rousseau
-Modigliani|amedeo modigliani
-Braque|georges braque
-Duchamp|marcel duchamp
-Max Ernst
-Malevich|kazimir malevich
-Tamara de Lempicka|lempicka
-Fernando Botero|botero
-David Alfaro Siqueiros|siqueiros
-José Clemente Orozco|orozco
-Hilma af Klint
-Helen Frankenthaler|frankenthaler
+Gerhard Richter
+Anthony van Dyck|van dyck
+Albert Bierstadt|bierstadt
 Lee Krasner|krasner
-Alice Neel
-Faith Ringgold
+Pissarro|camille pissarro
+Thomas Gainsborough|gainsborough
+Kehinde Wiley
+Maxfield Parrish
+Fernando Botero|botero
+Henri Rousseau|rousseau
+Berthe Morisot|morisot
+Fra Angelico
+Ingres|jean-auguste-dominique ingres
 Shepard Fairey
-KAWS|kaws
-Wyland
-Masaccio
-Piero della Francesca
-Paolo Uccello|uccello
-Andrea Mantegna|mantegna
-Giovanni Bellini|bellini
-Giorgione
-Correggio
-Parmigianino
-Veronese|paolo veronese
-Tiepolo|giovanni battista tiepolo
-Guido Reni|reni
-Annibale Carracci|carracci
-Rogier van der Weyden|van der weyden
-Hans Memling|memling
-Lucas Cranach|cranach
-Matthias Grunewald|grünewald|grunewald
-Jan Steen|steen
-Pieter de Hooch|de hooch
-Jacob van Ruisdael|ruisdael
-Judith Leyster|leyster
-Rachel Ruysch|ruysch
-Claude Lorrain|lorrain
-Georges de La Tour|de la tour
-Jean-Antoine Watteau|watteau
-Francois Boucher|boucher
-Jean-Baptiste-Simeon Chardin|chardin
-Elisabeth Vigee Le Brun|vigée le brun|vigee le brun
-Theodore Gericault|géricault|gericault
-Camille Corot|corot
-Honore Daumier|daumier
-Rosa Bonheur|bonheur
+Tintoretto
+Tamara de Lempicka|lempicka
+Malevich|kazimir malevich
+N.C. Wyeth|nc wyeth
+Peter Max
+Poussin|nicolas poussin
+Thomas Hart Benton
+Amy Sherald
+Braque|georges braque
+Gilbert Stuart|stuart
 William-Adolphe Bouguereau|bouguereau
+Frans Hals
+Thomas Eakins|eakins
+KAWS|kaws
 Jean-Leon Gerome|gérôme|gerome
-Alfred Sisley|sisley
-Gustave Caillebotte|caillebotte
-Eva Gonzales
-Paul Signac|signac
-Pierre Bonnard|bonnard
-Edouard Vuillard|vuillard
-Odilon Redon|redon
-Gustave Moreau|moreau
-Andre Derain|derain
-Maurice de Vlaminck|vlaminck
-Raoul Dufy|dufy
-Juan Gris|gris
-Fernand Leger|léger|leger
-Robert Delaunay|delaunay
-Sonia Delaunay
-Francis Picabia|picabia
-Chaim Soutine|soutine
-Giorgio De Chirico|de chirico
-Umberto Boccioni|boccioni
-Giorgio Morandi|morandi
-Oskar Kokoschka|kokoschka
-Ernst Ludwig Kirchner|kirchner
-Franz Marc|marc
-August Macke|macke
-Emil Nolde|nolde
-Max Beckmann|beckmann
-Otto Dix|dix
-George Grosz|grosz
-Theo Van Doesburg|van doesburg
-Yves Tanguy|tanguy
-Paul Delvaux|delvaux
+Canaletto
+Lucas Cranach|cranach
 Leonora Carrington|carrington
-Remedios Varo|varo
-Dorothea Tanning|tanning
-Bridget Riley|riley
-Peter Blake
-Frank Auerbach|auerbach
-L.S. Lowry|ls lowry|lowry
-Stanley Spencer
-Joshua Reynolds|reynolds
-William Hogarth|hogarth
-George Stubbs|stubbs
-John Everett Millais|millais
-Dante Gabriel Rossetti|rossetti
-William Holman Hunt
-Edward Burne-Jones|burne-jones
+Elisabeth Vigee Le Brun|vigée le brun|vigee le brun
+Helen Frankenthaler|frankenthaler
+David Alfaro Siqueiros|siqueiros
+Jacob Lawrence
 John William Waterhouse|waterhouse
-Lawrence Alma-Tadema|alma-tadema
-Frederic Leighton|leighton
+Dante Gabriel Rossetti|rossetti
+LeRoy Neiman
+John Everett Millais|millais
+L.S. Lowry|ls lowry|lowry
+Piero della Francesca
+Giorgio De Chirico|de chirico
+Odilon Redon|redon
+Gustave Caillebotte|caillebotte
+William Hogarth|hogarth
+George W. Bush|george bush
+Bob Dylan
+Winston Churchill|churchill
+Sylvester Stallone|stallone
+Theodore Gericault|géricault|gericault
+Jim Carrey
+Raja Ravi Varma|ravi varma
+Joshua Reynolds|reynolds
+Remedios Varo|varo
+Otto Dix|dix
+Gustave Moreau|moreau
+Pierre Bonnard|bonnard
+Anthony Hopkins
+Giovanni Bellini|bellini
+Jean-Antoine Watteau|watteau
+Franz Marc|marc
+Oskar Kokoschka|kokoschka
+Tony Bennett
 Frederic Edwin Church|frederic church|church
-Thomas Moran|moran
-George Caleb Bingham|bingham
-John Singleton Copley|copley
-Benjamin West
-Charles Willson Peale|peale
+Turner|j.m.w. turner
+Masaccio
+Camille Corot|corot
+Ai Weiwei
+José Clemente Orozco|orozco
+Rosa Bonheur|bonheur
+Guido Reni|reni
+Veronese|paolo veronese
+Rogier van der Weyden|van der weyden
+Alice Neel
+Claude Lorrain|lorrain
+Tiepolo|giovanni battista tiepolo
+Andrea Mantegna|mantegna
+Paul Signac|signac
+H.R. Giger|hr giger|giger
+Chaim Soutine|soutine
+Whistler|james mcneill whistler
+Amrita Sher-Gil|sher-gil
 John Trumbull|trumbull
-Emanuel Leutze|leutze
+Francois Boucher|boucher
+Lawrence Alma-Tadema|alma-tadema
+Alphonse Mucha|mucha
+Peter Blake
+Ernst Ludwig Kirchner|kirchner
+Giorgione
+Faith Ringgold
+Frederic Leighton|leighton
+Edward Burne-Jones|burne-jones
+Andrei Rublev|rublev
+Max Beckmann|beckmann
+William Holman Hunt
+Alfred Sisley|sisley
+Jeff Koons|koons
+Andre Derain|derain
+Damien Hirst|hirst
+Caspar David Friedrich|friedrich
+Annibale Carracci|carracci
 Frederic Remington|remington
+Ilya Repin|repin
+Margaret Keane|keane
+Honore Daumier|daumier
 Charles M. Russell|charles russell
+Francisco de Zurbaran|zurbarán|zurbaran
+Hans Memling|memling
+Paolo Uccello|uccello
+George Grosz|grosz
+Anselm Kiefer|kiefer
+Bridget Riley|riley
+Sonia Delaunay
+Georges de La Tour|de la tour
+Matthias Grunewald|grünewald|grunewald
+Correggio
+Frank Frazetta|frazetta
+Fernand Leger|léger|leger
+Umberto Boccioni|boccioni
+Jean-Baptiste-Simeon Chardin|chardin
+Ivan Aivazovsky|aivazovsky
+Hiroshige|utagawa hiroshige
+Pieter Bruegel|bruegel|brueghel|pieter bruegel the elder
+Jamie Wyeth
+Modigliani|amedeo modigliani
+Parmigianino
+Emil Nolde|nolde
+Benjamin West
+Fragonard|jean-honore fragonard
+Francis Picabia|picabia
+Robert Delaunay|delaunay
+Wayne Thiebaud|thiebaud
 George Catlin|catlin
+M.F. Husain|mf husain|husain
+Jan Steen|steen
+Giorgio Morandi|morandi
+Romare Bearden|bearden
+Dorothea Tanning|tanning
+Edouard Vuillard|vuillard
+Rachel Ruysch|ruysch
+Juan Gris|gris
+Arshile Gorky|gorky
+Judith Leyster|leyster
+Jacob van Ruisdael|ruisdael
+Arnold Bocklin|böcklin
+Joaquin Sorolla|sorolla
+Kerry James Marshall
+Raoul Dufy|dufy
+John Singleton Copley|copley
+Yves Tanguy|tanguy
+Chuck Close|close
+Josef Albers|albers
+George Stubbs|stubbs
+Pieter de Hooch|de hooch
+Wyland
+Joan Mitchell|mitchell
+Tom Thomson
+Ed Ruscha|ruscha
+Stanley Spencer
+Agnes Martin
 Childe Hassam|hassam
-William Merritt Chase|chase
+Kara Walker
+Alex Grey
+Yoshitomo Nara|nara
 Robert Henri|henri
+Emily Carr|carr
+Barnett Newman|newman
+Maurice de Vlaminck|vlaminck
+Charles Willson Peale|peale
+Sol LeWitt|lewitt
+Frank Auerbach|auerbach
+August Macke|macke
+Eva Gonzales
 George Bellows|bellows
+Anders Zorn|zorn
+Utamaro|kitagawa utamaro
+Frank Stella|stella
+Patrick Nagel|nagel
+Theo Van Doesburg|van doesburg
+Zhang Daqian
+Ivan Shishkin|shishkin
+Alma Thomas
+Thomas Moran|moran
+William Merritt Chase|chase
+Emanuel Leutze|leutze
+Paul Delvaux|delvaux
+Franz Kline|kline
+Georg Baselitz|baselitz
+Robert Motherwell|motherwell
+Hans Hofmann|hofmann
+Ellsworth Kelly|kelly
+Boris Vallejo|vallejo
+George Caleb Bingham|bingham
+Clyfford Still|still
+Horace Pippin|pippin
 John Sloan|sloan
 Marsden Hartley|hartley
+Bartolome Esteban Murillo|murillo
 Charles Demuth|demuth
-Stuart Davis
-Arthur Dove|dove
-John Steuart Curry
-Jamie Wyeth
-Horace Pippin|pippin
-Romare Bearden|bearden
-Alma Thomas
-Kerry James Marshall
-Kara Walker
 Mark Bradford
-Franz Kline|kline
-Robert Motherwell|motherwell
-Barnett Newman|newman
-Clyfford Still|still
-Arshile Gorky|gorky
-Hans Hofmann|hofmann
-Joan Mitchell|mitchell
-Agnes Martin
-James Rosenquist|rosenquist
-Tom Wesselmann|wesselmann
-Wayne Thiebaud|thiebaud
-Ed Ruscha|ruscha
-Richard Diebenkorn|diebenkorn
-Frank Stella|stella
-Ellsworth Kelly|kelly
-Josef Albers|albers
-Ad Reinhardt|reinhardt
-Sol LeWitt|lewitt
-Chuck Close|close
 Alex Katz|katz
 Philip Guston|guston
-Anselm Kiefer|kiefer
-Sigmar Polke|polke
-Georg Baselitz|baselitz
-Neo Rauch|rauch
-Yoshitomo Nara|nara
-Hiroshige|utagawa hiroshige
-Utamaro|kitagawa utamaro
-Sesshu|sesshū toyo
-Zhang Daqian
-Qi Baishi
-Xu Beihong
-Ai Weiwei
-Raja Ravi Varma|ravi varma
-M.F. Husain|mf husain|husain
-Amrita Sher-Gil|sher-gil
-Rufino Tamayo|tamayo
-Wifredo Lam|lam
-Tarsila do Amaral|tarsila
-Roberto Matta|matta
-Joaquin Sorolla|sorolla
-Francisco de Zurbaran|zurbarán|zurbaran
-Bartolome Esteban Murillo|murillo
 Jusepe de Ribera|ribera
-Antoni Tapies|tàpies|tapies
-Ilya Repin|repin
-Ivan Aivazovsky|aivazovsky
-Ivan Shishkin|shishkin
-Andrei Rublev|rublev
-Natalia Goncharova|goncharova
-Caspar David Friedrich|friedrich
-Arnold Bocklin|böcklin
-Ferdinand Hodler|hodler
-Akseli Gallen-Kallela|gallen-kallela
-Anders Zorn|zorn
+Richard Diebenkorn|diebenkorn
 Carl Larsson|larsson
+John Steuart Curry
+Stuart Davis
+Arthur Dove|dove
+James Rosenquist|rosenquist
+Wifredo Lam|lam
+Akseli Gallen-Kallela|gallen-kallela
 Vilhelm Hammershoi|hammershøi|hammershoi
-Alphonse Mucha|mucha
-Tom Thomson
-Emily Carr|carr
-Lawren Harris
+Roberto Matta|matta
+Qi Baishi
+Ad Reinhardt|reinhardt
+Tom Wesselmann|wesselmann
+Sesshu|sesshū toyo
+Natalia Goncharova|goncharova
+Tarsila do Amaral|tarsila
+Rufino Tamayo|tamayo
+Sigmar Polke|polke
 Sidney Nolan|nolan
+Ferdinand Hodler|hodler
+Xu Beihong
+Neo Rauch|rauch
+Antoni Tapies|tàpies|tapies
+Lawren Harris
 Arthur Boyd
-Damien Hirst|hirst
-Jeff Koons|koons
-Margaret Keane|keane
-Patrick Nagel|nagel
-Alex Grey
-H.R. Giger|hr giger|giger
-Frank Frazetta|frazetta
-Boris Vallejo|vallejo
-George W. Bush|george bush
-Winston Churchill|churchill
-Tony Bennett
-Bob Dylan
-Jim Carrey
-Sylvester Stallone|stallone
-Anthony Hopkins
 William Alexander|bill alexander
 """, ['Name a famous painter'], MIX)
 simple('parks', """
