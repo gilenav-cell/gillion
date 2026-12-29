@@ -357,6 +357,28 @@ A go-kart|go kart|go-kart|gokart;6.5
 A golf cart|golf cart;4
 A moped|moped;3
 A horse (one, by definition)|horse;1
+Ford Explorer;300
+Ford Bronco;300
+Toyota GR Corolla|gr corolla;300
+Dodge Charger (the V6)|dodge charger|charger;300
+Jeep Grand Cherokee|grand cherokee;293
+Chrysler Pacifica|pacifica;287
+Honda Pilot;285
+Nissan Pathfinder;284
+Honda Ridgeline;280
+Toyota Tacoma|tacoma;278
+Ford Ranger;270
+Toyota Highlander;265
+BMW 3 Series|bmw 330i;255
+Toyota Sienna;245
+Subaru BRZ|brz;228
+Honda Civic Type R|civic type r;315
+Volkswagen Golf R|golf r;315
+Ford Mustang EcoBoost|mustang ecoboost;315
+Chevy Camaro (the V6)|camaro|chevy camaro;335
+Chevy Silverado|silverado;355
+Toyota Tundra|tundra;389
+Nissan Z;400
 """, 'Cars', ['A general word (name one vehicle)|car|vehicle|truck engine|engine|suv|sports car'])
 for _t in (300, 150, 700, 1000, 50):
     closest(f'Name a car or other vehicle with closest to {_t} horsepower', 'Cars', 'k-horsepower', 'horsepower', _t, f'{_t} horsepower', HPW, lambda v: f'about {v:,g} horsepower', 'ratio', 3)

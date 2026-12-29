@@ -112,6 +112,23 @@ A rabbit|rabbit|bunny;1.3
 A goldfish|goldfish;0.5
 A mouse|mouse;0.3
 A hummingbird|hummingbird;0.3
+A fin whale|fin whale;70
+A right whale|right whale;50
+A gray whale|gray whale|grey whale;45
+A colossal squid|colossal squid;33
+A minke whale|minke whale;28
+A basking shark|basking shark;26
+A great hammerhead shark|hammerhead shark|hammerhead;18
+A southern elephant seal|elephant seal;18
+A Nile crocodile|nile crocodile;16
+A Burmese python|burmese python;16
+A narwhal (not counting the tusk)|narwhal;16
+A giant Pacific octopus (arm tip to arm tip)|giant pacific octopus|octopus;16
+A beluga whale|beluga;15
+A tiger shark|tiger shark;14
+A hippo|hippopotamus|hippo;13
+A white rhino|rhino|rhinoceros;13
+A bison|buffalo|bison;11
 """, SCI, ['A general word (name one animal)|animal|fish|snake|a snake|bird|lizard|a whale', 'Tall rather than long|giraffe|ostrich|flamingo'])
 for _t in (50, 10, 20, 3, 100):
     closest(f'Name a living animal that grows closest to {_t} feet long', SCI, 'k-animallen', 'animallen', _t, f'{_t} feet long', ANL, lambda v: f'about {v:g} feet', 'ratio', 3)

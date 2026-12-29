@@ -242,6 +242,44 @@ Todd Gurley|gurley;6082
 Reggie Bush;5490
 Gale Sayers|sayers;4956
 Bo Jackson;2782
+Ricky Watters|watters;10643
+Thomas Jones;10591
+Ottis Anderson|o.j. anderson;10273
+Terry Allen;8614
+Jim Taylor;8597
+Willis McGahee|mcgahee;8474
+Earnest Byner|byner;8261
+Roger Craig;8189
+Gerald Riggs;8188
+Mark Ingram;8111
+DeAngelo Williams;8096
+Freeman McNeil;8074
+Stephen Davis;8052
+Garrison Hearst|hearst;7966
+James Brooks;7962
+Chris Warren;7696
+Jamaal Charles;7563
+Jonathan Stewart;7335
+DeMarco Murray;7174
+Rodney Hampton;6897
+Curt Warner;6844
+Robert Smith;6818
+Wilbert Montgomery;6789
+Brian Westbrook|westbrook;6335
+Floyd Little;6323
+Ray Rice;6180
+Neal Anderson;6166
+Deuce McAllister;6096
+William Andrews;5986
+Larry Brown;5875
+Darren McFadden|mcfadden;5421
+Jamal Anderson;5336
+Lenny Moore;5174
+Billy Sims;5106
+Mike Alstott|alstott;5088
+Christian Okoye|okoye|nigerian nightmare;4897
+Paul Hornung|hornung;3711
+Darren Sproles|sproles;3552
 """, SP, ['A general word (name one running back)|running back|rb|a running back', 'Still playing in 2025 (retired backs only)|derrick henry|henry|saquon barkley|saquon|barkley|christian mccaffrey|mccaffrey|cmc|jonathan taylor|josh jacobs|bijan robinson|jahmyr gibbs|alvin kamara|kamara|nick chubb|chubb|aaron jones|joe mixon|james conner|tony pollard|breece hall'])
 for _t, _s in ((15000, '15,000'), (12000, '12,000'), (9000, '9,000'), (6000, '6,000'), (18000, '18,000')):
     closest(f'Name a retired NFL running back who ran for closest to {_s} yards in his career (regular season)', SP, 'k-rushing', 'rushing', _t, _s + ' yards', RSH, lambda v: f'{int(v):,} yards', 'ratio', 2.5)

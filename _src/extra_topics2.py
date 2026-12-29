@@ -4503,6 +4503,90 @@ Saved by the Bell;1989
 M*A*S*H|mash;1972
 The Golden Girls|golden girls;1985
 Home Improvement;1991
+Battlestar Galactica;2004
+Veronica Mars;2004
+The Good Place|good place;2016
+Atlanta;2016
+Barry;2018
+Mr. Robot|mr robot;2015
+Killing Eve;2018
+Hannah Montana;2006
+Wizards of Waverly Place;2007
+Drake & Josh|drake and josh;2004
+That's So Raven|thats so raven;2003
+Knight Rider;1982
+ALF;1986
+Heroes;2006
+Sherlock;2010
+Never Have I Ever;2020
+Sex Education;2019
+The Umbrella Academy|umbrella academy;2019
+Felicity;1998
+Twin Peaks;1990
+Deadwood;2004
+The Leftovers|leftovers;2014
+Avatar: The Last Airbender|avatar the last airbender|avatar;2005
+Gilligan's Island|gilligans island;1964
+Star Trek|star trek the original series;1966
+Derry Girls;2018
+Narcos;2015
+Chappelle's Show|chappelles show;2003
+Fleabag;2016
+Lizzie McGuire;2001
+Freaks and Geeks;1999
+Firefly;2002
+Insecure;2016
+Friday Night Lights;2006
+Six Feet Under;2001
+Boardwalk Empire;2010
+Fringe;2008
+Chuck;2007
+Alias;2001
+The Brady Bunch|brady bunch;1969
+The Twilight Zone|twilight zone;1959
+Miami Vice;1984
+Martin;1992
+Living Single;1993
+The Marvelous Mrs. Maisel|marvelous mrs maisel|mrs maisel;2017
+Jane the Virgin;2014
+Girls;2012
+Better Call Saul;2015
+Downton Abbey;2010
+Peaky Blinders;2013
+House of Cards;2013
+The Americans|americans;2013
+Silicon Valley;2014
+I Love Lucy;1951
+The Nanny|nanny;1993
+Justified;2010
+Cobra Kai;2018
+The Handmaid's Tale|handmaids tale;2017
+Veep;2012
+Orange Is the New Black|oitnb;2013
+Sons of Anarchy;2008
+True Blood;2008
+Pretty Little Liars;2010
+Star Trek: The Next Generation|star trek the next generation|tng;1987
+Family Ties;1982
+Scandal;2012
+The Good Wife|good wife;2009
+The Cosby Show|cosby show;1984
+Homeland;2011
+The Vampire Diaries|vampire diaries;2009
+Charmed;1998
+Monk;2002
+Castle;2009
+Family Matters;1989
+Roseanne;1988
+Beverly Hills, 90210|beverly hills 90210|90210;1990
+Smallville;2001
+Happy Days;1974
+Married... with Children|married with children;1987
+Shameless;2011
+Bones;2005
+Two and a Half Men;2003
+Supernatural;2005
+Gunsmoke;1955
 The Fresh Beat? ;0
 """.replace("The Fresh Beat? ;0\n", ""), POP)
 for t in [1988, 1996, 2003, 2010, 2018]:
