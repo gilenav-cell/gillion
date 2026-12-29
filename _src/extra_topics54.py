@@ -299,6 +299,13 @@ Emily Bronte|emily brontë;1
 Margaret Mitchell;1
 Oscar Wilde;1
 Sylvia Plath|plath;1
+Thomas Hardy|hardy;14
+Haruki Murakami|murakami;15
+Kazuo Ishiguro|ishiguro;8
+Sally Rooney;4
+Khaled Hosseini|hosseini;3
+Gillian Flynn;3
+Donna Tartt|tartt;3
 """, 'Books', ['A general word (name one author)|author|writer|novelist', 'Famous for plays, poems or picture books, not novels|shakespeare|dr seuss|edgar allan poe|poe|homer|maya angelou|robert frost'])
 for _t in (15, 6, 1, 50, 200):
     closest(f'Name a famous author who wrote closest to {_t} novels', 'Books', 'k-novels', 'novels', _t, f'{_t} novels', NOV,

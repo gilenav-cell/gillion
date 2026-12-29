@@ -1538,3 +1538,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap runtime songlen tracks filmcount broadwayyear | days 12-24 lists.
 - Gap pass: runtime tracks heisman derby fine. tonys +19 (extra_topics61.py), snlseasons +28 (extra_topics54.py), build 299. **Expected total is now 155856.**
 - NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap songlen filmcount broadwayyear caryear foodyear spaceyear hurricane tech stairs counties(closed 50 ok) albumyear charage indep mediayear toyyear oscarnoms fieldsize collegeyear albums numberones chainfounded grammys bandformed.
+- Gap pass: oscarnoms grammys albums fieldsize fine. tech +28 (extra_topics2.py), numberones +20 (extra_topics57.py), chainfounded +19 (extra_topics58.py), bandformed +34 (extra_topics56.py), build 300. **Expected total is now 155957.**
+- NEXT gap pass: famkids careerlen hitsong celebyear stadiumcap songlen filmcount broadwayyear caryear foodyear spaceyear hurricane stairs albumyear charage indep mediayear toyyear collegeyear invention eventfirst gameyear bookyear paintyear toonyear builtyear.
+- Gap pass: famkids stadiumcap filmcount spaceyear stairs indep mediayear all thorough, no changes.
+- NEXT gap pass (small lists first, they are where gaps live): mountain(40) novels(41) seriesbooks(50) members(40) hurricane(52) filmbudget(54) animallen(40) alphabets(49) rainfall(50) julyhigh(46) abv(54) lightyears(58) horsepower(52) deserts(54); then thin tvshow/rushing; then zero-score review.

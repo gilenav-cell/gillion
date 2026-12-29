@@ -198,6 +198,21 @@ for _t in (5, 20, 60, 2, 200):
 BKS = _nl('seriesbooks', """
 The Berenstain Bears|berenstain bears;300
 Rainbow Magic|rainbow magic;250
+Wings of Fire;15
+Alex Rider;14
+Sookie Stackhouse (the True Blood books)|sookie stackhouse|southern vampire mysteries|true blood;13
+Left Behind;16
+Pretty Little Liars;16
+The Dresden Files|dresden files;17
+The Expanse;9
+Artemis Fowl;8
+The Mortal Instruments|mortal instruments;6
+Earthsea;6
+Foundation (Isaac Asimov)|foundation;7
+The Stormlight Archive|stormlight archive|stormlight;5
+The Bad Guys|bad guys;20
+Hercule Poirot (the novels)|poirot|hercule poirot;33
+The Kingkiller Chronicle|kingkiller chronicle|name of the wind;2
 Sweet Valley High;181
 The Baby-Sitters Club|baby-sitters club|babysitters club|baby sitters club;131
 Goosebumps (the original run)|goosebumps;62

@@ -372,6 +372,19 @@ for _t in (2010, 1995, 1980, 2022, 1965):
 
 MEM = _nl('members', """
 FIFA (member associations)|fifa;211
+The Gulf Cooperation Council|gcc|gulf cooperation council;6
+The Soviet Union (republics)|soviet union|ussr;15
+Yugoslavia (republics)|yugoslavia;6
+Austria (states)|austria;9
+South Africa (provinces)|south africa;9
+The Netherlands (provinces)|netherlands|holland;12
+Malaysia (states)|malaysia;13
+Spain (autonomous communities)|spain;17
+Italy (regions)|italy;20
+Argentina (provinces)|argentina;23
+Nigeria (states)|nigeria;36
+Japan (prefectures)|japan;47
+The G8|g8;8
 The International Olympic Committee|ioc|olympics|olympic committee;206
 Interpol;196
 The United Nations|un|united nations;193

@@ -253,6 +253,37 @@ Kangchenjunga;28169
 Lhotse;27940
 Table Mountain;3558
 Stone Mountain;1686
+Clingmans Dome (Kuwohi)|clingmans dome|kuwohi;6643
+Mount Le Conte|le conte|mt leconte;6593
+Grandfather Mountain;5946
+Mount Marcy|marcy;5344
+Spruce Knob;4863
+Brasstown Bald;4784
+Mount Mansfield;4395
+Snowdon|yr wyddfa;3560
+Scafell Pike;3209
+Old Rag|old rag mountain;3284
+Camelback Mountain|camelback;2704
+Sugarloaf Mountain (Rio)|sugarloaf;1299
+Diamond Head;762
+Whistler Mountain|whistler;7156
+Guadalupe Peak;8751
+Zugspitze;9718
+Lassen Peak|mount lassen;10457
+Mount Baker;10781
+Mammoth Mountain;11053
+Mount Adams;12281
+Mount Erebus|erebus;12448
+Humphreys Peak;12633
+Mount Robson;12972
+The Eiger|eiger;13015
+Mount Kinabalu|kinabalu;13435
+Grand Teton;13775
+Longs Peak;14259
+Popocatepetl|popocatépetl;17802
+Nanga Parbat;26660
+Krakatoa;2667
+Mount Pinatubo|pinatubo;4875
 Mauna Loa;13679
 Mount Kosciuszko|kosciuszko;7310
 Vinson Massif|mount vinson|vinson;16050

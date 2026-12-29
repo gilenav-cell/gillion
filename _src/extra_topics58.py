@@ -256,6 +256,53 @@ Halloween (1978)|halloween;0.3
 The Blair Witch Project|blair witch|blair witch project;0.06
 Clerks;0.027
 Paranormal Activity;0.015
+Speed;30
+Knocked Up;30
+Crazy Rich Asians;30
+The Notebook|notebook;29
+Aladdin (1992)|aladdin;28
+Die Hard;28
+The 40-Year-Old Virgin|40 year old virgin;26
+Anchorman;26
+Rain Man;25
+The Shawshank Redemption|shawshank redemption|shawshank;25
+Goodfellas;25
+Beauty and the Beast (1991)|beauty and the beast;25
+Mrs. Doubtfire|mrs doubtfire;25
+Hidden Figures;25
+Ghost;22
+Schindler's List|schindlers list;22
+Elf;33
+Se7en|seven;33
+Return of the Jedi;32.5
+It (2017)|it;35
+A Star Is Born (2018)|a star is born;36
+Twilight;37
+The Sixth Sense|sixth sense;40
+Wedding Crashers;40
+Knives Out;40
+Raiders of the Lost Ark|raiders;20
+The Silence of the Lambs|silence of the lambs;19
+A Quiet Place|quiet place;17
+Pitch Perfect;17
+Dumb and Dumber;17
+Top Gun;15
+Slumdog Millionaire;15
+The King's Speech|kings speech;15
+Beetlejuice;15
+Pretty Woman;14
+Black Swan;13
+Clueless;12
+American Pie;11
+Good Will Hunting;10
+Lady Bird;10
+Fargo;7
+Grease;6
+Dirty Dancing;6
+Shrek;60
+The Hunger Games|hunger games;78
+Finding Nemo;94
+Gladiator;103
 """, POP, ['A general word (name one movie)|movie|film|blockbuster|indie movie'])
 def _fmt_fbg(v): return f'about ${v:g} million' if v >= 1 else f'about ${int(round(v * 1000)):,},000'
 for _t, _s in ((100, '$100 million'), (10, '$10 million'), (1, '$1 million'), (300, '$300 million'), (30, '$30 million')):
