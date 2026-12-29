@@ -2391,7 +2391,7 @@ Physical
 9 to 5|nine to five
 Islands in the Stream
 Endless Love
-All Night Long
+All Night Long|all night long (all night)
 Hello
 Say You, Say Me|say you say me
 What's Love Got to Do with It|whats love got to do with it
@@ -2468,6 +2468,271 @@ Fast Car
 Luka
 Sweet Caroline is wrong
 We Are the World
+Bette Davis Eyes
+Hit Me with Your Best Shot
+Love Is a Battlefield
+I Still Haven't Found What I'm Looking For
+Where the Streets Have No Name
+Sunday Bloody Sunday
+Just Can't Get Enough|just cant get enough
+Love Will Tear Us Apart
+Crazy Train
+Patience
+Nothin' but a Good Time|nothing but a good time
+Talk Dirty to Me
+Round and Round
+We're Not Gonna Take It|were not gonna take it
+I Wanna Rock
+Cum On Feel the Noize|come on feel the noise
+Photograph
+Love Bites
+Rock of Ages
+Dr. Feelgood
+Girls, Girls, Girls|girls girls girls
+Home Sweet Home
+Kickstart My Heart
+Panama
+Hot for Teacher
+Sister Christian
+Heat of the Moment
+Can't Fight This Feeling|cant fight this feeling
+Separate Ways (Worlds Apart)|separate ways
+Any Way You Want It
+You Make My Dreams|you make my dreams come true
+Maneater
+Private Eyes
+Out of Touch
+I Can't Go for That (No Can Do)|i cant go for that
+Kiss on My List
+Up Where We Belong
+Lady
+Dancing on the Ceiling
+Wanna Be Startin' Somethin'|wanna be startin something
+P.Y.T. (Pretty Young Thing)|pyt
+Human Nature
+Raspberry Beret
+I Would Die 4 U|i would die for you
+Control
+What Have You Done for Me Lately
+Miss You Much
+Forever Your Girl
+Opposites Attract
+Cold Hearted
+How Will I Know
+Greatest Love of All
+Saving All My Love for You
+So Emotional
+Didn't We Almost Have It All
+Lucky Star
+Into the Groove
+Open Your Heart
+Express Yourself
+Cherish
+Crazy for You
+Live to Tell
+True Blue
+Who's That Girl|whos that girl
+She Bop
+True Colors
+All Through the Night
+Our Lips Are Sealed
+Vacation
+Mad About You
+I Think We're Alone Now|i think were alone now
+Shake Your Love
+Only in My Dreams
+Lost in Your Eyes
+Electric Youth
+Toy Soldiers
+Wild Thing
+Funky Cold Medina
+Bust a Move
+Parents Just Don't Understand
+The Message|message
+Fight the Power
+Straight Outta Compton
+Me Myself and I
+Just a Friend
+It Takes Two
+Super Freak
+Give It to Me Baby
+Celebration
+Get Down on It
+Let's Groove|lets groove
+Ain't Nobody|aint nobody
+I'm Coming Out|im coming out
+Upside Down
+Let's Hear It for the Boy|lets hear it for the boy
+I Feel for You
+Rhythm of the Night
+Word Up!|word up
+Oh Sheila
+Candy Girl
+Cool It Now
+Mr. Telephone Man
+My Prerogative
+Every Little Step
+Don't Be Cruel|dont be cruel
+Roni
+Rock Steady
+Just Got Paid
+Pump Up the Jam
+Rhythm Is Gonna Get You
+Conga
+1-2-3
+Anything for You
+Don't Wanna Lose You
+Pass the Dutchie
+Electric Avenue
+Need You Tonight
+Never Tear Us Apart
+New Sensation
+What You Need
+Don't Dream It's Over|dont dream its over
+Our House
+Town Called Malice
+Ghost Town
+Two Tribes
+The Reflex|reflex
+Save a Prayer
+Gold
+Don't Go|dont go
+Only You
+Situation
+Bizarre Love Triangle
+People Are People
+Personal Jesus
+Head over Heels
+Mad World
+It's a Sin|its a sin
+Always on My Mind
+You Spin Me Round (Like a Record)|you spin me round
+Together Forever
+I Should Be So Lucky
+The Loco-Motion|locomotion
+Venus
+Cruel Summer
+Here Comes the Rain Again
+Would I Lie to You?|would i lie to you
+There Must Be an Angel
+Rock Me Amadeus
+Der Kommissar
+Listen to Your Heart
+The Lady in Red|lady in red
+I Just Called to Say I Love You
+Part-Time Lover|part time lover
+Ebony and Ivory
+Say Say Say
+The Girl Is Mine|girl is mine
+Tell Her About It
+You May Be Right
+The Longest Time|longest time
+Allentown
+I'm Still Standing|im still standing
+I Guess That's Why They Call It the Blues
+Sad Songs (Say So Much)|sad songs
+Nikita
+Little Lies
+Everywhere
+Big Love
+Gypsy
+Edge of Seventeen
+Stand Back
+Stop Draggin' My Heart Around|stop draggin my heart around
+Runnin' Down a Dream|running down a dream
+Refugee
+Don't Come Around Here No More
+The Boys of Summer|boys of summer
+Dirty Laundry
+The Heat Is On|heat is on
+You Belong to the City
+Smuggler's Blues
+Brothers in Arms
+Radio Ga Ga
+I Want to Break Free
+Crazy Little Thing Called Love
+A Kind of Magic|kind of magic
+Who Wants to Live Forever
+Let's Dance|lets dance
+Modern Love
+China Girl
+Ashes to Ashes
+Higher Love
+Simply Irresistible
+Roll with It
+Valerie
+Missing You
+The Search Is Over|search is over
+I Can't Hold Back
+Burning Heart
+No Easy Way Out
+St. Elmo's Fire (Man in Motion)|st. elmos fire|man in motion
+Axel F
+Neutron Dance
+Shakedown
+The NeverEnding Story|neverending story
+Holding Out for a Hero
+Its Raining Men|it's raining men
+Gloria
+Self Control
+Burning Down the House
+Once in a Lifetime
+Road to Nowhere
+And She Was
+It's the End of the World as We Know It (And I Feel Fine)|its the end of the world as we know it
+The One I Love|one i love
+Stand
+Orange Crush
+Lovesong
+Close to Me
+Boys Don't Cry|boys dont cry
+How Soon Is Now?|how soon is now
+This Charming Man
+There Is a Light That Never Goes Out
+I Melt with You
+Pretty in Pink
+If You Leave
+Somebody's Watching Me|somebodys watching me
+Cars
+Turning Japanese
+Mexican Radio
+Space Age Love Song
+Send Me an Angel
+Obsession
+Voices Carry
+The Promise|promise
+Forever Young
+Big in Japan
+Lips Like Sugar
+Under the Milky Way
+Whats on Your Mind (pure Energy)|what's on your mind
+Pump Up the Volume
+Rockit
+Planet Rock
+White Lines (Don't Don't Do It)|white lines
+The Breaks|breaks
+Jam on It
+Roxanne, Roxanne|roxanne roxanne
+La Di Da Di
+Paul Revere
+No Sleep till Brooklyn|no sleep til brooklyn
+Brass Monkey
+Rock Box
+My Adidas
+King of Rock
+I Need Love
+Going Back to Cali
+I'm Bad|im bad
+Paid in Full
+Children's Story|childrens story
+Tramp
+Supersonic
+Rebel Without a Pause
+Bring the Noise
+Don't Believe the Hype|dont believe the hype
+Colors
+6 in the Mornin'|6 in the morning
+Boyz-n-the-Hood|boyz n the hood
 Don't Stop Believin twice is wrong
 """.replace("Don't Stop 'Til You Get Enough is wrong\n", '').replace('Open Your Heart is wrong\n', '').replace('My Sharona is wrong\n', '').replace('Sweet Caroline is wrong\n', '').replace("Don't Stop Believin twice is wrong\n", ''), """
 Bohemian Rhapsody

@@ -1244,3 +1244,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 231 - deepen_105/106: d_90ssitcom 119->~174, d_80stv 229->294. RULE (again): only drop a pick when it is truly off-category; shows that ran into the decade count.
 - NEXT: d_newsitcoms, d_newdramas, d_90snotsitcom, d_procedurals, d_realitycomp; d_psxbox; decade songs/movies; things lists; d_actors/actresses; then Daily 29-32 Rare; final report.
+
+## Build 232 - deepen_107/108: d_realitycomp 133->197, d_procedurals 176->253, d_actors and d_actresses deepened.
+- NEXT: decade songs (d_60s..2020s), decade movies, d_newsitcoms/newdramas/90snotsitcom, d_psxbox, things lists; then Daily 29-32 Rare; final report.
