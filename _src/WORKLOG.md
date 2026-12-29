@@ -1377,3 +1377,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 262 shipped (29 Dec ~1:15pm ET)
 - Done day 15 (10 Jan): d_bnames(name) d_musicals d_usbands(--hints band,group) d_noneuro(--hints country). d_bedroom skipped. aliaschk 0.
 - NEXT: day 16 (d_placesongs, d_procedurals, d_mensingers --hints singer,musician,entertainer, d_reptiles wiki + species fixes; d_office skip), day 17 (d_dnames, d_threestars, d_olympics?; d_livingroom, d_subjects skip), 18...
+
+## Build 263 shipped (29 Dec ~1:30pm ET)
+- Done day 16 (11 Jan): d_placesongs d_procedurals d_mensingers(--hints singer,musician,entertainer) d_reptiles(wiki; tail has species-name gaps). d_office skipped. aliaschk 0.
+- NEXT: day 17 (d_dnames name, d_threestars films, d_olympics [wiki hints sport?]; d_livingroom, d_subjects skip), day 18 (d_knames, d_colorsongs, d_oneword films (1110!), d_influencers people, d_asiacities), 19...

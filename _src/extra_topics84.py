@@ -21407,184 +21407,184 @@ Otter
 _rare_turn('Name a first name that starts with the letter D (boy or girl)', MIX, 'd_dnames', """
 David|dave|davey
 Daniel|dan|danny
-Donald|don|donnie
 Diana|diane
-Donna
-Dylan
 Derek|derrick
-Dennis
-Douglas|doug
-Dorothy|dot|dottie
-Deborah|debbie|deb|debra
-Destiny
-Dakota
-Daisy
-Danielle
+Donald|don|donnie
 Dominic|dominick|dom
-Damian|damien
-Darren|darin
+Dennis
 Dean
-Devin|devon
-Drew
-Dustin
-Dwayne|duane
-Dale
-Dana
-Darlene
-Dawn
+Douglas|doug
+Danielle
 Denise
-Desiree
-Dolly
-Dora
-Doris
-Delilah
-Delaney
-Daphne
-Dahlia
-Darcy
-Daria
-Darla
-Davina
-Dayana
-Deanna
-Dee
-Deirdre
-Delia
-Della
-Demi
-Dina
-Dixie
-Dominique
-Dolores|delores
-Dalton
+Daisy
+Dana
+Drew
 Damon
-Dane
-Dante
-Darius
-Darnell
+Devin|devon
+Dylan
+Dallas
+Damian|damien
+Deborah|debbie|deb|debra
+Deanna
+Darren|darin
 Darrell|daryl
-Darwin
-Dashiell|dash
-Davis
-Dawson
-Deacon
-Declan
-Demetrius
-Denzel
-Desmond
-Dexter
+Dale
+Dustin
+Donna
+Desiree
+Donovan
+Dorothy|dot|dottie
+Dwayne|duane
+Darryl
+Dawn
+Dante
 Diego
+Darius
+Dexter
+Destiny
+Dane
+Desmond
+Daphne
+Demetrius
+Darlene
+Dwight
+Daniela
+Dalton
+Darnell
+Davis
+Dakota
 Dillon
-Dirk
+Dorian
+DeAndre|deandre
+Doris
+Delaney
+Delilah
+Drake
+Dominique
+Dena
+Dawson
+Darla
 Dion
+Dolores|delores
+Duncan
+Dora
+Dianne
+Dina
+Darcy
+Declan
+Donnell
+Darwin
+Doreen
+Danna
+Delia
+Delbert
+Deon
+Donny
+DeShawn|deshawn
+Diamond
+Denny
+Della
+Deirdre
+Dirk
+Dewey
+Doyle
+Demarcus
+Denver
+Dayna
+Domingo
+Dulce
+Dusty
+Dixie
+Deena
+Dee
+Deangelo
+Dayana
+Dahlia
+Dara
+Dino
+Demi
+Dayton
+Daxton
+Deja
+Dax
+Deacon
+Debby
+Danica
+Dwain
+Demetria
+Dorothea
+Dionne
+Duke
+Dick
+Dudley
+Denzel
+Dinah
+Dolly
+Davina
+Draven
+Delmar
+Devante
+Domenic
+Dream
+Damaris
+Dalia
+Derrell
+Dori
+Dickie
+Dorinda
+Deion
+Delphine
+Darby
+Dedrick
+Daria
+Dewitt
+Daisha
+Deandra
+Diandra
+Dorcas
+Desi
+Donal
+Dyan
+Dashiell|dash
 Dmitri|dimitri
 Dolph
-Donovan
-Dorian
 Draco
-Drake
-Dudley
-Duke
-Duncan
-Dwight
-Dax
-Daxton
-DeAndre|deandre
-DeShawn|deshawn
-Deion
-Demarcus
-Denny
-Deon
-Dewey
-Dick
 Diesel
-Dino
 Dixon
-Domingo
 Dov
-Doyle
 Duffy
-Dusty
 Dutch
 Dagny
-Daisha
-Dalia
-Dallas
-Daniela
-Darryl
-Denver
-Dianne
-Damaris
-Danica
-Danna
-Dara
-Darby
 Dasha
 Davida
-Dayna
-Deandra
 Dede
-Deja
 Delfina
-Delphine
-Demetria
-Dena
-Desi
-Diamond
-Dinah
-Doreen
-Dayton
-Deangelo
-Debby
-Dedrick
-Dionne
 Divya
 Dody
 Domenica
 Donatella
 Dory
-Dream
 Drea
-Dulce
-Dyan
-Deena
-Delbert
-Delmar
 Delroy
 Delta
-Derrell
 Dessa
 Detlef
 Dev
-Devante
-Dewitt
 Dex
 Dezi
-Diandra
-Dickie
 Diedrich
 Dieter
 Dilbert
 Dinesh
 Dobie
 Dodie
-Domenic
-Donal
 Donato
-Donnell
-Donny
-Dorcas
-Dori
-Dorinda
-Dorothea
-Draven
 Dre
 Dru
 Drusilla
 Duff
 Dunstan
 Durward
-Dwain
 Dylann
 """, """
 Tom
@@ -21620,187 +21620,187 @@ Ben
 """)
 
 _rare_turn('Name a movie starring Will Smith, Denzel Washington or Samuel L. Jackson', POP, 'd_threestars', """
-Men in Black
-Pulp Fiction
-Training Day
-Independence Day
-Bad Boys
-Remember the Titans
-The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
-Hitch
-I Am Legend
-The Avengers|avengers
-Aladdin
-Malcolm X
-Django Unchained|django
-Jurassic Park
-Snakes on a Plane
-The Equalizer|equalizer
-Glory
-Man on Fire
-American Gangster
-Ali
-Hancock
-I, Robot|i robot
-Men in Black II|men in black 2
-Men in Black 3
-Bad Boys II|bad boys 2
-Bad Boys for Life
-Bad Boys: Ride or Die|bad boys ride or die
-King Richard
-Suicide Squad
-Wild Wild West
-Enemy of the State
-Shark Tale
-Seven Pounds
-Concussion
-Focus
-Gemini Man
-Bright
-After Earth
-Emancipation
-Six Degrees of Separation
-The Legend of Bagger Vance|legend of bagger vance
-Collateral Beauty
-Spies in Disguise
-Flight
-The Book of Eli|book of eli
-Inside Man
-The Hurricane|hurricane
-Philadelphia
-Crimson Tide
-The Pelican Brief|pelican brief
-John Q|john q.
-Antwone Fisher
-The Great Debaters|great debaters
-Fences
-The Magnificent Seven|magnificent seven
-Unstoppable
-The Taking of Pelham 123|taking of pelham 123
-Deja Vu|déjà vu
-Out of Time
-The Manchurian Candidate|manchurian candidate
-The Bone Collector|bone collector
-The Siege|siege
-Fallen
-Courage Under Fire
-The Preacher's Wife|preachers wife
-Devil in a Blue Dress
-Mo' Better Blues|mo better blues
-He Got Game
-Much Ado About Nothing
-Cry Freedom
-A Soldier's Story|soldiers story
-Safe House
-2 Guns|two guns
-The Equalizer 2|equalizer 2
-The Equalizer 3|equalizer 3
-Roman J. Israel, Esq.|roman j israel esq
-The Little Things|little things
-The Tragedy of Macbeth|tragedy of macbeth|macbeth
-Gladiator II|gladiator 2
-Highest 2 Lowest
-Ricochet
-Virtuosity
-Jackie Brown
-A Time to Kill|time to kill
-Die Hard with a Vengeance|die hard 3
-The Negotiator|negotiator
-Shaft
-Unbreakable
-Glass
-Coach Carter
-The Incredibles|incredibles
-Incredibles 2
-Iron Man
-Iron Man 2
-Captain America: The Winter Soldier|winter soldier
-Avengers: Age of Ultron|age of ultron
-Captain Marvel
-Spider-Man: Far From Home|far from home
 Avengers: Endgame|endgame
+Jurassic Park
+Gladiator II|gladiator 2
+Pulp Fiction
+I, Robot|i robot
+The Avengers|avengers
+Goodfellas
 Avengers: Infinity War|infinity war
 The Marvels|marvels
+Avengers: Age of Ultron|age of ultron
+Iron Man
+Django Unchained|django
+A Time to Kill|time to kill
+Flight
+Man on Fire
+I Am Legend
+American Gangster
 Star Wars: Episode I - The Phantom Menace|phantom menace|the phantom menace|star wars: the phantom menace|episode i
-Attack of the Clones
-Revenge of the Sith
-Kingsman: The Secret Service|kingsman
-The Hateful Eight|hateful eight
-Kong: Skull Island|kong skull island
-The Hitman's Bodyguard|hitmans bodyguard
-xXx|xxx|triple x
-S.W.A.T.|swat
-Jumper
-Deep Blue Sea
-Goodfellas
-Coming to America
-Do the Right Thing
-Jungle Fever
-Patriot Games
+Spider-Man: Far From Home|far from home
+The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
+Independence Day
 True Romance
-Sphere
-The Long Kiss Goodnight|long kiss goodnight
-Eve's Bayou|eves bayou
-Rules of Engagement
-Changing Lanes
-Black Snake Moan
 1408
-Lakeview Terrace
+Captain Marvel
+The Hateful Eight|hateful eight
+The Incredibles|incredibles
+Glass
+Training Day
+Remember the Titans
+The Equalizer|equalizer
+Captain America: The Winter Soldier|winter soldier
+Aladdin
+Suicide Squad
+Bad Boys: Ride or Die|bad boys ride or die
+Oldboy
+Men in Black
+Iron Man 2
+Kingsman: The Secret Service|kingsman
+Kong: Skull Island|kong skull island
+Hancock
+Revenge of the Sith
+Argylle
+Do the Right Thing
+Jackie Brown
+Unbreakable
+The Equalizer 3|equalizer 3
+Philadelphia
+Attack of the Clones
+The Book of Eli|book of eli
+Crimson Tide
+The Magnificent Seven|magnificent seven
+Incredibles 2
+Inside Man
+Kill Bill: Volume 2|kill bill vol 2|kill bill 2
+Unstoppable
+Glory
+Highest 2 Lowest
+The Equalizer 2|equalizer 2
+Coming to America
+The Pelican Brief|pelican brief
+Cleaner
+The Garfield Movie|garfield movie
+Enemy of the State
+Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
+Shark Tale
 The Other Guys|other guys
+Patriot Games
+Jumper
+John Q|john q.
+The Legend of Tarzan|legend of tarzan
+Roman J. Israel, Esq.|roman j israel esq
+Men in Black 3
+King Richard
+Bad Boys for Life
+After Earth
+Deep Blue Sea
+Die Hard with a Vengeance|die hard 3
+Gemini Man
+Hitch
+Men in Black II|men in black 2
+Malcolm X
+Fences
+Deja Vu|déjà vu
+Seven Pounds
+Bad Boys
+xXx|xxx|triple x
+Ali
+The Little Things|little things
+Coach Carter
+The Tragedy of Macbeth|tragedy of macbeth|macbeth
+Wild Wild West
+Menace II Society|menace ii society|menace 2 society
+Emancipation
+S.W.A.T.|swat
+Spiral|spiral from the book of saw
+Shaft
+Snakes on a Plane
+Sphere
+The Taking of Pelham 123|taking of pelham 123
+Spies in Disguise
+The Long Kiss Goodnight|long kiss goodnight
+Bad Boys II|bad boys 2
+The Legend of Bagger Vance|legend of bagger vance
+The Manchurian Candidate|manchurian candidate
+Fallen
+Bright
+Black Snake Moan
+Anchorman 2: The Legend Continues|anchorman 2
+The Siege|siege
+Jungle Fever
+Mississippi Masala
+The Hurricane|hurricane
+Concussion
 RoboCop|robocop
 Turbo
-Big Game
-The Legend of Tarzan|legend of tarzan
-Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
-The Banker|banker
-Spiral|spiral from the book of saw
-The Protege|the protégé
-Argylle
-The Piano Lesson|piano lesson
-The Garfield Movie|garfield movie
-Kill Bill: Volume 2|kill bill vol 2|kill bill 2
 Juice
-Menace II Society|menace ii society|menace 2 society
-Hard Eight
-Amos & Andrew|amos and andrew
-Loaded Weapon 1|national lampoon's loaded weapon 1
-The Red Violin|red violin
-Formula 51|the 51st state
-Basic
-Twisted
-In My Country
-The Man|man
-Freedomland
-Home of the Brave
-Resurrecting the Champ
-Cleaner
-Soul Men
-The Spirit|spirit
-Mother and Child
-Meeting Evil
-Reasonable Doubt
-Oldboy
-Chi-Raq|chi raq
-Cell
-Made in America
-Where the Day Takes You
-Winter's Tale|winters tale
-Anchorman 2: The Legend Continues|anchorman 2
+The Bone Collector|bone collector
 Jersey Girl
-Carbon Copy
-Power
-For Queen and Country
-The Mighty Quinn|mighty quinn
-Heart Condition
-Mississippi Masala
+2 Guns|two guns
+Hard Eight
+Much Ado About Nothing
+The Negotiator|negotiator
+Rules of Engagement
+He Got Game
+Safe House
+The Piano Lesson|piano lesson
+Focus
+Eve's Bayou|eves bayou
+The Hitman's Bodyguard|hitmans bodyguard
+Winter's Tale|winters tale
+The Banker|banker
+Out of Time
+Six Degrees of Separation
+Collateral Beauty
+Courage Under Fire
+Loaded Weapon 1|national lampoon's loaded weapon 1
+Devil in a Blue Dress
+Lakeview Terrace
+The Protege|the protégé
 Hitman's Wife's Bodyguard|the hitman's wife's bodyguard
-187|one eight seven
-The Great White Hype|great white hype
-Kiss of Death
-Losing Isaiah
+Virtuosity
+Chi-Raq|chi raq
+The Preacher's Wife|preachers wife
+Cell
+Cry Freedom
+Basic
 Fresh
-The Caveman's Valentine|cavemans valentine
+Antwone Fisher
+The Great Debaters|great debaters
+Mother and Child
+The Spirit|spirit
+187|one eight seven
+A Soldier's Story|soldiers story
+Mo' Better Blues|mo better blues
+Big Game
+Losing Isaiah
+Changing Lanes
+Ricochet
+Twisted
+The Red Violin|red violin
+Made in America
+Soul Men
+Formula 51|the 51st state
+Power
+Kiss of Death
 The Kill Room|kill room
+Carbon Copy
+Where the Day Takes You
+The Mighty Quinn|mighty quinn
+The Great White Hype|great white hype
+Home of the Brave
+Heart Condition
+Amos & Andrew|amos and andrew
+Freedomland
+The Man|man
+Reasonable Doubt
+For Queen and Country
+Resurrecting the Champ
+In My Country
+The Caveman's Valentine|cavemans valentine
+Meeting Evil
 """, """
 Titanic
 Forrest Gump
@@ -22399,202 +22399,202 @@ Tag
 # ---- Day 18 ----
 _rare_turn('Name a first name that starts with the letter K (boy or girl)', MIX, 'd_knames', """
 Kevin
-Kyle
-Karen
-Katie|kate|katy
 Katherine|kathryn|kathy|katharine
-Kim|kimberly
-Kelly|kelley
-Kayla
+Kyle
 Keith
-Ken|kenneth|kenny
+Karen
+Kelly|kelley
+Katie|kate|katy
+Kathleen
+Karla
+Kendra
 Kristen|kristin
+Kristina|kristine
+Kara
+Kayla
+Kelvin
+Katrina
+Karl
+Kurt
+Kristopher
+Krista
 Kylie
 Kendall
-Kennedy
-Kaylee|kayleigh
-Kara
-Kari
-Karla
-Katrina
-Kay
-Keira|kiera
-Kelsey
-Kendra
-Kenya
-Kerry|keri
-Khloe
-Kiara
-Kinsley
-Kira
-Kirsten
-Kourtney
-Krista
-Kristina|kristine
-Krystal
-Kyla
-Kyra
-Kai
-Kaden|kayden
-Kaleb
-Kane
-Kareem
-Karl
-Keanu
-Keaton
-Keegan
-Keenan
-Kellen
-Kelvin
-Kendrick
-Kent
-Kenyon
-Kermit
-Kerwin
-Khalil
-Kian
-Kieran
-Killian
-King
-Kingston
-Kip
-Kirby
 Kirk
-Kit
-Klaus
-Knox
-Kobe
-Koda
-Kody
-Kolby
-Kris
-Kristian
-Kristopher
-Kurt
-Kurtis
-Kwame
-Kylan
-Kyler
-Kyree
-Kyrie
-Kaia
-Kailani
-Kaitlin
-Kalani
-Kali
-Kaliyah
-Kallie
-Kamala
-Kamila
-Kamryn
+Kristi
+Kaylee|kayleigh
+Kirsten
+Kelsey
+Kent
 Karina
-Karissa
-Karlie|karly
-Karma
-Karolina
-Kasey
-Kassandra|kassie
-Katarina
-Kathleen
-Katia|katya
-Kaya
-Kaydence
-Kayleen
-Keely
-Keisha
+Kaitlyn
 Kristy
+Kendrick
+Kaleb
+Kari
+Kerry|keri
+Kellie
+Krystal
+Kim|kimberly
+Kira
+Kyla
+Kiara
+Kennedy
+Kristie
+Kerri
+Kylee
+Keegan
+Kameron
+Kyler
+Kai
+Kimberley
+Kali
+Kurtis
+Kaden|kayden
+Kyra
+Kasey
+Kristian
+Kaitlin
+Kenya
+Kareem
+Ken|kenneth|kenny
+Kassandra|kassie
+Khalil
+Keenan
+Keaton
+Kody
+Kay
+Kris
 Kade
 Kailey
-Kairo
-Kelis
-Kenia
-Kenna
-Kensington
-Kenzie
-Keziah
+Keisha
+Kamryn
+Kellen
+Kirby
+Kobe
 Kiana
-Kiki
-Kimber
-Kimora
-Kinley
-Kitty
-Kora
-Kori
-Kyleigh
-Kylee
-Kaiser
-Kala
-Kalvin
-Kal
-Kamari
-Kameron
-Kanye
-Karan
-Karim
-Karol
-Kamden
-Kannon
-Karson
-Karter
-Kase
-Kash
-Kasia
-Kason
+Khloe
+Kingston
+Karissa
+Keira|kiera
+Kane
+Kinsley
 Kassidy
+Kieran
+King
+Karson
+Kenzie
+Kiley
+Kaylin
+Karter
+Kaia
+Kyleigh
+Kelsie
+Kamila
+Kip
+Knox
+Kennedi
+Kinley
+Kaydence
+Kason
+Kathie
+Kash
+Kian
+Keven
+Kamari
+Kaliyah
+Kolby
+Kourtney
+Kamden
+Kayson
+Killian
+Kyrie
+Kori
+Kermit
+Kylan
+Kole
+Keon
+Kyson
+Keely
+Korbin
+Kallie
+Kellan
+Karlie|karly
+Kailani
+Karol
+Kitty
+Kairo
+Keanu
+Kora
+Kalani
+Kala
+Kenna
+Kohen
+Kimora
+Kaya
+Katarina
+Kenyon
+Kyree
+Kimber
+Koa
+Koda
+Kylo
+Kenia
+Keshia
+Kingsley
+Khalid
+Kannon
+Kenzo
+Kevon
+Kase
+Konnor
+Khadijah
+Kaiser
+Kwame
+Karan
+Krish
+Kye
+Kit
+Khari
+Karim
+Kenji
+Karma
+Kevan
+Kelby
+Kipp
+Kanye
+Katia|katya
+Kerwin
+Kiefer
+Keziah
+Kalvin
+Kimball
+Kayleen
+Keandre
+Kelis
+Kensington
+Klaus
+Kamala
+Karolina
+Kiki
+Kal
+Kasia
 Kat
 Kasper
-Kayson
-Keandre
-Keon
-Kelby
 Kemp
-Kenji
-Kenzo
 Keoni
-Kevon
-Khalid
-Khari
-Kiefer
-Kingsley
 Klay
-Kohen
-Konnor
-Korbin
 Kruz
-Kye
-Kylo
-Kyson
-Kaitlyn
-Kathie
 Katja
 Katniss
-Kaylin
 Kaz
-Kellan
-Kellie
-Kelsie
 Kemal
-Kennedi
-Kerri
 Kerstin
-Keshia
-Kevan
-Keven
-Khadijah
 Kiernan
-Kiley
-Kimball
-Kimberley
-Kipp
 Kirsty
-Koa
 Kofi
-Kole
 Konrad
-Krish
 Krishna
-Kristi
-Kristie
 Kristoff
 """, """
 Chris
@@ -22630,197 +22630,197 @@ Charlie
 """)
 
 _rare_turn('Name a song with a color in the title', 'Music', 'd_colorsongs', """
-Purple Rain
-Yellow
-Yellow Submarine
-Blue Suede Shoes
-Brown Eyed Girl
-Paint It Black|paint it, black
-Back in Black
-Rudolph the Red-Nosed Reindeer|rudolph the red nosed reindeer|rudolph
-Black or White
-Red
-Lady in Red
-Little Red Corvette
-Pink
-Blue (Da Ba Dee)|blue|im blue
-Black Hole Sun
-Blackbird
-White Christmas
-Blue Christmas
-Purple Haze
-Green Onions
-Brown Sugar
-Goodbye Yellow Brick Road
-Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
-Baa, Baa, Black Sheep|baa baa black sheep
-Mellow Yellow
-Big Yellow Taxi
-Yellow Rose of Texas|the yellow rose of texas
-Black Dog
-Black Magic Woman
-Black Water
-Black Velvet
-Black Betty
-Fade to Black
-Men in Black
-Black Beatles
-Black Parade|welcome to the black parade
-Black
-Long Black Train
-Black Horse and the Cherry Tree
-Blue Moon
-Blue Bayou
-Blue Velvet
-Blue Monday
-Behind Blue Eyes
-Blue Eyes Crying in the Rain
-Blue Jean Blues|blue jeans
-Forever in Blue Jeans
-Blue Ain't Your Color|blue aint your color
-Blue Hawaii
-Blue Sky|mr. blue sky|mr blue sky
-Blue on Black
-Crystal Blue Persuasion
-Song Sung Blue
-Baby Blue
-Pale Blue Eyes
-Tangled Up in Blue
-Blue Orchid
-Blue
-Blue Kentucky Girl
-Blue Moon of Kentucky
-Red Red Wine
-Red Solo Cup
-Red Rain
-99 Red Balloons
-Red Light Special
-Red House
-Red Barchetta
-Red Dirt Road
-Little Red Wagon
 Little Red Riding Hood|lil red riding hood
-Red High Heels
-Red Ragtop
-Red Roses for a Blue Lady
-Roses Are Red
-Seeing Red
-Pink Cadillac
-Pink Houses
-Pink Pony Club
-Pink + White|pink and white
-Pink Moon
-Gold Rush
-Pink Skies
-Pretty in Pink
-Think Pink
-Pink Venom
-Green Light
-Green River
-Green, Green Grass of Home|green green grass of home
-Green Eyes
-Green Tambourine
-Greensleeves
-Bein' Green|its not easy being green|bein green
-Little Green Apples
-Orange Crush
-Orange Colored Sky
-Orange Blossom Special
-Purple People Eater|the purple people eater
-Deep Purple
-Purple Hat
-Lavender Haze
-Lavender Blue
-Violet
-Violet Hill
-White Wedding
-White Room
-White Rabbit
-A Whiter Shade of Pale|whiter shade of pale
-Nights in White Satin
-White Flag
-White Lines
-Maxwell's Silver Hammer|maxwells silver hammer
-White Horse
-White Iverson
-Black and Yellow
-Ebony and Ivory
-Silver Bells
-Silver Springs
-Hi-Ho Silver Lining|hi ho silver lining
-Gold
-Gold Digger
-Golden
-Fields of Gold
-Heart of Gold
-Band of Gold
-Golden Years
-Golden Slumbers
-After the Gold Rush
-Goldfinger
-Gold on the Ceiling
-Gold Dust Woman
-Golden Hour
-Brown Eyes Blue|don't it make my brown eyes blue|dont it make my brown eyes blue
-Bad, Bad Leroy Brown|bad bad leroy brown
-Brown Skin Girl
-Grey Street|gray street
-Shades of Gray
-Touch of Grey|touch of gray
-Scarlet Begonias
-Crimson and Clover
-Maroon
-For You Blue
-Indigo
-Mood Indigo
-Colors
-True Colors
-Colors of the Wind
-Rainbow
-Rainbow Connection|the rainbow connection
 Somewhere Over the Rainbow|over the rainbow
-She's a Rainbow|shes a rainbow
-Blue Jay Way
-Black Balloon
-Back to Black
-Black Widow
-Black Magic
-Blacker the Berry|the blacker the berry
-Black Sabbath
-Black Coffee
-Bluer Than Blue
-Painting the Roses Red
-Blue Morning, Blue Day|blue morning blue day
-Pink Elephants on Parade
-Midnight Blue
+Golden
+99 Red Balloons
+All in the Golden Afternoon
+Purple Rain
+Silver Springs
+Pink Pony Club
+A Whiter Shade of Pale|whiter shade of pale
+Yellow Submarine
+Paint It Black|paint it, black
+Blue Monday
+Black or White
+Black Betty
+Blue (Da Ba Dee)|blue|im blue
+Greensleeves
+Blackbird
+Shades of Gray
+Black Velvet
+Baa, Baa, Black Sheep|baa baa black sheep
+Black Hole Sun
+Yellow
+White Rabbit
+Nights in White Satin
+Black Magic Woman
+Lavender Blue
+Gold Rush
+Big Yellow Taxi
+Pink Moon
+Song Sung Blue
+Brown Eyed Girl
+Behind Blue Eyes
+Red Red Wine
+Blue Moon
+Maxwell's Silver Hammer|maxwells silver hammer
+Mellow Yellow
+Crimson and Clover
+Lady in Red
+Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
+Golden Slumbers
 Navy Blue
-Electric Blue
-Baby's in Black|babys in black
-Yellow Ledbetter
-Yellow Flicker Beat
-Yellow Bird
+Rainbow Connection|the rainbow connection
+Gold Digger
+Brown Sugar
+White Christmas
+She's a Rainbow|shes a rainbow
+Fields of Gold
+Purple People Eater|the purple people eater
+Green Onions
 Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini|yellow polka dot bikini
-18 Yellow Roses
-Red Dirt Girl
-The Red
-Orange Sky
+Black
+White Flag
+Yellow Ledbetter
+True Colors
+Blue Bayou
+Purple Haze
+Blue Suede Shoes
+White Wedding
+Blue Jean Blues|blue jeans
+Ebony and Ivory
+White Room
+Green, Green Grass of Home|green green grass of home
+Little Black Rain Cloud
+Bad, Bad Leroy Brown|bad bad leroy brown
+Yellow Rose of Texas|the yellow rose of texas
+Colors of the Wind
+Heart of Gold
+Black Dog
+Black and Yellow
+Goodbye Yellow Brick Road
+Lavender's Blue|lavenders blue
+Little Red Corvette
+Baby Blue
+Back to Black
+Men in Black
+Gold
+Blue Velvet
+White Lines
+Back in Black
+Black Beatles
+Rudolph the Red-Nosed Reindeer|rudolph the red nosed reindeer|rudolph
+Tangled Up in Blue
+Touch of Grey|touch of gray
+Fade to Black
+Hi-Ho Silver Lining|hi ho silver lining
+Old Brown Shoe
+Crystal Blue Persuasion
+White Iverson
+Goldfinger
+Black Water
+Band of Gold
+Black Sabbath
+Blue on Black
+Golden Years
+Blue Eyes Crying in the Rain
+Lavender Haze
+Orange Crush
+Gold Dust Woman
+White Horse
+Amber
+Blacker the Berry|the blacker the berry
+Violet
+Golden Hour
+After the Gold Rush
+Black Horse and the Cherry Tree
+Red Solo Cup
+Green River
+Blue Jay Way
+Deep Purple
+For You Blue
+Pink Houses
+Pink Cadillac
+Electric Blue
+Brown Eyes Blue|don't it make my brown eyes blue|dont it make my brown eyes blue
+Red Barchetta
+Little Green Apples
+Bein' Green|its not easy being green|bein green
+Green Light
+Black Magic
+Pretty in Pink
+Brown Skin Girl
+Black Widow
+Pale Blue Eyes
+Blue Sky|mr. blue sky|mr blue sky
+Something in the Orange
 Tangerine
+Green Tambourine
+Pink Venom
+Red Rain
+Red
+Pink + White|pink and white
+Blue
+Blue Moon of Kentucky
+Wrapped in Red
+Scarlet Begonias
+Orange Blossom Special
+Black Balloon
+Red House
+Pink Skies
+Forever in Blue Jeans
+Pink Elephants on Parade
+Pink
+Red Dirt Girl
+Midnight Blue
+Mood Indigo
+Baby's in Black|babys in black
+Blue Christmas
+Colors
+Violet Hill
+Ol' Red|ol red
+The Red
+Red Light Special
+Orange Colored Sky
+Yellow Flicker Beat
+Streets of Gold
+Long Black Train
+Black Coffee
+Rainbow
+Gold on the Ceiling
+Painting the Roses Red
+Black Parade|welcome to the black parade
+White Winter Hymnal
+Blue Orchid
+Silver Bells
+The Green Grass Grew All Around|green grass grew all around
+Bluer Than Blue
+Blue Ain't Your Color|blue aint your color
+Red Roses for a Blue Lady
+Green Eyes
+Maroon
+Roses Are Red
+Indigo
+Think Pink
+Red Dirt Road
+Blue Hawaii
+Purple Hat
+Blue Morning, Blue Day|blue morning blue day
+Little Red Wagon
+Silver Lining
+Grey Street|gray street
+Red Ragtop
 White Liar
+Orange Sky
+Red High Heels
+Blue Kentucky Girl
+Seeing Red
+Yellow Bird
+18 Yellow Roses
+Silver and Gold
 Black Tears
 Pink Champagne
-Amber
-Silver and Gold
-Lavender's Blue|lavenders blue
-Silver Lining
-Something in the Orange
-The Green Grass Grew All Around|green grass grew all around
-Ol' Red|ol red
-Wrapped in Red
-White Winter Hymnal
-All in the Golden Afternoon
-Little Black Rain Cloud
-Old Brown Shoe
-Streets of Gold
 """, """
 Billie Jean
 Thriller
@@ -24731,177 +24731,177 @@ Tom Brady
 """)
 
 _rare_turn('Name a famous city in Asia', GEO, 'd_asiacities', """
-Tokyo
-Beijing|peking
-Hong Kong
-Shanghai
 Singapore
-Dubai
-Bangkok
-Seoul
+Hong Kong
+Tokyo
 Mumbai|bombay
-Delhi|new delhi
-Jerusalem
-Kyoto
-Osaka
-Hanoi
-Ho Chi Minh City|saigon
-Manila
-Jakarta
-Kuala Lumpur
-Taipei
 Istanbul
-Tel Aviv
-Mecca|makkah
-Baghdad
-Tehran
-Kabul
-Karachi
-Lahore
-Islamabad
-Kolkata|calcutta
-Bangalore|bengaluru
-Chennai|madras
-Hyderabad
-Agra
-Jaipur
-Varanasi
-Kathmandu
-Dhaka
-Colombo
-Yangon|rangoon
-Phnom Penh
-Siem Reap
-Vientiane
-Chiang Mai
-Phuket
-Pattaya
-Denpasar
 Macau|macao
-Guangzhou|canton
-Shenzhen
-Chengdu
-Xi'an|xian
-Wuhan
-Nanjing
-Hangzhou
-Tianjin
 Chongqing
-Harbin
-Lhasa
-Urumqi
-Pyongyang
-Busan
-Incheon
-Hiroshima
-Nagasaki
-Yokohama
-Nagoya
-Sapporo
-Fukuoka
-Kobe
-Nara
-Naha
-Ulaanbaatar|ulan bator
-Vladivostok
-Novosibirsk
-Almaty
-Astana|nur-sultan
-Tashkent
-Samarkand
-Bishkek
-Dushanbe
-Ashgabat
-Baku
+Jerusalem
+Shanghai
+Dubai
+Beijing|peking
+Jakarta
+Bangalore|bengaluru
+Guangzhou|canton
+Ho Chi Minh City|saigon
+Mecca|makkah
+Kolkata|calcutta
+Delhi|new delhi
+Bangkok
+Hyderabad
+Seoul
+Chennai|madras
+Kuala Lumpur
+Petra
+Shenzhen
+Tel Aviv
+Karachi
+Dhaka
+Taipei
+Manila
+Kyoto
+Abu Dhabi
 Tbilisi
-Yerevan
+Riyadh
+Ulaanbaatar|ulan bator
+Hiroshima
+Osaka
+Damascus
+Almaty
+Chengdu
+Lahore
+Pyongyang
+Baghdad
+Tashkent
+Nanjing
+Baku
+Hanoi
+Varanasi
+Samarkand
+Vladivostok
+Ahmedabad
+Beirut
 Ankara
+Tehran
+Astana|nur-sultan
+Gaza|gaza city
+Kathmandu
+Xi'an|xian
+Islamabad
+Hangzhou
+Pune
+Yerevan
+Medina
+Bethlehem
+Kabul
+Novosibirsk
+Haifa
+Nazareth
+Muscat
+Busan
+Jeddah
+Lucknow
+Quezon City
+Harbin
+Sapporo
+Jaipur
+Tianjin
+Phnom Penh
+Nagoya
+Yangon|rangoon
+Yokohama
+Doha
+Colombo
+Nagasaki
+Darjeeling
+Wuhan
+Urumqi
+Fukuoka
+Da Nang
 Izmir
 Antalya
-Damascus
-Aleppo
-Beirut
-Amman
-Petra
-Riyadh
-Jeddah
-Medina
-Doha
-Abu Dhabi
-Kuwait City
-Manama
-Muscat
-Sanaa|sana'a
-Aden
-Haifa
-Bethlehem
-Nazareth
-Gaza|gaza city
-Ramallah
-Basra
-Mosul
-Erbil
-Isfahan
-Shiraz
-Mashhad
-Kandahar
-Herat
 Peshawar
-Rawalpindi
-Pune
-Ahmedabad
-Surat
-Lucknow
+Agra
 Kochi|cochin
-Amritsar
-Darjeeling
+Chiang Mai
+Penang|george town
+Amman
+Qingdao
+Bishkek
+Aden
+Sanaa|sana'a
+Suzhou
+Ashgabat
+Aleppo
+Shenyang
+Ramallah
+Bukhara
+Naypyidaw
+Vientiane
+Kobe
+Kandahar
+Lhasa
+Mosul
+Dalian
 Srinagar
-Thimphu
 Male|malé
+Kunming
+Isfahan
+Dushanbe
+Kaohsiung
+Incheon
+Chittagong
+Amritsar
+Xiamen
+Erbil
+Rawalpindi
+Pattaya
+Davao
+Daegu
+Sendai
+Malacca|melaka
+Cebu
+Thimphu
+Surabaya
+Surat
+Hue
+Basra
+Kuwait City
+Johor Bahru
+Herat
+Gwangju
+Mashhad
+Nara
+Yogyakarta
+Bandar Seri Begawan
+Chiba
+Manama
+Shiraz
+Kanazawa
+Siem Reap
+Pokhara
+Bandung
+Saitama
+Guilin
+Dili
+Naha
+Taichung
+Luang Prabang
+Medan
 Kandy
 Mandalay
-Naypyidaw
-Luang Prabang
-Da Nang
-Hue
-Hoi An
-Cebu
-Davao
-Quezon City
-Surabaya
-Bandung
-Yogyakarta
-Medan
-Johor Bahru
-Penang|george town
-Malacca|melaka
-Bandar Seri Begawan
-Dili
-Kaohsiung
-Taichung
-Suzhou
-Qingdao
-Dalian
-Shenyang
-Kunming
-Guilin
-Xiamen
-Sanya
-Jeju|jeju city
-Daegu
-Gwangju
-Sendai
-Kanazawa
-Nikko
-Hakone
-Kawasaki
-Saitama
-Chiba
-Pokhara
-Chittagong
-Jaffna
-Bukhara
+Denpasar
+Phuket
 Khiva
+Sanya
+Jaffna
+Kawasaki
+Hoi An
+Hakone
+Jeju|jeju city
+Nikko
 """, """
 New York|nyc
 London
