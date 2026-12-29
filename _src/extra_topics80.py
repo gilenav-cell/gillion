@@ -648,320 +648,320 @@ The Godfather|godfather
 _rare_turn('Name an animated TV show made for grown-ups or teens (not a little-kid show)', POP, 'adultcartoon', """
 The Simpsons|simpsons
 Family Guy
-South Park
 Rick and Morty
-Bob's Burgers|bobs burgers
-King of the Hill
-Futurama
-American Dad|american dad!
-Beavis and Butt-Head|beavis and butthead
-Archer
-BoJack Horseman|bojack
-Big Mouth
-The Cleveland Show|cleveland show
-Daria
-Robot Chicken
-Avatar: The Last Airbender|avatar the last airbender|avatar
+South Park
 Invincible
-Arcane
-Solar Opposites
-Harley Quinn
-The Boondocks|boondocks
-Aqua Teen Hunger Force|aqua teen
-Adventure Time
-Regular Show
-Dragon Ball Z|dragon ball|dbz
-Naruto
-One Piece
-Attack on Titan
-Death Note
+Futurama
+King of the Hill
+Avatar: The Last Airbender|avatar the last airbender|avatar
+American Dad|american dad!
+Bob's Burgers|bobs burgers
 Pokemon|pokémon
-Demon Slayer
-My Hero Academia
-Cowboy Bebop
-Sailor Moon
+Arcane
+Death Note
+One Piece
+BoJack Horseman|bojack
+Beavis and Butt-Head|beavis and butthead
+The Boondocks|boondocks
+Adventure Time
+Attack on Titan
 Batman: The Animated Series|batman the animated series
-X-Men: The Animated Series|x-men|x men 97|x-men 97
-Spider-Man: The Animated Series|spider-man the animated series
-Teen Titans
-Justice League
-Star Wars: The Clone Wars|clone wars
-Gravity Falls
-Steven Universe
 The Legend of Korra|legend of korra
-Samurai Jack
-The Venture Bros.|venture bros|venture brothers
-Metalocalypse
-Space Ghost Coast to Coast|space ghost
-Sealab 2021
-Harvey Birdman, Attorney at Law|harvey birdman
-Home Movies
-Dr. Katz|dr katz professional therapist
-The Critic|critic
-Duckman
-Ren & Stimpy|ren and stimpy|the ren & stimpy show
-Celebrity Deathmatch
-Clone High
-Drawn Together
-Squidbillies
-Tuca & Bertie|tuca and bertie
-F Is for Family|f is for family
-Disenchantment
-Paradise PD
-Brickleberry
-Central Park
-The Great North|great north
-Duncanville
-Bless the Harts
-Close Enough
-Smiling Friends
-Primal
-Castlevania
-Love, Death & Robots|love death and robots
-Blue Eye Samurai
-Scavengers Reign
+Star Wars: The Clone Wars|clone wars
+Dragon Ball Z|dragon ball|dbz
+Cowboy Bebop
+Archer
+Gravity Falls
+Harley Quinn
+Steven Universe
 Hazbin Hotel
-Helluva Boss
-Inside Job
-Human Resources
-Krapopolis
-Mr. Pickles|mr pickles
-Superjail!|superjail
-Moral Orel
-Ugly Americans
-The PJs|pjs
-God, the Devil and Bob
-Mission Hill
-The Maxx|maxx
-Aeon Flux|æon flux
-Liquid Television
-The Head|head
-Undergrads
-Downtown
-Station Zero
-The Tick|tick
-Animaniacs
-Fullmetal Alchemist|fullmetal alchemist brotherhood
-Jujutsu Kaisen
-Hunter x Hunter
-Bleach
+Robot Chicken
+Teen Titans
+Regular Show
+Naruto
+Blue Eye Samurai
+Aqua Teen Hunger Force|aqua teen
 Neon Genesis Evangelion|evangelion
-Spy x Family
+Big Mouth
+Smiling Friends
+Love, Death & Robots|love death and robots
+Hunter x Hunter
+Ren & Stimpy|ren and stimpy|the ren & stimpy show
+X-Men: The Animated Series|x-men|x men 97|x-men 97
+Solar Opposites
+My Hero Academia
+Daria
 Chainsaw Man
-Star Trek: Lower Decks|lower decks
+Helluva Boss
+Fullmetal Alchemist|fullmetal alchemist brotherhood
+Castlevania
+Jujutsu Kaisen
+Samurai Jack
+The Cleveland Show|cleveland show
+Spider-Man: The Animated Series|spider-man the animated series
+Bleach
+Scavengers Reign
 What If...?|what if
-Young Justice
-Common Side Effects
-Ren & Stimpy "Adult Party Cartoon"|adult party cartoon
-Spawn|todd mcfarlane's spawn
-Baby Blues
-The Oblongs|oblongs
-Family Dog
-Capitol Critters
-Fish Police
-Dilbert
-Bob and Margaret
-The Brak Show|brak show
-Frisky Dingo
-Tom Goes to the Mayor
-12 oz. Mouse|12 oz mouse
-Perfect Hair Forever
-Xavier: Renegade Angel|xavier renegade angel
-Naruto Shippuden
-Minoriteam
-Stroker & Hoop|stroker and hoop
-Lucy, the Daughter of the Devil|lucy the daughter of the devil
-Titan Maximum
-Mary Shelley's Frankenhole|frankenhole
-China, IL|china il
-Black Dynamite
-Justice League Unlimited
-Mike Tyson Mysteries
-Tigtone
-The Shivering Truth|shivering truth
-Ballmastrz: 9009|ballmastrz
-Hot Streets
-YOLO: Crystal Fantasy|yolo
-Royal Crackers
-Unicorn: Warriors Eternal|unicorn warriors eternal
+Spy x Family
+The Venture Bros.|venture bros|venture brothers
+Primal
 My Adventures with Superman
-Kite Man: Hell Yeah!|kite man
-Creature Commandos
+Krapopolis
+Sailor Moon
+Space Ghost Coast to Coast|space ghost
+Justice League
 The Legend of Vox Machina|legend of vox machina
-Farzar
-Hoops
-Chicago Party Aunt
-The Midnight Gospel|midnight gospel
-Carol & the End of the World|carol and the end of the world
-Pantheon
-Undone
-Koala Man
-Hit-Monkey|hit monkey
-M.O.D.O.K.|modok
-Crossing Swords
-HouseBroken|housebroken
-Grimsburg
-Universal Basic Guys
-Praise Petey
-Fired on Mars
-Velma
-Final Space
-Marvel Zombies
-Digman!|digman
-Mulligan
-Captain Fall
-Exploding Kittens
-Everybody Still Hates Chris
-Long Story Short
-Haunted Hotel
-The Second Best Hospital in the Galaxy|second best hospital in the galaxy
-Sausage Party: Foodtopia|foodtopia
-Batman: Caped Crusader|caped crusader
-Twilight of the Gods
-Terminator Zero
-Tomb Raider: The Legend of Lara Croft
-Castlevania: Nocturne|nocturne
-Devil May Cry
+The Maxx|maxx
+Creature Commandos
+Star Trek: Lower Decks|lower decks
 Cyberpunk: Edgerunners|edgerunners
-Dota: Dragon's Blood|dragons blood
+Metalocalypse
+Naruto Shippuden
+Clone High
+Aeon Flux|æon flux
+Animaniacs
+Common Side Effects
+Disenchantment
+Home Movies
+Pantheon
+Drawn Together
+Duckman
+Marvel Zombies
+Dr. Katz|dr katz professional therapist
+Harvey Birdman, Attorney at Law|harvey birdman
+Moral Orel
+F Is for Family|f is for family
+Inside Job
+Young Justice
+The Great North|great north
+The Tick|tick
+Sealab 2021
+The Critic|critic
+Batman: Caped Crusader|caped crusader
+Xavier: Renegade Angel|xavier renegade angel
+Squidbillies
+Celebrity Deathmatch
+Close Enough
+Tuca & Bertie|tuca and bertie
+Devil May Cry
+Mr. Pickles|mr pickles
+Central Park
+Justice League Unlimited
+Solo Leveling
+Velma
+Brickleberry
+The Flintstones|flintstones
+JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
+Human Resources
 Masters of the Universe: Revelation
+Paradise PD
+The Midnight Gospel|midnight gospel
+The PJs|pjs
+Downtown
+Spawn|todd mcfarlane's spawn
+Over the Garden Wall
+Superjail!|superjail
+Castlevania: Nocturne|nocturne
+One Punch Man|one-punch man
+Mission Hill
+Duncanville
+Monster
+The Jetsons|jetsons
+Haunted Hotel
+The Oblongs|oblongs
+Ren & Stimpy "Adult Party Cartoon"|adult party cartoon
+Everybody Still Hates Chris
+Code Geass
+Ugly Americans
+Long Story Short
+Liquid Television
+Sword Art Online|sao
+Kite Man: Hell Yeah!|kite man
+Frieren|frieren: beyond journey's end
+Batman Beyond
+Black Clover
+The Owl House|owl house
+Bless the Harts
+Demon Slayer
+Sausage Party: Foodtopia|foodtopia
+Dan Da Dan|dandadan
+Mike Tyson Mysteries
+Grimsburg
+Serial Experiments Lain|lain
+Twilight of the Gods
+The Head|head
+Undone
+Made in Abyss
+Tokyo Ghoul
+Black Dynamite
+Frisky Dingo
+Undergrads
+Final Space
+Digman!|digman
+Universal Basic Guys
 Blood of Zeus
-Trese
+Terminator Zero
+Tom Goes to the Mayor
+Family Dog
+Tomb Raider: The Legend of Lara Croft
+China, IL|china il
+Unicorn: Warriors Eternal|unicorn warriors eternal
+The Brak Show|brak show
+Blue Lock
+God, the Devil and Bob
+Captain Fall
+Star Wars Rebels|rebels
+Hit-Monkey|hit monkey
+Koala Man
+Haikyu!!|haikyu
+Delicious in Dungeon|dungeon meshi
+Konosuba|konosuba
+Ghost in the Shell: Stand Alone Complex|stand alone complex
+Carol & the End of the World|carol and the end of the world
+The Bad Batch|star wars: the bad batch
+Dilbert
+Invader Zim
+Fist of the North Star
+Berserk
+Yu Yu Hakusho
+12 oz. Mouse|12 oz mouse
+Samurai Champloo
+YOLO: Crystal Fantasy|yolo
+Gargoyles
+Mob Psycho 100
+Lucy, the Daughter of the Devil|lucy the daughter of the devil
+Rurouni Kenshin
+Dorohedoro
+Baby Blues
+The Shivering Truth|shivering truth
+Gurren Lagann
+Perfect Hair Forever
+M.O.D.O.K.|modok
+Bob and Margaret
+Re:Zero|re zero
+Vinland Saga
+FLCL|fooly cooly
+Inuyasha
+Gintama
+Dr. Stone|dr stone
+Fish Police
+Capitol Critters
+Oshi no Ko
+Mary Shelley's Frankenhole|frankenhole
+Exploding Kittens
+Spicy City
+The Promised Neverland|promised neverland
+Hellsing
+Initial D
+Ballmastrz: 9009|ballmastrz
+Superman: The Animated Series
+Dota: Dragon's Blood|dragons blood
+Farzar
+HouseBroken|housebroken
+The Apothecary Diaries|apothecary diaries
+Top Cat
+Lupin the Third|lupin iii
+Ranma ½|ranma 1/2
+Trigun
+Golden Kamuy
+Psycho-Pass|psycho pass
+Royal Crackers
+The Second Best Hospital in the Galaxy|second best hospital in the galaxy
+Station Zero
+Titan Maximum
+Infinity Train
+Creature Comforts
+Stroker & Hoop|stroker and hoop
+Hoops
+Minoriteam
+Gate|steins gate
+Paranoia Agent
 Yasuke
 Agent Elvis
-Q-Force|q force
-Saturday Morning All Star Hits!
-Animals.|animals
-The Life & Times of Tim|life and times of tim
-The Ricky Gervais Show|ricky gervais show
-Spicy City
-Stressed Eric
-Monkey Dust
-2DTV
-Pond Life
-Bromwell High
-Modern Toss
-Crapston Villas
-Rex the Runt
-Angry Kid
-Creature Comforts
-I Am Not an Animal
-Popetown
-Full English
-Bro'town|bro town
-Freak Show
-Kid Notorious
-Gary the Rat
-Shorties Watchin' Shorties
-Lil' Bush|lil bush
-Neighbors from Hell
-Glenn Martin, DDS|glenn martin dds
-Sit Down, Shut Up|sit down shut up
-Allen Gregory
-Napoleon Dynamite
-Bordertown
-Golan the Insatiable
-Axe Cop
-Lucas Bros. Moving Co.|lucas bros moving co
-High School USA!|high school usa
-Major Lazer
-Stone Quackers
-Son of Zorn
-Jeff & Some Aliens|jeff and some aliens
-Legends of Chamberlain Heights
-TripTank|triptank
-Moonbeam City
-Unsupervised
-Chozen
-Good Vibes
-Dan Vs.|dan vs
-The Awesomes|awesomes
-Mother Up!|mother up
-Fugget About It
-Crash Canyon
-The Goode Family|goode family
-Wait Till Your Father Gets Home
-The Flintstones|flintstones
-The Jetsons|jetsons
-Top Cat
-Where's Huddles?|wheres huddles
-Batman Beyond
-Superman: The Animated Series
-Gargoyles
-Reboot
-Star Wars Rebels|rebels
-The Bad Batch|star wars: the bad batch
-The Owl House|owl house
-Infinity Train
-Over the Garden Wall
-Invader Zim
-Ghost in the Shell: Stand Alone Complex|stand alone complex
-Trigun
-Samurai Champloo
-One Punch Man|one-punch man
-Tokyo Ghoul
-Berserk
-Hellsing
-Black Lagoon
-Code Geass
-Steins
-Gate|steins gate
-Mob Psycho 100
-Vinland Saga
-Dan Da Dan|dandadan
-Solo Leveling
-Frieren|frieren: beyond journey's end
-Sword Art Online|sao
-Re:Zero|re zero
-Konosuba|konosuba
-Kaguya-sama: Love Is War|love is war
-Gintama
-JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
-Fist of the North Star
 Devilman Crybaby
-Parasyte|parasyte: the maxim
-Psycho-Pass|psycho pass
-Monster
-Erased
-Made in Abyss
-The Promised Neverland|promised neverland
-Dorohedoro
-Baki
-Kengan Ashura
-Golden Kamuy
-Dr. Stone|dr stone
-Fire Force
-Black Clover
-Blue Lock
-Haikyu!!|haikyu
-Initial D
-Great Teacher Onizuka|gto
-FLCL|fooly cooly
-Serial Experiments Lain|lain
-Paranoia Agent
 Elfen Lied
+Animals.|animals
+Mulligan
+Trese
+Fired on Mars
+Chicago Party Aunt
+Fire Force
+Napoleon Dynamite
+Tigtone
+Parasyte|parasyte: the maxim
+Great Teacher Onizuka|gto
+Bocchi the Rock!|bocchi the rock
 Gantz
-Afro Samurai
-The Big O|big o
-Outlaw Star
-Yu Yu Hakusho
-Rurouni Kenshin
-Inuyasha
-Ranma ½|ranma 1/2
-Lupin the Third|lupin iii
-Space Dandy
+Praise Petey
+Sit Down, Shut Up|sit down shut up
+Q-Force|q force
+Glenn Martin, DDS|glenn martin dds
+Crossing Swords
+Hot Streets
+Erased
+The Life & Times of Tim|life and times of tim
 Kill la Kill
-Gurren Lagann
-Aggretsuko
+The Ricky Gervais Show|ricky gervais show
+Angry Kid
+Dan Vs.|dan vs
+Son of Zorn
+Reboot
+Wait Till Your Father Gets Home
+Monkey Dust
+Stressed Eric
+The Big O|big o
+Saturday Morning All Star Hits!
+Bordertown
+Kaguya-sama: Love Is War|love is war
 Beastars
+Black Lagoon
+Allen Gregory
+Fugget About It
+Rex the Runt
+Afro Samurai
+Pluto
+Lycoris Recoil
+The Goode Family|goode family
 Odd Taxi
 Ranking of Kings
-Delicious in Dungeon|dungeon meshi
-The Apothecary Diaries|apothecary diaries
-Oshi no Ko
-Bocchi the Rock!|bocchi the rock
-Lycoris Recoil
-Pluto
+Baki
+Space Dandy
+Kengan Ashura
+Aggretsuko
+Bromwell High
+Axe Cop
+Neighbors from Hell
+2DTV
+Major Lazer
+High School USA!|high school usa
+Bro'town|bro town
+Outlaw Star
+TripTank|triptank
+Legends of Chamberlain Heights
+Crapston Villas
+Gary the Rat
+Pond Life
+Lil' Bush|lil bush
+Moonbeam City
+Freak Show
+Popetown
+Golan the Insatiable
+Modern Toss
+Chozen
+Steins
+Kid Notorious
+Full English
+Shorties Watchin' Shorties
+I Am Not an Animal
+The Awesomes|awesomes
+Good Vibes
+Unsupervised
+Stone Quackers
+Lucas Bros. Moving Co.|lucas bros moving co
+Crash Canyon
+Jeff & Some Aliens|jeff and some aliens
+Where's Huddles?|wheres huddles
+Mother Up!|mother up
 """, """
 Bluey
 Paw Patrol

@@ -1098,189 +1098,189 @@ Angela's Christmas|angelas christmas
 """, ['Name a Christmas movie'], POP)
 simple('nick', """
 SpongeBob SquarePants|spongebob
-Rugrats
-Hey Arnold!|hey arnold
-Drake & Josh|drake and josh
-iCarly
 The Fairly OddParents|fairly oddparents|fairly odd parents
-Doug
-All That
-Kenan & Kel|kenan and kel
-Jimmy Neutron|the adventures of jimmy neutron|jimmy neutron boy genius
-Zoey 101
-Dora the Explorer|dora
-Blue's Clues|blues clues
+Drake & Josh|drake and josh
+Hey Arnold!|hey arnold
 Avatar: The Last Airbender|avatar|avatar the last airbender|the last airbender
-Rocket Power
-The Wild Thornberrys|wild thornberrys|thornberrys
-CatDog
-Rocko's Modern Life|rockos modern life|rocko
+iCarly
 Ren & Stimpy|ren and stimpy|the ren & stimpy show
-The Amanda Show|amanda show
-Legends of the Hidden Temple|hidden temple
-Are You Afraid of the Dark?|are you afraid of the dark
-Danny Phantom
-Invader Zim
+Zoey 101
+The Wild Thornberrys|wild thornberrys|thornberrys
+Blue's Clues|blues clues
+All That
 Victorious
-Ned's Declassified School Survival Guide|neds declassified
-Back at the Barnyard|barnyard
-The Penguins of Madagascar|penguins of madagascar
-Kids' Choice Awards|kids choice awards|nickelodeon kids' choice awards
-Nick Arcade|nickelodeon arcade
-Slime Time Live
-Wild & Crazy Kids|wild and crazy kids
-What Would You Do?|what would you do
-Gullah Gullah Island
-Little Bear
-Franklin
-Max & Ruby|max and ruby
+Doug
+Rugrats
+Rocko's Modern Life|rockos modern life|rocko
+Dora the Explorer|dora
+Jimmy Neutron|the adventures of jimmy neutron|jimmy neutron boy genius
+Invader Zim
+Are You Afraid of the Dark?|are you afraid of the dark
+Kenan & Kel|kenan and kel
 LazyTown|lazy town
-Little Bill
+Rocket Power
+Danny Phantom
+Kids' Choice Awards|kids choice awards|nickelodeon kids' choice awards
+The Amanda Show|amanda show
+CatDog
+Max & Ruby|max and ruby
 Oswald
-The Mystery Files of Shelby Woo|shelby woo
-Animorphs
-Romeo!|romeo
-Taina
-The Brothers Garcia|brothers garcia
-Catscratch
-The Mighty B!|mighty b
-Fanboy & Chum Chum|fanboy and chum chum
-El Tigre|el tigre: the adventures of manny rivera
-Action League Now!|action league now
-Eureeka's Castle|eureekas castle
-The Angry Beavers|angry beavers
-Aaahh!!! Real Monsters|real monsters|aaahh real monsters
-Double Dare
-Clarissa Explains It All|clarissa
-As Told by Ginger
+Ned's Declassified School Survival Guide|neds declassified
+Franklin
+The Penguins of Madagascar|penguins of madagascar
+Little Bear
 The Backyardigans|backyardigans
-Go, Diego, Go!|go diego go|diego
-Figure It Out
-GUTS|nickelodeon guts
-Salute Your Shorts
-The Secret World of Alex Mack|alex mack|secret world of alex mack
-The Adventures of Pete & Pete|pete and pete
-All Grown Up!|all grown up|rugrats all grown up
-My Life as a Teenage Robot|teenage robot
-ChalkZone
-KaBlam!|kablam
-Big Time Rush
-The Naked Brothers Band|naked brothers band
-Unfabulous
-Cousin Skeeter
-Hey Dude
-Wonder Pets|the wonder pets
+Legends of the Hidden Temple|hidden temple
+Back at the Barnyard|barnyard
+Little Bill
 Yo Gabba Gabba!|yo gabba gabba
-True Jackson, VP|true jackson
-Nick News
-Roundhouse
-Welcome Freshmen
-My Brother and Me
-Space Cases
-The Journey of Allen Strange|allen strange
-100 Deeds for Eddie McDowd|eddie mcdowd
-Caitlin's Way|caitlins way
-Noah Knows Best
-Just Jordan
-The Troop
-Oh Yeah! Cartoons|oh yeah cartoons
-Tak and the Power of Juju|tak
-Mr. Meaty|mr meaty
-The X's|the xs
-Kappa Mikey
-Wayside
-Making Fiends
-Random! Cartoons
-Fifteen
-Pelswick
-Butt-Ugly Martians|butt ugly martians
-Allegra's Window|allegras window
-Ni Hao, Kai-Lan|ni hao kai lan|kai lan
-The Fresh Beat Band|fresh beat band
-Jack's Big Music Show|jacks big music show
-David the Gnome
-The Busy World of Richard Scarry|busy world of richard scarry|richard scarry|scarry
-You Can't Do That on Television|you cant do that on television
-Finders Keepers
-Think Fast
-Make the Grade
-Get the Picture
-Weinerville
-The Nick Cannon Show|nick cannon show
-Family Double Dare
-Super Sloppy Double Dare
-You're On!|youre on
-Brainsurge
-U to U
-SNICK|snick
+My Life as a Teenage Robot|teenage robot
+Gullah Gullah Island
+The Adventures of Pete & Pete|pete and pete
+Aaahh!!! Real Monsters|real monsters|aaahh real monsters
+As Told by Ginger
+Big Time Rush
+The Angry Beavers|angry beavers
+All Grown Up!|all grown up|rugrats all grown up
+Clarissa Explains It All|clarissa
+The Secret World of Alex Mack|alex mack|secret world of alex mack
+El Tigre|el tigre: the adventures of manny rivera
+Fanboy & Chum Chum|fanboy and chum chum
+Romeo!|romeo
+The Naked Brothers Band|naked brothers band
 Nick in the Afternoon|stick stickly
+Go, Diego, Go!|go diego go|diego
+The Mighty B!|mighty b
+Animorphs
+True Jackson, VP|true jackson
+Wonder Pets|the wonder pets
+Taina
 Bob the Builder
-Maggie and the Ferocious Beast
-Miss Spider's Sunny Patch Friends|miss spider
-Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
-Renford Rejects
-Team Umizoomi
-Blue's Room|blues room
-Rubbadubbers
-Pinky Dinky Doo
-Olivia
-Rupert
-Maisy
-Kipper
-Papa Beaver's Storytime
-Prometheus and Bob
-Life with Loopy
-The Off-Beats|the off beats
-Sniz & Fondue|sniz and fondue
-Angela Anaconda
-Three Delivery
-Edgar & Ellen|edgar and ellen
-Ricky Sprocket: Showbiz Boy|ricky sprocket
-Yakkity Yak
-Martin Mystery
-Skyland
-Shuriken School
-Corneil & Bernie|corneil and bernie|watch my chops
-Speed Racer: The Next Generation|speed racer the next generation
-Iron Man: Armored Adventures|iron man armored adventures
+Salute Your Shorts
+ChalkZone
+Catscratch
+Hey Dude
+Unfabulous
+KaBlam!|kablam
+Eureeka's Castle|eureekas castle
+What Would You Do?|what would you do
 H2o: Just Add Water|h2o just add water
-Genie in the House
-Dance on Sunset
-Beyond the Break
+Ni Hao, Kai-Lan|ni hao kai lan|kai lan
+Cousin Skeeter
+The Brothers Garcia|brothers garcia
+GUTS|nickelodeon guts
+You Can't Do That on Television|you cant do that on television
+Action League Now!|action league now
+Figure It Out
+Nick Arcade|nickelodeon arcade
+Wild & Crazy Kids|wild and crazy kids
+The Mystery Files of Shelby Woo|shelby woo
+Wow! Wow! Wubbzy!|wow wow wubbzy|wubbzy
+Oh Yeah! Cartoons|oh yeah cartoons
+The Busy World of Richard Scarry|busy world of richard scarry|richard scarry|scarry
+My Brother and Me
+Alvin and the Chipmunks
+David the Gnome
+Family Double Dare
+Wayside
+Mr. Meaty|mr meaty
+Super Sloppy Double Dare
+The X's|the xs
+Team Umizoomi
+Angela Anaconda
+Slime Time Live
+Kappa Mikey
+100 Deeds for Eddie McDowd|eddie mcdowd
+Tak and the Power of Juju|tak
+The Fresh Beat Band|fresh beat band
+Prometheus and Bob
+Miss Spider's Sunny Patch Friends|miss spider
+Space Cases
+Life with Loopy
+Random! Cartoons
+Just Jordan
+Nick News
+Inspector Gadget
+Tiny Toon Adventures|tiny toons
+The Journey of Allen Strange|allen strange
+Maggie and the Ferocious Beast
+The Troop
+Fifteen
+Double Dare
+Caitlin's Way|caitlins way
+Kipper
+Making Fiends
+Allegra's Window|allegras window
+Danger Mouse
+Martin Mystery
+Jack's Big Music Show|jacks big music show
+Pinky Dinky Doo
+Butt-Ugly Martians|butt ugly martians
+The Mysterious Cities of Gold|mysterious cities of gold
+Blue's Room|blues room
+Roundhouse
+Maisy
+Garfield and Friends
+Rubbadubbers
+Pelswick
+Welcome Freshmen
+Iron Man: Armored Adventures|iron man armored adventures
+Rupert
+SNICK|snick
+Olivia
+Count Duckula
+Pinwheel
+Weinerville
+Noah Knows Best
+Dennis the Menace
+Heathcliff
+Brainsurge
+Beetlejuice
+The Nick Cannon Show|nick cannon show
+Finders Keepers
+Speed Racer: The Next Generation|speed racer the next generation
+Get the Picture
+Renford Rejects
+Yakkity Yak
+Mr. Wizard's World|mr wizards world
+Looney Tunes on Nickelodeon|looney tunes
+Today's Special|todays special
+Make the Grade
+Think Fast
+Grimm's Fairy Tale Classics|grimms fairy tale classics
+Skyland
+Maya the Bee
 South of Nowhere
+Shuriken School
+Edgar & Ellen|edgar and ellen
+Sharon, Lois & Bram's Elephant Show|the elephant show|elephant show
+Three Delivery
+Sniz & Fondue|sniz and fondue
+You're On!|youre on
+Corneil & Bernie|corneil and bernie|watch my chops
+Papa Beaver's Storytime
 Radio Free Roscoe
+U to U
+The Off-Beats|the off beats
+Bananaman
+Belle and Sebastian
+Ricky Sprocket: Showbiz Boy|ricky sprocket
+Beyond the Break
+Genie in the House
+Noozles
+The Little Prince|adventures of the little prince
+Adventures of the Little Koala|little koala
 Girls v. Boys|girls vs boys
+Hi Honey, I'm Home!|hi honey im home
+The Littl' Bits|the littl bits
+Fred Penner's Place|fred penners place
 Scaredy Camp
-Nickelodeon Robot Wars
 Nick Rocks
+Dance on Sunset
 Don't Just Sit There|dont just sit there
+Nickelodeon Robot Wars
 Total Panic
 Outta Here!|outta here
-Mr. Wizard's World|mr wizards world
-Pinwheel
-Today's Special|todays special
-Sharon, Lois & Bram's Elephant Show|the elephant show|elephant show
-Fred Penner's Place|fred penners place
-The Mysterious Cities of Gold|mysterious cities of gold
-Belle and Sebastian
-The Little Prince|adventures of the little prince
-Maya the Bee
-Noozles
-The Littl' Bits|the littl bits
-Adventures of the Little Koala|little koala
-Grimm's Fairy Tale Classics|grimms fairy tale classics
-Count Duckula
-Danger Mouse
-Bananaman
-Inspector Gadget
-Heathcliff
-Dennis the Menace
-Looney Tunes on Nickelodeon|looney tunes
-Alvin and the Chipmunks
-Garfield and Friends
-Beetlejuice
-Tiny Toon Adventures|tiny toons
-Hi Honey, I'm Home!|hi honey im home
 Kids Pick the President
 The Big Help|big help
 Wild Side Show

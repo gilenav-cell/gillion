@@ -1325,293 +1325,293 @@ Patches O'Houlihan|patches ohoulihan
 Lou Brown
 """, ['Name a famous coach or manager (any sport, real people)'], SP)
 simple('cndisney', """
-Hannah Montana
-The Powerpuff Girls|powerpuff girls
-That's So Raven|thats so raven
-Kim Possible
-Lizzie McGuire
-The Suite Life of Zack & Cody|suite life of zack and cody|suite life|zack and cody|the suite life
-Phineas and Ferb
-Wizards of Waverly Place|wizards
-Dexter's Laboratory|dexters laboratory|dexters lab
 Scooby-Doo|scooby doo|scooby doo where are you
+Phineas and Ferb
+The Powerpuff Girls|powerpuff girls
 Adventure Time
+Hannah Montana
+The Suite Life of Zack & Cody|suite life of zack and cody|suite life|zack and cody|the suite life
+Tom and Jerry
 Teen Titans|teen titans go
-Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
-Courage the Cowardly Dog|courage
-Johnny Bravo
-Even Stevens
-Recess
-The Proud Family|proud family
-Good Luck Charlie
-Jessie
-Regular Show
-Codename: Kids Next Door|kids next door|knd
 Gravity Falls
 Steven Universe
-Tom and Jerry
-Ben 10
-Samurai Jack
-The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
-Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
-DuckTales|duck tales
-Lilo & Stitch: The Series|lilo and stitch
-Shake It Up
-Austin & Ally|austin and ally
-Sonny with a Chance
-The Suite Life on Deck|suite life on deck
-Cory in the House
-Phil of the Future
+Kim Possible
+Courage the Cowardly Dog|courage
+Regular Show
+Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
+Lizzie McGuire
+Dexter's Laboratory|dexters laboratory|dexters lab
 Dragon Ball Z|dbz|dragon ball
-The Amazing World of Gumball|gumball
-Cow and Chicken
-Chowder
-Total Drama Island|total drama
-We Bare Bears
-The Flintstones|flintstones
-The Jetsons|jetsons
 Looney Tunes
-Darkwing Duck
-Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers|chip and dale
-TaleSpin|tale spin
-Goof Troop
-Gargoyles
-Pepper Ann
-Smart Guy
-So Weird
-The Famous Jett Jackson|jett jackson
-Liv and Maddie
+Wizards of Waverly Place|wizards
+The Flintstones|flintstones
+The Amazing World of Gumball|gumball
+That's So Raven|thats so raven
+Jessie
+Good Luck Charlie
+Recess
+Johnny Bravo
+Samurai Jack
+Codename: Kids Next Door|kids next door|knd
+The Jetsons|jetsons
+The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
 Girl Meets World
-A.N.T. Farm|ant farm
-Dog with a Blog
-Bunk'd|bunkd
-Raven's Home|ravens home
-K.C. Undercover|kc undercover
-Andi Mack
-Kickin' It|kickin it
-Lab Rats
-Pair of Kings
-Zeke and Luther
-Big City Greens
+Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
+The Suite Life on Deck|suite life on deck
+Shake It Up
+Ben 10
 The Owl House|owl house
-Amphibia
+DuckTales|duck tales
+Even Stevens
+Gargoyles
+We Bare Bears
+Total Drama Island|total drama
+The Proud Family|proud family
+Big City Greens
+Cow and Chicken
+Austin & Ally|austin and ally
+K.C. Undercover|kc undercover
+Darkwing Duck
 Star vs. the Forces of Evil|star vs the forces of evil
-Fish Hooks
-Kick Buttowski|kick buttowski: suburban daredevil
-American Dragon: Jake Long|american dragon|jake long
-The Emperor's New School|emperors new school
-Brandy & Mr. Whiskers|brandy and mr whiskers
-Dave the Barbarian
-The Weekenders|weekenders
-Fillmore!|fillmore
-Lloyd in Space
-Teacher's Pet|teachers pet
-House of Mouse
-Timon & Pumbaa|timon and pumbaa
-Buzz Lightyear of Star Command
-Life with Derek
-Naturally, Sadie|naturally sadie
-Bug Juice
-The Marvelous Misadventures of Flapjack|flapjack
-I Am Weasel
-Sheep in the Big City
-Mike, Lu & Og|mike lu and og
-Time Squad
-Grim & Evil|grim and evil
-Evil Con Carne
-Whatever Happened to... Robot Jones?|robot jones
-Megas XLR
-Hi Hi Puffy AmiYumi|hi hi puffy amiyumi
-The Life and Times of Juniper Lee|juniper lee
-Camp Lazlo
-My Gym Partner's a Monkey|my gym partners a monkey
-Scooby-Doo! Mystery Incorporated|mystery incorporated
-Ben 10: Alien Force|ben 10 alien force
-Ben 10: Ultimate Alien
-Ben 10: Omniverse
-Squirrel Boy
-Class of 3000
-The Secret Saturdays|secret saturdays
-Generator Rex
-Steven Universe Future
-Clarence
-Tom and Jerry Tales
-Uncle Grandpa
+Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers|chip and dale
 Over the Garden Wall
-Mighty Magiswords
-OK K.O.! Let's Be Heroes|ok ko|ok k.o.
-Craig of the Creek
-Sailor Moon
-Naruto
+Liv and Maddie
 Yu-Gi-Oh!|yugioh
+Andi Mack
+Chowder
+TaleSpin|tale spin
+Cory in the House
+Naruto
+Bunk'd|bunkd
+Star Wars: The Clone Wars
+Scooby-Doo! Mystery Incorporated|mystery incorporated
+Amphibia
+Raven's Home|ravens home
+Pepper Ann
+Pokemon|pokémon
+Sonny with a Chance
 Space Ghost Coast to Coast|space ghost
-2 Stupid Dogs|two stupid dogs
-The Replacements|replacements
-Wander Over Yonder
-Milo Murphy's Law|milo murphys law
-Jonas|jonas la
-I Didn't Do It|i didnt do it
-Stuck in the Middle
-Best Friends Whenever
-Crash & Bernstein|crash and bernstein
-Mighty Med
-In a Heartbeat
-The Jersey|jersey
-Summer Camp Island
-Victor and Valentino
-Infinity Train
-Apple & Onion|apple and onion
-Mao Mao: Heroes of Pure Heart|mao mao
+One Piece
+The Marvelous Misadventures of Flapjack|flapjack
+Lilo & Stitch: The Series|lilo and stitch
+Cowboy Bebop
+A.N.T. Farm|ant farm
+Buzz Lightyear of Star Command
+Sailor Moon
+Phil of the Future
+American Dragon: Jake Long|american dragon|jake long
+House of Mouse
+Kick Buttowski|kick buttowski: suburban daredevil
+Goof Troop
+Lab Rats
+Ninjago|lego ninjago
+Young Justice
+Yu Yu Hakusho
+Ben 10: Alien Force|ben 10 alien force
+Rurouni Kenshin
 Justice League
 Justice League Unlimited
-Batman: The Brave and the Bold|the brave and the bold
-Young Justice
-Star Wars: Clone Wars|clone wars
-Star Wars: The Clone Wars
-ThunderCats|thundercats
-ThunderCats Roar
-Sym-Bionic Titan|sym bionic titan
-6teen
-Johnny Test
-George of the Jungle
-Chop Socky Chooks
-Total Drama Action
-Stoked
-The Looney Tunes Show|looney tunes show
-MAD|mad
-Level Up
-Tower Prep
-Destroy Build Destroy
-Dude, What Would Happen|dude what would happen
-Out of Jimmy's Head|out of jimmys head
-Incredible Crew
-Unikitty!|unikitty
-Ninjago|lego ninjago
-Bakugan Battle Brawlers|bakugan
-Pokemon|pokémon
-Gundam Wing
-Tenchi Muyo!|tenchi muyo
-Outlaw Star
-Cowboy Bebop
-One Piece
-Yu Yu Hakusho
-Rurouni Kenshin
-Zatch Bell!|zatch bell
-The Big O|big o
-Cartoon Planet
-What a Cartoon!|what a cartoon
-SWAT Kats: The Radical Squadron|swat kats
-The Real Adventures of Jonny Quest|jonny quest
-Cave Kids
-Big Bag
-The Moxy Show|moxy show
-What's New, Scooby-Doo?|whats new scooby-doo|whats new scooby doo
-Be Cool, Scooby-Doo!|be cool scooby doo
-Shaggy & Scooby-Doo Get a Clue!|shaggy and scooby-doo get a clue
-Krypto the Superdog
-Baby Looney Tunes
-Duck Dodgers
-Loonatics Unleashed
-Xiaolin Showdown
-Totally Spies!|totally spies
-Atomic Betty
-Code Lyoko
-Robotboy
-Storm Hawks
-Hero: 108|hero 108
-The Garfield Show|garfield show
-Almost Naked Animals
-Sidekick
-Scaredy Squirrel
-Grojband
-The Buzz on Maggie|buzz on maggie
-So Random!|so random
-Bizaardvark
-Tangled: The Series|rapunzel's tangled adventure
-Sydney to the Max
-Coop & Cami Ask the World|coop and cami
-Gabby Duran & the Unsittables|gabby duran
-Just Roll with It
-Secrets of Sulphur Springs
-The Ghost and Molly McGee|ghost and molly mcgee
-Kiff
-Moon Girl and Devil Dinosaur
-Hamster & Gretel|hamster and gretel
-Hailey's On It!|haileys on it
-Wizards Beyond Waverly Place
+Hi Hi Puffy AmiYumi|hi hi puffy amiyumi
+Smart Guy
+I Am Weasel
+Camp Lazlo
+Kickin' It|kickin it
 Bluey
-Randy Cunningham: 9th Grade Ninja|randy cunningham
-I'm in the Band|im in the band
-Aaron Stone
-Kid vs. Kat|kid vs kat
-Pucca
-Yin Yang Yo!|yin yang yo
-Jimmy Two-Shoes|jimmy two shoes
-Flash Forward
-Totally Circus
-Mad Libs
+Star Wars: Clone Wars|clone wars
+Batman: The Brave and the Bold|the brave and the bold
+Dog with a Blog
+Ben 10: Omniverse
+Pair of Kings
+Totally Spies!|totally spies
+The Weekenders|weekenders
 Off the Wall
-Kids Incorporated
-The All New Mickey Mouse Club|the mickey mouse club|mickey mouse club|mmc
-Adventures in Wonderland
-Dumbo's Circus|dumbos circus
-Welcome to Pooh Corner
-Under the Umbrella Tree
-You and Me Kid
-Mousercise
-Good Morning, Miss Bliss|good morning miss bliss
-Teen Angel
+Clarence
+Grim & Evil|grim and evil
+The Famous Jett Jackson|jett jackson
+Fish Hooks
+Life with Derek
+Generator Rex
+Steven Universe Future
+Ben 10: Ultimate Alien
+Infinity Train
+The Looney Tunes Show|looney tunes show
+Johnny Test
+The Emperor's New School|emperors new school
+OK K.O.! Let's Be Heroes|ok ko|ok k.o.
+Milo Murphy's Law|milo murphys law
+Craig of the Creek
+Uncle Grandpa
+So Weird
 Boy Meets World
-Sister, Sister|sister sister
-Brotherly Love
+Wizards Beyond Waverly Place
+Zeke and Luther
+Gundam Wing
+Timon & Pumbaa|timon and pumbaa
+Evil Con Carne
+What's New, Scooby-Doo?|whats new scooby-doo|whats new scooby doo
+Fillmore!|fillmore
+Wander Over Yonder
+Bakugan Battle Brawlers|bakugan
+Stuck in the Middle
+ThunderCats|thundercats
+Megas XLR
+The All New Mickey Mouse Club|the mickey mouse club|mickey mouse club|mmc
+Code Lyoko
+Brandy & Mr. Whiskers|brandy and mr whiskers
+The Big O|big o
+Bizaardvark
+6teen
+Tenchi Muyo!|tenchi muyo
+Dave the Barbarian
+The Secret Saturdays|secret saturdays
+Moon Girl and Devil Dinosaur
+What a Cartoon!|what a cartoon
+2 Stupid Dogs|two stupid dogs
+My Gym Partner's a Monkey|my gym partners a monkey
+Class of 3000
+MAD|mad
+Mickey Mouse Clubhouse
+Teacher's Pet|teachers pet
+Kiff
+Xiaolin Showdown
+Whatever Happened to... Robot Jones?|robot jones
+Tom and Jerry Tales
+Time Squad
+Sym-Bionic Titan|sym bionic titan
 Disney's Doug|brand spankin' new doug
-Teamo Supremo
-The Legend of Tarzan|legend of tarzan
+The Life and Times of Juniper Lee|juniper lee
+Tangled: The Series|rapunzel's tangled adventure
+Spidey and His Amazing Friends
+Sofia the First
+Mike, Lu & Og|mike lu and og
+Summer Camp Island
+Sheep in the Big City
+Apple & Onion|apple and onion
+Lloyd in Space
+Crash & Bernstein|crash and bernstein
+Jonas|jonas la
+SWAT Kats: The Radical Squadron|swat kats
+Bear in the Big Blue House
+Sister, Sister|sister sister
+Mighty Magiswords
+The Replacements|replacements
+The Real Adventures of Jonny Quest|jonny quest
+Outlaw Star
+Zatch Bell!|zatch bell
+Unikitty!|unikitty
+Duck Dodgers
+Be Cool, Scooby-Doo!|be cool scooby doo
+SuperKitties|superkitties
+So Random!|so random
+Loonatics Unleashed
+Adventures of the Gummi Bears|gummi bears
+Baby Looney Tunes
+Bug Juice
+Naturally, Sadie|naturally sadie
+Good Morning, Miss Bliss|good morning miss bliss
+Best Friends Whenever
+Squirrel Boy
+I Didn't Do It|i didnt do it
+Hamster & Gretel|hamster and gretel
+Mao Mao: Heroes of Pure Heart|mao mao
+Mighty Med
+Little Einsteins
+Total Drama Action
+The Lion Guard|lion guard
+Kids Incorporated
+ThunderCats Roar
+The Garfield Show|garfield show
 Hercules
 Aladdin
-The Little Mermaid|little mermaid the series
-Quack Pack
-Mighty Ducks
-Jungle Cubs
-101 Dalmatians: The Series|101 dalmatians the series
-Bonkers
-Adventures of the Gummi Bears|gummi bears
-The Wuzzles|wuzzles
-The New Adventures of Winnie the Pooh|new adventures of winnie the pooh
-Marsupilami
-Raw Toonage
-Schnookums and Meat
-Nightmare Ned
-Mickey Mouse Works
-Mickey Mouse Clubhouse
-Handy Manny
-Little Einsteins
-Higglytown Heroes
-JoJo's Circus|jojos circus
-Stanley
-Rolie Polie Olie
-PB&J Otter|pb&j otter|pb and j otter
-Bear in the Big Blue House
-Out of the Box
-The Book of Pooh|book of pooh
-My Friends Tigger & Pooh|my friends tigger and pooh
-Imagination Movers
-Special Agent Oso
-Jungle Junction
-Doc McStuffins
-Sofia the First
-Jake and the Never Land Pirates|jake and the neverland pirates
 Elena of Avalor
-The Lion Guard|lion guard
-Mickey and the Roadster Racers
-Puppy Dog Pals
+Pucca
+The Ghost and Molly McGee|ghost and molly mcgee
+Victor and Valentino
+Shaggy & Scooby-Doo Get a Clue!|shaggy and scooby-doo get a clue
+Chop Socky Chooks
+Jake and the Never Land Pirates|jake and the neverland pirates
+The New Adventures of Winnie the Pooh|new adventures of winnie the pooh
+George of the Jungle
+Krypto the Superdog
+Atomic Betty
+Out of Jimmy's Head|out of jimmys head
+The Jersey|jersey
+Doc McStuffins
+Stoked
+Yin Yang Yo!|yin yang yo
+Rolie Polie Olie
+The Buzz on Maggie|buzz on maggie
+Randy Cunningham: 9th Grade Ninja|randy cunningham
+In a Heartbeat
+Handy Manny
+Hailey's On It!|haileys on it
+Mad Libs
+Level Up
+Robotboy
+Cartoon Planet
+The Legend of Tarzan|legend of tarzan
+Destroy Build Destroy
+Tower Prep
+Kid vs. Kat|kid vs kat
+Storm Hawks
 Vampirina
+Incredible Crew
+Secrets of Sulphur Springs
+Almost Naked Animals
+Bonkers
+Dude, What Would Happen|dude what would happen
+Hero: 108|hero 108
+The Moxy Show|moxy show
+101 Dalmatians: The Series|101 dalmatians the series
+Special Agent Oso
+I'm in the Band|im in the band
+The Little Mermaid|little mermaid the series
+Grojband
+Cave Kids
+Brotherly Love
+Higglytown Heroes
+Sidekick
+Big Bag
+PB&J Otter|pb&j otter|pb and j otter
+Sydney to the Max
+Puppy Dog Pals
+Mickey and the Roadster Racers
+Mickey Mouse Works
+Scaredy Squirrel
+JoJo's Circus|jojos circus
+Flash Forward
+Gabby Duran & the Unsittables|gabby duran
+Jimmy Two-Shoes|jimmy two shoes
+Jungle Cubs
+Quack Pack
+Just Roll with It
+Aaron Stone
+Coop & Cami Ask the World|coop and cami
+Adventures in Wonderland
+My Friends Tigger & Pooh|my friends tigger and pooh
+The Wuzzles|wuzzles
+Stanley
+Out of the Box
 Fancy Nancy
-T.O.T.S.|tots
-Mira, Royal Detective|mira royal detective
-Spidey and His Amazing Friends
+Jungle Junction
+Teen Angel
+Teamo Supremo
+Welcome to Pooh Corner
+Marsupilami
+The Book of Pooh|book of pooh
+Dumbo's Circus|dumbos circus
+Imagination Movers
+Totally Circus
+Under the Umbrella Tree
+Schnookums and Meat
+Mousercise
+You and Me Kid
+Raw Toonage
 Alice's Wonderland Bakery|alices wonderland bakery
-SuperKitties|superkitties
+Mira, Royal Detective|mira royal detective
+T.O.T.S.|tots
+Mighty Ducks
+Nightmare Ned
 """, ['Name a Disney Channel or Cartoon Network show'], POP)
 simple('gum', """
 Trident

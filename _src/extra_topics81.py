@@ -113,239 +113,239 @@ The Dark Knight|dark knight
 _rare_turn('Name an HBO show (HBO or Max originals count)', POP, 'hboshow', """
 Game of Thrones|got
 The Sopranos|sopranos
-Succession
-The Last of Us|last of us
 Euphoria
-The White Lotus|white lotus
-Sex and the City
-The Wire|wire
 House of the Dragon
-Curb Your Enthusiasm|curb
-Veep
+The White Lotus|white lotus
+Succession
+The Wire|wire
+The Last of Us|last of us
+Sex and the City
 True Detective
-Westworld
-Entourage
-Big Little Lies
-Chernobyl
 Band of Brothers
-Silicon Valley
-Barry
-Last Week Tonight|last week tonight with john oliver|john oliver
-Real Time with Bill Maher|real time|bill maher
-Boardwalk Empire
-Six Feet Under
-Girls
-Insecure
-The Leftovers|leftovers
-True Blood
-Hacks
-The Penguin|penguin
-Watchmen
-Mare of Easttown
+Curb Your Enthusiasm|curb
 The Pitt|pitt
+Chernobyl
+Westworld
+Hacks
+Big Little Lies
+The Leftovers|leftovers
+Girls
+Veep
+Entourage
+Boardwalk Empire
+Mare of Easttown
+The Penguin|penguin
 Oz
-Deadwood
-Rome
-The Newsroom|newsroom
-Ballers
-Eastbound & Down|eastbound and down
+True Blood
 The Righteous Gemstones|righteous gemstones
-Vice Principals
-Hard Knocks
-The Pacific|pacific
-John Adams
+Six Feet Under
+Barry
+Silicon Valley
+Deadwood
+Watchmen
 Sharp Objects
-The Undoing|undoing
-The Night Of|night of
-Big Love
-Carnivale|carnivàle
-Flight of the Conchords
-Bored to Death
-Hung
-Treme
-Looking
-Togetherness
-Getting On
-Enlightened
-The Comeback|comeback
-Arli$$|arliss
-The Larry Sanders Show|larry sanders show
+Rome
+The Pacific|pacific
+Last Week Tonight|last week tonight with john oliver|john oliver
+The Newsroom|newsroom
 Tales from the Crypt
-Dream On
-Mr. Show|mr show
-How to Make It in America
-In Treatment
-Generation Kill
-Mildred Pierce
-Angels in America
-The Corner|corner
-From the Earth to the Moon
-Olive Kitteridge
-Show Me a Hero
-Da Ali G Show|ali g
-Real Sports|real sports with bryant gumbel
-Inside the NFL
-Taxicab Confessions
-The Jinx|jinx
-Vinyl
-The Deuce|deuce
-His Dark Materials
-Lovecraft Country
-Perry Mason
-The Outsider|outsider
-The Nevers|nevers
-Winning Time
+Eastbound & Down|eastbound and down
 The Gilded Age|gilded age
-The Idol|idol
-The Regime|regime
-The Sympathizer|sympathizer
+The Night Of|night of
 Industry
-I May Destroy You
-The Plot Against America|plot against america
-Betty
-Somebody Somewhere
-The Rehearsal|rehearsal
-How To with John Wilson|how to with john wilson
-Los Espookys
-A Black Lady Sketch Show|black lady sketch show
-Random Acts of Flyness
-High Maintenance
-Crashing
-Divorce
-Camping
-Mrs. Fletcher|mrs fletcher
-Years and Years
-Gentleman Jack
-The Third Day|third day
-We Own This City
-The Time Traveler's Wife|time travelers wife
-Irma Vep
-Run
-Avenue 5
-The Flight Attendant|flight attendant
-Peacemaker
-And Just Like That|and just like that...
-The Sex Lives of College Girls|sex lives of college girls
-Station Eleven
-Dune: Prophecy|dune prophecy
+The Comeback|comeback
+Big Love
+John Adams
+Insecure
+The Undoing|undoing
+Ballers
+His Dark Materials
+Generation Kill
+Vice Principals
 It: Welcome to Derry|welcome to derry
-Task
-The Franchise|franchise
+The Outsider|outsider
+The Deuce|deuce
+Dune: Prophecy|dune prophecy
 The Staircase|staircase
-Love & Death|love and death
-Harley Quinn
-Tokyo Vice
-Our Flag Means Death
-Doom Patrol
-Titans
-Raised by Wolves
-Minx
-Julia
-The Other Two|other two
-Search Party
-South Side
-Rap Sh!t|rap sh!t
-Warrior
+Peacemaker
+Carnivale|carnivàle
+Treme
+The Jinx|jinx
+The Idol|idol
+Station Eleven
+Hung
+The Rehearsal|rehearsal
+The Sex Lives of College Girls|sex lives of college girls
+Lovecraft Country
+Task
+Winning Time
+Real Time with Bill Maher|real time|bill maher
+Perry Mason
+Angels in America
+The Larry Sanders Show|larry sanders show
+Flight of the Conchords
+And Just Like That|and just like that...
+The Nevers|nevers
+Da Ali G Show|ali g
+Looking
 C.B. Strike|cb strike
-The Young Pope|young pope
-The New Pope|new pope
-My Brilliant Friend
-The Tourist|tourist
-Landscapers
-Scenes from a Marriage
-I Know This Much Is True
-We Are Who We Are
-Family Tree
-Hello Ladies
-Doll & Em|doll and em
-The Brink|brink
-Luck
-John from Cincinnati
-Tell Me You Love Me
-Lucky Louie
-Unscripted
-The Mind of the Married Man|mind of the married man
-Tracey Takes On...|tracey takes on
-The Chris Rock Show|chris rock show
-Dennis Miller Live
-Def Comedy Jam
-Def Poetry Jam|def poetry
-The Kids in the Hall|kids in the hall
-Not Necessarily the News
-1st & Ten|1st and ten|first and ten
-The Hitchhiker|hitchhiker
-Fraggle Rock
-The Ray Bradbury Theater|ray bradbury theater
-Tanner '88|tanner 88
-Vietnam War Story
-24/7
-The Vow|vow
-I'll Be Gone in the Dark|ill be gone in the dark
-McMillions|mcmillion$
-Allen v. Farrow|allen v farrow
-Q: Into the Storm|q into the storm
-100 Foot Wave
-Telemarketers
-Ren Faire
-Chimp Crazy
-Pee-wee As Himself|pee wee as himself
-The Defiant Ones|defiant ones
-Tiger
-The Shop|the shop: uninterrupted
-Painting with John
-Pause with Sam Jay
-Fantasmas
-Conan O'Brien Must Go|conan obrien must go
-Animals.|animals
-The Life & Times of Tim|life and times of tim
-The Ricky Gervais Show|ricky gervais show
-Spawn|todd mcfarlane's spawn
-Spicy City
-Happily Ever After: Fairy Tales for Every Child|happily ever after
-Classical Baby
+Mr. Show|mr show
+Olive Kitteridge
+Love & Death|love and death
+We Own This City
+Somebody Somewhere
+Harley Quinn
+Mildred Pierce
+Titans
+I May Destroy You
+The Corner|corner
+The Plot Against America|plot against america
+Years and Years
+Doom Patrol
+In Treatment
+Search Party
+The Sympathizer|sympathizer
+Dream On
+Bored to Death
+Our Flag Means Death
+How To with John Wilson|how to with john wilson
+Tokyo Vice
+The Flight Attendant|flight attendant
+Warrior
+Gentleman Jack
+Arli$$|arliss
+Avenue 5
+Raised by Wolves
+Vinyl
+The Time Traveler's Wife|time travelers wife
+From the Earth to the Moon
+A Knight of the Seven Kingdoms|knight of the seven kingdoms
+Enlightened
+Hard Knocks
 Sesame Street
-The Not-Too-Late Show with Elmo
-Adventure Time: Distant Lands|distant lands
-Adventure Time: Fionna and Cake|fionna and cake
-Scavengers Reign
-Velma
-Clone High
-Close Enough
-Infinity Train
-Young Justice
+Lanterns
+Crashing
+How to Make It in America
+Irma Vep
+The Third Day|third day
+Show Me a Hero
+Togetherness
+Julia
+High Maintenance
+The Other Two|other two
+The Franchise|franchise
+The Regime|regime
+Ren Faire
+Fraggle Rock
+Mrs. Fletcher|mrs fletcher
+The Tourist|tourist
+Getting On
 Creature Commandos
-The Head|head
-Dmz
-The Girl Before|girl before
-The Baby|baby
-Starstruck
-Sort Of
-Made for Love
-Love Life
-Generation|genera+ion
-Bookie
-Duster
+Divorce
+The Young Pope|young pope
+My Brilliant Friend
+A Black Lady Sketch Show|black lady sketch show
+Minx
+The New Pope|new pope
+Scavengers Reign
+Scenes from a Marriage
 The Chair Company|chair company
 I Love LA|i love la
-A Knight of the Seven Kingdoms|knight of the seven kingdoms
-Lanterns
-Get Millie Black
-Like Water for Chocolate
-The Girls on the Bus|girls on the bus
-Full Circle
+Landscapers
+Velma
+Los Espookys
+Adventure Time: Fionna and Cake|fionna and cake
+Camping
+I Know This Much Is True
+Inside the NFL
+Young Justice
+Clone High
+Taxicab Confessions
+We Are Who We Are
+Real Sports|real sports with bryant gumbel
+Run
+Betty
+Tell Me You Love Me
+The Vow|vow
+Infinity Train
+Spawn|todd mcfarlane's spawn
+The Kids in the Hall|kids in the hall
+Rap Sh!t|rap sh!t
+Bookie
+I'll Be Gone in the Dark|ill be gone in the dark
+Conan O'Brien Must Go|conan obrien must go
+Luck
+Adventure Time: Distant Lands|distant lands
+Random Acts of Flyness
+Chimp Crazy
+South Side
+The Hitchhiker|hitchhiker
+Spicy City
+Close Enough
+John from Cincinnati
+McMillions|mcmillion$
+Def Comedy Jam
+Duster
+Fantasmas
+Hello Ladies
+Telemarketers
+Made for Love
 White House Plumbers
-Rain Dogs
-Room 104
-Here and Now
-Mosaic
-Sally4Ever|sally4ever
-The No. 1 Ladies' Detective Agency|no 1 ladies detective agency
-Empire Falls
-Elizabeth I
+Generation|genera+ion
+1st & Ten|1st and ten|first and ten
+Full Circle
+Lucky Louie
+100 Foot Wave
+Happily Ever After: Fairy Tales for Every Child|happily ever after
+Tracey Takes On...|tracey takes on
+Not Necessarily the News
+Animals.|animals
+The Brink|brink
+The Ray Bradbury Theater|ray bradbury theater
+Love Life
+The Chris Rock Show|chris rock show
+Pee-wee As Himself|pee wee as himself
+Starstruck
+Doll & Em|doll and em
+Family Tree
+The Mind of the Married Man|mind of the married man
+Tanner '88|tanner 88
+The Defiant Ones|defiant ones
+The Head|head
+Def Poetry Jam|def poetry
+The Life & Times of Tim|life and times of tim
+Unscripted
+Allen v. Farrow|allen v farrow
+The Ricky Gervais Show|ricky gervais show
+Dennis Miller Live
 House of Saddam
-The Casual Vacancy|casual vacancy
-Parade's End|parades end
+Room 104
+The Girls on the Bus|girls on the bus
+Q: Into the Storm|q into the storm
+Dmz
+The Baby|baby
 Five Days
+Empire Falls
+24/7
+Elizabeth I
+Vietnam War Story
+Parade's End|parades end
+Painting with John
+The Shop|the shop: uninterrupted
+The Girl Before|girl before
+Get Millie Black
+The No. 1 Ladies' Detective Agency|no 1 ladies detective agency
+The Not-Too-Late Show with Elmo
+Rain Dogs
+Tiger
+Classical Baby
+Pause with Sam Jay
+Sort Of
+Here and Now
+Sally4Ever|sally4ever
+The Casual Vacancy|casual vacancy
+Mosaic
+Like Water for Chocolate
 Tsunami: The Aftermath
 """, """
 Breaking Bad

@@ -4703,542 +4703,542 @@ R1S
 Lucid Air
 """, ['Name a car model (the model, not the brand)'], MIX)
 simple('reality', """
-Survivor
-The Bachelor|bachelor
-American Idol
-Big Brother
-The Amazing Race|amazing race
-Keeping Up with the Kardashians|kardashians|the kardashians
-Jersey Shore
-The Voice|voice
 Dancing with the Stars
-Love Island
-Love Is Blind
-The Real Housewives|real housewives|housewives
-The Bachelorette|bachelorette
-Top Chef
-Shark Tank
-The Masked Singer|masked singer
-America's Got Talent|americas got talent|agt
-The Real World|real world
-The Challenge|challenge
+Survivor
+The Voice|voice
+American Idol
 Below Deck
-Vanderpump Rules
-Selling Sunset
-Too Hot to Handle
-The Circle|circle
+Jersey Shore
 Hell's Kitchen|hells kitchen
+Love Island
+Vanderpump Rules
 MasterChef
-Queer Eye
+America's Got Talent|americas got talent|agt
+The Amazing Race|amazing race
+The Real Housewives|real housewives|housewives
+Shark Tank
 RuPaul's Drag Race|drag race|rupauls drag race
-Teen Mom
-90 Day Fiance
-Married at First Sight
-Bachelor in Paradise
-Fear Factor
-The Apprentice|apprentice
-America's Next Top Model|top model|americas next top model
-The Biggest Loser|biggest loser
-Project Runway
-Storage Wars
-Pawn Stars
-Deadliest Catch
-Duck Dynasty
-Dance Moms
-Say Yes to the Dress
-The Simple Life|simple life
-Laguna Beach
-The Hills|hills
+The Challenge|challenge
 The Traitors|traitors
-Naked and Afraid
+The Masked Singer|masked singer
 The Great British Baking Show|great british bake off|bake off
-Chopped
-American Ninja Warrior
-The Osbournes|osbournes
-Fixer Upper
-House Hunters
-Temptation Island
-The Ultimatum|ultimatum
+Keeping Up with the Kardashians|kardashians|the kardashians
+Big Brother
+Selling Sunset
+Love Is Blind
+Deadliest Catch
+Pawn Stars
+Married at First Sight
+Duck Dynasty
+The Real World|real world
+Storage Wars
+Project Runway
 Summer House
-Southern Charm
-Cops
-Wipeout
-The Golden Bachelor|golden bachelor
-Love on the Spectrum
-Catfish
-16 and Pregnant
-Jon & Kate Plus 8|jon and kate plus 8
-Sister Wives
-Here Comes Honey Boo Boo|honey boo boo
-Toddlers & Tiaras|toddlers and tiaras
-19 Kids and Counting|19 kids
-Hoarders
+The Bachelor|bachelor
+The Apprentice|apprentice
+90 Day Fiance
+Top Chef
+Dance Moms
+America's Next Top Model|top model|americas next top model
+The Bachelorette|bachelorette
+Fear Factor
 My 600-lb Life|my 600 lb life
-Dr. Pimple Popper
-Supernanny
-Wife Swap
-Trading Spaces
-Extreme Makeover: Home Edition|extreme makeover
-Property Brothers
-Love It or List It
-Flip or Flop
+Southern Charm
+19 Kids and Counting|19 kids
+Naked and Afraid
+The Hills|hills
 Kitchen Nightmares
-Bar Rescue
-Cake Boss
-Cupcake Wars
-Nailed It!|nailed it
-Is It Cake?|is it cake
-Iron Chef
-Undercover Boss
-So You Think You Can Dance
+Too Hot to Handle
+Temptation Island
+Cops
 The X Factor|x factor
-MasterChef Junior
-Iron Chef America
-Cutthroat Kitchen
-Making the Band
-Lip Sync Battle
-Ink Master
-Punk'd|punkd
-Jackass
-Pimp My Ride
-MTV Cribs|cribs
-My Super Sweet 16
-Road Rules
-Newlyweds|newlyweds: nick and jessica
-Flavor of Love
-Rock of Love
-I Love New York
-The Surreal Life|surreal life
-Bad Girls Club
-Joe Millionaire
-Are You the One?|are you the one
-Ex on the Beach
-FBoy Island
-Perfect Match
-The Mole|mole
-Alone
-Man vs. Wild
-Dirty Jobs
-Ice Road Truckers
-Swamp People
-Gold Rush
-American Pickers
+Sister Wives
+American Ninja Warrior
 MythBusters
-Ghost Hunters
-Ghost Adventures
+Alone
+Here Comes Honey Boo Boo|honey boo boo
+Teen Mom
 Dog the Bounty Hunter
-Live PD
-The First 48|first 48
-Intervention
-Million Dollar Listing
-Bling Empire
-Shahs of Sunset
-Love & Hip Hop|love and hip hop
-Basketball Wives
-Mob Wives
-Chrisley Knows Best
-The Girls Next Door|girls next door
-Hogan Knows Best
-The Anna Nicole Show
-Rob & Big|rob and big
-Total Divas
-Floribama Shore
-Little People, Big World|little people big world
-1000-lb Sisters|1000 lb sisters
-Welcome to Plathville
-Breaking Amish
-Indian Matchmaking
-Millionaire Matchmaker
-The Swan
-Kid Nation
-Extreme Couponing
-Good Bones
-Home Town
-Selling the OC
-Married to Medicine
-Lego Masters
-Forged in Fire
-BattleBots
-Blown Away
-Tough as Nails
-American Chopper
-Wicked Tuna
-River Monsters
-Hardcore Pawn
-Counting Cars
-Squid Game: The Challenge
-Claim to Fame
-Special Forces|special forces: world's toughest test
-Beat Bobby Flay
-Guy's Grocery Games|guys grocery games
-Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
-Halloween Wars
-Worst Cooks in America
-Jersey Shore: Family Vacation
-The City|city
-Siesta Key
-Restaurant: Impossible|restaurant impossible
-Made
-True Life
-Next
-Room Raiders
-Date My Mom
-Parental Control
-Viva La Bam
-Wildboyz
-Rob Dyrdek's Fantasy Factory|fantasy factory
-Ridiculousness
-Top Chef: Just Desserts
-Shark Tank India
-Top Chef Masters
-Kourtney and Khloe Take Miami
-Life of Kylie
+The Biggest Loser|biggest loser
+Love on the Spectrum
+Property Brothers
+Queer Eye
+Laguna Beach
+American Pickers
+Gold Rush
+Iron Chef
+The Circle|circle
+Ink Master
 The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
 The Real Housewives of Atlanta|real housewives of atlanta|rhoa
-The Real Housewives of New Jersey|rhonj
-MasterChef Australia
+So You Think You Can Dance
+Bar Rescue
+Chopped
+Say Yes to the Dress
+Catfish
 The Real Housewives of New York City|rhony
-RuPaul's Drag Race All Stars|drag race all stars
-The Real Housewives of Orange County|rhoc
-Married at First Sight Australia
-The Real Housewives of Salt Lake City|rhoslc
-The Apprentice UK
-The Real Housewives of Potomac|rhop
-The Real Housewives of Miami
-The Real Housewives of Dallas
+Special Forces|special forces: world's toughest test
 Below Deck Mediterranean
-Winter House
-Flipping Out
-The Valley|valley
-Buying Beverly Hills
+Jersey Shore: Family Vacation
+MasterChef Australia
+Extreme Makeover: Home Edition|extreme makeover
+Jon & Kate Plus 8|jon and kate plus 8
+Wife Swap
+The Simple Life|simple life
+Wipeout
+Iron Chef America
+The Osbournes|osbournes
+Perfect Match
+Ghost Adventures
 The Traitors UK
-Owning Manhattan
-Dating Around
-Sexy Beasts
-Physical: 100|physical 100
-Floor Is Lava
-Rhythm + Flow|rhythm and flow
-Tidying Up with Marie Kondo|tidying up
-The Home Edit|get organized with the home edit
-Dream Home Makeover
-Cheer
-Last Chance U
-America's Sweethearts: Dallas Cowboys Cheerleaders|dallas cowboys cheerleaders
-Drive to Survive|formula 1: drive to survive
-Quarterback
-Full Swing
-Break Point
-Receiver
-Love Island USA
-Love Island UK
-Paradise Hotel
-90 Day Fiance: Happily Ever After
-90 Day: The Other Way
-Four Weddings
-Counting On
-The Little Couple|little couple
-7 Little Johnstons
-OutDaughtered
-Return to Amish
-Long Island Medium
-Hoarding: Buried Alive
-My Strange Addiction
-What Not to Wear
-While You Were Out
-House Hunters International
-Windy City Rehab
-Rehab Addict
-Tiny House Hunters|tiny house nation
-Rock of Love Bus
-Beachfront Bargain Hunt
-My Lottery Dream Home
-Celebrity IOU
-Rock the Block
-Married to Real Estate
-This Old House
-Holmes on Homes
-Design Star|hgtv design star
-Curb Appeal
-Divine Design
-Survivorman
-Dual Survival
-Alaskan Bush People
-Alaska: The Last Frontier|alaska the last frontier
-Life Below Zero
-Ax Men
-Mountain Men
-Moonshiners
-Street Outlaws
-Fast N' Loud|fast n loud
-Orange County Choppers
-Monster Garage
-Overhaulin'|overhaulin
-Auction Hunters
-Billy the Exterminator
-On Patrol: Live
-Beyond Scared Straight
-60 Days In
-Lockup
+Basketball Wives
+The Real Housewives of Orange County|rhoc
+The Real Housewives of New Jersey|rhonj
+The Real Housewives of Salt Lake City|rhoslc
+Lip Sync Battle
+1000-lb Sisters|1000 lb sisters
+The Girls Next Door|girls next door
+Bad Girls Club
+The Mole|mole
+Beat Bobby Flay
+Punk'd|punkd
+RuPaul's Drag Race All Stars|drag race all stars
+Dr. Pimple Popper
+The Real Housewives of Potomac|rhop
 To Catch a Predator
-Cheaters
-The Celebrity Apprentice|celebrity apprentice
-The Profit|profit
-Hotel Hell
-Hotel Impossible
-Tabatha's Salon Takeover|tabatha takes over
-Miami Ink
-LA Ink
-Best Ink
-Face Off
-Skin Wars
-The Great Pottery Throw Down|great pottery throw down
-Making It
+Chrisley Knows Best
+Hardcore Pawn
+Is It Cake?|is it cake
+Ridiculousness
+The Valley|valley
+Forged in Fire
+Love It or List It
+The Ultimatum|ultimatum
+Cake Boss
+River Monsters
+Ice Road Truckers
+16 and Pregnant
+90 Day Fiance: Happily Ever After
+The Surreal Life|surreal life
+Ghost Hunters
 Top Gear
+BattleBots
+Viva La Bam
+Are You the One?|are you the one
 The Grand Tour|grand tour
-Average Joe
-Who Wants to Marry a Multi-Millionaire?|who wants to marry a multi-millionaire
-The Littlest Groom
-Charm School
-Daisy of Love
-Real Chance of Love
-A Shot at Love with Tila Tequila|a shot at love
-For the Love of Ray J
-Celebrity Rehab|celebrity rehab with dr. drew
-Celebrity Fit Club
-Gene Simmons Family Jewels
-Run's House|runs house
-Being Bobby Brown
-Breaking Bonaduce
-My Fair Brady
-Strange Love
-The Two Coreys|two coreys
-Scott Baio Is 45...and Single
-Kendra
-Holly's World
-Paris Hilton's My New BFF|my new bff
-Black Ink Crew
-Growing Up Hip Hop
-Braxton Family Values
-T.I. & Tiny: The Family Hustle|the family hustle
-Keyshia Cole: The Way It Is
-College Hill
-Baldwin Hills
-Pop Stars|popstars
-Star Search
-Nashville Star
-Rock Star: INXS|rock star inxs
-The Sing-Off|sing off
-The Four|the four: battle for stardom
-World of Dance
-America's Best Dance Crew|americas best dance crew|abdc
-Abby's Ultimate Dance Competition
-The Boulet Brothers' Dragula|dragula
-Legendary
-We're Here|were here
-Project Greenlight
-The Glee Project|glee project
-Last Comic Standing
-The Next Food Network Star|food network star
-The Next Iron Chef|next iron chef
-The Taste|taste
-My Kitchen Rules
-The Block|block
-I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
-Celebrity Big Brother
-Strictly Come Dancing|strictly
-Britain's Got Talent|britains got talent|bgt
-The Great British Sewing Bee|sewing bee
-Gogglebox
-Made in Chelsea
-The Only Way Is Essex|towie
-Geordie Shore
-Come Dine with Me
-First Dates
-Take Me Out
-Dragons' Den|dragons den
-Race Across the World
+Fixer Upper
+Love Island USA
+Pimp My Ride
+Squid Game: The Challenge
+Flavor of Love
+MasterChef Junior
+Alaskan Bush People
+Bachelor in Paradise
+Married at First Sight Australia
+Home Town
+Mob Wives
+Counting Cars
+Physical: 100|physical 100
+Worst Cooks in America
+Hoarders
+Swamp People
+Rock of Love
+The Real Housewives of Miami
+FBoy Island
+Road Rules
+Little People, Big World|little people big world
+American Chopper
+Undercover Boss
+Lego Masters
+Man vs. Wild
+Drive to Survive|formula 1: drive to survive
+This Old House
+Ex on the Beach
 Taskmaster
-SAS: Who Dares Wins|sas who dares wins
-The Island with Bear Grylls
-Running Wild with Bear Grylls|running wild
-Eco-Challenge|eco challenge
-World's Toughest Race
-The Contender|contender
-The Ultimate Fighter|ultimate fighter
-Hard Knocks
+Strictly Come Dancing|strictly
+Break Point
+Supernanny
+The First 48|first 48
+Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
+House Hunters
+Kid Nation
+Making the Band
+Shahs of Sunset
+Nailed It!|nailed it
+The Apprentice UK
+MTV Cribs|cribs
+Trading Spaces
+The Great Pottery Throw Down|great pottery throw down
+Britain's Got Talent|britains got talent|bgt
+Total Divas
+The Swan
+Wildboyz
+Shark Tank India
+Wicked Tuna
+Married to Medicine
+Dirty Jobs
+Quarterback
+Floribama Shore
+The Golden Bachelor|golden bachelor
+Toddlers & Tiaras|toddlers and tiaras
+Joe Millionaire
+I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
+Claim to Fame
 Welcome to Wrexham
-All or Nothing
-Sunderland 'Til I Die|sunderland til i die
-WAGS|wags
-Total Bellas
-Miz & Mrs|miz and mrs
-Tough Enough
-American Gladiators
-Battle of the Network Stars
-Skating with the Stars
-Dancing on Ice
-Celebrity Mole
-Boy Meets Boy
-Beauty and the Geek
-The Pickup Artist|pickup artist
-Tool Academy
-Bridezillas
-Trading Spouses
-Nanny 911
-30 Days
-The 1900 House|1900 house
-Frontier House
-Colonial House
-Manor House
-The Colony|colony
-Opposite Worlds
-Utopia
-The Glass House|glass house
-Solitary
-Murder in Small Town X
-Whodunnit?|whodunnit
-Hunted
-The Genius|genius
-The Devil's Plan|devils plan
-Single's Inferno|singles inferno
-Terrace House
-Heart Signal
-I Am Solo
-Transit Love|exchange
-Running Man
-Infinite Challenge
-2 Days & 1 Night|2 days and 1 night
-Produce 101
-Boys Planet
-Girls Planet 999
-Street Woman Fighter
-Show Me the Money
+Race Across the World
+Intervention
+Winter House
+Rob & Big|rob and big
+Made in Chelsea
 Bigg Boss
-Roadies|mtv roadies
+Running Man
+Love & Hip Hop|love and hip hop
 Splitsvilla
-Indian Idol
-Gran Hermano
-La Casa de los Famosos
-Acapulco Shore
-Exatlon|exatlón
-La Isla De Las Tentaciones
-The Jump|jump
-Shipwrecked
-Castaway 2000
-Ladette to Lady
-Faking It
-How Clean Is Your House?|how clean is your house
-Changing Rooms
-Ground Force
-DIY SOS
-Grand Designs
-Location, Location, Location|location location location
-A Place in the Sun|place in the sun
-Homes Under the Hammer
-Escape to the Country
-Antiques Roadshow
-Bargain Hunt
-Flog It!|flog it
-Cash in the Attic
-The Repair Shop|repair shop
+60 Days In
+Orange County Choppers
+Blown Away
+Last Chance U
+Bling Empire
 Clarkson's Farm|clarksons farm
-Gordon Ramsay's 24 Hours to Hell and Back|24 hours to hell and back
-Gordon, Gino and Fred: Road Trip|gordon gino and fred
-The F Word|f word
-Ramsay's Kitchen Nightmares|ramsays kitchen nightmares
-Next Level Chef
-Secret Chef
-Barbecue Showdown|the american barbecue showdown
-Pressure Cooker
-Snack vs. Chef|snack vs chef
-Baking Impossible
-School of Chocolate
-Sugar Rush
-Zumbo's Just Desserts|zumbos just desserts
-Crazy Delicious
-The Big Family Cooking Showdown
-Best Leftovers Ever!|best leftovers ever
-The Final Table|final table
-Somebody Feed Phil
-Chef's Table|chefs table
-Ugly Delicious
-Salt Fat Acid Heat
-Street Food
+The Only Way Is Essex|towie
+My Super Sweet 16
+Flip or Flop
+Cheer
+Breaking Amish
+Live PD
+Life of Kylie
+The Real Housewives of Dallas
+Geordie Shore
+Celebrity Big Brother
+Life Below Zero
+My Lottery Dream Home
+Cutthroat Kitchen
+Dragons' Den|dragons den
+Rob Dyrdek's Fantasy Factory|fantasy factory
+America's Sweethearts: Dallas Cowboys Cheerleaders|dallas cowboys cheerleaders
+Utopia
+Tabatha's Salon Takeover|tabatha takes over
+7 Little Johnstons
+The Block|block
+The Celebrity Apprentice|celebrity apprentice
+American Gladiators
+The Ultimate Fighter|ultimate fighter
+The Great British Sewing Bee|sewing bee
+Cheaters
+Hogan Knows Best
+Run's House|runs house
+Gogglebox
+Indian Idol
+SAS: Who Dares Wins|sas who dares wins
+Love Island UK
+The Anna Nicole Show
+The Devil's Plan|devils plan
+90 Day: The Other Way
+Selling the OC
+Guy's Grocery Games|guys grocery games
+My Strange Addiction
+Cupcake Wars
+Mountain Men
+Star Search
+Single's Inferno|singles inferno
+I Love New York
+Owning Manhattan
+Celebrity Rehab|celebrity rehab with dr. drew
+The City|city
+Jackass
+Manor House
+Alaska: The Last Frontier|alaska the last frontier
+Dream Home Makeover
+The Island with Bear Grylls
+Beachfront Bargain Hunt
+Kourtney and Khloe Take Miami
+Running Wild with Bear Grylls|running wild
+The Repair Shop|repair shop
+Married to Real Estate
+Last Comic Standing
+Celebrity Mole
+Hotel Hell
 Anthony Bourdain: Parts Unknown|parts unknown
-No Reservations|anthony bourdain: no reservations
-Bizarre Foods|bizarre foods with andrew zimmern
-Man v. Food|man vs food|man v food
-Unwrapped
-Good Eats
-Barefoot Contessa
-30 Minute Meals
-The Pioneer Woman|pioneer woman
-Paula's Home Cooking
-Emeril Live
-Throwdown! with Bobby Flay|throwdown with bobby flay
-Ace of Cakes
-Food Network Challenge
-Holiday Baking Championship
-Spring Baking Championship
-Kids Baking Championship
-Halloween Baking Championship
-Tournament of Champions
-Supermarket Stakeout
-The Great Food Truck Race|great food truck race
-Restaurant Stakeout
-Mystery Diners
-Dinner: Impossible|dinner impossible
-24 in 24: Last Chef Standing|last chef standing
-Wildcard Kitchen
-Paranormal State
-A Haunting|haunting
-Most Haunted
-Finding Bigfoot
-Ancient Aliens
-The Curse of Oak Island|curse of oak island
-Expedition Unknown
-Destination Truth
-Bering Sea Gold
-Yukon Men
-The Last Alaskans|last alaskans
-Port Protection
-Homestead Rescue
-Building Off the Grid
-Treehouse Masters
-Tanked
-Pit Bulls & Parolees|pit bulls and parolees
-The Dog Whisperer|dog whisperer
-It's Me or the Dog|its me or the dog
-My Cat from Hell
-Animal Cops
-Crikey! It's the Irwins|crikey its the irwins
-The Crocodile Hunter|crocodile hunter
-Dr. Pol|the incredible dr. pol|the incredible dr pol
-The Zoo|zoo
-Secrets of the Zoo
-Meerkat Manor
-Too Cute
-Puppy Bowl
-Lizard Lick Towing
-Operation Repo
-South Beach Tow
-Parking Wars
-Airline
-Border Security
-To Catch a Smuggler
-Border Wars
-Locked Up Abroad
-World's Wildest Police Videos|worlds wildest police videos
-Rescue 911
-Unsolved Mysteries
-America's Most Wanted|americas most wanted
-Forensic Files
+Indian Matchmaking
+The Boulet Brothers' Dragula|dragula
 Judge Judy
+Newlyweds|newlyweds: nick and jessica
+My Kitchen Rules
+On Patrol: Live
+Restaurant: Impossible|restaurant impossible
+Survivorman
+The Curse of Oak Island|curse of oak island
+House Hunters International
+The Glee Project|glee project
+Average Joe
+Tiny House Hunters|tiny house nation
+OutDaughtered
+Billy the Exterminator
+Full Swing
+Siesta Key
+No Reservations|anthony bourdain: no reservations
+Tournament of Champions
+Sexy Beasts
+True Life
+First Dates
+Fast N' Loud|fast n loud
+Come Dine with Me
+Transit Love|exchange
+Chef's Table|chefs table
+Paradise Hotel
+Dancing on Ice
+Dual Survival
+Celebrity IOU
+Made
+Next Level Chef
+2 Days & 1 Night|2 days and 1 night
+The Next Food Network Star|food network star
+Legendary
+Hunted
+Rhythm + Flow|rhythm and flow
+Floor Is Lava
+Moonshiners
+Bargain Hunt
+Halloween Wars
+Somebody Feed Phil
+Good Bones
+Unsolved Mysteries
+Millionaire Matchmaker
+Long Island Medium
+Street Outlaws
+Million Dollar Listing
+Welcome to Plathville
+Terrace House
+Escape to the Country
+Ancient Aliens
+Pop Stars|popstars
+What Not to Wear
+Tough as Nails
+Daisy of Love
+Overhaulin'|overhaulin
+America's Best Dance Crew|americas best dance crew|abdc
+Ax Men
+Ramsay's Kitchen Nightmares|ramsays kitchen nightmares
+Top Chef Masters
+Who Wants to Marry a Multi-Millionaire?|who wants to marry a multi-millionaire
+Man v. Food|man vs food|man v food
+Sunderland 'Til I Die|sunderland til i die
+Hard Knocks
+Homes Under the Hammer
+Counting On
+Flipping Out
+Boys Planet
+Rock of Love Bus
+Extreme Couponing
+The Two Coreys|two coreys
+Face Off
+Monster Garage
+Holmes on Homes
+Making It
+America's Most Wanted|americas most wanted
+Rehab Addict
+Battle of the Network Stars
+The Little Couple|little couple
+A Place in the Sun|place in the sun
+World of Dance
+Four Weddings
+Room Raiders
+La Casa de los Famosos
+Gene Simmons Family Jewels
+Beyond Scared Straight
+Dr. Pol|the incredible dr. pol|the incredible dr pol
+Buying Beverly Hills
+Expedition Unknown
+Windy City Rehab
+Miami Ink
+Auction Hunters
+Parental Control
+Produce 101
+A Shot at Love with Tila Tequila|a shot at love
+Return to Amish
+Being Bobby Brown
+Forensic Files
+Project Greenlight
+Barefoot Contessa
+Hoarding: Buried Alive
+Date My Mom
+World's Toughest Race
+Grand Designs
+The Profit|profit
+Tidying Up with Marie Kondo|tidying up
+Top Chef: Just Desserts
+Abby's Ultimate Dance Competition
+Celebrity Fit Club
+Girls Planet 999
+The Home Edit|get organized with the home edit
+Nashville Star
+The Great Food Truck Race|great food truck race
+Design Star|hgtv design star
+Take Me Out
+Faking It
+The Sing-Off|sing off
+Next
+Rock Star: INXS|rock star inxs
+Antiques Roadshow
+The Genius|genius
 The People's Court|peoples court
-Divorce Court
-Judge Mathis
+Gordon, Gino and Fred: Road Trip|gordon gino and fred
+Kids Baking Championship
+Barbecue Showdown|the american barbecue showdown
+LA Ink
+Black Ink Crew
+Real Chance of Love
+Skin Wars
+Show Me the Money
+We're Here|were here
+Dating Around
+24 in 24: Last Chef Standing|last chef standing
+Lockup
+Braxton Family Values
+Street Woman Fighter
+Mystery Diners
+Receiver
+Strange Love
+The Taste|taste
+Roadies|mtv roadies
+Most Haunted
+While You Were Out
+I Am Solo
+The F Word|f word
+Location, Location, Location|location location location
+The Contender|contender
+The Final Table|final table
+Rock the Block
+The Pickup Artist|pickup artist
+Kendra
+Gordon Ramsay's 24 Hours to Hell and Back|24 hours to hell and back
+The Next Iron Chef|next iron chef
+Locked Up Abroad
+Good Eats
+The Crocodile Hunter|crocodile hunter
+Homestead Rescue
+Divine Design
+Charm School
+Border Security
+Port Protection
+La Isla De Las Tentaciones
+Hotel Impossible
+Growing Up Hip Hop
+Infinite Challenge
+Beauty and the Geek
+Curb Appeal
+Paris Hilton's My New BFF|my new bff
+A Haunting|haunting
+Changing Rooms
+My Fair Brady
+Lizard Lick Towing
+Eco-Challenge|eco challenge
+Ground Force
+The Pioneer Woman|pioneer woman
+Miz & Mrs|miz and mrs
+Nanny 911
+WAGS|wags
+The Colony|colony
+Tanked
+T.I. & Tiny: The Family Hustle|the family hustle
+Crikey! It's the Irwins|crikey its the irwins
+For the Love of Ray J
+College Hill
+Bering Sea Gold
+Best Ink
+Scott Baio Is 45...and Single
+Secret Chef
+The Dog Whisperer|dog whisperer
+Castaway 2000
+Holly's World
 Hot Bench
+Heart Signal
+Bizarre Foods|bizarre foods with andrew zimmern
+Sugar Rush
+30 Days
+Total Bellas
+Exatlon|exatlón
+Breaking Bonaduce
+The Littlest Groom
+Crazy Delicious
+Flog It!|flog it
+Solitary
+Baldwin Hills
+Gran Hermano
+Whodunnit?|whodunnit
+Keyshia Cole: The Way It Is
+The Four|the four: battle for stardom
+Airline
+Destination Truth
+Pit Bulls & Parolees|pit bulls and parolees
+Acapulco Shore
+DIY SOS
+Rescue 911
 Paternity Court
+Bridezillas
+Judge Mathis
+Boy Meets Boy
+Finding Bigfoot
+Frontier House
+Shipwrecked
+Divorce Court
+Unwrapped
+Murder in Small Town X
+Skating with the Stars
+Meerkat Manor
+Baking Impossible
+Ladette to Lady
+Secrets of the Zoo
+Wildcard Kitchen
+The 1900 House|1900 house
+The Jump|jump
+Trading Spouses
+The Glass House|glass house
+How Clean Is Your House?|how clean is your house
+Halloween Baking Championship
+My Cat from Hell
+Tool Academy
+South Beach Tow
+Colonial House
+School of Chocolate
+Opposite Worlds
+All or Nothing
+Building Off the Grid
+Operation Repo
+Treehouse Masters
+Tough Enough
+Salt Fat Acid Heat
+Spring Baking Championship
+Cash in the Attic
+Holiday Baking Championship
+Ugly Delicious
+Ace of Cakes
+Street Food
+Paranormal State
+Emeril Live
+World's Wildest Police Videos|worlds wildest police videos
+Pressure Cooker
+Throwdown! with Bobby Flay|throwdown with bobby flay
+Snack vs. Chef|snack vs chef
+Zumbo's Just Desserts|zumbos just desserts
+30 Minute Meals
+Parking Wars
+The Big Family Cooking Showdown
+It's Me or the Dog|its me or the dog
+Puppy Bowl
+Dinner: Impossible|dinner impossible
+The Last Alaskans|last alaskans
+Best Leftovers Ever!|best leftovers ever
+To Catch a Smuggler
+Supermarket Stakeout
+Food Network Challenge
+Paula's Home Cooking
+Yukon Men
+Restaurant Stakeout
+Too Cute
+Animal Cops
+The Zoo|zoo
+Border Wars
 Couples Court
 """, ['Name a reality TV show'], TV_)
 simple('unit', """
@@ -8262,447 +8262,447 @@ GNC|gnc
 """, ['Name a store or stand you would find in a shopping mall'], MIX)
 simple('gameshow', """
 Jeopardy!|jeopardy
-Wheel of Fortune
-The Price Is Right|price is right
 Family Feud
+The Price Is Right|price is right
+Wheel of Fortune
 Who Wants to Be a Millionaire|millionaire
 Deal or No Deal
-Let's Make a Deal|lets make a deal
-Press Your Luck
-Match Game
-Password
-Pyramid|the 100000 pyramid|25000 pyramid
-Hollywood Squares
-Wipeout
 Fear Factor
-Ellen's Game of Games|game of games
-Hollywood Game Night
-American Gladiators|gladiators
-Where in the World Is Carmen Sandiego?|carmen sandiego
-Nickelodeon Guts|guts
-Figure It Out
-The Weakest Link|weakest link
-Cash Cab
-Are You Smarter Than a 5th Grader?|are you smarter than a fifth grader|5th grader
-Supermarket Sweep
-Name That Tune
-The Newlywed Game|newlywed game
-The Dating Game|dating game
-Password Plus
-Super Password
-Million Dollar Password
-1 vs. 100|1 vs 100|one vs one hundred
-Minute to Win It
-The Wall|wall
+Match Game
+Let's Make a Deal|lets make a deal
 The Chase|chase
-Card Sharks
-The Joker's Wild|jokers wild
-Chain Reaction
-Sale of the Century
-The Gong Show|gong show
-Love Connection
-Beat the Clock
-What's My Line?|whats my line
-I've Got a Secret|ive got a secret
-Truth or Consequences
-You Bet Your Life
-The $64,000 Question|64000 question
-Twenty-One|twenty one|21
-Win, Lose or Draw|win lose or draw
-Pictionary
-Scrabble
-Shop 'til You Drop|shop til you drop
-Remote Control
-Street Smarts
-Greed
+American Gladiators|gladiators
+Press Your Luck
+Hollywood Squares
 The Floor
-The 1% Club|1 percent club|one percent club
-Is It Cake?|is it cake
-Floor Is Lava|the floor is lava
-Squid Game: The Challenge|squid game the challenge
-Beast Games
-Tic-Tac-Dough|tic tac dough
-To Tell the Truth
-Win Ben Stein's Money|win ben steins money
-Double Dare
-Legends of the Hidden Temple
-Lingo
-Beat Shazam
-Hole in the Wall
-Don't Forget the Lyrics|dont forget the lyrics
+The Wall|wall
+Where in the World Is Carmen Sandiego?|carmen sandiego
 Whose Line Is It Anyway?|whose line is it anyway
-Concentration
-Wild & Crazy Kids|wild and crazy kids
-Singled Out
-Nick Arcade|nickelodeon arcade
-Finders Keepers
-Fun House
-Get the Picture
-What Would You Do?
-Make the Grade
-BrainSurge|brain surge
-Starcade
-Bullseye
-High Rollers
-Tattletales
-Split Second
-Now You See It
-Body Language
-Scattergories
-Trivial Pursuit|trivial pursuit: america plays
-Identity
-Power of 10
-Duel
-Russian Roulette
-Dog Eat Dog
-Idiotest
-The Singing Bee|singing bee
-American Ninja Warrior|ninja warrior
-Queen for a Day
-Make Me Laugh
-Blockbusters
-Gambit
-The Big Showdown
-Baggage
-Common Knowledge
-America Says
-Master Minds|mastermind
-People Puzzler
-Hip Hop Squares
-25 Words or Less
-Funny You Should Ask
-Person, Place or Thing|person place or thing
-I Can See Your Voice
-Mental Samurai
-Spin the Wheel
-The Hustler
-Generation Gap
-The Quiz with Balls
-Raid the Cage
-Lucky 13
-The Cube
+Wipeout
+Password
+Supermarket Sweep
+The Dating Game|dating game
+What's My Line?|whats my line
+The Gong Show|gong show
+The 1% Club|1 percent club|one percent club
+Beast Games
+Pyramid|the 100000 pyramid|25000 pyramid
+Name That Tune
+Are You Smarter Than a 5th Grader?|are you smarter than a fifth grader|5th grader
+Squid Game: The Challenge|squid game the challenge
+Cash Cab
+The Weakest Link|weakest link
+To Tell the Truth
 Taskmaster
-Countdown
-University Challenge
-Takeshi's Castle|most extreme elimination challenge|mxc
-HQ Trivia|hq
-You Don't Know Jack|you dont know jack
-Jackpot
-Whew!|whew
-Hot Potato
+Legends of the Hidden Temple
+American Ninja Warrior|ninja warrior
+Nickelodeon Guts|guts
+Is It Cake?|is it cake
 Go
-Just Men!
-Child's Play|childs play
-He Said, She Said|he said she said
-Three's a Crowd|threes a crowd
-Treasure Hunt|the new treasure hunt
-The $1.98 Beauty Show|1.98 beauty show
-Studs
-Blind Date
-The Blame Game
-Change of Heart
-ElimiDate|elimidate
-Next
-Room Raiders
-Dismissed
-Shipmates
-Jeopardy! Masters|jeopardy masters
-Trashed
-Family Feud Canada
+Countdown
+You Bet Your Life
+Bullseye
+Figure It Out
+Scrabble
+The Newlywed Game|newlywed game
+Takeshi's Castle|most extreme elimination challenge|mxc
 Idiot Savants
-Beat the Geeks
-Whammy!|whammy|whammy the all-new press your luck
-Friend or Foe?
+Truth or Consequences
+Lingo
+Power of 10
+Card Sharks
+I've Got a Secret|ive got a secret
 Paranoia
-The Chamber
-The Chair
-Downfall
-Set for Life
-Million Dollar Money Drop|the money drop|money drop
-Show Me the Money
-Cash Cab Music
-My Dad Is Better Than Your Dad
-Amne$ia|amnesia
-Catch 21
-Beat the Chasers
-Tipping Point
-Pointless
-8 Out of 10 Cats Does Countdown|8 out of 10 cats
-Only Connect
-QI
 Would I Lie to You?|would i lie to you
+8 Out of 10 Cats Does Countdown|8 out of 10 cats
+The Quiz with Balls
 Have I Got News for You
-Blankety Blank
-Catchphrase|catch phrase
-The Crystal Maze|crystal maze
-Fort Boyard
-Knightmare
-Total Wipeout
-The Generation Game|generation game
-Play Your Cards Right
-Family Fortunes
-Bob's Full House
-Strike It Lucky|strike it rich
-The Krypton Factor|krypton factor
-Going for Gold
-Fifteen to One|15 to 1
-The Million Pound Drop|million pound drop
-Eggheads
-A Question of Sport|question of sport
-Double Dare 2000
-They Think It's All Over
-Never Mind the Buzzcocks|buzzcocks
-Richard Osman's House of Games|house of games
-Limitless Win|ant & dec's limitless win
-Michael McIntyre's The Wheel|the wheel
-In for a Penny
-Tenable
-Bridge of Lies
-Impossible
-Golden Balls
-The Bank Job
-Who Dares Wins
-Total Blackout|blackout
-Celebrity Family Feud
-Celebrity Jeopardy!|celebrity jeopardy
+QI
+Password Plus
+University Challenge
+The $64,000 Question|64000 question
+Super Password
+Chain Reaction
+Pointless
+Twenty-One|twenty one|21
+The Joker's Wild|jokers wild
+Tic-Tac-Dough|tic tac dough
+What Would You Do?
+Win Ben Stein's Money|win ben steins money
+Only Connect
+Concentration
+Beat Shazam
 Celebrity Wheel of Fortune
-Rock & Roll Jeopardy!|rock and roll jeopardy
-Pop Culture Jeopardy!|pop culture jeopardy
-Sports Jeopardy!|sports jeopardy
-Jep!|jep
-Wheel 2000
-The Titan Games|titan games
-Ultimate Tag
-Holey Moley
-Don't|dont
-Snake Oil
-Game of Talents
-Capital One College Bowl|college bowl|g.e. college bowl
-Small Fortune
-Family Game Fight!|family game fight
-That's My Jam|thats my jam
-Barmageddon
-Switch
-Tug of Words
-Get a Clue
-Divided
-Winsanity
-Emogenius
-Hellevator
-Trust Me I'm a Game Show Host|trust me im a game show host
-Separation Anxiety
-Face the Music
-The Misery Index|misery index
-Lotería Loca|loteria loca
-99 to Beat
+Richard Osman's House of Games|house of games
+Funny You Should Ask
+Remote Control
+The Bank Job
+Love Connection
+Scattergories
+The Crystal Maze|crystal maze
+1 vs. 100|1 vs 100|one vs one hundred
+The Cube
+Never Mind the Buzzcocks|buzzcocks
+The Chair
+25 Words or Less
+Hollywood Game Night
+HQ Trivia|hq
 The Traitors|traitors
-Awake: The Million Dollar Game|awake
-Cheat
-Trivia Quest
-Flinch
-Born Lucky
-The Big Spin|big spin
-Bumper Stumpers
-Definition
-Talk About
-Just Like Mom
-Test Pattern
-Kidstreet
-Uh Oh!|uh oh
-Video & Arcade Top 10|video and arcade top 10
-Reach for the Top
-Front Page Challenge
-Canada's Smartest Person|canadas smartest person
-Pitfall
-Acting Crazy
-Inside the Box
-Temptation
-Hard Quiz
-Spicks and Specks
-Have You Been Paying Attention?|have you been paying attention
-Millionaire Hot Seat|hot seat
-Thank God You're Here|thank god youre here
-It's a Knockout|its a knockout
-Jeux Sans Frontieres|jeux sans frontières
-Silent Library
-Sasuke
+Tattletales
+Beat the Clock
+Floor Is Lava|the floor is lava
+Blind Date
+Singled Out
+Fort Boyard
+Tipping Point
+Don't Forget the Lyrics|dont forget the lyrics
+Catchphrase|catch phrase
+Sale of the Century
+Get a Clue
+Minute to Win It
+Ellen's Game of Games|game of games
+Shop 'til You Drop|shop til you drop
+Trivial Pursuit|trivial pursuit: america plays
+America Says
+Fun House
+Wild & Crazy Kids|wild and crazy kids
+Double Dare 2000
+Nick Arcade|nickelodeon arcade
+Whammy!|whammy|whammy the all-new press your luck
+Hole in the Wall
+Blankety Blank
 Running Man
+Jeopardy! Masters|jeopardy masters
+Blockbusters
+BrainSurge|brain surge
+Master Minds|mastermind
+Queen for a Day
 Wild 'n Out|wild n out
+Celebrity Jeopardy!|celebrity jeopardy
+Celebrity Family Feud
+A Question of Sport|question of sport
+Divided
+Eggheads
+Show Me the Money
+The Generation Game|generation game
+I Can See Your Voice
+Test Pattern
+Family Fortunes
+Starcade
+Knightmare
+Definition
+Double Dare
 @midnight|at midnight|after midnight
-You Don't Say|you dont say
-Stump the Schwab
-2 Minute Drill|two minute drill
-Pros Vs. Joes|pros vs joes
-Battle of the Network Stars
-Almost Anything Goes
-Dream House
+Dog Eat Dog
+Next
+Greed
+Pop Culture Jeopardy!|pop culture jeopardy
+They Think It's All Over
+Total Wipeout
+Beat the Chasers
+Treasure Hunt|the new treasure hunt
+People Puzzler
+Pictionary
 Camouflage
-Eye Guess
-The Who, What, or Where Game|who what or where game
-Three on a Match
-Winning Streak
-The Magnificent Marble Machine|magnificent marble machine
-Musical Chairs
-Pay Cards!|pay cards
-Make That Spare
-Bowling for Dollars
-Dialing for Dollars
-Stump the Stars|pantomime quiz
-Masquerade Party
-Juvenile Jury
-Kay Kyser's Kollege of Musical Knowledge|kollege of musical knowledge
-Dr. I.Q.|dr iq
-Winner Take All
-Break the Bank
-Stop the Music
-The Big Payoff
-Dotto
-The $64,000 Challenge|64000 challenge
-Video Village
-Seven Keys
-Play Your Hunch
-Number Please
-Say When!!|say when
-Missing Links
-Get the Message
-Call My Bluff
-Snap Judgment
-PDQ|p.d.q.
-Personality
-It Takes Two
-The Movie Game
-Sports Challenge
-Celebrity Sweepstakes
-The Diamond Head Game|diamond head game
-Rhyme and Reason
-The Cross-Wits|cross-wits|crosswits
-Liars Club|the liars club
-All-Star Blitz|all star blitz
-Wordplay
-Caesars Challenge|caesar's challenge
-Trump Card
-The Challengers
-Quiz Kids Challenge
-Monopoly
-Boggle
-Jumble
-Shuffle
-Debt
-Inquizition
-Quicksilver
-Free 4 All
+Body Language
+Split Second
+Idiotest
+Get the Picture
+Raid the Cage
+Baggage
+Million Dollar Password
+Finders Keepers
+Pitfall
+99 to Beat
 Hit Man
-Mindreaders
-Double Talk
-Bargain Hunters
-Bruce Forsyth's Hot Streak|hot streak
-Second Chance
-Second Honeymoon
-Perfect Match
-Couch Potatoes
-Anything for Money
-Fandango
-Top Card
-10 Seconds
-Sandblast
+Impossible
+Make Me Laugh
+The Krypton Factor|krypton factor
+Win, Lose or Draw|win lose or draw
+High Rollers
+Cash Cab Music
+Sasuke
+Family Feud Canada
+Catch 21
+Golden Balls
+Russian Roulette
+Spicks and Specks
+Michael McIntyre's The Wheel|the wheel
+Have You Been Paying Attention?|have you been paying attention
+Game Changer
 Rumor Has It
-Think Fast
-Masters of the Maze
-Peer Pressure
-Brains & Brawn|brains and brawn
-Click
-Slime Time
-My Family's Got Guts|my familys got guts
-Webheads
-Moolah Beach
+Monopoly
+Almost Anything Goes
+Tenable
+Perfect Match
+Personality
+Separation Anxiety
+Duel
+Going for Gold
+Cheat
+Studs
+Holey Moley
+Street Smarts
+Bridge of Lies
 Who Wants to Be a Super Millionaire|super millionaire
-Splatalot!|splatalot
-The Noise
-Nickelodeon's Unfiltered|unfiltered
-Tooned In
-Keep It Spotless
+Um, Actually|um actually
+Make the Grade
+Gambit
+The Singing Bee|singing bee
+Call My Bluff
+Generation Gap
+Jackpot
+Fifteen to One|15 to 1
+Person, Place or Thing|person place or thing
+The Million Pound Drop|million pound drop
+Battle of the Network Stars
+Common Knowledge
+Wordplay
+Hot Ones the Game Show|hot ones: the game show
+Room Raiders
+Play Your Cards Right
+The Hustler
+Identity
+Child's Play|childs play
+Now You See It
+Thank God You're Here|thank god youre here
+Hip Hop Squares
+Strike It Lucky|strike it rich
+The $1.98 Beauty Show|1.98 beauty show
+Millionaire Hot Seat|hot seat
+Make Some Noise
+The Big Fat Quiz of the Year|big fat quiz
+Switch
+Debt
+Just Men!
+Whew!|whew
+Jeux Sans Frontieres|jeux sans frontières
+Limitless Win|ant & dec's limitless win
+Three's a Crowd|threes a crowd
+Ultimate Tag
+That's My Jam|thats my jam
+The Titan Games|titan games
+Hard Quiz
+Fandango
+Spin the Wheel
+Barmageddon
 Family Double Dare
 Super Sloppy Double Dare
-Game Changer
-Um, Actually|um actually
-Make Some Noise
-Hot Ones the Game Show|hot ones: the game show
-The Big Fat Quiz of the Year|big fat quiz
-Through the Keyhole
-Give Us a Clue
-Celebrity Squares
-Mr. & Mrs.|mr and mrs|all star mr & mrs
-Take Me Out
-Dale's Supermarket Sweep
-Ninja Warrior UK
-The Void
-Cannonball
-Catchpoint
-The Hit List
-I Literally Just Told You
-Moneyball
-Sitting on a Fortune
-The Answer Run
-Winning Combination
-Unbeatable
-Decimate
-Chase the Case
-The Boss
-Hardball
+Uh Oh!|uh oh
+The $64,000 Challenge|64000 challenge
+Couch Potatoes
+Boggle
+ElimiDate|elimidate
 Head Hunters
-Britain's Brightest Family|britains brightest family
-Hive Minds
-Two Tribes
-Perfection
-Breakaway
-Pressure Pad
-Secret Fortune
-The Exit List|exit list
-Red or Black?|red or black
-Take on the Twisters
-5 Gold Rings|five gold rings
-Babushka
-Alphabetical
-Rebound
-1000 Heartbeats
-The Edge
-Ejector Seat
-Fifty Fifty|50:50
-Lucky Ladders
-Turnabout
-Today's the Day|todays the day
-Every Second Counts
-Big Break
-3-2-1
-Punchlines
-Winner Takes All
-Odd One Out
-Chain Letters
-Talking Telephone Numbers
-Runway
-Raise the Roof
-The Vault
-Shafted
-Friends Like These
-Touch the Truck
+You Don't Know Jack|you dont know jack
+Lucky 13
+Million Dollar Money Drop|the money drop|money drop
+The Chamber
+Trivia Quest
+Capital One College Bowl|college bowl|g.e. college bowl
+Peer Pressure
+Silent Library
+Sports Jeopardy!|sports jeopardy
 Without Prejudice?|without prejudice
-Wanted
-Interceptor
-The Adventure Game|adventure game
-Ice Warriors
-Incredible Games
-Get Your Own Back
-Raven
-Jungle Run
+Jep!|jep
+Beat the Geeks
+Who Dares Wins
+Shuffle
+10 Seconds
+Mental Samurai
+Friend or Foe?
+Alphabetical
+Runway
+The Big Showdown
+Acting Crazy
+Wheel 2000
+Rock & Roll Jeopardy!|rock and roll jeopardy
+Sandblast
+In for a Penny
+Temptation
+Change of Heart
+The Misery Index|misery index
+Hot Potato
+The Blame Game
+Just Like Mom
+Snake Oil
+Unbeatable
+Pros Vs. Joes|pros vs joes
+Reach for the Top
+Stump the Schwab
+Ejector Seat
 Trapped!|trapped
-Bamzooki
+Quicksilver
+Kidstreet
+He Said, She Said|he said she said
+Dismissed
+Winning Streak
+Bob's Full House
+It Takes Two
+Bumper Stumpers
+Two Tribes
+Video & Arcade Top 10|video and arcade top 10
+Bowling for Dollars
+Take Me Out
+Chain Letters
+Downfall
+3-2-1
+Through the Keyhole
+Face the Music
+Shipmates
+Big Break
+Total Blackout|blackout
+Front Page Challenge
+Family Game Fight!|family game fight
+Hellevator
+It's a Knockout|its a knockout
+Trashed
+Dialing for Dollars
+Jumble
+Don't|dont
 Crackerjack
-Runaround
-Cheggers Plays Pop
+Babushka
+Second Chance
+Splatalot!|splatalot
+Game of Talents
+Set for Life
+Talk About
+Dale's Supermarket Sweep
+The Big Spin|big spin
+Amne$ia|amnesia
+Give Us a Clue
+Nickelodeon's Unfiltered|unfiltered
+You Don't Say|you dont say
+My Dad Is Better Than Your Dad
+Hardball
+Emogenius
+Top Card
+Awake: The Million Dollar Game|awake
+Dotto
+Dream House
+Tug of Words
+Raven
+Double Talk
+Lotería Loca|loteria loca
+Video Village
+Click
+The Hit List
+Celebrity Squares
+Jungle Run
+The Adventure Game|adventure game
+Free 4 All
+Ninja Warrior UK
+Liars Club|the liars club
+Winsanity
+Flinch
+Stump the Stars|pantomime quiz
+The Edge
+Second Honeymoon
+Mr. & Mrs.|mr and mrs|all star mr & mrs
+Canada's Smartest Person|canadas smartest person
+Dr. I.Q.|dr iq
+Get Your Own Back
 Screen Test
-Top of the Form
-Ask the Family
+Juvenile Jury
+Masquerade Party
+Three on a Match
+The Magnificent Marble Machine|magnificent marble machine
+Winner Take All
+Small Fortune
+I Literally Just Told You
+Musical Chairs
+Eye Guess
+Tooned In
+Celebrity Sweepstakes
+PDQ|p.d.q.
+Think Fast
+Trump Card
+Break the Bank
+2 Minute Drill|two minute drill
+Trust Me I'm a Game Show Host|trust me im a game show host
+My Family's Got Guts|my familys got guts
+Born Lucky
+Bamzooki
+Wanted
+Webheads
+Kay Kyser's Kollege of Musical Knowledge|kollege of musical knowledge
+The Who, What, or Where Game|who what or where game
+Bruce Forsyth's Hot Streak|hot streak
+Caesars Challenge|caesar's challenge
+Cannonball
+The Cross-Wits|cross-wits|crosswits
+Moolah Beach
+Red or Black?|red or black
+Stop the Music
+Pay Cards!|pay cards
+Fifty Fifty|50:50
+The Big Payoff
+Inside the Box
+Runaround
+Interceptor
+Play Your Hunch
+The Diamond Head Game|diamond head game
+The Answer Run
+The Challengers
+Masters of the Maze
+Seven Keys
+Say When!!|say when
+The Void
+Inquizition
+Missing Links
+All-Star Blitz|all star blitz
+The Movie Game
 The Great Egg Race|great egg race
+Make That Spare
+Snap Judgment
+Keep It Spotless
+Shafted
+1000 Heartbeats
+Mindreaders
+Number Please
+Bargain Hunters
+Get the Message
+Sports Challenge
+Touch the Truck
+The Boss
+5 Gold Rings|five gold rings
+Rhyme and Reason
+Brains & Brawn|brains and brawn
+The Noise
+Friends Like These
+Cheggers Plays Pop
+Moneyball
+Winner Takes All
+Anything for Money
+Incredible Games
+Quiz Kids Challenge
+Every Second Counts
+Ice Warriors
+Rebound
+The Vault
+Sitting on a Fortune
+Breakaway
+Turnabout
+Ask the Family
+Slime Time
+Winning Combination
+Catchpoint
+Britain's Brightest Family|britains brightest family
+Talking Telephone Numbers
+Punchlines
+Decimate
+Perfection
+Secret Fortune
+Lucky Ladders
+Chase the Case
+The Exit List|exit list
+Pressure Pad
+Take on the Twisters
+Hive Minds
+Odd One Out
+Top of the Form
+Today's the Day|todays the day
+Raise the Roof
 """, ['Name a TV game show'], TV_)
 simple('horror', """
 Freddy Krueger|freddy
