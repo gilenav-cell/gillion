@@ -8781,256 +8781,256 @@ Burrito
 # ---- Day 9 ----
 _rare_turn('Name a first name that starts with the letter S (boy or girl)', MIX, 'd_snames', """
 Sarah|sara
-Sam|samuel
-Steve|steven|stephen
-Sophia|sofia
-Scott
-Susan
-Sean|shawn|shaun
-Samantha
 Stephanie|stephany
-Sandra
-Sharon
-Stacy|stacey
-Shannon
-Sebastian
-Savannah|savanna
-Sydney|sidney|sydnee
-Stella
-Scarlett|scarlet
-Sadie
-Summer
-Skylar|skyler
-Sierra
-Shelby
-Selena
-Serena
-Simone
-Sasha
-Sabrina
-Sally
-Sandy
-Shirley
-Sheila
-Shelly|shelley
-Sherry|sherri
-Sylvia
-Sue
-Suzanne
-Susie|suzie|suzy
-Sonia|sonya|sonja
-Seth
-Simon
-Spencer
-Stanley|stan
-Stuart|stewart
-Silas
-Sawyer
-Santiago
-Sergio
-Salvador
-Saul
-Solomon
-Samson
+Sean|shawn|shaun
+Scott
+Samantha
 Shane
-Sheldon
-Sherman
-Skip
-Sonny
+Sabrina
+Seth
+Spencer
+Sandra
+Sophia|sofia
+Sergio
+Sylvia
+Susan
+Shannon
+Shelby
+Sharon
+Stanley|stan
+Simon
+Steve|steven|stephen
+Sam|samuel
+Salvador
+Santiago
+Summer
+Sebastian
+Stacy|stacey
+Sheila
+Sonia|sonya|sonja
+Sadie
+Stella
+Saul
+Selena
+Savannah|savanna
+Suzanne
+Sydney|sidney|sydnee
+Serena
+Sherry|sherri
 Sterling
-Stefan|stephan
-Sven
-Sylvester
-Shaquille|shaq
-Sienna
-Sophie
-Sullivan
-Sutton
-Shiloh
-Saoirse
-Sloane|sloan
-Selma
-Sage|saige
-Salma
-Samara
-Sarai
-Scout
-Selah
-Seraphina
-Shania
-Shakira
-Shanice
-Shayla
-Shea|shay
-Sheena
-Sheryl
-Sky|skye
-Soleil
-Soraya
-Star|starr
-Stevie
+Shirley
+Sally
+Stuart|stewart
+Sandy
+Solomon
+Shelly|shelley
 Salvatore
-Storm
-Sunny
-Sybil
-Sal
+Sierra
+Sophie
+Sheldon
+Sasha
+Skylar|skyler
 Sammy
-Samir
-Santino
-Santos
-Scotty
-Seamus
-Sergei
-Shepherd
+Silas
+Sheryl
+Stacie
+Shauna|shawna
+Sonny
+Shari
+Sawyer
+Stefan|stephan
+Stefanie
+Simone
+Sherman
+Shayla
 Serenity
-Sid
-Sinclair
-Slade
+Sue
+Scotty
+Sherrie
+Sylvester
+Shana
+Santos
+Scarlett|scarlet
+Shanna
+Sienna
+Sage|saige
+Susie|suzie|suzy
+Susana
+Silvia
+Sarai
+Sondra
+Stevie
+Shayne
+Selina
+Suzette
+Scottie
+Samara
+Shelton
+Susanna|susannah
+Shayna
+Sloane|sloan
+Saundra
+Sullivan
+Skyla
+Sharron
+Selah
+Sheena
+Santino
+Shantel
+Shiloh
+Sharlene
+Sanford
+Shania
+Shaina
 Soren
-Spike
 Stephon
-Sully
+Samson
+Samir
+Shonda
+Sutton
+Stetson
+Shea|shay
+Sade
+Salma
+Stanford
+Shad
+Shanice
+Sunny
+Starla
+Shepherd
+Sybil
+Sharla
+Shakira
+Semaj
+Stanton
+Saniya|saniyah
+Seamus
+Sylvie
+Salem
+Shaquille|shaq
+Sky|skye
+Shamar
+Santana
+Stone
+Sunshine
+Shaniqua
+Selene
+Savion
+Sevyn|seven
+Sanaa
+Siobhan
+Sherwood
+Shavon
+Shasta
+Sal
+Stefani
+Sarina
+Simeon
+Samira
+Shanae
+Skip
+Seneca
+Saoirse
+Scout
 Syed
-Sana
+Sol
+Stormi|stormy
+Shaquan
+Selma
+Storm
+Seraphina
+Schuyler
+Shreya
+Sarita
+Soleil
+Saanvi
+Slade
+Star|starr
+Shaunna
+Salena
+Soraya
+Socorro
+Shona
+Sid
 Sapphire
+Sable
+Sharif|shareef
+Shae
+Salome
+Shlomo
+Shira
+Shandra
+Sheryll
+Sven
+Sergei
+Sinclair
+Spike
+Sully
+Sana
 Saskia
 Shoshana
 Sigrid
-Sade
-Santana
-Scottie
 Stu
 Sami
 Seymour
-Stacie
-Stefanie
-Siobhan
-Starla
-Sunshine
 Suri
-Susanna|susannah
-Suzette
 Svetlana
-Shari
-Shauna|shawna
-Shayna
-Shira
-Shreya
 Sidra
 Sahara
 Shia
-Salem
-Samira
 Sanjay
-Selina
-Shana
-Sherrie
-Shonda
 Sigourney
-Stefani
-Susana
 Syd
 Signe
-Silvia
 Sinead
-Skyla
-Sol
 Solange
-Sondra
 Sookie
-Stormi|stormy
-Sylvie
-Saanvi
-Stone
 Sy
 Sandeep
-Sanford
-Saundra
-Selene
-Shanna
-Sharron
-Shayne
 Stefano
 Steffi
-Sable
 Sadia
 Safiya
 Sakura
-Salome
-Sanaa
-Saniya|saniyah
-Sarina
 Sabina
 Sabine
 Sacha
 Severus
-Shae
-Shaina
 Shep
 Sibyl
 Siegfried
-Stanford
 Satchel
-Savion
 Saxon
-Schuyler
 Seb
-Semaj
-Seneca
 Serge
-Sevyn|seven
-Shad
 Shai
 September
 Sian
-Shamar
-Shaquan
-Sharif|shareef
-Shelton
 Shem
-Sherwood
-Shlomo
 Sigmund
 Silvio
-Simeon
 Sixto
 Skeet
 Spiro
 Stavros
-Stetson
 Sunil
 Suresh
 Sadiq
 Saffron
 Said
-Salena
 Salim
 Sancho
 Sander
-Sarita
 Sayid
 Selim
 Sephora
 Shadrach
-Shanae
-Shandra
-Shaniqua
-Shantel
-Sharla
-Sharlene
-Shasta
-Shaunna
-Shavon
-Sheryll
 Shirin
 Shiv
-Shona
 Sione
 Snow
-Socorro
 Soledad
 Sophronia
-Stanton
 Swati
 Sylvain
 """, """
@@ -9065,241 +9065,241 @@ Zane
 """)
 
 _rare_turn('Name a movie that came out before 1980', POP, 'd_pre80movies', """
-Star Wars|a new hope|star wars a new hope
 The Godfather|godfather
-Jaws
-The Wizard of Oz|wizard of oz
-Rocky
-Grease
-Gone with the Wind
-Casablanca
-Psycho
-The Sound of Music|sound of music
-It's a Wonderful Life|its a wonderful life
-Snow White and the Seven Dwarfs|snow white
-Cinderella
-Mary Poppins
-Willy Wonka & the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
-The Exorcist|exorcist
-Halloween
-Alien
-Citizen Kane
-Bambi
-Pinocchio
-Dumbo
-Peter Pan
-Sleeping Beauty
-The Jungle Book|jungle book
-One Hundred and One Dalmatians|101 dalmatians
-Lady and the Tramp
-Alice in Wonderland
-Fantasia
-Apocalypse Now
-Taxi Driver
-One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
-The Godfather Part II|godfather part ii|godfather 2|the godfather 2
-Chinatown
-A Clockwork Orange|clockwork orange
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
 2001: A Space Odyssey|2001 a space odyssey|2001
-Planet of the Apes
-The Graduate|graduate
-Butch Cassidy and the Sundance Kid|butch cassidy
-Lawrence of Arabia
-Ben-Hur|ben hur
-The Ten Commandments|ten commandments
-Singin' in the Rain|singin in the rain|singing in the rain
-West Side Story
-My Fair Lady
-Breakfast at Tiffany's|breakfast at tiffanys
-Roman Holiday
-Some Like It Hot
-Vertigo
-Rear Window
-North by Northwest
-The Birds|birds
-King Kong
-Frankenstein
-Dracula
-12 Angry Men|twelve angry men
-To Kill a Mockingbird
-Dr. Strangelove|dr strangelove
-Bonnie and Clyde
-Easy Rider
-Midnight Cowboy
-The Sting|sting
-American Graffiti
-Animal House|national lampoon's animal house|national lampoons animal house
-Blazing Saddles
-Young Frankenstein
-Monty Python and the Holy Grail|holy grail|monty python
-Life of Brian|monty python's life of brian
-Annie Hall
-Saturday Night Fever
-Close Encounters of the Third Kind|close encounters
-Superman
-The Deer Hunter|deer hunter
-Kramer vs. Kramer|kramer vs kramer
-The Muppet Movie|muppet movie
-Smokey and the Bandit
-Rocky II|rocky 2
-Dirty Harry
-The Good, the Bad and the Ugly|the good the bad and the ugly|good bad and ugly
-A Fistful of Dollars|fistful of dollars
-Once Upon a Time in the West
-The Magnificent Seven|magnificent seven
-The Great Escape|great escape
-The Bridge on the River Kwai|bridge on the river kwai
-Patton
-M*A*S*H|mash
-Love Story
-The French Connection|french connection
-Deliverance
-Carrie
+Star Wars|a new hope|star wars a new hope
+Apocalypse Now
+Rocky
+Gone with the Wind
+Alien
+A Clockwork Orange|clockwork orange
 The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre
-Night of the Living Dead
+The Wizard of Oz|wizard of oz
+The Sound of Music|sound of music
+Taxi Driver
+Casablanca
+Jaws
+The Godfather Part II|godfather part ii|godfather 2|the godfather 2
+The Exorcist|exorcist
+Lawrence of Arabia
+Citizen Kane
+One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
+The Deer Hunter|deer hunter
+The Good, the Bad and the Ugly|the good the bad and the ugly|good bad and ugly
+The Graduate|graduate
+Psycho
+Grease
+Dr. Strangelove|dr strangelove
+12 Angry Men|twelve angry men
+Mary Poppins
+Dog Day Afternoon
+Carrie
+Kramer vs. Kramer|kramer vs kramer
+Willy Wonka & the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+Barry Lyndon
+Chinatown
+Ben-Hur|ben hur
 Rosemary's Baby|rosemarys baby
-The Omen|omen
-Doctor Zhivago|dr zhivago
-Cleopatra
-Spartacus
-Fiddler on the Roof
-Cabaret
-The King and I|king and i
-Oklahoma!|oklahoma
-Funny Girl
-Goldfinger
+American Graffiti
+Close Encounters of the Third Kind|close encounters
+Deliverance
+Breakfast at Tiffany's|breakfast at tiffanys
+Saturday Night Fever
+Soylent Green
+Halloween
+The Bridge on the River Kwai|bridge on the river kwai
+Midnight Cowboy
+Once Upon a Time in the West
+Nosferatu
+Snow White and the Seven Dwarfs|snow white
+The Warriors|warriors
+North by Northwest
+The Great Escape|great escape
+Metropolis
+It's a Wonderful Life|its a wonderful life
+Blazing Saddles
 Dr. No|dr no
-The Pink Panther|pink panther
-Cool Hand Luke
-The Dirty Dozen|dirty dozen
-True Grit
+A Fistful of Dollars|fistful of dollars
+Animal House|national lampoon's animal house|national lampoons animal house
+Doctor Zhivago|dr zhivago
+Seven Samurai
+Spartacus
+Some Like It Hot
+Superman
+Monty Python and the Holy Grail|holy grail|monty python
+Fantasia
+Invasion of the Body Snatchers
+Night of the Living Dead
+The Ten Commandments|ten commandments
+Chitty Chitty Bang Bang
+Singin' in the Rain|singin in the rain|singing in the rain
+The Sting|sting
+To Kill a Mockingbird
+Bonnie and Clyde
+Goldfinger
+The Jungle Book|jungle book
+On the Waterfront
+All the President's Men|all the presidents men
+Butch Cassidy and the Sundance Kid|butch cassidy
 The Searchers|searchers
-High Noon
-Jaws 2
+Roman Holiday
+Network
+Easy Rider
+Planet of the Apes
+The Conversation|conversation
+Smokey and the Bandit
+Sunset Boulevard|sunset blvd
+The Third Man|third man
+Cleopatra
+One Hundred and One Dalmatians|101 dalmatians
+Rocky II|rocky 2
+The French Connection|french connection
+West Side Story
+Dirty Harry
+Life of Brian|monty python's life of brian
+Mad Max
+Rear Window
+Live and Let Die
+The Aristocats|aristocats
+The Magnificent Seven|magnificent seven
+The Birds|birds
+Bambi
+The Seventh Seal|seventh seal
+Cabaret
+Rashomon
+M*A*S*H|mash
+East of Eden
+Enter the Dragon
+From Russia with Love
+Midnight Express
+The Omen|omen
+Sleeping Beauty
+The Way We Were|way we were
+From Here to Eternity
+Logan's Run|logans run
+In the Heat of the Night
+The Maltese Falcon|maltese falcon
+Pinocchio
+Cool Hand Luke
+Strangers on a Train
+Rebecca
+Thunderball
+Young Frankenstein
+Love Story
+The Dirty Dozen|dirty dozen
+My Fair Lady
+The Longest Day|longest day
+Peter Pan
+Rebel Without a Cause
+King Kong
+Escape from Alcatraz
+Dawn of the Dead
+All About Eve
+Lady and the Tramp
+Godzilla
+The Last Picture Show|last picture show
+The Bad News Bears|bad news bears
+Cinderella
+Annie Hall
+Robin Hood
+Serpico
+Star Trek: The Motion Picture|star trek the motion picture|star trek
+Alice in Wonderland
+8½|8 1/2
+The Great Dictator|great dictator
+A Streetcar Named Desire|streetcar named desire
+Dumbo
 The Towering Inferno|towering inferno
 The Poseidon Adventure|poseidon adventure
-Logan's Run|logans run
-Soylent Green
-Westworld
-Star Trek: The Motion Picture|star trek the motion picture|star trek
-Mad Max
-The Warriors|warriors
-Escape from Alcatraz
-The Jerk|jerk
-Up in Smoke
-Freaky Friday
-The Love Bug|love bug|herbie
-Old Yeller
-Swiss Family Robinson
-Pete's Dragon|petes dragon
-Bedknobs and Broomsticks
-The Parent Trap|parent trap
-A Star Is Born|star is born
-The Way We Were|way we were
-Manhattan
-Dawn of the Dead
-Invasion of the Body Snatchers
-The Day the Earth Stood Still|day the earth stood still
-Godzilla
-Seven Samurai
-Metropolis
-Nosferatu
-Giant
-From Here to Eternity
-The African Queen|african queen
-Arsenic and Old Lace
-The Philadelphia Story|philadelphia story
-Harvey
-The Music Man|music man
-A Hard Day's Night|a hard days night
-Yellow Submarine
-Woodstock
-The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Tommy
-Hair
-Enter the Dragon
-Network
-All the President's Men|all the presidents men
-Dog Day Afternoon
-Serpico
-Mean Streets
-The Bad News Bears|bad news bears
-Charlotte's Web|charlottes web
-Robin Hood
-The Aristocats|aristocats
-The Rescuers|rescuers
-The Sword in the Stone|sword in the stone
-Chitty Chitty Bang Bang
-Miracle on 34th Street
-White Christmas
-Rebel Without a Cause
-On the Waterfront
-A Streetcar Named Desire|streetcar named desire
-Sunset Boulevard|sunset blvd
-All About Eve
-The Maltese Falcon|maltese falcon
-Double Indemnity
-It Happened One Night
-Mr. Smith Goes to Washington|mr smith goes to washington
-Modern Times
-City Lights
-The Great Dictator|great dictator
-Duck Soup
-Oliver!|oliver
-An American in Paris|american in paris
-From Russia with Love
-Thunderball
-Live and Let Die
-The Apartment|apartment
-Guess Who's Coming to Dinner|guess whos coming to dinner
-In the Heat of the Night
-Shane
-Stagecoach
-Rio Bravo
-The Longest Day|longest day
-Tora! Tora! Tora!|tora tora tora
-Airport
-Earthquake
-Heaven Can Wait
-20,000 Leagues Under the Sea|20000 leagues under the sea
-Pollyanna
-The Shaggy Dog|shaggy dog
-Paper Moon
-The Last Picture Show|last picture show
-Five Easy Pieces
-Harold and Maude
-Barry Lyndon
-The Conversation|conversation
-Nashville
-Being There
-Norma Rae
-The China Syndrome|china syndrome
-Coming Home
-Midnight Express
-Forbidden Planet
-The Thing from Another World
-Rashomon
-The Seventh Seal|seventh seal
 La Dolce Vita
-8½|8 1/2
-Bicycle Thieves
-The Jazz Singer|jazz singer
-The Gold Rush|gold rush
-The General|general
-Safety Last!|safety last
-The Kid|kid
-East of Eden
-The Treasure of the Sierra Madre|treasure of the sierra madre
-The Third Man|third man
-Notorious
-Rebecca
-Strangers on a Train
+Forbidden Planet
+The Rescuers|rescuers
+The Apartment|apartment
+Mean Streets
+Guess Who's Coming to Dinner|guess whos coming to dinner
+High Noon
+Airport
+The Philadelphia Story|philadelphia story
+The Day the Earth Stood Still|day the earth stood still
+The Pink Panther|pink panther
+Being There
+Harold and Maude
+Oliver!|oliver
+Giant
+Double Indemnity
+Paper Moon
 Dial M for Murder
+Westworld
+Yellow Submarine
+Patton
+Shane
+Fiddler on the Roof
+It Happened One Night
+Jaws 2
+Tommy
+The Parent Trap|parent trap
+The Sword in the Stone|sword in the stone
+A Star Is Born|star is born
+Old Yeller
+Vertigo
+Tora! Tora! Tora!|tora tora tora
+True Grit
+Frankenstein
+Five Easy Pieces
+Arsenic and Old Lace
+Rio Bravo
+Bedknobs and Broomsticks
+The Jazz Singer|jazz singer
+Bicycle Thieves
+Notorious
+The Jerk|jerk
+Norma Rae
+A Hard Day's Night|a hard days night
+Dracula
+Stagecoach
+The African Queen|african queen
+The Thing from Another World
+The Treasure of the Sierra Madre|treasure of the sierra madre
+The China Syndrome|china syndrome
+The Muppet Movie|muppet movie
+Funny Girl
+Harvey
 To Catch a Thief
-Bringing Up Baby
-His Girl Friday
+Swiss Family Robinson
+Nashville
+Mr. Smith Goes to Washington|mr smith goes to washington
+Pete's Dragon|petes dragon
 Bye Bye Birdie
+20,000 Leagues Under the Sea|20000 leagues under the sea
+Heaven Can Wait
+Miracle on 34th Street
+His Girl Friday
+Manhattan
+An American in Paris|american in paris
+The King and I|king and i
+The Love Bug|love bug|herbie
+Bringing Up Baby
+Coming Home
+The Music Man|music man
+Hair
+Modern Times
+Up in Smoke
+City Lights
+Charlotte's Web|charlottes web
+The General|general
+Pollyanna
+Oklahoma!|oklahoma
 Help!|help
+The Kid|kid
+White Christmas
+Freaky Friday
+Earthquake
+The Shaggy Dog|shaggy dog
+The Gold Rush|gold rush
+Woodstock
+Safety Last!|safety last
+Duck Soup
 """, """
 The Empire Strikes Back|empire strikes back
 Raiders of the Lost Ark
@@ -9340,324 +9340,324 @@ Rocky IV|rocky 4
 
 _rare_turn('Name an NBA forward or center, past or present (big men and wings, not guards)', SP, 'd_nbabigs', """
 LeBron James|lebron
+Victor Wembanyama|wemby|wembanyama
 Shaquille O'Neal|shaq|shaquille oneal
 Kevin Durant|kd|durant
-Larry Bird|bird
 Giannis Antetokounmpo|giannis
+Larry Bird|bird
 Kareem Abdul-Jabbar|kareem
-Tim Duncan|duncan
-Nikola Jokic|jokic|joker
+Dennis Rodman|rodman
+Lamar Odom|odom
+Cooper Flagg|flagg
 Wilt Chamberlain|wilt
-Charles Barkley|barkley
-Dirk Nowitzki|dirk
-Kevin Garnett|garnett|kg
+Karl-Anthony Towns|kat|karl anthony towns
+Nikola Jokic|jokic|joker
 Kawhi Leonard|kawhi
-Victor Wembanyama|wemby|wembanyama
+Jaylen Brown
+Paul George|pg13
+Blake Griffin|griffin
+Carmelo Anthony|melo|carmelo
+Charles Barkley|barkley
 Jayson Tatum|tatum
-Joel Embiid|embiid
+Yao Ming|yao
+Karl Malone
+Kevin Love
+Scottie Pippen|pippen
 Anthony Davis|ad
+Draymond Green|draymond
+Joel Embiid|embiid
 Bill Russell
 Hakeem Olajuwon|hakeem
-Karl Malone
-Scottie Pippen|pippen
-Dennis Rodman|rodman
-Carmelo Anthony|melo|carmelo
-Dwight Howard
-Yao Ming|yao
-Zion Williamson|zion
-Julius Erving|dr j|dr. j
-Patrick Ewing|ewing
-David Robinson|the admiral
-Draymond Green|draymond
+OG Anunoby|anunoby
+Kevin Garnett|garnett|kg
+Tim Duncan|duncan
 Jimmy Butler
-Paul George|pg13
-Paul Pierce|pierce
-Chris Bosh|bosh
-Pau Gasol|gasol
-Marc Gasol
-Kevin Love
-Blake Griffin|griffin
-Amar'e Stoudemire|amare stoudemire|amare
-Chris Webber|webber
-Grant Hill
-Dominique Wilkins|dominique
-James Worthy|worthy
-Kevin McHale|mchale
-Robert Parish|parish
-Moses Malone
-Elgin Baylor|baylor
-Bob Pettit|pettit
-George Mikan|mikan
-Bill Walton|walton
-Willis Reed
-Wes Unseld|unseld
-Elvin Hayes
-Dave Cowens|cowens
-Bob McAdoo|mcadoo
-Artis Gilmore|gilmore
-Dikembe Mutombo|mutombo
-Alonzo Mourning|mourning|zo
-Ben Wallace
-Rasheed Wallace|sheed
-Shawn Kemp|kemp
-Larry Johnson|grandmama
-Charles Oakley|oakley
-Horace Grant
-Toni Kukoc|kukoc
-Luc Longley|longley
-Bill Laimbeer|laimbeer
-Rick Mahorn|mahorn
-Kurt Rambis|rambis
-A.C. Green|ac green
-Robert Horry|horry|big shot bob
-Lamar Odom|odom
-Andrew Bynum|bynum
+Bam Adebayo|bam
+Zion Williamson|zion
+Dwight Howard
+Tristan Thompson
+Rudy Gobert|gobert
+Dirk Nowitzki|dirk
+Zaccharie Risacher
+Julius Erving|dr j|dr. j
+Kristaps Porzingis|porzingis
 Metta World Peace|ron artest|artest|metta sandiford-artest
-Shane Battier|battier
+Patrick Ewing|ewing
+Manute Bol
+Chris Bosh|bosh
+Bill Walton|walton
+Kyle Kuzma|kuzma
+Tacko Fall|tacko
+DeMarcus Cousins|boogie|cousins
+Dikembe Mutombo|mutombo
+Enes Kanter Freedom|enes kanter
+Carlos Boozer|boozer
+Amar'e Stoudemire|amare stoudemire|amare
+Michael Porter Jr.|mpj|michael porter
+Michael Beasley|beasley
+Spencer Haywood|haywood
+Scottie Barnes
+David Robinson|the admiral
+Moses Malone
+Julius Randle|randle
+Rui Hachimura
+Alperen Sengun|sengun
+Ben Wallace
+Pau Gasol|gasol
+Andrew Wiggins|wiggins
+Grant Hill
+Amen Thompson
+Andre Drummond|drummond
+Al Horford|horford
+Brandon Ingram|ingram
+Domantas Sabonis|sabonis
+Paul Pierce|pierce
+Isaiah Hartenstein
+Zach Edey|edey
+Steven Adams
+Mikal Bridges
+Franz Wagner
+Robert Horry|horry|big shot bob
+Andre Iguodala|iguodala|iggy
+Deandre Ayton|ayton
+Tiago Splitter
+Jason Collins
+Shawn Kemp|kemp
+Boban Marjanovic|boban
+Shawn Bradley
+Chris Webber|webber
+Ausar Thompson
+Rasheed Wallace|sheed
+Jaden McDaniels
+Aaron Gordon
+John Havlicek|havlicek|hondo
+Paolo Banchero|banchero|paolo
+Arvydas Sabonis
+Alonzo Mourning|mourning|zo
+Mo Bamba|bamba
+Alex Sarr
+Marc Gasol
+Naz Reid
+Brook Lopez
+Peja Stojakovic|peja
+Bob McAdoo|mcadoo
+Greg Oden|oden
+Gheorghe Muresan|muresan
+Robert Parish|parish
+Chet Holmgren|chet|holmgren
+Dominique Wilkins|dominique
+Mitchell Robinson
+Christian Laettner|laettner
+Bill Bradley
+Pascal Siakam|siakam
+Anthony Bennett
+Charles Oakley|oakley
+Joakim Noah|noah
+Nikola Vucevic|vucevic
+JaVale McGee|mcgee
+Lauri Markkanen|markkanen
+Bill Laimbeer|laimbeer
+James Worthy|worthy
+DeAndre Jordan
+Tobias Harris
+Kevin McHale|mchale
+Walker Kessler
+Harrison Barnes
+Elgin Baylor|baylor
+Kurt Rambis|rambis
+Chris Mullin|mullin
+Jabari Smith Jr.
+John Salley
+Bison Dele|brian williams
+Richard Jefferson
+Rick Barry
+George Mikan|mikan
+Gordon Hayward|hayward
+Brian Scalabrine|white mamba
+Toni Kukoc|kukoc
+Khris Middleton|middleton
+Jermaine O'Neal|jermaine oneal
+Evan Mobley|mobley
+Myles Turner
+Kendrick Perkins|perkins|perk
+Zach Randolph|z-bo|zbo
+Serge Ibaka|ibaka
+Ralph Sampson|sampson
+Kwame Brown
+Brandon Miller
+Larry Johnson|grandmama
+Horace Grant
+Kelly Olynyk
+Andrew Bynum|bynum
+Jaren Jackson Jr.|jaren jackson|jjj
+Jabari Parker
 Udonis Haslem|haslem
 Chris Andersen|birdman
-Tyson Chandler
-DeAndre Jordan
-Rudy Gobert|gobert
-Karl-Anthony Towns|kat|karl anthony towns
-Bam Adebayo|bam
-Domantas Sabonis|sabonis
-Arvydas Sabonis
-Vlade Divac|divac
-Peja Stojakovic|peja
-Detlef Schrempf|schrempf
-Manute Bol
-Gheorghe Muresan|muresan
-Shawn Bradley
-Rik Smits|smits
-Brad Daugherty|daugherty
-Christian Laettner|laettner
-Glenn Robinson|big dog
-Antawn Jamison|jamison
-Shareef Abdur-Rahim|shareef abdur rahim
-Elton Brand
-Zach Randolph|z-bo|zbo
-LaMarcus Aldridge|aldridge
-Al Horford|horford
-Joakim Noah|noah
-Carlos Boozer|boozer
-Luol Deng|deng
-Andre Iguodala|iguodala|iggy
-Kyle Kuzma|kuzma
-Jaylen Brown
-Pascal Siakam|siakam
-OG Anunoby|anunoby
-Scottie Barnes
-Paolo Banchero|banchero|paolo
-Franz Wagner
-Chet Holmgren|chet|holmgren
-Evan Mobley|mobley
-Jaren Jackson Jr.|jaren jackson|jjj
-Brandon Ingram|ingram
-DeMarcus Cousins|boogie|cousins
-David West
-Serge Ibaka|ibaka
-Shawn Marion|marion|the matrix
-Andrei Kirilenko|ak-47
-Hedo Turkoglu|turkoglu
-Josh Smith
-Danny Granger|granger
-Tayshaun Prince|tayshaun
-Richard Jefferson
-Bruce Bowen|bowen
-Jamaal Wilkes|wilkes
-Bob Lanier|lanier
-Derrick Coleman
-Juwan Howard
-Glen Rice
-Vin Baker
-Anthony Mason
-Dolph Schayes
-Bill Bradley
-Tom Heinsohn
-Billy Cunningham
-Jamal Mashburn|mashburn
-Chris Mullin|mullin
-Danny Manning
-Antoine Walker
-Andrew Bogut
-Al Jefferson
-Caron Butler
-Rudy Gay
-Paul Millsap
-Boris Diaw
-P.j. Tucker|pj tucker
-Trevor Ariza
-Jerami Grant
-Jonas Valanciunas
-Bobby Portis
-Naz Reid
-Amen Thompson
-Brandon Miller
-Ivica Zubac
-Isaiah Hartenstein
-Mike Miller
-Brian Scalabrine|white mamba
-Bryant Reeves|big country
-Julius Randle|randle
-Lauri Markkanen|markkanen
-Kristaps Porzingis|porzingis
-Nikola Vucevic|vucevic
-Brook Lopez
-Jarrett Allen
-Myles Turner
-Clint Capela|capela
-Steven Adams
-Aaron Gordon
-Michael Porter Jr.|mpj|michael porter
-Mikal Bridges
-Khris Middleton|middleton
-Gordon Hayward|hayward
-Tobias Harris
-Harrison Barnes
-Andrew Wiggins|wiggins
-Cooper Flagg|flagg
-Alperen Sengun|sengun
-Zach Edey|edey
-Tacko Fall|tacko
-Boban Marjanovic|boban
-Greg Oden|oden
-Kwame Brown
-Darko Milicic|darko
-Anthony Bennett
-Michael Beasley|beasley
 Kenyon Martin
-Jermaine O'Neal|jermaine oneal
-Antonio McDyess|mcdyess
-Tom Chambers
-Bernard King
-Alex English
+Mark Eaton|eaton
+Juwan Howard
+Vlade Divac|divac
+Danilo Gallinari
+Jonas Valanciunas
 Adrian Dantley|dantley
-Mark Aguirre|aguirre
-Larry Nance
-Xavier McDaniel|x-man
-Buck Williams
-Rick Barry
-John Havlicek|havlicek|hondo
-Dave DeBusschere|debusschere
-Jerry Lucas
+Darko Milicic|darko
+Shawn Marion|marion|the matrix
+Tyson Chandler
+Luc Longley|longley
+Donovan Clingan
+Jae Crowder
+Bobby Portis
+Andrew Bogut
+Wes Unseld|unseld
+Jerami Grant
+LaMarcus Aldridge|aldridge
+Dave Cowens|cowens
+Bob Pettit|pettit
+Shareef Abdur-Rahim|shareef abdur rahim
+Elvin Hayes
+Ivica Zubac
+Caron Butler
+Detlef Schrempf|schrempf
+Hedo Turkoglu|turkoglu
+Zydrunas Ilgauskas|ilgauskas|big z
+Tayshaun Prince|tayshaun
+Montrezl Harrell
+Sam Bowie|bowie
+Antoine Walker
+Bernard King
+Adam Morrison
+Taj Gibson
+Trevor Ariza
+Joe Smith
+Nicolas Batum
+Trey Murphy III|trey murphy
+Glen Davis|big baby
+Rick Mahorn|mahorn
+Andrei Kirilenko|ak-47
+Keegan Murray
+Jusuf Nurkic|nurkic
+Luol Deng|deng
+P.j. Tucker|pj tucker
+Jarrett Allen
+Elton Brand
+Nene
+Glen Rice
+Onyeka Okongwu
+Brad Daugherty|daugherty
+Shane Battier|battier
+Kevin Willis
+Josh Smith
+Markieff Morris
+Marcus Camby|camby
+A.C. Green|ac green
+Clifford Robinson|uncle cliffy
+Hassan Whiteside|whiteside
+Artis Gilmore|gilmore
+Kel'el Ware
+Jamaal Wilkes|wilkes
+Rudy Gay
+Stacey King
+Willis Reed
+Antawn Jamison|jamison
+Tom Heinsohn
+John Collins
+Dereck Lively II|dereck lively
+Glenn Robinson|big dog
+Rashard Lewis
+Mike Miller
+Brendan Haywood
+Derrick Coleman
+Alex English
+Hasheem Thabeet
+Sean Elliott
+Eddy Curry
+Marcus Morris
 Nate Thurmond|thurmond
-Walt Bellamy|bellamy
+Clint Capela|capela
+Keith Van Horn
+Mark Aguirre|aguirre
+Emeka Okafor
+Billy Cunningham
 Connie Hawkins
-Spencer Haywood|haywood
+Anthony Mason
+Danny Granger|granger
+Jamal Mashburn|mashburn
+Al Jefferson
+Jack Sikma|sikma
+Bill Cartwright|cartwright
+Sam Perkins
+Antonio McDyess|mcdyess
+Nic Claxton
+Bob Lanier|lanier
+Jerry Lucas
+Wayman Tisdale
+Bobby Jones
+Tom Chambers
+Kenneth Faried|manimal
+Dolph Schayes
+Cedric Maxwell|cornbread maxwell
+Michael Olowokandi
+Boris Diaw
+Vin Baker
+Dave DeBusschere|debusschere
+Herb Jones
+Nick Collison
+Kiki VanDeWeghe|kiki vandeweghe
+Daniel Gafford
+Drew Gooden
+Paul Millsap
+Theo Ratliff|ratliff
+Danny Manning
+Marques Johnson
+Chandler Parsons
+David West
+Rik Smits|smits
+Cedric Ceballos
+Bruce Bowen|bowen
+Anderson Varejao|varejao
+Tom Gugliotta
+Terry Cummings
+Gerald Wallace
+Thaddeus Young
+Xavier McDaniel|x-man
+Larry Nance
+Walt Bellamy|bellamy
 George McGinnis|mcginnis
 Dan Issel|issel
-Jack Sikma|sikma
-Ralph Sampson|sampson
-Sam Bowie|bowie
-Bill Cartwright|cartwright
-Mark Eaton|eaton
-Kevin Willis
-Dale Davis
-Antonio Davis
-Marcus Camby|camby
-Paul Arizin
-Otis Thorpe
-Terry Cummings
-Sam Perkins
-Tom Gugliotta
-Keith Van Horn
-Eddy Curry
-Emeka Okafor
-Chandler Parsons
-Jabari Parker
-Enes Kanter Freedom|enes kanter
-Montrezl Harrell
-Rui Hachimura
-Jaden McDaniels
-Herb Jones
-Keegan Murray
-Walker Kessler
-Dereck Lively II|dereck lively
-Mitchell Robinson
-Jae Crowder
-Taj Gibson
-Kenneth Faried|manimal
-Danilo Gallinari
-Nicolas Batum
-Mehmet Okur
-Greg Ostertag
-Will Perdue
-Bill Wennington
-Brian Grant
-Michael Olowokandi
-Joe Smith
-Hasheem Thabeet
-Adam Morrison
-Theo Ratliff|ratliff
-Kendrick Perkins|perkins|perk
-Glen Davis|big baby
-Tristan Thompson
-JaVale McGee|mcgee
-Andre Drummond|drummond
-Hassan Whiteside|whiteside
-Jusuf Nurkic|nurkic
-Deandre Ayton|ayton
-Mo Bamba|bamba
-Nene
-Anderson Varejao|varejao
-Zydrunas Ilgauskas|ilgauskas|big z
-Rashard Lewis
-Gerald Wallace
-John Salley
-Sean Elliott
-Cedric Maxwell|cornbread maxwell
-Bobby Jones
+Bryant Reeves|big country
 Maurice Lucas
-Kiki VanDeWeghe|kiki vandeweghe
-Clifford Robinson|uncle cliffy
-Kurt Thomas
-P.J. Brown|pj brown
-Marques Johnson
-Bobby Dandridge|bob dandridge
-Gus Johnson
-Chet Walker
-Ed Macauley
-Neil Johnston
-Clyde Lovellette
-Zelmo Beaty
-Bailey Howell
+Mehmet Okur
+Otis Thorpe
+Paul Arizin
+Greg Ostertag
 Tom Sanders|satch sanders
-Wayman Tisdale
-Jerome Kersey
-Kevin Duckworth
-Cedric Ceballos
-Derrick Favors
-Nick Collison
-Tiago Splitter
-Matt Bonner
-John Collins
-Trey Murphy III|trey murphy
-Jabari Smith Jr.
-Ausar Thompson
-Zaccharie Risacher
-Alex Sarr
-Daniel Gafford
-Nic Claxton
-Onyeka Okongwu
-Kel'el Ware
-Donovan Clingan
-James Posey
-Kelly Olynyk
-Marcus Morris
-Markieff Morris
-Thaddeus Young
-Wilson Chandler
-Drew Gooden
-Bison Dele|brian williams
-Stacey King
-Jud Buechler
 Erick Dampier
-Samuel Dalembert
-Brendan Haywood
-Jason Collins
+Buck Williams
+Will Perdue
+Derrick Favors
+Matt Bonner
+Kurt Thomas
+Bill Wennington
+Antonio Davis
 Raef LaFrentz
+Kevin Duckworth
+P.J. Brown|pj brown
+James Posey
+Gus Johnson
+Jerome Kersey
+Brian Grant
+Wilson Chandler
+Dale Davis
+Samuel Dalembert
+Bobby Dandridge|bob dandridge
+Ed Macauley
+Clyde Lovellette
+Jud Buechler
 Tyrus Thomas
+Chet Walker
+Bailey Howell
+Zelmo Beaty
+Neil Johnston
 """, """
 Michael Jordan|jordan|mj
 Stephen Curry|steph curry|curry|steph
@@ -9693,470 +9693,470 @@ Manu Ginobili|manu|ginobili
 
 _rare_turn('Name a cartoon or animated TV series (a show, not a movie)', POP, 'd_cartoons', """
 The Simpsons|simpsons
+Rick and Morty
 SpongeBob SquarePants|spongebob
 Family Guy
-Scooby-Doo|scooby doo|scooby-doo where are you
-South Park
-Tom and Jerry|tom & jerry
-Looney Tunes|bugs bunny
-Dilbert
-Rugrats
-Monster
-Bluey
-The Flintstones|flintstones
-Pokemon|pokémon
-Peppa Pig
-PAW Patrol|paw patrol
-Pluto
-Avatar: The Last Airbender|avatar the last airbender|avatar|the last airbender
-Rick and Morty
-Bob's Burgers|bobs burgers
-King of the Hill
-Futurama
-The Jetsons|jetsons
-Napoleon Dynamite
-American Dad!|american dad
-Hey Arnold!|hey arnold
-The Fairly OddParents|fairly oddparents|fairly odd parents
-Dexter's Laboratory|dexters laboratory|dexters lab
-The Powerpuff Girls|powerpuff girls
-Johnny Bravo
-Courage the Cowardly Dog|courage
-Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
-Adventure Time
-Baby Blues
-Gate|steins gate
-Regular Show
-Gravity Falls
-Phineas and Ferb
-Kim Possible
-Mulligan
-Teen Titans
-Ben 10
-Arthur
-The Magic School Bus|magic school bus
-Doug
-Recess
-DuckTales|duck tales
-Animaniacs
-Pinky and the Brain
-Tiny Toon Adventures|tiny toons
-Batman: The Animated Series|batman the animated series
-X-Men|x-men the animated series|x men
-Spider-Man|spiderman
-Teenage Mutant Ninja Turtles|ninja turtles|tmnt
-Big Mouth
-Transformers
-G.I. Joe|gi joe
-He-Man and the Masters of the Universe|he-man|he man
-ThunderCats|thundercats
-The Cleveland Show|cleveland show
-The Smurfs|smurfs
-Care Bears
-My Little Pony
-Garfield and Friends|garfield
-Inspector Gadget
-Yogi Bear|the yogi bear show
-Popeye
-Mickey Mouse Clubhouse|mickey mouse
-Dora the Explorer|dora
-Blue's Clues|blues clues
-Caillou
-Curious George
-Daniel Tiger's Neighborhood|daniel tiger
-CoComelon|cocomelon
-Dragon Ball Z|dragon ball|dbz
-Naruto
-One Piece
-Sailor Moon
-Yu-Gi-Oh!|yugioh|yu-gi-oh
-Digimon
-Beavis and Butt-Head|beavis and butthead
-Daria
-The Ren & Stimpy Show|ren and stimpy
-Rocko's Modern Life|rockos modern life
-Solar Opposites
-The Angry Beavers|angry beavers
-CatDog
-The Wild Thornberrys|wild thornberrys
-The Adventures of Jimmy Neutron|jimmy neutron
-Danny Phantom
-Invader Zim
-Rocket Power
-As Told by Ginger
-The Proud Family|proud family
-Steven Universe
-The Amazing World of Gumball|amazing world of gumball|gumball
-We Bare Bears
-Teen Titans Go!|teen titans go
-Samurai Jack
-Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
-Codename: Kids Next Door|kids next door|knd
-The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
-Cow and Chicken
-Archer
-BoJack Horseman|bojack horseman|bojack
-Arcane
 Invincible
-Star Wars: The Clone Wars|the clone wars|clone wars
-Octonauts
-PJ Masks
-Sofia the First
-Doc McStuffins
-Spidey and His Amazing Friends|spidey
-Miraculous: Tales of Ladybug & Cat Noir|miraculous ladybug|miraculous
-Winx Club
-Totally Spies!|totally spies
-Jem|jem and the holograms
-Rainbow Brite
-Strawberry Shortcake
-Alvin and the Chipmunks|the chipmunks
-Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers
-TaleSpin|tale spin
-Darkwing Duck
-Goof Troop
-Gargoyles
-Bobby's World|bobbys world
-Pepper Ann
-The Rocky and Bullwinkle Show|rocky and bullwinkle
-Underdog
-Speed Racer
-Astro Boy
-Jonny Quest
-Space Ghost
-Wacky Races
-The Huckleberry Hound Show|huckleberry hound
-Top Cat
-The Pink Panther Show|pink panther
-Schoolhouse Rock!|schoolhouse rock
-Castlevania
-Fat Albert and the Cosby Kids|fat albert
-Super Friends|superfriends
-Josie and the Pussycats
-Captain Planet and the Planeteers|captain planet
-Dragon Tales
-Clifford the Big Red Dog|clifford
-Franklin
-Little Bear
-Bob the Builder
-VeggieTales|veggie tales
-The Backyardigans|backyardigans
-Wonder Pets!|wonder pets
-Go, Diego, Go!|go diego go
-Team Umizoomi
-Bubble Guppies
-Celebrity Deathmatch
-Clone High
-Drawn Together
-F Is for Family
-Disenchantment
-Paradise PD
-Brickleberry
-Central Park
-The Great North|great north
-Velma
-Final Space
-Close Enough
-Smiling Friends
-Primal
-Love, Death & Robots|love death and robots
-Blue Eye Samurai
-Hazbin Hotel
-Helluva Boss
-Inside Job
-Star Wars Rebels|rebels
-The Bad Batch|bad batch|star wars the bad batch
-One Punch Man
-Over the Garden Wall
-Tokyo Ghoul
-Code Geass
-Mob Psycho 100
-Dan Da Dan|dandadan
-Solo Leveling
-Frieren|frieren beyond journeys end
-Sword Art Online|sao
-JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
-Hunter x Hunter
-Dr. Stone|dr stone
-Black Clover
-Haikyu!!|haikyu
+South Park
+Bluey
 Neon Genesis Evangelion|evangelion
-Chainsaw Man
-Yu Yu Hakusho
-Rurouni Kenshin
-Inuyasha
-What If...?|what if
-Max & Ruby|max and ruby
-Wild Kratts
-Cyberchase
-Spider-Man: The Animated Series|spider man the animated series
-Hilda
-She-Ra|she-ra princess of power|she ra
-Voltron
-Cowboy Bebop
-Attack on Titan
-Demon Slayer
-My Hero Academia
+Solo Leveling
+JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
+Scooby-Doo|scooby doo|scooby-doo where are you
+Pokemon|pokémon
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Avatar: The Last Airbender|avatar the last airbender|avatar|the last airbender
+Tom and Jerry|tom & jerry
 Death Note
-Fullmetal Alchemist
-Bleach
-Jujutsu Kaisen
-Spy x Family
-Harley Quinn
-Clarence
-Chowder
-The Marvelous Misadventures of Flapjack|flapjack
-Uncle Grandpa
-Craig of the Creek
-Big City Greens
-The Loud House|loud house
-The Casagrandes|casagrandes
-T.U.F.F. Puppy|tuff puppy
-Back at the Barnyard
-The Penguins of Madagascar|penguins of madagascar
-My Life as a Teenage Robot
-ChalkZone|chalk zone
-Amphibia
-The Owl House|owl house
-Star vs. the Forces of Evil|star vs the forces of evil
-The Legend of Korra|legend of korra|korra
-Justice League|justice league unlimited
-Static Shock
-Batman Beyond
-Superman: The Animated Series|superman the animated series
-Young Justice
-The Boondocks|boondocks
-The Critic|critic
-Home Movies
-Long Story Short
-Dr. Katz|dr katz
-Aqua Teen Hunger Force|aqua teen
-The Venture Bros.|venture bros|venture brothers
-Robot Chicken
-Metalocalypse
-Duckman
-Sealab 2021
-Naruto Shippuden
-Life with Louie
-Rolie Polie Olie
-Kipper
-Maisy
-Harvey Birdman, Attorney at Law|harvey birdman attorney at law|harvey birdman
-Oswald
-Pocoyo
-Masha and the Bear
-Pantheon
-Shaun the Sheep
-Pingu
-Gumby
-Davey and Goliath
-The Tick|tick
-Freakazoid!|freakazoid
-Earthworm Jim
-Sonic the Hedgehog|sonic
-The Super Mario Bros. Super Show!|super mario bros super show
-Reboot|reboot
-Beast Wars
-Street Sharks
-Biker Mice from Mars
-SWAT Kats|swat kats
-Mighty Mouse
-Felix the Cat
-Woody Woodpecker
-Heathcliff
-Muppet Babies
-Squidbillies
-Tuca & Bertie|tuca and bertie
-Black Dynamite
-Mike Tyson Mysteries
-My Adventures with Superman
-Creature Commandos
-The Legend of Vox Machina|legend of vox machina
-The Midnight Gospel|midnight gospel
-HouseBroken
-Human Resources
-Duncanville
-Bless the Harts
-Batman: Caped Crusader|batman caped crusader|caped crusader
-Castlevania: Nocturne|castlevania nocturne|nocturne
+Hazbin Hotel
+Phineas and Ferb
+One Piece
+Miraculous: Tales of Ladybug & Cat Noir|miraculous ladybug|miraculous
 Cyberpunk: Edgerunners|cyberpunk edgerunners|edgerunners
-Masters of the Universe: Revelation|masters of the universe revelation
-Scavengers Reign
-Krapopolis
-Mr. Pickles|mr pickles
-Superjail!|superjail
-Moral Orel
-Ugly Americans
-Dan Vs.|dan vs
-The Awesomes|awesomes
-The PJs|pjs
-The Goode Family|goode family
-Mission Hill
-Ghost in the Shell: Stand Alone Complex|ghost in the shell stand alone complex|stand alone complex
-Trigun
-Samurai Champloo
-Spawn|todd mcfarlanes spawn
-Berserk
-Hellsing
-Aeon Flux|on flux
-Black Lagoon
-Vinland Saga
-Re:Zero|re zero
-Konosuba
-Kaguya-sama: Love Is War|kaguya sama love is war|love is war
-Gintama
-Fist of the North Star
-Devilman Crybaby
-Parasyte|parasyte the maxim
-Psycho-Pass|psycho pass
-Erased
-Made in Abyss
-The Promised Neverland|promised neverland
-Baki
-Fire Force
-Blue Lock
-Initial D
-Great Teacher Onizuka|gto
-FLCL|fooly cooly
-Elfen Lied
-Afro Samurai
-Ranma ½|ranma|ranma 1 2
-Star Trek: Lower Decks|star trek lower decks|lower decks
-Lupin the Third|lupin iii
-Space Dandy
-Kill la Kill
-Gurren Lagann
-Aggretsuko
-Beastars
+The Legend of Korra|legend of korra|korra
+Futurama
+King of the Hill
+Star Wars: The Clone Wars|the clone wars|clone wars
+Hunter x Hunter
+American Dad!|american dad
+Arcane
+Batman: The Animated Series|batman the animated series
+PAW Patrol|paw patrol
+Chainsaw Man
+The Boondocks|boondocks
+Bob's Burgers|bobs burgers
+Attack on Titan
+Peppa Pig
+My Adventures with Superman
+Adventure Time
+Looney Tunes|bugs bunny
+He-Man and the Masters of the Universe|he-man|he man
+Blue Eye Samurai
+BoJack Horseman|bojack horseman|bojack
+The Legend of Vox Machina|legend of vox machina
+Beavis and Butt-Head|beavis and butthead
+Cowboy Bebop
+Dragon Ball Z|dragon ball|dbz
+The Powerpuff Girls|powerpuff girls
+Black Clover
+Fullmetal Alchemist
+Popeye
+Gravity Falls
+CoComelon|cocomelon
+Serial Experiments Lain|lain
+Yu-Gi-Oh!|yugioh|yu-gi-oh
+Jujutsu Kaisen
+The Flintstones|flintstones
+Steven Universe
+Creature Commandos
+Love, Death & Robots|love death and robots
+Smiling Friends
+Bleach
+What If...?|what if
+Over the Garden Wall
+Teen Titans Go!|teen titans go
+Alvin and the Chipmunks|the chipmunks
+The Loud House|loud house
+One Punch Man
 Delicious in Dungeon|dungeon meshi
-The Apothecary Diaries|apothecary diaries
-Oshi no Ko
-Unicorn: Warriors Eternal|unicorn warriors eternal
-Kite Man: Hell Yeah!|kite man hell yeah|kite man
-Carol & the End of the World|carol and the end of the world
-The Oblongs|oblongs
-The Brak Show|brak show
-Undone
-Koala Man
-Hit-Monkey|hit monkey
-M.O.D.O.K.|modok
-Crossing Swords
-Grimsburg
-Universal Basic Guys
-Praise Petey
-Fired on Mars
+Teen Titans
+The Amazing World of Gumball|amazing world of gumball|gumball
+Sword Art Online|sao
+Spy x Family
+Frieren|frieren beyond journeys end
+Arthur
+Code Geass
+Helluva Boss
+Archer
+Pantheon
+Made in Abyss
 Marvel Zombies
-Digman!|digman
-Captain Fall
-Everybody Still Hates Chris
+Harley Quinn
+Dan Da Dan|dandadan
+Castlevania
+The Ren & Stimpy Show|ren and stimpy
+Regular Show
+Spidey and His Amazing Friends|spidey
+Blue Lock
+Monster
+The Fairly OddParents|fairly oddparents|fairly odd parents
+My Little Pony
+The Jetsons|jetsons
+Naruto
+Haikyu!!|haikyu
+Winx Club
+Digimon
+Pingu
+Yu Yu Hakusho
+Robot Chicken
+Scavengers Reign
+Gurren Lagann
+Courage the Cowardly Dog|courage
+The Wild Thornberrys|wild thornberrys
+The Magic School Bus|magic school bus
+The Owl House|owl house
+Oshi no Ko
+Rurouni Kenshin
+Batman: Caped Crusader|batman caped crusader|caped crusader
+Batman Beyond
+Ed, Edd n Eddy|ed edd n eddy|ed edd and eddy
+Aqua Teen Hunger Force|aqua teen
+Mickey Mouse Clubhouse|mickey mouse
+Caillou
+Sofia the First
+Shaun the Sheep
+Hey Arnold!|hey arnold
+Star Trek: Lower Decks|star trek lower decks|lower decks
+X-Men|x-men the animated series|x men
+Totally Spies!|totally spies
+Kim Possible
+Tokyo Ghoul
+Inuyasha
+Primal
+Krapopolis
+Dexter's Laboratory|dexters laboratory|dexters lab
+My Hero Academia
+Vinland Saga
+Devil May Cry
+Blue's Clues|blues clues
+The Apothecary Diaries|apothecary diaries
+The Maxx|maxx
+Bob the Builder
+FLCL|fooly cooly
+Konosuba
+Big City Greens
+Samurai Jack
+Common Side Effects
+Big Mouth
+Fist of the North Star
+Dorohedoro
+Masters of the Universe: Revelation|masters of the universe revelation
+Pinky and the Brain
+Felix the Cat
+Solar Opposites
+Lupin the Third|lupin iii
+Ranma ½|ranma|ranma 1 2
+Dr. Stone|dr stone
+Spider-Man: The Animated Series|spider man the animated series
+Animaniacs
+Daria
+Aeon Flux|on flux
+Initial D
+Masha and the Bear
+The Venture Bros.|venture bros|venture brothers
+Mob Psycho 100
+VeggieTales|veggie tales
+Astro Boy
+Transformers
+Star Wars Rebels|rebels
+The Grim Adventures of Billy & Mandy|billy and mandy|grim adventures of billy and mandy
+Codename: Kids Next Door|kids next door|knd
+Speed Racer
+Ghost in the Shell: Stand Alone Complex|ghost in the shell stand alone complex|stand alone complex
+She-Ra|she-ra princess of power|she ra
+Velma
+Recess
+Berserk
+Wild Kratts
+Foster's Home for Imaginary Friends|fosters home for imaginary friends|fosters
+Re:Zero|re zero
+The Rocky and Bullwinkle Show|rocky and bullwinkle
+Gintama
+The Promised Neverland|promised neverland
+Samurai Champloo
+Invader Zim
+Captain Planet and the Planeteers|captain planet
+Daniel Tiger's Neighborhood|daniel tiger
+Johnny Bravo
+Rocko's Modern Life|rockos modern life
+The Bad Batch|bad batch|star wars the bad batch
+Bocchi the Rock!|bocchi the rock
+Golden Kamuy
+Castlevania: Nocturne|castlevania nocturne|nocturne
+Octonauts
+The Cleveland Show|cleveland show
+Paranoia Agent
+Gargoyles
+Young Justice
+The Backyardigans|backyardigans
+Star vs. the Forces of Evil|star vs the forces of evil
+Doug
+Xavier: Renegade Angel|xavier renegade angel
+We Bare Bears
+Justice League|justice league unlimited
+Sailor Moon
+Psycho-Pass|psycho pass
+Elfen Lied
+The Midnight Gospel|midnight gospel
 Haunted Hotel
-Frisky Dingo
-Tom Goes to the Mayor
-The Second Best Hospital in the Galaxy|second best hospital in the galaxy
+Wacky Races
+Clone High
+Danny Phantom
+Disenchantment
+Hellsing
+Gumby
+Woody Woodpecker
+DuckTales|duck tales
+Dora the Explorer|dora
+The Tick|tick
+Cyberchase
+Static Shock
+Gantz
+Metalocalypse
+Kill la Kill
+Care Bears
+Oswald
+Ben 10
+Everybody Still Hates Chris
+Great Teacher Onizuka|gto
+Jonny Quest
+Max & Ruby|max and ruby
+Moral Orel
+Long Story Short
+Fire Force
+Drawn Together
+The Super Mario Bros. Super Show!|super mario bros super show
+Cow and Chicken
+The Adventures of Jimmy Neutron|jimmy neutron
+Home Movies
+Fat Albert and the Cosby Kids|fat albert
+Freak Show
+Rugrats
+PJ Masks
+My Life as a Teenage Robot
+Trigun
 Sausage Party: Foodtopia|sausage party foodtopia|foodtopia
+Devilman Crybaby
+Rocket Power
+Amphibia
+Inside Job
+Darkwing Duck
+Superman: The Animated Series|superman the animated series
 Twilight of the Gods
+Chip 'n Dale: Rescue Rangers|rescue rangers|chip n dale rescue rangers
+Tiny Toon Adventures|tiny toons
+Bubble Guppies
+Spider-Man|spiderman
+The Marvelous Misadventures of Flapjack|flapjack
+Franklin
+Beastars
+Inspector Gadget
+The Proud Family|proud family
+CatDog
+Pluto
+Parasyte|parasyte the maxim
+TaleSpin|tale spin
+Little Bear
+Top Cat
+Chowder
+Dragon Tales
+Duckman
+The Big O|big o
+Pocoyo
+Lycoris Recoil
+Jem|jem and the holograms
+Blood of Zeus
+Mighty Mouse
+As Told by Ginger
+Erased
+The Great North|great north
+The Penguins of Madagascar|penguins of madagascar
+Curious George
+Gate|steins gate
+Hilda
+Infinity Train
+Voltron
+Sonic the Hedgehog|sonic
+F Is for Family
+Super Friends|superfriends
+Dr. Katz|dr katz
+Pepper Ann
+Schoolhouse Rock!|schoolhouse rock
+Clarence
+Grimsburg
 Terminator Zero
 Tomb Raider: The Legend of Lara Croft|tomb raider the legend of lara croft
-Devil May Cry
-Dota: Dragon's Blood|dota dragons blood|dragons blood
-Blood of Zeus
-Trese
-Yasuke
-Agent Elvis
-Q-Force|q force
-Saturday Morning All Star Hits!|saturday morning all star hits
-Animals.|animals
-The Life & Times of Tim|life and times of tim
-The Ricky Gervais Show|ricky gervais show
-Spicy City
-Stressed Eric
-Monkey Dust
-2DTV
-Pond Life
-Bromwell High
-Modern Toss
-Crapston Villas
-Rex the Runt
-Exploding Kittens
-Angry Kid
-Creature Comforts
-I Am Not an Animal
-Popetown
-Full English
-Bro'town|brotown|bro town
-Freak Show
-Kid Notorious
-Gary the Rat
-Shorties Watchin' Shorties|shorties watchin shorties
-Lil' Bush|lil bush
-Neighbors from Hell
-Glenn Martin, DDS|glenn martin dds
-Sit Down, Shut Up|sit down shut up
-Allen Gregory
-Bordertown
-Golan the Insatiable
-Axe Cop
-Lucas Bros. Moving Co.|lucas bros moving co
-High School USA!|high school usa
-Major Lazer
-Stone Quackers
-Son of Zorn
-Jeff & Some Aliens|jeff and some aliens
-Legends of Chamberlain Heights
-TripTank
-Moonbeam City
-Unsupervised
-Chozen
-Good Vibes
-Mother Up!|mother up
-Fugget About It
-Crash Canyon
-The Head|head
-Undergrads
-Station Zero
-Family Dog
-Capitol Critters
-Fish Police
-Bob and Margaret
-12 oz. Mouse|12 oz mouse
-Perfect Hair Forever
-Xavier: Renegade Angel|xavier renegade angel
-Minoriteam
-Stroker & Hoop|stroker and hoop
-Lucy, the Daughter of the Devil|lucy the daughter of the devil
-Titan Maximum
-Mary Shelley's Frankenhole|mary shelleys frankenhole|frankenhole
-China, IL|china il
-Tigtone
-The Shivering Truth|shivering truth
-Ballmastrz: 9009|ballmastrz 9009|ballmastrz
-Hot Streets
-YOLO: Crystal Fantasy|yolo crystal fantasy|yolo
-Royal Crackers
-Farzar
-Hoops
-Chicago Party Aunt
-Wait Till Your Father Gets Home
-God, the Devil and Bob|god the devil and bob
-Where's Huddles?|wheres huddles
-Infinity Train
-The Maxx|maxx
-Steins
-Liquid Television
-Downtown
-Dorohedoro
-Kengan Ashura
-Golden Kamuy
-Serial Experiments Lain|lain
-Paranoia Agent
-Gantz
-The Big O|big o
-Outlaw Star
 Odd Taxi
+The Angry Beavers|angry beavers
+ThunderCats|thundercats
+Kite Man: Hell Yeah!|kite man hell yeah|kite man
 Ranking of Kings
-Bocchi the Rock!|bocchi the rock
-Common Side Effects
-Lycoris Recoil
+The Smurfs|smurfs
+The Pink Panther Show|pink panther
+Wonder Pets!|wonder pets
+Harvey Birdman, Attorney at Law|harvey birdman attorney at law|harvey birdman
+Clifford the Big Red Dog|clifford
+Craig of the Creek
+Doc McStuffins
+Garfield and Friends|garfield
+Afro Samurai
+Uncle Grandpa
+Space Ghost
+Back at the Barnyard
+Spawn|todd mcfarlanes spawn
+Josie and the Pussycats
+Goof Troop
+Digman!|digman
+Final Space
+Undone
+Freakazoid!|freakazoid
+Mr. Pickles|mr pickles
+Underdog
+Space Dandy
+Aggretsuko
+Rolie Polie Olie
+Universal Basic Guys
+The Critic|critic
+SWAT Kats|swat kats
+Muppet Babies
+Close Enough
+G.I. Joe|gi joe
+Downtown
+Biker Mice from Mars
+Sealab 2021
+Mike Tyson Mysteries
+The Oblongs|oblongs
+Go, Diego, Go!|go diego go
+Squidbillies
+Kaguya-sama: Love Is War|kaguya sama love is war|love is war
+The PJs|pjs
+Human Resources
+Tuca & Bertie|tuca and bertie
+Celebrity Deathmatch
+ChalkZone|chalk zone
+Team Umizoomi
+Central Park
+Outlaw Star
+Spicy City
+Hit-Monkey|hit monkey
+The Huckleberry Hound Show|huckleberry hound
+Bobby's World|bobbys world
+Koala Man
+Baki
+Brickleberry
+Black Dynamite
+Strawberry Shortcake
+Street Sharks
+Kengan Ashura
+Unicorn: Warriors Eternal|unicorn warriors eternal
+Black Lagoon
+Reboot|reboot
+The Casagrandes|casagrandes
+Paradise PD
+Mission Hill
+Yogi Bear|the yogi bear show
+T.U.F.F. Puppy|tuff puppy
+Superjail!|superjail
+Captain Fall
+Heathcliff
+Creature Comforts
+Carol & the End of the World|carol and the end of the world
+Dota: Dragon's Blood|dota dragons blood|dragons blood
+Kipper
+China, IL|china il
+Napoleon Dynamite
+Frisky Dingo
+Wait Till Your Father Gets Home
+Dan Vs.|dan vs
+Liquid Television
+Exploding Kittens
+Life with Louie
+M.O.D.O.K.|modok
+Tom Goes to the Mayor
+Davey and Goliath
+Sit Down, Shut Up|sit down shut up
+Ugly Americans
+Glenn Martin, DDS|glenn martin dds
+YOLO: Crystal Fantasy|yolo crystal fantasy|yolo
+Son of Zorn
+The Brak Show|brak show
+Duncanville
+Family Dog
+Yasuke
+The Second Best Hospital in the Galaxy|second best hospital in the galaxy
+The Head|head
+Fugget About It
+Maisy
+Animals.|animals
+Earthworm Jim
+Agent Elvis
+The Shivering Truth|shivering truth
+HouseBroken
+The Goode Family|goode family
+Bordertown
+Trese
+12 oz. Mouse|12 oz mouse
+Lucy, the Daughter of the Devil|lucy the daughter of the devil
+Undergrads
+Dilbert
+Bless the Harts
+Angry Kid
+Farzar
+Steins
+Rainbow Brite
+Q-Force|q force
+Allen Gregory
+Perfect Hair Forever
+Naruto Shippuden
+The Life & Times of Tim|life and times of tim
+Mary Shelley's Frankenhole|mary shelleys frankenhole|frankenhole
+Beast Wars
+Ballmastrz: 9009|ballmastrz 9009|ballmastrz
+The Ricky Gervais Show|ricky gervais show
+Bob and Margaret
+Mulligan
+God, the Devil and Bob|god the devil and bob
+Baby Blues
+Monkey Dust
+Stressed Eric
+Royal Crackers
+Fired on Mars
+Hoops
+Fish Police
+Capitol Critters
+Saturday Morning All Star Hits!|saturday morning all star hits
+Rex the Runt
+Axe Cop
+Major Lazer
+High School USA!|high school usa
+TripTank
+Legends of Chamberlain Heights
+Praise Petey
+Moonbeam City
+Chicago Party Aunt
+Neighbors from Hell
+Titan Maximum
+Chozen
+The Awesomes|awesomes
+Crossing Swords
+Demon Slayer
+Stroker & Hoop|stroker and hoop
+Good Vibes
+Minoriteam
+Bro'town|brotown|bro town
+Unsupervised
+Crash Canyon
+Golan the Insatiable
+Bromwell High
+Lil' Bush|lil bush
+Gary the Rat
+Tigtone
+Stone Quackers
+2DTV
+Where's Huddles?|wheres huddles
+Lucas Bros. Moving Co.|lucas bros moving co
+Hot Streets
+Crapston Villas
+Popetown
+Shorties Watchin' Shorties|shorties watchin shorties
+Kid Notorious
+Jeff & Some Aliens|jeff and some aliens
+Pond Life
+Full English
+Mother Up!|mother up
+Station Zero
+I Am Not an Animal
+Modern Toss
 """, """
 Friends
 Seinfeld

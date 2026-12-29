@@ -1335,3 +1335,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - pvrank: score/soundtrack/character pages excluded from strict and from the fallback when a bare-title page exists.
 - Hand-ranked-only so far (no public measure): d_notchoc, d_breakfast, d_sitdown.
 - NEXT: day 8 (d_2000ssongs [MULTI review by decade], d_hitters, d_namerica [animals wiki], d_snlmen [people; hints actor,comedian], d_cookout [things -> skip]), day 9 (d_snames name, d_pre80movies, d_nbabigs, d_cartoons, d_garage skip?), then 10+.
+
+## Build 253 shipped (29 Dec ~10:45am ET)
+- Done day 8 (3 Jan): d_2000ssongs d_hitters d_namerica d_snlmen(--hints actor,comedian). d_cookout skipped (things list, hand-ranked).
+- Animal lists: wiki with no hints, then fix generic names to the species page (Black bear=American_black_bear etc.).
+- NEXT: day 9 (d_snames name, d_pre80movies, d_nbabigs, d_cartoons, d_garage skip), day 10, 11, 12 ... through day 28; then today's day 3 after 30 Dec starts; then regular rounds.
