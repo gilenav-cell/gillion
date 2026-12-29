@@ -109,337 +109,337 @@ Radio
 
 _rare_turn('Name a person from the Bible', MIX, 'bibleperson', """
 Jesus|jesus christ|christ
-Moses
-Adam
-Eve
-Noah
-Mary (mother of Jesus)|mary|virgin mary
 David|king david
-Abraham
-Joseph
+Mary (mother of Jesus)|mary|virgin mary
 Paul|saint paul|apostle paul|saul of tarsus
-Peter|simon peter|saint peter
-John the Baptist
-Judas|judas iscariot
-Goliath
+Moses
+Abraham
 Solomon|king solomon
-Samson
-Jonah
-Cain
-Abel
-Daniel
+Judas|judas iscariot
+John the Baptist
 Mary Magdalene
-Isaac
-Jacob
-Job
-Matthew
-Mark
-Luke
-John|john the apostle
-Elijah
-Lazarus
+Abel
+Cain
+Noah
+Adam
+Samson
 Pontius Pilate|pilate
-Joshua
-Ruth
-Esther
-Delilah
-Sarah
-Isaiah
-Thomas|doubting thomas
+Jacob
+Goliath
 Herod|king herod
-Aaron
-Esau
-Rachel
-Rebekah|rebecca
-Leah
-Saul|king saul
-Samuel
-Jeremiah
-Ezekiel
-Methuselah
-Lot
+Elijah
+Matthew
+Isaac
 Gabriel|angel gabriel
-Bathsheba
-Jezebel
-Naomi
-Miriam
-Pharaoh
+Methuselah
+Eve
+Joshua
 Nebuchadnezzar
-Elisha
-Gideon
-Deborah
-Hannah
-Benjamin
-Judah
-Reuben
-Levi
+Esther
+Daniel
+Jonah
+Jezebel
+Saul|king saul
+Job
+Mark
+Isaiah
+Pharaoh
+Sarah
+Esau
+Bathsheba
+Ezekiel
 Ishmael
-Hagar
-Jonathan
-Absalom
-Nathan
-Zacchaeus
-Martha
-Barabbas
+Jeremiah
+Aaron
+Samuel
 Nicodemus
-Stephen
-Timothy
-Andrew
-James
-Philip
 Bartholomew
-Simon the Zealot|simon
-Thaddeus|jude|judas thaddaeus
-James the Less|james son of alphaeus
-Matthias
-Barnabas
-Silas
-Caiaphas
-Simeon
-Elizabeth
-Zechariah
-Joseph of Arimathea
 Enoch
+Delilah
+Rachel
+Lot
+Gideon
 Seth
-Shem
-Ham
-Japheth
-Caleb
-Rahab
-Boaz
-Jesse
-Eli
+Simon the Zealot|simon
+Absalom
+Hagar
+Joseph
+Ruth
+Melchizedek
+Joseph of Arimathea
+Judah
+Barabbas
+Caiaphas
+Deborah
+Miriam
+Leah
+Elisha
+Salome
 Hezekiah
+Ham
+Barnabas
 Josiah
-Ahab
-Nehemiah
+Shem
+Lydia
+Japheth
+Benjamin
+Herod Antipas
+Levi
+Lot's wife
+Darius
+Shadrach, Meshach and Abednego|shadrach|meshach|abednego
+John|john the apostle
 Ezra
+Ahab
+Stephen
+Rahab
+Zipporah
+Caleb
+Balaam
+Zacchaeus
+Herod Agrippa|agrippa
 Mordecai
+James the Less|james son of alphaeus
+Martha
+Jesse
+Dinah
+Elizabeth
+Andrew
+Reuben
+Hannah
+Nehemiah
+Rehoboam
+Zechariah
+Jethro
+Uriah
 Haman
 Hosea
-Amos
-Micah
-Malachi
-Shadrach, Meshach and Abednego|shadrach|meshach|abednego
-Balaam
-Melchizedek
-Dinah
-Tamar
-Uriah
-Titus
-Lot's wife
-Priscilla
-Lydia
-Cornelius
-Jairus
-Salome
-Potiphar
-Potiphar's wife
-Dan
-Naphtali
-Gad
-Asher
-Issachar
-Zebulun
-Laban
-Jethro
-Herod Agrippa|agrippa
-Herod Antipas
-Zipporah
-Abigail
-Michal
-Jephthah
-Philemon
-Ephraim
-Manasseh
-Balak
-Achan
-Barak
-Jael
-Sisera
-Obed
-Nabal
-Joab
-Abner
-Mephibosheth
-Adonijah
-Rehoboam
-Jeroboam
-Naboth
-Jehu
-Athaliah
-Joash
-Zedekiah
-Jehoshaphat
-Asa
-Uzziah
-Ahaz
-Belshazzar
-Darius
-Cyrus
-Xerxes|ahasuerus
-Vashti
-Zerubbabel
-Gomer
-Joel
-Obadiah
-Nahum
-Habakkuk
-Zephaniah
-Haggai
-Naaman
-Gehazi
-Anna
-Bartimaeus|blind bartimaeus
-Annas
-Simon of Cyrene
-Mary of Bethany
-Herodias
-Felix
-Festus
-Gamaliel
-Ananias|ananias and sapphira
-Sapphira
-Aquila
-Apollos
-Onesimus
-Tabitha|dorcas
-Eutychus
-Demas
-Epaphroditus
-Phoebe
-Junia
-Theophilus
-Rhoda
-Simon Magus|simon the sorcerer
-Elymas|bar-jesus
-Damaris
+Boaz
 Jason
-Crispus
-Sosthenes
-Gaius
-Diotrephes
-Demetrius
-Lois
-Eunice
-Linus
-Michael|archangel michael
-The Three Wise Men|magi|wise men|three kings|balthazar|melchior|caspar
-The shepherds|shepherds
+Manasseh
+Silas
+Tamar
+Jeroboam
+Eli
+Philip
 The Pharisees|pharisees
-The Centurion|centurion
-The woman at the well|samaritan woman
-The rich young ruler|rich young ruler
-The Thief on the Cross|penitent thief|dismas
-Malchus
-Cleopas
-Joanna
-Susanna
-Mary of Clopas
-Zebedee
-Jochebed
-Amram
-Shiphrah|puah
-Bezalel
-Korah
-Nadab|nadab and abihu
-Eleazar
-Phinehas
-Hur
-Og
-Eglon
-Ehud
-Othniel
-Shamgar
-Abimelech
-Jair
-Manoah
-Orpah
-Elimelech
-Elkanah
-Peninnah
-Hophni|hophni and phinehas
-Ichabod
-Kish
-Doeg
-Ahimelech
-Abiathar
-Zadok
-Ahithophel
-Hushai
-Shimei
-Amnon
-Barzillai
-Benaiah
-Asahel
-Abishai
-Uzzah
-Obed-Edom|obed edom
-Hiram|hiram of tyre
+Malachi
+The Three Wise Men|magi|wise men|three kings|balthazar|melchior|caspar
+Michal
+Potiphar's wife
+Naomi
+Lazarus
+Jael
+James
+Zedekiah
+Habakkuk
+Jehoshaphat
+Belshazzar
+Simon of Cyrene
+Ephraim
+Jephthah
 Queen of Sheba|sheba
-Abishag
-Ahijah
-Omri
-Zimri
-Baasha
-Jehoram|joram
-Ahaziah
-Jehoahaz
-Jehoiakim
-Jehoiachin|jeconiah
-Gedaliah
-Baruch
-Hilkiah
-Huldah
-Ebed-melech|ebed melech
-Sennacherib
-Tiglath-Pileser|tiglath pileser
-Shalmaneser
-Rabshakeh
-Necho|pharaoh necho
-Artaxerxes
-Sanballat
-Tobiah
-Eliphaz
-Bildad
-Zophar
-Elihu
-Lemuel|king lemuel
-Agur
+Abigail
+The Thief on the Cross|penitent thief|dismas
+Peter|simon peter|saint peter
+Gamaliel
+Simon Magus|simon the sorcerer
+Athaliah
+Rebekah|rebecca
+Thomas|doubting thomas
+Jehu
+Zerubbabel
+Herodias
+Michael|archangel michael
+Asher
+Potiphar
+Cornelius
+Mephibosheth
 Nimrod
+Laban
+Vashti
+Joab
+Jairus
+Uzziah
+Thaddeus|jude|judas thaddaeus
+Amos
+Zebulun
+Mary of Bethany
+Titus
+Joash
+Asa
+Luke
+Zephaniah
+Issachar
+Ahaz
+Artaxerxes
+Jochebed
+Barzillai
+Abner
+Nahum
+Junia
+Naphtali
+Annas
+Jonathan
+Sisera
+Matthias
+Sennacherib
+Dan
+Adonijah
+Og
+Susanna
+Gomer
+Nathan
+Achan
+Onesimus
+Gad
+Timothy
+The woman at the well|samaritan woman
+Micah
+Theophilus
+Simeon
+Crispus
+Obadiah
+Amram
+Mary of Clopas
+Phoebe
+Cyrus
+Philemon
+Obed
+Terah
+Priscilla
+Apollos
+Keturah
+Onan
+Naaman
+Demetrius
+Balak
+Naboth
+Barak
 Lamech
 Tubal-Cain|tubal cain
-Jubal
-Jabal
-Naamah
-Kenan
-Mahalalel
-Jared
-Eber
-Peleg
-Terah
-Nahor
-Haran
-Bilhah
-Zilpah
-Keturah
-Ephron
-Eliezer|eliezer of damascus
-Shechem
+Phinehas
+Jehoiachin|jeconiah
+Zebedee
 Hamor
-Onan
-Perez
-Zerah
+Zadok
+Korah
+Malchus
+Sapphira
+Ananias|ananias and sapphira
+Tiglath-Pileser|tiglath pileser
+Bezalel
+Hiram|hiram of tyre
+Haggai
+Jehoiakim
+Nabal
+Joel
+Anna
+Shechem
+Sosthenes
+Omri
+Joanna
+Necho|pharaoh necho
+Tabitha|dorcas
+Ahithophel
+Orpah
+Bilhah
+The rich young ruler|rich young ruler
+Gaius
+Jared
+Eglon
+Shamgar
+Abishag
+Felix
+Abimelech
+Amnon
+Epaphroditus
+Elymas|bar-jesus
+Festus
+Eleazar
+Gehazi
+Cleopas
 Asenath
+Ichabod
+Ehud
+Tobiah
+Hur
+Othniel
+Xerxes|ahasuerus
+Huldah
+Jehoram|joram
+Shiphrah|puah
+Eutychus
+Eliezer|eliezer of damascus
+Kenan
+Bartimaeus|blind bartimaeus
+Demas
+Linus
+Eber
+Mahalalel
+Aquila
+Damaris
+Shalmaneser
+Zimri
 Gershom
-Nun
-Jannes and Jambres|jannes
-Zelophehad|daughters of zelophehad
+Diotrephes
+Elkanah
+Eunice
+The Centurion|centurion
+Jehoahaz
+The shepherds|shepherds
+Lemuel|king lemuel
+Rhoda
+Haran
+Uzzah
+Lois
+Elihu
+Benaiah
+Manoah
+Baruch
+Hophni|hophni and phinehas
+Baasha
+Elimelech
+Ahaziah
+Kish
+Nahor
+Nadab|nadab and abihu
 Adoni-bezek
-Jabin
-Lappidoth
-Purah
+Perez
 Jotham
+Abishai
+Ahimelech
+Jair
+Peleg
+Abiathar
+Obed-Edom|obed edom
+Ebed-melech|ebed melech
+Peninnah
+Zilpah
+Gedaliah
+Asahel
+Jabal
+Bildad
+Shimei
+Hushai
+Doeg
+Jannes and Jambres|jannes
+Hilkiah
+Ahijah
+Eliphaz
+Nun
+Zerah
+Zophar
+Zelophehad|daughters of zelophehad
+Rabshakeh
+Purah
+Agur
+Sanballat
+Jubal
+Naamah
+Lappidoth
+Ephron
+Jabin
 """, """
 God
 Satan|the devil|lucifer
