@@ -1397,3 +1397,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 19 (14 Jan): d_lnames(name) d_rapsongs d_80stv(--prefer-exact, then put back the ones whose bare page is not the show). Also d_rnames, d_tnames (days 20, 21). Skipped d_tools, d_cfoods.
 - pvrank --prefer-exact: takes the bare-title page when its title == answer. DANGER: the bare page may be a different thing (Werewolf, Remote control) - read the full list of what switched (run once without the flag to see AMBIG).
 - NEXT: day 20 (d_bookmovies, d_sanimals, d_90snotsitcom; skip d_pfoods), day 21 (d_psxbox, d_newhorror; skip d_houseparts, d_wheels), day 22 (d_enames, d_2020ssongs, d_canmex cities, d_uslandmarks; skip d_fried), 23...
+
+## Build 267 shipped (29 Dec ~2:45pm ET)
+- Done day 20 (15 Jan): d_bookmovies d_sanimals d_90snotsitcom(--prefer-exact + put-backs) (+ d_rnames earlier). Skipped d_pfoods.
+- NEXT: day 21 (d_psxbox [video game hints auto], d_newhorror; skip d_houseparts, d_wheels), day 22 (d_enames, d_2020ssongs, d_canmex --hints city, d_uslandmarks no hints; skip d_fried), day 23 (d_gnames, d_michaels people no hints?, d_canimals; skip d_sfoods, d_classroom), 24...

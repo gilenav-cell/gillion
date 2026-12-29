@@ -28997,237 +28997,237 @@ Stan
 """)
 
 _rare_turn('Name a video game for PlayStation or Xbox', POP, 'd_psxbox', """
-Halo
-Call of Duty|cod|modern warfare|black ops|warzone
+Roblox
 Grand Theft Auto|gta|gta v|gta 5|grand theft auto v
-Fortnite
+Call of Duty|cod|modern warfare|black ops|warzone
 Minecraft
-God of War
-The Last of Us|last of us
-Madden|madden nfl
-FIFA|ea fc|ea sports fc
-NBA 2K|2k
-Spider-Man|marvel's spider-man|spiderman
-Red Dead Redemption|red dead redemption 2|red dead
-Uncharted
-Gears of War|gears
-Forza|forza horizon|forza motorsport
-Gran Turismo
-Final Fantasy|final fantasy vii|final fantasy 7
-Elden Ring
-The Elder Scrolls V: Skyrim|skyrim|elder scrolls
-Fallout|fallout 4|fallout 3
-Assassin's Creed|assassins creed
 Resident Evil
-Metal Gear Solid|metal gear
-Crash Bandicoot|crash
-Spyro the Dragon|spyro
-Ratchet & Clank|ratchet and clank
-Jak and Daxter
-Sly Cooper
-Kingdom Hearts
-Tomb Raider
-Tekken
-Mortal Kombat
-Street Fighter
-Destiny|destiny 2
-Overwatch
-Apex Legends|apex
-Rocket League
-Battlefield
-Mass Effect
-BioShock|bioshock
-Borderlands
-Dark Souls
-Bloodborne
-Sekiro
-Horizon Zero Dawn|horizon
-Ghost of Tsushima
-Fable
-Sea of Thieves
+The Walking Dead|telltale's the walking dead
+Assassin's Creed|assassins creed
+Fallout|fallout 4|fallout 3
+Clair Obscur: Expedition 33|expedition 33|clair obscur
 Cyberpunk 2077|cyberpunk
-The Witcher 3|witcher 3|the witcher
-Hogwarts Legacy
+Mortal Kombat
+Elden Ring
+Red Dead Redemption|red dead redemption 2|red dead
 Baldur's Gate 3|baldurs gate 3|baldurs gate
-Diablo
-Doom
-Wolfenstein
-Far Cry
-Watch Dogs
-Rainbow Six Siege|rainbow six
-Splinter Cell
-Ghost Recon
-Hitman
-Tony Hawk's Pro Skater|tony hawk pro skater|tony hawk
-Guitar Hero
-Rock Band
 Need for Speed
-Burnout
+Fortnite
+The Witcher 3|witcher 3|the witcher
+The Elder Scrolls V: Skyrim|skyrim|elder scrolls
+Until Dawn
+Ghost of Yotei|ghost of yōtei
+Death Stranding
+Ghost of Tsushima
+Persona 5|persona
+Genshin Impact
+Yakuza|like a dragon
+Detroit: Become Human|detroit become human
+Black Myth: Wukong|black myth wukong
+Ratchet & Clank|ratchet and clank
+Hollow Knight
+Uncharted
+Control
+Wolfenstein
+God of War Ragnarok|ragnarok
+Batman: Arkham Asylum|batman arkham|arkham city|arkham knight|arkham asylum
+The Last of Us|last of us
+Doom
+Half-Life|half life
+Bloodborne
+PUBG|playerunknown's battlegrounds
+Stardew Valley
+Hogwarts Legacy
+L.A. Noire|la noire
+Crash Bandicoot|crash
+God of War
+It Takes Two
+Bully
+Metal Gear Solid|metal gear
+Spider-Man|marvel's spider-man|spiderman
+Alan Wake 2
+Indiana Jones and the Great Circle|indiana jones
 Twisted Metal
-LittleBigPlanet|little big planet
+Horizon Zero Dawn|horizon
+Starfield
+Nier: Automata|nier automata|nier
+Tekken
+Alan Wake
+Marvel Rivals
+Battlefield
+Sleeping Dogs
+Stellar Blade
+Silent Hill
+Far Cry
+Fable
 Astro Bot
 Shadow of the Colossus
-Journey
-Persona 5|persona
-Yakuza|like a dragon
-Devil May Cry
-Silent Hill
-Dead Space
-Left 4 Dead
-Portal|portal 2
-Half-Life|half life
-Batman: Arkham Asylum|batman arkham|arkham city|arkham knight|arkham asylum
-Injustice
-Star Wars Battlefront|battlefront
-Star Wars Jedi: Fallen Order|jedi fallen order|jedi survivor
-Knights of the Old Republic|kotor
-Lego Star Wars
-Dragon Age
-Dishonored
-Starfield
-Psychonauts
-Cuphead
-Hollow Knight
-Hades
-Stardew Valley
-Among Us
-Fall Guys
-Roblox
-PUBG|playerunknown's battlegrounds
-Helldivers 2|helldivers
-Death Stranding
-Returnal
-Demon's Souls|demons souls
-Control
-Alan Wake
-Max Payne
-L.A. Noire|la noire
-Bully
-Saints Row
-Mafia
-Sleeping Dogs
-Just Cause
-Dying Light
-Dead Rising
-Dead Island
-Crysis
-Killzone
-Resistance|resistance fall of man
-Infamous|inFAMOUS
-Days Gone
-Until Dawn
-Heavy Rain
-Detroit: Become Human|detroit become human
-It Takes Two
-A Way Out
-Overcooked
-Castle Crashers
-Plants vs. Zombies|plants vs zombies
-Skylanders
-Disney Infinity
-NHL|nhl 25
-MLB The Show|the show
-UFC|ea sports ufc
-WWE 2K|wwe
-Skate
-SSX|ssx tricky
-PGA Tour|tiger woods pga tour
-Fight Night
-College Football 25|ncaa football|college football
-The Sims|sims
+FIFA|ea fc|ea sports fc
+Splinter Cell
+Sekiro
 Monster Hunter
-Nier: Automata|nier automata|nier
-Black Myth: Wukong|black myth wukong
-Stellar Blade
-Clair Obscur: Expedition 33|expedition 33|clair obscur
-Marvel Rivals
-Genshin Impact
-Warframe
-The Division|division
-Titanfall
-Sunset Overdrive
-Crackdown
-Halo Wars
-Ori and the Blind Forest|ori
-State of Decay
-Viva Pinata|viva piñata
-Jet Set Radio
-Ninja Gaiden
-Dead or Alive
-Soulcalibur|soul calibur
-PaRappa the Rapper|parappa the rapper
-Ape Escape
-Medal of Honor
-SOCOM|socom
-Syphon Filter
-Wipeout
-Driver
-Legacy of Kain|soul reaver
-Oddworld|oddworld abe's oddysee
-Tenchu
+Halo
 Onimusha
-Okami
-Katamari Damacy|katamari
-Dragon Quest
-Chrono Cross
+Hades
+Helldivers 2|helldivers
+Days Gone
+Star Wars Jedi: Fallen Order|jedi fallen order|jedi survivor
+Life Is Strange
+Heavy Rain
+Gran Turismo
+Mafia
+Street Fighter
+Medal of Honor
+Tomb Raider
+Portal|portal 2
+Cuphead
+Final Fantasy|final fantasy vii|final fantasy 7
 Ace Combat
+Celeste
+Spyro the Dragon|spyro
+Rainbow Six Siege|rainbow six
+Max Payne
+Dishonored
+Lies of P
+What Remains of Edith Finch|edith finch
+Guitar Hero
+Madden|madden nfl
+Kingdom Hearts
+Dark Souls
+Forza|forza horizon|forza motorsport
+Among Us
+Jak and Daxter
 Armored Core
-Ghost of Yotei|ghost of yōtei
-Tetris Effect
-Thief
+Ghost Recon
+Borderlands
+Diablo IV|diablo 4
 Deus Ex
 Prey
-Outer Worlds|the outer worlds
-Avowed
-Indiana Jones and the Great Circle|indiana jones
-Hi-Fi Rush|hi fi rush
-Alan Wake 2
-Lies of P
-Remnant
-Dead Cells
-Celeste
-Inside
-Limbo
+Warframe
+Okami
 Firewatch
-What Remains of Edith Finch|edith finch
-The Walking Dead|telltale's the walking dead
-Life Is Strange
-God of War Ragnarok|ragnarok
-Sackboy|sackboy a big adventure
-Knack
-The Order: 1886|the order 1886
-Gravity Rush
-Tearaway
-MediEvil|medievil
-Jumping Flash
-Tomba
-Vagrant Story
+Rocket League
+Inside
+Infamous|inFAMOUS
 Parasite Eve
-Dino Crisis
-Cool Boarders
-Hot Shots Golf|everybody's golf
-Crash Team Racing|ctr
-ModNation Racers
-MotorStorm
-Driveclub
-Project Gotham Racing|pgr
-Blinx
-Perfect Dark Zero|perfect dark
-Kameo
+Sly Cooper
+A Way Out
+BioShock|bioshock
+Diablo
+Quantum Break
+Dragon Age
+Destiny|destiny 2
+Dying Light
+Outer Worlds|the outer worlds
+Gears of War|gears
+Palworld
+Left 4 Dead
+Apex Legends|apex
+South of Midnight
+NBA 2K|2k
+PaRappa the Rapper|parappa the rapper
+Legacy of Kain|soul reaver
+Vampire Survivors
+Jet Set Radio
+Dragon Quest
+Devil May Cry
+Skylanders
+Dead Cells
+Katamari Damacy|katamari
+The Division|division
+Saints Row
+Dead Space
+Hitman
+Overwatch
+The Sims|sims
+Watch Dogs
+Mass Effect
+Plants vs. Zombies|plants vs zombies
+Hellblade|senua's sacrifice|hellblade senuas sacrifice
+Journey
+Returnal
+Sea of Thieves
+Pentiment
+Ori and the Blind Forest|ori
+Limbo
+Avowed
+Dead Island
+Tony Hawk's Pro Skater|tony hawk pro skater|tony hawk
+Grounded
+Chrono Cross
+Burnout
+Crysis
+Psychonauts
+Hi-Fi Rush|hi fi rush
+Ninja Gaiden
+Fall Guys
+Dead Rising
 Lost Odyssey
 Blue Dragon
-Too Human
+Demon's Souls|demons souls
+Driver
+Gravity Rush
+Lego Star Wars
+Dino Crisis
+Vagrant Story
+Wipeout
+WWE 2K|wwe
+The Order: 1886|the order 1886
 Ryse: Son of Rome|ryse
-Quantum Break
-ReCore|recore
-Grounded
-Pentiment
-Hellblade|senua's sacrifice|hellblade senuas sacrifice
+Thief
+Just Cause
 Redfall
-South of Midnight
-Palworld
-Vampire Survivors
-Diablo IV|diablo 4
+MLB The Show|the show
+Tenchu
+Crash Team Racing|ctr
+Overcooked
+Oddworld|oddworld abe's oddysee
+LittleBigPlanet|little big planet
+NHL|nhl 25
+Soulcalibur|soul calibur
+Resistance|resistance fall of man
+Sunset Overdrive
+Castle Crashers
+Rock Band
+Viva Pinata|viva piñata
+Ape Escape
+Syphon Filter
+Skate
+Halo Wars
+Killzone
+Blinx
+Crackdown
+Driveclub
+SOCOM|socom
+Perfect Dark Zero|perfect dark
+Dead or Alive
+UFC|ea sports ufc
+Titanfall
+Star Wars Battlefront|battlefront
+Kameo
+Too Human
+PGA Tour|tiger woods pga tour
+Tetris Effect
+Knack
+Disney Infinity
+MediEvil|medievil
+College Football 25|ncaa football|college football
+Tomba
+Hot Shots Golf|everybody's golf
+SSX|ssx tricky
+State of Decay
+Fight Night
+Jumping Flash
+MotorStorm
+Project Gotham Racing|pgr
+ModNation Racers
+Sackboy|sackboy a big adventure
+ReCore|recore
+Tearaway
+Injustice
+Cool Boarders
+Remnant
+Knights of the Old Republic|kotor
 """, """
 Super Mario Bros.|mario|super mario
 The Legend of Zelda|zelda
@@ -29704,281 +29704,281 @@ Ship|cruise ship
 """)
 
 _rare_turn('Name a horror movie that came out in 2000 or later', POP, 'd_newhorror', """
-Saw
-The Ring|ring
-Get Out
-It
-A Quiet Place|quiet place
-The Conjuring|conjuring
-Insidious
-Paranormal Activity
-Hereditary
-Midsommar
-Us
-Nope
-Smile
-M3GAN|megan
-The Babadook|babadook
-It Follows
-The Witch|witch|the vvitch
-Sinister
-Annabelle
-The Nun|nun
-The Grudge|grudge
-Final Destination
-28 Days Later
-28 Weeks Later
-Dawn of the Dead
-Shaun of the Dead
-Zombieland
-World War Z
-Train to Busan
-I Am Legend
-The Descent|descent
-Hostel
-The Hills Have Eyes|hills have eyes
-Freddy vs. Jason|freddy vs jason
-Jeepers Creepers
-The Others|others
-Signs
-The Village|village
-The Cabin in the Woods|cabin in the woods
-Drag Me to Hell
-The Strangers|strangers
-The Purge|purge
-You're Next|youre next
-Don't Breathe|dont breathe
-Lights Out
-The Invisible Man|invisible man
-Barbarian
-Talk to Me
-Longlegs
-Terrifier
-Terrifier 2
-Terrifier 3
-Pearl
-X
-Scream 4
-Scream VI|scream 6
-Happy Death Day
-Truth or Dare
-Ouija
-The Boy|boy
-Orphan
-Mama
-The Possession|possession
-Evil Dead Rise
-The Mist|mist
-1408
-Cloverfield
-REC|[rec]
-Let the Right One In
-The Orphanage|orphanage
-Crimson Peak
-The Shallows|shallows
-47 Meters Down
-Crawl
-Piranha 3D
-Jennifer's Body|jennifers body
-Ready or Not
-The Menu|menu
-Bodies Bodies Bodies
-Fresh
-Malignant
-The Black Phone|black phone
+Resident Evil
 Sinners
 Weapons
-The Substance|substance
-Abigail
-Late Night with the Devil
-Heretic
-Bring Her Back
-Together
-Final Destination Bloodlines|final destination: bloodlines
+The Long Walk|long walk
+Hereditary
 28 Years Later
-The Monkey|monkey
+Heretic
+Barbarian
+Good Boy
+Evil Dead Rise
+Ready or Not
+The Menu|menu
+Midsommar
+Get Out
+X
+The Substance|substance
+The Lighthouse|lighthouse
+It
+Alien: Romulus|alien romulus
+28 Days Later
+The Witch|witch|the vvitch
+Jennifer's Body|jennifers body
+A Quiet Place|quiet place
+Nope
+The Conjuring|conjuring
 Companion
+Longlegs
+The Conjuring: Last Rites|conjuring last rites
+Insidious
+Final Destination Bloodlines|final destination: bloodlines
 Five Nights at Freddy's|five nights at freddys|fnaf
+I Am Legend
+Speak No Evil
+It Follows
+Old
+Until Dawn
+Split
+Smile 2
+Pearl
+Abigail
+Us
+Bring Her Back
+MaXXXine|maxxxine
+Sinister
+1408
+Talk to Me
+Train to Busan
+The Mist|mist
+The Visit|visit
+The Others|others
+The Ring|ring
 Thanksgiving
-The Nun II|the nun 2
-Saw X|saw 10
-Halloween Kills
-Halloween Ends
+Smile
+Together
+Don't Breathe|dont breathe
+The Monkey|monkey
+Saw
+Eden Lake
+Him
+Cloverfield
+World War Z
 Doctor Sleep
-It Chapter Two|it chapter 2
-Annabelle: Creation|annabelle creation
-The Conjuring 2|conjuring 2
-The Curse of La Llorona|la llorona
+Knock at the Cabin
 The Ritual|ritual
+Jeepers Creepers
+28 Weeks Later
+Paranormal Activity
+It Chapter Two|it chapter 2
+Scream VI|scream 6
+Terrifier
+The Watchers|watchers
 Bird Box
-Hush
+Martyrs
+The Descent|descent
+The Cabin in the Woods|cabin in the woods
+The Wailing|wailing
+The Invisible Man|invisible man
+Signs
+Silent Hill
+The Black Phone|black phone
+The Village|village
+The Empty Man|empty man
+Skinamarink
+Shaun of the Dead
+Terrifier 3
+Keeper
+Late Night with the Devil
+Splice
+The Nun|nun
+Insidious: The Red Door|insidious the red door
+Dawn of the Dead
+The Babadook|babadook
+Ghost Ship
+Mama
+Final Destination
+Drag Me to Hell
+Crimson Peak
+Oddity
+Saw X|saw 10
+Black Phone 2|the black phone 2
+Annabelle
+Beau Is Afraid
+Insidious: Chapter 2|insidious 2|insidious chapter 2
+Hostel
+Creep
+M3GAN|megan
+The Autopsy of Jane Doe|autopsy of jane doe
+The Conjuring 2|conjuring 2
+Army of the Dead
+Immaculate
+As Above, So Below|as above so below
+Fresh
+Wolf Man
+Orphan
+Suspiria
 Gerald's Game|geralds game
 Oculus
-Before I Wake
-The Autopsy of Jane Doe|autopsy of jane doe
-The Babysitter|babysitter
-Creep
-Unfriended
-As Above, So Below|as above so below
-The Visit|visit
-Split
-Old
-Knock at the Cabin
-The Lighthouse|lighthouse
-Saint Maud
-Relic
-His House
-Host
-The Empty Man|empty man
-Antlers
-Men
-Infinity Pool
-Beau Is Afraid
-Skinamarink
 When Evil Lurks
-Oddity
-In a Violent Nature
-Cuckoo
-MaXXXine|maxxxine
-Speak No Evil
-Smile 2
-Alien: Romulus|alien romulus
-Wolf Man
-Presence
-Black Phone 2|the black phone 2
-The Conjuring: Last Rites|conjuring last rites
-Thirteen Ghosts|13 ghosts|thir13en ghosts
-Ghost Ship
-House of Wax
-The Amityville Horror|amityville horror
-When a Stranger Calls
-Prom Night
-My Bloody Valentine 3D|my bloody valentine
-Sorority Row
-The Unborn|unborn
-The Haunting in Connecticut|haunting in connecticut
-The Last Exorcism|last exorcism
-The Devil Inside|devil inside
-Devil
-The Rite|rite
-Deliver Us from Evil
-The Exorcism of Emily Rose|exorcism of emily rose
-Silent Hill
-Resident Evil
-Slither
-Trick 'r Treat|trick r treat
-Tucker & Dale vs. Evil|tucker and dale vs evil
-Krampus
-Mandy
-Color Out of Space
-Wrong Turn
-Cabin Fever
-High Tension
-Martyrs
 Wolf Creek
-Saw II|saw 2
-Saw III|saw 3
-Jigsaw
-Spiral
-Insidious: Chapter 2|insidious 2|insidious chapter 2
-Insidious: The Red Door|insidious the red door
-Sinister 2
-Annabelle Comes Home
-The First Purge|first purge
-The Purge: Anarchy|purge anarchy
-The Purge: Election Year|purge election year
-Paranormal Activity 2
-Paranormal Activity 3
-Scary Stories to Tell in the Dark
-Warm Bodies
-The Dead Don't Die|the dead dont die
-Army of the Dead
-Overlord
-The Crazies|crazies
-Quarantine
-Carriers
-The Bay|bay
-Chernobyl Diaries
-Grave Encounters
-The Taking of Deborah Logan|taking of deborah logan
-V/H/S|vhs
-Lake Mungo
-Blair Witch
-Book of Shadows: Blair Witch 2|blair witch 2
-The Collector|collector
-The Loved Ones|loved ones
-Eden Lake
-The Ruins|ruins
-Vacancy
-P2
-Joy Ride
-Identity
-Gothika
-Dark Water
-The Skeleton Key|skeleton key
-White Noise
-The Messengers|messengers
-The Eye|eye
-Shutter
-One Missed Call
-Pulse
-Mirrors
-The Uninvited|uninvited
-Case 39
-Splice
-Daybreakers
-30 Days of Night
-Let Me In
-Fright Night
-The Wolfman|wolfman
-Thirst
-Stake Land
-Byzantium
-Raw
-Titane
-Possessor
-Censor
-The Night House|night house
-The Dark and the Wicked|dark and the wicked
-The Wailing|wailing
-A Tale of Two Sisters|tale of two sisters
-Ju-On: The Grudge|ju-on|ju on
-I Saw the Devil
-Goodnight Mommy
-Climax
-Suspiria
 The Platform|platform
-Veronica|verónica
-Terrified
-Tigers Are Not Afraid
-Impetigore
-Incantation
-The Medium|medium
-The First Omen|first omen
-Immaculate
-Imaginary
-Night Swim
-Tarot
-The Watchers|watchers
-Arcadian
-Azrael
-Never Let Go
-Salem's Lot|salems lot
-The Deliverance|deliverance
-Apartment 7A
-Hold Your Breath
-Don't Move|dont move
-Y2K
-Werewolves
-Heart Eyes
-Until Dawn
-The Woman in the Yard|woman in the yard
-Clown in a Cornfield
 M3GAN 2.0|megan 2.0|m3gan 2
-Good Boy
-Him
-The Long Walk|long walk
-Keeper
+The Skeleton Key|skeleton key
+Incantation
+Arcadian
+Zombieland
+The Nun II|the nun 2
+Terrifier 2
+Scream 4
+Slither
+I Saw the Devil
+The Strangers|strangers
+Malignant
+Lake Mungo
+The Hills Have Eyes|hills have eyes
+Halloween Ends
+The Woman in the Yard|woman in the yard
+Don't Move|dont move
+House of Wax
+The Curse of La Llorona|la llorona
+Freddy vs. Jason|freddy vs jason
+Identity
+Heart Eyes
+Bodies Bodies Bodies
+Wrong Turn
+The Deliverance|deliverance
+Happy Death Day
+The Purge|purge
+Salem's Lot|salems lot
+Men
+Gothika
+Lights Out
+Sinister 2
+Thirteen Ghosts|13 ghosts|thir13en ghosts
+REC|[rec]
+Joy Ride
+Hush
+Truth or Dare
+The Babysitter|babysitter
+Scary Stories to Tell in the Dark
+Annabelle: Creation|annabelle creation
+Infinity Pool
+Pulse
+30 Days of Night
+Shutter
+Titane
+V/H/S|vhs
+Terrified
+The First Omen|first omen
+Presence
+Climax
+Warm Bodies
+Cuckoo
+The Night House|night house
+Spiral
+The Taking of Deborah Logan|taking of deborah logan
+Mandy
+Jigsaw
+Trick 'r Treat|trick r treat
+The Exorcism of Emily Rose|exorcism of emily rose
+Azrael
+Halloween Kills
+The Dead Don't Die|the dead dont die
+Blair Witch
+Let the Right One In
+The Wolfman|wolfman
+You're Next|youre next
+Saw II|saw 2
+A Tale of Two Sisters|tale of two sisters
+Never Let Go
+Let Me In
+Piranha 3D
+Annabelle Comes Home
+The Ruins|ruins
+Host
+Clown in a Cornfield
+Overlord
+Color Out of Space
+Daybreakers
+Tucker & Dale vs. Evil|tucker and dale vs evil
+The Medium|medium
+Cabin Fever
+Vacancy
+Saw III|saw 3
+Y2K
+The First Purge|first purge
+The Boy|boy
+Paranormal Activity 2
+The Dark and the Wicked|dark and the wicked
+Dark Water
+The Amityville Horror|amityville horror
+Night Swim
+Ju-On: The Grudge|ju-on|ju on
+The Grudge|grudge
+The Purge: Election Year|purge election year
+White Noise
+Ouija
+Crawl
+The Purge: Anarchy|purge anarchy
+The Crazies|crazies
+Antlers
+Saint Maud
+Case 39
+Unfriended
+Raw
+The Uninvited|uninvited
+Veronica|verónica
+Apartment 7A
+Devil
+Fright Night
+The Orphanage|orphanage
+Quarantine
+47 Meters Down
+Goodnight Mommy
+The Bay|bay
+Paranormal Activity 3
+In a Violent Nature
+The Shallows|shallows
+Deliver Us from Evil
+The Rite|rite
+His House
+Imaginary
+Book of Shadows: Blair Witch 2|blair witch 2
+Possessor
+Byzantium
+Tarot
+Before I Wake
+The Messengers|messengers
+The Collector|collector
+The Haunting in Connecticut|haunting in connecticut
+When a Stranger Calls
+Mirrors
+High Tension
+Carriers
+Grave Encounters
+Thirst
+My Bloody Valentine 3D|my bloody valentine
+Prom Night
+One Missed Call
+Krampus
+The Loved Ones|loved ones
+The Possession|possession
+The Unborn|unborn
+The Eye|eye
+Relic
+Sorority Row
+Werewolves
+The Devil Inside|devil inside
+Chernobyl Diaries
+Censor
+Impetigore
+The Last Exorcism|last exorcism
+P2
+Hold Your Breath
+Stake Land
+Tigers Are Not Afraid
 """, """
 The Exorcist|exorcist
 The Shining|shining
@@ -30019,164 +30019,164 @@ Goosebumps
 
 # ---- Day 22 ----
 _rare_turn('Name a first name that starts with the letter E (boy or girl)', MIX, 'd_enames', """
-Emily
-Emma
-Ethan
+Elizabeth
 Eric|erik|erick
+Emily
 Edward|ed|eddie|eddy
-Ella
-Evan
-Eli|elijah|elias
-Ellie
-Eva|eve
 Evelyn
-Eleanor|elinor
-Elena
-Erin
-Erica|erika
-Ernest|ernie
-Earl
-Edgar
+Emma
+Evan
 Edwin
-Elliot|elliott|eliot
-Elmer
-Elvis
-Emmanuel|emanuel
-Emmett
-Enrique
-Enzo
-Esteban
-Ezra
-Easton
-Eamon
-Edison
-Edmund
+Eva|eve
+Erin
+Edgar
+Esther
 Eduardo
+Ethan
+Elena
+Eli|elijah|elias
+Enrique
+Ellen
+Everett
+Eleanor|elinor
+Erica|erika
+Elaine
+Eugene
+Emmanuel|emanuel
+Ella
+Ernest|ernie
+Ernesto
+Elliot|elliott|eliot
+Eileen
+Elisa|elise|elyse
+Emilio
+Edith|edie
+Earl
+Esmeralda
+Elisabeth
+Esteban
+Emmett
+Ezra
+Ellis
+Eliza
+Ezekiel
+Ellie
+Eden
 Efrain
+Elmer
+Eliana
+Earnest
+Elsie
+Edmund
+Ebony
+Elaina
+Easton
+Edna
+Elsa
+Emilia
+Ericka
+Elvis
+Emerson
+Emiliano
+Eloise
+Ezequiel
+Evangeline
+Emery
+Edmond
+Elton
+Ethel
+Enzo
+Elbert
+Elissa
+Elle
+Eugenia|eugenie
+Eunice
+Elvin
+Estella
+Everly|everleigh
+Ernestine
+Ember
+Estrella
+Elisha
+Erwin
+Eldon
+Evie
+Emil
+Emory
+Errol
+Esperanza
+Erma
+Elvira
+Edwina
+Emmy|emmie
+Estelle
+Esme|esmé
+Elwood
+Etta
+Elva
+Edison
+Essence
+Elora
+Enoch
+Eula
+Elroy
+Elodie
+Emerald
+Estefania
+Effie
+Ensley
+Elio
+Emmeline
+Elin
+Emile
+Elmo
+Evander
+Elma
+Emmaline
+Ellison
+Ephraim
+Evonne
+Echo
+Elowen
+Eleanora
+Eldridge
+Evelina
+Evita
+Enid
+Emi
+Elgin
+Elon
+Erasmo
+Emani
+Ellery
+Eamon
 Egon
 Einar
-Eldon
-Elgin
-Ellis
-Ellison
-Elon
-Elroy
-Elton
-Elwood
-Emerson
-Emery
-Emil
-Emiliano
-Emilio
-Emory
 Ennis
-Enoch
-Ephraim
 Erasmus
-Ernesto
-Errol
-Erwin
 Esau
 Etienne
 Euclid
-Evander
-Everett
 Ewan|euan
-Ezequiel
-Eden
-Edith|edie
-Edna
-Eileen
-Elaine
-Elisa|elise|elyse
-Eliza
-Elizabeth
-Ellen
-Elle
-Eloise
-Elsa
-Elsie
-Elvira
-Ember
-Emerald
-Emilia
-Emmy|emmie
-Enid
-Erma
-Esme|esmé
-Esmeralda
-Esperanza
-Essence
-Estelle
-Esther
-Ethel
-Eugene
-Etta
-Eugenia|eugenie
-Eunice
-Ezekiel
-Earnest
-Evangeline
-Everly|everleigh
-Evie
-Evita
-Ebony
-Echo
-Edmond
-Edwina
-Effie
 Egbert
 Eilish
-Elaina
 Elan
 Eleni
-Eliana
-Elin
-Elodie
-Elora
-Elowen
 Elspeth
-Emani
 Emeline
-Emi
 Emiko
-Emmaline
-Ensley
 Eowyn
 Eris
-Estefania
-Estrella
 Eulalia
 Evanna
-Evelina
 Ever
-Evonne
 Eydie
-Elbert
-Eldridge
-Eleanora
-Elio
-Elisabeth
-Elisha
-Elissa
 Elke
-Ellery
-Elma
-Elmo
 Eloisa
-Elva
-Elvin
-Emile
 Emmanuelle
-Emmeline
 Ena
-Erasmo
-Ericka
-Ernestine
-Estella
 Ettore
 Eudora
-Eula
 Eustace
 Evert
 Ewing
@@ -31327,124 +31327,128 @@ Acropolis
 # ---- Day 23 ----
 _rare_turn('Name a first name that starts with the letter G (boy or girl)', MIX, 'd_gnames', """
 George
-Grace|gracie
 Gabriel|gabe
-Gary
-Greg|gregory|gregg
-Gina
-Gabriella|gabriela|gabby|gabrielle
+Grace|gracie
 Grant
-Gavin
-Gerald|gerry
+Gary
+Garrett
 Gloria
-Gwen|gwendolyn
-Gianna
-Giovanni|gio
-Graham
-Grayson|greyson
-Gordon
-Glenn|glen
-Gilbert|gil
-Geoffrey|geoff
-Gail|gayle
+Gerald|gerry
+Gavin
 Georgia
-Geraldine
-Gertrude
-Ginger
-Giselle|gisele
-Gladys
-Glenda
-Greta|gretchen
-Gemma
+Gina
+Glenn|glen
+Guadalupe
 Genevieve
-Georgina
+Graham
+Gilbert|gil
+Gustavo
+Giovanni|gio
+Geoffrey|geoff
+Gordon
+Guillermo
+Grady
+Gabriella|gabriela|gabby|gabrielle
+Guy
+Gilberto
+Gene
+Greg|gregory|gregg
+Genesis
+Gerard|gerardo
+Gianna
+Grayson|greyson
+Griffin
+Ginger
+Gail|gayle
+Garry
+Giselle|gisele
+Gage
+Glenda
+Gladys
+Greta|gretchen
+Gwen|gwendolyn
+Geraldine
+Gael
+Geneva
+Galen
+Gunnar|gunner
+Garret
+Gideon
 Gia
-Gigi
+Garland
+Gino
+Gianni
+Graciela
+Gemma
+Garth
+Gena
+Gale
+Georgina
+Gayla
 Gillian
+Grover
+Gus
+Glenna
+Gonzalo
+Georgette
+German
+Geri
+Giuliana
+Gertrude
+Giovanna
+Griselda
+Galilea
+Giancarlo
+Garrison
+Gilda
 Ginny
 Goldie
-Griffin
-Guy
-Garrett
-Gene
-Gus
-Gage
-Galen
-Gareth
-Garfield
-Garth
-Gaston
-Gerard|gerardo
-German
-Gideon
-Gale
-Garland
-Garry
-Gino
 Giuseppe
-Godfrey
-Gonzalo
-Grady
-Granger
-Gray|grey
-Gunnar|gunner
-Gunther
-Guillermo
-Gustav
+Gannon
+Gigi
+Germaine
+Gatlin
+Giada
+Glynis
+Gibson
+Gian
+Garfield
+Georgiana
+Guinevere
 Gwyneth
+Geovanni
+Giles
+Georgie
+Granger
+Gianluca
+Graeme
+Gareth
+Gaston
+Godfrey
+Gray|grey
+Gunther
+Gustav
 Gaia
 Gala
-Galilea
 Garnet
-Gayla
-Gena
-Geneva
-Genesis
-Georgette
-Georgiana
-Geri
-Germaine
 Ghislaine
-Gilda
-Giada
-Giuliana
 Glory
 Golda
-Graciela
 Greer
-Guadalupe
-Guinevere
 Gussie
 Gypsy
 Gable
-Gael
-Gannon
-Garrison
-Gatlin
 Geo
 Gerson
-Gian
-Gibson
-Gilberto
-Giles
-Giancarlo
-Gianni
 Giorgio
-Glenna
-Glynis
-Graeme
 Golden
 Gordie
 Graydon
 Gregor
-Griselda
 Griffith
-Grover
 Guido
-Gustavo
 Gabi
 Gaby
-Garret
 Gavriel
 Gaynor
 Geena
@@ -31454,12 +31458,8 @@ Gennaro
 Geno
 Gentry
 Geordie
-Georgie
-Geovanni
 Gerda
 Gerhard
-Gianluca
-Giovanna
 Gita
 Giulia
 Giulio
@@ -33198,105 +33198,113 @@ Cerberus
 # ---- Day 24 ----
 _rare_turn('Name a first name that starts with the letter H (boy or girl)', MIX, 'd_hnames', """
 Henry|hank
-Hannah|hanna
-Harry|harold|hal
-Hailey|haley|hayley
-Harper
-Hazel
-Heather
-Helen|helena
 Holly
-Hope
-Hunter
-Hudson
-Harrison
-Hayden
-Howard|howie
 Hector
-Herbert|herb
-Herman
-Homer
-Horace
-Hugh|hugo
 Heidi
-Hillary|hilary
-Harriet
-Hattie
-Heaven
-Henrietta
-Hester
-Hilda
-Honey
-Hadley
-Halle|hallie
+Hope
+Helen|helena
+Hannah|hanna
+Heather
+Harry|harold|hal
+Harrison
+Hunter
+Howard|howie
+Hailey|haley|hayley
+Harvey
+Herbert|herb
+Hazel
+Hayden
 Harley
-Harlow
+Hugh|hugo
+Herman
+Heath
+Hudson
+Holden
+Humberto
+Heaven
 Harmony
+Hillary|hilary
+Harper
+Haylee
+Hadley
+Horace
+Hubert
+Hans
+Hilda
+Hattie
+Hollie
 Haven
-Hermione
-Hadassah
-Haisley
-Halo
+Harlan
+Homer
+Heriberto
+Halle|hallie
+Hassan
+Houston
+Harriet
+Helene
+Harlow
+Hayes
+Hamza
+Hendrix
+Hiram
 Hana
+Henrietta
+Hollis
+Hezekiah
+Harris
+Hadassah
+Henley
+Haisley
+Hershel|herschel
+Huxley
+Hakeem
+Holland
+Huey
+Hilton
+Haywood
+Halo
+Hoyt
+Henrik
+Hernan|hernán
+Hardy
+Harlem
+Harmon
+Hosea
+Honey
+Hester
+Hasan
+Hermione
 Havana
 Hedy
 Helga
 Heloise
 Hera
-Hollis
 Honor
 Hortense
 Huda
 Hyacinth
-Hakeem
-Hamza
-Hans
 Hansel
-Hardy
-Harlan
-Harris
-Harvey
-Hassan
-Heath
-Hendrix
-Hezekiah
-Hiram
-Holden
-Houston
-Hubert
-Huey
 Humphrey
-Huxley
 Hyrum
 Hale
 Hamilton
 Hampton
 Hart
 Haskell
-Hayes
 Heathcliff
-Henrik
-Hernan|hernán
-Hershel|herschel
 Hideo
 Hilario
 Hobart
 Hogan
 Homero
 Horatio
-Hosea
-Hoyt
 Huck
 Hamish
 Hari
-Hasan
-Haylee
-Haywood
 Hedwig
 Henri
 Hilde
 Hildegard
-Humberto
 Hussein
 Hyman
 Habib
@@ -33310,8 +33318,6 @@ Haniel
 Hanley
 Hannibal
 Harding
-Harlem
-Harmon
 Harun
 Haruto
 Hashim
@@ -33320,23 +33326,17 @@ Haydn
 Hazen
 Heber
 Hedda
-Helene
 Helmut
-Henley
 Henning
 Herbie
 Hercules
-Heriberto
 Hermes
 Hernando
 Hettie
 Hildred
-Hilton
 Hiro
 Hiroshi
 Hodge
-Holland
-Hollie
 Honoria
 Hughie
 Hulda
@@ -34778,127 +34778,128 @@ Kahlua
 _rare_turn('Name a first name that starts with the letter N (boy or girl)', MIX, 'd_nnames', """
 Nicholas|nick|nicolas|nicky|nikolas
 Nathan|nate
-Noah
-Nicole|nikki|nicki|nichole
 Natalie|nathalie
-Nancy|nan
-Naomi
-Nora|norah
-Neil|neal
-Nolan
-Norman|norm
 Nathaniel|nat
-Nelson
-Ned
+Nicole|nikki|nicki|nichole
+Naomi
+Noah
+Nancy|nan
 Nina
-Nadia
-Natasha
+Nora|norah
+Nolan
+Neil|neal
+Nelson
 Noel
+Natasha
+Norman|norm
 Noelle
+Natalia
 Norma
-Nell|nellie|nelly
+Nadia
+Noe
+Nadine
+Nathanael
+Nevaeh
+Noemi
 Nia|nyah
-Nigel
-Niles
-Nash
-Neville
-Newton|newt
+Nayeli
+Nyla|nylah
 Nico|niko
-Nikolai
-Nixon
 Nehemiah
 Nasir|nas
-Nestor
-Niall
-Norbert
-Norris
-Nova
-Nevaeh
-Nyla|nylah
-Naya
-Nayeli
-Natalia
-Nadine
 Nanette
-Nettie
-Nichelle
-Nicolette
-Nikita
-Nola
+Nigel
+Nash
+Nova
 Noreen
-Novalee
-Nala|nahla
+Nicolette
+Norris
+Nataly
+Ned
+Nola
+Nita
+Norbert
+Nestor
+Nikolai
+Nikita
+Noa
+Nixon
+Nona
+Nanci
+Nettie
 Napoleon
+Nalani
 Navy
+Neva
+Nala|nahla
+Naya
+Nichelle
+Noor|nour
+Novalee
+Nya
+Nikhil
+Noelia
+Neymar
+Natalya
+Nell|nellie|nelly
+Najee
+Nyomi
+Newton|newt
+Neriah
+Nicola
+Neveah
+Noble
+Nori
 Neo
+Nila
+Niles
+Nannie
+Nazir
+Nilda
+Neha
+Nereida
+Neville
+Niall
 Nero
 Nicodemus
 Nils
 Noam
-Noble
 Nima
 Naveen
 Nadim
 Nabil
 Naim
-Najee
-Noe
 Nino
 Nydia
 Nerissa
 Nessa
-Neva
 Niamh
 Nigella
 Ninette
-Nita
-Nicola
-Noa
-Noemi
-Nona
-Noor|nour
 Nyx
-Nyomi
-Neriah
-Nalani
-Nataly
 Navi
-Neha
 Nisha
 Nimrod
 Ninian
 Nevin
 Newell
-Neymar
-Nikhil
-Nya
 Nadav
 Norwood
 Nunzio
 Nye
 Nader
 Naila
-Nannie
 Naoko
 Naoki
 Nasser
-Natalya
-Nathanael
-Nazir
 Neema
-Nereida
-Neveah
 Nicanor
 Niels
 Nieves
-Nila
-Nilda
 Nile
 Nissa
-Noelia
 Noni
 Nonna
-Nori
 Noriko
 Norton
 Nuno
@@ -34908,7 +34909,6 @@ Nikos
 Nikola
 Nitin
 Nadya
-Nanci
 Nasim
 """, """
 Michael
@@ -36420,59 +36420,74 @@ Goodyear
 
 # ---- Day 26 ----
 _rare_turn('Name a first name that starts with the letter P (boy or girl)', MIX, 'd_pnames', """
+Patrick|pat|paddy
 Paul
 Peter|pete
-Patrick|pat|paddy
-Patricia|patty|patti|patsy
-Pamela|pam
-Paula
-Paige
-Penelope|penny
 Phillip|philip|phil
 Preston
+Patricia|patty|patti|patsy
+Pedro
+Priscilla
+Paige
+Pamela|pam
+Paula
+Pablo
 Parker
-Peyton|payton
-Pearl|pearlie
+Perry
+Penelope|penny
 Peggy
-Phoebe
+Peyton|payton
+Patrice
+Pauline
+Paris
 Phyllis
 Piper
-Polly
-Priscilla
-Priya
-Presley
-Paisley
-Paris
-Patience
-Paulina
-Pauline
+Phoebe
+Pierre
 Paulette
-Perla
-Petra
-Philippa|pippa
+Presley
+Pierce
+Paisley
 Phoenix
+Paola
+Prince
+Pearl|pearlie
+Percy|percival
+Perla
+Precious
+Paxton|pax
+Polly
+Paulina
+Porter
+Princess
+Princeton
+Poppy
+Palmer
+Portia
+Pasquale
+Paloma
+Patience
+Paityn
+Parrish
+Pernell
+Persephone
+Promise
+Phylicia
+Petra
+Pamella
+Pranav
+Pansy
+Pandora
+Paulo
+Pepper
+Priya
+Philippa|pippa
 Pia
 Pilar
-Poppy
-Portia
-Precious
-Princess
 Prudence
-Pablo
 Paco
 Paolo
 Pascal
-Pasquale
-Pedro
-Percy|percival
-Perry
-Pierce
-Pierre
-Porter
-Prince
-Palmer
-Paxton|pax
-Pernell
 Pharrell
 Phineas
 Pietro
@@ -36482,7 +36497,6 @@ Plato
 Powell
 Prescott
 Price|pryce
-Parrish
 Patton
 Penn
 Perseus
@@ -36490,13 +36504,10 @@ Peregrine
 Pike
 Porfirio
 Primo
-Pranav
 Pradeep
 Prakash
 Parvati
 Padma
-Pandora
-Pansy
 Parisa
 Peaches
 Petunia
@@ -36504,17 +36515,10 @@ Philomena
 Pixie
 Posey|posie
 Primrose
-Promise
-Persephone
-Pepper
 Petal
-Patrice
-Paloma
-Paulo
 Posy
 Padraig
 Page
-Paola
 Paquita
 Paresh
 Pascale
@@ -36538,7 +36542,6 @@ Pierson|pearson
 Pilot
 Poe
 Prentice
-Princeton
 Purnell
 Parth
 Puneet
@@ -36550,8 +36553,6 @@ Prosper
 Prue
 Purvi
 Palesa
-Paityn
-Pamella
 Patrizia
 Pernilla
 Petronella
@@ -36563,7 +36564,6 @@ Purnima
 Paxtyn
 Perrin
 Peta
-Phylicia
 Pinchas
 Pomona
 """, """
@@ -39943,61 +39943,72 @@ Jury
 
 _rare_turn('Name a first name that starts with the letter W (boy or girl)', MIX, 'd_wnames', """
 William|will|willie|willy
-Wendy|wendi
-Walter|walt|wally
-Wayne
 Wesley|wes|westley
+Walter|walt|wally
 Warren
+Wendy|wendi
+Wayne
 Wade
-Whitney
-Willow
 Wyatt
+Wilson
+Whitney
+Weston|west
 Winston
 Wanda
-Wilma
-Winnie|winifred|winnifred
-Weston|west
-Walker
-Waylon
-Wilson
-Willa
-Wren
-Winter|wynter
-Wilhelmina
-Wallace
-Ward
 Wendell
-Wilbur
-Wilfred|wilf|wilfrid
-Willard
+Wallace
+Waylon
+Walker
 Willis
+Willow
+Willard
+Wilbert
+Wilfredo
+Wilbur
+Wilma
+Wilfred|wilf|wilfrid
 Woodrow|woody
-Wynn|wynne|win
-Waverly
-Wednesday
-Whitley
-Wilder
-Wolfgang
-Warner
-Watson
-Webster
+Willa
+Ward
+Winter|wynter
+Wiley|wylie
+Wren
 Weldon
+Winfred
+Wilder
+Westin
 Wells
+Wrenley
+Whitley
+Wilford
+Winnie|winifred|winnifred
+Wilmer
+Wilton
+Wilburn
+Watson
+Waymon
+Waverly
+Warner
+Wesson
+Wilda
+Walton
+Wilhelmina
+Winfield
+Wayland
+Wyman
+Wynn|wynne|win
+Wednesday
+Wolfgang
+Webster
 Werner
 Wheeler
 Whit
-Wiley|wylie
-Wilford
 Wilhelm
-Wilmer
-Wilton
 Windsor
 Winslow
-Winfield
 Wolf|wolfe
 Wynton
 Wynonna|winona|wynona
-Wilda
 Willamina
 Wisteria
 Wallis
@@ -40028,7 +40039,6 @@ Willene
 Willodean
 Wilmot
 Winola
-Wrenley
 Wyla
 Wynema
 Wadsworth
@@ -40036,31 +40046,23 @@ Wagner
 Wainwright
 Walden
 Waldemar
-Walton
 Warrick|warwick
 Washburn
 Wat
 Waverley
-Wayland
 Webb
 Wendel
 Wenceslas
 Wentworth
-Wesson
-Westin
 Wharton
 Whitaker
 Whitman
 Wilber
 Whitfield
 Wick
-Wilbert
-Wilfredo
-Wilburn
 Wiles
 Wilkes
 Willem
-Winfred
 Winn
 Willoughby
 Wing
@@ -40072,11 +40074,9 @@ Wray
 Wright
 Waqar
 Wassily
-Waymon
 Weaver
 Wilkins
 Willette
-Wyman
 Wyndham
 """, """
 Victor
