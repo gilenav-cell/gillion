@@ -11072,6 +11072,127 @@ Happy's Place|happys place
 Shifting Gears
 Going Dutch
 Leanne
+Fleabag
+The Inbetweeners|inbetweeners
+The Office (UK)|the office uk
+Jury Duty
+Not Dead Yet
+B Positive
+United States of Al
+Kenan
+American Auto
+Grand Crew
+Young Rock
+Home Economics
+The Wonder Years|wonder years
+Trial & Error|trial and error
+Great News
+A.p. Bio|ap bio
+The Great Indoors|great indoors
+The Odd Couple|odd couple
+The Millers|millers
+Ben and Kate
+The New Normal|new normal
+Guys with Kids
+The Exes|exes
+Man Seeking Woman
+Married
+Casual
+Catastrophe
+Love
+The Marvelous Mrs. Maisel|marvelous mrs. maisel|mrs. maisel
+Mozart in the Jungle
+Transparent
+Red Oaks
+Alpha House
+Vice Principals
+The Righteous Gemstones|righteous gemstones
+Bored to Death
+Hung
+Ballers
+Enlightened
+Getting On
+Togetherness
+Divorce
+Crashing
+High Maintenance
+Los Espookys
+The Other Two|other two
+Search Party
+Angie Tribeca
+People of Earth
+Wrecked
+The Detour|detour
+Miracle Workers
+Corporate
+Detroiters
+Shoresy
+Workin' Moms|workin moms
+Mr. D
+Still Game
+Mrs. Brown's Boys|mrs browns boys
+Not Going Out
+Outnumbered
+Friday Night Dinner
+The Thick of It|thick of it
+Black Books
+Spaced
+Green Wing
+My Family
+Benidorm
+Plebs
+Fresh Meat
+Chewing Gum
+This Country
+Stath Lets Flats
+Motherland
+Ghosts (UK)|ghosts uk
+Detectorists
+W1A
+Twenty Twelve
+Toast of London
+Bad Education
+Cuckoo
+Lovesick
+The War at Home|war at home
+Twins
+Life with Bonnie
+I'm with Her|im with her
+Complete Savages
+Listen Up
+Stacked
+All of Us
+Eve
+Are We There Yet?|are we there yet
+Let's Stay Together|lets stay together
+Reed Between the Lines
+Instant Mom
+See Dad Run
+True Jackson, VP|true jackson vp
+Unfabulous
+Sonny with a Chance
+A.N.T. Farm|ant farm
+Shake It Up
+Austin & Ally|austin and ally
+Dog with a Blog
+Liv and Maddie
+K.C. Undercover|kc undercover
+Bunk'd|bunkd
+Raven's Home|ravens home
+Henry Danger
+The Thundermans|thundermans
+Game Shakers
+Nicky, Ricky, Dicky & Dawn|nicky ricky dicky and dawn
+School of Rock
+Danger Force
+Cory in the House
+The Suite Life on Deck|suite life on deck
+Phil of the Future
+Jonas|jonas l.a.
+Pair of Kings
+Kickin' It|kickin it
+Lab Rats
+Zeke and Luther
 """, """
 Friends
 Seinfeld
@@ -13421,6 +13542,165 @@ Adolescence
 Paradise
 Task
 MobLand|mobland
+The Bear|bear
+Mindhunter
+A Million Little Things|million little things
+Dead to Me
+The Umbrella Academy|umbrella academy
+Doctor Who
+Bodyguard
+The Night Manager|night manager
+The Haunting of Hill House|haunting of hill house
+Midnight Mass
+Pachinko
+The Terminal List|terminal list
+The Wheel of Time|wheel of time
+His Dark Materials
+Shadow and Bone
+The Sandman|sandman
+One Piece
+3 Body Problem|three body problem
+Altered Carbon
+The OA|oa
+Narcos: Mexico
+Queen of the South
+Bel-Air|bel air
+Pose
+The L Word|l word
+Queer as Folk
+Heartstopper
+Normal People
+I May Destroy You
+It's a Sin|its a sin
+Unorthodox
+Maid
+Dopesick
+The Dropout|dropout
+Inventing Anna
+Baby Reindeer
+Beef
+Lioness|special ops: lioness
+Perry Mason
+The Deuce|deuce
+Treme
+Carnivàle|carnivale
+In Treatment
+Big Love
+Rectify
+Preacher
+Into the Badlands
+The Terror|terror
+The Borgias|borgias
+The White Queen|white queen
+The Great|great
+Versailles
+Fauda
+Tehran
+Kingdom
+Crash Landing on You
+All of Us Are Dead
+Alice in Borderland
+The Glory|glory
+Extraordinary Attorney Woo
+Dark Winds
+Banshee
+Strike Back
+The Last Ship|last ship
+Terra Nova
+FlashForward|flash forward
+Surface
+Jane the Virgin
+Ugly Betty
+Devious Maids
+The Following|following
+Covert Affairs
+Royal Pains
+Nikita
+7th Heaven|seventh heaven
+Judging Amy
+Medium
+Ghost Whisperer
+Hart of Dixie
+Good Trouble
+The Bold Type|bold type
+Unreal
+Orphan Black
+Being Human
+Continuum
+Misfits
+Merlin
+Mr Selfridge|mr. selfridge
+Top of the Lake
+The Fall|fall
+Marcella
+Vera
+Shetland
+Unforgotten
+Endeavour
+Grantchester
+Foyle's War|foyles war
+Spooks|mi-5
+Hustle
+Life on Mars
+Ashes to Ashes
+Torchwood
+Primeval
+Humans
+Years and Years
+The Capture|capture
+Vigil
+The Responder|responder
+Sherwood
+Blue Lights
+Mr Bates vs The Post Office|mr bates vs the post office
+Wolf Hall
+The Day of the Jackal|day of the jackal
+Black Doves
+The Agency|agency
+Zero Day
+Pluribus
+The Summer I Turned Pretty|summer i turned pretty
+My Life with the Walter Boys
+The Hunting Wives|hunting wives
+Untamed
+Dept. Q|dept q
+Matlock
+Tracker
+Will Trent
+High Potential
+Elsbeth
+Fire Country
+The Equalizer|equalizer
+MacGyver
+Timeless
+Scorpion
+Limitless
+God Friended Me
+Evil
+The Good Fight|good fight
+From
+Servant
+Lessons in Chemistry
+Masters of the Air
+Generation Kill
+John Adams
+Olive Kitteridge
+Show Me a Hero
+When They See Us
+Unbelievable
+Dahmer|monster: the jeffrey dahmer story
+The Watcher|watcher
+Ratched
+Feud
+American Crime Story|the people v. o.j. simpson
+The Act|act
+Dirty John
+Candy
+Love & Death|love and death
+Under the Banner of Heaven
+Daisy Jones & the Six|daisy jones and the six
+Little Fires Everywhere
+Nine Perfect Strangers
 """, """
 The Sopranos|sopranos
 The West Wing|west wing
