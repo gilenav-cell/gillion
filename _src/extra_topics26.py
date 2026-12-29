@@ -335,109 +335,109 @@ Italian Salad|antipasto salad
 Sunday Gravy|sunday sauce
 """, ['Name an Italian dish (more than just a pasta shape)'], FOOD)
 simple('castle', """
-Buckingham Palace|buckingham
-Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kingdom castle
-Hogwarts|hogwarts castle
 Palace of Versailles|versailles
-Windsor Castle|windsor
+Buckingham Palace|buckingham
 Neuschwanstein|neuschwanstein castle
 Tower of London
-Edinburgh Castle|edinburgh
-The Kremlin|kremlin
+Windsor Castle|windsor
 Forbidden City|the forbidden city
 Biltmore|biltmore estate|biltmore house
+Hogwarts|hogwarts castle
+The Kremlin|kremlin
+Peach's Castle|princess peachs castle|peachs castle
+Mont-Saint-Michel|mont saint michel|mont st michel
+Balmoral|balmoral castle
+Alhambra|the alhambra
+Winterfell
+Edinburgh Castle|edinburgh
+Palace of Westminster|westminster
+Kensington Palace|kensington
+Hearst Castle
+Bowser's Castle|bowsers castle
 Camelot
 Dracula's Castle (Bran Castle)|draculas castle|bran castle|bran
-Kensington Palace|kensington
-Balmoral|balmoral castle
-Sleeping Beauty Castle|disneyland castle
-Winterfell
-The Red Keep|red keep|kings landing
-Elsa's ice palace|ice palace|elsas castle|arendelle castle|arendelle
-The Beast's castle|beasts castle|beauty and the beast castle
-Bowser's Castle|bowsers castle
-Peach's Castle|princess peachs castle|peachs castle
-Alhambra|the alhambra
-Hearst Castle
-Mont-Saint-Michel|mont saint michel|mont st michel
-Blarney Castle|blarney
 Highclere Castle (Downton Abbey)|highclere|downton abbey
+Sandringham
+Castle Black
 Hampton Court Palace|hampton court
-Palace of Westminster|westminster
-Prague Castle
+Casterly Rock
+Blenheim Palace|blenheim
 Schönbrunn Palace|schonbrunn
 Winter Palace|hermitage
-Sandringham
-Holyroodhouse|holyrood|holyrood palace
+Howl's Moving Castle|howls moving castle
 Hyrule Castle|hyrule
-Castle Grayskull|grayskull
-Castle Black
-Dragonstone
-Casterly Rock
+Prague Castle
 Topkapi Palace|topkapi
 Potala Palace|potala
+Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kingdom castle
+Holyroodhouse|holyrood|holyrood palace
 Himeji Castle|himeji
-Château de Chambord|chambord
-Blenheim Palace|blenheim
-Warwick Castle|warwick
-Leeds Castle
+Castlevania
+Castel Sant'Angelo|castel sant angelo
 Alnwick Castle|alnwick
 Stirling Castle|stirling
+Château de Chambord|chambord
+Sleeping Beauty Castle|disneyland castle
+Warwick Castle|warwick
 Eilean Donan
-Chenonceau|chateau de chenonceau
-Fontainebleau
-Doge's Palace|doges palace
-Élysée Palace|elysee
-Prince's Palace of Monaco|princes palace|monaco palace
-Pena Palace|sintra
-Alcázar of Segovia|alcazar|alcazar of seville|segovia
-Royal Palace of Madrid|madrid royal palace|palacio real
-Castel Sant'Angelo|castel sant angelo
-Heidelberg Castle|heidelberg
 Hohenzollern Castle|hohenzollern
-Frankenstein Castle|castle frankenstein
-Kronborg (Hamlet's Elsinore)|kronborg|elsinore|hamlets castle
-Cair Paravel
-Minas Tirith
-Helm's Deep|helms deep
-Howl's Moving Castle|howls moving castle
-Prince Eric's castle|eric castle|prince erics castle
-The Sultan's palace (Agrabah)|sultans palace|agrabah
-Castlevania
-Castle Wolfenstein|wolfenstein
-Caernarfon Castle|caernarfon
-Dover Castle|dover
-Cardiff Castle|cardiff
-Conwy Castle|conwy
-Kilkenny Castle|kilkenny
-Ashford Castle|ashford
-Dromoland Castle|dromoland
-Urquhart Castle|urquhart
-Glamis Castle|glamis
-Dunnottar Castle|dunnottar
-Bodiam Castle|bodiam
-Tintagel
-Castle Howard
-Burg Eltz|eltz castle|eltz
-Wartburg
-Linderhof
-Sanssouci
-Hofburg
-Belvedere
-Peterhof
-Catherine Palace
-Château de Chillon|chillon
-Osaka Castle
-Grand Palace (Bangkok)|grand palace
-Gyeongbokgung
-Summer Palace
-Mysore Palace
-Amber Fort|amer fort
+Castle Grayskull|grayskull
+Royal Palace of Madrid|madrid royal palace|palacio real
+Doge's Palace|doges palace
+Fontainebleau
+Elsa's ice palace|ice palace|elsas castle|arendelle castle|arendelle
+Pena Palace|sintra
 Red Fort
-Dolmabahçe Palace|dolmabahce
-Krak des Chevaliers
+Blarney Castle|blarney
+The Beast's castle|beasts castle|beauty and the beast castle
+The Red Keep|red keep|kings landing
+Élysée Palace|elysee
+Chenonceau|chateau de chenonceau
+Minas Tirith
+Cair Paravel
+Hofburg
+Helm's Deep|helms deep
+Castle Howard
+Castle Wolfenstein|wolfenstein
+Mysore Palace
+Leeds Castle
+Alcázar of Segovia|alcazar|alcazar of seville|segovia
+Glamis Castle|glamis
+Osaka Castle
+Prince's Palace of Monaco|princes palace|monaco palace
+Dragonstone
 Masada
+Kronborg (Hamlet's Elsinore)|kronborg|elsinore|hamlets castle
+Caernarfon Castle|caernarfon
+Gyeongbokgung
+Tintagel
+Heidelberg Castle|heidelberg
+Sanssouci
+Dolmabahçe Palace|dolmabahce
+Amber Fort|amer fort
+Summer Palace
+Dover Castle|dover
+Conwy Castle|conwy
+Burg Eltz|eltz castle|eltz
+The Sultan's palace (Agrabah)|sultans palace|agrabah
+Frankenstein Castle|castle frankenstein
+Urquhart Castle|urquhart
+Krak des Chevaliers
+Cardiff Castle|cardiff
+Peterhof
 Chapultepec Castle|chapultepec
+Grand Palace (Bangkok)|grand palace
+Bodiam Castle|bodiam
+Dunnottar Castle|dunnottar
+Ashford Castle|ashford
+Linderhof
+Kilkenny Castle|kilkenny
+Prince Eric's castle|eric castle|prince erics castle
+Dromoland Castle|dromoland
+Catherine Palace
+Wartburg
+Château de Chillon|chillon
+Belvedere
 Castillo de San Marcos|san marcos
 Iolani Palace
 Boldt Castle

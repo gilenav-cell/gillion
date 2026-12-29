@@ -596,169 +596,169 @@ Historical society
 simple('italy', """
 Rome
 Venice
-Florence
 Milan
+Florence
 Naples
-Pisa
-Verona
-Turin|torino
-Bologna
-Genoa|genova
 Pompeii
+Turin|torino
+Genoa|genova
+Bologna
+Verona
 Palermo
-Siena
-Sorrento
-Amalfi|amalfi coast
-Positano
-Capri
-Como|lake como
-Parma
 Bari
-Modena
-Padua|padova
-Assisi
-Lucca
-Catania
-Bergamo
-Cinque Terre
-Portofino
-Perugia
+Siena
+Pisa
+Como|lake como
+Capri
 Trieste
+Cinque Terre
 Ravenna
-Rimini
-Taormina
-Syracuse|siracusa
-San Gimignano
+Catania
+Padua|padova
+Lucca
+Modena
+Parma
+Bergamo
+Sorrento
 Messina
-Salerno
-Cortina d'Ampezzo|cortina
-Bellagio
-Montepulciano
-Cagliari
-Livorno
-Bolzano
-Trento
-Brescia
-Taranto
-Ischia
+Perugia
 Herculaneum|ercolano
-Caserta
-Cefalu
-Alberobello
-Aosta
-Rapallo
-Stresa
-Sirmione
-Volterra
-Spoleto
-Viterbo
-Ostia
-Anzio
-Lecce
+Portofino
+Rimini
+Cagliari
+Bolzano
+Positano
+Trento
+San Gimignano
+Assisi
+Brescia
+Taormina
 Matera
-Orvieto
-Brindisi
+Bellagio
+Amalfi|amalfi coast
+Ischia
+Taranto
+Cortina d'Ampezzo|cortina
+Salerno
+Livorno
+Lecce
 Mantua|mantova
-Ferrara
-Vicenza
-Tivoli
-Cremona
-Sanremo|san remo
-Monza
-Maranello
-Corleone
-Marsala
-Ancona
-Pescara
+Brindisi
+Ostia
+Alberobello
+Cefalu
 Reggio Calabria
-La Spezia
-Ravello
-Arezzo
-Cortona
-Montalcino
-Murano|burano
-Alba
-Asti
-Treviso
-Udine
-Pavia
-Piacenza
-Agrigento
-Trapani
-Civitavecchia
-Viareggio
-Vernazza|monterosso|riomaggiore|manarola
-Sassari
-Olbia
-Alghero
-Ostuni
-Otranto
 Gallipoli
+Vicenza
+Ancona
+Ferrara
+Sanremo|san remo
+Corleone
+Udine
+Cremona
+Monza
+Aosta
+Montepulciano
+Orvieto
+La Spezia
+Treviso
+Tivoli
+Pescara
+Pavia
+Maranello
+Volterra
+Arezzo
+Caserta
+Agrigento
+Piacenza
 Foggia
+Viterbo
+Alba
+Anzio
 L'Aquila|laquila
 Urbino
-Pesaro
-Varese
-Corniglia
-Prato
-Pistoia
-Frascati
-Procida
-Benevento
+Civitavecchia
+Sirmione
+Alghero
+Murano|burano
 Avellino
-Potenza
-Cosenza
-Catanzaro
-Tropea
-Ragusa
-Noto
-Modica
-Belluno
-Merano
-Courmayeur
-Novara
-Alessandria
-Cuneo
+Sassari
+Spoleto
 Reggio Emilia
-Imola
-Rovigo
-Chioggia
+Benevento
+Trapani
+Syracuse|siracusa
 Bassano del Grappa|bassano
-Pordenone
-Gorizia
-Aquileia
-Grosseto
-Massa
-Carrara
-Savona
-Imperia
-Ventimiglia
-Desenzano|desenzano del garda
-Riva del Garda
-Lecco
-Sondrio
-Bormio
-Livigno
-Terni
-Foligno
-Gubbio
-Todi
-Rieti
+Otranto
+Prato
+Cortona
+Marsala
+Olbia
 Frosinone
-Cassino
+Catanzaro
+Rapallo
+Tropea
+Asti
+Viareggio
+Varese
+Stresa
+Pesaro
+Merano
+Carrara
+Aquileia
+Gorizia
+Vernazza|monterosso|riomaggiore|manarola
+Ravello
+Noto
+Montalcino
+Alessandria
+Potenza
+Procida
+Cosenza
+Ostuni
+Ragusa
+Ventimiglia
 Gaeta
-Campobasso
-Chieti
-Teramo
-Ascoli Piceno
-Macerata
-Loreto
-Barletta
-Trani
-Monopoli
-Polignano a Mare
+Novara
+Imola
+Savona
+Pistoia
+Cuneo
+Belluno
+Frascati
 Crotone
+Campobasso
+Grosseto
+Chioggia
+Ascoli Piceno
+Lecco
+Pordenone
+Cassino
+Gubbio
+Corniglia
+Polignano a Mare
+Terni
+Courmayeur
+Modica
+Imperia
+Riva del Garda
+Massa
+Monopoli
+Livigno
+Rieti
+Desenzano|desenzano del garda
+Rovigo
+Bormio
+Barletta
 Enna
+Chieti
+Todi
+Trani
+Macerata
+Sondrio
+Foligno
+Teramo
+Loreto
 Caltanissetta
 Nuoro
 Oristano
@@ -1047,175 +1047,175 @@ Ice cream truck
 Forklift
 """, ['Name a way to get from place to place (a vehicle or other mode of transportation)'], MIX)
 simple('bridge', """
-Golden Gate Bridge|golden gate
-Brooklyn Bridge
-Hoover Dam
 Panama Canal
-London Bridge
-Tower Bridge
+Golden Gate Bridge|golden gate
+Hoover Dam
 Suez Canal
-Chesapeake Bay Bridge-Tunnel|chesapeake bay bridge tunnel|bay bridge tunnel|cbbt
-Erie Canal
+Brooklyn Bridge
 Channel Tunnel|chunnel|eurotunnel
-Lincoln Tunnel
-Bay Bridge|chesapeake bay bridge|san francisco oakland bay bridge
-Holland Tunnel
-George Washington Bridge|gw bridge|gwb
-Hampton Roads Bridge-Tunnel|hampton roads bridge tunnel|hrbt
-Manhattan Bridge
-Sydney Harbour Bridge|sydney harbor bridge
-Grand Canal|venice canals|canals of venice
-Verrazzano-Narrows Bridge|verrazano|verrazzano
-Mackinac Bridge|mackinac
+London Bridge
+Erie Canal
+Tower Bridge
 Three Gorges Dam
-Seven Mile Bridge
-Rialto Bridge|rialto
-Key Bridge|francis scott key bridge
-Tappan Zee Bridge|tappan zee
-Bridge of Sighs
-Ponte Vecchio
-Big Dig|ted williams tunnel
-Baltimore Harbor Tunnel|harbor tunnel|fort mchenry tunnel
-Queensboro Bridge|59th street bridge|queensboro
-Williamsburg Bridge
-Sunshine Skyway Bridge|sunshine skyway
-New River Gorge Bridge|new river gorge
-Tacoma Narrows Bridge|tacoma narrows|galloping gertie
-Edmund Pettus Bridge|selma bridge|pettus
+Bay Bridge|chesapeake bay bridge|san francisco oakland bay bridge
+George Washington Bridge|gw bridge|gwb
+Verrazzano-Narrows Bridge|verrazano|verrazzano
+Sydney Harbour Bridge|sydney harbor bridge
+Chesapeake Bay Bridge-Tunnel|chesapeake bay bridge tunnel|bay bridge tunnel|cbbt
+Grand Canal|venice canals|canals of venice
 Lake Pontchartrain Causeway|pontchartrain causeway|causeway
-Monitor-Merrimac Bridge-Tunnel|monitor merrimac
-Woodrow Wilson Bridge|wilson bridge
-Arlington Memorial Bridge|memorial bridge
-Grand Coulee Dam|grand coulee
-Aswan Dam|aswan
-Glen Canyon Dam|glen canyon
-Benjamin Franklin Bridge|ben franklin bridge
-Delaware Memorial Bridge
-Triborough Bridge|rfk bridge|triborough
-Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
-Midtown Tunnel|queens midtown tunnel
-Ravenel Bridge|arthur ravenel|cooper river bridge
+Mackinac Bridge|mackinac
+Sunshine Skyway Bridge|sunshine skyway
+Tacoma Narrows Bridge|tacoma narrows|galloping gertie
+Big Dig|ted williams tunnel
+Seven Mile Bridge
 Verrazzano Bridge
-Peace Bridge
-Lions Gate Bridge|lions gate
 Love Canal
+Ponte Vecchio
+Manhattan Bridge
+Holland Tunnel
+Lincoln Tunnel
+Aswan Dam|aswan
+Tappan Zee Bridge|tappan zee
+Grand Coulee Dam|grand coulee
+Queensboro Bridge|59th street bridge|queensboro
 Intracoastal Waterway|intracoastal
-Cape Cod Canal
-Soo Locks
-Welland Canal
-Detroit-Windsor Tunnel
-Bonneville Dam
-James River Bridge
-Ambassador Bridge
-Rainbow Bridge
-Zakim Bridge|zakim
-Coronado Bridge
-Royal Gorge Bridge|royal gorge
+Bridge of Sighs
+Rialto Bridge|rialto
 Bridge on the River Kwai|river kwai
+Glen Canyon Dam|glen canyon
+Williamsburg Bridge
+Welland Canal
+New River Gorge Bridge|new river gorge
+Millau Viaduct|millau
+Soo Locks
+Oresund Bridge|oresund
+Charles Bridge
+Forth Bridge|firth of forth
+Triborough Bridge|rfk bridge|triborough
+Corinth Canal
+Ambassador Bridge
+Edmund Pettus Bridge|selma bridge|pettus
+Confederation Bridge
+Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
+Itaipu Dam|itaipu
+Rainbow Bridge
+Hampton Roads Bridge-Tunnel|hampton roads bridge tunnel|hrbt
+Millennium Bridge
+Stari Most|mostar bridge
+Bosphorus Bridge
+Kiel Canal
+Benjamin Franklin Bridge|ben franklin bridge
+Clifton Suspension Bridge
+Lions Gate Bridge|lions gate
+Ravenel Bridge|arthur ravenel|cooper river bridge
+Pont Neuf
 C&O Canal|chesapeake and ohio canal
+Humber Bridge
+Royal Gorge Bridge|royal gorge
+25 de Abril Bridge
+Akashi Kaikyo Bridge|akashi
+Eisenhower Tunnel
+Zakim Bridge|zakim
+Peace Bridge
+Gotthard Tunnel|gotthard base tunnel
+Bonneville Dam
+Detroit-Windsor Tunnel
+Vajont Dam
+Delaware Memorial Bridge
+Mont Blanc Tunnel
+Bixby Bridge|bixby creek bridge
+Cape Cod Canal
+Woodrow Wilson Bridge|wilson bridge
+Coronado Bridge
+Arlington Memorial Bridge|memorial bridge
+St. Francis Dam
+Baltimore Harbor Tunnel|harbor tunnel|fort mchenry tunnel
+Grand Ethiopian Renaissance Dam
+Roebling Bridge|roebling
+Iron Bridge
+Vasco da Gama Bridge
+Key Bridge|francis scott key bridge
+Astoria-Megler Bridge
+Westminster Bridge
+Oroville Dam
+Monitor-Merrimac Bridge-Tunnel|monitor merrimac
+Tarbela Dam
+Seikan Tunnel
+Throgs Neck Bridge|throgs neck
+Vincent Thomas Bridge
+Canal du Midi
+Capilano Suspension Bridge|capilano
+Rideau Canal
+Hell Gate Bridge|hell gate
+Whitestone Bridge
+Cu Chi tunnels|cu chi
+Teton Dam
+Eads Bridge
+Menai Bridge
+Walt Whitman Bridge
 Dismal Swamp Canal|dismal swamp
+Manchester Ship Canal
+St. Johns Bridge|johns
+James River Bridge
+Midtown Tunnel|queens midtown tunnel
+Thames Tunnel
+Kariba Dam
+Shasta Dam
+Kosciuszko Bridge
+Richmond-San Rafael Bridge
+Blue Water Bridge
+Bayonne Bridge
+Carquinez Bridge
+Pulaski Skyway
+Chain of Rocks Bridge
+Chain Bridge
+South Fork Dam|johnstown dam
 Nickel Bridge|boulevard bridge
 Huguenot Bridge
-Chain Bridge
-Millennium Bridge
-Westminster Bridge
-Charles Bridge
-Pont Neuf
-Millau Viaduct|millau
-Bosphorus Bridge
-Confederation Bridge
-Eisenhower Tunnel
-Gotthard Tunnel|gotthard base tunnel
-Mont Blanc Tunnel
-Walt Whitman Bridge
-Throgs Neck Bridge|throgs neck
-Whitestone Bridge
-Bixby Bridge|bixby creek bridge
-Roebling Bridge|roebling
-Shasta Dam
-Oroville Dam
-Itaipu Dam|itaipu
-Forth Bridge|firth of forth
-Stari Most|mostar bridge
-Akashi Kaikyo Bridge|akashi
-Oresund Bridge|oresund
-Kiel Canal
-Corinth Canal
-Vasco da Gama Bridge
-25 de Abril Bridge
-Clifton Suspension Bridge
-Iron Bridge
-Menai Bridge
-Humber Bridge
-Gordie Howe Bridge
-Blue Water Bridge
-Capilano Suspension Bridge|capilano
-Vincent Thomas Bridge
-Richmond-San Rafael Bridge
-Carquinez Bridge
-Astoria-Megler Bridge
-St. Johns Bridge|johns
-Deception Pass Bridge|deception pass
-Longfellow Bridge
-Newport Bridge|pell bridge
-Bourne Bridge
-Sagamore Bridge
-Bayonne Bridge
-Goethals Bridge
 Outerbridge Crossing
-Pulaski Skyway
-Kosciuszko Bridge
-Hell Gate Bridge|hell gate
-High Bridge
-Eads Bridge
-Chain of Rocks Bridge
-Hernando de Soto Bridge
-Huey P. Long Bridge
+Laerdal Tunnel
+Goethals Bridge
+Newport Bridge|pell bridge
 Crescent City Connection
-Talmadge Bridge
-Sidney Lanier Bridge
-Dames Point Bridge
-Bridge of Lions
-Rickenbacker Causeway
-Rideau Canal
-Canal du Midi
-Manchester Ship Canal
-Kariba Dam
-Tarbela Dam
-Grand Ethiopian Renaissance Dam
-Vajont Dam
-Teton Dam
-South Fork Dam|johnstown dam
-St. Francis Dam
-Norris Dam
-Fontana Dam
-Wilson Dam
+Deception Pass Bridge|deception pass
+High Bridge
+Longfellow Bridge
+Sagamore Bridge
+Moffat Tunnel
+Hoosac Tunnel
+Blackwall Tunnel
 Fort Peck Dam
-Garrison Dam
-Roosevelt Dam
+Dames Point Bridge
+Huey P. Long Bridge
+Talmadge Bridge
+Bourne Bridge
+Simplon Tunnel
 Parker Dam
-Davis Dam
-Folsom Dam
+Gordie Howe Bridge
+Hernando de Soto Bridge
+Garrison Dam
+Fontana Dam
+Sidney Lanier Bridge
+Rickenbacker Causeway
+Anton Anderson Memorial Tunnel|whittier tunnel
+Roosevelt Dam
+Norris Dam
+Caldecott Tunnel
+Bridge of Lions
+Fort Pitt Tunnel
+Wilson Dam
 O'Shaughnessy Dam|hetch hetchy
 Sumner Tunnel
+Davis Dam
+Folsom Dam
 Callahan Tunnel
-Caldecott Tunnel
-Zion-Mount Carmel Tunnel|zion tunnel
-Seikan Tunnel
-Laerdal Tunnel
-Simplon Tunnel
-Blackwall Tunnel
-Thames Tunnel
-Hoosac Tunnel
-Moffat Tunnel
-Squirrel Hill Tunnel
-Fort Pitt Tunnel
-Liberty Tunnel
-Big Walker Mountain Tunnel
-East River Mountain Tunnel
 Cumberland Gap Tunnel
-Anton Anderson Memorial Tunnel|whittier tunnel
-Cu Chi tunnels|cu chi
+East River Mountain Tunnel
+Zion-Mount Carmel Tunnel|zion tunnel
+Big Walker Mountain Tunnel
+Liberty Tunnel
+Squirrel Hill Tunnel
 """, ['Name a famous bridge, tunnel, dam or canal'], MIX)
 simple('popstar', """
 Michael Jackson

@@ -1482,3 +1482,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Places done (blend): river(--affix River) island(--maxname --affix Island,Islands) lake(--maxname --affix Lake) mtn(--maxname --affix Mountains,Mountain,Range) africa asia europe(--hints country).
 - pvrank --affix "Word,...": also tries "X Word"/"Word X" pages (most-read real page with exactly that title) and keeps the better of that and the normal lookup.
 - NEXT: italy(--hints city), natpark(--affix "National Park"), worldlandmark, museum, castle, bridge, stadium; karaoke onehit netflix rockband franchise; ANIMALS bird insect sea dino dog catbreed zoo reptile (--hints zzznone + species fixes); broadway videogame boardgame podcast.
+
+## Build 285 shipped (29 Dec ~8:25pm ET)
+- Animals done (blend): bird(--hints bird --maxname) insect sea dino zoo reptile(--hints zzznone) dog(--affix dog) catbreed(--affix cat), each with species-page fixes (Seal=Pinniped, Hawk=Hawk, Cod=Cod ...).
+- NEXT: italy(--hints city), natpark(--affix "National Park"), worldlandmark, museum, castle, bridge, stadium, flower/tree (try --affix?), karaoke onehit netflix rockband franchise broadway videogame boardgame podcast. Then decide which remaining regular lists are worth trying (characters, brands: probably hand-ranked).

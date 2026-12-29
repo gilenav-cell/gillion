@@ -4328,68 +4328,68 @@ Shungite
 """, ['Name a gemstone'], MIX)
 simple('natpark', """
 Yellowstone
-Yosemite
 Grand Canyon
-Zion
+Yosemite
+Denali
+Acadia
 Great Smoky Mountains|smoky mountains|smokies|great smokies
 Glacier
-Rocky Mountain|rocky mountains
-Acadia
-Arches
-Joshua Tree
-Shenandoah
-Everglades
-Olympic
-Grand Teton|tetons|grand tetons
-Bryce Canyon|bryce
-Denali
-Sequoia
+Zion
 Death Valley
-Badlands
-Redwood|redwoods
 Mount Rainier|rainier
+Everglades
+Joshua Tree
 Crater Lake
-Big Bend
-Canyonlands
-Capitol Reef
-Hawaii Volcanoes|volcanoes
-Haleakala
-Carlsbad Caverns
+Grand Teton|tetons|grand tetons
+Sequoia
+Arches
+Badlands
 Mammoth Cave
-Hot Springs
-Petrified Forest
-Saguaro
-Great Sand Dunes
-Mesa Verde
-Kings Canyon
-Lassen Volcanic|lassen
+Olympic
+Bryce Canyon|bryce
+Shenandoah
 Channel Islands
-Pinnacles
-Glacier Bay
-Kenai Fjords
-Katmai
-Biscayne
-Dry Tortugas
-Congaree
-Cuyahoga Valley
-Indiana Dunes
-Isle Royale
-Voyageurs
+Redwood|redwoods
+Saguaro
+Rocky Mountain|rocky mountains
 Theodore Roosevelt
-Wind Cave
-Great Basin
-Guadalupe Mountains
-Black Canyon of the Gunnison|black canyon
-North Cascades
+Big Bend
+Mesa Verde
+Carlsbad Caverns
 Gateway Arch
-New River Gorge
-White Sands
+American Samoa
+Petrified Forest
+Dry Tortugas
+Great Sand Dunes
+Great Basin
+Kings Canyon
+Hawaii Volcanoes|volcanoes
+Capitol Reef
+Canyonlands
+Lassen Volcanic|lassen
+Isle Royale
 Virgin Islands
+Pinnacles
+Hot Springs
+Haleakala
+Indiana Dunes
+Katmai
+Cuyahoga Valley
+White Sands
+Congaree
+Glacier Bay
+New River Gorge
+Black Canyon of the Gunnison|black canyon
+Biscayne
+Kenai Fjords
+North Cascades
+Wind Cave
+Voyageurs
+Wrangell-St. Elias|wrangell st elias|wrangell
+Guadalupe Mountains
 Gates of the Arctic
 Lake Clark
-Wrangell-St. Elias|wrangell st elias|wrangell
 Kobuk Valley
-American Samoa
 """, ['Name a US national park'], MIX)
 
 # ── More kinds of Closest question ──

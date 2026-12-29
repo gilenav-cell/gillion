@@ -366,121 +366,121 @@ Cheese Roll|porto's cheese roll
 """, ['Name a kind of doughnut or breakfast pastry'], FOOD)
 simple('museum', """
 The Louvre|louvre
-The Smithsonian|smithsonian
 The Metropolitan Museum of Art|the met|met|metropolitan museum
-National Air and Space Museum|air and space|air and space museum
-Museum of Natural History (New York)|american museum of natural history|natural history museum|museum of natural history
-Museum of Modern Art|moma
+The Smithsonian|smithsonian
 The British Museum|british museum
-The Guggenheim|guggenheim
-Holocaust Museum|us holocaust memorial museum|holocaust memorial museum
-Vatican Museums|vatican museum|vatican|sistine chapel
-Art Institute of Chicago|art institute
-The Field Museum|field museum
-Smithsonian Natural History Museum|national museum of natural history
-National Museum of African American History and Culture|african american history museum|african american museum|nmaahc
-Virginia Museum of Fine Arts|vmfa
-Science Museum of Virginia|science museum
-National Gallery of Art|national gallery
-The Getty|getty|getty center|getty museum
-9/11 Memorial & Museum|9 11 museum|911 museum|september 11 museum
 Rock and Roll Hall of Fame|rock hall|rock and roll hall of fame and museum
+The Guggenheim|guggenheim
+Museum of Modern Art|moma
+Museum of Natural History (New York)|american museum of natural history|natural history museum|museum of natural history
+9/11 Memorial & Museum|9 11 museum|911 museum|september 11 museum
 Baseball Hall of Fame|cooperstown|national baseball hall of fame
 Madame Tussauds|wax museum|madame tussauds wax museum
-Ripley's Believe It or Not|ripleys
-Museum of Science and Industry (Chicago)|museum of science and industry
-The Uffizi|uffizi|uffizi gallery
+National Air and Space Museum|air and space|air and space museum
+Art Institute of Chicago|art institute
 The Prado|prado
-Van Gogh Museum|van gogh
-Anne Frank House|anne frank museum|anne frank
-Tate Modern|tate
+The Uffizi|uffizi|uffizi gallery
 Musée d'Orsay|musee dorsay|orsay|dorsay
-American History Museum|national museum of american history|museum of american history
-The Franklin Institute|franklin institute
-Philadelphia Museum of Art|philadelphia art museum|rocky steps
-The Whitney|whitney
-The Intrepid|intrepid|intrepid museum
-International Spy Museum|spy museum
-The Mob Museum|mob museum
-Museum of Ice Cream
-Children's Museum of Richmond|childrens museum|childrens museum of richmond
-The Valentine|valentine museum
-American Civil War Museum|civil war museum|museum of the confederacy|tredegar
-Edgar Allan Poe Museum|poe museum
-The Hermitage|hermitage
-Rijksmuseum
-Acropolis Museum
-Natural History Museum (London)|natural history museum london
+Vatican Museums|vatican museum|vatican|sistine chapel
+Ripley's Believe It or Not|ripleys
+The Field Museum|field museum
+National Gallery of Art|national gallery
+Anne Frank House|anne frank museum|anne frank
+Holocaust Museum|us holocaust memorial museum|holocaust memorial museum
 Victoria and Albert Museum|v and a|victoria and albert
-The Broad|broad
-LACMA|los angeles county museum of art
-Academy Museum of Motion Pictures|academy museum
-Museum of Fine Arts, Boston|mfa|museum of fine arts
-Museum of Science (Boston)|museum of science|boston museum of science
-Exploratorium
-de Young Museum|de young
-SFMOMA|san francisco museum of modern art
-California Academy of Sciences|academy of sciences
-National WWII Museum|world war 2 museum|wwii museum|world war ii museum
-National Museum of the Marine Corps|marine corps museum
-Udvar-Hazy Center|udvar hazy
-Hirshhorn Museum|hirshhorn
-National Portrait Gallery|portrait gallery
-Museum of the Bible|bible museum
-National Archives|archives
-Newseum
-Pro Football Hall of Fame|football hall of fame|canton
-Basketball Hall of Fame|naismith hall of fame
-Country Music Hall of Fame
+The Getty|getty|getty center|getty museum
+Tate Modern|tate
+Museum of Science and Industry (Chicago)|museum of science and industry
+Smithsonian Natural History Museum|national museum of natural history
 Graceland
-The Henry Ford|henry ford museum|greenfield village
-Kennedy Space Center|kennedy space center visitor complex
-Space Center Houston
-Mütter Museum|mutter museum
-Museum of the American Revolution|american revolution museum
-The Alamo|alamo
-Colonial Williamsburg|williamsburg
-Jamestown Settlement|jamestown
-Monticello
+Rijksmuseum
+Natural History Museum (London)|natural history museum london
+Pro Football Hall of Fame|football hall of fame|canton
+The Intrepid|intrepid|intrepid museum
+American History Museum|national museum of american history|museum of american history
+Philadelphia Museum of Art|philadelphia art museum|rocky steps
+Basketball Hall of Fame|naismith hall of fame
+National Museum of African American History and Culture|african american history museum|african american museum|nmaahc
 Mount Vernon
-Mariners' Museum|mariners museum
-Chrysler Museum of Art|chrysler museum
+Van Gogh Museum|van gogh
+Kennedy Space Center|kennedy space center visitor complex
+The Hermitage|hermitage
+Monticello
+Udvar-Hazy Center|udvar hazy
+The Alamo|alamo
+LACMA|los angeles county museum of art
+Ellis Island|ellis island museum
+La Brea Tar Pits|tar pits
+Palace of Versailles|versailles
+Museum of Fine Arts, Boston|mfa|museum of fine arts
+The Franklin Institute|franklin institute
+Virginia Museum of Fine Arts|vmfa
+Topkapi Palace|topkapi
+The Henry Ford|henry ford museum|greenfield village
+Museum of the Bible|bible museum
+Acropolis Museum
+The Cloisters|cloisters
+Country Music Hall of Fame
+Science Museum of Virginia|science museum
+Colonial Williamsburg|williamsburg
+de Young Museum|de young
+International Spy Museum|spy museum
+The Frick|frick|frick collection
+Newseum
+Academy Museum of Motion Pictures|academy museum
+The Mob Museum|mob museum
+Guggenheim Bilbao|bilbao
+National Portrait Gallery|portrait gallery
+SFMOMA|san francisco museum of modern art
+Griffith Observatory
+The Whitney|whitney
+National WWII Museum|world war 2 museum|wwii museum|world war ii museum
+The Broad|broad
+California Academy of Sciences|academy of sciences
+American Civil War Museum|civil war museum|museum of the confederacy|tredegar
+Museum of Ice Cream
+Yad Vashem
+Centre Pompidou|pompidou
+Georgia Aquarium
+Exploratorium
+National Museum of the Marine Corps|marine corps museum
+Hirshhorn Museum|hirshhorn
+Museum of Science (Boston)|museum of science|boston museum of science
+National Civil Rights Museum|civil rights museum|lorraine motel
+Mütter Museum|mutter museum
+Institute for Contemporary Art (VCU)|ica|vcu ica
+Edgar Allan Poe Museum|poe museum
+Pergamon Museum|pergamon
+The Valentine|valentine museum
+Children's Museum of Richmond|childrens museum|childrens museum of richmond
+Crystal Bridges
+Space Center Houston
+Brooklyn Museum
+The Barnes Foundation|barnes
+World of Coca-Cola|world of coke|coca cola museum
+Reina Sofía|reina sofia
+Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
+Royal Ontario Museum|rom
+Jamestown Settlement|jamestown
+Petersen Automotive Museum|petersen
+National Archives|archives
+Shedd Aquarium
+The Dalí Museum|dali museum|dali
+Museum of Sex
+Auschwitz-Birkenau Memorial and Museum|auschwitz
+National Museum of Anthropology (Mexico City)|museum of anthropology
+Museum of the American Revolution|american revolution museum
 Nauticus
+Corning Museum of Glass|corning
+The Strong National Museum of Play|museum of play|strong museum
+High Museum of Art|high museum
+Chrysler Museum of Art|chrysler museum
+Mariners' Museum|mariners museum
+Tenement Museum
 Virginia Aquarium
 Virginia Museum of History & Culture|virginia historical society|virginia museum of history and culture
-Institute for Contemporary Art (VCU)|ica|vcu ica
-National Civil Rights Museum|civil rights museum|lorraine motel
-World of Coca-Cola|world of coke|coca cola museum
-High Museum of Art|high museum
-The Dalí Museum|dali museum|dali
-The Strong National Museum of Play|museum of play|strong museum
-Corning Museum of Glass|corning
-Crystal Bridges
-The Barnes Foundation|barnes
-The Frick|frick|frick collection
-The Cloisters|cloisters
-Brooklyn Museum
-Tenement Museum
-Museum of Sex
-Museum of Illusions
-Ellis Island|ellis island museum
-Shedd Aquarium
-Georgia Aquarium
-Griffith Observatory
-Petersen Automotive Museum|petersen
-La Brea Tar Pits|tar pits
-Royal Ontario Museum|rom
-Pergamon Museum|pergamon
-Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
-Topkapi Palace|topkapi
-National Museum of Anthropology (Mexico City)|museum of anthropology
-Palace of Versailles|versailles
-Centre Pompidou|pompidou
-Reina Sofía|reina sofia
-Guggenheim Bilbao|bilbao
-Auschwitz-Birkenau Memorial and Museum|auschwitz
-Yad Vashem
 Israel Museum
+Museum of Illusions
 """, ['Name a famous museum (anywhere in the world)'], MIX)
 simple('worldleader', """
 Adolf Hitler|hitler

@@ -199,138 +199,138 @@ Nine Men's Morris|nine mens morris
 """, ['Name a board game'], SP)
 simple('stadium', """
 Madison Square Garden|msg|the garden
-Fenway Park|fenway
 Wrigley Field|wrigley
 Yankee Stadium
-Lambeau Field|lambeau
-Rose Bowl
-Superdome|caesars superdome|mercedes benz superdome
-AT&T Stadium|att stadium|cowboys stadium|jerry world
-Dodger Stadium
-Lane Stadium
-Daytona International Speedway|daytona
-Camden Yards|oriole park
-Soldier Field
-SoFi Stadium|sofi
-Arrowhead Stadium|arrowhead
-MetLife Stadium|metlife|giants stadium|meadowlands
-Staples Center|crypto com arena|crypto arena
+Fenway Park|fenway
 Wembley Stadium|wembley
-Churchill Downs
-Indianapolis Motor Speedway|indy|the brickyard|brickyard
+SoFi Stadium|sofi
 The Colosseum|colosseum|coliseum|la coliseum|los angeles memorial coliseum
-Michigan Stadium|the big house|big house
-Cameron Indoor Stadium|cameron indoor
-Scott Stadium
-FedExField|fedex field|northwest stadium|commanders field
-Nationals Park|nats park
+MetLife Stadium|metlife|giants stadium|meadowlands
+AT&T Stadium|att stadium|cowboys stadium|jerry world
+Soldier Field
+Dodger Stadium
+Rose Bowl
+Staples Center|crypto com arena|crypto arena
+Superdome|caesars superdome|mercedes benz superdome
 Gillette Stadium|gillette
-United Center
-TD Garden|boston garden
-Capital One Arena|verizon center|mci center
 Barclays Center|barclays
-Lincoln Financial Field|the linc
-M&T Bank Stadium|m and t bank stadium
-Astrodome
-Mercedes-Benz Stadium|georgia dome
 Allegiant Stadium
-Oracle Park|at&t park|pac bell park
-Candlestick Park|candlestick
-Citi Field|shea stadium
-PNC Park
-Coors Field
-Petco Park
-Busch Stadium
-Truist Park|turner field
-Citizens Bank Park
-Heinz Field|acrisure stadium|three rivers stadium
-Mile High Stadium|empower field at mile high|mile high
-Lucas Oil Stadium|lucas oil
-U.S. Bank Stadium|us bank stadium
-Hard Rock Stadium|joe robbie stadium
-Bank of America Stadium
-Raymond James Stadium
-Lumen Field|centurylink field
-Levi's Stadium|levis stadium
-Notre Dame Stadium
-Ohio Stadium|the horseshoe|the shoe
-Beaver Stadium
-Neyland Stadium|neyland
-Bryant-Denny Stadium|bryant denny
 Death Valley|tiger stadium|memorial stadium
+Lambeau Field|lambeau
+Camden Yards|oriole park
+Daytona International Speedway|daytona
+Michigan Stadium|the big house|big house
+Indianapolis Motor Speedway|indy|the brickyard|brickyard
+Arrowhead Stadium|arrowhead
+Hard Rock Stadium|joe robbie stadium
+Mercedes-Benz Stadium|georgia dome
+Astrodome
+Citi Field|shea stadium
+Camp Nou
+Candlestick Park|candlestick
+U.S. Bank Stadium|us bank stadium
+FedExField|fedex field|northwest stadium|commanders field
+TD Garden|boston garden
+Oracle Park|at&t park|pac bell park
+Lumen Field|centurylink field
+Old Trafford
+Levi's Stadium|levis stadium
+United Center
+Anfield
+Lincoln Financial Field|the linc
+Rogers Centre|skydome
+Highmark Stadium|ralph wilson stadium|rich stadium
+Maracanã|maracana
+Lucas Oil Stadium|lucas oil
+Capital One Arena|verizon center|mci center
+Heinz Field|acrisure stadium|three rivers stadium
+Tropicana Field|the trop
+Petco Park
+Wells Fargo Center|spectrum
+Minute Maid Park|daikin park|enron field
+RFK Stadium|rfk
+Ohio Stadium|the horseshoe|the shoe
+Truist Park|turner field
+Nationals Park|nats park
+Raymond James Stadium
+Busch Stadium
+Coors Field
+M&T Bank Stadium|m and t bank stadium
+The Forum|kia forum
+Bank of America Stadium
+Lane Stadium
+Beaver Stadium
+Citizens Bank Park
+Churchill Downs
+Chase Center|oracle arena
+Nissan Stadium
+State Farm Stadium
+Stamford Bridge
+San Siro
+Allianz Arena
+PNC Park
+Intuit Dome
+NRG Stadium|reliant stadium
+Emirates Stadium
+Scott Stadium
+Angel Stadium
+Neyland Stadium|neyland
+Santiago Bernabéu|bernabeu
+Polo Grounds
+Cameron Indoor Stadium|cameron indoor
+Globe Life Field
+Mile High Stadium|empower field at mile high|mile high
+Comiskey Park|guaranteed rate field|us cellular field
+Bryant-Denny Stadium|bryant denny
+T-Mobile Park|safeco field
+Notre Dame Stadium
+Melbourne Cricket Ground|mcg
+American Family Field|miller park
+Climate Pledge Arena|key arena
+Little Caesars Arena|joe louis arena|palace of auburn hills
 The Swamp|ben hill griffin stadium
-Dean Dome|dean smith center
+Talladega|talladega superspeedway
+Chase Field|bank one ballpark
+Comerica Park
+Pimlico
+Target Field|metrodome
+Arthur Ashe Stadium|arthur ashe|flushing meadows
+Kauffman Stadium
+Progressive Field|jacobs field|the jake
+Bristol Motor Speedway|bristol
 Rupp Arena
-Allen Fieldhouse|phog allen fieldhouse
+Scotiabank Arena|air canada centre
+Kyle Field
+Belmont Park
+Martinsville Speedway|martinsville
+Ebbets Field
+Dean Dome|dean smith center
+Kaseya Center|american airlines arena
+T-Mobile Arena
+Richmond Raceway
+Ford Field|silverdome|pontiac silverdome
+Great American Ball Park
 John Paul Jones Arena|jpj
+Allen Fieldhouse|phog allen fieldhouse
 Siegel Center|stuart siegel center|the stu
 The Diamond|diamond
-Martinsville Speedway|martinsville
-Richmond Raceway
-Bristol Motor Speedway|bristol
-Talladega|talladega superspeedway
-Pimlico
-Belmont Park
-Old Trafford
-Camp Nou
-Santiago Bernabéu|bernabeu
-Anfield
-Maracanã|maracana
 Centre Court|wimbledon|all england club
-Arthur Ashe Stadium|arthur ashe|flushing meadows
-Chase Center|oracle arena
-The Forum|kia forum
-Wells Fargo Center|spectrum
-Rogers Centre|skydome
-Kauffman Stadium
-Tropicana Field|the trop
-Comiskey Park|guaranteed rate field|us cellular field
-Progressive Field|jacobs field|the jake
-Great American Ball Park
-Comerica Park
-Target Field|metrodome
-Minute Maid Park|daikin park|enron field
-Globe Life Field
-T-Mobile Park|safeco field
-Chase Field|bank one ballpark
-Angel Stadium
-American Family Field|miller park
-State Farm Stadium
-NRG Stadium|reliant stadium
-Nissan Stadium
-Highmark Stadium|ralph wilson stadium|rich stadium
+Ball Arena|pepsi center
+Bell Centre
+Kingdome
 Paycor Stadium|paul brown stadium
-Ford Field|silverdome|pontiac silverdome
+American Airlines Center
 Sanford Stadium
-Kyle Field
+Carrier Dome|jma wireless dome
+Smoothie King Center
 Doak Campbell Stadium|doak
 Autzen Stadium|autzen
-Carrier Dome|jma wireless dome
+Veterans Stadium|the vet
+Bird's Nest|birds nest|beijing national stadium
+Fiserv Forum|bradley center
 Hinkle Fieldhouse|hinkle
 The Palestra|palestra
 Pauley Pavilion
-T-Mobile Arena
-Ball Arena|pepsi center
-Little Caesars Arena|joe louis arena|palace of auburn hills
-Fiserv Forum|bradley center
-Kaseya Center|american airlines arena
-American Airlines Center
-Smoothie King Center
-Intuit Dome
-Climate Pledge Arena|key arena
-Bell Centre
-Scotiabank Arena|air canada centre
-Ebbets Field
-Polo Grounds
-RFK Stadium|rfk
-Veterans Stadium|the vet
-Kingdome
-Allianz Arena
-San Siro
-Stamford Bridge
-Emirates Stadium
-Melbourne Cricket Ground|mcg
-Bird's Nest|birds nest|beijing national stadium
 CarMax Park|carmax
 """, ['Name a famous stadium, arena, ballpark or racetrack'], SP)
 simple('sportsgear', """
