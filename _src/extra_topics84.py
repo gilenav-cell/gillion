@@ -37878,490 +37878,490 @@ Tennis racket
 """)
 
 _rare_turn("Name a children's book or kids' book series", POP, 'd_kidsbooks', """
-The Cat in the Hat|cat in the hat
-Green Eggs and Ham
-Goodnight Moon
-The Very Hungry Caterpillar|very hungry caterpillar|hungry caterpillar
-Where the Wild Things Are
 Harry Potter|harry potter and the sorcerer's stone
-Charlotte's Web|charlottes web
-The Giving Tree|giving tree
-Curious George
+Percy Jackson|the lightning thief|percy jackson and the olympians
+Alice's Adventures in Wonderland|alice in wonderland
+Jumanji
 Winnie-the-Pooh|winnie the pooh
-The Lorax|lorax
-Oh, the Places You'll Go!|oh the places you'll go|oh the places youll go
-How the Grinch Stole Christmas!|how the grinch stole christmas|the grinch
-One Fish Two Fish Red Fish Blue Fish|one fish two fish
-If You Give a Mouse a Cookie
-Brown Bear, Brown Bear, What Do You See?|brown bear brown bear|brown bear
-Chicka Chicka Boom Boom
-The Polar Express|polar express
+The Wild Robot|wild robot
+The Hobbit
+The Little Prince|little prince
+Little Women
+Treasure Island
 Diary of a Wimpy Kid
+Cinderella
+Anne of Green Gables
+Moomin|the moomins|finn family moomintroll
+Tintin|the adventures of tintin
+Hansel and Gretel
+A Series of Unfortunate Events|series of unfortunate events|lemony snicket
+The Giver
+Little Red Riding Hood
+The Wonderful Wizard of Oz|the wizard of oz|wizard of oz
+Gulliver's Travels|gullivers travels
+Little House on the Prairie|little house in the big woods|little house
+Charlie and the Chocolate Factory
+Robinson Crusoe
+Peter Pan
+Charlotte's Web|charlottes web
+The Lorax|lorax
+Bambi
+Paddington|a bear called paddington|paddington bear
+Thomas the Tank Engine|the railway series|thomas and friends
+Amazing Grace
+Asterix
+Where's Waldo?|wheres waldo|where's wally
+Snow White
+Warriors|warrior cats
+The Lion, the Witch and the Wardrobe|the lion the witch and the wardrobe|narnia|the chronicles of narnia|chronicles of narnia
+Miffy
+A Christmas Carol|christmas carol
+The Little Mermaid|little mermaid
+Pinocchio|the adventures of pinocchio
+The Cat in the Hat|cat in the hat
+The Jungle Book|jungle book
+Pippi Longstocking
+The Smurfs|smurfs
+Tom Sawyer|the adventures of tom sawyer
+Goldilocks and the Three Bears|goldilocks
+The Faraway Tree|magic faraway tree
+The Secret Garden|secret garden
+Aesop's Fables|aesops fables
+Redwall
+The Nutcracker|nutcracker
+The Wind in the Willows|wind in the willows
+Curious George
+A Wrinkle in Time|wrinkle in time
+The Very Hungry Caterpillar|very hungry caterpillar|hungry caterpillar
+Nancy Drew
 Goosebumps
 Captain Underpants
-Dog Man
-Magic Tree House
-Junie B. Jones|junie b jones
-Clifford the Big Red Dog|clifford
-The Berenstain Bears|berenstain bears
-Horton Hears a Who!|horton hears a who
-Hop on Pop
-Fox in Socks
-Corduroy
-Madeline
-The Tale of Peter Rabbit|peter rabbit
-The Little Engine That Could|little engine that could
-Amelia Bedelia
-Frog and Toad|frog and toad are friends
-Little Bear
-Arthur|arthur's nose
-Franklin|franklin the turtle
-The Rainbow Fish|rainbow fish
-Love You Forever
-Guess How Much I Love You
-Pat the Bunny
-The Snowy Day|snowy day
-Make Way for Ducklings
-Blueberries for Sal
-Mike Mulligan and His Steam Shovel|mike mulligan
-Harold and the Purple Crayon
-The Story of Ferdinand|ferdinand
-Caps for Sale
-Alexander and the Terrible, Horrible, No Good, Very Bad Day|alexander and the terrible horrible no good very bad day|alexander and the terrible horrible
-Cloudy with a Chance of Meatballs
-Jumanji
-The Mitten
-Stellaluna
-Strega Nona
-Miss Nelson Is Missing!|miss nelson is missing
-The True Story of the Three Little Pigs|true story of the 3 little pigs
-The Stinky Cheese Man|stinky cheese man
-Don't Let the Pigeon Drive the Bus!|dont let the pigeon drive the bus|pigeon books
-Elephant and Piggie|elephant & piggie
-Knuffle Bunny
-Pete the Cat
-Llama Llama Red Pajama|llama llama
-The Gruffalo|gruffalo
-Room on the Broom
-Paddington|a bear called paddington|paddington bear
-The Wind in the Willows|wind in the willows
-Alice's Adventures in Wonderland|alice in wonderland
-Peter Pan
-The Wonderful Wizard of Oz|the wizard of oz|wizard of oz
-Charlie and the Chocolate Factory
-James and the Giant Peach
+Shrek!|shrek
+Howl's Moving Castle|howls moving castle
+Jack and the Beanstalk
+Wings of Fire
 Matilda
-The BFG|bfg
-Fantastic Mr. Fox|fantastic mr fox
-The Witches
-Stuart Little
-The Trumpet of the Swan|trumpet of the swan
-Little House on the Prairie|little house in the big woods|little house
-Anne of Green Gables
-The Secret Garden|secret garden
-A Little Princess
-Heidi
-Pippi Longstocking
-Black Beauty
-Treasure Island
-The Lion, the Witch and the Wardrobe|the lion the witch and the wardrobe|narnia|the chronicles of narnia|chronicles of narnia
-The Hobbit
-A Wrinkle in Time|wrinkle in time
-Bridge to Terabithia
-Tuck Everlasting
+The Famous Five|famous five
+Oh, the Places You'll Go!|oh the places you'll go|oh the places youll go
 Holes
+Magic Tree House
+Eragon
+Animorphs
+Heidi
+A Wizard of Earthsea|earthsea
 Hatchet
-The Giver
-Number the Stars
-Island of the Blue Dolphins
+The Neverending Story|neverending story
+The Three Little Pigs|three little pigs
+Coraline
+How to Train Your Dragon
+Anpanman
+The Hardy Boys|hardy boys
+Bridge to Terabithia
+The Giving Tree|giving tree
+The Boy Who Cried Wolf
+Dog Man
+Artemis Fowl
+Where the Wild Things Are
+The Berenstain Bears|berenstain bears
 Where the Red Fern Grows
-Old Yeller
-Sounder
-Shiloh
+Struwwelpeter
+The BFG|bfg
+Frog and Toad|frog and toad are friends
+Wonder
+The Chronicles of Prydain|the book of three|the black cauldron
+Clifford the Big Red Dog|clifford
+The Gruffalo|gruffalo
+James and the Giant Peach
+Geronimo Stilton
+Biscuit
+The Baby-Sitters Club|babysitters club|baby sitters club
+The Velveteen Rabbit|velveteen rabbit
+Mr. Men|mr men|little miss|mr. tickle
+Green Eggs and Ham
+The Golden Compass|golden compass|his dark materials
+The Phantom Tollbooth|phantom tollbooth
+Stuart Little
+The Boxcar Children|boxcar children
+Are You There God? It's Me, Margaret.|are you there god its me margaret
+The Witches
+Ping|the story about ping
+American Girl|american girl books
+Swiss Family Robinson|the swiss family robinson
+Bone
+A Little Princess
+Tuck Everlasting
+Island of the Blue Dolphins
+Stone Soup
+The Ugly Duckling|ugly duckling
+Mary Poppins
+The Tortoise and the Hare|tortoise and the hare
+Ranger's Apprentice|rangers apprentice
+The Rainbow Fish|rainbow fish
+Pete the Cat
+Black Beauty
+Fantastic Mr. Fox|fantastic mr fox
+Goodnight Moon
+Mother Goose|mother goose nursery rhymes
+Chicken Little|henny penny
+The City of Ember|city of ember
+How the Grinch Stole Christmas!|how the grinch stole christmas|the grinch
+Choose Your Own Adventure
+Mrs. Frisby and the Rats of NIMH|rats of nimh|secret of nimh
+Rudolph the Red-Nosed Reindeer|rudolph
+Love You Forever
+A Bad Case of Stripes|bad case of stripes
+Ten Apples Up On Top!|ten apples up on top
+The 39 Clues|39 clues
+Three Billy Goats Gruff
+Doctor Dolittle|dr. dolittle|dr dolittle
+The Tale of Peter Rabbit|peter rabbit
+The Spiderwick Chronicles|spiderwick chronicles
+The Worst Witch|worst witch
+If You Give a Mouse a Cookie
+Horton Hears a Who!|horton hears a who
+Deltora Quest
+Keeper of the Lost Cities
+Tikki Tikki Tembo
+The Gingerbread Man|gingerbread man
+Flat Stanley
+Dork Diaries
+The Little Engine That Could|little engine that could
+Guardians of Ga'Hoole|guardians of ga hoole
+My Side of the Mountain
+The One and Only Ivan|one and only ivan
+Number the Stars
+The Railway Children|railway children
+The Last Kids on Earth|last kids on earth
+Goodnight Mister Tom
+The Iron Man|iron giant|the iron giant
+We're Going on a Bear Hunt|were going on a bear hunt|going on a bear hunt
+The Bad Guys|bad guys
+Eloise
+The Borrowers|borrowers
+Amelia Bedelia
+The Land of Stories|land of stories
+The Westing Game|westing game
+The Story of Ferdinand|ferdinand
 Because of Winn-Dixie|because of winn dixie
 The Tale of Despereaux|tale of despereaux
-Ramona Quimby, Age 8|ramona quimby|ramona|beezus and ramona|ramona the pest
-The Mouse and the Motorcycle|mouse and the motorcycle
-Henry Huggins
-Tales of a Fourth Grade Nothing
-Superfudge
-Are You There God? It's Me, Margaret.|are you there god its me margaret
-Freckle Juice
-Harriet the Spy
-From the Mixed-Up Files of Mrs. Basil E. Frankweiler|from the mixed up files|mixed-up files
-The Westing Game|westing game
-The Phantom Tollbooth|phantom tollbooth
-Mrs. Frisby and the Rats of NIMH|rats of nimh|secret of nimh
-The Boxcar Children|boxcar children
-Nancy Drew
-The Hardy Boys|hardy boys
-Encyclopedia Brown
-The Baby-Sitters Club|babysitters club|baby sitters club
-Sweet Valley Twins|sweet valley high|sweet valley
-Animorphs
-A Series of Unfortunate Events|series of unfortunate events|lemony snicket
-Percy Jackson|the lightning thief|percy jackson and the olympians
-Wonder
-The One and Only Ivan|one and only ivan
-Wings of Fire
-Warriors|warrior cats
-The Borrowers|borrowers
-Mary Poppins
-Doctor Dolittle|dr. dolittle|dr dolittle
-The Jungle Book|jungle book
-Where the Sidewalk Ends
-Just So Stories
-Pinocchio|the adventures of pinocchio
-Bambi
-The Velveteen Rabbit|velveteen rabbit
-The Little Prince|little prince
-Babar|the story of babar
-Eloise
-Olivia
-Lyle, Lyle, Crocodile|lyle lyle crocodile
-Sylvester and the Magic Pebble
-Shrek!|shrek
-The Paper Bag Princess|paper bag princess
-Chrysanthemum
-Lilly's Purple Plastic Purse
-Owl Moon
-Mr. Popper's Penguins|mr poppers penguins
-Sarah, Plain and Tall|sarah plain and tall
-Mrs. Piggle-Wiggle|mrs piggle wiggle
-Little Critter|just me and my dad
-Where's Spot?|wheres spot|spot
-Where's Waldo?|wheres waldo|where's wally
-I Spy
-Good Night, Gorilla|good night gorilla|goodnight gorilla
-Go, Dog. Go!|go dog go
-Are You My Mother?|are you my mother
-Put Me in the Zoo
-The Poky Little Puppy|poky little puppy
-Richard Scarry's Busytown|busytown|richard scarry|cars and trucks and things that go|what do people do all day
-The Monster at the End of This Book|monster at the end of this book
-There's a Wocket in My Pocket!|theres a wocket in my pocket
-Yertle the Turtle
-The Sneetches|sneetches
-Horton Hatches the Egg
-Dr. Seuss's ABC|dr seuss abc
-Mr. Brown Can Moo! Can You?|mr brown can moo
-Ten Apples Up On Top!|ten apples up on top
-The Foot Book|foot book
-Thomas the Tank Engine|the railway series|thomas and friends
+The Little Red Hen|little red hen
+Momo
+The Saddle Club|saddle club
+The Graveyard Book|graveyard book
 Dragons Love Tacos
-The Day the Crayons Quit|day the crayons quit
+Amulet
 Giraffes Can't Dance|giraffes cant dance
-The Wonky Donkey|wonky donkey
-The Pout-Pout Fish|pout pout fish
+Gentle Ben
+Encyclopedia Brown
 Goodnight, Goodnight, Construction Site|goodnight goodnight construction site
 Little Blue Truck
-Press Here
-We're Going on a Bear Hunt|were going on a bear hunt|going on a bear hunt
-The Tiger Who Came to Tea|tiger who came to tea
-Dear Zoo
-Elmer|elmer the patchwork elephant
-Miffy
-The Snowman
-Fancy Nancy
-Pinkalicious
-Skippyjon Jones
-Splat the Cat
-Froggy Gets Dressed|froggy
-Biscuit
-Henry and Mudge
-Nate the Great
-Cam Jansen
-Flat Stanley
-The Magic School Bus|magic school bus
-Ivy and Bean|ivy + bean
-Judy Moody
-Geronimo Stilton
-Bad Kitty
-Big Nate
-The Bad Guys|bad guys
-Smile
-The Last Kids on Earth|last kids on earth
-I Survived
-Who Was...?|who was|who was books
-Choose Your Own Adventure
-Sideways Stories from Wayside School|wayside school
-How to Eat Fried Worms
-The Indian in the Cupboard|indian in the cupboard
-The Chocolate Touch|chocolate touch
-Stone Fox
-Hank the Cowdog
-Redwall
-Artemis Fowl
-Eragon
+The Miraculous Journey of Edward Tulane|edward tulane
+Harold and the Purple Crayon
+The Invention of Hugo Cabret|hugo cabret
+The Sneetches|sneetches
+No, David!|no david
+Bunnicula
+Dick and Jane|fun with dick and jane
+The Secret Seven|secret seven
 Inkheart
-The Golden Compass|golden compass|his dark materials
-Coraline
-The Graveyard Book|graveyard book
-Howl's Moving Castle|howls moving castle
-Ella Enchanted
-Esperanza Rising
-Maniac Magee
-Frindle
-Bud, Not Buddy|bud not buddy
-Roll of Thunder, Hear My Cry|roll of thunder hear my cry
-The Watsons Go to Birmingham|watsons go to birmingham
-Walk Two Moons
-Hoot
-The Secret of the Old Clock|secret of the old clock
-The Little Mermaid|little mermaid
-The Ugly Duckling|ugly duckling
-Cinderella
-Snow White
-The Three Little Pigs|three little pigs
-Goldilocks and the Three Bears|goldilocks
-Little Red Riding Hood
-Hansel and Gretel
-Jack and the Beanstalk
-Mother Goose|mother goose nursery rhymes
-Aesop's Fables|aesops fables
-The Tortoise and the Hare|tortoise and the hare
 The Night Before Christmas|twas the night before christmas|a visit from st. nicholas
-Rudolph the Red-Nosed Reindeer|rudolph
-The Elf on the Shelf|elf on the shelf
+Big Nate
+Swallows and Amazons
+Tales of a Fourth Grade Nothing
+Where the Sidewalk Ends
+Strega Nona
+The Indian in the Cupboard|indian in the cupboard
+Madeline
+Ella Enchanted
+From the Mixed-Up Files of Mrs. Basil E. Frankweiler|from the mixed up files|mixed-up files
+Junie B. Jones|junie b jones
+Gregor the Overlander|the underland chronicles
+Alexander and the Terrible, Horrible, No Good, Very Bad Day|alexander and the terrible horrible no good very bad day|alexander and the terrible horrible
+Esperanza Rising
+The Dark Is Rising|dark is rising
+Cloudy with a Chance of Meatballs
+Pat the Bunny
+Corduroy
+Sideways Stories from Wayside School|wayside school
+The Tiger Who Came to Tea|tiger who came to tea
+Old Yeller
+One Fish Two Fish Red Fish Blue Fish|one fish two fish
+I Survived
+Where's Spot?|wheres spot|spot
+Just So Stories
+Brown Bear, Brown Bear, What Do You See?|brown bear brown bear|brown bear
+Little Golden Books|little golden book
+The Water-Babies|water babies
+Fablehaven
+Frindle
+Maniac Magee
+Roll of Thunder, Hear My Cry|roll of thunder hear my cry
+Johnny Tremain
+Horrid Henry
+War Horse
+Zog
+Max and Moritz
+I Spy
+Superfudge
+The Trumpet of the Swan|trumpet of the swan
+The Polar Express|polar express
+The Yearling|yearling
+Stig of the Dump
+Elmer|elmer the patchwork elephant
+Yertle the Turtle
+Elephant and Piggie|elephant & piggie
+Hairy Maclary|hairy maclary from donaldson's dairy
+Harriet the Spy
+Five Children and It
 Frosty the Snowman
-The Nutcracker|nutcracker
-A Christmas Carol|christmas carol
-The Boy Who Cried Wolf
-Stone Soup
-The Gingerbread Man|gingerbread man
-The Little Red Hen|little red hen
-Chicken Little|henny penny
-Three Billy Goats Gruff
-Tikki Tikki Tembo
-The Five Chinese Brothers
-Ping|the story about ping
-Millions of Cats
-The Runaway Bunny|runaway bunny
-Big Red Barn
-The Carrot Seed
-A Hole Is to Dig
-Chicken Soup with Rice
+Pendragon
+Horrible Histories
+Rainbow Magic|rainbow fairies
+Little Bear
+The Snowman
+Sarah, Plain and Tall|sarah plain and tall
+Chicka Chicka Boom Boom
+Make Way for Ducklings
+The Mouse and the Motorcycle|mouse and the motorcycle
+Cat Kid Comic Club
+Totto-Chan|totto chan
+The Magic School Bus|magic school bus
+The Bad Seed|bad seed
 In the Night Kitchen
-Swimmy
-Frederick
+Tom Gates
+Bud, Not Buddy|bud not buddy
+Room on the Broom
+Septimus Heap
+The Five Chinese Brothers
+Stellaluna
+The Paper Bag Princess|paper bag princess
+Guess How Much I Love You
+Walk Two Moons
+Big Red Barn
+The Witch of Blackbird Pond|witch of blackbird pond
+The Stinky Cheese Man|stinky cheese man
+Chicken Soup with Rice
+Stick Man
+The Cay
+Horton Hatches the Egg
 Leo the Late Bloomer
-Harry the Dirty Dog
-Danny and the Dinosaur
+Tracy Beaker|the story of tracy beaker
+Dear America
 Sammy the Seal
 Morris the Moose
-A Fish Out of Water
+The Mysterious Benedict Society|mysterious benedict society
 Robert the Rose Horse
 The Best Nest
 Big Dog... Little Dog|big dog little dog
-The Snail and the Whale|snail and the whale
-Stick Man
-Zog
-The Smartest Giant in Town
-Guess Who?|guess who
+Misty of Chincoteague
+The Watsons Go to Birmingham|watsons go to birmingham
+Don't Let the Pigeon Drive the Bus!|dont let the pigeon drive the bus|pigeon books
+Le Petit Nicolas|little nicholas
+Mike Mulligan and His Steam Shovel|mike mulligan
+Hoot
+Little Critter|just me and my dad
+The Secret of the Old Clock|secret of the old clock
+Beast Quest
+I Want My Hat Back
+The School for Good and Evil|school for good and evil
+Mog the Forgetful Cat|mog
+Go, Dog. Go!|go dog go
+The Elf on the Shelf|elf on the shelf
+The 13-Storey Treehouse|13 story treehouse|treehouse series
+How to Eat Fried Worms
+The Snowy Day|snowy day
+The Couch Potato
+Charlie Bone|children of the red king
 Peepo|peek-a-boo
 Each Peach Pear Plum
-Burglar Bill
-Funnybones
-The Jolly Postman|jolly postman
-Meg and Mog
-Mog the Forgetful Cat|mog
-Mr. Men|mr men|little miss|mr. tickle
-Noddy
-The Famous Five|famous five
-The Secret Seven|secret seven
-The Faraway Tree|magic faraway tree
-Swallows and Amazons
-The Railway Children|railway children
-Five Children and It
-The Water-Babies|water babies
-Tom's Midnight Garden
-Goodnight Mister Tom
-War Horse
-The Iron Man|iron giant|the iron giant
-Stig of the Dump
-The Worst Witch|worst witch
-Horrid Henry
-Tracy Beaker|the story of tracy beaker
-Horrible Histories
-Beast Quest
-Rainbow Magic|rainbow fairies
-How to Train Your Dragon
-Gangsta Granny
-Mr Stink
-Billionaire Boy
-The Boy in the Dress
-Tom Gates
-Dork Diaries
-Timmy Failure
-The 13-Storey Treehouse|13 story treehouse|treehouse series
+The Incredible Journey|incredible journey
+Sylvester and the Magic Pebble
+Mrs. Piggle-Wiggle|mrs piggle wiggle
+Arthur|arthur's nose
+Mr. Popper's Penguins|mr poppers penguins
+Fancy Nancy
+The Black Stallion|black stallion
+Skippyjon Jones
+The True Story of the Three Little Pigs|true story of the 3 little pigs
+Caps for Sale
+Fox in Socks
 Emil and the Detectives
-Moomin|the moomins|finn family moomintroll
-The Neverending Story|neverending story
-Momo
-Struwwelpeter
-Max and Moritz
-Asterix
-Tintin|the adventures of tintin
-The Smurfs|smurfs
-Le Petit Nicolas|little nicholas
-Anpanman
-Guri and Gura
-Totto-Chan|totto chan
-Possum Magic
-Blinky Bill
+Meg and Mog
 The Magic Pudding
-Snugglepot and Cuddlepie
-Hairy Maclary|hairy maclary from donaldson's dairy
+Lyle, Lyle, Crocodile|lyle lyle crocodile
+Hank the Cowdog
+The Sisters Grimm|sisters grimm
+Blinky Bill
+Are You My Mother?|are you my mother
+Smile
+Tom's Midnight Garden
+Shiloh
+The Poky Little Puppy|poky little puppy
+The Runaway Bunny|runaway bunny
+The Monster at the End of This Book|monster at the end of this book
+Spy School
+Stone Fox
+The Boy in the Dress
+The Cricket in Times Square|cricket in times square
+The Sign of the Beaver|sign of the beaver
+Funnybones
+Ivy and Bean|ivy + bean
+Mercy Watson
+Nate the Great
+Gangsta Granny
+Roller Girl
+Blueberries for Sal
+Drama
 The Very Busy Spider|very busy spider
-The Grouchy Ladybug|grouchy ladybug
+Hop on Pop
 The Very Quiet Cricket
-Papa, Please Get the Moon for Me
+Knuffle Bunny
 From Head to Toe
-Polar Bear, Polar Bear, What Do You Hear?|polar bear polar bear
-Panda Bear, Panda Bear, What Do You See?|panda bear panda bear
-Time for Bed
-Moo, Baa, La La La!|moo baa la la la
+A Fish Out of Water
+New Kid
+The Zack Files|zack files
+Sweet Valley Twins|sweet valley high|sweet valley
 The Going to Bed Book|going to bed book
-Barnyard Dance
+Julie of the Wolves
 But Not the Hippopotamus
 Hippos Go Berserk
 Sheep in a Jeep
 Click, Clack, Moo: Cows That Type|click clack moo
 Duck on a Bike
-Giggle, Giggle, Quack
+Lilly's Purple Plastic Purse
 Bear Snores On
-The Napping House|napping house
-King Bidgood's in the Bathtub
-Bark, George|bark george
+Judy Moody
+Pinkalicious
+The Day the Crayons Quit|day the crayons quit
 Tacky the Penguin
-Officer Buckle and Gloria
-No, David!|no david
+Snugglepot and Cuddlepie
+The Mitten
 David Goes to School
-The Kissing Hand|kissing hand
+The Snail and the Whale|snail and the whale
 First Day Jitters
 The Night Before Kindergarten
 Miss Bindergarten Gets Ready for Kindergarten|miss bindergarten
 The Recess Queen
-A Bad Case of Stripes|bad case of stripes
+Millions of Cats
 Thank You, Mr. Falker
 The Keeping Quilt
-Amazing Grace
-Tar Beach
+Billionaire Boy
+Chrysanthemum
 The Name Jar
-Last Stop on Market Street
-The Dot
-Ish
-Not a Box
+The Penderwicks|penderwicks
+Lunch Lady
+My Friend Flicka
+Lassie Come-Home|lassie
 Iggy Peck, Architect|iggy peck architect
 Rosie Revere, Engineer|rosie revere engineer
-Ada Twist, Scientist|ada twist scientist
-The Bad Seed|bad seed
-The Good Egg|good egg
-The Couch Potato
+Summer of the Monkeys
+Pax
+The Grouchy Ladybug|grouchy ladybug
+El Deafo
 Grumpy Monkey
 We Don't Eat Our Classmates
 The Book with No Pictures|book with no pictures
-I Want My Hat Back
-This Is Not My Hat
-Extra Yarn
-Journey
-The Invention of Hugo Cabret|hugo cabret
-Wonderstruck
-The Wild Robot|wild robot
-Flora & Ulysses|flora and ulysses
-The Miraculous Journey of Edward Tulane|edward tulane
-Pax
-Front Desk
-New Kid
-El Deafo
-Roller Girl
-Drama
-Sisters
-Guts
-Ghosts
-Amulet
-Bone
-Hilo
-Lunch Lady
-Babymouse
-Owly
-Narwhal and Jelly|narwhal: unicorn of the sea
-Cat Kid Comic Club
-InvestiGators|investigators
-The Princess in Black|princess in black
-Mercy Watson
-Bink & Gollie|bink and gollie
-Clementine
-Stink
-Horrible Harry
-Marvin Redpost
-The Zack Files|zack files
-Bunnicula
-The Celery Stalks at Midnight
-The Cricket in Times Square|cricket in times square
-Rabbit Hill
-Misty of Chincoteague
-King of the Wind
-The Black Stallion|black stallion
-My Friend Flicka
-Lassie Come-Home|lassie
-The Incredible Journey|incredible journey
-Julie of the Wolves
-My Side of the Mountain
-The Sign of the Beaver|sign of the beaver
-Johnny Tremain
-The Witch of Blackbird Pond|witch of blackbird pond
-Caddie Woodlawn
-Call It Courage
-The Cay
-Summer of the Monkeys
 Rascal
-Gentle Ben
-The Yearling|yearling
-Little Women
-Tom Sawyer|the adventures of tom sawyer
-Swiss Family Robinson|the swiss family robinson
-Robinson Crusoe
-Gulliver's Travels|gullivers travels
-The Chronicles of Prydain|the book of three|the black cauldron
-The Dark Is Rising|dark is rising
-A Wizard of Earthsea|earthsea
-The Mysterious Benedict Society|mysterious benedict society
-The Penderwicks|penderwicks
-Savvy
-The City of Ember|city of ember
-Gregor the Overlander|the underland chronicles
-Fablehaven
-Keeper of the Lost Cities
-The School for Good and Evil|school for good and evil
-The Land of Stories|land of stories
-Spy School
-The 39 Clues|39 clues
+This Is Not My Hat
+Guts
+Flora & Ulysses|flora and ulysses
+Franklin|franklin the turtle
+The Chocolate Touch|chocolate touch
+Frederick
+Wonderstruck
+Caddie Woodlawn
+Bad Kitty
+Sisters
+The Princess in Black|princess in black
+Ada Twist, Scientist|ada twist scientist
+Cam Jansen
+Good Night, Gorilla|good night gorilla|goodnight gorilla
+Sounder
+Dr. Seuss's ABC|dr seuss abc
+There's a Wocket in My Pocket!|theres a wocket in my pocket
+The Wonky Donkey|wonky donkey
+InvestiGators|investigators
+Ramona Quimby, Age 8|ramona quimby|ramona|beezus and ramona|ramona the pest
+Ghosts
+Front Desk
+Freckle Juice
+Narwhal and Jelly|narwhal: unicorn of the sea
 Owl Babies
-Ranger's Apprentice|rangers apprentice
-Guardians of Ga'Hoole|guardians of ga hoole
-Deltora Quest
-Pendragon
-The Spiderwick Chronicles|spiderwick chronicles
-Septimus Heap
-Charlie Bone|children of the red king
-The Sisters Grimm|sisters grimm
+Timmy Failure
+The Jolly Postman|jolly postman
+Possum Magic
+Last Stop on Market Street
+Henry Huggins
+The Dot
+Harry the Dirty Dog
+Who Was...?|who was|who was books
+Babar|the story of babar
+Mr. Brown Can Moo! Can You?|mr brown can moo
+Swimmy
+Polar Bear, Polar Bear, What Do You Hear?|polar bear polar bear
+Richard Scarry's Busytown|busytown|richard scarry|cars and trucks and things that go|what do people do all day
+Call It Courage
+Mr Stink
+Henry and Mudge
+Papa, Please Get the Moon for Me
+Panda Bear, Panda Bear, What Do You See?|panda bear panda bear
+Miss Nelson Is Missing!|miss nelson is missing
+The Kissing Hand|kissing hand
+King of the Wind
+Owl Moon
+Clementine
+The Pout-Pout Fish|pout pout fish
+Tar Beach
+Babymouse
+The Foot Book|foot book
+Press Here
+Guri and Gura
+The Napping House|napping house
+Burglar Bill
+Danny and the Dinosaur
+Olivia
+Savvy
+Officer Buckle and Gloria
+Marvin Redpost
+The Smartest Giant in Town
+Rabbit Hill
+Froggy Gets Dressed|froggy
+Dear Zoo
+Horrible Harry
+Barnyard Dance
+Bob Books
+Moo, Baa, La La La!|moo baa la la la
+Guess Who?|guess who
+Hilo
+Journey
+Splat the Cat
+Extra Yarn
+Owly
+The Carrot Seed
+Put Me in the Zoo
+A Hole Is to Dig
+Noddy
+Giggle, Giggle, Quack
+Pony Pals
+Highlights|highlights magazine
+King Bidgood's in the Bathtub
+Not a Box
 Whatever After
 The Never Girls
 On the Night You Were Born
 Magic Kitten
 Puppy Place
-Pony Pals
-The Saddle Club|saddle club
+Stink
+Ish
 The Wonderful Things You Will Be|wonderful things you will be
-American Girl|american girl books
-Dear America
-Little Golden Books|little golden book
+Bark, George|bark george
+The Good Egg|good egg
+Bink & Gollie|bink and gollie
 Step into Reading
-Bob Books
+Llama Llama Red Pajama|llama llama
 I Love You to the Moon and Back
-Dick and Jane|fun with dick and jane
-Highlights|highlights magazine
+Time for Bed
+The Celery Stalks at Midnight
 """, """
 The Great Gatsby
 1984

@@ -1415,3 +1415,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done: d_michaels d_chrises d_toms (--hints zzznone --maxname = most-read page with exactly that name, incl. redirect target), d_canimals, d_banimals (--hints zzznone + fixes).
 - Remaining Daily lists with a usable measure: d_twowordcities, d_scities (US cities: need "X, State" resolver - extend place() REGIONS with US states via a flag), d_foreigncars, d_before1900 (--maxname), d_kidsbooks, d_tvparents (characters - probably skip), d_numbersongs, d_holidays (wiki ok?). Then days 29-32 regular lists (childstar, eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmascot?, disneyride?, sportsmovie, vegas...) - NOTE coach is frozen? (frozen list names: oscaractor salad sleuth wrestlemove warmovie milbase casino instr fabric telecom) -> coach is fine.
 - Then today's day-3 lists once 30 Dec starts: d_funnywomen d_uscars d_ukbands d_nintendo d_womenathletes.
+
+## Build 271 shipped (29 Dec ~4:00pm ET)
+- Done: d_twowordcities, d_scities (--hints city --usplace: "X <US state>" pages whose title starts with the answer), d_before1900 (--maxname).
+- Tried and REVERTED with unrank.py (too many wrong pages): d_foreigncars, d_numbersongs. unrank.py ds = restore live order + delete metrics file.
+- Daily lists still open with a plausible measure: d_kidsbooks (hints book,novel,series), d_holidays, d_tvparents (characters; likely skip). Then days 29-32 regular lists: childstar, eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmovie, vegas, sportsmascot, disneyride (others are things lists).
+- After that: today's day-3 lists (from 30 Dec): d_funnywomen d_uscars(skip?) d_ukbands d_nintendo d_womenathletes. Then the 400 regular-round lists (big job; same routine).
