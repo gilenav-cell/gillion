@@ -1387,3 +1387,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done part of day 18 (13 Jan): d_knames(name) d_colorsongs d_asiacities(--hints city). STILL TO DO day 18: d_oneword (1110 films), d_influencers (692 people; hints youtuber,streamer,podcaster,internet personality).
 - xXx (threestars): all XXX pages are inflated by search traffic (1.1M/month); entered as estimate #25000 - the one non-measured value; mention in final report.
 - NEXT: finish day 18, then day 19 (d_lnames, d_rapsongs, d_80stv; d_tools, d_cfoods skip), 20 (d_rnames, d_bookmovies, d_sanimals, d_90snotsitcom; d_pfoods skip), 21...
+
+## Build 265 shipped (29 Dec ~2:10pm ET)
+- Done d_oneword (13 Jan). d_influencers tried and REVERTED to live order (229 of 692 without a proper Wikipedia page; views are a bad measure there) - stays hand-ranked; candidate for a different measure (subscriber counts) later.
+- To undo a pvrank write: reorder the block to the live data.js order (see the inline script in this turn: /tmp/inf_order.json approach) and delete metrics/<ds>.json.
+- NEXT: day 19 (d_lnames name, d_rapsongs, d_80stv; skip d_tools, d_cfoods), day 20 (d_rnames, d_bookmovies, d_sanimals, d_90snotsitcom; skip d_pfoods), 21 (d_tnames, d_psxbox [video game hints], d_newhorror; skip d_houseparts, d_wheels), 22...

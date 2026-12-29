@@ -24939,123 +24939,172 @@ Las Vegas
 
 # ---- Day 19 ----
 _rare_turn('Name a first name that starts with the letter L (boy or girl)', MIX, 'd_lnames', """
-Liam
-Lucas|luke
-Logan
-Levi
-Leo|leonardo
-Lincoln
-Landon
-Luca|luka
-Louis|lou|louie
-Larry|lawrence|laurence
-Lee
-Lance
-Leon
-Leonard|lenny
-Leroy
-Lester
-Lewis
-Lloyd
-Lorenzo
+Laura
 Luis
-Luther
-Lyle
-Lionel
-Linus
-Lamar
-Lane
-Lars
-Lawson
-Layton
-Leland
-Lennox
-Leif
-Lachlan
-Laszlo
-Lucian|lucien
-Lyndon
+Leah
+Lauren
+Leslie|lesley
+Louis|lou|louie
+Lydia
+Larry|lawrence|laurence
+Leo|leonardo
 Linda
 Lisa
-Laura
-Lauren
-Lily|lillian|lilly
+Levi
+Leon
+Lorenzo
 Lucy
-Layla|leila
-Leah
-Luna
-Lydia
-Lori
-Lynn|lynne
-Leslie|lesley
-Lindsay|lindsey
-Lacey
-Lana
-Lara
-Latoya
-Laurel
-Laurie
-Laverne
-Lea
-Leanne|leann
-Leona
-Leticia
-Lexi|lexie
-Liana
-Libby
-Lila
-Liliana
-Lina
-Liv
-Liz|lizzie|liza
-Lois
-Lola
-London
-Loretta
-Lorraine
-Lottie
-Louise|louisa
-Lucia
-Lucille
-Lucinda
-Lupita
-Lyla
-Lyric
-Lainey
-Lakshmi
-Lani
-Larissa
-Lavender
-Leighton
+Lance
+Lucas|luke
+Lee
+Leonard|lenny
+Lewis
+Logan
 Lena
-Lenora|lenore
-Leonie
-Lettie
-Lexa
-Lia
-Lidia
-Lilith
-Linnea
-Lissa
-Lizbeth
-Lorelai|lorelei
-Lorna
-Lourdes
-Luanne|luann
-Lucero
-Ludmila
-Luz
+Landon
+Lane
+Lori
+Lucia
+Lana
+Leroy
+Lily|lillian|lilly
+Leland
+Liliana
+Laurie
+Laurel
+Liam
+Lynn|lynne
+Lonnie
+Leticia
+Lloyd
+Lamar
+Lindsay|lindsey
+Lea
+Lincoln
+Lacey
+Lester
+Lorraine
+Lorena
+Leigh
+Loretta
+Lionel
+Lukas
+Lola
+Loren
+Lamont
+Leanne|leann
+Lila
+Lora
+Lucille
 Lynette
+Luz
+Layla|leila
+Lyle
+Louise|louisa
+Lynda
+Lara
+Leanna
+Luther
+Leilani
+Larissa
+Lucinda
+Lois
+Luca|luka
+Leona
+Laila
+Lexi|lexie
+Latasha
+London
+Luna
+Latoya
+Lyla
+Lowell
+Lia
+Latisha
+Lauryn
+Lyric
+Layne
+Lilliana
+Lynnette
+Lizbeth
+Liana
+Lilah
+Lorna
+Lenora|lenore
+Lakeisha
+Lainey
+Lourdes
+Lawson
+Laverne
+Luciana
+Luciano
+Liberty
+Lonny
+Legend
+Laney
+Linwood
+Leighton
+Letitia
+Lennox
+Lorene
+Lizette
+Lucian|lucien
+Luanne|luann
+Lilith
+Lennon
+Libby
+Layton
+Lorelai|lorelei
+Lyndon
+Lupe
+Lula
+Leif
+Leandro
+Liz|lizzie|liza
+Lemuel
+Lina
+Lucretia
+Lolita
+Lisette
 Lyra
+Livia
+Lorne
+Lindy
+Lottie
+Liv
+Lachlan
+Lars
+Ledger
+Lavern
+Langston
+Lochlan
+Lucero
+Lyman
+Landry
+Lucius
+Luella
+Lise
+Luisa
+Leander
+Linnea
+Luigi
+Lettie
+Lex
+Lani
+Lissa
+Lux
+Lavender
+Lidia
+Linus
+Laszlo
+Lupita
+Lakshmi
+Leonie
+Lexa
+Ludmila
 Laird
 Lando
-Langston
 Lazarus
-Leander
-Ledger
-Legend
-Lemuel
-Lennon
 Leopold
 Lev
 Liev
@@ -25063,66 +25112,17 @@ Link
 Lito
 Llewellyn
 Loki
-Lonnie
-Laila
-Lakeisha
-Lamont
-Landry
-Laney
-Latasha
-Latisha
-Lauryn
-Lavern
 Lavinia
-Layne
-Leandro
-Leanna
 Leda
-Leigh
-Leilani
 Leonora
 Leota
-Letitia
-Lex
-Liberty
 Lida
-Loren
-Lowell
-Lucius
 Ludwig
-Lupe
-Lux
 Liesel
-Lilah
-Lilliana
 Linc
-Lindy
-Linwood
-Lise
-Lisette
-Livia
 Livvy
-Lizette
-Lochlan
-Lolita
-Lonny
-Lora
-Lorena
-Lorene
-Lorne
-Luciana
-Luciano
 Lucie
-Lucretia
-Luella
-Luigi
-Luisa
-Lukas
-Lula
 Lulu
-Lyman
-Lynda
-Lynnette
 Lysander
 """, """
 Ryan
@@ -25158,283 +25158,283 @@ Wally
 """)
 
 _rare_turn('Name a hit rap or hip-hop song (the song title)', 'Music', 'd_rapsongs', """
+#1|number one
+Gangsta's Paradise|gangstas paradise
+Stan
+Not Like Us
 Lose Yourself
-Juicy
-In da Club|in the club
-Gold Digger
-Hotline Bling
-God's Plan|gods plan
-Sicko Mode
-Humble|humble.
+Low
+Yeah!|yeah
+Hey Ya!|hey ya
+Hit 'Em Up|hit em up
 Old Town Road
 Rapper's Delight|rappers delight
-Baby Got Back
-U Can't Touch This|u cant touch this|cant touch this
-Ice Ice Baby
 California Love
-Gin and Juice
-Nuthin' but a 'G' Thang|nuthin but a g thang
-Hypnotize
-Big Poppa
-Mo Money Mo Problems
-It Was a Good Day
-Regulate
-Jump Around
-Jump
-The Message|message
-Walk This Way
-Fight the Power
-Dear Mama
-Changes
-Mama Said Knock You Out
-Push It
-Shoop
-Bust a Move
-Wild Thing
-Funky Cold Medina
-Parents Just Don't Understand|parents just dont understand
-Summertime
-Gettin' Jiggy wit It|gettin jiggy wit it|getting jiggy with it
-Miami
-The Real Slim Shady|real slim shady
-Stan
-Without Me
-My Name Is
-Not Afraid
-Love the Way You Lie
 Empire State of Mind
-99 Problems
-Big Pimpin'|big pimpin
-Hard Knock Life (Ghetto Anthem)|hard knock life
-Izzo (H.O.V.A.)|izzo
-Stronger
-Jesus Walks
-Heartless
-All of the Lights
-Ms. Jackson|ms jackson
-Hey Ya!|hey ya
-The Way You Move|way you move
-So Fresh, So Clean|so fresh so clean
-Hot in Herre|hot in here
-Ride wit Me|ride with me
-Country Grammar
-Dilemma
-Lollipop
-A Milli
-Drop It Like It's Hot|drop it like its hot
-Still D.R.E.|still dre
-Forgot About Dre
-The Next Episode|next episode
-Candy Shop
-P.I.M.P.|pimp
-Many Men
-Get Low
-Yeah!|yeah
+U Can't Touch This|u cant touch this|cant touch this
+Walk This Way
+Ice Ice Baby
 Crank That (Soulja Boy)|crank that
-Low
-Bodak Yellow
-I Like It
-Savage
-Super Bass
-Starships
-Anaconda
-Moment 4 Life|moment for life
-Work It
-Get Ur Freak On|get your freak on
-Lose Control
-Ladies First
-U.N.I.T.Y.|unity
-Doo Wop (That Thing)|doo wop|that thing
-Ready or Not
-Fu-Gee-La|fugeela
-C.R.E.A.M.|cream
-Protect Ya Neck
-N.Y. State of Mind|ny state of mind
-If I Ruled the World
-One Mic
-Shook Ones, Pt. II|shook ones
-Scenario
-Can I Kick It?|can i kick it
-Me Myself and I
-O.P.P.|opp
-Hip Hop Hooray
-Whoomp! (There It Is)|whoomp there it is
-Tootsee Roll|tootsie roll
-Gangsta's Paradise|gangstas paradise
-Tha Crossroads|the crossroads|crossroads
-1st of tha Month|first of the month
-Still Not a Player
-Lean Back
-Ante Up
-Party Up (Up in Here)|party up
-Ruff Ryders' Anthem|ruff ryders anthem
-X Gon' Give It to Ya|x gon give it to ya
-Sucker M.C.'s|sucker mcs
-It's Tricky|its tricky
-Paul Revere
-No Sleep till Brooklyn
-(You Gotta) Fight for Your Right (To Party!)|fight for your right
-Sabotage
-Intergalactic
-Bring the Noise
-Don't Believe the Hype|dont believe the hype
-911 Is a Joke
-Straight Outta Compton
-Express Yourself
-Boyz-n-the-Hood|boyz n the hood
-Colors
-The Humpty Dance|humpty dance
-I Got 5 on It
-Tipsy
-Ridin'|ridin
-Grillz
-Whatever You Like
-Live Your Life
-What You Know
-Rubber Band Man
-Black and Yellow
-No Hands
-Mercy
-Clique
-Started from the Bottom
-Best I Ever Had
-Nice for What
-In My Feelings
-One Dance
-Passionfruit
-Alright
-Swimming Pools (Drank)|swimming pools
-DNA.|dna
-Not Like Us
-Money Trees
-Goosebumps
-Antidote
-Mask Off
-Bad and Boujee
-Stir Fry
-Walk It Talk It
-Panda
-Trap Queen
-Black Beatles
-No Role Modelz
-Middle Child
-Work Out
-Power Trip
-Sunflower
-Rockstar
-Congratulations
-White Iverson
-Lucid Dreams
-XO Tour Llif3|xo tour life
-Gucci Gang
-Mo Bamba
-The Box|box
-Suge
-Industry Baby
-First Class
-What's Poppin|whats poppin
-Laugh Now Cry Later
-Life Is Good
-Rich Flex
-Just Wanna Rock
-Paint the Town Red
-Lovin on Me
-Like That
-Luther
-TV Off|tv off
-Squabble Up
-All the Stars
-Loyalty
-Love Lockdown
-Flashing Lights
-Good Life
-Through the Wire
-Touch the Sky
-Can't Tell Me Nothing|cant tell me nothing
-Power
+In da Club|in the club
+Love the Way You Lie
+Jump Around
 Runaway
-Monster
-Otis
-Run This Town
-Dirt Off Your Shoulder
-Public Service Announcement
-Encore
-Numb/Encore|numb encore
-Song Cry
-Renegade
-Sing for the Moment
-Mockingbird
-Till I Collapse|til i collapse
-Rap God
-Godzilla
-Berzerk
-Just Lose It
-Like Toy Soldiers
-When I'm Gone|when im gone
-Hail Mary
-Ambitionz az a Ridah|ambitionz az a ridah
-Keep Ya Head Up
-I Get Around
-Brenda's Got a Baby|brendas got a baby
-2 of Amerikaz Most Wanted|2 of americas most wanted
-Hit 'Em Up|hit em up
-Who Shot Ya?|who shot ya
-One More Chance
-Notorious Thugs
-Going Back to Cali
-Sky's the Limit|skys the limit
-Flava in Ya Ear
-It's All About the Benjamins|its all about the benjamins|all about the benjamins
+Baby Got Back
+The Real Slim Shady|real slim shady
+Changes
+Ms. Jackson|ms jackson
+Without Me
+It Was a Good Day
+Lollipop
 I'll Be Missing You|ill be missing you
+Gold Digger
+Still D.R.E.|still dre
+All of the Lights
+Dilemma
+Stronger
+Sunflower
+Sabotage
+Through the Wire
+Regulate
+Hypnotize
+O.P.P.|opp
+The Message|message
+Anaconda
+(You Gotta) Fight for Your Right (To Party!)|fight for your right
+My Name Is
+Luther
+One Dance
+Funky Cold Medina
+Ready or Not
+The Humpty Dance|humpty dance
+Fight the Power
+Rap God
+Mockingbird
+I Got 5 on It
+Peter Piper
+Sicko Mode
+Flashing Lights
+Mo Money Mo Problems
+Starships
+Hotline Bling
+99 Problems
+Get Low
+Hot in Herre|hot in here
+Ridin'|ridin
+Who Shot Ya?|who shot ya
+Tha Crossroads|the crossroads|crossroads
+Black and Yellow
+Jump
+Nuthin' but a 'G' Thang|nuthin but a g thang
+Shook Ones, Pt. II|shook ones
+C.R.E.A.M.|cream
+Lucid Dreams
+The Next Episode|next episode
+Push It
+Mo Bamba
+Super Bass
+Gettin' Jiggy wit It|gettin jiggy wit it|getting jiggy with it
+Juicy
+All the Stars
+P.I.M.P.|pimp
+Live Your Life
+Drop It Like It's Hot|drop it like its hot
+Candy Shop
+Doo Wop (That Thing)|doo wop|that thing
+Paint the Town Red
+Men in Black
+Whoomp! (There It Is)|whoomp there it is
+Like That
+God's Plan|gods plan
+Dear Mama
+Forgot About Dre
+Bodak Yellow
+Power
+White Lines (Don't Don't Do It)|white lines
+Like Toy Soldiers
+Black Beatles
+Get Ur Freak On|get your freak on
+Intergalactic
+Trap Queen
+Heartless
+Can't Tell Me Nothing|cant tell me nothing
+Numb/Encore|numb encore
+The Way You Move|way you move
+No Sleep till Brooklyn
+Work It
+Monster
+Big Poppa
+Big Pimpin'|big pimpin
+Bad and Boujee
+Industry Baby
+Just a Dream
+Rump Shaker
+Just Lose It
+Godzilla
+Ride wit Me|ride with me
+White Iverson
+Wild Wild West
+In My Feelings
+Gin and Juice
+Best I Ever Had
+La Di Da Di
+X Gon' Give It to Ya|x gon give it to ya
+Party Up (Up in Here)|party up
+I Like It
+Bring the Noise
+Hard Knock Life (Ghetto Anthem)|hard knock life
+TV Off|tv off
+Just a Friend
+Sing for the Moment
+Jesus Walks
+Bust a Move
+Planet Rock
+Many Men
+Mask Off
+Tipsy
+Touch the Sky
+Mercy
+Shoop
+Summertime
+Wild Thing
+Can I Kick It?|can i kick it
+Run This Town
+Alright
+Not Afraid
+The Box|box
+Miami
+Humble|humble.
+Good Life
+Lean Back
+Izzo (H.O.V.A.)|izzo
+A Milli
+Till I Collapse|til i collapse
+It's Tricky|its tricky
+Otis
+Panda
+Roxanne, Roxanne|roxanne roxanne
+Rockstar
+Hail Mary
+Brenda's Got a Baby|brendas got a baby
+One More Chance
+Mama Said Knock You Out
+XO Tour Llif3|xo tour life
+Nice for What
+Keep Ya Head Up
+Lose Control
+U.N.I.T.Y.|unity
+Squabble Up
+Swimming Pools (Drank)|swimming pools
+N.Y. State of Mind|ny state of mind
+Now That We Found Love
+Protect Ya Neck
+If I Ruled the World
+Scenario
+I Get Around
+It's All About the Benjamins|its all about the benjamins|all about the benjamins
+Passionfruit
+Money Trees
+E.I.|ei
+Still Not a Player
+Savage
+Congratulations
+Goosebumps
+So Fresh, So Clean|so fresh so clean
+Ante Up
+Straight Outta Compton
+Love Lockdown
+Ruff Ryders' Anthem|ruff ryders anthem
+Gucci Gang
+The World Is Yours|world is yours
+They Reminisce Over You (T.R.O.Y.)|they reminisce over you|troy
+Me Myself and I
+Whatever You Like
+Flava in Ya Ear
+Hip Hop Hooray
+Parents Just Don't Understand|parents just dont understand
+When I'm Gone|when im gone
+Express Yourself
+Laugh Now Cry Later
+2 of Amerikaz Most Wanted|2 of americas most wanted
+No Hands
+Country Grammar
+Doin' It|doin it
+No Role Modelz
+Renegade
+Children's Story|childrens story
+Over and Over
+Loyalty
+Work Out
+Fu-Gee-La|fugeela
+1st of tha Month|first of the month
+Grillz
+Berzerk
+Started from the Bottom
+Passin' Me By|passin me by
+Lovin on Me
+First Class
+Loungin|loungin'
+Paid in Full
+Shake Ya Tailfeather
+Dirt Off Your Shoulder
+Ambitionz az a Ridah|ambitionz az a ridah
+Going Back to Cali
+Notorious Thugs
+Sky's the Limit|skys the limit
+Paul Revere
+Boyz-n-the-Hood|boyz n the hood
+Moment 4 Life|moment for life
+The Breaks|breaks
+Bonita Applebum
+The Show|show
+What You Know
+Around the Way Girl
+Just Wanna Rock
+Life Is Good
+Hey Lover
+Encore
+What's Poppin|whats poppin
+Air Force Ones
+DNA.|dna
 Been Around the World
+I Need Love
+Tootsee Roll|tootsie roll
+Electric Relaxation
+Song Cry
+I Used to Love H.E.R.|i used to love her
+Rubber Band Man
 Victory
 Bad Boy for Life
-Shake Ya Tailfeather
-Air Force Ones
-Over and Over
-E.I.|ei
-Batter Up
-#1|number one
-Flap Your Wings
-Just a Dream
 The Light|light
-I Used to Love H.E.R.|i used to love her
-Electric Relaxation
+A Nightmare on My Street|nightmare on my street
+Boom! Shake the Room|boom shake the room
+Suge
+Antidote
+911 Is a Joke
+Stir Fry
+Rock Box
+Power Trip
+Colors
+Walk It Talk It
+Mass Appeal
 Award Tour
 Check the Rhime
-Bonita Applebum
-They Reminisce Over You (T.R.O.Y.)|they reminisce over you|troy
-Passin' Me By|passin me by
-Mass Appeal
-The World Is Yours|world is yours
-Children's Story|childrens story
-La Di Da Di
-The Show|show
-Paid in Full
-Eric B. Is President|eric b is president
-I Ain't No Joke|i aint no joke
+Switch
 Rebel Without a Pause
 My Adidas
+Batter Up
+Don't Believe the Hype|dont believe the hype
+Middle Child
+One Mic
+Eric B. Is President|eric b is president
+Public Service Announcement
+Rich Flex
+Sucker M.C.'s|sucker mcs
+Clique
+I Ain't No Joke|i aint no joke
 King of Rock
-Rock Box
-Peter Piper
-The Breaks|breaks
-Planet Rock
-White Lines (Don't Don't Do It)|white lines
-Roxanne, Roxanne|roxanne roxanne
-Just a Friend
-Rump Shaker
-Now That We Found Love
-Around the Way Girl
-I Need Love
-Doin' It|doin it
-Hey Lover
-Loungin|loungin'
-Wild Wild West
-Men in Black
-Switch
-Boom! Shake the Room|boom shake the room
-A Nightmare on My Street|nightmare on my street
+Flap Your Wings
+Ladies First
 """, """
 Billie Jean
 Bohemian Rhapsody
@@ -25666,300 +25666,300 @@ Goggles
 """)
 
 _rare_turn('Name a TV show that was on the air in the 1980s', POP, 'd_80stv', """
-Cheers
-The Cosby Show|cosby show
-Family Ties
+The Simpsons|simpsons
+Saturday Night Live|snl
+Dr. Who|doctor who
 The Golden Girls|golden girls
+Seinfeld
+M*A*S*H|mash
+Star Trek: The Next Generation|star trek the next generation|tng|star trek tng
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Cheers
+Sesame Street
 Miami Vice
-Magnum, P.I.|magnum pi
-The A-Team|a-team|a team
-Knight Rider
-Dallas
-Dynasty
+Baywatch
+Columbo
+EastEnders|eastenders
+Tales from the Crypt
 Full House
-Growing Pains
-Who's the Boss?|whos the boss
-ALF|alf
+Days of Our Lives
 Married... with Children|married with children
 Roseanne
-The Wonder Years|wonder years
-Saved by the Bell
-Seinfeld
-The Simpsons|simpsons
-MacGyver|macgyver
-Night Court
-Hill Street Blues
-St. Elsewhere|st elsewhere
-L.A. Law|la law
-Moonlighting
-Murder, She Wrote|murder she wrote
-Matlock
-Cagney & Lacey|cagney and lacey
-Remington Steele
-Simon & Simon|simon and simon
-Hart to Hart
-The Fall Guy|fall guy
-T.J. Hooker|tj hooker
-CHiPs|chips
-M*A*S*H|mash
 Happy Days
-Laverne & Shirley|laverne and shirley
-Three's Company|threes company
-The Jeffersons|jeffersons
-Diff'rent Strokes|diffrent strokes|different strokes
-The Facts of Life|facts of life
-Silver Spoons
-Punky Brewster
-Webster
-Gimme a Break!|gimme a break
-Mr. Belvedere|mr belvedere
-Small Wonder
-Charles in Charge
-Kate & Allie|kate and allie
-Newhart
-Taxi
-WKRP in Cincinnati|wkrp
-Mork & Mindy|mork and mindy
-Benson
-Perfect Strangers
-Head of the Class
-227
-Amen
-A Different World|different world
-Designing Women
-Murphy Brown
-Empty Nest
-Coach
-Doogie Howser, M.D.|doogie howser
-21 Jump Street
-Hunter
-In the Heat of the Night
-Quantum Leap
-Star Trek: The Next Generation|star trek the next generation|tng|star trek tng
-Airwolf
-Riptide
-Hardcastle and McCormick
-Scarecrow and Mrs. King|scarecrow and mrs king
-The Love Boat|love boat
-Fantasy Island
-Falcon Crest
-Knots Landing
-thirtysomething|thirty something
-China Beach
-Tour of Duty
-Fame
-Solid Gold
-Soul Train
-American Bandstand
-Wheel of Fortune
-Jeopardy!|jeopardy
-The Price Is Right|price is right
-Family Feud
-Press Your Luck
-Star Search
-Double Dare
-Pee-wee's Playhouse|pee wees playhouse
-Fraggle Rock
-Sesame Street
-Mister Rogers' Neighborhood|mister rogers|mr rogers
-Reading Rainbow
-He-Man and the Masters of the Universe|he-man|he man
-The Transformers|transformers
-G.I. Joe|gi joe
-ThunderCats|thundercats
-The Smurfs|smurfs
-Care Bears
-DuckTales|duck tales
-Inspector Gadget
-Teenage Mutant Ninja Turtles|ninja turtles|tmnt
-Muppet Babies
-Garfield and Friends
-Alvin and the Chipmunks
-Jem|jem and the holograms
-She-Ra: Princess of Power|she-ra|she ra
-Voltron
-Saturday Night Live|snl
-Late Night with David Letterman|letterman|late night
-The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
-The Oprah Winfrey Show|oprah
-Donahue
-60 Minutes
-Entertainment Tonight
-Cops
-America's Most Wanted|americas most wanted
-Unsolved Mysteries
-Lifestyles of the Rich and Famous
-The Dukes of Hazzard|dukes of hazzard
-The Incredible Hulk|incredible hulk
+Murder, She Wrote|murder she wrote
 Little House on the Prairie
-The Greatest American Hero|greatest american hero
-V
-Max Headroom
-Tales from the Darkside
-The Twilight Zone|twilight zone
-Amazing Stories
-Highway to Heaven
-Jake and the Fatman
-Spenser: For Hire|spenser for hire
-The Equalizer|equalizer
-Crime Story
-Wiseguy
-Sledge Hammer!|sledge hammer
-Police Squad!|police squad
-It's Garry Shandling's Show|its garry shandlings show
-The Tracey Ullman Show|tracey ullman show
-Square Pegs
-Bosom Buddies
-Too Close for Comfort
-One Day at a Time
-Alice
-Trapper John, M.D.|trapper john
-General Hospital
-Days of Our Lives
-All My Children
+He-Man and the Masters of the Universe|he-man|he man
+Only Fools and Horses
+Dallas
 The Young and the Restless|young and the restless
-Baywatch
-Family Matters
-Charlie's Angels|charlies angels
-Dr. Who|doctor who
-EastEnders|eastenders
+General Hospital
+Lonesome Dove
+The Dukes of Hazzard|dukes of hazzard
+Three's Company|threes company
+Jeopardy!|jeopardy
+The A-Team|a-team|a team
 Neighbours
 Blackadder
-Only Fools and Horses
-Yes Minister
-The Young Ones|young ones
-'Allo 'Allo!|allo allo
-Degrassi Junior High|degrassi
-You Can't Do That on Television|you cant do that on television
-Kids Incorporated
+Alvin and the Chipmunks
+Family Feud
+Charlie's Angels|charlies angels
+The Wonder Years|wonder years
+Family Matters
+Diff'rent Strokes|diffrent strokes|different strokes
+The Price Is Right|price is right
+The Cosby Show|cosby show
+My Little Pony
+The Love Boat|love boat
+Designing Women
+Wheel of Fortune
+One Day at a Time
+Laverne & Shirley|laverne and shirley
+Who's the Boss?|whos the boss
+Taxi
+Mystery Science Theater 3000|mst3k
+WKRP in Cincinnati|wkrp
+The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
+Max Headroom
+Knight Rider
+21 Jump Street
+Family Ties
+A Different World|different world
+Growing Pains
 The Mickey Mouse Club|mickey mouse club
-Mr. Wizard's World|mr wizards world
-3-2-1 Contact|3 2 1 contact
-Captain Kangaroo
-Romper Room
-Dance Fever
-Puttin' on the Hits|puttin on the hits
-Friday Night Videos
+In the Heat of the Night
+60 Minutes
+Mister Rogers' Neighborhood|mister rogers|mr rogers
+Matlock
+Perfect Strangers
+Fantasy Island
+All My Children
+ALF|alf
+The Incredible Hulk|incredible hulk
+Moonlighting
+Dynasty
+The Muppet Show|muppet show
+Mork & Mindy|mork and mindy
+The Facts of Life|facts of life
+The Jeffersons|jeffersons
+Vega$|vegas
+Quantum Leap
+The Transformers|transformers
+St. Elsewhere|st elsewhere
+Hill Street Blues
+Remington Steele
+Unsolved Mysteries
+The Young Ones|young ones
+Knots Landing
+CHiPs|chips
+'Allo 'Allo!|allo allo
+Doogie Howser, M.D.|doogie howser
+Fraggle Rock
 Hee Haw
-Real People
+Mama's Family|mamas family
+Magnum, P.I.|magnum pi
+The Fall Guy|fall guy
+Alice
+The Equalizer|equalizer
+As the World Turns
+Night Court
+GLOW
+Airwolf
+Cagney & Lacey|cagney and lacey
+Police Squad!|police squad
+Alfred Hitchcock Presents
+Cops
+MacGyver|macgyver
+Highway to Heaven
+Saved by the Bell
+Yes Minister
+L.A. Law|la law
+Murphy Brown
+Reading Rainbow
+Punky Brewster
+Guiding Light
+One Life to Live
+Care Bears
+Coach
+The Hogan Family|valerie
+This Old House
+Captain Kangaroo
+Falcon Crest
+The Greatest American Hero|greatest american hero
+DuckTales|duck tales
+Soul Train
+She-Ra: Princess of Power|she-ra|she ra
+China Beach
+Newhart
+Hart to Hart
+The Tracey Ullman Show|tracey ullman show
+thirtysomething|thirty something
+Chip 'n Dale: Rescue Rangers|rescue rangers
+Too Close for Comfort
+Beauty and the Beast
+V
+American Gladiators
+227
+Inspector Gadget
+Empty Nest
+Head of the Class
+Small Wonder
+The Real Ghostbusters|real ghostbusters
+The Oprah Winfrey Show|oprah
+Trapper John, M.D.|trapper john
+Jem|jem and the holograms
+Gummi Bears|adventures of the gummi bears
+Another World
+The Thorn Birds|thorn birds
+The Twilight Zone|twilight zone
+America's Most Wanted|americas most wanted
+My Two Dads
+Pee-wee's Playhouse|pee wees playhouse
+Shogun|shōgun
+Charles in Charge
+Tour of Duty
+Voltron
+Kate & Allie|kate and allie
+Press Your Luck
+Hunter
+Hollywood Squares
+Dungeons & Dragons|dungeons and dragons
+Fame
+Wiseguy
+Gimme a Break!|gimme a break
+Webster
+Benson
+Buck Rogers in the 25th Century|buck rogers
+Danger Mouse
+Sledge Hammer!|sledge hammer
+Bosom Buddies
+ThunderCats|thundercats
+The Smurfs|smurfs
+The Joy of Painting|joy of painting|bob ross
+Garfield and Friends
+Silver Spoons
+Archie Bunker's Place|archie bunkers place
+You Can't Do That on Television|you cant do that on television
+Santa Barbara
+Monday Night Football
+T.J. Hooker|tj hooker
+Kids Incorporated
+Simon & Simon|simon and simon
+Amazing Stories
+Late Night with David Letterman|letterman|late night
+Tales from the Darkside
+Friday the 13th: The Series
+Muppet Babies
+G.I. Joe|gi joe
+Mr. Belvedere|mr belvedere
+American Bandstand
+Jake and the Fatman
+Masterpiece Theatre
+Star Search
+Degrassi Junior High|degrassi
+Cosmos
+Aftermash
+The People's Court|peoples court
+Romper Room
+Crime Story
+Quincy, M.E.|quincy
+Freddy's Nightmares|freddys nightmares
+Strawberry Shortcake
+Cover Up
+20/20
+Entertainment Tonight
+Alien Nation
+M.A.S.K.|mask
+Its a Living|it's a living
+Three's a Crowd|threes a crowd
+The $25,000 Pyramid|pyramid
+Spenser: For Hire|spenser for hire
+Tales of the Gold Monkey
+Joanie Loves Chachi
+The Arsenio Hall Show|arsenio
+Heathcliff
+Fridays
+Candid Camera
+Robotech
+Dear John
+Hotel
+The Ropers|ropers
+Scarecrow and Mrs. King|scarecrow and mrs king
+The Snorks|snorks
+Riptide
+Square Pegs
+Out of This World
+SilverHawks
+Manimal
+Hardcastle and McCormick
+Just the Ten of Us
+My Sister Sam
+Monsters
+Voyagers!|voyagers
+It's Garry Shandling's Show|its garry shandlings show
+Solid Gold
+Midnight Caller
+The Newlywed Game|newlywed game
+Amen
+Lifestyles of the Rich and Famous
+The Colbys|colbys
 That's Incredible!|thats incredible
+3-2-1 Contact|3 2 1 contact
+Donahue
+Father Dowling Mysteries
+Matt Houston
+Automan
+Street Hawk
+Nightline
+What's Happening Now!!|whats happening now
+Card Sharks
+Flamingo Road
+Anything but Love
+The Winds of War|winds of war
+Divorce Court
+War of the Worlds
+Mr. Wizard's World|mr wizards world
+Werewolf
+Real People
+Rainbow Brite
+The Master|master
+Starman
+Wide World of Sports
+Misfits of Science
+Day by Day
+Remote Control
+Gloria
+9 to 5
+Blue Thunder
+Not Necessarily the News
+Pound Puppies
+It's Your Move|its your move
+Buffalo Bill
+Double Trouble
+Geraldo
+Love Connection
+We Got It Made
+Private Benjamin
+The Days and Nights of Molly Dodd|molly dodd
+She's the Sheriff|shes the sheriff
+Frank's Place|franks place
+The Charmings|charmings
+Friday Night Videos
+The Wizard|wizard
+The Powers of Matthew Star
+Hooperman
+Sidekicks
+Dance Fever
+House Calls
+Jennifer Slept Here
+Double Dare
+WWF Superstars|wwf|saturday night's main event
 Ripley's Believe It or Not!|ripleys believe it or not
 TV's Bloopers & Practical Jokes|bloopers and practical jokes
-Candid Camera
-The People's Court|peoples court
-Divorce Court
-Nightline
-20/20
-Monday Night Football
-WWF Superstars|wwf|saturday night's main event
-American Gladiators
-GLOW
-The Joy of Painting|joy of painting|bob ross
-This Old House
-Mama's Family|mamas family
-Not Necessarily the News
-Fridays
-SCTV
-The Hogan Family|valerie
-My Two Dads
-Matt Houston
-Quincy, M.E.|quincy
-Just the Ten of Us
-Out of This World
-Mike Hammer
-Street Hawk
-Automan
-Manimal
-Blue Thunder
-The Powers of Matthew Star
-Voyagers!|voyagers
-Buck Rogers in the 25th Century|buck rogers
-Alien Nation
-War of the Worlds
-Beauty and the Beast
-Friday the 13th: The Series
-Freddy's Nightmares|freddys nightmares
-Tales from the Crypt
-Monsters
-Werewolf
-Misfits of Science
-The Wizard|wizard
-Starman
-Sidekicks
-The Master|master
-Tales of the Gold Monkey
-Hotel
-Alfred Hitchcock Presents
-Geraldo
-The Arsenio Hall Show|arsenio
-The Muppet Show|muppet show
-Card Sharks
-The $25,000 Pyramid|pyramid
 Win, Lose or Draw|win lose or draw
-Love Connection
-The Newlywed Game|newlywed game
-Hollywood Squares
-Remote Control
-My Little Pony
-Chip 'n Dale: Rescue Rangers|rescue rangers
-The Real Ghostbusters|real ghostbusters
-The Colbys|colbys
-Santa Barbara
-Flamingo Road
-The Thorn Birds|thorn birds
+SCTV
 North and South
-Shogun|shōgun
-Lonesome Dove
-The Winds of War|winds of war
-Rainbow Brite
-Strawberry Shortcake
-Gummi Bears|adventures of the gummi bears
-Pound Puppies
-The Snorks|snorks
-Danger Mouse
-M.A.S.K.|mask
-SilverHawks
-Robotech
-Dungeons & Dragons|dungeons and dragons
-Heathcliff
-One Life to Live
-Guiding Light
-As the World Turns
-Another World
-Wide World of Sports
-Cosmos
-Masterpiece Theatre
-Midnight Caller
-Mystery Science Theater 3000|mst3k
-Vega$|vegas
-Cover Up
-Father Dowling Mysteries
-Columbo
-Dear John
-Anything but Love
-The Days and Nights of Molly Dodd|molly dodd
-Frank's Place|franks place
-Hooperman
-Buffalo Bill
-Its a Living|it's a living
-9 to 5
-Private Benjamin
-House Calls
-Archie Bunker's Place|archie bunkers place
-Gloria
-Joanie Loves Chachi
-My Sister Sam
-Day by Day
-The Charmings|charmings
-She's the Sheriff|shes the sheriff
-What's Happening Now!!|whats happening now
-Double Trouble
-It's Your Move|its your move
-Jennifer Slept Here
-We Got It Made
-The Ropers|ropers
-Three's a Crowd|threes a crowd
-Aftermash
+Puttin' on the Hits|puttin on the hits
+Mike Hammer
 """, """
 Friends
 The Office|office
@@ -27001,173 +27001,173 @@ Milk
 # ---- Day 20 ----
 _rare_turn('Name a first name that starts with the letter R (boy or girl)', MIX, 'd_rnames', """
 Robert|rob|robbie
-Ryan
-Rachel
-Rebecca
 Richard|rich|rick|ricky
+Rebecca
+Rachel
+Ryan
 Ronald|ron|ronnie
-Ray|raymond
-Roger
-Russell|russ
-Randy|randall
-Ralph
-Roy
-Rodney|rod
-Ruth
-Rose|rosie
-Ruby
-Riley|reilly|rylee
-Rosa
-Rita
-Renee|renée
-Regina
-Robin|robyn
-Roberta
-Rhonda
-Rochelle
-Roxanne|roxy
-Rosemary
-Rosalind
-Rosalie
-Rowan
-Reese|reece
-Raven
-Reagan|regan
-Remi|remy
-River
-Rory
-Romeo
-Roman
-Ronan
-Rhett
-Reid|reed
-Rex
 Ricardo
+Russell|russ
+Rose|rosie
+Ruth
+Ruby
+Roberto
+Randy|randall
 Rafael|raphael
-Ramon
+Roger
+Roy
 Raul
-Reggie|reginald
+Regina
+Rodney|rod
+Rosa
+Ramon
+Renee|renée
+Roman
+Ray|raymond
+Robin|robyn
+Rosemary
+Rebekah
+Riley|reilly|rylee
+Rene|rené
+Ross
+Ralph
+Roland
+Rudy|rudolph
+Reid|reed
+Rory
+Rachael
+Raquel
+Roderick
+Rhonda
+Rodolfo
+Rita
+Roxanne|roxy
+Rex
+Rogelio
+Rochelle
+Rolando
+Ramiro
+Royce
+Raven
+Rocky
+Roberta
+Randolph
+Randi
+Rodrigo
+Rocco
 Reuben|ruben
+Ramona
+Rhett
+Reagan|regan
+Randal
+Reynaldo
+Rosalie
+Rusty
+Ronda
+Roosevelt
+Ryder
+Reese|reece
+River
+Rylan
+Rena
+Rowan
+Rashad
+Raegan
+Rylie
+Romeo
+Rufus
+Reggie|reginald
+Ryker
+Robby
+Remington
+Rosalind
+Ronan
+Rosalyn
+Rosalinda
+Raelynn
+Rhiannon
+Rigoberto
+Rae
+Rosanna
+Royal
+Rosanne
+Rohan
 Rhys
 Rico
-Rigoberto
-Roberto
-Rocco
-Rocky
-Roderick
-Rodrigo
-Rogelio
-Roland
-Rolando
-Rollo
-Roosevelt
-Roscoe
-Ross
-Royce
-Rudy|rudolph
-Rufus
-Rupert
-Rusty
-Ryder
-Ryker
+Remi|remy
 Ryland
-Rylan
-Rashad
-Rasheed
+Roslyn
+Rosetta
+Reba
+Roscoe
+Renata
+Rhoda
+Ruthie
+Rayan
 Raheem
+Raylan
+Rayna
+Reina|reyna
+Rhea
+Roselyn
+Roxie
+Roxana
+Raina
+Ryann
+Roseanne
+Ridge
+Romina
+Rihanna
+Rey
+Rand
+Reva
+Rivka
+Raleigh
+Rio
+Rosalia
+Rasheed
+Raynard
+Rolf
+Rubin
+Rowena
+Rona
+Rosita
+Rashida
+Ramsey
+Roni
+Roddy
 Rahul
+Renaldo
+Romy
+Risa
+Rupert
+Rishi
+Rian
+Rowland
+Rollo
 Raj
 Rami
-Ramsey
-Rand
 Ransom
-Rayan
-Raylan
 Redmond
-Remington
-Renaldo
-Rene|rené
-Reynaldo
-Ridge
 Ringo
-Rio
 Ripley
 Rocket
-Rohan
-Romy
 Rori
-Rae
-Raegan
-Raina
-Ramona
-Randi
-Raquel
-Rachael
-Raelynn
 Rafe
-Rashida
-Rayna
-Reba
-Rebekah
-Reina|reyna
-Renata
-Rhea
-Rhiannon
-Rihanna
 Rilla
 Rina
-Risa
 Roma
-Romina
-Roni
-Rosalia
-Rosalinda
-Rosalyn
-Rosanna
-Roseanne
-Roselyn
-Rosetta
-Rosita
-Roslyn
-Rowena
-Roxana
 Roz
-Ruthie
-Ryann
-Rylie
 Rainer
-Raleigh
 Ralphie
-Ramiro
 Rana
-Randal
-Randolph
 Rania
 Ravi
-Raynard
-Rena
 Renato
-Reva
-Rey
-Rhoda
 Ria
-Rian
-Rishi
-Rivka
 Roald
-Robby
-Roddy
-Rodolfo
-Rolf
-Rona
-Ronda
 Roque
 Rosamund
-Rosanne
-Rowland
-Roxie
-Royal
-Rubin
 Rudyard
 Rue
 Rush
@@ -28807,135 +28807,145 @@ Mad Men
 # ---- Day 21 ----
 _rare_turn('Name a first name that starts with the letter T (boy or girl)', MIX, 'd_tnames', """
 Thomas|tom|tommy
-Tyler|ty
-Taylor
 Timothy|tim|timmy
-Tiffany
 Theodore|ted|teddy|theo
-Tony
-Tina
-Tracy|tracey
 Travis
-Trevor
-Tristan
 Troy
-Todd
+Tyler|ty
+Tony
 Terry|terri
 Teresa|theresa|tess|tessa
+Trevor
+Todd
+Tiffany
 Tara
-Tammy
-Tanya|tonya
-Tatiana
-Tabitha
-Talia
 Tamara
-Tasha
-Tatum
-Thea
-Thelma
-Tia
-Tori
-Trinity
-Trisha|tricia
-Trudy
-Twila
-Tyra
-Tanner
-Tate
+Tyrone
 Terrence|terrance|terence
-Thaddeus|thad
-Thatcher
-Tobias|toby
+Tina
 Trent|trenton
+Tanya|tonya
+Taylor
+Toni
+Tracy|tracey
+Tristan
+Tyson
+Terrell
+Tanner
+Tomas
+Tammy
+Tabitha
 Trey
 Tucker
-Turner
-Tyrone
-Tyson
-Tariq
-Tavon
+Talia
+Teri
+Thaddeus|thad
+Tia
+Tori
+Tobias|toby
+Tania
+Tiana
+Trinity
+Trisha|tricia
+Tatiana
+Trina
+Tasha
+Tracie
+Titus
+Taryn
+Tami
+Tate
+Tommie
+Tatum
 Teagan
-Tevin
-Thor
+Tanisha
+Thelma
+Trudy
+Tamika
+Tyrell
+Tristen
+Tyree
+Tamra
+Terra
+Tierra
+Trace
+Trevon
+Tod
+Talon
+Thiago
+Theron
+Tad
+Tyra
+Thalia
+Tory
+Trista
+Thea
 Thurman
+Tisha
+Tyron
+Tamia
+Tripp
+Tevin
+Twila
+Tristian
+Tyrese
+Taliyah
+Tariq
+Tobin
+Tavares
+Torrance
+Twyla
+Theodora
+Turner
+Truman
+Tremaine
+Thatcher
+Tinsley
+Tavon
+Teo
+Tea
+Trevin
+Thor
+Tallulah
+Trayvon
+Tito
+Tawny
+Trudi
+Tayshaun
+Tayla
+Taj
+Torin
 Tiberius
 Tiger
-Tito
-Titus
-Tomas
-Torin
-Trace
-Tripp
-Truman
-Tyrell
-Tyree
-Tyrese
-Talon
-Tad
-Taj
 Tahlia
-Taliyah
-Tallulah
-Tamia
-Tamika
 Tandy
-Tania
 Tansy
-Taryn
-Tawny
-Tayla
-Thalia
-Theodora
 Thomasina
-Tierra
 Tilda
 Tillie|tilly
-Tinsley
-Tisha
-Toni
 Topanga
 Tova
-Trina
-Trista
 Trixie
 Tula
 Tyla
 Tavish
-Teo
-Terrell
-Tiana
-Thiago
 Thorne
 Tierney
 Timber
-Tobin
-Torrance
-Tristen
 Takoda
 Talbot
 Talitha
 Tam
 Tamar
-Tami
-Tamra
-Tanisha
-Tavares
 Tavis
 Townes
-Tremaine
 Tevita
-Trayvon
 Tyrion
 Tyrus
 Tzvi
 Taye
-Tayshaun
-Tea
 Teodoro
-Teri
-Terra
 Thane
-Theron
 Thom
 Thora
 Thornton
@@ -28944,25 +28954,15 @@ Tiernan
 Timon
 Tish
 Tobey
-Tod
 Tomasz
-Tommie
 Topher
-Tory
-Tracie
-Trevon
-Trevin
 Trip
-Tristian
 Troye
-Trudi
 Tuesday
 Tulip
 Tully
-Twyla
 Tybalt
 Tycho
-Tyron
 Tzipporah
 """, """
 Dan
