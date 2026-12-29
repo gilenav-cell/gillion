@@ -1360,3 +1360,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 12 (7 Jan): d_60ssongs d_familyfilms d_eurocities(--hints city; disambiguation fixes) d_coaches(--hints coach,manager,american football,basketball,baseball,football,ice hockey,soccer). d_jobs skipped (things/word list).
 - For old-decade song lists the bare-title page is usually the original; switch AMBIG entries whose exact title == answer.
 - NEXT: day 13 (d_cnames name, d_namesongs, d_twotoms films, d_colleges [wiki hints university,college]; d_bodyparts skip), day 14 (d_scifi, d_womensingers, d_fish, d_hockey; d_costumes skip), 15...
+
+## Build 258 shipped (29 Dec ~12:25pm ET)
+- Done day 13 (8 Jan): d_cnames(name) d_namesongs d_twotoms d_colleges(--hints university,college -> college() resolver tries "X University", "University of X", "X College"...). d_bodyparts skipped.
+- Sweet Annie views entered as an estimate (#800) - no exact page found; revisit.
+- NEXT: day 14 (d_scifi, d_womensingers --hints singer,musician,rapper,entertainer, d_fish [wiki no hints + fixes], d_hockey [hints ice hockey]; d_costumes skip), day 15 (d_bnames, d_musicals, d_usbands [hints band], d_noneuro [countries wiki no hints]; d_bedroom skip), 16...
