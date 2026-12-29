@@ -1350,3 +1350,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 10 (5 Jan): d_2010ssongs d_newsitcoms d_actresses(--hints actor,actress) d_asia. d_beachpack skipped (things).
 - Pending in sources, not yet shipped: d_actresses Michelle Rodriguez fix (ships with next build).
 - NEXT: day 11 (d_anames name, d_actors --hints actor,actress, d_70ssongs, d_newdramas; d_kitchen skip), day 12 (d_60ssongs, d_familyfilms, d_eurocities [wiki hints city], d_coaches [people]; d_jobs skip or word), then 13+. Remaining days listed by the node one-liner.
+
+## Build 256 shipped (29 Dec ~11:45am ET)
+- Done day 11 (6 Jan): d_anames(name) d_actors(--hints actor,actress) d_70ssongs d_newdramas. d_kitchen skipped (things).
+- Titles containing a double quote are CSV-quoted in enwiki_med.tsv and not matched; use --fix 'Answer=#VIEWS|Title' to enter the number read by grep.
+- NEXT: day 12 (d_60ssongs, d_familyfilms, d_eurocities [try hints city], d_coaches [people; hints coach,manager,football,basketball,baseball], d_jobs skip), then day 13+.
