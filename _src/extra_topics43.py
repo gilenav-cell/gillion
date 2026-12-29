@@ -23,7 +23,7 @@ Reichenbach Falls (Switzerland)|reichenbach falls|reichenbach;820
 Basaseachic Falls (Mexico)|basaseachic falls|basaseachic;807
 Kaieteur Falls (Guyana)|kaieteur falls|kaieteur;741
 Amicalola Falls (Georgia)|amicalola falls|amicalola;729
-Kalambo Falls (Zambia and Tanzania)|kalambo falls|kalambo;725
+Kalambo Falls (Zambia and Tanzania)|kalambo falls|kalambo;725,772
 Jim Jim Falls (Australia)|jim jim falls;656
 Maletsunyane Falls (Lesotho)|maletsunyane falls|maletsunyane;630
 Multnomah Falls (Oregon)|multnomah falls|multnomah;620
