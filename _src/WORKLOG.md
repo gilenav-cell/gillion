@@ -1289,3 +1289,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 243 - day 7 (2 Jan) hand-ranked: d_mnames, d_2010smovies (thematic original), d_nfldefense, d_sitdown, d_africa. NEXT: day 8 (3 Jan).
 
 ## Build 244 - day 8 (3 Jan) hand-ranked: d_2000ssongs, d_hitters, d_namerica, d_snlmen, d_cookout. NEXT: day 9 (4 Jan).
+
+## Build 245 - day 9 (4 Jan) hand-ranked: d_snames, d_pre80movies, d_nbabigs, d_cartoons, d_garage. NEXT: day 10 (5 Jan).
