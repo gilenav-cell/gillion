@@ -43,6 +43,8 @@ Taylor Tomlinson|tomlinson
 Fortune Feimster|feimster
 Whitney Cummings|cummings
 Leanne Morgan
+Mary Tyler Moore
+Lisa Kudrow|kudrow
 Sebastian's wife Lana is wrong
 Jane Lynch|lynch
 Catherine O'Hara|catherine ohara|ohara
@@ -50,12 +52,20 @@ Jennifer Coolidge|coolidge
 Kaley Cuoco|cuoco
 Sofia Vergara|vergara
 Ellie Kemper|kemper
+Issa Rae
+Quinta Brunson|brunson
+Jane Curtin|curtin
+Bea Arthur|beatrice arthur
+Fran Drescher|drescher
 Vanessa Bayer|bayer
 Cecily Strong
 Aidy Bryant
 Chloe Fineman|fineman
 Ego Nwodim|nwodim
 Heidi Gardner
+Rashida Jones
+Tracey Ullman|ullman
+Megan Mullally|mullally
 Sarah Sherman
 Bowen Yang is wrong
 Amy Sedaris|sedaris
@@ -63,6 +73,7 @@ Janeane Garofalo|garofalo
 Sandra Bernhard|bernhard
 Paula Poundstone|poundstone
 Rita Rudner|rudner
+Madeline Kahn|kahn
 Samantha Bee
 Phyllis Diller|diller
 Moms Mabley
@@ -70,6 +81,7 @@ Mo'Nique|monique
 Sommore
 Loni Love
 Sherri Shepherd|shepherd
+Retta
 Sheryl Underwood|underwood
 Luenell
 Tig Notaro|notaro
@@ -83,12 +95,10 @@ Abbi Jacobson|jacobson
 Jenny Slate|slate
 Natasha Leggero|leggero
 Chelsea Peretti|peretti
+Jennifer Saunders|saunders
+Minnie Pearl
 Kristen Schaal|schaal
 Ali Wentworth|wentworth
-Retta
-Rashida Jones
-Issa Rae
-Quinta Brunson|brunson
 Phoebe Robinson
 Jessica Williams
 Michelle Buteau|buteau
@@ -101,7 +111,6 @@ Kathleen Madigan|madigan
 Wendy Liebman|liebman
 Elayne Boosler|boosler
 Jackie Mason is wrong
-Madeline Kahn|kahn
 Nicole Byer|byer
 Jan Hooks|hooks
 Nora Dunn
@@ -109,21 +118,12 @@ Julia Sweeney|sweeney
 Victoria Jackson
 Anjelah Johnson
 Laraine Newman|newman
-Jane Curtin|curtin
-Tracey Ullman|ullman
 Mary Gross
-Jennifer Saunders|saunders
 Dawn French
 Kate Berlant|berlant
 Megan Stalter|stalter|megan
 Miranda Hart
 Catherine Tate|tate
-Mary Tyler Moore
-Bea Arthur|beatrice arthur
-Fran Drescher|drescher
-Megan Mullally|mullally
-Lisa Kudrow|kudrow
-Minnie Pearl
 Sarah Millican|millican
 Adele Givens|givens
 Judy Gold
@@ -199,6 +199,8 @@ Dodge Durango|durango
 Dodge Caravan|caravan|grand caravan
 Chrysler Pacifica|pacifica
 Ford Edge|edge
+Dodge Viper|viper
+Chrysler 300|300|chrysler 300c
 Chevrolet Blazer|blazer
 Chevrolet Colorado|colorado
 Chevrolet Traverse|traverse
@@ -206,19 +208,21 @@ Chevrolet Cruze|cruze
 Jeep Gladiator|gladiator
 Jeep Compass|compass
 Jeep Renegade|renegade
+Chrysler PT Cruiser|pt cruiser
+Pontiac Firebird|firebird|trans am
+Pontiac GTO|gto
+Lincoln Navigator|navigator
 Ford Thunderbird|thunderbird|t-bird|t bird
 Ford Model T|model t
 Tesla Model X|model x
 Ford Maverick|maverick
 Ford Fiesta|fiesta
-Ford Pinto|pinto
-Ford Crown Victoria|crown victoria|crown vic
-Ford Bronco Sport|bronco sport
 Ford F-250|f-250|f250|super duty
 Ford Transit|transit
-Ford Econoline|econoline
-Ford Excursion|excursion
-Ford Flex|flex
+Dodge Neon|neon
+Chrysler Town & Country|town and country|town & country
+Lincoln Town Car|town car
+Lincoln Continental|continental
 Ford GT|gt40|ford gt40
 Ford Mustang Mach-E|mach-e|mach e
 Ford F-150 Lightning|lightning|f-150 lightning
@@ -226,81 +230,77 @@ Chevrolet Bel Air|bel air
 Chevrolet Chevelle|chevelle
 Chevrolet Nova|nova
 Chevrolet El Camino|el camino
+Ford Crown Victoria|crown victoria|crown vic
+Dodge Dart|dart
+Dodge Dakota|dakota
+Cadillac Eldorado|eldorado
+Jeep Wagoneer|wagoneer|grand wagoneer
 Chevrolet Trailblazer|trailblazer
-Chevrolet Cavalier|cavalier
-Chevrolet Cobalt|cobalt
 Chevrolet Bolt|bolt
 Chevrolet Volt|volt
-Chevrolet Monte Carlo|monte carlo
-Chevrolet Caprice|caprice
-Chevrolet S-10|s-10|s10
-Chevrolet Avalanche|avalanche
-Chevrolet Trax|trax
-Chevrolet Spark|spark
-Chevrolet Aveo|aveo
-Chevrolet HHR|hhr
-Chevrolet Astro|astro
-Dodge Viper|viper
-Dodge Dart|dart
-Dodge Neon|neon
-Dodge Dakota|dakota
-Dodge Journey|journey
-Dodge Avenger|avenger
-Dodge Stratus|stratus
-Dodge Intrepid|intrepid
-Dodge Magnum|magnum
-Dodge Hornet|hornet
-Chrysler 300|300|chrysler 300c
-Chrysler PT Cruiser|pt cruiser
-Chrysler Town & Country|town and country|town & country
-Chrysler Sebring|sebring
-Chrysler LeBaron|lebaron
-Plymouth Barracuda|barracuda|cuda
-Plymouth Road Runner|road runner|roadrunner
-Plymouth Voyager|voyager
-Pontiac Firebird|firebird|trans am
-Pontiac GTO|gto
+Ford Pinto|pinto
 Pontiac Grand Am|grand am
 Pontiac Grand Prix|grand prix
 Pontiac Aztek|aztek
+Cadillac CTS|cts
+Cadillac DeVille|deville|coupe de ville
+Jeep Liberty|liberty
+Tesla Roadster|roadster
+Chevrolet Monte Carlo|monte carlo
+Plymouth Barracuda|barracuda|cuda
+Plymouth Road Runner|road runner|roadrunner
+Plymouth Voyager|voyager
 Pontiac Fiero|fiero
 Buick LeSabre|lesabre
 Buick Regal|regal
 Buick Enclave|enclave
-Buick Encore|encore
-Buick Riviera|riviera
-Buick Century|century
-Cadillac CTS|cts
-Cadillac DeVille|deville|coupe de ville
-Cadillac Eldorado|eldorado
-Cadillac XT5|xt5
-Cadillac Lyriq|lyriq
-Lincoln Navigator|navigator
-Lincoln Town Car|town car
-Lincoln Continental|continental
-Lincoln Aviator|aviator
 GMC Acadia|acadia
-GMC Canyon|canyon
-GMC Terrain|terrain
 GMC Hummer EV|hummer ev|hummer|h2|h3
-GMC Jimmy|jimmy
-Jeep Wagoneer|wagoneer|grand wagoneer
-Jeep Liberty|liberty
+Rivian R1T|r1t|r1s|rivian r1s
+DeLorean DMC-12|delorean|dmc-12
+Ford Bronco Sport|bronco sport
+Chevrolet S-10|s-10|s10
+GMC Terrain|terrain
 Jeep Patriot|patriot
 Jeep CJ|cj|cj-5|cj-7|cj5|cj7
-Oldsmobile Cutlass|cutlass|cutlass supreme
-Oldsmobile 442|442
 Mercury Cougar|cougar
+Shelby Cobra|cobra|ac cobra
+Chevrolet Cavalier|cavalier
+Chevrolet Avalanche|avalanche
+Lincoln Aviator|aviator
+GMC Canyon|canyon
+GMC Jimmy|jimmy
 Mercury Grand Marquis|grand marquis
-Saturn Ion|ion
-Saturn Vue|vue
-Rivian R1T|r1t|r1s|rivian r1s
+Ford Excursion|excursion
+Chevrolet Cobalt|cobalt
+Chevrolet Caprice|caprice
+Dodge Magnum|magnum
 Lucid Air
 AMC Gremlin|gremlin
 AMC Pacer|pacer
-DeLorean DMC-12|delorean|dmc-12
-Tesla Roadster|roadster
-Shelby Cobra|cobra|ac cobra
+Ford Econoline|econoline
+Dodge Journey|journey
+Cadillac XT5|xt5
+Cadillac Lyriq|lyriq
+Saturn Ion|ion
+Saturn Vue|vue
+Ford Flex|flex
+Chevrolet Trax|trax
+Chevrolet Spark|spark
+Chevrolet Astro|astro
+Chrysler Sebring|sebring
+Chrysler LeBaron|lebaron
+Buick Riviera|riviera
+Oldsmobile 442|442
+Chevrolet HHR|hhr
+Dodge Avenger|avenger
+Dodge Stratus|stratus
+Dodge Intrepid|intrepid
+Buick Encore|encore
+Chevrolet Aveo|aveo
+Dodge Hornet|hornet
+Buick Century|century
+Oldsmobile Cutlass|cutlass|cutlass supreme
 """.replace('Oldsmobile Cutlass|cutlass|cutlass supreme', 'Oldsmobile Cutlass Supreme|cutlass|cutlass supreme|oldsmobile cutlass'), """
 Toyota Camry|camry
 Honda Civic|civic
@@ -407,6 +407,10 @@ The Pretenders|pretenders
 Madness
 The Specials|specials
 Squeeze
+Bastille
+Herman's Hermits|hermans hermits
+Wings|paul mccartney and wings
+Simply Red
 XTC
 Echo & the Bunnymen|echo and the bunnymen
 The Psychedelic Furs|psychedelic furs
@@ -420,6 +424,9 @@ A Flock of Seagulls|flock of seagulls
 Dexys Midnight Runners|dexys
 Big Country
 The Proclaimers|proclaimers
+10cc
+Status Quo
+The Dave Clark Five|dave clark five
 Travis
 Franz Ferdinand
 Biffy Clyro
@@ -433,11 +440,15 @@ Supergrass
 Elastica
 Keane
 Kasabian
+Nazareth
+Rainbow
+The Troggs|troggs
+Badfinger
 The Libertines|libertines
 Bloc Party
-Bastille
 Kaiser Chiefs
 Razorlight
+Happy Mondays
 The Kooks|kooks
 Editors
 Elbow
@@ -446,35 +457,43 @@ Bring Me the Horizon|bmth
 Asking Alexandria
 Bullet for My Valentine
 Idles
+Orchestral Manoeuvres in the Dark|omd
+Wet Wet Wet
+Manfred Mann
+The Alan Parsons Project|alan parsons project
+Asia
 Wolf Alice
 Royal Blood
 Sleaford Mods
-10cc
 Glass Animals
 alt-J|alt j
 Foals
 The xx|xx
 Wet Leg
 The Darkness|darkness
-Status Quo
-Nazareth
-Rainbow
+Level 42
+Sleep Token
+The Vamps
+McFly
+Busted
+The Spencer Davis Group|spencer davis group
+The Outfield|outfield
 UFO
 Dr. Feelgood|dr feelgood
 Saxon
 Venom
 Napalm Death
-The Troggs|troggs
-Herman's Hermits|hermans hermits
-The Dave Clark Five|dave clark five
 Gerry and the Pacemakers
 The Searchers|searchers
-Badfinger
-Wings|paul mccartney and wings
 Traveling Wilburys is wrong
+The Struts|struts
+Ten Years After
+Talk Talk
+Modern English
+Cutting Crew
+Public Image Ltd|pil
 The Cult|cult
 The Stranglers|stranglers
-Orchestral Manoeuvres in the Dark|omd
 Ultravox
 Japan
 Bauhaus
@@ -485,15 +504,17 @@ My Bloody Valentine is wrong
 Ride
 Slowdive
 The Housemartins|housemartins
+Chvrches
+Hawkwind
+Marillion
+The Fixx|fixx
+Texas
+James
 The Beautiful South|beautiful south
-Happy Mondays
 The Charlatans|charlatans
 Inspiral Carpets
 Teenage Fanclub
 Belle and Sebastian
-Wet Wet Wet
-Simply Red
-Level 42
 The Mission
 The Sisters of Mercy|sisters of mercy
 Ocean Colour Scene
@@ -511,9 +532,7 @@ Architects
 Enter Shikari
 You Me at Six
 Don Broco
-Sleep Token
 Funeral for a Friend
-The Struts|struts
 The Hunna
 Blossoms
 The Lathums
@@ -521,11 +540,6 @@ The Last Dinner Party|last dinner party
 Black Country, New Road|black country new road
 Yard Act
 The Big Moon
-The Vamps
-McFly
-Busted
-Manfred Mann
-The Spencer Davis Group|spencer davis group
 The Pretty Things|pretty things
 The Move
 The Waterboys|waterboys
@@ -534,30 +548,19 @@ Deacon Blue
 Idlewild
 Mogwai
 Frightened Rabbit
-Chvrches
 Super Furry Animals
 Catatonia
 The Alarm
 Budgie
-Hawkwind
 Gentle Giant
 Van der Graaf Generator
 Soft Machine
-Marillion
-The Alan Parsons Project|alan parsons project
 Wishbone Ash
-Ten Years After
 Savoy Brown
-Talk Talk
-The Fixx|fixx
-Modern English
-The Outfield|outfield
-Cutting Crew
 The La's|las
 The Wedding Present
 The Fall|fall
 Gang of Four
-Public Image Ltd|pil
 Killing Joke
 Carcass
 Cradle of Filth
@@ -573,9 +576,6 @@ The Courteeners|courteeners
 Starsailor
 Terrorvision
 The Quireboys
-Asia
-Texas
-James
 Cast
 Squid
 Shame
@@ -1090,6 +1090,15 @@ Dalilah Muhammad
 Katie Moon
 Sandi Morris
 Valarie Allman|allman
+Tracy Austin|austin
+Evonne Goolagong|goolagong
+Sarah Hughes
+Sasha Cohen
+Gail Devers|devers
+Oksana Baiul
+Alysa Liu
+Napheesa Collier
+Aitana Bonmatí
 Trish Stratus|trish
 Masai Russell
 Svetlana Kuznetsova|kuznetsova
@@ -1102,6 +1111,10 @@ Tamika Catchings
 Faith Kipyegon|kipyegon
 Sifan Hassan|hassan
 Femke Bol|bol
+Mo'ne Davis|mone davis
+Gabriela Sabatini|sabatini
+Miesha Tate
+Nneka Ogwumike
 Skylar Diggins|skylar diggins smith
 Tirunesh Dibaba|dibaba
 Chyna
@@ -1114,6 +1127,19 @@ Kelsey Plum
 Cathy Freeman|freeman
 Fanny Blankers-Koen|fanny blankers koen|blankers koen
 Des Linden|desiree linden|linden
+Jessica Mendoza
+Arantxa Sanchez Vicario|sanchez vicario
+Paige VanZant
+Gabby Reece|gabrielle reece
+Katelyn Ohashi
+Lorena Ochoa|ochoa
+Rose Namajunas
+Paula Radcliffe
+Athing Mu
+Jessie Diggins|diggins
+Arike Ogunbowale
+Jewell Loyd
+Nikki Bella|bella twins|brie bella
 Cameron Brink
 Molly Seidel|seidel
 Emma Coburn|coburn
@@ -1132,6 +1158,18 @@ Jasmine Paolini|paolini
 Atthaya Thitikul|jeeno thitikul
 Carly Patterson
 Minjee Lee
+Shalane Flanagan
+April Ross
+Kayla Harrison
+Se Ri Pak|pak
+Valentina Shevchenko
+Janet Guthrie
+Paula Creamer|creamer
+Kelly Clark
+Alexa Bliss|bliss
+Cat Osterman
+Lisa Fernandez
+Manon Rhéaume
 Christen Press
 Zheng Qinwen|qinwen zheng
 Mickey Wright
@@ -1161,6 +1199,13 @@ Angela Ruggiero|ruggiero
 Kendall Coyne Schofield|kendall coyne
 Bianca Belair|belair
 Amanda Kessel
+Maria Mutola|mutola
+Kirsty Coventry|coventry
+Zola Budd|budd
+Julie Krone
+Karrie Webb|webb
+Natalie Gulbis|gulbis
+Asuka
 Jocelyne Lamoureux|lamoureux
 Penny Oleksiak|oleksiak
 Sarah Nurse
@@ -1220,6 +1265,8 @@ Amit Elor|elor
 Saori Yoshida|yoshida
 Kaori Icho|icho
 Mariel Zagunis|zagunis
+Cassie Campbell|cassie campbell pascall
+Angela James
 Lee Kiefer|kiefer
 Ana Ivanovic|ivanovic
 Ibtihaj Muhammad
@@ -1227,12 +1274,10 @@ Kristin Armstrong
 Jelena Jankovic|jankovic
 Marianne Vos|vos
 Jeannie Longo|longo
-Tracy Austin|austin
 Laura Kenny|laura trott
 Victoria Pendleton|pendleton
 Kristine Lilly|lilly
 Chloe Dygert|dygert
-Evonne Goolagong|goolagong
 Kate Courtney
 Hannah Roberts
 Alise Willoughby
@@ -1242,22 +1287,16 @@ Lisa Andersen|andersen
 Caroline Marks|marks
 Caity Simmers|caitlin simmers|simmers
 Sky Brown
-Jessica Mendoza
 Leticia Bufoni|bufoni
 Rayssa Leal|leal
 Lizzie Armanto|armanto
-Mo'ne Davis|mone davis
 Elissa Steamer|steamer
-Sarah Hughes
 Cara-Beth Burnside|cara beth burnside
 Janja Garnbret|garnbret
 Brooke Raboutou|raboutou
 Lynn Hill|hill
-Sasha Cohen
-Gabriela Sabatini|sabatini
 Ashima Shiraishi|shiraishi
 Sasha DiGiulian|digiulian
-Arantxa Sanchez Vicario|sanchez vicario
 Lisa Carrington
 Birgit Fischer
 Mary Pierce|pierce
@@ -1267,11 +1306,9 @@ Amelie Mauresmo|mauresmo
 Ellen MacArthur|macarthur
 Charlotte Dujardin|dujardin
 Isabell Werth|werth
-Miesha Tate
 Beezie Madden|madden
 Rachael Blackmore|blackmore
 Rosie Napravnik|napravnik
-Paige VanZant
 Michelle Payne|payne
 Flora Duffy|duffy
 Gwen Jorgensen|jorgensen
@@ -1285,7 +1322,6 @@ Jessica Long|long
 Oksana Masters|masters
 Trischa Zorn|zorn
 Ellie Simmonds|simmonds
-Gail Devers|devers
 Sarah Storey|storey
 Tanni Grey-Thompson|tanni grey thompson|grey thompson
 Bebe Vio|beatrice vio|vio
@@ -1312,11 +1348,9 @@ Guo Jingjing
 Fu Mingxia
 Quan Hongchan
 Lang Ping
-Oksana Baiul
 Zhu Ting
 Kim Yeon-koung|kim yeon koung
 An San
-Alysa Liu
 Hidilyn Diaz|diaz
 Ryoko Tani|tani
 Nicol David
@@ -1336,59 +1370,40 @@ Vivian Cheruiyot|cheruiyot
 Blessing Okagbare|okagbare
 Tobi Amusan|amusan
 Asisat Oshoala|oshoala
-Gabby Reece|gabrielle reece
 Barbra Banda|banda
 Chioma Ajunwa|ajunwa
-Maria Mutola|mutola
-Shalane Flanagan
 Penny Heyns|heyns
-Kirsty Coventry|coventry
 Tatjana Smith|tatjana schoenmaker|schoenmaker
-Katelyn Ohashi
 Natalie du Toit|du toit
-Zola Budd|budd
 Valerie Adams
 Ruby Tui|tui
 Sophie Devine|devine
 Sarah Ulmer|ulmer
-April Ross
 Barbara Kendall
-Lorena Ochoa|ochoa
 Susan Devoy|devoy
-Kayla Harrison
 Yvette Williams
 Anna Meares|meares
 Sally Pearson|pearson
-Rose Namajunas
 Jessica Fox
-Se Ri Pak|pak
 Stephanie Rice
 Leisel Jones
-Valentina Shevchenko
 Libby Trickett|trickett
 Cate Campbell
 Liz Cambage|cambage
-Julie Krone
 Torah Bright|bright
 Lydia Lassila|lassila
 Alisa Camplin|camplin
-Janet Guthrie
 Betty Cuthbert|cuthbert
-Karrie Webb|webb
 Shane Gould|gould
 Raelene Boyle|boyle
 Marjorie Jackson
 Heather McKay|mckay
-Paula Creamer|creamer
 Clara Hughes
 Cindy Klassen|klassen
 Catriona Le May Doan|le may doan
-Paula Radcliffe
 Nancy Greene|greene
 Barbara Ann Scott
-Natalie Gulbis|gulbis
 Silken Laumann|laumann
-Athing Mu
 Marnie McBean|mcbean
 Chantal Petitclerc|petitclerc
 Sandra Schmirler|schmirler
@@ -1396,47 +1411,35 @@ Tara Davis-Woodhall|tara davis woodhall|tara davis
 Brooke Henderson|henderson
 Rachel Homan|homan
 Kaetlyn Osmond|osmond
-Jessie Diggins|diggins
 Joannie Rochette|rochette
-Napheesa Collier
 Maggie Mac Neil|macneil
 Maria Bueno|bueno
 Kylie Masse|masse
 Rose Zhang|zhang
-Arike Ogunbowale
 Kia Nurse
 Natalie Achonwa
 Bridget Carleton
-Jewell Loyd
 Ashley Lawrence
 Charley Hull|hull
 Kadeisha Buchanan|buchanan
 Stephanie Labbe|labbe
-Nneka Ogwumike
 Diana Matheson|matheson
 Charmaine Hooper|hooper
 Melissa Tancredi
 Lynette Woodard
 Erin McLeod|mcleod
-Asuka
 Laura Stacey
-Kelly Clark
 Natalie Spooner|spooner
 Brianne Jenner
 Rebecca Johnston
-Alexa Bliss|bliss
 Emily Clark
-Aitana Bonmatí
 Shannon Szabados|szabados
 Kim St-Pierre|kim st pierre
 Naomi Girma
 Caroline Ouellette|ouellette
 Jayna Hefford|hefford
-Nikki Bella|bella twins|brie bella
-Cassie Campbell|cassie campbell pascall
 Danielle Goyette|goyette
 Geraldine Heaney|heaney
-Angela James
 Meghan Duggan|duggan
 Julie Chu|chu
 Natalie Darwitz|darwitz
@@ -1445,15 +1448,12 @@ Jenny Potter
 A.J. Mleczko|aj mleczko
 Brianna Decker|decker
 Megan Keller
-Cat Osterman
 Abbey Murphy
 Laila Edwards
 Aerin Frankel|frankel
-Lisa Fernandez
 Maddie Rooney|rooney
 Alex Carpenter
 Noora Raty|raty
-Manon Rhéaume
 Florence Schelling|schelling
 """.replace('Pat Summitt is wrong\n', '').replace('Allyson Felix twice is wrong\n', '').replace('Lindsey Horan is wrong\n', '').replace('Zhang Yufei is wrong\n', ''), """
 Michael Jordan|jordan
