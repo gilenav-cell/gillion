@@ -1392,3 +1392,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done d_oneword (13 Jan). d_influencers tried and REVERTED to live order (229 of 692 without a proper Wikipedia page; views are a bad measure there) - stays hand-ranked; candidate for a different measure (subscriber counts) later.
 - To undo a pvrank write: reorder the block to the live data.js order (see the inline script in this turn: /tmp/inf_order.json approach) and delete metrics/<ds>.json.
 - NEXT: day 19 (d_lnames name, d_rapsongs, d_80stv; skip d_tools, d_cfoods), day 20 (d_rnames, d_bookmovies, d_sanimals, d_90snotsitcom; skip d_pfoods), 21 (d_tnames, d_psxbox [video game hints], d_newhorror; skip d_houseparts, d_wheels), 22...
+
+## Build 266 shipped (29 Dec ~2:30pm ET)
+- Done day 19 (14 Jan): d_lnames(name) d_rapsongs d_80stv(--prefer-exact, then put back the ones whose bare page is not the show). Also d_rnames, d_tnames (days 20, 21). Skipped d_tools, d_cfoods.
+- pvrank --prefer-exact: takes the bare-title page when its title == answer. DANGER: the bare page may be a different thing (Werewolf, Remote control) - read the full list of what switched (run once without the flag to see AMBIG).
+- NEXT: day 20 (d_bookmovies, d_sanimals, d_90snotsitcom; skip d_pfoods), day 21 (d_psxbox, d_newhorror; skip d_houseparts, d_wheels), day 22 (d_enames, d_2020ssongs, d_canmex cities, d_uslandmarks; skip d_fried), 23...

@@ -27205,303 +27205,303 @@ Wade
 """)
 
 _rare_turn('Name a movie that is based on a book', POP, 'd_bookmovies', """
-Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
-The Lord of the Rings|lord of the rings|fellowship of the ring
-The Hunger Games|hunger games
-Twilight
-The Godfather|godfather
-Jaws
-Jurassic Park
-Forrest Gump
-The Shining|shining
-It
-Gone with the Wind
-The Wizard of Oz|wizard of oz
-To Kill a Mockingbird
-The Notebook|notebook
-The Fault in Our Stars|fault in our stars
-The Great Gatsby|great gatsby
-Pride & Prejudice|pride and prejudice
-Little Women
-The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
-Charlie and the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
-The Princess Bride|princess bride
-Fight Club
-The Shawshank Redemption|shawshank redemption|shawshank
-The Green Mile|green mile
-Misery
-Carrie
-Stand by Me
+Project Hail Mary
 Dune
-The Martian|martian
-Ready Player One
-Ender's Game|enders game
-Divergent
-The Maze Runner|maze runner
-Percy Jackson|the lightning thief|percy jackson and the olympians
-Eragon
-The Golden Compass|golden compass
-A Wrinkle in Time|wrinkle in time
-Bridge to Terabithia
-Holes
-Matilda
-The BFG|bfg
-James and the Giant Peach
-Fantastic Mr. Fox|fantastic mr fox
-Where the Wild Things Are
-The Polar Express|polar express
-Jumanji
-Shrek
-How to Train Your Dragon
-The Lorax|lorax
-Horton Hears a Who!|horton hears a who
-The Cat in the Hat|cat in the hat
-How the Grinch Stole Christmas|the grinch|grinch
-Mary Poppins
-Peter Pan
-Alice in Wonderland
-Pinocchio
-Bambi
-One Hundred and One Dalmatians|101 dalmatians
-The Jungle Book|jungle book
-Winnie the Pooh
-Charlotte's Web|charlottes web
-Stuart Little
-Babe
-Paddington
-The Hobbit|hobbit
-Life of Pi
-The Da Vinci Code|da vinci code
-Angels & Demons|angels and demons
-Gone Girl
-The Girl with the Dragon Tattoo|girl with the dragon tattoo
-The Girl on the Train|girl on the train
-The Help|help
-Water for Elephants
-Where the Crawdads Sing
+The Lord of the Rings|lord of the rings|fellowship of the ring
+Oppenheimer
 The Devil Wears Prada|devil wears prada
-Bridget Jones's Diary|bridget jones diary|bridget jones
-Crazy Rich Asians
-Me Before You
-P.S. I Love You|ps i love you
-A Walk to Remember|walk to remember
-Dear John
-The Time Traveler's Wife|time travelers wife
+The Shawshank Redemption|shawshank redemption|shawshank
+The Godfather|godfather
+No Country for Old Men
 The Lovely Bones|lovely bones
-My Sister's Keeper|my sisters keeper
-The Perks of Being a Wallflower|perks of being a wallflower
-The Outsiders|outsiders
-Lord of the Flies
-Of Mice and Men
-The Grapes of Wrath|grapes of wrath
-Great Expectations
-Oliver!|oliver twist|oliver
-A Christmas Carol|scrooge|the muppet christmas carol
-Les Miserables|les misérables|les mis
-The Count of Monte Cristo|count of monte cristo
-The Three Musketeers|three musketeers
-Dracula
-Frankenstein
-Jane Eyre
+Shutter Island
+Blade Runner
+Life of Pi
+The Prestige|prestige
 Wuthering Heights
-Emma
-Sense and Sensibility
-Anna Karenina
+The Martian|martian
+Jurassic Park
+Schindler's List|schindlers list
+2001: A Space Odyssey|2001
+Casino Royale
+I, Robot|i robot
+The Silence of the Lambs|silence of the lambs
+Fight Club
+Killers of the Flower Moon
+Gone with the Wind
+The Shining|shining
+Forrest Gump
+Me Before You
+A Clockwork Orange|clockwork orange
+Goodfellas
+The Girl with the Dragon Tattoo|girl with the dragon tattoo
+It
+The Outsiders|outsiders
+American Psycho
+The Princess Bride|princess bride
+The Wizard of Oz|wizard of oz
+Stand by Me
+Catch Me If You Can
+The Hobbit|hobbit
+The Hunger Games|hunger games
+Dracula
+The Green Mile|green mile
+Mystic River
+Gone Girl
+The Notebook|notebook
+The Wolf of Wall Street|wolf of wall street
+Crazy Rich Asians
+Bridge to Terabithia
+Jaws
+Frankenstein
+Wicked
+The Exorcist|exorcist
+The Perks of Being a Wallflower|perks of being a wallflower
+Brokeback Mountain
+Death on the Nile
+The Revenant|revenant
+The Big Short|big short
+Shrek
+One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
+The Help|help
+The Princess Diaries|princess diaries
+Atonement
+Jumanji
+A Time to Kill|time to kill
+The Social Network|social network
+Charlie and the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+Trainspotting
+Ready Player One
+Starship Troopers
+It Ends with Us
+The Graduate|graduate
+The Bourne Identity|bourne identity
+Howl's Moving Castle|howls moving castle
+Where the Crawdads Sing
+Hidden Figures
+Coraline
+Psycho
+Matilda
+Call Me by Your Name
+Moneyball
+The Talented Mr. Ripley|talented mr ripley
+Twilight
+Mary Poppins
+Fifty Shades of Grey|50 shades of grey
+Pride & Prejudice|pride and prejudice
+How to Train Your Dragon
+Carrie
+Catching Fire|the hunger games catching fire
+The Hunt for Red October|hunt for red october
+The Wild Robot|wild robot
+The Mist|mist
+12 Years a Slave|twelve years a slave
+Interview with the Vampire
+Les Miserables|les misérables|les mis
+Into the Wild
+Harry Potter and the Deathly Hallows|deathly hallows
+Fried Green Tomatoes
+Ben-Hur|ben hur
+Rosemary's Baby|rosemarys baby
+War of the Worlds
+The Lost World: Jurassic Park|the lost world
+Terms of Endearment
+Harry Potter and the Goblet of Fire|goblet of fire
+L.A. Confidential|la confidential
+The Neverending Story|neverending story
+Breakfast at Tiffany's|breakfast at tiffanys
+The Two Towers|two towers
+The Blind Side|blind side
+Conclave
+Doctor Sleep
+Little Women
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
+The Da Vinci Code|da vinci code
+Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
+Fantastic Mr. Fox|fantastic mr fox
+The Maze Runner|maze runner
+The Girl on the Train|girl on the train
+The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
+Vertigo
+The Pianist|pianist
+Sophie's Choice|sophies choice
+Room
+Alice in Wonderland
+Harry Potter and the Chamber of Secrets|chamber of secrets
+The Great Gatsby|great gatsby
+The Cat in the Hat|cat in the hat
+Misery
+Jackie Brown
+Jack Reacher
+Out of Africa
+Cloud Atlas
+Kiki's Delivery Service|kikis delivery service
+Holes
+Never Let Me Go
+Dr. No|dr no
+The Color Purple|color purple
 Doctor Zhivago|dr zhivago
-War and Peace
+Mockingjay
+Murder on the Orient Express
+Wonder
+Spartacus
+Tarzan
+Hugo
+The English Patient|english patient
+Emma
+The Firm|firm
+Sense and Sensibility
+Divergent
+The Count of Monte Cristo|count of monte cristo
+Babe
+To Kill a Mockingbird
+Goldfinger
+The Age of Innocence|age of innocence
+The Jungle Book|jungle book
+Stardust
+The Iron Giant|iron giant
+The Road|road
+Sherlock Holmes
+Planet of the Apes
+The Lincoln Lawyer|lincoln lawyer
+One Hundred and One Dalmatians|101 dalmatians
+The Pelican Brief|pelican brief
+Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
+Stuart Little
+Rear Window
+How the Grinch Stole Christmas|the grinch|grinch
+The Lorax|lorax
+My Sister's Keeper|my sisters keeper
+The Birds|birds
+Bambi
+A Walk to Remember|walk to remember
+The Time Traveler's Wife|time travelers wife
+Friday Night Lights
+Patriot Games
+Unbroken
+Christine
+Angels & Demons|angels and demons
+Ella Enchanted
+The Maltese Falcon|maltese falcon
+Tuck Everlasting
+Pinocchio
+The Secret of NIMH|secret of nimh
+The Polar Express|polar express
+Eat Pray Love
+The Golden Compass|golden compass
+Strangers on a Train
+Rebecca
+Seabiscuit
+The 5th Wave|fifth wave
+The Hours|hours
+1984|nineteen eighty-four
+Peter Pan
+The Remains of the Day|remains of the day
+Paddington
+Dog Man
+Bridget Jones's Diary|bridget jones diary|bridget jones
+Diary of a Wimpy Kid
+The BFG|bfg
+Water for Elephants
+A Room with a View|room with a view
+Memoirs of a Geisha
+The Fault in Our Stars|fault in our stars
+Anna Karenina
+To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+Dolores Claiborne
+James and the Giant Peach
+The Name of the Rose|name of the rose
+The Cider House Rules|cider house rules
+The Hate U Give|hate u give
+Julie & Julia|julie and julia
+The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+The Three Musketeers|three musketeers
+Oliver!|oliver twist|oliver
+Where the Wild Things Are
+Horton Hears a Who!|horton hears a who
+Double Indemnity
+Love, Simon|love simon
+Dear John
+Presumed Innocent
+Chocolat
+The Call of the Wild|call of the wild
+Brooklyn
+The Big Sleep|big sleep
+Get Shorty
+P.S. I Love You|ps i love you
+A Little Princess|little princess
+Ender's Game|enders game
+Out of Sight
+The Giver|giver
+Wild
+The Time Machine|time machine
+Paper Towns
+Howards End
+The Dead Zone|dead zone
+Pet Sematary
+Old Yeller
+Rumble Fish
+The World According to Garp|world according to garp
+The Spiderwick Chronicles|spiderwick chronicles
+Percy Jackson|the lightning thief|percy jackson and the olympians
+A Christmas Carol|scrooge|the muppet christmas carol
+Goosebumps
+Watership Down
+Cujo
+Everything, Everything|everything everything
+Great Expectations
+Eragon
+The Secret Garden|secret garden
+Beloved
+The Boy in the Striped Pajamas|boy in the striped pajamas
+Around the World in 80 Days
+Charlotte's Web|charlottes web
+The Grapes of Wrath|grapes of wrath
+Of Mice and Men
+Captain Underpants|captain underpants the first epic movie
+Jane Eyre
+City of Ember
+A Wrinkle in Time|wrinkle in time
+Winnie the Pooh
+Swiss Family Robinson
+Because of Winn-Dixie|because of winn dixie
+Fahrenheit 451
+20,000 Leagues Under the Sea|20000 leagues under the sea
+The Postman Always Rings Twice|postman always rings twice
+Anne of Green Gables
+The Joy Luck Club|joy luck club
+The Book Thief|book thief
+The Kite Runner|kite runner
+The Tale of Despereaux|tale of despereaux
+Lord of the Flies
+Gulliver's Travels|gullivers travels
 Moby Dick
 Treasure Island
-20,000 Leagues Under the Sea|20000 leagues under the sea
-Around the World in 80 Days
-War of the Worlds
-The Time Machine|time machine
-Planet of the Apes
-2001: A Space Odyssey|2001
-Blade Runner
-I, Robot|i robot
-Starship Troopers
-The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
-A Clockwork Orange|clockwork orange
-1984|nineteen eighty-four
-Fahrenheit 451
-One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
-The Color Purple|color purple
-Beloved
-The Kite Runner|kite runner
-Atonement
-The English Patient|english patient
-No Country for Old Men
-The Road|road
-The Silence of the Lambs|silence of the lambs
-Psycho
-The Exorcist|exorcist
-Rosemary's Baby|rosemarys baby
-Interview with the Vampire
-American Psycho
-Trainspotting
-The Bourne Identity|bourne identity
-Casino Royale
-Dr. No|dr no
-Goldfinger
-The Hunt for Red October|hunt for red october
-Patriot Games
-Jack Reacher
-The Firm|firm
-A Time to Kill|time to kill
-The Pelican Brief|pelican brief
-Presumed Innocent
-The Lincoln Lawyer|lincoln lawyer
-Moneyball
-The Blind Side|blind side
-Friday Night Lights
-Seabiscuit
-Unbroken
-Into the Wild
-Wild
-Eat Pray Love
-Julie & Julia|julie and julia
-The Social Network|social network
-The Big Short|big short
-The Wolf of Wall Street|wolf of wall street
-Catch Me If You Can
-Goodfellas
-Schindler's List|schindlers list
-The Pianist|pianist
-Oppenheimer
-Hidden Figures
-12 Years a Slave|twelve years a slave
-The Revenant|revenant
-Killers of the Flower Moon
-Mystic River
-Shutter Island
-The Prestige|prestige
-Stardust
-Coraline
-The Princess Diaries|princess diaries
-Ella Enchanted
-New Moon|twilight new moon
-Fifty Shades of Grey|50 shades of grey
-The Book Thief|book thief
-The Boy in the Striped Pajamas|boy in the striped pajamas
-Wonder
-The Hate U Give|hate u give
-To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
-It Ends with Us
-Wicked
-The Wild Robot|wild robot
-Conclave
-Project Hail Mary
-Catching Fire|the hunger games catching fire
-Mockingjay
-The Two Towers|two towers
-The Return of the King|return of the king
-Harry Potter and the Chamber of Secrets|chamber of secrets
-Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
-Harry Potter and the Goblet of Fire|goblet of fire
-Harry Potter and the Deathly Hallows|deathly hallows
-The Lost World: Jurassic Park|the lost world
-Breakfast at Tiffany's|breakfast at tiffanys
-The Graduate|graduate
-Ben-Hur|ben hur
-Doctor Sleep
-Pet Sematary
-The Dead Zone|dead zone
-Christine
-Cujo
-Firestarter
-Dolores Claiborne
-The Mist|mist
-Rumble Fish
-Tex
-My Side of the Mountain
-Island of the Blue Dolphins
-Old Yeller
-Where the Red Fern Grows
-Sounder
-Shiloh
-Because of Winn-Dixie|because of winn dixie
-Hoot
-Tuck Everlasting
-The Secret Garden|secret garden
-A Little Princess|little princess
-Heidi
 Pollyanna
-Anne of Green Gables
-Black Beauty
-National Velvet
 The Black Stallion|black stallion
 White Fang
-The Call of the Wild|call of the wild
-Swiss Family Robinson
-Robinson Crusoe
-Gulliver's Travels|gullivers travels
-The Neverending Story|neverending story
-Howl's Moving Castle|howls moving castle
-Kiki's Delivery Service|kikis delivery service
-The Secret of NIMH|secret of nimh
-Watership Down
-The Iron Giant|iron giant
-The Tale of Despereaux|tale of despereaux
-Nim's Island|nims island
-Diary of a Wimpy Kid
-Captain Underpants|captain underpants the first epic movie
-Dog Man
-Goosebumps
-The Spiderwick Chronicles|spiderwick chronicles
 Inkheart
-City of Ember
-The Giver|giver
-Hugo
-Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
-The 5th Wave|fifth wave
-If I Stay
-Paper Towns
-Everything, Everything|everything everything
-The Sun Is Also a Star
-Love, Simon|love simon
-Call Me by Your Name
-Brokeback Mountain
-Brooklyn
-Room
-The Remains of the Day|remains of the day
-Never Let Me Go
-Cloud Atlas
-The Hours|hours
-Chocolat
+Firestarter
 Like Water for Chocolate
-Memoirs of a Geisha
-The Joy Luck Club|joy luck club
-Fried Green Tomatoes
-Terms of Endearment
-The World According to Garp|world according to garp
-The Cider House Rules|cider house rules
-Sophie's Choice|sophies choice
-Out of Africa
-The Age of Innocence|age of innocence
-A Room with a View|room with a view
-Howards End
-Rebecca
-The Maltese Falcon|maltese falcon
-The Big Sleep|big sleep
-Double Indemnity
-The Postman Always Rings Twice|postman always rings twice
-L.A. Confidential|la confidential
-Get Shorty
-Jackie Brown
-Out of Sight
-The Talented Mr. Ripley|talented mr ripley
-Strangers on a Train
-Vertigo
-Rear Window
-The Birds|birds
-Murder on the Orient Express
-Death on the Nile
+The Return of the King|return of the king
+National Velvet
+Black Beauty
+New Moon|twilight new moon
+War and Peace
+Nim's Island|nims island
 And Then There Were None
-Sherlock Holmes
+Hoot
+If I Stay
+Sounder
+Tex
+The Sun Is Also a Star
 The Hound of the Baskervilles|hound of the baskervilles
-Tarzan
-Spartacus
-The Name of the Rose|name of the rose
+Where the Red Fern Grows
+Shiloh
+Robinson Crusoe
+Heidi
+My Side of the Mountain
+Island of the Blue Dolphins
 """, """
 Star Wars
 Titanic
@@ -27536,283 +27536,283 @@ La La Land
 """)
 
 _rare_turn('Name an animal whose name starts with the letter S', SCI, 'd_sanimals', """
+Squirrel
+Sperm whale
 Snake
 Shark
-Sheep
-Squirrel
+Stag
+Saltwater crocodile|saltie
+Silverfish
+Snow leopard
+Shoebill
 Spider
 Seal
-Sea lion
-Skunk
-Sloth
-Snail
-Swan
-Salmon
-Starfish|sea star
-Seahorse
-Shrimp
-Scorpion
-Stingray
-Squid
-Sparrow
-Stork
-Seagull
-Salamander
-Slug
-Stag
-Stallion
-Steer
-Sow
-Swine
-Springbok
-Serval
-Siamang
-Sable
+Sheep
 Stoat
+Shih Tzu|shih-tzu
+Shiba Inu|shiba
+Saber-toothed tiger|sabertooth|saber tooth tiger|smilodon
+Scorpion
+Siberian tiger
+Spinosaurus
+Skunk
+Standard poodle
+Sloth
+Seahorse
+Serval
+Sponge|sea sponge
+Siamese cat|siamese
+Sturgeon
+Staffordshire terrier|staffy
+Sphynx cat|sphynx
+Salamander
+Scallop
+Secretary bird
+Salmon
+Stegosaurus
+Siphonophore
+Sea urchin
+Sea lion
+Sloth bear
+Spotted hyena
 Shrew
 Sugar glider
-Sun bear
-Sloth bear
-Snow leopard
-Siberian tiger
 Sea otter
-Sea turtle
-Sea urchin
-Sea cucumber
-Sea anemone
-Sponge|sea sponge
-Sardine
-Swordfish
-Sturgeon
-Sunfish
-Snapper
-Sole
-Smelt
-Shad
-Sailfish
-Skate
-Sawfish
-Stonefish
-Scallop
-Silkworm
-Stink bug|stinkbug
-Stick insect|stick bug|walking stick
-Scarab|scarab beetle
-Silverfish
-Sandpiper
-Starling
-Swallow
-Swift
-Spoonbill
-Snowy owl
-Screech owl
+Stingray
+Squid
 Sandhill crane
-Secretary bird
-Shoebill
-Snipe
-Skua
-Shearwater
-Spaniel|springer spaniel
+Swan
+Seagull
+Starfish|sea star
+Sun bear
+Sea cucumber
 Schnauzer
-Shih Tzu|shih-tzu
-Saint Bernard|st bernard|st. bernard
-Saltwater crocodile|saltie
-Samoyed
-Shiba Inu|shiba
-Setter
-Sheepdog
-Shepherd|shepherd dog
-Siamese cat|siamese
-Sphynx cat|sphynx
-Scottish fold
-Shetland pony
-Shire horse
-Snake-necked turtle|snake necked turtle|long necked turtle
-Saola
-Saiga
-Spider wasp
-Sifaka
-Spider monkey
-Squirrel monkey
-Salmon shark
-Snub-nosed monkey|snub nosed monkey
-Sperm whale
-Sei whale
-Spinner dolphin
-Sea snake
-Sidewinder
-Skink
-Snapping turtle
-Softshell turtle
-Spadefoot toad|spadefoot
-Spring peeper
-Siren
-Stegosaurus
-Spinosaurus
-Saber-toothed tiger|sabertooth|saber tooth tiger|smilodon
-Sea bass
 Sea cow
-Sea slug
-Sea eagle
-Sea dragon|leafy sea dragon
-Sea spider
-Shiner
-Sculpin
-Stickleback
-Sucker
-Sockeye|sockeye salmon
-Steelhead
-Striped bass|striper
-Spotted owl
-Sage grouse
-Scarlet macaw
-Sun conure
-Sulphur-crested cockatoo|sulphur crested cockatoo
-Song sparrow
-Snow goose
-Snowy egret
-Spotted hyena
-Striped hyena
-Sand cat
-Savannah cat
-Scottish terrier|scottie
-Schipperke
-Saluki
-Shar-Pei|shar pei
-Sheltie|shetland sheepdog
 Siberian husky
-Staffordshire terrier|staffy
-Standard poodle
-Sika deer|sika
-Sambar
-Sitatunga
-Steenbok
-Suni
-Stonefly
-Sawfly
-Spittlebug
-Springtail
-Swallowtail|swallowtail butterfly
-Skipper
-Sphinx moth
-Silk moth
-Soldier ant
-Sweat bee
-Stag beetle
-Sand flea
-Sand dollar
-Shipworm
-Slipper lobster
-Spiny lobster
-Snow crab
-Stone crab
-Slow worm
-Spider crab
-Snakehead
-Spotted salamander
-Sharp-shinned hawk|sharp shinned hawk
-Spongy moth|gypsy moth
-Swainson's hawk|swainsons hawk
-Snail kite
-Scissor-tailed flycatcher|scissortail
-Scrub jay
-Steller's jay|stellers jay
-Sapsucker
-Shrike
-Skimmer
-Sanderling
-Scoter
-Shoveler
-Smew
-Sora
-Stilt
-Storm petrel
-Sunbird
-Swamp rabbit
-Snowshoe hare
-Star-nosed mole|star nosed mole
-Spotted skunk
-Striped skunk
-Steller sea lion
-Sumatran tiger
-Sumatran rhino
-Sumatran orangutan
-Spectacled bear
-Springhare
-Sugar ant
-Scorpionfish
-Surgeonfish
-Squirrelfish
-Sparrowhawk
-Sunbittern
-Spix's Macaw|spixs macaw
-Song Thrush
-Stonechat
-Saker Falcon|saker
-Steller's sea eagle|stellers sea eagle
-Swallow-tailed kite|swallow tailed kite
-Scarlet ibis
-Snow bunting
-Sword-billed Hummingbird|sword billed hummingbird
-Spruce grouse
-Sheepshead
-Savannah monitor
-Sharp-tailed grouse|sharp tailed grouse
-Silkie
-Scaup
-Shelduck
-Sand boa
-Spitting cobra
-Saw-scaled viper|saw scaled viper
-Spotted turtle
-Star tortoise|indian star tortoise
-Spiny-tailed iguana|spiny tailed iguana|ctenosaur
-Side-blotched lizard|side blotched lizard
-Sailfin lizard|sailfin dragon
-Sandfish
-Shingleback|sleepy lizard|bobtail
-Scarlet tanager|tanager
-Sand lizard
-Spectacled caiman
-Sulcata tortoise|sulcata
-Sungazer
-Sea krait
-Sunbeam snake
-Scarlet snake
-Shovel-nosed snake|shovel nosed snake
-Sharp-tailed snake|sharp tailed snake
-Smooth snake
-Sand fly
-Squash bug
-Scale insect|scale
-Sulphur butterfly|sulphur
-Scorpionfly
-Snakefly
 Subterranean Termite
-Soldier beetle
-Shield bug
-Stable fly
-Screwworm|screwworm fly
-Stingless bee
-Sea nettle
-Siphonophore
-Sea pen
-Sea fan|gorgonian
-Staghorn coral|elkhorn coral
-Sea Pig
-Sea hare
-Sea angel
-Sea butterfly
-Snailfish
-Sea robin|gurnard
+Silkworm
+Sable
+Snail
+Savannah cat
+Swordfish
+Saluki
+Spectacled bear
+Sea anemone
+Stallion
+Sardine
+Shrimp
+Swallow
+Scottish fold
+Slow worm
+Springtail
+Spix's Macaw|spixs macaw
+Shar-Pei|shar pei
+Sand cat
+Starling
+Sand dollar
+Striped hyena
+Slug
+Skink
+Sea turtle
+Stork
+Snowy owl
+Stick insect|stick bug|walking stick
+Shrike
+Sea spider
+Steller's sea eagle|stellers sea eagle
+Silkie
+Swift
+Steller's jay|stellers jay
+Sika deer|sika
+Spider monkey
+Scottish terrier|scottie
+Springbok
+Sheltie|shetland sheepdog
+Stonefish
+Sumatran tiger
+Shire horse
+Saola
+Sockeye|sockeye salmon
+Sea snake
+Scarlet macaw
+Sambar
+Steller sea lion
+Saiga
+Sphinx moth
+Shad
+Sumatran rhino
+Sand fly
+Sawfish
+Sailfish
+Sawfly
+Stag beetle
+Schipperke
+Striped skunk
+Sea eagle
+Sulcata tortoise|sulcata
+Sumatran orangutan
 Skipjack
-Snook
-Sea bream|bream
+Sea krait
+Salmon shark
+Striped bass|striper
+Sole
+Spaniel|springer spaniel
+Sandpiper
+Snipe
+Sea bass
+Skua
+Stingless bee
+Steelhead
+Sulphur-crested cockatoo|sulphur crested cockatoo
+Scale insect|scale
+Shield bug
+Spiny lobster
+Sun conure
+Spider wasp
+Saw-scaled viper|saw scaled viper
+Scarlet ibis
+Sheepdog
+Sea slug
+Soldier ant
+Sea angel
+Snowshoe hare
+Swine
+Sei whale
+Star-nosed mole|star nosed mole
+Sucker
+Spectacled caiman
+Siamang
+Shepherd|shepherd dog
+Shipworm
+Shetland pony
+Snow goose
+Softshell turtle
+Squirrel monkey
+Scorpionfish
+Sunbird
+Spoonbill
+Saker Falcon|saker
 Sprat
-Sand lance|sand eel
-Soldierfish
+Swallow-tailed kite|swallow tailed kite
+Spongy moth|gypsy moth
+Sidewinder
+Snailfish
+Spitting cobra
+Slipper lobster
+Spring peeper
+Sea bream|bream
+Spotted salamander
+Swamp rabbit
+Sharp-shinned hawk|sharp shinned hawk
+Song Thrush
 Squat lobster
+Screech owl
+Smooth snake
+Scorpionfly
+Surgeonfish
+Snowy egret
+Shingleback|sleepy lizard|bobtail
+Snapping turtle
+Shearwater
+Sifaka
+Star tortoise|indian star tortoise
+Sea pen
+Spittlebug
+Skate
+Snow crab
+Stonefly
+Sculpin
+Sea hare
+Sanderling
+Sitatunga
+Sparrow
+Spotted owl
+Spotted skunk
+Stickleback
 Sally Lightfoot crab|sally lightfoot
+Song sparrow
+Spinner dolphin
+Screwworm|screwworm fly
+Scarlet tanager|tanager
+Sea butterfly
+Sand lizard
+Sand flea
+Smew
+Storm petrel
+Swainson's hawk|swainsons hawk
+Setter
+Scissor-tailed flycatcher|scissortail
+Spruce grouse
+Sea robin|gurnard
+Snakefly
+Sunbittern
+Snub-nosed monkey|snub nosed monkey
+Snow bunting
+Siren
+Springhare
+Sparrowhawk
+Soldier beetle
+Sunfish
+Steenbok
+Stable fly
+Savannah monitor
+Snail kite
+Spider crab
+Scrub jay
+Sharp-tailed grouse|sharp tailed grouse
+Sand boa
+Sailfin lizard|sailfin dragon
+Spotted turtle
+Sunbeam snake
+Stink bug|stinkbug
+Saint Bernard|st bernard|st. bernard
+Sea fan|gorgonian
+Sand lance|sand eel
+Sapsucker
+Sword-billed Hummingbird|sword billed hummingbird
+Shelduck
+Suni
+Sage grouse
+Snake-necked turtle|snake necked turtle|long necked turtle
+Sungazer
+Scarlet snake
+Sea nettle
+Staghorn coral|elkhorn coral
+Spiny-tailed iguana|spiny tailed iguana|ctenosaur
+Shovel-nosed snake|shovel nosed snake
+Skipper
+Scoter
+Stilt
+Sora
+Steer
+Shoveler
+Side-blotched lizard|side blotched lizard
+Squirrelfish
+Snapper
+Sharp-tailed snake|sharp tailed snake
+Scarab|scarab beetle
+Shiner
+Sow
+Sea dragon|leafy sea dragon
+Sea Pig
+Stonechat
+Samoyed
+Silk moth
+Sugar ant
+Snook
+Sweat bee
+Sheepshead
+Stone crab
+Smelt
+Squash bug
+Skimmer
+Swallowtail|swallowtail butterfly
+Snakehead
+Soldierfish
+Sulphur butterfly|sulphur
+Scaup
+Sandfish
+Spadefoot toad|spadefoot
 """, """
 Cat
 Dog
@@ -28541,235 +28541,235 @@ Beer
 """)
 
 _rare_turn('Name a TV show from the 1990s that was NOT a sitcom (dramas, cartoons, game shows, reality and the rest)', POP, 'd_90snotsitcom', """
-The X-Files|x-files|x files
-ER
-Law & Order|law and order
-Beverly Hills, 90210|90210|beverly hills 90210
-Baywatch
-Buffy the Vampire Slayer|buffy
-The Simpsons|simpsons
-Rugrats
-Twin Peaks
-NYPD Blue
-Melrose Place
-Dawson's Creek|dawsons creek
-Party of Five
-Walker, Texas Ranger|walker texas ranger
 The Sopranos|sopranos
-The West Wing|west wing
-South Park
-Beavis and Butt-Head|beavis and butthead
-King of the Hill
-Family Guy
-Futurama
-SpongeBob SquarePants|spongebob
-Doug
-Hey Arnold!|hey arnold
-Animaniacs
-Batman: The Animated Series|batman the animated series|batman
-X-Men|x men|x-men the animated series
-Pokemon|pokémon
-Mighty Morphin Power Rangers|power rangers
-Are You Afraid of the Dark?|are you afraid of the dark
-Goosebumps
-Legends of the Hidden Temple
-Double Dare
-Guts|nickelodeon guts
-All That
-The Real World|real world
-Road Rules
-Cops
-America's Funniest Home Videos|americas funniest home videos|afv
-Rescue 911
-Unsolved Mysteries
-Jeopardy!|jeopardy
-Wheel of Fortune
-The Price Is Right|price is right
-Who Wants to Be a Millionaire|millionaire
-Family Feud
-American Gladiators
-Star Trek: The Next Generation|star trek the next generation|tng
-Star Trek: Deep Space Nine|deep space nine|ds9
-Star Trek: Voyager|voyager
-Babylon 5
-Quantum Leap
-Xena: Warrior Princess|xena
-Hercules: The Legendary Journeys|hercules
-Northern Exposure
-Picket Fences
-Chicago Hope
-The Practice|practice
-Ally McBeal
-Touched by an Angel
-7th Heaven|seventh heaven
-Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
-Lois & Clark: The New Adventures of Superman|lois and clark
-Sliders
-SeaQuest DSV|seaquest
-Highlander
-Nash Bridges
-JAG
-Diagnosis: Murder|diagnosis murder
-Murder, She Wrote|murder she wrote
-Matlock
-In the Heat of the Night
-Homicide: Life on the Street|homicide
-Oz
-Felicity
-Charmed
-Angel
-Roswell
-My So-Called Life|my so called life
-Freaks and Geeks
-The Wonder Years|wonder years
-Life Goes On
-Sisters
-Models Inc.|models inc
-Savannah
-Pacific Blue
-Silk Stalkings
-Renegade
-The Commish|commish
-Law & Order: SVU|svu|law and order svu
-Third Watch
-Profiler
-Millennium
-The Pretender|pretender
-Early Edition
-Promised Land
+Twin Peaks
+The Simpsons|simpsons
 Saturday Night Live|snl
-In Living Color
-MADtv|mad tv
-The Tonight Show with Jay Leno|tonight show|jay leno
-Late Show with David Letterman|letterman|late show
-Late Night with Conan O'Brien|conan
-The Oprah Winfrey Show|oprah
-The Jerry Springer Show|jerry springer
-Ricki Lake
-Maury
-Sally Jessy Raphael|sally
-Jenny Jones
-Montel Williams|montel
-The Rosie O'Donnell Show|rosie
-Live with Regis and Kathie Lee|regis and kathie lee
-Judge Judy
-The People's Court|peoples court
-Entertainment Tonight
-MTV Unplugged|unplugged
-Total Request Live|trl
-Singled Out
-Yo! MTV Raps|yo mtv raps
-Behind the Music
-Pop-Up Video|pop up video
-Daria
-Ren & Stimpy|ren and stimpy
-Rocko's Modern Life|rockos modern life
-Aaahh!!! Real Monsters|real monsters
-The Angry Beavers|angry beavers
-CatDog
-The Wild Thornberrys|wild thornberrys
-Dexter's Laboratory|dexters laboratory|dexters lab
-Johnny Bravo
-The Powerpuff Girls|powerpuff girls
-Cow and Chicken
-Ed, Edd n Eddy|ed edd n eddy
-Courage the Cowardly Dog
-Tiny Toon Adventures|tiny toons
-Pinky and the Brain
-Freakazoid!|freakazoid
-Gargoyles
-DuckTales|duck tales
-Darkwing Duck
-TaleSpin|tale spin
-Goof Troop
-Chip 'n Dale: Rescue Rangers|rescue rangers
-Recess
-Pepper Ann
-Arthur
-The Magic School Bus|magic school bus
-Bill Nye the Science Guy|bill nye
-Barney & Friends|barney
-Teletubbies
-Blue's Clues|blues clues
-Wishbone
-Reading Rainbow
+Law & Order: SVU|svu|law and order svu
+The X-Files|x-files|x files
+SpongeBob SquarePants|spongebob
+Family Guy
+ER
+South Park
+Law & Order|law and order
+Buffy the Vampire Slayer|buffy
+The West Wing|west wing
+Star Trek: The Next Generation|star trek the next generation|tng
+Pokemon|pokémon
+Oz
 Sesame Street
-Lamb Chop's Play-Along|lamb chop
-Where in the World Is Carmen Sandiego?|carmen sandiego
-Sailor Moon
-Dragon Ball Z|dbz
-Digimon
-Spider-Man|spiderman
-Teenage Mutant Ninja Turtles|ninja turtles|tmnt
-Captain Planet and the Planeteers|captain planet
-Bobby's World|bobbys world
-Garfield and Friends
-The Tick|tick
-Eek! The Cat|eek the cat
-ReBoot|reboot
-Beast Wars
-Street Sharks
-Biker Mice from Mars
-SWAT Kats|swat kats
-The Critic|critic
-Dr. Katz, Professional Therapist|dr katz
-Space Ghost Coast to Coast
-Liquid Television
-Aeon Flux
-Celebrity Deathmatch
-Monday Night Raw|raw|wwf raw
-WCW Monday Nitro|nitro
-Monday Night Football
-SportsCenter|sportscenter
-Dateline NBC|dateline
-20/20
-60 Minutes
-48 Hours
-This Old House
-Antiques Roadshow
-Mystery Science Theater 3000|mst3k
+Baywatch
+Beverly Hills, 90210|90210|beverly hills 90210
+Futurama
 Tales from the Crypt
-The Outer Limits|outer limits
-Forever Knight
-La Femme Nikita
-Stargate SG-1|stargate
-Farscape
-Young Indiana Jones Chronicles|young indiana jones
-V.I.P.|vip
-Sunset Beach
-Passions
-General Hospital
+King of the Hill
+Judge Judy
+Charmed
+Batman: The Animated Series|batman the animated series|batman
 Days of Our Lives
-All My Children
+Stargate SG-1|stargate
+Xena: Warrior Princess|xena
+Teletubbies
+Murder, She Wrote|murder she wrote
+Dawson's Creek|dawsons creek
+Star Trek: Deep Space Nine|deep space nine|ds9
+Beavis and Butt-Head|beavis and butthead
+Mighty Morphin Power Rangers|power rangers
+Dragon Ball Z|dbz
+The Powerpuff Girls|powerpuff girls
 The Young and the Restless|young and the restless
+General Hospital
+Babylon 5
+Jeopardy!|jeopardy
+Star Trek: Voyager|voyager
+7th Heaven|seventh heaven
+Family Feud
+The Wonder Years|wonder years
+Homicide: Life on the Street|homicide
+Ally McBeal
+Arthur
+Barney & Friends|barney
 The Bold and the Beautiful|bold and the beautiful
-One Life to Live
-Guiding Light
+The Practice|practice
+Freaks and Geeks
+Ren & Stimpy|ren and stimpy
+The Price Is Right|price is right
+Felicity
+Dateline NBC|dateline
+Digimon
+Wheel of Fortune
+NYPD Blue
+JAG
+Mystery Science Theater 3000|mst3k
+MADtv|mad tv
+Walker, Texas Ranger|walker texas ranger
+Courage the Cowardly Dog
+Angel
+The Wild Thornberrys|wild thornberrys
+The Magic School Bus|magic school bus
+Ed, Edd n Eddy|ed edd n eddy
+Northern Exposure
+Hey Arnold!|hey arnold
+X-Men|x men|x-men the animated series
+In the Heat of the Night
+60 Minutes
+Party of Five
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
+Dexter's Laboratory|dexters laboratory|dexters lab
+Matlock
+Blue's Clues|blues clues
+All My Children
+In Living Color
+Pinky and the Brain
+Spider-Man|spiderman
+Animaniacs
+Daria
+Aeon Flux
+Melrose Place
+Quantum Leap
+The Real World|real world
+Farscape
+Live with Regis and Kathie Lee|regis and kathie lee
+Recess
+Unsolved Mysteries
+Captain Planet and the Planeteers|captain planet
+Touched by an Angel
+Johnny Bravo
+Rocko's Modern Life|rockos modern life
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Hercules: The Legendary Journeys|hercules
+Space Ghost Coast to Coast
+Are You Afraid of the Dark?|are you afraid of the dark
+All That
+Monday Night Raw|raw|wwf raw
+Gargoyles
+Sally Jessy Raphael|sally
+Doug
 As the World Turns
-Supermarket Sweep
-Shop 'til You Drop|shop til you drop
-Win Ben Stein's Money|win ben steins money
-Nick Arcade
-Figure It Out
-Wild & Crazy Kids|wild and crazy kids
-What Would You Do?|what would you do
-The Secret World of Alex Mack|secret world of alex mack|alex mack
-The Adventures of Pete & Pete|pete and pete
-Space Cases
-The Mystery Files of Shelby Woo|shelby woo
-Animorphs
-So Weird
-The Famous Jett Jackson|jett jackson
-Ghostwriter
-Square One TV|square one
-Zoom
-Kratts' Creatures|kratts creatures
+Wishbone
+America's Funniest Home Videos|americas funniest home videos|afv
+Cops
+My So-Called Life|my so called life
+Sailor Moon
+Young Indiana Jones Chronicles|young indiana jones
+Highlander
+Lois & Clark: The New Adventures of Superman|lois and clark
+Reading Rainbow
 Zoboomafoo
+Nash Bridges
+Who Wants to Be a Millionaire|millionaire
+Guiding Light
+Roswell
+One Life to Live
+Third Watch
+Millennium
+Sliders
+This Old House
+Cow and Chicken
+Life Goes On
+DuckTales|duck tales
+Rugrats
+Passions
+Darkwing Duck
+Chip 'n Dale: Rescue Rangers|rescue rangers
+Tiny Toon Adventures|tiny toons
+The Adventures of Pete & Pete|pete and pete
+SeaQuest DSV|seaquest
+American Gladiators
+Diagnosis: Murder|diagnosis murder
+The Outer Limits|outer limits
+CatDog
+TaleSpin|tale spin
+Late Show with David Letterman|letterman|late show
+Montel Williams|montel
+The Jerry Springer Show|jerry springer
+MTV Unplugged|unplugged
+Picket Fences
+The Oprah Winfrey Show|oprah
 Big Comfy Couch|the big comfy couch
-Gullah Gullah Island
-Allegra's Window|allegras window
-Eureeka's Castle|eureekas castle
+Aaahh!!! Real Monsters|real monsters
+Maury
+Goosebumps
+Sisters
+Dr. Katz, Professional Therapist|dr katz
+Chicago Hope
+Late Night with Conan O'Brien|conan
+Pepper Ann
+The Secret World of Alex Mack|secret world of alex mack|alex mack
+Where in the World Is Carmen Sandiego?|carmen sandiego
+The Angry Beavers|angry beavers
 Bananas in Pyjamas|bananas in pajamas
+La Femme Nikita
+Renegade
+Garfield and Friends
+Goof Troop
+Bill Nye the Science Guy|bill nye
+Total Request Live|trl
+Freakazoid!|freakazoid
+Monday Night Football
+Legends of the Hidden Temple
+The Critic|critic
+The Pretender|pretender
+SWAT Kats|swat kats
+Supermarket Sweep
+The Tonight Show with Jay Leno|tonight show|jay leno
+Early Edition
+Biker Mice from Mars
+Gullah Gullah Island
+Silk Stalkings
+Celebrity Deathmatch
+The People's Court|peoples court
+The Tick|tick
+The Famous Jett Jackson|jett jackson
+Bobby's World|bobbys world
+Street Sharks
+20/20
+Entertainment Tonight
+ReBoot|reboot
+Jenny Jones
+48 Hours
+So Weird
+Sunset Beach
+Ghostwriter
+Animorphs
+Zoom
+Forever Knight
+Road Rules
+Liquid Television
+Lamb Chop's Play-Along|lamb chop
+Kratts' Creatures|kratts creatures
+WCW Monday Nitro|nitro
+Pacific Blue
+Eureeka's Castle|eureekas castle
+Eek! The Cat|eek the cat
+The Commish|commish
+SportsCenter|sportscenter
+Profiler
+Guts|nickelodeon guts
+V.I.P.|vip
+Antiques Roadshow
+Figure It Out
+Ricki Lake
+What Would You Do?|what would you do
+Rescue 911
+The Rosie O'Donnell Show|rosie
+Behind the Music
+Models Inc.|models inc
+Promised Land
+Win Ben Stein's Money|win ben steins money
+Allegra's Window|allegras window
+Beast Wars
+Space Cases
+Singled Out
+The Mystery Files of Shelby Woo|shelby woo
+Savannah
+Yo! MTV Raps|yo mtv raps
+Square One TV|square one
+Wild & Crazy Kids|wild and crazy kids
+Nick Arcade
+Shop 'til You Drop|shop til you drop
+Pop-Up Video|pop up video
+Double Dare
 """, """
 Friends
 Seinfeld
