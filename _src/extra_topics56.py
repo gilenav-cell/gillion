@@ -151,6 +151,18 @@ for _t in (5, 10, 20, 1, 25):
 PAR = _nl('paris2024', """
 The United States|usa|us|america|united states;40
 China;40
+Georgia (the country)|georgia;3
+Bulgaria;3
+Serbia;3
+The Czech Republic|czech republic|czechia;3
+Austria;2
+Azerbaijan;2
+Algeria;2
+Bahrain;2
+Slovenia;2
+Taiwan (Chinese Taipei)|taiwan|chinese taipei;2
+Hong Kong;2
+Indonesia;2
 Japan;20
 Australia;18
 France;16
@@ -336,6 +348,7 @@ Maserati;1914
 BMW;1916
 Lincoln;1917
 Bentley;1919
+Indian Motorcycle|indian|indian motorcycles;1901
 Mazda;1920
 Jaguar;1922
 Chrysler;1925

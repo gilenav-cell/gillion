@@ -6,6 +6,8 @@ Route 66;2448
 Appalachian Trail|the at;2198
 Tour de France|the tour;2200
 Iditarod;1000
+Mille Miglia;1000
+Yukon Quest;1000
 Kentucky Derby;1.25
 Great Wall of China|great wall;13171
 Blue Ridge Parkway;469

@@ -99,6 +99,22 @@ Trae Young|trae;5
 Joel Embiid|embiid;3
 Jalen Brunson|brunson;33
 Mike Piazza|piazza;1390
+Paul George;10
+Marcus Allen;10
+Rod Woodson|woodson;10
+Terrell Suggs|suggs;10
+CJ McCollum|c.j. mccollum|mccollum;10
+Tracy McGrady|t-mac|tmac|mcgrady;9
+Brian Urlacher|urlacher;9
+Luke Kuechly|kuechly;9
+DeMar DeRozan|derozan;9
+Ben Roethlisberger|big ben|roethlisberger;11
+Reggie Miller;11
+Tyrese Haliburton|haliburton;12
+Warren Sapp|sapp;12
+Marshawn Lynch|beast mode;12
+Odell Beckham Jr.|odell beckham|obj;12
+Deshaun Watson;12
 Albert Pujols|pujols;402
 Mike Trout|trout;25
 Aaron Judge|judge;32

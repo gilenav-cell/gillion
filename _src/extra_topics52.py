@@ -46,6 +46,14 @@ Honolulu (Skyline)|honolulu;13
 Las Vegas (the Monorail)|las vegas|vegas;7
 Walt Disney World (the monorail)|disney world|disney|walt disney world;6
 Seattle (the Monorail)|seattle;2
+Lisbon;56
+Kyiv|kiev;52
+Copenhagen;44
+Warsaw;39
+Amsterdam;39
+Brussels;59
+Helsinki;30
+Oslo;101
 """, GEO, ['A general word (name one city)|subway|metro|train|city|a city',
            'No subway there|richmond|houston|dallas|phoenix|detroit|nashville|orlando|denver|charlotte|virginia beach|norfolk'])
 for _t in (300, 100, 50, 15, 500):
