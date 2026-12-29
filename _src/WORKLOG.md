@@ -1345,3 +1345,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 9 (4 Jan): d_snames(name) d_pre80movies d_nbabigs d_cartoons(--hints tv series,animated,anime,tv programme,cartoon,manga,series; franchise shows switched to main page where AMBIG exact title == answer). d_garage skipped (things).
 - Pre-1980 films: decade filter picks obscure early remakes; fix from AMBIG to the bare-title page.
 - NEXT: day 10 onward (list each day's ds with the node one-liner on D.daily.r[d]). Skipped things lists so far: d_notchoc d_breakfast d_sitdown d_cookout d_garage.
+
+## Build 255 shipped (29 Dec ~11:25am ET)
+- Done day 10 (5 Jan): d_2010ssongs d_newsitcoms d_actresses(--hints actor,actress) d_asia. d_beachpack skipped (things).
+- Pending in sources, not yet shipped: d_actresses Michelle Rodriguez fix (ships with next build).
+- NEXT: day 11 (d_anames name, d_actors --hints actor,actress, d_70ssongs, d_newdramas; d_kitchen skip), day 12 (d_60ssongs, d_familyfilms, d_eurocities [wiki hints city], d_coaches [people]; d_jobs skip or word), then 13+. Remaining days listed by the node one-liner.

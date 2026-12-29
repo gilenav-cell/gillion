@@ -11722,6 +11722,7 @@ Madelyn Cline|cline
 Rebel Wilson
 Beanie Feldstein
 Joan Crawford
+Michelle Rodriguez
 Kaitlyn Dever
 Phoebe Dynevor
 Naomie Harris
@@ -11851,7 +11852,6 @@ Marsai Martin
 Bae Doona|doona bae
 Kelly Marie Tran
 Dominique Thorne
-Michelle Rodriguez
 """, """
 Tom Hanks|hanks
 Leonardo DiCaprio|dicaprio|leo
@@ -12112,281 +12112,281 @@ Dingo
 
 # ---- Day 11 ----
 _rare_turn('Name a first name that starts with the letter A (boy or girl)', MIX, 'd_anames', """
+Anthony
 Andrew|andy
 Anna|ana
-Amanda
-Ashley
-Alex|alexander|alexandra
-Anthony
-Adam
-Amy
 Aaron
-Abigail|abby|abbie
-Ava
-Amelia
-Alice
-Angela|angie
-Austin
-Aiden|aidan|ayden
-Alexis
-Allison|alison|allie|ally
-Amber
 Andrea
-April
-Ariana|arianna
-Aubrey
-Audrey
-Autumn
-Avery
-Addison
-Adrian
-Albert|al
+Amy
+Angela|angie
+Adam
 Alan|allen|allan
-Alfred|alfie
-Arthur|art
-Arnold
-Ashton
-Asher
-August|augustus
-Axel
-Abraham|abe
-Ace
-Adriel
-Alejandro
-Alberto
-Alfonso
-Alfredo
-Ali
-Alonzo
-Alvin
-Amari
-Amir
-Amos
-Anderson
-Andre
-Andres
-Angel
-Angelo
 Antonio
-Apollo
-Archer
-Archie|archibald
-Ari
-Ariel
-Arlo
-Armando
-Arturo
-Atlas
-Atticus
-Abel
-Abram
-Adonis
-Ahmed|ahmad
-Akira
-Alaric
-Alden
-Aldo
-Alec
-Alessandro
-Alistair|alastair
-Alton
-Alvaro
-Ambrose
-Anakin
-Anders
-Ansel
-Anton
-Anwar
-Aram
-Arjun
-Armani
-Asa
-Ash
-Augustine
-Aurelius
-Avi
-Azariah
-Aaliyah|aliyah
-Ada
-Adaline|adeline
-Addie
-Adele
-Adelaide
-Adriana|adrianna
-Adrienne
-Agatha
-Agnes
-Aileen
-Aimee
-Ainsley
-Aisha
-Alaina|alayna
-Alana|alanna
-Abdul
-Alyson
-Arya
-Ashlee
-Ashleigh
-Alani
-Alba
-Alberta
-Alejandra
-Alessandra
-Alexa
-Alexandria
-Alexia
-Alia
+Allison|alison|allie|ally
+Alex|alexander|alexandra
+Audrey
+Adrian
+Angel
+Amanda
 Alicia
-Alina
+Arthur|art
+Andre
+April
+Austin
+Alice
+Albert|al
+Amelia
+Alejandro
+Abigail|abby|abbie
+Ashley
+Amber
+Abraham|abe
+Annie
+Armando
+Andres
+Alexis
+Angelo
+Angelina
+Alberto
+Arturo
+Alvin
+Abel
+Alfredo
+Autumn
+Adriana|adrianna
+Ann|anne
+Angelica
+Avery
+Alana|alanna
+Alfred|alfie
+Alonzo
+Alma
+Adrienne
+Aubrey
+Anita
+Ava
+Annette
+Ariana|arianna
+Alexandria
+Alfonso
+Anastasia
+Alexa
+Ariel
+Aurora
+Alejandra
+Aimee
+Ashton
+Antoinette
+Alaina|alayna
+Alec
+Ali
+Athena
 Alisha
+August|augustus
+Adan
+Arnold
+Arlene
 Alissa|alyssa
+Alisa
+Aaliyah|aliyah
+Amir
+Antoine
+Addison
+Angelique
+Aiden|aidan|ayden
+Alyson
+Ada
+Amos
+Alina
+Aileen
+Ashlyn|ashlynn
+Alton
+Aisha
+Aron
+Arielle
+Alexia
+Archie|archibald
+Asher
+Ashlee
+Antonia
+Axel
+Anderson
+Anton
+Annabelle|annabel
+Alondra
+Amaya
+Asia
+Ashleigh
+Ari
+Ayla
+Adolfo
+Alvaro
+Aubree
+Aria
+Amari
+Aniyah
+Ahmed|ahmad
+Araceli
+Alessandra
+Agustin
+Aspen
+Audra
+Abram
+Asa
+Annmarie
+Amie
+Aldo
+Amira
+Amara
+Anahi
+Antwan
+Ainsley
+Anya
+Adalyn
+Arabella
+Adriel
+Armani
+Aden
+Amiyah
+Adonis
+Aylin
+Adelaide
+Archer
+Aleah
+Annalise
+Atticus
+Ace
+Arya
+Adele
+Anika|annika
+Aniya
+Antony
+Alden
+Amina
+Ayanna
+Augustine
+Alani
+Alonso
+Agnes
+Alberta
+Arjun
+Arlo
+Annabella
+Alessandro
+Atlas
+Aric
+Anissa
+Adaline|adeline
+Annemarie
+Alia
+Althea
+Adelina
+Ayaan
+Azalea
+Armand
+Aarav
+Ansley
+America
+Austen
+Apollo
+Amelie
+Aida
 Aliza
 Abdullah
-Adan
-Artie
-Avril
-Alisa
-Alonso
-Amie
-Andreas
-Angelique
-Angus
-Antony
-Arnie
-Ayesha
-Alma
-Althea
-Amara
-Amaya
-Amelie
-America
-Amina
-Amira
-Amiyah
-Anastasia
-Angelica
-Angelina
-Anika|annika
-Anita
-Achilles
-Adolfo
-Agustin
-Arsenio
 Aurelia
-Ajay
+Ayana
 Akeem
+Ami
+Alycia
+Astrid
 Alessia
+Avis
+Aviana
+Audrina
+Ashanti
+Amalia
+Andreas
+Azariah
+Arlen
+Aja
+Analia
+Abril
+Addie
+Anakin
+Annamarie
+Abdul
+Aditya
+Anders
+Andi
+Alyce
+Axl
+Amaris
+Andra
+Artie
+Aurelio
+Ambrose
+Anais
+Alphonse
+Avi
+Alva
+Anabel
+Asha
+Arden
+Aila
+Amit
+Adela
+Akira
+Azul
+Anwar
+Ariadne
+Arnav
+Arsenio
+Alistair|alastair
+Andie
+Alaric
+Adria
+Artemis
+Achilles
+Abner
+Afton
+Anjali
+Arvin
+Anibal
+Ayesha
+Arne
+Arnie
+Aurelius
+Ansel
+Aram
+Ash
+Agatha
+Alba
+Avril
+Angus
+Ajay
 Alexei
 Allegra
 Amal
-Amit
-Anabel
-Andi
-Andie
-Annabella
-Annemarie
-Annmarie
-Antwan
-Armand
-Aron
-Artemis
-Asha
-Axl
 Aziz
-Aniyah
-Ann|anne
-Annabelle|annabel
-Annalise
-Annette
-Annie
-Antoine
-Antoinette
-Antonia
-Anya
-Arabella
-Araceli
-Aria
 Adriano
-Audrina
-Austen
 Aviva
-Ayana
-Arielle
-Arlene
-Aarav
-Ashanti
-Ashlyn|ashlynn
-Asia
-Aspen
-Astrid
-Athena
-Aubree
-Audra
 Augusta
-Aurora
-Aviana
-Ayla
-Azalea
 Aziza
-Abner
 Adair
-Adalyn
-Adela
-Adelina
-Aden
-Aditya
 Amado
-Anibal
 Aristotle
-Arlen
-Arne
-Arvin
-Ayanna
-Abril
 Apple
 Acacia
 Adina
-Adria
 Aerin
-Afton
-Aida
-Aila
-Aja
-Aleah
 Aiko
 Akilah
-Alondra
-Amalia
-Amaris
-Anahi
-Anais
-Analia
-Ansley
-Ariadne
-Aylin
-Azul
-Alphonse
-Alva
-Alyce
-Alycia
-Ami
 Amparo
 Ananya
-Andra
-Anissa
-Aniya
-Anjali
-Annamarie
-Arden
-Aric
-Arnav
 Arno
 Arrow
 Arvid
 Auden
-Aurelio
-Avis
-Ayaan
 """, """
 Emily
 Eva
@@ -12421,474 +12421,474 @@ Ed
 """)
 
 _rare_turn('Name a famous actor (a man known for movies or TV)', POP, 'd_actors', """
-Tom Hanks|hanks
-Leonardo DiCaprio|dicaprio|leo
+Robert Pattinson|pattinson
+Ryan Gosling|gosling
+Callum Turner
+Bruce Willis|willis
+Clint Eastwood|eastwood
+Tom Holland
 Brad Pitt|pitt
 Tom Cruise|cruise
-Denzel Washington|denzel
-Will Smith
-Johnny Depp|depp
-Robert Downey Jr.|rdj|robert downey jr|downey
-Dwayne Johnson|the rock|rock
-Morgan Freeman|freeman
-Samuel L. Jackson|samuel l jackson|sam jackson
-Harrison Ford
-George Clooney|clooney
-Matt Damon|damon
-Ryan Reynolds|reynolds
-Ryan Gosling|gosling
-Chris Hemsworth|hemsworth
 Keanu Reeves|keanu
-Al Pacino|pacino
 Robert De Niro|de niro|deniro
-Jack Nicholson|nicholson
-Adam Sandler|sandler
-Jim Carrey|carrey
-Timothee Chalamet|chalamet|timothée chalamet
-Christian Bale|bale
-Hugh Jackman|jackman
-Chris Pratt|pratt
-Kevin Hart
-Eddie Murphy
+Jon Bernthal
+Sylvester Stallone|stallone|sly
+Pedro Pascal|pascal
+Dwayne Johnson|the rock|rock
+Jacob Elordi|elordi
 Robin Williams
-Marlon Brando|brando
-Clint Eastwood|eastwood
-John Wayne
-Paul Newman|newman
-Robert Redford|redford
-James Dean
-Humphrey Bogart|bogart
-Cary Grant
-Jimmy Stewart|james stewart
-Gregory Peck|peck
-Charlton Heston|heston
-Kirk Douglas
-Michael Douglas
-Sean Connery|connery
-Daniel Craig|craig
-Pierce Brosnan|brosnan
-Roger Moore
-Anthony Hopkins|hopkins
+Jason Sudeikis|sudeikis
+Arnold Schwarzenegger|arnold|schwarzenegger
+Jon Hamm|hamm
+Timothee Chalamet|chalamet|timothée chalamet
+Matthew McConaughey|mcconaughey
+Eric Dane
+Ryan Reynolds|reynolds
+Heath Ledger|ledger
+Macaulay Culkin|culkin
+Johnny Depp|depp
+Henry Cavill|cavill
+Chris Pratt|pratt
+Leonardo DiCaprio|dicaprio|leo
+Hugh Jackman|jackman
+Alexander Skarsgard|alexander skarsgård|skarsgard
+Nicolas Cage|cage|nic cage
+Matt Damon|damon
 Ian McKellen|mckellen
-Patrick Stewart
-Michael Caine|caine
+Dick Van Dyke
+Sacha Baron Cohen|baron cohen
+Tom Hardy|hardy
+Ben Affleck|affleck
+Stanley Tucci|tucci
+Jason Statham|statham
+Robert Downey Jr.|rdj|robert downey jr|downey
+Ralph Fiennes|fiennes
+Philip Seymour Hoffman
+John Travolta|travolta
+Tom Hanks|hanks
+Harrison Ford
+Al Pacino|pacino
+Jack Nicholson|nicholson
 Liam Neeson|neeson
 Mel Gibson|gibson
-Russell Crowe|crowe
-Kevin Costner|costner
-Bruce Willis|willis
-Arnold Schwarzenegger|arnold|schwarzenegger
-Sylvester Stallone|stallone|sly
-Jackie Chan
+John Krasinski|krasinski
+Christian Bale|bale
+James Spader
+Val Kilmer|kilmer
+Chris Hemsworth|hemsworth
 Bruce Lee
-Jean-Claude Van Damme|van damme|jean claude van damme
-Steven Seagal|seagal
-Chuck Norris|norris
-Vin Diesel|diesel
-Jason Statham|statham
-Mark Wahlberg|wahlberg
-Ben Affleck|affleck
-Chris Evans|evans
-Mark Ruffalo|ruffalo
-Jeremy Renner|renner
-Benedict Cumberbatch|cumberbatch
-Tom Holland
-Tobey Maguire|maguire
-Andrew Garfield|garfield
-Chadwick Boseman|boseman
-Michael B. Jordan|michael b jordan
-Idris Elba|elba
-Jamie Foxx|foxx
-Forest Whitaker|whitaker
-Laurence Fishburne|fishburne
-Don Cheadle|cheadle
-Mahershala Ali
-Daniel Kaluuya|kaluuya
-Sidney Poitier|poitier
-Cuba Gooding Jr.|cuba gooding jr
-Wesley Snipes|snipes
-Martin Lawrence
-Chris Rock
-Will Ferrell|ferrell
-Steve Carell|carell
-Ben Stiller|stiller
-Owen Wilson
-Vince Vaughn|vaughn
-Jack Black
-Seth Rogen|rogen
-Jonah Hill
-Paul Rudd|rudd
-Jason Bateman|bateman
-Bill Murray|murray
-Steve Martin
-Chevy Chase
-Dan Aykroyd|aykroyd
-Tom Hardy|hardy
-Cillian Murphy
-Joaquin Phoenix|phoenix
-Heath Ledger|ledger
-Jake Gyllenhaal|gyllenhaal
-Bradley Cooper
-Matthew McConaughey|mcconaughey
-Woody Harrelson|harrelson
-Jared Leto|leto
-Colin Farrell|farrell
-Ewan McGregor|mcgregor
-Hugh Grant
-Colin Firth|firth
-Jude Law
-Daniel Radcliffe|radcliffe
-Rupert Grint|grint
-Orlando Bloom|bloom
-Viggo Mortensen|mortensen
-Elijah Wood
-Robert Pattinson|pattinson
-Taylor Lautner|lautner
-Zac Efron|efron
-Channing Tatum|tatum
-Ashton Kutcher|kutcher
-Adam Driver
-Oscar Isaac
-Pedro Pascal|pascal
-Austin Butler
-Paul Mescal|mescal
-Jacob Elordi|elordi
-Glen Powell
-Miles Teller|teller
-Michael Cera|cera
-Jesse Eisenberg|eisenberg
-John Travolta|travolta
-Nicolas Cage|cage|nic cage
-Kevin Bacon|bacon
-Tom Selleck|selleck
-Patrick Swayze|swayze
-Richard Gere|gere
-Dustin Hoffman|hoffman
-Gene Hackman|hackman
-Jack Lemmon|lemmon
-Walter Matthau|matthau
-Burt Reynolds
-Steve McQueen|mcqueen
-Charles Bronson|bronson
-Lee Marvin
-Henry Fonda
-Spencer Tracy|tracy
-Clark Gable|gable
-Fred Astaire|astaire
-Gene Kelly
-Charlie Chaplin|chaplin
-Buster Keaton
-Orson Welles|welles
-Laurence Olivier|olivier
-Peter O'Toole|peter otoole
-Richard Burton
-Alec Guinness|guinness
-Christopher Lee
 Gary Oldman|oldman
-Ralph Fiennes|fiennes
-Alan Rickman|rickman
-Daniel Day-Lewis|daniel day lewis|day-lewis
-Christoph Waltz|waltz
+Woody Harrelson|harrelson
+Mark Wahlberg|wahlberg
+Sean Connery|connery
+Jake Gyllenhaal|gyllenhaal
+Jason Momoa|momoa
+Colman Domingo|domingo
+Matthew Perry
+Jim Carrey|carrey
+Michael Douglas
+Stellan Skarsgard|stellan skarsgård
+Sean Penn|penn
+Andrew Garfield|garfield
+Cillian Murphy
 Javier Bardem|bardem
-Antonio Banderas|banderas
-Benicio del Toro|del toro
-John Leguizamo|leguizamo
-Danny DeVito|devito
-Joe Pesci|pesci
-Ray Liotta|liotta
-Robert Duvall|duvall
-James Caan|caan
-Harvey Keitel|keitel
-Christopher Walken|walken
-Willem Dafoe|dafoe
-John Malkovich|malkovich
-Jeff Bridges
+Pierce Brosnan|brosnan
 Kurt Russell
 Dennis Quaid
-Jeff Goldblum|goldblum
-Sam Neill
-Bill Paxton|paxton
-Andy Samberg|samberg
-Jason Segel|segel
-Ken Jeong|jeong
-Danny Trejo|trejo
-Cheech Marin|cheech
-George Lopez
-Ice Cube
-LL Cool J
-Mark Hamill|hamill
-William Shatner|shatner
-Leonard Nimoy|nimoy
-Chris Pine|pine
-Andy Serkis|serkis
-Sean Bean|bean
-Sean Astin|astin
-Martin Freeman
-David Tennant|tennant
-Jet Li
-Kevin Spacey
-James Franco
-Shia LaBeouf
-Hayden Christensen
-Terrence Howard
-Danny Glover
-James Earl Jones
-Tyler Perry
-Bernie Mac
-Cedric the Entertainer
-Marlon Wayans
-Damon Wayans
-Gary Cooper
-Rock Hudson
-Brendan Fraser|fraser
-Ethan Hawke|hawke
-River Phoenix
-Christian Slater|slater
-Val Kilmer|kilmer
-Michael Keaton|keaton
-Alec Baldwin|baldwin
-Jeff Daniels
-Paul Walker|walker
-Patrick Dempsey|dempsey|mcdreamy
-Peter Sellers
-James Cagney
-Mickey Rooney
-Bob Hope
-Jerry Lewis
-Dick Van Dyke
-Andy Griffith
-Don Knotts
-Woody Allen
-Corey Feldman
-Corey Haim
-Ralph Macchio
-Matt Dillon
-James Spader
-Jeremy Irons
-William H. Macy
-Tim Robbins
-Ed Harris
-Sam Rockwell
-Kevin James
-Ray Romano
-Jerry Seinfeld
-Jason Alexander
-Michael Richards
-Kelsey Grammer
-Ted Danson
-Johnny Galecki
-Ed O'Neill
-Ty Burrell
-Jon Bernthal
-Noah Schnapp
-Ken Watanabe
-Chow Yun-fat
-Shah Rukh Khan
-Michael Fassbender
-James McAvoy
-Nicholas Hoult
-Taron Egerton
-Aaron Taylor-Johnson
-Mario Lopez
-Chris O'Donnell
-Luke Wilson
-Cole Sprouse
-Ian Somerhalder
-Jensen Ackles
-Jared Padalecki
-Tim Allen
-John Goodman|goodman
-Billy Bob Thornton
-Sam Elliott
-Tommy Lee Jones
-Josh Brolin|brolin
-Sean Penn|penn
-Edward Norton|norton
-Philip Seymour Hoffman
-Paul Giamatti|giamatti
-Steve Buscemi|buscemi
-John C. Reilly|john c reilly
-Stanley Tucci|tucci
-J.K. Simmons|jk simmons
-Bryan Cranston|cranston
-Aaron Paul
-Jon Hamm|hamm
-Kiefer Sutherland
-Donald Sutherland
-Hugh Laurie|laurie
-David Schwimmer|schwimmer
-Matt LeBlanc|leblanc
-Matthew Perry
-Neil Patrick Harris|nph
-Jim Parsons|parsons
+Daniel Craig|craig
 Charlie Sheen
-Martin Sheen
-Emilio Estevez|estevez
-Rob Lowe|lowe
-Michael J. Fox|michael j fox
-Matthew Broderick|broderick
-John Cusack|cusack
-Macaulay Culkin|culkin
-Leslie Nielsen|nielsen
-Mel Brooks
-Gene Wilder|wilder
-Richard Pryor|pryor
-John Candy|candy
-Rick Moranis|moranis
-Billy Crystal|crystal
-Mike Myers|myers
-Dana Carvey
-Rob Schneider
-David Spade|spade
-Chris Farley|farley
-Sacha Baron Cohen|baron cohen
-Rowan Atkinson|atkinson|mr bean
-Simon Pegg|pegg
+Michael B. Jordan|michael b jordan
+Channing Tatum|tatum
+Ben Stiller|stiller
+Bill Skarsgard|bill skarsgård
+Jesse Plemons|plemons
+Charlie Chaplin|chaplin
+Nicholas Hoult
+Denzel Washington|denzel
+Billy Bob Thornton
+Marlon Brando|brando
+Willem Dafoe|dafoe
 Timothy Olyphant|olyphant
-Jeremy Allen White
-Josh Hutcherson|hutcherson
-Liam Hemsworth
-Henry Cavill|cavill
-Jason Momoa|momoa
-Dave Bautista|bautista
+Daniel Radcliffe|radcliffe
+Colin Farrell|farrell
+Richard Gere|gere
+George Clooney|clooney
+Milo Ventimiglia|ventimiglia
+Patrick Stewart
+Rowan Atkinson|atkinson|mr bean
+Adam Sandler|sandler
+Josh Brolin|brolin
+Robert Redford|redford
+Kevin Costner|costner
+Glen Powell
+James Franco
+Bradley Cooper
+Michael J. Fox|michael j fox
+Michael Caine|caine
+William Shatner|shatner
+Chris Evans|evans
+Sam Neill
 John Cena|cena
-Terry Crews|crews
-Keegan-Michael Key|keegan michael key
-Simu Liu
-Ke Huy Quan
-Dev Patel|patel
-Riz Ahmed
 Rami Malek|malek
-Eddie Redmayne|redmayne
-Tom Hiddleston|hiddleston
-Anthony Mackie|mackie
+Morgan Freeman|freeman
+Taron Egerton
+Steve McQueen|mcqueen
+Bryan Cranston|cranston
+David Tennant|tennant
+Will Smith
+Joaquin Phoenix|phoenix
+Ewan McGregor|mcgregor
+Steve Martin
+Burt Reynolds
+Patrick Swayze|swayze
+Idris Elba|elba
+Viggo Mortensen|mortensen
+Ashton Kutcher|kutcher
+Orlando Bloom|bloom
+Paul Walker|walker
+Paul Bettany
+Aaron Taylor-Johnson
 Sebastian Stan
-Winston Duke
-John Boyega|boyega
-Donald Glover|glover
-LaKeith Stanfield|stanfield
-Sterling K. Brown|sterling k brown
-Colman Domingo|domingo
-Jeffrey Wright
-Giancarlo Esposito|esposito
-Bob Odenkirk|odenkirk
+Martin Sheen
+Owen Wilson
+Brendan Fraser|fraser
+Bill Pullman|pullman
+Jack Black
+Tom Hiddleston|hiddleston
+Chuck Norris|norris
+Kelsey Grammer
+Alec Baldwin|baldwin
+Cary Grant
+Robert Duvall|duvall
+J.K. Simmons|jk simmons
+Woody Allen
+Steve Carell|carell
+Danny DeVito|devito
+John Wayne
+Adam Driver
+Tom Selleck|selleck
+Will Ferrell|ferrell
+Jason Bateman|bateman
+Seth Rogen|rogen
+Christopher Lee
+Oscar Isaac
+Michael Fassbender
+Paul Mescal|mescal
+River Phoenix
+Dustin Hoffman|hoffman
+Gene Hackman|hackman
 Peter Dinklage|dinklage
-Kit Harington|harington
-Norman Reedus|reedus
-Andrew Lincoln
-David Harbour|harbour
-Finn Wolfhard|wolfhard
+Jared Leto|leto
+Ray Liotta|liotta
+Eddie Murphy
+Russell Crowe|crowe
+Sam Elliott
+Amitabh Bachchan
+Steve Buscemi|buscemi
+Shah Rukh Khan
+Daniel Day-Lewis|daniel day lewis|day-lewis
+Mel Brooks
+Ethan Hawke|hawke
+Sam Rockwell
+Jackie Chan
+Jimmy Stewart|james stewart
+Giancarlo Esposito|esposito
+Kiefer Sutherland
+Jeremy Allen White
+Donald Sutherland
+Samuel L. Jackson|samuel l jackson|sam jackson
+Brendan Gleeson|gleeson
 Walton Goggins|goggins
-Jeremy Strong
-Kieran Culkin
-Brian Cox
-Nick Offerman|offerman
-John Krasinski|krasinski
-Rainn Wilson
-Ed Helms|helms
-Zach Galifianakis|galifianakis
-Danny McBride
-Bill Hader|hader
-Jason Sudeikis|sudeikis
+Mahershala Ali
+Liam Hemsworth
+Edward Norton|norton
 Adam Scott
-Josh Gad
-Kumail Nanjiani|nanjiani
+Kevin Spacey
+Shia LaBeouf
+Mark Ruffalo|ruffalo
+Paul Newman|newman
+Ed Harris
+Christopher Walken|walken
+Miles Teller|teller
+Chadwick Boseman|boseman
+David Harbour|harbour
+Bill Paxton|paxton
+James Caan|caan
+Jensen Ackles
+Hugh Laurie|laurie
+Jared Padalecki
+Kevin Hart
+Kevin Bacon|bacon
+Barry Keoghan|keoghan
+Josh O'Connor
+Tobey Maguire|maguire
+John Goodman|goodman
+Kirk Douglas
+Matthew Broderick|broderick
+Anthony Hopkins|hopkins
+Vin Diesel|diesel
+Joe Pesci|pesci
+John Candy|candy
+Rob Lowe|lowe
+Hayden Christensen
+Dave Bautista|bautista
+Sean Bean|bean
+Josh Hartnett|hartnett
+Jonah Hill
+Brian Cox
+Alan Rickman|rickman
+Gregory Peck|peck
+Jason Segel|segel
+Nick Offerman|offerman
+Kieran Culkin
+Paul Rudd|rudd
+Hugh Grant
+Tommy Lee Jones
+Hugo Weaving|weaving
+Bob Odenkirk|odenkirk
+Zac Efron|efron
+Jim Parsons|parsons
+Colin Firth|firth
+Mads Mikkelsen|mikkelsen
+Michael Keaton|keaton
+John Cusack|cusack
+Mike Myers|myers
+Andy Serkis|serkis
+Jeremy Renner|renner
+Keegan-Michael Key|keegan michael key
+Steven Seagal|seagal
+Cole Sprouse
+Justin Hartley
+Jeff Goldblum|goldblum
+Charles Bronson|bronson
+Elijah Wood
+Richard Burton
+Orson Welles|welles
+Emilio Estevez|estevez
+Jeremy Irons
+Laurence Fishburne|fishburne
+Antonio Banderas|banderas
+James McAvoy
+Donald Glover|glover
+Sean Astin|astin
+Taylor Lautner|lautner
+Benedict Cumberbatch|cumberbatch
+Ted Danson
+Austin Butler
+Karl Urban
+Kit Harington|harington
+Aaron Paul
+Josh Hutcherson|hutcherson
+Jeff Bridges
+John Leguizamo|leguizamo
+James Dean
+Roger Moore
+Jude Law
+John Malkovich|malkovich
+Bill Murray|murray
+Ke Huy Quan
+Clark Gable|gable
+Chevy Chase
+Jean-Claude Van Damme|van damme|jean claude van damme
+Joe Keery
+Dan Aykroyd|aykroyd
+Jamie Foxx|foxx
+Dylan O'Brien
+Patrick Dempsey|dempsey|mcdreamy
+Corey Feldman
+Rupert Grint|grint
+Tyler Perry
+Matt LeBlanc|leblanc
+James Earl Jones
+Humphrey Bogart|bogart
+Anthony Mackie|mackie
+Mark Hamill|hamill
+Richard Pryor|pryor
+Henry Fonda
+Matthew Macfadyen
+Matt Dillon
+Christoph Waltz|waltz
+Luke Wilson
+Noah Centineo
+Jason Isaacs|isaacs
+Ice Cube
+Jonathan Bailey
+Chris Pine|pine
+Tim Allen
+Terry Crews|crews
+Chris Farley|farley
+Rob Schneider
+Vince Vaughn|vaughn
+Riz Ahmed
+Gene Wilder|wilder
+Tony Curtis
+Tim Robbins
+Johnny Galecki
+Danny Trejo|trejo
+Anthony Michael Hall
+Aamir Khan
+Michael Cera|cera
+Christian Slater|slater
+Freddie Prinze Jr.|freddie prinze jr
+Casey Affleck
+Chris Rock
+David Schwimmer|schwimmer
+Peter O'Toole|peter otoole
+Jeff Daniels
+Domhnall Gleeson
+Matt Smith
+Ian Somerhalder
 Steven Yeun|yeun
-John Cho
-Daniel Dae Kim
-Randall Park
+Kumail Nanjiani|nanjiani
+Neil Patrick Harris|nph
+Michael Shannon
+Jesse Eisenberg|eisenberg
+Jerry Seinfeld
+Richard Madden
+Andy Samberg|samberg
+Eddie Redmayne|redmayne
+Laurence Olivier|olivier
+Martin Freeman
+Jeffrey Wright
+Randy Quaid
+Bill Hader|hader
+Norman Reedus|reedus
+Dev Patel|patel
+Marlon Wayans
+Benicio del Toro|del toro
+Vincent Cassel
+William H. Macy
+Harvey Keitel|keitel
+Ed O'Neill
 Diego Luna
-Gael Garcia Bernal|gael garcía bernal
-Michael Pena|michael peña
-Luis Guzman|guzman
-Edward James Olmos|olmos
+Corey Haim
+Zach Galifianakis|galifianakis
+Bernie Mac
+Kevin James
+Simon Pegg|pegg
+Leonard Nimoy|nimoy
+Leslie Nielsen|nielsen
+Sidney Poitier|poitier
+Mickey Rooney
+Rock Hudson
+Jack Lemmon|lemmon
+Burt Lancaster
+Rick Moranis|moranis
+Fred Astaire|astaire
+Ralph Macchio
+Peter Sellers
+Ving Rhames
+LL Cool J
+Paul Giamatti|giamatti
 Andy Garcia
-Jimmy Smits|smits
+Aaron Eckhart|eckhart
+Jason Alexander
+Daniel Kaluuya|kaluuya
+Chris O'Donnell
+Greg Kinnear|kinnear
+Jacob Tremblay
+Cuba Gooding Jr.|cuba gooding jr
+Charlton Heston|heston
+Michael Pena|michael peña
+Ken Jeong|jeong
+Paul Wesley
+Harris Dickinson
+Penn Badgley|badgley
+Andy Griffith
+KJ Apa
+Nikolaj Coster-Waldau|nikolaj coster waldau
+Michael Richards
+Terrence Howard
+Montgomery Clift
+Sterling K. Brown|sterling k brown
+Jerry Lewis
+Irrfan Khan
+Alec Guinness|guinness
+David Spade|spade
+Simu Liu
+Gaten Matarazzo
+Rainn Wilson
+Wesley Snipes|snipes
+Ray Romano
+Jesse Williams
+Danny Glover
+Edward James Olmos|olmos
+Forest Whitaker|whitaker
+John David Washington
+Yul Brynner
+Daniel Dae Kim
+Hiroyuki Sanada
+Billy Crystal|crystal
+Don Cheadle|cheadle
+Noah Schnapp
+Damon Wayans
+Finn Wolfhard|wolfhard
+Errol Flynn
+Josh Gad
 Wilmer Valderrama|valderrama
 Anthony Anderson
-Billy Dee Williams
-Zachary Quinto|quinto
-Karl Urban
-Hugo Weaving|weaving
-Benedict Wong
-Stellan Skarsgard|stellan skarsgård
-Alexander Skarsgard|alexander skarsgård|skarsgard
-Bill Skarsgard|bill skarsgård
-Mads Mikkelsen|mikkelsen
-Nikolaj Coster-Waldau|nikolaj coster waldau
-Jason Isaacs|isaacs
-Matt Smith
-Barry Keoghan|keoghan
-Paul Bettany
-John David Washington
-Ving Rhames
-Keenen Ivory Wayans
-Burt Lancaster
-Yul Brynner
-Tony Curtis
-Montgomery Clift
-Errol Flynn
-Brendan Gleeson|gleeson
-Domhnall Gleeson
-Bill Pullman|pullman
-Greg Kinnear|kinnear
-Aaron Eckhart|eckhart
-Josh Hartnett|hartnett
-Freddie Prinze Jr.|freddie prinze jr
-Tyrese Gibson|tyrese
-Michael Shannon
-Casey Affleck
-Jesse Plemons|plemons
-Penn Badgley|badgley
-Milo Ventimiglia|ventimiglia
-Omar Sharif
-Anthony Quinn
-Edward G. Robinson
-Judd Nelson
-Anthony Michael Hall
-Andrew McCarthy
-Tim Roth
-Randy Quaid
-Pauly Shore
-Josh Radnor
-Matthew Macfadyen
-Joe Keery
-Gaten Matarazzo
-Caleb McLaughlin
-Jacob Tremblay
-Xolo Maridueña|xolo mariduena
+John C. Reilly|john c reilly
 Kal Penn
-Lee Jung-jae
-Song Kang-ho
-Hiroyuki Sanada
-Tony Leung
-Donnie Yen
-Aamir Khan
-Amitabh Bachchan
-Irrfan Khan
-Jean Reno
-Gérard Depardieu|gerard depardieu
-Vincent Cassel
-Omar Sy
-Daniel Brühl|daniel bruhl
-Richard Madden
-Regé-Jean Page|rege-jean page
-Jonathan Bailey
-Josh O'Connor
-Harris Dickinson
-Mike Faist
-Callum Turner
+Lee Marvin
+Don Knotts
+Walter Matthau|matthau
+Jeremy Strong
 Ansel Elgort
-Dylan O'Brien
-Noah Centineo
-KJ Apa
+Gary Cooper
+Danny McBride
+Martin Lawrence
+Jet Li
+Tim Roth
+Mario Lopez
+Keenen Ivory Wayans
+Spencer Tracy|tracy
+Buster Keaton
+Luis Guzman|guzman
+Anthony Quinn
+Gene Kelly
+Bob Hope
+Pauly Shore
+Omar Sharif
+George Lopez
+Ed Helms|helms
+Zachary Quinto|quinto
+LaKeith Stanfield|stanfield
 Chace Crawford
+Jean Reno
+Donnie Yen
+James Cagney
+Regé-Jean Page|rege-jean page
+Andrew McCarthy
+Cedric the Entertainer
+Andrew Lincoln
+Randall Park
+Gérard Depardieu|gerard depardieu
+Cheech Marin|cheech
+Benedict Wong
+Gael Garcia Bernal|gael garcía bernal
+Tyrese Gibson|tyrese
+Ty Burrell
+Billy Dee Williams
 Ed Westwick
-Paul Wesley
-Justin Hartley
-Jesse Williams
-Eric Dane
+Jimmy Smits|smits
+Xolo Maridueña|xolo mariduena
+Judd Nelson
+Daniel Brühl|daniel bruhl
+Omar Sy
+Caleb McLaughlin
+Ken Watanabe
+John Cho
+Josh Radnor
+Edward G. Robinson
+Song Kang-ho
+Dana Carvey
+Chow Yun-fat
 Justin Chambers
+John Boyega|boyega
+Winston Duke
+Mike Faist
+Lee Jung-jae
+Tony Leung
 """, """
 Meryl Streep|streep
 Julia Roberts
@@ -12923,314 +12923,314 @@ Betty White
 """)
 
 _rare_turn('Name a hit song from the 1970s (the song title)', 'Music', 'd_70ssongs', """
-Stayin' Alive|stayin alive|staying alive
+American Pie
 Bohemian Rhapsody
 Hotel California
-Dancing Queen
-Imagine
-Stairway to Heaven
-Y.M.C.A.|ymca
-I Will Survive
-September
-Sweet Home Alabama
-Dream On
-Free Bird|freebird
-Let It Be
-American Pie
-Superstition
-Lean on Me
-Piano Man
-Rocket Man
-Tiny Dancer
-Go Your Own Way
-Dreams
-We Will Rock You
-We Are the Champions
-Another Brick in the Wall|another brick in the wall part 2
-Born to Run
-Take It Easy
-More Than a Feeling
-Carry On Wayward Son|carry on my wayward son
-Dust in the Wind
-(Don't Fear) The Reaper|dont fear the reaper
-Smoke on the Water
-Layla
-Walk This Way
-Roxanne
-Heart of Glass
-My Sharona
-Le Freak
-Good Times
-Rapper's Delight|rappers delight
-Night Fever
-How Deep Is Your Love
-Play That Funky Music
-Brick House
-Love Train
-Hot Stuff
-Mamma Mia
-Waterloo
-ABC
-I'll Be There|ill be there
-Don't Stop 'Til You Get Enough|dont stop til you get enough
-Rock with You
-Joy to the World
-American Woman
-Fire and Rain
-You've Got a Friend|youve got a friend
-Heart of Gold
-Cat's in the Cradle|cats in the cradle
-Take Me Home, Country Roads|country roads|take me home country roads
-Jolene
-The Gambler|gambler
-Margaritaville
-Escape (The Pina Colada Song)|pina colada song|escape|piña colada song
-You're So Vain|youre so vain
-Kung Fu Fighting
-Bridge over Troubled Water
-Let's Get It On|lets get it on
-What's Going On|whats going on
-Killing Me Softly with His Song|killing me softly
-Your Song
-Bennie and the Jets
-Crocodile Rock
-Don't Go Breaking My Heart|dont go breaking my heart
-Rhiannon
-Landslide
-Don't Stop|dont stop
-Money
-Wish You Were Here
-Comfortably Numb
-Desperado
-Life in the Fast Lane
-Paranoid
-Iron Man
-Angie
-Miss You
-Rock and Roll All Nite|rock and roll all night
-Sweet Emotion
-Barracuda
-Crazy on You
-Boogie Wonderland
-Shining Star
-Got to Be Real
-Disco Inferno
-Jive Talkin'|jive talkin
-More Than a Woman
-You Should Be Dancing
-Easy
-Three Times a Lady
-Car Wash
-That's the Way (I Like It)|thats the way i like it|thats the way
-Get Down Tonight
-(Shake, Shake, Shake) Shake Your Booty|shake your booty
-Bad Girls
-Last Dance
-I Feel Love
-Take a Chance on Me
-Fernando
-SOS
-Knowing Me, Knowing You|knowing me knowing you
-Ben
-Mama Told Me (Not to Come)|mama told me not to come
-Spirit in the Sky
-It's Too Late|its too late
-So Far Away
-Big Yellow Taxi
-Old Man
-Time in a Bottle
-Bad, Bad Leroy Brown|bad bad leroy brown
-Rocky Mountain High
-Annie's Song|annies song
-Thank God I'm a Country Boy|thank god im a country boy
-I Will Always Love You
-Coal Miner's Daughter|coal miners daughter
-Rhinestone Cowboy
-Ramblin' Man|ramblin man
-Simple Man
-La Grange
-Changes
-Starman
-Rebel Rebel
-Heroes
-Walk on the Wild Side
-Lola
-School's Out|schools out
-Blitzkrieg Bop
-London Calling
-Psycho Killer
-One Way or Another
-Message in a Bottle
-Sultans of Swing
-Highway to Hell
-Hold the Line
-Baba O'Riley|baba oriley|teenage wasteland
-Won't Get Fooled Again|wont get fooled again
-Behind Blue Eyes
-Black Dog
-Kashmir
-Immigrant Song
-Rock and Roll
-Rich Girl
-Just the Way You Are
-Only the Good Die Young
-Movin' Out|movin out
-My Life
-Come Sail Away
-Renegade
-Wonderful Tonight
-I Shot the Sheriff
-No Woman, No Cry|no woman no cry
-Three Little Birds
-One Love
-Knockin' on Heaven's Door|knockin on heavens door|knocking on heavens door
-Maggie May
-Da Ya Think I'm Sexy?|do ya think im sexy|da ya think im sexy
-Me and Bobby McGee
-American Girl
-Thunder Road
-Lovely Day
-Ain't No Sunshine|aint no sunshine
-Let's Stay Together|lets stay together
-Family Affair
-Papa Was a Rollin' Stone|papa was a rolling stone
-Midnight Train to Georgia
-Best of My Love
-Lovin' You|lovin you|loving you
-Low Rider
-Why Can't We Be Friends?|why cant we be friends
-Jungle Boogie
-Ladies' Night|ladies night
-Sir Duke
-Isn't She Lovely|isnt she lovely
-Higher Ground
-You Are the Sunshine of My Life
-Signed, Sealed, Delivered I'm Yours|signed sealed delivered
-Theme from Shaft|shaft
-Video Killed the Radio Star
-Ring My Bell
-Turn the Beat Around
-Macho Man
-In the Navy
-Rasputin
 Dancing in the Moonlight
-Saturday in the Park
-25 or 6 to 4
-If You Leave Me Now
-Afternoon Delight
-Brandy (You're a Fine Girl)|brandy
-Mandy
-Copacabana
-I Write the Songs
-(They Long to Be) Close to You|close to you
-We've Only Just Begun|weve only just begun
-Top of the World
-Rainy Days and Mondays
-Anticipation
-I Am Woman
-Delta Dawn
-The Way We Were|way we were
-Evergreen
-You Light Up My Life
-Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
-Seasons in the Sun
-The Hustle|hustle
-Rock the Boat
+Stairway to Heaven
+Video Killed the Radio Star
+Take Me Home, Country Roads|country roads|take me home country roads
+Killing Me Softly with His Song|killing me softly
+Y.M.C.A.|ymca
+I Will Always Love You
+Layla
+Let It Be
+Rasputin
+Knockin' on Heaven's Door|knockin on heavens door|knocking on heavens door
 Lady Marmalade
-Love Will Keep Us Together
-Silly Love Songs
-Band on the Run
-Live and Let Die
-Maybe I'm Amazed|maybe im amazed
+Sweet Home Alabama
+Baba O'Riley|baba oriley|teenage wasteland
+You're So Vain|youre so vain
+Escape (The Pina Colada Song)|pina colada song|escape|piña colada song
+Dancing Queen
+My Sharona
+Free Bird|freebird
+Smoke on the Water
+Don't Stop 'Til You Get Enough|dont stop til you get enough
+Another Brick in the Wall|another brick in the wall part 2
+Dreams
+Imagine
+Landslide
+Bridge over Troubled Water
+Sultans of Swing
+Comfortably Numb
 My Sweet Lord
-Instant Karma!|instant karma
-Jet
+Jolene
+(Don't Fear) The Reaper|dont fear the reaper
+I Will Survive
 Baker Street
-Hot Blooded
-Cold as Ice
-Feels Like the First Time
-Fooled Around and Fell in Love
-Slow Ride
-The Joker|joker
-Fly Like an Eagle
-Jet Airliner
-Reelin' in the Years|reelin in the years
-Do It Again
-Rikki Don't Lose That Number|rikki dont lose that number
-Listen to the Music
-Long Train Runnin'|long train runnin|long train running
-China Grove
-Black Water
+Don't Go Breaking My Heart|dont go breaking my heart
+Me and Bobby McGee
+Go Your Own Way
+Lola
+Stayin' Alive|stayin alive|staying alive
+Play That Funky Music
+Heroes
+Live and Let Die
+September
+Rapper's Delight|rappers delight
+25 or 6 to 4
+Seasons in the Sun
+Cat's in the Cradle|cats in the cradle
+Heart of Glass
+Psycho Killer
+Piano Man
+Walk This Way
+We Will Rock You
 What a Fool Believes
-Lowdown
-Lido Shuffle
-Can't You See|cant you see
-Gimme Three Steps
-Tush
-Radar Love
-Bang a Gong (Get It On)|bang a gong|get it on
-Life on Mars?|life on mars
-Fame
-Young Americans
-All Right Now
-The Ballroom Blitz|ballroom blitz
-Anarchy in the U.K.|anarchy in the uk
-God Save the Queen
-T.N.T.|tnt
-Dirty Deeds Done Dirt Cheap|dirty deeds
-Runnin' with the Devil|runnin with the devil|running with the devil
-Who Are You
-Aqualung
-Roundabout
-Fox on the Run
-Dream Weaver
-Show Me the Way
-Baby, I Love Your Way|baby i love your way
-Sara Smile
-She's Gone|shes gone
-Big Shot
-New York State of Mind
-Babe
-Lady
-Lay Down Sally
-Jammin'|jammin
-Tangled Up in Blue
-Hurricane
-Tonight's the Night|tonights the night
-You Wear It Well
-Mercedes Benz
-Refugee
-Breakdown
-Rosalita
+Dream On
+The Gambler|gambler
+Spirit in the Sky
+Walk on the Wild Side
+Kung Fu Fighting
+Big Yellow Taxi
+We Are the Champions
+Copacabana
+Carry On Wayward Son|carry on my wayward son
+I Feel Love
+What's Going On|whats going on
+Rock with You
+Rhinestone Cowboy
 Because the Night
-Use Me
-Tired of Being Alone
-Love and Happiness
-I'll Take You There|ill take you there
-Thank You (Falettinme Be Mice Elf Agin)|thank you
-Just My Imagination
-Me and Mrs. Jones|me and mrs jones
-Back Stabbers
-For the Love of Money
-If You Don't Know Me by Now|if you dont know me by now
-Fire
-Flash Light|flashlight
-Give Up the Funk|tear the roof off the sucker
-One Nation Under a Groove
-Hollywood Swinging
-I Wish
-Living for the City
-Superfly
-Rock Lobster
-Cars
-Pop Muzik
-Knock on Wood
-Don't Leave Me This Way|dont leave me this way
-Shame
-Boogie Oogie Oogie
-I Love the Nightlife|i love the nightlife
-Daddy Cool
+How Deep Is Your Love
+Hurricane
+Behind Blue Eyes
 Rivers of Babylon
+More Than a Feeling
+American Woman
+Waterloo
+Take It Easy
+Immigrant Song
+Brandy (You're a Fine Girl)|brandy
+Ben
+Roxanne
+Rocket Man
+Kashmir
+Rhiannon
+Bennie and the Jets
+Delta Dawn
+Don't Leave Me This Way|dont leave me this way
+Iron Man
+Ain't No Sunshine|aint no sunshine
+You've Got a Friend|youve got a friend
+Low Rider
+Superstition
+Wish You Were Here
+(They Long to Be) Close to You|close to you
+The Ballroom Blitz|ballroom blitz
+Tiny Dancer
+I Shot the Sheriff
+Rock Lobster
+Isn't She Lovely|isnt she lovely
+Baby, I Love Your Way|baby i love your way
+Lovin' You|lovin you|loving you
+Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
+Dust in the Wind
+Your Song
+Lean on Me
+Hold the Line
+One Way or Another
+Papa Was a Rollin' Stone|papa was a rolling stone
+Radar Love
+Barracuda
+ABC
+Margaritaville
+Easy
+God Save the Queen
+Annie's Song|annies song
+Life on Mars?|life on mars
+Paranoid
+Blitzkrieg Bop
+Fernando
+If You Leave Me Now
+Roundabout
+Bang a Gong (Get It On)|bang a gong|get it on
+Afternoon Delight
+Da Ya Think I'm Sexy?|do ya think im sexy|da ya think im sexy
+Money
+Starman
+Lovely Day
+Won't Get Fooled Again|wont get fooled again
+Fire and Rain
+All Right Now
+I'll Be There|ill be there
+Joy to the World
+Fame
+Desperado
+Mamma Mia
+Just the Way You Are
+Do It Again
+Ring My Bell
+Pop Muzik
+Don't Stop|dont stop
+The Joker|joker
+If You Don't Know Me by Now|if you dont know me by now
+Midnight Train to Georgia
+Mama Told Me (Not to Come)|mama told me not to come
+Reelin' in the Years|reelin in the years
+You Light Up My Life
+No Woman, No Cry|no woman no cry
+Daddy Cool
+Fooled Around and Fell in Love
+Message in a Bottle
+La Grange
+Silly Love Songs
+Three Little Birds
+Rikki Don't Lose That Number|rikki dont lose that number
+Come Sail Away
+Disco Inferno
+Anarchy in the U.K.|anarchy in the uk
+Time in a Bottle
+Angie
+Cars
+Wonderful Tonight
+Le Freak
+Band on the Run
+We've Only Just Begun|weve only just begun
+Fly Like an Eagle
+Bad, Bad Leroy Brown|bad bad leroy brown
+Maybe I'm Amazed|maybe im amazed
+Hot Stuff
+Simple Man
+The Way We Were|way we were
+School's Out|schools out
+Let's Stay Together|lets stay together
+Heart of Gold
+Instant Karma!|instant karma
+Sir Duke
+Miss You
+Love Will Keep Us Together
+That's the Way (I Like It)|thats the way i like it|thats the way
+Black Dog
+Car Wash
+London Calling
+Crocodile Rock
+Top of the World
+Higher Ground
+Changes
+Brick House
+Signed, Sealed, Delivered I'm Yours|signed sealed delivered
+Knock on Wood
+In the Navy
+Me and Mrs. Jones|me and mrs jones
+American Girl
+Dream Weaver
+Good Times
+Fox on the Run
+It's Too Late|its too late
+Sweet Emotion
+Rebel Rebel
+Long Train Runnin'|long train runnin|long train running
+More Than a Woman
+Why Can't We Be Friends?|why cant we be friends
+Who Are You
+Ramblin' Man|ramblin man
+Mandy
+Boogie Wonderland
+Rich Girl
+Highway to Hell
+Lowdown
+Turn the Beat Around
+Take a Chance on Me
+Night Fever
+Sara Smile
+Tangled Up in Blue
+Crazy on You
+Life in the Fast Lane
+New York State of Mind
+Renegade
+Can't You See|cant you see
+You Should Be Dancing
+Movin' Out|movin out
+Listen to the Music
+She's Gone|shes gone
+My Life
+The Hustle|hustle
+Rocky Mountain High
+Jet
+Old Man
+Lido Shuffle
+SOS
+Rock the Boat
+Slow Ride
+Got to Be Real
+Mercedes Benz
+Maggie May
+Best of My Love
+Born to Run
+I Am Woman
+Boogie Oogie Oogie
+You Are the Sunshine of My Life
+Saturday in the Park
+Black Water
+Thunder Road
+Thank You (Falettinme Be Mice Elf Agin)|thank you
+I Wish
+Evergreen
+Rock and Roll All Nite|rock and roll all night
+I Write the Songs
+Knowing Me, Knowing You|knowing me knowing you
+Cold as Ice
+Rock and Roll
+Tonight's the Night|tonights the night
+Three Times a Lady
+I'll Take You There|ill take you there
+Last Dance
+China Grove
+Just My Imagination
+Love Train
+Jive Talkin'|jive talkin
+T.N.T.|tnt
+Rainy Days and Mondays
+Babe
+One Love
+Ladies' Night|ladies night
+Runnin' with the Devil|runnin with the devil|running with the devil
+Aqualung
+Show Me the Way
+Dirty Deeds Done Dirt Cheap|dirty deeds
+(Shake, Shake, Shake) Shake Your Booty|shake your booty
+Feels Like the First Time
+Let's Get It On|lets get it on
+Get Down Tonight
+Theme from Shaft|shaft
+Macho Man
+Living for the City
+Hot Blooded
+Jungle Boogie
+Only the Good Die Young
+Shining Star
+Lay Down Sally
+Thank God I'm a Country Boy|thank god im a country boy
+Lady
+For the Love of Money
+Young Americans
+Give Up the Funk|tear the roof off the sucker
+Flash Light|flashlight
+Tush
+Bad Girls
+Use Me
+Coal Miner's Daughter|coal miners daughter
+Family Affair
+So Far Away
+Refugee
+Tired of Being Alone
+I Love the Nightlife|i love the nightlife
+Jet Airliner
+Gimme Three Steps
+You Wear It Well
+Breakdown
+Hollywood Swinging
+Big Shot
+Back Stabbers
+Fire
+Love and Happiness
+Jammin'|jammin
+Anticipation
+Superfly
+One Nation Under a Groove
+Shame
+Rosalita
 """, """
 Billie Jean
 Thriller
@@ -13271,436 +13271,436 @@ Funkytown
 """)
 
 _rare_turn('Name a TV drama that first aired in 2000 or later', POP, 'd_newdramas', """
-Breaking Bad
+From
+The Rookie|rookie
+Slow Horses
+Beef
+The Pitt|pitt
+Yellowstone
 Game of Thrones|got
+Silo
 Stranger Things
 Grey's Anatomy|greys anatomy
-The Walking Dead|walking dead
-Lost
+Landman
+Severance
+The Bear|bear
+Breaking Bad
+The Mentalist|mentalist
+House of the Dragon
+Euphoria
+Peaky Blinders
+Lioness|special ops: lioness
+Pluribus
+The White Lotus|white lotus
+For All Mankind
+The Punisher|punisher
 The Wire|wire
-Mad Men
+The Handmaid's Tale|handmaids tale
+Paradise
+American Horror Story
+The Walking Dead|walking dead
+Doctor Who
 Better Call Saul
+Gilmore Girls
+Person of Interest
+MobLand|mobland
+The Boys|boys
+Shameless
 Succession
-Yellowstone
-This Is Us
-House|house md
-The Crown|crown
-Dexter
-Prison Break
-24
-CSI|csi crime scene investigation
-NCIS
+3 Body Problem|three body problem
 Criminal Minds
 Suits
-Ozark
-Peaky Blinders
-Narcos
-House of Cards
-Orange Is the New Black|oitnb
-The Handmaid's Tale|handmaids tale
-Westworld
-True Detective
-Fargo
-Homeland
-Downton Abbey
-Sherlock
-Bridgerton
+NCIS
+Mad Men
 Outlander
-The Mandalorian|mandalorian
 The Last of Us|last of us
-Squid Game
-Severance
-The White Lotus|white lotus
-Euphoria
-Big Little Lies
-The Boys|boys
-Vikings
-Sons of Anarchy
-Justified
-Boardwalk Empire
-Friday Night Lights
-One Tree Hill
-Gossip Girl
-The O.C.|the oc|oc
-Gilmore Girls
-Pretty Little Liars
-Riverdale
-The Vampire Diaries|vampire diaries
-Supernatural
-Smallville
-Heroes
-Desperate Housewives
-Scandal
-How to Get Away with Murder
-Empire
-Power
-Billions
-The Good Wife|good wife
-The Good Doctor|good doctor
-Chicago Fire
-Chicago P.D.|chicago pd
-Chicago Med
-9-1-1|911
-Blue Bloods
-Bones
-Castle
-The Mentalist|mentalist
-Monk
-Psych
-White Collar
-Burn Notice
-Lie to Me
-Numb3rs|numbers
-Cold Case
-Without a Trace
-Alias
-Battlestar Galactica
-Firefly
-Fringe
-The 100|the hundred
-Arrow
-The Flash|flash
-Daredevil
-The Witcher|witcher
-House of the Dragon
-The Bear|bear
-The Rings of Power|rings of power
-Andor
-Wednesday
-You
-Money Heist|la casa de papel
-Dark
-The Queen's Gambit|queens gambit
-Chernobyl
-Band of Brothers
-The Pacific|pacific
-Shogun|shōgun
-Shameless
-Six Feet Under
-Deadwood
-Rome
-The Tudors|tudors
-The Shield|shield
-Nip/Tuck|nip tuck
-Rescue Me
-Mr. Robot|mr robot
-The Americans|americans
-The Leftovers|leftovers
-Hannibal
-Bates Motel
-True Blood
-Killing Eve
-Mare of Easttown
-The Morning Show|morning show
-Slow Horses
-The Diplomat|diplomat
-The Pitt|pitt
-Landman
-1883
-1923
-Tulsa King
-Mayor of Kingstown
+House|house md
 Reacher
-Jack Ryan|tom clancy's jack ryan
-Bosch
-The Lincoln Lawyer|lincoln lawyer
-Virgin River
-Sweet Magnolias
-Heartland
-When Calls the Heart
-Call the Midwife
-Broadchurch
-Luther
-Line of Duty
-Happy Valley
-The Night Agent|night agent
-Lupin
-Elite
-13 Reasons Why|thirteen reasons why
-Outer Banks
-Cobra Kai
-Ginny & Georgia|ginny and georgia
-Station 19
-Private Practice
-The Resident|resident
-New Amsterdam
-Nashville
-Parenthood
-Brothers & Sisters|brothers and sisters
-Revenge
-Narcos: Mexico
-Once Upon a Time
-Grimm
-Sleepy Hollow
-Teen Wolf
-The Originals|originals
-Lucifer
-Gotham
-Agents of S.H.I.E.L.D.|agents of shield
-Jessica Jones
-The Punisher|punisher
-Loki
+The Diplomat|diplomat
+The Rings of Power|rings of power
+Daredevil
+1923
+The Americans|americans
+Supernatural
+Fargo
+The Gilded Age|gilded age
 WandaVision|wandavision
-The Expanse|expanse
+Bridgerton
 Black Mirror
-Mindhunter
-A Million Little Things|million little things
-Dead to Me
-The Umbrella Academy|umbrella academy
-Doctor Who
-Bodyguard
+True Detective
+Homeland
+Andor
+Dark
+High Potential
+Lost
+The Blacklist|blacklist
+The Crown|crown
+Yellowjackets
+The Lincoln Lawyer|lincoln lawyer
+1883
+The Witcher|witcher
+Dexter
+Fallout
+The Day of the Jackal|day of the jackal
+The Leftovers|leftovers
+Downton Abbey
+The Terror|terror
+The Terminal List|terminal list
+The Vampire Diaries|vampire diaries
+Tulsa King
+The Summer I Turned Pretty|summer i turned pretty
+The Night Agent|night agent
+The Expanse|expanse
+Loki
+9-1-1|911
+Chernobyl
+Dark Winds
+Wednesday
+Foundation
+Smallville
+Desperate Housewives
+Jack Ryan|tom clancy's jack ryan
 The Night Manager|night manager
 The Haunting of Hill House|haunting of hill house
-Midnight Mass
-Pachinko
-The Terminal List|terminal list
-The Wheel of Time|wheel of time
-His Dark Materials
-Shadow and Bone
-The Sandman|sandman
-One Piece
-3 Body Problem|three body problem
-Bel-Air|bel air
-Pose
-The L Word|l word
-Queer as Folk
-Heartstopper
-Normal People
-Maid
-Dopesick
-The Dropout|dropout
-Inventing Anna
-Baby Reindeer
-Beef
-Lioness|special ops: lioness
-Perry Mason
-Big Love
-Preacher
-The Great|great
-Crash Landing on You
-All of Us Are Dead
-Alice in Borderland
+Shogun|shōgun
 Banshee
-The Last Ship|last ship
-Jane the Virgin
-Ugly Betty
-Devious Maids
-The Following|following
-Royal Pains
-Nikita
-7th Heaven|seventh heaven
-Medium
-Ghost Whisperer
-Hart of Dixie
-The Bold Type|bold type
-Orphan Black
-Merlin
-Torchwood
-The Day of the Jackal|day of the jackal
-Black Doves
-Zero Day
-Pluribus
-The Summer I Turned Pretty|summer i turned pretty
-My Life with the Walter Boys
-The Hunting Wives|hunting wives
-Untamed
-Dept. Q|dept q
-Matlock
-Tracker
+The Tudors|tudors
+Squid Game
+Ozark
+Bones
+Chicago Fire
 Will Trent
-High Potential
-Elsbeth
-Fire Country
-The Equalizer|equalizer
-MacGyver
-Timeless
-Scorpion
-Evil
-The Good Fight|good fight
-From
-Lessons in Chemistry
-Masters of the Air
-John Adams
-When They See Us
-Unbelievable
-Dahmer|monster: the jeffrey dahmer story
-The Watcher|watcher
-Ratched
-Feud
-American Crime Story|the people v. o.j. simpson
-The Act|act
-Dirty John
-Candy
-Love & Death|love and death
-Under the Banner of Heaven
-Daisy Jones & the Six|daisy jones and the six
-Little Fires Everywhere
-Nine Perfect Strangers
-Sense8
-Manifest
-The Blacklist|blacklist
-Person of Interest
-Hawaii Five-0|hawaii five o|hawaii 5-0
-SEAL Team|seal team
-S.W.A.T.|swat
-FBI
-The Rookie|rookie
-Bull
-Elementary
-Blindspot
-Quantico
-Designated Survivor
-Madam Secretary
-The Newsroom|newsroom
-Halt and Catch Fire
-Penny Dreadful
-American Horror Story
-Fear the Walking Dead
-Under the Dome
-Falling Skies
-Revolution
-Jericho
-Veronica Mars
-Rizzoli & Isles|rizzoli and isles
-The Closer|closer
-Major Crimes
-Leverage
-Longmire
-Hell on Wheels
-Turn|turn washington's spies
-Black Sails
-Spartacus
-The Last Kingdom|last kingdom
-Marco Polo
-Reign
-Poldark
-Victoria
-The Gilded Age|gilded age
-Ripper Street
-The Knick|knick
-Masters of Sex
-Ray Donovan
-The Affair|affair
-Bloodline
-Goliath
-Damages
-The Killing|killing
-The Bridge|bridge
-Top Boy
-Gomorrah
-Babylon Berlin
-Borgen
-Snowfall
-The Chi|chi
-Queen Sugar
-Greenleaf
-P-Valley|p valley
-BMF
-Godfather of Harlem
-Power Book II: Ghost|power book ii|ghost
-Raising Kanan
-All American
-Glee
-Smash
-The Fosters|fosters
-Switched at Birth
-Degrassi: The Next Generation|degrassi
-Skins
-The Secret Life of the American Teenager|secret life of the american teenager
-Everwood
-Joan of Arcadia
-Army Wives
-The Unit|unit
-NCIS: Los Angeles|ncis los angeles|ncis la
-CSI: Miami|csi miami
-CSI: NY|csi ny
-Law & Order: Criminal Intent|criminal intent
-Law & Order: Organized Crime|organized crime
-The Night Of|night of
-Sharp Objects
-The Undoing|undoing
-Watchmen
-Lovecraft Country
-The Outsider|outsider
-Station Eleven
-Silo
-Foundation
-For All Mankind
-Presumed Innocent
-Bad Sisters
-Black Bird
-Yellowjackets
-Dexter: New Blood|dexter new blood
-Fallout
-The Penguin|penguin
+The Good Doctor|good doctor
+One Tree Hill
+Mindhunter
+Tracker
+13 Reasons Why|thirteen reasons why
+Matlock
+The Morning Show|morning show
+Sons of Anarchy
+Westworld
+The Mandalorian|mandalorian
 Adolescence
-Paradise
+The Capture|capture
+The Hunting Wives|hunting wives
+Big Little Lies
+Mayor of Kingstown
+This Is Us
+Fire Country
+Snowfall
+Midnight Mass
+Elsbeth
+The Good Wife|good wife
+Once Upon a Time
+One Piece
+Mare of Easttown
+The Penguin|penguin
+The Sandman|sandman
+SEAL Team|seal team
+You
+Boardwalk Empire
+The Queen's Gambit|queens gambit
+FBI
+Chicago P.D.|chicago pd
+Money Heist|la casa de papel
+Vikings
+The Agency|agency
+Glee
+Shetland
+True Blood
+Deadwood
+Blue Bloods
+Firefly
+The O.C.|the oc|oc
+Lucifer
+The Last Kingdom|last kingdom
+Heroes
+Veronica Mars
+Riverdale
+Broadchurch
+Black Bird
+Power
+Skins
+Evil
+Sherlock
+Castle
+Masters of the Air
+Manifest
+Dept. Q|dept q
+The Great|great
+24
+Ginny & Georgia|ginny and georgia
+Prison Break
+S.W.A.T.|swat
+Gossip Girl
+Hannibal
+Normal People
+Killing Eve
+Parenthood
+Daisy Jones & the Six|daisy jones and the six
+Presumed Innocent
+Baby Reindeer
+Orange Is the New Black|oitnb
+Friday Night Lights
+Justified
+Godfather of Harlem
+Cobra Kai
+Six Feet Under
+Scandal
+House of Cards
+Chicago Med
+Fringe
+Grimm
+Mr. Robot|mr robot
+Sharp Objects
+Billions
 Task
-MobLand|mobland
-Altered Carbon
-The OA|oa
-Queen of the South
-I May Destroy You
-It's a Sin|its a sin
-Unorthodox
-The Deuce|deuce
-Treme
-Carnivàle|carnivale
-In Treatment
-Rectify
-Into the Badlands
-The Terror|terror
-The Borgias|borgias
-The White Queen|white queen
-Versailles
+Vigil
+The Glory|glory
+Bosch
+The Flash|flash
+Line of Duty
+Battlestar Galactica
+Falling Skies
+Outer Banks
+Call the Midwife
+Grantchester
+Spartacus
+Black Doves
+Maid
+Virgin River
+His Dark Materials
+The Pacific|pacific
+The 100|the hundred
+The Affair|affair
+Hawaii Five-0|hawaii five o|hawaii 5-0
+Alice in Borderland
+Narcos
+The Umbrella Academy|umbrella academy
+Watchmen
+The Wheel of Time|wheel of time
+Jessica Jones
 Fauda
+Teen Wolf
+All of Us Are Dead
+CSI|csi crime scene investigation
+Untamed
+Rizzoli & Isles|rizzoli and isles
+Everwood
+Crash Landing on You
+Rome
+Agents of S.H.I.E.L.D.|agents of shield
+Designated Survivor
+Fear the Walking Dead
+Gotham
+The Outsider|outsider
+The OA|oa
+Elementary
+The Closer|closer
+Arrow
+The Resident|resident
+Masters of Sex
+The Night Of|night of
+Extraordinary Attorney Woo
+Inventing Anna
+Unforgotten
+Psych
+Poldark
+Babylon Berlin
+7th Heaven|seventh heaven
+The Originals|originals
+Blue Lights
+Love & Death|love and death
+The Newsroom|newsroom
+Degrassi: The Next Generation|degrassi
+The Shield|shield
+My Life with the Walter Boys
+Dexter: New Blood|dexter new blood
+The Killing|killing
+Servant
+Orphan Black
+Monk
+Pachinko
+Heartland
+Heartstopper
+Revenge
+Happy Valley
+How to Get Away with Murder
+The Good Fight|good fight
+Lessons in Chemistry
+Pose
+All American
+The Last Ship|last ship
+Narcos: Mexico
+The Chi|chi
+Altered Carbon
+Bad Sisters
+NCIS: Los Angeles|ncis los angeles|ncis la
+White Collar
+Ugly Betty
+The Deuce|deuce
+Goliath
+Ray Donovan
+Black Sails
+Victoria
+Foyle's War|foyles war
+Under the Banner of Heaven
+The Fall|fall
 Tehran
 Kingdom
-The Glory|glory
-Extraordinary Attorney Woo
-Dark Winds
-Strike Back
-Terra Nova
-FlashForward|flash forward
-Surface
-Covert Affairs
-Judging Amy
-Good Trouble
-Unreal
-Being Human
-Continuum
-Misfits
-Mr Selfridge|mr. selfridge
-Top of the Lake
-The Fall|fall
-Marcella
-Vera
-Shetland
-Unforgotten
-Endeavour
-Grantchester
-Foyle's War|foyles war
-Spooks|mi-5
-Hustle
-Life on Mars
-Ashes to Ashes
-Primeval
-Humans
-Years and Years
-The Capture|capture
-Vigil
-The Responder|responder
-Sherwood
-Blue Lights
-Mr Bates vs The Post Office|mr bates vs the post office
-Wolf Hall
-The Agency|agency
-Limitless
-God Friended Me
-Servant
+When Calls the Heart
+Brothers & Sisters|brothers and sisters
+Big Love
+Nashville
 Generation Kill
+Top Boy
+Lupin
+Madam Secretary
+Dahmer|monster: the jeffrey dahmer story
+Burn Notice
+Unbelievable
+Sense8
+Endeavour
+Under the Dome
+The Dropout|dropout
+Shadow and Bone
+Sweet Magnolias
+John Adams
+The Watcher|watcher
+Elite
+Longmire
+Vera
+Merlin
+Revolution
+Hell on Wheels
+Rescue Me
+Bodyguard
+Private Practice
+American Crime Story|the people v. o.j. simpson
+Dead to Me
+The Following|following
+Nip/Tuck|nip tuck
+Major Crimes
+Wolf Hall
+Spooks|mi-5
+Station 19
+Ghost Whisperer
+Nine Perfect Strangers
+The White Queen|white queen
+Zero Day
+The L Word|l word
+Penny Dreadful
+The Borgias|borgias
+Halt and Catch Fire
+Law & Order: Criminal Intent|criminal intent
+The Secret Life of the American Teenager|secret life of the american teenager
+Raising Kanan
+Luther
+Scorpion
+New Amsterdam
+Jane the Virgin
+Alias
+The Undoing|undoing
+CSI: Miami|csi miami
+Law & Order: Organized Crime|organized crime
+Bates Motel
+Bel-Air|bel air
+Station Eleven
+Timeless
+The Act|act
+Bloodline
+Lovecraft Country
+Perry Mason
+Empire
+Life on Mars
+Blindspot
+The Fosters|fosters
+Humans
+Reign
+Cold Case
+Power Book II: Ghost|power book ii|ghost
+Hart of Dixie
+P-Valley|p valley
+A Million Little Things|million little things
+Misfits
+When They See Us
+Ratched
+Bull
+Years and Years
+MacGyver
+Pretty Little Liars
+Without a Trace
+Preacher
+The Equalizer|equalizer
+Gomorrah
+Being Human
+CSI: NY|csi ny
+Torchwood
+Damages
+The Bridge|bridge
+Nikita
+The Knick|knick
+Leverage
+Lie to Me
+Numb3rs|numbers
+Sleepy Hollow
+Ashes to Ashes
+Treme
+I May Destroy You
+Quantico
+Strike Back
+Carnivàle|carnivale
+Switched at Birth
+Turn|turn washington's spies
+Into the Badlands
+Dirty John
+Devious Maids
+Sherwood
+Primeval
+It's a Sin|its a sin
+Good Trouble
+Marco Polo
+Terra Nova
+Queer as Folk
+Medium
 Olive Kitteridge
+Limitless
+Royal Pains
+Jericho
+Continuum
+Feud
+Marcella
+The Unit|unit
+Queen of the South
+Surface
+Versailles
+Top of the Lake
+Candy
+Judging Amy
+Unorthodox
+Borgen
+Covert Affairs
+Smash
+The Bold Type|bold type
+Mr Bates vs The Post Office|mr bates vs the post office
+Rectify
+Hustle
+Mr Selfridge|mr. selfridge
+BMF
+In Treatment
+Ripper Street
+The Responder|responder
+Unreal
+Joan of Arcadia
+Greenleaf
+FlashForward|flash forward
+Army Wives
+Queen Sugar
+God Friended Me
 Show Me a Hero
+Band of Brothers
+Dopesick
+Little Fires Everywhere
 """, """
 The Sopranos|sopranos
 The West Wing|west wing
