@@ -72,6 +72,11 @@ Austin (none)|austin;0.01
 Virginia Beach and Norfolk (none)|virginia beach|norfolk|hampton roads;0.01
 Louisville (none)|louisville;0.01
 Honolulu (none)|honolulu|hawaii;0.01
+Ottawa;1
+Winnipeg;1
+Calgary;1
+Edmonton;1
+Vancouver;1
 """, SP, ['A general word (name one city)|city|a city|team'])
 for _t in (2, 4, 1, 8, 3):
     closest(f'Name a city or metro area with closest to {_t} teams in the NFL, NBA, MLB and NHL combined (2025)', SP, 'k-proteams', 'proteams', _t, f'{_t} teams', PRO,
@@ -128,6 +133,30 @@ Tim Lincecum|lincecum;110
 Babe Ruth (as a pitcher)|babe ruth|ruth;94
 Mariano Rivera (a closer: 82 wins, 652 saves)|mariano rivera|rivera;82
 Satchel Paige (in the American and National Leagues)|satchel paige|paige;28
+Early Wynn|wynn;300
+Lefty Grove|grove;300
+Eddie Plank|plank;326
+Robin Roberts;286
+Fergie Jenkins|ferguson jenkins|jenkins;284
+Jim Kaat|kaat;283
+Red Ruffing|ruffing;273
+Burleigh Grimes;270
+Jack Morris;254
+Carl Hubbell|hubbell;253
+Dennis Martinez|el presidente;245
+Juan Marichal|marichal;243
+Frank Tanana|tanana;240
+David Wells|boomer wells;239
+Luis Tiant|tiant;229
+Jim Bunning|bunning;224
+Tim Hudson;222
+Kenny Rogers (the pitcher)|kenny rogers;219
+Mark Buehrle|buehrle;214
+Kevin Brown;211
+Don Drysdale|drysdale;209
+Bob Lemon;207
+David Cone|cone;194
+Johan Santana;139
 """, SP, ['A general word (name one pitcher)|pitcher|a pitcher|baseball player', 'Still pitching in 2025 (retired pitchers only)|justin verlander|verlander|max scherzer|scherzer|gerrit cole|cole|shohei ohtani|ohtani|chris sale|paul skenes|skenes|jacob degrom|degrom|tarik skubal'])
 for _t in (300, 200, 100, 400, 150):
     closest(f'Name a retired pitcher who won closest to {_t} games in the majors', SP, 'k-pitcherwins', 'pitcherwins', _t, f'{_t} wins', PWN, lambda v: f'{int(v)} wins', 'ratio', 2.5)

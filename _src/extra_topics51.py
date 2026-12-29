@@ -136,6 +136,44 @@ Mark Sanchez|sanchez;86
 Colin Kaepernick|kaepernick;72
 Robert Griffin III|rg3|robert griffin|rgiii;43
 Johnny Manziel|manziel|johnny football;7
+Jeff Garcia;161
+Jeff George;154
+Brian Sipe|sipe;154
+Trent Green;162
+Steve Bartkowski|bartkowski;156
+Danny White;155
+Billy Kilmer|kilmer;152
+Tommy Kramer;159
+Daryle Lamonica|lamonica;164
+Earl Morrall|morrall;161
+Ken Anderson;197
+Jim Everett|everett;203
+Kerry Collins;208
+Ron Jaworski|jaws|jaworski;179
+Jon Kitna|kitna;169
+Chris Chandler;170
+Jim Harbaugh;129
+Bernie Kosar|kosar;124
+Jake Delhomme|delhomme;126
+Marc Bulger|bulger;122
+Matt Schaub|schaub;136
+Neil Lomax|lomax;136
+Bobby Hebert|hebert;135
+Lynn Dickey;141
+Bobby Layne|layne;196
+Norm Van Brocklin|van brocklin;173
+Jim Hart;209
+John Hadl|hadl;244
+John Brodie|brodie;214
+Roman Gabriel;201
+Craig Morton;183
+Steve Grogan|grogan;182
+Steve DeBerg|deberg;196
+Joe Ferguson;196
+Mark Rypien|rypien;115
+Bert Jones;124
+Neil O'Donnell|neil odonnell;120
+Aaron Brooks;123
 Tim Tebow|tebow;17
 JaMarcus Russell|jamarcus russell;18
 Ryan Leaf|leaf;14
