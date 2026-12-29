@@ -74,6 +74,32 @@ Ty Cobb|cobb;117
 Ichiro Suzuki|ichiro;117
 Deion Sanders|deion;39
 Ozzie Smith;28
+Adrian Beltre|beltre;477
+Paul Konerko|konerko;439
+Edwin Encarnacion|encarnacion;424
+Darrell Evans;414
+Alfonso Soriano|soriano;412
+Mark Teixeira|teixeira;409
+Graig Nettles|nettles;390
+Aramis Ramirez;386
+Dwight Evans;385
+Harold Baines|baines;384
+Larry Walker;383
+Ryan Howard;382
+Tony Perez;379
+Orlando Cepeda|cepeda;379
+Matt Williams;378
+Norm Cash;377
+Todd Helton|helton;369
+Joey Votto|votto;356
+Ryan Braun|braun;352
+Darryl Strawberry|strawberry;335
+Prince Fielder;319
+Cecil Fielder;319
+George Brett|brett;317
+Don Mattingly|mattingly;222
+David Wright;242
+Chase Utley|utley;259
 """, SP)
 for _t in (500, 300, 700, 400, 600):
     closest(f'Name a retired baseball player who hit closest to {_t} career home runs', SP, 'k-homeruns', 'homeruns', _t, f'{_t} HR', HRS, lambda v: f'{int(v)} HR', 'abs', 300)
