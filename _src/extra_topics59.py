@@ -96,6 +96,14 @@ Gateway Arch|the arch|st louis arch;2018
 Indiana Dunes;2019
 White Sands;2019
 New River Gorge;2020
+Lake Clark;1980
+Gates of the Arctic;1980
+Katmai;1980
+Kobuk Valley;1980
+Wrangell-St. Elias|wrangell st elias|wrangell;1980
+Haleakala;1961
+Virgin Islands;1956
+American Samoa|national park of american samoa;1988
 """, GEO, ['A general word (name one park)|park|national park|a park', 'Not a national park|niagara falls|central park|mount rushmore|disney world|blue ridge parkway|outer banks|statue of liberty|golden gate park|lake tahoe|pikes peak'])
 for _t in (1900, 1930, 1970, 2010, 1875):
     closest(f'Name a US national park that became a national park closest to {_t}', GEO, 'k-parkyear', 'parkyear', _t, str(_t), PKY, lambda v: str(int(v)), 'abs', 40)

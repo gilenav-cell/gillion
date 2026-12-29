@@ -74,6 +74,99 @@ Liechtenstein;62
 San Marino;24
 Monaco (under one square mile)|monaco;0.8
 Vatican City (about 109 acres)|vatican city|vatican|the vatican;0.17
+DR Congo|democratic republic of the congo|congo|drc|zaire;905000
+Sudan;728000
+Libya;679000
+Chad;496000
+Niger;489000
+Angola;481000
+Mali;479000
+Bolivia;424000
+Mauritania;398000
+Tanzania;365000
+Namibia;318000
+Mozambique;309000
+Zambia;291000
+Myanmar|burma;261000
+Somalia;246000
+Central African Republic;241000
+South Sudan;239000
+Madagascar;227000
+Botswana;225000
+Yemen;204000
+Turkmenistan;189000
+Cameroon;184000
+Papua New Guinea;179000
+Uzbekistan;173000
+Paraguay;157000
+Zimbabwe;151000
+Republic of the Congo|congo brazzaville;132000
+Malaysia;127000
+Ivory Coast|cote d'ivoire;124500
+Oman;119500
+Ecuador;109000
+Burkina Faso;105900
+Gabon;103000
+Guinea;94900
+Uganda;93000
+Romania;92000
+Ghana;92000
+Laos;91400
+Guyana;83000
+Belarus;80000
+Kyrgyzstan;77200
+Senegal;76000
+Syria;71500
+Cambodia;70000
+Uruguay;68000
+Suriname;63300
+Tunisia;63200
+Nepal;57000
+Bangladesh;57000
+Tajikistan;55300
+Nicaragua;50300
+Malawi;45700
+Eritrea;45400
+Benin;44300
+Honduras;43400
+Bulgaria;43000
+Liberia;43000
+Guatemala;42000
+Jordan;34500
+Azerbaijan;33400
+The United Arab Emirates|uae|united arab emirates|dubai;32300
+Serbia;30000
+Sierra Leone;27700
+Georgia (the country)|georgia;26900
+Sri Lanka;25300
+Lithuania;25200
+Latvia;24900
+Croatia;21900
+Togo;21900
+Bosnia and Herzegovina|bosnia;19800
+Slovakia;18900
+The Dominican Republic|dominican republic;18800
+Estonia;17500
+Bhutan;14800
+Moldova;13100
+Armenia;11500
+Albania;11100
+Rwanda;10200
+North Macedonia|macedonia;9900
+Belize;8870
+El Salvador;8120
+Slovenia;7830
+Fiji;7060
+Kuwait;6880
+The Bahamas|bahamas;5360
+Montenegro;5330
+Qatar;4470
+Cyprus;3570
+Brunei;2230
+Trinidad and Tobago|trinidad;1980
+Bahrain;300
+Barbados;167
+The Maldives|maldives;115
 """, GEO, ['A general word (name one country)|country|a country'])
 def _fmt_car(v): return f'about {v / 1e6:g} million square miles' if v >= 1e6 else (f'about {int(v):,} square miles' if v >= 1 else 'under 1 square mile')
 for _t, _s in ((1000000, '1 million'), (100000, '100,000'), (10000, '10,000'), (3000000, '3 million'), (100, '100')):

@@ -163,6 +163,54 @@ Alex Morgan;13
 Tony Gwynn;19
 Carmelo Anthony|carmelo|melo;15,7
 Kevin Garnett|garnett|kg;21,5
+Gale Sayers|sayers;40
+Pat Tillman|tillman;40
+Shawn Kemp|kemp;40
+Bill Laimbeer|laimbeer;40
+Mike Alstott|alstott;40
+Henrik Zetterberg|zetterberg;40
+Larry Csonka|csonka;39
+Roy Campanella|campanella;39
+Dave Parker;39
+Curt Schilling|schilling;38
+Doc Halladay|roy halladay|halladay;32,34
+Tom Seaver|seaver;41
+Eddie Mathews;41
+Troy Polamalu|polamalu;43
+Richard Petty|petty|the king;43
+Dennis Eckersley|eckersley;43
+Brad Daugherty|daugherty;43
+Reggie Jackson|mr october;44
+Jerry West|west;44
+Pete Maravich|pistol pete|maravich;44
+John Riggins|riggins;44
+Willie McCovey|mccovey;44
+Pedro Martinez|pedro;45
+Bob Gibson|gibson;45
+Gerrit Cole;45
+Rudy Ruettiger|rudy;45
+Andy Pettitte|pettitte;46
+Tom Glavine|glavine;47
+Mel Blount;47
+Torii Hunter;48
+Daryl Johnston|moose johnston;48
+Ron Guidry|guidry;49
+Tim Wakefield|wakefield;49
+Clayton Kershaw|kershaw;22
+Mike Piazza|piazza;31
+Greg Maddux|maddux;31
+Reggie Miller;31
+Sandy Koufax|koufax;32
+Franco Harris;32
+O.J. Simpson|oj simpson;32
+Tony Dorsett|dorsett;33
+Bo Jackson;34,16
+Earl Campbell;34
+Frank Thomas|big hurt;35
+Jerome Bettis|the bus|bettis;36
+Doug Flutie|flutie;22,7
+Ron Artest|metta world peace;37,15
+Shaun Alexander;37
 """, SP)
 for t in [20, 40, 50, 75, 90]:
     closest(f'Name a famous athlete whose jersey number is closest to {t}', SP, 'k-jersey', 'jersey', t, f'No. {t}', JER, lambda v: f'No. {int(v)}', 'abs', 25)
