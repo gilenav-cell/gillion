@@ -14120,6 +14120,82 @@ Strangers in the Night
 My Way
 That's Life|thats life
 Moon River
+Proud Mary
+Bad Moon Rising
+Fortunate Son
+Whole Lotta Love
+All Along the Watchtower
+Sunshine of Your Love
+A Whiter Shade of Pale|whiter shade of pale
+Space Oddity
+Everyday People
+Aquarius/Let the Sunshine In|aquarius|let the sunshine in
+Crimson and Clover
+Mony Mony
+In-A-Gadda-Da-Vida|in a gadda da vida
+Piece of My Heart
+Break On Through (To the Other Side)|break on through
+Hello, I Love You|hello i love you
+Good Lovin'|good lovin
+Summer in the City
+Wipe Out|wipeout
+Help Me, Rhonda|help me rhonda
+Barbara Ann
+Sloop John B
+Do Wah Diddy Diddy
+I'm Henry VIII, I Am|im henry the eighth i am
+Time Is on My Side
+Get Off of My Cloud|get off my cloud
+Under My Thumb
+A Day in the Life|day in the life
+Hello, Goodbye|hello goodbye
+Lady Madonna
+Revolution
+Get Back
+Day Tripper
+We Can Work It Out
+Ticket to Ride
+Eight Days a Week
+Love Me Do
+All My Loving
+Nowhere Man
+In My Life
+Paperback Writer
+Hello Dolly!|hello dolly
+Everybody Loves Somebody
+Harper Valley P.T.A.|harper valley pta
+Ode to Billie Joe
+Wichita Lineman
+Big Bad John
+I Fall to Pieces
+Walk On By
+What the World Needs Now Is Love|what the world needs now
+Raindrops Keep Fallin' on My Head|raindrops keep fallin on my head|raindrops keep falling on my head
+Sukiyaki
+Green Onions
+Get Ready
+Uptight (Everything's Alright)|uptight
+For Once in My Life
+My Cherie Amour
+Nowhere to Run
+You Keep Me Hangin' On|you keep me hangin on
+Love Child
+I Second That Emotion
+How Sweet It Is (To Be Loved by You)|how sweet it is
+It Takes Two
+People Get Ready
+Land of 1000 Dances|land of a thousand dances
+Knock on Wood
+Oh Happy Day
+Na Na Hey Hey Kiss Him Goodbye|na na hey hey
+Dizzy
+Hooked on a Feeling
+Get Together
+Up, Up and Away|up up and away
+Windy
+Cherish
+96 Tears
+Gimme Some Lovin'|gimme some lovin
 The Girl from Ipanema|girl from ipanema
 Downtown
 To Sir with Love
@@ -14152,181 +14228,105 @@ Puff, the Magic Dragon|puff the magic dragon
 If I Had a Hammer
 Leaving on a Jet Plane
 Both Sides, Now|both sides now
-Proud Mary
-Bad Moon Rising
-Fortunate Son
 Down on the Corner
 Green River
-Whole Lotta Love
 Dazed and Confused
-All Along the Watchtower
 Hey Joe
 Foxy Lady|foxey lady
-Sunshine of Your Love
 White Room
 Crossroads
-A Whiter Shade of Pale|whiter shade of pale
 Nights in White Satin
 Time of the Season
 She's Not There|shes not there
-Space Oddity
-Everyday People
 Dance to the Music
-Aquarius/Let the Sunshine In|aquarius|let the sunshine in
-Crimson and Clover
-Mony Mony
 Hanky Panky
 Crystal Blue Persuasion
-In-A-Gadda-Da-Vida|in a gadda da vida
 Incense and Peppermints
-Piece of My Heart
-Break On Through (To the Other Side)|break on through
-Hello, I Love You|hello i love you
 People Are Strange
 Touch Me
-Good Lovin'|good lovin
 Groovin'|groovin
-Summer in the City
 Do You Believe in Magic
 Daydream
-Wipe Out|wipeout
 Surfin' Safari|surfin safari
 Surf City
 Little Deuce Coupe
-Help Me, Rhonda|help me rhonda
-Barbara Ann
-Sloop John B
 Dead Man's Curve|dead mans curve
 Little Old Lady from Pasadena
 Bus Stop
 Ferry Cross the Mersey
 Glad All Over
-Do Wah Diddy Diddy
 Mrs. Brown, You've Got a Lovely Daughter|mrs brown youve got a lovely daughter
-I'm Henry VIII, I Am|im henry the eighth i am
 A World Without Love
 Needles and Pins
-Time Is on My Side
 The Last Time|last time
-Get Off of My Cloud|get off my cloud
 19th Nervous Breakdown
-Under My Thumb
 Sunny Afternoon
 Waterloo Sunset
 Substitute
 I Can See for Miles
 Magic Bus
 Itchycoo Park
-A Day in the Life|day in the life
-Hello, Goodbye|hello goodbye
-Lady Madonna
-Revolution
-Get Back
 Don't Let Me Down|dont let me down
-Day Tripper
-We Can Work It Out
-Ticket to Ride
-Eight Days a Week
 I Feel Fine
-Love Me Do
 Please Please Me
 From Me to You
-All My Loving
 And I Love Her
-Nowhere Man
-In My Life
 Michelle
 Norwegian Wood
-Paperback Writer
-Hello Dolly!|hello dolly
-Everybody Loves Somebody
-Harper Valley P.T.A.|harper valley pta
-Ode to Billie Joe
-Wichita Lineman
 Gentle on My Mind
 By the Time I Get to Phoenix
 Galveston
-Big Bad John
-I Fall to Pieces
 She's Got You|shes got you
-Walk On By
 Do You Know the Way to San Jose
 Alfie
-What the World Needs Now Is Love|what the world needs now
 This Guy's in Love with You|this guys in love with you
 The Look of Love|look of love
-Raindrops Keep Fallin' on My Head|raindrops keep fallin on my head|raindrops keep falling on my head
 Sugar Shack
-Sukiyaki
 Telstar
-Green Onions
 Classical Gas
 Grazing in the Grass
 Tighten Up
 Cloud Nine
 I Wish It Would Rain
-Get Ready
 The Way You Do the Things You Do|way you do the things you do
-Uptight (Everything's Alright)|uptight
-For Once in My Life
-My Cherie Amour
 I Was Made to Love Her
 Fingertips
 Baby I Need Your Loving
 It's the Same Old Song|its the same old song
 Standing in the Shadows of Love
 Bernadette
-Nowhere to Run
 Jimmy Mack
-You Keep Me Hangin' On|you keep me hangin on
-Love Child
 Someday We'll Be Together|someday well be together
 Reflections
-I Second That Emotion
 Ooo Baby Baby
 Going to a Go-Go|going to a go go
 What Becomes of the Brokenhearted
 Shotgun
-How Sweet It Is (To Be Loved by You)|how sweet it is
 Pride and Joy
 Can I Get a Witness
 Ain't That Peculiar|aint that peculiar
-It Takes Two
 You're All I Need to Get By|youre all i need to get by
-People Get Ready
 It's All Right|its all right
 Gypsy Woman
-Land of 1000 Dances|land of a thousand dances
-Knock on Wood
 Sweet Soul Music
 Expressway to Your Heart
 La-La (Means I Love You)|la la means i love you
 Cowboys to Girls
 Only the Strong Survive
-Oh Happy Day
-Na Na Hey Hey Kiss Him Goodbye|na na hey hey
 In the Year 2525
-Dizzy
-Hooked on a Feeling
 Sweet Cherry Wine
 Hair
 Good Morning Starshine
-Get Together
 Wedding Bell Blues
 Stoned Soul Picnic
-Up, Up and Away|up up and away
-Windy
-Cherish
 Never My Love
 Along Comes Mary
 Georgy Girl
 Winchester Cathedral
-96 Tears
 Kicks
 Dirty Water
 Psychotic Reaction
 Pushin' Too Hard|pushin too hard
-Gimme Some Lovin'|gimme some lovin
 I'm a Man|im a man
 Keep On Running
 """, """
@@ -14434,6 +14434,7 @@ Homeward Bound: The Incredible Journey|homeward bound
 101 Dalmatians|one hundred and one dalmatians
 The Jungle Book|jungle book
 Cinderella
+Pirates of the Caribbean|pirates of the caribbean the curse of the black pearl
 Beauty and the Beast
 Aladdin
 Maleficent
@@ -14447,6 +14448,10 @@ Where the Wild Things Are
 The Cat in the Hat|cat in the hat
 Cool Runnings
 Rookie of the Year
+Jumanji: Welcome to the Jungle|jumanji welcome to the jungle
+Wonka
+A Minecraft Movie|minecraft movie|minecraft
+National Treasure
 Little Giants
 Angels in the Outfield
 The Big Green|big green
@@ -14460,6 +14465,10 @@ Problem Child
 Baby's Day Out|babys day out
 Harriet the Spy
 Now and Then
+Lilo & Stitch|lilo and stitch
+How to Train Your Dragon
+Charlotte's Web|charlottes web
+Kindergarten Cop
 My Girl
 Camp Nowhere
 Heavyweights
@@ -14473,6 +14482,19 @@ Alvin and the Chipmunks
 Sonic the Hedgehog|sonic
 Detective Pikachu|pokemon detective pikachu
 The Smurfs|smurfs
+The Haunted Mansion|haunted mansion
+George of the Jungle
+Inspector Gadget
+Paddington 2
+The Pacifier|pacifier
+Goosebumps
+A Cinderella Story|cinderella story
+D2: The Mighty Ducks|d2|mighty ducks 2
+The Bad News Bears|bad news bears
+Remember the Titans
+Lassie|lassie come home
+The Santa Clause 2|santa clause 2
+Pee-wee's Big Adventure|pee wees big adventure
 Hop
 Peter Rabbit
 Clifford the Big Red Dog|clifford
@@ -14486,6 +14508,18 @@ Black Beauty
 National Velvet
 Flicka
 Dolphin Tale
+Jungle Cruise
+The Game Plan|game plan
+Are We There Yet?|are we there yet
+Ella Enchanted
+Ever After
+Miracle
+Rudy
+Benji
+Honey, I Blew Up the Kid|honey i blew up the kid
+Home Alone 3
+Jack Frost
+Adventures in Babysitting
 Fly Away Home
 The Secret Garden|secret garden
 A Little Princess|little princess
@@ -14500,6 +14534,19 @@ Zenon: Girl of the 21st Century|zenon
 Smart House
 Brink!|brink
 The Lizzie McGuire Movie|lizzie mcguire movie
+Christopher Robin
+Journey to the Center of the Earth
+Bedtime Stories
+Mr. Popper's Penguins|mr poppers penguins
+Oz the Great and Powerful
+The BFG|bfg
+White Fang
+Call of the Wild|the call of the wild
+Eight Below
+Snow Dogs
+Fred Claus
+The Christmas Chronicles|christmas chronicles
+Troop Beverly Hills
 Hannah Montana: The Movie|hannah montana movie|hannah montana the movie
 Diary of a Wimpy Kid
 Percy Jackson & the Olympians: The Lightning Thief|percy jackson|the lightning thief
@@ -14513,6 +14560,8 @@ Escape to Witch Mountain|witch mountain
 Sky High
 Agent Cody Banks
 Big Fat Liar
+Ernest Goes to Camp
+Baby Geniuses
 Max Keeble's Big Move|max keebles big move
 Snow Day
 Good Burger
@@ -14526,106 +14575,57 @@ Return to Oz
 The Indian in the Cupboard|indian in the cupboard
 The Borrowers|borrowers
 Jack
-Jumanji: Welcome to the Jungle|jumanji welcome to the jungle
-Wonka
-A Minecraft Movie|minecraft movie|minecraft
-Lilo & Stitch|lilo and stitch
-How to Train Your Dragon
-Christopher Robin
+Mac and Me
+Mousehunt|mouse hunt
+Jungle 2 Jungle
 Tomorrowland
 A Wrinkle in Time|wrinkle in time
-Jungle Cruise
-Pirates of the Caribbean|pirates of the caribbean the curse of the black pearl
-National Treasure
-The Haunted Mansion|haunted mansion
-George of the Jungle
-Inspector Gadget
 The Shaggy Dog|shaggy dog
 The Absent-Minded Professor|absent minded professor
 That Darn Cat!|that darn cat
 Pollyanna
-Paddington 2
 Babe: Pig in the City|babe pig in the city
-Charlotte's Web|charlottes web
 Stuart Little 2
-Kindergarten Cop
 Cop and a Half
 Mr. Nanny|mr nanny
-The Pacifier|pacifier
-The Game Plan|game plan
 Tooth Fairy
-Are We There Yet?|are we there yet
 RV
 Yours, Mine & Ours|yours mine and ours
 The Spy Next Door|spy next door
-Journey to the Center of the Earth
 Journey 2: The Mysterious Island|journey 2
 Nim's Island|nims island
-Bedtime Stories
-Mr. Popper's Penguins|mr poppers penguins
 Night at the Museum: Battle of the Smithsonian|night at the museum 2
 The Nutcracker and the Four Realms|nutcracker and the four realms
-Oz the Great and Powerful
-The BFG|bfg
-Goosebumps
 The House with a Clock in Its Walls|house with a clock in its walls
 Dora and the Lost City of Gold|dora movie
 Aquamarine
-Ella Enchanted
-A Cinderella Story|cinderella story
-Ever After
 Nancy Drew
 Kit Kittredge: An American Girl|kit kittredge
 Ramona and Beezus
 Akeelah and the Bee
-D2: The Mighty Ducks|d2|mighty ducks 2
 Little Big League
-The Bad News Bears|bad news bears
 Ladybugs
 Kicking & Screaming|kicking and screaming
 The Rookie|rookie
-Miracle
-Remember the Titans
-Rudy
 Iron Will
-White Fang
-Call of the Wild|the call of the wild
-Eight Below
-Snow Dogs
 Togo
-Benji
-Lassie|lassie come home
-Honey, I Blew Up the Kid|honey i blew up the kid
 The Rocketeer|rocketeer
 Tuck Everlasting
-The Santa Clause 2|santa clause 2
-Fred Claus
 Noelle
-Home Alone 3
-Jack Frost
-The Christmas Chronicles|christmas chronicles
 Prancer
 Ernest Saves Christmas
-Ernest Goes to Camp
-Pee-wee's Big Adventure|pee wees big adventure
 Batteries Not Included|*batteries not included
-Mac and Me
 Short Circuit 2
 D.A.R.Y.L.|daryl
 Cloak & Dagger|cloak and dagger
 The Last Starfighter|last starfighter
 Young Sherlock Holmes
-Adventures in Babysitting
-Troop Beverly Hills
-Baby Geniuses
 My Favorite Martian
-Mousehunt|mouse hunt
 Paulie
 Andre
 Monkey Trouble
 Dunston Checks In
 Operation Dumbo Drop
-Jungle 2 Jungle
 First Kid
 Man of the House
 Tom and Huck
@@ -14805,6 +14805,7 @@ Tirana
 Skopje
 Podgorica
 Chisinau
+Windsor
 Valletta
 Nicosia
 Andorra la Vella
@@ -14824,6 +14825,12 @@ Braga
 Coimbra
 Ghent
 Liege|liège
+Dover
+Calais
+Avignon
+Saint-Tropez|st tropez|saint tropez
+Dunkirk|dunkerque
+Gibraltar
 Utrecht
 Eindhoven
 Delft
@@ -14843,13 +14850,21 @@ Limerick
 Killarney
 Derry|londonderry
 Dundee
+Lourdes
+Le Mans
+Marbella
+Davos
+St. Moritz|st moritz
+Sparta
+Rhodes
+Parma
+Como
+Positano
 St Andrews|st. andrews
 Swansea
 Southampton
 Portsmouth
 Plymouth
-Dover
-Windsor
 Leicester
 Coventry
 Blackpool
@@ -14858,34 +14873,33 @@ Durham
 Norwich
 Reims
 Rouen
-Calais
 Dijon
-Avignon
 Montpellier
-Saint-Tropez|st tropez|saint tropez
+Olympia
+Delphi
+Padua|padova
+Assisi
+Syracuse|siracusa
+Portofino
 Grenoble
 Chamonix
-Lourdes
-Le Mans
-Dunkirk|dunkerque
 Salamanca
 Zaragoza
 Segovia
 Santiago de Compostela
 Palma|palma de mallorca
-Marbella
 Cadiz|cádiz
-Gibraltar
 Bremen
 Potsdam
 Aachen
 Mainz
 Wolfsburg
 Linz
+Rimini
+Salerno
+Monza
 Hallstatt
 Lugano
-Davos
-St. Moritz|st moritz
 Montreux
 Poznan|poznań
 Lodz|łódź
@@ -14901,38 +14915,28 @@ Plovdiv
 Kotor
 Mostar
 Novi Sad
+Brindisi
+Sanremo|san remo
+Corleone
 Pristina
 Ohrid
 Heraklion
 Corinth
-Sparta
-Olympia
-Delphi
 Patras
-Rhodes
 Limassol
 Ravenna
-Padua|padova
-Parma
 Modena
 Bergamo
-Como
-Assisi
 Perugia
 Lucca
 Messina
-Syracuse|siracusa
 Taormina
 Lecce
 Matera
 Bolzano
-Rimini
 Ancona
 Livorno
-Positano
-Portofino
 San Gimignano
-Salerno
 Cortina d'Ampezzo|cortina dampezzo|cortina
 Bellagio
 Montepulciano
@@ -14952,16 +14956,12 @@ Viterbo
 Ostia
 Anzio
 Orvieto
-Brindisi
 Mantua|mantova
 Ferrara
 Vicenza
 Tivoli
 Cremona
-Sanremo|san remo
-Monza
 Maranello
-Corleone
 Marsala
 Pescara
 Reggio Calabria
@@ -15158,26 +15158,12 @@ Welder
 Mason|bricklayer
 HVAC technician|hvac tech|hvac
 Machinist
-Factory worker
-Miner|coal miner
-Fisherman
-Lumberjack|logger
 Rancher|cowboy
-Butcher
-Baker
-Barista
-Dishwasher
-Housekeeper|maid
-Nanny|babysitter
 Daycare worker|childcare worker
-Personal trainer|trainer
 Dietitian|nutritionist
 Optometrist|eye doctor
-Chiropractor
 Radiologist
 Anesthesiologist
-Pediatrician
-Dermatologist
 Midwife
 Dental hygienist
 Lab technician|lab tech
@@ -15186,6 +15172,34 @@ Pharmacy technician
 Home health aide|caregiver|cna
 Paralegal
 Court reporter
+Astronomer
+Geologist
+Economist
+Statistician
+Actuary
+Data analyst|analyst
+Financial advisor|financial planner
+Loan officer
+Auditor
+Tax preparer
+Human resources manager|hr|human resources
+Recruiter
+Marketing manager|marketing
+Web designer|web developer
+Factory worker
+Miner|coal miner
+Fisherman
+Lumberjack|logger
+Butcher
+Baker
+Barista
+Dishwasher
+Housekeeper|maid
+Nanny|babysitter
+Personal trainer|trainer
+Chiropractor
+Pediatrician
+Dermatologist
 Detective
 FBI agent
 Security guard
@@ -15194,54 +15208,108 @@ Park ranger
 Zookeeper
 Marine biologist
 Astronaut
-Astronomer
 Chemist
 Biologist
-Geologist
 Meteorologist|weatherman
-Economist
-Statistician
-Actuary
-Data analyst|analyst
-Financial advisor|financial planner
 Stockbroker|trader
 Insurance agent
-Loan officer
 Bank teller|teller
-Auditor
-Tax preparer
-Human resources manager|hr|human resources
-Recruiter
-Marketing manager|marketing
 Graphic designer
-Web designer|web developer
 Interior designer
 Fashion designer
 Model
 Editor
-Publisher
-Translator|interpreter
 Tour guide
 Travel agent
+Florist
+Tailor|seamstress
+Locksmith
+Exterminator|pest control
+Train conductor|conductor
+Ship captain|captain
+Sailor
+Film director|director
+Producer
+DJ|disc jockey
+Radio host
+News anchor|anchor
+Comedian
+Dancer
+Singer
+Magician
+Clown
+Referee|umpire
+Race car driver
+Priest|pastor|minister|preacher
+Mayor
+Governor
+Senator
+President
+Spy
+Massage therapist|masseuse
+Makeup artist
+Tattoo artist
+Dog walker|pet sitter
+Influencer
+YouTuber|streamer
+Substitute teacher|sub
+Tutor
+Landlord|property manager
+Contractor|general contractor
+Handyman
+Entrepreneur|business owner|small business owner
+Consultant
+Project manager
+Bookkeeper
+Store manager
+Bagger
+Host|hostess
+Busboy|busser
+Line cook
+Pizza delivery driver|pizza delivery
+Historian
+Archaeologist
+Mathematician
+Physicist
+Mechanical engineer
+Electrical engineer
+Tow truck driver
+Car salesman|car dealer
+Nurse practitioner
+Orthodontist
+Cardiologist
+Coroner|medical examiner
+Sheriff|deputy
+TSA agent|tsa
+Secret Service agent|secret service
+CIA agent|cia officer
+Private investigator|private eye|pi
+Bodyguard
+Bouncer
+Composer
+Songwriter
+Screenwriter
+Poet
+Novelist
+Sculptor
+Ski instructor
+Yoga instructor|yoga teacher
+Dance teacher|dance instructor
+Music teacher
+Publisher
+Translator|interpreter
 Hotel clerk|concierge|front desk clerk
 Bellhop
 Valet
 Event planner|wedding planner
-Florist
 Jeweler
-Tailor|seamstress
 Cobbler|shoemaker
-Locksmith
-Exterminator|pest control
 Pool cleaner
 Window washer
 Mover
 Warehouse worker
 Forklift operator
 Longshoreman|dock worker
-Train conductor|conductor
-Ship captain|captain
-Sailor
 Air traffic controller
 Dispatcher|911 operator
 Telemarketer
@@ -15251,37 +15319,19 @@ Network administrator|system administrator|sysadmin
 Cybersecurity analyst|cybersecurity
 Game designer|game developer
 Animator
-Film director|director
-Producer
 Cameraman|camera operator
 Sound engineer|audio engineer
-DJ|disc jockey
-Radio host
-News anchor|anchor
-Comedian
-Dancer
-Singer
-Magician
-Clown
 Stunt double|stuntman|stunt performer
-Referee|umpire
 Sports agent|agent
 Scout
 Caddie
 Jockey
-Race car driver
 Mortician|funeral director|undertaker
-Priest|pastor|minister|preacher
 Rabbi
 Nun
 Missionary
 Diplomat|ambassador
-Mayor
-Governor
-Senator
-President
 Lobbyist
-Spy
 Auctioneer
 Appraiser
 Home inspector
@@ -15300,50 +15350,29 @@ Winemaker|vintner
 Brewer
 Sommelier
 Food critic|critic
-Massage therapist|masseuse
 Esthetician
 Nail technician|nail tech|manicurist
-Makeup artist
-Tattoo artist
 Dog groomer|groomer
-Dog walker|pet sitter
 Horse trainer
-Influencer
-YouTuber|streamer
 Blogger
 Podcaster
-Substitute teacher|sub
-Tutor
 School counselor|guidance counselor
 Speech therapist|speech pathologist
 Occupational therapist|ot
 Respiratory therapist
 Phlebotomist
 Sonographer|ultrasound tech
-Landlord|property manager
-Contractor|general contractor
-Handyman
-Entrepreneur|business owner|small business owner
-Consultant
-Project manager
 Product manager
 Executive assistant
 Office manager
-Bookkeeper
 Buyer|purchasing agent
 Merchandiser
-Store manager
 Stocker|stock clerk
-Bagger
 Greeter
-Host|hostess
-Busboy|busser
-Line cook
 Sous chef
 Pastry chef
 Caterer
 Fry cook
-Pizza delivery driver|pizza delivery
 Paperboy|paper route
 Crossing guard
 Lunch lady|cafeteria worker
@@ -15353,15 +15382,9 @@ Dean
 Researcher
 Museum curator|curator
 Archivist
-Historian
-Archaeologist
 Anthropologist
 Sociologist
 Philosopher
-Mathematician
-Physicist
-Mechanical engineer
-Electrical engineer
 Chemical engineer
 Aerospace engineer
 Nuclear engineer
@@ -15372,54 +15395,35 @@ Cable installer|cable guy
 Meter reader
 Toll collector|toll booth operator
 Parking attendant
-Tow truck driver
-Car salesman|car dealer
 Detailer
 Car wash attendant
 Gas station attendant
 Travel nurse
-Nurse practitioner
 Physician assistant|pa
-Orthodontist
 Oral surgeon
 Podiatrist
-Cardiologist
 Neurologist
 Oncologist
 Obstetrician|ob-gyn|obgyn|gynecologist
 Urologist
 Pathologist
-Coroner|medical examiner
 Forensic scientist|csi
 Bailiff
 Probation officer|parole officer
 Corrections officer|prison guard|correctional officer
-Sheriff|deputy
 State trooper
 Border patrol agent|border patrol
 Customs officer
-TSA agent|tsa
-Secret Service agent|secret service
-CIA agent|cia officer
 Bounty hunter
-Private investigator|private eye|pi
-Bodyguard
-Bouncer
 Usher
 Ticket taker
 Projectionist
 Stagehand
 Roadie
 Choreographer
-Composer
-Songwriter
-Screenwriter
 Playwright
-Poet
-Novelist
 Illustrator
 Cartoonist
-Sculptor
 Potter
 Glassblower
 Woodworker
@@ -15431,11 +15435,7 @@ Gunsmith
 Taxidermist
 Trapper
 Hunting guide|fishing guide
-Ski instructor
 Scuba instructor|dive instructor
-Yoga instructor|yoga teacher
-Dance teacher|dance instructor
-Music teacher
 Driving instructor
 Flight instructor
 """, """
@@ -15596,7 +15596,6 @@ Aaron Boone|boone
 Billy Martin
 Earl Weaver|weaver
 Connie Mack
-Sue Sylvester
 Lou Piniella|piniella
 Jim Leyland|leyland
 Davey Johnson
@@ -15616,7 +15615,6 @@ Jose Mourinho|mourinho|josé mourinho
 Jurgen Klopp|klopp|jürgen klopp
 Carlo Ancelotti|ancelotti
 Zinedine Zidane|zidane
-Goran Ivanisevic|ivanisevic
 Arsene Wenger|wenger|arsène wenger
 Mikel Arteta|arteta
 Diego Simeone|simeone
@@ -15626,12 +15624,10 @@ Bruce Arena|arena
 Jurgen Klinsmann|klinsmann
 Gregg Berhalter|berhalter
 Mauricio Pochettino|pochettino
-Steven Gerrard|gerrard
 Emma Hayes|hayes
 Bela Karolyi|karolyi|béla károlyi
 Cus D'Amato|cus damato
 Freddie Roach
-Frank Lampard|lampard
 Angelo Dundee|dundee
 Herman Boone
 Eddie Robinson
@@ -15668,7 +15664,6 @@ Brian Daboll|daboll
 Robert Saleh|saleh
 Matt Rhule|rhule
 Josh McDaniels|mcdaniels
-Franz Beckenbauer|beckenbauer
 Hue Jackson
 Steve Sarkisian|sarkisian|sark
 Lane Kiffin|kiffin
@@ -15751,12 +15746,103 @@ Kevin Cash
 Don Mattingly
 Ozzie Guillen|guillen
 Charlie Manuel
+Curly Lambeau|lambeau
+Weeb Ewbank|ewbank
+George Allen
+Chuck Knox|knox
+Don Coryell|coryell
+Tom Flores|flores
+Rob Ryan
+George Seifert|seifert
+Mike Martz|martz
+Jack Del Rio|del rio
+Jerry Glanville|glanville
+Sam Wyche|wyche
+Frank Reich|reich
+Bill O'Brien|bill obrien
+Mike Zimmer|zimmer
+Steve Mariucci|mariucci|mooch
+Matt Patricia|patricia
+Adam Gase|gase
+Hugh Freeze|freeze
+LaVell Edwards
+Hayden Fry|fry
+Barry Alvarez|alvarez
+Bret Bielema|bielema
+Chris Petersen|petersen
+Art Briles|briles
+Bobby Petrino|petrino
+Will Muschamp|muschamp
+Dan Mullen|mullen
+Mario Cristobal|cristobal
+Butch Davis
+Pop Warner|glenn pop warner
+John Heisman|heisman
+Dwane Casey|casey
+Doug Collins
+Darvin Ham|ham
+Luke Walton
+Avery Johnson
+Scott Brooks|brooks
+Tubby Smith|tubby
+James Naismith|naismith
+Sean Miller
+Don Cherry|cherry|grapes
+Al McGuire|mcguire
+Digger Phelps|digger|phelps
+John Beilein|beilein
+Juwan Howard
+Shaka Smart|shaka
+Jon Scheyer|scheyer
+Hubert Davis
+John Chaney|chaney
+Bobby Valentine|bobby v|valentine
+Joe Girardi|girardi
+Clint Hurdle|hurdle
+Felipe Alou|alou
+Ron Rivera|rivera
+Glen Sather|sather|slats
+Dan Bylsma|bylsma
+Craig Berube|berube|chief
+Chauncey Billups
+Bruce Boudreau|boudreau|gabby
+Pat Quinn
+Alf Ramsey|ramsey
+Bobby Robson|robson
+Roy Hodgson|hodgson
+Brendan Rodgers|rodgers
+Eddie Howe
+Ange Postecoglou|postecoglou|big ange
+Arne Slot|slot
+Ruben Amorim|amorim
+Sean Dyche|dyche
+Terry Venables|venables
+Glenn Hoddle|hoddle
+Kevin Keegan|keegan
+Frank Rijkaard|rijkaard
+Hansi Flick|flick
+Xabi Alonso
+Marcello Lippi|lippi
+Claudio Ranieri|ranieri
+Julian Nagelsmann|nagelsmann
+Guus Hiddink|hiddink
+Ronald Koeman|koeman
+Sarina Wiegman|wiegman
+Vincent Kompany|kompany
+Bill Bowerman|bowerman
+Richard Williams|king richard
+Kara Lawson
+Toni Nadal|uncle toni
+Bill Yoast|yoast
+Ken Carter|coach carter
+Brad Gilbert|gilbert
 Whitey Herzog|herzog
 Tom Kelly
 Dick Williams
 Walter Alston|alston
 Leo Durocher|durocher
 John McGraw
+Franz Beckenbauer|beckenbauer
 Miller Huggins
 Joe McCarthy
 Gil Hodges
@@ -15789,6 +15875,8 @@ Antonio Conte|conte
 Massimiliano Allegri|allegri
 Marcelo Bielsa|bielsa
 Rafa Benitez|rafael benitez|benitez
+Steven Gerrard|gerrard
+Frank Lampard|lampard
 Louis van Gaal|van gaal
 Fabio Capello|capello
 Sven-Goran Eriksson|sven goran eriksson|eriksson
@@ -15832,71 +15920,38 @@ Javier Mendez
 Greg Jackson
 John Kavanagh
 Firas Zahabi
-Curly Lambeau|lambeau
-Weeb Ewbank|ewbank
 Sid Gillman|gillman
-George Allen
-Chuck Knox|knox
-Don Coryell|coryell
-Tom Flores|flores
-Rob Ryan
-George Seifert|seifert
-Mike Martz|martz
-Jack Del Rio|del rio
-Jerry Glanville|glanville
-Sam Wyche|wyche
 Chuck Pagano|pagano
-Frank Reich|reich
-Bill O'Brien|bill obrien
 Mike Mularkey
 Ken Whisenhunt|whisenhunt
 Brad Childress|childress
-Mike Zimmer|zimmer
-Steve Mariucci|mariucci|mooch
 Eric Mangini|mangini
 Todd Haley
 Romeo Crennel|crennel
-Matt Patricia|patricia
-Adam Gase|gase
 Frank Broyles|broyles
 Dan Devine|devine
-Hugh Freeze|freeze
 Jake Gaither|gaither
 John McKay|mckay
 John Robinson
 Terry Donahue
 Don James
-LaVell Edwards
-Hayden Fry|fry
-Barry Alvarez|alvarez
-Bret Bielema|bielema
 Pat Fitzgerald
 Mark Dantonio|dantonio
 P.J. Fleck|pj fleck|fleck
 Kyle Whittingham|whittingham
-Chris Petersen|petersen
 Gary Patterson
-Art Briles|briles
-Bobby Petrino|petrino
 Dana Holgorsen|holgorsen
 Butch Jones
 Derek Dooley
-Will Muschamp|muschamp
-Dan Mullen|mullen
 Billy Napier|napier
-Mario Cristobal|cristobal
 Manny Diaz
-Butch Davis
 Howard Schnellenberger|schnellenberger
 Dennis Erickson|erickson
 Larry Coker|coker
-Pop Warner|glenn pop warner
 Amos Alonzo Stagg|stagg
-John Heisman|heisman
 Walter Camp|camp
 Bernie Bierman
 Tommy Heinsohn|heinsohn
-Dwane Casey|casey
 Del Harris
 Mike Dunleavy
 Paul Westphal|westphal
@@ -15905,17 +15960,14 @@ Doug Moe|moe
 Dick Motta|motta
 Alex Hannum|hannum
 Billy Cunningham
-Doug Collins
 David Blatt|blatt
 Taylor Jenkins
 Will Hardy|hardy
 Willie Green
-Darvin Ham|ham
-Luke Walton
-Avery Johnson
-Scott Brooks|brooks
 Lionel Hollins|hollins
 Terry Stotts|stotts
+Sue Sylvester
+Goran Ivanisevic|ivanisevic
 Jacque Vaughn
 Kenny Atkinson|atkinson
 Steve Clifford|clifford
@@ -15924,49 +15976,32 @@ Nate Mcmillan|mcmillan
 Frank Mcguire
 Norm Sloan
 Bob Hurley
-Tubby Smith|tubby
 Billy Gillispie
 Mark Pope|pope
 Phog Allen|forrest phog allen
-James Naismith|naismith
 Hank Iba|henry iba|iba
-Sean Miller
 Steve Fisher
 Jud Heathcote|heathcote
 Gene Keady|keady
-Don Cherry|cherry|grapes
 Thad Matta|matta
 Fred Taylor
 Ray Meyer
-Al McGuire|mcguire
-Digger Phelps|digger|phelps
 Mike Brey|brey
-John Beilein|beilein
-Juwan Howard
 Dusty May
 Chris Beard|beard
-Shaka Smart|shaka
 Leonard Hamilton
-Jon Scheyer|scheyer
-Hubert Davis
 Kevin Ollie|ollie
 Steve Lavin|lavin
 Ben Howland|howland
 Mick Cronin|cronin
-John Chaney|chaney
 Fran Dunphy|dunphy
 Phil Martelli|martelli
 P.J. Carlesimo|pj carlesimo|carlesimo
-Bobby Valentine|bobby v|valentine
-Joe Girardi|girardi
 Torey Lovullo|lovullo
-Clint Hurdle|hurdle
 Ron Gardenhire|gardenhire
 Jim Fregosi|fregosi
-Felipe Alou|alou
 Art Howe|howe
 Gene Mauch|mauch
-Ron Rivera|rivera
 Chuck Tanner|tanner
 Danny Murtaugh|murtaugh
 Red Schoendienst|schoendienst
@@ -15979,15 +16014,9 @@ Ned Hanlon
 Patrick Vieira
 Dick Irvin|irvin
 Punch Imlach|imlach
-Glen Sather|sather|slats
 Fred Shero|shero|fog
 Jacques Demers|demers
-Dan Bylsma|bylsma
-Craig Berube|berube|chief
-Chauncey Billups
 Pete DeBoer
-Bruce Boudreau|boudreau|gabby
-Pat Quinn
 Roger Neilson|neilson
 Marc Crawford|crawford
 Bob Hartley|hartley
@@ -15999,34 +16028,17 @@ Jim Montgomery|montgomery
 Viktor Tikhonov|tikhonov
 Anatoli Tarasov|tarasov
 Don Revie|revie
-Alf Ramsey|ramsey
-Bobby Robson|robson
 George Graham
 Tony Pulis|pulis
-Roy Hodgson|hodgson
-Brendan Rodgers|rodgers
-Eddie Howe
-Ange Postecoglou|postecoglou|big ange
-Arne Slot|slot
 Enzo Maresca|maresca
-Ruben Amorim|amorim
 Roberto De Zerbi|de zerbi
-Sean Dyche|dyche
-Terry Venables|venables
-Glenn Hoddle|hoddle
-Kevin Keegan|keegan
 Steve McClaren|mcclaren
 Graham Taylor
 Jack Charlton
 Javier Mascherano|mascherano
-Frank Rijkaard|rijkaard
-Hansi Flick|flick
 Ernesto Valverde|valverde
 Luis Aragones|aragones
 Julen Lopetegui|lopetegui
-Xabi Alonso
-Marcello Lippi|lippi
-Claudio Ranieri|ranieri
 Maurizio Sarri|sarri
 Luciano Spalletti|spalletti
 Simone Inzaghi|inzaghi
@@ -16034,14 +16046,11 @@ Gian Piero Gasperini|gasperini
 Helenio Herrera|herrera
 Jupp Heynckes|heynckes
 Ottmar Hitzfeld|hitzfeld
-Julian Nagelsmann|nagelsmann
 Ralf Rangnick|rangnick
 Udo Lattek|lattek
 Aime Jacquet|jacquet
 Laurent Blanc|blanc
-Guus Hiddink|hiddink
 Dick Advocaat|advocaat
-Ronald Koeman|koeman
 Tite
 Carlos Alberto Parreira|parreira
 Mario Zagallo|zagallo
@@ -16054,14 +16063,12 @@ Vahid Halilhodzic|halilhodzic
 Herve Renard|renard
 Walid Regragui|regragui
 Pia Sundhage|sundhage
-Sarina Wiegman|wiegman
 Phil Neville
 Sigi Schmid|schmid
 Peter Vermes|vermes
 Jim Curtin
 Wilfried Nancy
 Tata Martino|gerardo martino|martino
-Vincent Kompany|kompany
 Martha Karolyi
 Valeri Liukin
 Cecile Landi|landi
@@ -16070,15 +16077,11 @@ Mark Schubert|schubert
 Doc Counsilman|counsilman
 Eddie Reese|reese
 Teri McKeever
-Bill Bowerman|bowerman
 Alberto Salazar|salazar
 Bob Kersee|kersee
 Glen Mills
 Clyde Hart
 Brooks Johnson
-Richard Williams|king richard
-Kara Lawson
-Toni Nadal|uncle toni
 Darren Cahill|cahill
 David Leadbetter|leadbetter
 Sean Foley|foley
@@ -16094,15 +16097,12 @@ John Danaher|danaher
 Tom Brands|brands
 John Gagliardi|gagliardi
 Larry Kehres|kehres
-Bill Yoast|yoast
 Gary Gaines|gaines
-Ken Carter|coach carter
 Coach Beard
 Morris Buttermaker|buttermaker
 Jimmy Dugan
 Lou Brown
 John Kreese|kreese
-Brad Gilbert|gilbert
 Tony D'Amato|tony damato
 Coach Klein
 Patches O'Houlihan|patches ohoulihan

@@ -1293,3 +1293,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 245 - day 9 (4 Jan) hand-ranked: d_snames, d_pre80movies, d_nbabigs, d_cartoons, d_garage. NEXT: day 10 (5 Jan).
 
 ## Build 246 - day 10 (5 Jan) hand-ranked: d_2010ssongs, d_newsitcoms, d_beachpack, d_actresses, d_asia. NEXT: day 11 (6 Jan).
+
+## Build 247 - day 11 (6 Jan) hand-ranked: d_anames, d_actors, d_70ssongs, d_newdramas, d_kitchen. NEXT: day 12 (7 Jan).
