@@ -910,288 +910,288 @@ Gamboge
 Xanadu
 """, ['Name a color'], MIX)
 simple('tree', """
-Oak
-Maple
-Pine
-Palm
-Birch
-Willow|weeping willow
-Cherry|cherry blossom
 Apple
-Redwood
-Christmas tree|fir|douglas fir|fraser fir
-Cedar
-Peach tree|peach
-Orange tree|orange
-Lemon tree|lemon
-Pear tree|pear
-Fig tree|fig
 Banana tree|banana
-Bradford pear|callery pear
-Elm
-Dogwood
-Magnolia
-Spruce
-Sequoia
-Aspen
-Walnut
-Hickory
-Ash
-Cypress
-Poplar|tulip poplar
-Sycamore
-Beech
-Pecan
-Chestnut
-Eucalyptus
+Oak
+Lemon tree|lemon
+Cherry|cherry blossom
+Willow|weeping willow
+Peach tree|peach
+Pine
+Maple
+Birch
 Olive
-Banyan
-Baobab
-Hemlock
-Juniper
-Mahogany
-Teak
-Ginkgo
-Crape myrtle|crepe myrtle
-Holly
-Redbud
-Locust|black locust
-Cottonwood
-Sassafras
-Joshua tree
-Bonsai
-Mangrove
-Larch
-Yew
-Alder
-Linden
-Sweetgum|sweet gum|gumball tree
-Buckeye|horse chestnut
-Plum
-Mango tree|mango
 Avocado tree|avocado
-Catalpa
-Mimosa|silk tree
-Tree of heaven|ailanthus
-Paulownia|empress tree
-Osage orange|hedge apple
+Magnolia
+Pear tree|pear
 Persimmon
-Pawpaw
+Baobab
+Eucalyptus
+Elm
+Fig tree|fig
+Walnut
+Pecan
+Juniper
+Tree of heaven|ailanthus
+Chestnut
+Sassafras
+Beech
+Poplar|tulip poplar
+Spruce
 Mulberry
-Hawthorn
-Rowan|mountain ash
-Hornbeam|ironwood
-Hackberry
-Boxelder|box elder
-Black gum|tupelo
-Sourwood
-Serviceberry
-Crabapple
-Jacaranda
-Royal poinciana|flamboyant
-Monkey puzzle
-Dragon blood tree|dragon tree
-Kapok|ceiba
-Rubber tree
-Cacao|cocoa tree
-Cork oak|cork
-Acacia
-Mesquite
-Palo verde
-Bristlecone pine|bristlecone
-Arborvitae|thuja
-Leyland cypress
-Sumac
-Witch hazel
-Hazel|hazelnut
-Almond
+Plum
+Redwood
+Mangrove
+Cedar
 Cashew
-Willow oak
-Macadamia
-Brazil nut
-Cedar of Lebanon|lebanon cedar
-Neem
-Sandalwood
-Ebony
-Rosewood
-Balsa
-Whomping Willow
-Truffula tree|truffula
+Locust|black locust
+Banyan
+Aspen
+Cypress
+Bonsai
+Teak
 Coconut|coconut palm
-Balsam fir|balsam
-Noble fir
-Blue spruce|colorado blue spruce
-Norway spruce
-Sitka spruce
-White pine|eastern white pine
-Chestnut Oak
-Ponderosa pine|ponderosa
-Loblolly pine|loblolly
-Longleaf pine
-Lodgepole pine|lodgepole
-Scots pine|scotch pine
-Sugar pine
-Pinyon|piñon|pinyon pine
-Jack pine
-Red pine|norway pine
-Pitch pine
-Slash pine
-Monterey pine
-Stone pine|umbrella pine
-Red cedar|eastern red cedar|western red cedar
-Bald cypress
-Monterey cypress
-Italian cypress
-Red oak
-White oak
-Live oak
-Pin oak
-Bur oak
-Black oak
-Post oak
-Water oak
-English oak
-Sugar maple
-Red maple
-Silver maple
-Japanese maple
-Norway maple
-Bigleaf maple
-Tulip tree|yellow poplar
-Black walnut
-Butternut
-Shagbark hickory|shagbark
-Black cherry
-Honey locust
-American chestnut
-Paper birch|white birch
-River birch
-Yellow birch
-Quaking aspen
-Lombardy poplar
-Pussy willow
-Black willow
-Kentucky coffeetree|coffeetree
-Yoshino Cherry
-Bay laurel|laurel|bay
-Myrtle
-Madrone|madrona
-Manzanita
-Tamarind
-Frangipani|plumeria
-Bodhi Tree|peepal|sacred fig
+Crabapple
+Almond
+Mahogany
+Sumac
+Dogwood
+Brazil nut
+Hickory
+Bradford pear|callery pear
+Macadamia
+Acacia
+Alder
+Holly
+Osage orange|hedge apple
+Christmas tree|fir|douglas fir|fraser fir
+Larch
+Joshua tree
+Catalpa
+Dragon blood tree|dragon tree
+Rowan|mountain ash
+Crape myrtle|crepe myrtle
+Mango tree|mango
+Monkey puzzle
+Neem
+Ginkgo
+Orange tree|orange
+Ebony
+Royal poinciana|flamboyant
+Truffula tree|truffula
+Jacaranda
 Coffee
-Tea tree
-Cinnamon
-Nutmeg
-Clove
-Pistachio
-Apricot
-Nectarine
-Pomegranate
+Paulownia|empress tree
+Yew
+Ash
+Serviceberry
+Sandalwood
+Witch hazel
+Tamarind
 Quince
-Lime
-Grapefruit
-Tangerine|mandarin
-Kumquat
-Loquat
-Guava
-Papaya
-Breadfruit
-Jackfruit
+Nutmeg
+Sycamore
+Boxelder|box elder
+Pomegranate
+Clove
+Cinnamon
+Pistachio
+Arborvitae|thuja
 Durian
-Lychee
+Nectarine
+Guava
+Sweetgum|sweet gum|gumball tree
+Mimosa|silk tree
 Date palm
-Royal palm
-Sabal palm|cabbage palm|palmetto
-Queen palm
-Fan palm|mexican fan palm
-Oil Palm
-Sago palm
-Norfolk Island pine|norfolk pine
-Kauri
-Rimu
-Pōhutukawa|pohutukawa
-Wollemi pine|wollemi
-Blue gum
-Ghost gum
-Jarrah
-Karri
-Bottlebrush
-Paperbark|melaleuca
-She-oak|casuarina|australian pine
-Dawn redwood|metasequoia
+Jackfruit
+Cedar of Lebanon|lebanon cedar
+Mesquite
+Lychee
+Hazel|hazelnut
+Frangipani|plumeria
+Rubber tree
+Rosewood
+Bristlecone pine|bristlecone
+Hornbeam|ironwood
+Black cherry
+Cork oak|cork
+Loquat
+Kumquat
+Breadfruit
+Bay laurel|laurel|bay
+Honey locust
+Apricot
+Scots pine|scotch pine
+Norway spruce
+Papaya
+Grapefruit
+American chestnut
+Bald cypress
+Ponderosa pine|ponderosa
+Black gum|tupelo
+Palm
+Hackberry
+Bodhi Tree|peepal|sacred fig
+Black walnut
+Balsa
+Quaking aspen
+Red cedar|eastern red cedar|western red cedar
+Sitka spruce
+Italian cypress
 Coast redwood
-Hinoki|hinoki cypress
-Sugi|japanese cedar|cryptomeria
+English oak
+Leyland cypress
+Sugar maple
+Stone pine|umbrella pine
+Redbud
+Ashoka
+Tangerine|mandarin
+Japanese maple
+Longleaf pine
+Balsam fir|balsam
+Myrtle
+Red maple
+Lodgepole pine|lodgepole
+Sequoia
+Loblolly pine|loblolly
+Blue spruce|colorado blue spruce
+Bur oak
+Live oak
+Hemlock
+Carob
+Norway maple
+Tulip tree|yellow poplar
+Silver maple
+Cottonwood
+Pawpaw
+Kentucky coffeetree|coffeetree
+Wollemi pine|wollemi
+Norfolk Island pine|norfolk pine
+Whomping Willow
+Sourwood
+Hawthorn
+Blackthorn
+Pussy willow
+Monterey cypress
+Monterey pine
+Pin oak
+Buckeye|horse chestnut
+White pine|eastern white pine
+Linden
+Strawberry Tree|arbutus
+Sabal palm|cabbage palm|palmetto
+Willow oak
+Pinyon|piñon|pinyon pine
+Pitch pine
+Red pine|norway pine
+Red oak
+Cacao|cocoa tree
+Dawn redwood|metasequoia
+Manzanita
+White oak
+Jack pine
+Sugar pine
+Paper birch|white birch
+Madrone|madrona
+Lombardy poplar
+Plane tree|london plane
+Chestnut Oak
+Slash pine
+Kapok|ceiba
 Deodar|deodar cedar
-Atlas cedar
-Incense cedar
-Alaska Cedar|yellow cedar
-White fir
-Grand fir
-Silver fir
-Red Fir
-Western hemlock
+Palo verde
+Pōhutukawa|pohutukawa
+Sugi|japanese cedar|cryptomeria
+Shagbark hickory|shagbark
+Post oak
+Paperbark|melaleuca
+Blue gum
+River birch
+Noble fir
+Lime
+Tea tree
+Bigleaf maple
+Copper beech
+Water oak
+Bottlebrush
+Yellow birch
+Hinoki|hinoki cypress
+Silver birch
+Ylang-ylang|ylang ylang
+Monkeypod|rain tree
+Yoshino Cherry
+Black willow
 Eastern hemlock
-Black spruce
+Sweet Chestnut
 White spruce
-Red spruce
-Engelmann spruce
-Whitebark pine
-Limber pine
-Shortleaf pine
-Virginia pine
-Sand Pine
-Aleppo pine
+Royal palm
+Kauri
+Atlas cedar
+Queen palm
+Kukui|candlenut
 Black pine|japanese black pine|austrian pine
-Mugo pine|mugo
-Korean Pine
-Tōtara|totara
-Bottle tree|boab
-Quiver tree
+Western hemlock
+Black oak
+Koa
+Oil Palm
 Marula
-Mopane
+Black spruce
+Aleppo pine
+Butternut
+Wych elm
+Chinar
+Argan
+Alaska Cedar|yellow cedar
 Sausage tree
 Fever tree
-Umbrella thorn|umbrella acacia
-Shea|shea tree
-Argan
-Carob
-Strawberry Tree|arbutus
-Plane tree|london plane
-Elder|elderberry
-Blackthorn
-Whitebeam
-Wych elm
-Field maple
-Sweet Chestnut
-Copper beech
-Silver birch
-Goat Willow
-White Willow
-Monkeypod|rain tree
-Koa
-Kukui|candlenut
-Ohia|ʻōhiʻa lehua|ohia lehua
-Hala|pandanus|screw pine
-Milo
-Ylang-ylang|ylang ylang
-Ashoka
-Sal
-Chinar
+Silver fir
 Golden rain tree|goldenrain tree
-Zelkova
-Katsura
-Franklinia
-Fringe Tree
-Smoke tree|smokebush
-Yellowwood
-Pagoda tree|japanese pagoda tree
-Chinese elm|lacebark elm
-Siberian elm
+Jarrah
 American elm
+Rimu
+Sago palm
+White fir
+White Willow
+Pagoda tree|japanese pagoda tree
+Mugo pine|mugo
+Chinese elm|lacebark elm
+Field maple
+Franklinia
+Karri
+Umbrella thorn|umbrella acacia
+Red spruce
 Slippery elm
+She-oak|casuarina|australian pine
+Engelmann spruce
+Goat Willow
+Whitebark pine
+Grand fir
+Fan palm|mexican fan palm
+Ghost gum
+Ohia|ʻōhiʻa lehua|ohia lehua
+Mopane
+Limber pine
+Whitebeam
+Incense cedar
+Shortleaf pine
+Siberian elm
+Tōtara|totara
+Red Fir
+Katsura
+Virginia pine
+Korean Pine
+Quiver tree
+Zelkova
+Sand Pine
+Milo
+Bottle tree|boab
+Shea|shea tree
+Elder|elderberry
+Yellowwood
+Hala|pandanus|screw pine
+Smoke tree|smokebush
+Sal
+Fringe Tree
 """, ['Name a kind of tree'], MIX)
 simple('insect', """
 Mosquito

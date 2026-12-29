@@ -2698,300 +2698,300 @@ Breaking|breakdancing
 """, ['Name a sport that has been in the Summer Olympics since 2016'], SP)
 simple('flower', """
 Rose
-Tulip
-Daisy
-Sunflower
 Lily
-Orchid
-Daffodil
-Carnation
-Lavender
-Dandelion
-Poppy
-Violet
-Iris
-Hydrangea
-Peony
-Marigold
-Lilac
+Sunflower
 Hibiscus
+Poppy
+Daffodil
+Orchid
 Chrysanthemum|mum|mums
-Jasmine
-Petunia
-Pansy
-Azalea
-Magnolia
-Wildflowers|wildflower
-Clover
-Tiger lily
-Calla lily
-Daylily|day lily
-Water lily
-Gerbera daisy|gerbera
-Crape myrtle|crepe myrtle
-Impatiens
-Goldenrod
-Queen Anne's lace|queen annes lace
-Forsythia
-Cosmos
-Phlox
-Geranium
+Peony
+Tulip
+Hydrangea
+Dandelion
 Lotus
-Gardenia
-Begonia
-Zinnia
-Snapdragon
-Buttercup
-Bluebell
-Hyacinth
-Morning glory
-Honeysuckle
-Bluebonnet
-Baby's breath|babys breath
-Black-eyed Susan|black eyed susan
-Forget-me-not|forget me not
-Foxglove
-Gladiolus
-Dahlia
-Camellia
+Lavender
+Jasmine
+Magnolia
+Iris
+Carnation
 Rhododendron
-Wisteria
-Poinsettia
-Amaryllis
-Crocus
-Primrose
-Aster
-Freesia
-Ranunculus
-Anemone
-Delphinium
-Sweet pea
-Lupine
-Bird of paradise
-Plumeria
-Dogwood
-Cherry blossom
-Lily of the valley
-Coneflower|echinacea
-Hollyhock
-Nasturtium
+Morning glory
+Clover
 Bougainvillea
-Bleeding heart
-Columbine
-Larkspur
-Yarrow
-Thistle
-Heather
-Edelweiss
-Protea
-Jonquil
+Wisteria
+Azalea
+Zinnia
+Lily of the valley
+Dahlia
+Foxglove
+Forget-me-not|forget me not
+Cherry blossom
+Begonia
+Plumeria
+Honeysuckle
 Narcissus
-Stargazer lily|stargazer
-Lisianthus
-Alstroemeria|peruvian lily
-Sweet William
-Dianthus
-Verbena
-Lantana
+Camellia
+Buttercup
+Bird of paradise
+Edelweiss
+Yarrow
+Anemone
+Lilac
+Geranium
 Salvia
-Bee balm
+Gladiolus
+Aster
+Snapdragon
+Crape myrtle|crepe myrtle
+Gardenia
+Hyacinth
+Ranunculus
 Milkweed
-Coreopsis
-Shasta daisy
-Trillium
-Lady's slipper|lady slipper|ladys slipper
-Virginia bluebells
-Mountain laurel
-Clematis
-Passionflower|passion flower
-Moonflower
-Cockscomb|celosia
-Canna lily|canna
-Hellebore|lenten rose
-Snowdrop
-Apple blossom
-Orange blossom
-Stock
-Easter lily
-Tuberose
+Thistle
+Amaryllis
+Petunia
+Cosmos
+Pansy
+Forsythia
+Poinsettia
 Oleander
-Lobelia
-Alyssum
-Portulaca|moss rose
-Allium
-Agapanthus|lily of the nile
-African violet
-Christmas cactus
-Peace lily
-Anthurium
-Heliconia
-Bromeliad
-Vinca|periwinkle
-Hosta
-Trumpet vine
-Calendula
-Gentian
-Fuchsia
-Bachelor's button|cornflower|bachelor button
-Gaillardia|blanket flower
-Oxeye daisy
-African daisy|osteospermum
-English daisy
-Corpse flower
-Scabiosa
-Heliotrope
-Ageratum
+Daylily|day lily
+Passionflower|passion flower
 Amaranth|love-lies-bleeding
-Four o'clock|four o'clocks
-Evening primrose
-Night-blooming cereus|queen of the night
-Stephanotis
-Ylang-ylang|ylang ylang
-Mandevilla
-Ixora
-Bottlebrush
-Banksia
-Waratah
-Kangaroo paw
-Wattle|golden wattle
-Jacaranda
-Rose of Sharon
-Mock orange
-Spirea
-Weigela
-Viburnum|snowball bush
-Butterfly bush|buddleia
-Tree Peony
-Cyclamen
-Kalanchoe
-Gloxinia
-Phalaenopsis|moth orchid
-Cattleya
-Dendrobium
-Cymbidium
-Vanda
-Oncidium
-Jack-in-the-pulpit|jack in the pulpit
-Bloodroot
-Mayapple
-Dutchman's breeches
-Spring beauty
-Trout lily
-Wood anemone
-Hepatica
-Indian paintbrush|paintbrush
-California poppy
-Mariposa lily
-Fireweed
+Dogwood
+Baby's breath|babys breath
+Impatiens
+Gerbera daisy|gerbera
+Verbena
+Delphinium
+Crocus
+Phlox
+Canna lily|canna
+Allium
+Peace lily
+Sweet pea
+Goldenrod
+Alstroemeria|peruvian lily
+Lantana
+Marigold
+Daisy
+Hellebore|lenten rose
+Hollyhock
+Gentian
+Anthurium
 Monkshood|aconite|wolfsbane
-Cardinal flower
-Joe-Pye weed|joe pye weed
-Ironweed
-Blazing star|liatris|gayfeather
-Butterfly weed
-Wild rose|dog rose|rugosa
-Tea rose|hybrid tea
-Cabbage Rose
-Climbing Rose
-Cape Jasmine
-Star jasmine|confederate jasmine
-Sweet olive|osmanthus
-Daphne
-Nicotiana|flowering tobacco
-Angel's trumpet|brugmansia|datura
-Astilbe
-Coral bells|heuchera
-Sedum|stonecrop
-Ice Plant
-Red hot poker|torch lily|kniphofia
-Grape hyacinth|muscari
-Scilla|squill
-Fritillaria|crown imperial|checkered lily
-Winter Aconite
-Colchicum|autumn crocus
-Paperwhite|paperwhites
-Ixia
-Crocosmia|montbretia
-Nerine
-Spider lily|lycoris|surprise lily|naked ladies
-Rain lily
-Clivia
-Oxalis|shamrock
-Statice
-Strawflower
-Globe amaranth|gomphrena
-Bells of Ireland
-Love-in-a-mist|nigella
-Sweet rocket|dame's rocket
-Wallflower
-Candytuft
-Rock cress|aubrieta
-Creeping phlox|moss phlox
-Sea thrift|armeria
-Russian Sage
-Catmint|nepeta
-Speedwell|veronica
-Balloon flower|platycodon
-Bellflower|campanula|canterbury bells
-Harebell
-Torenia|wishbone flower
-Nemesia
-Diascia
-Calibrachoa|million bells
-Bacopa
-Scaevola|fan flower
-Gazania
-Felicia|blue daisy
-Marguerite|marguerite daisy
-Feverfew
+Stock
+Wildflowers|wildflower
+Freesia
+Bachelor's button|cornflower|bachelor button
+English daisy
+Kalanchoe
+Fuchsia
+Lisianthus
+Bromeliad
+Dianthus
+Bluebonnet
+Christmas cactus
+Jacaranda
+Calendula
+Sweet William
+Bee balm
+Agapanthus|lily of the nile
+Tuberose
+Clematis
+Protea
+Snowdrop
+Coreopsis
+Vinca|periwinkle
+Mandevilla
+Portulaca|moss rose
+Hosta
+Bleeding heart
+Violet
+Rose of Sharon
+Stargazer lily|stargazer
+Queen Anne's lace|queen annes lace
+Mountain laurel
+Ylang-ylang|ylang ylang
+Fireweed
+Trillium
+Viburnum|snowball bush
+Lobelia
+Phalaenopsis|moth orchid
+Cyclamen
+Cockscomb|celosia
+Oxeye daisy
+Night-blooming cereus|queen of the night
+Lady's slipper|lady slipper|ladys slipper
 Chamomile
-Tansy
-Borage
-Lungwort|pulmonaria
-Siberian Iris
-Bearded iris
-Japanese iris
-Dutch iris
-Louisiana iris
-Flag|blue flag|yellow flag
-Sego lily
-Glacier lily
-Bitterroot
-Pasqueflower|pasque flower
-Prairie smoke
-Shooting star
-Camas
-Flame azalea
-Trailing Arbutus|mayflower
-Yucca|yucca flower
-Saguaro blossom|saguaro cactus blossom
-Ocotillo
-Desert marigold
-Cactus Flower
-Pua Aloalo|yellow hibiscus
-Lehua|ohia lehua
-Pikake
-Naupaka
-Ilima
-Tiare|tahitian gardenia
-Kowhai
-Pohutukawa
-Sturt's desert pea
-Flannel flower
-Cooktown orchid
-King protea
-Strelitzia
-Flame lily|gloriosa
+Gaillardia|blanket flower
+Heliconia
+Butterfly bush|buddleia
+Tiger lily
+Jonquil
+Water lily
+California poppy
+Evening primrose
 Sacred Lotus
-Rafflesia|titan arum
-Alpine Rose
-Red Poppy|flanders poppy|corn poppy
+Calla lily
+Nicotiana|flowering tobacco
+Saguaro blossom|saguaro cactus blossom
+Bottlebrush
+Ixora
+Bearded iris
+African violet
+Heather
 Opium poppy
-Iceland poppy
-Oriental poppy
+Butterfly weed
+Nasturtium
+Borage
+Easter lily
+Spirea
+Orange blossom
+Yucca|yucca flower
+Jack-in-the-pulpit|jack in the pulpit
+Banksia
+African daisy|osteospermum
+Shasta daisy
+Flag|blue flag|yellow flag
+Primrose
+Sweet olive|osmanthus
+Cardinal flower
+Alyssum
+Columbine
+Star jasmine|confederate jasmine
+Lupine
+Rafflesia|titan arum
+Shooting star
+Gloxinia
+Bluebell
+Black-eyed Susan|black eyed susan
+Oxalis|shamrock
+Scabiosa
+Cape Jasmine
+Sedum|stonecrop
+Balloon flower|platycodon
+Cattleya
+Waratah
+Bloodroot
+Pikake
+Tea rose|hybrid tea
+Weigela
+Climbing Rose
+Four o'clock|four o'clocks
+Tansy
+Dendrobium
+Love-in-a-mist|nigella
+Coneflower|echinacea
+Strelitzia
+Globe amaranth|gomphrena
+Larkspur
+Bellflower|campanula|canterbury bells
+Crocosmia|montbretia
+Spider lily|lycoris|surprise lily|naked ladies
+Cymbidium
+Virginia bluebells
+Indian paintbrush|paintbrush
+Moonflower
+Daphne
+Trumpet vine
+Blazing star|liatris|gayfeather
+Ageratum
+Mock orange
+Coral bells|heuchera
+Russian Sage
+Red hot poker|torch lily|kniphofia
+Heliotrope
+Red Poppy|flanders poppy|corn poppy
+Strawflower
+Vanda
+Statice
+Speedwell|veronica
+Stephanotis
+Astilbe
+Joe-Pye weed|joe pye weed
+Wood anemone
+Oncidium
+Apple blossom
+Clivia
+Pohutukawa
+Harebell
+Rain lily
+Corpse flower
+Fritillaria|crown imperial|checkered lily
+Grape hyacinth|muscari
+Feverfew
+Gazania
+Cabbage Rose
+Kangaroo paw
+Wallflower
+Nerine
+Hepatica
+Wattle|golden wattle
+Sweet rocket|dame's rocket
+Mariposa lily
+Tree Peony
+Mayapple
+Ironweed
+Colchicum|autumn crocus
+Sea thrift|armeria
+Marguerite|marguerite daisy
+Scilla|squill
+Calibrachoa|million bells
+Flame lily|gloriosa
+Trout lily
+Camas
+Ocotillo
+Bells of Ireland
+Dutchman's breeches
+Bacopa
+King protea
+Pasqueflower|pasque flower
+Lungwort|pulmonaria
+Candytuft
+Creeping phlox|moss phlox
+Spring beauty
+Ixia
+Paperwhite|paperwhites
+Pua Aloalo|yellow hibiscus
+Trailing Arbutus|mayflower
+Scaevola|fan flower
+Angel's trumpet|brugmansia|datura
+Prairie smoke
+Nemesia
+Wild rose|dog rose|rugosa
+Sego lily
+Rock cress|aubrieta
+Ice Plant
+Bitterroot
+Siberian Iris
+Torenia|wishbone flower
+Winter Aconite
+Tiare|tahitian gardenia
+Sturt's desert pea
+Kowhai
+Catmint|nepeta
+Naupaka
 Himalayan blue poppy|blue poppy
-Welsh poppy
+Lehua|ohia lehua
+Diascia
+Japanese iris
+Oriental poppy
+Felicia|blue daisy
+Flannel flower
+Ilima
+Iceland poppy
+Cooktown orchid
+Dutch iris
 Matilija poppy
+Flame azalea
+Louisiana iris
+Glacier lily
+Alpine Rose
+Desert marigold
+Welsh poppy
+Cactus Flower
 """, ['Name a flower'], MIX)
 
 # ── New Closest families ──

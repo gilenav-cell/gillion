@@ -241,137 +241,137 @@ Top Gun
 """)
 
 _rare_turn('Name a famous person or character named John, Jon, Johnny or Jonathan', POP, 'famousjohn', """
-John Lennon|lennon
 John F. Kennedy|jfk|john kennedy|kennedy
+John Lennon|lennon
 Johnny Depp|depp
-John Wayne
-Johnny Cash|cash
-John Cena|cena
-Elton John
 John Travolta|travolta
-Jon Snow
-John Legend
-John Wick
-Jon Bon Jovi|bon jovi
-Jon Stewart|john stewart
-John Adams
-John Mayer
+Johnny Cash|cash
+Elton John
+John Cena|cena
+John Wayne
 John Krasinski|krasinski
-John Mulaney|mulaney
-John Oliver
-John Candy
-John Goodman|goodman
-John Stamos|stamos
-Johnny Carson
-John Madden|madden
-John Elway|elway
 Jon Hamm|hamm
-John Hancock
-Johnny Knoxville
-Johnny Bravo
+John Mulaney|mulaney
+John Adams
+John Goodman|goodman
+John Candy
+Jon Stewart|john stewart
+John Stamos|stamos
 John McCain
-John Kerry
+Jon Bon Jovi|bon jovi
 Pope John Paul II|john paul ii|john paul
-John the Baptist
-John Glenn
+John Wick
 John D. Rockefeller|rockefeller
-John Williams
-John Denver
+Johnny Carson
 John Cusack
-John Malkovich
-John C. Reilly|john c reilly
-John Lithgow
-John Cleese
-John Belushi|belushi
-John Hughes
-John Grisham
-John Steinbeck|steinbeck
-John Quincy Adams
-John Tyler
-John Wilkes Booth
-John McEnroe|mcenroe
-Johnny Manziel
-Johnny Unitas|unitas
-John Stockton|stockton
-John Wall
+John Denver
+John Mayer
 Jon Jones
-Jon Gruden|gruden
-John Harbaugh|harbaugh
-John Calipari|calipari
-John Wooden|wooden
-Johnny Bench
-John Smoltz
-Jon Lester
-Jon Rahm
-John Daly
-John Force
-Little John
-John Henry
-John Doe
-John Smith
-Long John Silver
-Johnny Appleseed
-Johnny Tremain
-Johnny Cage
-Johnny Storm|human torch
-John Connor
-John McClane
-John Rambo|rambo
-Jon Arbuckle
-John Watson|dr watson
-John Hammond
-John Locke
-John Dutton
-John Coffey
-John Hopkins|johns hopkins
-John Deere
-John Muir
-John Brown
-John Jay
-John Marshall
-John Roberts
-John Boehner
-John Edwards
-John Kasich
-John Fetterman
+John Malkovich
+John Williams
+Johnny Knoxville
+John Belushi|belushi
+John Cleese
+John Lithgow
+John Kerry
+John Legend
+John Steinbeck|steinbeck
+John Hughes
+John Oliver
 Jon Ossoff
-Jon Voight
+John Madden|madden
+John Quincy Adams
+John the Baptist
+John C. Reilly|john c reilly
 Jon Favreau|favreau
-Jon Heder
-Jon Cryer
-Jon Lovitz
+John Wilkes Booth
+John Fetterman
+John McEnroe|mcenroe
+Jon Snow
+John Elway|elway
+Jon Voight
+John Tyler
+John Grisham
+Johnny Manziel
+Jonathan Majors
+John Glenn
+John Hancock
+John Brown
 John Leguizamo
 John Turturro
-John Cho
-John Boyega
-John David Washington
-Jonathan Taylor Thomas|jtt
-Jonathan Majors
-Jonathan Bailey
-Jonathan Groff
-Jonathan Van Ness
-Johnny Galecki
-Johnny Weir
-Johnny Mathis
-Johnny Rotten
-John Fogerty
-John Mellencamp|mellencamp
-John Bonham
-John Paul Jones
-John Coltrane|coltrane
-John Prine
-John Tesh
-John Cougar
+John Rambo|rambo
 Olivia Newton-John|olivia newton john
-John Green
-John Milton
-John Keats
-John Updike
-John le Carre|john le carré
-Jon Krakauer
-John Nash
-John Dillinger|dillinger
+John Harbaugh|harbaugh
+Johnny Bravo
+John Stockton|stockton
+Jon Gruden|gruden
+Jonathan Bailey
+John Daly
+John Locke
+Johnny Galecki
+John Bonham
+Jonathan Groff
+John Doe
+John Roberts
+John David Washington
+Johnny Unitas|unitas
+John Wall
+John Henry
+John Fogerty
+Jon Cryer
 John Gotti|gotti
+Johnny Appleseed
+Jon Rahm
+John Smith
+John Mellencamp|mellencamp
+Johnny Rotten
+John Smoltz
+Johnny Cage
+Jon Lovitz
+Jon Heder
+Jonathan Taylor Thomas|jtt
+Johnny Storm|human torch
+John Calipari|calipari
+John Cougar
+Johnny Bench
+John Dillinger|dillinger
+Long John Silver
+John Edwards
+John Wooden|wooden
+John Paul Jones
+John Nash
+John Cho
+Jon Lester
+John Muir
+John Deere
+Little John
+John Coltrane|coltrane
+John Force
+John Boyega
+John Jay
+John Connor
+John Prine
+John Watson|dr watson
+John le Carre|john le carré
+John Marshall
+Johnny Mathis
+John Green
+Johnny Tremain
+John McClane
+John Hopkins|johns hopkins
+John Hammond
+John Boehner
+Jon Arbuckle
+John Kasich
+John Dutton
+John Keats
+John Coffey
+John Milton
+Jon Krakauer
+Johnny Weir
+John Tesh
+Jonathan Van Ness
+John Updike
 """, """
 Joe Biden|joe
 Jack Black|jack

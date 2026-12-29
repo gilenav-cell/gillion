@@ -3149,111 +3149,111 @@ simple('chris', """
 Chris Pratt
 Chris Hemsworth
 Chris Evans
-Chris Rock
-Chris Brown
-Chris Pine
-Christopher Columbus|columbus
-Chris Farley
-Chris Paul|cp3
-Chris Martin
-Chris Stapleton
 Christopher Nolan|chris nolan|nolan
-Christopher Walken|walken|chris walken
-Chris Christie
-Chris Tucker
-Christopher Robin
-Christopher Reeve|chris reeve|reeve
-Chris Cuomo
-Chris Harrison
-Chris Bosh
-Christopher Lloyd|chris lloyd
+Christopher Columbus|columbus
+Chris Brown
 Chris Hansen
-Chris Griffin
-Chris Traeger
-Chris Kattan
-Chris Meloni|christopher meloni|meloni
-Chris O'Donnell|chris odonnell
-Chris Noth
-Chris Berman
-Chris Webber
+Christopher Walken|walken|chris walken
+Chris Pine
+Chris Rock
+Chris Martin
+Chris Farley
+Christopher Reeve|chris reeve|reeve
+Chris Paul|cp3
 Chris Cornell
-Chris Daughtry|daughtry
-Chris Kirkpatrick
-Cris Collinsworth|chris collinsworth
+Christopher Lloyd|chris lloyd
+Chris Tucker
+Chris Stapleton
 Chris Kyle
-Chris Young
-Chris Lane
-Chris Jericho
-Chris Evert
-Chris Wallace
-Chris Matthews
-Chris Hayes
-Chris Sale
-Criss Angel|chris angel
-Christopher Plummer|chris plummer
+Chris O'Donnell|chris odonnell
 Christopher Lee|chris lee
-Christopher Moltisanti|chris moltisanti
-Christopher Mintz-Plasse|mclovin|christopher mintz plasse
+Chris Meloni|christopher meloni|meloni
 Notorious B.I.G. (Christopher Wallace)|christopher wallace|biggie|notorious big
-Chris Parnell
-Chris Hardwick
-Chris Redd
-Chris Messina
-Chris Cooper
-Chris Klein
-Chris Colfer
+Christopher Plummer|chris plummer
+Chris Kattan
+Chris Noth
+Chris Bosh
+Chris Christie
+Chris Jericho
+Chris Berman
+Christopher Mintz-Plasse|mclovin|christopher mintz plasse
+Chris Cuomo
+Christopher Robin
 Chris Elliott
-Chris Isaak
-Chris Tomlin
-Chris Janson
-Chris LeDoux|ledoux
-Chris Robinson
-Chris Carrabba
-Christopher Cross
-Christopher McDonald
 Christopher Guest
-Chris Gardner
+Chris Sale
+Chris Evert
+Chris Webber
+Chris Kirkpatrick
+Chris Cooper
+Christopher McDonald
+Christopher Cross
+Chris Isaak
+Chris Daughtry|daughtry
+Chris Parnell
+Chris Messina
 Chris McCandless
-Chris Hadfield
-Chris Long
-Chris Cooley
+Cris Collinsworth|chris collinsworth
+Christopher Moltisanti|chris moltisanti
+Chris Klein
+Chris Robinson
+Chris Gardner
+Chris Hardwick
+Chris Hayes
+Criss Angel|chris angel
+Chris Colfer
+Chris Harrison
+Chris Wallace
+Chris Griffin
 Chris Johnson
-Chris Carter|cris carter
-Chris Godwin
-Chris Olave
-Chris Jones
-Chris Simms
-Chris Mullin
-Chris Andersen|birdman
-Chris Pronger
-Chris Chelios
-Chris Kreider
-Chris Davis
-Chris Carpenter
-Chris Archer
-Chris Taylor
-Chris Weidman
-Chris Froome
-Chris Kirk
-Chris Spielman
-Chris Weinke
-Chris Leak
-Chris Fowler
-Chris Russo|mad dog
-Chris Broussard
-Chris Soules
-Chris Sarandon
-Chris Redfield
-Chris Coons
-Chris Murphy
-Chris Sununu
-Chris Dodd
-Chris Van Hollen
 Christopher Hitchens
-Christopher Marlowe
-Christopher Wren
-Christopher Newport
+Chris Sarandon
+Chris Young
+Chris Matthews
+Chris Traeger
+Chris Tomlin
+Chris Long
+Chris Redd
+Chris Van Hollen
+Chris LeDoux|ledoux
+Chris Lane
+Chris Olave
+Chris Mullin
+Chris Weidman
+Chris Carrabba
+Chris Murphy
+Chris Hadfield
+Chris Carter|cris carter
+Chris Chelios
+Chris Janson
 Saint Christopher|st christopher
+Chris Andersen|birdman
+Chris Jones
+Christopher Marlowe
+Chris Godwin
+Chris Sununu
+Chris Simms
+Chris Coons
+Chris Froome
+Chris Pronger
+Chris Redfield
+Chris Davis
+Chris Kreider
+Chris Cooley
+Chris Dodd
+Chris Weinke
+Christopher Wren
+Chris Taylor
+Chris Carpenter
+Chris Spielman
+Chris Broussard
+Chris Fowler
+Chris Kirk
+Chris Archer
+Chris Russo|mad dog
+Chris Leak
+Chris Soules
+Christopher Newport
 """, ['Name a famous person or character named Chris or Christopher'], POP)
 simple('kardashian', """
 Kim Kardashian|kim

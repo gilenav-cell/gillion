@@ -1491,3 +1491,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Places/landmarks done (blend): italy(--hints city --maxname) natpark(--affix "National Park") worldlandmark(--hints zzznone) museum(--hints museum --maxname) castle(--hints castle,palace --maxname --affix Castle,Palace) bridge(--hints bridge,dam,tunnel,canal --maxname --affix Bridge) stadium(--hints stadium,arena --maxname), each with page fixes.
 - `--fix "X=ZZZNONE"` leaves an answer unresolved (keeps hand slot): used for fictional castles (Peach's, Bowser's, Hyrule, Elsa's, Beast's, Red Keep, Cair Paravel, Sultan's, Prince Eric's).
 - NEXT: karaoke onehit netflix rockband(--hints band,group) franchise broadway videogame boardgame podcast; maybe flower/tree, florida/california/texas/vacity, famousjohn, chris, bibleperson. Then day-3 lists after 05:00 UTC 30 Dec, Closest verification, zero-score review.
+
+## Build 287 shipped (29 Dec ~12:55pm ET)
+- Done (blend): rockband(--hints band,group; NOT --maxname, it picks United_States for America) broadway(--hints musical,play) videogame(--hints "video game,series").
+- Tried and restored with unrank (too many wrong pages; need a careful hand-fix pass or stay hand-ranked): podcast (147 unresolved, rest are host pages), boardgame, netflix (films+series mixed, common-word titles), franchise (first-film vs franchise pages inconsistent; James Bond/Blade Runner matched junk pages).
+- NEXT: karaoke onehit (song lists; --share), flower/tree, florida/california/texas/vacity (--usplace?), famousjohn, chris, bibleperson. Then day-3 lists after 05:00 UTC 30 Dec, Closest verification, zero-score review.
