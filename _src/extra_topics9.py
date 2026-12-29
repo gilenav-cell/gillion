@@ -119,6 +119,17 @@ Atari Lynx|lynx;1989
 TurboGrafx-16|turbografx|turbografx 16;1989
 3DO;1993
 Magnavox Odyssey|odyssey;1972
+Neo Geo;1991
+Sega CD;1992
+Sega 32X|32x;1994
+Sega Nomad|nomad;1995
+Game Boy Pocket;1996
+Game.com|game com;1997
+Neo Geo Pocket Color|neo geo pocket;1999
+N-Gage|nokia n-gage|ngage;2003
+Nintendo DSi|dsi;2009
+PlayStation 4 Pro|ps4 pro;2016
+Switch Lite|nintendo switch lite;2019
 ColecoVision|coleco;1982
 Intellivision;1980
 Atari 5200;1982

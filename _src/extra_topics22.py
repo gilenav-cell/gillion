@@ -303,6 +303,24 @@ Queen Liliuokalani of Hawaii|liliuokalani;2
 Kublai Khan;34
 Emperor Kangxi|kangxi;61
 Sobhuza II of Swaziland|sobhuza ii|sobhuza;82
+Henry VII;24
+Ho Chi Minh;24
+Tito (as president of Yugoslavia)|tito|josip broz tito;27
+Tiberius;23
+Hadrian;21
+Ferdinand Marcos|marcos;21
+Edward IV;21
+Marcus Aurelius;19
+Trajan;19
+Leonid Brezhnev|brezhnev;18
+Napoleon III;18
+Augusto Pinochet|pinochet;17
+Constantine the Great|constantine;31
+Louis XIII;33
+Edward I (Longshanks)|edward i|longshanks;35
+Henry II;35
+Akbar the Great|akbar;49
+Queen Wilhelmina of the Netherlands|wilhelmina;58
 Haile Selassie|selassie;44
 Shah of Iran (Mohammad Reza Pahlavi)|shah of iran|the shah;37
 King Hussein of Jordan|king hussein;46
