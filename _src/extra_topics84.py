@@ -7361,395 +7361,395 @@ Red panda
 
 # ---- Day 8 ----
 _rare_turn('Name a hit song from the 2000s (2000 through 2009, the song title)', 'Music', 'd_2000ssongs', """
-Hey Ya!|hey ya
-Crazy in Love
-Yeah!|yeah
-In da Club|in the club
-Lose Yourself
 Mr. Brightside|mr brightside
-Since U Been Gone|since you been gone|since youve been gone
-Toxic
-Bye Bye Bye
-Umbrella
-Single Ladies|single ladies put a ring on it
-I Gotta Feeling|i got a feeling
-Poker Face
-Oops!... I Did It Again|oops i did it again
-Complicated
-Hot in Herre|hot in here
-Hollaback Girl
-Gold Digger
-SexyBack|sexy back
-Bad Romance
-Just Dance
-Irreplaceable
-Halo
-Beautiful
-Viva la Vida
-Clocks
-Yellow
-Seven Nation Army
-Boulevard of Broken Dreams
-American Idiot
-In the End
-Numb
-Bring Me to Life
-How You Remind Me
-Drop It Like It's Hot|drop it like its hot
-Get Low
-Low
-Stronger
-Jesus Walks
-Cry Me a River
-Rock Your Body
-It's Gonna Be Me|its gonna be me
-Dirrty|dirty
-Fighter
-Get the Party Started
-So What
-Sk8er Boi|skater boy|sk8er boy
-Girlfriend
-Because of You
-Behind These Hazel Eyes
-Breakaway
-Before He Cheats
-Jesus, Take the Wheel|jesus take the wheel
-Love Story
-You Belong with Me
-Teardrops on My Guitar
-Party in the U.S.A.|party in the usa
-The Climb|climb
-Fix You
-The Scientist|scientist
-Wake Me Up When September Ends
-Crawling
-Kryptonite
-Hanging by a Moment
-Drops of Jupiter
-Hey There Delilah
-Chasing Cars
-How to Save a Life
-You're Beautiful|youre beautiful
-Bad Day
-Unwritten
-Bubbly
-I'm Yours|im yours
-Apologize
-Bleeding Love
-No One
-Fallin'|fallin|falling
-If I Ain't Got You|if i aint got you
-We Belong Together
-Dilemma
-Hips Don't Lie|hips dont lie
-Whenever, Wherever|whenever wherever
-Promiscuous
-Maneater
-I'm Like a Bird|im like a bird
-Crazy
-Hey, Soul Sister|hey soul sister
-Use Somebody
-Sex on Fire
-Fireflies
-Tik Tok|tiktok
-Boom Boom Pow
-Where Is the Love?|where is the love
-Let's Get It Started|lets get it started
-My Humps
-Pump It
-Lean Back
-Ms. Jackson|ms jackson
-The Way You Move|way you move
-So Fresh, So Clean|so fresh so clean
-Stan
-The Real Slim Shady|real slim shady
-Without Me
-Mockingbird
-Candy Shop
-P.I.M.P.|pimp
-21 Questions
-Lollipop
-A Milli
-Live Your Life
-Whatever You Like
-Crank That (Soulja Boy)|crank that|soulja boy
-Buy U a Drink|buy you a drink
-Bartender
-Temperature
-Get Busy
-Gasolina
-Hot n Cold|hot and cold
-I Kissed a Girl
-Big Girls Don't Cry|big girls dont cry
-Empire State of Mind
-99 Problems
-Be Without You
-Touch My Body
-Confessions Part II|confessions
-Ignition (Remix)|ignition
-Beautiful Day
-Feel Good Inc.|feel good inc
-Take Me Out
-Somebody Told Me
-Paper Planes
-Kids
-Photograph
-Rockstar
-It's My Life|its my life
-Chicken Fried
-Need You Now
-Our Song
-Life Is a Highway
-Paparazzi
-No Air
-A Thousand Miles|thousand miles
-My Immortal
-In Too Deep
-Fat Lip
-I Miss You
-Holiday
-Your Body Is a Wonderland
-Pocketful of Sunshine
-Love Song
-Mercy
-Rehab
-Valerie
-American Boy
-See You Again
-Burnin' Up|burnin up
-She Will Be Loved
-This Love
-Take a Bow
-Laffy Taffy
-Ridin'|ridin|ridin dirty
-Goodies
-1, 2 Step|1 2 step
-Milkshake
-Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
-Tim McGraw
-Miss Independent
-My Life Would Suck Without You
-Day 'n' Nite|day n nite
-Best I Ever Had
-Blame It
-Back to Black
-The Pretender|pretender
-Best of You
-Californication
-By the Way
-Can't Stop|cant stop
-Pieces of Me
-Everytime We Touch
-One More Time
-Harder, Better, Faster, Stronger|harder better faster stronger
-Cha Cha Slide
-Cupid Shuffle
-Pon de Replay
-SOS
-Disturbia
-Don't Stop the Music|dont stop the music
-Burn
-U Got It Bad|you got it bad
-My Boo
-Let Me Love You
-So Sick
-Lose Control
-Work It
-Get Ur Freak On|get your freak on
-Family Affair
-No More Drama
-Survivor
-Bootylicious
-Independent Women
-Try Again
-Rock the Boat
-Foolish
-Always on Time
-I'm Real|im real
-Jenny from the Block
-Get Right
-Lady Marmalade
-Just Like a Pill
-Beautiful Girls
-The Sweet Escape|sweet escape
-Say It Right
-My Love
-What Goes Around... Comes Around|what goes around comes around
-Through the Wire
-Heartless
-Love Lockdown
-Can't Get You Out of My Head|cant get you out of my head
-Music
-Hung Up
-All the Small Things
-The Middle|middle
-Sugar, We're Goin Down|sugar were going down|sugar were goin down
-Dance, Dance|dance dance
-Welcome to the Black Parade|black parade
-I Write Sins Not Tragedies
-Misery Business
-Teenage Dirtbag
-Stacy's Mom|stacys mom
-1985
-The Anthem|anthem
-Ocean Avenue
-Dirty Little Secret
-Move Along
-Gives You Hell
-Last Resort
-Chop Suey!|chop suey
-Butterfly
-It Wasn't Me|it wasnt me
-Angel
-Who Let the Dogs Out
-Thong Song
-Ride wit Me|ride with me
-Country Grammar
-No One Knows
-Waking Up in Vegas
-Fergalicious
-Glamorous
-Crazy Frog|axel f
-London Bridge
-Don't Cha|dont cha
-Buttons
-Smack That
-Lonely
-Right Round
-Down
-Replay
-Whatcha Say
-Stop and Stare
-One Step Closer
-What I've Done|what ive done
-Down with the Sickness
-Bodies
-Thnks fr th Mmrs|thanks for the memories
-Helena
-I'm Not Okay (I Promise)|im not okay
-The Rock Show|rock show
-First Date
-Fell in Love with a Girl
-Banana Pancakes
-Waiting on the World to Change
-Gravity
-You and Me
-Harder to Breathe
-Makes Me Wonder
-Sunday Morning
-Elevation
-Maria Maria
-She Wolf
-What You Know
-Bring Em Out
-Got Money
-Lean wit It, Rock wit It|lean wit it rock wit it
-Chicken Noodle Soup
-Walk It Out
-This Is Why I'm Hot|this is why im hot
-Party Like a Rockstar
-Throw Some D's|throw some ds
-Stay Fly
-Wait (The Whisper Song)|the whisper song
-Salt Shaker
-Snap Yo Fingers
-Oh
-Tipsy
-Right Thurr
-Shake Ya Tailfeather
-Ms. New Booty|ms new booty
-Don't Matter|dont matter
-Fire Burning
-White Horse
-LoveGame
-I Know You Want Me (calle Ocho)|i know you want me
-Hotel Room Service
-Knock You Down
-Black Horse and the Cherry Tree
-Suddenly I See
-Put Your Records On
-Young Folks
-Such Great Heights
-I Will Follow You into the Dark
-Icky Thump
-Times Like These
-All My Life
-Learn to Fly
-Otherside
-Dani California
-Snow (Hey Oh)|snow
-Come Clean
-So Yesterday
-Leave (Get Out)|leave get out
-Too Little Too Late
-Call on Me
-The Ketchup Song|ketchup song|asereje
 Dragostea Din Tei|numa numa
-Izzo (H.O.V.A.)|izzo|hova
-Dirt Off Your Shoulder
-Big Pimpin'|big pimpin
-Roses
-Air Force Ones
-Grillz
-What's Luv?|whats luv
-You Don't Know My Name|you dont know my name
-U Remind Me|you remind me
-Step in the Name of Love
-Vertigo
+Bring Me to Life
+Crazy Frog|axel f
+Lady Marmalade
+Hey There Delilah
+Teenage Dirtbag
+Seven Nation Army
+Stan
+Viva la Vida
+Who Let the Dogs Out
+A Thousand Miles|thousand miles
+Lose Yourself
+Hung Up
+Toxic
+Can't Get You Out of My Head|cant get you out of my head
+Call on Me
+Low
+Hips Don't Lie|hips dont lie
+Stacy's Mom|stacys mom
+Yeah!|yeah
+Hey Ya!|hey ya
+Life Is a Highway
+Welcome to the Black Parade|black parade
+Let's Get It Started|lets get it started
+Yellow
+The Ketchup Song|ketchup song|asereje
+Party in the U.S.A.|party in the usa
+It Wasn't Me|it wasnt me
+Umbrella
+Tik Tok|tiktok
+Empire State of Mind
+Poker Face
+Feel Good Inc.|feel good inc
+Bad Romance
+You're Beautiful|youre beautiful
 Clint Eastwood
-When You Were Young
-Float On
-Maps
-Last Nite|last night
-Are You Gonna Be My Girl
-1234|1 2 3 4
-Electric Feel
-Time to Pretend
-You Found Me
-Over My Head (Cable Car)|over my head|cable car
-Collide
+Crank That (Soulja Boy)|crank that|soulja boy
+Sk8er Boi|skater boy|sk8er boy
+Just Dance
+In da Club|in the club
+Valerie
+In the End
+Paper Planes
+Bye Bye Bye
+Wake Me Up When September Ends
+Where Is the Love?|where is the love
+Oops!... I Did It Again|oops i did it again
+Chop Suey!|chop suey
+I Gotta Feeling|i got a feeling
+Love Story
+Butterfly
+Crazy in Love
+Unwritten
+Kids
+Fireflies
+The Real Slim Shady|real slim shady
+Chasing Cars
+Crazy
+Since U Been Gone|since you been gone|since youve been gone
+Numb
+How to Save a Life
+I Kissed a Girl
+Ms. Jackson|ms jackson
+Without Me
+Hollaback Girl
+Boulevard of Broken Dreams
+One More Time
+Lollipop
+It's My Life|its my life
+Apologize
+Single Ladies|single ladies put a ring on it
+Whenever, Wherever|whenever wherever
+Complicated
+Hey, Soul Sister|hey soul sister
+Milkshake
+Pon de Replay
+Take Me Out
+All the Small Things
+Drops of Jupiter
+SexyBack|sexy back
+Girlfriend
+We Belong Together
+Cha Cha Slide
+Sex on Fire
+My Immortal
+Thong Song
+Gold Digger
+Cry Me a River
 The Reason|reason
+Dilemma
+Stronger
+Gasolina
+Through the Wire
+What I've Done|what ive done
+Irreplaceable
+Maps
+Don't Stop the Music|dont stop the music
+Halo
+How You Remind Me
+Bad Day
+Helena
+Paparazzi
+Let Me Love You
+Don't Cha|dont cha
+Misery Business
+What Goes Around... Comes Around|what goes around comes around
+Promiscuous
+Get the Party Started
+Fix You
+Everytime We Touch
+Angel
+Beautiful
+Kryptonite
+Rehab
+The Scientist|scientist
+Hot n Cold|hot and cold
+Maria Maria
 Wherever You Will Go
-Here Without You
-Far Away
-Who Says You Can't Go Home|who says you cant go home
-Live Like You Were Dying
-Beer for My Horses
-Courtesy of the Red, White and Blue|courtesy of the red white and blue
-Where Were You (When the World Stopped Turning)|where were you
-Bless the Broken Road
-What Hurts the Most
-A Moment Like This|moment like this
-Check Yes Juliet
-Lifestyles of the Rich and Famous|lifestyles of the rich & famous
-Lip Gloss
-Run It!|run it
-Kiss Kiss
+The Middle|middle
+Disturbia
 Forever
-With You
-Feeling This
-Reptilia
-Daughters
-I Wanna Love You
-Shut Up and Drive
-Chasing Pavements
-7 Things
-Year 3000
-Potential Breakup Song
+She Will Be Loved
+American Boy
+I Write Sins Not Tragedies
+Bleeding Love
+Music
+Big Girls Don't Cry|big girls dont cry
+Harder, Better, Faster, Stronger|harder better faster stronger
+Right Round
+You Belong with Me
 The Game of Love|game of love
-Underneath Your Clothes
-La Tortura
-No Letting Go
-Turn Me On
-Still Tippin'|still tippin
-I'm N Luv (Wit a Stripper)|im in love with a stripper
-1901
-Lisztomania
-Sweet Disposition
-Hate to Say I Told You So
-Jerk It Out
-Steady, As She Goes|steady as she goes
+Mockingbird
+I Miss You
+Family Affair
+Rock the Boat
+Californication
+1985
+Need You Now
+Clocks
+Year 3000
+Suddenly I See
+Holiday
+Pocketful of Sunshine
+Smack That
+Bodies
+Rockstar
+Whatcha Say
 Satisfaction
+Day 'n' Nite|day n nite
+Try Again
+Too Little Too Late
+Last Resort
+Replay
+American Idiot
+Rock Your Body
+Beautiful Day
+The Climb|climb
+Lonely
+Breakaway
+99 Problems
+Get Low
+Thnks fr th Mmrs|thanks for the memories
+Down with the Sickness
+Hot in Herre|hot in here
+Dani California
+Say It Right
+Ridin'|ridin|ridin dirty
+Leave (Get Out)|leave get out
+Sugar, We're Goin Down|sugar were going down|sugar were goin down
+Use Somebody
+Somebody Told Me
+Bootylicious
+This Love
+I'm Like a Bird|im like a bird
+Boom Boom Pow
+Survivor
+Beautiful Girls
+Because of You
+Jerk It Out
+The Sweet Escape|sweet escape
+All My Life
+Maneater
+Pump It
+Shut Up and Drive
+Are You Gonna Be My Girl
+SOS
+Tim McGraw
+One Step Closer
+Fergalicious
+No One Knows
+Down
+P.I.M.P.|pimp
+Live Your Life
+Drop It Like It's Hot|drop it like its hot
+Banana Pancakes
+My Love
+Candy Shop
+Jenny from the Block
+Back to Black
+My Humps
+Can't Stop|cant stop
+Young Folks
+Get Busy
+Otherside
+Fallin'|fallin|falling
+Here Without You
+So What
+Buttons
+Crawling
+In Too Deep
+Dirrty|dirty
+Get Ur Freak On|get your freak on
+I'm Yours|im yours
+Time to Pretend
+Learn to Fly
+If I Ain't Got You|if i aint got you
+Love Song
+Heartless
+A Moment Like This|moment like this
+Put Your Records On
+Temperature
+It's Gonna Be Me|its gonna be me
+The Way You Move|way you move
+What's Luv?|whats luv
+I Know You Want Me (calle Ocho)|i know you want me
+Hanging by a Moment
+Before He Cheats
+Independent Women
+Work It
+Float On
+Last Nite|last night
+Sweet Disposition
+No Air
+Touch My Body
+Big Pimpin'|big pimpin
+Take a Bow
+Chasing Pavements
+She Wolf
+Electric Feel
+No One
+Dirty Little Secret
+Glamorous
+Ride wit Me|ride with me
+Such Great Heights
+London Bridge
+So Sick
+Best I Ever Had
+Courtesy of the Red, White and Blue|courtesy of the red white and blue
+I'm Not Okay (I Promise)|im not okay
+Teardrops on My Guitar
+I Wanna Love You
+LoveGame
+You Don't Know My Name|you dont know my name
+Ocean Avenue
+Jesus Walks
+Hotel Room Service
+Our Song
+Tipsy
+White Horse
+Mercy
+Gives You Hell
+I'm Real|im real
+21 Questions
+Snow (Hey Oh)|snow
+Bless the Broken Road
+Underneath Your Clothes
+Photograph
+When You Were Young
+1234|1 2 3 4
+Lean Back
+Come Clean
+Izzo (H.O.V.A.)|izzo|hova
+Sunday Morning
+Fat Lip
+A Milli
+The Pretender|pretender
+Reptilia
+Ignition (Remix)|ignition
+Behind These Hazel Eyes
+Dance, Dance|dance dance
+You and Me
+Just Like a Pill
+My Boo
+Foolish
+Run It!|run it
+Roses
+Jesus, Take the Wheel|jesus take the wheel
+Burn
+Over My Head (Cable Car)|over my head|cable car
+U Remind Me|you remind me
+Times Like These
+Lose Control
+Black Horse and the Cherry Tree
+1, 2 Step|1 2 step
+Turn Me On
+Waiting on the World to Change
+Buy U a Drink|buy you a drink
+Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
+Best of You
+What Hurts the Most
+Cupid Shuffle
+Chicken Fried
+I Will Follow You into the Dark
+La Tortura
+1901
+Goodies
+Vertigo
+Move Along
+Lifestyles of the Rich and Famous|lifestyles of the rich & famous
+Don't Matter|dont matter
+Fell in Love with a Girl
+Blame It
+Kiss Kiss
+My Life Would Suck Without You
+Be Without You
+The Anthem|anthem
+Knock You Down
+Confessions Part II|confessions
+Your Body Is a Wonderland
+Always on Time
+Miss Independent
+Oh
+By the Way
+See You Again
+Bubbly
+Still Tippin'|still tippin
+Fighter
+So Fresh, So Clean|so fresh so clean
+Love Lockdown
+With You
+Lisztomania
+Whatever You Like
+U Got It Bad|you got it bad
+Get Right
+Pieces of Me
+Far Away
+Harder to Breathe
+Where Were You (When the World Stopped Turning)|where were you
+Country Grammar
+You Found Me
+Makes Me Wonder
+Waking Up in Vegas
+Beer for My Horses
+First Date
+Steady, As She Goes|steady as she goes
+Collide
+Bartender
+Live Like You Were Dying
+Party Like a Rockstar
+So Yesterday
+Who Says You Can't Go Home|who says you cant go home
+Feeling This
+Right Thurr
+What You Know
+Hate to Say I Told You So
+Grillz
+Stay Fly
+Burnin' Up|burnin up
+The Rock Show|rock show
+No Letting Go
+Shake Ya Tailfeather
+I'm N Luv (Wit a Stripper)|im in love with a stripper
+7 Things
+Dirt Off Your Shoulder
+Elevation
+Laffy Taffy
+Icky Thump
+Ms. New Booty|ms new booty
+Gravity
+Fire Burning
+Throw Some D's|throw some ds
+Potential Breakup Song
+Lip Gloss
+Air Force Ones
+No More Drama
+Check Yes Juliet
+Stop and Stare
+Snap Yo Fingers
+Daughters
+Salt Shaker
+Lean wit It, Rock wit It|lean wit it rock wit it
+Bring Em Out
+This Is Why I'm Hot|this is why im hot
+Walk It Out
+Got Money
+Wait (The Whisper Song)|the whisper song
+Step in the Name of Love
+Chicken Noodle Soup
 """, """
 Billie Jean
 Smells Like Teen Spirit
@@ -7789,400 +7789,400 @@ Wonderwall
 """)
 
 _rare_turn('Name a famous baseball hitter (a position player, not a pitcher)', SP, 'd_hitters', """
-Babe Ruth|ruth
-Derek Jeter|jeter
-Hank Aaron|aaron
-Aaron Judge|judge
 Shohei Ohtani|ohtani
-Mike Trout|trout
-Willie Mays|mays
-Barry Bonds|bonds
-Ken Griffey Jr.|griffey|ken griffey jr|ken griffey
-Mickey Mantle|mantle
+Babe Ruth|ruth
 Jackie Robinson
-Lou Gehrig|gehrig
-Ted Williams
 Joe DiMaggio|dimaggio
-Albert Pujols|pujols
+Don Mattingly|mattingly|donnie baseball
+Derek Jeter|jeter
+Bo Jackson
+Mike Trout|trout
+Pete Crow-Armstrong|pca|pete crow armstrong
+Alex Rodriguez|a-rod|arod
+Lou Gehrig|gehrig
+Aaron Judge|judge
+Barry Bonds|bonds
+Mickey Mantle|mantle
+Freddie Freeman|freeman
 Mookie Betts|mookie|betts
 Bryce Harper|harper
-Juan Soto|soto
-David Ortiz|big papi|ortiz
-Alex Rodriguez|a-rod|arod
-Ichiro Suzuki|ichiro
 Pete Rose
+Kyle Schwarber|schwarber
+Rickey Henderson|rickey
+Ichiro Suzuki|ichiro
+Ken Griffey Jr.|griffey|ken griffey jr|ken griffey
+Ted Williams
+Hank Aaron|aaron
+Lenny Dykstra
+Carl Yastrzemski|yaz|yastrzemski
 Yogi Berra|yogi|berra
-Cal Ripken Jr.|cal ripken|ripken
-Tony Gwynn|gwynn
-Freddie Freeman|freeman
-Chipper Jones|chipper
-Sammy Sosa|sosa
+Willie Mays|mays
 Mark McGwire|mcgwire
-Ty Cobb|cobb
+David Justice
 Roberto Clemente|clemente
 Reggie Jackson|mr october
-Stan Musial|musial
-Johnny Bench|bench
-Mike Piazza|piazza
-Frank Thomas|big hurt
-Manny Ramirez|manny
-Miguel Cabrera|miggy|cabrera
-Vladimir Guerrero Jr.|vlad jr|vladimir guerrero jr|vlad guerrero jr
-Vladimir Guerrero|vlad guerrero
-Ronald Acuna Jr.|ronald acuña jr|acuna|ronald acuna
-Fernando Tatis Jr.|tatis|fernando tatis
-Jose Altuve|altuve
-Bobby Witt Jr.|bobby witt|witt
-Francisco Lindor|lindor
-Pete Alonso|alonso|polar bear
-Kyle Schwarber|schwarber
-Cal Raleigh|raleigh|big dumper
-Elly De La Cruz|elly|de la cruz
-Julio Rodriguez|j-rod|julio
-Gunnar Henderson|gunnar
-Corey Seager|seager
-Trea Turner
-Manny Machado|machado
-Nolan Arenado|arenado
-Paul Goldschmidt|goldschmidt|goldy
-Jose Ramirez
-Rafael Devers|devers
-Yordan Alvarez|yordan
-Kyle Tucker
-Giancarlo Stanton|stanton
-Joey Votto|votto
-Buster Posey|posey
-Yadier Molina|yadi|molina
-Ivan Rodriguez|pudge|pudge rodriguez
-Joe Mauer|mauer
-Adrian Beltre|beltre
-Robinson Cano|cano
-Dustin Pedroia|pedroia
-Chase Utley|utley
-Ryan Howard
-Jimmy Rollins|rollins
-David Wright
-Jose Reyes
-Carlos Beltran|beltran
-Andruw Jones
-Jim Thome|thome
-Jeff Bagwell|bagwell
-Craig Biggio|biggio
-Larry Walker
-Todd Helton|helton
-Edgar Martinez
-Wade Boggs|boggs
-George Brett|brett
-Mike Schmidt|schmidt
-Rickey Henderson|rickey
-Ozzie Smith|ozzie|wizard of oz
-Ryne Sandberg|sandberg|ryno
-Kirby Puckett|puckett
-Don Mattingly|mattingly|donnie baseball
-Dave Winfield|winfield
-Eddie Murray
-Rod Carew|carew
-Carl Yastrzemski|yaz|yastrzemski
-Frank Robinson
-Brooks Robinson
-Ernie Banks|banks|mr cub
-Harmon Killebrew|killebrew
-Willie McCovey|mccovey
-Willie Stargell|stargell|pops
-Joe Morgan
-Thurman Munson|munson
-Carlton Fisk|fisk
-Gary Carter
-Dale Murphy
-Darryl Strawberry|strawberry
-Jose Canseco|canseco
-Bo Jackson
-Kirk Gibson
-Will Clark
-Fred McGriff|mcgriff|crime dog
-Juan Gonzalez
-Albert Belle|belle
-Mo Vaughn
-Nomar Garciaparra|nomar|garciaparra
-Bernie Williams
-Jorge Posada|posada
-Paul O'Neill|paul oneill
-Tino Martinez
-Hideki Matsui|matsui|godzilla
-Johnny Damon|damon
-Jason Giambi|giambi
-Gary Sheffield|sheffield
-Rafael Palmeiro|palmeiro
-Roberto Alomar|alomar
-Barry Larkin|larkin
-Tim Raines|raines
-Andre Dawson|dawson|the hawk
-Jim Rice
-Roger Maris|maris
-Duke Snider|snider
-Roy Campanella|campanella|campy
-Honus Wagner|wagner
-Rogers Hornsby|hornsby
-Jimmie Foxx|foxx
-Mel Ott|ott
-Hank Greenberg|greenberg
+Juan Soto|soto
+Ty Cobb|cobb
+Tony Gwynn|gwynn
 Shoeless Joe Jackson|shoeless joe|joe jackson
-Josh Gibson
-Eddie Mathews
-Al Kaline
-Lou Brock
-Tris Speaker|speaker
-Pee Wee Reese|reese
-Phil Rizzuto|rizzuto|scooter
-Robin Yount
-Paul Molitor
-Alan Trammell
-Lou Whitaker
-Christian Yelich|yelich
-Yasiel Puig
-Troy Tulowitzki
-Justin Upton
-Adam Jones
-Ben Zobrist
-Hunter Pence
-Pablo Sandoval|kung fu panda
-Aramis Ramirez
-Justin Morneau
-Carl Crawford
-Jacoby Ellsbury
-Jason Varitek
-Luis Gonzalez
-Matt Williams
-Jeff Kent
-Moises Alou
-Harold Baines
-Joe Carter
-Kenny Lofton
-Omar Vizquel
-David Justice
-Andres Galarraga
-Keith Hernandez
-Lenny Dykstra
-Steve Garvey
-Dusty Baker
-Dave Parker
-Tony Perez
-George Foster
-Ken Griffey Sr.
-Fred Lynn
-Dwight Evans
-Graig Nettles
-Bucky Dent
-Lou Piniella
-Dick Allen
-Tony Oliva
-Orlando Cepeda
-Ron Santo
-Billy Williams
-Curt Flood
-Bill Mazeroski
-Luis Aparicio
-Minnie Minoso
-Larry Doby
-Gil Hodges
-Ralph Kiner
-Charlie Gehringer
-Mickey Cochrane
-Bill Dickey
-Hack Wilson
-George Sisler
-Eddie Collins
-Nap Lajoie
-Cap Anson
-Wee Willie Keeler|willie keeler
-Cool Papa Bell
-Oscar Charleston
-Buck O'Neil
-Sadaharu Oh
-Seiya Suzuki
-Shin-Soo Choo
-Jung Hoo Lee
-Cody Bellinger|bellinger
+Albert Pujols|pujols
+Pete Alonso|alonso|polar bear
 Anthony Rizzo|rizzo
-Kris Bryant|bryant
-Javier Baez|baez|javy baez
-Josh Donaldson|donaldson
-Andrew McCutchen|mccutchen|cutch
+Cal Ripken Jr.|cal ripken|ripken
+Wade Boggs|boggs
+David Ortiz|big papi|ortiz
+Vladimir Guerrero Jr.|vlad jr|vladimir guerrero jr|vlad guerrero jr
+Christian Yelich|yelich
+Sammy Sosa|sosa
 Matt Olson
-Austin Riley
-Ozzie Albies|albies
-Marcell Ozuna|ozuna
-J.D. Martinez|jd martinez
-Xander Bogaerts|bogaerts
-Carlos Correa|correa
-Alex Bregman|bregman
-George Springer|springer
-Bo Bichette|bichette
-Adley Rutschman|rutschman
-Corbin Carroll
-Ketel Marte
-Salvador Perez|salvy
-Luis Arraez|arraez
-Steven Kwan|kwan
-Pete Crow-Armstrong|pca|pete crow armstrong
-Jackson Chourio|chourio
-James Wood
-Riley Greene
-Nick Kurtz|kurtz
-Evan Longoria|longoria
-Prince Fielder
-Cecil Fielder
+Manny Machado|machado
+Jose Canseco|canseco
+Fernando Tatis Jr.|tatis|fernando tatis
+Darryl Strawberry|strawberry
+Yasiel Puig
+Kyle Tucker
 Josh Hamilton
-Ryan Braun|braun
-Matt Kemp|kemp
-Adrian Gonzalez
-Mark Teixeira|teixeira
-Curtis Granderson|granderson
-Torii Hunter
-Jim Edmonds|edmonds
-Scott Rolen|rolen
-Lance Berkman|berkman
-Miguel Tejada|tejada
-Alfonso Soriano|soriano
-Carlos Delgado|delgado
-Kevin Youkilis
-Hanley Ramirez
-Matt Holliday
-Marcus Semien
-Jackson Merrill
+George Springer|springer
+Alex Bregman|bregman
+Cody Bellinger|bellinger
+Giancarlo Stanton|stanton
+Dave Winfield|winfield
+Kris Bryant|bryant
+Ronald Acuna Jr.|ronald acuña jr|acuna|ronald acuna
 Jackson Holliday
-Will Smith
-J.T. Realmuto|jt realmuto
-Paul Konerko|konerko
-Magglio Ordonez
-Grady Sizemore|sizemore
-Victor Martinez
-Nelson Cruz
+Jose Altuve|altuve
+Cal Raleigh|raleigh|big dumper
+Luis Arraez|arraez
+Nolan Arenado|arenado
+Mike Piazza|piazza
+Yordan Alvarez|yordan
+Bobby Witt Jr.|bobby witt|witt
+Roger Maris|maris
+Nomar Garciaparra|nomar|garciaparra
+Chipper Jones|chipper
+Vladimir Guerrero|vlad guerrero
+Dusty Baker
+Paul Goldschmidt|goldschmidt|goldy
+Jason Giambi|giambi
+Munetaka Murakami
+Bo Bichette|bichette
+Salvador Perez|salvy
+Johnny Damon|damon
+Manny Ramirez|manny
+Buster Posey|posey
+Andrew McCutchen|mccutchen|cutch
+Keith Hernandez
+Frank Thomas|big hurt
+Elly De La Cruz|elly|de la cruz
+George Brett|brett
+Ha-seong Kim
+Ryne Sandberg|sandberg|ryno
+Gary Sheffield|sheffield
+Andruw Jones
+Trea Turner
+Honus Wagner|wagner
+Johnny Bench|bench
+Thurman Munson|munson
+Corbin Carroll
+Paul Molitor
+Stan Musial|musial
+Jim Thome|thome
+Kirby Puckett|puckett
+Miguel Cabrera|miggy|cabrera
+Mark Teixeira|teixeira
+Rafael Devers|devers
+Corey Seager|seager
+Lou Piniella
+Prince Fielder
+Joey Votto|votto
+Ozzie Smith|ozzie|wizard of oz
 Jose Bautista|joey bats|bautista
-Edwin Encarnacion|encarnacion
-Carlos Gonzalez
-Nick Markakis
-Michael Brantley
-Jason Heyward
-Dexter Fowler
-Ian Kinsler
-Brandon Crawford
-Brandon Belt
-Shane Victorino
-Jayson Werth
-Derrek Lee
-Jermaine Dye
-Travis Hafner
-Trot Nixon
-Eric Chavez
-Tim Salmon
-Garret Anderson
-Troy Glaus
-Darin Erstad
-Steve Finley
-Kevin Mitchell
-J.T. Snow|jt snow
-Shawn Green
-Raul Mondesi
+Ivan Rodriguez|pudge|pudge rodriguez
+Mike Schmidt|schmidt
+Joe Mauer|mauer
+Ken Griffey Sr.
+Gary Carter
+Steve Garvey
+Dustin Pedroia|pedroia
+Josh Gibson
+Frank Robinson
+Yadier Molina|yadi|molina
+Kenny Lofton
+Carl Crawford
+Matt Holliday
+Jose Ramirez
+Carlos Beltran|beltran
+Francisco Lindor|lindor
+Ryan Howard
+Marcell Ozuna|ozuna
+Josh Donaldson|donaldson
+Ernie Banks|banks|mr cub
+Julio Rodriguez|j-rod|julio
+Javier Baez|baez|javy baez
+Seiya Suzuki
+Robinson Cano|cano
+Carlton Fisk|fisk
+Hideki Matsui|matsui|godzilla
+Phil Rizzuto|rizzuto|scooter
+Roy Campanella|campanella|campy
+Rod Carew|carew
+Will Smith
+Dale Murphy
+Harmon Killebrew|killebrew
+Jason Varitek
+J.T. Realmuto|jt realmuto
+Roberto Alomar|alomar
+Adley Rutschman|rutschman
+Kevin Youkilis
+Kirk Gibson
+Steven Kwan|kwan
+Paul O'Neill|paul oneill
+Xander Bogaerts|bogaerts
+Ketel Marte
+Jimmie Foxx|foxx
+Gunnar Henderson|gunnar
+Ozzie Albies|albies
+Joe Morgan
+Carlos Correa|correa
+Will Clark
 Eric Karros
-Mike Cameron
+Brooks Robinson
+James Wood
+Chase Utley|utley
+Nick Kurtz|kurtz
 Bret Boone
-John Olerud
+Craig Biggio|biggio
+Marcus Semien
+Albert Belle|belle
+Dave Parker
+Jeff Bagwell|bagwell
+Jeff Kent
+Eddie Murray
+Jackson Chourio|chourio
 Jay Buhner
-Robin Ventura
-Sandy Alomar Jr.|sandy alomar
-Ron Gant
-Terry Pendleton
-Javy Lopez
-Marquis Grissom
+Bernie Williams
+Adrian Beltre|beltre
+Rogers Hornsby|hornsby
+Pee Wee Reese|reese
+Tino Martinez
+Edgar Martinez
+Ryan Braun|braun
+Ben Zobrist
+Fred McGriff|mcgriff|crime dog
+Jim Rice
+Rafael Palmeiro|palmeiro
+Jim Edmonds|edmonds
+Alfonso Soriano|soriano
+Robin Yount
+Hank Greenberg|greenberg
+Austin Riley
+Jason Heyward
+Cecil Fielder
+Jorge Posada|posada
+Tony Perez
+Grady Sizemore|sizemore
+Andre Dawson|dawson|the hawk
+Willie Stargell|stargell|pops
+Sadaharu Oh
+Edwin Encarnacion|encarnacion
+Lou Brock
+Hunter Pence
+Jackson Merrill
+Pablo Sandoval|kung fu panda
 Dante Bichette
-Vinny Castilla
-Ellis Burks
+Todd Helton|helton
+Barry Larkin|larkin
+Evan Longoria|longoria
+Al Kaline
+Jung Hoo Lee
+Mo Vaughn
+David Wright
+Larry Walker
+Curt Flood
+Andres Galarraga
+John Olerud
+Dave Kingman
+Bobby Bonds
+Troy Tulowitzki
+Brandon Crawford
+Gil Hodges
+Matt Williams
+Tim Raines|raines
+Larry Doby
+J.D. Martinez|jd martinez
+Garret Anderson
+Dick Allen
+Bill Mazeroski
+Omar Vizquel
+Jimmy Rollins|rollins
+Tony Conigliaro
+Juan Gonzalez
+Willie Randolph
+Carlos Delgado|delgado
+Duke Snider|snider
+Jose Reyes
+Luis Gonzalez
+Miguel Tejada|tejada
+Joe Carter
+Jacoby Ellsbury
+Scott Rolen|rolen
+Moises Alou
+Adrian Gonzalez
+Nelson Cruz
+Shane Victorino
+Curtis Granderson|granderson
+Paul Konerko|konerko
+Eddie Mathews
+Jayson Werth
+Lance Berkman|berkman
+Mel Ott|ott
+Elston Howard
+Riley Greene
+Ralph Kiner
+Justin Morneau
+Willie McCovey|mccovey
+Torii Hunter
+Shawn Green
+Minnie Minoso
+Boog Powell
+Sandy Alomar Jr.|sandy alomar
+Kevin Mitchell
+Masataka Yoshida
+Tris Speaker|speaker
+Hack Wilson
+Ian Kinsler
+Bobby Murcer
+Robin Ventura
+Bob Boone
+Nap Lajoie
+Graig Nettles
+Alan Trammell
+Cap Anson
+Matt Kemp|kemp
+Luis Aparicio
+Reggie Smith
+Cool Papa Bell
+Harold Baines
+Ron Santo
+Fred Lynn
+Ted Simmons
+Orlando Cepeda
+Lou Whitaker
+Mookie Wilson
+Bucky Dent
+Willie McGee
+Buck O'Neil
+Bob Horner
 Brady Anderson
+Justin Upton
+Greg Luzinski
+Dom DiMaggio
+Davey Lopes
+George Foster
+Tony Oliva
+Dwight Evans
+Vince Coleman
+Enos Slaughter
+Billy Williams
+Ed Delahanty
+Hanley Ramirez
+Javy Lopez
+Bill Dickey
+Ron Cey
+Derrek Lee
+Howard Johnson
+Dave Concepcion
+Ron Gant
+Rocky Colavito
+Dick Groat
+Shin-Soo Choo
+Marquis Grissom
+Frank Howard
+Eddie Collins
+Troy Glaus
+Pedro Guerrero
+Tim Salmon
+Adam Jones
+Mike Cameron
+Red Schoendienst
+Trot Nixon
+Billy Hamilton
+Nellie Fox
+Lou Boudreau
+Dexter Fowler
+George Sisler
+Oscar Charleston
+Jack Clark
+Chris Chambliss
+Johnny Pesky
+Magglio Ordonez
+Jermaine Dye
+J.T. Snow|jt snow
+Brandon Belt
+Terry Pendleton
+Eric Chavez
+Bobby Doerr
+Mickey Cochrane
+Luke Appling
+Steve Finley
+Bill Madlock
+Ken Boyer
+Johnny Mize
+Vada Pinson
+Michael Brantley
+Nick Markakis
+Victor Martinez
+Darin Erstad
+Carlos Gonzalez
 Cecil Cooper
 Gorman Thomas
-Ted Simmons
-Mookie Wilson
-Howard Johnson
-Vince Coleman
-Willie McGee
-Jack Clark
-Pedro Guerrero
-Ron Cey
-Davey Lopes
-Reggie Smith
-Bill Madlock
 Al Oliver
-Dave Concepcion
-Tony Conigliaro
-Rico Petrocelli
-Chris Chambliss
-Willie Randolph
-Bobby Murcer
-Roy White
-Bobby Bonds
-Greg Luzinski
-Bob Boone
-Darrell Evans
-Bob Horner
-Dave Kingman
-Boog Powell
-Frank Howard
-Rocky Colavito
-Norm Cash
 Willie Horton
-Bill Freehan
-Vada Pinson
-Ken Boyer
-Elston Howard
-Dick Groat
-Nellie Fox
+Norm Cash
+Charlie Gehringer
+Travis Hafner
+Darrell Evans
+Raul Mondesi
 Monte Irvin
-Carl Furillo
-Johnny Mize
-Enos Slaughter
-Red Schoendienst
-Bobby Doerr
-Dom DiMaggio
-Johnny Pesky
-Joe Gordon
-Lou Boudreau
-Luke Appling
-Gabby Hartnett
-Joe Medwick
+Roy White
 Paul Waner
-Lloyd Waner
-Pie Traynor
-Arky Vaughan
 Chuck Klein
-Bill Terry
-Frankie Frisch
+Wee Willie Keeler|willie keeler
+Home Run Baker|frank baker
+Rico Petrocelli
 Al Simmons
+Pie Traynor
+Sam Crawford
+Aramis Ramirez
+Vinny Castilla
+Frankie Frisch
+Ellis Burks
+Gabby Hartnett
+Bill Terry
+Bill Freehan
+King Kelly
+Joe Gordon
+Joe Medwick
+Turkey Stearnes
+Kazuo Matsui
+Carl Furillo
 Goose Goslin
+Buck Leonard
+Zack Wheat
+Arky Vaughan
+Hugh Duffy
+Lloyd Waner
+Dan Brouthers
+Mule Suttles
 Heinie Manush
 Harry Heilmann
-Sam Crawford
-Home Run Baker|frank baker
-Zack Wheat
-Dan Brouthers
-Ed Delahanty
-Billy Hamilton
-King Kelly
-Buck Ewing
 Roger Connor
 Jesse Burkett
-Hugh Duffy
-Buck Leonard
-Pop Lloyd
-Turkey Stearnes
-Mule Suttles
-Judy Johnson
-Ray Dandridge
 Willie Wells
-Kazuo Matsui
-Munetaka Murakami
-Masataka Yoshida
-Ha-seong Kim
+Judy Johnson
+Pop Lloyd
+Buck Ewing
+Ray Dandridge
 """, """
 Nolan Ryan
 Clayton Kershaw|kershaw
@@ -8214,184 +8214,184 @@ Michael Jordan
 """)
 
 _rare_turn('Name a wild animal that lives in North America', SCI, 'd_namerica', """
-Black bear|bear
-Deer|white-tailed deer|whitetail|white tailed deer|mule deer
+Orca|killer whale
+Squirrel|gray squirrel
+Wolf|gray wolf|grey wolf
+Raccoon
+Wolverine
+Mountain lion|cougar|puma
+Jaguar
+Polar bear
+Rabbit|cottontail|bunny
+Coyote
+Fox|red fox
+Shark
+Opossum|possum
 Bald eagle|eagle
 Moose
-Wolf|gray wolf|grey wolf
-Bison|buffalo|american bison
-Grizzly bear|grizzly|brown bear
-Coyote
-Raccoon
-Squirrel|gray squirrel
-Mountain lion|cougar|puma
-Beaver
-Skunk
-Elk
-Fox|red fox
-Rabbit|cottontail|bunny
-Alligator|american alligator|gator
-Rattlesnake|rattler
-Opossum|possum
-Bobcat
-Wild turkey|turkey
-Chipmunk
-Groundhog|woodchuck
-Polar bear
-Caribou|reindeer
-Prairie dog
-Porcupine
-Armadillo
-Canada goose|goose|canadian goose
-Duck|mallard
-Bighorn sheep|bighorn
-Mountain goat
-Pronghorn|pronghorn antelope
-Lynx|canada lynx
-Otter|river otter|sea otter
-Manatee
-Walrus
-Wolverine
-Badger
-Mink
-Weasel
-Marten|pine marten
-Fisher|fisher cat
-Muskrat
 Bat
-Mole
-Mouse|field mouse
-Rat
-Gopher
-Marmot
-Pika
-Javelina|peccary
-Jaguar
-Ocelot
-Coati|coatimundi
-Ringtail|ringtail cat
-Gila monster
-Horned lizard|horny toad|horned toad
-Iguana
-Snapping turtle|turtle
-Box turtle
-Desert tortoise|tortoise
-Seal|harbor seal
-Sea lion
-Orca|killer whale
-Whale|gray whale|humpback whale|humpback
-Salmon
-Bullfrog|frog
-Copperhead
-Cottonmouth|water moccasin
-Coral snake
-Garter snake|snake
-Kingsnake|king snake
-Crocodile|american crocodile
-California condor|condor
-Golden eagle
-Trout
-Jackrabbit|jack rabbit|hare
-Kodiak bear
-Florida panther|panther
-Dolphin|bottlenose dolphin
-Shark
-Hawk|red-tailed hawk|red tailed hawk
-Osprey
 Peregrine falcon|falcon
-Owl|great horned owl|barn owl
-Snowy owl
-Cardinal
-Blue jay
-Robin
-Crow
-Monarch butterfly|butterfly|monarch
-Seagull|gull
-Vulture|turkey vulture|buzzard
-Sea turtle|loggerhead
-Lizard|anole|gecko
-Raven
-Woodpecker
+Deer|white-tailed deer|whitetail|white tailed deer|mule deer
+Bobcat
 Hummingbird
-Roadrunner
-Pelican
-Heron|great blue heron
-Sandhill crane|crane
-Whooping crane
-Loon
-Firefly|lightning bug
+Narwhal
+Osprey
+Grizzly bear|grizzly|brown bear
+Beaver
+Nutria
+Black bear|bear
+Rat
 Black widow|spider
+Seal|harbor seal
 Mosquito
+Ermine|stoat
+Crocodile|american crocodile
+Marmot
 Pigeon
-Swan|trumpeter swan
-Lobster
-Crab|blue crab
-Toad
+Groundhog|woodchuck
+Dolphin|bottlenose dolphin
+Golden eagle
+Owl|great horned owl|barn owl
+Cicada
+Armadillo
+Scorpion
+Fisher|fisher cat
+Bumblebee|bee
+Manatee
+Coati|coatimundi
+Lynx|canada lynx
+Caribou|reindeer
+Elk
+Jackrabbit|jack rabbit|hare
+Walrus
+Badger
+Tarantula
+Bison|buffalo|american bison
+Otter|river otter|sea otter
+Skunk
+Weasel
+Catfish
+Roadrunner
+Duck|mallard
+Monarch butterfly|butterfly|monarch
+Cottonmouth|water moccasin
 Sparrow
-Flamingo
 Puffin
-Quail
-Pheasant
-Grouse
-Wild horse|mustang
-Feral hog|wild boar|wild hog|wild pig
-Black-footed ferret|black footed ferret|ferret
-Kit fox
-Gray fox|grey fox
+Porcupine
+Whale|gray whale|humpback whale|humpback
+Cardinal
+Alligator|american alligator|gator
+Javelina|peccary
+Canada goose|goose|canadian goose
+Beluga|beluga whale
+Ocelot
+Magpie
+Mole
+Gila monster
+Crow
 Tick
 Salamander|hellbender
-Arctic fox
-Musk ox|muskox
-Dall sheep
-Bass
-Catfish
-Tarantula
-Scorpion
-Bumblebee|bee
-Cicada
-Flying squirrel
-Nutria
-Chickadee
-Mourning dove|dove
-Narwhal
-Beluga|beluga whale
-Mockingbird
-Oriole
-Goldfinch
-Bluebird
-Wood duck
-Snowshoe hare
-Red wolf
-Key deer
+Firefly|lightning bug
 Crawfish|crayfish
-Newt
-Chuckwalla
-Sidewinder
-Bull snake|gopher snake
-Rat snake|black snake
-Hognose snake
-Wren
-Finch
-Starling
-Grackle
-Red-winged blackbird|blackbird
-Magpie
-Kingfisher
-Egret
-Ibis
-Roseate spoonbill|spoonbill
-Cormorant
-Kestrel
+Pronghorn|pronghorn antelope
+Arctic fox
+Salmon
+Flamingo
+Lobster
+Blue jay
+Sea lion
+Prairie dog
+Vulture|turkey vulture|buzzard
 Shrew
+Mourning dove|dove
+Cormorant
+Kodiak bear
+Heron|great blue heron
+Garter snake|snake
+Mouse|field mouse
+Sandhill crane|crane
+Rattlesnake|rattler
+Swan|trumpeter swan
+Seagull|gull
+Lizard|anole|gecko
+Pika
 Vole
-Lemming
-Ground squirrel
-Kangaroo rat
-Pack rat|woodrat
-Ermine|stoat
+Raven
+Kingfisher
+Musk ox|muskox
+Muskrat
+Marten|pine marten
+Loon
+Crab|blue crab
+Quail
+Mink
+Chipmunk
+Mountain goat
 Bowhead whale
-Harp seal
+Pelican
+Wild turkey|turkey
+California condor|condor
 Elephant seal
+Lemming
+Wild horse|mustang
+Florida panther|panther
+Woodpecker
+Red wolf
+Kestrel
+Starling
+Goldfinch
+Sea turtle|loggerhead
+Hawk|red-tailed hawk|red tailed hawk
+Newt
+Ringtail|ringtail cat
+Bighorn sheep|bighorn
+Trout
+Iguana
+Feral hog|wild boar|wild hog|wild pig
+Gopher
+Snowy owl
+Coral snake
+Flying squirrel
+Gray fox|grey fox
+Pheasant
+Ground squirrel
+Grouse
+Robin
+Finch
+Ibis
+Mockingbird
+Bullfrog|frog
+Rat snake|black snake
+Kingsnake|king snake
+Wren
+Toad
+Black-footed ferret|black footed ferret|ferret
+Egret
+Bass
+Bluebird
+Whooping crane
+Horned lizard|horny toad|horned toad
+Hognose snake
+Roseate spoonbill|spoonbill
+Harp seal
+Pack rat|woodrat
+Bull snake|gopher snake
+Kangaroo rat
+Snowshoe hare
+Kit fox
+Red-winged blackbird|blackbird
+Wood duck
+Desert tortoise|tortoise
+Sidewinder
+Dall sheep
+Chickadee
+Box turtle
+Snapping turtle|turtle
+Copperhead
+Key deer
+Chuckwalla
+Oriole
+Grackle
 """, """
 Lion
 Tiger
@@ -8431,114 +8431,114 @@ Cobra
 """)
 
 _rare_turn('Name a man who has been a cast member on Saturday Night Live', POP, 'd_snlmen', """
-Will Ferrell|ferrell
-Adam Sandler|sandler
-Eddie Murphy
-Chris Farley|farley
-Bill Murray|murray
-Kenan Thompson|kenan
-Pete Davidson|pete
-Jimmy Fallon|fallon
-Andy Samberg|samberg
-Dan Aykroyd|aykroyd
-John Belushi|belushi
-Chevy Chase|chevy
-Mike Myers|myers
-Dana Carvey|carvey
-Chris Rock
-David Spade|spade
-Phil Hartman|hartman
-Bill Hader|hader
 Jason Sudeikis|sudeikis
-Seth Meyers
-Colin Jost|jost
-Michael Che|che
-Tracy Morgan
-Norm Macdonald|norm
-Will Forte|forte
-Fred Armisen|armisen
-Bowen Yang
-Darrell Hammond|hammond
-Kevin Nealon|nealon
-Jon Lovitz|lovitz
-Rob Schneider|schneider
-Tim Meadows|meadows
-Chris Kattan|kattan
-Colin Quinn
-Jim Breuer|breuer
-Horatio Sanz|sanz
-Chris Parnell|parnell
-Taran Killam|killam
-Dennis Miller
-Bobby Moynihan|moynihan
-Jay Pharoah|pharoah
-Beck Bennett
-Kyle Mooney|mooney
-Mikey Day
-Alex Moffat|moffat
-Al Franken|franken
-Jim Belushi|james belushi
-Chris Redd
-Andrew Dismukes|dismukes
-James Austin Johnson|jaj
-Marcello Hernandez|marcello
-Michael Longfellow|longfellow
-Tim Robinson
-Devon Walker
-Martin Short
-Billy Crystal|crystal
-Christopher Guest
-Harry Shearer|shearer
 Robert Downey Jr.|rdj|robert downey jr
-Rob Riggle|riggle
 Ben Stiller|stiller
-Damon Wayans
-Joe Piscopo|piscopo
-Tim Kazurinsky|kazurinsky
-Garrett Morris
-David Koechner|koechner
-Gilbert Gottfried|gottfried
+Adam Sandler|sandler
+Colin Jost|jost
+Martin Short
+Will Ferrell|ferrell
+Eddie Murphy
+Pete Davidson|pete
+Norm Macdonald|norm
+Marcello Hernandez|marcello
+Mike Myers|myers
+Phil Hartman|hartman
+John Belushi|belushi
+Bill Murray|murray
+Chevy Chase|chevy
+Dan Aykroyd|aykroyd
+Fred Armisen|armisen
+Chris Farley|farley
+Rob Schneider|schneider
 Anthony Michael Hall
-Randy Quaid|quaid
-Mark McKinney|mckinney
-Jay Mohr|mohr
 Michael McKean|mckean
+Chris Rock
+Andy Samberg|samberg
+Will Forte|forte
+Christopher Guest
+Randy Quaid|quaid
+Bill Hader|hader
+Jimmy Fallon|fallon
+Jim Belushi|james belushi
+Taran Killam|killam
+David Spade|spade
+Kenan Thompson|kenan
+Billy Crystal|crystal
+Damon Wayans
+Jeremy Culhane
+Tracy Morgan
+Seth Meyers
 Chris Elliott
-Finesse Mitchell
-Jerry Minor
-Dean Edwards
-Jeff Richards
-Paul Brittain
-Brooks Wheelan|wheelan
-John Milhiser
-Mike O'Brien|mike obrien
-Jon Rudnitsky|rudnitsky
-Luke Null
-Brian Doyle-Murray|brian doyle murray
-Don Novello|father guido sarducci
-Tom Davis
-Paul Shaffer|shaffer
-Robert Smigel|smigel
-A. Whitney Brown|a whitney brown
-Rich Hall
-Brad Hall
-Gary Kroeger|kroeger
-Tony Rosato|rosato
-Charles Rocket
-Terry Sweeney
 Ben Marshall
+Jay Mohr|mohr
+Gilbert Gottfried|gottfried
+Rob Riggle|riggle
+Michael Che|che
+Jon Lovitz|lovitz
+Chris Kattan|kattan
+Mikey Day
+Tim Robinson
+Bowen Yang
+Bobby Moynihan|moynihan
+Chris Parnell|parnell
+Brian Doyle-Murray|brian doyle murray
+James Austin Johnson|jaj
+Harry Shearer|shearer
 Kam Patterson
+Dana Carvey|carvey
+Brad Hall
+David Koechner|koechner
+Al Franken|franken
+Tom Davis
+Tim Meadows|meadows
+Garrett Morris
+Andrew Dismukes|dismukes
+Paul Shaffer|shaffer
+Kevin Nealon|nealon
 Tommy Brennan
-Emil Wakim|wakim
-Aristotle Athari|athari
-Fred Wolf
-Dan Vitale
-Matthew Laurance
+Dennis Miller
+Joe Piscopo|piscopo
+Kyle Mooney|mooney
+Jay Pharoah|pharoah
+Charles Rocket
+Beck Bennett
+Darrell Hammond|hammond
+Mark McKinney|mckinney
+Jim Breuer|breuer
+Colin Quinn
+Horatio Sanz|sanz
+Jon Rudnitsky|rudnitsky
+Jim Downey
+Robert Smigel|smigel
+Don Novello|father guido sarducci
+Michael Longfellow|longfellow
+Alex Moffat|moffat
+Peter Aykroyd
+Rich Hall
 George Coe
 Michael O'Donoghue|michael odonoghue
-Peter Aykroyd
-Jim Downey
-Jeremy Culhane
+Aristotle Athari|athari
+Chris Redd
+Emil Wakim|wakim
+Devon Walker
+Terry Sweeney
+Paul Brittain
+Jerry Minor
+Tony Rosato|rosato
+Tim Kazurinsky|kazurinsky
+Mike O'Brien|mike obrien
+Finesse Mitchell
+Matthew Laurance
+Fred Wolf
+A. Whitney Brown|a whitney brown
+Brooks Wheelan|wheelan
+John Milhiser
+Luke Null
+Dean Edwards
+Gary Kroeger|kroeger
+Jeff Richards
+Dan Vitale
 Patrick Weathers
 """, """
 Kevin Hart

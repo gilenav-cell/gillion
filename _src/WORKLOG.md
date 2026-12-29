@@ -1329,3 +1329,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - pvrank: for non-people lists, "strict" candidates = pages titled exactly Answer_(...hint...) (franchise/film series excluded); film lists with a decade in the question prefer the page whose year is in the decade, and fall back to the bare-title page when only out-of-decade remakes exist. TV hints no longer include bare 'series'/'franchise'. mism.py <ds...> = mismatch check.
 - Done day 6 (1 Jan): d_2000smovies d_nbaguards d_guitarists d_realitycomp. d_breakfast NOT done (word frequency is a bad measure: Water/Long John top) - stays hand-ranked, like d_notchoc.
 - NEXT: day 7 (d_mnames --kind name, d_2010smovies, d_nfldefense, d_sitdown [restaurants: try wiki hints restaurant,chain], d_africa [countries: wiki no hints]), day 8, 9...
+
+## Build 252 shipped (29 Dec ~10:25am ET)
+- Done day 7 (2 Jan): d_mnames(name) d_2010smovies d_nfldefense d_africa(wiki, no hints; animal page fixes). d_sitdown NOT done (restaurant chains: 40 unresolved, many wrong pages like Shogun/Bonanza/Sakura) - stays hand-ranked.
+- pvrank: score/soundtrack/character pages excluded from strict and from the fallback when a bare-title page exists.
+- Hand-ranked-only so far (no public measure): d_notchoc, d_breakfast, d_sitdown.
+- NEXT: day 8 (d_2000ssongs [MULTI review by decade], d_hitters, d_namerica [animals wiki], d_snlmen [people; hints actor,comedian], d_cookout [things -> skip]), day 9 (d_snames name, d_pre80movies, d_nbabigs, d_cartoons, d_garage skip?), then 10+.
