@@ -8869,6 +8869,7 @@ Soleil
 Soraya
 Star|starr
 Stevie
+Salvatore
 Storm
 Sunny
 Sybil
@@ -8881,6 +8882,7 @@ Scotty
 Seamus
 Sergei
 Shepherd
+Serenity
 Sid
 Sinclair
 Slade
@@ -8894,6 +8896,14 @@ Sapphire
 Saskia
 Shoshana
 Sigrid
+Sade
+Santana
+Scottie
+Stu
+Sami
+Seymour
+Stacie
+Stefanie
 Siobhan
 Starla
 Sunshine
@@ -8907,6 +8917,19 @@ Shayna
 Shira
 Shreya
 Sidra
+Sahara
+Shia
+Salem
+Samira
+Sanjay
+Selina
+Shana
+Sherrie
+Shonda
+Sigourney
+Stefani
+Susana
+Syd
 Signe
 Silvia
 Sinead
@@ -8918,25 +8941,39 @@ Sookie
 Stormi|stormy
 Sylvie
 Saanvi
-Sabina
-Sabine
+Stone
+Sy
+Sandeep
+Sanford
+Saundra
+Selene
+Shanna
+Sharron
+Shayne
+Stefano
+Steffi
 Sable
-Sacha
-Sade
 Sadia
 Safiya
-Sahara
 Sakura
 Salome
 Sanaa
-Santana
 Saniya|saniyah
 Sarina
+Sabina
+Sabine
+Sacha
+Severus
+Shae
+Shaina
+Shep
+Sibyl
+Siegfried
+Stanford
 Satchel
 Savion
 Saxon
 Schuyler
-Scottie
 Seb
 Semaj
 Seneca
@@ -8944,13 +8981,14 @@ Serge
 Sevyn|seven
 Shad
 Shai
+September
+Sian
 Shamar
 Shaquan
 Sharif|shareef
 Shelton
 Shem
 Sherwood
-Shia
 Shlomo
 Sigmund
 Silvio
@@ -8960,78 +8998,40 @@ Skeet
 Spiro
 Stavros
 Stetson
-Stone
-Stu
 Sunil
 Suresh
-Sy
 Sadiq
 Saffron
 Said
-Salem
 Salena
 Salim
-Salvatore
-Sami
-Samira
 Sancho
 Sander
-Sandeep
-Sanford
-Sanjay
 Sarita
-Saundra
 Sayid
-Selene
 Selim
-Selina
 Sephora
-September
-Serenity
-Severus
-Seymour
 Shadrach
-Shae
-Shaina
-Shana
 Shanae
 Shandra
 Shaniqua
-Shanna
 Shantel
 Sharla
 Sharlene
-Sharron
 Shasta
 Shaunna
 Shavon
-Shayne
-Shep
-Sherrie
 Sheryll
 Shirin
 Shiv
 Shona
-Shonda
-Sian
-Sibyl
-Siegfried
-Sigourney
 Sione
 Snow
 Socorro
 Soledad
 Sophronia
-Stacie
-Stanford
 Stanton
-Stefani
-Stefanie
-Stefano
-Steffi
-Susana
 Swati
-Syd
 Sylvain
 """, """
 Cindy
@@ -9159,6 +9159,64 @@ The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre
 Night of the Living Dead
 Rosemary's Baby|rosemarys baby
 The Omen|omen
+Doctor Zhivago|dr zhivago
+Cleopatra
+Spartacus
+Fiddler on the Roof
+Cabaret
+The King and I|king and i
+Oklahoma!|oklahoma
+Funny Girl
+Goldfinger
+Dr. No|dr no
+The Pink Panther|pink panther
+Cool Hand Luke
+The Dirty Dozen|dirty dozen
+True Grit
+The Searchers|searchers
+High Noon
+Jaws 2
+The Towering Inferno|towering inferno
+The Poseidon Adventure|poseidon adventure
+Logan's Run|logans run
+Soylent Green
+Westworld
+Star Trek: The Motion Picture|star trek the motion picture|star trek
+Mad Max
+The Warriors|warriors
+Escape from Alcatraz
+The Jerk|jerk
+Up in Smoke
+Freaky Friday
+The Love Bug|love bug|herbie
+Old Yeller
+Swiss Family Robinson
+Pete's Dragon|petes dragon
+Bedknobs and Broomsticks
+The Parent Trap|parent trap
+A Star Is Born|star is born
+The Way We Were|way we were
+Manhattan
+Dawn of the Dead
+Invasion of the Body Snatchers
+The Day the Earth Stood Still|day the earth stood still
+Godzilla
+Seven Samurai
+Metropolis
+Nosferatu
+Giant
+From Here to Eternity
+The African Queen|african queen
+Arsenic and Old Lace
+The Philadelphia Story|philadelphia story
+Harvey
+The Music Man|music man
+A Hard Day's Night|a hard days night
+Yellow Submarine
+Woodstock
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
+Tommy
+Hair
 Enter the Dragon
 Network
 All the President's Men|all the presidents men
@@ -9187,62 +9245,25 @@ Modern Times
 City Lights
 The Great Dictator|great dictator
 Duck Soup
-Doctor Zhivago|dr zhivago
-Cleopatra
-Spartacus
 Oliver!|oliver
-Fiddler on the Roof
-Cabaret
-The King and I|king and i
-Oklahoma!|oklahoma
 An American in Paris|american in paris
-Funny Girl
-Goldfinger
-Dr. No|dr no
 From Russia with Love
 Thunderball
 Live and Let Die
-The Pink Panther|pink panther
 The Apartment|apartment
 Guess Who's Coming to Dinner|guess whos coming to dinner
 In the Heat of the Night
-Cool Hand Luke
-The Dirty Dozen|dirty dozen
-True Grit
-The Searchers|searchers
-High Noon
 Shane
 Stagecoach
 Rio Bravo
 The Longest Day|longest day
 Tora! Tora! Tora!|tora tora tora
-Jaws 2
-The Towering Inferno|towering inferno
-The Poseidon Adventure|poseidon adventure
 Airport
 Earthquake
-Logan's Run|logans run
-Soylent Green
-Westworld
-Star Trek: The Motion Picture|star trek the motion picture|star trek
-Mad Max
-The Warriors|warriors
-Escape from Alcatraz
-The Jerk|jerk
-Up in Smoke
 Heaven Can Wait
-Freaky Friday
-The Love Bug|love bug|herbie
-Old Yeller
-Swiss Family Robinson
 20,000 Leagues Under the Sea|20000 leagues under the sea
-Pete's Dragon|petes dragon
-Bedknobs and Broomsticks
-The Parent Trap|parent trap
 Pollyanna
 The Shaggy Dog|shaggy dog
-A Star Is Born|star is born
-The Way We Were|way we were
 Paper Moon
 The Last Picture Show|last picture show
 Five Easy Pieces
@@ -9251,34 +9272,23 @@ Barry Lyndon
 The Conversation|conversation
 Nashville
 Being There
-Manhattan
 Norma Rae
 The China Syndrome|china syndrome
 Coming Home
 Midnight Express
-Dawn of the Dead
-Invasion of the Body Snatchers
-The Day the Earth Stood Still|day the earth stood still
 Forbidden Planet
 The Thing from Another World
-Godzilla
-Seven Samurai
 Rashomon
 The Seventh Seal|seventh seal
 La Dolce Vita
 8½|8 1/2
 Bicycle Thieves
-Metropolis
-Nosferatu
 The Jazz Singer|jazz singer
 The Gold Rush|gold rush
 The General|general
 Safety Last!|safety last
 The Kid|kid
-Giant
 East of Eden
-From Here to Eternity
-The African Queen|african queen
 The Treasure of the Sierra Madre|treasure of the sierra madre
 The Third Man|third man
 Notorious
@@ -9286,20 +9296,10 @@ Rebecca
 Strangers on a Train
 Dial M for Murder
 To Catch a Thief
-Arsenic and Old Lace
-The Philadelphia Story|philadelphia story
 Bringing Up Baby
 His Girl Friday
-Harvey
-The Music Man|music man
 Bye Bye Birdie
-A Hard Day's Night|a hard days night
-Yellow Submarine
 Help!|help
-Woodstock
-The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Tommy
-Hair
 """, """
 The Empire Strikes Back|empire strikes back
 Raiders of the Lost Ark
@@ -9454,6 +9454,51 @@ Chet Holmgren|chet|holmgren
 Evan Mobley|mobley
 Jaren Jackson Jr.|jaren jackson|jjj
 Brandon Ingram|ingram
+DeMarcus Cousins|boogie|cousins
+David West
+Serge Ibaka|ibaka
+Shawn Marion|marion|the matrix
+Andrei Kirilenko|ak-47
+Hedo Turkoglu|turkoglu
+Josh Smith
+Danny Granger|granger
+Tayshaun Prince|tayshaun
+Richard Jefferson
+Bruce Bowen|bowen
+Jamaal Wilkes|wilkes
+Bob Lanier|lanier
+Derrick Coleman
+Juwan Howard
+Glen Rice
+Vin Baker
+Anthony Mason
+Dolph Schayes
+Bill Bradley
+Tom Heinsohn
+Billy Cunningham
+Jamal Mashburn|mashburn
+Chris Mullin|mullin
+Danny Manning
+Antoine Walker
+Andrew Bogut
+Al Jefferson
+Caron Butler
+Rudy Gay
+Paul Millsap
+Boris Diaw
+P.j. Tucker|pj tucker
+Trevor Ariza
+Jerami Grant
+Jonas Valanciunas
+Bobby Portis
+Naz Reid
+Amen Thompson
+Brandon Miller
+Ivica Zubac
+Isaiah Hartenstein
+Mike Miller
+Brian Scalabrine|white mamba
+Bryant Reeves|big country
 Julius Randle|randle
 Lauri Markkanen|markkanen
 Kristaps Porzingis|porzingis
@@ -9511,153 +9556,108 @@ Kevin Willis
 Dale Davis
 Antonio Davis
 Marcus Camby|camby
+Paul Arizin
+Otis Thorpe
+Terry Cummings
+Sam Perkins
+Tom Gugliotta
+Keith Van Horn
+Eddy Curry
+Emeka Okafor
+Chandler Parsons
+Jabari Parker
+Enes Kanter Freedom|enes kanter
+Montrezl Harrell
+Rui Hachimura
+Jaden McDaniels
+Herb Jones
+Keegan Murray
+Walker Kessler
+Dereck Lively II|dereck lively
+Mitchell Robinson
+Jae Crowder
+Taj Gibson
+Kenneth Faried|manimal
+Danilo Gallinari
+Nicolas Batum
+Mehmet Okur
+Greg Ostertag
+Will Perdue
+Bill Wennington
+Brian Grant
+Michael Olowokandi
+Joe Smith
+Hasheem Thabeet
+Adam Morrison
 Theo Ratliff|ratliff
 Kendrick Perkins|perkins|perk
 Glen Davis|big baby
 Tristan Thompson
 JaVale McGee|mcgee
-DeMarcus Cousins|boogie|cousins
 Andre Drummond|drummond
 Hassan Whiteside|whiteside
 Jusuf Nurkic|nurkic
 Deandre Ayton|ayton
-David West
 Mo Bamba|bamba
-Serge Ibaka|ibaka
 Nene
 Anderson Varejao|varejao
 Zydrunas Ilgauskas|ilgauskas|big z
-Shawn Marion|marion|the matrix
 Rashard Lewis
-Andrei Kirilenko|ak-47
-Hedo Turkoglu|turkoglu
-Josh Smith
-Danny Granger|granger
 Gerald Wallace
-Tayshaun Prince|tayshaun
 John Salley
-Richard Jefferson
-Bruce Bowen|bowen
 Sean Elliott
 Cedric Maxwell|cornbread maxwell
-Jamaal Wilkes|wilkes
 Bobby Jones
 Maurice Lucas
-Bob Lanier|lanier
 Kiki VanDeWeghe|kiki vandeweghe
 Clifford Robinson|uncle cliffy
-Derrick Coleman
-Juwan Howard
-Glen Rice
-Vin Baker
-Anthony Mason
 Kurt Thomas
 P.J. Brown|pj brown
-Dolph Schayes
-Bill Bradley
-Tom Heinsohn
-Billy Cunningham
 Marques Johnson
-Jamal Mashburn|mashburn
-Chris Mullin|mullin
 Bobby Dandridge|bob dandridge
 Gus Johnson
 Chet Walker
-Paul Arizin
 Ed Macauley
 Neil Johnston
 Clyde Lovellette
 Zelmo Beaty
 Bailey Howell
 Tom Sanders|satch sanders
-Otis Thorpe
-Terry Cummings
 Wayman Tisdale
 Jerome Kersey
 Kevin Duckworth
-Sam Perkins
-Danny Manning
 Cedric Ceballos
-Tom Gugliotta
-Antoine Walker
-Keith Van Horn
-Eddy Curry
-Andrew Bogut
-Emeka Okafor
-Al Jefferson
-Caron Butler
-Rudy Gay
 Derrick Favors
-Paul Millsap
 Nick Collison
 Tiago Splitter
-Boris Diaw
 Matt Bonner
-P.j. Tucker|pj tucker
-Trevor Ariza
-Chandler Parsons
-Jabari Parker
-Jerami Grant
 John Collins
-Jonas Valanciunas
-Enes Kanter Freedom|enes kanter
-Montrezl Harrell
-Bobby Portis
-Rui Hachimura
-Jaden McDaniels
-Naz Reid
-Herb Jones
 Trey Murphy III|trey murphy
-Keegan Murray
 Jabari Smith Jr.
-Amen Thompson
 Ausar Thompson
 Zaccharie Risacher
 Alex Sarr
-Brandon Miller
-Walker Kessler
-Ivica Zubac
 Daniel Gafford
-Dereck Lively II|dereck lively
-Isaiah Hartenstein
-Mitchell Robinson
 Nic Claxton
 Onyeka Okongwu
 Kel'el Ware
 Donovan Clingan
-Mike Miller
 James Posey
-Brian Scalabrine|white mamba
 Kelly Olynyk
-Jae Crowder
 Marcus Morris
 Markieff Morris
 Thaddeus Young
-Taj Gibson
-Kenneth Faried|manimal
-Danilo Gallinari
 Wilson Chandler
-Nicolas Batum
-Mehmet Okur
 Drew Gooden
-Bryant Reeves|big country
-Greg Ostertag
 Bison Dele|brian williams
-Will Perdue
 Stacey King
-Bill Wennington
 Jud Buechler
-Brian Grant
 Erick Dampier
 Samuel Dalembert
 Brendan Haywood
 Jason Collins
 Raef LaFrentz
-Michael Olowokandi
-Joe Smith
 Tyrus Thomas
-Hasheem Thabeet
-Adam Morrison
 """, """
 Michael Jordan|jordan|mj
 Stephen Curry|steph curry|curry|steph
@@ -9845,6 +9845,47 @@ Wonder Pets!|wonder pets
 Go, Diego, Go!|go diego go
 Team Umizoomi
 Bubble Guppies
+Celebrity Deathmatch
+Clone High
+Drawn Together
+F Is for Family
+Disenchantment
+Paradise PD
+Brickleberry
+Central Park
+The Great North|great north
+Velma
+Final Space
+Close Enough
+Smiling Friends
+Primal
+Love, Death & Robots|love death and robots
+Blue Eye Samurai
+Hazbin Hotel
+Helluva Boss
+Inside Job
+Star Wars Rebels|rebels
+The Bad Batch|bad batch|star wars the bad batch
+One Punch Man
+Over the Garden Wall
+Tokyo Ghoul
+Code Geass
+Mob Psycho 100
+Dan Da Dan|dandadan
+Solo Leveling
+Frieren|frieren beyond journeys end
+Sword Art Online|sao
+JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
+Hunter x Hunter
+Dr. Stone|dr stone
+Black Clover
+Haikyu!!|haikyu
+Neon Genesis Evangelion|evangelion
+Chainsaw Man
+Yu Yu Hakusho
+Rurouni Kenshin
+Inuyasha
+What If...?|what if
 Max & Ruby|max and ruby
 Wild Kratts
 Cyberchase
@@ -9924,119 +9965,124 @@ Felix the Cat
 Woody Woodpecker
 Heathcliff
 Muppet Babies
-The Head|head
-Undergrads
-Celebrity Deathmatch
-Station Zero
-The Oblongs|oblongs
-Family Dog
-Capitol Critters
-Clone High
-Fish Police
-Bob and Margaret
-The Brak Show|brak show
-Frisky Dingo
-Drawn Together
-Tom Goes to the Mayor
-12 oz. Mouse|12 oz mouse
-Perfect Hair Forever
-Xavier: Renegade Angel|xavier renegade angel
 Squidbillies
-Minoriteam
-Stroker & Hoop|stroker and hoop
-Lucy, the Daughter of the Devil|lucy the daughter of the devil
-Titan Maximum
 Tuca & Bertie|tuca and bertie
-Mary Shelley's Frankenhole|mary shelleys frankenhole|frankenhole
-China, IL|china il
 Black Dynamite
 Mike Tyson Mysteries
-F Is for Family
-Tigtone
-The Shivering Truth|shivering truth
-Ballmastrz: 9009|ballmastrz 9009|ballmastrz
-Hot Streets
-Disenchantment
-YOLO: Crystal Fantasy|yolo crystal fantasy|yolo
-Royal Crackers
-Unicorn: Warriors Eternal|unicorn warriors eternal
 My Adventures with Superman
-Paradise PD
-Kite Man: Hell Yeah!|kite man hell yeah|kite man
 Creature Commandos
 The Legend of Vox Machina|legend of vox machina
-Farzar
-Brickleberry
-Hoops
-Chicago Party Aunt
 The Midnight Gospel|midnight gospel
+HouseBroken
+Human Resources
+Duncanville
+Bless the Harts
+Batman: Caped Crusader|batman caped crusader|caped crusader
+Castlevania: Nocturne|castlevania nocturne|nocturne
+Cyberpunk: Edgerunners|cyberpunk edgerunners|edgerunners
+Masters of the Universe: Revelation|masters of the universe revelation
+Scavengers Reign
+Krapopolis
+Mr. Pickles|mr pickles
+Superjail!|superjail
+Moral Orel
+Ugly Americans
+Dan Vs.|dan vs
+The Awesomes|awesomes
+The PJs|pjs
+The Goode Family|goode family
+Mission Hill
+Ghost in the Shell: Stand Alone Complex|ghost in the shell stand alone complex|stand alone complex
+Trigun
+Samurai Champloo
+Spawn|todd mcfarlanes spawn
+Berserk
+Hellsing
+Aeon Flux|on flux
+Black Lagoon
+Vinland Saga
+Re:Zero|re zero
+Konosuba
+Kaguya-sama: Love Is War|kaguya sama love is war|love is war
+Gintama
+Fist of the North Star
+Devilman Crybaby
+Parasyte|parasyte the maxim
+Psycho-Pass|psycho pass
+Erased
+Made in Abyss
+The Promised Neverland|promised neverland
+Baki
+Fire Force
+Blue Lock
+Initial D
+Great Teacher Onizuka|gto
+FLCL|fooly cooly
+Elfen Lied
+Afro Samurai
+Ranma ½|ranma|ranma 1 2
+Star Trek: Lower Decks|star trek lower decks|lower decks
+Lupin the Third|lupin iii
+Space Dandy
+Kill la Kill
+Gurren Lagann
+Aggretsuko
+Beastars
+Delicious in Dungeon|dungeon meshi
+The Apothecary Diaries|apothecary diaries
+Oshi no Ko
+Unicorn: Warriors Eternal|unicorn warriors eternal
+Kite Man: Hell Yeah!|kite man hell yeah|kite man
 Carol & the End of the World|carol and the end of the world
-Central Park
+The Oblongs|oblongs
+The Brak Show|brak show
 Undone
 Koala Man
 Hit-Monkey|hit monkey
 M.O.D.O.K.|modok
-The Great North|great north
 Crossing Swords
-HouseBroken
-Human Resources
 Grimsburg
 Universal Basic Guys
-Duncanville
 Praise Petey
 Fired on Mars
-Velma
-Final Space
-Bless the Harts
 Marvel Zombies
 Digman!|digman
 Captain Fall
 Everybody Still Hates Chris
-Close Enough
 Haunted Hotel
+Frisky Dingo
+Tom Goes to the Mayor
 The Second Best Hospital in the Galaxy|second best hospital in the galaxy
 Sausage Party: Foodtopia|sausage party foodtopia|foodtopia
-Smiling Friends
-Batman: Caped Crusader|batman caped crusader|caped crusader
 Twilight of the Gods
 Terminator Zero
 Tomb Raider: The Legend of Lara Croft|tomb raider the legend of lara croft
-Primal
-Castlevania: Nocturne|castlevania nocturne|nocturne
 Devil May Cry
-Cyberpunk: Edgerunners|cyberpunk edgerunners|edgerunners
 Dota: Dragon's Blood|dota dragons blood|dragons blood
-Masters of the Universe: Revelation|masters of the universe revelation
 Blood of Zeus
 Trese
 Yasuke
-Love, Death & Robots|love death and robots
 Agent Elvis
 Q-Force|q force
 Saturday Morning All Star Hits!|saturday morning all star hits
 Animals.|animals
-Blue Eye Samurai
 The Life & Times of Tim|life and times of tim
 The Ricky Gervais Show|ricky gervais show
 Spicy City
 Stressed Eric
-Scavengers Reign
 Monkey Dust
 2DTV
 Pond Life
 Bromwell High
-Hazbin Hotel
 Modern Toss
 Crapston Villas
 Rex the Runt
 Exploding Kittens
 Angry Kid
-Helluva Boss
 Creature Comforts
 I Am Not an Animal
 Popetown
 Full English
-Inside Job
 Bro'town|brotown|bro town
 Freak Show
 Kid Notorious
@@ -10045,115 +10091,69 @@ Shorties Watchin' Shorties|shorties watchin shorties
 Lil' Bush|lil bush
 Neighbors from Hell
 Glenn Martin, DDS|glenn martin dds
-Krapopolis
 Sit Down, Shut Up|sit down shut up
 Allen Gregory
 Bordertown
 Golan the Insatiable
-Mr. Pickles|mr pickles
 Axe Cop
 Lucas Bros. Moving Co.|lucas bros moving co
 High School USA!|high school usa
 Major Lazer
-Superjail!|superjail
 Stone Quackers
 Son of Zorn
 Jeff & Some Aliens|jeff and some aliens
 Legends of Chamberlain Heights
-Moral Orel
 TripTank
 Moonbeam City
 Unsupervised
 Chozen
-Ugly Americans
 Good Vibes
-Dan Vs.|dan vs
-The Awesomes|awesomes
 Mother Up!|mother up
-The PJs|pjs
 Fugget About It
 Crash Canyon
-The Goode Family|goode family
+The Head|head
+Undergrads
+Station Zero
+Family Dog
+Capitol Critters
+Fish Police
+Bob and Margaret
+12 oz. Mouse|12 oz mouse
+Perfect Hair Forever
+Xavier: Renegade Angel|xavier renegade angel
+Minoriteam
+Stroker & Hoop|stroker and hoop
+Lucy, the Daughter of the Devil|lucy the daughter of the devil
+Titan Maximum
+Mary Shelley's Frankenhole|mary shelleys frankenhole|frankenhole
+China, IL|china il
+Tigtone
+The Shivering Truth|shivering truth
+Ballmastrz: 9009|ballmastrz 9009|ballmastrz
+Hot Streets
+YOLO: Crystal Fantasy|yolo crystal fantasy|yolo
+Royal Crackers
+Farzar
+Hoops
+Chicago Party Aunt
 Wait Till Your Father Gets Home
 God, the Devil and Bob|god the devil and bob
 Where's Huddles?|wheres huddles
-Star Wars Rebels|rebels
-The Bad Batch|bad batch|star wars the bad batch
 Infinity Train
-Mission Hill
-Ghost in the Shell: Stand Alone Complex|ghost in the shell stand alone complex|stand alone complex
-Trigun
-Samurai Champloo
-One Punch Man
-Spawn|todd mcfarlanes spawn
 The Maxx|maxx
-Over the Garden Wall
-Tokyo Ghoul
-Berserk
-Hellsing
-Aeon Flux|on flux
-Black Lagoon
-Code Geass
 Steins
-Mob Psycho 100
 Liquid Television
-Vinland Saga
-Dan Da Dan|dandadan
 Downtown
-Solo Leveling
-Frieren|frieren beyond journeys end
-Sword Art Online|sao
-Re:Zero|re zero
-Konosuba
-Kaguya-sama: Love Is War|kaguya sama love is war|love is war
-Gintama
-JoJo's Bizarre Adventure|jojos bizarre adventure|jojo
-Fist of the North Star
-Devilman Crybaby
-Parasyte|parasyte the maxim
-Psycho-Pass|psycho pass
-Erased
-Made in Abyss
-The Promised Neverland|promised neverland
 Dorohedoro
-Baki
 Kengan Ashura
-Hunter x Hunter
 Golden Kamuy
-Dr. Stone|dr stone
-Fire Force
-Black Clover
-Blue Lock
-Haikyu!!|haikyu
-Initial D
-Great Teacher Onizuka|gto
-Neon Genesis Evangelion|evangelion
-FLCL|fooly cooly
 Serial Experiments Lain|lain
 Paranoia Agent
-Elfen Lied
 Gantz
-Afro Samurai
 The Big O|big o
 Outlaw Star
-Chainsaw Man
-Yu Yu Hakusho
-Rurouni Kenshin
-Inuyasha
-Ranma ½|ranma|ranma 1 2
-Star Trek: Lower Decks|star trek lower decks|lower decks
-Lupin the Third|lupin iii
-Space Dandy
-Kill la Kill
-Gurren Lagann
-What If...?|what if
-Aggretsuko
-Beastars
 Odd Taxi
 Ranking of Kings
-Delicious in Dungeon|dungeon meshi
-The Apothecary Diaries|apothecary diaries
-Oshi no Ko
 Bocchi the Rock!|bocchi the rock
 Common Side Effects
 Lycoris Recoil
@@ -10251,6 +10251,10 @@ Work gloves|gloves
 Safety glasses|goggles
 Sandpaper
 Paint brushes|paintbrush|paint brush
+Grill|bbq grill
+Shelves|shelving
+Bucket
+Tool chest
 Paint roller|roller
 Drop cloth
 Flashlight
@@ -10261,6 +10265,10 @@ Bungee cords|bungee cord
 Zip ties
 Chain
 Padlock|lock
+Lawn chairs|folding chairs
+Motorcycle
+Tarp
+Truck|pickup truck
 Hoe
 Trowel
 Pruning shears|pruners|clippers|loppers
@@ -10271,6 +10279,18 @@ Potting soil|soil|mulch
 Flower pots|pots|planters
 Grass seed
 Weed killer|roundup
+Wagon
+Sled
+Freezer|deep freezer|chest freezer
+Pegboard
+Step stool
+Antifreeze
+Nail gun
+Hacksaw
+Lumber|scrap wood|wood|2x4
+Rags|shop rags
+Push broom
+Cabinets
 Bug spray|insecticide
 Pitchfork
 Post hole digger
@@ -10280,6 +10300,13 @@ Chisel
 File
 Clamps|c-clamp
 Vise
+Car wax
+Miter saw
+Boat
+Hooks
+Bike rack
+Electrical tape
+Fire extinguisher
 Socket set|sockets|ratchet|socket wrench
 Allen wrench|allen wrenches|hex key
 Utility knife|box cutter
@@ -10290,72 +10317,57 @@ Stud finder
 Circular saw
 Jigsaw
 Table saw
+Dustpan
+Mop
+Vacuum
+Wire|electrical wire
+Trash bags
+Washer and dryer|washer|dryer
+Weights|dumbbells|weight bench
+Beer fridge|refrigerator|fridge|second fridge
 Sander
 Grinder|angle grinder
 Router
 Pressure washer|power washer
 Generator
-Lawn chairs|folding chairs
-Grill|bbq grill
 Propane tank|propane
 Charcoal
 Firewood
+Water heater
 Kayak
 Canoe
-Motorcycle
 ATV|four wheeler
 Stroller
-Wagon
-Sled
 Pool toys|pool floats
-Freezer|deep freezer|chest freezer
-Shelves|shelving
-Pegboard
+Dog food
+Breaker box|fuse box|circuit breaker
+Punching bag
+Treadmill
 Sawhorses|sawhorse
-Step stool
 Hand truck|dolly
-Tarp
 Mousetrap|mouse trap
-Car wax
 Sponge
-Bucket
 Funnel
-Antifreeze
 Windshield washer fluid|wiper fluid
 Bike pump|tire pump
 Tire iron|lug wrench
 Battery charger
 Welder
-Nail gun
-Miter saw
-Hacksaw
 Bolt cutters
 Wire cutters
 Paint thinner
 Wood stain|stain
-Lumber|scrap wood|wood|2x4
 PVC pipe|pipe
 Edger
 Tiller|rototiller
 Spreader
 Pool chemicals|chlorine
 Oil pan|drain pan
-Rags|shop rags
 Ear protection|earmuffs
 Dust mask|respirator
 Shop light|work light
-Truck|pickup truck
-Boat
 Trailer
 Golf cart
-Push broom
-Dustpan
-Mop
-Vacuum
-Tool chest
-Cabinets
-Hooks
-Bike rack
 Car seat
 Jump starter
 Tire gauge|tire pressure gauge
@@ -10366,27 +10378,15 @@ Paint sprayer
 Heat gun
 Soldering iron
 Multimeter|voltmeter
-Wire|electrical wire
-Electrical tape
 Kneepads|knee pads
 Hard hat
-Trash bags
 Kitty litter
 Bird seed
-Dog food
 Pet carrier|dog crate
-Fire extinguisher
 First aid kit
-Water heater
 Furnace
-Washer and dryer|washer|dryer
-Breaker box|fuse box|circuit breaker
-Punching bag
-Weights|dumbbells|weight bench
-Treadmill
 Ping pong table
 Dartboard
-Beer fridge|refrigerator|fridge|second fridge
 """, """
 Bed
 Couch|sofa
