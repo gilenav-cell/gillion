@@ -5956,6 +5956,7 @@ Maxine
 Mckenna
 Meadow
 Melinda
+Michele
 Melody
 Mercedes
 Mildred
@@ -5970,6 +5971,11 @@ Marcella
 Margarita
 Maribel
 Marlo
+Maddie
+Marion
+Matilda
+Meg
+Miley
 Marnie
 Melania
 Melina
@@ -5984,6 +5990,14 @@ Miracle
 Mitzi
 Moana
 Myla
+Madonna
+Marcy|marci
+Margie
+Marianne|maryann|mary ann
+Mimi
+Marisa
+Martina
+Mo
 Mack|mac
 Maddox
 Malachi
@@ -5999,6 +6013,22 @@ Morris
 Murray
 Mordecai
 Mustafa
+Magdalena
+Maia
+Makenna
+Marcie
+Maryam|mariam
+Marta
+Meryl
+Marge
+Marla
+Meagan
+Merle
+Mikaela
+Moe
+Moises
+Mollie
+Myron
 Magnus
 Manny
 Marcel
@@ -6013,6 +6043,20 @@ Mel
 Merrick
 Mick
 Mikhail
+Marcela
+Marianna
+Markus
+Marlee
+Maud
+Maxim
+Maynard
+Micheal
+Michel
+Mika
+Moriah
+Mortimer
+Morton
+Myrna
 Misha
 Mort
 Moshe
@@ -6027,111 +6071,76 @@ Messiah
 Major
 Marcellus
 Marek
+Marius
+Massimo
+Melisa
+Mikael
 Mikey
 Mikel
 Milos
-Madonna
-Maddie
 Madge
 Mamie
-Marcy|marci
-Margie
-Marianne|maryann|mary ann
-Marion
 Maci
 Macon
 Madalyn
 Mads
-Magdalena
 Mahala
 Mahlon
-Maia
-Makenna
 Malala
 Malika
 Malina
 Manon
 Mansur
-Marcela
-Marcie
-Maryam|mariam
-Marta
 Maryjane|mary jane
-Matilda
 Mattie
-Meg
 Mei
 Merry
-Meryl
-Mimi
 Ming
 Minerva
 Montana
 Mckinley
 Maren
-Marge
 Margery
 Marguerite
 Mari
 Mirabelle
-Marianna
 Maricela
 Mariela
 Marietta
 Marigold
 Marika
 Marilee
-Marisa
 Maritza
-Marius
 Marjory
-Markus
-Marla
-Marlee
 Marlowe
 Marques
 Mars
-Martina
 Marva
 Marvel
 Marybeth
 Marylou
 Masha
-Massimo
 Mathilda
-Maud
 Maurine
-Maxim
 Maxie
 Maybelle
-Maynard
-Meagan
 Meera
 Mehmet
 Meir
 Melba
-Melisa
 Melva
 Mercer
-Merle
 Merrill
 Merritt
 Mervin
 Meyer
 Mica
 Michal
-Micheal
-Michel
-Michele
 Michelina
 Mickie
 Miesha
-Mika
-Mikaela
-Mikael
 Milagros
 Milena
-Miley
 Milford
 Millard
 Miller
@@ -6140,22 +6149,13 @@ Mireille
 Mirella
 Mireya
 Mirna
-Mo
 Modesto
-Moe
-Moises
-Mollie
 Monet
 Montserrat
 Morey
-Moriah
 Morley
-Mortimer
-Morton
 Moss
 Mykel
-Myrna
-Myron
 """, """
 Nathan
 Nancy
@@ -6255,6 +6255,35 @@ Life of Pi
 Les Miserables|les misérables|les mis
 Silver Linings Playbook
 12 Years a Slave|twelve years a slave
+Star Wars: The Rise of Skywalker|rise of skywalker
+Grown Ups
+Alice in Wonderland
+Iron Man 2
+Harry Potter and the Deathly Hallows|deathly hallows|harry potter and the deathly hallows part 2
+Breaking Dawn|twilight breaking dawn
+Brave
+Wreck-It Ralph|wreck it ralph
+The Hobbit|hobbit|the hobbit an unexpected journey
+Catching Fire|the hunger games catching fire
+Bird Box
+The Lion King|lion king
+Aladdin
+Beauty and the Beast
+Captain America: The First Avenger|captain america|the first avenger
+Captain America: The Winter Soldier|winter soldier
+Avengers: Age of Ultron|age of ultron
+Spider-Man: Far From Home|far from home
+The Amazing Spider-Man|amazing spider-man|amazing spiderman
+Despicable Me 2
+Monsters University
+Cars 2
+The Secret Life of Pets|secret life of pets
+Hotel Transylvania
+Pitch Perfect 2
+The Hangover Part II|hangover 2|the hangover part 2
+Fast Five
+The Fate of the Furious|fate of the furious
+The Karate Kid|karate kid
 American Hustle
 Her
 The Great Gatsby|great gatsby
@@ -6299,6 +6328,53 @@ Lady Bird
 Baby Driver
 Logan
 Thor: Ragnarok|ragnarok|thor ragnarok
+The Town|town
+Easy A
+Tron: Legacy|tron legacy
+Scott Pilgrim vs. the World|scott pilgrim
+Kick-Ass|kick ass
+Megamind
+Rango
+Rio
+Crazy, Stupid, Love|crazy stupid love
+Horrible Bosses
+Super 8
+Rise of the Planet of the Apes|planet of the apes
+X-Men: First Class|x men first class|first class
+Magic Mike
+Project X
+Looper
+This Is the End
+We're the Millers|were the millers
+The Heat|heat
+Captain Phillips
+Neighbors
+22 Jump Street
+Edge of Tomorrow
+Trainwreck
+Sully
+Central Intelligence
+Girls Trip
+Split
+To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+Game Night
+Booksmart
+Yesterday
+The Boss Baby|boss baby
+The Lorax|lorax
+Kung Fu Panda 2
+Mamma Mia! Here We Go Again|mamma mia here we go again|mamma mia 2
+Mary Poppins Returns
+Ocean's 8|oceans 8|oceans eight
+Hereditary
+Annabelle
+Insidious
+The Purge|purge
+Happy Death Day
+Zombieland: Double Tap|zombieland double tap
+Three Billboards Outside Ebbing, Missouri|three billboards
+Dallas Buyers Club
+The Fighter|fighter
 Spider-Man: Homecoming|spiderman homecoming|homecoming
 Star Wars: The Last Jedi|last jedi|the last jedi
 Jumanji: Welcome to the Jungle|jumanji welcome to the jungle|jumanji
@@ -6322,108 +6398,32 @@ Ford v Ferrari|ford vs ferrari
 Jojo Rabbit
 Rocketman
 Shazam!|shazam
-Star Wars: The Rise of Skywalker|rise of skywalker
 Hustlers
 Midsommar
 Uncut Gems
-The Town|town
-Easy A
-Grown Ups
-Alice in Wonderland
-Iron Man 2
-Tron: Legacy|tron legacy
-Scott Pilgrim vs. the World|scott pilgrim
-Kick-Ass|kick ass
-Megamind
-Harry Potter and the Deathly Hallows|deathly hallows|harry potter and the deathly hallows part 2
-Breaking Dawn|twilight breaking dawn
-Rango
-Rio
-Crazy, Stupid, Love|crazy stupid love
-Horrible Bosses
 Midnight in Paris
-Super 8
-Rise of the Planet of the Apes|planet of the apes
-X-Men: First Class|x men first class|first class
-Brave
-Wreck-It Ralph|wreck it ralph
-The Hobbit|hobbit|the hobbit an unexpected journey
-Magic Mike
-Project X
 Chronicle
-Looper
 The Perks of Being a Wallflower|perks of being a wallflower
-This Is the End
-We're the Millers|were the millers
-The Heat|heat
-Catching Fire|the hunger games catching fire
-Captain Phillips
 Prisoners
 Lone Survivor
-Neighbors
-22 Jump Street
-Edge of Tomorrow
 Nightcrawler
 Unbroken
 Selma
 Ex Machina
-Trainwreck
 Spy
 Sicario
 Room
 The Intern|intern
-Sully
-Central Intelligence
-Girls Trip
 Call Me by Your Name
-Split
 Eighth Grade
 Love, Simon|love simon
-To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
-Bird Box
-Game Night
 Tag
 Blockers
-Booksmart
 Good Boys
-Yesterday
-The Lion King|lion king
-Aladdin
-Beauty and the Beast
-Captain America: The First Avenger|captain america|the first avenger
-Captain America: The Winter Soldier|winter soldier
-Avengers: Age of Ultron|age of ultron
-Spider-Man: Far From Home|far from home
-The Amazing Spider-Man|amazing spider-man|amazing spiderman
-Despicable Me 2
-Monsters University
-Cars 2
-The Secret Life of Pets|secret life of pets
-The Boss Baby|boss baby
-Hotel Transylvania
-The Lorax|lorax
-Kung Fu Panda 2
-Mamma Mia! Here We Go Again|mamma mia here we go again|mamma mia 2
-Mary Poppins Returns
-Pitch Perfect 2
-The Hangover Part II|hangover 2|the hangover part 2
-Ocean's 8|oceans 8|oceans eight
-Fast Five
-The Fate of the Furious|fate of the furious
-Hereditary
-Annabelle
-Insidious
-The Purge|purge
-Happy Death Day
-Zombieland: Double Tap|zombieland double tap
-The Karate Kid|karate kid
-Three Billboards Outside Ebbing, Missouri|three billboards
 The Favourite|favourite|the favorite
 BlacKkKlansman|blackkklansman
 Roma
 Manchester by the Sea
-Dallas Buyers Club
-The Fighter|fighter
 """, """
 Avatar
 The Dark Knight|dark knight
@@ -6585,6 +6585,48 @@ Trevon Diggs
 Marshon Lattimore|lattimore
 Denzel Ward
 Xavien Howard
+Darren Woodson
+Leon Lett
+Chris Doleman
+Richard Seymour
+Mike Vrabel
+Joey Porter
+A.J. Hawk|aj hawk
+Mario Williams
+Brandon Graham
+Malcolm Jenkins
+Albert Haynesworth
+DeMarcus Lawrence
+Roy Williams
+Tom Jackson
+Elvis Dumervil
+Bobby Bell
+Buck Buchanan
+Willie Lanier
+Eric Weddle
+Matt Millen
+Vontaze Burfict
+Marlon Humphrey
+Tony Siragusa|goose
+Joe Haden
+Sam Mills
+Rickey Jackson
+Grady Jarrett
+Tommy Nobis
+Vita Vea
+Mark Gastineau
+Joe Klecko
+Justin Tuck
+Osi Umenyiora
+Carl Banks
+Harry Carson
+Rosey Grier
+Jonathan Allen
+Ryan Kerrigan
+Dexter Manley
+Derek Stingley Jr.|derek stingley
+Zack Baun
+Cooper DeJean
 Stephon Gilmore|gilmore
 Marcus Peters
 Patrick Peterson
@@ -6646,6 +6688,62 @@ Michael Bennett
 Cliff Avril|avril
 Robert Mathis|mathis
 Justin Houston
+Steve McMichael
+Wilber Marshall
+Ken Norton Jr.
+Greg Lloyd
+LaMarr Woodley
+Casey Hampton
+Kenny Clark
+Rashan Gary
+Eric Kendricks
+Anthony Barr
+Everson Griffen
+Xavier Rhodes
+K.j. Wright|kj wright
+Jordan Davis
+Troy Vincent
+Jeremiah Trotter
+Hugh Douglas
+Keith Bulluck
+Jaylon Smith
+Leighton Vander Esch
+Christian Wilkins
+Tremaine Edmunds
+Matt Milano
+Jordan Poyer
+Karl Mecklenburg
+Randy Gradishar
+Al Wilson
+Derrick Johnson
+Tamba Hali
+Neil Smith
+Melvin Ingram
+Fred Dean
+Carlos Dunlap
+Sam Hubbard
+Takeo Spikes
+Peter Boulware
+Chris McAlister
+Bart Scott
+Derrick Brown
+Jaycee Horn
+Jon Beason
+Pat Swilling
+Keith Brooking
+John Abraham
+Jessie Tuggle
+Shaquil Barrett
+Aaron Glenn
+Leonard Williams
+Antonio Pierce
+Jessie Armstead
+Daron Payne
+Charles Mann
+Kerby Joseph
+Brian Branch
+Jared Verse
+Quinyon Mitchell
 Cameron Wake|wake
 Chandler Jones
 Za'Darius Smith|zadarius smith
@@ -6656,152 +6754,54 @@ Thomas Davis
 Dont'a Hightower|donta hightower|hightower
 Jerod Mayo|mayo
 Brian Cushing|cushing
-Steve McMichael
-Wilber Marshall
 Otis Wilson
 Gary Fencik
-Ken Norton Jr.
-Darren Woodson
-Leon Lett
-Chris Doleman
-Greg Lloyd
 Levon Kirkland
 Carnell Lake
-Richard Seymour
-Mike Vrabel
-LaMarr Woodley
-Joey Porter
-Casey Hampton
 Nick Collins
-A.J. Hawk|aj hawk
-Kenny Clark
-Rashan Gary
-Eric Kendricks
-Anthony Barr
-Everson Griffen
-Xavier Rhodes
 Leonard Floyd
-K.j. Wright|kj wright
-Mario Williams
 Ezekiel Ansah
-Brandon Graham
-Jordan Davis
-Malcolm Jenkins
-Troy Vincent
-Jeremiah Trotter
-Hugh Douglas
-Albert Haynesworth
-Keith Bulluck
-DeMarcus Lawrence
-Jaylon Smith
-Leighton Vander Esch
-Roy Williams
 Terence Newman
 La'roi Glover
 Sam Madison
-Christian Wilkins
-Tremaine Edmunds
-Matt Milano
 Kyle Williams
-Jordan Poyer
-Karl Mecklenburg
-Randy Gradishar
-Tom Jackson
-Al Wilson
-Elvis Dumervil
-Derrick Johnson
-Tamba Hali
-Neil Smith
-Bobby Bell
-Buck Buchanan
-Willie Lanier
 Emmitt Thomas
 Johnny Robinson
 Curley Culp
-Eric Weddle
-Melvin Ingram
 Casey Hayward
 Leslie O'Neal
-Fred Dean
 Eric Allen
 Greg Townsend
 Otis Sistrunk
 Phil Villapiano
 George Atkinson
-Matt Millen
 Rod Martin
-Vontaze Burfict
-Carlos Dunlap
-Sam Hubbard
 Logan Wilson
 Ken Riley
 Lemar Parrish
 Tim Krumrie
 Reggie Williams
-Takeo Spikes
-Marlon Humphrey
 Justin Madubuike|nnamdi madubuike
-Peter Boulware
-Tony Siragusa|goose
 Sam Adams
 Michael McCrary
-Chris McAlister
-Bart Scott
-Joe Haden
 Michael Dean Perry
 Hanford Dixon
 Frank Minnifield
 Kawann Short
-Derrick Brown
-Jaycee Horn
 Kris Jenkins
 Dan Morgan
-Jon Beason
-Sam Mills
-Pat Swilling
-Rickey Jackson
-Grady Jarrett
 Deion Jones
-Keith Brooking
-John Abraham
-Jessie Tuggle
-Tommy Nobis
 Claude Humphrey
-Vita Vea
-Shaquil Barrett
 Hardy Nickerson
 Dexter Jackson
-Aaron Glenn
 Mo Lewis
-Mark Gastineau
-Joe Klecko
 Marty Lyons
-Leonard Williams
-Justin Tuck
-Osi Umenyiora
-Antonio Pierce
-Jessie Armstead
-Carl Banks
-Harry Carson
 Leonard Marshall
 Pepper Johnson
 Emlen Tunnell
 Andy Robustelli
-Rosey Grier
-Jonathan Allen
-Daron Payne
-Ryan Kerrigan
-Dexter Manley
-Charles Mann
 Dave Butz
 Chris Hanburger
-Derek Stingley Jr.|derek stingley
-Kerby Joseph
-Brian Branch
-Jared Verse
-Zack Baun
-Quinyon Mitchell
-Cooper DeJean
 """, """
 Tom Brady|brady
 Patrick Mahomes|mahomes
@@ -6874,7 +6874,6 @@ Ruth's Chris|ruths chris|ruth's chris steak house
 The Capital Grille|capital grille
 Morton's|mortons|morton's the steakhouse
 Fogo de Chao|fogo de chão|fogo
-Shells
 Texas de Brazil
 The Melting Pot|melting pot
 Dave & Buster's|dave and busters|dave & busters
@@ -6902,7 +6901,6 @@ Ponderosa
 Sizzler
 Big Boy|frisch's big boy|frischs|bobs big boy
 Johnny Rockets
-Piccadilly
 Steak 'n Shake|steak n shake|steak and shake
 Bar Louie
 Chuck E. Cheese|chuck e cheese
@@ -6910,7 +6908,6 @@ Houlihan's|houlihans
 Claim Jumper
 Black Angus
 Saltgrass Steak House|saltgrass
-Eureka!|eureka
 Cooper's Hawk|coopers hawk
 Brio|brio italian grille
 Bravo|bravo italian kitchen
@@ -6937,6 +6934,8 @@ Old Chicago
 Rock Bottom
 Gordon Biersch
 Tilted Kilt
+Tony Roma's|tony romas
+Fuddruckers
 Margaritaville|jimmy buffett's margaritaville
 Planet Hollywood
 Kura Sushi|kura
@@ -6951,6 +6950,9 @@ Famous Dave's|famous daves
 Smokey Bones
 Sonny's BBQ|sonnys bbq|sonnys
 Red Hot & Blue|red hot and blue
+Lone Star Steakhouse|lone star
+Giordano's|giordanos
+The Old Spaghetti Factory|old spaghetti factory
 Quaker Steak & Lube|quaker steak and lube
 Walk-On's|walk ons
 Mimi's Cafe|mimis cafe|mimis
@@ -6966,6 +6968,11 @@ Kings
 Le Peep
 Abuelo's|abuelos
 Uncle Julio's|uncle julios
+Lou Malnati's|lou malnatis
+Dickey's|dickeys
+Old Country Buffet|hometown buffet
+Howard Johnson's|howard johnsons|hojos
+Nando's|nandos
 Rosa Mexicano
 El Torito
 Chevys|chevys fresh mex
@@ -6980,6 +6987,14 @@ Houston's|houstons|hillstone
 Stoney River
 Charleston's|charlestons
 Cheeseburger in Paradise
+Johnny Carino's|johnny carinos|carinos
+Gino's East|ginos east
+Grimaldi's|grimaldis
+Shakey's|shakeys
+Mission BBQ
+Max & Erma's|max and ermas
+Luby's|lubys
+Souplantation|sweet tomatoes
 Islands
 Lucille's|lucilles
 Wood Ranch
@@ -6991,73 +7006,67 @@ Shogun
 Kobe Japanese Steakhouse|kobe
 Sakura
 Bertucci's|bertuccis
-Plaza Azteca
 Ninety Nine|99 restaurant|ninety nine restaurant
-Ryan's|ryans
+Peter Piper Pizza|peter piper
+Showbiz Pizza|showbiz
+Wild Wing Cafe
+Damon's|damons
+Ground Round
+The Boiling Crab|boiling crab
+True Food Kitchen
+Boston Pizza
+Metro Diner
 Coco's|cocos|cocos bakery
 Carrows
 Norms
 Bakers Square
-Johnny Carino's|johnny carinos|carinos
 Spaghetti Warehouse
-Lone Star Steakhouse|lone star
 Colton's|coltons
-Tony Roma's|tony romas
-Giordano's|giordanos
-Lou Malnati's|lou malnatis
-Gino's East|ginos east
-Grimaldi's|grimaldis
 Anthony's Coal Fired Pizza|anthonys coal fired pizza|anthonys
-Shakey's|shakeys
+Ryan's|ryans
+Pluckers
+Keke's|kekes|kekes breakfast cafe
+Wagamama
+Wetherspoons|wetherspoon|spoons
+Swiss Chalet
+The Keg|keg
+Gyu-Kaku|gyu kaku
 Mr. Gatti's|mr gattis|gattis
 Happy Joe's|happy joes
-Peter Piper Pizza|peter piper
-Showbiz Pizza|showbiz
 El Chico
 Mi Cocina
 Cantina Laredo
-Dickey's|dickeys
-Mission BBQ
 City Barbeque|city bbq
 Rudy's|rudys|rudys bbq
 Jim 'N Nick's|jim n nicks
 Corky's|corkys
-Wild Wing Cafe
 Hurricane Grill & Wings|hurricane grill and wings|hurricane grill
-Pluckers
 Ra Sushi
 Genghis Grill
 HuHot|huhot mongolian grill
 bd's Mongolian Grill|bds mongolian grill|bds mongolian|bds
 Sugarfish
 Big Bowl
-Damon's|damons
-Max & Erma's|max and ermas
 Buffalo Wings & Rings|buffalo wings and rings|wings and rings
-Ground Round
 Sambo's|sambos
 Country Kitchen
 Happy Chef
+Piccadilly
+Ippudo
 Iron Skillet
 Elmer's|elmers
 Shari's|sharis
 The Egg & I|egg and i
-Keke's|kekes|kekes breakfast cafe
 Maple Street Biscuit Company|maple street
 Ruby Slipper
 Egg Harbor Cafe|egg harbor
 Walker Bros.|walker bros|walker brothers
 Beefeater
 Yolk
-Fuddruckers
 Famous Toastery
-Luby's|lubys
 Furr's|furrs
 Morrison's|morrisons|morrisons cafeteria
 K&W|k and w|k and w cafeteria
-Souplantation|sweet tomatoes
-Old Country Buffet|hometown buffet
-The Old Spaghetti Factory|old spaghetti factory
 Sirloin Stockade
 Quincy's|quincys
 York Steak House
@@ -7066,9 +7075,10 @@ K-bob's|k bobs
 Texas Land & Cattle|texas land and cattle
 Hoss's|hosss
 Charlie Brown's|charlie browns
+Shells
+Eureka!|eureka
+Plaza Azteca
 Oceanaire
-The Boiling Crab|boiling crab
-True Food Kitchen
 Hot N Juicy|hot n juicy crawfish
 Juicy Crab
 Founding Farmers
@@ -7084,21 +7094,14 @@ Ker's Winghouse|kers winghouse|winghouse
 Sweetwater Tavern
 Taziki's|tazikis
 Aladdin's|aladdins
-Wagamama
 Pizza Express|pizzaexpress
 Zizzi
 Prezzo
 Bella Italia
 Frankie & Benny's|frankie and bennys
-Howard Johnson's|howard johnsons|hojos
 Harvester
 Toby Carvery
-Wetherspoons|wetherspoon|spoons
-Swiss Chalet
 St-Hubert|st hubert
-The Keg|keg
-Boston Pizza
-Nando's|nandos
 East Side Mario's|east side marios
 Montana's|montanas
 Kelsey's|kelseys
@@ -7107,7 +7110,6 @@ Earls
 Cactus Club|cactus club cafe
 Moxies
 Milestones
-Metro Diner
 White Spot
 Smitty's|smittys
 Cora|coras
@@ -7120,8 +7122,6 @@ Skylark
 Royal Host
 Haidilao|hai di lao
 Genki Sushi
-Gyu-Kaku|gyu kaku
-Ippudo
 Ichiran
 Jinya|jinya ramen bar
 """, """
@@ -7224,6 +7224,7 @@ Bat-eared fox|bat eared fox
 Dik-dik|dik dik
 Hartebeest
 Topi
+Thomson's gazelle|thomsons gazelle|tommie
 Waterbuck
 Sable antelope|sable
 Bongo
@@ -7240,6 +7241,8 @@ Colobus monkey|colobus
 Vervet monkey|vervet
 Gelada
 Aye-aye|aye aye
+Eagle|martial eagle
+Stork
 Fossa
 Tenrec
 Aardwolf
@@ -7247,6 +7250,10 @@ Bushpig|bush pig
 Pygmy hippo|pygmy hippopotamus
 Manatee|african manatee
 Nile perch
+Bat|fruit bat
+Owl
+Pelican
+Frog|goliath frog|bullfrog
 Tilapia
 Lungfish
 Elephant shrew|sengi
@@ -7255,6 +7262,11 @@ Gerbil
 Addax
 Barbary macaque|barbary ape
 Ethiopian wolf
+Egret|cattle egret
+Ibis|sacred ibis
+Heron|goliath heron
+Butterfly
+Sea turtle|turtle
 Civet
 Genet
 Springhare
@@ -7267,7 +7279,6 @@ Duiker
 Steenbok
 Roan antelope|roan
 Gerenuk
-Thomson's gazelle|thomsons gazelle|tommie
 Grant's gazelle|grants gazelle
 Brown hyena
 Striped hyena
@@ -7275,34 +7286,23 @@ Cape fox
 Zorilla|striped polecat
 Otter|cape clawless otter
 Hedgehog|african pygmy hedgehog
-Bat|fruit bat
-Eagle|martial eagle
-Owl
 Kingfisher
 Bee-eater|bee eater
 Lilac-breasted roller|roller
 Oxpecker
-Egret|cattle egret
-Ibis|sacred ibis
-Pelican
-Stork
-Heron|goliath heron
 Hammerkop|hamerkop
 Sunbird
 Lovebird
 Turaco
 Quelea
-Frog|goliath frog|bullfrog
 Gecko
 Agama|agama lizard
 Tarantula|baboon spider
 Driver ants|army ants|ants|ant
-Butterfly
 Great white shark|shark
 Seal|cape fur seal
 Whale
 Dolphin
-Sea turtle|turtle
 Catfish
 Tigerfish
 Cichlid
