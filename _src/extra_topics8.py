@@ -857,411 +857,411 @@ Knuckle change
 # ── Titles ──
 simple('broadway', """
 Hamilton
-The Lion King|lion king
-Wicked
 The Phantom of the Opera|phantom of the opera|phantom
 Les Miserables|les mis
 Cats
-Chicago
 Rent
-Grease
-West Side Story
 The Book of Mormon|book of mormon
-Mamma Mia!|mamma mia
-The Sound of Music|sound of music
-Annie
-Hairspray
-Dear Evan Hansen
-Aladdin
-Frozen
-Beauty and the Beast
-Moulin Rouge
-Six
+Wicked
 Hadestown
-Jersey Boys
-A Chorus Line|chorus line
+West Side Story
+Chicago
+Dear Evan Hansen
+Six
 Cabaret
+The Sound of Music|sound of music
 Fiddler on the Roof|fiddler
-Oklahoma!|oklahoma
-The Music Man|music man
-My Fair Lady
-Guys and Dolls
-Sweeney Todd
-Into the Woods
-Kinky Boots
-Mean Girls
-Legally Blonde
-Waitress
-Come From Away
-Beetlejuice
-Avenue Q
-Spamalot
-The Producers|producers
-Miss Saigon
-Evita
 Jesus Christ Superstar
-Joseph and the Amazing Technicolor Dreamcoat|joseph
+Mamma Mia!|mamma mia
+Come From Away
+Sweeney Todd
+Annie
+Grease
+Waitress
+Into the Woods
+The Lion King|lion king
+Moulin Rouge
+Guys and Dolls
+Miss Saigon
+Oklahoma!|oklahoma
 Hair
-Godspell
+Joseph and the Amazing Technicolor Dreamcoat|joseph
+Evita
+Hairspray
+Spamalot
+The Music Man|music man
+Avenue Q
+A Chorus Line|chorus line
 Little Shop of Horrors
-The King and I|king and i
-South Pacific
-Oliver!|oliver
-Mary Poppins
-Matilda|matilda the musical
-Billy Elliot
-School of Rock
-Newsies
-Tarzan
-The Little Mermaid|little mermaid
-Aida
-Shrek the Musical|shrek
-SpongeBob SquarePants|spongebob
-Back to the Future|back to the future: the musical
-Funny Girl
-Hello, Dolly!|hello dolly
-Gypsy
-Company
+My Fair Lady
 Merrily We Roll Along
+Jersey Boys
+Godspell
+Legally Blonde
+Mean Girls
+The Producers|producers
+Kinky Boots
+The King and I|king and i
 Sunday in the Park with George
-A Little Night Music
-Follies
-Carousel
-Annie Get Your Gun
-Kiss Me, Kate|kiss me kate
-Anything Goes
-42nd Street
-Assassins
-Passion
-Starlight Express
-Sunset Boulevard|sunset blvd
-Bye Bye Birdie
-Damn Yankees
-Man of La Mancha
-Camelot
-Brigadoon
-How to Succeed in Business Without Really Trying|how to succeed
-The Pajama Game|pajama game
-Pippin
-The Wiz|wiz
-Dreamgirls
-The Color Purple|color purple
-In the Heights
-Spring Awakening
-Next to Normal
-American Idiot
-Rock of Ages
-Memphis
-Once
-Fun Home
-The Band's Visit|bands visit
-Anastasia
+Matilda|matilda the musical
+Company
 Heathers|heathers: the musical
-Jagged Little Pill
-Tina|tina turner musical|tina: the tina turner musical
-MJ|mj the musical
+Oliver!|oliver
 & Juliet|and juliet
-Some Like It Hot
-Kimberly Akimbo
-The Outsiders|outsiders
-Hell's Kitchen|hells kitchen
-Thoroughly Modern Millie
-Seussical
-Titanic
+Beetlejuice
+Frozen
+Next to Normal
+Anything Goes
+South Pacific
+Spring Awakening
+In the Heights
+Pippin
+Gypsy
+SpongeBob SquarePants|spongebob
+Beauty and the Beast
+Starlight Express
+Newsies
+Carousel
 Ragtime
-Show Boat|showboat
-Purlie
-Ain't Misbehavin'|aint misbehavin
-Sophisticated Ladies
-La Cage aux Folles
-Nine
-Big River
-The Mystery of Edwin Drood|drood
-Me and My Girl
+Hello, Dolly!|hello dolly
+Billy Elliot
+A Little Night Music
+Brigadoon
+Assassins
+Aladdin
 Chess
-City of Angels
-Grand Hotel
-The Will Rogers Follies|will rogers follies
+Funny Girl
+Shrek the Musical|shrek
+The Outsiders|outsiders
+Damn Yankees
+Aida
+Bye Bye Birdie
+Sunset Boulevard|sunset blvd
+Man of La Mancha
+Anastasia
+Camelot
+School of Rock
+Dreamgirls
+Kiss Me, Kate|kiss me kate
+Jagged Little Pill
+Once
+The Wiz|wiz
+Mary Poppins
+Annie Get Your Gun
+Hell's Kitchen|hells kitchen
+Rock of Ages
+How to Succeed in Business Without Really Trying|how to succeed
+Follies
+The 25th Annual Putnam County Spelling Bee|25th annual putnam county spelling bee|spelling bee
+American Idiot
+Urinetown
+42nd Street
+The Little Mermaid|little mermaid
+Falsettos
+Something Rotten!|something rotten
+Back to the Future|back to the future: the musical
+Seussical
+Fun Home
+Operation Mincemeat
+Maybe Happy Ending
+Show Boat|showboat
+Kimberly Akimbo
+The Color Purple|color purple
+La Cage aux Folles
+Natasha, Pierre & the Great Comet of 1812|the great comet|great comet
+The Pajama Game|pajama game
+Jekyll & Hyde|jekyll and hyde
+The Great Gatsby|great gatsby
+The Addams Family|addams family
+Passion
+Amazing Grace
+Just in Time
+Parade
+Tommy|the who's tommy
+Be More Chill
+Thoroughly Modern Millie
+Nine
+Spider-Man: Turn Off the Dark|turn off the dark
+Ring of Fire
+The Drowsy Chaperone|drowsy chaperone
+Titanic
+Tarzan
+Death Becomes Her
 The Secret Garden|secret garden
 Crazy for You
-Falsettos
-Kiss of the Spider Woman
-Tommy|the who's tommy
-Parade
-Jekyll & Hyde|jekyll and hyde
-The Scarlet Pimpernel|scarlet pimpernel
-Footloose
-Fosse
-Contact
-The Full Monty|full monty
-Urinetown
-Movin' Out|movin out
+The Band's Visit|bands visit
 The Light in the Piazza|light in the piazza
-The 25th Annual Putnam County Spelling Bee|25th annual putnam county spelling bee|spelling bee
-Dirty Rotten Scoundrels
-The Drowsy Chaperone|drowsy chaperone
-Grey Gardens
-Curtains
-Xanadu
-Young Frankenstein
-The Addams Family|addams family
-Million Dollar Quartet
-Fela!|fela
-Catch Me If You Can
-Sister Act
-Priscilla, Queen of the Desert|priscilla queen of the desert
-Spider-Man: Turn Off the Dark|turn off the dark
-Nice Work If You Can Get It
-Bring It On: The Musical|bring it on
 A Gentleman's Guide to Love and Murder|gentlemans guide to love and murder
-Beautiful: The Carole King Musical|beautiful
-If/Then|if then
-The Bridges of Madison County|bridges of madison county
-Something Rotten!|something rotten
-An American in Paris|american in paris
-On Your Feet!|on your feet
-Bright Star
-Shuffle Along
-Natasha, Pierre & the Great Comet of 1812|the great comet|great comet
-Groundhog Day
-Bandstand
-A Bronx Tale|bronx tale
+City of Angels
+Some Like It Hot
+Kiss of the Spider Woman
+Sister Act
+Footloose
 Charlie and the Chocolate Factory
 Once on This Island
-Summer: The Donna Summer Musical|summer
-Pretty Woman
-The Prom|prom
-Be More Chill
-King Kong
-Ain't Too Proud|aint too proud
-Tootsie
-The Lightning Thief|lightning thief
-Girl from the North Country
-Diana
-Mrs. Doubtfire
-A Strange Loop|strange loop
-Paradise Square
-Mr. Saturday Night
-Shucked
-New York, New York|new york new york
-Here Lies Love
-Once Upon a One More Time
-Harmony
-How to Dance in Ohio
-The Notebook|notebook
-Water for Elephants
-Suffs
-The Great Gatsby|great gatsby
-Illinoise
-Lempicka
-The Heart of Rock and Roll|heart of rock and roll
-A Wonderful World|wonderful world
-Tammy Faye
-Death Becomes Her
-Maybe Happy Ending
-Elf|elf the musical
-Swept Away
-Redwood
-Buena Vista Social Club
-Operation Mincemeat
-Smash
-Boop! The Musical|boop
-Real Women Have Curves
-Dead Outlaw
-Just in Time
-Floyd Collins
-The Queen of Versailles|queen of versailles
+Catch Me If You Can
+Good Vibrations
 The Last Five Years|last five years
-Bat Out of Hell
-Bombay Dreams
-The Woman in White|woman in white
-By Jeeves
-Song and Dance
-Aspects of Love
+Buena Vista Social Club
+Suffs
+The Notebook|notebook
+A Strange Loop|strange loop
+The Mystery of Edwin Drood|drood
+Bright Star
+The Prom|prom
+Bring It On: The Musical|bring it on
+A Bronx Tale|bronx tale
+Me and My Girl
+Curtains
+Priscilla, Queen of the Desert|priscilla queen of the desert
+Young Frankenstein
+The Full Monty|full monty
+Ain't Misbehavin'|aint misbehavin
+Beautiful: The Carole King Musical|beautiful
+The Rocky Horror Show|rocky horror show|rocky horror
+Water for Elephants
+The Scarlet Pimpernel|scarlet pimpernel
+Memphis
+Boop! The Musical|boop
+The Lightning Thief|lightning thief
+Porgy and Bess
+MJ|mj the musical
+Shucked
+Dirty Rotten Scoundrels
+Big River
+Candide
+The Pirates of Penzance|pirates of penzance
+Grand Hotel
+Xanadu
+Pretty Woman
+The Bridges of Madison County|bridges of madison county
+Mrs. Doubtfire
+13
+Finding Neverland
+Grey Gardens
 Bad Cinderella
-The Pirate Queen|pirate queen
-A Tale of Two Cities|tale of two cities
+Once Upon a One More Time
+Girl from the North Country
+Tina|tina turner musical|tina: the tina turner musical
+If/Then|if then
+Big Fish
+Diana
+Million Dollar Quartet
+Groundhog Day
+Movin' Out|movin out
+Dirty Dancing
+Floyd Collins
 Dracula, the Musical|dracula the musical
 Wonderland
-Bonnie & Clyde|bonnie and clyde
-Big Fish
-Rocky|rocky the musical
-Doctor Zhivago
-Finding Neverland
-Amazing Grace
-Tuck Everlasting
-American Psycho
-Amelie|amélie
-War Paint
-Escape to Margaritaville|margaritaville
-Head Over Heels
-Gettin' the Band Back Together|gettin the band back together
-The Cher Show|cher show
-Flying Over Sunset
-Caroline, or Change|caroline or change
-The Wild Party|wild party
-Marie Christine
-James Joyce's The Dead|the dead
-Swing!|swing
-Saturday Night Fever
-Jane Eyre
-A Class Act|class act
-Bells Are Ringing
-Sweet Smell of Success
-Thou Shalt Not
-Amour
-A Year with Frog and Toad|year with frog and toad
-Taboo
-The Boy from Oz|boy from oz
-Wonderful Town
-Never Gonna Dance
-Brooklyn
-Good Vibrations
-All Shook Up
-Lennon
-In My Life
-Chitty Chitty Bang Bang
-Lestat
-Hot Feet
-Ring of Fire
-The Wedding Singer|wedding singer
-High Fidelity
-The Times They Are A-Changin'|the times they are a-changin
-LoveMusik|lovemusik
-A Catered Affair|catered affair
-Cry-Baby|cry baby
-13
-[title of show]|title of show
+Illinoise
+From Here to Eternity
 9 to 5|nine to five
-Come Fly Away
-The Scottsboro Boys|scottsboro boys
-Women on the Verge of a Nervous Breakdown
-The People in the Picture
+Bonnie & Clyde|bonnie and clyde
+The Will Rogers Follies|will rogers follies
+Bat Out of Hell
+Flashdance|flashdance the musical
+American Psycho
+The Queen of Versailles|queen of versailles
+Here Lies Love
+You're a Good Man, Charlie Brown|youre a good man charlie brown
+Once Upon a Mattress
+Tootsie
+Sweet Charity
+Fosse
+Purlie
+Contact
+Harmony
+Ain't Too Proud|aint too proud
 Baby It's You!|baby its you
-Lysistrata Jones
-Leap of Faith
-Ghost|ghost the musical
-Chaplin
-Scandalous
-Hands on a Hardbody
-Motown: The Musical|motown the musical|motown
-First Date
-Soul Doctor
-A Night with Janis Joplin|night with janis joplin
-After Midnight
-Bullets Over Broadway
-Holler If Ya Hear Me
+An American in Paris|american in paris
+Amelie|amélie
+Dead Outlaw
+The Boy from Oz|boy from oz
+Tuck Everlasting
+Shuffle Along
+Nice Work If You Can Get It
+She Loves Me
+Elf|elf the musical
+Bandstand
+The Fantasticks|fantasticks
+Mame
+Caroline, or Change|caroline or change
+1776
 The Last Ship|last ship
-Honeymoon in Vegas
-It Shoulda Been You
+The Wild Party|wild party
+Two Strangers (Carry a Cake Across New York)|two strangers
+New York, New York|new york new york
+Riverdance
+Blood Brothers
+Hedwig and the Angry Inch|hedwig
+On Your Feet!|on your feet
+Bombay Dreams
+Smash
+Head Over Heels
+Aspects of Love
+Tammy Faye
+King Kong
+Fela!|fela
+Chitty Chitty Bang Bang
+All Shook Up
+Rocky|rocky the musical
+Lempicka
+Sophisticated Ladies
+Swept Away
 The Visit|visit
-Allegiance
-Disaster!|disaster
-Holiday Inn
-In Transit
-Prince of Broadway
-Rocktopia
-Porgy and Bess
-Of Thee I Sing
+Wonderful Town
+Taboo
+The Cher Show|cher show
+The Pirate Queen|pirate queen
+Redwood
 Pal Joey
-Babes in Arms
+Summer: The Donna Summer Musical|summer
+The Wedding Singer|wedding singer
+Lestat
+We Will Rock You
 On the Town
+Promises, Promises|promises promises
+Saturday Night Fever
+Ghost|ghost the musical
+Carrie|carrie the musical
+Flower Drum Song
+Bells Are Ringing
+The Woman in White|woman in white
+Mr. Saturday Night
+Barnum
+The Heart of Rock and Roll|heart of rock and roll
+Paradise Square
+How to Dance in Ohio
+War Paint
+Cry-Baby|cry baby
 Finian's Rainbow|finians rainbow
+High Society
+Song and Dance
+By Jeeves
+A Year with Frog and Toad|year with frog and toad
+Jane Eyre
+Escape to Margaritaville|margaritaville
+The Devil Wears Prada|devil wears prada
+Notre-Dame de Paris|notre dame de paris
+Stop the World – I Want to Get Off|stop the world i want to get off
+Babes in Arms
+The Scottsboro Boys|scottsboro boys
 Paint Your Wagon
 The Most Happy Fella|most happy fella
-Candide
-Li'l Abner|lil abner
-Flower Drum Song
-Once Upon a Mattress
-Fiorello!|fiorello
-The Unsinkable Molly Brown|unsinkable molly brown
-Carnival!|carnival
-Stop the World – I Want to Get Off|stop the world i want to get off
-She Loves Me
-110 in the Shade
-Half a Sixpence
-On a Clear Day You Can See Forever
-Sweet Charity
-Mame
-The Apple Tree|apple tree
-I Do! I Do!|i do i do
-You're a Good Man, Charlie Brown|youre a good man charlie brown
-Zorba
-Promises, Promises|promises promises
-1776
-Applause
-Two Gentlemen of Verona
-Seesaw
-Raisin
-Shenandoah
-The Rocky Horror Show|rocky horror show|rocky horror
 Pacific Overtures
-On the Twentieth Century
-Barnum
-They're Playing Our Song|theyre playing our song
-Sugar Babies
-Woman of the Year
-The Pirates of Penzance|pirates of penzance
-Baby
-The Tap Dance Kid|tap dance kid
-The Rink|rink
-Singin' in the Rain|singin in the rain
-Smile
-Rags
-Starmites
-Five Guys Named Moe
-Jelly's Last Jam|jellys last jam
-Blood Brothers
-A Grand Night for Singing
-Victor/Victoria|victor victoria
-Big
-Bring in 'da Noise, Bring in 'da Funk|bring in da noise bring in da funk
-State Fair
-Steel Pier
-The Life|life
-Side Show
-Triumph of Love
-High Society
-The Civil War|civil war
-It Ain't Nothin' but the Blues|it aint nothin but the blues
-Riverdance
-Stomp
-Forever Plaid
-Nunsense
-The Fantasticks|fantasticks
-Altar Boyz
-I Love You, You're Perfect, Now Change|i love you youre perfect now change
-Hedwig and the Angry Inch|hedwig
-Bat Boy|bat boy: the musical
-Reefer Madness
-The Toxic Avenger|toxic avenger
-Evil Dead: the Musical|evil dead the musical
-Carrie|carrie the musical
-Dance of the Vampires
-Rebecca
-Elisabeth
-Mozart!|mozart
-Notre-Dame de Paris|notre dame de paris
-Starmania
-We Will Rock You
-Bend It Like Beckham
-Everybody's Talking About Jamie|everybodys talking about jamie
-Standing at the Sky's Edge|standing at the skys edge
-Two Strangers (Carry a Cake Across New York)|two strangers
-The Curious Case of Benjamin Button|benjamin button
-Why Am I So Single?|why am i so single
-The Devil Wears Prada|devil wears prada
+Women on the Verge of a Nervous Breakdown
+[title of show]|title of show
+A Tale of Two Cities|tale of two cities
 Hercules
-The Lord of the Rings|lord of the rings
-From Here to Eternity
-Betty Blue Eyes
-Made in Dagenham
-The Bodyguard|bodyguard
-Dirty Dancing
-Flashdance|flashdance the musical
+Real Women Have Curves
+Everybody's Talking About Jamie|everybodys talking about jamie
+The Unsinkable Molly Brown|unsinkable molly brown
+A Wonderful World|wonderful world
+Dance of the Vampires
+Fiorello!|fiorello
+Of Thee I Sing
+Rocktopia
+Allegiance
+Doctor Zhivago
+Evil Dead: the Musical|evil dead the musical
+Sweet Smell of Success
+Carnival!|carnival
+Singin' in the Rain|singin in the rain
+Applause
+Disaster!|disaster
+On a Clear Day You Can See Forever
+110 in the Shade
+Bullets Over Broadway
+Elisabeth
+Motown: The Musical|motown the musical|motown
 Fame
+The Bodyguard|bodyguard
+Hands on a Hardbody
+James Joyce's The Dead|the dead
+Flying Over Sunset
+In My Life
+Marie Christine
+Holiday Inn
+Li'l Abner|lil abner
+A Catered Affair|catered affair
+Victor/Victoria|victor victoria
+Swing!|swing
+Brooklyn
+They're Playing Our Song|theyre playing our song
+First Date
+Amour
+The Lord of the Rings|lord of the rings
+Side Show
+On the Twentieth Century
+High Fidelity
+Gettin' the Band Back Together|gettin the band back together
+Nunsense
+It Shoulda Been You
+Chaplin
+Lennon
+The Curious Case of Benjamin Button|benjamin button
+Lysistrata Jones
+A Class Act|class act
+Leap of Faith
+Thou Shalt Not
+Honeymoon in Vegas
+Reefer Madness
+Zorba
+Seesaw
+Never Gonna Dance
+The Times They Are A-Changin'|the times they are a-changin
+The Apple Tree|apple tree
+Rags
+Starmania
+Hot Feet
+Come Fly Away
+LoveMusik|lovemusik
+Holler If Ya Hear Me
+Smile
+After Midnight
+Rebecca
+State Fair
+The Rink|rink
+Sugar Babies
+Scandalous
+Shenandoah
+Bat Boy|bat boy: the musical
+Two Gentlemen of Verona
+A Night with Janis Joplin|night with janis joplin
+The People in the Picture
+I Love You, You're Perfect, Now Change|i love you youre perfect now change
+Five Guys Named Moe
+I Do! I Do!|i do i do
+Bring in 'da Noise, Bring in 'da Funk|bring in da noise bring in da funk
+In Transit
+Soul Doctor
+The Toxic Avenger|toxic avenger
+Jelly's Last Jam|jellys last jam
+Big
+Baby
+Prince of Broadway
+Raisin
+The Tap Dance Kid|tap dance kid
+Woman of the Year
+Steel Pier
+Standing at the Sky's Edge|standing at the skys edge
+The Life|life
+Half a Sixpence
+Why Am I So Single?|why am i so single
 Daddy Long Legs
+The Civil War|civil war
+Forever Plaid
+Starmites
+A Grand Night for Singing
+Altar Boyz
 Anne of Green Gables|anne of green gables: the musical
+Made in Dagenham
+Stomp
+Triumph of Love
+Bend It Like Beckham
+Mozart!|mozart
+Betty Blue Eyes
+It Ain't Nothin' but the Blues|it aint nothin but the blues
 """, ['Name a Broadway musical'], TV_)
 simple('kidsbook', """
 The Very Hungry Caterpillar|very hungry caterpillar|hungry caterpillar

@@ -1835,266 +1835,266 @@ Duke Weaselton|weaselton
 Doug|doug ramses
 """, ['Name a Disney or Pixar villain'], POP)
 simple('videogame', """
-Mario|super mario|super mario bros
-Call of Duty|cod
+Minecraft
 Pokemon
 Zelda|legend of zelda|the legend of zelda
-Minecraft
-Fortnite
-Grand Theft Auto|gta
-Halo
-Madden|football|madden nfl
-FIFA|ea fc|soccer
-Sonic|sonic the hedgehog
-Super Smash Bros|smash bros|smash
-Mario Kart
-Tetris
-Pac-Man|pacman
-The Sims|sims
 Roblox
-Animal Crossing
-Final Fantasy
-Donkey Kong
-Street Fighter
-Mortal Kombat
-Resident Evil
-Assassin's Creed|assassins creed
-God of War
-The Elder Scrolls|elder scrolls|skyrim
+Fortnite
+Sonic|sonic the hedgehog
+Grand Theft Auto|gta
+Mario|super mario|super mario bros
 Fallout
 World of Warcraft|warcraft|wow
+Resident Evil
 League of Legends|league
-Overwatch
-Kirby
-Metroid
-Tomb Raider
-Crash Bandicoot|crash
-Spyro
-Guitar Hero
-Rock Band
-Wii Sports
-NBA 2K|2k|basketball
-Need for Speed
-Gran Turismo
-Forza
-Destiny
-Apex Legends|apex
-Valorant
-Counter-Strike|counter strike|cs go
-Red Dead Redemption|red dead
+The Elder Scrolls|elder scrolls|skyrim
 The Last of Us|last of us
-Uncharted
-Metal Gear|metal gear solid
-Mega Man|megaman
-Diablo
-Borderlands
-BioShock
-Mass Effect
-Dark Souls
-Elden Ring
+Red Dead Redemption|red dead
+God of War
+FIFA|ea fc|soccer
 The Witcher|witcher
+Call of Duty|cod
+Halo
+Elden Ring
+Uncharted
+Kirby
+Assassin's Creed|assassins creed
+Street Fighter
+Mario Kart
+Madden|football|madden nfl
+Final Fantasy
+Mortal Kombat
+Tomb Raider
 Battlefield
-Just Dance
-Angry Birds
-Candy Crush
-Among Us
-Rocket League
-Splatoon
-Star Fox
-Kingdom Hearts
-Tony Hawk's Pro Skater|tony hawk
-Mario Party
-Luigi's Mansion|luigis mansion
-Wii Fit
-Mario Tennis|tennis|virtua tennis|top spin
-EA Sports NHL|nhl|hockey|nhl 94
-Chess (online or on the computer)|chess|checkers|chess com
-Pinball (3D Pinball Space Cadet)|pinball|space cadet pinball|3d pinball
-Nintendogs
-Pong
-Asteroids
-Dig Dug
-Ms. Pac-Man|ms pac man
-Contra
-Castlevania
-Punch-Out!!|punch out|mike tysons punch out
-Banjo-Kazooie|banjo kazooie
-Ratchet & Clank|ratchet and clank
-RuneScape
-Club Penguin
-StarCraft
-Age of Empires
-RollerCoaster Tycoon|roller coaster tycoon
-Half-Life|half life
-Left 4 Dead
-Terraria
-Fall Guys
-PUBG|playerunknowns battlegrounds
-Rainbow Six|rainbow six siege
-Far Cry
-Hitman
 Cyberpunk 2077|cyberpunk
-Baldur's Gate|baldurs gate
-Hogwarts Legacy
-Spider-Man|marvels spider-man
-Batman: Arkham|arkham|batman arkham|batman
-Lego Star Wars|lego games|lego
-Star Wars Battlefront|battlefront
-Five Nights at Freddy's|fnaf|five nights at freddys
-Horizon Zero Dawn|horizon
-Ghost of Tsushima
-Cuphead
-Jackbox|jackbox party pack
-MLB The Show|the show|baseball
-NCAA Football|college football 25|ea college football
-WWE 2K|wwe
-Tiger Woods PGA Tour|tiger woods golf|pga tour
-Plants vs. Zombies|plants vs zombies|pvz
-Clash of Clans
-Temple Run
-Subway Surfers
-Fruit Ninja
-Flappy Bird
+Gran Turismo
+Valorant
+Spyro
+Donkey Kong
+Castlevania
 Wordle
-Words with Friends
-Solitaire
-Minesweeper
-Snake
-Where in the World Is Carmen Sandiego?|carmen sandiego
-Tekken
-Doom
-Portal
-Gears of War
-Dance Dance Revolution|ddr
+Half-Life|half life
+Ghost of Tsushima
+Forza
+Batman: Arkham|arkham|batman arkham|batman
+Hogwarts Legacy
+Metal Gear|metal gear solid
+Dark Souls
 GoldenEye|goldeneye 007
-The Oregon Trail|oregon trail
-SimCity
-Civilization|civ
+Star Fox
+Terraria
+Horizon Zero Dawn|horizon
+Borderlands
+Counter-Strike|counter strike|cs go
+Kingdom Hearts
+Among Us
+The Sims|sims
+Doom
+Destiny
+Pong
+Diablo
+Apex Legends|apex
+Rocket League
+BioShock
 Stardew Valley
-Space Invaders
-Frogger
-Galaga
-Duck Hunt
-Pikmin
+Just Dance
+Wii Sports
+Overwatch
+Flappy Bird
+Crash Bandicoot|crash
+Super Smash Bros|smash bros|smash
+Rainbow Six|rainbow six siege
+RuneScape
+Animal Crossing
+Five Nights at Freddy's|fnaf|five nights at freddys
 Fire Emblem
-Persona
-Dragon Quest
+Cuphead
+Angry Birds
 Chrono Trigger
+Subway Surfers
+Ms. Pac-Man|ms pac man
+Candy Crush
+Club Penguin
+Luigi's Mansion|luigis mansion
+Metroid
 EarthBound
-Excitebike
-Paperboy
-Centipede
-Q*bert|qbert
-Pitfall
-Rampage
-Double Dragon
-Bomberman
-Rayman
-Jak and Daxter
-Sly Cooper
-Brain Age
-Cooking Mama
-Neopets
-MapleStory
-Dota|dota 2
-Hearthstone
-Command & Conquer|command and conquer
-Zoo Tycoon
-Spore
-Team Fortress|tf2
-Garry's Mod|gmod|garrys mod
-Subnautica
-No Man's Sky|no mans sky
-Ghost Recon
-Splinter Cell
-Watch Dogs
-Max Payne
-L.A. Noire|la noire
-Bully
-Saints Row
-Mafia
-Dragon Age
-Injustice
-Knights of the Old Republic|kotor
-Jedi: Fallen Order|fallen order
-Titanfall
-Dead Space
-Silent Hill
-Alan Wake
-Bloodborne
-Sekiro
+Mass Effect
+Portal
 Death Stranding
-Life Is Strange
+L.A. Noire|la noire
+Left 4 Dead
+Garry's Mod|gmod|garrys mod
+Bully
+Contra
 Undertale
-Celeste
+Bloodborne
+Solitaire
 Hollow Knight
-Hades
-Stray
+Need for Speed
+Tony Hawk's Pro Skater|tony hawk
+Splinter Cell
+Team Fortress|tf2
+Spider-Man|marvels spider-man
+No Man's Sky|no mans sky
+Tetris
+Alan Wake
+Pac-Man|pacman
 It Takes Two
-Overcooked
-Monster Hunter
-Soulcalibur|soul calibur
-Virtua Fighter
-Skate
-SSX
-Burnout
-F-Zero|f zero
-Twisted Metal
-Crazy Taxi
-Cruis'n USA|cruisn usa|cruisn
-Daytona USA
-Time Crisis
-House of the Dead
-Big Buck Hunter
-Golden Tee
-Defender
-Joust
-Dragon's Lair|dragons lair
-Myst
-Zork
-Math Blaster
-Reader Rabbit
-Number Munchers
-Lemmings
-Worms
-Clash Royale
+Silent Hill
+Minesweeper
+Baldur's Gate|baldurs gate
+Rock Band
+Snake
+Hitman
+Civilization|civ
+Mega Man|megaman
+Sekiro
+Guitar Hero
 Genshin Impact
-Palworld
-Helldivers
+Jedi: Fallen Order|fallen order
+Knights of the Old Republic|kotor
+Mafia
+Twisted Metal
+StarCraft
+Banjo-Kazooie|banjo kazooie
+Gears of War
 Black Myth: Wukong|wukong
-Astro Bot
-Balatro
-Lethal Company
-Phasmophobia
-Dead by Daylight
-Rust
-ARK
-DayZ
-Escape from Tarkov|tarkov
-Sea of Thieves
-Starfield
-Path of Exile
-Guild Wars
-EverQuest
-Ultima
-Second Life
-Toontown
-Poptropica
-Happy Wheels
-Slither.io|slither io
-Agar.io|agario
+Jak and Daxter
+Hades
+Asteroids
+Life Is Strange
+Max Payne
+Ratchet & Clank|ratchet and clank
+Fall Guys
+The Oregon Trail|oregon trail
+Plants vs. Zombies|plants vs zombies|pvz
+Far Cry
+Splatoon
+EA Sports NHL|nhl|hockey|nhl 94
+Sly Cooper
 Geometry Dash
+Punch-Out!!|punch out|mike tysons punch out
+Ghost Recon
+Clash of Clans
+Celeste
+Dragon Quest
+Lego Star Wars|lego games|lego
+Nintendogs
+Dig Dug
+Dead by Daylight
+RollerCoaster Tycoon|roller coaster tycoon
+Starfield
+Pinball (3D Pinball Space Cadet)|pinball|space cadet pinball|3d pinball
+Stray
+Wii Fit
+NBA 2K|2k|basketball
+WWE 2K|wwe
+Age of Empires
+Tekken
+MLB The Show|the show|baseball
+Dragon Age
+Mario Party
+Balatro
+Subnautica
+Mario Tennis|tennis|virtua tennis|top spin
+Q*bert|qbert
+Rayman
+Dota|dota 2
+Galaga
+SimCity
+Saints Row
+MapleStory
+Duck Hunt
+Injustice
+Watch Dogs
+Jackbox|jackbox party pack
+Spore
+Neopets
+Dead Space
+Worms
+Chess (online or on the computer)|chess|checkers|chess com
+Escape from Tarkov|tarkov
+Star Wars Battlefront|battlefront
+Zork
+Where in the World Is Carmen Sandiego?|carmen sandiego
+Second Life
+PUBG|playerunknowns battlegrounds
+Hearthstone
+Fruit Ninja
+Pikmin
+Tiger Woods PGA Tour|tiger woods golf|pga tour
+Palworld
+Ultima
+Pitfall
+Double Dragon
 Cookie Clicker
+Lemmings
+Command & Conquer|command and conquer
+ARK
+Helldivers
+Phasmophobia
+Rampage
+Burnout
+Centipede
+Paperboy
+Words with Friends
+Rust
+Space Invaders
+Temple Run
+NCAA Football|college football 25|ea college football
+Dance Dance Revolution|ddr
+House of the Dead
+Excitebike
+DayZ
+Frogger
+Bomberman
+Overcooked
+Crazy Taxi
+Sea of Thieves
+EverQuest
+Path of Exile
+Lethal Company
+Myst
+Soulcalibur|soul calibur
+Persona
+Brain Age
+Skate
+Dragon's Lair|dragons lair
+Titanfall
+Clash Royale
+Monster Hunter
+Cooking Mama
+Zoo Tycoon
+Daytona USA
 2048
-Crossy Road
-Doodle Jump
-Cut the Rope
-Bejeweled
-Peggle
+Astro Bot
+F-Zero|f zero
+Virtua Fighter
+Poptropica
+Defender
 Zuma
-Diner Dash
+Slither.io|slither io
+Cruis'n USA|cruisn usa|cruisn
+SSX
+Joust
+Reader Rabbit
+Time Crisis
+Happy Wheels
+Toontown
+Golden Tee
+Agar.io|agario
 FarmVille
+Big Buck Hunter
+Math Blaster
+Crossy Road
+Number Munchers
+Guild Wars
+Diner Dash
+Doodle Jump
+Bejeweled
 Draw Something
+Cut the Rope
+Peggle
 Trivia Crack
 """, ['Name a video game or video game series'], POP)
 simple('acc', """

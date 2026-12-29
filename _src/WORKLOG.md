@@ -1486,3 +1486,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 285 shipped (29 Dec ~8:25pm ET)
 - Animals done (blend): bird(--hints bird --maxname) insect sea dino zoo reptile(--hints zzznone) dog(--affix dog) catbreed(--affix cat), each with species-page fixes (Seal=Pinniped, Hawk=Hawk, Cod=Cod ...).
 - NEXT: italy(--hints city), natpark(--affix "National Park"), worldlandmark, museum, castle, bridge, stadium, flower/tree (try --affix?), karaoke onehit netflix rockband franchise broadway videogame boardgame podcast. Then decide which remaining regular lists are worth trying (characters, brands: probably hand-ranked).
+
+## Build 286 shipped (29 Dec ~12:40pm ET)
+- Places/landmarks done (blend): italy(--hints city --maxname) natpark(--affix "National Park") worldlandmark(--hints zzznone) museum(--hints museum --maxname) castle(--hints castle,palace --maxname --affix Castle,Palace) bridge(--hints bridge,dam,tunnel,canal --maxname --affix Bridge) stadium(--hints stadium,arena --maxname), each with page fixes.
+- `--fix "X=ZZZNONE"` leaves an answer unresolved (keeps hand slot): used for fictional castles (Peach's, Bowser's, Hyrule, Elsa's, Beast's, Red Keep, Cair Paravel, Sultan's, Prince Eric's).
+- NEXT: karaoke onehit netflix rockband(--hints band,group) franchise broadway videogame boardgame podcast; maybe flower/tree, florida/california/texas/vacity, famousjohn, chris, bibleperson. Then day-3 lists after 05:00 UTC 30 Dec, Closest verification, zero-score review.

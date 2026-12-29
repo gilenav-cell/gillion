@@ -1019,7 +1019,6 @@ The Princess Switch|princess switch
 Blue Eye Samurai
 Love, Death & Robots|love death and robots
 Castlevania
-The Watcher|watcher
 Painkiller
 Fool Me Once
 American Primeval
@@ -1028,11 +1027,6 @@ Untamed
 Sirens
 XO, Kitty|xo kitty
 My Life with the Walter Boys|walter boys
-Purple Hearts
-Queen Charlotte|queen charlotte a bridgerton story
-Beckham
-Harry & Meghan|harry and meghan
-The Social Dilemma|social dilemma
 My Octopus Teacher
 13th
 When They See Us
@@ -1129,6 +1123,12 @@ Annihilation
 The Cloverfield Paradox|cloverfield paradox
 The Haunting of Bly Manor|haunting of bly manor
 The Midnight Club|midnight club
+The Watcher|watcher
+Beckham
+Harry & Meghan|harry and meghan
+Queen Charlotte|queen charlotte a bridgerton story
+Purple Hearts
+The Social Dilemma|social dilemma
 1899
 Avatar: The Last Airbender|avatar the last airbender
 Cowboy Bebop
