@@ -3694,6 +3694,209 @@ If You Had My Love
 Waiting for Tonight
 Bailamos
 Thank U|thank you
+Longview
+Dreams
+You Learn
+Slide
+Hey Jealousy
+Walkin' on the Sun|walking on the sun
+Fly
+Every Morning
+Spiderwebs
+Big Poppa
+Insane in the Brain
+Hip Hop Hooray
+On Bended Knee
+Emotions
+Dreamlover
+Honey
+I'm Every Woman|im every woman
+Exhale (Shoop Shoop)|exhale
+The Power of Love|power of love
+It's All Coming Back to Me Now|its all coming back to me now
+You're Makin' Me High|youre makin me high
+Breathe Again
+Take a Bow
+What a Girl Wants
+Bug a Boo
+One in a Million
+Real Love
+Not Gon' Cry|not gon cry
+I Believe I Can Fly
+Bump n' Grind|bump n grind
+Red Light Special
+What About Your Friends
+Don't Let Go (Love)|dont let go
+Weak
+Right Here
+All 4 Love
+Rump Shaker
+Humpin' Around|humpin around
+That's the Way Love Goes|thats the way love goes
+Again
+Together Again
+If
+Change the World
+Livin' on the Edge|livin on the edge
+Man in the Box
+Would?|would
+Rooster
+Plush
+Interstate Love Song
+Vasoline
+Spoonman
+Fell on Black Days
+Hunger Strike
+Tonight, Tonight|tonight tonight
+Disarm
+Where It's At|where its at
+Undone – The Sweater Song|undone|the sweater song
+Pretty Fly (for a White Guy)|pretty fly for a white guy
+What's My Age Again?|whats my age again
+All the Small Things
+Dammit
+My Own Worst Enemy
+Flagpole Sitta
+Sex and Candy
+Lump
+Peaches
+Inside Out
+The Way|way
+You Get What You Give
+Steal My Sunshine
+One Week
+If It Makes You Happy
+All I Wanna Do
+Everyday Is a Winding Road
+Sunny Came Home
+Building a Mystery
+Adia
+Angel
+I Will Remember You
+There She Goes
+Live Forever
+Girls & Boys|girls and boys
+Common People
+Paranoid Android
+High and Dry
+Fake Plastic Trees
+No Surprises
+Enjoy the Silence
+Policy of Truth
+Friday I'm in Love|friday im in love
+Step by Step
+I'll Be There for You|ill be there for you
+I'll Be Missing You|ill be missing you
+Can't Nobody Hold Me Down|cant nobody hold me down
+Been Around the World
+It's All About the Benjamins|its all about the benjamins
+Feel So Good
+Mama Said Knock You Out
+Around the Way Girl
+Doin' It|doin it
+Can I Get A...|can i get a
+Ruff Ryders' Anthem|ruff ryders anthem
+Guilty Conscience
+Still D.R.E.|still dre
+Forgot About Dre
+Dear Mama
+Keep Ya Head Up
+I Get Around
+Changes
+Hit 'Em Up|hit em up
+C.R.E.A.M.|cream
+Protect Ya Neck
+Shimmy Shimmy Ya
+N.Y. State of Mind|ny state of mind
+The World Is Yours|world is yours
+If I Ruled the World (Imagine That)|if i ruled the world
+Shook Ones, Pt. II|shook ones
+Scenario
+Can I Kick It?|can i kick it
+Check the Rhime
+Award Tour
+Electric Relaxation
+Passin' Me By|passin me by
+They Reminisce Over You (T.R.O.Y.)|they reminisce over you|troy
+Mass Appeal
+Rosa Parks
+Elevators (Me & You)|elevators
+Player's Ball|players ball
+Tha Crossroads|crossroads
+1st of tha Month|first of the month
+Thuggish Ruggish Bone
+Back That Azz Up|back that thang up
+Ha
+Bling Bling
+Make 'Em Say Uhh!|make em say uhh
+Tennessee
+People Everyday
+Mr. Wendal
+Rebirth of Slick (Cool Like Dat)|cool like dat|rebirth of slick
+Fu-Gee-La
+The Rain (supa Dupa Fly)|the rain|supa dupa fly
+Sock It 2 Me
+Supermodel (you Better Work)|supermodel
+The Power|power
+Strike It Up
+100% Pure Love
+Another Night
+Mr. Vain
+This Is Your Night
+Better Off Alone
+Sandstorm
+Children
+Around the World
+Da Funk
+Firestarter
+Breathe
+Born Slippy
+Block Rockin' Beats|block rockin beats
+Praise You
+The Rockafeller Skank|rockafeller skank
+The Dance|dance
+The Thunder Rolls|thunder rolls
+Boot Scootin' Boogie|boot scootin boogie
+Chattahoochee
+Any Man of Mine
+That Don't Impress Me Much|that dont impress me much
+Strawberry Wine
+How Do I Live
+This Kiss
+Amazed
+Wide Open Spaces
+There's Your Trouble|theres your trouble
+Check Yes or No
+Should've Been a Cowboy|shouldve been a cowboy
+Fancy
+Independence Day
+Watermelon Crawl
+John Deere Green
+I Like It, I Love It|i like it i love it
+Don't Take the Girl|dont take the girl
+Indian Outlaw
+Mmm Mmm Mmm Mmm
+Informer
+Here Comes the Hotstepper
+Boombastic
+Sweat (a La La La La Long)|sweat
+Bad Boys
+I'm Too Sexy|im too sexy
+Unbelievable
+Right Here, Right Now|right here right now
+The Impression That I Get|impression that i get
+Sell Out
+Zoot Suit Riot
+Jump, Jive an' Wail|jump jive an wail
+I Need to Know
+I Knew I Loved You
+Back for Good
+Angels
+Stop
+Viva Forever
+Never Ever
+C'est la Vie|cest la vie
+Saturday Night
 """, """
 Billie Jean
 Thriller

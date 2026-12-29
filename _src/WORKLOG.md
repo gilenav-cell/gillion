@@ -1247,3 +1247,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 232 - deepen_107/108: d_realitycomp 133->197, d_procedurals 176->253, d_actors and d_actresses deepened.
 - NEXT: decade songs (d_60s..2020s), decade movies, d_newsitcoms/newdramas/90snotsitcom, d_psxbox, things lists; then Daily 29-32 Rare; final report.
+
+## Build 233 - deepen_109: d_80ssongs 149->~414. (Chain stalled ~23:50 UTC 28 Dec until Gil asked at 10:05 UTC 29 Dec; told him.)
+- NEXT: d_90ssongs and other decade songs, decade movies, d_newsitcoms/newdramas/90snotsitcom, d_psxbox, things lists; then Daily 29-32 Rare; final report.
+
+## Progress page (Gil said yes 29 Dec 5:11am): artifact slug 2d3989d6-7aa3-4097-9f9e-9eb3e72b7710. After EVERY ship: python3 progress.py "<time ET>" "<what is in progress>" then publish_files(slug, base_version from progress/artifact.json, files index.html=/home/claude/gillion/progress/index.html) and write the new version back into progress/artifact.json. Baseline = build 158 (/tmp/data.b158.js from git show 59d3ad6:data.js; base.json keeps it).
