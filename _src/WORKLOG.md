@@ -1285,3 +1285,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 ## Build 241 - day 5 (31 Dec) hand-ranked: d_pitchers, d_90ssongs, d_notchoc, d_jnames (d_superactors reviewed, left as is). NEXT: day 6 (1 Jan): /tmp/day6.txt = d_2000smovies, d_nbaguards, d_guitarists, d_realitycomp, d_breakfast.
 
 ## Build 242 - day 6 (1 Jan) hand-ranked: d_nbaguards, d_realitycomp, d_breakfast (carried answers had landed too early; pushed obscure ones later), d_2000smovies and d_guitarists (original lists were grouped by theme, not fame). NEXT: day 7 (2 Jan) with daydump.js 7.
+
+## Build 243 - day 7 (2 Jan) hand-ranked: d_mnames, d_2010smovies (thematic original), d_nfldefense, d_sitdown, d_africa. NEXT: day 8 (3 Jan).

@@ -7478,6 +7478,72 @@ Bartender
 Temperature
 Get Busy
 Gasolina
+Hot n Cold|hot and cold
+I Kissed a Girl
+Big Girls Don't Cry|big girls dont cry
+Empire State of Mind
+99 Problems
+Be Without You
+Touch My Body
+Confessions Part II|confessions
+Ignition (Remix)|ignition
+Beautiful Day
+Feel Good Inc.|feel good inc
+Take Me Out
+Somebody Told Me
+Paper Planes
+Kids
+Photograph
+Rockstar
+It's My Life|its my life
+Chicken Fried
+Need You Now
+Our Song
+Life Is a Highway
+Paparazzi
+No Air
+A Thousand Miles|thousand miles
+My Immortal
+In Too Deep
+Fat Lip
+I Miss You
+Holiday
+Your Body Is a Wonderland
+Pocketful of Sunshine
+Love Song
+Mercy
+Rehab
+Valerie
+American Boy
+See You Again
+Burnin' Up|burnin up
+She Will Be Loved
+This Love
+Take a Bow
+Laffy Taffy
+Ridin'|ridin|ridin dirty
+Goodies
+1, 2 Step|1 2 step
+Milkshake
+Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
+Tim McGraw
+Miss Independent
+My Life Would Suck Without You
+Day 'n' Nite|day n nite
+Best I Ever Had
+Blame It
+Back to Black
+The Pretender|pretender
+Best of You
+Californication
+By the Way
+Can't Stop|cant stop
+Pieces of Me
+Everytime We Touch
+One More Time
+Harder, Better, Faster, Stronger|harder better faster stronger
+Cha Cha Slide
+Cupid Shuffle
 Pon de Replay
 SOS
 Disturbia
@@ -7540,12 +7606,9 @@ Thong Song
 Ride wit Me|ride with me
 Country Grammar
 No One Knows
-Hot n Cold|hot and cold
-I Kissed a Girl
 Waking Up in Vegas
 Fergalicious
 Glamorous
-Big Girls Don't Cry|big girls dont cry
 Crazy Frog|axel f
 London Bridge
 Don't Cha|dont cha
@@ -7556,8 +7619,72 @@ Right Round
 Down
 Replay
 Whatcha Say
-Empire State of Mind
-99 Problems
+Stop and Stare
+One Step Closer
+What I've Done|what ive done
+Down with the Sickness
+Bodies
+Thnks fr th Mmrs|thanks for the memories
+Helena
+I'm Not Okay (I Promise)|im not okay
+The Rock Show|rock show
+First Date
+Fell in Love with a Girl
+Banana Pancakes
+Waiting on the World to Change
+Gravity
+You and Me
+Harder to Breathe
+Makes Me Wonder
+Sunday Morning
+Elevation
+Maria Maria
+She Wolf
+What You Know
+Bring Em Out
+Got Money
+Lean wit It, Rock wit It|lean wit it rock wit it
+Chicken Noodle Soup
+Walk It Out
+This Is Why I'm Hot|this is why im hot
+Party Like a Rockstar
+Throw Some D's|throw some ds
+Stay Fly
+Wait (The Whisper Song)|the whisper song
+Salt Shaker
+Snap Yo Fingers
+Oh
+Tipsy
+Right Thurr
+Shake Ya Tailfeather
+Ms. New Booty|ms new booty
+Don't Matter|dont matter
+Fire Burning
+White Horse
+LoveGame
+I Know You Want Me (calle Ocho)|i know you want me
+Hotel Room Service
+Knock You Down
+Black Horse and the Cherry Tree
+Suddenly I See
+Put Your Records On
+Young Folks
+Such Great Heights
+I Will Follow You into the Dark
+Icky Thump
+Times Like These
+All My Life
+Learn to Fly
+Otherside
+Dani California
+Snow (Hey Oh)|snow
+Come Clean
+So Yesterday
+Leave (Get Out)|leave get out
+Too Little Too Late
+Call on Me
+The Ketchup Song|ketchup song|asereje
+Dragostea Din Tei|numa numa
 Izzo (H.O.V.A.)|izzo|hova
 Dirt Off Your Shoulder
 Big Pimpin'|big pimpin
@@ -7565,27 +7692,17 @@ Roses
 Air Force Ones
 Grillz
 What's Luv?|whats luv
-Be Without You
-Touch My Body
 You Don't Know My Name|you dont know my name
 U Remind Me|you remind me
-Confessions Part II|confessions
-Ignition (Remix)|ignition
 Step in the Name of Love
-Beautiful Day
 Vertigo
 Clint Eastwood
-Feel Good Inc.|feel good inc
-Take Me Out
-Somebody Told Me
 When You Were Young
 Float On
 Maps
 Last Nite|last night
 Are You Gonna Be My Girl
 1234|1 2 3 4
-Paper Planes
-Kids
 Electric Feel
 Time to Pretend
 You Found Me
@@ -7594,22 +7711,14 @@ Collide
 The Reason|reason
 Wherever You Will Go
 Here Without You
-Photograph
-Rockstar
 Far Away
-It's My Life|its my life
 Who Says You Can't Go Home|who says you cant go home
 Live Like You Were Dying
 Beer for My Horses
 Courtesy of the Red, White and Blue|courtesy of the red white and blue
 Where Were You (When the World Stopped Turning)|where were you
-Chicken Fried
-Need You Now
-Our Song
 Bless the Broken Road
 What Hurts the Most
-Life Is a Highway
-Paparazzi
 A Moment Like This|moment like this
 Check Yes Juliet
 Lifestyles of the Rich and Famous|lifestyles of the rich & famous
@@ -7618,138 +7727,29 @@ Run It!|run it
 Kiss Kiss
 Forever
 With You
-No Air
-Stop and Stare
-A Thousand Miles|thousand miles
-My Immortal
-One Step Closer
-What I've Done|what ive done
-Down with the Sickness
-Bodies
-Thnks fr th Mmrs|thanks for the memories
-Helena
-I'm Not Okay (I Promise)|im not okay
-In Too Deep
-Fat Lip
-I Miss You
-The Rock Show|rock show
-First Date
 Feeling This
-Holiday
-Fell in Love with a Girl
 Reptilia
-Banana Pancakes
-Your Body Is a Wonderland
 Daughters
-Waiting on the World to Change
 I Wanna Love You
 Shut Up and Drive
-Pocketful of Sunshine
-Love Song
-Mercy
-Rehab
-Valerie
-American Boy
 Chasing Pavements
 7 Things
-See You Again
-Burnin' Up|burnin up
 Year 3000
 Potential Breakup Song
-Gravity
-You and Me
-She Will Be Loved
-This Love
-Harder to Breathe
-Makes Me Wonder
-Sunday Morning
-Elevation
-Maria Maria
 The Game of Love|game of love
 Underneath Your Clothes
-She Wolf
 La Tortura
 No Letting Go
 Turn Me On
-Take a Bow
-What You Know
-Bring Em Out
-Got Money
-Laffy Taffy
-Lean wit It, Rock wit It|lean wit it rock wit it
-Chicken Noodle Soup
-Walk It Out
-This Is Why I'm Hot|this is why im hot
-Party Like a Rockstar
-Throw Some D's|throw some ds
-Ridin'|ridin|ridin dirty
 Still Tippin'|still tippin
-Stay Fly
-Wait (The Whisper Song)|the whisper song
-Salt Shaker
-Snap Yo Fingers
-Goodies
-1, 2 Step|1 2 step
-Oh
-Milkshake
-Tipsy
-Right Thurr
-Shake Ya Tailfeather
-Ms. New Booty|ms new booty
-Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
 I'm N Luv (Wit a Stripper)|im in love with a stripper
-Don't Matter|dont matter
-Fire Burning
-Tim McGraw
-White Horse
-Miss Independent
-My Life Would Suck Without You
-LoveGame
-I Know You Want Me (calle Ocho)|i know you want me
-Hotel Room Service
-Day 'n' Nite|day n nite
-Best I Ever Had
-Knock You Down
-Blame It
-Back to Black
-Black Horse and the Cherry Tree
-Suddenly I See
-Put Your Records On
-Young Folks
 1901
 Lisztomania
 Sweet Disposition
-Such Great Heights
-I Will Follow You into the Dark
 Hate to Say I Told You So
 Jerk It Out
 Steady, As She Goes|steady as she goes
-Icky Thump
-The Pretender|pretender
-Best of You
-Times Like These
-All My Life
-Learn to Fly
-Californication
-Otherside
-By the Way
-Can't Stop|cant stop
-Dani California
-Snow (Hey Oh)|snow
-Pieces of Me
-Come Clean
-So Yesterday
-Leave (Get Out)|leave get out
-Too Little Too Late
-Everytime We Touch
-Call on Me
 Satisfaction
-One More Time
-Harder, Better, Faster, Stronger|harder better faster stronger
-The Ketchup Song|ketchup song|asereje
-Dragostea Din Tei|numa numa
-Cha Cha Slide
-Cupid Shuffle
 """, """
 Billie Jean
 Smells Like Teen Spirit
@@ -7939,6 +7939,69 @@ Paul Molitor
 Alan Trammell
 Lou Whitaker
 Christian Yelich|yelich
+Yasiel Puig
+Troy Tulowitzki
+Justin Upton
+Adam Jones
+Ben Zobrist
+Hunter Pence
+Pablo Sandoval|kung fu panda
+Aramis Ramirez
+Justin Morneau
+Carl Crawford
+Jacoby Ellsbury
+Jason Varitek
+Luis Gonzalez
+Matt Williams
+Jeff Kent
+Moises Alou
+Harold Baines
+Joe Carter
+Kenny Lofton
+Omar Vizquel
+David Justice
+Andres Galarraga
+Keith Hernandez
+Lenny Dykstra
+Steve Garvey
+Dusty Baker
+Dave Parker
+Tony Perez
+George Foster
+Ken Griffey Sr.
+Fred Lynn
+Dwight Evans
+Graig Nettles
+Bucky Dent
+Lou Piniella
+Dick Allen
+Tony Oliva
+Orlando Cepeda
+Ron Santo
+Billy Williams
+Curt Flood
+Bill Mazeroski
+Luis Aparicio
+Minnie Minoso
+Larry Doby
+Gil Hodges
+Ralph Kiner
+Charlie Gehringer
+Mickey Cochrane
+Bill Dickey
+Hack Wilson
+George Sisler
+Eddie Collins
+Nap Lajoie
+Cap Anson
+Wee Willie Keeler|willie keeler
+Cool Papa Bell
+Oscar Charleston
+Buck O'Neil
+Sadaharu Oh
+Seiya Suzuki
+Shin-Soo Choo
+Jung Hoo Lee
 Cody Bellinger|bellinger
 Anthony Rizzo|rizzo
 Kris Bryant|bryant
@@ -7997,44 +8060,28 @@ Victor Martinez
 Nelson Cruz
 Jose Bautista|joey bats|bautista
 Edwin Encarnacion|encarnacion
-Yasiel Puig
-Troy Tulowitzki
 Carlos Gonzalez
-Justin Upton
-Adam Jones
 Nick Markakis
 Michael Brantley
 Jason Heyward
 Dexter Fowler
-Ben Zobrist
 Ian Kinsler
 Brandon Crawford
 Brandon Belt
-Hunter Pence
-Pablo Sandoval|kung fu panda
 Shane Victorino
 Jayson Werth
-Aramis Ramirez
 Derrek Lee
 Jermaine Dye
-Justin Morneau
 Travis Hafner
-Carl Crawford
-Jacoby Ellsbury
-Jason Varitek
 Trot Nixon
 Eric Chavez
 Tim Salmon
 Garret Anderson
 Troy Glaus
 Darin Erstad
-Luis Gonzalez
 Steve Finley
-Matt Williams
 Kevin Mitchell
-Jeff Kent
 J.T. Snow|jt snow
-Moises Alou
 Shawn Green
 Raul Mondesi
 Eric Karros
@@ -8042,18 +8089,12 @@ Mike Cameron
 Bret Boone
 John Olerud
 Jay Buhner
-Harold Baines
 Robin Ventura
-Joe Carter
-Kenny Lofton
-Omar Vizquel
 Sandy Alomar Jr.|sandy alomar
-David Justice
 Ron Gant
 Terry Pendleton
 Javy Lopez
 Marquis Grissom
-Andres Galarraga
 Dante Bichette
 Vinny Castilla
 Ellis Burks
@@ -8061,68 +8102,43 @@ Brady Anderson
 Cecil Cooper
 Gorman Thomas
 Ted Simmons
-Keith Hernandez
-Lenny Dykstra
 Mookie Wilson
 Howard Johnson
 Vince Coleman
 Willie McGee
 Jack Clark
 Pedro Guerrero
-Steve Garvey
 Ron Cey
 Davey Lopes
-Dusty Baker
 Reggie Smith
-Dave Parker
 Bill Madlock
 Al Oliver
 Dave Concepcion
-Tony Perez
-George Foster
-Ken Griffey Sr.
-Fred Lynn
-Dwight Evans
 Tony Conigliaro
 Rico Petrocelli
-Graig Nettles
 Chris Chambliss
-Bucky Dent
 Willie Randolph
-Lou Piniella
 Bobby Murcer
 Roy White
 Bobby Bonds
-Dick Allen
 Greg Luzinski
 Bob Boone
 Darrell Evans
 Bob Horner
 Dave Kingman
-Tony Oliva
 Boog Powell
 Frank Howard
 Rocky Colavito
 Norm Cash
 Willie Horton
 Bill Freehan
-Orlando Cepeda
-Ron Santo
-Billy Williams
 Vada Pinson
-Curt Flood
 Ken Boyer
 Elston Howard
-Bill Mazeroski
 Dick Groat
-Luis Aparicio
 Nellie Fox
-Minnie Minoso
-Larry Doby
 Monte Irvin
-Gil Hodges
 Carl Furillo
-Ralph Kiner
 Johnny Mize
 Enos Slaughter
 Red Schoendienst
@@ -8132,9 +8148,6 @@ Johnny Pesky
 Joe Gordon
 Lou Boudreau
 Luke Appling
-Charlie Gehringer
-Mickey Cochrane
-Bill Dickey
 Gabby Hartnett
 Joe Medwick
 Paul Waner
@@ -8142,47 +8155,34 @@ Lloyd Waner
 Pie Traynor
 Arky Vaughan
 Chuck Klein
-Hack Wilson
 Bill Terry
 Frankie Frisch
 Al Simmons
 Goose Goslin
 Heinie Manush
 Harry Heilmann
-George Sisler
-Eddie Collins
-Nap Lajoie
 Sam Crawford
 Home Run Baker|frank baker
 Zack Wheat
-Cap Anson
 Dan Brouthers
 Ed Delahanty
 Billy Hamilton
-Wee Willie Keeler|willie keeler
 King Kelly
 Buck Ewing
 Roger Connor
 Jesse Burkett
 Hugh Duffy
-Cool Papa Bell
-Oscar Charleston
 Buck Leonard
-Buck O'Neil
 Pop Lloyd
 Turkey Stearnes
 Mule Suttles
 Judy Johnson
 Ray Dandridge
 Willie Wells
-Sadaharu Oh
 Kazuo Matsui
 Munetaka Murakami
 Masataka Yoshida
-Seiya Suzuki
 Ha-seong Kim
-Shin-Soo Choo
-Jung Hoo Lee
 """, """
 Nolan Ryan
 Clayton Kershaw|kershaw
@@ -8276,6 +8276,11 @@ Iguana
 Snapping turtle|turtle
 Box turtle
 Desert tortoise|tortoise
+Seal|harbor seal
+Sea lion
+Orca|killer whale
+Whale|gray whale|humpback whale|humpback
+Salmon
 Bullfrog|frog
 Copperhead
 Cottonmouth|water moccasin
@@ -8285,6 +8290,12 @@ Kingsnake|king snake
 Crocodile|american crocodile
 California condor|condor
 Golden eagle
+Trout
+Jackrabbit|jack rabbit|hare
+Kodiak bear
+Florida panther|panther
+Dolphin|bottlenose dolphin
+Shark
 Hawk|red-tailed hawk|red tailed hawk
 Osprey
 Peregrine falcon|falcon
@@ -8294,6 +8305,11 @@ Cardinal
 Blue jay
 Robin
 Crow
+Monarch butterfly|butterfly|monarch
+Seagull|gull
+Vulture|turkey vulture|buzzard
+Sea turtle|loggerhead
+Lizard|anole|gecko
 Raven
 Woodpecker
 Hummingbird
@@ -8303,6 +8319,16 @@ Heron|great blue heron
 Sandhill crane|crane
 Whooping crane
 Loon
+Firefly|lightning bug
+Black widow|spider
+Mosquito
+Pigeon
+Swan|trumpeter swan
+Lobster
+Crab|blue crab
+Toad
+Sparrow
+Flamingo
 Puffin
 Quail
 Pheasant
@@ -8312,61 +8338,38 @@ Feral hog|wild boar|wild hog|wild pig
 Black-footed ferret|black footed ferret|ferret
 Kit fox
 Gray fox|grey fox
+Tick
+Salamander|hellbender
 Arctic fox
 Musk ox|muskox
 Dall sheep
-Seal|harbor seal
-Sea lion
-Orca|killer whale
-Whale|gray whale|humpback whale|humpback
-Salmon
-Trout
 Bass
 Catfish
-Monarch butterfly|butterfly|monarch
-Firefly|lightning bug
 Tarantula
 Scorpion
-Black widow|spider
 Bumblebee|bee
 Cicada
-Mosquito
-Tick
 Flying squirrel
 Nutria
 Chickadee
 Mourning dove|dove
-Pigeon
-Seagull|gull
-Vulture|turkey vulture|buzzard
+Narwhal
+Beluga|beluga whale
 Mockingbird
 Oriole
 Goldfinch
 Bluebird
-Swan|trumpeter swan
 Wood duck
-Jackrabbit|jack rabbit|hare
 Snowshoe hare
-Kodiak bear
-Florida panther|panther
 Red wolf
 Key deer
-Sea turtle|loggerhead
-Dolphin|bottlenose dolphin
-Shark
-Lobster
-Crab|blue crab
 Crawfish|crayfish
-Salamander|hellbender
 Newt
-Toad
-Lizard|anole|gecko
 Chuckwalla
 Sidewinder
 Bull snake|gopher snake
 Rat snake|black snake
 Hognose snake
-Sparrow
 Wren
 Finch
 Starling
@@ -8377,7 +8380,6 @@ Kingfisher
 Egret
 Ibis
 Roseate spoonbill|spoonbill
-Flamingo
 Cormorant
 Kestrel
 Shrew
@@ -8387,8 +8389,6 @@ Ground squirrel
 Kangaroo rat
 Pack rat|woodrat
 Ermine|stoat
-Narwhal
-Beluga|beluga whale
 Bowhead whale
 Harp seal
 Elephant seal
@@ -8469,31 +8469,34 @@ Jim Breuer|breuer
 Horatio Sanz|sanz
 Chris Parnell|parnell
 Taran Killam|killam
+Dennis Miller
 Bobby Moynihan|moynihan
 Jay Pharoah|pharoah
 Beck Bennett
 Kyle Mooney|mooney
 Mikey Day
 Alex Moffat|moffat
+Al Franken|franken
+Jim Belushi|james belushi
 Chris Redd
 Andrew Dismukes|dismukes
 James Austin Johnson|jaj
 Marcello Hernandez|marcello
 Michael Longfellow|longfellow
+Tim Robinson
 Devon Walker
 Martin Short
 Billy Crystal|crystal
 Christopher Guest
 Harry Shearer|shearer
 Robert Downey Jr.|rdj|robert downey jr
+Rob Riggle|riggle
 Ben Stiller|stiller
 Damon Wayans
 Joe Piscopo|piscopo
 Tim Kazurinsky|kazurinsky
 Garrett Morris
-Al Franken|franken
-Dennis Miller
-Jim Belushi|james belushi
+David Koechner|koechner
 Gilbert Gottfried|gottfried
 Anthony Michael Hall
 Randy Quaid|quaid
@@ -8501,9 +8504,7 @@ Mark McKinney|mckinney
 Jay Mohr|mohr
 Michael McKean|mckean
 Chris Elliott
-Tim Robinson
 Finesse Mitchell
-Rob Riggle|riggle
 Jerry Minor
 Dean Edwards
 Jeff Richards
@@ -8530,7 +8531,6 @@ Kam Patterson
 Tommy Brennan
 Emil Wakim|wakim
 Aristotle Athari|athari
-David Koechner|koechner
 Fred Wolf
 Dan Vitale
 Matthew Laurance
@@ -8611,12 +8611,10 @@ Macaroni salad
 Fruit salad|fruit
 Cornbread
 Pickles
-Pimento cheese
 Ketchup
 Mustard
 Relish
 Buns|hamburger buns|hot dog buns
-Biscuits
 Cheese
 Lettuce
 Tomato|tomatoes
@@ -8625,41 +8623,54 @@ Dip|chips and dip
 Guacamole
 Salsa|chips and salsa
 Wings|chicken wings
+Barbecue sauce|bbq sauce
 Shrimp|grilled shrimp
 Salmon|grilled salmon|fish
 Veggie burger|veggie burgers
 Turkey burger|turkey burgers
 Grilled vegetables|grilled veggies|veggies|vegetables
-Tortilla chips
 Pineapple|grilled pineapple
 Peppers|bell peppers
 Zucchini
+Rolls|dinner rolls|bread
 Asparagus
 Baked potato|baked potatoes|potatoes
 Sweet potato|sweet potatoes
-Charcuterie
 Onion rings
 Green beans
 Collard greens|greens
-Jerk chicken
+Tortilla chips
+Chili
+Mayonnaise|mayo
+Sliders
+Drumsticks|chicken legs|chicken thighs
+Fried chicken
 Cucumber salad
 Caprese salad|caprese
 Salad|green salad|garden salad
-Sauerkraut
-Beer can chicken
 Jell-O|jello
 Ice cream
 Popsicles|popsicle
 Pie|apple pie
 Brownies
-Cowboy caviar
 Cookies
 Cupcakes
 Cake
 Fruit tray
 Cobbler|peach cobbler
 Banana pudding
-Corn pudding
+Biscuits
+Sauerkraut
+Ranch|ranch dressing
+Hot links
+Burnt ends
+Cocktails|mixed drinks
+Root beer|root beer floats
+Strawberries
+Grapes
+Ice|cooler
+French fries|fries
+Smoked sausage
 Strawberry shortcake
 Water|bottled water
 Margaritas|margarita
@@ -8667,32 +8678,39 @@ Wine
 Hard seltzer|white claw|seltzer
 Sangria
 Punch
+Jerk chicken
+Beer can chicken
 Kool-Aid|kool aid
-Jell-O shots|jell o shots|jello shots
+Tacos|carne asada
+Rice Krispies treats|rice krispie treats
+Sloppy joes
 Juice boxes|juice
 Tri-tip|tri tip
-Watergate salad
 Lamb chops|lamb
 Pork chops
-Chili
 Hush puppies
+Pimento cheese
+Charcuterie
+Jell-O shots|jell o shots|jello shots
+Lobster
+Crab|crab legs
+Whiskey|bourbon
+Cheesecake
+Hummus
+Pretzels
+Nachos
 Texas toast|garlic bread
 Pea Salad
-Rolls|dinner rolls|bread
-Barbecue sauce|bbq sauce
 Corn salad
 Hot sauce
-Mayonnaise|mayo
 Low country boil|shrimp boil|frogmore stew
-Ranch|ranch dressing
-Sliders
-Hot links
+Corn pudding
 Kielbasa
-Burnt ends
 Smoked turkey|turkey legs|turkey leg
-Drumsticks|chicken legs|chicken thighs
 Elote|mexican street corn|street corn
 Grilled peaches|peaches
+Cowboy caviar
+Popcorn
 Queso
 Seven-layer dip|7 layer dip|seven layer dip
 Corn dogs
@@ -8700,48 +8718,30 @@ Veggie tray|vegetable tray|crudites
 Cheese and crackers|crackers
 Pigs in a blanket
 Jalapeno poppers|jalapeño poppers
-Lobster
 Clams|clambake
 Oysters
-Crab|crab legs
 Crawfish|crawfish boil
-Tacos|carne asada
 Portobello mushrooms|mushrooms|portobello
 Tofu
 Snow cones|sno cones|shaved ice
 Ambrosia|ambrosia salad
+Watergate salad
 Broccoli salad
 Three-bean salad|three bean salad|bean salad
-Cocktails|mixed drinks
-Whiskey|bourbon
 Tequila
-Root beer|root beer floats
 Arnold Palmer
-Strawberries
-Grapes
 Cantaloupe|melon
 Cherries
 Blueberries
 Trifle
-Cheesecake
-Rice Krispies treats|rice krispie treats
 Lemon bars
-Ice|cooler
-French fries|fries
 Tater tots
-Fried chicken
 Fried fish|fish fry|catfish
 Pulled chicken
-Smoked sausage
 Bologna|smoked bologna
-Hummus
 Spinach dip
-Pretzels
-Popcorn
 Tomato salad
-Nachos
 Grilled peppers and onions|peppers and onions|grilled onions
-Sloppy joes
 Whole hog|pig roast|roast pig|whole pig
 Sunflower seeds
 """, """
