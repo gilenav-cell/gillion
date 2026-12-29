@@ -1,6 +1,6 @@
 # Batch 83 (28 Dec): Rare round 50, the last round of the bank. Lists run from the most obvious answer to the rarest. _rare_turn comes from extra_topics38.py.
 _rare_turn('Name a superhero movie', POP, 'superheromovie', """
-The Batman
+Batman
 Avengers: Endgame|endgame
 The Dark Knight|dark knight
 Superman
@@ -14,7 +14,7 @@ Deadpool & Wolverine|deadpool and wolverine
 The Dark Knight Rises|dark knight rises
 Spider-Man: Into the Spider-Verse|into the spider-verse|spider verse|into the spiderverse
 Black Panther
-Batman
+The Batman
 Guardians of the Galaxy
 X-Men|x men
 Joker
@@ -45,10 +45,10 @@ Deadpool
 Thor: Ragnarok|ragnarok
 Spider-Man 2
 Captain America: The Winter Soldier|winter soldier
-The Suicide Squad
+Suicide Squad
 X-Men: First Class|first class
 Doctor Strange|dr strange
-Suicide Squad
+The Suicide Squad
 Justice League
 The Incredible Hulk|incredible hulk
 Batman Forever
