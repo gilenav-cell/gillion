@@ -1461,3 +1461,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 
 ## Build 279 shipped (29 Dec ~6:25pm ET) - FIX
 - Build 278 swapped "Batman"/"The Batman" and "Suicide Squad"/"The Suicide Squad" in superheromovie (same key after dropping "the"; first one in the list wins). aliaschk reported it but the && chain did not stop because the script exited 0. Fixed by swapping the lines back; aliaschk.sh now exits non-zero unless "alias differences 0", so `./aliaschk.sh && ... && ./shipit.sh` stops. Live ~10 min; regular list only.
+
+## Build 280 shipped (29 Dec ~6:45pm ET)
+- Films done (blend): ninetiesmovie actionmovie animated spacemovie truestory comedy scarymovie nummovie. Remaining film: franchise (try --hints "film series,franchise,film").
+- NEXT TV: sitcom tvdrama reality gameshow hboshow adultcartoon nick cndisney netflix (EXTRA='--hints tv series,tv programme,tv program,game show,tv show,sitcom,talk show,miniseries' where the question lacks a TV word); SONGS: beatles swiftsong mjbeyonce karaoke xmassong disneysong onehit (--hints song,single); rockband (--hints band,group); PLACES; ANIMALS; broadway videogame boardgame podcast.
