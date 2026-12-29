@@ -2555,104 +2555,104 @@ Dirty soda|dirty dr pepper
 simple('vacity', """
 Richmond
 Virginia Beach
-Norfolk
-Alexandria
 Arlington
+Norfolk
 Charlottesville
+Alexandria
 Roanoke
 Williamsburg
 Newport News
+Lynchburg
+Fredericksburg
 Chesapeake
 Hampton
-Fredericksburg
-Lynchburg
-Petersburg
-Portsmouth
-Blacksburg
-Harrisonburg
 Fairfax
-Manassas
-Suffolk
-Leesburg
+Blacksburg
+Petersburg
 Winchester
+Harrisonburg
 Danville
-Staunton
-Reston
-Midlothian
-Glen Allen
-Mechanicsville
-Hopewell
-Colonial Heights
-Chester
-Ashland
-Yorktown
 Jamestown
-Salem
-Bristol
-Waynesboro
-Lexington
-Radford
-Christiansburg
-Culpeper
-Front Royal
-Herndon
-Vienna
-Falls Church
+Manassas
+Portsmouth
+Staunton
+Leesburg
+Reston
+Suffolk
 McLean
-Tysons|tysons corner
-Woodbridge
-Centreville
-Chantilly
-Sterling
+Falls Church
+Yorktown
+Lexington
+Bristol
+Culpeper
 Ashburn
-Annandale
+Tysons|tysons corner
+Mechanicsville
+Midlothian
+Woodbridge
+Vienna
+Salem
+Herndon
+Front Royal
+Hopewell
+Waynesboro
+Chantilly
 Springfield
-Stafford
-Short Pump
-Warrenton
+Radford
+Ashland
+Colonial Heights
+Glen Allen
 Abingdon
-Wytheville
-Martinsville
-Farmville
-Emporia
-South Hill
-Smithfield
-Poquoson
-Luray
 Middleburg
-Bedford
-Galax
-Covington
-Tappahannock
-Kilmarnock
-Cape Charles
+Centreville
+Wytheville
+Christiansburg
+Farmville
 Chincoteague
-Gloucester
-West Point
-Powhatan
-Goochland
-Sandston
-Highland Springs
-Doswell
-Colonial Beach
-Lorton
-Vinton
-Pulaski
-Marion
-Strasburg
-Woodstock
-New Market
-Gainesville
-Haymarket
+Martinsville
+Sterling
+Tappahannock
+Warrenton
 Quantico
-Dumfries
-Occoquan
+Annandale
+Chester
+Galax
+Cape Charles
+Stafford
+Emporia
+Bedford
+Poquoson
+Short Pump
+Luray
+Covington
+Smithfield
+Colonial Beach
 Purcellville
-Berryville
+Goochland
+South Hill
+Marion
+Lorton
+Doswell
+West Point
+Pulaski
+Kilmarnock
+Woodstock
+Dumfries
+Powhatan
+Gloucester
 Orange
-Louisa
-Bowling Green
+Gainesville
+Strasburg
+Berryville
+Sandston
+Haymarket
+Vinton
+Highland Springs
+New Market
 Blackstone
+Occoquan
+Bowling Green
+Louisa
 """, ['Name a city or town in Virginia'], MIX)
 simple('olysport', """
 Swimming

@@ -258,210 +258,210 @@ Hollywood
 San Jose
 Oakland
 Beverly Hills
-Malibu
 Santa Monica
-Anaheim
-Long Beach
-Fresno
 Palm Springs
-Napa
+Long Beach
+Anaheim
 Pasadena
-Santa Barbara
-Berkeley
-Compton
-Burbank
-Bakersfield
-Monterey
-Santa Cruz
-Irvine
-Riverside
-Stockton
-San Bernardino
+Malibu
+Fresno
 Palo Alto
-Newport Beach
-Huntington Beach
-Laguna Beach|laguna
+Compton
+Bakersfield
+Santa Barbara
+Burbank
+Irvine
+Berkeley
+Monterey
+Riverside
+Lake Tahoe|south lake tahoe|tahoe
 Carmel|carmel by the sea
-Venice|venice beach
+San Bernardino
+Stockton
+Santa Cruz
 Inglewood
 Santa Clara
-Mountain View
-Cupertino
-Sonoma
-Oceanside
-Carlsbad
-La Jolla
-Modesto
-Santa Ana
-Glendale
-Calabasas
-Lake Tahoe|south lake tahoe|tahoe
-Coachella|indio
-Torrance
-Ontario
-Pomona
-Temecula
-Escondido
-Chula Vista
-Redding
-Eureka
-Santa Rosa
-San Luis Obispo|slo
-Pismo Beach|pismo
 Big Sur
-Big Bear|big bear lake
-Mammoth Lakes|mammoth
-Thousand Oaks
-Simi Valley
-Oxnard
-Ventura
+Cupertino
+Newport Beach
+Venice|venice beach
+Glendale
+Mountain View
+Calabasas
+Huntington Beach
+Modesto
 Ojai
-Solvang
-Redondo Beach
-Manhattan Beach
-Hermosa Beach
+La Jolla
+San Luis Obispo|slo
+Temecula
+Santa Ana
+Eureka
+Torrance
+Thousand Oaks
 Culver City
-West Hollywood|weho
+Carlsbad
+Santa Rosa
+Oceanside
+Ontario
+Redding
+Laguna Beach|laguna
 Santa Clarita|valencia
-Lancaster
-Palmdale
-Victorville
-Barstow
-Palm Desert
 Salinas
-Gilroy
-Half Moon Bay
-Sausalito
-San Rafael
-Vallejo
-Davis
-Chico
-Fremont
-Hayward
-Richmond
-Concord
-Walnut Creek
-San Mateo
-Redwood City
-Menlo Park
-Sunnyvale
-Daly City
-Pleasanton
-Livermore
-Merced
+West Hollywood|weho
+Oxnard
+Chula Vista
+Solvang
+Pomona
+Napa
 Visalia
-Folsom
-Roseville
-Rancho Cucamonga
+Fremont
+Ventura
+Menlo Park
+Simi Valley
+Vallejo
+Sausalito
+Lancaster
+Chico
+Sunnyvale
+San Mateo
+Palm Desert
+Barstow
 Fontana
-Corona
-Moreno Valley
+Rancho Cucamonga
+Walnut Creek
+Big Bear|big bear lake
+Manhattan Beach
+Palmdale
+Davis
+Hayward
+Victorville
+Redondo Beach
+Sonoma
 Murrieta
+Redwood City
+Mammoth Lakes|mammoth
+Concord
+San Rafael
+Richmond
+Pismo Beach|pismo
+Escondido
+Downey
+Daly City
+Petaluma
+Corona
+Crescent City
+El Segundo
 Fullerton
 Costa Mesa
-Garden Grove
-Orange
-Mission Viejo
-San Clemente
-Dana Point
-San Juan Capistrano
-Encinitas
-Del Mar
-Coronado
-El Cajon
 Whittier
-Downey
-El Segundo
-Petaluma
+Sherman Oaks
+Livermore
+Pleasanton
+Encino
+Roseville
+Garden Grove
+Van Nuys
+Hermosa Beach
+Coronado
+Encinitas
+Mission Viejo
+Agoura Hills
+Merced
+Coachella|indio
+San Clemente
+Avalon|catalina
+Half Moon Bay
+Dana Point
+Alameda
+San Juan Capistrano
+Gilroy
+Los Gatos
+Twentynine Palms|29 palms
+Orange
+Paso Robles
+El Centro
+Mendocino
+Bishop
+Folsom
+Santa Maria
+Truckee
+Morro Bay
+Tracy
+Moreno Valley
+El Cajon
+Yorba Linda
+Arcata
+Del Mar
+Tiburon
+Grass Valley
+Poway
+Vacaville
+Needles
+Camarillo
+Antioch
+Lompoc
+Fairfield
+Santa Ynez
+Yuba City
+Redlands
+Weed
+Elk Grove
+Joshua Tree
 Healdsburg
+Nevada City
+Pacifica
+Placerville
+Clovis
+Chino
+Auburn
+Emeryville
+Lake Elsinore
+Mount Shasta|shasta
+Lodi
+Hemet
+St. Helena|saint helena
+Saratoga
+Bodega Bay
 Calistoga
 Yountville
-St. Helena|saint helena
-Mendocino
-Crescent City
-Arcata
-Bodega Bay
-Tiburon
-Pacifica
-Capitola
-Paso Robles
-Lompoc
-Santa Maria
-Bishop
-Truckee
-Placerville
-Auburn
-Grass Valley
-Nevada City
-Mount Shasta|shasta
-Weed
-Needles
-El Centro
-Twentynine Palms|29 palms
-Joshua Tree
-Avalon|catalina
-Tracy
-Elk Grove
-Yuba City
-Fairfield
-Vacaville
-Antioch
-San Leandro
-Alameda
-Emeryville
-Los Gatos
-Saratoga
-Morgan Hill
-Hollister
-Watsonville
-Pacific Grove
-Cambria
-Morro Bay
-Santa Ynez
-Carpinteria
-Camarillo
-Agoura Hills
-Encino
-Sherman Oaks
-Van Nuys
-Yorba Linda
-Brea
-Tustin
-Lake Forest
-Aliso Viejo
-Laguna Niguel
-Vista
-San Marcos
-Poway
-La Mesa
-National City
-Imperial Beach
-Hemet
-Perris
-Lake Elsinore
-Redlands
-Upland
-Chino
-Chino Hills
-Apple Valley
-Hesperia
-Ridgecrest
-Tehachapi
-Delano
 Hanford
-Tulare
-Porterville
-Clovis
-Madera
-Turlock
-Manteca
-Lodi
-Woodland
-Oroville
+San Leandro
+Capitola
+Carpinteria
+Lake Forest
+Ridgecrest
+Tustin
 Paradise
-Red Bluff
+Watsonville
+Hollister
+Tehachapi
+Apple Valley
+Chino Hills
+Cambria
+San Marcos
+Brea
+Pacific Grove
+Perris
+La Mesa
+Morgan Hill
+Vista
+Aliso Viejo
+Upland
+Laguna Niguel
+Turlock
 Susanville
+Hesperia
+National City
+Woodland
+Imperial Beach
+Porterville
 Sonora
+Manteca
+Red Bluff
+Oroville
+Madera
+Tulare
+Delano
 Mariposa
 """, ['Name a city or town in California'], MIX)
 simple('veep', """

@@ -1496,3 +1496,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done (blend): rockband(--hints band,group; NOT --maxname, it picks United_States for America) broadway(--hints musical,play) videogame(--hints "video game,series").
 - Tried and restored with unrank (too many wrong pages; need a careful hand-fix pass or stay hand-ranked): podcast (147 unresolved, rest are host pages), boardgame, netflix (films+series mixed, common-word titles), franchise (first-film vs franchise pages inconsistent; James Bond/Blade Runner matched junk pages).
 - NEXT: karaoke onehit (song lists; --share), flower/tree, florida/california/texas/vacity (--usplace?), famousjohn, chris, bibleperson. Then day-3 lists after 05:00 UTC 30 Dec, Closest verification, zero-score review.
+
+## Build 288 shipped (29 Dec ~1:05pm ET)
+- Done (blend): flower(--hints plant,flower) tree(--hints tree,plant --affix tree) famousjohn chris(--hints zzznone --maxname --share), with species/page fixes.
+- Tried and restored with unrank: karaoke (dozens matched to the wrong artist's version, e.g. Stairway to Heaven -> Neil Sedaka; needs --prefer-exact + a long --fix list), onehit ("Song (Artist)" answers match artist pages for some and song pages for others: inconsistent), bibleperson (short names hit unrelated pages: Abel -> The Weeknd, Og -> Oganesson; needs per-name fixes).
+- Regular-round measured pass is now essentially done for lists with a clean measure. Left as hand-ranked or needing a careful hand-fix pass: podcast boardgame netflix franchise karaoke onehit bibleperson nflplayer disney bestpic + things/characters/food/brands.
+- NEXT: state-city lists florida/california/texas/vacity (--usplace) if clean; then day-3 lists after 05:00 UTC 30 Dec (d_funnywomen d_ukbands d_nintendo d_womenathletes); Closest verification (Daily sets first; tvshow 79, rushing 47 thin); zero-score review of real Daily answers; then the final report.

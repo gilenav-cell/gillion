@@ -315,212 +315,212 @@ Slab Pie
 simple('florida', """
 Miami
 Orlando
-Tampa
 Jacksonville
+Tampa
 Tallahassee
 Fort Lauderdale|lauderdale
 Key West
 St. Petersburg|st pete
-Daytona Beach|daytona
-Naples
-Sarasota
 Pensacola
-Gainesville
-Fort Myers
-West Palm Beach|palm beach
 Boca Raton|boca
-Clearwater
-Destin
-Panama City|panama city beach
+Gainesville
+Sarasota
+Naples
 St. Augustine
+West Palm Beach|palm beach
+Daytona Beach|daytona
+Fort Myers
+Clearwater
 Miami Beach|south beach
-Kissimmee
-Ocala
-Cape Canaveral|cocoa beach
-Lakeland
-Hialeah
-Hollywood
-Jupiter
-Vero Beach
-Melbourne
-Coral Gables
-Key Largo
-Marco Island
-Sanibel
-Port St. Lucie
 The Villages|villages
-Winter Park|park
-Celebration
-Lake Buena Vista
-Tarpon Springs
-Bradenton
+Ocala
+Destin
+Lakeland
+Jupiter
+Hollywood
+Panama City|panama city beach
+Hialeah
 Cape Coral
-Punta Gorda
-Delray Beach|delray
+Kissimmee
+Melbourne
+Celebration
+Port St. Lucie
+Coral Gables
+Vero Beach
+Bradenton
 Pompano Beach|pompano
+Winter Park|park
+Marco Island
 Deerfield Beach|deerfield
+Delray Beach|delray
 Homestead
-Fort Pierce|pierce
-Stuart
-Parkland
-Port Charlotte
-Sebring
-Lake City
-DeLand
-Palm Bay
-Lehigh Acres
-Weeki Wachee
-Zephyrhills
-Wesley Chapel|chapel
-Leesburg
-Ormond Beach
-Jacksonville Beach
-Starke
-Immokalee
-Belle Glade
-Davie
-Plantation
-Sunrise
-Kendall
+Tarpon Springs
+Sanibel
 Miami Gardens
+DeLand
+Fort Pierce|pierce
+Sunrise
+Plantation
+Stuart
+Sebring
 Palm Beach Gardens
-Lake Worth
-Riviera Beach
-Palm Harbor
-New Port Richey
-Spring Hill
-Brooksville
-Altamonte Springs
-Apopka
-Oviedo
-Winter Garden
-St. Cloud
-Haines City
-Bartow
-Navarre
-Apollo Beach
-Apalachicola
-Fernandina Beach|amelia island
-Palm Coast
-Titusville
-Sanford
-Deltona
-Plant City
+Punta Gorda
+Davie
+Key Largo
+Parkland
+Lake City
 Islamorada
-Marathon
-Winter Haven|haven
-Coral Springs
-Pembroke Pines
-Miramar
-Boynton Beach
-Venice
-Siesta Key
+Lake Buena Vista
 Anna Maria Island|anna maria|maria
-New Smyrna Beach|new smyrna
-Ponte Vedra|ponte vedra beach
-Crystal River|river
-Cedar Key
-Everglades City
-Fort Walton Beach
+Apopka
+Palm Bay
+Ormond Beach
+Plant City
+Coral Springs
+Port Charlotte
+Miramar
+Lake Worth
+Sanford
 Seaside
-Mount Dora
-Palatka
-Okeechobee
-Clermont
+Bartow
+Belle Glade
+Boynton Beach
+Wesley Chapel|chapel
+Winter Garden
+Pembroke Pines
+Zephyrhills
+Titusville
+Winter Haven|haven
+Palm Coast
+Altamonte Springs
+Leesburg
 Dunedin
-Largo
-Brandon
-Wellington
-Weston
+Siesta Key
+Apalachicola
+Spring Hill
+New Smyrna Beach|new smyrna
+Brooksville
+New Port Richey
 Doral
-Aventura
-Bonita Springs
-Estero
-Captiva
-Clewiston
-Live Oak
-Homosassa
-Lutz
-Windermere
-Eustis
-Flagler Beach
-Mexico Beach
-Port St. Joe
-Crestview
-Marianna
-Quincy
-Opa-locka
-North Miami
-Key Biscayne
+Weston
+Cape Canaveral|cocoa beach
+Fernandina Beach|amelia island
+Lehigh Acres
 Coconut Grove
-Jensen Beach
-Hobe Sound
-Sebastian
-Rockledge
-Cocoa
+Venice
+Largo
+Wellington
+Navarre
+Palatka
+Fort Walton Beach
+Everglades City
+Opa-locka
+Palm Harbor
+St. Cloud
+Clermont
+Deltona
+Marathon
 Merritt Island
+Okeechobee
+Oviedo
+Immokalee
+Starke
+Brandon
+Apollo Beach
+Windermere
+Aventura
+Mount Dora
+Kendall
+Haines City
+Weeki Wachee
+Riviera Beach
+Marianna
+Estero
+Jacksonville Beach
+Cedar Key
 North Port
-Englewood
-Boca Grande
-Arcadia
-Wauchula
-Davenport
-Poinciana
-Ocoee
-Lake Mary
-Longwood
-Casselberry
-Maitland
-Tavares
-Inverness
-Dade City
-Safety Harbor
-Oldsmar
-Pinellas Park
-St. Pete Beach
-Treasure Island
-Madeira Beach
-Indian Rocks Beach
-Ruskin
-Riverview
-Palmetto
-Longboat Key
-Yeehaw Junction
-Two Egg
+Key Biscayne
+Bonita Springs
+Crystal River|river
 Micanopy
-Chipley
-DeFuniak Springs|defuniak
-Niceville
+Davenport
+Crestview
+Clewiston
+Hobe Sound
+Port St. Joe
+Lutz
+Dade City
+Sebastian
+Eustis
+Boca Grande
+Cocoa
+Inverness
+Live Oak
 Milton
+Homosassa
+Arcadia
 Gulf Breeze
-Carrabelle
-Steinhatchee
-Dunnellon
-Williston
-Chiefland
-High Springs
-Alachua
-Green Cove Springs
-Orange Park
-Macclenny
+Niceville
+Jensen Beach
+Mexico Beach
+DeFuniak Springs|defuniak
+Longboat Key
+Longwood
+Lake Mary
+Quincy
+Rockledge
+Ocoee
+Englewood
 Lake Wales
-Frostproof
-Avon Park
-Lake Placid
-LaBelle
-Moore Haven
-Pahokee
-Indiantown
-Tequesta
-Lantana
-Hallandale Beach|hallandale
-Dania Beach|dania
-Tamarac
-Lauderhill
-Margate
 Coconut Creek
-Cutler Bay
+Riverview
+Captiva
+North Miami
+Ponte Vedra|ponte vedra beach
+Pahokee
+Hallandale Beach|hallandale
+Flagler Beach
+Treasure Island
+Wauchula
+Maitland
+Safety Harbor
+Casselberry
+Dania Beach|dania
 Pinecrest
+Palmetto
+Tavares
+Lauderhill
+Poinciana
+Pinellas Park
+Yeehaw Junction
+Indian Rocks Beach
+Margate
+Orange Park
+Green Cove Springs
+Dunnellon
+Ruskin
+Oldsmar
+Tequesta
+St. Pete Beach
+Carrabelle
+Lake Placid
+Alachua
+Avon Park
+Madeira Beach
+Chipley
+Frostproof
+High Springs
+Two Egg
+LaBelle
+Williston
+Indiantown
+Steinhatchee
+Macclenny
+Chiefland
+Tamarac
+Moore Haven
+Lantana
+Cutler Bay
 Big Pine Key
 Tavernier
 """, ['Name a city or town in Florida'], MIX)

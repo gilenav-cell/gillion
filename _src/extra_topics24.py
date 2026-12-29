@@ -416,149 +416,149 @@ Masala Papad
 """, ['Name something on the menu at an Indian restaurant'], FOOD)
 simple('texas', """
 Houston
-Dallas
 Austin
+Dallas
 San Antonio
-Fort Worth|ft worth
 El Paso
-Waco
-Galveston
+Fort Worth|ft worth
 Corpus Christi
 Lubbock
-Amarillo
+Waco
+Galveston
 Arlington
+Amarillo
 Plano
-Laredo
-College Station
 Frisco
-Odessa
+College Station
 Midland
-Irving
 Abilene
-Beaumont
+Odessa
+Laredo
 Brownsville
-McAllen
-Denton
 Tyler
 Round Rock
-Killeen
-Sugar Land
-San Marcos
-Katy
-The Woodlands|woodlands
-Garland
+Beaumont
+McAllen
 McKinney
+The Woodlands|woodlands
+Irving
 Wichita Falls
-South Padre Island|south padre|padre island
 Texarkana
-Fredericksburg
-Marfa
-New Braunfels
-Pasadena
-Grand Prairie
-Mesquite
-Carrollton
-Richardson
-Lewisville
-Pearland
-League City
-Temple
-Port Arthur
-Longview
-San Angelo
-Uvalde
+Denton
+Sugar Land
+Katy
+San Marcos
 Nacogdoches
+Pearland
+Marfa
+Longview
+New Braunfels
+Uvalde
+Killeen
+Grand Prairie
+Garland
+Fredericksburg
+South Padre Island|south padre|padre island
+San Angelo
+Port Arthur
+Paris
+Richardson
+Edinburg
+Allen
+Grapevine
+Georgetown
+Temple
 Huntsville
 Conroe
-Georgetown
-Southlake
-Grapevine
-Allen
-Cedar Park
-Pflugerville
+Carrollton
+Pasadena
+Stephenville
+Flower Mound
 Victoria
-Baytown
-Harlingen
-Edinburg
+Waxahachie
 Del Rio
-Eagle Pass
+Lewisville
+Mesquite
+Boerne
 Kerrville
 Lufkin
-Sherman
-Paris
-Bryan
-Waxahachie
-Rockwall
-Prosper
-Humble
-Spring
-Cypress
-Flower Mound
-Mansfield
-Missouri City
-Texas City
-Port Aransas
-Luckenbach
-Terlingua
-Alpine
-Big Spring
-Pecos
-Stephenville
-Granbury
+Harlingen
 Weatherford
-Burleson
-Corsicana
+Spring
+Baytown
+Pflugerville
+Bryan
+League City
+Southlake
+Sherman
+Cypress
+Eagle Pass
+Dripping Springs
+Texas City
+Alpine
+Rockwall
+Missouri City
+Cedar Park
+Bastrop
+Terlingua
+Mansfield
+Prosper
+Luckenbach
+Humble
+Brenham
+Pecos
 Marshall
-Kilgore
+Big Spring
+Palestine
+Corsicana
+Lake Jackson
 Tomball
 Seguin
-Boerne
-Dripping Springs
-Lockhart
-Bastrop
-West
-Shiner
-Brenham
-Bandera
-Plainview
-Canyon
-Sweetwater
-Brownwood
-Addison
-Keller
+Granbury
+Kilgore
 Coppell
-Leander
+Port Aransas
 Kyle
-Buda
-Friendswood
-Lake Jackson
-Rockport
-Euless
-Bedford
-DeSoto
-Cedar Hill
-Duncanville
-Rowlett
+Brownwood
+Sweetwater
+Canyon
+Lockhart
+Burleson
+Bandera
 Wylie
-Little Elm
-The Colony
+Leander
+West
+Friendswood
+Duncanville
 Colleyville
-North Richland Hills
-Haltom City
-Schertz
+DeSoto
 Mission
-Pharr
-Cleburne
-Athens
-Palestine
-Hico
-Dublin
-Round Top
-Lajitas
-Van Horn
-Dalhart
-Nederland
+Euless
+Plainview
+Buda
+Keller
+Shiner
+Cedar Hill
+Addison
+Bedford
+The Colony
 Orange
+Van Horn
+Little Elm
+Rowlett
+Cleburne
+Rockport
+Dalhart
+North Richland Hills
+Athens
+Schertz
+Pharr
+Haltom City
+Nederland
+Hico
+Round Top
+Dublin
+Lajitas
 """, ['Name a city or town in Texas'], GEO)
 simple('soccer', """
 Cristiano Ronaldo|ronaldo|cr7|christiano ronaldo
