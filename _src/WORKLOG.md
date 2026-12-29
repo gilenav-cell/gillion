@@ -1324,3 +1324,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 5 (31 Dec): d_pitchers d_90ssongs d_superactors(--hints actor,actress) d_jnames(name). d_notchoc NOT done: Wikipedia views are a bad measure for candy (Cry Baby->film, Push Pop->stack); stays hand-ranked until player-answer frequency exists. Same will apply to other everyday "things" lists (try --kind word for single-word lists).
 - Day 4 lists re-run with AMBIG/MULTI fixes.
 - NEXT: day 6 (d_2000smovies d_nbaguards d_guitarists d_realitycomp d_breakfast), 7, 8, 9... For each: run, read AMBIG/MULTI/mismatch, --fix, --write, ship per day or two. Name lists: d_mnames d_snames --kind name.
+
+## Build 251 shipped (29 Dec ~10:05am ET)
+- pvrank: for non-people lists, "strict" candidates = pages titled exactly Answer_(...hint...) (franchise/film series excluded); film lists with a decade in the question prefer the page whose year is in the decade, and fall back to the bare-title page when only out-of-decade remakes exist. TV hints no longer include bare 'series'/'franchise'. mism.py <ds...> = mismatch check.
+- Done day 6 (1 Jan): d_2000smovies d_nbaguards d_guitarists d_realitycomp. d_breakfast NOT done (word frequency is a bad measure: Water/Long John top) - stays hand-ranked, like d_notchoc.
+- NEXT: day 7 (d_mnames --kind name, d_2010smovies, d_nfldefense, d_sitdown [restaurants: try wiki hints restaurant,chain], d_africa [countries: wiki no hints]), day 8, 9...
