@@ -7610,6 +7610,146 @@ See You Again
 Burnin' Up|burnin up
 Year 3000
 Potential Breakup Song
+Just Like a Pill
+The Sweet Escape|sweet escape
+Say It Right
+My Love
+What Goes Around... Comes Around|what goes around comes around
+Through the Wire
+Heartless
+Love Lockdown
+Roses
+Air Force Ones
+Grillz
+What's Luv?|whats luv
+Be Without You
+Touch My Body
+You Don't Know My Name|you dont know my name
+U Remind Me|you remind me
+Confessions Part II|confessions
+Ignition (Remix)|ignition
+Step in the Name of Love
+No Air
+Stop and Stare
+A Thousand Miles|thousand miles
+My Immortal
+One Step Closer
+What I've Done|what ive done
+Down with the Sickness
+Bodies
+Thnks fr th Mmrs|thanks for the memories
+Helena
+I'm Not Okay (I Promise)|im not okay
+In Too Deep
+Fat Lip
+I Miss You
+The Rock Show|rock show
+First Date
+Feeling This
+Holiday
+Fell in Love with a Girl
+Reptilia
+Banana Pancakes
+Your Body Is a Wonderland
+Daughters
+Waiting on the World to Change
+Gravity
+You and Me
+She Will Be Loved
+This Love
+Harder to Breathe
+Makes Me Wonder
+Sunday Morning
+Elevation
+Maria Maria
+The Game of Love|game of love
+Underneath Your Clothes
+She Wolf
+La Tortura
+No Letting Go
+Turn Me On
+Take a Bow
+What You Know
+Bring Em Out
+Got Money
+Laffy Taffy
+Lean wit It, Rock wit It|lean wit it rock wit it
+Chicken Noodle Soup
+Walk It Out
+This Is Why I'm Hot|this is why im hot
+Party Like a Rockstar
+Throw Some D's|throw some ds
+Ridin'|ridin|ridin dirty
+Still Tippin'|still tippin
+Stay Fly
+Wait (The Whisper Song)|the whisper song
+Salt Shaker
+Snap Yo Fingers
+Goodies
+1, 2 Step|1 2 step
+Oh
+Milkshake
+Tipsy
+Right Thurr
+Shake Ya Tailfeather
+Ms. New Booty|ms new booty
+Buy U a Drank|buy u a drank (shawty snappin')|buy you a drank
+I'm N Luv (Wit a Stripper)|im in love with a stripper
+Don't Matter|dont matter
+Beautiful Girls
+Fire Burning
+Tim McGraw
+White Horse
+Miss Independent
+My Life Would Suck Without You
+LoveGame
+I Know You Want Me (calle Ocho)|i know you want me
+Hotel Room Service
+Day 'n' Nite|day n nite
+Best I Ever Had
+Knock You Down
+Blame It
+Back to Black
+Black Horse and the Cherry Tree
+Suddenly I See
+Put Your Records On
+Young Folks
+1901
+Lisztomania
+Sweet Disposition
+Such Great Heights
+I Will Follow You into the Dark
+Hate to Say I Told You So
+Jerk It Out
+Steady, As She Goes|steady as she goes
+Icky Thump
+No One Knows
+The Pretender|pretender
+Best of You
+Times Like These
+All My Life
+Learn to Fly
+Californication
+Otherside
+By the Way
+Can't Stop|cant stop
+Dani California
+Snow (Hey Oh)|snow
+Pieces of Me
+Come Clean
+So Yesterday
+Leave (Get Out)|leave get out
+Too Little Too Late
+Everytime We Touch
+Call on Me
+Satisfaction
+One More Time
+Harder, Better, Faster, Stronger|harder better faster stronger
+The Ketchup Song|ketchup song|asereje
+Dragostea Din Tei|numa numa
+Crazy Frog|axel f
+Cha Cha Slide
+Cupid Shuffle
 """, """
 Billie Jean
 Smells Like Teen Spirit
@@ -10530,7 +10670,7 @@ Renegades
 Ex's & Oh's|exs and ohs
 Uma Thurman
 Centuries
-My Songs Know What You Did in the Dark|light em up
+My Songs Know What You Did in the Dark|light em up|my songs know what you did in the dark (light em up)
 High Hopes
 Feel It Still
 Sweater Weather
@@ -10558,6 +10698,144 @@ Where Them Girls At
 Give Me Everything
 Time of Our Lives
 Fireball
+Sexy and I Know It
+Same Love
+I'm Not the Only One|im not the only one
+Boyfriend
+Part of Me
+Telephone
+Alejandro
+Mine
+Malibu
+Partition
+Hold Up
+Rap God
+Hold On, We're Going Home|hold on were going home
+Nice for What
+DNA.|dna
+All the Stars
+Hit the Quan
+Juju on That Beat
+Rolex
+Better Now
+Psycho
+White Iverson
+Good as Hell
+Moment 4 Life|moment for life
+Black Widow
+Lips Are Movin|lips are moving
+Dear Future Husband
+Never Be the Same
+Work from Home
+Worth It
+Elastic Heart
+Scars to Your Beautiful
+Here
+One More Night
+Steal My Girl
+Slow Hands
+Pillowtalk
+Strip That Down
+Break Your Heart
+Feel This Moment
+On the Floor
+Dance Again
+Tonight (i'm Lovin' You)|tonight im lovin you
+Bailando
+Danza Kuduro
+Mi Gente
+Taki Taki
+Con Calma
+X
+Chantaje
+Waka Waka (This Time for Africa)|waka waka
+Wavin' Flag|wavin flag
+The Time (dirty Bit)|the time
+Just Can't Get Enough|just cant get enough
+Imma Be
+Scream
+Yeah 3x|yeah 3x
+Look at Me Now
+Loyal
+No Hands
+Black and Yellow
+Young, Wild & Free|young wild and free
+We Dem Boyz
+Otis
+Power
+Bound 2
+Famous
+No Church in the Wild
+The Motto|motto
+Headlines
+Take Care
+Hyfr
+Work Out
+Power Trip
+3005
+No Problem
+Young Dumb & Broke|young dumb and broke
+Talk
+I Feel It Coming
+Call Out My Name
+Thinkin Bout You|thinking bout you
+Novacane
+Adorn
+Climax
+Do You Want to Build a Snowman?|do you want to build a snowman
+How Far I'll Go|how far ill go
+You're Welcome|youre welcome
+Remember Me
+A Million Dreams|million dreams
+This Is Me
+The Greatest Show|greatest show
+City of Stars
+Always Remember Us This Way
+Skyfall
+Writing's on the Wall|writings on the wall
+Rumour Has It
+Send My Love (To Your New Lover)|send my love
+When We Were Young
+Water Under the Bridge
+When the Party's Over|when the partys over
+Bury a Friend
+Dance Monkey
+Someone You Loved
+7 Years
+Lost Boy
+Hey Look Ma, I Made It|hey look ma i made it
+Do I Wanna Know?|do i wanna know
+R U Mine?|r u mine
+Lonely Boy
+Gold on the Ceiling
+Tighten Up
+Howlin' for You|howlin for you
+La La La
+Too Good at Goodbyes
+Dancing on My Own
+Lush Life
+Never Forget You
+Bad Liar
+Love You like a Love Song
+Want to Want Me
+Wiggle
+Trumpets
+Classic
+Rude
+Am I Wrong
+Cheerleader
+King of Anything
+Girl on Fire
+Heartbeat Song
+H.O.L.Y.|holy
+Follow Your Arrow
+Dirt Road Anthem
+Need You Now
+Just a Kiss
+The House That Built Me|house that built me
+If I Die Young
+Humble and Kind
+Knee Deep
 """, """
 Billie Jean
 Hey Ya!|hey ya

@@ -1252,3 +1252,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - NEXT: d_90ssongs and other decade songs, decade movies, d_newsitcoms/newdramas/90snotsitcom, d_psxbox, things lists; then Daily 29-32 Rare; final report.
 
 ## Progress page (Gil said yes 29 Dec 5:11am): artifact slug 2d3989d6-7aa3-4097-9f9e-9eb3e72b7710. After EVERY ship: python3 progress.py "<time ET>" "<what is in progress>" then publish_files(slug, base_version from progress/artifact.json, files index.html=/home/claude/gillion/progress/index.html) and write the new version back into progress/artifact.json. Baseline = build 158 (/tmp/data.b158.js from git show 59d3ad6:data.js; base.json keeps it).
+
+## Build 234 - deepen_110: d_90ssongs deepened.
+- NEXT: d_2000ssongs/2010s/2020s/60s/70s, d_rapsongs; decade movies; d_newsitcoms/newdramas/90snotsitcom; d_psxbox; things lists; then Daily 29-32 Rare; final report.
