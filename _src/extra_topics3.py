@@ -15,6 +15,16 @@ nbc = {}
 for i, c in enumerate(countries):
     nb = [x for x in c['nb'] if x in ISO_IDX and {c['iso'], x} != {'US', 'CU'}]
     nbc[i] = [len(nb)]
+    # Corrections checked by hand 29 Dec 2026. Two values = both accepted (sources differ).
+    _fix = {'Zambia': (7, [7, 8]),      # Botswana: a 150 m border at Kazungula that some sources count
+            'Botswana': (3, [3, 4]),
+            'Brazil': (9, [9, 10]),     # French Guiana (France)
+            'Suriname': (2, [2, 3]),    # French Guiana (France)
+            'Spain': (4, [4, 5]),       # Gibraltar (UK)
+            'Serbia': (9, [8]),         # the data counted Albania as well as Kosovo
+            'Albania': (5, [4])}        # the data counted Serbia as well as Kosovo
+    _f = _fix.get(c['names'][0])
+    if _f and len(nb) == _f[0]: nbc[i] = _f[1]
 closest('Name a country that shares a land border with closest to 7 other countries', GEO, 'k-borders', 'country', 7, '7 neighbors', nbc,
         lambda v: f'{int(v)} neighbors', 'abs', 7)
 

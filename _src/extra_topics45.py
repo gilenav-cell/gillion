@@ -619,7 +619,7 @@ Kiwi;1
 Albatross;1
 Puffin;1
 Flamingo;1
-Emperor penguin (one egg)|emperor penguin|penguin;1,2
+Emperor penguin (one egg)|emperor penguin|penguin;1
 Giant panda (one, sometimes twins)|giant panda|panda;1,2
 Moose;1,2
 Deer|white-tailed deer|whitetail deer;1,2

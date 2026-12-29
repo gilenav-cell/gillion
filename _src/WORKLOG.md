@@ -1502,3 +1502,15 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Tried and restored with unrank: karaoke (dozens matched to the wrong artist's version, e.g. Stairway to Heaven -> Neil Sedaka; needs --prefer-exact + a long --fix list), onehit ("Song (Artist)" answers match artist pages for some and song pages for others: inconsistent), bibleperson (short names hit unrelated pages: Abel -> The Weeknd, Og -> Oganesson; needs per-name fixes).
 - Regular-round measured pass is now essentially done for lists with a clean measure. Left as hand-ranked or needing a careful hand-fix pass: podcast boardgame netflix franchise karaoke onehit bibleperson nflplayer disney bestpic + things/characters/food/brands.
 - NEXT: state-city lists florida/california/texas/vacity (--usplace) if clean; then day-3 lists after 05:00 UTC 30 Dec (d_funnywomen d_ukbands d_nintendo d_womenathletes); Closest verification (Daily sets first; tvshow 79, rushing 47 thin); zero-score review of real Daily answers; then the final report.
+
+## Build 289 shipped (29 Dec ~1:15pm ET)
+- Done (blend): florida california texas vacity (--hints <State> --usplace + auto fixes "X=X,_State" where the match was an out-of-state page; skip when the bare page is the city itself, e.g. Miami, since "Miami,_Florida" rows in the tsv are only redirect views).
+- Measured pass for regular rounds is complete for lists with a clean measure (202 lists live).
+- NEXT (in order): (1) Closest verification, Daily sets first (days 3-32 'c' rows are frozen for text/number shown — only verify stored answer values; report mismatches, fix values only where clearly wrong and not day 0/1/frozen lists); thin lists tvshow 79, rushing 47. (2) zero-score review of real Daily answers. (3) after 05:00 UTC 30 Dec: d_funnywomen d_ukbands d_nintendo d_womenathletes. (4) final report.
+
+## Closest verification started (29 Dec ~1:25pm ET)
+- Tool: `node cdump.js <dayFrom> <dayTo> [n]` prints top-n answers + stored value for each Daily Closest question (D.daily.c[day] = 5 prompt indexes).
+- Method: review the top 30 (the answers that score ~80+) of each upcoming Daily Closest question against known facts; note anything wrong or debatable; fix values only where clearly wrong (never frozen lists / day 0-1).
+- Days 4-5 reviewed (famkids majors abv boxwins longword nbapoints proteams julyhigh quake coaster): top 30 all check out. Debatable only: Ingalls=5 kids (4 daughters + infant son), Starks=5 (Jon Snow not counted), Sacramento=1 team (A's play there 2025-27 but carry no city name). No changes made.
+- NEXT: days 6-32 the same way (`node cdump.js 6 7 30` etc.), then thin lists tvshow/rushing.
+- Days 6-7 reviewed (careerlen hitsong married celebyear container stadiumcap worldcity runtime tdpasses reign): top 28 all check out. Debatable ones (Penny Hardaway, Carson Palmer) already carry two accepted values ("14,15") in extra_topics47.py. No changes.
