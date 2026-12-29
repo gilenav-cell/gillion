@@ -1421,3 +1421,9 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Tried and REVERTED with unrank.py (too many wrong pages): d_foreigncars, d_numbersongs. unrank.py ds = restore live order + delete metrics file.
 - Daily lists still open with a plausible measure: d_kidsbooks (hints book,novel,series), d_holidays, d_tvparents (characters; likely skip). Then days 29-32 regular lists: childstar, eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmovie, vegas, sportsmascot, disneyride (others are things lists).
 - After that: today's day-3 lists (from 30 Dec): d_funnywomen d_uscars(skip?) d_ukbands d_nintendo d_womenathletes. Then the 400 regular-round lists (big job; same routine).
+
+## Build 272 shipped (29 Dec ~4:15pm ET)
+- Done d_kidsbooks (--prefer-exact, book hints; 47 picture books have no page and keep their hand slot; 3 estimates entered with #).
+- pvrank byreal fallback grep fixed (was matching the first line CONTAINING the title).
+- Daily days 3-28: every list with a usable measure is now done except today's day-3 lists (do after 30 Dec 00:00 ET = 05:00 UTC): d_funnywomen d_ukbands d_nintendo d_womenathletes (d_uscars skip).
+- NEXT: days 29-32 regular lists: childstar (--maxname?), eightiesmovie, toddlertv, coach, famouscanadian, anchor, sportsmovie, vegas, sportsmascot, disneyride. NOTE these are REGULAR round lists too (shared) - reordering changes regular-round points for that list, which is intended, but "rounds checked ... different 0" must still hold (question text/numbers), verify.

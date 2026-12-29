@@ -605,627 +605,627 @@ Giverny (Monet's garden)|giverny|monets garden
 A picnic on the Champ de Mars|champ de mars|picnic by the eiffel tower|picnic
 """, ['Name something to see or do in London or Paris'], GEO)
 simple('childstar', """
-Macaulay Culkin|macauley culkin|macaulay caulkin|kevin mccallister|home alone kid
-Mary-Kate and Ashley Olsen|olsen twins|mary kate and ashley|mary kate olsen|ashley olsen
-Shirley Temple
-Miley Cyrus|hannah montana
-Lindsay Lohan
-Drew Barrymore
-Daniel Radcliffe
-Emma Watson
-Justin Bieber
 Michael Jackson
-Britney Spears
-Hilary Duff|lizzie mcguire
-Raven-Symoné|raven symone|raven
-Selena Gomez
 Zendaya
-Millie Bobby Brown
-Haley Joel Osment
-Dakota Fanning
-Jodie Foster
-Ron Howard|opie
-Neil Patrick Harris|doogie howser
-Fred Savage
-Jonathan Taylor Thomas|jtt
-Justin Timberlake
-Christina Aguilera
 Ryan Gosling
-Demi Lovato
-Zac Efron
-Amanda Bynes
-Kenan Thompson
-Drake Bell
-Drake (on Degrassi)|drake|aubrey graham
-Josh Peck
-Miranda Cosgrove|icarly
-Shia LaBeouf|shia labeouf
-Frankie Muniz
-Dylan and Cole Sprouse|sprouse twins|cole sprouse|dylan sprouse
-Rupert Grint
-Elijah Wood
-Natalie Portman
-Leonardo DiCaprio
-Joseph Gordon-Levitt|joseph gordon levitt
-Mila Kunis
 Scarlett Johansson
-Kirsten Dunst
-Christian Bale
-Mara Wilson|matilda
-Jodie Sweetin|stephanie tanner
-Candace Cameron Bure|candace cameron|dj tanner
-Kirk Cameron
-Melissa Joan Hart|clarissa|sabrina
-Alyssa Milano
-Brooke Shields
-Judy Garland
-Mickey Rooney
-Elizabeth Taylor
-Gary Coleman
-Emmanuel Lewis|webster
-Corey Feldman
-Corey Haim
-River Phoenix
-Wil Wheaton
-Jaleel White|urkel|steve urkel
-Tia and Tamera Mowry|tia and tamera|tia mowry|tamera mowry
-Jamie Lynn Spears|zoey 101
-Victoria Justice
 Ariana Grande
-Keke Palmer
-Bella Thorne
-Dove Cameron
+Miley Cyrus|hannah montana
+Keri Russell|russell
 Olivia Rodrigo
-Jenna Ortega
-The Jonas Brothers|jonas brothers|nick jonas|joe jonas|kevin jonas
-Jaden Smith
-Willow Smith
-Abigail Breslin
-Jacob Tremblay
-Finn Wolfhard
-Noah Schnapp
-Gaten Matarazzo
-Caleb McLaughlin
-Sadie Sink
+Macaulay Culkin|macauley culkin|macaulay caulkin|kevin mccallister|home alone kid
+Leonardo DiCaprio
 Mckenna Grace
-Iain Armitage|young sheldon
-Freddie Highmore
-Josh Hutcherson
-AnnaSophia Robb|annasophia robb|anna sophia robb
-Chloë Grace Moretz|chloe grace moretz|chloe moretz
-Hailee Steinfeld
 Elle Fanning
-Anna Paquin
-Tatum O'Neal|tatum oneal
-Henry Thomas|elliott from et
-Peter Billingsley|ralphie
-Jake Lloyd|young anakin
-Edward Furlong
-Thora Birch
-Anna Chlumsky
-Christina Ricci|wednesday addams
-Jonathan Lipnicki|jerry maguire kid
-Hallie Eisenberg|pepsi girl
-Soleil Moon Frye|punky brewster
-Danny Bonaduce
-Todd Bridges
-Kim Fields|tootie
-Ricky Schroder|rick schroder
-Jerry Mathers|beaver|the beaver
+Keke Palmer
+Hailee Steinfeld
+Shiloh Jolie|shiloh jolie-pitt
+Natalie Portman
+Hilary Duff|lizzie mcguire
+Christian Bale
+Emma Watson
+Britney Spears
+Dakota Fanning
+Millie Bobby Brown
+Elizabeth Taylor
+Jodie Foster
 Kurt Russell
-Jackie Coogan
-Alfalfa (Carl Switzer)|alfalfa|carl switzer
-Spanky McFarland|spanky
-Tahj Mowry
-Kyle Massey
-Emma Roberts
-Aly and AJ|aly & aj
-JoJo Siwa
-Honey Boo Boo|alana thompson
-Kieran Culkin
-Devon Sawa
-Lacey Chabert
-Larisa Oleynik|alex mack
-Danielle Fishel|topanga
-Ben Savage|cory matthews
-Rider Strong
-Jennette McCurdy|sam puckett
-Daveigh Chase
-Alexa PenaVega|alexa vega|spy kids
-Daryl Sabara
-Taylor Momsen|cindy lou who
-Spencer Breslin
-Angus T. Jones|angus t jones
-Rico Rodriguez
-Nolan Gould
-Ariel Winter
-Bindi Irwin
-LeAnn Rimes
-Stevie Wonder|little stevie wonder
-Donny Osmond
-Aaron Carter
-Bow Wow|lil bow wow
-Lil Romeo|romeo miller
-Charlotte Church
-Mason Ramsey (the Walmart yodeling kid)|mason ramsey|walmart yodeling kid|yodeling kid
-Jay North|dennis the menace
-Jackie Cooper
-Natalie Wood|wood
-Margaret O'Brien|margaret obrien
-Roddy McDowall|mcdowall
-Dean Stockwell|stockwell
-Hayley Mills|mills
-Patty Duke|duke
-Tony Dow|dow
-Billy Mumy|bill mumy|mumy
-Angela Cartwright|cartwright
-Johnny Crawford
-Annette Funicello|funicello|annette
-Kristy McNichol|mcnichol
-Scott Baio|baio
-Leif Garrett
-Susan Dey
-Maureen McCormick|marcia brady
-Eve Plumb|jan brady
-Susan Olsen|cindy brady
-Barry Williams|greg brady
-Christopher Knight|peter brady
-Mike Lookinland|bobby brady
-Melissa Gilbert|gilbert
-Melissa Sue Anderson
-Alison Arngrim|nellie oleson
-Rodney Allen Rippy
-Adam Rich|rich
-Mason Reese
-Quinn Cummings
-Dana Plato|plato
-Nancy McKeon
-Lisa Whelchel|whelchel
-Mindy Cohn|cohn
-Tempestt Bledsoe|bledsoe
-Malcolm-Jamal Warner|malcolm jamal warner
-Keshia Knight Pulliam|rudy huxtable|knight pulliam
-Tina Yothers|yothers
-Justine Bateman|bateman
-Jason Bateman
-Andrea Barber|kimmy gibbler
-Tracey Gold|gold
-Jeremy Miller
-Danny Pintauro|pintauro
-Danica McKellar|winnie cooper|mckellar
-Josh Saviano|paul pfeiffer
-Will Friedle|friedle
-Kellie Shanygne Williams
-Zachery Ty Bryan|zachery ty bryan
-Taran Noah Smith
-Mayim Bialik|blossom|bialik
-Joey Lawrence|lawrence|whoa
-Matthew Lawrence
-Andrew Lawrence
-Sara Gilbert|darlene
-Michael Fishman|dj conner
-Alicia Goranson|lecy goranson
-Christina Applegate|applegate
-David Faustino|bud bundy|faustino
-Mark-Paul Gosselaar|mark paul gosselaar|zack morris
-Tiffani Thiessen|tiffani amber thiessen|thiessen
-Mario Lopez|slater
-Elizabeth Berkley|berkley
-Lark Voorhies|voorhies
-Dustin Diamond|screech
-Kel Mitchell|kel
-Nathan Kress|kress
-Noah Munck
-Elizabeth Gillies|liz gillies
-Avan Jogia
-Leon Thomas III|leon thomas
-Matt Bennett
-Daniella Monet
-Jace Norman|norman
-Kira Kosarin|kosarin
-Jack Griffo|griffo
-Lizzy Greene
-Breanna Yde
-Isabela Merced|isabela moner
-Devon Werkheiser|ned bigby
-Lindsey Shaw
-Jonathan Brandis|brandis
-Emily Osment
-Erik Per Sullivan|dewey
-Justin Berfield|berfield
-Lalaine
-Jake Thomas
-Christy Carlson Romano|ren stevens|romano
-Orlando Brown
-Anneliese van der Pol|van der pol
-Brenda Song|song
-Ashley Tisdale|tisdale
-Vanessa Hudgens|hudgens
-Corbin Bleu|bleu
-Monique Coleman
-Lucas Grabeel|grabeel
-Mitchel Musso|musso
-Moises Arias|arias
-David Henrie|henrie
-Jake T. Austin|jake t austin
-Jennifer Stone
-Alyson Stoner|stoner
-Bridgit Mendler|mendler
-Bradley Steven Perry
-Mia Talerico
-Jason Dolley|dolley
-Debby Ryan
-Peyton List
-Cameron Boyce|boyce
-Karan Brar|brar
-Skai Jackson|skai
-Ross Lynch|lynch
-Laura Marano|marano
-Calum Worthy
-Raini Rodriguez
-Sofia Carson
-Booboo Stewart
-China Anne McClain|mcclain
-Sierra McCormick
-Jake Short
-Olivia Holt
-Leo Howard
-Kelli Berglund|berglund
-Billy Unger|william brent
-Spencer Boldman
-Rowan Blanchard|blanchard
+Drake (on Degrassi)|drake|aubrey graham
+Kirsten Dunst
 Sabrina Carpenter
-Peyton Meyer
-Corey Fogelmanis
-Joshua Bassett|bassett
-Madison Hu
-Sky Katz
-Navia Robinson
-Issac Ryan Brown
-Malachi Barton
-Mason Cook
-Rory Culkin
-Joaquin Phoenix|leaf phoenix
-Jerry O'Connell|jerry oconnell
-Sean Astin|astin
-Ke Huy Quan|short round|data
-Jeff Cohen|chunk
-Kerri Green
-Martha Plimpton|plimpton
-Robert MacNaughton
-C. Thomas Howell|c thomas howell
-Ralph Macchio|macchio|karate kid
-Zack Ward|scut farkus
-Barret Oliver|bastian
-Noah Hathaway|atreyu
-Heather O'Rourke|heather orourke|carol anne
-Carrie Henn|newt
-Danny Lloyd|danny torrance
-Linda Blair|blair
-Harvey Stephens|damien
-Jay Underwood
-Joey Cramer
-Lukas Haas|haas
-Ethan Hawke|hawke
-Jason Presson
-Chris Makepeace
-Sean Marshall
-Kim Richards
-Kyle Richards
-Ike Eisenmann
-Helen Hunt
-Sarah Jessica Parker|sjp
-Robby Benson
-Lance Kerwin
-Jimmy Mcnichol
-Willie Aames|aames
-Philip McKeon
-Meeno Peluce
-Butch Patrick|eddie munster
-Ken Weatherwax|pugsley
-Lisa Loring
-Jon Provost|timmy
-Tommy Rettig|rettig
-Lauren Chapin
-Billy Gray
-Paul Petersen|petersen
-Shelley Fabares|fabares
-Tommy Kirk|kirk
-Kevin Corcoran|moochie
-Bobby Driscoll|driscoll
-Luana Patten
-Darla Hood|darla
-Buckwheat|billie thomas
-Stymie|matthew beard
-Baby Peggy
-Baby LeRoy
-Freddie Bartholomew|bartholomew
-Deanna Durbin|durbin
-Jane Withers|withers
-Bonita Granville
-Virginia Weidler
-Scotty Beckett
-Dickie Moore
-Sabu
-Peggy Ann Garner
-Bobby Breen
-Claude Jarman Jr.|claude jarman
-Brandon deWilde|brandon de wilde
-Patty McCormack|the bad seed
-Mark Lester|oliver
-Jack Wild|artful dodger|wild
-Peter Ostrum|charlie bucket
-Julie Dawn Cole|veruca salt
-Paris Themmen|mike teavee
-Denise Nickerson|violet beauregarde
-Michael Bollner|augustus gloop
-Karen Dotrice
-Matthew Garber
-Pamelyn Ferdin
-Johnny Whitaker|whitaker|jody
-Anissa Jones|buffy
-Kathy Garver
-Brian Forster
-Suzanne Crough
-Erin Moran|joanie
-Valerie Bertinelli|bertinelli
-Mackenzie Phillips|phillips
-Glenn Scarpelli
-Missy Gold
-Ami Foster
-Cherie Johnson
-Jaimee Foxworth|judy winslow
-Bryton McClure|bryton james|richie crawford
-Darius McCrary|eddie winslow
-Shawn Harrison
-Tatyana Ali|ashley banks|ali
-Alfonso Ribeiro|carlton|ribeiro
-Ross Bagley|nicky banks
-Brandy|brandy norwood|moesha
-Countess Vaughn
-Marcus T. Paulk
-Kyla Pratt|pratt
-Jurnee Smollett|smollett
-Jake Smollett
-Jussie Smollett
-Tyler James Williams|everybody hates chris
-Imani Hakim
-Tequan Richmond
-Marsai Martin|martin
-Miles Brown
-Marcus Scribner|scribner
-Yara Shahidi|shahidi
-Priah Ferguson
-Raegan Revord
-Brooklynn Prince|prince
-Julia Butters|butters
-Lexi Rabe
-Lia McHugh
-Storm Reid|reid
-Quvenzhane Wallis|quvenzhané wallis|wallis
-Jaeden Martell|jaeden lieberher|martell
-Jack Dylan Grazer|grazer
-Sophia Lillis|lillis
-Wyatt Oleff
-Chosen Jacobs
-Jeremy Ray Taylor
-Asher Angel|angel
-Walker Scobell|scobell
-Leah Sava Jeffries
-Aryan Simhadri
-Dior Goodjohn
-Xochitl Gomez
-Iman Vellani|vellani
-Dafne Keen|keen
-Maisie Williams|arya
-Sophie Turner|sansa
-Isaac Hempstead Wright|bran
-Jack Gleeson|joffrey
-Bella Ramsey|ramsey
-Asa Butterfield|butterfield
-Saoirse Ronan|ronan
-Logan Lerman|lerman
-Alexander Ludwig
-Jimmy Bennett
-Dakota Blue Richards
-Georgie Henley|henley
-Skandar Keynes|keynes
-William Moseley|moseley
-Anna Popplewell|popplewell
-Will Poulter|poulter
-Thomas Brodie-Sangster|thomas sangster|brodie-sangster
 Nicholas Hoult|hoult
+Saoirse Ronan|ronan
+Daniel Radcliffe
+Stevie Wonder|little stevie wonder
+Emma Roberts
+Selena Gomez
+Sadie Sink
+Judy Garland
+Mila Kunis
+Brenda Song|song
+Joaquin Phoenix|leaf phoenix
+Drew Barrymore
+Bella Ramsey|ramsey
+Brooke Shields
+Justin Bieber
+Jason Bateman
+Cameron Boyce|boyce
+River Phoenix
 Jamie Bell|billy elliot|bell
+Ethan Hawke|hawke
+Natalie Wood|wood
+Wolfgang Amadeus Mozart|mozart
+The Jackson 5|jackson 5
+Shia LaBeouf|shia labeouf
+Sarah Jessica Parker|sjp
+Aaliyah
+Justin Timberlake
+Amanda Bynes
+Jenna Ortega
+Ron Howard|opie
+Emily Osment
+Christina Applegate|applegate
+Suri Cruise
+Joey King|king
+Mandy Moore
+Mayim Bialik|blossom|bialik
+Kieran Culkin
+Zac Efron
+Daveigh Chase
+Chloë Grace Moretz|chloe grace moretz|chloe moretz
+Anna Paquin
+Shirley Temple
+Elijah Wood
+Lindsay Lohan
+Sean Astin|astin
+Melissa Joan Hart|clarissa|sabrina
+Sophie Turner|sansa
+Atticus Shaffer|brick heck|shaffer
+Lacey Chabert
+Austin Butler|butler
+Demi Lovato
+Josh Hutcherson
+Tiger Woods
+Mary-Kate and Ashley Olsen|olsen twins|mary kate and ashley|mary kate olsen|ashley olsen
+Aaron Carter
+Haley Joel Osment
+Jerry O'Connell|jerry oconnell
+Joseph Gordon-Levitt|joseph gordon levitt
+Ke Huy Quan|short round|data
+Freddie Highmore
+Kiernan Shipka|shipka|sally draper
+Miranda Cosgrove|icarly
+Corey Feldman
+Rupert Grint
+Candace Cameron Bure|candace cameron|dj tanner
+Dove Cameron
+Christina Aguilera
+Vanessa Hudgens|hudgens
+Christina Ricci|wednesday addams
+Taylor Momsen|cindy lou who
+Prince George
+Sara Gilbert|darlene
+Melissa Gilbert|gilbert
+Alyssa Milano
+Thomas Brodie-Sangster|thomas sangster|brodie-sangster
+Avan Jogia
+AnnaSophia Robb|annasophia robb|anna sophia robb
+Dafne Keen|keen
+Michael Cera|cera
+Usher
+Ariel Winter
+Isabela Merced|isabela moner
+Jennette McCurdy|sam puckett
+Helen Hunt
+Neil Patrick Harris|doogie howser
+JoJo Siwa
+Asa Butterfield|butterfield
+Tatum O'Neal|tatum oneal
+Maisie Williams|arya
+Malala|malala yousafzai
+Corey Haim
+Abigail Breslin
+Bella Thorne
+Greta Thunberg|thunberg
+Hayley Mills|mills
+LeAnn Rimes
+Alyson Stoner|stoner
+Frankie Muniz
+Jaden Smith
+Mickey Rooney
+Bobby Fischer|fischer
+Mackenzie Phillips|phillips
+Iain Armitage|young sheldon
+Will Poulter|poulter
+Wil Wheaton
+David Cassidy
+Malcolm-Jamal Warner|malcolm jamal warner
+Ralph Macchio|macchio|karate kid
+Edward Furlong
+Seth Green
+Victoria Justice
+North West
+Martha Plimpton|plimpton
+Mara Wilson|matilda
+Raegan Revord
+Robert Irwin
+Drake Bell
+Carrie Henn|newt
+Jacob Tremblay
+Brad Renfro|renfro
+Tiffani Thiessen|tiffani amber thiessen|thiessen
 Tom Felton|draco malfoy|felton
-Matthew Lewis|neville longbottom
+Mae Whitman|whitman
+Jonathan Brandis|brandis
+Gaten Matarazzo
+Kyle Richards
+Kenan Thompson
+Valerie Bertinelli|bertinelli
+Patty Duke|duke
+Noah Schnapp
+Finn Wolfhard
+C. Thomas Howell|c thomas howell
+Sofia Carson
+Bailee Madison|madison
+Dana Plato|plato
+Raven-Symoné|raven symone|raven
+Alia Shawkat|shawkat
+Jamie Lynn Spears|zoey 101
+Tyler James Williams|everybody hates chris
+Willow Smith
+Mark-Paul Gosselaar|mark paul gosselaar|zack morris
+Alexa PenaVega|alexa vega|spy kids
+Gary Coleman
+Henry Thomas|elliott from et
+Angus T. Jones|angus t jones
+Danielle Fishel|topanga
+Maddie Ziegler|ziegler
+Logan Lerman|lerman
+Mario Lopez|slater
+Bindi Irwin
+Ricky Martin
+Ashley Tisdale|tisdale
+Harry Melling|dudley
+Gabriel Basso
+Rory Culkin
+The Jonas Brothers|jonas brothers|nick jonas|joe jonas|kevin jonas
+Sunny Pawar|pawar
+Matthew Lawrence
+Bridgit Mendler|mendler
+Xochitl Gomez
+Jake Lloyd|young anakin
+Cree Cicchino|cicchino
+Kirk Cameron
+Danica McKellar|winnie cooper|mckellar
+Debby Ryan
+Jack Gleeson|joffrey
+Dustin Diamond|screech
+Thora Birch
+Jaleel White|urkel|steve urkel
+Fred Savage
+Alfonso Ribeiro|carlton|ribeiro
+Kim Richards
+Jodie Sweetin|stephanie tanner
+Anna Chlumsky
+Jonathan Taylor Thomas|jtt
+Shelley Fabares|fabares
+Bradley Steven Perry
+Jussie Smollett
+Alexander Ludwig
+Noah Jupe|jupe
+Peyton List
+Sophia Lillis|lillis
+Roddy McDowall|mcdowall
+Scott Baio|baio
+Joey Lawrence|lawrence|whoa
+Mackenzie Foy|foy
+Devon Sawa
+Tatyana Ali|ashley banks|ali
+Linda Blair|blair
+Shaun Cassidy
+Matthew Garber
+Donny Osmond
+Lukas Haas|haas
+Joshua Bassett|bassett
+Elizabeth Gillies|liz gillies
+Justine Bateman|bateman
+Gaby Hoffmann|hoffmann
+Heather O'Rourke|heather orourke|carol anne
+Tara Lipinski|lipinski
+Hanson|taylor hanson|zac hanson|isaac hanson
+Erik Per Sullivan|dewey
+Elizabeth Berkley|berkley
+Nolan Gould
+Jonathan Lipnicki|jerry maguire kid
+Anissa Jones|buffy
+Dean Stockwell|stockwell
+Ricky Schroder|rick schroder
+Maureen McCormick|marcia brady
+Jesse Mccartney
+Jaeden Martell|jaeden lieberher|martell
+Josh Peck
+Auli'i Cravalho|aulii cravalho|cravalho
+Debbie Gibson
+Lesley Gore
+Jason Marsden|marsden
+Caleb McLaughlin
+Erin Moran|joanie
+Jimmy Bennett
 Bonnie Wright|ginny weasley
 Evanna Lynch|luna lovegood
-James and Oliver Phelps|james phelps|oliver phelps|phelps twins
-Devon Murray
-Alfred Enoch
-Harry Melling|dudley
-Ty Simpkins|simpkins
-Pierce Gagnon|gagnon
-Noah Jupe|jupe
-Millicent Simmonds|simmonds
-Roman Griffin Davis
-Archie Yates
-Julian Dennison|dennison
-Sunny Pawar|pawar
-Neel Sethi|sethi
-Auli'i Cravalho|aulii cravalho|cravalho
-Mackenzie Foy|foy
-Kiernan Shipka|shipka|sally draper
-Joey King|king
-Hunter King
-Bailee Madison|madison
-Ryan Lee
-Riley Griffiths
-Joel Courtney|courtney
-Gabriel Basso
-Ellar Coltrane|boyhood|coltrane
-Lorelei Linklater
+Jackie Coogan
+Soleil Moon Frye|punky brewster
+Marie Osmond
 Dylan Minnette|minnette
-Madison Pettis|pettis
-Madison De La Garza
-Bobb'e J. Thompson|bobbe j thompson
-Aubrey Anderson-Emmons|lily tucker-pritchett
-Jeremy Maguire
-Atticus Shaffer|brick heck|shaffer
+Blue Ivy|blue ivy carter
+Jurnee Smollett|smollett
+Leif Garrett
+Corey Fogelmanis
+Ben Savage|cory matthews
+Iman Vellani|vellani
+Angela Cartwright|cartwright
+Ross Lynch|lynch
+Kristy McNichol|mcnichol
+Alfred Enoch
+Rowan Blanchard|blanchard
+Bow Wow|lil bow wow
+Malachi Barton
+Walker Scobell|scobell
+Susan Dey
+Spencer Breslin
+Olivia Holt
+Moises Arias|arias
+Eve Plumb|jan brady
+Daryl Sabara
 Max Burkholder
-Miles Heizer
-Mae Whitman|whitman
-Alia Shawkat|shawkat
-Michael Cera|cera
-Seth Green
-Jason Hervey|wayne arnold
-Brian Bonsall|andy keaton|bonsall
-Benji Gregory|brian tanner
-Andrea Elson
-Jeremy Licht
-Danny Cooksey|cooksey
-Shavar Ross
-Chad Allen
-Staci Keanan|keanan
-Christine Lakin|lakin
-Angela Watson
-Josh Byrne
-Brandon Call|call
-Christopher Castile
-Jason Marsden|marsden
-Omri Katz|katz
-Vinessa Shaw
-Ross Malinger|malinger
-Gaby Hoffmann|hoffmann
-Blake McIver Ewing|blake mciver
-Bug Hall|hall
+Tony Dow|dow
+Frankie Lymon|lymon
+Zachery Ty Bryan|zachery ty bryan
+Josh Ryan Evans|timmy lenox
+Leon Thomas III|leon thomas
+Rebecca Black
 Travis Tedford|tedford
+Jerry Mathers|beaver|the beaver
+Neel Sethi|sethi
+Christy Carlson Romano|ren stevens|romano
+Brandy|brandy norwood|moesha
+Jake Short
+Skai Jackson|skai
+David Henrie|henrie
+Tanya Tucker|tucker
+Johnny Crawford
+Buckwheat|billie thomas
+Roman Griffin Davis
+Ella Anderson
+Annette Funicello|funicello|annette
+Larisa Oleynik|alex mack
+JC Chasez
+Nadia Comaneci|comaneci
+Storm Reid|reid
+Corbin Bleu|bleu
+Julia Butters|butters
+Brenda Lee
+Aubrey Anderson-Emmons|lily tucker-pritchett
+Kris Kross|chris kelly|chris smith
+Will Friedle|friedle
+Carlos PenaVega|carlos pena
+Melissa Sue Anderson
+Emmanuel Lewis|webster
+Matthew Lewis|neville longbottom
+Orlando Brown
+Hunter King
+Honey Boo Boo|alana thompson
+Yara Shahidi|shahidi
+Rider Strong
+Bobby Driscoll|driscoll
+David Faustino|bud bundy|faustino
+Kira Kosarin|kosarin
+Robby Benson
+Billy Mumy|bill mumy|mumy
+Alexa Nikolas|nikolas
+Kathy Garver
+Laura Marano|marano
+AJ Michalka
+Nancy McKeon
+Kim Fields|tootie
+Johnny Whitaker|whitaker|jody
+Booboo Stewart
+Todd Bridges
+Justin Berfield|berfield
+China Anne McClain|mcclain
+New Edition
+Lisa Whelchel|whelchel
+Monica
+Kel Mitchell|kel
+Charlotte Church
+Peter Ostrum|charlie bucket
+Lizzy Greene
+Ciara Bravo|bravo
+Keshia Knight Pulliam|rudy huxtable|knight pulliam
+Aly Michalka
+Andrew Lawrence
+Jonathan Jackson
+Philip McKeon
+Lark Voorhies|voorhies
+Daniella Monet
+Tahj Mowry
+Christopher Knight|peter brady
+Rico Rodriguez
+Barry Williams|greg brady
+Karan Brar|brar
+Danny Bonaduce
+Jeff Cohen|chunk
+Anna Popplewell|popplewell
+Grace VanderWaal|vanderwaal
+Jack Wild|artful dodger|wild
+Madison Hu
+Karen Dotrice
+Joey Mcintyre
+Staci Keanan|keanan
+Madison Pettis|pettis
+Freddy Adu|adu
+Mia Talerico
+Skandar Keynes|keynes
+Tevin Campbell
+Kyla Pratt|pratt
+Ty Simpkins|simpkins
+Vinessa Shaw
+Mark Lester|oliver
+Julian Dennison|dennison
+Lil Romeo|romeo miller
+Miles Heizer
+Margaret O'Brien|margaret obrien
+Susan Olsen|cindy brady
+Lisa Loring
+Tracey Gold|gold
+Bug Hall|hall
+Jack Dylan Grazer|grazer
+Millicent Simmonds|simmonds
+Sean Flynn
+Marsai Martin|martin
+Kyle Massey
+Christine Lakin|lakin
+Brec Bassinger|bassinger
+Georgie Henley|henley
+Mitchel Musso|musso
+Erik von Detten|von detten
+Alfalfa (Carl Switzer)|alfalfa|carl switzer
+Jackie Cooper
+Marcus Scribner|scribner
+Jace Norman|norman
+Darius McCrary|eddie winslow
+Noah Hathaway|atreyu
+Kerri Green
+Lucas Cruikshank|fred figglehorn
+Mackenzie Ziegler
+Leah Sava Jeffries
+Lucas Grabeel|grabeel
+Addison Riecke
+Ryan Kaji|ryan's world
+Diego Velazquez
+Mindy Cohn|cohn
+Alicia Goranson|lecy goranson
+Chloe Lukasiak|lukasiak
+William Moseley|moseley
+James Maslow|maslow
+Sabu
+Suzanne Crough
+Menudo
+Hallie Eisenberg|pepsi girl
+Nathan Kress|kress
+Dior Goodjohn
+Darci Lynne|darci lynne farmer
+Willie Aames|aames
+Brian Bonsall|andy keaton|bonsall
+Alison Arngrim|nellie oleson
+Dylan and Cole Sprouse|sprouse twins|cole sprouse|dylan sprouse
+Butch Patrick|eddie munster
+Danny Cooksey|cooksey
+Raini Rodriguez
+Joel Courtney|courtney
+Jake T. Austin|jake t austin
+Isaac Hempstead Wright|bran
+Miko Hughes|hughes
+Mike Lookinland|bobby brady
+Chad Allen
+Madison De La Garza
+Ross Malinger|malinger
+Jeremy Licht
+Julie Dawn Cole|veruca salt
+Scarlett Pomers|pomers
+Peter Billingsley|ralphie
+Jaimee Foxworth|judy winslow
+Barret Oliver|bastian
+Andrea Barber|kimmy gibbler
+Dakota Blue Richards
+Matt Bennett
+Quvenzhane Wallis|quvenzhané wallis|wallis
+Aryan Simhadri
+Paul Petersen|petersen
+Bobb'e J. Thompson|bobbe j thompson
+Tommy Kirk|kirk
+Emily Roeske
+Jason Hervey|wayne arnold
+Danny Pintauro|pintauro
+Tempestt Bledsoe|bledsoe
+Brooklynn Prince|prince
+Taran Noah Smith
+Lalaine
+Michelle Wie|wie
+James and Oliver Phelps|james phelps|oliver phelps|phelps twins
+Denise Nickerson|violet beauregarde
+Jennifer Capriati|capriati
+Brandon deWilde|brandon de wilde
+Jack Griffo|griffo
+Lexi Rabe
+Leo Howard
+Aidan Gallagher|gallagher
+Kimberly J. Brown|kimberly j brown|marnie piper
+Ross Bagley|nicky banks
+Ryan Merriman|merriman
+Adam Rich|rich
+Patty McCormack|the bad seed
+Kirsten Storms|zenon|storms
+Trevor Morgan
+Noah Munck
+Blake McIver Ewing|blake mciver
+Danny Lloyd|danny torrance
+Lindsey Shaw
+Tommy Rettig|rettig
+Brandon Call|call
+Billy Gray
+Mace Coronel
+Kevin Corcoran|moochie
+Aly and AJ|aly & aj
+Mo'ne Davis|mone davis
+Zack Ward|scut farkus
+Alex D. Linz|alex d linz|linz
+Jeremy Maguire
+Benji Gregory|brian tanner
+Lance Kerwin
+Imani Hakim
+Jimmy Osmond
+Christopher Massey
+Tina Yothers|yothers
+Lauren Chapin
+Michael Fishman|dj conner
+Spanky McFarland|spanky
+Jay Underwood
+Kellie Shanygne Williams
+Peyton Meyer
+Jay North|dennis the menace
+Steven Anthony Lawrence|beans
+Sierra McCormick
+Cymphonique Miller|cymphonique
+Asher Angel|angel
+Ken Weatherwax|pugsley
+Mason Gamble|gamble
 Brittany Ashton Holmes
 Kevin Jamal Woods
-Jordan Warkol|froggy
+Omri Katz|katz
 Zachary Mabry|porky
-Courtland Mead|uh-huh
-Michael Oliver|problem child|junior healy
-Mason Gamble|gamble
-Brad Renfro|renfro
-Miko Hughes|hughes
-Blake Foster
-Alex D. Linz|alex d linz|linz
-Jonathan Jackson
-Kimberly J. Brown|kimberly j brown|marnie piper
-Emily Roeske
-Joey Zimmerman
-Kirsten Storms|zenon|storms
-Phillip Van Dyke
-Ryan Merriman|merriman
-Erik von Detten|von detten
-A.J. Trauth|aj trauth
-Shawn Toovey
-Jessica Bowman
-Trevor Morgan
-Scarlett Pomers|pomers
-Mitch Holleman
-Steven Anthony Lawrence|beans
-Josh Ryan Evans|timmy lenox
-Raviv Ullman|ricky ullman|phil of the future
-Aly Michalka
-AJ Michalka
-Jesse Mccartney
-Lil Mama
-Lil JJ|james lewis
-Jordan Calloway
-Kristin Herrera
-Sean Flynn
-Paul Butcher|dustin brooks
-Christopher Massey
-Alexa Nikolas|nikolas
-Erin Sanders
-Matthew Underwood
-Austin Butler|butler
-Lucas Cruikshank|fred figglehorn
-Ciara Bravo|bravo
-Kendall Schmidt|schmidt
-James Maslow|maslow
-Carlos PenaVega|carlos pena
-Logan Henderson
-Cymphonique Miller|cymphonique
+Bryton McClure|bryton james|richie crawford
 Madisyn Shipman
-Benjamin Flores Jr.|lil p-nut
-Cree Cicchino|cicchino
-Thomas Kuc
-Riele Downs|downs
-Ella Anderson
-Sean Ryan Fox
+Pierce Gagnon|gagnon
+Jennifer Stone
+Luana Patten
+Tequan Richmond
+Countess Vaughn
+Anneliese van der Pol|van der pol
+Priah Ferguson
+Miles Brown
+Devon Werkheiser|ned bigby
+Jordan Calloway
+Pamelyn Ferdin
+Calum Worthy
+Kendall Schmidt|schmidt
+Jackie Evancho|evancho
+Wyatt Oleff
+Jake Thomas
+Paris Themmen|mike teavee
+Darla Hood|darla
+Lil Mama
+Dickie Moore
+Raviv Ullman|ricky ullman|phil of the future
+Angela Watson
 Casey Simpson
-Mace Coronel
-Aidan Gallagher|gallagher
-Brec Bassinger|bassinger
-Coy Stewart
-Buddy Handleson
-Addison Riecke
-Diego Velazquez
-Maddie Ziegler|ziegler
-Mackenzie Ziegler
-Chloe Lukasiak|lukasiak
+Kelli Berglund|berglund
+Jason Dolley|dolley
+Andrea Elson
+Angelica Hale
+Courtland Mead|uh-huh
+Ellar Coltrane|boyhood|coltrane
+Lia McHugh
+Thomas Kuc
+Joey Cramer
 Nia Sioux|sioux
+Bonita Granville
+Jeremy Miller
+Logan Henderson
+Erin Sanders
+Deanna Durbin|durbin
+Robert MacNaughton
+Lorelei Linklater
+Missy Gold
+Peggy Ann Garner
+Monique Coleman
+Jane Withers|withers
+Chosen Jacobs
+Jon Provost|timmy
+Devon Murray
+Jeremy Ray Taylor
+Jimmy Mcnichol
+Coy Stewart
+Freddie Bartholomew|bartholomew
+Sean Ryan Fox
+Christopher Castile
+Billy Unger|william brent
+Quinn Cummings
+Josh Saviano|paul pfeiffer
+Jake Smollett
+Scotty Beckett
+Michael Oliver|problem child|junior healy
+Ryan Lee
+Mason Ramsey (the Walmart yodeling kid)|mason ramsey|walmart yodeling kid|yodeling kid
+Michael Bollner|augustus gloop
 Kendall Vertes|vertes
 Kalani Hilliker|hilliker
-Brooke Hyland|hyland
+Virginia Weidler
 Paige Hyland
-North West
-Blue Ivy|blue ivy carter
-Prince George
-Suri Cruise
-Shiloh Jolie|shiloh jolie-pitt
-Ryan Kaji|ryan's world
-Greta Thunberg|thunberg
-Malala|malala yousafzai
-Robert Irwin
-Tiger Woods
-Michelle Wie|wie
-Jennifer Capriati|capriati
-Tara Lipinski|lipinski
-Nadia Comaneci|comaneci
-Dominique Moceanu|moceanu
-Mo'ne Davis|mone davis
-Freddy Adu|adu
-Bobby Fischer|fischer
-Wolfgang Amadeus Mozart|mozart
-Marie Osmond
-Jimmy Osmond
-Tanya Tucker|tucker
-Brenda Lee
+Jessica Bowman
+Riele Downs|downs
+Cherie Johnson
+Chris Makepeace
+Shawn Harrison
+Glenn Scarpelli
 Billy Gilman|gilman
-Jackie Evancho|evancho
-Bianca Ryan
-Grace VanderWaal|vanderwaal
-Darci Lynne|darci lynne farmer
-Angelica Hale
+Dominique Moceanu|moceanu
+Mitch Holleman
+Mason Reese
+Paul Butcher|dustin brooks
+Brian Forster
+Phillip Van Dyke
+Ike Eisenmann
+Shavar Ross
+Benjamin Flores Jr.|lil p-nut
+Shawn Toovey
+Archie Yates
+Kristin Herrera
+Baby Peggy
+Meeno Peluce
+Claude Jarman Jr.|claude jarman
+Sky Katz
 Greyson Chance
-Rebecca Black
+Lil JJ|james lewis
+Tia and Tamera Mowry|tia and tamera|tia mowry|tamera mowry
 Sophia Grace|sophia grace and rosie
-Keri Russell|russell
-JC Chasez
-Mandy Moore
-Aaliyah
-Monica
-Usher
-Tevin Campbell
-Kris Kross|chris kelly|chris smith
-Another Bad Creation|abc
-Immature
-Hanson|taylor hanson|zac hanson|isaac hanson
-The Jackson 5|jackson 5
-New Edition
-Menudo
-Ricky Martin
-Joey Mcintyre
-Debbie Gibson
+Mason Cook
+Breanna Yde
 Tiffany
-Shaun Cassidy
-David Cassidy
-Frankie Lymon|lymon
-Lesley Gore
+Issac Ryan Brown
+Another Bad Creation|abc
+Spencer Boldman
+Marcus T. Paulk
+Navia Robinson
+Joey Zimmerman
+Blake Foster
+Jason Presson
+A.J. Trauth|aj trauth
+Rodney Allen Rippy
+Ami Foster
+Riley Griffiths
+Sean Marshall
+Bianca Ryan
+Buddy Handleson
+Immature
+Matthew Underwood
+Stymie|matthew beard
+Baby LeRoy
+Harvey Stephens|damien
+Bobby Breen
+Josh Byrne
+Jordan Warkol|froggy
+Brooke Hyland|hyland
 """, ['Name a famous child star (someone who was famous as a kid)'], MIX)
 simple('gamechar', """
 Sonic|sonic the hedgehog

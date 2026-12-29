@@ -1,638 +1,638 @@
 # Batch 80 (28 Dec): Rare round 47. Lists run from the most obvious answer to the rarest. _rare_turn comes from extra_topics38.py.
 _rare_turn('Name a movie that came out in the 1980s', POP, 'eightiesmovie', """
-Back to the Future
-E.T.|et|e.t. the extra-terrestrial|et the extra terrestrial
-The Breakfast Club|breakfast club
-Ghostbusters
-Ferris Bueller's Day Off|ferris bueller|ferris buellers day off
-Top Gun
-The Goonies|goonies
-The Empire Strikes Back|empire strikes back
-Raiders of the Lost Ark|indiana jones
-Die Hard
-The Karate Kid|karate kid
-Dirty Dancing
-Footloose
-The Princess Bride|princess bride
-Sixteen Candles
-The Terminator|terminator
-Return of the Jedi
-Beetlejuice
-The Shining|shining
-Rain Man
-Gremlins
-Big
-Stand by Me
-Pretty in Pink
-Scarface
-Aliens
-Beverly Hills Cop
-Caddyshack
-Airplane!|airplane
-Coming to America
-When Harry Met Sally|when harry met sally...
-Batman
-Who Framed Roger Rabbit
-The Little Mermaid|little mermaid
-Fast Times at Ridgemont High|fast times
-National Lampoon's Vacation|vacation
-Christmas Vacation|national lampoons christmas vacation
-A Christmas Story|christmas story
-Rocky IV|rocky 4
-Rocky III|rocky 3
-Rambo: First Blood Part II|rambo|first blood
-Predator
-RoboCop
-Lethal Weapon
 Blade Runner
-The Lost Boys|lost boys
-Flashdance
-Risky Business
-Say Anything|say anything...
-St. Elmo's Fire|st elmos fire
-Weird Science
-Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
-Honey, I Shrunk the Kids|honey i shrunk the kids
-The NeverEnding Story|neverending story
-Labyrinth
-The Dark Crystal|dark crystal
-Willow
-Short Circuit
-WarGames|war games
-Tron
-Poltergeist
-A Nightmare on Elm Street|nightmare on elm street
-Friday the 13th
-Child's Play|childs play
-Platoon
-Full Metal Jacket
-Good Morning, Vietnam|good morning vietnam
-Raging Bull
-The Color Purple|color purple
-Field of Dreams
-Bull Durham
-Hoosiers
-Major League
-The Natural|natural
-Dead Poets Society
-Fatal Attraction
-Wall Street
-Trading Places
-Splash
-Tootsie
-9 to 5|nine to five
-The Blues Brothers|blues brothers
-Stripes
-Spaceballs
-Three Amigos|¡three amigos!
-Planes, Trains and Automobiles|planes trains and automobiles
-Uncle Buck
-The Great Outdoors|great outdoors
-Mr. Mom|mr mom
-Teen Wolf
+The Shining|shining
 The Outsiders|outsiders
-Red Dawn
-An Officer and a Gentleman|officer and a gentleman
-Purple Rain
-Moonstruck
-Working Girl
-Steel Magnolias
-Driving Miss Daisy
-Gandhi
-Amadeus
-Out of Africa
-The Last Emperor|last emperor
-Chariots of Fire
-Terms of Endearment
-Ordinary People
-Fame
-Private Benjamin
-The Untouchables|untouchables
-Indiana Jones and the Temple of Doom|temple of doom
-Indiana Jones and the Last Crusade|last crusade
-Back to the Future Part II|back to the future 2
-Star Trek II: The Wrath of Khan|wrath of khan|star trek ii
-The Fly|fly
+The Princess Bride|princess bride
+Stand by Me
+The Terminator|terminator
 The Thing|thing
-Escape from New York
-Mad Max 2: The Road Warrior|road warrior|mad max|mad max 2
-Lean on Me
-La Bamba
-Heathers
-Some Kind of Wonderful
-Can't Buy Me Love|cant buy me love
-License to Drive
-Adventures in Babysitting
-Mannequin
-Cocktail
-Cocoon
-Batteries Not Included|*batteries not included
-Flight of the Navigator
-The Land Before Time|land before time
-An American Tail|american tail
-Oliver & Company|oliver and company
-The Fox and the Hound|fox and the hound
-Pee-wee's Big Adventure|pee wees big adventure|peewees big adventure
-Police Academy
-Revenge of the Nerds
-Porky's|porkys
-Urban Cowboy
-Stir Crazy
-Flash Gordon
-Superman II
-The Elephant Man|elephant man
-Coal Miner's Daughter
-Xanadu
-Popeye
-Used Cars
-The Fog
-Somewhere in Time
-Arthur
-On Golden Pond
-The Cannonball Run|cannonball run
-An American Werewolf in London|american werewolf in london
-The Evil Dead|evil dead
-Excalibur
-Clash of the Titans
-Time Bandits
-History of the World, Part I|history of the world part 1
-Body Heat
-Reds
-Das Boot
-Halloween II
-For Your Eyes Only
-Taps
-Mommie Dearest
-Heavy Metal
-Scanners
-The Howling
-Blow Out
-Thief
-Gallipoli
-My Dinner with Andre
-48 Hrs.|48 hours|48 hrs
-Conan the Barbarian
-Sophie's Choice
-The Verdict
-Annie
-Grease 2
-Night Shift
-Diner
-Pink Floyd – The Wall|the wall|pink floyd the wall
-The Secret of NIMH|secret of nimh
-Creepshow
-The Man from Snowy River|man from snowy river
-Victor/Victoria|victor victoria
-My Favorite Year
-The World According to Garp
-Missing
-Fitzcarraldo
-Koyaanisqatsi
-The Year of Living Dangerously
-Zapped!|zapped
-The Last American Virgin
-The Big Chill|big chill
-Sudden Impact
-Octopussy
-Never Say Never Again
-Staying Alive
-Superman III
-Jaws 3-D|jaws 3
-Psycho II
-Christine
-Cujo
-The Dead Zone|dead zone
-Videodrome
-The Right Stuff|right stuff
-Silkwood
-Yentl
-Valley Girl
-Rumble Fish
-All the Right Moves
-Class
-Ghostbusters II|ghostbusters 2
-Easy Money
-Strange Brew
-The Man with Two Brains
-Monty Python's The Meaning of Life|the meaning of life
-The Karate Kid Part III|karate kid 3
-The Karate Kid Part II|karate kid 2
-Krull
-The King of Comedy|king of comedy
-Zelig
-Local Hero
-Educating Rita
-Tender Mercies
-Something Wicked This Way Comes
-Twilight Zone: The Movie|twilight zone the movie
-Sleepaway Camp
-Caddyshack II|caddyshack 2
-Beverly Hills Cop II|beverly hills cop 2
-The Hunger
-Eddie and the Cruisers
-Uncommon Valor
-Romancing the Stone
-This Is Spinal Tap|spinal tap
-Star Trek III: The Search for Spock|search for spock
-Dune
-Bachelor Party
-Breakin'|breakin
-Lethal Weapon 2
-Breakin' 2: Electric Boogaloo|electric boogaloo
-Beat Street
-Blood Simple
-Once Upon a Time in America
-Paris, Texas|paris texas
-The Killing Fields|killing fields
-A Passage to India|passage to india
-Places in the Heart
-Starman
-Short Circuit 2
-The Last Starfighter|last starfighter
-A Nightmare on Elm Street 5: The Dream Child
-Friday the 13th Part VIII: Jason Takes Manhattan|jason takes manhattan
-Friday the 13th Part VI: Jason Lives|jason lives
-A Nightmare on Elm Street 3: Dream Warriors|dream warriors
-Poltergeist II: The Other Side|poltergeist 2
-A Nightmare on Elm Street 2: Freddy's Revenge|freddy's revenge
-Repo Man
-Stop Making Sense
-Children of the Corn
-Firestarter
-Supergirl
-Conan the Destroyer
-Missing in Action
-Top Secret!|top secret
-Johnny Dangerously
-The Muppets Take Manhattan|muppets take manhattan
-Cloak & Dagger|cloak and dagger
-Night of the Comet
-C.H.U.D.|chud
-Teen Wolf Too
-The Toxic Avenger|toxic avenger
-Body Double
-Against All Odds
-The Woman in Red|woman in red
-Greystoke
-Tightrope
-City Heat
-Micki & Maude
-Protocol
-Irreconcilable Differences
-Moscow on the Hudson
-The Pope of Greenwich Village
-Streets of Fire
-Hot Dog... The Movie|hot dog the movie
-Up the Creek
-Meatballs Part II
-Witness
-Fletch
-Commando
-Mad Max Beyond Thunderdome|beyond thunderdome
-A View to a Kill|view to a kill
-Spies Like Us
-National Lampoon's European Vacation|european vacation
-Brewster's Millions|brewsters millions
-Clue
-Better Off Dead
-Real Genius
-Just One of the Guys
-Vision Quest
-Police Academy 6
-Porky's Revenge
-Police Academy 4: Citizens on Patrol|citizens on patrol
-Revenge of the Nerds II: Nerds in Paradise|nerds in paradise
-Police Academy 2
-The Sure Thing|sure thing
-Desperately Seeking Susan
-Mask
-Ladyhawke
-Legend
-Return to Oz
-The Black Cauldron|black cauldron
-Young Sherlock Holmes
-Explorers
-Enemy Mine
-Lifeforce
-Day of the Dead
-Re-Animator|reanimator
-Fright Night
-The Return of the Living Dead|return of the living dead
-Silver Bullet
-Cat's Eye
-Silverado
-Pale Rider
-Prizzi's Honor|prizzis honor
-Kiss of the Spider Woman
-Brazil
-Ran
-After Hours
-Lost in America
-The Purple Rose of Cairo|purple rose of cairo
-My Life as a Dog
-A Room with a View|room with a view
-Jagged Edge
-White Nights
-Runaway Train
-To Live and Die in L.A.|to live and die in la
-Year of the Dragon
-The Last Dragon|last dragon
-Krush Groove
-Gymkata
-American Ninja
-Invasion U.S.A.|invasion usa
-Code of Silence
-Remo Williams: The Adventure Begins|remo williams
-Red Sonja
-Santa Claus: The Movie|santa claus the movie
-One Magic Christmas
-The Care Bears Movie|care bears movie
-Follow That Bird|sesame street presents follow that bird
-Girls Just Want to Have Fun
-Secret Admirer
-My Science Project
-The Heavenly Kid
-Summer Rental
-Volunteers
-The Man with One Red Shoe
-Moving Violations
-Crocodile Dundee|"crocodile" dundee
-Star Trek IV: The Voyage Home|the voyage home|star trek 4
-Back to School
-Ruthless People
-Little Shop of Horrors
-Big Trouble in Little China
-Highlander
-The Color of Money|color of money
-Children of a Lesser God
-Hannah and Her Sisters
-Blue Velvet
-Peggy Sue Got Married
-The Great Mouse Detective|great mouse detective
-The Transformers: The Movie|transformers the movie
-Howard the Duck
-Cobra
-Raw Deal
-The Delta Force|delta force
-Iron Eagle
-Heartbreak Ridge
-The Golden Child|golden child
-Running Scared
-Down and Out in Beverly Hills
-Legal Eagles
-Nothing in Common
-The Money Pit|money pit
-Gung Ho
-Wildcats
-Lucas
-Soul Man
-One Crazy Summer
-SpaceCamp|space camp
-The Manhattan Project
-The Boy Who Could Fly
-Youngblood
-The Best of Times
-Rad
-Thrashin'|thrashin
-Maximum Overdrive
-Manhunter
-Psycho III
-The Texas Chainsaw Massacre 2
-April Fool's Day
-Critters
-House
-Troll
-Chopping Mall
-The Hitcher|hitcher
-F/X|fx
-At Close Range
-Salvador
-The Mission|mission
-Sid and Nancy|sid & nancy
-Something Wild
-She's Gotta Have It|shes gotta have it
-Down by Law
-Round Midnight|'round midnight
-Mona Lisa
-The Mosquito Coast|mosquito coast
-9½ Weeks|nine and a half weeks|9 1/2 weeks
-About Last Night|about last night...
-Jumpin' Jack Flash|jumpin jack flash
-Armed and Dangerous
-Club Paradise
-Three Men and a Baby|3 men and a baby
-Raising Arizona
-The Witches of Eastwick|witches of eastwick
-Stakeout
-Dragnet
-Throw Momma from the Train
-Overboard
-Roxanne
-Baby Boom
-Broadcast News
-The Secret of My Success|secret of my success
-Summer School
-Harry and the Hendersons
-Innerspace
-The Running Man|running man
-Masters of the Universe
-Superman IV: The Quest for Peace|superman 4|quest for peace
-Jaws: The Revenge|jaws the revenge|jaws 4
-The Living Daylights|living daylights
-Hellraiser
-Evil Dead II|evil dead 2
-Near Dark
-The Monster Squad|monster squad
-Angel Heart
-No Way Out
-Hamburger Hill
-Empire of the Sun
-Cry Freedom
-Hope and Glory
-Au Revoir les Enfants
-Wings of Desire
-Withnail and I|withnail & i
-Barfly
-Ironweed
-Matewan
-River's Edge|rivers edge
-Less Than Zero
-The Pick-up Artist
-Like Father Like Son
-Blind Date
-Outrageous Fortune
-Tin Men
-Nuts
-Suspect
-Black Widow
-The Believers
-Extreme Prejudice
-Over the Top
-Ernest Goes to Camp
-Date with an Angel
-Maid to Order
-Who's That Girl|whos that girl
-Hiding Out
-North Shore
-Three O'Clock High|three oclock high
-Twins
-A Fish Called Wanda|fish called wanda
-The Naked Gun: From the Files of Police Squad!|the naked gun|naked gun
-Scrooged
-Beaches
-Mississippi Burning
-Rambo III|rambo 3
-Crocodile Dundee II|crocodile dundee 2
-Bloodsport
-Midnight Run
-Stand and Deliver
-Hairspray
-Mystic Pizza
-Young Guns
-Colors
-Tequila Sunrise
-Red Heat
-Action Jackson
-Above the Law
-They Live
-Killer Klowns from Outer Space|killer klowns
-The Blob|blob
-Pumpkinhead
-Halloween 4: The Return of Michael Myers|halloween 4
-Elvira: Mistress of the Dark|elvira
-Akira
-My Neighbor Totoro|totoro
+Scarface
+Dead Poets Society
+Back to the Future
+Top Gun
+Steel Magnolias
+Raiders of the Lost Ark|indiana jones
+E.T.|et|e.t. the extra-terrestrial|et the extra terrestrial
+Full Metal Jacket
 Grave of the Fireflies
-Big Business
-Dirty Rotten Scoundrels
-Funny Farm
-Arthur 2: On the Rocks
-Johnny Be Good
-Mac and Me
-The Accused|accused
-Gorillas in the Mist
-Dangerous Liaisons
-The Accidental Tourist|accidental tourist
-The Unbearable Lightness of Being
-The Last Temptation of Christ|last temptation of christ
-Bird
-Tucker: The Man and His Dream|tucker
-Eight Men Out
-Married to the Mob
-Punchline
-Running on Empty
-Talk Radio
-Cinema Paradiso
-Women on the Verge of a Nervous Breakdown
-Frantic
-Dead Ringers
-The Serpent and the Rainbow
-Moonwalker
-School Daze
-I'm Gonna Git You Sucka|im gonna git you sucka
-Shoot to Kill
-The Presidio
-Alien Nation
-Earth Girls Are Easy
-Look Who's Talking|look whos talking
-Parenthood
-Born on the Fourth of July
-Glory
-Do the Right Thing
+Aliens
+Amadeus
+Batman
+The Goonies|goonies
+Highlander
+The Lost Boys|lost boys
+Blue Velvet
+Once Upon a Time in America
+The Evil Dead|evil dead
+The Blues Brothers|blues brothers
+Never Say Never Again
+Predator
+Ferris Bueller's Day Off|ferris bueller|ferris buellers day off
+Hellraiser
+My Neighbor Totoro|totoro
+Empire of the Sun
+Who Framed Roger Rabbit
+Masters of the Universe
+The Breakfast Club|breakfast club
+They Live
+Airplane!|airplane
+Dune
+Beetlejuice
+Akira
+The Empire Strikes Back|empire strikes back
+Ghostbusters
+Terms of Endearment
+Spaceballs
+The NeverEnding Story|neverending story
+Indiana Jones and the Temple of Doom|temple of doom
+A Nightmare on Elm Street|nightmare on elm street
+Dirty Dancing
+Die Hard
 Road House
-Turner & Hooch|turner and hooch
-Tango & Cash|tango and cash
-The 'Burbs|the burbs|burbs
-Weekend at Bernie's|weekend at bernies
-See No Evil, Hear No Evil|see no evil hear no evil
-Harlem Nights
-The War of the Roses|war of the roses
-My Left Foot
-Sex, Lies, and Videotape|sex lies and videotape
-Crimes and Misdemeanors
-The Abyss|abyss
-Star Trek V: The Final Frontier|the final frontier
-Licence to Kill|license to kill
-Black Rain
-Kickboxer
-Cyborg
-Pet Sematary
-Leviathan
-DeepStar Six
-Halloween 5
-UHF
-The Wizard|wizard
-Little Monsters
-Troop Beverly Hills
-All Dogs Go to Heaven
-Kiki's Delivery Service|kikis delivery service
-Shirley Valentine
-Always
-Great Balls of Fire!|great balls of fire
-The Fabulous Baker Boys|fabulous baker boys
-Sea of Love
-Casualties of War
-Henry V
-Drugstore Cowboy
-Mystery Train
-Roger & Me|roger and me
-The Adventures of Baron Munchausen|baron munchausen
-Erik the Viking
-She's Out of Control
-Teen Witch
-Dream a Little Dream
-Fletch Lives
-K-9|k9
-Three Fugitives
-Skin Deep
-Chances Are
-Cousins
-Her Alibi
-Lock Up
-No Holds Barred
-Next of Kin
-The Dream Team|dream team
-Who's Harry Crumb?|whos harry crumb
-Speed Zone
-Ghoulies
-The Last Unicorn|last unicorn
-The Toy
-Nighthawks
-Neighbors
-Private Lessons
-The Great Muppet Caper|great muppet caper
-Dragonslayer
-Tarzan, the Ape Man
-Endless Love
+Indiana Jones and the Last Crusade|last crusade
+Rain Man
 The Blue Lagoon|blue lagoon
-Little Darlings
-My Bodyguard
-The Final Countdown|final countdown
-Brubaker
-Seems Like Old Times
-Any Which Way You Can
-Bronco Billy
-Smokey and the Bandit II|smokey and the bandit 2
-Cheech & Chong's Next Movie|cheech and chong's next movie
-Nice Dreams
-Where the Buffalo Roam
-Altered States
-Dressed to Kill
-Cruising
-American Gigolo
-Gloria
-Atlantic City
-The Long Riders|long riders
+Return of the Jedi
+Labyrinth
+Clue
+Field of Dreams
+Fast Times at Ridgemont High|fast times
+The Fly|fly
+The Little Mermaid|little mermaid
+Fatal Attraction
+Sophie's Choice
+Ran
+Heathers
+RoboCop
+Octopussy
+Do the Right Thing
+Mask
+The Abyss|abyss
+Little Shop of Horrors
+The Elephant Man|elephant man
+The Karate Kid|karate kid
+Platoon
+Out of Africa
+Kiki's Delivery Service|kikis delivery service
+Paris, Texas|paris texas
+St. Elmo's Fire|st elmos fire
+The Untouchables|untouchables
+The Running Man|running man
+The Color Purple|color purple
+Manhunter
+For Your Eyes Only
+Gremlins
+Licence to Kill|license to kill
+Rocky IV|rocky 4
+Excalibur
+When Harry Met Sally|when harry met sally...
+Raging Bull
+Poltergeist
+Friday the 13th
+9 to 5|nine to five
+Brazil
+Red Dawn
+Escape from New York
+Rambo: First Blood Part II|rambo|first blood
+WarGames|war games
+All Dogs Go to Heaven
+The Last Emperor|last emperor
+Conan the Barbarian
+Annie
+The Fox and the Hound|fox and the hound
+Mississippi Burning
+Twilight Zone: The Movie|twilight zone the movie
+After Hours
+Trading Places
+This Is Spinal Tap|spinal tap
+Rocky III|rocky 3
+The Last Temptation of Christ|last temptation of christ
+Places in the Heart
+A View to a Kill|view to a kill
+Glory
+Gandhi
+Evil Dead II|evil dead 2
+Big Trouble in Little China
+Withnail and I|withnail & i
+Coming to America
+Chariots of Fire
+Sex, Lies, and Videotape|sex lies and videotape
+Beaches
+Back to the Future Part II|back to the future 2
+The Black Cauldron|black cauldron
+Moonstruck
+Sleepaway Camp
+Pretty in Pink
+The Living Daylights|living daylights
+Tootsie
+Weekend at Bernie's|weekend at bernies
+An American Tail|american tail
+Child's Play|childs play
+Dangerous Liaisons
+The Land Before Time|land before time
+Crocodile Dundee|"crocodile" dundee
+Parenthood
+Tron
+Das Boot
+An American Werewolf in London|american werewolf in london
+Beverly Hills Cop
+Thief
+Willow
+Big
+Heavy Metal
+Risky Business
+Legend
+Christine
+Splash
 Heaven's Gate|heavens gate
-The Stunt Man|stunt man
-Breaker Morant
+National Lampoon's Vacation|vacation
+Uncle Buck
+My Dinner with Andre
+Witness
+Sixteen Candles
+Footloose
+The 'Burbs|the burbs|burbs
+The Killing Fields|killing fields
+Oliver & Company|oliver and company
+The Secret of NIMH|secret of nimh
+Honey, I Shrunk the Kids|honey i shrunk the kids
+Raising Arizona
+Lethal Weapon
+Fitzcarraldo
+The Dark Crystal|dark crystal
+Hairspray
+Flashdance
+Clash of the Titans
+An Officer and a Gentleman|officer and a gentleman
+Weird Science
+Star Trek II: The Wrath of Khan|wrath of khan|star trek ii
+The Mission|mission
+Caddyshack
+The Color of Money|color of money
+Major League
+Casualties of War
+A Room with a View|room with a view
+Wall Street
+The Big Chill|big chill
+Three Amigos|¡three amigos!
+La Bamba
+The Return of the Living Dead|return of the living dead
+Koyaanisqatsi
+Videodrome
+Angel Heart
+Cinema Paradiso
+Cocktail
+Rambo III|rambo 3
+Good Morning, Vietnam|good morning vietnam
+Commando
+Ordinary People
+Born on the Fourth of July
+Less Than Zero
+C.H.U.D.|chud
+Say Anything|say anything...
+Cocoon
+Somewhere in Time
+Purple Rain
+Mad Max 2: The Road Warrior|road warrior|mad max|mad max 2
+To Live and Die in L.A.|to live and die in la
+Driving Miss Daisy
+Xanadu
+Body Heat
+The Right Stuff|right stuff
+The Cannonball Run|cannonball run
+Mystic Pizza
+The Fog
+Short Circuit
+Bloodsport
+A Fish Called Wanda|fish called wanda
+A Christmas Story|christmas story
+Children of the Corn
+Working Girl
+Twins
+Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
+Planes, Trains and Automobiles|planes trains and automobiles
+Mommie Dearest
+Romancing the Stone
+Police Academy
+The Witches of Eastwick|witches of eastwick
+The Transformers: The Movie|transformers the movie
+Flash Gordon
+Arthur
+Creepshow
+Midnight Run
+Return to Oz
+Revenge of the Nerds
+Young Guns
+No Way Out
+On Golden Pond
 The Gods Must Be Crazy|gods must be crazy
+Mad Max Beyond Thunderdome|beyond thunderdome
+Howard the Duck
+The King of Comedy|king of comedy
+Lifeforce
+Endless Love
+Mannequin
+The Last Unicorn|last unicorn
+Popeye
+American Gigolo
+My Left Foot
+Cobra
+Time Bandits
+The Great Mouse Detective|great mouse detective
+Porky's|porkys
+Blood Simple
+Dirty Rotten Scoundrels
+9½ Weeks|nine and a half weeks|9 1/2 weeks
+Cruising
+Scanners
+Peggy Sue Got Married
+The Natural|natural
+Staying Alive
+Altered States
+Jaws: The Revenge|jaws the revenge|jaws 4
+Star Trek IV: The Voyage Home|the voyage home|star trek 4
+Blow Out
+Body Double
+Vision Quest
+Christmas Vacation|national lampoons christmas vacation
+Some Kind of Wonderful
+Pee-wee's Big Adventure|pee wees big adventure|peewees big adventure
+At Close Range
+The Naked Gun: From the Files of Police Squad!|the naked gun|naked gun
+The Accused|accused
+Moonwalker
+Streets of Fire
+The Dead Zone|dead zone
+Stop Making Sense
+Three Men and a Baby|3 men and a baby
+Against All Odds
+Pink Floyd – The Wall|the wall|pink floyd the wall
+Rumble Fish
+Overboard
+The Mosquito Coast|mosquito coast
+Fame
+Pet Sematary
+The Texas Chainsaw Massacre 2
+Stripes
+Dressed to Kill
+Wings of Desire
+The Great Outdoors|great outdoors
+Fright Night
+Repo Man
+Local Hero
+Flight of the Navigator
+Stand and Deliver
+Teen Wolf
+A Nightmare on Elm Street 3: Dream Warriors|dream warriors
+Killer Klowns from Outer Space|killer klowns
+Ghostbusters II|ghostbusters 2
+Reds
+Superman II
+The World According to Garp
+48 Hrs.|48 hours|48 hrs
+The Blob|blob
+Can't Buy Me Love|cant buy me love
+Grease 2
+Conan the Destroyer
+Silkwood
+Day of the Dead
+Always
+Maximum Overdrive
+Brewster's Millions|brewsters millions
+Lethal Weapon 2
+Pale Rider
+The Year of Living Dangerously
+Adventures in Babysitting
+Jaws 3-D|jaws 3
+The Last American Virgin
+The Karate Kid Part III|karate kid 3
+Starman
+Cujo
+Star Trek III: The Search for Spock|search for spock
+Superman III
+Urban Cowboy
+Heartbreak Ridge
+Look Who's Talking|look whos talking
+The Hunger
+Hamburger Hill
+The War of the Roses|war of the roses
+Ladyhawke
+Lean on Me
+River's Edge|rivers edge
+Bull Durham
+Tango & Cash|tango and cash
+A Passage to India|passage to india
+The Karate Kid Part II|karate kid 2
+Top Secret!|top secret
+Star Trek V: The Final Frontier|the final frontier
 The Changeling
+Black Rain
+Over the Top
+Sid and Nancy|sid & nancy
+Superman IV: The Quest for Peace|superman 4|quest for peace
+All the Right Moves
+White Nights
+Elvira: Mistress of the Dark|elvira
+The Last Starfighter|last starfighter
+Red Sonja
+The Adventures of Baron Munchausen|baron munchausen
+A Nightmare on Elm Street 2: Freddy's Revenge|freddy's revenge
+Gallipoli
+Dead Ringers
+Beverly Hills Cop II|beverly hills cop 2
+Silverado
+Runaway Train
+Night Shift
+Desperately Seeking Susan
+Cat's Eye
+Psycho II
+Re-Animator|reanimator
+Eddie and the Cruisers
+The Hitcher|hitcher
+Harlem Nights
+Chances Are
+About Last Night|about last night...
+Sudden Impact
+Friday the 13th Part VI: Jason Lives|jason lives
+Mr. Mom|mr mom
+Near Dark
+The Verdict
+Hoosiers
+Supergirl
+Halloween II
+Enemy Mine
+The Last Dragon|last dragon
+Kickboxer
+Coal Miner's Daughter
+The Final Countdown|final countdown
+The Secret of My Success|secret of my success
+Valley Girl
+National Lampoon's European Vacation|european vacation
+Yentl
+Red Heat
+UHF
+Colors
+The Howling
+Private Benjamin
+Krull
+Better Off Dead
+The Unbearable Lightness of Being
+Mac and Me
+The Delta Force|delta force
+Monty Python's The Meaning of Life|the meaning of life
+The Money Pit|money pit
+Halloween 4: The Return of Michael Myers|halloween 4
+Lucas
+Above the Law
+Broadcast News
+I'm Gonna Git You Sucka|im gonna git you sucka
+Innerspace
+Kiss of the Spider Woman
+Back to School
+Something Wild
+Ruthless People
+Soul Man
+History of the World, Part I|history of the world part 1
+Married to the Mob
+The Golden Child|golden child
+Hannah and Her Sisters
+Dragonslayer
+Explorers
+Batteries Not Included|*batteries not included
+Taps
+Breakin' 2: Electric Boogaloo|electric boogaloo
+The Accidental Tourist|accidental tourist
+Jagged Edge
+House
+Matewan
+Fletch
+Crocodile Dundee II|crocodile dundee 2
+Iron Eagle
+The Monster Squad|monster squad
+Friday the 13th Part VIII: Jason Takes Manhattan|jason takes manhattan
+Leviathan
+Cyborg
+Something Wicked This Way Comes
+Drugstore Cowboy
+Youngblood
+Baby Boom
+Throw Momma from the Train
+Turner & Hooch|turner and hooch
+Gorillas in the Mist
+The Wizard|wizard
+Earth Girls Are Easy
+Prizzi's Honor|prizzis honor
+Diner
+Children of a Lesser God
+Critters
+Real Genius
+Roxanne
+The Serpent and the Rainbow
+Harry and the Hendersons
+Tender Mercies
+She's Gotta Have It|shes gotta have it
+Henry V
+The Toxic Avenger|toxic avenger
+The Pope of Greenwich Village
+A Nightmare on Elm Street 5: The Dream Child
+The Woman in Red|woman in red
+Victor/Victoria|victor victoria
+Spies Like Us
+Eight Men Out
+Silver Bullet
+Cry Freedom
+Any Which Way You Can
+Running on Empty
+Scrooged
+Young Sherlock Holmes
+Firestarter
+See No Evil, Hear No Evil|see no evil hear no evil
+Sea of Love
+Poltergeist II: The Other Side|poltergeist 2
+Summer Rental
+Uncommon Valor
+Breakin'|breakin
+The Sure Thing|sure thing
+Tucker: The Man and His Dream|tucker
+Lock Up
+Stir Crazy
+Little Monsters
+The Fabulous Baker Boys|fabulous baker boys
+The Muppets Take Manhattan|muppets take manhattan
+Pumpkinhead
+My Bodyguard
+Nighthawks
+Night of the Comet
+Strange Brew
+Troop Beverly Hills
+Women on the Verge of a Nervous Breakdown
+Halloween 5
+Missing
+Tequila Sunrise
+Just One of the Guys
+Black Widow
+School Daze
+Used Cars
+Mona Lisa
 Prom Night
-Terror Train
-Maniac
-Motel Hell
+Psycho III
+Bachelor Party
+Year of the Dragon
+Crimes and Misdemeanors
+The Man with Two Brains
+Who's That Girl|whos that girl
+Raw Deal
+Troll
+The Man from Snowy River|man from snowy river
+Atlantic City
+Running Scared
+Frantic
+Tarzan, the Ape Man
+Funny Farm
+SpaceCamp|space camp
+Jumpin' Jack Flash|jumpin jack flash
+The Great Muppet Caper|great muppet caper
+Shirley Valentine
+Smokey and the Bandit II|smokey and the bandit 2
+Breaker Morant
 Inferno
+Class
+The Purple Rose of Cairo|purple rose of cairo
+Dream a Little Dream
+Barfly
+Action Jackson
+Gung Ho
+Ernest Goes to Camp
+Great Balls of Fire!|great balls of fire
+The Toy
+Dragnet
+Hope and Glory
+License to Drive
+Little Darlings
+Ironweed
+Police Academy 2
+American Ninja
+The Long Riders|long riders
+Neighbors
+Police Academy 4: Citizens on Patrol|citizens on patrol
+Three O'Clock High|three oclock high
+Mystery Train
+Gloria
+Down by Law
+Maniac
+Who's Harry Crumb?|whos harry crumb
+Follow That Bird|sesame street presents follow that bird
+Down and Out in Beverly Hills
+Nothing in Common
+Where the Buffalo Roam
+Teen Witch
+Remo Williams: The Adventure Begins|remo williams
+Educating Rita
+One Crazy Summer
+Wildcats
+Short Circuit 2
+Cloak & Dagger|cloak and dagger
+Summer School
+Alien Nation
+Moscow on the Hudson
+The Presidio
+Girls Just Want to Have Fun
+Roger & Me|roger and me
+Missing in Action
+Brubaker
+Shoot to Kill
+Stakeout
+Caddyshack II|caddyshack 2
+Johnny Dangerously
+Irreconcilable Differences
+No Holds Barred
+The Care Bears Movie|care bears movie
+F/X|fx
+Bird
+Armed and Dangerous
+Au Revoir les Enfants
+Zelig
+The Best of Times
+Next of Kin
+Private Lessons
+Tightrope
+Chopping Mall
+Suspect
+Johnny Be Good
+Big Business
+DeepStar Six
+Teen Wolf Too
+Rad
+Santa Claus: The Movie|santa claus the movie
+The Boy Who Could Fly
+Easy Money
+Talk Radio
+Club Paradise
+Blind Date
+Extreme Prejudice
+Motel Hell
+Zapped!|zapped
+K-9|k9
+My Favorite Year
+Speed Zone
+Tin Men
+Cheech & Chong's Next Movie|cheech and chong's next movie
+Terror Train
+Police Academy 6
+Three Fugitives
+The Pick-up Artist
+The Stunt Man|stunt man
+Volunteers
+Krush Groove
+My Life as a Dog
+Ghoulies
+Invasion U.S.A.|invasion usa
+Skin Deep
+Salvador
+Lost in America
+Legal Eagles
+City Heat
+Seems Like Old Times
+The Believers
+The Dream Team|dream team
+Fletch Lives
+Arthur 2: On the Rocks
+Punchline
+Bronco Billy
+Round Midnight|'round midnight
+The Heavenly Kid
+Code of Silence
+Secret Admirer
+April Fool's Day
+Thrashin'|thrashin
+The Man with One Red Shoe
+The Manhattan Project
+Beat Street
+Revenge of the Nerds II: Nerds in Paradise|nerds in paradise
+Erik the Viking
+Outrageous Fortune
+She's Out of Control
+Nice Dreams
+Cousins
+Hot Dog... The Movie|hot dog the movie
+Nuts
+Micki & Maude
+Gymkata
+Porky's Revenge
+Like Father Like Son
+Moving Violations
+My Science Project
+Her Alibi
+Date with an Angel
+One Magic Christmas
+Meatballs Part II
+Protocol
+North Shore
+Up the Creek
+Hiding Out
+Maid to Order
+Greystoke
 """, """
 Star Wars|a new hope
 Jaws
@@ -1178,749 +1178,749 @@ Toothpaste
 """)
 
 _rare_turn('Name a famous Canadian', POP, 'famouscanadian', """
-Justin Bieber|bieber
-Drake
-Ryan Reynolds
-Celine Dion|céline dion
-Wayne Gretzky|gretzky
-Jim Carrey
-Justin Trudeau|trudeau
+Elliot Page
 Ryan Gosling
-Shania Twain
-The Weeknd|weeknd
 Keanu Reeves
-Avril Lavigne
-Seth Rogen
-Michael Buble|bublé|michael bublé
-Mike Myers
-Alanis Morissette
+Ryan Reynolds
+Catherine O'Hara|catherine ohara
 Rachel McAdams
-Shawn Mendes
-Dan Aykroyd
+Matthew Perry
+Jim Carrey
+Drake
 Michael J. Fox|michael j fox
 William Shatner|shatner
-Pamela Anderson
-Alex Trebek|trebek
-Sidney Crosby|crosby
-Steve Nash
-Bryan Adams
-Neil Young
-Joni Mitchell
-Leonard Cohen
-Michael Cera
-Elliot Page
-Sandra Oh
-Eugene Levy
-Catherine O'Hara|catherine ohara
-Dan Levy
-John Candy
+The Weeknd|weeknd
 Martin Short
-Rick Moranis
-Leslie Nielsen
-Will Arnett
-Nathan Fielder
-Tom Green
-Howie Mandel
-Norm Macdonald
-Russell Peters
-Lorne Michaels
-James Cameron
-Denis Villeneuve
-David Cronenberg
-Margaret Atwood
-Alice Munro
-Terry Fox
-Connor McDavid|mcdavid
-Mario Lemieux|lemieux
-Gordie Howe
-Bobby Orr
-Mark Messier
-Patrick Roy
-Carey Price
-Shai Gilgeous-Alexander|sga
-Jamal Murray
-Andrew Wiggins
-Larry Walker
-Joey Votto
-Vladimir Guerrero Jr.|vlad guerrero jr
-Georges St-Pierre|gsp
-Donovan Bailey
-Penny Oleksiak
-Summer McIntosh
-Christine Sinclair
-Alphonso Davies
-Bianca Andreescu
-Milos Raonic
-Jacques Villeneuve
-Lance Stroll
-Nelly Furtado
-Carly Rae Jepsen
-Tate McRae
-Alessia Cara
-Sarah McLachlan
-k.d. lang|kd lang
-Anne Murray
-Gordon Lightfoot
-Robbie Robertson
-Rush|geddy lee
-Nickelback|chad kroeger
-Barenaked Ladies
-Arcade Fire
-The Tragically Hip|tragically hip|gord downie
-Sum 41
-Simple Plan
-Paul Anka
-Oscar Peterson
-Glenn Gould
-Hayden Christensen
-Finn Wolfhard
-Simu Liu
-Nina Dobrev
-Cobie Smulders
-Evangeline Lilly
-Anna Paquin
-Neve Campbell
-Kim Cattrall
-Donald Sutherland
-Kiefer Sutherland
-Christopher Plummer
 Brendan Fraser
-Matthew Perry
-Victor Garber
-Jay Baruchel
-Trish Stratus
-Bret Hart
-Chris Jericho
-Edge
-Kevin O'Leary|kevin oleary|mr wonderful
-Pierre Trudeau
-Stephen Harper
-Mark Carney
-Alexander Graham Bell
-Frederick Banting|banting
-David Suzuki
-Chris Hadfield
-Marshall McLuhan
-Stompin' Tom Connors|stompin tom
-Don Cherry
-Ron MacLean
-Neil Peart|peart
-Alex Lifeson|lifeson
-Burton Cummings|cummings
-Randy Bachman|bachman
-Tom Cochrane|cochrane
-Corey Hart
-Deadmau5|deadmau5|joel zimmerman
-Grimes
-Feist
-Diana Krall|krall
-Buffy Sainte-Marie|buffy sainte marie
-Jann Arden|arden
-Bruce Cockburn|cockburn
-Rita MacNeil
-Loreena McKennitt|mckennitt
-Raffi
-Fred Penner|penner
-Sharon, Lois & Bram|sharon lois and bram
-Tory Lanez|lanez
-PartyNextDoor|partynextdoor
-Kardinal Offishall|kardinal
-Maestro Fresh Wes|maestro
-K'naan|knaan
-Daniel Caesar
-Jessie Reyez|reyez
-bbno$|bbno$|baby no money
-Lights
-Kiesza
-Deborah Cox
-Tamia
-Melanie Fiona
-Fefe Dobson|dobson
-Shawn Desman
-Dallas Green|city and colour
-Matthew Good
-Sam Roberts
-Hawksley Workman
-Ron Sexsmith|sexsmith
-Rufus Wainwright|wainwright
-Martha Wainwright
-Kate McGarrigle
-Mac DeMarco|demarco
-Dan Mangan
-Bahamas|afie jurvanen
-Serena Ryder|ryder
-Chantal Kreviazuk|kreviazuk
-Amanda Marshall
-Kim Mitchell
-David Foster
-Bob Rock
-Daniel Lanois|lanois
-Howard Shore|shore
+Justin Bieber|bieber
+Seth Rogen
+Celine Dion|céline dion
+Shania Twain
 Nathan Fillion|fillion
-Jacob Tremblay|tremblay
-Iman Vellani|vellani
-Tatiana Maslany|maslany
-Stephen Amell|amell
-Robbie Amell
-Shay Mitchell
-Emily VanCamp|vancamp
-Taylor Kitsch|kitsch
-Joshua Jackson
-Annie Murphy
-Tommy Chong|chong
-Phil Hartman|hartman
-Dave Foley|foley
-Bruce McCulloch
-Kevin McDonald
-Mark McKinney
-Scott Thompson
-Colin Mochrie|mochrie
-Samantha Bee|bee
-Caroline Rhea|rhea
-Harland Williams
-Jon Lajoie|lajoie
-Rick Mercer|mercer
-Mary Walsh
-Ron James
-Brent Butt|butt
-Gerry Dee
-Shaun Majumder|majumder
-Mae Martin
-Katherine Ryan
-Dave Thomas
-Alan Thicke|thicke
-Monty Hall
-Art Linkletter|linkletter
-Lorne Greene|greene
-Raymond Burr|burr
-James Doohan|doohan
-Michael Ontkean
-Jason Priestley|priestley
-Paul Gross
-Graham Greene
-Tantoo Cardinal
-Adam Beach|beach
-Gordon Pinsent|pinsent
-Colm Feore|feore
-Eric McCormack|mccormack
-Carrie-Anne Moss|carrie anne moss
-Mia Kirshner
-Sarah Polley|polley
-Molly Parker
-Sarah Gadon|gadon
-Mackenzie Davis
-Jessica Lucas
-Laura Vandervoort
+Pamela Anderson
+Kiefer Sutherland
+Donald Sutherland
+Avril Lavigne
+Justin Trudeau|trudeau
+Mark Carney
+Denis Villeneuve
+James Cameron
+Norm Macdonald
+John Candy
+Tate McRae
+Hayden Christensen
+Neil Young
 Kristin Kreuk|kreuk
-Tricia Helfer|helfer
-Grace Park
-Amanda Crew
-Emily Hampshire|hampshire
-Missy Peregrym|peregrym
-Meghan Ory
-Lauren Lee Smith
-Erica Durance|durance
-Elisha Cuthbert|cuthbert
-Natasha Henstridge|henstridge
-Estella Warren
-Linda Evangelista|evangelista
-Coco Rocha|rocha
-Winnie Harlow|harlow
-Shalom Harlow
-Daria Werbowy|werbowy
-Jessica Stam|stam
-Stana Katic|katic
-Serinda Swan
-Jewel Staite|staite
-Katheryn Winnick|winnick
-Alexander Ludwig|ludwig
-Devon Bostick
-Munro Chambers
-Shenae Grimes|grimes-beech
-Cassie Steele
-Jake Epstein
-Lauren Collins
-Miriam McDonald
+Anna Paquin
+Cobie Smulders
+Alanis Morissette
+Mike Myers
+Phil Hartman|hartman
+Kevin O'Leary|kevin oleary|mr wonderful
+Will Arnett
+Nina Dobrev
+Christopher Plummer
+Dan Aykroyd
+David Foster
+Rush|geddy lee
+Tatiana Maslany|maslany
+Joni Mitchell
+Joshua Jackson
 Avan Jogia|jogia
-Noah Reid
-Dustin Milligan
+Michael Cera
+Mae Martin
+Mackenzie Davis
+Elisha Cuthbert|cuthbert
+Neve Campbell
+Leonard Cohen
+Taylor Kitsch|kitsch
+Bryan Adams
+Wayne Gretzky|gretzky
 Patrick J. Adams|patrick j adams
-Giacomo Gianniotti
-Luke Kirby
-Callum Keith Rennie
-Bruce Greenwood|greenwood
-Michael Ironside|ironside
-Elias Koteas|koteas
-Saul Rubinek
-Maury Chaykin
-Kenneth Welsh
-Nick Mancuso
-Barry Pepper|pepper
-Kim Coates|coates
-Ryan Robbins
-Aaron Ashmore
-Shawn Ashmore|ashmore
+Grimes
 Corey Haim|haim
-Margot Kidder|kidder
-Genevieve Bujold|bujold
-Mary Pickford|pickford
-Fay Wray|wray
-Norma Shearer|shearer
-Marie Dressler
-Glenn Ford
-Walter Huston
-Yvonne De Carlo|de carlo
-Deanna Durbin|durbin
-Raymond Massey|massey
-Jack Warner
-Louis B. Mayer|louis b mayer
-Mack Sennett|sennett
-Norman Jewison|jewison
-Ivan Reitman|reitman
-Jason Reitman
-Atom Egoyan|egoyan
-Xavier Dolan|dolan
-Jean-Marc Vallee|vallée|vallee
-Paul Haggis|haggis
-Guy Maddin|maddin
-Denys Arcand|arcand
-Shawn Levy
-Domee Shi
-Evan Goldberg
-Lucy Maud Montgomery|l.m. montgomery|lm montgomery
-Robert Munsch|munsch
-Michael Ondaatje|ondaatje
-Yann Martel|martel
-Mordecai Richler|richler
-Robertson Davies
-Douglas Coupland|coupland
-Farley Mowat|mowat
-Pierre Berton|berton
-Stephen Leacock|leacock
-Margaret Laurence|laurence
-Carol Shields
-Miriam Toews|toews
-Emily St. John Mandel|emily st john mandel
-Malcolm Gladwell|gladwell
-Naomi Klein|klein
 Jordan Peterson|peterson
-Northrop Frye|frye
-Steven Pinker|pinker
-Rupi Kaur|kaur
-Louise Penny|penny
-William Gibson
-Kelley Armstrong
-Gordon Korman|korman
-Kenneth Oppel|oppel
-Mary Lawson
-Esi Edugyan|edugyan
-Thomas King
-Joseph Boyden
-Lawrence Hill
-Rohinton Mistry|mistry
-Anne Carson
-Dionne Brand
-John McCrae
-Pauline Johnson
-Emily Carr|carr
-Tom Thomson|thomson
-Lawren Harris|harris
-A.Y. Jackson|ay jackson
-Norval Morrisseau|morrisseau
-Bill Reid
-Kenojuak Ashevak|ashevak
-Alex Colville|colville
-Jean-Paul Riopelle|riopelle
-Robert Bateman|bateman
-Maud Lewis
-Yousuf Karsh|karsh
-Frank Gehry|gehry
-Moshe Safdie|safdie
-Arthur Erickson|erickson
-Douglas Cardinal
-Rick Hansen|hansen
-Roberta Bondar|bondar
-Marc Garneau|garneau
-Julie Payette|payette
-Jeremy Hansen
-David Saint-Jacques|saint-jacques
-Charles Best
-Norman Bethune|bethune
-Tommy Douglas|douglas
-Geoffrey Hinton|hinton
-Yoshua Bengio|bengio
-Donna Strickland|strickland
-Arthur McDonald
-Wilder Penfield|penfield
-James Naismith|naismith
-Sandford Fleming|fleming
-Joseph-Armand Bombardier|bombardier
-Elijah McCoy|mccoy
-Reginald Fessenden|fessenden
-James Gosling
-Garrett Camp
-Stewart Butterfield|butterfield
-Tobi Lutke|tobias lütke|lutke
-Ryan Holmes
-Mike Lazaridis|lazaridis
-Jim Balsillie|balsillie
-Robert Herjavec|herjavec
-Arlene Dickinson|dickinson
-Jim Pattison|pattison
-Galen Weston|weston
-Ted Rogers
-Conrad Black
-Guy Laliberte|laliberté|laliberte
-Chip Wilson
-Tim Horton|horton
-Ron Joyce
-Isadore Sharp
-Elizabeth Arden
-Harrison McCain
-K.C. Irving|kc irving
-Max Aitken|lord beaverbrook
-Samuel Bronfman|bronfman
-Edgar Bronfman
-Paul Desmarais|desmarais
-David Thomson
-Frank Stronach|stronach
-John A. Macdonald|sir john a macdonald|john a macdonald
-Jean Chretien|chrétien|chretien
-Brian Mulroney|mulroney
-Paul Martin
-Kim Campbell
-Joe Clark
-John Turner
-Lester B. Pearson|lester pearson|pearson
-John Diefenbaker|diefenbaker
-William Lyon Mackenzie King|mackenzie king
-Wilfrid Laurier|laurier
-Pierre Poilievre|poilievre
-Jagmeet Singh|singh
-Chrystia Freeland|freeland
-Jack Layton|layton
-Elizabeth May
-Doug Ford
-Rob Ford
-Rene Levesque|rené lévesque|levesque
-Louis Riel|riel
-Laura Secord|secord
-Nellie McClung|mcclung
-Viola Desmond|desmond
-Emily Murphy
-Agnes Macphail|macphail
-Romeo Dallaire|roméo dallaire|dallaire
-Billy Bishop|bishop
-Stephen Lewis
-Louise Arbour|arbour
-Beverley McLachlin|mclachlin
-Adrienne Clarkson|clarkson
-Michaelle Jean|michaëlle jean
-Mary Simon
-Roy Romanow
-Ralph Klein
-Danielle Smith
-Francois Legault|legault
-Jean Charest|charest
-Preston Manning|manning
-Peter MacKay|mackay
-Bob Rae|rae
-Kathleen Wynne|wynne
-Naheed Nenshi|nenshi
-Olivia Chow|chow
-Maurice Richard|rocket richard|the rocket
-Jean Beliveau|béliveau|beliveau
-Guy Lafleur|lafleur
-Steve Yzerman|yzerman
-Martin Brodeur|brodeur
-Joe Sakic|sakic
-Jarome Iginla|iginla
-Jonathan Toews
-Nathan MacKinnon|mackinnon
-Cale Makar|makar
-Connor Bedard|bedard
-Macklin Celebrini|celebrini
-Mitch Marner|marner
-John Tavares|tavares
-Steven Stamkos|stamkos
-Brad Marchand|marchand
-P.K. Subban|pk subban|subban
-Eric Lindros|lindros
-Paul Coffey|coffey
-Ray Bourque|bourque
-Phil Esposito|esposito
-Bobby Clarke
-Bobby Hull|hull
-Brett Hull
-Darryl Sittler|sittler
-Doug Gilmour|gilmour
-Wendel Clark
-Tie Domi|domi
-Paul Henderson|henderson
-Ken Dryden|dryden
-Marcel Dionne|dionne
-Mike Bossy|bossy
-Denis Potvin|potvin
-Larry Robinson
-Scott Niedermayer|niedermayer
-Chris Pronger|pronger
-Roberto Luongo|luongo
-Marc-Andre Fleury|marc-andré fleury|fleury
-Hayley Wickenheiser|wickenheiser
-Marie-Philip Poulin|poulin
-Cassie Campbell
-Sarah Nurse
-Scotty Bowman|bowman
-RJ Barrett|barrett
-Tristan Thompson
-Kelly Olynyk|olynyk
-Dillon Brooks
-Lu Dort|luguentz dort|dort
-Zach Edey|edey
-Rick Fox
-Jamaal Magloire|magloire
-Kia Nurse
-Ferguson Jenkins|fergie jenkins
-Justin Morneau|morneau
-Russell Martin
-Eric Gagne|gagné|gagne
-Jason Bay
-Matt Stairs|stairs
-Jonathan David
-Atiba Hutchinson|hutchinson
-Jessie Fleming
-Stephanie Labbe|labbé|labbe
-Andre De Grasse|de grasse
-Ben Johnson
-Bruny Surin|surin
-Perdita Felicien|felicien
-Damian Warner|warner
-Mark Tewksbury|tewksbury
-Alex Baumann|baumann
-Victor Davis
-Clara Hughes|hughes
-Cindy Klassen|klassen
-Catriona Le May Doan|le may doan
-Charles Hamelin|hamelin
-Tessa Virtue|virtue
-Scott Moir|moir
-Kurt Browning|browning
-Elvis Stojko|stojko
-Patrick Chan|chan
-Jamie Sale|salé|sale
-David Pelletier|pelletier
-Joannie Rochette|rochette
-Brian Orser|orser
-Toller Cranston|cranston
-Barbara Ann Scott
-Nancy Greene
-Alexandre Bilodeau|bilodeau
-Mikael Kingsbury|kingsbury
-Jennifer Heil|heil
-Ross Rebagliati|rebagliati
-Mark McMorris|mcmorris
-Jon Montgomery
-Kaillie Humphries|humphries
-Sandra Schmirler|schmirler
-Kevin Martin
-Brad Gushue|gushue
-Jennifer Jones
-Rachel Homan|homan
-Mike Weir|weir
-Brooke Henderson
-Nick Taylor
-Corey Conners|conners
-Denis Shapovalov|shapovalov
-Felix Auger-Aliassime|auger-aliassime
-Eugenie Bouchard|bouchard
-Leylah Fernandez
-Daniel Nestor|nestor
-Lennox Lewis
-George Chuvalo|chuvalo
-Arturo Gatti|gatti
-Owen Hart
-Kenny Omega|omega
-Roddy Piper|rowdy roddy piper
-Kevin Owens
-Sami Zayn|zayn
-Natalya
-Christian|christian cage
-Lance Storm
-Gilles Villeneuve
-Nicholas Latifi|latifi
-Paul Tracy|tracy
-James Hinchcliffe|hinchcliffe
-Greg Moore
-Ned Hanlan
-Silken Laumann|laumann
-Marnie McBean|mcbean
-Adam van Koeverden|van koeverden
-Simon Whitfield|whitfield
-Rosie MacLennan|maclennan
-Kyle Shewfelt|shewfelt
-Ellie Black
-Carol Huynh
-Daniel Igali|igali
-Erica Wiebe|wiebe
-Maggie Mac Neil|maggie macneil
-Kylie Masse|masse
-Ethan Katzberg|katzberg
-Camryn Rogers
-Aaron Brown
-Marco Arop|arop
-Mohammed Ahmed
-Cam Levins
-Evan Dunfee|dunfee
-Phil Wizard|philip kim
-Chuba Hubbard|hubbard
-Chase Claypool|claypool
-Nathan Rourke|rourke
-Russ Jackson
-Mike Vanderjagt|vanderjagt
-Laurent Duvernay-Tardif|duvernay-tardif
-Tyrone Crawford
-Peter Mansbridge|mansbridge
-Lloyd Robertson
-Lisa LaFlamme|laflamme
-Knowlton Nash
-Barbara Frum
-Peter Gzowski|gzowski
-Stuart McLean
-George Stroumboulopoulos|strombo
-Rex Murphy
-Ben Mulroney
-Tyrone Edwards
-Erica Ehm
-Rick Campanelli|rick the temp
-Nardwuar|nardwuar the human serviette
-Ed Mirvish|honest ed
-Red Green|steve smith
-Mr. Dressup|ernie coombs|mr dressup
-The Friendly Giant|bob homme|friendly giant
-Bob McKenzie|bob and doug mckenzie
-Mike Smith
-John Paul Tremblay
-Robb Wells
-Jared Keeso|keeso
-K. Trevor Wilson
-Paul Sun-Hyung Lee|paul sun hyung lee
-Jean Yoon
-Andrew Phung|phung
-Lilly Singh|superwoman
-Linus Sebastian|linus tech tips
-xQc|xqc
-Shroud|shroud
-Typical Gamer
-Lauren Riihimaki|laurdiy
-Gigi Gorgeous
-Elle Mills
-Matthew Santoro
-Corey Vidal
-Peter McKinnon|mckinnon
-Simply Nailogical|cristine rotenberg
-Unbox Therapy|lewis hilsenteger
-AsapSCIENCE|asapscience
-Jus Reign|jusreign
-Mitch Hughes|bajan canadian
-Vanoss|vanossgaming|evan fong
-Azzyland|azzyland
-Kurtis Conner|conner
-Brooke Lynn Hytes|hytes
-Priyanka
-Jimbo
-Tommy Hunter
-Ian Tyson|tyson
-Sylvia Tyson
-Stan Rogers
-Hank Snow|snow
-Wilf Carter
-Terri Clark
-Paul Brandt|brandt
-Dean Brody|brody
-Brett Kissel|kissel
-Tenille Townes|townes
-Lindsay Ell|ell
-Dallas Smith
-Johnny Reid
-Colter Wall|wall
-Orville Peck|peck
-Corb Lund|lund
-Colin James
-Jeff Healey|healey
-Rick Danko|danko
-Garth Hudson|hudson
-Richard Manuel
-Zal Yanovsky
-Denny Doherty|doherty
-John Kay
-David Clayton-Thomas|clayton-thomas
-Gino Vannelli|vannelli
-Dan Hill
-Andy Kim
-Terry Jacks|jacks
-R. Dean Taylor
-Bobby Curtola
-Lenny Breau
-Maynard Ferguson
-Guy Lombardo|lombardo
-Percy Faith
-Moe Koffman
-Gil Evans
-Rob McConnell
-Ben Heppner|heppner
-Measha Brueggergosman|brueggergosman
-Jon Vickers
-Teresa Stratas|stratas
-Yannick Nezet-Seguin|nézet-séguin|nezet-seguin
-Karen Kain|kain
-Evelyn Hart
-Veronica Tennant|tennant
-Louise Lecavalier
-Robert Lepage|lepage
-Michel Tremblay
-Gilles Vigneault|vigneault
-Felix Leclerc|félix leclerc|leclerc
-Robert Charlebois|charlebois
-Ginette Reno|reno
-Roch Voisine|voisine
-Garou
-Mitsou
-Marie-Mai|marie mai
-Coeur de Pirate|cœur de pirate
-Charlotte Cardin|cardin
-Patrick Watson
-Jean Leloup|leloup
-Mylene Farmer|mylène farmer
-Isabelle Boulay|boulay
-Bruno Pelletier
-Daniel Lavoie|lavoie
-Luc Plamondon|plamondon
-Rene Angelil|rené angélil|angelil
-Julie Snyder
-Guy A. Lepage
-Louis-Jose Houde|louis-josé houde
-Sugar Sammy
-Rachid Badouri|badouri
-Mike Ward
-Martin Matte
-Anthony Kavanagh
-Yvon Deschamps|deschamps
-Roy Dupuis|dupuis
-Karine Vanasse|vanasse
-Caroline Dhavernas|dhavernas
-Marc-Andre Grondin|marc-andré grondin
-Antoine Olivier Pilon
-Suzanne Clement|clément
-Anne Dorval|dorval
-Remy Girard|rémy girard
-Pascale Bussieres|bussières
-Jessica Pare|paré|pare
+Leslie Nielsen
+Eugene Levy
+Rick Moranis
+Shawn Ashmore|ashmore
+Dan Levy
+Emily VanCamp|vancamp
+Evangeline Lilly
+Carrie-Anne Moss|carrie anne moss
+Paul Anka
+Stana Katic|katic
+Jacob Tremblay|tremblay
+Tricia Helfer|helfer
+Margaret Atwood
+Emily Hampshire|hampshire
+Shai Gilgeous-Alexander|sga
+Sandra Oh
+Kim Cattrall
+Edge
+Georges St-Pierre|gsp
+Simu Liu
+Lorne Michaels
+Jay Baruchel
+Shawn Levy
+Sidney Crosby|crosby
+Shawn Mendes
+Missy Peregrym|peregrym
+Neil Peart|peart
+Finn Wolfhard
+David Cronenberg
+Michael Buble|bublé|michael bublé
+Jason Priestley|priestley
+Nickelback|chad kroeger
 Francois Arnaud|françois arnaud
-Charlotte Le Bon|le bon
+Lennox Lewis
+Carly Rae Jepsen
+Margot Kidder|kidder
+Gordon Lightfoot
+Katheryn Winnick|winnick
+Orville Peck|peck
+Aaron Ashmore
+Connor McDavid|mcdavid
 Sophie Nelisse|nélisse|nelisse
-Jay Du Temple
-Mario Pelchat
+Chris Jericho
+Nelly Furtado
+Steve Nash
+Roddy Piper|rowdy roddy piper
+Tommy Chong|chong
+Victor Garber
+Geoffrey Hinton|hinton
+Howie Mandel
+Alexander Graham Bell
+Katherine Ryan
+Linda Evangelista|evangelista
+Bruce Greenwood|greenwood
+Stephen Amell|amell
+Shay Mitchell
+Jessica Pare|paré|pare
+Lance Stroll
+Raymond Burr|burr
+Alexander Ludwig|ludwig
+Alex Trebek|trebek
+Glenn Ford
+Pierre Trudeau
+Bret Hart
+bbno$|bbno$|baby no money
+Graham Greene
+Annie Murphy
+Serinda Swan
+Sami Zayn|zayn
+Alan Thicke|thicke
+Tristan Thompson
+Natasha Henstridge|henstridge
+Tom Green
+Jim Balsillie|balsillie
+Michael Ironside|ironside
+Sum 41
+Tory Lanez|lanez
+Eric McCormack|mccormack
+Alex Lifeson|lifeson
+Owen Hart
+Carey Price
+Yvonne De Carlo|de carlo
+Felix Auger-Aliassime|auger-aliassime
+Rene Angelil|rené angélil|angelil
+Rob Ford
+Rick Fox
+Kim Coates|coates
+Mike Lazaridis|lazaridis
+Sarah Gadon|gadon
+Iman Vellani|vellani
+Daniel Caesar
+Macklin Celebrini|celebrini
+Sarah McLachlan
+Jacques Villeneuve
+Sarah Polley|polley
+Terry Fox
+Robbie Robertson
+Elias Koteas|koteas
+Barenaked Ladies
+Nathan Fielder
+Robbie Amell
+Doug Ford
+Robert Herjavec|herjavec
+Dave Foley|foley
+Jennifer Jones
+Denny Doherty|doherty
+Jared Keeso|keeso
+Barry Pepper|pepper
+Molly Parker
+Karine Vanasse|vanasse
+Jonathan David
+k.d. lang|kd lang
+Devon Bostick
+Grace Park
+Mary Pickford|pickford
+Pierre Poilievre|poilievre
+Lorne Greene|greene
+Simple Plan
+Caroline Rhea|rhea
+Arcade Fire
+Mia Kirshner
+Andy Kim
+William Gibson
+Colm Feore|feore
+Amanda Crew
+Gilles Villeneuve
+Mac DeMarco|demarco
+Erica Durance|durance
+Jeff Healey|healey
+Ivan Reitman|reitman
+Paul Sun-Hyung Lee|paul sun hyung lee
+Vladimir Guerrero Jr.|vlad guerrero jr
+Andrew Wiggins
+Meghan Ory
+Danielle Smith
+Christian|christian cage
+Kevin Owens
+Malcolm Gladwell|gladwell
+Anne Murray
+Evan Goldberg
+Winnie Harlow|harlow
+Deadmau5|deadmau5|joel zimmerman
+Adam Beach|beach
+Colin Mochrie|mochrie
+Naomi Klein|klein
+Louise Arbour|arbour
+Connor Bedard|bedard
+James Doohan|doohan
+Jewel Staite|staite
+Dustin Milligan
+Rufus Wainwright|wainwright
+Noah Reid
+Russell Martin
+Randy Bachman|bachman
+Olivia Chow|chow
+Mario Lemieux|lemieux
+Leylah Fernandez
+Kenny Omega|omega
+Alphonso Davies
+Buffy Sainte-Marie|buffy sainte marie
+Ben Johnson
+Zach Edey|edey
+Diana Krall|krall
+Trish Stratus
+Cale Makar|makar
+Stephen Harper
+Saul Rubinek
+Dave Thomas
+Harland Williams
+Gordie Howe
+Mike Smith
+Alessia Cara
+Jean Chretien|chrétien|chretien
+Jamal Murray
+Dillon Brooks
+Laura Vandervoort
+Howard Shore|shore
+Lilly Singh|superwoman
+Tim Horton|horton
+Burton Cummings|cummings
+Bobby Orr
+Chip Wilson
+Brian Mulroney|mulroney
+Eugenie Bouchard|bouchard
+Lucy Maud Montgomery|l.m. montgomery|lm montgomery
+Jason Reitman
+Steven Pinker|pinker
+Chrystia Freeland|freeland
+Bianca Andreescu
+The Tragically Hip|tragically hip|gord downie
+Feist
+Luke Kirby
+Shalom Harlow
+Norma Shearer|shearer
+Giacomo Gianniotti
+Rick Danko|danko
+Maud Lewis
+Genevieve Bujold|bujold
+Raffi
+Don Cherry
+James Naismith|naismith
+Shaun Majumder|majumder
+Frank Gehry|gehry
+Jessica Lucas
+Michael Ontkean
+xQc|xqc
+PartyNextDoor|partynextdoor
+Louis B. Mayer|louis b mayer
+Tantoo Cardinal
+Marc-Andre Fleury|marc-andré fleury|fleury
+William Lyon Mackenzie King|mackenzie king
+Charlotte Le Bon|le bon
+Lu Dort|luguentz dort|dort
+RJ Barrett|barrett
+Brad Marchand|marchand
+Walter Huston
+Mark McKinney
+Moshe Safdie|safdie
+Russell Peters
+Marie-Philip Poulin|poulin
+Richard Manuel
+Louis Riel|riel
+Emily St. John Mandel|emily st john mandel
+Fay Wray|wray
+Brett Hull
+Yoshua Bengio|bengio
+Yann Martel|martel
+Chase Claypool|claypool
+Marshall McLuhan
+Jessie Reyez|reyez
+Patrick Roy
+Glenn Gould
+Oscar Peterson
+John A. Macdonald|sir john a macdonald|john a macdonald
+Estella Warren
+Norman Jewison|jewison
+Daniel Lanois|lanois
+P.K. Subban|pk subban|subban
+Raymond Massey|massey
+Caroline Dhavernas|dhavernas
+Mark Messier
+Callum Keith Rennie
+Joey Votto
+Corey Hart
+Kim Campbell
+Paul Haggis|haggis
+Nathan MacKinnon|mackinnon
+Alice Munro
+Garth Hudson|hudson
+Kelly Olynyk|olynyk
+John Tavares|tavares
+Kevin McDonald
+Shenae Grimes|grimes-beech
+Scotty Bowman|bowman
+Steve Yzerman|yzerman
+Louise Penny|penny
+Jarome Iginla|iginla
+Nardwuar|nardwuar the human serviette
+Tamia
+Gino Vannelli|vannelli
+Tommy Douglas|douglas
+Jack Layton|layton
+Paul Gross
+Maury Chaykin
+Jim Pattison|pattison
+Arturo Gatti|gatti
+Lauren Lee Smith
+Steven Stamkos|stamkos
+Tobi Lutke|tobias lütke|lutke
+Jagmeet Singh|singh
+Mylene Farmer|mylène farmer
+Jonathan Toews
+Eric Lindros|lindros
+Denis Shapovalov|shapovalov
+James Hinchcliffe|hinchcliffe
+Robb Wells
+Colter Wall|wall
+Xavier Dolan|dolan
+Linus Sebastian|linus tech tips
+Paul Martin
+John Kay
+Monty Hall
+Joe Sakic|sakic
+Chantal Kreviazuk|kreviazuk
+Lester B. Pearson|lester pearson|pearson
+Lights
+Jeremy Hansen
+Martin Brodeur|brodeur
+Chris Hadfield
+Summer McIntosh
+Loreena McKennitt|mckennitt
+Red Green|steve smith
+Viola Desmond|desmond
+Bob Rock
+Kia Nurse
+Ken Dryden|dryden
+Stan Rogers
+Tom Cochrane|cochrane
+Chris Pronger|pronger
+Conrad Black
+Bobby Hull|hull
+Terri Clark
+Ray Bourque|bourque
+Nathan Rourke|rourke
+Chuba Hubbard|hubbard
+John Paul Tremblay
+Jake Epstein
+Stephen Lewis
+Mike Bossy|bossy
+Art Linkletter|linkletter
+Frederick Banting|banting
+Kiesza
+Scott Thompson
+Deborah Cox
+Samantha Bee|bee
+Mitch Marner|marner
+John Diefenbaker|diefenbaker
+David Suzuki
+Michael Ondaatje|ondaatje
+Jean-Marc Vallee|vallée|vallee
+Phil Esposito|esposito
+Ben Mulroney
+Kenneth Welsh
+Jean Yoon
+Terry Jacks|jacks
+Max Aitken|lord beaverbrook
+Gerry Dee
+Vanoss|vanossgaming|evan fong
+Milos Raonic
+Nicholas Latifi|latifi
+David Clayton-Thomas|clayton-thomas
+Wilfrid Laurier|laurier
+Joe Clark
+Jon Lajoie|lajoie
+Gigi Gorgeous
+Atom Egoyan|egoyan
+K'naan|knaan
+Guy Lafleur|lafleur
+Bruce Cockburn|cockburn
+Brent Butt|butt
+Edgar Bronfman
+Charlotte Cardin|cardin
+Hank Snow|snow
+Maurice Richard|rocket richard|the rocket
+Romeo Dallaire|roméo dallaire|dallaire
+Mary Simon
+Doug Gilmour|gilmour
+Lance Storm
+Tessa Virtue|virtue
+John McCrae
+Bruce McCulloch
+George Chuvalo|chuvalo
+Anne Carson
+Rupi Kaur|kaur
+Stewart Butterfield|butterfield
+Elizabeth Arden
+Cassie Steele
+Wendel Clark
+Brooke Lynn Hytes|hytes
+Jann Arden|arden
+John Turner
+Tie Domi|domi
+Fefe Dobson|dobson
+Martha Wainwright
+Larry Walker
+Robert Munsch|munsch
+Deanna Durbin|durbin
+Naheed Nenshi|nenshi
+Ferguson Jenkins|fergie jenkins
+Garrett Camp
+Paul Coffey|coffey
+George Stroumboulopoulos|strombo
+Andre De Grasse|de grasse
+Hayley Wickenheiser|wickenheiser
+Kim Mitchell
+James Gosling
+Francois Legault|legault
+Peter Mansbridge|mansbridge
+Gordon Pinsent|pinsent
+Zal Yanovsky
+Patrick Watson
+Amanda Marshall
+Kate McGarrigle
+Eric Gagne|gagné|gagne
+Tom Thomson|thomson
+Ryan Robbins
+Shroud|shroud
+Bob Rae|rae
+Christine Sinclair
+Norman Bethune|bethune
+Rene Levesque|rené lévesque|levesque
+Nick Mancuso
+Marie Dressler
+Arlene Dickinson|dickinson
+Elizabeth May
+Dan Hill
+Laurent Duvernay-Tardif|duvernay-tardif
+Farley Mowat|mowat
+Sarah Nurse
+Yannick Nezet-Seguin|nézet-séguin|nezet-seguin
+Jack Warner
+Justin Morneau|morneau
+Emily Carr|carr
+Sharon, Lois & Bram|sharon lois and bram
+Kurt Browning|browning
+Lauren Collins
+Yousuf Karsh|karsh
+Rick Hansen|hansen
+Miriam McDonald
+Marcel Dionne|dionne
+Munro Chambers
+Billy Bishop|bishop
+Laura Secord|secord
+Bobby Clarke
+Brooke Henderson
+Stompin' Tom Connors|stompin tom
+Roberto Luongo|luongo
+Guy Maddin|maddin
+Kardinal Offishall|kardinal
+Galen Weston|weston
+Stuart McLean
+Andrew Phung|phung
+Typical Gamer
+Preston Manning|manning
+Coco Rocha|rocha
+Jamie Sale|salé|sale
+Rick Mercer|mercer
+Scott Niedermayer|niedermayer
+Julie Payette|payette
+Matt Stairs|stairs
+Priyanka
+Maynard Ferguson
+Gil Evans
+Guy Laliberte|laliberté|laliberte
+David Pelletier|pelletier
+Jean Beliveau|béliveau|beliveau
+Roy Dupuis|dupuis
+Mr. Dressup|ernie coombs|mr dressup
+Corb Lund|lund
+Mack Sennett|sennett
+Domee Shi
+Percy Faith
+Elvis Stojko|stojko
+Ron MacLean
+Scott Moir|moir
+Michaelle Jean|michaëlle jean
+K. Trevor Wilson
+Jimbo
+Isadore Sharp
+Greg Moore
+Darryl Sittler|sittler
+Melanie Fiona
+Douglas Coupland|coupland
+Kevin Martin
+Guy Lombardo|lombardo
+Donovan Bailey
+Kurtis Conner|conner
+Miriam Toews|toews
+Kathleen Wynne|wynne
+Gordon Korman|korman
+Adrienne Clarkson|clarkson
+Mordecai Richler|richler
+Mary Walsh
+Matthew Good
+Mike Vanderjagt|vanderjagt
+Ian Tyson|tyson
+Denis Potvin|potvin
+Jean Charest|charest
+Colin James
+Mike Weir|weir
+Jamaal Magloire|magloire
+Rohinton Mistry|mistry
+Larry Robinson
+Northrop Frye|frye
+Robertson Davies
+Rick Campanelli|rick the temp
+Frank Stronach|stronach
+Rita MacNeil
+Garou
+Barbara Frum
+Peter MacKay|mackay
+Dallas Smith
+Lisa LaFlamme|laflamme
+Roch Voisine|voisine
+Lenny Breau
+Brian Orser|orser
+Atiba Hutchinson|hutchinson
+Alex Colville|colville
+Donna Strickland|strickland
+Paul Tracy|tracy
+Norval Morrisseau|morrisseau
+Thomas King
+Bahamas|afie jurvanen
+Robert Bateman|bateman
+Ron Sexsmith|sexsmith
+Samuel Bronfman|bronfman
+Elijah McCoy|mccoy
+Dallas Green|city and colour
+Sam Roberts
+Sylvia Tyson
+Jessica Stam|stam
+Jason Bay
+Serena Ryder|ryder
+Remy Girard|rémy girard
+Paul Desmarais|desmarais
+Jus Reign|jusreign
+Marc Garneau|garneau
+Sandford Fleming|fleming
+Tenille Townes|townes
+Brett Kissel|kissel
+K.C. Irving|kc irving
+Pierre Berton|berton
+Shawn Desman
+R. Dean Taylor
+Fred Penner|penner
+Martin Matte
+Roberta Bondar|bondar
+Stephen Leacock|leacock
+Wilder Penfield|penfield
+Ralph Klein
+Marc-Andre Grondin|marc-andré grondin
+Joseph-Armand Bombardier|bombardier
+Ted Rogers
+Dean Brody|brody
+Patrick Chan|chan
+Daria Werbowy|werbowy
+Penny Oleksiak
+Margaret Laurence|laurence
+Nellie McClung|mcclung
+Agnes Macphail|macphail
+The Friendly Giant|bob homme|friendly giant
+Pauline Johnson
+Sugar Sammy
+Cassie Campbell
+Adam van Koeverden|van koeverden
+Azzyland|azzyland
+Matthew Santoro
+Coeur de Pirate|cœur de pirate
+Dan Mangan
+Arthur Erickson|erickson
+Simply Nailogical|cristine rotenberg
+Suzanne Clement|clément
+Damian Warner|warner
+Victor Davis
+Charles Best
+Beverley McLachlin|mclachlin
+Ron Joyce
+Maestro Fresh Wes|maestro
+Marie-Mai|marie mai
+Paul Brandt|brandt
+Lauren Riihimaki|laurdiy
+Johnny Reid
+Reginald Fessenden|fessenden
+Daniel Nestor|nestor
+Lloyd Robertson
+Joseph Boyden
+Kelley Armstrong
+Jessie Fleming
+Lindsay Ell|ell
+David Thomson
+Denys Arcand|arcand
+Aaron Brown
+Lawren Harris|harris
+Brad Gushue|gushue
+Jean-Paul Riopelle|riopelle
+Ginette Reno|reno
+Bill Reid
+Antoine Olivier Pilon
+Emily Murphy
+Erica Ehm
+Tyrone Edwards
+Carol Shields
+Mark Tewksbury|tewksbury
+Paul Henderson|henderson
+Toller Cranston|cranston
+Kenneth Oppel|oppel
+Robert Lepage|lepage
+Anne Dorval|dorval
+Clara Hughes|hughes
+Ed Mirvish|honest ed
+Corey Conners|conners
+Mitch Hughes|bajan canadian
+Jon Montgomery
+Mike Ward
+AsapSCIENCE|asapscience
+Marco Arop|arop
+Mitsou
+Esi Edugyan|edugyan
+Phil Wizard|philip kim
+Ellie Black
+Jean Leloup|leloup
+Kaillie Humphries|humphries
+Nick Taylor
+Hawksley Workman
+Camryn Rogers
+Tommy Hunter
+Ron James
+Robert Charlebois|charlebois
+Michel Tremblay
+Lawrence Hill
+Nancy Greene
+Ethan Katzberg|katzberg
+Joannie Rochette|rochette
+Teresa Stratas|stratas
+Pascale Bussieres|bussières
+Silken Laumann|laumann
+Daniel Lavoie|lavoie
+Russ Jackson
+Rex Murphy
+Peter Gzowski|gzowski
+Felix Leclerc|félix leclerc|leclerc
+Karen Kain|kain
+Barbara Ann Scott
+A.Y. Jackson|ay jackson
+Julie Snyder
+Mark McMorris|mcmorris
+Kenojuak Ashevak|ashevak
+Rachel Homan|homan
+Mohammed Ahmed
+Measha Brueggergosman|brueggergosman
+David Saint-Jacques|saint-jacques
+Maggie Mac Neil|maggie macneil
+Catriona Le May Doan|le may doan
+Luc Plamondon|plamondon
+Gilles Vigneault|vigneault
+Douglas Cardinal
+Tyrone Crawford
+Mary Lawson
+Dionne Brand
+Jon Vickers
+Roy Romanow
+Bruno Pelletier
+Isabelle Boulay|boulay
+Wilf Carter
+Bobby Curtola
+Bob McKenzie|bob and doug mckenzie
+Ned Hanlan
+Bruny Surin|surin
+Unbox Therapy|lewis hilsenteger
+Elle Mills
+Knowlton Nash
+Cam Levins
+Evelyn Hart
+Cindy Klassen|klassen
+Harrison McCain
+Natalya
+Daniel Igali|igali
+Mikael Kingsbury|kingsbury
+Ross Rebagliati|rebagliati
+Kylie Masse|masse
+Louis-Jose Houde|louis-josé houde
+Louise Lecavalier
+Anthony Kavanagh
+Peter McKinnon|mckinnon
+Yvon Deschamps|deschamps
+Ben Heppner|heppner
+Sandra Schmirler|schmirler
+Evan Dunfee|dunfee
+Carol Huynh
+Stephanie Labbe|labbé|labbe
+Guy A. Lepage
+Alex Baumann|baumann
+Perdita Felicien|felicien
+Simon Whitfield|whitfield
+Moe Koffman
+Marnie McBean|mcbean
 Chantal Petitclerc|petitclerc
+Jennifer Heil|heil
+Ryan Holmes
+Corey Vidal
+Rosie MacLennan|maclennan
+Veronica Tennant|tennant
+Rachid Badouri|badouri
+Alexandre Bilodeau|bilodeau
+Rob McConnell
+Erica Wiebe|wiebe
+Mario Pelchat
+Kyle Shewfelt|shewfelt
+Jay Du Temple
+Charles Hamelin|hamelin
+Arthur McDonald
 """.replace('Ryan Kwanten is wrong\n', '').replace('Seth MacFarlane is wrong\n', '').replace('Elon Musk is wrong\n', ''), """
 Taylor Swift
 Tom Brady
