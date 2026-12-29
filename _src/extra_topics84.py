@@ -16142,266 +16142,266 @@ Norman Dale
 
 # ---- Day 13 ----
 _rare_turn('Name a first name that starts with the letter C (boy or girl)', MIX, 'd_cnames', """
-Chris|christopher
 Charles|charlie|chuck
-Christina|christine|chris
 Catherine|cathy|cate
-Chloe
-Charlotte
-Carter
-Caleb
-Cameron
-Connor|conor
-Cody
-Carl
 Carlos
-Chad
-Craig
-Colin|collin
-Cole
-Chase
-Caroline
-Carol|carole
-Cindy|cynthia
-Claire|clare
-Clara
-Crystal
-Courtney
-Cassandra|cassie
-Carrie
-Candace|candice
-Carmen
-Cecilia
-Celeste
-Celine
-Chelsea
-Cheryl
-Christy
-Colleen
-Connie
-Cora
-Camila|camilla
-Callie
-Cali
-Cadence
-Calvin
-Cesar
-Cedric
-Clarence
-Clark
-Clay|clayton
-Clifford|cliff
-Clint|clinton
-Clyde
-Colby
-Colton
-Conrad
-Cooper
-Corey|cory
-Cornelius
-Curtis
-Cyrus
-Cash
-Cason
-Cassius
-Cayden
-Cecil
-Chance
-Chandler
-Channing
-Chester
 Christian
-Cillian
-Claude
-Clement
-Cleveland
-Coby
-Cohen
-Coleman
-Cornell
-Cortez
-Cruz
-Cullen
-Cy
-Calista
+Caroline
+Christina|christine|chris
+Charlotte
+Calvin
+Cameron
+Claire|clare
+Carmen
+Colin|collin
+Crystal
+Cassandra|cassie
+Curtis
+Carl
+Corey|cory
+Cecilia
+Casey
+Cody
+Chris|christopher
+Cindy|cynthia
+Craig
+Carolyn
 Camille
-Candy
-Cara
-Carissa
+Clara
+Claudia
+Celeste
+Cesar
+Chad
+Caleb
 Carla
-Carlotta
+Colleen
+Carrie
+Carter
+Cole
+Courtney
+Chase
+Carson
+Carol|carole
+Candace|candice
+Clay|clayton
+Clarence
+Chelsea
+Cora
+Cheryl
+Cedric
+Clark
+Clifford|cliff
+Christy
+Chloe
+Cara
+Connor|conor
+Chance
+Connie
+Colton
+Charlene
+Colby
+Callie
 Carly|carlie
 Carolina
-Carolyn
-Casey
-Cat
-Catalina
-Cathleen
-Cayla
-Cece
-Celia
-Chanel
-Chantal|chantel
-Charity
-Charlene
-Charlize
-Charmaine
-Chastity
-Cher
-Cherie
-Cherish
-Cheyenne
-Chiara
-China
-Ciara
-Cierra
-Claudia
-Clementine
-Cleo
-Coco
-Colette
-Constance
-Coral
-Coraline
-Cordelia
-Corinne
-Cosette
+Clifton
 Cristina
-Cybill
-Caden
+Clarissa
+Corinne
+Conrad
+Carlton
+Clyde
+Cristian
+Christie
+Constance
 Caitlin
-Cain
-Cal
-Callum
-Camden
-Carmelo
-Carson
-Casper
+Cooper
 Cassidy
-Cato
-Chet
-Chip
-Clive
+Clint|clinton
+Celia
+Cornelius
+Cecil
+Cheyenne
+Chester
+Christa
+Corbin
+Cecelia
+Conner
+Cyrus
+Claude
+Cruz
+Caden
+Cherie
+Chandler
+Caitlyn
+Camden
+Charity
+Camila|camilla
+Cary
+Carissa
+Candy
+Colette
+Cade
+Ciara
+Curt
+Carey
 Colt
+Cathleen
+Cayden
+Camryn
+Chandra
+Cierra
+Chelsey
+Catalina
+Cash
+Charmaine
+Cleveland
+Chanel
+Cohen
+Cornell
+Cullen
+Carlo
+Cali
+Caryn
+Corina
+Cari
+Chrystal
+Coleman
+Carroll
+Cadence
+Carina
+Claudette
+Chaz
+Celine
+Coy
+Cori
+Carmelo
+Chaya
+Chaim
+Catrina
+Celina
+Corrine
+Cortez
+Cannon
+Cason
+Cordell
+Callum
+Cayla
+Chastity
+Cindi
+Crew
+Chet
+Carmine
+Carmela
+Cherry
+Charley
+Charla
+Cale
+Coby
+Chauncey
+Charleigh
+Consuelo
+Cassius
+Cairo
+Coty
+Chana
+Colson
+Clement
+Clementine
+Chip
+Coraline
+Clarice
+Chiquita
+Chantal|chantel
+Cornelia
+Cherish
+Claudine
+Cleo
+Calliope
+Cecile
+Colter
+Crosby
+Cinda
+Christiana
+Channing
+Caspian
+Cyril
+Cain
+Creed
+Chyna
+Cillian
+Cal
+Calista
+Chrissy
+Cyndi
+Cristobal
+Charisse
+Clover
+Carlotta
+Cael
+Charlize
+Corliss
+Canaan
+Cecily
+Concetta
+Candida
+Columbus
+Carleton
+Coretta
+Cristiano
+Cicely
+Cher
+China
+Constantine
+Claudio
+Citlali
+Casper
+Cambria
+Clarke
+Cordelia
+Caprice
+Coral
+Courtland
+Cy
+Cat
+Cece
+Chiara
+Coco
+Cosette
+Cybill
+Cato
+Clive
 Cormac
 Cosmo
-Creed
-Crew
-Cristiano
-Curt
-Cade
-Cael
 Caesar
-Cairo
-Cale
 Calla
-Cyril
-Caitlyn
-Calliope
-Cambria
 Carys
-Catrina
-Cecily
-Chaya
-Chelsey
-Christa
-Citlali
-Clarissa
-Clarice
-Concetta
-Consuelo
-Corina
-Cyndi
 Cam
-Camryn
-Canaan
-Candida
-Cannon
-Caprice
-Carey
-Cari
-Carina
-Carleton
-Carlo
-Carlton
-Carmela
-Carmine
 Carrington
-Carroll
-Cary
-Caryn
 Casimir
-Caspian
 Cass
-Cecelia
-Cecile
 Cedar
-Celina
-Chaim
-Chana
-Chandra
 Charis
-Charisse
-Charla
-Charleigh
-Charley
 Chas
-Chauncey
-Chaz
-Cherry
-Chiquita
 Chita
 Chloris
-Chrissy
-Christiana
-Christie
 Christoph
 Christos
-Chrystal
-Chyna
 Cian
-Cicely
 Ciel
-Cinda
-Cindi
 Cisco
 Claira
 Clancy
-Clarke
-Claudette
-Claudine
-Claudio
 Claus
 Clem
 Cleopatra
-Clifton
-Clover
 Colbert
 Colm
-Colson
-Colter
-Columbus
 Conan
-Conner
 Connell
-Constantine
 Conway
-Corbin
-Cordell
-Coretta
-Cori
-Corliss
-Cornelia
-Corrine
 Cosima
-Coty
-Courtland
-Coy
 Creighton
 Crispin
-Cristian
-Cristobal
-Crosby
 Curran
 """, """
 Kevin
@@ -16437,150 +16437,150 @@ Karl
 """)
 
 _rare_turn("Name a song with a woman's first name in the title", 'Music', 'd_namesongs', """
-Billie Jean
-Jolene
-Sweet Caroline
-Roxanne
-Hey There Delilah
-Layla
-Come On Eileen
-Jessie's Girl|jessies girl
-Proud Mary
-Mary Had a Little Lamb
-Barbara Ann
-Peggy Sue
-Good Golly, Miss Molly|good golly miss molly
-Rosanna
-Gloria
-Sara|sara smile
-Angie
-Michelle
-The Fate of Ophelia|fate of ophelia
-Eleanor Rigby
-Lucy in the Sky with Diamonds|lucy in the sky
-Lovely Rita
-Dear Prudence
-Julia
-Martha My Dear
-Carrie|carrie anne
-Rhiannon
-Beth
-Amanda
-Sherry|oh sherrie
-Mandy
-Brandy (You're a Fine Girl)|brandy
-Maggie May
-Lola
-Mony Mony
-Help Me, Rhonda|help me rhonda
-Runaround Sue
-Wake Up Little Susie
-Long Tall Sally
-Lucille
-Maybellene
-Donna
-Diana
-Elizabeth Taylor
-Oh! Carol|oh carol
-Cecilia
-Sweet Jane
-Suzanne
-Alison
-Valerie
-Rosalita
-Oh Sheila
-Jenny from the Block
-867-5309/Jenny|jenny|867-5309
-Stacy's Mom|stacys mom
-Angie Baby
-Delta Dawn
-Sweet Melissa|melissa
-Jessica
-Along Comes Mary
-Mary Jane's Last Dance|mary janes last dance
-Mary, Did You Know?|mary did you know
-The Wind Cries Mary|wind cries mary
-Amie
-Emily
-Georgia on My Mind
-Sweet Georgia Brown
-Sweet Virginia
-Dirty Diana
-Annie's Song|annies song
-Cracklin' Rosie|cracklin rosie
-Ruby Tuesday
-Mary, Mary, Quite Contrary|mary mary quite contrary
-Ruby, Don't Take Your Love to Town|ruby dont take your love to town
-Ruby
-Elvira
-Maria Maria
-Maria
-Ave Maria
-Take a Letter Maria
-Chiquitita
-Nikita
-Athena
-Pictures of Lily
-Mustang Sally
-Lay Down Sally
-My Sharona
-Veronica
-Sweet Lorraine
-Sweet Adeline
-Clementine|oh my darling clementine
-Oh! Susanna|oh susanna
-Goodnight, Irene|goodnight irene
-Hello, Dolly!|hello dolly
-Mame
-Matilda|waltzing matilda
-Bette Davis Eyes
-Elenore
-Windy
-Wendy
-Caroline, No|caroline no
-Iris
-Jane Says
-Janie's Got a Gun|janies got a gun
-Polly
-Rosa Parks
-Maggie Mae
-Kim
-Hailie's Song|hailies song
-Brenda's Got a Baby|brendas got a baby
-Annie
-Sadie Hawkins Dance
-Meet Virginia
-Delilah
-Laura
-Betty
-Dorothea
-Marjorie
-Carolina
-Sweet Annie
-Josephine
-Olivia
-Diane|jack and diane|jack & diane
-Amy
 Barbara Streisand|barbra streisand
+Billie Jean
+Iris
+Hailie's Song|hailies song
+Layla
+The Fate of Ophelia|fate of ophelia
+Hey There Delilah
+Eleanor Rigby
+Sweet Caroline
+Proud Mary
+My Sharona
+Come On Eileen
+867-5309/Jenny|jenny|867-5309
 Black Betty
-Judy in Disguise
-Suite: Judy Blue Eyes|judy blue eyes
-Peg
-Josie
-Charlotte Sometimes
-Sheila
-Tracy
-Miss Polly Had a Dolly
-Denise|denis
+Dirty Diana
+Bette Davis Eyes
+Jolene
+Stacy's Mom|stacys mom
+Lola
+Mary, Mary, Quite Contrary|mary mary quite contrary
+Valerie
+Lucy in the Sky with Diamonds|lucy in the sky
+Mary Had a Little Lamb
+Rosanna
+Wendy
+Clementine|oh my darling clementine
+Brandy (You're a Fine Girl)|brandy
+Roxanne
+Rhiannon
+Gloria
+Georgia on My Mind
+Delta Dawn
+Dear Prudence
 Hazel
-Angelina
-Corrina, Corrina|corrina corrina
-Visions of Johanna
-Ophelia
+Mony Mony
+Maggie Mae
+Mary Jane's Last Dance|mary janes last dance
+Elizabeth Taylor
+Annie's Song|annies song
+Jessie's Girl|jessies girl
+Oh! Susanna|oh susanna
+Ruby Tuesday
+Michelle
+Maria Maria
+Peg
+Polly
 Evangeline
-Anna (Go to Him)|anna
+Chiquitita
+Janie's Got a Gun|janies got a gun
+Angie
+Mustang Sally
+Suite: Judy Blue Eyes|judy blue eyes
+Sara|sara smile
+Delilah
+Sadie Hawkins Dance
+Maria
+Barbara Ann
+Goodnight, Irene|goodnight irene
+Long Tall Sally
+Suzanne
+Jenny from the Block
+Cecilia
+Mandy
+Sweet Jane
 Darling Nikki
+Beth
+Amie
+Help Me, Rhonda|help me rhonda
+Donna
+Mame
+Runaround Sue
+Peggy Sue
+Kim
+Nikita
+Maggie May
+Ruby, Don't Take Your Love to Town|ruby dont take your love to town
+Elvira
+Caroline, No|caroline no
+Betty
+Julia
+Cracklin' Rosie|cracklin rosie
+Maybellene
+Windy
+Diana
+Hello, Dolly!|hello dolly
+Sherry|oh sherrie
+Lovely Rita
+The Wind Cries Mary|wind cries mary
+Sweet Melissa|melissa
+Martha My Dear
+Along Comes Mary
+Brenda's Got a Baby|brendas got a baby
+Amanda
+Sweet Georgia Brown
+Ruby
+Josie
 Linus and Lucy
+Oh Sheila
+Oh! Carol|oh carol
+Lay Down Sally
+Anna (Go to Him)|anna
+Jane Says
+Miss Polly Had a Dolly
+Good Golly, Miss Molly|good golly miss molly
+Wake Up Little Susie
+Corrina, Corrina|corrina corrina
+Mary, Did You Know?|mary did you know
+Carrie|carrie anne
+Charlotte Sometimes
+Judy in Disguise
+Visions of Johanna
+Pictures of Lily
+Alison
+Rosa Parks
+Denise|denis
+Marjorie
+Veronica
+Elenore
+Lucille
+Sweet Virginia
+Angie Baby
+Carolina
+Meet Virginia
+Laura
+Ophelia
+Annie
+Take a Letter Maria
+Athena
+Josephine
+Sweet Adeline
+Jessica
+Olivia
+Tracy
+Sweet Annie
+Matilda|waltzing matilda
+Diane|jack and diane|jack & diane
+Emily
+Sheila
+Dorothea
+Amy
+Ave Maria
+Angelina
+Sweet Lorraine
+Rosalita
 """, """
 Hey Jude
 Johnny B. Goode|johnny b goode
@@ -16767,112 +16767,112 @@ Antlers
 """)
 
 _rare_turn('Name a movie starring Tom Hanks or Tom Cruise', POP, 'd_twotoms', """
-Forrest Gump
-Top Gun
-Toy Story
-Mission: Impossible|mission impossible
-Cast Away|castaway
-Saving Private Ryan
 Top Gun: Maverick|top gun maverick|maverick
-Big
+Eyes Wide Shut
+Saving Private Ryan
+Mission: Impossible - The Final Reckoning|final reckoning|the final reckoning
+Forrest Gump
+The Outsiders|outsiders
+Catch Me If You Can
+Toy Story
+Cars
+The Green Mile|green mile
+Top Gun
+A Few Good Men|few good men
+Toy Story 4
+Minority Report
+Tropic Thunder
+Edge of Tomorrow|live die repeat
+The Terminal|terminal
+The Phoenician Scheme|phoenician scheme
+The Mummy|mummy
+Toy Story 3
+Mission: Impossible - Dead Reckoning|dead reckoning
+Cast Away|castaway
+Interview with the Vampire
+Vanilla Sky
+War of the Worlds
+A League of Their Own|league of their own
+Oblivion
+Magnolia
+Mission: Impossible|mission impossible
 Jerry Maguire
 Apollo 13
-The Green Mile|green mile
-Risky Business
-A Few Good Men|few good men
-Rain Man
-Catch Me If You Can
-The Da Vinci Code|da vinci code
-Sleepless in Seattle
-You've Got Mail|youve got mail
-Philadelphia
-A League of Their Own|league of their own
-The Polar Express|polar express
-Captain Phillips
-Sully
+The Last Samurai|last samurai
 Toy Story 2
-Toy Story 3
-Toy Story 4
-The Terminal|terminal
-Splash
-Turner & Hooch|turner and hooch
-The 'Burbs|the burbs|burbs
-Bachelor Party
-The Money Pit|money pit
-Dragnet
-Joe Versus the Volcano|joe vs the volcano
-That Thing You Do!|that thing you do
-Road to Perdition
-The Ladykillers|ladykillers
+Rain Man
+The Da Vinci Code|da vinci code
+Mission: Impossible - Fallout|fallout|mission impossible fallout
+A Man Called Otto|man called otto
+Collateral
+Jack Reacher
+Mission: Impossible - Ghost Protocol|ghost protocol
+Mission: Impossible III|mission impossible 3|mission impossible iii
+Cloud Atlas
+Philadelphia
+Greyhound
+Sully
+Days of Thunder
+The Post|post
+You've Got Mail|youve got mail
+The Firm|firm
+Elvis
+Sleepless in Seattle
+Bridge of Spies
+American Made
+Captain Phillips
+Asteroid City
+Mission: Impossible - Rogue Nation|rogue nation
+Mission: Impossible 2|mission impossible 2
 Charlie Wilson's War|charlie wilsons war
+Big
+Risky Business
+Valkyrie
+Legend
+Splash
+Road to Perdition
 Angels & Demons|angels and demons
 Inferno
-Larry Crowne
-Extremely Loud & Incredibly Close|extremely loud and incredibly close
-Cloud Atlas
-Saving Mr. Banks|saving mr banks
-Bridge of Spies
-The Post|post
-A Beautiful Day in the Neighborhood|beautiful day in the neighborhood
-Greyhound
-News of the World
-Finch
-Elvis
-A Man Called Otto|man called otto
-Pinocchio
-Asteroid City
-Here
-The Circle|circle
-A Hologram for the King|hologram for the king
-Punchline
-Nothing in Common
-Volunteers
-The Man with One Red Shoe|man with one red shoe
-The Bonfire of the Vanities|bonfire of the vanities
-Days of Thunder
-Cocktail
-The Color of Money|color of money
-Born on the Fourth of July
-Far and Away
-The Firm|firm
-Interview with the Vampire
-Mission: Impossible 2|mission impossible 2
-Mission: Impossible III|mission impossible 3|mission impossible iii
-Mission: Impossible - Ghost Protocol|ghost protocol
-Mission: Impossible - Rogue Nation|rogue nation
-Mission: Impossible - Fallout|fallout|mission impossible fallout
-Mission: Impossible - Dead Reckoning|dead reckoning
-Mission: Impossible - The Final Reckoning|final reckoning|the final reckoning
-Eyes Wide Shut
-Magnolia
-Vanilla Sky
-Minority Report
-The Last Samurai|last samurai
-Collateral
-War of the Worlds
-Lions for Lambs
-Valkyrie
-Tropic Thunder
-Knight and Day
-Rock of Ages
-Jack Reacher
-Jack Reacher: Never Go Back|jack reacher never go back|never go back
-Oblivion
-Edge of Tomorrow|live die repeat
-The Mummy|mummy
-American Made
-The Outsiders|outsiders
-Taps
-All the Right Moves
-Legend
-Losin' It|losin it
-Endless Love
+The 'Burbs|the burbs|burbs
 The Simpsons Movie|simpsons movie
-Cars
+The Polar Express|polar express
+Jack Reacher: Never Go Back|jack reacher never go back|never go back
+The Color of Money|color of money
+Cocktail
+Born on the Fourth of July
 Radio Flyer
-The Great Buck Howard|great buck howard
+Here
+That Thing You Do!|that thing you do
+Endless Love
+Saving Mr. Banks|saving mr banks
+Rock of Ages
+Pinocchio
+Knight and Day
+A Beautiful Day in the Neighborhood|beautiful day in the neighborhood
+Far and Away
+The Ladykillers|ladykillers
+Finch
+All the Right Moves
+The Circle|circle
+The Bonfire of the Vanities|bonfire of the vanities
+News of the World
+The Money Pit|money pit
+Larry Crowne
+Taps
+Extremely Loud & Incredibly Close|extremely loud and incredibly close
+Turner & Hooch|turner and hooch
+Joe Versus the Volcano|joe vs the volcano
+Lions for Lambs
+Bachelor Party
+A Hologram for the King|hologram for the king
+Dragnet
+Nothing in Common
 Ithaca
-The Phoenician Scheme|phoenician scheme
+Losin' It|losin it
+Volunteers
+Punchline
+The Man with One Red Shoe|man with one red shoe
+The Great Buck Howard|great buck howard
 """, """
 Titanic
 The Shawshank Redemption|shawshank redemption|shawshank
@@ -16908,181 +16908,181 @@ Indiana Jones|raiders of the lost ark
 
 _rare_turn('Name a college or university in the United States', GEO, 'd_colleges', """
 Harvard|harvard university
-Yale
 Stanford
-Princeton
-MIT|massachusetts institute of technology
-Duke
-Notre Dame|university of notre dame
-Ohio State|ohio state university|osu
-Michigan|university of michigan
-Alabama|university of alabama
-Texas|university of texas|ut austin|ut
-UCLA
-USC|university of southern california
-Florida|university of florida|uf
-Georgia|university of georgia|uga
-Penn State|penn state university
 Columbia
+MIT|massachusetts institute of technology
+Yale
+Princeton
+Penn|university of pennsylvania|upenn
+UC Berkeley|berkeley|cal|university of california berkeley
+Dartmouth
 Cornell
 Brown
-Dartmouth
-Penn|university of pennsylvania|upenn
-North Carolina|unc|university of north carolina|unc chapel hill
-Virginia|uva|university of virginia
-Virginia Tech|vt
-NYU|new york university
-Boston College|bc
-Boston University|bu
-Georgetown
-Northwestern
-Vanderbilt
-Rice
-Johns Hopkins
-Caltech|california institute of technology
-UC Berkeley|berkeley|cal|university of california berkeley
-Chicago|university of chicago
-Clemson
-LSU|louisiana state
-Auburn
-Tennessee|university of tennessee
-Oklahoma|university of oklahoma
-Texas A&M|texas a and m|a&m
-Florida State|fsu
-Miami|university of miami
-Oregon|university of oregon
-Washington|university of washington|uw
-Wisconsin|university of wisconsin
-Michigan State|msu
-Purdue
-Indiana|indiana university|iu
-Illinois|university of illinois
-Iowa|university of iowa
-Minnesota|university of minnesota
-Nebraska
-Kansas|university of kansas|ku
-Kentucky|university of kentucky|uk
-Louisville
-Arkansas
-Ole Miss|university of mississippi
-Mississippi State
-South Carolina|university of south carolina
-Missouri|mizzou
-Colorado|university of colorado|cu boulder
-Arizona|university of arizona
-Arizona State|asu
-Utah|university of utah
-BYU|brigham young
-Baylor
-TCU|texas christian
-Texas Tech
-SMU|southern methodist
-Houston|university of houston
-Syracuse
-Pittsburgh|pitt
-West Virginia|wvu
-Maryland|university of maryland
-Rutgers
-UConn|connecticut|university of connecticut
-Villanova
-Gonzaga
-Marquette
-Xavier
-Butler
-Creighton
-Wake Forest
-NC State|north carolina state
-Georgia Tech
-Tulane
-Emory
-Howard
-Morehouse
-Spelman
-Liberty
-James Madison|jmu
-VCU|virginia commonwealth
-William & Mary|william and mary
-Richmond|university of richmond
-George Mason
-Old Dominion|odu
-Navy|naval academy|us naval academy
 Army|west point
-Air Force|air force academy
+Notre Dame|university of notre dame
 Carnegie Mellon
-Tufts
-Brandeis
-Amherst
-Williams
-Swarthmore
-Wesleyan
-Vassar
+Northwestern
+Duke
 Juilliard
-Berklee
-UC San Diego|ucsd
-UC Davis
-UC Santa Barbara|ucsb
-UC Irvine|uci
-San Diego State|sdsu
-Fresno State
-Boise State
-Oregon State
-Washington State|wsu
-Iowa State
-Kansas State|k-state
-Oklahoma State
-Cincinnati
-Temple
-Drexel
-Fordham
-St. John's|st johns
-Seton Hall
-Providence
-Dayton
-Memphis
-UCF|central florida
-USF|south florida
-UNLV
-Nevada
-Hawaii|university of hawaii
-Alaska
-Montana
-Wyoming
-New Mexico
-Vermont|uvm
-Maine
-New Hampshire|unh
-UMass|massachusetts
-Delaware
-Northeastern
-George Washington|gw
+Michigan|university of michigan
+NYU|new york university
+UCLA
+USC|university of southern california
+Johns Hopkins
+Liberty
+Vassar
+Texas A&M|texas a and m|a&m
+Georgetown
+William & Mary|william and mary
+Texas|university of texas|ut austin|ut
+BYU|brigham young
+Rutgers
+Purdue
+Vanderbilt
+Caltech|california institute of technology
+Penn State|penn state university
+Chicago|university of chicago
 American|american university
-Grambling
-Florida A&M|famu
-Tuskegee
-Hampton
-Norfolk State
-North Carolina A&T|nc a&t
-Appalachian State|app state
-East Carolina|ecu
-Coastal Carolina
-Marshall
-Toledo
-Akron
-Kent State
-Bowling Green
-Ball State
-Northern Illinois
-Western Michigan
-Central Michigan
-Eastern Michigan
-Colorado State
-Utah State
-San Jose State
+Tufts
+Illinois|university of illinois
+Howard
+Boston University|bu
+Wesleyan
+George Washington|gw
+Washington|university of washington|uw
+Berklee
+Villanova
+Virginia|uva|university of virginia
+Ohio State|ohio state university|osu
+Syracuse
+Florida|university of florida|uf
+Miami|university of miami
+Temple
+North Carolina|unc|university of north carolina|unc chapel hill
+Rice
+Arizona State|asu
+Wisconsin|university of wisconsin
+Fordham
+Wake Forest
+Auburn
+Virginia Tech|vt
+Emory
+LSU|louisiana state
+SMU|southern methodist
+Amherst
+Navy|naval academy|us naval academy
+Tulane
+Williams
+Maryland|university of maryland
 Pepperdine
-Loyola Chicago|loyola
+Ole Miss|university of mississippi
+Georgia Tech
+Northeastern
+Brandeis
+Indiana|indiana university|iu
+Minnesota|university of minnesota
+Alabama|university of alabama
+Georgia|university of georgia|uga
+Florida State|fsu
+Boston College|bc
+Clemson
+Baylor
+Arizona|university of arizona
+James Madison|jmu
+Michigan State|msu
+Tuskegee
 DePaul
-Saint Louis|slu
+George Mason
+Missouri|mizzou
+Spelman
+Swarthmore
+TCU|texas christian
+Pittsburgh|pitt
+Colorado|university of colorado|cu boulder
+South Carolina|university of south carolina
+UC San Diego|ucsd
+Xavier
+Tennessee|university of tennessee
+Morehouse
+Drexel
+Air Force|air force academy
+NC State|north carolina state
+Texas Tech
+Iowa|university of iowa
+Gonzaga
+Oregon State
+UCF|central florida
+UC Davis
+St. John's|st johns
+Kent State
+Utah|university of utah
+Marquette
+UConn|connecticut|university of connecticut
+Oregon|university of oregon
+Old Dominion|odu
+USF|south florida
+UC Santa Barbara|ucsb
+Oklahoma|university of oklahoma
+UC Irvine|uci
+Houston|university of houston
+Washington State|wsu
 Santa Clara
+Kansas|university of kansas|ku
+Ball State
+Iowa State
+Marshall
+Kentucky|university of kentucky|uk
+San Jose State
+San Diego State|sdsu
+Delaware
+Appalachian State|app state
+Cincinnati
+West Virginia|wvu
+Florida A&M|famu
+Mississippi State
+Nebraska
+Hampton
+Loyola Chicago|loyola
+Vermont|uvm
+Oklahoma State
+Arkansas
+Colorado State
+New Mexico
+Bowling Green
+East Carolina|ecu
+Seton Hall
+North Carolina A&T|nc a&t
+VCU|virginia commonwealth
+Creighton
+Maine
+Montana
+Louisville
+Utah State
+Wyoming
+UNLV
+Kansas State|k-state
+Saint Louis|slu
+Akron
+Coastal Carolina
+Richmond|university of richmond
+Northern Illinois
+Providence
+Western Michigan
+Boise State
+New Hampshire|unh
+Nevada
+Eastern Michigan
+Butler
+Alaska
+UMass|massachusetts
+Fresno State
+Hawaii|university of hawaii
+Memphis
+Central Michigan
+Dayton
+Grambling
+Toledo
+Norfolk State
 """, """
 Oxford
 Cambridge

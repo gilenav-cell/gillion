@@ -1355,3 +1355,8 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Done day 11 (6 Jan): d_anames(name) d_actors(--hints actor,actress) d_70ssongs d_newdramas. d_kitchen skipped (things).
 - Titles containing a double quote are CSV-quoted in enwiki_med.tsv and not matched; use --fix 'Answer=#VIEWS|Title' to enter the number read by grep.
 - NEXT: day 12 (d_60ssongs, d_familyfilms, d_eurocities [try hints city], d_coaches [people; hints coach,manager,football,basketball,baseball], d_jobs skip), then day 13+.
+
+## Build 257 shipped (29 Dec ~12:05pm ET)
+- Done day 12 (7 Jan): d_60ssongs d_familyfilms d_eurocities(--hints city; disambiguation fixes) d_coaches(--hints coach,manager,american football,basketball,baseball,football,ice hockey,soccer). d_jobs skipped (things/word list).
+- For old-decade song lists the bare-title page is usually the original; switch AMBIG entries whose exact title == answer.
+- NEXT: day 13 (d_cnames name, d_namesongs, d_twotoms films, d_colleges [wiki hints university,college]; d_bodyparts skip), day 14 (d_scifi, d_womensingers, d_fish, d_hockey; d_costumes skip), 15...
