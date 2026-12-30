@@ -259,210 +259,591 @@ San Jose
 Oakland
 Beverly Hills
 Santa Monica
-Palm Springs
+Malibu
 Long Beach
 Anaheim
-Pasadena
-Malibu
+Palm Springs
 Fresno
-Palo Alto
+Pasadena
 Compton
-Bakersfield
 Santa Barbara
+Bakersfield
 Burbank
-Irvine
 Berkeley
+Palo Alto
+Irvine
 Monterey
 Riverside
-Lake Tahoe|south lake tahoe|tahoe
-Carmel|carmel by the sea
-San Bernardino
-Stockton
 Santa Cruz
+Stockton
+San Bernardino
+Carmel|carmel by the sea
 Inglewood
-Santa Clara
-Big Sur
-Cupertino
 Newport Beach
+Santa Clara
 Venice|venice beach
-Glendale
+Lake Tahoe|south lake tahoe|tahoe
+Cupertino
 Mountain View
-Calabasas
 Huntington Beach
+Glendale
+Calabasas
 Modesto
-Ojai
 La Jolla
-San Luis Obispo|slo
-Temecula
+Big Sur
 Santa Ana
-Eureka
+Carlsbad
+Laguna Beach|laguna
+Napa
+Oceanside
+Temecula
 Torrance
+San Luis Obispo|slo
+Eureka
+Ontario
+Ojai
+Santa Rosa
+Redding
 Thousand Oaks
 Culver City
-Carlsbad
-Santa Rosa
-Oceanside
-Ontario
-Redding
-Laguna Beach|laguna
-Santa Clarita|valencia
-Salinas
-West Hollywood|weho
-Oxnard
-Chula Vista
-Solvang
 Pomona
-Napa
-Visalia
-Fremont
+Chula Vista
+Oxnard
+Santa Clarita|valencia
+Solvang
+West Hollywood|weho
 Ventura
-Menlo Park
 Simi Valley
-Vallejo
-Sausalito
+Salinas
+Sonoma
+Big Bear|big bear lake
 Lancaster
-Chico
-Sunnyvale
-San Mateo
+Fremont
+Vallejo
+Manhattan Beach
+Sausalito
 Palm Desert
 Barstow
+Chico
+Palmdale
+Redondo Beach
+Escondido
+Visalia
+Menlo Park
+Mammoth Lakes|mammoth
+Victorville
+Pismo Beach|pismo
+San Mateo
+Sunnyvale
+Davis
+Walnut Creek
+Hayward
 Fontana
 Rancho Cucamonga
-Walnut Creek
-Big Bear|big bear lake
-Manhattan Beach
-Palmdale
-Davis
-Hayward
-Victorville
-Redondo Beach
-Sonoma
-Murrieta
-Redwood City
-Mammoth Lakes|mammoth
-Concord
 San Rafael
+Redwood City
+Concord
 Richmond
-Pismo Beach|pismo
-Escondido
-Downey
 Daly City
-Petaluma
-Corona
-Crescent City
-El Segundo
-Fullerton
-Costa Mesa
-Whittier
-Sherman Oaks
-Livermore
-Pleasanton
-Encino
-Roseville
-Garden Grove
-Van Nuys
+Murrieta
 Hermosa Beach
+Corona
+Fullerton
+Pleasanton
+Costa Mesa
+Livermore
+Coachella|indio
+Roseville
+Downey
+Petaluma
+Garden Grove
+El Segundo
+Whittier
+Half Moon Bay
+Crescent City
+Gilroy
+Merced
+Mission Viejo
 Coronado
 Encinitas
-Mission Viejo
-Agoura Hills
-Merced
-Coachella|indio
 San Clemente
-Avalon|catalina
-Half Moon Bay
 Dana Point
-Alameda
 San Juan Capistrano
-Gilroy
-Los Gatos
-Twentynine Palms|29 palms
 Orange
-Paso Robles
-El Centro
-Mendocino
-Bishop
 Folsom
-Santa Maria
-Truckee
-Morro Bay
-Tracy
+Slab City
+Mendocino
 Moreno Valley
+Avalon|catalina
+Paso Robles
+Montecito
+Sherman Oaks
+Encino
+Atherton
 El Cajon
-Yorba Linda
-Arcata
+Twentynine Palms|29 palms
+Bishop
+Santa Maria
+Van Nuys
+Truckee
+Alameda
+Silver Lake
+Rancho Mirage
 Del Mar
+El Centro
+Los Gatos
+Zzyzx
+Arcata
+Agoura Hills
+Topanga
 Tiburon
+Hawthorne
+Tracy
+Marina del Rey
 Grass Valley
-Poway
-Vacaville
-Needles
-Camarillo
-Antioch
 Lompoc
-Fairfield
-Santa Ynez
-Yuba City
-Redlands
-Weed
-Elk Grove
-Joshua Tree
+Hidden Hills
+Morro Bay
+California City
+San Bruno
+Needles
+Altadena
+Ukiah
+Vacaville
+Furnace Creek
 Healdsburg
-Nevada City
+Arcadia
+Yorba Linda
+La Cañada Flintridge|la canada flintridge|la canada
+Antioch
+Weed
+Mill Valley
+Carson
+Joshua Tree
 Pacifica
+Westlake Village
+Fairfield
+Claremont
+Nevada City
+Yuba City
+Elk Grove
+Fort Bragg
 Placerville
-Clovis
-Chino
+Camarillo
+Santa Ynez
+San Marino
+El Cerrito
 Auburn
+Poway
+Dublin
+Pebble Beach
+La Quinta
+Westminster
+Loma Linda
+Woodside
+Los Altos Hills
 Emeryville
-Lake Elsinore
+Indian Wells
 Mount Shasta|shasta
-Lodi
+Alhambra
+Danville
+Lynwood
+Rancho Santa Fe
+Redlands
+Sebastopol
+Calexico
+Palos Verdes Estates|palos verdes
+Lone Pine
+Yreka
+Bombay Beach
+Milpitas
+Saratoga
+Piedmont
+Novato
+Chino
+Fountain Valley
+Lake Elsinore
+Rancho Palos Verdes
+Martinez
+Bodega Bay
+West Covina
+Gardena
+Moraga
+San Leandro
+Isla Vista
+Lake Arrowhead
+Clovis
+Monrovia
+Coto de Caza
+Foster City
+Seal Beach
+Carpinteria
 Hemet
 St. Helena|saint helena
-Saratoga
-Bodega Bay
+Cerritos
+Koreatown
+Carmichael
+Cypress
 Calistoga
-Yountville
-Hanford
-San Leandro
-Capitola
-Carpinteria
-Lake Forest
-Ridgecrest
-Tustin
-Paradise
+Bellflower
 Watsonville
+Colma
 Hollister
-Tehachapi
-Apple Valley
-Chino Hills
+Lodi
+Lake Forest
+Los Altos
+South Gate
+Tustin
+Rocklin
+Brentwood
+Diamond Bar
+Hanford
+Baldwin Park
+San Dimas
+Fallbrook
+Capitola
+Goleta
+Yountville
+Ridgecrest
+Blythe
+Lakewood
+San Ramon
+Hillsborough
+Burlingame
+Montebello
+Duarte
 Cambria
-San Marcos
-Brea
+Benicia
+Covina
+Tehachapi
+Chowchilla
+Paradise
+La Mirada
+Apple Valley
+San Gabriel
 Pacific Grove
-Perris
+Castro Valley
+Chino Hills
+San Marcos
+Menifee
+Moorpark
+Glendora
+Brea
+Azusa
+Ferndale
 La Mesa
-Morgan Hill
-Vista
+San Fernando
+Olympic Valley|squaw valley
+Trona
+El Monte
+Weaverville
 Aliso Viejo
+Perris
+East Palo Alto
+Pittsburg
+Vista
+Orinda
+Morgan Hill
+Norwalk
+Atascadero
+Julian
+El Dorado Hills
+Cathedral City
+San Carlos
+San Simeon
+Buena Park
+Monterey Park
+Union City
+Rialto
 Upland
+Newark
+Alturas
+Los Alamitos
+Rancho Santa Margarita
 Laguna Niguel
+Cardiff
+Lafayette
+South San Francisco
+Soledad
+Marysville
+Amboy
+Rancho Cordova
+Arroyo Grande
+Bolinas
+Los Banos
+Sierra Madre
+Yucaipa
+Fair Oaks
+Port Hueneme
+Lemoore
 Turlock
-Susanville
+June Lake
+Salton City
+Norco
+La Crescenta
+Yucca Valley
+Ladera Ranch
+Three Rivers
+Beaumont
+Lincoln
+Angels Camp
+Bridgeport
+Willits
 Hesperia
-National City
+Solana Beach
+Borrego Springs
+Susanville
+Santa Paula
+Baker
+Rohnert Park
+Colton
+Balboa Island
+Albany
+Walnut
+Coalinga
+San Anselmo
+Citrus Heights
+Campbell
+Placentia
+Rosemead
+Pacific Palisades
+Tarzana
+Aptos
+San Andreas
+La Habra
+Ione
+La Verne
+Los Olivos
+Guerneville
+La Puente
+Portola Valley
+Desert Hot Springs
 Woodland
-Imperial Beach
+Seaside
+Oakhurst
+Dunsmuir
 Porterville
-Sonora
+South Pasadena
+Cayucos
 Manteca
-Red Bluff
+Eastvale
+King City
+Trinidad
+Jurupa Valley
+Windsor
 Oroville
+Larkspur
 Madera
+Sonora
+Taft
+Red Bluff
+Banning
+San Jacinto
+Adelanto
+Ramona
+Scotts Valley
+Granite Bay
+Maywood
+Acton
+Brisbane
+Oakley
+Crestline
+National City
+Paramount
+Mojave
+Belmont
+Pleasant Hill
 Tulare
-Delano
+Oildale
+Santa Fe Springs
+Quincy
+Dixon
+Signal Hill
+Pico Rivera
+Newhall
+Alpine
+Loomis
+Suisun City
+Corcoran
+Nipomo
+Stinson Beach
+Brawley
+Canyon Lake
+Tahoe City
+Kingsburg
+Oakdale
+Corte Madera
+Carmel Valley
+Laguna Hills
+Coarsegold
+Santee
+Woodland Hills
+Fairfax
+Temple City
+Lawndale
+Los Osos
 Mariposa
+Bell Gardens
+Bell
+Selma
+Jackson
+Castaic
+Millbrae
+Fillmore
+Patterson
+San Pablo
+Wasco
+Independence
+Montclair
+Boron
+Studio City
+Imperial Beach
+Downieville
+Lomita
+Delano
+Pinole
+Discovery Bay
+Avila Beach
+Murphys
+Wrightwood
+Hawaiian Gardens
+Glen Ellen
+Highland
+Jamestown
+Wildomar
+Gualala
+Point Arena
+Thermal
+Rio Vista
+Hercules
+Fortuna
+Lemon Grove
+Atwater
+Columbia
+Moss Landing
+Pescadero
+Imperial
+Frazier Park
+Twain Harte
+Ceres
+Inverness
+Valley Center
+Ben Lomond
+Rosamond
+Colfax
+Stanton
+Cotati
+Laguna Woods
+Lee Vining
+Portola
+Templeton
+Corning
+Marina
+Avenal
+Mecca
+Cloverdale
+Sanger
+Villa Park
+Bonita
+Boulder Creek
+Crockett
+Dinuba
+Buellton
+Reedley
+Exeter
+Occidental
+McKinleyville
+Garberville
+Orland
+Los Alamos
+Big Pine
+Pacific Beach
+Boonville
+Arvin
+Arnold
+Colusa
+Cameron Park
+Groveland
+Running Springs
+Shafter
+Lebec
+Willows
+Trabuco Canyon
+American Canyon
+Klamath
+San Pedro
+Point Reyes Station
+Westwood
+Anderson
+Chester
+Gorman
+La Palma
+Lake Isabella
+Felton
+Soquel
+Kernville
+Castroville
+Anza
+Pollock Pines
+Sutter Creek
+Clayton
+Grover Beach
+Burney
+Somis
+Guadalupe
+Riverbank
+Livingston
+Summerland
+Ludlow
+Lindsay
+Sunset Beach
+Orangevale
+Greenfield
+Hopland
+McCloud
+Kings Beach
+Mission Beach
+Holtville
+North Hollywood
+Leucadia
+Northridge
+Davenport
+Williams
+Chatsworth
+Death Valley Junction
+Geyserville
+Sierra City
+Gridley
+Newman
+Oceano
+Reseda
+Gonzales
+Lamont
+Idyllwild
+Canoga Park
+Tomales
+Fish Camp
+Echo Park
+Los Feliz
+Sylmar
+Kenwood
+Anaheim Hills
+Wilmington
+Granada Hills
+Century City
+Sun Valley
+Bel Air
+Pacoima
+Corona del Mar
+San Ysidro
+Watts
+Playa del Rey
+Montrose
+Point Loma
+Spring Valley
+Otay Mesa
+Live Oak
+Ocean Beach
 """, ['Name a city or town in California'], MIX)
 simple('veep', """
 Joe Biden|biden
