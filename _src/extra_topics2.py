@@ -1846,6 +1846,7 @@ Roblox
 Tetris
 Pac-Man|pacman
 Call of Duty|cod
+God of War
 Fallout
 Resident Evil
 FIFA|ea fc|soccer
@@ -1853,7 +1854,7 @@ Halo
 World of Warcraft|warcraft|wow
 The Elder Scrolls|elder scrolls|skyrim
 League of Legends|league
-God of War
+Tomb Raider
 Assassin's Creed|assassins creed
 Madden|football|madden nfl
 Red Dead Redemption|red dead
@@ -1863,10 +1864,9 @@ Street Fighter
 Final Fantasy
 Mortal Kombat
 The Witcher|witcher
+Elden Ring
 Uncharted
 The Last of Us|last of us
-Elden Ring
-Tomb Raider
 Donkey Kong
 Counter-Strike|counter strike|cs go
 Gran Turismo
@@ -1913,8 +1913,8 @@ Ms. Pac-Man|ms pac man
 Luigi's Mansion|luigis mansion
 Rainbow Six|rainbow six siege
 Five Nights at Freddy's|fnaf|five nights at freddys
-Doom
 Mass Effect
+Doom
 Metroid
 Cuphead
 Flappy Bird
@@ -1943,8 +1943,8 @@ Banjo-Kazooie|banjo kazooie
 StarCraft
 Splinter Cell
 No Man's Sky|no mans sky
-Death Stranding
 Gears of War
+Death Stranding
 Bloodborne
 Plants vs. Zombies|plants vs zombies|pvz
 Undertale
@@ -1971,37 +1971,37 @@ Grand Theft Auto: Vice City|grand theft auto vice city|gta vice city|vice city
 Clair Obscur: Expedition 33|clair obscur expedition 33|expedition 33|clair obscur
 Resident Evil Requiem
 Grand Theft Auto III|gta iii|gta 3
-Tekken 3
 Max Payne
+Tekken 3
 Disco Elysium
-Ocarina of Time|zelda ocarina of time
 Sly Cooper
+Ocarina of Time|zelda ocarina of time
+Clash of Clans
 Call of Duty 4: Modern Warfare|call of duty 4 modern warfare|call of duty 4
 Pokemon Red and Blue|pokemon red|pokemon blue|red and blue
-Clash of Clans
 Pokémon Yellow|pokemon yellow
 Free Fire|garena free fire
 Ghost of Yotei
 Final Fantasy VII Remake
 Kingdom Come: Deliverance II|kingdom come deliverance ii|kingdom come deliverance 2
 Persona 5 Royal
+Dragon Quest
 Yakuza|like a dragon
 Doki Doki Literature Club!|doki doki literature club
-Dragon Quest
 The Last of Us Part II|last of us part ii|last of us 2
 Final Fantasy VII Rebirth
 Assassin's Creed Shadows|assassins creed shadows
-Detroit: Become Human|detroit become human
 EA Sports NHL|nhl|hockey|nhl 94
 Splatoon
+Detroit: Become Human|detroit become human
 Breath of the Wild|zelda breath of the wild|botw
+Ghost Recon
 Deltarune
 Assassin's Creed IV: Black Flag|assassins creed iv black flag|black flag
-Ghost Recon
-Mafia: The Old Country|mafia the old country
 Hades
-Outer Wilds
+Mafia: The Old Country|mafia the old country
 Punch-Out!!|punch out|mike tysons punch out
+Outer Wilds
 Life Is Strange
 Resident Evil Village
 Control
@@ -2031,28 +2031,28 @@ Euro Truck Simulator 2|euro truck simulator
 Need for Speed: Most Wanted|need for speed most wanted|most wanted
 Sleeping Dogs
 Resident Evil – Code: Veronica|resident evil code veronica|code veronica
-Stellar Blade
 Contra
+Stellar Blade
 Call of Duty: Modern Warfare 3|call of duty modern warfare 3|modern warfare 3|mw3
 Pokemon Scarlet and Violet|scarlet and violet
 Half-Life 2|half life 2
 Super Mario Galaxy|mario galaxy
-Split Fiction
 Celeste
+Split Fiction
 Battlefield 6
 Mortal Kombat 1
 NCAA Football|college football 25|ea college football
 Final Fantasy X|final fantasy 10
-Fable
 RollerCoaster Tycoon|roller coaster tycoon
+Fable
 Total War
-Genshin Impact
 Red Dead Revolver
+Genshin Impact
 Nintendogs
 Fallout: New Vegas|fallout new vegas|new vegas
 Halo: Combat Evolved|halo combat evolved
-Zenless Zone Zero
 Dig Dug
+Zenless Zone Zero
 Call of Duty: Black Ops II|call of duty black ops ii|black ops 2
 Resident Evil 4
 Assassin's Creed Odyssey|assassins creed odyssey
@@ -2065,8 +2065,8 @@ Team Fortress 2
 The Wind Waker|wind waker
 Assassin's Creed Valhalla|assassins creed valhalla
 A Link to the Past|link to the past
-Black Myth: Wukong|wukong
 Days Gone
+Black Myth: Wukong|wukong
 Metal Gear Solid V: The Phantom Pain|metal gear solid v the phantom pain|metal gear solid v|phantom pain
 Metal Gear Solid 2: Sons of Liberty|metal gear solid 2 sons of liberty|metal gear solid 2
 The Elder Scrolls IV: Oblivion|elder scrolls iv oblivion|oblivion
@@ -2080,8 +2080,8 @@ Metaphor: ReFantazio|metaphor refantazio|metaphor
 Majora's Mask|majoras mask
 Final Fantasy XV|final fantasy 15
 Resident Evil 6
-Heavy Rain
 Tekken
+Heavy Rain
 The Stanley Parable|stanley parable
 Frogger
 Stray
@@ -2101,8 +2101,8 @@ Persona 4 Golden
 Subnautica
 Persona 4
 Warhammer 40,000: Space Marine 2|warhammer 40 000 space marine 2|space marine 2
-Age of Empires
 Super Mario Bros. 2|super mario bros 2|mario 2
+Age of Empires
 Mobile Legends: Bang Bang|mobile legends
 Horizon Forbidden West
 MLB The Show|the show|baseball
@@ -2151,8 +2151,8 @@ Pokémon Gold and Silver|pokemon gold and silver|pokemon gold|pokemon silver
 Pokémon Black and White|pokemon black and white|pokemon black|pokemon white
 Pro Evolution Soccer|pes|efootball
 Tekken 8
-Geometry Dash
 Starfield
+Geometry Dash
 Mafia II|mafia 2
 Pokemon Legends: Arceus|pokemon legends arceus|legends arceus
 Metroid Prime 4|metroid prime 4 beyond
@@ -2164,10 +2164,10 @@ Pokémon X and Y|pokemon x and y|pokemon x|pokemon y
 Beyond: Two Souls|beyond two souls
 Final Fantasy IX|final fantasy 9
 Kingdom Hearts III|kingdom hearts 3
-MapleStory
 Diablo IV|diablo 4
-Watch Dogs
+MapleStory
 Deus Ex
+Watch Dogs
 Galaga
 Saints Row
 Friday Night Funkin'|friday night funkin
@@ -2175,14 +2175,14 @@ Prey
 Final Fantasy VIII|final fantasy 8
 Pokemon Sword and Shield|sword and shield
 Injustice
-Spore
 Little Nightmares
+Spore
 Shadow of the Tomb Raider
 Warframe
 God of War II|god of war 2
 Rise of the Tomb Raider
-Balatro
 The Simpsons: Hit & Run|simpsons hit and run
+Balatro
 Mario Kart 8|mario kart 8 deluxe
 Unreal Tournament
 Warcraft III
@@ -2208,10 +2208,10 @@ Final Fantasy Tactics
 Halo 3
 Return of the Obra Dinn
 Parasite Eve
-Neopets
 Dead Space
-Ultrakill
+Neopets
 Mario Party
+Ultrakill
 Mortal Kombat 11
 Spider-Man: Miles Morales|spider man miles morales|miles morales
 A Way Out
@@ -2341,8 +2341,8 @@ Star Wars: The Force Unleashed|star wars the force unleashed|force unleashed
 Deathloop
 Xenoblade Chronicles 3
 Tom Clancy's The Division 2|tom clancys the division 2|division 2
-Civilization VI
 Lemmings
+Civilization VI
 The Witness|witness
 .hack|hack
 FIFA 23
@@ -2367,8 +2367,8 @@ Untitled Goose Game
 A Plague Tale: Requiem|a plague tale requiem
 Mortal Kombat X
 ARK
-Braid
 Star Wars Battlefront|battlefront
+Braid
 The Getaway|getaway
 Returnal
 Phasmophobia
@@ -2452,8 +2452,8 @@ Grounded
 Fire Emblem Engage
 Chrono Cross
 Sons of the Forest
-Inscryption
 Rust
+Inscryption
 Suikoden
 Rayman Origins
 Battlefield 3
@@ -2502,8 +2502,8 @@ Sniper Elite
 Ninja Gaiden 4
 Black Desert Online|black desert
 Dead Rising
-Centipede
 Breakout
+Centipede
 Battlefield 2042
 Lost Odyssey
 Saints Row: The Third|saints row the third
@@ -2571,8 +2571,8 @@ Breath of Fire
 Skies of Arcadia
 Thief
 Pizza Tower
-Overcooked
 From Russia with Love
+Overcooked
 Siren
 Gauntlet
 Psychonauts 2
@@ -2613,8 +2613,8 @@ The Talos Principle|talos principle
 Tunic
 Link's Awakening|links awakening
 Tenchu
-Theme Park
 Words with Friends
+Theme Park
 Quake
 Goat Simulator
 Soulcalibur|soul calibur
@@ -2649,8 +2649,8 @@ Shadow of the Colossus
 XCOM 2|xcom
 Kirby's Return to Dream Land|kirbys return to dream land
 This War of Mine
-Jak II|jak 2
 Excitebike
+Jak II|jak 2
 Croc: Legend of the Gobbos|croc legend of the gobbos|croc
 Oddworld|oddworld abes oddysee
 Tony Hawk's Pro Skater 3|tony hawks pro skater 3
@@ -2756,8 +2756,8 @@ Anno 1800|anno
 Donkey Kong Country
 Halo Wars
 SnowRunner
-Star Wars: Squadrons|star wars squadrons
 Titanfall
+Star Wars: Squadrons|star wars squadrons
 Double Dash|mario kart double dash
 Ecco the Dolphin
 Metroid: Zero Mission|metroid zero mission|zero mission
@@ -2795,8 +2795,8 @@ Killzone
 The Lord of the Rings: The Two Towers|lord of the rings the two towers|two towers
 Pokemon Unite
 Transport Tycoon
-Kentucky Route Zero
 Poptropica
+Kentucky Route Zero
 Dear Esther
 VRChat
 Call of Juarez
@@ -2815,8 +2815,8 @@ Mega Man Legends
 Bust-a-Move|bust a move
 Blinx
 Bulletstorm
-Hearts of Iron
 Persona
+Hearts of Iron
 A Hat in Time
 Galaxian
 Darksiders II
@@ -2845,8 +2845,8 @@ Microsoft Flight Simulator|flight simulator
 Jedi Knight|star wars jedi knight: jedi academy|jedi academy|jedi outcast
 Rainbow Six Vegas
 Unravel Two
-F1|f1 25|f1 24
 Brain Age
+F1|f1 25|f1 24
 Primal Rage
 System Shock
 Back 4 Blood
@@ -2856,9 +2856,9 @@ Mario Kart Tour
 Test Drive Unlimited
 Daxter
 SOCOM
-Flow
-Zuma
 F-Zero|f zero
+Zuma
+Flow
 Pokkén Tournament|pokken tournament|pokken
 Tell Me Why
 Mario vs. Donkey Kong|mario vs donkey kong
@@ -3004,8 +3004,8 @@ The Incredibles|incredibles
 Destroy All Humans!|destroy all humans
 Disney Infinity
 Kirby Air Ride|kirby air riders
-Happy Wheels
 Rock Band 2
+Happy Wheels
 Kingdom Come: Deliverance|kingdom come deliverance
 Cruis'n USA|cruisn usa|cruisn
 Beat Saber
@@ -3138,8 +3138,8 @@ DJ Hero
 Riders Republic
 Sackboy|sackboy a big adventure
 Hey You, Pikachu!|hey you pikachu
-Math Blaster
 NBA 2K11
+Math Blaster
 Prison Architect
 Project Gotham Racing 2
 Diner Dash

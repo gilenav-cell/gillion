@@ -20232,8 +20232,8 @@ Karl
 _rare_turn("Name a song with a woman's first name in the title", 'Music', 'd_namesongs', """
 Billie Jean
 Sweet Caroline
-Hey There Delilah
 Layla
+Hey There Delilah
 Jolene
 Come On Eileen
 Proud Mary
@@ -20273,8 +20273,8 @@ Mary Jane's Last Dance|mary janes last dance
 Martha My Dear
 Georgia on My Mind
 Good Golly, Miss Molly|good golly miss molly
-Mary, Mary, Quite Contrary|mary mary quite contrary
 Donna
+Mary, Mary, Quite Contrary|mary mary quite contrary
 Cecilia
 Suzanne
 Sherry|oh sherrie
@@ -20282,8 +20282,8 @@ Sweet Jane
 Amanda
 Jenny from the Block
 Annie's Song|annies song
-My Sharona
 Maybellene
+My Sharona
 Ruby Tuesday
 Diana
 Carrie|carrie anne
@@ -20292,14 +20292,14 @@ Iris
 Amie
 Clementine|oh my darling clementine
 Bette Davis Eyes
-Chiquitita
 Oh! Carol|oh carol
 Wake Up Little Susie
+Chiquitita
 Maria
 Hailie's Song|hailies song
 Wendy
-Mustang Sally
 Sweet Melissa|melissa
+Mustang Sally
 Oh! Susanna|oh susanna
 Oh Sheila
 Along Comes Mary
@@ -20316,8 +20316,8 @@ Alison
 Goodnight, Irene|goodnight irene
 Polly
 Janie's Got a Gun|janies got a gun
-Black Betty
 Mary, Did You Know?|mary did you know
+Black Betty
 Ruby
 Mame
 Angie Baby
@@ -20329,12 +20329,12 @@ Daisy Bell|daisy daisy
 Hello, Dolly!|hello dolly
 Caroline, No|caroline no
 Lay Down Sally
-Molly Malone
 Kim
 Windy
+Molly Malone
 Judy Is a Punk
-Peg
 Hazel
+Peg
 Sweet Virginia
 My Bonnie Lies over the Ocean|my bonnie
 Candy's Room
@@ -20347,7 +20347,6 @@ Betty
 Susie Q
 Evangeline
 Brenda's Got a Baby|brendas got a baby
-Ride Sally Ride
 See Emily Play
 Veronica
 Jane Says
@@ -20960,8 +20959,8 @@ Minnesota|university of minnesota
 Syracuse
 Ole Miss|university of mississippi
 Michigan State|msu
-Villanova
 Tennessee|university of tennessee
+Villanova
 Liberty
 Army|west point
 SMU|southern methodist
@@ -20970,15 +20969,15 @@ Carnegie Mellon
 Howard
 Arizona|university of arizona
 Maryland|university of maryland
-Wake Forest
 Missouri|mizzou
+Wake Forest
 Baylor
 Juilliard
 Iowa|university of iowa
-Vassar
 South Carolina|university of south carolina
-Oklahoma|university of oklahoma
+Vassar
 Colorado|university of colorado|cu boulder
+Oklahoma|university of oklahoma
 Tufts
 Oregon|university of oregon
 Emory
@@ -20988,15 +20987,14 @@ Georgia Tech
 Wesleyan
 Pittsburgh|pitt
 Berklee
-Navy|naval academy|us naval academy
 Texas Tech
+Navy|naval academy|us naval academy
 Kansas|university of kansas|ku
 Utah|university of utah
 Amherst
 Xavier
 Williams
 Kentucky|university of kentucky|uk
-James Madison|jmu
 Spelman
 Brandeis
 Gonzaga
@@ -21005,19 +21003,20 @@ George Mason
 Temple
 UConn|connecticut|university of connecticut
 Nebraska
-Houston|university of houston
 Morehouse
+Houston|university of houston
 Marquette
 Fordham
 Mississippi State
 Arkansas
 Swarthmore
 Air Force|air force academy
+James Madison|jmu
 American|american university
 West Virginia|wvu
 George Washington|gw
-Louisville
 UC San Diego|ucsd
+Louisville
 Old Dominion|odu
 Bowdoin
 UC Davis
@@ -21060,9 +21059,9 @@ Washington and Lee|washington & lee
 Wayne State
 Sewanee|university of the south
 Denison
-Oklahoma State
 DePaul
 Elon
+Oklahoma State
 Skidmore
 Colgate
 Butler
@@ -23658,9 +23657,10 @@ Bicycle
 _rare_turn('Name a movie musical (a film where the characters sing)', POP, 'd_musicals', """
 The Wizard of Oz|wizard of oz
 The Sound of Music|sound of music
-Grease
 La La Land
+The Lion King|lion king
 Mamma Mia!|mamma mia
+Grease
 Wicked
 Frozen
 The Greatest Showman|greatest showman
@@ -23669,28 +23669,27 @@ Les Miserables|les misérables|les mis
 Beauty and the Beast
 Moana
 Moulin Rouge!|moulin rouge
-The Lion King|lion king
 The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Aladdin
 Encanto
-West Side Story
+Aladdin
 The Little Mermaid|little mermaid
 Hairspray
 Coco
 High School Musical
 Singin' in the Rain|singin in the rain|singing in the rain
 Little Shop of Horrors
+West Side Story
 Chicago
 Annie
 A Star Is Born|star is born
 Mulan
-Hercules
 The Phantom of the Opera|phantom of the opera
+Hercules
 Mamma Mia! Here We Go Again|mamma mia 2|here we go again
 The Hunchback of Notre Dame|hunchback of notre dame
 Willy Wonka & the Chocolate Factory|willy wonka
-The Nightmare Before Christmas|nightmare before christmas
 Frozen II|frozen 2
+The Nightmare Before Christmas|nightmare before christmas
 Into the Woods
 Snow White and the Seven Dwarfs|snow white
 Cats
@@ -23703,17 +23702,18 @@ Cabaret
 The Jungle Book|jungle book
 Chitty Chitty Bang Bang
 Dreamgirls
-The Blues Brothers|blues brothers
 Sweeney Todd
+The Blues Brothers|blues brothers
 Anastasia
 Cinderella
-The Prince of Egypt|prince of egypt
 Oliver!|oliver
+The Prince of Egypt|prince of egypt
 Enchanted
 Sleeping Beauty
 Rent
 Fiddler on the Roof
 Wicked: For Good|wicked for good
+Mean Girls
 Joker: Folie a Deux|joker folie a deux|joker 2
 Trolls
 Hamilton
@@ -23729,23 +23729,22 @@ Newsies
 Rocketman
 Hello, Dolly!|hello dolly
 Leo
-A Complete Unknown
-Tick, Tick... Boom!|tick tick boom
 The Wiz|wiz
+A Complete Unknown
 Xanadu
 Bedknobs and Broomsticks
+Tick, Tick... Boom!|tick tick boom
 Purple Rain
 Bye Bye Birdie
-Aladdin (2019)
 The King and I|king and i
-Mean Girls
+Aladdin (2019)
 Mufasa: The Lion King|mufasa
-Labyrinth
-Moana 2
 Yellow Submarine
 Tommy
-The Princess and the Frog|princess and the frog
+Labyrinth
+Moana 2
 Seven Brides for Seven Brothers
+The Princess and the Frog|princess and the frog
 The Lion King (2019)
 The Music Man|music man
 The Muppet Movie|muppet movie|the muppets
@@ -23787,8 +23786,8 @@ An American in Paris|american in paris
 Dancer in the Dark
 Jesus Christ Superstar
 The Producers
-Ella Enchanted
 In the Heights
+Ella Enchanted
 Oliver & Company|oliver and company
 Mean Girls (2024)
 Nine
@@ -24533,8 +24532,8 @@ Ohio
 Vienna
 Barcelona
 Atlanta
-London Calling
 Georgia
+London Calling
 New York City
 Kansas City
 Carolina in My Mind
@@ -24553,8 +24552,8 @@ Miami
 Dani California
 Gary, Indiana|gary indiana
 Indiana
-By the Time I Get to Phoenix
 Budapest
+By the Time I Get to Phoenix
 Omaha
 Fairytale of New York
 California
@@ -24563,10 +24562,10 @@ Colorado
 I Left My Heart in San Francisco
 Chattanooga Choo Choo
 Jackson
-Beverly Hills
 All My Ex's Live in Texas|all my exs live in texas
-Atlantic City
+Beverly Hills
 Hollywood
+Atlantic City
 Galveston
 I Love L.A.|i love la
 Do You Know the Way to San Jose
@@ -24574,10 +24573,10 @@ Going to California
 Coming to America
 Paris
 New York State of Mind
-No Sleep till Brooklyn
 L.A. Woman|la woman
-America the Beautiful
 Santa Monica
+America the Beautiful
+No Sleep till Brooklyn
 My Old Kentucky Home
 Zimbabwe
 Moscow
@@ -24585,24 +24584,24 @@ Tokyo
 India
 Japan
 O Canada
-Kids in America
 The Girl from Ipanema|girl from ipanema
+Kids in America
 Hollywood Nights
 The Yellow Rose of Texas|yellow rose of texas
 Vietnam
 El Paso
 Spain
-God Bless America
 Malibu
+God Bless America
 Copacabana
 Allentown
 Bangkok|one night in bangkok
 Florida!!!|florida
-Surfin' U.S.A.|surfin usa
 Memphis
+Surfin' U.S.A.|surfin usa
 Don't Cry for Me Argentina|dont cry for me argentina
-Albuquerque
 Jerusalem
+Albuquerque
 Luckenbach, Texas|luckenbach texas
 Waking Up in Vegas
 Mesopotamia
@@ -24637,10 +24636,10 @@ Meet Me in St. Louis|meet me in st louis
 St. Louis Blues|st louis blues
 Deep in the Heart of Texas
 Iowa
-Cleveland Rocks
+London Bridge Is Falling Down
 Portland, Maine
+Cleveland Rocks
 Galway Girl
-Theme from New York, New York
 Manhattan
 Rio
 Paris, Texas
@@ -24649,8 +24648,8 @@ London Bridge
 Flower of Scotland
 It's a Long Way to Tipperary|its a long way to tipperary|long way to tipperary
 The Boy from New York City
-I Took a Pill in Ibiza
 San Bernardino
+I Took a Pill in Ibiza
 Blame Canada
 Mississippi Queen
 Pennsylvania 6-5000
@@ -24667,8 +24666,8 @@ I'm Shipping Up to Boston|shipping up to boston
 Holiday in Cambodia
 Alabama Song
 Autumn in New York
-Breakfast in America
 Kingston Town
+Breakfast in America
 New York Groove
 Is This the Way to Amarillo|amarillo
 Streets of Laredo
@@ -24677,11 +24676,10 @@ Texas
 Battle of New Orleans|the battle of new orleans
 Tijuana Taxi
 North to Alaska
-London Bridge Is Falling Down
 Lodi
 The Night Chicago Died|night chicago died
-Tennessee Waltz
 China in Your Hand
+Tennessee Waltz
 Babylon
 China Grove
 Tallahassee Lassie
@@ -24705,8 +24703,8 @@ Montana
 Cambodia
 Marrakesh Express
 Austin
-Arizona
 Memphis, Tennessee
+Arizona
 Ecuador
 Please Come to Boston
 Saginaw, Michigan|saginaw michigan
@@ -24736,8 +24734,8 @@ Amsterdam
 California Sun
 Jerusalem of Gold
 Rotterdam (or Anywhere)|rotterdam
-China
 Moscow Nights
+China
 Callin' Baton Rouge|calling baton rouge
 Belfast
 Night Boat to Cairo
@@ -36243,16 +36241,17 @@ _rare_turn('Name a video game for PlayStation or Xbox', POP, 'd_psxbox', """
 Minecraft
 Grand Theft Auto|gta|gta v|gta 5|grand theft auto v
 Fortnite
+God of War
 Red Dead Redemption|red dead redemption 2|red dead
 Elden Ring
 Fallout|fallout 4|fallout 3
 The Last of Us|last of us
-God of War
 The Elder Scrolls V: Skyrim|skyrim|elder scrolls
 Uncharted
 Spider-Man|marvel's spider-man|spiderman
 Halo
 Resident Evil
+Tomb Raider
 Call of Duty|cod|modern warfare|black ops|warzone
 FIFA|ea fc|ea sports fc
 Metal Gear Solid|metal gear
@@ -36260,17 +36259,16 @@ Assassin's Creed|assassins creed
 Cyberpunk 2077|cyberpunk
 Ghost of Tsushima
 Gran Turismo
-The Witcher 3|witcher 3|the witcher
 Baldur's Gate 3|baldurs gate 3|baldurs gate
+The Witcher 3|witcher 3|the witcher
 Bloodborne
 Madden|madden nfl
 Final Fantasy|final fantasy vii|final fantasy 7
 Battlefield
 Horizon Zero Dawn|horizon
-Hogwarts Legacy
 Forza|forza horizon|forza motorsport
+Hogwarts Legacy
 Doom
-Tomb Raider
 Sekiro
 Spyro the Dragon|spyro
 Street Fighter
@@ -36278,19 +36276,19 @@ Fable
 Mortal Kombat
 Persona 5|persona
 Kingdom Hearts
-Yakuza|like a dragon
 Jak and Daxter
+Yakuza|like a dragon
 Splinter Cell
 Twisted Metal
 Gears of War|gears
 Batman: Arkham Asylum|batman arkham|arkham city|arkham knight|arkham asylum
-Half-Life|half life
 Dark Souls
+Half-Life|half life
 Roblox
 Sly Cooper
 Borderlands
-Silent Hill
 Rocket League
+Silent Hill
 Hollow Knight
 Death Stranding
 Rainbow Six Siege|rainbow six
@@ -36308,8 +36306,8 @@ L.A. Noire|la noire
 Hades
 Bully
 Crash Bandicoot|crash
-Alan Wake
 Diablo
+Alan Wake
 Helldivers 2|helldivers
 Detroit: Become Human|detroit become human
 Cuphead
@@ -36346,15 +36344,15 @@ Far Cry
 Burnout
 A Way Out
 The Walking Dead|telltale's the walking dead
-Medal of Honor
 Saints Row
+Medal of Honor
 Indiana Jones and the Great Circle|indiana jones
 Returnal
 Alan Wake 2
 Warframe
-God of War Ragnarok|ragnarok
 Grand Theft Auto: San Andreas|gta san andreas|san andreas
 Grand Theft Auto IV|gta iv|gta 4
+God of War Ragnarok|ragnarok
 Grand Theft Auto: Vice City|gta vice city|vice city
 Resident Evil Requiem
 Psychonauts
@@ -36364,28 +36362,28 @@ Tekken 3
 Tetris
 Disco Elysium
 Call of Duty 4: Modern Warfare|call of duty 4
-Final Fantasy VII Remake
 Need for Speed
+Final Fantasy VII Remake
 Pac-Man
 Kingdom Come: Deliverance II|kingdom come deliverance 2
 Persona 5 Royal
-The Last of Us Part II|the last of us 2
 Skylanders
+The Last of Us Part II|the last of us 2
 Final Fantasy VII Rebirth
 Assassin's Creed Shadows
+Ace Combat
 Deltarune
 Assassin's Creed IV: Black Flag|black flag
-Ace Combat
 Mafia: The Old Country
 Outer Wilds
 Undertale
 Resident Evil Village
-Call of Duty: Modern Warfare 2|modern warfare 2|mw2
 Lego Star Wars
+Call of Duty: Modern Warfare 2|modern warfare 2|mw2
 Marvel's Spider-Man 2|spider-man 2
 Poppy Playtime
-God of War (2018)
 Fall Guys
+God of War (2018)
 Resident Evil 7: Biohazard|resident evil 7
 Plants vs. Zombies|plants vs zombies
 Final Fantasy XVI|final fantasy 16
@@ -36404,20 +36402,20 @@ Dead by Daylight
 Resident Evil – Code: Veronica|code veronica
 Call of Duty: Modern Warfare 3|modern warfare 3|mw3
 Half-Life 2
-Split Fiction
 Rock Band
-Battlefield 6
+Split Fiction
 Demon's Souls|demons souls
+Battlefield 6
 Astro Bot
 Lies of P
-Mortal Kombat 1
 Crysis
+Mortal Kombat 1
 Final Fantasy X|final fantasy 10
 Celeste
-Red Dead Revolver
 Deus Ex
-Fallout: New Vegas|new vegas
+Red Dead Revolver
 The Sims|sims
+Fallout: New Vegas|new vegas
 Terraria
 Halo: Combat Evolved|halo combat evolved
 Prey
@@ -36425,29 +36423,29 @@ Counter-Strike|counter strike|cs2|counter-strike 2
 Call of Duty: Black Ops II|black ops 2
 No Man's Sky
 Resident Evil 4
-Assassin's Creed Odyssey
 Jet Set Radio
-Concord
+Assassin's Creed Odyssey
 The Division|division
+Concord
 The Binding of Isaac|binding of isaac
 Manhunt
 Metro Exodus
 Team Fortress 2
-Assassin's Creed Valhalla
 Guitar Hero
+Assassin's Creed Valhalla
 What Remains of Edith Finch|edith finch
 Metal Gear Solid V: The Phantom Pain|metal gear solid v|phantom pain
 Metal Gear Solid 2: Sons of Liberty|metal gear solid 2
-The Elder Scrolls IV: Oblivion|oblivion
 Dead Rising
+The Elder Scrolls IV: Oblivion|oblivion
 Valorant
 Doom: The Dark Ages|the dark ages
 Resident Evil 2
 Castlevania: Symphony of the Night|symphony of the night|castlevania
 Max Payne 3
 Call of Duty: World at War|world at war
-Persona 3
 NBA 2K|2k
+Persona 3
 Metaphor: ReFantazio|metaphor refantazio|metaphor
 Final Fantasy XV|final fantasy 15
 Resident Evil 6

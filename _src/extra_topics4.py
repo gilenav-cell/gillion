@@ -1950,8 +1950,8 @@ Indus
 Yellow|huang he
 Tigris
 Zambezi
-Delaware
 St. Lawrence|saint lawrence
+Delaware
 Niger
 James
 Susquehanna
@@ -1961,8 +1961,8 @@ Elbe
 Tiber
 Po
 Orinoco
-Brazos
 Illinois
+Brazos
 Loire
 Shenandoah
 Mackenzie
@@ -2017,8 +2017,8 @@ Ottawa
 Nueces
 Neuse
 Guadalupe
-Bear
 Patapsco
+Bear
 Bighorn
 Truckee
 Catawba
@@ -2058,12 +2058,12 @@ Douro
 Sutlej
 Tombigbee
 Tisza
+Holston
 Beas
 Dnieper
-Holston
 Yazoo
-Jhelum
 Nansemond
+Jhelum
 Sava
 Trent
 Brahmaputra
@@ -2075,8 +2075,8 @@ Guadalquivir
 Genesee
 Mersey
 Spree
-Ebro
 Santee
+Ebro
 Klamath
 Okavango
 Hooghly
@@ -2105,8 +2105,8 @@ Ashley
 Cooper
 Chickahominy
 Neman
-Ouse
 Yadkin
+Ouse
 Daugava
 Madison
 Somme
@@ -2154,13 +2154,13 @@ Yalu
 Neretva
 Wolf
 Salween
-Kızılırmak|kizilirmak
 Chao Phraya
+Kızılırmak|kizilirmak
 Saskatchewan
 Grand
 Gambia
-Vardar
 Cimarron
+Vardar
 Tamar
 Angara
 Drina
@@ -2181,8 +2181,8 @@ Kama
 Clark Fork
 Scioto
 Litani
-Orange
 Athabasca
+Orange
 Nelson
 Frio
 North Platte
@@ -2205,9 +2205,8 @@ Maumee
 Prut
 Havel
 Gauley
-Staunton
-Rio Negro
 Bronx
+Rio Negro
 Passaic
 Rivanna
 Deep
@@ -2229,11 +2228,11 @@ Sakarya
 Dvina
 Milk
 Flint
-Magdalena
 St. Joseph
-Senegal
-Niobrara
+Magdalena
 Kagera
+Niobrara
+Senegal
 Taedong
 Dordogne
 Kuban
@@ -2248,8 +2247,8 @@ Ucayali
 Marañón|maranon
 Pechora
 Altamaha
-Paraguay
 São Francisco|sao francisco
+Paraguay
 Awash
 Sepik
 Salinas
@@ -2262,16 +2261,16 @@ Perfume
 Tana
 Eel
 San Gabriel
-Yakima
 Warta
+Yakima
 Coosa
 Lehigh
 Chari
 Devils
 Greenbrier
 Olt
-Darling
 Shebelle
+Darling
 Merced
 Minho|miño
 Humber
@@ -2323,8 +2322,8 @@ Maury
 Duwamish
 Slave
 Meramec
-Xingu
 Mobile
+Xingu
 Verde
 Taff
 Ocmulgee
