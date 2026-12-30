@@ -19831,170 +19831,382 @@ Harvard-Westlake
 
 # ---- Day 14 ----
 _rare_turn('Name a science fiction movie', POP, 'd_scifi', """
-Interstellar
 The Matrix|matrix
-Jurassic Park
+Interstellar
 Star Wars
-Blade Runner
+Jurassic Park
 Avatar
-Dune
+Blade Runner
 Inception
-2001: A Space Odyssey|2001|2001 a space odyssey
-The Martian|martian
 Alien
+2001: A Space Odyssey|2001|2001 a space odyssey
+Dune
 The Terminator|terminator
 Back to the Future
-Arrival
+The Martian|martian
 E.T. the Extra-Terrestrial|et|e.t.
-I, Robot|i robot
+Arrival
 Terminator 2: Judgment Day|terminator 2|t2
-Blade Runner 2049
-The Fifth Element|fifth element
+I, Robot|i robot
 Aliens
-The Force Awakens|force awakens
-Minority Report
+The Fifth Element|fifth element
 Independence Day
-The Hunger Games|hunger games
-A Quiet Place|quiet place
+Minority Report
 The Empire Strikes Back|empire strikes back
-Tenet
-The Thing|thing
+Blade Runner 2049
+A Quiet Place|quiet place
+The Force Awakens|force awakens
 Predator
-I Am Legend
 Edge of Tomorrow
-Looper
-Deep Impact
-A Clockwork Orange|clockwork orange
-WALL-E|wall-e|walle
-War of the Worlds
-Mad Max: Fury Road|fury road|mad max
-Total Recall
+The Hunger Games|hunger games
 Men in Black
+War of the Worlds
+Looper
+WALL-E|wall-e|walle
+I Am Legend
+Total Recall
+Deep Impact
+Close Encounters of the Third Kind|close encounters
+Star Trek
 Contact
 Ex Machina
-Dune: Part Two|dune part two|dune 2
+The Thing|thing
+Mad Max: Fury Road|fury road|mad max
 Ready Player One
-Close Encounters of the Third Kind|close encounters
-Prometheus
-Rogue One
-Guardians of the Galaxy
-Star Trek
 Her
-The Phantom Menace|phantom menace
-Starship Troopers
+Guardians of the Galaxy
+Rogue One
 Armageddon
+A Clockwork Orange|clockwork orange
 Transformers
-Annihilation
-Snowpiercer
+The Phantom Menace|phantom menace
+Tenet
 The Day After Tomorrow|day after tomorrow
-Cloverfield
 District 9
-Sunshine
-Passengers
-The Truman Show|truman show
-They Live
-Children of Men
+Starship Troopers
+Cloverfield
+Prometheus
 Gattaca
-Spaceballs
 Pacific Rim
-Donnie Darko
 Gravity
-Avatar: The Way of Water|way of water|avatar 2
+Snowpiercer
 The Maze Runner|maze runner
-Return of the Jedi
+They Live
+Annihilation
+Dune: Part Two|dune part two|dune 2
 Signs
-Eternal Sunshine of the Spotless Mind|eternal sunshine
-Akira
-Project Hail Mary
+Spaceballs
 Planet of the Apes
-Jurassic World
+Return of the Jedi
+Sunshine
+Children of Men
+Passengers
+Akira
 Soylent Green
-Mickey 17
-Everything Everywhere All at Once|everything everywhere
-Oblivion
+Avatar: The Way of Water|way of water|avatar 2
+The Truman Show|truman show
 Divergent
-Alien: Romulus|alien romulus
-Don't Look Up|dont look up
+Oblivion
+Donnie Darko
+Jurassic World
+Eternal Sunshine of the Spotless Mind|eternal sunshine
 Stargate
 Metropolis
-The Lost World: Jurassic Park|lost world
-Nope
 Tron: Legacy|tron legacy
 Escape from New York
 Tron
-A.I. Artificial Intelligence|ai|a.i.
 Super 8
 Invasion of the Body Snatchers
+Bugonia
 Dark City
+The Lost World: Jurassic Park|lost world
+The Fantastic Four: First Steps
+Project Hail Mary
 Ad Astra
-Event Horizon
-V for Vendetta
-12 Monkeys|twelve monkeys
+Everything Everywhere All at Once|everything everywhere
+Jurassic World Rebirth
+Mickey 17
+The Running Man
 The Abyss|abyss
-Predator: Badlands|predator badlands
+A.I. Artificial Intelligence|ai|a.i.
 Lucy
+12 Monkeys|twelve monkeys
 Godzilla
-RoboCop|robocop
 Galaxy Quest
+V for Vendetta
+The Rise of Skywalker
+Don't Look Up|dont look up
 The Day the Earth Stood Still|day the earth stood still
+Nope
+Alien: Romulus|alien romulus
+Jurassic World Dominion
+Event Horizon
+Companion
+Megalopolis
 Limitless
-Star Trek II: The Wrath of Khan|wrath of khan
 Logan's Run|logans run
-Lilo & Stitch|lilo and stitch
+Star Trek II: The Wrath of Khan|wrath of khan
+RoboCop|robocop
+The Matrix Resurrections
 Ghost in the Shell
-The Wild Robot|wild robot
+Lilo & Stitch|lilo and stitch
+Predator: Badlands|predator badlands
 Life
+Furiosa
+Alien: Covenant
+Godzilla Minus One
+The Last Jedi
+The Hunger Games: Catching Fire|catching fire
 Elysium
+A Quiet Place Part II
+Godzilla vs. Kong
 Moon
+Dune (1984)
+Vanilla Sky
 In Time
-Forbidden Planet
+Kingdom of the Planet of the Apes
+2012
+The Wild Robot|wild robot
 Solaris
 The Fly|fly
-Westworld
+Terminator: Dark Fate
 John Carter
+Forbidden Planet
 Zathura
+Waterworld
+Greenland
+Tron: Ares
+The Butterfly Effect
 Back to the Future Part II|back to the future 2
+Westworld
 Treasure Planet
-Demolition Man
+Kong: Skull Island
+Hancock
+Revenge of the Sith
+Vivarium
 Mars Attacks!|mars attacks
+Jurassic World: Fallen Kingdom|fallen kingdom
+Cloverfield Lane|10 cloverfield lane
+Demolition Man
+The Electric State
+The Happening
 Upgrade
-Silent Running
 The Iron Giant|iron giant
-Source Code
-Big Hero 6
+Alita: Battle Angel|alita
+Rebel Moon
 The Island|island
-Cocoon
+Terminator Salvation
+Bumblebee
+Terminator 3: Rise of the Machines|terminator 3
+Big Hero 6
+The Creator|creator
 Honey, I Shrunk the Kids|honey i shrunk the kids
 Serenity
-The Creator|creator
+The Matrix Reloaded
+Cocoon
+Transformers: Dark of the Moon
+Solo: A Star Wars Story|solo
+Attack of the Clones
+Paprika
+Terminator Genisys
+Source Code
+Mockingjay
+Alien 3
 Short Circuit
-Chappie
+Space Jam
 Battleship
-Sphere
+Atlantis: The Lost Empire
+Prey
+Silent Running
+Chappie
+Coherence
 Free Guy
-Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
+WarGames
+Jurassic Park III|jurassic park 3
+Transformers: Revenge of the Fallen
+Rise of the Planet of the Apes
 Jupiter Ascending
+War for the Planet of the Apes
+Asteroid City
 Cowboys & Aliens|cowboys and aliens
+Predestination
 Meet the Robinsons
-Flight of the Navigator
-Equilibrium
+Sphere
+The Faculty
+Bill & Ted's Excellent Adventure|bill and teds excellent adventure|bill and ted
+Dawn of the Planet of the Apes
 The Adjustment Bureau|adjustment bureau
-The Last Starfighter|last starfighter
-Bicentennial Man
+Robots
+Moonfall
+Equilibrium
+The World's End
+Alien Resurrection
+Star Trek Beyond
+Star Trek Into Darkness
+The Matrix Revolutions
+The Tomorrow War
 M3GAN|megan
+Bicentennial Man
+Predators
+Lightyear
+Independence Day: Resurgence
+Valerian and the City of a Thousand Planets|valerian
+Underwater
+Megamind
+Chronicle
+Flight of the Navigator
+Tomorrowland
+The Time Traveler's Wife
+The Cell
+Jumper
+The Platform
 Hot Tub Time Machine
-Enemy Mine
+The Adam Project
 Pitch Black
-Judge Dredd
-Timecop
+Men in Black 3
+Knowing
+The Meg
+The Last Starfighter|last starfighter
+Primer
 The Chronicles of Riddick|riddick
-Paycheck
+Palm Springs
+After Earth
+Pacific Rim Uprising
+Slither
+Gemini Man
+High Life
+Enemy Mine
+The 5th Wave
+Rampage
+The Core
 Paul
+Men in Black II|men in black 2
+Weird Science
+Mortal Engines
+Deja Vu|déjà vu
+Judge Dredd
+Paycheck
+Videodrome
 Ender's Game|enders game
-Surrogates
+The Invasion
+Somewhere in Time
+The Mitchells vs. the Machines
+Star Trek: The Motion Picture
+The Road Warrior|mad max 2
+Real Steel
+2010: The Year We Make Contact|2010
+Monsters vs. Aliens
+Strange Days
 The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+The Scorch Trials
+Escape from L.A.
+Titan A.E.|titan ae
+Back to the Future Part III
+Death Race
+Timecop
+Transcendence
+Flash Gordon
 Coneheads
+Predator 2
+Spy Kids
+Species
+Barbarella
+Evolution
+Mad Max Beyond Thunderdome|beyond thunderdome
+Mimic
+Time Bandits
+Star Trek: First Contact|first contact
+Scanners
+Altered States
+The Giver
+Spaceman
+Pandorum
 The Blob|blob
+Star Trek IV: The Voyage Home|the voyage home
+The Time Machine
+Flubber
+Surrogates
+Aniara
+The Postman
+Jimmy Neutron: Boy Genius|jimmy neutron
+Johnny Mnemonic
+Frequency
+eXistenZ
+Insurgent
+Universal Soldier
+The Man Who Fell to Earth
+Color Out of Space
+The Lawnmower Man
+Killer Klowns from Outer Space
+Lost in Space
+Starman
+Geostorm
+Tank Girl
+Dark Star
+Astro Boy
+Death Race 2000
+RoboCop 2
+Ron's Gone Wrong
+Honey, I Blew Up the Kid
+Mission to Mars
+Battle: Los Angeles|battle los angeles
+Happy Death Day 2U
+I Am Mother
+The Thirteenth Floor
+Planet 51
+The Black Hole
+The Fly II
+Self/less
+Krull
+Mac and Me
+Reminiscence
+The Midnight Sky
+Innerspace
+The Darkest Hour
+Explorers
+Batteries Not Included
+Atlas
+RoboCop 3
+Oxygen
+The Vast of Night
+Cyborg
+Voyagers
+Mute
+Attack the Block
+Virtuosity
+Critters
+Real Genius
+Body Snatchers
+Rollerball
+Capricorn One
+Skyline
+Apollo 18
+Europa Report
+Outland
+The Hidden
+Prospect
+The Absent-Minded Professor
+Stowaway
+D.A.R.Y.L.
+Replicas
+SpaceCamp
+Red Planet
+Project Power
+Escape from Planet Earth
+Battle Beyond the Stars
+Hardware
+Timecrimes
+Code 8
+Anon
+Short Circuit 2
+Alien Nation
+Next Gen
+Archive
+Marooned
+Brother from Another Planet|the brother from another planet
+Ice Pirates|the ice pirates
+The Puppet Masters
+Buck Rogers in the 25th Century|buck rogers
 """, """
 Titanic
 The Godfather|godfather
@@ -21950,158 +22162,282 @@ Bicycle
 _rare_turn('Name a movie musical (a film where the characters sing)', POP, 'd_musicals', """
 The Wizard of Oz|wizard of oz
 The Sound of Music|sound of music
-La La Land
-Wicked
-Mamma Mia!|mamma mia
 Grease
+La La Land
+Mamma Mia!|mamma mia
+Wicked
 Frozen
 The Greatest Showman|greatest showman
 Mary Poppins
-The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Beauty and the Beast
 Les Miserables|les misérables|les mis
+Beauty and the Beast
 Moana
 Moulin Rouge!|moulin rouge
 The Lion King|lion king
-Encanto
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
 Aladdin
-The Little Mermaid|little mermaid
+Encanto
 West Side Story
-Coco
+The Little Mermaid|little mermaid
 Hairspray
+Coco
 High School Musical
-Little Shop of Horrors
-Mulan
 Singin' in the Rain|singin in the rain|singing in the rain
-A Star Is Born|star is born
+Little Shop of Horrors
 Chicago
 Annie
-Willy Wonka & the Chocolate Factory|willy wonka
+A Star Is Born|star is born
+Mulan
 Hercules
-The Hunchback of Notre Dame|hunchback of notre dame
-The Nightmare Before Christmas|nightmare before christmas
-Mamma Mia! Here We Go Again|mamma mia 2|here we go again
 The Phantom of the Opera|phantom of the opera
+Mamma Mia! Here We Go Again|mamma mia 2|here we go again
+The Hunchback of Notre Dame|hunchback of notre dame
+Willy Wonka & the Chocolate Factory|willy wonka
+The Nightmare Before Christmas|nightmare before christmas
 Frozen II|frozen 2
-Snow White and the Seven Dwarfs|snow white
 Into the Woods
+Snow White and the Seven Dwarfs|snow white
+Cats
 Wonka
 Pocahontas
-Cats
 Tangled
-The Blues Brothers|blues brothers
 Sing
-The Jungle Book|jungle book
-Cabaret
 My Fair Lady
+Cabaret
+The Jungle Book|jungle book
 Chitty Chitty Bang Bang
-Anastasia
 Dreamgirls
-Wicked: For Good|wicked for good
-The Prince of Egypt|prince of egypt
-Joker: Folie a Deux|joker folie a deux|joker 2
+The Blues Brothers|blues brothers
 Sweeney Todd
+Anastasia
 Cinderella
+The Prince of Egypt|prince of egypt
+Oliver!|oliver
 Enchanted
 Sleeping Beauty
-Oliver!|oliver
 Rent
 Fiddler on the Roof
+Wicked: For Good|wicked for good
+Joker: Folie a Deux|joker folie a deux|joker 2
 Trolls
-KPop Demon Hunters|kpop demon hunters
-The Color Purple|color purple
-Fame
 Hamilton
-School of Rock
+Fame
+The Color Purple|color purple
+KPop Demon Hunters|kpop demon hunters
 Evita
+School of Rock
 All That Jazz
-Rocketman
 Meet Me in St. Louis|meet me in st louis
 Funny Girl
 Newsies
+Rocketman
 Hello, Dolly!|hello dolly
+Leo
+A Complete Unknown
 Tick, Tick... Boom!|tick tick boom
-Bedknobs and Broomsticks
-Xanadu
 The Wiz|wiz
+Xanadu
+Bedknobs and Broomsticks
 Purple Rain
-The Princess and the Frog|princess and the frog
 Bye Bye Birdie
+Aladdin (2019)
 The King and I|king and i
 Mean Girls
-Alice in Wonderland
-Seven Brides for Seven Brothers
+Mufasa: The Lion King|mufasa
+Labyrinth
+Moana 2
 Yellow Submarine
 Tommy
+The Princess and the Frog|princess and the frog
+Seven Brides for Seven Brothers
+The Lion King (2019)
 The Music Man|music man
 The Muppet Movie|muppet movie|the muppets
+Alice in Wonderland
+West Side Story (2021)
 Gigi
+Descendants
 South Pacific
 Oklahoma!|oklahoma
-Descendants
-Emilia Perez|emilia pérez
-Rock of Ages
-Sister Act
 Pete's Dragon|petes dragon
+Sister Act
+The Road to El Dorado
+Rock of Ages
+Tarzan
+Emilia Perez|emilia pérez
 South Park: Bigger, Longer & Uncut|south park movie|south park bigger longer and uncut
-Wish
-Guys and Dolls
+Sing 2
 The Swan Princess|swan princess
+Beauty and the Beast (2017)
+Wish
+Elvis
 Grease 2
 Burlesque
+All Dogs Go to Heaven
+Guys and Dolls
+Annie (1982)
+This Is Spinal Tap|spinal tap
 Corpse Bride
 Happy Feet
+The Little Mermaid (2023)
 A Hard Day's Night|a hard days night
+Rio
+The Book of Life
+The Lorax
+An American Tail
 The Aristocats|aristocats
+Robin Hood
 An American in Paris|american in paris
 Dancer in the Dark
 Jesus Christ Superstar
+The Producers
+Ella Enchanted
 In the Heights
 Oliver & Company|oliver and company
+Mean Girls (2024)
 Nine
+Mary Poppins Returns
 Dear Evan Hansen
+Hairspray (1988)
 Pinocchio
+Better Man
 Top Hat
+La Bamba
 Peter Pan
+FernGully: The Last Rainforest|ferngully
 Matilda the Musical|matilda
-White Christmas
 Across the Universe
+A Goofy Movie
+Walk the Line
 James and the Giant Peach
+White Christmas
+Ray
 Hair
+That Thing You Do!
+Walk Hard: The Dewey Cox Story|walk hard
 Once
-Kiss Me Kate
-Yankee Doodle Dandy
+Cinderella (2021)
+The Color Purple (2023)
+Popeye
 Camp Rock
+The Doors
+Trolls Band Together
 Cry-Baby|cry baby
+The Lion King II: Simba's Pride|lion king 2
 High School Musical 3
+Yankee Doodle Dandy
+Phantom of the Paradise
+Teen Beach Movie
+Kiss Me Kate
+The Sword in the Stone
+Disenchanted
+Annie (2014)
+Pink Floyd – The Wall|pink floyd the wall|the wall
+Bugsy Malone
 A Chorus Line|chorus line
+Rio 2
+Pitch Perfect 2
+Josie and the Pussycats
+Brigadoon
+High School Musical 2
+Trolls World Tour
+Crossroads
+Selena
+Sing Street
 Carousel
 42nd Street
-Teen Beach Movie
-Easter Parade
-Godspell
-High School Musical 2
-Brigadoon
+Happy Feet Two
 Dumbo
-Sing Street
-Jersey Boys
-The Prom|prom
-Yentl
+Descendants 3
+Pitch Perfect 3
+Gentlemen Prefer Blondes
 Vivo
+Yentl
+Zombies
+Jersey Boys
+Charlotte's Web
+The Prom|prom
+Godspell
 The Cheetah Girls|cheetah girls
-The Muppet Christmas Carol|muppet christmas carol
-The Last Five Years|last five years
+Easter Parade
 Spirited
+Quest for Camelot
+The Muppet Christmas Carol|muppet christmas carol
+Lemonade Mouth
+Thumbelina
+A Star Is Born (1954)
 Paint Your Wagon
-Camelot
+Popstar: Never Stop Never Stopping|popstar
+The Many Adventures of Winnie the Pooh
+The Return of Jafar
+Coal Miner's Daughter
+Sweet Charity
+Muppets Most Wanted
 Victor/Victoria|victor victoria
+The Last Five Years|last five years
+Muppet Treasure Island
 Over the Moon
+Mulan II
 Lyle, Lyle, Crocodile|lyle lyle crocodile
+Spice World
+Camelot
+The Buddy Holly Story
+Descendants 2
+Hannah Montana: The Movie
+Rock-a-Doodle
+Aladdin and the King of Thieves
+Cinderella (1997)
+Smallfoot
+Glitter
+Shock Treatment
+Cats Don't Dance|cats dont dance
 Annie Get Your Gun
+Let It Shine
+Help!
 Calamity Jane
+Sgt. Pepper's Lonely Hearts Club Band
+Pocahontas II
+Cyrano
+A Mighty Wind
+Funny Face
 Pennies from Heaven
+The Muppets Take Manhattan
 Man of La Mancha
+Camp Rock 2
 Scrooge
+Thoroughly Modern Millie
+Viva Las Vegas
+The Great Muppet Caper
+The Pebble and the Penguin
+Doctor Dolittle
+Everyone Says I Love You
+Great Balls of Fire!
+On the Town
+Annette
+Magical Mystery Tour
+Follow That Bird
+Jailhouse Rock
+Starstruck
+Blue Hawaii
+Z-O-M-B-I-E-S 2
+Anchors Aweigh
+Absolute Beginners
+The Cheetah Girls 2
+Babes in Toyland
+Sunshine on Leith
+Holiday Inn
+Teen Beach 2
+Romance & Cigarettes
+The Band Wagon
+The Pirate Movie
+Tom Sawyer
+Anna and the Apocalypse
+Show Boat
+Swing Time
+State Fair
+Fame (2009)
+Jingle Jangle
+Glee: The 3D Concert Movie
 """, """
 Titanic
 Star Wars
