@@ -3804,183 +3804,599 @@ Letitia Tyler
 Margaret Taylor
 """, ['Name a First Lady of the United States'], MIX)
 simple('billionaire', """
-Jeff Bezos|bezos
 Elon Musk|musk|elon
+Jeff Bezos|bezos
 Donald Trump|trump
-Taylor Swift
-LeBron James|lebron
-Steve Jobs|jobs
 Mark Zuckerberg|zuckerberg|zuck
-Michael Jordan
-Warren Buffett|buffett|buffet|warren buffet
+Steve Jobs|jobs
 Bill Gates|gates
-Rihanna
+Warren Buffett|buffett|buffet|warren buffet
+Taylor Swift
+Michael Jordan
+LeBron James|lebron
 Kim Kardashian
-Kanye West|kanye|ye
+Rihanna
 Jay-Z|jay z|shawn carter
-Steven Spielberg
-Larry Ellison|ellison
 Oprah Winfrey|oprah
-Jensen Huang|huang|jensen
-Tiger Woods
-John D. Rockefeller|rockefeller
-J.K. Rowling|jk rowling
+Kanye West|kanye|ye
 Mark Cuban|cuban
-Peter Thiel|thiel
-Sam Altman|altman
-George Soros|soros
-Paul McCartney
-Rupert Murdoch|murdoch
-Arnold Schwarzenegger
-Magic Johnson|johnson
-Selena Gomez
-George Lucas
-Sergey Brin|brin
-Larry Page
-Howard Hughes
-Tyler Perry
+Tiger Woods
+Larry Ellison|ellison
+John D. Rockefeller|rockefeller
+Steven Spielberg
 Richard Branson|branson
+George Soros|soros
+Larry Page
+Sergey Brin|brin
 Michael Bloomberg|bloomberg
-Bruce Springsteen
+J.K. Rowling|jk rowling
 Bernard Arnault|arnault
-Roger Federer
-Tim Cook
-Vivek Ramaswamy
+George Lucas
+Magic Johnson|johnson
+Jensen Huang|huang|jensen
+Rupert Murdoch|murdoch
+Tyler Perry
+Sam Altman|altman
+Peter Thiel|thiel
+Jerry Jones
+Howard Hughes
+Selena Gomez
+Steve Ballmer|ballmer
+Paul McCartney
 Henry Ford
 J.P. Morgan|jp morgan
-MacKenzie Scott|mackenzie bezos
-Ted Turner
-Jerry Jones
-Elizabeth Holmes
-Steve Ballmer|ballmer
-James Cameron
-Jerry Seinfeld
-Andrew Carnegie|carnegie
-Phil Knight
-Sam Bankman-Fried|sbf|sam bankman fried|bankman
+Arnold Schwarzenegger
+Tim Cook
 Sam Walton|walton|waltons|alice walton|jim walton|rob walton
-Peter Jackson
-Eric Schmidt
+Ted Turner
+Bruce Springsteen
+Phil Knight
+Andrew Carnegie|carnegie
+Roger Federer
+MacKenzie Scott|mackenzie bezos
 Cornelius Vanderbilt|vanderbilt
-Aristotle Onassis|onassis
-Bill Ackman|ackman
-Ken Griffin
+Sam Bankman-Fried|sbf|sam bankman fried|bankman
+Jerry Seinfeld
+Vivek Ramaswamy
 Michael Dell|dell
-Sheryl Sandberg
-Vince McMahon
-Sundar Pichai
-Tilman Fertitta
+Elizabeth Holmes
 Robert Kraft|kraft
-Mukesh Ambani|ambani
+Eric Schmidt
+James Cameron
+Sheryl Sandberg
+Bill Ackman|ackman
 Jack Dorsey|dorsey
-Jamie Dimon|dimon
-Marc Andreessen
-Ralph Lauren
-William Randolph Hearst|hearst
 Charles Koch|koch|koch brothers|david koch
-Stan Kroenke|kroenke
+Aristotle Onassis|onassis
+Peter Jackson
+Tilman Fertitta
+Marc Andreessen
+Sundar Pichai
+Ken Griffin
 Reid Hoffman
+William Randolph Hearst|hearst
+Jamie Dimon|dimon
+Mukesh Ambani|ambani
+Vince McMahon
 Melinda French Gates|melinda gates
-J. Paul Getty|getty
-Ross Perot|perot
-Evan Spiegel|spiegel
+Stan Kroenke|kroenke
+Ralph Lauren
 Charlie Munger|munger
-Eduardo Saverin
-Paul Allen
-Jack Ma
 Josh Harris
+Marc Benioff
+Michael Rubin
+J. Paul Getty|getty
 Ray Dalio|dalio
+Jack Ma
+Ross Perot|perot
+Barry Diller
+Woody Johnson
+Paul Allen
+Tom Steyer
+Evan Spiegel|spiegel
+John Jacob Astor|astor
+Carl Icahn|icahn
+Amancio Ortega|ortega
+Eduardo Saverin
 J.B. Pritzker|pritzker|jb pritzker
 Roman Abramovich|abramovich
-Michael Rubin
-Woody Johnson
-Tom Steyer
-Marc Benioff
-Shahid Khan|shad khan
-Barry Diller
-David Geffen|geffen
 Laurene Powell Jobs
+Cristiano Ronaldo
+Shahid Khan|shad khan
+Lionel Messi
 Travis Kalanick
-Amancio Ortega|ortega
-Carl Icahn|icahn
-Mohamed Al-Fayed|al fayed
-John Jacob Astor|astor
 Carlos Slim|slim
-Alex Karp
 Howard Schultz|schultz
+David Geffen|geffen
+Dario Amodei
+Kylie Jenner
+Beyoncé|beyonce
+Jared Kushner
 Sheldon Adelson|adelson|miriam adelson
-Les Wexner|wexner
-Steve Cohen
+David Beckham
 Steve Wynn
 Giorgio Armani|armani
+The Rothschilds|rothschild family
+Steve Cohen
+Martha Stewart
+Fred Trump
+Mohammed bin Salman
+Gabe Newell
+Les Wexner|wexner
+Dr. Dre
+Floyd Mayweather
+Lisa Su
+Jami Gertz
+Mohamed Al-Fayed|al fayed
 Dustin Moskovitz
-Gautam Adani
-Palmer Luckey
-Mark Walter
-Gina Rinehart
-Aliko Dangote
-Charles Schwab
-Vinod Khosla
+Hassanal Bolkiah
+Mohammed bin Rashid Al Maktoum|sheikh mohammed
+Jimmy Buffett
+François-Henri Pinault|francois-henri pinault
+Charles Kushner
+The Vanderbilts|vanderbilt family
 Reed Hastings
-Arthur Blank|blank
+Alexandr Wang
+The Rockefellers|rockefeller family
+Gautam Adani
+Pavel Durov
+Kumar Mangalam Birla
+Kendra Scott
 Sara Blakely
+Gina Rinehart
+Arthur Blank|blank
+Satya Nadella
+Larry Fink
+Vinod Khosla
+Greg Brockman
 Brian Chesky
-Jacqueline Mars|mars family
-Masayoshi Son
-Leon Black|black
+Jim Balsillie
+Aliko Dangote
+Jerry Bruckheimer
+Dick Wolf
+Tamim bin Hamad Al Thani|emir of qatar
+David Baszucki
+Markus Persson|notch
+David Copperfield
+Ratan Tata
+Mike Lazaridis
+Kimbal Musk
 Dan Gilbert
-Julia Koch
+Silvio Berlusconi
+Susan Wojcicki
+Mansour bin Zayed|sheikh mansour
+The Sacklers|sackler family
+Masayoshi Son
+Lakshmi Mittal
+Lachlan Murdoch
+Larry Silverstein
+Todd Boehly
+Alex Karp
+David Sacks
+Tony Ressler
+Dhirubhai Ambani
+Anil Ambani
+Jim Ratcliffe
+Hugh Grosvenor
+Mark Walter
+Bernie Ecclestone
 David Tepper|tepper
-Dan Snyder|daniel snyder
-Jim Simons
-Stephen Schwarzman
+Julia Koch
+Junior Bridgeman
+Jeff Yass
+Anne Wojcicki
+Florentino Pérez|florentino perez
+Morris Chang
+Leon Black|black
+Evangelos Marinakis
+Jeffrey Katzenberg
+Petro Poroshenko
+Byron Allen
+Vijay Mallya
+Jacqueline Mars|mars family
+Palmer Luckey
+James Murdoch
+Boris Berezovsky
+Michael Eisner
+Nasser Al-Khelaifi|nasser al khelaifi
+Chamath Palihapitiya
+Ronald Lauder
 Barron Hilton
+John Elkann
+Stephen Schwarzman
+Jim Simons
+The Pritzker family|pritzkers
 Li Ka-shing
+Gwynne Shotwell
+Joe Lacob
+Joe Lewis
+Lee Jae-yong|jay y. lee
 Prince Alwaleed|alwaleed bin talal
-John Henry
-Doug Burgum
-David Rubenstein
-Winklevoss twins|winklevoss
+George Steinbrenner
+Chip Wilson
+Whitney Wolfe Herd
+Estée Lauder|estee lauder
+Tom Dundon
+Judy Faulkner
+Patrick Collison
+Tim Sweeney
+James Dyson
+Patrick Soon-Shiong
+Ben Horowitz
 Abigail Johnson
-Changpeng Zhao|cz
+James Packer
+Len Blavatnik
+Dan Friedkin
+The du Ponts|du pont family
+Alan Sugar
+The Getty family|getty family
 Sultan of Brunei
-Terry Pegula
-T. Boone Pickens|pickens
-Jimmy Haslam
+Azim Premji
+Ron Perelman
+Daniel Ek
+Zhang Yiming
+David Rubenstein
+Jim Clark
+Mark Davis
+Shiv Nadar
+Ann Walton Kroenke
+John Henry
 James Dolan
-Ingvar Kamprad
-Francoise Bettencourt Meyers
-Ted Leonsis|leonsis
-Stanley Druckenmiller
+John Paul DeJoria
+Gianni Agnelli
+The Glazer family|glazers
+Haim Saban
+Melanie Perkins
+François Pinault|francois pinault
+Mikhail Khodorkovsky
+Jan Koum
+Nassef Sawiris
+Changpeng Zhao|cz
+Stephen Ross
 Henry Clay Frick|frick
+Michael O'Leary|michael oleary
+Doug Burgum
+Steven Roth
+Terry Pegula
+Dietrich Mateschitz
+Vivek Ranadivé|vivek ranadive
+Francoise Bettencourt Meyers
+Kim Pegula
+Jimmy Haslam
+Ingvar Kamprad
+Stanley Druckenmiller
+Philip Anschutz
+Fred Smith|frederick w. smith
+Kevin Systrom
 Alisher Usmanov
+Winklevoss twins|winklevoss
+Savitri Jindal
+Jerry Reinsdorf
+Robert F. Smith|robert smith
+Kirk Kerkorian
+Marc Rowan
+Patrice Motsepe
+Max Levchin
+Kerry Packer
+Rinat Akhmetov
+T. Boone Pickens|pickens
 Andrew Mellon|mellon
-Leland Stanford
+Jim Irsay
+Mike Ilitch
+Lamar Hunt
+Jim Sinegal
 Joe Tsai
-Oleg Deripaska
+Pierre Omidyar
+Gordon Getty
+Cyrus Poonawalla
+David Blitzer
+Leland Stanford
+David and Simon Reuben|reuben brothers
+Tom Werner
+H. L. Hunt|hl hunt
+Brian Roberts
+Jim Pattison
+Truett Cathy|s. truett cathy
 Henry Kravis
-John Doerr
-Mikhail Prokhorov
-John Malone|malone
+Rick Caruso
+Charles Schwab
+John Collison
+Denise DeBartolo York
+Chung Ju-yung
+Tobi Lütke|tobi lutke|tobias lutke
+Steve Forbes
+Johann Rupert
+Gerald Grosvenor|duke of westminster
+Xavier Niel
+John Fisher
+Robert Kuok
+Malcolm Glazer
+Chris Hohn
+Steve Tisch
+Mike Ashley
+The Hunt family|hunt family
+Paul Singer
+Philip Green
+Oleg Deripaska
+Bill Foley
+Lee Kun-hee
+Anders Holch Povlsen
+The Hinduja brothers|hinduja brothers|srichand hinduja
+Ted Leonsis|leonsis
+Ryan Smith
+Gianluigi Aponte
+Sheila Ford Hamp
 Mat Ishbia
-Paul Tudor Jones
-John Mars
+Dieter Schwarz
+David Thomson
+John Caudwell
+Gayle Benson
+Lukas Walton
 Tory Burch
-Sumner Redstone
-Penny Pritzker
-Micky Arison
+Arte Moreno
+Paul Tudor Jones
+Denise Coates
+Mikhail Prokhorov
+Leonard Lauder
+John Malone|malone
+Peter Guber
+Gordon Moore
+Joel Glazer
+Henry Samueli
+Thomas Peterffy
+Tadashi Yanai
+Dan Snyder|daniel snyder
+Susanne Klatten
+Howard Marks
+Zygi Wilf
+Jerry Yang
+Liliane Bettencourt
+Leonardo Del Vecchio
+Anthony Bamford
+Wes Edens
+Joe Gebbia
+Edward DeBartolo Jr.|eddie debartolo
+Avram Glazer
+The Hearst family|hearst family
+Ross Perot Jr.|ross perot jr
+Jody Allen
+Israel Englander
 Michael Saylor
+Nancy Walton Laurie
+David Steward
+Mike Cannon-Brookes
+Colin Huang
+Brian Acton
+Pony Ma|ma huateng
+Tom Gores
+Bernard Marcus|bernie marcus
+Jeffrey Lurie
+Stefan Quandt
+Theo Albrecht
+Cal McNair
+The Cargill family|cargill family
+Diddy
+Alexei Mordashov
+Sumner Redstone
+Robert Mercer
 Clark Hunt
-John Paulson
+Andrew Forrest|twiggy forrest
+Vincent Bolloré|vincent bollore
+Stewart Butterfield
+Abdul Samad Rabiu
+Sebastián Piñera|sebastian pinera
+Bob Johnson|robert l. johnson
+Alain Wertheimer
 Bill Koch
+John Paulson
+The Barclay brothers|barclay brothers
+Ion Țiriac|ion tiriac
+Yuri Milner
+Hal Steinbrenner
+Sheila Johnson
+Dan Cathy
+Bidzina Ivanishvili
+Stewart Resnick
+Garrett Camp
+Terry Gou
+J.P. McManus|jp mcmanus
+Robert Pera
+Thomas Pritzker
+Micky Arison
 Miuccia Prada
-Harold Hamm
-George Kaiser
+Tom Benson
+John Doerr
+Safra Catz
+Giovanni Ferrero
+Charles Dolan
+Penny Pritzker
+Bert Beveridge|tito beveridge|tito
+Ihor Kolomoisky
+Michael Platt
+David Green
+Ken Langone
+John Mara
+Bud Adams
+Lei Jun
+Christy Walton
+Clive Palmer
+Ricardo Salinas Pliego
+Amy Adams Strunk
+Donald Bren
+S.I. Newhouse|si newhouse
+Thomas Siebel|tom siebel
+George Roberts
+Andy Beal
 Brian Armstrong
+Uday Kotak
+David Einhorn
+John Magnier
+Graeme Hart
 Meg Whitman
-Leon Cooperman
+Daniel Loeb
+Julian Robertson
+Klaus-Michael Kühne|klaus-michael kuhne
+Anastasia Soare
+Frank Lowy
+David Shaw
+Naguib Sawiris
+Domenico Dolce
+Walter Annenberg
+Sam Zell
+Vladimir Potanin
+Nicky Oppenheimer
+Michele Ferrero
+Isabel dos Santos
+Reginald Lewis
+Cliff Asness
 Diane Hendricks
+Bob McNair
+Hasso Plattner
+Dermot Desmond
+John Menard Jr.|john menard
+John Arnold
+Seth Klarman
+Karl Albrecht
+Marian Ilitch
+Joseph Safra
+Kjeld Kirk Kristiansen
+Dee Haslam
+Richard Liu|liu qiangdong
+Galen Weston
+Harry Triguboff
+Larry Tanenbaum
+Malcolm Forbes
+Scott Farquhar
+Rich DeVos
+Louis Bacon
+Dean Spanos
+Red McCombs
+Eric Yuan
+Phil Ruffin
+Dietmar Hopp
+Rebekah Mercer
+Herb Kohl
+Guy Laliberté|guy laliberte
+Gérard Wertheimer|gerard wertheimer
+Bobby Murphy
+Ken Fisher
+Stefano Gabbana
+Michael Bidwill
+Patrick Drahi
+David Bonderman
+Mikhail Fridman
+Denis O'Brien|denis obrien
+Lynda Resnick
+Mitchell Rales
+Alejandro Santo Domingo
+Nelson Bunker Hunt
+Shari Redstone
 Steve Bisciotti
+Mohamed Mansour
+Mort Zuckerman
+Strive Masiyiwa
+Daryl Katz
+Jim Crane
+Iris Fontbona
+Mike Adenuga
+Jorge Paulo Lemann
+Hui Ka Yan|xu jiayin
+Marc Lasry
+David Filo
+Glen Taylor
+Anthony Pratt
+Harold Hamm
+Nathan Blecharczyk
+Charles Butt
+Vincent Viola
+Aneel Bhusri
+Bubba Cathy
+Ernesto Bertarelli
+David Duffield
+Tim Dunn
+Zhong Shanshan
+John Mars
+Thomas Frist Jr.|thomas frist
+George Kaiser
+Mo Ibrahim
+Wang Jianlin
+Farhad Moshiri
+Herb Simon
+Bruce Sherman
+John Fredriksen
+Clay Bennett
+Kelcy Warren
+Vagit Alekperov
+James Goodnight|jim goodnight
+Eli Broad
+Donald Newhouse
+David Murdock
+Robert Sarver
+Eike Batista
+Ned Johnson|edward c. johnson iii
+Leon Cooperman
+Wyc Grousbeck
+The Busch family|busch family
+Hiroshi Mikitani
+Stefan Persson
+Drew Houston
+Jeff Skoll
+Jeffery Hildebrand
+Harry Macklowe
+John Overdeck
+Anne Cox Chambers
+Juan Roig
+Dhanin Chearavanont
+Scott Cook
+Rocco Commisso
+Patrizio Bertelli
+Robin Li
+Richard Kinder
+Jon Stryker
+Jeremy Jacobs
+Francesco Aquilini
+Richard LeFrak
+Jerry Speyer
+William Ding|ding lei
+Bruce Kovner
+Gail Miller
+Forrest Mars Jr.|forrest mars
+Renzo Rosso
+Ray Lee Hunt
+Luciano Benetton
+Hans Rausing
+Ray Davis
+Rocky Wirtz
+Craig McCaw
+Petter Stordalen
+Jeff Vinik
+Peter Angelos
+Germán Larrea|german larrea
+H. Fisk Johnson|fisk johnson
+Eugene Melnyk
+Marijke Mars
+Pat Stryker
+Diego Della Valle
+Pete Coors
+Serge Dassault
+Peter Hargreaves
+Drayton McLane
+Gustavo Cisneros
+Luis Carlos Sarmiento
+Robert Rowling
+Georg Schaeffler
+Lorenzo Mendoza
+Leslie Alexander
+Antti Herlin
+Carl Cook
+Chase Coleman
+Blair Parry-Okeden
+Marcel Herrmann Telles
+Jim Kennedy
+Olav Thon
+Tom Ricketts
+August von Finck
+Rafael del Pino
 """, ['Name a famous billionaire (real people, living or dead)'], MIX)
 simple('chris', """
 Chris Pratt
