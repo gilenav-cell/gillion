@@ -10807,238 +10807,582 @@ _rare_turn('Name a movie that came out before 1980', POP, 'd_pre80movies', """
 The Godfather|godfather
 Star Wars|a new hope|star wars a new hope
 Rocky
-Gone with the Wind
 The Wizard of Oz|wizard of oz
 Jaws
-The Sound of Music|sound of music
+Gone with the Wind
 Casablanca
-Alien
+The Sound of Music|sound of music
 Grease
-The Exorcist|exorcist
-Apocalypse Now
 Psycho
-2001: A Space Odyssey|2001 a space odyssey|2001
-Citizen Kane
-A Clockwork Orange|clockwork orange
-Taxi Driver
+Alien
+The Exorcist|exorcist
 Mary Poppins
-The Godfather Part II|godfather part ii|godfather 2|the godfather 2
+Citizen Kane
 Willy Wonka & the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
+Apocalypse Now
+Snow White and the Seven Dwarfs|snow white
+It's a Wonderful Life|its a wonderful life
+Taxi Driver
+2001: A Space Odyssey|2001 a space odyssey|2001
+Halloween
+A Clockwork Orange|clockwork orange
+The Godfather Part II|godfather part ii|godfather 2|the godfather 2
 One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
 Lawrence of Arabia
 The Graduate|graduate
-Halloween
-Snow White and the Seven Dwarfs|snow white
-It's a Wonderful Life|its a wonderful life
 Chinatown
 Ben-Hur|ben hur
+Fantasia
+The Jungle Book|jungle book
+Breakfast at Tiffany's|breakfast at tiffanys
 12 Angry Men|twelve angry men
 Dr. Strangelove|dr strangelove
-Breakfast at Tiffany's|breakfast at tiffanys
-The Deer Hunter|deer hunter
-The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre
-Fantasia
-The Good, the Bad and the Ugly|the good the bad and the ugly|good bad and ugly
-American Graffiti
-North by Northwest
-Kramer vs. Kramer|kramer vs kramer
-The Jungle Book|jungle book
-Midnight Cowboy
-Close Encounters of the Third Kind|close encounters
-Saturday Night Fever
-Some Like It Hot
-The Ten Commandments|ten commandments
-Singin' in the Rain|singin in the rain|singing in the rain
-Carrie
-Blazing Saddles
 One Hundred and One Dalmatians|101 dalmatians
-Butch Cassidy and the Sundance Kid|butch cassidy
-Animal House|national lampoon's animal house|national lampoons animal house
-Planet of the Apes
-Deliverance
-Once Upon a Time in the West
-Rosemary's Baby|rosemarys baby
-The Bridge on the River Kwai|bridge on the river kwai
 Bambi
-Roman Holiday
-To Kill a Mockingbird
-Monty Python and the Holy Grail|holy grail|monty python
-The Great Escape|great escape
-Bonnie and Clyde
-The Sting|sting
-Superman
-A Fistful of Dollars|fistful of dollars
-West Side Story
+The Ten Commandments|ten commandments
+North by Northwest
+Singin' in the Rain|singin in the rain|singing in the rain
+Butch Cassidy and the Sundance Kid|butch cassidy
+Some Like It Hot
+Planet of the Apes
+American Graffiti
 Sleeping Beauty
-The Rocky Horror Picture Show|rocky horror picture show|rocky horror
-Easy Rider
 Pinocchio
+The Deer Hunter|deer hunter
+Midnight Cowboy
+Roman Holiday
+Cinderella
+Kramer vs. Kramer|kramer vs kramer
+Close Encounters of the Third Kind|close encounters
+The Good, the Bad and the Ugly|the good the bad and the ugly|good bad and ugly
+Saturday Night Fever
+West Side Story
+Peter Pan
+Blazing Saddles
+To Kill a Mockingbird
+Animal House|national lampoon's animal house|national lampoons animal house
+Bonnie and Clyde
+The Texas Chain Saw Massacre|texas chainsaw massacre|texas chain saw massacre
+The Sting|sting
+Monty Python and the Holy Grail|holy grail|monty python
 Rear Window
-Doctor Zhivago|dr zhivago
-Soylent Green
+Lady and the Tramp
+Easy Rider
+Superman
 The Birds|birds
+Once Upon a Time in the West
+Carrie
+The Bridge on the River Kwai|bridge on the river kwai
+Dumbo
+Alice in Wonderland
+Deliverance
+The Great Escape|great escape
+A Fistful of Dollars|fistful of dollars
+Rosemary's Baby|rosemarys baby
+My Fair Lady
+Life of Brian|monty python's life of brian
+Smokey and the Bandit
+King Kong
+Rocky II|rocky 2
+Doctor Zhivago|dr zhivago
+Night of the Living Dead
+Dirty Harry
 Spartacus
 Dr. No|dr no
-Peter Pan
-Night of the Living Dead
-Cinderella
-Smokey and the Bandit
-Life of Brian|monty python's life of brian
-The Warriors|warriors
-Lady and the Tramp
-Rocky II|rocky 2
-Dirty Harry
-Goldfinger
-My Fair Lady
-Dumbo
-Dog Day Afternoon
-Alice in Wonderland
-The French Connection|french connection
-Nosferatu
-The Magnificent Seven|magnificent seven
-Cleopatra
-Metropolis
-The Searchers|searchers
-King Kong
-Seven Samurai
 Young Frankenstein
+The Magnificent Seven|magnificent seven
+The French Connection|french connection
+Soylent Green
+Goldfinger
 M*A*S*H|mash
-Invasion of the Body Snatchers
-Cabaret
-The Omen|omen
-Mad Max
+Cleopatra
+The Warriors|warriors
 Annie Hall
+The Searchers|searchers
+The Omen|omen
+The Rocky Horror Picture Show|rocky horror picture show|rocky horror
+Cabaret
 Love Story
-Cool Hand Luke
-Barry Lyndon
-All the President's Men|all the presidents men
-Chitty Chitty Bang Bang
-Logan's Run|logans run
-Network
-The Dirty Dozen|dirty dozen
 Vertigo
-On the Waterfront
-The Way We Were|way we were
+Nosferatu
+Metropolis
+Mad Max
+Invasion of the Body Snatchers
+Seven Samurai
 Frankenstein
-Escape from Alcatraz
-Sunset Boulevard|sunset blvd
-From Here to Eternity
-The Aristocats|aristocats
-Enter the Dragon
+Cool Hand Luke
+Dog Day Afternoon
+The Dirty Dozen|dirty dozen
+Logan's Run|logans run
 Dracula
-Star Trek: The Motion Picture|star trek the motion picture|star trek
 Patton
+Escape from Alcatraz
+The Way We Were|way we were
+All the President's Men|all the presidents men
+Network
+Star Trek: The Motion Picture|star trek the motion picture|star trek
 The Towering Inferno|towering inferno
 The Poseidon Adventure|poseidon adventure
-Dawn of the Dead
+Chitty Chitty Bang Bang
 The Pink Panther|pink panther
+From Here to Eternity
 High Noon
-Godzilla
 Fiddler on the Roof
-Live and Let Die
-The Conversation|conversation
+Dawn of the Dead
+On the Waterfront
+Enter the Dragon
+Godzilla
+The Aristocats|aristocats
 The Muppet Movie|muppet movie
-The Maltese Falcon|maltese falcon
-From Russia with Love
-Westworld
+Sunset Boulevard|sunset blvd
 Jaws 2
-Rebel Without a Cause
-The Bad News Bears|bad news bears
+Westworld
 True Grit
+Barry Lyndon
+The Wicker Man
 The Day the Earth Stood Still|day the earth stood still
-Serpico
-In the Heat of the Night
-Robin Hood
-Thunderball
-All About Eve
-The Philadelphia Story|philadelphia story
-The Third Man|third man
-Giant
+The Bad News Bears|bad news bears
+The Maltese Falcon|maltese falcon
 Old Yeller
+Live and Let Die
+Serpico
 The Parent Trap|parent trap
-Funny Girl
-The Seventh Seal|seventh seal
+Stalker
+Rebel Without a Cause
+The Philadelphia Story|philadelphia story
+Giant
+From Russia with Love
 A Star Is Born|star is born
-Rashomon
-Mean Streets
-Midnight Express
-The Rescuers|rescuers
-A Streetcar Named Desire|streetcar named desire
-The Longest Day|longest day
-The Jerk|jerk
-Yellow Submarine
+Robin Hood
+Funny Girl
+The Spy Who Loved Me
+The Guns of Navarone
+All About Eve
 Bedknobs and Broomsticks
-The Great Dictator|great dictator
-East of Eden
-The King and I|king and i
+The Jerk|jerk
+Mean Streets
+The Conversation|conversation
+Thunderball
+In the Heat of the Night
+Yellow Submarine
+The Rescuers|rescuers
+The Man with the Golden Gun
+A Streetcar Named Desire|streetcar named desire
+Moonraker
+On Her Majesty's Secret Service
+Casino Royale (1967)
 Tommy
 Arsenic and Old Lace
-The Last Picture Show|last picture show
-Swiss Family Robinson
-The Apartment|apartment
-Oklahoma!|oklahoma
-Double Indemnity
-Pete's Dragon|petes dragon
-Guess Who's Coming to Dinner|guess whos coming to dinner
-Strangers on a Train
-Rebecca
-The African Queen|african queen
+The Longest Day|longest day
+The Great Dictator|great dictator
+A Bridge Too Far
+The Best Years of Our Lives
+Song of the South
+The King and I|king and i
+Midnight Express
+Rashomon
+The Seventh Seal|seventh seal
+You Only Live Twice
+The Third Man|third man
 The Sword in the Stone|sword in the stone
-Oliver!|oliver
+Swiss Family Robinson
+Double Indemnity
+The Producers
+The African Queen|african queen
+The Outlaw Josey Wales
+Badlands
+The Apartment|apartment
+The Last Picture Show|last picture show
+Duel
+Guess Who's Coming to Dinner|guess whos coming to dinner
 A Hard Day's Night|a hard days night
-The Love Bug|love bug|herbie
+Solaris
+Pete's Dragon|petes dragon
+East of Eden
+Oliver!|oliver
 It Happened One Night
+For a Few Dollars More
+The Day of the Jackal
+Diamonds Are Forever
+It's a Mad, Mad, Mad, Mad World|its a mad mad mad mad world
 Airport
-Manhattan
-Up in Smoke
+THX 1138
+Bullitt
+Three Days of the Condor
 Harvey
-8½|8 1/2
+Oklahoma!|oklahoma
+Paths of Glory
+Rebecca
+Laura
+Strangers on a Train
+The Love Bug|love bug|herbie
+Aguirre, the Wrath of God
 Shane
+Marathon Man
+Scarface (1932)
+Manhattan
+Yojimbo
+8½|8 1/2
+Kelly's Heroes|kellys heroes
+The Manchurian Candidate
+The Wiz
 Forbidden Planet
-La Dolce Vita
-Freaky Friday
-Harold and Maude
+Charade
+The Lord of the Rings (1978)
 Paper Moon
+Harold and Maude
+Spellbound
+La Dolce Vita
+Up in Smoke
 Being There
-The Music Man|music man
+Suspiria
+Days of Heaven
 Tora! Tora! Tora!|tora tora tora
+Zulu
+The Battle of Algiers
+The Killing
+Don't Look Now
 Rio Bravo
-Hair
-Miracle on 34th Street
-Mr. Smith Goes to Washington|mr smith goes to washington
+A Man for All Seasons
+High Plains Drifter
+The Misfits
+All Quiet on the Western Front
+Imitation of Life
+Gaslight
+Papillon
+Who's Afraid of Virginia Woolf?|whos afraid of virginia woolf
+The Music Man|music man
 Five Easy Pieces
+Meet Me in St. Louis
+Jason and the Argonauts
+The Big Sleep
 Stagecoach
-Charlotte's Web|charlottes web
-Woodstock
+Sabrina
+Freaky Friday
+The Lion in Winter
+Breathless
+Rope
+The Amityville Horror
+Hair
+Touch of Evil
+Mr. Smith Goes to Washington|mr smith goes to washington
+Where Eagles Dare
+Miracle on 34th Street
+Anatomy of a Murder
+The Italian Job
+Tokyo Story
 Dial M for Murder
-An American in Paris|american in paris
+Zardoz
+The Hills Have Eyes
+What's Up, Doc?|whats up doc
+The Man Who Shot Liberty Valance
+The Last Waltz
+Blow-Up|blowup
+Persona
+Slap Shot
+El Dorado
+Grand Hotel
 Norma Rae
-Modern Times
-White Christmas
-City Lights
-The Jazz Singer|jazz singer
+Murder on the Orient Express
+Klute
+The Hustler
+The Wild Bunch
+The 39 Steps
+Seven Brides for Seven Brothers
 Bicycle Thieves
-20,000 Leagues Under the Sea|20000 leagues under the sea
-Heaven Can Wait
+Judgment at Nuremberg
+The Jazz Singer|jazz singer
+The Haunting
+Watership Down
+Breaking Away
+Seven Days in May
+Midway
+The Adventures of Ichabod and Mr. Toad
+Charlotte's Web|charlottes web
 The China Syndrome|china syndrome
 The Thing from Another World
-Nashville
+Bride of Frankenstein
+Black Christmas
+An American in Paris|american in paris
+The Mummy
+The Man Who Knew Too Much
+The Caine Mutiny
+Every Which Way but Loose
+Gigi
 Notorious
-Duck Soup
+Creature from the Black Lagoon
+The Seven Year Itch
+20,000 Leagues Under the Sea|20000 leagues under the sea
+The Man Who Would Be King
+Gentlemen Prefer Blondes
+Heaven Can Wait
+Modern Times
+The Longest Yard
+Nashville
+The Omega Man
+Death Race 2000
+The Blob
+The Grapes of Wrath
+Magnum Force
+The Quiet Man
+Ikiru
+Splendor in the Grass
 The Treasure of the Sierra Madre|treasure of the sierra madre
-Pollyanna
-Coming Home
-Earthquake
+Hello, Dolly!
+Witness for the Prosecution
+The Sugarland Express
+Marnie
+White Christmas
+City Lights
+Shaft
+Silent Running
+Shadow of a Doubt
+The Hobbit (1977)
+Phantasm
+An Affair to Remember
+The Kentucky Fried Movie
+Jesus Christ Superstar
+Hang 'Em High
+The Three Caballeros
+The Fly
+The Many Adventures of Winnie the Pooh
+Them!
+House on Haunted Hill
+Mildred Pierce
+The Odd Couple
+The Black Hole
+To Sir, with Love
+The Postman Always Rings Twice
+The 400 Blows
+Throne of Blood
+Death on the Nile
+Z
+Battle of Britain
+The Great Gatsby
+The Innocents
 To Catch a Thief
-The Shaggy Dog|shaggy dog
+Get Carter
+The Parallax View
+Brian's Song|brians song
+The Shootist
+The Buddy Holly Story
+Coming Home
+Fat City
+A Place in the Sun
+The Thin Man
+The Nutty Professor
+Fantastic Voyage
+Julia
+Woodstock
+The Time Machine
+Alfie
+You Can't Take It with You
+Pollyanna
+Murder by Death
+How Green Was My Valley
 Bye Bye Birdie
+Twelve O'Clock High
+Top Hat
+A Shot in the Dark
+Foul Play
+Stalag 17
+The Three Musketeers
+The Andromeda Strain
+Quo Vadis
+Out of the Past
+Meatballs
+To Have and Have Not
+Niagara
+The Public Enemy
+Barefoot in the Park
 His Girl Friday
-The General|general
+Vanishing Point
+The Goodbye Girl
+McLintock!
+The Ipcress File
+El Cid
+South Pacific
+Rollerball
+The Adventures of Robin Hood
 Bringing Up Baby
+The Greatest Story Ever Told
+Convoy
+The War of the Worlds
+Rio Lobo
+Cat on a Hot Tin Roof
+Capricorn One
+Red River
+Treasure Island
+Fail Safe
+La Strada
+Earthquake
+Sgt. Pepper's Lonely Hearts Club Band
+The General|general
+Escape to Witch Mountain
+The Wolf Man
+The Return of the Pink Panther
+Hud
+Lifeboat
+The Invisible Man
+The Paper Chase
+The Lost Weekend
+Sleuth
+Same Time, Next Year
+The 7th Voyage of Sinbad|the seventh voyage of sinbad
+Suspicion
 The Kid|kid
-The Gold Rush|gold rush
-Safety Last!|safety last
+Funny Face
+Wild Strawberries
+Oh, God!
+Saludos Amigos
+The Incredible Shrinking Man
+Animal Farm
+The Rose
+Sullivan's Travels|sullivans travels
+Those Magnificent Men in Their Flying Machines
+One Million Years B.C.
+Guys and Dolls
+Cooley High
+When a Stranger Calls
+Inherit the Wind
+Foxy Brown
+Wuthering Heights
+House of Wax
+Camelot
+The Great Race
+Frenzy
+How to Marry a Millionaire
+The Lady Eve
+Becket
+Robin and Marian
 Help!|help
+National Velvet
+The Absent-Minded Professor
+Yankee Doodle Dandy
+Key Largo
+Mister Roberts
+Mutiny on the Bounty
+Father of the Bride
+Grand Prix
+The Shaggy Dog|shaggy dog
+The Alamo
+Angels with Dirty Faces
+Viva Las Vegas
+Great Expectations
+The Green Berets
+Gone in 60 Seconds
+The French Connection II
+White Heat
+Super Fly
+Interiors
+Coffy
+Kiss Me Deadly
+The Wind and the Lion
+The Wrong Man
+Journey to the Center of the Earth
+An Unmarried Woman
+Sergeant York
+Rock 'n' Roll High School
+A Man and a Woman
+Lilies of the Field
+Days of Wine and Roses
+High Anxiety
+Village of the Damned
+Duck Soup
+Let It Be
+Magical Mystery Tour
+Big Jake
+The Gold Rush|gold rush
+Oliver Twist
+Car Wash
+Jailhouse Rock
+The Defiant Ones
+Melody Time
+Two-Lane Blacktop
+River of No Return
+The Robe
+The Turning Point
+Darby O'Gill and the Little People|darby ogill and the little people
+California Suite
+The Champ
+Silent Movie
+Blacula
+Blue Hawaii
+The Lady from Shanghai
+Gimme Shelter
+Jules and Jim
+That Darn Cat!
+The Endless Summer
+The Incredible Journey
+Corvette Summer
+Little Caesar
+Mr. Deeds Goes to Town
+The Great Train Robbery
+Babes in Toyland
+Gunga Din
+Captain Blood
+Peyton Place
+Going My Way
+Ivanhoe
+Safety Last!|safety last
+Lady Sings the Blues
+42nd Street
+Sleeper
+King of Kings
+Le Mans
+Ninotchka
+Pillow Talk
+Mahogany
+Monty Python's And Now for Something Completely Different|and now for something completely different
+Sounder
+Holiday Inn
+Thank God It's Friday
+Gidget
+Carousel
+Love Me Tender
+The In-Laws
+The Apple Dumpling Gang
+North Dallas Forty
+Adam's Rib|adams rib
+Sands of Iwo Jima
+Picnic
+Herbie Rides Again
+The Band Wagon
+Pride of the Yankees|the pride of the yankees
+The Bishop's Wife|the bishops wife
+The Bad News Bears in Breaking Training
+The Mark of Zorro
+Godspell
+Bus Stop
+The Bells of St. Mary's
+Bang the Drum Slowly
+King Creole
+The Yearling
+Bananas
+Where the Boys Are
+Meet John Doe
+Captains Courageous
+A Raisin in the Sun
+Scrooge
+Gulliver's Travels|gullivers travels
+Take the Money and Run
+Davy Crockett, King of the Wild Frontier|davy crockett
+Jane Eyre
+Knute Rockne, All American|knute rockne
+Swing Time
+Lassie Come Home
+Beach Blanket Bingo
+Blackbeard's Ghost|blackbeards ghost
+Easter Parade
+Boys Town
+The Out-of-Towners
+Kidnapped
+Johnny Tremain
+The Lady Vanishes
+The Man in the Iron Mask
+A Christmas Carol
+Winning
+The Bellboy
 """, """
 The Empire Strikes Back|empire strikes back
 Raiders of the Lost Ark
