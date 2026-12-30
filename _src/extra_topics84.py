@@ -18942,149 +18942,356 @@ Karl
 
 _rare_turn("Name a song with a woman's first name in the title", 'Music', 'd_namesongs', """
 Billie Jean
-Layla
-Hey There Delilah
 Sweet Caroline
-Proud Mary
-Come On Eileen
+Hey There Delilah
+Layla
 Jolene
-The Fate of Ophelia|fate of ophelia
-Eleanor Rigby
-Mary Had a Little Lamb
+Come On Eileen
+Proud Mary
 Roxanne
+The Fate of Ophelia|fate of ophelia
+Mary Had a Little Lamb
+Eleanor Rigby
 Rosanna
-Lucy in the Sky with Diamonds|lucy in the sky
-Gloria
 Jessie's Girl|jessies girl
-Lola
-Rhiannon
+Gloria
+Lucy in the Sky with Diamonds|lucy in the sky
 Dear Prudence
-Brandy (You're a Fine Girl)|brandy
-867-5309/Jenny|jenny|867-5309
 Michelle
+Rhiannon
+Lola
+Barbara Ann
+Angie
+Brandy (You're a Fine Girl)|brandy
+Sara|sara smile
+Mony Mony
+Peggy Sue
+867-5309/Jenny|jenny|867-5309
 Valerie
 Stacy's Mom|stacys mom
-Mony Mony
-Angie
-Barbara Ann
-Sara|sara smile
-Dirty Diana
 Elizabeth Taylor
-Delta Dawn
-Mary, Mary, Quite Contrary|mary mary quite contrary
-Peggy Sue
-My Sharona
-Georgia on My Mind
-Iris
-Mary Jane's Last Dance|mary janes last dance
-Mandy
 Beth
-Long Tall Sally
-Hailie's Song|hailies song
-Bette Davis Eyes
-Annie's Song|annies song
-Help Me, Rhonda|help me rhonda
-Suzanne
+Mandy
 Julia
-Cecilia
-Clementine|oh my darling clementine
-Ruby Tuesday
-Runaround Sue
-Maggie May
-Sweet Jane
-Donna
-Barbara Streisand|barbra streisand
-Jenny from the Block
+Delta Dawn
+Long Tall Sally
+Help Me, Rhonda|help me rhonda
 Lovely Rita
-Maria Maria
-Wendy
+Dirty Diana
+Maggie May
+Runaround Sue
+Mary Jane's Last Dance|mary janes last dance
 Martha My Dear
-Sherry|oh sherrie
+Georgia on My Mind
 Good Golly, Miss Molly|good golly miss molly
-Chiquitita
-Maybellene
+Mary, Mary, Quite Contrary|mary mary quite contrary
+Donna
+Cecilia
+Suzanne
+Sherry|oh sherrie
+Sweet Jane
 Amanda
-Oh! Susanna|oh susanna
-Black Betty
+Jenny from the Block
+Annie's Song|annies song
+My Sharona
+Maybellene
+Ruby Tuesday
 Diana
-Amie
-Maria
-Mustang Sally
-Maggie Mae
 Carrie|carrie anne
-Polly
-Goodnight, Irene|goodnight irene
-Janie's Got a Gun|janies got a gun
+Maria Maria
+Iris
+Amie
+Clementine|oh my darling clementine
+Bette Davis Eyes
+Chiquitita
 Oh! Carol|oh carol
 Wake Up Little Susie
+Maria
+Hailie's Song|hailies song
+Wendy
+Mustang Sally
 Sweet Melissa|melissa
+Oh! Susanna|oh susanna
+Oh Sheila
+Along Comes Mary
+The Wind Cries Mary|wind cries mary
 Ruby, Don't Take Your Love to Town|ruby dont take your love to town
 Cracklin' Rosie|cracklin rosie
 Elvira
-The Wind Cries Mary|wind cries mary
-Along Comes Mary
-Oh Sheila
+Lucille
+Barbara Streisand|barbra streisand
+Maggie Mae
 Nikita
-Hazel
+Sweet Georgia Brown
+Alison
+Goodnight, Irene|goodnight irene
+Polly
+Janie's Got a Gun|janies got a gun
+Black Betty
+Mary, Did You Know?|mary did you know
+Ruby
+Mame
+Angie Baby
 Sadie Hawkins Dance
 Delilah
-Mame
-Sweet Georgia Brown
-Peg
-Lucille
-Alison
-Ruby
-Suite: Judy Blue Eyes|judy blue eyes
-Mary, Did You Know?|mary did you know
-Caroline, No|caroline no
-Kim
+Frances Farmer Will Have Her Revenge on Seattle
+Mary's Song (Oh My My My)|mary's song
+Daisy Bell|daisy daisy
 Hello, Dolly!|hello dolly
-Evangeline
-Windy
-Angie Baby
+Caroline, No|caroline no
 Lay Down Sally
-Betty
+Molly Malone
+Kim
+Windy
+Judy Is a Punk
+Peg
+Hazel
 Sweet Virginia
-Jessica
+My Bonnie Lies over the Ocean|my bonnie
+Candy's Room
+Suite: Judy Blue Eyes|judy blue eyes
 Pictures of Lily
+Helena
+Margaret
+Minnie the Moocher
+Betty
+Susie Q
+Evangeline
 Brenda's Got a Baby|brendas got a baby
-Darling Nikki
-Rosalita
-Jane Says
+Ride Sally Ride
+See Emily Play
 Veronica
-Emily
-Take a Letter Maria
-Athena
+Jane Says
+Romeo and Juliet
+Love Grows (Where My Rosemary Goes)|love grows where my rosemary goes
+Jessica
+Sexy Sadie
+Walk Away Renée|walk away renee
+Grace Kelly
 Elenore
+Darling Nikki
+Sally Can't Dance
+Georgy Girl
+Sylvia's Mother
 Rosa Parks
+Polythene Pam
+Kayleigh
+The Ballad of Lucy Jordan
+Take a Letter Maria
+Maggie's Farm
+Jane
 Josie
-Sweet Adeline
-Ave Maria
+Athena
+Marianne
+Emily
+Whole Lotta Rosie
+Roxanne Roxanne
+So Long, Marianne|so long marianne
 Marjorie
-Miss Polly Had a Dolly
-Matilda|waltzing matilda
+Think of Laura
 Judy in Disguise
-Linus and Lucy
-Meet Virginia
-Sweet Lorraine
+Candy Girl
+Miss Polly Had a Dolly
+Dominique
 Charlotte Sometimes
-Annie
-Anna (Go to Him)|anna
-Laura
-Corrina, Corrina|corrina corrina
+Sweet Adeline
+Shannon
+Jackie Blue
+Meet Virginia
+Mona Lisa
+Frankie and Johnny
+Linus and Lucy
+Hello Mary Lou
+Nellie the Elephant
+They Call the Wind Maria
 Carolina
+Laura
+Anna (Go to Him)|anna
+Corrina, Corrina|corrina corrina
+Clair
+Tell Laura I Love Her
 Visions of Johanna
+Annie
+Monica
+Cathy's Clown
 Denise|denis
+Mona Lisas and Mad Hatters
+Lara's Theme
+Carmelita
+Lydia the Tattooed Lady
+Lady Jane
+Ana Ng
+Ave Maria
+Matilda|waltzing matilda
+Stella by Starlight
+Polly Wolly Doodle
+Jenny Was a Friend of Mine
+Joanna
+How Do You Solve a Problem Like Maria?|how do you solve a problem like maria
+Rosalita
+Virginia Plain
+Dizzy Miss Lizzy
+Liza with a Z
+Kathy's Song
+Tessie
+Althea
+Victoria
+Lily, Rosemary and the Jack of Hearts
+Bianca
+Helen Wheels
+Sheena Is a Punk Rocker
 Josephine
-Olivia
-Sweet Annie
-Dorothea
-Diane|jack and diane|jack & diane
+Mary Jane
+Sally Cinnamon
+Carey
+Jeanie with the Light Brown Hair|jeannie with the light brown hair
+Isobel
+Candy Says
+Valleri
+Jamie's Cryin'|jamie's crying
+Christine Sixteen
+Fanny (Be Tender with My Love)|fanny
 Ophelia
-Amy
+Olivia
+Little Jeannie
+Jean
+Chelsea Morning
+Joanne
+Emma
+Lorena
+Pamela
+Kylie
+Sweet Annie
+Lyla
+Stephanie Says
+Tammy
+Candida
+Jennifer Juniper
+Cara Mia
+For Emily, Whenever I May Find Her|for emily
+Heather
+Jessie
+Aubrey
+Jennifer Eccles
+Ruby Baby
+Diane|jack and diane|jack & diane
+Bony Moronie
+Sally Go 'Round the Roses|sally go round the roses
+Billie Eilish
+Farewell, Angelina|farewell angelina
+Sarah
 Tracy
+Judy's Turn to Cry
+Dorothea
+Pearl's a Singer
+Daisy Jane
+Sweet Lorraine
+Queen Jane Approximately
+Vera
+Annie Laurie
+Marlene on the Wall
+I'll Take You Home Again, Kathleen|i'll take you home again kathleen
+Belle
+Marie Laveau
+Bernadette
+Peggy Sue Got Married
+Sandy
+Joan of Arc
+Sylvia
+Linda
+Lorelei
+Bobby Jean
+Amy
+Deirdre
+Nancy (With the Laughing Face)|nancy
 Sheila
+Cassidy
+Christine
+Caroline
+Arabella
+Sweet Betsy from Pike
+Emmylou
+Cindy
+Sally MacLennane
+Little Queenie
+Kelly Watch the Stars
+Dinah
+Cassandra
+Cleopatra
+Ariel
+To Ramona
+Kitty
+Laura Palmer
+Second Hand Rose
+Carol
+Renee
+Patricia
+Debra
+Louise
+Nadine
+Absolutely Sweet Marie
+Susannah's Still Alive
+Peg o' My Heart|peg of my heart
+Claudette
+Jezebel
+Juliet
+Nathalie
+Charlene
+Annie, I'm Not Your Daddy|annie i'm not your daddy
+Francine
+Nina, Pretty Ballerina
+Cindy Incidentally
+Bertha
+Rose Marie
+Elaine
+Oh Julie
 Angelina
+Dawn (Go Away)|dawn
+Jackie
+Carmen
+Jasmine
+Tina Marie
+Molly
+Sherry Darling
+Diane Young
+Desiree
+Sadie
+Eleanor Put Your Boots On
+Stella Blue
+Lulu's Back in Town
+Cindy, Oh Cindy
+Liza (All the Clouds'll Roll Away)|liza
+Margie
+Ginny Come Lately
+Bobbie Sue
+Hey Julie
+Gigi
+Lydia
+Henrietta
+Sally
+Susan
+Deanna
+Angela
+Maxine
+Tina
+Belinda
+Donna the Prima Donna
+Rita May
+Chloe (You're the One I Want)|chloe
+Juanita
+Geraldine
+Ramona
+Debbie
+Kate
+Nina
+Susie Darlin'|susie darling
+Gina
+Kathleen
+Eva
+Mary Queen of Arkansas
+Penelope
+Samantha
+Norma Jean Riley
 """, """
 Hey Jude
 Johnny B. Goode|johnny b goode
