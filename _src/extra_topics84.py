@@ -34081,237 +34081,917 @@ Stan
 """)
 
 _rare_turn('Name a video game for PlayStation or Xbox', POP, 'd_psxbox', """
-Grand Theft Auto|gta|gta v|gta 5|grand theft auto v
-Call of Duty|cod|modern warfare|black ops|warzone
 Minecraft
+Grand Theft Auto|gta|gta v|gta 5|grand theft auto v
 Fortnite
 Red Dead Redemption|red dead redemption 2|red dead
-Resident Evil
-Assassin's Creed|assassins creed
-Fallout|fallout 4|fallout 3
 Elden Ring
-The Elder Scrolls V: Skyrim|skyrim|elder scrolls
-Mortal Kombat
+Fallout|fallout 4|fallout 3
 The Last of Us|last of us
-Uncharted
 God of War
-Ratchet & Clank|ratchet and clank
-Cyberpunk 2077|cyberpunk
+The Elder Scrolls V: Skyrim|skyrim|elder scrolls
+Uncharted
 Spider-Man|marvel's spider-man|spiderman
-Baldur's Gate 3|baldurs gate 3|baldurs gate
-The Witcher 3|witcher 3|the witcher
-Ghost of Tsushima
-Crash Bandicoot|crash
-Metal Gear Solid|metal gear
 Halo
-Need for Speed
+Resident Evil
+Call of Duty|cod|modern warfare|black ops|warzone
 FIFA|ea fc|ea sports fc
+Metal Gear Solid|metal gear
+Assassin's Creed|assassins creed
+Cyberpunk 2077|cyberpunk
+Ghost of Tsushima
+Gran Turismo
+The Witcher 3|witcher 3|the witcher
+Baldur's Gate 3|baldurs gate 3|baldurs gate
 Bloodborne
-Wolfenstein
-Tekken
-Doom
-Roblox
-Hogwarts Legacy
-Persona 5|persona
-Yakuza|like a dragon
+Madden|madden nfl
+Final Fantasy|final fantasy vii|final fantasy 7
 Battlefield
 Horizon Zero Dawn|horizon
-Gran Turismo
-Final Fantasy|final fantasy vii|final fantasy 7
-Madden|madden nfl
+Hogwarts Legacy
+Forza|forza horizon|forza motorsport
+Doom
+Tomb Raider
+Sekiro
+Spyro the Dragon|spyro
+Street Fighter
 Fable
+Mortal Kombat
+Persona 5|persona
+Kingdom Hearts
+Yakuza|like a dragon
+Jak and Daxter
+Splinter Cell
+Twisted Metal
+Gears of War|gears
 Batman: Arkham Asylum|batman arkham|arkham city|arkham knight|arkham asylum
 Half-Life|half life
-Sekiro
-Tomb Raider
-Death Stranding
-Street Fighter
-Hollow Knight
-Spyro the Dragon|spyro
-Twisted Metal
-Forza|forza horizon|forza motorsport
-Far Cry
-Splinter Cell
-Control
-Kingdom Hearts
-Stardew Valley
-Jak and Daxter
-Until Dawn
-PUBG|playerunknown's battlegrounds
-Astro Bot
-Shadow of the Colossus
-Silent Hill
-Starfield
-Detroit: Become Human|detroit become human
 Dark Souls
-L.A. Noire|la noire
-Gears of War|gears
-Clair Obscur: Expedition 33|expedition 33|clair obscur
-NBA 2K|2k
+Roblox
 Sly Cooper
 Borderlands
-Bully
-Rainbow Six Siege|rainbow six
+Silent Hill
 Rocket League
-Alan Wake
-Star Wars Jedi: Fallen Order|jedi fallen order|jedi survivor
-Guitar Hero
+Hollow Knight
+Death Stranding
+Rainbow Six Siege|rainbow six
 Destiny|destiny 2
+Starfield
+Stardew Valley
 BioShock|bioshock
-Black Myth: Wukong|black myth wukong
-Portal|portal 2
-Genshin Impact
-It Takes Two
-Hades
-Ghost Recon
-Sleeping Dogs
+PUBG|playerunknown's battlegrounds
 Apex Legends|apex
-Helldivers 2|helldivers
-Cuphead
+Control
+Ghost Recon
+Star Wars Jedi: Fallen Order|jedi fallen order|jedi survivor
+Portal|portal 2
+L.A. Noire|la noire
+Hades
+Bully
+Crash Bandicoot|crash
+Alan Wake
 Diablo
-Dishonored
+Helldivers 2|helldivers
+Detroit: Become Human|detroit become human
+Cuphead
+Sleeping Dogs
 Overwatch
-Mafia
-Ghost of Yotei|ghost of yōtei
-The Walking Dead|telltale's the walking dead
-Nier: Automata|nier automata|nier
-Days Gone
 Mass Effect
-Max Payne
+It Takes Two
+Clair Obscur: Expedition 33|expedition 33|clair obscur
+Mafia
 Among Us
-Heavy Rain
-Marvel Rivals
-Stellar Blade
-Monster Hunter
-Sea of Thieves
+Black Myth: Wukong|black myth wukong
+Days Gone
+Max Payne
+Genshin Impact
 Left 4 Dead
-Watch Dogs
+Sea of Thieves
 Hitman
+Watch Dogs
+Wolfenstein
+Heavy Rain
 Dragon Age
+Tekken
+Nier: Automata|nier automata|nier
+Ratchet & Clank|ratchet and clank
 Devil May Cry
-God of War Ragnarok|ragnarok
+Stellar Blade
+Marvel Rivals
 Dead Space
 Journey
 Tony Hawk's Pro Skater|tony hawk pro skater|tony hawk
-Indiana Jones and the Great Circle|indiana jones
-Alan Wake 2
+Ghost of Yotei|ghost of yōtei
 Infamous|inFAMOUS
+Far Cry
 Burnout
-Dying Light
-Onimusha
-Medal of Honor
 A Way Out
+The Walking Dead|telltale's the walking dead
+Medal of Honor
 Saints Row
-Warframe
+Indiana Jones and the Great Circle|indiana jones
 Returnal
+Alan Wake 2
+Warframe
+God of War Ragnarok|ragnarok
+Grand Theft Auto: San Andreas|gta san andreas|san andreas
+Grand Theft Auto IV|gta iv|gta 4
+Grand Theft Auto: Vice City|gta vice city|vice city
+Resident Evil Requiem
 Psychonauts
-Ace Combat
-LittleBigPlanet|little big planet
-Lego Star Wars
+Grand Theft Auto III|gta iii|gta 3
+Sonic the Hedgehog|sonic
+Tekken 3
+Tetris
+Disco Elysium
+Call of Duty 4: Modern Warfare|call of duty 4
+Final Fantasy VII Remake
+Need for Speed
+Pac-Man
+Kingdom Come: Deliverance II|kingdom come deliverance 2
+Persona 5 Royal
+The Last of Us Part II|the last of us 2
 Skylanders
+Final Fantasy VII Rebirth
+Assassin's Creed Shadows
+Deltarune
+Assassin's Creed IV: Black Flag|black flag
+Ace Combat
+Mafia: The Old Country
+Outer Wilds
+Undertale
+Resident Evil Village
+Call of Duty: Modern Warfare 2|modern warfare 2|mw2
+Lego Star Wars
+Marvel's Spider-Man 2|spider-man 2
+Poppy Playtime
+God of War (2018)
 Fall Guys
-Life Is Strange
-Rock Band
-Celeste
-Dead Island
-Armored Core
-Lies of P
-Demon's Souls|demons souls
+Resident Evil 7: Biohazard|resident evil 7
 Plants vs. Zombies|plants vs zombies
+Final Fantasy XVI|final fantasy 16
+Chrono Trigger
+Shadow of the Colossus
+Uncharted 4: A Thief's End|uncharted 4
+LittleBigPlanet|little big planet
+Silent Hill f
+Call of Duty: Black Ops 6
+Hollow Knight: Silksong|silksong
+The Quarry
 Okami
+Need for Speed: Most Wanted|most wanted
+Life Is Strange
+Dead by Daylight
+Resident Evil – Code: Veronica|code veronica
+Call of Duty: Modern Warfare 3|modern warfare 3|mw3
+Half-Life 2
+Rock Band
+Split Fiction
+Battlefield 6
+Demon's Souls|demons souls
+Astro Bot
+Lies of P
+Mortal Kombat 1
 Crysis
+Final Fantasy X|final fantasy 10
+Celeste
+Red Dead Revolver
 Deus Ex
-What Remains of Edith Finch|edith finch
-Dead Rising
+Fallout: New Vegas|new vegas
 The Sims|sims
+Terraria
+Halo: Combat Evolved|halo combat evolved
 Prey
-The Division|division
+Counter-Strike|counter strike|cs2|counter-strike 2
+Call of Duty: Black Ops II|black ops 2
+No Man's Sky
+Resident Evil 4
+Assassin's Creed Odyssey
 Jet Set Radio
-PaRappa the Rapper|parappa the rapper
-Just Cause
+Concord
+The Division|division
+The Binding of Isaac|binding of isaac
+Manhunt
+Metro Exodus
+Team Fortress 2
+Guitar Hero
+Assassin's Creed Valhalla
+What Remains of Edith Finch|edith finch
+Metal Gear Solid V: The Phantom Pain|metal gear solid v|phantom pain
+Metal Gear Solid 2: Sons of Liberty|metal gear solid 2
+The Elder Scrolls IV: Oblivion|oblivion
+Dead Rising
+Valorant
+Doom: The Dark Ages|the dark ages
+Resident Evil 2
+Castlevania: Symphony of the Night|symphony of the night|castlevania
+Max Payne 3
+Call of Duty: World at War|world at war
+NBA 2K|2k
+Persona 3
+Metaphor: ReFantazio|metaphor refantazio|metaphor
+Final Fantasy XV|final fantasy 15
+Resident Evil 6
 Legacy of Kain|soul reaver
+The Stanley Parable
+Balatro
+Mega Man
+The Elder Scrolls III: Morrowind|morrowind
+Tomb Raider (2013)
+Metro 2033
+Metal Gear Solid 3: Snake Eater|snake eater
+Five Nights at Freddy's|fnaf
+Persona 4 Golden
+Persona 4
+Warhammer 40,000: Space Marine 2|space marine 2
+Horizon Forbidden West
+God of War III|god of war 3
+Silent Hill 2
+Alien: Isolation|alien isolation
+BioShock Infinite
+Assassin's Creed Origins
 Firewatch
 Inside
-Star Wars Battlefront|battlefront
+Soma
+Halo Infinite
+Resident Evil 5
+Middle-earth: Shadow of Mordor|shadow of mordor
+Just Cause
+Hades II|hades 2
 Outer Worlds|the outer worlds
+Suicide Squad: Kill the Justice League|suicide squad
 Dragon Quest
+Assassin's Creed II|assassin's creed 2
+Final Fantasy XII|final fantasy 12
+Gran Turismo 7
+Outlast
+Street Fighter 6
+Batman: Arkham Origins|arkham origins
+Call of Duty: WWII|call of duty ww2
+Midnight Club
+Elden Ring Nightreign|nightreign
+Wolfenstein: The New Order|the new order
 Ori and the Blind Forest|ori
+Pro Evolution Soccer|pes|efootball
+Stray
+Tekken 8
 Katamari Damacy|katamari
-Resistance|resistance fall of man
-WWE 2K|wwe
-Overcooked
+Mafia II|mafia 2
+Final Fantasy XIII|final fantasy 13
+Metal Gear Rising: Revengeance|metal gear rising
+Middle-earth: Shadow of War|shadow of war
+Beyond: Two Souls|beyond two souls
+Final Fantasy IX|final fantasy 9
+Kingdom Hearts III|kingdom hearts 3
+Dishonored
+Rayman
+Final Fantasy VIII|final fantasy 8
+Little Nightmares
+Shadow of the Tomb Raider
+God of War II|god of war 2
+Rise of the Tomb Raider
+The Simpsons: Hit & Run|simpsons hit and run|the simpsons hit & run
+Unreal Tournament
+Call of Duty: Ghosts
+Final Fantasy XI|final fantasy 11
+Star Wars Outlaws
+Prince of Persia: The Sands of Time|sands of time|prince of persia
+Wolfenstein II: The New Colossus|the new colossus
+Worms
+Doom Eternal
+Ultimate Spider-Man
 Parasite Eve
-MLB The Show|the show
-Injustice
-Killzone
-Ninja Gaiden
-NHL|nhl 25
-Castle Crashers
+Uncharted: The Lost Legacy|the lost legacy
+Doom (2016)
+Far Cry 5
+Civilization|sid meier's civilization|civilization vi|civilization vii
+Final Fantasy Tactics
+Halo 3
+Return of the Obra Dinn
+Mortal Kombat 11
+Spider-Man: Miles Morales|miles morales
+Just Dance
+Fallout 76
+Street Fighter IV|street fighter 4
+Uncharted: Drake's Fortune|drake's fortune
+Human: Fall Flat|human fall flat
+Halo 2
+Resident Evil 3
+Far Cry 3
 Dead Cells
-Knights of the Old Republic|kotor
+Sonic Adventure 2
+The Wolf Among Us
+Resistance|resistance fall of man
+Marvel vs. Capcom|marvel vs capcom
+Overcooked
+Xenogears
+Persona 3 Reload
+Halo: Reach|halo reach
+MLB The Show|the show
+13 Sentinels: Aegis Rim|13 sentinels
+Path of Exile 2
+S.T.A.L.K.E.R. 2: Heart of Chornobyl|stalker 2|stalker
+Def Jam: Fight for NY|def jam fight for ny|def jam
+Star Wars Battlefront|battlefront
+Call of Duty: Advanced Warfare|advanced warfare
+Left 4 Dead 2
+Ark: Survival Evolved|ark
+Octopath Traveler
+Forza Horizon 5
+Valheim
+Minecraft: Story Mode
+Arc Raiders
+Ninja Gaiden
+Need for Speed: Underground 2
+Hotline Miami
+Atomic Heart
 Diablo IV|diablo 4
+Battlefield 1
+Phasmophobia
+Dark Souls III|dark souls 3
+Metal Gear Solid: Peace Walker|peace walker
+Divinity: Original Sin 2|divinity original sin 2|divinity
+Crisis Core: Final Fantasy VII|crisis core
+Ico
+NHL|nhl 25
+Ratchet & Clank: Rift Apart|rift apart
+Infamous Second Son|infamous: second son
+A Plague Tale: Innocence|a plague tale
+The Last of Us Part I|the last of us part 1
+Dark Souls II|dark souls 2
 Chrono Cross
-Skate
-Quantum Break
-Driver
+Dante's Inferno
+Slay the Spire
+Cyberpunk 2077: Phantom Liberty|phantom liberty
+Castle Crashers
+Lemmings
+Halo 5: Guardians|halo 5
+Cities: Skylines|cities skylines
+Uncharted 2: Among Thieves|uncharted 2
 Avowed
-Wipeout
-UFC|ea sports ufc
-Sunset Overdrive
+Metro: Last Light
+Quantum Break
+Final Fantasy XIV|final fantasy 14
+Midnight Club 3: Dub Edition|midnight club 3
+Bayonetta
+Killzone
+Subnautica
+Devil May Cry 5
+The Evil Within
+Kingdom Hearts II|kingdom hearts 2
+Dragon Age: Origins
+Dead Island 2
+MultiVersus
+Silent Hill 3
+Dragon Age: Inquisition
+Gotham Knights
+War Thunder
+Monster Hunter Wilds
+Driver
+Watch Dogs 2
+Ghost Recon Wildlands|wildlands
+The Warriors
+Amnesia: The Dark Descent|amnesia
 Limbo
+Dragon Quest XI|dragon quest 11
+Rust
+Hitman: Blood Money|blood money
+Prototype
+007: Nightfire|nightfire
+Marvel's Avengers|avengers
+Duke Nukem Forever|duke nukem
+Scarface: The World Is Yours|scarface
+Sifu
+GoldenEye 007
 Hi-Fi Rush|hi fi rush
-Disney Infinity
+Star Wars: The Force Unleashed|the force unleashed|force unleashed
+Deathloop
 Palworld
-Soulcalibur|soul calibur
+Tom Clancy's The Division 2|the division 2
+The Witness
+Wipeout
+.hack
 South of Midnight
-Viva Pinata|viva piñata
-PGA Tour|tiger woods pga tour
-Halo Wars
-Tenchu
-Crackdown
-Oddworld|oddworld abe's oddysee
+FIFA 23
+Uncharted 3: Drake's Deception|uncharted 3
+Skate
+Marvel's Guardians of the Galaxy|guardians of the galaxy
+DayZ
+Dying Light
+Sonic Frontiers
+Guilty Gear
+Super Meat Boy
 Vampire Survivors
+Untitled Goose Game
+A Plague Tale: Requiem
+Mortal Kombat X
+Braid
+The Getaway
+Halo 4
+Titanfall 2
+Deus Ex: Human Revolution|human revolution
+Halo 3: ODST|odst
+Need for Speed: Underground|nfs underground
+Blasphemous
+WWE SmackDown! Here Comes the Pain|here comes the pain
+Lego Marvel Super Heroes
+Star Wars Battlefront II|battlefront 2|battlefront ii
+The Outer Worlds 2
+Sunset Overdrive
+Halo: The Master Chief Collection|master chief collection
+Injustice 2
+Xenosaga
+Night in the Woods
+God of War: Chains of Olympus|chains of olympus
+Gears 5
+BioShock 2
+Path of Exile
+Asura's Wrath
+Marvel: Ultimate Alliance|marvel ultimate alliance
+Soulcalibur|soul calibur
+Virtua Fighter
+Dishonored 2
+Dragon Ball: Sparking! Zero|sparking zero
+Tenchu
+Castlevania: Lords of Shadow|lords of shadow
+Monster Hunter
+The Elder Scrolls Online
+Crash Bandicoot 4: It's About Time|crash 4
+Pillars of Eternity
+Rayman Legends
+Darksiders
 Thief
-Ape Escape
-College Football 25|ncaa football|college football
-SSX|ssx tricky
-Titanfall
-Syphon Filter
-Fight Night
-Dead or Alive
-SOCOM|socom
+Elite Dangerous
+Star Ocean
+The Witcher 2: Assassins of Kings|the witcher 2
+The Callisto Protocol|callisto protocol
+Tekken 7
+Viva Pinata|viva piñata
+Shadow the Hedgehog
+Dragon's Dogma 2
+The Dark Pictures Anthology: Man of Medan|man of medan
+Serious Sam
+Dragon Quest VIII|dragon quest 8
+The Godfather
+Oddworld|oddworld abe's oddysee
+UFC|ea sports ufc
+Frogger
+Injustice
+Diablo III|diablo 3
+Phantasy Star Online|phantasy star online 2
 Hellblade|senua's sacrifice|hellblade senuas sacrifice
-Gravity Rush
+Borderlands 2
+Halo Wars
+Sons of the Forest
+Inscryption
+Suikoden
+Rayman Origins
+Battlefield 3
+Gears of War 3
+Ape Escape
+Fable II|fable 2
+Deus Ex: Mankind Divided|mankind divided
+Dredge
+Black
+Killer Instinct
+Tales of Arise
+WWE 2K25
+Monster Hunter: World|monster hunter world
+Little Nightmares II
 Pentiment
-The Order: 1886|the order 1886
-Vagrant Story
-State of Decay
-Dino Crisis
+Guitar Hero III: Legends of Rock|guitar hero 3
+Lords of the Fallen
+Dragon's Crown
+Burnout Paradise
+Mass Effect 3
+Banjo-Kazooie
+Gravity Rush
+Dead Island
+Fable III|fable 3
+Lego Star Wars: The Skywalker Saga|the skywalker saga
+Crackdown
+Syphon Filter
+Disgaea
+Mass Effect 2
+The Last Guardian
+Sonic Mania
+Battlefield 4
+The Forest
+Friday the 13th: The Game|friday the 13th
+Delta Force
+Ni no Kuni
+Sniper Elite
+Ninja Gaiden 4
+Black Desert Online|black desert
+PGA Tour|tiger woods pga tour
+Battlefield 2042
+Saints Row: The Third|saints row the third
+Prince of Persia: Warrior Within|warrior within
+Dying Light 2
 Grounded
+Knights of the Old Republic|kotor
+The Order: 1886|the order 1886
+The Crew
+Ridge Racer
+Disney Infinity
+Warhammer 40,000: Darktide|darktide
+Vagrant Story
+The Finals
+Shovel Knight
+Dino Crisis
+Saints Row 2
+Quake II
+Legend of Dragoon|the legend of dragoon
+Titanfall
+Driver: San Francisco|driver san francisco
+Dave the Diver
+Outlast 2
+Age of Mythology
+Devil May Cry 3: Dante's Awakening|devil may cry 3
+Soulcalibur II|soulcalibur 2|soul calibur 2
+Rage
+Nioh
+7 Days to Die
+Grounded 2
+True Crime: Streets of LA|true crime
+Hunt: Showdown|hunt showdown
 Lost Odyssey
+Sonic Heroes
+Burnout 3: Takedown|burnout 3
+Lego Batman
+Forspoken
+Batman: The Telltale Series|batman telltale
 Blue Dragon
-Tetris Effect
-Crash Team Racing|ctr
+Lego City Undercover
+Dead or Alive
+Gears of War 2
+Jet Set Radio Future
+Dead Space 2
+Breath of Fire
+SOCOM|socom
+From Russia with Love
+Siren
+Psychonauts 2
+The Orange Box
+Sea of Stars
+Shin Megami Tensei
+Kena: Bridge of Spirits|kena
+College Football 25|ncaa football|college football
+Spyro Reignited Trilogy|spyro reignited
+Dragon Ball Z: Budokai Tenkaichi|budokai tenkaichi
+Rise of the Ronin
+Monster Hunter Rise
+Astro's Playroom
+Farming Simulator
+SSX|ssx tricky
+Crazy Taxi
+Gran Turismo 4
+Enter the Matrix
+Life Is Strange 2
+Sonic Generations
+Dragon Ball FighterZ
+Dark Cloud
+Medal of Honor: Frontline|frontline
+The Talos Principle
+Tunic
+Armored Core
+Fight Night
+Quake
+Goat Simulator
+Naruto: Ultimate Ninja Storm|naruto ultimate ninja storm|naruto
+Borderlands 3
+Satisfactory
+Darkest Dungeon
+Heavenly Sword
+Remnant II|remnant 2
+Crash Bandicoot N. Sane Trilogy|n sane trilogy
 Ryse: Son of Rome|ryse
+Vampyr
+Crash Team Racing|ctr
+Frostpunk
+Life Is Strange: True Colors|true colors
+Crash Bandicoot: Warped|crash bandicoot 3|warped
+XCOM: Enemy Unknown
+XCOM 2|xcom
+Jak II|jak 2
+Croc: Legend of the Gobbos|croc
+Tony Hawk's Pro Skater 3
+Odin Sphere
+Battlefield: Bad Company 2|bad company 2
+Brothers: A Tale of Two Sons|brothers a tale of two sons
+PlayStation All-Stars Battle Royale|playstation all-stars
+Jak 3
+WWE SmackDown vs. Raw|smackdown vs raw
+Smite
+Fahrenheit|indigo prophecy
+Ghostwire: Tokyo|ghostwire tokyo
+Ratchet & Clank: Up Your Arsenal|up your arsenal
+Star Wars: Republic Commando|republic commando
+Carmageddon
+Deep Rock Galactic
+Contra
+Ori and the Will of the Wisps
+Clock Tower
+Fez
+World War Z
+Just Cause 3
+Grim Dawn
+Bastion
 Redfall
-Knack
+The Evil Within 2
+Until Dawn
+NBA Live
+Wo Long: Fallen Dynasty|wo long
+Brothers in Arms
+Minecraft Dungeons
+Risk of Rain 2
+Tomb Raider II|tomb raider 2
+Conker: Live & Reloaded|conker
+State of Decay
+Mercenaries: Playground of Destruction|mercenaries
+Jade Empire
+Age of Empires
+Uncharted: Golden Abyss|golden abyss
+Gran Turismo 3: A-Spec|gran turismo 3
+Fatal Frame
+Valkyria Chronicles
+Wild Arms
+SpongeBob SquarePants: Battle for Bikini Bottom|battle for bikini bottom|spongebob
+Heart of Darkness
+Conan Exiles
+Yooka-Laylee
+Painkiller
+Tetris Effect
+The Lord of the Rings: The Return of the King|return of the king
+Don't Starve
+Diablo II: Resurrected|diablo 2
+Vanquish
+Def Jam Vendetta
+WWE 2K|wwe
+Star Wars: Squadrons|star wars squadrons
+World of Tanks
+Dead Rising 2
+Mega Man X
+Tony Hawk's Underground|tony hawk's underground
+Ghostbusters: The Video Game|ghostbusters
+Resistance 2
+Spelunky
+Brawlhalla
+Toy Story 2: Buzz Lightyear to the Rescue|toy story 2
+DC Universe Online
+Immortals Fenyx Rising
+The Lord of the Rings: The Two Towers|the two towers
+Kentucky Route Zero
+Dear Esther
+Call of Juarez
+Rez
+Rez Infinite
+Gone Home
+X-Men Legends
+Mega Man Legends
+Bust-a-Move|bust a move
+Bulletstorm
+A Hat in Time
+Darksiders II
+Guitar Hero II|guitar hero 2
+Spiritfarer
+Tera
+Dark Cloud 2
+Um Jammer Lammy
+Gris
+Tales from the Borderlands
+Halo Wars 2
+Just Cause 2
+Driver 2
+Gex
+Microsoft Flight Simulator|flight simulator
+Rainbow Six Vegas
+Unravel Two
+F1|f1 25|f1 24
 Blinx
+PaRappa the Rapper|parappa the rapper
+System Shock
+Back 4 Blood
+TimeSplitters 2
+Test Drive Unlimited
+Daxter
+Flow
+Tell Me Why
+Banjo-Kazooie: Nuts & Bolts|nuts and bolts|nuts & bolts
+Onimusha
+Suikoden II
+Twisted Metal: Black|twisted metal black
+Everybody's Gone to the Rapture
+Ninja Gaiden II|ninja gaiden 2
+Gran Turismo Sport
+Spyro 2: Ripto's Rage!|spyro 2|ripto's rage
 Driveclub
-MediEvil|medievil
+Remnant: From the Ashes
+Lego Indiana Jones
+Hyper Light Drifter
+Metal Slug
+LittleBigPlanet 2
+Mortal Shell
+NBA Jam
+Oxenfree
+Nioh 2
+Transistor
+Rogue Galaxy
+Dreams
+Pac-Man World
+The Matrix: Path of Neo|path of neo
+Overcooked 2
+Rival Schools
+Killzone 2
+Dead or Alive 3
 Perfect Dark Zero|perfect dark
-Remnant
-Tomba
-Sackboy|sackboy a big adventure
+Katana Zero
+Knack
+SSX 3
+Munch's Oddysee|oddworld: munch's oddysee
+Pyre
+XDefiant
+LocoRoco
+Bomberman
+Skate 3
+Red Faction
+Vigilante 8
+Haze
+Patapon
+Sly 2: Band of Thieves|sly 2
+FIFA Street
+Superhot
+Scooby-Doo! Night of 100 Frights|night of 100 frights
+Red Faction: Guerrilla|red faction guerrilla
+EA Sports UFC 5|ufc 5
+Gravity Rush 2
+Code Vein
 Kameo
-Jumping Flash
-Hot Shots Golf|everybody's golf
+Warhammer: Vermintide 2|vermintide 2|vermintide
+Vib-Ribbon
+MediEvil|medievil
+Paladins
+Gang Beasts
+Greedfall
+Astro Bot Rescue Mission
+Shadow Hearts
+TimeSplitters
+Enter the Gungeon
 Too Human
+Tomba
+Chained Echoes
+Madden NFL 25|madden 25
+Twisted Metal 2
+Lego Fortnite
+MX vs. ATV|mx vs atv
+Folklore
+Torchlight
+Flower
+State of Decay 2
+Hot Shots Golf|everybody's golf
+Steel Battalion
+Abzu
+Tony Hawk's Pro Skater 1 + 2|tony hawk's pro skater 1+2
+The Incredibles
+Jumping Flash
+Sackboy|sackboy a big adventure
+Destroy All Humans!|destroy all humans
+Rock Band 2
+Kingdom Come: Deliverance|kingdom come deliverance
+Beat Saber
+Planet Coaster
+Minecraft Legends
+NBA 2K25
+The Unfinished Swan
+Otogi: Myth of Demons|otogi
+Crackdown 3
+Grandia
+Star Wars: Bounty Hunter
+Wreckfest
 Tearaway
+Observer
 MotorStorm
+Fight Night Round 3
+Crimson Skies: High Road to Revenge|crimson skies
 ModNation Racers
+We Love Katamari
 Project Gotham Racing|pgr
-Cool Boarders
+World of Warships
+Bejeweled
+Remnant
+Jurassic World Evolution
+Bushido Blade
+Unravel
+Gitaroo Man
+Dragon Quest Builders 2
+Cocoon
+Soul Sacrifice
+Pandemonium
+PowerWash Simulator|powerwash simulator
+Panzer Dragoon Orta
+Trials
+Two Point Hospital
+Crackdown 2
+Neverwinter
+Brute Force
+Bugs Bunny: Lost in Time
+Finding Nemo
+Zombie Army
+Buzz!|buzz
+SingStar
+Dragon Ball Xenoverse|xenoverse
+Scarlet Nexus
 ReCore|recore
+MechAssault
+Dragon Quest Builders
+Cool Boarders
+NFL 2K5|espn nfl 2k5
+Road Rash
+Wipeout HD
+Bloody Roar
+Puyo Puyo Tetris
+MAG
+Ninety-Nine Nights|99 nights
+Mister Mosquito
+Viewfinder
+The Surge
+Dance Dance Revolution|ddr
+DJ Hero
+Riders Republic
+NBA 2K11
+Project Gotham Racing 2
+Warhawk
+Lumines
+Phantom Dust
+Tobal No. 1|tobal
+Salt and Sanctuary
+Dragon Ball Z: Budokai|budokai
+Kinect Adventures|kinect adventures!
+Madden NFL 2004|madden 2004
+Fuzion Frenzy
+Intelligent Qube|i.q.: intelligent qube
+Harry Potter: Quidditch World Cup|quidditch world cup
+Starhawk
+Lair
+Splitgate
+Freedom Wars
+EyeToy: Play|eyetoy
+House Flipper
+Lego Harry Potter
+MVP Baseball
+Killzone: Mercenary
+Skate 2
+ATV Offroad Fury
+Child of Eden
+James Bond 007: Everything or Nothing|everything or nothing
+Puppeteer
+Biomutant
+Rime
+Spelunky 2
+Stuntman
+Bust a Groove
+Knockout City
+Kula World|roll away
+Rogue Legacy
+UFC Undisputed
+Mat Hoffman's Pro BMX|mat hoffman
+Klonoa
+Top Spin
+Dance Central
+Concrete Genie
+Mr. Driller
+Steep
+Hyper Scape
+Moving Out
+Dragon's Dogma
+Kinect Sports
+Dave Mirra Freestyle BMX|dave mirra
+Darkstalkers
+Frequency
+Echochrome
+Peggle
+Amplitude
+Devil Dice
+Kingdom Under Fire
+Jet Moto
+NBA Street
+Amped
+NFL Blitz
+Virtua Tennis
+Trove
+Rallisport Challenge
+Humanity
+Thumper
+MLB Slugfest
+NHL Hitz
+NFL Street
+Knockout Kings
+Session
+Hot Shots Tennis
+Tony Hawk's Pro Skater 2
+Destruction Derby
+Harry Potter and the Sorcerer's Stone|harry potter
+Dirt
 """, """
 Super Mario Bros.|mario|super mario
 The Legend of Zelda|zelda
