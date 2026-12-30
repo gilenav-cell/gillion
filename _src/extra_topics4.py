@@ -4703,543 +4703,850 @@ R1S
 Lucid Air
 """, ['Name a car model (the model, not the brand)'], MIX)
 simple('reality', """
-Dancing with the Stars
 Survivor
+Dancing with the Stars
 The Voice|voice
 American Idol
-Below Deck
 Jersey Shore
-Hell's Kitchen|hells kitchen
+Below Deck
 Love Island
-Vanderpump Rules
-MasterChef
-America's Got Talent|americas got talent|agt
 The Amazing Race|amazing race
+America's Got Talent|americas got talent|agt
 The Real Housewives|real housewives|housewives
+Vanderpump Rules
+Hell's Kitchen|hells kitchen
 Shark Tank
-RuPaul's Drag Race|drag race|rupauls drag race
+MasterChef
 The Challenge|challenge
-The Traitors|traitors
-The Masked Singer|masked singer
-The Great British Baking Show|great british bake off|bake off
 Keeping Up with the Kardashians|kardashians|the kardashians
+The Masked Singer|masked singer
+RuPaul's Drag Race|drag race|rupauls drag race
 Big Brother
-Selling Sunset
 Love Is Blind
+The Traitors|traitors
+Selling Sunset
+The Great British Baking Show|great british bake off|bake off
+Married at First Sight
+The Real World|real world
 Deadliest Catch
 Pawn Stars
-Married at First Sight
+The Bachelor|bachelor
 Duck Dynasty
-The Real World|real world
 Storage Wars
 Project Runway
-Summer House
-The Bachelor|bachelor
-The Apprentice|apprentice
 90 Day Fiance
+The Apprentice|apprentice
 Top Chef
+Summer House
 Dance Moms
 America's Next Top Model|top model|americas next top model
 The Bachelorette|bachelorette
 Fear Factor
-My 600-lb Life|my 600 lb life
 Southern Charm
-19 Kids and Counting|19 kids
-Naked and Afraid
-The Hills|hills
-Kitchen Nightmares
 Too Hot to Handle
+The Hills|hills
+Naked and Afraid
+19 Kids and Counting|19 kids
+My 600-lb Life|my 600 lb life
 Temptation Island
 Cops
-The X Factor|x factor
 Sister Wives
 American Ninja Warrior
-MythBusters
-Alone
+Kitchen Nightmares
+The X Factor|x factor
 Here Comes Honey Boo Boo|honey boo boo
 Teen Mom
-Dog the Bounty Hunter
 The Biggest Loser|biggest loser
 Love on the Spectrum
-Property Brothers
 Queer Eye
+Alone
+MythBusters
 Laguna Beach
-American Pickers
-Gold Rush
-Iron Chef
+Property Brothers
 The Circle|circle
+Dog the Bounty Hunter
+Iron Chef
+American Pickers
 Ink Master
-The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
-The Real Housewives of Atlanta|real housewives of atlanta|rhoa
+Gold Rush
 So You Think You Can Dance
-Bar Rescue
 Chopped
 Say Yes to the Dress
+Bar Rescue
 Catfish
-The Real Housewives of New York City|rhony
-Special Forces|special forces: world's toughest test
-Below Deck Mediterranean
-Jersey Shore: Family Vacation
-MasterChef Australia
-Extreme Makeover: Home Edition|extreme makeover
-Jon & Kate Plus 8|jon and kate plus 8
-Wife Swap
 The Simple Life|simple life
-Wipeout
-Iron Chef America
+Jon & Kate Plus 8|jon and kate plus 8
 The Osbournes|osbournes
+Wipeout
+Wife Swap
+Extreme Makeover: Home Edition|extreme makeover
+Iron Chef America
+The Real Housewives of Beverly Hills|real housewives of beverly hills|rhobh
 Perfect Match
+The Real Housewives of Atlanta|real housewives of atlanta|rhoa
+Special Forces|special forces: world's toughest test
 Ghost Adventures
-The Traitors UK
+Jersey Shore: Family Vacation
 Basketball Wives
-The Real Housewives of Orange County|rhoc
-The Real Housewives of New Jersey|rhonj
-The Real Housewives of Salt Lake City|rhoslc
 Lip Sync Battle
-1000-lb Sisters|1000 lb sisters
-The Girls Next Door|girls next door
-Bad Girls Club
-The Mole|mole
-Beat Bobby Flay
-Punk'd|punkd
-RuPaul's Drag Race All Stars|drag race all stars
+The Real Housewives of New York City|rhony
+MasterChef Australia
+Below Deck Mediterranean
 Dr. Pimple Popper
-The Real Housewives of Potomac|rhop
-To Catch a Predator
-Chrisley Knows Best
-Hardcore Pawn
+Punk'd|punkd
+The Real Housewives of New Jersey|rhonj
+The Real Housewives of Orange County|rhoc
+Bad Girls Club
+1000-lb Sisters|1000 lb sisters
+The Mole|mole
+The Girls Next Door|girls next door
+The Real Housewives of Salt Lake City|rhoslc
+The Traitors UK
 Is It Cake?|is it cake
-Ridiculousness
-The Valley|valley
-Forged in Fire
-Love It or List It
+Beat Bobby Flay
 The Ultimatum|ultimatum
+Love It or List It
 Cake Boss
-River Monsters
-Ice Road Truckers
+Chrisley Knows Best
 16 and Pregnant
-90 Day Fiance: Happily Ever After
+Hardcore Pawn
+RuPaul's Drag Race All Stars|drag race all stars
+The Real Housewives of Potomac|rhop
+Ice Road Truckers
 The Surreal Life|surreal life
-Ghost Hunters
-Top Gear
-BattleBots
-Viva La Bam
-Are You the One?|are you the one
-The Grand Tour|grand tour
 Fixer Upper
-Love Island USA
-Pimp My Ride
-Squid Game: The Challenge
-Flavor of Love
-MasterChef Junior
-Alaskan Bush People
+Forged in Fire
+Ghost Hunters
+Ridiculousness
+River Monsters
 Bachelor in Paradise
-Married at First Sight Australia
-Home Town
+Pimp My Ride
+Are You the One?|are you the one
+The Valley|valley
+MasterChef Junior
+BattleBots
+Flavor of Love
+Viva La Bam
+90 Day Fiance: Happily Ever After
+Squid Game: The Challenge
 Mob Wives
-Counting Cars
-Physical: 100|physical 100
-Worst Cooks in America
 Hoarders
-Swamp People
+To Catch a Predator
+Home Town
 Rock of Love
-The Real Housewives of Miami
+Swamp People
 FBoy Island
+Counting Cars
+Love Island USA
+Married at First Sight Australia
 Road Rules
-Little People, Big World|little people big world
-American Chopper
 Undercover Boss
-Lego Masters
+Little People, Big World|little people big world
+Worst Cooks in America
 Man vs. Wild
-Drive to Survive|formula 1: drive to survive
-This Old House
-Ex on the Beach
-Taskmaster
-Strictly Come Dancing|strictly
-Break Point
+American Chopper
+Physical: 100|physical 100
+Lego Masters
 Supernanny
-The First 48|first 48
-Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
+The Real Housewives of Miami
+Top Gear
+Alaskan Bush People
+Ex on the Beach
 House Hunters
-Kid Nation
+The Grand Tour|grand tour
 Making the Band
-Shahs of Sunset
-Nailed It!|nailed it
-The Apprentice UK
-MTV Cribs|cribs
+The First 48|first 48
+Drive to Survive|formula 1: drive to survive
 Trading Spaces
-The Great Pottery Throw Down|great pottery throw down
-Britain's Got Talent|britains got talent|bgt
+Nailed It!|nailed it
+Diners, Drive-Ins and Dives|diners drive-ins and dives|triple d
+Kid Nation
+MTV Cribs|cribs
+This Old House
+Shahs of Sunset
+Break Point
 Total Divas
 The Swan
+The Apprentice UK
 Wildboyz
 Shark Tank India
 Wicked Tuna
-Married to Medicine
-Dirty Jobs
-Quarterback
-Floribama Shore
 The Golden Bachelor|golden bachelor
+Dirty Jobs
 Toddlers & Tiaras|toddlers and tiaras
+Married to Medicine
 Joe Millionaire
-I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
-Claim to Fame
-Welcome to Wrexham
-Race Across the World
+Strictly Come Dancing|strictly
+Floribama Shore
+The Great Pottery Throw Down|great pottery throw down
+Taskmaster
 Intervention
-Winter House
+Quarterback
+Claim to Fame
 Rob & Big|rob and big
-Made in Chelsea
-Bigg Boss
-Running Man
 Love & Hip Hop|love and hip hop
-Splitsvilla
+Britain's Got Talent|britains got talent|bgt
+Winter House
+Flip or Flop
+My Super Sweet 16
+Bling Empire
+Blown Away
+Live PD
+Breaking Amish
+Last Chance U
+Cutthroat Kitchen
+I'm a Celebrity...Get Me Out of Here!|im a celebrity get me out of here|i'm a celebrity
+Life of Kylie
+Cheer
 60 Days In
 Orange County Choppers
-Blown Away
-Last Chance U
-Bling Empire
-Clarkson's Farm|clarksons farm
-The Only Way Is Essex|towie
-My Super Sweet 16
-Flip or Flop
-Cheer
-Breaking Amish
-Live PD
-Life of Kylie
 The Real Housewives of Dallas
-Geordie Shore
-Celebrity Big Brother
-Life Below Zero
-My Lottery Dream Home
-Cutthroat Kitchen
-Dragons' Den|dragons den
+Race Across the World
+Made in Chelsea
+Welcome to Wrexham
 Rob Dyrdek's Fantasy Factory|fantasy factory
+My Lottery Dream Home
+Life Below Zero
 America's Sweethearts: Dallas Cowboys Cheerleaders|dallas cowboys cheerleaders
-Utopia
-Tabatha's Salon Takeover|tabatha takes over
-7 Little Johnstons
-The Block|block
-The Celebrity Apprentice|celebrity apprentice
-American Gladiators
-The Ultimate Fighter|ultimate fighter
-The Great British Sewing Bee|sewing bee
-Cheaters
+The Only Way Is Essex|towie
 Hogan Knows Best
-Run's House|runs house
-Gogglebox
-Indian Idol
-SAS: Who Dares Wins|sas who dares wins
-Love Island UK
+Running Man
 The Anna Nicole Show
-The Devil's Plan|devils plan
-90 Day: The Other Way
+Geordie Shore
+Bigg Boss
+Celebrity Big Brother
+7 Little Johnstons
+Tabatha's Salon Takeover|tabatha takes over
 Selling the OC
-Guy's Grocery Games|guys grocery games
-My Strange Addiction
+Splitsvilla
 Cupcake Wars
-Mountain Men
-Star Search
-Single's Inferno|singles inferno
+Guy's Grocery Games|guys grocery games
+Dragons' Den|dragons den
+The Celebrity Apprentice|celebrity apprentice
+The Celebrity Traitors|celebrity traitors
 I Love New York
+Cheaters
+Clarkson's Farm|clarksons farm
 Owning Manhattan
-Celebrity Rehab|celebrity rehab with dr. drew
 The City|city
+Run's House|runs house
+Love Island UK
 Jackass
-Manor House
-Alaska: The Last Frontier|alaska the last frontier
+Utopia
+90 Day: The Other Way
+The Block|block
+My Strange Addiction
+The Ultimate Fighter|ultimate fighter
+Real World/road Rules Challenge|real world road rules challenge
+American Gladiators
+Mountain Men
+The Great British Sewing Bee|sewing bee
 Dream Home Makeover
-The Island with Bear Grylls
-Beachfront Bargain Hunt
+Gogglebox
 Kourtney and Khloe Take Miami
-Running Wild with Bear Grylls|running wild
-The Repair Shop|repair shop
-Married to Real Estate
-Last Comic Standing
-Celebrity Mole
-Hotel Hell
-Anthony Bourdain: Parts Unknown|parts unknown
+Star Search
+Celebrity Rehab|celebrity rehab with dr. drew
+SAS: Who Dares Wins|sas who dares wins
+Alaska: The Last Frontier|alaska the last frontier
 Indian Matchmaking
-The Boulet Brothers' Dragula|dragula
-Judge Judy
+The Voice UK|voice uk
+Beachfront Bargain Hunt
 Newlyweds|newlyweds: nick and jessica
-My Kitchen Rules
-On Patrol: Live
+The Devil's Plan|devils plan
+Indian Idol
+Married to Real Estate
+Single's Inferno|singles inferno
 Restaurant: Impossible|restaurant impossible
+Hotel Hell
+The Island with Bear Grylls
+Last Comic Standing
+The Voice Australia|voice australia
+Manor House
+Running Wild with Bear Grylls|running wild
+Big Brother UK
+RuPaul's Drag Race UK|rupauls drag race uk|drag race uk
+On Patrol: Live
+Scream Queens
+The Boulet Brothers' Dragula|dragula
 Survivorman
-The Curse of Oak Island|curse of oak island
+The Bridge|bridge
 House Hunters International
-The Glee Project|glee project
-Average Joe
+Celebrity Mole
+My Kitchen Rules
+Full Swing
+Canada's Drag Race|canadas drag race
 Tiny House Hunters|tiny house nation
 OutDaughtered
-Billy the Exterminator
-Full Swing
-Siesta Key
-No Reservations|anthony bourdain: no reservations
-Tournament of Champions
+Culinary Class Wars
 Sexy Beasts
+Siesta Key
+Billy the Exterminator
+The Repair Shop|repair shop
+Average Joe
 True Life
-First Dates
-Fast N' Loud|fast n loud
-Come Dine with Me
-Transit Love|exchange
-Chef's Table|chefs table
+The Glee Project|glee project
+The Traitors Australia|traitors australia
 Paradise Hotel
-Dancing on Ice
-Dual Survival
-Celebrity IOU
+Australian Survivor
+Anthony Bourdain: Parts Unknown|parts unknown
+Million Dollar Secret
+Fast N' Loud|fast n loud
 Made
-Next Level Chef
-2 Days & 1 Night|2 days and 1 night
-The Next Food Network Star|food network star
-Legendary
-Hunted
-Rhythm + Flow|rhythm and flow
-Floor Is Lava
-Moonshiners
-Bargain Hunt
+Celebrity IOU
+Beast Games
+Dual Survival
+House of Villains
+WWE LFG|wwe legends and future greats
+Great British Menu
+First Dates
+Physical: Asia|physical asia
+Come Dine with Me
 Halloween Wars
-Somebody Feed Phil
+Bobby's Triple Threat|bobbys triple threat
+Floor Is Lava
+Rhythm + Flow|rhythm and flow
+Dancing with Myself
+Rise and Fall
+Moonshiners
+Robot Wars
+The Great American Baking Show|great american baking show
 Good Bones
-Unsolved Mysteries
-Millionaire Matchmaker
+The Masked Singer UK|masked singer uk
+Dancing on Ice
+Outlast
+Transit Love|exchange
+Legendary
+The Next Food Network Star|food network star
 Long Island Medium
+Pinoy Big Brother
+No Reservations|anthony bourdain: no reservations
+Dancing with the Stars: Juniors|dancing with the stars juniors
+The Curse of Oak Island|curse of oak island
+Judge Judy
+Millionaire Matchmaker
 Street Outlaws
+Tough Enough
+Tournament of Champions
 Million Dollar Listing
+2 Days & 1 Night|2 days and 1 night
+Chef's Table|chefs table
+Hunted
 Welcome to Plathville
-Terrace House
-Escape to the Country
-Ancient Aliens
-Pop Stars|popstars
+Destination X
+Next Level Chef
 What Not to Wear
-Tough as Nails
-Daisy of Love
+MasterChef Canada
 Overhaulin'|overhaulin
-America's Best Dance Crew|americas best dance crew|abdc
+Love Island: All Stars|love island all stars
+Tough as Nails
 Ax Men
-Ramsay's Kitchen Nightmares|ramsays kitchen nightmares
+Pop Stars|popstars
+Bargain Hunt
+Daisy of Love
 Top Chef Masters
+Extracted
 Who Wants to Marry a Multi-Millionaire?|who wants to marry a multi-millionaire
-Man v. Food|man vs food|man v food
+America's Best Dance Crew|americas best dance crew|abdc
+Deal or No Deal Island
+Somebody Feed Phil
+Terrace House
+Flipping Out
+Building the Band
+Counting On
+Last One Laughing|lol last one laughing
+Escape to the Country
+American Song Contest
+Rock of Love Bus
+Face Off
+The Voice Kids|voice kids
+Pop Idol
+The Two Coreys|two coreys
+Monster Garage
+World's Toughest Race
+Unsolved Mysteries
 Sunderland 'Til I Die|sunderland til i die
 Hard Knocks
-Homes Under the Hammer
-Counting On
-Flipping Out
-Boys Planet
-Rock of Love Bus
-Extreme Couponing
-The Two Coreys|two coreys
-Face Off
-Monster Garage
-Holmes on Homes
 Making It
-America's Most Wanted|americas most wanted
+Love Island Australia
+Naked and Afraid XL
+Extreme Couponing
 Rehab Addict
-Battle of the Network Stars
+Holmes on Homes
 The Little Couple|little couple
-A Place in the Sun|place in the sun
-World of Dance
+Alone Australia
+Ramsay's Kitchen Nightmares|ramsays kitchen nightmares
+Ancient Aliens
 Four Weddings
-Room Raiders
-La Casa de los Famosos
+Homes Under the Hammer
+Boys Planet
+Man v. Food|man vs food|man v food
 Gene Simmons Family Jewels
-Beyond Scared Straight
-Dr. Pol|the incredible dr. pol|the incredible dr pol
-Buying Beverly Hills
-Expedition Unknown
+Sasuke
+World of Dance
+Junior Bake Off
 Windy City Rehab
+Room Raiders
+Battle of the Network Stars
+Drag Race Philippines
+Buying Beverly Hills
+Beyond Scared Straight
 Miami Ink
+Bake Off: The Professionals|bake off the professionals
 Auction Hunters
-Parental Control
-Produce 101
-A Shot at Love with Tila Tequila|a shot at love
+RuPaul's Drag Race Global All Stars|rupauls drag race global all stars|global all stars
 Return to Amish
+Junkyard Wars
+A Shot at Love with Tila Tequila|a shot at love
+A Place in the Sun|place in the sun
 Being Bobby Brown
-Forensic Files
+Scrapheap Challenge
+The Weakest Link|weakest link
+Lego Masters Australia
+La Casa de los Famosos
+I Am Solo
+Big Brother Australia
 Project Greenlight
-Barefoot Contessa
+Parental Control
+The Amazing Race Canada|amazing race canada
+BBQ Brawl
+MasterChef: The Professionals|masterchef the professionals
 Hoarding: Buried Alive
-Date My Mom
-World's Toughest Race
-Grand Designs
+RuPaul's Drag Race: UK vs. the World|rupauls drag race uk vs the world|uk vs the world
+Australian Idol
+Produce 101
+America's Most Wanted|americas most wanted
+The Traitors NZ|traitors nz|traitors new zealand
 The Profit|profit
-Tidying Up with Marie Kondo|tidying up
-Top Chef: Just Desserts
+Expedition Unknown
 Abby's Ultimate Dance Competition
+The Great Canadian Baking Show|great canadian baking show
+Date My Mom
+La Isla De Las Tentaciones
+Dr. Pol|the incredible dr. pol|the incredible dr pol
+Tidying Up with Marie Kondo|tidying up
 Celebrity Fit Club
-Girls Planet 999
-The Home Edit|get organized with the home edit
+Celebrity MasterChef
+Grand Designs
 Nashville Star
-The Great Food Truck Race|great food truck race
+Barefoot Contessa
+99 to Beat
 Design Star|hgtv design star
 Take Me Out
-Faking It
+The Home Edit|get organized with the home edit
+Crime Scene Kitchen
+That's Amore!|thats amore
+The Summit|summit
+Girls Planet 999
 The Sing-Off|sing off
-Next
+Interior Design Masters
 Rock Star: INXS|rock star inxs
-Antiques Roadshow
+Forensic Files
+Glow Up
+Top Chef: Just Desserts
+Next in Fashion
+King of Drag
 The Genius|genius
-The People's Court|peoples court
-Gordon, Gino and Fred: Road Trip|gordon gino and fred
-Kids Baking Championship
-Barbecue Showdown|the american barbecue showdown
+Faking It
+Secret Chef
+Project Runway All Stars
 LA Ink
+The Great Food Truck Race|great food truck race
 Black Ink Crew
+Antiques Roadshow
 Real Chance of Love
+The Amazing Race Australia|amazing race australia
+Gordon, Gino and Fred: Road Trip|gordon gino and fred
 Skin Wars
-Show Me the Money
+Barbecue Showdown|the american barbecue showdown
 We're Here|were here
-Dating Around
-24 in 24: Last Chef Standing|last chef standing
-Lockup
 Braxton Family Values
+Show Me the Money
+Kids Baking Championship
+RuPaul's Drag Race Down Under|rupauls drag race down under|drag race down under
+America's Got Talent: The Champions|americas got talent the champions|agt champions
+The People's Court|peoples court
+Expedition Robinson
+Lockup
+I'd Do Anything|id do anything
+Germany's Next Topmodel|germanys next topmodel|germanys next top model
 Street Woman Fighter
-Mystery Diners
-Receiver
+Canada's Drag Race: Canada vs. the World|canadas drag race canada vs the world|canada vs the world
 Strange Love
+The Great Australian Bake Off|great australian bake off
+Canadian Idol
 The Taste|taste
+24 in 24: Last Chef Standing|last chef standing
+Drag Race España|drag race espana
+I Kissed a Girl
 Roadies|mtv roadies
-Most Haunted
-While You Were Out
-I Am Solo
+Popstars: The Rivals|popstars the rivals
+Canada's Worst Driver|canadas worst driver
+Megan Wants a Millionaire
+The Contender|contender
 The F Word|f word
 Location, Location, Location|location location location
-The Contender|contender
-The Final Table|final table
-Rock the Block
-The Pickup Artist|pickup artist
+Mystery Diners
+The Challenge: All Stars|challenge all stars
 Kendra
-Gordon Ramsay's 24 Hours to Hell and Back|24 hours to hell and back
 The Next Iron Chef|next iron chef
-Locked Up Abroad
-Good Eats
-The Crocodile Hunter|crocodile hunter
-Homestead Rescue
-Divine Design
-Charm School
-Border Security
-Port Protection
-La Isla De Las Tentaciones
-Hotel Impossible
-Growing Up Hip Hop
-Infinite Challenge
-Beauty and the Geek
-Curb Appeal
-Paris Hilton's My New BFF|my new bff
-A Haunting|haunting
-Changing Rooms
-My Fair Brady
-Lizard Lick Towing
-Eco-Challenge|eco challenge
-Ground Force
-The Pioneer Woman|pioneer woman
-Miz & Mrs|miz and mrs
-Nanny 911
-WAGS|wags
-The Colony|colony
-Tanked
-T.I. & Tiny: The Family Hustle|the family hustle
-Crikey! It's the Irwins|crikey its the irwins
-For the Love of Ray J
-College Hill
-Bering Sea Gold
-Best Ink
-Scott Baio Is 45...and Single
-Secret Chef
-The Dog Whisperer|dog whisperer
-Castaway 2000
-Holly's World
-Hot Bench
-Heart Signal
-Bizarre Foods|bizarre foods with andrew zimmern
-Sugar Rush
-30 Days
-Total Bellas
-Exatlon|exatlón
-Breaking Bonaduce
-The Littlest Groom
-Crazy Delicious
-Flog It!|flog it
-Solitary
-Baldwin Hills
-Gran Hermano
-Whodunnit?|whodunnit
-Keyshia Cole: The Way It Is
-The Four|the four: battle for stardom
-Airline
-Destination Truth
-Pit Bulls & Parolees|pit bulls and parolees
-Acapulco Shore
-DIY SOS
-Rescue 911
-Paternity Court
-Bridezillas
-Judge Mathis
-Boy Meets Boy
-Finding Bigfoot
-Frontier House
-Shipwrecked
-Divorce Court
-Unwrapped
-Murder in Small Town X
-Skating with the Stars
-Meerkat Manor
-Baking Impossible
-Ladette to Lady
-Secrets of the Zoo
 Wildcard Kitchen
-The 1900 House|1900 house
-The Jump|jump
-Trading Spouses
-The Glass House|glass house
-How Clean Is Your House?|how clean is your house
-Halloween Baking Championship
-My Cat from Hell
-Tool Academy
-South Beach Tow
-Colonial House
-School of Chocolate
-Opposite Worlds
-All or Nothing
+The Pickup Artist|pickup artist
+Love Island Games
+Most Haunted
+The Final Table|final table
+Gordon Ramsay's 24 Hours to Hell and Back|24 hours to hell and back
+Dating Around
+Koh-Lanta|koh lanta
+While You Were Out
+RuPaul's Secret Celebrity Drag Race|rupauls secret celebrity drag race|secret celebrity drag race
+Growing Up Hip Hop
+Good Eats
+Canada's Got Talent|canadas got talent
+Charm School
 Building Off the Grid
+Farmer Wants a Wife
+Infinite Challenge
+Receiver
+Big Brother Canada
+Next
+Beauty and the Geek
+Holey Moley
+Changing Rooms
+Eco-Challenge|eco challenge
+The Challenge: World Championship|challenge world championship
+Paris Hilton's My New BFF|my new bff
+Hotel Impossible
+Homestead Rescue
+Ground Force
+The Crocodile Hunter|crocodile hunter
+I Kissed a Boy
+Port Protection
+My Fair Brady
+Locked Up Abroad
+Border Security
+Miz & Mrs|miz and mrs
+WWE Diva Search|diva search
+Rock the Block
+A Haunting|haunting
+Nanny 911
+Australia's Got Talent|australias got talent
+WAGS|wags
+The Challenge: USA|challenge usa
+The Pioneer Woman|pioneer woman
+Survivor UK
+Foodtastic
+The Colony|colony
+Making the Cut
+The Bachelor Australia|bachelor australia
+Lizard Lick Towing
+Couples Court
+Iron Chef: Quest for an Iron Legend|iron chef quest for an iron legend
+Divine Design
+Big Brother Reindeer Games|reindeer games
+Fame Academy
+Rising Star
+T.I. & Tiny: The Family Hustle|the family hustle
+Ultimate Beastmaster
+Tanked
+Project Runway Canada
+The Trust|trust|trust a game of greed
+Castaway 2000
+College Hill
+Crikey! It's the Irwins|crikey its the irwins
+Star Academy
+For the Love of Ray J
+Bering Sea Gold
+Heart Signal
+Naked and Afraid: Last One Standing|naked and afraid last one standing
+The Dog Whisperer|dog whisperer
+The GOAT|goat
+Hyperdrive
+Bizarre Foods|bizarre foods with andrew zimmern
+Scott Baio Is 45...and Single
+I Can See Your Voice
+Sugar Rush
+Race to Survive: Alaska|race to survive alaska|race to survive
+House Rules
+The Big Break|big break
+Holly's World
+30 Days
+BBQ Pitmasters
+Total Bellas
+I Love Money
+The Masked Dancer|masked dancer
+Tempting Fortune
+Exatlon|exatlón
+Crazy Delicious
+Curb Appeal
+Endurance
+Hot Bench
+Queen of the Universe
+Solitary
+The Masked Singer Australia|masked singer australia
+Flog It!|flog it
+Gran Hermano
+Dance 100
+Britain's Next Top Model|britains next top model
+Whodunnit?|whodunnit
+Best Ink
+Destination Truth
+Drag Race France
+Acapulco Shore
+Asia's Next Top Model|asias next top model
+Airline
+Snake in the Grass
+Pit Bulls & Parolees|pit bulls and parolees
+Bachelor Pad
+DIY SOS
+RuPaul's Drag U|rupauls drag u
+Shear Genius
+Baldwin Hills
+Bridezillas
+The Quest|quest
+Rescue 911
+Finding Bigfoot
+Shipwrecked
+Paternity Court
+Judge Mathis
+Breaking Bonaduce
+How Do You Solve a Problem Like Maria?|how do you solve a problem like maria
+Operación Triunfo|operacion triunfo
+Frontier House
+Boy Meets Boy
+The Four|the four: battle for stardom
+Rock Star: Supernova|rock star supernova
+Double Shot at Love
+Meerkat Manor
+Australia's Next Top Model|australias next top model
+Murder in Small Town X
+Unwrapped
+Drink Masters
+Drag Race México|drag race mexico
+Divorce Court
+Top Chef Canada
+Keyshia Cole: The Way It Is
+The American Baking Competition|american baking competition
+Skating with the Stars
+The Apprentice: Martha Stewart|apprentice martha stewart
+Baking Impossible
+Bullrun
+Secrets of the Zoo
+Any Dream Will Do
+Ladette to Lady
+Cake Wars
+The Jump|jump
+Rat in the Kitchen
+The Boulet Brothers' Dragula: Titans|boulet brothers dragula titans|dragula titans
+American Juniors
+The 1900 House|1900 house
+The Titan Games|titan games
+How Clean Is Your House?|how clean is your house
+Top Shot
+Trading Spouses
+The Golden Bachelorette|golden bachelorette
+Halloween Baking Championship
+Survivor South Africa
+Who Wants to Be a Superhero?|who wants to be a superhero
+Drag Race Italia
+The Glass House|glass house
+King of the Nerds
+Australian Ninja Warrior
+Big Brother: Over the Top|big brother over the top
+The Littlest Groom
+My Cat from Hell
+South Beach Tow
+Over the Rainbow
+Surviving Paradise
+Ninja Warrior UK
+School of Chocolate
+The Bachelorette Australia|bachelorette australia
+Drag Race Thailand
+Exatlón Estados Unidos|exatlon estados unidos
 Operation Repo
+Legally Blonde: The Musical – The Search for Elle Woods|legally blonde the musical the search for elle woods|search for elle woods
+Alter Ego
+Grease: You're the One That I Want!|grease youre the one that i want
 Treehouse Masters
-Tough Enough
+Splash
+The Face|face
+Call Me Mother
+Stars on Mars
+Supermodel Me
+Opposite Worlds
+Ultimate Survival Alaska
+Colonial House
+I Want to Work for Diddy
 Salt Fat Acid Heat
+Siren: Survive the Island|siren survive the island
+Tool Academy
+Win the Wilderness
 Spring Baking Championship
-Cash in the Attic
+America's Most Smartest Model|americas most smartest model
+Clipped
+Yes, Chef!|yes chef
+Battle of the Blades
+Steve Austin's Broken Skull Challenge|steve austins broken skull challenge|broken skull challenge
+American Grit
+Hulk Hogan's Celebrity Championship Wrestling|hulk hogans celebrity championship wrestling|celebrity championship wrestling
+The Snake|snake
+Pussycat Dolls Present: The Search for the Next Doll|pussycat dolls present the search for the next doll|search for the next doll
+Drag Race Holland
 Holiday Baking Championship
-Ugly Delicious
+Baking It
+Pirate Master
+Bring the Funny
 Ace of Cakes
+Ugly Delicious
+Project Runway: Junior|project runway junior
 Street Food
 Paranormal State
+Cash in the Attic
+Work of Art|work of art the next great artist
 Emeril Live
 World's Wildest Police Videos|worlds wildest police videos
-Pressure Cooker
+Got to Dance
+Drag Race Brasil
 Throwdown! with Bobby Flay|throwdown with bobby flay
+Pressure Cooker
+Forged in Fire: Knife or Death|forged in fire knife or death|knife or death
+Bad Girls All-star Battle|bad girls all star battle
+Chopped Junior
+The Amazing Race Asia|amazing race asia
 Snack vs. Chef|snack vs chef
+The Anonymous|anonymous
 Zumbo's Just Desserts|zumbos just desserts
+The Big Flower Fight|big flower fight
+Sunday Best
 30 Minute Meals
+Under the Gunn
+All or Nothing
 Parking Wars
-The Big Family Cooking Showdown
+Cake Boss: Next Great Baker|cake boss next great baker|next great baker
+For Love or Money
+Top Chef Junior
+Survivor New Zealand
+On the Lot
+Combat Missions
+Best Baker in America
+Frank the Entertainer in a Basement Affair
+The Pussycat Dolls Present: Girlicious|pussycat dolls present girlicious|girlicious
 It's Me or the Dog|its me or the dog
 Puppy Bowl
-Dinner: Impossible|dinner impossible
-The Last Alaskans|last alaskans
-Best Leftovers Ever!|best leftovers ever
+Canada's Worst Handyman|canadas worst handyman
+Sing Your Face Off
 To Catch a Smuggler
+Canada's Next Top Model|canadas next top model
+Mad Mad House
+The Last Alaskans|last alaskans
+Battle of the Network Reality Stars
+Dinner: Impossible|dinner impossible
+Treasure Hunters
+Buddy Games
 Supermarket Stakeout
-Food Network Challenge
-Paula's Home Cooking
+Iron Chef Gauntlet
+Come Dance with Me
+Hellevator
+America's Most Talented Kid|americas most talented kid
+The Great Interior Design Challenge|great interior design challenge
+13: Fear Is Real|13 fear is real
 Yukon Men
-Restaurant Stakeout
+Jim Henson's Creature Shop Challenge|jim hensons creature shop challenge|creature shop challenge
+Domino Masters
+Ready for Love
+Skating with Celebrities
+The Bachelor Winter Games|bachelor winter games
+The Big Family Cooking Showdown
+Bachelor in Paradise Australia
+Killer Camp
+Food Network Challenge
+Moolah Beach
+Child Genius
+Stars Earn Stripes
+Grease Is the Word
 Too Cute
+Paula's Home Cooking
+Sweet Genius
+Estate of Panic
+So You Think You Can Dance Australia
+Dream Job
+Make Me a Supermodel
+Robot Combat League
+The Cougar|cougar
+The Contender Asia|contender asia
+The Bachelor Presents: Listen to Your Heart|bachelor presents listen to your heart|listen to your heart
+Platinum Hit
+Fast Foodies
+The Ultimate Surfer|ultimate surfer
+4th and Long
+Best Leftovers Ever!|best leftovers ever
+Dance War: Bruno vs. Carrie Ann|dance war bruno vs carrie ann|dance war
+The Bachelor Canada|bachelor canada
+Top Design
+Fashion Star
+Restaurant Stakeout
+Chopped Canada
+The Rebel Billionaire: Branson's Quest for the Best|rebel billionaire bransons quest for the best|rebel billionaire
+She's Got the Look|shes got the look
+The Next Great American Band|next great american band
+Gone Country
+Love in the Wild
+Harry Potter: Wizards of Baking|harry potter wizards of baking|wizards of baking
+The Courtship|courtship
 Animal Cops
-The Zoo|zoo
+Worst Bakers in America
+So You Think You Can Dance Canada
+Momma's Boys|mommas boys
+Fat March
+Ellen's Next Great Designer|ellens next great designer
+Around the World in 80 Plates
+Duets
+Capture
+Twin Love
+Celebrity Circus
+The Law Firm|law firm
+The Influencer|influencer
+America's Next Great Restaurant|americas next great restaurant
+The Fashion Show|fashion show
+Mr. Personality|mr personality
+The Great American Recipe|great american recipe
+Clash of the Choirs
+Age of Love
+The Real Dirty Dancing|real dirty dancing
+Canada's Smartest Person|canadas smartest person
+The Next Action Star|next action star
+Can You Duet
+The Winner Is|winner is
+Live to Dance
+The Chopping Block|chopping block
+Unan1mous|unanimous
+Who Wants to Marry My Dad?|who wants to marry my dad
+The Starlet|starlet
+Million Dollar Mile
+Styled to Rock
+America's Top Dog|americas top dog
+Pooch Perfect
+Coupled
 Border Wars
-Couples Court
+America's Toughest Jobs|americas toughest jobs
+The Zoo|zoo
+Cosplay Melee
+Step It Up and Dance
+Spartan: Ultimate Team Challenge|spartan ultimate team challenge
+The Benefactor|benefactor
+More to Love
+Greatest American Dog
+Fight Master: Bellator MMA|fight master bellator mma|fight master
+Cosmic Love
+Launch My Line
+Superstars of Dance
+Groomer Has It
+Brother vs. Brother|brother vs brother
+Project Accessory
+Haute Dog
+The Shot|shot
+Craft Wars
+Kitchen Casino
+Recipe for Deception
 """, ['Name a reality TV show'], TV_)
 simple('unit', """
 Inch|inches
@@ -5665,821 +5972,1566 @@ The Beatles|beatles
 Led Zeppelin
 The Rolling Stones|rolling stones|stones
 Pink Floyd
+Queen
+AC/DC|acdc|ac dc
 Fleetwood Mac
 Eagles|the eagles
-Queen
 Metallica
-AC/DC|acdc|ac dc
 Nirvana
-Linkin Park
 Guns N' Roses|guns n roses|guns and roses
+Linkin Park
 Red Hot Chili Peppers|chili peppers
 Foo Fighters
 Lynyrd Skynyrd
-My Chemical Romance
 Journey
-Rush
-Radiohead
 U2
-Black Sabbath
-Green Day
+Radiohead
 Pearl Jam
-The Beach Boys|beach boys
-Kiss
-Van Halen
+Green Day
+Rush
 The Who|who
-The Strokes|strokes
-The Smashing Pumpkins|smashing pumpkins
-Oasis
-Creedence Clearwater Revival|ccr|creedence
-Weezer
-Alice in Chains
-Slipknot
-Depeche Mode
+Van Halen
+My Chemical Romance
+Black Sabbath
+Kiss
+The Beach Boys|beach boys
 Bon Jovi
 Aerosmith
-Motley Crue
-Blink-182|blink 182
-Paramore
+Weezer
+Oasis
+The Strokes|strokes
 Coldplay
-Chicago
-The Cure|cure
-ZZ Top
-Grateful Dead
-Deep Purple
-Genesis
-Duran Duran
+Creedence Clearwater Revival|ccr|creedence
+Blink-182|blink 182
+The Smashing Pumpkins|smashing pumpkins
 The Doors|doors
+Alice in Chains
+Paramore
 The Killers|killers
-System of a Down
-R.E.M.|rem
-Iron Maiden
-Rage Against the Machine
-Steely Dan
-Toto
-The Police|police
-Tool
+Chicago
+Slipknot
+Depeche Mode
+ZZ Top
 Def Leppard
-Twenty One Pilots|21 pilots
-Heart
-Ramones|the ramones
+Grateful Dead
+Motley Crue
+The Police|police
+The Cure|cure
+Duran Duran
 Nickelback
-Stone Temple Pilots
-Mumford & Sons|mumford and sons
-Goo Goo Dolls
-Talking Heads
-Yes
+Heart
+R.E.M.|rem
+Tool
+System of a Down
+Twenty One Pilots|21 pilots
 Fall Out Boy
 Imagine Dragons
-Dire Straits
-The Cranberries|cranberries
-Soundgarden
-Arctic Monkeys
-Muse
-The Smiths|smiths
-Creed
+Toto
+Rage Against the Machine
+Genesis
+Deep Purple
+Mumford & Sons|mumford and sons
+Stone Temple Pilots
 Maroon 5
+Creed
+Steely Dan
+Iron Maiden
+Arctic Monkeys
+Ramones|the ramones
+Soundgarden
 Panic! at the Disco|panic at the disco
-Evanescence
-Sublime
+Goo Goo Dolls
+Talking Heads
 Styx
-Korn
-Blondie
+Yes
+The Smiths|smiths
+Dire Straits
 Foreigner
-Scorpions
-Megadeth
-The Clash|clash
-Sex Pistols
-Pantera
-Electric Light Orchestra|elo
-Judas Priest
-The Doobie Brothers|doobie brothers
-Tears for Fears
-Joy Division
-Tame Impala
-Limp Bizkit
-The Offspring|offspring
-Florence and the Machine|florence + the machine
-Queens of the Stone Age|qotsa
-The Kinks|kinks
-New Order
-The Allman Brothers Band|allman brothers
-INXS
+Muse
+The Cranberries|cranberries
 Boston
+Blondie
+The Clash|clash
 Kings of Leon
-The White Stripes|white stripes
-Avenged Sevenfold|a7x
-The Band
-Cream
-The Cars|cars
-Hootie & the Blowfish|hootie and the blowfish
+Scorpions
+Sublime
+Megadeth
+The Kinks|kinks
+Electric Light Orchestra|elo
+The Doobie Brothers|doobie brothers
+Pantera
+INXS
+Judas Priest
+The Allman Brothers Band|allman brothers
+Evanescence
+Korn
 Incubus
-Santana
-Audioslave
-REO Speedwagon
-The Yardbirds|yardbirds
+Hootie & the Blowfish|hootie and the blowfish
+Florence and the Machine|florence + the machine
+The White Stripes|white stripes
+Cream
 Dave Matthews Band|dave matthews
-Anthrax
-The Black Crowes|black crowes
-Slayer
+The Offspring|offspring
+REO Speedwagon
+Sex Pistols
+Santana
+Joy Division
+Limp Bizkit
+The Cars|cars
+Tears for Fears
+Avenged Sevenfold|a7x
+New Order
+Audioslave
+The Band
+Queens of the Stone Age|qotsa
 Smash Mouth
-Supertramp
-Sum 41
-Good Charlotte
-Jefferson Airplane
-Primus
-No Doubt
-Pixies
-The Byrds|byrds
-3 Doors Down
-Motorhead
-Faith No More
-The Animals|animals
-Greta Van Fleet
-Kansas
+Tame Impala
 Third Eye Blind
-Whitesnake
-Counting Crows
-The Velvet Underground|velvet underground
-The Black Keys|black keys
-Bring Me the Horizon
+The Yardbirds|yardbirds
+The Black Crowes|black crowes
+Sum 41
+Anthrax
+Kansas
+Good Charlotte
+No Doubt
+Slayer
+Supertramp
+3 Doors Down
+Jefferson Airplane
+The Byrds|byrds
 Matchbox Twenty|matchbox 20
-Papa Roach
-Cheap Trick
-Three Days Grace
-Sleep Token
-Shinedown
-Sonic Youth
-Simple Plan
 Poison
-Blur
-King Crimson
+The Animals|animals
+Motorhead
+Pixies
+Primus
+The Black Keys|black keys
+Faith No More
+Counting Crows
+Papa Roach
+Whitesnake
 Disturbed
-Lamb of God
-Ghost
+Simple Plan
 Staind
-Fontaines D.C.|fontaines dc
-The Pretenders|pretenders
-Breaking Benjamin
-The Bangles|bangles
-Barenaked Ladies
+Lamb of God
+Cheap Trick
+Greta Van Fleet
 Phish
-The 1975
 GWAR
-Maneskin
-Modest Mouse
-Simple Minds
-Five Finger Death Punch
-Bad Company
-Interpol
-Quiet Riot
-Jethro Tull
+Sonic Youth
+Three Days Grace
+Shinedown
+The Pretenders|pretenders
+Bring Me the Horizon
+Sleep Token
 The All-American Rejects|all american rejects
-Death Cab for Cutie|death cab
-Jane's Addiction|janes addiction
-Arcade Fire
 Train
-Roxy Music
-Skid Row
-Skillet
-Bush
-Thin Lizzy
-Twisted Sister
-The Stone Roses|stone roses
-311
-Siouxsie and the Banshees|siouxsie & the banshees
-Thirty Seconds to Mars|30 seconds to mars
-The Moody Blues|moody blues
+Bad Company
+Barenaked Ladies
+Breaking Benjamin
 Tom Petty and the Heartbreakers|tom petty
-Velvet Revolver
-Yeah Yeah Yeahs
-The Go-Go's|go gos|the go gos
-Garbage
-Hoobastank
-The Hollies|hollies
-Hole
-Franz Ferdinand
+Simple Minds
+Bush
+The Velvet Underground|velvet underground
+Ghost
+Quiet Riot
+311
+The 1975
+Modest Mouse
+Blur
+Maneskin
+Interpol
+Five Finger Death Punch
+Jane's Addiction|janes addiction
+The Bangles|bangles
+Skid Row
+Twisted Sister
+Death Cab for Cutie|death cab
+Arcade Fire
 Jimmy Eat World
-Cocteau Twins
-Rainbow
-Foster the People
-The Zombies|zombies
-Europe
-The Runaways|runaways
-Emerson, Lake & Palmer|emerson lake and palmer|elp
-Eagles of Death Metal
-Blues Traveler
-King Gizzard & the Lizard Wizard|king gizzard and the lizard wizard|king gizzard
-Tokio Hotel
-Godsmack
+King Crimson
 Live
-Wet Leg
-Wilco
-Squeeze
-P.O.D.|pod
-Faces
-AFI
-T. Rex|t rex
-Spandau Ballet
+The Zombies|zombies
 Sugar Ray
-OneRepublic|one republic
-Buddy Holly and the Crickets|the crickets
-UB40|ub40
-Uriah Heep
-Procol Harum
-The Human League|human league
-The Mamas & the Papas|mamas and the papas
-10cc
+Velvet Revolver
+Europe
+Hoobastank
+Yeah Yeah Yeahs
+Roxy Music
+Franz Ferdinand
+Blues Traveler
+Skillet
+Jethro Tull
+The Stone Roses|stone roses
+Godsmack
+Foster the People
+Garbage
+The Go-Go's|go gos|the go gos
+P.O.D.|pod
+Thirty Seconds to Mars|30 seconds to mars
+Hole
+Fontaines D.C.|fontaines dc
+The Runaways|runaways
+Thin Lizzy
+AFI
 The Replacements|replacements
-Sweet|the sweet
-Collective Soul
-The Verve|verve
-The Wallflowers|wallflowers
-Taking Back Sunday
-Rammstein
-The Stranglers|stranglers
-The Fray|fray
-Gin Blossoms
-Bad Religion
-Cage the Elephant
-Manic Street Preachers|manics
-Culture Club
-Suede
-Snow Patrol
+The Moody Blues|moody blues
 The Lumineers|lumineers
+The Hollies|hollies
+Wilco
+Collective Soul
+T. Rex|t rex
+Siouxsie and the Banshees|siouxsie & the banshees
+Eagles of Death Metal
+OneRepublic|one republic
+Emerson, Lake & Palmer|emerson lake and palmer|elp
+Rainbow
 Everclear
+Faces
+Cage the Elephant
+Taking Back Sunday
 Seether
-The Guess Who|guess who
-Keane
-The Waterboys|waterboys
-Patti Smith Group|patti smith
-The Monkees|monkees
+Bad Religion
+The Verve|verve
+Cocteau Twins
 Chevelle
+Procol Harum
+Squeeze
+The Fray|fray
+The Wallflowers|wallflowers
+Uriah Heep
+Spandau Ballet
+Ratt
+Snow Patrol
+Gin Blossoms
+10cc
+Vampire Weekend
+Keane
+UB40|ub40
+Survivor
+Sweet|the sweet
+The Human League|human league
+Dropkick Murphys
+Wet Leg
+The Stooges|stooges
+The Stranglers|stranglers
+The War on Drugs|war on drugs
+Social Distortion
+Rise Against
+Night Ranger
+Loverboy
+King Gizzard & the Lizard Wizard|king gizzard and the lizard wizard|king gizzard
 Blind Faith
 Free
-The Stooges|stooges
-My Bloody Valentine
-Dropkick Murphys
-Traffic
-Status Quo
-Vampire Weekend
-Sepultura
-Echo & the Bunnymen|echo and the bunnymen
-The Small Faces|small faces
-The War on Drugs|war on drugs
-The Damned|damned
-Men at Work
-Slade
-Social Distortion
-The Beaches|beaches
-Ratt
-Rise Against
-Nazareth
-Survivor
-Air Supply
-Madness
-NOFX
-The Script|script
-Bowling for Soup
-Pulp
-Manfred Mann
-The B-52's|b-52s|the b52s
-Bloc Party
-Babymetal
-Humble Pie
-A Flock of Seagulls|flock of seagulls
 Puddle of Mudd
-XTC|xtc
-Night Ranger
-Bauhaus
-Orchestral Manoeuvres in the Dark|omd
-Loverboy
-Silverchair
-The National|national
-America
-The Corrs|corrs
-Wolf Alice
-Of Monsters and Men
-Royal Blood
-Alabama Shakes
-New Found Glory
+Traffic
+NOFX
+Culture Club
+The Small Faces|small faces
 Warrant
 Cinderella
-Yellowcard
-Crowded House
-The Pogues|pogues
-Herman's Hermits|hermans hermits
-Deftones
-Nightwish
-Blue Oyster Cult|blue öyster cult|boc
-The Proclaimers|proclaimers
-The Jam
-Rancid
-A Day to Remember
-Three Dog Night
-Dashboard Confessional
-Devo
-Switchfoot
+The Waterboys|waterboys
+Manic Street Preachers|manics
+Status Quo
+Suede
+Pulp
+Slade
+Echo & the Bunnymen|echo and the bunnymen
+Bowling for Soup
+Tokio Hotel
 Lifehouse
-James
-The Specials|specials
-Misfits|the misfits
-The Jesus and Mary Chain|jesus and mary chain
-Black Country, New Road|black country new road
+The Damned|damned
+New Found Glory
+The National|national
+My Bloody Valentine
+Nazareth
+Yellowcard
+Of Monsters and Men
+Alabama Shakes
+Manfred Mann
+Madness
+A Day to Remember
+Humble Pie
+Rancid
+Dashboard Confessional
+The Guess Who|guess who
+Rammstein
+The Jam
+Buddy Holly and the Crickets|the crickets
 The Used|used
-Happy Mondays
-Mott the Hoople
-Buffalo Springfield
-Alexisonfire
-Black Flag
-Venom
 Widespread Panic
-UFO
+Herman's Hermits|hermans hermits
+Bauhaus
+XTC|xtc
+A Flock of Seagulls|flock of seagulls
+Switchfoot
+Orchestral Manoeuvres in the Dark|omd
+The Mamas & the Papas|mamas and the papas
+Men at Work
+Bloc Party
 All Time Low
-The Last Dinner Party|last dinner party
+The Shins|shins
+Air Supply
+The Script|script
+Wolf Alice
+Royal Blood
+Mott the Hoople
 Wheatus
 Daughtry
+The Beaches|beaches
+The Specials|specials
+UFO
+James
+Venom
+The Monkees|monkees
+The Corrs|corrs
+Sepultura
+Happy Mondays
 The Spencer Davis Group|spencer davis group
-The Shins|shins
-Sabaton
-Kasabian
-Buzzcocks
+The Jesus and Mary Chain|jesus and mary chain
+Silverchair
 Spin Doctors
-Bachman-Turner Overdrive|bto|bachman turner overdrive
-Turnstile
-Ten Years After
-Slowdive
+The Pogues|pogues
+The Proclaimers|proclaimers
 Fountains of Wayne
-Steppenwolf
-Primal Scream
+Crowded House
+Patti Smith Group|patti smith
+Ten Years After
+Black Country, New Road|black country new road
+Buzzcocks
 The Dave Clark Five|dave clark five
-Little River Band
+Babymetal
+The Last Dinner Party|last dinner party
+Kasabian
+Slowdive
+Nightwish
+Primal Scream
+Soul Asylum
+My Morning Jacket
+Saxon
 The Psychedelic Furs|psychedelic furs
 Big Country
-The Marshall Tucker Band|marshall tucker band
-Saxon
-Grand Funk Railroad|grand funk
+Alexisonfire
+The B-52's|b-52s|the b52s
+America
+O.A.R.|oar
+Bachman-Turner Overdrive|bto|bachman turner overdrive
+The Troggs|troggs
+Gentle Giant
+Gerry and the Pacemakers
+Three Dog Night
+Blue Oyster Cult|blue öyster cult|boc
+Camel
+Sabaton
+Buffalo Springfield
+Bastille
+Little River Band
+Stereophonics
+Kaiser Chiefs
+Devo
+Steppenwolf
+Black Midi|black midi
+The English Beat|the beat|english beat
+Belle and Sebastian|belle & sebastian
+Misfits|the misfits
+Idles|idles
+Black Flag
+Nothing but Thieves
+Amyl and the Sniffers|amyl & the sniffers
+Ultravox
+The Searchers|searchers
+The Tragically Hip|tragically hip|the hip
 HIM|him
 Gojira
-Fugazi
-A Perfect Circle|perfect circle
-Soul Asylum
 Opeth
-Joan Jett & the Blackhearts|joan jett and the blackhearts
-Bastille
-Little Feat
-Amyl and the Sniffers|amyl & the sniffers
-Mazzy Star
-The Tragically Hip|tragically hip|the hip
-Kaiser Chiefs
-Belle and Sebastian|belle & sebastian
-My Morning Jacket
-.38 Special|38 special
-Black Midi|black midi
-Stereophonics
-Canned Heat
-In Flames
-Mastodon
-Gentle Giant
-The Cardigans|cardigans
-Idles|idles
-Nothing but Thieves
-The Troggs|troggs
-Camel
-4 Non Blondes|four non blondes
-Broken Social Scene
-Gerry and the Pacemakers
-Dead Kennedys
-MGMT|mgmt
-The Mars Volta|mars volta
-Triumph
-The English Beat|the beat|english beat
-Fun.|fun
-They Might Be Giants|tmbg
-Metric
-O.A.R.|oar
-Ultravox
-Pierce the Veil
-Static-X|static x
-Nine Inch Nails|nin
-Blood, Sweat & Tears|blood sweat and tears
-At the Drive-In|at the drive in
-The Neighbourhood|neighbourhood|the nbhd
-Helloween
-Midnight Oil
-Two Door Cinema Club
-Temple of the Dog
-Bread
-The Warning|warning
-The Searchers|searchers
-LCD Soundsystem|lcd soundsystem
-The Pretty Reckless|pretty reckless
-Golden Earring
-Biffy Clyro
-Elastica
 Them
-Travis
-The Lovin' Spoonful|lovin spoonful
-The Libertines|libertines
-New York Dolls
-Mogwai
+Deftones
+Two Door Cinema Club
+Triumph
+Bruce Springsteen and the E Street Band|e street band
+In Flames
+The Cardigans|cardigans
+Broken Social Scene
 Diamond Head
-Can
-Sly and the Family Stone|sly & the family stone
-Wet Wet Wet
-Accept
-Geese
-Bon Iver
-Cake
-Killswitch Engage
 Flogging Molly
-The Charlatans|charlatans
-Coheed and Cambria
-The Turtles|turtles
-The Kooks|kooks
-The La's|the las
-Split Enz
-Falling in Reverse
+Bee Gees
+Grand Funk Railroad|grand funk
+Midnight Oil
+Gorillaz
+The Marshall Tucker Band|marshall tucker band
+Metric
+Elastica
+Travis
+The Libertines|libertines
+The Prodigy|prodigy
+The xx|xx
 Van der Graaf Generator
-Knocked Loose
-Asia
+Canned Heat
+The Charlatans|charlatans
+Little Feat
 Relient K
-boygenius|boy genius
+Biffy Clyro
+Fugazi
 Eve 6
-Lush
-Molly Hatchet
+The La's|the las
+.38 Special|38 special
+Helloween
+Mogwai
+Bob Seger & the Silver Bullet Band|bob seger and the silver bullet band|silver bullet band
+The Kooks|kooks
 Semisonic
-Underoath
-The Melvins|melvins
+Wet Wet Wet
+Lush
+Turnstile
+Dead Kennedys
+Golden Earring
+Can
+Split Enz
+Blood, Sweat & Tears|blood sweat and tears
 Editors
-Husker Du|hüsker dü
-Deacon Blue
-Wolfmother
-Type O Negative
-Bad Brains
-Jet
-Sevendust
-The Boomtown Rats|boomtown rats
+Accept
+A Perfect Circle|perfect circle
 Supergrass
-April Wine
-X Japan
-Fuel
-Dream Theater
-Texas
-The Church|church
-The Undertones|undertones
-Catfish and the Bottlemen
-Billy Talent
+Bread
+The Lovin' Spoonful|lovin spoonful
+Deacon Blue
+They Might Be Giants|tmbg
+Mastodon
 Inspiral Carpets
-Kyuss
-Haim|haim
-Marilyn Manson
+Crosby, Stills & Nash|crosby stills and nash|csn|csny|crosby stills nash and young
+The Boomtown Rats|boomtown rats
+DragonForce
+Wolfmother
+Texas
+Jet
+The Mars Volta|mars volta
+The Turtles|turtles
+Sly and the Family Stone|sly & the family stone
+Catfish and the Bottlemen
+Wham!|wham
 Razorlight
-Stone Sour
-MC5|mc5
-Volbeat
-The Fratellis|fratellis
-The Association|association
-Vanilla Fudge
+New York Dolls
+Pet Shop Boys
+The Undertones|undertones
+April Wine
+The Church|church
 Elbow
-Bad Omens
-Tommy James and the Shondells
-Trivium
-Iron Butterfly
-Ash
-Brand New
-Minor Threat
+The Fratellis|fratellis
+Pierce the Veil
+At the Drive-In|at the drive in
+Ween
+Static-X|static x
+Fun.|fun
+MGMT|mgmt
+Joan Jett & the Blackhearts|joan jett and the blackhearts
 Ride
-Paul Revere & the Raiders|paul revere and the raiders
-Within Temptation
-The James Gang|james gang
-Phoenix
+Billy Talent
+Molly Hatchet
+X Japan
+Ash
+Motionless in White
+Cake
+Mazzy Star
 The Alarm|alarm
-The Temper Trap|temper trap
-The Rascals|the young rascals|rascals
-The Flaming Lips|flaming lips
-Bullet for My Valentine
-The Hives|hives
-Mountain
-The New Pornographers|new pornographers
-Television
-Tedeschi Trucks Band
-Dinosaur Jr.|dinosaur jr
-Ministry
-The Mighty Mighty Bosstones|mighty mighty bosstones
-Presidents of the United States of America|the presidents of the united states of america
+Wings|paul mccartney and wings
+The Neighbourhood|neighbourhood|the nbhd
+The Alan Parsons Project|alan parsons project
+4 Non Blondes|four non blondes
+The Cult|cult
+Badfinger
+Husker Du|hüsker dü
+The Pretty Reckless|pretty reckless
 Teenage Fanclub
+The Temper Trap|temper trap
+Volbeat
+Bad Brains
+Coheed and Cambria
+Simply Red
 Icehouse
-Spiritbox
-Portugal. The Man|portugal the man
-Mad Season
-Sunny Day Real Estate
+Killswitch Engage
 Foals
+Talk Talk
+The Association|association
+The New Pornographers|new pornographers
+MC5|mc5
+Temple of the Dog
+Falling in Reverse
+The Hives|hives
+Vanilla Fudge
+Within Temptation
+Tommy James and the Shondells
+Portishead
+Phoenix
+LCD Soundsystem|lcd soundsystem
+Iron Butterfly
+Paul Revere & the Raiders|paul revere and the raiders
+Underoath
 Finger Eleven
 Doves
-Theory of a Deadman
-Sleeping with Sirens
+The Rascals|the young rascals|rascals
+Knocked Loose
+Eurythmics
+Chumbawamba
 Our Lady Peace
-Black Veil Brides
-Mana|maná
-Them Crooked Vultures
-Descendents
-Lacuna Coil
-Huey Lewis and the News|huey lewis & the news
-Pavement
-Drowning Pool
-Flyleaf
-One OK Rock|one ok rock
+Theory of a Deadman
+The James Gang|james gang
+Napalm Death
+The Warning|warning
+Mountain
+Minor Threat
+Bon Iver
+Sevendust
+Television
+Nine Inch Nails|nin
 Del Amitri
-Big Thief
-10,000 Maniacs|10000 maniacs
-Focus
-Hum
-Love
-Neutral Milk Hotel
-Alter Bridge
-Khruangbin
-W.A.S.P.|wasp
+Fuel
+Mana|maná
+Bay City Rollers
+Lacuna Coil
 Stiff Little Fingers
-Nelson
-Drive-By Truckers|drive by truckers
-Frightened Rabbit
-Operation Ivy
+Brand New
+The Mighty Mighty Bosstones|mighty mighty bosstones
 Saga
-Edward Sharpe and the Magnetic Zeros
-The Ventures|ventures
+Stone Sour
+Frightened Rabbit
+Focus
+The Cramps|cramps
+Trivium
+The Steve Miller Band|steve miller band
+One OK Rock|one ok rock
+Placebo
+The Melvins|melvins
 The Easybeats|easybeats
-Carbon Leaf
-Alice Cooper
+Presidents of the United States of America|the presidents of the united states of america
 Silverstein
-The Wombats|wombats
-Anberlin
+boygenius|boy genius
+Asia
+The Beautiful South|beautiful south
+Thompson Twins
+Violent Femmes
+Sunny Day Real Estate
 Wolf Parade
+Bullet for My Valentine
+Descendents
+Bad Omens
+Love
+Dexys Midnight Runners|dexys
+The Sisters of Mercy|sisters of mercy
+The Ventures|ventures
+The Wombats|wombats
+Erasure
+Kyuss
 Inhaler
-The Breeders|breeders
-Candlebox
-Great White
-Helmet
-The Germs|germs
-Queensryche|queensrÿche
-X
-Escape the Fate
-Kodaline
-Extreme
-Gang of Youths
+Drive-By Truckers|drive by truckers
+Public Image Ltd|pil
+Alice Cooper
+Mike + The Mechanics|mike the mechanics|mike and the mechanics
 Mother Mother
-Circle Jerks
-Fear Factory
-The Outfield|outfield
-Danzig
-L7|l7
-Cold Chisel
+Sleeping with Sirens
+Gang of Youths
+Spiritbox
+Black Veil Brides
+Geese
+Frankie Goes to Hollywood
+Hum
+Dinosaur Jr.|dinosaur jr
+Haim|haim
+The Flaming Lips|flaming lips
+Kodaline
+Operation Ivy
+Type O Negative
+Portugal. The Man|portugal the man
+Hawkwind
+The Darkness|darkness
 Big Brother and the Holding Company
-The Sundays|sundays
-Mudvayne
-Blackfoot
-Asking Alexandria
 The Rasmus|rasmus
-Saliva
+Drowning Pool
+Cold Chisel
+The Germs|germs
+Dream Theater
 Death from Above 1979|death from above
-Babyshambles
-Halestorm
+X
+Yazoo|yaz
+Flyleaf
+Candlebox
+The Avett Brothers|avett brothers
 Quicksilver Messenger Service
-Pennywise
-Coal Chamber
+Mad Season
+Alter Bridge
+Whiskey Myers
 Big Wreck
-Toad the Wet Sprocket
-Bleachers
-Porno for Pyros
-Screaming Trees
-The Minutemen|minutemen
-Maximo Park|maxïmo park
-Sleater-Kinney|sleater kinney
+Circle Jerks
+Mungo Jerry
+Anberlin
+Everything but the Girl
+Blackfoot
+Helmet
+Marilyn Manson
+Pavement
+Ice Nine Kills
+Them Crooked Vultures
+The Housemartins|housemartins
+Dead or Alive
 Turbonegro
-Mother Love Bone
+Pennywise
+Neutral Milk Hotel
 Soda Stereo
-Therapy?|therapy
-Local H
+Westside Cowboy
+Escape the Fate
 The 13th Floor Elevators|13th floor elevators
-Cobra Starship
-White Zombie
-Veruca Salt
-The Vines|vines
-Squid
-Machine Head
+Architects
+Toad the Wet Sprocket
+The Minutemen|minutemen
+Ministry
+Killing Joke
+Prefab Sprout
+Huey Lewis and the News|huey lewis & the news
+10,000 Maniacs|10000 maniacs
+The Breeders|breeders
+Babyshambles
 Atlanta Rhythm Section
-Shame
-Boys Like Girls
+Big Thief
+Asking Alexandria
+Mudvayne
+Tedeschi Trucks Band
+The Fall|fall
+Foghat
+Saliva
+Therapy?|therapy
+Coal Chamber
+Local H
+The J. Geils Band|j geils band
+Halestorm
+Cradle of Filth
+W.A.S.P.|wasp
+Level 42
 Better Than Ezra
-Vixen
-Marillion
-Of Mice & Men|of mice and men
-The Living End|living end
-Hoodoo Gurus
-Lord Huron
-July Talk
-L.A. Guns|la guns
-Alkaline Trio
-Powderfinger
-Arkells
-Blue Cheer
+The Vines|vines
 The Box Tops|box tops
+Blue Cheer
+Cobra Starship
 Bill Haley & His Comets|bill haley and his comets
-Built to Spill
+Bow Wow Wow
+Nelson
+Fairport Convention
 Reel Big Fish
-Marianas Trench
-The Tea Party|tea party
-Sloan
+Boys Like Girls
+July Talk
+L7|l7
+Maximo Park|maxïmo park
 Goldfinger
-Corrosion of Conformity
+Arkells
+McFly
 The Modern Lovers|modern lovers
-Vertical Horizon
+Great White
+Carcass
+Soft Cell
+The Living End|living end
+Loathe
+The Power Station|power station
+EMF
+Smokie
+The Sundays|sundays
+Hoodoo Gurus
+Of Mice & Men|of mice and men
+The Outfield|outfield
 The Calling|calling
-Goose
+Vertical Horizon
+Marianas Trench
+Khruangbin
+Screaming Trees
+Extreme
+Throbbing Gristle
+Powderfinger
+The Shadows|shadows
+Sloan
+The Tea Party|tea party
+Edward Sharpe and the Magnetic Zeros
+Mother Love Bone
 Thursday
-Porcupine Tree
-Testament
-Hedley
-TV on the Radio
-Wang Chung
-The Sheepdogs|sheepdogs
-Bikini Kill
-Lordi
-Living Colour
+Sleater-Kinney|sleater kinney
+The Buggles|buggles
+Carbon Leaf
+Enter Shikari
+Queensryche|queensrÿche
+Alkaline Trio
 Mxpx
-Vulfpeck
-Berlin
-Moby Grape
+Busted
+I Prevail
+Squid
+Fear Factory
+Soft Machine
+The Durutti Column|durutti column
+Chvrches
 Pere Ubu
-Default
+Danzig
+Glass Animals
+Veruca Salt
+Gang of Four
+Generation X
 Quicksand
-Fleet Foxes
-Mr. Big|mr big
-Trapt
-Rainbow Kitten Surprise
-Asian Kung-Fu Generation|asian kung fu generation
-I Mother Earth
-Men Without Hats
-Yo La Tengo
+Lordi
+Built to Spill
+Wishbone Ash
+Haircut One Hundred|haircut 100
+Hedley
+Porno for Pyros
+Bolt Thrower
+Shame
+Moby Grape
+alt-J|alt j
+Super Furry Animals
+The Sheepdogs|sheepdogs
+Paradise Lost
 Less Than Jake
+Stereolab
 Thrice
-Country Joe and the Fish
-Mr. Mister|mr mister
-Moist
+Trapt
+TV on the Radio
+Asian Kung-Fu Generation|asian kung fu generation
+White Zombie
+Blackberry Smoke
+L.A. Guns|la guns
+Vixen
 Failure
-Sleep
-Clutch
-Caifanes
-Exodus
-The Linda Lindas|linda lindas
-B'z|bz
-Dokken
+The Style Council|style council
+Machine Head
+Adam and the Ants
+Sleaford Mods
+Bleachers
+Bikini Kill
+Kajagoogoo
+Country Joe and the Fish
+The Jeff Beck Group|jeff beck group
+Budgie
+ABC
+Marillion
 Harvey Danger
-Tesla
-Against Me!|against me
-Animal Collective
+Saint Etienne|st etienne
+Yo La Tengo
+Fleet Foxes
 The Verve Pipe|verve pipe
-The Knack|knack
-Molotov
-Cafe Tacvba|café tacvba|cafe tacuba
-Concrete Blonde
-Band of Horses
+Wang Chung
+Berlin
+Skunk Anansie
+Default
+Lord Huron
+Corrosion of Conformity
+Testament
+Against Me!|against me
 Circa Survive
-Mando Diao
-Heroes del Silencio|héroes del silencio
-Young the Giant
-Letters to Cleo
-Cutting Crew
-Marcy Playground
-Os Mutantes
-Indochine
+Japan
+Cabaret Voltaire
+John Mayall & the Bluesbreakers|john mayall and the bluesbreakers|bluesbreakers
+Living Colour
+Go West
+Porcupine Tree
+Mr. Big|mr big
+Gong
+Men Without Hats
+Crass
+Goose
+Renaissance
+Caifanes
+B'z|bz
+The Slits|slits
+Dr. Feelgood|dr feelgood
 Glassjaw
-Mudhoney
-Zoe|zoé
-Lagwagon
-Missing Persons
-The Raconteurs|raconteurs
+Animal Collective
+Mr. Mister|mr mister
+Young the Giant
+The Move|move
+Marcy Playground
+Lit
+Band of Horses
 In This Moment
+Vulfpeck
+The Linda Lindas|linda lindas
+The Tremeloes|tremeloes
+Concrete Blonde
+Dokken
+The Foundations|foundations
+Lagwagon
+The Last Shadow Puppets|last shadow puppets
+Tesla
+Heaven 17
+The Knack|knack
+Wire
+Molotov
+Rainbow Kitten Surprise
+Mudhoney
+Letters to Cleo
+The Raconteurs|raconteurs
+Sleep
+Swing Out Sister
+Clutch
+Exodus
 Fastball
-Telephone|téléphone
-Los Fabulosos Cadillacs
-Tonic
-The Seeds|seeds
+Showaddywaddy
 Mayday Parade
-Dishwalla
-Guided by Voices
-Electric Wizard
-Seven Mary Three|7 mary 3
-Passion Pit
+Cafe Tacvba|café tacvba|cafe tacuba
+Atomic Rooster
+Marmalade
+Missing Persons
 Walk the Moon
-Soul Coughing
-The Dictators|dictators
+Guided by Voices
+Mud
+Passion Pit
+Tonic
+Cutting Crew
+The Courteeners|courteeners
+Ocean Colour Scene
+I Mother Earth
+The Ting Tings|ting tings
+Nathaniel Rateliff & the Night Sweats|nathaniel rateliff and the night sweats|night sweats
+Basement
+The Hooters|hooters
+The Lightning Seeds|lightning seeds
+Ladytron
+Scritti Politti
 Spoon
-Something Corporate
-Jawbreaker
+Feeder
+Dishwalla
+T'Pau|tpau
+The Fabulous Thunderbirds|fabulous thunderbirds
 Anti-Flag|anti flag
-Hanoi Rocks
+Seven Mary Three|7 mary 3
+Godflesh
+Steeleye Span
+X-Ray Spex|x ray spex
+Something Corporate
+Soul Coughing
 AWOLNATION|awolnation
-Cowboy Junkies
+Discharge
+Uncle Tupelo
+Skindred
+Heroes del Silencio|héroes del silencio
+The Bonzo Dog Doo-Dah Band|bonzo dog doo dah band|bonzo dog band
+The Pretty Things|pretty things
+Os Mutantes
+Johnny Hates Jazz
+The Smithereens|smithereens
+The Honeydrippers|honeydrippers
+The Vamps|vamps
+Ian Dury and the Blockheads|blockheads
+Jawbreaker
 The Struts|struts
-No Use for a Name
-The Outlaws|outlaws
+Kula Shaker
+Bob Vylan
+Goldfrapp
+Pentangle
+Yard Act
+The Blue Nile|blue nile
+Spooky Tooth
+Cowboy Junkies
+Aztec Camera
+Transvision Vamp
+Moist
+Electric Wizard
+Zoe|zoé
+Hanoi Rocks
+Visage
+The Chameleons|chameleons
+The Rutles|rutles
+The Levellers|levellers
+The Seeds|seeds
+Haken
+The Dictators|dictators
+Savoy Brown
+Anathema
+The Firm|firm
+The Divine Comedy|divine comedy
+Static Dress
+Edison Lighthouse
 Stryper
+Curiosity Killed the Cat
+Don Broco
+Geordie
+UK Subs
 The Get Up Kids|get up kids
-Saves the Day
-The Academy Is...|the academy is
-Pylon
-The dB's|the dbs
-Sparta
-The Romantics|romantics
+China Crisis
+Indochine
+No Use for a Name
+Brand X
 Neon Trees
-Motion City Soundtrack
-The Promise Ring|promise ring
-Japanese Breakfast
-The Interrupters|interrupters
-We the Kings
-Superchunk
-Baroness
+My Dying Bride
+The Romantics|romantics
+Reef
+Saves the Day
+The Exploited|exploited
+The Academy Is...|the academy is
+Godley & Creme|godley and creme
+Spacemen 3
+The Royston Club|royston club
+Strawbs
+Sparta
+The Revivalists|revivalists
+The Incredible String Band|incredible string band
+The Pineapple Thief|pineapple thief
 'Til Tuesday|til tuesday
-The Maine|maine
-Code Orange
+Wah!|wah
+The Coral|coral
+The Interrupters|interrupters
+Superchunk
+Mando Diao
+Magazine
+Curved Air
+Son Volt
+White Town
+Middle of the Road
+Pilot
+Barclay James Harvest
+Motion City Soundtrack
+Cast
 Alvvays
+Spiritualized
+Lindisfarne
+Girlschool
+Modern English
 White Lion
-Crossfade
-Overkill
-Car Seat Headrest
+Catatonia
+Baroness
+TesseracT
+Strawberry Switchblade
 The Dead Weather|dead weather
-Jawbox
-Mammoth WVH|mammoth wvh
+Jesus Jones
+Dave Dee, Dozy, Beaky, Mick & Tich|dave dee dozy beaky mick and tich
 The Fixx|fixx
-Cute Is What We Aim For
-The Walkmen|walkmen
-Rival Sons
-Jack's Mannequin|jacks mannequin
-The Starting Line|starting line
+The Promise Ring|promise ring
+Code Orange
+Funeral for a Friend
+Overkill
+Bleed from Within
 Firehouse
+Blossoms
+The Walkmen|walkmen
+Broadcast
+Neck Deep
+The Georgia Satellites|georgia satellites
+Soft Play|slaves
+The Rubettes|rubettes
+Crossfade
+Swervedriver
+We the Kings
+Caravan
 Grizzly Bear
-The Gaslight Anthem|gaslight anthem
-Highly Suspect
-The Head and the Heart|head and the heart
+Scouting for Girls
+Japanese Breakfast
+Blancmange
+Altered Images
+Reverend and the Makers
+Dare
+Rival Sons
+Love Affair
+The Mission|mission
 Death Angel
-Gov't Mule|govt mule
 Fishbone
+The Molotovs|molotovs
+Freddie and the Dreamers
+The Nice|nice
+British Sea Power|sea power
+The Kingsmen|kingsmen
+Los Fabulosos Cadillacs
+Sham 69
+Pop Will Eat Itself
+The Maine|maine
+Billy J. Kramer and the Dakotas|billy j kramer and the dakotas|billy j kramer
+The Gaslight Anthem|gaslight anthem
+Arab Strap
+Highly Suspect
+Tygers of Pan Tang
+Mammoth WVH|mammoth wvh
 The Motels|motels
-Wednesday
-Mercury Rev
-Grouplove
-Babes in Toyland
+Car Seat Headrest
+Klaxons
+Gov't Mule|govt mule
+The Tornados|tornados
+The Head and the Heart|head and the heart
+Chicken Shack
 Winger
-Throwing Muses
+GBH
 King's X|kings x
-Dead Sara
-Sebadoh
-Wunderhorse
-Caamp
+Embrace
+UK
+New Model Army
+The Wedding Present|wedding present
+Babes in Toyland
+Holding Absence
+Mercury Rev
+Coverdale–Page|coverdale page
+The Skids|skids
 Slaughter
-Scandal
+Wednesday
+Fields of the Nephilim
+Orange Juice
+Sleeper
+The Blow Monkeys|blow monkeys
+Grouplove
+Shed Seven
+The Rezillos|rezillos
+Throwing Muses
+Jack's Mannequin|jacks mannequin
+Caamp
+Catherine Wheel
+Sylosis
+Cute Is What We Aim For
+The Starting Line|starting line
 Monster Magnet
-Quarterflash
+Dead Sara
+Wizzard
+Sebadoh
+Fightstar
+The Vaccines|vaccines
+Naked Eyes
+Scandal
+The Maccabees|maccabees
+Wunderhorse
+The Crazy World of Arthur Brown|crazy world of arthur brown
+Man/Woman/Chainsaw|man woman chainsaw
+Salvation
+Pylon
+The Zutons|zutons
+The Hoosiers|hoosiers
+The Wonder Stuff|wonder stuff
+The Outlaws|outlaws
+The Vaselines|vaselines
 Starset
-The Hold Steady|hold steady
+Palma Violets
+A Certain Ratio
+The Teardrop Explodes|teardrop explodes
+Quarterflash
+Everything Everything
+Runrig
+The Feeling|feeling
+The Associates|associates
+Bad Manners
+The dB's|the dbs
+The Selecter|selecter
+Telephone|téléphone
 Mt. Joy|mt joy
+The Primitives|primitives
+Jawbox
+The Boo Radleys|boo radleys
+The Vapors|vapors
+The Honeycombs|honeycombs
+Nova Twins
+The Korgis|korgis
+Tubeway Army
+Wargasm
+Cockney Rebel|steve harley and cockney rebel
+Big in Japan
+Nektar
+The Hold Steady|hold steady
+Pastel
+The Lotus Eaters|lotus eaters
 Glass Tiger
-Dirty Honey
-Kix
+The Cribs|cribs
+The Fortunes|fortunes
+Colosseum
+Be-Bop Deluxe|be bop deluxe
+Magnum
+Bombay Bicycle Club
+Amen Corner
+Samson
 The Lemon Twigs|lemon twigs
+Gomez
+Cock Sparrer
+Thunder
+Carter the Unstoppable Sex Machine|carter usm
+Kix
+The Soup Dragons|soup dragons
+Gene
+Ned's Atomic Dustbin|neds atomic dustbin
+The Mekons|mekons
+Anti-Nowhere League|anti nowhere league
+Malevolence
+The Horrors|horrors
+Paper Lace
+Curve
+Pale Waves
 Wallows
-Tad
-Archers of Loaf
-High on Fire
+Arcadia
+The Bluebells|bluebells
+The Ruts|ruts
+Space
+Dry Cleaning
+The Bluetones|bluetones
+The Enemy|enemy
+Family
+The Icicle Works|icicle works
+Gallows
+The Raincoats|raincoats
+We've Got a Fuzzbox and We're Gonna Use It|weve got a fuzzbox and were gonna use it|fuzzbox
+The Mindbenders|mindbenders
+Lime Garden
 The String Cheese Incident|string cheese incident
+Felt
+Cathedral
+Anaal Nathrakh
+Johnny Kidd & the Pirates|johnny kidd and the pirates
+GTR
+Fat White Family
+High on Fire
+Dodgy
+Climie Fisher
 Fates Warning
+Starsailor
+Chapterhouse
+Bury Tomorrow
+The Herd|herd
+Rolo Tomassi
+Eddie and the Hot Rods
+Noah and the Whale
+Babybird
+The Wildhearts|wildhearts
 Symphony X
+Danny Wilson
+The Farm|farm
+You Me at Six
+Trapeze
+The Equals|equals
+Tad
+Monuments
+Creeper
+The Birds|birds
+Hard-Fi|hard fi
+The Twilight Sad|twilight sad
+Breathe
+Cockney Rejects
 Fu Manchu
+Raven
+The Quireboys|quireboys
+Living in a Box
+Subhumans
+Rockpile
+Vinegar Joe
+Big Big Train
+Praying Mantis
+The Reytons|reytons
+IQ
+Yonaka
+Groundhogs
+Henry Cow
+Gillan
+Babe Ruth
+The Christians|christians
+Pale Saints
+Sailor
+Sad Café|sad cafe
+Dirty Honey
+Black Box Recorder
+Stone the Crows
+The Swinging Blue Jeans|swinging blue jeans
+The Pink Fairies|pink fairies
+The Skinner Brothers|skinner brothers
+Mansun
+Mystery Jets
+Fiction Factory
+The Lathums|lathums
+Gun
+The Magic Numbers|magic numbers
+Benediction
+Dead Pony
+Witchfinder General
+Chelsea
 Honeymoon Suite
-Britny Fox
-Lone Justice
+Idlewild
+All About Eve
+Hue and Cry
 Palaye Royale
-Bulletboys
+Deaf Havana
+Angelic Upstarts
+Grim Reaper
+Temples
+The Glitter Band|glitter band
+Blodwyn Pig
+Brinsley Schwarz
+Edgar Broughton Band
+The Nashville Teens|nashville teens
+The Creation|creation
+The Big Moon|big moon
+Extreme Noise Terror
+Racey
+Band of Skulls
+Comus
+Los Campesinos!|los campesinos
+Angel Witch
+The Soft Boys|soft boys
+The Only Ones|only ones
+City Boy
+While She Sleeps
+The Merseybeats|merseybeats
+Longpigs
+999
+HMLTD
+The Amazons|amazons
+Xentrix
+The Noisettes|noisettes
+Tribes
+Echobelly
+The Motors|motors
+Britny Fox
+Television Personalities
+Tank
+Man
 Dorothy
-Trixter
+Kenickie
+Elvis Costello and the Attractions|attractions
+Mclusky
+Gorky's Zygotic Mynci|gorkys zygotic mynci
+The Adverts|adverts
+The Music|music
+The Vibrators|vibrators
+Terrorvision
+Arrows
+The Subways|subways
+The Temperance Movement|temperance movement
+Bis
+Onslaught
 Umphrey's McGee|umphreys mcgee
+The Darling Buds|darling buds
+The Automatic|automatic
+Overpass
+Archers of Loaf
 Protomartyr
+Vanity Fare
+Sikth
+Little Angels
+The Pastels|pastels
+Glasvegas
+FM
+Voice of the Beehive
+The View|view
+The Snuts|snuts
+Swell Maps
+Turin Brakes
+Threshold
+Then Jerico
+Bulletboys
+The Joy Formidable|joy formidable
+Goodbye Mr Mackenzie
+I Am Kloot
+Pendragon
+Frank Carter & the Rattlesnakes|frank carter and the rattlesnakes
+We Were Promised Jetpacks
+Hatfield and the North
+The Men They Couldn't Hang|men they couldnt hang
+Cancer
+Wolfsbane
 The Chats|chats
+Comsat Angels
+Clock DVA
+Trixter
+It Bites
+The Escape Club|escape club
+Athlete
+The Mock Turtles|mock turtles
+Boston Manor
 Nothing More
+The Futureheads|futureheads
+Frost*|frost
+Christie
+The Dogs D'Amour|dogs damour
 The Driver Era|driver era
+Svalbard
+65daysofstatic
+Heavenly
+The Idle Race|idle race
+The Members|members
+Orange Goblin
+Sweet Savage
+The Business|business
+Lone Justice
+The Monochrome Set|monochrome set
 moe.|moe
-Bang Tango
-Spock's Beard|spocks beard
+Hot Milk
 Parquet Courts
-Kvelertak
+Conflict
+Hello
+Oceansize
+Slik
+Hadouken!|hadouken
+Tigertailz
+Arena
+Slow Club
+The Action|action
+Northside
+The Almighty|almighty
+Leaf Hound
+The Flower Pot Men|flower pot men
+Sabbat
+Classix Nouveaux
+Unit 4 + 2|unit 4 2
+Reuben
+The Silencers|silencers
+White Plains
+Juicy Lucy
+Love and Money
+Red Rum Club
+Dirty Pretty Things
+Greenslade
+Spock's Beard|spocks beard
+Twin Atlantic
+Egg
 Waterparks
-Transatlantic
+Mallory Knox
+Girl
+The March Violets|march violets
+The Mighty Lemon Drops|mighty lemon drops
+801
+The Twang|twang
+Paice Ashton Lord
+Pallas
+Skyclad
+The Pigeon Detectives|pigeon detectives
+Milburn
+Superfood
+Marmozets
+Red Lorry Yellow Lorry
+National Health
+Akercocke
+The Hunna|hunna
+New Young Pony Club
+Gryphon
+Stray
+The Ivy League|ivy league
+Demon
 The Backseat Lovers|backseat lovers
-Peach Pit
+The Field Mice|field mice
+Menswear|menswe r
+Theaudience
 The Glorious Sons|glorious sons
+Penetration
+Tomorrow
+Delta 5
+Bang Tango
+Evile
+Stackridge
+The Pipettes|pipettes
+Dinosaur Pile-Up|dinosaur pile up
+Moose
+Electrelane
+Section 25
+Young Guns
+Goat Girl
+Blitzkrieg
+Capercaillie
+These New Puritans
+Kvelertak
+The Fourmost|fourmost
+Loop
+The Applejacks|applejacks
+The Enid|enid
+Dream State
+Transatlantic
+As Everything Unfolds
+Acid Reign
+Deaf School
+Love Sculpture
+Peach Pit
+Heartworms
+Moose Blood
+The Blackout|blackout
+Does It Offend You, Yeah?|does it offend you yeah
+Re-Flex|re flex
+Kissing the Pink
+Ten
+Kaleidoscope
+Hundred Reasons
+The Auteurs|auteurs
+The Mysterines|mysterines
+Satan
+Late of the Pier
+Warhorse
+The Woodentops|woodentops
+Bruford
 English Teacher
+Kid Kapichi
+The 101ers|101ers
+Ghost Dance
+McCarthy
+Trees
+Lower Than Atlantis
+Miss Black America
+The Lurkers|lurkers
+Rialto
+Kenny
+Josef K
+Circa Waves
+The Answer|answer
+John's Children|johns children
 Badflower
+The Delgados|delgados
+Landscape
+Shack
+Kilburn and the High Roads
+Trash Boat
+And So I Watch You from Afar
+BMX Bandits
+Pupil Slicer
+The Slow Readers Club|slow readers club
+Bal-Sagoth|bal sagoth
+Hotlegs
+Talulah Gosh
+Cud
+Those Damn Crows
+The Real People|real people
+Quatermass
+Third Ear Band
+Employed to Serve
+The Railway Children|railway children
+The Records|records
+Alternative TV
+Sports Team
+The Cooper Temple Clause|cooper temple clause
+Subway Sect
+Conjurer
+Future of the Left
+The Long Blondes|long blondes
+Million Dead
+Inglorious
+Pram
+The Telescopes|telescopes
+Hacktivist
+Massive Wagons
+Rise to Remain
+High Tide
+Porridge Radio
+The Rockin' Berries|rockin berries
+Ducks Deluxe
+Honeybus
+Do Nothing
+The Casuals|casuals
+Shy
+Marion
+Another Sunny Day
+It's Immaterial|its immaterial
+The Eighties Matchbox B-Line Disaster|eighties matchbox b line disaster
+Hurricane #1|hurricane 1|hurricane no 1
+Sharks
+Vukovi
+Mega City Four
+Liverpool Express
+Swim Deep
+Spector
+Eater
+Senseless Things
+Thirteen Senses
+The Rakes|rakes
+Skin
+Aereogramme
+Strangelove
+Puressence
+The Sherlocks|sherlocks
+Pulled Apart by Horses
+Sea Girls
+Field Music
+The Shop Assistants|shop assistants
+Little Man Tate
+Kids in Glass Houses
+The Duke Spirit|duke spirit
+Peace
+We Are the Ocean
+Dalek I Love You
+The Downliners Sect|downliners sect
+Black
+Yourcodenameis:milo|yourcodenameis milo
+Black Spiders
+May Blitz
+The Virginmarys|virginmarys
+The Loft|loft
+Supercharge
+Hell Is for Heroes
+The Artwoods|artwoods
+Demob Happy
+The Sunshine Underground|sunshine underground
+Delphic
+Hawklords
+Kingmaker
+The Sorrows|sorrows
+Crispy Ambulance
+Denim
+Amplifier
+Larrikin Love
+Twelfth Night
+Forward Russia
+Racing Cars
+Salad
+Turbowolf
+Haven
+The Clause|clause
+The Electric Soft Parade|electric soft parade
+Urusei Yatsura
+Heaven's Basement|heavens basement
+Latin Quarter
+Hood
+World of Twist
+The Others|others
+Toy
+Tucky Buzzard
+Drenge
+The Little Flames|little flames
+The Paramounts|paramounts
+Hard Stuff
+Symposium
+Heavy Stereo
+Black Peaks
+Hookworms
+The Holloways|holloways
+Vex Red
+The Dead 60s|dead 60s
+The Bodines|bodines
+Pretty Vicious
+The Hara|hara
+Devil Sold His Soul
+Picture Parlour
+Mellow Candle
+The Three Johns|three johns
+Stone Broken
+Geneva
+The Yachts|yachts
+Northern Uproar
+60 Ft. Dolls|60 ft dolls
+Dutch Uncles
+Keo
+Biff Bang Pow!|biff bang pow
+The Passage|passage
+South
+The Treatment|treatment
+The Weather Prophets|weather prophets
+The Stairs|stairs
+Good Shoes
+Pink Military
+Rose of Avalanche
+The Paddingtons|paddingtons
+Thousand Yard Stare
+The Family Cat|family cat
+The Stands|stands
+Eagulls
+Vistas
+Courting
+Artery
+The Bandits|bandits
+The Luka State|luka state
+The June Brides|june brides
+Hondo Maclean
+Jaws
+The Wolfhounds|wolfhounds
+The Flatmates|flatmates
+Boy Azooga
+The Crookes|crookes
+Canterbury
+Ikara Colt
+The Sea Urchins|sea urchins
+Smaller
+Kinesis
+God Damn
+Jarcrew
+Hawk Eyes
+Milk Teeth
+Hoggboy
+Engerica
+Heart of a Coward
 """, ['Name a rock band'], MUS)
 simple('shape', """
 Circle

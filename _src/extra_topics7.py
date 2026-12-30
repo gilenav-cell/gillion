@@ -1945,29 +1945,29 @@ simple('comedian', """
 Robin Williams
 Jim Carrey|carrey
 Adam Sandler
+Shane Gillis
 Eddie Murphy
 Kevin Hart|hart
-Shane Gillis
 Steve Martin|steve
 Will Ferrell|ferrell
 John Mulaney
 Nate Bargatze
-Ellen DeGeneres|ellen
 Pete Davidson|davidson
-Bo Burnham
+Ellen DeGeneres|ellen
 Theo Von
+Bo Burnham
 Joe Rogan|rogan
 Whoopi Goldberg
 Richard Pryor
+Jason Sudeikis|sudeikis
 Katt Williams
 Bill Murray
 Chris Rock
+Martin Short
+Sacha Baron Cohen|borat|ali g
 Jerry Seinfeld|seinfeld
 Dave Chappelle|chappelle
-Martin Short
-Jason Sudeikis|sudeikis
 Tina Fey
-Sacha Baron Cohen|borat|ali g
 Ben Stiller|stiller
 Jamie Foxx
 Steve Harvey|harvey
@@ -1975,59 +1975,59 @@ George Carlin|carlin
 Jack Black
 Steve Carell|carell
 Seth Rogen|rogen
-Mike Myers
-Jon Stewart
-Ali Wong
 Woody Allen
+Mike Myers
+Ali Wong
+Jon Stewart
 Mel Brooks|brooks
-Phil Hartman|hartman
 Jonah Hill
-John Belushi|belushi
-Colin Jost|jost|colin
-Amy Poehler|poehler
-Bernie Mac|bernie
-Matt Rife
-Maya Rudolph
-Johnny Carson|carson
+Phil Hartman|hartman
 Dick Van Dyke
+Colin Jost|jost|colin
 Charlie Chaplin|chaplin
-Dan Aykroyd|aykroyd
+John Belushi|belushi
+Matt Rife
+Bernie Mac|bernie
+Amy Poehler|poehler
+Johnny Carson|carson
 Rodney Dangerfield|rodney
+Maya Rudolph
+Dan Aykroyd|aykroyd
 Jimmy Carr|carr
-Kumail Nanjiani|kumail
 Tom Segura
+Kumail Nanjiani|kumail
 Melissa McCarthy
-Kristen Wiig|wiig
 Rob Schneider
 Sarah Silverman
-Carol Burnett|burnett|carol
-Bill Maher|maher
-Zach Galifianakis
-Jimmy Kimmel|kimmel
+Kristen Wiig|wiig
 Catherine O'Hara|catherine ohara
+Carol Burnett|burnett|carol
+Zach Galifianakis
+Bill Maher|maher
 Rowan Atkinson|mr bean|atkinson|rowan
+Jimmy Kimmel|kimmel
 Trevor Noah
 Weird Al Yankovic|weird al
-Kevin James
 Jimmy Fallon|fallon
+Kevin James
 Gene Wilder|wilder
-Andy Samberg|samberg
 Joan Rivers
+Andy Samberg|samberg
 Bill Hader|hader
-Ricky Gervais
 Amy Schumer
-Russell Brand
+Ricky Gervais
 Tiffany Haddish
-Larry David
+Russell Brand
 Nick Offerman|offerman
+Larry David
 Bill Burr
+Louis C.K.|louis ck
 Marcello Hernandez
 Martin Lawrence|martin
-Louis C.K.|louis ck
 David Spade|spade
+David Letterman|letterman
 Marlon Wayans
 John Cleese|cleese|monty python
-David Letterman|letterman
 Jay Leno|leno
 Seth Meyers
 Roseanne Barr|roseanne
@@ -2035,628 +2035,988 @@ Dane Cook
 Kenan Thompson|kenan
 Ken Jeong|jeong
 Norm Macdonald
-Rosie O'Donnell|rosie odonnell|rosie
 Tracy Morgan|morgan
 Aziz Ansari
+Rosie O'Donnell|rosie odonnell|rosie
 Gilda Radner|radner
-Kate McKinnon|mckinnon
 George Lopez
-Denis Leary|leary|dennis leary
-Chris Tucker
+Kate McKinnon|mckinnon
 Chelsea Handler|chelsea
-Bob Newhart|newhart
+Denis Leary|leary|dennis leary
 Cedric the Entertainer|cedric
+Chris Tucker
+Bob Newhart|newhart
 Damon Wayans
 Stavros Halkias|stavvy
-Eugene Levy
-Lily Tomlin|tomlin
 Bill Cosby
+Lily Tomlin|tomlin
+Eugene Levy
 Leslie Nielsen
-The Three Stooges|three stooges|moe larry and curly|3 stooges
 Howie Mandel|mandel
+Sebastian Maniscalco
+The Three Stooges|three stooges|moe larry and curly|3 stooges
 Nick Cannon|cannon
 Chris Farley|farley
-Sebastian Maniscalco
 John Candy
+Tig Notaro|notaro|tig
 Patton Oswalt
 Billy Connolly|connolly
-Tig Notaro|notaro|tig
-Lucille Ball
+Nikki Glaser
 Tim Allen
 Leanne Morgan
-Nikki Glaser
+Lucille Ball
 Mitch Hedberg
-Chevy Chase
 Don Knotts|knotts
-Andy Kaufman|kaufman
-Tony Hinchcliffe|hinchcliffe
-Gabriel Iglesias|fluffy
 Wanda Sykes
+Gabriel Iglesias|fluffy
+Andy Kaufman|kaufman
+Chevy Chase
+Tony Hinchcliffe|hinchcliffe
 Buster Keaton|keaton
 Conan O'Brien|conan
 Jim Gaffigan
-Bob Saget
 Josh Johnson
 Larry the Cable Guy
+Bob Saget
 Michael Che
 Eddie Izzard
-Pauly Shore
 Quinta Brunson|brunson
+Pauly Shore
 Jackie Gleason|gleason
 Kathy Griffin|griffin
 Carrot Top
-Ayo Edebiri|edebiri
-Don Rickles
-Druski
 George Burns
-John Leguizamo|leguizamo
+Ayo Edebiri|edebiri
 James Corden|corden
-Wayne Brady
+Druski
+Don Rickles
 Margaret Cho|cho
+John Leguizamo|leguizamo
+Wayne Brady
 Ray Romano
 Groucho Marx|groucho|marx brothers|the marx brothers
-Rob Riggle|riggle
 John Oliver|oliver
+Rob Riggle|riggle
 Sinbad
-Ed Helms|helms
 Lenny Bruce
-Bobby Lee
+Ed Helms|helms
 Hasan Minhaj
 Ron White|white
+Bobby Lee
 Dana Carvey|carvey
 Tim Conway|conway
 Craig Robinson
-Jerry Lewis
 Bert Kreischer|bert
+Jerry Lewis
 Mike Epps|epps
-Billy Crystal|crystal
 Ronny Chieng|chieng
+Billy Crystal|crystal
 Key and Peele|keegan-michael key|jordan peele|key & peele|peele
+Jeff Foxworthy
 Phyllis Diller|diller
 Eric Andre
-Jeff Foxworthy
 Drew Carey|carey
 George Wallace
 Bowen Yang
-David Mitchell
 Gilbert Gottfried
 Bob Hope
-Stephen Fry
 Whitney Cummings
-Chelsea Peretti|peretti
+David Mitchell
+Stephen Fry
 Mae Martin
 Tim Robinson
+Chelsea Peretti|peretti
 Cheech and Chong|cheech marin|tommy chong|cheech & chong|cheech|chong
 Laurel and Hardy|stan laurel|oliver hardy|laurel|hardy
-Stephen Colbert
 Jimmy O. Yang|jimmy o yang
-Jack Whitehall|whitehall
-Milton Berle|berle
 Fortune Feimster|feimster
+Stephen Colbert
+Milton Berle|berle
+Jack Whitehall|whitehall
 Sam Kinison
 Rob Reiner
-Fred Armisen|armisen
 Arsenio Hall|arsenio
+Fred Armisen|armisen
 Janeane Garofalo|garofalo
 Chris D'Elia|chris delia|d'elia
 Nathan Fielder|fielder
-Keenen Ivory Wayans
-Steven Wright
-Andrew Schulz
 Daniel Tosh|tosh|daniel
+Andrew Schulz
+Steven Wright
 Jonathan Winters
+Keenen Ivory Wayans
 Bobcat Goldthwait|bobcat|goldthwait
-Bob Odenkirk|odenkirk
 Hannah Berner|berner
 Andrew Dice Clay
 Richard Lewis
+Bob Odenkirk|odenkirk
 Sarah Sherman
 Freddie Prinze|prinze
 Dom DeLuise|deluise
+Jack Benny
+Bill Hicks|hicks
+Colin Mochrie|mochrie
+Mo'Nique|monique
 Tim Heidecker|heidecker
 Taylor Tomlinson
-Michael Richards
 Michael McKean
-Colin Mochrie|mochrie
-Charlie Murphy
-Jack Benny
-Megan Stalter|stalter|megan
-Christopher Guest
-Bill Hicks|hicks
-Michael Palin|palin
 Redd Foxx
-Mo'Nique|monique
+Michael Richards
+Megan Stalter|stalter|megan
 Tim Dillon|dillon
+Russell Peters
+Michael Palin|palin
+Charlie Murphy
+Abbott and Costello|bud abbott|lou costello
+Christopher Guest
+Michael McIntyre|mcintyre
 James Acaster|acaster
 Romesh Ranganathan|romesh
-Michael McIntyre|mcintyre
-Russell Peters
 Hugh Laurie|laurie
-Abbott and Costello|bud abbott|lou costello
 Jo Koy
-Rick Moranis|moranis
-Jim Belushi
-Andrea Martin
-Shawn Wayans
 Andrew Santino|santino
-Taika Waititi|waititi
-Marc Maron
-Richard Ayoade|ayoade
-Deon Cole
-Sean Lock|lock
-Dan Soder|soder
 Bill Engvall
-Garry Shandling
-Jeff Dunham
-Leslie Jones
-Danny Kaye
-Rhys Darby|darby
-Louie Anderson
+Rick Moranis|moranis
+Shawn Wayans
+Andrea Martin
+Jim Belushi
+Deon Cole
+Marc Maron
+Taika Waititi|waititi
+Dan Soder|soder
 Jim Jefferies|jefferies
-Eric Idle
 Carlos Mencia|carlos|mencia
-Craig Ferguson
-David Cross|cross
-Graham Norton
-Donald Glover|glover
-D.L. Hughley|dl hughley|hughley
+Garry Shandling
+Leslie Jones
+Jeff Dunham
+Richard Ayoade|ayoade
+Danny Kaye
+Sean Lock|lock
+Rhys Darby|darby
+Hannah Waddingham
 Demetri Martin
-Molly Shannon
+Louie Anderson
+Kate Hudson
+Cameron Diaz
+Diane Morgan
+Jennifer Aniston
+Aubrey Plaza|plaza
+D.L. Hughley|dl hughley|hughley
+Hannah Einbinder
+Sandra Bullock
 Jim Norton
-Steve Coogan|coogan
+Kristen Bell
+Eric Idle
+Goldie Hawn
+Reese Witherspoon
+Diane Keaton
+Rose Byrne
+Zooey Deschanel
+Craig Ferguson
+Kathryn Hahn
+Anna Faris
+Rashida Jones
+Isla Fisher
 Gallagher
-Peter Sellers|sellers
+Drew Barrymore
 Hannibal Buress|buress|hannibal
+Elizabeth Banks
+Graham Norton
+David Cross|cross
+Kaley Cuoco|cuoco
+Sofia Vergara|vergara
+Molly Shannon
+Courteney Cox
 Joey Diaz
-Gary Owen
-Jon Lovitz|lovitz
-Ramy Youssef|ramy
-Simon Pegg|pegg
-Buddy Hackett|hackett
-Red Skelton|skelton
-Jeff Ross
-Greg Giraldo|giraldo
+Téa Leoni|tea leoni
+Donald Glover|glover
+Alison Brie
 Iliza Shlesinger|iliza
-Albert Brooks
+Allison Janney
+Jeff Ross
+Ashley Padilla
+Gary Owen
+Peter Sellers|sellers
+Red Skelton|skelton
+Meg Ryan
+Joan Cusack
+Steve Coogan|coogan
+Jean Smart
+Jon Lovitz|lovitz
+Queen Latifah
+Buddy Hackett|hackett
+Christina Applegate
+Judy Greer
 Lewis Black|black
-Nick Kroll|kroll
+Ramy Youssef|ramy
+Kaitlin Olson
+Greg Giraldo|giraldo
+Mayim Bialik
+Kirstie Alley
+Simon Pegg|pegg
+Anna Kendrick
+Betty White
+Busy Philipps
 Atsuko Okatsuka|atsuko
+Cobie Smulders
+Christine Taylor
+Albert Brooks
+Awkwafina
+Annie Potts
+Lena Dunham
 Bob Mortimer|mortimer
+Nick Swardson|swardson
+Nick Kroll|kroll
 David Alan Grier
+Lisa Kudrow|kudrow
+John Early
+Michelle Wolf
+Lil Rel Howery|lil rel
+Leslie Mann
 Harold Ramis|ramis
 Richard Belzer|belzer
-John Early
-Nick Swardson|swardson
-Michelle Wolf
-Rebel Wilson
-Lil Rel Howery|lil rel
+Jennifer Coolidge|coolidge
+Dave Attell|attell
+Bea Arthur|beatrice arthur
+Malin Åkerman|malin akerman
 Earthquake
+Rebel Wilson
+Sid Caesar
+Natasha Lyonne
+Eddie Griffin
+Sheryl Underwood
+Laurie Metcalf
 Noel Fielding|fielding
 Heidi Gardner
-Dave Foley|kids in the hall
-Matt Lucas|lucas
-Dave Attell|attell
-Carl Reiner|reiner
-Sheryl Underwood
-Sid Caesar
-Paul Reiser|reiser
-Eddie Griffin
-Flip Wilson|wilson
-Steve Allen
-Kate Berlant|berlant
-Ralphie May
-Rik Mayall|mayall
-Anjelah Johnson
-Sam Morril|morril
-Kam Patterson
-Jim Breuer|breuer
-Ari Shaffir|shaffir
+Regina Hall
 Hannah Gadsby|gadsby
+Patricia Heaton
+Dave Foley|kids in the hall
+Flip Wilson|wilson
+Paul Reiser|reiser
+Carl Reiner|reiner
+Steve Allen
+Jenna Fischer
+Jim Breuer|breuer
+Matt Lucas|lucas
+Ari Shaffir|shaffir
+Sam Morril|morril
+Sara Gilbert
+Phoebe Waller-Bridge|phoebe waller bridge
+Cheryl Hines
+Megan Mullally|mullally
+Anjelah Johnson
+Ralphie May
+DC Young Fly|dc young fly
+Kate Berlant|berlant
 Maria Bamford|bamford
-Ryan Stiles|stiles
+Molly Gordon
+Fran Drescher|drescher
+Ellie Kemper|kemper
+Katey Sagal
+Robby Hoffman
+Rik Mayall|mayall
+Rhea Perlman
+Kam Patterson
+Mindy Kaling|kaling
+Bette Midler
 Bryan Callen|callen|bryan
+Parker Posey
+Rue McClanahan
+Ryan Stiles|stiles
+Christine Baranski
 Tim Minchin|minchin
-Harvey Korman|korman
-Katherine Ryan
-Joe Lycett|lycett
+Tracey Ullman|ullman
 Patrice O'Neal|patrice oneal
-Peter Kay
-Lee Mack|mack
-Cecily Strong
-Rachel Dratch|dratch
-Nick Frost|frost
-Ana Gasteyer|gasteyer
 Tommy Davidson
-Greg Davies
-Jeff Garlin|garlin
-Joel McHale|mchale
-Dudley Moore
-Julia Louis-dreyfus|julia louis dreyfus
-Aries Spears
-Sam Richardson
-Paul Hogan|hogan
-Miranda Hart
-Nicole Byer|byer
+Katherine Ryan
+Harvey Korman|korman
+Julie Bowen
+Joe Lycett|lycett
+Peter Kay
+Jane Krakowski
+Cecily Strong
+Sarah Hyland
+Lee Mack|mack
+Estelle Getty
+Penny Marshall
+Rachel Dratch|dratch
+Teri Garr
 Ms. Pat|ms pat
+Jeff Garlin|garlin
+Mary Tyler Moore
+Ana Gasteyer|gasteyer
+Jane Wickline
+Luis J. Gomez
+Aries Spears
 Mike Birbiglia
-Harry Shearer|shearer
+Nick Frost|frost
+Beverly D'Angelo|beverly dangelo
+Candice Bergen
 Mark Normand|normand
-Sarah Millican|millican
-Jason Mantzoukas|mantzoukas
-Graham Chapman|chapman
-Karl Pilkington|pilkington
-Natasha Leggero|leggero
-Cheri Oteri|oteri
-Garrett Morris
+Greg Davies
+Veronika Slowikowska
+Nicole Byer|byer
+Joel McHale|mchale
+Wendie Malick
+Alyson Hannigan
+Dudley Moore
+Sam Richardson
+Emily Hampshire
+Julia Louis-dreyfus|julia louis dreyfus
 Michael Blackson|blackson
+Paul Hogan|hogan
+Leah Remini
+Miranda Hart
+Sarah Millican|millican
+Milana Vayntrub
+Harry Shearer|shearer
+Gillian Jacobs
+Natasha Leggero|leggero
+Karl Pilkington|pilkington
+Cybill Shepherd
 Robin Harris
-Rob Corddry|corddry
-Kim Wayans
 Brian Regan|regan|brian
-Tim Meadows|meadows
+Graham Chapman|chapman
+Jason Mantzoukas|mantzoukas
+Jenny Slate|slate
+Maisie Adam
+Jenna Elfman
+Cheri Oteri|oteri
+Jerrod Carmichael
+Garrett Morris
+Cloris Leachman
+Rob Corddry|corddry
+Paul Mooney|mooney
+Portia de Rossi
+Alia Shawkat
+Lisa Ann Walter
+Tracee Ellis Ross
 J.B. Smoove|jb smoove|smoove
+Dick Gregory
+Bernadette Peters
+Joanna Lumley
+Kim Wayans
 Patti Harrison
 Gracie Allen
-Ade Edmondson|adrian edmondson
-Paul Mooney|mooney
-Jerrod Carmichael
-David Walliams|walliams
-Ego Nwodim
-Dick Gregory
-Conner O'Malley|conner omalley|omalley
-Colin Quinn
-Artie Lange|lange
-Brian Posehn|posehn
-DC Young Fly|dc young fly
-Michelle Buteau|buteau
-Flight of the Conchords|jemaine clement|bret mckenzie
-Joel Kim Booster|booster
-Lee Evans
+Lucy Beaumont
+Cassandra Peterson|elvira
 Jeff Arcuri|arcuri
-Pete Holmes
-Dennis Miller|miller
-John Bishop
-Terry Jones
-Catherine Tate|tate
+Jane Kaczmarek
+Jameela Jamil
+Colin Quinn
+Tim Meadows|meadows
 Roy Wood Jr.|roy wood jr
-Lauren Lapkus|lapkus
-Alan Davies
-Dara O Briain|dara o'briain|dara ó briain
-Jimmie Walker
+Madeline Kahn|kahn
+Ade Edmondson|adrian edmondson
+Conner O'Malley|conner omalley|omalley
+Michelle Buteau|buteau
+Suzanne Somers
+David Walliams|walliams
+Wendi McLendon-Covey|wendi mclendon covey
+Flight of the Conchords|jemaine clement|bret mckenzie
+Debra Messing
+Ego Nwodim
+Joel Kim Booster|booster
+Dennis Miller|miller
+Artie Lange|lange
+Carol Kane
+Heather McMahan|mcmahan
+Brian Posehn|posehn
+Loni Anderson
+Shelley Long
+Pete Holmes
 Zarna Garg|garg
+Melissa Rauch
+Dara O Briain|dara o'briain|dara ó briain
+Yakov Smirnoff|yakov|smirnoff
+Jimmie Walker
+Amy Sedaris|sedaris
+Paula Poundstone|poundstone
+Lee Evans
+Catherine Tate|tate
+Brendan Schaub|schaub
+Nancy Walls
+Faizon Love
+John Bishop
+John Witherspoon|witherspoon
+Bebe Neuwirth
+Terry Jones
+Julie Walters
+Alan Davies
+Jessica Walter
+Minnie Pearl
+Lauren Lapkus|lapkus
+Emo Philips
+Luenell
 Adam Devine|devine
 Sara Pascoe|pascoe
-Sandi Toksvig|toksvig
-Faizon Love
-Benny Hill
-Paula Poundstone|poundstone
-Brendan Schaub|schaub
-John Witherspoon|witherspoon
-Heather McMahan|mcmahan
 Kevin Nealon|nealon
-Yakov Smirnoff|yakov|smirnoff
-Rob Brydon|brydon
-Minnie Pearl
-Desi Lydic|lydic
+Sheryl Lee Ralph
+Sandi Toksvig|toksvig
+Cindy Williams
+Lake Bell
+Benny Hill
+Stephanie Beatriz
+Anna Chlumsky
+Jane Leeves
 Aidy Bryant
-Luenell
-Emo Philips
-Laraine Newman|newman
-June Diane Raphael
-Neal Brennan|brennan
-Dylan Moran
-Godfrey
-Dave Thomas
-Luis J. Gomez
-Bill Bailey|bailey
-Nipsey Russell
+Rob Brydon|brydon
 Robert Klein
-Dusty Slay
-Doug Stanhope|stanhope
+Rachel Sennott
+Neal Brennan|brennan
 Jackie Mason
-Alan King
-Lenny Henry|henry
+Doug Stanhope|stanhope
+Dusty Slay
 Elayne Boosler|boosler
-Vir Das
+Alan King
+Carole Lombard
+Godfrey
+Annie Murphy
 Kathleen Madigan|madigan
-Matteo Lane
-Rob Beckett|beckett
+Dylan Moran
+Chloe Fineman|fineman
+Kerri Kenney-Silver|kerri kenney silver|kerri kenney
+Nipsey Russell
+Kathy Najimy
+Dave Thomas
+Desi Lydic|lydic
+Niecy Nash
+Vir Das
 Ralph Barbosa|barbosa
-Joe List
-Mort Sahl|sahl
-Russell Howard
-Moms Mabley|mabley
-Rose Matafeo|matafeo
-Kyle Mooney
-Julio Torres
-David Brenner|brenner
-Trevor Wallace
-Harry Hill
-Anthony Jeselnik|jeselnik
-Adam Carolla|carolla
-Barry Humphries|dame edna|dame edna everage
-Sommore
-Alex Horne|horne
-Mike Macdonald
-Ben Schwartz|schwartz
-Pee-wee Herman|pee wee herman|paul reubens
-Jay Mohr|mohr
-Paul Rodriguez
-Lisa Lampanelli|lampanelli
-Paul Merton|merton
-Peter Cook
-Tom Green
-Stewart Lee
-Bill Bellamy|bellamy
-Henny Youngman
-Mo Amer
-Eric Wareheim|wareheim
-Chris Fleming
-Rudy Ray Moore|dolemite
-Kristen Schaal|schaal
-Frankie Boyle
-Beck Bennett
-Phil Wang
-Nish Kumar|kumar
-Joe Flaherty
-Aparna Nancherla|nancherla
-Kevin Pollak|pollak
-Lavell Crawford|crawford
-Ron Funches|funches
-Shecky Greene|shecky
-Mae West|west
-Sal Vulcano|vulcano
-Rory Scovel|scovel
-Loni Love
-Spike Milligan|milligan
-Cristela Alonzo|cristela
-Jasper Carrott|carrott
-Jessica Williams
-Rita Rudner|rudner
-Greg Proops|proops
-Kevin Bridges
-Susie Essman|essman
-Chris Kattan|kattan
-Shelley Berman|berman
-Totie Fields
-John Pinette|pinette
-Joe Pera|pera
-Dave Coulier|coulier
-Nimesh Patel
-Tommy Cooper|cooper
-Penn & Teller|penn and teller|penn jillette
-Ali Siddiq|siddiq
-Caleb Hearon|hearon
-Victoria Wood
-DeRay Davis|deray
-Joe Gatto|gatto
-Reggie Watts|watts
-Duncan Trussell|trussell
-Daniel Sloss|sloss
-Eric Morecambe|morecambe and wise|morecambe
-Sam Jay
-Tony Rock
-Sheng Wang
-Thomas Middleditch|middleditch
-Affion Crockett
-Jordan Klepper|klepper
-Kyle Kinane|kinane
-Jane Curtin|curtin
-Ben Elton|elton
-Jo Brand
-Alex Edelman|edelman
-Marsha Warfield|warfield
-Jen Kirkman
-Chris Parnell|parnell
-Big Jay Oakerson|oakerson
-Paul Scheer|scheer
-Brett Butler
-Dulce Sloan|sloan
-Maz Jobrani|jobrani
-Roberto Benigni|benigni
-Urzila Carlson|carlson
-Donnell Rawlings|rawlings
-James Murray|murr
-Corey Holcomb|holcomb|corey
-Eugenio Derbez|derbez
-The Lonely Island|lonely island
-Felipe Esparza|esparza
-Alexei Sayle|sayle
-Jack Dee
-Kitty Flanagan|flanagan
-Kountry Wayne
-Anders Holm
-Slappy White
-Will Rogers|rogers
-Rickey Smiley|smiley
-Sandra Bernhard|bernhard
-Adam Pally|pally
-Brad Williams
-Harland Williams
-Leslie Jordan
-Karlous Miller|karlous
-Fern Brady
-Samantha Bee
-Art Carney|carney
-Al Franken|franken
-Rick Glassman|glassman
-Paul F. Tompkins|paul f tompkins|tompkins
-Lil Duval|duval
-Guy Torry
-Bruce Bruce
-Ahmed Ahmed
+June Diane Raphael
 Hans Kim
-Pigmeat Markham
-Ken Dodd|dodd
+Laraine Newman|newman
+Zosia Mamet
 Ari Matti
 Casey Rocket
-Louis de Funès|louis de funes|de funes
-Bobby Kelly|robert kelly
+Matteo Lane
+Mort Sahl|sahl
+Aisling Bea
+Bill Bailey|bailey
+Markie Post
+Joe List
+Hannah Simone
+Doris Roberts
+Moms Mabley|mabley
+David Brenner|brenner
+Lenny Henry|henry
+Russell Howard
+Sommore
+Julio Torres
+Rob Beckett|beckett
+Jenifer Lewis|jennifer lewis
+Christina Pazsitzky|christina p
+Lisa Lampanelli|lampanelli
+Janelle James
+Alex Borstein
+Sharon Horgan
+Trevor Wallace
+Paul Rodriguez
+Kyle Mooney
+Bill Bellamy|bellamy
+Tichina Arnold
+Mel Giedroyc
+Anthony Jeselnik|jeselnik
+Harry Hill
+Sophie Willan
+Henny Youngman
+Rose Matafeo|matafeo
+Melissa Fumero
+Mo Amer
+Nicole Sullivan
+Rudy Ray Moore|dolemite
+Vicki Lawrence
+Issa Rae
+Peri Gilpin
+Barry Humphries|dame edna|dame edna everage
+Ilana Glazer|glazer
+Stewart Lee
+Sherry Cola
+Alex Horne|horne
+Adam Carolla|carolla
+Ben Schwartz|schwartz
+Frankie Boyle
+Abby Elliott
+Pee-wee Herman|pee wee herman|paul reubens
+Roisin Conaty
+Peter Cook
+Abbi Jacobson|jacobson
+Mike Macdonald
+Paul Merton|merton
+Eric Wareheim|wareheim
+Chris Fleming
+Aparna Nancherla|nancherla
+Angela Kinsey
+D'Arcy Carden|darcy carden
+Rachel Bloom
+Jay Mohr|mohr
+Yvette Nicole Brown
+Tom Green
+Shecky Greene|shecky
+Loni Love
+Ellie Taylor
+Sherri Shepherd|shepherd
+Beck Bennett
+Erika Alexander
+Kristen Schaal|schaal
+Tisha Campbell
+Delta Burke
+Lavell Crawford|crawford
+Morgana Robinson
+Cristela Alonzo|cristela
+Mary Lynn Rajskub
+Joe Flaherty
+Nurse Blake
+Phil Wang
+Nish Kumar|kumar
+Ron Funches|funches
+Patricia Routledge
+Rory Scovel|scovel
+Kevin Bridges
+Rita Rudner|rudner
+Greg Proops|proops
+Shelley Berman|berman
+Ruth Jones
+Kevin Pollak|pollak
+Spike Milligan|milligan
+Caroline Rhea
+Jasper Carrott|carrott
+Nimesh Patel
+Julie Hagerty
+Joe Pera|pera
+Mary Elizabeth Ellis
+Totie Fields
+Sal Vulcano|vulcano
+Julie Kavner
+Mae West|west
+DeRay Davis|deray
+Susie Essman|essman
+Debra Wilson
+Swoosie Kurtz
+Daisy May Cooper
+Jessica Williams
+Lolly Adefope
+Dixie Carter
+Sam Jay
+Valerie Harper
+Tommy Cooper|cooper
+Affion Crockett
+Duncan Trussell|trussell
+Stephanie Courtney
+Chris Kattan|kattan
+Tony Rock
+Vanessa Bayer|bayer
+Nia Vardalos
+Victoria Wood
+Sheng Wang
+John Pinette|pinette
+Aya Cash
+Reggie Watts|watts
+Dave Coulier|coulier
+Sue Perkins
+Kyle Kinane|kinane
+Penn & Teller|penn and teller|penn jillette
+Caleb Hearon|hearon
+Jessica Hynes
+Joe Gatto|gatto
+Ali Siddiq|siddiq
+Tamsin Greig
+Eric Morecambe|morecambe and wise|morecambe
+Daniel Sloss|sloss
+Jordan Klepper|klepper
+Jen Kirkman
+Colleen Ballinger
+Marsha Warfield|warfield
+Na'im Lynn
+Spank Horton
+Kim Fields
+Chico Bean
+Clayton English
+Thomas Middleditch|middleditch
+Maz Jobrani|jobrani
+Funny Marco
+Big Jay Oakerson|oakerson
+Nasim Pedrad
+Pretty Vee
+Dulce Sloan|sloan
+Red Grant
+Jo Brand
+Arnez J|arnez j
+Joy Behar
+Ben Elton|elton
+Brett Butler
+Andrea Savage
+Donnell Rawlings|rawlings
+Jane Curtin|curtin
+Jackée Harry|jackee harry|jackee
+Caroline Aherne
+Paul Scheer|scheer
+Sasheer Zamata
+Alex Edelman|edelman
+Chris Parnell|parnell
+Corey Holcomb|holcomb|corey
+Urzila Carlson|carlson
+Roberto Benigni|benigni
+Felipe Esparza|esparza
+James Murray|murr
+Vivian Vance
+Eve Arden
+Jack Dee
+Penelope Keith
+Kathy Burke
+Marla Gibbs
+Slappy White
+Laura Kightlinger
+Lilly Singh
+Alexei Sayle|sayle
+Kim Whitley|kym whitley
+Kountry Wayne
+The Lonely Island|lonely island
+Jenna Marbles
+Eugenio Derbez|derbez
+Julia Davis
+Carol Channing
+Natasha Rothwell
+Rickey Smiley|smiley
+Kitty Flanagan|flanagan
+Julia Duffy
+Retta
+Liza Koshy
+Siobhan Fallon Hogan
+Anders Holm
+Paula Pell
+Will Rogers|rogers
+Pamela Stephenson
+Karlous Miller|karlous
+Samantha Bee
+Casey Wilson
+Rosie Jones
+Nell Carter
+Lil Duval|duval
+Erinn Hayes
+Fern Brady
+Bruce Bruce
+Kate Flannery
+Brad Williams
+Guy Torry
+Adam Pally|pally
+Edie McClurg
+Harland Williams
+Pigmeat Markham
+Sandra Bernhard|bernhard
+Esther Rolle
+Judy Carne
+Ahmed Ahmed
+Art Carney|carney
+Ken Dodd|dodd
 Joe Torry
-Kyle Gass
+Kerry Godliman
+Rick Glassman|glassman
+Paul F. Tompkins|paul f tompkins|tompkins
+Bobby Kelly|robert kelly
+Leslie Jordan
+Phyllis Smith
+Pat Carroll
 Terry Fator|fator
-Brian Quinn
-Cantinflas
+Louis de Funès|louis de funes|de funes
+Judi Love
+Al Franken|franken
+Anna Akana
+Sindhu Vee
 Franklyn Ajaye
-Trixie Mattel
-Bob Monkhouse|monkhouse
+Mary Beth Barone
+Melissa Villaseñor|melissa villasenor
 Rodney Carrington|carrington
-Jimmy Durante|durante
-Jay Pharoah|pharoah
-Chris Distefano|distefano|chrissy d
-Aasif Mandvi|mandvi
+Bob Monkhouse|monkhouse
+Kyle Gass
+Charlotte Rae
+Cantinflas
 Tommy Tiernan|tiernan
-Dave Hughes|hughesy
+Lynne Marie Stewart
+Brian Quinn
+Vicki Lewis
+Bridget Christie
 Nick Di Paolo|dipaolo
+Dave Hughes|hughesy
+Chris Distefano|distefano|chrissy d
+Les Dawson|dawson
 Desi Banks
 Thea Vidale
-Judy Gold
-Mo Gilligan|gilligan
-Les Dawson|dawson
+Trixie Mattel
 Adele Givens|givens
-W.C. Fields|wc fields|fields
-Dan Cummins
-The Smothers Brothers|smothers brothers|tom smothers|dick smothers
+Michaela Watkins
+Jimmy Durante|durante
+Jay Pharoah|pharoah
+Mo Gilligan|gilligan
+Aasif Mandvi|mandvi
+Judy Gold
+Magda Szubanski
 Frankie Howerd|howerd
-Chris Gethard|gethard
-Vic Reeves|reeves
+Chloe Troast
 Ernie Wise
-Joe Piscopo|piscopo
+Isabel Sanford
+Alice Ghostley
+Ruth Buzzi
+Vic Reeves|reeves
+Chris Gethard|gethard
+Ali Wentworth|wentworth
+Dan Cummins
+Amanda Seales
+The Smothers Brothers|smothers brothers|tom smothers|dick smothers
+Munya Chawawa|chawawa
+W.C. Fields|wc fields|fields
+Andy Lee
 Rowan & Martin|rowan and martin|dan rowan|dick martin
+Rosebud Baker
+Jamel Debbouze|debbouze
+Bridget Everett
+Adam Ray
+Joe Piscopo|piscopo
+Nancy Walker
+Garfunkel and Oates|riki lindhome|kate micucci
 Rich Little|little
 Darrell Hammond|hammond
-Garfunkel and Oates|riki lindhome|kate micucci
-Andy Lee
-Munya Chawawa|chawawa
-Jamel Debbouze|debbouze
-Adam Ray
-William Montgomery
+Joanne Worley|jo anne worley
+Gabrielle Dennis
+Kyle Dunnigan
+Susan Calman
 Ernie Kovacs|kovacs
 Jan Hooks|hooks
-Benito Skinner|benny drama
-Harold Lloyd
-Kyle Dunnigan
-Blake Anderson
 Ed Byrne|byrne
+Janet Varney
+William Montgomery
+Blake Anderson
+Harold Lloyd
+Benito Skinner|benny drama
 Rob Huebel|huebel
-Soupy Sales
-Victor Borge|borge
+Mo Collins
+Esther Povitsky
+Geri Jewell
 French and Saunders|dawn french|jennifer saunders
-Phil Silvers|silvers
-Brittany Broski|broski
+Kathy Kinney
+Soupy Sales
+Melanie Bracewell
 Gad Elmaleh|elmaleh
-Jaboukie Young-White|jaboukie
-Victoria Jackson
-Foster Brooks
+Victor Borge|borge
+Phil Silvers|silvers
+Imogene Coca
+Gina Yashere
+Julie Brown
+Thelma Todd
+Judy Holliday
+X Mayo
 Desus Nice|desus
+Brittany Broski|broski
+Cameron Esposito
+Chaunté Wayans|chaunte wayans
+Jaboukie Young-White|jaboukie
+Foster Brooks
+Martha Raye
+The Kid Mero|mero
 Fanny Brice|brice
 Hamish Blake|blake
-The Kid Mero|mero
-King Bach|kingbach
-Julia Sweeney|sweeney
+Victoria Jackson
+Elyse Myers
+Arden Myrin
+Yvonne Orji
+Jane Turner
 Scott Aukerman|aukerman
-Jessica Kirson|kirson
-James Gregory
-Bianca Del Rio|bianca del rio
+Artemis Pebdani
+Selma Diamond
+Heather McDonald
+Tacarra Williams
+King Bach|kingbach
 Al Madrigal|madrigal
+James Gregory
+Julia Sweeney|sweeney
+Julie White
+Jessica Kirson|kirson
+Molly Kearney
 Bonnie McFarlane
-Robert Townsend|townsend
-Rich Vos|vos
-Horatio Sanz|sanz
+Punkie Johnson
+Robin Duke
+Mabel Normand
+Bianca Del Rio|bianca del rio
+ZaSu Pitts
+Jessica St. Clair|jessica st clair
 Carl Barron|barron
+Robin Thede
+Rich Vos|vos
+Noël Wells|noel wells
+Gina Riley
 Stephen Lynch|lynch
+Carol Leifer
+Robert Townsend|townsend
 Wil Anderson
+Horatio Sanz|sanz
+Stephnie Weir
 John Crist|crist
-Nurse Blake
-Michael Kosta|kosta
-Gary Gulman|gulman
+Amber Ruffin
 Coluche
+Michael Kosta|kosta
 Jim Florentine|florentine
 Martin and Lewis|dean martin and jerry lewis
+Gary Gulman|gulman
+Kim Coles
 Henry Cho
-Nora Dunn|dunn
+Shirley Hemphill
+Katy Brand
 Gerry Dee
+Nicole Parker
 Celeste Barber|barber
 Todd Glass
-Mario Cantone|cantone
-Charlie Berens|berens
+Nora Dunn|dunn
+Sophie Tucker
 Brent Butt|butt
+Shappi Khorsandi
+Charlie Berens|berens
+Josie Long
+Mario Cantone|cantone
+Desiree Burch
 Pablo Francisco|francisco
+Kaye Ballard
 John Hodgman|hodgman
+Grace Helbig
+Marie Dressler
 Judy Tenuta|tenuta
-Mark Curry|curry
+T'Keyah Crystal Keymáh|tkeyah crystal keymah
 Jimmy Pardo
-Loyiso Gola
-Stiller and Meara|jerry stiller|anne meara
+Zoe Lyons
+Mark Curry|curry
 Scott Thompson
+Stiller and Meara|jerry stiller|anne meara
 Todd Barry|barry
-Franco Escamilla|escamilla
-Florence Foresti|foresti
 Robert Schimmel|schimmel
-Brian Simpson
+Kelly Coffield Park
 Yannis Pappas|pappas
 Larry Wilmore|wilmore
-LaWanda Page|page
+Brian Simpson
+Loyiso Gola
+Franco Escamilla|escamilla
+Lennon Parham
+Mitra Jouhari
+Florence Foresti|foresti
 Eddie Pepitone|pepitone
+Annie Lederman
 Pat Paulsen|paulsen
-Pete Correale
-David Lucas
+LaWanda Page|page
 Frank Caliendo|caliendo
+Ellen Cleghorne
 Nichols and May|mike nichols|elaine may
 Rick Mercer|mercer
 Mary Gross
-Modi
+Hannah Hart
 Bob and Ray
-Mark Lowry|lowry
 Jess Hilarious|jess hilarious
+Mark Lowry|lowry
+Pete Correale
+Modi
+Burns and Allen
+David Lucas
+Jeanne Robertson|robertson
+Mary Walsh
+Karen Kilgariff
+Jena Friedman
+Angela Barnes
+Matt Besser|besser
+Crista Flanagan
 Otto & George|otto and george
 Don Jamieson
-Burns and Allen
-Jeanne Robertson|robertson
-Matt Besser|besser
 Ziwe
+Catherine Cohen
 Chonda Pierce|pierce
 Professor Irwin Corey|irwin corey
 Dom Irrera|irrera
 Trey Kennedy|kennedy
 Tim Hawkins|hawkins
+Lauren Holt
 Tony Roberts
-Fred Travalena
+Denny Dillon
+Phoebe Robinson
+Ashley Nicole Black
+Danitra Vance
+Beth Stelling
 Rachel Feinstein|feinstein
+Jayde Adams
 Cat Cohen
 Sugar Sammy
+Fred Travalena
+Jo Firestone
 Wyatt Cenac|cenac
+Negin Farsad
 Pat Cooper
-Ron James
-Na'im Lynn
-Spank Horton
 Finesse Mitchell
-Chico Bean
-Clayton English
-Tim Kazurinsky|kazurinsky
-Jeremy Hotz|hotz
-Funny Marco
 Randy Rainbow
+Tim Kazurinsky|kazurinsky
+Molly Picon
+Ron James
+Emily Heller
 George Kirby
-Pretty Vee
+Mamrie Hart
+Jeremy Hotz|hotz
+Georgia Hardstark
 Jared Freid|freid
-Red Grant
+Helen Hong
+Joan Davis
 Pete Lee
-Arnez J|arnez j
-Killer Beaz
+Julie Klausner
 Vic DiBitetto|dibitetto
-Mike Vecchione|vecchione
+Jessi Klein
+Gail Matthius
+Beatrice Lillie
+Killer Beaz
+Naomi Ekperigin
+Judith Lucy
+Maeve Higgins
+Gina Brillon
+Gertrude Berg
 KevOnStage|kev on stage|kevonstage
-B. Simone|b simone
+Melanie Hutsell
 Godfrey Cambridge|cambridge
+Liza Treyger
+Mike Vecchione|vecchione
+B. Simone|b simone
+Ana Fabrega
+London Hughes
+Marcella Arguello
+Sarah Colonna
+Etta May
+Cathy Jones
+Pam Stone
 Reynaldo Rey
+Aida Rodriguez
+Jackie Kashian
 Nephew Tommy|thomas miles
+Emma Willmann
+Margaret Smith
 J. Anthony Brown|j anthony brown
+Debra DiGiovanni
+Sofía Niño de Rivera|sofia nino de rivera
+Maysoon Zayid
+Yvonne Hudson
+Ann Risley
+Jenny Yang
+Laurie Kilmartin
+Rusty Warren
+Megan Gailey
+Rodney Perry
+Jessimae Peluso
+Wendy Liebman|liebman
+Ophira Eisenberg
 Joey Wells
 Tony Baker
-Rodney Perry
 Shuckey Duckey|shucky ducky
+Sara Schaefer
+Irene Tu
+Cathy Ladman
 A.J. Johnson|aj johnson
+Jean Carroll
+Carmen Lynch
+Belle Barth
+Vicki Barbolak
+Pearl Williams
+Anita Renfroe
 """, ['Name a famous comedian'], TV_)
 simple('snl', """
 Adam Sandler
