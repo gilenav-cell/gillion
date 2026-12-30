@@ -4980,231 +4980,605 @@ Gino
 # ---- Day 6 ----
 _rare_turn('Name a movie that came out in the 2000s (2000 through 2009)', POP, 'd_2000smovies', """
 The Dark Knight|dark knight
-Gladiator
 Avatar
-The Lord of the Rings: The Fellowship of the Ring|lord of the rings|fellowship of the ring|lotr
+Gladiator
 Shrek
 Iron Man
 The Notebook|notebook
+The Lord of the Rings: The Fellowship of the Ring|lord of the rings|fellowship of the ring|lotr
 Spider-Man|spiderman|spider man
-Cars
-Memento
-Ratatouille
 Mean Girls
-Pirates of the Caribbean: The Curse of the Black Pearl|pirates of the caribbean|curse of the black pearl
-Catch Me If You Can
+Cars
 Finding Nemo
+Pirates of the Caribbean: The Curse of the Black Pearl|pirates of the caribbean|curse of the black pearl
 Superbad
-A Beautiful Mind|beautiful mind
 Twilight
-Batman Begins
-The Devil Wears Prada|devil wears prada
+Ratatouille
+Memento
+Catch Me If You Can
+A Beautiful Mind|beautiful mind
 Ocean's Eleven|oceans eleven|oceans 11
-Kill Bill|kill bill volume 1
-Minority Report
-Eternal Sunshine of the Spotless Mind|eternal sunshine
-Casino Royale
-Juno
-The Departed|departed
-The Lord of the Rings: The Return of the King|return of the king
-Brokeback Mountain
-Legally Blonde
-Monsters, Inc.|monsters inc
-The Bourne Identity|bourne identity
 Up
-WALL-E|wall-e|walle
-No Country for Old Men
-The Incredibles|incredibles
-Cast Away|castaway
-Troy
-Charlie and the Chocolate Factory
-Napoleon Dynamite
-There Will Be Blood
+Monsters, Inc.|monsters inc
 The Hangover|hangover
-Meet the Parents
-The Princess Diaries|princess diaries
-Inglourious Basterds|inglorious bastards|inglourious basterds
-Scary Movie
-300
-The Prestige|prestige
+The Incredibles|incredibles
+WALL-E|wall-e|walle
+Juno
+Napoleon Dynamite
+Legally Blonde
+Cast Away|castaway
+Minority Report
+The Lord of the Rings: The Return of the King|return of the king
+The Bourne Identity|bourne identity
+Kill Bill|kill bill volume 1
+Batman Begins
+The Passion of the Christ|passion of the christ
 Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
-Million Dollar Baby
+Eternal Sunshine of the Spotless Mind|eternal sunshine
+Meet the Parents
+The Devil Wears Prada|devil wears prada
 Remember the Titans
+Brokeback Mountain
+The Departed|departed
+Casino Royale
 Training Day
-I, Robot|i robot
 The Fast and the Furious|fast and the furious|fast and furious
-I Am Legend
-Mamma Mia!|mamma mia
+Charlie and the Chocolate Factory
+Million Dollar Baby
 The Lord of the Rings: The Two Towers|two towers|the two towers
-Night at the Museum
-The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
-Tropic Thunder
-Spider-Man 2|spiderman 2
+No Country for Old Men
+There Will Be Blood
 Love Actually
-Harry Potter and the Goblet of Fire|goblet of fire
-X-Men|x men
-War of the Worlds
-Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
+300
 Lilo & Stitch|lilo and stitch
-Borat
-Slumdog Millionaire
-Transformers
-The Curious Case of Benjamin Button|benjamin button
+The Princess Diaries|princess diaries
+Scary Movie
+Troy
+Harry Potter and the Goblet of Fire|goblet of fire
+Spider-Man 2|spiderman 2
+Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
 Madagascar
+Night at the Museum
+War of the Worlds
+I Am Legend
+Inglourious Basterds|inglorious bastards|inglourious basterds
+The Pursuit of Happyness|pursuit of happyness|pursuit of happiness
+The 40-Year-Old Virgin|40 year old virgin
 Signs
+Borat
+The Prestige|prestige
+Mamma Mia!|mamma mia
+I, Robot|i robot
+Zoolander
+Ice Age
+National Treasure
+8 Mile
+Tropic Thunder
+Kung Fu Panda
+Knocked Up
+Revenge of the Sith|star wars revenge of the sith
+School of Rock
+Transformers
+King Kong
+Slumdog Millionaire
+Shrek 2
 The Ring|ring
 Pearl Harbor
-The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
-The 40-Year-Old Virgin|40 year old virgin
-National Treasure
-Coraline
-Revenge of the Sith|star wars revenge of the sith
-Donnie Darko
-Ice Age
-Zoolander
-Saw
-8 Mile
-Kung Fu Panda
-Spirited Away
-School of Rock
-King Kong
-Knocked Up
-The Da Vinci Code|da vinci code
-O Brother, Where Art Thou?|o brother where art thou
-Shrek 2
-White Chicks
-Erin Brockovich
 Step Brothers
-Crash
+The Curious Case of Benjamin Button|benjamin button
 Old School
-Little Miss Sunshine
+X-Men|x men
 Chicago
+The Da Vinci Code|da vinci code
+White Chicks
+Saw
 Anchorman|anchorman the legend of ron burgundy
-Black Hawk Down
-The Blind Side|blind side
-Elf
+Little Miss Sunshine
 Wedding Crashers
-The Day After Tomorrow|day after tomorrow
-Gran Torino
-V for Vendetta
-Mystic River
-Watchmen
-Attack of the Clones|star wars attack of the clones
+Elf
+Coraline
 Mr. & Mrs. Smith|mr and mrs smith
-Atonement
+Attack of the Clones|star wars attack of the clones
+The Blind Side|blind side
+Erin Brockovich
+Gran Torino
+The Day After Tomorrow|day after tomorrow
+Crash
 Hancock
-2012
-Gangs of New York
 My Big Fat Greek Wedding
-Almost Famous
 Taken
-(500) Days of Summer|500 days of summer
-District 9
-Moulin Rouge!|moulin rouge
-American Gangster
-Children of Men
-Paranormal Activity
 How the Grinch Stole Christmas|the grinch|grinch
+O Brother, Where Art Thou?|o brother where art thou
+District 9
+Hairspray
+Donnie Darko
 Bruce Almighty
 The Matrix Reloaded|matrix reloaded
-Hairspray
-Zodiac
-Pride & Prejudice|pride and prejudice
+Spirited Away
+V for Vendetta
+28 Days Later
+(500) Days of Summer|500 days of summer
 Happy Feet
-Star Trek
-The Aviator|aviator
+Paranormal Activity
+Watchmen
+Black Hawk Down
+2012
+Bring It On
 Talladega Nights
 Dodgeball|dodgeball a true underdog story
+Star Trek
 Holes
-Bring It On
+Almost Famous
 Click
+Kingdom of Heaven
+Moulin Rouge!|moulin rouge
 Hitch
-The Princess and the Frog|princess and the frog
+Gangs of New York
+Mulholland Drive
+Apocalypto
 The Proposal|proposal
 50 First Dates
-28 Days Later
+American Psycho
+Requiem for a Dream
 The Bourne Ultimatum|bourne ultimatum
-Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon|crouching tiger
+The Princess and the Frog|princess and the frog
 Enchanted
-The Polar Express|polar express
+Bridge to Terabithia
+New Moon|twilight new moon
+Jennifer's Body|jennifers body
+Atonement
+Quantum of Solace
 Miss Congeniality
-Bee Movie
+Children of Men
+The Polar Express|polar express
+Oldboy
+Mystic River
+X2|x-men 2|x2: x-men united
+Crouching Tiger, Hidden Dragon|crouching tiger hidden dragon|crouching tiger
+Pride & Prejudice|pride and prejudice
+The Aviator|aviator
+American Gangster
+Sunshine
 Lost in Translation
-Pan's Labyrinth|pans labyrinth
-The Patriot|patriot
-The Simpsons Movie|simpsons movie
+Man on Fire
+Zodiac
+Bee Movie
 Sherlock Holmes
-Shaun of the Dead
 Sin City
-Amelie
-The Pianist|pianist
-Forgetting Sarah Marshall
+The Simpsons Movie|simpsons movie
+Shaun of the Dead
+The Patriot|patriot
+Howl's Moving Castle|howls moving castle
+A History of Violence
+The Emperor's New Groove|emperors new groove
+A.I. Artificial Intelligence|ai|a.i.
+The Terminal
 Superman Returns
-Cloverfield
-The Passion of the Christ|passion of the christ
+Die Another Day
+Amelie
+Forgetting Sarah Marshall
+1408
+The Pianist|pianist
+The Incredible Hulk
+The Mist
+Pan's Labyrinth|pans labyrinth
+Spider-Man 3
 The Hurt Locker|hurt locker
+Constantine
+Scooby-Doo
+Vanilla Sky
+The Others
+Into the Wild
 Collateral
-Fantastic Mr. Fox|fantastic mr fox
+Master and Commander
+Pirates of the Caribbean: Dead Man's Chest|dead mans chest
 The Perfect Storm|perfect storm
+Cloverfield
+Monster
+Pirates of the Caribbean: At World's End|at worlds end
+How to Lose a Guy in 10 Days
+Zombieland
+The Last Samurai
 Freaky Friday
+X-Men Origins: Wolverine
+Scary Movie 2
+Jeepers Creepers
+Sex and the City
+The Mummy Returns
 13 Going on 30
 Chicken Run
-Sex and the City
-She's the Man|shes the man
-Rocky Balboa
+Meet the Fockers
+Norbit
 The Royal Tenenbaums|royal tenenbaums
+Fantastic Mr. Fox|fantastic mr fox
+Precious
+Harry Potter and the Chamber of Secrets|chamber of secrets
+Resident Evil
+The Descent
+She's the Man|shes the man
+Snatch
+Rocky Balboa
+Revolutionary Road
+The Happening
+Indiana Jones and the Kingdom of the Crystal Skull|kingdom of the crystal skull
 Traffic
 Friday Night Lights
+Harry Potter and the Order of the Phoenix|order of the phoenix
+Harry Potter and the Half-Blood Prince|half-blood prince|half blood prince
+Lord of War
 Hot Fuzz
-Big Fish
 Blood Diamond
+Terminator Salvation
+Unbreakable
+EuroTrip
 Final Destination
+Ponyo
+The Village
+Big Fish
+Munich
+He's Just Not That Into You
+The Fast and the Furious: Tokyo Drift|tokyo drift
+City of God
+Zathura
+Public Enemies
+The Bourne Supremacy
+27 Dresses
 Coyote Ugly
-Pineapple Express
+The Road to El Dorado
+Just Like Heaven
 Cheaper by the Dozen
+Ocean's Twelve|oceans twelve
+Treasure Planet
+Adaptation
+Meet the Robinsons
 Walk the Line
+Atlantis: The Lost Empire|atlantis
+Fantastic Four
+Closer
+Van Helsing
 The Longest Yard|longest yard
-Bad Boys II|bad boys 2
-Alvin and the Chipmunks
-Blades of Glory
-Bridget Jones's Diary|bridget jones diary|bridget jones
-New Moon|twilight new moon
-Marley & Me|marley and me
-Bolt
-Step Up
-Up in the Air
-Super Troopers
-Gone in 60 Seconds|gone in sixty seconds
-Coach Carter
-Zombieland
-Nacho Libre
-Radio
-Angels & Demons|angels and demons
-High School Musical 3|high school musical 3 senior year
-Spy Kids
-Ray
-Sideways
-Seabiscuit
-Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
-The Emperor's New Groove|emperors new groove
-Finding Neverland
-Dreamgirls
-Garden State
-Wanted
-The Bucket List|bucket list
-We Are Marshall
-Semi-Pro|semi pro
-Disturbia
-Monsters vs. Aliens|monsters vs aliens
-Accepted
-Yes Man
+The Count of Monte Cristo
+Transformers: Revenge of the Fallen
+Dawn of the Dead
+Cold Mountain
+In Bruges
+Inside Man
+Sweet Home Alabama
+High School Musical
+Hulk
 A Cinderella Story|cinderella story
-Role Models
+Drag Me to Hell
+Robots
+Ocean's Thirteen|oceans thirteen
+The Princess Diaries 2
+Pineapple Express
+Daredevil
+The Matrix Revolutions
+Kung Fu Hustle
+The Last King of Scotland
+Alvin and the Chipmunks
+Hostel
+The Phantom of the Opera
+The Scorpion King
+2 Fast 2 Furious
+Monster House
+Corpse Bride
+Ghost Rider
+Planet of the Apes
+Bridget Jones's Diary|bridget jones diary|bridget jones
+The Lake House
+Flushed Away
+The Island
+Lords of Dogtown
+Bolt
+Shark Tale
+Up in the Air
+What Lies Beneath
+Bad Boys II|bad boys 2
+Orphan
+Y Tu Mama Tambien|y tu mamá también
+A Walk to Remember
+Super Troopers
+Marley & Me|marley and me
+The Time Traveler's Wife
+Shooter
+Hotel Rwanda
+The Italian Job
+Alexander
+Gone in 60 Seconds|gone in sixty seconds
+The Break-Up
+Babel
+Jumper
+Punch-Drunk Love
+John Q
+Radio
+We Were Soldiers
+Eastern Promises
+Coach Carter
+Valkyrie
+Nacho Libre
+Shrek the Third
+Moon
+Road to Perdition
+Gosford Park
+The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
+Enemy at the Gates
+Lemony Snicket's A Series of Unfortunate Events|a series of unfortunate events
+Jarhead
+King Arthur
+Knowing
+Angels & Demons|angels and demons
+Charlie's Angels|charlies angels
+Nanny McPhee
+Not Another Teen Movie
+Spirit: Stallion of the Cimarron|spirit
+The Golden Compass
+Step Up
+9
+Pitch Black
+The Darjeeling Limited
+Serenity
+Scary Movie 3
+Sky High
+Spy Kids
+The Hours
+Cloudy with a Chance of Meatballs
+Gone Baby Gone
+The Strangers
+Ray
+Over the Hedge
+The Core
+Michael Clayton
+Brother Bear
+Dinosaur
+Seabiscuit
+Beowulf
+Blow
+The Chronicles of Riddick
+The Grudge
+The Hills Have Eyes
+Sideways
+Live Free or Die Hard
+Chicken Little
+Rush Hour 2
+Body of Lies
+Kiss Kiss Bang Bang
+Deja Vu|déjà vu
+Blades of Glory
+Something's Gotta Give
+The SpongeBob SquarePants Movie|spongebob movie
+The Holiday
+Equilibrium
+Layer Cake
+Evan Almighty
+Cinderella Man
+Doubt
+Lara Croft: Tomb Raider|tomb raider
+3:10 to Yuma
+The Assassination of Jesse James
+Finding Forrester
+The Bucket List|bucket list
+The Hot Chick
+The Lives of Others
+Finding Neverland
+We Are Marshall
+Final Destination 2
+High School Musical 3|high school musical 3 senior year
+Wanted
+The Wrestler
+Dreamgirls
+Underworld
+Road Trip
+You Don't Mess with the Zohan|zohan
+Monster's Ball
+The Reader
+Hellboy
+Ali
+Thirteen Ghosts
+Surf's Up|surfs up
+Disturbia
+Serendipity
+Reign of Fire
+Sweeney Todd
+Wallace & Gromit: The Curse of the Were-Rabbit|curse of the were-rabbit
+Monsters vs. Aliens|monsters vs aliens
+A Scanner Darkly
+Barnyard
+Final Destination 3
+Titan A.E.|titan ae
+Walk Hard
+Behind Enemy Lines
+The Life Aquatic with Steve Zissou|the life aquatic
+Flags of Our Fathers
+Milk
+Team America: World Police|team america
+Legally Blonde 2
+Garden State
+Where the Wild Things Are
+Horton Hears a Who!|horton hears a who
+The Heartbreak Kid
+Crank
+Aquamarine
+Freedom Writers
+Anger Management
+The Fountain
+Sinbad: Legend of the Seven Seas
+The House Bunny
+John Tucker Must Die
+P.S. I Love You|ps i love you
+Hero
+Zack and Miri Make a Porno
+Eagle Eye
+Letters from Iwo Jima
+The Sisterhood of the Traveling Pants
+RocknRolla
+Snakes on a Plane
+The Exorcism of Emily Rose
+Along Came Polly
+Swordfish
+Two Weeks Notice
+Bride Wars
+Dude, Where's My Car?|dude wheres my car
+Tears of the Sun
+Yes Man
+The Family Stone
 The Rookie|rookie
+Fool's Gold
+The Time Machine
+Lady in the Water
+Ghosts of Girlfriends Past
+Daddy Day Care
+Let the Right One In
 Invincible
+Jimmy Neutron: Boy Genius|jimmy neutron
+Hannah Montana: The Movie|hannah montana the movie|hannah montana movie
+Capote
+Rent
+Harold & Kumar Go to White Castle|harold and kumar
+Once
+Syriana
+Open Season
+The Pacifier
+Josie and the Pussycats
+August Rush
+Epic Movie
+The Spiderwick Chronicles
+Save the Last Dance
+Lucky Number Slevin
+TMNT
+The Constant Gardener
+The Transporter
+An Education
+10,000 BC
+Big Fat Liar
+Good Night, and Good Luck
+Jackass: The Movie|jackass
+Failure to Launch
+Smokin' Aces
+Eragon
+Frost/Nixon
+Confessions of a Shopaholic
+Wild Hogs
+What a Girl Wants
+Home on the Range
+Accepted
+Joe Dirt
+The Kingdom
+Nine
+Astro Boy
+Mr. Deeds
+The Queen
+Maid in Manhattan
+Definitely, Maybe
+Cheaper by the Dozen 2
+Van Wilder|national lampoon's van wilder
+American Pie 2
+Persepolis
+Camp Rock
+Paul Blart: Mall Cop|paul blart
+I Love You, Man
+The Master of Disguise
+Spy Kids 2
+Jay and Silent Bob Strike Back
+Friday After Next
+The Lizzie McGuire Movie|lizzie mcguire movie
+Semi-Pro|semi pro
+Funny People
+The 6th Day|the sixth day
+The Wedding Planner
+Role Models
+Monster-in-Law
+Starsky & Hutch
+American Wedding
+Across the Universe
+Garfield: The Movie|garfield
+Defiance
+Bedtime Stories
+Race to Witch Mountain
 Miracle
+Hot Rod
+About Schmidt
+Little Nicky
+Because of Winn-Dixie
+Big Momma's House|big mommas house
+The Motorcycle Diaries
+Planet 51
+Hidalgo
+Agent Cody Banks
+Curious George
+RV
+Pokemon: The Movie 2000|pokémon the movie 2000
+High School Musical 2
+Hustle & Flow
+Eight Below
 Glory Road
+In the Bedroom
+G-Force
+Grandma's Boy|grandmas boy
+Bad Santa
+Kate & Leopold
+Rugrats in Paris
+House of Flying Daggers
+Gridiron Gang
+The Ugly Truth
+The Tale of Despereaux
+The Nutty Professor II
+Get Rich or Die Tryin'
+Stuart Little 2
+Confessions of a Teenage Drama Queen
+Clerks II
+I Now Pronounce You Chuck & Larry|chuck and larry
 Kicking & Screaming|kicking and screaming
+Shanghai Noon
+Windtalkers
+What Happens in Vegas
+Shanghai Knights
+Honey
+Meet the Spartans
+Crazy Heart
+The Benchwarmers
+Racing Stripes
+The Cheetah Girls
+Cadillac Records
+Are We There Yet?
+The Triplets of Belleville
+Volver
+Notorious
+Inkheart
+The Wild Thornberrys Movie
+Dumb and Dumberer
+Antwone Fisher
+The Great Debaters
+Dr. Dolittle 2
+Date Movie
+Max Keeble's Big Move
+Snow Day
+Christmas with the Kranks
+Music and Lyrics
+Drumline
+The Boondock Saints II
+Beverly Hills Chihuahua
+Dreamer
+Snow Dogs
+Bratz
+Barbershop
+Bringing Down the House
+Blue Crush
+Shoot 'Em Up
+The Animal
+Sydney White
+You Got Served
+Four Christmases
+Stomp the Yard
+Hotel for Dogs
+The Santa Clause 2
+Hey Arnold!: The Movie
+Daddy Day Camp
+Fred Claus
+My Dog Skip
+Raise Your Voice
+The Express
+Cat in the Hat|the cat in the hat
 """, """
 Titanic
 The Matrix|matrix
