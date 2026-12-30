@@ -596,173 +596,564 @@ Historical society
 simple('italy', """
 Rome
 Venice
-Milan
 Florence
+Milan
 Naples
-Pompeii
 Turin|torino
-Genoa|genova
-Bologna
+Pompeii
 Verona
-Palermo
-Bari
-Siena
+Bologna
+Genoa|genova
 Pisa
-Como|lake como
+Palermo
+Siena
 Capri
-Trieste
-Cinque Terre
-Ravenna
-Catania
-Padua|padova
-Lucca
-Modena
-Parma
-Bergamo
+Como|lake como
+Bari
 Sorrento
-Messina
+Padua|padova
+Parma
+Modena
+Catania
+Lucca
+Cinque Terre
+Positano
+Trieste
+Bergamo
+Ravenna
+Amalfi|amalfi coast
 Perugia
-Herculaneum|ercolano
+Assisi
 Portofino
 Rimini
+Messina
+Taormina
+San Gimignano
 Cagliari
 Bolzano
-Positano
-Trento
-San Gimignano
-Assisi
-Brescia
-Taormina
-Matera
-Bellagio
-Amalfi|amalfi coast
-Ischia
-Taranto
-Cortina d'Ampezzo|cortina
+Herculaneum|ercolano
 Salerno
+Trento
+Cortina d'Ampezzo|cortina
+Brescia
 Livorno
+Taranto
+Ischia
+Matera
+Cefalu
+Alberobello
 Lecce
+Montepulciano
 Mantua|mantova
 Brindisi
-Ostia
-Alberobello
-Cefalu
-Reggio Calabria
-Gallipoli
-Vicenza
-Ancona
-Ferrara
-Sanremo|san remo
-Corleone
-Udine
-Cremona
-Monza
 Aosta
-Montepulciano
+Vicenza
+Ferrara
 Orvieto
-La Spezia
-Treviso
-Tivoli
-Pescara
-Pavia
-Maranello
-Volterra
-Arezzo
+Sanremo|san remo
 Caserta
-Agrigento
-Piacenza
-Foggia
+Volterra
+Cremona
+Reggio Calabria
+Ancona
+Monza
+Corleone
+Tivoli
+Maranello
+La Spezia
+Pescara
 Viterbo
-Alba
+Udine
+Arezzo
 Anzio
-L'Aquila|laquila
-Urbino
-Civitavecchia
+Treviso
 Sirmione
-Alghero
-Murano|burano
-Avellino
-Sassari
+Pavia
+Gallipoli
 Spoleto
-Reggio Emilia
-Benevento
-Trapani
-Syracuse|siracusa
-Bassano del Grappa|bassano
-Otranto
-Prato
-Cortona
-Marsala
-Olbia
-Frosinone
-Catanzaro
+Piacenza
+Agrigento
+Alba
+Murano|burano
+Foggia
+Civitavecchia
 Rapallo
-Tropea
+Marsala
+Alghero
+Cortona
+L'Aquila|laquila
+Trapani
+Urbino
+Sassari
 Asti
-Viareggio
-Varese
 Stresa
-Pesaro
-Merano
-Carrara
-Aquileia
-Gorizia
-Vernazza|monterosso|riomaggiore|manarola
+Otranto
+Olbia
+Viareggio
+Avellino
+Benevento
 Ravello
-Noto
+Prato
+Vernazza|monterosso|riomaggiore|manarola
+Syracuse|siracusa
+Varese
 Montalcino
-Alessandria
+Pesaro
+Reggio Emilia
+Catanzaro
+Tropea
+Ostia Antica
+Pantelleria
+Bassano del Grappa|bassano
 Potenza
+Paestum
+Merano
 Procida
-Cosenza
+Noto
+Capua
 Ostuni
+Castellammare di Stabia
+Cosenza
+Castel Gandolfo
+Alessandria
+Lugo
+Aquileia
 Ragusa
-Ventimiglia
-Gaeta
-Novara
-Imola
-Savona
+Collodi
+Gorizia
+Palmanova
+Carrara
+Lipari
+San Candido|innichen
+Bagheria
+Monteriggioni
 Pistoia
+San Giovanni Rotondo
+Civita di Bagnoregio
+Castellammare del Golfo
+Bibione
+Novara
+Arco
+Frosinone
+Barolo
+Imola
+Forte dei Marmi
+Pietrasanta
+Sassuolo
+Salò|salo
+Forlì|forli
+Ventimiglia
+Monfalcone
 Cuneo
 Belluno
+Savona
+Città di Castello|citta di castello
+Pozzuoli
 Frascati
-Crotone
-Campobasso
+Ortisei
+Cesena
+Atrani
+Gravina in Puglia
+Erice
+Gaeta
+Brunico|bruneck
+Empoli
+Bressanone|brixen
+Vibo Valentia
+Nola
+Segesta
+Senigallia
+Portovenere|porto venere
+Latina
 Grosseto
+Pienza
+Craco
+Favignana
+Vercelli
+Fiesole
 Chioggia
-Ascoli Piceno
-Lecco
+Camogli
+Lamezia Terme
+Selinunte
+Pitigliano
+Santa Margherita Ligure
+Porto Cervo
+Sperlonga
+Formia
+Tarquinia
+Vinci
+Guidonia
+Sciacca
+Massa Marittima
 Pordenone
-Cassino
+Campobasso
+Lecco
+Verbania
+Casale Monferrato
+Martina Franca
+Faenza
+Montecatini Terme
+Domodossola
+Jesolo
+Ascoli Piceno
 Gubbio
-Corniglia
-Polignano a Mare
+Crotone
+Cassino
+Biella
+La Maddalena
+Sulmona
+Sestri Levante
 Terni
-Courmayeur
-Modica
+Adria
+Fiumicino
+Mestre
+Crema
+Gela
 Imperia
+Conegliano
 Riva del Garda
+San Benedetto del Tronto
+Pizzo
+Vico Equense
+Bellagio
+Peschiera del Garda
+Polignano a Mare
 Massa
-Monopoli
+Termoli
+Ivrea
+Bordighera
+Courmayeur
+Avezzano
+Altamura
+Cividale del Friuli
+Torre del Greco
+Rovereto
+Jesi
+Certaldo
+Ariano Irpino
+Mazara del Vallo
+Locorotondo
+Torre Annunziata
+Chiavari
 Livigno
+Santa Maria di Leuca|leuca
+Porto Ercole
+Monopoli
+Limone sul Garda
+Terracina
+Ortona
+Monreale
+Fano
+Modica
 Rieti
+Bracciano
+Maratea
+Narni
+Tirano
+Saturnia
+Caltagirone
+Norcia
+Pinerolo
+Santa Maria Capua Vetere
+Vittorio Veneto
+Varenna
+Milano Marittima
+Anacapri
 Desenzano|desenzano del garda
-Rovigo
+Asiago
+Portoferraio
+Spello
+Corniglia
+Nardò|nardo
+Muggia
+San Vito Lo Capo
+Tarvisio
 Bormio
+Pontedera
+Greve in Chianti
+Vietri sul Mare
+Ostia
 Barletta
-Enna
+Castiglione del Lago
 Chieti
-Todi
-Trani
+Busto Arsizio
+Piombino
+Nettuno
+Cerveteri
+Scanno
+Breuil-Cervinia|cervinia
+Caorle
+Enna
+Riccione
+Aversa
+Cesenatico
+Orta San Giulio
+Scalea
+Sarzana
+Alassio
 Macerata
-Sondrio
+Lignano Sabbiadoro|lignano
+Torcello
+Trani
+Saint-Vincent
+Todi
+Comacchio
+Bosa
+Tortona
+Lucera
+Vasto
+Molfetta
+Lerici
+Chiusi
+Andria
+Bitonto
+Finale Ligure
+Saronno
+Porto Santo Stefano
+Barbaresco
+Carpi
+Termini Imerese
+San Miniato
+Marzamemi
+Lanciano
+Velletri
+Scilla
+Albano Laziale
+Giovinazzo
+Rovigo
+Legnano
 Foligno
+Castiglione della Pescaia
+Monterotondo
+Vigevano
+Bagni di Lucca
+Bolgheri
+Fasano
+Monte Sant'Angelo
+Chiavenna
+Fabriano
 Teramo
+Colle di Val d'Elsa
+Sansepolcro
+Vipiteno|sterzing
+Fermo
+Sondrio
+Cernobbio
 Loreto
+Saluzzo
+Malcesine
+Venosa
+Piazza Armerina
+Castelfranco Veneto
+Cittadella
+Melfi
+Orbetello
+Giardini Naxos
 Caltanissetta
+Acireale
+Sesto San Giovanni
+Maiori
+Poggibonsi
+Eboli
+Voghera
+Acqui Terme
+Feltre
+Menaggio
+Corigliano
+Castelsardo
+Diano Marina
+Vieste
+Isernia
+Agropoli
+Milazzo
+Este
+Noli
+Bronte
+Ceglie Messapica
+Praiano
+Cava de' Tirreni|cava de tirreni
+Bardonecchia
+Recanati
+Bra
+Legnago
+Lazise
+Santa Marinella
+Scicli
+Madonna di Campiglio
+Rossano
+Susa
+Marostica
+Montefalco
+Bobbio
 Nuoro
+Gradara
+Moncalieri
+Cervia
+Locri
+Gangi
+Licata
+Ariccia
+Galatina
+Cerignola
+Albenga
+Manfredonia
+Valdobbiadene
+Bisceglie
+Gardone Riviera
+Nocera Inferiore
+Camerino
+Orte
+Pomezia
+Carloforte
+Bolsena
+Gerace
+San Teodoro
+Cala Gonone
+Cisternino
+Castellina in Chianti
+Bagnoregio
+Rho
+Porto Torres
+Santa Teresa Gallura
+Carbonia
+Avola
+Civitanova Marche
+Fiuggi
+Mondello
+Cattolica
+Soverato
+Pescia
+Castelbuono
 Oristano
+Dobbiaco|toblach
+Castellabate
+Tindari
+Cascia
+Bardolino
+Sestriere
+San Daniele del Friuli
+Bacoli
+Gallarate
+Aprilia
+Dolceacqua
+Abano Terme
+Arzachena
+Moena
+Amelia
+Tempio Pausania
 Savoca
+Mondovì|mondovi
+Fidenza
+Salsomaggiore Terme
+Sant'Antioco
+Follonica
+Cantù|cantu
+Gressoney
+Battipaglia
+Radda in Chianti
+La Thuile
+Sapri
+Lovere
+Ladispoli
+Mandello del Lario
+Borgo San Lorenzo
+Cannobio
+Randazzo
+Levanto
+Palau
+Novi Ligure
+Camaiore
+Selva di Val Gardena|selva
+Manduria
+Grottaglie
+Tremezzo
+Brisighella
+Bellano
+Tolentino
+Pula
+San Severo
+Venaria Reale
+Sorano
+Torbole
+Recco
+Agnone
+Varazze
+Arquà Petrarca|arqua petrarca
+Pisticci
+Peschici
+Poppi
+Deruta
+Linguaglossa
+Policoro
+Sacile
+Chivasso
+Roccaraso
+Cavalese
+San Martino di Castrozza
+Metaponto
+Augusta
+Palinuro
+Busseto
+Iseo
+Forio
+Passignano sul Trasimeno
+Bevagna
+Fossano
+Orgosolo
+Massa Lubrense
+Montagnana
+Sovana
+Cogne
+Canazei
+Erba
+Levico Terme
+Barumini
+Anghiari
+Orosei
+Paola
+Tortolì|tortoli
+Capalbio
+San Leo
+Pinzolo
+Cinisello Balsamo
+Porto San Giorgio
+Spilimbergo
+La Morra
+Corvara
+Lenno
+Dozza
+Castrovillari
+Lodi
+Pescasseroli
+Castro
+Chiusa|klausen
+Nicolosi
+Maddaloni
+Diamante
+Ponte di Legno
+Garda
+Patti
+Stintino
+Villasimius
+Aprica
+Caldaro
+Stilo
+Casamicciola Terme
+Edolo
+Dorgali
+Grado
+Cetara
+Abetone
+Rivoli
+Scarperia
+Barga
+Iglesias
+Arona
+Soave
+Minori
+Panzano
+Cecina
+Subiaco
 """, ['Name a city or town in Italy'], MIX)
 simple('dwelling', """
 House|home
