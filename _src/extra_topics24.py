@@ -416,149 +416,601 @@ Masala Papad
 """, ['Name something on the menu at an Indian restaurant'], FOOD)
 simple('texas', """
 Houston
-Austin
 Dallas
+Austin
 San Antonio
-El Paso
 Fort Worth|ft worth
-Corpus Christi
-Lubbock
+El Paso
 Waco
+Corpus Christi
 Galveston
-Arlington
+Lubbock
 Amarillo
+Arlington
 Plano
-Frisco
 College Station
+Frisco
+Laredo
+Odessa
 Midland
 Abilene
-Odessa
-Laredo
 Brownsville
+Beaumont
+Irving
+McAllen
 Tyler
 Round Rock
-Beaumont
-McAllen
-McKinney
-The Woodlands|woodlands
-Irving
-Wichita Falls
-Texarkana
 Denton
 Sugar Land
+The Woodlands|woodlands
 Katy
+McKinney
 San Marcos
-Nacogdoches
-Pearland
-Marfa
-Longview
-New Braunfels
-Uvalde
+Wichita Falls
 Killeen
-Grand Prairie
+Texarkana
 Garland
-Fredericksburg
+Marfa
 South Padre Island|south padre|padre island
-San Angelo
-Port Arthur
-Paris
+New Braunfels
+Fredericksburg
+Grand Prairie
+Pearland
+Longview
+Nacogdoches
 Richardson
-Edinburg
-Allen
-Grapevine
-Georgetown
-Temple
-Huntsville
-Conroe
-Carrollton
+Uvalde
+Port Arthur
 Pasadena
-Stephenville
-Flower Mound
-Victoria
-Waxahachie
-Del Rio
-Lewisville
+San Angelo
+Carrollton
+Temple
 Mesquite
-Boerne
+Lewisville
+Georgetown
+Huntsville
+Grapevine
+Allen
+Conroe
+League City
+Edinburg
+Victoria
+Paris
+Southlake
+Del Rio
+Harlingen
+Pflugerville
+Baytown
 Kerrville
 Lufkin
-Harlingen
-Weatherford
-Spring
-Baytown
-Pflugerville
-Bryan
-League City
-Southlake
-Sherman
-Cypress
-Eagle Pass
-Dripping Springs
-Texas City
-Alpine
-Rockwall
-Missouri City
+Waxahachie
 Cedar Park
-Bastrop
-Terlingua
-Mansfield
+Eagle Pass
+Sherman
+Bryan
+Flower Mound
+Spring
+Rockwall
+Cypress
+Stephenville
+Texas City
+Missouri City
 Prosper
-Luckenbach
 Humble
-Brenham
+Weatherford
+Alpine
+Mansfield
+Terlingua
+Boerne
+Luckenbach
 Pecos
-Marshall
+Dripping Springs
 Big Spring
-Palestine
+Bastrop
+Marshall
 Corsicana
-Lake Jackson
+Brenham
+Port Aransas
+Granbury
 Tomball
 Seguin
-Granbury
+Spring Branch
 Kilgore
-Coppell
-Port Aransas
-Kyle
-Brownwood
-Sweetwater
-Canyon
-Lockhart
+Vidor
+Sulphur Springs
 Burleson
+Highland Park
+Lockhart
+Denison
+Mineola
+Lake Jackson
+San Saba
+White Settlement
+Brownwood
+Coppell
+Pampa
+Canyon
+Midlothian
+Sweetwater
 Bandera
-Wylie
+Greenville
+University Park
+Kyle
+Terrell
+Kingsville
+Mineral Wells
+Celina
+Mentone
+Richmond
+Fulshear
+Vernon
+La Grange
+Gilmer
+Palestine
+Commerce
+Wimberley
+Fort Stockton
+Jasper
+Belton
 Leander
 West
+Jefferson
+Canadian
+Littlefield
+Poteet
+Refugio
 Friendswood
-Duncanville
-Colleyville
+Jarrell
+Johnson City
+Jacksonville
+Luling
+Forney
+Wylie
+Mexia
+Stonewall
+Navasota
+Lindale
+West Columbia
+Taylor
 DeSoto
-Mission
 Euless
+Aledo
+Duncanville
+Gonzales
+Murphy
+Westlake
+Goliad
+San Benito
 Plainview
+Gainesville
+Beeville
+New Boston
+Glen Rose
+Colleyville
+Montgomery
+Fort Davis
 Buda
+Mount Pleasant
 Keller
-Shiner
-Cedar Hill
+Decatur
+Atlanta
+Borger
+Linden
+Bay City
+Alvin
+Snyder
 Addison
+Bellaire
+Cedar Hill
+Mission
+Copperas Cove
+Ennis
+Pearsall
+Magnolia
 Bedford
+Rosenberg
+Presidio
 The Colony
-Orange
-Van Horn
-Little Elm
+Carthage
+Spicewood
+Archer City
+Pittsburg
+Princeton
+Salado
+Hutto
+Bee Cave
+Seminole
+Marble Falls
+Argyle
+Livingston
+Marlin
+Lancaster
 Rowlett
+Hillsboro
+Childress
+Bonham
+Weslaco
+Cotulla
+Little Elm
+Deer Park
+Alice
+Quanah
+Horseshoe Bay
+Willis
 Cleburne
+Shiner
+Alamo
+Hereford
+Freeport
+Gatesville
+Cisco
+Prairie View
+Muleshoe
+Crockett
+Orange
+Post
 Rockport
+Van Horn
+Farmers Branch
+Monahans
+Clifton
+Liberty Hill
+Castroville
+Melissa
+Rio Grande City
+Waller
+Canyon Lake
+Blanco
+Dumas
+Helotes
+Graham
+Langtry
+Cut and Shoot
+Llano
+Smithville
+Van Alstyne
+Elgin
+Manor
+Anna
+Lorena
+Whitehouse
+Sierra Blanca
+Angleton
+Brady
+La Porte
+Coleman
+Cuero
 Dalhart
+Port Lavaca
 North Richland Hills
+Ding Dong
+Canton
+Lamesa
+West University Place
+Sarita
+Henderson
+Atascocita
+Silsbee
+Anahuac
+West Lake Hills
+Port Isabel
 Athens
+Sanderson
+Gun Barrel City
+Aubrey
+Groesbeck
+Shamrock
+Lampasas
+Kaufman
+Floydada
+Stafford
+Comfort
+Haskell
+Cleveland
+Azle
+Ozona
+Channelview
+Rusk
+Red Oak
+Crystal City
+Portland
+Wink
+Burnet
+Junction
+Big Lake
+Clute
 Schertz
-Pharr
-Haltom City
+Alvarado
+Zapata
+Cibolo
+Andrews
 Nederland
+Schulenburg
+Hondo
+Gruene
+Levelland
+Kermit
+Dayton
+Mount Vernon
+Iraan
+Hidalgo
+Eastland
 Hico
+Colorado City
+Bowie
+Crowley
+Webster
+Santa Fe
+Falfurrias
+McGregor
+Seagoville
+Robstown
+Lucas
+Italy
+Hamilton
+Floresville
+Roanoke
+Kingsland
+Comanche
+New Caney
+Sachse
+Trophy Club
+Pharr
+Ranger
+Caldwell
+Converse
+Clarksville
+Pilot Point
+Palacios
+Brackettville
+Turkey
+Hurst
+Giddings
+Crosby
+La Marque
+Dickinson
+Uncertain
+Cameron
+Bulverde
+Saginaw
+Pleasanton
+Roma
+Mont Belvieu
+Perryton
+Port Neches
+Bridge City
+Hemphill
+Haltom City
+Farmersville
+Donna
+Marathon
+Anthony
+Sonora
+Centerville
+Brownfield
+La Feria
+Liberty
+Hempstead
+Menard
 Round Top
-Dublin
+San Augustine
+Los Fresnos
+Rocksprings
+Center
+Springtown
+Sanger
+Fairfield
+Nocona
+Hallettsville
+Kemah
+Jacksboro
+San Juan
+San Diego
+Porter
+Breckenridge
+Leakey
+Madisonville
+Lago Vista
+Gladewater
+Mason
+Yoakum
+Mabank
+Kenedy
+Lakeway
+Burkburnett
+Lumberton
+Anson
+Muenster
+De Leon
+Harker Heights
+Whitesboro
+Jersey Village
+Bullard
+Ballinger
+Meridian
+Seabrook
 Lajitas
+Mercedes
+Woodville
+Aransas Pass
+Dublin
+Rockdale
+Balmorhea
+Tulia
+Alamo Heights
+Freer
+Goldthwaite
+Earth
+Buffalo
+Robinson
+Happy
+Brazoria
+Three Rivers
+Fairview
+Valentine
+Slaton
+Universal City
+Tilden
+McCamey
+Horizon City
+Benbrook
+Carrizo Springs
+Lacy Lakeview
+Honey Grove
+Port O'Connor|port oconnor
+Balch Springs
+Hunt
+Venus
+Utopia
+Cross Plains
+Stamford
+Leon Valley
+London
+Hebbronville
+Socorro
+Kountze
+Raymondville
+Von Ormy
+Florence
+Albany
+Buffalo Gap
+Splendora
+Winnie
+China
+Dime Box
+Watauga
+Tuscola
+Electra
+Driftwood
+Winters
+Daingerfield
+Toyah
+Orla
+South Houston
+Iowa Park
+Camp Wood
+Denver City
+Sinton
+Robert Lee
+Bridgeport
+George West
+Sour Lake
+Devine
+Joshua
+Galena Park
+Ingleside
+Bertram
+Jourdanton
+Notrees
+Dimmitt
+Hallsville
+Stanton
+Hewitt
+Selma
+Eden
+Fabens
+Hooks
+Newton
+Center Point
+Lake Worth
+Northlake
+Live Oak
+Karnes City
+Concan
+Crane
+Kennedale
+Clyde
+Ingram
+Bronte
+Bartlett
+Harper
+Nassau Bay
+Granger
+Groves
+La Joya
+Rising Star
+Hughes Springs
+Woodway
+Rogers
+Jacinto City
+Friona
+Lakehills
+Port Mansfield
+Benavides
+Lytle
+Tahoka
+Howe
+Rio Hondo
+Castle Hills
+Garden City
+Riviera
+Canutillo
+Sterling City
+Natalia
+Baird
+Holland
+Bellmead
+Moscow
+Valley Mills
+Progreso
+Mountain Home
+Forest Hill
+Moody
+Richland Hills
+Sisterdale
+Edcouch
+Telephone
+Crosbyton
+Kirby
+White Oak
+Pipe Creek
+Kingwood
+Bug Tussle
+Troy
+Alton
+Somerset
+Elsa
+Santa Rosa
+Cherokee
+Rollingwood
+Charlotte
+El Lago
+Nazareth
+Study Butte
+Penitas
+Hye
+Pontotoc
+La Coste|lacoste
+Premont
+Palmview
+Gardendale
+Tool
+Vanderpool
+Castell
+Oatmeal
+Buchanan Dam
+Sullivan City
+La Villa
+Mico
+Goldsmith
+Lyford
+Nome
+Bergheim
+Tarpley
+Tow
+Bend
+Encino
+Combes
+Clear Lake
+Art
+Sebastian
+Noodle
+Welfare
+Waring
+Rio Medina
+Doss
+Egypt
+Medina
 """, ['Name a city or town in Texas'], GEO)
 simple('soccer', """
 Cristiano Ronaldo|ronaldo|cr7|christiano ronaldo
