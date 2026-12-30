@@ -3774,286 +3774,535 @@ Brian Binnie|binnie
 """, ['Name a famous real-life explorer or astronaut'], MIX)
 simple('golfer', """
 Tiger Woods|tiger
-Scottie Scheffler|scheffler
 Rory McIlroy|rory|mcilroy
+Scottie Scheffler|scheffler
 Jack Nicklaus|nicklaus|golden bear
-Bryson DeChambeau|dechambeau|bryson
-John Daly|daly
-Jordan Spieth|spieth
 Phil Mickelson|mickelson|lefty
+Bryson DeChambeau|dechambeau|bryson
+Jordan Spieth|spieth
+John Daly|daly
 Arnold Palmer|palmer|arnie
 Rickie Fowler|fowler
-Gary Player
 Brooks Koepka|koepka
-Adam Scott
+Gary Player
 Jon Rahm|rahm
-Payne Stewart
-Nelly Korda|korda
-Greg Norman|norman|the shark
 Dustin Johnson
-Lee Trevino|trevino
-Justin Thomas
+Greg Norman|norman|the shark
+Payne Stewart
+Adam Scott
 Bubba Watson|bubba
+Nelly Korda|korda
+Justin Thomas
+Lee Trevino|trevino
 Ben Hogan|hogan
-Tommy Fleetwood|fleetwood
-Collin Morikawa|morikawa
-Justin Rose
-Wyndham Clark
-Bobby Jones
-Xander Schauffele|schauffele|xander
-Michelle Wie|wie|michelle wie west
-Vijay Singh|vijay
 Sam Snead|snead
-Paige Spiranac|spiranac
+Collin Morikawa|morikawa
+Vijay Singh|vijay
+Michelle Wie|wie|michelle wie west
+Xander Schauffele|schauffele|xander
+Justin Rose
+Tommy Fleetwood|fleetwood
 Tom Watson
+Bobby Jones
 Ernie Els|els
 Annika Sörenstam|annika sorenstam|annika
-Nick Faldo|faldo
-Seve Ballesteros|seve|ballesteros
-Fred Couples|couples
 Sergio Garcia|sergio
+Fred Couples|couples
+Wyndham Clark
+Seve Ballesteros|seve|ballesteros
+Nick Faldo|faldo
+Paige Spiranac|spiranac
 Viktor Hovland|hovland
-Ludvig Åberg|aberg|ludvig aberg
-Patrick Cantlay|cantlay
 Patrick Reed
-Will Zalatoris|zalatoris
-Hideki Matsuyama|matsuyama|hideki
+Ludvig Åberg|aberg|ludvig aberg
 Jason Day
-Cameron Young
+Hideki Matsuyama|matsuyama|hideki
+Patrick Cantlay|cantlay
 Tony Finau|finau
-Colin Montgomerie|monty|montgomerie
-Zach Johnson
-Ian Poulter|poulter
 Cameron Smith|cam smith
-Lee Westwood|westwood
+Zach Johnson
+Will Zalatoris|zalatoris
 Jim Furyk|furyk
-Charley Hull
-Min Woo Lee
-Padraig Harrington|harrington
-Lydia Ko
-Nancy Lopez
+Colin Montgomerie|monty|montgomerie
+Ian Poulter|poulter
+Lee Westwood|westwood
 Shane Lowry|lowry
-Babe Didrikson Zaharias|babe zaharias|babe didrikson
-Stewart Cink|cink
-Brian Harman
 Matt Kuchar|kuchar
-Francis Ouimet|ouimet
-Keegan Bradley
-Raymond Floyd|ray floyd
-Bernhard Langer|langer
+Nancy Lopez
+Padraig Harrington|harrington
+Brian Harman
 Lexi Thompson
+Keegan Bradley
+Stewart Cink|cink
+Cameron Young
 David Duval|duval
-Walter Hagen|hagen
-Tom Kim
+Charley Hull
+Bernhard Langer|langer
+Lydia Ko
+Raymond Floyd|ray floyd
+Babe Didrikson Zaharias|babe zaharias|babe didrikson
+Min Woo Lee
 Davis Love III|davis love
+Max Homa|homa
+Walter Hagen|hagen
+Francis Ouimet|ouimet
+Webb Simpson
+Henrik Stenson|stenson
 Johnny Miller
 Chi Chi Rodriguez|chi chi
-Henrik Stenson|stenson
-Webb Simpson
-Max Homa|homa
+Tom Kim
 Fuzzy Zoeller|fuzzy
-Byron Nelson
-Brooke Henderson
+Louis Oosthuizen|oosthuizen
 Ben Crenshaw|crenshaw
 Mike Weir|weir
-Louis Oosthuizen|oosthuizen
-Tom Kite|kite
+Byron Nelson
 Darren Clarke
 Angel Cabrera|cabrera
-Harry Vardon|vardon
-Gene Sarazen|sarazen
-Matt Fitzpatrick|fitzpatrick
-Kevin Kisner|kisner
+Tom Kite|kite
 Lucas Glover
-Old Tom Morris|tom morris
+Brooke Henderson
+Gene Sarazen|sarazen
 Hale Irwin
-Trevor Immelman|immelman
+Harry Vardon|vardon
+Old Tom Morris|tom morris
 Craig Stadler|the walrus|stadler
-Tyrrell Hatton|hatton
-Young Tom Morris
-Paula Creamer
 Martin Kaymer|kaymer
-Si Woo Kim
 Curtis Strange|strange
-Lorena Ochoa|ochoa
-Gary Woodland|woodland
+Young Tom Morris
 Retief Goosen|goosen
-Tom Lehman|lehman
+Paula Creamer
+Lorena Ochoa|ochoa
 Rose Zhang
-Sahith Theegala|theegala
-Charlie Woods
-Robert MacIntyre|macintyre|bob macintyre
+Matt Fitzpatrick|fitzpatrick
+Trevor Immelman|immelman
+Kevin Kisner|kisner
 John Daly Ii
-Sam Burns|burns
-Tony Jacklin|jacklin
-Anthony Kim
-J.J. Spaun|jj spaun|spaun
-Tom Weiskopf|weiskopf
-Luke Donald|donald
-Nick Price|price
-Joaquin Niemann|niemann
+Tyrrell Hatton|hatton
+Tom Lehman|lehman
 Lanny Wadkins|wadkins
-Akshay Bhatia|bhatia
 Inbee Park
-Ken Venturi|venturi
-Brandt Snedeker|snedeker
-José María Olazábal|olazabal|jose maria olazabal
+Tony Jacklin|jacklin
 Natalie Gulbis
-Ian Woosnam|woosnam|woosie
+Tom Weiskopf|weiskopf
+José María Olazábal|olazabal|jose maria olazabal
 Karrie Webb
-Aaron Rai|rai
+Robert MacIntyre|macintyre|bob macintyre
+Ken Venturi|venturi
+Gary Woodland|woodland
+Si Woo Kim
 Billy Casper|casper
-Miguel Angel Jimenez|jiménez|jimenez
+Nick Price|price
+Luke Donald|donald
+Sahith Theegala|theegala
 Se Ri Pak
-Nicolai Hojgaard|højgaard|hojgaard
 Calvin Peete|peete
-Atthaya Thitikul|jeeno thitikul|thitikul
+Ian Woosnam|woosnam|woosie
+Sam Burns|burns
+Brandt Snedeker|snedeker
+Miguel Angel Jimenez|jiménez|jimenez
 Mark O'Meara|mark omeara|o'meara
-Jimmy Walker
-Shooter McGavin|shooter
+Kai Trump
 Corey Pavin|pavin
+Sungjae Im|im
+Joaquin Niemann|niemann
+Nicolai Hojgaard|højgaard|hojgaard
+Charlie Woods
+Blades Brown
+J.J. Spaun|jj spaun|spaun
+David Frost
 Peter Thomson
-Alex Noren|noren
-Happy Gilmore
-Paul Casey|casey
-Jeev Milkha Singh
-Jason Dufner|dufner
-Henry Cotton
 Paul Azinger|azinger|zinger
-Dottie Pepper|pepper
-Moe Norman
-Michael Campbell
-Bagger Vance
+Rosie Jones
+Anthony Kim
+Akshay Bhatia|bhatia
 Tommy Armour|armour
+Alex Noren|noren
+Paul Casey|casey
+Jimmy Walker
+Michael Campbell
+Aaron Rai|rai
 Graeme McDowell|mcdowell|gmac
-Russell Henley|henley
-Steve Stricker|stricker
 Jimmy Demaret|demaret
 Sandy Lyle|lyle
-Danny Willett|willett
+Jason Dufner|dufner
+Michael Block
 Geoff Ogilvy|ogilvy
-Doug Sanders
+Danny Willett|willett
 Y.E. Yang|ye yang|yang
-Hunter Mahan|mahan
+Doug Sanders
+Jeev Milkha Singh
 Justin Leonard|leonard
-Billy Horschel|horschel
+Steve Stricker|stricker
 Rich Beem|beem
-Laura Davies|davies
+Lottie Woad
+Russell Henley|henley
+Hunter Mahan|mahan
 Larry Nelson
+Billy Horschel|horschel
+Henry Cotton
 Bob Charles
-Ben Griffin
+Moe Norman
 Paul McGinley|mcginley
-Ben Curtis
+Atthaya Thitikul|jeeno thitikul|thitikul
 Bobby Locke|locke
+Maverick McNealy
+Ben Curtis
+Dottie Pepper|pepper
 Tony Lema|lema
-Jessica Korda
 Stuart Appleby|appleby
 Julius Boros|boros
 Francesco Molinari|molinari
 Lee Janzen|janzen
-Hubert Green
-Cary Middlecoff|middlecoff
 Roberto De Vicenzo|de vicenzo
-Sungjae Im|im
-Minjee Lee
+Cary Middlecoff|middlecoff
+Hubert Green
+Ben Griffin
 Charlie Sifford|sifford
-Tin Cup|roy mcavoy
+Jesper Parnevik
+Laura Davies|davies
 David Toms|toms
+Miles Russell
+Happy Gilmore
+Gabriela Ruffels
+Shooter McGavin|shooter
+Grayson Murray
+Keith Mitchell
 Steve Elkington|elkington
-Pat Perez
-Nick Dunlap|dunlap
 Lee Elder|elder
+Bagger Vance
+David Feherty
 Charl Schwartzel|schwartzel
 Paul Lawrie|lawrie
-Harold Varner III|harold varner
+Rasmus Højgaard|rasmus hojgaard
+Ryan Fox
+Jessica Korda
+Nick Dunlap|dunlap
+Chris Kirk
 Camilo Villegas|villegas
+Matthew Wolff
+Pat Perez
+Cheyenne Woods
+Harold Varner III|harold varner
+Bernard Gallacher
+Minjee Lee
 Kevin Na|na
-Morgan Pressel|pressel
+Jake Knapp
 K.J. Choi|kj choi|choi
-Georgia Hall
-Lloyd Mangrum|mangrum
+Joel Dahmen
 Talor Gooch|gooch
-Gay Brewer
-Dave Stockton|stockton
 Todd Hamilton
+Neal Shipley
+Morgan Pressel|pressel
 Marc Leishman|leishman
+Gay Brewer
+Tin Cup|roy mcavoy
+Sam Torrance
 Boo Weekley|weekley
+Jordan Smith
 Sepp Straka|straka
+Dave Stockton|stockton
 Harris English
+J.B. Holmes|jb holmes
 Davis Riley
+Harry Hall
 Thomas Bjorn|bjørn|bjorn
-Jeff Sluman|sluman
+Lloyd Mangrum|mangrum
+Peter Alliss
+Jan Stephenson
+Georgia Hall
 Notah Begay III|notah begay|begay
-Ruoning Yin|yin
-Shaun Micheel|micheel
+Rocco Mediate
+J.T. Poston|jt poston
+Kenny Perry
+Jean van de Velde
+Linn Grant
+Ian Baker-Finch
+Alison Lee
+David Puig
+Haotong Li|li haotong
+Tom McKibbin
+Jeff Sluman|sluman
 Edoardo Molinari
+Kurt Kitayama
 Abraham Ancer|ancer
-Branden Grace|grace
-Denny McCarthy
+Rory Sabbatini
 Robert Allenby|allenby
+Denny McCarthy
+Aldrich Potgieter
 Corey Conners|conners
+Peter Uihlein
+Branden Grace|grace
+Brad Faxon
+Mito Pereira
+Ruoning Yin|yin
 Charles Howell III|charles howell
-Celine Boutier|boutier
+Eric Cole
+Matt Wallace
+Beau Hossler
+Peter Jacobsen
 Juli Inkster|inkster
+Mark Calcavecchia
+Ted Ray
+Eddie Pepperell
+Celine Boutier|boutier
+Lucas Herbert
+Chris DiMarco
 Nick Taylor
+Ryan Moore
+Cameron Champ
 Danielle Kang|kang
-Carlos Ortiz
+Shaun Micheel|micheel
 Casey Martin
-Anirban Lahiri|lahiri
-Kathy Whitworth|whitworth
-Emiliano Grillo|grillo
-Jumbo Ozaki|ozaki
-Ryo Ishikawa|ishikawa
-Matteo Manassero|manassero
-Isao Aoki|aoki
-Mickey Wright|wright
-Cristie Kerr|kerr
-Patty Berg|berg
-Jin Young Ko|ko jin-young
-Pat Bradley
-Adam Hadwin|hadwin
-Thongchai Jaidee|jaidee
-Andrea Lee
-Shigeki Maruyama|maruyama
-Lilia Vu|vu
-Mackenzie Hughes
-Jhonattan Vegas|vegas
-Taylor Pendrith|pendrith
-Megan Khang|khang
-Jennifer Kupcho|kupcho
-Hannah Green
-Stacy Lewis
-Amy Alcott|alcott
-Anna Nordqvist|nordqvist
-Leona Maguire|maguire
-Louise Suggs|suggs
-Yani Tseng|tseng
-Sei Young Kim
-Meg Mallon|mallon
-Beth Daniel
-Patty Sheehan|sheehan
-Betsy King
-Ariya Jutanugarn|jutanugarn
-JoAnne Carner|carner
-Suzann Pettersen|pettersen
-Brittany Lincicome|lincicome
-Angel Yin
-Yuka Saso|saso
-Ky Laffoon
-Carlota Ciganda|ciganda
-Jiyai Shin|shin
-So Yeon Ryu|ryu
-Allisen Corpuz|corpuz
-Na Yeon Choi
-Moriya Jutanugarn
-Ai Miyazato|miyazato
-Shanshan Feng|feng
-Ayaka Furue|furue
-Nasa Hataoka|hataoka
-Lauren Coughlin|coughlin
-Azahara Munoz
-Ally Ewing
 Ty Webb
 Carl Spackler
 Judge Smails
+Hal Sutton
+Jerry Pate
+Byeong Hun An
+Bill Haas
+Anirban Lahiri|lahiri
+Gary McCord
+Peter Malnati
+Emiliano Grillo|grillo
+Kathy Whitworth|whitworth
+Andy Sullivan
+Daniel Berger
+Stephen Ames
+Gordon Sargent
+James Braid
+Jay Haas
+Mickey Wright|wright
+Larry Mize
+Cristie Kerr|kerr
+Luke Clanton
+Jumbo Ozaki|ozaki
+Bruce Lietzke
+Andy North
+Gene Littler
+Ryo Ishikawa|ishikawa
+Maja Stark
+Danny Lee
+Erik van Rooyen
+Patty Berg|berg
+Isao Aoki|aoki
+Esther Henseleit
+Horton Smith
+Jin Young Ko|ko jin-young
+Hyo Joo Kim
+Patty Tavatanakit
+Pat Bradley
+Tommy Aaron
+John Cook
+Kevin Yu
+Loren Roberts
+Bernd Wiesberger
+Kiradech Aphibarnrat
+Jeff Maggert
+Adam Hadwin|hadwin
+Fred Funk
+Lilia Vu|vu
+Harry Higgs
+Matteo Manassero|manassero
+Al Geiberger
+Lou Graham
+C.T. Pan|ct pan
+Johnny McDermott
+Thorbjørn Olesen|thorbjorn olesen
+Laurie Canter
+Christina Kim
+Dave Marr
+Costantino Rocca
+Victor Perez
+Cameron Davis|cam davis
+Thomas Detry
+Charley Hoffman
+Scott Verplank
+Megan Khang|khang
+Seamus Power
+Adrian Meronk
+Peter Oosterhuis
+Davis Thompson
+David Graham
+Jennifer Kupcho|kupcho
+Stacy Lewis
+Billy Mayfair
+Thongchai Jaidee|jaidee
+Roger Maltbie
+Hannah Green
+Bob Tway
+Judy Rankin
+Chick Evans
+Anna Nordqvist|nordqvist
+Tim Clark
+Mackenzie Hughes
+Sean O'Hair|sean ohair
+Leona Maguire|maguire
+Gil Morgan
+Amy Alcott|alcott
+Jim Thorpe
+Carlos Ortiz
+Thomas Pieters
+Yani Tseng|tseng
+Billy Andrade
+Doug Ford
+Jason Kokrak
+Taylor Pendrith|pendrith
+Tommy Armour III
+Charles Coody
+Walter Travis
+Ryan Palmer
+Sei Young Kim
+Mark James
+George Knudson
+Nick Watney
+Jhonattan Vegas|vegas
+Chip Beck
+Graham DeLaet
+Craig Wood
+Scott Simpson
+Meg Mallon|mallon
+Christy O'Connor Jr.|christy oconnor jr
+J.H. Taylor|jh taylor
+J.C. Snead|jc snead
+Sophia Popov
+Orville Moody
+Suzann Pettersen|pettersen
+Christiaan Bezuidenhout
+Tommy Bolt
+Beth Daniel
+Andy Bean
+Angel Yin
+Garrick Higgo
+Bob Goalby
+Ariya Jutanugarn|jutanugarn
+Louise Suggs|suggs
+Tom Hoge
+Matthieu Pavon
+Kevin Streelman
+Bruce Crampton
+In Gee Chun
+George Archer
+Shigeki Maruyama|maruyama
+Patty Sheehan|sheehan
+Mark McNulty
+Yuka Saso|saso
+Jim Barnes
+Chris Wood
+Don January
+Luke List
+Mark Brooks
+Betsy King
+Steve Jones
+Chez Reavie
+JoAnne Carner|carner
+Art Wall Jr.|art wall
+Brittany Lincicome|lincicome
+Joey Sindelar
+Gerina Piller
+Carlota Ciganda|ciganda
+Bill Rogers
+Bobby Nichols
+Jim Gallagher Jr.|jim gallagher jr
+Willie Park Sr.|willie park
+Andrea Lee
+Dow Finsterwald
+Dean Burmester
+Christy O'Connor Sr.|christy oconnor
+Woody Austin
+Wayne Grady
+Allisen Corpuz|corpuz
+Sam Horsfield
+Andrés Romero|andres romero
+Dan Pohl
+Adam Schenk
+Angela Stanford
+Miller Barber
+Catriona Matthew
+Victor Dubuisson
+Matt Jones
+Mark McCumber
+Brendon Todd
+Kel Nagle
+Amy Yang
+Bob Estes
+Robert Karlsson
+Dai Rees
+Jim Dent
+Gary Koch
+Mike Reid
+Willie Anderson
+Sandra Gal
+Danny Noonan
+Jiyai Shin|shin
+Dave Hill
+Sung Hyun Park
+Lauren Coughlin|coughlin
+Paul Runyan
+Duffy Waldorf
+Eamonn Darcy
+Brittany Lang
+Hollis Stacy
+Bob Rosburg
+Grace Park
+Leo Diegel
+Dave Barr
+Ky Laffoon
+Austin Eckroat
+So Yeon Ryu|ryu
+Shanshan Feng|feng
+Max Faulkner
+Liselotte Neumann
+Ralph Guldahl
+Hinako Shibuno
+Robert Gamez
+Ai Miyazato|miyazato
+Betsy Rawls
+Howard Clark
+Azahara Munoz
+Mark Hubbard
+Sandra Haynie
+Johnny Farrell
+Na Yeon Choi
+Nasa Hataoka|hataoka
+Shubhankar Sharma
+Ayaka Furue|furue
+Helen Alfredsson
+Wayne Levi
+Andrew Putnam
+Moriya Jutanugarn
+Jack Fleck
+Fred Daly
+Jerome Travers
+Jock Hutchison
+Steve Pate
+John Huston
+Madelene Sagström|madelene sagstrom
+Harry Bradshaw
+Lorie Kane
+Carol Mann
+Lee Hodges
+Peter Hanson
+Joyce Wethered
+Carlos Franco
+David Hearn
+Taylor Moore
+Rafa Cabrera-Bello|rafa cabrera bello
+Philip Walton
+Ted Rhodes
+Lawson Little
+Ally Ewing
+Sebastián Muñoz|sebastian munoz
+Sandra Post
+Denny Shute
+Glenna Collett-Vare|glenna collett vare
+Marina Alex
+Esteban Toledo
+Al Balding
+Stan Leonard
+Bill Spiller
+Eduardo Romero
+José Cóceres|jose coceres
+Al Czervik
+Marlene Stewart Streit
+Chubbs Peterson
 """, ['Name a famous golfer (men or women, any era)'], SP)
