@@ -2555,104 +2555,392 @@ Dirty soda|dirty dr pepper
 simple('vacity', """
 Richmond
 Virginia Beach
-Arlington
 Norfolk
-Charlottesville
+Arlington
 Alexandria
+Charlottesville
 Roanoke
 Williamsburg
 Newport News
+Chesapeake
 Lynchburg
 Fredericksburg
-Chesapeake
 Hampton
-Fairfax
-Blacksburg
 Petersburg
-Winchester
+Blacksburg
+Fairfax
 Harrisonburg
-Danville
-Jamestown
-Manassas
 Portsmouth
-Staunton
+Manassas
+Winchester
+Danville
 Leesburg
-Reston
+Staunton
 Suffolk
-McLean
-Falls Church
+Reston
+Jamestown
+Midlothian
 Yorktown
+Mechanicsville
 Lexington
 Bristol
-Culpeper
-Ashburn
-Tysons|tysons corner
-Mechanicsville
-Midlothian
-Woodbridge
-Vienna
+Hopewell
+Falls Church
 Salem
+McLean
+Glen Allen
+Culpeper
+Colonial Heights
+Ashland
+Waynesboro
+Vienna
 Herndon
 Front Royal
-Hopewell
-Waynesboro
-Chantilly
-Springfield
+Tysons|tysons corner
 Radford
-Ashland
-Colonial Heights
-Glen Allen
-Abingdon
-Middleburg
-Centreville
-Wytheville
+Woodbridge
+Ashburn
 Christiansburg
-Farmville
-Chincoteague
-Martinsville
-Sterling
-Tappahannock
-Warrenton
-Quantico
-Annandale
+Chantilly
 Chester
-Galax
-Cape Charles
+Centreville
+Springfield
+Sterling
+Abingdon
+Annandale
+Wytheville
+Warrenton
+Martinsville
+Farmville
 Stafford
+Middleburg
 Emporia
-Bedford
-Poquoson
+Montpelier
+Tappahannock
+Chincoteague
+Galax
 Short Pump
+Poquoson
+Bedford
+Fort Gregg-Adams|fort lee
+Cape Charles
+Fort Belvoir
+Tangier
+Fort Monroe
 Luray
-Covington
 Smithfield
-Colonial Beach
-Purcellville
-Goochland
+Crystal City
+Bluefield
+Covington
+Appomattox
+Big Stone Gap
+Rosslyn
 South Hill
-Marion
-Lorton
-Doswell
+Quantico
+Great Falls
+South Boston
+Colonial Beach
+Grundy
+Buena Vista
+Burke
+Mount Vernon
+Hot Springs
+Dulles
+Goochland
+Manakin-Sabot|manakin sabot
+Franklin
+Washington
+Wise
+Bristow
+Tazewell
+Floyd
 West Point
-Pulaski
+Port Royal
+Norton
+Clifton Forge
+Ballston
+Lorton
+Ruckersville
+Doswell
+Crozet
+Marion
+Spotsylvania
+Pentagon City
+Chatham
+Courtland
 Kilmarnock
+Clifton
+Rocky Mount
+Manassas Park
+Purcellville
+Onancock
+Aldie
+King George
+Gwynn's Island|gwynns island
+Pulaski
+Dale City
+Gate City
+Saltville
+Appalachia
+Massanutten
+Barboursville
+Fancy Gap
+Scottsville
+Oakton
+Stuarts Draft
+Montross
 Woodstock
-Dumfries
-Powhatan
-Gloucester
-Orange
-Gainesville
+Bailey's Crossroads|baileys crossroads
+Monterey
+Damascus
+Gordonsville
+Stephens City
+Jonesville
+Pearisburg
+Varina
 Strasburg
-Berryville
-Sandston
+Hillsville
+Clarksville
+Forest
+Gainesville
+Dumfries
+Richlands
+Pennington Gap
+Dahlgren
+Triangle
+Dillwyn
+Dublin
 Haymarket
+Elkton
+Meadows of Dan
+Waverly
+Powhatan
+Sandbridge
+Marshall
+Lake of the Woods
+Lovettsville
+The Plains
+Stuart
+Halifax
+Berryville
 Vinton
-Highland Springs
-New Market
-Blackstone
+Ettrick
+Lebanon
+Orange
+Shenandoah
+Upperville
+Buchanan
+Amherst
+Palmyra
+Amelia Court House|amelia
+Bridgewater
+Moneta
+Boydton
+Charles City
+Brambleton
+Natural Bridge
+Warm Springs
+Altavista
+Mount Jackson
 Occoquan
+Blackstone
+Heathsville
+Warsaw
+Accomac
+Fincastle
+Exmore
+Lovingston
+Nokesville
+Gloucester Point
+Bluemont
+Bon Air
+Crewe
+Tuckahoe
+Sperryville
+Madison
+Dinwiddie
+Fishersville
+Chilhowie
+Pocahontas
+New Market
+Stanardsville
+South Riding
 Bowling Green
+Reedville
+Waterford
+Independence
+Rural Retreat
+Ladysmith
 Louisa
+Merrifield
+Bealeton
+Clarendon
+Gretna
+Brookneal
+Clintwood
+Sandston
+Prince George
+Urbanna
+Middletown
+Ruther Glen
+Buckroe Beach
+Toano
+Deltaville
+Henrico
+Chase City
+Ferrum
+Hanover
+Ivy
+Dayton
+St. Paul
+Oceana
+Coeburn
+Surry
+Mathews
+Boyce
+Round Hill
+Fries
+Fairfax Station
+Ghent
+Seven Corners
+Saluda
+New Kent
+Phoebus
+Keswick
+Bland
+Troutville
+Duffield
+Narrows
+Pungo
+Eastville
+Afton
+Brandy Station
+Chesterfield
+Boones Mill
+Daleville
+Nassawadox
+Moseley
+Nellysford
+Madison Heights
+Pembroke
+Highland Springs
+Falmouth
+Cave Spring
+Basye
+Rustburg
+Verona
+New Castle
+Keysville
+Beaverdam
+Cumberland
+Victoria
+Glade Spring
+Hamilton
+Carrollton
+Ewing
+Catlett
+Fork Union
+Stanley
+Edinburg
+Weyers Cave
+King William
+Honaker
+Haysi
+Windsor
+Lake Ridge
+King and Queen Court House
+Charlotte Court House
+Wakefield
+Gloucester
+Kingstowne
+Max Meadows
+Laurel
+Lansdowne
+Brandermill
+Franconia
+White Stone
+Remington
+Dunn Loring
+Aylett
+Hilton Village
+Glasgow
+Amissville
+Aquia Harbour
+Ocean View
+Isle of Wight
+Irvington
+Columbia
+Broadway
+Buckingham
+Pamplin
+Montclair
+White Post
+Wachapreague
+Paris
+Shirlington
+Burkeville
+Parksley
+Hurt
+Shawsville
+Rockville
+Quinton
+Iron Gate
+Providence Forge
+Hollins
+Hayes
+Newington
+Norge
+Millwood
+Thornburg
+Jetersville
+Matoaca
+Lakeside
+Elliston
+Kinsale
+Austinville
+Claremont
+Milford
+Timberville
+Lucketts
+Great Bridge
+Kenbridge
+Huddleston
+Innsbrook
+Lanexa
+Tabb
+Weber City
+Machipongo
+Vansant
+Toms Brook
+Grafton
+Seaford
+Lee Hall
+Chuckatuck
+Oyster
+Midland
+Lightfoot
+Cloverdale
+Flint Hill
+Deep Creek
+Wintergreen
+Bensley
+Catharpin
+Woodlake
+Oilville
+Cheriton
+Sussex
+Massaponax
+Crozier
+Garrisonville
+Maidens
+Denbigh
+Bellwood
+Hickory
+Del Ray
+Kiptopeke
+Newport
+Locust Grove
+Driver
 """, ['Name a city or town in Virginia'], MIX)
 simple('olysport', """
 Swimming
