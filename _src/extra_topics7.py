@@ -1783,163 +1783,360 @@ Xcaret
 simple('talkhost', """
 Ellen DeGeneres|ellen
 Oprah Winfrey|oprah
-Jon Stewart|stewart
 Conan O'Brien|conan
-Drew Barrymore|drew
-Johnny Carson|carson
+Jon Stewart|stewart
 Jimmy Kimmel|kimmel
-Steve Harvey
+Johnny Carson|carson
 Jimmy Fallon|fallon
+Steve Harvey
+Drew Barrymore|drew
 Kelly Clarkson
 David Letterman|letterman
 Jay Leno|leno
-Whoopi Goldberg|whoopi
-Bill Maher
 Stephen Colbert|colbert
+Bill Maher
 Trevor Noah
+Whoopi Goldberg|whoopi
 Seth Meyers
-Dr. Oz|dr oz
-Ryan Seacrest
-Rosie O'Donnell|rosie
-James Corden|corden
-Martha Stewart
 Dr. Phil|dr phil|phil mcgraw
-Anderson Cooper
-Savannah Guthrie
-John Oliver
+James Corden|corden
+Dr. Oz|dr oz
+Rosie O'Donnell|rosie
+Ryan Seacrest
 Jerry Springer|springer
+John Oliver
 Regis Philbin|regis
 Craig Ferguson
-Queen Latifah
-Howard Stern
-Nick Cannon|cannon
-Joan Rivers
+Savannah Guthrie
+Anderson Cooper
+Martha Stewart
 Kelly Ripa
+Howard Stern
 Maury Povich|maury
+Joan Rivers
+Nick Cannon|cannon
 Larry King|king
+Queen Latifah
 Barbara Walters
-Jenny McCarthy
-Jennifer Hudson
-Michael Strahan|michael
 Tyra Banks|tyra
-George Lopez
+Michael Strahan|michael
 Wendy Williams
-Sara Gilbert|gilbert
-Sharon Osbourne
-Busy Philipps
+George Lopez
 Ricki Lake
-Kathie Lee Gifford|kathie lee
-Chelsea Handler
+Jennifer Hudson
+Sharon Osbourne
+Jenny McCarthy
 Al Roker
-Magic Johnson
-Andy Cohen
-Mark Consuelos
 Arsenio Hall|arsenio
-Chevy Chase
-Graham Norton|norton
+Kathie Lee Gifford|kathie lee
+Mark Consuelos
+Chelsea Handler
 Matt Lauer
-Aisha Tyler
-Dr. Drew|dr drew|drew pinsky
-Greg Kinnear
+Sara Gilbert|gilbert
+Andy Cohen
+Graham Norton|norton
 Joy Behar
-Kris Jenner
+Busy Philipps
+Dr. Drew|dr drew|drew pinsky
 Hoda Kotb|hoda
-Harry Connick Jr.|harry connick
-Megan Mullally
-Dick Cavett
+Magic Johnson
+Aisha Tyler
+Chevy Chase
 Meghan McCain
-Keenen Ivory Wayans
 Gayle King
-Dinah Shore
-Greg Gutfeld|gutfeld
-Geraldo Rivera|geraldo
-Phil Donahue|donahue
+Dick Cavett
+Harry Connick Jr.|harry connick
+Greg Kinnear
 Charlie Rose|rose
+Greg Gutfeld|gutfeld
+Martin Short
+Phil Donahue|donahue
+Geraldo Rivera|geraldo
+Norm Macdonald
+Dinah Shore
+Russell Brand
+Jerry O'Connell|jerry oconnell
 Sherri Shepherd|sherri
-Montel Williams|montel
+Candace Cameron Bure
+Kris Jenner
 Merv Griffin|griffin
+Fran Drescher
 Rachael Ray|rachael|rachel
-Bonnie Hunt
-Tony Danza
-Alan Thicke|alan
+Chris Rock
+Montel Williams|montel
+Tucker Carlson
+Keenen Ivory Wayans
+Megan Mullally
+Khloé Kardashian|khloe kardashian
 Sunny Hostin
-Wayne Brady
-Pat Sajak
+Zach Galifianakis
+Sarah Silverman
+Megyn Kelly
+David Spade
+Leah Remini
+Desi Lydic
+RuPaul
 Robin Roberts
-Tamera Mowry
+Josh Johnson
+Jenna Bush Hager
 Katie Couric
-Roseanne Barr|roseanne
+Tamera Mowry
 Elisabeth Hasselbeck
-Sinbad
-Jenny Jones
+Raven-Symoné|raven symone|raven
+Jesse Watters
+Alan Thicke|alan
+Mario Lopez
 Julie Chen
+Romesh Ranganathan
 Carson Daly
+Pat Sajak
 Craig Kilborn
 Taylor Tomlinson
-Piers Morgan|morgan
-Wanda Sykes
-Sally Jessy Raphael|sally jessy|raphael
-Tom Green
+Jenny Jones
 Lilly Singh
 George Stephanopoulos
-Steve Wilkos
-Adam Carolla
+Sinbad
+Bonnie Hunt
+Tony Danza
+Sally Jessy Raphael|sally jessy|raphael
 Sara Haines
+Wayne Brady
+Eric Andre
+Marilu Henner
 Sheryl Underwood
-Howie Mandel|mandel
-Star Jones
-Adrienne Bailon|bailon
+Ronny Chieng
+Wanda Sykes
+Davina McCall
+Adam Carolla
+Diane Sawyer
+Piers Morgan|morgan
 Alyssa Farah Griffin
-Mel Robbins
+Karan Johar
+Steve Wilkos
+Sean Hannity
+Adrienne Bailon|bailon
+Tom Green
+Roseanne Barr|roseanne
 Chris Hardwick
-Alan Carr|carr
+Chris Evans
+Tyrus
+Holly Willoughby
+Tony Dokoupil
+Rosie Perez
+Star Jones
+Bill O'Reilly|bill oreilly
 Ana Navarro
-Bethenny Frankel
-Tamron Hall
-Jack Paar
+Mel Robbins
+Rob Brydon
+Dana Perino
+Laura Ingraham
+Alison Hammond
+Howie Mandel|mandel
+Kathy Griffin
 Hasan Minhaj
-Kellie Pickler
-Meredith Vieira
+Nicolle Wallace
+Bethenny Frankel
 Michelle Wolf|michelle
+Phillip Schofield
+Tamron Hall
 Dennis Miller
-Samantha Bee
+Meredith Vieira
+Jack Paar
+Kat Timpf
+Terry Wogan
+Kellie Pickler
+Billy Bush
+Holly Robinson Peete
+Rachel Maddow
+Alan Carr|carr
+Eve
 Bob Costas
-Vicki Lawrence
-Mike Douglas
+Emeril Lagasse
+Mario Batali
 Charlamagne tha God|charlamagne
+Dylan Dreyer
+Glenn Beck
+Kapil Sharma
 Jeff Probst
-Jeannie Mai
-Tamar Braxton
-Carrie Ann Inaba
+Christiane Amanpour
 Mo'Nique|monique
+Paula Deen
+Pete Holmes
+Vicki Lawrence
+Michael McIntyre
+Samantha Bee
+Jeannie Mai
+Don Lemon
 David Frost
-Caroline Rhea
-Carnie Wilson
+Tamar Braxton
+Amanda Kloots
+Richard Madeley
+Garcelle Beauvais
+Nancy Grace
+Carrie Ann Inaba
+Fareed Zakaria
+Lawrence O'Donnell|lawrence odonnell
+Giuliana Rancic
 Steve Allen|allen
-Loni Love
-Tom Snyder
-Amber Ruffin|ruffin
-W. Kamau Bell|kamau bell
+Jake Tapper
+Mike Douglas
+Carnie Wilson
+David Koch
+Vanessa Feltz
+Ginger Zee
+Dermot O'Leary|dermot oleary
+Joe Scarborough
+Caroline Rhea
+Rove McManus
+Maria Menounos
+Simi Garewal
+Chris Cuomo
+Chris Hayes
+John Tesh
+Susanna Reid
+Gabrielle Carteris
+Wolf Blitzer
+John Davidson
+Mika Brzezinski
+Erin Burnett
 Jane Pauley
-Jordan Klepper|klepper
+Greta Van Susteren
+Kate Garraway
+W. Kamau Bell|kamau bell
+Norah O'Donnell|norah odonnell
+Tom Snyder
+Ben Shephard
+Jane Whitney
 Jonathan Ross
-Desus and Mero|desus|mero
-Joey Bishop
+Paul O'Grady|paul ogrady
+Jordan Klepper|klepper
+Lorraine Kelly
+D.L. Hughley|dl hughley
+Sheinelle Jones
+Judy Finnigan
+Nate Burleson
+Ernie Kovacs
+Frank Skinner
+Amy Robach
+Don Francisco
 Danny Bonaduce
+Loni Love
+Amanda Seales
+Joey Bishop
+Russell Howard
+Craig Melvin
+Deborah Norville
+Amber Ruffin|ruffin
+Lara Spencer
+Tempestt Bledsoe
+Keith Olbermann
+Mary Hart
+Bryant Gumbel
+Des O'Connor|des oconnor
+Mark L. Walberg|mark walberg
 Morton Downey Jr.|morton downey jr
-Larry Wilmore
+Isaac Mizrahi
+Michael Kosta
+Dr. Ruth|ruth westheimer
+Willie Geist
+Lester Holt
+Deborah Roberts
+Akbar Gbajabiamila
+Eamonn Holmes
+Fern Britton
+Daphne Oz
+Karl Stefanovic
+Michelle Collins
 Joan Lunden
+Gary Collins
+T.J. Holmes|tj holmes
+Ann Abernathy
+Jeremy Kyle
+Natalie Morales
+Dr. Laura|laura schlessinger
 Nate Berkus
-Tavis Smiley
+Michael Symon
+Ann Curry
+Clive Anderson
 Michael Parkinson|parkinson
+Art Linkletter
+Larry Wilmore
+Claudia Jordan
+Ben Mulroney
+Roy Wood Jr.|roy wood jr
+Nischelle Turner
+Carla Hall
+Chris Matthews
+Dr. Joyce Brothers|joyce brothers
+Rick Dees
+Desus and Mero|desus|mero
+Andrew Denton
+Ruth Langsford
+Lisa Ling
+Marissa Jaret Winokur
+Arthur Godfrey
+Robin Thede
+Pat O'Brien|pat obrien
+David Hartman
+George Stroumboulopoulos|strombo
+Lili Estefan
+Tavis Smiley
+Robert Kilroy-Silk|kilroy
+Nancy O'Dell|nancy odell
 Suze Orman
+Adam Hills
+Russell Harty
 Iyanla Vanzant|iyanla
+Charles Gibson
+Jorge Ramos
+Gay Byrne
+Terrence J
+Dulcé Sloan|dulce sloan
+Adamari López|adamari lopez
+Jedediah Bila
+Garry Moore
 Leeza Gibbons|leeza
-Richard Bey
-Rolonda Watts|rolonda
-Gordon Elliott
+Rick Mercer
+Abby Huntsman
+Carrie Bickmore
+Ryan Tubridy
+Cristina Saralegui|cristina
+Stephanie Edwards
+Clinton Kelly
+Bert Newton
+Graham Kennedy
+Debbie Matenopoulos
+Waleed Aly
+Hugh Downs
+Cyndy Garvey
+Wyatt Cenac
 Trisha Goddard
+Rolonda Watts|rolonda
+Richard Bey
+Kevin Frazier
+Raúl De Molina|raul de molina|el gordo
+Sarah Purcell
+Desus Nice
+Don Lane
+The Kid Mero
+Ray Martin
 Donny & Marie Osmond|donny and marie|marie osmond|donny osmond
+Dr. Travis Stork|travis stork
+Gordon Elliott
+Dave Garroway
+Chris Spencer
+Pat Kenny
+María Celeste Arrarás|maria celeste arraras
+Mike Bullard
+Paula Faris
+Kerri-Anne Kennerley|kerri anne kennerley
+Virginia Graham
+Marilyn Denis
+Jane Velez-Mitchell
+Jerry Lester
+Bertice Berry
+Charles Perez
+Ziwe
 """, ['Name a TV talk show host (daytime or late night)'], TV_)
 simple('comedian', """
 Robin Williams
