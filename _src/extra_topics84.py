@@ -4,138 +4,505 @@
 
 _rare_turn('Name a famous funny woman (a stand-up, sketch comic or comedy actress)', POP, 'd_funnywomen', """
 Ellen DeGeneres|ellen|degeneres
-Betty White
 Amy Poehler|poehler
-Lucille Ball|lucy|lucille ball
-Whoopi Goldberg|whoopi
+Betty White
 Tina Fey|fey
+Lucille Ball|lucy|lucille ball
 Melissa McCarthy|mccarthy
 Kristen Wiig|wiig
+Whoopi Goldberg|whoopi
 Julia Louis-Dreyfus|julia louis dreyfus|louis-dreyfus|louis dreyfus
 Carol Burnett|burnett
 Maya Rudolph|rudolph
 Aubrey Plaza|plaza
-Awkwafina
-Catherine O'Hara|catherine ohara|ohara
 Mindy Kaling|kaling
 Sarah Silverman|silverman
-Kaley Cuoco|cuoco
 Ali Wong
-Sofia Vergara|vergara
-Lisa Kudrow|kudrow
-Rebel Wilson
+Catherine O'Hara|catherine ohara|ohara
 Joan Rivers|rivers
-Nikki Glaser|glaser
-Jennifer Coolidge|coolidge
-Rashida Jones
-Tiffany Haddish|haddish
-Roseanne Barr|roseanne
+Awkwafina
+Rebel Wilson
 Amy Schumer|schumer
+Kaley Cuoco|cuoco
+Tiffany Haddish|haddish
+Sofia Vergara|vergara
+Roseanne Barr|roseanne
 Kate McKinnon|mckinnon
+Nikki Glaser|glaser
+Lisa Kudrow|kudrow
 Rosie O'Donnell|rosie odonnell|rosie
-Bea Arthur|beatrice arthur
+Jennifer Coolidge|coolidge
 Lily Tomlin|tomlin
-Ellie Kemper|kemper
-Gilda Radner|radner
-Mary Tyler Moore
-Fran Drescher|drescher
-Leanne Morgan
+Rashida Jones
 Chelsea Handler|handler
-Megan Mullally|mullally
+Gilda Radner|radner
+Bea Arthur|beatrice arthur
+Mary Tyler Moore
+Ellie Kemper|kemper
 Wanda Sykes|sykes
+Leanne Morgan
+Fran Drescher|drescher
 Molly Shannon
-Tracey Ullman|ullman
-Sebastian's wife Lana is wrong
+Megan Mullally|mullally
 Quinta Brunson|brunson
-Sarah Sherman
+Sebastian's wife Lana is wrong
+Tracey Ullman|ullman
 Jane Lynch|lynch
 Margaret Cho|cho
+Sarah Sherman
 Kathy Griffin|griffin
-Fortune Feimster|feimster
-Rachel Dratch|dratch
 Ana Gasteyer|gasteyer
-Janeane Garofalo|garofalo
+Rachel Dratch|dratch
+Fortune Feimster|feimster
 Leslie Jones
-Amy Sedaris|sedaris
-Madeline Kahn|kahn
-Jane Curtin|curtin
 Cheri Oteri|oteri
-Chloe Fineman|fineman
-Mae Martin
+Janeane Garofalo|garofalo
 Taylor Tomlinson|tomlinson
+Jane Curtin|curtin
+Amy Sedaris|sedaris
+Chloe Fineman|fineman
 Heidi Gardner
+Madeline Kahn|kahn
 Issa Rae
-Chelsea Peretti|peretti
 Whitney Cummings|cummings
-Bowen Yang is wrong
 Cecily Strong
-Jenny Slate|slate
-Tig Notaro|notaro
 Iliza Shlesinger|iliza|shlesinger
-Laraine Newman|newman
-Jennifer Saunders|saunders
+Bowen Yang is wrong
+Mae Martin
+Tig Notaro|notaro
+Chelsea Peretti|peretti
+Jenny Slate|slate
+Hannah Waddingham
+Kate Hudson
+Cameron Diaz
+Diane Morgan
+Jennifer Aniston
+Hannah Einbinder
+Sandra Bullock
+Kristen Bell
+Goldie Hawn
+Reese Witherspoon
+Diane Keaton
+Rose Byrne
+Zooey Deschanel
+Kathryn Hahn
+Anna Faris
+Isla Fisher
+Drew Barrymore
+Elizabeth Banks
 Vanessa Bayer|bayer
-Kristen Schaal|schaal
-Ego Nwodim|nwodim
-Sandra Bernhard|bernhard
-Phyllis Diller|diller
-Sherri Shepherd|shepherd
-Aidy Bryant
-Ilana Glazer|glazer
-Jessica Williams
-Abbi Jacobson|jacobson
-Hannah Berner|berner
-Megan Stalter|stalter|megan
-Michelle Wolf
-Sheryl Underwood|underwood
-Miranda Hart
-Lauren Lapkus|lapkus
-Mo'Nique|monique
-Dawn French
-Maria Bamford|bamford
-Catherine Tate|tate
-Retta
-Paula Poundstone|poundstone
-Atsuko Okatsuka|atsuko
-Samantha Bee
-Natasha Leggero|leggero
-Sommore
-Luenell
-Sara Pascoe|pascoe
-Rita Rudner|rudner
-Anjelah Johnson
+Courteney Cox
+Téa Leoni|tea leoni
+Alison Brie
+Allison Janney
+Ashley Padilla
+Meg Ryan
+Joan Cusack
+Jean Smart
+Queen Latifah
+Christina Applegate
+Judy Greer
+Kaitlin Olson
+Mayim Bialik
 Jo Koy's opener is wrong
-Hannah Gadsby|gadsby
-Moms Mabley
-Kate Berlant|berlant
-Ali Wentworth|wentworth
-Jan Hooks|hooks
+Kirstie Alley
+Ego Nwodim|nwodim
+Anna Kendrick
+Busy Philipps
+Cobie Smulders
 Jackie Mason is wrong
-Loni Love
+Christine Taylor
+Annie Potts
+Lena Dunham
+Jennifer Saunders|saunders
+Leslie Mann
+Aidy Bryant
+Sandra Bernhard|bernhard
+Laraine Newman|newman
+Phyllis Diller|diller
+Kristen Schaal|schaal
+Malin Åkerman|malin akerman
+Natasha Lyonne
+Laurie Metcalf
+Regina Hall
+Patricia Heaton
+Sherri Shepherd|shepherd
+Jenna Fischer
+Sara Gilbert
+Phoebe Waller-Bridge
+Cheryl Hines
+Molly Gordon
+Ilana Glazer|glazer
+Katey Sagal
+Robby Hoffman
+Rhea Perlman
+Bette Midler
+Parker Posey
+Rue McClanahan
+Christine Baranski
+Jessica Williams
+Julie Bowen
+Jane Krakowski
+Abbi Jacobson|jacobson
+Andrea Martin
+Sarah Hyland
+Estelle Getty
+Penny Marshall
+Hannah Berner|berner
+Teri Garr
+Jane Wickline
+Beverly D'Angelo
+Candice Bergen
+Veronika Slowikowska
+Wendie Malick
+Alyson Hannigan
+Emily Hampshire
+Leah Remini
+Milana Vayntrub
+Gillian Jacobs
+Cybill Shepherd
+Riki Lindhome
+Maisie Adam
+Jenna Elfman
+Sheryl Underwood|underwood
+Cloris Leachman
+Portia de Rossi
+Michelle Wolf
+Ayo Edebiri
+Mo'Nique|monique
+Alia Shawkat
+Lisa Ann Walter
+Megan Stalter|stalter|megan
+Tracee Ellis Ross
+Bernadette Peters
+Joanna Lumley
+Lucy Beaumont
+Cassandra Peterson|elvira
+Maria Bamford|bamford
+Jane Kaczmarek
+Jameela Jamil
+Suzanne Somers
+Retta
+Wendi McLendon-Covey
+Debra Messing
+Carol Kane
+Loni Anderson
+Shelley Long
+Melissa Rauch
+Nancy Walls
+Bebe Neuwirth
+Julie Walters
+Jessica Walter
+Miranda Hart
+Paula Poundstone|poundstone
+Sheryl Lee Ralph
+Katherine Ryan
+Lauren Lapkus|lapkus
+Dawn French
+Atsuko Okatsuka|atsuko
+Cindy Williams
+Lake Bell
+Stephanie Beatriz
+Anna Chlumsky
+Anne Meara
+Jane Leeves
+Rachel Sennott
+Carole Lombard
+Annie Murphy
+Catherine Tate|tate
+Kerri Kenney-Silver|kerri kenney
+Kathy Najimy
+Niecy Nash
+June Diane Raphael
+Zosia Mamet
+Aisling Bea
+Markie Post
+Hannah Simone
+Doris Roberts
+Jenifer Lewis|jennifer lewis
+Christina Pazsitzky|christina p
+Janelle James
+Alex Borstein
+Sharon Horgan
+Kate Micucci
+Natasha Leggero|leggero
+Tichina Arnold
+Mel Giedroyc
+Sophie Willan
+Melissa Fumero
+Samantha Bee
+Nicole Sullivan
+Vicki Lawrence
+Peri Gilpin
+Sherry Cola
+Luenell
+Abby Elliott
+Roisin Conaty
+Mae West
+Sommore
+Sandi Toksvig
+Angela Kinsey
+D'Arcy Carden
+Rachel Bloom
+Yvette Nicole Brown
+Jan Hooks|hooks
+Ellie Taylor
+Erika Alexander
+Tisha Campbell
+Anjelah Johnson
+Delta Burke
+Sara Pascoe|pascoe
+Morgana Robinson
+Mary Lynn Rajskub
+Kate Berlant|berlant
+Patricia Routledge
+Ruth Jones
+Caroline Rhea
+Rita Rudner|rudner
+Julie Hagerty
+Rose Matafeo
+Mary Elizabeth Ellis
+Julie Kavner
+Hannah Gadsby|gadsby
+Ali Wentworth|wentworth
+Moms Mabley
+Debra Wilson
+Swoosie Kurtz
+Zarna Garg|zarna
 Minnie Pearl
 Michelle Buteau|buteau
-Zarna Garg|zarna
+Daisy May Cooper
 Nicole Byer|byer
+Lolly Adefope
+Loni Love
+Dixie Carter
 Sarah Millican|millican
-Heather McMahan|mcmahan
+Valerie Harper
+Stephanie Courtney
+Nia Vardalos
+Aya Cash
+Sue Perkins
+Jessica Hynes
+Tamsin Greig
+Kim Wayans
+Colleen Ballinger
+Kim Fields
+Nasim Pedrad
+Joy Behar
 Victoria Jackson
+Heather McMahan|mcmahan
+Andrea Savage
+Elaine May
+Jackée Harry|jackee
+Caroline Aherne
+Sasheer Zamata
 Julia Sweeney|sweeney
-Kathleen Madigan|madigan
+Vivian Vance
 Patti Harrison
+Eve Arden
+Penelope Keith
+Kathy Burke
+Marla Gibbs
+Laura Kightlinger
+Lilly Singh
+Kim Whitley|kym whitley
+Jenna Marbles
+Julia Davis
+Carol Channing
+Natasha Rothwell
+Kathleen Madigan|madigan
+Julia Duffy
+Liza Koshy
+Siobhan Fallon Hogan
 Nora Dunn
-Lisa Lampanelli|lampanelli
+Paula Pell
+Pamela Stephenson
+Casey Wilson
+Rosie Jones
+Nell Carter
+Gracie Allen
+Erinn Hayes
+Urzila Carlson
+Kate Flannery
+Edie McClurg
 Victoria Wood
+Esther Rolle
+Judy Carne
+Kerry Godliman
+Phyllis Smith
+Lisa Lampanelli|lampanelli
+Pat Carroll
+Brittany Broski
+Judi Love
+Anna Akana
+Sindhu Vee
+Mary Beth Barone
 Elayne Boosler|boosler
-Phoebe Robinson
+Melissa Villaseñor|melissa villasenor
+Charlotte Rae
+Lynne Marie Stewart
+Vicki Lewis
+Bridget Christie
+Susie Essman
+Kitty Flanagan
+Jo Brand
+Michaela Watkins
+Magda Szubanski
+Chloe Troast
+Isabel Sanford
+Alice Ghostley
+Ruth Buzzi
+Amanda Seales
+Fern Brady
+Rosebud Baker
+Bridget Everett
+Nancy Walker
+Joanne Worley|jo anne worley
 Mary Gross
-Wendy Liebman|liebman
+Gabrielle Dennis
+Susan Calman
+Ms. Pat|ms pat
+Janet Varney
+Brett Butler
+Phoebe Robinson
+Fanny Brice
+Mo Collins
+Esther Povitsky
+Geri Jewell
+Kathy Kinney
+Melanie Bracewell
+Imogene Coca
+Gina Yashere
 Jessica Kirson|kirson
+LaWanda Page
+Julie Brown
+Thelma Todd
+Judy Holliday
+Marsha Warfield
+X Mayo
+Cameron Esposito
+Chaunté Wayans|chaunte wayans
+Martha Raye
+Aparna Nancherla
+Elyse Myers
+Arden Myrin
+Yvonne Orji
+Jane Turner
+Artemis Pebdani
+Selma Diamond
+Heather McDonald
+Tacarra Williams
+Julie White
+Molly Kearney
+Punkie Johnson
+Robin Duke
+Mabel Normand
+ZaSu Pitts
+Jessica St. Clair
+Robin Thede
+Noël Wells|noel wells
+Gina Riley
+Carol Leifer
+Cristela Alonzo
 Bonnie McFarlane
+Stephnie Weir
+Amber Ruffin
+Kim Coles
 Judy Gold
-Adele Givens|givens
+Shirley Hemphill
+Katy Brand
+Nicole Parker
 Judy Tenuta|tenuta
-Florence Foresti|foresti
+Sophie Tucker
+Shappi Khorsandi
+Josie Long
+Desiree Burch
+Wendy Liebman|liebman
+Adele Givens|givens
+Kaye Ballard
+Grace Helbig
+Marie Dressler
+T'Keyah Crystal Keymáh|t'keyah crystal keymah
+Totie Fields
+Dulcé Sloan|dulce sloan
+Zoe Lyons
+Ziwe
+Kelly Coffield Park
+Lennon Parham
+Mitra Jouhari
+Annie Lederman
+Ellen Cleghorne
+Hannah Hart
+Jeanne Robertson
+Sam Jay
+Mary Walsh
+Karen Kilgariff
+Jena Friedman
+Angela Barnes
 Rachel Feinstein|feinstein
+Crista Flanagan
+Catherine Cohen
+Chonda Pierce
+Thea Vidale
+Jen Kirkman
+Lauren Holt
+Denny Dillon
+Ashley Nicole Black
+Danitra Vance
+Florence Foresti|foresti
+Beth Stelling
+Jayde Adams
+Jo Firestone
+Negin Farsad
+Celeste Barber
+Molly Picon
+Emily Heller
+Mamrie Hart
+Georgia Hardstark
+Helen Hong
+Joan Davis
+Julie Klausner
+Jessi Klein
+Gail Matthius
+Beatrice Lillie
+Naomi Ekperigin
+Judith Lucy
+Maeve Higgins
+Gina Brillon
+Gertrude Berg
+Melanie Hutsell
+Liza Treyger
+Ana Fabrega
+London Hughes
+Marcella Arguello
+Sarah Colonna
+Etta May
+Cathy Jones
+Pam Stone
+Aida Rodriguez
+Jackie Kashian
+Emma Willmann
+Margaret Smith
+Debra DiGiovanni
+Sofía Niño de Rivera|sofia nino de rivera
+Maysoon Zayid
+Yvonne Hudson
+Ann Risley
+Jenny Yang
+Laurie Kilmartin
+Rusty Warren
+Megan Gailey
+Jessimae Peluso
+Ophira Eisenberg
+Sara Schaefer
+Irene Tu
+Cathy Ladman
+Jean Carroll
+Carmen Lynch
+Belle Barth
+Vicki Barbolak
+Pearl Williams
+Anita Renfroe
 """.replace("Sebastian's wife Lana is wrong\n", '').replace('Bowen Yang is wrong\n', '').replace("Jo Koy's opener is wrong\n", '').replace('Jackie Mason is wrong\n', ''), """
 Kevin Hart
 Dave Chappelle|chappelle
