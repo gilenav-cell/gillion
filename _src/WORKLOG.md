@@ -1609,3 +1609,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - progress page version 1798623408-2fe8 (build 326)
 - Build 327: d_80stv 294 -> 631 (era fixes persisted; 4 unresolved sit at the rare end). Total 163294. NEXT: d_90snotsitcom (229); then regular Rare lists under 200 that are open-ended. Progress page at 326.
 - Build 328: d_90snotsitcom 229 -> 762. Total 163827. REVIEW TIP: to find truly new answers compare with the old list from /tmp/data.b248.js for that ds (not a text search of the whole file). NEXT: pick open-ended Rare lists (Daily d_ and regular) with fewest answers: run node to list ds sizes for Rare prompts, skip frozen/closed/live-day lists. Progress page at 326.
+- Build 329: d_funnywomen 129 -> 496 (--hints zzznone --maxname --share; the 4 'is wrong' lines in that block are scratch rows stripped by .replace — leave them). Total 164194. NEXT: d_ukbands (255, --hints band,group; no --maxname), d_snlmen (closed list — add the missing male cast only), d_threestars/d_twotoms (closed filmographies), d_fish, d_nintendo, d_canimals; then regular lists.
+- progress page version 1798626032-f2f4 (build 329)

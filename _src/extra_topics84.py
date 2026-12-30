@@ -698,263 +698,916 @@ Kia Telluride|telluride
 
 _rare_turn('Name a rock band from the United Kingdom (England, Scotland, Wales or Northern Ireland)', 'Music', 'd_ukbands', """
 The Beatles|beatles
-Led Zeppelin|zeppelin|led zep
 The Rolling Stones|rolling stones|stones
-Pink Floyd|floyd
 Queen
-Fleetwood Mac
+Led Zeppelin|zeppelin|led zep
+Pink Floyd|floyd
+The Who|who
 Black Sabbath|sabbath
 Oasis
+Fleetwood Mac
 Radiohead
+Coldplay
 Iron Maiden|maiden
-The Who|who
-Deep Purple
+The Police|police
 Genesis
 The Cure|cure
-Depeche Mode
-Bee Gees|the bee gees
-Coldplay
-Duran Duran
-Dire Straits
-The Police|police
 Def Leppard|leppard
-Muse
-The Sex Pistols|sex pistols
+Deep Purple
+Depeche Mode
 The Clash|clash
-The Smiths|smiths
-Joy Division
-Gorillaz
-Yes
-Arctic Monkeys
+Dire Straits
+Duran Duran
 The Kinks|kinks
+Muse
+The Smiths|smiths
+Bee Gees|the bee gees
+The Sex Pistols|sex pistols
+Arctic Monkeys
+Joy Division
 Judas Priest
-Tears for Fears
-New Order
+Yes
 Blur
 The Yardbirds|yardbirds
-Electric Light Orchestra|elo
-King Crimson
-Mumford & Sons|mumford and sons|mumford
-Florence and the Machine|florence + the machine|florence and the machine
-Supertramp
+Tears for Fears
 Cream
-Motorhead|motörhead
+Electric Light Orchestra|elo
+Gorillaz
 The Animals|animals
-Jethro Tull
+New Order
+Motorhead|motörhead
+Supertramp
 The Hollies|hollies
-The Moody Blues|moody blues
-The 1975|1975
+Florence and the Machine|florence + the machine|florence and the machine
+Mumford & Sons|mumford and sons|mumford
+King Crimson
 The Stone Roses|stone roses
-Whitesnake
-Emerson, Lake & Palmer|emerson lake and palmer|elp
-Siouxsie and the Banshees|siouxsie
+Jethro Tull
 Simple Minds
-Roxy Music
 Eurythmics
-Squeeze
-Uriah Heep
-Wham!|wham
-Pet Shop Boys
-The Verve|verve
-Bad Company
-Thin Lizzy is wrong
-The Pretenders|pretenders
-Spandau Ballet
-The Faces|faces|small faces
-Wings|paul mccartney and wings
+The 1975|1975
+The Moody Blues|moody blues
 The Zombies|zombies
-The xx|xx
-T. Rex|t rex|t-rex
-Sweet|the sweet
-The Human League|human league
-Procol Harum
-Simply Red
+Emerson, Lake & Palmer|emerson lake and palmer|elp
+The Verve|verve
+Whitesnake
 Bush
+Roxy Music
+Bad Company
+Uriah Heep
+Siouxsie and the Banshees|siouxsie
 Free
-Culture Club
-Rainbow
-Bring Me the Horizon|bmth
-The Damned|damned
-Traffic
-Slade
-Manic Street Preachers|manics
-10cc
-Echo & the Bunnymen|echo and the bunnymen
-Madness
-Wet Leg
-Suede
+Thin Lizzy is wrong
+T. Rex|t rex|t-rex
+The Faces|faces|small faces
+Sweet|the sweet
+Procol Harum
+Squeeze
+The Pretenders|pretenders
 Humble Pie
-Badfinger
-Sleep Token
-Franz Ferdinand
-Status Quo
-The Proclaimers|proclaimers
-The Alan Parsons Project|alan parsons project
-XTC
-Asia
-A Flock of Seagulls|flock of seagulls
-Mott the Hoople
-Snow Patrol
-Dexys Midnight Runners|dexys
-The Specials|specials
-Bloc Party
-Erasure
+Slade
+Wings|paul mccartney and wings
+Traffic
+Wham!|wham
+The Damned|damned
+Spandau Ballet
+Simply Red
+Pet Shop Boys
+Madness
+The Human League|human league
 Foghat
-Cocteau Twins
-Herman's Hermits|hermans hermits
-Nazareth
-Keane
-The Buzzcocks|buzzcocks
+Mott the Hoople
+Culture Club
+Echo & the Bunnymen|echo and the bunnymen
+The Specials|specials
+XTC
 The Jam|jam
-Placebo
-Wolf Alice
+The Buzzcocks|buzzcocks
+10cc
+Herman's Hermits|hermans hermits
+The Proclaimers|proclaimers
+Manic Street Preachers|manics
+A Flock of Seagulls|flock of seagulls
+Status Quo
 Bastille
-The Cult|cult
-Royal Blood
-Talk Talk
-Pulp
-Orchestral Manoeuvres in the Dark|omd
-Napalm Death
-The Stranglers|stranglers
-Kasabian
+Franz Ferdinand
+Erasure
+Dexys Midnight Runners|dexys
+Suede
+Rainbow
+Snow Patrol
+Badfinger
 The Psychedelic Furs|psychedelic furs
-Happy Mondays
-Manfred Mann
+Bring Me the Horizon|bmth
+Keane
+The xx|xx
+Nazareth
+Bloc Party
 Big Country
-Bullet for My Valentine
+Pulp
+The Alan Parsons Project|alan parsons project
+Wet Leg
+Kasabian
+Asia
 The Dave Clark Five|dave clark five
 Stereophonics
-The Darkness|darkness
-Kaiser Chiefs
+Placebo
+Sleep Token
+Happy Mondays
 Biffy Clyro
-DragonForce
-Public Image Ltd|pil
-The Outfield|outfield
-Bauhaus
-Idles
+Wolf Alice
+Orchestral Manoeuvres in the Dark|omd
 Travis
-The Beautiful South|beautiful south
+Royal Blood
+Kaiser Chiefs
+Manfred Mann
+Bullet for My Valentine
+Elastica
+Idles
+The Troggs|troggs
+Napalm Death
+The Libertines|libertines
+Catfish and the Bottlemen
+The Darkness|darkness
+Talk Talk
+Cocteau Twins
+The Cult|cult
+Asking Alexandria
+Supergrass
+The Stranglers|stranglers
+The Kooks|kooks
+The Outfield|outfield
+Wet Wet Wet
+Level 42
+Editors
 UFO
 Venom
-The Jesus and Mary Chain|jesus and mary chain
-Asking Alexandria
-The Waterboys|waterboys
-Elastica
-Level 42
-The Sisters of Mercy|sisters of mercy
-Hawkwind
-The Spencer Davis Group|spencer davis group
-The Libertines|libertines
-James
-The Troggs|troggs
-Marillion
-Wet Wet Wet
-McFly
 Glass Animals
-The Housemartins|housemartins
-Traveling Wilburys is wrong
-Primal Scream
-Slowdive
-Catfish and the Bottlemen
-The Kooks|kooks
-Saxon
-Busted
-Ten Years After
-Supergrass
-alt-J|alt j
-Black Country, New Road|black country new road
-Editors
-The Last Dinner Party|last dinner party
-Sleaford Mods
-Belle and Sebastian
-My Bloody Valentine is wrong
+The Spencer Davis Group|spencer davis group
 Razorlight
+Public Image Ltd|pil
+McFly
+alt-J|alt j
+Sleaford Mods
+Bauhaus
 Elbow
-Architects
-Ultravox
-Chvrches
-Cutting Crew
+Busted
+Traveling Wilburys is wrong
+Saxon
+The Jesus and Mary Chain|jesus and mary chain
+Ten Years After
+The Beautiful South|beautiful south
+Hawkwind
+Primal Scream
+Marillion
+The Housemartins|housemartins
+Slowdive
+James
+The Sisters of Mercy|sisters of mercy
 Gerry and the Pacemakers
-Nothing But Thieves
+Cutting Crew
+My Bloody Valentine is wrong
 Dr. Feelgood|dr feelgood
-The Searchers|searchers
-Enter Shikari
+Ultravox
 Foals
-Japan
+Belle and Sebastian
+The Prodigy
+The Searchers|searchers
+Chvrches
 The Vamps
-Killing Joke
-Texas
-The Fall|fall
-The Charlatans|charlatans
+Japan
+The Waterboys|waterboys
+Black Country, New Road|black country new road
+The Last Dinner Party|last dinner party
+Architects
+Nothing But Thieves
 The Struts|struts
+Texas
+DragonForce
+The Charlatans|charlatans
+Portishead
+Chumbawamba
+The Pogues
+Bay City Rollers
+Enter Shikari
+Blind Faith
 Skunk Anansie
-Cradle of Filth
-Mogwai
-Soft Machine
 Ride
-Carcass
+Thompson Twins
 The Fixx|fixx
-Super Furry Animals
-Teenage Fanclub
+Mike + The Mechanics|mike and the mechanics
 Inspiral Carpets
+Teenage Fanclub
 Modern English
-Wishbone Ash
-The Fratellis|fratellis
-Gentle Giant
+Frankie Goes to Hollywood
+Yazoo|yaz
 Ocean Colour Scene
-Gang of Four
+Mungo Jerry
+Everything but the Girl
+The Fratellis|fratellis
+Dead or Alive
+Porcupine Tree
+Westside Cowboy
 Feeder
-Deacon Blue
+Prefab Sprout
+Black Midi
 Kula Shaker
-Budgie
+Mogwai
+The Fall|fall
+Killing Joke
+Bow Wow Wow
+Wang Chung
+Fairport Convention
+Soft Cell
+Super Furry Animals
+Loathe
+The Power Station
+EMF
+Soft Machine
+Smokie
+Deacon Blue
+Throbbing Gristle
+Cradle of Filth
+The Shadows
+The Buggles
+Two Door Cinema Club
+Gentle Giant
+The Durutti Column
+Carcass
 The Move
-Paradise Lost
-The La's|las
+Wishbone Ash
+The Beat|the english beat
+Generation X
+Haircut One Hundred|haircut 100
+Bolt Thrower
+Budgie
+Electric Wizard
+Gang of Four
 Doves
+Stereolab
+The Style Council
+Adam and the Ants
+Kajagoogoo
+The Jeff Beck Group|jeff beck group
+ABC
+Saint Etienne
 The Pretty Things|pretty things
 The Mission
 Don Broco
+The La's|las
+Paradise Lost
+The Undertones
 Yard Act
+Cabaret Voltaire
+John Mayall & the Bluesbreakers|the bluesbreakers|bluesbreakers
+Go West
+Lush
+Gong
+Crass
+Renaissance
+Wunderhorse
+The Slits
 Van der Graaf Generator
-Camel
-Diamond Head
-The Wombats|wombats
+Ash
+Them
+The Tremeloes
+The Foundations
+The Last Shadow Puppets
+Heaven 17
+Swing Out Sister
 Del Amitri
+The Wombats|wombats
+Showaddywaddy
+Atomic Rooster
+Marmalade
+Mud
+The Ting Tings
 Funeral for a Friend
-The Vaccines|vaccines
+Basement
+The Lightning Seeds
+Ladytron
+Diamond Head
+Scritti Politti
+T'Pau
 Blossoms
-Maxïmo Park|maximo park
+Godflesh
+Steeleye Span
+X-Ray Spex
+Discharge
+Skindred
+The Bonzo Dog Doo-Dah Band|bonzo dog band|the bonzo dog band
+Johnny Hates Jazz
+The Honeydrippers
+Camel
+Ian Dury and the Blockheads|the blockheads
+Bob Vylan
+Goldfrapp
+Pentangle
+The Blue Nile
+The Vaccines|vaccines
+Spooky Tooth
 Frightened Rabbit
+Aztec Camera
+Transvision Vamp
+Visage
+The Chameleons
 The Alarm
-The Courteeners|courteeners
+The Rutles
+The Levellers|levellers
 Savoy Brown
-You Me at Six
-Wire
+Haken
+Stiff Little Fingers
+The Firm
+The Divine Comedy
+Static Dress
+Edison Lighthouse
+The Courteeners|courteeners
+Curiosity Killed the Cat
+Geordie
+UK Subs
+China Crisis
+Brand X
 Catatonia
-The Futureheads|futureheads
-The Lathums
+My Dying Bride
+The Exploited
+Godley & Creme
+Spacemen 3
+The Royston Club
+Strawbs
+Wire
+The Incredible String Band|incredible string band
+The Pineapple Thief
+Wah!
+The Coral
 Anathema
-The Big Moon
-The Hunna
+Curved Air
+White Town
+Middle of the Road
+Pilot
+Barclay James Harvest
+Spiritualized
+Lindisfarne
+TesseracT
+Strawberry Switchblade
+Jesus Jones
+Dave Dee, Dozy, Beaky, Mick & Tich|dave dee dozy beaky mick and tich
+Bleed from Within
+Broadcast
+Neck Deep
+Soft Play|slaves
+The Rubettes
+Swervedriver
+Scouting for Girls
+Blancmange
+Altered Images
+Reverend and the Makers
+Dare
+Love Affair
+The Molotovs
+Freddie and the Dreamers
+The Nice
+British Sea Power|sea power
+Sham 69
+Pop Will Eat Itself
+Billy J. Kramer and the Dakotas|billy j kramer
+Arab Strap
+Tygers of Pan Tang
 Girlschool
-Idlewild
+Klaxons
+The Tornados
+Chicken Shack
+GBH
+Maxïmo Park|maximo park
+UK
+New Model Army
+Holding Absence
+Coverdale–Page|coverdale page
+The Skids|skids
 The Wedding Present
+Fields of the Nephilim
+Orange Juice
+Sleeper
+The Blow Monkeys
+Shed Seven
+The Rezillos
+Catherine Wheel
+Sylosis
+Wizzard
+Fightstar
+Naked Eyes
+The Maccabees
+You Me at Six
+The Crazy World of Arthur Brown
+Man/Woman/Chainsaw|man woman chainsaw
 Cast
+Salvation
+The Zutons
+The Hoosiers
+The Wonder Stuff
+The Vaselines
+Palma Violets
+A Certain Ratio
 Magazine
+The Teardrop Explodes
+Everything Everything
+Runrig
+The Feeling
+The Associates
+Bad Manners
 Reef
-Starsailor
+The Selecter
+Therapy?|therapy
+The Primitives
+The Boo Radleys
+The Vapors
+The Honeycombs
+Nova Twins
+The Korgis
+Tubeway Army
+Wargasm
+Cockney Rebel|steve harley & cockney rebel
+Big in Japan
+Nektar
+Pastel
+The Lotus Eaters
+The Cribs
+The Fortunes
+Colosseum
+Be-Bop Deluxe
+Magnum
+Bombay Bicycle Club
+Amen Corner
+Samson
 Caravan
-The Quireboys
+Cock Sparrer
+Carter the Unstoppable Sex Machine|carter usm
+The Soup Dragons
+Gene
+Ned's Atomic Dustbin
+The Mekons
+Anti-Nowhere League
+Malevolence
+The Horrors
+Paper Lace
+Curve
+Pale Waves
+Arcadia
+The Bluebells
+The Ruts
+The Lathums
+Space
+Dry Cleaning
+The Bluetones
+The Enemy
+Family
+Babyshambles
+The Icicle Works
+Gallows
+The Raincoats
+We've Got a Fuzzbox and We're Gonna Use It|fuzzbox
+The Mindbenders
+Lime Garden
+Felt
 Embrace
-The Subways
-Squid
+Cathedral
+Anaal Nathrakh
+Johnny Kidd & the Pirates|johnny kidd and the pirates
+GTR
+Fat White Family
+Dodgy
+Climie Fisher
+Chapterhouse
+Bury Tomorrow
+The Herd
+Rolo Tomassi
+Eddie and the Hot Rods
+Noah and the Whale
+Babybird
+The Wildhearts
+Danny Wilson
+The Farm
+The Big Moon
+Trapeze
+The Equals
+Monuments
+Creeper
+The Birds
+Hard-Fi
+The Twilight Sad
+Idlewild
+Breathe
+Cockney Rejects
+Raven
+Living in a Box
+Subhumans
+Rockpile
+Vinegar Joe
+Big Big Train
+Praying Mantis
+The Reytons
+IQ
+Yonaka
+Groundhogs|the groundhogs
+Henry Cow
+Gillan
+Babe Ruth
+The Christians
+The Futureheads|futureheads
+Pale Saints
+Sailor
+Sad Café|sad cafe
+Black Box Recorder
+Stone the Crows
+The Swinging Blue Jeans
+The Pink Fairies
+The Skinner Brothers
+Mansun
+Mystery Jets
+Fiction Factory
 Thunder
-The View
-Shame
-Terrorvision
+Starsailor
+Gun
+The Magic Numbers
+Benediction
+Dead Pony
+Witchfinder General
+Chelsea
+All About Eve
+Hue and Cry
 Gomez
-The Pigeon Detectives
+Deaf Havana
+Angelic Upstarts
+Grim Reaper
+Temples
+The Glitter Band
+Blodwyn Pig
+Brinsley Schwarz
+Edgar Broughton Band
+The Nashville Teens
+The Creation
+Extreme Noise Terror
+Racey
+Band of Skulls
+Comus
+Los Campesinos!|los campesinos
+Angel Witch
+The Soft Boys
+The Only Ones
+City Boy
+While She Sleeps
+The Quireboys
+The Merseybeats
+Longpigs
+999
+HMLTD
+The Amazons
+Xentrix
+The Noisettes|noisettes
+Tribes
+English Teacher
+Squid
+Echobelly
+The Motors
+Television Personalities
+Tank
+Man
+Kenickie
+Elvis Costello and the Attractions|the attractions
+Mclusky
+Gorky's Zygotic Mynci
+The Adverts
+The Music
+The Vibrators
+Arrows
+The Temperance Movement
+Bis
+Onslaught
+The Darling Buds
+The Automatic
+Overpass
+Vanity Fare
+Sikth|sikth
+Little Angels
+The Pastels
+Glasvegas
+FM
+Voice of the Beehive
+Shame
+The Snuts
+The Hunna
+Swell Maps
+Turin Brakes
+Threshold
+Then Jerico
+The Joy Formidable
+Goodbye Mr Mackenzie
+I Am Kloot
+Pendragon
+Frank Carter & the Rattlesnakes|frank carter and the rattlesnakes
+We Were Promised Jetpacks
+Hatfield and the North
+The Men They Couldn't Hang
+Cancer
+Wolfsbane
+Comsat Angels|the comsat angels
+Clock DVA
+It Bites
+The Escape Club
+The Mock Turtles
+Boston Manor
+Frost*|frost
+The Subways
+Christie
+The Dogs D'Amour
+Svalbard
+65daysofstatic
+Heavenly
+The Idle Race
+The Members
+Orange Goblin
+Sweet Savage
+The Business
+The Monochrome Set
+Hot Milk
+Conflict
+Hello
+Oceansize
+Terrorvision
+Slik
+Hadouken!|hadouken
+Tigertailz
+Arena
+Slow Club
+The Action
+The View
+Northside
+The Almighty
+Leaf Hound
+The Flower Pot Men
+Sabbat
+Classix Nouveaux
+Unit 4 + 2
+Reuben
+The Silencers
+White Plains
+Juicy Lucy
+Love and Money
+Red Rum Club
+Dirty Pretty Things
+Greenslade
+Twin Atlantic
+Egg
+Mallory Knox
+Girl
+The March Violets
+The Mighty Lemon Drops
+801
+The Twang
+Paice Ashton Lord
+Pallas
+Skyclad
+Milburn
+Superfood
+Marmozets
+Red Lorry Yellow Lorry
+National Health
+Akercocke
+New Young Pony Club
+Gryphon
+Stray
+The Ivy League
+Demon
+The Field Mice
+Menswear|menswe@r
+Theaudience
+Penetration
+Tomorrow
+Delta 5
+Evile
+Stackridge
+The Pipettes
+Dinosaur Pile-Up
+Moose
+Electrelane
+Section 25
+Young Guns
+Goat Girl
+Blitzkrieg
+Capercaillie
+These New Puritans
+The Fourmost
+Loop
+The Applejacks
+The Enid
+Dream State
+As Everything Unfolds
+Acid Reign
+Deaf School
 Athlete
+Love Sculpture
+Heartworms
+Moose Blood
+The Blackout
+The Pigeon Detectives
+Does It Offend You, Yeah?|does it offend you yeah
+Re-Flex
+Kissing the Pink
+Ten
+Kaleidoscope
+Hundred Reasons
+The Auteurs
+The Rascals
+The Mysterines
+Satan
+Late of the Pier
+Warhorse
+The Woodentops
+Bruford
+Kid Kapichi
+The 101ers
+Ghost Dance
+McCarthy
+Trees
+Lower Than Atlantis
+Miss Black America
+The Lurkers
+Rialto
+Kenny
+Josef K
+Circa Waves
+The Answer
+John's Children
+The Delgados
+Landscape
+Shack
+Kilburn and the High Roads
+Trash Boat
+And So I Watch You from Afar
+BMX Bandits
+Pupil Slicer
+The Slow Readers Club
+Bal-Sagoth
+Hotlegs
+Talulah Gosh
+Cud
+Those Damn Crows
+The Real People
+Quatermass
+Third Ear Band
+Employed to Serve
+The Railway Children
+The Records
+Alternative TV
+Sports Team
+The Cooper Temple Clause
+Subway Sect
+Conjurer
+Future of the Left
+The Long Blondes
+Million Dead
+Inglorious
+Pram
+The Telescopes
+Hacktivist
+Massive Wagons
+Rise to Remain
+High Tide
+Porridge Radio
+The Rockin' Berries
+Ducks Deluxe
+Honeybus
+Do Nothing
+The Casuals
+Shy
+Marion
+Another Sunny Day
+It's Immaterial
+The Eighties Matchbox B-Line Disaster|eighties matchbox b-line disaster
+Hurricane #1|hurricane no. 1
+Sharks
+Vukovi
+Mega City Four
+Liverpool Express
+Swim Deep
+Spector
+Eater
+Senseless Things
+Thirteen Senses
+The Rakes
+Skin
+Aereogramme
+Strangelove
+Puressence
+The Sherlocks
+Pulled Apart by Horses
+Sea Girls
+Field Music
+The Shop Assistants
+Little Man Tate
+Kids in Glass Houses
+The Duke Spirit
+Peace
+We Are the Ocean
+Dalek I Love You
+The Downliners Sect
+Black
+Yourcodenameis:milo|yourcodenameis milo
+Black Spiders
+May Blitz
+The Virginmarys
+The Loft
+Supercharge
+Hell Is for Heroes
+The Artwoods
+Demob Happy
+The Sunshine Underground
+Delphic
+Hawklords
+Kingmaker
+The Sorrows
+Crispy Ambulance
+Denim
+Amplifier
+Larrikin Love
+Twelfth Night
+Forward Russia|¡forward, russia!
+Racing Cars
+Salad
+Turbowolf
+Haven
+The Clause
+The Electric Soft Parade
+Urusei Yatsura
+Heaven's Basement
+Latin Quarter
+Hood
+World of Twist
+The Others
+Toy
+Tucky Buzzard
+Drenge
+The Little Flames
+The Paramounts
+Hard Stuff
+Symposium
+Heavy Stereo
+Black Peaks
+Hookworms
+The Holloways
+Vex Red
+The Dead 60s
+The Bodines
+Pretty Vicious
+The Hara
+Devil Sold His Soul
+Picture Parlour
+Mellow Candle
+The Three Johns
+Stone Broken
+Geneva
+The Yachts
+Northern Uproar
+60 Ft. Dolls|60 ft dolls
+Dutch Uncles
+Keo
+Biff Bang Pow!
+The Passage
+South
+The Treatment
+The Weather Prophets
+The Stairs
+Good Shoes
+Pink Military
+Rose of Avalanche
+The Paddingtons
+Thousand Yard Stare
+The Family Cat
+The Stands
+Eagulls
+Vistas
+Courting
+Artery
+The Bandits
+The Luka State
+The June Brides
+Hondo Maclean
+Jaws
+The Wolfhounds
+The Flatmates
+Boy Azooga
+The Crookes
+Canterbury
+Ikara Colt
+The Sea Urchins
+Smaller
+Kinesis
+God Damn
+Jarcrew
+Hawk Eyes
+Milk Teeth
+Hoggboy
+Engerica
+Heart of a Coward
 """.replace('Thin Lizzy is wrong\n', '').replace('Traveling Wilburys is wrong\n', '').replace('My Bloody Valentine is wrong\n', ''), """
 U2
 AC/DC|acdc|ac dc
