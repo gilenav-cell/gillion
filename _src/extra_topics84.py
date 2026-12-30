@@ -3931,163 +3931,359 @@ Shake It Off
 """)
 
 _rare_turn('Name a famous actor who has played a comic-book superhero or supervillain on screen (movies or TV)', POP, 'd_superactors', """
-Scarlett Johansson|scarlett|johansson
 Tom Holland
+Scarlett Johansson|scarlett|johansson
 Ryan Reynolds|reynolds
-Robert Pattinson|pattinson
-Heath Ledger|ledger
 Hugh Jackman|jackman
-Henry Cavill|cavill
 Robert Downey Jr.|rdj|downey|robert downey jr
+Heath Ledger|ledger
+Robert Pattinson|pattinson
+Henry Cavill|cavill
 Chris Pratt|pratt
-Dwayne Johnson|the rock|rock
 Christian Bale|bale
-Ben Affleck|affleck
 Chris Hemsworth|hemsworth
-Anne Hathaway|hathaway
-Tom Hardy|hardy
+Ben Affleck|affleck
+Dwayne Johnson|the rock|rock
+Chris Evans|evans
 Jack Nicholson|nicholson
 Jason Momoa|momoa
-Chris Evans|evans
+Tom Hardy|hardy
 Andrew Garfield|garfield
+Anne Hathaway|hathaway
+Margot Robbie|robbie
+Elizabeth Olsen|olsen
+Val Kilmer|kilmer
+Ian McKellen|mckellen
+Jennifer Lawrence
+Joaquin Phoenix|phoenix
 Arnold Schwarzenegger|arnold|schwarzenegger
 Pedro Pascal|pascal
-Jennifer Lawrence
-Ian McKellen|mckellen
-Val Kilmer|kilmer
-Elizabeth Olsen|olsen
-Margot Robbie|robbie
-Jon Bernthal|bernthal
-Zoe Kravitz|kravitz
-Joaquin Phoenix|phoenix
-George Clooney|clooney
-Michael B. Jordan|michael b jordan
 Josh Brolin|brolin
-Nicolas Cage|cage|nic cage
-Willem Dafoe|dafoe
-Jim Carrey|carrey
-Michelle Pfeiffer|pfeiffer
+Zoe Kravitz|kravitz
+George Clooney|clooney
 Zoe Saldana|saldana
-Bradley Cooper
-Patrick Stewart
+Michael B. Jordan|michael b jordan
+Willem Dafoe|dafoe
 Tom Hiddleston|hiddleston
-Mark Ruffalo|ruffalo
+Michelle Pfeiffer|pfeiffer
+Jim Carrey|carrey
 Tobey Maguire|maguire
+Bradley Cooper
+Mark Ruffalo|ruffalo
+Jon Bernthal|bernthal
+Nicolas Cage|cage|nic cage
 Chadwick Boseman|boseman
-Alfred Molina|molina
-Paul Bettany|bettany
-Sebastian Stan|stan
-Samuel L. Jackson|samuel l jackson|sam jackson
-Jared Leto|leto
+Patrick Stewart
 Michael Keaton|keaton
+Sebastian Stan|stan
+Jared Leto|leto
+Samuel L. Jackson|samuel l jackson|sam jackson
 Gal Gadot|gadot
-Florence Pugh|pugh
-Jennifer Garner|garner
-James Spader|spader
+Paul Bettany|bettany
+Alfred Molina|molina
 Paul Rudd|rudd
 Halle Berry
-Danny DeVito|devito
-Colin Farrell|farrell
-Angelina Jolie|jolie
 Christopher Reeve|reeve
 Benedict Cumberbatch|cumberbatch
-Keanu Reeves|keanu
-Natalie Portman|portman
-Dakota Johnson
-Vin Diesel|diesel
+Danny DeVito|devito
+Jennifer Garner|garner
 Dave Bautista|bautista
-John Cena|cena
-Eric Bana|bana
+Vin Diesel|diesel
 Jeremy Renner|renner
-Hailee Steinfeld|steinfeld
-Sylvester Stallone|stallone
-Will Smith
-Lupita Nyong'o|lupita nyongo|lupita
-Idris Elba|elba
+James Spader|spader
+Colin Farrell|farrell
+Eric Bana|bana
 Brie Larson|larson
-Uma Thurman|thurman
-Channing Tatum|tatum
+John Cena|cena
+Angelina Jolie|jolie
+Will Smith
+Florence Pugh|pugh
+Idris Elba|elba
+Natalie Portman|portman
 Krysten Ritter|ritter
+Uma Thurman|thurman
 Edward Norton|norton
-Vanessa Kirby|kirby
-Harrison Ford
+Hailee Steinfeld|steinfeld
+Lupita Nyong'o|lupita nyongo|lupita
+Dakota Johnson
+Channing Tatum|tatum
 Gene Hackman|hackman
+Keanu Reeves|keanu
 Anthony Mackie|mackie
+Vanessa Kirby|kirby
+Sylvester Stallone|stallone
+Elliot Page|ellen page
 Jessica Alba|alba
-Michael Douglas
 Sam Rockwell|rockwell
-Kurt Russell
+Sydney Sweeney|sweeney
+Alan Ritchson|ritchson
 Jamie Foxx|foxx
-Michael Fassbender|fassbender
+Harrison Ford
 Ezra Miller
-Oscar Isaac
+Michael Fassbender|fassbender
+Sacha Baron Cohen|baron cohen
 Cate Blanchett|blanchett
+Oscar Isaac
+Lewis Pullman
+Harry Styles
 Ben Kingsley|kingsley
-David Corenswet|corenswet
+James Marsden|marsden
+Michael Douglas
+Olivia Munn|munn
+Liam Neeson|neeson
 Miles Teller|teller
-Don Cheadle|cheadle
-Nicholas Hoult|hoult
-Robert Redford|redford
-Mahershala Ali
-Aaron Taylor-Johnson|aaron taylor johnson
-Salma Hayek|hayek
-Wyatt Russell
+Helen Mirren|mirren
+David Corenswet|corenswet
+Kurt Russell
+Woody Harrelson|harrelson
+Jake Gyllenhaal|gyllenhaal
 Tommy Lee Jones
-Zachary Levi|levi
+Lady Gaga|gaga
+Shaquille O'Neal|shaq|shaquille oneal
+Don Cheadle|cheadle
+Salma Hayek|hayek
+Mahershala Ali
+Cillian Murphy|cillian
+Pierce Brosnan|brosnan
+Rachel Weisz|weisz
+Wyatt Russell
+Alan Cumming|cumming
+Aaron Taylor-Johnson|aaron taylor johnson
 Tom Welling|welling
-Simu Liu
+Bill Skarsgard|bill skarsgård|skarsgard
+Emilia Clarke
 Jeff Bridges
-Charlie Cox
-Paul Dano|dano
+Zachary Levi|levi
+Robert Redford|redford
+Warren Beatty|beatty
+Nicholas Hoult|hoult
+James Franco|franco
 Anna Paquin|paquin
-Wesley Snipes|snipes
+Kathryn Hahn|hahn
+Simu Liu
+David Tennant|tennant
 James McAvoy|mcavoy
-David Harbour|harbour
-Michael Shannon
-Jesse Eisenberg|eisenberg
-Adam West
+Paul Dano|dano
+Ewan McGregor|mcgregor
+Charlie Cox
+Kate Mara
+Chiwetel Ejiofor|ejiofor
 Karen Gillan|gillan
+David Harbour|harbour
+Jonathan Majors|majors
+Jesse Eisenberg|eisenberg
+Michael Shannon
+Kelsey Grammer|grammer
+Wesley Snipes|snipes
+Seth Rogen|rogen
+Peter Dinklage|dinklage
+Famke Janssen|janssen
+Amber Heard
+Jamie Bell
+Kit Harington|harington
+Taika Waititi|waititi
+Ethan Hawke|hawke
+Jeffrey Dean Morgan
+Milla Jovovich|jovovich
+Ebon Moss-Bachrach|ebon moss bachrach|moss-bachrach
+Giancarlo Esposito|esposito
+Pamela Anderson
+Adam West
+Rebecca Romijn|romijn
+Rachel Zegler|zegler
+Mickey Rourke|rourke
 Brandon Routh|routh
 Lynda Carter
-Lou Ferrigno|ferrigno
-Famke Janssen|janssen
-Mickey Rourke|rourke
-Ebon Moss-Bachrach|ebon moss bachrach|moss-bachrach
-Kit Harington|harington
-Dean Cain
-Melissa Benoist|benoist
+Pete Davidson
+Liev Schreiber|schreiber
 Nathan Fillion|fillion
-Stephen Amell|amell
+Lou Ferrigno|ferrigno
+Hayley Atwell|atwell
+Kevin Bacon|bacon
+Barry Keoghan|keoghan
+Dolph Lundgren|lundgren
+Gemma Chan
 Kumail Nanjiani|nanjiani
-Joseph Quinn
 Milly Alcock|alcock
-Ioan Gruffudd|gruffudd
-Richard Madden
-Jensen Ackles|ackles
+Lucy Liu
+Dean Cain
+Joseph Quinn
+Hugo Weaving|weaving
+Stephen Amell|amell
+Melissa Benoist|benoist
 Billy Crudup|crudup
+Vincent D'Onofrio|vincent donofrio|d'onofrio|donofrio
+Mary Elizabeth Winstead|winstead
+Chloe Grace Moretz|chloë grace moretz|chloe moretz|moretz
+Richard Madden
+Mads Mikkelsen|mikkelsen
+Jensen Ackles|ackles
+Andy Serkis|serkis
+Justin Hartley|hartley
+Jeff Goldblum|goldblum
+Jeremy Irons|irons
+Ioan Gruffudd|gruffudd
+Julia Garner
 Tessa Thompson
-Grant Gustin|gustin
+Sophie Turner
+Patrick Wilson
+Adam Brody
+Jessica Biel|biel
+Brandon Lee
+Yahya Abdul-Mateen II|yahya abdul-mateen|yahya abdul mateen
+John Leguizamo|leguizamo
+Tilda Swinton|swinton
+Jude Law
+Peter Sarsgaard|sarsgaard
+Olga Kurylenko|kurylenko
+Malin Akerman|akerman
+Lee Pace
 Evangeline Lilly|lilly
-Michael Chiklis|chiklis
+Alicia Silverstone|silverstone
 Karl Urban|urban
+Emma Corrin|corrin
+Cara Delevingne|delevingne
+Sharon Stone
 Aaron Pierre
-Letitia Wright
+Kristen Wiig|wiig
+Joel Kinnaman|kinnaman
+Tatiana Maslany|maslany
+Thomas Haden Church|haden church
+Cristin Milioti|milioti
+Noah Centineo|centineo
+Riz Ahmed
+Julian McMahon|mcmahon
+Michael Clarke Duncan
+Grant Gustin|gustin
+Evan Peters
+Dafne Keen
+Matt Smith
+Zawe Ashton
+Taylor Kitsch|kitsch
+Joe Manganiello|manganiello
+Kathryn Newton
+Michael Chiklis|chiklis
 Ron Perlman|perlman
+January Jones
+Vincent Price
+Ray Stevenson
+Zazie Beetz|beetz
 Isabela Merced|merced
-Danai Gurira|gurira
-Benedict Wong
+Marion Cotillard|cotillard
+Selma Blair
+Letitia Wright
+David Thewlis|thewlis
+David Dastmalchian|dastmalchian
+Rhys Ifans|ifans
+Will Poulter|poulter
+Shawn Ashmore|ashmore
+Paul Giamatti|giamatti
+Aaron Eckhart|eckhart
+Matthew Goode
+Chris O'Donnell|chris odonnell|o'donnell
+Danny Ramirez
+Mark Strong
+Regina King
+Billy Zane|zane
+David Hasselhoff|hasselhoff|the hoff
+Topher Grace
+Thomas Jane
+Jai Courtney
+Djimon Hounsou|hounsou
 Eartha Kitt
-Winston Duke
+Michael Jai White
+Benedict Wong
+Danai Gurira|gurira
+Ruby Rose
+Joe Locke
+Ben Mendelsohn|mendelsohn
+Frank Grillo|grillo
+Lori Petty
+Christopher Mintz-Plasse|mintz-plasse|mclovin
+Brian Tyree Henry
+Jameela Jamil
+Tim Roth
+Anthony Ramos
+Elodie Yung|élodie yung
+Xochitl Gomez
 Burgess Meredith
+Tim Blake Nelson
+Katie Cassidy
+Hannah John-Kamen|hannah john kamen
 Xolo Mariduena|xolo maridueña|xolo
-Iman Vellani|vellani
-Terence Stamp|stamp
 Anthony Starr|antony starr|homelander actor
-Sasha Calle
+Toby Kebbell
+Ralph Ineson|ineson
+Terence Stamp|stamp
+Chace Crawford
+Sean Gunn
+Winston Duke
+Iman Vellani|vellani
+Ben Barnes
+Mike Colter|colter
+Tony Leung|tony leung chiu-wai
+Michael Rooker|rooker
 Julie Newmar|newmar
-Cesar Romero|romero
+Chloe Bennet
+Tony Dalton
+Ariana DeBose|debose
+Sasha Calle
+Pom Klementieff|klementieff
+Anson Mount
+Tye Sheridan
+Brenton Thwaites|thwaites
+Ed Skrein|skrein
+Daniel Bruhl|daniel brühl|bruhl
+Corey Stoll|stoll
 Tyler Hoechlin|hoechlin
+Bill Bixby|bixby
+Tenoch Huerta
 Michael Rosenbaum|rosenbaum
+Wilson Bethel
+Dane DeHaan|dehaan
+Cesar Romero|romero
+Doug Jones
+Sophia Di Martino
+Jurnee Smollett|smollett
+Daniela Melchior
+Jackie Earle Haley
+Aldis Hodge
+Robert Sheehan|sheehan
+Stephen Dorff|dorff
+Erin Moriarty
+Karen Fukuhara
+Helen Slater
+Tom Hopper
+May Calamawy
+Jay Hernandez
+Lee Meriwether|meriwether
+Nicholas Hammond
+Edi Gathegi
+Aya Cash
+Anthony Carrigan
+Burt Ward
+Finn Jones
+Gabriel Luna
+Teyonah Parris
+Freddie Stroma
+Matt Ryan (the actor)|matt ryan
+Kingsley Ben-Adir|kingsley ben adir
+Jessie T. Usher|jessie usher
+Ray Fisher
+Caity Lotz
+Yvonne Craig
+Cress Williams
+Frank Gorshin|gorshin
+Aidan Gallagher
+Chukwudi Iwuji
+Antje Traue
+Dominique Thorne
+Javicia Leslie
+Meng'er Zhang|menger zhang
+Asher Angel
+John Wesley Shipp
+Anna Diop
+Alaqua Cox
 """, """
 Tom Cruise|cruise
 Leonardo DiCaprio|dicaprio|leo
