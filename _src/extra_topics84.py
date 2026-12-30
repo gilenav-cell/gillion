@@ -31749,13 +31749,13 @@ The Transformers|transformers
 Simon & Simon|simon and simon
 Charles in Charge
 T.J. Hooker|tj hooker
-Empty Nest
 The Dukes of Hazzard|dukes of hazzard
+Empty Nest
 Webster
 Gimme a Break!|gimme a break
 Kate & Allie|kate and allie
-Falcon Crest
 The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
+Falcon Crest
 Silver Spoons
 China Beach
 Full House
@@ -31798,35 +31798,35 @@ Alice
 ThunderCats|thundercats
 The Smurfs|smurfs
 V
-Voltron
 American Bandstand
+Voltron
 The Young Ones|young ones
 America's Most Wanted|americas most wanted
 'Allo 'Allo!|allo allo
 Garfield and Friends
 The Tracey Ullman Show|tracey ullman show
-G.I. Joe|gi joe
+G.I. Joe|gi joe|g.i. joe: a real american hero
 The Twilight Zone|twilight zone
 Too Close for Comfort
-Muppet Babies
 Yes Minister
+Muppet Babies
 Tales from the Crypt
 Late Night with David Letterman|letterman|late night
 Hee Haw
 Punky Brewster
-Trapper John, M.D.|trapper john
 Scarecrow and Mrs. King|scarecrow and mrs king
+Trapper John, M.D.|trapper john
 Riptide
 Wiseguy
 Captain Kangaroo
 Max Headroom
 Sledge Hammer!|sledge hammer
-Tales from the Darkside
 Alvin and the Chipmunks
 Fantasy Island
+Tales from the Darkside
+Hardcastle and McCormick
 Amazing Stories
 Mama's Family|mamas family
-Hardcastle and McCormick
 GLOW
 Bosom Buddies
 Amen
@@ -31843,8 +31843,8 @@ Crime Story
 You Can't Do That on Television|you cant do that on television
 Coronation Street
 The Waltons
-Kids Incorporated
 Care Bears
+Kids Incorporated
 All Creatures Great and Small
 Agatha Christie's Poirot|poirot
 Columbo
@@ -31856,8 +31856,8 @@ The Bold and the Beautiful
 Home and Away
 The Price Is Right|price is right
 My Two Dads
-The Jetsons
 Baywatch
+The Jetsons
 Last of the Summer Wine
 Beauty and the Beast
 Emmerdale
@@ -31871,13 +31871,13 @@ North and South
 Laverne & Shirley|laverne and shirley
 Romper Room
 Casualty
-Countdown
 Square Pegs
-Live with Regis and Kathie Lee
+Countdown
 Head of the Class
+Live with Regis and Kathie Lee
 Vega$|vegas
-Buck Rogers in the 25th Century|buck rogers
 Donahue
+Buck Rogers in the 25th Century|buck rogers
 The People's Court|peoples court
 Barney Miller
 The Adventures of Sherlock Holmes|sherlock holmes
@@ -31891,8 +31891,8 @@ Soap
 America's Funniest Home Videos
 Family Feud
 The Real Ghostbusters|real ghostbusters
-60 Minutes
 20/20
+60 Minutes
 It's Garry Shandling's Show|its garry shandlings show
 One Life to Live
 Guiding Light
@@ -31901,33 +31901,33 @@ Charlie's Angels|charlies angels
 Friday the 13th: The Series
 Minder
 The Super Mario Bros. Super Show!|super mario bros super show
+Quincy, M.E.|quincy
 The Thorn Birds|thorn birds
 Hollywood Squares
-Quincy, M.E.|quincy
 Life Goes On
 Spitting Image
 Candid Camera
-Gummi Bears|adventures of the gummi bears
 Eight Is Enough
+Gummi Bears|adventures of the gummi bears
 Shogun|shōgun
 Blake's 7
 Match Game
 Jeopardy!|jeopardy
-Miss Marple
 Fridays
+Miss Marple
 Shining Time Station
 Anne of Green Gables
-Fireman Sam
 Freddy's Nightmares|freddys nightmares
+Fireman Sam
 Prisoner|prisoner: cell block h
 Santa Barbara
 Another World
 Let's Make a Deal
-Postman Pat
 Alien Nation
+Postman Pat
 Danger Mouse
-My Little Pony
 The Professionals
+My Little Pony|my little pony 'n friends
 Dungeons & Dragons|dungeons and dragons
 Brideshead Revisited
 Brookside
@@ -31937,48 +31937,46 @@ The Two Ronnies
 The Frugal Gourmet
 Out of This World
 Hot Fudge
-Mutual of Omaha's Wild Kingdom|wild kingdom
 That's Incredible!|thats incredible
-Edge of Darkness
+Mutual of Omaha's Wild Kingdom|wild kingdom
 Tales of the Gold Monkey
+Edge of Darkness
 The New Adventures of Winnie the Pooh
-Taggart
 Just the Ten of Us
+Taggart
 Manimal
-The Gong Show
 The $25,000 Pyramid|pyramid
 The Arsenio Hall Show|arsenio
+The Gong Show
 Rumpole of the Bailey
 Hi-de-Hi!
 Supermarket Sweep
-Bullseye
 Mr. Wizard's World|mr wizards world
-My Little Pony 'n Friends
+Bullseye
 Star Search
 The Dating Game
-G.I. Joe: A Real American Hero
 To the Manor Born
+The Littlest Hobo
 Double Dare
 Hotel
-The Littlest Hobo
 Grange Hill
-Nightline
 The Benny Hill Show
+Nightline
 Strawberry Shortcake
-Voyagers!|voyagers
 Siskel & Ebert|at the movies|sneak previews
+Voyagers!|voyagers
 Not the Nine O'Clock News
 The 13 Ghosts of Scooby-Doo
 A Pup Named Scooby-Doo
-Archie Bunker's Place|archie bunkers place
 BJ and the Bear
 Open All Hours
-Real People
+Archie Bunker's Place|archie bunkers place
 Masterpiece Theatre
+Real People
 Divorce Court
 Cosmos
-Matt Houston
 Lou Grant
+Matt Houston
 Byker Grove
 Monsters
 World Class Championship Wrestling
@@ -32014,8 +32012,8 @@ The Singing Detective
 Galactica 1980
 The Electric Company
 Beetlejuice
-War of the Worlds
 A Country Practice
+War of the Worlds
 The Hitchhiker's Guide to the Galaxy
 The Newlywed Game|newlywed game
 SilverHawks
@@ -32049,8 +32047,8 @@ Mr. Dressup
 Starman
 Ghostbusters
 The Merv Griffin Show
-The Master|master
 Droids
+The Master|master
 Misfits of Science
 Our House
 SportsCenter
@@ -32085,8 +32083,8 @@ Dennis the Menace
 My Sister Sam
 Amerika
 Rainbow Brite
-Remote Control
 The Mike Douglas Show
+Remote Control
 Visionaries: Knights of the Magical Light|visionaries
 Father Dowling Mysteries
 Loving
@@ -32106,8 +32104,8 @@ The Misadventures of Sheriff Lobo|sheriff lobo
 Love Connection
 Late Show Starring Joan Rivers|the late show starring joan rivers
 Lace
-The Doctors
 The Powers of Matthew Star
+The Doctors
 Father Murphy
 Monday Night Football
 The McLaughlin Group
@@ -32126,13 +32124,13 @@ Pound Puppies
 Hulk Hogan's Rock 'n' Wrestling|rock n wrestling
 Super Password
 Password Plus
-Masada
 TV's Bloopers & Practical Jokes|bloopers and practical jokes
+Masada
 Dinosaucers
 The NFL Today
 The Wizard|wizard
-The Great Space Coaster
 What's Happening Now!!|whats happening now
+The Great Space Coaster
 Saturday Supercade
 The Elephant Show|sharon, lois & bram's elephant show
 Alas Smith and Jones
@@ -32201,8 +32199,8 @@ Hard Copy
 Starcom: The U.S. Space Force|starcom
 The Days and Nights of Molly Dodd|molly dodd
 Mike Hammer
-Private Benjamin
 Crazy Like a Fox
+Private Benjamin
 Duet
 The Yellow Rose
 Pole Position
@@ -32214,10 +32212,10 @@ We Got It Made
 Foofur
 Nero Wolfe
 Danger Bay
-She's the Sheriff|shes the sheriff
 The Gary Coleman Show
-Hooperman
+She's the Sheriff|shes the sheriff
 This Week in Baseball
+Hooperman
 Fun House
 The Charmings|charmings
 The Kwicky Koala Show

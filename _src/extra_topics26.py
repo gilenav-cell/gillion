@@ -356,12 +356,12 @@ Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kin
 Bowser's Castle|bowsers castle
 Hearst Castle
 Palace of Westminster|westminster
-Highclere Castle (Downton Abbey)|highclere|downton abbey
+Highclere Castle (Downton Abbey)|highclere|downton abbey|highclere castle
 Hampton Court Palace|hampton court
 Sandringham
 Schönbrunn Palace|schonbrunn
-Castle Black
 Winter Palace|hermitage
+Castle Black
 Prague Castle
 Casterly Rock
 Holyroodhouse|holyrood|holyrood palace
@@ -378,8 +378,8 @@ Stirling Castle|stirling
 Warwick Castle|warwick
 Castel Sant'Angelo|castel sant angelo
 Eilean Donan
-Castlevania
 Doge's Palace|doges palace
+Castlevania
 Royal Palace of Madrid|madrid royal palace|palacio real
 Hohenzollern Castle|hohenzollern
 Blarney Castle|blarney
@@ -410,7 +410,6 @@ Sunspear
 Prince's Palace of Monaco|princes palace|monaco palace
 Palace of Knossos|knossos
 Chatsworth House|chatsworth
-Highclere Castle
 Kronborg (Hamlet's Elsinore)|kronborg|elsinore|hamlets castle
 Carcassonne
 Castle Wolfenstein|wolfenstein
@@ -437,11 +436,11 @@ The Breakers
 Gormenghast
 Castle Howard
 Apostolic Palace
-Glamis Castle|glamis
+Belvoir Castle
 Malfoy Manor
 Durmstrang
 Nurmengard
-Belvoir Castle
+Glamis Castle|glamis
 Hawa Mahal
 Brighton Pavilion|royal pavilion
 Hofburg
@@ -489,8 +488,8 @@ Edo Castle
 Mehrangarh|mehrangarh fort
 Xanadu
 Cardiff Castle|cardiff
-Frankenstein Castle|castle frankenstein
 Oheka Castle
+Frankenstein Castle|castle frankenstein
 Stockholm Palace|royal palace stockholm
 Grand Kremlin Palace
 Summer Palace
@@ -519,8 +518,8 @@ Vaduz Castle
 Elmina Castle
 Linderhof
 Christiansborg Palace|christiansborg
-Ashford Castle|ashford
 Grand Palace (Bangkok)|grand palace
+Ashford Castle|ashford
 Corvin Castle|hunyadi castle
 Kyoto Imperial Palace
 Krak des Chevaliers
@@ -535,9 +534,9 @@ Matsumoto Castle
 Sudeley Castle
 Palais des Papes|papal palace avignon|palace of the popes
 Dublin Castle
-Lahore Fort
-Erebor
 Chapultepec Castle|chapultepec
+Erebor
+Lahore Fort
 Tintagel
 Gwalior Fort
 Charlottenburg Palace
@@ -568,8 +567,8 @@ Dunluce Castle
 Château de Chantilly|chantilly
 Schwerin Castle
 Château de Vaux-le-Vicomte|vaux-le-vicomte
-Caerphilly Castle
 Catherine Palace
+Caerphilly Castle
 Hohenschwangau Castle|hohenschwangau
 Kew Palace
 City Palace, Jaipur|jaipur city palace
@@ -599,8 +598,8 @@ Rideau Hall
 Eltham Palace
 Hillsborough Castle
 Wayne Manor
-Dragonstone
 Powderham Castle
+Dragonstone
 Livadia Palace
 Lindisfarne Castle
 Framlingham Castle

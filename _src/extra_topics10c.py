@@ -211,7 +211,7 @@ Wembley Stadium|wembley
 MetLife Stadium|metlife|giants stadium|meadowlands
 Superdome|caesars superdome|mercedes benz superdome
 The Colosseum|colosseum|coliseum|la coliseum|los angeles memorial coliseum
-Staples Center|crypto com arena|crypto arena
+Staples Center|crypto com arena|crypto arena|crypto.com arena
 Lambeau Field|lambeau
 Daytona International Speedway|daytona
 Camden Yards|oriole park
@@ -239,13 +239,13 @@ Capital One Arena|verizon center|mci center
 Lucas Oil Stadium|lucas oil
 Heinz Field|acrisure stadium|three rivers stadium
 Camp Nou
-Nationals Park|nats park
 Petco Park
+Nationals Park|nats park
 Santiago Bernabéu|bernabeu
 Old Trafford
 Ohio Stadium|the horseshoe|the shoe
-M&T Bank Stadium|m and t bank stadium
 Truist Park|turner field
+M&T Bank Stadium|m and t bank stadium
 Raymond James Stadium
 Coors Field
 Anfield
@@ -255,8 +255,8 @@ Maracanã|maracana
 Rogers Centre|skydome
 Bank of America Stadium
 Citizens Bank Park
-Beaver Stadium
 Wells Fargo Center|spectrum
+Beaver Stadium
 PNC Park
 Tropicana Field|the trop
 The Forum|kia forum
@@ -273,10 +273,9 @@ Tottenham Hotspur Stadium
 Lane Stadium
 State Farm Stadium
 Narendra Modi Stadium|motera stadium
-Selhurst Park
 NRG Stadium|reliant stadium
+Selhurst Park
 Principality Stadium|millennium stadium
-Crypto.com Arena
 Etihad Stadium
 Villa Park
 Angel Stadium
@@ -316,29 +315,29 @@ Signal Iduna Park|westfalenstadion
 The Swamp|ben hill griffin stadium
 Olympic Stadium
 FNB Stadium|soccer city
-Allianz Arena
 Aviva Stadium|lansdowne road
+Allianz Arena
 San Siro
 Twickenham
-Stamford Bridge
 Portman Road
+Stamford Bridge
 St James' Park|st james park
 Stadium of Light
 Polo Grounds
-Talladega|talladega superspeedway
 Celtic Park|parkhead
+Talladega|talladega superspeedway
 Juventus Stadium|allianz stadium
 Hillsborough
-Emirates Stadium
 Arthur Ashe Stadium|arthur ashe|flushing meadows
+Emirates Stadium
 Rams Park|nef stadium|türk telekom stadium
 Augusta National|augusta national golf club
 Qualcomm Stadium|jack murphy stadium
 Pimlico
 Croke Park
 Comerica Park
-Johan Cruyff Arena|amsterdam arena
 Little Caesars Arena|joe louis arena|palace of auburn hills
+Johan Cruyff Arena|amsterdam arena
 White Hart Lane
 Climate Pledge Arena|key arena
 Tokyo Dome
@@ -360,9 +359,9 @@ UBS Arena
 Şükrü Saracoğlu Stadium|sukru saracoglu
 Huntington Bank Field|cleveland browns stadium|firstenergy stadium
 Elland Road
-Cameron Indoor Stadium|cameron indoor
 Melbourne Cricket Ground|mcg
 EverBank Stadium|tiaa bank field
+Cameron Indoor Stadium|cameron indoor
 Delta Center|vivint arena
 St Andrews|old course at st andrews
 Scotiabank Saddledome|saddledome
@@ -504,8 +503,8 @@ Toyota Center
 Gelora Bung Karno Stadium|gelora bung karno
 Riverfront Stadium
 Ascot|ascot racecourse
-Sun Devil Stadium
 Veterans Stadium|the vet
+Sun Devil Stadium
 Turf Moor
 Estádio do Morumbi|morumbi
 Carrier Dome|jma wireless dome

@@ -414,8 +414,8 @@ Mount Vernon
 The Alamo|alamo
 Monticello
 de Young Museum|de young
-The Henry Ford|henry ford museum|greenfield village
 Academy Museum of Motion Pictures|academy museum
+The Henry Ford|henry ford museum|greenfield village
 Country Music Hall of Fame
 Newseum
 Virginia Museum of Fine Arts|vmfa
@@ -432,8 +432,8 @@ Winchester Mystery House
 HMS Belfast
 Bletchley Park
 Cutty Sark
-Tuol Sleng Genocide Museum|tuol sleng|s-21
 National Museum of the Marine Corps|marine corps museum
+Tuol Sleng Genocide Museum|tuol sleng|s-21
 Roman Baths
 Hirshhorn Museum|hirshhorn
 Morgan Library & Museum|the morgan library|morgan library
@@ -473,8 +473,8 @@ Vasa Museum|vasamuseet
 Kilmainham Gaol
 Grand Palais
 Tate Britain
-Tower of David Museum
 Museum of Science (Boston)|museum of science|boston museum of science
+Tower of David Museum
 Rothko Chapel
 Wallace Collection
 Ashmolean Museum|ashmolean
@@ -495,40 +495,39 @@ Evergreen Aviation & Space Museum|evergreen aviation museum
 Titanic Belfast
 Museum of Pop Culture|mopop|emp museum
 Oklahoma City National Memorial|oklahoma city national memorial & museum
-Mozart's Birthplace|mozarts geburtshaus
 Crystal Bridges
+Mozart's Birthplace|mozarts geburtshaus
 Vizcaya Museum and Gardens|vizcaya
 Richard Nixon Presidential Library|nixon library
 Mauritshuis
 USS Midway Museum|uss midway
-National Museum of Anthropology|museo nacional de antropología
 National Museum of Korea
 The Barnes Foundation|barnes
 Kelvingrove Art Gallery and Museum|kelvingrove
 Churchill War Rooms
-The Whitney|whitney
 George W. Bush Presidential Center|bush library
+The Whitney|whitney
 Musée de l'Orangerie|orangerie
 Museo Soumaya
-Brooklyn Museum
 World of Coca-Cola|world of coke|coca cola museum
 National Railway Museum
+Brooklyn Museum
 Galleria dell'Accademia|accademia gallery|accademia
-Museum of Ice Cream
 Louisiana Museum of Modern Art|louisiana museum
+Museum of Ice Cream
 Ny Carlsberg Glyptotek|glyptotek
 Museum of the Future
 Palace Museum
 Schindler's Factory|oskar schindler's enamel factory
 Creation Museum
 Motown Museum|hitsville u.s.a.
-Guggenheim Bilbao|bilbao
 Australian War Memorial
+Guggenheim Bilbao|bilbao
 Centre Pompidou|pompidou
-Jamestown Settlement|jamestown
 Dalí Theatre-Museum|dali theatre and museum|dali museum figueres
-Pergamon Museum|pergamon
+Jamestown Settlement|jamestown
 Harry S. Truman Library|truman library
+Pergamon Museum|pergamon
 Musée de Cluny|cluny museum
 National Archaeological Museum, Athens|national archaeological museum
 Museum of Flight
@@ -542,13 +541,13 @@ Miniatur Wunderland
 Tretyakov Gallery
 Detroit Institute of Arts|dia
 Computer History Museum
-Yad Vashem
 Fondation Louis Vuitton
+Yad Vashem
 MONA|museum of old and new art
 Science Museum of Virginia|science museum
 Neues Museum
-Petersen Automotive Museum|petersen
 Albertina
+Petersen Automotive Museum|petersen
 Ghibli Museum
 Riverside Museum
 War Remnants Museum
@@ -562,9 +561,9 @@ Peggy Guggenheim Collection
 Clinton Presidential Center|clinton library
 Petit Palais
 Pima Air & Space Museum
-Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
 Walters Art Museum
 Shedd Aquarium
+Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
 Royal Tyrrell Museum
 Pushkin Museum
 Frost Science Museum|frost museum of science
@@ -584,8 +583,8 @@ LBJ Presidential Library|lbj library
 Musée Marmottan Monet|marmottan
 Jim Thompson House
 War Memorial of Korea
-Reina Sofía|reina sofia
 Te Papa|museum of new zealand te papa tongarewa
+Reina Sofía|reina sofia
 Museum of London|london museum
 House of Terror
 Chhatrapati Shivaji Maharaj Vastu Sangrahalaya|prince of wales museum
@@ -603,7 +602,7 @@ Plimoth Patuxet|plimoth plantation
 Bargello
 Art Gallery of Ontario|ago
 Guinness Storehouse
-National Museum of Anthropology (Mexico City)|museum of anthropology
+National Museum of Anthropology (Mexico City)|museum of anthropology|national museum of anthropology|museo nacional de antropología
 National WWI Museum|national world war i museum
 Norman Rockwell Museum
 Cooper Hewitt|cooper hewitt, smithsonian design museum
