@@ -7561,160 +7561,244 @@ Elephant|african elephant
 Hippopotamus|hippo
 Cheetah
 Leopard
-Hyena|spotted hyena
 Giraffe
+Hyena|spotted hyena
 Gorilla|mountain gorilla
 Chimpanzee|chimp
-Snake
-Honey badger
 Rhinoceros|rhino|white rhino|black rhino
+Snake
 Crocodile|nile crocodile|croc
+Honey badger
 Meerkat
-Monkey
 Zebra
-Penguin|african penguin
-Pangolin
+Monkey
 Camel|dromedary
 Bonobo
+Pangolin
+Penguin|african penguin
 Mongoose
 Okapi
 Caracal
-Parrot|african grey parrot|african grey
-Mosquito
 African wild dog|wild dog|painted dog
+Parrot|african grey parrot|african grey
 Ostrich
-Flamingo
+Mosquito
 Aardvark
+Flamingo
 Black mamba|mamba
 Lemur|ring-tailed lemur|ring tailed lemur
-Shoebill|shoebill stork
 Scorpion
-Baboon
 Vulture
+Shoebill|shoebill stork
 Jackal
+Baboon
 Wildebeest|gnu
-Porcupine
 Serval
+Porcupine
 Locust
-Bat|fruit bat
-Antelope
 Hyrax|rock hyrax|dassie
+Antelope
 Chameleon
+Bat|fruit bat
 Cape buffalo|african buffalo|buffalo|water buffalo
 Frog|goliath frog|bullfrog
 Mandrill
-Warthog
 Owl
-Impala
-Tortoise
-Gazelle
 Secretary bird|secretarybird
 Manatee|african manatee
+Warthog
+Impala
+Gazelle
+Tortoise
 Termite
 Fennec fox|fennec
-Great white shark|shark
-Cobra|spitting cobra
-Tsetse fly|tsetse
 Butterfly
+Cobra|spitting cobra
+Fossa
+Great white shark|shark
+Tsetse fly|tsetse
+Eagle|martial eagle
 Springbok
 Guinea fowl|guineafowl
 Bush baby|bushbaby|galago
-Eagle|martial eagle
-Fossa
 Hornbill
-Dik-dik|dik dik
 Oryx|gemsbok
-Dung beetle
-Seal|cape fur seal
-Eland
 Hedgehog|african pygmy hedgehog
-Coelacanth
-Tilapia
+Squirrel|ground squirrel
+Seal|cape fur seal
+Dik-dik|dik dik
+Eland
+Dung beetle
 Python|rock python
+Tilapia
+Coelacanth
+Fox
 Otter|cape clawless otter
-Aye-aye|aye aye
+Jellyfish
+Octopus
 Dolphin
 Heron|goliath heron
 Kudu
+Aye-aye|aye aye
+Tarantula|baboon spider
+Dove
 Aardwolf
 Pelican
-Tarantula|baboon spider
-Stork
+Centipede
+Bee|honeybee|killer bee|african bee
 Naked mole rat|naked mole-rat|mole rat
 Bat-eared fox|bat eared fox
+Stork
 Civet
+Catfish
+Praying mantis|mantis
+Whale
 Pygmy hippo|pygmy hippopotamus
 Vervet monkey|vervet
-Catfish
-Whale
+Hare|scrub hare
 Lungfish
-Marabou stork|marabou
-Kingfisher
 Thomson's gazelle|thomsons gazelle|tommie
+Weasel
 Fish eagle|african fish eagle
+Marabou stork|marabou
+Dragonfly
 Bongo
 Puff adder
+Kingfisher
+Wasp
+Dugong
+Duck
 Sea turtle|turtle
-Gecko
 Tenrec
+Crow|pied crow
+Gecko
+Tick
+Moth
 Ibis|sacred ibis
 Elephant shrew|sengi
-Striped hyena
-Nile monitor|monitor lizard
 Sable antelope|sable
-Egret|cattle egret
-Barbary macaque|barbary ape
+Nile monitor|monitor lizard
 Hartebeest
-Nile perch
-Genet
-Gerbil
-Gelada
+Shrew
+Pigeon
+Eel
+Cormorant
+Striped hyena
+African wildcat|wildcat|wild cat
+Egret|cattle egret
+Fly|housefly
 Crowned crane|grey crowned crane
+Nile perch
+Barbary macaque|barbary ape
+Stingray
+Gelada
+Hammerhead shark|hammerhead
 Waterbuck
+Genet
+Gull|seagull
+Falcon
+Gerbil
+Lizard
+Cuckoo
+Manta ray
 Ethiopian wolf
-Black-footed cat|black footed cat
-Lovebird
+Millipede
+Crab
 Weaver bird|weaver
 Topi
-Sand cat
+Black-footed cat|black footed cat
+Snail|giant african land snail|land snail
+Goose|egyptian goose
 Addax
-Brown hyena
+Lovebird
+Grasshopper
 Colobus monkey|colobus
+Hoopoe
+Woodpecker
 Giant forest hog
+Sand cat
+Swallow
+Brown hyena
 Bushpig|bush pig
+Boomslang
+Starling
+Skink
 Nyala
-Cichlid
+Hawk
+Gaboon viper
+Swift
 Duiker
+Cricket
+Cichlid
+Klipspringer
 Bee-eater|bee eater
 Oxpecker
 Sunbird
-Klipspringer
+Toad
 Hammerkop|hamerkop
+Dormouse
+Kite
 Gerenuk
 Zorilla|striped polecat
-Drill
-Springhare
+Gannet|cape gannet
+African golden wolf|golden wolf
+Tern
 Turaco
-Lechwe
+Drill
 Lilac-breasted roller|roller
-Kori bustard|bustard
-Roan antelope|roan
 Driver ants|army ants|ants|ant
-Cape fox
-Steenbok
+Lechwe
+Springhare
+Roan antelope|roan
+Kori bustard|bustard
 Indri
-Bushbuck
-Grant's gazelle|grants gazelle
+Cape fox
+Spoonbill
+Barbary sheep|aoudad
+Steenbok
 Agama|agama lizard
+Bichir
+Bushbuck
+Buzzard
+Grant's gazelle|grants gazelle
+Red river hog
 Sifaka
-Tigerfish
+Barbet
+Goliath beetle
+Golden mole
 African golden cat|golden cat
+Tigerfish
+Nubian ibex|ibex
 Potto
+Cane rat|grasscutter
+Honeyguide
+Bateleur
 Quelea
 Patas monkey
+Sitatunga
+Sparrow
 De Brazza's monkey|de brazzas monkey
+Guenon
+Dorcas gazelle
 Somali wild ass|wild ass
+Killifish
 Ground hornbill
+Sandgrouse
+Darter
+Mousebird
+Dama gazelle
+Blue monkey
+Blesbok
+Bontebok
+Kob
+Puku
+Oribi
+Tsessebe
+Suni
+Mangabey
+Reedbuck
+Green mamba
+Go-away bird|go away bird|grey go-away-bird
 """, """
 Tiger
 Kangaroo

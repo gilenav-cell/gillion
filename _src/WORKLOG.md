@@ -1572,3 +1572,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - d_superactors 157 -> 353 (pvrank d_superactors --maxname --share --blend; Tony Leung=Tony_Leung_Chiu-wai). **Expected total is now 156427.**
 - DO NOT touch the current day's Daily lists while it is live (30 Dec = day 4: d_90ssitcom d_countrymen d_sequels d_80ssongs d_rbwr).
 - NEXT deepen (smallest measured Daily lists first): d_snlmen(109) d_africa(159) d_guitarists(164) d_namerica(178) d_asia(179) d_realitycomp(197) d_2000smovies(226) d_2010smovies(235) d_pre80movies(235) ... then regular lists.
+- Build 308: d_guitarists 164 -> 365 (deep/d_guitarists.txt; pvrank d_guitarists --maxname --share --blend; hints now zzznone; Taj Mahal, Jim Hall fixed). Dave Grohl moved from the wrong-answer block to valid (Foo Fighters guitarist) — a grading fix. d_snlmen reviewed: already the complete male cast, nothing to add. **Expected total is now 156627.**
+- NEXT deepen: d_africa(159) d_namerica(178) d_asia(179) d_realitycomp(197) d_2000smovies(226) d_2010smovies(235) d_pre80movies(235) d_familyfilms(261) ... (day 5 lists d_pitchers d_90ssongs are 350+; fine).
