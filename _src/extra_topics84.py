@@ -23241,10 +23241,10 @@ Criminal Minds
 NCIS
 Suits
 The Wire|wire
-Better Call Saul
 ER
-The Mentalist|mentalist
+Better Call Saul
 Law & Order|law and order
+The Mentalist|mentalist
 The Good Doctor|good doctor
 The Rookie|rookie
 Bones
@@ -23254,18 +23254,18 @@ Blue Bloods
 Matlock
 Miami Vice
 Chicago Med
-CSI|csi crime scene investigation
 Castle
-9-1-1|911
+CSI|csi crime scene investigation
 Columbo
+9-1-1|911
 True Detective
 Hawaii Five-0|hawaii five o|hawaii 5-0
 The Pitt|pitt
 Fargo
 Mindhunter
 Dexter
-The Blacklist|blacklist
 S.W.A.T.|swat
+The Blacklist|blacklist
 High Potential
 FBI
 Scrubs
@@ -23276,30 +23276,30 @@ Rizzoli & Isles|rizzoli and isles
 M*A*S*H|mash
 Mare of Easttown
 Elsbeth
+The Andy Griffith Show|andy griffith show
 Justified
 The Closer|closer
-The Andy Griffith Show|andy griffith show
 Homicide: Life on the Street|homicide
 Southland
-Line of Duty
 The Shield|shield
+Line of Duty
 Bosch
 NYPD Blue
 Walker, Texas Ranger|walker texas ranger
 Elementary
 The Lincoln Lawyer|lincoln lawyer
-In the Heat of the Night
 NCIS: Los Angeles|ncis la|ncis los angeles
 Psych
-Daredevil
+In the Heat of the Night
 Happy Valley
-Reno 911!|reno 911
 The Good Wife|good wife
+Daredevil
+Reno 911!|reno 911
 Perry Mason
 General Hospital
-Hill Street Blues
-Call the Midwife
 St. Denis Medical|st denis medical
+Call the Midwife
+Hill Street Blues
 Doc
 The Resident|resident
 Major Crimes
@@ -23313,27 +23313,27 @@ Law & Order: Criminal Intent|criminal intent
 CSI: Miami|csi miami
 Doc Martin
 Boston Legal
+Presumed Innocent
 Law & Order: Organized Crime|organized crime
 Luther
-Presumed Innocent
 Cagney & Lacey|cagney and lacey
-Cold Case
 Death in Paradise
+Cold Case
 Midsomer Murders
 Nurse Jackie
-Without a Trace
 Ally McBeal
+Without a Trace
 The Practice|practice
 Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
 Private Practice
 NCIS: New Orleans|ncis new orleans
-CSI: NY|csi ny
 How to Get Away with Murder
 The Good Fight|good fight
+CSI: NY|csi ny
+Kojak
+St. Elsewhere|st elsewhere
 Blindspot
 Nip/Tuck|nip tuck
-St. Elsewhere|st elsewhere
-Kojak
 Extraordinary Attorney Woo
 Numb3rs|numbers
 Emergency!|emergency
@@ -23344,15 +23344,15 @@ Gotham
 Goliath
 Doogie Howser, M.D.|doogie howser
 Lie to Me
+T.J. Hooker|tj hooker
 Person of Interest
 Brilliant Minds
-T.J. Hooker|tj hooker
 Hart of Dixie
-Twin Peaks
 Unforgotten
+Twin Peaks
 21 Jump Street
-The X-files|x-files
 Quantico
+The X-files|x-files
 Casualty
 The Killing|killing
 Inspector Morse|morse
@@ -23360,18 +23360,21 @@ She-Hulk: Attorney at Law|she-hulk|she hulk
 Vera
 FBI: Most Wanted
 Dark Winds
-Bull
+Sherlock
 The Mindy Project|mindy project
+Bull
 Night Court
 L.A. Law|la law
-Everwood
 Dragnet
+Everwood
+Scandal
 Lucifer
-Damages
 Hannibal
+Damages
 Chicago Hope
-The Knick|knick
+Murder, She Wrote|murder she wrote
 Royal Pains
+The Knick|knick
 Drop Dead Diva
 Diagnosis: Murder|diagnosis murder
 Fringe
@@ -23379,76 +23382,85 @@ Unforgettable
 Crossing Jordan
 My 600-lb Life|my 600 lb life
 Saving Hope
+Law & Order: Trial by Jury|trial by jury
 Nash Bridges
 Body of Proof
-The Bill|bill
-Law & Order: Trial by Jury|trial by jury
 Law & Order: Uk
+The Bill|bill
+The Rockford Files
 Reasonable Doubt
 Third Watch
+The Rookie: Feds
 White Collar
 Holby City
 The Night of|night of
+9-1-1: Lone Star
 Prime Suspect
-The Fall|fall
 The Night Shift|night shift
-The Bridge|bridge
 Marcus Welby, M.D.|marcus welby
+The Fall|fall
 Code Black
+The Bridge|bridge
+Heartbeat
 Quincy, M.E.|quincy
 Rookie Blue
 Watson
 Family Law
 Hunter
+Rescue Me
 A Touch of Frost|touch of frost
 Life
 Ironside
 Flashpoint
 The People's Court|peoples court
-Ballard
 Rumpole of the Bailey|rumpole
-The Following|following
-Accused
-All Rise
+Ballard
 Transplant
+All Rise
+The Following|following
 The Mod Squad|mod squad
+Accused
+iZombie
 Franklin & Bash|franklin and bash
 America's Most Wanted|americas most wanted
-American Crime Story|the people v. o.j. simpson
 Due South
 Silk Stalkings
 Silk
+American Crime Story|the people v. o.j. simpson
 The Guardian|guardian
+Magnum P.I.|magnum pi
 Prodigal Son
 Taggart
 Doctor Odyssey
 Becker
-Bosch: Legacy
-This Is Going to Hurt
 Forensic Files
+This Is Going to Hurt
+Bosch: Legacy
 For the People
 Harry's Law|harrys law
 Car 54, Where Are You?|car 54 where are you
 Judging Amy
 Wiseguy
-Trapper John, M.D.|trapper john
-The Streets of San Francisco|streets of san francisco
 Shades of Blue
+The Streets of San Francisco|streets of san francisco
+Trapper John, M.D.|trapper john
 The Doctors|doctors
 Pacific Blue
 The Commish|commish
 China Beach
-Pulse
 The Rookies|rookies
+Pulse
+NCIS: Hawai'i|ncis hawaii
 Dr. Pimple Popper|dr pimple popper
 The Untouchables|untouchables
-Medium
 Crime Story
 Rosewood
+Medium
 In Plain Sight
 Botched
 Baretta
 The First 48|first 48
+Angie Tribeca
 Your Honor
 Defending Jacob
 On Patrol: Live|on patrol live
@@ -23456,37 +23468,46 @@ Police Woman
 Chicago Justice
 Eli Stone
 Live PD|live pd
+The Glades
 Naked City
 Rescue 911
 Childrens Hospital|children's hospital
-Alert: Missing Persons Unit|alert
 Murder One
+Alert: Missing Persons Unit|alert
 Providence
 The Dr. Oz Show|dr oz
 Untold Stories of the ER|untold stories of the er
-Shark
+Criminal Minds: Beyond Borders
 On Call
-Trauma: Life in the ER|trauma life in the er
+Shark
 HawthoRNe|hawthorne
 The Paper Chase|paper chase
-Petrocelli
+Trauma: Life in the ER|trauma life in the er
 Dr. Kildare
+Petrocelli
 The Defenders|defenders
 Strong Medicine
 Ben Casey
-Raising the Bar
 Medical Center
+Raising the Bar
 Reasonable Doubts
-Judd, for the Defense|judd for the defense
 East New York
+Judd, for the Defense|judd for the defense
 Mercy
 American Crime
 Monday Mornings
 Off the Map
 Trauma
-Miami Medical
+19-2
 So Help Me Todd
+Miami Medical
 Pure Genius
+Law & Order: LA
+A Gifted Man
+Getting On
+Emily Owens, M.D.
+Three Rivers
+The Mob Doctor
 """, """
 Friends
 Seinfeld
