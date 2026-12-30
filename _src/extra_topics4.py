@@ -1920,201 +1920,697 @@ Garden bench
 Sun lounger
 """, ['Name a piece of furniture'], MIX)
 simple('river', """
+Mississippi
+Colorado
+Nile
 Missouri
 Ohio
-Colorado
-Mississippi
-Nile
-Danube
 Amazon
-Ganges
 Thames
-Arkansas
-Rhine
 Hudson
+Danube
 Rio Grande
-Yukon
+Ganges
 Yangtze
-Red
-Columbia
+Rhine
 Seine
-Congo
-Volga
-Jordan
 Potomac
+Columbia
+Yukon
+Arkansas
+Congo
+Jordan
+Red
 Euphrates
+Volga
+Mekong
+Snake
+Tennessee
 Indus
 Yellow|huang he
-Mekong
-York
-Snake
-St. Lawrence|saint lawrence
 Tigris
-Illinois
 Zambezi
-Kentucky
-Niger
-Susquehanna
-Tennessee
 Delaware
+St. Lawrence|saint lawrence
+Niger
+James
+Susquehanna
+York
+Chattahoochee
 Elbe
 Tiber
 Po
-Dan
 Orinoco
-Chattahoochee
-James
-Wisconsin
-Mackenzie
-Detroit
-San Antonio
-Loire
-Fox
-Murray
 Brazos
-Chicago
-Avon
-Connecticut
-Des Moines
-Cumberland
+Illinois
+Loire
 Shenandoah
+Mackenzie
+Dan
+Connecticut
+Cumberland
+Murray
+Kentucky
 Charles
-Schuylkill
-Allegheny
 Platte
-Harlem
-Cuyahoga
+Allegheny
 Sacramento
-New River|new
-Ottawa
-Spokane
-Wabash
 Savannah
-Green
-St. Croix
-Canadian
-Sabine
-Kissimmee
-Bear
-Niagara
-Monongahela
-Willamette
+Avon
+Chicago
+Schuylkill
+New River|new
+Cuyahoga
 Rappahannock
-Yellowstone
+Niagara
+Wabash
+Willamette
+San Antonio
 Pamunkey
-Pearl
-Bighorn
-East River
-Pecos
+Yellowstone
+Wisconsin
+Monongahela
 Suwannee|swanee
-St. Johns|saint johns
+Detroit
+Kissimmee
+Pecos
+Des Moines
+Fox
+Sabine
+Canadian
 Cape Fear
-Rhône|rhone
-French Broad
-Severn
-Brahmaputra
-Trinity
-Truckee
-Vistula
+St. Johns|saint johns
+Harlem
+Pearl
 Anacostia
-Dnieper
+French Broad
 Roanoke
-Kanawha
-Douro
+St. Croix
+Green
 Elizabeth
+East River
+Trinity
+Spokane
+Kanawha
 Mattaponi
-Fraser
-Penobscot
+Ottawa
 Nueces
-Rubicon
-Amur
 Neuse
-Yenisei
 Guadalupe
-Tagus
-Rock
-Salt
-St. Clair
-Chickahominy
-Appomattox
-Ebro
+Bear
 Patapsco
+Bighorn
+Truckee
 Catawba
-Don
-Ob
-Gila
-Rivanna
+Rock
+Penobscot
+St. Clair
 Apalachicola
-Clinch
-Oder
+Río de la Plata|rio de la plata|river plate
 Patuxent
-Limpopo
-Mohawk
+Narmada
+Amu Darya|oxus
+Godavari
+Fraser
 Kansas|kaw
+Salt
+Mohawk
+Severn
+Rhône|rhone
+Meuse|maas
 Minnesota
-Paraná|parana
-Holston
-Nansemond
-Shannon
-Russian
-Lena
-Clyde
-Merrimack
-Santee
+Vltava|moldau
+Yamuna
+Gila
+Los Angeles
+Kaveri|cauvery
+White Nile
 Alabama
-Han
-Ural
+Moselle
+Merrimack
+Russian
+Blue Nile
+Clinch
+Krishna
+Vistula
+Chenab
+Douro
+Sutlej
 Tombigbee
-Ashley
-Housatonic
+Tisza
+Beas
+Dnieper
+Holston
 Yazoo
-Cooper
-Yadkin
+Jhelum
+Nansemond
+Sava
+Trent
+Brahmaputra
+Syr Darya
+Dniester
+Housatonic
+Tagus
+Guadalquivir
 Genesee
+Mersey
+Spree
+Ebro
+Santee
 Klamath
-Kennebec
-Yalu
-Bow
+Okavango
+Hooghly
+Isar
+Shannon
 American
-Cowpasture
-Maury
-Gauley
-Irrawaddy
-Greenbrier
-Liffey
-Chao Phraya
+Kennebec
+Amur
+Main
+Yenisei
+Clyde
+Scheldt
+Moskva|moscow river
+Bow
+Atchafalaya
+Don
+Ravi
+Oder
+Blackwater
+Wye
+Irtysh
+Ob
+Tyne
+Neva
+Ashley
+Cooper
+Chickahominy
+Neman
+Ouse
+Yadkin
+Daugava
 Madison
-Republican
-Arno
+Somme
+Appomattox
+Tumen
+Lena
+Aare
 Humboldt
-Cimarron
+Tay
+Ural
+Orontes
+Weser
+Liffey
+Limpopo
+Kern
+Inn
 Rogue
-Garonne
+Drava
+Rubicon
+Adige
+Aras|araxes
+Mystic
+Bug
+Paraná|parana
 Salmon
+Virgin
+Han
+Maritsa
+Medway
+Tees
+Republican
+Kura
+Garonne
+White
+Neckar
+Saône|saone
+Arno
+Cam
+Irrawaddy
+South Platte
 Peace
-Orange
-Saskatchewan
 Deschutes
-Niobrara
-Iowa
-Rio Negro
+Yarra
+Yalu
+Neretva
+Wolf
+Salween
+Kızılırmak|kizilirmak
+Chao Phraya
+Saskatchewan
+Grand
+Gambia
+Vardar
+Cimarron
+Tamar
+Angara
+Drina
+Volta
+St. Marys
+Marne
+Tweed
+San Joaquin
+Miami|great miami
+Pasig
+Vaal
+Tallahatchie
+Santa Ana
+Swan
+Brisbane
+Youghiogheny
+Kama
+Clark Fork
+Scioto
+Litani
+Orange
 Athabasca
+Nelson
+Frio
+North Platte
+Forth
+Saint John|st. john
 Powder
-Yakima
+Raritan
+Little Bighorn
+Musi
+Spey
+Huai
+Helmand
+Oka
+Pee Dee
+Kootenay|kootenai
+San Juan
+Boyne
+Murrumbidgee
+Maumee
+Prut
+Havel
+Gauley
+Staunton
+Rio Negro
+Bronx
+Passaic
+Rivanna
+Deep
+Songhua
+Piave
+Copper
+Terek
+Kabul
+Hawkesbury
+Guadiana
+Morava
+Karun
+Owens
+Omo
+Ouachita
+Ubangi
+Essequibo
+Sakarya
+Dvina
+Milk
+Flint
 Magdalena
+St. Joseph
 Senegal
-Skagit
+Niobrara
+Kagera
+Taedong
+Dordogne
+Kuban
+Wear
+Saale
+Lualaba
+Sumida
+Shinano
+Waikato
+Black Warrior
+Ucayali
+Marañón|maranon
+Pechora
+Altamaha
 Paraguay
+São Francisco|sao francisco
+Awash
+Sepik
+Salinas
+Exe
+Brandywine
+Androscoggin
+Fly
+Iowa
+Perfume
+Tana
+Eel
+San Gabriel
+Yakima
+Warta
+Coosa
+Lehigh
+Chari
+Devils
+Greenbrier
+Olt
 Darling
-Jefferson
-Gallatin
-Boise
-Clearwater
+Shebelle
+Merced
+Minho|miño
+Humber
+Saigon
+Ticino
+Piscataqua
+Buffalo
+Bann
+Little Colorado
+Kolyma
+Kamo
+Skagit
+Usk
+Tug Fork
+Duck
+Assiniboine
+Whanganui
+Big Sioux
+Snowy
+Current
+Kankakee
+Ems
+Citarum
+Richelieu
+Osage
+Jubba
+Benue
+Lee
+Hackensack
+Lagan
+Kuskokwim
+Feather
+Ord
+Churchill
+Göta|gota
+Licking
+Neches
+Reuss
 Uruguay
+Nakdong
+Saguenay
+Cowpasture
+Mojave
+Liao
+Kings
+Cache la Poudre|poudre
 Madeira
+Maury
+Duwamish
+Slave
+Meramec
 Xingu
+Mobile
+Verde
+Taff
+Ocmulgee
+Oise
+Kapuas
+Foyle
+Red Deer
+Hiwassee
+Usumacinta
+Santa Cruz
+Todd
+Tugela
+Derwent
+Cagayan
+Glomma
+Little Miami
+Barrow
+Little Tennessee
+Volkhov
+Narva
+Muskingum
+Cahaba
+Animas
+Jefferson
+Balsas
+Gunnison
+Thompson
+Skeena
+Oconee
+Tocantins
+Rideau
+Chagres
+Xiang
+Sangamon
+Qu'Appelle|quappelle
+Blackstone
+Pend Oreille
+San Marcos
+Owyhee
+Big Sandy
+Stanislaus
+Verdigris
+Tone
+Smith
+Tanana
+Juniata
+Fitzroy
+Boise
+Saco
+Yarmouk
+Napo
+Stikine
+Pigeon
+Torne
+Solo
+Yuba
+Gallatin
+Umpqua
+Tuolumne
+Purgatoire
+Liard
+Big Thompson
+Clearwater
+Rainy
+Broad
+Credit
+Xi
+Hai
+Tippecanoe
+Tapajós|tapajos
+Lot
+Comal
+Tar
+Pedernales
+San Jacinto
+Purus
+Pascagoula
+Tarn
+Nolichucky
+Olentangy
+Yampa
+Yodo
+Putumayo
+Cheyenne
+Atbara
+Madre de Dios
+Atrato
+Puyallup
+Black
+Kalamazoo
+San Pedro
+Suir
+Rufiji
+St. Francis
+Flathead
+Ogeechee
+Cunene|kunene
+Tygart
+Smoky Hill
+Kaskaskia
+Clutha
+Wind
+Corrib
+Cowlitz
+Mahoning
+Yaqui
+Japurá|japura
+Cheat
+Tonlé Sap|tonle sap
+Carson
+Svir
+Rapidan
+Isère|isere
+Neosho|grand river
+Elwha
+Sevier
+Washita
+Cauca
+Medina
+Albany
+Kasai
+Lachlan
+Tuscarawas
+Tallapoosa
+Sweetwater
+Saluda
+Chama
+Chehalis
+Bío Bío|bio bio
+Edisto
+Little Missouri
+Llano
+Araguaia
+Gasconade
+Mahakam
+Muskegon
+John Day
+Belle Fourche
+Winooski
+Min
+Anadyr
+Dolores
+Congaree
+Indigirka
+Waccamaw
+Choptank
+Pilcomayo
+Bitterroot
+Farmington
+Weber
+Ruvuma
+Winnipeg
+Cache
+Charente
+Susitna
+Napa
+Volturno
+Jialing
+Sandusky
+Calcasieu
+Haw
+Clarion
+Christina
+Adour
+Big Black
+Demerara
+Nisqually
+Var
+Marias
+Laramie
+Hoh
+Provo
+Pánuco|panuco
+Miramichi
+Grijalva
+Nass
+Souris
+Nore
+Júcar|jucar
+Big Muddy
+Blanco
+Elk
+Conchos
+Lerma
+Chowan
+Musselshell
+Ausable
+Payette
+Big Blue
+Segura
+Monocacy
+Oswego
+Juruá|jurua
+Chemung
+Restigouche
+Motagua
+Suriname
+Kemijoki
+Beaver
+Conemaugh
+Wateree
+Quinnipiac
+Beni
+Loup
+Guyandotte
+Concho
+Tongue
+Pamlico
+Walker
+Chenango
+Satilla
+Gatineau
+Caroní|caroni
+Kiskiminetas
+Raquette
+Porcupine
+Kokosing
+Koyukuk
+Coco
+Deerfield
+Rio Puerco
+Snohomish
+Pajaro
+Occoquan
+Agusan
+Wenatchee
+Petaluma
+Saint-Maurice|st. maurice
+Skykomish
+Gan
+Moose
+Naugatuck
+Judith
+Lempa
+Daly
+Salado
+Mamoré|mamore
+Wu
+Oswegatchie
+Bermejo
+Chester
+Elkhorn
+Nanticoke
+Pocomoke
+Saline
+Brantas
+Powell
+Pawtuxet
+Wichita
+Bill Williams
+Guaviare
+Kiamichi
+Coal
+Knife
+Fuerte
+Hatchie
+Meta
+San Miguel
+Maipo
+Onega
+Oulujoki
+Okanagan|okanogan
+Meherrin
+Duchesne
+Price
+Sankuru
+Obion
+Lamoille
 The River Kwai|kwai|river kwai
+Bad
 The River Styx|styx|river styx
+Quinault
+Nottoway
+Heart
+Lavaca
+Yalobusha
+Dee
+Apure
+Ocoee
+Bluestone
+Solomon
+Tioga
+Unadilla
+Mezen
+Cannonball
+Jemez
 """, ['Name a river'], GEO)
 simple('got', """
 Jon Snow|jon|aegon
