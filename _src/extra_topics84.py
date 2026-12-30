@@ -23216,197 +23216,392 @@ _rare_turn('Name a song with a city, state or country in the title', 'Music', 'd
 Hotel California
 Sweet Home Alabama
 Take Me Home, Country Roads|country roads|take me home country roads
-Houston
 Africa
-California Dreamin'|california dreamin|california dreaming
-Kokomo
-Empire State of Mind
 New York, New York|new york new york
+Empire State of Mind
+California Dreamin'|california dreamin|california dreaming
+Houston
+Kokomo
 Party in the U.S.A.|party in the usa
-San Francisco (Be Sure to Wear Flowers in Your Hair)|san francisco
-California Love
 Georgia on My Mind
+California Love
 California Gurls|california girls
-Walking in Memphis
 Born in the U.S.A.|born in the usa
+Walking in Memphis
+San Francisco (Be Sure to Wear Flowers in Your Hair)|san francisco
 Werewolves of London
-New York City
-Tennessee Whiskey
 Waterloo
-Wichita Lineman
-Atlanta
+Midnight Train to Georgia
+Tennessee Whiskey
 Back in the U.S.S.R.|back in the ussr
 Kashmir
-Midnight Train to Georgia
+Wichita Lineman
 Havana
-China Girl
 Streets of Philadelphia
-Ohio
-Baltimore
-Boston
+China Girl
 Philadelphia Freedom
+Ohio
 Vienna
-Georgia
-Gary, Indiana|gary indiana
 Barcelona
-Indiana
-Hawaii
+Atlanta
 London Calling
-The Devil Went Down to Georgia|devil went down to georgia
-Omaha
-Folsom Prison Blues
-Amarillo by Morning
-Colorado
-Ventura Highway
-Californication
+Georgia
+New York City
 Kansas City
 Carolina in My Mind
-Texas Hold 'Em|texas hold em
-Sweet Home Chicago
 Viva Las Vegas
-Fairytale of New York
-Dani California
+Sweet Home Chicago
+Amarillo by Morning
+Folsom Prison Blues
+Texas Hold 'Em|texas hold em
+Californication
+Ventura Highway
 Detroit Rock City
+The Devil Went Down to Georgia|devil went down to georgia
+Boston
+Baltimore
 Miami
+Dani California
+Gary, Indiana|gary indiana
+Indiana
 By the Time I Get to Phoenix
+Budapest
+Omaha
+Fairytale of New York
+California
+Hawaii
+Colorado
+I Left My Heart in San Francisco
+Chattanooga Choo Choo
+Jackson
+Beverly Hills
+All My Ex's Live in Texas|all my exs live in texas
+Atlantic City
+Hollywood
+Galveston
+I Love L.A.|i love la
+Do You Know the Way to San Jose
+Going to California
+Coming to America
+Paris
+New York State of Mind
+No Sleep till Brooklyn
+L.A. Woman|la woman
+America the Beautiful
+Santa Monica
+My Old Kentucky Home
+Zimbabwe
+Moscow
+Tokyo
 India
 Japan
-Tokyo
-Zimbabwe
-Coming to America
-Budapest
-Moscow
-Vietnam
-California
-Atlantic City
-Chattanooga Choo Choo
-Spain
-Jackson
-I Left My Heart in San Francisco
-Beverly Hills
-America the Beautiful
 O Canada
-Hollywood
-Jerusalem
-Mesopotamia
-Bangkok|one night in bangkok
-All My Ex's Live in Texas|all my exs live in texas
-The Girl from Ipanema|girl from ipanema
-I Love L.A.|i love la
-Galveston
-Do You Know the Way to San Jose
 Kids in America
-Louisiana
-Copacabana
-New York State of Mind
-Going to California
-No Sleep till Brooklyn
-Casablanca
-God Bless America
-Don't Cry for Me Argentina|dont cry for me argentina
-The Yellow Rose of Texas|yellow rose of texas
-Kathmandu|katmandu
-Paris
-My Old Kentucky Home
-L.A. Woman|la woman
-El Paso
-Surfin' U.S.A.|surfin usa
-Santa Monica
-Idaho
+The Girl from Ipanema|girl from ipanema
 Hollywood Nights
-Istanbul (Not Constantinople)|istanbul
-Albuquerque
-Luckenbach, Texas|luckenbach texas
-Allentown
-Meet Me in St. Louis|meet me in st louis
+The Yellow Rose of Texas|yellow rose of texas
+Vietnam
+El Paso
+Spain
+God Bless America
 Malibu
-God Bless the U.S.A.|god bless the usa
+Copacabana
+Allentown
+Bangkok|one night in bangkok
 Florida!!!|florida
+Surfin' U.S.A.|surfin usa
 Memphis
-St. Louis Blues|st louis blues
-America
-Big in Japan
-Okie from Muskogee
-Iowa
-Kentucky Rain
+Don't Cry for Me Argentina|dont cry for me argentina
+Albuquerque
+Jerusalem
+Luckenbach, Texas|luckenbach texas
 Waking Up in Vegas
-Chicago
-Rainy Night in Georgia
+Mesopotamia
+Kentucky Rain
+Okie from Muskogee
 Jersey Girl
+Chicago
 Massachusetts
-Oklahoma!|oklahoma
-Living in America
-Stranger in Moscow
-Scotland the Brave
+Rainy Night in Georgia
+America
+God Bless the U.S.A.|god bless the usa
 Blue Moon of Kentucky
+Istanbul (Not Constantinople)|istanbul
+Casablanca
+Oklahoma!|oklahoma
+Louisiana
+Kathmandu|katmandu
+Living in America
 Tennessee
-Panama
+Big in Japan
+Manchester, England
 Miami 2017
-Sweet Virginia
 Key Largo
-Galway Girl
+Idaho
+Scotland the Brave
+Sweet Virginia
+Stranger in Moscow
 Carolina
+Scarborough Fair
+Panama
+Meet Me in St. Louis|meet me in st louis
+St. Louis Blues|st louis blues
 Deep in the Heart of Texas
-Mississippi Queen
+Iowa
 Cleveland Rocks
-Rio
+Portland, Maine
+Galway Girl
+Theme from New York, New York
 Manhattan
-London Bridge
+Rio
+Paris, Texas
 Tulsa Time
+London Bridge
+Flower of Scotland
+It's a Long Way to Tipperary|its a long way to tipperary|long way to tipperary
 The Boy from New York City
+I Took a Pill in Ibiza
+San Bernardino
 Blame Canada
+Mississippi Queen
 Pennsylvania 6-5000
 Brazil
+City of New Orleans
+California English
+La Grange
+The Fields of Athenry|fields of athenry
 Louisiana Saturday Night
+Hollywood's Bleeding
 Alaska
+Woodstock
+I'm Shipping Up to Boston|shipping up to boston
+Holiday in Cambodia
+Alabama Song
 Autumn in New York
+Breakfast in America
 Kingston Town
+New York Groove
+Is This the Way to Amarillo|amarillo
+Streets of Laredo
 Detroit City
 Texas
-Tallahassee Lassie
-North to Alaska
-Brooklyn
-Tennessee Waltz
+Battle of New Orleans|the battle of new orleans
 Tijuana Taxi
+North to Alaska
+London Bridge Is Falling Down
+Lodi
+The Night Chicago Died|night chicago died
+Tennessee Waltz
+China in Your Hand
 Babylon
-R.O.C.K. in the U.S.A.|rock in the usa
+China Grove
+Tallahassee Lassie
 Goodnight Saigon
+First We Take Manhattan
+United States of Whatever
+Brooklyn
+R.O.C.K. in the U.S.A.|rock in the usa
+This Is America
 Private Idaho
-Dallas
-San Antonio Rose
-Saginaw, Michigan|saginaw michigan
-Montana
-Marrakesh Express
-Arizona
-So Long, London|so long london
-Jamaica Farewell
-Take Me Back to Tulsa
-Mexico
-Mississippi
-April in Paris
-Bali Ha'i|bali hai
-Blue Hawaii
-Amsterdam
-China
-Down in New Orleans
-Belfast
-Stars Fell on Alabama
-Nebraska
-Kentucky Woman
-I Love Paris
-Moonlight in Vermont
-Arrivederci Roma
-Vegas
-Alabama
-Australia
-London Boy
-Leaving Las Vegas
-Portland, Oregon|portland oregon
-Delaware
-Carolina Girls
+A Night in Tunisia
 Tennessee Christmas
 Christmas in New Orleans
+Dallas
+San Antonio Rose
+Miss Sarajevo
+Winchester Cathedral
+Ferry Cross the Mersey
+Miami Vice Theme
+Montana
+Cambodia
+Marrakesh Express
+Austin
+Arizona
+Memphis, Tennessee
+Ecuador
+Please Come to Boston
+Saginaw, Michigan|saginaw michigan
+New York Mining Disaster 1941
+So Long, London|so long london
+California King Bed
+Jamaica Farewell
+New York Minute
+Amerika
+Hong Kong Garden
+Mississippi
+Bomb Iran
+Tennessee Orange
+The Only Living Boy in New York|only living boy in new york
+Bali Ha'i|bali hai
+Mexico
+Straight Outta Compton
+Belfast Child
+Native New Yorker
+April in Paris
+To Live and Die in L.A.|to live and die in la
+The Little Old Lady (from Pasadena)|little old lady from pasadena
+Buffalo Gals
+New York City Cops
+Welcome to New York
+Amsterdam
+California Sun
+Jerusalem of Gold
+Rotterdam (or Anywhere)|rotterdam
+China
+Moscow Nights
+Callin' Baton Rouge|calling baton rouge
+Belfast
+Night Boat to Cairo
+Flying Down to Rio
+Streets of Bakersfield
+Blue Hawaii
+Hollywood Swinging
+Woman from Tokyo
+Brooklyn Baby
+Holland, 1945|holland 1945
+Going Back to Cali
+California Soul
+Kyoto
+Indiana Wants Me
+Say Goodbye to Hollywood
+Take Me Back to Tulsa
+Warszawa
+Heaven or Las Vegas
+Stars Fell on Alabama
+Back in the U.S.A.|back in the usa
+Nebraska
+Carry Me Back to Old Virginny
+Free Man in Paris
+Welcome to Atlanta
+Kentucky Woman
+Hooray for Hollywood
+Leningrad
+Down in New Orleans
+China Cat Sunflower
+Brighton Rock
+Charleston
+Zanzibar
+Granada
+Montego Bay
+Texas Flood
+Moonlight in Vermont
+New York City Boy
+San Franciscan Nights
+Farewell to Nova Scotia
+I Love Paris
+Vegas
+An Englishman in New York|englishman in new york
+Barbados
+Alabama
+Tennessee Flat Top Box
+Galway Bay
+Chicago (That Toddlin' Town)
+Anchorage
+Arrivederci Roma
+(I've Got a Gal in) Kalamazoo|i've got a gal in kalamazoo|kalamazoo
+You're the Reason God Made Oklahoma
+Tennessee Stud
+Peru
+Leaving Las Vegas
+Vienna Calling
+Nashville Cats
+London Boy
+Mozambique
+Louisiana Woman, Mississippi Man
+Australia
+Corpus Christi Bay
+England Swings
+Seattle
+Panic in Detroit
+If You're Gonna Play in Texas (You Gotta Have a Fiddle in the Band)|if you're gonna play in texas
+Rome Wasn't Built in a Day
+Key West Intermezzo (I Saw You First)|key west intermezzo
+Amarillo Sky
+Good Morning Baltimore
+Hiroshima
+Abilene
+Is Anybody Goin' to San Antone|is anybody going to san antone
+Youngstown
+Bel Air
+New Orleans
+Wonderful Copenhagen
+God Blessed Texas
+Leaving New York
+Only in America
+London Town
+Portland, Oregon|portland oregon
+Calcutta
+Mississippi Mud
+All the Way to Reno (You're Gonna Be a Star)|all the way to reno
+Delaware
+Streets of Baltimore
+Durham Town (The Leavin')|durham town
+Birmingham
+Oklahoma Hills
+The Last Time I Saw Paris|last time i saw paris
+Tennessee River
+London's Burning
+Shuffle Off to Buffalo
+San Francisco Bay Blues
+Do You Know What It Means to Miss New Orleans?|do you know what it means to miss new orleans
+LA Devotee|l.a. devotee
+By the Time I Get to Arizona
+Walking to New Orleans
+Pennsylvania Polka
+Memphis Soul Stew
+Nagasaki
+Pretty Vegas
+My Home's in Alabama
+Ooh Las Vegas
+Mississippi Girl
+Alabama Getaway
+Mendocino County Line
+Jamaica Say You Will
+California Nights
+Jamaica Mistaica
+Does Fort Worth Ever Cross Your Mind
+Los Angeles
 The Phony King of England|phony king of england
+Acapulco
+L.A. International Airport
+El Paso City
+Made in America
+Waltz Across Texas
+Carolina Girls
+Manila
+Ohio (Come Back to Texas)
+Little Rock
+Salt Lake City
+Wild Montana Skies
+Guadalajara
+Lisbon Antigua
+Cincinnati, Ohio
+Carolina Moon
+Texas Tornado
+Texas (When I Die)
+Johannesburg
+Valencia
+Iowa Stubborn
+Norway
+Blue Kentucky Girl
+Tokyo Joe
+California Waiting
+Sioux City Sue
+Santa Fe
+Miles and Miles of Texas
+Houston (Means I'm One Day Closer to You)
+London
+San Antonio Stroll
+Ibiza
+Tokyo Storm Warning
+Georgia Peaches
+Laredo
+Manchester
+Shanghai Breezes
+Costa Rica
+Buenos Aires
+Miss America
+Kansas City Star
 """, """
 Billie Jean
 Thriller
