@@ -1438,175 +1438,621 @@ Ice cream truck
 Forklift
 """, ['Name a way to get from place to place (a vehicle or other mode of transportation)'], MIX)
 simple('bridge', """
-Panama Canal
 Golden Gate Bridge|golden gate
+Brooklyn Bridge
+Panama Canal
 Hoover Dam
 Suez Canal
-Brooklyn Bridge
-Channel Tunnel|chunnel|eurotunnel
 London Bridge
-Erie Canal
 Tower Bridge
-Three Gorges Dam
+Channel Tunnel|chunnel|eurotunnel
+Erie Canal
+Chesapeake Bay Bridge-Tunnel|chesapeake bay bridge tunnel|bay bridge tunnel|cbbt
 Bay Bridge|chesapeake bay bridge|san francisco oakland bay bridge
 George Washington Bridge|gw bridge|gwb
-Verrazzano-Narrows Bridge|verrazano|verrazzano
 Sydney Harbour Bridge|sydney harbor bridge
-Chesapeake Bay Bridge-Tunnel|chesapeake bay bridge tunnel|bay bridge tunnel|cbbt
-Grand Canal|venice canals|canals of venice
-Lake Pontchartrain Causeway|pontchartrain causeway|causeway
+Three Gorges Dam
+Verrazzano-Narrows Bridge|verrazano|verrazzano
 Mackinac Bridge|mackinac
-Sunshine Skyway Bridge|sunshine skyway
-Tacoma Narrows Bridge|tacoma narrows|galloping gertie
-Big Dig|ted williams tunnel
-Seven Mile Bridge
-Verrazzano Bridge
-Love Canal
-Ponte Vecchio
-Manhattan Bridge
 Holland Tunnel
 Lincoln Tunnel
-Aswan Dam|aswan
-Tappan Zee Bridge|tappan zee
-Grand Coulee Dam|grand coulee
-Queensboro Bridge|59th street bridge|queensboro
-Intracoastal Waterway|intracoastal
-Bridge of Sighs
+Manhattan Bridge
+Seven Mile Bridge
+Sunshine Skyway Bridge|sunshine skyway
+Lake Pontchartrain Causeway|pontchartrain causeway|causeway
+Big Dig|ted williams tunnel
+Ponte Vecchio
 Rialto Bridge|rialto
-Bridge on the River Kwai|river kwai
-Glen Canyon Dam|glen canyon
+Queensboro Bridge|59th street bridge|queensboro
+Aswan Dam|aswan|aswan high dam
+Grand Coulee Dam|grand coulee
+Verrazzano Bridge
+Love Canal
+Tacoma Narrows Bridge|tacoma narrows|galloping gertie
 Williamsburg Bridge
-Welland Canal
+Glen Canyon Dam|glen canyon
 New River Gorge Bridge|new river gorge
-Millau Viaduct|millau
-Soo Locks
-Oresund Bridge|oresund
-Charles Bridge
-Forth Bridge|firth of forth
-Triborough Bridge|rfk bridge|triborough
-Corinth Canal
-Ambassador Bridge
+Intracoastal Waterway|intracoastal
 Edmund Pettus Bridge|selma bridge|pettus
-Confederation Bridge
-Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
-Itaipu Dam|itaipu
-Rainbow Bridge
+Welland Canal
+Soo Locks
 Hampton Roads Bridge-Tunnel|hampton roads bridge tunnel|hrbt
-Millennium Bridge
-Stari Most|mostar bridge
-Bosphorus Bridge
-Kiel Canal
+Bridge on the River Kwai|river kwai
+Triborough Bridge|rfk bridge|triborough
+Brooklyn-Battery Tunnel|battery tunnel|hugh carey tunnel
+Ambassador Bridge
+Millau Viaduct|millau
+Charles Bridge
 Benjamin Franklin Bridge|ben franklin bridge
-Clifton Suspension Bridge
 Lions Gate Bridge|lions gate
 Ravenel Bridge|arthur ravenel|cooper river bridge
-Pont Neuf
+Confederation Bridge
+Millennium Bridge
+Oresund Bridge|oresund
+Forth Bridge|firth of forth
 C&O Canal|chesapeake and ohio canal
-Humber Bridge
+Itaipu Dam|itaipu
+Bosphorus Bridge
 Royal Gorge Bridge|royal gorge
-25 de Abril Bridge
-Akashi Kaikyo Bridge|akashi
-Eisenhower Tunnel
+Corinth Canal
 Zakim Bridge|zakim
 Peace Bridge
-Gotthard Tunnel|gotthard base tunnel
-Bonneville Dam
-Detroit-Windsor Tunnel
-Vajont Dam
+Pont Neuf
+Stari Most|mostar bridge
 Delaware Memorial Bridge
-Mont Blanc Tunnel
-Bixby Bridge|bixby creek bridge
+Bonneville Dam
+Kiel Canal
+Detroit-Windsor Tunnel
+Eisenhower Tunnel
 Cape Cod Canal
+Gotthard Tunnel|gotthard base tunnel
+Clifton Suspension Bridge
+Mont Blanc Tunnel
+Akashi Kaikyo Bridge|akashi
 Woodrow Wilson Bridge|wilson bridge
 Coronado Bridge
-Arlington Memorial Bridge|memorial bridge
-St. Francis Dam
-Baltimore Harbor Tunnel|harbor tunnel|fort mchenry tunnel
-Grand Ethiopian Renaissance Dam
-Roebling Bridge|roebling
-Iron Bridge
-Vasco da Gama Bridge
-Key Bridge|francis scott key bridge
-Astoria-Megler Bridge
-Westminster Bridge
-Oroville Dam
-Monitor-Merrimac Bridge-Tunnel|monitor merrimac
-Tarbela Dam
-Seikan Tunnel
-Throgs Neck Bridge|throgs neck
-Vincent Thomas Bridge
-Canal du Midi
-Capilano Suspension Bridge|capilano
-Rideau Canal
-Hell Gate Bridge|hell gate
-Whitestone Bridge
-Cu Chi tunnels|cu chi
-Teton Dam
-Eads Bridge
-Menai Bridge
-Walt Whitman Bridge
-Dismal Swamp Canal|dismal swamp
-Manchester Ship Canal
-St. Johns Bridge|johns
-James River Bridge
+Humber Bridge
+Bixby Bridge|bixby creek bridge
+25 de Abril Bridge
 Midtown Tunnel|queens midtown tunnel
-Thames Tunnel
-Kariba Dam
-Shasta Dam
-Kosciuszko Bridge
+Arlington Memorial Bridge|memorial bridge
+Roebling Bridge|roebling|roebling suspension bridge|john a. roebling suspension bridge
+Baltimore Harbor Tunnel|harbor tunnel|fort mchenry tunnel
+Vasco da Gama Bridge
+Westminster Bridge
+Iron Bridge
+Bridge of Sighs
+Oroville Dam
+Astoria-Megler Bridge
+Monitor-Merrimac Bridge-Tunnel|monitor merrimac
+Mosul Dam
+Ram Setu|adam's bridge
+Throgs Neck Bridge|throgs neck
+Falkirk Wheel
+Saint Lawrence Seaway|st. lawrence seaway
+Vincent Thomas Bridge
+Vajont Dam
+Pont du Gard
+Howrah Bridge
+Grand Ethiopian Renaissance Dam
+Hong Kong–Zhuhai–Macau Bridge|hong kong-zhuhai-macau bridge|hzmb
+Capilano Suspension Bridge|capilano
+Chenab Rail Bridge|chenab bridge
+Danyang–Kunshan Grand Bridge|danyang-kunshan grand bridge
+St. Francis Dam
+1915 Çanakkale Bridge|canakkale bridge
+Crimean Bridge|kerch bridge
+I-35W Mississippi River bridge|i-35w bridge
+Fehmarn Belt Tunnel|fehmarnbelt tunnel
+Whitestone Bridge
+Bhakra Dam|bhakra nangal dam
+Strait of Messina Bridge
+Glenfinnan Viaduct|harry potter bridge
+Thames Barrier
+Hell Gate Bridge|hell gate
+Aqueduct of Segovia
+Dartford Crossing|dartford tunnel|queen elizabeth ii bridge
+Tarbela Dam
+Great Belt Bridge|storebælt bridge
+Rhine–Main–Danube Canal|main-danube canal
+Pontcysyllte Aqueduct
+Canal du Midi
+Tehri Dam
+Hirakud Dam
+Ludendorff Bridge|bridge at remagen|remagen bridge
+Los Angeles Aqueduct
+Rideau Canal
+Grand Union Canal
+Dom Luís I Bridge|dom luis bridge|ponte luis i
+Menai Bridge
+Eads Bridge
+Pamban Bridge
+Brenner Base Tunnel
+Sardar Sarovar Dam
+Volga–Don Canal|volga-don canal
+Pelješac Bridge|peljesac bridge
+Farakka Barrage
+Afsluitdijk
+St. Johns Bridge|johns
+Széchenyi Chain Bridge|chain bridge budapest|szechenyi chain bridge
+Grand Canal|venice canals|canals of venice
+White Sea–Baltic Canal|white sea canal|belomorkanal
+Walt Whitman Bridge
+Overseas Highway
+Severn Bridge
+Ribblehead Viaduct
+Manchester Ship Canal
+Bastei Bridge
+Kinzua Bridge
+Seikan Tunnel
+Teton Dam
+Mike O'Callaghan–Pat Tillman Memorial Bridge|hoover dam bridge|pat tillman bridge
+Dismal Swamp Canal|dismal swamp
+Quebec Bridge|pont de québec
 Richmond-San Rafael Bridge
-Blue Water Bridge
+Nagarjuna Sagar Dam
+Gowanus Canal
+Stone Arch Bridge
+Caledonian Canal
+Atal Tunnel|rohtang tunnel
+Indira Gandhi Canal
+Kosciuszko Bridge
+Table Rock Dam
+Kariba Dam
+King Fahd Causeway
+Samuel Beckett Bridge
+Evergreen Point Floating Bridge|520 bridge
+Puente Nuevo
+Forth Road Bridge
+Pont Alexandre III
+Trent–Severn Waterway|trent-severn waterway
+Atchafalaya Basin Bridge
+Bandra–Worli Sea Link|bandra-worli sea link|sea link
 Bayonne Bridge
-Carquinez Bridge
-Pulaski Skyway
-Chain of Rocks Bridge
-Chain Bridge
-South Fork Dam|johnstown dam
-Nickel Bridge|boulevard bridge
-Huguenot Bridge
-Outerbridge Crossing
-Laerdal Tunnel
-Goethals Bridge
-Newport Bridge|pell bridge
-Crescent City Connection
-Deception Pass Bridge|deception pass
-High Bridge
-Longfellow Bridge
-Sagamore Bridge
-Moffat Tunnel
-Hoosac Tunnel
-Blackwall Tunnel
-Fort Peck Dam
-Dames Point Bridge
-Huey P. Long Bridge
-Talmadge Bridge
-Bourne Bridge
-Simplon Tunnel
-Parker Dam
-Gordie Howe Bridge
-Hernando de Soto Bridge
-Garrison Dam
-Fontana Dam
-Sidney Lanier Bridge
-Rickenbacker Causeway
-Anton Anderson Memorial Tunnel|whittier tunnel
-Roosevelt Dam
-Norris Dam
-Caldecott Tunnel
-Bridge of Lions
-Fort Pitt Tunnel
-Wilson Dam
+Prince of Wales Bridge|second severn crossing
+Shasta Dam
 O'Shaughnessy Dam|hetch hetchy
+Nihonbashi
+Istanbul Canal|kanal istanbul
+Blue Water Bridge
+Pulaski Skyway
+Regent's Canal
+Carquinez Bridge
+Mangla Dam
+Hezekiah's Tunnel|siloam tunnel
+Rainbow Bridge (Tokyo)|tokyo rainbow bridge
+Rion–Antirion Bridge|rio-antirrio bridge|rion-antirion bridge
+Chain of Rocks Bridge
+Chapel Bridge|kapellbrücke
+Nicaragua Canal
+Bloor Viaduct|prince edward viaduct
+Chicago Sanitary and Ship Canal
+Glienicke Bridge|bridge of spies
+Cu Chi tunnels|cu chi
+Thames Tunnel
+Jiaozhou Bay Bridge|qingdao haiwan bridge
+South Fork Dam|johnstown dam
+Tappan Zee Bridge|tappan zee
+Severn Tunnel
+Auckland Harbour Bridge
+West Gate Bridge
+Tyne Bridge
+James River Bridge
+Trajan's Bridge
+Nanjing Yangtze River Bridge
+Tees Transporter Bridge|middlesbrough transporter bridge
+Ohio and Erie Canal
+Banqiao Dam
+Waterloo Bridge
+Gatun Locks
+Pedro Miguel Locks
+Pont Saint-Bénézet|pont d'avignon
+Snowy Mountains Scheme
+Daniel-Johnson Dam|manic-5
+Britannia Bridge
+San Mateo–Hayward Bridge|san mateo bridge
+Canal Saint-Martin
+Padma Bridge
+Hammersmith Bridge
+Ponte Sant'Angelo
+Greenwich Foot Tunnel
+California Aqueduct
+Tokyo Bay Aqua-Line|aqua-line
+Tay Bridge|tay rail bridge
+Queensferry Crossing
+Ponte Morandi|morandi bridge
+Outerbridge Crossing
+Illinois and Michigan Canal|i&m canal
+Key Bridge|francis scott key bridge
+Maeslantkering
+Laerdal Tunnel
+Bridgewater Canal
+Leeds and Liverpool Canal
+Manchester Bridge
+Goethals Bridge
+Marmaray
+Willey Bridge
+Ha'penny Bridge|hapenny bridge
+Chesapeake and Delaware Canal|c&d canal
+Crescent City Connection
+Sixth Street Viaduct|sixth street bridge
+Pulteney Bridge
+Zhangjiajie Glass Bridge
+Mathematical Bridge
+Bogibeel Bridge
+Newport Bridge|pell bridge
+Central Arizona Project
+Natural Bridge
+Marco Polo Bridge|lugou bridge
+Rio Grande Gorge Bridge
+Tunnel of Eupalinos|eupalinian aqueduct
+Yavuz Sultan Selim Bridge
+Baihetan Dam
+Mehmed Paša Sokolović Bridge|drina bridge|bridge on the drina
+Skye Bridge
+Deception Pass Bridge|deception pass
+Contra Dam|verzasca dam
+Akosombo Dam
+High Bridge
+Göta Canal|gota canal
+Viaduc de Garabit|garabit viaduct
+Hiram M. Chittenden Locks|ballard locks
+Pont des Arts
+Vizcaya Bridge
+Kennet and Avon Canal
+Penang Bridge
+Ponte Milvio|milvian bridge
+Blackfriars Bridge
+Malpasset Dam
+North River Tunnels
+Kielder Dam
+Hood Canal Bridge
+Story Bridge
+Rotherhithe Tunnel
+Bridge of the Americas
+San Juanico Bridge
+Fort Peck Dam
+Gateshead Millennium Bridge
+Moffat Tunnel
+Dnieper Hydroelectric Station|dniprohes|dnieper dam
+Hoosac Tunnel
+Golden Jubilee Bridges|hungerford bridge
+Grande Dixence Dam|grande dixence
+Longfellow Bridge
+Vidyasagar Setu
+Blackwall Tunnel
+Albert Bridge
+Möhne Dam|mohne dam
+Latin Bridge
+Sagamore Bridge
+Fatih Sultan Mehmet Bridge
+Aswan Low Dam
+Conowingo Dam
+Box Tunnel
+Walkway over the Hudson|poughkeepsie bridge
+Kinzua Dam
+Tobin Bridge
+Pont de Bir-Hakeim
+Simplon Tunnel
+Pont de Normandie
+Perrine Bridge
+Commodore Barry Bridge
+Margaret Hunt Hill Bridge
+Kakhovka Dam
+Forth and Clyde Canal
+Foresthill Bridge
+Parker Dam
+Fréjus Tunnel|frejus tunnel
+Huey P. Long Bridge
+Mobile Bay Tunnel|george wallace tunnel
+Dames Point Bridge
+Tyne Tunnel
+Galata Bridge
+Great Seto Bridge|seto ohashi bridge
+Roberto Clemente Bridge
+Talmadge Bridge|talmadge memorial bridge
+Oberbaum Bridge
+Thousand Islands Bridge
+Colorado Street Bridge
+Culebra Cut|gaillard cut
+Mahatma Gandhi Setu
+Rainbow Bridge
+Houston Ship Channel
+Buckingham Canal
+Third Mainland Bridge
+Llangollen Canal
+Oosterscheldekering|eastern scheldt barrier
+Vauxhall Bridge
+Garrison Dam
+Port Mann Bridge
+John Frost Bridge|arnhem bridge|a bridge too far
+Hvalfjörður Tunnel|hvalfjordur tunnel
+Atatürk Dam|ataturk dam
+Bridge of the Gods
+Eurasia Tunnel
+Carrick-a-Rede Rope Bridge|carrick-a-rede
+Lachine Canal
+W. A. C. Bennett Dam|bennett dam
+Allenby Bridge|king hussein bridge
+Yamate Tunnel
+Elan Valley dams|elan valley
+Hernando de Soto Bridge
+Hangzhou Bay Bridge
+Howard Frankland Bridge
+Sayano-Shushenskaya Dam
+Erasmus Bridge|erasmusbrug
+Bourne Bridge
+Bear Mountain Bridge
+Nurek Dam
+Jacques Cartier Bridge
+Russky Bridge
+Ponte Fabricio
+Fontana Dam
+Chain Bridge
+Belo Monte Dam
+Guri Dam
+Anji Bridge|zhaozhou bridge
+Duge Bridge|beipanjiang bridge
+All-American Canal
+Sydney Harbour Tunnel
+Morris Canal
+Fred Hartman Bridge
+Rogun Dam
+Victoria Falls Bridge
+Sault Ste. Marie International Bridge
+Moscow Canal
+Gwangan Bridge|gwangandaegyo
+Alcántara Bridge|alcantara bridge
+Bagnell Dam
+Mersey Tunnel|queensway tunnel|kingsway tunnel
+Japanese Covered Bridge|chua cau
+Nickel Bridge|boulevard bridge
+Hohenzollern Bridge
+Twin Span Bridge|i-10 twin span
+SMART Tunnel
+Dumbarton Bridge
+Huguenot Bridge
+Flaming Gorge Dam
+Chelsea Bridge
+Congress Avenue Bridge|ann w. richards congress avenue bridge|bat bridge
+Wheeling Suspension Bridge
+Liberty Bridge
+Gordon Dam
+Sidney Lanier Bridge
+Mica Dam
+Delaware and Raritan Canal
+Gezhouba Dam
+Anton Anderson Memorial Tunnel|whittier tunnel
+Langkawi Sky Bridge
+Navajo Bridge
+Tsing Ma Bridge
+Kessock Bridge
+Penobscot Narrows Bridge
+Long Biên Bridge|long bien bridge
+Osman Gazi Bridge
+Qasr El Nil Bridge|qasr al-nil bridge
+Suez Canal Bridge|mubarak peace bridge
+Tilikum Crossing
+Cross-Harbour Tunnel
+Newburgh–Beacon Bridge|newburgh-beacon bridge
+Whirlpool Rapids Bridge
+Big Four Bridge
+Lötschberg Tunnel|lotschberg base tunnel
+Hungry Horse Dam
+Henry Hudson Bridge
+Great St Bernard Tunnel
+Oahe Dam
+Rio–Niterói Bridge|rio-niteroi bridge
+The Dalles Dam
+Erskine Bridge
+Lewiston–Queenston Bridge|lewiston-queenston bridge
+Khaju Bridge
+Pattullo Bridge
+Karakum Canal
+Eder Dam
+John Day Dam
+Roman Bridge of Córdoba|roman bridge of cordoba
+Benicia–Martinez Bridge|benicia bridge
+Inga Dams|inga dam
+Helix Bridge
+Julia Tuttle Causeway
+DuSable Bridge|michigan avenue bridge
+Elisabeth Bridge
+Alex Fraser Bridge
+Roosevelt Dam
+Dworshak Dam
+Magere Brug|skinny bridge
+Fort Pitt Tunnel
+Putney Bridge
+Cahora Bassa
+Margaret Bridge
+Hoan Bridge
+Incheon Bridge
+Landwasser Viaduct
+Hindhead Tunnel
+Caldecott Tunnel
+Steel Bridge
+Anzac Bridge
+Gateway Bridge|sir leo hielscher bridges
+Harry W. Nice Memorial Bridge|nice bridge
+Tellico Dam
+Fremont Bridge
+Warragamba Dam
+MacArthur Causeway
+Baluarte Bridge
+Rickenbacker Causeway
+Wolf Creek Dam
+Aurora Bridge
+Battersea Bridge
+O'Connell Bridge|oconnell bridge
+Betsy Ross Bridge
+Norris Dam
+Tasman Bridge
+Si-o-se-pol|si o se pol|allahverdi khan bridge
+Bahia Honda Bridge
+Hercílio Luz Bridge|hercilio luz bridge
+Burlington Bay Skyway|burlington skyway
+Tabqa Dam
+Alamillo Bridge
+Xiluodu Dam
+Lambeth Bridge
+Rip Van Winkle Bridge
+Posey Tube|webster tube
+James River and Kanawha Canal|kanawha canal
+Pennybacker Bridge|360 bridge
+Albert Canal
+Chief Joseph Dam
+Puente de la Mujer
+Champlain Bridge
+Pierre Laporte Bridge
+Southwark Bridge
+Angus L. Macdonald Bridge|macdonald bridge
+Arlberg Tunnel
+Hawthorne Bridge
+Clyde Arc|squinty bridge
+Burnside Bridge
+Sanibel Causeway
+Kurobe Dam
+Ponte Santa Trinita
+North Sea Canal
+Mittelland Canal
+Ryfast
+Bonner Bridge|herbert c. bonner bridge|marc basnight bridge
+Courtney Campbell Causeway
+Clyde Dam
+Bolte Bridge
+Clyde Tunnel
+Tacony–Palmyra Bridge|tacony-palmyra bridge
+General Rafael Urdaneta Bridge|lake maracaibo bridge
+Banpo Bridge
+Royal Border Bridge
+Gordie Howe Bridge
+Katse Dam
+Pensacola Bay Bridge
 Sumner Tunnel
-Davis Dam
-Folsom Dam
-Callahan Tunnel
+Merowe Dam
+Kölnbrein Dam|kolnbrein dam
+Kew Bridge
+Wilson Dam
+Stan Musial Veterans Memorial Bridge|stan span
+Ponte Pietra
+Palace Bridge
+Centennial Bridge
+Cornish–Windsor Covered Bridge|cornish-windsor bridge
+Ponte Scaligero|castelvecchio bridge
+Q'eswachaka|keshwa chaca|inca rope bridge
+A. Murray MacKay Bridge|mackay bridge
+Mount Hope Bridge
+Luding Bridge
 Cumberland Gap Tunnel
+Old Bridge (Heidelberg)|karl theodor bridge|alte brücke
+Kentucky Dam
+Bloukrans Bridge
+Richmond Bridge
+Wuhan Yangtze River Bridge
 East River Mountain Tunnel
-Zion-Mount Carmel Tunnel|zion tunnel
+Lehigh Tunnel
+Gladesville Bridge
+Mansfield Dam
+Suramadu Bridge
+Ponte Sisto
+Gardiner Dam
+Gandy Bridge
+Shinkyo Bridge
+Little Belt Bridge
+Garden City Skyway
+Bridge of Lions
+Fort Pitt Bridge
+Davis Dam
+Kintai Bridge
+Pont Valentré|pont valentre
+Smithfield Street Bridge
+Guoliang Tunnel
+Venetian Causeway
+Gavins Point Dam
+Jamestown Verrazzano Bridge
+Mid-Hudson Bridge
+Ponte dell'Accademia|accademia bridge
+Folsom Dam
+U Bein Bridge
+Washburn Tunnel
+Naviglio Grande
+American Legion Bridge
+Constitution Bridge|ponte della costituzione
+Callahan Tunnel
+Elephant Butte Dam
+Wawona Tunnel
+Stonecutters Bridge
+Miraflores Locks
+Nelson Mandela Bridge
+Coleman Bridge|george p. coleman memorial bridge
+Burrard Bridge
+Main Street Bridge
+Yerba Buena Tunnel
+Nanpu Bridge
+Bratsk Dam
+Fehmarn Sound Bridge
+Yacyretá Dam|yacyreta dam
+Sidu River Bridge
 Big Walker Mountain Tunnel
+Conwy Suspension Bridge
+Humpback Bridge
+Juscelino Kubitschek Bridge|jk bridge
+Skyway Bridge|chicago skyway
+Octávio Frias de Oliveira Bridge|ponte estaiada
+Craigavon Bridge
+Keokuk Dam|lock and dam no. 19
+Mauvoisin Dam
+Zion-Mount Carmel Tunnel|zion tunnel
+Purple People Bridge
+Cape Fear Memorial Bridge
+Sunshine Bridge
+Dauphin Island Bridge
+Sutong Bridge
+Tucuruí Dam|tucurui dam
+Pont de la Concorde
+Card Sound Bridge
+Europabrücke|europa bridge
 Liberty Tunnel
+Albemarle and Chesapeake Canal
+Pont de Saint-Nazaire|saint-nazaire bridge
+Benjamin Harrison Bridge
+Mount Baker Tunnel
+Granville Street Bridge|granville bridge
+Linn Cove Viaduct
+Downtown Tunnel
+Wright Memorial Bridge
 Squirrel Hill Tunnel
+Kawarau Gorge Suspension Bridge|kawarau bridge
+Magdalen Bridge
+Mayo Bridge
+Giudecca Canal
+Xiaolangdi Dam
+Buchanan Dam
+Old Vicksburg Bridge
+Varina-Enon Bridge
+Köhlbrand Bridge|kohlbrand bridge
+Lupu Bridge
+Ponte degli Scalzi
+Robert E. Lee Bridge|lee bridge
+Eiksund Tunnel
+Acosta Bridge
+Tatara Bridge
+Zhongnanshan Tunnel
+Hanging Lake Tunnel
+Jade Belt Bridge
+Golden Bridge (Vietnam)|golden bridge|cau vang
+Seventeen-Arch Bridge|17-arch bridge
+Quechee Gorge Bridge
+Atlantic Bridge
+Atal Setu|mumbai trans harbour link
+Orinoquia Bridge
+Puente de Occidente
+14th Street Bridge
+Kanmon Tunnel|kanmon bridge
+Dragon Bridge
+Victoria Bridge
+High Level Bridge
 """, ['Name a famous bridge, tunnel, dam or canal'], MIX)
 simple('popstar', """
 Michael Jackson
