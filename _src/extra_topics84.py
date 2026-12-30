@@ -26490,194 +26490,433 @@ _rare_turn('Name a song with a color in the title', 'Music', 'd_colorsongs', """
 Purple Rain
 Yellow Submarine
 Paint It Black|paint it, black
-Black or White
 Yellow
+Black or White
+Brown Eyed Girl
 Blue (Da Ba Dee)|blue|im blue
 Blackbird
 Black Hole Sun
-Brown Eyed Girl
+Lady in Red
 Baa, Baa, Black Sheep|baa baa black sheep
 Black Betty
-Black Velvet
-Lady in Red
-Blue Monday
-Black Magic Woman
-Big Yellow Taxi
-Mellow Yellow
-99 Red Balloons
-Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
-White Christmas
-Little Red Riding Hood|lil red riding hood
 Blue Suede Shoes
+Black Velvet
+Big Yellow Taxi
+Black Magic Woman
+White Christmas
+Mellow Yellow
+Tie a Yellow Ribbon Round the Ole Oak Tree|tie a yellow ribbon
 Brown Sugar
+Blue Monday
 Green Onions
-Blue Moon
-Behind Blue Eyes
 Purple Haze
-Pink Pony Club
-Song Sung Blue
-Little Red Corvette
-Black
-Red Red Wine
+Blue Moon
 Back in Black
+Little Red Corvette
 Rudolph the Red-Nosed Reindeer|rudolph the red nosed reindeer|rudolph
-Yellow Rose of Texas|the yellow rose of texas
+Behind Blue Eyes
+99 Red Balloons
 Goodbye Yellow Brick Road
-Blue Bayou
+Black
+Little Red Riding Hood|lil red riding hood
+Song Sung Blue
+Yellow Rose of Texas|the yellow rose of texas
 Black Dog
-Greensleeves
+Blue Bayou
+Red Red Wine
+Pink Pony Club
+Blue Jean Blues|blue jeans
+Men in Black
+Black Beatles
+Fade to Black
+Black Water
+Blue Velvet
 Gold Rush
 Pink Moon
-Blue Jean Blues|blue jeans
-A Whiter Shade of Pale|whiter shade of pale
-Men in Black
-Golden
-Silver Springs
-Black Beatles
-Lavender Blue
-Fade to Black
-White Rabbit
-Blue Velvet
-Nights in White Satin
-Black Water
+Greensleeves
 Baby Blue
-Somewhere Over the Rainbow|over the rainbow
-Maxwell's Silver Hammer|maxwells silver hammer
-Tangled Up in Blue
-Purple People Eater|the purple people eater
-Crystal Blue Persuasion
-Shades of Gray
-Blue Eyes Crying in the Rain
-Green, Green Grass of Home|green green grass of home
-Blue on Black
-Black Horse and the Cherry Tree
 Red
-White Flag
-Gold Digger
-White Wedding
-Golden Slumbers
-White Room
-Fields of Gold
+Blue Eyes Crying in the Rain
+Crystal Blue Persuasion
+A Whiter Shade of Pale|whiter shade of pale
+Tangled Up in Blue
+Black Horse and the Cherry Tree
+Lavender Blue
+Blue on Black
+White Rabbit
+Nights in White Satin
+Silver Springs
+Golden
 Pink
-Crimson and Clover
-Ebony and Ivory
-Red Solo Cup
+Purple People Eater|the purple people eater
+Green, Green Grass of Home|green green grass of home
+Maxwell's Silver Hammer|maxwells silver hammer
 Blue Christmas
-All in the Golden Afternoon
-Black and Yellow
+Red Solo Cup
+White Wedding
+White Flag
 Blue Sky|mr. blue sky|mr blue sky
-Rainbow Connection|the rainbow connection
+White Room
 Pale Blue Eyes
-White Lines
-Heart of Gold
+Shades of Gray
+Gold Digger
+Somewhere Over the Rainbow|over the rainbow
+Golden Slumbers
 Red Barchetta
-She's a Rainbow|shes a rainbow
-Pink Houses
-Pink Cadillac
-Orange Crush
-Bad, Bad Leroy Brown|bad bad leroy brown
-Gold
-True Colors
+Fields of Gold
+Ebony and Ivory
 Forever in Blue Jeans
-Navy Blue
-Green River
-Lavender Haze
+Pink Cadillac
+Pink Houses
 Red Rain
 Blue Moon of Kentucky
-White Iverson
-Hi-Ho Silver Lining|hi ho silver lining
-Violet
+Black and Yellow
+Orange Crush
+Crimson and Clover
+Green River
+White Lines
 Long Black Train
-Colors of the Wind
-Pretty in Pink
-Green Light
+Lavender Haze
+Heart of Gold
 Black Parade|welcome to the black parade
-Deep Purple
+Gold
+Pretty in Pink
 Red House
-White Horse
-Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini|yellow polka dot bikini
+White Iverson
+Violet
+Green Light
+Bad, Bad Leroy Brown|bad bad leroy brown
+Rainbow Connection|the rainbow connection
+Hi-Ho Silver Lining|hi ho silver lining
+Deep Purple
+Pink + White|pink and white
 Little Green Apples
 Bein' Green|its not easy being green|bein green
-Yellow Ledbetter
-Band of Gold
-Goldfinger
-Pink + White|pink and white
-Touch of Grey|touch of gray
+She's a Rainbow|shes a rainbow
 Pink Venom
-Golden Years
+True Colors
+White Horse
+Blue Ridge Mountains
+Golden Brown
 Green Tambourine
-Back to Black
 Red Light Special
-Blue Ain't Your Color|blue aint your color
+Band of Gold
 Pink Skies
-Gold Dust Woman
+Goldfinger
+Navy Blue
+All in the Golden Afternoon
+Golden Years
+Colors of the Wind
 Blue Orchid
+Touch of Grey|touch of gray
+Rhapsody in Blue
+Green Is the Colour|green is the color
+Blue Ain't Your Color|blue aint your color
+Red Right Hand
+Gold Dust Woman
+Pretty Fly (for a White Guy)|pretty fly for a white guy
 After the Gold Rush
-Golden Hour
-Blue Hawaii
+Grey Seal
 Orange Blossom Special
-Little Black Rain Cloud
-Lavender's Blue|lavenders blue
-Black Sabbath
+Yellow Ledbetter
+Pink Friday
+Black Shuck
+Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini|yellow polka dot bikini
+Golden Hour
+Back to Black
+Little Black Dress
+Blue Banisters
+Red Wine
+Red Sun
 Brown Eyes Blue|don't it make my brown eyes blue|dont it make my brown eyes blue
-Red Roses for a Blue Lady
-For You Blue
-Red Dirt Road
-Roses Are Red
+Orange Juice
+Blue Hawaii
+Black Sheep
+Black Tie White Noise
 Orange Colored Sky
-Blacker the Berry|the blacker the berry
-Blue Kentucky Girl
-Brown Skin Girl
-Little Red Wagon
+For You Blue
 Violet Hill
-Blue Jay Way
-Red Ragtop
-Red High Heels
-Think Pink
-Green Eyes
-Old Brown Shoe
-Seeing Red
-Black Magic
-Amber
-Scarlet Begonias
-Black Widow
-Electric Blue
-Purple Hat
-Silver Bells
-Blue
-Black Balloon
+Red Roses for a Blue Lady
+Suite: Judy Blue Eyes
+Black Moon Rising
+Black Sabbath
+Black Like Me
+Sapphire
 Painting the Roses Red
+Red Dirt Road
+Redbone
+Brown Skin Girl
+Roses Are Red
+Sister Golden Hair
+Blacker the Berry|the blacker the berry
+Ivory Tower
+Lavender's Blue|lavenders blue
+Blue Jay Way
+Little Black Rain Cloud
+Goldeneye|golden eye
+Red River Valley
+Black Skinhead
+Green Eyes
+Blue Skies
+Lily the Pink
+Think Pink
+Little Red Wagon
+True Blue
+Little Boy Blue
+Courtesy of the Red, White and Blue (The Angry American)|courtesy of the red white and blue
+Scarlet Begonias
+Brown Girl in the Ring
+Black Magic
+Black Widow
+Long Black Veil|the long black veil
+Electric Blue
+Blue Flame
+Amber
+Old Brown Shoe
+Emerald City
+Mr. Brownstone
+Young, Gifted and Black
+White on White
+Black Cat
+Silver Bells
+Bye Bye Blackbird
+She Wore a Yellow Ribbon
+Green Door|the green door
 Mood Indigo
+Black Is Black
+Black Balloon
+Rainbow in the Dark
 Gold on the Ceiling
 Colors
+Blackstar
+Silver Machine
+Yellow Brick Road
+Red Rubber Ball
+Green Grass and High Tides
+Red Ragtop
+Red Wine Supernova
+Purple Hat
+Blue Kentucky Girl
+Silence Is Golden
+Black Night
 Tangerine
+Blue in Green
+White Ferrari
 Pink Elephants on Parade
+Yellow River
+White Cliffs of Dover|(there'll be bluebirds over) the white cliffs of dover
+Red High Heels
 Something in the Orange
+Blue Bird
 Midnight Blue
+Green-Eyed Lady|green eyed lady
+Lady in Black
 Rainbow
+Blue Rondo à la Turk|blue rondo a la turk
+Blue
+Colour My World|color my world
+Red Sector A
 Baby's in Black|babys in black
-Maroon
+Purple Pills
+Blackened
+Ebony Eyes
 Red Dirt Girl
+White Riot
+White Lightning
+Silver Threads and Golden Needles
+Seeing Red
+My Blue Heaven
 Black Coffee
 Wrapped in Red
-Indigo
-Grey Street|gray street
+Pink Triangle
+Maroon
+Purple Reign
+Black No. 1 (Little Miss Scare-All)|black no. 1|black no 1
+I'm Always Chasing Rainbows
+Say It Loud – I'm Black and I'm Proud|say it loud i'm black and i'm proud|say it loud
 Yellow Flicker Beat
-Bluer Than Blue
+Black and White
+Indigo
+Black Coffee in Bed
+Black and Gold
+That Old Black Magic
+White Bird
+Black and White America
+Liquid Gold
+Black Swan
 The Red
+Blue Eyes
+Bluer Than Blue
+Devil with a Blue Dress On|devil with the blue dress
+Blue Jean
 Ol' Red|ol red
-Blue Morning, Blue Day|blue morning blue day
+Bluebird
+Blue Denim
+Blue Collar Man (Long Nights)|blue collar man
+Red Alert
+Hi Ho Silver
+White Light/White Heat|white light white heat
+White America
+Silver Dagger
+Black Mountain Side
+Pink Shoe Laces
+Lavender
+Almost Blue
+White Punks on Dope
+Knights in White Satin
+Gold Dust
 Streets of Gold
+Black Diamond
+The Village Green Preservation Society
+Color Him Father
+Red Sails in the Sunset
+Brown Eyed Handsome Man
+Black Summer
+White Summer
 White Winter Hymnal
+Black Star
+The Green Leaves of Summer
+Colours
+Red Hill Mining Town
+Red Ruby Da Sleeze
+White Trash Beautiful
+Red Dress
 The Green Grass Grew All Around|green grass grew all around
-Orange Sky
-Yellow Bird
-White Liar
+Black Man
+Little Girl Blue
+Grey Street|gray street
+Black Friday
+Purple Lamborghini
+Blue Morning, Blue Day|blue morning blue day
+Red Flag
+Scarlet Ribbons (For Her Hair)|scarlet ribbons
+Golden Lady
+In the Black
+Red Skies
+Little Black Submarines
+Black Rain
+Bluebirds over the Mountain
+Blue Savannah
+Black Sunshine
+Gold Guns Girls
+Silver Soul
+Golden Skans
+Black Cow
+Red Swan
+Scarlet
+Brown Eyes
+Venus in Blue Jeans
+Blue Light
+Red Flavor
+Black Sheep Boy
+White Noise
+White Houses
+White Walls
+Blackout
+Purple Swag
+Ultraviolet (Light My Way)|ultraviolet
+Stay Gold
+Black and Blue
+Look for the Silver Lining
+Blue Lights
+Gold Lion
+White Limo
+Black Eyed Boy
+Solid Gold Easy Action
+Pink Cashmere
+Village Green
+White Tee
+Silver and Cold
+Rainbow Eyes
+Blue Letter
 Silver Lining
+Chasing Rainbows
+Black Gold
+Black and White Town
+Grey Day
+Blue Tango
+Red Lights
+Out of the Blue
+Silver Stallion
+Orange Soda
+Brown Shoes Don't Make It
+Forty Shades of Green
+Pink Turns to Blue
+Golden Ring
+Black Limousine
+Black Pearl
+Blue & Grey
+Black Treacle
+White Liar
+Red Hot
+Black Orchid
+White Dress
+Gold Soundz
+Orange Sky
+Red Nation
+Green Machine
+Blue World
+Black Diamond Bay
+Blue Room
+Blue Turns to Grey
+Yellow Balloon
+Green Grass
+The Red Shoes
+Yellow Bird
+Blue Eyes Blue
+Golden Touch
 18 Yellow Roses
-Black Tears
+Black Metallic
+Long Black Limousine
+White Knuckle Ride
+Blue Clear Sky
+Jet Black Heart
+Blue Angel
+Black Heart
+Big Brown Eyes
 Silver and Gold
+Colour of Love
+Silver Rocket
+Black Tears
+Tickle Me Pink
 Pink Champagne
+Silver Dream Machine
+Angel in Blue Jeans
+Black Mirror
+Blue Tacoma
+Green Shirt
+Silver
+Pitch Black
+Fool's Gold|fools gold
+Black Winter Day
+Black Smoke Rising
+Pot of Gold
+Beautiful Brown Eyes
+Mr. Blue
+Red Kingdom
+Gold Slugs
+Turquoise
+Black Jesus
+Golden Boy
+The Man with the Golden Gun|man with the golden gun
+Purple Medley
+Red Mosquito
+Red Roses
+Red Hands
+Black Chandelier
+Violets for Your Furs
+Blue Star
+Silver Moon
+Red Light
+Brown Paper Bag
+Am I Blue?|am i blue
+Black Lung
+Pink Lemonade
+Black Republican
+White Sky
+Black Rose
+Blue Train
+Scarlet Fever
 """, """
 Billie Jean
 Thriller

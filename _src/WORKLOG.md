@@ -1600,3 +1600,4 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - progress page version 1798617478-fa07 (build 319)
 - Build 320: d_asiacities 171 -> 450 (hints city; fixes persisted). Expected total 160835+279=161114 (confirm with finish output). NEXT: d_canmex (--hints city --place) d_namesongs d_colorsongs d_placesongs d_psxbox d_90snotsitcom d_80stv d_realitycomp. Progress page not yet updated for 320.
 - Build 321: d_canmex 200 -> 453. Expected total 161114+253=161367. NEXT: d_namesongs d_colorsongs d_placesongs d_psxbox d_90snotsitcom d_80stv d_realitycomp. Progress page last updated at 319.
+- Build 322: d_namesongs 144 -> 351 (candidates verified against song pages in enwiki_med; bare-name titles need 'X_(...song)' fixes). Expected total 161367+207=161574. NEXT: d_colorsongs d_placesongs (same method: draft, keep only titles with a song page) d_psxbox d_90snotsitcom d_80stv d_realitycomp. Progress page last updated at 319.
