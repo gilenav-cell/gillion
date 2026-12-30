@@ -335,112 +335,496 @@ Italian Salad|antipasto salad
 Sunday Gravy|sunday sauce
 """, ['Name an Italian dish (more than just a pasta shape)'], FOOD)
 simple('castle', """
-Palace of Versailles|versailles
 Buckingham Palace|buckingham
+Palace of Versailles|versailles
 Neuschwanstein|neuschwanstein castle
-Tower of London
 Windsor Castle|windsor
-Forbidden City|the forbidden city
-Biltmore|biltmore estate|biltmore house
 Hogwarts|hogwarts castle
+Tower of London
+Forbidden City|the forbidden city
 The Kremlin|kremlin
+Biltmore|biltmore estate|biltmore house
 Peach's Castle|princess peachs castle|peachs castle
-Mont-Saint-Michel|mont saint michel|mont st michel
-Balmoral|balmoral castle
-Alhambra|the alhambra
-Winterfell
 Edinburgh Castle|edinburgh
-Palace of Westminster|westminster
+Winterfell
 Kensington Palace|kensington
-Hearst Castle
-Bowser's Castle|bowsers castle
 Camelot
 Dracula's Castle (Bran Castle)|draculas castle|bran castle|bran
+Alhambra|the alhambra
+Mont-Saint-Michel|mont saint michel|mont st michel
+Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kingdom castle
+Bowser's Castle|bowsers castle
+Hearst Castle
+Palace of Westminster|westminster
 Highclere Castle (Downton Abbey)|highclere|downton abbey
-Sandringham
-Castle Black
 Hampton Court Palace|hampton court
-Casterly Rock
-Blenheim Palace|blenheim
+Sandringham
 Schönbrunn Palace|schonbrunn
+Castle Black
 Winter Palace|hermitage
-Howl's Moving Castle|howls moving castle
-Hyrule Castle|hyrule
 Prague Castle
+Casterly Rock
+Holyroodhouse|holyrood|holyrood palace
+Hyrule Castle|hyrule
+Blenheim Palace|blenheim
 Topkapi Palace|topkapi
 Potala Palace|potala
-Cinderella Castle|cinderellas castle|disney castle|disney world castle|magic kingdom castle
-Holyroodhouse|holyrood|holyrood palace
+Sleeping Beauty Castle|disneyland castle
 Himeji Castle|himeji
-Castlevania
-Castel Sant'Angelo|castel sant angelo
+Castle Grayskull|grayskull
+Château de Chambord|chambord
 Alnwick Castle|alnwick
 Stirling Castle|stirling
-Château de Chambord|chambord
-Sleeping Beauty Castle|disneyland castle
 Warwick Castle|warwick
+Castel Sant'Angelo|castel sant angelo
 Eilean Donan
-Hohenzollern Castle|hohenzollern
-Castle Grayskull|grayskull
-Royal Palace of Madrid|madrid royal palace|palacio real
+Castlevania
 Doge's Palace|doges palace
+Royal Palace of Madrid|madrid royal palace|palacio real
+Hohenzollern Castle|hohenzollern
+Blarney Castle|blarney
 Fontainebleau
+Chenonceau|chateau de chenonceau
 Elsa's ice palace|ice palace|elsas castle|arendelle castle|arendelle
 Pena Palace|sintra
-Red Fort
-Blarney Castle|blarney
+Élysée Palace|elysee
+Hollow Bastion
 The Beast's castle|beasts castle|beauty and the beast castle
 The Red Keep|red keep|kings landing
-Élysée Palace|elysee
-Chenonceau|chateau de chenonceau
-Minas Tirith
+Castle Oblivion
+Castle Leoch
+Lallybroch
 Cair Paravel
-Hofburg
-Helm's Deep|helms deep
-Castle Howard
-Castle Wolfenstein|wolfenstein
-Mysore Palace
+Castle Anthrax
+Castle Aaargh
+Theed Royal Palace|theed palace
+Minas Tirith
 Leeds Castle
+Harrenhal
 Alcázar of Segovia|alcazar|alcazar of seville|segovia
-Glamis Castle|glamis
-Osaka Castle
+Storm's End
+The Eyrie|eyrie
+Highgarden
+Helm's Deep|helms deep
+Sunspear
 Prince's Palace of Monaco|princes palace|monaco palace
-Dragonstone
-Masada
+Palace of Knossos|knossos
+Chatsworth House|chatsworth
+Highclere Castle
 Kronborg (Hamlet's Elsinore)|kronborg|elsinore|hamlets castle
-Caernarfon Castle|caernarfon
-Gyeongbokgung
-Tintagel
-Heidelberg Castle|heidelberg
-Sanssouci
-Dolmabahçe Palace|dolmabahce
-Amber Fort|amer fort
-Summer Palace
-Dover Castle|dover
-Conwy Castle|conwy
-Burg Eltz|eltz castle|eltz
+Carcassonne
+Castle Wolfenstein|wolfenstein
+Clarence House
+Brideshead
+Palace of Whitehall|whitehall palace
 The Sultan's palace (Agrabah)|sultans palace|agrabah
-Frankenstein Castle|castle frankenstein
-Urquhart Castle|urquhart
-Krak des Chevaliers
-Cardiff Castle|cardiff
-Peterhof
-Chapultepec Castle|chapultepec
-Grand Palace (Bangkok)|grand palace
-Bodiam Castle|bodiam
-Dunnottar Castle|dunnottar
-Ashford Castle|ashford
-Linderhof
-Kilkenny Castle|kilkenny
+St Michael's Mount
+St James's Palace
+Heidelberg Castle|heidelberg
+Tokyo Imperial Palace|imperial palace
+Bamburgh Castle
+Jabba's Palace
+Malbork Castle|malbork
+Osborne House
+Barad-dûr|barad-dur
+Ganon's Castle
+Caernarfon Castle|caernarfon
 Prince Eric's castle|eric castle|prince erics castle
-Dromoland Castle|dromoland
-Catherine Palace
-Wartburg
-Château de Chillon|chillon
+Arundel Castle
+El Escorial
+Tuileries Palace|tuileries
+The Breakers
+Gormenghast
+Castle Howard
+Apostolic Palace
+Glamis Castle|glamis
+Malfoy Manor
+Durmstrang
+Nurmengard
+Belvoir Castle
+Hawa Mahal
+Brighton Pavilion|royal pavilion
+Hofburg
+Golconda|golconda fort
+Edoras|meduseld
+Quinta da Regaleira
+Dover Castle|dover
+Hatfield House
+Agra Fort
+Fatehpur Sikri
+Château Frontenac|chateau frontenac
+Casa Loma
+Conwy Castle|conwy
+Hever Castle
+Longleat
+Palazzo Vecchio
+Château d'If|chateau d'if
+Red Fort
+Royal Palace of Caserta|caserta
+Louvre Palace
+Old Summer Palace|yuanmingyuan
+Osaka Castle
+Istana Nurul Iman
+Sanssouci
+Richmond Palace
+Kykuit
+Palazzo Pitti|pitti palace
+Mysore Palace
+Wawel Castle|wawel
+Gyeongbokgung
+Blue House
+Rock of Cashel
+Peleș Castle|peles castle
+Nonsuch Palace
+Colditz Castle|colditz
+Burg Eltz|eltz castle|eltz
+Urquhart Castle|urquhart
+Wewelsburg
+Buda Castle
 Belvedere
+Corfe Castle
+Masada
+Nymphenburg Palace|nymphenburg
+Edo Castle
+Mehrangarh|mehrangarh fort
+Xanadu
+Cardiff Castle|cardiff
+Frankenstein Castle|castle frankenstein
+Oheka Castle
+Stockholm Palace|royal palace stockholm
+Grand Kremlin Palace
+Summer Palace
+Château d'Amboise|amboise
+Shuri Castle
+Dolmabahçe Palace|dolmabahce
+Kreuzenstein Castle
+Quirinal Palace
+Malacañang Palace|malacanang
+Dunnottar Castle|dunnottar
+Burghley House
+Amber Fort|amer fort
+Bodiam Castle|bodiam
+Changdeokgung
+Castello Sforzesco|sforza castle
+Amalienborg
+Dunrobin Castle
+Poenari Castle
+Chittorgarh|chittor fort
+Balmoral|balmoral castle
+Pembroke Castle
+Inveraray Castle
+Munich Residenz|residenz
+Palais-Royal
+Vaduz Castle
+Elmina Castle
+Linderhof
+Christiansborg Palace|christiansborg
+Ashford Castle|ashford
+Grand Palace (Bangkok)|grand palace
+Corvin Castle|hunyadi castle
+Kyoto Imperial Palace
+Krak des Chevaliers
+Berkeley Castle
+Doune Castle
+Hohenwerfen Castle
+Caerlaverock Castle
+Nijō Castle|nijo castle
+Akershus Fortress|akershus
+Citadel of Saladin|cairo citadel
+Matsumoto Castle
+Sudeley Castle
+Palais des Papes|papal palace avignon|palace of the popes
+Dublin Castle
+Lahore Fort
+Erebor
+Chapultepec Castle|chapultepec
+Tintagel
+Gwalior Fort
+Charlottenburg Palace
+Umaid Bhawan Palace
+Óbidos Castle|obidos castle
+Lateran Palace
+Château de Vincennes|vincennes
+Kylemore Abbey
+Orthanc|isengard
+Howl's Moving Castle|howls moving castle
+National Palace (Mexico)|palacio nacional
+Kenilworth Castle
+Castle of São Jorge|sao jorge castle
+Luxembourg Palace
+Raby Castle
+Castillo San Felipe del Morro|el morro
+Orava Castle
+Herrenchiemsee
+Petit Trianon
+Cape Coast Castle
+Marble House
+Linlithgow Palace
+Château Gaillard
+Gravensteen
+City Palace, Udaipur|udaipur city palace
+Château de Malmaison|malmaison
+Dunluce Castle
+Château de Chantilly|chantilly
+Schwerin Castle
+Château de Vaux-le-Vicomte|vaux-le-vicomte
+Caerphilly Castle
+Catherine Palace
+Hohenschwangau Castle|hohenschwangau
+Kew Palace
+City Palace, Jaipur|jaipur city palace
+Harlech Castle
+Kilkenny Castle|kilkenny
+Predjama Castle
+Kerak Castle
+Lambeth Palace
+Spiš Castle|spis castle
+Miramare Castle
+Jaisalmer Fort
+Rosenborg Castle
+Royal Castle, Warsaw|warsaw royal castle
+Ludlow Castle
+Drottningholm Palace|drottningholm
+Rochester Castle
+Dunvegan Castle
+Palace of the Grand Master|palace of the grand master of the knights of rhodes
+Blair Castle
+Beaumaris Castle
+Culzean Castle
+Hohensalzburg Fortress|hohensalzburg
+Grand Trianon
+Golestan Palace
+Bishop Castle
+Rideau Hall
+Eltham Palace
+Hillsborough Castle
+Wayne Manor
+Dragonstone
+Powderham Castle
+Livadia Palace
+Lindisfarne Castle
+Framlingham Castle
+Castle of Illusion
+Château de Blois|blois
+Inverness Castle
+Frederiksborg Castle
+Nuremberg Castle
+Raglan Castle
+Lismore Castle
+Royal Palace of Brussels
+Wartburg
+Azuchi Castle
 Castillo de San Marcos|san marcos
+Hiroshima Castle
+Bannerman Castle|bannerman's castle
+Kumamoto Castle
+Belvedere Castle
+Deoksugung
+Château de Pierrefonds|pierrefonds
+Lake Palace
+Lancaster Castle
+Powis Castle
+Hatley Castle
+Castle Drogo
+Castell Coch
+Château de Chillon|chillon
+Nottingham Castle
+Citadel of Aleppo|aleppo citadel
 Iolani Palace
+Casa Rosada
+Karlštejn|karlstejn castle|karlstejn
+Chepstow Castle
+Scone Palace
+Norwich Castle
+Zwinger
+Castel Nuovo|maschio angioino
+Castle Stalker
+Royal Palace of Phnom Penh|royal palace phnom penh
+Falkland Palace
+Citadelle Laferrière|citadelle laferriere
+Nagoya Castle
+Castle De Haar|kasteel de haar
+Bodrum Castle
+Moritzburg Castle
+Würzburg Residence|wurzburg residence
+Suwon Hwaseong|hwaseong fortress
+Castle of the Moors
+Het Loo Palace|paleis het loo
+Gatchina Palace
 Boldt Castle
+Lincoln Castle
+Rosecliff
+Castel dell'Ovo
+Abdeen Palace
+Yıldız Palace|yildiz palace
+Manderley
+Bunratty Castle
+Chengde Mountain Resort
+Pemberley
+Aljafería|aljaferia
+Sans-Souci Palace
+Çırağan Palace|ciragan palace
+Castle of Good Hope
+Imperial Palace of Petrópolis|petropolis palace
+Norbulingka
+Sigmaringen Castle
+Bahia Palace
+Lalbagh Fort
+Bolsover Castle
+Duart Castle
+Trim Castle
+Rumeli Fortress|rumelihisarı|rumeli hisari
+Carisbrooke Castle
+Gillette Castle
+Cawdor Castle
+Mukden Palace|shenyang imperial palace
+Tantallon Castle
+Swallow's Nest
+Bellver Castle
+Haut-Kœnigsbourg|haut-koenigsbourg
+Ambras Castle
+Beylerbeyi Palace
+Sintra National Palace
+Mikhailovsky Castle|st. michael's castle
+Alcázar of Toledo|alcazar of toledo
+Ross Castle
+Queluz Palace
+Castle Dracula
+Ljubljana Castle
+Kilchurn Castle
+Derawar Fort
+Royal Palace of Aranjuez|aranjuez
+Durham Castle
+Craigdarroch Castle
+Scotty's Castle
+Mirabell Palace
+Penrhyn Castle
+Anor Londo
+Fasil Ghebbi|gondar castle
+Bled Castle
+Portchester Castle
+Château de Chaumont|chaumont
+Rohtas Fort
+Beauxbatons
+Cahir Castle
+Pendennis Castle
+Generalife
+Lullingstone Castle
+Dromoland Castle|dromoland
+Craigmillar Castle
+The Elms
+Malahide Castle
+Palácio da Alvorada|alvorada palace
+Carrickfergus Castle
+Pevensey Castle
+Changgyeonggung
+Skipton Castle
+Belfast Castle
+Hammond Castle
+Château d'Angers|angers castle
+Arg-e Bam|bam citadel
+Český Krumlov Castle|cesky krumlov castle
+Dunster Castle
+Mandalay Palace
+Goodrich Castle
+Kolossi Castle
+Hikone Castle
+Castello di Amorosa
+Ras El Tin Palace
+Kraton Yogyakarta|yogyakarta palace
+Olavinlinna
+Rheinfels Castle
+Thornfield Hall
+Odawara Castle
+Gripsholm Castle
+Palace of Charles V
+Scotney Castle
+Vianden Castle
+Crathes Castle
+Château de Saumur|saumur
+Tattershall Castle
+Marksburg
+Nesvizh Castle
+Pavlovsk Palace
+Craigievar Castle
+Fyvie Castle
+Narikala
+Royal Palace of Fez|dar el makhzen
+Erebuni Fortress
+Gruyères Castle|gruyeres castle
+Inuyama Castle
+Hluboká Castle|hluboka castle
+Lyndhurst
+Castello Estense|este castle
+Dunguaire Castle
+Belvoir Fortress
+El Badi Palace
+Mir Castle
+Turku Castle
+Château de Villandry|villandry
+Guimarães Castle|guimaraes castle
+Loarre Castle
+Castle Pinckney
+Château d'Azay-le-Rideau|azay-le-rideau
+King John's Castle
+Ishak Pasha Palace
+Bakhchisaray Palace|khan's palace
+Bojnice Castle
+Kyrenia Castle
+Egeskov Castle
+Singer Castle
+Fenis Castle|fénis castle
+Peterhof
+Khotyn Fortress
+Château d'Ussé|usse
+Kamianets-Podilskyi Castle
+Swamp Castle
+Snake Mountain
+Castle Duckula
+Château de Cheverny|cheverny
+Muiderslot|muiden castle
+Carreg Cennen
+Vyborg Castle
+Lothric Castle
+Joyous Gard
+Leyndell
+Dunwall Tower
+Castle Dimitrescu
+Matsue Castle
+Dr. Wily's Castle|wily castle
+Kalmar Castle
+Turaida Castle
+Castle in the Clouds
+Tsaritsyno Palace|tsaritsyno
+Ajloun Castle
+Olite Castle|royal palace of olite
+Almourol Castle
+Grey Towers Castle
+Terem Palace
+La Granja de San Ildefonso|la granja
+Castillo de Coca|coca castle
+Pagaruyung Palace
+Bouillon Castle
+Stormveil Castle
+Totnes Castle
+Riverrun
+The Dreadfort|dreadfort
+Duwisib Castle
+Peñafiel Castle|penafiel castle
+Castel del Monte
+Lichtenstein Castle
+Pyke
+Dunsinane
+Castelvecchio
+Castle Perilous
+Castle Bleck
+Cackle's Academy
+Castillo San Cristóbal
+Fonthill Castle
+Trakai Castle|trakai island castle
+Princess Bubblegum's castle|candy kingdom castle
+Ice King's castle
+Castle of Lions
 """, ['Name a famous castle or palace (real or fictional)'], MIX)
 simple('popgroup', """
 Spice Girls|the spice girls

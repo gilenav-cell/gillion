@@ -1632,3 +1632,4 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - progress page version 1798637211-44c4 (build 343)
 - 30 Dec 8:34am ET: Gil asked 'Progress check'; answered with the build 318-343 summary, the remake-page fixes, the 3 duplicates, The Prodigy/Portishead still on d_ukbands, and re-asked the 2 open questions (record unrecognised answers? blend vs pure measurement). No answer yet -> do not build recording.
 - Build 344: stadium 134 -> 515 (30 page fixes; 6 unresolved at the rare end incl. KeyArena which is the same venue as Climate Pledge Arena). Expected total 172088+381=172469. NEXT: castle museum bridge mtn italy billionaire golfer mononym outlaw. Progress page at 343.
+- Build 345: golfer 283 -> 532 (wrong-person matches remapped to X_(golfer) by lookup; fictional golfers unresolved at rare end). Expected total 172469+249=172718. NEXT: castle museum bridge mtn italy billionaire mononym outlaw. Progress page at 343.
