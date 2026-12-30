@@ -1591,3 +1591,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - eightiesmovie (633) and ninetiesmovie (934) are already deep: skip. DO NOT print whole big lists (context cost); print sizes or the first 40 only.
 - Build 315: d_colleges 176 -> 385 (deep/d_colleges.txt; pvrank d_colleges --blend; college resolver matched all). **Expected total is now 160194.**
 - NEXT deepen (open-ended measured Daily lists): d_scifi(164) d_musicals(154) d_namesongs(144) d_fish(170) d_asiacities(171) d_colorsongs(189) d_placesongs(194) d_canmex(200) d_psxbox(231) d_90snotsitcom(229) d_procedurals(253) d_newhorror(275) d_bookmovies(297).
+- Build 316: d_scifi 164 -> 376, d_musicals 154 -> 278 (deep/ files; pvrank --blend; year-tagged remakes fixed to their film pages). **Expected total is now 160530.**
+- NEXT deepen: d_namesongs(144) d_fish(170) d_asiacities(171) d_colorsongs(189) d_placesongs(194) d_canmex(200) d_psxbox(231) d_90snotsitcom(229) d_procedurals(253) d_newhorror(275) d_bookmovies(297) d_80stv(294) d_realitycomp(197).

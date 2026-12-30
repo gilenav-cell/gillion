@@ -33761,275 +33761,467 @@ It
 Midsommar
 A Quiet Place|quiet place
 The Conjuring|conjuring
-Nope
 Insidious
+Nope
 The Witch|witch|the vvitch
 28 Days Later
-It Follows
-Barbarian
-Us
 The Ring|ring
+It Follows
+Us
 Saw
-I Am Legend
 Sinister
-X
 Smile
-Evil Dead Rise
-Longlegs
-Train to Busan
+I Am Legend
+Barbarian
 Paranormal Activity
-Sinners
-Weapons
-Ready or Not
-The Menu|menu
+Train to Busan
+X
+Longlegs
+Evil Dead Rise
 The Others|others
-Heretic
 World War Z
-Pearl
 28 Weeks Later
-28 Years Later
+Pearl
 Talk to Me
-Jennifer's Body|jennifers body
-The Substance|substance
 Don't Breathe|dont breathe
 Jeepers Creepers
+Sinners
+Ready or Not
 The Descent|descent
-1408
 The Babadook|babadook
-The Mist|mist
+Weapons
+The Menu|menu
 The Nun|nun
 Shaun of the Dead
-Companion
-The Cabin in the Woods|cabin in the woods
-Final Destination Bloodlines|final destination: bloodlines
-Signs
-Dawn of the Dead
-Terrifier
+Jennifer's Body|jennifers body
+Heretic
 Final Destination
-The Village|village
-Five Nights at Freddy's|five nights at freddys|fnaf
-Abigail
-The Invisible Man|invisible man
+Dawn of the Dead
+28 Years Later
+The Substance|substance
 Annabelle
+The Cabin in the Woods|cabin in the woods
+1408
+Signs
 M3GAN|megan
+The Mist|mist
+The Village|village
+Terrifier
+The Invisible Man|invisible man
 Scream VI|scream 6
 Cloverfield
-Bring Her Back
-The Lighthouse|lighthouse
-Terrifier 3
+Final Destination Bloodlines|final destination: bloodlines
+Companion
 Drag Me to Hell
+Abigail
 Hostel
+Five Nights at Freddy's|five nights at freddys|fnaf
+Terrifier 3
+Bring Her Back
 Together
-Thanksgiving
+Zombieland
 The Monkey|monkey
+The Lighthouse|lighthouse
+Thanksgiving
+Mama
 Old
 Split
-Alien: Romulus|alien romulus
-Resident Evil
-Zombieland
-Mama
-Doctor Sleep
 The Black Phone|black phone
-The Visit|visit
-Speak No Evil
-The Conjuring: Last Rites|conjuring last rites
-The Ritual|ritual
-It Chapter Two|it chapter 2
 Crimson Peak
-Smile 2
 The Hills Have Eyes|hills have eyes
-MaXXXine|maxxxine
-Late Night with the Devil
-Bird Box
+Doctor Sleep
 The Strangers|strangers
+The Visit|visit
+Alien: Romulus|alien romulus
+It Chapter Two|it chapter 2
 Orphan
-Knock at the Cabin
+Late Night with the Devil
+The Ritual|ritual
 Freddy vs. Jason|freddy vs jason
 Terrifier 2
+Speak No Evil
+Bird Box
 Scream 4
-Fresh
+Resident Evil
+The Conjuring: Last Rites|conjuring last rites
+Smile 2
+MaXXXine|maxxxine
+Knock at the Cabin
 The Purge|purge
+Fresh
 Saw X|saw 10
 Lights Out
-The Empty Man|empty man
 Happy Death Day
-Skinamarink
+The Empty Man|empty man
 The Conjuring 2|conjuring 2
 Malignant
-Creep
+Skinamarink
 The Autopsy of Jane Doe|autopsy of jane doe
+Creep
 Truth or Dare
 The Nun II|the nun 2
-Gerald's Game|geralds game
 Bodies Bodies Bodies
-As Above, So Below|as above so below
-REC|[rec]
+Gerald's Game|geralds game
 Oculus
+REC|[rec]
+As Above, So Below|as above so below
 Oddity
 Beau Is Afraid
-Silent Hill
-Ghost Ship
-Halloween Ends
 You're Next|youre next
-Martyrs
+Halloween Ends
+Ghost Ship
 Black Phone 2|the black phone 2
-The Grudge|grudge
+Silent Hill
 The Curse of La Llorona|la llorona
+The Grudge|grudge
+Martyrs
 When Evil Lurks
 Wolf Man
-Eden Lake
 Let the Right One In
-The Long Walk|long walk
-Insidious: The Red Door|insidious the red door
-Good Boy
-Annabelle: Creation|annabelle creation
+Eden Lake
 Hush
+Annabelle: Creation|annabelle creation
+Insidious: The Red Door|insidious the red door
 Piranha 3D
+Nosferatu
 The Babysitter|babysitter
 The Boy|boy
 Insidious: Chapter 2|insidious 2|insidious chapter 2
 Men
+Halloween Kills
 House of Wax
 Ouija
-Halloween Kills
 Wolf Creek
 Slither
-Until Dawn
 Infinity Pool
 Army of the Dead
+Evil Dead (2013)
+The Long Walk|long walk
+Good Boy
 Thirteen Ghosts|13 ghosts|thir13en ghosts
+A Quiet Place: Day One
+A Quiet Place Part II
 Crawl
 Splice
-The Wailing|wailing
+Blink Twice
 Cuckoo
-The Orphanage|orphanage
+I Know What You Did Last Summer (2025)
 Wrong Turn
+Until Dawn
+The Killing of a Sacred Deer
 Presence
+Under the Skin
+The Orphanage|orphanage
+The Wailing|wailing
 47 Meters Down
-The Watchers|watchers
-The Shallows|shallows
-Him
+10 Cloverfield Lane
 Host
-Lake Mungo
+Scream (2022)
+Scream 5
+The Happening
+The Shallows|shallows
+Mother!|mother
+The Watchers|watchers
 The Skeleton Key|skeleton key
+Lake Mungo
 Sinister 2
-The Possession|possession
+Cocaine Bear
+Him
+The Cloverfield Paradox
 The Exorcism of Emily Rose|exorcism of emily rose
+Insidious: The Last Key
 Trick 'r Treat|trick r treat
 Mandy
-Scary Stories to Tell in the Dark
+No One Will Save You
+The Possession|possession
+Funny Games
 Unfriended
+The Endless
+Scary Stories to Tell in the Dark
 Identity
+The Poughkeepsie Tapes
+Cobweb
 Saint Maud
-Keeper
 Spiral
-Suspiria
+Death of a Unicorn
 Jigsaw
+Dangerous Animals
+Suspiria
 Antlers
+What Lies Beneath
 Immaculate
-Gothika
-The Platform|platform
+Resident Evil: Apocalypse
+Keeper
 Warm Bodies
+The Platform|platform
+Gothika
+Don't Breathe 2|dont breathe 2
+Saw II|saw 2
+Green Room
 Joy Ride
 The Amityville Horror|amityville horror
-Saw II|saw 2
-V/H/S|vhs
-I Saw the Devil
-Incantation
+Halloween (2018)
 Tucker & Dale vs. Evil|tucker and dale vs evil
-Before I Wake
+V/H/S|vhs
 Color Out of Space
+I Saw the Devil
+The Invitation
+Incantation
+The Meg
+Totally Killer
+The Ugly Stepsister
+The Strangers: Chapter 1
+Before I Wake
 The Dead Don't Die|the dead dont die
-The Taking of Deborah Logan|taking of deborah logan
-His House
 Cabin Fever
+The Taking of Deborah Logan|taking of deborah logan
+Candyman (2021)
 Annabelle Comes Home
+Insidious: Chapter 3
 Arcadian
-In a Violent Nature
-Pulse
+Zombieland: Double Tap
+The Conjuring: The Devil Made Me Do It|the devil made me do it
+His House
+The Thing (2011)
+The Texas Chainsaw Massacre (2003)
 Shutter
+Pulse
+The Exorcist: Believer
 Saw III|saw 3
+Resident Evil: Extinction
+In a Violent Nature
 Blair Witch
+Resident Evil: Afterlife
 M3GAN 2.0|megan 2.0|m3gan 2
-30 Days of Night
 Overlord
+30 Days of Night
+House of 1000 Corpses
+Queen of the Damned
 The First Purge|first purge
 Devil
+Carrie (2013)
+Final Destination 2
+Halloween (2007)
+Scream 3
 Paranormal Activity 2
+The Woman in Black
 Titane
 Don't Move|dont move
-Relic
-The Woman in the Yard|woman in the yard
+Final Destination 5
 The Ruins|ruins
-The Purge: Election Year|purge election year
+The Pope's Exorcist|popes exorcist
+The Neon Demon
+The Last House on the Left
+The Woman in the Yard|woman in the yard
 The Deliverance|deliverance
-Deliver Us from Evil
-The Rite|rite
+The Purge: Election Year|purge election year
 Salem's Lot|salems lot
+Greta
 Heart Eyes
+Ma
 The Purge: Anarchy|purge anarchy
-When a Stranger Calls
+Final Destination 3
+Frailty
 The Night House|night house
+Friday the 13th (2009)
+The Rite|rite
+Deliver Us from Evil
 Climax
 Vacancy
-The Haunting in Connecticut|haunting in connecticut
-Terrified
 The Wolfman|wolfman
+Strange Darling
+Terrified
+The Last Voyage of the Demeter
+When a Stranger Calls
+The Wicker Man
+Relic
 The Crazies|crazies
+Let Me In
+Jeepers Creepers 2
+The First Omen|first omen
+The Haunting in Connecticut|haunting in connecticut
+The Devil's Rejects|devils rejects
+Daybreakers
+Crimes of the Future
+Spiral: From the Book of Saw
 My Bloody Valentine 3D|my bloody valentine
 Prom Night
-Let Me In
-The First Omen|first omen
-Daybreakers
 Dark Water
-The Unborn|unborn
-Sorority Row
+Snakes on a Plane
 A Tale of Two Sisters|tale of two sisters
+May
+The Boogeyman
+Lisa Frankenstein
+Lady in the Water
 Paranormal Activity 3
 Quarantine
-High Tension
+Hell House LLC
 White Noise
-The Devil Inside|devil inside
-Krampus
-The Bay|bay
-The Last Exorcism|last exorcism
+Hostel: Part II
+Pet Sematary (2019)
 Azrael
-The Dark and the Wicked|dark and the wicked
+Jeepers Creepers 3
+The Bay|bay
+The Unborn|unborn
+High Tension
+It Comes at Night
+Dreamcatcher
+Krampus
+Sorority Row
+Apostle
 Case 39
+Open Water
 Never Let Go
-The Uninvited|uninvited
-Book of Shadows: Blair Witch 2|blair witch 2
+The Dark and the Wicked|dark and the wicked
+Renfield
+Saw 3D
+A Nightmare on Elm Street (2010)
 The Medium|medium
+The Ring Two
+The Uninvited|uninvited
+Flatliners
+Jason X
+Freaky
+The Devil Inside|devil inside
+Book of Shadows: Blair Witch 2|blair witch 2
+Ginger Snaps
+Land of the Dead
 Ju-On: The Grudge|ju-on|ju on
-Carriers
-The Collector|collector
-Grave Encounters
+The Last Exorcism|last exorcism
+Bird Box Barcelona
+Curse of Chucky
+Planet Terror
 Raw
 Fright Night
+Carriers
+The Collector|collector
+Texas Chainsaw 3D
+Seed of Chucky
 Clown in a Cornfield
+The Final Girls
+Grave Encounters
+3 from Hell
+Cult of Chucky
 Night Swim
-The Messengers|messengers
 Y2K
-The Loved Ones|loved ones
-Chernobyl Diaries
+Creep 2
+The Messengers|messengers
+Rob Zombie's Halloween II|halloween ii
+The Silence
+The Lazarus Effect
 Veronica|verónica
-Mirrors
+Saw VI
+Happy Death Day 2U
+Come Play
+The Loved Ones|loved ones
+Dracula 2000
+Rings
 Goodnight Mommy
+Saw IV
+Paranormal Activity 4
+Mirrors
+Leatherface
 Byzantium
+The Devil's Backbone|devils backbone
+The Lodge
 Possessor
+Hide and Seek
+The Strangers: Prey at Night
+The Omen (2006)
+Saw V
+Fear Street Part One: 1994|fear street 1994|fear street
+Chernobyl Diaries
 One Missed Call
-The Eye|eye
-P2
-Thirst
+V/H/S/94
 Apartment 7A
+Antebellum
+Session 9
+Thirst
+Child's Play (2019)
+Dog Soldiers
+The Eye|eye
+The Blackcoat's Daughter|the blackcoats daughter
+Lamb
 Imaginary
+The Awakening
+Rogue
+The Void
+Kill List
+The Hills Have Eyes 2
 Tarot
+P2
+The Girl with All the Gifts
+Wrong Turn 2
+Black Christmas (2006)
+The Fog (2005)
+The House of the Devil
+Piranha 3DD
+Synchronic
+Eight Legged Freaks
+Fear Street Part Three: 1666|fear street 1666
+Fear Street Part Two: 1978|fear street 1978
 Censor
+The Grudge 2
+Cursed
+V/H/S/2
 Stake Land
+Resolution
+I Am the Pretty Thing That Lives in the House
+Valentine
+Poltergeist (2015)
 Impetigore
-Tigers Are Not Afraid
+There's Someone Inside Your House
+Diary of the Dead
+Starve Acre
+Better Watch Out
+The Lords of Salem
 Werewolves
+I'll Always Know What You Did Last Summer
+A Field in England
+Sweetheart
+Troll Hunter|trollhunter
+The Stepfather
+Spring
+Tigers Are Not Afraid
+Pontypool
 Hold Your Breath
+Black Water
+The Hitcher
+The Unholy
+REC 2
+Urban Legends: Final Cut
+The Sacrament
+Sputnik
+Enys Men
+The Innkeepers
+Black Christmas (2019)
+Cabin Fever 2
+Primeval
+The Possession of Hannah Grace
+Willow Creek
+Antiviral
+An American Haunting
+Turistas
+Prey for the Devil
+Splinter
+Shark Night
+Cherry Falls
+Dead Snow
+Tragedy Girls
+Hagazussa
+Grave Encounters 2
+The Reef
+The Vatican Tapes
+Harbinger Down
+Stopmotion
+The Last Exorcism Part II
+Something in the Dirt
+Anna and the Apocalypse
+Rare Exports
+She Dies Tomorrow
+The Wind
+The Haunting of Molly Hartley
+The Seventh Day
 """, """
 The Exorcist|exorcist
 The Shining|shining
