@@ -6542,168 +6542,694 @@ Day|days
 """, ['Name a unit of measurement'], SCI)
 simple('lake', """
 Lake Superior|superior
+Lake Michigan|michigan
 Lake Tahoe|tahoe
 Lake Ontario|ontario
-Lake Michigan|michigan
-Loch Ness
-Caspian Sea|caspian
-Lake Baikal|baikal
 Lake Erie|erie
-Dead Sea
-Lake Como|como
-Lake Victoria|victoria
+Loch Ness
 Great Salt Lake|salt lake
-Crater Lake
-Lake Powell|powell
-Lake Titicaca|titicaca
-Lake Placid|placid
-Lake Mead|mead
+Lake Victoria|victoria
 Lake Huron|huron
-Lake Okeechobee|okeechobee
+Lake Powell|powell
+Crater Lake
+Lake Como|como
+Lake Baikal|baikal
+Lake Mead|mead
 Lake Champlain|champlain
+Lake Okeechobee|okeechobee
+Caspian Sea|caspian
+Lake Titicaca|titicaca
+Dead Sea
+Lake Placid|placid
+Lake Geneva|geneva
 Lake Lanier|lanier
 Lake Tanganyika|tanganyika
-Lake Geneva|geneva
-Lake of the Ozarks|ozarks
 Lake Pontchartrain|pontchartrain
-Great Slave Lake
-Lake Garda|garda
 Lake George
+Lake of the Ozarks|ozarks
 Lake Havasu|havasu
-Lake Malawi|malawi
 Lake Winnipesaukee|winnipesaukee
+Great Slave Lake
 Lake Norman|norman
-Great Bear Lake
-Flathead Lake|flathead
-Lake Winnipeg|winnipeg
 Smith Mountain Lake|smith mountain
-The Finger Lakes|finger lakes
-Caddo Lake
-Walden Pond|walden
-Lake Nicaragua|nicaragua
+Lake Garda|garda
+Flathead Lake|flathead
+Lake Malawi|malawi
+Lake Winnipeg|winnipeg
+Great Bear Lake
 Lake Louise|louise
-Lake Chelan|chelan
-Lake Lucerne|lucerne
-Seneca Lake|seneca
+Lake Nicaragua|nicaragua
+Walden Pond|walden
 Yellowstone Lake
-Lake Travis|travis
+Seneca Lake|seneca
+Lake Chelan|chelan
 Lake Anna|anna
-Salton Sea
-Lake of the Woods
-Lake St. Clair
-Lake Itasca
-Lake Jocassee
-Lake Hartwell
-Lake Lure
-Cayuga Lake|cayuga
-Torch Lake
-Lake Texoma|texoma
+Lake Travis|travis
+Lake Lucerne|lucerne
+The Finger Lakes|finger lakes
 Lake Gaston|gaston
+Cayuga Lake|cayuga
+Lake Jocassee
+Lake Lure
+Lake Hartwell
+Lake Texoma|texoma
+Lake St. Clair
 Lake Murray
-Aral Sea
+Lake of the Woods
+Caddo Lake
+Buggs Island Lake|kerr lake|buggs island
+Lake Itasca
+Torch Lake
 Lake Wallenpaupack
-Mono Lake
+Lake Marion
+Raystown Lake
 Lake Minnetonka
 Table Rock Lake
-Raystown Lake
-Lake Marion
-Buggs Island Lake|kerr lake|buggs island
-Sea of Galilee|lake kinneret|kinneret
-Lake Winnebago
-Pyramid Lake
-Candlewood Lake
 Moosehead Lake
-Mille Lacs
-Lake Constance
-Lake Chad
-Loch Lomond
-Lake Toba
-Lake Bled
+Candlewood Lake
 Chautauqua Lake
+Lake Winnebago
 Deep Creek Lake
-Lake Maggiore
-Lake Maracaibo
-Lake Pend Oreille
 Oneida Lake
-Lake Balaton
-Lake Windermere|windermere
-Reelfoot Lake
-Lake Vostok
-Lake Ladoga
-Lake Washington
-Possum Kingdom Lake
-Clear Lake
-Lake Hopatcong
-Sebago Lake
-Toledo Bend
+Salton Sea
+Mille Lacs
+Mono Lake
 Jordan Lake|jordan
-Lake Cumberland
+Sebago Lake
+Lake Hopatcong
+Crystal Lake
 Devils Lake
+Pyramid Lake
 Higgins Lake
+Lake Waban
+Reelfoot Lake
+Lake Manasarovar|manasarovar
+Possum Kingdom Lake
+Lake Texcoco
+Lake Agassiz
+Issyk-Kul|lake issyk-kul|issyk kul
 Lake Wylie
-Lake Eyre
-Lake Atitlán|lake atitlan
-Bear Lake
-Lake Turkana
+Lough Neagh
+Lake Bonneville
+Lake Cumberland
+Lake Pend Oreille
+China Lake
+Spirit Lake
+Toledo Bend
 Lake Martin
-High Rock Lake
-Claytor Lake
+Clear Lake
 Lake Eufaula
-Lake Coeur d'Alene|coeur d'alene
-Lake Okoboji|okoboji
-Swift Creek Reservoir|swift creek|swift creek lake
-Philpott Lake
-Lake Oconee
-Lake Biwa
-Lake Chesdin
-Lake Moomaw
-Moraine Lake
+Lake Ohrid
+Chilika Lake|chilka lake
+Pangong Tso|pangong lake
+Lake Kivu
+Lake Natron
+High Rock Lake
+Lake Van
+Lake Balkhash
+Plitvice Lakes
+Rutland Water
+Hussain Sagar
+Lake Berryessa
+Lake Washington
+West Lake
+Aral Sea
+Lake Okanagan|okanagan lake
 Beaver Lake
-Lake Nasser
-Kentucky Lake
 Norris Lake
+Eibsee
+Lake Volta
+Kentucky Lake
+Lake Urmia
+Lake Oconee
 Lake Ouachita
-Lake Kariba
-Falls Lake
-Utah Lake
+Lake Oswego
+Bear Lake
+Lake Trasimeno
+Lake Maracaibo
+Lake Constance
+Lake Sevan
+Qinghai Lake|koko nor
+Loch Lomond
 Lake Mendota
+Sea of Galilee|lake kinneret|kinneret
+Lake Vänern|lake vanern|vanern
+Lake Windermere|windermere
+Lake Coeur d'Alene|coeur d'alene
+Tonlé Sap|tonle sap
+Lake Maggiore
+Lake Bled
+Pitch Lake
+Donner Lake
+Lake Skadar|lake shkodra|lake scutari
+Bde Maka Ska|lake calhoun
+Lake Hillier
+Quabbin Reservoir
+Königssee|konigssee
+Lake Balaton
+Lake Chad
+Lake Zurich
+Lake Iseo
+Lake Saimaa|saimaa
 Leech Lake
+Serpentine|the serpentine
+Namtso|lake namtso|nam co
 Big Bear Lake
-Lake Sunapee
-Lake Crescent
-Lake Chapala
-Houghton Lake
-Lake Wobegon
-Dal Lake
+Lake Atitlán|lake atitlan
+Lake Tana
+Loch Morar
+Lake Ladoga
+Lake Annecy
+Heaven Lake|tianchi
+Lake Nahuel Huapi|nahuel huapi lake
+Lake Missoula
+Lake Toba
+Loktak Lake
+Lake Peipus
+Lake Khövsgöl|lake khovsgol|khuvsgul
+Sun Moon Lake
+Utah Lake
+Moraine Lake
+Mountain Lake
 Shasta Lake
-Lake Taupo
+Lake Mälaren|lake malaren|malaren
+Hoàn Kiếm Lake|hoan kiem lake
+Laguna de Bay|laguna lake
+Wannsee
+Lake Keowee
+Lake Lahontan
+Falcon Lake|falcon reservoir
+Lake Neusiedl|neusiedler see
+Lake Crescent
+Lake Assal
+Lake Onega
+Lake Turkana
+Grasmere
+Lake Pichola
+Lake Vostok
 Lake Lewisville
-Bull Shoals Lake
-Saratoga Lake
-Lake Conroe
-Lake Charlevoix
+Lake Lugano
 Lake Guntersville
-Lake Simcoe
+Sambhar Lake
+Bull Shoals Lake
+Lake Starnberg|starnberger see
+Lake Austin
+Vembanad
+Lake Mungo
 Dale Hollow Lake
+Wastwater|wast water
 Lake Allatoona
+Lake Eyre
+Wular Lake
+Lake Conroe
+Lake Vyrnwy
+Lake Sunapee
+Gatun Lake
+Claytor Lake
+Lake Nasser
+Lake Biwa
+Lake Kariba
+Chiemsee|lake chiem
+Lake Oahe
+Lake Chapala
+Lake Argyle
+Lake Tuz
+Lake Retba|lac rose
+Lake Prespa
+Lake Albano
+Lewis Smith Lake|smith lake
+Lake Simcoe
+Lake Minnewanka
+Loch Katrine
+Falls Lake
+Taal Lake
+Houghton Lake
+Kielder Water
+Lake Albert
+Percy Priest Lake|j. percy priest lake
+Lake Attersee|attersee
+Poyang Lake
+Lake Hula
+Lake Nipigon
+Dal Lake
+Onondaga Lake
 Lake Athabasca
+Lake Orta
+Lake Zaysan
+Lady Bird Lake|town lake
+Tegernsee
+Derwentwater|derwent water
+Lake Taupo
+Lake Bolsena
+Ullswater
+Lake Tai|taihu
+Lake Vättern|lake vattern|vattern
+Coniston Water
+Lake Qarun
+Lake Ashi
+Llyn Tegid|bala lake
+Lake Wobegon
+Loch Awe
+Lake Bracciano
+Lake Sakakawea
+Convict Lake
+Lake Tekapo
+Lake Poopó|lake poopo
+Lake Junaluska
 Lake Burton
+Lake Macquarie
+Elephant Butte Lake|elephant butte reservoir
+Lake Jesup
 Lake McDonald
-Lake Barkley
+Lake Enriquillo
+Lake Bohinj
+Lake Arthur
+Lake Merritt
+Lake Charlevoix
+Loch Fyne
+Lake Tōya|lake toya
+Shuswap Lake
+Grand Lake St. Marys
+Lake Kawaguchi|kawaguchiko
+Lough Erne
+Saranac Lake
 Peyto Lake
-Lake Seminole
+Lake Brienz
+Lake Ray Hubbard
+Lake Bosumtwi
+Loch Tay
+Otsego Lake
+Lake Muskoka
+Sam Rayburn Reservoir|lake sam rayburn
+Lake Barkley
+Wörthersee|worthersee|lake worth (austria)
+Loch Linnhe
+Lake Pepin
+Lake Wolfgang|wolfgangsee
+Lake Vermilion
 Lake Union
+Lough Corrib
+Lake Nakuru
+Lake Naivasha
+Lake Cachuma
+Lake Seminole
+Lake Almanor
+Song-Kul|son kul
+Loch Leven
+Canyon Lake
 Emerald Lake
-Lake Apopka
+Lake Elton
+Lake Neuchâtel|lake neuchatel
+Flaming Gorge Reservoir|flaming gorge
+Lake Monona
+Lake McConaughy
+Buttermere
+Nainital Lake|naini lake
+Lac du Bourget|lake bourget
 Jenny Lake
-Lake Tohopekaliga|lake toho
-Lake Wakatipu
-Priest Lake
+Squam Lake
+Lake Elsinore
+Lake Prince
+Lake Meade
+Western Branch Reservoir
+Lake Ilopango
+Karakul
+Briery Creek Lake
+Saratoga Lake
+Lake Drummond
+Lake Caroline
+Lake Frederick
+Dongting Lake
+Hungry Mother Lake
+Lake Burley Griffin
+Flannagan Reservoir|john w. flannagan reservoir
+Reindeer Lake
+Carvins Cove
+Lake Suwa
+Lough Derg
+Truman Lake|harry s. truman reservoir
+Tygart Lake
+Klamath Lake|upper klamath lake
+Summersville Lake
+Swift Creek Reservoir|swift creek|swift creek lake
+Red Lake
 Lake Nipissing
-Jackson Lake
+Lake Wakatipu
+Keuka Lake
+Lake Chatuge
+Dillon Reservoir|lake dillon
+Watauga Lake
+Philpott Lake
+Lake Apopka
+Lake Rhodhiss
+Erhai Lake|erhai
+Maligne Lake
+Indian Lake
+Lake Nemi
+Lake Willoughby
+Inle Lake
+Haweswater
+Lake Thun
+Lake Okoboji|okoboji
+Skaneateles Lake
+Loch Shiel
+Priest Lake
+Lake Pukaki
+Lake Isabella
+Lake Memphremagog
+Lake Mjøsa|lake mjosa|mjosa
+Lake Lanao
+Pushkar Lake
+Lay Lake
+Lake Jordan
+Douglas Lake
+Lake Argentino
+Blue Mesa Reservoir
+Lake Mohave
+Lake Thurmond|clarks hill lake|j. strom thurmond lake
+Lake Tohopekaliga|lake toho
+Lake Chesdin
+Yamdrok Lake
+Lake Moomaw
+Wallowa Lake
+Lake Khanka
+Kootenay Lake
+Fontana Lake
+Lake Wānaka|lake wanaka
 Diablo Lake
+Lake Sainte-Croix|lac de sainte-croix
+Orange Lake
+Fort Peck Lake
+Folsom Lake
+Jackson Lake
+Canandaigua Lake
+Loch Lochy
+Lake Sammamish
+Lake Toxaway
 Lake Manitoba
+Old Hickory Lake
+Lake Tharthar
+Lake Oroville
+General Carrera Lake|lake buenos aires
+Lake Sinclair
+Grand Lake
+Uvs Lake
+Lake Assad
+Loch Maree
+Lake Bistineau
+Center Hill Lake
+Lake Wawasee
+Lake Tenkiller|tenkiller ferry lake
+Lake Hallstatt|hallstätter see
+Lake Livingston
+Lake Fork
+Ammersee
+Green Lake
+Lake Inari
+Lake Nacimiento
+Lake James
+Lake Ronkonkoma
+Lake Whitney
+Thirlmere
+Lake Edward
+Lake Managua
+Lake Bangweulu
+Lake Casitas
+Lake Taneycomo
+Loch Earn
+Tellico Lake
+Achensee|lake achen
+Lake Buchanan
+Lake Ilmen
+Greers Ferry Lake
+Navajo Lake
+Lake Winnipegosis
+Horsetooth Reservoir
+Lake Moultrie
+Kelimutu
+Lugu Lake
+Badin Lake
+Lake Worth Lagoon
+Lake Coatepeque
+Bassenthwaite Lake
+Lough Ree
+Lake Waccamaw
+Garibaldi Lake
+Gull Lake
+Lake Corpus Christi
+Lake LBJ|lake lyndon b. johnson
+Lake Eola
+Fallen Leaf Lake
+Pymatuning Lake|pymatuning reservoir
+Broken Bow Lake
+Patoka Lake
+Grapevine Lake|lake grapevine
+Dian Lake|dianchi
+Strawberry Reservoir
+Lake Kyoga
+Lake Yamanaka
+Lake Pátzcuaro|lake patzcuaro
+Lake Tawakoni
+Weiss Lake
+Mark Twain Lake
+Lake Nockamixon
+Walloon Lake
+Lake Scott
+Ross Barnett Reservoir
+Newfound Lake
+Lake Arenal
+Carlyle Lake
+Cherokee Lake
+Medina Lake
+Lake Eildon
+Lake Pedder
+Lake Butler
+Sardis Lake
+Lake Mattamuskeet
+Greenwood Lake
+Lake Borgne
+Nickajack Lake
+Redfish Lake
+Lake Chūzenji|lake chuzenji
+Lake Bogoria
+Lake Hāwea|lake hawea
+Llyn Padarn
+Pickwick Lake
+Watts Bar Lake
+Lake Müritz|muritz
+Schroon Lake
+Lake Manyara
+Lake Te Anau
+Chickamauga Lake
+Lake Tillery
+Hebgen Lake
+Cave Run Lake
+Lake Towada
+Lake Torrens
+Tims Ford Lake
+Lake Billy Chinook
+Lake Sebu
+Rend Lake
+Lake Thunderbird
+Lake Shelbyville
+Wachusett Reservoir
+Logan Martin Lake
+Loch Raven Reservoir|loch raven
+Wilson Lake
+Buckeye Lake
+Joe Pool Lake
+Castle Rock Lake
+Lake Rukwa
+Lake Ngami
+Payette Lake
+Lake Granby
+Lake Amistad|amistad reservoir
+Trinity Lake
+Lake Baringo
+Lake Mweru
+Lake Gogebic
+Lough Mask
+Lake Harriet
+Lake Mashū|lake mashu
+Lake Hefner
+Lake Glenville
+Lake Eyasi
+Lake Siljan
+Moses Lake
+Lake Quinault
+Milford Lake
+Lake Päijänne|lake paijanne
+Lakes of Killarney|lough leane
+Lake Maxinkuckee
+Lake Nokomis
+Conneaut Lake
+Lake of the Isles
+Arkabutla Lake
+Lake Matano
+Lake Weir
+Lake Quinsigamond
+Lake Hamana
+Mountain Island Lake
+Stockton Lake
+Conesus Lake
+Lake Barcroft
+Lake Batur
+Lake Waco
+Lavon Lake|lake lavon
+Belton Lake
+Lake Kasumigaura
+Jamaica Pond
+Lake Monroe
+Lake Bomoseen
+Waterton Lake
+Lake Rotorua
+Choke Canyon Reservoir
+Bass Lake
+Lake Maurepas
+Wheeler Lake
+Lake Banyoles
+Lake Zell|zeller see
+Raquette Lake
+Lake Blue Ridge
+Lake Meredith
+Pomme de Terre Lake
+Laurel River Lake
+Lake Llanquihue
+Lake Manapouri
+West Point Lake
+Mullett Lake
+Lake Zoar
+Songkhla Lake
+Flagstaff Lake
+Lake Kussharo
+Rydal Water
+Lake Wendouree
+Nolin Lake
+False River
+Saguaro Lake
+Cheat Lake
+Harveys Lake
+Eagle Mountain Lake
+Keystone Lake
+Lake Delton
+Canyon Ferry Lake
+Lake Greenwood
+Lake Catherine
+Tuttle Creek Lake
+Ross Lake
+Glen Lake
+Owasco Lake
+Norfork Lake
+Lake Granbury
+Lake Jackson
+Lake Sanabria
+Whiskeytown Lake
+Lake Dardanelle
+Rough River Lake
+Clinton Lake
+South Holston Lake
+Lake Waramaug
+Lake Wateree
+Lake Yojoa
+Lake Agnes
+Long Lake
+Lake St. Lucia
 Lake Arrowhead
+Lake Leelanau
+Boone Lake
+Lake Worth
+Burt Lake
+Lake Lillinonah
+Jordanelle Reservoir
+Cheney Reservoir
+Lake Springfield
+Lake Herrington|herrington lake
+Perry Lake
+Lake Rabun
+Lake Habbaniyah
+Lake Inawashiro
+Rangeley Lake
+Lake Blackshear
+Lake Izabal
+Lake Seliger
+Lake Harris
+Lake Wappapello
+Lake Charles
+Lake Cuitzeo
+Liberty Reservoir
+Lake Kissimmee
+Green River Lake
+Lake Valencia
+Great Pond
+Creve Coeur Lake
+Mirror Lake
+Taylorsville Lake
+DeGray Lake
+Lake Istokpoga
+Benbrook Lake
+Lake Tuscaloosa
+Lake Maninjau
+June Lake
+Leesville Lake
+Lake Talquin
+Lake Harding
+Grenada Lake
+Bantam Lake
+Lake Gairdner
+Barren River Lake
+White Bear Lake
+Lake Tarpon
+Lake Jindabyne
+Lake Conway
+Stonewall Jackson Lake
+Lake Sentani
+Cross Lake
+Lake Santeetlah
+Lake Decatur
+Lake Wingra
+Spy Pond
+Calcasieu Lake
+Lake Junín|lake junin
+Fort Loudoun Lake
+Stillhouse Hollow Lake
+Lake Phelps
+Lake Marble Falls
+Inks Lake
+Fremont Lake
+Enid Lake
+Lake Poso
+Lake Baskunchak
+Lake Accotink
+Lake Santa Fe
+Tupper Lake
+Dove Lake
+Shoshone Lake
+Lake Mohawk
+Cedar Creek Lake
+Lake Louisa
+Lake Russell
+Lake Bratan|lake beratan
+Lake Eustis
+Lake Singkarak
+Burke Lake
+Catahoula Lake
+Mosquito Lake
+Lake Claiborne
+Blue Mountain Lake
+Lake Griffin
+Budd Lake
+Lake Hickory
+Lake Manatee
+Lake Monticello
+Lake Pleasant
+Lake Osborne
+Roosevelt Lake|theodore roosevelt lake
+Lake Dora
+Lake Hamilton
+Lake Maury|mariners' lake
+Lake Ida
+Sandy River Reservoir
+Lake Chicot
 """, ['Name a famous lake'], GEO)
 simple('stranger', """
 Eleven|el|jane
