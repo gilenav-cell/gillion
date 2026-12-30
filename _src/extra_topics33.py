@@ -775,55 +775,55 @@ Odetta
 Giveon
 """, ['Name a famous person known by just one name (stage names and first-name-only fame both count)'], MIX)
 simple('womenathlete', """
-Caitlin Clark|caitlyn clark
 Serena Williams|serena
+Caitlin Clark|caitlyn clark
 Venus Williams|venus
-Naomi Osaka|osaka
-Coco Gauff|gauff
 Angel Reese
+Coco Gauff|gauff
+Naomi Osaka|osaka
 Billie Jean King
 Ronda Rousey|rousey
 Simone Biles|biles
 Maria Sharapova|sharapova
 A'ja Wilson|aja wilson
-Paige Bueckers|bueckers
 Tonya Harding
-Brittney Griner|griner
+Paige Bueckers|bueckers
 Danica Patrick|danica
+Brittney Griner|griner
 Sha'Carri Richardson|shacarri richardson|sha carri richardson|shacarri
-Steffi Graf
 Sue Bird
+Steffi Graf
 Monica Seles
 Lindsey Vonn|vonn
-Anna Kournikova|kournikova
 Megan Rapinoe|rapinoe
+Anna Kournikova|kournikova
 Nancy Kerrigan
 Ilona Maher
-Candace Parker
 Katie Ledecky|ledecky
+Candace Parker
 Breanna Stewart
 Nadia Comaneci|nadia comaneci
-Laila Ali
 Mia Hamm
+Laila Ali
 Suni Lee|sunisa lee
 Trinity Rodman
 Martina Navratilova|navratilova
 Aryna Sabalenka|sabalenka
 Olivia Dunne (Livvy)|livvy dunne|olivia dunne
-Kelsey Plum
 Sabrina Ionescu|ionescu
+Kelsey Plum
 Iga Świątek|iga swiatek|swiatek
 Florence Griffith Joyner (Flo-Jo)|flo jo|flojo|florence griffith joyner
 Alex Morgan
 Cameron Brink
+Lisa Leslie
 Chris Evert
 Nelly Korda
-Lisa Leslie
 Diana Taurasi|taurasi
 Amanda Nunes
 Chloe Kim
-Emma Raducanu
 Cheryl Miller
+Emma Raducanu
 Michelle Kwan
 Alysa Liu
 Hope Solo
@@ -833,10 +833,10 @@ Jessica Pegula
 Shawn Johnson
 Aly Raisman
 Madison Keys
-Tara Lipinski
 JuJu Watkins|juju watkins
-Sloane Stephens
+Tara Lipinski
 Martina Hingis
+Sloane Stephens
 Eileen Gu
 Claressa Shields
 Sam Kerr
@@ -844,8 +844,8 @@ McKayla Maroney
 Abby Wambach|wambach
 Valentina Shevchenko
 Jackie Joyner-Kersee|jackie joyner kersee
-Kayla Harrison
 Holly Holm
+Kayla Harrison
 Michelle Wie|michelle wie west
 Sydney McLaughlin-Levrone|sydney mclaughlin|sydney mclaughlin levrone
 Dawn Staley
@@ -854,38 +854,38 @@ Sheryl Swoopes
 Alexia Putellas
 Skylar Diggins|skylar diggins smith
 Elena Rybakina|rybakina
-Mirra Andreeva|andreeva
-Paige VanZant
 Gabby Thomas
+Paige VanZant
+Mirra Andreeva|andreeva
 Bethany Hamilton
 Azzi Fudd|fudd
 Mary Lou Retton
-Marta
 Mikaela Shiffrin|shiffrin
+Marta
 Ash Barty|ashleigh barty
 Napheesa Collier
 Gabby Douglas
-Becky Hammon|hammon
 Annika Sörenstam|annika sorenstam|sorenstam
+Becky Hammon|hammon
 Mallory Swanson|mallory pugh
 Marion Jones
 Elena Delle Donne
-Aliyah Boston|boston
 Jordan Chiles
-Jennifer Capriati
+Aliyah Boston|boston
 Allyson Felix
+Jennifer Capriati
 Aitana Bonmatí|aitana bonmati
 Tamika Catchings
 Dorothy Hamill
-Arike Ogunbowale
 Rose Namajunas
+Arike Ogunbowale
 Oksana Baiul
-Kelsey Mitchell
 Nastia Liukin
+Kelsey Mitchell
 Mo'ne Davis|mone davis
-Nneka Ogwumike
-Miesha Tate
 Kerri Strug
+Miesha Tate
+Nneka Ogwumike
 Zheng Qinwen|qinwen zheng
 Hailey Van Lith|van lith
 Wilma Rudolph
@@ -894,80 +894,80 @@ Carli Lloyd
 Lindsay Davenport
 Kristi Yamaguchi
 Lolo Jones
-Lydia Ko
 Babe Didrikson Zaharias|babe didrikson|babe zaharias
-Alyssa Thomas
-Jessica Mendoza
+Lydia Ko
 Lindsey Horan
+Jessica Mendoza
+Alyssa Thomas
 Chiney Ogwumike
 Shelly-Ann Fraser-Pryce|shelly ann fraser pryce
 Yuna Kim|kim yuna
 Bianca Andreescu|andreescu
-Simona Halep|halep
-Paula Radcliffe
-Summer McIntosh
 Althea Gibson
+Summer McIntosh
+Paula Radcliffe
+Simona Halep|halep
 Gabriela Sabatini|sabatini
-Rose Lavelle
 Brandi Chastain|chastain
+Rose Lavelle
 Katelyn Ohashi
 Hilary Knight
-Jasmine Paolini|paolini
 Kamilla Cardoso|cardoso
+Jasmine Paolini|paolini
 Rebecca Lobo
 Kelley O'Hara|kelley ohara
 Victoria Azarenka|azarenka
-Keely Hodgkinson|hodgkinson
-Margaret Court|court
-Tobin Heath
 Kerri Walsh Jennings|kerri walsh
+Tobin Heath
+Margaret Court|court
+Keely Hodgkinson|hodgkinson
 Shannon Miller
-Gabby Reece|gabrielle reece
-Katarina Witt
 Dominique Moceanu
+Katarina Witt
+Gabby Reece|gabrielle reece
 Tara Davis-Woodhall|tara davis
 Chelsea Gray
 Flau'jae Johnson|flaujae
-Ana Ivanovic|ivanovic
 Misty May-Treanor|misty may|misty may treanor
+Ana Ivanovic|ivanovic
 Sasha Cohen
 Dominique Dawes
 Mary Earps|earps
 Leah Williamson|williamson
 Peggy Fleming
-Alessia Russo|russo
 Nancy Lieberman|lieberman
+Alessia Russo|russo
 Evonne Goolagong|goolagong
 Chloe Kelly
-Olga Korbut
 Christen Press
-Gertrude Ederle|ederle
+Olga Korbut
 Justine Henin|henin
+Gertrude Ederle|ederle
 Jennie Finch
 Esther Williams
 Jonquel Jones
-Rhea Ripley|ripley
 Ons Jabeur|jabeur
+Rhea Ripley|ripley
 Lauren Jackson
 Kim Clijsters|clijsters
 Lucy Bronze|bronze
 Jade Carey
-Charlotte Flair|charlotte
 Christy Martin
-Jackie Young
+Charlotte Flair|charlotte
 Kathrine Switzer
-Liv Morgan
+Jackie Young
 Cris Cyborg|cyborg
-Chyna
+Liv Morgan
 Lexi Thompson
+Chyna
 Rhyne Howard
-Becky Lynch|lynch
 Julie Foudy
+Becky Lynch|lynch
 Swin Cash|cash
 Nikki Bella|the bella twins|brie bella
 Angelique Kerber|kerber
-Tiffany Stratton
 Jewell Loyd
+Tiffany Stratton
 Sasha Banks|mercedes mone|mercedes moné
 Alexa Bliss|bliss
 Tracy Austin|austin
@@ -975,40 +975,40 @@ Li Na
 Diana Nyad|nyad
 Bayley
 Susie Wolff|wolff
-Kamila Valieva|valieva
 Beth Mead|mead
+Kamila Valieva|valieva
 Tina Thompson
 Missy Franklin
 Hannah Hidalgo|hidalgo
-Jade Cargill|cargill
 Sylvia Fowles|fowles
+Jade Cargill|cargill
 Petra Kvitova|kvitova
 Courtney Vandersloot|vandersloot
-Bianca Belair|belair
 Arantxa Sanchez Vicario|sánchez vicario|sanchez vicario
-Cathy Freeman|freeman
+Bianca Belair|belair
 Garbine Muguruza|muguruza
+Cathy Freeman|freeman
 Atthaya Thitikul|jeeno thitikul
 Lita
 Charley Hull|hull
 Femke Bol|bol
-Trish Stratus|trish
 Amanda Serrano|serrano
+Trish Stratus|trish
 Manon Rhéaume|manon rheaume
 Mary Pierce|pierce
 Caster Semenya|semenya
 Katie Taylor
-Marie-Philip Poulin|poulin
 Chamique Holdsclaw|holdsclaw
+Marie-Philip Poulin|poulin
 Asuka
-Picabo Street
 Dara Torres
+Picabo Street
 Alyssa Naeher
 Lusia Harris
 Vivianne Miedema|miedema
-Kelly Holmes
-Lindsay Whalen|whalen
 Naomi Girma
+Lindsay Whalen|whalen
+Kelly Holmes
 Angel McCoughtry|mccoughtry
 Zhang Weili|weili zhang
 Crystal Dunn
@@ -1016,10 +1016,10 @@ Joan Benoit Samuelson|joan benoit
 Natalie Coughlin
 Christine Sinclair|sinclair
 Shalane Flanagan
-Kelsie Whitmore|whitmore
-Jamie Chadwick|chadwick
-Jelena Jankovic|jankovic
 Amelie Mauresmo|mauresmo
+Jelena Jankovic|jankovic
+Jamie Chadwick|chadwick
+Kelsie Whitmore|whitmore
 Emma McKeon|mckeon
 Elaine Thompson-Herah|elaine thompson
 Masai Russell
@@ -1033,8 +1033,8 @@ Sifan Hassan|hassan
 Ada Hegerberg|hegerberg
 Seimone Augustus|augustus
 Sania Mirza|mirza
-P.V. Sindhu|pv sindhu|sindhu
 Sanya Richards-Ross|sanya richards
+P.V. Sindhu|pv sindhu|sindhu
 Ariarne Titmus|titmus
 Dawn Fraser|fraser
 Michelle Akers|akers
@@ -1048,42 +1048,42 @@ Laura Davies|davies
 Smriti Mandhana|mandhana
 Sonja Henie|henie
 Yaroslava Mahuchikh|mahuchikh
-Joanna Jedrzejczyk|joanna
-Sarah Sjostrom|sjöström|sjostrom
-Kristine Lilly|lilly
-Tessa Virtue|virtue
 Gretchen Walsh
-Victoria Pendleton|pendleton
+Sarah Sjostrom|sjöström|sjostrom
+Tessa Virtue|virtue
+Joanna Jedrzejczyk|joanna
+Kristine Lilly|lilly
 Nancy Lopez
+Victoria Pendleton|pendleton
 Wendie Renard|renard
 Simone Manuel
 Kate Douglass
 Dina Asher-Smith|asher-smith
-Faith Kipyegon|kipyegon
 Julien Alfred
+Faith Kipyegon|kipyegon
 Mary Kom|kom
-Hailie Deegan|deegan
 Hayley Wickenheiser|wickenheiser
+Hailie Deegan|deegan
 Jessica Korda
 Minjee Lee
-Rebeca Andrade|andrade
 Maureen Connolly|little mo
+Rebeca Andrade|andrade
 An Se-young|an se young
 Summer Sanders
 Brooke Henderson|henderson
-Jennifer Jones
 Fanny Blankers-Koen|blankers-koen
+Jennifer Jones
 Ticha Penicheiro
 Janet Guthrie
 Saina Nehwal|nehwal
 Mao Asada|asada
 Suzanne Lenglen|lenglen
-Valarie Allman|allman
 Cappie Pondexter|pondexter
+Valarie Allman|allman
 Carissa Moore
 Yolanda Griffith
-Shirley Muldowney|muldowney
 Sarah Nurse
+Shirley Muldowney|muldowney
 Lisa Fernandez
 Courtney Dauwalter|dauwalter
 Helen Wills|helen wills moody
@@ -1091,43 +1091,43 @@ Cat Osterman
 Leylah Fernandez|fernandez
 Merlene Ottey|ottey
 Taylor Heise|heise
-Yelena Isinbayeva|isinbayeva
 Bonnie Blair
+Yelena Isinbayeva|isinbayeva
 Briana Scurry|scurry
-Janja Garnbret|garnbret
 Jessie Diggins|diggins
+Janja Garnbret|garnbret
 Lilly King
 Ellyse Perry|perry
 P.T. Usha|pt usha|usha
-Torri Huske|huske
 Birgit Prinz|prinz
+Torri Huske|huske
 Eugenie Bouchard|genie bouchard|bouchard
 Federica Pellegrini|pellegrini
 Lynette Woodard
 Brittany Force
-Penny Oleksiak|oleksiak
 April Ross
+Penny Oleksiak|oleksiak
 Paula Creamer|creamer
 Bridget Carleton
 Blanka Vlasic|vlašić|vlasic
-Sarah Storey|storey
 Helen Glover|glover
+Sarah Storey|storey
 Mary Decker|mary decker slaney
-Sarah Hughes
 Christie Rampone|rampone
+Sarah Hughes
 Mithali Raj|raj
 Lorena Ochoa|ochoa
 Sky Brown
 Homare Sawa|sawa
-Rose Zhang|zhang
-Katie Moon
 Julie Krone
+Katie Moon
+Rose Zhang|zhang
 Yusra Mardini|mardini
 Gail Devers|devers
 Mikaela Mayer|mayer
 Harmanpreet Kaur|kaur
-Kaylee McKeown
 Janet Evans|evans
+Kaylee McKeown
 Teresa Edwards
 Kirsty Coventry|coventry
 Liz Cambage|cambage
@@ -1137,15 +1137,15 @@ Ellen MacArthur|macarthur
 Regan Smith
 Cammi Granato|granato
 Jamie Anderson
-Elana Meyers Taylor|meyers taylor
 Des Linden|desiree linden|linden
+Elana Meyers Taylor|meyers taylor
 Ellie Simmonds|simmonds
 Jenny Thompson
 Carly Patterson
 Molly Seidel|seidel
 Inbee Park
-Natalie Gulbis|gulbis
 Amit Elor|elor
+Natalie Gulbis|gulbis
 Hannah Teter|teter
 Karrie Webb|webb
 Jocelyn Alo|alo
@@ -1158,9 +1158,9 @@ Katinka Hosszu|hosszú|hosszu
 Carolina Marin|marín|marin
 Dottie Kamenshek|kamenshek
 Mollie O'Callaghan|mollie ocallaghan
-Montana Fouts|fouts
-Tirunesh Dibaba|dibaba
 Kelly Clark
+Tirunesh Dibaba|dibaba
+Montana Fouts|fouts
 Tamyra Mensah-Stock|mensah-stock
 Sun Wen
 Se Ri Pak|pak
@@ -1179,73 +1179,74 @@ Meg Lanning|lanning
 Michelle Payne|payne
 Emma Coburn|coburn
 Sandi Morris
-Marianne Vos|vos
 Jordan Larson
+Marianne Vos|vos
 Jin Young Ko|ko jin-young
 Kathy Whitworth|whitworth
-Sun Yingsha
-Tai Tzu-ying|tai tzu ying
 Tanni Grey-Thompson|grey-thompson
+Tai Tzu-ying|tai tzu ying
+Sun Yingsha
 Erin Jackson
 Dalilah Muhammad
 Sophia Smith|sophia wilson
-Layne Beachley|beachley
 Mickey Wright
+Layne Beachley|beachley
 Mamie Johnson|peanut johnson
-Elissa Steamer|steamer
 Patty Berg
+Elissa Steamer|steamer
 Barbra Banda|banda
 Chloe Dygert|dygert
 Kim Yeon-koung|kim yeon koung
+Larisa Latynina|latynina
 Katherine Grainger|grainger
-Kaillie Humphries|humphries
 Asisat Oshoala|oshoala
+Kaillie Humphries|humphries
 Sasha DiGiulian|digiulian
 Simona de Silvestro|de silvestro
 Dutee Chand|chand
-Chen Meng
 Michele Smith
+Chen Meng
 Lyn St. James|lyn st james
 Laura Stacey
 Megan Keller
 Stephanie Gilmore|gilmore
-Sophie Devine|devine
 Tobi Amusan|amusan
+Sophie Devine|devine
 Rayssa Leal|leal
 Nicol David
 Quan Hongchan
 Shane Gould|gould
 Jessica Long|long
 Ruby Tui|tui
-Deepika Kumari|kumari
 Charlotte Dujardin|dujardin
+Deepika Kumari|kumari
 Tatjana Smith|tatjana schoenmaker|schoenmaker
 Lee Kiefer|kiefer
 Isabell Werth|werth
-Zhu Ting
 Julia Mancuso|mancuso
+Zhu Ting
 Brooke Raboutou|raboutou
 Lindsey Jacobellis|jacobellis
 Catherine Ndereba|ndereba
-Lizzie Armanto|armanto
 Ibtihaj Muhammad
+Lizzie Armanto|armanto
 Holly McPeak
 Angela Ruggiero|ruggiero
 Saori Yoshida|yoshida
 Lisa Carrington
 Stephanie Rice
-Peres Jepchirchir|jepchirchir
 Rachael Blackmore|blackmore
+Peres Jepchirchir|jepchirchir
 Hima Das|das
 Hidilyn Diaz|diaz
 Jessica Fox
 Dot Richardson
-Caroline Marks|marks
-Kate Courtney
 Logan Tom
+Kate Courtney
+Caroline Marks|marks
 Kristin Armstrong
-Flora Duffy|duffy
 Jocelyne Lamoureux|lamoureux
+Flora Duffy|duffy
 Oksana Masters|masters
 Monica Abbott|abbott
 Kelsey Robinson
@@ -1254,8 +1255,8 @@ Lang Ping
 Ashima Shiraishi|shiraishi
 Leticia Bufoni|bufoni
 Libby Trickett|trickett
-Caity Simmers|caitlin simmers|simmers
 Jeannie Longo|longo
+Caity Simmers|caitlin simmers|simmers
 Ila Borders|borders
 Kaori Icho|icho
 Kaetlyn Osmond|osmond
@@ -1264,48 +1265,48 @@ Kim Rhode|rhode
 Tatyana McFadden|mcfadden
 Sally Pearson|pearson
 Guo Jingjing
-Anna Meares|meares
 Lisa Andersen|andersen
+Anna Meares|meares
 Rosie Napravnik|napravnik
-Betty Cuthbert|cuthbert
 Hellen Obiri|obiri
+Betty Cuthbert|cuthbert
 Sis Bates
 Maria Bueno|bueno
 Abby Dow
-Cate Campbell
 Mariel Zagunis|zagunis
+Cate Campbell
 Chrissie Wellington|wellington
 Abbey Murphy
 Cassie Campbell|cassie campbell-pascall
 Tegla Loroupe|loroupe
 Deng Yaping
-Kadeisha Buchanan|buchanan
 Gwen Jorgensen|jorgensen
+Kadeisha Buchanan|buchanan
 Kelsey Stewart
 Brigid Kosgei|kosgei
 Bebe Vio|beatrice vio|vio
 Beezie Madden|madden
-Brianne Jenner
 Leisel Jones
+Brianne Jenner
 Ryoko Tani|tani
-Jessie Fleming|fleming
 Daniela Ryf|ryf
+Jessie Fleming|fleming
 Birgit Fischer
-Fu Mingxia
 Trischa Zorn|zorn
+Fu Mingxia
 Maria Mutola|mutola
 Hannah Roberts
 Derartu Tulu|tulu
-Emily Clark
 Paula Newby-Fraser|newby-fraser
-Clara Hughes
+Emily Clark
 Alise Willoughby
+Clara Hughes
 Cara-Beth Burnside|cara beth burnside
 Natalie Spooner|spooner
 Luciana Aymar|aymar
 Mirinda Carfrae|carfrae
-Nancy Greene|greene
 Nawal El Moutawakel|el moutawakel
+Nancy Greene|greene
 Penny Heyns|heyns
 Heather McKay|mckay
 Silken Laumann|laumann
@@ -1324,16 +1325,16 @@ Lydia Lassila|lassila
 Catriona Le May Doan|le may doan
 Vivian Cheruiyot|cheruiyot
 Maggie Mac Neil|macneil
-Marjorie Jackson
 Hassiba Boulmerka|boulmerka
+Marjorie Jackson
 Raelene Boyle|boyle
 Caroline Ouellette|ouellette
-Cindy Klassen|klassen
 Susan Devoy|devoy
-Meghan Duggan|duggan
+Cindy Klassen|klassen
 Torah Bright|bright
-Angela James
+Meghan Duggan|duggan
 Sarah Ulmer|ulmer
+Angela James
 Julie Chu|chu
 Barbara Kendall
 Sandra Schmirler|schmirler
@@ -1353,8 +1354,8 @@ Brianna Decker|decker
 Maddie Rooney|rooney
 Charmaine Hooper|hooper
 Rebecca Johnston
-Krissy Wendell|wendell
 Melissa Tancredi
+Krissy Wendell|wendell
 Kim St-Pierre|kim st pierre
 Danielle Goyette|goyette
 Jenny Potter

@@ -413,28 +413,28 @@ Dubai (a city, not a country)|dubai
 """)
 
 _rare_turn('Name a famous guitarist or drummer', MIX, 'guitarist', """
-Prince
-Ringo Starr|ringo
 Eric Clapton|clapton
+Ringo Starr|ringo
+Prince
 Jimi Hendrix|hendrix
-Phil Collins
 Dave Grohl|grohl
+Phil Collins
 Travis Barker
 George Harrison
 Paul McCartney
-Elvis Presley|elvis
 John Lennon
+Elvis Presley|elvis
 Kurt Cobain|cobain
 Taylor Swift
-Bob Dylan|dylan
 Jimmy Page
-Slash
+Bob Dylan|dylan
 Keith Richards
+Slash
 Johnny Cash
-Willie Nelson
 Eddie Van Halen|van halen
-Bruce Springsteen|springsteen
+Willie Nelson
 Ed Sheeran
+Bruce Springsteen|springsteen
 Brian May
 Paul Simon
 Neil Young
@@ -442,24 +442,24 @@ Tommy Lee
 Tom Petty
 John Bonham|bonham|bonzo
 Lenny Kravitz
-John Mayer
 Bob Marley
+John Mayer
 Carlos Santana|santana
-Chuck Berry
-Keith Moon
 Joe Walsh
 Jack White
+Chuck Berry
+Keith Moon
 Keith Urban
 Stevie Ray Vaughan|srv|stevie ray vaughn
 Buddy Holly
 Lindsey Buckingham
 Angus Young
-David Gilmour|gilmour
 Chad Smith
+David Gilmour|gilmour
 Don Henley
 Karen Carpenter
-Jeff Beck
 Lars Ulrich
+Jeff Beck
 James Hetfield|hetfield
 Neil Peart|peart
 Joan Jett
@@ -473,8 +473,8 @@ Brad Paisley
 Jerry Garcia
 Joni Mitchell
 Ronnie Wood|ron wood
-Vince Gill
 Mark Knopfler|knopfler
+Vince Gill
 Richie Sambora|sambora
 B.B. King|bb king|b b king
 Roger Taylor (Queen)|roger taylor
@@ -485,8 +485,8 @@ Dave Matthews
 Kirk Hammett
 Charlie Watts
 Ace Frehley
-Anderson .Paak|anderson paak|paak
 Paul Stanley
+Anderson .Paak|anderson paak|paak
 John Frusciante|frusciante
 The Edge|edge
 Dimebag Darrell|dimebag
@@ -502,8 +502,8 @@ Duane Allman
 Sheila E.|sheila e
 Robert Johnson
 Tony Iommi|iommi
-Glenn Frey|frey
 Pete Best
+Glenn Frey|frey
 Johnny Marr
 Buddy Guy
 Levon Helm
@@ -516,21 +516,21 @@ Joey Jordison
 Alex Van Halen
 Questlove|quest love
 Joe Bonamassa|bonamassa
-Peter Criss
 Peter Green
+Peter Criss
 Nick Mason
 Nile Rodgers
 Zakk Wylde
-Randy Rhoads
 Steve Vai
+Randy Rhoads
 Robert Smith
-Billy Corgan|corgan
 Jerry Reed
 Josh Homme|homme
+Billy Corgan|corgan
 Joe Perry
 Don Felder|felder
-Matt Bellamy|bellamy
 Marc Bolan|bolan
+Matt Bellamy|bellamy
 Alex Lifeson|lifeson
 Robert Fripp|fripp
 Buddy Rich
@@ -540,32 +540,32 @@ Muddy Waters
 Stephen Stills|stills
 George Benson
 Steven Adler
-Les Paul
 Mick Taylor
-Rory Gallagher|gallagher
+Les Paul
 Yngwie Malmsteen|yngwie
+Rory Gallagher|gallagher
 Rick Allen (Def Leppard)|rick allen
 Dexter Holland|noodles
 Robbie Robertson|robertson
-Danny Carey
 Pat Smear|smear
+Danny Carey
 Joe Strummer|strummer
 Hillel Slovak|slovak
 Mike Portnoy
 Joe Satriani|satriani
-Tre Cool
 Dave Mustaine|mustaine
+Tre Cool
 Jerry Cantrell|cantrell
-Ray Davies|davies
 Max Weinberg
+Ray Davies|davies
 Paul Weller|weller
-Neal Schon|schon
 Django Reinhardt|django
+Neal Schon|schon
 Derek Trucks|trucks
 John Williams
 Bo Diddley
-Johnny Ramone|ramone
 George Thorogood|thorogood
+Johnny Ramone|ramone
 Rivers Cuomo|cuomo
 Pat Metheny
 Sister Rosetta Tharpe|rosetta tharpe
@@ -583,18 +583,18 @@ Mick Mars|mars
 Gary Rossington|rossington
 Wes Borland|borland
 Gary Moore
-Johnny Winter|winter
 Jonny Greenwood|greenwood
+Johnny Winter|winter
 Dickey Betts|betts
 Bill Ward
 Mike Rutherford
+Daron Malakian|malakian
 John Lee Hooker|hooker
 Gene Krupa
-Daron Malakian|malakian
 Buckethead
 Billy Strings|strings
-Roger Mcguinn|mcguinn
 Steve Jones
+Roger Mcguinn|mcguinn
 Steve Howe|howe
 Mike Campbell|campbell
 Steve Hackett|hackett
@@ -605,354 +605,428 @@ Izzy Stradlin|izzy
 Dave Davies
 Malcolm Young
 John 5|john five
-Link Wray
-Eric Johnson
 Benji Madden
+Eric Johnson
+Link Wray
 H.E.R.|her
-Stone Gossard|gossard
 Mike McCready|mccready
+Stone Gossard|gossard
 Lou Reed|reed
 Warren Haynes|haynes
-Gary Clark Jr.|gary clark jr|gary clark
 Dick Dale
 Scott Ian|ian
+Gary Clark Jr.|gary clark jr|gary clark
 Thurston Moore
+John Denver
 Phil Rudd|rudd
 Albert King
 Kim Thayil|thayil
+Frank Zappa|zappa
 Ed O'Brien|ed obrien
-Duane Eddy
 Tim Henson|henson
+Duane Eddy
+Cat Stevens|yusuf islam
 Chuck Schuldiner|schuldiner
-Animal (the Muppet)|animal
+Syd Barrett
+Roy Orbison|orbison
+Waylon Jennings|waylon
+James Taylor
 Brad Delson|delson
 Jeff Hanneman|hanneman
+Tracy Chapman
 Graham Coxon|coxon
+Animal (the Muppet)|animal
 Adam Jones
-Peter Buck|buck
-Rick Nielsen|nielsen
 Josh Klinghoffer|klinghoffer
-Munky|james shaffer
 Marcus King
+Peter Buck|buck
+Munky|james shaffer
+Rick Nielsen|nielsen
 Carrie Brownstein|brownstein
-Synyster Gates|gates
-Allan Holdsworth|holdsworth
+Jim Croce|croce
 Lita Ford|ford
+Allan Holdsworth|holdsworth
+Synyster Gates|gates
+Kurt Vile|vile
 Adrian Smith
 Wes Montgomery
-Kurt Vile|vile
-Dave Murray
-Jesse Johnson
-Dan Auerbach|auerbach
-Kerry King
 Susan Tedeschi|tedeschi
+Jesse Johnson
+Nick Drake
+Dave Murray
+Kerry King
+Dan Auerbach|auerbach
 Michael Schenker|schenker
 Orianthi
+David Crosby|crosby
 Rick Springfield
-Stevie Young
-Vivian Campbell
-Marty Friedman|friedman
-Alex Turner
 Dennis Wilson
+Alex Turner
+Stevie Young
 Curtis Mayfield|mayfield
+Marty Friedman|friedman
+Vivian Campbell
 Stephen Carpenter
-Freddie King
 Marty Stuart|stuart
 Bob Weir|weir
-Mark Tremonti|tremonti
-Janick Gers|gers
+Freddie King
+Jack Johnson
+Zac Brown
 Adam Granduciel|granduciel
+Janick Gers|gers
+Mark Tremonti|tremonti
+Hozier
 John McLaughlin|mclaughlin
 Rudolf Schenker
-J Mascis|mascis
 Steve Clark
+J Mascis|mascis
+Merle Haggard|haggard
 Nick Valensi|valensi
 Brad Whitford|whitford
-Brent Hinds|hinds
 Jose Feliciano|josé feliciano|feliciano
+Brent Hinds|hinds
+Ike Turner
 Steve Smith
 Alexi Laiho|laiho
 John Sykes|sykes
+Wolfgang Van Halen|wolfgang
+Deryck Whibley|whibley
+Steve Cropper|cropper
+Jake E. Lee|jake e lee
+Walter Becker
+Jeff Porcaro|porcaro
+Greg Ginn|ginn
+Molly Tuttle|tuttle
+Mark Holcomb
 T-Bone Walker|t bone walker
 Andres Segovia|segovia
-Greg Ginn|ginn
-Deryck Whibley|whibley
-Jake E. Lee|jake e lee
-Steve Cropper|cropper
-Molly Tuttle|tuttle
-Jeff Porcaro|porcaro
-Carter Beauford
 Robby Krieger|krieger
 Brittany Howard|howard
-Kevin Shields|shields
-Ani DiFranco|difranco
+Melissa Etheridge|etheridge
+Carter Beauford
+Sturgill Simpson|sturgill
 Jason Becker|becker
+Ani DiFranco|difranco
+Kevin Shields|shields
 Micky Dolenz|dolenz
-Paul Gilbert
 Albert Hammond Jr.|albert hammond jr
+Paul Gilbert
 Richard Fortus|fortus
 C.C. DeVille|cc deville|deville
-John Petrucci|petrucci
-Adrian Belew|belew
 Rick Derringer|derringer
+Adrian Belew|belew
+John Petrucci|petrucci
+Patrick Stump|stump
+Bernie Leadon|leadon
 Scotty Moore
 Phil Collen|collen
-Mark Holcomb
-Patrick Stump|stump
+Ben Harper
 Uli Jon Roth|roth
-Dean DeLeo|deleo
 Frank Iero|iero
 Robin Trower|trower
-Albert Collins|collins
-Lightnin' Hopkins|lightnin hopkins
+Dean DeLeo|deleo
 Josh Freese|freese
+Lightnin' Hopkins|lightnin hopkins
+Albert Collins|collins
 Glenn Tipton|tipton
+Mike Oldfield|oldfield
 Elmore James
 Jeff Tweedy|tweedy
-Zacky Vengeance
+Jason Mraz|mraz
+Jeff "Skunk" Baxter|jeff skunk baxter|skunk baxter|jeff baxter
 Al Di Meola|di meola
+Zacky Vengeance
 K.K. Downing|kk downing|downing
 Ray Toro|toro
+Charlie Christian|christian
 Guthrie Govan|govan
 Gary Holt|holt
-Charlie Christian|christian
 Francis Rossi|rossi
-DJ Ashba|ashba
-Trey Anastasio|anastasio|trey
 Courtney Barnett|barnett
+Trey Anastasio|anastasio|trey
+Jason Isbell|isbell
+DJ Ashba|ashba
 Johnny Thunders|thunders
-Head|brian welch
 Chris Shiflett|shiflett
-Rick Parfitt|parfitt
+Steve Marriott|marriott
 Albert Lee
+Rick Parfitt|parfitt
 George Lynch|lynch
+Head|brian welch
+Steve Stevens
 Jorma Kaukonen|kaukonen
 Larry Carlton|carlton
-Joey Santiago|santiago
-Tommy Emmanuel|emmanuel
-Ricky Skaggs|skaggs
 Frank Beard|beard
-Matthias Jabs|jabs
+Vinnie Vincent
+Ricky Skaggs|skaggs
+Tommy Emmanuel|emmanuel
+Joey Santiago|santiago
 Vinnie Paul
 Zak Starkey|starkey
-Paco de Lucia|paco de lucía|de lucia
+Matthias Jabs|jabs
 Ian Paice|paice
 Fab Moretti|fabrizio moretti|moretti
+Justin Hayward
+Paco de Lucia|paco de lucía|de lucia
 Billy Martin
 Nita Strauss|strauss
+Tim Armstrong
 Wendy Melvoin|wendy
 Doc Watson
 Kenny Wayne Shepherd|shepherd
 East Bay Ray
-Chris Slade
-John Dolmayan|dolmayan
-Mikael Akerfeldt|åkerfeldt|akerfeldt
 Carl Palmer|palmer
+John Dolmayan|dolmayan
+Chris Slade
+Mikael Akerfeldt|åkerfeldt|akerfeldt
+Eddie Cochran|cochran
 Matt Cameron|cameron
 Leslie West|west
+Lzzy Hale|lizzy hale
 Lee Ranaldo|ranaldo
 Jonny Lang|lang
+Steve Gaines
 John Scofield|scofield
-Samantha Fish|fish
+Peter Tosh|tosh
 Bill Bruford|bruford
-Cozy Powell
+Samantha Fish|fish
 Dave Lombardo|lombardo
-Jim Root|root
+Cozy Powell
 Bob Mould|mould
-Tosin Abasi|abasi
 Nicko McBrain|mcbrain
-James Burton|burton
+Jim Root|root
 Mike Einziger|einziger
+Brian Setzer|setzer
+James Burton|burton
+Tosin Abasi|abasi
 Eloy Casagrande|casagrande
+Richard Thompson
 Fred "Sonic" Smith|fred sonic smith
 Isaac Brock|brock
-Alex Skolnick|skolnick
 Jimmy Chamberlin|chamberlin
-Reb Beach
-Gilby Clarke
-Brian Robertson
+Alex Skolnick|skolnick
+Jennifer Batten|batten
 Jay Weinberg
-Jim Hall
-Scott Gorham|gorham
+Reb Beach
+Carl Perkins
+Gilby Clarke
 Mitch Mitchell
+Brian Robertson
 Stephen Malkmus|malkmus
 Mick Thomson
-John Fahey|fahey
+Scott Gorham|gorham
 Billy Zoom
 Carmine Appice|appice
-Rodrigo y Gabriela|rodrigo and gabriela
 Tommy Ramone
-Dave Keuning|keuning
-Joe Pass|pass
+John Fahey|fahey
 Marky Ramone
-Cory Wong|wong
-Robben Ford
-Tom Verlaine|verlaine
+Dave Keuning|keuning
+Rodrigo y Gabriela|rodrigo and gabriela
 Clem Burke|burke
+Tom Verlaine|verlaine
+Cory Wong|wong
+Joe Pass|pass
 Brad Wilk|wilk
 Warren DeMartini|demartini
-Lee Ritenour|ritenour
+Tommy Bolin|bolin
+Robben Ford
 Kelley Deal
-Kenny Burrell|burrell
-Dan Spitz
 Gus G
+Dan Spitz
+Paul Kossoff|kossoff
+Lee Ritenour|ritenour
 Elliot Easton|easton
 Steve Gadd|gadd
+Kenny Burrell|burrell
+Taj Mahal
 Jim Keltner|keltner
 John Norum|norum
-Merle Travis|travis
+Alvin Lee
+Mike Ness
 Misha Mansoor|mansoor
+Merle Travis|travis
+Vito Bratta|bratta
+Matt Skiba|skiba
+Steve Morse
 Mike Stern|stern
 Ernie Isley|isley
 Eddie Hazel|hazel
-Matt Skiba|skiba
-Vito Bratta|bratta
-Ronnie Montrose|montrose
 Eric Bell
-Bill Frisell|frisell
 Sully Erna|erna
-Eric Gales|gales
+Bill Frisell|frisell
+Ronnie Montrose|montrose
+Hank Marvin
 Eric Carr
 Adrian Vandenberg
+Eric Gales|gales
 Shawn Lane|lane
 Michael Amott|amott
+Paul Westerberg|westerberg
 Plini
+Ed King
+Tom Johnston
 Randy California
-Sterling Morrison
-Simon Kirke|kirke
 Matt Sorum|sorum
+Simon Kirke|kirke
+Sterling Morrison
 Tony Rice
 Bumblefoot|ron thal
-Elizabeth Cotten|cotten
 Patrick Carney|carney
 Leo Kottke|kottke
 Grant Green
+Elizabeth Cotten|cotten
+Artimus Pyle|pyle
+Mike Bloomfield|bloomfield
 Christone "Kingfish" Ingram|kingfish
 Vernon Reid|reid
-Artimus Pyle|pyle
 Yvette Young
 Andy Timmons|timmons
-Brian Bell
-Alan White
-Stanley Jordan
+John Squire
 Kee Marcello
+Brian Bell
+Matt Heafy|heafy
+Stanley Jordan
 Kenney Jones
+Alan White
+Richie Kotzen|kotzen
 Billy Cobham|cobham
 Greg Howe
+Rich Robinson
 Hal Blaine|blaine
+Jim Hall
 Bill Kelliher|kelliher
 Peter Erskine|erskine
-Vinny Appice
-Tommy Aldridge|aldridge
-Jim James
+Billy Duffy
 Bill Kreutzmann|kreutzmann
-Keith Levene|levene
-Ali Farka Toure|ali farka touré|toure
-Daniel Ash
-Stephen Morris
+Tommy Aldridge|aldridge
+Vinny Appice
 Mikkey Dee|dee
+Herman Li
+Jim James
+Stephen Morris
+Ali Farka Toure|ali farka touré|toure
 Steve Wariner|wariner
+Keith Levene|levene
 Michael Hedges|hedges
-Pat Travers|travers
-Daniel Kessler|kessler
+Daniel Ash
 Mateus Asato|asato
-John McGeoch|mcgeoch
-Budgie
+Pat Travers|travers
 Julian Bream|bream
+Budgie
+Daniel Kessler|kessler
+John McGeoch|mcgeoch
 Eric Singer
 Butch Trucks
 Mdou Moctar|moctar
-Gene Hoglan|hoglan
+Keb' Mo'|keb mo
 Tom Misch|misch
+Gene Hoglan|hoglan
 Doug Clifford|cosmo clifford
-Vinnie Colaiuta|colaiuta
+Jonny Buckland|buckland
 Mickey Hart
-Joe Trohman|trohman
-Richard Lloyd
-Wayne Kramer|kramer
-Buddy Miles|miles
+Vinnie Colaiuta|colaiuta
+Kerry Livgren|livgren
 Memphis Minnie
 Christopher Parkening|parkening
-Tony Williams
-Charlie Benante|benante
+Richard Lloyd
+Joe Trohman|trohman
+Wayne Kramer|kramer
 Andy McKee|mckee
+Tony Williams
 Bryan Sutton|sutton
+Buddy Miles|miles
+Bert Jansch|jansch
 Mick Box
-Bernard Purdie|purdie|pretty purdie
+Charlie Benante|benante
+Mick Ralphs|ralphs
 Brent Mason|mason
+Maybelle Carter|mother maybelle carter|mother maybelle
+Bernard Purdie|purdie|pretty purdie
 Max Roach|roach
+Julian Lage
+Al McKay
 Topper Headon|headon
 Art Blakey|blakey
-Al McKay
+Robert Cray|cray
+Frank Marino|marino
+Steve Jordan
 Clive Burr
 Paul Cook
-Steve Jordan
-Frank Marino|marino
-Abe Cunningham
 Ron Asheton|asheton
-Jason White
-Phil "Philthy Animal" Taylor|philthy animal taylor
+Ty Segall|segall
+Abe Cunningham
+Hunter Hayes
 Kaki King
+Phil "Philthy Animal" Taylor|philthy animal taylor
+Jason White
 Nels Cline|cline
-Dave Abbruzzese
-Kenny Aronoff|aronoff
 Dominic Howard
+Kenny Aronoff|aronoff
+Dave Abbruzzese
+Martin Barre
 Geordie Walker
 John Cipollina|cipollina
 King Sunny Ade|adé|ade
 Bun E. Carlos|bun e carlos
 Jaimoe
-Mike Joyce
 Tyler Bryant
+Mike Joyce
 Andy Gill
 Bob Stinson|stinson
 Cornell Dupree
-Matt Helders|helders
 Catfish Collins
-Nick Zinner|zinner
+Matt Helders|helders
 Robert Quine|quine
 Cesar Rosas|david hidalgo|hidalgo
-Mike Mangini|mangini
+Nick Zinner|zinner
 Jimmy Nolen|nolen
-Elvin Jones
-Liberty DeVitto|devitto
 Bombino
-Joey Kramer
-Rikki Rockett
+Liberty DeVitto|devitto
 Will Sergeant
-Dennis Chambers
-Omar Hakim|hakim
+Elvin Jones
+Mike Mangini|mangini
+Joey Kramer
 Doug Martsch|martsch
+Rikki Rockett
+Dennis Chambers
 James Williamson
-Tico Torres|torres
+Omar Hakim|hakim
 Phil Selway|selway
+Tico Torres|torres
 Clint Lowery|lowery
-Al Jackson Jr.|al jackson
 Tom Dumont|dumont
-Jack DeJohnette|dejohnette
+Al Jackson Jr.|al jackson
 Dan Donegan|donegan
-Scott Travis
+Jack DeJohnette|dejohnette
 Ira Kaplan|kaplan
+Scott Travis
 Ronnie Vannucci|vannucci
 Mick Avory
 Will Champion|champion
 Tony Rombola
 Louie Bellson|bellson
 Jerry Horton
-Rat Scabies
 Jamie Cook
-Reni
+Rat Scabies
 Dave Weckl|weckl
+Reni
+Mark Morton
 Clyde Stubblefield|stubblefield
 Earl Palmer
 Philly Joe Jones
 Benny Benjamin
 Stan Lynch
 Jabo Starks
+Don Rich
 Jon Fishman|fishman
 Janet Weiss|weiss
 Frank Ferrer
 Dino Danelli
+Barney Kessel|kessel
+Earl Klugh|klugh
+Otis Rush
+Hubert Sumlin|sumlin
+Herb Ellis
 """, """
 Billy Joel
 Elton John
