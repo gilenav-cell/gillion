@@ -35515,202 +35515,455 @@ Toronto
 Mexico City
 Montreal|montréal
 Vancouver
-Ottawa
 Calgary
+Ottawa
 Edmonton
 Quebec City|québec city|quebec
-Winnipeg
 Guadalajara
-Halifax
+Winnipeg
 Tijuana
-Victoria
-Monterrey
 Cancun|cancún
-St. John's|st johns
-Banff
-Puerto Vallarta
+Halifax
+Monterrey
+Victoria
 Cabo San Lucas|cabo|los cabos
 Acapulco
-Hamilton
-Saskatoon
+Puerto Vallarta
 Juarez|ciudad juarez|ciudad juárez
+Banff
+St. John's|st johns
+Saskatoon
+Hamilton
 Regina
-Mississauga
-Windsor
 Merida|mérida
-Kelowna
-Brampton
 Cozumel
+Mississauga
 Puebla
-Kitchener
-Thunder Bay
+Windsor
+Niagara Falls
 Oaxaca
+Brampton
+Kelowna
+Kitchener
+Mazatlan|mazatlán
 Surrey
 Kamloops
-Niagara Falls
-Sudbury
-Kingston
-London
-Iqaluit
-Whitehorse
-Mazatlan|mazatlán
-Yellowknife
-Sault Ste. Marie|sault ste marie
-Medicine Hat
-Burnaby
-Prince George
-Nanaimo
-Moncton
+Thunder Bay
 Veracruz
-Saint John
-Guelph
+Burnaby
+Sudbury
 Playa del Carmen
-Dawson City
-Barrie
-Charlottetown
-Fort McMurray
-Lethbridge
-Churchill
-Saguenay
-St. Catharines|st catharines
-Markham
-Waterloo
+Kingston
+Nanaimo
+Prince George
+Medicine Hat
+Sault Ste. Marie|sault ste marie
 Whistler
-Fredericton
-Gatineau
+Whitehorse
+Iqaluit
+Yellowknife
+London
+Lethbridge
+Fort McMurray
+Moncton
+Tulum
+Guelph
+Barrie
+Saint John
+Waterloo
+St. Catharines|st catharines
+Red Deer
 Oshawa
-Trois-Rivieres|trois-rivières|trois rivieres
+Charlottetown
+Saguenay
+Dawson City
+Gatineau
+Fredericton
 Laval
 Peterborough
-Red Deer
-Tulum
-Oakville
-Sherbrooke
-Belleville
+Churchill
 Moose Jaw
-Sydney
+Trois-Rivieres|trois-rivières|trois rivieres
+Markham
 Brandon
-Abbotsford
-San Miguel de Allende
-Burlington
-Vaughan
-Richmond
-Culiacan|culiacán
+Belleville
+Sherbrooke
+Sydney
+Oakville
 Cambridge
-Mexicali
-Gander
-Timmins
-Toluca
-Squamish
+Abbotsford
+Vaughan
+Burlington
+Richmond
 Richmond Hill
-Stratford
+Squamish
+Timmins
+San Miguel de Allende
 Grande Prairie
-Queretaro|querétaro
 Chilliwack
-North Bay
-Zihuatanejo
+Stratford
+Gander
 Penticton
 Coquitlam
+Mexicali
+North Bay
 Lake Louise
-Niagara-on-the-Lake|niagara on the lake
-Kenora
+Culiacan|culiacán
 Canmore
+Toluca
 Lloydminster
-Prince Albert
-Matamoros
-Cornwall
-Chihuahua
+Kenora
+Niagara-on-the-Lake|niagara on the lake
+Queretaro|querétaro
 Jasper
+Prince Albert
 Vernon
-Lunenburg
+Cornwall
 Flin Flon
 Drumheller
-Cuernavaca
-La Paz
 Tofino
+Chihuahua
+Lunenburg
+Zihuatanejo
+Matamoros
 Ensenada
+Tobermory
 Guanajuato
 Leon|león
+Cuernavaca
+La Paz
 Hermosillo
-Tobermory
-Thompson
 Brockville
+Thompson
+Alert
 Swift Current
-Isla Mujeres
 Peggy's Cove|peggys cove
+Scarborough
 Tampico
-Rimouski
 Morelia
-San Luis Potosi|san luis potosí
+Rimouski
+Isla Mujeres
 Miramichi
-Gaspe|gaspé
+Etobicoke
+Prince Rupert
+San Luis Potosi|san luis potosí
+Nuevo Laredo
+Inuvik
 Truro
+Durango
+Gaspe|gaspé
+Zacatecas
 Corner Brook
 Drummondville
-Nuevo Laredo
-Durango
+Brantford
 Nogales
 Levis|lévis
-Zacatecas
 Reynosa
-Bathurst
-Mont-Tremblant|mont tremblant
-Saltillo
+Xochimilco
+Sarnia
 Colima
-Summerside
+Saltillo
 Torreon|torreón
-Aguascalientes
 Puerto Penasco|puerto peñasco|rocky point
+Aguascalientes
+Zapopan
+Newmarket
+Bathurst
+Fort Smith
+Mont-Tremblant|mont tremblant
+Nelson
+Tuktoyaktuk
+Coyoacan
+Happy Valley-Goose Bay|goose bay
+Summerside
+New Westminster
 Pachuca
+Dawson Creek
+Campbell River
+Resolute
+Ecatepec
+Chatham
+North York
+Cambridge Bay
+Cranbrook
+White Rock
+Dartmouth
+Ajax
+Port Alberni
 Tuxtla Gutierrez|tuxtla gutiérrez|tuxtla
-Granby
 San Cristobal de las Casas|san cristóbal de las casas|san cristobal
-Loreto
-Los Mochis
+Labrador City
+Orillia
+Kapuskasing
 Xalapa|jalapa
+Hope
+Los Mochis
+Milton
+Maple Ridge
+Cold Lake
+Revelstoke
+Loreto
+Owen Sound
+Mission
+Fernie
 Rosarito
-Taxco
-Huatulco
-San Felipe
+Osoyoos
+Moosonee
 Piedras Negras
+Granby
+Longueuil
+Terrace
+Rankin Inlet
 Cholula
-Campeche
-Tecate
+Nezahualcoyotl|neza
+Fort St. John|fort saint john
+Pickering
+Langley
+Powell River
+Port Hope
+Delta
+Cobourg
+Huatulco
+Antigonish
+Golden
+North Vancouver
+San Felipe
+Whitby
+Duncan
+Gimli
 Holbox
+San Pedro Garza Garcia|san pedro
+Taxco
+Welland
 Coatzacoalcos
-Villahermosa
+Dryden
+Rouyn-Noranda|rouyn noranda
+Cochrane
+Fort Erie
+Campeche
+Parry Sound
+Salmon Arm
+Okotoks
+Orangeville
+Airdrie
+Tecate
+Yarmouth
+Aurora
+Quesnel
+The Pas
 Manzanillo
+Woodstock
+Collingwood
+Sept-Iles|sept iles
+Villahermosa
+Courtenay
+Huntsville
+Pembroke
+Shawinigan
+San Jose del Cabo
+St. Albert|saint albert
+Ajijic
 Guaymas
-Ixtapa
+Leamington
+Port Coquitlam
+Amherst
+Williams Lake
+Fort Saskatchewan
 Puerto Escondido
+Kitimat
+Terrebonne
 Bacalar
-Tepic
-Patzcuaro|pátzcuaro
-San Carlos
+Zipolite
+Portage la Prairie
+Peace River
+Sherwood Park
+Tadoussac
+Edmundston
+Baie-Comeau|baie comeau
 Ciudad Obregon|ciudad obregón
-Uruapan
+Brooks
+Steinbach
+Ixtapa
+Tepic
+West Vancouver
+Chicoutimi
+New Glasgow
+Patzcuaro|pátzcuaro
+Trail
+Grimsby
+Punta Mita
 Tapachula
-Chetumal
-Tequila
+Kimberley
+Ucluelet
+Hay River
+Val-d'Or|val d'or|val dor
+Yorkton
+Tepoztlan
+Uruapan
+Sioux Lookout
+Invermere
+Camrose
+San Carlos
+Kanata
+Port Moody
 Agua Prieta
-Tlaxcala
+Kirkland Lake
+High River
+Wolfville
+Chetumal
+North Battleford
+Thetford Mines
+Tequila
+Dieppe
+Magog
 Valladolid
+Saint-Hyacinthe|st hyacinthe
+Hinton
+Tlaxcala
+St. Andrews|saint andrews
+San Luis Rio Colorado
 Ciudad Acuna|ciudad acuña|acuna
+Riviere-du-Loup|riviere du loup
+Guadalupe
 Ciudad Victoria
+San Nicolas de los Garza|san nicolas
+Winkler
+Estevan
 Todos Santos
-Orizaba
-Progreso
 Sayulita
-Cordoba|córdoba
+Selkirk
+Puerto Morelos
+Sackville
+Progreso
+Bonavista
+Tlaquepaque
+Leduc
+Glace Bay
+Saint-Jerome|st jerome
+Campbellton
+Wetaskiwin
+Orizaba
+Digby
+Sidney
+Vegreville
+Victoriaville
+Dauphin
+Humboldt
+Weyburn
+San Juan de los Lagos
+Naucalpan
+Parral|hidalgo del parral
 Celaya
-San Blas
+Vulcan
+Monclova
+Watson Lake
+Mount Pearl
+Texcoco
+Spruce Grove
+Twillingate
+Repentigny
+Tlalnepantla
 Irapuato
+Cordoba|córdoba
+Baddeck
+Chilpancingo
+Valle de Bravo
+Haines Junction
+Izamal
+Real de Catorce
+Cuauhtemoc
+Poza Rica
+San Blas
+Tepatitlan
+Chapala
 Navojoa
+Lagos de Moreno
+Dolores Hidalgo
 Zamora
+Tehuantepec
+Gomez Palacio
+Joliette
+Fresnillo
 Tehuacan|tehuacán
-Salamanca
+Ciudad del Carmen
+Nuevo Vallarta
 Palenque
+Iguala
+Perce
+Boca del Rio
+Catemaco
+Alamos
+Apodaca
+Mahahual
+Lazaro Cardenas
+Apatzingan
+Cuautla
+Tuxpan
+Barra de Navidad
+Salamanca
+Atlixco
+Guerrero Negro
+Cuetzalan
+Metepec
+Bucerias
+Tonala
+Coatepec
+Tulancingo
+Creel
+Guasave
+Caborca
+San Quintin
+La Piedad
+Mulege
+Santa Rosalia
+San Juan Chamula|chamula
+Akumal
 Comitan|comitán
+Tula
+Jerez
+Real del Monte|mineral del monte
+Salina Cruz
+San Juan del Rio
+Juchitan
+Delicias
+Matehuala
+Cananea
+Chimalhuacan
+Ciudad Guzman
+Tequisquiapan
+San Pancho|san francisco nayarit
+Minatitlan
+Tepotzotlan
+Ciudad Madero
+Zacatlan
+Santa Catarina
+Mazunte
+Bernal
+Montemorelos
+Tlaxiaco
+Tlacotalpan
+El Fuerte
+Rioverde
+Papantla
+Huajuapan
+Bahia de Kino|kino bay
+Tuxtepec
+Rio Bravo
+Chiapa de Corzo
+Linares
+Zitacuaro
+Mitla
+Sabinas
+Ocosingo
+Ciudad Valles
+Melaque
+Tecoman
+Champoton
+Lerdo
+Rincon de Guayabitos
+Tizimin
+Escuinapa
+Ticul
 """, """
 New York
 Los Angeles
