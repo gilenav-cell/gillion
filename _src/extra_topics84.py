@@ -7365,240 +7365,582 @@ Nadia
 
 _rare_turn('Name a movie that came out in the 2010s (2010 through 2019)', POP, 'd_2010smovies', """
 Avengers: Endgame|endgame
-Interstellar
-Inception
-Star Wars: The Force Awakens|force awakens|the force awakens
 The Avengers|avengers
+Inception
+Interstellar
+Star Wars: The Force Awakens|force awakens|the force awakens
 The Dark Knight Rises|dark knight rises
-The Martian|martian
-Get Out
 The Hunger Games|hunger games
-Parasite
+Get Out
 La La Land
-Avengers: Infinity War|infinity war
+Parasite
+The Martian|martian
 The Wolf of Wall Street|wolf of wall street
-Shutter Island
-Coco
-Life of Pi
-It
-Joker
-Django Unchained|django
+Avengers: Infinity War|infinity war
 Black Panther
-Skyfall
-Toy Story 4
+Joker
 Frozen
+Coco
+Django Unchained|django
 Jurassic World
-The Social Network|social network
-Crazy Rich Asians
-Gone Girl
 Guardians of the Galaxy|guardians
-The Greatest Showman|greatest showman
+Shutter Island
+The Social Network|social network
 Mad Max: Fury Road|fury road|mad max fury road
-A Quiet Place|quiet place
-The Conjuring|conjuring
-Star Wars: The Rise of Skywalker|rise of skywalker
-Drive
-The Help|help
+It
 Toy Story 3
-Avengers: Age of Ultron|age of ultron
-Tangled
+Toy Story 4
+The Greatest Showman|greatest showman
+Crazy Rich Asians
+Life of Pi
+Gone Girl
+A Quiet Place|quiet place
+Skyfall
+The Conjuring|conjuring
 Moana
-Us
-Argo
+Tangled
 Zootopia
-Whiplash
-Arrival
-Moneyball
-Man of Steel
+Star Wars: The Rise of Skywalker|rise of skywalker
+The Help|help
+Drive
 Bridesmaids
-Hacksaw Ridge
-Bohemian Rhapsody
-John Wick
-The Grand Budapest Hotel|grand budapest hotel
-Spider-Man: Far From Home|far from home
+Us
 Deadpool
-The Revenant|revenant
+Argo
+Moneyball
+Bohemian Rhapsody
+Avengers: Age of Ultron|age of ultron
+Man of Steel
 Black Swan
-The Big Short|big short
 A Star Is Born|star is born
 Silver Linings Playbook
-Dunkirk
+Whiplash
 12 Years a Slave|twelve years a slave
+Spider-Man: Far From Home|far from home
 Les Miserables|les misérables|les mis
-Catching Fire|the hunger games catching fire
 Thor
+The King's Speech|kings speech
+Catching Fire|the hunger games catching fire
 The Hobbit|hobbit|the hobbit an unexpected journey
 Harry Potter and the Deathly Hallows|deathly hallows|harry potter and the deathly hallows part 2
-Hereditary
-The Imitation Game|imitation game
-Rogue One|rogue one a star wars story
-The King's Speech|kings speech
-Captain America: The First Avenger|captain america|the first avenger
-American Sniper
-Blade Runner 2049
-Three Billboards Outside Ebbing, Missouri|three billboards
+Arrival
+The Grand Budapest Hotel|grand budapest hotel
 Frozen II|frozen 2
-Once Upon a Time in Hollywood|once upon a time in hollywood
-Captain America: Civil War|civil war
-Hidden Figures
+John Wick
+Captain America: The First Avenger|captain america|the first avenger
+The Revenant|revenant
+Lincoln
+Ted
+Hacksaw Ridge
+The Big Short|big short
+Iron Man 2
+The Imitation Game|imitation game
+Iron Man 3
 Aladdin
 Captain America: The Winter Soldier|winter soldier
-Green Book
-Lincoln
-Crazy, Stupid, Love|crazy stupid love
-Ted
-Iron Man 2
-Her
-Iron Man 3
-Batman v Superman|batman vs superman
-The Amazing Spider-Man|amazing spider-man|amazing spiderman
-Fifty Shades of Grey|50 shades of grey
+American Sniper
 True Grit
-Logan
-Knives Out
+Dunkirk
+Gravity
 Alice in Wonderland
 The Lego Movie|lego movie
-Gravity
-Prisoners
-Moonlight
 Inside Out
-X-Men: First Class|x men first class|first class
-World War Z
-21 Jump Street
-The Lion King|lion king
-Bird Box
-Midsommar
+Rogue One|rogue one a star wars story
+The Amazing Spider-Man|amazing spider-man|amazing spiderman
 Despicable Me
+Her
+Bird Box
+21 Jump Street
 Incredibles 2
-The Town|town
-Spider-Man: Into the Spider-Verse|into the spider-verse|into the spiderverse|spiderverse
+The Lion King|lion king
+Hidden Figures
 Wonder Woman
-Minions
-Insidious
-Sicario
+Captain America: Civil War|civil war
+Fifty Shades of Grey|50 shades of grey
+World War Z
 Brave
-Creed
-Edge of Tomorrow
+Batman v Superman|batman vs superman
+Moonlight
 How to Train Your Dragon
-Split
-Lady Bird
-Spider-Man: Homecoming|spiderman homecoming|homecoming
+Crazy, Stupid, Love|crazy stupid love
+Logan
+Minions
+Hereditary
 Pacific Rim
-Jojo Rabbit
-The Maze Runner|maze runner
-Furious 7
-Looper
 The Great Gatsby|great gatsby
-The Irishman|irishman
-Suicide Squad
-Beauty and the Beast
+Creed
+The Town|town
+The Maze Runner|maze runner
+X-Men: First Class|x men first class|first class
 Now You See Me
-Thor: Ragnarok|ragnarok|thor ragnarok
-The Perks of Being a Wallflower|perks of being a wallflower
+Three Billboards Outside Ebbing, Missouri|three billboards
+Furious 7
+Beauty and the Beast
+Lady Bird
 Pitch Perfect
-Ready Player One
+Blade Runner 2049
 Grown Ups
+Suicide Squad
+Green Book
 Big Hero 6
+Edge of Tomorrow
+Once Upon a Time in Hollywood|once upon a time in hollywood
+Thor: Ragnarok|ragnarok|thor ragnarok
+Looper
+Split
 Birdman
-Doctor Strange|dr strange
-Manchester by the Sea
-1917
-Scott Pilgrim vs. the World|scott pilgrim
-Spotlight
 Wreck-It Ralph|wreck it ralph
+Doctor Strange|dr strange
+Insidious
 Cars 2
-Jumanji: Welcome to the Jungle|jumanji welcome to the jungle|jumanji
-Star Wars: The Last Jedi|last jedi|the last jedi
+Spotlight
+Knives Out
+Spider-Man: Into the Spider-Verse|into the spider-verse|into the spiderverse|spiderverse
+Scott Pilgrim vs. the World|scott pilgrim
+Spider-Man: Homecoming|spiderman homecoming|homecoming
 The Fate of the Furious|fate of the furious
+Midsommar
+Prisoners
 American Hustle
-Divergent
+Ready or Not
 The Shape of Water|shape of water
-Ocean's 8|oceans 8|oceans eight
-Captain Marvel
-Ford v Ferrari|ford vs ferrari
-Ant-Man|ant man|antman
+Divergent
+Me Before You
+Ready Player One
+The Lighthouse
+The Irishman|irishman
+Jojo Rabbit
+Prometheus
+Sicario
+Spectre
+Star Wars: The Last Jedi|last jedi|the last jedi
+Jumanji: Welcome to the Jungle|jumanji welcome to the jungle|jumanji
+The Witch
 Sing
-Uncut Gems
+Ant-Man|ant man|antman
+X-Men: Days of Future Past|days of future past
+Annihilation
 Baby Driver
-Call Me by Your Name
+The Perks of Being a Wallflower|perks of being a wallflower
+1917
+Ocean's 8|oceans 8|oceans eight
 Monsters University
-Rango
+Wind River
+Passengers
+Snowpiercer
+Captain Marvel
+It Follows
 Hotel Transylvania
+Ford v Ferrari|ford vs ferrari
+Rango
+Manchester by the Sea
+Evil Dead
+Alien: Covenant
+Uncut Gems
+Dark Phoenix
 Fast Five
-Despicable Me 2
 Straight Outta Compton
 We're the Millers|were the millers
-The Karate Kid|karate kid
+Sinister
 Dallas Buyers Club
-Ex Machina
-Sully
-Boyhood
+The Karate Kid|karate kid
+X-Men: Apocalypse
 Finding Dory
 Mamma Mia! Here We Go Again|mamma mia here we go again|mamma mia 2
-Little Women
-The Secret Life of Pets|secret life of pets
-Mission: Impossible - Fallout|mission impossible fallout|fallout
-The Hangover Part II|hangover 2|the hangover part 2
+The Nice Guys
+Hell or High Water
+Boyhood
+Call Me by Your Name
+Despicable Me 2
+Sully
 Rise of the Planet of the Apes|planet of the apes
-Breaking Dawn|twilight breaking dawn
-Captain Phillips
+The Visit
+Jason Bourne
+Mission: Impossible - Fallout|mission impossible fallout|fallout
+Fury
+The Accountant
+Pirates of the Caribbean: On Stranger Tides|on stranger tides
+Glass
+Your Name
+Little Women
 Kick-Ass|kick ass
-Nightcrawler
-Booksmart
+Don't Breathe|dont breathe
+About Time
+Captain Phillips
+Good Time
+The Hangover Part II|hangover 2|the hangover part 2
+The Secret Life of Pets|secret life of pets
+Nocturnal Animals
+Ex Machina
 Easy A
-The Fault in Our Stars|fault in our stars
-Pitch Perfect 2
+The Equalizer
+Fantastic Beasts and Where to Find Them|fantastic beasts
+Oblivion
 Rio
+Booksmart
+Zero Dark Thirty
+Godzilla: King of the Monsters
+The Wolverine
+Justice League
 Tron: Legacy|tron legacy
+Nightcrawler
+Under the Skin
 Game Night
+The Fault in Our Stars|fault in our stars
 Megamind
+Kingsman: The Secret Service|kingsman
+It Chapter Two
+Godzilla
+Fantastic Four (2015)
+Kong: Skull Island
 Wonder
+The Vow
 Trolls
-BlacKkKlansman|blackkklansman
-The Intern|intern
-Yesterday
+The Impossible
 Shazam!|shazam
-Project X
+Yesterday
+Ad Astra
+Jurassic World: Fallen Kingdom|fallen kingdom
+Transformers: Age of Extinction|age of extinction
+The Intern|intern
+10 Cloverfield Lane
+Contagion
 Super 8
-Aquaman
+Project X
+The Cabin in the Woods
+The Death of Stalin
 Room
-Venom
+BlacKkKlansman|blackkklansman
+Alita: Battle Angel|alita
+John Carter
+Maleficent
+Aquaman
+What We Do in the Shadows
+John Wick: Chapter 3|john wick 3
 Annabelle
+Jack Reacher
+Venom
+Darkest Hour
+Bumblebee
+Dredd
+Mission: Impossible - Ghost Protocol|ghost protocol
 22 Jump Street
+Only the Brave
+13 Hours
+In Time
 The Lorax|lorax
+The Amazing Spider-Man 2
 The Favourite|favourite|the favorite
+Pitch Perfect 2
+The Bourne Legacy
+Lucy
+Deadpool 2
+Transformers: Dark of the Moon|dark of the moon
+The Lobster
+Solo: A Star Wars Story|solo
+The Last Airbender
+The Adventures of Tintin
 Magic Mike
+Terminator Genisys
+The Master
+The Hunger Games: Mockingjay|mockingjay
 Rocketman
+Phantom Thread
+Hugo
+The Post
+Thor: The Dark World|thor 2
+Kubo and the Two Strings|kubo
+The Nun
 This Is the End
-Horrible Bosses
+Vacation
+Guardians of the Galaxy Vol. 2|guardians of the galaxy 2
+Bridge of Spies
+The Wind Rises
+John Wick: Chapter 2|john wick 2
 The Boss Baby|boss baby
+Cars 3
+American Made
+Hobbs & Shaw|hobbs and shaw
+Limitless
+War for the Planet of the Apes
+Creed II|creed 2
+Breaking Dawn|twilight breaking dawn
+The Babadook
+The Twilight Saga: Eclipse|eclipse
+Mission: Impossible - Rogue Nation|rogue nation
+Rush
+Everest
 Mary Poppins Returns
-The Heat|heat
-To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+Dawn of the Planet of the Apes
+Inside Llewyn Davis
+Fast & Furious 6|fast and furious 6
+Warrior
+Horrible Bosses
+Insidious: Chapter 2
+That's My Boy|thats my boy
+Isle of Dogs
 I, Tonya|i tonya
-Central Intelligence
-Neighbors
+Star Trek Beyond
+Battleship
 Lone Survivor
-Trainwreck
+Star Trek Into Darkness
+The Angry Birds Movie|angry birds
+Deepwater Horizon
+The Disaster Artist
+Shrek Forever After
+The Conjuring 2
+To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
+Ant-Man and the Wasp
 Zombieland: Double Tap|zombieland double tap
-Kung Fu Panda 2
-Happy Death Day
-The Purge|purge
-The Fighter|fighter
+Percy Jackson & the Olympians: The Lightning Thief|percy jackson|the lightning thief
+Detective Pikachu|pokemon detective pikachu|pokémon detective pikachu
+The Hobbit: The Battle of the Five Armies|battle of the five armies
+The Heat|heat
+The Book of Life
+The Jungle Book
 Spy
+The Tree of Life
+The Fighter|fighter
+Kingsman: The Golden Circle
 Marriage Story
+Independence Day: Resurgence
+Valerian and the City of a Thousand Planets|valerian
+The Longest Ride
+Cowboys & Aliens|cowboys and aliens
 Chronicle
-Girls Trip
+The Other Guys
+Central Intelligence
+Jupiter Ascending
+Kung Fu Panda 2
+The Descendants
 Midnight in Paris
+Tomorrowland
+Oculus
+The Purge|purge
+Happy Death Day
+Trainwreck
+Into the Woods
+Just Go with It
+Swiss Army Man
+Cinderella
+Elysium
+Halloween
 Unbroken
+The Hobbit: The Desolation of Smaug|desolation of smaug
+The Expendables
+Safe Haven
+War Horse
+The Danish Girl
+Despicable Me 3
+Inherent Vice
+The Meg
+Molly's Game|mollys game
+The Founder
+127 Hours
+Fruitvale Station
+Snow White and the Huntsman
+Neighbors
+Grown Ups 2
+Scream 4
+Baywatch
+The Lego Batman Movie|lego batman
+Cats
+Pixels
+The Adjustment Bureau
+The 5th Wave
+Ghostbusters (2016)
+Rampage
+Spring Breakers
+San Andreas
+Paddington
+The Good Dinosaur
+Winter's Bone|winters bone
+Diary of a Wimpy Kid
+Home
+Ralph Breaks the Internet
+Edge of Seventeen|the edge of seventeen
+Ted 2
+ParaNorman
+Hunt for the Wilderpeople
+The Interview
+Oz the Great and Powerful
+Draft Day
+Puss in Boots
+The Big Sick
+The Lone Ranger
+The Croods
+Madagascar 3
+Non-Stop
+Southpaw
+Ghost in the Shell
+Green Lantern
 Hustlers
-Selma
+Ice Age: Continental Drift|ice age 4
+Unknown
+Epic
+Lights Out
+Rise of the Guardians
+Kung Fu Panda 3
+The Neon Demon
+August: Osage County
+The Theory of Everything
+Blended
+Valentine's Day
+Truth or Dare
+The Hangover Part III
+Carol
+How to Train Your Dragon: The Hidden World|the hidden world
+Annabelle: Creation
+42
+How to Train Your Dragon 2
+White House Down
+Warm Bodies
+Mr. Peabody & Sherman
+Source Code
+Planes
+Only God Forgives
+Dear John
+Due Date
+American Assassin
+Girls Trip
+Saving Mr. Banks
+Brooklyn
+The Emoji Movie
+Steve Jobs
+The Spectacular Now
+The Grey
+Foxcatcher
+Mandy
+Chappie
+Okja
+Rock of Ages
+The Lucky One
+Ender's Game|enders game
+The Butler
+Paddington 2
+The Kissing Booth
+I Am Number Four
 Tag
+The Giver
+Friends with Benefits
 Love, Simon|love simon
+Paper Towns
+Pride and Prejudice and Zombies
+Burlesque
+No Strings Attached
+Ferdinand
 Roma
+London Has Fallen
+Long Shot
+Hot Tub Time Machine
+Abraham Lincoln: Vampire Hunter
+Sharknado
+The Artist
+Total Recall
+Patriots Day
+Frankenweenie
+Christopher Robin
+Five Feet Apart
+Bad Moms
+Insurgent
+Get Him to the Greek
+Anchorman 2
+Dumb and Dumber To
+Sex Tape
+The Bling Ring
+Rio 2
+McFarland, USA|mcfarland usa|mcfarland
+Dinner for Schmucks
+Letters to Juliet
+Concussion
+The Secret Life of Pets 2
+Why Him?
+Olympus Has Fallen
+RoboCop
+Selma
+Turbo
+Kick-Ass 2
+Goosebumps
+Geostorm
+Jack and Jill
+Dumbo
+The Commuter
+Daddy's Home|daddys home
+Hotel Transylvania 3
+The Mortal Instruments: City of Bones|city of bones
+The Peanuts Movie
+Everything, Everything
+The Grinch
+The Smurfs
+Pitch Perfect 3
 Eighth Grade
+Gnomeo & Juliet
+Zoolander 2
+Taken 2
+Paranormal Activity 2
+Zombies
 Blockers
+Nebraska
+Footloose
+The Campaign
+Beautiful Creatures
+Skyscraper
+Me and Earl and the Dying Girl
+Hotel Transylvania 2
+A Wrinkle in Time
+Peter Rabbit
+Ouija
 Good Boys
+Crawl
+Get Hard
+Pete's Dragon|petes dragon
+Winnie the Pooh
+Storks
+Teen Beach Movie
+Lemonade Mouth
+Red Riding Hood
+Neighbors 2
+Popstar: Never Stop Never Stopping|popstar
+Jobs
+Identity Thief
+Magic Mike XXL
+47 Meters Down
+Think Like a Man
+Cloudy with a Chance of Meatballs 2
+Horrible Bosses 2
+Philomena
+The Kids Are All Right
+Into the Storm
+The Shallows
+Hansel & Gretel: Witch Hunters
+New Year's Eve
+The DUFF|duff
+Million Dollar Arm
+I Feel Pretty
+Smallfoot
+The Nutcracker and the Four Realms
+The Boss
+Beasts of the Southern Wild
+Act of Valor
+Sisters
+Ride Along
+The Wedding Ringer
+What's Your Number?
+Eddie the Eagle
+Tammy
+Camp Rock 2
+The Night Before
+Ride Along 2
+Jersey Boys
+Office Christmas Party
+Isn't It Romantic|isnt it romantic
+Let's Be Cops|lets be cops
+The Big Wedding
+Run All Night
+Step Up 3D
+Think Like a Man Too
+If I Stay
+Night School
 """, """
 Avatar
 The Dark Knight|dark knight
