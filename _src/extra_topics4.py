@@ -3534,245 +3534,679 @@ simple('island', """
 Hawaii|big island
 Puerto Rico
 Cuba
-Ireland
+Jamaica
 Iceland
 Bahamas
-Jamaica
+Ireland
+Manhattan
+Bermuda
 Madagascar
 Greenland
-Manhattan
-Fiji
-Bermuda
-Singapore
-Taiwan
 Bali
-Sri Lanka
-Malta
+Fiji
 Sicily
-Cyprus
+Long Island
+Great Britain|britain|england|scotland|wales
 Guam
 Aruba
-Curacao
 Barbados
-Great Britain|britain|england|scotland|wales
+Sri Lanka
 Crete
-Easter Island
-Long Island
-Canary Islands|canaries
-Sardinia
-Maldives
-Tasmania
-Corsica
-Zanzibar
-Seychelles
-Galapagos|galapagos islands
+Taiwan
+Singapore
+Malta
+Cyprus
 Tahiti
-Martha's Vineyard|marthas vineyard
-Borneo
-Mallorca|majorca
-Ibiza
-Isle of Man
-Cayman Islands|grand cayman|caymans
-Santorini
-Staten Island
-Turks and Caicos|providenciales
+Easter Island
 Oahu
-Faroe Islands|faroes
-Newfoundland
-Java
-Bora Bora
-Alcatraz
 Maui
-Cape Verde
-St. Lucia|saint lucia
+Ibiza
+Santorini
+Tasmania
+Curacao
+Martha's Vineyard|marthas vineyard
+Galapagos|galapagos islands
+Sardinia
+Bora Bora
 Kauai
-Jersey
-Outer Banks|obx
+Corsica
+Staten Island
+Borneo
+Zanzibar
+Canary Islands|canaries
+Mallorca|majorca
+Alcatraz
+Java
 Nantucket
-Svalbard
 Key West
-Rikers Island|rikers
+Cayman Islands|grand cayman|caymans
+Turks and Caicos|providenciales
 Catalina|santa catalina
-Azores
+Maldives
+Seychelles
 Sumatra
-Falkland Islands|falklands
-St. Martin|sint maarten|st maarten|saint martin
-Shetland
-Little St. James|little saint james|epstein island
-Madeira
-Tristan da Cunha
-Tenerife
 Mykonos
-Prince Edward Island|pei
-Isle of Wight
-Okinawa
-Hispaniola
-St. Helena|st helena
-Coney Island
+Outer Banks|obx
+Rikers Island|rikers
+St. Martin|sint maarten|st maarten|saint martin
+St. Lucia|saint lucia
+Newfoundland
+Isle of Man
 Capri
-Antigua
-Florida Keys|the keys|keys
-Guernsey
+Coney Island
 St. Thomas|st thomas
-Corfu
-Rhodes
-Nauru
-Kiribati
-Grenada
-Orkney
-Pitcairn
-Mauritius
-Galveston
-Vanuatu
+Florida Keys|the keys|keys
+Faroe Islands|faroes
+Jersey
+Hispaniola
+Prince Edward Island|pei
+Okinawa
+Antigua
 Hilton Head
-Mackinac|mackinac island
-Samoa
-Guadeloupe
-Montserrat
-Palau
-Vancouver Island
-Ellis Island
-Dominica
-New Caledonia
-Martinique
-Lanai
-Tonga
-Tuvalu
-Skye|isle of skye
+Svalbard
+Little St. James|little saint james|epstein island
+Galveston
+Shetland
+Tenerife
+Isle of Wight
+Cape Verde
+Rhodes
+Corfu
 Virgin Islands|us virgin islands|usvi|british virgin islands|bvi
-St. Vincent|st vincent
-Bahrain
-American Samoa
+Azores
+Guernsey
+Mackinac|mackinac island
+Vancouver Island
+Madeira
+Falkland Islands|falklands
 Fire Island
-Anguilla
-Ascension
+Ellis Island
+Orkney
+Lanai
+Tristan da Cunha
+St. Helena|st helena
 Trinidad
-Australia
-Midway
-Japan
-Lesbos
-New Zealand
-Solomon Islands
+Skye|isle of skye
 Block Island
 Molokai
-St. Barts|saint barthelemy|st barths
-Elba
 Cozumel
-Hokkaido
-Saipan
-Reunion
-South Georgia
+Lesbos
+Elba
+Ascension
+Grenada
+Montserrat
 Phuket
-Menorca|minorca
-New Guinea|papua new guinea
-Bonaire
-Tierra del Fuego
+Guadeloupe
+Dominica
+Martinique
+Nauru
+Anguilla
 Jekyll Island|jekyll
+Kiribati
+St. Vincent|st vincent
+Menorca|minorca
 Gotland
-Niihau
-Lanzarote
+Palau
+Samoa
 Gran Canaria
-Norfolk Island
-Ischia
-Ocracoke
-Roatan
-Gozo
+Lanzarote
+South Georgia
 Roanoke Island
+Ocracoke
+Vanuatu
+Tonga
 Parris Island
-Naxos
+Tierra del Fuego
 Hatteras
-Marco Island
-Kos
-St. Croix|st croix
+St. Barts|saint barthelemy|st barths
+Ischia
+Tuvalu
 Kodiak
-Comoros
+Pitcairn
+Marco Island
+American Samoa
+New Caledonia
+Naxos
+Midway
+Gozo
+Kos
 Zakynthos|zante
+Roatan
 Fuerteventura
-Wake Island
-Socotra
-Jeju
-St. Kitts|st kitts
-Sanibel
-Padre Island|south padre
-Tangier Island|tangier
+St. Croix|st croix
+Bonaire
+Solomon Islands
+Saipan
 Assateague
-Tybee Island|tybee
-Kiawah
-Treasure Island
-Kyushu
-Belle Isle
-Honshu
-Hainan
+Tangier Island|tangier
+North Sentinel Island|north sentinel
+Niihau
+Sanibel
+St. Kitts|st kitts
+Mauritius
+Mont-Saint-Michel|mont saint michel
+New Guinea|papua new guinea
+Wake Island
+Hokkaido
+Bahrain
+Norfolk Island
 Lampedusa
+Tybee Island|tybee
+Christmas Island
 Chincoteague
-Channel Islands
-Sakhalin
+Jeju
 Paros
-Bimini
+Kiawah
+Niue
+Reunion
+Kyushu
+Honshu
+Diego Garcia
 Nevis
-Mindanao
-Aleutian Islands|aleutians
+Padre Island|south padre
+Bikini Atoll
+Hainan
+Bimini
+Åland|aland
+Mayotte
+Socotra
+Isles of Scilly|scilly isles|scilly
+Comoros
+Ithaca
+Cocos Islands|cocos (keeling) islands|keeling islands
+Australia
+Lakshadweep
 Isla Mujeres
-Penang
+Japan
+New Zealand
 Formentera
-Cebu
-Shikoku
+St. John|st john
+Bougainville
+Kuril Islands|kurils
+Bouvet Island
+Mindanao
+Treasure Island
+Iwo Jima
 Hvar
-Sulawesi
+Tokelau
 Tobago
-Luzon
-Andaman Islands|andamans
+Sakhalin
+Wallis and Futuna
+Heard Island
+Kinmen
+Shikoku
+Cebu
+Novaya Zemlya
+Penang
+Heligoland|helgoland
 Tortola
+Sulawesi
+Saba
+Channel Islands
+Luzon
+Wrangel Island
+Sark
+Anglesey
+Guadalcanal
+Chatham Islands
+Tarawa
+Zealand
+Aleutian Islands|aleutians
+Lundy
+Andaman Islands|andamans
+Kefalonia|cephalonia
+Stromboli
+Marquesas Islands|marquesas
+Patmos
+Sint Eustatius|statia
 Palawan
+Palmyra Atoll
+Sable Island
 Exuma
+Unalaska
+Qeshm
+Jan Mayen
+Clipperton
+Kiritimati|christmas island (kiribati)
+Macquarie Island
+Mayo Island
+South Island
+Delos
+Tsushima
+Kwajalein
+Iona
 Vieques
+Bioko
 Langkawi
 Hong Kong Island|hong kong
-Roosevelt Island
-Holbox
-Baffin Island|baffin
-Moorea
-Ambergris Caye
-Koh Samui|samui
-Boracay
-Rarotonga|cook islands
+Haida Gwaii|queen charlotte islands
+Alderney
+Lofoten
+Phu Quoc
+Flores
+Johnston Atoll
+Chios
+Attu
 Eleuthera
-St. John|st john
+Samos
+Moorea
+Koh Samui|samui
+Euboea|evia
+La Palma
+Boracay
+Baffin Island|baffin
+Mull
+Skellig Michael
+Rarotonga|cook islands
+Tinian
+North Island
+Lord Howe Island
+Hydra
+Bornholm
+Mustique
+Palm Jumeirah
+Milos
+Arran
+Pantelleria
+Penghu
+Roosevelt Island
+Batam
 Timor
-Virgin Gorda
 Lombok
-Culebra
-Cape Breton
+Lemnos
+São Miguel|sao miguel
+Aran Islands
+Manitoulin
+Ikaria
 Komodo
+Siargao
+Belle Isle
+Cape Breton
+Majuro
+Isle Royale
+Labuan
+Islay
+Kahoolawe
 Fraser Island|k gari
-Ellesmere Island|ellesmere
+Ios
+Robben Island
+St. Lawrence Island
+Plum Island
+New Providence
+Hart Island
+Lefkada
+Aegina
 Kangaroo Island
+Syros
+Ellesmere Island|ellesmere
+Kythira
+Djerba
+Tortuga
+Dokdo
+Surtsey
+Deception Island
+Floreana
+Holbox
+Barbuda
+New Britain
+Mercer Island
+Fernando de Noronha
+Île de la Cité|ile de la cite
+Enewetak
 San Juan Islands|san juan island|orcas island
+Lewis and Harris|lewis|harris
+Île de Ré|ile de re
+Devon Island
+Fisher Island
 Bainbridge Island|bainbridge
+Yap
+Bute
+Farallon Islands|farallones
+Philae
 Whidbey Island|whidbey
+Rottnest Island|rottnest
+Gough Island
+Rodrigues
+Leyte
+Pohnpei
+Bohol
+South Shetland Islands
+Nicobar Islands
 Dry Tortugas
+San Nicolas Island
+Rügen|rugen
+Hormuz Island
 Anna Maria Island|anna maria
-Sao Tome
 Koh Phi Phi|phi phi
+Samothrace
+Sao Tome
+Skopelos
+Terceira
+Fair Isle
+Lipari
+Randalls Island|randall's island
+Elephant Island
+Magdalen Islands
+Bear Island
+Daufuskie
+Funafuti
+La Gomera
+Stewart Island
+Robinson Crusoe Island
+Rathlin
+Thasos
+Saaremaa
+Elephantine
+Salt Spring Island|saltspring
+Barra
+Aquidneck Island
+Beaver Island
+Anticosti
+Skiathos
+Korčula|korcula
 Victoria Island
+Ambergris Caye
+Vestmannaeyjar|westman islands
+San Andrés|san andres
+Aitutaki
 Governors Island
-Islamorada
+Avery Island
+Sylt
+Phillip Island
+Isla Guadalupe|guadalupe island
+Krk
 Key Largo
+Dauphin Island
+Islamorada
+Merritt Island
+Achill
+Isla Margarita|margarita island
+Peleliu
+Siesta Key
+San Clemente Island
+Paxos
+Adak
+Kiska
+Yakushima
+Isla de la Juventud|isle of youth
+San Salvador Island
+Murano
+Cocos Island
+Negros
+El Hierro
+Vashon Island
+Princes' Islands|princes islands
+Sumba
+Kish Island|kish
+Thursday Island
+Toronto Islands
+Karpathos
+Symi
+Campobello
+Porto Santo
+Salamis
+Koh Phangan|ko pha ngan|ko phangan
+New Ireland
+Ross Island
+Cumberland Island
+Abaco
+Waiheke Island|waiheke
+Santa Cruz Island
 Liberty Island
-Bald Head Island|bald head
-Angel Island|angel
+Gökçeada|imbros
+Mangareva
+Raiatea
+Jura
+Usedom
+Lantau
+Mindoro
+Texel
+Paradise Island
+Inishmore
+Viti Levu
+Sentosa
+Herm
 St. Simons Island|st simons
 Amelia Island
-Shelter Island
+Sullivan's Island|sullivans island
+Funen
+Kalymnos
+Tinos
+Öland|oland
+Virgin Gorda
+Giglio
+Procida
+Samar
+Angel Island|angel
+Spetses
+Vulcano
+Panay
+Vis
+Gorée|goree
+Espiritu Santo
+Yas Island
+Prince of Wales Island
+Tongatapu
+Bowen Island
+Burano
+Ishigaki
+Príncipe|principe
+Tory Island
+Sumbawa
+Apostle Islands
+Brač|brac
+Sado
+Kosrae
+Awaji
+Star Island
+Grand Turk
+Skyros
+Tanna
+Pico
+Ponza
+Pawleys Island
+Nuku Hiva
 Mount Desert Island
-Coronado
-Captiva
-Isle of Palms
-Kent Island
-Mayo Island
+Ulleungdo
+Favignana
+Magnetic Island
+Shelter Island
+Long Beach Island
+Bequia
+Lamu
+Bozcaada|tenedos
+King George Island
+Ganghwa
+San Blas Islands|guna yala
+Marathon
+Valentia
+Andros
+Koh Tao|ko tao
+Saona
+Grand Bahama
+Bintan
+Fehmarn
+Bruny Island
+Marajó|marajo
+Groote Eylandt
+Kelleys Island
+Pemba
+Leros
+Utila
+Grand Isle
+Socorro
+Chiloé|chiloe
+Halmahera
+Amorgos
+Belle-Île|belle ile
+Nosy Be
+Grand Manan
+City Island
+South Orkney Islands
+Longboat Key
+Hiiumaa
+Ford Island
+Staffa
+Grímsey|grimsey
+Hamilton Island
+Tioman
+Ventotene
+Serifos
+Carriacou
+Monhegan
+Upolu
+Balboa Island
+Folegandros
+Culebra
+Porquerolles
+Gonâve|gonave
+Anacapa
+Manus
+Yerba Buena Island
+Bocas del Toro
+Sifnos
+Vinalhaven
+Cuttyhunk
+Sapelo Island
+Great Barrier Island
+Inagua
+Lamma
+Santa Rosa Island
+Cat Ba
+Isles of Shoals
+Île d'Orléans|ile d'orleans
+Faial
+Tutuila
+Mona Island
+Rab
+Nias
+Los Roques
+Perim
+Camano Island
+Isabela Island|isabela
+Canouan
+Pulau Ubin
+Caye Caulker
+Corn Islands
+Dahlak
+Masirah
+Bald Head Island|bald head
+Pribilof Islands
+Miyako
+Heimaey
+Banks Island
+Melville Island
+Edisto Island
+Drummond Island
+Savai'i|savaii
+Belitung
+Cres
+Uist
+Île d'Oléron|ile d'oleron|oleron
 Put-in-Bay|south bass island|put in bay
+Rock Island
+Cayman Brac
+Madeline Island
+Peaks Island
+Zamalek
+Rangiroa
+Tiran
+Terschelling
+Bois Blanc
+Rota
+Pag
+Mafia Island
+Mljet
+Bangka
+Washington Island
+San Cristóbal Island|san cristobal
+Lolland
+Farasan Islands
+Cabrera
+Isle au Haut
+Vanua Levu
+Topsail Island
+Ometepe
+Torcello
+Fripp Island
+Cheung Chau
+Huahine
+Saadiyat Island
+Efate
+Lopez Island
+Admiralty Island
+Koh Chang|ko chang
+Kotlin
+Ilha Grande
+Föhr|fohr
+Con Dao
+Coronado
+Gasparilla Island
+Isle of Palms
+Baranof Island
+Nunivak
+Elephanta
+Jost Van Dyke
+Anegada
+Seabrook Island
+Kent Island
+Ameland
+Sauvie Island
+Wallops Island
+Water Island
+Tubuai
+Ship Island
+Southampton Island
+Failaka
+Big Pine Key
+Guanaja
+Taveuni
+Tiburón Island|tiburon island
+Lido
+Kerkennah
+Sir Bani Yas
+Babeldaob
+Isla del Sol
+Lošinj|losinj
+Pine Island
+Île-à-Vache|ile a vache
+Cat Island
+Vlieland
+Fidalgo Island
+Little Cayman
+Captiva
+Isla Navarino
+Union Island
+South Padre Island
+Koh Lanta|ko lanta
+Mustang Island
+Coiba
+Falster
+Fernandina Island|fernandina
+Grosse Ile
+Gezira
+Taquile
+Bodie Island
+Taboga
 Smith Island
+Absecon Island
+Sea Island
+Roda Island
+Cayo Coco
+Conanicut
+Kamaran
+Matagorda Island
+Chuuk|truk
+Bazaruto
+Emerald Isle
+Whitsunday Island
 Brown's Island|browns island
+Cayo Largo
+St Kilda
+Harbour Island
+Providencia
+Isla de la Plata
+Holy Island|lindisfarne
 """, ['Name an island'], GEO)
 simple('mario', """
 Mario
