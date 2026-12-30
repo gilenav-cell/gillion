@@ -3783,294 +3783,890 @@ Professor Frink|frink
 Ms. Frizzle|miss frizzle|the frizz
 """, ['Name a famous scientist or inventor'], SCI)
 simple('author', """
-William Shakespeare|shakespeare
 Stephen King
+William Shakespeare|shakespeare
 J.K. Rowling|jk rowling|rowling
-J.R.R. Tolkien|tolkien|jrr tolkien
 Ernest Hemingway|hemingway
+J.R.R. Tolkien|tolkien|jrr tolkien
 Jane Austen|austen
-Roald Dahl|dahl
-Agatha Christie
-George Orwell|orwell
 Mark Twain|twain
-Edgar Allan Poe|poe
+George Orwell|orwell
 Charles Dickens|dickens
-C.S. Lewis|cs lewis
+Agatha Christie
+Edgar Allan Poe|poe
+Roald Dahl|dahl
+Dr. Seuss|dr seuss|seuss
 George R.R. Martin|george rr martin
+C.S. Lewis|cs lewis
+John Steinbeck|steinbeck
+F. Scott Fitzgerald|fitzgerald
 Fyodor Dostoevsky|dostoevsky
 Homer
-Dr. Seuss|dr seuss|seuss
 Oscar Wilde
-John Steinbeck|steinbeck
 Michael Crichton|crichton
-F. Scott Fitzgerald|fitzgerald
-Leo Tolstoy|tolstoy
 Maya Angelou
-Mary Shelley
-Isaac Asimov|asimov
-Virginia Woolf|woolf
-Cormac McCarthy
-Tom Clancy
-Franz Kafka|kafka
-Kurt Vonnegut|vonnegut
-Neil Gaiman
+Leo Tolstoy|tolstoy
 John Grisham|grisham
-Truman Capote|capote
-Margaret Atwood|atwood
-Arthur Conan Doyle|conan doyle
-Colleen Hoover
-James Joyce
-H.G. Wells|hg wells
-Toni Morrison
-Alexandre Dumas|dumas
+Tom Clancy
+Isaac Asimov|asimov
+Mary Shelley
 Harper Lee
-J.D. Salinger|salinger|jd salinger
-Brandon Sanderson
-William Faulkner|faulkner
+Colleen Hoover
+Kurt Vonnegut|vonnegut
+Virginia Woolf|woolf
 Dan Brown
-Victor Hugo
-Sarah J. Maas|sarah j maas
-Charlotte Bronte|bronte|emily bronte
-Emily Dickinson
-Lewis Carroll
-Ian Fleming|fleming
-Walt Whitman
+Cormac McCarthy
+J.D. Salinger|salinger|jd salinger
+Toni Morrison
+Neil Gaiman
+H.G. Wells|hg wells
+Arthur Conan Doyle|conan doyle
 James Patterson
-Bram Stoker
-Jules Verne
-Ray Bradbury|bradbury
-Hans Christian Andersen
+Truman Capote|capote
+James Joyce
+Franz Kafka|kafka
+Margaret Atwood|atwood
+Emily Dickinson
+William Faulkner|faulkner
+Walt Whitman
 Suzanne Collins
-Shel Silverstein
+Charlotte Bronte|bronte|emily bronte
 Stephenie Meyer
-Freida McFadden|mcfadden
-Jack London
-Sylvia Plath
-Frank Herbert
-Harlan Coben|coben
+Jules Verne
+Alexandre Dumas|dumas
+Bram Stoker
+Ray Bradbury|bradbury
+Victor Hugo
+Lewis Carroll
+Brandon Sanderson
+Sarah J. Maas|sarah j maas
+Shel Silverstein
 Herman Melville|melville
-Ayn Rand
-Salman Rushdie|rushdie
-Terry Pratchett
-James Baldwin|baldwin
-Anne Rice
-Dante
-The Brothers Grimm|brothers grimm|grimm
-Robert Frost
-Haruki Murakami|murakami
-Gabriel Garcia Marquez|marquez
+Jack London
+Hans Christian Andersen
 Nicholas Sparks
-Albert Camus|camus
-Rick Riordan
+Robert Frost
 Louisa May Alcott|alcott
-Kazuo Ishiguro|ishiguro
-Rebecca Yarros
-John le Carre|john le carré|le carre
-R.L. Stine|rl stine
-Douglas Adams
+The Brothers Grimm|brothers grimm|grimm
+Frank Herbert
+Rick Riordan
+Freida McFadden|mcfadden
+Gabriel Garcia Marquez|marquez
+Terry Pratchett
+Ian Fleming|fleming
 Danielle Steel
-Lord Byron|byron
-Lee Child
+Anne Rice
+R.L. Stine|rl stine
+Harlan Coben|coben
 Nathaniel Hawthorne|hawthorne
-Goethe|johann wolfgang von goethe
-Thomas Mann
-Hunter S. Thompson|hunter s thompson
-Voltaire
-Jean-Paul Sartre|sartre
+Rebecca Yarros
+Douglas Adams
+Lee Child
+James Baldwin|baldwin
+Salman Rushdie|rushdie
+Sylvia Plath
 Malcolm Gladwell
-Henry David Thoreau|thoreau
-Michael Connelly|connelly
-John Green
-Richard Wright
+Ayn Rand
+John le Carre|john le carré|le carre
 Aesop
-Vladimir Nabokov|nabokov
+Dante|dante alighieri
+Haruki Murakami|murakami
 Judy Blume
+Kazuo Ishiguro|ishiguro
 E.B. White|eb white
-Michael Lewis
+Michael Connelly|connelly
 Paulo Coelho
-Jorge Luis Borges|borges
-T.S. Eliot|ts eliot|eliot
-Percy Bysshe Shelley|percy shelley
-William Blake|blake
-Arthur Miller
-William S. Burroughs|william burroughs|burroughs
-Ralph Waldo Emerson|emerson
-Jack Kerouac|kerouac
-Larry McMurtry|mcmurtry
+Michael Lewis
+Albert Camus|camus
 Kristin Hannah
 Khaled Hosseini
+Richard Wright
+Henry David Thoreau|thoreau
+Thomas Mann
+Goethe|johann wolfgang von goethe
 Jeffrey Archer|archer
-Chaucer|geoffrey chaucer
-Joan Didion|didion
-Virgil
-Alexander Pushkin|pushkin
-Marcel Proust|proust
-Rudyard Kipling|kipling
+John Green
 Taylor Jenkins Reid
-Isabel Allende|allende
-Anton Chekhov|chekhov
-Charles Bukowski|bukowski
+Larry McMurtry|mcmurtry
+Voltaire
+Jorge Luis Borges|borges
+Lord Byron|byron
+Jean-Paul Sartre|sartre
+Ralph Waldo Emerson|emerson
+Vladimir Nabokov|nabokov
 Alice Walker
 Ken Follett|follett
-Hermann Hesse|hesse
 Tana French
-W.B. Yeats|wb yeats|yeats
 Raymond Chandler|chandler
-Allen Ginsberg|ginsberg
 Gillian Flynn
-Philip K. Dick|philip k dick|pkd
-Tennessee Williams
-Gore Vidal|vidal
+Chaucer|geoffrey chaucer
+Isabel Allende|allende
 Brene Brown
-Ezra Pound|pound
-Andy Weir
-Langston Hughes
+Hunter S. Thompson|hunter s thompson
+William Blake|blake
 David Baldacci
-Ursula K. Le Guin|ursula le guin|le guin
-Aleksandr Solzhenitsyn|solzhenitsyn
-Arthur C. Clarke|arthur c clarke|clarke
-David Foster Wallace|dfw
-John Keats|keats
+Marcel Proust|proust
+Percy Bysshe Shelley|percy shelley
+Hermann Hesse|hesse
+T.S. Eliot|ts eliot|eliot
+Anton Chekhov|chekhov
+Alexander Pushkin|pushkin
+Virgil
+Langston Hughes
+Dean Koontz
 Clive Cussler|cussler
 Dashiell Hammett|hammett
-Dean Koontz
-John Milton|milton
-Dylan Thomas
-Umberto Eco|eco
-Patricia Cornwell|cornwell
-Pablo Neruda|neruda
-George Eliot
-Jackie Collins
+Jack Kerouac|kerouac
+William S. Burroughs|william burroughs|burroughs
 Emily Henry
-Aldous Huxley|huxley
+Patricia Cornwell|cornwell
+W.B. Yeats|wb yeats|yeats
+Aleksandr Solzhenitsyn|solzhenitsyn
+Stephen Hawking
+Karl Marx
+Joan Didion|didion
+Jackie Collins
+Benjamin Franklin
+Umberto Eco|eco
+Marcus Aurelius
+Charles Bukowski|bukowski
+Helen Keller
+Friedrich Nietzsche
+Arthur Miller
+Sam Shepard
+Anne Frank
+Pablo Neruda|neruda
+Sigmund Freud
 Elmore Leonard|leonard
-Beverly Cleary
-Miguel de Cervantes|cervantes
-Antoine de Saint-Exupery|saint-exupéry|saint exupery
+Allen Ginsberg|ginsberg
+Ezra Pound|pound
+Niccolò Machiavelli|machiavelli|niccolo machiavelli
+John Keats|keats
 Zora Neale Hurston|hurston
+John Milton|milton
+Aristotle
+H. P. Lovecraft|hp lovecraft|lovecraft
+Antoine de Saint-Exupery|saint-exupéry|saint exupery
+Carl Sagan
+Plato
+Beverly Cleary
+Gore Vidal|vidal
 Chimamanda Ngozi Adichie|adichie
-William Wordsworth|wordsworth
-Colson Whitehead|whitehead
-Flannery O'Connor|flannery oconnor
-Chinua Achebe|achebe
-Robert Louis Stevenson|stevenson
+Leonard Cohen
+Miguel de Cervantes|cervantes
 Jodi Picoult
-James Clear
+Colson Whitehead|whitehead
+Michelle Obama
+Jordan Peterson
+Dylan Thomas
+Neil deGrasse Tyson
+Tennessee Williams
+Charles Darwin
+Noam Chomsky
+Rabindranath Tagore
+Chinua Achebe|achebe
+Thomas More
+Frederick Douglass
+William Wordsworth|wordsworth
+Yukio Mishima
 Ta-Nehisi Coates|ta nehisi coates|coates
-Norman Mailer|mailer
+Richard Dawkins
+Christopher Hitchens
+Rudyard Kipling|kipling
 Delia Owens
-Elena Ferrante|ferrante
+Laura Ingalls Wilder
 Frederick Forsyth|forsyth
-Alfred, Lord Tennyson|tennyson
+Elena Ferrante|ferrante
+James Clear
+Cicero
+Confucius
 Louis L'Amour|louis lamour|l'amour
+Hannah Arendt
+Tony Robbins
+Alfred, Lord Tennyson|tennyson
+Richard Osman
+Norman Mailer|mailer
+Rumi
+Angela Davis
+Flannery O'Connor|flannery oconnor
+Gloria Steinem
 Robert Ludlum|ludlum
+Arundhati Roy
+Clive Barker
+George Eliot
+Philip K. Dick|philip k dick|pkd
+Ursula K. Le Guin|ursula le guin|le guin
+Thomas Pynchon
+Jean-Jacques Rousseau
+W. E. B. Du Bois|web du bois
+Noël Coward|noel coward
+Mel Robbins
+Simone de Beauvoir
+David Walliams
+Arthur C. Clarke|arthur c clarke|clarke
 Susan Sontag|sontag
-Beatrix Potter|potter
-Henry James
 Sidney Sheldon|sheldon
-Veronica Roth
-Liane Moriarty|moriarty
-David Sedaris|sedaris
-Philip Roth|roth
-Eugene O'Neill|eugene oneill
-Robert A. Heinlein|robert heinlein|heinlein
+Adam Smith
 Mario Vargas Llosa|vargas llosa
+bell hooks
+Robert Louis Stevenson|stevenson
+Philip Roth|roth
+Thomas Paine
+Liane Moriarty|moriarty
+Samuel Beckett
+Veronica Roth
+Sam Harris
+George Bernard Shaw
+D. H. Lawrence|dh lawrence
+Booker T. Washington
+Henry James
+Aldous Huxley|huxley
 W.H. Auden|wh auden|auden
-Thomas Hardy|hardy
-Joseph Conrad|conrad
-Yuval Noah Harari|harari
-Sue Grafton|grafton
-Bret Easton Ellis
-Octavia Butler|octavia e. butler
+Eugene O'Neill|eugene oneill
+Graham Greene
+G. K. Chesterton|gk chesterton
+Viktor Frankl
+Harlan Ellison
+Andy Weir
+Patricia Highsmith
+Enid Blyton
+David Foster Wallace|dfw
+Patrick Radden Keefe
 Nora Roberts
-Zane Grey
-Edith Wharton|wharton
-Mary Higgins Clark
-Lucy Foley
-Paula Hawkins
-Ralph Ellison|ellison
-William Gibson|gibson
-A.A. Milne|aa milne|milne
-Ruth Ware
-Upton Sinclair
-Moliere|molière
-Gustave Flaubert|flaubert
+Sappho
+David Mamet
+Daphne du Maurier
+Pierce Brown
+Beatrix Potter|potter
+Osamu Dazai
+Thomas Hardy|hardy
+Mary Wollstonecraft
+Anthony Horowitz
+Khalil Gibran|kahlil gibran
+Ann Patchett
+Sue Grafton|grafton
+Joseph Conrad|conrad
+Federico García Lorca|lorca|federico garcia lorca
 Italo Calvino|calvino
-Tom Wolfe
+Ted Hughes
+Joe Hill
+Edith Wharton|wharton
+Christopher Marlowe
+Gustave Flaubert|flaubert
+Elizabeth Gilbert
+Robert A. Heinlein|robert heinlein|heinlein
+Zane Grey
 Milan Kundera|kundera
+Moliere|molière
+Gertrude Stein
+Walter Scott|sir walter scott
+W. Somerset Maugham|somerset maugham
+Bertolt Brecht
+Tom Wolfe
+Upton Sinclair
+Ken Kesey
+Evelyn Waugh
+Eckhart Tolle
+Ralph Ellison|ellison
+Samuel Johnson
+Shirley Jackson
+Jack Carr
+Sun Tzu
+Elie Wiesel
+A.A. Milne|aa milne|milne
+Robin Hobb
 Anne Bronte|anne brontë
-Janet Evanovich|evanovich
-James Lee Burke
-J.M. Barrie|jm barrie|barrie
-Lois Lowry
-Jonathan Swift|swift
-Washington Irving|irving
-Judith Krantz
 Boris Pasternak|pasternak
-Donna Tartt|tartt
+Tom Stoppard
+E. M. Forster|em forster
+V. C. Andrews|vc andrews
+Émile Zola|emile zola
+Lois Lowry
+Honoré de Balzac|balzac|honore de balzac
+Octavia Butler|octavia e. butler
+Stefan Zweig
+L. Frank Baum|l frank baum
+J.M. Barrie|jm barrie|barrie
+Mary Higgins Clark
+Mario Puzo
+John Muir
+S. E. Hinton|se hinton
+William Gibson|gibson
+Jonathan Swift|swift
+Oliver Sacks
+Washington Irving|irving
+Arthur Rimbaud
+John Ruskin
+Barbara Kingsolver
+David Sedaris|sedaris
+Dave Ramsey
+J. G. Ballard|jg ballard
+Aeschylus
+Dorothy Parker
+Mary Oliver
+Henrik Ibsen
+P. G. Wodehouse|pg wodehouse
+Ovid
+Joe Abercrombie
+Robert Caro
+Bret Easton Ellis
+Paul Theroux
+Edgar Rice Burroughs
+Robert Burns
+Liu Cixin|cixin liu
+Rainer Maria Rilke|rilke
+Tove Jansson
+Neil Simon
+Nassim Nicholas Taleb|nassim taleb
+George Sand
+Robert E. Howard
+Siegfried Sassoon
+Yuval Noah Harari|harari
+Nikolai Gogol
+Erich Maria Remarque
+Daniel Kahneman
+L. M. Montgomery|lucy maud montgomery|lm montgomery
+Iain M. Banks|iain banks
+Charles Baudelaire
 John Updike|updike
-Chuck Palahniuk|palahniuk
+Steven Pinker
+Samuel Taylor Coleridge
+Elif Shafak
 Robert Browning
-Sally Rooney|rooney
+Carlos Castaneda
+Robert Kiyosaki
+Euripides
 Seamus Heaney|heaney
+China Miéville|china mieville
+Sophocles
+Ocean Vuong
+Robert Graves
+Lucy Foley
+Fredrik Backman
+Napoleon Hill
+Harriet Beecher Stowe
+Kathryn Stockett
+Doris Lessing
+Stieg Larsson
+Dan Simmons
+Michael Moorcock
+Harold Pinter
+Janet Evanovich|evanovich
+Donna Tartt|tartt
+Petrarch
+Maxim Gorky
+Thomas Carlyle
+Simon Sinek
 Sinclair Lewis
-Jon Krakauer|krakauer
+James Lee Burke
+Martin Amis
+Clarice Lispector
+Sally Rooney|rooney
+Karin Slaughter
+Ted Chiang
+James S. A. Corey|james sa corey
 Elizabeth Barrett Browning
-Henry Wadsworth Longfellow|longfellow
+N. K. Jemisin|nk jemisin
+Chuck Palahniuk|palahniuk
 Daniel Defoe|defoe
-Philip Pullman|pullman
-Octavio Paz
+Don DeLillo
+Hanya Yanagihara
+Henry Wadsworth Longfellow|longfellow
+Dave Eggers
 E.E. Cummings|ee cummings|cummings
-Anthony Burgess|burgess
+Mark Manson
+Philip Pullman|pullman
+Wilfred Owen
+Dale Carnegie
+Michael Pollan
+Anne Lamott
+P. L. Travers|pl travers
+Deepak Chopra
+Jo Nesbø|jo nesbo
+Neal Stephenson
+Matt Haig
 Willa Cather|cather
-Orson Scott Card|card
-Dav Pilkey|pilkey
-Ian McEwan|mcewan
+Thomas Wolfe
+Anthony Burgess|burgess
+Lucy Score
+Elsie Silver
+Howard Zinn
+Susanna Clarke
+Tara Westover
 Saul Bellow|bellow
+Han Kang
+Ruth Ware
 Raymond Carver|carver
+Jon Krakauer|krakauer
+Mikhail Bulgakov
+Orson Scott Card|card
+Michel de Montaigne|montaigne
+Dav Pilkey|pilkey
+Jeannette Walls
+Alexander Pope
+Irvine Welsh
+Ian McEwan|mcewan
+Alex Haley
+George Saunders
+Stanisław Lem|stanislaw lem
+William Makepeace Thackeray|thackeray
+Wendell Berry
+Michel Houellebecq
+Tony Kushner
+Thomas Harris
+Kathy Reichs
+Doris Kearns Goodwin
 Patrick Rothfuss|rothfuss
-Carl Sandburg|sandburg
+Emily St. John Mandel
+Ali Hazelwood
+Paula Hawkins
+Audre Lorde
+Iris Murdoch
+John Donne
+Min Jin Lee
 Jeff Kinney|kinney
+Bernard Cornwell
+Dorothy L. Sayers|dorothy sayers
+Roberto Bolaño|roberto bolano
+Omar Khayyam
+Blake Crouch
 Zadie Smith
+Rachel Carson
+James Ellroy
+Jhumpa Lahiri
+Carl Sandburg|sandburg
 Anne Sexton
-John Cheever|cheever
+Guy de Maupassant
+T. Kingfisher|t kingfisher
+P. D. James|pd james
+Christopher Paolini
+Julia Donaldson
+Stephen Ambrose
 Lemony Snicket|daniel handler
+James Clavell
+Colm Tóibín|colm toibin
+John Cheever|cheever
+Richard Matheson
+Colette
+Sophie Kinsella
+R. K. Narayan|rk narayan
+Jenny Han
+Ann Cleeves
+Michael Morpurgo
+David McCullough
+Tony Hillerman
+Hugh Howey
+James Michener|james a. michener
+Dennis Lehane
 Carson McCullers|mccullers
-William Golding|golding
-Wallace Stevens
+Judith Krantz
+Ryūnosuke Akutagawa|akutagawa
+William Peter Blatty
 Eric Carle|carle
+Madeline Miller
+Joseph Heller
+Alice Munro
+Andrzej Sapkowski
+William Golding|golding
+J. M. Coetzee|jm coetzee
+Fernando Pessoa
+V. S. Naipaul|vs naipaul
+Mahmoud Darwish
+Barbara Cartland
+Octavio Paz
+Anthony Trollope
+Philip Larkin
 Elizabeth Gaskell|gaskell
-James Fenimore Cooper
-Eudora Welty|welty
-Bill Bryson|bryson
+Nick Hornby
+Aristophanes
+Gay Talese
+Margaret Wise Brown
+V. E. Schwab|ve schwab|victoria schwab
+Friedrich Schiller
 Maurice Sendak|sendak
+Louise Penny
+Giovanni Boccaccio
+Amor Towles
+James Fenimore Cooper
+Michael Chabon
+August Wilson
+Bill Bryson|bryson
+Jared Diamond
+Patrick O'Brian|patrick obrian
+Horace
+Annie Ernaux
+Primo Levi
+Frank McCourt
+John Scalzi
+Cheryl Strayed
+Astrid Lindgren
 John Irving
+Alistair MacLean
 Robert Jordan
-Thornton Wilder
-Wilkie Collins
+Jean Genet
+Wole Soyinka
+Stendhal
+John Bunyan
+José Saramago|jose saramago
+Marie Kondo
+Julian Barnes
+Eudora Welty|welty
+Diana Wynne Jones
+Jeff VanderMeer
 Diana Gabaldon|gabaldon
-Stephen Crane|crane
-Jonathan Franzen|franzen
+Claire Keegan
+Orhan Pamuk
+Georges Simenon
+Martha Wells
+Naomi Novik
+Denis Diderot
+André Gide|andre gide
+Kim Stanley Robinson
+Carley Fortune
+Becky Chambers
+Ivan Turgenev
+Roxane Gay
+Louise Erdrich
+Natsume Sōseki|natsume soseki
+Christina Rossetti
+Val McDermid
+Samuel R. Delany|samuel delany
+Louis Sachar
 Leigh Bardugo|bardugo
-Theodore Dreiser|dreiser
-Yann Martel|martel
-Kate Chopin|chopin
+Ben Jonson
+Katherine Mansfield
+Ian Rankin
+Betty Friedan
+Ira Levin
+Wilkie Collins
+Frances Hodgson Burnett
+Marguerite Duras
+Mickey Spillane
+Jonathan Franzen|franzen
+Paul Verlaine
+Amanda Gorman
+Stephen Chbosky
+Peter Straub
+Rupert Brooke
+Kingsley Amis
 Hilary Mantel|mantel
+Thornton Wilder
+Brendan Behan
+Pat Conroy
+Hafez
+Alastair Reynolds
+Yann Martel|martel
+Edward Abbey
+Yasunari Kawabata
+Amitav Ghosh
+Wilbur Smith
+Louise Glück|louise gluck
+Stephen Covey
+Philippa Gregory
+Elin Hilderbrand
+Li Bai
+E. L. Doctorow|el doctorow
+Tim Ferriss
+John Betjeman
+Wallace Stevens
+Michael Ondaatje
+C. S. Forester|cs forester
 Mitch Albom|albom
-Madeleine L'Engle|madeleine lengle|l'engle
+John Buchan
+Lu Xun
+Ron Chernow
+Julio Cortázar|julio cortazar
+Murasaki Shikibu
+W. G. Sebald|wg sebald
+Ngaio Marsh
+Stephen Crane|crane
+David Eddings
+Lorraine Hansberry
+Kiran Desai
+Glennon Doyle
+Edna St. Vincent Millay
+Len Deighton
 E.L. James|el james
-Kenneth Grahame|grahame
+Jacqueline Wilson
+Edna O'Brien|edna obrien
+August Strindberg
+Nikki Giovanni
 Walter Isaacson|isaacson
+Herman Wouk
+Abby Jimenez
+Lisa Jewell
+Chris Van Allsburg
+Angela Carter
+John Banville
+Günter Grass|gunter grass
+Jonathan Safran Foer
+Steven Erikson
+Jeffrey Eugenides
+Adam Grant
+John Wyndham
+H. Rider Haggard
+A. S. Byatt|as byatt
+William Carlos Williams
+Madeleine L'Engle|madeleine lengle|l'engle
+Kate Atkinson
+John D. MacDonald
+Arnold Lobel
+Edward Albee
+Kate Chopin|chopin
+Robert Bloch
+Roddy Doyle
+Mo Willems
+Edmund Spenser
+Naguib Mahfouz
+Amiri Baraka
+Theodore Dreiser|dreiser
+Larry Niven
+John Dos Passos
+Daniel Silva
+Carol Ann Duffy
+Atul Gawande
+Muriel Spark
+Richard Bach
+Jeanette Winterson
+Rupi Kaur
+Michael Bond
+Carlos Ruiz Zafón|carlos ruiz zafon
+Carlo Collodi
+Jean Rhys
+Michael Ende
+David Grann
+Raymond E. Feist|raymond feist
+Geraldine Brooks
+Ana Huang
+Leon Uris
+Tess Gerritsen
+Robert Pirsig
+Ngũgĩ wa Thiong'o|ngugi wa thiong'o|ngugi
+Eugène Ionesco|eugene ionesco
+Gary Paulsen
+Brian Jacques
+Anna Akhmatova
+Jeffery Deaver
+Robert B. Parker
+Henry Fielding
+Terry Goodkind
+Sebastian Junger
+John Fowles
+R. A. Salvatore|ra salvatore
+Vikram Seth
 Cassandra Clare|clare
+Matthew Arnold
+Adrienne Rich
+Walter Mosley
+Gerard Manley Hopkins
+Catherine Cookson
+E. Nesbit
+Nelson DeMille
+Aldo Leopold
+Walker Percy
+Holly Black
+Lisa See
+Lois McMaster Bujold
+Maeve Binchy
+Matsuo Bashō|basho|matsuo basho
+Kenneth Grahame|grahame
+Kenzaburō Ōe|kenzaburo oe
+Kate DiCamillo
+Harold Robbins
+John Sandford
+Grady Hendrix
+Mary Karr
+Vince Flynn
+Peter F. Hamilton
 Amy Tan|tan
-Anne McCaffrey|mccaffrey
-Jojo Moyes|moyes
-Terry Brooks
-Julia Quinn
+Ann Leckie
+Svetlana Alexievich
+Luigi Pirandello
+Edward Lear
+Ann Radcliffe
+Anne Tyler
+Alex Michaelides
+Ford Madox Ford
+Robert Lowell
+Mikhail Lermontov
+Susan Cooper
+Vasily Grossman
+Robert Penn Warren
+Celeste Ng
+Derek Walcott
+Viet Thanh Nguyen
+A. E. Housman|ae housman
+Colleen McCullough
+Junot Díaz|junot diaz
+Susan Orlean
+Jean Racine
+C. J. Box|cj box
 Erik Larson|larson
-James Dashner|dashner
-Debbie Macomber|macomber
+Rhonda Byrne
+Jojo Moyes|moyes
+Ransom Riggs
+Ruth Rendell
+Countee Cullen
+Riley Sager
+Farley Mowat
+Anthony Doerr
+Tahereh Mafi
+Elizabeth Bishop
+Jamaica Kincaid
+Sandra Cisneros
+Scott Turow
+Nadine Gordimer
+Anna Todd
+William Styron
+Anne McCaffrey|mccaffrey
+Czesław Miłosz|czeslaw milosz
+Jennifer Egan
+Georgette Heyer
+Sherwood Anderson
+Annie Dillard
+Tim Winton
+Eoin Colfer
+Mary Renault
+Mark Greaney
+Flann O'Brien|flann obrien
 Ernest Cline|cline
+Claude McKay
+Laurence Sterne
+Jesmyn Ward
+Cressida Cowell
+Carlos Fuentes
+Jacqueline Susann
+Paul Laurence Dunbar
+James M. Cain
+Julia Quinn
+Isaac Babel
+Lloyd Alexander
+Robert Musil
+Markus Zusak
+Mo Yan
+Terry Brooks
+Rosamunde Pilcher
+Garth Nix
+Mary Pope Osborne
+Banana Yoshimoto
+Mary Roach
+Connie Willis
+Ed McBain
+Tamora Pierce
+Gwendolyn Brooks
+Machado de Assis
+Jack Higgins
+James Rollins
+Marian Keyes
+Laura Hillenbrand
+Yoko Ogawa
+Richard Yates
+James Dashner|dashner
+Heinrich Böll|heinrich boll
+Kate Quinn
+Juan Rulfo
+Thomas Keneally
+Brad Thor
+Douglas Preston
+Katherine Paterson
+Robyn Carr
+Patrick White
+Cecelia Ahern
+Patrick Süskind|patrick suskind
+Henning Mankell
+Helen Fielding
+Janet Frame
+Mordecai Richler
+Ross Macdonald
+Don Miguel Ruiz
+Brad Meltzer
+Casey McQuiston
+Stuart Woods
+Frederik Pohl
+Rainbow Rowell
+Camilla Läckberg|camilla lackberg
+Carolyn Keene
+Johanna Spyri
+Paul Tremblay
+Alberto Moravia
+Sue Monk Kidd
+Wisława Szymborska|wislawa szymborska
+George Pelecanos
+Robertson Davies
+Amos Oz
+Bernard Malamud
+Cornelia Funke
+Katherine Anne Porter
+Joe Haldeman
+Jennifer L. Armentrout|jennifer armentrout
+Scott Westerfeld
+Samuel Richardson
+Anna Sewell
+Peter Carey
+Ann M. Martin|ann m martin
+Erin Morgenstern
+Craig Johnson
+Billy Collins
+Steve Berry
+Jerry Spinelli
+Shari Lapena
+Debbie Macomber|macomber
+Erich Segal
+Ben Okri
+Sarah Dessen
+Emily Giffin
+Javier Marías|javier marias
+Irwin Shaw
+Laurie Halse Anderson
+Marianne Moore
+Julia Alvarez
+Cao Xueqin
+Jay Asher
+Jorge Amado
+Marissa Meyer
+Stuart Turton
+Laura Esquivel
+Angie Thomas
+Maggie Stiefvater
+Anne Enright
+Alan Paton
+Ezra Jack Keats
+Victoria Aveyard
+A. J. Finn|aj finn
+Lisa Kleypas
+Jennifer Weiner
+Graham Swift
+Katherine Arden
+Sara Paretsky
+Barbara Park
+Franklin W. Dixon|franklin w dixon
+Christina Lauren
+Lincoln Child
+Robert James Waller
+Rita Dove
+Johanna Lindsey
+Rebecca Skloot
+Lisa Gardner
+Gertrude Chandler Warner
+B. A. Paris|ba paris
+Kiera Cass
+Lisa Scottoline
+Carol Shields
+Tessa Bailey
+Owen Wister
+Kathleen Woodiwiss
+Francine Pascal
+Sharon Creech
+Jude Deveraux
+Helen Hoang
+Sara Gruen
+Robert Galbraith
+Sylvia Day
+Jen Sincero
+Paula McLain
+Elmer Kelton
+Susan Elizabeth Phillips
+Jasmine Guillory
 """, ['Name a famous author or poet'], MIX)
 simple('tennis', """
 Novak Djokovic|djokovic
