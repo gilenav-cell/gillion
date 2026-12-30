@@ -19416,177 +19416,386 @@ Stanford
 Yale
 MIT|massachusetts institute of technology
 Princeton
-Columbia
 Notre Dame|university of notre dame
 Duke
-Penn|university of pennsylvania|upenn
-Cornell
+Columbia
 Michigan|university of michigan
+UCLA
+Cornell
+USC|university of southern california
+Penn|university of pennsylvania|upenn
 Dartmouth
 Brown
-UCLA
-USC|university of southern california
-UC Berkeley|berkeley|cal|university of california berkeley
 Texas|university of texas|ut austin|ut
-Northwestern
-NYU|new york university
 Penn State|penn state university
-Johns Hopkins
-Georgetown
 Ohio State|ohio state university|osu
-Vanderbilt
-Texas A&M|texas a and m|a&m
+NYU|new york university
+Northwestern
+UC Berkeley|berkeley|cal|university of california berkeley
 Florida|university of florida|uf
-Caltech|california institute of technology
-Boston University|bu
-Chicago|university of chicago
+Georgetown
+Johns Hopkins
+Vanderbilt
 Virginia|uva|university of virginia
+Boston University|bu
+Caltech|california institute of technology
 North Carolina|unc|university of north carolina|unc chapel hill
-Purdue
-Rice
-Virginia Tech|vt
-Illinois|university of illinois
-Washington|university of washington|uw
+Chicago|university of chicago
+Texas A&M|texas a and m|a&m
 Alabama|university of alabama
-BYU|brigham young
-Miami|university of miami
+Virginia Tech|vt
+Rice
 Georgia|university of georgia|uga
+Purdue
+Washington|university of washington|uw
+Illinois|university of illinois
+Miami|university of miami
 Auburn
 LSU|louisiana state
-Wisconsin|university of wisconsin
-Rutgers
-Army|west point
 Boston College|bc
-Carnegie Mellon
-Liberty
-William & Mary|william and mary
-Arizona State|asu
-Syracuse
+Wisconsin|university of wisconsin
+BYU|brigham young
 Clemson
-Juilliard
-Villanova
 Florida State|fsu
+Rutgers
 Indiana|indiana university|iu
-Howard
-Vassar
+Arizona State|asu
 Minnesota|university of minnesota
+Syracuse
 Ole Miss|university of mississippi
-SMU|southern methodist
 Michigan State|msu
-Tufts
-Wake Forest
+Villanova
 Tennessee|university of tennessee
-Maryland|university of maryland
-Wesleyan
+Liberty
+Army|west point
+SMU|southern methodist
+William & Mary|william and mary
+Carnegie Mellon
+Howard
 Arizona|university of arizona
-Emory
-Baylor
-Berklee
+Maryland|university of maryland
+Wake Forest
 Missouri|mizzou
-Tulane
-Georgia Tech
-South Carolina|university of south carolina
-Colorado|university of colorado|cu boulder
+Baylor
+Juilliard
 Iowa|university of iowa
-TCU|texas christian
-Navy|naval academy|us naval academy
-Oregon|university of oregon
+Vassar
+South Carolina|university of south carolina
 Oklahoma|university of oklahoma
-Amherst
+Colorado|university of colorado|cu boulder
+Tufts
+Oregon|university of oregon
+Emory
+Tulane
+TCU|texas christian
+Georgia Tech
+Wesleyan
 Pittsburgh|pitt
-Williams
-Temple
+Berklee
+Navy|naval academy|us naval academy
 Texas Tech
-Brandeis
-James Madison|jmu
-American|american university
-Xavier
-Fordham
-Utah|university of utah
-Spelman
 Kansas|university of kansas|ku
-George Washington|gw
-George Mason
-Gonzaga
+Utah|university of utah
+Amherst
+Xavier
+Williams
 Kentucky|university of kentucky|uk
+James Madison|jmu
+Spelman
+Brandeis
+Gonzaga
 NC State|north carolina state
-Morehouse
+George Mason
+Temple
 UConn|connecticut|university of connecticut
-Marquette
-Houston|university of houston
 Nebraska
-Swarthmore
+Houston|university of houston
+Morehouse
+Marquette
+Fordham
 Mississippi State
-Air Force|air force academy
 Arkansas
-UC San Diego|ucsd
+Swarthmore
+Air Force|air force academy
+American|american university
 West Virginia|wvu
-Northeastern
-Old Dominion|odu
+George Washington|gw
 Louisville
+UC San Diego|ucsd
+Old Dominion|odu
+Bowdoin
 UC Davis
-Drexel
+Sarah Lawrence
+Northeastern
 Oregon State
+The Citadel|citadel
+Drexel
 UC Santa Barbara|ucsb
-Tuskegee
-Pepperdine
-UC Irvine|uci
-St. John's|st johns
+Loyola Marymount|lmu
 Creighton
-UCF|central florida
+Oberlin
+UC Irvine|uci
+The New School|new school
+Bryn Mawr
+St. John's|st johns
+Barnard
 Washington State|wsu
-San Diego State|sdsu
+Wellesley
+UCF|central florida
+Tuskegee
 VCU|virginia commonwealth
+Hofstra
+Emerson
+San Diego State|sdsu
 Iowa State
+Holy Cross
+Washington University in St. Louis|washu|wash u|washington university
+Pepperdine
+Miami University|miami of ohio|miami (ohio)
+Pace
 USF|south florida
-DePaul
+Smith College|smith
+Binghamton
+Stony Brook
 Cincinnati
+Texas State
+Case Western Reserve|case western
+Washington and Lee|washington & lee
+Wayne State
+Sewanee|university of the south
+Denison
+Oklahoma State
+DePaul
+Elon
+Skidmore
+Colgate
 Butler
 Richmond|university of richmond
-Oklahoma State
+Occidental
+Kenyon
+Lehigh
+Yeshiva
 Kent State
+Mount Holyoke
 Delaware
+Reed College|reed
 Seton Hall
-Kansas State|k-state
+Hamilton
+Pomona
+Buffalo|suny buffalo
+Middlebury
+Haverford
+Utah Valley
 Vermont|uvm
+Kansas State|k-state
 Marshall
+Oral Roberts
 Florida A&M|famu
 New Mexico
-Ball State
 Appalachian State|app state
-Boise State
-Hampton
+Ball State
+Lipscomb
+Rollins
+Ohio University|ohio
 Montana
-UNLV
-Fresno State
+Florida International|fiu
+North Texas|unt
+Hampton
+Cooper Union
+Grand Canyon University|grand canyon|gcu
 Maine
+UNLV
+Colby
+Bucknell
+UC Santa Cruz|ucsc
 Santa Clara
-Providence
+Stetson
 Wyoming
+Quinnipiac
+Boise State
 San Jose State
+Dickinson
+Rochester|university of rochester
+Davidson
+Troy
+Georgia State
 East Carolina|ecu
+High Point
 North Carolina A&T|nc a&t
-Nevada
+Babson
+Furman
+Fresno State
+Grinnell
+Providence
+Claremont McKenna
 Bowling Green
-Loyola Chicago|loyola
-Memphis
+Belmont
+Long Beach State|cal state long beach
+Hampden-Sydney|hampden sydney
+Ithaca College|ithaca
 Colorado State
+Towson
+Loyola Chicago|loyola
+Idaho
+Sacred Heart
+Montana State
+Bates
+Nevada
+Union College
+Florida Atlantic|fau
+Albany|suny albany
+Carleton
+Texas Southern
+University of San Diego
+Duquesne
+North Dakota State|ndsu
 Alaska
-Dayton
+Prairie View A&M|prairie view
+Colorado School of Mines|mines
 New Hampshire|unh
-Hawaii|university of hawaii
-UMass|massachusetts
-Coastal Carolina
-Akron
+Memphis
 Utah State
-Northern Illinois
-Grambling
-Western Michigan
+Stevens Institute of Technology|stevens
+Gallaudet
+San Francisco|usf dons|university of san francisco
+UTEP|texas el paso
+Dayton
+Coastal Carolina
+Lafayette
+Hawaii|university of hawaii
+Coast Guard Academy|coast guard
+Akron
+Fisk
+Southern University|southern
+Denver|university of denver
+Montclair State
+Macalester
+UMass|massachusetts
+Kennesaw State
+Savannah College of Art and Design|scad
+Illinois State
+RIT|rochester institute of technology
+Marist
+Franklin & Marshall|franklin and marshall
 Saint Louis|slu
-Norfolk State
+Mercer
+Georgia Southern
+Harvey Mudd
+Cal State Fullerton|fullerton
+Northern Illinois
+Missouri State
+Bentley
+Louisiana-Lafayette|louisiana lafayette|ul lafayette|ragin cajuns
+UC Riverside|ucr
+Manhattan College|manhattan
+UNC Charlotte|charlotte
+Western Michigan
+Drake
+Wofford
+Morgan State
+Rowan
+Grand Valley State|grand valley
+Northern Arizona|nau
+Fairfield
+New Mexico State
+Grambling
 Eastern Michigan
-Toledo
+Sacramento State|sac state
+Seattle University|seattle u
+Tennessee State
+Valparaiso|valpo
+Southern Miss|southern mississippi
+Stephen F. Austin|sfa
+Tulsa
+Murray State
+Sam Houston State|sam houston
+Rhode Island|uri
+Jackson State
+Saint Joseph's|st. joseph's|st joes
+Gettysburg
 Central Michigan
+La Salle
+Wichita State
+Worcester Polytechnic|wpi
+Oakland University|oakland
+Wright State
+North Dakota
+Portland State
+Abilene Christian
+Radford
+Western Kentucky|wku
+Western Carolina
+NJIT
+Toledo
+Alabama State
+Virginia State
+Bryant
+Weber State
+Louisiana Tech
+Bradley
+Pitzer
+Indiana State
+Connecticut College
+Bethune-Cookman|bethune cookman
+Alabama A&M
+Youngstown State
+Norfolk State
+UMBC
+Western Washington
+UC Merced
+Florida Gulf Coast|fgcu
+Scripps
+Siena
+Morehead State
+Rider
+South Dakota State|sdsu jackrabbits
+Idaho State
+Robert Morris
+Cleveland State
+Detroit Mercy
+Suffolk
+Iona
+Arkansas State
+North Florida|unf
+Monmouth
+Christopher Newport|cnu
+Longwood
+UNC Wilmington|uncw
+St. Bonaventure
+Portland
+South Alabama
+Middle Tennessee|mtsu|middle tennessee state
+Delaware State
+Simmons
+UMass Lowell
+South Dakota
+UNC Greensboro|uncg
+Northern Colorado
+Mary Washington|university of mary washington
+Chattanooga|utc
+Eastern Washington
+Canisius
+Northern Iowa|uni
+Randolph-Macon|randolph macon
+Niagara
+Pacific|university of the pacific
+Southern Utah
+Eastern Kentucky
+Virginia Union
+Bellarmine
+Cal Poly|cal poly san luis obispo
+Coppin State
+Northern Kentucky
+Southern Illinois|siu
+Catholic University|catholic
+Trinity College|trinity
+UAB|alabama birmingham
+VMI|virginia military institute
+Saint Mary's|st. mary's|saint marys
+UTSA|texas san antonio
+Merchant Marine Academy|kings point
+Rensselaer|rpi
+RISD|rhode island school of design
 """, """
 Oxford
 Cambridge

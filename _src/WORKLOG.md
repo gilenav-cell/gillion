@@ -1585,3 +1585,7 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - New: ./ship.sh "Build NNN: msg" does rebuild + all checks and refuses to ship unless alias differences 0, bad [], missing old lines 0, failures 0. Use it instead of the long chain.
 - Build 313: d_2010smovies 235 -> 577 (deep/d_2010smovies.txt; pvrank d_2010smovies --blend; 4 page fixes). **Expected total is now 159641.** (ship.sh: the "failures 0 / daily identical" lines come from shipit.sh itself; read them in its output.)
 - NEXT deepen: d_pre80movies(235) d_familyfilms(261) d_realitycomp; regular eightiesmovie ninetiesmovie comedy actionmovie; d_70ssongs d_60ssongs.
+- Build 314: d_pre80movies 235 -> 579 (deep/d_pre80movies.txt; pvrank d_pre80movies --blend; Rope, Carousel + 3 year-tagged titles fixed). **Expected total is now 159985.** d_familyfilms reviewed: already deep.
+- HABIT TO AVOID: do not put placeholder/junk lines in deep/*.txt drafts; every line must be a real answer.
+- NEXT deepen: regular eightiesmovie ninetiesmovie comedy actionmovie scarymovie; d_70ssongs d_60ssongs; d_realitycomp; d_newsitcoms d_newdramas.
+- eightiesmovie (633) and ninetiesmovie (934) are already deep: skip. DO NOT print whole big lists (context cost); print sizes or the first 40 only.
