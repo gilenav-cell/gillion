@@ -28384,174 +28384,453 @@ _rare_turn('Name a famous city in Asia', GEO, 'd_asiacities', """
 Tokyo
 Hong Kong
 Singapore
-Mumbai|bombay
-Shanghai
 Beijing|peking
+Shanghai
 Dubai
+Mumbai|bombay
 Jerusalem
-Istanbul
 Bangkok
-Jakarta
+Seoul
 Delhi|new delhi
 Ho Chi Minh City|saigon
-Seoul
-Mecca|makkah
-Kuala Lumpur
-Bangalore|bengaluru
+Istanbul
+Jakarta
 Kyoto
-Kolkata|calcutta
+Kuala Lumpur
+Mecca|makkah
 Manila
-Tel Aviv
-Taipei
-Macau|macao
-Hyderabad
 Osaka
-Chennai|madras
-Karachi
-Chongqing
-Guangzhou|canton
+Taipei
+Tel Aviv
+Bangalore|bengaluru
 Hanoi
-Dhaka
+Kolkata|calcutta
+Karachi
+Chennai|madras
+Hyderabad
 Baghdad
 Lahore
-Shenzhen
 Tehran
-Varanasi
-Chengdu
+Dhaka
+Macau|macao
+Guangzhou|canton
 Islamabad
 Kabul
+Varanasi
+Chongqing
+Shenzhen
 Kathmandu
-Hiroshima
-Nanjing
-Pyongyang
-Ulaanbaatar|ulan bator
-Xi'an|xian
-Petra
-Almaty
-Tbilisi
+Chengdu
 Jaipur
-Hangzhou
-Tashkent
-Vladivostok
-Phnom Penh
-Damascus
-Riyadh
+Nanjing
+Xi'an|xian
 Yangon|rangoon
-Abu Dhabi
-Samarkand
+Phnom Penh
+Hiroshima
+Pyongyang
 Colombo
-Baku
-Astana|nur-sultan
 Agra
-Busan
-Harbin
-Tianjin
-Ankara
-Beirut
-Novosibirsk
-Wuhan
+Hangzhou
+Ulaanbaatar|ulan bator
 Chiang Mai
-Sapporo
-Yerevan
-Nagoya
-Yokohama
-Urumqi
-Nagasaki
-Medina
+Almaty
+Tianjin
+Harbin
+Wuhan
+Busan
+Vladivostok
+Tashkent
+Tbilisi
 Vientiane
-Gaza|gaza city
+Samarkand
+Astana|nur-sultan
+Petra
+Urumqi
+Baku
+Sapporo
+Yokohama
+Damascus
+Nagoya
+Nagasaki
+Novosibirsk
+Riyadh
+Ankara
+Abu Dhabi
 Fukuoka
-Jeddah
-Ahmedabad
-Bethlehem
-Muscat
-Haifa
-Nazareth
-Pune
+Yerevan
+Beirut
 Lhasa
-Izmir
-Doha
-Antalya
 Pattaya
-Bishkek
+Medina
 Kobe
-Ashgabat
+Bishkek
+Jeddah
 Incheon
+Izmir
+Gaza|gaza city
+Antalya
+Ashgabat
+Muscat
+Bethlehem
+Haifa
+Doha
+Nazareth
 Amman
-Lucknow
+Ahmedabad
 Aleppo
-Siem Reap
-Aden
-Sanaa|sana'a
 Dushanbe
-Quezon City
-Darjeeling
-Peshawar
+Pune
+Siem Reap
+Sanaa|sana'a
+Aden
+Lucknow
 Ramallah
-Kochi|cochin
-Phuket
-Da Nang
-Denpasar
+Peshawar
+Darjeeling
 Nara
+Kochi|cochin
 Mosul
+Quezon City
 Kandahar
+Da Nang
 Isfahan
-Naha
-Penang|george town
-Naypyidaw
+Yakutsk
+Denpasar
 Erbil
+Phuket
+Ephesus
+Naha
 Srinagar
+Naypyidaw
 Kuwait City
-Male|malé
-Qingdao
+Jericho
+Chandigarh
 Rawalpindi
+Neom
+Male|malé
+Penang|george town
+Yekaterinburg
 Amritsar
-Suzhou
+Pondicherry|puducherry
+Tyre
 Basra
+Qingdao
+Allahabad|prayagraj
 Manama
-Shenyang
+Suzhou
+Nicosia
 Surat
+Thiruvananthapuram|trivandrum
+Shenyang
+Norilsk
 Herat
-Mashhad
 Thimphu
-Dalian
-Shiraz
+Gurgaon|gurugram
+Mashhad
 Davao
+Dalian
+Visakhapatnam|vizag
 Kaohsiung
+Acre|akko
+Aurangabad
 Cebu
+Shiraz
+Ayodhya
+Shimla
 Kunming
+Hebron
+Diyarbakir
+Khabarovsk
+Coimbatore
 Hue
-Bukhara
+Palmyra
 Surabaya
+Trabzon
 Malacca|melaka
+Mangalore
+Noida
 Xiamen
+Krasnoyarsk
+Bukhara
+Leh
+Bursa
+Quetta
+Bhubaneswar
+Luoyang
+Nagpur
+Mysore
 Johor Bahru
-Yogyakarta
 Daegu
+Bhopal
+Dehradun
+Ooty
+Beersheba|beer sheva
+Jamshedpur
 Chittagong
+Kaesong
+Yogyakarta
+Indore
+Vadodara|baroda
+Madurai
+Batumi
 Sendai
+Kashgar
+Patna
+Sharjah
+Kanpur
+Changsha
+Limassol
 Bandar Seri Begawan
-Kandy
-Luang Prabang
+Lumbini
+Guwahati
+Karakorum
+Dharamshala|dharamsala
+Langkawi
+Irkutsk
+Udaipur
+Ningbo
+Omsk
 Bandung
-Mandalay
+Rishikesh
+Jodhpur
+Baguio
+Abbottabad
+Zhengzhou
+Faisalabad
+Luang Prabang
 Gwangju
-Medan
+Vijayawada
+Ras Al Khaimah
+Ranchi
+Kaifeng
+Konya
+Tabriz
+Nablus
+Shillong
+Kandy
+Faridabad
+Changchun
+Byblos
 Dili
-Hoi An
-Taichung
+Mandalay
+Multan
+Chelyabinsk
+Bodh Gaya
+Fallujah
+Ghaziabad
+Kamakura
+Paphos
+Medan
+Gaziantep
 Guilin
-Kanazawa
+Makati
+Hampi
 Chiba
+Fuzhou
+Kanazawa
+Sidon
+Zamboanga
+Tiberias
+Taichung
+Dongguan
+Tirupati
+Bodrum
+Ludhiana
+Dammam
+Gyeongju
+Haridwar
 Pokhara
+Eilat
+Putrajaya
+Magadan
+Jammu
 Saitama
+Jalandhar
+Kagoshima
+Mathura
+Tainan
+Nashik
+Tripoli
+Kota Kinabalu
+Daejeon
+Kuching
+Manali
+Hohhot
+Nagano
+Kayseri
+Cagayan de Oro
+Hefei
+Adana
+Jaisalmer
+Jinan
+Foshan
+Iloilo
+Jayapura
+Lanzhou
+Angeles
+Kumamoto
+Sialkot
+Aqaba
+Kutaisi
+Homs
+Raqqa
+Karbala
+Gangtok
+Siliguri
+Matsumoto
+Hoi An
+Larnaca
+Ulsan
+Taiyuan
+Qom
+Erzurum
+Nha Trang
+Cox's Bazar|coxs bazar
+Raipur
+Bandar Abbas
+Quanzhou
 Sanya
-Jeju|jeju city
-Kawasaki
-Hakone
-Nikko
+Wenzhou
+Niigata
+Gujranwala
+Da Lat|dalat
+Jalalabad
+Shijiazhuang
+Zhuhai
+Haiphong
+Suwon
+Taguig
+Thane
+Dunhuang
+Makassar
+Latakia
+Bacolod
+Fujairah
+Najaf
+Panaji
+Sylhet
+Al Ain
+Bagan
+Ipoh
+Khobar
 Khiva
+Xining
+Hakodate
+Okayama
+Sulaymaniyah
+Wuxi
+Tomsk
+Kitakyushu
+Mazar-i-Sharif|mazar i sharif|mazar-e-sharif
+Jeonju
+Ajmer
+Haikou
+Hsinchu
+Nanning
+Shantou
+Palembang
+Ajman
+Shizuoka
+Gyumri
+Taif
+Kawasaki
+Lijiang
+Ahvaz
+Gwadar
+Tikrit
 Jaffna
+Jeju|jeju city
+Pushkar
+Banda Aceh
+Yiwu
+Guiyang
+Shymkent
+Nanchang
+Nikko
+Sapa
+Hakone
+Turpan
+Ayutthaya
+Pasay
+Imphal
+Dhahran
+Anuradhapura
+Andijan
+Salalah
+Dali
+Rajkot
+Zhongshan
+Pontianak
+Tacloban
+Sihanoukville
+Semarang
+Ganja
+Karaganda
+Shigatse
+Nakhon Ratchasima|korat
+Yinchuan
+Keelung
+Yazd
+Chongjin
+Trincomalee
+Kirkuk
+Khujand
+Ubud
+Wonsan
+Takayama
+Tabuk
+Osh
+Hat Yai
+Aktau
+Can Tho
+Manado
+Vigan
+Galle
+Khulna
+Weihai
+Fergana
+Chiang Rai
+Datong
+Krabi
+Changwon
+Solo|surakarta
+Yantai
+Hua Hin
+Bogor
+Vung Tau
+Kerman
+Rajshahi
+Taiz
+Puri
+Pohang
+Himeji
+Mary
+Battambang
+Erdenet
+Balikpapan
+Nusantara
+Nukus
+Paro
+Malang
+Tangshan
+Baotou
+Karaj
+Mawlamyine
+Sukhothai
+Padang
+Udon Thani
+Bhaktapur
+Khajuraho
+Hodeidah
+Hualien
+Mukalla
+Negombo
+Namangan
+Zibo
+Nizwa
+Pakse
+Ha Long|halong
+Savannakhet
 """, """
 New York|nyc
 London
