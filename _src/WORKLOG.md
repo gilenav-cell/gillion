@@ -1605,3 +1605,5 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - progress page version 1798620943-0dec (build 323)
 - Build 324: d_placesongs 194 -> 389. Expected total 161813+195=162008. NEXT: d_psxbox d_90snotsitcom d_80stv d_realitycomp; after 05:00 UTC 31 Dec day-4 lists (d_90ssitcom d_countrymen d_sequels d_80ssongs d_rbwr) may be deepened but then day-5 lists are live (d_pitchers d_90ssongs d_superactors d_notchoc d_jnames). Progress page at 323.
 - Build 325: d_psxbox 231 -> 911. Expected total 162008+680=162688. After 325, Dirt page fixed locally (not shipped; rides with next build -> total unchanged). NEXT: d_realitycomp d_90snotsitcom d_80stv. Progress page at 323.
+- Build 326: d_realitycomp 197 -> 466 (variants without own page and non-family titles removed). Total 162957. NEXT: d_90snotsitcom d_80stv; then regular (non-Daily) Rare lists under 200 answers that are open-ended — list sizes with node first. After 05:00 UTC 31 Dec: day-4 lists free, day-5 lists live.
+- progress page version 1798623408-2fe8 (build 326)

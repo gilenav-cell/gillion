@@ -30669,299 +30669,636 @@ Goggles
 
 _rare_turn('Name a TV show that was on the air in the 1980s', POP, 'd_80stv', """
 The Golden Girls|golden girls
-Cheers
 Miami Vice
 The Simpsons|simpsons
-Seinfeld
-Full House
-Married... with Children|married with children
 Dallas
-Roseanne
-The A-Team|a-team|a team
-M*A*S*H|mash
+Seinfeld
 The Cosby Show|cosby show
-Murder, She Wrote|murder she wrote
-The Wonder Years|wonder years
-Happy Days
-Family Ties
-Who's the Boss?|whos the boss
-Knight Rider
-Three's Company|threes company
-Growing Pains
-Star Trek: The Next Generation|star trek the next generation|tng|star trek tng
-Diff'rent Strokes|diffrent strokes|different strokes
-Dynasty
-ALF|alf
-Laverne & Shirley|laverne and shirley
-Matlock
-Moonlighting
-Sesame Street
+The A-Team|a-team|a team
+Married... with Children|married with children
 Magnum, P.I.|magnum pi
-Taxi
-WKRP in Cincinnati|wkrp
-Designing Women
+Roseanne
+Family Ties
+Knight Rider
+Who's the Boss?|whos the boss
+Murder, She Wrote|murder she wrote
+M*A*S*H|mash
+Dynasty
+Happy Days
+ALF|alf
+Three's Company|threes company
+Matlock
+Diff'rent Strokes|diffrent strokes|different strokes
+Moonlighting
 St. Elsewhere|st elsewhere
 Hill Street Blues
-Teenage Mutant Ninja Turtles|ninja turtles|tmnt
-Saturday Night Live|snl
 Remington Steele
-Jeopardy!|jeopardy
-The Jeffersons|jeffersons
-He-Man and the Masters of the Universe|he-man|he man
-The Love Boat|love boat
-The Facts of Life|facts of life
-A Different World|different world
-Perfect Strangers
-21 Jump Street
 Night Court
-Family Feud
-CHiPs|chips
-The Price Is Right|price is right
+Star Trek: The Next Generation|star trek the next generation|tng|star trek tng
 Saved by the Bell
-Mork & Mindy|mork and mindy
-The Fall Guy|fall guy
+Taxi
+The Jeffersons|jeffersons
 MacGyver|macgyver
-In the Heat of the Night
-Wheel of Fortune
+The Facts of Life|facts of life
+CHiPs|chips
+WKRP in Cincinnati|wkrp
+The Fall Guy|fall guy
+Designing Women
 Cagney & Lacey|cagney and lacey
 L.A. Law|la law
-Alvin and the Chipmunks
-Fantasy Island
-Little House on the Prairie
-Quantum Leap
-The Dukes of Hazzard|dukes of hazzard
-Dr. Who|doctor who
-Doogie Howser, M.D.|doogie howser
-Mister Rogers' Neighborhood|mister rogers|mr rogers
-Punky Brewster
-Baywatch
-Days of Our Lives
+Perfect Strangers
+A Different World|different world
+Mork & Mindy|mork and mindy
+21 Jump Street
+The Love Boat|love boat
+In the Heat of the Night
+Sesame Street
 Hart to Hart
-Knots Landing
-EastEnders|eastenders
-The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
-General Hospital
-Airwolf
-The Young and the Restless|young and the restless
-Murphy Brown
-The Transformers|transformers
-Only Fools and Horses
-60 Minutes
+Quantum Leap
+Wheel of Fortune
+Doogie Howser, M.D.|doogie howser
+Saturday Night Live|snl
 Newhart
-Max Headroom
-Coach
-Fraggle Rock
-Neighbours
-Charlie's Angels|charlies angels
-Blackadder
-Family Matters
-One Day at a Time
+Knots Landing
+Murphy Brown
 Small Wonder
-The Incredible Hulk|incredible hulk
+Airwolf
+Coach
+Mister Rogers' Neighborhood|mister rogers|mr rogers
 227
-Head of the Class
-Falcon Crest
-Empty Nest
-Unsolved Mysteries
-Charles in Charge
-China Beach
-Reading Rainbow
-Soul Train
-Kate & Allie|kate and allie
-thirtysomething|thirty something
-Gimme a Break!|gimme a break
-Webster
-All My Children
-Care Bears
+Little House on the Prairie
+The Transformers|transformers
 Simon & Simon|simon and simon
+Charles in Charge
 T.J. Hooker|tj hooker
-Tales from the Crypt
+Empty Nest
+The Dukes of Hazzard|dukes of hazzard
+Webster
+Gimme a Break!|gimme a break
+Kate & Allie|kate and allie
+Falcon Crest
+The Tonight Show|tonight show|johnny carson|the tonight show starring johnny carson
 Silver Spoons
-Cops
-The Mickey Mouse Club|mickey mouse club
+China Beach
+Full House
+thirtysomething|thirty something
 Benson
-DuckTales|duck tales
+Soul Train
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+The Wonder Years|wonder years
+Reading Rainbow
+Dr. Who|doctor who
+Days of Our Lives
 Hunter
-The Equalizer|equalizer
-She-Ra: Princess of Power|she-ra|she ra
-Highway to Heaven
-Tour of Duty
-Alice
-Police Squad!|police squad
+The Incredible Hulk|incredible hulk
+EastEnders|eastenders
 Mr. Belvedere|mr belvedere
-Inspector Gadget
-The Young Ones|young ones
-Pee-wee's Playhouse|pee wees playhouse
+Unsolved Mysteries
+The Young and the Restless|young and the restless
+One Day at a Time
+DuckTales|duck tales
+Tour of Duty
+Only Fools and Horses
+Neighbours
+He-Man and the Masters of the Universe|he-man|he man
 Fame
-'Allo 'Allo!|allo allo
-The Greatest American Hero|greatest american hero
+Cops
+Blackadder
+She-Ra: Princess of Power|she-ra|she ra
+Pee-wee's Playhouse|pee wees playhouse
+Inspector Gadget
 Press Your Luck
+All My Children
+The Equalizer|equalizer
+Highway to Heaven
 Jem|jem and the holograms
+The Greatest American Hero|greatest american hero
 The Oprah Winfrey Show|oprah
-V
-Hee Haw
-Lonesome Dove
-Yes Minister
-Voltron
-The Tracey Ullman Show|tracey ullman show
-My Little Pony
-America's Most Wanted|americas most wanted
-Columbo
+Police Squad!|police squad
+The Mickey Mouse Club|mickey mouse club
+Alice
 ThunderCats|thundercats
-Too Close for Comfort
 The Smurfs|smurfs
-Mama's Family|mamas family
+V
+Voltron
 American Bandstand
-The Twilight Zone|twilight zone
-GLOW
+The Young Ones|young ones
+America's Most Wanted|americas most wanted
+'Allo 'Allo!|allo allo
 Garfield and Friends
-Captain Kangaroo
-Star Search
-Trapper John, M.D.|trapper john
+The Tracey Ullman Show|tracey ullman show
 G.I. Joe|gi joe
-The Muppet Show|muppet show
+The Twilight Zone|twilight zone
+Too Close for Comfort
 Muppet Babies
+Yes Minister
+Tales from the Crypt
 Late Night with David Letterman|letterman|late night
-Wiseguy
+Hee Haw
+Punky Brewster
+Trapper John, M.D.|trapper john
 Scarecrow and Mrs. King|scarecrow and mrs king
 Riptide
-Amen
-This Old House
-Mystery Science Theater 3000|mst3k
+Wiseguy
+Captain Kangaroo
+Max Headroom
 Sledge Hammer!|sledge hammer
-The Hogan Family|valerie
-Hardcastle and McCormick
-Bosom Buddies
-Amazing Stories
 Tales from the Darkside
-American Gladiators
-Alfred Hitchcock Presents
-Solid Gold
+Alvin and the Chipmunks
+Fantasy Island
+Amazing Stories
+Mama's Family|mamas family
+Hardcastle and McCormick
+GLOW
+Bosom Buddies
+Amen
+Growing Pains
 Jake and the Fatman
 Entertainment Tonight
-Vega$|vegas
+This Old House
+The Hogan Family|valerie
+Lonesome Dove
+Solid Gold
+American Gladiators
+The Muppet Show|muppet show
 Crime Story
-Beauty and the Beast
 You Can't Do That on Television|you cant do that on television
-My Two Dads
+Coronation Street
+The Waltons
 Kids Incorporated
-As the World Turns
+Care Bears
+All Creatures Great and Small
+Agatha Christie's Poirot|poirot
+Columbo
+Family Matters
+Thomas the Tank Engine & Friends|thomas & friends|thomas the tank engine
 Spenser: For Hire|spenser for hire
+Red Dwarf
+The Bold and the Beautiful
+Home and Away
+The Price Is Right|price is right
+My Two Dads
+The Jetsons
+Baywatch
+Last of the Summer Wine
+Beauty and the Beast
+Emmerdale
 Degrassi Junior High|degrassi
+Cheers
+Inspector Morse
 The Joy of Painting|joy of painting|bob ross
-Chip 'n Dale: Rescue Rangers|rescue rangers
-Monday Night Football
-Guiding Light
-One Life to Live
-Donahue
-Lifestyles of the Rich and Famous
+Mystery Science Theater 3000|mst3k
+Bergerac
+North and South
+Laverne & Shirley|laverne and shirley
 Romper Room
+Casualty
+Countdown
 Square Pegs
+Live with Regis and Kathie Lee
+Head of the Class
+Vega$|vegas
 Buck Rogers in the 25th Century|buck rogers
-The Real Ghostbusters|real ghostbusters
+Donahue
 The People's Court|peoples court
-It's Garry Shandling's Show|its garry shandlings show
-The Thorn Birds|thorn birds
-Gummi Bears|adventures of the gummi bears
+Barney Miller
+The Adventures of Sherlock Holmes|sherlock holmes
+Lifestyles of the Rich and Famous
+Chip 'n Dale: Rescue Rangers|rescue rangers
+Battlestar Galactica
+Auf Wiedersehen, Pet
+As the World Turns
+The Bill
+Soap
+America's Funniest Home Videos
+Family Feud
+The Real Ghostbusters|real ghostbusters
+60 Minutes
 20/20
-Hollywood Squares
-Shogun|shōgun
-Double Dare
+It's Garry Shandling's Show|its garry shandlings show
+One Life to Live
+Guiding Light
+Top of the Pops
+Charlie's Angels|charlies angels
 Friday the 13th: The Series
+Minder
+The Super Mario Bros. Super Show!|super mario bros super show
+The Thorn Birds|thorn birds
+Hollywood Squares
 Quincy, M.E.|quincy
+Life Goes On
+Spitting Image
 Candid Camera
-Another World
+Gummi Bears|adventures of the gummi bears
+Eight Is Enough
+Shogun|shōgun
+Blake's 7
+Match Game
+Jeopardy!|jeopardy
+Miss Marple
 Fridays
-Dungeons & Dragons|dungeons and dragons
+Shining Time Station
+Anne of Green Gables
+Fireman Sam
 Freddy's Nightmares|freddys nightmares
+Prisoner|prisoner: cell block h
 Santa Barbara
-Danger Mouse
-3-2-1 Contact|3 2 1 contact
+Another World
+Let's Make a Deal
+Postman Pat
 Alien Nation
-That's Incredible!|thats incredible
+Danger Mouse
+My Little Pony
+The Professionals
+Dungeons & Dragons|dungeons and dragons
+Brideshead Revisited
+Brookside
+Fraggle Rock
+3-2-1 Contact|3 2 1 contact
+The Two Ronnies
+The Frugal Gourmet
 Out of This World
-Mr. Wizard's World|mr wizards world
+Hot Fudge
+Mutual of Omaha's Wild Kingdom|wild kingdom
+That's Incredible!|thats incredible
+Edge of Darkness
+Tales of the Gold Monkey
+The New Adventures of Winnie the Pooh
+Taggart
 Just the Ten of Us
 Manimal
-Tales of the Gold Monkey
-Nightline
+The Gong Show
 The $25,000 Pyramid|pyramid
-Real People
 The Arsenio Hall Show|arsenio
-Divorce Court
-Voyagers!|voyagers
+Rumpole of the Bailey
+Hi-de-Hi!
+Supermarket Sweep
+Bullseye
+Mr. Wizard's World|mr wizards world
+My Little Pony 'n Friends
+Star Search
+The Dating Game
+G.I. Joe: A Real American Hero
+To the Manor Born
+Double Dare
 Hotel
-Matt Houston
+The Littlest Hobo
+Grange Hill
+Nightline
+The Benny Hill Show
 Strawberry Shortcake
-Monsters
+Voyagers!|voyagers
+Siskel & Ebert|at the movies|sneak previews
+Not the Nine O'Clock News
+The 13 Ghosts of Scooby-Doo
+A Pup Named Scooby-Doo
 Archie Bunker's Place|archie bunkers place
-Automan
+BJ and the Bear
+Open All Hours
+Real People
 Masterpiece Theatre
-Street Hawk
+Divorce Court
 Cosmos
+Matt Houston
+Lou Grant
+Byker Grove
+Monsters
+World Class Championship Wrestling
+V: The Final Battle
+Hockey Night in Canada
 M.A.S.K.|mask
-Friday Night Videos
-Dance Fever
-Not Necessarily the News
+Babar
+The Raccoons
+Automan
+Count Duckula
+Street Hawk
+Faerie Tale Theatre
+The Jewel in the Crown
+Dempsey and Makepeace
+Madeline
+Spider-Man and His Amazing Friends
 Cover Up
-War of the Worlds
+Name That Tune
+Teddy Ruxpin
+Thundarr the Barbarian
 Heathcliff
-The Newlywed Game|newlywed game
+The $100,000 Pyramid
+Degrassi High
+The Berenstain Bears
 Robotech
 The Snorks|snorks
-Werewolf
-Ripley's Believe It or Not!|ripleys believe it or not
-Blue Thunder
-Puttin' on the Hits|puttin on the hits
-TV's Bloopers & Practical Jokes|bloopers and practical jokes
-The Colbys|colbys
+48 Hours
+Major Dad
+The MacNeil/Lehrer NewsHour|macneil lehrer newshour
+Captain N: The Game Master|captain n
+The Kids in the Hall
+The Singing Detective
+Galactica 1980
+The Electric Company
+Beetlejuice
+War of the Worlds
+A Country Practice
+The Hitchhiker's Guide to the Galaxy
+The Newlywed Game|newlywed game
 SilverHawks
-Card Sharks
 Its a Living|it's a living
-Starman
-Misfits of Science
-WWF Superstars|wwf|saturday night's main event
-The Master|master
+Nova
+Ryan's Hope
+The Young Riders
 Aftermash
+French and Saunders
+Scooby-Doo and Scrappy-Doo
+Not Necessarily the News
+GLOW: Gorgeous Ladies of Wrestling
+BraveStarr
+Inside Edition
+Pinwheel
+Werewolf
+The Colbys|colbys
+Mission: Impossible
 Dear John
+E/R
+Card Sharks
+The Edge of Night
+Boys from the Blackstuff
 Joanie Loves Chachi
+Connections
+Scrabble
+Blue Thunder
+Blind Date
+Pac-Man
+Mr. Dressup
+Starman
+Ghostbusters
+The Merv Griffin Show
+The Master|master
+Droids
+Misfits of Science
+Our House
+SportsCenter
+Friday Night Videos
+Tenko
+Larry King Live
+Headbangers Ball
 Flamingo Road
-The Powers of Matthew Star
-SCTV
-Three's a Crowd|threes a crowd
-The Winds of War|winds of war
+Austin City Limits
+Defenders of the Earth
+Zoobilee Zoo
+Howards' Way
+The Wuzzles
+Ewoks
+Life with Lucy
+Centurions
+Dance Fever
 Midnight Caller
-Remote Control
-Geraldo
-Mike Hammer
-The Wizard|wizard
-Rainbow Brite
-Love Connection
+Captain Power and the Soldiers of the Future|captain power
+In Search of...|in search of
 The Ropers|ropers
-Sidekicks
-Father Dowling Mysteries
+Frontline
+Alfred Hitchcock Presents
+The Winds of War|winds of war
+Sons and Daughters
+General Hospital
+Search for Tomorrow
+Rambo: The Force of Freedom
+Mighty Mouse: The New Adventures
+Firing Line
+Dennis the Menace
 My Sister Sam
-Pound Puppies
+Amerika
+Rainbow Brite
+Remote Control
+The Mike Douglas Show
+Visionaries: Knights of the Magical Light|visionaries
+Father Dowling Mysteries
+Loving
+Yes, Prime Minister
+Geraldo
+Super Friends
+Crossfire
+Denver, the Last Dinosaur|denver the last dinosaur
+Sally Jessy Raphael
+Mister T
+Rescue 911
+Challenge of the GoBots|gobots
+Today's Special
+Classic Concentration
+Ripley's Believe It or Not!|ripleys believe it or not
+The Misadventures of Sheriff Lobo|sheriff lobo
+Love Connection
+Late Show Starring Joan Rivers|the late show starring joan rivers
+Lace
+The Doctors
+The Powers of Matthew Star
+Father Murphy
+Monday Night Football
+The McLaughlin Group
+Tic-Tac-Dough
+Booker
 Anything but Love
+WWF Superstars|wwf|saturday night's main event
+The Littles
+Tattletales
+Chain Reaction
+Jayce and the Wheeled Warriors
+Lingo
+Great Performances
 Wide World of Sports
-Win, Lose or Draw|win lose or draw
+Pound Puppies
+Hulk Hogan's Rock 'n' Wrestling|rock n wrestling
+Super Password
+Password Plus
+Masada
+TV's Bloopers & Practical Jokes|bloopers and practical jokes
+Dinosaucers
+The NFL Today
+The Wizard|wizard
+The Great Space Coaster
 What's Happening Now!!|whats happening now
-North and South
+Saturday Supercade
+The Elephant Show|sharon, lois & bram's elephant show
+Alas Smith and Jones
+The Get Along Gang
+Richie Rich
+WWF Superstars of Wrestling
+Win, Lose or Draw|win lose or draw
+ALF: The Animated Series
+The Fonz and the Happy Days Gang
+Sidekicks
+Inhumanoids
+The Joker's Wild
+The Care Bears Family
+The Tube
+Puttin' on the Hits|puttin on the hits
+Mystery!
+War and Remembrance
+Bionic Six
+Blackstar
+Flo
+Juliet Bravo
+Living Dolls
+American Playhouse
 9 to 5
+WCW Saturday Night
+Kidd Video
+120 Minutes
+The Young Doctors
+The Flintstone Kids
 Gloria
-Buffalo Bill
+Turbo Teen
+Generations
+Space Stars
+It's Punky Brewster
 Day by Day
-The Days and Nights of Molly Dodd|molly dodd
-Frank's Place|franks place
-Private Benjamin
+SCTV
+Ramona
+Buffalo Bill
+Yo! MTV Raps
+Otherworld
+A Current Affair
+Square One Television|square one tv
+The Dukes
+Nature
+Shirt Tales
+Teen Wolf
+Paradise
+The Morton Downey Jr. Show|morton downey jr
+Capitol
+Pink Panther and Sons
+The Pat Sajak Show
+Whiz Kids
+Enos
+This Week with David Brinkley
+Galaxy High School|galaxy high
+Kissyfur
+Night Flight
+Bret Maverick
 It's Your Move|its your move
-Hooperman
+Laverne & Shirley in the Army
 Double Trouble
-She's the Sheriff|shes the sheriff
-The Charmings|charmings
+Fraggle Rock: The Animated Series
+Dirty Dancing
+TigerSharks
+Hard Copy
+Starcom: The U.S. Space Force|starcom
+The Days and Nights of Molly Dodd|molly dodd
+Mike Hammer
+Private Benjamin
+Crazy Like a Fox
+Duet
+The Yellow Rose
+Pole Position
+Frank's Place|franks place
+Dolly
+Shelley Duvall's Tall Tales & Legends|tall tales & legends
+Monchhichis
 We Got It Made
+Foofur
+Nero Wolfe
+Danger Bay
+She's the Sheriff|shes the sheriff
+The Gary Coleman Show
+Hooperman
+This Week in Baseball
+Fun House
+The Charmings|charmings
+The Kwicky Koala Show
+Texas
+Wild America
+Popples
+Dragon's Lair
+The Famous Teddy Z
+The Biskitts
+Peter the Great
+Rubik, the Amazing Cube|rubik the amazing cube
+Sale of the Century
 House Calls
+Marco Polo
+Chuck Norris: Karate Kommandos|karate kommandos
+Spiral Zone
+The Legend of Zelda
+Bring 'Em Back Alive
+Hardball
+Body Language
+Free Spirit
+Almost Grown
+Sky Commanders
+Wall Street Week
+Meatballs & Spaghetti
 Jennifer Slept Here
+Hollywood Wives
+The Glo Friends
+Together We Stand
+Moondreamers
+The Day the Universe Changed
+The Edison Twins
+Thicke of the Night
+Jackpot
+Finders Keepers
+You Again?|you again
+Something Is Out There
+Baby Boom
+Bay City Blues
+High Rollers
+Club MTV
+Potato Head Kids
+The People Next Door
+Sister Kate
+I Married Dora
+Lady Blue
+TV 101
+Pandamonium
+Heart of the City
+J.J. Starbuck
+Three's a Crowd|threes a crowd
+Trollkins
+Blockbusters
+WWF Championship Wrestling
+Are You Being Served?
+The Victory Garden
+Glitter
+Hero High
+PM Magazine
+Partners in Crime
+The Ellen Burstyn Show
+Emerald Point N.A.S.|emerald point nas
+Hell Town
+Night Tracks
+Homeroom
+Mancuso, F.B.I.
+Finder of Lost Loves
+Paper Dolls
+The Van Dyke Show
+Private Eye
+Chicken Soup
+The Slap Maxwell Story
+The Judge
+Unsub
+Easy Street
+Tattingers
+Downtown
+Wolf
+The Insiders
+Stir Crazy
+Our Family Honor
+Jack and Mike
+Better Days
+Island Son
+Gavilan
+Kay O'Brien
+Once a Hero
+Leg Work
+Buck James
+Snoops
+Hot Potato
+AWA All-Star Wrestling
+Wordplay
+The Oldest Rookie
+Hollywood Beat
+Peaceable Kingdom
+Top of the Hill
+Superior Court
+Hour Magazine
 """, """
 Friends
 The Office|office
