@@ -3,138 +3,138 @@
 # These are NOT slotted in any round; daily_curated.json names them by question text.
 
 _rare_turn('Name a famous funny woman (a stand-up, sketch comic or comedy actress)', POP, 'd_funnywomen', """
-Tina Fey|fey
-Amy Poehler|poehler
 Ellen DeGeneres|ellen|degeneres
-Kristen Wiig|wiig
-Melissa McCarthy|mccarthy
-Lucille Ball|lucy|lucille ball
 Betty White
+Amy Poehler|poehler
+Lucille Ball|lucy|lucille ball
 Whoopi Goldberg|whoopi
-Amy Schumer|schumer
-Joan Rivers|rivers
-Wanda Sykes|sykes
+Tina Fey|fey
+Melissa McCarthy|mccarthy
+Kristen Wiig|wiig
+Julia Louis-Dreyfus|julia louis dreyfus|louis-dreyfus|louis dreyfus
 Carol Burnett|burnett
 Maya Rudolph|rudolph
-Sarah Silverman|silverman
-Kate McKinnon|mckinnon
-Mindy Kaling|kaling
-Chelsea Handler|handler
-Tiffany Haddish|haddish
-Ali Wong
-Julia Louis-Dreyfus|julia louis dreyfus|louis-dreyfus|louis dreyfus
-Rebel Wilson
-Leslie Jones
-Kathy Griffin|griffin
-Roseanne Barr|roseanne
-Rosie O'Donnell|rosie odonnell|rosie
-Lily Tomlin|tomlin
-Gilda Radner|radner
-Molly Shannon
-Ana Gasteyer|gasteyer
-Cheri Oteri|oteri
-Rachel Dratch|dratch
 Aubrey Plaza|plaza
 Awkwafina
-Margaret Cho|cho
-Nikki Glaser|glaser
-Iliza Shlesinger|iliza|shlesinger
-Taylor Tomlinson|tomlinson
-Fortune Feimster|feimster
-Whitney Cummings|cummings
-Leanne Morgan
-Mary Tyler Moore
-Lisa Kudrow|kudrow
-Sebastian's wife Lana is wrong
-Jane Lynch|lynch
 Catherine O'Hara|catherine ohara|ohara
-Jennifer Coolidge|coolidge
+Mindy Kaling|kaling
+Sarah Silverman|silverman
 Kaley Cuoco|cuoco
+Ali Wong
 Sofia Vergara|vergara
-Ellie Kemper|kemper
-Issa Rae
-Quinta Brunson|brunson
-Jane Curtin|curtin
-Bea Arthur|beatrice arthur
-Fran Drescher|drescher
-Vanessa Bayer|bayer
-Cecily Strong
-Aidy Bryant
-Chloe Fineman|fineman
-Ego Nwodim|nwodim
-Heidi Gardner
+Lisa Kudrow|kudrow
+Rebel Wilson
+Joan Rivers|rivers
+Nikki Glaser|glaser
+Jennifer Coolidge|coolidge
 Rashida Jones
-Tracey Ullman|ullman
+Tiffany Haddish|haddish
+Roseanne Barr|roseanne
+Amy Schumer|schumer
+Kate McKinnon|mckinnon
+Rosie O'Donnell|rosie odonnell|rosie
+Bea Arthur|beatrice arthur
+Lily Tomlin|tomlin
+Ellie Kemper|kemper
+Gilda Radner|radner
+Mary Tyler Moore
+Fran Drescher|drescher
+Leanne Morgan
+Chelsea Handler|handler
 Megan Mullally|mullally
+Wanda Sykes|sykes
+Molly Shannon
+Tracey Ullman|ullman
+Sebastian's wife Lana is wrong
+Quinta Brunson|brunson
 Sarah Sherman
-Bowen Yang is wrong
-Amy Sedaris|sedaris
+Jane Lynch|lynch
+Margaret Cho|cho
+Kathy Griffin|griffin
+Fortune Feimster|feimster
+Rachel Dratch|dratch
+Ana Gasteyer|gasteyer
 Janeane Garofalo|garofalo
-Sandra Bernhard|bernhard
-Paula Poundstone|poundstone
-Rita Rudner|rudner
+Leslie Jones
+Amy Sedaris|sedaris
 Madeline Kahn|kahn
-Samantha Bee
-Phyllis Diller|diller
-Moms Mabley
-Mo'Nique|monique
-Sommore
-Loni Love
-Sherri Shepherd|shepherd
-Retta
-Sheryl Underwood|underwood
-Luenell
-Tig Notaro|notaro
-Maria Bamford|bamford
-Michelle Wolf
-Hannah Gadsby|gadsby
-Ilana Glazer|glazer
-Heather McMahan|mcmahan
-Hannah Berner|berner
-Abbi Jacobson|jacobson
-Jenny Slate|slate
-Natasha Leggero|leggero
-Chelsea Peretti|peretti
-Jennifer Saunders|saunders
-Minnie Pearl
-Kristen Schaal|schaal
-Ali Wentworth|wentworth
-Phoebe Robinson
-Jessica Williams
-Michelle Buteau|buteau
-Atsuko Okatsuka|atsuko
+Jane Curtin|curtin
+Cheri Oteri|oteri
+Chloe Fineman|fineman
 Mae Martin
-Jo Koy's opener is wrong
-Zarna Garg|zarna
-Lisa Lampanelli|lampanelli
-Kathleen Madigan|madigan
-Wendy Liebman|liebman
-Elayne Boosler|boosler
-Jackie Mason is wrong
-Nicole Byer|byer
-Jan Hooks|hooks
-Nora Dunn
-Julia Sweeney|sweeney
-Victoria Jackson
-Anjelah Johnson
+Taylor Tomlinson|tomlinson
+Heidi Gardner
+Issa Rae
+Chelsea Peretti|peretti
+Whitney Cummings|cummings
+Bowen Yang is wrong
+Cecily Strong
+Jenny Slate|slate
+Tig Notaro|notaro
+Iliza Shlesinger|iliza|shlesinger
 Laraine Newman|newman
-Mary Gross
-Dawn French
-Kate Berlant|berlant
+Jennifer Saunders|saunders
+Vanessa Bayer|bayer
+Kristen Schaal|schaal
+Ego Nwodim|nwodim
+Sandra Bernhard|bernhard
+Phyllis Diller|diller
+Sherri Shepherd|shepherd
+Aidy Bryant
+Ilana Glazer|glazer
+Jessica Williams
+Abbi Jacobson|jacobson
+Hannah Berner|berner
 Megan Stalter|stalter|megan
+Michelle Wolf
+Sheryl Underwood|underwood
 Miranda Hart
-Catherine Tate|tate
-Sarah Millican|millican
-Adele Givens|givens
-Judy Gold
-Sara Pascoe|pascoe
-Victoria Wood
-Florence Foresti|foresti
-Bonnie McFarlane
 Lauren Lapkus|lapkus
+Mo'Nique|monique
+Dawn French
+Maria Bamford|bamford
+Catherine Tate|tate
+Retta
+Paula Poundstone|poundstone
+Atsuko Okatsuka|atsuko
+Samantha Bee
+Natasha Leggero|leggero
+Sommore
+Luenell
+Sara Pascoe|pascoe
+Rita Rudner|rudner
+Anjelah Johnson
+Jo Koy's opener is wrong
+Hannah Gadsby|gadsby
+Moms Mabley
+Kate Berlant|berlant
+Ali Wentworth|wentworth
+Jan Hooks|hooks
+Jackie Mason is wrong
+Loni Love
+Minnie Pearl
+Michelle Buteau|buteau
+Zarna Garg|zarna
+Nicole Byer|byer
+Sarah Millican|millican
+Heather McMahan|mcmahan
+Victoria Jackson
+Julia Sweeney|sweeney
+Kathleen Madigan|madigan
 Patti Harrison
-Judy Tenuta|tenuta
+Nora Dunn
+Lisa Lampanelli|lampanelli
+Victoria Wood
+Elayne Boosler|boosler
+Phoebe Robinson
+Mary Gross
+Wendy Liebman|liebman
 Jessica Kirson|kirson
+Bonnie McFarlane
+Judy Gold
+Adele Givens|givens
+Judy Tenuta|tenuta
+Florence Foresti|foresti
 Rachel Feinstein|feinstein
 """.replace("Sebastian's wife Lana is wrong\n", '').replace('Bowen Yang is wrong\n', '').replace("Jo Koy's opener is wrong\n", '').replace('Jackie Mason is wrong\n', ''), """
 Kevin Hart
@@ -331,263 +331,263 @@ Kia Telluride|telluride
 
 _rare_turn('Name a rock band from the United Kingdom (England, Scotland, Wales or Northern Ireland)', 'Music', 'd_ukbands', """
 The Beatles|beatles
-The Rolling Stones|rolling stones|stones
-Queen
 Led Zeppelin|zeppelin|led zep
+The Rolling Stones|rolling stones|stones
 Pink Floyd|floyd
-The Who|who
-Coldplay
-Oasis
+Queen
+Fleetwood Mac
 Black Sabbath|sabbath
+Oasis
+Radiohead
+Iron Maiden|maiden
+The Who|who
+Deep Purple
+Genesis
+The Cure|cure
+Depeche Mode
+Bee Gees|the bee gees
+Coldplay
+Duran Duran
+Dire Straits
 The Police|police
 Def Leppard|leppard
-Radiohead
-The Clash|clash
-Fleetwood Mac
-The Cure|cure
-Iron Maiden|maiden
-Genesis
-The Kinks|kinks
-Deep Purple
-Depeche Mode
-Dire Straits
-Duran Duran
-The Smiths|smiths
-Arctic Monkeys
 Muse
 The Sex Pistols|sex pistols
-Judas Priest
+The Clash|clash
+The Smiths|smiths
 Joy Division
-Blur
-Bee Gees|the bee gees
-Yes
-Cream
-The Animals|animals
-The Zombies|zombies
-The Yardbirds|yardbirds
-The Hollies|hollies
-Motorhead|motörhead
-Electric Light Orchestra|elo
-Supertramp
-Tears for Fears
-Eurythmics
-Simple Minds
-New Order
-The Stone Roses|stone roses
-The Verve|verve
-Bush
 Gorillaz
-Florence and the Machine|florence + the machine|florence and the machine
-Mumford & Sons|mumford and sons|mumford
-The 1975|1975
-The Moody Blues|moody blues
-Jethro Tull
+Yes
+Arctic Monkeys
+The Kinks|kinks
+Judas Priest
+Tears for Fears
+New Order
+Blur
+The Yardbirds|yardbirds
+Electric Light Orchestra|elo
 King Crimson
-Emerson, Lake & Palmer|emerson lake and palmer|elp
-Bad Company
-Free
-Foghat
-Humble Pie
+Mumford & Sons|mumford and sons|mumford
+Florence and the Machine|florence + the machine|florence and the machine
+Supertramp
+Cream
+Motorhead|motörhead
+The Animals|animals
+Jethro Tull
+The Hollies|hollies
+The Moody Blues|moody blues
+The 1975|1975
+The Stone Roses|stone roses
 Whitesnake
-Uriah Heep
-Thin Lizzy is wrong
-T. Rex|t rex|t-rex
-Roxy Music
-Mott the Hoople
-Slade
-Sweet|the sweet
-The Faces|faces|small faces
-Traffic
-Procol Harum
-The Jam|jam
-The Buzzcocks|buzzcocks
-The Damned|damned
+Emerson, Lake & Palmer|emerson lake and palmer|elp
 Siouxsie and the Banshees|siouxsie
-The Pretenders|pretenders
-Madness
-The Specials|specials
+Simple Minds
+Roxy Music
+Eurythmics
 Squeeze
-Bastille
-Herman's Hermits|hermans hermits
-Wings|paul mccartney and wings
-Simply Red
-XTC
-Echo & the Bunnymen|echo and the bunnymen
-The Psychedelic Furs|psychedelic furs
-Spandau Ballet
-Culture Club
+Uriah Heep
 Wham!|wham
-The Human League|human league
 Pet Shop Boys
-Erasure
-A Flock of Seagulls|flock of seagulls
-Dexys Midnight Runners|dexys
-Big Country
-The Proclaimers|proclaimers
-10cc
-Status Quo
-The Dave Clark Five|dave clark five
-Travis
-Franz Ferdinand
-Biffy Clyro
-Snow Patrol
-Stereophonics
-Manic Street Preachers|manics
-Catfish and the Bottlemen
-Pulp
-Suede
-Supergrass
-Elastica
-Keane
-Kasabian
-Nazareth
-Rainbow
-The Troggs|troggs
-Badfinger
-The Libertines|libertines
-Bloc Party
-Kaiser Chiefs
-Razorlight
-Happy Mondays
-The Kooks|kooks
-Editors
-Elbow
-Placebo
-Bring Me the Horizon|bmth
-Asking Alexandria
-Bullet for My Valentine
-Idles
-Orchestral Manoeuvres in the Dark|omd
-Wet Wet Wet
-Manfred Mann
-The Alan Parsons Project|alan parsons project
-Asia
-Wolf Alice
-Royal Blood
-Sleaford Mods
-Glass Animals
-alt-J|alt j
-Foals
+The Verve|verve
+Bad Company
+Thin Lizzy is wrong
+The Pretenders|pretenders
+Spandau Ballet
+The Faces|faces|small faces
+Wings|paul mccartney and wings
+The Zombies|zombies
 The xx|xx
+T. Rex|t rex|t-rex
+Sweet|the sweet
+The Human League|human league
+Procol Harum
+Simply Red
+Bush
+Free
+Culture Club
+Rainbow
+Bring Me the Horizon|bmth
+The Damned|damned
+Traffic
+Slade
+Manic Street Preachers|manics
+10cc
+Echo & the Bunnymen|echo and the bunnymen
+Madness
 Wet Leg
-The Darkness|darkness
-Level 42
+Suede
+Humble Pie
+Badfinger
 Sleep Token
-The Vamps
-McFly
-Busted
-The Spencer Davis Group|spencer davis group
-The Outfield|outfield
-UFO
-Dr. Feelgood|dr feelgood
-Saxon
-Venom
-Napalm Death
-Gerry and the Pacemakers
-The Searchers|searchers
-Traveling Wilburys is wrong
-The Struts|struts
-Ten Years After
-Talk Talk
-Modern English
-Cutting Crew
-Public Image Ltd|pil
-The Cult|cult
-The Stranglers|stranglers
-Ultravox
-Japan
-Bauhaus
-The Jesus and Mary Chain|jesus and mary chain
-Primal Scream
+Franz Ferdinand
+Status Quo
+The Proclaimers|proclaimers
+The Alan Parsons Project|alan parsons project
+XTC
+Asia
+A Flock of Seagulls|flock of seagulls
+Mott the Hoople
+Snow Patrol
+Dexys Midnight Runners|dexys
+The Specials|specials
+Bloc Party
+Erasure
+Foghat
 Cocteau Twins
-My Bloody Valentine is wrong
-Ride
-Slowdive
-The Housemartins|housemartins
-Chvrches
-Hawkwind
-Marillion
-The Fixx|fixx
-Texas
-James
-The Beautiful South|beautiful south
-The Charlatans|charlatans
-Inspiral Carpets
-Teenage Fanclub
-Belle and Sebastian
-The Mission
-The Sisters of Mercy|sisters of mercy
-Ocean Colour Scene
-Kula Shaker
-Feeder
-Skunk Anansie
-Doves
-The Fratellis|fratellis
-The Wombats|wombats
-Maxïmo Park|maximo park
-The Futureheads|futureheads
-The Vaccines|vaccines
-Nothing But Thieves
-Architects
-Enter Shikari
-You Me at Six
-Don Broco
-Funeral for a Friend
-The Hunna
-Blossoms
-The Lathums
-The Last Dinner Party|last dinner party
-Black Country, New Road|black country new road
-Yard Act
-The Big Moon
-The Pretty Things|pretty things
-The Move
-The Waterboys|waterboys
-Del Amitri
-Deacon Blue
-Idlewild
-Mogwai
-Frightened Rabbit
-Super Furry Animals
-Catatonia
-The Alarm
-Budgie
-Gentle Giant
-Van der Graaf Generator
-Soft Machine
-Wishbone Ash
-Savoy Brown
-The La's|las
-The Wedding Present
-The Fall|fall
-Gang of Four
-Killing Joke
-Carcass
-Cradle of Filth
-Paradise Lost
-Anathema
+Herman's Hermits|hermans hermits
+Nazareth
+Keane
+The Buzzcocks|buzzcocks
+The Jam|jam
+Placebo
+Wolf Alice
+Bastille
+The Cult|cult
+Royal Blood
+Talk Talk
+Pulp
+Orchestral Manoeuvres in the Dark|omd
+Napalm Death
+The Stranglers|stranglers
+Kasabian
+The Psychedelic Furs|psychedelic furs
+Happy Mondays
+Manfred Mann
+Big Country
+Bullet for My Valentine
+The Dave Clark Five|dave clark five
+Stereophonics
+The Darkness|darkness
+Kaiser Chiefs
+Biffy Clyro
 DragonForce
-Girlschool
-Diamond Head
-The Subways
-The Pigeon Detectives
-The View
-The Courteeners|courteeners
-Starsailor
-Terrorvision
-The Quireboys
-Cast
-Squid
-Shame
-Wire
-Magazine
+Public Image Ltd|pil
+The Outfield|outfield
+Bauhaus
+Idles
+Travis
+The Beautiful South|beautiful south
+UFO
+Venom
+The Jesus and Mary Chain|jesus and mary chain
+Asking Alexandria
+The Waterboys|waterboys
+Elastica
+Level 42
+The Sisters of Mercy|sisters of mercy
+Hawkwind
+The Spencer Davis Group|spencer davis group
+The Libertines|libertines
+James
+The Troggs|troggs
+Marillion
+Wet Wet Wet
+McFly
+Glass Animals
+The Housemartins|housemartins
+Traveling Wilburys is wrong
+Primal Scream
+Slowdive
+Catfish and the Bottlemen
+The Kooks|kooks
+Saxon
+Busted
+Ten Years After
+Supergrass
+alt-J|alt j
+Black Country, New Road|black country new road
+Editors
+The Last Dinner Party|last dinner party
+Sleaford Mods
+Belle and Sebastian
+My Bloody Valentine is wrong
+Razorlight
+Elbow
+Architects
+Ultravox
+Chvrches
+Cutting Crew
+Gerry and the Pacemakers
+Nothing But Thieves
+Dr. Feelgood|dr feelgood
+The Searchers|searchers
+Enter Shikari
+Foals
+Japan
+The Vamps
+Killing Joke
+Texas
+The Fall|fall
+The Charlatans|charlatans
+The Struts|struts
+Skunk Anansie
+Cradle of Filth
+Mogwai
+Soft Machine
+Ride
+Carcass
+The Fixx|fixx
+Super Furry Animals
+Teenage Fanclub
+Inspiral Carpets
+Modern English
+Wishbone Ash
+The Fratellis|fratellis
+Gentle Giant
+Ocean Colour Scene
+Gang of Four
+Feeder
+Deacon Blue
+Kula Shaker
+Budgie
+The Move
+Paradise Lost
+The La's|las
+Doves
+The Pretty Things|pretty things
+The Mission
+Don Broco
+Yard Act
+Van der Graaf Generator
 Camel
-Caravan
-Thunder
-Embrace
-Athlete
+Diamond Head
+The Wombats|wombats
+Del Amitri
+Funeral for a Friend
+The Vaccines|vaccines
+Blossoms
+Maxïmo Park|maximo park
+Frightened Rabbit
+The Alarm
+The Courteeners|courteeners
+Savoy Brown
+You Me at Six
+Wire
+Catatonia
+The Futureheads|futureheads
+The Lathums
+Anathema
+The Big Moon
+The Hunna
+Girlschool
+Idlewild
+The Wedding Present
+Cast
+Magazine
 Reef
+Starsailor
+Caravan
+The Quireboys
+Embrace
+The Subways
+Squid
+Thunder
+The View
+Shame
+Terrorvision
 Gomez
+The Pigeon Detectives
+Athlete
 """.replace('Thin Lizzy is wrong\n', '').replace('Traveling Wilburys is wrong\n', '').replace('My Bloody Valentine is wrong\n', ''), """
 U2
 AC/DC|acdc|ac dc
@@ -618,226 +618,226 @@ Scorpions
 """)
 
 _rare_turn('Name a video game or game series published by Nintendo (one answer per series or game)', POP, 'd_nintendo', """
-Super Mario Bros.|mario|super mario|super mario bros|mario bros
-The Legend of Zelda|zelda|legend of zelda
-Mario Kart|mariokart
 Pokemon|pokémon
-Super Smash Bros.|smash bros|super smash bros|smash
-Donkey Kong
-Animal Crossing
-Wii Sports
-Kirby
-Metroid
-Super Mario 64|mario 64
+Super Mario Bros.|mario|super mario|super mario bros|mario bros
 Breath of the Wild|zelda breath of the wild|botw
-Mario Party
-Splatoon
-Tears of the Kingdom|totk
-Super Mario Odyssey|mario odyssey
-Super Smash Bros. Ultimate|smash ultimate
-Mario Kart 8|mario kart 8 deluxe
-Animal Crossing: New Horizons|new horizons
+The Legend of Zelda|zelda|legend of zelda
 Ocarina of Time|zelda ocarina of time
-Super Mario World|mario world
-Super Mario Bros. 3|mario 3|super mario 3|super mario bros 3
-Super Mario Galaxy|mario galaxy
-Super Mario Sunshine|mario sunshine
-Luigi's Mansion|luigis mansion
-Duck Hunt
-Donkey Kong Country
-Star Fox|starfox
-Punch-Out!!|punch out|punch-out|mike tyson's punch-out|mike tysons punch out
-Wii Fit
+Kirby
+Tears of the Kingdom|totk
+Super Mario 64|mario 64
 Pokemon Red and Blue|pokemon red|pokemon blue|red and blue
-Super Smash Bros. Melee|melee
-Pokemon Go
-Mario Kart 64
-Mario Kart Wii
+Mario Kart|mariokart
+Super Mario Galaxy|mario galaxy
+Super Smash Bros. Ultimate|smash ultimate
+Super Mario Odyssey|mario odyssey
 Pokemon Scarlet and Violet|scarlet and violet
-Pokemon Sword and Shield|sword and shield
-New Super Mario Bros.|new super mario bros
-Super Mario Maker|mario maker
-Super Mario Bros. Wonder|mario wonder|super mario wonder
-Yoshi's Island|yoshis island|yoshi
-Tetris (the Game Boy version)|tetris
+Donkey Kong
 Fire Emblem
-Paper Mario
-Dr. Mario|dr mario
-Wii Sports Resort
-Super Smash Bros. Brawl|brawl
-Double Dash|mario kart double dash
-Mario Kart World
-Donkey Kong Bananza|bananza
-Donkey Kong 64
-Majora's Mask|majoras mask
-A Link to the Past|link to the past
-Twilight Princess
-The Wind Waker|wind waker
-Pokémon Gold and Silver|pokemon gold|pokemon silver
+Star Fox|starfox
 Pokémon Yellow|pokemon yellow
-Pokemon Snap|pokémon snap
-Pokemon Stadium
-Metroid Prime
-Pikmin
-WarioWare|wario ware|warioware
-F-Zero|f zero|fzero
-Kid Icarus
+Pokemon Go
+Twilight Princess
+Animal Crossing: New Horizons|new horizons
+Mario Kart 8|mario kart 8 deluxe
+Wii Sports
+The Wind Waker|wind waker
+A Link to the Past|link to the past
+Majora's Mask|majoras mask
+Mario Kart World
+Super Mario Bros. 3|mario 3|super mario 3|super mario bros 3
+Donkey Kong Bananza|bananza
+Super Mario Bros. Wonder|mario wonder|super mario wonder
+Luigi's Mansion|luigis mansion
 EarthBound|earthbound|mother
+Super Mario Sunshine|mario sunshine
+Pokemon Sword and Shield|sword and shield
+Super Smash Bros. Melee|melee
+Animal Crossing
+Metroid
+Pokémon Gold and Silver|pokemon gold|pokemon silver
+Super Smash Bros.|smash bros|super smash bros|smash
 Xenoblade Chronicles|xenoblade
-Nintendogs
-Brain Age
-Mario Tennis
-Mario Golf
-Wario Land
-Excitebike
-Ice Climber|ice climbers
-Mario Kart Tour
-Pokémon Colosseum|pokemon colosseum
-Donkey Kong Jungle Beat|jungle beat
-Animal Crossing: Wild World|wild world
-Kirby Star Allies
-Metroid: Other M|other m
-Metroid: Zero Mission|zero mission
-Metroid Fusion
-Splatoon 3
-Splatoon 2
-Metroid Prime 4|metroid prime 4: beyond
-Metroid Dread
-Kirby's Return to Dream Land
-Kirby: Planet Robobot|planet robobot
-Kirby 64|kirby 64: the crystal shards
-Luigi's Mansion: Dark Moon|dark moon
-Luigi's Mansion 3
-Star Fox Zero
-Star Fox Adventures
-Kirby's Epic Yarn|epic yarn
-Kirby Super Star
-Kirby Air Ride|kirby air riders
-Kirby and the Forgotten Land
-Animal Crossing: New Leaf|new leaf
-New Super Mario Bros. U
-Donkey Kong Country: Tropical Freeze|tropical freeze
-Donkey Kong Country Returns
-Fire Emblem Heroes
-Fire Emblem Engage
-Fire Emblem Awakening|awakening
-Fire Emblem: Three Houses|three houses
-Donkey Kong Country 2|diddy's kong quest
-Donkey Kong Jr.
-Pokémon Ranger|pokemon ranger
-Pokémon Mystery Dungeon|pokemon mystery dungeon
-Pokémon Pinball|pokemon pinball
+Yoshi's Island|yoshis island|yoshi
+Metroid Prime
 Pokémon Legends: Z-A|pokemon legends za|legends z-a
-Pokemon Unite|pokémon unite
-Super Mario RPG|mario rpg
-Mario & Luigi|mario and luigi|superstar saga
-Mario Strikers|super mario strikers
+Duck Hunt
+New Super Mario Bros.|new super mario bros
+Metroid Prime 4|metroid prime 4: beyond
+Super Smash Bros. Brawl|brawl
+Punch-Out!!|punch out|punch-out|mike tyson's punch-out|mike tysons punch out
+Mario Kart Wii
+Splatoon
 Skyward Sword
-Link's Awakening|links awakening
-Star Fox 64
-Super Metroid
-Kirby's Dream Land|kirbys dream land
-Ring Fit Adventure|ring fit
-Nintendo Switch Sports|switch sports
-Wii Play
-Pokemon Legends: Arceus|legends arceus
-Pokémon Diamond and Pearl|pokemon diamond|pokemon pearl
-Pokémon Ruby and Sapphire|pokemon ruby|pokemon sapphire
-Pokémon Black and White|pokemon black|pokemon white
-Pokémon X and Y|pokemon x|pokemon y
-Pokémon Sun and Moon|pokemon sun|pokemon moon
-Let's Go Pikachu|pokemon let's go|let's go eevee
+Metroid Dread
+Fire Emblem: Three Houses|three houses
+Donkey Kong 64
+Wii Sports Resort
 Pokémon Emerald|pokemon emerald
-Pokémon Crystal|pokemon crystal
-Pokémon Platinum|pokemon platinum
-New Super Mario Bros. Wii
-Super Mario Galaxy 2
+Pokémon Ruby and Sapphire|pokemon ruby|pokemon sapphire
+Paper Mario
 Super Mario Bros. 2|mario 2
-Super Mario All-Stars|mario all-stars
-Super Mario 3D World|3d world
-Super Mario Land
-Super Mario Party|super mario party jamboree|jamboree
+Mario Kart 64
+Pokémon Diamond and Pearl|pokemon diamond|pokemon pearl
+Pokemon Legends: Arceus|legends arceus
+Pokémon Mystery Dungeon|pokemon mystery dungeon
+Pokémon Black and White|pokemon black|pokemon white
+Pokémon Colosseum|pokemon colosseum
+Donkey Kong Country
+Dr. Mario|dr mario
+Pokémon X and Y|pokemon x|pokemon y
+Super Mario Maker|mario maker
+Kirby and the Forgotten Land
+Fire Emblem Awakening|awakening
 Echoes of Wisdom
-Diddy Kong Racing
-Mario Paint
-Captain Toad: Treasure Tracker|captain toad
-Arms
-Nintendo Land
-Nintendo Labo|labo
-1-2-Switch|1-2 switch|1 2 switch
-Wii Party
-Wii Music
+Pokémon Sun and Moon|pokemon sun|pokemon moon
+Splatoon 3
 Tomodachi Life
-Miitopia
-Wave Race|wave race 64
-Pilotwings
-1080 Snowboarding|1080
-Balloon Fight
+WarioWare|wario ware|warioware
+Fire Emblem Engage
+Wii Fit
+Mario & Luigi|mario and luigi|superstar saga
+Super Mario RPG|mario rpg
+Metroid Fusion
+Super Mario World|mario world
+Pokémon Platinum|pokemon platinum
+Mario Party
+Double Dash|mario kart double dash
+Let's Go Pikachu|pokemon let's go|let's go eevee
+Tetris (the Game Boy version)|tetris
+Star Fox 64
+Pikmin
+Pokemon Stadium
+Wario Land
+New Super Mario Bros. U
+Nintendogs
+Pokémon Crystal|pokemon crystal
+Luigi's Mansion: Dark Moon|dark moon
+Star Fox Adventures
+Super Metroid
+Kirby's Return to Dream Land
+Luigi's Mansion 3
+Super Mario Galaxy 2
 Game & Watch|game and watch
-Golden Sun
-Advance Wars
+Star Fox Zero
+Super Mario Land
+Super Mario 3D World|3d world
+Donkey Kong Country Returns
+Kirby's Dream Land|kirbys dream land
+Metroid: Other M|other m
+Link's Awakening|links awakening
+Kirby Super Star
+F-Zero|f zero|fzero
+Metroid: Zero Mission|zero mission
+Animal Crossing: New Leaf|new leaf
+Mario Kart Tour
+Pokemon Snap|pokémon snap
+Kid Icarus
+Zelda II: The Adventure of Link|zelda 2|adventure of link
+Splatoon 2
+Kirby Star Allies
+A Link Between Worlds|link between worlds
+Super Mario All-Stars|mario all-stars
+Donkey Kong Country 2|diddy's kong quest
+Nintendo Switch Sports|switch sports
+The Minish Cap|minish cap
+Animal Crossing: Wild World|wild world
+Diddy Kong Racing
+Oracle of Seasons|oracle of ages
+Donkey Kong Country: Tropical Freeze|tropical freeze
+Mario Tennis
+New Super Mario Bros. Wii
+Kirby 64|kirby 64: the crystal shards
 Bayonetta 2|bayonetta
+Xenoblade Chronicles 3
+Advance Wars
+Excitebike
+Pokemon Unite|pokémon unite
+Ice Climber|ice climbers
+Kirby's Epic Yarn|epic yarn
+Phantom Hourglass
+Four Swords|four swords adventures
+Spirit Tracks
+Super Mario Party|super mario party jamboree|jamboree
+Xenoblade Chronicles 2
+Mario Golf
+Donkey Kong Jungle Beat|jungle beat
+Pokémon Ranger|pokemon ranger
+Kirby: Planet Robobot|planet robobot
+Brain Age
+The Lost Levels|super mario bros.: the lost levels
+Donkey Kong Jr.
+Wii Play
 Astral Chain
-Rhythm Heaven
-Super Princess Peach|princess peach showtime|princess peach
+Kirby Air Ride|kirby air riders
+Fire Emblem Heroes
+Golden Sun
+Mario Strikers|super mario strikers
+Pikmin 4
+Tri Force Heroes
 Kid Icarus: Uprising
-Yoshi's Story
-Yoshi's Woolly World|woolly world
-Yoshi's Crafted World
+Captain Toad: Treasure Tracker|captain toad
+Ring Fit Adventure|ring fit
 Mario vs. Donkey Kong
+Yoshi's Story
+Pokkén Tournament|pokken tournament|pokken
+Miitopia
+F-Zero GX
+Bowser's Fury
+Super Mario 3D Land
+Pokémon Pinball|pokemon pinball
+Detective Pikachu
+Super Mario 3D All-Stars
+Mario Paint
+Arms
+Yoshi's Woolly World|woolly world
+Nintendo Land
+1080 Snowboarding|1080
+Wii Party
+Yoshi's Crafted World
 Super Mario Run
 Pocket Camp
-Detective Pikachu
-Hey You, Pikachu!|hey you pikachu
-Pokkén Tournament|pokken tournament|pokken
-Zelda II: The Adventure of Link|zelda 2|adventure of link
-The Minish Cap|minish cap
-Phantom Hourglass
-Spirit Tracks
-A Link Between Worlds|link between worlds
-Oracle of Seasons|oracle of ages
-Four Swords|four swords adventures
-Tri Force Heroes
-Link's Crossbow Training
-F-Zero X
-F-Zero GX
-F-Zero 99
-Xenoblade Chronicles 2
-Xenoblade Chronicles 3
-Pikmin 4
-The Lost Levels|super mario bros.: the lost levels
-Super Mario 3D Land
-Super Mario 3D All-Stars
-Bowser's Fury
-Mario Superstar Baseball|mario super sluggers
-Wario World
-Wario Land 4
-WarioWare: Smooth Moves|smooth moves
-Donkey Konga
-Chibi-Robo|chibi robo
-Pushmo
-Big Brain Academy
-Style Savvy
-Custom Robo
-Star Tropics|startropics
-Snipperclips
-The Wonderful 101|wonderful 101
-Boxboy
-Mole Mania
-Mach Rider
-Clu Clu Land
-Urban Champion
-Wrecking Crew
-Gyromite
-Hogan's Alley
-Wild Gunman
 Sin & Punishment|sin and punishment
-Fossil Fighters
-Drill Dozer
-The Legendary Starfy|starfy
-Art Academy
-Clubhouse Games|51 worldwide games
+F-Zero X
+Nintendo Labo|labo
+Balloon Fight
+Super Princess Peach|princess peach showtime|princess peach
+Rhythm Heaven
+Wario World
+Pilotwings
+The Wonderful 101|wonderful 101
+1-2-Switch|1-2 switch|1 2 switch
+Wii Music
+Wario Land 4
+Wave Race|wave race 64
+Hey You, Pikachu!|hey you pikachu
+Donkey Konga
+Wrecking Crew
+F-Zero 99
+Chibi-Robo|chibi robo
 Picross
+Link's Crossbow Training
+Mario Superstar Baseball|mario super sluggers
+WarioWare: Smooth Moves|smooth moves
+Star Tropics|startropics
+Style Savvy
+Snipperclips
+Custom Robo
+Pushmo
+Drill Dozer
+Wild Gunman
+Clu Clu Land
+Big Brain Academy
+Hogan's Alley
+Clubhouse Games|51 worldwide games
+Mach Rider
+Mole Mania
+Urban Champion
+Fossil Fighters
+Boxboy
+Art Academy
+The Legendary Starfy|starfy
+Gyromite
 """, """
 Sonic the Hedgehog|sonic
 Minecraft
@@ -867,592 +867,592 @@ Kingdom Hearts
 """)
 
 _rare_turn('Name a famous woman athlete (any sport, any era)', SP, 'd_womenathletes', """
-Serena Williams|serena
-Simone Biles|biles
 Caitlin Clark
-Venus Williams|venus
-Megan Rapinoe|rapinoe
-Alex Morgan
-Mia Hamm|hamm
-Danica Patrick|danica
-Lindsey Vonn|vonn
-Ronda Rousey|rousey
-Katie Ledecky|ledecky
+Serena Williams|serena
 Naomi Osaka|osaka
-Billie Jean King
+Venus Williams|venus
 Coco Gauff|gauff|coco
-Maria Sharapova|sharapova
 Angel Reese|reese
-Michelle Kwan|kwan
-Gabby Douglas|gabby
-Chloe Kim
-Allyson Felix|felix
-Sha'Carri Richardson|shacarri richardson|shacarri|sha'carri
-Lisa Leslie|leslie
-Sue Bird
-Diana Taurasi|taurasi
-Candace Parker
-Abby Wambach|wambach
-Hope Solo|solo
-Brandi Chastain|chastain
-Carli Lloyd
-Mary Lou Retton|retton
-Nadia Comaneci|comaneci|nadia
-Kerri Strug|strug
-Shawn Johnson
-Aly Raisman|raisman
-Suni Lee|sunisa lee
-Nastia Liukin|liukin
-Jackie Joyner-Kersee|jackie joyner kersee|joyner-kersee
-Florence Griffith Joyner|flo jo|flo-jo|flojo
-Wilma Rudolph
-Babe Didrikson Zaharias|babe didrikson|babe zaharias
-Martina Navratilova|navratilova
-Chris Evert|evert
-Steffi Graf|graf
-Monica Seles|seles
-Martina Hingis|hingis
-Anna Kournikova|kournikova
-Iga Swiatek|swiatek
+Billie Jean King
+Ronda Rousey|rousey
+Simone Biles|biles
+Maria Sharapova|sharapova
 Aryna Sabalenka|sabalenka
+Danica Patrick|danica
+Iga Swiatek|swiatek
+Steffi Graf|graf
+Sue Bird
+Monica Seles|seles
+Sha'Carri Richardson|shacarri richardson|shacarri|sha'carri
+Anna Kournikova|kournikova
 Ilona Maher|maher
-Mikaela Shiffrin|shiffrin
-Picabo Street
-Tonya Harding|harding
-Nancy Kerrigan|kerrigan
-Kristi Yamaguchi|yamaguchi
-Dorothy Hamill|hamill
-Tara Lipinski|lipinski
-Peggy Fleming|fleming
-Bonnie Blair
-Misty May-Treanor|misty may|misty may treanor
-Kerri Walsh Jennings|kerri walsh
-Annika Sorenstam|sorenstam|annika
-Michelle Wie|wie
-Nelly Korda|korda
-Lexi Thompson
-Nancy Lopez
-Sheryl Swoopes|swoopes
-Cheryl Miller
-Rebecca Lobo|lobo
-Maya Moore
-Breanna Stewart|stewie
+Lindsey Vonn|vonn
+Megan Rapinoe|rapinoe
+Candace Parker
 A'ja Wilson|aja wilson
-Sabrina Ionescu|ionescu
-Brittney Griner|griner
+Tonya Harding|harding
 Paige Bueckers|bueckers
-JuJu Watkins
-Dawn Staley
-Pat Summitt is wrong
-Laila Ali
+Katie Ledecky|ledecky
+Brittney Griner|griner
 Amanda Nunes|nunes
-Holly Holm|holm
-Simona Halep|halep
+Martina Navratilova|navratilova
+Mia Hamm|hamm
+Tara Lipinski|lipinski
+Nadia Comaneci|comaneci|nadia
+Florence Griffith Joyner|flo jo|flo-jo|flojo
+Chloe Kim
+Chris Evert|evert
+Nancy Kerrigan|kerrigan
 Gina Carano|carano
-Claressa Shields|shields
-Katie Taylor
-Missy Franklin
-Victoria Azarenka|azarenka
-Dara Torres|torres
-Natalie Coughlin|coughlin
-Janet Evans
-Amanda Beard|beard
-Summer Sanders
-Lindsay Davenport
-Simone Manuel
-Gretchen Walsh
-Jennifer Capriati
-Sydney McLaughlin-Levrone|sydney mclaughlin|mclaughlin-levrone
-Gabby Thomas
-Sloane Stephens
-Allyson Felix twice is wrong
-Shelly-Ann Fraser-Pryce|shelly ann fraser pryce|fraser-pryce
-Madison Keys
-Elaine Thompson-Herah|elaine thompson
-Marion Jones
-Jessica Pegula
-Joan Benoit Samuelson|joan benoit
-Kathrine Switzer|switzer
-Jennie Finch|finch
-Lolo Jones
-Lindsey Horan is wrong
+Suni Lee|sunisa lee
+Lisa Leslie|leslie
+Laila Ali
+Alex Morgan
+Diana Taurasi|taurasi
+Breanna Stewart|stewie
+Nelly Korda|korda
 Trinity Rodman|rodman
-Sophia Smith|sophia wilson
-Julie Foudy|foudy
-Christine Sinclair|sinclair
-Marta
-Sam Kerr|kerr
+Martina Hingis|hingis
+Cheryl Miller
+Hope Solo|solo
+Michelle Kwan|kwan
+Sabrina Ionescu|ionescu
+Jessica Pegula
+Maya Moore
+Madison Keys
+Claressa Shields|shields
 Alexia Putellas|putellas
-Hayley Wickenheiser|wickenheiser
-Hilary Knight
-Cammi Granato|granato
-Lyn St. James|lyn st james
-Shirley Muldowney|muldowney
-Bethany Hamilton
-Carissa Moore
-Lindsey Jacobellis|jacobellis
-Jamie Anderson
-Eileen Gu
-Yuna Kim|kim yuna
-Katarina Witt|witt
-Olga Korbut|korbut
-Larisa Latynina|latynina
-Althea Gibson
-Margaret Court
-Li Na
-Justine Henin|henin
-Kim Clijsters|clijsters
-Caroline Wozniacki|wozniacki
-Ashleigh Barty|ash barty|barty
 Emma Raducanu|raducanu
-Lydia Ko
-Becky Lynch|lynch
-Inbee Park
-Zhang Yufei is wrong
-Rose Lavelle|lavelle
-Tobin Heath|heath
+Eileen Gu
 Charlotte Flair|charlotte
-Alyssa Thomas
-Aliyah Boston|boston
-Kamilla Cardoso|cardoso
-Kelsey Mitchell
-Cynthia Cooper|cooper
-Tina Thompson
-Lauren Jackson
-Swin Cash|cash
-Seimone Augustus|augustus
-Lindsay Whalen|whalen
-Sylvia Fowles|fowles
-Chamique Holdsclaw|holdsclaw
-Teresa Edwards
-Ann Meyers|ann meyers drysdale
-Nancy Lieberman|lieberman
-Lusia Harris
-Becky Hammon|hammon
-Ticha Penicheiro
-Katie Smith
-Yolanda Griffith
-Cappie Pondexter|pondexter
-Angel McCoughtry|mccoughtry
-Chiney Ogwumike
-Jonquel Jones
-Courtney Vandersloot|vandersloot
-Chelsea Gray
-Jackie Young
-Rhyne Howard
-Hailey Van Lith|van lith
-Flau'jae Johnson|flaujae johnson|flaujae
+Holly Holm|holm
+Sloane Stephens
+Shawn Johnson
+Becky Lynch|lynch
+Aly Raisman|raisman
+Simona Halep|halep
+Abby Wambach|wambach
+Katie Taylor
 Azzi Fudd|fudd
-Hannah Hidalgo|hidalgo
-Helen Wills|helen wills moody
-Michelle Akers|akers
-Briana Scurry|scurry
-Christie Rampone|rampone
-Ada Hegerberg|hegerberg
-Lucy Bronze|bronze
-Leah Williamson|williamson
-Jordan Chiles
-Mary Earps|earps
-Chloe Kelly
-Beth Mead|mead
-Alessia Russo|russo
-Birgit Prinz|prinz
-Homare Sawa|sawa
-McKayla Maroney
-Sun Wen
-Wendie Renard|renard
-Vivianne Miedema|miedema
-Laurie Hernandez
-Rebeca Andrade|andrade
-Jenny Thompson
-Jade Carey
-Regan Smith
-Torri Huske|huske
-Kate Douglass
-Dominique Dawes
-Ariarne Titmus|titmus
-Emma McKeon|mckeon
-Mollie O'Callaghan|mollie ocallaghan
-Dominique Moceanu
-Kaylee McKeown
-Dawn Fraser|fraser
-Federica Pellegrini|pellegrini
-Shannon Miller
-Sarah Sjostrom|sjostrom
-Katinka Hosszu|hosszu
-Diana Nyad|nyad
-Gertrude Ederle|ederle
-Esther Williams
-Evelyn Ashford
-Sanya Richards-Ross|sanya richards ross|sanya richards
-Carmelita Jeter
-Dalilah Muhammad
-Katie Moon
-Sandi Morris
-Valarie Allman|allman
-Tracy Austin|austin
-Evonne Goolagong|goolagong
-Sarah Hughes
-Sasha Cohen
-Gail Devers|devers
-Oksana Baiul
+Jackie Joyner-Kersee|jackie joyner kersee|joyner-kersee
+Dorothy Hamill|hamill
+Bethany Hamilton
+Becky Hammon|hammon
+Sam Kerr|kerr
+Dawn Staley
+Sheryl Swoopes|swoopes
+JuJu Watkins
+Michelle Wie|wie
+Pat Summitt is wrong
+Victoria Azarenka|azarenka
+Kristi Yamaguchi|yamaguchi
+Allyson Felix|felix
 Alysa Liu
-Napheesa Collier
-Aitana Bonmatí
-Trish Stratus|trish
-Masai Russell
-Svetlana Kuznetsova|kuznetsova
-Anna Hall
-Shericka Jackson
-Merlene Ottey|ottey
-Lita
-Julien Alfred
-Tamika Catchings
-Faith Kipyegon|kipyegon
-Sifan Hassan|hassan
-Femke Bol|bol
-Mo'ne Davis|mone davis
-Gabriela Sabatini|sabatini
-Miesha Tate
-Nneka Ogwumike
-Skylar Diggins|skylar diggins smith
-Tirunesh Dibaba|dibaba
+Aliyah Boston|boston
+Mary Lou Retton|retton
+Mikaela Shiffrin|shiffrin
+Gabby Douglas|gabby
+Wilma Rudolph
+Caroline Wozniacki|wozniacki
+Annika Sorenstam|sorenstam|annika
+Jennifer Capriati
+Babe Didrikson Zaharias|babe didrikson|babe zaharias
+Marta
+Margaret Court
+Nastia Liukin|liukin
+Hailey Van Lith|van lith
+Marion Jones
+Kelsey Mitchell
+Sydney McLaughlin-Levrone|sydney mclaughlin|mclaughlin-levrone
+Ashleigh Barty|ash barty|barty
+Allyson Felix twice is wrong
 Chyna
-Jessica Ennis-Hill|jessica ennis hill|jessica ennis
-Elena Delle Donne
-Dina Asher-Smith|dina asher smith|asher smith
-Keely Hodgkinson|hodgkinson
-Kelly Holmes
+Gabby Thomas
+Chiney Ogwumike
 Kelsey Plum
-Cathy Freeman|freeman
-Fanny Blankers-Koen|fanny blankers koen|blankers koen
-Des Linden|desiree linden|linden
-Jessica Mendoza
-Arantxa Sanchez Vicario|sanchez vicario
-Paige VanZant
-Gabby Reece|gabrielle reece
-Katelyn Ohashi
-Lorena Ochoa|ochoa
-Rose Namajunas
-Paula Radcliffe
-Athing Mu
-Jessie Diggins|diggins
-Arike Ogunbowale
-Jewell Loyd
+Alyssa Thomas
+Carli Lloyd
+Lindsay Davenport
+Peggy Fleming|fleming
+Kerri Strug|strug
+Lindsey Horan is wrong
+Keely Hodgkinson|hodgkinson
+Justine Henin|henin
+Mary Earps|earps
 Nikki Bella|bella twins|brie bella
+Leah Williamson|williamson
+Hilary Knight
+Yuna Kim|kim yuna
+Alessia Russo|russo
+Napheesa Collier
 Cameron Brink
-Molly Seidel|seidel
-Emma Coburn|coburn
-Mary Decker|mary decker slaney
-Caster Semenya|semenya
-Yelena Isinbayeva|isinbayeva
-Yulimar Rojas|rojas
-Yaroslava Mahuchikh|mahuchikh
-Blanka Vlasic|vlasic
-Jessica Korda
-Juli Inkster|inkster
-Laura Davies|davies
-Mallory Swanson|mallory pugh
-Jin Young Ko|ko jin young
-Jasmine Paolini|paolini
-Atthaya Thitikul|jeeno thitikul
-Carly Patterson
-Minjee Lee
-Shalane Flanagan
-April Ross
-Kayla Harrison
-Se Ri Pak|pak
-Valentina Shevchenko
-Janet Guthrie
-Paula Creamer|creamer
-Kelly Clark
+Chloe Kelly
+Gertrude Ederle|ederle
+Shelly-Ann Fraser-Pryce|shelly ann fraser pryce|fraser-pryce
+Aitana Bonmatí
+Kamilla Cardoso|cardoso
+Brandi Chastain|chastain
+Lita
+Lolo Jones
+Trish Stratus|trish
+Mirra Andreeva|andreeva
+Esther Williams
+Chelsea Gray
+Flau'jae Johnson|flaujae johnson|flaujae
+Kim Clijsters|clijsters
+McKayla Maroney
+Rebecca Lobo|lobo
+Lydia Ko
+Lucy Bronze|bronze
+Elaine Thompson-Herah|elaine thompson
+Gabriela Sabatini|sabatini
+Nancy Lopez
+Nancy Lieberman|lieberman
+Zhang Yufei is wrong
+Katarina Witt|witt
 Alexa Bliss|bliss
-Cat Osterman
-Lisa Fernandez
+Valentina Shevchenko
+Li Na
+Althea Gibson
+Kayla Harrison
+Jonquel Jones
+Kathrine Switzer|switzer
+Olga Korbut|korbut
+Kerri Walsh Jennings|kerri walsh
+Rhea Ripley|ripley
+Lexi Thompson
+Nneka Ogwumike
+Paige VanZant
+Diana Nyad|nyad
+Hayley Wickenheiser|wickenheiser
+Misty May-Treanor|misty may|misty may treanor
+Oksana Baiul
+Jackie Young
+Jennie Finch|finch
+Zheng Qinwen|qinwen zheng
+Evonne Goolagong|goolagong
+Lauren Jackson
+Rhyne Howard
+Jordan Chiles
+Swin Cash|cash
+Liv Morgan
+Beth Mead|mead
+Rose Lavelle|lavelle
+Christine Sinclair|sinclair
+Arike Ogunbowale
+Elena Rybakina|rybakina
+Christy Martin
+Skylar Diggins|skylar diggins smith
+Rose Namajunas
+Shirley Muldowney|muldowney
+Cris Cyborg|cyborg
+Leylah Fernandez|fernandez
+Picabo Street
+Sasha Banks|mercedes mone
+Tiffany Stratton
+Tobin Heath|heath
+Jasmine Paolini|paolini
+Bianca Belair|belair
+Miesha Tate
+Missy Franklin
+Cathy Freeman|freeman
+Mo'ne Davis|mone davis
+Femke Bol|bol
+Gretchen Walsh
+Bayley
+Eugenie Bouchard|genie bouchard|bouchard
+Hannah Hidalgo|hidalgo
+Atthaya Thitikul|jeeno thitikul
+Sania Mirza|mirza
+Sylvia Fowles|fowles
+Susie Wolff|wolff
+Courtney Vandersloot|vandersloot
+Laurie Hernandez
+Kamila Valieva|valieva
+Tracy Austin|austin
+Elena Delle Donne
+Tina Thompson
+Jade Cargill|cargill
+Paula Radcliffe
+Vivianne Miedema|miedema
+Tamika Catchings
+Asuka
+Julie Foudy|foudy
+Summer Sanders
+Mallory Swanson|mallory pugh
+Caster Semenya|semenya
+Katelyn Ohashi
+Dara Torres|torres
+Chamique Holdsclaw|holdsclaw
+Sasha Cohen
+Kelly Holmes
+Jessica Mendoza
+Emma McKeon|mckeon
+Amanda Serrano|serrano
+Marie-Philip Poulin|marie philip poulin|poulin
+Joan Benoit Samuelson|joan benoit
+Lusia Harris
+Bianca Andreescu|andreescu
+Gabby Reece|gabrielle reece
+Masai Russell
+Lindsay Whalen|whalen
+Angel McCoughtry|mccoughtry
+Larisa Latynina|latynina
+Ada Hegerberg|hegerberg
+Natalie Coughlin|coughlin
+Anna Hall
+Sanya Richards-Ross|sanya richards ross|sanya richards
+Dominique Moceanu
+Shannon Miller
+Ariarne Titmus|titmus
+Jessica Ennis-Hill|jessica ennis hill|jessica ennis
+Sifan Hassan|hassan
+Cammi Granato|granato
+Arantxa Sanchez Vicario|sanchez vicario
+Dawn Fraser|fraser
+Zhang Weili|weili zhang
+Amanda Beard|beard
+Michelle Akers|akers
+Ann Meyers|ann meyers drysdale
+Kelsie Whitmore|whitmore
+Dominique Dawes
+Jamie Chadwick|chadwick
+Seimone Augustus|augustus
+Kirsty Coventry|coventry
+Shericka Jackson
+Sarah Sjostrom|sjostrom
+Kate Douglass
+Wendie Renard|renard
+Ana Ivanovic|ivanovic
+Jewell Loyd
+Jade Carey
+P.V. Sindhu|pv sindhu|sindhu
+Janet Evans
+Katie Smith
+Summer McIntosh
+Julien Alfred
+Laura Davies|davies
+Lindsey Horan
+Cynthia Cooper|cooper
+Faith Kipyegon|kipyegon
+Laura Kenny|laura trott
+Rebeca Andrade|andrade
+Dina Asher-Smith|dina asher smith|asher smith
+Madison Chock|chock
+Jennifer Jones
+Yaroslava Mahuchikh|mahuchikh
+Simone Manuel
+Inbee Park
+Sonja Henie|henie
+Ons Jabeur|jabeur
+Tessa Virtue|virtue
+Kelley O'Hara|kelley ohara
+Valarie Allman|allman
+Minjee Lee
+Svetlana Kuznetsova|kuznetsova
+Smriti Mandhana|mandhana
+Jessica Korda
+Sarah Hughes
+Victoria Pendleton|pendleton
+Fanny Blankers-Koen|fanny blankers koen|blankers koen
+Joanna Jedrzejczyk|joanna
+Bonnie Blair
+Carissa Moore
+Helen Wills|helen wills moody
+Mary Kom|kom
+Ticha Penicheiro
+Hailie Deegan|deegan
+Jessie Diggins|diggins
 Manon Rhéaume
 Christen Press
-Zheng Qinwen|qinwen zheng
-Mickey Wright
-Kathy Whitworth|whitworth
-Patty Berg
-Julia Mancuso|mancuso
-Hannah Teter|teter
-Erin Jackson
-Kelley O'Hara|kelley ohara
-Brittany Bowe|bowe
-Elana Meyers Taylor|meyers taylor
-Mirra Andreeva|andreeva
-Kaillie Humphries|humphries
-Crystal Dunn
-Leylah Fernandez|fernandez
-Mao Asada|asada
-Tessa Virtue|virtue
-Eugenie Bouchard|genie bouchard|bouchard
-Lindsey Horan
-Meryl Davis
-Madison Chock|chock
-Sonja Henie|henie
-Alyssa Naeher
-Kamila Valieva|valieva
-Marie-Philip Poulin|marie philip poulin|poulin
-Angela Ruggiero|ruggiero
-Kendall Coyne Schofield|kendall coyne
-Bianca Belair|belair
-Amanda Kessel
-Maria Mutola|mutola
-Kirsty Coventry|coventry
-Zola Budd|budd
-Julie Krone
-Karrie Webb|webb
-Natalie Gulbis|gulbis
-Asuka
-Jocelyne Lamoureux|lamoureux
-Penny Oleksiak|oleksiak
-Sarah Nurse
-Virginia Wade|wade
-Taylor Heise|heise
-Suzanne Lenglen|lenglen
-Hailie Deegan|deegan
-Rhea Ripley|ripley
-Simona de Silvestro|de silvestro
-Summer McIntosh
-Susie Wolff|wolff
-Jamie Chadwick|chadwick
-Maureen Connolly|little mo
-Brittany Force
-Sasha Banks|mercedes mone
-Ashley Force Hood|ashley force
-Sania Mirza|mirza
-Erica Enders|enders
-Cris Cyborg|cyborg
-Joanna Jedrzejczyk|joanna
-Zhang Weili|weili zhang
-Bayley
-Amanda Serrano|serrano
-Christy Martin
-Mikaela Mayer|mayer
-Bianca Andreescu|andreescu
-Liv Morgan
-Tiffany Stratton
-Jade Cargill|cargill
-Logan Tom
-Jordan Larson
-Holly McPeak
-Kelsey Robinson
-Monica Abbott|abbott
-Dot Richardson
-Michele Smith
-Montana Fouts|fouts
-Jocelyn Alo|alo
-Lilly King
-Kelsey Stewart
-Sis Bates
-Toni Stone
-Elena Rybakina|rybakina
-Mamie Johnson|peanut johnson
-Dottie Kamenshek|kamenshek
-Ons Jabeur|jabeur
-Ila Borders|borders
-Kelsie Whitmore|whitmore
-Petra Kvitova|kvitova
-Portia Woodman|woodman
-Abby Dow
-Angelique Kerber|kerber
-Kim Rhode|rhode
-Tamyra Mensah-Stock|tamyra mensah stock|mensah stock
-Garbine Muguruza|muguruza
-Amit Elor|elor
-Saori Yoshida|yoshida
-Kaori Icho|icho
-Mariel Zagunis|zagunis
-Cassie Campbell|cassie campbell pascall
-Angela James
-Lee Kiefer|kiefer
-Ana Ivanovic|ivanovic
-Ibtihaj Muhammad
-Kristin Armstrong
-Jelena Jankovic|jankovic
-Marianne Vos|vos
-Jeannie Longo|longo
-Laura Kenny|laura trott
-Victoria Pendleton|pendleton
-Kristine Lilly|lilly
-Chloe Dygert|dygert
-Kate Courtney
-Hannah Roberts
-Alise Willoughby
-Stephanie Gilmore|gilmore
-Layne Beachley|beachley
-Lisa Andersen|andersen
-Caroline Marks|marks
-Caity Simmers|caitlin simmers|simmers
-Sky Brown
-Leticia Bufoni|bufoni
-Rayssa Leal|leal
-Lizzie Armanto|armanto
-Elissa Steamer|steamer
-Cara-Beth Burnside|cara beth burnside
-Janja Garnbret|garnbret
-Brooke Raboutou|raboutou
-Lynn Hill|hill
-Ashima Shiraishi|shiraishi
-Sasha DiGiulian|digiulian
-Lisa Carrington
-Birgit Fischer
-Mary Pierce|pierce
-Helen Glover|glover
-Katherine Grainger|grainger
-Amelie Mauresmo|mauresmo
-Ellen MacArthur|macarthur
-Charlotte Dujardin|dujardin
-Isabell Werth|werth
-Beezie Madden|madden
-Rachael Blackmore|blackmore
-Rosie Napravnik|napravnik
-Michelle Payne|payne
-Flora Duffy|duffy
-Gwen Jorgensen|jorgensen
-Chrissie Wellington|wellington
-Daniela Ryf|ryf
-Paula Newby-Fraser|paula newby fraser|newby fraser
-Mirinda Carfrae|carfrae
-Courtney Dauwalter|dauwalter
-Tatyana McFadden|mcfadden
-Jessica Long|long
-Oksana Masters|masters
-Trischa Zorn|zorn
-Ellie Simmonds|simmonds
-Sarah Storey|storey
-Tanni Grey-Thompson|tanni grey thompson|grey thompson
-Bebe Vio|beatrice vio|vio
-Nicola Adams
-P.V. Sindhu|pv sindhu|sindhu
-Saina Nehwal|nehwal
-Mary Kom|kom
-Mithali Raj|raj
-Smriti Mandhana|mandhana
-Harmanpreet Kaur|kaur
-Ellyse Perry|perry
-Meg Lanning|lanning
-P.T. Usha|pt usha|usha
-Hima Das|das
-Dutee Chand|chand
-Deepika Kumari|kumari
-Carolina Marin|marin
-Tai Tzu-ying|tai tzu ying
 An Se-young|an se young
-Deng Yaping
-Sun Yingsha
-Chen Meng
-Guo Jingjing
-Fu Mingxia
-Quan Hongchan
-Lang Ping
-Zhu Ting
-Kim Yeon-koung|kim yeon koung
-An San
-Hidilyn Diaz|diaz
-Ryoko Tani|tani
-Nicol David
-Luciana Aymar|aymar
+Briana Scurry|scurry
+Merlene Ottey|ottey
+Zola Budd|budd
+Cappie Pondexter|pondexter
+Mao Asada|asada
+Angelique Kerber|kerber
+Yolanda Griffith
+Torri Huske|huske
+Birgit Prinz|prinz
+Lyn St. James|lyn st james
+Federica Pellegrini|pellegrini
+Saina Nehwal|nehwal
+Garbine Muguruza|muguruza
+Sarah Nurse
+Courtney Dauwalter|dauwalter
+Yelena Isinbayeva|isinbayeva
+Christie Rampone|rampone
+Katie Moon
+Petra Kvitova|kvitova
+Homare Sawa|sawa
+Taylor Heise|heise
+Lorena Ochoa|ochoa
+Gail Devers|devers
+Kaylee McKeown
+Janja Garnbret|garnbret
+P.T. Usha|pt usha|usha
+Ellyse Perry|perry
+Athing Mu
+Blanka Vlasic|vlasic
+Paula Creamer|creamer
+Virginia Wade|wade
+Mary Decker|mary decker slaney
+Regan Smith
+Brittany Force
+Bridget Carleton
+Shalane Flanagan
+Jenny Thompson
+Helen Glover|glover
+Sarah Storey|storey
+Jamie Anderson
+Mithali Raj|raj
+Sky Brown
 Yusra Mardini|mardini
-Nawal El Moutawakel|el moutawakel
-Hassiba Boulmerka|boulmerka
-Jennifer Jones
-Derartu Tulu|tulu
-Tegla Loroupe|loroupe
-Catherine Ndereba|ndereba
-Brigid Kosgei|kosgei
-Helen Maroulis|maroulis
-Peres Jepchirchir|jepchirchir
-Hellen Obiri|obiri
-Vivian Cheruiyot|cheruiyot
-Blessing Okagbare|okagbare
-Tobi Amusan|amusan
-Asisat Oshoala|oshoala
-Barbra Banda|banda
-Chioma Ajunwa|ajunwa
-Penny Heyns|heyns
-Tatjana Smith|tatjana schoenmaker|schoenmaker
-Natalie du Toit|du toit
-Valerie Adams
-Ruby Tui|tui
-Sophie Devine|devine
-Sarah Ulmer|ulmer
-Barbara Kendall
-Susan Devoy|devoy
-Yvette Williams
-Anna Meares|meares
-Sally Pearson|pearson
-Jessica Fox
-Stephanie Rice
-Leisel Jones
-Libby Trickett|trickett
-Cate Campbell
+Teresa Edwards
+Sophia Smith|sophia wilson
+Lindsey Jacobellis|jacobellis
+Mary Pierce|pierce
+Des Linden|desiree linden|linden
+Evelyn Ashford
+Mikaela Mayer|mayer
+Meryl Davis
 Liz Cambage|cambage
-Torah Bright|bright
-Lydia Lassila|lassila
-Alisa Camplin|camplin
-Betty Cuthbert|cuthbert
+Harmanpreet Kaur|kaur
+Jelena Jankovic|jankovic
+Carmelita Jeter
+Charley Hull|hull
+Katinka Hosszu|hosszu
+Mollie O'Callaghan|mollie ocallaghan
+Portia Woodman|woodman
+Elana Meyers Taylor|meyers taylor
+Sun Wen
+Molly Seidel|seidel
+Ellen MacArthur|macarthur
+Juli Inkster|inkster
+Tirunesh Dibaba|dibaba
+Ellie Simmonds|simmonds
+Hannah Teter|teter
+Amit Elor|elor
+Jocelyn Alo|alo
+Maureen Connolly|little mo
+Amelie Mauresmo|mauresmo
+Alyssa Naeher
+Kendall Coyne Schofield|kendall coyne
+Tara Davis-Woodhall|tara davis woodhall|tara davis
+Suzanne Lenglen|lenglen
+Sandi Morris
+Crystal Dunn
+Penny Oleksiak|oleksiak
+Dottie Kamenshek|kamenshek
+Montana Fouts|fouts
+Yulimar Rojas|rojas
+Carolina Marin|marin
+Se Ri Pak|pak
+Dalilah Muhammad
+Brittany Bowe|bowe
+Tamyra Mensah-Stock|tamyra mensah stock|mensah stock
+Ashley Force Hood|ashley force
+Kia Nurse
+Natalie Gulbis|gulbis
+Toni Stone
+Lynn Hill|hill
+Lisa Fernandez
+Kristine Lilly|lilly
+Nicola Adams
+Valerie Adams
+Janet Guthrie
+Jin Young Ko|ko jin young
+Emma Coburn|coburn
+Karrie Webb|webb
+Carly Patterson
+Cat Osterman
+Amanda Kessel
+Erica Enders|enders
+Kathy Whitworth|whitworth
+Meg Lanning|lanning
+Erin Jackson
+Jordan Larson
+Michelle Payne|payne
+Mickey Wright
+Marianne Vos|vos
+Sun Yingsha
+Tai Tzu-ying|tai tzu ying
+Tanni Grey-Thompson|tanni grey thompson|grey thompson
+Layne Beachley|beachley
+Patty Berg
+Mamie Johnson|peanut johnson
+Kaillie Humphries|humphries
+Cassie Campbell|cassie campbell pascall
+Barbra Banda|banda
+Elissa Steamer|steamer
+Kim Yeon-koung|kim yeon koung
+Chloe Dygert|dygert
+Asisat Oshoala|oshoala
+April Ross
+Katherine Grainger|grainger
+Sasha DiGiulian|digiulian
+Michele Smith
+Simona de Silvestro|de silvestro
+Megan Keller
+Laura Stacey
+Dutee Chand|chand
+Chen Meng
+Brooke Henderson|henderson
+Sophie Devine|devine
+Maria Mutola|mutola
+Tobi Amusan|amusan
+Stephanie Gilmore|gilmore
+Rayssa Leal|leal
+Nicol David
 Shane Gould|gould
-Raelene Boyle|boyle
-Marjorie Jackson
-Heather McKay|mckay
+Ruby Tui|tui
+Quan Hongchan
+Jessica Long|long
+Helen Maroulis|maroulis
+Tatjana Smith|tatjana schoenmaker|schoenmaker
+Julia Mancuso|mancuso
+Deepika Kumari|kumari
+Lilly King
+Charlotte Dujardin|dujardin
+Lee Kiefer|kiefer
+Zhu Ting
+Isabell Werth|werth
+Brooke Raboutou|raboutou
+Holly McPeak
+Angela Ruggiero|ruggiero
+Julie Krone
+Catherine Ndereba|ndereba
+Ibtihaj Muhammad
+Lizzie Armanto|armanto
+Saori Yoshida|yoshida
+Kelly Clark
+Stephanie Rice
+Lisa Carrington
+Peres Jepchirchir|jepchirchir
+Rachael Blackmore|blackmore
+Hima Das|das
+Hidilyn Diaz|diaz
+Dot Richardson
+Naomi Girma
+Jessica Fox
+Logan Tom
+Caroline Marks|marks
+Kate Courtney
+Kristin Armstrong
+Jocelyne Lamoureux|lamoureux
+Monica Abbott|abbott
+Flora Duffy|duffy
+Kelsey Robinson
+Oksana Masters|masters
+Laila Edwards
+Rose Zhang|zhang
+Lang Ping
+Ashima Shiraishi|shiraishi
+Angela James
+Leticia Bufoni|bufoni
+Libby Trickett|trickett
+Ila Borders|borders
+Kaori Icho|icho
+Jeannie Longo|longo
+Caity Simmers|caitlin simmers|simmers
+Kaetlyn Osmond|osmond
+Aerin Frankel|frankel
+Kim Rhode|rhode
+Sally Pearson|pearson
+Tatyana McFadden|mcfadden
+Anna Meares|meares
+Guo Jingjing
+Sis Bates
+Betty Cuthbert|cuthbert
+Lisa Andersen|andersen
+Hellen Obiri|obiri
+Rosie Napravnik|napravnik
+Abby Dow
+Cate Campbell
+Mariel Zagunis|zagunis
+Abbey Murphy
+Chrissie Wellington|wellington
+Tegla Loroupe|loroupe
+Kelsey Stewart
+Kadeisha Buchanan|buchanan
+Deng Yaping
+Brigid Kosgei|kosgei
+Gwen Jorgensen|jorgensen
+Leisel Jones
+Bebe Vio|beatrice vio|vio
+Brianne Jenner
+Beezie Madden|madden
+Ryoko Tani|tani
+Daniela Ryf|ryf
+Birgit Fischer
+Fu Mingxia
 Clara Hughes
-Cindy Klassen|klassen
-Catriona Le May Doan|le may doan
+Trischa Zorn|zorn
+Emily Clark
+Derartu Tulu|tulu
+Hannah Roberts
+Natalie Spooner|spooner
+Paula Newby-Fraser|paula newby fraser|newby fraser
+Alise Willoughby
+Cara-Beth Burnside|cara beth burnside
+Maria Bueno|bueno
+Luciana Aymar|aymar
 Nancy Greene|greene
-Barbara Ann Scott
+Nawal El Moutawakel|el moutawakel
+Heather McKay|mckay
+Penny Heyns|heyns
+Mirinda Carfrae|carfrae
 Silken Laumann|laumann
+Alex Carpenter
+Joannie Rochette|rochette
+Barbara Ann Scott
+Ashley Lawrence
+An San
+Natalie Achonwa
+Lynette Woodard
+Blessing Okagbare|okagbare
+Chioma Ajunwa|ajunwa
+Natalie du Toit|du toit
+Rachel Homan|homan
+Diana Matheson|matheson
+Lydia Lassila|lassila
+Catriona Le May Doan|le may doan
+Maggie Mac Neil|macneil
+Vivian Cheruiyot|cheruiyot
+Marjorie Jackson
+Hassiba Boulmerka|boulmerka
+Raelene Boyle|boyle
+Caroline Ouellette|ouellette
+Cindy Klassen|klassen
+Meghan Duggan|duggan
+Susan Devoy|devoy
+Torah Bright|bright
+Sarah Ulmer|ulmer
+Julie Chu|chu
+Sandra Schmirler|schmirler
+Barbara Kendall
+Alisa Camplin|camplin
+Kylie Masse|masse
+Yvette Williams
+Jayna Hefford|hefford
 Marnie McBean|mcbean
 Chantal Petitclerc|petitclerc
-Sandra Schmirler|schmirler
-Tara Davis-Woodhall|tara davis woodhall|tara davis
-Brooke Henderson|henderson
-Rachel Homan|homan
-Kaetlyn Osmond|osmond
-Joannie Rochette|rochette
-Maggie Mac Neil|macneil
-Maria Bueno|bueno
-Kylie Masse|masse
-Rose Zhang|zhang
-Kia Nurse
-Natalie Achonwa
-Bridget Carleton
-Ashley Lawrence
-Charley Hull|hull
-Kadeisha Buchanan|buchanan
 Stephanie Labbe|labbe
-Diana Matheson|matheson
-Charmaine Hooper|hooper
-Melissa Tancredi
-Lynette Woodard
 Erin McLeod|mcleod
-Laura Stacey
-Natalie Spooner|spooner
-Brianne Jenner
-Rebecca Johnston
-Emily Clark
-Shannon Szabados|szabados
-Kim St-Pierre|kim st pierre
-Naomi Girma
-Caroline Ouellette|ouellette
-Jayna Hefford|hefford
-Danielle Goyette|goyette
-Geraldine Heaney|heaney
-Meghan Duggan|duggan
-Julie Chu|chu
-Natalie Darwitz|darwitz
-Krissy Wendell|wendell
-Jenny Potter
 A.J. Mleczko|aj mleczko
+Natalie Darwitz|darwitz
 Brianna Decker|decker
-Megan Keller
-Abbey Murphy
-Laila Edwards
-Aerin Frankel|frankel
+Geraldine Heaney|heaney
+Shannon Szabados|szabados
 Maddie Rooney|rooney
-Alex Carpenter
+Charmaine Hooper|hooper
+Rebecca Johnston
+Krissy Wendell|wendell
+Melissa Tancredi
+Kim St-Pierre|kim st pierre
+Danielle Goyette|goyette
+Jenny Potter
 Noora Raty|raty
 Florence Schelling|schelling
 """.replace('Pat Summitt is wrong\n', '').replace('Allyson Felix twice is wrong\n', '').replace('Lindsey Horan is wrong\n', '').replace('Zhang Yufei is wrong\n', ''), """
