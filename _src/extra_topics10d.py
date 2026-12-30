@@ -1894,8 +1894,8 @@ Gila monster
 Garter snake
 Axolotl
 Nile crocodile
-Pterodactyl|pterosaur
 Iguana
+Pterodactyl|pterosaur
 Viper
 Burmese python
 Newt
@@ -1910,8 +1910,8 @@ Poison dart frog|dart frog
 Cane toad
 Adder
 Corn snake
-Tuatara
 Green sea turtle
+Tuatara
 Skink
 Leatherback
 Alligator snapping turtle
@@ -1926,16 +1926,16 @@ Python|ball python
 Red-eared slider|slider|red eared slider
 Rat snake|black snake
 Slow worm
-Asp
 King snake|kingsnake
+Asp
 Blue-tongued skink|blue tongue skink
 Boomslang
 Marine iguana
 Pit viper
 Bull snake|gopher snake
 Caecilian
-Horned lizard|horny toad|horned toad
 Gaboon viper
+Horned lizard|horny toad|horned toad
 Tree frog
 Hellbender
 Softshell turtle
@@ -1947,8 +1947,8 @@ Painted turtle
 Ringneck snake
 Tiger snake
 Hognose snake|hognose
-Desert tortoise
 Puff adder
+Desert tortoise
 Box turtle
 Tokay gecko
 Taipan
@@ -1957,8 +1957,8 @@ Krait
 Olm
 Russell's viper|russells viper
 Hawksbill
-Sidewinder
 Crested gecko
+Sidewinder
 Indian cobra
 Sulcata tortoise|sulcata
 Thorny devil
@@ -1983,10 +1983,10 @@ Uromastyx
 Goliath frog
 Red eft|eastern newt
 American alligator
-Wood frog
 Western diamondback
-Giant salamander
+Wood frog
 Draco lizard (flying dragon)|draco|flying dragon
+Giant salamander
 Saw-scaled viper
 Water monitor|asian water monitor
 American crocodile
@@ -2002,23 +2002,24 @@ Pacman frog|pacman
 Rinkhals
 Spitting cobra
 Mugger crocodile|mugger
-African clawed frog
 Chinese alligator
-Carpet python
+African clawed frog
 Collared lizard
+Carpet python
 Hermann's tortoise
-Olive ridley
 Water snake
+Olive ridley
 Black caiman
 Pickerel frog
 Savannah monitor
+Tadpole|pollywog
 Flying snake
 Mojave rattlesnake|mojave green
 Rubber boa
 Wood turtle
-Kemp's ridley|kemps ridley|ridley
 Glass lizard
 Yellow-bellied sea snake
+Kemp's ridley|kemps ridley|ridley
 Indigo snake
 Red-footed tortoise|redfoot
 Emerald tree boa
@@ -2028,8 +2029,8 @@ Rainbow boa
 Spectacled caiman
 False gharial|tomistoma
 Prairie rattlesnake
-Sea krait
 Woma
+Sea krait
 Perentie
 Fer-de-lance|fer de lance
 Greek tortoise
@@ -2040,22 +2041,24 @@ Fire-bellied toad|fire bellied toad
 Caiman Lizard
 Grass snake
 Eyelash viper
-Loggerhead
 Queen snake
+Loggerhead
 Pygmy rattlesnake|massasauga
 Black-headed python
 Star tortoise|indian star tortoise
-Blanding's turtle
 Brown anole
-Freshwater crocodile|freshie
-Common lizard|viviparous lizard
+Blanding's turtle
+Fire salamander
 Children's python
 Orinoco crocodile
+Surinam toad
+Freshwater crocodile|freshie
+Common lizard|viviparous lizard
 Sand boa
-Worm lizard|amphisbaenian
 Map turtle
-Brown snake|eastern brown snake
+Worm lizard|amphisbaenian
 Leopard tortoise
+Brown snake|eastern brown snake
 Panther chameleon
 Cuban crocodile
 Flatback
@@ -2063,10 +2066,10 @@ Pig-nosed turtle|fly river turtle
 Blood python
 Lace monitor|goanna
 DeKay's brown snake|dekays snake
-Dwarf caiman
 Mud snake
-Black racer|racer
 Chorus frog
+Dwarf caiman
+Black racer|racer
 Blind snake|worm snake
 Death adder
 Musk turtle|stinkpot
@@ -2079,14 +2082,14 @@ Blue iguana
 House gecko
 Desert iguana
 Rhinoceros iguana|rhino iguana
-Green snake
 Matamata|mata mata
+Green snake
 Spotted turtle
+Flying gecko
+Banded gecko
 Green basilisk|plumed basilisk
 Five-lined skink
 Ribbon snake
-Flying gecko
-Banded gecko
 Sand lizard
 Dwarf crocodile
 File snake
@@ -2095,8 +2098,8 @@ Rosy boa
 Sailfin lizard|sailfin dragon
 Armadillo lizard|armadillo girdled lizard
 Thread snake
-Aesculapian snake
 Gargoyle gecko
+Aesculapian snake
 Ackie|ackie monitor
 Big-headed Turtle
 Day gecko
@@ -2105,19 +2108,20 @@ Vine snake
 Green lizard
 Rock python|african rock python
 Pine snake
-Horned viper
 Pancake tortoise
-Smooth snake
+Horned viper
 Spiny-tailed iguana|ctenosaur
+Smooth snake
 Gray rat snake
 Jewelled lizard|ocellated lizard
 Chicken turtle
+Amphiuma
 Rainbow snake
 Wolf snake
 Broad-headed skink
 Side-blotched lizard
-Leaf-tailed gecko
 Curly-tailed Lizard|curlytail
+Leaf-tailed gecko
 Cooter
 Egg-eating snake
 Dice snake
@@ -2126,44 +2130,46 @@ Sunbeam snake
 Pygmy chameleon
 Knight anole
 Whiptail|racerunner
-Agama|rainbow agama
 Montpellier snake
-Cat snake
 Red-bellied snake
+Cat snake
+Agama|rainbow agama
 Fat-tailed gecko
-Fire skink
 Sungazer
+Fire skink
 Water dragon|chinese water dragon
+Tomato frog
 Japanese rat snake|aodaisho
 Wall lizard
+Ground snake
 Tentacled snake
 Night lizard
 Zebra-tailed lizard
 Beauty snake
+Patch-nosed snake
 Scarlet snake
-Ground snake
+Leaf-nosed snake
+Hook-nosed snake
+Shovel-nosed snake
 Kukri Snake
 Plated lizard
 Sandfish
 Ladder snake
-Patch-nosed snake
 Fringe-toed lizard
-Leaf-nosed snake
-Hook-nosed snake
-Shovel-nosed snake
-Long-nosed snake
 Horseshoe whip snake
-Black rat snake|eastern rat snake
-Leopard lizard
-Lyre snake
-Whip snake
 Yellow rat snake
+Long-nosed snake
+Black rat snake|eastern rat snake
+Red-eyed tree frog|red eyed tree frog
+Whip snake
+Lyre snake
+Leopard lizard
 Fox snake
 Glossy snake
 Cat-eyed snake
 Sharp-tailed snake
-Earless lizard
 Leopard snake
+Earless lizard
 Keelback
 Earth snake
 Mangrove snake
@@ -2171,6 +2177,7 @@ Crowned snake
 Night snake
 Trans-Pecos rat snake
 Pipe snake
+Spadefoot|spadefoot toad
 """, ['Name a reptile or amphibian'], SCI)
 simple('hairstyle', """
 Ponytail|pony tail

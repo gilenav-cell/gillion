@@ -3540,111 +3540,287 @@ simple('chris', """
 Chris Pratt
 Chris Hemsworth
 Chris Evans
-Christopher Nolan|chris nolan|nolan
-Christopher Columbus|columbus
 Chris Brown
-Chris Hansen
-Christopher Walken|walken|chris walken
-Chris Pine
+Christopher Columbus|columbus
 Chris Rock
-Chris Martin
+Christopher Nolan|chris nolan|nolan
+Chris Pine
 Chris Farley
-Christopher Reeve|chris reeve|reeve
+Chris Martin
+Christopher Walken|walken|chris walken
 Chris Paul|cp3
-Chris Cornell
-Christopher Lloyd|chris lloyd
-Chris Tucker
+Christopher Reeve|chris reeve|reeve
+Chris Hansen
 Chris Stapleton
-Chris Kyle
+Chris Tucker
+Christopher Lloyd|chris lloyd
+Chris Cornell
 Chris O'Donnell|chris odonnell
-Christopher Lee|chris lee
+Chris Kyle
 Chris Meloni|christopher meloni|meloni
-Notorious B.I.G. (Christopher Wallace)|christopher wallace|biggie|notorious big
-Christopher Plummer|chris plummer
+Chris Christie
+Chris Bosh
 Chris Kattan
 Chris Noth
-Chris Bosh
-Chris Christie
-Chris Jericho
+Christopher Lee|chris lee
 Chris Berman
-Christopher Mintz-Plasse|mclovin|christopher mintz plasse
 Chris Cuomo
+Christopher Plummer|chris plummer
 Christopher Robin
-Chris Elliott
-Christopher Guest
-Chris Sale
-Chris Evert
+Chris Jericho
+Notorious B.I.G. (Christopher Wallace)|christopher wallace|biggie|notorious big
 Chris Webber
 Chris Kirkpatrick
-Chris Cooper
-Christopher McDonald
-Christopher Cross
-Chris Isaak
+Chris Evert
+Christopher Mintz-Plasse|mclovin|christopher mintz plasse
+Chris Sale
 Chris Daughtry|daughtry
 Chris Parnell
-Chris Messina
-Chris McCandless
+Chris Elliott
 Cris Collinsworth|chris collinsworth
+Chris Cooper
+Chris Messina
 Christopher Moltisanti|chris moltisanti
+Chris Isaak
+Christopher Guest
 Chris Klein
+Christopher Cross
+Christopher McDonald
+Chris Hayes
+Chris Hardwick
+Chris McCandless
+Criss Angel|chris angel
 Chris Robinson
 Chris Gardner
-Chris Hardwick
-Chris Hayes
-Criss Angel|chris angel
 Chris Colfer
-Chris Harrison
 Chris Wallace
+Christopher Abbott
+Chris Harrison
 Chris Griffin
+Chris O'Dowd|chris odowd|odowd
+Christopher Masterson
 Chris Johnson
-Christopher Hitchens
-Chris Sarandon
-Chris Young
 Chris Matthews
-Chris Traeger
-Chris Tomlin
+Chris Penn
+Chris Young
+Christopher Eccleston|eccleston
+Chris Columbus
+Chris D'Elia|chris delia|delia
+Chris Diamantopoulos|diamantopoulos
+Christopher Luxon|luxon
+Chris Gotterup|gotterup
 Chris Long
+Chris Tomlin
+Chris Traeger
+Chris Bauer
+Chris Sarandon
+Chris Rea|rea
+Chris Wood
+Chris Pontius|pontius
+Chris Packham|packham
 Chris Redd
-Chris Van Hollen
 Chris LeDoux|ledoux
-Chris Lane
+Chris Henry
+Christopher Hitchens
 Chris Olave
+Chris Marquette
+Chris Appleton|appleton
+Christopher Knight
 Chris Mullin
+Chris Lowell
+Chris de Burgh|de burgh
+Chris Smalling|smalling
+Chris Fleming
 Chris Weidman
+Chris Morris
 Chris Carrabba
-Chris Murphy
+Chris Shiflett|shiflett
+Chris Van Hollen
+Chris Sullivan
 Chris Hadfield
 Chris Carter|cris carter
+Chris Kamara|kamara
+Chris Eubank|eubank
+Chris Lowe
+Chris Murphy
+Chris Gayle|gayle
 Chris Chelios
-Chris Janson
-Saint Christopher|st christopher
+Chris Squire|squire
+Chris Barrie
+Chris Tarrant|tarrant
 Chris Andersen|birdman
+Chris Janson
+Chris Distefano|distefano
+Christopher Paolini|paolini
+Chris Lane
+Chris Sutton
 Chris Jones
+Chris Wolstenholme|wolstenholme
+Chris Lilley
+Chris Potter
+Saint Christopher|st christopher
+Chris Eubank Jr.|chris eubank jr|eubank jr
 Christopher Marlowe
+Chris Stein
 Chris Godwin
-Chris Sununu
 Chris Simms
+Chris Thile|thile
+Chris Frantz
+Chris Sanders
 Chris Coons
-Chris Froome
+Chris Williams
+Chris Sununu
+Chris Waddle|waddle
 Chris Pronger
+Chris Crocker|leave britney alone
+Chris Froome
+Chris Blackwell|blackwell
+Chris Lemmon
+Christopher Williams
+DJ Premier|christopher martin
+Christopher Massey
+Chris Richards
+Chris Roberts
+Chris Hoy|hoy
+Chris Moyles|moyles
+Chris Kilmore
+Chris Hillman|hillman
+Chris Barnes
 Chris Redfield
+Chris Avellone|avellone
+Christopher Daniels
 Chris Davis
+Chris Weitz|weitz
+Christopher Wray|chris wray|wray
+Chris Bell
+Chris Sawyer
+Christopher Bell
 Chris Kreider
-Chris Cooley
+Chris Moneymaker|moneymaker
+Chris Van Allsburg|van allsburg
+Chris Zylka|zylka
+Chris Finch|finch
+Chris Adler
 Chris Dodd
 Chris Weinke
+Chris Claremont|claremont
+Chris Difford|difford
+Chris Renaud|renaud
+Chris Slade
 Christopher Wren
-Chris Taylor
-Chris Carpenter
-Chris Spielman
+Chris Leben|leben
+Chris Wedge
+Chris Miller
+Chris Masters
+Chris Boucher|boucher
+Chris Wondolowski|wondolowski|wondo
+Christopher Castile
+Chris Botti|botti
+Chris Gethard|gethard
+Chris Jansing|jansing
+Chris Byrd
+Chris Cooley
+Chris Sabin|sabin
+Chris Farlowe
+Chris Bassitt|bassitt
+Christopher Kimball
+Chris Makepeace
+Chris Cunningham
+Chris Webby|webby
+Chris Metzen|metzen
+Chris Olsen
+Chris Duarte|duarte
+Chris Broderick
+Chris Eubanks|eubanks
+Chris Stuckmann|stuckmann
+Chris Buck
+Chris Klieman|klieman
+Chris Rivers
 Chris Broussard
+Chris Marker
+Chris Dreja|dreja
+Chris Petersen|petersen
+Chris Rose
+Chris Spielman
+Chris McKay
+Chris Kaman|kaman
+Chris Vrenna
+Chris Taylor
 Chris Fowler
+Chris Carpenter
+Chris Dudley
+Chris Drury|drury
+Chris Sharma|sharma
+Chris Cuthbert|cuthbert
+Chris Montez|montez
+Chris Buescher|buescher
 Chris Kirk
-Chris Archer
+Chris Collins
+Chris Hogan
+Chris Woakes|woakes
+Chris Carson
+Chris Chandler|chandler
+Chris Osgood|osgood
+Chris Sabo|sabo
 Chris Russo|mad dog
+Chris Ballard
+Chris Doleman|doleman
+Chris Chambliss|chambliss
 Chris Leak
+Chris Archer
+Chris Harris Jr.|chris harris jr|chris harris
+Chris Cagle|cagle
+Chris Algieri|algieri
+Chris Arreola|arreola
+Chris Myers
+Chris Tanev|tanev
+Chris Krebs|krebs
+Chris Ware
+Chris Ferguson
+Chris Boardman|boardman
+Chris Schenkel|schenkel
+Chris Lytle|lytle
+Chris Whitley
+Chris Travis
+Chris Mortensen|mort|mortensen
+Chris Paddack|paddack
+Chris Duhon|duhon
+Chris Knight
+Chris Phillips
 Chris Soules
+Chris Barber
+Chris Ivory
+Chris Hanburger|hanburger
+Chris Kunitz|kunitz
+Chris Iannetta|iannetta
+Chris DiMarco|dimarco
+Chris Chambers
 Christopher Newport
+Chris Cester
+Chris Grier
+Chris Beard|beard
+Chris Cheney
+Chris Mack
+Chris Stamey
+Chris Santos
+Chris Wilcox|wilcox
+Chris Bianco|bianco
+Chris Coghlan|coghlan
+Chris Licht|licht
+Chris Kenner
+Chris Morocco|morocco
+Chris Klemens
+Chris Cosentino|cosentino
+Chris Neil
+Christopher Parkening|parkening
+Chris Bachalo
+Chris Bandi
+Chris Holtmann|holtmann
+Chris Hoiles|hoiles
+Chris Tillman|tillman
+Chris Sembroski|sembroski
+Chris Jackson
+Chris Owings|owings
 """, ['Name a famous person or character named Chris or Christopher'], POP)
 simple('kardashian', """
 Kim Kardashian|kim
