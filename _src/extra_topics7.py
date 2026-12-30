@@ -5172,228 +5172,602 @@ Prince Alfred
 Prince Leopold
 """, ['Name a member of the British royal family (past or present)'], HIST if 'HIST' in globals() else MIX)
 simple('director', """
-Christopher Nolan|nolan
 Steven Spielberg|spielberg
+Christopher Nolan|nolan
 Martin Scorsese|scorsese
-Clint Eastwood|eastwood
 Quentin Tarantino|tarantino
+Clint Eastwood|eastwood
 Stanley Kubrick|kubrick
-Francis Ford Coppola|coppola
 James Cameron|cameron
+Francis Ford Coppola|coppola
 Tim Burton|burton
-Guy Ritchie
-David Fincher|fincher
-Ron Howard
-Woody Allen
 George Lucas|lucas
-Rob Reiner
-Ridley Scott
-Mel Brooks
 Alfred Hitchcock|hitchcock
-Denis Villeneuve|villeneuve
+Ridley Scott
+Ron Howard
+David Fincher|fincher
 Jordan Peele|peele
-J.J. Abrams|jj abrams
 Wes Anderson
-M. Night Shyamalan|shyamalan
+Guy Ritchie
+Woody Allen
 Peter Jackson
-Jon Favreau|favreau
-James Gunn
-Taika Waititi|waititi
-Sylvester Stallone
-Ben Affleck
-Mel Gibson
-Judd Apatow|apatow
-David Lynch
-Charlie Chaplin|chaplin
-Paul Thomas Anderson|pta
+J.J. Abrams|jj abrams
+Denis Villeneuve|villeneuve
+Mel Brooks
+Rob Reiner
 Greta Gerwig|gerwig
-Sam Raimi|raimi
-Guillermo del Toro|del toro
-John Hughes
-Kevin Costner
-Sofia Coppola
-Zack Snyder|snyder
+M. Night Shyamalan|shyamalan
 Spike Lee
-Tyler Perry
+Guillermo del Toro|del toro
+Judd Apatow|apatow
+John Hughes
 The Coen brothers|coen brothers|joel coen|ethan coen
-John Carpenter
-Orson Welles|welles
-Robert Zemeckis|zemeckis
+Paul Thomas Anderson|pta
+Jon Favreau|favreau
+Taika Waititi|waititi
+Sam Raimi|raimi
+Zack Snyder|snyder
+James Gunn
+Sofia Coppola
 Michael Bay
-Roman Polanski
-The Russo brothers|russo brothers
-Darren Aronofsky|aronofsky
-Kenneth Branagh|branagh
-Brian De Palma|de palma
+Robert Zemeckis|zemeckis
+David Lynch
+Tyler Perry
+Mel Gibson
+Ben Affleck
+Charlie Chaplin|chaplin
+John Carpenter
+Sylvester Stallone
+Kevin Costner
+Orson Welles|welles
 Bong Joon-ho|bong joon ho
-George Clooney
-Warren Beatty|beatty
-Robert Redford
-Steve McQueen
-Kevin Smith
+The Russo brothers|russo brothers
+Brian De Palma|de palma
+Darren Aronofsky|aronofsky
 Oliver Stone
-Spike Jonze
 Ryan Coogler|coogler
-Sam Mendes
-Penny Marshall
-Akira Kurosawa|kurosawa
-Walt Disney
-Richard Linklater|linklater
-Nora Ephron
-Adam McKay
-Kathryn Bigelow|bigelow
+Kevin Smith
 Ang Lee
+Kathryn Bigelow|bigelow
+Roman Polanski
+Spike Jonze
+Adam McKay
 Wes Craven
-John Landis
+Richard Linklater|linklater
 Baz Luhrmann|luhrmann
-The Wachowskis|wachowskis|wachowski
-Robert Eggers
-Tony Scott
+Akira Kurosawa|kurosawa
+Penny Marshall
+Sam Mendes
+Kenneth Branagh|branagh
+Nora Ephron
 Terrence Malick|malick
-Olivia Wilde
+George Clooney
+Steve McQueen
+Robert Redford
+Warren Beatty|beatty
+Damien Chazelle|chazelle
 Chris Columbus
+John Landis
 Edgar Wright
+Billy Wilder
+Chloe Zhao
+Walt Disney
+Tony Scott
+Todd Phillips
+Danny Boyle
+Alejandro Inarritu|inarritu|alejandro gonzalez inarritu
+John Ford
+Garry Marshall
+Alfonso Cuaron|cuaron
+Mike Nichols
 Matt Reeves
 Joss Whedon|whedon
-Chloe Zhao
-Damien Chazelle|chazelle
-Ari Aster
-Yorgos Lanthimos|lanthimos
-Alejandro Inarritu|inarritu|alejandro gonzalez inarritu
-Danny Boyle
-Mike Nichols
-Werner Herzog|herzog
-Alfonso Cuaron|cuaron
-Billy Wilder
 Sidney Lumet|lumet
-Michael Mann
-David Cronenberg|cronenberg
-Garry Marshall
-Bryan Singer
-John Ford
-Cameron Crowe|crowe
-Todd Phillips
-Steven Soderbergh|soderbergh
-Pedro Almodovar|almodovar
-Hayao Miyazaki|miyazaki
+Robert Eggers
+The Wachowskis|wachowskis|wachowski
 Gore Verbinski
 Nancy Meyers
-William Friedkin|friedkin
-Sydney Pollack|pollack
-Mike Flanagan
-John Huston|huston
-Harold Ramis
+Yorgos Lanthimos|lanthimos
+Ari Aster
+Bryan Singer
 Cecil B. DeMille|demille
-Buster Keaton
-Jim Jarmusch
+Pedro Almodovar|almodovar
+Cameron Crowe|crowe
+William Friedkin|friedkin
+David Cronenberg|cronenberg
+Michael Mann
 Gus Van Sant
-Elia Kazan|kazan
+Jim Jarmusch
+Sydney Pollack|pollack
+Frank Capra|capra
+Olivia Wilde
 Rian Johnson
-James Wan|wan
+Werner Herzog|herzog
+Steven Soderbergh|soderbergh
 George Miller
 Robert Altman|altman
-Frank Capra|capra
-Joe Wright
-John Waters
+John Huston|huston
 Peter Farrelly|farrelly brothers
-Lars von Trier|von trier
-Zach Cregger|cregger
-Ingmar Bergman|bergman
+Joe Wright
+Elia Kazan|kazan
+Angelina Jolie
+Harold Ramis
+John Krasinski
+Sean Penn
+Buster Keaton
 Milos Forman
-Park Chan-wook|park chan wook
-Sergio Leone|leone
-Paul Feig|feig
-Barry Levinson|levinson
+Jodie Foster
+Ben Stiller
+Denzel Washington
+Barbra Streisand
+Bradley Cooper
+Hayao Miyazaki|miyazaki
+Elizabeth Banks
 Ava DuVernay|duvernay
-Terry Gilliam|gilliam
-Antoine Fuqua|fuqua
-Andrei Tarkovsky|tarkovsky
-Noah Baumbach|baumbach
-John Woo
-Shawn Levy|levy
-Barry Jenkins
-Phil Lord and Chris Miller|lord and miller
+Danny DeVito
+Paul Feig|feig
+Seth Rogen and Evan Goldberg|seth rogen|evan goldberg
+Seth MacFarlane
+Sergio Leone|leone
+Jonah Hill
+Barry Levinson|levinson
+Mike Flanagan
+Mira Nair
+Bo Burnham
+Richard Attenborough
+Lars von Trier|von trier
+Ingmar Bergman|bergman
+Gene Wilder
+Zach Braff
+Tim Robbins
+James Wan|wan
+Luc Besson
+Leonard Nimoy
 Jonathan Demme|demme
+Park Chan-wook|park chan wook
 Joe Dante
-Emerald Fennell|fennell
-Wong Kar-wai|wong kar wai
-Jean-Luc Godard|godard
+Barry Jenkins
+Regina King
+Jim Henson
+Jerry Lewis
+John Woo
+Trey Parker
+Brett Ratner
+John Waters
+Rob Zombie
+Travis Knight
+Martin McDonagh
+Andrei Tarkovsky|tarkovsky
+John Cassavetes
 Ivan Reitman
-Patty Jenkins
-Luca Guadagnino|guadagnino
+S. S. Rajamouli|ss rajamouli|rajamouli
 George Romero|romero|george a. romero
-Charlie Kaufman
+Bob Fosse
 Tobe Hooper
-Alex Garland|garland
-David O. Russell|david o russell
-Wim Wenders|wenders
+Jean-Luc Godard|godard
+Albert Brooks
+Pier Paolo Pasolini
+Gene Kelly
+Eli Roth
+Wong Kar-wai|wong kar wai
+Terry Gilliam|gilliam
+Carl Reiner
+Noah Baumbach|baumbach
+Emerald Fennell|fennell
+Tommy Wiseau
+Mike Judge
+Clive Barker
 Federico Fellini|fellini
-David Lean|lean
+Robert Rodriguez
+Luca Guadagnino|guadagnino
+Satyajit Ray
 Sam Peckinpah|peckinpah
-Paul Verhoeven|verhoeven
-Peter Weir|weir
+Frank Oz
+Wim Wenders|wenders
+Antoine Fuqua|fuqua
+David Lean|lean
+Nicolas Winding Refn
+David Robert Mitchell
+Matthew Vaughn
+Zach Cregger|cregger
+Taylor Hackford
+Charlie Kaufman
+Ken Russell
+Don Bluth
 Howard Hawks|hawks
-Tom Hooper
-Sean Baker
+Ti West
+David O. Russell|david o russell
+Jennifer Lee
+Shawn Levy|levy
+Oz Perkins|osgood perkins
 Fritz Lang
-D.W. Griffith|dw griffith
-John Singleton|singleton
+Paul Schrader
+Peter Weir|weir
+Sarah Polley
+Peter Bogdanovich
+Phil Lord and Chris Miller|lord and miller
 William Wyler|wyler
+Joel Schumacher
+D.W. Griffith|dw griffith
+Peter Berg
+Tony Gilroy
+Patty Jenkins
+Paul Verhoeven|verhoeven
+Sean Baker
+Vincente Minnelli
+Kenny Ortega
 Francois Truffaut|françois truffaut|truffaut
-Duncan Jones
-Renny Harlin
+David Ayer
+Leni Riefenstahl
+Blake Edwards
+Howard Deutch
+Armando Iannucci
+Harmony Korine
+Tom Hooper
+Alex Garland|garland
+Richard Curtis
+Nicholas Meyer
 The Safdie Brothers|safdie brothers|josh safdie|benny safdie
-Hal Ashby|ashby
-Brad Bird
-John Lasseter|lasseter
+Louis Malle
+Cary Joji Fukunaga|cary fukunaga
 Alexander Payne|payne
-Roland Emmerich|emmerich
+Frank Darabont
+Satoshi Kon
+Renny Harlin
+Gaspar Noé|gaspar noe
+Alejandro Jodorowsky|jodorowsky
+John Singleton|singleton
 Luis Bunuel|buñuel|bunuel
-Wolfgang Petersen|petersen
 Yasujiro Ozu|ozu
-Destin Daniel Cretton
-Victor Fleming
-George Cukor|cukor
+Roland Emmerich|emmerich
+Drew Goddard
+James L. Brooks|james l brooks
+David Lowery
+Hal Ashby|ashby
+Ed Wood
+Jonathan Glazer
+Shane Black
+Genndy Tartakovsky
+Mike Leigh
+Makoto Shinkai
+Uwe Boll
+Francis Lawrence
 Bernardo Bertolucci|bertolucci
-Hirokazu Kore-eda|kore-eda|koreeda
+Elaine May
+Wolfgang Petersen|petersen
+Brad Bird
+McG
+Dario Argento
+Takeshi Kitano
+John Lasseter|lasseter
+Paweł Pawlikowski|pawel pawlikowski
+Duncan Jones
+Lorene Scafaria
+Hideaki Anno
 Zhang Yimou
-Carol Reed
+Hirokazu Kore-eda|kore-eda|koreeda
+Danny and Michael Philippou|the philippou brothers|philippou brothers
+Michael Haneke
+Roger Corman
+Mario Van Peebles
+Boots Riley
+Leigh Whannell
+Martin Campbell
+Ken Loach
+Roberto Rossellini
+Rob Cohen
+Michael Cimino
+Destin Daniel Cretton
 Celine Song
-Michael Curtiz|curtiz
-John McTiernan|mctiernan
+Jason Reitman
 The Daniels|daniels|daniel kwan|daniel scheinert
-David Leitch|leitch
-Ernst Lubitsch|lubitsch
-Jay Roach
+Jared Hess
+Mark Rydell
+Christopher McQuarrie
+John Boorman
+Ben Wheatley
+Carol Reed
+Roberto Benigni
+John McTiernan|mctiernan
+Joachim Trier
+Victor Fleming
+Akiva Schaffer
+John Milius
 Richard Donner|donner
-Andrew Stanton|stanton
+David Yates
+Jay Roach
+Takashi Miike
+George Cukor|cukor
+Otto Preminger
+David Leitch|leitch
 Joseph Kosinski|kosinski
-Sergei Eisenstein|eisenstein
+Lee Tamahori
+Henry Selick
+Richard Benjamin
+Lawrence Kasdan
+Gordon Parks
+Andrew Stanton|stanton
+Michael Showalter
+Tom McCarthy
 Michelangelo Antonioni|antonioni
-Powell and Pressburger|michael powell
-Paolo Sorrentino|sorrentino
-Jane Campion|campion
+Sergei Eisenstein|eisenstein
+Rainer Werner Fassbinder|fassbinder
+Nicholas Stoller
+Andrew Niccol
+Dan Trachtenberg
+Agnès Varda|agnes varda
+Fernando Meirelles
+Fede Álvarez|fede alvarez
+Isao Takahata
 Chad Stahelski|stahelski
+Craig Gillespie
+Russ Meyer
 James Mangold|mangold
-Vittorio De Sica|de sica
+Richard Kelly
+David Wain
+Catherine Hardwicke
+Adam Wingard
 Doug Liman
+Michael Curtiz|curtiz
+John Frankenheimer
+Marc Webb
+Paolo Sorrentino|sorrentino
+Jeremy Saulnier
+Stephen Sommers
 Gareth Edwards
+Jane Campion|campion
+Walter Hill
 Todd Field
+Norman Jewison
+David Gordon Green
+Alan J. Pakula|alan pakula
+Andy Muschietti
+Michel Gondry
+Amy Heckerling
 Brady Corbet|corbet
-Tim Miller
-Todd Haynes|haynes
+Dennis Dugan
+Krzysztof Kieślowski|kieslowski|krzysztof kieslowski
+Edward Zwick
+Miranda July
 Paul Greengrass|greengrass
-Nia DaCosta|dacosta
+Michael Apted
+Mike Newell
+Wes Ball
+Erich von Stroheim
+Joseph L. Mankiewicz|joseph mankiewicz
+Melvin Van Peebles
+Ruben Östlund|ruben ostlund
+Gareth Evans
+Alan Parker
+Larry Clark
+Chris Sanders
+Don Siegel
+Luchino Visconti
+Adrian Lyne
+Todd Haynes|haynes
+Marc Forster
+Brad Silberling
+Nick Park
 Neill Blomkamp|blomkamp
+Ernst Lubitsch|lubitsch
+Adam Shankman
+Nia DaCosta|dacosta
+Stanley Donen
+S. Craig Zahler|s craig zahler
+Derek Jarman
 Barry Sonnenfeld|sonnenfeld
+Lynne Ramsay
+Joe Johnston
+The Hughes Brothers|hughes brothers|albert hughes
+Abbas Kiarostami
 Jon M. Chu|jon m chu|jon chu
+Todd Solondz
 Justin Lin
+Jafar Panahi
+Charlotte Wells
+Parker Finn
+Marielle Heller
+Nicolas Roeg
 Lee Daniels
+Jon Watts
+Scott Derrickson
+Powell and Pressburger|michael powell
+Jacques Tati
+Shane Meadows
+Rob Marshall
+Philip Kaufman
+Robert Wise
+Neil Jordan
+Xavier Dolan
+Robert Bresson
+Jean-Pierre Jeunet
+Mike Mills
+Gary Ross
+Andrew Dominik
+Vittorio De Sica|de sica
+Tony Kaye
+Louis Leterrier
+Claire Denis
 F. Gary Gray|f gary gray
-Jan de Bont|de bont
+Mamoru Hosoda
+Rupert Wyatt
+Stephen Frears
+John Schlesinger
+Gavin O'Connor
+Karyn Kusama
+Nicholas Ray
+Alex Proyas
+Irvin Kershner
+Arthur Penn
+Jake Kasdan
+Mary Harron
+Curtis Hanson
+Éric Rohmer|eric rohmer
+John Sturges
+Stanley Kramer
+George Roy Hill
+Richard Brooks
 Pete Docter|docter
+Chris Weitz
+Jan de Bont|de bont
+Peter Greenaway
+Asghar Farhadi
+John Badham
+Roland Joffé|roland joffe
+Jean Renoir
+Colin Trevorrow
+Joe Carnahan
+Jean-Marc Vallée|jean-marc vallee
+Bobby Farrelly
+Greg Mottola
 Gina Prince-Bythewood|gina prince bythewood
+Bennett Miller
+F. W. Murnau|fw murnau|murnau
+Thomas Vinterberg
+Penelope Spheeris
+Paul Mazursky
+Herbert Ross
+Hal Needham
 Coralie Fargeat|fargeat
+Neil Marshall
+Ishirō Honda|ishiro honda
+Céline Sciamma|celine sciamma
+Betty Thomas
+Kelly Reichardt
+Josh Trank
+Lucio Fulci
+Jeff Nichols
+Atom Egoyan
+Malcolm D. Lee|malcolm lee
+Robert Aldrich
+Bill Condon
+Preston Sturges
+David F. Sandberg|david sandberg
+Kasi Lemmons
+Julia Ducournau
+Justin Kurzel
+J. A. Bayona|ja bayona
+Fred Zinnemann
+Simon West
+Andrew Davis
+Peyton Reed
+Joe Cornish
+Raja Gosnell
+King Vidor
+Peter Segal
+Michael Winterbottom
+Kogonada
+Terence Young
+Jim Sheridan
+Paul Weitz
+Emma Seligman
+Andrzej Wajda
+Samuel Fuller
+Alejandro Amenábar|alejandro amenabar
+Andrea Arnold
+Tom Shadyac
+James Foley
+Tom Tykwer
+Chuck Russell
+Phillip Noyce
+Julie Taymor
+Guy Hamilton
+Tim Story
+Alexandre Aja
+Robert Mulligan
+Kevin Reynolds
+Jon Turteltaub
+Douglas Sirk
+Mario Bava
+Busby Berkeley
+Tim Miller
+George Stevens
+John Michael McDonagh
+Carlos Saura
+Chen Kaige
+Kenji Mizoguchi
+Whit Stillman
+Raoul Walsh
+Hugh Hudson
+Stuart Gordon
+Giuseppe Tornatore
+Lulu Wang
+Roger Donaldson
+Mimi Leder
+John Glen
+William Castle
+Bruce Beresford
+Lindsay Anderson
+Leos Carax
+David Slade
+Richard Marquand
+Walter Salles
+Susanne Bier
+Bob Rafelson
+Anthony Mann
+Jacques Audiard
+Stephen Daldry
+Roger Spottiswoode
+Alain Resnais
 Lee Unkrich
+Sean S. Cunningham|sean cunningham
+Anna Boden and Ryan Fleck|ryan fleck|anna boden
+Robert Benton
+Jennifer Kent
+Alan Taylor
+John Dahl
+Agnieszka Holland
+Chris Buck
+Carl Theodor Dreyer
+Phil Alden Robinson
+Sergio Corbucci
+Barbet Schroeder
+William A. Wellman|william wellman
+Lewis Gilbert
+Franklin J. Schaffner|franklin schaffner
+Hal Hartley
+Domee Shi
+Rose Glass
+Neil Burger
+Josef von Sternberg
+Dean DeBlois
+Frank Coraci
+Mick Jackson
+David Dobkin
+Andy Tennant
+Reginald Hudlin
+P. J. Hogan|pj hogan
+Trey Edward Shults
+Mick Garris
+Pablo Larraín|pablo larrain
+Carl Franklin
+Dominic Sena
+Lenny Abrahamson
+Stephen Herek
 Cord Jefferson
+Niki Caro
+Budd Boetticher
+Terence Davies
+Martha Coolidge
+Shaka King
+Leo McCarey
+Herschell Gordon Lewis
+Brian Levant
+Michael Caton-Jones
+Lucrecia Martel
+Kimberly Peirce
+Lisa Cholodenko
+Charles Burnett
+Frank Borzage
+Julie Dash
+Debra Granik
+Harold Becker
+Jon Amiel
+Les Mayfield
+Joel Zwick
+Gillian Armstrong
+Dee Rees
+Cate Shortland
+Denys Arcand
+Randa Haines
 """, ['Name a famous movie director'], TV_)
