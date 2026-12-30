@@ -366,121 +366,694 @@ Cheese Roll|porto's cheese roll
 """, ['Name a kind of doughnut or breakfast pastry'], FOOD)
 simple('museum', """
 The Louvre|louvre
-The Metropolitan Museum of Art|the met|met|metropolitan museum
 The Smithsonian|smithsonian
+The Metropolitan Museum of Art|the met|met|metropolitan museum
 The British Museum|british museum
-Rock and Roll Hall of Fame|rock hall|rock and roll hall of fame and museum
-The Guggenheim|guggenheim
-Museum of Modern Art|moma
 Museum of Natural History (New York)|american museum of natural history|natural history museum|museum of natural history
-9/11 Memorial & Museum|9 11 museum|911 museum|september 11 museum
-Baseball Hall of Fame|cooperstown|national baseball hall of fame
-Madame Tussauds|wax museum|madame tussauds wax museum
+Museum of Modern Art|moma
+The Guggenheim|guggenheim
 National Air and Space Museum|air and space|air and space museum
 Art Institute of Chicago|art institute
-The Prado|prado
-The Uffizi|uffizi|uffizi gallery
-Musée d'Orsay|musee dorsay|orsay|dorsay
+Rock and Roll Hall of Fame|rock hall|rock and roll hall of fame and museum
 Vatican Museums|vatican museum|vatican|sistine chapel
-Ripley's Believe It or Not|ripleys
+9/11 Memorial & Museum|9 11 museum|911 museum|september 11 museum
 The Field Museum|field museum
-National Gallery of Art|national gallery
-Anne Frank House|anne frank museum|anne frank
 Holocaust Museum|us holocaust memorial museum|holocaust memorial museum
-Victoria and Albert Museum|v and a|victoria and albert
-The Getty|getty|getty center|getty museum
-Tate Modern|tate
-Museum of Science and Industry (Chicago)|museum of science and industry
+Baseball Hall of Fame|cooperstown|national baseball hall of fame
+Madame Tussauds|wax museum|madame tussauds wax museum
+National Gallery of Art|national gallery
 Smithsonian Natural History Museum|national museum of natural history
-Graceland
-Rijksmuseum
-Natural History Museum (London)|natural history museum london
-Pro Football Hall of Fame|football hall of fame|canton
-The Intrepid|intrepid|intrepid museum
-American History Museum|national museum of american history|museum of american history
-Philadelphia Museum of Art|philadelphia art museum|rocky steps
-Basketball Hall of Fame|naismith hall of fame
+Ripley's Believe It or Not|ripleys
+The Getty|getty|getty center|getty museum
+The Uffizi|uffizi|uffizi gallery
+The Prado|prado
+Musée d'Orsay|musee dorsay|orsay|dorsay
+Museum of Science and Industry (Chicago)|museum of science and industry
+Anne Frank House|anne frank museum|anne frank
+Tate Modern|tate
 National Museum of African American History and Culture|african american history museum|african american museum|nmaahc
-Mount Vernon
 Van Gogh Museum|van gogh
-Kennedy Space Center|kennedy space center visitor complex
-The Hermitage|hermitage
-Monticello
-Udvar-Hazy Center|udvar hazy
-The Alamo|alamo
+American History Museum|national museum of american history|museum of american history
+The Intrepid|intrepid|intrepid museum
+Philadelphia Museum of Art|philadelphia art museum|rocky steps
+Rijksmuseum
+Victoria and Albert Museum|v and a|victoria and albert
+Natural History Museum (London)|natural history museum london
 LACMA|los angeles county museum of art
-Ellis Island|ellis island museum
-La Brea Tar Pits|tar pits
-Palace of Versailles|versailles
-Museum of Fine Arts, Boston|mfa|museum of fine arts
+Udvar-Hazy Center|udvar hazy
 The Franklin Institute|franklin institute
-Virginia Museum of Fine Arts|vmfa
-Topkapi Palace|topkapi
-The Henry Ford|henry ford museum|greenfield village
-Museum of the Bible|bible museum
+Pro Football Hall of Fame|football hall of fame|canton
+Graceland
+Museum of Fine Arts, Boston|mfa|museum of fine arts
+Basketball Hall of Fame|naismith hall of fame
 Acropolis Museum
-The Cloisters|cloisters
-Country Music Hall of Fame
-Science Museum of Virginia|science museum
-Colonial Williamsburg|williamsburg
-de Young Museum|de young
+Kennedy Space Center|kennedy space center visitor complex
+Museum of the Bible|bible museum
 International Spy Museum|spy museum
-The Frick|frick|frick collection
-Newseum
+Mount Vernon
+The Alamo|alamo
+Monticello
+de Young Museum|de young
+The Henry Ford|henry ford museum|greenfield village
 Academy Museum of Motion Pictures|academy museum
-The Mob Museum|mob museum
-Guggenheim Bilbao|bilbao
-National Portrait Gallery|portrait gallery
+Country Music Hall of Fame
+Newseum
+Virginia Museum of Fine Arts|vmfa
 SFMOMA|san francisco museum of modern art
-Griffith Observatory
-The Whitney|whitney
+Colonial Williamsburg|williamsburg
+The Mob Museum|mob museum
 National WWII Museum|world war 2 museum|wwii museum|world war ii museum
 The Broad|broad
-California Academy of Sciences|academy of sciences
-American Civil War Museum|civil war museum|museum of the confederacy|tredegar
-Museum of Ice Cream
-Yad Vashem
-Centre Pompidou|pompidou
-Georgia Aquarium
 Exploratorium
+HMS Victory
+Battleship Missouri Memorial|uss missouri
+California Academy of Sciences|academy of sciences
+Winchester Mystery House
+HMS Belfast
+Bletchley Park
+Cutty Sark
+Tuol Sleng Genocide Museum|tuol sleng|s-21
 National Museum of the Marine Corps|marine corps museum
+Roman Baths
 Hirshhorn Museum|hirshhorn
-Museum of Science (Boston)|museum of science|boston museum of science
-National Civil Rights Museum|civil rights museum|lorraine motel
-Mütter Museum|mutter museum
+Morgan Library & Museum|the morgan library|morgan library
+Ark Encounter
+Meow Wolf
+SS Great Britain
+Ellis Island|ellis island museum
+The Cloisters|cloisters
+House on the Rock
+The Frick|frick|frick collection
+Ford's Theatre
+Museum of Innocence
+Templo Mayor Museum
+Isabella Stewart Gardner Museum|gardner museum
 Institute for Contemporary Art (VCU)|ica|vcu ica
 Edgar Allan Poe Museum|poe museum
-Pergamon Museum|pergamon
-The Valentine|valentine museum
-Children's Museum of Richmond|childrens museum|childrens museum of richmond
-Crystal Bridges
+Hockey Hall of Fame
+City Museum
+Ronald Reagan Presidential Library|reagan library
+Eastern State Penitentiary
+Mütter Museum|mutter museum
+National Civil Rights Museum|civil rights museum|lorraine motel
+National Museum of the U.S. Air Force|air force museum
+Royal Academy of Arts
+Kunsthistorisches Museum
+Royal Observatory Greenwich|royal observatory
+La Brea Tar Pits|tar pits
+City of Arts and Sciences
+National Palace Museum
+Imperial War Museum
+Getty Villa
+Louvre Abu Dhabi
+Capitoline Museums
+Galleria Borghese|borghese gallery
+American Civil War Museum|civil war museum|museum of the confederacy|tredegar
+Vasa Museum|vasamuseet
+Kilmainham Gaol
+Grand Palais
+Tate Britain
+Tower of David Museum
+Museum of Science (Boston)|museum of science|boston museum of science
+Rothko Chapel
+Wallace Collection
+Ashmolean Museum|ashmolean
+Taliesin West
+Griffith Observatory
+Palace of Versailles|versailles
+Beamish Museum|beamish
+Topkapi Palace|topkapi
+Palacio de Bellas Artes
+Georgia Aquarium
+College Football Hall of Fame
+Museum Island
+The Huntington|huntington library
+Thyssen-Bornemisza Museum|thyssen
 Space Center Houston
-Brooklyn Museum
+Frida Kahlo Museum|casa azul
+Evergreen Aviation & Space Museum|evergreen aviation museum
+Titanic Belfast
+Museum of Pop Culture|mopop|emp museum
+Oklahoma City National Memorial|oklahoma city national memorial & museum
+Mozart's Birthplace|mozarts geburtshaus
+Crystal Bridges
+Vizcaya Museum and Gardens|vizcaya
+Richard Nixon Presidential Library|nixon library
+Mauritshuis
+USS Midway Museum|uss midway
+National Museum of Anthropology|museo nacional de antropología
+National Museum of Korea
 The Barnes Foundation|barnes
+Kelvingrove Art Gallery and Museum|kelvingrove
+Churchill War Rooms
+The Whitney|whitney
+George W. Bush Presidential Center|bush library
+Musée de l'Orangerie|orangerie
+Museo Soumaya
+Brooklyn Museum
 World of Coca-Cola|world of coke|coca cola museum
-Reina Sofía|reina sofia
-Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
-Royal Ontario Museum|rom
+National Railway Museum
+Galleria dell'Accademia|accademia gallery|accademia
+Museum of Ice Cream
+Louisiana Museum of Modern Art|louisiana museum
+Ny Carlsberg Glyptotek|glyptotek
+Museum of the Future
+Palace Museum
+Schindler's Factory|oskar schindler's enamel factory
+Creation Museum
+Motown Museum|hitsville u.s.a.
+Guggenheim Bilbao|bilbao
+Australian War Memorial
+Centre Pompidou|pompidou
 Jamestown Settlement|jamestown
+Dalí Theatre-Museum|dali theatre and museum|dali museum figueres
+Pergamon Museum|pergamon
+Harry S. Truman Library|truman library
+Musée de Cluny|cluny museum
+National Archaeological Museum, Athens|national archaeological museum
+Museum of Flight
+Naples National Archaeological Museum|national archaeological museum naples
+Cleveland Museum of Art
+Sir John Soane's Museum|soane museum
+National Museum of Scotland
+Topography of Terror
+Altes Museum
+Miniatur Wunderland
+Tretyakov Gallery
+Detroit Institute of Arts|dia
+Computer History Museum
+Yad Vashem
+Fondation Louis Vuitton
+MONA|museum of old and new art
+Science Museum of Virginia|science museum
+Neues Museum
 Petersen Automotive Museum|petersen
-National Archives|archives
+Albertina
+Ghibli Museum
+Riverside Museum
+War Remnants Museum
+Winterthur
+Deutsches Museum
+Tokyo National Museum
+Alte Pinakothek
+Royal Ontario Museum|rom
+Kröller-Müller Museum|kroller-muller
+Peggy Guggenheim Collection
+Clinton Presidential Center|clinton library
+Petit Palais
+Pima Air & Space Museum
+Egyptian Museum (Cairo)|egyptian museum|grand egyptian museum
+Walters Art Museum
 Shedd Aquarium
+Royal Tyrrell Museum
+Pushkin Museum
+Frost Science Museum|frost museum of science
+Indian Museum
+Morse Museum
+Munch Museum|munch
+Ernest Hemingway Home|hemingway house
+Milwaukee Art Museum
+The Hermitage|hermitage
+Legion of Honor
 The Dalí Museum|dali museum|dali
+Istanbul Archaeology Museums
+California Science Center
+Musée Rodin|rodin museum paris
+Smithsonian American Art Museum
+LBJ Presidential Library|lbj library
+Musée Marmottan Monet|marmottan
+Jim Thompson House
+War Memorial of Korea
+Reina Sofía|reina sofia
+Te Papa|museum of new zealand te papa tongarewa
+Museum of London|london museum
+House of Terror
+Chhatrapati Shivaji Maharaj Vastu Sangrahalaya|prince of wales museum
+Museum of Jurassic Technology
+Nikola Tesla Museum
 Museum of Sex
-Auschwitz-Birkenau Memorial and Museum|auschwitz
+National Museum, New Delhi|national museum of india
+Charles H. Wright Museum
+National Museum of China
+National Gallery of Victoria|ngv
+Salar Jung Museum
+Ontario Science Centre
+National Maritime Museum
+Plimoth Patuxet|plimoth plantation
+Bargello
+Art Gallery of Ontario|ago
+Guinness Storehouse
 National Museum of Anthropology (Mexico City)|museum of anthropology
-Museum of the American Revolution|american revolution museum
-Nauticus
+National WWI Museum|national world war i museum
+Norman Rockwell Museum
+Cooper Hewitt|cooper hewitt, smithsonian design museum
+Ringling Museum|the ringling|john and mable ringling museum of art
+Musée Carnavalet|carnavalet
+Sun Studio
+Scottish National Gallery|national galleries of scotland
+Auschwitz-Birkenau Memorial and Museum|auschwitz
+Benesse Art Site|naoshima
+Hiroshima Peace Memorial Museum
+National Museum (Prague)|national museum prague
+Nelson-Atkins Museum of Art|nelson-atkins
+Alte Nationalgalerie
+Black Country Living Museum
+National Museum of the American Indian
+MNAC|museu nacional d'art de catalunya
+National Gallery of Canada
+NASCAR Hall of Fame
+National Mississippi River Museum
+Museo di Capodimonte|capodimonte
+Muséum national d'histoire naturelle|natural history museum paris
+Negro Leagues Baseball Museum
+Gallerie dell'Accademia
+Fitzwilliam Museum
+New-York Historical Society|new york historical society
+The Beatles Story
+Museum of Islamic Art, Doha|museum of islamic art
+Bode Museum
+Kimbell Art Museum
+Stedelijk Museum|stedelijk
+Clark Art Institute|the clark
+Harvard Art Museums|fogg museum
+National Cowboy & Western Heritage Museum|national cowboy hall of fame
+Russian Museum
 Corning Museum of Glass|corning
+Serpentine Galleries
+MoMA PS1
+MAXXI
+Adler Planetarium
+Canadian Museum of History
+Naturhistorisches Museum|natural history museum vienna
+Museo Nazionale Romano|national roman museum
+São Paulo Museum of Art|masp
+Art Gallery of New South Wales
+Muhammad Ali Center
+Courtauld Gallery
 The Strong National Museum of Play|museum of play|strong museum
+Royal Museums of Fine Arts of Belgium
+London Transport Museum
+Kunstmuseum Basel
+Museu Picasso|picasso museum barcelona
+Museo Egizio|egyptian museum of turin
+Aga Khan Museum
+Natural History Museum of Los Angeles County|natural history museum of la
+Pinacoteca di Brera|brera
+Skansen
+Museum of Fine Arts, Houston|mfah
+Mark Twain House
+Musée de l'Armée|les invalides
+National Naval Aviation Museum
+National Museum of Iraq|iraq museum
+Horniman Museum
+National Museum of the Philippines
+Whitney Plantation
+Carnegie Museum of Natural History
+National Gallery of Ireland
+Norton Simon Museum
+Musée du quai Branly|quai branly
+Walt Disney Family Museum
+Saatchi Gallery
+Mercedes-Benz Museum
+Auckland War Memorial Museum|auckland museum
+B&O Railroad Museum
+Gulbenkian Museum|calouste gulbenkian museum
+Minneapolis Institute of Art|mia
+Molly Brown House
+Albright-Knox Art Gallery|buffalo akg art museum
+Saint Louis Art Museum
+Asian Art Museum
+The Phillips Collection|phillips collection
+Museum of Tolerance
+Musée Fabre
+M+
+Warsaw Uprising Museum
+Wright Brothers National Memorial
 High Museum of Art|high museum
-Chrysler Museum of Art|chrysler museum
-Mariners' Museum|mariners museum
+Mystic Seaport
+Wellcome Collection
+Wadsworth Atheneum
+Palais de Tokyo
+Jewish Museum Berlin
+Titan Missile Museum
+Pitt Rivers Museum
 Tenement Museum
-Virginia Aquarium
-Virginia Museum of History & Culture|virginia historical society|virginia museum of history and culture
+Powerhouse Museum
+Kunsthalle Hamburg|hamburger kunsthalle
+Denver Art Museum
+Kremlin Armoury|armoury chamber
+Yale University Art Gallery
 Israel Museum
+Burrell Collection
+Sixth Floor Museum|the sixth floor museum at dealey plaza
+The Valentine|valentine museum
+Museum of the Moving Image
+Kunsthaus Zürich|kunsthaus zurich
+National Gallery of Australia
+Museum of Tomorrow|museu do amanhã
+Fram Museum
+Dulwich Picture Gallery
+Royal Armouries
+Old Sturbridge Village
+Houston Museum of Natural Science
+Montreal Museum of Fine Arts
+Heraklion Archaeological Museum
+Pearl Harbor National Memorial|uss arizona memorial
+Penn Museum
+V&A Dundee
+Shanghai Museum
+Menil Collection|the menil
+Bishop Museum
+Museum of Contemporary Art, Los Angeles|moca
+Nauticus
+Mass MoCA|massachusetts museum of contemporary art
+Children's Museum of Richmond|childrens museum|childrens museum of richmond
+Cosmosphere
+Science World
+Design Museum
+POLIN Museum
+BMW Museum
+National Museum of Ireland
+Perot Museum|perot museum of nature and science
+Louisville Slugger Museum|louisville slugger museum & factory
+Jorvik Viking Centre|jorvik
+Museo Tamayo
+Museo Nacional de Bellas Artes
+National Archives|archives
+St Fagans National Museum of History|st fagans
+Museum of Broken Relationships
+Storm King Art Center
+Toledo Museum of Art
+Indianapolis Museum of Art|newfields
+Georgia O'Keeffe Museum
+Royal Museum for Central Africa|africa museum
+National Museum of Qatar
+National Building Museum
+Canadian War Museum
+Peabody Essex Museum
+New Museum
+The Lowry
+Fotografiska
+Städel|stadel museum|städel museum
+Museo del Oro|gold museum
+National Museum of Nature and Science
+Green Vault|grünes gewölbe
+National Football Museum
+Australian Museum
+Museum of the City of New York
+Peabody Museum of Natural History|yale peabody museum
+DDR Museum
+National Corvette Museum
+Renwick Gallery
+Canadian Museum for Human Rights
+Museum of Fine Arts (Budapest)|budapest museum of fine arts
+Children's Museum of Indianapolis|the children's museum of indianapolis
+National Museum Cardiff
+Sherlock Holmes Museum
+Dia Beacon
+Boijmans Van Beuningen|museum boijmans van beuningen
+Ulster Museum
+National Gallery Singapore
+Museum Ludwig
+Leopold Museum
+National Museum of the Pacific War
+Hammer Museum
+Walker Art Gallery
+National Museum of Denmark
+Museum of Anatolian Civilizations
+Andy Warhol Museum|the andy warhol museum|warhol museum
+Leeum
+Oxford University Museum of Natural History
+Museum of the American Revolution|american revolution museum
+Musée Guimet|guimet
+Musée Picasso|picasso museum
+Kon-Tiki Museum
+Chihuly Garden and Glass
+Kunstkamera
+Dallas Museum of Art
+Mary Rose Museum|mary rose
+National Constitution Center
+NEMO Science Museum|nemo
+Noguchi Museum
+Ironbridge Gorge Museum
+Chrysler Museum of Art|chrysler museum
+San Diego Air & Space Museum
+teamLab Planets
+Edo-Tokyo Museum
+Miho Museum
+Benaki Museum
+Bangkok National Museum
+Museum of the Rockies
+ABBA The Museum|abba museum
+Musée Grévin|grevin
+Bata Shoe Museum
+Nagasaki Atomic Bomb Museum
+Tate St Ives
+Lahore Museum
+Harley-Davidson Museum
+Shelburne Museum
+COSI
+Chester Beatty Library|chester beatty
+Moco Museum
+Science and Industry Museum|museum of science and industry manchester
+National Museum of Iran
+National Museum of Indonesia
+MAS
+Seattle Art Museum|sam
+German Historical Museum|deutsches historisches museum
+Spam Museum
+ArtScience Museum
+Baltimore Museum of Art
+Mariners' Museum|mariners museum
+Melbourne Museum
+Milwaukee Public Museum
+Musée Jacquemart-André|jacquemart-andre
+Walker Art Center
+Canadian Museum of Nature
+Neon Museum|the neon museum
+Neue Pinakothek
+Fondation Beyeler
+Cincinnati Art Museum
+Philbrook Museum
+Pérez Art Museum Miami|pamm|perez art museum
+Musée d'Unterlinden|unterlinden museum
+Musée Matisse
+Musée Mécanique|musee mecanique
+Museo Arqueológico Nacional|national archaeological museum of spain
+Big Pit National Coal Museum|big pit
+Bayeux Tapestry Museum|bayeux museum
+Cité des Sciences et de l'Industrie|cite des sciences
+Kunstmuseum Den Haag
+Ateneum
+Institute of Contemporary Art, Boston|ica boston
+Mill City Museum
+Autry Museum|autry museum of the american west
+Please Touch Museum
+Norwegian Museum of Cultural History|norsk folkemuseum
+Vancouver Art Gallery
+Tel Aviv Museum of Art
+Jewish Museum
+Rodin Museum
+Royal BC Museum|royal british columbia museum
+EPIC The Irish Emigration Museum|epic museum
+Serralves
+Hungarian National Museum
+Denver Museum of Nature & Science|denver museum of nature and science
+Studio Museum in Harlem
+OMSI|oregon museum of science and industry
+National Portrait Gallery|portrait gallery
+Inhotim
+National Museum of Women in the Arts
+Fundació Joan Miró|joan miro foundation
+Rembrandt House Museum|rembrandthuis
+Portland Art Museum
+Chichu Art Museum
+National Museum of Australia
+Nezu Museum
+Mori Art Museum
+Fernbank Museum
+Museo Picasso Málaga|picasso museum malaga
+Musée des Confluences
+Lenbachhaus
+Porsche Museum
+Cleveland Museum of Natural History
+Chicago History Museum
+Blanton Museum of Art
+National Museum of Singapore
+Hagley Museum
+Cosmonautics Museum|memorial museum of cosmonautics
+Carnegie Museum of Art
+Maritime Museum of the Atlantic
+Charles Dickens Museum
+Buffalo Bill Center of the West
+Pointe-à-Callière|pointe-a-calliere
+Yorkshire Sculpture Park
+Museo Larco
+Plantin-Moretus Museum
+Museum of Contemporary Art Chicago|mca chicago
+Zeitz MOCAA
+Nairobi National Museum
+World Museum
+Bauhaus Museum
+Amon Carter Museum
+North Carolina Museum of Art
+National Art Center, Tokyo|national art center
+RISD Museum
+Istanbul Modern
+El Museo del Barrio
+Sigmund Freud Museum
+Moderna Museet
+Hamburger Bahnhof
+Coptic Museum
+MAAT
+Pinakothek der Moderne
+Phoenix Art Museum
+Shaanxi History Museum
+National Postal Museum
+American Visionary Art Museum
+National Museum of Nuclear Science & History
+Nobel Prize Museum|nobel museum
+Columbus Museum of Art
+Baltic Centre for Contemporary Art|baltic
+Japanese American National Museum
+Virginia Aquarium
+Mucem
+Western Australian Museum|wa museum boola bardip
+Magritte Museum
+North Carolina Museum of Natural Sciences
+Swiss Museum of Transport|verkehrshaus
+Museo Ferrari|ferrari museum
+Olympic Museum
+Hermitage Amsterdam|h'art museum
+Mint Museum
+Joslyn Art Museum
+Modern Art Museum of Fort Worth|the modern
+Leonardo da Vinci Museum of Science and Technology|museo della scienza
+Gutenberg Museum
+Viking Ship Museum
+National Museum of the United States Army
+San Diego Museum of Art
+Kiasma
+Louvre-Lens
+Virginia Museum of History & Culture|virginia historical society|virginia museum of history and culture
+New Orleans Museum of Art|noma
+ACMI
+Apartheid Museum
+National Museum of Ethiopia
+Mattress Factory
+Astrup Fearnley Museum
+Luxor Museum
+Portland Museum of Art
+Heard Museum
+Johnny Cash Museum
+Whitechapel Gallery
+International UFO Museum|roswell ufo museum
+Planet Word
+Pinacoteca de São Paulo|pinacoteca
+Oakland Museum of California
+Asian Civilisations Museum
+Kyoto National Museum
+Harvard Museum of Natural History
+Checkpoint Charlie Museum
+Museum of Communism
+Tate Liverpool
+Arizona-Sonora Desert Museum|desert museum
+Mucha Museum
+Frist Art Museum
+Questacon
+Heineken Experience
+Jordan Museum
+National Underground Railroad Freedom Center|freedom center
 Museum of Illusions
+Museo Sorolla
+In Flanders Fields Museum
+Hong Kong Museum of History
+Hergé Museum|herge museum
+ARoS
+Hepworth Wakefield
+National Tile Museum|museu nacional do azulejo
+Vietnam Museum of Ethnology
+Stax Museum
+Merseyside Maritime Museum
+Great Lakes Science Center
+National Atomic Testing Museum
+Norton Museum of Art
+Botero Museum
+Science Museum of Minnesota
+Glenbow Museum
+Garage Museum
+Museum of Contemporary Art Australia
+National Museum of Asian Art|freer gallery|sackler gallery
+Hollywood Museum
+Tech Interactive|the tech museum
+Natural History Museum of Utah
+Escher in Het Paleis|escher museum
+Gilcrease Museum
+Nasher Sculpture Center
+Pera Museum
+DuSable Museum|dusable black history museum
+MIT Museum
+Miraikan
+Anchorage Museum
+Telfair Museums
+Bullock Texas State History Museum|bullock museum
+Terracotta Army Museum|museum of qin terracotta warriors
+Mémorial de Caen|caen memorial
+Mumok
+Virginia Air and Space Science Center|virginia air & space center
+Center for Civil and Human Rights|national center for civil and human rights
+Jewish Museum in Prague
+Indianapolis Motor Speedway Museum
+Canadian Museum of Immigration at Pier 21|pier 21
+Farnsworth Art Museum
+San Diego Natural History Museum|the nat
+LeMay – America's Car Museum|lemay car museum
+Boston Children's Museum
+Grammy Museum
+Queensland Art Gallery|qagoma|gallery of modern art
+Cup Noodles Museum
+Mardi Gras World
+Eiteljorg Museum
+Taubman Museum of Art
+21st Century Museum of Contemporary Art
+Cable Car Museum
+USS Constitution Museum
+McNay Art Museum
+Immigration Museum
+Witte Museum
+Fabergé Museum|faberge museum
+Missouri History Museum
+Maryland Science Center
+District Six Museum
+Wolfsonian
+South Australian Museum
+Fleet Science Center
+Museum of Glass
+Gibbes Museum of Art
+Orlando Science Center
+MALBA
+Clyfford Still Museum
+Grand Rapids Art Museum
+Museum of International Folk Art
+Frontier Culture Museum
+Islamic Arts Museum Malaysia
+Canterbury Museum
+Adachi Museum of Art
+Woody Guthrie Center
+National Space Centre
+Ogden Museum of Southern Art
+National Museum of African American Music
+Biodôme|montreal biodome
+Berardo Collection Museum
+National Museum of Wildlife Art
+Kentucky Derby Museum
+Whitworth
+teamLab Borderless|teamlab
+Bardo National Museum|bardo museum
+Durham Museum
+Hunterian Museum
+Musical Instrument Museum
+Neue Galerie
 """, ['Name a famous museum (anywhere in the world)'], MIX)
 simple('worldleader', """
 Adolf Hitler|hitler
