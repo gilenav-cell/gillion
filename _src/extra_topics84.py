@@ -34081,234 +34081,767 @@ Beer
 
 _rare_turn('Name a TV show from the 1990s that was NOT a sitcom (dramas, cartoons, game shows, reality and the rest)', POP, 'd_90snotsitcom', """
 The X-Files|x-files|x files
+ER
 The Simpsons|simpsons
 Twin Peaks
-ER
-Law & Order|law and order
-The Sopranos|sopranos
 Buffy the Vampire Slayer|buffy
-Baywatch
 Beverly Hills, 90210|90210|beverly hills 90210
+The Sopranos|sopranos
+The West Wing|west wing
 South Park
 Family Guy
-SpongeBob SquarePants|spongebob
-The West Wing|west wing
-Futurama
-King of the Hill
-Pokemon|pokémon
 Dawson's Creek|dawsons creek
-Batman: The Animated Series|batman the animated series|batman
+SpongeBob SquarePants|spongebob
+King of the Hill
+Futurama
 Beavis and Butt-Head|beavis and butthead
-Star Trek: The Next Generation|star trek the next generation|tng
-Mighty Morphin Power Rangers|power rangers
 NYPD Blue
+Pokemon|pokémon
+Batman: The Animated Series|batman the animated series|batman
 Walker, Texas Ranger|walker texas ranger
-Xena: Warrior Princess|xena
-Star Trek: Deep Space Nine|deep space nine|ds9
-Jeopardy!|jeopardy
-Oz
-Family Feud
-Babylon 5
-Law & Order: SVU|svu|law and order svu
-Party of Five
-Star Trek: Voyager|voyager
-Saturday Night Live|snl
+Mighty Morphin Power Rangers|power rangers
 Hey Arnold!|hey arnold
-Charmed
-Murder, She Wrote|murder she wrote
-The Price Is Right|price is right
+Star Trek: The Next Generation|star trek the next generation|tng
 X-Men|x men|x-men the animated series
-Melrose Place
-Wheel of Fortune
-7th Heaven|seventh heaven
-Ally McBeal
-The Practice|practice
-Animaniacs
-Homicide: Life on the Street|homicide
-The Wonder Years|wonder years
-Northern Exposure
-The Real World|real world
-JAG
-Felicity
-Freaks and Geeks
-Judge Judy
-Doug
-Are You Afraid of the Dark?|are you afraid of the dark
-Unsolved Mysteries
-Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
-All That
-Quantum Leap
-Angel
-In the Heat of the Night
 Rugrats
-Matlock
-America's Funniest Home Videos|americas funniest home videos|afv
+Star Trek: Deep Space Nine|deep space nine|ds9
+Wheel of Fortune
+Xena: Warrior Princess|xena
+Doug
+Babylon 5
+Star Trek: Voyager|voyager
+The Real World|real world
+Are You Afraid of the Dark?|are you afraid of the dark
+All That
+Ally McBeal
+Unsolved Mysteries
+7th Heaven|seventh heaven
+Oz
 Cops
-Hercules: The Legendary Journeys|hercules
-Touched by an Angel
-MADtv|mad tv
-The Powerpuff Girls|powerpuff girls
-Sesame Street
+Northern Exposure
+Murder, She Wrote|murder she wrote
+America's Funniest Home Videos|americas funniest home videos|afv
+Quantum Leap
+Homicide: Life on the Street|homicide
+JAG
+Dr. Quinn, Medicine Woman|dr quinn medicine woman|dr quinn
 Who Wants to Be a Millionaire|millionaire
-Ren & Stimpy|ren and stimpy
-Teletubbies
-In Living Color
-Lois & Clark: The New Adventures of Superman|lois and clark
-Highlander
-Dragon Ball Z|dbz
-Arthur
-Nash Bridges
+Law & Order: SVU|svu|law and order svu
+Hercules: The Legendary Journeys|hercules
+Felicity
+Touched by an Angel
+Freaks and Geeks
+Saturday Night Live|snl
+In the Heat of the Night
+Matlock
+Angel
 Goosebumps
 American Gladiators
-The Wild Thornberrys|wild thornberrys
-Barney & Friends|barney
-My So-Called Life|my so called life
+Baywatch
+Lois & Clark: The New Adventures of Superman|lois and clark
+Highlander
+Nash Bridges
 Sliders
-Courage the Cowardly Dog
-Ed, Edd n Eddy|ed edd n eddy
-Tales from the Crypt
-Live with Regis and Kathie Lee|regis and kathie lee
-Roswell
-Dexter's Laboratory|dexters laboratory|dexters lab
-Daria
-SeaQuest DSV|seaquest
-Picket Fences
-The Magic School Bus|magic school bus
-Digimon
 Legends of the Hidden Temple
-Stargate SG-1|stargate
+Animaniacs
+Picket Fences
+Judge Judy
+MADtv|mad tv
+SeaQuest DSV|seaquest
+My So-Called Life|my so called life
+Roswell
 Diagnosis: Murder|diagnosis murder
-Sally Jessy Raphael|sally
-Life Goes On
-Pinky and the Brain
-Third Watch
-Days of Our Lives
+Charmed
+In Living Color
 Chicago Hope
-Rocko's Modern Life|rockos modern life
+Life Goes On
+Third Watch
+Ren & Stimpy|ren and stimpy
 Millennium
-Johnny Bravo
-Blue's Clues|blues clues
-General Hospital
-The Young and the Restless|young and the restless
-Dateline NBC|dateline
-Recess
-Spider-Man|spiderman
-Gargoyles
+Live with Regis and Kathie Lee|regis and kathie lee
+The Wild Thornberrys|wild thornberrys
+Daria
 Sisters
-Mystery Science Theater 3000|mst3k
+Melrose Place
+Courage the Cowardly Dog
+Dexter's Laboratory|dexters laboratory|dexters lab
+Ed, Edd n Eddy|ed edd n eddy
+Sesame Street
+Teletubbies
+Rocko's Modern Life|rockos modern life
 Road Rules
-The Bold and the Beautiful|bold and the beautiful
+Arthur
 Late Show with David Letterman|letterman|late show
-60 Minutes
+Barney & Friends|barney
+Pinky and the Brain
+Johnny Bravo
 The Jerry Springer Show|jerry springer
-Captain Planet and the Planeteers|captain planet
-Guts|nickelodeon guts
-The Oprah Winfrey Show|oprah
-Teenage Mutant Ninja Turtles|ninja turtles|tmnt
-Montel Williams|montel
 Renegade
-Aeon Flux
-Wishbone
-Cow and Chicken
+The Oprah Winfrey Show|oprah
+Dragon Ball Z|dbz
+The Magic School Bus|magic school bus
+Montel Williams|montel
+Guts|nickelodeon guts
 Maury
 Late Night with Conan O'Brien|conan
+Gargoyles
+Recess
+Digimon
 MTV Unplugged|unplugged
-Rescue 911
-Sailor Moon
-Reading Rainbow
-DuckTales|duck tales
-CatDog
-Tiny Toon Adventures|tiny toons
-Space Ghost Coast to Coast
+Blue's Clues|blues clues
 The Pretender|pretender
-Darkwing Duck
 Silk Stalkings
-All My Children
-Chip 'n Dale: Rescue Rangers|rescue rangers
-Aaahh!!! Real Monsters|real monsters
+Cow and Chicken
 Early Edition
-Monday Night Raw|raw|wwf raw
-Farscape
-Double Dare
+CatDog
+The Wonder Years|wonder years
 The Tonight Show with Jay Leno|tonight show|jay leno
-TaleSpin|tale spin
+DuckTales|duck tales
+Tiny Toon Adventures|tiny toons
+Spider-Man|spiderman
+Aaahh!!! Real Monsters|real monsters
+Wishbone
+Darkwing Duck
+Tales from the Crypt
+The Price Is Right|price is right
+Captain Planet and the Planeteers|captain planet
+Teenage Mutant Ninja Turtles|ninja turtles|tmnt
+Chip 'n Dale: Rescue Rangers|rescue rangers
+Reading Rainbow
+Rescue 911
 Total Request Live|trl
+Sailor Moon
+Dateline NBC|dateline
+TaleSpin|tale spin
+Stargate SG-1|stargate
 The Angry Beavers|angry beavers
-Pacific Blue
+Aeon Flux
+Days of Our Lives
+Mystery Science Theater 3000|mst3k
 The People's Court|peoples court
-The Commish|commish
-Pepper Ann
+The Powerpuff Girls|powerpuff girls
+Space Ghost Coast to Coast
+Party of Five
+Midsomer Murders
+Pacific Blue
+Columbo
+The Young and the Restless|young and the restless
+EastEnders
+Coronation Street
 Jenny Jones
-Young Indiana Jones Chronicles|young indiana jones
+Monday Night Raw|raw|wwf raw
 Entertainment Tonight
+Pepper Ann
+House of Cards
+The Bold and the Beautiful|bold and the beautiful
 Freakazoid!|freakazoid
-Profiler
-As the World Turns
+Whose Line Is It Anyway?
+Dallas
 Goof Troop
-This Old House
-Models Inc.|models inc
+Neighbours
+The Daily Show
+Family Feud
+The Commish|commish
+Home and Away
+Farscape
+Silent Witness
+It
+Profiler
+Sharpe
 Bill Nye the Science Guy|bill nye
+Emmerdale
+All My Children
 Where in the World Is Carmen Sandiego?|carmen sandiego
-Savannah
-Guiding Light
-One Life to Live
-Promised Land
-Ricki Lake
-Dr. Katz, Professional Therapist|dr katz
-Passions
-The Outer Limits|outer limits
+Inspector Morse
+21 Jump Street
+Batman Beyond
+Heartbeat
+Pride and Prejudice
+This Old House
+The View
+Mister Rogers' Neighborhood
+Jeopardy!|jeopardy
+The Maxx
+Young Indiana Jones Chronicles|young indiana jones
+Law & Order|law and order
+Casualty
+Today
+Hollyoaks
 Garfield and Friends
-The Rosie O'Donnell Show|rosie
-Zoboomafoo
-Behind the Music
-The Critic|critic
+Cardcaptors
+Dr. Katz, Professional Therapist|dr katz
+Knots Landing
+The New Batman Adventures
+As the World Turns
+Family Law
+Models Inc.|models inc
+The Outer Limits|outer limits
+The Bill
+Bear in the Big Blue House
+Ricki Lake
+Dragon Ball
+Passions
+One Life to Live
+Guiding Light
+MacGyver
+Double Dare
+L.A. Law
+Jonathan Creek
+WWF SmackDown!|smackdown
+A Touch of Frost
 SWAT Kats|swat kats
-The Adventures of Pete & Pete|pete and pete
-Biker Mice from Mars
-Singled Out
+The Critic|critic
+The Langoliers
+Falcon Crest
+Promised Land
+Soul Train
+Iron Chef
+China Beach
 The Tick|tick
-Monday Night Football
 Bobby's World|bobbys world
-Yo! MTV Raps|yo mtv raps
+Rocket Power
+Thirtysomething
+Hornblower
+Savannah
+Superman: The Animated Series
+Sally Jessy Raphael|sally
+The Amanda Show
+Franklin
+Gundam Wing|mobile suit gundam wing
+Our Friends in the North
+Mr. Show with Bob and David|mr. show|mr show
+The Stand
+Lexx
+Match Game
 La Femme Nikita
+Little Bear
+Zoboomafoo
+The Adventures of Pete & Pete|pete and pete
+The Rosie O'Donnell Show|rosie
+Dragon Ball GT
 Street Sharks
-ReBoot|reboot
-Lamb Chop's Play-Along|lamb chop
+Dragon Tales
 Celebrity Deathmatch
-Pop-Up Video|pop up video
-The Secret World of Alex Mack|secret world of alex mack|alex mack
+Duckman
+ReBoot|reboot
+Shining Time Station
+Good Morning America
+The Shining
+Another World
+Cold Feet
+Let's Make a Deal
+America's Most Wanted
+Brookside
+The Mighty Ducks
+Queer as Folk
+Tenchi Muyo!|tenchi muyo
+Get Real
+Lamb Chop's Play-Along|lamb chop
+Sonic the Hedgehog
+Hunter
+What a Cartoon!|what a cartoon
+Hollywood Squares
+Blue Heelers
+Judging Amy
+Behind the Music
+Power Rangers Zeo
+Robot Wars
+Wiseguy
+Popular
+Storm of the Century
+Beyond Belief: Fact or Fiction
+Shortland Street
 20/20
+Adventures of Sonic the Hedgehog
+I Am Weasel
+The Practice|practice
+Inside the NBA
+The Joy of Painting
+The Secret World of Alex Mack|secret world of alex mack|alex mack
+Holby City
+Aladdin
+Ballykissangel
+Power Rangers Turbo
+The Tommyknockers
 Big Comfy Couch|the big comfy couch
-Eek! The Cat|eek the cat
-Liquid Television
+Santa Barbara
+Singled Out
+To Tell the Truth
+Taggart
 48 Hours
-Supermarket Sweep
+Two Fat Ladies
+Rolie Polie Olie
+Power Rangers in Space
+Heartbreak High
+This Life
+The Dating Game
+Round the Twist
+Merlin
+Eerie, Indiana
+Liquid Television
+The Ben Stiller Show
+Big Bad Beetleborgs|beetleborgs
+Grange Hill
+Cracker
+New York Undercover
+Eek! The Cat|eek the cat
+Meet the Press
+Due South
+Jake and the Fatman
+Soldier Soldier
+A Pup Named Scooby-Doo
+James Bond Jr.
+Sabrina: The Animated Series
+Once and Again
+Lovejoy
+Iron Man
+The Adventures of Tintin
+2 Stupid Dogs
+Byker Grove
+Yo! MTV Raps|yo mtv raps
 WCW Monday Nitro|nitro
+From the Earth to the Moon
+Timon & Pumbaa
+Road to Avonlea
 Bananas in Pyjamas|bananas in pajamas
-Forever Knight
-SportsCenter|sportscenter
+Perry Mason
+Godzilla: The Series
+Men in Black: The Series
+The Flash
 Sunset Beach
-Beast Wars
-Antiques Roadshow
-The Famous Jett Jackson|jett jackson
+Samurai Pizza Cats
+Disney's One Saturday Morning|one saturday morning
+KaBlam!|kablam
+Babar
+Earth: Final Conflict
+Count Duckula
+Space: Above and Beyond
+Young Hercules
+Forever Knight
+American Gothic
+Beakman's World
+Taz-Mania
+Tales from the Cryptkeeper
+The Busy World of Richard Scarry
+Ronin Warriors
+SportsCenter|sportscenter
+Return to Lonesome Dove
+Spider-Man Unlimited
+The Arsenio Hall Show
 Gullah Gullah Island
-V.I.P.|vip
+Hamish Macbeth
+The Famous Jett Jackson|jett jackson
+Superboy
+Dark Skies
+Relic Hunter
+The Adventures of Brisco County, Jr.|brisco county jr
+VR Troopers
+Bonkers
+The Lost World
+Providence
+PB&J Otter
+The Pirates of Dark Water
+The Kids in the Hall
+The State
+Where on Earth Is Carmen Sandiego?
+The Mask: Animated Series|the mask
+Candid Camera
+Baywatch Nights
+Donkey Kong Country
+Pop-Up Video|pop up video
+The Incredible Hulk
+Beetlejuice
+Fantastic Four
+Jumanji
+Junkyard Wars
+101 Dalmatians: The Series
+Murder One
+Thunder in Paradise
+The Little Mermaid
+The Magnificent Seven
+Antiques Roadshow
+The Animals of Farthing Wood
+Extreme Ghostbusters
+Mickey Mouse Works
 So Weird
+Oh Yeah! Cartoons
+Inside Edition
+Cybersix
+Scarlett
 Animorphs
+Access Hollywood
+Back to the Future
+Tom & Jerry Kids
+London's Burning
+Life with Louie
+Redwall
 Ghostwriter
+Lingo
+The Adventures of Super Mario Bros. 3
+V.I.P.|vip
+Scrabble
+Mummies Alive!
+The Addams Family
+Tales of the City
+Blind Date
+Honey, I Shrunk the Kids: The TV Show
+60 Minutes
+Roughnecks: Starship Troopers Chronicles
+Beast Wars
+Mighty Max
+Crusade
+Ninja Turtles: The Next Mutation
+Inside the Actors Studio
+Kung Fu: The Legend Continues
+Masked Rider
+RoboCop: The Series|robocop
+Mike, Lu & Og
+The Dana Carvey Show
+Out of the Box
 Zoom
-Figure It Out
+Street Fighter
+BeastMaster
+Ace Ventura: Pet Detective
+Land of the Lost
+Histeria!
+Jungle Cubs
+The Tribe
+Earth 2
+Super Mario World
+Martial Law
+Larry King Live
+Headbangers Ball
+Mystic Knights of Tir Na Nog
+Politically Incorrect
+The Odyssey
+Earthworm Jim
+Christy
 Kratts' Creatures|kratts creatures
-What Would You Do?|what would you do
-Win Ben Stein's Money|win ben steins money
+Theodore Tugboat
+Quack Pack
+Superhuman Samurai Syber-Squad
+Midnight Caller
+The Newlywed Game
+The Sentinel
+Donahue
+Father Dowling Mysteries
+Rupert
+Lonesome Dove: The Series
+Figure It Out
+Kindred: The Embraced
+Any Day Now
+The Avengers: United They Stand
+The New Woody Woodpecker Show
+Peak Practice
+Conan the Adventurer
+Talk Soup
+Good Eats
+Scattergories
+Mega Man
+The Wacky World of Tex Avery
+Cartoon Planet
 Eureeka's Castle|eureekas castle
+The Sylvester & Tweety Mysteries
+Flash Forward
+The Brothers Grunt
+Homefront
+Extra
+Highlander: The Raven
+Nightline
+Water Rats
+Loving
+Biker Mice from Mars
+Judge Mathis
+The Adventures of Sinbad
+Crossfire
+Monster Rancher
+Neverwhere
+Seven Days
+What Would You Do?|what would you do
+Peter Pan & the Pirates
+Marsupilami
+The Crow: Stairway to Heaven
+Showtime at the Apollo|it's showtime at the apollo
+Team Knight Rider
+Sunday Night Heat
+Sherlock Holmes in the 22nd Century
+Breaker High
+Divorce Court
+I'll Fly Away
+Gulliver's Travels
+Classic Concentration
+Viper
+Spellbinder
+Ocean Girl
+Mortal Kombat: Defenders of the Realm
+The Tom Green Show
+Safe Harbor
+Yan Can Cook
+Biography
+Shadow Raiders
+Tic-Tac-Dough
+Fifteen
+Booker
+Extreme Dinosaurs
+Win Ben Stein's Money|win ben steins money
+Pensacola: Wings of Gold
+The Puzzle Place
+Port Charles
+Swamp Thing
+Road Rovers
+E! True Hollywood Story
+Dark Shadows
+M.A.N.T.I.S.|mantis
+Nightman|night man
+Transformers: Generation 2
+SeaChange
+Twenty-One
+Dog City
+North of 60
+The Head
+Poltergeist: The Legacy
+Bill & Ted's Excellent Adventures
+Exosquad
+The O'Reilly Factor
+Wild Palms
+Ground Force
+Silver Surfer
+Toxic Crusaders
+Attack of the Killer Tomatoes
+Da Vinci's Inquest
 Space Cases
-Shop 'til You Drop|shop til you drop
-Nick Arcade
-Wild & Crazy Kids|wild and crazy kids
+Raw Toonage
+Nowhere Man
+Fievel's American Tails
+The Joker's Wild
+Bug Juice
+Space Precinct
+TekWar
+Charlie Rose
+Time of Your Life
+Geraldo
+Tattooed Teenage Alien Fighters from Beverly Hills
+Ready or Not
+Love Connection
+The Chevy Chase Show
+Time Trax
+The Cosby Mysteries
+120 Minutes
+Harsh Realm
+First Wave
+Generations
+The Journey of Allen Strange
 The Mystery Files of Shelby Woo|shelby woo
+Prime Suspect
+Fun House
+Cartoon Sushi
 Allegra's Window|allegras window
+Nick News
+Now and Again
+Where in Time Is Carmen Sandiego?
+A Current Affair
+Legend
+Martha Stewart Living
+The Jon Stewart Show
+Fantasy Island
+The Love Boat: The Next Wave|love boat: the next wave
+Monday Night Football
+Droopy, Master Detective
+Traders
+Bucky O'Hare and the Toad Wars|bucky o'hare
+Voltron: The Third Dimension
+Nick Arcade
+Skeleton Warriors
+Changing Rooms
+Camp Candy
+Bugs
+Wild & Crazy Kids|wild and crazy kids
+Supermarket Sweep
+PSI Factor: Chronicles of the Paranormal|psi factor
+WCW Thunder
+The New Adventures of Robin Hood
+Big Guy and Rusty the Boy Robot
+Widget the World Watcher|widget
+The Wizard of Oz
+Reasonable Doubts
+The New Yankee Workshop
+Yo Yogi!
+World's Wildest Police Videos
+Ripley's Believe It or Not!
+Burke's Law
+Civil Wars
+Profit
+Shop 'til You Drop|shop til you drop
+Dink, the Little Dinosaur
+Brooklyn South
+Hard Copy
+Battle Dome
 Square One TV|square one
+Double Dragon
+Primetime Live|primetime
+ProStars
+Tarzan: The Epic Adventures
+Roundhouse
+Hammerman
+G.I. Joe Extreme
+Central Park West
+Madison
+America's Funniest People
+High Incident
+Swans Crossing
+Problem Child
+Baseball Tonight
+Acapulco H.E.A.T.|acapulco heat
+Judge Joe Brown
+MTV Spring Break
+Darkstalkers
+Cro
+The Edge
+Brimstone
+Malibu Shores
+Under the Umbrella Tree
+The Client
+Second Noah
+Kid 'n Play
+The City
+Later with Greg Kinnear|later
+Upright Citizens Brigade
+Hardball with Chris Matthews|hardball
+ComicView
+The Net
+The Richard Bey Show
+NFL Primetime
+Little Rosey
+General Hospital
+Young Robin Hood
+The Dennis Miller Show
+Studs
+High Tide
+New Kids on the Block
+VR.5
+Emeril Live
+The Trials of Rosie O'Neill
+Sightings
+NBA Inside Stuff
+Storytellers
+ECW Hardcore TV
+Pacific Palisades
+Equal Justice
+Mad Jack the Pirate
+WWF Superstars
+Relativity
+Wasteland
+Jep!
+Strange World
+Get the Picture
+Oddities
+The Burning Zone
+Click
+L.A. Heat
+Fred Penner's Place
+Newton's Apple
+Rap City
+Harts of the West
+Wish Kid
+Cupid
+The Howard Stern Show
+Soldier of Fortune, Inc.|soldier of fortune inc
+Greed
+Real TV
+Wheel 2000
+Dead Man's Gun
+Gabriel's Fire
+Hyperion Bay
+The Roseanne Show
+House of Style
+Loveline
+Snoops
+Avenger Penguins
+The Genie from Down Under
+Strange Luck
+TV's Bloopers & Practical Jokes
+The Grind
+Mirror, Mirror
+Hometime
+Donny & Marie
+Long Ago and Far Away
+Gladiators 2000
+Mother Goose and Grimm
+Michael Hayes
+Zazoo U
+Turks
+Dennis Miller Live
+Nothing Sacred
+The Magic Hour
+The Late Late Show with Tom Snyder|the late late show
+Trinity
+Day One
+Air America
+Exit 57
+The Keenen Ivory Wayans Show
+C-16: FBI|c-16
+Leeza
+Make the Grade
+Rolonda
+Essence of Emeril
+Charles Perez
+Players
+Mercy Point
+EZ Streets
+Sweet Justice
+The Kingdom
+Shannon's Deal
+Think Fast
+L.A. Doctors
+Teen Summit
+LAPD: Life on the Beat
+Rescue 77
+Vengeance Unlimited
+Knights and Warriors
+Video Soul
+Under Suspicion
+Northwood
+Street Smarts
+You're On!
+Buddy Faro
+Debt
+Turning Point
+To Have & to Hold|to have and to hold
+Total Security
+Storytime
+Forgive or Forget
+The Howie Mandel Show
+How to Boil Water
+Trump Card
+The Martin Short Show
+Against the Law
+Change of Heart
+Feds
+Courthouse
+Great Chefs
+Encounters: The Hidden Truth
+Masters of the Maze
+Real Stories of the Highway Patrol
+Ready... Set... Cook!|ready set cook
+Mike and Maty
+Dellaventura
+The Vacant Lot
+When Animals Attack!|when animals attack
+Vibe
+The Big Date
+Prince Street
+Gordon Elliott
+The Challengers
+Winning Lines
+Eye to Eye with Connie Chung
+Bzzz!|bzzz
+American Journal
+Strange Universe
+Pictionary
+It's Your Chance of a Lifetime
+Streets of Laredo
+I Witness Video
+Sweating Bullets
 """, """
 Friends
 Seinfeld
