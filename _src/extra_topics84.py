@@ -31108,18 +31108,18 @@ _rare_turn('Name a movie that is based on a book', POP, 'd_bookmovies', """
 The Lord of the Rings|lord of the rings|fellowship of the ring
 The Godfather|godfather
 Jurassic Park
-The Shawshank Redemption|shawshank redemption|shawshank
 Dune
-The Shining|shining
+The Shawshank Redemption|shawshank redemption|shawshank
 Forrest Gump
+The Shining|shining
 Gone with the Wind
+The Hunger Games|hunger games
 It
 The Martian|martian
-The Hunger Games|hunger games
 Fight Club
 The Wizard of Oz|wizard of oz
-The Princess Bride|princess bride
 Jaws
+The Princess Bride|princess bride
 The Notebook|notebook
 Stand by Me
 The Green Mile|green mile
@@ -31127,62 +31127,62 @@ Life of Pi
 The Devil Wears Prada|devil wears prada
 Bridge to Terabithia
 Charlie and the Chocolate Factory|willy wonka|willy wonka and the chocolate factory
-The Lovely Bones|lovely bones
 Twilight
-The Girl with the Dragon Tattoo|girl with the dragon tattoo
+The Lovely Bones|lovely bones
 Ready Player One
-The Hobbit|hobbit
-Me Before You
 Pride & Prejudice|pride and prejudice
+The Girl with the Dragon Tattoo|girl with the dragon tattoo
+The Hobbit|hobbit
 Shrek
+Me Before You
 Jumanji
-Wuthering Heights
 Gone Girl
 Carrie
-The Outsiders|outsiders
-Matilda
-Blade Runner
+Wuthering Heights
 Harry Potter and the Sorcerer's Stone|harry potter|sorcerers stone
+Matilda
+The Outsiders|outsiders
 Crazy Rich Asians
-2001: A Space Odyssey|2001
-No Country for Old Men
-I, Robot|i robot
-The Help|help
+Blade Runner
 Little Women
-Dracula
+The Help|help
+2001: A Space Odyssey|2001
 How to Train Your Dragon
-The Perks of Being a Wallflower|perks of being a wallflower
 Mary Poppins
-A Clockwork Orange|clockwork orange
+Dracula
+The Perks of Being a Wallflower|perks of being a wallflower
+I, Robot|i robot
+No Country for Old Men
 The Chronicles of Narnia|narnia|the lion the witch and the wardrobe
 Frankenstein
-The Silence of the Lambs|silence of the lambs
 The Great Gatsby|great gatsby
+A Clockwork Orange|clockwork orange
 Where the Crawdads Sing
-Casino Royale
 The Maze Runner|maze runner
+The Silence of the Lambs|silence of the lambs
 Misery
-Oppenheimer
+Casino Royale
 Fantastic Mr. Fox|fantastic mr fox
 American Psycho
+Oppenheimer
 To Kill a Mockingbird
-Schindler's List|schindlers list
-Shutter Island
 One Flew Over the Cuckoo's Nest|one flew over the cuckoos nest
-The Prestige|prestige
 Holes
+Schindler's List|schindlers list
 The Exorcist|exorcist
-Project Hail Mary
 The Cat in the Hat|cat in the hat
-Alice in Wonderland
-Starship Troopers
+Shutter Island
 The Da Vinci Code|da vinci code
+Starship Troopers
+Alice in Wonderland
 Atonement
-Goodfellas
-Killers of the Flower Moon
+The Prestige|prestige
 Divergent
 Les Miserables|les misérables|les mis
+Project Hail Mary
+Goodfellas
 The Girl on the Train|girl on the train
+Killers of the Flower Moon
 Catch Me If You Can
 Trainspotting
 The Wolf of Wall Street|wolf of wall street
@@ -31192,216 +31192,308 @@ The Bourne Identity|bourne identity
 Mystic River
 War of the Worlds
 The Big Short|big short
+The Jungle Book|jungle book
+Babe
 The Social Network|social network
 The Revenant|revenant
-Babe
-The Jungle Book|jungle book
 The Lorax|lorax
-Interview with the Vampire
 How the Grinch Stole Christmas|the grinch|grinch
-Moneyball
 One Hundred and One Dalmatians|101 dalmatians
+Interview with the Vampire
+Moneyball
 The Hunt for Red October|hunt for red october
 The Fault in Our Stars|fault in our stars
 Wicked
-The Golden Compass|golden compass
 Rosemary's Baby|rosemarys baby
-The Princess Diaries|princess diaries
 Stuart Little
+The Golden Compass|golden compass
+The Princess Diaries|princess diaries
 Bambi
-The Polar Express|polar express
 Hidden Figures
+The Polar Express|polar express
 Doctor Zhivago|dr zhivago
 Pinocchio
 Coraline
 Into the Wild
 The Count of Monte Cristo|count of monte cristo
-The BFG|bfg
 It Ends with Us
 Emma
-Sense and Sensibility
+The BFG|bfg
 Angels & Demons|angels and demons
-Peter Pan
-12 Years a Slave|twelve years a slave
+Sense and Sensibility
 The Blind Side|blind side
 A Walk to Remember|walk to remember
-Fifty Shades of Grey|50 shades of grey
-James and the Giant Peach
+Peter Pan
+12 Years a Slave|twelve years a slave
 My Sister's Keeper|my sisters keeper
-The Color Purple|color purple
+Fifty Shades of Grey|50 shades of grey
 The Time Traveler's Wife|time travelers wife
+James and the Giant Peach
+The Color Purple|color purple
 The Graduate|graduate
+The Long Walk
 Paddington
-Where the Wild Things Are
+Dune: Part Two
 Ender's Game|enders game
+Where the Wild Things Are
+Catching Fire|the hunger games catching fire
+The English Patient|english patient
 Jack Reacher
 The Wild Robot|wild robot
-The English Patient|english patient
-Catching Fire|the hunger games catching fire
-Dr. No|dr no
 Planet of the Apes
+Dr. No|dr no
 Horton Hears a Who!|horton hears a who
+Arrival
+The Running Man
 Bridget Jones's Diary|bridget jones diary|bridget jones
-Water for Elephants
 The Pianist|pianist
-Percy Jackson|the lightning thief|percy jackson and the olympians
-Harry Potter and the Deathly Hallows|deathly hallows
+Water for Elephants
 The Road|road
+Harry Potter and the Deathly Hallows|deathly hallows
+Percy Jackson|the lightning thief|percy jackson and the olympians
 The Firm|firm
 Conclave
 Goldfinger
-Ben-Hur|ben hur
-The Mist|mist
 The Lost World: Jurassic Park|the lost world
+Ben-Hur|ben hur
 Harry Potter and the Goblet of Fire|goblet of fire
 The Two Towers|two towers
+The Mist|mist
+Breakfast at Tiffany's|breakfast at tiffanys
 Eragon
 Howl's Moving Castle|howls moving castle
-Breakfast at Tiffany's|breakfast at tiffanys
 Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
 Brokeback Mountain
+Annihilation
 Doctor Sleep
-Dear John
-A Wrinkle in Time|wrinkle in time
-The Lincoln Lawyer|lincoln lawyer
+The Godfather Part II
 The Pelican Brief|pelican brief
-Anna Karenina
-Oliver!|oliver twist|oliver
+Dear John
+The Lincoln Lawyer|lincoln lawyer
+Casino
 P.S. I Love You|ps i love you
+A Wrinkle in Time|wrinkle in time
+Oliver!|oliver twist|oliver
+Anna Karenina
+A Beautiful Mind
 Harry Potter and the Chamber of Secrets|chamber of secrets
-1984|nineteen eighty-four
-The Three Musketeers|three musketeers
 Patriot Games
+The Three Musketeers|three musketeers
+1984|nineteen eighty-four
+Minority Report
 Wonder
-Charlotte's Web|charlottes web
+New Moon|twilight new moon
 Friday Night Lights
-Mockingjay
+Black Hawk Down
 Stardust
-Call Me by Your Name
 Unbroken
-Winnie the Pooh
+Mockingjay
+Call Me by Your Name
+Children of Men
+Charlotte's Web|charlottes web
+The Imitation Game
 The Neverending Story|neverending story
 The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy
+American Sniper
+Winnie the Pooh
 Death on the Nile
-Eat Pray Love
 Seabiscuit
+Slumdog Millionaire
+Eat Pray Love
+Silver Linings Playbook
+First Blood
 A Christmas Carol|scrooge|the muppet christmas carol
+Contact
 Great Expectations
+Mrs. Doubtfire
 The Time Machine|time machine
-The Grapes of Wrath|grapes of wrath
-Of Mice and Men
 Ella Enchanted
+The Grapes of Wrath|grapes of wrath
+Total Recall
+Of Mice and Men
 Fried Green Tomatoes
 The Talented Mr. Ripley|talented mr ripley
-Kiki's Delivery Service|kikis delivery service
-Jane Eyre
+Deliverance
 Terms of Endearment
-Lord of the Flies
-Around the World in 80 Days
+Kiki's Delivery Service|kikis delivery service
+Die Hard
+The Hunchback of Notre Dame
 Presumed Innocent
+Jane Eyre
 Julie & Julia|julie and julia
+The Rainmaker
+Around the World in 80 Days
+Field of Dreams
+Lord of the Flies
 Room
+Animal Farm
 L.A. Confidential|la confidential
+Legends of the Fall
 Christine
+The Bridge on the River Kwai
 Beloved
 20,000 Leagues Under the Sea|20000 leagues under the sea
-Sophie's Choice|sophies choice
+Big Fish
 Hugo
-Moby Dick
+The Invisible Man
+Sophie's Choice|sophies choice
+The Great Escape
 Cloud Atlas
+The Iron Giant|iron giant
 To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys
 Wild
-Treasure Island
-Fahrenheit 451
 Never Let Me Go
-The Iron Giant|iron giant
+True Grit
 The Hate U Give|hate u give
-Out of Africa
+Moby Dick
+Fahrenheit 451
+Clear and Present Danger
+Treasure Island
 Tuck Everlasting
-War and Peace
+Out of Africa
 Vertigo
+The Perfect Storm
 The Kite Runner|kite runner
+War and Peace
 Jackie Brown
 Miss Peregrine's Home for Peculiar Children|miss peregrines home for peculiar children
+Eclipse
 Dolores Claiborne
+Lone Survivor
 The Secret of NIMH|secret of nimh
 The Age of Innocence|age of innocence
+Up in the Air
 Murder on the Orient Express
-Spartacus
+The Witches
+MASH
 Tarzan
-The Boy in the Striped Pajamas|boy in the striped pajamas
+Spartacus
+East of Eden
+The Client
+Midnight Express
+Safe Haven
 Dog Man
-Diary of a Wimpy Kid
 The 5th Wave|fifth wave
-The Dead Zone|dead zone
+Diary of a Wimpy Kid
+A Series of Unfortunate Events|lemony snicket's a series of unfortunate events
+The Boy in the Striped Pajamas|boy in the striped pajamas
+A River Runs Through It
 Pet Sematary
+The Dead Zone|dead zone
+127 Hours
+Cool Hand Luke
 Sherlock Holmes
 A Little Princess|little princess
-Rumble Fish
 Rear Window
 The Call of the Wild|call of the wild
-Old Yeller
-The Book Thief|book thief
+Rumble Fish
 The Hours|hours
+Cloudy with a Chance of Meatballs
 The Remains of the Day|remains of the day
+Gone Baby Gone
+The Birds|birds
+Old Yeller
 Cujo
 The Maltese Falcon|maltese falcon
-The Birds|birds
+The Book Thief|book thief
+The Host
+Mortal Engines
 Rebecca
+Journey to the Center of the Earth
+Ordinary People
 Memoirs of a Geisha
-New Moon|twilight new moon
+High Fidelity
 Strangers on a Train
-The Secret Garden|secret garden
 Love, Simon|love simon
 A Room with a View|room with a view
-The Giver|giver
-The Return of the King|return of the king
-The Cider House Rules|cider house rules
+The Secret Garden|secret garden
+Papillon
 Brooklyn
-Because of Winn-Dixie|because of winn dixie
-Watership Down
+The Cider House Rules|cider house rules
+The Giver|giver
 Chocolat
+Watership Down
+The Return of the King|return of the king
+Shane
+Because of Winn-Dixie|because of winn dixie
 The Spiderwick Chronicles|spiderwick chronicles
 Paper Towns
+The Lucky One
+The Natural
 Goosebumps
+The Sisterhood of the Traveling Pants
+About a Boy
+Into Thin Air
+I Am Number Four
 Firestarter
+Double Indemnity
+The Handmaid's Tale
 Anne of Green Gables
 Swiss Family Robinson
-Double Indemnity
-Captain Underpants|captain underpants the first epic movie
-Everything, Everything|everything everything
-Pollyanna
+The Secret Life of Bees
 The Big Sleep|big sleep
+Under the Tuscan Sun
 The Name of the Rose|name of the rose
-Tex
-The Black Stallion|black stallion
-City of Ember
-Gulliver's Travels|gullivers travels
+Captain Underpants|captain underpants the first epic movie
 Get Shorty
-White Fang
+Everything, Everything|everything everything
+The Hustler
+Pollyanna
+The Horse Whisperer
+The Indian in the Cupboard
+City of Ember
 The World According to Garp|world according to garp
-Sounder
+The Black Stallion|black stallion
 Howards End
-Hoot
-The Tale of Despereaux|tale of despereaux
-National Velvet
-Black Beauty
-Where the Red Fern Grows
 Out of Sight
+Dumbo
+Tex
+Gulliver's Travels|gullivers travels
+White Fang
+The Mortal Instruments: City of Bones|city of bones
+Election
+The Tale of Despereaux|tale of despereaux
+Hoot
+Sounder
+Black Beauty
+National Velvet
+Where the Red Fern Grows
 My Side of the Mountain
 Shiloh
 Island of the Blue Dolphins
+Confessions of a Shopaholic
 Heidi
 Inkheart
+Catch-22
+Beautiful Creatures
 Nim's Island|nims island
 Robinson Crusoe
 The Joy Luck Club|joy luck club
+Peter Rabbit
 If I Stay
 The Postman Always Rings Twice|postman always rings twice
 Like Water for Chocolate
+Message in a Bottle
+Curious George
 The Sun Is Also a Star
+Harriet the Spy
+Ramona and Beezus
+The Little Prince
+Clifford the Big Red Dog
+Artemis Fowl
 And Then There Were None
+Nights in Rodanthe
+Mr. Popper's Penguins
+Hatchet
 The Hound of the Baskervilles|hound of the baskervilles
+Madeline
+Slaughterhouse-Five
+Bonfire of the Vanities|the bonfire of the vanities
+Love in the Time of Cholera
+Dangerous Liaisons
+The Velveteen Rabbit
+Breaking Dawn
+The Descendants
 """, """
 Star Wars
 Titanic
