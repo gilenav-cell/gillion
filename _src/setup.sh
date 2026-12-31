@@ -19,6 +19,7 @@ cp -r $S/_src/. $W/
 cp $S/index.html $S/engine.js $S/scene.js $S/data.js $S/mqtt.min.js $S/version.json $S/favicon.svg $S/favicon.ico $S/favicon-32.png $S/favicon-96.png $S/apple-touch-icon.png $S/icon-192.png $S/icon-512.png $S/site.webmanifest $W/
 cp $S/CNAME $W/CNAME.ready
 chmod +x $W/*.sh
+[ -f $W/ROLE ] || echo page > $W/ROLE      # this session owns the page and features; the older chat owns the question lists (see HANDOFF.md, "Two chats")
 cd $W && npm install --silent >/dev/null 2>&1 || echo "npm install failed (needed for broker.js used by the tests)"
 python3 -c "import playwright" 2>/dev/null || pip install playwright >/dev/null 2>&1 || pip install --break-system-packages playwright >/dev/null 2>&1 || echo "pip install playwright failed"
 [ -x /usr/bin/google-chrome ] || echo "NOTE: tests launch /usr/bin/google-chrome; if missing run 'playwright install chromium' and point executable_path in the test files at it"

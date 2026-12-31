@@ -2,7 +2,7 @@
 import os, shutil, fnmatch
 W, D = '/home/claude/gillion', '/home/claude/gillion-site/_src'
 SKIP_DIRS = {'node_modules', '__pycache__'}
-SKIP = ['*.png', 'data.js', 'data.live.js', 'index.v*.html', 'index.prev.html', 'index.scoreboard-draft.html', 'engine.v*.js', 'index.html', 'engine.js', 'scene.js', 'mqtt.min.js', 'version.json', 'favicon.*', 'site.webmanifest', '*.pyc']
+SKIP = ['*.png', 'data.js', 'data.live.js', 'index.v*.html', 'index.prev.html', 'index.scoreboard-draft.html', 'engine.v*.js', 'index.html', 'engine.js', 'scene.js', 'mqtt.min.js', 'version.json', 'favicon.*', 'site.webmanifest', '*.pyc', 'ROLE']
 n = 0
 for root, dirs, files in os.walk(W):
     dirs[:] = [d for d in dirs if d not in SKIP_DIRS]

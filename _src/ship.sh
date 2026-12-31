@@ -1,6 +1,7 @@
 #!/bin/bash
 # ./ship.sh "Build NNN: message"  -> rebuild, alias check, finish checks; ships only if alias differences 0, bad [] and failures 0.
 cd /home/claude/gillion
+python3 syncin.py || { echo "STOP: could not sync with the repository"; exit 1; }      # two chats share this repository: take in the other chat's files first
 python3 build_data.py >/dev/null 2>&1
 ./aliaschk.sh || { echo "STOP: alias differences"; exit 1; }
 ./finish.sh deepen_112.py 2>&1 | grep -v "^d_new" > /tmp/finish.out; tail -3 /tmp/finish.out

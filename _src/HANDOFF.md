@@ -11,6 +11,17 @@ Gillion is Gil's phone party trivia game at https://playgillion.com (GitHub Page
 
 `/tmp` snapshots disappear between sessions; rerun `setup.sh` (it is safe to repeat) or the lines in it that start with `git -C`.
 
+## 1b. Two chats share this repository (Gil's decision, 31 Dec)
+
+The original chat keeps working on the QUESTION LISTS. A new chat set up with `setup.sh` owns THE PAGE AND FEATURES. The file `ROLE` in the working folder says which one you are (`page` after `setup.sh`; never committed).
+
+- **Lists chat owns:** `extra_topics*.py`, `build_data.py`, `deepen*.py`, `metrics/`, `deep/`, `pv_hints.json`, `pv_overrides.json`, `daily_curated.json`, the `rounds_*.json` files, the ranking tools (`pvrank.py`, `addans.py` and friends) and `WORKLOG.md`.
+- **Page chat owns:** `index.html`, `engine.js`, `scene.js`, the tests, the build and ship scripts, everything else, and its own log `WORKLOG_page.md` (create it; do not write in `WORKLOG.md`).
+- **Do not edit a file the other chat owns.** If you need a change there, tell Gil and he will pass it on. `syncin.py` overwrites your copy of the other chat's files with the repository's version, so such edits would be lost anyway.
+- `python3 syncin.py` pulls the repository and takes in the other chat's files. Run it before you start any piece of work. `ship.sh` runs it automatically, and it keeps the build number from ever going backwards.
+- If a ship prints `PUSH REJECTED`, the other chat shipped a moment earlier; nothing was deployed, just run `./ship.sh` again.
+- Read the other chat's log when you start a session (`WORKLOG.md` for lists, `WORKLOG_page.md` for the page).
+
 ## 2. How to change and ship
 
 - Work in `/home/claude/gillion`. The page is `index.html` (all UI and room logic), `engine.js` (judging and scoring), `scene.js` (the character art), `data.js` (generated; never edit by hand).
