@@ -1,0 +1,3446 @@
+{
+"question": "Name a famous museum (anywhere in the world)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Louvre",
+"value": 43476,
+"source": "Louvre"
+},
+{
+"answer": "The Smithsonian",
+"value": 25880,
+"source": "Smithsonian_Institution"
+},
+{
+"answer": "The Metropolitan Museum of Art",
+"value": 29269,
+"source": "Metropolitan_Museum_of_Art"
+},
+{
+"answer": "The British Museum",
+"value": 33431,
+"source": "British_Museum"
+},
+{
+"answer": "Museum of Natural History (New York)",
+"value": 14526,
+"source": "American_Museum_of_Natural_History"
+},
+{
+"answer": "Museum of Modern Art",
+"value": 16064,
+"source": "Museum_of_Modern_Art"
+},
+{
+"answer": "The Guggenheim",
+"value": 17838,
+"source": "Solomon_R._Guggenheim_Museum"
+},
+{
+"answer": "National Air and Space Museum",
+"value": 10453,
+"source": "National_Air_and_Space_Museum"
+},
+{
+"answer": "Art Institute of Chicago",
+"value": 10321,
+"source": "Art_Institute_of_Chicago"
+},
+{
+"answer": "Rock and Roll Hall of Fame",
+"value": 58021,
+"source": "Rock_and_Roll_Hall_of_Fame"
+},
+{
+"answer": "Vatican Museums",
+"value": 9261,
+"source": "Vatican_Museums"
+},
+{
+"answer": "9/11 Memorial & Museum",
+"value": 19518,
+"source": "National_September_11_Memorial_&_Museum"
+},
+{
+"answer": "The Field Museum",
+"value": 8158,
+"source": "Field_Museum_of_Natural_History"
+},
+{
+"answer": "Holocaust Museum",
+"value": 6247,
+"source": "United_States_Holocaust_Memorial_Museum"
+},
+{
+"answer": "Baseball Hall of Fame",
+"value": 19600,
+"source": "National_Baseball_Hall_of_Fame_and_Museum"
+},
+{
+"answer": "Madame Tussauds",
+"value": 18001,
+"source": "Madame_Tussauds"
+},
+{
+"answer": "National Gallery of Art",
+"value": 9369,
+"source": "National_Gallery_of_Art"
+},
+{
+"answer": "Smithsonian Natural History Museum",
+"value": 5520,
+"source": "National_Museum_of_Natural_History"
+},
+{
+"answer": "Ripley's Believe It or Not",
+"value": 10764,
+"source": "Ripley's_Believe_It_or_Not!"
+},
+{
+"answer": "The Getty",
+"value": 6910,
+"source": "J._Paul_Getty_Museum"
+},
+{
+"answer": "The Uffizi",
+"value": 13030,
+"source": "Uffizi"
+},
+{
+"answer": "The Prado",
+"value": 13521,
+"source": "Museo_del_Prado"
+},
+{
+"answer": "Musée d'Orsay",
+"value": 14917,
+"source": "Musée_d'Orsay"
+},
+{
+"answer": "Museum of Science and Industry (Chicago)",
+"value": 7708,
+"source": "Museum_of_Science_and_Industry_(Chicago)"
+},
+{
+"answer": "Anne Frank House",
+"value": 10627,
+"source": "Anne_Frank_House"
+},
+{
+"answer": "Tate Modern",
+"value": 9682,
+"source": "Tate_Modern"
+},
+{
+"answer": "National Museum of African American History and Culture",
+"value": 3613,
+"source": "National_Museum_of_African_American_History_and_Culture"
+},
+{
+"answer": "Van Gogh Museum",
+"value": 5255,
+"source": "Van_Gogh_Museum"
+},
+{
+"answer": "American History Museum",
+"value": 6298,
+"source": "National_Museum_of_American_History"
+},
+{
+"answer": "The Intrepid",
+"value": 7578,
+"source": "Intrepid_Museum"
+},
+{
+"answer": "Philadelphia Museum of Art",
+"value": 6327,
+"source": "Philadelphia_Museum_of_Art"
+},
+{
+"answer": "Rijksmuseum",
+"value": 11922,
+"source": "Rijksmuseum"
+},
+{
+"answer": "Victoria and Albert Museum",
+"value": 17194,
+"source": "Victoria_and_Albert_Museum"
+},
+{
+"answer": "Natural History Museum (London)",
+"value": 10642,
+"source": "Natural_History_Museum,_London"
+},
+{
+"answer": "LACMA",
+"value": 5405,
+"source": "Los_Angeles_County_Museum_of_Art"
+},
+{
+"answer": "Udvar-Hazy Center",
+"value": 9759,
+"source": "Steven_F._Udvar-Hazy_Center"
+},
+{
+"answer": "The Franklin Institute",
+"value": 2592,
+"source": "Franklin_Institute"
+},
+{
+"answer": "Pro Football Hall of Fame",
+"value": 17711,
+"source": "Pro_Football_Hall_of_Fame"
+},
+{
+"answer": "Graceland",
+"value": 35319,
+"source": "Graceland"
+},
+{
+"answer": "Museum of Fine Arts, Boston",
+"value": 4991,
+"source": "Museum_of_Fine_Arts,_Boston"
+},
+{
+"answer": "Basketball Hall of Fame",
+"value": 17173,
+"source": "Naismith_Basketball_Hall_of_Fame"
+},
+{
+"answer": "Acropolis Museum",
+"value": 3131,
+"source": "Acropolis_Museum"
+},
+{
+"answer": "Kennedy Space Center",
+"value": 16701,
+"source": "Kennedy_Space_Center"
+},
+{
+"answer": "Museum of the Bible",
+"value": 5472,
+"source": "Museum_of_the_Bible"
+},
+{
+"answer": "International Spy Museum",
+"value": 2166,
+"source": "International_Spy_Museum"
+},
+{
+"answer": "Mount Vernon",
+"value": 24001,
+"source": "Mount_Vernon"
+},
+{
+"answer": "The Alamo",
+"value": 12128,
+"source": "Alamo_Mission"
+},
+{
+"answer": "Monticello",
+"value": 17335,
+"source": "Monticello"
+},
+{
+"answer": "de Young Museum",
+"value": 3164,
+"source": "De_Young_Museum"
+},
+{
+"answer": "Academy Museum of Motion Pictures",
+"value": 2839,
+"source": "Academy_Museum_of_Motion_Pictures"
+},
+{
+"answer": "The Henry Ford",
+"value": 6535,
+"source": "The_Henry_Ford"
+},
+{
+"answer": "Country Music Hall of Fame",
+"value": 5374,
+"source": "Country_Music_Hall_of_Fame_and_Museum"
+},
+{
+"answer": "Newseum",
+"value": 4420,
+"source": "Newseum"
+},
+{
+"answer": "Virginia Museum of Fine Arts",
+"value": 1186,
+"source": "Virginia_Museum_of_Fine_Arts"
+},
+{
+"answer": "SFMOMA",
+"value": 2857,
+"source": "San_Francisco_Museum_of_Modern_Art"
+},
+{
+"answer": "Colonial Williamsburg",
+"value": 6243,
+"source": "Colonial_Williamsburg"
+},
+{
+"answer": "The Mob Museum",
+"value": 1689,
+"source": "Mob_Museum"
+},
+{
+"answer": "National WWII Museum",
+"value": 2798,
+"source": "The_National_WWII_Museum"
+},
+{
+"answer": "The Broad",
+"value": 2192,
+"source": "The_Broad"
+},
+{
+"answer": "Exploratorium",
+"value": 2359,
+"source": "Exploratorium"
+},
+{
+"answer": "HMS Victory",
+"value": 49898,
+"source": "HMS_Victory"
+},
+{
+"answer": "Battleship Missouri Memorial",
+"value": 35563,
+"source": "USS_Missouri_(BB-63)"
+},
+{
+"answer": "California Academy of Sciences",
+"value": 2453,
+"source": "California_Academy_of_Sciences"
+},
+{
+"answer": "Winchester Mystery House",
+"value": 23127,
+"source": "Winchester_Mystery_House"
+},
+{
+"answer": "HMS Belfast",
+"value": 22223,
+"source": "HMS_Belfast"
+},
+{
+"answer": "Bletchley Park",
+"value": 20078,
+"source": "Bletchley_Park"
+},
+{
+"answer": "Cutty Sark",
+"value": 19350,
+"source": "Cutty_Sark"
+},
+{
+"answer": "National Museum of the Marine Corps",
+"value": 2389,
+"source": "National_Museum_of_the_Marine_Corps"
+},
+{
+"answer": "Tuol Sleng Genocide Museum",
+"value": 16395,
+"source": "Tuol_Sleng_Genocide_Museum"
+},
+{
+"answer": "Roman Baths",
+"value": 12634,
+"source": "Roman_Baths_(Bath)"
+},
+{
+"answer": "Hirshhorn Museum",
+"value": 2391,
+"source": "Hirshhorn_Museum_and_Sculpture_Garden"
+},
+{
+"answer": "Morgan Library & Museum",
+"value": 11779,
+"source": "Morgan_Library_&_Museum"
+},
+{
+"answer": "Ark Encounter",
+"value": 11703,
+"source": "Ark_Encounter"
+},
+{
+"answer": "Meow Wolf",
+"value": 11286,
+"source": "Meow_Wolf"
+},
+{
+"answer": "SS Great Britain",
+"value": 10763,
+"source": "SS_Great_Britain"
+},
+{
+"answer": "Ellis Island",
+"value": 24286,
+"source": "Ellis_Island"
+},
+{
+"answer": "The Cloisters",
+"value": 11675,
+"source": "The_Cloisters"
+},
+{
+"answer": "House on the Rock",
+"value": 10458,
+"source": "House_on_the_Rock"
+},
+{
+"answer": "The Frick",
+"value": 10106,
+"source": "Frick_Collection"
+},
+{
+"answer": "Ford's Theatre",
+"value": 10083,
+"source": "Ford's_Theatre"
+},
+{
+"answer": "Museum of Innocence",
+"value": 9648,
+"source": "The_Museum_of_Innocence"
+},
+{
+"answer": "Templo Mayor Museum",
+"value": 9604,
+"source": "Templo_Mayor"
+},
+{
+"answer": "Isabella Stewart Gardner Museum",
+"value": 9114,
+"source": "Isabella_Stewart_Gardner_Museum"
+},
+{
+"answer": "Institute for Contemporary Art (VCU)",
+"value": null,
+"source": null
+},
+{
+"answer": "Edgar Allan Poe Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Hockey Hall of Fame",
+"value": 8991,
+"source": "Hockey_Hall_of_Fame"
+},
+{
+"answer": "City Museum",
+"value": 8578,
+"source": "Museum"
+},
+{
+"answer": "Ronald Reagan Presidential Library",
+"value": 8235,
+"source": "Ronald_Reagan_Presidential_Library"
+},
+{
+"answer": "Eastern State Penitentiary",
+"value": 8226,
+"source": "Eastern_State_Penitentiary"
+},
+{
+"answer": "Mütter Museum",
+"value": 2887,
+"source": "Mütter_Museum"
+},
+{
+"answer": "National Civil Rights Museum",
+"value": 4775,
+"source": "National_Civil_Rights_Museum"
+},
+{
+"answer": "National Museum of the U.S. Air Force",
+"value": 7999,
+"source": "National_Museum_of_the_United_States_Air_Force"
+},
+{
+"answer": "Royal Academy of Arts",
+"value": 7436,
+"source": "Royal_Academy_of_Arts"
+},
+{
+"answer": "Kunsthistorisches Museum",
+"value": 7389,
+"source": "Kunsthistorisches_Museum"
+},
+{
+"answer": "Royal Observatory Greenwich",
+"value": 7078,
+"source": "Royal_Observatory,_Greenwich"
+},
+{
+"answer": "La Brea Tar Pits",
+"value": 27962,
+"source": "La_Brea_Tar_Pits"
+},
+{
+"answer": "City of Arts and Sciences",
+"value": 6722,
+"source": "City_of_Arts_and_Sciences"
+},
+{
+"answer": "National Palace Museum",
+"value": 6688,
+"source": "National_Palace_Museum"
+},
+{
+"answer": "Imperial War Museum",
+"value": 6619,
+"source": "Imperial_War_Museum"
+},
+{
+"answer": "Getty Villa",
+"value": 6552,
+"source": "Getty_Villa"
+},
+{
+"answer": "Louvre Abu Dhabi",
+"value": 6543,
+"source": "Louvre_Abu_Dhabi"
+},
+{
+"answer": "Capitoline Museums",
+"value": 6510,
+"source": "Capitoline_Museums"
+},
+{
+"answer": "Galleria Borghese",
+"value": 6349,
+"source": "Galleria_Borghese"
+},
+{
+"answer": "American Civil War Museum",
+"value": 1316,
+"source": "American_Civil_War_Museum"
+},
+{
+"answer": "Vasa Museum",
+"value": 6299,
+"source": "Vasa_Museum"
+},
+{
+"answer": "Kilmainham Gaol",
+"value": 6113,
+"source": "Kilmainham_Gaol"
+},
+{
+"answer": "Grand Palais",
+"value": 6064,
+"source": "Grand_Palais"
+},
+{
+"answer": "Tate Britain",
+"value": 6057,
+"source": "Tate_Britain"
+},
+{
+"answer": "Museum of Science (Boston)",
+"value": 1545,
+"source": "Museum_of_Science_(Boston)"
+},
+{
+"answer": "Tower of David Museum",
+"value": 6032,
+"source": "Tower_of_David"
+},
+{
+"answer": "Rothko Chapel",
+"value": 5795,
+"source": "Rothko_Chapel"
+},
+{
+"answer": "Wallace Collection",
+"value": 5493,
+"source": "Wallace_Collection"
+},
+{
+"answer": "Ashmolean Museum",
+"value": 5487,
+"source": "Ashmolean_Museum"
+},
+{
+"answer": "Taliesin West",
+"value": 5478,
+"source": "Taliesin_West"
+},
+{
+"answer": "Griffith Observatory",
+"value": 10593,
+"source": "Griffith_Observatory"
+},
+{
+"answer": "Palace of Versailles",
+"value": 55006,
+"source": "Palace_of_Versailles"
+},
+{
+"answer": "Beamish Museum",
+"value": 5189,
+"source": "Beamish_Museum"
+},
+{
+"answer": "Topkapi Palace",
+"value": 19682,
+"source": "Topkapı_Palace"
+},
+{
+"answer": "Palacio de Bellas Artes",
+"value": 5187,
+"source": "Palacio_de_Bellas_Artes"
+},
+{
+"answer": "Georgia Aquarium",
+"value": 9479,
+"source": "Georgia_Aquarium"
+},
+{
+"answer": "College Football Hall of Fame",
+"value": 5060,
+"source": "College_Football_Hall_of_Fame"
+},
+{
+"answer": "Museum Island",
+"value": 4987,
+"source": "Museum_Island"
+},
+{
+"answer": "The Huntington",
+"value": 4941,
+"source": "Huntington_Library"
+},
+{
+"answer": "Thyssen-Bornemisza Museum",
+"value": 4878,
+"source": "Thyssen-Bornemisza_Museum"
+},
+{
+"answer": "Space Center Houston",
+"value": 2283,
+"source": "Space_Center_Houston"
+},
+{
+"answer": "Frida Kahlo Museum",
+"value": 4761,
+"source": "Frida_Kahlo_Museum"
+},
+{
+"answer": "Evergreen Aviation & Space Museum",
+"value": 4713,
+"source": "North_American_Aerospace_Museum"
+},
+{
+"answer": "Titanic Belfast",
+"value": 4685,
+"source": "Titanic_Belfast"
+},
+{
+"answer": "Museum of Pop Culture",
+"value": 4671,
+"source": "Museum_of_Pop_Culture"
+},
+{
+"answer": "Oklahoma City National Memorial",
+"value": 4642,
+"source": "Oklahoma_City_National_Memorial"
+},
+{
+"answer": "Crystal Bridges",
+"value": 4068,
+"source": "Crystal_Bridges_Museum_of_American_Art"
+},
+{
+"answer": "Mozart's Birthplace",
+"value": 4556,
+"source": "Mozart's_birthplace"
+},
+{
+"answer": "Vizcaya Museum and Gardens",
+"value": 4527,
+"source": "Vizcaya_Museum_and_Gardens"
+},
+{
+"answer": "Richard Nixon Presidential Library",
+"value": 4526,
+"source": "Richard_Nixon_Presidential_Library_and_Museum"
+},
+{
+"answer": "Mauritshuis",
+"value": 4497,
+"source": "Mauritshuis"
+},
+{
+"answer": "USS Midway Museum",
+"value": 4208,
+"source": "USS_Midway_Museum"
+},
+{
+"answer": "National Museum of Korea",
+"value": 4174,
+"source": "National_Museum_of_Korea"
+},
+{
+"answer": "The Barnes Foundation",
+"value": 3917,
+"source": "Barnes_Foundation"
+},
+{
+"answer": "Kelvingrove Art Gallery and Museum",
+"value": 4140,
+"source": "Kelvingrove_Art_Gallery_and_Museum"
+},
+{
+"answer": "Churchill War Rooms",
+"value": 4095,
+"source": "Churchill_War_Rooms"
+},
+{
+"answer": "George W. Bush Presidential Center",
+"value": 4025,
+"source": "George_W._Bush_Presidential_Center"
+},
+{
+"answer": "The Whitney",
+"value": 917,
+"source": "Whitney_Museum"
+},
+{
+"answer": "Musée de l'Orangerie",
+"value": 3926,
+"source": "Musée_de_l'Orangerie"
+},
+{
+"answer": "Museo Soumaya",
+"value": 3908,
+"source": "Museo_Soumaya"
+},
+{
+"answer": "World of Coca-Cola",
+"value": 2972,
+"source": "World_of_Coca-Cola"
+},
+{
+"answer": "National Railway Museum",
+"value": 3907,
+"source": "National_Railway_Museum"
+},
+{
+"answer": "Brooklyn Museum",
+"value": 4246,
+"source": "Brooklyn_Museum"
+},
+{
+"answer": "Galleria dell'Accademia",
+"value": 3862,
+"source": "Galleria_dell'Accademia"
+},
+{
+"answer": "Louisiana Museum of Modern Art",
+"value": 3835,
+"source": "Louisiana_Museum_of_Modern_Art"
+},
+{
+"answer": "Museum of Ice Cream",
+"value": 968,
+"source": "Museum_of_Ice_Cream"
+},
+{
+"answer": "Ny Carlsberg Glyptotek",
+"value": 3822,
+"source": "Ny_Carlsberg_Glyptotek"
+},
+{
+"answer": "Museum of the Future",
+"value": 3822,
+"source": "Museum_of_the_Future"
+},
+{
+"answer": "Palace Museum",
+"value": 3763,
+"source": "Palace_Museum"
+},
+{
+"answer": "Schindler's Factory",
+"value": 3689,
+"source": "Oskar_Schindler's_Enamel_Factory"
+},
+{
+"answer": "Creation Museum",
+"value": 3668,
+"source": "Creation_Museum"
+},
+{
+"answer": "Motown Museum",
+"value": 3661,
+"source": "Hitsville_U.S.A."
+},
+{
+"answer": "Australian War Memorial",
+"value": 3650,
+"source": "Australian_War_Memorial"
+},
+{
+"answer": "Guggenheim Bilbao",
+"value": 15403,
+"source": "Guggenheim_Museum_Bilbao"
+},
+{
+"answer": "Centre Pompidou",
+"value": 10876,
+"source": "Centre_Pompidou"
+},
+{
+"answer": "Dalí Theatre-Museum",
+"value": 3591,
+"source": "Dalí_Theatre_and_Museum"
+},
+{
+"answer": "Jamestown Settlement",
+"value": 2231,
+"source": "Jamestown_Settlement"
+},
+{
+"answer": "Harry S. Truman Library",
+"value": 3572,
+"source": "Harry_S._Truman_Presidential_Library_and_Museum"
+},
+{
+"answer": "Pergamon Museum",
+"value": 6895,
+"source": "Pergamon_Museum"
+},
+{
+"answer": "Musée de Cluny",
+"value": 3552,
+"source": "Musée_de_Cluny"
+},
+{
+"answer": "National Archaeological Museum, Athens",
+"value": 3550,
+"source": "National_Archaeological_Museum,_Athens"
+},
+{
+"answer": "Museum of Flight",
+"value": 3522,
+"source": "Museum_of_Flight"
+},
+{
+"answer": "Naples National Archaeological Museum",
+"value": 3474,
+"source": "National_Archaeological_Museum,_Naples"
+},
+{
+"answer": "Cleveland Museum of Art",
+"value": 3448,
+"source": "Cleveland_Museum_of_Art"
+},
+{
+"answer": "Sir John Soane's Museum",
+"value": 3437,
+"source": "Sir_John_Soane's_Museum"
+},
+{
+"answer": "National Museum of Scotland",
+"value": 3430,
+"source": "National_Museum_of_Scotland"
+},
+{
+"answer": "Topography of Terror",
+"value": 3394,
+"source": "Topography_of_Terror"
+},
+{
+"answer": "Altes Museum",
+"value": 3345,
+"source": "Altes_Museum"
+},
+{
+"answer": "Miniatur Wunderland",
+"value": 3276,
+"source": "Miniatur_Wunderland"
+},
+{
+"answer": "Tretyakov Gallery",
+"value": 3262,
+"source": "Tretyakov_Gallery"
+},
+{
+"answer": "Detroit Institute of Arts",
+"value": 3260,
+"source": "Detroit_Institute_of_Arts"
+},
+{
+"answer": "Computer History Museum",
+"value": 3239,
+"source": "Computer_History_Museum"
+},
+{
+"answer": "Fondation Louis Vuitton",
+"value": 3238,
+"source": "Louis_Vuitton_Foundation"
+},
+{
+"answer": "Yad Vashem",
+"value": 12593,
+"source": "Yad_Vashem"
+},
+{
+"answer": "MONA",
+"value": 3183,
+"source": "Museum_of_Old_and_New_Art"
+},
+{
+"answer": "Science Museum of Virginia",
+"value": 440,
+"source": "Science_Museum_of_Virginia"
+},
+{
+"answer": "Neues Museum",
+"value": 3163,
+"source": "Neues_Museum"
+},
+{
+"answer": "Albertina",
+"value": 3122,
+"source": "Albertina"
+},
+{
+"answer": "Petersen Automotive Museum",
+"value": 4977,
+"source": "Petersen_Automotive_Museum"
+},
+{
+"answer": "Ghibli Museum",
+"value": 3078,
+"source": "Ghibli_Museum"
+},
+{
+"answer": "Riverside Museum",
+"value": 3075,
+"source": "Riverside_Museum"
+},
+{
+"answer": "War Remnants Museum",
+"value": 3075,
+"source": "War_Remnants_Museum"
+},
+{
+"answer": "Winterthur",
+"value": 3046,
+"source": "Winterthur_Museum,_Garden_and_Library"
+},
+{
+"answer": "Deutsches Museum",
+"value": 3029,
+"source": "Deutsches_Museum"
+},
+{
+"answer": "Tokyo National Museum",
+"value": 2997,
+"source": "Tokyo_National_Museum"
+},
+{
+"answer": "Alte Pinakothek",
+"value": 2983,
+"source": "Alte_Pinakothek"
+},
+{
+"answer": "Royal Ontario Museum",
+"value": 5056,
+"source": "Royal_Ontario_Museum"
+},
+{
+"answer": "Kröller-Müller Museum",
+"value": 2969,
+"source": "Kröller-Müller_Museum"
+},
+{
+"answer": "Peggy Guggenheim Collection",
+"value": 2955,
+"source": "Peggy_Guggenheim_Collection"
+},
+{
+"answer": "Clinton Presidential Center",
+"value": 2952,
+"source": "Clinton_Presidential_Center"
+},
+{
+"answer": "Petit Palais",
+"value": 2943,
+"source": "Petit_Palais"
+},
+{
+"answer": "Pima Air & Space Museum",
+"value": 2931,
+"source": "Pima_Air_&_Space_Museum"
+},
+{
+"answer": "Walters Art Museum",
+"value": 2925,
+"source": "Walters_Art_Museum"
+},
+{
+"answer": "Shedd Aquarium",
+"value": 3753,
+"source": "Shedd_Aquarium"
+},
+{
+"answer": "Egyptian Museum (Cairo)",
+"value": 5356,
+"source": "Egyptian_Museum"
+},
+{
+"answer": "Royal Tyrrell Museum",
+"value": 2911,
+"source": "Royal_Tyrrell_Museum_of_Palaeontology"
+},
+{
+"answer": "Pushkin Museum",
+"value": 2903,
+"source": "Pushkin_Museum"
+},
+{
+"answer": "Frost Science Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Indian Museum",
+"value": 2892,
+"source": "Indian_Museum"
+},
+{
+"answer": "Morse Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Munch Museum",
+"value": 2846,
+"source": "Munch_Museum"
+},
+{
+"answer": "Ernest Hemingway Home",
+"value": null,
+"source": null
+},
+{
+"answer": "Milwaukee Art Museum",
+"value": 2833,
+"source": "Milwaukee_Art_Museum"
+},
+{
+"answer": "The Hermitage",
+"value": 892,
+"source": "Hermitage"
+},
+{
+"answer": "Legion of Honor",
+"value": 2800,
+"source": "Legion_of_Honor_(museum)"
+},
+{
+"answer": "The Dalí Museum",
+"value": 2447,
+"source": "Salvador_Dalí_Museum"
+},
+{
+"answer": "Istanbul Archaeology Museums",
+"value": 2782,
+"source": "Istanbul_Archaeology_Museums"
+},
+{
+"answer": "California Science Center",
+"value": 2781,
+"source": "California_Science_Center"
+},
+{
+"answer": "Musée Rodin",
+"value": 2766,
+"source": "Musée_Rodin"
+},
+{
+"answer": "Smithsonian American Art Museum",
+"value": 2765,
+"source": "Smithsonian_American_Art_Museum"
+},
+{
+"answer": "LBJ Presidential Library",
+"value": 2743,
+"source": "Lyndon_Baines_Johnson_Library_and_Museum"
+},
+{
+"answer": "Musée Marmottan Monet",
+"value": 2739,
+"source": "Musée_Marmottan_Monet"
+},
+{
+"answer": "Jim Thompson House",
+"value": 2698,
+"source": "Jim_Thompson_House"
+},
+{
+"answer": "War Memorial of Korea",
+"value": 2688,
+"source": "War_Memorial_of_Korea"
+},
+{
+"answer": "Te Papa",
+"value": 2686,
+"source": "Te_Papa"
+},
+{
+"answer": "Reina Sofía",
+"value": 5661,
+"source": "Museo_Nacional_Centro_de_Arte_Reina_Sofía"
+},
+{
+"answer": "Museum of London",
+"value": 2667,
+"source": "London_Museum"
+},
+{
+"answer": "House of Terror",
+"value": 2657,
+"source": "House_of_Terror"
+},
+{
+"answer": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+"value": 2657,
+"source": "Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya"
+},
+{
+"answer": "Museum of Jurassic Technology",
+"value": 2647,
+"source": "Museum_of_Jurassic_Technology"
+},
+{
+"answer": "Nikola Tesla Museum",
+"value": 2646,
+"source": "Nikola_Tesla_Museum"
+},
+{
+"answer": "Museum of Sex",
+"value": 2898,
+"source": "Museum_of_Sex"
+},
+{
+"answer": "National Museum, New Delhi",
+"value": 2641,
+"source": "National_Museum_of_India"
+},
+{
+"answer": "Charles H. Wright Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "National Museum of China",
+"value": 2629,
+"source": "National_Museum_of_China"
+},
+{
+"answer": "National Gallery of Victoria",
+"value": 2614,
+"source": "National_Gallery_of_Victoria"
+},
+{
+"answer": "Salar Jung Museum",
+"value": 2563,
+"source": "Salar_Jung_Museum"
+},
+{
+"answer": "Ontario Science Centre",
+"value": 2522,
+"source": "Ontario_Science_Centre"
+},
+{
+"answer": "National Maritime Museum",
+"value": 2517,
+"source": "National_Maritime_Museum"
+},
+{
+"answer": "Plimoth Patuxet",
+"value": 2508,
+"source": "Plimoth_Patuxet"
+},
+{
+"answer": "Bargello",
+"value": 2502,
+"source": "Bargello"
+},
+{
+"answer": "Art Gallery of Ontario",
+"value": 2500,
+"source": "Art_Gallery_of_Ontario"
+},
+{
+"answer": "Guinness Storehouse",
+"value": 2498,
+"source": "Guinness_Storehouse"
+},
+{
+"answer": "National Museum of Anthropology (Mexico City)",
+"value": 4198,
+"source": "National_Museum_of_Anthropology_(Mexico)"
+},
+{
+"answer": "National WWI Museum",
+"value": 2489,
+"source": "National_World_War_I_Museum_and_Memorial"
+},
+{
+"answer": "Norman Rockwell Museum",
+"value": 2448,
+"source": "Norman_Rockwell_Museum"
+},
+{
+"answer": "Cooper Hewitt",
+"value": 2446,
+"source": "Cooper_Hewitt,_Smithsonian_Design_Museum"
+},
+{
+"answer": "Ringling Museum",
+"value": 2439,
+"source": "John_and_Mable_Ringling_Museum_of_Art"
+},
+{
+"answer": "Musée Carnavalet",
+"value": 2438,
+"source": "Musée_Carnavalet"
+},
+{
+"answer": "Sun Studio",
+"value": 2426,
+"source": "Sun_Studio"
+},
+{
+"answer": "Scottish National Gallery",
+"value": 2415,
+"source": "Scottish_National_Gallery"
+},
+{
+"answer": "Auschwitz-Birkenau Memorial and Museum",
+"value": 5053,
+"source": "Auschwitz-Birkenau_State_Museum"
+},
+{
+"answer": "Benesse Art Site",
+"value": 2389,
+"source": "Naoshima"
+},
+{
+"answer": "Hiroshima Peace Memorial Museum",
+"value": 2373,
+"source": "Hiroshima_Peace_Memorial_Museum"
+},
+{
+"answer": "National Museum (Prague)",
+"value": 2369,
+"source": "National_Museum_(Prague)"
+},
+{
+"answer": "Nelson-Atkins Museum of Art",
+"value": 2336,
+"source": "Nelson-Atkins_Museum_of_Art"
+},
+{
+"answer": "Alte Nationalgalerie",
+"value": 2331,
+"source": "Alte_Nationalgalerie"
+},
+{
+"answer": "Black Country Living Museum",
+"value": 2323,
+"source": "Black_Country_Living_Museum"
+},
+{
+"answer": "National Museum of the American Indian",
+"value": 2311,
+"source": "National_Museum_of_the_American_Indian"
+},
+{
+"answer": "MNAC",
+"value": 2301,
+"source": "Museu_Nacional_d'Art_de_Catalunya"
+},
+{
+"answer": "National Gallery of Canada",
+"value": 2283,
+"source": "National_Gallery_of_Canada"
+},
+{
+"answer": "NASCAR Hall of Fame",
+"value": 2281,
+"source": "NASCAR_Hall_of_Fame"
+},
+{
+"answer": "National Mississippi River Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Museo di Capodimonte",
+"value": 2247,
+"source": "Museo_di_Capodimonte"
+},
+{
+"answer": "Muséum national d'histoire naturelle",
+"value": 2239,
+"source": "National_Museum_of_Natural_History,_France"
+},
+{
+"answer": "Negro Leagues Baseball Museum",
+"value": 2237,
+"source": "Negro_Leagues_Baseball_Museum"
+},
+{
+"answer": "Gallerie dell'Accademia",
+"value": 2231,
+"source": "Gallerie_dell'Accademia"
+},
+{
+"answer": "Fitzwilliam Museum",
+"value": 2212,
+"source": "Fitzwilliam_Museum"
+},
+{
+"answer": "New-York Historical Society",
+"value": 2199,
+"source": "New_York_Historical"
+},
+{
+"answer": "The Beatles Story",
+"value": 2180,
+"source": "The_Beatles'_Story"
+},
+{
+"answer": "Museum of Islamic Art, Doha",
+"value": 2160,
+"source": "Museum_of_Islamic_Art,_Doha"
+},
+{
+"answer": "Bode Museum",
+"value": 2156,
+"source": "Bode_Museum"
+},
+{
+"answer": "Kimbell Art Museum",
+"value": 2151,
+"source": "Kimbell_Art_Museum"
+},
+{
+"answer": "Stedelijk Museum",
+"value": 2117,
+"source": "Stedelijk_Museum_Amsterdam"
+},
+{
+"answer": "Clark Art Institute",
+"value": 2102,
+"source": "Clark_Art_Institute"
+},
+{
+"answer": "Harvard Art Museums",
+"value": 2099,
+"source": "Harvard_Art_Museums"
+},
+{
+"answer": "National Cowboy & Western Heritage Museum",
+"value": 2082,
+"source": "National_Cowboy_&_Western_Heritage_Museum"
+},
+{
+"answer": "Russian Museum",
+"value": 2022,
+"source": "Russian_Museum"
+},
+{
+"answer": "Corning Museum of Glass",
+"value": 1858,
+"source": "Corning_Museum_of_Glass"
+},
+{
+"answer": "Serpentine Galleries",
+"value": 2015,
+"source": "Serpentine_Galleries"
+},
+{
+"answer": "MoMA PS1",
+"value": 1987,
+"source": "MoMA_PS1"
+},
+{
+"answer": "MAXXI",
+"value": 1984,
+"source": "MAXXI"
+},
+{
+"answer": "Adler Planetarium",
+"value": 1970,
+"source": "Adler_Planetarium"
+},
+{
+"answer": "Canadian Museum of History",
+"value": 1968,
+"source": "Canadian_Museum_of_History"
+},
+{
+"answer": "Naturhistorisches Museum",
+"value": 1949,
+"source": "Natural_History_Museum,_Vienna"
+},
+{
+"answer": "Museo Nazionale Romano",
+"value": 1923,
+"source": "Museo_Nazionale_Romano"
+},
+{
+"answer": "São Paulo Museum of Art",
+"value": 1916,
+"source": "São_Paulo_Museum_of_Art"
+},
+{
+"answer": "Art Gallery of New South Wales",
+"value": 1909,
+"source": "Art_Gallery_of_New_South_Wales"
+},
+{
+"answer": "Muhammad Ali Center",
+"value": 1900,
+"source": "Muhammad_Ali_Center"
+},
+{
+"answer": "Courtauld Gallery",
+"value": 1896,
+"source": "Courtauld_Gallery"
+},
+{
+"answer": "The Strong National Museum of Play",
+"value": 1743,
+"source": "The_Strong_National_Museum_of_Play"
+},
+{
+"answer": "Royal Museums of Fine Arts of Belgium",
+"value": 1895,
+"source": "Royal_Museums_of_Fine_Arts_of_Belgium"
+},
+{
+"answer": "London Transport Museum",
+"value": 1889,
+"source": "London_Transport_Museum"
+},
+{
+"answer": "Kunstmuseum Basel",
+"value": 1886,
+"source": "Kunstmuseum_Basel"
+},
+{
+"answer": "Museu Picasso",
+"value": 1883,
+"source": "Museu_Picasso"
+},
+{
+"answer": "Museo Egizio",
+"value": 1875,
+"source": "Museo_Egizio"
+},
+{
+"answer": "Aga Khan Museum",
+"value": 1866,
+"source": "Aga_Khan_Museum"
+},
+{
+"answer": "Natural History Museum of Los Angeles County",
+"value": 1856,
+"source": "Natural_History_Museum_of_Los_Angeles_County"
+},
+{
+"answer": "Pinacoteca di Brera",
+"value": 1856,
+"source": "Pinacoteca_di_Brera"
+},
+{
+"answer": "Skansen",
+"value": 1856,
+"source": "Skansen"
+},
+{
+"answer": "Museum of Fine Arts, Houston",
+"value": 1844,
+"source": "Museum_of_Fine_Arts,_Houston"
+},
+{
+"answer": "Mark Twain House",
+"value": 1838,
+"source": "Mark_Twain_House"
+},
+{
+"answer": "Musée de l'Armée",
+"value": 1831,
+"source": "Army_Museum_(Paris)"
+},
+{
+"answer": "National Naval Aviation Museum",
+"value": 1829,
+"source": "National_Naval_Aviation_Museum"
+},
+{
+"answer": "National Museum of Iraq",
+"value": 1829,
+"source": "Iraq_Museum"
+},
+{
+"answer": "Horniman Museum",
+"value": 1815,
+"source": "Horniman_Museum"
+},
+{
+"answer": "National Museum of the Philippines",
+"value": 1807,
+"source": "National_Museum_of_the_Philippines"
+},
+{
+"answer": "Whitney Plantation",
+"value": 1798,
+"source": "Whitney_Plantation_Historic_District"
+},
+{
+"answer": "Carnegie Museum of Natural History",
+"value": 1763,
+"source": "Carnegie_Museum_of_Natural_History"
+},
+{
+"answer": "National Gallery of Ireland",
+"value": 1761,
+"source": "National_Gallery_of_Ireland"
+},
+{
+"answer": "Norton Simon Museum",
+"value": 1754,
+"source": "Norton_Simon_Museum"
+},
+{
+"answer": "Musée du quai Branly",
+"value": 1752,
+"source": "Musée_du_Quai_Branly_–_Jacques_Chirac"
+},
+{
+"answer": "Walt Disney Family Museum",
+"value": 1750,
+"source": "Walt_Disney_Family_Museum"
+},
+{
+"answer": "Saatchi Gallery",
+"value": 1732,
+"source": "Saatchi_Gallery"
+},
+{
+"answer": "Mercedes-Benz Museum",
+"value": 1728,
+"source": "Mercedes-Benz_Museum"
+},
+{
+"answer": "Auckland War Memorial Museum",
+"value": 1721,
+"source": "Auckland_War_Memorial_Museum"
+},
+{
+"answer": "B&O Railroad Museum",
+"value": 1711,
+"source": "National_Museum_of_Railroad_History_&_Innovation"
+},
+{
+"answer": "Gulbenkian Museum",
+"value": 1711,
+"source": "Calouste_Gulbenkian_Museum"
+},
+{
+"answer": "Minneapolis Institute of Art",
+"value": 1708,
+"source": "Minneapolis_Institute_of_Art"
+},
+{
+"answer": "Molly Brown House",
+"value": 1698,
+"source": "Molly_Brown_House"
+},
+{
+"answer": "Albright-Knox Art Gallery",
+"value": 1696,
+"source": "Buffalo_AKG_Art_Museum"
+},
+{
+"answer": "Saint Louis Art Museum",
+"value": 1693,
+"source": "Saint_Louis_Art_Museum"
+},
+{
+"answer": "Asian Art Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "The Phillips Collection",
+"value": 1692,
+"source": "The_Phillips_Collection"
+},
+{
+"answer": "Museum of Tolerance",
+"value": 1684,
+"source": "Museum_of_Tolerance"
+},
+{
+"answer": "Musée Fabre",
+"value": 1676,
+"source": "Musée_Fabre"
+},
+{
+"answer": "M+",
+"value": 1660,
+"source": "M+"
+},
+{
+"answer": "Warsaw Uprising Museum",
+"value": 1654,
+"source": "Warsaw_Rising_Museum"
+},
+{
+"answer": "Wright Brothers National Memorial",
+"value": 1653,
+"source": "Wright_Brothers_National_Memorial"
+},
+{
+"answer": "High Museum of Art",
+"value": 1433,
+"source": "High_Museum_of_Art"
+},
+{
+"answer": "Mystic Seaport",
+"value": 1649,
+"source": "Mystic_Seaport"
+},
+{
+"answer": "Wellcome Collection",
+"value": 1632,
+"source": "Wellcome_Collection"
+},
+{
+"answer": "Wadsworth Atheneum",
+"value": 1624,
+"source": "Wadsworth_Atheneum"
+},
+{
+"answer": "Palais de Tokyo",
+"value": 1624,
+"source": "Palais_de_Tokyo"
+},
+{
+"answer": "Jewish Museum Berlin",
+"value": 1623,
+"source": "Jewish_Museum_Berlin"
+},
+{
+"answer": "Titan Missile Museum",
+"value": 1619,
+"source": "Titan_Missile_Museum"
+},
+{
+"answer": "Pitt Rivers Museum",
+"value": 1611,
+"source": "Pitt_Rivers_Museum"
+},
+{
+"answer": "Tenement Museum",
+"value": 1707,
+"source": "Lower_East_Side_Tenement_Museum"
+},
+{
+"answer": "Powerhouse Museum",
+"value": 1604,
+"source": "Powerhouse_Museum"
+},
+{
+"answer": "Kunsthalle Hamburg",
+"value": 1600,
+"source": "Hamburger_Kunsthalle"
+},
+{
+"answer": "Denver Art Museum",
+"value": 1593,
+"source": "Denver_Art_Museum"
+},
+{
+"answer": "Kremlin Armoury",
+"value": 1590,
+"source": "Kremlin_Armoury"
+},
+{
+"answer": "Yale University Art Gallery",
+"value": 1589,
+"source": "Yale_University_Art_Gallery"
+},
+{
+"answer": "Israel Museum",
+"value": 2819,
+"source": "Israel_Museum"
+},
+{
+"answer": "Burrell Collection",
+"value": 1564,
+"source": "Burrell_Collection"
+},
+{
+"answer": "Sixth Floor Museum",
+"value": 1554,
+"source": "Sixth_Floor_Museum_at_Dealey_Plaza"
+},
+{
+"answer": "The Valentine",
+"value": 343,
+"source": "The_Valentine"
+},
+{
+"answer": "Museum of the Moving Image",
+"value": 1550,
+"source": "Museum_of_the_Moving_Image"
+},
+{
+"answer": "Kunsthaus Zürich",
+"value": 1544,
+"source": "Kunsthaus_Zürich"
+},
+{
+"answer": "National Gallery of Australia",
+"value": 1537,
+"source": "National_Gallery_of_Australia"
+},
+{
+"answer": "Museum of Tomorrow",
+"value": 1524,
+"source": "Museum_of_Tomorrow"
+},
+{
+"answer": "Fram Museum",
+"value": 1519,
+"source": "Fram_Museum"
+},
+{
+"answer": "Dulwich Picture Gallery",
+"value": 1503,
+"source": "Dulwich_Picture_Gallery"
+},
+{
+"answer": "Royal Armouries",
+"value": 1501,
+"source": "Royal_Armouries"
+},
+{
+"answer": "Old Sturbridge Village",
+"value": 1482,
+"source": "Old_Sturbridge_Village"
+},
+{
+"answer": "Houston Museum of Natural Science",
+"value": 1481,
+"source": "Houston_Museum_of_Natural_Science"
+},
+{
+"answer": "Montreal Museum of Fine Arts",
+"value": 1479,
+"source": "Montreal_Museum_of_Fine_Arts"
+},
+{
+"answer": "Heraklion Archaeological Museum",
+"value": 1477,
+"source": "Heraklion_Archaeological_Museum"
+},
+{
+"answer": "Pearl Harbor National Memorial",
+"value": 1476,
+"source": "Pearl_Harbor_National_Memorial"
+},
+{
+"answer": "Penn Museum",
+"value": 1476,
+"source": "Penn_Museum"
+},
+{
+"answer": "V&A Dundee",
+"value": 1458,
+"source": "V&A_Dundee"
+},
+{
+"answer": "Shanghai Museum",
+"value": 1458,
+"source": "Shanghai_Museum"
+},
+{
+"answer": "Menil Collection",
+"value": 1451,
+"source": "Menil_Collection"
+},
+{
+"answer": "Bishop Museum",
+"value": 1449,
+"source": "Bishop_Museum"
+},
+{
+"answer": "Museum of Contemporary Art, Los Angeles",
+"value": 1446,
+"source": "Museum_of_Contemporary_Art,_Los_Angeles"
+},
+{
+"answer": "Nauticus",
+"value": 1143,
+"source": "Nauticus"
+},
+{
+"answer": "Mass MoCA",
+"value": 1442,
+"source": "Massachusetts_Museum_of_Contemporary_Art"
+},
+{
+"answer": "Children's Museum of Richmond",
+"value": 97,
+"source": "Children's_Museum_of_Richmond"
+},
+{
+"answer": "Cosmosphere",
+"value": 1424,
+"source": "Cosmosphere"
+},
+{
+"answer": "Science World",
+"value": null,
+"source": null
+},
+{
+"answer": "Design Museum",
+"value": 1423,
+"source": "Design_Museum"
+},
+{
+"answer": "POLIN Museum",
+"value": 1422,
+"source": "POLIN_Museum_of_the_History_of_Polish_Jews"
+},
+{
+"answer": "BMW Museum",
+"value": 1421,
+"source": "BMW_Museum"
+},
+{
+"answer": "National Museum of Ireland",
+"value": 1415,
+"source": "National_Museum_of_Ireland"
+},
+{
+"answer": "Perot Museum",
+"value": 1412,
+"source": "Perot_Museum_of_Nature_and_Science"
+},
+{
+"answer": "Louisville Slugger Museum",
+"value": 1399,
+"source": "Louisville_Slugger_Museum_&_Factory"
+},
+{
+"answer": "Jorvik Viking Centre",
+"value": 1399,
+"source": "Jorvik_Viking_Centre"
+},
+{
+"answer": "Museo Tamayo",
+"value": null,
+"source": null
+},
+{
+"answer": "Museo Nacional de Bellas Artes",
+"value": null,
+"source": null
+},
+{
+"answer": "National Archives",
+"value": 687,
+"source": "National_archives"
+},
+{
+"answer": "St Fagans National Museum of History",
+"value": 1397,
+"source": "St_Fagans_National_Museum_of_History"
+},
+{
+"answer": "Museum of Broken Relationships",
+"value": 1390,
+"source": "Museum_of_Broken_Relationships"
+},
+{
+"answer": "Storm King Art Center",
+"value": 1382,
+"source": "Storm_King_Art_Center"
+},
+{
+"answer": "Toledo Museum of Art",
+"value": 1376,
+"source": "Toledo_Museum_of_Art"
+},
+{
+"answer": "Indianapolis Museum of Art",
+"value": 1370,
+"source": "Indianapolis_Museum_of_Art"
+},
+{
+"answer": "Georgia O'Keeffe Museum",
+"value": 1369,
+"source": "Georgia_O'Keeffe_Museum"
+},
+{
+"answer": "Royal Museum for Central Africa",
+"value": 1368,
+"source": "Royal_Museum_for_Central_Africa"
+},
+{
+"answer": "National Museum of Qatar",
+"value": 1366,
+"source": "National_Museum_of_Qatar"
+},
+{
+"answer": "National Building Museum",
+"value": 1363,
+"source": "National_Building_Museum"
+},
+{
+"answer": "Canadian War Museum",
+"value": 1361,
+"source": "Canadian_War_Museum"
+},
+{
+"answer": "Peabody Essex Museum",
+"value": 1356,
+"source": "Peabody_Essex_Museum"
+},
+{
+"answer": "New Museum",
+"value": 1353,
+"source": "New_Museum"
+},
+{
+"answer": "The Lowry",
+"value": 1347,
+"source": "The_Lowry"
+},
+{
+"answer": "Fotografiska",
+"value": 1344,
+"source": "Fotografiska"
+},
+{
+"answer": "Städel",
+"value": 1343,
+"source": "Städel"
+},
+{
+"answer": "Museo del Oro",
+"value": 1342,
+"source": "Gold_Museum,_Bogotá"
+},
+{
+"answer": "National Museum of Nature and Science",
+"value": 1341,
+"source": "National_Museum_of_Nature_and_Science"
+},
+{
+"answer": "Green Vault",
+"value": 1340,
+"source": "Green_Vault"
+},
+{
+"answer": "National Football Museum",
+"value": 1332,
+"source": "National_Football_Museum"
+},
+{
+"answer": "Australian Museum",
+"value": 1329,
+"source": "Australian_Museum"
+},
+{
+"answer": "Museum of the City of New York",
+"value": 1328,
+"source": "Museum_of_the_City_of_New_York"
+},
+{
+"answer": "Peabody Museum of Natural History",
+"value": 1328,
+"source": "Peabody_Museum_of_Natural_History"
+},
+{
+"answer": "DDR Museum",
+"value": 1327,
+"source": "DDR_Museum"
+},
+{
+"answer": "National Corvette Museum",
+"value": 1325,
+"source": "National_Corvette_Museum"
+},
+{
+"answer": "Renwick Gallery",
+"value": 1320,
+"source": "Renwick_Gallery"
+},
+{
+"answer": "Canadian Museum for Human Rights",
+"value": 1318,
+"source": "Canadian_Museum_for_Human_Rights"
+},
+{
+"answer": "Museum of Fine Arts (Budapest)",
+"value": 1317,
+"source": "Museum_of_Fine_Arts_(Budapest)"
+},
+{
+"answer": "Children's Museum of Indianapolis",
+"value": 1314,
+"source": "The_Children's_Museum_of_Indianapolis"
+},
+{
+"answer": "National Museum Cardiff",
+"value": 1313,
+"source": "National_Museum_Cardiff"
+},
+{
+"answer": "Sherlock Holmes Museum",
+"value": 1312,
+"source": "Sherlock_Holmes_Museum"
+},
+{
+"answer": "Dia Beacon",
+"value": 1305,
+"source": "Dia_Beacon"
+},
+{
+"answer": "Boijmans Van Beuningen",
+"value": 1295,
+"source": "Museum_Boijmans_Van_Beuningen"
+},
+{
+"answer": "Ulster Museum",
+"value": 1292,
+"source": "Ulster_Museum"
+},
+{
+"answer": "National Gallery Singapore",
+"value": 1290,
+"source": "National_Gallery_Singapore"
+},
+{
+"answer": "Museum Ludwig",
+"value": 1284,
+"source": "Museum_Ludwig"
+},
+{
+"answer": "Leopold Museum",
+"value": 1283,
+"source": "Leopold_Museum"
+},
+{
+"answer": "National Museum of the Pacific War",
+"value": 1282,
+"source": "National_Museum_of_the_Pacific_War"
+},
+{
+"answer": "Hammer Museum",
+"value": 1270,
+"source": "Hammer_Museum"
+},
+{
+"answer": "Walker Art Gallery",
+"value": 1268,
+"source": "Walker_Art_Gallery"
+},
+{
+"answer": "National Museum of Denmark",
+"value": 1260,
+"source": "National_Museum_of_Denmark"
+},
+{
+"answer": "Museum of Anatolian Civilizations",
+"value": 1260,
+"source": "Museum_of_Anatolian_Civilizations"
+},
+{
+"answer": "Andy Warhol Museum",
+"value": 1253,
+"source": "The_Andy_Warhol_Museum"
+},
+{
+"answer": "Leeum",
+"value": 1238,
+"source": "Leeum_Museum_of_Art"
+},
+{
+"answer": "Oxford University Museum of Natural History",
+"value": 1230,
+"source": "Oxford_University_Museum_of_Natural_History"
+},
+{
+"answer": "Museum of the American Revolution",
+"value": 738,
+"source": "Museum_of_the_American_Revolution"
+},
+{
+"answer": "Musée Guimet",
+"value": 1227,
+"source": "Guimet_Museum"
+},
+{
+"answer": "Musée Picasso",
+"value": 1222,
+"source": "Musée_Picasso_Paris"
+},
+{
+"answer": "Kon-Tiki Museum",
+"value": 1219,
+"source": "Kon-Tiki_Museum"
+},
+{
+"answer": "Chihuly Garden and Glass",
+"value": 1212,
+"source": "Chihuly_Garden_and_Glass"
+},
+{
+"answer": "Kunstkamera",
+"value": 1206,
+"source": "Kunstkamera"
+},
+{
+"answer": "Dallas Museum of Art",
+"value": 1203,
+"source": "Dallas_Museum_of_Art"
+},
+{
+"answer": "Mary Rose Museum",
+"value": 1203,
+"source": "Mary_Rose_Museum"
+},
+{
+"answer": "National Constitution Center",
+"value": 1201,
+"source": "National_Constitution_Center"
+},
+{
+"answer": "NEMO Science Museum",
+"value": 1197,
+"source": "NEMO_(museum)"
+},
+{
+"answer": "Noguchi Museum",
+"value": 1189,
+"source": "Noguchi_Museum"
+},
+{
+"answer": "Ironbridge Gorge Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Chrysler Museum of Art",
+"value": 855,
+"source": "Chrysler_Museum_of_Art"
+},
+{
+"answer": "San Diego Air & Space Museum",
+"value": 1169,
+"source": "San_Diego_Air_&_Space_Museum"
+},
+{
+"answer": "teamLab Planets",
+"value": 1166,
+"source": "TeamLab_Planets_TOKYO_DMM.com"
+},
+{
+"answer": "Edo-Tokyo Museum",
+"value": 1145,
+"source": "Edo-Tokyo_Museum"
+},
+{
+"answer": "Miho Museum",
+"value": 1139,
+"source": "Miho_Museum"
+},
+{
+"answer": "Benaki Museum",
+"value": 1135,
+"source": "Benaki_Museum"
+},
+{
+"answer": "Bangkok National Museum",
+"value": 1135,
+"source": "Bangkok_National_Museum"
+},
+{
+"answer": "Museum of the Rockies",
+"value": 1128,
+"source": "Museum_of_the_Rockies"
+},
+{
+"answer": "ABBA The Museum",
+"value": 1122,
+"source": "ABBA_The_Museum"
+},
+{
+"answer": "Musée Grévin",
+"value": 1121,
+"source": "Musée_Grévin"
+},
+{
+"answer": "Bata Shoe Museum",
+"value": 1106,
+"source": "Bata_Shoe_Museum"
+},
+{
+"answer": "Nagasaki Atomic Bomb Museum",
+"value": 1104,
+"source": "Nagasaki_Atomic_Bomb_Museum"
+},
+{
+"answer": "Tate St Ives",
+"value": 1103,
+"source": "Tate_St_Ives"
+},
+{
+"answer": "Lahore Museum",
+"value": 1102,
+"source": "Lahore_Museum"
+},
+{
+"answer": "Harley-Davidson Museum",
+"value": 1100,
+"source": "Harley-Davidson_Museum"
+},
+{
+"answer": "Shelburne Museum",
+"value": 1086,
+"source": "Shelburne_Museum"
+},
+{
+"answer": "COSI",
+"value": 1072,
+"source": "COSI"
+},
+{
+"answer": "Chester Beatty Library",
+"value": 1070,
+"source": "Chester_Beatty_Library"
+},
+{
+"answer": "Moco Museum",
+"value": 1069,
+"source": "Moco_Museum"
+},
+{
+"answer": "Science and Industry Museum",
+"value": 1068,
+"source": "Science_and_Industry_Museum"
+},
+{
+"answer": "National Museum of Iran",
+"value": 1064,
+"source": "National_Museum_of_Iran"
+},
+{
+"answer": "National Museum of Indonesia",
+"value": 1062,
+"source": "National_Museum_of_Indonesia"
+},
+{
+"answer": "MAS",
+"value": 1061,
+"source": "Museum_aan_de_Stroom"
+},
+{
+"answer": "Seattle Art Museum",
+"value": 1061,
+"source": "Seattle_Art_Museum"
+},
+{
+"answer": "German Historical Museum",
+"value": 1060,
+"source": "German_Historical_Museum"
+},
+{
+"answer": "Spam Museum",
+"value": 1058,
+"source": "Spam_Museum"
+},
+{
+"answer": "ArtScience Museum",
+"value": 1053,
+"source": "ArtScience_Museum"
+},
+{
+"answer": "Baltimore Museum of Art",
+"value": 1041,
+"source": "Baltimore_Museum_of_Art"
+},
+{
+"answer": "Mariners' Museum",
+"value": 719,
+"source": "Mariners'_Museum_and_Park"
+},
+{
+"answer": "Melbourne Museum",
+"value": 1036,
+"source": "Melbourne_Museum"
+},
+{
+"answer": "Milwaukee Public Museum",
+"value": 1032,
+"source": "Milwaukee_Public_Museum"
+},
+{
+"answer": "Musée Jacquemart-André",
+"value": 1024,
+"source": "Musée_Jacquemart-André"
+},
+{
+"answer": "Walker Art Center",
+"value": 1023,
+"source": "Walker_Art_Center"
+},
+{
+"answer": "Canadian Museum of Nature",
+"value": 1016,
+"source": "Canadian_Museum_of_Nature"
+},
+{
+"answer": "Neon Museum",
+"value": 1015,
+"source": "Neon_Museum"
+},
+{
+"answer": "Neue Pinakothek",
+"value": 1012,
+"source": "Neue_Pinakothek"
+},
+{
+"answer": "Fondation Beyeler",
+"value": 1010,
+"source": "Beyeler_Foundation"
+},
+{
+"answer": "Cincinnati Art Museum",
+"value": 1007,
+"source": "Cincinnati_Art_Museum"
+},
+{
+"answer": "Philbrook Museum",
+"value": 1001,
+"source": "Philbrook_Museum_of_Art"
+},
+{
+"answer": "Pérez Art Museum Miami",
+"value": 996,
+"source": "Pérez_Art_Museum_Miami"
+},
+{
+"answer": "Musée d'Unterlinden",
+"value": 993,
+"source": "Unterlinden_Museum"
+},
+{
+"answer": "Musée Matisse",
+"value": null,
+"source": null
+},
+{
+"answer": "Musée Mécanique",
+"value": 991,
+"source": "Musée_Mécanique"
+},
+{
+"answer": "Museo Arqueológico Nacional",
+"value": 981,
+"source": "National_Museum_of_Archaeology_(Madrid)"
+},
+{
+"answer": "Big Pit National Coal Museum",
+"value": 969,
+"source": "Big_Pit_National_Coal_Museum"
+},
+{
+"answer": "Bayeux Tapestry Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Cité des Sciences et de l'Industrie",
+"value": 955,
+"source": "Cité_des_Sciences_et_de_l'Industrie"
+},
+{
+"answer": "Kunstmuseum Den Haag",
+"value": 955,
+"source": "Kunstmuseum_Den_Haag"
+},
+{
+"answer": "Ateneum",
+"value": 952,
+"source": "Ateneum"
+},
+{
+"answer": "Institute of Contemporary Art, Boston",
+"value": 948,
+"source": "Institute_of_Contemporary_Art,_Boston"
+},
+{
+"answer": "Mill City Museum",
+"value": 947,
+"source": "Mill_City_Museum"
+},
+{
+"answer": "Autry Museum",
+"value": 946,
+"source": "Autry_Museum_of_the_American_West"
+},
+{
+"answer": "Please Touch Museum",
+"value": 934,
+"source": "Please_Touch_Museum"
+},
+{
+"answer": "Norwegian Museum of Cultural History",
+"value": 934,
+"source": "Norwegian_Museum_of_Cultural_History"
+},
+{
+"answer": "Vancouver Art Gallery",
+"value": 931,
+"source": "Vancouver_Art_Gallery"
+},
+{
+"answer": "Tel Aviv Museum of Art",
+"value": 930,
+"source": "Tel_Aviv_Museum_of_Art"
+},
+{
+"answer": "Jewish Museum",
+"value": 926,
+"source": "Jewish_Museum_(Manhattan)"
+},
+{
+"answer": "Rodin Museum",
+"value": 923,
+"source": "Rodin_Museum"
+},
+{
+"answer": "Royal BC Museum",
+"value": 923,
+"source": "Royal_British_Columbia_Museum"
+},
+{
+"answer": "EPIC The Irish Emigration Museum",
+"value": 923,
+"source": "EPIC_The_Irish_Emigration_Museum"
+},
+{
+"answer": "Serralves",
+"value": 921,
+"source": "Serralves"
+},
+{
+"answer": "Hungarian National Museum",
+"value": 920,
+"source": "Hungarian_National_Museum"
+},
+{
+"answer": "Denver Museum of Nature & Science",
+"value": 915,
+"source": "Denver_Museum_of_Nature_and_Science"
+},
+{
+"answer": "Studio Museum in Harlem",
+"value": 913,
+"source": "Studio_Museum_in_Harlem"
+},
+{
+"answer": "OMSI",
+"value": 908,
+"source": "Oregon_Museum_of_Science_and_Industry"
+},
+{
+"answer": "National Portrait Gallery",
+"value": 57,
+"source": "National_Portrait_Gallery"
+},
+{
+"answer": "Inhotim",
+"value": 908,
+"source": "Inhotim"
+},
+{
+"answer": "National Museum of Women in the Arts",
+"value": 907,
+"source": "National_Museum_of_Women_in_the_Arts"
+},
+{
+"answer": "Fundació Joan Miró",
+"value": 907,
+"source": "Fundació_Joan_Miró"
+},
+{
+"answer": "Rembrandt House Museum",
+"value": 897,
+"source": "Rembrandt_House_Museum"
+},
+{
+"answer": "Portland Art Museum",
+"value": 888,
+"source": "Portland_Art_Museum"
+},
+{
+"answer": "Chichu Art Museum",
+"value": 887,
+"source": "Chichu_Art_Museum"
+},
+{
+"answer": "National Museum of Australia",
+"value": 884,
+"source": "National_Museum_of_Australia"
+},
+{
+"answer": "Nezu Museum",
+"value": 880,
+"source": "Nezu_Museum"
+},
+{
+"answer": "Mori Art Museum",
+"value": 861,
+"source": "Mori_Art_Museum"
+},
+{
+"answer": "Fernbank Museum",
+"value": 854,
+"source": "Fernbank_Museum_of_Natural_History"
+},
+{
+"answer": "Museo Picasso Málaga",
+"value": 854,
+"source": "Museo_Picasso_Málaga"
+},
+{
+"answer": "Musée des Confluences",
+"value": 848,
+"source": "Musée_des_Confluences"
+},
+{
+"answer": "Lenbachhaus",
+"value": 844,
+"source": "Lenbachhaus"
+},
+{
+"answer": "Porsche Museum",
+"value": 844,
+"source": "Porsche_Museum"
+},
+{
+"answer": "Cleveland Museum of Natural History",
+"value": 843,
+"source": "Cleveland_Museum_of_Natural_History"
+},
+{
+"answer": "Chicago History Museum",
+"value": 837,
+"source": "Chicago_History_Museum"
+},
+{
+"answer": "Blanton Museum of Art",
+"value": 833,
+"source": "Blanton_Museum_of_Art"
+},
+{
+"answer": "National Museum of Singapore",
+"value": 827,
+"source": "National_Museum_of_Singapore"
+},
+{
+"answer": "Hagley Museum",
+"value": 821,
+"source": "Hagley_Museum_and_Library"
+},
+{
+"answer": "Cosmonautics Museum",
+"value": 811,
+"source": "Memorial_Museum_of_Cosmonautics"
+},
+{
+"answer": "Carnegie Museum of Art",
+"value": 810,
+"source": "Carnegie_Museum_of_Art"
+},
+{
+"answer": "Maritime Museum of the Atlantic",
+"value": 810,
+"source": "Maritime_Museum_of_the_Atlantic"
+},
+{
+"answer": "Charles Dickens Museum",
+"value": 808,
+"source": "Charles_Dickens_Museum"
+},
+{
+"answer": "Buffalo Bill Center of the West",
+"value": 805,
+"source": "Buffalo_Bill_Center_of_the_West"
+},
+{
+"answer": "Pointe-à-Callière",
+"value": 803,
+"source": "Pointe-à-Callière_Museum"
+},
+{
+"answer": "Yorkshire Sculpture Park",
+"value": 795,
+"source": "Yorkshire_Sculpture_Park"
+},
+{
+"answer": "Museo Larco",
+"value": 790,
+"source": "Larco_Museum"
+},
+{
+"answer": "Plantin-Moretus Museum",
+"value": 785,
+"source": "Plantin–Moretus_Museum"
+},
+{
+"answer": "Museum of Contemporary Art Chicago",
+"value": 783,
+"source": "Museum_of_Contemporary_Art_Chicago"
+},
+{
+"answer": "Zeitz MOCAA",
+"value": 781,
+"source": "Zeitz_Museum_of_Contemporary_Art_Africa"
+},
+{
+"answer": "Nairobi National Museum",
+"value": 775,
+"source": "National_Museums_of_Kenya"
+},
+{
+"answer": "World Museum",
+"value": 773,
+"source": "World_Museum"
+},
+{
+"answer": "Bauhaus Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Amon Carter Museum",
+"value": 769,
+"source": "Amon_Carter_Museum_of_American_Art"
+},
+{
+"answer": "North Carolina Museum of Art",
+"value": 764,
+"source": "North_Carolina_Museum_of_Art"
+},
+{
+"answer": "National Art Center, Tokyo",
+"value": 759,
+"source": "The_National_Art_Center,_Tokyo"
+},
+{
+"answer": "RISD Museum",
+"value": 746,
+"source": "Rhode_Island_School_of_Design_Museum"
+},
+{
+"answer": "Istanbul Modern",
+"value": 746,
+"source": "Istanbul_Modern"
+},
+{
+"answer": "El Museo del Barrio",
+"value": 745,
+"source": "El_Museo_del_Barrio"
+},
+{
+"answer": "Sigmund Freud Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Moderna Museet",
+"value": 735,
+"source": "Moderna_Museet"
+},
+{
+"answer": "Hamburger Bahnhof",
+"value": 730,
+"source": "Hamburger_Bahnhof"
+},
+{
+"answer": "Coptic Museum",
+"value": 723,
+"source": "Coptic_Museum"
+},
+{
+"answer": "MAAT",
+"value": 708,
+"source": "Museum_of_Art,_Architecture_and_Technology"
+},
+{
+"answer": "Pinakothek der Moderne",
+"value": 707,
+"source": "Pinakothek_der_Moderne"
+},
+{
+"answer": "Phoenix Art Museum",
+"value": 706,
+"source": "Phoenix_Art_Museum"
+},
+{
+"answer": "Shaanxi History Museum",
+"value": 691,
+"source": "Shaanxi_History_Museum"
+},
+{
+"answer": "National Postal Museum",
+"value": 689,
+"source": "National_Postal_Museum"
+},
+{
+"answer": "American Visionary Art Museum",
+"value": 688,
+"source": "American_Visionary_Art_Museum"
+},
+{
+"answer": "National Museum of Nuclear Science & History",
+"value": 688,
+"source": "National_Museum_of_Nuclear_Science_&_History"
+},
+{
+"answer": "Nobel Prize Museum",
+"value": 679,
+"source": "Nobel_Prize_Museum"
+},
+{
+"answer": "Columbus Museum of Art",
+"value": 677,
+"source": "Columbus_Museum_of_Art"
+},
+{
+"answer": "Baltic Centre for Contemporary Art",
+"value": 673,
+"source": "Baltic_Centre_for_Contemporary_Art"
+},
+{
+"answer": "Japanese American National Museum",
+"value": 662,
+"source": "Japanese_American_National_Museum"
+},
+{
+"answer": "Virginia Aquarium",
+"value": 467,
+"source": "Virginia_Aquarium"
+},
+{
+"answer": "Mucem",
+"value": 649,
+"source": "Museum_of_European_and_Mediterranean_Civilisations"
+},
+{
+"answer": "Western Australian Museum",
+"value": 644,
+"source": "Western_Australian_Museum"
+},
+{
+"answer": "Magritte Museum",
+"value": 643,
+"source": "Magritte_Museum"
+},
+{
+"answer": "North Carolina Museum of Natural Sciences",
+"value": 634,
+"source": "North_Carolina_Museum_of_Natural_Sciences"
+},
+{
+"answer": "Swiss Museum of Transport",
+"value": 633,
+"source": "Swiss_Museum_of_Transport"
+},
+{
+"answer": "Museo Ferrari",
+"value": 632,
+"source": "Museo_Ferrari"
+},
+{
+"answer": "Olympic Museum",
+"value": 631,
+"source": "Olympic_Museum"
+},
+{
+"answer": "Hermitage Amsterdam",
+"value": 631,
+"source": "H'ART_Museum"
+},
+{
+"answer": "Mint Museum",
+"value": 619,
+"source": "Mint_Museum"
+},
+{
+"answer": "Joslyn Art Museum",
+"value": 617,
+"source": "Joslyn_Art_Museum"
+},
+{
+"answer": "Modern Art Museum of Fort Worth",
+"value": 616,
+"source": "Modern_Art_Museum_of_Fort_Worth"
+},
+{
+"answer": "Leonardo da Vinci Museum of Science and Technology",
+"value": 615,
+"source": "Museo_Nazionale_Scienza_e_Tecnologia_Leonardo_da_Vinci"
+},
+{
+"answer": "Gutenberg Museum",
+"value": 615,
+"source": "Gutenberg_Museum"
+},
+{
+"answer": "Viking Ship Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "National Museum of the United States Army",
+"value": 606,
+"source": "National_Museum_of_the_United_States_Army"
+},
+{
+"answer": "San Diego Museum of Art",
+"value": 604,
+"source": "San_Diego_Museum_of_Art"
+},
+{
+"answer": "Kiasma",
+"value": 601,
+"source": "Kiasma"
+},
+{
+"answer": "Louvre-Lens",
+"value": 596,
+"source": "Louvre-Lens"
+},
+{
+"answer": "Virginia Museum of History & Culture",
+"value": 377,
+"source": "Virginia_Historical_Society"
+},
+{
+"answer": "New Orleans Museum of Art",
+"value": 593,
+"source": "New_Orleans_Museum_of_Art"
+},
+{
+"answer": "ACMI",
+"value": 592,
+"source": "Australian_Centre_for_the_Moving_Image"
+},
+{
+"answer": "Apartheid Museum",
+"value": 585,
+"source": "Apartheid_Museum"
+},
+{
+"answer": "National Museum of Ethiopia",
+"value": 585,
+"source": "National_Museum_of_Ethiopia"
+},
+{
+"answer": "Mattress Factory",
+"value": 582,
+"source": "Mattress_Factory"
+},
+{
+"answer": "Astrup Fearnley Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Luxor Museum",
+"value": 582,
+"source": "Luxor_Museum"
+},
+{
+"answer": "Portland Museum of Art",
+"value": 581,
+"source": "Portland_Museum_of_Art"
+},
+{
+"answer": "Heard Museum",
+"value": 571,
+"source": "Heard_Museum"
+},
+{
+"answer": "Johnny Cash Museum",
+"value": 567,
+"source": "Johnny_Cash_Museum"
+},
+{
+"answer": "Whitechapel Gallery",
+"value": 565,
+"source": "Whitechapel_Gallery"
+},
+{
+"answer": "International UFO Museum",
+"value": 564,
+"source": "International_UFO_Museum_and_Research_Center"
+},
+{
+"answer": "Planet Word",
+"value": 563,
+"source": "Planet_Word"
+},
+{
+"answer": "Pinacoteca de São Paulo",
+"value": null,
+"source": null
+},
+{
+"answer": "Oakland Museum of California",
+"value": 562,
+"source": "Oakland_Museum_of_California"
+},
+{
+"answer": "Asian Civilisations Museum",
+"value": 555,
+"source": "Asian_Civilisations_Museum"
+},
+{
+"answer": "Kyoto National Museum",
+"value": 550,
+"source": "Kyoto_National_Museum"
+},
+{
+"answer": "Harvard Museum of Natural History",
+"value": 548,
+"source": "Harvard_Museum_of_Natural_History"
+},
+{
+"answer": "Checkpoint Charlie Museum",
+"value": 548,
+"source": "Checkpoint_Charlie_Museum"
+},
+{
+"answer": "Museum of Communism",
+"value": null,
+"source": null
+},
+{
+"answer": "Tate Liverpool",
+"value": 546,
+"source": "Tate_Liverpool"
+},
+{
+"answer": "Arizona-Sonora Desert Museum",
+"value": 544,
+"source": "Arizona-Sonora_Desert_Museum"
+},
+{
+"answer": "Mucha Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Frist Art Museum",
+"value": 543,
+"source": "Frist_Art_Museum"
+},
+{
+"answer": "Questacon",
+"value": 543,
+"source": "Questacon"
+},
+{
+"answer": "Heineken Experience",
+"value": 542,
+"source": "Heineken_Experience"
+},
+{
+"answer": "Jordan Museum",
+"value": 542,
+"source": "Jordan_Museum"
+},
+{
+"answer": "National Underground Railroad Freedom Center",
+"value": 534,
+"source": "National_Underground_Railroad_Freedom_Center"
+},
+{
+"answer": "Museum of Illusions",
+"value": 500,
+"source": "Museum_of_Illusions"
+},
+{
+"answer": "Museo Sorolla",
+"value": 531,
+"source": "Sorolla_Museum"
+},
+{
+"answer": "In Flanders Fields Museum",
+"value": 529,
+"source": "In_Flanders_Fields_Museum"
+},
+{
+"answer": "Hong Kong Museum of History",
+"value": 528,
+"source": "Hong_Kong_Museum_of_History"
+},
+{
+"answer": "Hergé Museum",
+"value": 527,
+"source": "Musée_Hergé"
+},
+{
+"answer": "ARoS",
+"value": 523,
+"source": "ARoS_Aarhus_Kunstmuseum"
+},
+{
+"answer": "Hepworth Wakefield",
+"value": 516,
+"source": "The_Hepworth_Wakefield"
+},
+{
+"answer": "National Tile Museum",
+"value": 510,
+"source": "National_Museum_of_the_Azulejo"
+},
+{
+"answer": "Vietnam Museum of Ethnology",
+"value": 507,
+"source": "Vietnam_Museum_of_Ethnology"
+},
+{
+"answer": "Stax Museum",
+"value": 505,
+"source": "Stax_Museum_of_American_Soul_Music"
+},
+{
+"answer": "Merseyside Maritime Museum",
+"value": 502,
+"source": "Merseyside_Maritime_Museum"
+},
+{
+"answer": "Great Lakes Science Center",
+"value": 501,
+"source": "Great_Lakes_Science_Center"
+},
+{
+"answer": "National Atomic Testing Museum",
+"value": 500,
+"source": "National_Atomic_Testing_Museum"
+},
+{
+"answer": "Norton Museum of Art",
+"value": 496,
+"source": "Norton_Museum_of_Art"
+},
+{
+"answer": "Botero Museum",
+"value": 496,
+"source": "Museo_Botero"
+},
+{
+"answer": "Science Museum of Minnesota",
+"value": 492,
+"source": "Science_Museum_of_Minnesota"
+},
+{
+"answer": "Glenbow Museum",
+"value": 492,
+"source": "Glenbow_Museum"
+},
+{
+"answer": "Garage Museum",
+"value": 481,
+"source": "Garage_Museum_of_Contemporary_Art"
+},
+{
+"answer": "Museum of Contemporary Art Australia",
+"value": 477,
+"source": "Museum_of_Contemporary_Art_Australia"
+},
+{
+"answer": "National Museum of Asian Art",
+"value": 471,
+"source": "National_Museum_of_Asian_Art"
+},
+{
+"answer": "Hollywood Museum",
+"value": 470,
+"source": "Hollywood_Museum"
+},
+{
+"answer": "Tech Interactive",
+"value": 469,
+"source": "The_Tech_Interactive"
+},
+{
+"answer": "Natural History Museum of Utah",
+"value": 461,
+"source": "Natural_History_Museum_of_Utah"
+},
+{
+"answer": "Escher in Het Paleis",
+"value": 459,
+"source": "Escher_in_The_Palace"
+},
+{
+"answer": "Gilcrease Museum",
+"value": 457,
+"source": "Gilcrease_Museum"
+},
+{
+"answer": "Nasher Sculpture Center",
+"value": 453,
+"source": "Nasher_Sculpture_Center"
+},
+{
+"answer": "Pera Museum",
+"value": 450,
+"source": "Pera_Museum"
+},
+{
+"answer": "DuSable Museum",
+"value": 449,
+"source": "DuSable_Black_History_Museum"
+},
+{
+"answer": "MIT Museum",
+"value": 448,
+"source": "MIT_Museum"
+},
+{
+"answer": "Miraikan",
+"value": 445,
+"source": "Miraikan"
+},
+{
+"answer": "Anchorage Museum",
+"value": 443,
+"source": "Anchorage_Museum"
+},
+{
+"answer": "Telfair Museums",
+"value": 441,
+"source": "Telfair_Museums"
+},
+{
+"answer": "Bullock Texas State History Museum",
+"value": 441,
+"source": "Bullock_Texas_State_History_Museum"
+},
+{
+"answer": "Terracotta Army Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Mémorial de Caen",
+"value": 439,
+"source": "Mémorial_de_Caen"
+},
+{
+"answer": "Mumok",
+"value": 439,
+"source": "Mumok"
+},
+{
+"answer": "Virginia Air and Space Science Center",
+"value": 420,
+"source": "Virginia_Air_and_Space_Science_Center"
+},
+{
+"answer": "Center for Civil and Human Rights",
+"value": 420,
+"source": "National_Center_for_Civil_and_Human_Rights"
+},
+{
+"answer": "Jewish Museum in Prague",
+"value": 419,
+"source": "Jewish_Museum_in_Prague"
+},
+{
+"answer": "Indianapolis Motor Speedway Museum",
+"value": 417,
+"source": "Indianapolis_Motor_Speedway_Museum"
+},
+{
+"answer": "Canadian Museum of Immigration at Pier 21",
+"value": 415,
+"source": "Canadian_Museum_of_Immigration_at_Pier_21"
+},
+{
+"answer": "Farnsworth Art Museum",
+"value": 411,
+"source": "Farnsworth_Art_Museum"
+},
+{
+"answer": "San Diego Natural History Museum",
+"value": 409,
+"source": "San_Diego_Natural_History_Museum"
+},
+{
+"answer": "LeMay – America's Car Museum",
+"value": 405,
+"source": "America's_Car_Museum"
+},
+{
+"answer": "Boston Children's Museum",
+"value": 402,
+"source": "Boston_Children's_Museum"
+},
+{
+"answer": "Grammy Museum",
+"value": 394,
+"source": "Grammy_Museum"
+},
+{
+"answer": "Queensland Art Gallery",
+"value": 391,
+"source": "Queensland_Art_Gallery"
+},
+{
+"answer": "Cup Noodles Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Mardi Gras World",
+"value": 382,
+"source": "Mardi_Gras_World"
+},
+{
+"answer": "Eiteljorg Museum",
+"value": 379,
+"source": "Eiteljorg_Museum_of_American_Indians_and_Western_Art"
+},
+{
+"answer": "Taubman Museum of Art",
+"value": 375,
+"source": "Taubman_Museum_of_Art"
+},
+{
+"answer": "21st Century Museum of Contemporary Art",
+"value": null,
+"source": null
+},
+{
+"answer": "Cable Car Museum",
+"value": 371,
+"source": "San_Francisco_Cable_Car_Museum"
+},
+{
+"answer": "USS Constitution Museum",
+"value": 367,
+"source": "USS_Constitution_Museum"
+},
+{
+"answer": "McNay Art Museum",
+"value": 363,
+"source": "McNay_Art_Museum"
+},
+{
+"answer": "Immigration Museum",
+"value": 362,
+"source": "Immigration_Museum,_Melbourne"
+},
+{
+"answer": "Witte Museum",
+"value": 353,
+"source": "Witte_Museum"
+},
+{
+"answer": "Fabergé Museum",
+"value": 346,
+"source": "Fabergé_Museum"
+},
+{
+"answer": "Missouri History Museum",
+"value": 342,
+"source": "Missouri_History_Museum"
+},
+{
+"answer": "Maryland Science Center",
+"value": 331,
+"source": "Maryland_Science_Center"
+},
+{
+"answer": "District Six Museum",
+"value": 323,
+"source": "District_Six_Museum"
+},
+{
+"answer": "Wolfsonian",
+"value": 321,
+"source": "Wolfsonian–FIU"
+},
+{
+"answer": "South Australian Museum",
+"value": 317,
+"source": "South_Australian_Museum"
+},
+{
+"answer": "Fleet Science Center",
+"value": 305,
+"source": "Fleet_Science_Center"
+},
+{
+"answer": "Museum of Glass",
+"value": 304,
+"source": "Museum_of_Glass"
+},
+{
+"answer": "Gibbes Museum of Art",
+"value": 302,
+"source": "Gibbes_Museum_of_Art"
+},
+{
+"answer": "Orlando Science Center",
+"value": 295,
+"source": "Orlando_Science_Center"
+},
+{
+"answer": "MALBA",
+"value": 289,
+"source": "MALBA"
+},
+{
+"answer": "Clyfford Still Museum",
+"value": 278,
+"source": "Clyfford_Still_Museum"
+},
+{
+"answer": "Grand Rapids Art Museum",
+"value": 272,
+"source": "Grand_Rapids_Art_Museum"
+},
+{
+"answer": "Museum of International Folk Art",
+"value": 258,
+"source": "Museum_of_International_Folk_Art"
+},
+{
+"answer": "Frontier Culture Museum",
+"value": 251,
+"source": "Frontier_Culture_Museum"
+},
+{
+"answer": "Islamic Arts Museum Malaysia",
+"value": 248,
+"source": "Islamic_Arts_Museum_Malaysia"
+},
+{
+"answer": "Canterbury Museum",
+"value": null,
+"source": null
+},
+{
+"answer": "Adachi Museum of Art",
+"value": 234,
+"source": "Adachi_Museum_of_Art"
+},
+{
+"answer": "Woody Guthrie Center",
+"value": 225,
+"source": "Woody_Guthrie_Center"
+},
+{
+"answer": "National Space Centre",
+"value": 222,
+"source": "National_Space_Centre"
+},
+{
+"answer": "Ogden Museum of Southern Art",
+"value": 210,
+"source": "Ogden_Museum_of_Southern_Art"
+},
+{
+"answer": "National Museum of African American Music",
+"value": 204,
+"source": "National_Museum_of_African_American_Music"
+},
+{
+"answer": "Biodôme",
+"value": 192,
+"source": "Biodome"
+},
+{
+"answer": "Berardo Collection Museum",
+"value": 190,
+"source": "Berardo_Collection_Museum"
+},
+{
+"answer": "National Museum of Wildlife Art",
+"value": 184,
+"source": "National_Museum_of_Wildlife_Art"
+},
+{
+"answer": "Kentucky Derby Museum",
+"value": 119,
+"source": "Kentucky_Derby_Museum"
+},
+{
+"answer": "Whitworth",
+"value": 113,
+"source": "Whitworth_Art_Gallery"
+},
+{
+"answer": "teamLab Borderless",
+"value": 88,
+"source": "TeamLab"
+},
+{
+"answer": "Bardo National Museum",
+"value": 57,
+"source": "Bardo_National_Museum"
+},
+{
+"answer": "Durham Museum",
+"value": 49,
+"source": "Durham_Museum"
+},
+{
+"answer": "Hunterian Museum",
+"value": 38,
+"source": "Hunterian_Museum"
+},
+{
+"answer": "Musical Instrument Museum",
+"value": 35,
+"source": "Musical_Instrument_Museum"
+},
+{
+"answer": "Neue Galerie",
+"value": 34,
+"source": "Neue_Galerie"
+}
+]
+}

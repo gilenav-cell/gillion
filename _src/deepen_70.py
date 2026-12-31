@@ -1,0 +1,64 @@
+def S(t):
+    return [x.strip() for x in t.replace('\n', ' ').split(';') if x.strip()]
+
+SPEC = {
+ 'car': [('@', S("""Toyota; Honda; Ford; Chevrolet|chevy; Nissan; BMW; Mercedes-Benz|mercedes|benz; Audi; Volkswagen|vw; Hyundai; Kia; Subaru; Mazda; Jeep; Dodge; Ram; Chrysler; GMC; Buick; Cadillac; Lincoln; Lexus; Acura; Infiniti; Tesla; Volvo; Porsche;
+    Ferrari; Lamborghini|lambo; Maserati; Bentley; Rolls-Royce|rolls royce|rolls; Aston Martin; Jaguar|jag; Land Rover|range rover; Mini|mini cooper; Fiat; Alfa Romeo|alfa; Mitsubishi; Suzuki; Genesis; Rivian; Lucid; Polestar; McLaren; Bugatti; Lotus;
+    Pontiac; Oldsmobile|olds; Saturn; Hummer; Mercury; Plymouth; Saab; Scion; Isuzu; Daewoo; Geo; Eagle; AMC|american motors; Studebaker; Packard; DeSoto|desoto; Edsel; Nash; Hudson; Rambler; Willys; Kaiser; Tucker; DeLorean|delorean|dmc; Duesenberg; Cord;
+    Auburn; Pierce-Arrow|pierce arrow; Stutz; Checker; International Harvester|international|scout; Datsun; Peugeot; Renault; Citroën|citroen; Opel; Vauxhall; Škoda|skoda; SEAT|seat; Cupra; Dacia; Lancia; Smart; Maybach; Koenigsegg; Pagani; Rimac; Lada; Yugo;
+    Trabant; Moskvitch; Tata; Mahindra; Maruti|maruti suzuki; BYD|byd; Geely; Chery; Great Wall|haval; NIO|nio; XPeng|xpeng; Li Auto; Zeekr; MG; Rover; Triumph; Austin; Austin-Healey|austin healey; Morris; Morgan; TVR; Jensen; Reliant; Sunbeam;
+    Hillman; Wolseley; Caterham; Ariel; Vinfast; Proton; Perodua; Holden; Daihatsu; SsangYong|ssangyong|kgm; Fisker; Karma; Faraday Future|faraday; Lordstown; Canoo; Nikola; Aptera; Ineos;
+    Alpine; DS|ds automobiles; Abarth; De Tomaso|detomaso; Bizzarrini; Hispano-Suiza|hispano suiza; Delahaye; Talbot; Simca; Panhard; Facel Vega; Borgward; NSU; DKW; Horch; Auto Union; Goggomobil; Messerschmitt;
+    Spyker; Donkervoort; DAF; Tatra; Zastava; GAZ|volga; UAZ; ZIL; Hongqi; Wuling; Roewe; Lynk & Co|lynk and co; Ora; Leapmotor; Togg; Shelby; Saleen; Hennessey; SSC|ssc north america; Vector;
+    Mosler; Panoz; Bricklin; Avanti; Excalibur; Zimmer; Crosley; Hupmobile; Franklin; Marmon; Maxwell; Oakland; LaSalle|lasalle; Imperial; Continental; Prince; Hino; Mitsuoka; AMG|mercedes-amg; Brabus; Alpina; RUF|ruf; Apollo;
+    Wiesmann; Zenvo; W Motors|lykan; Pininfarina; Bertone; Singer; Radical; Ginetta; Lister; Marcos; AC|ac cars; Allard; Lagonda; Daimler; Humber"""))],
+ 'grocery': [('@', S("""Kroger; Walmart; Publix; Safeway; Albertsons; Whole Foods; Trader Joe's|trader joes; Aldi; Costco; Target; H-E-B|heb; Wegmans; Food Lion; Harris Teeter; Giant|giant food; Stop & Shop|stop and shop; ShopRite|shop rite; Meijer; Hy-Vee|hyvee|hy vee;
+    Winn-Dixie|winn dixie; Piggly Wiggly; Sprouts; Lidl; Vons; Ralphs; Jewel-Osco|jewel|jewel osco; Fred Meyer; King Soopers; Smith's|smiths; Fry's|frys; QFC; Dillons; City Market; Food 4 Less|foods co; Pick 'n Save|pick n save; Mariano's|marianos;
+    Giant Eagle; Acme; Shaw's|shaws; Star Market; Hannaford; Market Basket; Big Y; Price Chopper|market 32; Tops; Weis|weis markets; Redner's|redners; Giant Martin's|martin's|martins; Food City; Ingles; Bi-Lo|bilo; Lowes Foods; Fresh Market|the fresh market;
+    Earth Fare; Fairway; Gristedes; D'Agostino|dagostino; Key Food; C-Town|ctown; Associated; Pathmark; A&P|a and p; Waldbaum's|waldbaums; Grand Union; Food Emporium; Foodtown; Stew Leonard's|stew leonards; Bristol Farms;
+    Gelson's|gelsons; Stater Bros.|stater bros|stater brothers; Smart & Final|smart and final; WinCo|winco foods; Grocery Outlet; Raley's|raleys; Nob Hill; Save Mart; Lucky; FoodMaxx|food maxx; Andronico's; Berkeley Bowl; Erewhon; Mother's Market;
+    Pavilions; Haggen; New Seasons|new seasons market; Market of Choice; Rosauers; Super 1 Foods|super one foods; Tom Thumb; Randalls; United Supermarkets|united; Market Street; Brookshire's|brookshires; Brookshire Brothers;
+    Fiesta|fiesta mart; Central Market; Natural Grocers; Wild Oats; Schnucks; Dierbergs; Shop 'n Save|shop n save; County Market; Fareway; Cub|cub foods; Lunds & Byerlys|lunds|byerlys;
+    Kowalski's|kowalskis; Festival Foods; Woodman's|woodmans; Sendik's|sendiks; D&w Fresh Market; Family Fare; Busch's|buschs; Marsh; Biggs; Buehler's|buehlers; Heinen's|heinens; Dave's|daves;
+    Marc's|marcs; Save A Lot|save-a-lot; Food Bazaar; Price Rite; Price Cutter; Reasor's|reasors; Homeland; Crest|crest foods; Harps; Rouses; Schwegmann's|schwegmanns; Harveys;
+    Sedano's|sedanos; Bravo; Presidente|presidente supermarket; Kash N' Karry|kash n karry; Ukrop's|ukrops; Farm Fresh;
+    Shoppers|shoppers food warehouse; Dominick's|dominicks; Genuardi's|genuardis; Super Fresh|superfresh; Karns; Nugget Markets|nugget; Cardenas; Vallarta; Northgate|northgate market;
+    El Super; Superior Grocers|superior; 99 Ranch|ranch 99|99 ranch market; H Mart|hmart; Mitsuwa; Marukai; Nijiya; Uwajimaya; Lotte Plaza|lotte; Great Wall|great wall supermarket; Patel Brothers; Seafood City; Times Supermarket|times; Foodland;
+    KTA; Don Quijote; Carrs; Amazon Fresh; FreshDirect|fresh direct; Peapod; Sam's Club; BJ's|bjs; Loblaws; Sobeys;
+    Metro; No Frills; Real Canadian Superstore|superstore; Food Basics; FreshCo|freshco; Farm Boy; Longo's|longos; Zehrs; Fortinos; Provigo; Maxi; IGA; Super C; Save-On-Foods|save on foods; Thrifty Foods|thrifty; Co-op|coop; T&T|t&t supermarket; Choices;
+    Tesco; Sainsbury's|sainsburys; Asda; Morrisons; Waitrose; Marks & Spencer|m&s|marks and spencer; Iceland; Spar; Budgens; Booths; Ocado; Dunnes|dunnes stores; SuperValu|supervalu; Carrefour; Auchan; Leclerc|e.leclerc; Intermarché|intermarche;
+    Casino; Monoprix; Picard; Edeka; Rewe; Kaufland; Penny; Netto; Albert Heijn; Jumbo; Delhaize; Colruyt; Migros; Denner; Billa; Mercadona; Dia; Eroski; Pingo Doce; Continente; Esselunga; Conad;
+    Ica; Kiwi; Rema 1000; Bilka; Biedronka; Żabka|zabka; Woolworths|woolies; Coles; Foodworks; Countdown; New World; Pak'nSave|pak n save; Aeon; Ito-Yokado; Seiyu; Maruetsu;
+    E-mart|emart; Lotte Mart; Homeplus; Wellcome; ParknShop|parknshop; FairPrice|ntuc fairprice|ntuc; Cold Storage; Big C; Lotus's|tesco lotus; SM Supermarket|sm; Puregold; Soriana; Chedraui; La Comer; Bodega Aurrera;
+    Superama; Disco; Coto; Éxito|exito; Pão de Açúcar|pao de acucar; Shoprite|shoprite; Pick n Pay; Checkers; Lulu|lulu hypermarket; Panda; Bim; Shufersal;
+    Rami Levy; Reliance Fresh|reliance; Big Bazaar; DMart|d-mart|dmart; Bread & Circus|bread and circus; Fresh Fields; Jitney Jungle|jitney-jungle; Delchamps;
+    Bruno's|brunos; Food World; Big Star; Colonial Stores|colonial; Pantry Pride; Food Fair; First National|finast; Purity Supreme; Alpha Beta; Hughes|hughes markets; Furr's|furrs; Skaggs|skaggs alpha beta; Eagle|eagle food centers; National Tea|national; Red Owl; Sentry; Farmer Jack; Great Scott; Bohack; Sloan's|sloans"""))],
+ 'makeup': [('@', S("""Maybelline; L'Oréal|loreal|l'oreal; CoverGirl|covergirl|cover girl; Revlon; MAC|mac cosmetics; Clinique; Estée Lauder|estee lauder; Lancôme|lancome; Chanel; Dior; NARS|nars; Urban Decay; Too Faced; Benefit; Fenty|fenty beauty; Rare Beauty;
+    e.l.f.|elf; NYX|nyx; Neutrogena; Olay; Cetaphil; CeraVe|cerave; Dove; Nivea; Aveeno; Clean & Clear|clean and clear; Proactiv; Burt's Bees|burts bees; Gillette; Old Spice; Axe; Sephora; Ulta; Mary Kay; Avon; Bobbi Brown; Laura Mercier;
+    Charlotte Tilbury; Anastasia Beverly Hills|anastasia|abh; Huda Beauty|huda; Kylie Cosmetics|kylie; Skkn; Glossier; Milk Makeup|milk; Tarte; Smashbox; Stila; bareMinerals|bare minerals|bareminerals; IT Cosmetics|it; Hourglass; Pat McGrath|pat mcgrath labs;
+    Tom Ford|tom ford beauty; YSL|yves saint laurent; Giorgio Armani|armani beauty|armani; Guerlain; Givenchy; Shiseido; Clé de Peau|cle de peau; SK-II|sk-ii|sk2; La Mer; La Prairie; Sisley; Clarins; Kiehl's|kiehls; Origins; Aveda; Fresh; Tatcha; Drunk Elephant;
+    The Ordinary|ordinary; Paula's Choice|paulas choice; Sunday Riley; Glow Recipe; Summer Fridays; Youth to the People; Kosas; Ilia; Saie; Merit; Tower 28; Rms Beauty|rms; Jones Road; Makeup by Mario|mario; Patrick Ta; Haus Labs|haus laboratories;
+    r.e.m. beauty|rem beauty; Rhode; Florence by Mills|florence; About-face|about face; KVD|kat von d|kvd beauty; Jeffree Star|jeffree star cosmetics; Morphe; ColourPop|colourpop|colour pop; BH Cosmetics|bh; Juvia's Place|juvias place; Makeup Revolution|revolution;
+    Wet n Wild|wet 'n wild; Milani; Physicians Formula; Almay; Rimmel|rimmel london; Max Factor; Bonne Bell|lip smacker|lip smackers; Hard Candy; Essence; Catrice; Sally Hansen; OPI|opi; Essie; China Glaze; Orly; Olive & June|olive and june;
+    Chapstick|chapstick; Carmex; Blistex; EOS|eos; Vaseline; Aquaphor; Laneige; Sol de Janeiro; Bath & Body Works|bath and body works; The Body Shop|body shop; Lush; Philosophy; Josie Maran; First Aid Beauty|fab; Peter Thomas Roth; Murad; Dermalogica; Mario Badescu;
+    Elemis; Dr. Dennis Gross|dr dennis gross; Dr. Jart+|dr jart; Skinceuticals|skinceuticals; La Roche-Posay|la roche posay; Vichy; Avène|avene; Bioderma; Eucerin; Nuxe; Caudalie; L'Occitane|loccitane; Embryolisse; Weleda;
+    Dr. Hauschka|dr hauschka; Garnier; Bioré|biore; Pond's|ponds; Noxzema; St. Ives|st ives; Simple; Stridex; Oxy; Differin; PanOxyl|panoxyl; Hero Cosmetics|mighty patch|hero; Starface; Bubble; Byoma; Good Molecules; The Inkey List|inkey list; Versed; Naturium; Cocokind;
+    Honest Beauty|honest; Tula; Supergoop|supergoop!; Coppertone; Banana Boat; Hawaiian Tropic; Sun Bum; Blue Lizard; Jergens; Lubriderm; Gold Bond; Curél|curel; Palmer's|palmers; Shea Moisture|sheamoisture; Cantu; Carol's Daughter|carols daughter;
+    Black Opal; Fashion Fair; Iman|iman cosmetics; Black Radiance; The Lip Bar|lip bar; Danessa Myricks; Schick; Harry's|harrys; Dollar Shave Club; Billie; Venus|gillette venus; Bic; Barbasol; Edge;
+    Nair; Veet; Cremo; Every Man Jack; Jack Black; Bulldog; Brickell; Duke Cannon; Dr. Squatch|dr squatch; Manscaped; Philips Norelco|norelco; Braun; Wahl; Andis; Remington; Conair; Dyson; ghd; Drybar; T3; Hot Tools;
+    Art of Shaving|the art of shaving; Proraso; Brut; Aqua Velva; English Leather; Dove Men+care|dove men; Degree; Secret; Speed Stick; Right Guard; Native; Tom's of Maine|toms of maine;
+    Pantene; Head & Shoulders|head and shoulders; Herbal Essences; TRESemmé|tresemme; Suave; Garnier Fructis|fructis; Redken; Paul Mitchell; Olaplex; Moroccanoil; Kérastase|kerastase; Bumble and bumble|bumble & bumble; Living Proof; Ouai|ouai; Briogeo; Amika; Pureology;
+    Matrix; Biolage; Joico; Nexxus; OGX|ogx; Not Your Mother's|not your mothers; Aussie; Mane 'n Tail|mane n tail; American Crew; Got2b|got 2b; Just For Men; Clairol; Nice'n Easy|nice n easy; Manic Panic; Arctic Fox; Madison Reed;
+    Crest|crest whitestrips; Tweezerman; Beautyblender|beauty blender; Real Techniques; Sigma|sigma beauty; EcoTools|ecotools; Ardell; Lilly Lashes; Kiss; imPRESS|impress nails; Glamnetic; Dashing Diva; Barry M;
+    No7|no 7|boots no7; Soap & Glory|soap and glory; Boots; Collection; Sleek|sleek makeup; Illamasqua; Trinny London|trinny; Rodial; Kiko|kiko milano; Pupa; Collistar; Bourjois; Yves Rocher; Make Up for Ever|mufe;
+    By Terry; Chantecaille; Natasha Denona; Suqqu; Shu Uemura; Canmake; Heroine Make; Etude|etude house; Innisfree; Missha; Tony Moly|tonymoly; The Face Shop|face shop; Skinfood;
+    Peripera; Romand|rom&nd; 3CE|3 concept eyes; Clio; Hera; Sulwhasoo; Cosrx|cosrx; Beauty of Joseon; Anua; Some By Mi; Klairs; Banila Co|banila; Holika Holika; Nature Republic; Mediheal; Amorepacific; Lakmé|lakme; Nykaa; Sugar|sugar cosmetics; Mamaearth;
+    Flower Beauty|flower; Kora Organics; Goop|goop beauty; Victoria Beckham Beauty|victoria beckham; Rose Inc; JLo Beauty; Keys Soulcare; Humanrace; Pleasing; One/Size|one size; Half Magic; Byredo;
+    Hermès Beauty|hermes; Gucci Beauty|gucci; Prada Beauty|prada; Valentino Beauty|valentino; Dolce & Gabbana Beauty|dolce and gabbana; Burberry Beauty|burberry; Marc Jacobs Beauty|marc jacobs; Louboutin; Elizabeth Arden; Helena Rubinstein; Coty; Yardley;
+    Prescriptives; Borghese; Orlane; Erno Laszlo; Merle Norman; BeautiControl|beauticontrol; Jafra; Arbonne; Younique; Rodan + Fields|rodan and fields|rodan & fields; Nu Skin; Artistry; Oriflame; Natura; O Boticário|o boticario; Seint; Beautycounter|beauty counter;
+    Thrive Causemetics|thrive; IL Makiage|il makiage; Laura Geller; Pür|pur; Mally|mally beauty; Trish McEvoy; Kevyn Aucoin; Lorac; Cargo; Pixi; Becca; Jouer; Wander Beauty|wander; Lawless; Kjaer Weis;
+    100% Pure; Tata Harper; Herbivore; Farmacy; Biossance; OleHenriksen|ole henriksen; Kate Somerville; Dr. Brandt|dr brandt; Perricone MD|perricone; StriVectin|strivectin; RoC|roc; Obagi; Skinmedica; EltaMD|elta md; Vanicream"""))],
+}
+import json
+_A = json.load(open('anchors.json'))
+SPEC = {ds: [(_A[ds] if a.startswith('@') else a, l) for a, l in g] for ds, g in SPEC.items()}

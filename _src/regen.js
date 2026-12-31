@@ -1,0 +1,2 @@
+global.window={};require('./data.js');const D=window.GILLION_DATA;const fs=require('fs');const A={};for(const p of D.prompts)if(p.m==='r')A[p.ds]=D.ds[p.ds][p.a.length-1].d;fs.writeFileSync('anchors.json',JSON.stringify(A));
+const r=D.prompts.filter(p=>p.m==='r'&&!p.ds.startsWith('d_')).map(p=>[p.a.length,p.ds,p.q]).sort((a,b)=>a[0]-b[0]);fs.writeFileSync('rare_sizes.txt',r.map(x=>x.join('\t')).join('\n'));

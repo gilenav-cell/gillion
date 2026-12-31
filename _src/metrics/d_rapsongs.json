@@ -1,0 +1,1391 @@
+{
+"question": "Name a hit rap or hip-hop song (the song title)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Lose Yourself",
+"value": 15642,
+"source": "Lose_Yourself"
+},
+{
+"answer": "Old Town Road",
+"value": 12917,
+"source": "Old_Town_Road"
+},
+{
+"answer": "Rapper's Delight",
+"value": 12842,
+"source": "Rapper's_Delight"
+},
+{
+"answer": "In da Club",
+"value": 10873,
+"source": "In_da_Club"
+},
+{
+"answer": "California Love",
+"value": 12795,
+"source": "California_Love"
+},
+{
+"answer": "U Can't Touch This",
+"value": 12401,
+"source": "U_Can't_Touch_This"
+},
+{
+"answer": "Ice Ice Baby",
+"value": 11343,
+"source": "Ice_Ice_Baby"
+},
+{
+"answer": "Baby Got Back",
+"value": 9353,
+"source": "Baby_Got_Back"
+},
+{
+"answer": "Gold Digger",
+"value": 7682,
+"source": "Gold_Digger_(Kanye_West_song)"
+},
+{
+"answer": "Walk This Way",
+"value": 12130,
+"source": "Walk_This_Way"
+},
+{
+"answer": "Stan",
+"value": 19973,
+"source": "Stan_(song)"
+},
+{
+"answer": "Jump Around",
+"value": 9817,
+"source": "Jump_Around"
+},
+{
+"answer": "It Was a Good Day",
+"value": 8683,
+"source": "It_Was_a_Good_Day"
+},
+{
+"answer": "Changes",
+"value": 8994,
+"source": "Changes_(Tupac_Shakur_song)"
+},
+{
+"answer": "Empire State of Mind",
+"value": 12550,
+"source": "Empire_State_of_Mind"
+},
+{
+"answer": "Hypnotize",
+"value": 7056,
+"source": "Hypnotize_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "Regulate",
+"value": 7160,
+"source": "Regulate_(song)"
+},
+{
+"answer": "Hey Ya!",
+"value": 14089,
+"source": "Hey_Ya!"
+},
+{
+"answer": "The Real Slim Shady",
+"value": 9304,
+"source": "The_Real_Slim_Shady"
+},
+{
+"answer": "Love the Way You Lie",
+"value": 9855,
+"source": "Love_the_Way_You_Lie"
+},
+{
+"answer": "Sicko Mode",
+"value": 5628,
+"source": "Sicko_Mode"
+},
+{
+"answer": "The Message",
+"value": 6585,
+"source": "The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)"
+},
+{
+"answer": "Without Me",
+"value": 8747,
+"source": "Without_Me_(Eminem_song)"
+},
+{
+"answer": "Hotline Bling",
+"value": 5311,
+"source": "Hotline_Bling"
+},
+{
+"answer": "Yeah!",
+"value": 14482,
+"source": "Yeah!_(Usher_song)"
+},
+{
+"answer": "Low",
+"value": 14983,
+"source": "Low_(Flo_Rida_song)"
+},
+{
+"answer": "Fight the Power",
+"value": 5960,
+"source": "Fight_the_Power_(Public_Enemy_song)"
+},
+{
+"answer": "Ms. Jackson",
+"value": 8885,
+"source": "Ms._Jackson"
+},
+{
+"answer": "Mo Money Mo Problems",
+"value": 5409,
+"source": "Mo_Money_Mo_Problems"
+},
+{
+"answer": "Funky Cold Medina",
+"value": 6042,
+"source": "Funky_Cold_Medina"
+},
+{
+"answer": "Juicy",
+"value": 4319,
+"source": "Juicy_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "Stronger",
+"value": 7368,
+"source": "Stronger_(Kanye_West_song)"
+},
+{
+"answer": "All of the Lights",
+"value": 7519,
+"source": "All_of_the_Lights"
+},
+{
+"answer": "My Name Is",
+"value": 6321,
+"source": "My_Name_Is"
+},
+{
+"answer": "Nuthin' but a 'G' Thang",
+"value": 4652,
+"source": "Nuthin'_but_a_'G'_Thang"
+},
+{
+"answer": "Crank That (Soulja Boy)",
+"value": 11303,
+"source": "Crank_That_(Soulja_Boy)"
+},
+{
+"answer": "Lollipop",
+"value": 8573,
+"source": "Lollipop_(Lil_Wayne_song)"
+},
+{
+"answer": "Jump",
+"value": 4709,
+"source": "Jump_(Kris_Kross_song)"
+},
+{
+"answer": "Dilemma",
+"value": 7476,
+"source": "Dilemma_(Nelly_song)"
+},
+{
+"answer": "Still D.R.E.",
+"value": 7667,
+"source": "Still_D.R.E."
+},
+{
+"answer": "God's Plan",
+"value": 4122,
+"source": "God's_Plan_(song)"
+},
+{
+"answer": "Gangsta's Paradise",
+"value": 23751,
+"source": "Gangsta's_Paradise"
+},
+{
+"answer": "Push It",
+"value": 4474,
+"source": "Push_It_(Salt-n-Pepa_song)"
+},
+{
+"answer": "99 Problems",
+"value": 5239,
+"source": "99_Problems"
+},
+{
+"answer": "Gettin' Jiggy wit It",
+"value": 4368,
+"source": "Gettin'_Jiggy_wit_It"
+},
+{
+"answer": "Dear Mama",
+"value": 4117,
+"source": "Dear_Mama"
+},
+{
+"answer": "Anaconda",
+"value": 6500,
+"source": "Anaconda_(song)"
+},
+{
+"answer": "Hot in Herre",
+"value": 5086,
+"source": "Hot_in_Herre"
+},
+{
+"answer": "Big Poppa",
+"value": 3665,
+"source": "Big_Poppa"
+},
+{
+"answer": "Get Low",
+"value": 5228,
+"source": "Get_Low_(Lil_Jon_&_the_East_Side_Boyz_song)"
+},
+{
+"answer": "Ready or Not",
+"value": 5974,
+"source": "Ready_or_Not_(Fugees_song)"
+},
+{
+"answer": "O.P.P.",
+"value": 6949,
+"source": "O.P.P._(song)"
+},
+{
+"answer": "Starships",
+"value": 5319,
+"source": "Starships_(song)"
+},
+{
+"answer": "Gin and Juice",
+"value": 3397,
+"source": "Gin_and_Juice"
+},
+{
+"answer": "The Next Episode",
+"value": 4490,
+"source": "The_Next_Episode"
+},
+{
+"answer": "Not Like Us",
+"value": 19840,
+"source": "Not_Like_Us"
+},
+{
+"answer": "Drop It Like It's Hot",
+"value": 4268,
+"source": "Drop_It_Like_It's_Hot"
+},
+{
+"answer": "P.I.M.P.",
+"value": 4299,
+"source": "P.I.M.P."
+},
+{
+"answer": "Sabotage",
+"value": 7343,
+"source": "Sabotage_(Beastie_Boys_song)"
+},
+{
+"answer": "Candy Shop",
+"value": 4232,
+"source": "Candy_Shop"
+},
+{
+"answer": "Super Bass",
+"value": 4403,
+"source": "Super_Bass"
+},
+{
+"answer": "Heartless",
+"value": 3850,
+"source": "Heartless_(Kanye_West_song)"
+},
+{
+"answer": "(You Gotta) Fight for Your Right (To Party!)",
+"value": 6323,
+"source": "(You_Gotta)_Fight_for_Your_Right_(To_Party!)"
+},
+{
+"answer": "Big Pimpin'",
+"value": 3603,
+"source": "Big_Pimpin'"
+},
+{
+"answer": "Forgot About Dre",
+"value": 4114,
+"source": "Forgot_About_Dre"
+},
+{
+"answer": "C.R.E.A.M.",
+"value": 4540,
+"source": "C.R.E.A.M."
+},
+{
+"answer": "The Way You Move",
+"value": 3761,
+"source": "The_Way_You_Move"
+},
+{
+"answer": "Humble",
+"value": 2908,
+"source": "Humble_(song)"
+},
+{
+"answer": "Shook Ones, Pt. II",
+"value": 4624,
+"source": "Shook_Ones,_Part_II"
+},
+{
+"answer": "Tha Crossroads",
+"value": 4872,
+"source": "Tha_Crossroads"
+},
+{
+"answer": "Bodak Yellow",
+"value": 4080,
+"source": "Bodak_Yellow"
+},
+{
+"answer": "Bust a Move",
+"value": 3187,
+"source": "Bust_a_Move_(song)"
+},
+{
+"answer": "Doo Wop (That Thing)",
+"value": 4186,
+"source": "Doo_Wop_(That_Thing)"
+},
+{
+"answer": "The Humpty Dance",
+"value": 5969,
+"source": "The_Humpty_Dance"
+},
+{
+"answer": "Shoop",
+"value": 3061,
+"source": "Shoop"
+},
+{
+"answer": "I Got 5 on It",
+"value": 5703,
+"source": "I_Got_5_on_It"
+},
+{
+"answer": "Ride wit Me",
+"value": 3459,
+"source": "Ride_wit_Me"
+},
+{
+"answer": "Hard Knock Life (Ghetto Anthem)",
+"value": 3255,
+"source": "Hard_Knock_Life_(Ghetto_Anthem)"
+},
+{
+"answer": "Wild Thing",
+"value": 3050,
+"source": "Wild_Thing_(Tone_Loc_song)"
+},
+{
+"answer": "Summertime",
+"value": 3059,
+"source": "Summertime_(DJ_Jazzy_Jeff_&_the_Fresh_Prince_song)"
+},
+{
+"answer": "Get Ur Freak On",
+"value": 3960,
+"source": "Get_Ur_Freak_On"
+},
+{
+"answer": "One Dance",
+"value": 6095,
+"source": "One_Dance"
+},
+{
+"answer": "Jesus Walks",
+"value": 3206,
+"source": "Jesus_Walks"
+},
+{
+"answer": "Whoomp! (There It Is)",
+"value": 4145,
+"source": "Whoomp!_(There_It_Is)"
+},
+{
+"answer": "Work It",
+"value": 3718,
+"source": "Work_It_(Missy_Elliott_song)"
+},
+{
+"answer": "Ridin'",
+"value": 5012,
+"source": "Ridin'"
+},
+{
+"answer": "Miami",
+"value": 2911,
+"source": "Miami_(Will_Smith_song)"
+},
+{
+"answer": "Sunflower",
+"value": 7344,
+"source": "Sunflower_(Post_Malone_and_Swae_Lee_song)"
+},
+{
+"answer": "Not Afraid",
+"value": 2912,
+"source": "Not_Afraid"
+},
+{
+"answer": "Mama Said Knock You Out",
+"value": 2607,
+"source": "Mama_Said_Knock_You_Out_(song)"
+},
+{
+"answer": "Black and Yellow",
+"value": 4833,
+"source": "Black_and_Yellow"
+},
+{
+"answer": "I Like It",
+"value": 3306,
+"source": "I_Like_It_(Cardi_B,_Bad_Bunny_and_J_Balvin_song)"
+},
+{
+"answer": "Izzo (H.O.V.A.)",
+"value": 2819,
+"source": "Izzo_(H.O.V.A.)"
+},
+{
+"answer": "Many Men",
+"value": 3135,
+"source": "Many_Men_(Wish_Death)"
+},
+{
+"answer": "Runaway",
+"value": 9484,
+"source": "Runaway_(Kanye_West_song)"
+},
+{
+"answer": "Live Your Life",
+"value": 4298,
+"source": "Live_Your_Life_(T.I._song)"
+},
+{
+"answer": "Intergalactic",
+"value": 3948,
+"source": "Intergalactic_(song)"
+},
+{
+"answer": "No Sleep till Brooklyn",
+"value": 3725,
+"source": "No_Sleep_till_Brooklyn"
+},
+{
+"answer": "Hit 'Em Up",
+"value": 13314,
+"source": "Hit_'Em_Up"
+},
+{
+"answer": "A Milli",
+"value": 2777,
+"source": "A_Milli"
+},
+{
+"answer": "Through the Wire",
+"value": 7267,
+"source": "Through_the_Wire"
+},
+{
+"answer": "Luther",
+"value": 6291,
+"source": "Luther_(song)"
+},
+{
+"answer": "#1",
+"value": 71351,
+"source": "1"
+},
+{
+"answer": "Party Up (Up in Here)",
+"value": 3323,
+"source": "Party_Up_(Up_in_Here)"
+},
+{
+"answer": "X Gon' Give It to Ya",
+"value": 3326,
+"source": "X_Gon'_Give_It_to_Ya"
+},
+{
+"answer": "Lucid Dreams",
+"value": 4504,
+"source": "Lucid_Dreams_(Juice_Wrld_song)"
+},
+{
+"answer": "Flashing Lights",
+"value": 5480,
+"source": "Flashing_Lights"
+},
+{
+"answer": "Parents Just Don't Understand",
+"value": 1912,
+"source": "Parents_Just_Don't_Understand"
+},
+{
+"answer": "Mo Bamba",
+"value": 4408,
+"source": "Mo_Bamba_(song)"
+},
+{
+"answer": "Can I Kick It?",
+"value": 3026,
+"source": "Can_I_Kick_It?"
+},
+{
+"answer": "Bring the Noise",
+"value": 3288,
+"source": "Bring_the_Noise"
+},
+{
+"answer": "So Fresh, So Clean",
+"value": 2070,
+"source": "So_Fresh,_So_Clean"
+},
+{
+"answer": "I'll Be Missing You",
+"value": 8277,
+"source": "I'll_Be_Missing_You"
+},
+{
+"answer": "Black Beatles",
+"value": 3989,
+"source": "Black_Beatles"
+},
+{
+"answer": "Mockingbird",
+"value": 5870,
+"source": "Mockingbird_(Eminem_song)"
+},
+{
+"answer": "Rap God",
+"value": 5872,
+"source": "Rap_God"
+},
+{
+"answer": "Trap Queen",
+"value": 3878,
+"source": "Trap_Queen"
+},
+{
+"answer": "Lose Control",
+"value": 2528,
+"source": "Lose_Control_(Missy_Elliott_song)"
+},
+{
+"answer": "U.N.I.T.Y.",
+"value": 2488,
+"source": "U.N.I.T.Y."
+},
+{
+"answer": "Lean Back",
+"value": 2840,
+"source": "Lean_Back"
+},
+{
+"answer": "In My Feelings",
+"value": 3432,
+"source": "In_My_Feelings"
+},
+{
+"answer": "Best I Ever Had",
+"value": 3386,
+"source": "Best_I_Ever_Had"
+},
+{
+"answer": "All the Stars",
+"value": 4301,
+"source": "All_the_Stars"
+},
+{
+"answer": "Bad and Boujee",
+"value": 3596,
+"source": "Bad_and_Boujee"
+},
+{
+"answer": "Paint the Town Red",
+"value": 4185,
+"source": "Paint_the_Town_Red_(Doja_Cat_song)"
+},
+{
+"answer": "Savage",
+"value": 2138,
+"source": "Savage_(Megan_Thee_Stallion_song)"
+},
+{
+"answer": "Tipsy",
+"value": 3104,
+"source": "Tipsy_(song)"
+},
+{
+"answer": "Like That",
+"value": 4136,
+"source": "Like_That_(Future,_Metro_Boomin_and_Kendrick_Lamar_song)"
+},
+{
+"answer": "N.Y. State of Mind",
+"value": 2409,
+"source": "N.Y._State_of_Mind"
+},
+{
+"answer": "Protect Ya Neck",
+"value": 2394,
+"source": "Protect_Ya_Neck"
+},
+{
+"answer": "It's Tricky",
+"value": 2746,
+"source": "It's_Tricky"
+},
+{
+"answer": "Country Grammar",
+"value": 1860,
+"source": "Country_Grammar_(Hot_Shit)"
+},
+{
+"answer": "If I Ruled the World",
+"value": 2244,
+"source": "If_I_Ruled_the_World_(Imagine_That)"
+},
+{
+"answer": "Scenario",
+"value": 2221,
+"source": "Scenario_(song)"
+},
+{
+"answer": "Mercy",
+"value": 3066,
+"source": "Mercy_(Kanye_West_song)"
+},
+{
+"answer": "Who Shot Ya?",
+"value": 4897,
+"source": "Who_Shot_Ya?"
+},
+{
+"answer": "White Iverson",
+"value": 3444,
+"source": "White_Iverson"
+},
+{
+"answer": "Industry Baby",
+"value": 3556,
+"source": "Industry_Baby"
+},
+{
+"answer": "Power",
+"value": 4061,
+"source": "Power_(Kanye_West_song)"
+},
+{
+"answer": "Mask Off",
+"value": 3119,
+"source": "Mask_Off"
+},
+{
+"answer": "Alright",
+"value": 2946,
+"source": "Alright_(Kendrick_Lamar_song)"
+},
+{
+"answer": "Can't Tell Me Nothing",
+"value": 3839,
+"source": "Can't_Tell_Me_Nothing"
+},
+{
+"answer": "Still Not a Player",
+"value": 2148,
+"source": "Still_Not_a_Player"
+},
+{
+"answer": "Me Myself and I",
+"value": 1976,
+"source": "Me_Myself_and_I_(De_La_Soul_song)"
+},
+{
+"answer": "Ante Up",
+"value": 2058,
+"source": "Ante_Up_(song)"
+},
+{
+"answer": "Monster",
+"value": 3672,
+"source": "Monster_(Kanye_West_song)"
+},
+{
+"answer": "Numb/Encore",
+"value": 3827,
+"source": "Numb/Encore"
+},
+{
+"answer": "Hip Hop Hooray",
+"value": 1932,
+"source": "Hip_Hop_Hooray"
+},
+{
+"answer": "Like Toy Soldiers",
+"value": 4004,
+"source": "Like_Toy_Soldiers"
+},
+{
+"answer": "Ruff Ryders' Anthem",
+"value": 2030,
+"source": "Ruff_Ryders'_Anthem"
+},
+{
+"answer": "Peter Piper",
+"value": 5636,
+"source": "Peter_Piper"
+},
+{
+"answer": "Fu-Gee-La",
+"value": 1629,
+"source": "Fu-Gee-La"
+},
+{
+"answer": "Nice for What",
+"value": 2591,
+"source": "Nice_for_What"
+},
+{
+"answer": "TV Off",
+"value": 3244,
+"source": "TV_Off"
+},
+{
+"answer": "Straight Outta Compton",
+"value": 2056,
+"source": "Straight_Outta_Compton_(song)"
+},
+{
+"answer": "Panda",
+"value": 2713,
+"source": "Panda_(song)"
+},
+{
+"answer": "The Box",
+"value": 2912,
+"source": "The_Box_(Roddy_Ricch_song)"
+},
+{
+"answer": "Swimming Pools (Drank)",
+"value": 2474,
+"source": "Swimming_Pools_(Drank)"
+},
+{
+"answer": "Moment 4 Life",
+"value": 1393,
+"source": "Moment_4_Life"
+},
+{
+"answer": "Godzilla",
+"value": 3475,
+"source": "Godzilla_(Eminem_song)"
+},
+{
+"answer": "Just Lose It",
+"value": 3490,
+"source": "Just_Lose_It"
+},
+{
+"answer": "Rockstar",
+"value": 2692,
+"source": "Rockstar_(Post_Malone_song)"
+},
+{
+"answer": "1st of tha Month",
+"value": 1628,
+"source": "1st_of_tha_Month"
+},
+{
+"answer": "Passionfruit",
+"value": 2187,
+"source": "Passionfruit_(song)"
+},
+{
+"answer": "Express Yourself",
+"value": 1892,
+"source": "Express_Yourself_(N.W.A_song)"
+},
+{
+"answer": "Touch the Sky",
+"value": 3102,
+"source": "Touch_the_Sky_(Kanye_West_song)"
+},
+{
+"answer": "Whatever You Like",
+"value": 1965,
+"source": "Whatever_You_Like"
+},
+{
+"answer": "Money Trees",
+"value": 2185,
+"source": "Money_Trees"
+},
+{
+"answer": "XO Tour Llif3",
+"value": 2600,
+"source": "XO_Tour_Llif3"
+},
+{
+"answer": "Sing for the Moment",
+"value": 3218,
+"source": "Sing_for_the_Moment"
+},
+{
+"answer": "Goosebumps",
+"value": 2083,
+"source": "Goosebumps_(Travis_Scott_song)"
+},
+{
+"answer": "Good Life",
+"value": 2878,
+"source": "Good_Life_(Kanye_West_song)"
+},
+{
+"answer": "Run This Town",
+"value": 3019,
+"source": "Run_This_Town"
+},
+{
+"answer": "No Hands",
+"value": 1861,
+"source": "No_Hands"
+},
+{
+"answer": "Just a Dream",
+"value": 3552,
+"source": "Just_a_Dream_(Nelly_song)"
+},
+{
+"answer": "Paul Revere",
+"value": 1417,
+"source": "Paul_Revere_(song)"
+},
+{
+"answer": "Grillz",
+"value": 1616,
+"source": "Grillz_(song)"
+},
+{
+"answer": "Congratulations",
+"value": 2107,
+"source": "Congratulations_(Post_Malone_song)"
+},
+{
+"answer": "White Lines (Don't Don't Do It)",
+"value": 4043,
+"source": "White_Lines_(Don't_Don't_Do_It)"
+},
+{
+"answer": "Otis",
+"value": 2740,
+"source": "Otis_(song)"
+},
+{
+"answer": "Men in Black",
+"value": 4166,
+"source": "Men_in_Black_(song)"
+},
+{
+"answer": "Squabble Up",
+"value": 2482,
+"source": "Squabble_Up"
+},
+{
+"answer": "Tootsee Roll",
+"value": 1159,
+"source": "Tootsee_Roll"
+},
+{
+"answer": "Boyz-n-the-Hood",
+"value": 1416,
+"source": "Boyz-n-the-Hood"
+},
+{
+"answer": "Till I Collapse",
+"value": 2765,
+"source": "'Till_I_Collapse"
+},
+{
+"answer": "Started from the Bottom",
+"value": 1603,
+"source": "Started_from_the_Bottom"
+},
+{
+"answer": "Gucci Gang",
+"value": 2016,
+"source": "Gucci_Gang"
+},
+{
+"answer": "No Role Modelz",
+"value": 1810,
+"source": "No_Role_Modelz"
+},
+{
+"answer": "La Di Da Di",
+"value": 3328,
+"source": "La_Di_Da_Di"
+},
+{
+"answer": "Hail Mary",
+"value": 2680,
+"source": "Hail_Mary_(2Pac_song)"
+},
+{
+"answer": "What You Know",
+"value": 1306,
+"source": "What_You_Know_(T.I._song)"
+},
+{
+"answer": "Rump Shaker",
+"value": 3524,
+"source": "Rump_Shaker_(song)"
+},
+{
+"answer": "Work Out",
+"value": 1655,
+"source": "Work_Out_(song)"
+},
+{
+"answer": "One Mic",
+"value": 681,
+"source": "One_Mic"
+},
+{
+"answer": "Ladies First",
+"value": 103,
+"source": "Ladies_First"
+},
+{
+"answer": "Brenda's Got a Baby",
+"value": 2653,
+"source": "Brenda's_Got_a_Baby"
+},
+{
+"answer": "Love Lockdown",
+"value": 2047,
+"source": "Love_Lockdown"
+},
+{
+"answer": "Laugh Now Cry Later",
+"value": 1890,
+"source": "Laugh_Now_Cry_Later"
+},
+{
+"answer": "Keep Ya Head Up",
+"value": 2548,
+"source": "Keep_Ya_Head_Up"
+},
+{
+"answer": "One More Chance",
+"value": 2651,
+"source": "One_More_Chance_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "Wild Wild West",
+"value": 3444,
+"source": "Wild_Wild_West_(Will_Smith_song)"
+},
+{
+"answer": "911 Is a Joke",
+"value": 958,
+"source": "911_Is_a_Joke"
+},
+{
+"answer": "Just a Friend",
+"value": 3233,
+"source": "Just_a_Friend"
+},
+{
+"answer": "Rubber Band Man",
+"value": 1085,
+"source": "Rubber_Band_Man"
+},
+{
+"answer": "Planet Rock",
+"value": 3159,
+"source": "Planet_Rock_(song)"
+},
+{
+"answer": "I Get Around",
+"value": 2200,
+"source": "I_Get_Around_(Tupac_Shakur_song)"
+},
+{
+"answer": "Colors",
+"value": 806,
+"source": "Colors_(Ice-T_song)"
+},
+{
+"answer": "DNA.",
+"value": 1185,
+"source": "DNA_(Kendrick_Lamar_song)"
+},
+{
+"answer": "First Class",
+"value": 1558,
+"source": "First_Class_(song)"
+},
+{
+"answer": "Sucker M.C.'s",
+"value": 576,
+"source": "Sucker_M.C.'s"
+},
+{
+"answer": "Don't Believe the Hype",
+"value": 689,
+"source": "Don't_Believe_the_Hype"
+},
+{
+"answer": "Loyalty",
+"value": 1708,
+"source": "Loyalty_(Kendrick_Lamar_song)"
+},
+{
+"answer": "Lovin on Me",
+"value": 1582,
+"source": "Lovin_on_Me"
+},
+{
+"answer": "It's All About the Benjamins",
+"value": 2194,
+"source": "It's_All_About_the_Benjamins"
+},
+{
+"answer": "Renegade",
+"value": 1788,
+"source": "Renegade_(Jay-Z_song)"
+},
+{
+"answer": "When I'm Gone",
+"value": 1909,
+"source": "When_I'm_Gone_(Eminem_song)"
+},
+{
+"answer": "Antidote",
+"value": 965,
+"source": "Antidote_(Travis_Scott_song)"
+},
+{
+"answer": "E.I.",
+"value": 2164,
+"source": "E.I._(song)"
+},
+{
+"answer": "Roxanne, Roxanne",
+"value": 2693,
+"source": "Roxanne_Roxanne"
+},
+{
+"answer": "Life Is Good",
+"value": 1270,
+"source": "Life_Is_Good_(song)"
+},
+{
+"answer": "Stir Fry",
+"value": 912,
+"source": "Stir_Fry_(song)"
+},
+{
+"answer": "Just Wanna Rock",
+"value": 1272,
+"source": "Just_Wanna_Rock"
+},
+{
+"answer": "What's Poppin",
+"value": 1218,
+"source": "Whats_Poppin"
+},
+{
+"answer": "2 of Amerikaz Most Wanted",
+"value": 1887,
+"source": "2_of_Amerikaz_Most_Wanted"
+},
+{
+"answer": "Flava in Ya Ear",
+"value": 1949,
+"source": "Flava_in_Ya_Ear"
+},
+{
+"answer": "Clique",
+"value": 569,
+"source": "Clique_(Kanye_West,_Jay-Z_and_Big_Sean_song)"
+},
+{
+"answer": "Walk It Talk It",
+"value": 786,
+"source": "Walk_It_Talk_It"
+},
+{
+"answer": "Dirt Off Your Shoulder",
+"value": 1460,
+"source": "Dirt_off_Your_Shoulder"
+},
+{
+"answer": "Berzerk",
+"value": 1607,
+"source": "Berzerk_(song)"
+},
+{
+"answer": "Power Trip",
+"value": 865,
+"source": "Power_Trip_(song)"
+},
+{
+"answer": "Suge",
+"value": 997,
+"source": "Suge_(song)"
+},
+{
+"answer": "Now That We Found Love",
+"value": 2401,
+"source": "Now_That_We_Found_Love"
+},
+{
+"answer": "They Reminisce Over You (T.R.O.Y.)",
+"value": 1978,
+"source": "They_Reminisce_Over_You_(T.R.O.Y.)"
+},
+{
+"answer": "Middle Child",
+"value": 688,
+"source": "Middle_Child"
+},
+{
+"answer": "The World Is Yours",
+"value": 2007,
+"source": "The_World_Is_Yours_(Nas_song)"
+},
+{
+"answer": "Ambitionz az a Ridah",
+"value": 1456,
+"source": "Ambitionz_az_a_Ridah"
+},
+{
+"answer": "Over and Over",
+"value": 1721,
+"source": "Over_and_Over_(Nelly_song)"
+},
+{
+"answer": "Encore",
+"value": 1221,
+"source": "Encore_(Jay-Z_song)"
+},
+{
+"answer": "Going Back to Cali",
+"value": 1455,
+"source": "Going_Back_to_Cali_(LL_Cool_J_song)"
+},
+{
+"answer": "Notorious Thugs",
+"value": 1435,
+"source": "Notorious_Thugs"
+},
+{
+"answer": "Sky's the Limit",
+"value": 1433,
+"source": "Sky's_the_Limit_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "Song Cry",
+"value": 1126,
+"source": "Song_Cry"
+},
+{
+"answer": "Shake Ya Tailfeather",
+"value": 1497,
+"source": "Shake_Ya_Tailfeather"
+},
+{
+"answer": "Children's Story",
+"value": 1743,
+"source": "Children's_Story"
+},
+{
+"answer": "Rich Flex",
+"value": 608,
+"source": "Rich_Flex"
+},
+{
+"answer": "Passin' Me By",
+"value": 1583,
+"source": "Passin'_Me_By"
+},
+{
+"answer": "Doin' It",
+"value": 1821,
+"source": "Doin'_It_(LL_Cool_J_song)"
+},
+{
+"answer": "Paid in Full",
+"value": 1510,
+"source": "Paid_in_Full_(Eric_B._&_Rakim_song)"
+},
+{
+"answer": "Been Around the World",
+"value": 1172,
+"source": "Been_Around_the_World"
+},
+{
+"answer": "Air Force Ones",
+"value": 1188,
+"source": "Air_Force_Ones_(song)"
+},
+{
+"answer": "Bonita Applebum",
+"value": 1325,
+"source": "Bonita_Applebum"
+},
+{
+"answer": "Public Service Announcement",
+"value": 670,
+"source": "Public_Service_Announcement_(song)"
+},
+{
+"answer": "Victory",
+"value": 1080,
+"source": "Victory_(Puff_Daddy_song)"
+},
+{
+"answer": "Bad Boy for Life",
+"value": 1065,
+"source": "Bad_Boy_for_Life"
+},
+{
+"answer": "The Show",
+"value": 1323,
+"source": "The_Show_(Doug_E._Fresh_song)"
+},
+{
+"answer": "Electric Relaxation",
+"value": 1150,
+"source": "Electric_Relaxation"
+},
+{
+"answer": "Loungin",
+"value": 1550,
+"source": "Loungin"
+},
+{
+"answer": "I Used to Love H.E.R.",
+"value": 1117,
+"source": "I_Used_to_Love_H.E.R."
+},
+{
+"answer": "The Breaks",
+"value": 1357,
+"source": "The_Breaks_(song)"
+},
+{
+"answer": "The Light",
+"value": 1059,
+"source": "The_Light_(Common_song)"
+},
+{
+"answer": "Around the Way Girl",
+"value": 1284,
+"source": "Around_the_Way_Girl"
+},
+{
+"answer": "Batter Up",
+"value": 695,
+"source": "Batter_Up_(Babymonster_song)"
+},
+{
+"answer": "Hey Lover",
+"value": 1265,
+"source": "Hey_Lover"
+},
+{
+"answer": "Award Tour",
+"value": 775,
+"source": "Award_Tour"
+},
+{
+"answer": "Check the Rhime",
+"value": 769,
+"source": "Check_the_Rhime"
+},
+{
+"answer": "I Need Love",
+"value": 1169,
+"source": "I_Need_Love"
+},
+{
+"answer": "Mass Appeal",
+"value": 776,
+"source": "Mass_Appeal_(song)"
+},
+{
+"answer": "Rock Box",
+"value": 895,
+"source": "Rock_Box"
+},
+{
+"answer": "Flap Your Wings",
+"value": 414,
+"source": "Flap_Your_Wings_(song)"
+},
+{
+"answer": "Rebel Without a Pause",
+"value": 707,
+"source": "Rebel_Without_a_Pause"
+},
+{
+"answer": "My Adidas",
+"value": 706,
+"source": "My_Adidas"
+},
+{
+"answer": "Eric B. Is President",
+"value": 680,
+"source": "Eric_B._Is_President"
+},
+{
+"answer": "A Nightmare on My Street",
+"value": 1028,
+"source": "A_Nightmare_on_My_Street"
+},
+{
+"answer": "Boom! Shake the Room",
+"value": 1013,
+"source": "Boom!_Shake_the_Room"
+},
+{
+"answer": "I Ain't No Joke",
+"value": 475,
+"source": "I_Ain't_No_Joke"
+},
+{
+"answer": "King of Rock",
+"value": 458,
+"source": "King_of_Rock_(song)"
+},
+{
+"answer": "Switch",
+"value": 732,
+"source": "Switch_(Will_Smith_song)"
+}
+]
+}

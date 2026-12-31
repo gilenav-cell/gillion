@@ -1,0 +1,1946 @@
+{
+"question": "Name a song with a city, state or country in the title",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Hotel California",
+"value": 38324,
+"source": "Hotel_California"
+},
+{
+"answer": "Sweet Home Alabama",
+"value": 20687,
+"source": "Sweet_Home_Alabama"
+},
+{
+"answer": "Take Me Home, Country Roads",
+"value": 28757,
+"source": "Take_Me_Home,_Country_Roads"
+},
+{
+"answer": "Africa",
+"value": 25220,
+"source": "Africa_(song)"
+},
+{
+"answer": "New York, New York",
+"value": 11549,
+"source": "Theme_from_New_York,_New_York"
+},
+{
+"answer": "Empire State of Mind",
+"value": 12550,
+"source": "Empire_State_of_Mind"
+},
+{
+"answer": "California Dreamin'",
+"value": 21299,
+"source": "California_Dreamin'"
+},
+{
+"answer": "Houston",
+"value": 81549,
+"source": "Houston"
+},
+{
+"answer": "Kokomo",
+"value": 19442,
+"source": "Kokomo_(song)"
+},
+{
+"answer": "Party in the U.S.A.",
+"value": 13500,
+"source": "Party_in_the_U.S.A."
+},
+{
+"answer": "Georgia on My Mind",
+"value": 9087,
+"source": "Georgia_on_My_Mind"
+},
+{
+"answer": "California Love",
+"value": 12795,
+"source": "California_Love"
+},
+{
+"answer": "California Gurls",
+"value": 7872,
+"source": "California_Gurls"
+},
+{
+"answer": "Born in the U.S.A.",
+"value": 6465,
+"source": "Born_in_the_U.S.A._(song)"
+},
+{
+"answer": "Walking in Memphis",
+"value": 9082,
+"source": "Walking_in_Memphis"
+},
+{
+"answer": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
+"value": 121146,
+"source": "San_Francisco"
+},
+{
+"answer": "Werewolves of London",
+"value": 10812,
+"source": "Werewolves_of_London"
+},
+{
+"answer": "Waterloo",
+"value": 9702,
+"source": "Waterloo_(song)"
+},
+{
+"answer": "Midnight Train to Georgia",
+"value": 6170,
+"source": "Midnight_Train_to_Georgia"
+},
+{
+"answer": "Tennessee Whiskey",
+"value": 12842,
+"source": "Tennessee_Whiskey_(song)"
+},
+{
+"answer": "Back in the U.S.S.R.",
+"value": 10621,
+"source": "Back_in_the_U.S.S.R."
+},
+{
+"answer": "Kashmir",
+"value": 9313,
+"source": "Kashmir_(song)"
+},
+{
+"answer": "Wichita Lineman",
+"value": 17658,
+"source": "Wichita_Lineman"
+},
+{
+"answer": "Havana",
+"value": 6182,
+"source": "Havana_(Camila_Cabello_song)"
+},
+{
+"answer": "Streets of Philadelphia",
+"value": 5693,
+"source": "Streets_of_Philadelphia"
+},
+{
+"answer": "China Girl",
+"value": 7181,
+"source": "China_Girl_(song)"
+},
+{
+"answer": "Philadelphia Freedom",
+"value": 4751,
+"source": "Philadelphia_Freedom_(song)"
+},
+{
+"answer": "Ohio",
+"value": 6383,
+"source": "Ohio_(Crosby,_Stills,_Nash_&_Young_song)"
+},
+{
+"answer": "Vienna",
+"value": 5796,
+"source": "Vienna_(Billy_Joel_song)"
+},
+{
+"answer": "Barcelona",
+"value": 5218,
+"source": "Barcelona_(Freddie_Mercury_and_Montserrat_Caballé_song)"
+},
+{
+"answer": "Atlanta",
+"value": 102989,
+"source": "Atlanta"
+},
+{
+"answer": "Georgia",
+"value": 6179,
+"source": "Georgia"
+},
+{
+"answer": "London Calling",
+"value": 4636,
+"source": "London_Calling_(song)"
+},
+{
+"answer": "New York City",
+"value": 367976,
+"source": "New_York_City"
+},
+{
+"answer": "Kansas City",
+"value": 3199,
+"source": "Kansas_City_(Leiber_and_Stoller_song)"
+},
+{
+"answer": "Carolina in My Mind",
+"value": 3027,
+"source": "Carolina_in_My_Mind"
+},
+{
+"answer": "Viva Las Vegas",
+"value": 2737,
+"source": "Viva_Las_Vegas_(song)"
+},
+{
+"answer": "Sweet Home Chicago",
+"value": 2856,
+"source": "Sweet_Home_Chicago"
+},
+{
+"answer": "Amarillo by Morning",
+"value": 5583,
+"source": "Amarillo_by_Morning_(song)"
+},
+{
+"answer": "Folsom Prison Blues",
+"value": 8386,
+"source": "Folsom_Prison_Blues"
+},
+{
+"answer": "Texas Hold 'Em",
+"value": 4473,
+"source": "Texas_Hold_'Em_(song)"
+},
+{
+"answer": "Californication",
+"value": 5784,
+"source": "Californication_(song)"
+},
+{
+"answer": "Ventura Highway",
+"value": 7376,
+"source": "Ventura_Highway"
+},
+{
+"answer": "Detroit Rock City",
+"value": 2940,
+"source": "Detroit_Rock_City"
+},
+{
+"answer": "The Devil Went Down to Georgia",
+"value": 11202,
+"source": "The_Devil_Went_Down_to_Georgia"
+},
+{
+"answer": "Boston",
+"value": 51913,
+"source": "Boston_(Stella_Lefty_song)"
+},
+{
+"answer": "Baltimore",
+"value": 82142,
+"source": "Baltimore"
+},
+{
+"answer": "Miami",
+"value": 2911,
+"source": "Miami_(Will_Smith_song)"
+},
+{
+"answer": "Dani California",
+"value": 5068,
+"source": "Dani_California"
+},
+{
+"answer": "Gary, Indiana",
+"value": 79788,
+"source": "Gary,_Indiana"
+},
+{
+"answer": "Indiana",
+"value": 67179,
+"source": "Indiana"
+},
+{
+"answer": "Budapest",
+"value": 2799,
+"source": "Budapest_(song)"
+},
+{
+"answer": "By the Time I Get to Phoenix",
+"value": 3629,
+"source": "By_the_Time_I_Get_to_Phoenix_(song)"
+},
+{
+"answer": "Omaha",
+"value": 45090,
+"source": "Omaha,_Nebraska"
+},
+{
+"answer": "Fairytale of New York",
+"value": 10484,
+"source": "Fairytale_of_New_York"
+},
+{
+"answer": "California",
+"value": 3420,
+"source": "California_(Phantom_Planet_song)"
+},
+{
+"answer": "Hawaii",
+"value": 255004,
+"source": "Hawaii"
+},
+{
+"answer": "Colorado",
+"value": 82792,
+"source": "Colorado"
+},
+{
+"answer": "I Left My Heart in San Francisco",
+"value": 3090,
+"source": "I_Left_My_Heart_in_San_Francisco"
+},
+{
+"answer": "Chattanooga Choo Choo",
+"value": 4395,
+"source": "Chattanooga_Choo_Choo"
+},
+{
+"answer": "Jackson",
+"value": 3888,
+"source": "Jackson_(song)"
+},
+{
+"answer": "All My Ex's Live in Texas",
+"value": 2667,
+"source": "All_My_Ex's_Live_in_Texas"
+},
+{
+"answer": "Beverly Hills",
+"value": 3440,
+"source": "Beverly_Hills_(Weezer_song)"
+},
+{
+"answer": "Hollywood",
+"value": 3123,
+"source": "Hollywood_(Madonna_song)"
+},
+{
+"answer": "Atlantic City",
+"value": 5734,
+"source": "Atlantic_City_(song)"
+},
+{
+"answer": "Galveston",
+"value": 2509,
+"source": "Galveston_(song)"
+},
+{
+"answer": "I Love L.A.",
+"value": 2893,
+"source": "I_Love_L.A."
+},
+{
+"answer": "Do You Know the Way to San Jose",
+"value": 2522,
+"source": "Do_You_Know_the_Way_to_San_Jose"
+},
+{
+"answer": "Going to California",
+"value": 2439,
+"source": "Going_to_California"
+},
+{
+"answer": "Coming to America",
+"value": 35656,
+"source": "Coming_to_America"
+},
+{
+"answer": "Paris",
+"value": 1715,
+"source": "Paris_(The_Chainsmokers_song)"
+},
+{
+"answer": "New York State of Mind",
+"value": 3713,
+"source": "New_York_State_of_Mind"
+},
+{
+"answer": "L.A. Woman",
+"value": 2289,
+"source": "L.A._Woman_(song)"
+},
+{
+"answer": "Santa Monica",
+"value": 2401,
+"source": "Santa_Monica_(Everclear_song)"
+},
+{
+"answer": "America the Beautiful",
+"value": 14831,
+"source": "America_the_Beautiful"
+},
+{
+"answer": "No Sleep till Brooklyn",
+"value": 3725,
+"source": "No_Sleep_till_Brooklyn"
+},
+{
+"answer": "My Old Kentucky Home",
+"value": 2846,
+"source": "My_Old_Kentucky_Home"
+},
+{
+"answer": "Zimbabwe",
+"value": 112443,
+"source": "Zimbabwe"
+},
+{
+"answer": "Moscow",
+"value": 88431,
+"source": "Moscow"
+},
+{
+"answer": "Tokyo",
+"value": 133566,
+"source": "Tokyo"
+},
+{
+"answer": "India",
+"value": 496936,
+"source": "India"
+},
+{
+"answer": "Japan",
+"value": 316643,
+"source": "Japan"
+},
+{
+"answer": "O Canada",
+"value": 32301,
+"source": "O_Canada"
+},
+{
+"answer": "The Girl from Ipanema",
+"value": 15125,
+"source": "The_Girl_from_Ipanema"
+},
+{
+"answer": "Kids in America",
+"value": 8202,
+"source": "Kids_in_America"
+},
+{
+"answer": "Hollywood Nights",
+"value": 2082,
+"source": "Hollywood_Nights"
+},
+{
+"answer": "The Yellow Rose of Texas",
+"value": 5111,
+"source": "The_Yellow_Rose_of_Texas_(song)"
+},
+{
+"answer": "Vietnam",
+"value": 210796,
+"source": "Vietnam"
+},
+{
+"answer": "El Paso",
+"value": 4919,
+"source": "El_Paso_(song)"
+},
+{
+"answer": "Spain",
+"value": 251176,
+"source": "Spain"
+},
+{
+"answer": "Malibu",
+"value": 1888,
+"source": "Malibu_(Hole_song)"
+},
+{
+"answer": "God Bless America",
+"value": 7741,
+"source": "God_Bless_America"
+},
+{
+"answer": "Copacabana",
+"value": 11064,
+"source": "Copacabana_(song)"
+},
+{
+"answer": "Allentown",
+"value": 3070,
+"source": "Allentown_(song)"
+},
+{
+"answer": "Bangkok",
+"value": 72775,
+"source": "Bangkok"
+},
+{
+"answer": "Florida!!!",
+"value": 1159,
+"source": "Florida!!!"
+},
+{
+"answer": "Memphis",
+"value": 2044,
+"source": "Memphis"
+},
+{
+"answer": "Surfin' U.S.A.",
+"value": 5864,
+"source": "Surfin'_U.S.A."
+},
+{
+"answer": "Don't Cry for Me Argentina",
+"value": 10478,
+"source": "Don't_Cry_for_Me_Argentina"
+},
+{
+"answer": "Jerusalem",
+"value": 103896,
+"source": "Jerusalem"
+},
+{
+"answer": "Albuquerque",
+"value": 4338,
+"source": "Albuquerque_(song)"
+},
+{
+"answer": "Luckenbach, Texas",
+"value": 3801,
+"source": "Luckenbach,_Texas"
+},
+{
+"answer": "Waking Up in Vegas",
+"value": 1838,
+"source": "Waking_Up_in_Vegas"
+},
+{
+"answer": "Mesopotamia",
+"value": 110317,
+"source": "Mesopotamia"
+},
+{
+"answer": "Kentucky Rain",
+"value": 1993,
+"source": "Kentucky_Rain"
+},
+{
+"answer": "Okie from Muskogee",
+"value": 3309,
+"source": "Okie_from_Muskogee_(song)"
+},
+{
+"answer": "Jersey Girl",
+"value": 2331,
+"source": "Jersey_Girl_(song)"
+},
+{
+"answer": "Chicago",
+"value": 790,
+"source": "Chicago_(That_Toddlin'_Town)"
+},
+{
+"answer": "Massachusetts",
+"value": 2704,
+"source": "Massachusetts_(Bee_Gees_song)"
+},
+{
+"answer": "Rainy Night in Georgia",
+"value": 2157,
+"source": "Rainy_Night_in_Georgia"
+},
+{
+"answer": "America",
+"value": 4481,
+"source": "America_(Simon_&_Garfunkel_song)"
+},
+{
+"answer": "God Bless the U.S.A.",
+"value": 5390,
+"source": "God_Bless_the_U.S.A."
+},
+{
+"answer": "Blue Moon of Kentucky",
+"value": 1802,
+"source": "Blue_Moon_of_Kentucky"
+},
+{
+"answer": "Istanbul (Not Constantinople)",
+"value": 9452,
+"source": "Istanbul_(Not_Constantinople)"
+},
+{
+"answer": "Casablanca",
+"value": 44782,
+"source": "Casablanca"
+},
+{
+"answer": "Oklahoma!",
+"value": 973,
+"source": "Oklahoma_(Rodgers_and_Hammerstein_song)"
+},
+{
+"answer": "Louisiana",
+"value": 83174,
+"source": "Louisiana"
+},
+{
+"answer": "Kathmandu",
+"value": 37995,
+"source": "Kathmandu"
+},
+{
+"answer": "Living in America",
+"value": 3797,
+"source": "Living_in_America_(James_Brown_song)"
+},
+{
+"answer": "Tennessee",
+"value": 1631,
+"source": "Tennessee_(Arrested_Development_song)"
+},
+{
+"answer": "Big in Japan",
+"value": 8511,
+"source": "Big_in_Japan_(Alphaville_song)"
+},
+{
+"answer": "Manchester, England",
+"value": null,
+"source": null
+},
+{
+"answer": "Miami 2017",
+"value": 1746,
+"source": "Miami_2017_(Seen_the_Lights_Go_Out_on_Broadway)"
+},
+{
+"answer": "Key Largo",
+"value": 1726,
+"source": "Key_Largo_(song)"
+},
+{
+"answer": "Idaho",
+"value": 60785,
+"source": "Idaho"
+},
+{
+"answer": "Scotland the Brave",
+"value": 5541,
+"source": "Scotland_the_Brave"
+},
+{
+"answer": "Sweet Virginia",
+"value": 1523,
+"source": "Sweet_Virginia"
+},
+{
+"answer": "Stranger in Moscow",
+"value": 6364,
+"source": "Stranger_in_Moscow"
+},
+{
+"answer": "Carolina",
+"value": 1492,
+"source": "Carolina_(Taylor_Swift_song)"
+},
+{
+"answer": "Scarborough Fair",
+"value": 24728,
+"source": "Scarborough_Fair_(ballad)"
+},
+{
+"answer": "Panama",
+"value": 3875,
+"source": "Panama_(song)"
+},
+{
+"answer": "Meet Me in St. Louis",
+"value": 20931,
+"source": "Meet_Me_in_St._Louis"
+},
+{
+"answer": "St. Louis Blues",
+"value": 17913,
+"source": "St._Louis_Blues"
+},
+{
+"answer": "Deep in the Heart of Texas",
+"value": 2372,
+"source": "Deep_in_the_Heart_of_Texas"
+},
+{
+"answer": "Iowa",
+"value": 18360,
+"source": "Iowa_(album)"
+},
+{
+"answer": "London Bridge Is Falling Down",
+"value": 14574,
+"source": "London_Bridge_Is_Falling_Down"
+},
+{
+"answer": "Portland, Maine",
+"value": null,
+"source": null
+},
+{
+"answer": "Cleveland Rocks",
+"value": 1875,
+"source": "Cleveland_Rocks"
+},
+{
+"answer": "Galway Girl",
+"value": 3971,
+"source": "Galway_Girl_(Ed_Sheeran_song)"
+},
+{
+"answer": "Manhattan",
+"value": 1529,
+"source": "Manhattan_(song)"
+},
+{
+"answer": "Rio",
+"value": 3201,
+"source": "Rio_(song)"
+},
+{
+"answer": "Paris, Texas",
+"value": 10462,
+"source": "Paris,_Texas"
+},
+{
+"answer": "Tulsa Time",
+"value": 1860,
+"source": "Tulsa_Time"
+},
+{
+"answer": "London Bridge",
+"value": 3393,
+"source": "London_Bridge_(Fergie_song)"
+},
+{
+"answer": "Flower of Scotland",
+"value": 9248,
+"source": "Flower_of_Scotland"
+},
+{
+"answer": "It's a Long Way to Tipperary",
+"value": 8839,
+"source": "It's_a_Long_Way_to_Tipperary"
+},
+{
+"answer": "The Boy from New York City",
+"value": 1435,
+"source": "The_Boy_from_New_York_City"
+},
+{
+"answer": "San Bernardino",
+"value": null,
+"source": null
+},
+{
+"answer": "I Took a Pill in Ibiza",
+"value": 7475,
+"source": "I_Took_a_Pill_in_Ibiza"
+},
+{
+"answer": "Blame Canada",
+"value": 3005,
+"source": "Blame_Canada"
+},
+{
+"answer": "Mississippi Queen",
+"value": 5831,
+"source": "Mississippi_Queen"
+},
+{
+"answer": "Pennsylvania 6-5000",
+"value": 1448,
+"source": "Pennsylvania_6-5000_(song)"
+},
+{
+"answer": "Brazil",
+"value": 2684,
+"source": "Brazil_(Declan_McKenna_song)"
+},
+{
+"answer": "City of New Orleans",
+"value": 6258,
+"source": "City_of_New_Orleans_(song)"
+},
+{
+"answer": "California English",
+"value": 6162,
+"source": "California_English"
+},
+{
+"answer": "La Grange",
+"value": 5970,
+"source": "La_Grange_(song)"
+},
+{
+"answer": "The Fields of Athenry",
+"value": 5919,
+"source": "The_Fields_of_Athenry"
+},
+{
+"answer": "Louisiana Saturday Night",
+"value": 857,
+"source": "Louisiana_Saturday_Night"
+},
+{
+"answer": "Hollywood's Bleeding",
+"value": 5699,
+"source": "Hollywood's_Bleeding"
+},
+{
+"answer": "Alaska",
+"value": 1775,
+"source": "Alaska_(song)"
+},
+{
+"answer": "Woodstock",
+"value": 5431,
+"source": "Woodstock_(song)"
+},
+{
+"answer": "I'm Shipping Up to Boston",
+"value": 5387,
+"source": "I'm_Shipping_Up_to_Boston"
+},
+{
+"answer": "Holiday in Cambodia",
+"value": 5118,
+"source": "Holiday_in_Cambodia"
+},
+{
+"answer": "Alabama Song",
+"value": 4731,
+"source": "Alabama_Song"
+},
+{
+"answer": "Autumn in New York",
+"value": 901,
+"source": "Autumn_in_New_York_(song)"
+},
+{
+"answer": "Kingston Town",
+"value": 1934,
+"source": "Kingston_Town_(song)"
+},
+{
+"answer": "Breakfast in America",
+"value": 4017,
+"source": "Breakfast_in_America_(song)"
+},
+{
+"answer": "New York Groove",
+"value": 3928,
+"source": "New_York_Groove"
+},
+{
+"answer": "Is This the Way to Amarillo",
+"value": 3881,
+"source": "(Is_This_the_Way_to)_Amarillo"
+},
+{
+"answer": "Streets of Laredo",
+"value": 3773,
+"source": "Streets_of_Laredo_(song)"
+},
+{
+"answer": "Detroit City",
+"value": 907,
+"source": "Detroit_City_(song)"
+},
+{
+"answer": "Texas",
+"value": 1075,
+"source": "Texas_(BigXthaPlug_song)"
+},
+{
+"answer": "Battle of New Orleans",
+"value": 3492,
+"source": "The_Battle_of_New_Orleans"
+},
+{
+"answer": "Tijuana Taxi",
+"value": 1682,
+"source": "Going_Places_(Herb_Alpert_and_the_Tijuana_Brass_album)"
+},
+{
+"answer": "North to Alaska",
+"value": 1316,
+"source": "North_to_Alaska_(song)"
+},
+{
+"answer": "Lodi",
+"value": 3211,
+"source": "Lodi_(song)"
+},
+{
+"answer": "The Night Chicago Died",
+"value": 3164,
+"source": "The_Night_Chicago_Died"
+},
+{
+"answer": "China in Your Hand",
+"value": 3113,
+"source": "China_in_Your_Hand"
+},
+{
+"answer": "Tennessee Waltz",
+"value": 3582,
+"source": "Tennessee_Waltz"
+},
+{
+"answer": "Babylon",
+"value": 2535,
+"source": "Babylon_(David_Gray_song)"
+},
+{
+"answer": "China Grove",
+"value": 3058,
+"source": "China_Grove_(song)"
+},
+{
+"answer": "Tallahassee Lassie",
+"value": 612,
+"source": "Tallahassee_Lassie"
+},
+{
+"answer": "Goodnight Saigon",
+"value": 2313,
+"source": "Goodnight_Saigon"
+},
+{
+"answer": "First We Take Manhattan",
+"value": 3032,
+"source": "First_We_Take_Manhattan"
+},
+{
+"answer": "United States of Whatever",
+"value": 2942,
+"source": "United_States_of_Whatever"
+},
+{
+"answer": "Brooklyn",
+"value": 628,
+"source": "Brooklyn_(disambiguation)"
+},
+{
+"answer": "R.O.C.K. in the U.S.A.",
+"value": 1228,
+"source": "R.O.C.K._in_the_U.S.A."
+},
+{
+"answer": "This Is America",
+"value": 2851,
+"source": "This_Is_America_(song)"
+},
+{
+"answer": "Private Idaho",
+"value": 2933,
+"source": "Private_Idaho"
+},
+{
+"answer": "A Night in Tunisia",
+"value": 2736,
+"source": "A_Night_in_Tunisia"
+},
+{
+"answer": "Tennessee Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Christmas in New Orleans",
+"value": null,
+"source": null
+},
+{
+"answer": "Dallas",
+"value": 860,
+"source": "Dallas_(Steely_Dan_song)"
+},
+{
+"answer": "San Antonio Rose",
+"value": 845,
+"source": "San_Antonio_Rose"
+},
+{
+"answer": "Miss Sarajevo",
+"value": 2626,
+"source": "Miss_Sarajevo"
+},
+{
+"answer": "Winchester Cathedral",
+"value": 2619,
+"source": "Winchester_Cathedral_(song)"
+},
+{
+"answer": "Ferry Cross the Mersey",
+"value": 2570,
+"source": "Ferry_Cross_the_Mersey"
+},
+{
+"answer": "Miami Vice Theme",
+"value": 2555,
+"source": "Miami_Vice_Theme"
+},
+{
+"answer": "Montana",
+"value": 867,
+"source": "Montana_(Frank_Zappa_song)"
+},
+{
+"answer": "Cambodia",
+"value": 2516,
+"source": "Cambodia_(song)"
+},
+{
+"answer": "Marrakesh Express",
+"value": 2142,
+"source": "Marrakesh_Express"
+},
+{
+"answer": "Austin",
+"value": 2401,
+"source": "Austin_(Dasha_song)"
+},
+{
+"answer": "Memphis, Tennessee",
+"value": 2375,
+"source": "Memphis,_Tennessee_(song)"
+},
+{
+"answer": "Arizona",
+"value": 775,
+"source": "Arizona_(song)"
+},
+{
+"answer": "Ecuador",
+"value": 2373,
+"source": "Ecuador_(song)"
+},
+{
+"answer": "Please Come to Boston",
+"value": 2366,
+"source": "Please_Come_to_Boston"
+},
+{
+"answer": "Saginaw, Michigan",
+"value": 586,
+"source": "Saginaw,_Michigan_(song)"
+},
+{
+"answer": "New York Mining Disaster 1941",
+"value": 2309,
+"source": "New_York_Mining_Disaster_1941"
+},
+{
+"answer": "So Long, London",
+"value": 735,
+"source": "So_Long,_London"
+},
+{
+"answer": "California King Bed",
+"value": 2303,
+"source": "California_King_Bed"
+},
+{
+"answer": "Jamaica Farewell",
+"value": 990,
+"source": "Jamaica_Farewell"
+},
+{
+"answer": "New York Minute",
+"value": 2258,
+"source": "New_York_Minute_(song)"
+},
+{
+"answer": "Amerika",
+"value": 2254,
+"source": "Amerika_(song)"
+},
+{
+"answer": "Hong Kong Garden",
+"value": 2235,
+"source": "Hong_Kong_Garden_(song)"
+},
+{
+"answer": "Mississippi",
+"value": 1891,
+"source": "Mississippi_(Pussycat_song)"
+},
+{
+"answer": "Bomb Iran",
+"value": 2232,
+"source": "Bomb_Iran"
+},
+{
+"answer": "Tennessee Orange",
+"value": 2222,
+"source": "Tennessee_Orange"
+},
+{
+"answer": "The Only Living Boy in New York",
+"value": 2199,
+"source": "The_Only_Living_Boy_in_New_York"
+},
+{
+"answer": "Bali Ha'i",
+"value": 1818,
+"source": "Bali_Ha'i"
+},
+{
+"answer": "Mexico",
+"value": 900,
+"source": "Mexico_(James_Taylor_song)"
+},
+{
+"answer": "Straight Outta Compton",
+"value": 2056,
+"source": "Straight_Outta_Compton_(song)"
+},
+{
+"answer": "Belfast Child",
+"value": 2056,
+"source": "Belfast_Child"
+},
+{
+"answer": "Native New Yorker",
+"value": 1894,
+"source": "Native_New_Yorker_(song)"
+},
+{
+"answer": "April in Paris",
+"value": 1108,
+"source": "April_in_Paris_(song)"
+},
+{
+"answer": "To Live and Die in L.A.",
+"value": 1868,
+"source": "To_Live_&_Die_in_L.A._(song)"
+},
+{
+"answer": "The Little Old Lady (from Pasadena)",
+"value": 1802,
+"source": "The_Little_Old_Lady_(from_Pasadena)"
+},
+{
+"answer": "Buffalo Gals",
+"value": 1752,
+"source": "Buffalo_Gals_(Malcolm_McLaren_song)"
+},
+{
+"answer": "New York City Cops",
+"value": 1728,
+"source": "New_York_City_Cops_(song)"
+},
+{
+"answer": "Welcome to New York",
+"value": 1722,
+"source": "Welcome_to_New_York_(song)"
+},
+{
+"answer": "Amsterdam",
+"value": 915,
+"source": "Amsterdam_(Jacques_Brel_song)"
+},
+{
+"answer": "California Sun",
+"value": 1673,
+"source": "California_Sun"
+},
+{
+"answer": "Jerusalem of Gold",
+"value": 1651,
+"source": "Jerusalem_of_Gold"
+},
+{
+"answer": "Rotterdam (or Anywhere)",
+"value": 1636,
+"source": "Rotterdam_(Or_Anywhere)"
+},
+{
+"answer": "Moscow Nights",
+"value": 1636,
+"source": "Moscow_Nights"
+},
+{
+"answer": "China",
+"value": 963,
+"source": "China_(Anuel_AA_song)"
+},
+{
+"answer": "Callin' Baton Rouge",
+"value": 1624,
+"source": "Callin'_Baton_Rouge"
+},
+{
+"answer": "Belfast",
+"value": 1214,
+"source": "Belfast_(Boney_M._song)"
+},
+{
+"answer": "Night Boat to Cairo",
+"value": 1570,
+"source": "Night_Boat_to_Cairo"
+},
+{
+"answer": "Flying Down to Rio",
+"value": 1548,
+"source": "Flying_Down_to_Rio"
+},
+{
+"answer": "Streets of Bakersfield",
+"value": 1540,
+"source": "Streets_of_Bakersfield"
+},
+{
+"answer": "Blue Hawaii",
+"value": 566,
+"source": "Blue_Hawaii_(song)"
+},
+{
+"answer": "Hollywood Swinging",
+"value": 1529,
+"source": "Hollywood_Swinging"
+},
+{
+"answer": "Woman from Tokyo",
+"value": 1468,
+"source": "Woman_from_Tokyo"
+},
+{
+"answer": "Brooklyn Baby",
+"value": 1460,
+"source": "Brooklyn_Baby"
+},
+{
+"answer": "Holland, 1945",
+"value": 1456,
+"source": "Holland,_1945"
+},
+{
+"answer": "Going Back to Cali",
+"value": 1455,
+"source": "Going_Back_to_Cali_(LL_Cool_J_song)"
+},
+{
+"answer": "California Soul",
+"value": 1444,
+"source": "California_Soul"
+},
+{
+"answer": "Kyoto",
+"value": 1404,
+"source": "Kyoto_(Phoebe_Bridgers_song)"
+},
+{
+"answer": "Indiana Wants Me",
+"value": 1392,
+"source": "Indiana_Wants_Me"
+},
+{
+"answer": "Say Goodbye to Hollywood",
+"value": 1351,
+"source": "Say_Goodbye_to_Hollywood"
+},
+{
+"answer": "Take Me Back to Tulsa",
+"value": 266,
+"source": "Take_Me_Back_to_Tulsa"
+},
+{
+"answer": "Warszawa",
+"value": 1315,
+"source": "Warszawa_(song)"
+},
+{
+"answer": "Heaven or Las Vegas",
+"value": 1300,
+"source": "Heaven_or_Las_Vegas_(song)"
+},
+{
+"answer": "Stars Fell on Alabama",
+"value": 1199,
+"source": "Stars_Fell_on_Alabama"
+},
+{
+"answer": "Back in the U.S.A.",
+"value": 1246,
+"source": "Back_in_the_U.S.A."
+},
+{
+"answer": "Nebraska",
+"value": 1259,
+"source": "Nebraska_(song)"
+},
+{
+"answer": "Carry Me Back to Old Virginny",
+"value": 1235,
+"source": "Carry_Me_Back_to_Old_Virginny"
+},
+{
+"answer": "Free Man in Paris",
+"value": 1206,
+"source": "Free_Man_in_Paris"
+},
+{
+"answer": "Welcome to Atlanta",
+"value": 1162,
+"source": "Welcome_to_Atlanta"
+},
+{
+"answer": "Kentucky Woman",
+"value": 1332,
+"source": "Kentucky_Woman"
+},
+{
+"answer": "Hooray for Hollywood",
+"value": 1150,
+"source": "Hooray_for_Hollywood"
+},
+{
+"answer": "Leningrad",
+"value": 1126,
+"source": "Leningrad_(song)"
+},
+{
+"answer": "Down in New Orleans",
+"value": 399,
+"source": "Down_in_New_Orleans_(song)"
+},
+{
+"answer": "China Cat Sunflower",
+"value": 1116,
+"source": "China_Cat_Sunflower"
+},
+{
+"answer": "Brighton Rock",
+"value": 1093,
+"source": "Brighton_Rock_(song)"
+},
+{
+"answer": "Charleston",
+"value": 1052,
+"source": "Charleston_(1923_song)"
+},
+{
+"answer": "Zanzibar",
+"value": 1052,
+"source": "Zanzibar_(song)"
+},
+{
+"answer": "Granada",
+"value": 1038,
+"source": "Granada_(song)"
+},
+{
+"answer": "Montego Bay",
+"value": 1005,
+"source": "Montego_Bay_(song)"
+},
+{
+"answer": "Texas Flood",
+"value": 969,
+"source": "Texas_Flood_(song)"
+},
+{
+"answer": "Moonlight in Vermont",
+"value": 1226,
+"source": "Moonlight_in_Vermont_(song)"
+},
+{
+"answer": "New York City Boy",
+"value": 919,
+"source": "New_York_City_Boy"
+},
+{
+"answer": "San Franciscan Nights",
+"value": 913,
+"source": "San_Franciscan_Nights"
+},
+{
+"answer": "Farewell to Nova Scotia",
+"value": 907,
+"source": "Farewell_to_Nova_Scotia"
+},
+{
+"answer": "I Love Paris",
+"value": 563,
+"source": "I_Love_Paris"
+},
+{
+"answer": "Vegas",
+"value": 950,
+"source": "Vegas_(Doja_Cat_song)"
+},
+{
+"answer": "An Englishman in New York",
+"value": 897,
+"source": "An_Englishman_in_New_York_(song)"
+},
+{
+"answer": "Barbados",
+"value": 873,
+"source": "Barbados_(Typically_Tropical_song)"
+},
+{
+"answer": "Alabama",
+"value": 787,
+"source": "Alabama_(John_Coltrane_song)"
+},
+{
+"answer": "Tennessee Flat Top Box",
+"value": 863,
+"source": "Tennessee_Flat_Top_Box"
+},
+{
+"answer": "Galway Bay",
+"value": 807,
+"source": "Galway_Bay_(song)"
+},
+{
+"answer": "Chicago (That Toddlin' Town)",
+"value": 790,
+"source": "Chicago_(That_Toddlin'_Town)"
+},
+{
+"answer": "Anchorage",
+"value": 779,
+"source": "Anchorage_(song)"
+},
+{
+"answer": "Arrivederci Roma",
+"value": 617,
+"source": "Arrivederci_Roma"
+},
+{
+"answer": "(I've Got a Gal in) Kalamazoo",
+"value": 778,
+"source": "(I've_Got_a_Gal_in)_Kalamazoo"
+},
+{
+"answer": "You're the Reason God Made Oklahoma",
+"value": 770,
+"source": "You're_the_Reason_God_Made_Oklahoma"
+},
+{
+"answer": "Tennessee Stud",
+"value": 767,
+"source": "Tennessee_Stud"
+},
+{
+"answer": "Peru",
+"value": 756,
+"source": "Peru_(song)"
+},
+{
+"answer": "Leaving Las Vegas",
+"value": 791,
+"source": "Leaving_Las_Vegas_(song)"
+},
+{
+"answer": "Vienna Calling",
+"value": 752,
+"source": "Vienna_Calling"
+},
+{
+"answer": "Nashville Cats",
+"value": 717,
+"source": "Nashville_Cats"
+},
+{
+"answer": "London Boy",
+"value": 692,
+"source": "London_Boy_(song)"
+},
+{
+"answer": "Mozambique",
+"value": 709,
+"source": "Mozambique_(song)"
+},
+{
+"answer": "Louisiana Woman, Mississippi Man",
+"value": 698,
+"source": "Louisiana_Woman,_Mississippi_Man_(song)"
+},
+{
+"answer": "Australia",
+"value": 563,
+"source": "Australia_(Manic_Street_Preachers_song)"
+},
+{
+"answer": "Corpus Christi Bay",
+"value": 690,
+"source": "Corpus_Christi_Bay"
+},
+{
+"answer": "England Swings",
+"value": 686,
+"source": "England_Swings"
+},
+{
+"answer": "Seattle",
+"value": 673,
+"source": "Seattle_(song)"
+},
+{
+"answer": "Panic in Detroit",
+"value": 672,
+"source": "Panic_in_Detroit"
+},
+{
+"answer": "If You're Gonna Play in Texas (You Gotta Have a Fiddle in the Band)",
+"value": 662,
+"source": "If_You're_Gonna_Play_in_Texas_(You_Gotta_Have_a_Fiddle_in_the_Band)"
+},
+{
+"answer": "Rome Wasn't Built in a Day",
+"value": 662,
+"source": "Rome_Wasn't_Built_in_a_Day_(song)"
+},
+{
+"answer": "Key West Intermezzo (I Saw You First)",
+"value": 651,
+"source": "Key_West_Intermezzo_(I_Saw_You_First)"
+},
+{
+"answer": "Amarillo Sky",
+"value": 640,
+"source": "Amarillo_Sky_(song)"
+},
+{
+"answer": "Good Morning Baltimore",
+"value": 635,
+"source": "Good_Morning_Baltimore"
+},
+{
+"answer": "Hiroshima",
+"value": 634,
+"source": "Hiroshima_(song)"
+},
+{
+"answer": "Abilene",
+"value": 632,
+"source": "Abilene_(song)"
+},
+{
+"answer": "Is Anybody Goin' to San Antone",
+"value": 628,
+"source": "Is_Anybody_Goin'_to_San_Antone"
+},
+{
+"answer": "Youngstown",
+"value": 626,
+"source": "Youngstown_(song)"
+},
+{
+"answer": "Bel Air",
+"value": 624,
+"source": "Bel_Air"
+},
+{
+"answer": "New Orleans",
+"value": 621,
+"source": "New_Orleans_(Gary_U.S._Bonds_song)"
+},
+{
+"answer": "Wonderful Copenhagen",
+"value": 592,
+"source": "Wonderful_Copenhagen"
+},
+{
+"answer": "God Blessed Texas",
+"value": 585,
+"source": "God_Blessed_Texas"
+},
+{
+"answer": "Leaving New York",
+"value": 583,
+"source": "Leaving_New_York"
+},
+{
+"answer": "Only in America",
+"value": 582,
+"source": "Only_in_America_(Brooks_&_Dunn_song)"
+},
+{
+"answer": "London Town",
+"value": 582,
+"source": "London_Town_(Wings_song)"
+},
+{
+"answer": "Portland, Oregon",
+"value": 653,
+"source": "Portland_Oregon_(song)"
+},
+{
+"answer": "Calcutta",
+"value": 577,
+"source": "Calcutta_(song)"
+},
+{
+"answer": "Mississippi Mud",
+"value": 570,
+"source": "Mississippi_Mud"
+},
+{
+"answer": "All the Way to Reno (You're Gonna Be a Star)",
+"value": 564,
+"source": "All_the_Way_to_Reno_(You're_Gonna_Be_a_Star)"
+},
+{
+"answer": "Delaware",
+"value": 589,
+"source": "Delaware_(song)"
+},
+{
+"answer": "Streets of Baltimore",
+"value": 540,
+"source": "Streets_of_Baltimore"
+},
+{
+"answer": "Durham Town (The Leavin')",
+"value": 539,
+"source": "Durham_Town_(The_Leavin')"
+},
+{
+"answer": "Birmingham",
+"value": 535,
+"source": "Birmingham_(Amanda_Marshall_song)"
+},
+{
+"answer": "Oklahoma Hills",
+"value": 513,
+"source": "Oklahoma_Hills"
+},
+{
+"answer": "The Last Time I Saw Paris",
+"value": 513,
+"source": "The_Last_Time_I_Saw_Paris_(song)"
+},
+{
+"answer": "Tennessee River",
+"value": 506,
+"source": "Tennessee_River_(song)"
+},
+{
+"answer": "London's Burning",
+"value": 497,
+"source": "London's_Burning_(The_Clash_song)"
+},
+{
+"answer": "Shuffle Off to Buffalo",
+"value": 496,
+"source": "Shuffle_Off_to_Buffalo"
+},
+{
+"answer": "San Francisco Bay Blues",
+"value": 494,
+"source": "San_Francisco_Bay_Blues"
+},
+{
+"answer": "Do You Know What It Means to Miss New Orleans?",
+"value": 475,
+"source": "Do_You_Know_What_It_Means_to_Miss_New_Orleans?"
+},
+{
+"answer": "LA Devotee",
+"value": 446,
+"source": "LA_Devotee"
+},
+{
+"answer": "By the Time I Get to Arizona",
+"value": 436,
+"source": "By_the_Time_I_Get_to_Arizona"
+},
+{
+"answer": "Walking to New Orleans",
+"value": 430,
+"source": "Walking_to_New_Orleans_(song)"
+},
+{
+"answer": "Pennsylvania Polka",
+"value": 427,
+"source": "Pennsylvania_Polka"
+},
+{
+"answer": "Memphis Soul Stew",
+"value": 420,
+"source": "Memphis_Soul_Stew"
+},
+{
+"answer": "Nagasaki",
+"value": 418,
+"source": "Nagasaki_(song)"
+},
+{
+"answer": "Pretty Vegas",
+"value": 414,
+"source": "Pretty_Vegas"
+},
+{
+"answer": "My Home's in Alabama",
+"value": 386,
+"source": "My_Home's_in_Alabama_(song)"
+},
+{
+"answer": "Ooh Las Vegas",
+"value": 382,
+"source": "Ooh_Las_Vegas"
+},
+{
+"answer": "Mississippi Girl",
+"value": 375,
+"source": "Mississippi_Girl"
+},
+{
+"answer": "Alabama Getaway",
+"value": 373,
+"source": "Alabama_Getaway"
+},
+{
+"answer": "Mendocino County Line",
+"value": 358,
+"source": "Mendocino_County_Line"
+},
+{
+"answer": "Jamaica Say You Will",
+"value": 348,
+"source": "Jamaica_Say_You_Will_(song)"
+},
+{
+"answer": "California Nights",
+"value": 347,
+"source": "California_Nights"
+},
+{
+"answer": "Jamaica Mistaica",
+"value": 346,
+"source": "Jamaica_Mistaica"
+},
+{
+"answer": "Does Fort Worth Ever Cross Your Mind",
+"value": 332,
+"source": "Does_Fort_Worth_Ever_Cross_Your_Mind_(song)"
+},
+{
+"answer": "Los Angeles",
+"value": 320,
+"source": "Los_Angeles_(song)"
+},
+{
+"answer": "The Phony King of England",
+"value": 281,
+"source": "The_Bastard_King_of_England"
+},
+{
+"answer": "Acapulco",
+"value": 318,
+"source": "Acapulco_(song)"
+},
+{
+"answer": "L.A. International Airport",
+"value": 316,
+"source": "L.A._International_Airport"
+},
+{
+"answer": "El Paso City",
+"value": 307,
+"source": "El_Paso_City"
+},
+{
+"answer": "Made in America",
+"value": 306,
+"source": "Made_in_America_(Jay-Z_and_Kanye_West_song)"
+},
+{
+"answer": "Waltz Across Texas",
+"value": 300,
+"source": "Waltz_Across_Texas"
+},
+{
+"answer": "Carolina Girls",
+"value": 194,
+"source": "Carolina_Girls"
+},
+{
+"answer": "Manila",
+"value": 290,
+"source": "Manila_(song)"
+},
+{
+"answer": "Ohio (Come Back to Texas)",
+"value": 290,
+"source": "Ohio_(Come_Back_to_Texas)"
+},
+{
+"answer": "Little Rock",
+"value": 288,
+"source": "Little_Rock_(Reba_McEntire_song)"
+},
+{
+"answer": "Salt Lake City",
+"value": 284,
+"source": "Salt_Lake_City_(song)"
+},
+{
+"answer": "Wild Montana Skies",
+"value": 279,
+"source": "Wild_Montana_Skies"
+},
+{
+"answer": "Guadalajara",
+"value": 275,
+"source": "Guadalajara_(song)"
+},
+{
+"answer": "Lisbon Antigua",
+"value": 259,
+"source": "Lisbon_Antigua"
+},
+{
+"answer": "Cincinnati, Ohio",
+"value": 248,
+"source": "Cincinnati,_Ohio_(song)"
+},
+{
+"answer": "Carolina Moon",
+"value": 248,
+"source": "Carolina_Moon_(song)"
+},
+{
+"answer": "Texas Tornado",
+"value": 245,
+"source": "Texas_Tornado_(song)"
+},
+{
+"answer": "Texas (When I Die)",
+"value": 243,
+"source": "Texas_(When_I_Die)"
+},
+{
+"answer": "Johannesburg",
+"value": 242,
+"source": "Johannesburg_(song)"
+},
+{
+"answer": "Valencia",
+"value": 238,
+"source": "Valencia_(song)"
+},
+{
+"answer": "Iowa Stubborn",
+"value": 234,
+"source": "Iowa_Stubborn"
+},
+{
+"answer": "Norway",
+"value": 230,
+"source": "Norway_(song)"
+},
+{
+"answer": "Blue Kentucky Girl",
+"value": 224,
+"source": "Blue_Kentucky_Girl_(song)"
+},
+{
+"answer": "Tokyo Joe",
+"value": 220,
+"source": "Tokyo_Joe_(Bryan_Ferry_song)"
+},
+{
+"answer": "California Waiting",
+"value": 212,
+"source": "California_Waiting"
+},
+{
+"answer": "Sioux City Sue",
+"value": 211,
+"source": "Sioux_City_Sue"
+},
+{
+"answer": "Santa Fe",
+"value": 211,
+"source": "Santa-Fe_(Bob_Dylan_song)"
+},
+{
+"answer": "Miles and Miles of Texas",
+"value": 207,
+"source": "Miles_and_Miles_of_Texas"
+},
+{
+"answer": "Houston (Means I'm One Day Closer to You)",
+"value": 202,
+"source": "Houston_(Means_I'm_One_Day_Closer_to_You)"
+},
+{
+"answer": "London",
+"value": 199,
+"source": "London_(Pet_Shop_Boys_song)"
+},
+{
+"answer": "San Antonio Stroll",
+"value": 166,
+"source": "San_Antonio_Stroll"
+},
+{
+"answer": "Ibiza",
+"value": 160,
+"source": "Ibiza_(The_Prodigy_song)"
+},
+{
+"answer": "Tokyo Storm Warning",
+"value": 160,
+"source": "Tokyo_Storm_Warning"
+},
+{
+"answer": "Georgia Peaches",
+"value": 158,
+"source": "Georgia_Peaches"
+},
+{
+"answer": "Laredo",
+"value": 157,
+"source": "Laredo_(Chris_Cagle_song)"
+},
+{
+"answer": "Manchester",
+"value": 155,
+"source": "Manchester_(song)"
+},
+{
+"answer": "Shanghai Breezes",
+"value": 153,
+"source": "Shanghai_Breezes"
+},
+{
+"answer": "Costa Rica",
+"value": 140,
+"source": "Costa_Rica_(Dreamville,_Bas_and_JID_song)"
+},
+{
+"answer": "Buenos Aires",
+"value": 102,
+"source": "Buenos_Aires_(Iz*One_song)"
+},
+{
+"answer": "Miss America",
+"value": 73,
+"source": "Miss_America_(J._Cole_song)"
+},
+{
+"answer": "Kansas City Star",
+"value": 33,
+"source": "Kansas_City_Star_(song)"
+}
+]
+}

@@ -1,0 +1,1156 @@
+{
+"question": "Name a superhero movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Batman",
+"value": 267642,
+"source": "The_Batman_(film)"
+},
+{
+"answer": "Avengers: Endgame",
+"value": 315476,
+"source": "Avengers:_Endgame"
+},
+{
+"answer": "The Dark Knight",
+"value": 171079,
+"source": "The_Dark_Knight"
+},
+{
+"answer": "Superman",
+"value": 196607,
+"source": "Superman_(2025_film)"
+},
+{
+"answer": "The Avengers",
+"value": 115579,
+"source": "The_Avengers_(2012_film)"
+},
+{
+"answer": "Iron Man",
+"value": 92926,
+"source": "Iron_Man_(2008_film)"
+},
+{
+"answer": "Spider-Man: No Way Home",
+"value": 137901,
+"source": "Spider-Man:_No_Way_Home"
+},
+{
+"answer": "Batman Begins",
+"value": 127051,
+"source": "Batman_Begins"
+},
+{
+"answer": "Avengers: Infinity War",
+"value": 107170,
+"source": "Avengers:_Infinity_War"
+},
+{
+"answer": "Spider-Man",
+"value": 81556,
+"source": "Spider-Man_(2002_film)"
+},
+{
+"answer": "Deadpool & Wolverine",
+"value": 149499,
+"source": "Deadpool_&_Wolverine"
+},
+{
+"answer": "The Dark Knight Rises",
+"value": 165035,
+"source": "The_Dark_Knight_Rises"
+},
+{
+"answer": "Spider-Man: Into the Spider-Verse",
+"value": 98484,
+"source": "Spider-Man:_Into_the_Spider-Verse"
+},
+{
+"answer": "Black Panther",
+"value": 72728,
+"source": "Black_Panther_(film)"
+},
+{
+"answer": "Batman",
+"value": 73933,
+"source": "Batman_(1989_film)"
+},
+{
+"answer": "Guardians of the Galaxy",
+"value": 74320,
+"source": "Guardians_of_the_Galaxy_(film)"
+},
+{
+"answer": "X-Men",
+"value": 101549,
+"source": "X-Men_(film)"
+},
+{
+"answer": "Joker",
+"value": 75918,
+"source": "Joker_(2019_film)"
+},
+{
+"answer": "Black Widow",
+"value": 78487,
+"source": "Black_Widow_(2021_film)"
+},
+{
+"answer": "Doctor Strange in the Multiverse of Madness",
+"value": 139650,
+"source": "Doctor_Strange_in_the_Multiverse_of_Madness"
+},
+{
+"answer": "Shang-Chi",
+"value": 111890,
+"source": "Shang-Chi_and_the_Legend_of_the_Ten_Rings"
+},
+{
+"answer": "Logan",
+"value": 68951,
+"source": "Logan_(film)"
+},
+{
+"answer": "Captain America: Civil War",
+"value": 73963,
+"source": "Captain_America:_Civil_War"
+},
+{
+"answer": "Avengers: Age of Ultron",
+"value": 97583,
+"source": "Avengers:_Age_of_Ultron"
+},
+{
+"answer": "Man of Steel",
+"value": 68125,
+"source": "Man_of_Steel_(film)"
+},
+{
+"answer": "Captain America: The First Avenger",
+"value": 62505,
+"source": "Captain_America:_The_First_Avenger"
+},
+{
+"answer": "Black Panther: Wakanda Forever",
+"value": 104599,
+"source": "Black_Panther:_Wakanda_Forever"
+},
+{
+"answer": "Spider-Man: Homecoming",
+"value": 79172,
+"source": "Spider-Man:_Homecoming"
+},
+{
+"answer": "The Marvels",
+"value": 102056,
+"source": "The_Marvels"
+},
+{
+"answer": "Eternals",
+"value": 92774,
+"source": "Eternals_(film)"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 3",
+"value": 83061,
+"source": "Guardians_of_the_Galaxy_Vol._3"
+},
+{
+"answer": "Thor: Love and Thunder",
+"value": 92883,
+"source": "Thor:_Love_and_Thunder"
+},
+{
+"answer": "The Incredibles",
+"value": 60743,
+"source": "The_Incredibles"
+},
+{
+"answer": "Superman (2025)",
+"value": 196607,
+"source": "Superman_(2025_film)"
+},
+{
+"answer": "Spider-Man: Across the Spider-Verse",
+"value": 119448,
+"source": "Spider-Man:_Across_the_Spider-Verse"
+},
+{
+"answer": "Captain Marvel",
+"value": 64440,
+"source": "Captain_Marvel_(film)"
+},
+{
+"answer": "Thor",
+"value": 56262,
+"source": "Thor_(film)"
+},
+{
+"answer": "Spider-Man: Far From Home",
+"value": 71770,
+"source": "Spider-Man:_Far_From_Home"
+},
+{
+"answer": "Batman v Superman",
+"value": 68135,
+"source": "Batman_v_Superman:_Dawn_of_Justice"
+},
+{
+"answer": "X-Men: Days of Future Past",
+"value": 89452,
+"source": "X-Men:_Days_of_Future_Past"
+},
+{
+"answer": "X2",
+"value": 80685,
+"source": "X2_(film)"
+},
+{
+"answer": "Deadpool",
+"value": 51475,
+"source": "Deadpool_(film)"
+},
+{
+"answer": "Thor: Ragnarok",
+"value": 56769,
+"source": "Thor:_Ragnarok"
+},
+{
+"answer": "Spider-Man 2",
+"value": 58237,
+"source": "Spider-Man_2"
+},
+{
+"answer": "Captain America: The Winter Soldier",
+"value": 56190,
+"source": "Captain_America:_The_Winter_Soldier"
+},
+{
+"answer": "The Suicide Squad",
+"value": 67632,
+"source": "The_Suicide_Squad_(film)"
+},
+{
+"answer": "X-Men: First Class",
+"value": 72241,
+"source": "X-Men:_First_Class"
+},
+{
+"answer": "Doctor Strange",
+"value": 52006,
+"source": "Doctor_Strange_(2016_film)"
+},
+{
+"answer": "Suicide Squad",
+"value": 55152,
+"source": "Suicide_Squad_(2016_film)"
+},
+{
+"answer": "Justice League",
+"value": 53811,
+"source": "Justice_League_(film)"
+},
+{
+"answer": "The Incredible Hulk",
+"value": 62688,
+"source": "The_Incredible_Hulk_(film)"
+},
+{
+"answer": "Batman Forever",
+"value": 68880,
+"source": "Batman_Forever"
+},
+{
+"answer": "The Amazing Spider-Man",
+"value": 53445,
+"source": "The_Amazing_Spider-Man_(film)"
+},
+{
+"answer": "Spider-Man 3",
+"value": 61588,
+"source": "Spider-Man_3"
+},
+{
+"answer": "Iron Man 2",
+"value": 52090,
+"source": "Iron_Man_2"
+},
+{
+"answer": "Joker: Folie a Deux",
+"value": 76397,
+"source": "Joker:_Folie_à_Deux"
+},
+{
+"answer": "Aquaman",
+"value": 40119,
+"source": "Aquaman_(film)"
+},
+{
+"answer": "Shazam!",
+"value": 47666,
+"source": "Shazam!_(film)"
+},
+{
+"answer": "Thunderbolts",
+"value": 219543,
+"source": "Thunderbolts*"
+},
+{
+"answer": "Ant-Man",
+"value": 39772,
+"source": "Ant-Man_(film)"
+},
+{
+"answer": "Wonder Woman",
+"value": 33452,
+"source": "Wonder_Woman_(2017_film)"
+},
+{
+"answer": "X-Men: The Last Stand",
+"value": 77734,
+"source": "X-Men:_The_Last_Stand"
+},
+{
+"answer": "Iron Man 3",
+"value": 48513,
+"source": "Iron_Man_3"
+},
+{
+"answer": "Batman & Robin",
+"value": 58573,
+"source": "Batman_&_Robin_(film)"
+},
+{
+"answer": "Batman Returns",
+"value": 55606,
+"source": "Batman_Returns"
+},
+{
+"answer": "The Wolverine",
+"value": 54150,
+"source": "The_Wolverine_(film)"
+},
+{
+"answer": "Captain America: Brave New World",
+"value": 124686,
+"source": "Captain_America:_Brave_New_World"
+},
+{
+"answer": "Fantastic Four",
+"value": 50717,
+"source": "Fantastic_Four_(2015_film)"
+},
+{
+"answer": "Venom",
+"value": 40117,
+"source": "Venom_(2018_film)"
+},
+{
+"answer": "Ant-Man and the Wasp: Quantumania",
+"value": 66516,
+"source": "Ant-Man_and_the_Wasp:_Quantumania"
+},
+{
+"answer": "Supergirl",
+"value": 196395,
+"source": "Supergirl_(2026_film)"
+},
+{
+"answer": "X-Men: Apocalypse",
+"value": 64849,
+"source": "X-Men:_Apocalypse"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 2",
+"value": 39892,
+"source": "Guardians_of_the_Galaxy_Vol._2"
+},
+{
+"answer": "Watchmen",
+"value": 60828,
+"source": "Watchmen_(2009_film)"
+},
+{
+"answer": "Thor: The Dark World",
+"value": 40823,
+"source": "Thor:_The_Dark_World"
+},
+{
+"answer": "The Flash",
+"value": 53011,
+"source": "The_Flash_(film)"
+},
+{
+"answer": "Black Adam",
+"value": 54408,
+"source": "Black_Adam_(film)"
+},
+{
+"answer": "Deadpool 2",
+"value": 43796,
+"source": "Deadpool_2"
+},
+{
+"answer": "Spider-Man 1977",
+"value": null,
+"source": null
+},
+{
+"answer": "Glass",
+"value": 60027,
+"source": "Glass_(2019_film)"
+},
+{
+"answer": "Hulk",
+"value": 38230,
+"source": "Hulk_(film)"
+},
+{
+"answer": "Ant-Man and the Wasp",
+"value": 35358,
+"source": "Ant-Man_and_the_Wasp"
+},
+{
+"answer": "Superman Returns",
+"value": 40840,
+"source": "Superman_Returns"
+},
+{
+"answer": "Madame Web",
+"value": 70766,
+"source": "Madame_Web_(film)"
+},
+{
+"answer": "Aquaman and the Lost Kingdom",
+"value": 41246,
+"source": "Aquaman_and_the_Lost_Kingdom"
+},
+{
+"answer": "Venom: The Last Dance",
+"value": 53109,
+"source": "Venom:_The_Last_Dance"
+},
+{
+"answer": "Hancock",
+"value": 50579,
+"source": "Hancock_(film)"
+},
+{
+"answer": "Wonder Woman 1984",
+"value": 38071,
+"source": "Wonder_Woman_1984"
+},
+{
+"answer": "Dark Phoenix",
+"value": 68839,
+"source": "Dark_Phoenix_(film)"
+},
+{
+"answer": "Unbreakable",
+"value": 46170,
+"source": "Unbreakable_(film)"
+},
+{
+"answer": "Big Hero 6",
+"value": 48779,
+"source": "Big_Hero_6_(film)"
+},
+{
+"answer": "The Crow",
+"value": 54215,
+"source": "The_Crow_(1994_film)"
+},
+{
+"answer": "Kraven the Hunter",
+"value": 58114,
+"source": "Kraven_the_Hunter_(film)"
+},
+{
+"answer": "Split",
+"value": 71472,
+"source": "Split_(2016_American_film)"
+},
+{
+"answer": "The Amazing Spider-Man 2",
+"value": 44616,
+"source": "The_Amazing_Spider-Man_2"
+},
+{
+"answer": "Birds of Prey",
+"value": 31615,
+"source": "Birds_of_Prey_(2020_film)"
+},
+{
+"answer": "The Mask",
+"value": 47385,
+"source": "The_Mask_(1994_film)"
+},
+{
+"answer": "Constantine",
+"value": 60667,
+"source": "Constantine_(film)"
+},
+{
+"answer": "V for Vendetta",
+"value": 58615,
+"source": "V_for_Vendetta_(film)"
+},
+{
+"answer": "Kick-Ass",
+"value": 36701,
+"source": "Kick-Ass_(film)"
+},
+{
+"answer": "The Punisher",
+"value": 47622,
+"source": "The_Punisher_(2004_film)"
+},
+{
+"answer": "Blue Beetle",
+"value": 34207,
+"source": "Blue_Beetle_(film)"
+},
+{
+"answer": "The Incredibles 2",
+"value": 38864,
+"source": "Incredibles_2"
+},
+{
+"answer": "Zack Snyder's Justice League",
+"value": 47699,
+"source": "Zack_Snyder's_Justice_League"
+},
+{
+"answer": "Blade",
+"value": 37578,
+"source": "Blade_(1998_film)"
+},
+{
+"answer": "Chronicle",
+"value": 32736,
+"source": "Chronicle_(film)"
+},
+{
+"answer": "Daredevil",
+"value": 36593,
+"source": "Daredevil_(film)"
+},
+{
+"answer": "Megamind",
+"value": 33230,
+"source": "Megamind"
+},
+{
+"answer": "The New Mutants",
+"value": 45849,
+"source": "The_New_Mutants_(film)"
+},
+{
+"answer": "Fant4stic",
+"value": 50717,
+"source": "Fantastic_Four_(2015_film)"
+},
+{
+"answer": "Green Lantern",
+"value": 24988,
+"source": "Green_Lantern_(film)"
+},
+{
+"answer": "Shazam! Fury of the Gods",
+"value": 29185,
+"source": "Shazam!_Fury_of_the_Gods"
+},
+{
+"answer": "Ghost Rider",
+"value": 34733,
+"source": "Ghost_Rider_(2007_film)"
+},
+{
+"answer": "Superman II",
+"value": 17418,
+"source": "Superman_II"
+},
+{
+"answer": "The Lego Batman Movie",
+"value": 29619,
+"source": "The_Lego_Batman_Movie"
+},
+{
+"answer": "Superman III",
+"value": 16394,
+"source": "Superman_III"
+},
+{
+"answer": "Morbius",
+"value": 36098,
+"source": "Morbius_(film)"
+},
+{
+"answer": "Sky High",
+"value": 28764,
+"source": "Sky_High_(2005_film)"
+},
+{
+"answer": "Superman IV: The Quest for Peace",
+"value": 15075,
+"source": "Superman_IV:_The_Quest_for_Peace"
+},
+{
+"answer": "Super",
+"value": 36927,
+"source": "Super_(2010_American_film)"
+},
+{
+"answer": "Batman: The Movie",
+"value": 18617,
+"source": "Batman_(1966_film)"
+},
+{
+"answer": "Batman: Mask of the Phantasm",
+"value": 18427,
+"source": "Batman:_Mask_of_the_Phantasm"
+},
+{
+"answer": "Venom: Let There Be Carnage",
+"value": 35478,
+"source": "Venom:_Let_There_Be_Carnage"
+},
+{
+"answer": "Hellboy",
+"value": 24028,
+"source": "Hellboy_(2004_film)"
+},
+{
+"answer": "Brightburn",
+"value": 34303,
+"source": "Brightburn"
+},
+{
+"answer": "Spawn",
+"value": 22452,
+"source": "Spawn_(1997_film)"
+},
+{
+"answer": "Batman: Under the Red Hood",
+"value": 13313,
+"source": "Batman:_Under_the_Red_Hood"
+},
+{
+"answer": "Batman: The Dark Knight Returns",
+"value": 12870,
+"source": "Batman:_The_Dark_Knight_Returns_(film)"
+},
+{
+"answer": "Batman Beyond: Return of the Joker",
+"value": 11340,
+"source": "Batman_Beyond:_Return_of_the_Joker"
+},
+{
+"answer": "The Rocketeer",
+"value": 23212,
+"source": "The_Rocketeer_(film)"
+},
+{
+"answer": "Mystery Men",
+"value": 21750,
+"source": "Mystery_Men"
+},
+{
+"answer": "Batman: The Killing Joke",
+"value": 10080,
+"source": "Batman:_The_Killing_Joke_(film)"
+},
+{
+"answer": "Fantastic Four: Rise of the Silver Surfer",
+"value": 29241,
+"source": "Fantastic_Four:_Rise_of_the_Silver_Surfer"
+},
+{
+"answer": "Punisher: War Zone",
+"value": 30484,
+"source": "Punisher:_War_Zone"
+},
+{
+"answer": "Elektra",
+"value": 18382,
+"source": "Elektra_(2005_film)"
+},
+{
+"answer": "Catwoman",
+"value": 18221,
+"source": "Catwoman_(film)"
+},
+{
+"answer": "Darkman",
+"value": 18667,
+"source": "Darkman"
+},
+{
+"answer": "Dick Tracy",
+"value": 30895,
+"source": "Dick_Tracy_(1990_film)"
+},
+{
+"answer": "Justice League: The Flashpoint Paradox",
+"value": 10890,
+"source": "Justice_League:_The_Flashpoint_Paradox"
+},
+{
+"answer": "Superman/Batman: Public Enemies",
+"value": 5167,
+"source": "Superman/Batman:_Public_Enemies"
+},
+{
+"answer": "Ghost Rider: Spirit of Vengeance",
+"value": 21757,
+"source": "Ghost_Rider:_Spirit_of_Vengeance"
+},
+{
+"answer": "Blade: Trinity",
+"value": 21974,
+"source": "Blade:_Trinity"
+},
+{
+"answer": "Blade II",
+"value": 21152,
+"source": "Blade_II"
+},
+{
+"answer": "Teen Titans Go! To the Movies",
+"value": 10011,
+"source": "Teen_Titans_Go!_To_the_Movies"
+},
+{
+"answer": "Howard the Duck",
+"value": 21291,
+"source": "Howard_the_Duck_(film)"
+},
+{
+"answer": "Flash Gordon",
+"value": 22272,
+"source": "Flash_Gordon_(film)"
+},
+{
+"answer": "Superman and the Mole Men",
+"value": 4125,
+"source": "Superman_and_the_Mole_Men"
+},
+{
+"answer": "Dredd",
+"value": 45689,
+"source": "Dredd"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles",
+"value": 28158,
+"source": "Teenage_Mutant_Ninja_Turtles_(2014_film)"
+},
+{
+"answer": "The League of Extraordinary Gentlemen",
+"value": 45071,
+"source": "The_League_of_Extraordinary_Gentlemen_(film)"
+},
+{
+"answer": "The Old Guard",
+"value": 31719,
+"source": "The_Old_Guard_(2020_film)"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+"value": 28123,
+"source": "Teenage_Mutant_Ninja_Turtles:_Mutant_Mayhem"
+},
+{
+"answer": "Power Rangers",
+"value": 25725,
+"source": "Power_Rangers_(film)"
+},
+{
+"answer": "Jumper",
+"value": 32135,
+"source": "Jumper_(2008_film)"
+},
+{
+"answer": "Sharkboy and Lavagirl",
+"value": 25008,
+"source": "The_Adventures_of_Sharkboy_and_Lavagirl"
+},
+{
+"answer": "The Shadow",
+"value": 10566,
+"source": "The_Shadow_(1994_film)"
+},
+{
+"answer": "Jonah Hex",
+"value": 13652,
+"source": "Jonah_Hex_(film)"
+},
+{
+"answer": "Hellboy II: The Golden Army",
+"value": 19743,
+"source": "Hellboy_II:_The_Golden_Army"
+},
+{
+"answer": "Superhero Movie",
+"value": 20680,
+"source": "Superhero_Movie"
+},
+{
+"answer": "The Toxic Avenger",
+"value": 19036,
+"source": "The_Toxic_Avenger_(2023_film)"
+},
+{
+"answer": "Kick-Ass 2",
+"value": 16672,
+"source": "Kick-Ass_2_(film)"
+},
+{
+"answer": "DC League of Super-Pets",
+"value": 13628,
+"source": "DC_League_of_Super-Pets"
+},
+{
+"answer": "Bolt",
+"value": 28515,
+"source": "Bolt_(2008_film)"
+},
+{
+"answer": "We Can Be Heroes",
+"value": 21743,
+"source": "We_Can_Be_Heroes_(2020_film)"
+},
+{
+"answer": "My Super Ex-Girlfriend",
+"value": 8959,
+"source": "My_Super_Ex-Girlfriend"
+},
+{
+"answer": "Swamp Thing",
+"value": 10210,
+"source": "Swamp_Thing_(1982_film)"
+},
+{
+"answer": "The Green Hornet",
+"value": 16453,
+"source": "The_Green_Hornet_(2011_film)"
+},
+{
+"answer": "Ra.One",
+"value": 23383,
+"source": "Ra.One"
+},
+{
+"answer": "Freaks",
+"value": 20462,
+"source": "Freaks_(1932_film)"
+},
+{
+"answer": "The Phantom",
+"value": 11810,
+"source": "The_Phantom_(1996_film)"
+},
+{
+"answer": "Steel",
+"value": 6431,
+"source": "Steel_(1997_film)"
+},
+{
+"answer": "I Am Number Four",
+"value": 19760,
+"source": "I_Am_Number_Four_(film)"
+},
+{
+"answer": "Captain Underpants: The First Epic Movie",
+"value": 14649,
+"source": "Captain_Underpants:_The_First_Epic_Movie"
+},
+{
+"answer": "Mighty Morphin Power Rangers: The Movie",
+"value": 14170,
+"source": "Mighty_Morphin_Power_Rangers:_The_Movie"
+},
+{
+"answer": "Bloodshot",
+"value": 17220,
+"source": "Bloodshot_(film)"
+},
+{
+"answer": "Zoom",
+"value": 10631,
+"source": "Zoom_(2006_film)"
+},
+{
+"answer": "Krrish",
+"value": 18104,
+"source": "Krrish"
+},
+{
+"answer": "The Spirit",
+"value": 8329,
+"source": "The_Spirit_(2008_film)"
+},
+{
+"answer": "Samaritan",
+"value": 12421,
+"source": "Samaritan_(film)"
+},
+{
+"answer": "Push",
+"value": 12907,
+"source": "Push_(2009_film)"
+},
+{
+"answer": "Son of the Mask",
+"value": 19153,
+"source": "Son_of_the_Mask"
+},
+{
+"answer": "Minnal Murali",
+"value": 16186,
+"source": "Minnal_Murali"
+},
+{
+"answer": "The Powerpuff Girls Movie",
+"value": 8489,
+"source": "The_Powerpuff_Girls_Movie"
+},
+{
+"answer": "The Meteor Man",
+"value": 5720,
+"source": "The_Meteor_Man_(film)"
+},
+{
+"answer": "Judge Dredd",
+"value": 17679,
+"source": "Judge_Dredd_(film)"
+},
+{
+"answer": "Secret Headquarters",
+"value": 8420,
+"source": "Secret_Headquarters"
+},
+{
+"answer": "Tank Girl",
+"value": 16478,
+"source": "Tank_Girl_(film)"
+},
+{
+"answer": "Blankman",
+"value": 4970,
+"source": "Blankman"
+},
+{
+"answer": "Project Power",
+"value": 6927,
+"source": "Project_Power"
+},
+{
+"answer": "Hulk Vs.",
+"value": 11743,
+"source": "Marvel_Animated_Features"
+},
+{
+"answer": "Defendor",
+"value": 2150,
+"source": "Defendor"
+},
+{
+"answer": "Condorman",
+"value": 3691,
+"source": "Condorman"
+},
+{
+"answer": "Thunder Force",
+"value": 5191,
+"source": "Thunder_Force_(film)"
+},
+{
+"answer": "Code 8",
+"value": 6352,
+"source": "Code_8_(2019_film)"
+},
+{
+"answer": "Underdog",
+"value": 8257,
+"source": "Underdog_(2007_film)"
+},
+{
+"answer": "Captain America 1990",
+"value": null,
+"source": null
+},
+{
+"answer": "The Fantastic Four 1994",
+"value": null,
+"source": null
+},
+{
+"answer": "Max Steel",
+"value": 5739,
+"source": "Max_Steel_(film)"
+},
+{
+"answer": "My Hero Academia: Two Heroes",
+"value": 5502,
+"source": "My_Hero_Academia:_Two_Heroes"
+},
+{
+"answer": "Barb Wire",
+"value": 6269,
+"source": "Barb_Wire_(1996_film)"
+},
+{
+"answer": "Nick Fury: Agent of S.H.I.E.L.D.",
+"value": 5337,
+"source": "Nick_Fury:_Agent_of_S.H.I.E.L.D._(film)"
+},
+{
+"answer": "All-Star Superman",
+"value": 4621,
+"source": "All-Star_Superman_(film)"
+},
+{
+"answer": "Sky Captain and the World of Tomorrow",
+"value": 8926,
+"source": "Sky_Captain_and_the_World_of_Tomorrow"
+},
+{
+"answer": "Up, Up and Away",
+"value": 3701,
+"source": "Up,_Up_and_Away_(film)"
+},
+{
+"answer": "Fast Color",
+"value": 1620,
+"source": "Fast_Color"
+},
+{
+"answer": "Man-Thing",
+"value": 4493,
+"source": "Man-Thing_(film)"
+},
+{
+"answer": "Generation X",
+"value": 4427,
+"source": "Generation_X_(film)"
+},
+{
+"answer": "The Return of Swamp Thing",
+"value": 4202,
+"source": "The_Return_of_Swamp_Thing"
+},
+{
+"answer": "The Trial of the Incredible Hulk",
+"value": 5514,
+"source": "The_Trial_of_the_Incredible_Hulk"
+},
+{
+"answer": "The Specials",
+"value": 3985,
+"source": "The_Specials_(2000_film)"
+},
+{
+"answer": "Guardians",
+"value": 4720,
+"source": "Guardians_(2017_film)"
+},
+{
+"answer": "Danger: Diabolik",
+"value": 4373,
+"source": "Danger:_Diabolik"
+},
+{
+"answer": "The Incredible Hulk Returns",
+"value": 4700,
+"source": "The_Incredible_Hulk_Returns"
+},
+{
+"answer": "Psychokinesis",
+"value": 4368,
+"source": "Psychokinesis_(film)"
+},
+{
+"answer": "Sgt. Kabukiman N.y.p.d.",
+"value": 2088,
+"source": "Sgt._Kabukiman_N.Y.P.D."
+},
+{
+"answer": "Hero at Large",
+"value": 1875,
+"source": "Hero_at_Large"
+},
+{
+"answer": "Turbo Kid",
+"value": 3209,
+"source": "Turbo_Kid"
+},
+{
+"answer": "The Death of the Incredible Hulk",
+"value": 4302,
+"source": "The_Death_of_the_Incredible_Hulk"
+},
+{
+"answer": "Doc Savage: the Man of Bronze",
+"value": 2089,
+"source": "Doc_Savage:_The_Man_of_Bronze"
+},
+{
+"answer": "The Return of Captain Invincible",
+"value": 1199,
+"source": "The_Return_of_Captain_Invincible"
+},
+{
+"answer": "Infra-Man",
+"value": 1568,
+"source": "Infra-Man"
+},
+{
+"answer": "Antboy",
+"value": null,
+"source": null
+},
+{
+"answer": "Pumaman",
+"value": 1017,
+"source": "The_Pumaman"
+},
+{
+"answer": "Supersonic Man",
+"value": 401,
+"source": "Supersonic_Man"
+},
+{
+"answer": "M.a.n.t.i.s.",
+"value": 2869,
+"source": "M.A.N.T.I.S."
+},
+{
+"answer": "Dr. Strange 1978",
+"value": null,
+"source": null
+},
+{
+"answer": "Rendel",
+"value": 718,
+"source": "Rendel_(film)"
+},
+{
+"answer": "Black Scorpion",
+"value": 1488,
+"source": "Black_Scorpion_(film)"
+},
+{
+"answer": "American Hero",
+"value": 692,
+"source": "American_Hero_(film)"
+},
+{
+"answer": "Lightspeed",
+"value": 379,
+"source": "Lightspeed_(film)"
+}
+]
+}

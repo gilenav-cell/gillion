@@ -1,0 +1,611 @@
+{
+"question": "Name a song by Michael Jackson or by Beyonce (solo or with their groups)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Billie Jean",
+"value": 50251,
+"source": "Billie_Jean"
+},
+{
+"answer": "Thriller",
+"value": 39409,
+"source": "Thriller_(song)"
+},
+{
+"answer": "Beat It",
+"value": 40031,
+"source": "Beat_It"
+},
+{
+"answer": "Smooth Criminal",
+"value": 35746,
+"source": "Smooth_Criminal"
+},
+{
+"answer": "Bad",
+"value": 19084,
+"source": "Bad_(Michael_Jackson_song)"
+},
+{
+"answer": "Man in the Mirror",
+"value": 16548,
+"source": "Man_in_the_Mirror"
+},
+{
+"answer": "Don't Stop 'Til You Get Enough",
+"value": 18404,
+"source": "Don't_Stop_'Til_You_Get_Enough"
+},
+{
+"answer": "Black or White",
+"value": 18401,
+"source": "Black_or_White"
+},
+{
+"answer": "Crazy in Love",
+"value": 9752,
+"source": "Crazy_in_Love"
+},
+{
+"answer": "Single Ladies",
+"value": 8453,
+"source": "Single_Ladies_(Put_a_Ring_on_It)"
+},
+{
+"answer": "Human Nature",
+"value": 22634,
+"source": "Human_Nature_(Michael_Jackson_song)"
+},
+{
+"answer": "The Way You Make Me Feel",
+"value": 11916,
+"source": "The_Way_You_Make_Me_Feel"
+},
+{
+"answer": "Rock with You",
+"value": 10724,
+"source": "Rock_with_You"
+},
+{
+"answer": "I Want You Back",
+"value": 12672,
+"source": "I_Want_You_Back"
+},
+{
+"answer": "Wanna Be Startin' Somethin'",
+"value": 13764,
+"source": "Wanna_Be_Startin'_Somethin'"
+},
+{
+"answer": "Halo",
+"value": 7114,
+"source": "Halo_(Beyoncé_song)"
+},
+{
+"answer": "Dirty Diana",
+"value": 16036,
+"source": "Dirty_Diana"
+},
+{
+"answer": "Remember the Time",
+"value": 13254,
+"source": "Remember_the_Time"
+},
+{
+"answer": "Irreplaceable",
+"value": 7207,
+"source": "Irreplaceable"
+},
+{
+"answer": "You Are Not Alone",
+"value": 12009,
+"source": "You_Are_Not_Alone"
+},
+{
+"answer": "ABC",
+"value": 7817,
+"source": "ABC_(The_Jackson_5_song)"
+},
+{
+"answer": "P.Y.T. (Pretty Young Thing)",
+"value": 9079,
+"source": "P.Y.T._(Pretty_Young_Thing)"
+},
+{
+"answer": "Church Girl",
+"value": null,
+"source": null
+},
+{
+"answer": "Say My Name",
+"value": 6960,
+"source": "Say_My_Name"
+},
+{
+"answer": "Heal the World",
+"value": 8679,
+"source": "Heal_the_World"
+},
+{
+"answer": "I'll Be There",
+"value": 6870,
+"source": "I'll_Be_There_(The_Jackson_5_song)"
+},
+{
+"answer": "Jolene",
+"value": 15431,
+"source": "Jolene"
+},
+{
+"answer": "Drunk in Love",
+"value": 5136,
+"source": "Drunk_in_Love"
+},
+{
+"answer": "Sorry",
+"value": 7083,
+"source": "Sorry_(Justin_Bieber_song)"
+},
+{
+"answer": "Bootylicious",
+"value": 4751,
+"source": "Bootylicious"
+},
+{
+"answer": "Survivor",
+"value": 4663,
+"source": "Survivor_(Destiny's_Child_song)"
+},
+{
+"answer": "Texas Hold 'Em",
+"value": 4473,
+"source": "Texas_Hold_'Em_(song)"
+},
+{
+"answer": "If I Were a Boy",
+"value": 4746,
+"source": "If_I_Were_a_Boy"
+},
+{
+"answer": "Run the World (Girls)",
+"value": 3403,
+"source": "Run_the_World_(Girls)"
+},
+{
+"answer": "Formation",
+"value": 3171,
+"source": "Formation_(song)"
+},
+{
+"answer": "Break My Soul",
+"value": 3790,
+"source": "Break_My_Soul"
+},
+{
+"answer": "They Don't Care About Us",
+"value": 24972,
+"source": "They_Don't_Care_About_Us"
+},
+{
+"answer": "Cuff It",
+"value": 3374,
+"source": "Cuff_It"
+},
+{
+"answer": "Beautiful Liar",
+"value": 3960,
+"source": "Beautiful_Liar"
+},
+{
+"answer": "Baby Boy",
+"value": 3612,
+"source": "Baby_Boy_(Beyoncé_song)"
+},
+{
+"answer": "We Are the World",
+"value": 55057,
+"source": "We_Are_the_World"
+},
+{
+"answer": "Liberian Girl",
+"value": 11729,
+"source": "Liberian_Girl"
+},
+{
+"answer": "Earth Song",
+"value": 13225,
+"source": "Earth_Song"
+},
+{
+"answer": "Love on Top",
+"value": 2882,
+"source": "Love_On_Top"
+},
+{
+"answer": "You Rock My World",
+"value": 11893,
+"source": "You_Rock_My_World"
+},
+{
+"answer": "Scream",
+"value": 9979,
+"source": "Scream_(Michael_Jackson_and_Janet_Jackson_song)"
+},
+{
+"answer": "Deja Vu",
+"value": 3035,
+"source": "Déjà_Vu_(Beyoncé_song)"
+},
+{
+"answer": "The Girl Is Mine",
+"value": 14227,
+"source": "The_Girl_Is_Mine"
+},
+{
+"answer": "Naughty Girl",
+"value": 2943,
+"source": "Naughty_Girl_(Beyoncé_song)"
+},
+{
+"answer": "Will You Be There",
+"value": 8155,
+"source": "Will_You_Be_There"
+},
+{
+"answer": "Say Say Say",
+"value": 13058,
+"source": "Say_Say_Say"
+},
+{
+"answer": "In the Closet",
+"value": 7285,
+"source": "In_the_Closet"
+},
+{
+"answer": "Lemonade is an album",
+"value": null,
+"source": null
+},
+{
+"answer": "Ben",
+"value": 9485,
+"source": "Ben_(song)"
+},
+{
+"answer": "XO",
+"value": 3053,
+"source": "XO_(song)"
+},
+{
+"answer": "Blame It on the Boogie",
+"value": 10321,
+"source": "Blame_It_on_the_Boogie"
+},
+{
+"answer": "Partition",
+"value": 2629,
+"source": "Partition_(song)"
+},
+{
+"answer": "Leave Me Alone",
+"value": 6514,
+"source": "Leave_Me_Alone_(Michael_Jackson_song)"
+},
+{
+"answer": "Off the Wall",
+"value": 5591,
+"source": "Off_the_Wall_(Michael_Jackson_song)"
+},
+{
+"answer": "Freedom",
+"value": 3028,
+"source": "Freedom_(Wham!_song)"
+},
+{
+"answer": "Sweet Dreams",
+"value": 2635,
+"source": "Sweet_Dreams_(Beyoncé_song)"
+},
+{
+"answer": "She's Out of My Life",
+"value": 5474,
+"source": "She's_Out_of_My_Life"
+},
+{
+"answer": "Check On It",
+"value": 3570,
+"source": "Check_on_It"
+},
+{
+"answer": "Hold Up",
+"value": 2031,
+"source": "Hold_Up_(song)"
+},
+{
+"answer": "Ring the Alarm",
+"value": 3309,
+"source": "Ring_the_Alarm"
+},
+{
+"answer": "Jam",
+"value": 5317,
+"source": "Jam_(Michael_Jackson_song)"
+},
+{
+"answer": "Another Part of Me",
+"value": 4978,
+"source": "Another_Part_of_Me"
+},
+{
+"answer": "Who Is It",
+"value": 5363,
+"source": "Who_Is_It_(Michael_Jackson_song)"
+},
+{
+"answer": "Emotion",
+"value": 4478,
+"source": "Emotion_(Samantha_Sang_song)"
+},
+{
+"answer": "Stranger in Moscow",
+"value": 6364,
+"source": "Stranger_in_Moscow"
+},
+{
+"answer": "Independent Women",
+"value": 3726,
+"source": "Independent_Women_Part_I"
+},
+{
+"answer": "II Most Wanted",
+"value": 2859,
+"source": "II_Most_Wanted"
+},
+{
+"answer": "Love Never Felt So Good",
+"value": 8133,
+"source": "Love_Never_Felt_So_Good"
+},
+{
+"answer": "No, No, No",
+"value": 4166,
+"source": "No,_No,_No_(Destiny's_Child_song)"
+},
+{
+"answer": "Never Can Say Goodbye",
+"value": 6660,
+"source": "Never_Can_Say_Goodbye"
+},
+{
+"answer": "Diva",
+"value": 1895,
+"source": "Diva_(Beyoncé_song)"
+},
+{
+"answer": "Can You Feel It",
+"value": 6795,
+"source": "Can_You_Feel_It_(The_Jacksons_song)"
+},
+{
+"answer": "Bills, Bills, Bills",
+"value": 3295,
+"source": "Bills,_Bills,_Bills"
+},
+{
+"answer": "Perfect Duet",
+"value": 8570,
+"source": "Perfect_(Ed_Sheeran_song)"
+},
+{
+"answer": "Best Thing I Never Had",
+"value": 1499,
+"source": "Best_Thing_I_Never_Had"
+},
+{
+"answer": "Flawless",
+"value": 1887,
+"source": "Flawless_(Beyoncé_song)"
+},
+{
+"answer": "7/11",
+"value": 1738,
+"source": "7/11_(song)"
+},
+{
+"answer": "Rockin' Robin",
+"value": 4927,
+"source": "Rockin'_Robin_(song)"
+},
+{
+"answer": "Countdown",
+"value": 1438,
+"source": "Countdown_(Beyoncé_song)"
+},
+{
+"answer": "Pretty Hurts",
+"value": 1585,
+"source": "Pretty_Hurts"
+},
+{
+"answer": "Listen",
+"value": 2488,
+"source": "Listen_(Beyoncé_song)"
+},
+{
+"answer": "Blood on the Dance Floor",
+"value": 6632,
+"source": "Blood_on_the_Dance_Floor_(song)"
+},
+{
+"answer": "Telephone",
+"value": 6687,
+"source": "Telephone_(song)"
+},
+{
+"answer": "Brown Skin Girl",
+"value": 2080,
+"source": "Brown_Skin_Girl"
+},
+{
+"answer": "Video Phone",
+"value": 2500,
+"source": "Video_Phone_(song)"
+},
+{
+"answer": "Me, Myself and I",
+"value": 2112,
+"source": "Me,_Myself_and_I_(Beyoncé_song)"
+},
+{
+"answer": "Jumpin', Jumpin'",
+"value": 2738,
+"source": "Jumpin',_Jumpin'"
+},
+{
+"answer": "Shake Your Body (Down to the Ground)",
+"value": 4232,
+"source": "Shake_Your_Body_(Down_to_the_Ground)"
+},
+{
+"answer": "16 Carriages",
+"value": 1434,
+"source": "16_Carriages"
+},
+{
+"answer": "Virgo's Groove",
+"value": 1421,
+"source": "Virgo's_Groove"
+},
+{
+"answer": "Party",
+"value": 2258,
+"source": "Party_(Beyoncé_song)"
+},
+{
+"answer": "Alien Superstar",
+"value": 1191,
+"source": "Alien_Superstar"
+},
+{
+"answer": "Get Me Bodied",
+"value": 2029,
+"source": "Get_Me_Bodied"
+},
+{
+"answer": "Daddy Lessons",
+"value": 1060,
+"source": "Daddy_Lessons"
+},
+{
+"answer": "Lose My Breath",
+"value": 2437,
+"source": "Lose_My_Breath"
+},
+{
+"answer": "Workin' Day and Night",
+"value": 4686,
+"source": "Working_Day_and_Night"
+},
+{
+"answer": "Ya Ya",
+"value": 1073,
+"source": "Ya_Ya_(Lee_Dorsey_song)"
+},
+{
+"answer": "State of Shock",
+"value": 3339,
+"source": "State_of_Shock_(song)"
+},
+{
+"answer": "Soldier",
+"value": 2029,
+"source": "Soldier_(Destiny's_Child_song)"
+},
+{
+"answer": "Bodyguard",
+"value": 870,
+"source": "Bodyguard_(Beyoncé_song)"
+},
+{
+"answer": "Got to Be There",
+"value": 3025,
+"source": "Got_to_Be_There_(song)"
+},
+{
+"answer": "Butterflies",
+"value": 2922,
+"source": "Butterflies_(Michael_Jackson_song)"
+},
+{
+"answer": "Spirit",
+"value": 904,
+"source": "Spirit_(Beyoncé_song)"
+},
+{
+"answer": "Black Parade",
+"value": 1000,
+"source": "Black_Parade_(song)"
+},
+{
+"answer": "Ego",
+"value": 1358,
+"source": "Ego_(Beyoncé_song)"
+},
+{
+"answer": "Upgrade U",
+"value": 1117,
+"source": "Upgrade_U"
+},
+{
+"answer": "This Is It",
+"value": 3275,
+"source": "This_Is_It_(Michael_Jackson_song)"
+},
+{
+"answer": "Bug a Boo",
+"value": 1479,
+"source": "Bug_a_Boo_(song)"
+},
+{
+"answer": "Speed Demon",
+"value": 3267,
+"source": "Speed_Demon_(Michael_Jackson_song)"
+},
+{
+"answer": "End of Time",
+"value": 1067,
+"source": "End_of_Time_(Beyoncé_song)"
+},
+{
+"answer": "Ghosts",
+"value": 3266,
+"source": "Ghosts_(Michael_Jackson_song)"
+},
+{
+"answer": "Dancing Machine",
+"value": 2728,
+"source": "Dancing_Machine"
+},
+{
+"answer": "The Love You Save",
+"value": 2679,
+"source": "The_Love_You_Save"
+},
+{
+"answer": "Cater 2 U",
+"value": 1244,
+"source": "Cater_2_U"
+},
+{
+"answer": "I Was Here",
+"value": 855,
+"source": "I_Was_Here_(song)"
+},
+{
+"answer": "Savage (Remix)",
+"value": 2138,
+"source": "Savage_(Megan_Thee_Stallion_song)"
+}
+]
+}

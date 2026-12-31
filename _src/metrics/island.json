@@ -1,0 +1,3386 @@
+{
+"question": "Name an island",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Hawaii",
+"value": 255004,
+"source": "Hawaii"
+},
+{
+"answer": "Puerto Rico",
+"value": 164713,
+"source": "Puerto_Rico"
+},
+{
+"answer": "Cuba",
+"value": 119720,
+"source": "Cuba"
+},
+{
+"answer": "Jamaica",
+"value": 104693,
+"source": "Jamaica"
+},
+{
+"answer": "Iceland",
+"value": 143808,
+"source": "Iceland"
+},
+{
+"answer": "Bahamas",
+"value": 115011,
+"source": "The_Bahamas"
+},
+{
+"answer": "Ireland",
+"value": 154332,
+"source": "Ireland"
+},
+{
+"answer": "Manhattan",
+"value": 96117,
+"source": "Manhattan"
+},
+{
+"answer": "Bermuda",
+"value": 92129,
+"source": "Bermuda"
+},
+{
+"answer": "Madagascar",
+"value": 116675,
+"source": "Madagascar"
+},
+{
+"answer": "Greenland",
+"value": 116687,
+"source": "Greenland"
+},
+{
+"answer": "Bali",
+"value": 94438,
+"source": "Bali"
+},
+{
+"answer": "Fiji",
+"value": 110646,
+"source": "Fiji"
+},
+{
+"answer": "Sicily",
+"value": 83021,
+"source": "Sicily"
+},
+{
+"answer": "Long Island",
+"value": 51550,
+"source": "Long_Island"
+},
+{
+"answer": "Great Britain",
+"value": 67521,
+"source": "Great_Britain"
+},
+{
+"answer": "Guam",
+"value": 96208,
+"source": "Guam"
+},
+{
+"answer": "Aruba",
+"value": 90565,
+"source": "Aruba"
+},
+{
+"answer": "Barbados",
+"value": 86951,
+"source": "Barbados"
+},
+{
+"answer": "Sri Lanka",
+"value": 194900,
+"source": "Sri_Lanka"
+},
+{
+"answer": "Crete",
+"value": 71864,
+"source": "Crete"
+},
+{
+"answer": "Taiwan",
+"value": 279944,
+"source": "Taiwan"
+},
+{
+"answer": "Singapore",
+"value": 335413,
+"source": "Singapore"
+},
+{
+"answer": "Malta",
+"value": 211170,
+"source": "Malta"
+},
+{
+"answer": "Cyprus",
+"value": 197387,
+"source": "Cyprus"
+},
+{
+"answer": "Tahiti",
+"value": 44617,
+"source": "Tahiti"
+},
+{
+"answer": "Easter Island",
+"value": 76737,
+"source": "Easter_Island"
+},
+{
+"answer": "Oahu",
+"value": 28915,
+"source": "Oʻahu"
+},
+{
+"answer": "Maui",
+"value": 21733,
+"source": "Maui"
+},
+{
+"answer": "Ibiza",
+"value": 44357,
+"source": "Ibiza"
+},
+{
+"answer": "Santorini",
+"value": 39233,
+"source": "Santorini"
+},
+{
+"answer": "Tasmania",
+"value": 66322,
+"source": "Tasmania"
+},
+{
+"answer": "Curacao",
+"value": 200785,
+"source": "Curaçao"
+},
+{
+"answer": "Martha's Vineyard",
+"value": 51284,
+"source": "Martha's_Vineyard"
+},
+{
+"answer": "Galapagos",
+"value": 54992,
+"source": "Galápagos_Islands"
+},
+{
+"answer": "Sardinia",
+"value": 78227,
+"source": "Sardinia"
+},
+{
+"answer": "Bora Bora",
+"value": 30020,
+"source": "Bora_Bora"
+},
+{
+"answer": "Kauai",
+"value": 23450,
+"source": "Kauaʻi"
+},
+{
+"answer": "Corsica",
+"value": 74392,
+"source": "Corsica"
+},
+{
+"answer": "Staten Island",
+"value": 47013,
+"source": "Staten_Island"
+},
+{
+"answer": "Borneo",
+"value": 57523,
+"source": "Borneo"
+},
+{
+"answer": "Zanzibar",
+"value": 76375,
+"source": "Zanzibar"
+},
+{
+"answer": "Canary Islands",
+"value": 98731,
+"source": "Canary_Islands"
+},
+{
+"answer": "Mallorca",
+"value": 60250,
+"source": "Mallorca"
+},
+{
+"answer": "Alcatraz",
+"value": 32462,
+"source": "Alcatraz_Island"
+},
+{
+"answer": "Java",
+"value": 42912,
+"source": "Java"
+},
+{
+"answer": "Nantucket",
+"value": 28472,
+"source": "Nantucket"
+},
+{
+"answer": "Key West",
+"value": 27141,
+"source": "Key_West"
+},
+{
+"answer": "Cayman Islands",
+"value": 59587,
+"source": "Cayman_Islands"
+},
+{
+"answer": "Turks and Caicos",
+"value": 55895,
+"source": "Turks_and_Caicos_Islands"
+},
+{
+"answer": "Catalina",
+"value": 26607,
+"source": "Santa_Catalina_Island_(California)"
+},
+{
+"answer": "Maldives",
+"value": 132823,
+"source": "Maldives"
+},
+{
+"answer": "Seychelles",
+"value": 108027,
+"source": "Seychelles"
+},
+{
+"answer": "Sumatra",
+"value": 28245,
+"source": "Sumatra"
+},
+{
+"answer": "Mykonos",
+"value": 17212,
+"source": "Mykonos"
+},
+{
+"answer": "Outer Banks",
+"value": 48568,
+"source": "Outer_Banks_(TV_series)"
+},
+{
+"answer": "Rikers Island",
+"value": 46872,
+"source": "Rikers_Island"
+},
+{
+"answer": "St. Martin",
+"value": 32328,
+"source": "Saint_Martin_(island)"
+},
+{
+"answer": "St. Lucia",
+"value": 63232,
+"source": "Saint_Lucia"
+},
+{
+"answer": "Newfoundland",
+"value": 76682,
+"source": "Newfoundland_and_Labrador"
+},
+{
+"answer": "Isle of Man",
+"value": 133619,
+"source": "Isle_of_Man"
+},
+{
+"answer": "Capri",
+"value": 20608,
+"source": "Capri"
+},
+{
+"answer": "Coney Island",
+"value": 25599,
+"source": "Coney_Island"
+},
+{
+"answer": "St. Thomas",
+"value": 21699,
+"source": "Saint_Thomas,_U.S._Virgin_Islands"
+},
+{
+"answer": "Florida Keys",
+"value": 23313,
+"source": "Florida_Keys"
+},
+{
+"answer": "Faroe Islands",
+"value": 113277,
+"source": "Faroe_Islands"
+},
+{
+"answer": "Jersey",
+"value": 89288,
+"source": "Jersey"
+},
+{
+"answer": "Hispaniola",
+"value": 33797,
+"source": "Hispaniola"
+},
+{
+"answer": "Prince Edward Island",
+"value": 43299,
+"source": "Prince_Edward_Island"
+},
+{
+"answer": "Okinawa",
+"value": 36875,
+"source": "Okinawa_Island"
+},
+{
+"answer": "Antigua",
+"value": 30806,
+"source": "Antigua"
+},
+{
+"answer": "Hilton Head",
+"value": 10160,
+"source": "Hilton_Head_Island,_South_Carolina"
+},
+{
+"answer": "Svalbard",
+"value": 83694,
+"source": "Svalbard"
+},
+{
+"answer": "Little St. James",
+"value": 59626,
+"source": "Little_Saint_James"
+},
+{
+"answer": "Galveston",
+"value": 19309,
+"source": "Galveston,_Texas"
+},
+{
+"answer": "Shetland",
+"value": 65035,
+"source": "Shetland_(TV_series)"
+},
+{
+"answer": "Tenerife",
+"value": 52035,
+"source": "Tenerife"
+},
+{
+"answer": "Isle of Wight",
+"value": 51011,
+"source": "Isle_of_Wight"
+},
+{
+"answer": "Cape Verde",
+"value": 138489,
+"source": "Cape_Verde"
+},
+{
+"answer": "Rhodes",
+"value": 40900,
+"source": "Rhodes"
+},
+{
+"answer": "Corfu",
+"value": 41448,
+"source": "Corfu"
+},
+{
+"answer": "Virgin Islands",
+"value": 12058,
+"source": "Virgin_Islands"
+},
+{
+"answer": "Azores",
+"value": 94379,
+"source": "Azores"
+},
+{
+"answer": "Guernsey",
+"value": 47573,
+"source": "Guernsey"
+},
+{
+"answer": "Mackinac",
+"value": 26103,
+"source": "Mackinac_Island"
+},
+{
+"answer": "Vancouver Island",
+"value": 23074,
+"source": "Vancouver_Island"
+},
+{
+"answer": "Madeira",
+"value": 73749,
+"source": "Madeira"
+},
+{
+"answer": "Falkland Islands",
+"value": 101207,
+"source": "Falkland_Islands"
+},
+{
+"answer": "Fire Island",
+"value": 15496,
+"source": "Fire_Island"
+},
+{
+"answer": "Ellis Island",
+"value": 24286,
+"source": "Ellis_Island"
+},
+{
+"answer": "Orkney",
+"value": 33275,
+"source": "Orkney"
+},
+{
+"answer": "Lanai",
+"value": 24077,
+"source": "Lānaʻi"
+},
+{
+"answer": "Tristan da Cunha",
+"value": 79111,
+"source": "Tristan_da_Cunha"
+},
+{
+"answer": "St. Helena",
+"value": 66986,
+"source": "Saint_Helena"
+},
+{
+"answer": "Trinidad",
+"value": 15499,
+"source": "Trinidad"
+},
+{
+"answer": "Skye",
+"value": 26407,
+"source": "Isle_of_Skye"
+},
+{
+"answer": "Block Island",
+"value": 11012,
+"source": "Block_Island"
+},
+{
+"answer": "Molokai",
+"value": 15841,
+"source": "Molokaʻi"
+},
+{
+"answer": "Cozumel",
+"value": 11959,
+"source": "Cozumel"
+},
+{
+"answer": "Lesbos",
+"value": 25014,
+"source": "Lesbos"
+},
+{
+"answer": "Elba",
+"value": 19534,
+"source": "Elba"
+},
+{
+"answer": "Ascension",
+"value": 31509,
+"source": "Ascension_Island"
+},
+{
+"answer": "Grenada",
+"value": 67685,
+"source": "Grenada"
+},
+{
+"answer": "Montserrat",
+"value": 58157,
+"source": "Montserrat"
+},
+{
+"answer": "Phuket",
+"value": 12714,
+"source": "Phuket_province"
+},
+{
+"answer": "Guadeloupe",
+"value": 59136,
+"source": "Guadeloupe"
+},
+{
+"answer": "Dominica",
+"value": 57006,
+"source": "Dominica"
+},
+{
+"answer": "Martinique",
+"value": 54108,
+"source": "Martinique"
+},
+{
+"answer": "Nauru",
+"value": 103961,
+"source": "Nauru"
+},
+{
+"answer": "Anguilla",
+"value": 42282,
+"source": "Anguilla"
+},
+{
+"answer": "Jekyll Island",
+"value": 7712,
+"source": "Jekyll_Island"
+},
+{
+"answer": "Kiribati",
+"value": 98439,
+"source": "Kiribati"
+},
+{
+"answer": "St. Vincent",
+"value": 52695,
+"source": "St._Vincent_(musician)"
+},
+{
+"answer": "Menorca",
+"value": 18107,
+"source": "Menorca"
+},
+{
+"answer": "Gotland",
+"value": 14655,
+"source": "Gotland"
+},
+{
+"answer": "Palau",
+"value": 67303,
+"source": "Palau"
+},
+{
+"answer": "Samoa",
+"value": 72111,
+"source": "Samoa"
+},
+{
+"answer": "Gran Canaria",
+"value": 17597,
+"source": "Gran_Canaria"
+},
+{
+"answer": "Lanzarote",
+"value": 17859,
+"source": "Lanzarote"
+},
+{
+"answer": "South Georgia",
+"value": 23191,
+"source": "South_Georgia"
+},
+{
+"answer": "Roanoke Island",
+"value": 9224,
+"source": "Roanoke_Island"
+},
+{
+"answer": "Ocracoke",
+"value": 7379,
+"source": "Ocracoke,_North_Carolina"
+},
+{
+"answer": "Vanuatu",
+"value": 79634,
+"source": "Vanuatu"
+},
+{
+"answer": "Tonga",
+"value": 64331,
+"source": "Tonga"
+},
+{
+"answer": "Parris Island",
+"value": 6194,
+"source": "Marine_Corps_Recruit_Depot_Parris_Island"
+},
+{
+"answer": "Tierra del Fuego",
+"value": 22405,
+"source": "Tierra_del_Fuego"
+},
+{
+"answer": "Hatteras",
+"value": 6945,
+"source": "Hatteras_Island"
+},
+{
+"answer": "St. Barts",
+"value": 31339,
+"source": "Saint_Barthélemy"
+},
+{
+"answer": "Ischia",
+"value": 13113,
+"source": "Ischia"
+},
+{
+"answer": "Tuvalu",
+"value": 65985,
+"source": "Tuvalu"
+},
+{
+"answer": "Kodiak",
+"value": 8853,
+"source": "Kodiak_Island"
+},
+{
+"answer": "Pitcairn",
+"value": 93526,
+"source": "Pitcairn_Islands"
+},
+{
+"answer": "Marco Island",
+"value": 6244,
+"source": "Marco_Island,_Florida"
+},
+{
+"answer": "American Samoa",
+"value": 60605,
+"source": "American_Samoa"
+},
+{
+"answer": "New Caledonia",
+"value": 68004,
+"source": "New_Caledonia"
+},
+{
+"answer": "Naxos",
+"value": 12958,
+"source": "Naxos"
+},
+{
+"answer": "Midway",
+"value": 48933,
+"source": "Midway_(2019_film)"
+},
+{
+"answer": "Gozo",
+"value": 17340,
+"source": "Gozo"
+},
+{
+"answer": "Kos",
+"value": 13544,
+"source": "Kos"
+},
+{
+"answer": "Zakynthos",
+"value": 12853,
+"source": "Zakynthos"
+},
+{
+"answer": "Roatan",
+"value": 19374,
+"source": "Roatán"
+},
+{
+"answer": "Fuerteventura",
+"value": 13996,
+"source": "Fuerteventura"
+},
+{
+"answer": "St. Croix",
+"value": 20186,
+"source": "Saint_Croix"
+},
+{
+"answer": "Bonaire",
+"value": 29296,
+"source": "Bonaire"
+},
+{
+"answer": "Solomon Islands",
+"value": 53156,
+"source": "Solomon_Islands"
+},
+{
+"answer": "Saipan",
+"value": 35815,
+"source": "Saipan,_Northern_Mariana_Islands"
+},
+{
+"answer": "Assateague",
+"value": 7065,
+"source": "Assateague_Island"
+},
+{
+"answer": "Tangier Island",
+"value": 5957,
+"source": "Tangier,_Virginia"
+},
+{
+"answer": "North Sentinel Island",
+"value": 107282,
+"source": "North_Sentinel_Island"
+},
+{
+"answer": "Niihau",
+"value": 29582,
+"source": "Niʻihau"
+},
+{
+"answer": "Sanibel",
+"value": 5092,
+"source": "Sanibel,_Florida"
+},
+{
+"answer": "St. Kitts",
+"value": 20050,
+"source": "Saint_Kitts"
+},
+{
+"answer": "Mauritius",
+"value": 197615,
+"source": "Mauritius"
+},
+{
+"answer": "Mont-Saint-Michel",
+"value": 84870,
+"source": "Mont-Saint-Michel"
+},
+{
+"answer": "New Guinea",
+"value": 41763,
+"source": "New_Guinea"
+},
+{
+"answer": "Wake Island",
+"value": 25935,
+"source": "Wake_Island"
+},
+{
+"answer": "Hokkaido",
+"value": 50579,
+"source": "Hokkaido"
+},
+{
+"answer": "Bahrain",
+"value": 102188,
+"source": "Bahrain"
+},
+{
+"answer": "Norfolk Island",
+"value": 37946,
+"source": "Norfolk_Island"
+},
+{
+"answer": "Lampedusa",
+"value": 8234,
+"source": "Lampedusa"
+},
+{
+"answer": "Tybee Island",
+"value": 4205,
+"source": "Tybee_Island,_Georgia"
+},
+{
+"answer": "Christmas Island",
+"value": 52266,
+"source": "Christmas_Island"
+},
+{
+"answer": "Chincoteague",
+"value": 5245,
+"source": "Chincoteague,_Virginia"
+},
+{
+"answer": "Jeju",
+"value": 32653,
+"source": "Jeju_Island"
+},
+{
+"answer": "Paros",
+"value": 7336,
+"source": "Paros"
+},
+{
+"answer": "Kiawah",
+"value": 3885,
+"source": "Kiawah_Island,_South_Carolina"
+},
+{
+"answer": "Niue",
+"value": 43780,
+"source": "Niue"
+},
+{
+"answer": "Reunion",
+"value": 63783,
+"source": "Réunion"
+},
+{
+"answer": "Kyushu",
+"value": 28310,
+"source": "Kyushu"
+},
+{
+"answer": "Honshu",
+"value": 27059,
+"source": "Honshu"
+},
+{
+"answer": "Diego Garcia",
+"value": 37955,
+"source": "Diego_Garcia"
+},
+{
+"answer": "Nevis",
+"value": 11616,
+"source": "Nevis"
+},
+{
+"answer": "Padre Island",
+"value": 3258,
+"source": "Padre_Island"
+},
+{
+"answer": "Bikini Atoll",
+"value": 37721,
+"source": "Bikini_Atoll"
+},
+{
+"answer": "Hainan",
+"value": 28271,
+"source": "Hainan"
+},
+{
+"answer": "Bimini",
+"value": 14035,
+"source": "Bimini"
+},
+{
+"answer": "Åland",
+"value": 33470,
+"source": "Åland"
+},
+{
+"answer": "Mayotte",
+"value": 32985,
+"source": "Mayotte"
+},
+{
+"answer": "Socotra",
+"value": 47263,
+"source": "Socotra"
+},
+{
+"answer": "Isles of Scilly",
+"value": 32828,
+"source": "Isles_of_Scilly"
+},
+{
+"answer": "Comoros",
+"value": 51530,
+"source": "Comoros"
+},
+{
+"answer": "Ithaca",
+"value": 29330,
+"source": "Ithaca_(island)"
+},
+{
+"answer": "Cocos Islands",
+"value": 27781,
+"source": "Cocos_(Keeling)_Islands"
+},
+{
+"answer": "Australia",
+"value": 347692,
+"source": "Australia"
+},
+{
+"answer": "Lakshadweep",
+"value": 26034,
+"source": "Lakshadweep"
+},
+{
+"answer": "Isla Mujeres",
+"value": 8028,
+"source": "Isla_Mujeres"
+},
+{
+"answer": "Japan",
+"value": 316643,
+"source": "Japan"
+},
+{
+"answer": "New Zealand",
+"value": 230787,
+"source": "New_Zealand"
+},
+{
+"answer": "Formentera",
+"value": 6124,
+"source": "Formentera"
+},
+{
+"answer": "St. John",
+"value": 8312,
+"source": "Saint_John,_U.S._Virgin_Islands"
+},
+{
+"answer": "Bougainville",
+"value": 24129,
+"source": "Bougainville_Island"
+},
+{
+"answer": "Kuril Islands",
+"value": 24014,
+"source": "Kuril_Islands"
+},
+{
+"answer": "Bouvet Island",
+"value": 23691,
+"source": "Bouvet_Island"
+},
+{
+"answer": "Mindanao",
+"value": 20409,
+"source": "Mindanao"
+},
+{
+"answer": "Treasure Island",
+"value": 50879,
+"source": "Treasure_Island"
+},
+{
+"answer": "Iwo Jima",
+"value": 22169,
+"source": "Iwo_Jima"
+},
+{
+"answer": "Hvar",
+"value": 6302,
+"source": "Hvar"
+},
+{
+"answer": "Tokelau",
+"value": 22039,
+"source": "Tokelau"
+},
+{
+"answer": "Tobago",
+"value": 9640,
+"source": "Tobago"
+},
+{
+"answer": "Sakhalin",
+"value": 31996,
+"source": "Sakhalin"
+},
+{
+"answer": "Wallis and Futuna",
+"value": 21223,
+"source": "Wallis_and_Futuna"
+},
+{
+"answer": "Heard Island",
+"value": 20959,
+"source": "Heard_Island_and_McDonald_Islands"
+},
+{
+"answer": "Kinmen",
+"value": 20616,
+"source": "Kinmen"
+},
+{
+"answer": "Shikoku",
+"value": 16137,
+"source": "Shikoku"
+},
+{
+"answer": "Cebu",
+"value": 18824,
+"source": "Cebu"
+},
+{
+"answer": "Novaya Zemlya",
+"value": 20336,
+"source": "Novaya_Zemlya"
+},
+{
+"answer": "Penang",
+"value": 22705,
+"source": "Penang"
+},
+{
+"answer": "Heligoland",
+"value": 19429,
+"source": "Heligoland"
+},
+{
+"answer": "Tortola",
+"value": 7492,
+"source": "Tortola"
+},
+{
+"answer": "Sulawesi",
+"value": 18833,
+"source": "Sulawesi"
+},
+{
+"answer": "Saba",
+"value": 18902,
+"source": "Saba_(island)"
+},
+{
+"answer": "Channel Islands",
+"value": 42236,
+"source": "Channel_Islands"
+},
+{
+"answer": "Luzon",
+"value": 15906,
+"source": "Luzon"
+},
+{
+"answer": "Wrangel Island",
+"value": 18793,
+"source": "Wrangel_Island"
+},
+{
+"answer": "Sark",
+"value": 18777,
+"source": "Sark"
+},
+{
+"answer": "Anglesey",
+"value": 18775,
+"source": "Anglesey"
+},
+{
+"answer": "Guadalcanal",
+"value": 18050,
+"source": "Guadalcanal"
+},
+{
+"answer": "Chatham Islands",
+"value": 17219,
+"source": "Chatham_Islands"
+},
+{
+"answer": "Tarawa",
+"value": 17000,
+"source": "Tarawa"
+},
+{
+"answer": "Zealand",
+"value": 16761,
+"source": "Zealand"
+},
+{
+"answer": "Aleutian Islands",
+"value": 27333,
+"source": "Aleutian_Islands"
+},
+{
+"answer": "Lundy",
+"value": 16730,
+"source": "Lundy"
+},
+{
+"answer": "Andaman Islands",
+"value": 19908,
+"source": "Andaman_Islands"
+},
+{
+"answer": "Kefalonia",
+"value": 16383,
+"source": "Cephalonia"
+},
+{
+"answer": "Stromboli",
+"value": 15996,
+"source": "Stromboli"
+},
+{
+"answer": "Marquesas Islands",
+"value": 15757,
+"source": "Marquesas_Islands"
+},
+{
+"answer": "Patmos",
+"value": 15713,
+"source": "Patmos"
+},
+{
+"answer": "Sint Eustatius",
+"value": 15573,
+"source": "Sint_Eustatius"
+},
+{
+"answer": "Palawan",
+"value": 15069,
+"source": "Palawan"
+},
+{
+"answer": "Palmyra Atoll",
+"value": 15395,
+"source": "Palmyra_Atoll"
+},
+{
+"answer": "Sable Island",
+"value": 15176,
+"source": "Sable_Island"
+},
+{
+"answer": "Exuma",
+"value": 7937,
+"source": "Exuma"
+},
+{
+"answer": "Unalaska",
+"value": 14768,
+"source": "Unalaska,_Alaska"
+},
+{
+"answer": "Qeshm",
+"value": 14744,
+"source": "Qeshm_Island"
+},
+{
+"answer": "Jan Mayen",
+"value": 14738,
+"source": "Jan_Mayen"
+},
+{
+"answer": "Clipperton",
+"value": 14495,
+"source": "Clipperton_Island"
+},
+{
+"answer": "Kiritimati",
+"value": 14122,
+"source": "Kiritimati"
+},
+{
+"answer": "Macquarie Island",
+"value": 14012,
+"source": "Macquarie_Island"
+},
+{
+"answer": "Mayo Island",
+"value": null,
+"source": null
+},
+{
+"answer": "South Island",
+"value": 13980,
+"source": "South_Island"
+},
+{
+"answer": "Delos",
+"value": 13725,
+"source": "Delos"
+},
+{
+"answer": "Tsushima",
+"value": 13460,
+"source": "Tsushima_Island"
+},
+{
+"answer": "Kwajalein",
+"value": 13272,
+"source": "Kwajalein_Atoll"
+},
+{
+"answer": "Iona",
+"value": 13198,
+"source": "Iona"
+},
+{
+"answer": "Vieques",
+"value": 5452,
+"source": "Vieques,_Puerto_Rico"
+},
+{
+"answer": "Bioko",
+"value": 13141,
+"source": "Bioko"
+},
+{
+"answer": "Langkawi",
+"value": 13730,
+"source": "Langkawi"
+},
+{
+"answer": "Hong Kong Island",
+"value": 11124,
+"source": "Hong_Kong_Island"
+},
+{
+"answer": "Haida Gwaii",
+"value": 12439,
+"source": "Haida_Gwaii"
+},
+{
+"answer": "Alderney",
+"value": 12204,
+"source": "Alderney"
+},
+{
+"answer": "Lofoten",
+"value": 11857,
+"source": "Lofoten"
+},
+{
+"answer": "Phu Quoc",
+"value": 11833,
+"source": "Phú_Quốc"
+},
+{
+"answer": "Flores",
+"value": 11790,
+"source": "Flores"
+},
+{
+"answer": "Johnston Atoll",
+"value": 11677,
+"source": "Johnston_Atoll"
+},
+{
+"answer": "Chios",
+"value": 11671,
+"source": "Chios"
+},
+{
+"answer": "Attu",
+"value": 11664,
+"source": "Attu_Island"
+},
+{
+"answer": "Eleuthera",
+"value": 6449,
+"source": "Eleuthera"
+},
+{
+"answer": "Samos",
+"value": 11615,
+"source": "Samos"
+},
+{
+"answer": "Moorea",
+"value": 8319,
+"source": "Moʼorea"
+},
+{
+"answer": "Koh Samui",
+"value": 12833,
+"source": "Ko_Samui"
+},
+{
+"answer": "Euboea",
+"value": 11538,
+"source": "Euboea"
+},
+{
+"answer": "La Palma",
+"value": 11449,
+"source": "La_Palma"
+},
+{
+"answer": "Boracay",
+"value": 10794,
+"source": "Boracay"
+},
+{
+"answer": "Baffin Island",
+"value": 15570,
+"source": "Baffin_Island"
+},
+{
+"answer": "Mull",
+"value": 11377,
+"source": "Isle_of_Mull"
+},
+{
+"answer": "Skellig Michael",
+"value": 11213,
+"source": "Skellig_Michael"
+},
+{
+"answer": "Rarotonga",
+"value": 8315,
+"source": "Rarotonga"
+},
+{
+"answer": "Tinian",
+"value": 11129,
+"source": "Tinian,_Northern_Mariana_Islands"
+},
+{
+"answer": "North Island",
+"value": 11128,
+"source": "North_Island"
+},
+{
+"answer": "Lord Howe Island",
+"value": 10960,
+"source": "Lord_Howe_Island"
+},
+{
+"answer": "Hydra",
+"value": 10753,
+"source": "Hydra_(island)"
+},
+{
+"answer": "Bornholm",
+"value": 10469,
+"source": "Bornholm"
+},
+{
+"answer": "Mustique",
+"value": 10452,
+"source": "Mustique"
+},
+{
+"answer": "Palm Jumeirah",
+"value": 10451,
+"source": "Palm_Jumeirah"
+},
+{
+"answer": "Milos",
+"value": 10361,
+"source": "Milos"
+},
+{
+"answer": "Arran",
+"value": 10262,
+"source": "Isle_of_Arran"
+},
+{
+"answer": "Pantelleria",
+"value": 10195,
+"source": "Pantelleria"
+},
+{
+"answer": "Penghu",
+"value": 10174,
+"source": "Penghu"
+},
+{
+"answer": "Roosevelt Island",
+"value": 23259,
+"source": "Roosevelt_Island"
+},
+{
+"answer": "Batam",
+"value": 10126,
+"source": "Batam"
+},
+{
+"answer": "Timor",
+"value": 10349,
+"source": "Timor"
+},
+{
+"answer": "Lombok",
+"value": 9957,
+"source": "Lombok"
+},
+{
+"answer": "Lemnos",
+"value": 9822,
+"source": "Lemnos"
+},
+{
+"answer": "São Miguel",
+"value": 9818,
+"source": "São_Miguel_Island"
+},
+{
+"answer": "Aran Islands",
+"value": 9626,
+"source": "Aran_Islands"
+},
+{
+"answer": "Manitoulin",
+"value": 9505,
+"source": "Manitoulin_Island"
+},
+{
+"answer": "Ikaria",
+"value": 9070,
+"source": "Ikaria"
+},
+{
+"answer": "Komodo",
+"value": 9331,
+"source": "Komodo_(island)"
+},
+{
+"answer": "Siargao",
+"value": 8994,
+"source": "Siargao"
+},
+{
+"answer": "Belle Isle",
+"value": 991,
+"source": "Belle_Isle_(Windermere)"
+},
+{
+"answer": "Cape Breton",
+"value": 12460,
+"source": "Cape_Breton_Island"
+},
+{
+"answer": "Majuro",
+"value": 8976,
+"source": "Majuro"
+},
+{
+"answer": "Isle Royale",
+"value": 8849,
+"source": "Isle_Royale"
+},
+{
+"answer": "Labuan",
+"value": 8815,
+"source": "Labuan"
+},
+{
+"answer": "Islay",
+"value": 8559,
+"source": "Islay"
+},
+{
+"answer": "Kahoolawe",
+"value": 8523,
+"source": "Kahoʻolawe"
+},
+{
+"answer": "Fraser Island",
+"value": 7015,
+"source": "K'gari"
+},
+{
+"answer": "Ios",
+"value": 8503,
+"source": "Ios"
+},
+{
+"answer": "Robben Island",
+"value": 8494,
+"source": "Robben_Island"
+},
+{
+"answer": "St. Lawrence Island",
+"value": 8473,
+"source": "St._Lawrence_Island"
+},
+{
+"answer": "Plum Island",
+"value": 8421,
+"source": "Plum_Island_(New_York)"
+},
+{
+"answer": "New Providence",
+"value": 8413,
+"source": "New_Providence"
+},
+{
+"answer": "Hart Island",
+"value": 8412,
+"source": "Hart_Island"
+},
+{
+"answer": "Lefkada",
+"value": 8377,
+"source": "Lefkada"
+},
+{
+"answer": "Aegina",
+"value": 8334,
+"source": "Aegina"
+},
+{
+"answer": "Kangaroo Island",
+"value": 6700,
+"source": "Kangaroo_Island"
+},
+{
+"answer": "Syros",
+"value": 8203,
+"source": "Syros"
+},
+{
+"answer": "Ellesmere Island",
+"value": 10714,
+"source": "Ellesmere_Island"
+},
+{
+"answer": "Kythira",
+"value": 8141,
+"source": "Kythira"
+},
+{
+"answer": "Djerba",
+"value": 8129,
+"source": "Djerba"
+},
+{
+"answer": "Tortuga",
+"value": 8117,
+"source": "Tortuga_(Haiti)"
+},
+{
+"answer": "Dokdo",
+"value": 8043,
+"source": "Liancourt_Rocks"
+},
+{
+"answer": "Surtsey",
+"value": 8017,
+"source": "Surtsey"
+},
+{
+"answer": "Deception Island",
+"value": 7975,
+"source": "Deception_Island"
+},
+{
+"answer": "Floreana",
+"value": 7953,
+"source": "Floreana_Island"
+},
+{
+"answer": "Holbox",
+"value": 3422,
+"source": "Isla_Holbox"
+},
+{
+"answer": "Barbuda",
+"value": 7806,
+"source": "Barbuda"
+},
+{
+"answer": "New Britain",
+"value": 7781,
+"source": "New_Britain"
+},
+{
+"answer": "Mercer Island",
+"value": 7617,
+"source": "Mercer_Island,_Washington"
+},
+{
+"answer": "Fernando de Noronha",
+"value": 7613,
+"source": "Fernando_de_Noronha"
+},
+{
+"answer": "Île de la Cité",
+"value": 7488,
+"source": "Île_de_la_Cité"
+},
+{
+"answer": "Enewetak",
+"value": 7413,
+"source": "Enewetak_Atoll"
+},
+{
+"answer": "San Juan Islands",
+"value": 10205,
+"source": "San_Juan_Islands"
+},
+{
+"answer": "Lewis and Harris",
+"value": 7118,
+"source": "Lewis_and_Harris"
+},
+{
+"answer": "Île de Ré",
+"value": 7011,
+"source": "Île_de_Ré"
+},
+{
+"answer": "Devon Island",
+"value": 6952,
+"source": "Devon_Island"
+},
+{
+"answer": "Fisher Island",
+"value": 6894,
+"source": "Fisher_Island,_Florida"
+},
+{
+"answer": "Bainbridge Island",
+"value": 10060,
+"source": "Bainbridge_Island,_Washington"
+},
+{
+"answer": "Yap",
+"value": 6863,
+"source": "Yap"
+},
+{
+"answer": "Bute",
+"value": 6823,
+"source": "Isle_of_Bute"
+},
+{
+"answer": "Farallon Islands",
+"value": 6740,
+"source": "Farallon_Islands"
+},
+{
+"answer": "Philae",
+"value": 6736,
+"source": "Philae_temple_complex"
+},
+{
+"answer": "Whidbey Island",
+"value": 9262,
+"source": "Whidbey_Island"
+},
+{
+"answer": "Rottnest Island",
+"value": 6694,
+"source": "Rottnest_Island"
+},
+{
+"answer": "Gough Island",
+"value": 6664,
+"source": "Gough_Island"
+},
+{
+"answer": "Rodrigues",
+"value": 6648,
+"source": "Rodrigues"
+},
+{
+"answer": "Leyte",
+"value": 6523,
+"source": "Leyte"
+},
+{
+"answer": "Pohnpei",
+"value": 6485,
+"source": "Pohnpei"
+},
+{
+"answer": "Bohol",
+"value": 6428,
+"source": "Bohol"
+},
+{
+"answer": "South Shetland Islands",
+"value": 6415,
+"source": "South_Shetland_Islands"
+},
+{
+"answer": "Nicobar Islands",
+"value": 6383,
+"source": "Nicobar_Islands"
+},
+{
+"answer": "Dry Tortugas",
+"value": 10497,
+"source": "Dry_Tortugas_National_Park"
+},
+{
+"answer": "San Nicolas Island",
+"value": 6324,
+"source": "San_Nicolas_Island"
+},
+{
+"answer": "Rügen",
+"value": 6320,
+"source": "Rügen"
+},
+{
+"answer": "Hormuz Island",
+"value": 6259,
+"source": "Hormuz_Island"
+},
+{
+"answer": "Anna Maria Island",
+"value": 9932,
+"source": "Anna_Maria_Island"
+},
+{
+"answer": "Koh Phi Phi",
+"value": 6707,
+"source": "Phi_Phi_Islands"
+},
+{
+"answer": "Samothrace",
+"value": 6193,
+"source": "Samothrace"
+},
+{
+"answer": "Sao Tome",
+"value": 7552,
+"source": "São_Tomé"
+},
+{
+"answer": "Skopelos",
+"value": 6130,
+"source": "Skopelos"
+},
+{
+"answer": "Terceira",
+"value": 6116,
+"source": "Terceira_Island"
+},
+{
+"answer": "Fair Isle",
+"value": 6046,
+"source": "Fair_Isle"
+},
+{
+"answer": "Lipari",
+"value": 6033,
+"source": "Lipari"
+},
+{
+"answer": "Randalls Island",
+"value": 6007,
+"source": "Randalls_and_Wards_Islands"
+},
+{
+"answer": "Elephant Island",
+"value": 5999,
+"source": "Elephant_Island"
+},
+{
+"answer": "Magdalen Islands",
+"value": 5975,
+"source": "Magdalen_Islands"
+},
+{
+"answer": "Bear Island",
+"value": 5964,
+"source": "Bear_Island_(film)"
+},
+{
+"answer": "Daufuskie",
+"value": 5907,
+"source": "Daufuskie_Island"
+},
+{
+"answer": "Funafuti",
+"value": 5902,
+"source": "Funafuti"
+},
+{
+"answer": "La Gomera",
+"value": 5852,
+"source": "La_Gomera"
+},
+{
+"answer": "Stewart Island",
+"value": 5777,
+"source": "Stewart_Island"
+},
+{
+"answer": "Robinson Crusoe Island",
+"value": 5685,
+"source": "Robinson_Crusoe_Island"
+},
+{
+"answer": "Rathlin",
+"value": 5639,
+"source": "Rathlin_Island"
+},
+{
+"answer": "Thasos",
+"value": 5614,
+"source": "Thasos"
+},
+{
+"answer": "Saaremaa",
+"value": 5611,
+"source": "Saaremaa"
+},
+{
+"answer": "Elephantine",
+"value": 5545,
+"source": "Elephantine"
+},
+{
+"answer": "Salt Spring Island",
+"value": 5516,
+"source": "Salt_Spring_Island"
+},
+{
+"answer": "Barra",
+"value": 5484,
+"source": "Barra"
+},
+{
+"answer": "Aquidneck Island",
+"value": 5418,
+"source": "Aquidneck_Island"
+},
+{
+"answer": "Beaver Island",
+"value": 5410,
+"source": "Beaver_Island_(Lake_Michigan)"
+},
+{
+"answer": "Anticosti",
+"value": 5408,
+"source": "Anticosti_Island"
+},
+{
+"answer": "Skiathos",
+"value": 5251,
+"source": "Skiathos"
+},
+{
+"answer": "Korčula",
+"value": 5247,
+"source": "Korčula"
+},
+{
+"answer": "Victoria Island",
+"value": 6703,
+"source": "Victoria_Island"
+},
+{
+"answer": "Ambergris Caye",
+"value": 2406,
+"source": "Ambergris_Caye"
+},
+{
+"answer": "Vestmannaeyjar",
+"value": 5229,
+"source": "Vestmannaeyjar"
+},
+{
+"answer": "San Andrés",
+"value": 5179,
+"source": "San_Andrés_(island)"
+},
+{
+"answer": "Aitutaki",
+"value": 5172,
+"source": "Aitutaki"
+},
+{
+"answer": "Governors Island",
+"value": 9505,
+"source": "Governors_Island"
+},
+{
+"answer": "Avery Island",
+"value": 5110,
+"source": "Avery_Island_(Louisiana)"
+},
+{
+"answer": "Sylt",
+"value": 5106,
+"source": "Sylt"
+},
+{
+"answer": "Phillip Island",
+"value": 5104,
+"source": "Phillip_Island"
+},
+{
+"answer": "Isla Guadalupe",
+"value": 5083,
+"source": "Guadalupe_Island"
+},
+{
+"answer": "Krk",
+"value": 5062,
+"source": "Krk"
+},
+{
+"answer": "Key Largo",
+"value": 7931,
+"source": "Key_Largo_(film)"
+},
+{
+"answer": "Dauphin Island",
+"value": 5041,
+"source": "Dauphin_Island,_Alabama"
+},
+{
+"answer": "Islamorada",
+"value": 7953,
+"source": "Islamorada,_Florida"
+},
+{
+"answer": "Merritt Island",
+"value": 5023,
+"source": "Merritt_Island,_Florida"
+},
+{
+"answer": "Achill",
+"value": 4997,
+"source": "Achill_Island"
+},
+{
+"answer": "Isla Margarita",
+"value": 4971,
+"source": "Margarita_Island"
+},
+{
+"answer": "Peleliu",
+"value": 4948,
+"source": "Peleliu"
+},
+{
+"answer": "Siesta Key",
+"value": 4904,
+"source": "Siesta_Key,_Florida"
+},
+{
+"answer": "San Clemente Island",
+"value": 4875,
+"source": "San_Clemente_Island"
+},
+{
+"answer": "Paxos",
+"value": 4858,
+"source": "Paxos"
+},
+{
+"answer": "Adak",
+"value": 4856,
+"source": "Adak_Island"
+},
+{
+"answer": "Kiska",
+"value": 4848,
+"source": "Kiska"
+},
+{
+"answer": "Yakushima",
+"value": 4842,
+"source": "Yakushima"
+},
+{
+"answer": "Isla de la Juventud",
+"value": 4760,
+"source": "Isla_de_la_Juventud"
+},
+{
+"answer": "San Salvador Island",
+"value": 4666,
+"source": "San_Salvador_Island"
+},
+{
+"answer": "Murano",
+"value": 4661,
+"source": "Murano"
+},
+{
+"answer": "Cocos Island",
+"value": 4652,
+"source": "Cocos_Island"
+},
+{
+"answer": "Negros",
+"value": 4638,
+"source": "Negros"
+},
+{
+"answer": "El Hierro",
+"value": 4606,
+"source": "El_Hierro"
+},
+{
+"answer": "Vashon Island",
+"value": 4585,
+"source": "Vashon,_Washington"
+},
+{
+"answer": "Princes' Islands",
+"value": 4546,
+"source": "Princes'_Islands"
+},
+{
+"answer": "Sumba",
+"value": 4544,
+"source": "Sumba"
+},
+{
+"answer": "Kish Island",
+"value": 4539,
+"source": "Kish_Island"
+},
+{
+"answer": "Thursday Island",
+"value": 4499,
+"source": "Thursday_Island"
+},
+{
+"answer": "Toronto Islands",
+"value": 4463,
+"source": "Toronto_Islands"
+},
+{
+"answer": "Karpathos",
+"value": 4407,
+"source": "Karpathos"
+},
+{
+"answer": "Symi",
+"value": 4374,
+"source": "Symi"
+},
+{
+"answer": "Campobello",
+"value": 4344,
+"source": "Campobello_Island"
+},
+{
+"answer": "Porto Santo",
+"value": 4309,
+"source": "Porto_Santo_Island"
+},
+{
+"answer": "Salamis",
+"value": 4286,
+"source": "Salamis_Island"
+},
+{
+"answer": "Koh Phangan",
+"value": 4268,
+"source": "Ko_Pha-ngan"
+},
+{
+"answer": "New Ireland",
+"value": 4268,
+"source": "New_Ireland_(island)"
+},
+{
+"answer": "Ross Island",
+"value": 4258,
+"source": "Ross_Island"
+},
+{
+"answer": "Cumberland Island",
+"value": 4245,
+"source": "Cumberland_Island"
+},
+{
+"answer": "Abaco",
+"value": 4230,
+"source": "Abaco_Islands"
+},
+{
+"answer": "Waiheke Island",
+"value": 4217,
+"source": "Waiheke_Island"
+},
+{
+"answer": "Santa Cruz Island",
+"value": 4212,
+"source": "Santa_Cruz_Island"
+},
+{
+"answer": "Liberty Island",
+"value": 7701,
+"source": "Liberty_Island"
+},
+{
+"answer": "Gökçeada",
+"value": 4205,
+"source": "Imbros"
+},
+{
+"answer": "Mangareva",
+"value": 4185,
+"source": "Mangareva"
+},
+{
+"answer": "Raiatea",
+"value": 4160,
+"source": "Raʻiātea"
+},
+{
+"answer": "Jura",
+"value": 4160,
+"source": "Jura,_Scotland"
+},
+{
+"answer": "Usedom",
+"value": 4147,
+"source": "Usedom"
+},
+{
+"answer": "Lantau",
+"value": 4105,
+"source": "Lantau_Island"
+},
+{
+"answer": "Mindoro",
+"value": 4099,
+"source": "Mindoro"
+},
+{
+"answer": "Texel",
+"value": 4096,
+"source": "Texel"
+},
+{
+"answer": "Paradise Island",
+"value": 4094,
+"source": "Paradise_Island"
+},
+{
+"answer": "Inishmore",
+"value": 4092,
+"source": "Inishmore"
+},
+{
+"answer": "Viti Levu",
+"value": 4059,
+"source": "Viti_Levu"
+},
+{
+"answer": "Sentosa",
+"value": 4047,
+"source": "Sentosa"
+},
+{
+"answer": "Herm",
+"value": 4041,
+"source": "Herm"
+},
+{
+"answer": "St. Simons Island",
+"value": 6205,
+"source": "St._Simons,_Georgia"
+},
+{
+"answer": "Amelia Island",
+"value": 5914,
+"source": "Amelia_Island"
+},
+{
+"answer": "Sullivan's Island",
+"value": 4034,
+"source": "Sullivan's_Island,_South_Carolina"
+},
+{
+"answer": "Funen",
+"value": 3978,
+"source": "Funen"
+},
+{
+"answer": "Kalymnos",
+"value": 3936,
+"source": "Kalymnos"
+},
+{
+"answer": "Tinos",
+"value": 3890,
+"source": "Tinos"
+},
+{
+"answer": "Öland",
+"value": 3871,
+"source": "Öland"
+},
+{
+"answer": "Virgin Gorda",
+"value": 1745,
+"source": "Virgin_Gorda"
+},
+{
+"answer": "Giglio",
+"value": 3849,
+"source": "Isola_del_Giglio"
+},
+{
+"answer": "Procida",
+"value": 3848,
+"source": "Procida"
+},
+{
+"answer": "Samar",
+"value": 3779,
+"source": "Samar"
+},
+{
+"answer": "Angel Island",
+"value": 5112,
+"source": "Angel_Island_(California)"
+},
+{
+"answer": "Spetses",
+"value": 3758,
+"source": "Spetses"
+},
+{
+"answer": "Vulcano",
+"value": 3718,
+"source": "Vulcano"
+},
+{
+"answer": "Panay",
+"value": 3680,
+"source": "Panay"
+},
+{
+"answer": "Vis",
+"value": 3669,
+"source": "Vis_(island)"
+},
+{
+"answer": "Gorée",
+"value": 3584,
+"source": "Gorée"
+},
+{
+"answer": "Espiritu Santo",
+"value": 3582,
+"source": "Espiritu_Santo"
+},
+{
+"answer": "Yas Island",
+"value": 3559,
+"source": "Yas_Island"
+},
+{
+"answer": "Prince of Wales Island",
+"value": 3557,
+"source": "Prince_of_Wales_Island_(Alaska)"
+},
+{
+"answer": "Tongatapu",
+"value": 3539,
+"source": "Tongatapu"
+},
+{
+"answer": "Bowen Island",
+"value": 3528,
+"source": "Bowen_Island"
+},
+{
+"answer": "Burano",
+"value": 3497,
+"source": "Burano"
+},
+{
+"answer": "Ishigaki",
+"value": 3478,
+"source": "Ishigaki_Island"
+},
+{
+"answer": "Príncipe",
+"value": 3443,
+"source": "Príncipe"
+},
+{
+"answer": "Tory Island",
+"value": 3411,
+"source": "Tory_Island"
+},
+{
+"answer": "Sumbawa",
+"value": 3393,
+"source": "Sumbawa"
+},
+{
+"answer": "Apostle Islands",
+"value": 3391,
+"source": "Apostle_Islands"
+},
+{
+"answer": "Brač",
+"value": 3389,
+"source": "Brač"
+},
+{
+"answer": "Sado",
+"value": 3384,
+"source": "Sado_Island"
+},
+{
+"answer": "Kosrae",
+"value": 3335,
+"source": "Kosrae"
+},
+{
+"answer": "Awaji",
+"value": 3331,
+"source": "Awaji_Island"
+},
+{
+"answer": "Star Island",
+"value": 3307,
+"source": "Star_Island_(Miami_Beach)"
+},
+{
+"answer": "Grand Turk",
+"value": 3304,
+"source": "Grand_Turk_Island"
+},
+{
+"answer": "Skyros",
+"value": 3276,
+"source": "Skyros"
+},
+{
+"answer": "Tanna",
+"value": 3244,
+"source": "Tanna_(island)"
+},
+{
+"answer": "Pico",
+"value": 3234,
+"source": "Pico_Island"
+},
+{
+"answer": "Ponza",
+"value": 3231,
+"source": "Ponza"
+},
+{
+"answer": "Pawleys Island",
+"value": 3229,
+"source": "Pawleys_Island,_South_Carolina"
+},
+{
+"answer": "Nuku Hiva",
+"value": 3184,
+"source": "Nuku_Hiva"
+},
+{
+"answer": "Mount Desert Island",
+"value": 5951,
+"source": "Mount_Desert_Island"
+},
+{
+"answer": "Ulleungdo",
+"value": 3182,
+"source": "Ulleungdo"
+},
+{
+"answer": "Favignana",
+"value": 3173,
+"source": "Favignana"
+},
+{
+"answer": "Magnetic Island",
+"value": 3166,
+"source": "Magnetic_Island"
+},
+{
+"answer": "Shelter Island",
+"value": 5309,
+"source": "Shelter_Island,_New_York"
+},
+{
+"answer": "Long Beach Island",
+"value": 3098,
+"source": "Long_Beach_Island"
+},
+{
+"answer": "Bequia",
+"value": 3098,
+"source": "Bequia"
+},
+{
+"answer": "Lamu",
+"value": 3083,
+"source": "Lamu"
+},
+{
+"answer": "Bozcaada",
+"value": 2998,
+"source": "Tenedos"
+},
+{
+"answer": "King George Island",
+"value": 2959,
+"source": "King_George_Island_(South_Shetland_Islands)"
+},
+{
+"answer": "Ganghwa",
+"value": 2950,
+"source": "Ganghwa_Island"
+},
+{
+"answer": "San Blas Islands",
+"value": 2944,
+"source": "San_Blas_Islands"
+},
+{
+"answer": "Marathon",
+"value": 2914,
+"source": "Marathon,_Florida"
+},
+{
+"answer": "Valentia",
+"value": 2893,
+"source": "Valentia_Island"
+},
+{
+"answer": "Andros",
+"value": 2890,
+"source": "Andros,_Greece"
+},
+{
+"answer": "Koh Tao",
+"value": 2888,
+"source": "Ko_Tao"
+},
+{
+"answer": "Saona",
+"value": 2879,
+"source": "Saona_Island"
+},
+{
+"answer": "Grand Bahama",
+"value": 2867,
+"source": "Grand_Bahama"
+},
+{
+"answer": "Bintan",
+"value": 2863,
+"source": "Bintan_Island"
+},
+{
+"answer": "Fehmarn",
+"value": 2839,
+"source": "Fehmarn"
+},
+{
+"answer": "Bruny Island",
+"value": 2818,
+"source": "Bruny_Island"
+},
+{
+"answer": "Marajó",
+"value": 2818,
+"source": "Marajó"
+},
+{
+"answer": "Groote Eylandt",
+"value": 2807,
+"source": "Groote_Eylandt"
+},
+{
+"answer": "Kelleys Island",
+"value": 2794,
+"source": "Kelleys_Island,_Ohio"
+},
+{
+"answer": "Pemba",
+"value": 2737,
+"source": "Pemba_Island"
+},
+{
+"answer": "Leros",
+"value": 2736,
+"source": "Leros"
+},
+{
+"answer": "Utila",
+"value": 2728,
+"source": "Utila"
+},
+{
+"answer": "Grand Isle",
+"value": 2708,
+"source": "Grand_Isle_(2019_film)"
+},
+{
+"answer": "Socorro",
+"value": 2704,
+"source": "Socorro_Island"
+},
+{
+"answer": "Chiloé",
+"value": 2689,
+"source": "Chiloé_Archipelago"
+},
+{
+"answer": "Halmahera",
+"value": 2688,
+"source": "Halmahera"
+},
+{
+"answer": "Amorgos",
+"value": 2666,
+"source": "Amorgos"
+},
+{
+"answer": "Belle-Île",
+"value": 2654,
+"source": "Belle_Île"
+},
+{
+"answer": "Nosy Be",
+"value": 2632,
+"source": "Nosy_Be"
+},
+{
+"answer": "Grand Manan",
+"value": 2630,
+"source": "Grand_Manan"
+},
+{
+"answer": "City Island",
+"value": 2627,
+"source": "City_Island_(film)"
+},
+{
+"answer": "South Orkney Islands",
+"value": 2627,
+"source": "South_Orkney_Islands"
+},
+{
+"answer": "Longboat Key",
+"value": 2623,
+"source": "Longboat_Key,_Florida"
+},
+{
+"answer": "Hiiumaa",
+"value": 2622,
+"source": "Hiiumaa"
+},
+{
+"answer": "Ford Island",
+"value": 2622,
+"source": "Ford_Island"
+},
+{
+"answer": "Staffa",
+"value": 2617,
+"source": "Staffa"
+},
+{
+"answer": "Grímsey",
+"value": 2614,
+"source": "Grímsey"
+},
+{
+"answer": "Hamilton Island",
+"value": 2589,
+"source": "Hamilton_Island_(Queensland)"
+},
+{
+"answer": "Tioman",
+"value": 2584,
+"source": "Tioman_Island"
+},
+{
+"answer": "Ventotene",
+"value": 2574,
+"source": "Ventotene"
+},
+{
+"answer": "Serifos",
+"value": 2566,
+"source": "Serifos"
+},
+{
+"answer": "Carriacou",
+"value": 2553,
+"source": "Carriacou"
+},
+{
+"answer": "Monhegan",
+"value": 2541,
+"source": "Monhegan,_Maine"
+},
+{
+"answer": "Upolu",
+"value": 2541,
+"source": "Upolu"
+},
+{
+"answer": "Balboa Island",
+"value": 2524,
+"source": "Balboa_Island,_Newport_Beach"
+},
+{
+"answer": "Folegandros",
+"value": 2519,
+"source": "Folegandros"
+},
+{
+"answer": "Culebra",
+"value": 117,
+"source": "Culebra"
+},
+{
+"answer": "Porquerolles",
+"value": 2498,
+"source": "Porquerolles"
+},
+{
+"answer": "Gonâve",
+"value": 2498,
+"source": "Gonâve_Island"
+},
+{
+"answer": "Anacapa",
+"value": 2491,
+"source": "Anacapa_Island"
+},
+{
+"answer": "Manus",
+"value": 2485,
+"source": "Manus_Island"
+},
+{
+"answer": "Yerba Buena Island",
+"value": 2482,
+"source": "Yerba_Buena_Island"
+},
+{
+"answer": "Bocas del Toro",
+"value": 2480,
+"source": "Bocas_del_Toro_Province"
+},
+{
+"answer": "Sifnos",
+"value": 2476,
+"source": "Sifnos"
+},
+{
+"answer": "Vinalhaven",
+"value": 2474,
+"source": "Vinalhaven,_Maine"
+},
+{
+"answer": "Cuttyhunk",
+"value": 2443,
+"source": "Cuttyhunk_Island"
+},
+{
+"answer": "Sapelo Island",
+"value": 2438,
+"source": "Sapelo_Island"
+},
+{
+"answer": "Great Barrier Island",
+"value": 2430,
+"source": "Great_Barrier_Island"
+},
+{
+"answer": "Inagua",
+"value": 2406,
+"source": "Inagua"
+},
+{
+"answer": "Lamma",
+"value": 2400,
+"source": "Lamma_Island"
+},
+{
+"answer": "Santa Rosa Island",
+"value": 2390,
+"source": "Santa_Rosa_Island_(California)"
+},
+{
+"answer": "Cat Ba",
+"value": 2376,
+"source": "Cát_Bà_Island"
+},
+{
+"answer": "Isles of Shoals",
+"value": 2343,
+"source": "Isles_of_Shoals"
+},
+{
+"answer": "Île d'Orléans",
+"value": 2335,
+"source": "Île_d'Orléans"
+},
+{
+"answer": "Faial",
+"value": 2309,
+"source": "Faial_Island"
+},
+{
+"answer": "Tutuila",
+"value": 2281,
+"source": "Tutuila"
+},
+{
+"answer": "Mona Island",
+"value": 2281,
+"source": "Isla_de_Mona"
+},
+{
+"answer": "Rab",
+"value": 2281,
+"source": "Rab_(island)"
+},
+{
+"answer": "Nias",
+"value": 2242,
+"source": "Nias"
+},
+{
+"answer": "Los Roques",
+"value": 2229,
+"source": "Los_Roques_Archipelago"
+},
+{
+"answer": "Perim",
+"value": 2203,
+"source": "Perim"
+},
+{
+"answer": "Camano Island",
+"value": 2201,
+"source": "Camano_Island"
+},
+{
+"answer": "Isabela Island",
+"value": 2193,
+"source": "Isabela_Island_(Galápagos)"
+},
+{
+"answer": "Canouan",
+"value": 2171,
+"source": "Canouan"
+},
+{
+"answer": "Pulau Ubin",
+"value": 2149,
+"source": "Pulau_Ubin"
+},
+{
+"answer": "Caye Caulker",
+"value": 2120,
+"source": "Caye_Caulker"
+},
+{
+"answer": "Corn Islands",
+"value": 2105,
+"source": "Corn_Islands"
+},
+{
+"answer": "Dahlak",
+"value": 2103,
+"source": "Dahlak_Archipelago"
+},
+{
+"answer": "Masirah",
+"value": 2031,
+"source": "Masirah_Island"
+},
+{
+"answer": "Bald Head Island",
+"value": 3165,
+"source": "Bald_Head_Island,_North_Carolina"
+},
+{
+"answer": "Pribilof Islands",
+"value": 2012,
+"source": "Pribilof_Islands"
+},
+{
+"answer": "Miyako",
+"value": 2010,
+"source": "Miyako_Island"
+},
+{
+"answer": "Heimaey",
+"value": 2009,
+"source": "Heimaey"
+},
+{
+"answer": "Banks Island",
+"value": 1994,
+"source": "Banks_Island"
+},
+{
+"answer": "Melville Island",
+"value": 1981,
+"source": "Melville_Island_(Northern_Territory)"
+},
+{
+"answer": "Edisto Island",
+"value": 1964,
+"source": "Edisto_Island"
+},
+{
+"answer": "Drummond Island",
+"value": 1959,
+"source": "Drummond_Township,_Michigan"
+},
+{
+"answer": "Savai'i",
+"value": 1932,
+"source": "Savaiʻi"
+},
+{
+"answer": "Belitung",
+"value": 1925,
+"source": "Belitung"
+},
+{
+"answer": "Cres",
+"value": 1902,
+"source": "Cres"
+},
+{
+"answer": "Uist",
+"value": 1897,
+"source": "Uist"
+},
+{
+"answer": "Île d'Oléron",
+"value": 1895,
+"source": "Oléron"
+},
+{
+"answer": "Put-in-Bay",
+"value": 3140,
+"source": "Put-in-Bay,_Ohio"
+},
+{
+"answer": "Rock Island",
+"value": 1891,
+"source": "Rock_Island_(Jethro_Tull_album)"
+},
+{
+"answer": "Cayman Brac",
+"value": 1854,
+"source": "Cayman_Brac"
+},
+{
+"answer": "Madeline Island",
+"value": 1847,
+"source": "Madeline_Island"
+},
+{
+"answer": "Peaks Island",
+"value": 1842,
+"source": "Peaks_Island"
+},
+{
+"answer": "Zamalek",
+"value": 1834,
+"source": "Zamalek"
+},
+{
+"answer": "Rangiroa",
+"value": 1813,
+"source": "Rangiroa"
+},
+{
+"answer": "Tiran",
+"value": 1812,
+"source": "Tiran_Island"
+},
+{
+"answer": "Terschelling",
+"value": 1786,
+"source": "Terschelling"
+},
+{
+"answer": "Bois Blanc",
+"value": 1766,
+"source": "Bois_Blanc_Island_(Michigan)"
+},
+{
+"answer": "Rota",
+"value": 1756,
+"source": "Rota_(island)"
+},
+{
+"answer": "Pag",
+"value": 1742,
+"source": "Pag_(island)"
+},
+{
+"answer": "Mafia Island",
+"value": 1730,
+"source": "Mafia_Island"
+},
+{
+"answer": "Mljet",
+"value": 1715,
+"source": "Mljet"
+},
+{
+"answer": "Bangka",
+"value": 1713,
+"source": "Bangka_Island"
+},
+{
+"answer": "Washington Island",
+"value": 1695,
+"source": "Washington_Island_(Wisconsin)"
+},
+{
+"answer": "San Cristóbal Island",
+"value": 1665,
+"source": "San_Cristóbal_Island"
+},
+{
+"answer": "Lolland",
+"value": 1636,
+"source": "Lolland"
+},
+{
+"answer": "Farasan Islands",
+"value": 1627,
+"source": "Farasan_Islands"
+},
+{
+"answer": "Cabrera",
+"value": 1617,
+"source": "Cabrera,_Balearic_Islands"
+},
+{
+"answer": "Isle au Haut",
+"value": 1609,
+"source": "Isle_au_Haut,_Maine"
+},
+{
+"answer": "Vanua Levu",
+"value": 1599,
+"source": "Vanua_Levu"
+},
+{
+"answer": "Topsail Island",
+"value": 1579,
+"source": "Topsail_Island"
+},
+{
+"answer": "Ometepe",
+"value": 1578,
+"source": "Ometepe"
+},
+{
+"answer": "Torcello",
+"value": 1546,
+"source": "Torcello"
+},
+{
+"answer": "Fripp Island",
+"value": 1544,
+"source": "Fripp_Island,_South_Carolina"
+},
+{
+"answer": "Cheung Chau",
+"value": 1542,
+"source": "Cheung_Chau"
+},
+{
+"answer": "Huahine",
+"value": 1541,
+"source": "Huahine"
+},
+{
+"answer": "Saadiyat Island",
+"value": 1535,
+"source": "Saadiyat_Island"
+},
+{
+"answer": "Efate",
+"value": 1533,
+"source": "Efate"
+},
+{
+"answer": "Lopez Island",
+"value": 1526,
+"source": "Lopez_Island"
+},
+{
+"answer": "Admiralty Island",
+"value": 1526,
+"source": "Admiralty_Island"
+},
+{
+"answer": "Koh Chang",
+"value": 1523,
+"source": "Ko_Chang_district"
+},
+{
+"answer": "Kotlin",
+"value": 1512,
+"source": "Kotlin_Island"
+},
+{
+"answer": "Ilha Grande",
+"value": 1512,
+"source": "Ilha_Grande"
+},
+{
+"answer": "Föhr",
+"value": 1461,
+"source": "Föhr"
+},
+{
+"answer": "Con Dao",
+"value": 1431,
+"source": "Côn_Đảo"
+},
+{
+"answer": "Coronado",
+"value": 1431,
+"source": "Coronado_Islands"
+},
+{
+"answer": "Gasparilla Island",
+"value": 1420,
+"source": "Gasparilla_Island"
+},
+{
+"answer": "Isle of Palms",
+"value": 1692,
+"source": "Isle_of_Palms,_South_Carolina"
+},
+{
+"answer": "Baranof Island",
+"value": 1418,
+"source": "Baranof_Island"
+},
+{
+"answer": "Nunivak",
+"value": 1414,
+"source": "Nunivak_Island"
+},
+{
+"answer": "Elephanta",
+"value": 1411,
+"source": "Elephanta_Island"
+},
+{
+"answer": "Jost Van Dyke",
+"value": 1396,
+"source": "Jost_Van_Dyke"
+},
+{
+"answer": "Anegada",
+"value": 1390,
+"source": "Anegada"
+},
+{
+"answer": "Seabrook Island",
+"value": 1367,
+"source": "Seabrook_Island,_South_Carolina"
+},
+{
+"answer": "Kent Island",
+"value": 1665,
+"source": "Kent_Island_(Maryland)"
+},
+{
+"answer": "Ameland",
+"value": 1360,
+"source": "Ameland"
+},
+{
+"answer": "Sauvie Island",
+"value": 1355,
+"source": "Sauvie_Island"
+},
+{
+"answer": "Wallops Island",
+"value": 1327,
+"source": "Wallops_Island"
+},
+{
+"answer": "Water Island",
+"value": 1316,
+"source": "Water_Island,_U.S._Virgin_Islands"
+},
+{
+"answer": "Tubuai",
+"value": 1275,
+"source": "Tubuai"
+},
+{
+"answer": "Ship Island",
+"value": 1268,
+"source": "Ship_Island"
+},
+{
+"answer": "Southampton Island",
+"value": 1251,
+"source": "Southampton_Island"
+},
+{
+"answer": "Failaka",
+"value": 1245,
+"source": "Failaka_Island"
+},
+{
+"answer": "Big Pine Key",
+"value": 1228,
+"source": "Big_Pine_Key,_Florida"
+},
+{
+"answer": "Guanaja",
+"value": 1186,
+"source": "Guanaja"
+},
+{
+"answer": "Taveuni",
+"value": 1184,
+"source": "Taveuni"
+},
+{
+"answer": "Tiburón Island",
+"value": 1142,
+"source": "Tiburón_Island"
+},
+{
+"answer": "Lido",
+"value": 1140,
+"source": "Lido_di_Venezia"
+},
+{
+"answer": "Kerkennah",
+"value": 1137,
+"source": "Kerkennah_Islands"
+},
+{
+"answer": "Sir Bani Yas",
+"value": 1112,
+"source": "Sir_Bani_Yas"
+},
+{
+"answer": "Babeldaob",
+"value": 1105,
+"source": "Babeldaob"
+},
+{
+"answer": "Isla del Sol",
+"value": 1094,
+"source": "Isla_del_Sol"
+},
+{
+"answer": "Lošinj",
+"value": 1073,
+"source": "Lošinj"
+},
+{
+"answer": "Pine Island",
+"value": 1062,
+"source": "Pine_Island_(Lee_County,_Florida)"
+},
+{
+"answer": "Île-à-Vache",
+"value": 1001,
+"source": "Île-à-Vache"
+},
+{
+"answer": "Cat Island",
+"value": 981,
+"source": "Cat_Island_(Mississippi)"
+},
+{
+"answer": "Vlieland",
+"value": 977,
+"source": "Vlieland"
+},
+{
+"answer": "Fidalgo Island",
+"value": 955,
+"source": "Fidalgo_Island"
+},
+{
+"answer": "Little Cayman",
+"value": 937,
+"source": "Little_Cayman"
+},
+{
+"answer": "Captiva",
+"value": 389,
+"source": "Captiva_Island"
+},
+{
+"answer": "Isla Navarino",
+"value": 934,
+"source": "Navarino_Island"
+},
+{
+"answer": "Union Island",
+"value": 909,
+"source": "Union_Island"
+},
+{
+"answer": "South Padre Island",
+"value": 900,
+"source": "South_Padre_Island"
+},
+{
+"answer": "Koh Lanta",
+"value": 880,
+"source": "Ko_Lanta_district"
+},
+{
+"answer": "Mustang Island",
+"value": 829,
+"source": "Mustang_Island"
+},
+{
+"answer": "Coiba",
+"value": 827,
+"source": "Coiba"
+},
+{
+"answer": "Falster",
+"value": 825,
+"source": "Falster"
+},
+{
+"answer": "Fernandina Island",
+"value": 822,
+"source": "Fernandina_Island"
+},
+{
+"answer": "Grosse Ile",
+"value": 747,
+"source": "Grosse_Ile_(Michigan)"
+},
+{
+"answer": "Gezira",
+"value": 715,
+"source": "Gezira_(Cairo)"
+},
+{
+"answer": "Taquile",
+"value": 702,
+"source": "Taquile_Island"
+},
+{
+"answer": "Bodie Island",
+"value": 665,
+"source": "Bodie_Island"
+},
+{
+"answer": "Taboga",
+"value": 613,
+"source": "Taboga_Island"
+},
+{
+"answer": "Smith Island",
+"value": 382,
+"source": "Smith_Island_(Washington)"
+},
+{
+"answer": "Absecon Island",
+"value": 603,
+"source": "Absecon_Island"
+},
+{
+"answer": "Sea Island",
+"value": 601,
+"source": "Sea_Island_(British_Columbia)"
+},
+{
+"answer": "Roda Island",
+"value": 583,
+"source": "Roda_Island"
+},
+{
+"answer": "Cayo Coco",
+"value": 553,
+"source": "Cayo_Coco"
+},
+{
+"answer": "Conanicut",
+"value": 548,
+"source": "Conanicut_Island"
+},
+{
+"answer": "Kamaran",
+"value": 508,
+"source": "Kamaran"
+},
+{
+"answer": "Matagorda Island",
+"value": 479,
+"source": "Matagorda_Island"
+},
+{
+"answer": "Chuuk",
+"value": 455,
+"source": "Chuuk"
+},
+{
+"answer": "Bazaruto",
+"value": 444,
+"source": "Bazaruto_Island"
+},
+{
+"answer": "Emerald Isle",
+"value": 439,
+"source": "Emerald_Isle"
+},
+{
+"answer": "Whitsunday Island",
+"value": 431,
+"source": "Whitsunday_Island"
+},
+{
+"answer": "Brown's Island",
+"value": 222,
+"source": "Brown's_Island"
+},
+{
+"answer": "Cayo Largo",
+"value": 373,
+"source": "Cayo_Largo_del_Sur"
+},
+{
+"answer": "St Kilda",
+"value": 336,
+"source": "St_Kilda"
+},
+{
+"answer": "Harbour Island",
+"value": 275,
+"source": "Harbour_Island_(Tampa)"
+},
+{
+"answer": "Providencia",
+"value": 271,
+"source": "Providencia_Island"
+},
+{
+"answer": "Isla de la Plata",
+"value": 219,
+"source": "Isla_de_la_Plata"
+},
+{
+"answer": "Holy Island",
+"value": 179,
+"source": "Holy_Island"
+}
+]
+}

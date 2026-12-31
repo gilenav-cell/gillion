@@ -1,0 +1,85 @@
+def S(t):
+    return [x.strip() for x in t.replace('\n', ' ').split(';') if x.strip()]
+
+SPEC = {
+ 'spacemovie': [('Dune: Part Two', S("""Star Wars|a new hope|star wars a new hope; The Empire Strikes Back|empire strikes back; Return of the Jedi; The Phantom Menace|phantom menace; Attack of the Clones; Revenge of the Sith; The Force Awakens|force awakens; The Last Jedi|last jedi;
+    The Rise of Skywalker|rise of skywalker; Rogue One|rogue one: a star wars story; Solo|solo: a star wars story; E.T. the Extra-Terrestrial|et|e.t.; Alien; Aliens; Alien 3|alien³; Alien Resurrection|alien: resurrection; Prometheus; Alien: Covenant|alien covenant;
+    Alien: Romulus|alien romulus; Predator; Predator 2; Predators; The Predator; Prey; Predator: Badlands|predator badlands; Alien vs. Predator|avp|alien vs predator; Aliens vs. Predator: Requiem|avp requiem; Apollo 13; Interstellar; Gravity; The Martian|martian;
+    2001: A Space Odyssey|2001|2001 a space odyssey; 2010: The Year We Make Contact|2010; Close Encounters of the Third Kind|close encounters; Independence Day; Independence Day: Resurgence|independence day resurgence; Men in Black|mib; Men in Black II|men in black 2;
+    Men in Black 3; Men in Black: International|men in black international; Guardians of the Galaxy; Guardians of the Galaxy Vol. 2|guardians of the galaxy 2; Guardians of the Galaxy Vol. 3|guardians of the galaxy 3; Avatar; Avatar: The Way of Water|avatar 2|the way of water;
+    Avatar: Fire and Ash|avatar 3|fire and ash; Arrival; Contact; Armageddon; Deep Impact; War of the Worlds|the war of the worlds; Signs; District 9; Mars Attacks!|mars attacks; Spaceballs; Galaxy Quest; The Fifth Element|fifth element; Total Recall;
+    Starship Troopers; Star Trek; Star Trek Into Darkness|into darkness; Star Trek Beyond; Star Trek: The Motion Picture|star trek the motion picture; Star Trek II: The Wrath of Khan|wrath of khan|the wrath of khan; Star Trek III: The Search for Spock|search for spock;
+    Star Trek IV: The Voyage Home|the voyage home|voyage home; Star Trek V: The Final Frontier|the final frontier; Star Trek VI: The Undiscovered Country|undiscovered country; Star Trek Generations|generations; Star Trek: First Contact|first contact;
+    Star Trek: Insurrection|insurrection; Star Trek: Nemesis|nemesis; WALL-E|wall-e|walle|wall e; Lightyear; Treasure Planet; Titan A.E.|titan ae; Lilo & Stitch|lilo and stitch; Chicken Little; Monsters vs. Aliens|monsters vs aliens;
+    Planet 51; Home; Megamind; Escape from Planet Earth; Space Chimps; Fly Me to the Moon; Zathura|zathura: a space adventure; Space Jam; Space Jam: A New Legacy|space jam 2; Muppets from Space; Jimmy Neutron: Boy Genius|jimmy neutron;
+    The Iron Giant|iron giant; Elio; Over the Moon; Strange World; Mars Needs Moms; Flight of the Navigator; Explorers; SpaceCamp|space camp; The Last Starfighter|last starfighter; Batteries Not Included|*batteries not included;
+    Cocoon; Cocoon: The Return|cocoon the return; Starman; Enemy Mine; Dune|dune 1984|dune part one; Flash Gordon; Barbarella; Buck Rogers in the 25th Century|buck rogers; Battle Beyond the Stars; The Black Hole|black hole; Moonraker; Outland; Silent Running;
+    Dark Star; Solaris; Planet of the Apes; Forbidden Planet; The Day the Earth Stood Still|day the earth stood still; Invasion of the Body Snatchers; Body Snatchers; The Invasion; The Thing; The Thing from Another World|thing from another world;
+    It Came from Outer Space; This Island Earth; Earth vs. the Flying Saucers|earth vs the flying saucers; Invaders from Mars; The Blob|blob; Plan 9 from Outer Space|plan 9; Destination Moon; When Worlds Collide; A Trip to the Moon|le voyage dans la lune;
+    First Men in the Moon; Robinson Crusoe on Mars; Marooned; Countdown; Capricorn One; The Right Stuff|right stuff; First Man; Hidden Figures; October Sky; Apollo 11; For All Mankind; In the Shadow of the Moon; The Dish;
+    Space Cowboys; Mission to Mars; Red Planet; Ghosts of Mars|john carpenter's ghosts of mars; John Carter; Doom; Event Horizon; Sunshine; Moon; Pandorum; Supernova; Lost in Space; Wing Commander; Battlefield Earth; The Chronicles of Riddick|chronicles of riddick;
+    Pitch Black; Riddick; Serenity; Ender's Game|enders game; Jupiter Ascending; Valerian and the City of a Thousand Planets|valerian; Passengers; Life; Ad Astra; High Life; Aniara; Proxima; Lucy in the Sky; The Midnight Sky|midnight sky; Stowaway; Voyagers;
+    I.S.S.|iss; Spaceman; Slingshot; Mickey 17; Project Hail Mary; Moonfall; Geostorm; The Wandering Earth|wandering earth; The Wandering Earth 2|wandering earth 2; Salyut 7; The Space Between Us|space between us; Approaching the Unknown; Europa Report;
+    Apollo 18; The Last Days on Mars|last days on mars; Elysium; Oblivion; Edge of Tomorrow|live die repeat; Battle: Los Angeles|battle los angeles; Battleship; Skyline; Cowboys & Aliens|cowboys and aliens; Super 8; Paul; Attack the Block;
+    The World's End|worlds end; Nope; A Quiet Place; A Quiet Place Part II|a quiet place 2; A Quiet Place: Day One|a quiet place day one; Cloverfield; 10 Cloverfield Lane; The Cloverfield Paradox|cloverfield paradox; Annihilation; Under the Skin; Color Out of Space;
+    The Vast of Night|vast of night; No One Will Save You; Dark Skies; The Fourth Kind|fourth kind; Fire in the Sky; Communion; Knowing; The Forgotten; The Faculty|faculty; Species; Species II|species 2; Lifeforce; They Live; Critters; Critters 2;
+    Killer Klowns from Outer Space|killer klowns; Night of the Creeps; Slither; The Hidden|hidden; I Come in Peace|dark angel; Alien Nation; The Brother from Another Planet|brother from another planet; The Man Who Fell to Earth|man who fell to earth;
+    Earth Girls Are Easy; My Stepmother Is an Alien; Coneheads; Mac and Me; Howard the Duck; Spaced Invaders; Suburban Commando; Mom and Dad Save the World;
+    Morons from Outer Space; Bad Taste; Evolution; The Hitchhiker's Guide to the Galaxy|hitchhikers guide to the galaxy; Dude, Where's My Car?|dude wheres my car; What Planet Are You From?|what planet are you from; The Adventures of Pluto Nash|pluto nash;
+    Rocket Man|rocketman 1997; Space Station 76; Iron Sky; Zenon: Girl of the 21st Century|zenon; Stepsister from Planet Weird; Can of Worms; The Cat from Outer Space|cat from outer space;
+    Escape to Witch Mountain; Return from Witch Mountain; Race to Witch Mountain; Aliens in the Attic; Earth to Echo; Stitch! the Movie|stitch the movie; Leroy & Stitch|leroy and stitch; Superman; Man of Steel; Superman II|superman 2;
+    Thor; Thor: The Dark World|thor the dark world; Thor: Ragnarok|thor ragnarok; Thor: Love and Thunder|thor love and thunder; Captain Marvel; The Marvels|marvels; The Avengers|avengers; Avengers: Infinity War|infinity war; Avengers: Endgame|endgame;
+    Eternals; Green Lantern; Venom; Venom: The Last Dance|venom the last dance; Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer; The Fantastic Four: First Steps|fantastic four first steps; Transformers; Transformers: Revenge of the Fallen|revenge of the fallen;
+    Transformers: Dark of the Moon|dark of the moon; Transformers: Age of Extinction|age of extinction; Transformers: The Last Knight; Bumblebee; Transformers One; The Transformers: The Movie|transformers the movie; Power Rangers; The Super Mario Galaxy Movie|super mario galaxy movie;
+    Rebel Moon|rebel moon part one|rebel moon: part one – a child of fire; Rebel Moon – Part Two: The Scargiver|rebel moon part two; The Tomorrow War|tomorrow war; Beyond Skyline; Occupation; Extinction; The 5th Wave|5th wave|fifth wave; The Host; I Am Number Four;
+    The Darkest Hour|darkest hour; Monsters; Monsters: Dark Continent; Captive State; Rim of the World; Kin; Midnight Special; K-pax|k pax; The Astronaut's Wife|astronauts wife; The Astronaut Farmer|astronaut farmer;
+    The Arrival; Stargate; Stargate: Continuum; Stargate: The Ark of Truth; Krull; Ice Pirates|the ice pirates; Spacehunter: Adventures in the Forbidden Zone|spacehunter; Starcrash; Message from Space;
+    Saturn 3; Galaxina; Galaxy of Terror; Forbidden World; Queen of Outer Space; Abbott and Costello Go to Mars; Santa Claus Conquers the Martians; The Angry Red Planet|angry red planet;
+    Planet of the Vampires; It! The Terror from Beyond Space|it the terror from beyond space; Invasion of the Saucer Men; I Married a Monster from Outer Space; The Man from Planet X|man from planet x; Teenagers from Outer Space;
+    Cat-Women of the Moon|cat women of the moon; The Quatermass Xperiment|quatermass xperiment; Quatermass and the Pit; Village of the Damned; The Day of the Triffids|day of the triffids;
+    Fantastic Planet; Heavy Metal; Space Battleship Yamato; Cowboy Bebop: The Movie|cowboy bebop the movie; Galaxy Express 999; Interstella 5555; Redline;
+    The Little Prince|little prince; A Grand Day Out|wallace & gromit: a grand day out; A Shaun the Sheep Movie: Farmageddon|farmageddon; Pinocchio in Outer Space; The Jetsons: The Movie|jetsons the movie|jetsons: the movie; Space Dogs;
+    Ratchet & Clank|ratchet and clank; Buzz Lightyear of Star Command: The Adventure Begins|buzz lightyear of star command; Pokemon the Movie: Destiny Deoxys|destiny deoxys; Good Night Oppy|good night, oppy; Apollo 10 1/2|apollo 10½: a space age childhood|apollo 10 1/2: a space age childhood;
+    The Farthest|farthest; Apollo 13: Survival; Return to Space; The Last Man on the Moon|last man on the moon; Moonshot; Space Sweepers; The Moon; Gagarin: First in Space|gagarin first in space; Spacewalk|the spacewalker; The Challenge;
+    Sputnik; Ikarie XB-1|ikarie xb 1; Cargo; Prospect; Oxygen; 65; Chaos Walking; Cosmic Sin; Breach; After Earth; Lockout"""))],
+ 'hsmovie': [('Y2K', S("""The Breakfast Club|breakfast club; Mean Girls; Clueless; Ferris Bueller's Day Off|ferris bueller|ferris buellers day off; Grease; Grease 2; High School Musical; High School Musical 2; High School Musical 3: Senior Year|high school musical 3;
+    10 Things I Hate About You|ten things i hate about you; She's All That|shes all that; Superbad; American Pie; Napoleon Dynamite; Easy A; Fast Times at Ridgemont High|fast times; Dazed and Confused; Sixteen Candles|16 candles; Pretty in Pink;
+    Heathers; Carrie; Bring It On; Varsity Blues; Friday Night Lights; Remember the Titans; The Perks of Being a Wallflower|perks of being a wallflower; Juno; Booksmart; Lady Bird; The Edge of Seventeen|edge of seventeen; Love, Simon|love simon;
+    To All the Boys I've Loved Before|to all the boys ive loved before|to all the boys; The Kissing Booth|kissing booth; 21 Jump Street; Never Been Kissed; Can't Hardly Wait|cant hardly wait; Not Another Teen Movie; Election; Rushmore; Dead Poets Society;
+    Stand and Deliver; Lean on Me; Dangerous Minds; Freedom Writers; Coach Carter; Hoosiers; Blackboard Jungle; To Sir, with Love|to sir with love; Rebel Without a Cause; Back to the Future; Peggy Sue Got Married; 17 Again|seventeen again; Freaky Friday;
+    Freakier Friday; The Princess Diaries|princess diaries; A Cinderella Story|cinderella story; Another Cinderella Story; She's the Man|shes the man; John Tucker Must Die; The Duff|duff;
+    Jawbreaker; Drive Me Crazy; Get Over It; Whatever It Takes; A Walk to Remember|walk to remember; Save the Last Dance; Fame; Footloose; Hairspray; Cry-Baby|cry baby;
+    Bye Bye Birdie; The Prom|prom; Prom; Prom Night; Hello Mary Lou: Prom Night II|prom night 2; Scream; The Faculty|faculty; Disturbing Behavior;
+    The Craft|craft; Jennifer's Body|jennifers body; Ginger Snaps; Tragedy Girls; Detention; Freaky; Totally Killer; Fear Street Part One: 1994|fear street 1994|fear street; Fear Street: Prom Queen|fear street prom queen;
+    Christine; Class of 1984; Class of 1999; Class of Nuke 'Em High|class of nuke em high; Massacre at Central High; Slaughter High; Return to Horror High; Student Bodies; Teen Wolf; Teen Wolf Too;
+    Teen Witch; My Bodyguard; Three O'Clock High|three oclock high|3 o'clock high; Just One of the Guys; Can't Buy Me Love|cant buy me love; Some Kind of Wonderful; Weird Science; License to Drive; Say Anything...|say anything; Better Off Dead;
+    Lucas; Valley Girl; The Last American Virgin|last american virgin; Porky's|porkys; Private School; Risky Business; All the Right Moves; Vision Quest; Hiding Out; Plain Clothes; Summer School; Bill & Ted's Excellent Adventure|bill and ted's excellent adventure|bill and ted;
+    Pump Up the Volume; The Chocolate War|chocolate war; The Principal|principal; Teachers; The Substitute|substitute; 187|one eight seven; Light It Up; Cooley High;
+    House Party; Class Act; Love & Basketball|love and basketball; He Got Game; Hoop Dreams; O; Finding Forrester; Dope; The Hate U Give|hate u give; Moonlight; Bring It On: All or Nothing|bring it on all or nothing; Sugar & Spice|sugar and spice; Fired Up!|fired up;
+    The Hot Chick|hot chick; The New Guy|new guy; Orange County; Saved!|saved; The Girl Next Door|girl next door; Pretty Persuasion; Brick; Assassination of a High School President;
+    Charlie Bartlett; Rocket Science; Elephant; The Basketball Diaries|basketball diaries; Cruel Intentions; Wild Things;
+    The Rage: Carrie 2|carrie 2; Idle Hands; Final Destination; Cherry Falls; Teaching Mrs. Tingle|teaching mrs tingle;
+    Dick; Detroit Rock City; Outside Providence; I Love You, Beth Cooper|i love you beth cooper;
+    Project X; Blockers; Bottoms; Do Revenge; Senior Year; He's All That|hes all that; Tall Girl; Tall Girl 2; The Half of It|half of it; Alex Strangelove; Crush; Moxie; Work It;
+    Let It Snow; The Perfect Date|perfect date; Candy Jar; #Realityhigh|realityhigh|reality high; Dude; The Outcasts|outcasts; F the Prom; Paper Towns; The Spectacular Now|spectacular now; Me and Earl and the Dying Girl|me and earl; Dear Evan Hansen; Spontaneous; The Fallout|fallout; Plan B;
+    Incoming; Lisa Frankenstein; The Holdovers|holdovers; The Emperor's Club|emperors club; School Ties; Scent of a Woman;
+    A Separate Peace|separate peace; Goodbye, Mr. Chips|goodbye mr chips; Mr. Holland's Opus|mr hollands opus; Music of the Heart; The Ron Clark Story|ron clark story; Detachment; Chalk; Fist Fight; Hamlet 2; Cheaters; Bad Education;
+    October Sky; McFarland, USA|mcfarland usa|mcfarland; Radio; The Blind Side|blind side; When the Game Stands Tall;
+    Woodlawn; Facing the Giants; Undefeated; Wildcats; Johnny Be Good;
+    The Karate Kid|karate kid; Never Back Down; Only the Strong; Win Win; The First Time; The Miracle Season|miracle season; A Cinderella Story: Once Upon a Song|once upon a song; Geek Charming; Radio Rebel;
+    Lemonade Mouth; Zombies|z-o-m-b-i-e-s|disney zombies; Zombies 2|z-o-m-b-i-e-s 2; Zombies 3; Princess Protection Program;
+    Read It and Weep; Minutemen; How to Build a Better Boy; Bad Hair Day; Invisible Sister;
+    Sky High; Spider-Man: Homecoming|spiderman homecoming|homecoming; Spider-Man|spiderman; The Amazing Spider-Man|amazing spider-man;
+    Kick-Ass|kick ass; Chronicle; Power Rangers; I Am Number Four; Twilight; New Moon|the twilight saga: new moon; Eclipse|the twilight saga: eclipse; Vampire Academy; Vampires Suck; Beautiful Creatures;
+    The Craft: Legacy|the craft legacy; Buffy the Vampire Slayer; All Cheerleaders Die; The Loved Ones|loved ones; Unfriended;
+    Ma; Assassination Nation; The Bling Ring|bling ring; Donnie Darko;
+    Ghost World; Angus; Angus, Thongs and Perfect Snogging|angus thongs and perfect snogging; Wild Child; St. Trinian's|st trinians; The History Boys|history boys; Submarine; If....|if;
+    Gregory's Girl|gregorys girl; Sing Street; The Inbetweeners Movie|inbetweeners movie; Looking for Alibrandi; Battle Royale; Crows Zero; A Silent Voice|silent voice;
+    Your Name|your name.; The Girl Who Leapt Through Time|girl who leapt through time; 20th Century Girl; Sunny; Student of the Year;
+    Rock 'n' Roll High School|rock n roll high school|rock and roll high school; Over the Edge; The Outsiders|outsiders; Rumble Fish; My Science Project; Zapped!|zapped;
+    Secret Admirer; Mischief; Reckless; Tuff Turf; Girls Just Want to Have Fun; High School U.s.a.|high school usa;
+    Permanent Record; River's Edge|rivers edge; Class; Encino Man; My Boyfriend's Back|my boyfriends back; Romy and Michele's High School Reunion|romy and michele; High School High; Trojan War;
+    Pleasantville; The Virgin Suicides|virgin suicides; Crazy/Beautiful|crazy beautiful; Confessions of a Teenage Drama Queen; Bratz|bratz: the movie; Hannah Montana: The Movie|hannah montana the movie; Before I Fall; Struck by Lightning;
+    G.B.F.|gbf; Geography Club; Date and Switch; Premature; Barely Lethal; Expelled; Mean Girls 2; Mean Girls (2024)|mean girls 2024|mean girls musical; Heathers: The Musical|heathers the musical; Grease Live!|grease live; Prom Dates; Honor Society; Metal Lords; A Goofy Movie|goofy movie; Daria in 'is It College Yet?'|is it college yet;
+    Daria in 'Is It Fall Yet?'|is it fall yet; Kim Possible: So the Drama|so the drama"""))],
+}

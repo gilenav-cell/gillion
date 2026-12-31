@@ -1,0 +1,381 @@
+{
+"question": "Name a movie starring Tom Hanks (voice roles count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Forrest Gump",
+"value": 109889,
+"source": "Forrest_Gump"
+},
+{
+"answer": "Saving Private Ryan",
+"value": 119462,
+"source": "Saving_Private_Ryan"
+},
+{
+"answer": "Toy Story",
+"value": 102925,
+"source": "Toy_Story"
+},
+{
+"answer": "The Green Mile",
+"value": 96992,
+"source": "The_Green_Mile_(film)"
+},
+{
+"answer": "Cast Away",
+"value": 62127,
+"source": "Cast_Away"
+},
+{
+"answer": "Catch Me If You Can",
+"value": 103019,
+"source": "Catch_Me_If_You_Can"
+},
+{
+"answer": "Apollo 13",
+"value": 53852,
+"source": "Apollo_13_(film)"
+},
+{
+"answer": "The Terminal",
+"value": 67950,
+"source": "The_Terminal"
+},
+{
+"answer": "A League of Their Own",
+"value": 57342,
+"source": "A_League_of_Their_Own"
+},
+{
+"answer": "Toy Story 5",
+"value": 309251,
+"source": "Toy_Story_5"
+},
+{
+"answer": "The Da Vinci Code",
+"value": 52258,
+"source": "The_Da_Vinci_Code_(film)"
+},
+{
+"answer": "Philadelphia",
+"value": 44423,
+"source": "Philadelphia_(film)"
+},
+{
+"answer": "You've Got Mail",
+"value": 40731,
+"source": "You've_Got_Mail"
+},
+{
+"answer": "Sleepless in Seattle",
+"value": 39895,
+"source": "Sleepless_in_Seattle"
+},
+{
+"answer": "Big",
+"value": 32317,
+"source": "Big_(film)"
+},
+{
+"answer": "Sully",
+"value": 42819,
+"source": "Sully_(film)"
+},
+{
+"answer": "Elvis",
+"value": 39921,
+"source": "Elvis_(2022_film)"
+},
+{
+"answer": "Captain Phillips",
+"value": 39545,
+"source": "Captain_Phillips_(film)"
+},
+{
+"answer": "A Man Called Otto",
+"value": 48532,
+"source": "A_Man_Called_Otto"
+},
+{
+"answer": "Splash",
+"value": 31493,
+"source": "Splash_(film)"
+},
+{
+"answer": "The Polar Express",
+"value": 29573,
+"source": "The_Polar_Express_(film)"
+},
+{
+"answer": "Bridge of Spies",
+"value": 39890,
+"source": "Bridge_of_Spies_(film)"
+},
+{
+"answer": "Greyhound",
+"value": 43651,
+"source": "Greyhound_(film)"
+},
+{
+"answer": "The Post",
+"value": 40837,
+"source": "The_Post_(film)"
+},
+{
+"answer": "Toy Story 4",
+"value": 87449,
+"source": "Toy_Story_4"
+},
+{
+"answer": "Cloud Atlas",
+"value": 45360,
+"source": "Cloud_Atlas_(film)"
+},
+{
+"answer": "Toy Story 3",
+"value": 62823,
+"source": "Toy_Story_3"
+},
+{
+"answer": "Road to Perdition",
+"value": 31478,
+"source": "Road_to_Perdition"
+},
+{
+"answer": "The 'Burbs",
+"value": 30139,
+"source": "The_'Burbs"
+},
+{
+"answer": "Toy Story 2",
+"value": 52966,
+"source": "Toy_Story_2"
+},
+{
+"answer": "Angels & Demons",
+"value": 31124,
+"source": "Angels_&_Demons_(film)"
+},
+{
+"answer": "That Thing You Do!",
+"value": 23419,
+"source": "That_Thing_You_Do!"
+},
+{
+"answer": "Charlie Wilson's War",
+"value": 34376,
+"source": "Charlie_Wilson's_War_(film)"
+},
+{
+"answer": "Saving Mr. Banks",
+"value": 20852,
+"source": "Saving_Mr._Banks"
+},
+{
+"answer": "Turner & Hooch",
+"value": 10436,
+"source": "Turner_&_Hooch"
+},
+{
+"answer": "Cars",
+"value": 98643,
+"source": "Cars_(film)"
+},
+{
+"answer": "Asteroid City",
+"value": 38906,
+"source": "Asteroid_City"
+},
+{
+"answer": "Extremely Loud & Incredibly Close",
+"value": 10841,
+"source": "Extremely_Loud_&_Incredibly_Close_(film)"
+},
+{
+"answer": "The Phoenician Scheme",
+"value": 67220,
+"source": "The_Phoenician_Scheme"
+},
+{
+"answer": "Inferno",
+"value": 30969,
+"source": "Inferno_(2016_film)"
+},
+{
+"answer": "A Beautiful Day in the Neighborhood",
+"value": 19538,
+"source": "A_Beautiful_Day_in_the_Neighborhood"
+},
+{
+"answer": "Finch",
+"value": 16948,
+"source": "Finch_(film)"
+},
+{
+"answer": "News of the World",
+"value": 12358,
+"source": "News_of_the_World_(film)"
+},
+{
+"answer": "Pinocchio",
+"value": 30165,
+"source": "Pinocchio_(1940_film)"
+},
+{
+"answer": "The Ladykillers",
+"value": 17275,
+"source": "The_Ladykillers_(2004_film)"
+},
+{
+"answer": "The Money Pit",
+"value": 11876,
+"source": "The_Money_Pit"
+},
+{
+"answer": "Here",
+"value": 25040,
+"source": "Here_(2024_film)"
+},
+{
+"answer": "Toy Story of Terror!",
+"value": 4101,
+"source": "Toy_Story_of_Terror!"
+},
+{
+"answer": "Toy Story That Time Forgot",
+"value": 3730,
+"source": "Toy_Story_That_Time_Forgot"
+},
+{
+"answer": "Larry Crowne",
+"value": 11123,
+"source": "Larry_Crowne"
+},
+{
+"answer": "Joe Versus the Volcano",
+"value": 10315,
+"source": "Joe_Versus_the_Volcano"
+},
+{
+"answer": "Bachelor Party",
+"value": 7835,
+"source": "Bachelor_Party_(1984_film)"
+},
+{
+"answer": "The Bonfire of the Vanities",
+"value": 12840,
+"source": "The_Bonfire_of_the_Vanities_(film)"
+},
+{
+"answer": "Borat Subsequent Moviefilm",
+"value": 30808,
+"source": "Borat_Subsequent_Moviefilm"
+},
+{
+"answer": "The Simpsons Movie",
+"value": 29707,
+"source": "The_Simpsons_Movie"
+},
+{
+"answer": "Radio Flyer",
+"value": 25191,
+"source": "Radio_Flyer_(film)"
+},
+{
+"answer": "The Circle",
+"value": 14559,
+"source": "The_Circle_(2017_film)"
+},
+{
+"answer": "Dragnet",
+"value": 6923,
+"source": "Dragnet_(1987_film)"
+},
+{
+"answer": "Nothing in Common",
+"value": 6324,
+"source": "Nothing_in_Common"
+},
+{
+"answer": "Freaky Tales",
+"value": 15394,
+"source": "Freaky_Tales_(film)"
+},
+{
+"answer": "A Hologram for the King",
+"value": 7826,
+"source": "A_Hologram_for_the_King_(film)"
+},
+{
+"answer": "Volunteers",
+"value": 4394,
+"source": "Volunteers_(1985_film)"
+},
+{
+"answer": "Punchline",
+"value": 3864,
+"source": "Punchline_(film)"
+},
+{
+"answer": "Ithaca",
+"value": 5203,
+"source": "Ithaca_(film)"
+},
+{
+"answer": "He Knows You're Alone",
+"value": 4548,
+"source": "He_Knows_You're_Alone"
+},
+{
+"answer": "The Man with One Red Shoe",
+"value": 3695,
+"source": "The_Man_with_One_Red_Shoe"
+},
+{
+"answer": "The Great Buck Howard",
+"value": 3222,
+"source": "The_Great_Buck_Howard"
+},
+{
+"answer": "Mazes and Monsters",
+"value": 3775,
+"source": "Mazes_and_Monsters"
+},
+{
+"answer": "Every Time We Say Goodbye",
+"value": 2196,
+"source": "Every_Time_We_Say_Goodbye_(film)"
+},
+{
+"answer": "Elvis Has Left the Building",
+"value": 1489,
+"source": "Elvis_Has_Left_the_Building"
+},
+{
+"answer": "The Celluloid Closet",
+"value": 2786,
+"source": "The_Celluloid_Closet_(film)"
+},
+{
+"answer": "Magnificent Desolation: Walking on the Moon 3D",
+"value": 1525,
+"source": "Magnificent_Desolation:_Walking_on_the_Moon_3D"
+},
+{
+"answer": "The David S. Pumpkins Halloween Special",
+"value": 708,
+"source": "The_David_S._Pumpkins_Halloween_Special"
+},
+{
+"answer": "Return with Honor",
+"value": 413,
+"source": "Return_with_Honor"
+},
+{
+"answer": "Shooting War",
+"value": 53,
+"source": "Shooting_War"
+}
+]
+}

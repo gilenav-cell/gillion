@@ -1,0 +1,2576 @@
+{
+"question": "Name a famous stadium, arena, ballpark or racetrack",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Madison Square Garden",
+"value": 45070,
+"source": "Madison_Square_Garden"
+},
+{
+"answer": "Wrigley Field",
+"value": 31437,
+"source": "Wrigley_Field"
+},
+{
+"answer": "Fenway Park",
+"value": 27584,
+"source": "Fenway_Park"
+},
+{
+"answer": "Yankee Stadium",
+"value": 29045,
+"source": "Yankee_Stadium"
+},
+{
+"answer": "AT&T Stadium",
+"value": 27166,
+"source": "AT&T_Stadium"
+},
+{
+"answer": "Rose Bowl",
+"value": 20712,
+"source": "Rose_Bowl_(stadium)"
+},
+{
+"answer": "Dodger Stadium",
+"value": 25137,
+"source": "Dodger_Stadium"
+},
+{
+"answer": "SoFi Stadium",
+"value": 41834,
+"source": "SoFi_Stadium"
+},
+{
+"answer": "Soldier Field",
+"value": 28723,
+"source": "Soldier_Field"
+},
+{
+"answer": "Wembley Stadium",
+"value": 56623,
+"source": "Wembley_Stadium"
+},
+{
+"answer": "MetLife Stadium",
+"value": 36520,
+"source": "MetLife_Stadium"
+},
+{
+"answer": "Superdome",
+"value": 18090,
+"source": "Caesars_Superdome"
+},
+{
+"answer": "The Colosseum",
+"value": 90619,
+"source": "Colosseum"
+},
+{
+"answer": "Staples Center",
+"value": 24878,
+"source": "Crypto.com_Arena"
+},
+{
+"answer": "Lambeau Field",
+"value": 12452,
+"source": "Lambeau_Field"
+},
+{
+"answer": "Daytona International Speedway",
+"value": 13439,
+"source": "Daytona_International_Speedway"
+},
+{
+"answer": "Camden Yards",
+"value": 13667,
+"source": "Oriole_Park_at_Camden_Yards"
+},
+{
+"answer": "Arrowhead Stadium",
+"value": 13843,
+"source": "Arrowhead_Stadium"
+},
+{
+"answer": "Indianapolis Motor Speedway",
+"value": 15427,
+"source": "Indianapolis_Motor_Speedway"
+},
+{
+"answer": "Michigan Stadium",
+"value": 15935,
+"source": "Michigan_Stadium"
+},
+{
+"answer": "Gillette Stadium",
+"value": 19141,
+"source": "Gillette_Stadium"
+},
+{
+"answer": "Barclays Center",
+"value": 20098,
+"source": "Barclays_Center"
+},
+{
+"answer": "Allegiant Stadium",
+"value": 20709,
+"source": "Allegiant_Stadium"
+},
+{
+"answer": "FedExField",
+"value": 12725,
+"source": "Northwest_Stadium"
+},
+{
+"answer": "Mercedes-Benz Stadium",
+"value": 17119,
+"source": "Mercedes-Benz_Stadium"
+},
+{
+"answer": "Astrodome",
+"value": 16177,
+"source": "Astrodome"
+},
+{
+"answer": "TD Garden",
+"value": 12934,
+"source": "TD_Garden"
+},
+{
+"answer": "Citi Field",
+"value": 17313,
+"source": "Citi_Field"
+},
+{
+"answer": "Candlestick Park",
+"value": 16550,
+"source": "Candlestick_Park"
+},
+{
+"answer": "Oracle Park",
+"value": 14698,
+"source": "Oracle_Park"
+},
+{
+"answer": "Hard Rock Stadium",
+"value": 24205,
+"source": "Hard_Rock_Stadium"
+},
+{
+"answer": "United Center",
+"value": 11178,
+"source": "United_Center"
+},
+{
+"answer": "U.S. Bank Stadium",
+"value": 18902,
+"source": "U.S._Bank_Stadium"
+},
+{
+"answer": "Death Valley",
+"value": 44438,
+"source": "Death_Valley"
+},
+{
+"answer": "Lincoln Financial Field",
+"value": 11339,
+"source": "Lincoln_Financial_Field"
+},
+{
+"answer": "Lumen Field",
+"value": 18623,
+"source": "Lumen_Field"
+},
+{
+"answer": "Levi's Stadium",
+"value": 17650,
+"source": "Levi's_Stadium"
+},
+{
+"answer": "Capital One Arena",
+"value": 9130,
+"source": "Capital_One_Arena"
+},
+{
+"answer": "Lucas Oil Stadium",
+"value": 11787,
+"source": "Lucas_Oil_Stadium"
+},
+{
+"answer": "Heinz Field",
+"value": 11362,
+"source": "Acrisure_Stadium"
+},
+{
+"answer": "Camp Nou",
+"value": 42692,
+"source": "Camp_Nou"
+},
+{
+"answer": "Petco Park",
+"value": 10341,
+"source": "Petco_Park"
+},
+{
+"answer": "Nationals Park",
+"value": 7752,
+"source": "Nationals_Park"
+},
+{
+"answer": "Santiago Bernabéu",
+"value": 35065,
+"source": "Bernabéu_(stadium)"
+},
+{
+"answer": "Old Trafford",
+"value": 28431,
+"source": "Old_Trafford"
+},
+{
+"answer": "Ohio Stadium",
+"value": 12234,
+"source": "Ohio_Stadium"
+},
+{
+"answer": "Truist Park",
+"value": 9906,
+"source": "Truist_Park"
+},
+{
+"answer": "M&T Bank Stadium",
+"value": 8108,
+"source": "M&T_Bank_Stadium"
+},
+{
+"answer": "Raymond James Stadium",
+"value": 10981,
+"source": "Raymond_James_Stadium"
+},
+{
+"answer": "Coors Field",
+"value": 9115,
+"source": "Coors_Field"
+},
+{
+"answer": "Anfield",
+"value": 24617,
+"source": "Anfield"
+},
+{
+"answer": "Busch Stadium",
+"value": 9176,
+"source": "Busch_Stadium"
+},
+{
+"answer": "RFK Stadium",
+"value": 14551,
+"source": "Robert_F._Kennedy_Memorial_Stadium"
+},
+{
+"answer": "Maracanã",
+"value": 20119,
+"source": "Maracanã_Stadium"
+},
+{
+"answer": "Rogers Centre",
+"value": 26464,
+"source": "Rogers_Centre"
+},
+{
+"answer": "Bank of America Stadium",
+"value": 9454,
+"source": "Bank_of_America_Stadium"
+},
+{
+"answer": "Citizens Bank Park",
+"value": 8245,
+"source": "Citizens_Bank_Park"
+},
+{
+"answer": "Wells Fargo Center",
+"value": 19156,
+"source": "Xfinity_Mobile_Arena"
+},
+{
+"answer": "Beaver Stadium",
+"value": 10028,
+"source": "Beaver_Stadium"
+},
+{
+"answer": "PNC Park",
+"value": 7382,
+"source": "PNC_Park"
+},
+{
+"answer": "Tropicana Field",
+"value": 20694,
+"source": "Tropicana_Field"
+},
+{
+"answer": "The Forum",
+"value": 17068,
+"source": "Kia_Forum"
+},
+{
+"answer": "Minute Maid Park",
+"value": 20793,
+"source": "Daikin_Park"
+},
+{
+"answer": "Chase Center",
+"value": 13907,
+"source": "Chase_Center"
+},
+{
+"answer": "Highmark Stadium",
+"value": 44535,
+"source": "Highmark_Stadium"
+},
+{
+"answer": "Churchill Downs",
+"value": 4390,
+"source": "Churchill_Downs"
+},
+{
+"answer": "Neyland Stadium",
+"value": 8144,
+"source": "Neyland_Stadium"
+},
+{
+"answer": "Field of Dreams",
+"value": null,
+"source": null
+},
+{
+"answer": "Estadio Azteca",
+"value": 50749,
+"source": "Estadio_Azteca"
+},
+{
+"answer": "Metropolitano Stadium",
+"value": 49963,
+"source": "Metropolitano_Stadium"
+},
+{
+"answer": "Nürburgring",
+"value": 34074,
+"source": "Nürburgring"
+},
+{
+"answer": "Tottenham Hotspur Stadium",
+"value": 31880,
+"source": "Tottenham_Hotspur_Stadium"
+},
+{
+"answer": "Lane Stadium",
+"value": 3025,
+"source": "Lane_Stadium"
+},
+{
+"answer": "State Farm Stadium",
+"value": 17794,
+"source": "State_Farm_Stadium"
+},
+{
+"answer": "Narendra Modi Stadium",
+"value": 28921,
+"source": "Narendra_Modi_Stadium"
+},
+{
+"answer": "NRG Stadium",
+"value": 17525,
+"source": "Reliant_Stadium"
+},
+{
+"answer": "Selhurst Park",
+"value": 26677,
+"source": "Selhurst_Park"
+},
+{
+"answer": "Principality Stadium",
+"value": 25590,
+"source": "Millennium_Stadium"
+},
+{
+"answer": "Etihad Stadium",
+"value": 24771,
+"source": "Etihad_Stadium"
+},
+{
+"answer": "Villa Park",
+"value": 24486,
+"source": "Villa_Park"
+},
+{
+"answer": "Angel Stadium",
+"value": 14913,
+"source": "Angel_Stadium"
+},
+{
+"answer": "Mile High Stadium",
+"value": 5945,
+"source": "Mile_High_Stadium"
+},
+{
+"answer": "London Stadium",
+"value": 24373,
+"source": "London_Stadium"
+},
+{
+"answer": "Bryant-Denny Stadium",
+"value": 7138,
+"source": "Bryant–Denny_Stadium"
+},
+{
+"answer": "Globe Life Field",
+"value": 12859,
+"source": "Globe_Life_Field"
+},
+{
+"answer": "Comiskey Park",
+"value": 11531,
+"source": "Comiskey_Park"
+},
+{
+"answer": "Rungrado 1st of May Stadium",
+"value": 18793,
+"source": "Rungrado_1st_of_May_Stadium"
+},
+{
+"answer": "Oakland Coliseum",
+"value": 18173,
+"source": "Oakland_Coliseum"
+},
+{
+"answer": "Notre Dame Stadium",
+"value": 6152,
+"source": "Notre_Dame_Stadium"
+},
+{
+"answer": "Scott Stadium",
+"value": 3255,
+"source": "Scott_Stadium"
+},
+{
+"answer": "Stade de France",
+"value": 16683,
+"source": "Stade_de_France"
+},
+{
+"answer": "Racecourse Ground",
+"value": 16517,
+"source": "Racecourse_Ground"
+},
+{
+"answer": "Circus Maximus",
+"value": 16401,
+"source": "Circus_Maximus"
+},
+{
+"answer": "Gtech Community Stadium",
+"value": 16317,
+"source": "Brentford_Community_Stadium"
+},
+{
+"answer": "T-Mobile Park",
+"value": 11674,
+"source": "T-Mobile_Park"
+},
+{
+"answer": "Stadium Australia",
+"value": 15574,
+"source": "Stadium_Australia"
+},
+{
+"answer": "KeyArena",
+"value": null,
+"source": null
+},
+{
+"answer": "Sutter Health Park",
+"value": 15552,
+"source": "Sutter_Health_Park"
+},
+{
+"answer": "Silverstone",
+"value": 15525,
+"source": "Silverstone_Circuit"
+},
+{
+"answer": "Spa-Francorchamps",
+"value": 15411,
+"source": "Circuit_de_Spa-Francorchamps"
+},
+{
+"answer": "Monza",
+"value": 15198,
+"source": "Monza_Circuit"
+},
+{
+"answer": "Craven Cottage",
+"value": 15094,
+"source": "Craven_Cottage"
+},
+{
+"answer": "Parc des Princes",
+"value": 15020,
+"source": "Parc_des_Princes"
+},
+{
+"answer": "Goodison Park",
+"value": 14823,
+"source": "Goodison_Park"
+},
+{
+"answer": "Stadio Olimpico",
+"value": 14799,
+"source": "Stadio_Olimpico"
+},
+{
+"answer": "Intuit Dome",
+"value": 24971,
+"source": "Intuit_Dome"
+},
+{
+"answer": "Amex Stadium",
+"value": 14316,
+"source": "Falmer_Stadium"
+},
+{
+"answer": "Panathenaic Stadium",
+"value": 14085,
+"source": "Panathenaic_Stadium"
+},
+{
+"answer": "American Family Field",
+"value": 11534,
+"source": "American_Family_Field"
+},
+{
+"answer": "Vitality Stadium",
+"value": 13987,
+"source": "Dean_Court"
+},
+{
+"answer": "Hampden Park",
+"value": 13800,
+"source": "Hampden_Park"
+},
+{
+"answer": "El Monumental",
+"value": 13670,
+"source": "Estadio_Monumental_(Buenos_Aires)"
+},
+{
+"answer": "Marvel Stadium",
+"value": 13237,
+"source": "Docklands_Stadium"
+},
+{
+"answer": "Signal Iduna Park",
+"value": 13000,
+"source": "Westfalenstadion"
+},
+{
+"answer": "The Swamp",
+"value": 5909,
+"source": "Ben_Hill_Griffin_Stadium"
+},
+{
+"answer": "Olympic Stadium",
+"value": 12895,
+"source": "Olympic_Stadium_(Montreal)"
+},
+{
+"answer": "FNB Stadium",
+"value": 12605,
+"source": "FNB_Stadium"
+},
+{
+"answer": "Aviva Stadium",
+"value": 12568,
+"source": "Aviva_Stadium"
+},
+{
+"answer": "Allianz Arena",
+"value": 30602,
+"source": "Allianz_Arena"
+},
+{
+"answer": "San Siro",
+"value": 31469,
+"source": "San_Siro"
+},
+{
+"answer": "Twickenham",
+"value": 12386,
+"source": "Twickenham_Stadium"
+},
+{
+"answer": "Portman Road",
+"value": 12298,
+"source": "Portman_Road"
+},
+{
+"answer": "Stamford Bridge",
+"value": 33051,
+"source": "Stamford_Bridge_(stadium)"
+},
+{
+"answer": "St James' Park",
+"value": 12297,
+"source": "St_James'_Park"
+},
+{
+"answer": "Stadium of Light",
+"value": 12255,
+"source": "Stadium_of_Light"
+},
+{
+"answer": "Polo Grounds",
+"value": 23039,
+"source": "Polo_Grounds"
+},
+{
+"answer": "Celtic Park",
+"value": 11864,
+"source": "Celtic_Park"
+},
+{
+"answer": "Talladega",
+"value": 6619,
+"source": "Talladega_Superspeedway"
+},
+{
+"answer": "Juventus Stadium",
+"value": 11846,
+"source": "Juventus_Stadium"
+},
+{
+"answer": "Hillsborough",
+"value": 11758,
+"source": "Hillsborough_Stadium"
+},
+{
+"answer": "Arthur Ashe Stadium",
+"value": 7619,
+"source": "Arthur_Ashe_Stadium"
+},
+{
+"answer": "Emirates Stadium",
+"value": 30132,
+"source": "Emirates_Stadium"
+},
+{
+"answer": "Rams Park",
+"value": 11749,
+"source": "Rams_Park"
+},
+{
+"answer": "Augusta National",
+"value": 11632,
+"source": "Augusta_National_Golf_Club"
+},
+{
+"answer": "Qualcomm Stadium",
+"value": 11611,
+"source": "San_Diego_Stadium"
+},
+{
+"answer": "Pimlico",
+"value": 6545,
+"source": "Pimlico"
+},
+{
+"answer": "Croke Park",
+"value": 11610,
+"source": "Croke_Park"
+},
+{
+"answer": "Comerica Park",
+"value": 8660,
+"source": "Comerica_Park"
+},
+{
+"answer": "Little Caesars Arena",
+"value": 13732,
+"source": "Little_Caesars_Arena"
+},
+{
+"answer": "Johan Cruyff Arena",
+"value": 11565,
+"source": "Johan_Cruyff_Arena"
+},
+{
+"answer": "White Hart Lane",
+"value": 11548,
+"source": "White_Hart_Lane"
+},
+{
+"answer": "Climate Pledge Arena",
+"value": 15770,
+"source": "Climate_Pledge_Arena"
+},
+{
+"answer": "Tokyo Dome",
+"value": 11531,
+"source": "Tokyo_Dome"
+},
+{
+"answer": "Estádio da Luz",
+"value": 11529,
+"source": "Estádio_da_Luz"
+},
+{
+"answer": "Target Field",
+"value": 8395,
+"source": "Target_Field"
+},
+{
+"answer": "Kauffman Stadium",
+"value": 7792,
+"source": "Kauffman_Stadium"
+},
+{
+"answer": "Chase Field",
+"value": 9296,
+"source": "Chase_Field"
+},
+{
+"answer": "Laguna Seca",
+"value": 10993,
+"source": "Laguna_Seca"
+},
+{
+"answer": "Highbury",
+"value": 10952,
+"source": "Arsenal_Stadium"
+},
+{
+"answer": "Cotton Bowl",
+"value": 10926,
+"source": "Cotton_Bowl_(stadium)"
+},
+{
+"answer": "Imola",
+"value": 10884,
+"source": "Imola_Circuit"
+},
+{
+"answer": "Ibrox",
+"value": 10847,
+"source": "Ibrox_Stadium"
+},
+{
+"answer": "Progressive Field",
+"value": 7874,
+"source": "Progressive_Field"
+},
+{
+"answer": "La Bombonera",
+"value": 10795,
+"source": "La_Bombonera"
+},
+{
+"answer": "Footprint Center",
+"value": 10737,
+"source": "Mortgage_Matchup_Center"
+},
+{
+"answer": "Circuit de Monaco",
+"value": 10708,
+"source": "Circuit_de_Monaco"
+},
+{
+"answer": "City Ground",
+"value": 10691,
+"source": "City_Ground"
+},
+{
+"answer": "UBS Arena",
+"value": 10680,
+"source": "UBS_Arena"
+},
+{
+"answer": "Şükrü Saracoğlu Stadium",
+"value": 10584,
+"source": "Şükrü_Saracoğlu_Stadium"
+},
+{
+"answer": "Huntington Bank Field",
+"value": 10575,
+"source": "Huntington_Bank_Field"
+},
+{
+"answer": "Elland Road",
+"value": 10503,
+"source": "Elland_Road"
+},
+{
+"answer": "Melbourne Cricket Ground",
+"value": 19210,
+"source": "Melbourne_Cricket_Ground"
+},
+{
+"answer": "EverBank Stadium",
+"value": 10493,
+"source": "EverBank_Stadium"
+},
+{
+"answer": "Cameron Indoor Stadium",
+"value": 1531,
+"source": "Cameron_Indoor_Stadium"
+},
+{
+"answer": "Delta Center",
+"value": 10478,
+"source": "Delta_Center"
+},
+{
+"answer": "St Andrews",
+"value": 10381,
+"source": "Old_Course_at_St_Andrews"
+},
+{
+"answer": "Scotiabank Saddledome",
+"value": 10356,
+"source": "Scotiabank_Saddledome"
+},
+{
+"answer": "Hippodrome of Constantinople",
+"value": 10347,
+"source": "Hippodrome_of_Constantinople"
+},
+{
+"answer": "Snapdragon Stadium",
+"value": 10339,
+"source": "Snapdragon_Stadium"
+},
+{
+"answer": "BMO Stadium",
+"value": 10325,
+"source": "BMO_Stadium"
+},
+{
+"answer": "State Farm Arena",
+"value": 10243,
+"source": "State_Farm_Arena"
+},
+{
+"answer": "Brands Hatch",
+"value": 10159,
+"source": "Brands_Hatch"
+},
+{
+"answer": "Bristol Motor Speedway",
+"value": 5454,
+"source": "Bristol_Motor_Speedway"
+},
+{
+"answer": "Circuit of the Americas",
+"value": 9943,
+"source": "Circuit_of_the_Americas"
+},
+{
+"answer": "The Den",
+"value": 9910,
+"source": "The_Den"
+},
+{
+"answer": "Prudential Center",
+"value": 9884,
+"source": "Prudential_Center"
+},
+{
+"answer": "Lord's",
+"value": 9877,
+"source": "Lord's"
+},
+{
+"answer": "Deutsche Bank Park",
+"value": 9821,
+"source": "Waldstadion_(Frankfurt)"
+},
+{
+"answer": "Loftus Road",
+"value": 9782,
+"source": "Loftus_Road"
+},
+{
+"answer": "Kyle Field",
+"value": 9445,
+"source": "Kyle_Field"
+},
+{
+"answer": "loanDepot Park",
+"value": 9652,
+"source": "LoanDepot_Park"
+},
+{
+"answer": "Scotiabank Arena",
+"value": 12395,
+"source": "Scotiabank_Arena"
+},
+{
+"answer": "Friends Arena",
+"value": 9594,
+"source": "Nationalarenan"
+},
+{
+"answer": "Atatürk Olympic Stadium",
+"value": 9576,
+"source": "Atatürk_Olympic_Stadium"
+},
+{
+"answer": "Gainbridge Fieldhouse",
+"value": 9515,
+"source": "Gainbridge_Fieldhouse"
+},
+{
+"answer": "Shibe Park",
+"value": 9356,
+"source": "Shibe_Park"
+},
+{
+"answer": "Estadio Centenario",
+"value": 9328,
+"source": "Estadio_Centenario"
+},
+{
+"answer": "Belmont Park",
+"value": 5335,
+"source": "Belmont_Park"
+},
+{
+"answer": "Kaseya Center",
+"value": 10835,
+"source": "Kaseya_Center"
+},
+{
+"answer": "Mestalla",
+"value": 9265,
+"source": "Mestalla_Stadium"
+},
+{
+"answer": "Ebbets Field",
+"value": 12191,
+"source": "Ebbets_Field"
+},
+{
+"answer": "Circuit de la Sarthe",
+"value": 9060,
+"source": "Circuit_de_la_Sarthe"
+},
+{
+"answer": "Chase Stadium",
+"value": 8924,
+"source": "Inter_Miami_CF_Stadium"
+},
+{
+"answer": "Arena di Verona",
+"value": 8861,
+"source": "Verona_Arena"
+},
+{
+"answer": "Edward Jones Dome",
+"value": 8844,
+"source": "The_Dome_at_America's_Center"
+},
+{
+"answer": "Hockenheimring",
+"value": 8727,
+"source": "Hockenheimring"
+},
+{
+"answer": "T-Mobile Arena",
+"value": 9793,
+"source": "T-Mobile_Arena"
+},
+{
+"answer": "Camping World Stadium",
+"value": 8636,
+"source": "Camping_World_Stadium"
+},
+{
+"answer": "Honda Center",
+"value": 8558,
+"source": "Honda_Center"
+},
+{
+"answer": "Salt Lake Stadium",
+"value": 8439,
+"source": "Salt_Lake_Stadium"
+},
+{
+"answer": "Ford Field",
+"value": 8122,
+"source": "Ford_Field"
+},
+{
+"answer": "Japan National Stadium",
+"value": 8386,
+"source": "Japan_National_Stadium"
+},
+{
+"answer": "Watkins Glen International",
+"value": 8368,
+"source": "Watkins_Glen_International"
+},
+{
+"answer": "Groupama Stadium",
+"value": 8302,
+"source": "Parc_Olympique_Lyonnais"
+},
+{
+"answer": "Great American Ball Park",
+"value": 6366,
+"source": "Great_American_Ball_Park"
+},
+{
+"answer": "Alamodome",
+"value": 8238,
+"source": "Alamodome"
+},
+{
+"answer": "Estadi Olímpic Lluís Companys",
+"value": 8233,
+"source": "Estadi_Olímpic_Lluís_Companys"
+},
+{
+"answer": "Saratoga Race Course",
+"value": 8206,
+"source": "Saratoga_Race_Course"
+},
+{
+"answer": "Stadio Diego Armando Maradona",
+"value": 8193,
+"source": "Stadio_Diego_Armando_Maradona"
+},
+{
+"answer": "King Power Stadium",
+"value": 8191,
+"source": "King_Power_Stadium"
+},
+{
+"answer": "The Oval",
+"value": 8101,
+"source": "The_Oval"
+},
+{
+"answer": "Moda Center",
+"value": 8086,
+"source": "Moda_Center"
+},
+{
+"answer": "Veltins-Arena",
+"value": 8082,
+"source": "Arena_AufSchalke"
+},
+{
+"answer": "Capital Centre",
+"value": null,
+"source": null
+},
+{
+"answer": "Rupp Arena",
+"value": 3364,
+"source": "Rupp_Arena"
+},
+{
+"answer": "Meadowlands Arena",
+"value": 7976,
+"source": "Meadowlands_Arena"
+},
+{
+"answer": "Aloha Stadium",
+"value": 7915,
+"source": "Aloha_Stadium"
+},
+{
+"answer": "Stade Vélodrome",
+"value": 7877,
+"source": "Stade_Vélodrome"
+},
+{
+"answer": "Martinsville Speedway",
+"value": 3915,
+"source": "Martinsville_Speedway"
+},
+{
+"answer": "Dignity Health Sports Park",
+"value": 7865,
+"source": "Dignity_Health_Sports_Park"
+},
+{
+"answer": "Nippon Budokan",
+"value": 7748,
+"source": "Nippon_Budokan"
+},
+{
+"answer": "Nassau Coliseum",
+"value": 7675,
+"source": "Nassau_Coliseum"
+},
+{
+"answer": "San Mamés",
+"value": 7627,
+"source": "San_Mamés_Stadium_(2013)"
+},
+{
+"answer": "Optus Stadium",
+"value": 7616,
+"source": "Perth_Stadium"
+},
+{
+"answer": "Luzhniki Stadium",
+"value": 7598,
+"source": "Luzhniki_Stadium"
+},
+{
+"answer": "Amalie Arena",
+"value": 7513,
+"source": "Benchmark_International_Arena"
+},
+{
+"answer": "Estádio José Alvalade",
+"value": 7438,
+"source": "Estádio_José_Alvalade"
+},
+{
+"answer": "Audi Field",
+"value": 7424,
+"source": "Audi_Field"
+},
+{
+"answer": "Stadion Narodowy",
+"value": 7415,
+"source": "Stadion_Narodowy"
+},
+{
+"answer": "King Baudouin Stadium",
+"value": 7233,
+"source": "King_Baudouin_Stadium"
+},
+{
+"answer": "Suncorp Stadium",
+"value": 7196,
+"source": "Lang_Park"
+},
+{
+"answer": "Amerant Bank Arena",
+"value": 7148,
+"source": "Amerant_Bank_Arena"
+},
+{
+"answer": "Rocket Arena",
+"value": 7138,
+"source": "Rocket_Arena"
+},
+{
+"answer": "Cardiff City Stadium",
+"value": 7103,
+"source": "Cardiff_City_Stadium"
+},
+{
+"answer": "Rogers Arena",
+"value": 7096,
+"source": "Rogers_Arena"
+},
+{
+"answer": "Puskás Aréna",
+"value": 7071,
+"source": "Puskás_Aréna"
+},
+{
+"answer": "Stade Louis II",
+"value": 7037,
+"source": "Stade_Louis_II"
+},
+{
+"answer": "Ball Arena",
+"value": 7795,
+"source": "Ball_Arena"
+},
+{
+"answer": "Bukit Jalil National Stadium",
+"value": 7026,
+"source": "Bukit_Jalil_National_Stadium"
+},
+{
+"answer": "Target Center",
+"value": 7015,
+"source": "Target_Center"
+},
+{
+"answer": "Kia Center",
+"value": 6982,
+"source": "Kia_Center"
+},
+{
+"answer": "Road America",
+"value": 6979,
+"source": "Road_America"
+},
+{
+"answer": "Providence Park",
+"value": 6941,
+"source": "Providence_Park"
+},
+{
+"answer": "Stadio Artemio Franchi",
+"value": 6933,
+"source": "Stadio_Artemio_Franchi"
+},
+{
+"answer": "Cleveland Municipal Stadium",
+"value": 6832,
+"source": "Cleveland_Stadium"
+},
+{
+"answer": "Benito Villamarín",
+"value": 6783,
+"source": "Estadio_Benito_Villamarín"
+},
+{
+"answer": "Chicago Stadium",
+"value": 6693,
+"source": "Chicago_Stadium"
+},
+{
+"answer": "Maple Leaf Gardens",
+"value": 6683,
+"source": "Maple_Leaf_Gardens"
+},
+{
+"answer": "Estádio do Dragão",
+"value": 6656,
+"source": "Estádio_do_Dragão"
+},
+{
+"answer": "Bell Centre",
+"value": 8349,
+"source": "Bell_Centre"
+},
+{
+"answer": "De Kuip",
+"value": 6651,
+"source": "De_Kuip"
+},
+{
+"answer": "Bramall Lane",
+"value": 6574,
+"source": "Bramall_Lane"
+},
+{
+"answer": "Texas Stadium",
+"value": 6548,
+"source": "Texas_Stadium"
+},
+{
+"answer": "King Fahd Stadium",
+"value": 6499,
+"source": "King_Fahd_Sports_City_Stadium"
+},
+{
+"answer": "Kingdome",
+"value": 8965,
+"source": "Kingdome"
+},
+{
+"answer": "St Mary's Stadium",
+"value": 6493,
+"source": "St_Mary's_Stadium"
+},
+{
+"answer": "Karaiskakis Stadium",
+"value": 6490,
+"source": "Karaiskakis_Stadium"
+},
+{
+"answer": "Charlotte Motor Speedway",
+"value": 6458,
+"source": "Charlotte_Motor_Speedway"
+},
+{
+"answer": "Rajamangala Stadium",
+"value": 6417,
+"source": "Rajamangala_Stadium"
+},
+{
+"answer": "Eden Park",
+"value": 6402,
+"source": "Eden_Park"
+},
+{
+"answer": "Paycor Stadium",
+"value": 5911,
+"source": "Paycor_Stadium"
+},
+{
+"answer": "Bridgestone Arena",
+"value": 6257,
+"source": "Bridgestone_Arena"
+},
+{
+"answer": "American Airlines Center",
+"value": 7532,
+"source": "American_Airlines_Center"
+},
+{
+"answer": "Hartford Civic Center",
+"value": 6251,
+"source": "PeoplesBank_Arena"
+},
+{
+"answer": "Interlagos",
+"value": 6224,
+"source": "Interlagos_Circuit"
+},
+{
+"answer": "Ullevaal",
+"value": 6197,
+"source": "Ullevaal_Stadion"
+},
+{
+"answer": "Windsor Park",
+"value": 6118,
+"source": "Windsor_Park"
+},
+{
+"answer": "Albert Park Circuit",
+"value": 6086,
+"source": "Albert_Park_Circuit"
+},
+{
+"answer": "Richmond Raceway",
+"value": 2798,
+"source": "Richmond_Raceway"
+},
+{
+"answer": "Kenilworth Road",
+"value": 6014,
+"source": "Kenilworth_Road"
+},
+{
+"answer": "The Gabba",
+"value": 6003,
+"source": "The_Gabba"
+},
+{
+"answer": "Krestovsky Stadium",
+"value": 5980,
+"source": "Krestovsky_Stadium"
+},
+{
+"answer": "Kezar Stadium",
+"value": 5976,
+"source": "Kezar_Stadium"
+},
+{
+"answer": "Ewood Park",
+"value": 5972,
+"source": "Ewood_Park"
+},
+{
+"answer": "County Stadium",
+"value": 5959,
+"source": "Milwaukee_County_Stadium"
+},
+{
+"answer": "Mount Panorama",
+"value": 5917,
+"source": "Mount_Panorama_Circuit"
+},
+{
+"answer": "Spectrum Center",
+"value": 5897,
+"source": "Spectrum_Center"
+},
+{
+"answer": "SAP Center",
+"value": 5878,
+"source": "SAP_Center"
+},
+{
+"answer": "Lusail Stadium",
+"value": 5843,
+"source": "Lusail_Stadium"
+},
+{
+"answer": "Parken",
+"value": 5838,
+"source": "Parken_Stadium"
+},
+{
+"answer": "Circuit Gilles Villeneuve",
+"value": 5835,
+"source": "Circuit_Gilles_Villeneuve"
+},
+{
+"answer": "Forbes Field",
+"value": 5820,
+"source": "Forbes_Field"
+},
+{
+"answer": "Allianz Parque",
+"value": 5789,
+"source": "Nubank_Parque"
+},
+{
+"answer": "Volksparkstadion",
+"value": 5779,
+"source": "Volksparkstadion"
+},
+{
+"answer": "Geodis Park",
+"value": 5773,
+"source": "Geodis_Park"
+},
+{
+"answer": "Xcel Energy Center",
+"value": 5760,
+"source": "Grand_Casino_Arena"
+},
+{
+"answer": "Frost Bank Center",
+"value": 5739,
+"source": "Frost_Bank_Center"
+},
+{
+"answer": "Estadio Akron",
+"value": 5622,
+"source": "Estadio_Akron"
+},
+{
+"answer": "Neo Química Arena",
+"value": 5615,
+"source": "Arena_Corinthians"
+},
+{
+"answer": "Orange Bowl",
+"value": 5611,
+"source": "Miami_Orange_Bowl"
+},
+{
+"answer": "Ernst-Happel-Stadion",
+"value": 5580,
+"source": "Ernst-Happel-Stadion"
+},
+{
+"answer": "Dean Dome",
+"value": 1583,
+"source": "Dean_Smith_Center"
+},
+{
+"answer": "Brooklands",
+"value": 5551,
+"source": "Brooklands"
+},
+{
+"answer": "Lenovo Center",
+"value": 5507,
+"source": "Lenovo_Center"
+},
+{
+"answer": "Centre Court",
+"value": 3042,
+"source": "Centre_Court"
+},
+{
+"answer": "Fulton County Stadium",
+"value": 5486,
+"source": "Atlanta–Fulton_County_Stadium"
+},
+{
+"answer": "Smoothie King Center",
+"value": 6554,
+"source": "Smoothie_King_Center"
+},
+{
+"answer": "Easter Road",
+"value": 5429,
+"source": "Easter_Road"
+},
+{
+"answer": "Darrell K Royal–Texas Memorial Stadium",
+"value": 5427,
+"source": "Darrell_K_Royal–Texas_Memorial_Stadium"
+},
+{
+"answer": "Golden 1 Center",
+"value": 5416,
+"source": "Golden_1_Center"
+},
+{
+"answer": "Sportsman's Park",
+"value": 5412,
+"source": "Sportsman's_Park"
+},
+{
+"answer": "Toyota Center",
+"value": 5291,
+"source": "Toyota_Center"
+},
+{
+"answer": "Gelora Bung Karno Stadium",
+"value": 5234,
+"source": "Gelora_Bung_Karno_Stadium"
+},
+{
+"answer": "Riverfront Stadium",
+"value": 5190,
+"source": "Riverfront_Stadium"
+},
+{
+"answer": "Ascot",
+"value": 5177,
+"source": "Ascot_Racecourse"
+},
+{
+"answer": "Veterans Stadium",
+"value": 7034,
+"source": "Veterans_Stadium"
+},
+{
+"answer": "Sun Devil Stadium",
+"value": 5091,
+"source": "Mountain_America_Stadium"
+},
+{
+"answer": "Turf Moor",
+"value": 5070,
+"source": "Turf_Moor"
+},
+{
+"answer": "Estádio do Morumbi",
+"value": 5026,
+"source": "Estádio_do_Morumbi"
+},
+{
+"answer": "Carrier Dome",
+"value": 5271,
+"source": "JMA_Wireless_Dome"
+},
+{
+"answer": "Allen Fieldhouse",
+"value": 1403,
+"source": "Allen_Fieldhouse"
+},
+{
+"answer": "Exhibition Stadium",
+"value": 5024,
+"source": "Exhibition_Stadium"
+},
+{
+"answer": "John Paul Jones Arena",
+"value": 1506,
+"source": "John_Paul_Jones_Arena"
+},
+{
+"answer": "Koshien Stadium",
+"value": 4965,
+"source": "Koshien_Stadium"
+},
+{
+"answer": "Marina Bay Street Circuit",
+"value": 4910,
+"source": "Marina_Bay_Street_Circuit"
+},
+{
+"answer": "Bird's Nest",
+"value": 7743,
+"source": "Beijing_National_Stadium"
+},
+{
+"answer": "Gewiss Stadium",
+"value": 4897,
+"source": "Stadio_di_Bergamo"
+},
+{
+"answer": "Eden Gardens",
+"value": 4885,
+"source": "Eden_Gardens"
+},
+{
+"answer": "Paycom Center",
+"value": 4755,
+"source": "Paycom_Center"
+},
+{
+"answer": "Sebring International Raceway",
+"value": 4751,
+"source": "Sebring_International_Raceway"
+},
+{
+"answer": "Sahlen Field",
+"value": 4748,
+"source": "Sahlen_Field"
+},
+{
+"answer": "Enterprise Center",
+"value": 4712,
+"source": "Enterprise_Center"
+},
+{
+"answer": "The Hawthorns",
+"value": 4699,
+"source": "The_Hawthorns"
+},
+{
+"answer": "Fratton Park",
+"value": 4690,
+"source": "Fratton_Park"
+},
+{
+"answer": "Stanford Stadium",
+"value": 4667,
+"source": "Stanford_Stadium"
+},
+{
+"answer": "Huntington Bank Stadium",
+"value": 4666,
+"source": "Huntington_Bank_Stadium"
+},
+{
+"answer": "Yas Marina Circuit",
+"value": 4619,
+"source": "Yas_Marina_Circuit"
+},
+{
+"answer": "Sydney Cricket Ground",
+"value": 4590,
+"source": "Sydney_Cricket_Ground"
+},
+{
+"answer": "Pittodrie",
+"value": 4575,
+"source": "Pittodrie_Stadium"
+},
+{
+"answer": "KeyBank Center",
+"value": 4566,
+"source": "KeyBank_Center"
+},
+{
+"answer": "Rogers Place",
+"value": 4559,
+"source": "Rogers_Place"
+},
+{
+"answer": "Adelaide Oval",
+"value": 4555,
+"source": "Adelaide_Oval"
+},
+{
+"answer": "PPG Paints Arena",
+"value": 4542,
+"source": "PPG_Paints_Arena"
+},
+{
+"answer": "Sanford Stadium",
+"value": 4251,
+"source": "Sanford_Stadium"
+},
+{
+"answer": "Lower.com Field",
+"value": 4470,
+"source": "ScottsMiracle-Gro_Field"
+},
+{
+"answer": "Canada Life Centre",
+"value": 4449,
+"source": "Canada_Life_Centre"
+},
+{
+"answer": "Mineirão",
+"value": 4446,
+"source": "Mineirão"
+},
+{
+"answer": "Canadian Tire Centre",
+"value": 4424,
+"source": "Canadian_Tire_Centre"
+},
+{
+"answer": "Sonoma Raceway",
+"value": 4424,
+"source": "Sonoma_Raceway"
+},
+{
+"answer": "RCA Dome",
+"value": 4362,
+"source": "RCA_Dome"
+},
+{
+"answer": "Liberty Stadium",
+"value": 4360,
+"source": "Swansea.com_Stadium"
+},
+{
+"answer": "Rice-Eccles Stadium",
+"value": 4341,
+"source": "Rice–Eccles_Stadium"
+},
+{
+"answer": "Araneta Coliseum",
+"value": 4231,
+"source": "Araneta_Coliseum"
+},
+{
+"answer": "Crosley Field",
+"value": 4216,
+"source": "Crosley_Field"
+},
+{
+"answer": "Griffith Stadium",
+"value": 4209,
+"source": "Griffith_Stadium"
+},
+{
+"answer": "RheinEnergieStadion",
+"value": 4181,
+"source": "RheinEnergieStadion"
+},
+{
+"answer": "Rod Laver Arena",
+"value": 4149,
+"source": "Rod_Laver_Arena"
+},
+{
+"answer": "Doak Campbell Stadium",
+"value": 4078,
+"source": "Doak_Campbell_Stadium"
+},
+{
+"answer": "Protective Stadium",
+"value": 4112,
+"source": "Protective_Stadium"
+},
+{
+"answer": "Subaru Park",
+"value": 4068,
+"source": "Subaru_Park"
+},
+{
+"answer": "Philips Stadion",
+"value": 4044,
+"source": "Philips_Stadion"
+},
+{
+"answer": "Jones AT&T Stadium",
+"value": 4025,
+"source": "Galaxy_Stadium"
+},
+{
+"answer": "Montreal Forum",
+"value": 3984,
+"source": "Montreal_Forum"
+},
+{
+"answer": "Pebble Beach",
+"value": 3977,
+"source": "Pebble_Beach_Golf_Links"
+},
+{
+"answer": "Braves Field",
+"value": 3923,
+"source": "Braves_Field"
+},
+{
+"answer": "Husky Stadium",
+"value": 3916,
+"source": "Husky_Stadium"
+},
+{
+"answer": "Siegel Center",
+"value": 110,
+"source": "Stuart_C._Siegel_Center"
+},
+{
+"answer": "The Diamond",
+"value": 506,
+"source": "Diamond_(disambiguation)"
+},
+{
+"answer": "Omni Coliseum",
+"value": 3899,
+"source": "Omni_Coliseum"
+},
+{
+"answer": "Roland Garros",
+"value": 3822,
+"source": "Stade_Roland_Garros"
+},
+{
+"answer": "Darlington Raceway",
+"value": 3793,
+"source": "Darlington_Raceway"
+},
+{
+"answer": "Homestead-Miami Speedway",
+"value": 3762,
+"source": "Homestead–Miami_Speedway"
+},
+{
+"answer": "Liberty Bowl",
+"value": 3757,
+"source": "Simmons_Bank_Liberty_Stadium"
+},
+{
+"answer": "TQL Stadium",
+"value": 3743,
+"source": "TQL_Stadium"
+},
+{
+"answer": "Fiserv Forum",
+"value": 4548,
+"source": "Fiserv_Forum"
+},
+{
+"answer": "Ullevi",
+"value": 3721,
+"source": "Ullevi"
+},
+{
+"answer": "Legion Field",
+"value": 3705,
+"source": "Legion_Field"
+},
+{
+"answer": "Rickwood Field",
+"value": 3625,
+"source": "Rickwood_Field"
+},
+{
+"answer": "FedExForum",
+"value": 3565,
+"source": "FedExForum"
+},
+{
+"answer": "Franklin Field",
+"value": 3513,
+"source": "Franklin_Field"
+},
+{
+"answer": "Pinehurst",
+"value": 3488,
+"source": "Pinehurst_Resort"
+},
+{
+"answer": "Autzen Stadium",
+"value": 3543,
+"source": "Autzen_Stadium"
+},
+{
+"answer": "Q2 Stadium",
+"value": 3476,
+"source": "Q2_Stadium"
+},
+{
+"answer": "Williams-Brice Stadium",
+"value": 3462,
+"source": "Williams–Brice_Stadium"
+},
+{
+"answer": "California Memorial Stadium",
+"value": 3445,
+"source": "California_Memorial_Stadium"
+},
+{
+"answer": "Amon G. Carter Stadium",
+"value": 3414,
+"source": "Amon_G._Carter_Stadium"
+},
+{
+"answer": "Pocono Raceway",
+"value": 3405,
+"source": "Pocono_Raceway"
+},
+{
+"answer": "Gaddafi Stadium",
+"value": 3369,
+"source": "Gaddafi_Stadium"
+},
+{
+"answer": "Phoenix Raceway",
+"value": 3363,
+"source": "Phoenix_Raceway"
+},
+{
+"answer": "Carrow Road",
+"value": 3349,
+"source": "Carrow_Road"
+},
+{
+"answer": "Harvard Stadium",
+"value": 3336,
+"source": "Harvard_Stadium"
+},
+{
+"answer": "Seoul Olympic Stadium",
+"value": 3323,
+"source": "Seoul_Olympic_Stadium"
+},
+{
+"answer": "Wankhede Stadium",
+"value": 3320,
+"source": "Wankhede_Stadium"
+},
+{
+"answer": "Camp Randall Stadium",
+"value": 3319,
+"source": "Camp_Randall_Stadium"
+},
+{
+"answer": "Sun Bowl",
+"value": 3298,
+"source": "Sun_Bowl_(stadium)"
+},
+{
+"answer": "Children's Mercy Park",
+"value": 3262,
+"source": "Sporting_Park"
+},
+{
+"answer": "St. Jakob-Park",
+"value": 3255,
+"source": "St._Jakob-Park"
+},
+{
+"answer": "Richfield Coliseum",
+"value": 3240,
+"source": "Richfield_Coliseum"
+},
+{
+"answer": "Atlanta Motor Speedway",
+"value": 3238,
+"source": "Atlanta_Motor_Speedway"
+},
+{
+"answer": "TPC Sawgrass",
+"value": 3238,
+"source": "TPC_at_Sawgrass"
+},
+{
+"answer": "Greensboro Coliseum",
+"value": 3222,
+"source": "First_Horizon_Coliseum"
+},
+{
+"answer": "Albertsons Stadium",
+"value": 3207,
+"source": "Albertsons_Stadium"
+},
+{
+"answer": "Bobby Dodd Stadium",
+"value": 3196,
+"source": "Bobby_Dodd_Stadium"
+},
+{
+"answer": "Road Atlanta",
+"value": 3169,
+"source": "Road_Atlanta"
+},
+{
+"answer": "Aqueduct Racetrack",
+"value": 3167,
+"source": "Aqueduct_Racetrack"
+},
+{
+"answer": "Azadi Stadium",
+"value": 3145,
+"source": "Azadi_Stadium"
+},
+{
+"answer": "Jordan-Hare Stadium",
+"value": 3124,
+"source": "Jordan–Hare_Stadium"
+},
+{
+"answer": "Wanderers Stadium",
+"value": 3116,
+"source": "Wanderers_Stadium"
+},
+{
+"answer": "Cairo International Stadium",
+"value": 3089,
+"source": "Cairo_International_Stadium"
+},
+{
+"answer": "Bowman Gray Stadium",
+"value": 3081,
+"source": "Bowman_Gray_Stadium"
+},
+{
+"answer": "Saitama Super Arena",
+"value": 3003,
+"source": "Saitama_Super_Arena"
+},
+{
+"answer": "North Wilkesboro Speedway",
+"value": 2997,
+"source": "North_Wilkesboro_Speedway"
+},
+{
+"answer": "Faurot Field",
+"value": 2959,
+"source": "Faurot_Field"
+},
+{
+"answer": "Nationwide Arena",
+"value": 2931,
+"source": "Nationwide_Arena"
+},
+{
+"answer": "Gaylord Family Oklahoma Memorial Stadium",
+"value": 2911,
+"source": "Gaylord_Family_Oklahoma_Memorial_Stadium"
+},
+{
+"answer": "Michigan International Speedway",
+"value": 2865,
+"source": "Michigan_International_Speedway"
+},
+{
+"answer": "Yale Bowl",
+"value": 2827,
+"source": "Yale_Bowl"
+},
+{
+"answer": "Las Vegas Motor Speedway",
+"value": 2815,
+"source": "Las_Vegas_Motor_Speedway"
+},
+{
+"answer": "Texas Motor Speedway",
+"value": 2811,
+"source": "Texas_Motor_Speedway"
+},
+{
+"answer": "Khalifa International Stadium",
+"value": 2748,
+"source": "Khalifa_International_Stadium"
+},
+{
+"answer": "Dover Motor Speedway",
+"value": 2718,
+"source": "Dover_Motor_Speedway"
+},
+{
+"answer": "Ryōgoku Kokugikan",
+"value": 2688,
+"source": "Ryōgoku_Kokugikan"
+},
+{
+"answer": "Santa Anita Park",
+"value": 2642,
+"source": "Santa_Anita_Park"
+},
+{
+"answer": "Olympia Stadium",
+"value": 2627,
+"source": "Detroit_Olympia"
+},
+{
+"answer": "Goodwood",
+"value": 2619,
+"source": "Goodwood_Circuit"
+},
+{
+"answer": "Kansas Speedway",
+"value": 2605,
+"source": "Kansas_Speedway"
+},
+{
+"answer": "Vaught-Hemingway Stadium",
+"value": 2592,
+"source": "Vaught–Hemingway_Stadium"
+},
+{
+"answer": "Nippert Stadium",
+"value": 2582,
+"source": "Nippert_Stadium"
+},
+{
+"answer": "Razorback Stadium",
+"value": 2561,
+"source": "Razorback_Stadium"
+},
+{
+"answer": "Arlington Park",
+"value": 2537,
+"source": "Arlington_Park"
+},
+{
+"answer": "Edgbaston",
+"value": 2534,
+"source": "Edgbaston_Cricket_Ground"
+},
+{
+"answer": "Del Mar Racetrack",
+"value": 2496,
+"source": "Del_Mar_Fairgrounds"
+},
+{
+"answer": "Market Square Arena",
+"value": 2467,
+"source": "Market_Square_Arena"
+},
+{
+"answer": "M. Chinnaswamy Stadium",
+"value": 2464,
+"source": "M._Chinnaswamy_Stadium"
+},
+{
+"answer": "Reunion Arena",
+"value": 2387,
+"source": "Reunion_Arena"
+},
+{
+"answer": "Kinnick Stadium",
+"value": 2383,
+"source": "Kinnick_Stadium"
+},
+{
+"answer": "Ellis Park",
+"value": null,
+"source": null
+},
+{
+"answer": "Stade Mohammed V",
+"value": 2375,
+"source": "Stade_Mohammed_V"
+},
+{
+"answer": "McNichols Sports Arena",
+"value": 2369,
+"source": "McNichols_Sports_Arena"
+},
+{
+"answer": "Bethpage Black",
+"value": 2342,
+"source": "Bethpage_Black_Course"
+},
+{
+"answer": "Trent Bridge",
+"value": 2333,
+"source": "Trent_Bridge"
+},
+{
+"answer": "Indian Wells Tennis Garden",
+"value": 2325,
+"source": "Indian_Wells_Tennis_Garden"
+},
+{
+"answer": "Hinkle Fieldhouse",
+"value": 2249,
+"source": "Hinkle_Fieldhouse"
+},
+{
+"answer": "Kenan Memorial Stadium",
+"value": 2323,
+"source": "Kenan_Stadium"
+},
+{
+"answer": "Rentschler Field",
+"value": 2319,
+"source": "Pratt_&_Whitney_Stadium_at_Rentschler_Field"
+},
+{
+"answer": "Carter-Finley Stadium",
+"value": 2298,
+"source": "Carter–Finley_Stadium"
+},
+{
+"answer": "Keeneland",
+"value": 2283,
+"source": "Keeneland"
+},
+{
+"answer": "Centennial Olympic Stadium",
+"value": 2280,
+"source": "Centennial_Olympic_Stadium"
+},
+{
+"answer": "Oakmont",
+"value": 2267,
+"source": "Oakmont_Country_Club"
+},
+{
+"answer": "Pauley Pavilion",
+"value": 2060,
+"source": "Pauley_Pavilion"
+},
+{
+"answer": "Feroz Shah Kotla",
+"value": 2185,
+"source": "Feroz_Shah_Kotla"
+},
+{
+"answer": "WACA Ground",
+"value": 2150,
+"source": "WACA_Ground"
+},
+{
+"answer": "Byrd Stadium",
+"value": 2093,
+"source": "SECU_Stadium"
+},
+{
+"answer": "Milan Puskar Stadium",
+"value": 2042,
+"source": "Milan_Puskar_Stadium"
+},
+{
+"answer": "Nissan Stadium",
+"value": 760,
+"source": "Nissan_Stadium"
+},
+{
+"answer": "Longchamp",
+"value": 1991,
+"source": "Longchamp_Racecourse"
+},
+{
+"answer": "SHI Stadium",
+"value": 1976,
+"source": "SHI_Stadium"
+},
+{
+"answer": "The Palestra",
+"value": 1663,
+"source": "Palestra"
+},
+{
+"answer": "Cardinal Stadium",
+"value": 1952,
+"source": "L&N_Federal_Credit_Union_Stadium"
+},
+{
+"answer": "Alumni Stadium",
+"value": 1905,
+"source": "Alumni_Stadium"
+},
+{
+"answer": "Spartan Stadium",
+"value": 1898,
+"source": "Spartan_Stadium"
+},
+{
+"answer": "Al Bayt Stadium",
+"value": 1882,
+"source": "Al_Bayt_Stadium"
+},
+{
+"answer": "Michie Stadium",
+"value": 1879,
+"source": "Michie_Stadium"
+},
+{
+"answer": "Rice Stadium",
+"value": 1863,
+"source": "Rice_Stadium_(Rice_University)"
+},
+{
+"answer": "Kroger Field",
+"value": 1862,
+"source": "Kroger_Field"
+},
+{
+"answer": "Headingley",
+"value": 1845,
+"source": "Headingley_Cricket_Ground"
+},
+{
+"answer": "Folsom Field",
+"value": 1829,
+"source": "Folsom_Field"
+},
+{
+"answer": "TD Ballpark",
+"value": 1818,
+"source": "TD_Ballpark"
+},
+{
+"answer": "Thunderdome",
+"value": null,
+"source": null
+},
+{
+"answer": "Ross-Ade Stadium",
+"value": 1793,
+"source": "Ross–Ade_Stadium"
+},
+{
+"answer": "Newlands",
+"value": 1778,
+"source": "Newlands_Cricket_Ground"
+},
+{
+"answer": "Thompson-Boling Arena",
+"value": 1773,
+"source": "Thompson–Boling_Arena"
+},
+{
+"answer": "Sha Tin",
+"value": 1740,
+"source": "Sha_Tin"
+},
+{
+"answer": "Falcon Stadium",
+"value": 1676,
+"source": "Falcon_Stadium"
+},
+{
+"answer": "Davis Wade Stadium",
+"value": 1633,
+"source": "Davis_Wade_Stadium"
+},
+{
+"answer": "McLane Stadium",
+"value": 1620,
+"source": "McLane_Stadium"
+},
+{
+"answer": "LaVell Edwards Stadium",
+"value": 1605,
+"source": "LaVell_Edwards_Stadium"
+},
+{
+"answer": "Boone Pickens Stadium",
+"value": 1572,
+"source": "Boone_Pickens_Stadium"
+},
+{
+"answer": "Reser Stadium",
+"value": 1558,
+"source": "Reser_Stadium"
+},
+{
+"answer": "Newmarket Racecourse",
+"value": 1523,
+"source": "Newmarket_Racecourse"
+},
+{
+"answer": "Navy–Marine Corps Memorial Stadium",
+"value": 1469,
+"source": "Navy–Marine_Corps_Memorial_Stadium"
+},
+{
+"answer": "Hialeah Park",
+"value": 1449,
+"source": "Hialeah_Park_Race_Track"
+},
+{
+"answer": "The Pit",
+"value": 1359,
+"source": "The_Pit_(arena)"
+},
+{
+"answer": "Gulfstream Park",
+"value": 1349,
+"source": "Gulfstream_Park"
+},
+{
+"answer": "Meadowlands Racetrack",
+"value": 1311,
+"source": "Meadowlands_Racetrack"
+},
+{
+"answer": "Kohl Center",
+"value": 1263,
+"source": "Kohl_Center"
+},
+{
+"answer": "Thomond Park",
+"value": 1230,
+"source": "Thomond_Park"
+},
+{
+"answer": "Queen's Club",
+"value": 1185,
+"source": "Queen's_Club"
+},
+{
+"answer": "Wallace Wade Stadium",
+"value": 1120,
+"source": "Wallace_Wade_Stadium"
+},
+{
+"answer": "Doubleday Field",
+"value": 1079,
+"source": "Doubleday_Field"
+},
+{
+"answer": "Suzuka",
+"value": 1079,
+"source": "Suzuka_International_Racing_Course"
+},
+{
+"answer": "Crisler Center",
+"value": 1069,
+"source": "Crisler_Center"
+},
+{
+"answer": "Assembly Hall",
+"value": 1031,
+"source": "Simon_Skjodt_Assembly_Hall"
+},
+{
+"answer": "Aintree",
+"value": 1012,
+"source": "Aintree_Racecourse"
+},
+{
+"answer": "Flemington Racecourse",
+"value": 965,
+"source": "Flemington_Racecourse"
+},
+{
+"answer": "Colonial Downs",
+"value": 948,
+"source": "Colonial_Downs"
+},
+{
+"answer": "Lake Placid Olympic Center",
+"value": 902,
+"source": "Herb_Brooks_Arena"
+},
+{
+"answer": "Cheltenham Racecourse",
+"value": 893,
+"source": "Cheltenham_Racecourse"
+},
+{
+"answer": "Gampel Pavilion",
+"value": 848,
+"source": "Harry_A._Gampel_Pavilion"
+},
+{
+"answer": "Bud Walton Arena",
+"value": 818,
+"source": "Bud_Walton_Arena"
+},
+{
+"answer": "CarMax Park",
+"value": 1528,
+"source": "CarMax_Park"
+},
+{
+"answer": "Meydan",
+"value": 775,
+"source": "Meydan_Racecourse"
+},
+{
+"answer": "Reynolds Coliseum",
+"value": 771,
+"source": "Reynolds_Coliseum"
+},
+{
+"answer": "Oaklawn Park",
+"value": 767,
+"source": "Oaklawn_Racing_Casino_Resort"
+},
+{
+"answer": "Carver-Hawkeye Arena",
+"value": 713,
+"source": "Carver–Hawkeye_Arena"
+},
+{
+"answer": "Littlejohn Coliseum",
+"value": 713,
+"source": "Littlejohn_Coliseum"
+},
+{
+"answer": "McKale Center",
+"value": 703,
+"source": "McKale_Center"
+},
+{
+"answer": "Breslin Center",
+"value": 698,
+"source": "Breslin_Student_Events_Center"
+},
+{
+"answer": "Gallagher-Iba Arena",
+"value": 651,
+"source": "Gallagher-Iba_Arena"
+},
+{
+"answer": "The Summit",
+"value": 562,
+"source": "The_Summit_(Houston)"
+},
+{
+"answer": "Vicente Calderón",
+"value": 540,
+"source": "Vicente_Calderón"
+},
+{
+"answer": "Mackey Arena",
+"value": 514,
+"source": "Mackey_Arena"
+},
+{
+"answer": "Ramón Sánchez Pizjuán",
+"value": 488,
+"source": "Ramón_Sánchez-Pizjuán"
+},
+{
+"answer": "Cassell Coliseum",
+"value": 437,
+"source": "Cassell_Coliseum"
+},
+{
+"answer": "Jarry Park",
+"value": 359,
+"source": "Jarry_Park"
+},
+{
+"answer": "Murrayfield",
+"value": 359,
+"source": "Murrayfield"
+},
+{
+"answer": "Epsom Downs",
+"value": 215,
+"source": "Epsom_Downs"
+},
+{
+"answer": "Red Bull Arena",
+"value": 127,
+"source": "Red_Bull_Arena"
+},
+{
+"answer": "Upton Park",
+"value": 79,
+"source": "Upton_Park"
+},
+{
+"answer": "Olympiastadion",
+"value": 74,
+"source": "Olympiastadion"
+},
+{
+"answer": "Ryan Field",
+"value": 70,
+"source": "Ryan_Field_(stadium)"
+},
+{
+"answer": "Molineux",
+"value": 51,
+"source": "Molineux"
+},
+{
+"answer": "Tynecastle",
+"value": 37,
+"source": "Tynecastle"
+},
+{
+"answer": "War Memorial Stadium",
+"value": null,
+"source": null
+}
+]
+}

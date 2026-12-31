@@ -1,0 +1,741 @@
+{
+"question": "Name a country that is NOT in Europe",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "United States",
+"value": 1116324,
+"source": "United_States"
+},
+{
+"answer": "China",
+"value": 401566,
+"source": "China"
+},
+{
+"answer": "India",
+"value": 496936,
+"source": "India"
+},
+{
+"answer": "Canada",
+"value": 346654,
+"source": "Canada"
+},
+{
+"answer": "Australia",
+"value": 347692,
+"source": "Australia"
+},
+{
+"answer": "Japan",
+"value": 316643,
+"source": "Japan"
+},
+{
+"answer": "Israel",
+"value": 347899,
+"source": "Israel"
+},
+{
+"answer": "Brazil",
+"value": 240693,
+"source": "Brazil"
+},
+{
+"answer": "Iran",
+"value": 267943,
+"source": "Iran"
+},
+{
+"answer": "Mexico",
+"value": 211669,
+"source": "Mexico"
+},
+{
+"answer": "South Africa",
+"value": 219292,
+"source": "South_Africa"
+},
+{
+"answer": "New Zealand",
+"value": 230787,
+"source": "New_Zealand"
+},
+{
+"answer": "Turkey",
+"value": 287017,
+"source": "Turkey"
+},
+{
+"answer": "Pakistan",
+"value": 255657,
+"source": "Pakistan"
+},
+{
+"answer": "Philippines",
+"value": 252028,
+"source": "Philippines"
+},
+{
+"answer": "Indonesia",
+"value": 242566,
+"source": "Indonesia"
+},
+{
+"answer": "Vietnam",
+"value": 210796,
+"source": "Vietnam"
+},
+{
+"answer": "Singapore",
+"value": 335413,
+"source": "Singapore"
+},
+{
+"answer": "Saudi Arabia",
+"value": 196548,
+"source": "Saudi_Arabia"
+},
+{
+"answer": "South Korea",
+"value": 190917,
+"source": "South_Korea"
+},
+{
+"answer": "Argentina",
+"value": 182597,
+"source": "Argentina"
+},
+{
+"answer": "Taiwan",
+"value": 279944,
+"source": "Taiwan"
+},
+{
+"answer": "Egypt",
+"value": 172430,
+"source": "Egypt"
+},
+{
+"answer": "North Korea",
+"value": 214786,
+"source": "North_Korea"
+},
+{
+"answer": "Thailand",
+"value": 178438,
+"source": "Thailand"
+},
+{
+"answer": "Afghanistan",
+"value": 194804,
+"source": "Afghanistan"
+},
+{
+"answer": "Nigeria",
+"value": 159108,
+"source": "Nigeria"
+},
+{
+"answer": "Malaysia",
+"value": 197242,
+"source": "Malaysia"
+},
+{
+"answer": "Bangladesh",
+"value": 218628,
+"source": "Bangladesh"
+},
+{
+"answer": "Morocco",
+"value": 174691,
+"source": "Morocco"
+},
+{
+"answer": "United Arab Emirates",
+"value": 191390,
+"source": "United_Arab_Emirates"
+},
+{
+"answer": "Colombia",
+"value": 142025,
+"source": "Colombia"
+},
+{
+"answer": "Myanmar",
+"value": 201634,
+"source": "Myanmar"
+},
+{
+"answer": "Kazakhstan",
+"value": 212693,
+"source": "Kazakhstan"
+},
+{
+"answer": "Sri Lanka",
+"value": 194900,
+"source": "Sri_Lanka"
+},
+{
+"answer": "Ethiopia",
+"value": 146374,
+"source": "Ethiopia"
+},
+{
+"answer": "Cuba",
+"value": 119720,
+"source": "Cuba"
+},
+{
+"answer": "Iraq",
+"value": 114992,
+"source": "Iraq"
+},
+{
+"answer": "Syria",
+"value": 145272,
+"source": "Syria"
+},
+{
+"answer": "Oman",
+"value": 146319,
+"source": "Oman"
+},
+{
+"answer": "Nepal",
+"value": 149119,
+"source": "Nepal"
+},
+{
+"answer": "Uzbekistan",
+"value": 156798,
+"source": "Uzbekistan"
+},
+{
+"answer": "Lebanon",
+"value": 132555,
+"source": "Lebanon"
+},
+{
+"answer": "Kyrgyzstan",
+"value": 149465,
+"source": "Kyrgyzstan"
+},
+{
+"answer": "Venezuela",
+"value": 113031,
+"source": "Venezuela"
+},
+{
+"answer": "Chile",
+"value": 110017,
+"source": "Chile"
+},
+{
+"answer": "Algeria",
+"value": 142992,
+"source": "Algeria"
+},
+{
+"answer": "Mongolia",
+"value": 132776,
+"source": "Mongolia"
+},
+{
+"answer": "Democratic Republic of the Congo",
+"value": 161785,
+"source": "Democratic_Republic_of_the_Congo"
+},
+{
+"answer": "Bhutan",
+"value": 123773,
+"source": "Bhutan"
+},
+{
+"answer": "Ghana",
+"value": 112487,
+"source": "Ghana"
+},
+{
+"answer": "Jamaica",
+"value": 104693,
+"source": "Jamaica"
+},
+{
+"answer": "Peru",
+"value": 99879,
+"source": "Peru"
+},
+{
+"answer": "Cambodia",
+"value": 115139,
+"source": "Cambodia"
+},
+{
+"answer": "Jordan",
+"value": 111653,
+"source": "Jordan"
+},
+{
+"answer": "Turkmenistan",
+"value": 118593,
+"source": "Turkmenistan"
+},
+{
+"answer": "Mauritius",
+"value": 197615,
+"source": "Mauritius"
+},
+{
+"answer": "Kenya",
+"value": 94973,
+"source": "Kenya"
+},
+{
+"answer": "Tanzania",
+"value": 115126,
+"source": "Tanzania"
+},
+{
+"answer": "Bahrain",
+"value": 102188,
+"source": "Bahrain"
+},
+{
+"answer": "Yemen",
+"value": 100742,
+"source": "Yemen"
+},
+{
+"answer": "Madagascar",
+"value": 116675,
+"source": "Madagascar"
+},
+{
+"answer": "Libya",
+"value": 108735,
+"source": "Libya"
+},
+{
+"answer": "Burkina Faso",
+"value": 125491,
+"source": "Burkina_Faso"
+},
+{
+"answer": "Qatar",
+"value": 94717,
+"source": "Qatar"
+},
+{
+"answer": "Zimbabwe",
+"value": 112443,
+"source": "Zimbabwe"
+},
+{
+"answer": "Kuwait",
+"value": 91394,
+"source": "Kuwait"
+},
+{
+"answer": "Somalia",
+"value": 103853,
+"source": "Somalia"
+},
+{
+"answer": "Guyana",
+"value": 135822,
+"source": "Guyana"
+},
+{
+"answer": "Laos",
+"value": 98460,
+"source": "Laos"
+},
+{
+"answer": "Eswatini",
+"value": 120897,
+"source": "Eswatini"
+},
+{
+"answer": "Uganda",
+"value": 101649,
+"source": "Uganda"
+},
+{
+"answer": "Sudan",
+"value": 99681,
+"source": "Sudan"
+},
+{
+"answer": "Tunisia",
+"value": 99269,
+"source": "Tunisia"
+},
+{
+"answer": "Eritrea",
+"value": 114656,
+"source": "Eritrea"
+},
+{
+"answer": "Haiti",
+"value": 126540,
+"source": "Haiti"
+},
+{
+"answer": "Namibia",
+"value": 101070,
+"source": "Namibia"
+},
+{
+"answer": "Rwanda",
+"value": 98586,
+"source": "Rwanda"
+},
+{
+"answer": "El Salvador",
+"value": 123644,
+"source": "El_Salvador"
+},
+{
+"answer": "Tajikistan",
+"value": 88835,
+"source": "Tajikistan"
+},
+{
+"answer": "Liberia",
+"value": 103571,
+"source": "Liberia"
+},
+{
+"answer": "Palestine",
+"value": 179537,
+"source": "Palestine"
+},
+{
+"answer": "Dominican Republic",
+"value": 116483,
+"source": "Dominican_Republic"
+},
+{
+"answer": "South Sudan",
+"value": 84967,
+"source": "South_Sudan"
+},
+{
+"answer": "Maldives",
+"value": 132823,
+"source": "Maldives"
+},
+{
+"answer": "Seychelles",
+"value": 108027,
+"source": "Seychelles"
+},
+{
+"answer": "Bahamas",
+"value": 115011,
+"source": "The_Bahamas"
+},
+{
+"answer": "Cape Verde",
+"value": 138489,
+"source": "Cape_Verde"
+},
+{
+"answer": "Papua New Guinea",
+"value": 117180,
+"source": "Papua_New_Guinea"
+},
+{
+"answer": "Angola",
+"value": 79262,
+"source": "Angola"
+},
+{
+"answer": "Ivory Coast",
+"value": 93691,
+"source": "Ivory_Coast"
+},
+{
+"answer": "Suriname",
+"value": 102001,
+"source": "Suriname"
+},
+{
+"answer": "Mauritania",
+"value": 95385,
+"source": "Mauritania"
+},
+{
+"answer": "Senegal",
+"value": 80423,
+"source": "Senegal"
+},
+{
+"answer": "Fiji",
+"value": 110646,
+"source": "Fiji"
+},
+{
+"answer": "Botswana",
+"value": 75308,
+"source": "Botswana"
+},
+{
+"answer": "Brunei",
+"value": 113692,
+"source": "Brunei"
+},
+{
+"answer": "Cameroon",
+"value": 78188,
+"source": "Cameroon"
+},
+{
+"answer": "Uruguay",
+"value": 96054,
+"source": "Uruguay"
+},
+{
+"answer": "Niger",
+"value": 77338,
+"source": "Niger"
+},
+{
+"answer": "Mali",
+"value": 74341,
+"source": "Mali"
+},
+{
+"answer": "Mozambique",
+"value": 70558,
+"source": "Mozambique"
+},
+{
+"answer": "Bolivia",
+"value": 84005,
+"source": "Bolivia"
+},
+{
+"answer": "Zambia",
+"value": 65645,
+"source": "Zambia"
+},
+{
+"answer": "Sierra Leone",
+"value": 70958,
+"source": "Sierra_Leone"
+},
+{
+"answer": "Belize",
+"value": 92646,
+"source": "Belize"
+},
+{
+"answer": "Burundi",
+"value": 59149,
+"source": "Burundi"
+},
+{
+"answer": "Ecuador",
+"value": 76496,
+"source": "Ecuador"
+},
+{
+"answer": "Chad",
+"value": 65972,
+"source": "Chad"
+},
+{
+"answer": "Nauru",
+"value": 103961,
+"source": "Nauru"
+},
+{
+"answer": "Trinidad and Tobago",
+"value": 89372,
+"source": "Trinidad_and_Tobago"
+},
+{
+"answer": "East Timor",
+"value": 99299,
+"source": "Timor-Leste"
+},
+{
+"answer": "Benin",
+"value": 69148,
+"source": "Benin"
+},
+{
+"answer": "Barbados",
+"value": 86951,
+"source": "Barbados"
+},
+{
+"answer": "Costa Rica",
+"value": 78181,
+"source": "Costa_Rica"
+},
+{
+"answer": "Guatemala",
+"value": 78911,
+"source": "Guatemala"
+},
+{
+"answer": "Gambia",
+"value": 70769,
+"source": "The_Gambia"
+},
+{
+"answer": "Paraguay",
+"value": 71563,
+"source": "Paraguay"
+},
+{
+"answer": "Nicaragua",
+"value": 74422,
+"source": "Nicaragua"
+},
+{
+"answer": "Malawi",
+"value": 55841,
+"source": "Malawi"
+},
+{
+"answer": "Lesotho",
+"value": 65270,
+"source": "Lesotho"
+},
+{
+"answer": "Kiribati",
+"value": 98439,
+"source": "Kiribati"
+},
+{
+"answer": "Panama",
+"value": 69668,
+"source": "Panama"
+},
+{
+"answer": "Vanuatu",
+"value": 79634,
+"source": "Vanuatu"
+},
+{
+"answer": "Gabon",
+"value": 59655,
+"source": "Gabon"
+},
+{
+"answer": "Djibouti",
+"value": 61825,
+"source": "Djibouti"
+},
+{
+"answer": "Guinea",
+"value": 56802,
+"source": "Guinea"
+},
+{
+"answer": "Samoa",
+"value": 72111,
+"source": "Samoa"
+},
+{
+"answer": "Togo",
+"value": 45421,
+"source": "Togo"
+},
+{
+"answer": "Grenada",
+"value": 67685,
+"source": "Grenada"
+},
+{
+"answer": "Equatorial Guinea",
+"value": 75484,
+"source": "Equatorial_Guinea"
+},
+{
+"answer": "Honduras",
+"value": 59548,
+"source": "Honduras"
+},
+{
+"answer": "Saint Lucia",
+"value": 63232,
+"source": "Saint_Lucia"
+},
+{
+"answer": "Palau",
+"value": 67303,
+"source": "Palau"
+},
+{
+"answer": "Tonga",
+"value": 64331,
+"source": "Tonga"
+},
+{
+"answer": "Dominica",
+"value": 57006,
+"source": "Dominica"
+},
+{
+"answer": "Antigua and Barbuda",
+"value": 56831,
+"source": "Antigua_and_Barbuda"
+},
+{
+"answer": "Central African Republic",
+"value": 64188,
+"source": "Central_African_Republic"
+},
+{
+"answer": "Tuvalu",
+"value": 65985,
+"source": "Tuvalu"
+},
+{
+"answer": "Solomon Islands",
+"value": 53156,
+"source": "Solomon_Islands"
+},
+{
+"answer": "Marshall Islands",
+"value": 61241,
+"source": "Marshall_Islands"
+},
+{
+"answer": "Micronesia",
+"value": 38554,
+"source": "Federated_States_of_Micronesia"
+},
+{
+"answer": "Saint Kitts and Nevis",
+"value": 55208,
+"source": "Saint_Kitts_and_Nevis"
+},
+{
+"answer": "Guinea-Bissau",
+"value": 43581,
+"source": "Guinea-Bissau"
+},
+{
+"answer": "Sao Tome and Principe",
+"value": 52932,
+"source": "São_Tomé_and_Príncipe"
+},
+{
+"answer": "Comoros",
+"value": 51530,
+"source": "Comoros"
+},
+{
+"answer": "Saint Vincent and the Grenadines",
+"value": 43164,
+"source": "Saint_Vincent_and_the_Grenadines"
+}
+]
+}

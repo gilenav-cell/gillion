@@ -1,0 +1,1311 @@
+{
+"question": "Name a live-action family movie (a kids' or all-ages film that is not a cartoon)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Wizard of Oz",
+"value": 103740,
+"source": "The_Wizard_of_Oz"
+},
+{
+"answer": "Home Alone",
+"value": 83587,
+"source": "Home_Alone"
+},
+{
+"answer": "E.T. the Extra-Terrestrial",
+"value": 82107,
+"source": "E.T._the_Extra-Terrestrial"
+},
+{
+"answer": "Jumanji",
+"value": 78003,
+"source": "Jumanji_(film)"
+},
+{
+"answer": "Mary Poppins",
+"value": 65105,
+"source": "Mary_Poppins_(film)"
+},
+{
+"answer": "The Goonies",
+"value": 73782,
+"source": "The_Goonies"
+},
+{
+"answer": "The Princess Bride",
+"value": 104176,
+"source": "The_Princess_Bride"
+},
+{
+"answer": "Matilda",
+"value": 68812,
+"source": "Matilda_(1996_film)"
+},
+{
+"answer": "The Sound of Music",
+"value": 100325,
+"source": "The_Sound_of_Music_(film)"
+},
+{
+"answer": "Mrs. Doubtfire",
+"value": 59663,
+"source": "Mrs._Doubtfire"
+},
+{
+"answer": "Harry Potter and the Sorcerer's Stone",
+"value": 52139,
+"source": "Harry_Potter_and_the_Philosopher's_Stone"
+},
+{
+"answer": "Charlie and the Chocolate Factory",
+"value": 77060,
+"source": "Charlie_and_the_Chocolate_Factory_(film)"
+},
+{
+"answer": "The Parent Trap",
+"value": 65441,
+"source": "The_Parent_Trap_(1998_film)"
+},
+{
+"answer": "Night at the Museum",
+"value": 64648,
+"source": "Night_at_the_Museum"
+},
+{
+"answer": "Hook",
+"value": 56671,
+"source": "Hook_(film)"
+},
+{
+"answer": "Bridge to Terabithia",
+"value": 91533,
+"source": "Bridge_to_Terabithia_(2007_film)"
+},
+{
+"answer": "The Sandlot",
+"value": 49136,
+"source": "The_Sandlot"
+},
+{
+"answer": "Willy Wonka & the Chocolate Factory",
+"value": 62354,
+"source": "Willy_Wonka_&_the_Chocolate_Factory"
+},
+{
+"answer": "The Princess Diaries",
+"value": 79209,
+"source": "The_Princess_Diaries_(film)"
+},
+{
+"answer": "Home Alone 2: Lost in New York",
+"value": 103037,
+"source": "Home_Alone_2:_Lost_in_New_York"
+},
+{
+"answer": "The NeverEnding Story",
+"value": 56865,
+"source": "The_NeverEnding_Story_(film)"
+},
+{
+"answer": "Labyrinth",
+"value": 51697,
+"source": "Labyrinth_(1986_film)"
+},
+{
+"answer": "Babe",
+"value": 39350,
+"source": "Babe_(film)"
+},
+{
+"answer": "The Chronicles of Narnia",
+"value": 51501,
+"source": "The_Chronicles_of_Narnia_(film_series)"
+},
+{
+"answer": "Chitty Chitty Bang Bang",
+"value": 40635,
+"source": "Chitty_Chitty_Bang_Bang"
+},
+{
+"answer": "Pirates of the Caribbean",
+"value": 74044,
+"source": "Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+},
+{
+"answer": "Zathura",
+"value": 44278,
+"source": "Zathura:_A_Space_Adventure"
+},
+{
+"answer": "Holes",
+"value": 45210,
+"source": "Holes_(film)"
+},
+{
+"answer": "Free Willy",
+"value": 31615,
+"source": "Free_Willy"
+},
+{
+"answer": "Honey, I Shrunk the Kids",
+"value": 29578,
+"source": "Honey,_I_Shrunk_the_Kids"
+},
+{
+"answer": "A Minecraft Movie",
+"value": 70124,
+"source": "A_Minecraft_Movie"
+},
+{
+"answer": "Jumanji: Welcome to the Jungle",
+"value": 66349,
+"source": "Jumanji:_Welcome_to_the_Jungle"
+},
+{
+"answer": "Cruella",
+"value": 56898,
+"source": "Cruella_(film)"
+},
+{
+"answer": "Aladdin",
+"value": 55548,
+"source": "Aladdin_(2019_film)"
+},
+{
+"answer": "Stuart Little",
+"value": 34653,
+"source": "Stuart_Little_(film)"
+},
+{
+"answer": "Big",
+"value": 32317,
+"source": "Big_(film)"
+},
+{
+"answer": "Elf",
+"value": 26702,
+"source": "Elf_(film)"
+},
+{
+"answer": "Enchanted",
+"value": 33107,
+"source": "Enchanted_(film)"
+},
+{
+"answer": "Alice in Wonderland",
+"value": 49368,
+"source": "Alice_in_Wonderland_(2010_film)"
+},
+{
+"answer": "Hocus Pocus",
+"value": 32187,
+"source": "Hocus_Pocus_(1993_film)"
+},
+{
+"answer": "Maleficent",
+"value": 47130,
+"source": "Maleficent_(film)"
+},
+{
+"answer": "Casper",
+"value": 31283,
+"source": "Casper_(film)"
+},
+{
+"answer": "How the Grinch Stole Christmas",
+"value": 33916,
+"source": "How_the_Grinch_Stole_Christmas_(2000_film)"
+},
+{
+"answer": "Beauty and the Beast",
+"value": 40346,
+"source": "Beauty_and_the_Beast_(2017_film)"
+},
+{
+"answer": "Paddington",
+"value": 28040,
+"source": "Paddington_(film)"
+},
+{
+"answer": "Wonka",
+"value": 49412,
+"source": "Wonka_(film)"
+},
+{
+"answer": "The Cat in the Hat",
+"value": 48774,
+"source": "The_Cat_in_the_Hat_(2003_film)"
+},
+{
+"answer": "How to Train Your Dragon",
+"value": 64491,
+"source": "How_to_Train_Your_Dragon_(2025_film)"
+},
+{
+"answer": "The Karate Kid",
+"value": 29124,
+"source": "The_Karate_Kid_(2010_film)"
+},
+{
+"answer": "National Treasure",
+"value": 49008,
+"source": "National_Treasure_(film)"
+},
+{
+"answer": "101 Dalmatians",
+"value": 34359,
+"source": "101_Dalmatians_(1996_film)"
+},
+{
+"answer": "Nanny McPhee",
+"value": 30152,
+"source": "Nanny_McPhee"
+},
+{
+"answer": "Mary Poppins Returns",
+"value": 29582,
+"source": "Mary_Poppins_Returns"
+},
+{
+"answer": "The Jungle Book",
+"value": 34297,
+"source": "The_Jungle_Book_(2016_film)"
+},
+{
+"answer": "The Little Mermaid",
+"value": 37367,
+"source": "The_Little_Mermaid_(2023_film)"
+},
+{
+"answer": "Lilo & Stitch",
+"value": 53240,
+"source": "Lilo_&_Stitch_(2025_film)"
+},
+{
+"answer": "Scooby-Doo",
+"value": 60595,
+"source": "Scooby-Doo_(film)"
+},
+{
+"answer": "The Mighty Ducks",
+"value": 21562,
+"source": "The_Mighty_Ducks_(film)"
+},
+{
+"answer": "Space Jam",
+"value": 41396,
+"source": "Space_Jam"
+},
+{
+"answer": "Spy Kids",
+"value": 21996,
+"source": "Spy_Kids_(film)"
+},
+{
+"answer": "Cinderella",
+"value": 31940,
+"source": "Cinderella_(2015_American_film)"
+},
+{
+"answer": "Freaky Friday",
+"value": 26164,
+"source": "Freaky_Friday_(2003_film)"
+},
+{
+"answer": "Cheaper by the Dozen",
+"value": 26317,
+"source": "Cheaper_by_the_Dozen_(2003_film)"
+},
+{
+"answer": "My Girl",
+"value": 44807,
+"source": "My_Girl_(film)"
+},
+{
+"answer": "Mulan",
+"value": 32203,
+"source": "Mulan_(2020_film)"
+},
+{
+"answer": "The Little Rascals",
+"value": 34883,
+"source": "The_Little_Rascals_(film)"
+},
+{
+"answer": "Air Bud",
+"value": 19951,
+"source": "Air_Bud"
+},
+{
+"answer": "Beethoven",
+"value": 19688,
+"source": "Beethoven_(film)"
+},
+{
+"answer": "Remember the Titans",
+"value": 56754,
+"source": "Remember_the_Titans"
+},
+{
+"answer": "Sonic the Hedgehog",
+"value": 38794,
+"source": "Sonic_the_Hedgehog_(film)"
+},
+{
+"answer": "A Christmas Story",
+"value": 23449,
+"source": "A_Christmas_Story"
+},
+{
+"answer": "Kindergarten Cop",
+"value": 32921,
+"source": "Kindergarten_Cop"
+},
+{
+"answer": "Homeward Bound: The Incredible Journey",
+"value": 24712,
+"source": "Homeward_Bound:_The_Incredible_Journey"
+},
+{
+"answer": "Detective Pikachu",
+"value": 35175,
+"source": "Detective_Pikachu_(film)"
+},
+{
+"answer": "The Flintstones",
+"value": 32674,
+"source": "The_Flintstones_(film)"
+},
+{
+"answer": "Flubber",
+"value": 19504,
+"source": "Flubber_(film)"
+},
+{
+"answer": "Daddy Day Care",
+"value": 19358,
+"source": "Daddy_Day_Care"
+},
+{
+"answer": "Rookie of the Year",
+"value": 24251,
+"source": "Rookie_of_the_Year_(film)"
+},
+{
+"answer": "A Cinderella Story",
+"value": 32898,
+"source": "A_Cinderella_Story"
+},
+{
+"answer": "Cool Runnings",
+"value": 23413,
+"source": "Cool_Runnings"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles",
+"value": 28158,
+"source": "Teenage_Mutant_Ninja_Turtles_(2014_film)"
+},
+{
+"answer": "Where the Wild Things Are",
+"value": 21280,
+"source": "Where_the_Wild_Things_Are_(film)"
+},
+{
+"answer": "Old Yeller",
+"value": 18854,
+"source": "Old_Yeller_(film)"
+},
+{
+"answer": "Dr. Dolittle",
+"value": 16906,
+"source": "Dr._Dolittle_(1998_film)"
+},
+{
+"answer": "Peter Pan",
+"value": 20028,
+"source": "Peter_Pan_(2003_film)"
+},
+{
+"answer": "Bedknobs and Broomsticks",
+"value": 17798,
+"source": "Bedknobs_and_Broomsticks"
+},
+{
+"answer": "Annie",
+"value": 38574,
+"source": "Annie_(1982_film)"
+},
+{
+"answer": "High School Musical",
+"value": 38464,
+"source": "High_School_Musical"
+},
+{
+"answer": "Rudy",
+"value": 32750,
+"source": "Rudy_(film)"
+},
+{
+"answer": "Alvin and the Chipmunks",
+"value": 24601,
+"source": "Alvin_and_the_Chipmunks_(film)"
+},
+{
+"answer": "The Bad News Bears",
+"value": 26393,
+"source": "The_Bad_News_Bears"
+},
+{
+"answer": "The Muppet Movie",
+"value": 15354,
+"source": "The_Muppet_Movie"
+},
+{
+"answer": "Ella Enchanted",
+"value": 30800,
+"source": "Ella_Enchanted_(film)"
+},
+{
+"answer": "Richie Rich",
+"value": 19494,
+"source": "Richie_Rich_(film)"
+},
+{
+"answer": "Angels in the Outfield",
+"value": 18429,
+"source": "Angels_in_the_Outfield_(1994_film)"
+},
+{
+"answer": "Jingle All the Way",
+"value": 14396,
+"source": "Jingle_All_the_Way"
+},
+{
+"answer": "The Santa Clause",
+"value": 11795,
+"source": "The_Santa_Clause"
+},
+{
+"answer": "George of the Jungle",
+"value": 21899,
+"source": "George_of_the_Jungle_(film)"
+},
+{
+"answer": "Dumbo",
+"value": 16354,
+"source": "Dumbo_(2019_film)"
+},
+{
+"answer": "Jungle Cruise",
+"value": 26761,
+"source": "Jungle_Cruise_(film)"
+},
+{
+"answer": "Percy Jackson & the Olympians: The Lightning Thief",
+"value": 35281,
+"source": "Percy_Jackson_&_the_Olympians:_The_Lightning_Thief"
+},
+{
+"answer": "Pete's Dragon",
+"value": 14112,
+"source": "Pete's_Dragon_(2016_film)"
+},
+{
+"answer": "Swiss Family Robinson",
+"value": 13975,
+"source": "Swiss_Family_Robinson_(1960_film)"
+},
+{
+"answer": "Dennis the Menace",
+"value": 17351,
+"source": "Dennis_the_Menace_(film)"
+},
+{
+"answer": "Now and Then",
+"value": 17853,
+"source": "Now_and_Then_(film)"
+},
+{
+"answer": "Marley & Me",
+"value": 22219,
+"source": "Marley_&_Me_(film)"
+},
+{
+"answer": "Descendants",
+"value": 29191,
+"source": "Descendants_(2015_film)"
+},
+{
+"answer": "Paddington 2",
+"value": 19998,
+"source": "Paddington_2"
+},
+{
+"answer": "Miracle on 34th Street",
+"value": 12528,
+"source": "Miracle_on_34th_Street_(1994_film)"
+},
+{
+"answer": "Muppet Treasure Island",
+"value": 12242,
+"source": "Muppet_Treasure_Island"
+},
+{
+"answer": "Lemony Snicket's A Series of Unfortunate Events",
+"value": 31105,
+"source": "Lemony_Snicket's_A_Series_of_Unfortunate_Events"
+},
+{
+"answer": "Pee-wee's Big Adventure",
+"value": 19373,
+"source": "Pee-wee's_Big_Adventure"
+},
+{
+"answer": "Home Alone 3",
+"value": 22213,
+"source": "Home_Alone_3"
+},
+{
+"answer": "Inspector Gadget",
+"value": 17716,
+"source": "Inspector_Gadget_(film)"
+},
+{
+"answer": "The BFG",
+"value": 27657,
+"source": "The_BFG_(2016_film)"
+},
+{
+"answer": "Charlotte's Web",
+"value": 15126,
+"source": "Charlotte's_Web_(2006_film)"
+},
+{
+"answer": "The Pacifier",
+"value": 17503,
+"source": "The_Pacifier"
+},
+{
+"answer": "Baby's Day Out",
+"value": 14418,
+"source": "Baby's_Day_Out"
+},
+{
+"answer": "The Muppet Christmas Carol",
+"value": 11289,
+"source": "The_Muppet_Christmas_Carol"
+},
+{
+"answer": "Oz the Great and Powerful",
+"value": 26267,
+"source": "Oz_the_Great_and_Powerful"
+},
+{
+"answer": "Journey to the Center of the Earth",
+"value": 25950,
+"source": "Journey_to_the_Center_of_the_Earth_(2008_theatrical_film)"
+},
+{
+"answer": "The Golden Compass",
+"value": 29539,
+"source": "The_Golden_Compass_(film)"
+},
+{
+"answer": "Willow",
+"value": 32351,
+"source": "Willow_(1988_film)"
+},
+{
+"answer": "Diary of a Wimpy Kid",
+"value": 27737,
+"source": "Diary_of_a_Wimpy_Kid_(2010_film)"
+},
+{
+"answer": "The Smurfs",
+"value": 15858,
+"source": "The_Smurfs_(film)"
+},
+{
+"answer": "Oliver!",
+"value": 21428,
+"source": "Oliver!_(film)"
+},
+{
+"answer": "Goosebumps",
+"value": 16582,
+"source": "Goosebumps_(film)"
+},
+{
+"answer": "Tomorrowland",
+"value": 32701,
+"source": "Tomorrowland_(film)"
+},
+{
+"answer": "Sky High",
+"value": 28764,
+"source": "Sky_High_(2005_film)"
+},
+{
+"answer": "A Little Princess",
+"value": 20414,
+"source": "A_Little_Princess_(1995_film)"
+},
+{
+"answer": "Problem Child",
+"value": 13227,
+"source": "Problem_Child_(film)"
+},
+{
+"answer": "Newsies",
+"value": 20293,
+"source": "Newsies"
+},
+{
+"answer": "Ever After",
+"value": 18580,
+"source": "Ever_After"
+},
+{
+"answer": "Night at the Museum: Battle of the Smithsonian",
+"value": 34793,
+"source": "Night_at_the_Museum:_Battle_of_the_Smithsonian"
+},
+{
+"answer": "The Game Plan",
+"value": 18274,
+"source": "The_Game_Plan_(film)"
+},
+{
+"answer": "Mighty Morphin Power Rangers: The Movie",
+"value": 14170,
+"source": "Mighty_Morphin_Power_Rangers:_The_Movie"
+},
+{
+"answer": "The Haunted Mansion",
+"value": 14503,
+"source": "The_Haunted_Mansion_(2003_film)"
+},
+{
+"answer": "Blank Check",
+"value": 12367,
+"source": "Blank_Check_(film)"
+},
+{
+"answer": "The Dark Crystal",
+"value": 28948,
+"source": "The_Dark_Crystal"
+},
+{
+"answer": "Hop",
+"value": 15758,
+"source": "Hop_(film)"
+},
+{
+"answer": "Like Mike",
+"value": 11934,
+"source": "Like_Mike"
+},
+{
+"answer": "Harriet the Spy",
+"value": 12272,
+"source": "Harriet_the_Spy_(film)"
+},
+{
+"answer": "Garfield: The Movie",
+"value": 13400,
+"source": "Garfield:_The_Movie"
+},
+{
+"answer": "Call of the Wild",
+"value": 20853,
+"source": "The_Call_of_the_Wild_(2020_film)"
+},
+{
+"answer": "Heavyweights",
+"value": 12701,
+"source": "Heavyweights"
+},
+{
+"answer": "Little Giants",
+"value": 10844,
+"source": "Little_Giants"
+},
+{
+"answer": "Cats & Dogs",
+"value": 14452,
+"source": "Cats_&_Dogs"
+},
+{
+"answer": "Short Circuit",
+"value": 23635,
+"source": "Short_Circuit_(1986_film)"
+},
+{
+"answer": "Peter Rabbit",
+"value": 14275,
+"source": "Peter_Rabbit_(film)"
+},
+{
+"answer": "Christopher Robin",
+"value": 18368,
+"source": "Christopher_Robin_(film)"
+},
+{
+"answer": "3 Ninjas",
+"value": 11826,
+"source": "3_Ninjas_(film)"
+},
+{
+"answer": "The Secret Garden",
+"value": 15779,
+"source": "The_Secret_Garden_(1993_film)"
+},
+{
+"answer": "Return to Oz",
+"value": 21920,
+"source": "Return_to_Oz"
+},
+{
+"answer": "Tuck Everlasting",
+"value": 30334,
+"source": "Tuck_Everlasting_(2002_film)"
+},
+{
+"answer": "Because of Winn-Dixie",
+"value": 13010,
+"source": "Because_of_Winn-Dixie_(film)"
+},
+{
+"answer": "D2: The Mighty Ducks",
+"value": 12135,
+"source": "D2:_The_Mighty_Ducks"
+},
+{
+"answer": "Journey 2: The Mysterious Island",
+"value": 26121,
+"source": "Journey_2:_The_Mysterious_Island"
+},
+{
+"answer": "Lassie",
+"value": 12077,
+"source": "Lassie"
+},
+{
+"answer": "The Big Green",
+"value": 8073,
+"source": "The_Big_Green"
+},
+{
+"answer": "Camp Rock",
+"value": 14565,
+"source": "Camp_Rock"
+},
+{
+"answer": "Good Burger",
+"value": 19423,
+"source": "Good_Burger"
+},
+{
+"answer": "Halloweentown",
+"value": 14608,
+"source": "Halloweentown_(film)"
+},
+{
+"answer": "Honey, I Blew Up the Kid",
+"value": 13765,
+"source": "Honey,_I_Blew_Up_the_Kid"
+},
+{
+"answer": "The Spiderwick Chronicles",
+"value": 17326,
+"source": "The_Spiderwick_Chronicles_(film)"
+},
+{
+"answer": "Miracle",
+"value": 12845,
+"source": "Miracle_(2004_film)"
+},
+{
+"answer": "Flight of the Navigator",
+"value": 17860,
+"source": "Flight_of_the_Navigator"
+},
+{
+"answer": "The Lizzie McGuire Movie",
+"value": 14147,
+"source": "The_Lizzie_McGuire_Movie"
+},
+{
+"answer": "The Love Bug",
+"value": 3950,
+"source": "The_Love_Bug_(1997_film)"
+},
+{
+"answer": "Big Fat Liar",
+"value": 16760,
+"source": "Big_Fat_Liar"
+},
+{
+"answer": "Clifford the Big Red Dog",
+"value": 10615,
+"source": "Clifford_the_Big_Red_Dog_(film)"
+},
+{
+"answer": "Eragon",
+"value": 15804,
+"source": "Eragon_(film)"
+},
+{
+"answer": "Jack",
+"value": 17877,
+"source": "Jack_(1996_film)"
+},
+{
+"answer": "The Rocketeer",
+"value": 23212,
+"source": "The_Rocketeer_(film)"
+},
+{
+"answer": "Aquamarine",
+"value": 21195,
+"source": "Aquamarine_(film)"
+},
+{
+"answer": "Fly Away Home",
+"value": 12137,
+"source": "Fly_Away_Home"
+},
+{
+"answer": "Bedtime Stories",
+"value": 13298,
+"source": "Bedtime_Stories_(film)"
+},
+{
+"answer": "The Rookie",
+"value": 21668,
+"source": "The_Rookie_(2002_film)"
+},
+{
+"answer": "Akeelah and the Bee",
+"value": 20048,
+"source": "Akeelah_and_the_Bee"
+},
+{
+"answer": "The Indian in the Cupboard",
+"value": 16514,
+"source": "The_Indian_in_the_Cupboard_(film)"
+},
+{
+"answer": "Are We There Yet?",
+"value": 9968,
+"source": "Are_We_There_Yet?_(film)"
+},
+{
+"answer": "Eight Below",
+"value": 12416,
+"source": "Eight_Below"
+},
+{
+"answer": "Camp Nowhere",
+"value": 5939,
+"source": "Camp_Nowhere"
+},
+{
+"answer": "Race to Witch Mountain",
+"value": 13265,
+"source": "Race_to_Witch_Mountain"
+},
+{
+"answer": "Jack Frost",
+"value": 9764,
+"source": "Jack_Frost_(1998_film)"
+},
+{
+"answer": "National Velvet",
+"value": 8150,
+"source": "National_Velvet_(film)"
+},
+{
+"answer": "The House with a Clock in Its Walls",
+"value": 17317,
+"source": "The_House_with_a_Clock_in_Its_Walls_(film)"
+},
+{
+"answer": "Agent Cody Banks",
+"value": 12830,
+"source": "Agent_Cody_Banks"
+},
+{
+"answer": "Dora and the Lost City of Gold",
+"value": 17273,
+"source": "Dora_and_the_Lost_City_of_Gold"
+},
+{
+"answer": "Black Beauty",
+"value": 7819,
+"source": "Black_Beauty_(2020_film)"
+},
+{
+"answer": "A Wrinkle in Time",
+"value": 14402,
+"source": "A_Wrinkle_in_Time_(2018_film)"
+},
+{
+"answer": "Hannah Montana: The Movie",
+"value": 11404,
+"source": "Hannah_Montana:_The_Movie"
+},
+{
+"answer": "Zenon: Girl of the 21st Century",
+"value": 9608,
+"source": "Zenon:_Girl_of_the_21st_Century_(film)"
+},
+{
+"answer": "The Santa Clause 2",
+"value": 6079,
+"source": "The_Santa_Clause_2"
+},
+{
+"answer": "Dolphin Tale",
+"value": 7052,
+"source": "Dolphin_Tale"
+},
+{
+"answer": "Hotel for Dogs",
+"value": 6126,
+"source": "Hotel_for_Dogs_(film)"
+},
+{
+"answer": "Babe: Pig in the City",
+"value": 13574,
+"source": "Babe:_Pig_in_the_City"
+},
+{
+"answer": "Togo",
+"value": 15926,
+"source": "Togo_(film)"
+},
+{
+"answer": "White Fang",
+"value": 9339,
+"source": "White_Fang_(1991_film)"
+},
+{
+"answer": "Mr. Popper's Penguins",
+"value": 8365,
+"source": "Mr._Popper's_Penguins_(film)"
+},
+{
+"answer": "Adventures in Babysitting",
+"value": 6737,
+"source": "Adventures_in_Babysitting_(2016_film)"
+},
+{
+"answer": "Mac and Me",
+"value": 11981,
+"source": "Mac_and_Me"
+},
+{
+"answer": "My Dog Skip",
+"value": 4964,
+"source": "My_Dog_Skip_(film)"
+},
+{
+"answer": "Explorers",
+"value": 11168,
+"source": "Explorers_(film)"
+},
+{
+"answer": "RV",
+"value": 12728,
+"source": "RV_(film)"
+},
+{
+"answer": "Smart House",
+"value": 7257,
+"source": "Smart_House"
+},
+{
+"answer": "Troop Beverly Hills",
+"value": 8399,
+"source": "Troop_Beverly_Hills"
+},
+{
+"answer": "The Last Starfighter",
+"value": 14719,
+"source": "The_Last_Starfighter"
+},
+{
+"answer": "Inkheart",
+"value": 9297,
+"source": "Inkheart_(film)"
+},
+{
+"answer": "Harry and the Hendersons",
+"value": 10212,
+"source": "Harry_and_the_Hendersons"
+},
+{
+"answer": "Shiloh",
+"value": 3758,
+"source": "Shiloh_(film)"
+},
+{
+"answer": "Escape to Witch Mountain",
+"value": 9342,
+"source": "Escape_to_Witch_Mountain_(1975_film)"
+},
+{
+"answer": "Snow Dogs",
+"value": 7972,
+"source": "Snow_Dogs"
+},
+{
+"answer": "Brink!",
+"value": 6757,
+"source": "Brink!"
+},
+{
+"answer": "Benji",
+"value": 4245,
+"source": "Benji_(1974_film)"
+},
+{
+"answer": "Flicka",
+"value": 3676,
+"source": "Flicka"
+},
+{
+"answer": "Jungle 2 Jungle",
+"value": 10271,
+"source": "Jungle_2_Jungle"
+},
+{
+"answer": "The Borrowers",
+"value": 9803,
+"source": "The_Borrowers_(1997_film)"
+},
+{
+"answer": "Tooth Fairy",
+"value": 11523,
+"source": "Tooth_Fairy_(2010_film)"
+},
+{
+"answer": "Max Keeble's Big Move",
+"value": 8500,
+"source": "Max_Keeble's_Big_Move"
+},
+{
+"answer": "Snow Day",
+"value": 8435,
+"source": "Snow_Day_(2000_film)"
+},
+{
+"answer": "Stuart Little 2",
+"value": 10857,
+"source": "Stuart_Little_2"
+},
+{
+"answer": "The Christmas Chronicles",
+"value": 6307,
+"source": "The_Christmas_Chronicles"
+},
+{
+"answer": "Ramona and Beezus",
+"value": 11711,
+"source": "Ramona_and_Beezus"
+},
+{
+"answer": "Pollyanna",
+"value": 9751,
+"source": "Pollyanna_(1960_film)"
+},
+{
+"answer": "Yours, Mine & Ours",
+"value": 9844,
+"source": "Yours,_Mine_&_Ours_(2005_film)"
+},
+{
+"answer": "The Nutcracker and the Four Realms",
+"value": 10427,
+"source": "The_Nutcracker_and_the_Four_Realms"
+},
+{
+"answer": "Ernest Goes to Camp",
+"value": 6960,
+"source": "Ernest_Goes_to_Camp"
+},
+{
+"answer": "Fred Claus",
+"value": 5132,
+"source": "Fred_Claus"
+},
+{
+"answer": "The Absent-Minded Professor",
+"value": 8015,
+"source": "The_Absent-Minded_Professor"
+},
+{
+"answer": "The Shaggy Dog",
+"value": 7824,
+"source": "The_Shaggy_Dog_(2006_film)"
+},
+{
+"answer": "Batteries Not Included",
+"value": 11114,
+"source": "Batteries_Not_Included"
+},
+{
+"answer": "Little Big League",
+"value": 9348,
+"source": "Little_Big_League"
+},
+{
+"answer": "Baby Geniuses",
+"value": 5405,
+"source": "Baby_Geniuses"
+},
+{
+"answer": "The Spy Next Door",
+"value": 8064,
+"source": "The_Spy_Next_Door"
+},
+{
+"answer": "Nim's Island",
+"value": 7329,
+"source": "Nim's_Island"
+},
+{
+"answer": "Kicking & Screaming",
+"value": 8097,
+"source": "Kicking_&_Screaming_(2005_film)"
+},
+{
+"answer": "Paulie",
+"value": 9499,
+"source": "Paulie_(film)"
+},
+{
+"answer": "Young Sherlock Holmes",
+"value": 9114,
+"source": "Young_Sherlock_Holmes"
+},
+{
+"answer": "Noelle",
+"value": 7265,
+"source": "Noelle_(2019_film)"
+},
+{
+"answer": "D.A.R.Y.L.",
+"value": 7785,
+"source": "D.A.R.Y.L."
+},
+{
+"answer": "Nancy Drew",
+"value": 5946,
+"source": "Nancy_Drew_(2007_film)"
+},
+{
+"answer": "That Darn Cat!",
+"value": 3707,
+"source": "That_Darn_Cat_(1997_film)"
+},
+{
+"answer": "Mousehunt",
+"value": 438,
+"source": "MouseHunt"
+},
+{
+"answer": "Ladybugs",
+"value": 6034,
+"source": "Ladybugs_(film)"
+},
+{
+"answer": "Cop and a Half",
+"value": 3706,
+"source": "Cop_and_a_Half"
+},
+{
+"answer": "Kit Kittredge: An American Girl",
+"value": 4458,
+"source": "Kit_Kittredge:_An_American_Girl"
+},
+{
+"answer": "Short Circuit 2",
+"value": 6159,
+"source": "Short_Circuit_2"
+},
+{
+"answer": "Mr. Nanny",
+"value": 2330,
+"source": "Mr._Nanny"
+},
+{
+"answer": "Cloak & Dagger",
+"value": 6155,
+"source": "Cloak_&_Dagger_(1984_film)"
+},
+{
+"answer": "Man of the House",
+"value": 6897,
+"source": "Man_of_the_House_(2005_film)"
+},
+{
+"answer": "Iron Will",
+"value": 5096,
+"source": "Iron_Will"
+},
+{
+"answer": "Tom and Huck",
+"value": 6854,
+"source": "Tom_and_Huck"
+},
+{
+"answer": "Dunston Checks In",
+"value": 6172,
+"source": "Dunston_Checks_In"
+},
+{
+"answer": "Wild America",
+"value": 6613,
+"source": "Wild_America_(film)"
+},
+{
+"answer": "My Favorite Martian",
+"value": 5474,
+"source": "My_Favorite_Martian_(film)"
+},
+{
+"answer": "Ernest Saves Christmas",
+"value": 3725,
+"source": "Ernest_Saves_Christmas"
+},
+{
+"answer": "First Kid",
+"value": 5100,
+"source": "First_Kid"
+},
+{
+"answer": "Prancer",
+"value": 2424,
+"source": "Prancer_(film)"
+},
+{
+"answer": "Andre",
+"value": 4058,
+"source": "Andre_(film)"
+},
+{
+"answer": "Operation Dumbo Drop",
+"value": 4208,
+"source": "Operation_Dumbo_Drop"
+},
+{
+"answer": "Monkey Trouble",
+"value": 2788,
+"source": "Monkey_Trouble"
+}
+]
+}

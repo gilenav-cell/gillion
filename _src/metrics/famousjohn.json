@@ -1,0 +1,661 @@
+{
+"question": "Name a famous person or character named John, Jon, Johnny or Jonathan",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "John F. Kennedy",
+"value": 454119,
+"source": "John_F._Kennedy"
+},
+{
+"answer": "John Lennon",
+"value": 272608,
+"source": "John_Lennon"
+},
+{
+"answer": "Johnny Depp",
+"value": 320211,
+"source": "Johnny_Depp"
+},
+{
+"answer": "John Travolta",
+"value": 272223,
+"source": "John_Travolta"
+},
+{
+"answer": "Johnny Cash",
+"value": 222925,
+"source": "Johnny_Cash"
+},
+{
+"answer": "Elton John",
+"value": 217587,
+"source": "Elton_John"
+},
+{
+"answer": "John Cena",
+"value": 194416,
+"source": "John_Cena"
+},
+{
+"answer": "John Wayne",
+"value": 174892,
+"source": "John_Wayne"
+},
+{
+"answer": "John Krasinski",
+"value": 255198,
+"source": "John_Krasinski"
+},
+{
+"answer": "Jon Hamm",
+"value": 340069,
+"source": "Jon_Hamm"
+},
+{
+"answer": "John Mulaney",
+"value": 149621,
+"source": "John_Mulaney"
+},
+{
+"answer": "John Adams",
+"value": 148622,
+"source": "John_Adams"
+},
+{
+"answer": "John Goodman",
+"value": 149461,
+"source": "John_Goodman"
+},
+{
+"answer": "John Candy",
+"value": 146649,
+"source": "John_Candy"
+},
+{
+"answer": "Jon Stewart",
+"value": 124091,
+"source": "Jon_Stewart"
+},
+{
+"answer": "John Stamos",
+"value": 123550,
+"source": "John_Stamos"
+},
+{
+"answer": "John McCain",
+"value": 142966,
+"source": "John_McCain"
+},
+{
+"answer": "Jon Bon Jovi",
+"value": 108386,
+"source": "Jon_Bon_Jovi"
+},
+{
+"answer": "Pope John Paul II",
+"value": 143195,
+"source": "Pope_John_Paul_II"
+},
+{
+"answer": "John Wick",
+"value": 100049,
+"source": "John_Wick"
+},
+{
+"answer": "John D. Rockefeller",
+"value": 129006,
+"source": "John_D._Rockefeller"
+},
+{
+"answer": "Johnny Carson",
+"value": 109105,
+"source": "Johnny_Carson"
+},
+{
+"answer": "John Cusack",
+"value": 137797,
+"source": "John_Cusack"
+},
+{
+"answer": "John Denver",
+"value": 126338,
+"source": "John_Denver"
+},
+{
+"answer": "John Mayer",
+"value": 79353,
+"source": "John_Mayer"
+},
+{
+"answer": "Jon Jones",
+"value": 165192,
+"source": "Jon_Jones"
+},
+{
+"answer": "John Malkovich",
+"value": 120110,
+"source": "John_Malkovich"
+},
+{
+"answer": "John Williams",
+"value": 117481,
+"source": "John_Williams"
+},
+{
+"answer": "Johnny Knoxville",
+"value": 101360,
+"source": "Johnny_Knoxville"
+},
+{
+"answer": "John Belushi",
+"value": 121672,
+"source": "John_Belushi"
+},
+{
+"answer": "John Cleese",
+"value": 118972,
+"source": "John_Cleese"
+},
+{
+"answer": "John Lithgow",
+"value": 116439,
+"source": "John_Lithgow"
+},
+{
+"answer": "John Kerry",
+"value": 82413,
+"source": "John_Kerry"
+},
+{
+"answer": "John Legend",
+"value": 50715,
+"source": "John_Legend"
+},
+{
+"answer": "John Steinbeck",
+"value": 99652,
+"source": "John_Steinbeck"
+},
+{
+"answer": "John Hughes",
+"value": 89733,
+"source": "John_Hughes"
+},
+{
+"answer": "John Oliver",
+"value": 54601,
+"source": "John_Oliver"
+},
+{
+"answer": "Jon Ossoff",
+"value": 656059,
+"source": "Jon_Ossoff"
+},
+{
+"answer": "John Madden",
+"value": 56715,
+"source": "John_Madden"
+},
+{
+"answer": "John Quincy Adams",
+"value": 85728,
+"source": "John_Quincy_Adams"
+},
+{
+"answer": "John the Baptist",
+"value": 67594,
+"source": "John_the_Baptist"
+},
+{
+"answer": "John C. Reilly",
+"value": 68046,
+"source": "John_C._Reilly"
+},
+{
+"answer": "Jon Favreau",
+"value": 223156,
+"source": "Jon_Favreau"
+},
+{
+"answer": "John Wilkes Booth",
+"value": 72110,
+"source": "John_Wilkes_Booth"
+},
+{
+"answer": "John Fetterman",
+"value": 167763,
+"source": "John_Fetterman"
+},
+{
+"answer": "John McEnroe",
+"value": 68704,
+"source": "John_McEnroe"
+},
+{
+"answer": "Jon Snow",
+"value": 29677,
+"source": "Jon_Snow_(character)"
+},
+{
+"answer": "John Elway",
+"value": 41684,
+"source": "John_Elway"
+},
+{
+"answer": "Jon Voight",
+"value": 149520,
+"source": "Jon_Voight"
+},
+{
+"answer": "John Tyler",
+"value": 66583,
+"source": "John_Tyler"
+},
+{
+"answer": "John Grisham",
+"value": 57212,
+"source": "John_Grisham"
+},
+{
+"answer": "Johnny Manziel",
+"value": 65337,
+"source": "Johnny_Manziel"
+},
+{
+"answer": "Jonathan Majors",
+"value": 179947,
+"source": "Jonathan_Majors"
+},
+{
+"answer": "John Glenn",
+"value": 45743,
+"source": "John_Glenn"
+},
+{
+"answer": "John Hancock",
+"value": 29996,
+"source": "John_Hancock"
+},
+{
+"answer": "John Brown",
+"value": 104316,
+"source": "John_Brown_(abolitionist)"
+},
+{
+"answer": "John Leguizamo",
+"value": 122285,
+"source": "John_Leguizamo"
+},
+{
+"answer": "John Turturro",
+"value": 119605,
+"source": "John_Turturro"
+},
+{
+"answer": "John Rambo",
+"value": 71134,
+"source": "John_Rambo_(film)"
+},
+{
+"answer": "Olivia Newton-John",
+"value": 167882,
+"source": "Olivia_Newton-John"
+},
+{
+"answer": "John Harbaugh",
+"value": 49176,
+"source": "John_Harbaugh"
+},
+{
+"answer": "Johnny Bravo",
+"value": 20446,
+"source": "Johnny_Bravo"
+},
+{
+"answer": "John Stockton",
+"value": 38652,
+"source": "John_Stockton"
+},
+{
+"answer": "Jon Gruden",
+"value": 40476,
+"source": "Jon_Gruden"
+},
+{
+"answer": "Jonathan Bailey",
+"value": 107722,
+"source": "Jonathan_Bailey"
+},
+{
+"answer": "John Daly",
+"value": 43594,
+"source": "John_Daly_(golfer)"
+},
+{
+"answer": "John Locke",
+"value": 56372,
+"source": "John_Locke"
+},
+{
+"answer": "Johnny Galecki",
+"value": 104001,
+"source": "Johnny_Galecki"
+},
+{
+"answer": "John Bonham",
+"value": 109169,
+"source": "John_Bonham"
+},
+{
+"answer": "Jonathan Groff",
+"value": 98618,
+"source": "Jonathan_Groff"
+},
+{
+"answer": "John Doe",
+"value": 39263,
+"source": "John_Doe"
+},
+{
+"answer": "John Roberts",
+"value": 58773,
+"source": "John_Roberts"
+},
+{
+"answer": "John David Washington",
+"value": 72581,
+"source": "John_David_Washington"
+},
+{
+"answer": "Johnny Unitas",
+"value": 20536,
+"source": "Johnny_Unitas"
+},
+{
+"answer": "John Wall",
+"value": 21582,
+"source": "John_Wall"
+},
+{
+"answer": "John Henry",
+"value": 31013,
+"source": "John_Henry_(folklore)"
+},
+{
+"answer": "John Fogerty",
+"value": 81048,
+"source": "John_Fogerty"
+},
+{
+"answer": "Jon Cryer",
+"value": 65129,
+"source": "Jon_Cryer"
+},
+{
+"answer": "John Gotti",
+"value": 116804,
+"source": "John_Gotti"
+},
+{
+"answer": "Johnny Appleseed",
+"value": 31004,
+"source": "Johnny_Appleseed"
+},
+{
+"answer": "Jon Rahm",
+"value": 22099,
+"source": "Jon_Rahm"
+},
+{
+"answer": "John Smith",
+"value": 26570,
+"source": "John_Smith_(explorer)"
+},
+{
+"answer": "John Mellencamp",
+"value": 70472,
+"source": "John_Mellencamp"
+},
+{
+"answer": "Johnny Rotten",
+"value": 68078,
+"source": "John_Lydon"
+},
+{
+"answer": "John Smoltz",
+"value": 18310,
+"source": "John_Smoltz"
+},
+{
+"answer": "Johnny Cage",
+"value": 26525,
+"source": "Johnny_Cage"
+},
+{
+"answer": "Jon Lovitz",
+"value": 50954,
+"source": "Jon_Lovitz"
+},
+{
+"answer": "Jon Heder",
+"value": 49748,
+"source": "Jon_Heder"
+},
+{
+"answer": "Jonathan Taylor Thomas",
+"value": 53165,
+"source": "Jonathan_Taylor_Thomas"
+},
+{
+"answer": "Johnny Storm",
+"value": 23779,
+"source": "Human_Torch"
+},
+{
+"answer": "John Calipari",
+"value": 15618,
+"source": "John_Calipari"
+},
+{
+"answer": "John Cougar",
+"value": 70472,
+"source": "John_Mellencamp"
+},
+{
+"answer": "Johnny Bench",
+"value": 16633,
+"source": "Johnny_Bench"
+},
+{
+"answer": "John Dillinger",
+"value": 73880,
+"source": "John_Dillinger"
+},
+{
+"answer": "Long John Silver",
+"value": 19082,
+"source": "Long_John_Silver"
+},
+{
+"answer": "John Edwards",
+"value": 34449,
+"source": "John_Edwards"
+},
+{
+"answer": "John Wooden",
+"value": 12476,
+"source": "John_Wooden"
+},
+{
+"answer": "John Paul Jones",
+"value": 62967,
+"source": "John_Paul_Jones_(musician)"
+},
+{
+"answer": "John Nash",
+"value": 71724,
+"source": "John_Forbes_Nash_Jr."
+},
+{
+"answer": "John Cho",
+"value": 42391,
+"source": "John_Cho"
+},
+{
+"answer": "Jon Lester",
+"value": 12345,
+"source": "Jon_Lester"
+},
+{
+"answer": "John Muir",
+"value": 26396,
+"source": "John_Muir"
+},
+{
+"answer": "John Deere",
+"value": 26017,
+"source": "John_Deere"
+},
+{
+"answer": "Little John",
+"value": 10760,
+"source": "Little_John"
+},
+{
+"answer": "John Coltrane",
+"value": 50717,
+"source": "John_Coltrane"
+},
+{
+"answer": "John Force",
+"value": 5686,
+"source": "John_Force"
+},
+{
+"answer": "John Boyega",
+"value": 33012,
+"source": "John_Boyega"
+},
+{
+"answer": "John Jay",
+"value": 20477,
+"source": "John_Jay"
+},
+{
+"answer": "John Connor",
+"value": 13552,
+"source": "John_Connor"
+},
+{
+"answer": "John Prine",
+"value": 47724,
+"source": "John_Prine"
+},
+{
+"answer": "John Watson",
+"value": 15596,
+"source": "Dr._Watson"
+},
+{
+"answer": "John le Carre",
+"value": 51183,
+"source": "John_le_Carré"
+},
+{
+"answer": "John Marshall",
+"value": 18019,
+"source": "John_Marshall"
+},
+{
+"answer": "Johnny Mathis",
+"value": 34127,
+"source": "Johnny_Mathis"
+},
+{
+"answer": "John Green",
+"value": 46760,
+"source": "John_Green"
+},
+{
+"answer": "Johnny Tremain",
+"value": 3607,
+"source": "Johnny_Tremain"
+},
+{
+"answer": "John McClane",
+"value": 8239,
+"source": "John_McClane"
+},
+{
+"answer": "John Hopkins",
+"value": 14289,
+"source": "John_Hopkins_(actor)"
+},
+{
+"answer": "John Hammond",
+"value": 9672,
+"source": "John_Hammond_(Jurassic_Park)"
+},
+{
+"answer": "John Boehner",
+"value": 16978,
+"source": "John_Boehner"
+},
+{
+"answer": "Jon Arbuckle",
+"value": 4626,
+"source": "Jon_Arbuckle"
+},
+{
+"answer": "John Kasich",
+"value": 17559,
+"source": "John_Kasich"
+},
+{
+"answer": "John Dutton",
+"value": null,
+"source": null
+},
+{
+"answer": "John Keats",
+"value": 35226,
+"source": "John_Keats"
+},
+{
+"answer": "John Coffey",
+"value": null,
+"source": null
+},
+{
+"answer": "John Milton",
+"value": 32996,
+"source": "John_Milton"
+},
+{
+"answer": "Jon Krakauer",
+"value": 31769,
+"source": "Jon_Krakauer"
+},
+{
+"answer": "Johnny Weir",
+"value": 18054,
+"source": "Johnny_Weir"
+},
+{
+"answer": "John Tesh",
+"value": 19521,
+"source": "John_Tesh"
+},
+{
+"answer": "Jonathan Van Ness",
+"value": 10491,
+"source": "Jonathan_Van_Ness"
+},
+{
+"answer": "John Updike",
+"value": 17805,
+"source": "John_Updike"
+}
+]
+}

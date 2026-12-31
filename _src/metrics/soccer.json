@@ -1,0 +1,4036 @@
+{
+"question": "Name a famous soccer player (men or women, any era)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Cristiano Ronaldo",
+"value": 993771,
+"source": "Cristiano_Ronaldo"
+},
+{
+"answer": "Lionel Messi",
+"value": 665034,
+"source": "Lionel_Messi"
+},
+{
+"answer": "Kylian Mbappé",
+"value": 312271,
+"source": "Kylian_Mbappé"
+},
+{
+"answer": "Neymar",
+"value": 234793,
+"source": "Neymar"
+},
+{
+"answer": "David Beckham",
+"value": 174731,
+"source": "David_Beckham"
+},
+{
+"answer": "Erling Haaland",
+"value": 308109,
+"source": "Erling_Haaland"
+},
+{
+"answer": "Mohamed Salah",
+"value": 308524,
+"source": "Mohamed_Salah"
+},
+{
+"answer": "Ronaldinho",
+"value": 271554,
+"source": "Ronaldinho"
+},
+{
+"answer": "Harry Kane",
+"value": 359255,
+"source": "Harry_Kane"
+},
+{
+"answer": "Diego Maradona",
+"value": 152814,
+"source": "Diego_Maradona"
+},
+{
+"answer": "Pelé",
+"value": 131461,
+"source": "Pelé"
+},
+{
+"answer": "Zlatan Ibrahimović",
+"value": 178165,
+"source": "Zlatan_Ibrahimović"
+},
+{
+"answer": "Zinedine Zidane",
+"value": 147938,
+"source": "Zinedine_Zidane"
+},
+{
+"answer": "Wayne Rooney",
+"value": 152191,
+"source": "Wayne_Rooney"
+},
+{
+"answer": "Robert Lewandowski",
+"value": 212087,
+"source": "Robert_Lewandowski"
+},
+{
+"answer": "Ronaldo Nazário",
+"value": 182017,
+"source": "Ronaldo_(Brazilian_footballer)"
+},
+{
+"answer": "Lamine Yamal",
+"value": 365296,
+"source": "Lamine_Yamal"
+},
+{
+"answer": "Jude Bellingham",
+"value": 300463,
+"source": "Jude_Bellingham"
+},
+{
+"answer": "Thierry Henry",
+"value": 150693,
+"source": "Thierry_Henry"
+},
+{
+"answer": "Luis Suárez",
+"value": 131478,
+"source": "Luis_Suárez"
+},
+{
+"answer": "Vinícius Júnior",
+"value": 136602,
+"source": "Vinícius_Júnior"
+},
+{
+"answer": "Marcus Rashford",
+"value": 229816,
+"source": "Marcus_Rashford"
+},
+{
+"answer": "Sergio Ramos",
+"value": 118040,
+"source": "Sergio_Ramos"
+},
+{
+"answer": "Luka Modrić",
+"value": 114509,
+"source": "Luka_Modrić"
+},
+{
+"answer": "Karim Benzema",
+"value": 125659,
+"source": "Karim_Benzema"
+},
+{
+"answer": "Kevin De Bruyne",
+"value": 109894,
+"source": "Kevin_De_Bruyne"
+},
+{
+"answer": "Frank Lampard",
+"value": 116209,
+"source": "Frank_Lampard"
+},
+{
+"answer": "Kaká",
+"value": 86101,
+"source": "Kaká"
+},
+{
+"answer": "Gareth Bale",
+"value": 92642,
+"source": "Gareth_Bale"
+},
+{
+"answer": "Gerard Piqué",
+"value": 132958,
+"source": "Gerard_Piqué"
+},
+{
+"answer": "Manuel Neuer",
+"value": 103063,
+"source": "Manuel_Neuer"
+},
+{
+"answer": "Raheem Sterling",
+"value": 173763,
+"source": "Raheem_Sterling"
+},
+{
+"answer": "Bukayo Saka",
+"value": 104768,
+"source": "Bukayo_Saka"
+},
+{
+"answer": "Paul Pogba",
+"value": 88897,
+"source": "Paul_Pogba"
+},
+{
+"answer": "Didier Drogba",
+"value": 85514,
+"source": "Didier_Drogba"
+},
+{
+"answer": "Antoine Griezmann",
+"value": 88332,
+"source": "Antoine_Griezmann"
+},
+{
+"answer": "Bruno Fernandes",
+"value": 145063,
+"source": "Bruno_Fernandes"
+},
+{
+"answer": "Michael Owen",
+"value": 121133,
+"source": "Michael_Owen"
+},
+{
+"answer": "Virgil van Dijk",
+"value": 97052,
+"source": "Virgil_van_Dijk"
+},
+{
+"answer": "Son Heung-min",
+"value": 81313,
+"source": "Son_Heung-min"
+},
+{
+"answer": "Christian Pulisic",
+"value": 66633,
+"source": "Christian_Pulisic"
+},
+{
+"answer": "Johan Cruyff",
+"value": 84620,
+"source": "Johan_Cruyff"
+},
+{
+"answer": "Steven Gerrard",
+"value": 75554,
+"source": "Steven_Gerrard"
+},
+{
+"answer": "Rodri",
+"value": 128264,
+"source": "Rodri"
+},
+{
+"answer": "Xavi",
+"value": 71214,
+"source": "Xavi_(footballer,_born_1980)"
+},
+{
+"answer": "Jack Grealish",
+"value": 113561,
+"source": "Jack_Grealish"
+},
+{
+"answer": "Roy Keane",
+"value": 99032,
+"source": "Roy_Keane"
+},
+{
+"answer": "Paolo Maldini",
+"value": 82115,
+"source": "Paolo_Maldini"
+},
+{
+"answer": "Declan Rice",
+"value": 98141,
+"source": "Declan_Rice"
+},
+{
+"answer": "Trinity Rodman",
+"value": 70919,
+"source": "Trinity_Rodman"
+},
+{
+"answer": "Eden Hazard",
+"value": 73673,
+"source": "Eden_Hazard"
+},
+{
+"answer": "George Best",
+"value": 68398,
+"source": "George_Best"
+},
+{
+"answer": "Julián Álvarez",
+"value": 153448,
+"source": "Julián_Alvarez"
+},
+{
+"answer": "Ángel Di María",
+"value": 68037,
+"source": "Ángel_Di_María"
+},
+{
+"answer": "Emiliano Martínez",
+"value": 130818,
+"source": "Emiliano_Martínez"
+},
+{
+"answer": "Alan Shearer",
+"value": 70957,
+"source": "Alan_Shearer"
+},
+{
+"answer": "Sergio Agüero",
+"value": 61601,
+"source": "Sergio_Agüero"
+},
+{
+"answer": "Andrés Iniesta",
+"value": 56934,
+"source": "Andrés_Iniesta"
+},
+{
+"answer": "Phil Foden",
+"value": 68691,
+"source": "Phil_Foden"
+},
+{
+"answer": "Romelu Lukaku",
+"value": 129345,
+"source": "Romelu_Lukaku"
+},
+{
+"answer": "Bernardo Silva",
+"value": 129952,
+"source": "Bernardo_Silva"
+},
+{
+"answer": "Gianluigi Buffon",
+"value": 57224,
+"source": "Gianluigi_Buffon"
+},
+{
+"answer": "Fernando Torres",
+"value": 65730,
+"source": "Fernando_Torres"
+},
+{
+"answer": "N'Golo Kanté",
+"value": 88624,
+"source": "N'Golo_Kanté"
+},
+{
+"answer": "Sadio Mané",
+"value": 60048,
+"source": "Sadio_Mané"
+},
+{
+"answer": "Ryan Giggs",
+"value": 64208,
+"source": "Ryan_Giggs"
+},
+{
+"answer": "Pedri",
+"value": 65881,
+"source": "Pedri"
+},
+{
+"answer": "Romário",
+"value": 57309,
+"source": "Romário"
+},
+{
+"answer": "Casemiro",
+"value": 87238,
+"source": "Casemiro"
+},
+{
+"answer": "Franz Beckenbauer",
+"value": 50900,
+"source": "Franz_Beckenbauer"
+},
+{
+"answer": "Samuel Eto'o",
+"value": 69894,
+"source": "Samuel_Eto'o"
+},
+{
+"answer": "Thomas Müller",
+"value": 68442,
+"source": "Thomas_Müller"
+},
+{
+"answer": "Paulo Dybala",
+"value": 76212,
+"source": "Paulo_Dybala"
+},
+{
+"answer": "Eric Cantona",
+"value": 56265,
+"source": "Eric_Cantona"
+},
+{
+"answer": "Iker Casillas",
+"value": 55062,
+"source": "Iker_Casillas"
+},
+{
+"answer": "Chicharito",
+"value": 52114,
+"source": "Javier_Hernández"
+},
+{
+"answer": "Gary Lineker",
+"value": 55838,
+"source": "Gary_Lineker"
+},
+{
+"answer": "Lautaro Martínez",
+"value": 71093,
+"source": "Lautaro_Martínez"
+},
+{
+"answer": "Martin Ødegaard",
+"value": 79573,
+"source": "Martin_Ødegaard"
+},
+{
+"answer": "Mesut Özil",
+"value": 65857,
+"source": "Mesut_Özil"
+},
+{
+"answer": "Roberto Carlos",
+"value": 49893,
+"source": "Roberto_Carlos"
+},
+{
+"answer": "Robin van Persie",
+"value": 64067,
+"source": "Robin_van_Persie"
+},
+{
+"answer": "Thibaut Courtois",
+"value": 72436,
+"source": "Thibaut_Courtois"
+},
+{
+"answer": "Olivier Giroud",
+"value": 64577,
+"source": "Olivier_Giroud"
+},
+{
+"answer": "Jamal Musiala",
+"value": 98727,
+"source": "Jamal_Musiala"
+},
+{
+"answer": "Patrick Vieira",
+"value": 63072,
+"source": "Patrick_Vieira"
+},
+{
+"answer": "Rio Ferdinand",
+"value": 50718,
+"source": "Rio_Ferdinand"
+},
+{
+"answer": "Roberto Baggio",
+"value": 47866,
+"source": "Roberto_Baggio"
+},
+{
+"answer": "Luís Figo",
+"value": 62161,
+"source": "Luís_Figo"
+},
+{
+"answer": "Alisson",
+"value": 66499,
+"source": "Alisson_Becker"
+},
+{
+"answer": "Michael Olise",
+"value": 132702,
+"source": "Michael_Olise"
+},
+{
+"answer": "Trent Alexander-Arnold",
+"value": 66492,
+"source": "Trent_Alexander-Arnold"
+},
+{
+"answer": "John Terry",
+"value": 49214,
+"source": "John_Terry"
+},
+{
+"answer": "Andrea Pirlo",
+"value": 45557,
+"source": "Andrea_Pirlo"
+},
+{
+"answer": "Yaya Touré",
+"value": 56756,
+"source": "Yaya_Touré"
+},
+{
+"answer": "Kai Havertz",
+"value": 75606,
+"source": "Kai_Havertz"
+},
+{
+"answer": "Pep Guardiola",
+"value": 380065,
+"source": "Pep_Guardiola"
+},
+{
+"answer": "Marc-Andre ter Stegen",
+"value": 76062,
+"source": "Marc-André_ter_Stegen"
+},
+{
+"answer": "Ousmane Dembele",
+"value": 106156,
+"source": "Ousmane_Dembélé"
+},
+{
+"answer": "Victor Osimhen",
+"value": 64427,
+"source": "Victor_Osimhen"
+},
+{
+"answer": "David Villa",
+"value": 44672,
+"source": "David_Villa"
+},
+{
+"answer": "James Rodríguez",
+"value": 55815,
+"source": "James_Rodríguez"
+},
+{
+"answer": "Xabi Alonso",
+"value": 228339,
+"source": "Xabi_Alonso"
+},
+{
+"answer": "Toni Kroos",
+"value": 50009,
+"source": "Toni_Kroos"
+},
+{
+"answer": "Rivaldo",
+"value": 40977,
+"source": "Rivaldo"
+},
+{
+"answer": "Paul Scholes",
+"value": 43400,
+"source": "Paul_Scholes"
+},
+{
+"answer": "Achraf Hakimi",
+"value": 58401,
+"source": "Achraf_Hakimi"
+},
+{
+"answer": "Riyad Mahrez",
+"value": 57729,
+"source": "Riyad_Mahrez"
+},
+{
+"answer": "Philippe Coutinho",
+"value": 55402,
+"source": "Philippe_Coutinho"
+},
+{
+"answer": "Alexia Putellas",
+"value": 46441,
+"source": "Alexia_Putellas"
+},
+{
+"answer": "Carlos Tevez",
+"value": 50826,
+"source": "Carlos_Tevez"
+},
+{
+"answer": "Megan Rapinoe",
+"value": 32347,
+"source": "Megan_Rapinoe"
+},
+{
+"answer": "Francesco Totti",
+"value": 40151,
+"source": "Francesco_Totti"
+},
+{
+"answer": "Ruud Gullit",
+"value": 46622,
+"source": "Ruud_Gullit"
+},
+{
+"answer": "Cesc Fabregas",
+"value": 129045,
+"source": "Cesc_Fàbregas"
+},
+{
+"answer": "George Weah",
+"value": 47382,
+"source": "George_Weah"
+},
+{
+"answer": "Nicolas Anelka",
+"value": 71326,
+"source": "Nicolas_Anelka"
+},
+{
+"answer": "Edinson Cavani",
+"value": 48351,
+"source": "Edinson_Cavani"
+},
+{
+"answer": "Memphis Depay",
+"value": 66464,
+"source": "Memphis_Depay"
+},
+{
+"answer": "Marco van Basten",
+"value": 44785,
+"source": "Marco_van_Basten"
+},
+{
+"answer": "Florian Wirtz",
+"value": 59528,
+"source": "Florian_Wirtz"
+},
+{
+"answer": "Landon Donovan",
+"value": 29601,
+"source": "Landon_Donovan"
+},
+{
+"answer": "Arjen Robben",
+"value": 44410,
+"source": "Arjen_Robben"
+},
+{
+"answer": "Diego Forlán",
+"value": 44854,
+"source": "Diego_Forlán"
+},
+{
+"answer": "Joao Cancelo",
+"value": 121343,
+"source": "João_Cancelo"
+},
+{
+"answer": "Luis Enrique",
+"value": 80343,
+"source": "Luis_Enrique"
+},
+{
+"answer": "Mario Balotelli",
+"value": 73139,
+"source": "Mario_Balotelli"
+},
+{
+"answer": "Bobby Charlton",
+"value": 39686,
+"source": "Bobby_Charlton"
+},
+{
+"answer": "Andriy Shevchenko",
+"value": 46659,
+"source": "Andriy_Shevchenko"
+},
+{
+"answer": "Socrates",
+"value": 106111,
+"source": "Socrates"
+},
+{
+"answer": "Desire Doue",
+"value": 61338,
+"source": "Désiré_Doué"
+},
+{
+"answer": "Tim Howard",
+"value": 26948,
+"source": "Tim_Howard"
+},
+{
+"answer": "Gianluigi Donnarumma",
+"value": 67665,
+"source": "Gianluigi_Donnarumma"
+},
+{
+"answer": "Ruud van Nistelrooy",
+"value": 51477,
+"source": "Ruud_van_Nistelrooy"
+},
+{
+"answer": "Peter Schmeichel",
+"value": 43417,
+"source": "Peter_Schmeichel"
+},
+{
+"answer": "Alfredo Di Stéfano",
+"value": 37265,
+"source": "Alfredo_Di_Stéfano"
+},
+{
+"answer": "Mia Hamm",
+"value": 24762,
+"source": "Mia_Hamm"
+},
+{
+"answer": "Roberto Firmino",
+"value": 41208,
+"source": "Roberto_Firmino"
+},
+{
+"answer": "Michel Platini",
+"value": 35940,
+"source": "Michel_Platini"
+},
+{
+"answer": "Gabriel Jesus",
+"value": 109096,
+"source": "Gabriel_Jesus"
+},
+{
+"answer": "Gabriel Batistuta",
+"value": 38676,
+"source": "Gabriel_Batistuta"
+},
+{
+"answer": "Raphinha",
+"value": 112235,
+"source": "Raphinha"
+},
+{
+"answer": "Carles Puyol",
+"value": 29628,
+"source": "Carles_Puyol"
+},
+{
+"answer": "Gio Reyna",
+"value": 32390,
+"source": "Gio_Reyna"
+},
+{
+"answer": "Cafu",
+"value": 29236,
+"source": "Cafu"
+},
+{
+"answer": "Ferenc Puskás",
+"value": 34183,
+"source": "Ferenc_Puskás"
+},
+{
+"answer": "Randal Kolo Muani",
+"value": 54511,
+"source": "Randal_Kolo_Muani"
+},
+{
+"answer": "Thiago Silva",
+"value": 39463,
+"source": "Thiago_Silva"
+},
+{
+"answer": "Ilkay Gundogan",
+"value": 44885,
+"source": "İlkay_Gündoğan"
+},
+{
+"answer": "William Saliba",
+"value": 52389,
+"source": "William_Saliba"
+},
+{
+"answer": "Dennis Bergkamp",
+"value": 34419,
+"source": "Dennis_Bergkamp"
+},
+{
+"answer": "Frenkie de Jong",
+"value": 47040,
+"source": "Frenkie_de_Jong"
+},
+{
+"answer": "Franck Ribéry",
+"value": 36616,
+"source": "Franck_Ribéry"
+},
+{
+"answer": "Dani Alves",
+"value": 38086,
+"source": "Dani_Alves"
+},
+{
+"answer": "Joao Felix",
+"value": 67046,
+"source": "João_Félix"
+},
+{
+"answer": "Alvaro Morata",
+"value": 62191,
+"source": "Álvaro_Morata"
+},
+{
+"answer": "Dani Carvajal",
+"value": 61843,
+"source": "Dani_Carvajal"
+},
+{
+"answer": "Gabriel Martinelli",
+"value": 87267,
+"source": "Gabriel_Martinelli"
+},
+{
+"answer": "Rafael Leao",
+"value": 67423,
+"source": "Rafael_Leão"
+},
+{
+"answer": "Matthijs de Ligt",
+"value": 45212,
+"source": "Matthijs_de_Ligt"
+},
+{
+"answer": "Lev Yashin",
+"value": 38677,
+"source": "Lev_Yashin"
+},
+{
+"answer": "Marc Cucurella",
+"value": 62541,
+"source": "Marc_Cucurella"
+},
+{
+"answer": "Wesley Sneijder",
+"value": 31311,
+"source": "Wesley_Sneijder"
+},
+{
+"answer": "Christian Eriksen",
+"value": 36927,
+"source": "Christian_Eriksen"
+},
+{
+"answer": "Lothar Matthäus",
+"value": 29954,
+"source": "Lothar_Matthäus"
+},
+{
+"answer": "Bastian Schweinsteiger",
+"value": 31254,
+"source": "Bastian_Schweinsteiger"
+},
+{
+"answer": "Clarence Seedorf",
+"value": 41130,
+"source": "Clarence_Seedorf"
+},
+{
+"answer": "Frank Rijkaard",
+"value": 40393,
+"source": "Frank_Rijkaard"
+},
+{
+"answer": "Miroslav Klose",
+"value": 30113,
+"source": "Miroslav_Klose"
+},
+{
+"answer": "Edwin van der Sar",
+"value": 41156,
+"source": "Edwin_van_der_Sar"
+},
+{
+"answer": "Clint Dempsey",
+"value": 21350,
+"source": "Clint_Dempsey"
+},
+{
+"answer": "Alex Morgan",
+"value": 20207,
+"source": "Alex_Morgan"
+},
+{
+"answer": "Javier Mascherano",
+"value": 31876,
+"source": "Javier_Mascherano"
+},
+{
+"answer": "Richarlison",
+"value": 68543,
+"source": "Richarlison"
+},
+{
+"answer": "Alexis Sanchez",
+"value": 97407,
+"source": "Alexis_Sánchez"
+},
+{
+"answer": "Enzo Fernandez",
+"value": 77361,
+"source": "Enzo_Fernández"
+},
+{
+"answer": "Freddy Adu",
+"value": 22772,
+"source": "Freddy_Adu"
+},
+{
+"answer": "Gerd Müller",
+"value": 27553,
+"source": "Gerd_Müller"
+},
+{
+"answer": "Hope Solo",
+"value": 20072,
+"source": "Hope_Solo"
+},
+{
+"answer": "Eusébio",
+"value": 27336,
+"source": "Eusébio"
+},
+{
+"answer": "Alejandro Garnacho",
+"value": 77314,
+"source": "Alejandro_Garnacho"
+},
+{
+"answer": "Timo Werner",
+"value": 37118,
+"source": "Timo_Werner"
+},
+{
+"answer": "Weston McKennie",
+"value": 21603,
+"source": "Weston_McKennie"
+},
+{
+"answer": "Diogo Jota",
+"value": 54044,
+"source": "Diogo_Jota"
+},
+{
+"answer": "Nico Williams",
+"value": 49573,
+"source": "Nico_Williams"
+},
+{
+"answer": "Marco Reus",
+"value": 33797,
+"source": "Marco_Reus"
+},
+{
+"answer": "Marcelo",
+"value": 29203,
+"source": "Marcelo_(footballer,_born_1988)"
+},
+{
+"answer": "Gavi",
+"value": 48753,
+"source": "Gavi_(footballer)"
+},
+{
+"answer": "Cody Gakpo",
+"value": 37655,
+"source": "Cody_Gakpo"
+},
+{
+"answer": "Tim Weah",
+"value": 23852,
+"source": "Timothy_Weah"
+},
+{
+"answer": "Sandro Tonali",
+"value": 45555,
+"source": "Sandro_Tonali"
+},
+{
+"answer": "Roberto Mancini",
+"value": 41678,
+"source": "Roberto_Mancini"
+},
+{
+"answer": "Leroy Sane",
+"value": 33613,
+"source": "Leroy_Sané"
+},
+{
+"answer": "Unai Simon",
+"value": 48042,
+"source": "Unai_Simón"
+},
+{
+"answer": "Darwin Nunez",
+"value": 67794,
+"source": "Darwin_Núñez"
+},
+{
+"answer": "Antonio Rudiger",
+"value": 33407,
+"source": "Antonio_Rüdiger"
+},
+{
+"answer": "Juan Mata",
+"value": 45027,
+"source": "Juan_Mata"
+},
+{
+"answer": "Alessandro Del Piero",
+"value": 40422,
+"source": "Alessandro_Del_Piero"
+},
+{
+"answer": "Diego Simeone",
+"value": 61205,
+"source": "Diego_Simeone"
+},
+{
+"answer": "Thiago Alcantara",
+"value": 46077,
+"source": "Thiago_Alcântara"
+},
+{
+"answer": "Eduardo Camavinga",
+"value": 37901,
+"source": "Eduardo_Camavinga"
+},
+{
+"answer": "Xavi Simons",
+"value": 35185,
+"source": "Xavi_Simons"
+},
+{
+"answer": "Fabio Cannavaro",
+"value": 40359,
+"source": "Fabio_Cannavaro"
+},
+{
+"answer": "Diego Luna",
+"value": 90499,
+"source": "Diego_Luna"
+},
+{
+"answer": "Didier Deschamps",
+"value": 35196,
+"source": "Didier_Deschamps"
+},
+{
+"answer": "Ruben Dias",
+"value": 46842,
+"source": "Rúben_Dias"
+},
+{
+"answer": "Joshua Kimmich",
+"value": 30123,
+"source": "Joshua_Kimmich"
+},
+{
+"answer": "Raphael Varane",
+"value": 36013,
+"source": "Raphaël_Varane"
+},
+{
+"answer": "Deco",
+"value": 44898,
+"source": "Deco"
+},
+{
+"answer": "Fabian Ruiz",
+"value": 44605,
+"source": "Fabián_Ruiz"
+},
+{
+"answer": "Patrick Kluivert",
+"value": 31069,
+"source": "Patrick_Kluivert"
+},
+{
+"answer": "Sam Kerr",
+"value": 22467,
+"source": "Sam_Kerr"
+},
+{
+"answer": "Dani Olmo",
+"value": 43242,
+"source": "Dani_Olmo"
+},
+{
+"answer": "Marquinhos",
+"value": 50319,
+"source": "Marquinhos"
+},
+{
+"answer": "David Silva",
+"value": 40920,
+"source": "David_Silva"
+},
+{
+"answer": "Lukas Podolski",
+"value": 27946,
+"source": "Lukas_Podolski"
+},
+{
+"answer": "Edgar Davids",
+"value": 29393,
+"source": "Edgar_Davids"
+},
+{
+"answer": "Alexis Mac Allister",
+"value": 56094,
+"source": "Alexis_Mac_Allister"
+},
+{
+"answer": "Aurelien Tchouameni",
+"value": 33393,
+"source": "Aurélien_Tchouaméni"
+},
+{
+"answer": "Nani",
+"value": 42853,
+"source": "Nani_(actor)"
+},
+{
+"answer": "Federico Valverde",
+"value": 56258,
+"source": "Federico_Valverde"
+},
+{
+"answer": "Antony",
+"value": 49496,
+"source": "Antony_(footballer,_born_2000)"
+},
+{
+"answer": "Michael Carrick",
+"value": 275784,
+"source": "Michael_Carrick"
+},
+{
+"answer": "Hulk",
+"value": 46523,
+"source": "Hulk"
+},
+{
+"answer": "Gennaro Gattuso",
+"value": 35615,
+"source": "Gennaro_Gattuso"
+},
+{
+"answer": "Diego Costa",
+"value": 39053,
+"source": "Diego_Costa"
+},
+{
+"answer": "Filippo Inzaghi",
+"value": 34034,
+"source": "Filippo_Inzaghi"
+},
+{
+"answer": "Sergio Busquets",
+"value": 38061,
+"source": "Sergio_Busquets"
+},
+{
+"answer": "Mario Gotze",
+"value": 25749,
+"source": "Mario_Götze"
+},
+{
+"answer": "Theo Hernandez",
+"value": 30847,
+"source": "Théo_Hernandez"
+},
+{
+"answer": "Endrick",
+"value": 46621,
+"source": "Endrick"
+},
+{
+"answer": "Folarin Balogun",
+"value": 64117,
+"source": "Folarin_Balogun"
+},
+{
+"answer": "Hristo Stoichkov",
+"value": 23690,
+"source": "Hristo_Stoichkov"
+},
+{
+"answer": "Robinho",
+"value": 44032,
+"source": "Robinho"
+},
+{
+"answer": "Abby Wambach",
+"value": 13321,
+"source": "Abby_Wambach"
+},
+{
+"answer": "Kingsley Coman",
+"value": 29552,
+"source": "Kingsley_Coman"
+},
+{
+"answer": "Oliver Kahn",
+"value": 24750,
+"source": "Oliver_Kahn"
+},
+{
+"answer": "Jamie Vardy",
+"value": 170834,
+"source": "Jamie_Vardy"
+},
+{
+"answer": "Claude Makelele",
+"value": 28892,
+"source": "Claude_Makélélé"
+},
+{
+"answer": "Bobby Moore",
+"value": 23391,
+"source": "Bobby_Moore"
+},
+{
+"answer": "Sun Wen",
+"value": 69448,
+"source": "Sun_Yat-sen"
+},
+{
+"answer": "Ronald Koeman",
+"value": 25764,
+"source": "Ronald_Koeman"
+},
+{
+"answer": "Jurgen Klinsmann",
+"value": 24105,
+"source": "Jürgen_Klinsmann"
+},
+{
+"answer": "Ronald Araujo",
+"value": 49609,
+"source": "Ronald_Araújo"
+},
+{
+"answer": "Isco",
+"value": 36467,
+"source": "Isco"
+},
+{
+"answer": "Michael Ballack",
+"value": 24125,
+"source": "Michael_Ballack"
+},
+{
+"answer": "Rodrygo",
+"value": 44125,
+"source": "Rodrygo"
+},
+{
+"answer": "Sami Khedira",
+"value": 24326,
+"source": "Sami_Khedira"
+},
+{
+"answer": "Fabinho",
+"value": 42625,
+"source": "Fabinho_(footballer,_born_1993)"
+},
+{
+"answer": "Philipp Lahm",
+"value": 23620,
+"source": "Philipp_Lahm"
+},
+{
+"answer": "Marta",
+"value": 15137,
+"source": "Marta_(footballer)"
+},
+{
+"answer": "Jorginho",
+"value": 32748,
+"source": "Jorginho_(footballer,_born_December_1991)"
+},
+{
+"answer": "Jadon Sancho",
+"value": 144007,
+"source": "Jadon_Sancho"
+},
+{
+"answer": "Anthony Gordon",
+"value": 157898,
+"source": "Anthony_Gordon_(footballer)"
+},
+{
+"answer": "Tyler Adams",
+"value": 17018,
+"source": "Tyler_Adams"
+},
+{
+"answer": "Hugo Sánchez",
+"value": 20513,
+"source": "Hugo_Sánchez"
+},
+{
+"answer": "Karl-Heinz Rummenigge",
+"value": 22621,
+"source": "Karl-Heinz_Rummenigge"
+},
+{
+"answer": "Jordan Henderson",
+"value": 128759,
+"source": "Jordan_Henderson"
+},
+{
+"answer": "Ian Wright",
+"value": 84683,
+"source": "Ian_Wright"
+},
+{
+"answer": "Dele Alli",
+"value": 113859,
+"source": "Dele_Alli"
+},
+{
+"answer": "Vitinha",
+"value": 36649,
+"source": "Vitinha"
+},
+{
+"answer": "Hugo Lloris",
+"value": 25849,
+"source": "Hugo_Lloris"
+},
+{
+"answer": "Ederson",
+"value": 39557,
+"source": "Ederson_(footballer,_born_1993)"
+},
+{
+"answer": "Mikel Oyarzabal",
+"value": 32891,
+"source": "Mikel_Oyarzabal"
+},
+{
+"answer": "Rodrigo De Paul",
+"value": 43037,
+"source": "Rodrigo_De_Paul"
+},
+{
+"answer": "David Luiz",
+"value": 38094,
+"source": "David_Luiz"
+},
+{
+"answer": "Morgan Rogers",
+"value": 126084,
+"source": "Morgan_Rogers"
+},
+{
+"answer": "Ollie Watkins",
+"value": 118595,
+"source": "Ollie_Watkins"
+},
+{
+"answer": "Stanley Matthews",
+"value": 20873,
+"source": "Stanley_Matthews"
+},
+{
+"answer": "Cole Palmer",
+"value": 111625,
+"source": "Cole_Palmer"
+},
+{
+"answer": "Denis Law",
+"value": 20796,
+"source": "Denis_Law"
+},
+{
+"answer": "John Stones",
+"value": 92984,
+"source": "John_Stones"
+},
+{
+"answer": "Kyle Walker",
+"value": 91161,
+"source": "Kyle_Walker"
+},
+{
+"answer": "Kenny Dalglish",
+"value": 67499,
+"source": "Kenny_Dalglish"
+},
+{
+"answer": "Geoff Hurst",
+"value": 20165,
+"source": "Geoff_Hurst"
+},
+{
+"answer": "Mauro Icardi",
+"value": 40264,
+"source": "Mauro_Icardi"
+},
+{
+"answer": "Rafael Márquez",
+"value": 17857,
+"source": "Rafael_Márquez"
+},
+{
+"answer": "Cristian Romero",
+"value": 40485,
+"source": "Cristian_Romero"
+},
+{
+"answer": "Federico Chiesa",
+"value": 27469,
+"source": "Federico_Chiesa"
+},
+{
+"answer": "Jimmy Greaves",
+"value": 19584,
+"source": "Jimmy_Greaves"
+},
+{
+"answer": "Marcus Thuram",
+"value": 24209,
+"source": "Marcus_Thuram"
+},
+{
+"answer": "Fabien Barthez",
+"value": 22743,
+"source": "Fabien_Barthez"
+},
+{
+"answer": "Franco Baresi",
+"value": 24730,
+"source": "Franco_Baresi"
+},
+{
+"answer": "Peter Crouch",
+"value": 69526,
+"source": "Peter_Crouch"
+},
+{
+"answer": "Christian Vieri",
+"value": 24927,
+"source": "Christian_Vieri"
+},
+{
+"answer": "Mallory Swanson",
+"value": 13406,
+"source": "Mallory_Swanson"
+},
+{
+"answer": "Harry Maguire",
+"value": 71590,
+"source": "Harry_Maguire"
+},
+{
+"answer": "Jozy Altidore",
+"value": 10647,
+"source": "Jozy_Altidore"
+},
+{
+"answer": "Robert Pires",
+"value": 22038,
+"source": "Robert_Pires"
+},
+{
+"answer": "Koke",
+"value": 26963,
+"source": "Koke_(footballer,_born_1992)"
+},
+{
+"answer": "Jordi Alba",
+"value": 26618,
+"source": "Jordi_Alba"
+},
+{
+"answer": "Alexi Lalas",
+"value": 10282,
+"source": "Alexi_Lalas"
+},
+{
+"answer": "Ezri Konsa",
+"value": 77338,
+"source": "Ezri_Konsa"
+},
+{
+"answer": "Lisandro Martinez",
+"value": 37409,
+"source": "Lisandro_Martínez"
+},
+{
+"answer": "Lilian Thuram",
+"value": 21013,
+"source": "Lilian_Thuram"
+},
+{
+"answer": "Radamel Falcao",
+"value": 38183,
+"source": "Radamel_Falcao"
+},
+{
+"answer": "Alessandro Nesta",
+"value": 23140,
+"source": "Alessandro_Nesta"
+},
+{
+"answer": "Mike Maignan",
+"value": 21440,
+"source": "Mike_Maignan"
+},
+{
+"answer": "Serge Gnabry",
+"value": 18217,
+"source": "Serge_Gnabry"
+},
+{
+"answer": "Alexander Isak",
+"value": 106330,
+"source": "Alexander_Isak"
+},
+{
+"answer": "John McGinn",
+"value": 77099,
+"source": "John_McGinn"
+},
+{
+"answer": "Ciro Immobile",
+"value": 23815,
+"source": "Ciro_Immobile"
+},
+{
+"answer": "Gonzalo Higuain",
+"value": 33891,
+"source": "Gonzalo_Higuaín"
+},
+{
+"answer": "Gianfranco Zola",
+"value": 22512,
+"source": "Gianfranco_Zola"
+},
+{
+"answer": "Bruno Guimaraes",
+"value": 31153,
+"source": "Bruno_Guimarães"
+},
+{
+"answer": "Garrincha",
+"value": 16389,
+"source": "Garrincha"
+},
+{
+"answer": "Luis Diaz",
+"value": 36990,
+"source": "Luis_Díaz_(footballer,_born_1997)"
+},
+{
+"answer": "Jerome Boateng",
+"value": 17259,
+"source": "Jérôme_Boateng"
+},
+{
+"answer": "Viktor Gyokeres",
+"value": 96605,
+"source": "Viktor_Gyökeres"
+},
+{
+"answer": "Gary Neville",
+"value": 56763,
+"source": "Gary_Neville"
+},
+{
+"answer": "Mats Hummels",
+"value": 17216,
+"source": "Mats_Hummels"
+},
+{
+"answer": "Raul Jimenez",
+"value": 37453,
+"source": "Raúl_Jiménez"
+},
+{
+"answer": "James Milner",
+"value": 59215,
+"source": "James_Milner"
+},
+{
+"answer": "DaMarcus Beasley",
+"value": 10712,
+"source": "DaMarcus_Beasley"
+},
+{
+"answer": "Ricardo Quaresma",
+"value": 25348,
+"source": "Ricardo_Quaresma"
+},
+{
+"answer": "Rasmus Hojlund",
+"value": 82938,
+"source": "Rasmus_Højlund"
+},
+{
+"answer": "Emmanuel Petit",
+"value": 18798,
+"source": "Emmanuel_Petit"
+},
+{
+"answer": "Marcel Desailly",
+"value": 18549,
+"source": "Marcel_Desailly"
+},
+{
+"answer": "Joao Neves",
+"value": 25371,
+"source": "João_Neves"
+},
+{
+"answer": "Carli Lloyd",
+"value": 6399,
+"source": "Carli_Lloyd"
+},
+{
+"answer": "Mason Mount",
+"value": 61735,
+"source": "Mason_Mount"
+},
+{
+"answer": "Oscar",
+"value": 27548,
+"source": "Oscar_(footballer,_born_1991)"
+},
+{
+"answer": "Jordan Pickford",
+"value": 59243,
+"source": "Jordan_Pickford"
+},
+{
+"answer": "Jonathan David",
+"value": 36495,
+"source": "Jonathan_David"
+},
+{
+"answer": "Danny Welbeck",
+"value": 56509,
+"source": "Danny_Welbeck"
+},
+{
+"answer": "Hernan Crespo",
+"value": 29303,
+"source": "Hernán_Crespo"
+},
+{
+"answer": "Jarrod Bowen",
+"value": 63539,
+"source": "Jarrod_Bowen"
+},
+{
+"answer": "Andy Robertson",
+"value": 64319,
+"source": "Andy_Robertson"
+},
+{
+"answer": "Nuno Mendes",
+"value": 24439,
+"source": "Nuno_Mendes_(footballer,_born_2002)"
+},
+{
+"answer": "Luke Shaw",
+"value": 56817,
+"source": "Luke_Shaw"
+},
+{
+"answer": "Jamie Carragher",
+"value": 51433,
+"source": "Jamie_Carragher"
+},
+{
+"answer": "Laurent Blanc",
+"value": 17362,
+"source": "Laurent_Blanc"
+},
+{
+"answer": "Adriano",
+"value": 25150,
+"source": "Adriano_(footballer,_born_February_1982)"
+},
+{
+"answer": "Pepe",
+"value": 23139,
+"source": "Pepe_(footballer,_born_February_1983)"
+},
+{
+"answer": "Carlos Valderrama",
+"value": 12165,
+"source": "Carlos_Valderrama"
+},
+{
+"answer": "Kevin Keegan",
+"value": 45848,
+"source": "Kevin_Keegan"
+},
+{
+"answer": "David Trezeguet",
+"value": 17330,
+"source": "David_Trezeguet"
+},
+{
+"answer": "Ashley Cole",
+"value": 49520,
+"source": "Ashley_Cole"
+},
+{
+"answer": "Rafael van der Vaart",
+"value": 16373,
+"source": "Rafael_van_der_Vaart"
+},
+{
+"answer": "Kieran Trippier",
+"value": 54596,
+"source": "Kieran_Trippier"
+},
+{
+"answer": "Brandi Chastain",
+"value": 5453,
+"source": "Brandi_Chastain"
+},
+{
+"answer": "Marco Materazzi",
+"value": 19623,
+"source": "Marco_Materazzi"
+},
+{
+"answer": "Paolo Rossi",
+"value": 18357,
+"source": "Paolo_Rossi"
+},
+{
+"answer": "Santiago Gimenez",
+"value": 31717,
+"source": "Santiago_Giménez"
+},
+{
+"answer": "Nicolas Otamendi",
+"value": 28027,
+"source": "Nicolás_Otamendi"
+},
+{
+"answer": "Eberechi Eze",
+"value": 55775,
+"source": "Eberechi_Eze"
+},
+{
+"answer": "Ivan Toney",
+"value": 54785,
+"source": "Ivan_Toney"
+},
+{
+"answer": "Marco Verratti",
+"value": 19104,
+"source": "Marco_Verratti"
+},
+{
+"answer": "Klaas-Jan Huntelaar",
+"value": 15294,
+"source": "Klaas-Jan_Huntelaar"
+},
+{
+"answer": "Gianluca Vialli",
+"value": 17557,
+"source": "Gianluca_Vialli"
+},
+{
+"answer": "Daniele De Rossi",
+"value": 17904,
+"source": "Daniele_De_Rossi"
+},
+{
+"answer": "Joe Cole",
+"value": 45857,
+"source": "Joe_Cole_(actor)"
+},
+{
+"answer": "Zico",
+"value": 21896,
+"source": "Zico_(footballer)"
+},
+{
+"answer": "Jack Wilshere",
+"value": 46888,
+"source": "Jack_Wilshere"
+},
+{
+"answer": "Matthias Sammer",
+"value": 12508,
+"source": "Matthias_Sammer"
+},
+{
+"answer": "Jesse Lingard",
+"value": 49397,
+"source": "Jesse_Lingard"
+},
+{
+"answer": "Paul Gascoigne",
+"value": 42649,
+"source": "Paul_Gascoigne"
+},
+{
+"answer": "Jean-Pierre Papin",
+"value": 15233,
+"source": "Jean-Pierre_Papin"
+},
+{
+"answer": "Scott McTominay",
+"value": 54419,
+"source": "Scott_McTominay"
+},
+{
+"answer": "Dwight Yorke",
+"value": 44527,
+"source": "Dwight_Yorke"
+},
+{
+"answer": "Gordon Banks",
+"value": 11777,
+"source": "Gordon_Banks"
+},
+{
+"answer": "Khvicha Kvaratskhelia",
+"value": 102246,
+"source": "Khvicha_Kvaratskhelia"
+},
+{
+"answer": "Luca Toni",
+"value": 17563,
+"source": "Luca_Toni"
+},
+{
+"answer": "Marc Guehi",
+"value": 50059,
+"source": "Marc_Guéhi"
+},
+{
+"answer": "Rose Lavelle",
+"value": 7510,
+"source": "Rose_Lavelle"
+},
+{
+"answer": "Robbie Keane",
+"value": 56101,
+"source": "Robbie_Keane"
+},
+{
+"answer": "Keylor Navas",
+"value": 28043,
+"source": "Keylor_Navas"
+},
+{
+"answer": "Frank de Boer",
+"value": 12989,
+"source": "Frank_de_Boer"
+},
+{
+"answer": "Rudi Voller",
+"value": 11084,
+"source": "Rudi_Völler"
+},
+{
+"answer": "Michael Bradley",
+"value": 6914,
+"source": "Michael_Bradley_(soccer)"
+},
+{
+"answer": "Willian",
+"value": 22059,
+"source": "Willian_(footballer,_born_1988)"
+},
+{
+"answer": "Edson Alvarez",
+"value": 27190,
+"source": "Edson_Álvarez"
+},
+{
+"answer": "Giorgio Chiellini",
+"value": 16637,
+"source": "Giorgio_Chiellini"
+},
+{
+"answer": "Ricardo Carvalho",
+"value": 18815,
+"source": "Ricardo_Carvalho"
+},
+{
+"answer": "Tobin Heath",
+"value": 6692,
+"source": "Tobin_Heath"
+},
+{
+"answer": "Leandro Trossard",
+"value": 74171,
+"source": "Leandro_Trossard"
+},
+{
+"answer": "James Maddison",
+"value": 47010,
+"source": "James_Maddison"
+},
+{
+"answer": "Haji Wright",
+"value": 28822,
+"source": "Haji_Wright"
+},
+{
+"answer": "Alphonso Davies",
+"value": 26294,
+"source": "Alphonso_Davies"
+},
+{
+"answer": "Javier Zanetti",
+"value": 22589,
+"source": "Javier_Zanetti"
+},
+{
+"answer": "Leonardo Bonucci",
+"value": 15678,
+"source": "Leonardo_Bonucci"
+},
+{
+"answer": "Lorenzo Insigne",
+"value": 15670,
+"source": "Lorenzo_Insigne"
+},
+{
+"answer": "Marc Overmars",
+"value": 11159,
+"source": "Marc_Overmars"
+},
+{
+"answer": "Phil Neville",
+"value": 38504,
+"source": "Phil_Neville"
+},
+{
+"answer": "Sol Campbell",
+"value": 38470,
+"source": "Sol_Campbell"
+},
+{
+"answer": "Cobi Jones",
+"value": 5264,
+"source": "Cobi_Jones"
+},
+{
+"answer": "Santi Cazorla",
+"value": 16393,
+"source": "Santi_Cazorla"
+},
+{
+"answer": "Reece James",
+"value": 41421,
+"source": "Reece_James"
+},
+{
+"answer": "Arturo Vidal",
+"value": 23356,
+"source": "Arturo_Vidal"
+},
+{
+"answer": "Juan Sebastian Veron",
+"value": 21093,
+"source": "Juan_Sebastián_Verón"
+},
+{
+"answer": "Daniel Sturridge",
+"value": 39560,
+"source": "Daniel_Sturridge"
+},
+{
+"answer": "Youri Tielemans",
+"value": 65896,
+"source": "Youri_Tielemans"
+},
+{
+"answer": "Christen Press",
+"value": 5200,
+"source": "Christen_Press"
+},
+{
+"answer": "Adam Wharton",
+"value": 42872,
+"source": "Adam_Wharton"
+},
+{
+"answer": "Rui Costa",
+"value": 16811,
+"source": "Rui_Costa"
+},
+{
+"answer": "Nicolo Barella",
+"value": 14268,
+"source": "Nicolò_Barella"
+},
+{
+"answer": "Wojciech Szczesny",
+"value": 52676,
+"source": "Wojciech_Szczęsny"
+},
+{
+"answer": "Fernando Morientes",
+"value": 15246,
+"source": "Fernando_Morientes"
+},
+{
+"answer": "Cuauhtémoc Blanco",
+"value": 7054,
+"source": "Cuauhtémoc_Blanco"
+},
+{
+"answer": "Dino Zoff",
+"value": 12327,
+"source": "Dino_Zoff"
+},
+{
+"answer": "Ian Rush",
+"value": 32960,
+"source": "Ian_Rush"
+},
+{
+"answer": "Kalvin Phillips",
+"value": 40080,
+"source": "Kalvin_Phillips"
+},
+{
+"answer": "Juan Roman Riquelme",
+"value": 20511,
+"source": "Juan_Román_Riquelme"
+},
+{
+"answer": "Fernando Hierro",
+"value": 13842,
+"source": "Fernando_Hierro"
+},
+{
+"answer": "Mateo Kovacic",
+"value": 51783,
+"source": "Mateo_Kovačić"
+},
+{
+"answer": "Bryan Mbeumo",
+"value": 66130,
+"source": "Bryan_Mbeumo"
+},
+{
+"answer": "Brennan Johnson",
+"value": 41867,
+"source": "Brennan_Johnson"
+},
+{
+"answer": "Just Fontaine",
+"value": 9880,
+"source": "Just_Fontaine"
+},
+{
+"answer": "Benjamin Sesko",
+"value": 52543,
+"source": "Benjamin_Šeško"
+},
+{
+"answer": "Conor Gallagher",
+"value": 39427,
+"source": "Conor_Gallagher"
+},
+{
+"answer": "Robbie Fowler",
+"value": 32316,
+"source": "Robbie_Fowler"
+},
+{
+"answer": "Mario Kempes",
+"value": 17908,
+"source": "Mario_Kempes"
+},
+{
+"answer": "Mark Hughes",
+"value": 40126,
+"source": "Mark_Hughes"
+},
+{
+"answer": "Aaron Ramsdale",
+"value": 39426,
+"source": "Aaron_Ramsdale"
+},
+{
+"answer": "Pierre-Emerick Aubameyang",
+"value": 73159,
+"source": "Pierre-Emerick_Aubameyang"
+},
+{
+"answer": "Julie Foudy",
+"value": 3875,
+"source": "Julie_Foudy"
+},
+{
+"answer": "Andy Cole",
+"value": 31754,
+"source": "Andy_Cole"
+},
+{
+"answer": "Arda Guler",
+"value": 59773,
+"source": "Arda_Güler"
+},
+{
+"answer": "Fred",
+"value": 17194,
+"source": "Fred_(footballer,_born_1993)"
+},
+{
+"answer": "Andreas Brehme",
+"value": 7140,
+"source": "Andreas_Brehme"
+},
+{
+"answer": "Peter Shilton",
+"value": 28787,
+"source": "Peter_Shilton"
+},
+{
+"answer": "Gianluca Zambrotta",
+"value": 11177,
+"source": "Gianluca_Zambrotta"
+},
+{
+"answer": "Kristine Lilly",
+"value": 3447,
+"source": "Kristine_Lilly"
+},
+{
+"answer": "Aitana Bonmati",
+"value": 25659,
+"source": "Aitana_Bonmatí"
+},
+{
+"answer": "Paul Breitner",
+"value": 6226,
+"source": "Paul_Breitner"
+},
+{
+"answer": "Petr Cech",
+"value": 44461,
+"source": "Petr_Čech"
+},
+{
+"answer": "Joao Moutinho",
+"value": 13606,
+"source": "João_Moutinho"
+},
+{
+"answer": "Edin Dzeko",
+"value": 47328,
+"source": "Edin_Džeko"
+},
+{
+"answer": "Mykhailo Mudryk",
+"value": 53109,
+"source": "Mykhailo_Mudryk"
+},
+{
+"answer": "Jermain Defoe",
+"value": 30657,
+"source": "Jermain_Defoe"
+},
+{
+"answer": "Teddy Sheringham",
+"value": 28457,
+"source": "Teddy_Sheringham"
+},
+{
+"answer": "Antoine Semenyo",
+"value": 57535,
+"source": "Antoine_Semenyo"
+},
+{
+"answer": "Nicolas Jackson",
+"value": 62791,
+"source": "Nicolas_Jackson"
+},
+{
+"answer": "Sepp Maier",
+"value": 5809,
+"source": "Sepp_Maier"
+},
+{
+"answer": "Guillermo Ochoa",
+"value": 19090,
+"source": "Guillermo_Ochoa"
+},
+{
+"answer": "Alyssa Naeher",
+"value": 2391,
+"source": "Alyssa_Naeher"
+},
+{
+"answer": "Vincent Kompany",
+"value": 47670,
+"source": "Vincent_Kompany"
+},
+{
+"answer": "Raymond Kopa",
+"value": 7590,
+"source": "Raymond_Kopa"
+},
+{
+"answer": "Kobbie Mainoo",
+"value": 32807,
+"source": "Kobbie_Mainoo"
+},
+{
+"answer": "Graeme Souness",
+"value": 26237,
+"source": "Graeme_Souness"
+},
+{
+"answer": "Steve McManaman",
+"value": 27858,
+"source": "Steve_McManaman"
+},
+{
+"answer": "Crystal Dunn",
+"value": 2145,
+"source": "Crystal_Dunn"
+},
+{
+"answer": "David Alaba",
+"value": 46321,
+"source": "David_Alaba"
+},
+{
+"answer": "Dida",
+"value": 13818,
+"source": "Dida_(footballer,_born_1973)"
+},
+{
+"answer": "Temwa Chawinga",
+"value": 25225,
+"source": "Temwa_Chaŵinga"
+},
+{
+"answer": "Kasper Schmeichel",
+"value": 37535,
+"source": "Kasper_Schmeichel"
+},
+{
+"answer": "Bebeto",
+"value": 12875,
+"source": "Bebeto"
+},
+{
+"answer": "Aaron Ramsey",
+"value": 33810,
+"source": "Aaron_Ramsey"
+},
+{
+"answer": "Alexander Sorloth",
+"value": 38237,
+"source": "Alexander_Sørloth"
+},
+{
+"answer": "Sophia Smith",
+"value": 591,
+"source": "Sophia_Smith_(college_founder)"
+},
+{
+"answer": "Lucio",
+"value": 13003,
+"source": "Lúcio"
+},
+{
+"answer": "Eric Dier",
+"value": 28553,
+"source": "Eric_Dier"
+},
+{
+"answer": "Hirving Lozano",
+"value": 17661,
+"source": "Hirving_Lozano"
+},
+{
+"answer": "Antonee Robinson",
+"value": 19361,
+"source": "Antonee_Robinson"
+},
+{
+"answer": "Johan Neeskens",
+"value": 5606,
+"source": "Johan_Neeskens"
+},
+{
+"answer": "Theo Walcott",
+"value": 27426,
+"source": "Theo_Walcott"
+},
+{
+"answer": "David Seaman",
+"value": 24938,
+"source": "David_Seaman"
+},
+{
+"answer": "Ole Gunnar Solskjaer",
+"value": 37256,
+"source": "Ole_Gunnar_Solskjær"
+},
+{
+"answer": "Gigi Riva",
+"value": 7585,
+"source": "Gigi_Riva"
+},
+{
+"answer": "Andre Onana",
+"value": 47415,
+"source": "André_Onana"
+},
+{
+"answer": "Pablo Aimar",
+"value": 14415,
+"source": "Pablo_Aimar"
+},
+{
+"answer": "Fernandinho",
+"value": 12635,
+"source": "Fernandinho_(footballer,_born_May_1985)"
+},
+{
+"answer": "Joe Hart",
+"value": 26654,
+"source": "Joe_Hart"
+},
+{
+"answer": "Granit Xhaka",
+"value": 41563,
+"source": "Granit_Xhaka"
+},
+{
+"answer": "Maicon",
+"value": 12506,
+"source": "Maicon_(footballer,_born_1981)"
+},
+{
+"answer": "Jairzinho",
+"value": 11014,
+"source": "Jairzinho"
+},
+{
+"answer": "Javier Pastore",
+"value": 14195,
+"source": "Javier_Pastore"
+},
+{
+"answer": "Gianni Rivera",
+"value": 6722,
+"source": "Gianni_Rivera"
+},
+{
+"answer": "Emilio Butragueno",
+"value": 8005,
+"source": "Emilio_Butragueño"
+},
+{
+"answer": "Gaetano Scirea",
+"value": 6836,
+"source": "Gaetano_Scirea"
+},
+{
+"answer": "Ben Chilwell",
+"value": 26789,
+"source": "Ben_Chilwell"
+},
+{
+"answer": "Bryan Robson",
+"value": 22474,
+"source": "Bryan_Robson"
+},
+{
+"answer": "Brenden Aaronson",
+"value": 17429,
+"source": "Brenden_Aaronson"
+},
+{
+"answer": "Claudio Caniggia",
+"value": 12575,
+"source": "Claudio_Caniggia"
+},
+{
+"answer": "Emile Heskey",
+"value": 24340,
+"source": "Emile_Heskey"
+},
+{
+"answer": "Esteban Cambiasso",
+"value": 12810,
+"source": "Esteban_Cambiasso"
+},
+{
+"answer": "Dunga",
+"value": 10585,
+"source": "Dunga"
+},
+{
+"answer": "Ruud Krol",
+"value": 4147,
+"source": "Ruud_Krol"
+},
+{
+"answer": "Paul Ince",
+"value": 22698,
+"source": "Paul_Ince"
+},
+{
+"answer": "Sergino Dest",
+"value": 16775,
+"source": "Sergiño_Dest"
+},
+{
+"answer": "Giuseppe Bergomi",
+"value": 6129,
+"source": "Giuseppe_Bergomi"
+},
+{
+"answer": "Brad Friedel",
+"value": 15881,
+"source": "Brad_Friedel"
+},
+{
+"answer": "Rodrigo Bentancur",
+"value": 13619,
+"source": "Rodrigo_Bentancur"
+},
+{
+"answer": "Rivellino",
+"value": 10025,
+"source": "Rivellino"
+},
+{
+"answer": "Kenan Yildiz",
+"value": 41775,
+"source": "Kenan_Yıldız"
+},
+{
+"answer": "Yunus Musah",
+"value": 16632,
+"source": "Yunus_Musah"
+},
+{
+"answer": "Jeremy Doku",
+"value": 39986,
+"source": "Jérémy_Doku"
+},
+{
+"answer": "Juan Cuadrado",
+"value": 13687,
+"source": "Juan_Cuadrado"
+},
+{
+"answer": "Dimitar Berbatov",
+"value": 34004,
+"source": "Dimitar_Berbatov"
+},
+{
+"answer": "Owen Hargreaves",
+"value": 23245,
+"source": "Owen_Hargreaves"
+},
+{
+"answer": "Craig Bellamy",
+"value": 27607,
+"source": "Craig_Bellamy"
+},
+{
+"answer": "Roberto Donadoni",
+"value": 5900,
+"source": "Roberto_Donadoni"
+},
+{
+"answer": "Lee Kang-In",
+"value": 53856,
+"source": "Lee_Kang-in"
+},
+{
+"answer": "John Barnes",
+"value": 21174,
+"source": "John_Barnes"
+},
+{
+"answer": "Dominic Solanke",
+"value": 25724,
+"source": "Dominic_Solanke"
+},
+{
+"answer": "Omar Marmoush",
+"value": 46765,
+"source": "Omar_Marmoush"
+},
+{
+"answer": "Henrik Larsson",
+"value": 29249,
+"source": "Henrik_Larsson"
+},
+{
+"answer": "Mary Earps",
+"value": 18391,
+"source": "Mary_Earps"
+},
+{
+"answer": "Alessia Russo",
+"value": 18305,
+"source": "Alessia_Russo"
+},
+{
+"answer": "Leah Williamson",
+"value": 18083,
+"source": "Leah_Williamson"
+},
+{
+"answer": "Carlos Vela",
+"value": 13783,
+"source": "Carlos_Vela"
+},
+{
+"answer": "Dusan Vlahovic",
+"value": 35418,
+"source": "Dušan_Vlahović"
+},
+{
+"answer": "Nicky Butt",
+"value": 22347,
+"source": "Nicky_Butt"
+},
+{
+"answer": "Victor Lindelof",
+"value": 29462,
+"source": "Victor_Lindelöf"
+},
+{
+"answer": "Billy Gilmour",
+"value": 25988,
+"source": "Billy_Gilmour"
+},
+{
+"answer": "Giovani dos Santos",
+"value": 13608,
+"source": "Giovani_dos_Santos"
+},
+{
+"answer": "Fernando Redondo",
+"value": 10932,
+"source": "Fernando_Redondo"
+},
+{
+"answer": "Chloe Kelly",
+"value": 17990,
+"source": "Chloe_Kelly"
+},
+{
+"answer": "Osvaldo Ardiles",
+"value": 10648,
+"source": "Osvaldo_Ardiles"
+},
+{
+"answer": "Malik Tillman",
+"value": 15698,
+"source": "Malik_Tillman"
+},
+{
+"answer": "Giacinto Facchetti",
+"value": 4951,
+"source": "Giacinto_Facchetti"
+},
+{
+"answer": "Tony Adams",
+"value": 20528,
+"source": "Tony_Adams"
+},
+{
+"answer": "Tim Ream",
+"value": 14500,
+"source": "Tim_Ream"
+},
+{
+"answer": "Harry Wilson",
+"value": 25848,
+"source": "Harry_Wilson_(footballer,_born_1997)"
+},
+{
+"answer": "Marco Tardelli",
+"value": 4856,
+"source": "Marco_Tardelli"
+},
+{
+"answer": "Josko Gvardiol",
+"value": 31392,
+"source": "Joško_Gvardiol"
+},
+{
+"answer": "Evan Ferguson",
+"value": 26697,
+"source": "Evan_Ferguson"
+},
+{
+"answer": "Didi",
+"value": 8006,
+"source": "Dìdi"
+},
+{
+"answer": "Henrikh Mkhitaryan",
+"value": 37509,
+"source": "Henrikh_Mkhitaryan"
+},
+{
+"answer": "Gylfi Sigurdsson",
+"value": 28442,
+"source": "Gylfi_Sigurðsson"
+},
+{
+"answer": "Denilson",
+"value": 8076,
+"source": "Denílson_(footballer,_born_1977)"
+},
+{
+"answer": "Ally Mccoist",
+"value": 24170,
+"source": "Ally_McCoist"
+},
+{
+"answer": "Matt Le Tissier",
+"value": 19979,
+"source": "Matt_Le_Tissier"
+},
+{
+"answer": "Pauleta",
+"value": 6915,
+"source": "Pauleta"
+},
+{
+"answer": "Sandro Mazzola",
+"value": 4218,
+"source": "Sandro_Mazzola"
+},
+{
+"answer": "Daniel Passarella",
+"value": 9198,
+"source": "Daniel_Passarella"
+},
+{
+"answer": "Nemanja Vidic",
+"value": 29585,
+"source": "Nemanja_Vidić"
+},
+{
+"answer": "Gordon Strachan",
+"value": 22913,
+"source": "Gordon_Strachan"
+},
+{
+"answer": "Gareth Barry",
+"value": 20420,
+"source": "Gareth_Barry"
+},
+{
+"answer": "Claudio Bravo",
+"value": 10818,
+"source": "Claudio_Bravo"
+},
+{
+"answer": "Manuel Akanji",
+"value": 30181,
+"source": "Manuel_Akanji"
+},
+{
+"answer": "Seamus Coleman",
+"value": 24553,
+"source": "Séamus_Coleman"
+},
+{
+"answer": "Wilfried Zaha",
+"value": 38269,
+"source": "Wilfried_Zaha"
+},
+{
+"answer": "Ivan Perisic",
+"value": 27964,
+"source": "Ivan_Perišić"
+},
+{
+"answer": "Enzo Francescoli",
+"value": 9847,
+"source": "Enzo_Francescoli"
+},
+{
+"answer": "Khadija Shaw",
+"value": 16838,
+"source": "Khadija_Shaw"
+},
+{
+"answer": "Jay-Jay Okocha",
+"value": 35954,
+"source": "Jay-Jay_Okocha"
+},
+{
+"answer": "Lucy Bronze",
+"value": 14024,
+"source": "Lucy_Bronze"
+},
+{
+"answer": "Ivan Zamorano",
+"value": 9890,
+"source": "Iván_Zamorano"
+},
+{
+"answer": "Gary Speed",
+"value": 22245,
+"source": "Gary_Speed"
+},
+{
+"answer": "Peter Beardsley",
+"value": 16979,
+"source": "Peter_Beardsley"
+},
+{
+"answer": "Denis Irwin",
+"value": 17748,
+"source": "Denis_Irwin"
+},
+{
+"answer": "Ezequiel Lavezzi",
+"value": 8093,
+"source": "Ezequiel_Lavezzi"
+},
+{
+"answer": "Falcao",
+"value": 5742,
+"source": "Paulo_Roberto_Falcão"
+},
+{
+"answer": "Diego Godin",
+"value": 9018,
+"source": "Diego_Godín"
+},
+{
+"answer": "Pavel Nedved",
+"value": 24865,
+"source": "Pavel_Nedvěd"
+},
+{
+"answer": "Josh Sargent",
+"value": 12071,
+"source": "Josh_Sargent"
+},
+{
+"answer": "Chris Richards",
+"value": 11910,
+"source": "Chris_Richards_(soccer)"
+},
+{
+"answer": "Rene Higuita",
+"value": 9052,
+"source": "René_Higuita"
+},
+{
+"answer": "Roberto Ayala",
+"value": 7723,
+"source": "Roberto_Ayala"
+},
+{
+"answer": "Faustino Asprilla",
+"value": 8771,
+"source": "Faustino_Asprilla"
+},
+{
+"answer": "Ademola Lookman",
+"value": 33519,
+"source": "Ademola_Lookman"
+},
+{
+"answer": "Stuart Pearce",
+"value": 16257,
+"source": "Stuart_Pearce"
+},
+{
+"answer": "Jorge Campos",
+"value": 9145,
+"source": "Jorge_Campos"
+},
+{
+"answer": "Oleksandr Zinchenko",
+"value": 28802,
+"source": "Oleksandr_Zinchenko_(footballer)"
+},
+{
+"answer": "Marcelo Salas",
+"value": 6967,
+"source": "Marcelo_Salas"
+},
+{
+"answer": "Glenn Hoddle",
+"value": 15591,
+"source": "Glenn_Hoddle"
+},
+{
+"answer": "Alvaro Recoba",
+"value": 7750,
+"source": "Álvaro_Recoba"
+},
+{
+"answer": "Kieran Tierney",
+"value": 19622,
+"source": "Kieran_Tierney"
+},
+{
+"answer": "Yann Sommer",
+"value": 25419,
+"source": "Yann_Sommer"
+},
+{
+"answer": "Raul",
+"value": 2289,
+"source": "Raul_(entertainer)"
+},
+{
+"answer": "Andres Guardado",
+"value": 7887,
+"source": "Andrés_Guardado"
+},
+{
+"answer": "Emmanuel Adebayor",
+"value": 33083,
+"source": "Emmanuel_Adebayor"
+},
+{
+"answer": "Tostao",
+"value": 4290,
+"source": "Tostão"
+},
+{
+"answer": "Ricardo Pepi",
+"value": 9565,
+"source": "Ricardo_Pepi"
+},
+{
+"answer": "Matt Turner",
+"value": 9490,
+"source": "Matt_Turner_(soccer)"
+},
+{
+"answer": "Ivan Rakitic",
+"value": 22895,
+"source": "Ivan_Rakitić"
+},
+{
+"answer": "Jorge Valdano",
+"value": 5698,
+"source": "Jorge_Valdano"
+},
+{
+"answer": "Claudio Reyna",
+"value": 8662,
+"source": "Claudio_Reyna"
+},
+{
+"answer": "DeAndre Yedlin",
+"value": 9016,
+"source": "DeAndre_Yedlin"
+},
+{
+"answer": "Les Ferdinand",
+"value": 14113,
+"source": "Les_Ferdinand"
+},
+{
+"answer": "Daniel James",
+"value": 18611,
+"source": "Daniel_James_(footballer)"
+},
+{
+"answer": "Chris Waddle",
+"value": 13230,
+"source": "Chris_Waddle"
+},
+{
+"answer": "Kolo Toure",
+"value": 29007,
+"source": "Kolo_Touré"
+},
+{
+"answer": "Gerson",
+"value": 3628,
+"source": "Gérson"
+},
+{
+"answer": "Jan Oblak",
+"value": 23227,
+"source": "Jan_Oblak"
+},
+{
+"answer": "Beth Mead",
+"value": 10683,
+"source": "Beth_Mead"
+},
+{
+"answer": "Vava",
+"value": 3613,
+"source": "Vavá"
+},
+{
+"answer": "Carlos Alberto",
+"value": 3344,
+"source": "Carlos_Alberto_(footballer,_born_December_1984)"
+},
+{
+"answer": "Hakan Calhanoglu",
+"value": 25510,
+"source": "Hakan_Çalhanoğlu"
+},
+{
+"answer": "Lindsey Horan",
+"value": 9393,
+"source": "Lindsey_Heaps"
+},
+{
+"answer": "Gheorghe Hagi",
+"value": 21032,
+"source": "Gheorghe_Hagi"
+},
+{
+"answer": "Caoimhin Kelleher",
+"value": 18394,
+"source": "Caoimhín_Kelleher"
+},
+{
+"answer": "Juninho",
+"value": 3467,
+"source": "Juninho_(footballer,_born_1996)"
+},
+{
+"answer": "John Obi Mikel",
+"value": 27145,
+"source": "Mikel_John_Obi"
+},
+{
+"answer": "Dejan Kulusevski",
+"value": 18788,
+"source": "Dejan_Kulusevski"
+},
+{
+"answer": "Millie Bright",
+"value": 10216,
+"source": "Millie_Bright"
+},
+{
+"answer": "Mary Fowler",
+"value": 10392,
+"source": "Mary_Fowler"
+},
+{
+"answer": "Djalma Santos",
+"value": 2792,
+"source": "Djalma_Santos"
+},
+{
+"answer": "Jenni Hermoso",
+"value": 10120,
+"source": "Jenni_Hermoso"
+},
+{
+"answer": "Nilton Santos",
+"value": 2758,
+"source": "Nílton_Santos"
+},
+{
+"answer": "Miralem Pjanic",
+"value": 21314,
+"source": "Miralem_Pjanić"
+},
+{
+"answer": "Pierre-Emile Hojbjerg",
+"value": 17846,
+"source": "Pierre-Emile_Højbjerg"
+},
+{
+"answer": "Paolo Guerrero",
+"value": 5723,
+"source": "Paolo_Guerrero"
+},
+{
+"answer": "Jess Bhamra",
+"value": 33632,
+"source": "Bend_It_Like_Beckham"
+},
+{
+"answer": "Thomas Partey",
+"value": 24925,
+"source": "Thomas_Partey"
+},
+{
+"answer": "Michael Laudrup",
+"value": 17224,
+"source": "Michael_Laudrup"
+},
+{
+"answer": "Aleksandar Mitrovic",
+"value": 20586,
+"source": "Aleksandar_Mitrović"
+},
+{
+"answer": "Christine Sinclair",
+"value": 6061,
+"source": "Christine_Sinclair"
+},
+{
+"answer": "Ella Toone",
+"value": 9181,
+"source": "Ella_Toone"
+},
+{
+"answer": "Davor Suker",
+"value": 19443,
+"source": "Davor_Šuker"
+},
+{
+"answer": "Shay Given",
+"value": 16743,
+"source": "Shay_Given"
+},
+{
+"answer": "Damien Duff",
+"value": 16729,
+"source": "Damien_Duff"
+},
+{
+"answer": "Xherdan Shaqiri",
+"value": 20813,
+"source": "Xherdan_Shaqiri"
+},
+{
+"answer": "Chris Wood",
+"value": 30115,
+"source": "Chris_Wood_(footballer,_born_1991)"
+},
+{
+"answer": "Lauren James",
+"value": 8542,
+"source": "Lauren_James"
+},
+{
+"answer": "Nwankwo Kanu",
+"value": 24282,
+"source": "Nwankwo_Kanu"
+},
+{
+"answer": "Ben Davies",
+"value": 15564,
+"source": "Ben_Davies_(footballer,_born_1993)"
+},
+{
+"answer": "Steph Houghton",
+"value": 7874,
+"source": "Steph_Houghton"
+},
+{
+"answer": "Kelley O'Hara",
+"value": 6934,
+"source": "Kelley_O'Hara"
+},
+{
+"answer": "Paul McGrath",
+"value": 15471,
+"source": "Paul_McGrath_(footballer)"
+},
+{
+"answer": "Salma Paralluelo",
+"value": 8010,
+"source": "Salma_Paralluelo"
+},
+{
+"answer": "Lily Yohannes",
+"value": 6957,
+"source": "Lily_Yohannes"
+},
+{
+"answer": "Teofilo Cubillas",
+"value": 4381,
+"source": "Teófilo_Cubillas"
+},
+{
+"answer": "Kasey Keller",
+"value": 4996,
+"source": "Kasey_Keller"
+},
+{
+"answer": "Sunil Chhetri",
+"value": 28265,
+"source": "Sunil_Chhetri"
+},
+{
+"answer": "Paulo Wanchope",
+"value": 4808,
+"source": "Paulo_Wanchope"
+},
+{
+"answer": "Andrey Arshavin",
+"value": 20626,
+"source": "Andrey_Arshavin"
+},
+{
+"answer": "Vivianne Miedema",
+"value": 7992,
+"source": "Vivianne_Miedema"
+},
+{
+"answer": "Marouane Fellaini",
+"value": 19688,
+"source": "Marouane_Fellaini"
+},
+{
+"answer": "Emily Fox",
+"value": 6354,
+"source": "Emily_Fox"
+},
+{
+"answer": "Bryan Ruiz",
+"value": 4539,
+"source": "Bryan_Ruiz"
+},
+{
+"answer": "Brian McBride",
+"value": 4986,
+"source": "Brian_McBride"
+},
+{
+"answer": "Michael Essien",
+"value": 21695,
+"source": "Michael_Essien"
+},
+{
+"answer": "Marcelo Balboa",
+"value": 1967,
+"source": "Marcelo_Balboa"
+},
+{
+"answer": "Leighton Baines",
+"value": 10323,
+"source": "Leighton_Baines"
+},
+{
+"answer": "Arda Turan",
+"value": 19966,
+"source": "Arda_Turan"
+},
+{
+"answer": "Estevao",
+"value": 366,
+"source": "Estevão"
+},
+{
+"answer": "Liam Brady",
+"value": 12923,
+"source": "Liam_Brady"
+},
+{
+"answer": "Keira Walsh",
+"value": 6662,
+"source": "Keira_Walsh"
+},
+{
+"answer": "Julie Ertz",
+"value": 5018,
+"source": "Julie_Ertz"
+},
+{
+"answer": "Oguchi Onyewu",
+"value": 4281,
+"source": "Oguchi_Onyewu"
+},
+{
+"answer": "John Harkes",
+"value": 4080,
+"source": "John_Harkes"
+},
+{
+"answer": "Park Ji-sung",
+"value": 24655,
+"source": "Park_Ji-sung"
+},
+{
+"answer": "John O'Shea",
+"value": 12824,
+"source": "John_O'Shea"
+},
+{
+"answer": "Mario Mandzukic",
+"value": 16249,
+"source": "Mario_Mandžukić"
+},
+{
+"answer": "Jari Litmanen",
+"value": 14119,
+"source": "Jari_Litmanen"
+},
+{
+"answer": "Alex Iwobi",
+"value": 20854,
+"source": "Alex_Iwobi"
+},
+{
+"answer": "Patrik Schick",
+"value": 14507,
+"source": "Patrik_Schick"
+},
+{
+"answer": "Freddie Ljungberg",
+"value": 13056,
+"source": "Freddie_Ljungberg"
+},
+{
+"answer": "Franck Kessie",
+"value": 20866,
+"source": "Franck_Kessié"
+},
+{
+"answer": "Atiba Hutchinson",
+"value": 3258,
+"source": "Atiba_Hutchinson"
+},
+{
+"answer": "Eric Wynalda",
+"value": 3425,
+"source": "Eric_Wynalda"
+},
+{
+"answer": "Kaoru Mitoma",
+"value": 23212,
+"source": "Kaoru_Mitoma"
+},
+{
+"answer": "Mohammed Kudus",
+"value": 19689,
+"source": "Mohammed_Kudus"
+},
+{
+"answer": "Lauren Hemp",
+"value": 5637,
+"source": "Lauren_Hemp"
+},
+{
+"answer": "Michelle Akers",
+"value": 4237,
+"source": "Michelle_Akers"
+},
+{
+"answer": "Caroline Graham Hansen",
+"value": 6004,
+"source": "Caroline_Graham_Hansen"
+},
+{
+"answer": "Kelly Smith",
+"value": 5005,
+"source": "Kelly_Smith"
+},
+{
+"answer": "Dejan Stankovic",
+"value": 15609,
+"source": "Dejan_Stanković"
+},
+{
+"answer": "Ellie Carpenter",
+"value": 5848,
+"source": "Ellie_Carpenter"
+},
+{
+"answer": "Kim Min-jae",
+"value": 22776,
+"source": "Kim_Min-jae_(footballer)"
+},
+{
+"answer": "Carlos Bocanegra",
+"value": 3041,
+"source": "Carlos_Bocanegra"
+},
+{
+"answer": "Dwayne De Rosario",
+"value": 2633,
+"source": "Dwayne_De_Rosario"
+},
+{
+"answer": "Marko Arnautovic",
+"value": 16105,
+"source": "Marko_Arnautović"
+},
+{
+"answer": "Serhou Guirassy",
+"value": 21307,
+"source": "Serhou_Guirassy"
+},
+{
+"answer": "Caitlin Foord",
+"value": 5286,
+"source": "Caitlin_Foord"
+},
+{
+"answer": "Hakim Ziyech",
+"value": 20199,
+"source": "Hakim_Ziyech"
+},
+{
+"answer": "Kazuyoshi Miura",
+"value": 22370,
+"source": "Kazuyoshi_Miura"
+},
+{
+"answer": "Wataru Endo",
+"value": 22259,
+"source": "Wataru_Endo"
+},
+{
+"answer": "Naomi Girma",
+"value": 4068,
+"source": "Naomi_Girma"
+},
+{
+"answer": "Tony Meola",
+"value": 2223,
+"source": "Tony_Meola"
+},
+{
+"answer": "Dusan Tadic",
+"value": 14161,
+"source": "Dušan_Tadić"
+},
+{
+"answer": "Brian Laudrup",
+"value": 10897,
+"source": "Brian_Laudrup"
+},
+{
+"answer": "El Hadji Diouf",
+"value": 18663,
+"source": "El_Hadji_Diouf"
+},
+{
+"answer": "Tab Ramos",
+"value": 2116,
+"source": "Tab_Ramos"
+},
+{
+"answer": "Walker Zimmerman",
+"value": 2891,
+"source": "Walker_Zimmerman"
+},
+{
+"answer": "Teemu Pukki",
+"value": 12092,
+"source": "Teemu_Pukki"
+},
+{
+"answer": "Yassine Bounou",
+"value": 19211,
+"source": "Yassine_Bounou"
+},
+{
+"answer": "Neville Southall",
+"value": 9759,
+"source": "Neville_Southall"
+},
+{
+"answer": "Piotr Zielinski",
+"value": 12578,
+"source": "Piotr_Zieliński"
+},
+{
+"answer": "Ada Hegerberg",
+"value": 4944,
+"source": "Ada_Hegerberg"
+},
+{
+"answer": "Milan Skriniar",
+"value": 12444,
+"source": "Milan_Škriniar"
+},
+{
+"answer": "Harry Kewell",
+"value": 21440,
+"source": "Harry_Kewell"
+},
+{
+"answer": "Axel Witsel",
+"value": 15267,
+"source": "Axel_Witsel"
+},
+{
+"answer": "Jaedyn Shaw",
+"value": 3240,
+"source": "Jaedyn_Shaw"
+},
+{
+"answer": "Alexandra Popp",
+"value": 3426,
+"source": "Alexandra_Popp"
+},
+{
+"answer": "Marek Hamsik",
+"value": 12032,
+"source": "Marek_Hamšík"
+},
+{
+"answer": "Pat Jennings",
+"value": 9688,
+"source": "Pat_Jennings"
+},
+{
+"answer": "Sami Hyypia",
+"value": 10902,
+"source": "Sami_Hyypiä"
+},
+{
+"answer": "Sofyan Amrabat",
+"value": 17993,
+"source": "Sofyan_Amrabat"
+},
+{
+"answer": "Briana Scurry",
+"value": 2192,
+"source": "Briana_Scurry"
+},
+{
+"answer": "Sam Mewis",
+"value": 2561,
+"source": "Sam_Mewis"
+},
+{
+"answer": "Takefusa Kubo",
+"value": 19701,
+"source": "Takefusa_Kubo"
+},
+{
+"answer": "Barbra Banda",
+"value": 4645,
+"source": "Barbra_Banda"
+},
+{
+"answer": "Adrian Mutu",
+"value": 11591,
+"source": "Adrian_Mutu"
+},
+{
+"answer": "Asisat Oshoala",
+"value": 4517,
+"source": "Asisat_Oshoala"
+},
+{
+"answer": "John Arne Riise",
+"value": 10478,
+"source": "John_Arne_Riise"
+},
+{
+"answer": "Marcel Sabitzer",
+"value": 13018,
+"source": "Marcel_Sabitzer"
+},
+{
+"answer": "Christie Rampone",
+"value": 1780,
+"source": "Christie_Pearce"
+},
+{
+"answer": "Kalidou Koulibaly",
+"value": 17001,
+"source": "Kalidou_Koulibaly"
+},
+{
+"answer": "Debinha",
+"value": 2341,
+"source": "Debinha"
+},
+{
+"answer": "Niall Quinn",
+"value": 8679,
+"source": "Niall_Quinn"
+},
+{
+"answer": "Wendie Renard",
+"value": 3792,
+"source": "Wendie_Renard"
+},
+{
+"answer": "Pernille Harder",
+"value": 3617,
+"source": "Pernille_Harder"
+},
+{
+"answer": "Benni McCarthy",
+"value": 17737,
+"source": "Benni_McCarthy"
+},
+{
+"answer": "Birgit Prinz",
+"value": 2239,
+"source": "Birgit_Prinz"
+},
+{
+"answer": "Heather O'Reilly",
+"value": 1319,
+"source": "Heather_O'Reilly"
+},
+{
+"answer": "Becky Sauerbrunn",
+"value": 1457,
+"source": "Becky_Sauerbrunn"
+},
+{
+"answer": "Formiga",
+"value": 2059,
+"source": "Formiga_(footballer,_born_1978)"
+},
+{
+"answer": "Irene Paredes",
+"value": 3244,
+"source": "Irene_Paredes"
+},
+{
+"answer": "Shannon Boxx",
+"value": 959,
+"source": "Shannon_Boxx"
+},
+{
+"answer": "Jan Koller",
+"value": 10082,
+"source": "Jan_Koller"
+},
+{
+"answer": "Edouard Mendy",
+"value": 16628,
+"source": "Édouard_Mendy"
+},
+{
+"answer": "Keisuke Honda",
+"value": 17884,
+"source": "Keisuke_Honda"
+},
+{
+"answer": "Tomas Rosicky",
+"value": 9987,
+"source": "Tomáš_Rosický"
+},
+{
+"answer": "Homare Sawa",
+"value": 1823,
+"source": "Homare_Sawa"
+},
+{
+"answer": "Jan Vertonghen",
+"value": 12482,
+"source": "Jan_Vertonghen"
+},
+{
+"answer": "Cristiane",
+"value": 994,
+"source": "Cristiane_(footballer)"
+},
+{
+"answer": "Lynn Williams",
+"value": 236,
+"source": "Lynn_Williams"
+},
+{
+"answer": "Dzsenifer Marozsan",
+"value": 1016,
+"source": "Dzsenifer_Marozsán"
+},
+{
+"answer": "Nadine Angerer",
+"value": 1001,
+"source": "Nadine_Angerer"
+},
+{
+"answer": "Marie-Antoinette Katoto",
+"value": 3163,
+"source": "Marie-Antoinette_Katoto"
+},
+{
+"answer": "Kadidiatou Diani",
+"value": 3110,
+"source": "Kadidiatou_Diani"
+},
+{
+"answer": "Shinji Kagawa",
+"value": 17114,
+"source": "Shinji_Kagawa"
+},
+{
+"answer": "Aya Miyama",
+"value": 690,
+"source": "Aya_Miyama"
+},
+{
+"answer": "Linda Caicedo",
+"value": 2921,
+"source": "Linda_Caicedo"
+},
+{
+"answer": "Toby Alderweireld",
+"value": 11022,
+"source": "Toby_Alderweireld"
+},
+{
+"answer": "Robert Prosinecki",
+"value": 9604,
+"source": "Robert_Prosinečki"
+},
+{
+"answer": "Hakan Sukur",
+"value": 12481,
+"source": "Hakan_Şükür"
+},
+{
+"answer": "Joe Allen",
+"value": 6428,
+"source": "Joe_Allen"
+},
+{
+"answer": "Tore Andre Flo",
+"value": 7857,
+"source": "Tore_André_Flo"
+},
+{
+"answer": "Mehdi Taremi",
+"value": 16020,
+"source": "Mehdi_Taremi"
+},
+{
+"answer": "Lieke Martens",
+"value": 1711,
+"source": "Lieke_Martens"
+},
+{
+"answer": "Eugenie Le Sommer",
+"value": 1478,
+"source": "Eugénie_Le_Sommer"
+},
+{
+"answer": "Yannick Carrasco",
+"value": 10621,
+"source": "Yannick_Carrasco"
+},
+{
+"answer": "Dries Mertens",
+"value": 10495,
+"source": "Dries_Mertens"
+},
+{
+"answer": "Emil Forsberg",
+"value": 7271,
+"source": "Emil_Forsberg"
+},
+{
+"answer": "Predrag Mijatovic",
+"value": 8724,
+"source": "Predrag_Mijatović"
+},
+{
+"answer": "Takumi Minamino",
+"value": 15866,
+"source": "Takumi_Minamino"
+},
+{
+"answer": "Racheal Kundananji",
+"value": 1397,
+"source": "Racheal_Kundananji"
+},
+{
+"answer": "Tim Cahill",
+"value": 16338,
+"source": "Tim_Cahill"
+},
+{
+"answer": "Amandine Henry",
+"value": 830,
+"source": "Amandine_Henry"
+},
+{
+"answer": "Gervinho",
+"value": 12619,
+"source": "Gervinho"
+},
+{
+"answer": "Sebastien Haller",
+"value": 12684,
+"source": "Sébastien_Haller"
+},
+{
+"answer": "Jakub Blaszczykowski",
+"value": 7722,
+"source": "Jakub_Błaszczykowski"
+},
+{
+"answer": "Tomas Brolin",
+"value": 6443,
+"source": "Tomas_Brolin"
+},
+{
+"answer": "Hidetoshi Nakata",
+"value": 13895,
+"source": "Hidetoshi_Nakata"
+},
+{
+"answer": "Dejan Savicevic",
+"value": 7850,
+"source": "Dejan_Savićević"
+},
+{
+"answer": "Zvonimir Boban",
+"value": 7566,
+"source": "Zvonimir_Boban"
+},
+{
+"answer": "Andre Ayew",
+"value": 10868,
+"source": "André_Ayew"
+},
+{
+"answer": "Simon Kjaer",
+"value": 5369,
+"source": "Simon_Kjær"
+},
+{
+"answer": "Bruce Grobbelaar",
+"value": 12703,
+"source": "Bruce_Grobbelaar"
+},
+{
+"answer": "Abedi Pele",
+"value": 10492,
+"source": "Abedi_Pele"
+},
+{
+"answer": "Naby Keita",
+"value": 12734,
+"source": "Naby_Keïta"
+},
+{
+"answer": "Dragan Stojkovic",
+"value": 7393,
+"source": "Dragan_Stojković"
+},
+{
+"answer": "Goran Pandev",
+"value": 7712,
+"source": "Goran_Pandev"
+},
+{
+"answer": "Santiago Munez",
+"value": 15330,
+"source": "Goal!_(film)"
+},
+{
+"answer": "Oleg Blokhin",
+"value": 8346,
+"source": "Oleg_Blokhin"
+},
+{
+"answer": "Asamoah Gyan",
+"value": 10061,
+"source": "Asamoah_Gyan"
+},
+{
+"answer": "Igor Akinfeev",
+"value": 8582,
+"source": "Igor_Akinfeev"
+},
+{
+"answer": "Mark Viduka",
+"value": 13050,
+"source": "Mark_Viduka"
+},
+{
+"answer": "Ali Daei",
+"value": 12228,
+"source": "Ali_Daei"
+},
+{
+"answer": "Samir Handanovic",
+"value": 6679,
+"source": "Samir_Handanović"
+},
+{
+"answer": "Zbigniew Boniek",
+"value": 5163,
+"source": "Zbigniew_Boniek"
+},
+{
+"answer": "Youssef En-Nesyri",
+"value": 10218,
+"source": "Youssef_En-Nesyri"
+},
+{
+"answer": "Roger Milla",
+"value": 7895,
+"source": "Roger_Milla"
+},
+{
+"answer": "Victor Wanyama",
+"value": 10702,
+"source": "Victor_Wanyama"
+},
+{
+"answer": "Hwang Hee-chan",
+"value": 11203,
+"source": "Hwang_Hee-chan"
+},
+{
+"answer": "Mathew Ryan",
+"value": 12038,
+"source": "Mathew_Ryan"
+},
+{
+"answer": "Vincent Aboubakar",
+"value": 7356,
+"source": "Vincent_Aboubakar"
+},
+{
+"answer": "Igor Belanov",
+"value": 6151,
+"source": "Igor_Belanov"
+},
+{
+"answer": "Mark Schwarzer",
+"value": 10656,
+"source": "Mark_Schwarzer"
+},
+{
+"answer": "Grzegorz Lato",
+"value": 3741,
+"source": "Grzegorz_Lato"
+},
+{
+"answer": "Wilfred Ndidi",
+"value": 9484,
+"source": "Wilfred_Ndidi"
+},
+{
+"answer": "Ahmed Musa",
+"value": 7578,
+"source": "Ahmed_Musa"
+},
+{
+"answer": "Steven Pienaar",
+"value": 8257,
+"source": "Steven_Pienaar"
+},
+{
+"answer": "Enzo Scifo",
+"value": 4745,
+"source": "Enzo_Scifo"
+},
+{
+"answer": "Shunsuke Nakamura",
+"value": 8588,
+"source": "Shunsuke_Nakamura"
+},
+{
+"answer": "Seydou Keita",
+"value": 7427,
+"source": "Seydou_Keita"
+},
+{
+"answer": "Tony Yeboah",
+"value": 5895,
+"source": "Tony_Yeboah"
+},
+{
+"answer": "Rigobert Song",
+"value": 5412,
+"source": "Rigobert_Song"
+},
+{
+"answer": "Angelos Charisteas",
+"value": 5211,
+"source": "Angelos_Charisteas"
+},
+{
+"answer": "Theodoros Zagorakis",
+"value": 4974,
+"source": "Theodoros_Zagorakis"
+},
+{
+"answer": "Georgi Kinkladze",
+"value": 4694,
+"source": "Georgi_Kinkladze"
+},
+{
+"answer": "Giorgos Karagounis",
+"value": 4964,
+"source": "Giorgos_Karagounis"
+},
+{
+"answer": "Rashidi Yekini",
+"value": 5258,
+"source": "Rashidi_Yekini"
+},
+{
+"answer": "Jean-Marie Pfaff",
+"value": 3414,
+"source": "Jean-Marie_Pfaff"
+},
+{
+"answer": "Eidur Gudjohnsen",
+"value": 31,
+"source": "Guðjohnsen"
+},
+{
+"answer": "Shinji Okazaki",
+"value": 7364,
+"source": "Shinji_Okazaki"
+},
+{
+"answer": "Hans Krankl",
+"value": 3183,
+"source": "Hans_Krankl"
+},
+{
+"answer": "Cha Bum-kun",
+"value": 7168,
+"source": "Cha_Bum-kun"
+},
+{
+"answer": "Rinat Dasaev",
+"value": 3372,
+"source": "Rinat_Dasayev"
+},
+{
+"answer": "Frederic Kanoute",
+"value": 5010,
+"source": "Frédéric_Kanouté"
+},
+{
+"answer": "Salem Al-Dawsari",
+"value": 7540,
+"source": "Salem_Al-Dawsari"
+},
+{
+"answer": "Sardar Azmoun",
+"value": 5933,
+"source": "Sardar_Azmoun"
+},
+{
+"answer": "Lucas Radebe",
+"value": 4995,
+"source": "Lucas_Radebe"
+},
+{
+"answer": "Islam Slimani",
+"value": 4691,
+"source": "Islam_Slimani"
+},
+{
+"answer": "Sunday Oliseh",
+"value": 3678,
+"source": "Sunday_Oliseh"
+},
+{
+"answer": "Mohamed Aboutrika",
+"value": 4302,
+"source": "Mohamed_Aboutrika"
+},
+{
+"answer": "Thomas N'Kono",
+"value": 2747,
+"source": "Thomas_N'Kono"
+},
+{
+"answer": "Wu Lei",
+"value": 6114,
+"source": "Wu_Lei"
+},
+{
+"answer": "Mbwana Samatta",
+"value": 4249,
+"source": "Mbwana_Samatta"
+},
+{
+"answer": "Ki Sung-yueng",
+"value": 4949,
+"source": "Ki_Sung-yueng"
+},
+{
+"answer": "Rabah Madjer",
+"value": 2729,
+"source": "Rabah_Madjer"
+},
+{
+"answer": "Essam El-Hadary",
+"value": 2763,
+"source": "Essam_El_Hadary"
+},
+{
+"answer": "Akram Afif",
+"value": 4777,
+"source": "Akram_Afif"
+},
+{
+"answer": "Mile Jedinak",
+"value": 3508,
+"source": "Mile_Jedinak"
+},
+{
+"answer": "Kalusha Bwalya",
+"value": 1770,
+"source": "Kalusha_Bwalya"
+},
+{
+"answer": "Almoez Ali",
+"value": 2851,
+"source": "Almoez_Ali"
+},
+{
+"answer": "Roy Kent",
+"value": null,
+"source": null
+},
+{
+"answer": "Jamie Tartt",
+"value": null,
+"source": null
+},
+{
+"answer": "Wynton Rufer",
+"value": 2223,
+"source": "Wynton_Rufer"
+},
+{
+"answer": "Dani Rojas",
+"value": null,
+"source": null
+},
+{
+"answer": "Sami Al-Jaber",
+"value": 1946,
+"source": "Sami_Al-Jaber"
+},
+{
+"answer": "Sam Obisanya",
+"value": 114,
+"source": "Sam_Obisanya"
+}
+]
+}

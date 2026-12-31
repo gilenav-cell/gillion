@@ -1,0 +1,1056 @@
+{
+"question": "Name an animal whose name starts with the letter C",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Cat",
+"value": 290046,
+"source": "Cat"
+},
+{
+"answer": "Chicken",
+"value": 89518,
+"source": "Chicken"
+},
+{
+"answer": "Cow",
+"value": 81621,
+"source": "Cattle"
+},
+{
+"answer": "Cheetah",
+"value": 67995,
+"source": "Cheetah"
+},
+{
+"answer": "Cougar",
+"value": 79782,
+"source": "Cougar"
+},
+{
+"answer": "Coyote",
+"value": 66903,
+"source": "Coyote"
+},
+{
+"answer": "Chimpanzee",
+"value": 49474,
+"source": "Chimpanzee"
+},
+{
+"answer": "Crocodile",
+"value": 45325,
+"source": "Crocodile"
+},
+{
+"answer": "Camel",
+"value": 39479,
+"source": "Camel"
+},
+{
+"answer": "Capybara",
+"value": 110175,
+"source": "Capybara"
+},
+{
+"answer": "Cockroach",
+"value": 43678,
+"source": "Cockroach"
+},
+{
+"answer": "Centipede",
+"value": 43987,
+"source": "Centipede"
+},
+{
+"answer": "Catfish",
+"value": 36113,
+"source": "Catfish"
+},
+{
+"answer": "Cicada",
+"value": 41966,
+"source": "Cicada"
+},
+{
+"answer": "Crow",
+"value": 31151,
+"source": "Crow"
+},
+{
+"answer": "Caribou",
+"value": 38825,
+"source": "Reindeer"
+},
+{
+"answer": "Cod",
+"value": 31426,
+"source": "Cod"
+},
+{
+"answer": "Crab",
+"value": 23340,
+"source": "Crab"
+},
+{
+"answer": "Chameleon",
+"value": 29184,
+"source": "Chameleon"
+},
+{
+"answer": "Crayfish",
+"value": 30612,
+"source": "Crayfish"
+},
+{
+"answer": "Chipmunk",
+"value": 22619,
+"source": "Chipmunk"
+},
+{
+"answer": "Caracal",
+"value": 43417,
+"source": "Caracal"
+},
+{
+"answer": "Coati",
+"value": 40452,
+"source": "Coati"
+},
+{
+"answer": "Coelacanth",
+"value": 50124,
+"source": "Coelacanth"
+},
+{
+"answer": "Chinchilla",
+"value": 26336,
+"source": "Chinchilla"
+},
+{
+"answer": "Caterpillar",
+"value": 19399,
+"source": "Caterpillar"
+},
+{
+"answer": "Cottonmouth",
+"value": 34734,
+"source": "Agkistrodon_piscivorus"
+},
+{
+"answer": "Cygnet",
+"value": 26144,
+"source": "Swan"
+},
+{
+"answer": "Cormorant",
+"value": 27634,
+"source": "Cormorant"
+},
+{
+"answer": "Clownfish",
+"value": 19535,
+"source": "Clownfish"
+},
+{
+"answer": "Cane corso",
+"value": 91609,
+"source": "Cane_Corso"
+},
+{
+"answer": "Cuckoo",
+"value": 25077,
+"source": "Cuckoo"
+},
+{
+"answer": "Cockatiel",
+"value": 22303,
+"source": "Cockatiel"
+},
+{
+"answer": "Cuttlefish",
+"value": 33858,
+"source": "Cuttlefish"
+},
+{
+"answer": "Civet",
+"value": 23833,
+"source": "Civet"
+},
+{
+"answer": "Cockatoo",
+"value": 20313,
+"source": "Cockatoo"
+},
+{
+"answer": "Carp",
+"value": 15070,
+"source": "Carp"
+},
+{
+"answer": "Cricket",
+"value": 13669,
+"source": "Cricket_(insect)"
+},
+{
+"answer": "Caiman",
+"value": 23977,
+"source": "Caiman"
+},
+{
+"answer": "Clam",
+"value": 14289,
+"source": "Clam"
+},
+{
+"answer": "Condor",
+"value": 16770,
+"source": "Condor"
+},
+{
+"answer": "Crane fly",
+"value": 32873,
+"source": "Crane_fly"
+},
+{
+"answer": "Cassowary",
+"value": 56128,
+"source": "Cassowary"
+},
+{
+"answer": "Corn snake",
+"value": 21029,
+"source": "Corn_snake"
+},
+{
+"answer": "Cobra",
+"value": 12620,
+"source": "Cobra"
+},
+{
+"answer": "Coral",
+"value": 24467,
+"source": "Coral"
+},
+{
+"answer": "Chow chow",
+"value": 32995,
+"source": "Chow_Chow"
+},
+{
+"answer": "Calico cat",
+"value": 37313,
+"source": "Calico_cat"
+},
+{
+"answer": "Cane toad",
+"value": 20512,
+"source": "Cane_toad"
+},
+{
+"answer": "Capuchin",
+"value": 16764,
+"source": "Capuchin_monkey"
+},
+{
+"answer": "Cavalier King Charles spaniel",
+"value": 30464,
+"source": "Cavalier_King_Charles_Spaniel"
+},
+{
+"answer": "Cocker spaniel",
+"value": 26866,
+"source": "Cocker_Spaniel"
+},
+{
+"answer": "Corgi",
+"value": 24948,
+"source": "Welsh_Corgi"
+},
+{
+"answer": "Carpenter bee",
+"value": 22934,
+"source": "Carpenter_bee"
+},
+{
+"answer": "Coral snake",
+"value": 16091,
+"source": "Coral_snake"
+},
+{
+"answer": "Coypu",
+"value": 49602,
+"source": "Nutria"
+},
+{
+"answer": "Cone snail",
+"value": 18187,
+"source": "Cone_snail"
+},
+{
+"answer": "Conch",
+"value": 16299,
+"source": "Conch"
+},
+{
+"answer": "Caecilian",
+"value": 14109,
+"source": "Caecilian"
+},
+{
+"answer": "Canada goose",
+"value": 33511,
+"source": "Canada_goose"
+},
+{
+"answer": "Copepod",
+"value": 16319,
+"source": "Copepod"
+},
+{
+"answer": "Chiton",
+"value": 13773,
+"source": "Chiton"
+},
+{
+"answer": "Cottontail",
+"value": 10010,
+"source": "Cottontail_rabbit"
+},
+{
+"answer": "Carpenter ant",
+"value": 13246,
+"source": "Carpenter_ant"
+},
+{
+"answer": "Cichlid",
+"value": 11169,
+"source": "Cichlid"
+},
+{
+"answer": "Cetacean",
+"value": 46457,
+"source": "Cetacean"
+},
+{
+"answer": "Cowrie",
+"value": 11321,
+"source": "Cowrie"
+},
+{
+"answer": "Cookiecutter shark",
+"value": 17733,
+"source": "Cookiecutter_shark"
+},
+{
+"answer": "Coot",
+"value": 6615,
+"source": "Coot"
+},
+{
+"answer": "Cape buffalo",
+"value": 21243,
+"source": "African_buffalo"
+},
+{
+"answer": "Cairn terrier",
+"value": 13976,
+"source": "Cairn_Terrier"
+},
+{
+"answer": "Clydesdale",
+"value": 11588,
+"source": "Clydesdale_horse"
+},
+{
+"answer": "Camel cricket",
+"value": 10339,
+"source": "Rhaphidophoridae"
+},
+{
+"answer": "Curlew",
+"value": 6151,
+"source": "Curlew"
+},
+{
+"answer": "Cephalopod",
+"value": 34978,
+"source": "Cephalopod"
+},
+{
+"answer": "Colossal squid",
+"value": 50624,
+"source": "Colossal_squid"
+},
+{
+"answer": "Cooper's hawk",
+"value": 19562,
+"source": "Cooper's_hawk"
+},
+{
+"answer": "Crustacean",
+"value": 29552,
+"source": "Crustacean"
+},
+{
+"answer": "Carnotaurus",
+"value": 18894,
+"source": "Carnotaurus"
+},
+{
+"answer": "Chamois",
+"value": 15540,
+"source": "Chamois"
+},
+{
+"answer": "Chinook salmon",
+"value": 11290,
+"source": "Chinook_salmon"
+},
+{
+"answer": "Clouded leopard",
+"value": 19294,
+"source": "Clouded_leopard"
+},
+{
+"answer": "Chickadee",
+"value": 4534,
+"source": "Poecile"
+},
+{
+"answer": "Crappie",
+"value": 5545,
+"source": "Crappie"
+},
+{
+"answer": "Chinese crested",
+"value": 8943,
+"source": "Chinese_Crested_Dog"
+},
+{
+"answer": "Chartreux",
+"value": 9764,
+"source": "Chartreux"
+},
+{
+"answer": "Cardinal",
+"value": 2338,
+"source": "Cardinal"
+},
+{
+"answer": "Chital",
+"value": 13004,
+"source": "Chital"
+},
+{
+"answer": "Coonhound",
+"value": 6927,
+"source": "Coonhound"
+},
+{
+"answer": "Chigger",
+"value": 5888,
+"source": "Trombicula"
+},
+{
+"answer": "Chesapeake Bay retriever",
+"value": 6294,
+"source": "Chesapeake_Bay_Retriever"
+},
+{
+"answer": "Cockapoo",
+"value": 15637,
+"source": "Cockapoo"
+},
+{
+"answer": "Coho salmon",
+"value": 6878,
+"source": "Coho_salmon"
+},
+{
+"answer": "Cornish Rex",
+"value": 6594,
+"source": "Cornish_Rex"
+},
+{
+"answer": "Colobus monkey",
+"value": 3027,
+"source": "Black-and-white_colobus"
+},
+{
+"answer": "Chukar",
+"value": 8047,
+"source": "Chukar_partridge"
+},
+{
+"answer": "Crocodile monitor",
+"value": 4920,
+"source": "Varanus_salvadorii"
+},
+{
+"answer": "Canary",
+"value": 1506,
+"source": "Canary"
+},
+{
+"answer": "Chinese alligator",
+"value": 13574,
+"source": "Chinese_alligator"
+},
+{
+"answer": "Chuckwalla",
+"value": 3249,
+"source": "Chuckwalla"
+},
+{
+"answer": "Cedar waxwing",
+"value": 7526,
+"source": "Cedar_waxwing"
+},
+{
+"answer": "Carpet shark",
+"value": 6283,
+"source": "Carpet_shark"
+},
+{
+"answer": "Cave bear",
+"value": 9263,
+"source": "Cave_bear"
+},
+{
+"answer": "Cavapoo",
+"value": 12854,
+"source": "Cavapoo"
+},
+{
+"answer": "Crab-eating macaque",
+"value": 11248,
+"source": "Macaca_fascicularis"
+},
+{
+"answer": "Chick",
+"value": 1626,
+"source": "Chick"
+},
+{
+"answer": "Compsognathus",
+"value": 9010,
+"source": "Compsognathus"
+},
+{
+"answer": "Ceratosaurus",
+"value": 10009,
+"source": "Ceratosaurus"
+},
+{
+"answer": "Cuckoo wasp",
+"value": 5406,
+"source": "Cuckoo_wasp"
+},
+{
+"answer": "Chiweenie",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Coelophysis",
+"value": 8715,
+"source": "Coelophysis"
+},
+{
+"answer": "Cavy",
+"value": 7542,
+"source": "Caviidae"
+},
+{
+"answer": "Copperhead",
+"value": 2036,
+"source": "Copperhead"
+},
+{
+"answer": "Chorkie",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Coywolf",
+"value": 11114,
+"source": "Coywolf"
+},
+{
+"answer": "Collared lizard",
+"value": 2200,
+"source": "Common_collared_lizard"
+},
+{
+"answer": "Carolina parakeet",
+"value": 13697,
+"source": "Carolina_parakeet"
+},
+{
+"answer": "Crested gecko",
+"value": 8049,
+"source": "Crested_gecko"
+},
+{
+"answer": "Colt",
+"value": 1111,
+"source": "Colt"
+},
+{
+"answer": "Chimney swift",
+"value": 5122,
+"source": "Chimney_swift"
+},
+{
+"answer": "Crane",
+"value": 1274,
+"source": "Crane"
+},
+{
+"answer": "Chinese giant salamander",
+"value": 8919,
+"source": "Chinese_giant_salamander"
+},
+{
+"answer": "Comb jelly",
+"value": 20519,
+"source": "Ctenophora"
+},
+{
+"answer": "Calf",
+"value": 807,
+"source": "Calf"
+},
+{
+"answer": "Click beetle",
+"value": 9052,
+"source": "Click_beetle"
+},
+{
+"answer": "Catbird",
+"value": 4881,
+"source": "Catbird"
+},
+{
+"answer": "Cochineal",
+"value": 18510,
+"source": "Cochineal"
+},
+{
+"answer": "Cub",
+"value": 679,
+"source": "Cub"
+},
+{
+"answer": "Cutthroat trout",
+"value": 3923,
+"source": "Cutthroat_trout"
+},
+{
+"answer": "Cowbird",
+"value": 4504,
+"source": "Cowbird"
+},
+{
+"answer": "Cownose ray",
+"value": 3770,
+"source": "Cownose_ray"
+},
+{
+"answer": "Collared peccary",
+"value": 6167,
+"source": "Collared_peccary"
+},
+{
+"answer": "Chub",
+"value": 1195,
+"source": "Chub"
+},
+{
+"answer": "Chilean sea bass",
+"value": 14161,
+"source": "Patagonian_toothfish"
+},
+{
+"answer": "Caddisfly",
+"value": 10686,
+"source": "Caddisfly"
+},
+{
+"answer": "Cecropia moth",
+"value": 12186,
+"source": "Hyalophora_cecropia"
+},
+{
+"answer": "Cabbage moth",
+"value": 1362,
+"source": "Cabbage_moth"
+},
+{
+"answer": "Cobia",
+"value": 6435,
+"source": "Cobia"
+},
+{
+"answer": "Chihuahua",
+"value": 1451,
+"source": "Chihuahua"
+},
+{
+"answer": "Chachalaca",
+"value": 2635,
+"source": "Chachalaca"
+},
+{
+"answer": "Chough",
+"value": 6638,
+"source": "Chough"
+},
+{
+"answer": "Conure",
+"value": 6239,
+"source": "Conure"
+},
+{
+"answer": "Cattle egret",
+"value": 5475,
+"source": "Cattle_egret"
+},
+{
+"answer": "Camarasaurus",
+"value": 4245,
+"source": "Camarasaurus"
+},
+{
+"answer": "Corythosaurus",
+"value": 3325,
+"source": "Corythosaurus"
+},
+{
+"answer": "Chimaera",
+"value": 12246,
+"source": "Chimaera"
+},
+{
+"answer": "Cuscus",
+"value": 2727,
+"source": "Cuscus"
+},
+{
+"answer": "Chicken turtle",
+"value": 695,
+"source": "Chicken_turtle"
+},
+{
+"answer": "Cockle",
+"value": 320,
+"source": "Cockle"
+},
+{
+"answer": "Crowned crane",
+"value": 5025,
+"source": "Grey_crowned_crane"
+},
+{
+"answer": "Crested porcupine",
+"value": 4320,
+"source": "Crested_porcupine"
+},
+{
+"answer": "Chaffinch",
+"value": 6052,
+"source": "Eurasian_chaffinch"
+},
+{
+"answer": "Coydog",
+"value": 4179,
+"source": "Coydog"
+},
+{
+"answer": "Coquerel's sifaka",
+"value": 3104,
+"source": "Coquerel's_sifaka"
+},
+{
+"answer": "Cicada killer",
+"value": 853,
+"source": "Sphecius"
+},
+{
+"answer": "Crossbill",
+"value": 1669,
+"source": "Crossbill"
+},
+{
+"answer": "Cotton-top tamarin",
+"value": 2854,
+"source": "Cotton-top_tamarin"
+},
+{
+"answer": "Currawong",
+"value": 4796,
+"source": "Currawong"
+},
+{
+"answer": "Canvasback",
+"value": 1687,
+"source": "Canvasback"
+},
+{
+"answer": "Cuban tree frog",
+"value": 2594,
+"source": "Cuban_tree_frog"
+},
+{
+"answer": "Cinnamon teal",
+"value": 1617,
+"source": "Cinnamon_teal"
+},
+{
+"answer": "Cactus wren",
+"value": 1931,
+"source": "Cactus_wren"
+},
+{
+"answer": "California sea lion",
+"value": 7987,
+"source": "California_sea_lion"
+},
+{
+"answer": "Chinstrap penguin",
+"value": 5033,
+"source": "Chinstrap_penguin"
+},
+{
+"answer": "Coachwhip",
+"value": 2944,
+"source": "Masticophis_flagellum"
+},
+{
+"answer": "Cock-of-the-rock",
+"value": 4275,
+"source": "Cock-of-the-rock"
+},
+{
+"answer": "Croaker",
+"value": 3193,
+"source": "Sciaenidae"
+},
+{
+"answer": "Corncrake",
+"value": 4368,
+"source": "Corn_crake"
+},
+{
+"answer": "Cuban crocodile",
+"value": 5395,
+"source": "Cuban_crocodile"
+},
+{
+"answer": "Common lizard",
+"value": 5302,
+"source": "Viviparous_lizard"
+},
+{
+"answer": "Cat shark",
+"value": 674,
+"source": "Catshark"
+},
+{
+"answer": "Carpet python",
+"value": 4491,
+"source": "Morelia_spilota"
+},
+{
+"answer": "Cotton rat",
+"value": 1227,
+"source": "Cotton_rat"
+},
+{
+"answer": "Common Dolphin",
+"value": 5532,
+"source": "Common_dolphin"
+},
+{
+"answer": "Cleaner wrasse",
+"value": 6281,
+"source": "Wrasse"
+},
+{
+"answer": "Caracara",
+"value": 271,
+"source": "Caracara"
+},
+{
+"answer": "Creeper",
+"value": 503,
+"source": "Creeper"
+},
+{
+"answer": "Clapper rail",
+"value": 702,
+"source": "Clapper_rail"
+},
+{
+"answer": "Clark's nutcracker",
+"value": 2600,
+"source": "Clark's_nutcracker"
+},
+{
+"answer": "Cluster fly",
+"value": 4645,
+"source": "Cluster_fly"
+},
+{
+"answer": "Capelin",
+"value": 4932,
+"source": "Capelin"
+},
+{
+"answer": "Cape Barren Goose",
+"value": 2782,
+"source": "Cape_Barren_goose"
+},
+{
+"answer": "Cotinga",
+"value": 2083,
+"source": "Cotinga"
+},
+{
+"answer": "Capercaillie",
+"value": 2286,
+"source": "Tetrao"
+},
+{
+"answer": "Calliope hummingbird",
+"value": 2538,
+"source": "Calliope_hummingbird"
+},
+{
+"answer": "Curassow",
+"value": 1823,
+"source": "Curassow"
+},
+{
+"answer": "Collared dove",
+"value": 2475,
+"source": "Streptopelia"
+},
+{
+"answer": "Conger eel",
+"value": 4527,
+"source": "Conger"
+},
+{
+"answer": "Canine",
+"value": 1534,
+"source": "Canine"
+},
+{
+"answer": "Cliff Swallow",
+"value": 1857,
+"source": "Cliff_swallow"
+},
+{
+"answer": "Chat",
+"value": 1820,
+"source": "Chat"
+},
+{
+"answer": "Children's python",
+"value": 1990,
+"source": "Children's_python"
+},
+{
+"answer": "Codling moth",
+"value": 2463,
+"source": "Codling_moth"
+},
+{
+"answer": "Common Yellowthroat",
+"value": 1139,
+"source": "Common_yellowthroat"
+},
+{
+"answer": "Chug",
+"value": 81,
+"source": "Chug"
+},
+{
+"answer": "Curly-tailed Lizard",
+"value": 1441,
+"source": "Curly-tailed_lizard"
+},
+{
+"answer": "Caiman Lizard",
+"value": 1286,
+"source": "Dracaena_(lizard)"
+},
+{
+"answer": "Cat snake",
+"value": 1399,
+"source": "Boiga"
+},
+{
+"answer": "Cleaner shrimp",
+"value": 1965,
+"source": "Cleaner_shrimp"
+},
+{
+"answer": "Christmas tree worm",
+"value": 1597,
+"source": "Spirobranchus_giganteus"
+},
+{
+"answer": "Cutlassfish",
+"value": 1661,
+"source": "Cutlassfish"
+},
+{
+"answer": "Cucumber beetle",
+"value": 907,
+"source": "Cucumber_beetle"
+},
+{
+"answer": "Chorus frog",
+"value": 1150,
+"source": "Chorus_frog"
+},
+{
+"answer": "Carpet beetle",
+"value": 879,
+"source": "Carpet_beetle"
+},
+{
+"answer": "Cooter",
+"value": 190,
+"source": "Cooter"
+},
+{
+"answer": "Cat-eyed snake",
+"value": 408,
+"source": "Leptodeira"
+},
+{
+"answer": "Crowned snake",
+"value": 174,
+"source": "Crowned_snake"
+},
+{
+"answer": "Crazy Ant",
+"value": 278,
+"source": "Paratrechina"
+},
+{
+"answer": "Corn earworm",
+"value": 38,
+"source": "Corn_earworm"
+},
+{
+"answer": "Cardinalfish",
+"value": 836,
+"source": "Apogonidae"
+}
+]
+}

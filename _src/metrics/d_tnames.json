@@ -1,0 +1,1551 @@
+{
+"question": "Name a first name that starts with the letter T (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Thomas",
+"value": 73933,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Timothy",
+"value": 71380,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Theodore",
+"value": 62359,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Travis",
+"value": 62126,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Troy",
+"value": 61124,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyler",
+"value": 59697,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tony",
+"value": 58090,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terry",
+"value": 54571,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teresa",
+"value": 54470,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trevor",
+"value": 49516,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Todd",
+"value": 48249,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiffany",
+"value": 47912,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tara",
+"value": 46062,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamara",
+"value": 45054,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrone",
+"value": 44912,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terrence",
+"value": 44718,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tina",
+"value": 44436,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trent",
+"value": 42476,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanya",
+"value": 42010,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taylor",
+"value": 41731,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toni",
+"value": 41648,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tracy",
+"value": 41041,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tristan",
+"value": 38756,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyson",
+"value": 37686,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terrell",
+"value": 37043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanner",
+"value": 36311,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tomas",
+"value": 34764,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tammy",
+"value": 34665,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tabitha",
+"value": 32958,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trey",
+"value": 29947,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tucker",
+"value": 28932,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Talia",
+"value": 27300,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teri",
+"value": 26762,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thaddeus",
+"value": 26642,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tia",
+"value": 26516,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tori",
+"value": 26326,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Traci",
+"value": 26292,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tobias",
+"value": 26148,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tania",
+"value": 25935,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiana",
+"value": 25230,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trinity",
+"value": 25215,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trisha",
+"value": 25063,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatiana",
+"value": 23280,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trina",
+"value": 22121,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tasha",
+"value": 21733,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tracie",
+"value": 21570,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Titus",
+"value": 21564,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taryn",
+"value": 21133,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tami",
+"value": 20900,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tate",
+"value": 20283,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tommie",
+"value": 19847,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tammie",
+"value": 18783,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatum",
+"value": 18645,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tabatha",
+"value": 17749,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tonia",
+"value": 17092,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teagan",
+"value": 17070,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanisha",
+"value": 16546,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thelma",
+"value": 16320,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Therese",
+"value": 16084,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiara",
+"value": 16083,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trudy",
+"value": 15649,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terrie",
+"value": 15486,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamika",
+"value": 15431,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrell",
+"value": 15296,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiffani",
+"value": 14916,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tristen",
+"value": 14869,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyree",
+"value": 14120,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tammi",
+"value": 13217,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamra",
+"value": 13183,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terra",
+"value": 12517,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tierra",
+"value": 12107,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trace",
+"value": 11927,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamera",
+"value": 11646,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trevon",
+"value": 11316,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tod",
+"value": 11039,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tameka",
+"value": 10986,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Talon",
+"value": 10554,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thiago",
+"value": 10480,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Theron",
+"value": 10387,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tad",
+"value": 10043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyra",
+"value": 9981,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thalia",
+"value": 9827,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Triston",
+"value": 9531,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tera",
+"value": 8824,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tory",
+"value": 8628,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiffanie",
+"value": 8584,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tianna",
+"value": 8377,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trista",
+"value": 8323,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thea",
+"value": 8254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tristin",
+"value": 8226,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thurman",
+"value": 8216,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tisha",
+"value": 8120,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyron",
+"value": 7978,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamia",
+"value": 7775,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tayler",
+"value": 7679,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamela",
+"value": 7604,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tylor",
+"value": 7366,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tana",
+"value": 7221,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tonja",
+"value": 7019,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tripp",
+"value": 6934,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tosha",
+"value": 6889,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toney",
+"value": 6631,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatyana",
+"value": 6538,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tevin",
+"value": 6461,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Twila",
+"value": 5999,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tawana",
+"value": 5876,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tena",
+"value": 5776,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teressa",
+"value": 5644,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tristian",
+"value": 5505,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terese",
+"value": 5478,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrese",
+"value": 5420,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torrey",
+"value": 5416,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Travon",
+"value": 5032,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trever",
+"value": 4947,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tre",
+"value": 4530,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teena",
+"value": 4380,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taliyah",
+"value": 4293,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Timmothy",
+"value": 4230,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Timmie",
+"value": 4029,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tawnya",
+"value": 3761,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tenley",
+"value": 3747,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanesha",
+"value": 3578,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trena",
+"value": 3544,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tadeo",
+"value": 3532,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanika",
+"value": 3425,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tomeka",
+"value": 3364,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tresa",
+"value": 3197,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tariq",
+"value": 3055,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tawanda",
+"value": 2997,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Treva",
+"value": 2947,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tobin",
+"value": 2940,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tremayne",
+"value": 2913,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamatha",
+"value": 2851,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Titan",
+"value": 2811,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tavares",
+"value": 2370,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrel",
+"value": 2367,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamiko",
+"value": 2322,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torrance",
+"value": 2250,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terrill",
+"value": 2220,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Twyla",
+"value": 2167,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Theodora",
+"value": 2165,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Turner",
+"value": 2123,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tarah",
+"value": 2109,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamie",
+"value": 2069,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Talan",
+"value": 2061,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tru",
+"value": 2059,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toya",
+"value": 1996,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tomika",
+"value": 1980,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taniya",
+"value": 1970,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Treasure",
+"value": 1959,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tawanna",
+"value": 1763,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Telly",
+"value": 1755,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taurean",
+"value": 1701,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Truman",
+"value": 1700,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tarsha",
+"value": 1653,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiera",
+"value": 1580,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyshawn",
+"value": 1577,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tangela",
+"value": 1570,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Truett",
+"value": 1524,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tremaine",
+"value": 1430,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thatcher",
+"value": 1335,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tressa",
+"value": 1322,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tennille",
+"value": 1257,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tarik",
+"value": 1168,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taytum",
+"value": 1161,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taya",
+"value": 1129,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tinsley",
+"value": 1085,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyesha",
+"value": 1055,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyquan",
+"value": 1050,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tenisha",
+"value": 1043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taurus",
+"value": 1028,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trystan",
+"value": 999,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taniyah",
+"value": 984,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tasia",
+"value": 950,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamala",
+"value": 893,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatianna",
+"value": 874,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tab",
+"value": 821,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tavon",
+"value": 801,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taraji",
+"value": 788,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Takisha",
+"value": 784,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tegan",
+"value": 755,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrek",
+"value": 725,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trae",
+"value": 710,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toccara",
+"value": 663,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teo",
+"value": 649,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamica",
+"value": 634,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tracee",
+"value": 629,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tabetha",
+"value": 616,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torey",
+"value": 588,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tinley",
+"value": 565,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trish",
+"value": 554,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrique",
+"value": 522,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toriano",
+"value": 483,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Temperance",
+"value": 477,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tea",
+"value": 457,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trevin",
+"value": 453,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Thor",
+"value": 434,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tallulah",
+"value": 431,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyreek",
+"value": 431,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trayvon",
+"value": 408,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Theadore",
+"value": 395,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trinidad",
+"value": 394,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trevion",
+"value": 368,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tahj",
+"value": 364,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tito",
+"value": 353,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tawny",
+"value": 349,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torrence",
+"value": 344,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatia",
+"value": 331,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamekia",
+"value": 322,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tonda",
+"value": 298,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Treyvon",
+"value": 278,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taja",
+"value": 277,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tanja",
+"value": 272,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trudi",
+"value": 270,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Treyton",
+"value": 267,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyreke",
+"value": 262,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyriq",
+"value": 254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Truce",
+"value": 237,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torrie",
+"value": 196,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tobi",
+"value": 187,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tal",
+"value": 184,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tavion",
+"value": 170,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Towanda",
+"value": 158,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Talmadge",
+"value": 146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tavian",
+"value": 139,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiarra",
+"value": 136,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tye",
+"value": 130,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamya",
+"value": 129,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Teela",
+"value": 128,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terance",
+"value": 119,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Toma",
+"value": 117,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tashina",
+"value": 107,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyreese",
+"value": 106,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Talen",
+"value": 106,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Theodis",
+"value": 104,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrik",
+"value": 104,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tuan",
+"value": 101,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tayshaun",
+"value": 95,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tayla",
+"value": 90,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tisa",
+"value": 89,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taina",
+"value": 87,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tambra",
+"value": 80,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiesha",
+"value": 74,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Terell",
+"value": 69,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tyrin",
+"value": 59,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Taj",
+"value": 57,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tai",
+"value": 54,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tenika",
+"value": 51,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tatyanna",
+"value": 49,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trumaine",
+"value": 47,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "True",
+"value": 36,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Trenten",
+"value": 27,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tari",
+"value": 26,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torie",
+"value": 24,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tex",
+"value": 15,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torin",
+"value": 12,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Torry",
+"value": 5,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Treena",
+"value": 5,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tamisha",
+"value": 4,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tavaris",
+"value": 3,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Tiberius",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tiger",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tahlia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tandy",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tansy",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thomasina",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tilda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tillie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Topanga",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tova",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Trixie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tula",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tyla",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tavish",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thorne",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tierney",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Timber",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Takoda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Talbot",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Talitha",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tam",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tamar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tavis",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Townes",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tevita",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tyrion",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tyrus",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tzvi",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Taye",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Teodoro",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thane",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thom",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thora",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thornton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Thurston",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tiernan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Timon",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tish",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tobey",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tomasz",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Topher",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Trip",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Troye",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tuesday",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tulip",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tully",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tybalt",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tycho",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Tzipporah",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

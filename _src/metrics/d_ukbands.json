@@ -1,0 +1,4561 @@
+{
+"question": "Name a rock band from the United Kingdom (England, Scotland, Wales or Northern Ireland)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Beatles",
+"value": 315187,
+"source": "The_Beatles"
+},
+{
+"answer": "The Rolling Stones",
+"value": 177968,
+"source": "The_Rolling_Stones"
+},
+{
+"answer": "Queen",
+"value": 149642,
+"source": "Queen_(band)"
+},
+{
+"answer": "Led Zeppelin",
+"value": 197714,
+"source": "Led_Zeppelin"
+},
+{
+"answer": "Pink Floyd",
+"value": 180913,
+"source": "Pink_Floyd"
+},
+{
+"answer": "The Who",
+"value": 88657,
+"source": "The_Who"
+},
+{
+"answer": "Black Sabbath",
+"value": 107058,
+"source": "Black_Sabbath"
+},
+{
+"answer": "Oasis",
+"value": 94414,
+"source": "Oasis_(band)"
+},
+{
+"answer": "Fleetwood Mac",
+"value": 244258,
+"source": "Fleetwood_Mac"
+},
+{
+"answer": "Radiohead",
+"value": 106480,
+"source": "Radiohead"
+},
+{
+"answer": "Coldplay",
+"value": 72360,
+"source": "Coldplay"
+},
+{
+"answer": "Iron Maiden",
+"value": 114151,
+"source": "Iron_Maiden"
+},
+{
+"answer": "The Police",
+"value": 71650,
+"source": "The_Police"
+},
+{
+"answer": "Genesis",
+"value": 114118,
+"source": "Genesis_(band)"
+},
+{
+"answer": "The Cure",
+"value": 92199,
+"source": "The_Cure"
+},
+{
+"answer": "Def Leppard",
+"value": 64234,
+"source": "Def_Leppard"
+},
+{
+"answer": "Deep Purple",
+"value": 117154,
+"source": "Deep_Purple"
+},
+{
+"answer": "Depeche Mode",
+"value": 106144,
+"source": "Depeche_Mode"
+},
+{
+"answer": "The Clash",
+"value": 59321,
+"source": "The_Clash"
+},
+{
+"answer": "Dire Straits",
+"value": 89937,
+"source": "Dire_Straits"
+},
+{
+"answer": "Duran Duran",
+"value": 92161,
+"source": "Duran_Duran"
+},
+{
+"answer": "The Kinks",
+"value": 52373,
+"source": "The_Kinks"
+},
+{
+"answer": "Muse",
+"value": 83253,
+"source": "Muse_(band)"
+},
+{
+"answer": "The Smiths",
+"value": 74706,
+"source": "The_Smiths"
+},
+{
+"answer": "Bee Gees",
+"value": 133572,
+"source": "Bee_Gees"
+},
+{
+"answer": "The Sex Pistols",
+"value": 81809,
+"source": "Sex_Pistols"
+},
+{
+"answer": "Arctic Monkeys",
+"value": 62752,
+"source": "Arctic_Monkeys"
+},
+{
+"answer": "Joy Division",
+"value": 79998,
+"source": "Joy_Division"
+},
+{
+"answer": "Judas Priest",
+"value": 62867,
+"source": "Judas_Priest"
+},
+{
+"answer": "Yes",
+"value": 81509,
+"source": "Yes_(band)"
+},
+{
+"answer": "Blur",
+"value": 58424,
+"source": "Blur_(band)"
+},
+{
+"answer": "The Yardbirds",
+"value": 59085,
+"source": "The_Yardbirds"
+},
+{
+"answer": "Tears for Fears",
+"value": 80157,
+"source": "Tears_for_Fears"
+},
+{
+"answer": "Cream",
+"value": 47764,
+"source": "Cream_(band)"
+},
+{
+"answer": "Electric Light Orchestra",
+"value": 61081,
+"source": "Electric_Light_Orchestra"
+},
+{
+"answer": "Gorillaz",
+"value": 130609,
+"source": "Gorillaz"
+},
+{
+"answer": "The Animals",
+"value": 45883,
+"source": "The_Animals"
+},
+{
+"answer": "New Order",
+"value": 75823,
+"source": "New_Order_(band)"
+},
+{
+"answer": "Motorhead",
+"value": 48354,
+"source": "Motörhead"
+},
+{
+"answer": "Supertramp",
+"value": 51814,
+"source": "Supertramp"
+},
+{
+"answer": "The Hollies",
+"value": 38256,
+"source": "The_Hollies"
+},
+{
+"answer": "Florence and the Machine",
+"value": 68840,
+"source": "Florence_and_the_Machine"
+},
+{
+"answer": "Mumford & Sons",
+"value": 71439,
+"source": "Mumford_&_Sons"
+},
+{
+"answer": "King Crimson",
+"value": 75531,
+"source": "King_Crimson"
+},
+{
+"answer": "The Stone Roses",
+"value": 37938,
+"source": "The_Stone_Roses"
+},
+{
+"answer": "Jethro Tull",
+"value": 54667,
+"source": "Jethro_Tull_(band)"
+},
+{
+"answer": "Simple Minds",
+"value": 34204,
+"source": "Simple_Minds"
+},
+{
+"answer": "Eurythmics",
+"value": 30517,
+"source": "Eurythmics"
+},
+{
+"answer": "The 1975",
+"value": 40635,
+"source": "The_1975"
+},
+{
+"answer": "The Moody Blues",
+"value": 41956,
+"source": "The_Moody_Blues"
+},
+{
+"answer": "The Zombies",
+"value": 25601,
+"source": "The_Zombies"
+},
+{
+"answer": "Emerson, Lake & Palmer",
+"value": 38978,
+"source": "Emerson,_Lake_&_Palmer"
+},
+{
+"answer": "The Verve",
+"value": 27585,
+"source": "The_Verve"
+},
+{
+"answer": "Whitesnake",
+"value": 43838,
+"source": "Whitesnake"
+},
+{
+"answer": "Bush",
+"value": 26128,
+"source": "Bush_(British_band)"
+},
+{
+"answer": "Roxy Music",
+"value": 39394,
+"source": "Roxy_Music"
+},
+{
+"answer": "Bad Company",
+"value": 31632,
+"source": "Bad_Company"
+},
+{
+"answer": "Uriah Heep",
+"value": 35706,
+"source": "Uriah_Heep_(band)"
+},
+{
+"answer": "Siouxsie and the Banshees",
+"value": 50099,
+"source": "Siouxsie_and_the_Banshees"
+},
+{
+"answer": "Free",
+"value": 26852,
+"source": "Free_(band)"
+},
+{
+"answer": "Thin Lizzy is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "T. Rex",
+"value": 30503,
+"source": "T._Rex_(band)"
+},
+{
+"answer": "The Faces",
+"value": 34228,
+"source": "Faces_(band)"
+},
+{
+"answer": "Sweet",
+"value": 31792,
+"source": "The_Sweet"
+},
+{
+"answer": "Procol Harum",
+"value": 31993,
+"source": "Procol_Harum"
+},
+{
+"answer": "Squeeze",
+"value": 41498,
+"source": "Squeeze_(band)"
+},
+{
+"answer": "The Pretenders",
+"value": 37579,
+"source": "The_Pretenders"
+},
+{
+"answer": "Humble Pie",
+"value": 23275,
+"source": "Humble_Pie"
+},
+{
+"answer": "Slade",
+"value": 26370,
+"source": "Slade"
+},
+{
+"answer": "Wings",
+"value": 37971,
+"source": "Paul_McCartney_and_Wings"
+},
+{
+"answer": "Traffic",
+"value": 26660,
+"source": "Traffic_(band)"
+},
+{
+"answer": "Wham!",
+"value": 48326,
+"source": "Wham!"
+},
+{
+"answer": "The Damned",
+"value": 27125,
+"source": "The_Damned_(band)"
+},
+{
+"answer": "Spandau Ballet",
+"value": 41292,
+"source": "Spandau_Ballet"
+},
+{
+"answer": "Simply Red",
+"value": 35384,
+"source": "Simply_Red"
+},
+{
+"answer": "Pet Shop Boys",
+"value": 48200,
+"source": "Pet_Shop_Boys"
+},
+{
+"answer": "Madness",
+"value": 26752,
+"source": "Madness_(band)"
+},
+{
+"answer": "The Human League",
+"value": 37998,
+"source": "The_Human_League"
+},
+{
+"answer": "Foghat",
+"value": 18410,
+"source": "Foghat"
+},
+{
+"answer": "Mott the Hoople",
+"value": 20358,
+"source": "Mott_the_Hoople"
+},
+{
+"answer": "Culture Club",
+"value": 33181,
+"source": "Culture_Club"
+},
+{
+"answer": "Echo & the Bunnymen",
+"value": 27739,
+"source": "Echo_&_the_Bunnymen"
+},
+{
+"answer": "The Specials",
+"value": 22143,
+"source": "The_Specials"
+},
+{
+"answer": "XTC",
+"value": 24924,
+"source": "XTC"
+},
+{
+"answer": "The Jam",
+"value": 18912,
+"source": "The_Jam"
+},
+{
+"answer": "The Buzzcocks",
+"value": 19236,
+"source": "Buzzcocks"
+},
+{
+"answer": "10cc",
+"value": 32950,
+"source": "10cc"
+},
+{
+"answer": "Herman's Hermits",
+"value": 20823,
+"source": "Herman's_Hermits"
+},
+{
+"answer": "The Proclaimers",
+"value": 27107,
+"source": "The_Proclaimers"
+},
+{
+"answer": "Manic Street Preachers",
+"value": 35943,
+"source": "Manic_Street_Preachers"
+},
+{
+"answer": "A Flock of Seagulls",
+"value": 25943,
+"source": "A_Flock_of_Seagulls"
+},
+{
+"answer": "Status Quo",
+"value": 27470,
+"source": "Status_Quo_(band)"
+},
+{
+"answer": "Bastille",
+"value": 19042,
+"source": "Bastille_(band)"
+},
+{
+"answer": "Franz Ferdinand",
+"value": 28511,
+"source": "Franz_Ferdinand_(band)"
+},
+{
+"answer": "Erasure",
+"value": 24663,
+"source": "Erasure_(duo)"
+},
+{
+"answer": "Dexys Midnight Runners",
+"value": 25238,
+"source": "Dexys_Midnight_Runners"
+},
+{
+"answer": "Suede",
+"value": 34751,
+"source": "Suede_(band)"
+},
+{
+"answer": "Rainbow",
+"value": 42290,
+"source": "Rainbow_(rock_band)"
+},
+{
+"answer": "Snow Patrol",
+"value": 26654,
+"source": "Snow_Patrol"
+},
+{
+"answer": "Badfinger",
+"value": 37237,
+"source": "Badfinger"
+},
+{
+"answer": "The Psychedelic Furs",
+"value": 17355,
+"source": "The_Psychedelic_Furs"
+},
+{
+"answer": "Bring Me the Horizon",
+"value": 50115,
+"source": "Bring_Me_the_Horizon"
+},
+{
+"answer": "Keane",
+"value": 26156,
+"source": "Keane_(band)"
+},
+{
+"answer": "The xx",
+"value": 101171,
+"source": "The_xx"
+},
+{
+"answer": "Nazareth",
+"value": 26398,
+"source": "Nazareth_(band)"
+},
+{
+"answer": "Bloc Party",
+"value": 27824,
+"source": "Bloc_Party"
+},
+{
+"answer": "Big Country",
+"value": 17325,
+"source": "Big_Country"
+},
+{
+"answer": "Pulp",
+"value": 21818,
+"source": "Pulp_(band)"
+},
+{
+"answer": "The Alan Parsons Project",
+"value": 37735,
+"source": "The_Alan_Parsons_Project"
+},
+{
+"answer": "Wet Leg",
+"value": 56181,
+"source": "Wet_Leg"
+},
+{
+"answer": "Kasabian",
+"value": 21228,
+"source": "Kasabian"
+},
+{
+"answer": "Asia",
+"value": 37472,
+"source": "Asia_(band)"
+},
+{
+"answer": "The Dave Clark Five",
+"value": 15650,
+"source": "The_Dave_Clark_Five"
+},
+{
+"answer": "Stereophonics",
+"value": 17205,
+"source": "Stereophonics"
+},
+{
+"answer": "Placebo",
+"value": 26403,
+"source": "Placebo_(band)"
+},
+{
+"answer": "Sleep Token",
+"value": 49657,
+"source": "Sleep_Token"
+},
+{
+"answer": "Happy Mondays",
+"value": 22499,
+"source": "Happy_Mondays"
+},
+{
+"answer": "Biffy Clyro",
+"value": 14553,
+"source": "Biffy_Clyro"
+},
+{
+"answer": "Wolf Alice",
+"value": 27543,
+"source": "Wolf_Alice"
+},
+{
+"answer": "Orchestral Manoeuvres in the Dark",
+"value": 25310,
+"source": "Orchestral_Manoeuvres_in_the_Dark"
+},
+{
+"answer": "Travis",
+"value": 12653,
+"source": "Travis_(band)"
+},
+{
+"answer": "Royal Blood",
+"value": 27132,
+"source": "Royal_Blood_(band)"
+},
+{
+"answer": "Kaiser Chiefs",
+"value": 18038,
+"source": "Kaiser_Chiefs"
+},
+{
+"answer": "Manfred Mann",
+"value": 23605,
+"source": "Manfred_Mann"
+},
+{
+"answer": "Bullet for My Valentine",
+"value": 21004,
+"source": "Bullet_for_My_Valentine"
+},
+{
+"answer": "Elastica",
+"value": 12621,
+"source": "Elastica"
+},
+{
+"answer": "Idles",
+"value": 17990,
+"source": "Idles"
+},
+{
+"answer": "The Troggs",
+"value": 12523,
+"source": "The_Troggs"
+},
+{
+"answer": "Napalm Death",
+"value": 29969,
+"source": "Napalm_Death"
+},
+{
+"answer": "The Libertines",
+"value": 12846,
+"source": "The_Libertines"
+},
+{
+"answer": "Catfish and the Bottlemen",
+"value": 10334,
+"source": "Catfish_and_the_Bottlemen"
+},
+{
+"answer": "The Darkness",
+"value": 22706,
+"source": "The_Darkness_(band)"
+},
+{
+"answer": "Talk Talk",
+"value": 34005,
+"source": "Talk_Talk"
+},
+{
+"answer": "Cocteau Twins",
+"value": 51233,
+"source": "Cocteau_Twins"
+},
+{
+"answer": "The Cult",
+"value": 37520,
+"source": "The_Cult"
+},
+{
+"answer": "Asking Alexandria",
+"value": 14826,
+"source": "Asking_Alexandria"
+},
+{
+"answer": "Supergrass",
+"value": 10167,
+"source": "Supergrass"
+},
+{
+"answer": "The Stranglers",
+"value": 32319,
+"source": "The_Stranglers"
+},
+{
+"answer": "The Kooks",
+"value": 12051,
+"source": "The_Kooks"
+},
+{
+"answer": "The Outfield",
+"value": 21675,
+"source": "The_Outfield"
+},
+{
+"answer": "Wet Wet Wet",
+"value": 14234,
+"source": "Wet_Wet_Wet"
+},
+{
+"answer": "Level 42",
+"value": 17993,
+"source": "Level_42"
+},
+{
+"answer": "Editors",
+"value": 10948,
+"source": "Editors_(band)"
+},
+{
+"answer": "UFO",
+"value": 19884,
+"source": "UFO_(band)"
+},
+{
+"answer": "Venom",
+"value": 20294,
+"source": "Venom_(band)"
+},
+{
+"answer": "Glass Animals",
+"value": 14502,
+"source": "Glass_Animals"
+},
+{
+"answer": "The Spencer Davis Group",
+"value": 18153,
+"source": "The_Spencer_Davis_Group"
+},
+{
+"answer": "Razorlight",
+"value": 9498,
+"source": "Razorlight"
+},
+{
+"answer": "Public Image Ltd",
+"value": 24074,
+"source": "Public_Image_Ltd"
+},
+{
+"answer": "McFly",
+"value": 16528,
+"source": "McFly"
+},
+{
+"answer": "alt-J",
+"value": 13721,
+"source": "Alt-J"
+},
+{
+"answer": "Sleaford Mods",
+"value": 12241,
+"source": "Sleaford_Mods"
+},
+{
+"answer": "Bauhaus",
+"value": 24624,
+"source": "Bauhaus_(band)"
+},
+{
+"answer": "Elbow",
+"value": 9303,
+"source": "Elbow_(band)"
+},
+{
+"answer": "Busted",
+"value": 15052,
+"source": "Busted_(band)"
+},
+{
+"answer": "Traveling Wilburys is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Saxon",
+"value": 16640,
+"source": "Saxon_(band)"
+},
+{
+"answer": "The Jesus and Mary Chain",
+"value": 23253,
+"source": "The_Jesus_and_Mary_Chain"
+},
+{
+"answer": "Ten Years After",
+"value": 17476,
+"source": "Ten_Years_After"
+},
+{
+"answer": "The Beautiful South",
+"value": 26013,
+"source": "The_Beautiful_South"
+},
+{
+"answer": "Hawkwind",
+"value": 23148,
+"source": "Hawkwind"
+},
+{
+"answer": "Primal Scream",
+"value": 19465,
+"source": "Primal_Scream"
+},
+{
+"answer": "Marillion",
+"value": 21836,
+"source": "Marillion"
+},
+{
+"answer": "The Housemartins",
+"value": 20275,
+"source": "The_Housemartins"
+},
+{
+"answer": "Slowdive",
+"value": 19866,
+"source": "Slowdive"
+},
+{
+"answer": "James",
+"value": 23148,
+"source": "James_(band)"
+},
+{
+"answer": "The Sisters of Mercy",
+"value": 25221,
+"source": "The_Sisters_of_Mercy"
+},
+{
+"answer": "Gerry and the Pacemakers",
+"value": 12119,
+"source": "Gerry_and_the_Pacemakers"
+},
+{
+"answer": "Cutting Crew",
+"value": 13199,
+"source": "Cutting_Crew"
+},
+{
+"answer": "My Bloody Valentine is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Dr. Feelgood",
+"value": 10537,
+"source": "Dr._Feelgood_(band)"
+},
+{
+"answer": "Ultravox",
+"value": 13880,
+"source": "Ultravox"
+},
+{
+"answer": "Foals",
+"value": 8052,
+"source": "Foals_(band)"
+},
+{
+"answer": "Belle and Sebastian",
+"value": 19390,
+"source": "Belle_and_Sebastian"
+},
+{
+"answer": "The Prodigy",
+"value": 105408,
+"source": "The_Prodigy"
+},
+{
+"answer": "The Searchers",
+"value": 10429,
+"source": "The_Searchers_(band)"
+},
+{
+"answer": "Chvrches",
+"value": 14577,
+"source": "Chvrches"
+},
+{
+"answer": "The Vamps",
+"value": 8304,
+"source": "The_Vamps_(British_band)"
+},
+{
+"answer": "Japan",
+"value": 11134,
+"source": "Japan_(band)"
+},
+{
+"answer": "The Waterboys",
+"value": 29971,
+"source": "The_Waterboys"
+},
+{
+"answer": "Black Country, New Road",
+"value": 24978,
+"source": "Black_Country,_New_Road"
+},
+{
+"answer": "The Last Dinner Party",
+"value": 23837,
+"source": "The_Last_Dinner_Party"
+},
+{
+"answer": "Architects",
+"value": 19506,
+"source": "Architects_(British_band)"
+},
+{
+"answer": "Nothing But Thieves",
+"value": 18379,
+"source": "Nothing_but_Thieves"
+},
+{
+"answer": "The Struts",
+"value": 7929,
+"source": "The_Struts"
+},
+{
+"answer": "Texas",
+"value": 11169,
+"source": "Texas_(band)"
+},
+{
+"answer": "DragonForce",
+"value": 51555,
+"source": "DragonForce"
+},
+{
+"answer": "The Charlatans",
+"value": 11189,
+"source": "The_Charlatans_(English_band)"
+},
+{
+"answer": "Portishead",
+"value": 32292,
+"source": "Portishead_(band)"
+},
+{
+"answer": "Chumbawamba",
+"value": 30291,
+"source": "Chumbawamba"
+},
+{
+"answer": "The Pogues",
+"value": 27596,
+"source": "The_Pogues"
+},
+{
+"answer": "Bay City Rollers",
+"value": 27572,
+"source": "Bay_City_Rollers"
+},
+{
+"answer": "Enter Shikari",
+"value": 15085,
+"source": "Enter_Shikari"
+},
+{
+"answer": "Blind Faith",
+"value": 26897,
+"source": "Blind_Faith"
+},
+{
+"answer": "Skunk Anansie",
+"value": 11378,
+"source": "Skunk_Anansie"
+},
+{
+"answer": "Ride",
+"value": 8178,
+"source": "Ride_(band)"
+},
+{
+"answer": "Thompson Twins",
+"value": 25806,
+"source": "Thompson_Twins"
+},
+{
+"answer": "The Fixx",
+"value": 8897,
+"source": "The_Fixx"
+},
+{
+"answer": "Mike + The Mechanics",
+"value": 23522,
+"source": "Mike_and_the_Mechanics"
+},
+{
+"answer": "Inspiral Carpets",
+"value": 9069,
+"source": "Inspiral_Carpets"
+},
+{
+"answer": "Teenage Fanclub",
+"value": 9233,
+"source": "Teenage_Fanclub"
+},
+{
+"answer": "Modern English",
+"value": 6578,
+"source": "Modern_English_(band)"
+},
+{
+"answer": "Frankie Goes to Hollywood",
+"value": 23203,
+"source": "Frankie_Goes_to_Hollywood"
+},
+{
+"answer": "Yazoo",
+"value": 21643,
+"source": "Yazoo_(band)"
+},
+{
+"answer": "Ocean Colour Scene",
+"value": 9234,
+"source": "Ocean_Colour_Scene"
+},
+{
+"answer": "Mungo Jerry",
+"value": 21001,
+"source": "Mungo_Jerry"
+},
+{
+"answer": "Everything but the Girl",
+"value": 20989,
+"source": "Everything_but_the_Girl"
+},
+{
+"answer": "The Fratellis",
+"value": 9553,
+"source": "The_Fratellis"
+},
+{
+"answer": "Dead or Alive",
+"value": 20152,
+"source": "Dead_or_Alive_(band)"
+},
+{
+"answer": "Porcupine Tree",
+"value": 20105,
+"source": "Porcupine_Tree"
+},
+{
+"answer": "Westside Cowboy",
+"value": 19705,
+"source": "Westside_Cowboy"
+},
+{
+"answer": "Feeder",
+"value": 8901,
+"source": "Feeder_(band)"
+},
+{
+"answer": "Prefab Sprout",
+"value": 19221,
+"source": "Prefab_Sprout"
+},
+{
+"answer": "Black Midi",
+"value": 18807,
+"source": "Black_Midi"
+},
+{
+"answer": "Kula Shaker",
+"value": 8284,
+"source": "Kula_Shaker"
+},
+{
+"answer": "Mogwai",
+"value": 14270,
+"source": "Mogwai"
+},
+{
+"answer": "The Fall",
+"value": 18711,
+"source": "The_Fall_(band)"
+},
+{
+"answer": "Killing Joke",
+"value": 19380,
+"source": "Killing_Joke"
+},
+{
+"answer": "Bow Wow Wow",
+"value": 17215,
+"source": "Bow_Wow_Wow"
+},
+{
+"answer": "Wang Chung",
+"value": 17014,
+"source": "Wang_Chung_(band)"
+},
+{
+"answer": "Fairport Convention",
+"value": 16961,
+"source": "Fairport_Convention"
+},
+{
+"answer": "Soft Cell",
+"value": 16267,
+"source": "Soft_Cell"
+},
+{
+"answer": "Super Furry Animals",
+"value": 13456,
+"source": "Super_Furry_Animals"
+},
+{
+"answer": "Loathe",
+"value": 16200,
+"source": "Loathe_(band)"
+},
+{
+"answer": "The Power Station",
+"value": 16158,
+"source": "The_Power_Station_(band)"
+},
+{
+"answer": "EMF",
+"value": 16083,
+"source": "EMF_(band)"
+},
+{
+"answer": "Soft Machine",
+"value": 14745,
+"source": "Soft_Machine"
+},
+{
+"answer": "Smokie",
+"value": 16058,
+"source": "Smokie_(band)"
+},
+{
+"answer": "Deacon Blue",
+"value": 11746,
+"source": "Deacon_Blue"
+},
+{
+"answer": "Throbbing Gristle",
+"value": 15791,
+"source": "Throbbing_Gristle"
+},
+{
+"answer": "Cradle of Filth",
+"value": 18083,
+"source": "Cradle_of_Filth"
+},
+{
+"answer": "The Shadows",
+"value": 15768,
+"source": "The_Shadows"
+},
+{
+"answer": "The Buggles",
+"value": 15432,
+"source": "The_Buggles"
+},
+{
+"answer": "Two Door Cinema Club",
+"value": 15093,
+"source": "Two_Door_Cinema_Club"
+},
+{
+"answer": "Gentle Giant",
+"value": 13492,
+"source": "Gentle_Giant"
+},
+{
+"answer": "The Durutti Column",
+"value": 14723,
+"source": "The_Durutti_Column"
+},
+{
+"answer": "Carcass",
+"value": 16351,
+"source": "Carcass_(band)"
+},
+{
+"answer": "The Move",
+"value": 10465,
+"source": "The_Move"
+},
+{
+"answer": "Wishbone Ash",
+"value": 14232,
+"source": "Wishbone_Ash"
+},
+{
+"answer": "The Beat",
+"value": 14534,
+"source": "The_Beat_(British_band)"
+},
+{
+"answer": "Generation X",
+"value": 14298,
+"source": "Generation_X_(band)"
+},
+{
+"answer": "Haircut One Hundred",
+"value": 14221,
+"source": "Haircut_One_Hundred"
+},
+{
+"answer": "Bolt Thrower",
+"value": 13913,
+"source": "Bolt_Thrower"
+},
+{
+"answer": "Budgie",
+"value": 11788,
+"source": "Budgie_(band)"
+},
+{
+"answer": "Electric Wizard",
+"value": 13878,
+"source": "Electric_Wizard"
+},
+{
+"answer": "Gang of Four",
+"value": 14382,
+"source": "Gang_of_Four_(band)"
+},
+{
+"answer": "Doves",
+"value": 7000,
+"source": "Doves_(band)"
+},
+{
+"answer": "Stereolab",
+"value": 12875,
+"source": "Stereolab"
+},
+{
+"answer": "The Style Council",
+"value": 12415,
+"source": "The_Style_Council"
+},
+{
+"answer": "Adam and the Ants",
+"value": 12346,
+"source": "Adam_and_the_Ants"
+},
+{
+"answer": "Kajagoogoo",
+"value": 11959,
+"source": "Kajagoogoo"
+},
+{
+"answer": "The Jeff Beck Group",
+"value": 11846,
+"source": "The_Jeff_Beck_Group"
+},
+{
+"answer": "ABC",
+"value": 11737,
+"source": "ABC_(band)"
+},
+{
+"answer": "Saint Etienne",
+"value": 11616,
+"source": "Saint_Etienne_(band)"
+},
+{
+"answer": "The Pretty Things",
+"value": 8458,
+"source": "The_Pretty_Things"
+},
+{
+"answer": "The Mission",
+"value": 6137,
+"source": "The_Mission_(band)"
+},
+{
+"answer": "Don Broco",
+"value": 7450,
+"source": "Don_Broco"
+},
+{
+"answer": "The La's",
+"value": 11159,
+"source": "The_La's"
+},
+{
+"answer": "Paradise Lost",
+"value": 13359,
+"source": "Paradise_Lost_(band)"
+},
+{
+"answer": "The Undertones",
+"value": 11155,
+"source": "The_Undertones"
+},
+{
+"answer": "Yard Act",
+"value": 8067,
+"source": "Yard_Act"
+},
+{
+"answer": "Cabaret Voltaire",
+"value": 11121,
+"source": "Cabaret_Voltaire_(band)"
+},
+{
+"answer": "John Mayall & the Bluesbreakers",
+"value": 11084,
+"source": "John_Mayall_&_the_Bluesbreakers"
+},
+{
+"answer": "Go West",
+"value": 10863,
+"source": "Go_West_(band)"
+},
+{
+"answer": "Lush",
+"value": 10706,
+"source": "Lush_(band)"
+},
+{
+"answer": "Gong",
+"value": 10689,
+"source": "Gong_(band)"
+},
+{
+"answer": "Crass",
+"value": 10675,
+"source": "Crass"
+},
+{
+"answer": "Renaissance",
+"value": 10633,
+"source": "Renaissance_(band)"
+},
+{
+"answer": "Wunderhorse",
+"value": 10620,
+"source": "Wunderhorse"
+},
+{
+"answer": "The Slits",
+"value": 10610,
+"source": "The_Slits"
+},
+{
+"answer": "Van der Graaf Generator",
+"value": 9526,
+"source": "Van_der_Graaf_Generator"
+},
+{
+"answer": "Ash",
+"value": 10387,
+"source": "Ash_(band)"
+},
+{
+"answer": "Them",
+"value": 10169,
+"source": "Them_(band)"
+},
+{
+"answer": "The Tremeloes",
+"value": 9999,
+"source": "The_Tremeloes"
+},
+{
+"answer": "The Foundations",
+"value": 9888,
+"source": "The_Foundations"
+},
+{
+"answer": "The Last Shadow Puppets",
+"value": 9861,
+"source": "The_Last_Shadow_Puppets"
+},
+{
+"answer": "Heaven 17",
+"value": 9770,
+"source": "Heaven_17"
+},
+{
+"answer": "Swing Out Sister",
+"value": 9587,
+"source": "Swing_Out_Sister"
+},
+{
+"answer": "Del Amitri",
+"value": 7776,
+"source": "Del_Amitri"
+},
+{
+"answer": "The Wombats",
+"value": 5990,
+"source": "The_Wombats"
+},
+{
+"answer": "Showaddywaddy",
+"value": 9459,
+"source": "Showaddywaddy"
+},
+{
+"answer": "Atomic Rooster",
+"value": 9445,
+"source": "Atomic_Rooster"
+},
+{
+"answer": "Marmalade",
+"value": 9437,
+"source": "Marmalade_(band)"
+},
+{
+"answer": "Mud",
+"value": 9383,
+"source": "Mud_(band)"
+},
+{
+"answer": "The Ting Tings",
+"value": 9126,
+"source": "The_Ting_Tings"
+},
+{
+"answer": "Funeral for a Friend",
+"value": 6434,
+"source": "Funeral_for_a_Friend"
+},
+{
+"answer": "Basement",
+"value": 9096,
+"source": "Basement_(band)"
+},
+{
+"answer": "The Lightning Seeds",
+"value": 9031,
+"source": "The_Lightning_Seeds"
+},
+{
+"answer": "Ladytron",
+"value": 8993,
+"source": "Ladytron"
+},
+{
+"answer": "Diamond Head",
+"value": 10862,
+"source": "Diamond_Head_(British_band)"
+},
+{
+"answer": "Scritti Politti",
+"value": 8910,
+"source": "Scritti_Politti"
+},
+{
+"answer": "T'Pau",
+"value": 8880,
+"source": "T'Pau_(band)"
+},
+{
+"answer": "Blossoms",
+"value": 6423,
+"source": "Blossoms_(band)"
+},
+{
+"answer": "Godflesh",
+"value": 8726,
+"source": "Godflesh"
+},
+{
+"answer": "Steeleye Span",
+"value": 8699,
+"source": "Steeleye_Span"
+},
+{
+"answer": "X-Ray Spex",
+"value": 8697,
+"source": "X-Ray_Spex"
+},
+{
+"answer": "Discharge",
+"value": 8656,
+"source": "Discharge_(band)"
+},
+{
+"answer": "Skindred",
+"value": 8578,
+"source": "Skindred"
+},
+{
+"answer": "The Bonzo Dog Doo-Dah Band",
+"value": 8506,
+"source": "Bonzo_Dog_Doo-Dah_Band"
+},
+{
+"answer": "Johnny Hates Jazz",
+"value": 8372,
+"source": "Johnny_Hates_Jazz"
+},
+{
+"answer": "The Honeydrippers",
+"value": 8315,
+"source": "The_Honeydrippers"
+},
+{
+"answer": "Camel",
+"value": 13234,
+"source": "Camel_(band)"
+},
+{
+"answer": "Ian Dury and the Blockheads",
+"value": 8294,
+"source": "The_Blockheads"
+},
+{
+"answer": "Bob Vylan",
+"value": 8271,
+"source": "Bob_Vylan"
+},
+{
+"answer": "Goldfrapp",
+"value": 8202,
+"source": "Goldfrapp"
+},
+{
+"answer": "Pentangle",
+"value": 8201,
+"source": "Pentangle_(band)"
+},
+{
+"answer": "The Blue Nile",
+"value": 8023,
+"source": "The_Blue_Nile_(band)"
+},
+{
+"answer": "The Vaccines",
+"value": 5267,
+"source": "The_Vaccines"
+},
+{
+"answer": "Spooky Tooth",
+"value": 8006,
+"source": "Spooky_Tooth"
+},
+{
+"answer": "Frightened Rabbit",
+"value": 6945,
+"source": "Frightened_Rabbit"
+},
+{
+"answer": "Aztec Camera",
+"value": 7924,
+"source": "Aztec_Camera"
+},
+{
+"answer": "Transvision Vamp",
+"value": 7910,
+"source": "Transvision_Vamp"
+},
+{
+"answer": "Visage",
+"value": 7841,
+"source": "Visage_(band)"
+},
+{
+"answer": "The Chameleons",
+"value": 7814,
+"source": "The_Chameleons"
+},
+{
+"answer": "The Alarm",
+"value": 7111,
+"source": "The_Alarm"
+},
+{
+"answer": "The Rutles",
+"value": 7812,
+"source": "The_Rutles"
+},
+{
+"answer": "The Levellers",
+"value": 7811,
+"source": "Levellers_(band)"
+},
+{
+"answer": "Savoy Brown",
+"value": 7670,
+"source": "Savoy_Brown"
+},
+{
+"answer": "Haken",
+"value": 7756,
+"source": "Haken_(band)"
+},
+{
+"answer": "Stiff Little Fingers",
+"value": 7741,
+"source": "Stiff_Little_Fingers"
+},
+{
+"answer": "The Firm",
+"value": 7612,
+"source": "The_Firm_(rock_band)"
+},
+{
+"answer": "The Divine Comedy",
+"value": 7592,
+"source": "The_Divine_Comedy_(band)"
+},
+{
+"answer": "Static Dress",
+"value": 7536,
+"source": "Static_Dress"
+},
+{
+"answer": "Edison Lighthouse",
+"value": 7513,
+"source": "Edison_Lighthouse"
+},
+{
+"answer": "The Courteeners",
+"value": 9330,
+"source": "Courteeners"
+},
+{
+"answer": "Curiosity Killed the Cat",
+"value": 7507,
+"source": "Curiosity_killed_the_cat"
+},
+{
+"answer": "Geordie",
+"value": 7442,
+"source": "Geordie_(band)"
+},
+{
+"answer": "UK Subs",
+"value": 7369,
+"source": "U.K._Subs"
+},
+{
+"answer": "China Crisis",
+"value": 7342,
+"source": "China_Crisis"
+},
+{
+"answer": "Brand X",
+"value": 7311,
+"source": "Brand_X"
+},
+{
+"answer": "Catatonia",
+"value": 6569,
+"source": "Catatonia_(band)"
+},
+{
+"answer": "My Dying Bride",
+"value": 7264,
+"source": "My_Dying_Bride"
+},
+{
+"answer": "The Exploited",
+"value": 7171,
+"source": "The_Exploited"
+},
+{
+"answer": "Godley & Creme",
+"value": 7133,
+"source": "Godley_&_Creme"
+},
+{
+"answer": "Spacemen 3",
+"value": 7116,
+"source": "Spacemen_3"
+},
+{
+"answer": "The Royston Club",
+"value": 7109,
+"source": "The_Royston_Club"
+},
+{
+"answer": "Strawbs",
+"value": 7040,
+"source": "Strawbs"
+},
+{
+"answer": "Wire",
+"value": 9707,
+"source": "Wire_(band)"
+},
+{
+"answer": "The Incredible String Band",
+"value": 6954,
+"source": "The_Incredible_String_Band"
+},
+{
+"answer": "The Pineapple Thief",
+"value": 6921,
+"source": "The_Pineapple_Thief"
+},
+{
+"answer": "Wah!",
+"value": 6920,
+"source": "Pete_Wylie"
+},
+{
+"answer": "The Coral",
+"value": 6907,
+"source": "The_Coral"
+},
+{
+"answer": "Anathema",
+"value": 7668,
+"source": "Anathema_(band)"
+},
+{
+"answer": "Curved Air",
+"value": 6824,
+"source": "Curved_Air"
+},
+{
+"answer": "White Town",
+"value": 6755,
+"source": "White_Town"
+},
+{
+"answer": "Middle of the Road",
+"value": 6751,
+"source": "Middle_of_the_Road_(band)"
+},
+{
+"answer": "Pilot",
+"value": 6743,
+"source": "Pilot_(Scottish_band)"
+},
+{
+"answer": "Barclay James Harvest",
+"value": 6735,
+"source": "Barclay_James_Harvest"
+},
+{
+"answer": "Spiritualized",
+"value": 6681,
+"source": "Spiritualized"
+},
+{
+"answer": "Lindisfarne",
+"value": 6621,
+"source": "Lindisfarne_(band)"
+},
+{
+"answer": "TesseracT",
+"value": 6525,
+"source": "Tesseract_(band)"
+},
+{
+"answer": "Strawberry Switchblade",
+"value": 6500,
+"source": "Strawberry_Switchblade"
+},
+{
+"answer": "Jesus Jones",
+"value": 6498,
+"source": "Jesus_Jones"
+},
+{
+"answer": "Dave Dee, Dozy, Beaky, Mick & Tich",
+"value": 6496,
+"source": "Dave_Dee,_Dozy,_Beaky,_Mick_&_Tich"
+},
+{
+"answer": "Bleed from Within",
+"value": 6428,
+"source": "Bleed_from_Within"
+},
+{
+"answer": "Broadcast",
+"value": 6416,
+"source": "Broadcast_(band)"
+},
+{
+"answer": "Neck Deep",
+"value": 6413,
+"source": "Neck_Deep"
+},
+{
+"answer": "Soft Play",
+"value": 6375,
+"source": "Soft_Play"
+},
+{
+"answer": "The Rubettes",
+"value": 6322,
+"source": "The_Rubettes"
+},
+{
+"answer": "Swervedriver",
+"value": 6320,
+"source": "Swervedriver"
+},
+{
+"answer": "Scouting for Girls",
+"value": 6209,
+"source": "Scouting_for_Girls"
+},
+{
+"answer": "Blancmange",
+"value": 6171,
+"source": "Blancmange_(band)"
+},
+{
+"answer": "Altered Images",
+"value": 6164,
+"source": "Altered_Images"
+},
+{
+"answer": "Reverend and the Makers",
+"value": 6160,
+"source": "Reverend_and_the_Makers"
+},
+{
+"answer": "Dare",
+"value": 6148,
+"source": "Dare_(band)"
+},
+{
+"answer": "Love Affair",
+"value": 6139,
+"source": "Love_Affair_(band)"
+},
+{
+"answer": "The Molotovs",
+"value": 6107,
+"source": "The_Molotovs"
+},
+{
+"answer": "Freddie and the Dreamers",
+"value": 6096,
+"source": "Freddie_and_the_Dreamers"
+},
+{
+"answer": "The Nice",
+"value": 6084,
+"source": "The_Nice"
+},
+{
+"answer": "British Sea Power",
+"value": 6031,
+"source": "Sea_Power"
+},
+{
+"answer": "Sham 69",
+"value": 6028,
+"source": "Sham_69"
+},
+{
+"answer": "Pop Will Eat Itself",
+"value": 5988,
+"source": "Pop_Will_Eat_Itself"
+},
+{
+"answer": "Billy J. Kramer and the Dakotas",
+"value": 5980,
+"source": "Billy_J._Kramer"
+},
+{
+"answer": "Arab Strap",
+"value": 5927,
+"source": "Arab_Strap"
+},
+{
+"answer": "Tygers of Pan Tang",
+"value": 5927,
+"source": "Tygers_of_Pan_Tang"
+},
+{
+"answer": "Girlschool",
+"value": 6595,
+"source": "Girlschool"
+},
+{
+"answer": "Klaxons",
+"value": 5860,
+"source": "Klaxons"
+},
+{
+"answer": "The Tornados",
+"value": 5836,
+"source": "The_Tornados"
+},
+{
+"answer": "Chicken Shack",
+"value": 5815,
+"source": "Chicken_Shack"
+},
+{
+"answer": "GBH",
+"value": 5771,
+"source": "GBH_(band)"
+},
+{
+"answer": "Maxïmo Park",
+"value": 3693,
+"source": "Maxïmo_Park"
+},
+{
+"answer": "UK",
+"value": 5735,
+"source": "U.K._(band)"
+},
+{
+"answer": "New Model Army",
+"value": 5723,
+"source": "New_Model_Army_(band)"
+},
+{
+"answer": "Holding Absence",
+"value": 5637,
+"source": "Holding_Absence"
+},
+{
+"answer": "Coverdale–Page",
+"value": 5608,
+"source": "Coverdale–Page"
+},
+{
+"answer": "The Skids",
+"value": 5598,
+"source": "Skids_(band)"
+},
+{
+"answer": "The Wedding Present",
+"value": 5702,
+"source": "The_Wedding_Present"
+},
+{
+"answer": "Fields of the Nephilim",
+"value": 5536,
+"source": "Fields_of_the_Nephilim"
+},
+{
+"answer": "Orange Juice",
+"value": 5529,
+"source": "Orange_Juice_(band)"
+},
+{
+"answer": "Sleeper",
+"value": 5528,
+"source": "Sleeper_(band)"
+},
+{
+"answer": "The Blow Monkeys",
+"value": 5504,
+"source": "The_Blow_Monkeys"
+},
+{
+"answer": "Shed Seven",
+"value": 5482,
+"source": "Shed_Seven"
+},
+{
+"answer": "The Rezillos",
+"value": 5410,
+"source": "The_Rezillos"
+},
+{
+"answer": "Catherine Wheel",
+"value": 5329,
+"source": "Catherine_Wheel_(band)"
+},
+{
+"answer": "Sylosis",
+"value": 5327,
+"source": "Sylosis"
+},
+{
+"answer": "Wizzard",
+"value": 5276,
+"source": "Wizzard"
+},
+{
+"answer": "Fightstar",
+"value": 5272,
+"source": "Fightstar"
+},
+{
+"answer": "Naked Eyes",
+"value": 5262,
+"source": "Naked_Eyes"
+},
+{
+"answer": "The Maccabees",
+"value": 5209,
+"source": "The_Maccabees_(band)"
+},
+{
+"answer": "You Me at Six",
+"value": 3691,
+"source": "You_Me_at_Six"
+},
+{
+"answer": "The Crazy World of Arthur Brown",
+"value": 5196,
+"source": "The_Crazy_World_of_Arthur_Brown"
+},
+{
+"answer": "Man/Woman/Chainsaw",
+"value": 5174,
+"source": "Man/Woman/Chainsaw"
+},
+{
+"answer": "Cast",
+"value": 6720,
+"source": "Cast"
+},
+{
+"answer": "Salvation",
+"value": 5100,
+"source": "Salvation"
+},
+{
+"answer": "The Zutons",
+"value": 5021,
+"source": "The_Zutons"
+},
+{
+"answer": "The Hoosiers",
+"value": 5016,
+"source": "The_Hoosiers"
+},
+{
+"answer": "The Wonder Stuff",
+"value": 5003,
+"source": "The_Wonder_Stuff"
+},
+{
+"answer": "The Vaselines",
+"value": 5002,
+"source": "The_Vaselines"
+},
+{
+"answer": "Palma Violets",
+"value": 4996,
+"source": "Palma_Violets"
+},
+{
+"answer": "A Certain Ratio",
+"value": 4989,
+"source": "A_Certain_Ratio"
+},
+{
+"answer": "Magazine",
+"value": 6839,
+"source": "Magazine_(band)"
+},
+{
+"answer": "The Teardrop Explodes",
+"value": 4980,
+"source": "The_Teardrop_Explodes"
+},
+{
+"answer": "Everything Everything",
+"value": 4935,
+"source": "Everything_Everything"
+},
+{
+"answer": "Runrig",
+"value": 4918,
+"source": "Runrig"
+},
+{
+"answer": "The Feeling",
+"value": 4914,
+"source": "The_Feeling"
+},
+{
+"answer": "The Associates",
+"value": 4892,
+"source": "The_Associates_(band)"
+},
+{
+"answer": "Bad Manners",
+"value": 4873,
+"source": "Bad_Manners"
+},
+{
+"answer": "Reef",
+"value": 7218,
+"source": "Reef_(band)"
+},
+{
+"answer": "The Selecter",
+"value": 4824,
+"source": "The_Selecter"
+},
+{
+"answer": "Therapy?",
+"value": 4823,
+"source": "Therapy?"
+},
+{
+"answer": "The Primitives",
+"value": 4816,
+"source": "The_Primitives"
+},
+{
+"answer": "The Boo Radleys",
+"value": 4806,
+"source": "The_Boo_Radleys"
+},
+{
+"answer": "The Vapors",
+"value": 4789,
+"source": "The_Vapors"
+},
+{
+"answer": "The Honeycombs",
+"value": 4760,
+"source": "The_Honeycombs"
+},
+{
+"answer": "Nova Twins",
+"value": 4760,
+"source": "Nova_Twins"
+},
+{
+"answer": "The Korgis",
+"value": 4757,
+"source": "The_Korgis"
+},
+{
+"answer": "Tubeway Army",
+"value": 4712,
+"source": "Tubeway_Army"
+},
+{
+"answer": "Wargasm",
+"value": 4690,
+"source": "Wargasm"
+},
+{
+"answer": "Cockney Rebel",
+"value": 4655,
+"source": "Steve_Harley_&_Cockney_Rebel"
+},
+{
+"answer": "Big in Japan",
+"value": 4645,
+"source": "Big_in_Japan_(band)"
+},
+{
+"answer": "Nektar",
+"value": 4629,
+"source": "Nektar"
+},
+{
+"answer": "Pastel",
+"value": 4577,
+"source": "Pastel"
+},
+{
+"answer": "The Lotus Eaters",
+"value": 4570,
+"source": "The_Lotus_Eaters_(band)"
+},
+{
+"answer": "The Cribs",
+"value": 4558,
+"source": "The_Cribs"
+},
+{
+"answer": "The Fortunes",
+"value": 4536,
+"source": "The_Fortunes"
+},
+{
+"answer": "Colosseum",
+"value": 4519,
+"source": "Colosseum_(band)"
+},
+{
+"answer": "Be-Bop Deluxe",
+"value": 4509,
+"source": "Be-Bop_Deluxe"
+},
+{
+"answer": "Magnum",
+"value": 4492,
+"source": "Magnum_(band)"
+},
+{
+"answer": "Bombay Bicycle Club",
+"value": 4484,
+"source": "Bombay_Bicycle_Club"
+},
+{
+"answer": "Amen Corner",
+"value": 4436,
+"source": "Amen_Corner_(band)"
+},
+{
+"answer": "Samson",
+"value": 4430,
+"source": "Samson_(band)"
+},
+{
+"answer": "Caravan",
+"value": 6258,
+"source": "Caravan_(band)"
+},
+{
+"answer": "Cock Sparrer",
+"value": 4398,
+"source": "Cock_Sparrer"
+},
+{
+"answer": "Carter the Unstoppable Sex Machine",
+"value": 4346,
+"source": "Carter_the_Unstoppable_Sex_Machine"
+},
+{
+"answer": "The Soup Dragons",
+"value": 4306,
+"source": "The_Soup_Dragons"
+},
+{
+"answer": "Gene",
+"value": 4299,
+"source": "Gene_(band)"
+},
+{
+"answer": "Ned's Atomic Dustbin",
+"value": 4287,
+"source": "Ned's_Atomic_Dustbin"
+},
+{
+"answer": "The Mekons",
+"value": 4281,
+"source": "The_Mekons"
+},
+{
+"answer": "Anti-Nowhere League",
+"value": 4266,
+"source": "Anti-Nowhere_League"
+},
+{
+"answer": "Malevolence",
+"value": 4259,
+"source": "Malevolence_(band)"
+},
+{
+"answer": "The Horrors",
+"value": 4254,
+"source": "The_Horrors"
+},
+{
+"answer": "Paper Lace",
+"value": 4245,
+"source": "Paper_Lace"
+},
+{
+"answer": "Curve",
+"value": 4234,
+"source": "Curve_(band)"
+},
+{
+"answer": "Pale Waves",
+"value": 4233,
+"source": "Pale_Waves"
+},
+{
+"answer": "Arcadia",
+"value": 4220,
+"source": "Arcadia_(band)"
+},
+{
+"answer": "The Bluebells",
+"value": 4212,
+"source": "The_Bluebells"
+},
+{
+"answer": "The Ruts",
+"value": 4198,
+"source": "The_Ruts"
+},
+{
+"answer": "The Lathums",
+"value": 3054,
+"source": "The_Lathums"
+},
+{
+"answer": "Space",
+"value": 4195,
+"source": "Space_(English_band)"
+},
+{
+"answer": "Dry Cleaning",
+"value": 4181,
+"source": "Dry_Cleaning_(band)"
+},
+{
+"answer": "The Bluetones",
+"value": 4155,
+"source": "The_Bluetones"
+},
+{
+"answer": "The Enemy",
+"value": 4129,
+"source": "The_Enemy_(English_rock_band)"
+},
+{
+"answer": "Family",
+"value": 4114,
+"source": "Family_(British_band)"
+},
+{
+"answer": "Babyshambles",
+"value": 4112,
+"source": "Babyshambles"
+},
+{
+"answer": "The Icicle Works",
+"value": 4069,
+"source": "The_Icicle_Works"
+},
+{
+"answer": "Gallows",
+"value": 4033,
+"source": "Gallows_(band)"
+},
+{
+"answer": "The Raincoats",
+"value": 3964,
+"source": "The_Raincoats"
+},
+{
+"answer": "We've Got a Fuzzbox and We're Gonna Use It",
+"value": 3956,
+"source": "We've_Got_a_Fuzzbox_and_We're_Gonna_Use_It"
+},
+{
+"answer": "The Mindbenders",
+"value": 3955,
+"source": "The_Mindbenders"
+},
+{
+"answer": "Lime Garden",
+"value": 3951,
+"source": "Lime_Garden"
+},
+{
+"answer": "Felt",
+"value": 3950,
+"source": "Felt_(band)"
+},
+{
+"answer": "Embrace",
+"value": 5747,
+"source": "Embrace_(English_band)"
+},
+{
+"answer": "Cathedral",
+"value": 3947,
+"source": "Cathedral_(band)"
+},
+{
+"answer": "Anaal Nathrakh",
+"value": 3922,
+"source": "Anaal_Nathrakh"
+},
+{
+"answer": "Johnny Kidd & the Pirates",
+"value": 3914,
+"source": "Johnny_Kidd_&_the_Pirates"
+},
+{
+"answer": "GTR",
+"value": 3903,
+"source": "GTR_(band)"
+},
+{
+"answer": "Fat White Family",
+"value": 3887,
+"source": "Fat_White_Family"
+},
+{
+"answer": "Dodgy",
+"value": 3863,
+"source": "Dodgy"
+},
+{
+"answer": "Climie Fisher",
+"value": 3853,
+"source": "Climie_Fisher"
+},
+{
+"answer": "Chapterhouse",
+"value": 3799,
+"source": "Chapterhouse_(band)"
+},
+{
+"answer": "Bury Tomorrow",
+"value": 3797,
+"source": "Bury_Tomorrow"
+},
+{
+"answer": "The Herd",
+"value": 3788,
+"source": "The_Herd_(British_band)"
+},
+{
+"answer": "Rolo Tomassi",
+"value": 3761,
+"source": "Rolo_Tomassi"
+},
+{
+"answer": "Eddie and the Hot Rods",
+"value": 3736,
+"source": "Eddie_and_the_Hot_Rods"
+},
+{
+"answer": "Noah and the Whale",
+"value": 3725,
+"source": "Noah_and_the_Whale"
+},
+{
+"answer": "Babybird",
+"value": 3724,
+"source": "Babybird"
+},
+{
+"answer": "The Wildhearts",
+"value": 3723,
+"source": "The_Wildhearts"
+},
+{
+"answer": "Danny Wilson",
+"value": 3716,
+"source": "Danny_Wilson_(band)"
+},
+{
+"answer": "The Farm",
+"value": 3706,
+"source": "The_Farm_(British_band)"
+},
+{
+"answer": "The Big Moon",
+"value": 2788,
+"source": "The_Big_Moon"
+},
+{
+"answer": "Trapeze",
+"value": 3626,
+"source": "Trapeze_(band)"
+},
+{
+"answer": "The Equals",
+"value": 3623,
+"source": "The_Equals"
+},
+{
+"answer": "Monuments",
+"value": 3606,
+"source": "Monuments_(metal_band)"
+},
+{
+"answer": "Creeper",
+"value": 3605,
+"source": "Creeper_(band)"
+},
+{
+"answer": "The Birds",
+"value": 3593,
+"source": "The_Birds_(band)"
+},
+{
+"answer": "Hard-Fi",
+"value": 3576,
+"source": "Hard-Fi"
+},
+{
+"answer": "The Twilight Sad",
+"value": 3569,
+"source": "The_Twilight_Sad"
+},
+{
+"answer": "Idlewild",
+"value": 2921,
+"source": "Idlewild_(band)"
+},
+{
+"answer": "Breathe",
+"value": 3556,
+"source": "Breathe_(British_band)"
+},
+{
+"answer": "Cockney Rejects",
+"value": 3518,
+"source": "Cockney_Rejects"
+},
+{
+"answer": "Raven",
+"value": 3498,
+"source": "Raven_(band)"
+},
+{
+"answer": "Living in a Box",
+"value": 3455,
+"source": "Living_in_a_Box"
+},
+{
+"answer": "Subhumans",
+"value": 3414,
+"source": "Subhumans_(British_band)"
+},
+{
+"answer": "Rockpile",
+"value": 3400,
+"source": "Rockpile"
+},
+{
+"answer": "Vinegar Joe",
+"value": 3388,
+"source": "Vinegar_Joe_(band)"
+},
+{
+"answer": "Big Big Train",
+"value": 3371,
+"source": "Big_Big_Train"
+},
+{
+"answer": "Praying Mantis",
+"value": 3368,
+"source": "Praying_Mantis_(band)"
+},
+{
+"answer": "The Reytons",
+"value": 3367,
+"source": "The_Reytons"
+},
+{
+"answer": "IQ",
+"value": 3352,
+"source": "IQ_(British_band)"
+},
+{
+"answer": "Yonaka",
+"value": 3346,
+"source": "Yonaka"
+},
+{
+"answer": "Groundhogs",
+"value": 3345,
+"source": "The_Groundhogs"
+},
+{
+"answer": "Henry Cow",
+"value": 3317,
+"source": "Henry_Cow"
+},
+{
+"answer": "Gillan",
+"value": 3310,
+"source": "Gillan_(band)"
+},
+{
+"answer": "Babe Ruth",
+"value": 3271,
+"source": "Babe_Ruth_(band)"
+},
+{
+"answer": "The Christians",
+"value": 3269,
+"source": "The_Christians_(band)"
+},
+{
+"answer": "The Futureheads",
+"value": 1995,
+"source": "The_Futureheads"
+},
+{
+"answer": "Pale Saints",
+"value": 3251,
+"source": "Pale_Saints"
+},
+{
+"answer": "Sailor",
+"value": 3237,
+"source": "Sailor_(Steve_Miller_Band_album)"
+},
+{
+"answer": "Sad Café",
+"value": 3229,
+"source": "Sad_Café"
+},
+{
+"answer": "Black Box Recorder",
+"value": 3202,
+"source": "Black_Box_Recorder"
+},
+{
+"answer": "Stone the Crows",
+"value": 3192,
+"source": "Stone_the_Crows"
+},
+{
+"answer": "The Swinging Blue Jeans",
+"value": 3160,
+"source": "The_Swinging_Blue_Jeans"
+},
+{
+"answer": "The Pink Fairies",
+"value": 3151,
+"source": "Pink_Fairies"
+},
+{
+"answer": "The Skinner Brothers",
+"value": 3133,
+"source": "The_Skinner_Brothers"
+},
+{
+"answer": "Mansun",
+"value": 3097,
+"source": "Mansun"
+},
+{
+"answer": "Mystery Jets",
+"value": 3079,
+"source": "Mystery_Jets"
+},
+{
+"answer": "Fiction Factory",
+"value": 3078,
+"source": "Fiction_Factory"
+},
+{
+"answer": "Thunder",
+"value": 4352,
+"source": "Thunder_(band)"
+},
+{
+"answer": "Starsailor",
+"value": 3829,
+"source": "Starsailor_(band)"
+},
+{
+"answer": "Gun",
+"value": 3027,
+"source": "Gun_(band)"
+},
+{
+"answer": "The Magic Numbers",
+"value": 3024,
+"source": "The_Magic_Numbers"
+},
+{
+"answer": "Benediction",
+"value": 3020,
+"source": "Benediction_(band)"
+},
+{
+"answer": "Dead Pony",
+"value": 3016,
+"source": "Dead_Pony"
+},
+{
+"answer": "Witchfinder General",
+"value": 2959,
+"source": "Witchfinder_General_(band)"
+},
+{
+"answer": "Chelsea",
+"value": 2955,
+"source": "Chelsea_(band)"
+},
+{
+"answer": "All About Eve",
+"value": 2906,
+"source": "All_About_Eve_(band)"
+},
+{
+"answer": "Hue and Cry",
+"value": 2902,
+"source": "Hue_and_Cry_(band)"
+},
+{
+"answer": "Gomez",
+"value": 4400,
+"source": "Gomez_(band)"
+},
+{
+"answer": "Deaf Havana",
+"value": 2865,
+"source": "Deaf_Havana"
+},
+{
+"answer": "Angelic Upstarts",
+"value": 2862,
+"source": "Angelic_Upstarts"
+},
+{
+"answer": "Grim Reaper",
+"value": 2855,
+"source": "Grim_Reaper_(band)"
+},
+{
+"answer": "Temples",
+"value": 2838,
+"source": "Temples_(band)"
+},
+{
+"answer": "The Glitter Band",
+"value": 2836,
+"source": "The_Glitter_Band"
+},
+{
+"answer": "Blodwyn Pig",
+"value": 2831,
+"source": "Blodwyn_Pig"
+},
+{
+"answer": "Brinsley Schwarz",
+"value": 2828,
+"source": "Brinsley_Schwarz"
+},
+{
+"answer": "Edgar Broughton Band",
+"value": 2824,
+"source": "Edgar_Broughton_Band"
+},
+{
+"answer": "The Nashville Teens",
+"value": 2815,
+"source": "The_Nashville_Teens"
+},
+{
+"answer": "The Creation",
+"value": 2806,
+"source": "The_Creation_(band)"
+},
+{
+"answer": "Extreme Noise Terror",
+"value": 2770,
+"source": "Extreme_Noise_Terror"
+},
+{
+"answer": "Racey",
+"value": 2766,
+"source": "Racey"
+},
+{
+"answer": "Band of Skulls",
+"value": 2763,
+"source": "Band_of_Skulls"
+},
+{
+"answer": "Comus",
+"value": 2752,
+"source": "Comus_(band)"
+},
+{
+"answer": "Los Campesinos!",
+"value": 2745,
+"source": "Los_Campesinos!"
+},
+{
+"answer": "Angel Witch",
+"value": 2741,
+"source": "Angel_Witch"
+},
+{
+"answer": "The Soft Boys",
+"value": 2737,
+"source": "The_Soft_Boys"
+},
+{
+"answer": "The Only Ones",
+"value": 2736,
+"source": "The_Only_Ones"
+},
+{
+"answer": "City Boy",
+"value": 2729,
+"source": "City_Boy_(band)"
+},
+{
+"answer": "While She Sleeps",
+"value": 2727,
+"source": "While_She_Sleeps"
+},
+{
+"answer": "The Quireboys",
+"value": 3463,
+"source": "The_Quireboys"
+},
+{
+"answer": "The Merseybeats",
+"value": 2720,
+"source": "The_Merseybeats"
+},
+{
+"answer": "Longpigs",
+"value": 2716,
+"source": "Longpigs"
+},
+{
+"answer": "999",
+"value": 2674,
+"source": "999_(band)"
+},
+{
+"answer": "HMLTD",
+"value": 2650,
+"source": "HMLTD"
+},
+{
+"answer": "The Amazons",
+"value": 2647,
+"source": "The_Amazons_(band)"
+},
+{
+"answer": "Xentrix",
+"value": 2641,
+"source": "Xentrix"
+},
+{
+"answer": "The Noisettes",
+"value": 2638,
+"source": "Noisettes"
+},
+{
+"answer": "Tribes",
+"value": 2637,
+"source": "Tribes_(band)"
+},
+{
+"answer": "English Teacher",
+"value": 2626,
+"source": "English_Teacher"
+},
+{
+"answer": "Squid",
+"value": 3403,
+"source": "Squid_(band)"
+},
+{
+"answer": "Echobelly",
+"value": 2625,
+"source": "Echobelly"
+},
+{
+"answer": "The Motors",
+"value": 2623,
+"source": "The_Motors"
+},
+{
+"answer": "Television Personalities",
+"value": 2623,
+"source": "Television_Personalities"
+},
+{
+"answer": "Tank",
+"value": 2621,
+"source": "Tank_(band)"
+},
+{
+"answer": "Man",
+"value": 2620,
+"source": "Man_(band)"
+},
+{
+"answer": "Kenickie",
+"value": 2614,
+"source": "Kenickie"
+},
+{
+"answer": "Elvis Costello and the Attractions",
+"value": 2607,
+"source": "The_Attractions"
+},
+{
+"answer": "Mclusky",
+"value": 2585,
+"source": "Mclusky"
+},
+{
+"answer": "Gorky's Zygotic Mynci",
+"value": 2551,
+"source": "Gorky's_Zygotic_Mynci"
+},
+{
+"answer": "The Adverts",
+"value": 2534,
+"source": "The_Adverts"
+},
+{
+"answer": "The Music",
+"value": 2515,
+"source": "The_Music"
+},
+{
+"answer": "The Vibrators",
+"value": 2504,
+"source": "The_Vibrators"
+},
+{
+"answer": "Arrows",
+"value": 2483,
+"source": "Arrows_(British_band)"
+},
+{
+"answer": "The Temperance Movement",
+"value": 2465,
+"source": "The_Temperance_Movement_(band)"
+},
+{
+"answer": "Bis",
+"value": 2432,
+"source": "Bis_(Scottish_band)"
+},
+{
+"answer": "Onslaught",
+"value": 2391,
+"source": "Onslaught_(band)"
+},
+{
+"answer": "The Darling Buds",
+"value": 2390,
+"source": "The_Darling_Buds"
+},
+{
+"answer": "The Automatic",
+"value": 2388,
+"source": "The_Automatic"
+},
+{
+"answer": "Overpass",
+"value": 2377,
+"source": "Overpass"
+},
+{
+"answer": "Vanity Fare",
+"value": 2344,
+"source": "Vanity_Fare"
+},
+{
+"answer": "Sikth",
+"value": 2316,
+"source": "Sikth"
+},
+{
+"answer": "Little Angels",
+"value": 2313,
+"source": "Little_Angels"
+},
+{
+"answer": "The Pastels",
+"value": 2280,
+"source": "The_Pastels"
+},
+{
+"answer": "Glasvegas",
+"value": 2270,
+"source": "Glasvegas"
+},
+{
+"answer": "FM",
+"value": 2259,
+"source": "FM_(British_band)"
+},
+{
+"answer": "Voice of the Beehive",
+"value": 2230,
+"source": "Voice_of_the_Beehive"
+},
+{
+"answer": "Shame",
+"value": 3058,
+"source": "Shame_(band)"
+},
+{
+"answer": "The Snuts",
+"value": 2207,
+"source": "The_Snuts"
+},
+{
+"answer": "The Hunna",
+"value": 1463,
+"source": "The_Hunna"
+},
+{
+"answer": "Swell Maps",
+"value": 2177,
+"source": "Swell_Maps"
+},
+{
+"answer": "Turin Brakes",
+"value": 2167,
+"source": "Turin_Brakes"
+},
+{
+"answer": "Threshold",
+"value": 2153,
+"source": "Threshold_(band)"
+},
+{
+"answer": "Then Jerico",
+"value": 2148,
+"source": "Then_Jerico"
+},
+{
+"answer": "The Joy Formidable",
+"value": 2138,
+"source": "The_Joy_Formidable"
+},
+{
+"answer": "Goodbye Mr Mackenzie",
+"value": 2118,
+"source": "Goodbye_Mr_Mackenzie"
+},
+{
+"answer": "I Am Kloot",
+"value": 2113,
+"source": "I_Am_Kloot"
+},
+{
+"answer": "Pendragon",
+"value": 2107,
+"source": "Pendragon_(band)"
+},
+{
+"answer": "Frank Carter & the Rattlesnakes",
+"value": 2097,
+"source": "Frank_Carter_and_the_Rattlesnakes"
+},
+{
+"answer": "We Were Promised Jetpacks",
+"value": 2095,
+"source": "We_Were_Promised_Jetpacks"
+},
+{
+"answer": "Hatfield and the North",
+"value": 2083,
+"source": "Hatfield_and_the_North"
+},
+{
+"answer": "The Men They Couldn't Hang",
+"value": 2080,
+"source": "The_Men_They_Couldn't_Hang"
+},
+{
+"answer": "Cancer",
+"value": 2069,
+"source": "Cancer_(band)"
+},
+{
+"answer": "Wolfsbane",
+"value": 2039,
+"source": "Wolfsbane_(band)"
+},
+{
+"answer": "Comsat Angels",
+"value": 2034,
+"source": "The_Comsat_Angels"
+},
+{
+"answer": "Clock DVA",
+"value": 2018,
+"source": "Clock_DVA"
+},
+{
+"answer": "It Bites",
+"value": 2009,
+"source": "It_Bites"
+},
+{
+"answer": "The Escape Club",
+"value": 2005,
+"source": "The_Escape_Club"
+},
+{
+"answer": "The Mock Turtles",
+"value": 2001,
+"source": "The_Mock_Turtles"
+},
+{
+"answer": "Boston Manor",
+"value": 2000,
+"source": "Boston_Manor_(band)"
+},
+{
+"answer": "Frost*",
+"value": 1989,
+"source": "Frost_(British_band)"
+},
+{
+"answer": "The Subways",
+"value": 2478,
+"source": "The_Subways"
+},
+{
+"answer": "Christie",
+"value": 1968,
+"source": "Christie_(band)"
+},
+{
+"answer": "The Dogs D'Amour",
+"value": 1959,
+"source": "The_Dogs_D'Amour"
+},
+{
+"answer": "Svalbard",
+"value": 1946,
+"source": "Svalbard_(band)"
+},
+{
+"answer": "65daysofstatic",
+"value": 1935,
+"source": "65daysofstatic"
+},
+{
+"answer": "Heavenly",
+"value": 1924,
+"source": "Heavenly_(British_band)"
+},
+{
+"answer": "The Idle Race",
+"value": 1903,
+"source": "The_Idle_Race"
+},
+{
+"answer": "The Members",
+"value": 1902,
+"source": "The_Members"
+},
+{
+"answer": "Orange Goblin",
+"value": 1892,
+"source": "Orange_Goblin"
+},
+{
+"answer": "Sweet Savage",
+"value": 1886,
+"source": "Sweet_Savage"
+},
+{
+"answer": "The Business",
+"value": 1870,
+"source": "The_Business_(band)"
+},
+{
+"answer": "The Monochrome Set",
+"value": 1864,
+"source": "The_Monochrome_Set"
+},
+{
+"answer": "Hot Milk",
+"value": 1862,
+"source": "Hot_Milk_(band)"
+},
+{
+"answer": "Conflict",
+"value": 1853,
+"source": "Conflict_(band)"
+},
+{
+"answer": "Hello",
+"value": 1847,
+"source": "Hello_(band)"
+},
+{
+"answer": "Oceansize",
+"value": 1824,
+"source": "Oceansize"
+},
+{
+"answer": "Terrorvision",
+"value": 2487,
+"source": "Terrorvision"
+},
+{
+"answer": "Slik",
+"value": 1818,
+"source": "Slik"
+},
+{
+"answer": "Hadouken!",
+"value": 1792,
+"source": "Hadouken!_(band)"
+},
+{
+"answer": "Tigertailz",
+"value": 1791,
+"source": "Tigertailz"
+},
+{
+"answer": "Arena",
+"value": 1784,
+"source": "Arena_(band)"
+},
+{
+"answer": "Slow Club",
+"value": 1781,
+"source": "Slow_Club"
+},
+{
+"answer": "The Action",
+"value": 1721,
+"source": "The_Action"
+},
+{
+"answer": "The View",
+"value": 2229,
+"source": "The_View_(band)"
+},
+{
+"answer": "Northside",
+"value": 1700,
+"source": "Northside_(band)"
+},
+{
+"answer": "The Almighty",
+"value": 1699,
+"source": "The_Almighty_(band)"
+},
+{
+"answer": "Leaf Hound",
+"value": 1696,
+"source": "Leaf_Hound"
+},
+{
+"answer": "The Flower Pot Men",
+"value": 1690,
+"source": "The_Flower_Pot_Men"
+},
+{
+"answer": "Sabbat",
+"value": 1687,
+"source": "Sabbat_(English_band)"
+},
+{
+"answer": "Classix Nouveaux",
+"value": 1684,
+"source": "Classix_Nouveaux"
+},
+{
+"answer": "Unit 4 + 2",
+"value": 1674,
+"source": "Unit_4_+_2"
+},
+{
+"answer": "Reuben",
+"value": 1669,
+"source": "Reuben_(band)"
+},
+{
+"answer": "The Silencers",
+"value": 1655,
+"source": "The_Silencers_(band)"
+},
+{
+"answer": "White Plains",
+"value": 1643,
+"source": "White_Plains_(band)"
+},
+{
+"answer": "Juicy Lucy",
+"value": 1637,
+"source": "Juicy_Lucy_(band)"
+},
+{
+"answer": "Love and Money",
+"value": 1636,
+"source": "Love_and_Money_(band)"
+},
+{
+"answer": "Red Rum Club",
+"value": 1630,
+"source": "Red_Rum_Club"
+},
+{
+"answer": "Dirty Pretty Things",
+"value": 1628,
+"source": "Dirty_Pretty_Things_(band)"
+},
+{
+"answer": "Greenslade",
+"value": 1613,
+"source": "Greenslade"
+},
+{
+"answer": "Twin Atlantic",
+"value": 1613,
+"source": "Twin_Atlantic"
+},
+{
+"answer": "Egg",
+"value": 1608,
+"source": "Egg_(band)"
+},
+{
+"answer": "Mallory Knox",
+"value": 1605,
+"source": "Mallory_Knox"
+},
+{
+"answer": "Girl",
+"value": 1595,
+"source": "Girl_(band)"
+},
+{
+"answer": "The March Violets",
+"value": 1595,
+"source": "The_March_Violets"
+},
+{
+"answer": "The Mighty Lemon Drops",
+"value": 1589,
+"source": "The_Mighty_Lemon_Drops"
+},
+{
+"answer": "801",
+"value": 1585,
+"source": "801_(band)"
+},
+{
+"answer": "The Twang",
+"value": 1584,
+"source": "The_Twang"
+},
+{
+"answer": "Paice Ashton Lord",
+"value": 1572,
+"source": "Paice_Ashton_Lord"
+},
+{
+"answer": "Pallas",
+"value": 1567,
+"source": "Pallas_(band)"
+},
+{
+"answer": "Skyclad",
+"value": 1565,
+"source": "Skyclad_(band)"
+},
+{
+"answer": "Milburn",
+"value": 1550,
+"source": "Milburn_(band)"
+},
+{
+"answer": "Superfood",
+"value": 1542,
+"source": "Superfood"
+},
+{
+"answer": "Marmozets",
+"value": 1539,
+"source": "Marmozets"
+},
+{
+"answer": "Red Lorry Yellow Lorry",
+"value": 1535,
+"source": "Red_Lorry_Yellow_Lorry"
+},
+{
+"answer": "National Health",
+"value": 1502,
+"source": "National_Health"
+},
+{
+"answer": "Akercocke",
+"value": 1470,
+"source": "Akercocke"
+},
+{
+"answer": "New Young Pony Club",
+"value": 1462,
+"source": "NYPC"
+},
+{
+"answer": "Gryphon",
+"value": 1461,
+"source": "Gryphon_(band)"
+},
+{
+"answer": "Stray",
+"value": 1454,
+"source": "Stray_(band)"
+},
+{
+"answer": "The Ivy League",
+"value": 1452,
+"source": "The_Ivy_League_(band)"
+},
+{
+"answer": "Demon",
+"value": 1446,
+"source": "Demon_(band)"
+},
+{
+"answer": "The Field Mice",
+"value": 1444,
+"source": "The_Field_Mice"
+},
+{
+"answer": "Menswear",
+"value": 1436,
+"source": "Menswear_(band)"
+},
+{
+"answer": "Theaudience",
+"value": 1432,
+"source": "Theaudience"
+},
+{
+"answer": "Penetration",
+"value": 1420,
+"source": "Penetration_(band)"
+},
+{
+"answer": "Tomorrow",
+"value": 1419,
+"source": "Tomorrow_(band)"
+},
+{
+"answer": "Delta 5",
+"value": 1415,
+"source": "Delta_5"
+},
+{
+"answer": "Evile",
+"value": 1403,
+"source": "Evile"
+},
+{
+"answer": "Stackridge",
+"value": 1388,
+"source": "Stackridge"
+},
+{
+"answer": "The Pipettes",
+"value": 1375,
+"source": "The_Pipettes"
+},
+{
+"answer": "Dinosaur Pile-Up",
+"value": 1372,
+"source": "Dinosaur_Pile-Up"
+},
+{
+"answer": "Moose",
+"value": 1366,
+"source": "Moose_(band)"
+},
+{
+"answer": "Electrelane",
+"value": 1360,
+"source": "Electrelane"
+},
+{
+"answer": "Section 25",
+"value": 1343,
+"source": "Section_25_(band)"
+},
+{
+"answer": "Young Guns",
+"value": 1343,
+"source": "Young_Guns_(band)"
+},
+{
+"answer": "Goat Girl",
+"value": 1332,
+"source": "Goat_Girl"
+},
+{
+"answer": "Blitzkrieg",
+"value": 1331,
+"source": "Blitzkrieg_(metal_band)"
+},
+{
+"answer": "Capercaillie",
+"value": 1329,
+"source": "Capercaillie_(band)"
+},
+{
+"answer": "These New Puritans",
+"value": 1329,
+"source": "These_New_Puritans"
+},
+{
+"answer": "The Fourmost",
+"value": 1326,
+"source": "The_Fourmost"
+},
+{
+"answer": "Loop",
+"value": 1323,
+"source": "Loop_(band)"
+},
+{
+"answer": "The Applejacks",
+"value": 1312,
+"source": "The_Applejacks_(British_band)"
+},
+{
+"answer": "The Enid",
+"value": 1307,
+"source": "The_Enid"
+},
+{
+"answer": "Dream State",
+"value": 1298,
+"source": "Dream_State"
+},
+{
+"answer": "As Everything Unfolds",
+"value": 1297,
+"source": "As_Everything_Unfolds"
+},
+{
+"answer": "Acid Reign",
+"value": 1294,
+"source": "Acid_Reign"
+},
+{
+"answer": "Deaf School",
+"value": 1284,
+"source": "Deaf_School"
+},
+{
+"answer": "Athlete",
+"value": 2005,
+"source": "Athlete_(band)"
+},
+{
+"answer": "Love Sculpture",
+"value": 1269,
+"source": "Love_Sculpture"
+},
+{
+"answer": "Heartworms",
+"value": 1268,
+"source": "Heartworms_(musician)"
+},
+{
+"answer": "Moose Blood",
+"value": 1255,
+"source": "Moose_Blood"
+},
+{
+"answer": "The Blackout",
+"value": 1252,
+"source": "The_Blackout_(band)"
+},
+{
+"answer": "The Pigeon Detectives",
+"value": 1563,
+"source": "The_Pigeon_Detectives"
+},
+{
+"answer": "Does It Offend You, Yeah?",
+"value": 1252,
+"source": "Does_It_Offend_You,_Yeah?"
+},
+{
+"answer": "Re-Flex",
+"value": 1249,
+"source": "Re-Flex"
+},
+{
+"answer": "Kissing the Pink",
+"value": 1249,
+"source": "Kissing_the_Pink"
+},
+{
+"answer": "Ten",
+"value": 1245,
+"source": "Ten_(band)"
+},
+{
+"answer": "Kaleidoscope",
+"value": 1240,
+"source": "Kaleidoscope_(British_band)"
+},
+{
+"answer": "Hundred Reasons",
+"value": 1233,
+"source": "Hundred_Reasons"
+},
+{
+"answer": "The Auteurs",
+"value": 1230,
+"source": "The_Auteurs"
+},
+{
+"answer": "The Rascals",
+"value": 1224,
+"source": "The_Rascals_(English_band)"
+},
+{
+"answer": "The Mysterines",
+"value": 1223,
+"source": "The_Mysterines"
+},
+{
+"answer": "Satan",
+"value": 1218,
+"source": "Satan_(band)"
+},
+{
+"answer": "Late of the Pier",
+"value": 1216,
+"source": "Late_of_the_Pier"
+},
+{
+"answer": "Warhorse",
+"value": 1208,
+"source": "Warhorse_(British_band)"
+},
+{
+"answer": "The Woodentops",
+"value": 1204,
+"source": "The_Woodentops"
+},
+{
+"answer": "Bruford",
+"value": 1200,
+"source": "Bruford_(band)"
+},
+{
+"answer": "Kid Kapichi",
+"value": 1195,
+"source": "Kid_Kapichi"
+},
+{
+"answer": "The 101ers",
+"value": 1192,
+"source": "The_101ers"
+},
+{
+"answer": "Ghost Dance",
+"value": 1190,
+"source": "Ghost_Dance_(band)"
+},
+{
+"answer": "McCarthy",
+"value": 1187,
+"source": "McCarthy_(band)"
+},
+{
+"answer": "Trees",
+"value": 1183,
+"source": "Trees_(band)"
+},
+{
+"answer": "Lower Than Atlantis",
+"value": 1179,
+"source": "Lower_Than_Atlantis"
+},
+{
+"answer": "Miss Black America",
+"value": 1168,
+"source": "Miss_Black_America"
+},
+{
+"answer": "The Lurkers",
+"value": 1159,
+"source": "The_Lurkers"
+},
+{
+"answer": "Rialto",
+"value": 1159,
+"source": "Rialto_(band)"
+},
+{
+"answer": "Kenny",
+"value": 1159,
+"source": "Kenny_(band)"
+},
+{
+"answer": "Josef K",
+"value": 1154,
+"source": "Josef_K_(band)"
+},
+{
+"answer": "Circa Waves",
+"value": 1152,
+"source": "Circa_Waves"
+},
+{
+"answer": "The Answer",
+"value": 1148,
+"source": "The_Answer_(band)"
+},
+{
+"answer": "John's Children",
+"value": 1146,
+"source": "John's_Children"
+},
+{
+"answer": "The Delgados",
+"value": 1142,
+"source": "The_Delgados"
+},
+{
+"answer": "Landscape",
+"value": 1142,
+"source": "Landscape_(band)"
+},
+{
+"answer": "Shack",
+"value": 1141,
+"source": "Shack_(band)"
+},
+{
+"answer": "Kilburn and the High Roads",
+"value": 1138,
+"source": "Kilburn_and_the_High_Roads"
+},
+{
+"answer": "Trash Boat",
+"value": 1135,
+"source": "Trash_Boat"
+},
+{
+"answer": "And So I Watch You from Afar",
+"value": 1129,
+"source": "And_So_I_Watch_You_from_Afar"
+},
+{
+"answer": "BMX Bandits",
+"value": 1112,
+"source": "BMX_Bandits_(band)"
+},
+{
+"answer": "Pupil Slicer",
+"value": 1109,
+"source": "Pupil_Slicer"
+},
+{
+"answer": "The Slow Readers Club",
+"value": 1108,
+"source": "The_Slow_Readers_Club"
+},
+{
+"answer": "Bal-Sagoth",
+"value": 1104,
+"source": "Bal-Sagoth"
+},
+{
+"answer": "Hotlegs",
+"value": 1081,
+"source": "Hotlegs"
+},
+{
+"answer": "Talulah Gosh",
+"value": 1060,
+"source": "Talulah_Gosh"
+},
+{
+"answer": "Cud",
+"value": 1046,
+"source": "Cud_(band)"
+},
+{
+"answer": "Those Damn Crows",
+"value": 1035,
+"source": "Those_Damn_Crows"
+},
+{
+"answer": "The Real People",
+"value": 1034,
+"source": "The_Real_People"
+},
+{
+"answer": "Quatermass",
+"value": 1032,
+"source": "Quatermass_(band)"
+},
+{
+"answer": "Third Ear Band",
+"value": 1030,
+"source": "Third_Ear_Band"
+},
+{
+"answer": "Employed to Serve",
+"value": 1026,
+"source": "Employed_to_Serve"
+},
+{
+"answer": "The Railway Children",
+"value": 1023,
+"source": "The_Railway_Children_(band)"
+},
+{
+"answer": "The Records",
+"value": 1019,
+"source": "The_Records"
+},
+{
+"answer": "Alternative TV",
+"value": 1014,
+"source": "Alternative_TV"
+},
+{
+"answer": "Sports Team",
+"value": 1014,
+"source": "Sports_Team"
+},
+{
+"answer": "The Cooper Temple Clause",
+"value": 1002,
+"source": "The_Cooper_Temple_Clause"
+},
+{
+"answer": "Subway Sect",
+"value": 999,
+"source": "Subway_Sect"
+},
+{
+"answer": "Conjurer",
+"value": 999,
+"source": "Conjurer_(band)"
+},
+{
+"answer": "Future of the Left",
+"value": 998,
+"source": "Future_of_the_Left"
+},
+{
+"answer": "The Long Blondes",
+"value": 989,
+"source": "The_Long_Blondes"
+},
+{
+"answer": "Million Dead",
+"value": 980,
+"source": "Million_Dead"
+},
+{
+"answer": "Inglorious",
+"value": 979,
+"source": "Inglorious"
+},
+{
+"answer": "Pram",
+"value": 969,
+"source": "Pram_(band)"
+},
+{
+"answer": "The Telescopes",
+"value": 967,
+"source": "The_Telescopes"
+},
+{
+"answer": "Hacktivist",
+"value": 947,
+"source": "Hacktivist_(band)"
+},
+{
+"answer": "Massive Wagons",
+"value": 935,
+"source": "Massive_Wagons"
+},
+{
+"answer": "Rise to Remain",
+"value": 934,
+"source": "Rise_to_Remain"
+},
+{
+"answer": "High Tide",
+"value": 921,
+"source": "High_Tide_(band)"
+},
+{
+"answer": "Porridge Radio",
+"value": 912,
+"source": "Porridge_Radio"
+},
+{
+"answer": "The Rockin' Berries",
+"value": 907,
+"source": "The_Rockin'_Berries"
+},
+{
+"answer": "Ducks Deluxe",
+"value": 905,
+"source": "Ducks_Deluxe"
+},
+{
+"answer": "Honeybus",
+"value": 904,
+"source": "Honeybus"
+},
+{
+"answer": "Do Nothing",
+"value": 882,
+"source": "Do_Nothing_(band)"
+},
+{
+"answer": "The Casuals",
+"value": 881,
+"source": "The_Casuals"
+},
+{
+"answer": "Shy",
+"value": 870,
+"source": "Shy_(band)"
+},
+{
+"answer": "Marion",
+"value": 857,
+"source": "Marion_(band)"
+},
+{
+"answer": "Another Sunny Day",
+"value": 857,
+"source": "Another_Sunny_Day"
+},
+{
+"answer": "It's Immaterial",
+"value": 842,
+"source": "It's_Immaterial"
+},
+{
+"answer": "The Eighties Matchbox B-Line Disaster",
+"value": 827,
+"source": "The_Eighties_Matchbox_B-Line_Disaster"
+},
+{
+"answer": "Hurricane #1",
+"value": 817,
+"source": "Hurricane_No._1"
+},
+{
+"answer": "Sharks",
+"value": 816,
+"source": "Sharks_(rock_band)"
+},
+{
+"answer": "Vukovi",
+"value": 808,
+"source": "Vukovi"
+},
+{
+"answer": "Mega City Four",
+"value": 803,
+"source": "Mega_City_Four"
+},
+{
+"answer": "Liverpool Express",
+"value": 794,
+"source": "Liverpool_Express"
+},
+{
+"answer": "Swim Deep",
+"value": 784,
+"source": "Swim_Deep"
+},
+{
+"answer": "Spector",
+"value": 783,
+"source": "Spector_(band)"
+},
+{
+"answer": "Eater",
+"value": 781,
+"source": "Eater_(band)"
+},
+{
+"answer": "Senseless Things",
+"value": 779,
+"source": "Senseless_Things"
+},
+{
+"answer": "Thirteen Senses",
+"value": 777,
+"source": "Thirteen_Senses"
+},
+{
+"answer": "The Rakes",
+"value": 767,
+"source": "The_Rakes"
+},
+{
+"answer": "Skin",
+"value": 763,
+"source": "Skin_(British_band)"
+},
+{
+"answer": "Aereogramme",
+"value": 755,
+"source": "Aereogramme"
+},
+{
+"answer": "Strangelove",
+"value": 753,
+"source": "Strangelove_(band)"
+},
+{
+"answer": "Puressence",
+"value": 749,
+"source": "Puressence"
+},
+{
+"answer": "The Sherlocks",
+"value": 748,
+"source": "The_Sherlocks"
+},
+{
+"answer": "Pulled Apart by Horses",
+"value": 745,
+"source": "Pulled_Apart_by_Horses"
+},
+{
+"answer": "Sea Girls",
+"value": 737,
+"source": "Sea_Girls"
+},
+{
+"answer": "Field Music",
+"value": 732,
+"source": "Field_Music"
+},
+{
+"answer": "The Shop Assistants",
+"value": 727,
+"source": "Shop_Assistants"
+},
+{
+"answer": "Little Man Tate",
+"value": 715,
+"source": "Little_Man_Tate_(band)"
+},
+{
+"answer": "Kids in Glass Houses",
+"value": 706,
+"source": "Kids_in_Glass_Houses"
+},
+{
+"answer": "The Duke Spirit",
+"value": 698,
+"source": "The_Duke_Spirit"
+},
+{
+"answer": "Peace",
+"value": 695,
+"source": "Peace_(band)"
+},
+{
+"answer": "We Are the Ocean",
+"value": 694,
+"source": "We_Are_the_Ocean"
+},
+{
+"answer": "Dalek I Love You",
+"value": 687,
+"source": "Dalek_I_Love_You"
+},
+{
+"answer": "The Downliners Sect",
+"value": 683,
+"source": "Downliners_Sect"
+},
+{
+"answer": "Black",
+"value": 681,
+"source": "Black_(Bangladeshi_band)"
+},
+{
+"answer": "Yourcodenameis:milo",
+"value": 665,
+"source": "Yourcodenameis:milo"
+},
+{
+"answer": "Black Spiders",
+"value": 664,
+"source": "Black_Spiders"
+},
+{
+"answer": "May Blitz",
+"value": 657,
+"source": "May_Blitz"
+},
+{
+"answer": "The Virginmarys",
+"value": 657,
+"source": "The_Virginmarys"
+},
+{
+"answer": "The Loft",
+"value": 656,
+"source": "The_Loft_(British_band)"
+},
+{
+"answer": "Supercharge",
+"value": 651,
+"source": "Supercharge_(band)"
+},
+{
+"answer": "Hell Is for Heroes",
+"value": 641,
+"source": "Hell_Is_for_Heroes_(band)"
+},
+{
+"answer": "The Artwoods",
+"value": 637,
+"source": "The_Artwoods"
+},
+{
+"answer": "Demob Happy",
+"value": 614,
+"source": "Demob_Happy"
+},
+{
+"answer": "The Sunshine Underground",
+"value": 612,
+"source": "The_Sunshine_Underground"
+},
+{
+"answer": "Delphic",
+"value": 608,
+"source": "Delphic_(band)"
+},
+{
+"answer": "Hawklords",
+"value": 606,
+"source": "Hawklords_(2000s_band)"
+},
+{
+"answer": "Kingmaker",
+"value": 604,
+"source": "Kingmaker_(band)"
+},
+{
+"answer": "The Sorrows",
+"value": 604,
+"source": "The_Sorrows"
+},
+{
+"answer": "Crispy Ambulance",
+"value": 598,
+"source": "Crispy_Ambulance"
+},
+{
+"answer": "Denim",
+"value": 587,
+"source": "Denim_(band)"
+},
+{
+"answer": "Amplifier",
+"value": 575,
+"source": "Amplifier_(band)"
+},
+{
+"answer": "Larrikin Love",
+"value": 575,
+"source": "Larrikin_Love"
+},
+{
+"answer": "Twelfth Night",
+"value": 574,
+"source": "Twelfth_Night_(band)"
+},
+{
+"answer": "Forward Russia",
+"value": 571,
+"source": "¡Forward,_Russia!"
+},
+{
+"answer": "Racing Cars",
+"value": 570,
+"source": "Racing_Cars"
+},
+{
+"answer": "Salad",
+"value": 570,
+"source": "Salad_(band)"
+},
+{
+"answer": "Turbowolf",
+"value": 560,
+"source": "Turbowolf"
+},
+{
+"answer": "Haven",
+"value": 557,
+"source": "Haven_(band)"
+},
+{
+"answer": "The Clause",
+"value": 552,
+"source": "The_Clause"
+},
+{
+"answer": "The Electric Soft Parade",
+"value": 544,
+"source": "The_Electric_Soft_Parade"
+},
+{
+"answer": "Urusei Yatsura",
+"value": 542,
+"source": "Urusei_Yatsura_(band)"
+},
+{
+"answer": "Heaven's Basement",
+"value": 541,
+"source": "Heaven's_Basement"
+},
+{
+"answer": "Latin Quarter",
+"value": 540,
+"source": "Latin_Quarter_(band)"
+},
+{
+"answer": "Hood",
+"value": 537,
+"source": "Hood_(band)"
+},
+{
+"answer": "World of Twist",
+"value": 529,
+"source": "World_of_Twist"
+},
+{
+"answer": "The Others",
+"value": 528,
+"source": "The_Others_(band)"
+},
+{
+"answer": "Toy",
+"value": 528,
+"source": "Toy_(English_band)"
+},
+{
+"answer": "Tucky Buzzard",
+"value": 524,
+"source": "Tucky_Buzzard"
+},
+{
+"answer": "Drenge",
+"value": 524,
+"source": "Drenge_(band)"
+},
+{
+"answer": "The Little Flames",
+"value": 507,
+"source": "The_Little_Flames"
+},
+{
+"answer": "The Paramounts",
+"value": 505,
+"source": "The_Paramounts"
+},
+{
+"answer": "Hard Stuff",
+"value": 501,
+"source": "Hard_Stuff"
+},
+{
+"answer": "Symposium",
+"value": 499,
+"source": "Symposium_(band)"
+},
+{
+"answer": "Heavy Stereo",
+"value": 481,
+"source": "Heavy_Stereo"
+},
+{
+"answer": "Black Peaks",
+"value": 480,
+"source": "Black_Peaks"
+},
+{
+"answer": "Hookworms",
+"value": 477,
+"source": "Hookworms_(band)"
+},
+{
+"answer": "The Holloways",
+"value": 470,
+"source": "The_Holloways"
+},
+{
+"answer": "Vex Red",
+"value": 469,
+"source": "Vex_Red"
+},
+{
+"answer": "The Dead 60s",
+"value": 460,
+"source": "The_Dead_60s"
+},
+{
+"answer": "The Bodines",
+"value": 453,
+"source": "The_Bodines"
+},
+{
+"answer": "Pretty Vicious",
+"value": 451,
+"source": "Pretty_Vicious"
+},
+{
+"answer": "The Hara",
+"value": 449,
+"source": "The_Hara"
+},
+{
+"answer": "Devil Sold His Soul",
+"value": 448,
+"source": "Devil_Sold_His_Soul"
+},
+{
+"answer": "Picture Parlour",
+"value": 445,
+"source": "Picture_Parlour"
+},
+{
+"answer": "Mellow Candle",
+"value": 428,
+"source": "Mellow_Candle"
+},
+{
+"answer": "The Three Johns",
+"value": 412,
+"source": "The_Three_Johns"
+},
+{
+"answer": "Stone Broken",
+"value": 409,
+"source": "Stone_Broken"
+},
+{
+"answer": "Geneva",
+"value": 388,
+"source": "Geneva_(band)"
+},
+{
+"answer": "The Yachts",
+"value": 377,
+"source": "Yachts_(band)"
+},
+{
+"answer": "Northern Uproar",
+"value": 374,
+"source": "Northern_Uproar"
+},
+{
+"answer": "60 Ft. Dolls",
+"value": 372,
+"source": "60_Ft._Dolls"
+},
+{
+"answer": "Dutch Uncles",
+"value": 365,
+"source": "Dutch_Uncles"
+},
+{
+"answer": "Keo",
+"value": 352,
+"source": "KEO"
+},
+{
+"answer": "Biff Bang Pow!",
+"value": 349,
+"source": "Biff_Bang_Pow!"
+},
+{
+"answer": "The Passage",
+"value": 345,
+"source": "The_Passage_(band)"
+},
+{
+"answer": "South",
+"value": 341,
+"source": "South_(band)"
+},
+{
+"answer": "The Treatment",
+"value": 334,
+"source": "The_Treatment_(band)"
+},
+{
+"answer": "The Weather Prophets",
+"value": 329,
+"source": "The_Weather_Prophets"
+},
+{
+"answer": "The Stairs",
+"value": 326,
+"source": "The_Stairs"
+},
+{
+"answer": "Good Shoes",
+"value": 319,
+"source": "Good_Shoes"
+},
+{
+"answer": "Pink Military",
+"value": 316,
+"source": "Pink_Military"
+},
+{
+"answer": "Rose of Avalanche",
+"value": 316,
+"source": "The_Rose_of_Avalanche"
+},
+{
+"answer": "The Paddingtons",
+"value": 312,
+"source": "The_Paddingtons"
+},
+{
+"answer": "Thousand Yard Stare",
+"value": 294,
+"source": "Thousand_Yard_Stare_(band)"
+},
+{
+"answer": "The Family Cat",
+"value": 281,
+"source": "The_Family_Cat"
+},
+{
+"answer": "The Stands",
+"value": 265,
+"source": "The_Stands"
+},
+{
+"answer": "Eagulls",
+"value": 264,
+"source": "Eagulls"
+},
+{
+"answer": "Vistas",
+"value": 264,
+"source": "Vistas_(band)"
+},
+{
+"answer": "Courting",
+"value": 263,
+"source": "Courting_(band)"
+},
+{
+"answer": "Artery",
+"value": 261,
+"source": "Artery_(band)"
+},
+{
+"answer": "The Bandits",
+"value": 259,
+"source": "The_Bandits_(band)"
+},
+{
+"answer": "The Luka State",
+"value": 253,
+"source": "The_Luka_State"
+},
+{
+"answer": "The June Brides",
+"value": 245,
+"source": "The_June_Brides"
+},
+{
+"answer": "Hondo Maclean",
+"value": 245,
+"source": "Hondo_Maclean"
+},
+{
+"answer": "Jaws",
+"value": 245,
+"source": "Jaws_(band)"
+},
+{
+"answer": "The Wolfhounds",
+"value": 236,
+"source": "The_Wolfhounds"
+},
+{
+"answer": "The Flatmates",
+"value": 216,
+"source": "The_Flatmates"
+},
+{
+"answer": "Boy Azooga",
+"value": 187,
+"source": "Boy_Azooga"
+},
+{
+"answer": "The Crookes",
+"value": 187,
+"source": "The_Crookes"
+},
+{
+"answer": "Canterbury",
+"value": 178,
+"source": "Canterbury_(band)"
+},
+{
+"answer": "Ikara Colt",
+"value": 178,
+"source": "Ikara_Colt"
+},
+{
+"answer": "The Sea Urchins",
+"value": 175,
+"source": "The_Sea_Urchins"
+},
+{
+"answer": "Smaller",
+"value": 173,
+"source": "Smaller"
+},
+{
+"answer": "Kinesis",
+"value": 107,
+"source": "Kinesis_(band)"
+},
+{
+"answer": "God Damn",
+"value": 103,
+"source": "God_Damn_(band)"
+},
+{
+"answer": "Jarcrew",
+"value": 84,
+"source": "Jarcrew"
+},
+{
+"answer": "Hawk Eyes",
+"value": 76,
+"source": "Hawk_Eyes"
+},
+{
+"answer": "Milk Teeth",
+"value": 72,
+"source": "Milk_Teeth_(band)"
+},
+{
+"answer": "Hoggboy",
+"value": 61,
+"source": "Hoggboy"
+},
+{
+"answer": "Engerica",
+"value": 54,
+"source": "Engerica"
+},
+{
+"answer": "Heart of a Coward",
+"value": 36,
+"source": "The_Heart_of_a_Coward"
+}
+]
+}

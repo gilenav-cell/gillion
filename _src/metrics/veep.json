@@ -1,0 +1,256 @@
+{
+"question": "Name a US vice president (past or present)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Joe Biden",
+"value": 383031,
+"source": "Joe_Biden"
+},
+{
+"answer": "JD Vance",
+"value": 301245,
+"source": "JD_Vance"
+},
+{
+"answer": "Kamala Harris",
+"value": 144363,
+"source": "Kamala_Harris"
+},
+{
+"answer": "George H. W. Bush",
+"value": 229092,
+"source": "George_H._W._Bush"
+},
+{
+"answer": "Theodore Roosevelt",
+"value": 265682,
+"source": "Theodore_Roosevelt"
+},
+{
+"answer": "Richard Nixon",
+"value": 248551,
+"source": "Richard_Nixon"
+},
+{
+"answer": "Thomas Jefferson",
+"value": 179144,
+"source": "Thomas_Jefferson"
+},
+{
+"answer": "Lyndon B. Johnson",
+"value": 216800,
+"source": "Lyndon_B._Johnson"
+},
+{
+"answer": "Dick Cheney",
+"value": 102478,
+"source": "Dick_Cheney"
+},
+{
+"answer": "Harry Truman",
+"value": 238165,
+"source": "Harry_S._Truman"
+},
+{
+"answer": "John Adams",
+"value": 148622,
+"source": "John_Adams"
+},
+{
+"answer": "Al Gore",
+"value": 94943,
+"source": "Al_Gore"
+},
+{
+"answer": "Gerald Ford",
+"value": 166689,
+"source": "Gerald_Ford"
+},
+{
+"answer": "Mike Pence",
+"value": 67264,
+"source": "Mike_Pence"
+},
+{
+"answer": "Calvin Coolidge",
+"value": 94214,
+"source": "Calvin_Coolidge"
+},
+{
+"answer": "Andrew Johnson",
+"value": 92712,
+"source": "Andrew_Johnson"
+},
+{
+"answer": "Aaron Burr",
+"value": 77264,
+"source": "Aaron_Burr"
+},
+{
+"answer": "Chester A. Arthur",
+"value": 100230,
+"source": "Chester_A._Arthur"
+},
+{
+"answer": "Dan Quayle",
+"value": 49980,
+"source": "Dan_Quayle"
+},
+{
+"answer": "Martin Van Buren",
+"value": 86671,
+"source": "Martin_Van_Buren"
+},
+{
+"answer": "Nelson Rockefeller",
+"value": 66921,
+"source": "Nelson_Rockefeller"
+},
+{
+"answer": "Spiro Agnew",
+"value": 54948,
+"source": "Spiro_Agnew"
+},
+{
+"answer": "John Tyler",
+"value": 66583,
+"source": "John_Tyler"
+},
+{
+"answer": "Walter Mondale",
+"value": 38239,
+"source": "Walter_Mondale"
+},
+{
+"answer": "Hubert Humphrey",
+"value": 38941,
+"source": "Hubert_Humphrey"
+},
+{
+"answer": "Millard Fillmore",
+"value": 54390,
+"source": "Millard_Fillmore"
+},
+{
+"answer": "John C. Calhoun",
+"value": 35492,
+"source": "John_C._Calhoun"
+},
+{
+"answer": "Charles Curtis",
+"value": 20984,
+"source": "Charles_Curtis"
+},
+{
+"answer": "John Nance Garner",
+"value": 15660,
+"source": "John_Nance_Garner"
+},
+{
+"answer": "Alben Barkley",
+"value": 12135,
+"source": "Alben_W._Barkley"
+},
+{
+"answer": "John C. Breckinridge",
+"value": 16386,
+"source": "John_C._Breckinridge"
+},
+{
+"answer": "Adlai Stevenson",
+"value": 9751,
+"source": "Adlai_Stevenson_I"
+},
+{
+"answer": "Hannibal Hamlin",
+"value": 15590,
+"source": "Hannibal_Hamlin"
+},
+{
+"answer": "Garret Hobart",
+"value": 5913,
+"source": "Garret_Hobart"
+},
+{
+"answer": "Charles Fairbanks",
+"value": 5840,
+"source": "Charles_W._Fairbanks"
+},
+{
+"answer": "Henry Wallace",
+"value": 431,
+"source": "Henry_Wallace"
+},
+{
+"answer": "Levi Morton",
+"value": 5919,
+"source": "Levi_P._Morton"
+},
+{
+"answer": "George Clinton",
+"value": 32317,
+"source": "George_Clinton_(funk_musician)"
+},
+{
+"answer": "Schuyler Colfax",
+"value": 10660,
+"source": "Schuyler_Colfax"
+},
+{
+"answer": "William R. King",
+"value": 12802,
+"source": "William_R._King"
+},
+{
+"answer": "James Sherman",
+"value": 5059,
+"source": "James_S._Sherman"
+},
+{
+"answer": "Elbridge Gerry",
+"value": 14408,
+"source": "Elbridge_Gerry"
+},
+{
+"answer": "Thomas Marshall",
+"value": 384,
+"source": "Thomas_Marshall_(Virginia_politician,_born_1784)"
+},
+{
+"answer": "Charles Dawes",
+"value": 109,
+"source": "Charles_Dawes"
+},
+{
+"answer": "Thomas Hendricks",
+"value": 5454,
+"source": "Thomas_A._Hendricks"
+},
+{
+"answer": "Henry Wilson",
+"value": 5730,
+"source": "Henry_Wilson"
+},
+{
+"answer": "Richard M. Johnson",
+"value": 6378,
+"source": "Richard_Mentor_Johnson"
+},
+{
+"answer": "William Wheeler",
+"value": 3523,
+"source": "William_A._Wheeler"
+},
+{
+"answer": "George M. Dallas",
+"value": 5587,
+"source": "George_M._Dallas"
+},
+{
+"answer": "Daniel Tompkins",
+"value": 4731,
+"source": "Daniel_D._Tompkins"
+}
+]
+}

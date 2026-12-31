@@ -1,0 +1,1771 @@
+{
+"question": "Name a song from a Disney or Pixar movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Supercalifragilisticexpialidocious",
+"value": 31312,
+"source": "Supercalifragilisticexpialidocious"
+},
+{
+"answer": "Let It Go",
+"value": 9503,
+"source": "Let_It_Go"
+},
+{
+"answer": "Circle of Life",
+"value": 9331,
+"source": "Circle_of_Life"
+},
+{
+"answer": "Beauty and the Beast",
+"value": 7239,
+"source": "Beauty_and_the_Beast_(Disney_song)"
+},
+{
+"answer": "A Whole New World",
+"value": 6934,
+"source": "A_Whole_New_World"
+},
+{
+"answer": "We Don't Talk About Bruno",
+"value": 7027,
+"source": "We_Don't_Talk_About_Bruno"
+},
+{
+"answer": "Can You Feel the Love Tonight",
+"value": 7126,
+"source": "Can_You_Feel_the_Love_Tonight"
+},
+{
+"answer": "Everybody Wants to Be a Cat",
+"value": 33702,
+"source": "The_Aristocats"
+},
+{
+"answer": "You've Got a Friend in Me",
+"value": 6962,
+"source": "You've_Got_a_Friend_in_Me"
+},
+{
+"answer": "Part of Your World",
+"value": 5763,
+"source": "Part_of_Your_World"
+},
+{
+"answer": "You Can Fly",
+"value": 28168,
+"source": "Peter_Pan_(1953_film)"
+},
+{
+"answer": "Hakuna Matata",
+"value": 4766,
+"source": "Hakuna_Matata_(song)"
+},
+{
+"answer": "When You Wish Upon a Star",
+"value": 6905,
+"source": "When_You_Wish_Upon_a_Star"
+},
+{
+"answer": "Cruella de Vil",
+"value": 20652,
+"source": "Cruella_de_Vil"
+},
+{
+"answer": "He's a Tramp",
+"value": 27016,
+"source": "Lady_and_the_Tramp"
+},
+{
+"answer": "You'll Be in My Heart",
+"value": 8164,
+"source": "You'll_Be_in_My_Heart"
+},
+{
+"answer": "Colors of the Wind",
+"value": 5091,
+"source": "Colors_of_the_Wind"
+},
+{
+"answer": "Arabian Nights",
+"value": 61373,
+"source": "One_Thousand_and_One_Nights"
+},
+{
+"answer": "How Far I'll Go",
+"value": 3895,
+"source": "How_Far_I'll_Go"
+},
+{
+"answer": "Reflection",
+"value": 4702,
+"source": "Reflection_(song)"
+},
+{
+"answer": "Under the Sea",
+"value": 2806,
+"source": "Under_the_Sea"
+},
+{
+"answer": "Bibbidi-Bobbidi-Boo",
+"value": 3111,
+"source": "Bibbidi-Bobbidi-Boo"
+},
+{
+"answer": "Following the Leader",
+"value": null,
+"source": null
+},
+{
+"answer": "Little April Shower",
+"value": null,
+"source": null
+},
+{
+"answer": "Remember Me",
+"value": 4613,
+"source": "Remember_Me_(Coco_song)"
+},
+{
+"answer": "Scales and Arpeggios",
+"value": null,
+"source": null
+},
+{
+"answer": "The Bare Necessities",
+"value": 2905,
+"source": "The_Bare_Necessities"
+},
+{
+"answer": "Zip-a-Dee-Doo-Dah",
+"value": 6966,
+"source": "Zip-a-Dee-Doo-Dah"
+},
+{
+"answer": "Oo-De-Lally",
+"value": 25626,
+"source": "Robin_Hood_(1973_film)"
+},
+{
+"answer": "The Aristocats",
+"value": 33702,
+"source": "The_Aristocats"
+},
+{
+"answer": "Go the Distance",
+"value": 3258,
+"source": "Go_the_Distance"
+},
+{
+"answer": "I'll Make a Man Out of You",
+"value": 2700,
+"source": "I'll_Make_a_Man_Out_of_You"
+},
+{
+"answer": "The Unbirthday Song",
+"value": 25307,
+"source": "Alice_in_Wonderland_(1951_film)"
+},
+{
+"answer": "When I See an Elephant Fly",
+"value": null,
+"source": null
+},
+{
+"answer": "Be Prepared",
+"value": 2775,
+"source": "Be_Prepared_(song)"
+},
+{
+"answer": "Love Is a Song",
+"value": null,
+"source": null
+},
+{
+"answer": "I Just Can't Wait to Be King",
+"value": 2166,
+"source": "I_Just_Can't_Wait_to_Be_King"
+},
+{
+"answer": "Into the Unknown",
+"value": 2517,
+"source": "Into_the_Unknown_(song)"
+},
+{
+"answer": "Once Upon a Dream",
+"value": 2955,
+"source": "Once_Upon_a_Dream_(Sleeping_Beauty_song)"
+},
+{
+"answer": "Healing Incantation",
+"value": null,
+"source": null
+},
+{
+"answer": "Trashin' the Camp",
+"value": 7554,
+"source": "Tarzan_(1999_soundtrack)"
+},
+{
+"answer": "Topsy Turvy",
+"value": 7914,
+"source": "Topsy-Turvy"
+},
+{
+"answer": "All in the Golden Afternoon",
+"value": null,
+"source": null
+},
+{
+"answer": "What Else Can I Do?",
+"value": 4507,
+"source": "Encanto_(soundtrack)"
+},
+{
+"answer": "I Wan'na Be Like You",
+"value": 2951,
+"source": "I_Wan'na_Be_Like_You_(The_Monkey_Song)"
+},
+{
+"answer": "When She Loved Me",
+"value": 3818,
+"source": "When_She_Loved_Me"
+},
+{
+"answer": "Be Our Guest",
+"value": 1557,
+"source": "Be_Our_Guest"
+},
+{
+"answer": "Heigh-Ho",
+"value": 1655,
+"source": "Heigh-Ho"
+},
+{
+"answer": "Casey Junior",
+"value": null,
+"source": null
+},
+{
+"answer": "Not in Nottingham",
+"value": null,
+"source": null
+},
+{
+"answer": "We Know the Way",
+"value": null,
+"source": null
+},
+{
+"answer": "The Wonderful Thing About Tiggers",
+"value": 8713,
+"source": "Tigger"
+},
+{
+"answer": "Some Day My Prince Will Come",
+"value": 2081,
+"source": "Someday_My_Prince_Will_Come"
+},
+{
+"answer": "Dos Oruguitas",
+"value": 2800,
+"source": "Dos_Oruguitas"
+},
+{
+"answer": "I Can't Let You Throw Yourself Away",
+"value": null,
+"source": null
+},
+{
+"answer": "Do You Want to Build a Snowman?",
+"value": 1259,
+"source": "Do_You_Want_to_Build_a_Snowman?"
+},
+{
+"answer": "Lava",
+"value": 15428,
+"source": "Lava"
+},
+{
+"answer": "Hellfire",
+"value": 2525,
+"source": "Hellfire_(song)"
+},
+{
+"answer": "Someone's Waiting for You",
+"value": null,
+"source": null
+},
+{
+"answer": "Friend Like Me",
+"value": 1519,
+"source": "Friend_Like_Me"
+},
+{
+"answer": "I See the Light",
+"value": 1783,
+"source": "I_See_the_Light"
+},
+{
+"answer": "A Dream Is a Wish Your Heart Makes",
+"value": 1747,
+"source": "A_Dream_Is_a_Wish_Your_Heart_Makes"
+},
+{
+"answer": "The World's Greatest Criminal Mind",
+"value": 20583,
+"source": "The_Great_Mouse_Detective"
+},
+{
+"answer": "Goodbye So Soon",
+"value": null,
+"source": null
+},
+{
+"answer": "Chim Chim Cher-ee",
+"value": 1824,
+"source": "Chim_Chim_Cher-ee"
+},
+{
+"answer": "Feed the Birds",
+"value": 1766,
+"source": "Feed_the_Birds"
+},
+{
+"answer": "Surface Pressure",
+"value": 1285,
+"source": "Surface_Pressure"
+},
+{
+"answer": "I Won't Say (I'm in Love)",
+"value": 1210,
+"source": "I_Won't_Say_(I'm_in_Love)"
+},
+{
+"answer": "Kiss the Girl",
+"value": 1064,
+"source": "Kiss_the_Girl"
+},
+{
+"answer": "For the First Time in Forever",
+"value": 1209,
+"source": "For_the_First_Time_in_Forever"
+},
+{
+"answer": "One Last Hope",
+"value": null,
+"source": null
+},
+{
+"answer": "I'm a Star",
+"value": null,
+"source": null
+},
+{
+"answer": "Knowing What I Know Now",
+"value": null,
+"source": null
+},
+{
+"answer": "This Wish",
+"value": 37446,
+"source": "Wish_(film)"
+},
+{
+"answer": "Dig a Little Deeper",
+"value": null,
+"source": null
+},
+{
+"answer": "Up, Down and Touch the Ground",
+"value": 5415,
+"source": "Winnie_the_Pooh_and_the_Honey_Tree"
+},
+{
+"answer": "Daughters of Triton",
+"value": null,
+"source": null
+},
+{
+"answer": "Welcome to Rosas",
+"value": null,
+"source": null
+},
+{
+"answer": "Life Is a Highway",
+"value": 14029,
+"source": "Life_Is_a_Highway"
+},
+{
+"answer": "Why Should I Worry?",
+"value": 2176,
+"source": "Oliver_&_Company_(soundtrack)"
+},
+{
+"answer": "Poor Unfortunate Souls",
+"value": 1009,
+"source": "Poor_Unfortunate_Souls"
+},
+{
+"answer": "A Spoonful of Sugar",
+"value": 940,
+"source": "A_Spoonful_of_Sugar"
+},
+{
+"answer": "Prince Ali",
+"value": 938,
+"source": "Prince_Ali_(song)"
+},
+{
+"answer": "Whistle While You Work",
+"value": 860,
+"source": "Whistle_While_You_Work"
+},
+{
+"answer": "Heffalumps and Woozles",
+"value": 3827,
+"source": "Winnie_the_Pooh_and_the_Blustery_Day"
+},
+{
+"answer": "Rumbly in My Tumbly",
+"value": null,
+"source": null
+},
+{
+"answer": "Touch the Sky",
+"value": 3102,
+"source": "Touch_the_Sky_(Kanye_West_song)"
+},
+{
+"answer": "When I Am Older",
+"value": null,
+"source": null
+},
+{
+"answer": "Little Black Rain Cloud",
+"value": null,
+"source": null
+},
+{
+"answer": "Baby Mine",
+"value": 1101,
+"source": "Baby_Mine_(song)"
+},
+{
+"answer": "Barking at the Moon",
+"value": null,
+"source": null
+},
+{
+"answer": "Love Is an Open Door",
+"value": 788,
+"source": "Love_Is_an_Open_Door"
+},
+{
+"answer": "Some Things Never Change",
+"value": 2144,
+"source": "Some_Things_Never_Change"
+},
+{
+"answer": "One Little Slip",
+"value": 27333,
+"source": "Chicken_Little_(2005_film)"
+},
+{
+"answer": "I Am Moana",
+"value": 4236,
+"source": "Moana_(2016_soundtrack)"
+},
+{
+"answer": "Colombia, Mi Encanto",
+"value": 4507,
+"source": "Encanto_(soundtrack)"
+},
+{
+"answer": "Pink Elephants on Parade",
+"value": 1589,
+"source": "Pink_Elephants_on_Parade"
+},
+{
+"answer": "La Llorona",
+"value": 4441,
+"source": "La_Llorona_(song)"
+},
+{
+"answer": "The World Es Mi Familia",
+"value": 3916,
+"source": "Coco_(soundtrack)"
+},
+{
+"answer": "I'm Wishing",
+"value": null,
+"source": null
+},
+{
+"answer": "Belle",
+"value": 837,
+"source": "Belle_(Disney_song)"
+},
+{
+"answer": "I'm Still Here",
+"value": 1330,
+"source": "I'm_Still_Here_(Follies_song)"
+},
+{
+"answer": "Painting the Roses Red",
+"value": null,
+"source": null
+},
+{
+"answer": "Proud Corazon",
+"value": 3916,
+"source": "Coco_(soundtrack)"
+},
+{
+"answer": "Un Poco Loco",
+"value": 894,
+"source": "Un_Poco_Loco"
+},
+{
+"answer": "Waiting on a Miracle",
+"value": null,
+"source": null
+},
+{
+"answer": "Little Patch of Heaven",
+"value": null,
+"source": null
+},
+{
+"answer": "Almost There",
+"value": 757,
+"source": "Almost_There_(The_Princess_and_the_Frog_song)"
+},
+{
+"answer": "God Help the Outcasts",
+"value": 874,
+"source": "God_Help_the_Outcasts"
+},
+{
+"answer": "Yodel-Adle-Eedle-Idle-Oo",
+"value": null,
+"source": null
+},
+{
+"answer": "When Will My Life Begin",
+"value": 719,
+"source": "When_Will_My_Life_Begin?"
+},
+{
+"answer": "Two Worlds",
+"value": 1018,
+"source": "Two_Worlds_(song)"
+},
+{
+"answer": "Out There",
+"value": 830,
+"source": "Out_There_(Disney_song)"
+},
+{
+"answer": "Everyone Knows Juanita",
+"value": null,
+"source": null
+},
+{
+"answer": "Speechless",
+"value": 1463,
+"source": "Speechless_(Michael_Jackson_song)"
+},
+{
+"answer": "Strangers Like Me",
+"value": 970,
+"source": "Strangers_Like_Me"
+},
+{
+"answer": "Let's Go Fly a Kite",
+"value": 704,
+"source": "Let's_Go_Fly_a_Kite"
+},
+{
+"answer": "Old Yeller",
+"value": 18854,
+"source": "Old_Yeller_(film)"
+},
+{
+"answer": "If I Didn't Have You",
+"value": 1636,
+"source": "If_I_Didn't_Have_You_(Disney_song)"
+},
+{
+"answer": "Bella Notte",
+"value": 694,
+"source": "Bella_Notte"
+},
+{
+"answer": "Substitutiary Locomotion",
+"value": null,
+"source": null
+},
+{
+"answer": "Show Yourself",
+"value": 769,
+"source": "Show_Yourself_(Disney_song)"
+},
+{
+"answer": "Son of Man",
+"value": 849,
+"source": "Son_of_Man_(song)"
+},
+{
+"answer": "You're Welcome",
+"value": 462,
+"source": "You're_Welcome_(song)"
+},
+{
+"answer": "Bop to the Top",
+"value": null,
+"source": null
+},
+{
+"answer": "True to Your Heart",
+"value": 1167,
+"source": "True_to_Your_Heart"
+},
+{
+"answer": "Evermore",
+"value": 1126,
+"source": "Evermore_(song)"
+},
+{
+"answer": "Real Gone",
+"value": 2545,
+"source": "Real_Gone_(song)"
+},
+{
+"answer": "I Will Go Sailing No More",
+"value": null,
+"source": null
+},
+{
+"answer": "Thomas O'Malley Cat",
+"value": null,
+"source": null
+},
+{
+"answer": "The Siamese Cat Song",
+"value": null,
+"source": null
+},
+{
+"answer": "Once Upon a Time in New York City",
+"value": null,
+"source": null
+},
+{
+"answer": "The Three Caballeros",
+"value": 13319,
+"source": "The_Three_Caballeros"
+},
+{
+"answer": "I'm Late",
+"value": null,
+"source": null
+},
+{
+"answer": "Try Everything",
+"value": 2361,
+"source": "Try_Everything"
+},
+{
+"answer": "In a World of My Own",
+"value": null,
+"source": null
+},
+{
+"answer": "Perfect Isn't Easy",
+"value": null,
+"source": null
+},
+{
+"answer": "He Lives in You",
+"value": 1052,
+"source": "He_Lives_in_You"
+},
+{
+"answer": "Higitus Figitus",
+"value": null,
+"source": null
+},
+{
+"answer": "After Today",
+"value": null,
+"source": null
+},
+{
+"answer": "Le Festin",
+"value": null,
+"source": null
+},
+{
+"answer": "Lost in the Woods",
+"value": 1019,
+"source": "Lost_in_the_Woods"
+},
+{
+"answer": "Mad Madam Mim",
+"value": null,
+"source": null
+},
+{
+"answer": "Lester's Possum Park",
+"value": null,
+"source": null
+},
+{
+"answer": "Nobody Like U",
+"value": 1202,
+"source": "Nobody_Like_U"
+},
+{
+"answer": "So This Is Love",
+"value": 849,
+"source": "So_This_Is_Love_(Cinderella_song)"
+},
+{
+"answer": "Zero",
+"value": 2457,
+"source": "Zero_(The_Smashing_Pumpkins_song)"
+},
+{
+"answer": "Hawaiian Roller Coaster Ride",
+"value": null,
+"source": null
+},
+{
+"answer": "Lavender Blue",
+"value": null,
+"source": null
+},
+{
+"answer": "Something There",
+"value": 506,
+"source": "Something_There"
+},
+{
+"answer": "Saludos Amigos",
+"value": 8764,
+"source": "Saludos_Amigos"
+},
+{
+"answer": "It's a Small World",
+"value": 10145,
+"source": "It's_a_Small_World"
+},
+{
+"answer": "Mine, Mine, Mine",
+"value": 2553,
+"source": "Pocahontas_(soundtrack)"
+},
+{
+"answer": "Immortals",
+"value": 2057,
+"source": "Immortals_(song)"
+},
+{
+"answer": "Gaston",
+"value": 421,
+"source": "Gaston_(song)"
+},
+{
+"answer": "The Family Madrigal",
+"value": 543,
+"source": "The_Family_Madrigal"
+},
+{
+"answer": "The Bells of Notre Dame",
+"value": 878,
+"source": "The_Bells_of_Notre_Dame"
+},
+{
+"answer": "Winnie the Pooh",
+"value": 805,
+"source": "Winnie_the_Pooh_(song)"
+},
+{
+"answer": "Friends on the Other Side",
+"value": 567,
+"source": "Friends_on_the_Other_Side"
+},
+{
+"answer": "Streets of Gold",
+"value": 1134,
+"source": "Streets_of_Gold"
+},
+{
+"answer": "Ma Belle Evangeline",
+"value": null,
+"source": null
+},
+{
+"answer": "Gonna Take You There",
+"value": null,
+"source": null
+},
+{
+"answer": "Mother Knows Best",
+"value": 574,
+"source": "Mother_Knows_Best_(song)"
+},
+{
+"answer": "Where You Are",
+"value": 561,
+"source": "Where_You_Are_(Jessica_Simpson_song)"
+},
+{
+"answer": "Let's Get Together",
+"value": 4755,
+"source": "Let's_Get_Together_(Chet_Powers_song)"
+},
+{
+"answer": "He Mele No Lilo",
+"value": 2436,
+"source": "Lilo_&_Stitch_(2002_soundtrack)"
+},
+{
+"answer": "Can I Get a Chee Hoo?",
+"value": null,
+"source": null
+},
+{
+"answer": "Welcome",
+"value": 2467,
+"source": "Welcome"
+},
+{
+"answer": "Les Poissons",
+"value": 607,
+"source": "Les_Poissons"
+},
+{
+"answer": "Hot Dog!",
+"value": 48515,
+"source": "Hot_dog"
+},
+{
+"answer": "Our Town",
+"value": 1433,
+"source": "Our_Town_(James_Taylor_song)"
+},
+{
+"answer": "Mickey Mouse Clubhouse Theme",
+"value": 27881,
+"source": "Mickey_Mouse_Clubhouse+"
+},
+{
+"answer": "Never Smile at a Crocodile",
+"value": 786,
+"source": "Never_Smile_at_a_Crocodile"
+},
+{
+"answer": "Scream",
+"value": 9979,
+"source": "Scream_(Michael_Jackson_and_Janet_Jackson_song)"
+},
+{
+"answer": "On My Way",
+"value": 1828,
+"source": "On_My_Way_(Alan_Walker,_Sabrina_Carpenter,_and_Farruko_song)"
+},
+{
+"answer": "When Can I See You Again?",
+"value": 1416,
+"source": "When_Can_I_See_You_Again?"
+},
+{
+"answer": "Just Around the Riverbend",
+"value": 338,
+"source": "Just_Around_the_Riverbend"
+},
+{
+"answer": "DuckTales Theme",
+"value": 14945,
+"source": "DuckTales_(1987_TV_series)"
+},
+{
+"answer": "The Next Right Thing",
+"value": 618,
+"source": "The_Next_Right_Thing"
+},
+{
+"answer": "The Ugly Bug Ball",
+"value": 2728,
+"source": "Summer_Magic_(film)"
+},
+{
+"answer": "Darkwing Duck Theme",
+"value": 14291,
+"source": "Darkwing_Duck"
+},
+{
+"answer": "That's What Friends Are For",
+"value": 561,
+"source": "That's_What_Friends_Are_For_(The_Vulture_Song)"
+},
+{
+"answer": "Perry the Platypus Theme",
+"value": 15290,
+"source": "Perry_the_Platypus"
+},
+{
+"answer": "I've Got No Strings",
+"value": 620,
+"source": "I've_Got_No_Strings"
+},
+{
+"answer": "Into the Open Air",
+"value": null,
+"source": null
+},
+{
+"answer": "Learn Me Right",
+"value": null,
+"source": null
+},
+{
+"answer": "I've Got a Dream",
+"value": 433,
+"source": "I've_Got_a_Dream"
+},
+{
+"answer": "TaleSpin Theme",
+"value": 13024,
+"source": "TaleSpin"
+},
+{
+"answer": "Little Wonders",
+"value": 1614,
+"source": "Little_Wonders"
+},
+{
+"answer": "Honor to Us All",
+"value": 424,
+"source": "Honor_to_Us_All"
+},
+{
+"answer": "Down in New Orleans",
+"value": 399,
+"source": "Down_in_New_Orleans_(song)"
+},
+{
+"answer": "Down to Earth",
+"value": 1101,
+"source": "Down_to_Earth_(Peter_Gabriel_song)"
+},
+{
+"answer": "The Ballad of Davy Crockett",
+"value": 2298,
+"source": "The_Ballad_of_Davy_Crockett"
+},
+{
+"answer": "The Morning Report",
+"value": 16392,
+"source": "The_Lion_King_(musical)"
+},
+{
+"answer": "Gummi Bears Theme",
+"value": 9312,
+"source": "Gummy_bear"
+},
+{
+"answer": "One Little Spark",
+"value": null,
+"source": null
+},
+{
+"answer": "At All Costs",
+"value": null,
+"source": null
+},
+{
+"answer": "Fixer Upper",
+"value": 352,
+"source": "Fixer_Upper_(Frozen_song)"
+},
+{
+"answer": "Mickey Mouse March",
+"value": 2211,
+"source": "Mickey_Mouse_March"
+},
+{
+"answer": "The Climb",
+"value": 5297,
+"source": "The_Climb_(song)"
+},
+{
+"answer": "King of New York",
+"value": 27692,
+"source": "King_of_New_York"
+},
+{
+"answer": "Steady as the Beating Drum",
+"value": null,
+"source": null
+},
+{
+"answer": "Kill the Beast",
+"value": 368,
+"source": "The_Mob_Song"
+},
+{
+"answer": "Home",
+"value": 11443,
+"source": "Home_(Edward_Sharpe_and_the_Magnetic_Zeros_song)"
+},
+{
+"answer": "One Jump Ahead",
+"value": 359,
+"source": "One_Jump_Ahead_(song)"
+},
+{
+"answer": "What's My Name",
+"value": 5375,
+"source": "What's_My_Name?_(Rihanna_song)"
+},
+{
+"answer": "Trust in Me",
+"value": 450,
+"source": "Trust_in_Me_(The_Python's_Song)"
+},
+{
+"answer": "We Belong Together",
+"value": 795,
+"source": "We_Belong_Together_(Randy_Newman_song)"
+},
+{
+"answer": "Great Spirits",
+"value": null,
+"source": null
+},
+{
+"answer": "This Is Me",
+"value": 3834,
+"source": "This_Is_Me_(The_Greatest_Showman_song)"
+},
+{
+"answer": "Hygge",
+"value": 10322,
+"source": "Hygge"
+},
+{
+"answer": "Shiny",
+"value": 126,
+"source": "Shiny"
+},
+{
+"answer": "Start of Something New",
+"value": null,
+"source": null
+},
+{
+"answer": "This Is the Thanks I Get?!",
+"value": null,
+"source": null
+},
+{
+"answer": "Will the Sun Ever Shine Again",
+"value": null,
+"source": null
+},
+{
+"answer": "Get'cha Head in the Game",
+"value": null,
+"source": null
+},
+{
+"answer": "A Girl Worth Fighting For",
+"value": 308,
+"source": "A_Girl_Worth_Fighting_For"
+},
+{
+"answer": "If I Never Knew You",
+"value": 896,
+"source": "If_I_Never_Knew_You"
+},
+{
+"answer": "Love",
+"value": 485,
+"source": "Love_(Disney_song)"
+},
+{
+"answer": "Zero to Hero",
+"value": 40,
+"source": "Zero_to_Hero"
+},
+{
+"answer": "Get Lost",
+"value": 618,
+"source": "Get_Lost!"
+},
+{
+"answer": "Monster",
+"value": null,
+"source": null
+},
+{
+"answer": "What's This?",
+"value": 1972,
+"source": "The_Nightmare_Before_Christmas_(soundtrack)"
+},
+{
+"answer": "Kidnap the Sandy Claws",
+"value": 1972,
+"source": "The_Nightmare_Before_Christmas_(soundtrack)"
+},
+{
+"answer": "Best of Friends",
+"value": 515,
+"source": "Best_of_Friends"
+},
+{
+"answer": "The Second Star to the Right",
+"value": 327,
+"source": "Second_Star_to_the_Right"
+},
+{
+"answer": "Making Christmas",
+"value": 1972,
+"source": "The_Nightmare_Before_Christmas_(soundtrack)"
+},
+{
+"answer": "Who's Afraid of the Big Bad Wolf?",
+"value": 1373,
+"source": "Who's_Afraid_of_the_Big_Bad_Wolf?"
+},
+{
+"answer": "A Place Called Slaughter Race",
+"value": null,
+"source": null
+},
+{
+"answer": "All of You",
+"value": 516,
+"source": "All_of_You_(Julio_Iglesias_and_Diana_Ross_song)"
+},
+{
+"answer": "My Funny Friend and Me",
+"value": 761,
+"source": "My_Funny_Friend_and_Me"
+},
+{
+"answer": "In Summer",
+"value": 60,
+"source": "In_Summer_(Billy_Fury_song)"
+},
+{
+"answer": "I Thought I Lost You",
+"value": 784,
+"source": "I_Thought_I_Lost_You"
+},
+{
+"answer": "Hi-Diddle-Dee-Dee",
+"value": 316,
+"source": "Hi-Diddle-Dee-Dee"
+},
+{
+"answer": "Trip a Little Light Fantastic",
+"value": null,
+"source": null
+},
+{
+"answer": "Can You Imagine That?",
+"value": null,
+"source": null
+},
+{
+"answer": "A Cover Is Not the Book",
+"value": null,
+"source": null
+},
+{
+"answer": "Someday",
+"value": 2089,
+"source": "Someday_(The_Strokes_song)"
+},
+{
+"answer": "What Time Is It?",
+"value": 1558,
+"source": "What_Time_Is_It?_(song)"
+},
+{
+"answer": "A Night to Remember",
+"value": 1704,
+"source": "A_Night_to_Remember_(Shalamar_song)"
+},
+{
+"answer": "Wishes",
+"value": null,
+"source": null
+},
+{
+"answer": "This Is Halloween",
+"value": 1175,
+"source": "This_Is_Halloween"
+},
+{
+"answer": "Brazzle Dazzle Day",
+"value": null,
+"source": null
+},
+{
+"answer": "Colonel Hathi's March",
+"value": 311,
+"source": "Colonel_Hathi's_March_(The_Elephant_Song)"
+},
+{
+"answer": "There's a Great Big Beautiful Tomorrow",
+"value": 1115,
+"source": "There's_a_Great_Big_Beautiful_Tomorrow"
+},
+{
+"answer": "Woody's Roundup",
+"value": 465,
+"source": "Woody's_Roundup:_A_Rootin'_Tootin'_Collection_of_Woody's_Favorite_Songs"
+},
+{
+"answer": "The Best of Both Worlds",
+"value": 1574,
+"source": "The_Best_of_Both_Worlds_(song)"
+},
+{
+"answer": "Give a Little Whistle",
+"value": 271,
+"source": "Give_a_Little_Whistle"
+},
+{
+"answer": "Breaking Free",
+"value": 1198,
+"source": "Breaking_Free"
+},
+{
+"answer": "A Guy Like You",
+"value": 45,
+"source": "A_Guy_Like_You_(Alison_Moyet_song)"
+},
+{
+"answer": "Sugar Rush",
+"value": 486,
+"source": "Sugar_Rush_(AKB48_song)"
+},
+{
+"answer": "Grim Grinning Ghosts",
+"value": 997,
+"source": "Grim_Grinning_Ghosts"
+},
+{
+"answer": "The Gospel Truth",
+"value": 48,
+"source": "The_Gospel_Truth"
+},
+{
+"answer": "We're All in This Together",
+"value": 1116,
+"source": "We're_All_in_This_Together_(High_School_Musical_song)"
+},
+{
+"answer": "Step in Time",
+"value": 669,
+"source": "Step_in_Time"
+},
+{
+"answer": "Sister Suffragette",
+"value": 692,
+"source": "Sister_Suffragette"
+},
+{
+"answer": "La La Lu",
+"value": null,
+"source": null
+},
+{
+"answer": "Can I Have This Dance",
+"value": null,
+"source": null
+},
+{
+"answer": "The Ballad of the Lonesome Cowboy",
+"value": 439,
+"source": "The_Ballad_of_the_Lonesome_Cowboy"
+},
+{
+"answer": "That's What Makes the World Go Round",
+"value": null,
+"source": null
+},
+{
+"answer": "Beyond My Wildest Dreams",
+"value": null,
+"source": null
+},
+{
+"answer": "Yo Ho (A Pirate's Life for Me)",
+"value": null,
+"source": null
+},
+{
+"answer": "So Close",
+"value": 626,
+"source": "So_Close_(Enchanted_song)"
+},
+{
+"answer": "Call Me, Beep Me!",
+"value": 1558,
+"source": "Call_Me,_Beep_Me!"
+},
+{
+"answer": "The Phony King of England",
+"value": 281,
+"source": "The_Bastard_King_of_England"
+},
+{
+"answer": "A Pirate's Life",
+"value": 200,
+"source": "A_Pirate's_Life"
+},
+{
+"answer": "Never Knew I Needed",
+"value": 564,
+"source": "Never_Knew_I_Needed"
+},
+{
+"answer": "Candle on the Water",
+"value": 688,
+"source": "Candle_on_the_Water"
+},
+{
+"answer": "Perfect World",
+"value": 430,
+"source": "Perfect_World_(Huey_Lewis_and_the_News_song)"
+},
+{
+"answer": "Beyond",
+"value": 266,
+"source": "Beyond_(Leon_Bridges_song)"
+},
+{
+"answer": "Look Through My Eyes",
+"value": 462,
+"source": "Look_Through_My_Eyes"
+},
+{
+"answer": "That's How You Know",
+"value": 479,
+"source": "That's_How_You_Know_(Disney_song)"
+},
+{
+"answer": "Jack's Lament",
+"value": null,
+"source": null
+},
+{
+"answer": "When We're Human",
+"value": 193,
+"source": "When_We're_Human"
+},
+{
+"answer": "Oogie Boogie's Song",
+"value": null,
+"source": null
+},
+{
+"answer": "Sally's Song",
+"value": null,
+"source": null
+},
+{
+"answer": "Let Me Be Good to You",
+"value": 192,
+"source": "Let_Me_Be_Good_to_You"
+},
+{
+"answer": "The Tiki Tiki Tiki Room",
+"value": 642,
+"source": "The_Tiki_Tiki_Tiki_Room"
+},
+{
+"answer": "On the Open Road",
+"value": null,
+"source": null
+},
+{
+"answer": "Minnie's Yoo Hoo",
+"value": 529,
+"source": "Minnie's_Yoo-Hoo"
+},
+{
+"answer": "Know Who You Are",
+"value": 142,
+"source": "Know_Who_You_Are"
+},
+{
+"answer": "Happily Ever After",
+"value": 595,
+"source": "Happily_Ever_After_(song)"
+},
+{
+"answer": "Send It On",
+"value": 1050,
+"source": "Send_It_On_(Disney_song)"
+},
+{
+"answer": "Strange Things",
+"value": 164,
+"source": "Strange_Things"
+},
+{
+"answer": "They Live in You",
+"value": 1052,
+"source": "He_Lives_in_You"
+},
+{
+"answer": "Proud of Your Boy",
+"value": 1082,
+"source": "Proud_of_Your_Boy"
+},
+{
+"answer": "No Way Out",
+"value": 328,
+"source": "No_Way_Out_(Phil_Collins_song)"
+},
+{
+"answer": "Now or Never",
+"value": 706,
+"source": "Now_or_Never_(Halsey_song)"
+},
+{
+"answer": "Ever Ever After",
+"value": 359,
+"source": "Ever_Ever_After"
+},
+{
+"answer": "I Love to Laugh",
+"value": 366,
+"source": "I_Love_to_Laugh"
+},
+{
+"answer": "Stand Out",
+"value": 152,
+"source": "Stand_Out"
+},
+{
+"answer": "Fathoms Below",
+"value": 284,
+"source": "Fathoms_Below"
+},
+{
+"answer": "You Belong to My Heart",
+"value": 472,
+"source": "You_Belong_to_My_Heart"
+},
+{
+"answer": "Love Power",
+"value": 358,
+"source": "Love_Power_(Dionne_Warwick_song)"
+},
+{
+"answer": "Where the Dream Takes You",
+"value": 307,
+"source": "Where_the_Dream_Takes_You"
+},
+{
+"answer": "Rotten to the Core",
+"value": 751,
+"source": "Rotten_to_the_Core_(song)"
+},
+{
+"answer": "I2I",
+"value": 119,
+"source": "I2i"
+},
+{
+"answer": "Nobody's Perfect",
+"value": 657,
+"source": "Nobody's_Perfect_(Hannah_Montana_song)"
+},
+{
+"answer": "Portobello Road",
+"value": 362,
+"source": "Portobello_Road_(song)"
+},
+{
+"answer": "Gotta Go My Own Way",
+"value": 617,
+"source": "Gotta_Go_My_Own_Way"
+},
+{
+"answer": "Hoedown Throwdown",
+"value": 823,
+"source": "Hoedown_Throwdown"
+},
+{
+"answer": "Santa Fe",
+"value": null,
+"source": null
+},
+{
+"answer": "Seize the Day",
+"value": 1042,
+"source": "Seize_the_Day_(song)"
+},
+{
+"answer": "Wouldn't Change a Thing",
+"value": 646,
+"source": "Wouldn't_Change_a_Thing_(Kylie_Minogue_song)"
+},
+{
+"answer": "The Place Where Lost Things Go",
+"value": 337,
+"source": "The_Place_Where_Lost_Things_Go"
+},
+{
+"answer": "Baroque Hoedown",
+"value": 472,
+"source": "Baroque_Hoedown"
+},
+{
+"answer": "Happy Working Song",
+"value": 287,
+"source": "Happy_Working_Song"
+},
+{
+"answer": "Married Life",
+"value": 68,
+"source": "Married_Life"
+},
+{
+"answer": "Lead the Way",
+"value": 77,
+"source": "Lead_the_Way_(song)"
+},
+{
+"answer": "Bet on It",
+"value": 488,
+"source": "Bet_on_It"
+},
+{
+"answer": "Jolly Holiday",
+"value": 263,
+"source": "Jolly_Holiday"
+},
+{
+"answer": "You Are the Music in Me",
+"value": 472,
+"source": "You_Are_the_Music_in_Me"
+},
+{
+"answer": "What I've Been Looking For",
+"value": 455,
+"source": "What_I've_Been_Looking_For"
+},
+{
+"answer": "Listen with Your Heart",
+"value": 63,
+"source": "Listen_with_Your_Heart"
+},
+{
+"answer": "Chip 'n Dale Rescue Rangers Theme",
+"value": null,
+"source": null
+},
+{
+"answer": "Stay Awake",
+"value": 214,
+"source": "Stay_Awake_(Mary_Poppins_song)"
+},
+{
+"answer": "Fidelity Fiduciary Bank",
+"value": 242,
+"source": "Fidelity_Fiduciary_Bank"
+},
+{
+"answer": "Queen of Mean",
+"value": 528,
+"source": "Queen_of_Mean_(song)"
+},
+{
+"answer": "True Love's Kiss",
+"value": 160,
+"source": "True_Love's_Kiss_(song)"
+},
+{
+"answer": "If Only",
+"value": 493,
+"source": "If_Only_(Descendants_song)"
+},
+{
+"answer": "Time for Your Checkup",
+"value": null,
+"source": null
+},
+{
+"answer": "The Age of Not Believing",
+"value": 214,
+"source": "The_Age_of_Not_Believing"
+},
+{
+"answer": "The Beautiful Briny",
+"value": 210,
+"source": "The_Beautiful_Briny"
+},
+{
+"answer": "Squirrels in My Pants",
+"value": null,
+"source": null
+},
+{
+"answer": "Peace on Earth",
+"value": 302,
+"source": "Peace_on_Earth_(U2_song)"
+},
+{
+"answer": "All for One",
+"value": 381,
+"source": "All_for_One_(The_Stone_Roses_song)"
+},
+{
+"answer": "It's Not Easy",
+"value": 172,
+"source": "It's_Not_Easy"
+},
+{
+"answer": "Busted",
+"value": 495,
+"source": "Busted_(Isley_Brothers_song)"
+},
+{
+"answer": "Gitchee Gitchee Goo",
+"value": null,
+"source": null
+},
+{
+"answer": "Human Again",
+"value": 532,
+"source": "Human_Again_(song)"
+},
+{
+"answer": "Stick to the Status Quo",
+"value": 318,
+"source": "Stick_to_the_Status_Quo"
+},
+{
+"answer": "Fortuosity",
+"value": 128,
+"source": "Fortuosity"
+},
+{
+"answer": "Fabulous",
+"value": 327,
+"source": "Fabulous_(High_School_Musical_song)"
+},
+{
+"answer": "Play My Music",
+"value": 330,
+"source": "Play_My_Music"
+},
+{
+"answer": "Ways to Be Wicked",
+"value": 332,
+"source": "Ways_to_Be_Wicked"
+},
+{
+"answer": "Chillin' Like a Villain",
+"value": 313,
+"source": "Chillin'_Like_a_Villain"
+},
+{
+"answer": "If I Can't Love Her",
+"value": 406,
+"source": "If_I_Can't_Love_Her"
+},
+{
+"answer": "These Palace Walls",
+"value": null,
+"source": null
+},
+{
+"answer": "Shadowland",
+"value": 328,
+"source": "Shadowland_(song)"
+},
+{
+"answer": "A Million Miles Away",
+"value": 339,
+"source": "A_Million_Miles_Away"
+},
+{
+"answer": "Positoovity",
+"value": null,
+"source": null
+},
+{
+"answer": "BAMM",
+"value": null,
+"source": null
+},
+{
+"answer": "Her Voice",
+"value": null,
+"source": null
+},
+{
+"answer": "He Could Be the One",
+"value": 269,
+"source": "He_Could_Be_the_One"
+},
+{
+"answer": "Dangerous to Dream",
+"value": null,
+"source": null
+},
+{
+"answer": "Endless Night",
+"value": 254,
+"source": "Endless_Night_(The_Lion_King_song)"
+},
+{
+"answer": "Night Falls",
+"value": 79,
+"source": "The_Night_Falls"
+},
+{
+"answer": "Carrying the Banner",
+"value": null,
+"source": null
+},
+{
+"answer": "Chow Down",
+"value": 152,
+"source": "Chow_Down"
+},
+{
+"answer": "She's in Love",
+"value": 91,
+"source": "She's_in_Love"
+},
+{
+"answer": "What Do You Know About Love?",
+"value": 74,
+"source": "What_Do_You_Know_About_Love"
+},
+{
+"answer": "The World Will Know",
+"value": null,
+"source": null
+},
+{
+"answer": "Once and for All",
+"value": null,
+"source": null
+}
+]
+}

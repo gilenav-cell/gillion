@@ -1,0 +1,946 @@
+{
+"question": "Name a Nickelodeon show from the 1990s or 2000s",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "SpongeBob SquarePants",
+"value": 127613,
+"source": "SpongeBob_SquarePants"
+},
+{
+"answer": "The Fairly OddParents",
+"value": 32829,
+"source": "The_Fairly_OddParents"
+},
+{
+"answer": "Drake & Josh",
+"value": 30017,
+"source": "Drake_&_Josh"
+},
+{
+"answer": "Hey Arnold!",
+"value": 27568,
+"source": "Hey_Arnold!"
+},
+{
+"answer": "Avatar: The Last Airbender",
+"value": 75022,
+"source": "Avatar:_The_Last_Airbender_(2024_TV_series)"
+},
+{
+"answer": "iCarly",
+"value": 23143,
+"source": "ICarly_(2021_TV_series)"
+},
+{
+"answer": "Ren & Stimpy",
+"value": 33974,
+"source": "The_Ren_&_Stimpy_Show"
+},
+{
+"answer": "Zoey 101",
+"value": 24692,
+"source": "Zoey_101"
+},
+{
+"answer": "The Wild Thornberrys",
+"value": 29194,
+"source": "The_Wild_Thornberrys"
+},
+{
+"answer": "Blue's Clues",
+"value": 25708,
+"source": "Blue's_Clues"
+},
+{
+"answer": "All That",
+"value": 19647,
+"source": "All_That"
+},
+{
+"answer": "Victorious",
+"value": 41894,
+"source": "Victorious"
+},
+{
+"answer": "Doug",
+"value": 18703,
+"source": "Doug_(TV_series)"
+},
+{
+"answer": "Rugrats",
+"value": 14887,
+"source": "Rugrats_(2021_TV_series)"
+},
+{
+"answer": "Rocko's Modern Life",
+"value": 20425,
+"source": "Rocko's_Modern_Life"
+},
+{
+"answer": "Dora the Explorer",
+"value": 17058,
+"source": "Dora_the_Explorer_(TV_series)"
+},
+{
+"answer": "Jimmy Neutron",
+"value": 15023,
+"source": "The_Adventures_of_Jimmy_Neutron,_Boy_Genius"
+},
+{
+"answer": "Invader Zim",
+"value": 20838,
+"source": "Invader_Zim"
+},
+{
+"answer": "Are You Afraid of the Dark?",
+"value": 19818,
+"source": "Are_You_Afraid_of_the_Dark?"
+},
+{
+"answer": "Kenan & Kel",
+"value": 13780,
+"source": "Kenan_&_Kel"
+},
+{
+"answer": "LazyTown",
+"value": 30891,
+"source": "LazyTown"
+},
+{
+"answer": "Rocket Power",
+"value": 14403,
+"source": "Rocket_Power"
+},
+{
+"answer": "Danny Phantom",
+"value": 17498,
+"source": "Danny_Phantom"
+},
+{
+"answer": "Kids' Choice Awards",
+"value": 19574,
+"source": "Nickelodeon_Kids'_Choice_Awards"
+},
+{
+"answer": "The Amanda Show",
+"value": 13760,
+"source": "The_Amanda_Show"
+},
+{
+"answer": "CatDog",
+"value": 13460,
+"source": "CatDog"
+},
+{
+"answer": "Max & Ruby",
+"value": 15705,
+"source": "Max_&_Ruby"
+},
+{
+"answer": "Oswald",
+"value": 16171,
+"source": "Oswald_(2027_TV_series)"
+},
+{
+"answer": "Ned's Declassified School Survival Guide",
+"value": 12279,
+"source": "Ned's_Declassified_School_Survival_Guide"
+},
+{
+"answer": "Franklin",
+"value": 13639,
+"source": "Franklin_(TV_series)"
+},
+{
+"answer": "The Penguins of Madagascar",
+"value": 11727,
+"source": "The_Penguins_of_Madagascar"
+},
+{
+"answer": "Little Bear",
+"value": 12991,
+"source": "Little_Bear_(TV_series)"
+},
+{
+"answer": "The Backyardigans",
+"value": 18866,
+"source": "The_Backyardigans"
+},
+{
+"answer": "Legends of the Hidden Temple",
+"value": 9030,
+"source": "Legends_of_the_Hidden_Temple"
+},
+{
+"answer": "Back at the Barnyard",
+"value": 9482,
+"source": "Back_at_the_Barnyard"
+},
+{
+"answer": "Little Bill",
+"value": 11645,
+"source": "Little_Bill"
+},
+{
+"answer": "Yo Gabba Gabba!",
+"value": 19527,
+"source": "Yo_Gabba_Gabba!"
+},
+{
+"answer": "My Life as a Teenage Robot",
+"value": 14664,
+"source": "My_Life_as_a_Teenage_Robot"
+},
+{
+"answer": "Gullah Gullah Island",
+"value": 8028,
+"source": "Gullah_Gullah_Island"
+},
+{
+"answer": "The Adventures of Pete & Pete",
+"value": 14180,
+"source": "The_Adventures_of_Pete_&_Pete"
+},
+{
+"answer": "Aaahh!!! Real Monsters",
+"value": 12021,
+"source": "Aaahh!!!_Real_Monsters"
+},
+{
+"answer": "As Told by Ginger",
+"value": 11980,
+"source": "As_Told_by_Ginger"
+},
+{
+"answer": "Big Time Rush",
+"value": 14018,
+"source": "Big_Time_Rush_(TV_series)"
+},
+{
+"answer": "The Angry Beavers",
+"value": 10163,
+"source": "The_Angry_Beavers"
+},
+{
+"answer": "All Grown Up!",
+"value": 12906,
+"source": "All_Grown_Up!"
+},
+{
+"answer": "Clarissa Explains It All",
+"value": 10143,
+"source": "Clarissa_Explains_It_All"
+},
+{
+"answer": "The Secret World of Alex Mack",
+"value": 10619,
+"source": "The_Secret_World_of_Alex_Mack"
+},
+{
+"answer": "El Tigre",
+"value": 7954,
+"source": "El_Tigre:_The_Adventures_of_Manny_Rivera"
+},
+{
+"answer": "Fanboy & Chum Chum",
+"value": 7466,
+"source": "Fanboy_&_Chum_Chum"
+},
+{
+"answer": "Romeo!",
+"value": 6891,
+"source": "Romeo"
+},
+{
+"answer": "The Naked Brothers Band",
+"value": 10815,
+"source": "The_Naked_Brothers_Band_(TV_series)"
+},
+{
+"answer": "Nick in the Afternoon",
+"value": 51611,
+"source": "List_of_programs_broadcast_by_Nickelodeon"
+},
+{
+"answer": "Go, Diego, Go!",
+"value": 7991,
+"source": "Go,_Diego,_Go!"
+},
+{
+"answer": "The Mighty B!",
+"value": 6758,
+"source": "The_Mighty_B!"
+},
+{
+"answer": "Animorphs",
+"value": 5745,
+"source": "Animorphs_(TV_series)"
+},
+{
+"answer": "True Jackson, VP",
+"value": 10192,
+"source": "True_Jackson,_VP"
+},
+{
+"answer": "Wonder Pets",
+"value": 9849,
+"source": "Wonder_Pets!"
+},
+{
+"answer": "Taina",
+"value": 5650,
+"source": "Taina_(TV_series)"
+},
+{
+"answer": "Bob the Builder",
+"value": 25625,
+"source": "Bob_the_Builder"
+},
+{
+"answer": "Salute Your Shorts",
+"value": 6968,
+"source": "Salute_Your_Shorts"
+},
+{
+"answer": "ChalkZone",
+"value": 7352,
+"source": "ChalkZone"
+},
+{
+"answer": "Catscratch",
+"value": 5383,
+"source": "Catscratch"
+},
+{
+"answer": "Hey Dude",
+"value": 7597,
+"source": "Hey_Dude"
+},
+{
+"answer": "Unfabulous",
+"value": 7237,
+"source": "Unfabulous"
+},
+{
+"answer": "KaBlam!",
+"value": 6836,
+"source": "KaBlam!"
+},
+{
+"answer": "Eureeka's Castle",
+"value": 4723,
+"source": "Eureeka's_Castle"
+},
+{
+"answer": "What Would You Do?",
+"value": 3410,
+"source": "What_Would_You_Do?_(2008_TV_program)"
+},
+{
+"answer": "H2o: Just Add Water",
+"value": 28677,
+"source": "H2O:_Just_Add_Water"
+},
+{
+"answer": "Ni Hao, Kai-Lan",
+"value": 8371,
+"source": "Ni_Hao,_Kai-Lan"
+},
+{
+"answer": "Cousin Skeeter",
+"value": 5547,
+"source": "Cousin_Skeeter"
+},
+{
+"answer": "The Brothers Garcia",
+"value": 3541,
+"source": "The_Brothers_García"
+},
+{
+"answer": "GUTS",
+"value": 4305,
+"source": "Nickelodeon_Guts"
+},
+{
+"answer": "You Can't Do That on Television",
+"value": 9131,
+"source": "You_Can't_Do_That_on_Television"
+},
+{
+"answer": "Action League Now!",
+"value": 3514,
+"source": "Action_League_Now!"
+},
+{
+"answer": "Figure It Out",
+"value": 3900,
+"source": "Figure_It_Out"
+},
+{
+"answer": "Nick Arcade",
+"value": 1996,
+"source": "Nick_Arcade"
+},
+{
+"answer": "Wild & Crazy Kids",
+"value": 2026,
+"source": "Wild_&_Crazy_Kids"
+},
+{
+"answer": "The Mystery Files of Shelby Woo",
+"value": 2529,
+"source": "The_Mystery_Files_of_Shelby_Woo"
+},
+{
+"answer": "Wow! Wow! Wubbzy!",
+"value": 9157,
+"source": "Wow!_Wow!_Wubbzy!"
+},
+{
+"answer": "Oh Yeah! Cartoons",
+"value": 5171,
+"source": "Oh_Yeah!_Cartoons"
+},
+{
+"answer": "The Busy World of Richard Scarry",
+"value": 6179,
+"source": "The_Busy_World_of_Richard_Scarry"
+},
+{
+"answer": "My Brother and Me",
+"value": 4185,
+"source": "My_Brother_and_Me"
+},
+{
+"answer": "Alvin and the Chipmunks",
+"value": 39856,
+"source": "Alvin_and_the_Chipmunks"
+},
+{
+"answer": "David the Gnome",
+"value": 5733,
+"source": "The_World_of_David_the_Gnome"
+},
+{
+"answer": "Family Double Dare",
+"value": 6802,
+"source": "Double_Dare_(franchise)"
+},
+{
+"answer": "Wayside",
+"value": 4956,
+"source": "Wayside_(TV_series)"
+},
+{
+"answer": "Mr. Meaty",
+"value": 4661,
+"source": "Mr._Meaty"
+},
+{
+"answer": "Super Sloppy Double Dare",
+"value": 6802,
+"source": "Double_Dare_(franchise)"
+},
+{
+"answer": "The X's",
+"value": 4546,
+"source": "The_X's"
+},
+{
+"answer": "Team Umizoomi",
+"value": 7344,
+"source": "Team_Umizoomi"
+},
+{
+"answer": "Angela Anaconda",
+"value": 9374,
+"source": "Angela_Anaconda"
+},
+{
+"answer": "Slime Time Live",
+"value": 1086,
+"source": "Slime_Time_Live"
+},
+{
+"answer": "Kappa Mikey",
+"value": 4273,
+"source": "Kappa_Mikey"
+},
+{
+"answer": "100 Deeds for Eddie McDowd",
+"value": 3674,
+"source": "100_Deeds_for_Eddie_McDowd"
+},
+{
+"answer": "Tak and the Power of Juju",
+"value": 3984,
+"source": "Tak_and_the_Power_of_Juju_(TV_series)"
+},
+{
+"answer": "The Fresh Beat Band",
+"value": 4787,
+"source": "The_Fresh_Beat_Band"
+},
+{
+"answer": "Prometheus and Bob",
+"value": 6836,
+"source": "KaBlam!"
+},
+{
+"answer": "Miss Spider's Sunny Patch Friends",
+"value": 5629,
+"source": "Miss_Spider's_Sunny_Patch_Friends"
+},
+{
+"answer": "Space Cases",
+"value": 2736,
+"source": "Space_Cases"
+},
+{
+"answer": "Life with Loopy",
+"value": 6836,
+"source": "KaBlam!"
+},
+{
+"answer": "Random! Cartoons",
+"value": 3552,
+"source": "Random!_Cartoons"
+},
+{
+"answer": "Just Jordan",
+"value": 2945,
+"source": "Just_Jordan"
+},
+{
+"answer": "Nick News",
+"value": 2133,
+"source": "Nick_News"
+},
+{
+"answer": "Inspector Gadget",
+"value": 13548,
+"source": "Inspector_Gadget_(1983_TV_series)"
+},
+{
+"answer": "Tiny Toon Adventures",
+"value": 14195,
+"source": "Tiny_Toon_Adventures"
+},
+{
+"answer": "The Journey of Allen Strange",
+"value": 2160,
+"source": "The_Journey_of_Allen_Strange"
+},
+{
+"answer": "Maggie and the Ferocious Beast",
+"value": 4610,
+"source": "Maggie_and_the_Ferocious_Beast"
+},
+{
+"answer": "The Troop",
+"value": 2579,
+"source": "The_Troop"
+},
+{
+"answer": "Fifteen",
+"value": 3009,
+"source": "Fifteen_(TV_series)"
+},
+{
+"answer": "Double Dare",
+"value": 1006,
+"source": "Double_Dare_(1976_game_show)"
+},
+{
+"answer": "Caitlin's Way",
+"value": 2122,
+"source": "Caitlin's_Way"
+},
+{
+"answer": "Kipper",
+"value": 5313,
+"source": "Kipper_(TV_series)"
+},
+{
+"answer": "Making Fiends",
+"value": 2718,
+"source": "Making_Fiends_(TV_series)"
+},
+{
+"answer": "Allegra's Window",
+"value": 2957,
+"source": "Allegra's_Window"
+},
+{
+"answer": "Danger Mouse",
+"value": 10256,
+"source": "Danger_Mouse_(1981_TV_series)"
+},
+{
+"answer": "Martin Mystery",
+"value": 5658,
+"source": "Martin_Mystery"
+},
+{
+"answer": "Jack's Big Music Show",
+"value": 2917,
+"source": "Jack's_Big_Music_Show"
+},
+{
+"answer": "Pinky Dinky Doo",
+"value": 4411,
+"source": "Pinky_Dinky_Doo"
+},
+{
+"answer": "Butt-Ugly Martians",
+"value": 2593,
+"source": "Butt-Ugly_Martians"
+},
+{
+"answer": "The Mysterious Cities of Gold",
+"value": 7950,
+"source": "The_Mysterious_Cities_of_Gold"
+},
+{
+"answer": "Blue's Room",
+"value": 4012,
+"source": "Blue's_Room"
+},
+{
+"answer": "Roundhouse",
+"value": 1522,
+"source": "Roundhouse_(TV_series)"
+},
+{
+"answer": "Maisy",
+"value": 4128,
+"source": "Maisy_(TV_series)"
+},
+{
+"answer": "Garfield and Friends",
+"value": 9617,
+"source": "Garfield_and_Friends"
+},
+{
+"answer": "Rubbadubbers",
+"value": 3789,
+"source": "Rubbadubbers"
+},
+{
+"answer": "Pelswick",
+"value": 2076,
+"source": "Pelswick"
+},
+{
+"answer": "Welcome Freshmen",
+"value": 1214,
+"source": "Welcome_Freshmen"
+},
+{
+"answer": "Iron Man: Armored Adventures",
+"value": 5191,
+"source": "Iron_Man:_Armored_Adventures"
+},
+{
+"answer": "Rupert",
+"value": 3801,
+"source": "Rupert_(TV_series)"
+},
+{
+"answer": "SNICK",
+"value": 3097,
+"source": "SNICK"
+},
+{
+"answer": "Olivia",
+"value": 3586,
+"source": "Olivia_(TV_series)"
+},
+{
+"answer": "Count Duckula",
+"value": 6722,
+"source": "Count_Duckula"
+},
+{
+"answer": "Pinwheel",
+"value": 5132,
+"source": "Pinwheel_(TV_series)"
+},
+{
+"answer": "Weinerville",
+"value": 1886,
+"source": "Weinerville"
+},
+{
+"answer": "Noah Knows Best",
+"value": 811,
+"source": "Noah_Knows_Best"
+},
+{
+"answer": "Dennis the Menace",
+"value": 6728,
+"source": "Dennis_the_Menace_(1959_TV_series)"
+},
+{
+"answer": "Heathcliff",
+"value": 5950,
+"source": "Heathcliff_(1984_TV_series)"
+},
+{
+"answer": "Brainsurge",
+"value": 1854,
+"source": "BrainSurge"
+},
+{
+"answer": "Beetlejuice",
+"value": 5565,
+"source": "Beetlejuice_(TV_series)"
+},
+{
+"answer": "The Nick Cannon Show",
+"value": 1138,
+"source": "The_Nick_Cannon_Show"
+},
+{
+"answer": "Finders Keepers",
+"value": 921,
+"source": "Finders_Keepers_(2024_British_TV_series)"
+},
+{
+"answer": "Speed Racer: The Next Generation",
+"value": 2693,
+"source": "Speed_Racer:_The_Next_Generation"
+},
+{
+"answer": "Get the Picture",
+"value": 971,
+"source": "Get_the_Picture_(game_show)"
+},
+{
+"answer": "Renford Rejects",
+"value": 1310,
+"source": "Renford_Rejects"
+},
+{
+"answer": "Yakkity Yak",
+"value": 2091,
+"source": "Yakkity_Yak"
+},
+{
+"answer": "Mr. Wizard's World",
+"value": 3143,
+"source": "Watch_Mr._Wizard"
+},
+{
+"answer": "Looney Tunes on Nickelodeon",
+"value": 4535,
+"source": "List_of_Looney_Tunes_television_series"
+},
+{
+"answer": "Today's Special",
+"value": 3181,
+"source": "Today's_Special"
+},
+{
+"answer": "Make the Grade",
+"value": 563,
+"source": "Make_the_Grade"
+},
+{
+"answer": "Think Fast",
+"value": 506,
+"source": "Think_Fast_(1989_game_show)"
+},
+{
+"answer": "Grimm's Fairy Tale Classics",
+"value": 3704,
+"source": "Grimm's_Fairy_Tale_Classics"
+},
+{
+"answer": "Skyland",
+"value": 1983,
+"source": "Skyland"
+},
+{
+"answer": "Maya the Bee",
+"value": 3113,
+"source": "Maya_the_Bee_(TV_series)"
+},
+{
+"answer": "South of Nowhere",
+"value": 2096,
+"source": "South_of_Nowhere"
+},
+{
+"answer": "Shuriken School",
+"value": 1905,
+"source": "Shuriken_School"
+},
+{
+"answer": "Edgar & Ellen",
+"value": 1575,
+"source": "Edgar_&_Ellen"
+},
+{
+"answer": "Sharon, Lois & Bram's Elephant Show",
+"value": 2599,
+"source": "The_Elephant_Show"
+},
+{
+"answer": "Three Delivery",
+"value": 1276,
+"source": "Animation_Collective"
+},
+{
+"answer": "Sniz & Fondue",
+"value": 1162,
+"source": "Sniz_&_Fondue"
+},
+{
+"answer": "You're On!",
+"value": 404,
+"source": "You're_On!"
+},
+{
+"answer": "Corneil & Bernie",
+"value": 1837,
+"source": "Watch_My_Chops!"
+},
+{
+"answer": "Papa Beaver's Storytime",
+"value": 868,
+"source": "Papa_Beaver's_Storytime"
+},
+{
+"answer": "Radio Free Roscoe",
+"value": 1840,
+"source": "Radio_Free_Roscoe"
+},
+{
+"answer": "U to U",
+"value": 221,
+"source": "U_to_U"
+},
+{
+"answer": "The Off-Beats",
+"value": 900,
+"source": "The_Off-Beats"
+},
+{
+"answer": "Bananaman",
+"value": 2391,
+"source": "Bananaman_(TV_series)"
+},
+{
+"answer": "Belle and Sebastian",
+"value": 1940,
+"source": "Belle_and_Sebastian_(Japanese_TV_series)"
+},
+{
+"answer": "Ricky Sprocket: Showbiz Boy",
+"value": 818,
+"source": "Ricky_Sprocket:_Showbiz_Boy"
+},
+{
+"answer": "Beyond the Break",
+"value": 1039,
+"source": "Beyond_the_Break"
+},
+{
+"answer": "Genie in the House",
+"value": 982,
+"source": "Genie_in_the_House"
+},
+{
+"answer": "Noozles",
+"value": 1851,
+"source": "Noozles"
+},
+{
+"answer": "The Little Prince",
+"value": 1460,
+"source": "The_Little_Prince_(2010_TV_series)"
+},
+{
+"answer": "Adventures of the Little Koala",
+"value": 1721,
+"source": "Adventures_of_the_Little_Koala"
+},
+{
+"answer": "Girls v. Boys",
+"value": 540,
+"source": "Girls_v._Boys"
+},
+{
+"answer": "Hi Honey, I'm Home!",
+"value": 1918,
+"source": "Hi_Honey,_I'm_Home!"
+},
+{
+"answer": "The Littl' Bits",
+"value": 1094,
+"source": "The_Littl'_Bits"
+},
+{
+"answer": "Fred Penner's Place",
+"value": 953,
+"source": "Fred_Penner's_Place"
+},
+{
+"answer": "Scaredy Camp",
+"value": 442,
+"source": "Scaredy_Camp"
+},
+{
+"answer": "Nick Rocks",
+"value": 436,
+"source": "Nick_Rocks"
+},
+{
+"answer": "Dance on Sunset",
+"value": 278,
+"source": "Dance_on_Sunset"
+},
+{
+"answer": "Don't Just Sit There",
+"value": 414,
+"source": "Don't_Just_Sit_There!"
+},
+{
+"answer": "Nickelodeon Robot Wars",
+"value": 342,
+"source": "Nickelodeon_Robot_Wars"
+},
+{
+"answer": "Total Panic",
+"value": 359,
+"source": "Total_Panic"
+},
+{
+"answer": "Outta Here!",
+"value": 315,
+"source": "Outta_Here"
+},
+{
+"answer": "Kids Pick the President",
+"value": 669,
+"source": "Kids_Pick_the_President"
+},
+{
+"answer": "The Big Help",
+"value": 493,
+"source": "The_Big_Help"
+},
+{
+"answer": "Wild Side Show",
+"value": 287,
+"source": "Wild_Side_Show"
+},
+{
+"answer": "Launch Box",
+"value": 193,
+"source": "Nickelodeon_Launch_Box"
+}
+]
+}

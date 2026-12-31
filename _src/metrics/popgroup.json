@@ -1,0 +1,1256 @@
+{
+"question": "Name a boy band or girl group (any era)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Spice Girls",
+"value": 148180,
+"source": "Spice_Girls"
+},
+{
+"answer": "BTS",
+"value": 270915,
+"source": "BTS"
+},
+{
+"answer": "Backstreet Boys",
+"value": 99682,
+"source": "Backstreet_Boys"
+},
+{
+"answer": "The Jackson 5",
+"value": 159763,
+"source": "The_Jackson_5"
+},
+{
+"answer": "One Direction",
+"value": 100336,
+"source": "One_Direction"
+},
+{
+"answer": "NSYNC",
+"value": 79565,
+"source": "NSYNC"
+},
+{
+"answer": "New Kids on the Block",
+"value": 80407,
+"source": "New_Kids_on_the_Block"
+},
+{
+"answer": "Destiny's Child",
+"value": 68873,
+"source": "Destiny's_Child"
+},
+{
+"answer": "Blackpink",
+"value": 127439,
+"source": "Blackpink"
+},
+{
+"answer": "TLC",
+"value": 64252,
+"source": "TLC_(group)"
+},
+{
+"answer": "Jonas Brothers",
+"value": 60374,
+"source": "Jonas_Brothers"
+},
+{
+"answer": "The Monkees",
+"value": 71497,
+"source": "The_Monkees"
+},
+{
+"answer": "Hanson",
+"value": 48925,
+"source": "Hanson_(band)"
+},
+{
+"answer": "Pussycat Dolls",
+"value": 47273,
+"source": "The_Pussycat_Dolls"
+},
+{
+"answer": "Boyz II Men",
+"value": 42535,
+"source": "Boyz_II_Men"
+},
+{
+"answer": "5 Seconds of Summer",
+"value": 49679,
+"source": "5_Seconds_of_Summer"
+},
+{
+"answer": "The Supremes",
+"value": 41442,
+"source": "The_Supremes"
+},
+{
+"answer": "Westlife",
+"value": 64063,
+"source": "Westlife"
+},
+{
+"answer": "ABBA",
+"value": 181046,
+"source": "ABBA"
+},
+{
+"answer": "Little Mix",
+"value": 36852,
+"source": "Little_Mix"
+},
+{
+"answer": "Fifth Harmony",
+"value": 28149,
+"source": "Fifth_Harmony"
+},
+{
+"answer": "The Beach Boys",
+"value": 142132,
+"source": "The_Beach_Boys"
+},
+{
+"answer": "Bee Gees",
+"value": 133572,
+"source": "Bee_Gees"
+},
+{
+"answer": "En Vogue",
+"value": 28373,
+"source": "En_Vogue"
+},
+{
+"answer": "Take That",
+"value": 51765,
+"source": "Take_That"
+},
+{
+"answer": "New Edition",
+"value": 27013,
+"source": "New_Edition"
+},
+{
+"answer": "Salt-N-Pepa",
+"value": 26292,
+"source": "Salt-N-Pepa"
+},
+{
+"answer": "Wilson Phillips",
+"value": 51483,
+"source": "Wilson_Phillips"
+},
+{
+"answer": "The Temptations",
+"value": 52401,
+"source": "The_Temptations"
+},
+{
+"answer": "S Club 7",
+"value": 46155,
+"source": "S_Club"
+},
+{
+"answer": "The Bangles",
+"value": 49360,
+"source": "The_Bangles"
+},
+{
+"answer": "The Ronettes",
+"value": 49556,
+"source": "The_Ronettes"
+},
+{
+"answer": "LE SSERAFIM",
+"value": 60771,
+"source": "Le_Sserafim"
+},
+{
+"answer": "aespa",
+"value": 59114,
+"source": "Aespa"
+},
+{
+"answer": "Big Bang",
+"value": 72937,
+"source": "Big_Bang"
+},
+{
+"answer": "Wham!",
+"value": 48326,
+"source": "Wham!"
+},
+{
+"answer": "LFO",
+"value": 23345,
+"source": "LFO_(American_band)"
+},
+{
+"answer": "The Go-Go's",
+"value": 34572,
+"source": "The_Go-Go's"
+},
+{
+"answer": "Big Time Rush",
+"value": 21187,
+"source": "Big_Time_Rush_(group)"
+},
+{
+"answer": "98 Degrees",
+"value": 17099,
+"source": "98_Degrees"
+},
+{
+"answer": "ATEEZ",
+"value": 53815,
+"source": "Ateez"
+},
+{
+"answer": "Total",
+"value": null,
+"source": null
+},
+{
+"answer": "ENHYPEN",
+"value": 50119,
+"source": "Enhypen"
+},
+{
+"answer": "Dream",
+"value": 21353,
+"source": "Dream"
+},
+{
+"answer": "Xscape",
+"value": 23442,
+"source": "Xscape_(album)"
+},
+{
+"answer": "Bay City Rollers",
+"value": 27572,
+"source": "Bay_City_Rollers"
+},
+{
+"answer": "The Osmonds",
+"value": 26897,
+"source": "The_Osmonds"
+},
+{
+"answer": "BABYMONSTER",
+"value": 44141,
+"source": "Babymonster"
+},
+{
+"answer": "IVE",
+"value": 32901,
+"source": "Ive_(group)"
+},
+{
+"answer": "Menudo",
+"value": 17954,
+"source": "Menudo_(group)"
+},
+{
+"answer": "The Pointer Sisters",
+"value": 26005,
+"source": "The_Pointer_Sisters"
+},
+{
+"answer": "The Partridge Family",
+"value": 25394,
+"source": "The_Partridge_Family"
+},
+{
+"answer": "Jodeci",
+"value": 17985,
+"source": "Jodeci"
+},
+{
+"answer": "The Four Seasons",
+"value": 122161,
+"source": "The_Four_Seasons_(TV_series)"
+},
+{
+"answer": "The Wanted",
+"value": 18232,
+"source": "The_Wanted"
+},
+{
+"answer": "O-Town",
+"value": 13345,
+"source": "O-Town"
+},
+{
+"answer": "TXT",
+"value": 28381,
+"source": "Tomorrow_X_Together"
+},
+{
+"answer": "Red Velvet",
+"value": 23741,
+"source": "Red_Velvet_(group)"
+},
+{
+"answer": "SWV",
+"value": 14542,
+"source": "SWV"
+},
+{
+"answer": "(G)I-DLE",
+"value": 24809,
+"source": "I-dle"
+},
+{
+"answer": "Cleopatra",
+"value": 648344,
+"source": "Cleopatra"
+},
+{
+"answer": "The Four Tops",
+"value": 18234,
+"source": "Four_Tops"
+},
+{
+"answer": "FLO",
+"value": 23492,
+"source": "Flo_(group)"
+},
+{
+"answer": "Bell Biv DeVoe",
+"value": 13232,
+"source": "Bell_Biv_DeVoe"
+},
+{
+"answer": "Dru Hill",
+"value": 13470,
+"source": "Dru_Hill"
+},
+{
+"answer": "ITZY",
+"value": 17999,
+"source": "Itzy"
+},
+{
+"answer": "XG",
+"value": 20391,
+"source": "XG_(group)"
+},
+{
+"answer": "B2K",
+"value": 11362,
+"source": "B2K"
+},
+{
+"answer": "The Cheetah Girls",
+"value": 10752,
+"source": "The_Cheetah_Girls_(group)"
+},
+{
+"answer": "2PM",
+"value": 20851,
+"source": "2PM"
+},
+{
+"answer": "SHINee",
+"value": 18107,
+"source": "Shinee"
+},
+{
+"answer": "2NE1",
+"value": 16995,
+"source": "2NE1"
+},
+{
+"answer": "Next",
+"value": 25756,
+"source": "NeXT"
+},
+{
+"answer": "Jagged Edge",
+"value": 10890,
+"source": "Jagged_Edge_(film)"
+},
+{
+"answer": "Precious",
+"value": 49738,
+"source": "Precious_(film)"
+},
+{
+"answer": "Super Junior",
+"value": 16922,
+"source": "Super_Junior"
+},
+{
+"answer": "Color Me Badd",
+"value": 9619,
+"source": "Color_Me_Badd"
+},
+{
+"answer": "KARA",
+"value": 77266,
+"source": "Kara_(film)"
+},
+{
+"answer": "Wonder Girls",
+"value": 14223,
+"source": "Wonder_Girls"
+},
+{
+"answer": "3LW",
+"value": 9204,
+"source": "3LW"
+},
+{
+"answer": "All-4-One",
+"value": 9281,
+"source": "All-4-One"
+},
+{
+"answer": "702",
+"value": 9776,
+"source": "702_(group)"
+},
+{
+"answer": "Wanna One",
+"value": 16236,
+"source": "Wanna_One"
+},
+{
+"answer": "Mamamoo",
+"value": 13222,
+"source": "Mamamoo"
+},
+{
+"answer": "Dream Street",
+"value": 10730,
+"source": "Dream_Street"
+},
+{
+"answer": "Human Nature",
+"value": 22634,
+"source": "Human_Nature_(Michael_Jackson_song)"
+},
+{
+"answer": "Danity Kane",
+"value": 7804,
+"source": "Danity_Kane"
+},
+{
+"answer": "GOT7",
+"value": 14685,
+"source": "Got7"
+},
+{
+"answer": "112",
+"value": 8845,
+"source": "112_(band)"
+},
+{
+"answer": "911",
+"value": 16481,
+"source": "911_(emergency_telephone_number)"
+},
+{
+"answer": "McFly",
+"value": 16528,
+"source": "McFly"
+},
+{
+"answer": "Monsta X",
+"value": 12742,
+"source": "Monsta_X"
+},
+{
+"answer": "ILLIT",
+"value": 55792,
+"source": "Illit"
+},
+{
+"answer": "The Andrews Sisters",
+"value": 20520,
+"source": "The_Andrews_Sisters"
+},
+{
+"answer": "Busted",
+"value": 15052,
+"source": "Busted_(band)"
+},
+{
+"answer": "TVXQ",
+"value": 12731,
+"source": "TVXQ"
+},
+{
+"answer": "Guy",
+"value": 16194,
+"source": "Guy_(band)"
+},
+{
+"answer": "Jade",
+"value": 24016,
+"source": "Jade"
+},
+{
+"answer": "Blaque",
+"value": 7423,
+"source": "Blaque"
+},
+{
+"answer": "Katseye",
+"value": 396614,
+"source": "Katseye"
+},
+{
+"answer": "Hear'Say",
+"value": 9527,
+"source": "Hear'Say"
+},
+{
+"answer": "Natural",
+"value": null,
+"source": null
+},
+{
+"answer": "The Jets",
+"value": 13182,
+"source": "The_Jets_(Minnesota_band)"
+},
+{
+"answer": "The Platters",
+"value": 14705,
+"source": "The_Platters"
+},
+{
+"answer": "The Drifters",
+"value": 14686,
+"source": "The_Drifters"
+},
+{
+"answer": "Stray Kids",
+"value": 67049,
+"source": "Stray_Kids"
+},
+{
+"answer": "TWICE",
+"value": 60203,
+"source": "Twice"
+},
+{
+"answer": "NewJeans",
+"value": 56568,
+"source": "NewJeans"
+},
+{
+"answer": "ZEROBASEONE",
+"value": 23409,
+"source": "Zerobaseone"
+},
+{
+"answer": "Babymetal",
+"value": 44783,
+"source": "Babymetal"
+},
+{
+"answer": "IZ*ONE",
+"value": 28929,
+"source": "Iz*One"
+},
+{
+"answer": "Mindless Behavior",
+"value": 5468,
+"source": "Mindless_Behavior"
+},
+{
+"answer": "Bananarama",
+"value": 48742,
+"source": "Bananarama"
+},
+{
+"answer": "The Miracles",
+"value": 11113,
+"source": "The_Miracles"
+},
+{
+"answer": "Infinite",
+"value": 18250,
+"source": "Infinite_(film)"
+},
+{
+"answer": "The Three Degrees",
+"value": 12577,
+"source": "The_Three_Degrees"
+},
+{
+"answer": "The Vamps",
+"value": 8304,
+"source": "The_Vamps_(British_band)"
+},
+{
+"answer": "Seventeen",
+"value": 37429,
+"source": "Seventeen_(South_Korean_band)"
+},
+{
+"answer": "BBMak",
+"value": 3677,
+"source": "BBMak"
+},
+{
+"answer": "Girls' Generation",
+"value": 40450,
+"source": "Girls'_Generation"
+},
+{
+"answer": "Blackstreet",
+"value": 9234,
+"source": "Blackstreet"
+},
+{
+"answer": "Another Bad Creation",
+"value": 3682,
+"source": "Another_Bad_Creation"
+},
+{
+"answer": "Brownstone",
+"value": 12715,
+"source": "Brownstone"
+},
+{
+"answer": "I.O.I",
+"value": 22410,
+"source": "I.O.I"
+},
+{
+"answer": "Dreamcatcher",
+"value": 18282,
+"source": "Dreamcatcher_(2003_film)"
+},
+{
+"answer": "The Shangri-Las",
+"value": 10627,
+"source": "The_Shangri-Las"
+},
+{
+"answer": "EXO",
+"value": 27704,
+"source": "Exo"
+},
+{
+"answer": "Sugababes",
+"value": 40180,
+"source": "Sugababes"
+},
+{
+"answer": "The Moffatts",
+"value": 6864,
+"source": "The_Moffatts"
+},
+{
+"answer": "The Shirelles",
+"value": 9505,
+"source": "The_Shirelles"
+},
+{
+"answer": "Pretty Ricky",
+"value": 8758,
+"source": "Pretty_Ricky"
+},
+{
+"answer": "a1",
+"value": 7114,
+"source": "A1_(group)"
+},
+{
+"answer": "NCT",
+"value": 25492,
+"source": "NCT_(group)"
+},
+{
+"answer": "Boyzone",
+"value": 30626,
+"source": "Boyzone"
+},
+{
+"answer": "The Chordettes",
+"value": 9484,
+"source": "The_Chordettes"
+},
+{
+"answer": "Take 5",
+"value": 6383,
+"source": "Take_5_(band)"
+},
+{
+"answer": "RIIZE",
+"value": 12705,
+"source": "Riize"
+},
+{
+"answer": "Liberty X",
+"value": 10880,
+"source": "Liberty_X"
+},
+{
+"answer": "NMIXX",
+"value": 15552,
+"source": "Nmixx"
+},
+{
+"answer": "Immature",
+"value": 1559,
+"source": "ImMature"
+},
+{
+"answer": "Haim",
+"value": 29628,
+"source": "Haim_(band)"
+},
+{
+"answer": "AKB48",
+"value": 17582,
+"source": "AKB48"
+},
+{
+"answer": "Union J",
+"value": 4888,
+"source": "Union_J"
+},
+{
+"answer": "Girls Aloud",
+"value": 26194,
+"source": "Girls_Aloud"
+},
+{
+"answer": "Mint Condition",
+"value": 6833,
+"source": "Mint_Condition"
+},
+{
+"answer": "f(x)",
+"value": 13249,
+"source": "F(x)_(group)"
+},
+{
+"answer": "The Crystals",
+"value": 7617,
+"source": "The_Crystals"
+},
+{
+"answer": "BoyNextDoor",
+"value": 11671,
+"source": "BoyNextDoor"
+},
+{
+"answer": "Blue",
+"value": 26882,
+"source": "Blue"
+},
+{
+"answer": "Steps",
+"value": 24182,
+"source": "Steps_(film)"
+},
+{
+"answer": "BINI",
+"value": 18069,
+"source": "Bini_(group)"
+},
+{
+"answer": "Eternal",
+"value": 9909,
+"source": "Eternal_(group)"
+},
+{
+"answer": "The McGuire Sisters",
+"value": 8164,
+"source": "The_McGuire_Sisters"
+},
+{
+"answer": "SB19",
+"value": 17664,
+"source": "SB19"
+},
+{
+"answer": "Seduction",
+"value": 8513,
+"source": "Seduction"
+},
+{
+"answer": "Martha and the Vandellas",
+"value": 7453,
+"source": "Martha_and_the_Vandellas"
+},
+{
+"answer": "LOONA",
+"value": 14448,
+"source": "Loona"
+},
+{
+"answer": "VIP",
+"value": null,
+"source": null
+},
+{
+"answer": "Plus One",
+"value": 4237,
+"source": "Plus_One_(2019_film)"
+},
+{
+"answer": "T-ara",
+"value": 12333,
+"source": "T-ara"
+},
+{
+"answer": "LaBelle",
+"value": 7576,
+"source": "Labelle"
+},
+{
+"answer": "Treasure",
+"value": 10763,
+"source": "Treasure_(band)"
+},
+{
+"answer": "Sister Sledge",
+"value": 17011,
+"source": "Sister_Sledge"
+},
+{
+"answer": "All Saints",
+"value": 23021,
+"source": "All_Saints_(group)"
+},
+{
+"answer": "Mis-Teeq",
+"value": 8755,
+"source": "Mis-Teeq"
+},
+{
+"answer": "Silk",
+"value": 25339,
+"source": "Silk"
+},
+{
+"answer": "Astro",
+"value": 10637,
+"source": "Astro_(South_Korean_band)"
+},
+{
+"answer": "Perfume",
+"value": 14682,
+"source": "Perfume_(novel)"
+},
+{
+"answer": "In Real Life",
+"value": 2888,
+"source": "Real_life"
+},
+{
+"answer": "iKON",
+"value": 9587,
+"source": "IKon"
+},
+{
+"answer": "The Marvelettes",
+"value": 5697,
+"source": "The_Marvelettes"
+},
+{
+"answer": "Another Level",
+"value": 3589,
+"source": "Another_Level_(group)"
+},
+{
+"answer": "Fromis_9",
+"value": 11694,
+"source": "Fromis_9"
+},
+{
+"answer": "Vanity 6",
+"value": 6402,
+"source": "Vanity_6"
+},
+{
+"answer": "The Emotions",
+"value": 5609,
+"source": "The_Emotions"
+},
+{
+"answer": "Apink",
+"value": 10437,
+"source": "Apink"
+},
+{
+"answer": "The Boyz",
+"value": 8660,
+"source": "The_Boyz_(South_Korean_band)"
+},
+{
+"answer": "Soul Decision",
+"value": 1988,
+"source": "SoulDecision"
+},
+{
+"answer": "Kep1er",
+"value": 10125,
+"source": "Kep1er"
+},
+{
+"answer": "Atomic Kitten",
+"value": 16071,
+"source": "Atomic_Kitten"
+},
+{
+"answer": "Allure",
+"value": 6341,
+"source": "Allure_(magazine)"
+},
+{
+"answer": "F4",
+"value": 12079,
+"source": "F4_(band)"
+},
+{
+"answer": "Mary Jane Girls",
+"value": 5394,
+"source": "Mary_Jane_Girls"
+},
+{
+"answer": "Troop",
+"value": 2565,
+"source": "Troop_(band)"
+},
+{
+"answer": "C-Note",
+"value": 1246,
+"source": "C-Note_(album)"
+},
+{
+"answer": "The Chiffons",
+"value": 3557,
+"source": "The_Chiffons"
+},
+{
+"answer": "Youngstown",
+"value": 903,
+"source": "Youngstown_(band)"
+},
+{
+"answer": "No Authority",
+"value": 483,
+"source": "No_Authority"
+},
+{
+"answer": "B5",
+"value": 2678,
+"source": "B5_(group)"
+},
+{
+"answer": "Az Yet",
+"value": 2871,
+"source": "Az_Yet"
+},
+{
+"answer": "BtoB",
+"value": 7130,
+"source": "BtoB_(band)"
+},
+{
+"answer": "Cosmic Girls",
+"value": null,
+"source": null
+},
+{
+"answer": "Play",
+"value": 13168,
+"source": "Play_(Ed_Sheeran_album)"
+},
+{
+"answer": "Klymaxx",
+"value": 3981,
+"source": "Klymaxx"
+},
+{
+"answer": "Day26",
+"value": 1943,
+"source": "Day26"
+},
+{
+"answer": "GFriend",
+"value": 7795,
+"source": "GFriend"
+},
+{
+"answer": "The Cover Girls",
+"value": 3449,
+"source": "The_Cover_Girls"
+},
+{
+"answer": "Zhane",
+"value": 3724,
+"source": "Zhané"
+},
+{
+"answer": "AOA",
+"value": 7023,
+"source": "AOA_(group)"
+},
+{
+"answer": "Winner",
+"value": 5542,
+"source": "Winner_(band)"
+},
+{
+"answer": "B*Witched",
+"value": 11889,
+"source": "B*Witched"
+},
+{
+"answer": "Honeyz",
+"value": 3473,
+"source": "Honeyz"
+},
+{
+"answer": "SISTAR",
+"value": 6022,
+"source": "Sistar"
+},
+{
+"answer": "Oh My Girl",
+"value": 6675,
+"source": "Oh_My_Girl"
+},
+{
+"answer": "After School",
+"value": 7642,
+"source": "After_School_(group)"
+},
+{
+"answer": "Aly & AJ",
+"value": 12557,
+"source": "Aly_&_AJ"
+},
+{
+"answer": "STAYC",
+"value": 6810,
+"source": "STAYC"
+},
+{
+"answer": "East 17",
+"value": 13052,
+"source": "East_17"
+},
+{
+"answer": "JLS",
+"value": 11853,
+"source": "JLS"
+},
+{
+"answer": "Sweet Sensation",
+"value": 2043,
+"source": "Sweet_Sensation_(group)"
+},
+{
+"answer": "EXID",
+"value": 6178,
+"source": "EXID"
+},
+{
+"answer": "Bardot",
+"value": 3190,
+"source": "Bardot_(Australian_band)"
+},
+{
+"answer": "Block B",
+"value": 4678,
+"source": "Block_B"
+},
+{
+"answer": "Tony! Toni! Toné!",
+"value": 11923,
+"source": "Tony!_Toni!_Toné!"
+},
+{
+"answer": "Expose",
+"value": 8436,
+"source": "Exposé_(group)"
+},
+{
+"answer": "Prozzak",
+"value": 3053,
+"source": "Prozzäk"
+},
+{
+"answer": "Girlicious",
+"value": 3147,
+"source": "Girlicious"
+},
+{
+"answer": "Changing Faces",
+"value": 2148,
+"source": "Changing_Faces_(group)"
+},
+{
+"answer": "Miss A",
+"value": 6554,
+"source": "Miss_A"
+},
+{
+"answer": "The Saturdays",
+"value": 10838,
+"source": "The_Saturdays"
+},
+{
+"answer": "Company B",
+"value": 955,
+"source": "Company_B_(band)"
+},
+{
+"answer": "VIXX",
+"value": 3915,
+"source": "VIXX"
+},
+{
+"answer": "Paradiso Girls",
+"value": 2896,
+"source": "Paradiso_Girls"
+},
+{
+"answer": "Bros",
+"value": 10893,
+"source": "Bros"
+},
+{
+"answer": "Arashi",
+"value": 6342,
+"source": "Arashi"
+},
+{
+"answer": "Why Don't We",
+"value": 8508,
+"source": "Why_Don't_We"
+},
+{
+"answer": "A*Teens",
+"value": 8924,
+"source": "A-Teens"
+},
+{
+"answer": "b4-4",
+"value": 1834,
+"source": "B4-4"
+},
+{
+"answer": "Morning Musume",
+"value": 4757,
+"source": "Morning_Musume"
+},
+{
+"answer": "B1A4",
+"value": 2885,
+"source": "B1A4"
+},
+{
+"answer": "Sugar Jones",
+"value": 774,
+"source": "Sugar_Jones"
+},
+{
+"answer": "Scandal'us",
+"value": 337,
+"source": "Scandal'us"
+},
+{
+"answer": "Snow Man",
+"value": 5034,
+"source": "Snow_Man"
+},
+{
+"answer": "Citizen Queen",
+"value": 1032,
+"source": "Citizen_Queen"
+},
+{
+"answer": "SMAP",
+"value": 3876,
+"source": "SMAP"
+},
+{
+"answer": "Five",
+"value": null,
+"source": null
+},
+{
+"answer": "BGYO",
+"value": 4162,
+"source": "BGYO"
+},
+{
+"answer": "Now United",
+"value": 3885,
+"source": "Now_United"
+},
+{
+"answer": "Hi-5",
+"value": 6988,
+"source": "Hi-Five"
+},
+{
+"answer": "Weki Meki",
+"value": 2480,
+"source": "Weki_Meki"
+},
+{
+"answer": "CNCO",
+"value": 4392,
+"source": "CNCO"
+},
+{
+"answer": "No Secrets",
+"value": 3926,
+"source": "No_Secrets_(Carly_Simon_album)"
+},
+{
+"answer": "SixTONES",
+"value": 2419,
+"source": "SixTones"
+},
+{
+"answer": "H-Town",
+"value": 5955,
+"source": "H-Town_(group)"
+},
+{
+"answer": "King & Prince",
+"value": 1620,
+"source": "King_&_Prince"
+},
+{
+"answer": "Soul for Real",
+"value": 5426,
+"source": "Soul_for_Real"
+},
+{
+"answer": "Eden's Crush",
+"value": 2772,
+"source": "Eden's_Crush"
+},
+{
+"answer": "2gether",
+"value": 4495,
+"source": "2gether_(band)"
+},
+{
+"answer": "PrettyMuch",
+"value": 2200,
+"source": "PrettyMuch"
+},
+{
+"answer": "Shai",
+"value": 3054,
+"source": "Shai_(group)"
+}
+]
+}

@@ -1,0 +1,1586 @@
+{
+"question": "Name a famous mountain or mountain range",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Mount Everest",
+"value": 206607,
+"source": "Mount_Everest"
+},
+{
+"answer": "Appalachian Mountains",
+"value": 74154,
+"source": "Appalachian_Mountains"
+},
+{
+"answer": "Mount Rushmore",
+"value": 91079,
+"source": "Mount_Rushmore"
+},
+{
+"answer": "Mount St. Helens",
+"value": 99298,
+"source": "Mount_St._Helens"
+},
+{
+"answer": "Mount Kilimanjaro",
+"value": 65570,
+"source": "Mount_Kilimanjaro"
+},
+{
+"answer": "Himalayas",
+"value": 60405,
+"source": "Himalayas"
+},
+{
+"answer": "K2",
+"value": 110323,
+"source": "K2"
+},
+{
+"answer": "Rocky Mountains",
+"value": 43849,
+"source": "Rocky_Mountains"
+},
+{
+"answer": "Mount Fuji",
+"value": 58407,
+"source": "Mount_Fuji"
+},
+{
+"answer": "Denali (Mount McKinley)",
+"value": 69541,
+"source": "Denali"
+},
+{
+"answer": "Mount Vesuvius",
+"value": 68718,
+"source": "Mount_Vesuvius"
+},
+{
+"answer": "Alps",
+"value": 35946,
+"source": "Alps"
+},
+{
+"answer": "Mount Rainier",
+"value": 52792,
+"source": "Mount_Rainier"
+},
+{
+"answer": "Mount Olympus",
+"value": 39696,
+"source": "Mount_Olympus"
+},
+{
+"answer": "Andes",
+"value": 32676,
+"source": "Andes"
+},
+{
+"answer": "Mount Etna",
+"value": 43289,
+"source": "Mount_Etna"
+},
+{
+"answer": "Ozarks",
+"value": 46434,
+"source": "Ozarks"
+},
+{
+"answer": "Matterhorn",
+"value": 33412,
+"source": "Matterhorn"
+},
+{
+"answer": "Blue Ridge Mountains",
+"value": 24995,
+"source": "Blue_Ridge_Mountains"
+},
+{
+"answer": "Sierra Nevada",
+"value": 28770,
+"source": "Sierra_Nevada"
+},
+{
+"answer": "Mount Whitney",
+"value": 31439,
+"source": "Mount_Whitney"
+},
+{
+"answer": "Great Smoky Mountains",
+"value": 19527,
+"source": "Great_Smoky_Mountains"
+},
+{
+"answer": "Mount Sinai",
+"value": 27418,
+"source": "Mount_Sinai"
+},
+{
+"answer": "Mont Blanc",
+"value": 41180,
+"source": "Mont_Blanc"
+},
+{
+"answer": "Catskills",
+"value": 24152,
+"source": "Catskill_Mountains"
+},
+{
+"answer": "Cascades",
+"value": 21064,
+"source": "Cascade_Range"
+},
+{
+"answer": "Pikes Peak",
+"value": 19733,
+"source": "Pikes_Peak"
+},
+{
+"answer": "Adirondacks",
+"value": 21132,
+"source": "Adirondack_Mountains"
+},
+{
+"answer": "Krakatoa",
+"value": 38578,
+"source": "Krakatoa"
+},
+{
+"answer": "Mount Washington",
+"value": 19276,
+"source": "Mount_Washington"
+},
+{
+"answer": "El Capitan",
+"value": 24255,
+"source": "El_Capitan"
+},
+{
+"answer": "Mauna Kea",
+"value": 30914,
+"source": "Mauna_Kea"
+},
+{
+"answer": "Stone Mountain",
+"value": 20958,
+"source": "Stone_Mountain"
+},
+{
+"answer": "Mount Ararat",
+"value": 31179,
+"source": "Mount_Ararat"
+},
+{
+"answer": "Mount Shasta",
+"value": 19753,
+"source": "Mount_Shasta"
+},
+{
+"answer": "Mount Hood",
+"value": 16968,
+"source": "Mount_Hood"
+},
+{
+"answer": "Ural Mountains",
+"value": 27601,
+"source": "Ural_Mountains"
+},
+{
+"answer": "Devils Tower",
+"value": 29612,
+"source": "Devils_Tower"
+},
+{
+"answer": "Pyrenees",
+"value": 25332,
+"source": "Pyrenees"
+},
+{
+"answer": "Poconos",
+"value": 16215,
+"source": "Pocono_Mountains"
+},
+{
+"answer": "Mauna Loa",
+"value": 20947,
+"source": "Mauna_Loa"
+},
+{
+"answer": "Atlas Mountains",
+"value": 20669,
+"source": "Atlas_Mountains"
+},
+{
+"answer": "Kilauea",
+"value": 18179,
+"source": "Kīlauea"
+},
+{
+"answer": "Half Dome",
+"value": 13731,
+"source": "Half_Dome"
+},
+{
+"answer": "Rock of Gibraltar",
+"value": 19264,
+"source": "Rock_of_Gibraltar"
+},
+{
+"answer": "Mount Mitchell",
+"value": 14069,
+"source": "Mount_Mitchell"
+},
+{
+"answer": "Aconcagua",
+"value": 34653,
+"source": "Aconcagua"
+},
+{
+"answer": "Black Hills",
+"value": 14878,
+"source": "Black_Hills"
+},
+{
+"answer": "Dolomites",
+"value": 42287,
+"source": "Dolomites"
+},
+{
+"answer": "Carpathians",
+"value": 32888,
+"source": "Carpathian_Mountains"
+},
+{
+"answer": "Scottish Highlands",
+"value": 34126,
+"source": "Scottish_Highlands"
+},
+{
+"answer": "Kangchenjunga",
+"value": 35850,
+"source": "Kangchenjunga"
+},
+{
+"answer": "Table Mountain",
+"value": 11784,
+"source": "Table_Mountain"
+},
+{
+"answer": "Diamond Head",
+"value": 10862,
+"source": "Diamond_Head_(British_band)"
+},
+{
+"answer": "Ben Nevis",
+"value": 26248,
+"source": "Ben_Nevis"
+},
+{
+"answer": "Mount Elbrus",
+"value": 25568,
+"source": "Mount_Elbrus"
+},
+{
+"answer": "Annapurna",
+"value": 31673,
+"source": "Annapurna"
+},
+{
+"answer": "Mount Athos",
+"value": 27410,
+"source": "Mount_Athos"
+},
+{
+"answer": "Clingmans Dome",
+"value": 8558,
+"source": "Kuwohi"
+},
+{
+"answer": "Chimborazo",
+"value": 17338,
+"source": "Chimborazo"
+},
+{
+"answer": "Balkans",
+"value": 93703,
+"source": "Balkans"
+},
+{
+"answer": "Mount Kailash",
+"value": 48693,
+"source": "Mount_Kailash"
+},
+{
+"answer": "Three Sisters",
+"value": 13805,
+"source": "Three_Sisters_(agriculture)"
+},
+{
+"answer": "Grand Tetons",
+"value": 6925,
+"source": "Teton_Range"
+},
+{
+"answer": "Caucasus Mountains",
+"value": 17697,
+"source": "Caucasus_Mountains"
+},
+{
+"answer": "Karakoram",
+"value": 23650,
+"source": "Karakoram"
+},
+{
+"answer": "Hindu Kush",
+"value": 23314,
+"source": "Hindu_Kush"
+},
+{
+"answer": "Nanga Parbat",
+"value": 24662,
+"source": "Nanga_Parbat"
+},
+{
+"answer": "Mount Baker",
+"value": 9617,
+"source": "Mount_Baker"
+},
+{
+"answer": "Mount Elbert",
+"value": 10582,
+"source": "Mount_Elbert"
+},
+{
+"answer": "Alleghenies",
+"value": 7502,
+"source": "Allegheny_Mountains"
+},
+{
+"answer": "Mount Logan",
+"value": 11284,
+"source": "Mount_Logan"
+},
+{
+"answer": "Berkshires",
+"value": 7740,
+"source": "Berkshires"
+},
+{
+"answer": "Mount Zion",
+"value": 15658,
+"source": "Mount_Zion"
+},
+{
+"answer": "Mount Snowdon",
+"value": 14322,
+"source": "Snowdon"
+},
+{
+"answer": "Eiger",
+"value": 12302,
+"source": "Eiger"
+},
+{
+"answer": "Mount Katahdin",
+"value": 7535,
+"source": "Katahdin"
+},
+{
+"answer": "Scafell Pike",
+"value": 13572,
+"source": "Scafell_Pike"
+},
+{
+"answer": "Black Forest",
+"value": 31143,
+"source": "Black_Forest"
+},
+{
+"answer": "Pamir Mountains",
+"value": 15874,
+"source": "Pamir_Mountains"
+},
+{
+"answer": "Apennines",
+"value": 12053,
+"source": "Apennine_Mountains"
+},
+{
+"answer": "Mount Kosciuszko",
+"value": 16554,
+"source": "Mount_Kosciuszko"
+},
+{
+"answer": "Lhotse",
+"value": 15114,
+"source": "Lhotse"
+},
+{
+"answer": "Zagros Mountains",
+"value": 15047,
+"source": "Zagros_Mountains"
+},
+{
+"answer": "Mount Hermon",
+"value": 13479,
+"source": "Mount_Hermon"
+},
+{
+"answer": "Popocatepetl",
+"value": 9623,
+"source": "Popocatépetl"
+},
+{
+"answer": "Broad Peak",
+"value": 18491,
+"source": "Broad_Peak"
+},
+{
+"answer": "Puncak Jaya",
+"value": 16233,
+"source": "Puncak_Jaya"
+},
+{
+"answer": "Zugspitze",
+"value": 10026,
+"source": "Zugspitze"
+},
+{
+"answer": "Mount of Olives",
+"value": 11905,
+"source": "Mount_of_Olives"
+},
+{
+"answer": "Mount Pinatubo",
+"value": 14471,
+"source": "Mount_Pinatubo"
+},
+{
+"answer": "Mount Erebus",
+"value": 15492,
+"source": "Mount_Erebus"
+},
+{
+"answer": "Mount Mayon",
+"value": 14431,
+"source": "Mayon"
+},
+{
+"answer": "Mount Adams",
+"value": 6188,
+"source": "Mount_Adams_(Washington)"
+},
+{
+"answer": "Sugarloaf Mountain",
+"value": 6229,
+"source": "Sugarloaf_Mountain"
+},
+{
+"answer": "Drakensberg",
+"value": 10376,
+"source": "Drakensberg"
+},
+{
+"answer": "Tian Shan",
+"value": 16588,
+"source": "Tian_Shan"
+},
+{
+"answer": "Cotopaxi",
+"value": 8305,
+"source": "Cotopaxi"
+},
+{
+"answer": "Mount Paektu",
+"value": 12376,
+"source": "Mount_Paektu"
+},
+{
+"answer": "Mount Royal",
+"value": 7865,
+"source": "Mount_Royal"
+},
+{
+"answer": "San Gabriel Mountains",
+"value": 7085,
+"source": "San_Gabriel_Mountains"
+},
+{
+"answer": "Mount Carmel",
+"value": 10179,
+"source": "Mount_Carmel"
+},
+{
+"answer": "Mount Roraima",
+"value": 8227,
+"source": "Mount_Roraima"
+},
+{
+"answer": "White Mountains",
+"value": 5003,
+"source": "White_Mountains_(New_England)"
+},
+{
+"answer": "Vinson Massif",
+"value": 13132,
+"source": "Vinson_Massif"
+},
+{
+"answer": "Uluru",
+"value": 38332,
+"source": "Uluru"
+},
+{
+"answer": "Lassen Peak",
+"value": 6873,
+"source": "Lassen_Peak"
+},
+{
+"answer": "Wasatch Range",
+"value": 5943,
+"source": "Wasatch_Range"
+},
+{
+"answer": "Ouachita Mountains",
+"value": 7334,
+"source": "Ouachita_Mountains"
+},
+{
+"answer": "Mount Kenya",
+"value": 8830,
+"source": "Mount_Kenya"
+},
+{
+"answer": "Mount Cook (Aoraki)",
+"value": 11146,
+"source": "Aoraki_/_Mount_Cook"
+},
+{
+"answer": "Mount Kinabalu",
+"value": 9971,
+"source": "Mount_Kinabalu"
+},
+{
+"answer": "Sangre de Cristo Mountains",
+"value": 5445,
+"source": "Sangre_de_Cristo_Mountains"
+},
+{
+"answer": "Altai",
+"value": 13067,
+"source": "Altai_Mountains"
+},
+{
+"answer": "Teide",
+"value": 16360,
+"source": "Teide"
+},
+{
+"answer": "Cho Oyu",
+"value": 10664,
+"source": "Cho_Oyu"
+},
+{
+"answer": "Mount Marcy",
+"value": 5111,
+"source": "Mount_Marcy"
+},
+{
+"answer": "Nanda Devi",
+"value": 11385,
+"source": "Nanda_Devi"
+},
+{
+"answer": "Manaslu",
+"value": 10064,
+"source": "Manaslu"
+},
+{
+"answer": "Lookout Mountain",
+"value": 4566,
+"source": "Lookout_Mountain"
+},
+{
+"answer": "Mount Stromboli",
+"value": 15996,
+"source": "Stromboli"
+},
+{
+"answer": "Fitz Roy",
+"value": 6091,
+"source": "Fitz_Roy"
+},
+{
+"answer": "Mount Nebo",
+"value": 7440,
+"source": "Mount_Nebo"
+},
+{
+"answer": "Mount Tambora",
+"value": 15761,
+"source": "Mount_Tambora"
+},
+{
+"answer": "Mount Evans (Mount Blue Sky)",
+"value": 4874,
+"source": "Mount_Blue_Sky"
+},
+{
+"answer": "Great Dividing Range",
+"value": 8289,
+"source": "Great_Dividing_Range"
+},
+{
+"answer": "Mount Robson",
+"value": 5252,
+"source": "Mount_Robson"
+},
+{
+"answer": "Jungfrau",
+"value": 5886,
+"source": "Jungfrau"
+},
+{
+"answer": "Blue Mountains",
+"value": 8162,
+"source": "Blue_Mountains_(New_South_Wales)"
+},
+{
+"answer": "Santa Monica Mountains",
+"value": 4651,
+"source": "Santa_Monica_Mountains"
+},
+{
+"answer": "Dhaulagiri",
+"value": 8250,
+"source": "Dhaulagiri"
+},
+{
+"answer": "Makalu",
+"value": 7909,
+"source": "Makalu"
+},
+{
+"answer": "Guadalupe Peak",
+"value": 5126,
+"source": "Guadalupe_Peak"
+},
+{
+"answer": "Kunlun",
+"value": 8493,
+"source": "Kunlun_Mountains"
+},
+{
+"answer": "Mount Monadnock",
+"value": 4162,
+"source": "Mount_Monadnock"
+},
+{
+"answer": "Huangshan",
+"value": 7085,
+"source": "Huangshan"
+},
+{
+"answer": "Tatras",
+"value": 9382,
+"source": "Tatra_Mountains"
+},
+{
+"answer": "Machapuchare",
+"value": 7853,
+"source": "Machapuchare"
+},
+{
+"answer": "Eyjafjallajökull",
+"value": 11082,
+"source": "Eyjafjallajökull"
+},
+{
+"answer": "Olympic Mountains",
+"value": 4225,
+"source": "Olympic_Mountains"
+},
+{
+"answer": "Mount Rogers",
+"value": 2620,
+"source": "Mount_Rogers"
+},
+{
+"answer": "Longs Peak",
+"value": 3705,
+"source": "Longs_Peak"
+},
+{
+"answer": "Vosges",
+"value": 8389,
+"source": "Vosges"
+},
+{
+"answer": "Taurus Mountains",
+"value": 7899,
+"source": "Taurus_Mountains"
+},
+{
+"answer": "Ama Dablam",
+"value": 7363,
+"source": "Ama_Dablam"
+},
+{
+"answer": "Superstition Mountains",
+"value": 3730,
+"source": "Superstition_Mountains"
+},
+{
+"answer": "Mount Damavand",
+"value": 7823,
+"source": "Mount_Damavand"
+},
+{
+"answer": "Zhangjiajie",
+"value": 12197,
+"source": "Zhangjiajie"
+},
+{
+"answer": "Mammoth Mountain",
+"value": 3179,
+"source": "Mammoth_Mountain"
+},
+{
+"answer": "Shishapangma",
+"value": 7017,
+"source": "Shishapangma"
+},
+{
+"answer": "Green Mountains",
+"value": 2567,
+"source": "Green_Mountains"
+},
+{
+"answer": "Jura",
+"value": 7916,
+"source": "Jura_Mountains"
+},
+{
+"answer": "Rwenzori Mountains",
+"value": 5219,
+"source": "Rwenzori_Mountains"
+},
+{
+"answer": "Cadillac Mountain",
+"value": 3053,
+"source": "Cadillac_Mountain"
+},
+{
+"answer": "Maroon Bells",
+"value": 3191,
+"source": "Maroon_Bells"
+},
+{
+"answer": "Grandfather Mountain",
+"value": 2134,
+"source": "Grandfather_Mountain"
+},
+{
+"answer": "Laurentian Mountains",
+"value": 3671,
+"source": "Laurentian_Mountains"
+},
+{
+"answer": "Aïr",
+"value": 42360,
+"source": "Air_(2023_American_film)"
+},
+{
+"answer": "Trollveggen",
+"value": 8288,
+"source": "Troll_Wall"
+},
+{
+"answer": "Sandia Mountains",
+"value": 3094,
+"source": "Sandia_Mountains"
+},
+{
+"answer": "Alaska Range",
+"value": 3239,
+"source": "Alaska_Range"
+},
+{
+"answer": "Sakurajima",
+"value": 8307,
+"source": "Sakurajima"
+},
+{
+"answer": "Olympus Mons",
+"value": 55299,
+"source": "Olympus_Mons"
+},
+{
+"answer": "Spruce Knob",
+"value": 2687,
+"source": "Spruce_Mountain_(West_Virginia)"
+},
+{
+"answer": "Brooks Range",
+"value": 2935,
+"source": "Brooks_Range"
+},
+{
+"answer": "Mount Parnassus",
+"value": 5764,
+"source": "Mount_Parnassus"
+},
+{
+"answer": "Sierra Madre",
+"value": 3175,
+"source": "Sierra_Madre_(Philippines)"
+},
+{
+"answer": "Old Rag",
+"value": 1233,
+"source": "Old_Rag_Mountain"
+},
+{
+"answer": "Harz",
+"value": 5856,
+"source": "Harz"
+},
+{
+"answer": "Ojos del Salado",
+"value": 8847,
+"source": "Ojos_del_Salado"
+},
+{
+"answer": "Picos de Europa",
+"value": 6776,
+"source": "Picos_de_Europa"
+},
+{
+"answer": "Paricutín",
+"value": 9721,
+"source": "Parícutin"
+},
+{
+"answer": "Pico de Orizaba",
+"value": 9705,
+"source": "Pico_de_Orizaba"
+},
+{
+"answer": "Mount Bromo",
+"value": 7270,
+"source": "Mount_Bromo"
+},
+{
+"answer": "Jebel Musa",
+"value": 27418,
+"source": "Mount_Sinai"
+},
+{
+"answer": "Mount Charleston",
+"value": 2457,
+"source": "Mount_Charleston"
+},
+{
+"answer": "Camelback Mountain",
+"value": 1872,
+"source": "Camelback_Mountain"
+},
+{
+"answer": "Massanutten",
+"value": 941,
+"source": "Massanutten,_Virginia"
+},
+{
+"answer": "Alborz",
+"value": 4994,
+"source": "Alborz"
+},
+{
+"answer": "Grossglockner",
+"value": 5371,
+"source": "Grossglockner"
+},
+{
+"answer": "Massif Central",
+"value": 5336,
+"source": "Massif_Central"
+},
+{
+"answer": "Mont Ventoux",
+"value": 5286,
+"source": "Mont_Ventoux"
+},
+{
+"answer": "Mount Rinjani",
+"value": 6121,
+"source": "Mount_Rinjani"
+},
+{
+"answer": "Peaks of Otter",
+"value": 824,
+"source": "Peaks_of_Otter"
+},
+{
+"answer": "Shenandoah Mountain",
+"value": 696,
+"source": "Shenandoah_Mountain"
+},
+{
+"answer": "Mount Tai",
+"value": 6386,
+"source": "Mount_Tai"
+},
+{
+"answer": "Mount Tabor",
+"value": 4500,
+"source": "Mount_Tabor"
+},
+{
+"answer": "Calvary",
+"value": 21501,
+"source": "Calvary"
+},
+{
+"answer": "Mount Hua",
+"value": 6172,
+"source": "Mount_Hua"
+},
+{
+"answer": "McAfee Knob",
+"value": 656,
+"source": "McAfee_Knob"
+},
+{
+"answer": "Mount Apo",
+"value": 5361,
+"source": "Mount_Apo"
+},
+{
+"answer": "Cumberland Mountains",
+"value": 2069,
+"source": "Cumberland_Mountains"
+},
+{
+"answer": "Hallasan",
+"value": 5698,
+"source": "Hallasan"
+},
+{
+"answer": "Japanese Alps",
+"value": 5521,
+"source": "Japanese_Alps"
+},
+{
+"answer": "Mount Pelée",
+"value": 7526,
+"source": "Mount_Pelée"
+},
+{
+"answer": "Mount Mazama",
+"value": 7721,
+"source": "Mount_Mazama"
+},
+{
+"answer": "Mulhacén",
+"value": 4633,
+"source": "Mulhacén"
+},
+{
+"answer": "Mount Merapi",
+"value": 5058,
+"source": "Mount_Merapi"
+},
+{
+"answer": "Haleakala",
+"value": 5362,
+"source": "Haleakalā"
+},
+{
+"answer": "Bear Mountain",
+"value": 844,
+"source": "Bear_Mountain_(Hudson_Highlands)"
+},
+{
+"answer": "Mount Meru",
+"value": 12951,
+"source": "Mount_Meru"
+},
+{
+"answer": "Mount Agung",
+"value": 4957,
+"source": "Mount_Agung"
+},
+{
+"answer": "Cerro Torre",
+"value": 5491,
+"source": "Cerro_Torre"
+},
+{
+"answer": "Mount Taranaki",
+"value": 5246,
+"source": "Mount_Taranaki"
+},
+{
+"answer": "Galdhøpiggen",
+"value": 4342,
+"source": "Galdhøpiggen"
+},
+{
+"answer": "Jade Dragon Snow Mountain",
+"value": 5060,
+"source": "Jade_Dragon_Snow_Mountain"
+},
+{
+"answer": "Monte Rosa",
+"value": 4121,
+"source": "Monte_Rosa"
+},
+{
+"answer": "Mount Emei",
+"value": 4970,
+"source": "Mount_Emei"
+},
+{
+"answer": "Sudetes",
+"value": 3614,
+"source": "Sudetes"
+},
+{
+"answer": "Mount Baldy",
+"value": 922,
+"source": "Mount_Baldy_(Arizona)"
+},
+{
+"answer": "Ruapehu",
+"value": null,
+"source": null
+},
+{
+"answer": "Torres del Paine",
+"value": 1268,
+"source": "Cordillera_Paine"
+},
+{
+"answer": "Alpe d'Huez",
+"value": 3701,
+"source": "Alpe_d'Huez"
+},
+{
+"answer": "Mount Aso",
+"value": 4156,
+"source": "Mount_Aso"
+},
+{
+"answer": "Snowy Mountains",
+"value": 4618,
+"source": "Snowy_Mountains"
+},
+{
+"answer": "Southern Alps",
+"value": 4557,
+"source": "Southern_Alps"
+},
+{
+"answer": "Hekla",
+"value": 3566,
+"source": "Hekla"
+},
+{
+"answer": "Wudang",
+"value": 4186,
+"source": "Wudang_Mountains"
+},
+{
+"answer": "Jabal al-Nour",
+"value": 9991,
+"source": "Jabal_al-Nour"
+},
+{
+"answer": "Huascarán",
+"value": 4205,
+"source": "Huascarán"
+},
+{
+"answer": "Pindus",
+"value": 2445,
+"source": "Pindus"
+},
+{
+"answer": "Chiricahua",
+"value": 5372,
+"source": "Chiricahua"
+},
+{
+"answer": "Mount Gerizim",
+"value": 8654,
+"source": "Mount_Gerizim"
+},
+{
+"answer": "Mount Tamalpais",
+"value": 4488,
+"source": "Mount_Tamalpais"
+},
+{
+"answer": "Rila",
+"value": 2187,
+"source": "Rila"
+},
+{
+"answer": "Sierra Madre Occidental",
+"value": 6658,
+"source": "Sierra_Madre_Occidental"
+},
+{
+"answer": "Kebnekaise",
+"value": 2649,
+"source": "Kebnekaise"
+},
+{
+"answer": "Transantarctic Mountains",
+"value": 3303,
+"source": "Transantarctic_Mountains"
+},
+{
+"answer": "Gasherbrum",
+"value": 1290,
+"source": "Gasherbrum"
+},
+{
+"answer": "Mount Diablo",
+"value": 4187,
+"source": "Mount_Diablo"
+},
+{
+"answer": "Toubkal",
+"value": 7162,
+"source": "Toubkal"
+},
+{
+"answer": "Serra Da Estrela",
+"value": 2331,
+"source": "Serra_da_Estrela"
+},
+{
+"answer": "Humphreys Peak",
+"value": 4622,
+"source": "Humphreys_Peak"
+},
+{
+"answer": "Ngauruhoe",
+"value": 3032,
+"source": "Mount_Ngauruhoe"
+},
+{
+"answer": "Iztaccíhuatl",
+"value": 3235,
+"source": "Iztaccihuatl"
+},
+{
+"answer": "San Juan Mountains",
+"value": 4223,
+"source": "San_Juan_Mountains"
+},
+{
+"answer": "Coast Mountains",
+"value": 3472,
+"source": "Coast_Mountains"
+},
+{
+"answer": "Rif",
+"value": 5952,
+"source": "Rif"
+},
+{
+"answer": "Wheeler Peak",
+"value": 3502,
+"source": "Wheeler_Peak_(New_Mexico)"
+},
+{
+"answer": "Gran Paradiso",
+"value": 1602,
+"source": "Gran_Paradiso"
+},
+{
+"answer": "Pico da Neblina",
+"value": 2835,
+"source": "Pico_da_Neblina"
+},
+{
+"answer": "Corcovado",
+"value": 2737,
+"source": "Corcovado"
+},
+{
+"answer": "Mount Nyiragongo",
+"value": 5220,
+"source": "Mount_Nyiragongo"
+},
+{
+"answer": "Pico Duarte",
+"value": 2835,
+"source": "Pico_Duarte"
+},
+{
+"answer": "Brasstown Bald",
+"value": 3750,
+"source": "Brasstown_Bald"
+},
+{
+"answer": "Wind River Range",
+"value": 3207,
+"source": "Wind_River_Range"
+},
+{
+"answer": "Mönch",
+"value": 1012,
+"source": "Mönch"
+},
+{
+"answer": "Mount Greylock",
+"value": 3873,
+"source": "Mount_Greylock"
+},
+{
+"answer": "Absarokas",
+"value": null,
+"source": null
+},
+{
+"answer": "Whiteface",
+"value": 3757,
+"source": "Whiteface_(performance)"
+},
+{
+"answer": "Mount Lebanon",
+"value": 5261,
+"source": "Mount_Lebanon"
+},
+{
+"answer": "Kings Peak",
+"value": 2866,
+"source": "Kings_Peak_(Utah)"
+},
+{
+"answer": "Ethiopian Highlands",
+"value": 4460,
+"source": "Ethiopian_Highlands"
+},
+{
+"answer": "Uinta Mountains",
+"value": 2727,
+"source": "Uinta_Mountains"
+},
+{
+"answer": "Mount Saint Elias",
+"value": 3823,
+"source": "Mount_Saint_Elias"
+},
+{
+"answer": "Illimani",
+"value": 1931,
+"source": "Illimani"
+},
+{
+"answer": "Soufrière",
+"value": 2188,
+"source": "La_Soufrière_(Saint_Vincent)"
+},
+{
+"answer": "Ahaggar",
+"value": 4423,
+"source": "Hoggar_Mountains"
+},
+{
+"answer": "Tongariro",
+"value": 1347,
+"source": "Mount_Tongariro"
+},
+{
+"answer": "Ruby Mountains",
+"value": 2341,
+"source": "Ruby_Mountains"
+},
+{
+"answer": "Tibesti",
+"value": 4205,
+"source": "Tibesti_Mountains"
+},
+{
+"answer": "Mount Arafat",
+"value": 4298,
+"source": "Mount_Arafat"
+},
+{
+"answer": "Bighorn Mountains",
+"value": 2334,
+"source": "Bighorn_Mountains"
+},
+{
+"answer": "Mount Lemmon",
+"value": 2578,
+"source": "Mount_Lemmon"
+},
+{
+"answer": "Mount Jefferson",
+"value": 1785,
+"source": "Mount_Jefferson_(Oregon)"
+},
+{
+"answer": "Mount Assiniboine",
+"value": 1704,
+"source": "Mount_Assiniboine"
+},
+{
+"answer": "Mount Le Conte",
+"value": 2695,
+"source": "Mount_Le_Conte_(Tennessee)"
+},
+{
+"answer": "Mount Timpanogos",
+"value": 2124,
+"source": "Mount_Timpanogos"
+},
+{
+"answer": "Guiana Highlands",
+"value": 3250,
+"source": "Guiana_Shield"
+},
+{
+"answer": "Mount Cameroon",
+"value": 3487,
+"source": "Mount_Cameroon"
+},
+{
+"answer": "Mount Mansfield",
+"value": 2729,
+"source": "Mount_Mansfield"
+},
+{
+"answer": "Pico Bolívar",
+"value": 1294,
+"source": "Pico_Bolívar"
+},
+{
+"answer": "Ol Doinyo Lengai",
+"value": 3586,
+"source": "Ol_Doinyo_Lengai"
+},
+{
+"answer": "Mount Augustine",
+"value": 3151,
+"source": "Augustine_Volcano"
+},
+{
+"answer": "Sawtooths",
+"value": 1846,
+"source": "Sawtooth_Range_(Idaho)"
+},
+{
+"answer": "Mount Wilson",
+"value": 1638,
+"source": "Mount_Wilson_(California)"
+},
+{
+"answer": "Mount Bachelor",
+"value": 1323,
+"source": "Mount_Bachelor"
+},
+{
+"answer": "San Jacinto",
+"value": 1425,
+"source": "San_Jacinto_Mountains"
+},
+{
+"answer": "Cheaha",
+"value": 2327,
+"source": "Cheaha_Mountain"
+},
+{
+"answer": "Mount Magazine",
+"value": 2147,
+"source": "Mount_Magazine"
+},
+{
+"answer": "Sierra Madre Oriental",
+"value": 2715,
+"source": "Sierra_Madre_Oriental"
+},
+{
+"answer": "Mount Stanley",
+"value": 2920,
+"source": "Mount_Stanley"
+},
+{
+"answer": "Bitterroots",
+"value": 1244,
+"source": "Bitterroot_Range"
+},
+{
+"answer": "El Yunque",
+"value": 783,
+"source": "El_Yunque_(organization)"
+},
+{
+"answer": "Presidential Range",
+"value": 2037,
+"source": "Presidential_Range"
+},
+{
+"answer": "Beartooths",
+"value": 1239,
+"source": "Beartooth_Mountains"
+},
+{
+"answer": "Seneca Rocks",
+"value": 1650,
+"source": "Seneca_Rocks"
+},
+{
+"answer": "Hajar Mountains",
+"value": 2857,
+"source": "Hajar_Mountains"
+},
+{
+"answer": "Mount of the Holy Cross",
+"value": 1090,
+"source": "Mount_of_the_Holy_Cross"
+},
+{
+"answer": "Chisos",
+"value": 1105,
+"source": "Chisos_Mountains"
+},
+{
+"answer": "Mount Redoubt",
+"value": 1928,
+"source": "Mount_Redoubt"
+},
+{
+"answer": "Virunga",
+"value": 2192,
+"source": "Virunga_Mountains"
+},
+{
+"answer": "Chugach",
+"value": 1680,
+"source": "Chugach_Mountains"
+},
+{
+"answer": "Franklin Mountains",
+"value": 945,
+"source": "Franklin_Mountains_(Texas)"
+},
+{
+"answer": "Anti-Lebanon",
+"value": 2694,
+"source": "Anti-Lebanon_Mountains"
+},
+{
+"answer": "Slide Mountain",
+"value": 1323,
+"source": "Slide_Mountain_(Ulster_County,_New_York)"
+},
+{
+"answer": "Uncompahgre",
+"value": 1073,
+"source": "Uncompahgre_Peak"
+},
+{
+"answer": "Mount Catherine",
+"value": 2241,
+"source": "Mount_Catherine"
+},
+{
+"answer": "Mount Elgon",
+"value": 2043,
+"source": "Mount_Elgon"
+},
+{
+"answer": "Ras Dashen",
+"value": 1781,
+"source": "Ras_Dashen"
+},
+{
+"answer": "Spanish Peaks",
+"value": 822,
+"source": "Spanish_Peaks"
+},
+{
+"answer": "Kennesaw Mountain",
+"value": 860,
+"source": "Kennesaw_Mountain"
+},
+{
+"answer": "Capitol Peak",
+"value": 801,
+"source": "Capitol_Peak_(Colorado)"
+},
+{
+"answer": "Mount Pocono",
+"value": 1137,
+"source": "Mount_Pocono,_Pennsylvania"
+},
+{
+"answer": "Serra Do Mar",
+"value": 1405,
+"source": "Serra_do_Mar"
+},
+{
+"answer": "Mount Sneffels",
+"value": 729,
+"source": "Mount_Sneffels"
+},
+{
+"answer": "Storm King",
+"value": 888,
+"source": "Storm_King_Mountain_(New_York)"
+},
+{
+"answer": "Jabal Akhdar",
+"value": null,
+"source": null
+},
+{
+"answer": "Mount Si",
+"value": 1125,
+"source": "Mount_Si"
+},
+{
+"answer": "Mount Foraker",
+"value": 999,
+"source": "Mount_Foraker"
+},
+{
+"answer": "Jebel Shams",
+"value": 1699,
+"source": "Jebel_Shams"
+},
+{
+"answer": "Hunter Mountain",
+"value": 671,
+"source": "Hunter_Mountain_(New_York)"
+},
+{
+"answer": "Wrangell Mountains",
+"value": 688,
+"source": "Wrangell_Mountains"
+},
+{
+"answer": "Mount Constitution",
+"value": 580,
+"source": "Mount_Constitution"
+},
+{
+"answer": "Maxwell Montes",
+"value": 1262,
+"source": "Maxwell_Montes"
+},
+{
+"answer": "Mount Moriah",
+"value": 232,
+"source": "Mount_Moriah_(Nevada)"
+}
+]
+}

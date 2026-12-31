@@ -1,0 +1,3816 @@
+{
+"question": "Name a TV show from the 1990s that was NOT a sitcom (dramas, cartoons, game shows, reality and the rest)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The X-Files",
+"value": 128882,
+"source": "The_X-Files"
+},
+{
+"answer": "ER",
+"value": 112868,
+"source": "ER_(TV_series)"
+},
+{
+"answer": "The Simpsons",
+"value": 160711,
+"source": "The_Simpsons"
+},
+{
+"answer": "Twin Peaks",
+"value": 171714,
+"source": "Twin_Peaks"
+},
+{
+"answer": "Buffy the Vampire Slayer",
+"value": 86862,
+"source": "Buffy_the_Vampire_Slayer"
+},
+{
+"answer": "Beverly Hills, 90210",
+"value": 61787,
+"source": "Beverly_Hills,_90210"
+},
+{
+"answer": "The Sopranos",
+"value": 229469,
+"source": "The_Sopranos"
+},
+{
+"answer": "The West Wing",
+"value": 82848,
+"source": "The_West_Wing"
+},
+{
+"answer": "South Park",
+"value": 104921,
+"source": "South_Park"
+},
+{
+"answer": "Family Guy",
+"value": 114788,
+"source": "Family_Guy"
+},
+{
+"answer": "Dawson's Creek",
+"value": 49972,
+"source": "Dawson's_Creek"
+},
+{
+"answer": "SpongeBob SquarePants",
+"value": 127613,
+"source": "SpongeBob_SquarePants"
+},
+{
+"answer": "King of the Hill",
+"value": 60218,
+"source": "King_of_the_Hill"
+},
+{
+"answer": "Futurama",
+"value": 61454,
+"source": "Futurama"
+},
+{
+"answer": "Beavis and Butt-Head",
+"value": 48162,
+"source": "Beavis_and_Butt-Head"
+},
+{
+"answer": "NYPD Blue",
+"value": 30690,
+"source": "NYPD_Blue"
+},
+{
+"answer": "Pokemon",
+"value": 75368,
+"source": "Pokémon_(TV_series)"
+},
+{
+"answer": "Batman: The Animated Series",
+"value": 56742,
+"source": "Batman:_The_Animated_Series"
+},
+{
+"answer": "Walker, Texas Ranger",
+"value": 29353,
+"source": "Walker,_Texas_Ranger"
+},
+{
+"answer": "Mighty Morphin Power Rangers",
+"value": 47973,
+"source": "Mighty_Morphin_Power_Rangers"
+},
+{
+"answer": "Hey Arnold!",
+"value": 27568,
+"source": "Hey_Arnold!"
+},
+{
+"answer": "Star Trek: The Next Generation",
+"value": 78026,
+"source": "Star_Trek:_The_Next_Generation"
+},
+{
+"answer": "X-Men",
+"value": 27301,
+"source": "X-Men:_The_Animated_Series"
+},
+{
+"answer": "Rugrats",
+"value": 14887,
+"source": "Rugrats_(2021_TV_series)"
+},
+{
+"answer": "Star Trek: Deep Space Nine",
+"value": 49359,
+"source": "Star_Trek:_Deep_Space_Nine"
+},
+{
+"answer": "Wheel of Fortune",
+"value": 31223,
+"source": "Wheel_of_Fortune_(American_game_show)"
+},
+{
+"answer": "Xena: Warrior Princess",
+"value": 53656,
+"source": "Xena:_Warrior_Princess"
+},
+{
+"answer": "Doug",
+"value": 18703,
+"source": "Doug_(TV_series)"
+},
+{
+"answer": "Babylon 5",
+"value": 41968,
+"source": "Babylon_5"
+},
+{
+"answer": "Star Trek: Voyager",
+"value": 40196,
+"source": "Star_Trek:_Voyager"
+},
+{
+"answer": "The Real World",
+"value": 22655,
+"source": "The_Real_World"
+},
+{
+"answer": "Are You Afraid of the Dark?",
+"value": 19818,
+"source": "Are_You_Afraid_of_the_Dark?"
+},
+{
+"answer": "All That",
+"value": 19647,
+"source": "All_That"
+},
+{
+"answer": "Ally McBeal",
+"value": 36851,
+"source": "Ally_McBeal"
+},
+{
+"answer": "Unsolved Mysteries",
+"value": 21344,
+"source": "Unsolved_Mysteries"
+},
+{
+"answer": "7th Heaven",
+"value": 39750,
+"source": "7th_Heaven_(TV_series)"
+},
+{
+"answer": "Oz",
+"value": 70143,
+"source": "Oz_(TV_series)"
+},
+{
+"answer": "Cops",
+"value": 18232,
+"source": "Cops_(TV_program)"
+},
+{
+"answer": "Northern Exposure",
+"value": 28246,
+"source": "Northern_Exposure"
+},
+{
+"answer": "Murder, She Wrote",
+"value": 50743,
+"source": "Murder,_She_Wrote"
+},
+{
+"answer": "America's Funniest Home Videos",
+"value": 18400,
+"source": "America's_Funniest_Home_Videos"
+},
+{
+"answer": "Quantum Leap",
+"value": 22765,
+"source": "Quantum_Leap_(1989_TV_series)"
+},
+{
+"answer": "Homicide: Life on the Street",
+"value": 38181,
+"source": "Homicide:_Life_on_the_Street"
+},
+{
+"answer": "JAG",
+"value": 30013,
+"source": "JAG_(TV_series)"
+},
+{
+"answer": "Dr. Quinn, Medicine Woman",
+"value": 26333,
+"source": "Dr._Quinn,_Medicine_Woman"
+},
+{
+"answer": "Who Wants to Be a Millionaire",
+"value": 16453,
+"source": "Who_Wants_to_Be_a_Millionaire_(American_game_show)"
+},
+{
+"answer": "Law & Order: SVU",
+"value": 156299,
+"source": "Law_&_Order:_Special_Victims_Unit"
+},
+{
+"answer": "Hercules: The Legendary Journeys",
+"value": 20251,
+"source": "Hercules:_The_Legendary_Journeys"
+},
+{
+"answer": "Felicity",
+"value": 31660,
+"source": "Felicity_(TV_series)"
+},
+{
+"answer": "Touched by an Angel",
+"value": 20687,
+"source": "Touched_by_an_Angel"
+},
+{
+"answer": "Freaks and Geeks",
+"value": 34165,
+"source": "Freaks_and_Geeks"
+},
+{
+"answer": "Saturday Night Live",
+"value": 159689,
+"source": "Saturday_Night_Live"
+},
+{
+"answer": "In the Heat of the Night",
+"value": 27012,
+"source": "In_the_Heat_of_the_Night_(TV_series)"
+},
+{
+"answer": "Matlock",
+"value": 25909,
+"source": "Matlock_(1986_TV_series)"
+},
+{
+"answer": "Angel",
+"value": 29204,
+"source": "Angel_(1999_TV_series)"
+},
+{
+"answer": "Goosebumps",
+"value": 11181,
+"source": "Goosebumps_(1995_TV_series)"
+},
+{
+"answer": "American Gladiators",
+"value": 13688,
+"source": "American_Gladiators_(1989_TV_series)"
+},
+{
+"answer": "Baywatch",
+"value": 6842,
+"source": "Baywatch_(2027_TV_series)"
+},
+{
+"answer": "Lois & Clark: The New Adventures of Superman",
+"value": 17190,
+"source": "Lois_&_Clark:_The_New_Adventures_of_Superman"
+},
+{
+"answer": "Highlander",
+"value": 17889,
+"source": "Highlander:_The_Series"
+},
+{
+"answer": "Nash Bridges",
+"value": 16525,
+"source": "Nash_Bridges"
+},
+{
+"answer": "Sliders",
+"value": 15391,
+"source": "Sliders_(TV_series)"
+},
+{
+"answer": "Legends of the Hidden Temple",
+"value": 9030,
+"source": "Legends_of_the_Hidden_Temple"
+},
+{
+"answer": "Animaniacs",
+"value": 7625,
+"source": "Animaniacs_(2020_TV_series)"
+},
+{
+"answer": "Picket Fences",
+"value": 12736,
+"source": "Picket_Fences"
+},
+{
+"answer": "Judge Judy",
+"value": 59935,
+"source": "Judge_Judy"
+},
+{
+"answer": "MADtv",
+"value": 29478,
+"source": "Mad_TV"
+},
+{
+"answer": "SeaQuest DSV",
+"value": 13967,
+"source": "SeaQuest_DSV"
+},
+{
+"answer": "My So-Called Life",
+"value": 18175,
+"source": "My_So-Called_Life"
+},
+{
+"answer": "Roswell",
+"value": 16406,
+"source": "Roswell_(TV_series)"
+},
+{
+"answer": "Diagnosis: Murder",
+"value": 13509,
+"source": "Diagnosis:_Murder"
+},
+{
+"answer": "Charmed",
+"value": 14921,
+"source": "Charmed_(2018_TV_series)"
+},
+{
+"answer": "In Living Color",
+"value": 24421,
+"source": "In_Living_Color"
+},
+{
+"answer": "Chicago Hope",
+"value": 10736,
+"source": "Chicago_Hope"
+},
+{
+"answer": "Life Goes On",
+"value": 14976,
+"source": "Life_Goes_On_(TV_series)"
+},
+{
+"answer": "Third Watch",
+"value": 15882,
+"source": "Third_Watch"
+},
+{
+"answer": "Ren & Stimpy",
+"value": 33974,
+"source": "The_Ren_&_Stimpy_Show"
+},
+{
+"answer": "Millennium",
+"value": 15577,
+"source": "Millennium_(TV_series)"
+},
+{
+"answer": "Live with Regis and Kathie Lee",
+"value": 21517,
+"source": "Live_with_Kelly_and_Mark"
+},
+{
+"answer": "The Wild Thornberrys",
+"value": 29194,
+"source": "The_Wild_Thornberrys"
+},
+{
+"answer": "Daria",
+"value": 23746,
+"source": "Daria"
+},
+{
+"answer": "Sisters",
+"value": 11147,
+"source": "Sisters_(American_TV_series)"
+},
+{
+"answer": "Melrose Place",
+"value": 3951,
+"source": "Melrose_Place_(2009_TV_series)"
+},
+{
+"answer": "Courage the Cowardly Dog",
+"value": 29241,
+"source": "Courage_the_Cowardly_Dog"
+},
+{
+"answer": "Dexter's Laboratory",
+"value": 26287,
+"source": "Dexter's_Laboratory"
+},
+{
+"answer": "Ed, Edd n Eddy",
+"value": 28355,
+"source": "Ed,_Edd_n_Eddy"
+},
+{
+"answer": "Sesame Street",
+"value": 66238,
+"source": "Sesame_Street"
+},
+{
+"answer": "Teletubbies",
+"value": 53554,
+"source": "Teletubbies"
+},
+{
+"answer": "Rocko's Modern Life",
+"value": 20425,
+"source": "Rocko's_Modern_Life"
+},
+{
+"answer": "Road Rules",
+"value": 5090,
+"source": "Road_Rules"
+},
+{
+"answer": "Arthur",
+"value": 36847,
+"source": "Arthur_(TV_series)"
+},
+{
+"answer": "Late Show with David Letterman",
+"value": 12999,
+"source": "Late_Show_with_David_Letterman"
+},
+{
+"answer": "Barney & Friends",
+"value": 36291,
+"source": "Barney_&_Friends"
+},
+{
+"answer": "Pinky and the Brain",
+"value": 24374,
+"source": "Pinky_and_the_Brain"
+},
+{
+"answer": "Johnny Bravo",
+"value": 20446,
+"source": "Johnny_Bravo"
+},
+{
+"answer": "The Jerry Springer Show",
+"value": 12780,
+"source": "The_Jerry_Springer_Show"
+},
+{
+"answer": "Renegade",
+"value": 9678,
+"source": "Renegade_(TV_series)"
+},
+{
+"answer": "The Oprah Winfrey Show",
+"value": 12426,
+"source": "The_Oprah_Winfrey_Show"
+},
+{
+"answer": "Dragon Ball Z",
+"value": 47547,
+"source": "Dragon_Ball_Z"
+},
+{
+"answer": "The Magic School Bus",
+"value": 29160,
+"source": "The_Magic_School_Bus_(TV_series)"
+},
+{
+"answer": "Montel Williams",
+"value": 12881,
+"source": "Montel_Williams"
+},
+{
+"answer": "Guts",
+"value": 4305,
+"source": "Nickelodeon_Guts"
+},
+{
+"answer": "Maury",
+"value": 11973,
+"source": "Maury_(talk_show)"
+},
+{
+"answer": "Late Night with Conan O'Brien",
+"value": 10725,
+"source": "Late_Night_with_Conan_O'Brien"
+},
+{
+"answer": "Gargoyles",
+"value": 19185,
+"source": "Gargoyles_(TV_series)"
+},
+{
+"answer": "Recess",
+"value": 21514,
+"source": "Recess_(TV_series)"
+},
+{
+"answer": "Digimon",
+"value": 31242,
+"source": "Digimon"
+},
+{
+"answer": "MTV Unplugged",
+"value": 12761,
+"source": "MTV_Unplugged"
+},
+{
+"answer": "Blue's Clues",
+"value": 25708,
+"source": "Blue's_Clues"
+},
+{
+"answer": "The Pretender",
+"value": 8672,
+"source": "The_Pretender_(TV_series)"
+},
+{
+"answer": "Silk Stalkings",
+"value": 7611,
+"source": "Silk_Stalkings"
+},
+{
+"answer": "Cow and Chicken",
+"value": 15250,
+"source": "Cow_and_Chicken"
+},
+{
+"answer": "Early Edition",
+"value": 8360,
+"source": "Early_Edition"
+},
+{
+"answer": "CatDog",
+"value": 13460,
+"source": "CatDog"
+},
+{
+"answer": "The Wonder Years",
+"value": 6503,
+"source": "The_Wonder_Years_(2021_TV_series)"
+},
+{
+"answer": "The Tonight Show with Jay Leno",
+"value": 8486,
+"source": "The_Tonight_Show_with_Jay_Leno"
+},
+{
+"answer": "DuckTales",
+"value": 14945,
+"source": "DuckTales_(1987_TV_series)"
+},
+{
+"answer": "Tiny Toon Adventures",
+"value": 14195,
+"source": "Tiny_Toon_Adventures"
+},
+{
+"answer": "Spider-Man",
+"value": 23825,
+"source": "Spider-Man:_The_Animated_Series"
+},
+{
+"answer": "Aaahh!!! Real Monsters",
+"value": 12021,
+"source": "Aaahh!!!_Real_Monsters"
+},
+{
+"answer": "Wishbone",
+"value": 18448,
+"source": "Wishbone_(TV_series)"
+},
+{
+"answer": "Darkwing Duck",
+"value": 14291,
+"source": "Darkwing_Duck"
+},
+{
+"answer": "Tales from the Crypt",
+"value": 60541,
+"source": "Tales_from_the_Crypt_(TV_series)"
+},
+{
+"answer": "The Price Is Right",
+"value": 3419,
+"source": "The_Price_Is_Right_(1956_American_game_show)"
+},
+{
+"answer": "Captain Planet and the Planeteers",
+"value": 20810,
+"source": "Captain_Planet_and_the_Planeteers"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles",
+"value": 20339,
+"source": "Teenage_Mutant_Ninja_Turtles_(1987_TV_series)"
+},
+{
+"answer": "Chip 'n Dale: Rescue Rangers",
+"value": 14202,
+"source": "Chip_'n_Dale:_Rescue_Rangers_(TV_series)"
+},
+{
+"answer": "Reading Rainbow",
+"value": 17189,
+"source": "Reading_Rainbow"
+},
+{
+"answer": "Rescue 911",
+"value": 3288,
+"source": "Rescue_911"
+},
+{
+"answer": "Total Request Live",
+"value": 9291,
+"source": "Total_Request_Live"
+},
+{
+"answer": "Sailor Moon",
+"value": 18041,
+"source": "Sailor_Moon_(TV_series)"
+},
+{
+"answer": "Dateline NBC",
+"value": 31357,
+"source": "Dateline_NBC"
+},
+{
+"answer": "TaleSpin",
+"value": 13024,
+"source": "TaleSpin"
+},
+{
+"answer": "Stargate SG-1",
+"value": 54941,
+"source": "Stargate_SG-1"
+},
+{
+"answer": "The Angry Beavers",
+"value": 10163,
+"source": "The_Angry_Beavers"
+},
+{
+"answer": "Aeon Flux",
+"value": 23464,
+"source": "Æon_Flux"
+},
+{
+"answer": "Days of Our Lives",
+"value": 55604,
+"source": "Days_of_Our_Lives"
+},
+{
+"answer": "Mystery Science Theater 3000",
+"value": 29672,
+"source": "Mystery_Science_Theater_3000"
+},
+{
+"answer": "The People's Court",
+"value": 7321,
+"source": "The_People's_Court"
+},
+{
+"answer": "The Powerpuff Girls",
+"value": 9482,
+"source": "The_Powerpuff_Girls_(2016_TV_series)"
+},
+{
+"answer": "Space Ghost Coast to Coast",
+"value": 20033,
+"source": "Space_Ghost_Coast_to_Coast"
+},
+{
+"answer": "Party of Five",
+"value": 1604,
+"source": "Party_of_Five_(2020_TV_series)"
+},
+{
+"answer": "Midsomer Murders",
+"value": 74180,
+"source": "Midsomer_Murders"
+},
+{
+"answer": "Pacific Blue",
+"value": 4839,
+"source": "Pacific_Blue_(TV_series)"
+},
+{
+"answer": "Columbo",
+"value": 62533,
+"source": "Columbo"
+},
+{
+"answer": "The Young and the Restless",
+"value": 44857,
+"source": "The_Young_and_the_Restless"
+},
+{
+"answer": "EastEnders",
+"value": 62035,
+"source": "EastEnders"
+},
+{
+"answer": "Coronation Street",
+"value": 60749,
+"source": "Coronation_Street"
+},
+{
+"answer": "Jenny Jones",
+"value": 6085,
+"source": "The_Jenny_Jones_Show"
+},
+{
+"answer": "Monday Night Raw",
+"value": 19571,
+"source": "WWE_Raw"
+},
+{
+"answer": "Entertainment Tonight",
+"value": 6669,
+"source": "Entertainment_Tonight"
+},
+{
+"answer": "Pepper Ann",
+"value": 10684,
+"source": "Pepper_Ann"
+},
+{
+"answer": "House of Cards",
+"value": 53897,
+"source": "House_of_Cards_(American_TV_series)"
+},
+{
+"answer": "The Bold and the Beautiful",
+"value": 36028,
+"source": "The_Bold_and_the_Beautiful"
+},
+{
+"answer": "Freakazoid!",
+"value": 9162,
+"source": "Freakazoid!"
+},
+{
+"answer": "Whose Line Is It Anyway?",
+"value": 46266,
+"source": "Whose_Line_Is_It_Anyway?_(American_TV_series)"
+},
+{
+"answer": "Dallas",
+"value": 45973,
+"source": "Dallas_(TV_series)"
+},
+{
+"answer": "Goof Troop",
+"value": 9393,
+"source": "Goof_Troop"
+},
+{
+"answer": "Neighbours",
+"value": 40988,
+"source": "Neighbours"
+},
+{
+"answer": "The Daily Show",
+"value": 40475,
+"source": "The_Daily_Show"
+},
+{
+"answer": "Family Feud",
+"value": 2541,
+"source": "Family_Feud_(Philippine_game_show)"
+},
+{
+"answer": "The Commish",
+"value": 4449,
+"source": "The_Commish"
+},
+{
+"answer": "Home and Away",
+"value": 34342,
+"source": "Home_and_Away"
+},
+{
+"answer": "Farscape",
+"value": 22143,
+"source": "Farscape"
+},
+{
+"answer": "Silent Witness",
+"value": 32214,
+"source": "Silent_Witness"
+},
+{
+"answer": "It",
+"value": 31625,
+"source": "It_(miniseries)"
+},
+{
+"answer": "Profiler",
+"value": 4405,
+"source": "Profiler_(TV_series)"
+},
+{
+"answer": "Sharpe",
+"value": 31169,
+"source": "Sharpe_(TV_series)"
+},
+{
+"answer": "Bill Nye the Science Guy",
+"value": 9382,
+"source": "Bill_Nye_the_Science_Guy"
+},
+{
+"answer": "Emmerdale",
+"value": 29691,
+"source": "Emmerdale"
+},
+{
+"answer": "All My Children",
+"value": 24535,
+"source": "All_My_Children"
+},
+{
+"answer": "Where in the World Is Carmen Sandiego?",
+"value": 10497,
+"source": "Where_in_the_World_Is_Carmen_Sandiego?_(game_show)"
+},
+{
+"answer": "Inspector Morse",
+"value": 29169,
+"source": "Inspector_Morse_(TV_series)"
+},
+{
+"answer": "21 Jump Street",
+"value": 28832,
+"source": "21_Jump_Street"
+},
+{
+"answer": "Batman Beyond",
+"value": 28388,
+"source": "Batman_Beyond"
+},
+{
+"answer": "Heartbeat",
+"value": 28357,
+"source": "Heartbeat_(British_TV_series)"
+},
+{
+"answer": "Pride and Prejudice",
+"value": 28194,
+"source": "Pride_and_Prejudice_(1995_TV_series)"
+},
+{
+"answer": "This Old House",
+"value": 15364,
+"source": "This_Old_House"
+},
+{
+"answer": "The View",
+"value": 26184,
+"source": "The_View"
+},
+{
+"answer": "Mister Rogers' Neighborhood",
+"value": 26036,
+"source": "Mister_Rogers'_Neighborhood"
+},
+{
+"answer": "Jeopardy!",
+"value": 1842,
+"source": "Jeopardy_(British_2002_TV_series)"
+},
+{
+"answer": "The Maxx",
+"value": 25686,
+"source": "The_Maxx"
+},
+{
+"answer": "Young Indiana Jones Chronicles",
+"value": 18010,
+"source": "The_Young_Indiana_Jones_Chronicles"
+},
+{
+"answer": "Law & Order",
+"value": 642,
+"source": "Law_&_Order_(British_TV_series)"
+},
+{
+"answer": "Casualty",
+"value": 22392,
+"source": "Casualty_(TV_series)"
+},
+{
+"answer": "Today",
+"value": 21889,
+"source": "Today_(American_TV_program)"
+},
+{
+"answer": "Hollyoaks",
+"value": 21571,
+"source": "Hollyoaks"
+},
+{
+"answer": "Garfield and Friends",
+"value": 9617,
+"source": "Garfield_and_Friends"
+},
+{
+"answer": "Cardcaptors",
+"value": 20979,
+"source": "Cardcaptor_Sakura"
+},
+{
+"answer": "Dr. Katz, Professional Therapist",
+"value": 10896,
+"source": "Dr._Katz,_Professional_Therapist"
+},
+{
+"answer": "Knots Landing",
+"value": 20974,
+"source": "Knots_Landing"
+},
+{
+"answer": "The New Batman Adventures",
+"value": 20575,
+"source": "The_New_Batman_Adventures"
+},
+{
+"answer": "As the World Turns",
+"value": 18522,
+"source": "As_the_World_Turns"
+},
+{
+"answer": "Family Law",
+"value": 20174,
+"source": "Family_Law_(Canadian_TV_series)"
+},
+{
+"answer": "Models Inc.",
+"value": 3134,
+"source": "Models_Inc."
+},
+{
+"answer": "The Outer Limits",
+"value": 13495,
+"source": "The_Outer_Limits_(1995_TV_series)"
+},
+{
+"answer": "The Bill",
+"value": 18705,
+"source": "The_Bill"
+},
+{
+"answer": "Bear in the Big Blue House",
+"value": 18608,
+"source": "Bear_in_the_Big_Blue_House"
+},
+{
+"answer": "Ricki Lake",
+"value": 3887,
+"source": "Ricki_Lake_(1993_talk_show)"
+},
+{
+"answer": "Dragon Ball",
+"value": 18236,
+"source": "Dragon_Ball_(TV_series)"
+},
+{
+"answer": "Passions",
+"value": 14426,
+"source": "Passions_(TV_series)"
+},
+{
+"answer": "One Life to Live",
+"value": 16260,
+"source": "One_Life_to_Live"
+},
+{
+"answer": "Guiding Light",
+"value": 16451,
+"source": "Guiding_Light"
+},
+{
+"answer": "MacGyver",
+"value": 18216,
+"source": "MacGyver_(1985_TV_series)"
+},
+{
+"answer": "Double Dare",
+"value": 1006,
+"source": "Double_Dare_(1976_game_show)"
+},
+{
+"answer": "L.A. Law",
+"value": 17431,
+"source": "L.A._Law"
+},
+{
+"answer": "Jonathan Creek",
+"value": 17310,
+"source": "Jonathan_Creek"
+},
+{
+"answer": "WWF SmackDown!",
+"value": 15996,
+"source": "WWE_SmackDown"
+},
+{
+"answer": "A Touch of Frost",
+"value": 15748,
+"source": "A_Touch_of_Frost"
+},
+{
+"answer": "SWAT Kats",
+"value": 8597,
+"source": "SWAT_Kats:_The_Radical_Squadron"
+},
+{
+"answer": "The Critic",
+"value": 8702,
+"source": "The_Critic_(TV_series)"
+},
+{
+"answer": "The Langoliers",
+"value": 15553,
+"source": "The_Langoliers_(miniseries)"
+},
+{
+"answer": "Falcon Crest",
+"value": 15064,
+"source": "Falcon_Crest"
+},
+{
+"answer": "Promised Land",
+"value": 3088,
+"source": "Promised_Land_(1996_TV_series)"
+},
+{
+"answer": "Soul Train",
+"value": 14866,
+"source": "Soul_Train"
+},
+{
+"answer": "Iron Chef",
+"value": 14746,
+"source": "Iron_Chef"
+},
+{
+"answer": "China Beach",
+"value": 14687,
+"source": "China_Beach"
+},
+{
+"answer": "The Tick",
+"value": 7221,
+"source": "The_Tick_(1994_TV_series)"
+},
+{
+"answer": "Bobby's World",
+"value": 6982,
+"source": "Bobby's_World"
+},
+{
+"answer": "Rocket Power",
+"value": 14403,
+"source": "Rocket_Power"
+},
+{
+"answer": "Thirtysomething",
+"value": 14374,
+"source": "Thirtysomething"
+},
+{
+"answer": "Hornblower",
+"value": 14302,
+"source": "Hornblower_(TV_series)"
+},
+{
+"answer": "Savannah",
+"value": 2524,
+"source": "Savannah_(TV_series)"
+},
+{
+"answer": "Superman: The Animated Series",
+"value": 14282,
+"source": "Superman:_The_Animated_Series"
+},
+{
+"answer": "Sally Jessy Raphael",
+"value": 3296,
+"source": "Sally_(talk_show)"
+},
+{
+"answer": "The Amanda Show",
+"value": 13760,
+"source": "The_Amanda_Show"
+},
+{
+"answer": "Franklin",
+"value": 13639,
+"source": "Franklin_(TV_series)"
+},
+{
+"answer": "Gundam Wing",
+"value": 13559,
+"source": "Mobile_Suit_Gundam_Wing"
+},
+{
+"answer": "Our Friends in the North",
+"value": 13525,
+"source": "Our_Friends_in_the_North"
+},
+{
+"answer": "Mr. Show with Bob and David",
+"value": 13425,
+"source": "Mr._Show_with_Bob_and_David"
+},
+{
+"answer": "The Stand",
+"value": 13282,
+"source": "The_Stand_(1994_miniseries)"
+},
+{
+"answer": "Lexx",
+"value": 13122,
+"source": "Lexx"
+},
+{
+"answer": "Match Game",
+"value": 13061,
+"source": "Match_Game"
+},
+{
+"answer": "La Femme Nikita",
+"value": 9760,
+"source": "La_Femme_Nikita_(TV_series)"
+},
+{
+"answer": "Little Bear",
+"value": 12991,
+"source": "Little_Bear_(TV_series)"
+},
+{
+"answer": "Zoboomafoo",
+"value": 17181,
+"source": "Zoboomafoo"
+},
+{
+"answer": "The Adventures of Pete & Pete",
+"value": 14180,
+"source": "The_Adventures_of_Pete_&_Pete"
+},
+{
+"answer": "The Rosie O'Donnell Show",
+"value": 3206,
+"source": "The_Rosie_O'Donnell_Show"
+},
+{
+"answer": "Dragon Ball GT",
+"value": 12871,
+"source": "Dragon_Ball_GT"
+},
+{
+"answer": "Street Sharks",
+"value": 6810,
+"source": "Street_Sharks"
+},
+{
+"answer": "Dragon Tales",
+"value": 12637,
+"source": "Dragon_Tales"
+},
+{
+"answer": "Celebrity Deathmatch",
+"value": 7394,
+"source": "Celebrity_Deathmatch"
+},
+{
+"answer": "Duckman",
+"value": 12503,
+"source": "Duckman"
+},
+{
+"answer": "ReBoot",
+"value": 6419,
+"source": "Reboot_(2022_TV_series)"
+},
+{
+"answer": "Shining Time Station",
+"value": 12458,
+"source": "Shining_Time_Station"
+},
+{
+"answer": "Good Morning America",
+"value": 12427,
+"source": "Good_Morning_America"
+},
+{
+"answer": "The Shining",
+"value": 12242,
+"source": "The_Shining_(miniseries)"
+},
+{
+"answer": "Another World",
+"value": 12056,
+"source": "Another_World_(TV_series)"
+},
+{
+"answer": "Cold Feet",
+"value": 12054,
+"source": "Cold_Feet"
+},
+{
+"answer": "Let's Make a Deal",
+"value": 12017,
+"source": "Let's_Make_a_Deal"
+},
+{
+"answer": "America's Most Wanted",
+"value": 11915,
+"source": "America's_Most_Wanted"
+},
+{
+"answer": "Brookside",
+"value": 11593,
+"source": "Brookside_(TV_series)"
+},
+{
+"answer": "The Mighty Ducks",
+"value": 11390,
+"source": "The_Mighty_Ducks"
+},
+{
+"answer": "Queer as Folk",
+"value": 11321,
+"source": "Queer_as_Folk_(British_TV_series)"
+},
+{
+"answer": "Tenchi Muyo!",
+"value": 11296,
+"source": "Tenchi_Muyo!"
+},
+{
+"answer": "Get Real",
+"value": 11268,
+"source": "Get_Real_(American_TV_series)"
+},
+{
+"answer": "Lamb Chop's Play-Along",
+"value": 5064,
+"source": "Lamb_Chop's_Play-Along"
+},
+{
+"answer": "Sonic the Hedgehog",
+"value": 11199,
+"source": "Sonic_the_Hedgehog_(TV_series)"
+},
+{
+"answer": "Hunter",
+"value": 11090,
+"source": "Hunter_(1984_American_TV_series)"
+},
+{
+"answer": "What a Cartoon!",
+"value": 10969,
+"source": "What_a_Cartoon!"
+},
+{
+"answer": "Hollywood Squares",
+"value": 10890,
+"source": "Hollywood_Squares"
+},
+{
+"answer": "Blue Heelers",
+"value": 10804,
+"source": "Blue_Heelers"
+},
+{
+"answer": "Judging Amy",
+"value": 10777,
+"source": "Judging_Amy"
+},
+{
+"answer": "Behind the Music",
+"value": 3167,
+"source": "Behind_the_Music"
+},
+{
+"answer": "Power Rangers Zeo",
+"value": 10704,
+"source": "Power_Rangers_Zeo"
+},
+{
+"answer": "Robot Wars",
+"value": 10638,
+"source": "Robot_Wars_(TV_series)"
+},
+{
+"answer": "Wiseguy",
+"value": 10627,
+"source": "Wiseguy_(TV_series)"
+},
+{
+"answer": "Popular",
+"value": 10463,
+"source": "Popular_(TV_series)"
+},
+{
+"answer": "Storm of the Century",
+"value": 10351,
+"source": "Storm_of_the_Century"
+},
+{
+"answer": "Beyond Belief: Fact or Fiction",
+"value": 10304,
+"source": "Beyond_Belief:_Fact_or_Fiction"
+},
+{
+"answer": "Shortland Street",
+"value": 10187,
+"source": "Shortland_Street"
+},
+{
+"answer": "20/20",
+"value": 6742,
+"source": "20/20_(American_TV_program)"
+},
+{
+"answer": "Adventures of Sonic the Hedgehog",
+"value": 10137,
+"source": "Adventures_of_Sonic_the_Hedgehog"
+},
+{
+"answer": "I Am Weasel",
+"value": 9947,
+"source": "I_Am_Weasel"
+},
+{
+"answer": "The Practice",
+"value": 786,
+"source": "The_Practice_(1976_TV_series)"
+},
+{
+"answer": "Inside the NBA",
+"value": 9740,
+"source": "Inside_the_NBA"
+},
+{
+"answer": "The Joy of Painting",
+"value": 9670,
+"source": "The_Joy_of_Painting"
+},
+{
+"answer": "The Secret World of Alex Mack",
+"value": 10619,
+"source": "The_Secret_World_of_Alex_Mack"
+},
+{
+"answer": "Holby City",
+"value": 9594,
+"source": "Holby_City"
+},
+{
+"answer": "Aladdin",
+"value": 9592,
+"source": "Aladdin_(animated_TV_series)"
+},
+{
+"answer": "Ballykissangel",
+"value": 9445,
+"source": "Ballykissangel"
+},
+{
+"answer": "Power Rangers Turbo",
+"value": 9340,
+"source": "Power_Rangers_Turbo"
+},
+{
+"answer": "The Tommyknockers",
+"value": 9222,
+"source": "The_Tommyknockers"
+},
+{
+"answer": "Big Comfy Couch",
+"value": 12045,
+"source": "The_Big_Comfy_Couch"
+},
+{
+"answer": "Santa Barbara",
+"value": 9128,
+"source": "Santa_Barbara_(TV_series)"
+},
+{
+"answer": "Singled Out",
+"value": 2616,
+"source": "Singled_Out"
+},
+{
+"answer": "To Tell the Truth",
+"value": 8947,
+"source": "To_Tell_the_Truth"
+},
+{
+"answer": "Taggart",
+"value": 8946,
+"source": "Taggart"
+},
+{
+"answer": "48 Hours",
+"value": 5985,
+"source": "48_Hours_(TV_program)"
+},
+{
+"answer": "Two Fat Ladies",
+"value": 8865,
+"source": "Two_Fat_Ladies"
+},
+{
+"answer": "Rolie Polie Olie",
+"value": 8806,
+"source": "Rolie_Polie_Olie"
+},
+{
+"answer": "Power Rangers in Space",
+"value": 8794,
+"source": "Power_Rangers_in_Space"
+},
+{
+"answer": "Heartbreak High",
+"value": 8777,
+"source": "Heartbreak_High"
+},
+{
+"answer": "This Life",
+"value": 8743,
+"source": "This_Life_(1996_TV_series)"
+},
+{
+"answer": "The Dating Game",
+"value": 8459,
+"source": "The_Dating_Game"
+},
+{
+"answer": "Round the Twist",
+"value": 8388,
+"source": "Round_the_Twist"
+},
+{
+"answer": "Merlin",
+"value": 8348,
+"source": "Merlin_(miniseries)"
+},
+{
+"answer": "Eerie, Indiana",
+"value": 8318,
+"source": "Eerie,_Indiana"
+},
+{
+"answer": "Liquid Television",
+"value": 5073,
+"source": "Liquid_Television"
+},
+{
+"answer": "The Ben Stiller Show",
+"value": 8304,
+"source": "The_Ben_Stiller_Show"
+},
+{
+"answer": "Big Bad Beetleborgs",
+"value": 8289,
+"source": "Big_Bad_Beetleborgs"
+},
+{
+"answer": "Grange Hill",
+"value": 8247,
+"source": "Grange_Hill"
+},
+{
+"answer": "Cracker",
+"value": 8096,
+"source": "Cracker_(British_TV_series)"
+},
+{
+"answer": "New York Undercover",
+"value": 8068,
+"source": "New_York_Undercover"
+},
+{
+"answer": "Eek! The Cat",
+"value": 4478,
+"source": "Eek!_The_Cat"
+},
+{
+"answer": "Meet the Press",
+"value": 7962,
+"source": "Meet_the_Press"
+},
+{
+"answer": "Due South",
+"value": 7909,
+"source": "Due_South"
+},
+{
+"answer": "Jake and the Fatman",
+"value": 7901,
+"source": "Jake_and_the_Fatman"
+},
+{
+"answer": "Soldier Soldier",
+"value": 7800,
+"source": "Soldier_Soldier"
+},
+{
+"answer": "A Pup Named Scooby-Doo",
+"value": 7785,
+"source": "A_Pup_Named_Scooby-Doo"
+},
+{
+"answer": "James Bond Jr.",
+"value": 7668,
+"source": "James_Bond_Jr."
+},
+{
+"answer": "Sabrina: The Animated Series",
+"value": 7622,
+"source": "Sabrina:_The_Animated_Series"
+},
+{
+"answer": "Once and Again",
+"value": 7574,
+"source": "Once_and_Again"
+},
+{
+"answer": "Lovejoy",
+"value": 7557,
+"source": "Lovejoy_(TV_series)"
+},
+{
+"answer": "Iron Man",
+"value": 7552,
+"source": "Iron_Man_(TV_series)"
+},
+{
+"answer": "The Adventures of Tintin",
+"value": 7423,
+"source": "The_Adventures_of_Tintin_(TV_series)"
+},
+{
+"answer": "2 Stupid Dogs",
+"value": 7319,
+"source": "2_Stupid_Dogs"
+},
+{
+"answer": "Byker Grove",
+"value": 7285,
+"source": "Byker_Grove"
+},
+{
+"answer": "Yo! MTV Raps",
+"value": 2106,
+"source": "Yo!_MTV_Raps"
+},
+{
+"answer": "WCW Monday Nitro",
+"value": 4854,
+"source": "WCW_Monday_Nitro"
+},
+{
+"answer": "From the Earth to the Moon",
+"value": 7197,
+"source": "From_the_Earth_to_the_Moon_(miniseries)"
+},
+{
+"answer": "Timon & Pumbaa",
+"value": 7168,
+"source": "Timon_&_Pumbaa_(TV_series)"
+},
+{
+"answer": "Road to Avonlea",
+"value": 7144,
+"source": "Road_to_Avonlea"
+},
+{
+"answer": "Bananas in Pyjamas",
+"value": 9948,
+"source": "Bananas_in_Pyjamas"
+},
+{
+"answer": "Perry Mason",
+"value": 7116,
+"source": "Perry_Mason_(TV_film_series)"
+},
+{
+"answer": "Godzilla: The Series",
+"value": 7086,
+"source": "Godzilla:_The_Series"
+},
+{
+"answer": "Men in Black: The Series",
+"value": 6934,
+"source": "Men_in_Black:_The_Series"
+},
+{
+"answer": "The Flash",
+"value": 6914,
+"source": "The_Flash_(1990_TV_series)"
+},
+{
+"answer": "Sunset Beach",
+"value": 5848,
+"source": "Sunset_Beach_(TV_series)"
+},
+{
+"answer": "Samurai Pizza Cats",
+"value": 6892,
+"source": "Samurai_Pizza_Cats"
+},
+{
+"answer": "Disney's One Saturday Morning",
+"value": 6861,
+"source": "ABC_Kids_(TV_programming_block)"
+},
+{
+"answer": "KaBlam!",
+"value": 6836,
+"source": "KaBlam!"
+},
+{
+"answer": "Babar",
+"value": 6820,
+"source": "Babar_(TV_series)"
+},
+{
+"answer": "Earth: Final Conflict",
+"value": 6747,
+"source": "Earth:_Final_Conflict"
+},
+{
+"answer": "Count Duckula",
+"value": 6722,
+"source": "Count_Duckula"
+},
+{
+"answer": "Space: Above and Beyond",
+"value": 6662,
+"source": "Space:_Above_and_Beyond"
+},
+{
+"answer": "Young Hercules",
+"value": 6582,
+"source": "Young_Hercules"
+},
+{
+"answer": "Forever Knight",
+"value": 5106,
+"source": "Forever_Knight"
+},
+{
+"answer": "American Gothic",
+"value": 6557,
+"source": "American_Gothic_(1995_TV_series)"
+},
+{
+"answer": "Beakman's World",
+"value": 6543,
+"source": "Beakman's_World"
+},
+{
+"answer": "Taz-Mania",
+"value": 6505,
+"source": "Taz-Mania"
+},
+{
+"answer": "Tales from the Cryptkeeper",
+"value": 6374,
+"source": "Tales_from_the_Cryptkeeper"
+},
+{
+"answer": "The Busy World of Richard Scarry",
+"value": 6179,
+"source": "The_Busy_World_of_Richard_Scarry"
+},
+{
+"answer": "Ronin Warriors",
+"value": 6133,
+"source": "Ronin_Warriors"
+},
+{
+"answer": "SportsCenter",
+"value": 4437,
+"source": "SportsCenter"
+},
+{
+"answer": "Return to Lonesome Dove",
+"value": 6119,
+"source": "Return_to_Lonesome_Dove"
+},
+{
+"answer": "Spider-Man Unlimited",
+"value": 6028,
+"source": "Spider-Man_Unlimited"
+},
+{
+"answer": "The Arsenio Hall Show",
+"value": 5992,
+"source": "The_Arsenio_Hall_Show"
+},
+{
+"answer": "Gullah Gullah Island",
+"value": 8028,
+"source": "Gullah_Gullah_Island"
+},
+{
+"answer": "Hamish Macbeth",
+"value": 5980,
+"source": "Hamish_Macbeth_(TV_series)"
+},
+{
+"answer": "The Famous Jett Jackson",
+"value": 7128,
+"source": "The_Famous_Jett_Jackson"
+},
+{
+"answer": "Superboy",
+"value": 5959,
+"source": "Superboy_(TV_series)"
+},
+{
+"answer": "Dark Skies",
+"value": 5954,
+"source": "Dark_Skies"
+},
+{
+"answer": "Relic Hunter",
+"value": 5947,
+"source": "Relic_Hunter"
+},
+{
+"answer": "The Adventures of Brisco County, Jr.",
+"value": 5945,
+"source": "The_Adventures_of_Brisco_County,_Jr."
+},
+{
+"answer": "VR Troopers",
+"value": 5912,
+"source": "VR_Troopers"
+},
+{
+"answer": "Bonkers",
+"value": 5909,
+"source": "Bonkers_(American_TV_series)"
+},
+{
+"answer": "The Lost World",
+"value": 5890,
+"source": "The_Lost_World_(TV_series)"
+},
+{
+"answer": "Providence",
+"value": 5881,
+"source": "Providence_(American_TV_series)"
+},
+{
+"answer": "PB&J Otter",
+"value": 5848,
+"source": "PB&J_Otter"
+},
+{
+"answer": "The Pirates of Dark Water",
+"value": 5833,
+"source": "The_Pirates_of_Dark_Water"
+},
+{
+"answer": "The Kids in the Hall",
+"value": 5808,
+"source": "The_Kids_in_the_Hall_(TV_series)"
+},
+{
+"answer": "The State",
+"value": 5807,
+"source": "The_State_(American_TV_series)"
+},
+{
+"answer": "Where on Earth Is Carmen Sandiego?",
+"value": 5753,
+"source": "Where_on_Earth_Is_Carmen_Sandiego?"
+},
+{
+"answer": "The Mask: Animated Series",
+"value": 5713,
+"source": "The_Mask:_Animated_Series"
+},
+{
+"answer": "Candid Camera",
+"value": 5707,
+"source": "Candid_Camera"
+},
+{
+"answer": "Baywatch Nights",
+"value": 5648,
+"source": "Baywatch_Nights"
+},
+{
+"answer": "Donkey Kong Country",
+"value": 5614,
+"source": "Donkey_Kong_Country_(TV_series)"
+},
+{
+"answer": "Pop-Up Video",
+"value": 1445,
+"source": "Pop-Up_Video"
+},
+{
+"answer": "The Incredible Hulk",
+"value": 5611,
+"source": "The_Incredible_Hulk_(1996_TV_series)"
+},
+{
+"answer": "Beetlejuice",
+"value": 5565,
+"source": "Beetlejuice_(TV_series)"
+},
+{
+"answer": "Fantastic Four",
+"value": 5527,
+"source": "Fantastic_Four_(1994_TV_series)"
+},
+{
+"answer": "Jumanji",
+"value": 5519,
+"source": "Jumanji_(TV_series)"
+},
+{
+"answer": "Junkyard Wars",
+"value": 5471,
+"source": "Scrapheap_Challenge"
+},
+{
+"answer": "101 Dalmatians: The Series",
+"value": 5463,
+"source": "101_Dalmatians:_The_Series"
+},
+{
+"answer": "Murder One",
+"value": 5380,
+"source": "Murder_One_(TV_series)"
+},
+{
+"answer": "Thunder in Paradise",
+"value": 5378,
+"source": "Thunder_in_Paradise"
+},
+{
+"answer": "The Little Mermaid",
+"value": 5349,
+"source": "The_Little_Mermaid_(TV_series)"
+},
+{
+"answer": "The Magnificent Seven",
+"value": 5307,
+"source": "The_Magnificent_Seven_(upcoming_TV_series)"
+},
+{
+"answer": "Antiques Roadshow",
+"value": 4011,
+"source": "Antiques_Roadshow_(American_TV_program)"
+},
+{
+"answer": "The Animals of Farthing Wood",
+"value": 5249,
+"source": "The_Animals_of_Farthing_Wood_(TV_series)"
+},
+{
+"answer": "Extreme Ghostbusters",
+"value": 5244,
+"source": "Extreme_Ghostbusters"
+},
+{
+"answer": "Mickey Mouse Works",
+"value": 5227,
+"source": "Mickey_Mouse_Works"
+},
+{
+"answer": "So Weird",
+"value": 5906,
+"source": "So_Weird"
+},
+{
+"answer": "Oh Yeah! Cartoons",
+"value": 5171,
+"source": "Oh_Yeah!_Cartoons"
+},
+{
+"answer": "Inside Edition",
+"value": 5147,
+"source": "Inside_Edition"
+},
+{
+"answer": "Cybersix",
+"value": 5129,
+"source": "Cybersix_(TV_series)"
+},
+{
+"answer": "Scarlett",
+"value": 5116,
+"source": "Scarlett_(miniseries)"
+},
+{
+"answer": "Animorphs",
+"value": 5745,
+"source": "Animorphs_(TV_series)"
+},
+{
+"answer": "Access Hollywood",
+"value": 5059,
+"source": "Access_Hollywood"
+},
+{
+"answer": "Back to the Future",
+"value": 5055,
+"source": "Back_to_the_Future_(TV_series)"
+},
+{
+"answer": "Tom & Jerry Kids",
+"value": 5033,
+"source": "Tom_&_Jerry_Kids"
+},
+{
+"answer": "London's Burning",
+"value": 5001,
+"source": "London's_Burning_(TV_series)"
+},
+{
+"answer": "Life with Louie",
+"value": 4956,
+"source": "Life_with_Louie"
+},
+{
+"answer": "Redwall",
+"value": 4942,
+"source": "Redwall_(TV_series)"
+},
+{
+"answer": "Ghostwriter",
+"value": 5767,
+"source": "Ghostwriter_(1992_TV_series)"
+},
+{
+"answer": "Lingo",
+"value": 4918,
+"source": "Lingo_(British_game_show)"
+},
+{
+"answer": "The Adventures of Super Mario Bros. 3",
+"value": 4866,
+"source": "The_Adventures_of_Super_Mario_Bros._3"
+},
+{
+"answer": "V.I.P.",
+"value": 4155,
+"source": "V.I.P._(American_TV_series)"
+},
+{
+"answer": "Scrabble",
+"value": 4824,
+"source": "Scrabble_(game_show)"
+},
+{
+"answer": "Mummies Alive!",
+"value": 4816,
+"source": "Mummies_Alive!"
+},
+{
+"answer": "The Addams Family",
+"value": 4814,
+"source": "The_Addams_Family_(1992_TV_series)"
+},
+{
+"answer": "Tales of the City",
+"value": 4789,
+"source": "Tales_of_the_City_(1993_miniseries)"
+},
+{
+"answer": "Blind Date",
+"value": 4787,
+"source": "Blind_Date_(British_game_show)"
+},
+{
+"answer": "Honey, I Shrunk the Kids: The TV Show",
+"value": 4787,
+"source": "Honey,_I_Shrunk_the_Kids:_The_TV_Show"
+},
+{
+"answer": "60 Minutes",
+"value": 3361,
+"source": "60_Minutes_(Australian_TV_program)"
+},
+{
+"answer": "Roughnecks: Starship Troopers Chronicles",
+"value": 4751,
+"source": "Roughnecks:_Starship_Troopers_Chronicles"
+},
+{
+"answer": "Beast Wars",
+"value": 2763,
+"source": "Transformers:_Beast_Wars"
+},
+{
+"answer": "Mighty Max",
+"value": 4750,
+"source": "Mighty_Max_(TV_series)"
+},
+{
+"answer": "Crusade",
+"value": 4672,
+"source": "Crusade_(TV_series)"
+},
+{
+"answer": "Ninja Turtles: The Next Mutation",
+"value": 4661,
+"source": "Ninja_Turtles:_The_Next_Mutation"
+},
+{
+"answer": "Inside the Actors Studio",
+"value": 4586,
+"source": "Inside_the_Actors_Studio"
+},
+{
+"answer": "Kung Fu: The Legend Continues",
+"value": 4564,
+"source": "Kung_Fu:_The_Legend_Continues"
+},
+{
+"answer": "Masked Rider",
+"value": 4563,
+"source": "Masked_Rider_(TV_series)"
+},
+{
+"answer": "RoboCop: The Series",
+"value": 4562,
+"source": "RoboCop_(1994_TV_series)"
+},
+{
+"answer": "Mike, Lu & Og",
+"value": 4545,
+"source": "Mike,_Lu_&_Og"
+},
+{
+"answer": "The Dana Carvey Show",
+"value": 4500,
+"source": "The_Dana_Carvey_Show"
+},
+{
+"answer": "Out of the Box",
+"value": 4484,
+"source": "Out_of_the_Box_(TV_series)"
+},
+{
+"answer": "Zoom",
+"value": 5278,
+"source": "Zoom_(1999_TV_series)"
+},
+{
+"answer": "Street Fighter",
+"value": 4471,
+"source": "Street_Fighter_(TV_series)"
+},
+{
+"answer": "BeastMaster",
+"value": 4467,
+"source": "Beastmaster_(TV_series)"
+},
+{
+"answer": "Ace Ventura: Pet Detective",
+"value": 4375,
+"source": "Ace_Ventura:_Pet_Detective_(TV_series)"
+},
+{
+"answer": "Land of the Lost",
+"value": 4371,
+"source": "Land_of_the_Lost_(1991_TV_series)"
+},
+{
+"answer": "Histeria!",
+"value": 4349,
+"source": "Histeria!"
+},
+{
+"answer": "Jungle Cubs",
+"value": 4328,
+"source": "Jungle_Cubs"
+},
+{
+"answer": "The Tribe",
+"value": 4297,
+"source": "The_Tribe_(1999_TV_series)"
+},
+{
+"answer": "Earth 2",
+"value": 4262,
+"source": "Earth_2_(TV_series)"
+},
+{
+"answer": "Super Mario World",
+"value": 4258,
+"source": "Super_Mario_World_(TV_series)"
+},
+{
+"answer": "Martial Law",
+"value": 4251,
+"source": "Martial_Law_(TV_series)"
+},
+{
+"answer": "Larry King Live",
+"value": 4245,
+"source": "Larry_King_Live"
+},
+{
+"answer": "Headbangers Ball",
+"value": 4159,
+"source": "Headbangers_Ball"
+},
+{
+"answer": "Mystic Knights of Tir Na Nog",
+"value": 4116,
+"source": "Mystic_Knights_of_Tir_Na_Nog"
+},
+{
+"answer": "Politically Incorrect",
+"value": 4089,
+"source": "Politically_Incorrect"
+},
+{
+"answer": "The Odyssey",
+"value": 4083,
+"source": "The_Odyssey_(TV_series)"
+},
+{
+"answer": "Earthworm Jim",
+"value": 4065,
+"source": "Earthworm_Jim_(TV_series)"
+},
+{
+"answer": "Christy",
+"value": 4035,
+"source": "Christy_(TV_series)"
+},
+{
+"answer": "Kratts' Creatures",
+"value": 4866,
+"source": "Kratts'_Creatures"
+},
+{
+"answer": "Theodore Tugboat",
+"value": 4027,
+"source": "Theodore_Tugboat"
+},
+{
+"answer": "Quack Pack",
+"value": 4016,
+"source": "Quack_Pack"
+},
+{
+"answer": "Superhuman Samurai Syber-Squad",
+"value": 3995,
+"source": "Superhuman_Samurai_Syber-Squad"
+},
+{
+"answer": "Midnight Caller",
+"value": 3993,
+"source": "Midnight_Caller"
+},
+{
+"answer": "The Newlywed Game",
+"value": 3935,
+"source": "The_Newlywed_Game"
+},
+{
+"answer": "The Sentinel",
+"value": 3900,
+"source": "The_Sentinel_(TV_series)"
+},
+{
+"answer": "Donahue",
+"value": 3819,
+"source": "The_Phil_Donahue_Show"
+},
+{
+"answer": "Father Dowling Mysteries",
+"value": 3807,
+"source": "Father_Dowling_Mysteries"
+},
+{
+"answer": "Rupert",
+"value": 3801,
+"source": "Rupert_(TV_series)"
+},
+{
+"answer": "Lonesome Dove: The Series",
+"value": 3797,
+"source": "Lonesome_Dove:_The_Series"
+},
+{
+"answer": "Figure It Out",
+"value": 3900,
+"source": "Figure_It_Out"
+},
+{
+"answer": "Kindred: The Embraced",
+"value": 3793,
+"source": "Kindred:_The_Embraced"
+},
+{
+"answer": "Any Day Now",
+"value": 3779,
+"source": "Any_Day_Now_(TV_series)"
+},
+{
+"answer": "The Avengers: United They Stand",
+"value": 3762,
+"source": "The_Avengers:_United_They_Stand"
+},
+{
+"answer": "The New Woody Woodpecker Show",
+"value": 3660,
+"source": "The_New_Woody_Woodpecker_Show"
+},
+{
+"answer": "Peak Practice",
+"value": 3618,
+"source": "Peak_Practice"
+},
+{
+"answer": "Conan the Adventurer",
+"value": 3594,
+"source": "Conan_the_Adventurer_(1992_TV_series)"
+},
+{
+"answer": "Talk Soup",
+"value": 3556,
+"source": "Talk_Soup"
+},
+{
+"answer": "Good Eats",
+"value": 3533,
+"source": "Good_Eats"
+},
+{
+"answer": "Scattergories",
+"value": 3498,
+"source": "Scattergories"
+},
+{
+"answer": "Mega Man",
+"value": 3482,
+"source": "Mega_Man_(1994_TV_series)"
+},
+{
+"answer": "The Wacky World of Tex Avery",
+"value": 3474,
+"source": "The_Wacky_World_of_Tex_Avery"
+},
+{
+"answer": "Cartoon Planet",
+"value": 3467,
+"source": "Cartoon_Planet"
+},
+{
+"answer": "Eureeka's Castle",
+"value": 4723,
+"source": "Eureeka's_Castle"
+},
+{
+"answer": "The Sylvester & Tweety Mysteries",
+"value": 3456,
+"source": "The_Sylvester_&_Tweety_Mysteries"
+},
+{
+"answer": "Flash Forward",
+"value": 3452,
+"source": "Flash_Forward"
+},
+{
+"answer": "The Brothers Grunt",
+"value": 3448,
+"source": "The_Brothers_Grunt"
+},
+{
+"answer": "Homefront",
+"value": 3414,
+"source": "Homefront_(American_TV_series)"
+},
+{
+"answer": "Extra",
+"value": 3410,
+"source": "Extra_(American_TV_program)"
+},
+{
+"answer": "Highlander: The Raven",
+"value": 3403,
+"source": "Highlander:_The_Raven"
+},
+{
+"answer": "Nightline",
+"value": 3402,
+"source": "Nightline"
+},
+{
+"answer": "Water Rats",
+"value": 3397,
+"source": "Water_Rats_(TV_series)"
+},
+{
+"answer": "Loving",
+"value": 3394,
+"source": "Loving_(TV_series)"
+},
+{
+"answer": "Biker Mice from Mars",
+"value": 1922,
+"source": "Biker_Mice_from_Mars_(2006_TV_series)"
+},
+{
+"answer": "Judge Mathis",
+"value": 3386,
+"source": "Judge_Mathis"
+},
+{
+"answer": "The Adventures of Sinbad",
+"value": 3357,
+"source": "The_Adventures_of_Sinbad"
+},
+{
+"answer": "Crossfire",
+"value": 3350,
+"source": "Crossfire_(American_TV_program)"
+},
+{
+"answer": "Monster Rancher",
+"value": 3346,
+"source": "Monster_Rancher_(TV_series)"
+},
+{
+"answer": "Neverwhere",
+"value": 3316,
+"source": "Neverwhere"
+},
+{
+"answer": "Seven Days",
+"value": 3312,
+"source": "Seven_Days_(TV_series)"
+},
+{
+"answer": "What Would You Do?",
+"value": 3410,
+"source": "What_Would_You_Do?_(2008_TV_program)"
+},
+{
+"answer": "Peter Pan & the Pirates",
+"value": 3309,
+"source": "Peter_Pan_&_the_Pirates"
+},
+{
+"answer": "Marsupilami",
+"value": 3293,
+"source": "Marsupilami_(1993_TV_series)"
+},
+{
+"answer": "The Crow: Stairway to Heaven",
+"value": 3289,
+"source": "The_Crow:_Stairway_to_Heaven"
+},
+{
+"answer": "Showtime at the Apollo",
+"value": 3273,
+"source": "Showtime_at_the_Apollo"
+},
+{
+"answer": "Team Knight Rider",
+"value": 3263,
+"source": "Team_Knight_Rider"
+},
+{
+"answer": "Sunday Night Heat",
+"value": 3261,
+"source": "WWE_Heat"
+},
+{
+"answer": "Sherlock Holmes in the 22nd Century",
+"value": 3255,
+"source": "Sherlock_Holmes_in_the_22nd_Century"
+},
+{
+"answer": "Breaker High",
+"value": 3214,
+"source": "Breaker_High"
+},
+{
+"answer": "Divorce Court",
+"value": 3194,
+"source": "Divorce_Court"
+},
+{
+"answer": "I'll Fly Away",
+"value": 3187,
+"source": "I'll_Fly_Away_(TV_series)"
+},
+{
+"answer": "Gulliver's Travels",
+"value": 3179,
+"source": "Gulliver's_Travels_(miniseries)"
+},
+{
+"answer": "Classic Concentration",
+"value": 3159,
+"source": "Concentration_(game_show)"
+},
+{
+"answer": "Viper",
+"value": 3157,
+"source": "Viper_(TV_series)"
+},
+{
+"answer": "Spellbinder",
+"value": 3137,
+"source": "Spellbinder_(TV_series)"
+},
+{
+"answer": "Ocean Girl",
+"value": 3106,
+"source": "Ocean_Girl"
+},
+{
+"answer": "Mortal Kombat: Defenders of the Realm",
+"value": 3097,
+"source": "Mortal_Kombat:_Defenders_of_the_Realm"
+},
+{
+"answer": "The Tom Green Show",
+"value": 3068,
+"source": "The_Tom_Green_Show"
+},
+{
+"answer": "Safe Harbor",
+"value": null,
+"source": null
+},
+{
+"answer": "Yan Can Cook",
+"value": 3055,
+"source": "Yan_Can_Cook"
+},
+{
+"answer": "Biography",
+"value": 3046,
+"source": "Biography_(TV_program)"
+},
+{
+"answer": "Shadow Raiders",
+"value": 3033,
+"source": "Shadow_Raiders"
+},
+{
+"answer": "Tic-Tac-Dough",
+"value": 3015,
+"source": "Tic-Tac-Dough"
+},
+{
+"answer": "Fifteen",
+"value": 3009,
+"source": "Fifteen_(TV_series)"
+},
+{
+"answer": "Booker",
+"value": 3007,
+"source": "Booker_(TV_series)"
+},
+{
+"answer": "Extreme Dinosaurs",
+"value": 2982,
+"source": "Extreme_Dinosaurs"
+},
+{
+"answer": "Win Ben Stein's Money",
+"value": 2979,
+"source": "Win_Ben_Stein's_Money"
+},
+{
+"answer": "Pensacola: Wings of Gold",
+"value": 2949,
+"source": "Pensacola:_Wings_of_Gold"
+},
+{
+"answer": "The Puzzle Place",
+"value": 2913,
+"source": "The_Puzzle_Place"
+},
+{
+"answer": "Port Charles",
+"value": 2911,
+"source": "Port_Charles"
+},
+{
+"answer": "Swamp Thing",
+"value": 2904,
+"source": "Swamp_Thing_(1990_TV_series)"
+},
+{
+"answer": "Road Rovers",
+"value": 2904,
+"source": "Road_Rovers"
+},
+{
+"answer": "E! True Hollywood Story",
+"value": 2887,
+"source": "E!_True_Hollywood_Story"
+},
+{
+"answer": "Dark Shadows",
+"value": 2870,
+"source": "Dark_Shadows_(1991_TV_series)"
+},
+{
+"answer": "M.A.N.T.I.S.",
+"value": 2869,
+"source": "M.A.N.T.I.S."
+},
+{
+"answer": "Nightman",
+"value": 2867,
+"source": "Night_Man_(TV_series)"
+},
+{
+"answer": "Transformers: Generation 2",
+"value": 2793,
+"source": "Transformers:_Generation_2"
+},
+{
+"answer": "SeaChange",
+"value": 2735,
+"source": "SeaChange"
+},
+{
+"answer": "Twenty-One",
+"value": 2726,
+"source": "Twenty-One_(game_show)"
+},
+{
+"answer": "Dog City",
+"value": 2720,
+"source": "Dog_City"
+},
+{
+"answer": "North of 60",
+"value": 2700,
+"source": "North_of_60"
+},
+{
+"answer": "The Head",
+"value": 2660,
+"source": "The_Head_(1994_TV_series)"
+},
+{
+"answer": "Poltergeist: The Legacy",
+"value": 2646,
+"source": "Poltergeist:_The_Legacy"
+},
+{
+"answer": "Bill & Ted's Excellent Adventures",
+"value": 2623,
+"source": "Bill_&_Ted's_Excellent_Adventures_(1990_TV_series)"
+},
+{
+"answer": "Exosquad",
+"value": 2619,
+"source": "Exosquad"
+},
+{
+"answer": "The O'Reilly Factor",
+"value": 2607,
+"source": "The_O'Reilly_Factor"
+},
+{
+"answer": "Wild Palms",
+"value": 2587,
+"source": "Wild_Palms"
+},
+{
+"answer": "Ground Force",
+"value": 2579,
+"source": "Ground_Force"
+},
+{
+"answer": "Silver Surfer",
+"value": 2576,
+"source": "Silver_Surfer_(TV_series)"
+},
+{
+"answer": "Toxic Crusaders",
+"value": 2563,
+"source": "Toxic_Crusaders"
+},
+{
+"answer": "Attack of the Killer Tomatoes",
+"value": 2559,
+"source": "Attack_of_the_Killer_Tomatoes_(TV_series)"
+},
+{
+"answer": "Da Vinci's Inquest",
+"value": 2537,
+"source": "Da_Vinci's_Inquest"
+},
+{
+"answer": "Space Cases",
+"value": 2736,
+"source": "Space_Cases"
+},
+{
+"answer": "Raw Toonage",
+"value": 2501,
+"source": "Raw_Toonage"
+},
+{
+"answer": "Nowhere Man",
+"value": 2495,
+"source": "Nowhere_Man_(American_TV_series)"
+},
+{
+"answer": "Fievel's American Tails",
+"value": 2468,
+"source": "Fievel's_American_Tails"
+},
+{
+"answer": "The Joker's Wild",
+"value": 2462,
+"source": "The_Joker's_Wild"
+},
+{
+"answer": "Bug Juice",
+"value": 2437,
+"source": "Bug_Juice"
+},
+{
+"answer": "Space Precinct",
+"value": 2426,
+"source": "Space_Precinct"
+},
+{
+"answer": "TekWar",
+"value": 2413,
+"source": "TekWar_(TV_series)"
+},
+{
+"answer": "Charlie Rose",
+"value": 2412,
+"source": "Charlie_Rose_(talk_show)"
+},
+{
+"answer": "Time of Your Life",
+"value": 2389,
+"source": "Time_of_Your_Life_(American_TV_series)"
+},
+{
+"answer": "Geraldo",
+"value": 2371,
+"source": "Geraldo_(talk_show)"
+},
+{
+"answer": "Tattooed Teenage Alien Fighters from Beverly Hills",
+"value": 2319,
+"source": "Tattooed_Teenage_Alien_Fighters_from_Beverly_Hills"
+},
+{
+"answer": "Ready or Not",
+"value": 2311,
+"source": "Ready_or_Not_(Canadian_TV_series)"
+},
+{
+"answer": "Love Connection",
+"value": 2301,
+"source": "Love_Connection"
+},
+{
+"answer": "The Chevy Chase Show",
+"value": 2294,
+"source": "The_Chevy_Chase_Show"
+},
+{
+"answer": "Time Trax",
+"value": 2290,
+"source": "Time_Trax"
+},
+{
+"answer": "The Cosby Mysteries",
+"value": 2228,
+"source": "The_Cosby_Mysteries"
+},
+{
+"answer": "120 Minutes",
+"value": 2218,
+"source": "120_Minutes"
+},
+{
+"answer": "Harsh Realm",
+"value": 2179,
+"source": "Harsh_Realm"
+},
+{
+"answer": "First Wave",
+"value": 2168,
+"source": "First_Wave_(TV_series)"
+},
+{
+"answer": "Generations",
+"value": 2161,
+"source": "Generations_(American_TV_series)"
+},
+{
+"answer": "The Journey of Allen Strange",
+"value": 2160,
+"source": "The_Journey_of_Allen_Strange"
+},
+{
+"answer": "The Mystery Files of Shelby Woo",
+"value": 2529,
+"source": "The_Mystery_Files_of_Shelby_Woo"
+},
+{
+"answer": "Prime Suspect",
+"value": 2146,
+"source": "Prime_Suspect_(American_TV_series)"
+},
+{
+"answer": "Fun House",
+"value": 2146,
+"source": "Fun_House_(British_game_show)"
+},
+{
+"answer": "Cartoon Sushi",
+"value": 2140,
+"source": "Cartoon_Sushi"
+},
+{
+"answer": "Allegra's Window",
+"value": 2957,
+"source": "Allegra's_Window"
+},
+{
+"answer": "Nick News",
+"value": 2133,
+"source": "Nick_News"
+},
+{
+"answer": "Now and Again",
+"value": 2115,
+"source": "Now_and_Again"
+},
+{
+"answer": "Where in Time Is Carmen Sandiego?",
+"value": 2094,
+"source": "Where_in_Time_Is_Carmen_Sandiego?_(game_show)"
+},
+{
+"answer": "A Current Affair",
+"value": 2085,
+"source": "A_Current_Affair_(American_TV_program)"
+},
+{
+"answer": "Legend",
+"value": 2083,
+"source": "Legend_(TV_series)"
+},
+{
+"answer": "Martha Stewart Living",
+"value": 2074,
+"source": "Martha_Stewart_Living"
+},
+{
+"answer": "The Jon Stewart Show",
+"value": 2066,
+"source": "The_Jon_Stewart_Show"
+},
+{
+"answer": "Fantasy Island",
+"value": 2050,
+"source": "Fantasy_Island_(1998_TV_series)"
+},
+{
+"answer": "The Love Boat: The Next Wave",
+"value": 2039,
+"source": "Love_Boat:_The_Next_Wave"
+},
+{
+"answer": "Monday Night Football",
+"value": 998,
+"source": "Monday_Night_Football_(British_TV_programme)"
+},
+{
+"answer": "Droopy, Master Detective",
+"value": 2031,
+"source": "Droopy,_Master_Detective"
+},
+{
+"answer": "Traders",
+"value": 1998,
+"source": "Traders_(TV_series)"
+},
+{
+"answer": "Bucky O'Hare and the Toad Wars",
+"value": 1960,
+"source": "Bucky_O'Hare_and_the_Toad_Wars!"
+},
+{
+"answer": "Voltron: The Third Dimension",
+"value": 1957,
+"source": "Voltron:_The_Third_Dimension"
+},
+{
+"answer": "Nick Arcade",
+"value": 1996,
+"source": "Nick_Arcade"
+},
+{
+"answer": "Skeleton Warriors",
+"value": 1951,
+"source": "Skeleton_Warriors"
+},
+{
+"answer": "Changing Rooms",
+"value": 1935,
+"source": "Changing_Rooms"
+},
+{
+"answer": "Camp Candy",
+"value": 1930,
+"source": "Camp_Candy"
+},
+{
+"answer": "Bugs",
+"value": 1927,
+"source": "Bugs_(TV_series)"
+},
+{
+"answer": "Wild & Crazy Kids",
+"value": 2026,
+"source": "Wild_&_Crazy_Kids"
+},
+{
+"answer": "Supermarket Sweep",
+"value": 1753,
+"source": "Supermarket_Sweep_(British_game_show)"
+},
+{
+"answer": "PSI Factor: Chronicles of the Paranormal",
+"value": 1894,
+"source": "Psi_Factor"
+},
+{
+"answer": "WCW Thunder",
+"value": 1880,
+"source": "WCW_Thunder"
+},
+{
+"answer": "The New Adventures of Robin Hood",
+"value": 1822,
+"source": "The_New_Adventures_of_Robin_Hood"
+},
+{
+"answer": "Big Guy and Rusty the Boy Robot",
+"value": 1809,
+"source": "Big_Guy_and_Rusty_the_Boy_Robot_(TV_series)"
+},
+{
+"answer": "Widget the World Watcher",
+"value": 1774,
+"source": "Widget_(TV_series)"
+},
+{
+"answer": "The Wizard of Oz",
+"value": 1753,
+"source": "The_Wizard_of_Oz_(TV_series)"
+},
+{
+"answer": "Reasonable Doubts",
+"value": 1726,
+"source": "Reasonable_Doubts"
+},
+{
+"answer": "The New Yankee Workshop",
+"value": 1726,
+"source": "The_New_Yankee_Workshop"
+},
+{
+"answer": "Yo Yogi!",
+"value": 1681,
+"source": "Yo_Yogi!"
+},
+{
+"answer": "World's Wildest Police Videos",
+"value": 1673,
+"source": "World's_Wildest_Police_Videos"
+},
+{
+"answer": "Ripley's Believe It or Not!",
+"value": 1632,
+"source": "Ripley's_Believe_It_or_Not!_(2000_TV_series)"
+},
+{
+"answer": "Burke's Law",
+"value": 1615,
+"source": "Burke's_Law_(1994_TV_series)"
+},
+{
+"answer": "Civil Wars",
+"value": 1604,
+"source": "Civil_Wars_(TV_series)"
+},
+{
+"answer": "Profit",
+"value": 1600,
+"source": "Profit_(TV_series)"
+},
+{
+"answer": "Shop 'til You Drop",
+"value": 1558,
+"source": "Shop_'til_You_Drop"
+},
+{
+"answer": "Dink, the Little Dinosaur",
+"value": 1599,
+"source": "Dink,_the_Little_Dinosaur"
+},
+{
+"answer": "Brooklyn South",
+"value": 1587,
+"source": "Brooklyn_South"
+},
+{
+"answer": "Hard Copy",
+"value": 1574,
+"source": "Hard_Copy_(TV_program)"
+},
+{
+"answer": "Battle Dome",
+"value": 1558,
+"source": "Battle_Dome"
+},
+{
+"answer": "Square One TV",
+"value": 2083,
+"source": "Square_One_Television"
+},
+{
+"answer": "Double Dragon",
+"value": 1548,
+"source": "Double_Dragon_(TV_series)"
+},
+{
+"answer": "Primetime Live",
+"value": 1545,
+"source": "Primetime_(American_TV_program)"
+},
+{
+"answer": "ProStars",
+"value": 1539,
+"source": "ProStars"
+},
+{
+"answer": "Tarzan: The Epic Adventures",
+"value": 1536,
+"source": "Tarzan:_The_Epic_Adventures"
+},
+{
+"answer": "Roundhouse",
+"value": 1522,
+"source": "Roundhouse_(TV_series)"
+},
+{
+"answer": "Hammerman",
+"value": 1513,
+"source": "Hammerman"
+},
+{
+"answer": "G.I. Joe Extreme",
+"value": 1508,
+"source": "G.I._Joe_Extreme"
+},
+{
+"answer": "Central Park West",
+"value": 1496,
+"source": "Central_Park_West_(TV_series)"
+},
+{
+"answer": "Madison",
+"value": 1494,
+"source": "Madison_(TV_series)"
+},
+{
+"answer": "America's Funniest People",
+"value": 1445,
+"source": "America's_Funniest_People"
+},
+{
+"answer": "High Incident",
+"value": 1416,
+"source": "High_Incident"
+},
+{
+"answer": "Swans Crossing",
+"value": 1403,
+"source": "Swans_Crossing"
+},
+{
+"answer": "Problem Child",
+"value": 1401,
+"source": "Problem_Child_(TV_series)"
+},
+{
+"answer": "Baseball Tonight",
+"value": 1392,
+"source": "Baseball_Tonight"
+},
+{
+"answer": "Acapulco H.E.A.T.",
+"value": 1386,
+"source": "Acapulco_H.E.A.T."
+},
+{
+"answer": "Judge Joe Brown",
+"value": 1359,
+"source": "Judge_Joe_Brown"
+},
+{
+"answer": "MTV Spring Break",
+"value": 1342,
+"source": "MTV_Spring_Break"
+},
+{
+"answer": "Darkstalkers",
+"value": 1333,
+"source": "Darkstalkers_(TV_series)"
+},
+{
+"answer": "Cro",
+"value": 1317,
+"source": "Cro_(TV_series)"
+},
+{
+"answer": "The Edge",
+"value": 1309,
+"source": "The_Edge_(TV_series)"
+},
+{
+"answer": "Brimstone",
+"value": 1302,
+"source": "Brimstone_(TV_series)"
+},
+{
+"answer": "Malibu Shores",
+"value": 1301,
+"source": "Malibu_Shores"
+},
+{
+"answer": "Under the Umbrella Tree",
+"value": 1293,
+"source": "Under_the_Umbrella_Tree"
+},
+{
+"answer": "The Client",
+"value": 1291,
+"source": "The_Client_(TV_series)"
+},
+{
+"answer": "Second Noah",
+"value": 1261,
+"source": "Second_Noah"
+},
+{
+"answer": "Kid 'n Play",
+"value": 1261,
+"source": "Kid_'n_Play_(TV_series)"
+},
+{
+"answer": "The City",
+"value": 1255,
+"source": "The_City_(1995_TV_series)"
+},
+{
+"answer": "Later with Greg Kinnear",
+"value": 1252,
+"source": "Later_(talk_show)"
+},
+{
+"answer": "Upright Citizens Brigade",
+"value": 1196,
+"source": "Upright_Citizens_Brigade_(TV_series)"
+},
+{
+"answer": "Hardball with Chris Matthews",
+"value": 1196,
+"source": "Hardball_with_Chris_Matthews"
+},
+{
+"answer": "ComicView",
+"value": 1193,
+"source": "ComicView"
+},
+{
+"answer": "The Net",
+"value": 1189,
+"source": "The_Net_(American_TV_series)"
+},
+{
+"answer": "The Richard Bey Show",
+"value": 1157,
+"source": "The_Richard_Bey_Show"
+},
+{
+"answer": "NFL Primetime",
+"value": 1144,
+"source": "NFL_Primetime"
+},
+{
+"answer": "Little Rosey",
+"value": 1134,
+"source": "Little_Rosey"
+},
+{
+"answer": "General Hospital",
+"value": 767,
+"source": "General_Hospital_(British_TV_series)"
+},
+{
+"answer": "Young Robin Hood",
+"value": 1105,
+"source": "Young_Robin_Hood"
+},
+{
+"answer": "The Dennis Miller Show",
+"value": 1099,
+"source": "The_Dennis_Miller_Show"
+},
+{
+"answer": "Studs",
+"value": 1096,
+"source": "Studs_(game_show)"
+},
+{
+"answer": "High Tide",
+"value": 1076,
+"source": "High_Tide_(TV_series)"
+},
+{
+"answer": "New Kids on the Block",
+"value": 1066,
+"source": "New_Kids_on_the_Block_(TV_series)"
+},
+{
+"answer": "VR.5",
+"value": 1058,
+"source": "VR.5"
+},
+{
+"answer": "Emeril Live",
+"value": 1057,
+"source": "Emeril_Live"
+},
+{
+"answer": "The Trials of Rosie O'Neill",
+"value": 1054,
+"source": "The_Trials_of_Rosie_O'Neill"
+},
+{
+"answer": "Sightings",
+"value": 1047,
+"source": "Sightings_(TV_series)"
+},
+{
+"answer": "NBA Inside Stuff",
+"value": 1045,
+"source": "NBA_Inside_Stuff"
+},
+{
+"answer": "Storytellers",
+"value": 1037,
+"source": "VH1_Storytellers"
+},
+{
+"answer": "ECW Hardcore TV",
+"value": 1031,
+"source": "ECW_Hardcore_TV"
+},
+{
+"answer": "Pacific Palisades",
+"value": 1029,
+"source": "Pacific_Palisades_(TV_series)"
+},
+{
+"answer": "Equal Justice",
+"value": 1003,
+"source": "Equal_Justice_(TV_series)"
+},
+{
+"answer": "Mad Jack the Pirate",
+"value": 1002,
+"source": "Mad_Jack_the_Pirate"
+},
+{
+"answer": "WWF Superstars",
+"value": 984,
+"source": "WWF_Superstars"
+},
+{
+"answer": "Relativity",
+"value": 980,
+"source": "Relativity_(TV_series)"
+},
+{
+"answer": "Wasteland",
+"value": 978,
+"source": "Wasteland_(American_TV_series)"
+},
+{
+"answer": "Jep!",
+"value": 974,
+"source": "Jep!"
+},
+{
+"answer": "Strange World",
+"value": 973,
+"source": "Strange_World_(TV_series)"
+},
+{
+"answer": "Get the Picture",
+"value": 971,
+"source": "Get_the_Picture_(game_show)"
+},
+{
+"answer": "Oddities",
+"value": 970,
+"source": "Oddities_(TV_series)"
+},
+{
+"answer": "The Burning Zone",
+"value": 961,
+"source": "The_Burning_Zone"
+},
+{
+"answer": "Click",
+"value": 960,
+"source": "Click_(Philippine_TV_series)"
+},
+{
+"answer": "L.A. Heat",
+"value": 958,
+"source": "L.A._Heat_(TV_series)"
+},
+{
+"answer": "Fred Penner's Place",
+"value": 953,
+"source": "Fred_Penner's_Place"
+},
+{
+"answer": "Newton's Apple",
+"value": 930,
+"source": "Newton's_Apple"
+},
+{
+"answer": "Rap City",
+"value": 926,
+"source": "Rap_City"
+},
+{
+"answer": "Harts of the West",
+"value": 925,
+"source": "Harts_of_the_West"
+},
+{
+"answer": "Wish Kid",
+"value": 907,
+"source": "Wish_Kid"
+},
+{
+"answer": "Cupid",
+"value": 902,
+"source": "Cupid_(1998_TV_series)"
+},
+{
+"answer": "The Howard Stern Show",
+"value": 888,
+"source": "The_Howard_Stern_Show_(TV_program)"
+},
+{
+"answer": "Soldier of Fortune, Inc.",
+"value": 887,
+"source": "Soldier_of_Fortune,_Inc."
+},
+{
+"answer": "Greed",
+"value": 881,
+"source": "Greed_(game_show)"
+},
+{
+"answer": "Real TV",
+"value": 872,
+"source": "Real_TV"
+},
+{
+"answer": "Wheel 2000",
+"value": 841,
+"source": "Wheel_2000"
+},
+{
+"answer": "Dead Man's Gun",
+"value": 829,
+"source": "Dead_Man's_Gun"
+},
+{
+"answer": "Gabriel's Fire",
+"value": 827,
+"source": "Gabriel's_Fire"
+},
+{
+"answer": "Hyperion Bay",
+"value": 804,
+"source": "Hyperion_Bay"
+},
+{
+"answer": "The Roseanne Show",
+"value": 787,
+"source": "The_Roseanne_Show"
+},
+{
+"answer": "House of Style",
+"value": 786,
+"source": "House_of_Style"
+},
+{
+"answer": "Loveline",
+"value": 784,
+"source": "Loveline_(TV_series)"
+},
+{
+"answer": "Snoops",
+"value": 770,
+"source": "Snoops_(1999_TV_series)"
+},
+{
+"answer": "Avenger Penguins",
+"value": 769,
+"source": "Avenger_Penguins"
+},
+{
+"answer": "The Genie from Down Under",
+"value": 763,
+"source": "The_Genie_from_Down_Under"
+},
+{
+"answer": "Strange Luck",
+"value": 755,
+"source": "Strange_Luck"
+},
+{
+"answer": "TV's Bloopers & Practical Jokes",
+"value": 754,
+"source": "TV's_Bloopers_&_Practical_Jokes"
+},
+{
+"answer": "The Grind",
+"value": 739,
+"source": "The_Grind_(TV_series)"
+},
+{
+"answer": "Mirror, Mirror",
+"value": 730,
+"source": "Mirror,_Mirror_(TV_series)"
+},
+{
+"answer": "Hometime",
+"value": 730,
+"source": "Hometime_(American_TV_series)"
+},
+{
+"answer": "Donny & Marie",
+"value": 721,
+"source": "Donny_&_Marie_(1998_TV_series)"
+},
+{
+"answer": "Long Ago and Far Away",
+"value": 721,
+"source": "Long_Ago_and_Far_Away_(TV_series)"
+},
+{
+"answer": "Gladiators 2000",
+"value": 707,
+"source": "Gladiators_2000"
+},
+{
+"answer": "Mother Goose and Grimm",
+"value": 681,
+"source": "Mother_Goose_and_Grimm_(TV_series)"
+},
+{
+"answer": "Michael Hayes",
+"value": 668,
+"source": "Michael_Hayes_(TV_series)"
+},
+{
+"answer": "Zazoo U",
+"value": 664,
+"source": "Zazoo_U"
+},
+{
+"answer": "Turks",
+"value": 654,
+"source": "Turks_(TV_series)"
+},
+{
+"answer": "Dennis Miller Live",
+"value": 648,
+"source": "Dennis_Miller_Live"
+},
+{
+"answer": "Nothing Sacred",
+"value": 619,
+"source": "Nothing_Sacred_(TV_series)"
+},
+{
+"answer": "The Magic Hour",
+"value": 617,
+"source": "The_Magic_Hour_(talk_show)"
+},
+{
+"answer": "The Late Late Show with Tom Snyder",
+"value": 616,
+"source": "The_Late_Late_Show_with_Tom_Snyder"
+},
+{
+"answer": "Trinity",
+"value": 599,
+"source": "Trinity_(British_TV_series)"
+},
+{
+"answer": "Day One",
+"value": 593,
+"source": "Day_One_(TV_series)"
+},
+{
+"answer": "Air America",
+"value": 586,
+"source": "Air_America_(TV_series)"
+},
+{
+"answer": "Exit 57",
+"value": 582,
+"source": "Exit_57"
+},
+{
+"answer": "The Keenen Ivory Wayans Show",
+"value": 573,
+"source": "The_Keenen_Ivory_Wayans_Show"
+},
+{
+"answer": "C-16: FBI",
+"value": 572,
+"source": "C-16:_FBI"
+},
+{
+"answer": "Leeza",
+"value": 566,
+"source": "Leeza"
+},
+{
+"answer": "Make the Grade",
+"value": 563,
+"source": "Make_the_Grade"
+},
+{
+"answer": "Rolonda",
+"value": 561,
+"source": "Rolonda"
+},
+{
+"answer": "Essence of Emeril",
+"value": 550,
+"source": "Essence_of_Emeril"
+},
+{
+"answer": "Charles Perez",
+"value": 527,
+"source": "Charles_Perez"
+},
+{
+"answer": "Players",
+"value": 518,
+"source": "Players_(1997_TV_series)"
+},
+{
+"answer": "Mercy Point",
+"value": 517,
+"source": "Mercy_Point"
+},
+{
+"answer": "EZ Streets",
+"value": 515,
+"source": "EZ_Streets"
+},
+{
+"answer": "Sweet Justice",
+"value": 513,
+"source": "Sweet_Justice"
+},
+{
+"answer": "The Kingdom",
+"value": 508,
+"source": "The_KingDom"
+},
+{
+"answer": "Shannon's Deal",
+"value": 507,
+"source": "Shannon's_Deal"
+},
+{
+"answer": "Think Fast",
+"value": 506,
+"source": "Think_Fast_(1989_game_show)"
+},
+{
+"answer": "L.A. Doctors",
+"value": 496,
+"source": "L.A._Doctors"
+},
+{
+"answer": "Teen Summit",
+"value": 496,
+"source": "Teen_Summit"
+},
+{
+"answer": "LAPD: Life on the Beat",
+"value": 492,
+"source": "LAPD:_Life_on_the_Beat"
+},
+{
+"answer": "Rescue 77",
+"value": 490,
+"source": "Rescue_77"
+},
+{
+"answer": "Vengeance Unlimited",
+"value": 480,
+"source": "Vengeance_Unlimited"
+},
+{
+"answer": "Knights and Warriors",
+"value": 479,
+"source": "Knights_and_Warriors"
+},
+{
+"answer": "Video Soul",
+"value": 461,
+"source": "Video_Soul"
+},
+{
+"answer": "Under Suspicion",
+"value": 455,
+"source": "Under_Suspicion_(TV_series)"
+},
+{
+"answer": "Northwood",
+"value": 441,
+"source": "Northwood_(TV_series)"
+},
+{
+"answer": "Street Smarts",
+"value": 441,
+"source": "Street_Smarts"
+},
+{
+"answer": "You're On!",
+"value": 404,
+"source": "You're_On!"
+},
+{
+"answer": "Buddy Faro",
+"value": 402,
+"source": "Buddy_Faro"
+},
+{
+"answer": "Debt",
+"value": 395,
+"source": "Debt_(game_show)"
+},
+{
+"answer": "Turning Point",
+"value": 392,
+"source": "Turning_Point_(TV_program)"
+},
+{
+"answer": "To Have & to Hold",
+"value": 391,
+"source": "To_Have_&_to_Hold_(American_TV_series)"
+},
+{
+"answer": "Total Security",
+"value": 379,
+"source": "Total_Security_(TV_series)"
+},
+{
+"answer": "Storytime",
+"value": 371,
+"source": "Storytime_(TV_programme)"
+},
+{
+"answer": "Forgive or Forget",
+"value": 368,
+"source": "Forgive_or_Forget"
+},
+{
+"answer": "The Howie Mandel Show",
+"value": 350,
+"source": "The_Howie_Mandel_Show"
+},
+{
+"answer": "How to Boil Water",
+"value": 350,
+"source": "How_to_Boil_Water"
+},
+{
+"answer": "Trump Card",
+"value": 347,
+"source": "Trump_Card_(game_show)"
+},
+{
+"answer": "The Martin Short Show",
+"value": 344,
+"source": "The_Martin_Short_Show_(1994_TV_series)"
+},
+{
+"answer": "Against the Law",
+"value": 342,
+"source": "Against_the_Law_(TV_series)"
+},
+{
+"answer": "Change of Heart",
+"value": 340,
+"source": "Change_of_Heart_(TV_series)"
+},
+{
+"answer": "Feds",
+"value": 324,
+"source": "Feds_(TV_series)"
+},
+{
+"answer": "Courthouse",
+"value": 321,
+"source": "Courthouse_(TV_series)"
+},
+{
+"answer": "Great Chefs",
+"value": 318,
+"source": "Great_Chefs"
+},
+{
+"answer": "Encounters: The Hidden Truth",
+"value": 315,
+"source": "Encounters_(TV_series)"
+},
+{
+"answer": "Masters of the Maze",
+"value": 308,
+"source": "Masters_of_the_Maze"
+},
+{
+"answer": "Real Stories of the Highway Patrol",
+"value": 300,
+"source": "Real_Stories_of_the_Highway_Patrol"
+},
+{
+"answer": "Ready... Set... Cook!",
+"value": 297,
+"source": "Ready..._Set..._Cook!"
+},
+{
+"answer": "Mike and Maty",
+"value": 290,
+"source": "Mike_and_Maty"
+},
+{
+"answer": "Dellaventura",
+"value": 277,
+"source": "Dellaventura"
+},
+{
+"answer": "The Vacant Lot",
+"value": 247,
+"source": "The_Vacant_Lot"
+},
+{
+"answer": "When Animals Attack!",
+"value": 240,
+"source": "When_Animals_Attack!"
+},
+{
+"answer": "Vibe",
+"value": 234,
+"source": "Vibe_(talk_show)"
+},
+{
+"answer": "The Big Date",
+"value": 231,
+"source": "The_Big_Date"
+},
+{
+"answer": "Prince Street",
+"value": 226,
+"source": "Prince_Street_(TV_series)"
+},
+{
+"answer": "Gordon Elliott",
+"value": 221,
+"source": "The_Gordon_Elliott_Show"
+},
+{
+"answer": "The Challengers",
+"value": 218,
+"source": "The_Challengers_(game_show)"
+},
+{
+"answer": "Winning Lines",
+"value": 211,
+"source": "Winning_Lines_(American_game_show)"
+},
+{
+"answer": "Eye to Eye with Connie Chung",
+"value": 208,
+"source": "Eye_to_Eye_with_Connie_Chung"
+},
+{
+"answer": "Bzzz!",
+"value": 198,
+"source": "Bzzz!"
+},
+{
+"answer": "American Journal",
+"value": 176,
+"source": "American_Journal"
+},
+{
+"answer": "Strange Universe",
+"value": 162,
+"source": "Strange_Universe"
+},
+{
+"answer": "Pictionary",
+"value": 158,
+"source": "Pictionary_(1997_game_show)"
+},
+{
+"answer": "It's Your Chance of a Lifetime",
+"value": 145,
+"source": "It's_Your_Chance_of_a_Lifetime"
+},
+{
+"answer": "Streets of Laredo",
+"value": 120,
+"source": "Streets_of_Laredo"
+},
+{
+"answer": "I Witness Video",
+"value": 91,
+"source": "I_Witness_Video"
+},
+{
+"answer": "Sweating Bullets",
+"value": 38,
+"source": "Sweating_Bullets"
+}
+]
+}

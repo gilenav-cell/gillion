@@ -1,0 +1,856 @@
+{
+"question": "Name a kind of fish (one you might catch, keep in a tank or see on a menu)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Shark",
+"value": 64628,
+"source": "Shark"
+},
+{
+"answer": "Catfish",
+"value": 36113,
+"source": "Catfish"
+},
+{
+"answer": "Salmon",
+"value": 30347,
+"source": "Salmon"
+},
+{
+"answer": "Cod",
+"value": 31426,
+"source": "Cod"
+},
+{
+"answer": "Mahi-mahi",
+"value": 33337,
+"source": "Mahi-mahi"
+},
+{
+"answer": "Tuna",
+"value": 26471,
+"source": "Tuna"
+},
+{
+"answer": "Tilapia",
+"value": 26288,
+"source": "Tilapia"
+},
+{
+"answer": "Goldfish",
+"value": 20688,
+"source": "Goldfish"
+},
+{
+"answer": "Swordfish",
+"value": 21465,
+"source": "Swordfish"
+},
+{
+"answer": "Halibut",
+"value": 21230,
+"source": "Halibut"
+},
+{
+"answer": "Clownfish",
+"value": 19535,
+"source": "Clownfish"
+},
+{
+"answer": "Seahorse",
+"value": 34320,
+"source": "Seahorse"
+},
+{
+"answer": "Eel",
+"value": 27637,
+"source": "Eel"
+},
+{
+"answer": "Trout",
+"value": 17054,
+"source": "Trout"
+},
+{
+"answer": "Sturgeon",
+"value": 31742,
+"source": "Sturgeon"
+},
+{
+"answer": "Barracuda",
+"value": 28288,
+"source": "Barracuda"
+},
+{
+"answer": "Mackerel",
+"value": 21512,
+"source": "Mackerel"
+},
+{
+"answer": "Stingray",
+"value": 26988,
+"source": "Stingray"
+},
+{
+"answer": "Piranha",
+"value": 25382,
+"source": "Piranha"
+},
+{
+"answer": "Sardine",
+"value": 19977,
+"source": "Sardine"
+},
+{
+"answer": "Grouper",
+"value": 18715,
+"source": "Grouper"
+},
+{
+"answer": "Anchovy",
+"value": 17468,
+"source": "Anchovy"
+},
+{
+"answer": "Pufferfish",
+"value": 20801,
+"source": "Tetraodontidae"
+},
+{
+"answer": "Carp",
+"value": 15070,
+"source": "Carp"
+},
+{
+"answer": "Walleye",
+"value": 15569,
+"source": "Walleye"
+},
+{
+"answer": "Haddock",
+"value": 15524,
+"source": "Haddock"
+},
+{
+"answer": "Herring",
+"value": 14133,
+"source": "Herring"
+},
+{
+"answer": "Whale shark",
+"value": 56025,
+"source": "Whale_shark"
+},
+{
+"answer": "Marlin",
+"value": 13747,
+"source": "Marlin"
+},
+{
+"answer": "Flounder",
+"value": 12265,
+"source": "Flounder"
+},
+{
+"answer": "Bass",
+"value": 10570,
+"source": "Bass_(fish)"
+},
+{
+"answer": "Bull shark",
+"value": 37298,
+"source": "Bull_shark"
+},
+{
+"answer": "Guppy",
+"value": 14008,
+"source": "Guppy"
+},
+{
+"answer": "Lionfish",
+"value": 36195,
+"source": "Lionfish"
+},
+{
+"answer": "Bluegill",
+"value": 11278,
+"source": "Bluegill"
+},
+{
+"answer": "Tiger shark",
+"value": 31001,
+"source": "Tiger_shark"
+},
+{
+"answer": "Hammerhead shark",
+"value": 26602,
+"source": "Hammerhead_shark"
+},
+{
+"answer": "Pollock",
+"value": 13850,
+"source": "Pollock"
+},
+{
+"answer": "Wahoo",
+"value": 13684,
+"source": "Wahoo"
+},
+{
+"answer": "Perch",
+"value": 8902,
+"source": "Perch"
+},
+{
+"answer": "Arctic char",
+"value": 16374,
+"source": "Arctic_char"
+},
+{
+"answer": "Coelacanth",
+"value": 50124,
+"source": "Coelacanth"
+},
+{
+"answer": "Gar",
+"value": 13017,
+"source": "Gar"
+},
+{
+"answer": "Monkfish",
+"value": 14116,
+"source": "Lophius"
+},
+{
+"answer": "Anglerfish",
+"value": 39486,
+"source": "Anglerfish"
+},
+{
+"answer": "Chilean sea bass",
+"value": 14161,
+"source": "Patagonian_toothfish"
+},
+{
+"answer": "Mola mola",
+"value": 46317,
+"source": "Ocean_sunfish"
+},
+{
+"answer": "Sole",
+"value": 9348,
+"source": "Sole_(fish)"
+},
+{
+"answer": "Muskie",
+"value": 12446,
+"source": "Muskellunge"
+},
+{
+"answer": "Sailfish",
+"value": 10759,
+"source": "Sailfish"
+},
+{
+"answer": "Moray eel",
+"value": 19405,
+"source": "Moray_eel"
+},
+{
+"answer": "Turbot",
+"value": 12534,
+"source": "Turbot"
+},
+{
+"answer": "Branzino",
+"value": 11928,
+"source": "European_seabass"
+},
+{
+"answer": "Oarfish",
+"value": 26899,
+"source": "Oarfish"
+},
+{
+"answer": "Sockeye",
+"value": 12556,
+"source": "Sockeye_salmon"
+},
+{
+"answer": "Skate",
+"value": 10922,
+"source": "Skate_(fish)"
+},
+{
+"answer": "Tarpon",
+"value": 8368,
+"source": "Tarpon"
+},
+{
+"answer": "Lamprey",
+"value": 25944,
+"source": "Lamprey"
+},
+{
+"answer": "Drum",
+"value": 8995,
+"source": "Drum"
+},
+{
+"answer": "Chinook",
+"value": 11290,
+"source": "Chinook_salmon"
+},
+{
+"answer": "Crappie",
+"value": 5545,
+"source": "Crappie"
+},
+{
+"answer": "Yellowfin tuna",
+"value": 11956,
+"source": "Yellowfin_tuna"
+},
+{
+"answer": "Nurse shark",
+"value": 12869,
+"source": "Nurse_shark"
+},
+{
+"answer": "Shad",
+"value": null,
+"source": null
+},
+{
+"answer": "Lungfish",
+"value": 17174,
+"source": "Lungfish"
+},
+{
+"answer": "Whitefish",
+"value": 7547,
+"source": "Whitefish_(fisheries_term)"
+},
+{
+"answer": "Brown trout",
+"value": 10118,
+"source": "Brown_trout"
+},
+{
+"answer": "Hagfish",
+"value": 18925,
+"source": "Hagfish"
+},
+{
+"answer": "Minnow",
+"value": 6377,
+"source": "Minnow"
+},
+{
+"answer": "Bonito",
+"value": 10256,
+"source": "Bonito"
+},
+{
+"answer": "Remora",
+"value": 16213,
+"source": "Remora"
+},
+{
+"answer": "Pompano",
+"value": 7611,
+"source": "Pompano"
+},
+{
+"answer": "Steelhead",
+"value": 8822,
+"source": "Steelhead"
+},
+{
+"answer": "Skipjack",
+"value": 9697,
+"source": "Skipjack_tuna"
+},
+{
+"answer": "Betta",
+"value": 4856,
+"source": "Betta"
+},
+{
+"answer": "Angelfish",
+"value": 4918,
+"source": "Pterophyllum"
+},
+{
+"answer": "Barramundi",
+"value": 20564,
+"source": "Barramundi"
+},
+{
+"answer": "Flying fish",
+"value": 14000,
+"source": "Flying_fish"
+},
+{
+"answer": "Smelt",
+"value": 5949,
+"source": "Smelt_(fish)"
+},
+{
+"answer": "Brook trout",
+"value": 7456,
+"source": "Brook_trout"
+},
+{
+"answer": "Triggerfish",
+"value": 10119,
+"source": "Triggerfish"
+},
+{
+"answer": "Parrotfish",
+"value": 9796,
+"source": "Parrotfish"
+},
+{
+"answer": "Cobia",
+"value": 6435,
+"source": "Cobia"
+},
+{
+"answer": "Orange roughy",
+"value": 6970,
+"source": "Orange_roughy"
+},
+{
+"answer": "Albacore",
+"value": 7951,
+"source": "Albacore"
+},
+{
+"answer": "Basa",
+"value": 16636,
+"source": "Basa_(fish)"
+},
+{
+"answer": "Cichlid",
+"value": 11169,
+"source": "Cichlid"
+},
+{
+"answer": "Arapaima",
+"value": 15790,
+"source": "Arapaima"
+},
+{
+"answer": "Pike",
+"value": 2055,
+"source": "Pike"
+},
+{
+"answer": "Yellowtail",
+"value": 3940,
+"source": "Yellowtail_(fish)"
+},
+{
+"answer": "Coho",
+"value": 6878,
+"source": "Coho_salmon"
+},
+{
+"answer": "Blue tang",
+"value": 8182,
+"source": "Paracanthurus"
+},
+{
+"answer": "Hake",
+"value": 15981,
+"source": "Hake"
+},
+{
+"answer": "Sheepshead",
+"value": 4381,
+"source": "Archosargus_probatocephalus"
+},
+{
+"answer": "Snook",
+"value": 4768,
+"source": "Common_snook"
+},
+{
+"answer": "Bonefish",
+"value": 2987,
+"source": "Bonefish"
+},
+{
+"answer": "Lake trout",
+"value": 5580,
+"source": "Lake_trout"
+},
+{
+"answer": "Bullhead",
+"value": 3136,
+"source": "Brown_bullhead"
+},
+{
+"answer": "Tilefish",
+"value": 3437,
+"source": "Tilefish"
+},
+{
+"answer": "Paddlefish",
+"value": 9516,
+"source": "Paddlefish"
+},
+{
+"answer": "Wrasse",
+"value": 6281,
+"source": "Wrasse"
+},
+{
+"answer": "Bowfin",
+"value": 8831,
+"source": "Bowfin"
+},
+{
+"answer": "Oscar",
+"value": 6587,
+"source": "Oscar_(fish)"
+},
+{
+"answer": "Snapper",
+"value": 713,
+"source": "Snapper"
+},
+{
+"answer": "Arowana",
+"value": 7209,
+"source": "Arowana"
+},
+{
+"answer": "Burbot",
+"value": 8594,
+"source": "Burbot"
+},
+{
+"answer": "Sucker",
+"value": 1683,
+"source": "Catostomidae"
+},
+{
+"answer": "Butterflyfish",
+"value": 4237,
+"source": "Butterflyfish"
+},
+{
+"answer": "Stonefish",
+"value": 12853,
+"source": "Synanceia"
+},
+{
+"answer": "Mudskipper",
+"value": 13369,
+"source": "Mudskipper"
+},
+{
+"answer": "Bluefish",
+"value": 8750,
+"source": "Bluefish"
+},
+{
+"answer": "Mullet",
+"value": 10061,
+"source": "Mullet_(fish)"
+},
+{
+"answer": "Gourami",
+"value": 4992,
+"source": "Gourami"
+},
+{
+"answer": "Loach",
+"value": 5145,
+"source": "Loach"
+},
+{
+"answer": "Sablefish",
+"value": 9023,
+"source": "Sablefish"
+},
+{
+"answer": "Smallmouth bass",
+"value": 7206,
+"source": "Smallmouth_bass"
+},
+{
+"answer": "Nile perch",
+"value": 7279,
+"source": "Nile_perch"
+},
+{
+"answer": "Bluefin tuna",
+"value": 1864,
+"source": "Bluefin_tuna"
+},
+{
+"answer": "Goby",
+"value": 2691,
+"source": "Gobioidei"
+},
+{
+"answer": "Tetra",
+"value": 2841,
+"source": "Tetra"
+},
+{
+"answer": "Discus",
+"value": 3241,
+"source": "Discus_(fish)"
+},
+{
+"answer": "Opah",
+"value": 7341,
+"source": "Opah"
+},
+{
+"answer": "Pacu",
+"value": 5606,
+"source": "Pacu"
+},
+{
+"answer": "Damselfish",
+"value": 2126,
+"source": "Damselfish"
+},
+{
+"answer": "Platy",
+"value": 2450,
+"source": "Platy_(fish)"
+},
+{
+"answer": "Needlefish",
+"value": 7718,
+"source": "Needlefish"
+},
+{
+"answer": "Kokanee",
+"value": 4228,
+"source": "Kokanee_salmon"
+},
+{
+"answer": "Escolar",
+"value": 6656,
+"source": "Escolar"
+},
+{
+"answer": "Dogfish",
+"value": 1230,
+"source": "Dogfish"
+},
+{
+"answer": "Kingfish",
+"value": 966,
+"source": "Kingfish"
+},
+{
+"answer": "Rockfish",
+"value": 5665,
+"source": "Rockfish"
+},
+{
+"answer": "Molly",
+"value": 1757,
+"source": "Molly"
+},
+{
+"answer": "Peacock bass",
+"value": 3740,
+"source": "Peacock_bass"
+},
+{
+"answer": "Rock bass",
+"value": 3314,
+"source": "Rock_bass"
+},
+{
+"answer": "Mako",
+"value": 891,
+"source": "Mako"
+},
+{
+"answer": "Pipefish",
+"value": 6528,
+"source": "Pipefish"
+},
+{
+"answer": "Ling",
+"value": 4195,
+"source": "Common_ling"
+},
+{
+"answer": "Blenny",
+"value": 941,
+"source": "Blennioidei"
+},
+{
+"answer": "Scorpionfish",
+"value": 6115,
+"source": "Scorpaenidae"
+},
+{
+"answer": "Croaker",
+"value": 3193,
+"source": "Sciaenidae"
+},
+{
+"answer": "White bass",
+"value": 2499,
+"source": "White_bass"
+},
+{
+"answer": "Danio",
+"value": 1111,
+"source": "Danio"
+},
+{
+"answer": "Swordtail",
+"value": 905,
+"source": "Xiphophorus"
+},
+{
+"answer": "Menhaden",
+"value": 3896,
+"source": "Menhaden"
+},
+{
+"answer": "Barb",
+"value": 970,
+"source": "Barb_(fish)"
+},
+{
+"answer": "Sauger",
+"value": 1807,
+"source": "Sauger"
+},
+{
+"answer": "Grayling",
+"value": 1432,
+"source": "Thymallus"
+},
+{
+"answer": "Cisco",
+"value": 1316,
+"source": "Cisco_(fish)"
+},
+{
+"answer": "Jack",
+"value": 3343,
+"source": "Carangidae"
+},
+{
+"answer": "Pleco",
+"value": 747,
+"source": "Pleco"
+},
+{
+"answer": "Tautog",
+"value": 2098,
+"source": "Tautog"
+},
+{
+"answer": "Sculpin",
+"value": 3441,
+"source": "Sculpin"
+},
+{
+"answer": "Hogfish",
+"value": 2604,
+"source": "Hogfish"
+},
+{
+"answer": "Stickleback",
+"value": 3051,
+"source": "Stickleback"
+},
+{
+"answer": "Weakfish",
+"value": 1033,
+"source": "Cynoscion"
+},
+{
+"answer": "Wolffish",
+"value": 2651,
+"source": "Anarhichadidae"
+},
+{
+"answer": "Killifish",
+"value": 2799,
+"source": "Killifish"
+},
+{
+"answer": "Spot",
+"value": 908,
+"source": "Spot_(fish)"
+},
+{
+"answer": "Darter",
+"value": 2404,
+"source": "Darter"
+},
+{
+"answer": "Roosterfish",
+"value": 1728,
+"source": "Roosterfish"
+},
+{
+"answer": "Permit",
+"value": 1710,
+"source": "Permit_(fish)"
+},
+{
+"answer": "Fluke",
+"value": 808,
+"source": "Fluke"
+},
+{
+"answer": "Scup",
+"value": 753,
+"source": "Scup"
+},
+{
+"answer": "Dace",
+"value": 1823,
+"source": "Common_dace"
+},
+{
+"answer": "Grunt",
+"value": 944,
+"source": "Haemulidae"
+},
+{
+"answer": "Ladyfish",
+"value": 996,
+"source": "Elops"
+},
+{
+"answer": "Butterfish",
+"value": 879,
+"source": "Stromateidae"
+},
+{
+"answer": "Chub",
+"value": 1195,
+"source": "Chub"
+},
+{
+"answer": "Pinfish",
+"value": 607,
+"source": "Lagodon"
+},
+{
+"answer": "Shiner",
+"value": 683,
+"source": "Shiner_(fish)"
+}
+]
+}

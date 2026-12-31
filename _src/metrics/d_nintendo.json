@@ -1,0 +1,1106 @@
+{
+"question": "Name a video game or game series published by Nintendo (one answer per series or game)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Pokemon",
+"value": 112405,
+"source": "Pokémon_(video_game_series)"
+},
+{
+"answer": "Super Mario Bros.",
+"value": 44303,
+"source": "Super_Mario_Bros."
+},
+{
+"answer": "Breath of the Wild",
+"value": 44018,
+"source": "The_Legend_of_Zelda:_Breath_of_the_Wild"
+},
+{
+"answer": "The Legend of Zelda",
+"value": 24706,
+"source": "The_Legend_of_Zelda_(video_game)"
+},
+{
+"answer": "Ocarina of Time",
+"value": 53290,
+"source": "The_Legend_of_Zelda:_Ocarina_of_Time"
+},
+{
+"answer": "Kirby",
+"value": 27470,
+"source": "Kirby_(series)"
+},
+{
+"answer": "Tears of the Kingdom",
+"value": 37774,
+"source": "The_Legend_of_Zelda:_Tears_of_the_Kingdom"
+},
+{
+"answer": "Super Mario 64",
+"value": 25133,
+"source": "Super_Mario_64"
+},
+{
+"answer": "Pokemon Red and Blue",
+"value": 52133,
+"source": "Pokémon_Red,_Blue,_and_Yellow"
+},
+{
+"answer": "Mario Kart",
+"value": 20526,
+"source": "Mario_Kart"
+},
+{
+"answer": "Super Mario Galaxy",
+"value": 28544,
+"source": "Super_Mario_Galaxy"
+},
+{
+"answer": "Super Smash Bros. Ultimate",
+"value": 22198,
+"source": "Super_Smash_Bros._Ultimate"
+},
+{
+"answer": "Super Mario Odyssey",
+"value": 22063,
+"source": "Super_Mario_Odyssey"
+},
+{
+"answer": "Pokemon Scarlet and Violet",
+"value": 28779,
+"source": "Pokémon_Scarlet_and_Violet"
+},
+{
+"answer": "Donkey Kong",
+"value": 18371,
+"source": "Donkey_Kong_(1981_video_game)"
+},
+{
+"answer": "Fire Emblem",
+"value": 33581,
+"source": "Fire_Emblem"
+},
+{
+"answer": "Star Fox",
+"value": 21414,
+"source": "Star_Fox_(2026_video_game)"
+},
+{
+"answer": "Pokémon Yellow",
+"value": 52133,
+"source": "Pokémon_Red,_Blue,_and_Yellow"
+},
+{
+"answer": "Pokemon Go",
+"value": 20605,
+"source": "Pokémon_Go"
+},
+{
+"answer": "Twilight Princess",
+"value": 36232,
+"source": "The_Legend_of_Zelda:_Twilight_Princess"
+},
+{
+"answer": "Animal Crossing: New Horizons",
+"value": 18217,
+"source": "Animal_Crossing:_New_Horizons"
+},
+{
+"answer": "Mario Kart 8",
+"value": 17341,
+"source": "Mario_Kart_8"
+},
+{
+"answer": "Wii Sports",
+"value": 13270,
+"source": "Wii_Sports"
+},
+{
+"answer": "The Wind Waker",
+"value": 24890,
+"source": "The_Legend_of_Zelda:_The_Wind_Waker"
+},
+{
+"answer": "A Link to the Past",
+"value": 24706,
+"source": "The_Legend_of_Zelda:_A_Link_to_the_Past"
+},
+{
+"answer": "Majora's Mask",
+"value": 23068,
+"source": "The_Legend_of_Zelda:_Majora's_Mask"
+},
+{
+"answer": "Mario Kart World",
+"value": 21985,
+"source": "Mario_Kart_World"
+},
+{
+"answer": "Super Mario Bros. 3",
+"value": 15779,
+"source": "Super_Mario_Bros._3"
+},
+{
+"answer": "Donkey Kong Bananza",
+"value": 21065,
+"source": "Donkey_Kong_Bananza"
+},
+{
+"answer": "Super Mario Bros. Wonder",
+"value": 19389,
+"source": "Super_Mario_Bros._Wonder"
+},
+{
+"answer": "Luigi's Mansion",
+"value": 14096,
+"source": "Luigi's_Mansion"
+},
+{
+"answer": "EarthBound",
+"value": 27428,
+"source": "EarthBound"
+},
+{
+"answer": "Super Mario Sunshine",
+"value": 13444,
+"source": "Super_Mario_Sunshine"
+},
+{
+"answer": "Pokemon Sword and Shield",
+"value": 17599,
+"source": "Pokémon_Sword_and_Shield"
+},
+{
+"answer": "Super Smash Bros. Melee",
+"value": 13372,
+"source": "Super_Smash_Bros._Melee"
+},
+{
+"answer": "Animal Crossing",
+"value": 9139,
+"source": "Animal_Crossing_(video_game)"
+},
+{
+"answer": "Metroid",
+"value": 9173,
+"source": "Metroid_(video_game)"
+},
+{
+"answer": "Pokémon Gold and Silver",
+"value": 18998,
+"source": "Pokémon_Gold_and_Silver"
+},
+{
+"answer": "Super Smash Bros.",
+"value": 8721,
+"source": "Super_Smash_Bros._(video_game)"
+},
+{
+"answer": "Xenoblade Chronicles",
+"value": 20121,
+"source": "Xenoblade_Chronicles_(video_game)"
+},
+{
+"answer": "Yoshi's Island",
+"value": 11238,
+"source": "Yoshi's_Island"
+},
+{
+"answer": "Metroid Prime",
+"value": 13837,
+"source": "Metroid_Prime"
+},
+{
+"answer": "Pokémon Legends: Z-A",
+"value": 39032,
+"source": "Pokémon_Legends:_Z-A"
+},
+{
+"answer": "Duck Hunt",
+"value": 8093,
+"source": "Duck_Hunt"
+},
+{
+"answer": "New Super Mario Bros.",
+"value": 10092,
+"source": "New_Super_Mario_Bros."
+},
+{
+"answer": "Metroid Prime 4",
+"value": 18381,
+"source": "Metroid_Prime_4:_Beyond"
+},
+{
+"answer": "Super Smash Bros. Brawl",
+"value": 10125,
+"source": "Super_Smash_Bros._Brawl"
+},
+{
+"answer": "Punch-Out!!",
+"value": 7088,
+"source": "Punch-Out!!_(1987_video_game)"
+},
+{
+"answer": "Mario Kart Wii",
+"value": 7107,
+"source": "Mario_Kart_Wii"
+},
+{
+"answer": "Splatoon",
+"value": 6066,
+"source": "Splatoon_(video_game)"
+},
+{
+"answer": "Skyward Sword",
+"value": 19771,
+"source": "The_Legend_of_Zelda:_Skyward_Sword"
+},
+{
+"answer": "Metroid Dread",
+"value": 12338,
+"source": "Metroid_Dread"
+},
+{
+"answer": "Fire Emblem: Three Houses",
+"value": 17101,
+"source": "Fire_Emblem:_Three_Houses"
+},
+{
+"answer": "Donkey Kong 64",
+"value": 7425,
+"source": "Donkey_Kong_64"
+},
+{
+"answer": "Wii Sports Resort",
+"value": 7040,
+"source": "Wii_Sports_Resort"
+},
+{
+"answer": "Pokémon Emerald",
+"value": 20966,
+"source": "Pokémon_Emerald"
+},
+{
+"answer": "Pokémon Ruby and Sapphire",
+"value": 20095,
+"source": "Pokémon_Ruby_and_Sapphire"
+},
+{
+"answer": "Paper Mario",
+"value": 6982,
+"source": "Paper_Mario_(video_game)"
+},
+{
+"answer": "Super Mario Bros. 2",
+"value": 21557,
+"source": "Super_Mario_Bros._2"
+},
+{
+"answer": "Mario Kart 64",
+"value": 6187,
+"source": "Mario_Kart_64"
+},
+{
+"answer": "Pokémon Diamond and Pearl",
+"value": 19310,
+"source": "Pokémon_Diamond_and_Pearl"
+},
+{
+"answer": "Pokemon Legends: Arceus",
+"value": 18422,
+"source": "Pokémon_Legends:_Arceus"
+},
+{
+"answer": "Pokémon Mystery Dungeon",
+"value": 13490,
+"source": "Pokémon_Mystery_Dungeon"
+},
+{
+"answer": "Pokémon Black and White",
+"value": 18929,
+"source": "Pokémon_Black_and_White"
+},
+{
+"answer": "Pokémon Colosseum",
+"value": 8298,
+"source": "Pokémon_Colosseum"
+},
+{
+"answer": "Donkey Kong Country",
+"value": 5614,
+"source": "Donkey_Kong_Country_(TV_series)"
+},
+{
+"answer": "Dr. Mario",
+"value": 6256,
+"source": "Dr._Mario"
+},
+{
+"answer": "Pokémon X and Y",
+"value": 18145,
+"source": "Pokémon_X_and_Y"
+},
+{
+"answer": "Super Mario Maker",
+"value": 5874,
+"source": "Super_Mario_Maker"
+},
+{
+"answer": "Kirby and the Forgotten Land",
+"value": 10287,
+"source": "Kirby_and_the_Forgotten_Land"
+},
+{
+"answer": "Fire Emblem Awakening",
+"value": 11658,
+"source": "Fire_Emblem_Awakening"
+},
+{
+"answer": "Echoes of Wisdom",
+"value": 19418,
+"source": "The_Legend_of_Zelda:_Echoes_of_Wisdom"
+},
+{
+"answer": "Pokémon Sun and Moon",
+"value": 15854,
+"source": "Pokémon_Sun_and_Moon"
+},
+{
+"answer": "Splatoon 3",
+"value": 7807,
+"source": "Splatoon_3"
+},
+{
+"answer": "Tomodachi Life",
+"value": 20573,
+"source": "Tomodachi_Life"
+},
+{
+"answer": "WarioWare",
+"value": 6660,
+"source": "WarioWare"
+},
+{
+"answer": "Fire Emblem Engage",
+"value": 9641,
+"source": "Fire_Emblem_Engage"
+},
+{
+"answer": "Wii Fit",
+"value": 4689,
+"source": "Wii_Fit"
+},
+{
+"answer": "Mario & Luigi",
+"value": 10907,
+"source": "Mario_&_Luigi"
+},
+{
+"answer": "Super Mario RPG",
+"value": 10701,
+"source": "Super_Mario_RPG"
+},
+{
+"answer": "Metroid Fusion",
+"value": 7124,
+"source": "Metroid_Fusion"
+},
+{
+"answer": "Super Mario World",
+"value": 4258,
+"source": "Super_Mario_World_(TV_series)"
+},
+{
+"answer": "Pokémon Platinum",
+"value": 13492,
+"source": "Pokémon_Platinum"
+},
+{
+"answer": "Mario Party",
+"value": 3951,
+"source": "Mario_Party_(video_game)"
+},
+{
+"answer": "Double Dash",
+"value": 5541,
+"source": "Mario_Kart:_Double_Dash"
+},
+{
+"answer": "Let's Go Pikachu",
+"value": 12770,
+"source": "Pokémon:_Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!"
+},
+{
+"answer": "Tetris (the Game Boy version)",
+"value": 4826,
+"source": "Tetris_(NES_video_game)"
+},
+{
+"answer": "Star Fox 64",
+"value": 10132,
+"source": "Star_Fox_64"
+},
+{
+"answer": "Pikmin",
+"value": 5773,
+"source": "Pikmin_(video_game)"
+},
+{
+"answer": "Pokemon Stadium",
+"value": 5763,
+"source": "Pokémon_Stadium"
+},
+{
+"answer": "Wario Land",
+"value": 6076,
+"source": "Wario_Land:_Super_Mario_Land_3"
+},
+{
+"answer": "New Super Mario Bros. U",
+"value": 7737,
+"source": "New_Super_Mario_Bros._U"
+},
+{
+"answer": "Nintendogs",
+"value": 5906,
+"source": "Nintendogs"
+},
+{
+"answer": "Pokémon Crystal",
+"value": 11768,
+"source": "Pokémon_Crystal"
+},
+{
+"answer": "Luigi's Mansion: Dark Moon",
+"value": 7035,
+"source": "Luigi's_Mansion:_Dark_Moon"
+},
+{
+"answer": "Star Fox Adventures",
+"value": 7063,
+"source": "Star_Fox_Adventures"
+},
+{
+"answer": "Super Metroid",
+"value": 9353,
+"source": "Super_Metroid"
+},
+{
+"answer": "Kirby's Return to Dream Land",
+"value": 6763,
+"source": "Kirby's_Return_to_Dream_Land"
+},
+{
+"answer": "Luigi's Mansion 3",
+"value": 6856,
+"source": "Luigi's_Mansion_3"
+},
+{
+"answer": "Super Mario Galaxy 2",
+"value": 10755,
+"source": "Super_Mario_Galaxy_2"
+},
+{
+"answer": "Game & Watch",
+"value": 13740,
+"source": "Game_&_Watch"
+},
+{
+"answer": "Star Fox Zero",
+"value": 6356,
+"source": "Star_Fox_Zero"
+},
+{
+"answer": "Super Mario Land",
+"value": 10432,
+"source": "Super_Mario_Land"
+},
+{
+"answer": "Super Mario 3D World",
+"value": 10200,
+"source": "Super_Mario_3D_World"
+},
+{
+"answer": "Donkey Kong Country Returns",
+"value": 6842,
+"source": "Donkey_Kong_Country_Returns"
+},
+{
+"answer": "Kirby's Dream Land",
+"value": 7750,
+"source": "Kirby's_Dream_Land"
+},
+{
+"answer": "Metroid: Other M",
+"value": 5692,
+"source": "Metroid:_Other_M"
+},
+{
+"answer": "Link's Awakening",
+"value": 7203,
+"source": "The_Legend_of_Zelda:_Link's_Awakening_(2019_video_game)"
+},
+{
+"answer": "Kirby Super Star",
+"value": 5962,
+"source": "Kirby_Super_Star"
+},
+{
+"answer": "F-Zero",
+"value": 4323,
+"source": "F-Zero_(video_game)"
+},
+{
+"answer": "Metroid: Zero Mission",
+"value": 5537,
+"source": "Metroid:_Zero_Mission"
+},
+{
+"answer": "Animal Crossing: New Leaf",
+"value": 5947,
+"source": "Animal_Crossing:_New_Leaf"
+},
+{
+"answer": "Mario Kart Tour",
+"value": 4622,
+"source": "Mario_Kart_Tour"
+},
+{
+"answer": "Pokemon Snap",
+"value": 3953,
+"source": "Pokémon_Snap"
+},
+{
+"answer": "Kid Icarus",
+"value": 4191,
+"source": "Kid_Icarus_(series)"
+},
+{
+"answer": "Zelda II: The Adventure of Link",
+"value": 12680,
+"source": "Zelda_II:_The_Adventure_of_Link"
+},
+{
+"answer": "Splatoon 2",
+"value": 4806,
+"source": "Splatoon_2"
+},
+{
+"answer": "Kirby Star Allies",
+"value": 4489,
+"source": "Kirby_Star_Allies"
+},
+{
+"answer": "A Link Between Worlds",
+"value": 12829,
+"source": "The_Legend_of_Zelda:_A_Link_Between_Worlds"
+},
+{
+"answer": "Super Mario All-Stars",
+"value": 7410,
+"source": "Super_Mario_All-Stars"
+},
+{
+"answer": "Donkey Kong Country 2",
+"value": 5813,
+"source": "Donkey_Kong_Country_2"
+},
+{
+"answer": "Nintendo Switch Sports",
+"value": 6700,
+"source": "Nintendo_Switch_Sports"
+},
+{
+"answer": "The Minish Cap",
+"value": 12044,
+"source": "The_Legend_of_Zelda:_The_Minish_Cap"
+},
+{
+"answer": "Animal Crossing: Wild World",
+"value": 4266,
+"source": "Animal_Crossing:_Wild_World"
+},
+{
+"answer": "Diddy Kong Racing",
+"value": 7550,
+"source": "Diddy_Kong_Racing"
+},
+{
+"answer": "Oracle of Seasons",
+"value": 12456,
+"source": "The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages"
+},
+{
+"answer": "Donkey Kong Country: Tropical Freeze",
+"value": 5300,
+"source": "Donkey_Kong_Country:_Tropical_Freeze"
+},
+{
+"answer": "Mario Tennis",
+"value": 3926,
+"source": "Mario_Tennis"
+},
+{
+"answer": "New Super Mario Bros. Wii",
+"value": 7016,
+"source": "New_Super_Mario_Bros._Wii"
+},
+{
+"answer": "Kirby 64",
+"value": 4297,
+"source": "Kirby_64:_The_Crystal_Shards"
+},
+{
+"answer": "Bayonetta 2",
+"value": 7971,
+"source": "Bayonetta_2"
+},
+{
+"answer": "Xenoblade Chronicles 3",
+"value": 11949,
+"source": "Xenoblade_Chronicles_3"
+},
+{
+"answer": "Advance Wars",
+"value": 7805,
+"source": "Advance_Wars"
+},
+{
+"answer": "Excitebike",
+"value": 3661,
+"source": "Excitebike"
+},
+{
+"answer": "Pokemon Unite",
+"value": 5187,
+"source": "Pokémon_Unite"
+},
+{
+"answer": "Ice Climber",
+"value": 3556,
+"source": "Ice_Climber"
+},
+{
+"answer": "Kirby's Epic Yarn",
+"value": 4156,
+"source": "Kirby's_Epic_Yarn"
+},
+{
+"answer": "Phantom Hourglass",
+"value": 9048,
+"source": "The_Legend_of_Zelda:_Phantom_Hourglass"
+},
+{
+"answer": "Four Swords",
+"value": 9052,
+"source": "The_Legend_of_Zelda:_Four_Swords_Adventures"
+},
+{
+"answer": "Spirit Tracks",
+"value": 8014,
+"source": "The_Legend_of_Zelda:_Spirit_Tracks"
+},
+{
+"answer": "Super Mario Party",
+"value": 5890,
+"source": "Super_Mario_Party"
+},
+{
+"answer": "Xenoblade Chronicles 2",
+"value": 9134,
+"source": "Xenoblade_Chronicles_2"
+},
+{
+"answer": "Mario Golf",
+"value": 2761,
+"source": "Mario_Golf_(video_game)"
+},
+{
+"answer": "Donkey Kong Jungle Beat",
+"value": 2927,
+"source": "Donkey_Kong_Jungle_Beat"
+},
+{
+"answer": "Pokémon Ranger",
+"value": 4062,
+"source": "Pokémon_Ranger"
+},
+{
+"answer": "Kirby: Planet Robobot",
+"value": 3352,
+"source": "Kirby:_Planet_Robobot"
+},
+{
+"answer": "Brain Age",
+"value": 2396,
+"source": "Brain_Age"
+},
+{
+"answer": "The Lost Levels",
+"value": 7838,
+"source": "Super_Mario_Bros.:_The_Lost_Levels"
+},
+{
+"answer": "Donkey Kong Jr.",
+"value": 3870,
+"source": "Donkey_Kong_Jr."
+},
+{
+"answer": "Wii Play",
+"value": 4301,
+"source": "Wii_Play"
+},
+{
+"answer": "Astral Chain",
+"value": 6236,
+"source": "Astral_Chain"
+},
+{
+"answer": "Kirby Air Ride",
+"value": 3406,
+"source": "Kirby_Air_Ride"
+},
+{
+"answer": "Fire Emblem Heroes",
+"value": 3670,
+"source": "Fire_Emblem_Heroes"
+},
+{
+"answer": "Golden Sun",
+"value": 5773,
+"source": "Golden_Sun_(video_game)"
+},
+{
+"answer": "Mario Strikers",
+"value": 3730,
+"source": "Super_Mario_Strikers"
+},
+{
+"answer": "Pikmin 4",
+"value": 7023,
+"source": "Pikmin_4"
+},
+{
+"answer": "Tri Force Heroes",
+"value": 6625,
+"source": "The_Legend_of_Zelda:_Tri_Force_Heroes"
+},
+{
+"answer": "Kid Icarus: Uprising",
+"value": 5750,
+"source": "Kid_Icarus:_Uprising"
+},
+{
+"answer": "Captain Toad: Treasure Tracker",
+"value": 4177,
+"source": "Captain_Toad:_Treasure_Tracker"
+},
+{
+"answer": "Ring Fit Adventure",
+"value": 2839,
+"source": "Ring_Fit_Adventure"
+},
+{
+"answer": "Mario vs. Donkey Kong",
+"value": 4561,
+"source": "Mario_vs._Donkey_Kong"
+},
+{
+"answer": "Yoshi's Story",
+"value": 4304,
+"source": "Yoshi's_Story"
+},
+{
+"answer": "Pokkén Tournament",
+"value": 4585,
+"source": "Pokkén_Tournament"
+},
+{
+"answer": "Miitopia",
+"value": 3782,
+"source": "Miitopia"
+},
+{
+"answer": "F-Zero GX",
+"value": 5117,
+"source": "F-Zero_GX"
+},
+{
+"answer": "Bowser's Fury",
+"value": 5509,
+"source": "Bowser's_Fury"
+},
+{
+"answer": "Super Mario 3D Land",
+"value": 5288,
+"source": "Super_Mario_3D_Land"
+},
+{
+"answer": "Pokémon Pinball",
+"value": 1793,
+"source": "Pokémon_Pinball"
+},
+{
+"answer": "Detective Pikachu",
+"value": 4235,
+"source": "Detective_Pikachu_(video_game)"
+},
+{
+"answer": "Super Mario 3D All-Stars",
+"value": 5215,
+"source": "Super_Mario_3D_All-Stars"
+},
+{
+"answer": "Mario Paint",
+"value": 2986,
+"source": "Mario_Paint"
+},
+{
+"answer": "Arms",
+"value": 2986,
+"source": "Arms_(video_game)"
+},
+{
+"answer": "Yoshi's Woolly World",
+"value": 3795,
+"source": "Yoshi's_Woolly_World"
+},
+{
+"answer": "Nintendo Land",
+"value": 2590,
+"source": "Nintendo_Land"
+},
+{
+"answer": "1080 Snowboarding",
+"value": 2912,
+"source": "1080°_Snowboarding"
+},
+{
+"answer": "Wii Party",
+"value": 2649,
+"source": "Wii_Party"
+},
+{
+"answer": "Yoshi's Crafted World",
+"value": 3464,
+"source": "Yoshi's_Crafted_World"
+},
+{
+"answer": "Super Mario Run",
+"value": 3315,
+"source": "Super_Mario_Run"
+},
+{
+"answer": "Pocket Camp",
+"value": 3207,
+"source": "Animal_Crossing:_Pocket_Camp"
+},
+{
+"answer": "Sin & Punishment",
+"value": 4889,
+"source": "Sin_and_Punishment"
+},
+{
+"answer": "F-Zero X",
+"value": 3766,
+"source": "F-Zero_X"
+},
+{
+"answer": "Nintendo Labo",
+"value": 2110,
+"source": "Nintendo_Labo"
+},
+{
+"answer": "Balloon Fight",
+"value": 2434,
+"source": "Balloon_Fight"
+},
+{
+"answer": "Super Princess Peach",
+"value": 2698,
+"source": "Super_Princess_Peach"
+},
+{
+"answer": "Rhythm Heaven",
+"value": 2659,
+"source": "Rhythm_Heaven_(video_game)"
+},
+{
+"answer": "Wario World",
+"value": 3940,
+"source": "Wario_World"
+},
+{
+"answer": "Pilotwings",
+"value": 2253,
+"source": "Pilotwings_(video_game)"
+},
+{
+"answer": "The Wonderful 101",
+"value": 4125,
+"source": "The_Wonderful_101"
+},
+{
+"answer": "1-2-Switch",
+"value": 1639,
+"source": "1-2-Switch"
+},
+{
+"answer": "Wii Music",
+"value": 1751,
+"source": "Wii_Music"
+},
+{
+"answer": "Wario Land 4",
+"value": 3706,
+"source": "Wario_Land_4"
+},
+{
+"answer": "Wave Race",
+"value": 1291,
+"source": "Wave_Race"
+},
+{
+"answer": "Hey You, Pikachu!",
+"value": 2194,
+"source": "Hey_You,_Pikachu!"
+},
+{
+"answer": "Donkey Konga",
+"value": 3342,
+"source": "Donkey_Konga"
+},
+{
+"answer": "Wrecking Crew",
+"value": 3772,
+"source": "Wrecking_Crew_(video_game)"
+},
+{
+"answer": "F-Zero 99",
+"value": 2585,
+"source": "F-Zero_99"
+},
+{
+"answer": "Chibi-Robo",
+"value": 2871,
+"source": "Chibi-Robo!_(video_game)"
+},
+{
+"answer": "Picross",
+"value": 3852,
+"source": "Picross"
+},
+{
+"answer": "Link's Crossbow Training",
+"value": 1842,
+"source": "Link's_Crossbow_Training"
+},
+{
+"answer": "Mario Superstar Baseball",
+"value": 2361,
+"source": "Mario_Superstar_Baseball"
+},
+{
+"answer": "WarioWare: Smooth Moves",
+"value": 2402,
+"source": "WarioWare:_Smooth_Moves"
+},
+{
+"answer": "Star Tropics",
+"value": 2598,
+"source": "StarTropics"
+},
+{
+"answer": "Style Savvy",
+"value": 2403,
+"source": "Style_Savvy"
+},
+{
+"answer": "Snipperclips",
+"value": 2076,
+"source": "Snipperclips"
+},
+{
+"answer": "Custom Robo",
+"value": 1840,
+"source": "Custom_Robo_(2004_video_game)"
+},
+{
+"answer": "Pushmo",
+"value": 1219,
+"source": "Pushmo"
+},
+{
+"answer": "Drill Dozer",
+"value": 2147,
+"source": "Drill_Dozer"
+},
+{
+"answer": "Wild Gunman",
+"value": 2007,
+"source": "Wild_Gunman"
+},
+{
+"answer": "Clu Clu Land",
+"value": 1439,
+"source": "Clu_Clu_Land"
+},
+{
+"answer": "Big Brain Academy",
+"value": 796,
+"source": "Big_Brain_Academy_(video_game)"
+},
+{
+"answer": "Hogan's Alley",
+"value": 1577,
+"source": "Hogan's_Alley_(video_game)"
+},
+{
+"answer": "Clubhouse Games",
+"value": 1921,
+"source": "Clubhouse_Games"
+},
+{
+"answer": "Mach Rider",
+"value": 876,
+"source": "Mach_Rider"
+},
+{
+"answer": "Mole Mania",
+"value": 867,
+"source": "Mole_Mania"
+},
+{
+"answer": "Urban Champion",
+"value": 1071,
+"source": "Urban_Champion"
+},
+{
+"answer": "Fossil Fighters",
+"value": 1374,
+"source": "Fossil_Fighters_(video_game)"
+},
+{
+"answer": "Boxboy",
+"value": 582,
+"source": "BoxBoy!_(video_game)"
+},
+{
+"answer": "Art Academy",
+"value": 1113,
+"source": "Art_Academy_(video_game)"
+},
+{
+"answer": "The Legendary Starfy",
+"value": 1104,
+"source": "The_Legendary_Starfy_(video_game)"
+},
+{
+"answer": "Gyromite",
+"value": 493,
+"source": "Gyromite"
+}
+]
+}

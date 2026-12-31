@@ -1,0 +1,1946 @@
+{
+"question": "Name a sports movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Rocky",
+"value": 114137,
+"source": "Rocky"
+},
+{
+"answer": "Remember the Titans",
+"value": 56754,
+"source": "Remember_the_Titans"
+},
+{
+"answer": "The Sandlot",
+"value": 49136,
+"source": "The_Sandlot"
+},
+{
+"answer": "Moneyball",
+"value": 67856,
+"source": "Moneyball_(film)"
+},
+{
+"answer": "Field of Dreams",
+"value": 51510,
+"source": "Field_of_Dreams"
+},
+{
+"answer": "The Blind Side",
+"value": 54511,
+"source": "The_Blind_Side_(film)"
+},
+{
+"answer": "Creed",
+"value": 56157,
+"source": "Creed_(film)"
+},
+{
+"answer": "A League of Their Own",
+"value": 57342,
+"source": "A_League_of_Their_Own"
+},
+{
+"answer": "Space Jam",
+"value": 41396,
+"source": "Space_Jam"
+},
+{
+"answer": "Jerry Maguire",
+"value": 54023,
+"source": "Jerry_Maguire"
+},
+{
+"answer": "Rocky III",
+"value": 37836,
+"source": "Rocky_III"
+},
+{
+"answer": "Million Dollar Baby",
+"value": 64590,
+"source": "Million_Dollar_Baby"
+},
+{
+"answer": "Rocky II",
+"value": 35276,
+"source": "Rocky_II"
+},
+{
+"answer": "Rudy",
+"value": 32750,
+"source": "Rudy_(film)"
+},
+{
+"answer": "Raging Bull",
+"value": 41238,
+"source": "Raging_Bull"
+},
+{
+"answer": "Friday Night Lights",
+"value": 32319,
+"source": "Friday_Night_Lights_(film)"
+},
+{
+"answer": "Ford v Ferrari",
+"value": 66019,
+"source": "Ford_v_Ferrari"
+},
+{
+"answer": "The Karate Kid",
+"value": 29124,
+"source": "The_Karate_Kid_(2010_film)"
+},
+{
+"answer": "Talladega Nights",
+"value": 32248,
+"source": "Talladega_Nights:_The_Ballad_of_Ricky_Bobby"
+},
+{
+"answer": "Caddyshack",
+"value": 27754,
+"source": "Caddyshack"
+},
+{
+"answer": "Chariots of Fire",
+"value": 35608,
+"source": "Chariots_of_Fire"
+},
+{
+"answer": "Happy Gilmore",
+"value": 25814,
+"source": "Happy_Gilmore"
+},
+{
+"answer": "Air",
+"value": 42360,
+"source": "Air_(2023_American_film)"
+},
+{
+"answer": "Major League",
+"value": 27557,
+"source": "Major_League_(film)"
+},
+{
+"answer": "Warrior",
+"value": 37323,
+"source": "Warrior_(2011_film)"
+},
+{
+"answer": "Dodgeball",
+"value": 27974,
+"source": "Dodgeball:_A_True_Underdog_Story"
+},
+{
+"answer": "Days of Thunder",
+"value": 42054,
+"source": "Days_of_Thunder"
+},
+{
+"answer": "The Longest Yard",
+"value": 26176,
+"source": "The_Longest_Yard_(2005_film)"
+},
+{
+"answer": "Rush",
+"value": 38268,
+"source": "Rush_(2013_film)"
+},
+{
+"answer": "We Are Marshall",
+"value": 27854,
+"source": "We_Are_Marshall"
+},
+{
+"answer": "Cool Runnings",
+"value": 23413,
+"source": "Cool_Runnings"
+},
+{
+"answer": "The Mighty Ducks",
+"value": 21562,
+"source": "The_Mighty_Ducks_(film)"
+},
+{
+"answer": "Seabiscuit",
+"value": 29382,
+"source": "Seabiscuit_(film)"
+},
+{
+"answer": "Bend It Like Beckham",
+"value": 33632,
+"source": "Bend_It_Like_Beckham"
+},
+{
+"answer": "I, Tonya",
+"value": 31355,
+"source": "I,_Tonya"
+},
+{
+"answer": "The Waterboy",
+"value": 23368,
+"source": "The_Waterboy"
+},
+{
+"answer": "Coach Carter",
+"value": 22757,
+"source": "Coach_Carter"
+},
+{
+"answer": "The Fighter",
+"value": 28338,
+"source": "The_Fighter"
+},
+{
+"answer": "Rookie of the Year",
+"value": 24251,
+"source": "Rookie_of_the_Year_(film)"
+},
+{
+"answer": "King Richard",
+"value": 31292,
+"source": "King_Richard_(film)"
+},
+{
+"answer": "Challengers",
+"value": 62484,
+"source": "Challengers_(film)"
+},
+{
+"answer": "Creed III",
+"value": 55202,
+"source": "Creed_III"
+},
+{
+"answer": "Cinderella Man",
+"value": 26035,
+"source": "Cinderella_Man"
+},
+{
+"answer": "Rocky Balboa",
+"value": 45983,
+"source": "Rocky_Balboa_(film)"
+},
+{
+"answer": "Southpaw",
+"value": 25262,
+"source": "Southpaw_(film)"
+},
+{
+"answer": "Varsity Blues",
+"value": 22228,
+"source": "Varsity_Blues_(film)"
+},
+{
+"answer": "The Rookie",
+"value": 21668,
+"source": "The_Rookie_(2002_film)"
+},
+{
+"answer": "The Iron Claw",
+"value": 51859,
+"source": "The_Iron_Claw_(film)"
+},
+{
+"answer": "Ali",
+"value": 23841,
+"source": "Ali_(2001_film)"
+},
+{
+"answer": "Radio",
+"value": 35097,
+"source": "Radio_(2003_film)"
+},
+{
+"answer": "Invincible",
+"value": 21032,
+"source": "Invincible_(2006_film)"
+},
+{
+"answer": "Karate Kid: Legends",
+"value": 43051,
+"source": "Karate_Kid:_Legends"
+},
+{
+"answer": "Any Given Sunday",
+"value": 17834,
+"source": "Any_Given_Sunday"
+},
+{
+"answer": "Rocky V",
+"value": 33902,
+"source": "Rocky_V"
+},
+{
+"answer": "Draft Day",
+"value": 26096,
+"source": "Draft_Day"
+},
+{
+"answer": "Angels in the Outfield",
+"value": 18429,
+"source": "Angels_in_the_Outfield_(1994_film)"
+},
+{
+"answer": "The Replacements",
+"value": 18064,
+"source": "The_Replacements_(film)"
+},
+{
+"answer": "Hoosiers",
+"value": 13463,
+"source": "Hoosiers_(film)"
+},
+{
+"answer": "42",
+"value": 22763,
+"source": "42_(film)"
+},
+{
+"answer": "Bull Durham",
+"value": 15701,
+"source": "Bull_Durham"
+},
+{
+"answer": "The Bad News Bears",
+"value": 26393,
+"source": "The_Bad_News_Bears"
+},
+{
+"answer": "Miracle",
+"value": 12845,
+"source": "Miracle_(2004_film)"
+},
+{
+"answer": "Happy Gilmore 2",
+"value": 48640,
+"source": "Happy_Gilmore_2"
+},
+{
+"answer": "The Natural",
+"value": 20307,
+"source": "The_Natural_(film)"
+},
+{
+"answer": "Hustle",
+"value": 19748,
+"source": "Hustle_(2022_film)"
+},
+{
+"answer": "Real Steel",
+"value": 25029,
+"source": "Real_Steel"
+},
+{
+"answer": "He Got Game",
+"value": 14283,
+"source": "He_Got_Game"
+},
+{
+"answer": "Air Bud",
+"value": 19951,
+"source": "Air_Bud"
+},
+{
+"answer": "Trouble with the Curve",
+"value": 21220,
+"source": "Trouble_with_the_Curve"
+},
+{
+"answer": "Love & Basketball",
+"value": 12778,
+"source": "Love_&_Basketball"
+},
+{
+"answer": "Concussion",
+"value": 17137,
+"source": "Concussion_(2015_film)"
+},
+{
+"answer": "Space Jam: A New Legacy",
+"value": 29452,
+"source": "Space_Jam:_A_New_Legacy"
+},
+{
+"answer": "The Basketball Diaries",
+"value": 30290,
+"source": "The_Basketball_Diaries_(film)"
+},
+{
+"answer": "Cars",
+"value": 98643,
+"source": "Cars_(film)"
+},
+{
+"answer": "The Game Plan",
+"value": 18274,
+"source": "The_Game_Plan_(film)"
+},
+{
+"answer": "Slap Shot",
+"value": 17347,
+"source": "Slap_Shot"
+},
+{
+"answer": "Blades of Glory",
+"value": 12473,
+"source": "Blades_of_Glory"
+},
+{
+"answer": "Little Giants",
+"value": 10844,
+"source": "Little_Giants"
+},
+{
+"answer": "Foxcatcher",
+"value": 20572,
+"source": "Foxcatcher"
+},
+{
+"answer": "McFarland, USA",
+"value": 17346,
+"source": "McFarland,_USA"
+},
+{
+"answer": "Hardball",
+"value": 16168,
+"source": "Hardball_(film)"
+},
+{
+"answer": "Hoop Dreams",
+"value": 10921,
+"source": "Hoop_Dreams"
+},
+{
+"answer": "Secretariat",
+"value": 10948,
+"source": "Secretariat_(film)"
+},
+{
+"answer": "Vision Quest",
+"value": 19545,
+"source": "Vision_Quest_(film)"
+},
+{
+"answer": "Finding Forrester",
+"value": 25075,
+"source": "Finding_Forrester"
+},
+{
+"answer": "Rocky IV",
+"value": 42612,
+"source": "Rocky_IV"
+},
+{
+"answer": "Ace Ventura: Pet Detective",
+"value": 35206,
+"source": "Ace_Ventura:_Pet_Detective"
+},
+{
+"answer": "Fighting with My Family",
+"value": 20227,
+"source": "Fighting_with_My_Family"
+},
+{
+"answer": "The Hurricane",
+"value": 17207,
+"source": "The_Hurricane_(1999_film)"
+},
+{
+"answer": "F1",
+"value": 116052,
+"source": "F1_(film)"
+},
+{
+"answer": "For Love of the Game",
+"value": 11876,
+"source": "For_Love_of_the_Game_(film)"
+},
+{
+"answer": "Creed II",
+"value": 39008,
+"source": "Creed_II"
+},
+{
+"answer": "D2: The Mighty Ducks",
+"value": 12135,
+"source": "D2:_The_Mighty_Ducks"
+},
+{
+"answer": "Brian's Song",
+"value": 11974,
+"source": "Brian's_Song"
+},
+{
+"answer": "White Men Can't Jump",
+"value": 9275,
+"source": "White_Men_Can't_Jump_(2023_film)"
+},
+{
+"answer": "Greater",
+"value": 13034,
+"source": "Greater_(film)"
+},
+{
+"answer": "Like Mike",
+"value": 11934,
+"source": "Like_Mike"
+},
+{
+"answer": "The Karate Kid Part II",
+"value": 15443,
+"source": "The_Karate_Kid_Part_II"
+},
+{
+"answer": "The Karate Kid Part III",
+"value": 16587,
+"source": "The_Karate_Kid_Part_III"
+},
+{
+"answer": "Unbroken",
+"value": 31975,
+"source": "Unbroken_(film)"
+},
+{
+"answer": "Glory Road",
+"value": 10554,
+"source": "Glory_Road_(film)"
+},
+{
+"answer": "Over the Top",
+"value": 15171,
+"source": "Over_the_Top_(1987_film)"
+},
+{
+"answer": "Goon",
+"value": 11304,
+"source": "Goon_(film)"
+},
+{
+"answer": "Ferrari",
+"value": 42951,
+"source": "Ferrari_(2023_film)"
+},
+{
+"answer": "Blue Chips",
+"value": 7668,
+"source": "Blue_Chips"
+},
+{
+"answer": "Tin Cup",
+"value": 8131,
+"source": "Tin_Cup"
+},
+{
+"answer": "Everybody Wants Some!!",
+"value": 17749,
+"source": "Everybody_Wants_Some!!_(film)"
+},
+{
+"answer": "Eight Men Out",
+"value": 9396,
+"source": "Eight_Men_Out"
+},
+{
+"answer": "Speed Racer",
+"value": 38872,
+"source": "Speed_Racer_(film)"
+},
+{
+"answer": "Nacho Libre",
+"value": 29521,
+"source": "Nacho_Libre"
+},
+{
+"answer": "Gridiron Gang",
+"value": 11263,
+"source": "Gridiron_Gang"
+},
+{
+"answer": "Never Back Down",
+"value": 12419,
+"source": "Never_Back_Down"
+},
+{
+"answer": "Point Break",
+"value": 59694,
+"source": "Point_Break"
+},
+{
+"answer": "Kicking & Screaming",
+"value": 8097,
+"source": "Kicking_&_Screaming_(2005_film)"
+},
+{
+"answer": "Teen Wolf",
+"value": 17649,
+"source": "Teen_Wolf"
+},
+{
+"answer": "Kickboxer",
+"value": 12970,
+"source": "Kickboxer_(1989_film)"
+},
+{
+"answer": "Million Dollar Arm",
+"value": 11090,
+"source": "Million_Dollar_Arm"
+},
+{
+"answer": "The Cutting Edge",
+"value": 10020,
+"source": "The_Cutting_Edge"
+},
+{
+"answer": "Semi-Pro",
+"value": 7810,
+"source": "Semi-Pro"
+},
+{
+"answer": "Gran Turismo",
+"value": 34576,
+"source": "Gran_Turismo_(film)"
+},
+{
+"answer": "The Benchwarmers",
+"value": 10339,
+"source": "The_Benchwarmers"
+},
+{
+"answer": "Fever Pitch",
+"value": 14911,
+"source": "Fever_Pitch_(2005_film)"
+},
+{
+"answer": "The Longest Yard 1974",
+"value": 15300,
+"source": "The_Longest_Yard_(1974_film)"
+},
+{
+"answer": "The Wrestler",
+"value": 24714,
+"source": "The_Wrestler_(2008_film)"
+},
+{
+"answer": "The Big Green",
+"value": 8073,
+"source": "The_Big_Green"
+},
+{
+"answer": "Bloodsport",
+"value": 23602,
+"source": "Bloodsport_(film)"
+},
+{
+"answer": "The Next Karate Kid",
+"value": 10977,
+"source": "The_Next_Karate_Kid"
+},
+{
+"answer": "The Program",
+"value": 7158,
+"source": "The_Program_(1993_film)"
+},
+{
+"answer": "Lords of Dogtown",
+"value": 34361,
+"source": "Lords_of_Dogtown"
+},
+{
+"answer": "All the Right Moves",
+"value": 15019,
+"source": "All_the_Right_Moves_(film)"
+},
+{
+"answer": "The Way Back",
+"value": 8016,
+"source": "The_Way_Back_(2020_film)"
+},
+{
+"answer": "Eddie the Eagle",
+"value": 9212,
+"source": "Eddie_the_Eagle_(film)"
+},
+{
+"answer": "Facing the Giants",
+"value": 7543,
+"source": "Facing_the_Giants"
+},
+{
+"answer": "Dangal",
+"value": 74205,
+"source": "Dangal_(2016_film)"
+},
+{
+"answer": "Mystery, Alaska",
+"value": 6562,
+"source": "Mystery,_Alaska"
+},
+{
+"answer": "Little Big League",
+"value": 9348,
+"source": "Little_Big_League"
+},
+{
+"answer": "The Legend of Bagger Vance",
+"value": 19206,
+"source": "The_Legend_of_Bagger_Vance"
+},
+{
+"answer": "Ladybugs",
+"value": 6034,
+"source": "Ladybugs_(film)"
+},
+{
+"answer": "Necessary Roughness",
+"value": 5402,
+"source": "Necessary_Roughness_(film)"
+},
+{
+"answer": "Heaven Can Wait",
+"value": 12395,
+"source": "Heaven_Can_Wait_(1978_film)"
+},
+{
+"answer": "Lucas",
+"value": 11814,
+"source": "Lucas_(1986_film)"
+},
+{
+"answer": "Bring It On",
+"value": 33884,
+"source": "Bring_It_On_(film)"
+},
+{
+"answer": "80 for Brady",
+"value": 12612,
+"source": "80_for_Brady"
+},
+{
+"answer": "Major League II",
+"value": 8003,
+"source": "Major_League_II"
+},
+{
+"answer": "Battle of the Sexes",
+"value": 17441,
+"source": "Battle_of_the_Sexes_(2017_film)"
+},
+{
+"answer": "Surf's Up",
+"value": 23726,
+"source": "Surf's_Up_(film)"
+},
+{
+"answer": "She's the Man",
+"value": 27172,
+"source": "She's_the_Man"
+},
+{
+"answer": "Kingpin",
+"value": 14647,
+"source": "Kingpin_(1996_film)"
+},
+{
+"answer": "Best of the Best",
+"value": 6971,
+"source": "Best_of_the_Best_(1989_film)"
+},
+{
+"answer": "American Underdog",
+"value": 11284,
+"source": "American_Underdog"
+},
+{
+"answer": "Ready to Rumble",
+"value": 6951,
+"source": "Ready_to_Rumble"
+},
+{
+"answer": "Lagaan",
+"value": 31942,
+"source": "Lagaan"
+},
+{
+"answer": "The Smashing Machine",
+"value": 56025,
+"source": "The_Smashing_Machine_(2025_film)"
+},
+{
+"answer": "Mid90s",
+"value": 21040,
+"source": "Mid90s"
+},
+{
+"answer": "The Greatest Game Ever Played",
+"value": 12560,
+"source": "The_Greatest_Game_Ever_Played"
+},
+{
+"answer": "Herbie: Fully Loaded",
+"value": 13727,
+"source": "Herbie:_Fully_Loaded"
+},
+{
+"answer": "Bleed for This",
+"value": 4903,
+"source": "Bleed_for_This"
+},
+{
+"answer": "Above the Rim",
+"value": 7326,
+"source": "Above_the_Rim"
+},
+{
+"answer": "Youngblood",
+"value": 10553,
+"source": "Youngblood_(1986_film)"
+},
+{
+"answer": "Ice Princess",
+"value": 10815,
+"source": "Ice_Princess"
+},
+{
+"answer": "Green Street Hooligans",
+"value": 21738,
+"source": "Green_Street_(film)"
+},
+{
+"answer": "Race",
+"value": 10849,
+"source": "Race_(2008_film)"
+},
+{
+"answer": "Breaking Away",
+"value": 16496,
+"source": "Breaking_Away"
+},
+{
+"answer": "Sultan",
+"value": 28761,
+"source": "Sultan_(2016_film)"
+},
+{
+"answer": "Shaolin Soccer",
+"value": 20796,
+"source": "Shaolin_Soccer"
+},
+{
+"answer": "No Holds Barred",
+"value": 5494,
+"source": "No_Holds_Barred_(1989_film)"
+},
+{
+"answer": "The Babe",
+"value": 5806,
+"source": "The_Babe"
+},
+{
+"answer": "The Color of Money",
+"value": 27676,
+"source": "The_Color_of_Money"
+},
+{
+"answer": "Driven",
+"value": 12020,
+"source": "Driven_(2001_film)"
+},
+{
+"answer": "Unstoppable",
+"value": 38024,
+"source": "Unstoppable_(2010_film)"
+},
+{
+"answer": "Summer Catch",
+"value": 6013,
+"source": "Summer_Catch"
+},
+{
+"answer": "Safety",
+"value": 8450,
+"source": "Safety_(2020_film)"
+},
+{
+"answer": "Hidalgo",
+"value": 12850,
+"source": "Hidalgo_(film)"
+},
+{
+"answer": "83",
+"value": 25363,
+"source": "83_(film)"
+},
+{
+"answer": "Caddyshack II",
+"value": 5644,
+"source": "Caddyshack_II"
+},
+{
+"answer": "The Express",
+"value": 3792,
+"source": "The_Express:_The_Ernie_Davis_Story"
+},
+{
+"answer": "D3: The Mighty Ducks",
+"value": 8438,
+"source": "D3:_The_Mighty_Ducks"
+},
+{
+"answer": "Next Goal Wins",
+"value": 19349,
+"source": "Next_Goal_Wins_(2023_film)"
+},
+{
+"answer": "Juwanna Mann",
+"value": 6255,
+"source": "Juwanna_Mann"
+},
+{
+"answer": "The Boys in the Boat",
+"value": 21974,
+"source": "The_Boys_in_the_Boat_(film)"
+},
+{
+"answer": "61*",
+"value": 4796,
+"source": "61*"
+},
+{
+"answer": "Leatherheads",
+"value": 7305,
+"source": "Leatherheads"
+},
+{
+"answer": "When the Game Stands Tall",
+"value": 7193,
+"source": "When_the_Game_Stands_Tall"
+},
+{
+"answer": "The Perfect Game",
+"value": 5468,
+"source": "The_Perfect_Game"
+},
+{
+"answer": "The Freshman",
+"value": 7323,
+"source": "The_Freshman_(1990_film)"
+},
+{
+"answer": "Mr. Baseball",
+"value": 4668,
+"source": "Mr._Baseball"
+},
+{
+"answer": "The Pride of the Yankees",
+"value": 4397,
+"source": "The_Pride_of_the_Yankees"
+},
+{
+"answer": "Invictus",
+"value": 19953,
+"source": "Invictus_(film)"
+},
+{
+"answer": "Victory",
+"value": 16301,
+"source": "Escape_to_Victory"
+},
+{
+"answer": "Soul Surfer",
+"value": 12771,
+"source": "Soul_Surfer_(film)"
+},
+{
+"answer": "Sudden Death",
+"value": 7651,
+"source": "Sudden_Death_(1995_film)"
+},
+{
+"answer": "Wildcats",
+"value": 6175,
+"source": "Wildcats_(film)"
+},
+{
+"answer": "Goal!",
+"value": 15330,
+"source": "Goal!_(film)"
+},
+{
+"answer": "M.S. Dhoni: The Untold Story",
+"value": 20432,
+"source": "M.S._Dhoni:_The_Untold_Story"
+},
+{
+"answer": "Air Bud: Golden Receiver",
+"value": 6614,
+"source": "Air_Bud:_Golden_Receiver"
+},
+{
+"answer": "Wimbledon",
+"value": 9073,
+"source": "Wimbledon_(film)"
+},
+{
+"answer": "The 6th Man",
+"value": 5027,
+"source": "The_6th_Man"
+},
+{
+"answer": "Goon: Last of the Enforcers",
+"value": 7171,
+"source": "Goon:_Last_of_the_Enforcers"
+},
+{
+"answer": "Bhaag Milkha Bhaag",
+"value": 20071,
+"source": "Bhaag_Milkha_Bhaag"
+},
+{
+"answer": "Uncle Drew",
+"value": 4947,
+"source": "Uncle_Drew"
+},
+{
+"answer": "High Flying Bird",
+"value": 4910,
+"source": "High_Flying_Bird"
+},
+{
+"answer": "Bang the Drum Slowly",
+"value": 4054,
+"source": "Bang_the_Drum_Slowly_(film)"
+},
+{
+"answer": "Pawn Sacrifice",
+"value": 19943,
+"source": "Pawn_Sacrifice"
+},
+{
+"answer": "Eddie",
+"value": 4290,
+"source": "Eddie_(film)"
+},
+{
+"answer": "The Black Stallion",
+"value": 9627,
+"source": "The_Black_Stallion_(film)"
+},
+{
+"answer": "Johnny Be Good",
+"value": 4985,
+"source": "Johnny_Be_Good"
+},
+{
+"answer": "The Best of Times",
+"value": 5225,
+"source": "The_Best_of_Times_(1986_film)"
+},
+{
+"answer": "Pride",
+"value": 16497,
+"source": "Pride_(2014_film)"
+},
+{
+"answer": "Grand Prix",
+"value": 7735,
+"source": "Grand_Prix_(1966_film)"
+},
+{
+"answer": "North Dallas Forty",
+"value": 4572,
+"source": "North_Dallas_Forty"
+},
+{
+"answer": "The Peanut Butter Falcon",
+"value": 17490,
+"source": "The_Peanut_Butter_Falcon"
+},
+{
+"answer": "The Hustler",
+"value": 17205,
+"source": "The_Hustler"
+},
+{
+"answer": "Chak De! India",
+"value": 15519,
+"source": "Chak_De!_India"
+},
+{
+"answer": "National Velvet",
+"value": 8150,
+"source": "National_Velvet_(film)"
+},
+{
+"answer": "Dreamer",
+"value": 7986,
+"source": "Dreamer_(2005_film)"
+},
+{
+"answer": "The Long Game",
+"value": 6410,
+"source": "The_Long_Game_(film)"
+},
+{
+"answer": "The Scout",
+"value": 3223,
+"source": "The_Scout_(1994_film)"
+},
+{
+"answer": "Cobb",
+"value": 2975,
+"source": "Cobb_(film)"
+},
+{
+"answer": "Stick It",
+"value": 11023,
+"source": "Stick_It"
+},
+{
+"answer": "Downhill Racer",
+"value": 4645,
+"source": "Downhill_Racer"
+},
+{
+"answer": "Win Win",
+"value": 2533,
+"source": "Win_Win_(film)"
+},
+{
+"answer": "Mean Machine",
+"value": 10123,
+"source": "Mean_Machine_(film)"
+},
+{
+"answer": "Champion",
+"value": 23730,
+"source": "Champion_(2025_film)"
+},
+{
+"answer": "Celtic Pride",
+"value": 3226,
+"source": "Celtic_Pride"
+},
+{
+"answer": "Blue Crush",
+"value": 7584,
+"source": "Blue_Crush"
+},
+{
+"answer": "Prefontaine",
+"value": 4326,
+"source": "Prefontaine_(film)"
+},
+{
+"answer": "Brian Banks",
+"value": 3972,
+"source": "Brian_Banks_(film)"
+},
+{
+"answer": "BASEketball",
+"value": 9563,
+"source": "BASEketball"
+},
+{
+"answer": "Balls of Fury",
+"value": 9499,
+"source": "Balls_of_Fury"
+},
+{
+"answer": "The Damned United",
+"value": 8831,
+"source": "The_Damned_United"
+},
+{
+"answer": "Without Limits",
+"value": 4084,
+"source": "Without_Limits"
+},
+{
+"answer": "Thunderstruck",
+"value": 3151,
+"source": "Thunderstruck_(2012_film)"
+},
+{
+"answer": "Searching for Bobby Fischer",
+"value": 11974,
+"source": "Searching_for_Bobby_Fischer"
+},
+{
+"answer": "Woodlawn",
+"value": 3462,
+"source": "Woodlawn_(film)"
+},
+{
+"answer": "Sugar",
+"value": 2546,
+"source": "Sugar_(2008_film)"
+},
+{
+"answer": "Miracle in Lane 2",
+"value": 2444,
+"source": "Miracle_in_Lane_2"
+},
+{
+"answer": "The Harder They Fall",
+"value": 20657,
+"source": "The_Harder_They_Fall_(2021_film)"
+},
+{
+"answer": "Rollerball",
+"value": 9927,
+"source": "Rollerball_(1975_film)"
+},
+{
+"answer": "Le Mans",
+"value": 4972,
+"source": "Le_Mans_(film)"
+},
+{
+"answer": "Nyad",
+"value": 10135,
+"source": "Nyad_(film)"
+},
+{
+"answer": "Knute Rockne, All American",
+"value": 3371,
+"source": "Knute_Rockne,_All_American"
+},
+{
+"answer": "The Air Up There",
+"value": 2709,
+"source": "The_Air_Up_There"
+},
+{
+"answer": "The Fish That Saved Pittsburgh",
+"value": 2846,
+"source": "The_Fish_That_Saved_Pittsburgh"
+},
+{
+"answer": "Brittany Runs a Marathon",
+"value": 4052,
+"source": "Brittany_Runs_a_Marathon"
+},
+{
+"answer": "Young Woman and the Sea",
+"value": 12841,
+"source": "Young_Woman_and_the_Sea"
+},
+{
+"answer": "Brink!",
+"value": 6757,
+"source": "Brink!"
+},
+{
+"answer": "Chasing Mavericks",
+"value": 6095,
+"source": "Chasing_Mavericks"
+},
+{
+"answer": "The Loneliness of the Long Distance Runner",
+"value": 4040,
+"source": "The_Loneliness_of_the_Long_Distance_Runner_(film)"
+},
+{
+"answer": "Semi-Tough",
+"value": 3106,
+"source": "Semi-Tough"
+},
+{
+"answer": "Fat City",
+"value": 11640,
+"source": "Fat_City_(film)"
+},
+{
+"answer": "Grind",
+"value": 6253,
+"source": "Grind_(2003_film)"
+},
+{
+"answer": "Queen of Katwe",
+"value": 10437,
+"source": "Queen_of_Katwe"
+},
+{
+"answer": "Senna",
+"value": 4093,
+"source": "Senna_(film)"
+},
+{
+"answer": "Cornbread, Earl and Me",
+"value": 2590,
+"source": "Cornbread,_Earl_and_Me"
+},
+{
+"answer": "The Flying Scotsman",
+"value": 5482,
+"source": "The_Flying_Scotsman_(2006_film)"
+},
+{
+"answer": "Whip It",
+"value": 7983,
+"source": "Whip_It_(film)"
+},
+{
+"answer": "Airborne",
+"value": 6301,
+"source": "Airborne_(1993_film)"
+},
+{
+"answer": "Inside Moves",
+"value": 2533,
+"source": "Inside_Moves"
+},
+{
+"answer": "Sunset Park",
+"value": 2260,
+"source": "Sunset_Park_(film)"
+},
+{
+"answer": "Dogtown and Z-Boys",
+"value": 5734,
+"source": "Dogtown_and_Z-Boys"
+},
+{
+"answer": "The Endless Summer",
+"value": 5599,
+"source": "The_Endless_Summer"
+},
+{
+"answer": "Rad",
+"value": 4951,
+"source": "Rad_(film)"
+},
+{
+"answer": "One on One",
+"value": 2305,
+"source": "One_on_One_(1977_film)"
+},
+{
+"answer": "The Bronze",
+"value": 7537,
+"source": "The_Bronze_(film)"
+},
+{
+"answer": "Johnny Tsunami",
+"value": 5933,
+"source": "Johnny_Tsunami"
+},
+{
+"answer": "The Love Bug",
+"value": 3950,
+"source": "The_Love_Bug_(1997_film)"
+},
+{
+"answer": "Gleaming the Cube",
+"value": 5487,
+"source": "Gleaming_the_Cube"
+},
+{
+"answer": "7 Days in Hell",
+"value": 3707,
+"source": "7_Days_in_Hell"
+},
+{
+"answer": "Borg vs McEnroe",
+"value": 3675,
+"source": "Borg_vs_McEnroe"
+},
+{
+"answer": "Personal Best",
+"value": 3026,
+"source": "Personal_Best_(film)"
+},
+{
+"answer": "Horse Feathers",
+"value": 2453,
+"source": "Horse_Feathers"
+},
+{
+"answer": "Undisputed",
+"value": 9229,
+"source": "Undisputed_(film)"
+},
+{
+"answer": "Stroker Ace",
+"value": 3933,
+"source": "Stroker_Ace"
+},
+{
+"answer": "Six Pack",
+"value": 3920,
+"source": "Six_Pack_(film)"
+},
+{
+"answer": "Home Team",
+"value": 11540,
+"source": "Home_Team_(2022_film)"
+},
+{
+"answer": "My All American",
+"value": 2452,
+"source": "My_All_American"
+},
+{
+"answer": "American Flyers",
+"value": 3935,
+"source": "American_Flyers"
+},
+{
+"answer": "The Phantom of the Open",
+"value": 2994,
+"source": "The_Phantom_of_the_Open"
+},
+{
+"answer": "Fast Break",
+"value": 1407,
+"source": "Fast_Break_(film)"
+},
+{
+"answer": "Greased Lightning",
+"value": 3486,
+"source": "Greased_Lightning_(1977_film)"
+},
+{
+"answer": "Here Comes the Boom",
+"value": 8328,
+"source": "Here_Comes_the_Boom"
+},
+{
+"answer": "The Swimmers",
+"value": 5942,
+"source": "The_Swimmers_(2022_film)"
+},
+{
+"answer": "Out Cold",
+"value": 4379,
+"source": "Out_Cold_(2001_film)"
+},
+{
+"answer": "Seven Days in Utopia",
+"value": 2683,
+"source": "Seven_Days_in_Utopia"
+},
+{
+"answer": "Shooting Stars",
+"value": 8007,
+"source": "Shooting_Stars_(2023_film)"
+},
+{
+"answer": "The Boxer",
+"value": 6522,
+"source": "The_Boxer_(1997_film)"
+},
+{
+"answer": "Quicksilver",
+"value": 3271,
+"source": "Quicksilver_(film)"
+},
+{
+"answer": "Peaceful Warrior",
+"value": 4509,
+"source": "Peaceful_Warrior"
+},
+{
+"answer": "Thrashin'",
+"value": 3713,
+"source": "Thrashin'"
+},
+{
+"answer": "Bmx Bandits",
+"value": 3301,
+"source": "BMX_Bandits_(film)"
+},
+{
+"answer": "Rez Ball",
+"value": 7691,
+"source": "Rez_Ball"
+},
+{
+"answer": "The Last American Hero",
+"value": 2690,
+"source": "The_Last_American_Hero"
+},
+{
+"answer": "Let It Ride",
+"value": 2852,
+"source": "Let_It_Ride_(film)"
+},
+{
+"answer": "Champions",
+"value": 7538,
+"source": "Champions_(2023_film)"
+},
+{
+"answer": "Tommy's Honour",
+"value": 1958,
+"source": "Tommy's_Honour"
+},
+{
+"answer": "The Fan",
+"value": 10987,
+"source": "The_Fan_(1996_film)"
+},
+{
+"answer": "The Champ",
+"value": 6029,
+"source": "The_Champ_(1979_film)"
+},
+{
+"answer": "Number One",
+"value": 9193,
+"source": "Number_One_(2026_film)"
+},
+{
+"answer": "Heart Like a Wheel",
+"value": 2287,
+"source": "Heart_Like_a_Wheel_(film)"
+},
+{
+"answer": "Hot Dog... The Movie",
+"value": 2994,
+"source": "Hot_Dog...The_Movie"
+},
+{
+"answer": "Running Brave",
+"value": 1015,
+"source": "Running_Brave"
+},
+{
+"answer": "Big George Foreman",
+"value": 5245,
+"source": "Big_George_Foreman"
+},
+{
+"answer": "Oxford Blues",
+"value": 3739,
+"source": "Oxford_Blues"
+},
+{
+"answer": "Winning",
+"value": 1731,
+"source": "Winning_(film)"
+},
+{
+"answer": "Pelé: Birth of a Legend",
+"value": 2952,
+"source": "Pelé:_Birth_of_a_Legend"
+},
+{
+"answer": "North Shore",
+"value": 2138,
+"source": "North_Shore_(1987_film)"
+},
+{
+"answer": "Girlfight",
+"value": 4174,
+"source": "Girlfight"
+},
+{
+"answer": "Somebody Up There Likes Me",
+"value": 4151,
+"source": "Somebody_Up_There_Likes_Me_(1956_film)"
+},
+{
+"answer": "Mary Kom",
+"value": 3646,
+"source": "Mary_Kom_(film)"
+},
+{
+"answer": "Players",
+"value": 6784,
+"source": "Players_(2012_film)"
+},
+{
+"answer": "Bruised",
+"value": 4136,
+"source": "Bruised_(film)"
+},
+{
+"answer": "When We Were Kings",
+"value": 4069,
+"source": "When_We_Were_Kings"
+},
+{
+"answer": "The Beautiful Game",
+"value": 4254,
+"source": "The_Beautiful_Game_(2024_film)"
+},
+{
+"answer": "Ski School",
+"value": 2229,
+"source": "Ski_School_(film)"
+},
+{
+"answer": "Double Teamed",
+"value": 4418,
+"source": "Double_Teamed"
+},
+{
+"answer": "Hands of Stone",
+"value": 3612,
+"source": "Hands_of_Stone"
+},
+{
+"answer": "Aspen Extreme",
+"value": 2076,
+"source": "Aspen_Extreme"
+},
+{
+"answer": "Phar Lap",
+"value": 1247,
+"source": "Phar_Lap_(film)"
+},
+{
+"answer": "Jungleland",
+"value": 4048,
+"source": "Jungleland_(film)"
+},
+{
+"answer": "The Great White Hype",
+"value": 3672,
+"source": "The_Great_White_Hype"
+},
+{
+"answer": "The Fire Inside",
+"value": 3884,
+"source": "The_Fire_Inside_(film)"
+},
+{
+"answer": "50 to 1",
+"value": 867,
+"source": "50_to_1"
+},
+{
+"answer": "The Game of Their Lives",
+"value": 2117,
+"source": "The_Game_of_Their_Lives_(2005_film)"
+},
+{
+"answer": "The Hill",
+"value": 6514,
+"source": "The_Hill_(2023_film)"
+},
+{
+"answer": "Diggstown",
+"value": 3115,
+"source": "Diggstown"
+},
+{
+"answer": "Ski Patrol",
+"value": 1623,
+"source": "Ski_Patrol_(1990_film)"
+},
+{
+"answer": "Poolhall Junkies",
+"value": 2799,
+"source": "Poolhall_Junkies"
+},
+{
+"answer": "American Anthem",
+"value": 1981,
+"source": "American_Anthem"
+},
+{
+"answer": "Riding Giants",
+"value": 1046,
+"source": "Riding_Giants"
+},
+{
+"answer": "Forever Strong",
+"value": 2265,
+"source": "Forever_Strong"
+},
+{
+"answer": "Gracie",
+"value": 1765,
+"source": "Gracie_(film)"
+},
+{
+"answer": "The Underdoggs",
+"value": 3794,
+"source": "The_Underdoggs"
+},
+{
+"answer": "Play It to the Bone",
+"value": 2632,
+"source": "Play_It_to_the_Bone"
+},
+{
+"answer": "Kansas City Bomber",
+"value": 1787,
+"source": "Kansas_City_Bomber"
+},
+{
+"answer": "Motocrossed",
+"value": 3436,
+"source": "Motocrossed"
+},
+{
+"answer": "Rise",
+"value": 3601,
+"source": "Rise_(2022_American_film)"
+},
+{
+"answer": "Unnecessary Roughness",
+"value": null,
+"source": null
+},
+{
+"answer": "The Comebacks",
+"value": 3231,
+"source": "The_Comebacks"
+},
+{
+"answer": "Eddie's Million Dollar Cook-Off",
+"value": 3082,
+"source": "Eddie's_Million_Dollar_Cook-Off"
+},
+{
+"answer": "Damn Yankees",
+"value": 3259,
+"source": "Damn_Yankees_(1958_film)"
+},
+{
+"answer": "Resurrecting the Champ",
+"value": 1834,
+"source": "Resurrecting_the_Champ"
+},
+{
+"answer": "Full Out",
+"value": 864,
+"source": "Full_Out"
+},
+{
+"answer": "Cloud 9",
+"value": 2851,
+"source": "Cloud_9_(2014_film)"
+},
+{
+"answer": "Go Figure",
+"value": 2692,
+"source": "Go_Figure_(film)"
+},
+{
+"answer": "Swimming Upstream",
+"value": 1130,
+"source": "Swimming_Upstream"
+},
+{
+"answer": "Ed",
+"value": 2922,
+"source": "Ed_(film)"
+},
+{
+"answer": "Right on Track",
+"value": 2553,
+"source": "Right_on_Track"
+},
+{
+"answer": "Body and Soul",
+"value": 1884,
+"source": "Body_and_Soul_(1947_film)"
+},
+{
+"answer": "Full-Court Miracle",
+"value": 2515,
+"source": "Full-Court_Miracle"
+},
+{
+"answer": "Stealing Home",
+"value": 3644,
+"source": "Stealing_Home"
+},
+{
+"answer": "Unholy Rollers",
+"value": 460,
+"source": "Unholy_Rollers"
+},
+{
+"answer": "Requiem for a Heavyweight",
+"value": 1744,
+"source": "Requiem_for_a_Heavyweight_(film)"
+},
+{
+"answer": "Against the Ropes",
+"value": 1448,
+"source": "Against_the_Ropes"
+},
+{
+"answer": "MVP: Most Valuable Primate",
+"value": 2515,
+"source": "MVP:_Most_Valuable_Primate"
+},
+{
+"answer": "Gus",
+"value": 2329,
+"source": "Gus_(1976_film)"
+},
+{
+"answer": "Tough Enough",
+"value": 1122,
+"source": "Tough_Enough_(1983_film)"
+},
+{
+"answer": "Going to the Mat",
+"value": 1836,
+"source": "Going_to_the_Mat"
+},
+{
+"answer": "Gentleman Jim",
+"value": 1133,
+"source": "Gentleman_Jim_(film)"
+},
+{
+"answer": "The Bingo Long Traveling All-stars & Motor Kings",
+"value": 2442,
+"source": "The_Bingo_Long_Traveling_All-Stars_&_Motor_Kings"
+},
+{
+"answer": "The World's Greatest Athlete",
+"value": 1749,
+"source": "The_World's_Greatest_Athlete"
+},
+{
+"answer": "The Mighty Macs",
+"value": 1143,
+"source": "The_Mighty_Macs"
+},
+{
+"answer": "The Slugger's Wife",
+"value": 2294,
+"source": "The_Slugger's_Wife"
+},
+{
+"answer": "The Set-Up",
+"value": 1934,
+"source": "The_Set-Up_(1949_film)"
+},
+{
+"answer": "Pat and Mike",
+"value": 1778,
+"source": "Pat_and_Mike"
+},
+{
+"answer": "The Stratton Story",
+"value": 1662,
+"source": "The_Stratton_Story"
+},
+{
+"answer": "The Garbage Picking Field Goal Kicking Philadelphia Phenomenon",
+"value": 1230,
+"source": "The_Garbage_Picking_Field_Goal_Kicking_Philadelphia_Phenomenon"
+},
+{
+"answer": "Fear Strikes Out",
+"value": 1527,
+"source": "Fear_Strikes_Out"
+},
+{
+"answer": "The Jackie Robinson Story",
+"value": 1362,
+"source": "The_Jackie_Robinson_Story"
+},
+{
+"answer": "Jim Thorpe – All-American",
+"value": 1379,
+"source": "Jim_Thorpe_–_All-American"
+},
+{
+"answer": "Take Me Out to the Ball Game",
+"value": 1255,
+"source": "Take_Me_Out_to_the_Ball_Game_(film)"
+},
+{
+"answer": "Golden Boy",
+"value": 1558,
+"source": "Golden_Boy_(1939_film)"
+},
+{
+"answer": "Believe in Me",
+"value": 373,
+"source": "Believe_in_Me_(2006_film)"
+},
+{
+"answer": "Tiger Town",
+"value": 1605,
+"source": "Tiger_Town"
+},
+{
+"answer": "Paper Lion",
+"value": 1295,
+"source": "Paper_Lion_(film)"
+},
+{
+"answer": "The Battered Bastards of Baseball",
+"value": 1784,
+"source": "The_Battered_Bastards_of_Baseball"
+},
+{
+"answer": "It Happens Every Spring",
+"value": 759,
+"source": "It_Happens_Every_Spring"
+},
+{
+"answer": "Kid Galahad",
+"value": 1207,
+"source": "Kid_Galahad_(1937_film)"
+},
+{
+"answer": "Amazing Grace and Chuck",
+"value": 1266,
+"source": "Amazing_Grace_and_Chuck"
+},
+{
+"answer": "The Kid from Left Field",
+"value": 402,
+"source": "The_Kid_from_Left_Field_(1979_film)"
+},
+{
+"answer": "City for Conquest",
+"value": 777,
+"source": "City_for_Conquest"
+},
+{
+"answer": "Long Gone",
+"value": 943,
+"source": "Long_Gone_(film)"
+},
+{
+"answer": "Talent for the Game",
+"value": 739,
+"source": "Talent_for_the_Game"
+},
+{
+"answer": "Blue Skies Again",
+"value": 574,
+"source": "Blue_Skies_Again"
+},
+{
+"answer": "Chasing Dreams",
+"value": 568,
+"source": "Chasing_Dreams_(film)"
+},
+{
+"answer": "The Phenom",
+"value": 666,
+"source": "The_Phenom_(film)"
+},
+{
+"answer": "Home Run",
+"value": 660,
+"source": "Home_Run_(film)"
+},
+{
+"answer": "Pastime",
+"value": 316,
+"source": "Pastime_(film)"
+},
+{
+"answer": "The Winning Season",
+"value": 324,
+"source": "The_Winning_Season_(2004_film)"
+}
+]
+}

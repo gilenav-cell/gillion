@@ -1,0 +1,3456 @@
+{
+"question": "Name a river",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Mississippi",
+"value": 62862,
+"source": "Mississippi_River"
+},
+{
+"answer": "Colorado",
+"value": 82792,
+"source": "Colorado"
+},
+{
+"answer": "Nile",
+"value": 59979,
+"source": "Nile"
+},
+{
+"answer": "Missouri",
+"value": 84713,
+"source": "Missouri"
+},
+{
+"answer": "Ohio",
+"value": 98777,
+"source": "Ohio"
+},
+{
+"answer": "Amazon",
+"value": 36236,
+"source": "Amazon_River"
+},
+{
+"answer": "Thames",
+"value": 35738,
+"source": "River_Thames"
+},
+{
+"answer": "Hudson",
+"value": 26173,
+"source": "Hudson_River"
+},
+{
+"answer": "Danube",
+"value": 71667,
+"source": "Danube"
+},
+{
+"answer": "Rio Grande",
+"value": 27195,
+"source": "Rio_Grande"
+},
+{
+"answer": "Ganges",
+"value": 44569,
+"source": "Ganges"
+},
+{
+"answer": "Yangtze",
+"value": 34670,
+"source": "Yangtze"
+},
+{
+"answer": "Rhine",
+"value": 42521,
+"source": "Rhine"
+},
+{
+"answer": "Seine",
+"value": 18720,
+"source": "Seine"
+},
+{
+"answer": "Potomac",
+"value": 15933,
+"source": "Potomac_River"
+},
+{
+"answer": "Columbia",
+"value": 20444,
+"source": "Columbia_River"
+},
+{
+"answer": "Yukon",
+"value": 42507,
+"source": "Yukon"
+},
+{
+"answer": "Arkansas",
+"value": 60345,
+"source": "Arkansas"
+},
+{
+"answer": "Congo",
+"value": 23104,
+"source": "Congo_River"
+},
+{
+"answer": "Jordan",
+"value": 20000,
+"source": "Jordan_River"
+},
+{
+"answer": "Red",
+"value": 28752,
+"source": "Red"
+},
+{
+"answer": "Euphrates",
+"value": 26002,
+"source": "Euphrates"
+},
+{
+"answer": "Volga",
+"value": 30970,
+"source": "Volga"
+},
+{
+"answer": "Mekong",
+"value": 18601,
+"source": "Mekong"
+},
+{
+"answer": "Snake",
+"value": 12987,
+"source": "Snake_River"
+},
+{
+"answer": "Tennessee",
+"value": 8629,
+"source": "Tennessee_River"
+},
+{
+"answer": "Indus",
+"value": 27791,
+"source": "Indus_River"
+},
+{
+"answer": "Yellow",
+"value": 24925,
+"source": "Yellow_River"
+},
+{
+"answer": "Tigris",
+"value": 15284,
+"source": "Tigris"
+},
+{
+"answer": "Zambezi",
+"value": 14243,
+"source": "Zambezi"
+},
+{
+"answer": "St. Lawrence",
+"value": 17884,
+"source": "St._Lawrence_River"
+},
+{
+"answer": "Delaware",
+"value": 9086,
+"source": "Delaware_River"
+},
+{
+"answer": "Niger",
+"value": 11599,
+"source": "Niger_River"
+},
+{
+"answer": "James",
+"value": 5104,
+"source": "James_River"
+},
+{
+"answer": "Susquehanna",
+"value": 12648,
+"source": "Susquehanna_River"
+},
+{
+"answer": "York",
+"value": 40065,
+"source": "York"
+},
+{
+"answer": "Chattahoochee",
+"value": 8615,
+"source": "Chattahoochee_River"
+},
+{
+"answer": "Elbe",
+"value": 16496,
+"source": "Elbe"
+},
+{
+"answer": "Tiber",
+"value": 11673,
+"source": "Tiber"
+},
+{
+"answer": "Po",
+"value": 11711,
+"source": "Po_(river)"
+},
+{
+"answer": "Orinoco",
+"value": 10807,
+"source": "Orinoco"
+},
+{
+"answer": "Illinois",
+"value": 76196,
+"source": "Illinois"
+},
+{
+"answer": "Brazos",
+"value": 6329,
+"source": "Brazos_River"
+},
+{
+"answer": "Loire",
+"value": 8458,
+"source": "Loire"
+},
+{
+"answer": "Shenandoah",
+"value": 5143,
+"source": "Shenandoah_River"
+},
+{
+"answer": "Mackenzie",
+"value": 8918,
+"source": "Mackenzie_River"
+},
+{
+"answer": "Dan",
+"value": 16837,
+"source": "Newton_(unit)"
+},
+{
+"answer": "Connecticut",
+"value": 6232,
+"source": "Connecticut_River"
+},
+{
+"answer": "Cumberland",
+"value": 5529,
+"source": "Cumberland_River"
+},
+{
+"answer": "Murray",
+"value": 8083,
+"source": "Murray_River"
+},
+{
+"answer": "Kentucky",
+"value": 76733,
+"source": "Kentucky"
+},
+{
+"answer": "Charles",
+"value": 5833,
+"source": "Charles_River"
+},
+{
+"answer": "Platte",
+"value": 5101,
+"source": "Platte_River"
+},
+{
+"answer": "Allegheny",
+"value": 5209,
+"source": "Allegheny_River"
+},
+{
+"answer": "Sacramento",
+"value": 4105,
+"source": "Sacramento_River"
+},
+{
+"answer": "Savannah",
+"value": 3572,
+"source": "Savannah_River"
+},
+{
+"answer": "Avon",
+"value": 10375,
+"source": "Avon_Products"
+},
+{
+"answer": "Chicago",
+"value": 10470,
+"source": "Chicago_River"
+},
+{
+"answer": "Schuylkill",
+"value": 7452,
+"source": "Schuylkill_River"
+},
+{
+"answer": "New River",
+"value": 5649,
+"source": "New_River_(Kanawha_River_tributary)"
+},
+{
+"answer": "Cuyahoga",
+"value": 7167,
+"source": "Cuyahoga_River"
+},
+{
+"answer": "Rappahannock",
+"value": 2350,
+"source": "Rappahannock_River"
+},
+{
+"answer": "Niagara",
+"value": 4896,
+"source": "Niagara_River"
+},
+{
+"answer": "Wabash",
+"value": 6069,
+"source": "Wabash_River"
+},
+{
+"answer": "Willamette",
+"value": 4428,
+"source": "Willamette_River"
+},
+{
+"answer": "San Antonio",
+"value": 50120,
+"source": "San_Antonio"
+},
+{
+"answer": "Pamunkey",
+"value": 2955,
+"source": "Pamunkey"
+},
+{
+"answer": "Yellowstone",
+"value": 4275,
+"source": "Yellowstone_River"
+},
+{
+"answer": "Wisconsin",
+"value": 84087,
+"source": "Wisconsin"
+},
+{
+"answer": "Monongahela",
+"value": 5912,
+"source": "Monongahela_River"
+},
+{
+"answer": "Suwannee",
+"value": 3248,
+"source": "Suwannee_River"
+},
+{
+"answer": "Detroit",
+"value": 93831,
+"source": "Detroit"
+},
+{
+"answer": "Kissimmee",
+"value": 8604,
+"source": "Kissimmee,_Florida"
+},
+{
+"answer": "Pecos",
+"value": 3990,
+"source": "Pecos_River"
+},
+{
+"answer": "Des Moines",
+"value": 37505,
+"source": "Des_Moines,_Iowa"
+},
+{
+"answer": "Fox",
+"value": 64716,
+"source": "Fox"
+},
+{
+"answer": "Sabine",
+"value": 10219,
+"source": "Sabines"
+},
+{
+"answer": "Canadian",
+"value": 10904,
+"source": "Canadians"
+},
+{
+"answer": "Cape Fear",
+"value": 4954,
+"source": "Cape_Fear_River"
+},
+{
+"answer": "St. Johns",
+"value": 5300,
+"source": "St._Johns_River"
+},
+{
+"answer": "Harlem",
+"value": 30781,
+"source": "Harlem"
+},
+{
+"answer": "Pearl",
+"value": 6006,
+"source": "Pearl_River"
+},
+{
+"answer": "Anacostia",
+"value": 1931,
+"source": "Anacostia"
+},
+{
+"answer": "French Broad",
+"value": 3862,
+"source": "French_Broad_River"
+},
+{
+"answer": "Roanoke",
+"value": 1776,
+"source": "Roanoke_River"
+},
+{
+"answer": "St. Croix",
+"value": 20186,
+"source": "Saint_Croix"
+},
+{
+"answer": "Green",
+"value": 20933,
+"source": "Green"
+},
+{
+"answer": "Elizabeth",
+"value": 1654,
+"source": "Elizabeth"
+},
+{
+"answer": "East River",
+"value": 8662,
+"source": "East_River"
+},
+{
+"answer": "Trinity",
+"value": 4413,
+"source": "Trinity_River_(Texas)"
+},
+{
+"answer": "Spokane",
+"value": 37118,
+"source": "Spokane,_Washington"
+},
+{
+"answer": "Kanawha",
+"value": 2436,
+"source": "Kanawha_River"
+},
+{
+"answer": "Mattaponi",
+"value": 1380,
+"source": "Mattaponi"
+},
+{
+"answer": "Ottawa",
+"value": 66764,
+"source": "Ottawa"
+},
+{
+"answer": "Nueces",
+"value": 3494,
+"source": "Nueces_River"
+},
+{
+"answer": "Neuse",
+"value": 2146,
+"source": "Neuse_River"
+},
+{
+"answer": "Guadalupe",
+"value": 2807,
+"source": "Guadalupe_River_(Texas)"
+},
+{
+"answer": "Patapsco",
+"value": 1715,
+"source": "Patapsco_River"
+},
+{
+"answer": "Bear",
+"value": 58375,
+"source": "Bear"
+},
+{
+"answer": "Bighorn",
+"value": 17125,
+"source": "Bighorn_sheep"
+},
+{
+"answer": "Truckee",
+"value": 6664,
+"source": "Truckee,_California"
+},
+{
+"answer": "Catawba",
+"value": 1964,
+"source": "Catawba_River"
+},
+{
+"answer": "Rock",
+"value": 3774,
+"source": "Rockbox"
+},
+{
+"answer": "Penobscot",
+"value": 5140,
+"source": "Penobscot"
+},
+{
+"answer": "St. Clair",
+"value": 3840,
+"source": "St._Clair_River"
+},
+{
+"answer": "Apalachicola",
+"value": 2027,
+"source": "Apalachicola_River"
+},
+{
+"answer": "Río de la Plata",
+"value": 16674,
+"source": "Río_de_la_Plata"
+},
+{
+"answer": "Patuxent",
+"value": 1529,
+"source": "Patuxent_River"
+},
+{
+"answer": "Narmada",
+"value": 14305,
+"source": "Narmada_River"
+},
+{
+"answer": "Amu Darya",
+"value": 13491,
+"source": "Amu_Darya"
+},
+{
+"answer": "Godavari",
+"value": 12567,
+"source": "Godavari_River"
+},
+{
+"answer": "Fraser",
+"value": 6294,
+"source": "Fraser_River"
+},
+{
+"answer": "Kansas",
+"value": 2381,
+"source": "Kansas_River"
+},
+{
+"answer": "Salt",
+"value": 4446,
+"source": "Salt_River_(Arizona)"
+},
+{
+"answer": "Mohawk",
+"value": 3113,
+"source": "Mohawk_River"
+},
+{
+"answer": "Severn",
+"value": 11907,
+"source": "River_Severn"
+},
+{
+"answer": "Rhône",
+"value": 16945,
+"source": "Rhône"
+},
+{
+"answer": "Meuse",
+"value": 10412,
+"source": "Meuse"
+},
+{
+"answer": "Minnesota",
+"value": 2391,
+"source": "Minnesota_River"
+},
+{
+"answer": "Vltava",
+"value": 10350,
+"source": "Vltava"
+},
+{
+"answer": "Yamuna",
+"value": 10336,
+"source": "Yamuna"
+},
+{
+"answer": "Gila",
+"value": 3916,
+"source": "Gila_River"
+},
+{
+"answer": "Los Angeles",
+"value": 9149,
+"source": "Los_Angeles_River"
+},
+{
+"answer": "Kaveri",
+"value": 9063,
+"source": "Kaveri"
+},
+{
+"answer": "White Nile",
+"value": 7877,
+"source": "White_Nile"
+},
+{
+"answer": "Alabama",
+"value": 1648,
+"source": "Alabama_River"
+},
+{
+"answer": "Moselle",
+"value": 7749,
+"source": "Moselle"
+},
+{
+"answer": "Merrimack",
+"value": 2727,
+"source": "Merrimack_River"
+},
+{
+"answer": "Russian",
+"value": 3852,
+"source": "Russian_River_(California)"
+},
+{
+"answer": "Blue Nile",
+"value": 7222,
+"source": "Blue_Nile"
+},
+{
+"answer": "Clinch",
+"value": 1133,
+"source": "Clinch_River"
+},
+{
+"answer": "Krishna",
+"value": 7171,
+"source": "Krishna_River"
+},
+{
+"answer": "Vistula",
+"value": 13640,
+"source": "Vistula"
+},
+{
+"answer": "Chenab",
+"value": 6881,
+"source": "Chenab_River"
+},
+{
+"answer": "Douro",
+"value": 10373,
+"source": "Douro"
+},
+{
+"answer": "Sutlej",
+"value": 6873,
+"source": "Sutlej"
+},
+{
+"answer": "Tombigbee",
+"value": 1617,
+"source": "Tombigbee_River"
+},
+{
+"answer": "Tisza",
+"value": 6604,
+"source": "Tisza"
+},
+{
+"answer": "Holston",
+"value": 1113,
+"source": "Holston_River"
+},
+{
+"answer": "Beas",
+"value": 6561,
+"source": "Beas_River"
+},
+{
+"answer": "Dnieper",
+"value": 14156,
+"source": "Dnieper"
+},
+{
+"answer": "Yazoo",
+"value": 1639,
+"source": "Yazoo_River"
+},
+{
+"answer": "Nansemond",
+"value": 1057,
+"source": "Nansemond"
+},
+{
+"answer": "Jhelum",
+"value": 6233,
+"source": "Jhelum_River"
+},
+{
+"answer": "Sava",
+"value": 6094,
+"source": "Sava"
+},
+{
+"answer": "Trent",
+"value": 6066,
+"source": "River_Trent"
+},
+{
+"answer": "Brahmaputra",
+"value": 20026,
+"source": "Brahmaputra_River"
+},
+{
+"answer": "Syr Darya",
+"value": 6004,
+"source": "Syr_Darya"
+},
+{
+"answer": "Dniester",
+"value": 5939,
+"source": "Dniester"
+},
+{
+"answer": "Housatonic",
+"value": 2374,
+"source": "Housatonic_River"
+},
+{
+"answer": "Tagus",
+"value": 8142,
+"source": "Tagus"
+},
+{
+"answer": "Guadalquivir",
+"value": 5709,
+"source": "Guadalquivir"
+},
+{
+"answer": "Genesee",
+"value": 2074,
+"source": "Genesee_River"
+},
+{
+"answer": "Mersey",
+"value": 5526,
+"source": "River_Mersey"
+},
+{
+"answer": "Spree",
+"value": 5456,
+"source": "Spree_(river)"
+},
+{
+"answer": "Santee",
+"value": 1211,
+"source": "Santee_River"
+},
+{
+"answer": "Ebro",
+"value": 7512,
+"source": "Ebro"
+},
+{
+"answer": "Klamath",
+"value": 2801,
+"source": "Klamath_River"
+},
+{
+"answer": "Okavango",
+"value": 5257,
+"source": "Okavango_River"
+},
+{
+"answer": "Hooghly",
+"value": 5255,
+"source": "Hooghly_River"
+},
+{
+"answer": "Isar",
+"value": 5217,
+"source": "Isar"
+},
+{
+"answer": "Shannon",
+"value": 5639,
+"source": "River_Shannon"
+},
+{
+"answer": "American",
+"value": 2551,
+"source": "American_River"
+},
+{
+"answer": "Kennebec",
+"value": 2229,
+"source": "Kennebec_River"
+},
+{
+"answer": "Amur",
+"value": 10767,
+"source": "Amur"
+},
+{
+"answer": "Main",
+"value": 5054,
+"source": "Main_(river)"
+},
+{
+"answer": "Yenisei",
+"value": 9966,
+"source": "Yenisei"
+},
+{
+"answer": "Clyde",
+"value": 5249,
+"source": "River_Clyde"
+},
+{
+"answer": "Scheldt",
+"value": 4877,
+"source": "Scheldt"
+},
+{
+"answer": "Moskva",
+"value": 4799,
+"source": "Moskva_(river)"
+},
+{
+"answer": "Bow",
+"value": 3115,
+"source": "Bow_River"
+},
+{
+"answer": "Atchafalaya",
+"value": 4787,
+"source": "Atchafalaya_River"
+},
+{
+"answer": "Don",
+"value": 7562,
+"source": "Don_(river)"
+},
+{
+"answer": "Ravi",
+"value": 4663,
+"source": "Ravi_River"
+},
+{
+"answer": "Oder",
+"value": 6727,
+"source": "Oder"
+},
+{
+"answer": "Blackwater",
+"value": 4617,
+"source": "Blackwater_river"
+},
+{
+"answer": "Wye",
+"value": 4561,
+"source": "River_Wye"
+},
+{
+"answer": "Irtysh",
+"value": 4551,
+"source": "Irtysh"
+},
+{
+"answer": "Ob",
+"value": 7832,
+"source": "Ob"
+},
+{
+"answer": "Tyne",
+"value": 4377,
+"source": "River_Tyne"
+},
+{
+"answer": "Neva",
+"value": 4342,
+"source": "Neva"
+},
+{
+"answer": "Ashley",
+"value": 1140,
+"source": "Ashley"
+},
+{
+"answer": "Cooper",
+"value": 1115,
+"source": "Cooper"
+},
+{
+"answer": "Chickahominy",
+"value": 658,
+"source": "Chickahominy_River"
+},
+{
+"answer": "Neman",
+"value": 4095,
+"source": "Neman"
+},
+{
+"answer": "Yadkin",
+"value": 1046,
+"source": "Yadkin_River"
+},
+{
+"answer": "Ouse",
+"value": 4035,
+"source": "River_Ouse,_Yorkshire"
+},
+{
+"answer": "Daugava",
+"value": 4010,
+"source": "Daugava"
+},
+{
+"answer": "Madison",
+"value": 3234,
+"source": "Madison_River"
+},
+{
+"answer": "Somme",
+"value": 3896,
+"source": "Somme_(river)"
+},
+{
+"answer": "Appomattox",
+"value": 610,
+"source": "Appomattox_River"
+},
+{
+"answer": "Tumen",
+"value": 3851,
+"source": "Tumen_River"
+},
+{
+"answer": "Lena",
+"value": 6720,
+"source": "Lena_River"
+},
+{
+"answer": "Aare",
+"value": 3822,
+"source": "Aare"
+},
+{
+"answer": "Humboldt",
+"value": 2034,
+"source": "Humboldt_River"
+},
+{
+"answer": "Tay",
+"value": 3586,
+"source": "River_Tay"
+},
+{
+"answer": "Ural",
+"value": 5901,
+"source": "Ural_(river)"
+},
+{
+"answer": "Orontes",
+"value": 3435,
+"source": "Orontes_River"
+},
+{
+"answer": "Weser",
+"value": 3351,
+"source": "Weser"
+},
+{
+"answer": "Liffey",
+"value": 4035,
+"source": "River_Liffey"
+},
+{
+"answer": "Limpopo",
+"value": 8734,
+"source": "Limpopo"
+},
+{
+"answer": "Kern",
+"value": 3294,
+"source": "Kern_River"
+},
+{
+"answer": "Inn",
+"value": 3275,
+"source": "Inn_(river)"
+},
+{
+"answer": "Rogue",
+"value": 2158,
+"source": "Rogue_River_(Oregon)"
+},
+{
+"answer": "Drava",
+"value": 3225,
+"source": "Drava"
+},
+{
+"answer": "Rubicon",
+"value": 17948,
+"source": "Rubicon"
+},
+{
+"answer": "Adige",
+"value": 3222,
+"source": "Adige"
+},
+{
+"answer": "Aras",
+"value": 3180,
+"source": "Aras_River"
+},
+{
+"answer": "Mystic",
+"value": 3167,
+"source": "Mystic_River"
+},
+{
+"answer": "Bug",
+"value": 3123,
+"source": "Bug_(river)"
+},
+{
+"answer": "Paraná",
+"value": 8834,
+"source": "Paraná_(state)"
+},
+{
+"answer": "Salmon",
+"value": 2820,
+"source": "Salmon_River_(Idaho)"
+},
+{
+"answer": "Virgin",
+"value": 3030,
+"source": "Virgin_River"
+},
+{
+"answer": "Han",
+"value": 6376,
+"source": "Han_River_(Korea)"
+},
+{
+"answer": "Maritsa",
+"value": 3011,
+"source": "Maritsa"
+},
+{
+"answer": "Medway",
+"value": 2999,
+"source": "River_Medway"
+},
+{
+"answer": "Tees",
+"value": 2960,
+"source": "River_Tees"
+},
+{
+"answer": "Republican",
+"value": 1208,
+"source": "Republican_River"
+},
+{
+"answer": "Kura",
+"value": 2854,
+"source": "Kura_(South_Caucasus_river)"
+},
+{
+"answer": "Garonne",
+"value": 3738,
+"source": "Garonne"
+},
+{
+"answer": "White",
+"value": 2795,
+"source": "White_River_(Arkansas–Missouri)"
+},
+{
+"answer": "Neckar",
+"value": 2790,
+"source": "Neckar"
+},
+{
+"answer": "Saône",
+"value": 2733,
+"source": "Saône"
+},
+{
+"answer": "Arno",
+"value": 3956,
+"source": "Arno"
+},
+{
+"answer": "Cam",
+"value": 2693,
+"source": "River_Cam"
+},
+{
+"answer": "Irrawaddy",
+"value": 5400,
+"source": "Irrawaddy_River"
+},
+{
+"answer": "South Platte",
+"value": 2673,
+"source": "South_Platte_River"
+},
+{
+"answer": "Peace",
+"value": 2223,
+"source": "Peace_River"
+},
+{
+"answer": "Deschutes",
+"value": 1889,
+"source": "Deschutes_River"
+},
+{
+"answer": "Yarra",
+"value": 2659,
+"source": "Yarra_River"
+},
+{
+"answer": "Yalu",
+"value": 5907,
+"source": "Yalu_River"
+},
+{
+"answer": "Neretva",
+"value": 2636,
+"source": "Neretva"
+},
+{
+"answer": "Wolf",
+"value": 2631,
+"source": "Wolf_River_(Tennessee)"
+},
+{
+"answer": "Salween",
+"value": 2615,
+"source": "Salween_River"
+},
+{
+"answer": "Chao Phraya",
+"value": 5277,
+"source": "Chao_Phraya_River"
+},
+{
+"answer": "Kızılırmak",
+"value": 2566,
+"source": "Kızılırmak_River"
+},
+{
+"answer": "Saskatchewan",
+"value": 2204,
+"source": "Saskatchewan_River"
+},
+{
+"answer": "Grand",
+"value": 2565,
+"source": "Grand_River_(Michigan)"
+},
+{
+"answer": "Gambia",
+"value": 2502,
+"source": "Gambia_River"
+},
+{
+"answer": "Cimarron",
+"value": 1108,
+"source": "Cimarron_River_(Arkansas_River_tributary)"
+},
+{
+"answer": "Vardar",
+"value": 2488,
+"source": "Vardar"
+},
+{
+"answer": "Tamar",
+"value": 2483,
+"source": "River_Tamar"
+},
+{
+"answer": "Angara",
+"value": 2457,
+"source": "Angara"
+},
+{
+"answer": "Drina",
+"value": 2449,
+"source": "Drina"
+},
+{
+"answer": "Volta",
+"value": 2449,
+"source": "Volta_River"
+},
+{
+"answer": "St. Marys",
+"value": 2439,
+"source": "St._Marys_River_(Michigan–Ontario)"
+},
+{
+"answer": "Marne",
+"value": 2428,
+"source": "Marne_(river)"
+},
+{
+"answer": "Tweed",
+"value": 2423,
+"source": "River_Tweed"
+},
+{
+"answer": "San Joaquin",
+"value": 2396,
+"source": "San_Joaquin_River"
+},
+{
+"answer": "Miami",
+"value": 2370,
+"source": "Miami_River_(Florida)"
+},
+{
+"answer": "Pasig",
+"value": 2367,
+"source": "Pasig_River"
+},
+{
+"answer": "Vaal",
+"value": 2325,
+"source": "Vaal_River"
+},
+{
+"answer": "Tallahatchie",
+"value": 2320,
+"source": "Tallahatchie_River"
+},
+{
+"answer": "Santa Ana",
+"value": 2317,
+"source": "Santa_Ana_River"
+},
+{
+"answer": "Swan",
+"value": 2314,
+"source": "Swan_River_(Western_Australia)"
+},
+{
+"answer": "Brisbane",
+"value": 2272,
+"source": "Brisbane_River"
+},
+{
+"answer": "Youghiogheny",
+"value": 2257,
+"source": "Youghiogheny_River"
+},
+{
+"answer": "Kama",
+"value": 2256,
+"source": "Kama_(river)"
+},
+{
+"answer": "Clark Fork",
+"value": 2254,
+"source": "Clark_Fork_River"
+},
+{
+"answer": "Scioto",
+"value": 2251,
+"source": "Scioto_River"
+},
+{
+"answer": "Litani",
+"value": 2238,
+"source": "Litani_River"
+},
+{
+"answer": "Athabasca",
+"value": 1718,
+"source": "Athabasca_River"
+},
+{
+"answer": "Orange",
+"value": 4794,
+"source": "Orange_River"
+},
+{
+"answer": "Nelson",
+"value": 2180,
+"source": "Nelson_River"
+},
+{
+"answer": "Frio",
+"value": 2156,
+"source": "Frio_River"
+},
+{
+"answer": "North Platte",
+"value": 2104,
+"source": "North_Platte_River"
+},
+{
+"answer": "Forth",
+"value": 2051,
+"source": "River_Forth"
+},
+{
+"answer": "Saint John",
+"value": 2044,
+"source": "Saint_John_River_(Bay_of_Fundy)"
+},
+{
+"answer": "Powder",
+"value": 1778,
+"source": "Powder"
+},
+{
+"answer": "Raritan",
+"value": 2018,
+"source": "Raritan_River"
+},
+{
+"answer": "Little Bighorn",
+"value": 2000,
+"source": "Little_Bighorn_River"
+},
+{
+"answer": "Musi",
+"value": 1981,
+"source": "Musi_River_(India)"
+},
+{
+"answer": "Spey",
+"value": 1959,
+"source": "River_Spey"
+},
+{
+"answer": "Huai",
+"value": 1955,
+"source": "Huai_River"
+},
+{
+"answer": "Helmand",
+"value": 1929,
+"source": "Helmand_River"
+},
+{
+"answer": "Oka",
+"value": 1927,
+"source": "Oka_(river)"
+},
+{
+"answer": "Pee Dee",
+"value": 1921,
+"source": "Pee_Dee_River"
+},
+{
+"answer": "Kootenay",
+"value": 1908,
+"source": "Kootenay_River"
+},
+{
+"answer": "San Juan",
+"value": 1899,
+"source": "San_Juan_River_(Colorado_River_tributary)"
+},
+{
+"answer": "Boyne",
+"value": 1876,
+"source": "River_Boyne"
+},
+{
+"answer": "Murrumbidgee",
+"value": 1864,
+"source": "Murrumbidgee_River"
+},
+{
+"answer": "Maumee",
+"value": 1843,
+"source": "Maumee_River"
+},
+{
+"answer": "Prut",
+"value": 1825,
+"source": "Prut"
+},
+{
+"answer": "Havel",
+"value": 1789,
+"source": "Havel"
+},
+{
+"answer": "Gauley",
+"value": 636,
+"source": "Gauley_River"
+},
+{
+"answer": "Bronx",
+"value": 1773,
+"source": "Bronx_River"
+},
+{
+"answer": "Rio Negro",
+"value": 4329,
+"source": "Rio_Negro_(Amazon)"
+},
+{
+"answer": "Passaic",
+"value": 1748,
+"source": "Passaic_River"
+},
+{
+"answer": "Rivanna",
+"value": 349,
+"source": "Rivanna_River"
+},
+{
+"answer": "Deep",
+"value": 1734,
+"source": "Deep_River_(Hikaru_Utada_album)"
+},
+{
+"answer": "Songhua",
+"value": 1727,
+"source": "Songhua_River"
+},
+{
+"answer": "Piave",
+"value": 1718,
+"source": "Piave_(river)"
+},
+{
+"answer": "Copper",
+"value": 1713,
+"source": "Copper_River_(Alaska)"
+},
+{
+"answer": "Terek",
+"value": 1711,
+"source": "Terek_(river)"
+},
+{
+"answer": "Kabul",
+"value": 1707,
+"source": "Kabul_River"
+},
+{
+"answer": "Hawkesbury",
+"value": 1691,
+"source": "Hawkesbury_River"
+},
+{
+"answer": "Guadiana",
+"value": 1672,
+"source": "Guadiana"
+},
+{
+"answer": "Morava",
+"value": 1667,
+"source": "Morava_(river)"
+},
+{
+"answer": "Karun",
+"value": 1665,
+"source": "Karun"
+},
+{
+"answer": "Owens",
+"value": 1657,
+"source": "Owens_River"
+},
+{
+"answer": "Omo",
+"value": 1647,
+"source": "Omo_River"
+},
+{
+"answer": "Ouachita",
+"value": 1644,
+"source": "Ouachita_River"
+},
+{
+"answer": "Ubangi",
+"value": 1642,
+"source": "Ubangi_River"
+},
+{
+"answer": "Essequibo",
+"value": 1625,
+"source": "Essequibo_River"
+},
+{
+"answer": "Sakarya",
+"value": 1622,
+"source": "Sakarya_River"
+},
+{
+"answer": "Dvina",
+"value": 1613,
+"source": "Northern_Dvina"
+},
+{
+"answer": "Milk",
+"value": 1596,
+"source": "Milk_River_(Alberta–Montana)"
+},
+{
+"answer": "Flint",
+"value": 1594,
+"source": "Flint_River"
+},
+{
+"answer": "St. Joseph",
+"value": 1588,
+"source": "St._Joseph_River_(Lake_Michigan)"
+},
+{
+"answer": "Magdalena",
+"value": 3094,
+"source": "Magdalena_River"
+},
+{
+"answer": "Kagera",
+"value": 1586,
+"source": "Kagera_River"
+},
+{
+"answer": "Niobrara",
+"value": 808,
+"source": "Niobrara_River"
+},
+{
+"answer": "Senegal",
+"value": 2683,
+"source": "Senegal_River"
+},
+{
+"answer": "Taedong",
+"value": 1573,
+"source": "Taedong_River"
+},
+{
+"answer": "Dordogne",
+"value": 1559,
+"source": "Dordogne_(river)"
+},
+{
+"answer": "Kuban",
+"value": 1543,
+"source": "Kuban_(river)"
+},
+{
+"answer": "Wear",
+"value": 1532,
+"source": "River_Wear"
+},
+{
+"answer": "Saale",
+"value": 1496,
+"source": "Saale"
+},
+{
+"answer": "Lualaba",
+"value": 1489,
+"source": "Lualaba_River"
+},
+{
+"answer": "Sumida",
+"value": 1454,
+"source": "Sumida_River"
+},
+{
+"answer": "Shinano",
+"value": 1448,
+"source": "Shinano_River"
+},
+{
+"answer": "Waikato",
+"value": 1434,
+"source": "Waikato_River"
+},
+{
+"answer": "Black Warrior",
+"value": 1426,
+"source": "Black_Warrior_River"
+},
+{
+"answer": "Ucayali",
+"value": 1409,
+"source": "Ucayali_River"
+},
+{
+"answer": "Marañón",
+"value": 1404,
+"source": "Marañón_River"
+},
+{
+"answer": "Pechora",
+"value": 1390,
+"source": "Pechora_(river)"
+},
+{
+"answer": "Altamaha",
+"value": 1389,
+"source": "Altamaha_River"
+},
+{
+"answer": "São Francisco",
+"value": 1388,
+"source": "São_Francisco_River"
+},
+{
+"answer": "Paraguay",
+"value": 2542,
+"source": "Paraguay_River"
+},
+{
+"answer": "Awash",
+"value": 1362,
+"source": "Awash_River"
+},
+{
+"answer": "Sepik",
+"value": 1353,
+"source": "Sepik"
+},
+{
+"answer": "Salinas",
+"value": 1348,
+"source": "Salinas_River_(California)"
+},
+{
+"answer": "Exe",
+"value": 1344,
+"source": "River_Exe"
+},
+{
+"answer": "Brandywine",
+"value": 1337,
+"source": "Brandywine_Creek_(Christina_River_tributary)"
+},
+{
+"answer": "Androscoggin",
+"value": 1329,
+"source": "Androscoggin_River"
+},
+{
+"answer": "Fly",
+"value": 1326,
+"source": "Fly_River"
+},
+{
+"answer": "Iowa",
+"value": 780,
+"source": "Iowa_River"
+},
+{
+"answer": "Perfume",
+"value": 1309,
+"source": "Perfume_River"
+},
+{
+"answer": "Tana",
+"value": 1309,
+"source": "Tana_River_(Kenya)"
+},
+{
+"answer": "Eel",
+"value": 1308,
+"source": "Eel_River_(California)"
+},
+{
+"answer": "San Gabriel",
+"value": 1308,
+"source": "San_Gabriel_River_(California)"
+},
+{
+"answer": "Warta",
+"value": 1300,
+"source": "Warta"
+},
+{
+"answer": "Yakima",
+"value": 1060,
+"source": "Yakima_River"
+},
+{
+"answer": "Coosa",
+"value": 1300,
+"source": "Coosa_River"
+},
+{
+"answer": "Lehigh",
+"value": 1294,
+"source": "Lehigh_River"
+},
+{
+"answer": "Chari",
+"value": 1290,
+"source": "Chari_River"
+},
+{
+"answer": "Devils",
+"value": 1290,
+"source": "Devils_River_(Texas)"
+},
+{
+"answer": "Greenbrier",
+"value": 466,
+"source": "Greenbrier_River"
+},
+{
+"answer": "Olt",
+"value": 1282,
+"source": "Olt_(river)"
+},
+{
+"answer": "Shebelle",
+"value": 1281,
+"source": "Shebelle_River"
+},
+{
+"answer": "Darling",
+"value": 2066,
+"source": "Darling_River"
+},
+{
+"answer": "Merced",
+"value": 1275,
+"source": "Merced_River"
+},
+{
+"answer": "Minho",
+"value": 1267,
+"source": "Minho_(river)"
+},
+{
+"answer": "Humber",
+"value": 1265,
+"source": "Humber_River_(Ontario)"
+},
+{
+"answer": "Saigon",
+"value": 1264,
+"source": "Saigon_River"
+},
+{
+"answer": "Ticino",
+"value": 1259,
+"source": "Ticino_(river)"
+},
+{
+"answer": "Piscataqua",
+"value": 1256,
+"source": "Piscataqua_River"
+},
+{
+"answer": "Buffalo",
+"value": 1247,
+"source": "Buffalo_River_(New_York)"
+},
+{
+"answer": "Bann",
+"value": 1236,
+"source": "River_Bann"
+},
+{
+"answer": "Little Colorado",
+"value": 1229,
+"source": "Little_Colorado_River"
+},
+{
+"answer": "Kolyma",
+"value": 1223,
+"source": "Kolyma_(river)"
+},
+{
+"answer": "Kamo",
+"value": 1213,
+"source": "Kamo_River"
+},
+{
+"answer": "Skagit",
+"value": 1000,
+"source": "Skagit_River"
+},
+{
+"answer": "Usk",
+"value": 1207,
+"source": "River_Usk"
+},
+{
+"answer": "Tug Fork",
+"value": 1199,
+"source": "Tug_Fork"
+},
+{
+"answer": "Duck",
+"value": 1191,
+"source": "Duck_River_(Tennessee)"
+},
+{
+"answer": "Assiniboine",
+"value": 1186,
+"source": "Assiniboine_River"
+},
+{
+"answer": "Whanganui",
+"value": 1186,
+"source": "Whanganui_River"
+},
+{
+"answer": "Big Sioux",
+"value": 1186,
+"source": "Big_Sioux_River"
+},
+{
+"answer": "Snowy",
+"value": 1180,
+"source": "Snowy_River"
+},
+{
+"answer": "Current",
+"value": 1176,
+"source": "Current_River_(Ozarks)"
+},
+{
+"answer": "Kankakee",
+"value": 1174,
+"source": "Kankakee_River"
+},
+{
+"answer": "Ems",
+"value": 1168,
+"source": "Ems_(river)"
+},
+{
+"answer": "Citarum",
+"value": 1166,
+"source": "Citarum_River"
+},
+{
+"answer": "Richelieu",
+"value": 1161,
+"source": "Richelieu_River"
+},
+{
+"answer": "Osage",
+"value": 1160,
+"source": "Osage_River"
+},
+{
+"answer": "Jubba",
+"value": 1159,
+"source": "Jubba_River"
+},
+{
+"answer": "Benue",
+"value": 1158,
+"source": "Benue_River"
+},
+{
+"answer": "Lee",
+"value": 1150,
+"source": "River_Lee"
+},
+{
+"answer": "Hackensack",
+"value": 1143,
+"source": "Hackensack_River"
+},
+{
+"answer": "Lagan",
+"value": 1142,
+"source": "River_Lagan"
+},
+{
+"answer": "Kuskokwim",
+"value": 1132,
+"source": "Kuskokwim_River"
+},
+{
+"answer": "Feather",
+"value": 1125,
+"source": "Feather_River"
+},
+{
+"answer": "Ord",
+"value": 1114,
+"source": "Ord_River"
+},
+{
+"answer": "Churchill",
+"value": 1111,
+"source": "Churchill_River_(Hudson_Bay)"
+},
+{
+"answer": "Göta",
+"value": 1110,
+"source": "Göta_älv"
+},
+{
+"answer": "Licking",
+"value": 1103,
+"source": "Licking_River_(Kentucky)"
+},
+{
+"answer": "Neches",
+"value": 1091,
+"source": "Neches_River"
+},
+{
+"answer": "Reuss",
+"value": 1090,
+"source": "Reuss_(river)"
+},
+{
+"answer": "Uruguay",
+"value": 1821,
+"source": "Uruguay_River"
+},
+{
+"answer": "Nakdong",
+"value": 1086,
+"source": "Nakdong_River"
+},
+{
+"answer": "Saguenay",
+"value": 1085,
+"source": "Saguenay_River"
+},
+{
+"answer": "Cowpasture",
+"value": 261,
+"source": "Cowpasture_River"
+},
+{
+"answer": "Mojave",
+"value": 1064,
+"source": "Mojave_River"
+},
+{
+"answer": "Liao",
+"value": 1056,
+"source": "Liao_River"
+},
+{
+"answer": "Kings",
+"value": 1055,
+"source": "Kings_River_(California)"
+},
+{
+"answer": "Cache la Poudre",
+"value": 1050,
+"source": "Cache_la_Poudre_River"
+},
+{
+"answer": "Madeira",
+"value": 1811,
+"source": "Madeira_River"
+},
+{
+"answer": "Maury",
+"value": 223,
+"source": "Maury"
+},
+{
+"answer": "Duwamish",
+"value": 1045,
+"source": "Duwamish_River"
+},
+{
+"answer": "Slave",
+"value": 1034,
+"source": "Slave_River"
+},
+{
+"answer": "Meramec",
+"value": 1034,
+"source": "Meramec_River"
+},
+{
+"answer": "Mobile",
+"value": 1032,
+"source": "Mobile_River"
+},
+{
+"answer": "Xingu",
+"value": 1828,
+"source": "Xingu_River"
+},
+{
+"answer": "Verde",
+"value": 1029,
+"source": "Verde_River"
+},
+{
+"answer": "Taff",
+"value": 1026,
+"source": "River_Taff"
+},
+{
+"answer": "Ocmulgee",
+"value": 1016,
+"source": "Ocmulgee_River"
+},
+{
+"answer": "Oise",
+"value": 1013,
+"source": "Oise_(river)"
+},
+{
+"answer": "Kapuas",
+"value": 1012,
+"source": "Kapuas_River"
+},
+{
+"answer": "Foyle",
+"value": 1010,
+"source": "River_Foyle"
+},
+{
+"answer": "Red Deer",
+"value": 998,
+"source": "Red_Deer_River"
+},
+{
+"answer": "Hiwassee",
+"value": 995,
+"source": "Hiwassee_River"
+},
+{
+"answer": "Usumacinta",
+"value": 988,
+"source": "Usumacinta_River"
+},
+{
+"answer": "Santa Cruz",
+"value": 982,
+"source": "Santa_Cruz_River_(Arizona)"
+},
+{
+"answer": "Todd",
+"value": 958,
+"source": "Todd_River"
+},
+{
+"answer": "Tugela",
+"value": 947,
+"source": "Tugela_River"
+},
+{
+"answer": "Derwent",
+"value": 947,
+"source": "River_Derwent_(Tasmania)"
+},
+{
+"answer": "Cagayan",
+"value": 946,
+"source": "Cagayan_River"
+},
+{
+"answer": "Glomma",
+"value": 944,
+"source": "Glomma"
+},
+{
+"answer": "Little Miami",
+"value": 937,
+"source": "Little_Miami_River"
+},
+{
+"answer": "Barrow",
+"value": 935,
+"source": "River_Barrow"
+},
+{
+"answer": "Little Tennessee",
+"value": 934,
+"source": "Little_Tennessee_River"
+},
+{
+"answer": "Volkhov",
+"value": 932,
+"source": "Volkhov_(river)"
+},
+{
+"answer": "Narva",
+"value": 930,
+"source": "Narva_(river)"
+},
+{
+"answer": "Muskingum",
+"value": 926,
+"source": "Muskingum_River"
+},
+{
+"answer": "Cahaba",
+"value": 925,
+"source": "Cahaba_River"
+},
+{
+"answer": "Animas",
+"value": 925,
+"source": "Animas_River"
+},
+{
+"answer": "Jefferson",
+"value": 890,
+"source": "Jefferson_River"
+},
+{
+"answer": "Balsas",
+"value": 923,
+"source": "Balsas_River"
+},
+{
+"answer": "Gunnison",
+"value": 920,
+"source": "Gunnison_River"
+},
+{
+"answer": "Thompson",
+"value": 919,
+"source": "Thompson_River"
+},
+{
+"answer": "Skeena",
+"value": 919,
+"source": "Skeena_River"
+},
+{
+"answer": "Oconee",
+"value": 918,
+"source": "Oconee_River"
+},
+{
+"answer": "Tocantins",
+"value": 917,
+"source": "Tocantins_River"
+},
+{
+"answer": "Rideau",
+"value": 916,
+"source": "Rideau_River"
+},
+{
+"answer": "Chagres",
+"value": 913,
+"source": "Chagres_River"
+},
+{
+"answer": "Xiang",
+"value": 905,
+"source": "Xiang_River"
+},
+{
+"answer": "Sangamon",
+"value": 899,
+"source": "Sangamon_River"
+},
+{
+"answer": "Qu'Appelle",
+"value": 895,
+"source": "Qu'Appelle_River"
+},
+{
+"answer": "Blackstone",
+"value": 889,
+"source": "Blackstone_River"
+},
+{
+"answer": "Pend Oreille",
+"value": 883,
+"source": "Pend_Oreille_River"
+},
+{
+"answer": "San Marcos",
+"value": 883,
+"source": "San_Marcos_River"
+},
+{
+"answer": "Owyhee",
+"value": 874,
+"source": "Owyhee_River"
+},
+{
+"answer": "Big Sandy",
+"value": 874,
+"source": "Big_Sandy_River_(Ohio_River_tributary)"
+},
+{
+"answer": "Stanislaus",
+"value": 872,
+"source": "Stanislaus_River"
+},
+{
+"answer": "Verdigris",
+"value": 871,
+"source": "Verdigris_River"
+},
+{
+"answer": "Tone",
+"value": 868,
+"source": "Tone_River"
+},
+{
+"answer": "Smith",
+"value": 859,
+"source": "Smith_River_(California)"
+},
+{
+"answer": "Tanana",
+"value": 856,
+"source": "Tanana_River"
+},
+{
+"answer": "Juniata",
+"value": 851,
+"source": "Juniata_River"
+},
+{
+"answer": "Fitzroy",
+"value": 850,
+"source": "Fitzroy_River_(Queensland)"
+},
+{
+"answer": "Boise",
+"value": 846,
+"source": "Boise_River"
+},
+{
+"answer": "Saco",
+"value": 840,
+"source": "Saco_River"
+},
+{
+"answer": "Yarmouk",
+"value": 839,
+"source": "Yarmouk_River"
+},
+{
+"answer": "Napo",
+"value": 838,
+"source": "Napo_River"
+},
+{
+"answer": "Stikine",
+"value": 836,
+"source": "Stikine_River"
+},
+{
+"answer": "Pigeon",
+"value": 835,
+"source": "Pigeon_River_(Tennessee–North_Carolina)"
+},
+{
+"answer": "Torne",
+"value": 835,
+"source": "Torne_(Finnish_and_Swedish_river)"
+},
+{
+"answer": "Solo",
+"value": 831,
+"source": "Solo_River"
+},
+{
+"answer": "Yuba",
+"value": 830,
+"source": "Yuba_River"
+},
+{
+"answer": "Gallatin",
+"value": 793,
+"source": "Gallatin_River"
+},
+{
+"answer": "Umpqua",
+"value": 828,
+"source": "Umpqua_River"
+},
+{
+"answer": "Tuolumne",
+"value": 826,
+"source": "Tuolumne_River"
+},
+{
+"answer": "Purgatoire",
+"value": 826,
+"source": "Purgatoire_River"
+},
+{
+"answer": "Liard",
+"value": 823,
+"source": "Liard_River"
+},
+{
+"answer": "Big Thompson",
+"value": 822,
+"source": "Big_Thompson_River"
+},
+{
+"answer": "Clearwater",
+"value": 804,
+"source": "Clearwater_River_(Idaho)"
+},
+{
+"answer": "Rainy",
+"value": 819,
+"source": "Rainy_River_(Minnesota–Ontario)"
+},
+{
+"answer": "Broad",
+"value": 818,
+"source": "Broad_River_(Carolinas)"
+},
+{
+"answer": "Credit",
+"value": 808,
+"source": "Credit_River"
+},
+{
+"answer": "Xi",
+"value": 803,
+"source": "Xi_River"
+},
+{
+"answer": "Hai",
+"value": 803,
+"source": "Hai_River"
+},
+{
+"answer": "Tippecanoe",
+"value": 800,
+"source": "Tippecanoe_River"
+},
+{
+"answer": "Tapajós",
+"value": 797,
+"source": "Tapajós"
+},
+{
+"answer": "Lot",
+"value": 787,
+"source": "Lot_(river)"
+},
+{
+"answer": "Comal",
+"value": 784,
+"source": "Comal_River"
+},
+{
+"answer": "Tar",
+"value": 777,
+"source": "Tar_River"
+},
+{
+"answer": "Pedernales",
+"value": 775,
+"source": "Pedernales_River"
+},
+{
+"answer": "San Jacinto",
+"value": 775,
+"source": "San_Jacinto_River_(Texas)"
+},
+{
+"answer": "Purus",
+"value": 773,
+"source": "Purus_River"
+},
+{
+"answer": "Pascagoula",
+"value": 771,
+"source": "Pascagoula_River"
+},
+{
+"answer": "Tarn",
+"value": 770,
+"source": "Tarn_(river)"
+},
+{
+"answer": "Nolichucky",
+"value": 770,
+"source": "Nolichucky_River"
+},
+{
+"answer": "Olentangy",
+"value": 769,
+"source": "Olentangy_River"
+},
+{
+"answer": "Yampa",
+"value": 755,
+"source": "Yampa_River"
+},
+{
+"answer": "Yodo",
+"value": 754,
+"source": "Yodo_River"
+},
+{
+"answer": "Putumayo",
+"value": 748,
+"source": "Putumayo_River"
+},
+{
+"answer": "Cheyenne",
+"value": 747,
+"source": "Cheyenne_River"
+},
+{
+"answer": "Atbara",
+"value": 738,
+"source": "Atbara"
+},
+{
+"answer": "Madre de Dios",
+"value": 734,
+"source": "Madre_de_Dios_River"
+},
+{
+"answer": "Atrato",
+"value": 732,
+"source": "Atrato_River"
+},
+{
+"answer": "Puyallup",
+"value": 731,
+"source": "Puyallup_River"
+},
+{
+"answer": "Black",
+"value": 729,
+"source": "Black_River_(New_York)"
+},
+{
+"answer": "Kalamazoo",
+"value": 729,
+"source": "Kalamazoo_River"
+},
+{
+"answer": "San Pedro",
+"value": 722,
+"source": "San_Pedro_River_(Arizona)"
+},
+{
+"answer": "Suir",
+"value": 718,
+"source": "River_Suir"
+},
+{
+"answer": "Rufiji",
+"value": 718,
+"source": "Rufiji_River"
+},
+{
+"answer": "St. Francis",
+"value": 717,
+"source": "St._Francis_River"
+},
+{
+"answer": "Flathead",
+"value": 715,
+"source": "Flathead_River"
+},
+{
+"answer": "Ogeechee",
+"value": 714,
+"source": "Ogeechee_River"
+},
+{
+"answer": "Cunene",
+"value": 713,
+"source": "Cunene_River"
+},
+{
+"answer": "Tygart",
+"value": 708,
+"source": "Tygart_Valley_River"
+},
+{
+"answer": "Smoky Hill",
+"value": 708,
+"source": "Smoky_Hill_River"
+},
+{
+"answer": "Kaskaskia",
+"value": 705,
+"source": "Kaskaskia_River"
+},
+{
+"answer": "Clutha",
+"value": 703,
+"source": "Clutha_River"
+},
+{
+"answer": "Wind",
+"value": 700,
+"source": "Wind_River_(Wyoming)"
+},
+{
+"answer": "Corrib",
+"value": 693,
+"source": "River_Corrib"
+},
+{
+"answer": "Cowlitz",
+"value": 685,
+"source": "Cowlitz_River"
+},
+{
+"answer": "Mahoning",
+"value": 673,
+"source": "Mahoning_River"
+},
+{
+"answer": "Yaqui",
+"value": 672,
+"source": "Yaqui_River"
+},
+{
+"answer": "Japurá",
+"value": 672,
+"source": "Japurá_River"
+},
+{
+"answer": "Cheat",
+"value": 670,
+"source": "Cheat_River"
+},
+{
+"answer": "Tonlé Sap",
+"value": 669,
+"source": "Tonle_Sap_River"
+},
+{
+"answer": "Carson",
+"value": 666,
+"source": "Carson_River"
+},
+{
+"answer": "Svir",
+"value": 662,
+"source": "Svir"
+},
+{
+"answer": "Rapidan",
+"value": 655,
+"source": "Rapidan_River"
+},
+{
+"answer": "Isère",
+"value": 650,
+"source": "Isère_(river)"
+},
+{
+"answer": "Neosho",
+"value": 650,
+"source": "Neosho_River"
+},
+{
+"answer": "Elwha",
+"value": 648,
+"source": "Elwha_River"
+},
+{
+"answer": "Sevier",
+"value": 648,
+"source": "Sevier_River"
+},
+{
+"answer": "Washita",
+"value": 642,
+"source": "Washita_River"
+},
+{
+"answer": "Cauca",
+"value": 640,
+"source": "Cauca_River"
+},
+{
+"answer": "Medina",
+"value": 634,
+"source": "River_Medina"
+},
+{
+"answer": "Albany",
+"value": 631,
+"source": "Albany_River"
+},
+{
+"answer": "Kasai",
+"value": 627,
+"source": "Kasai_River"
+},
+{
+"answer": "Lachlan",
+"value": 623,
+"source": "Lachlan_River"
+},
+{
+"answer": "Tuscarawas",
+"value": 618,
+"source": "Tuscarawas_River"
+},
+{
+"answer": "Tallapoosa",
+"value": 612,
+"source": "Tallapoosa_River"
+},
+{
+"answer": "Sweetwater",
+"value": 606,
+"source": "Sweetwater_River_(Wyoming)"
+},
+{
+"answer": "Saluda",
+"value": 603,
+"source": "Saluda_River"
+},
+{
+"answer": "Chama",
+"value": 603,
+"source": "Rio_Chama"
+},
+{
+"answer": "Chehalis",
+"value": 601,
+"source": "Chehalis_River"
+},
+{
+"answer": "Bío Bío",
+"value": 596,
+"source": "Biobío_River"
+},
+{
+"answer": "Edisto",
+"value": 596,
+"source": "Edisto_River"
+},
+{
+"answer": "Little Missouri",
+"value": 586,
+"source": "Little_Missouri_River_(North_Dakota)"
+},
+{
+"answer": "Llano",
+"value": 584,
+"source": "Llano_River"
+},
+{
+"answer": "Araguaia",
+"value": 582,
+"source": "Araguaia_River"
+},
+{
+"answer": "Gasconade",
+"value": 582,
+"source": "Gasconade_River"
+},
+{
+"answer": "Mahakam",
+"value": 582,
+"source": "Mahakam_River"
+},
+{
+"answer": "Muskegon",
+"value": 579,
+"source": "Muskegon_River"
+},
+{
+"answer": "John Day",
+"value": 575,
+"source": "John_Day_River"
+},
+{
+"answer": "Belle Fourche",
+"value": 573,
+"source": "Belle_Fourche_River"
+},
+{
+"answer": "Winooski",
+"value": 568,
+"source": "Winooski_River"
+},
+{
+"answer": "Min",
+"value": 564,
+"source": "Min_River_(Sichuan)"
+},
+{
+"answer": "Anadyr",
+"value": 562,
+"source": "Anadyr_(river)"
+},
+{
+"answer": "Dolores",
+"value": 557,
+"source": "Dolores_River"
+},
+{
+"answer": "Congaree",
+"value": 554,
+"source": "Congaree_River"
+},
+{
+"answer": "Indigirka",
+"value": 550,
+"source": "Indigirka"
+},
+{
+"answer": "Waccamaw",
+"value": 548,
+"source": "Waccamaw_River"
+},
+{
+"answer": "Choptank",
+"value": 543,
+"source": "Choptank_River"
+},
+{
+"answer": "Pilcomayo",
+"value": 538,
+"source": "Pilcomayo_River"
+},
+{
+"answer": "Bitterroot",
+"value": 533,
+"source": "Bitterroot_River"
+},
+{
+"answer": "Farmington",
+"value": 531,
+"source": "Farmington_River"
+},
+{
+"answer": "Weber",
+"value": 530,
+"source": "Weber_River"
+},
+{
+"answer": "Ruvuma",
+"value": 529,
+"source": "Ruvuma_River"
+},
+{
+"answer": "Winnipeg",
+"value": 527,
+"source": "Winnipeg_River"
+},
+{
+"answer": "Cache",
+"value": 527,
+"source": "Cache_River_(Illinois)"
+},
+{
+"answer": "Charente",
+"value": 527,
+"source": "Charente_(river)"
+},
+{
+"answer": "Susitna",
+"value": 526,
+"source": "Susitna_River"
+},
+{
+"answer": "Napa",
+"value": 524,
+"source": "Napa_River"
+},
+{
+"answer": "Volturno",
+"value": 522,
+"source": "Volturno"
+},
+{
+"answer": "Jialing",
+"value": 518,
+"source": "Jialing_River"
+},
+{
+"answer": "Sandusky",
+"value": 517,
+"source": "Sandusky_River"
+},
+{
+"answer": "Calcasieu",
+"value": 514,
+"source": "Calcasieu_River"
+},
+{
+"answer": "Haw",
+"value": 511,
+"source": "Haw_River"
+},
+{
+"answer": "Clarion",
+"value": 508,
+"source": "Clarion"
+},
+{
+"answer": "Christina",
+"value": 504,
+"source": "Christina_River"
+},
+{
+"answer": "Adour",
+"value": 503,
+"source": "Adour"
+},
+{
+"answer": "Big Black",
+"value": 501,
+"source": "Big_Black_River_(Mississippi)"
+},
+{
+"answer": "Demerara",
+"value": 501,
+"source": "Demerara_River"
+},
+{
+"answer": "Nisqually",
+"value": 501,
+"source": "Nisqually_River"
+},
+{
+"answer": "Var",
+"value": 497,
+"source": "Var_(river)"
+},
+{
+"answer": "Marias",
+"value": 496,
+"source": "Marias_River"
+},
+{
+"answer": "Laramie",
+"value": 495,
+"source": "Laramie_River"
+},
+{
+"answer": "Hoh",
+"value": 495,
+"source": "Hoh_River"
+},
+{
+"answer": "Provo",
+"value": 492,
+"source": "Provo_River"
+},
+{
+"answer": "Pánuco",
+"value": 488,
+"source": "Pánuco_River"
+},
+{
+"answer": "Miramichi",
+"value": 488,
+"source": "Miramichi_River"
+},
+{
+"answer": "Grijalva",
+"value": 480,
+"source": "Grijalva_River"
+},
+{
+"answer": "Nass",
+"value": 480,
+"source": "Nass_River"
+},
+{
+"answer": "Souris",
+"value": 480,
+"source": "Souris_River"
+},
+{
+"answer": "Nore",
+"value": 478,
+"source": "River_Nore"
+},
+{
+"answer": "Júcar",
+"value": 478,
+"source": "Júcar"
+},
+{
+"answer": "Big Muddy",
+"value": 476,
+"source": "Big_Muddy_River"
+},
+{
+"answer": "Blanco",
+"value": 476,
+"source": "Blanco_River_(Texas)"
+},
+{
+"answer": "Elk",
+"value": 475,
+"source": "Elk_River_(West_Virginia)"
+},
+{
+"answer": "Conchos",
+"value": 471,
+"source": "Rio_Conchos"
+},
+{
+"answer": "Lerma",
+"value": 470,
+"source": "Lerma_River"
+},
+{
+"answer": "Chowan",
+"value": 458,
+"source": "Chowan_River"
+},
+{
+"answer": "Musselshell",
+"value": 456,
+"source": "Musselshell_River"
+},
+{
+"answer": "Ausable",
+"value": 454,
+"source": "Ausable_River_(New_York)"
+},
+{
+"answer": "Payette",
+"value": 451,
+"source": "Payette_River"
+},
+{
+"answer": "Big Blue",
+"value": 447,
+"source": "Big_Blue_River_(Kansas_River_tributary)"
+},
+{
+"answer": "Segura",
+"value": 440,
+"source": "Segura_(river)"
+},
+{
+"answer": "Monocacy",
+"value": 440,
+"source": "Monocacy_River"
+},
+{
+"answer": "Oswego",
+"value": 437,
+"source": "Oswego_River_(New_York)"
+},
+{
+"answer": "Juruá",
+"value": 435,
+"source": "Juruá_River"
+},
+{
+"answer": "Chemung",
+"value": 435,
+"source": "Chemung_River"
+},
+{
+"answer": "Restigouche",
+"value": 430,
+"source": "Restigouche_River"
+},
+{
+"answer": "Motagua",
+"value": 422,
+"source": "Motagua_River"
+},
+{
+"answer": "Suriname",
+"value": 421,
+"source": "Suriname_River"
+},
+{
+"answer": "Kemijoki",
+"value": 419,
+"source": "Kemijoki"
+},
+{
+"answer": "Beaver",
+"value": 410,
+"source": "Beaver_River_(Pennsylvania)"
+},
+{
+"answer": "Conemaugh",
+"value": 408,
+"source": "Conemaugh_River"
+},
+{
+"answer": "Wateree",
+"value": 405,
+"source": "Wateree_River"
+},
+{
+"answer": "Quinnipiac",
+"value": 403,
+"source": "Quinnipiac_River"
+},
+{
+"answer": "Beni",
+"value": 399,
+"source": "Beni_River"
+},
+{
+"answer": "Loup",
+"value": 399,
+"source": "Loup_River"
+},
+{
+"answer": "Guyandotte",
+"value": 395,
+"source": "Guyandotte_River"
+},
+{
+"answer": "Concho",
+"value": 395,
+"source": "Concho_River"
+},
+{
+"answer": "Tongue",
+"value": 394,
+"source": "Tongue_River_(Montana)"
+},
+{
+"answer": "Pamlico",
+"value": 392,
+"source": "Pamlico_River"
+},
+{
+"answer": "Walker",
+"value": 383,
+"source": "Walker_River"
+},
+{
+"answer": "Chenango",
+"value": 383,
+"source": "Chenango_River"
+},
+{
+"answer": "Satilla",
+"value": 382,
+"source": "Satilla_River"
+},
+{
+"answer": "Gatineau",
+"value": 372,
+"source": "Gatineau_River"
+},
+{
+"answer": "Caroní",
+"value": 368,
+"source": "Caroní_River"
+},
+{
+"answer": "Kiskiminetas",
+"value": 368,
+"source": "Kiskiminetas_River"
+},
+{
+"answer": "Raquette",
+"value": 367,
+"source": "Raquette_River"
+},
+{
+"answer": "Porcupine",
+"value": 361,
+"source": "Porcupine_River"
+},
+{
+"answer": "Kokosing",
+"value": 359,
+"source": "Kokosing_River"
+},
+{
+"answer": "Koyukuk",
+"value": 354,
+"source": "Koyukuk_River"
+},
+{
+"answer": "Coco",
+"value": 352,
+"source": "Coco_River"
+},
+{
+"answer": "Deerfield",
+"value": 347,
+"source": "Deerfield_River"
+},
+{
+"answer": "Rio Puerco",
+"value": 346,
+"source": "Rio_Puerco_(Rio_Grande_tributary)"
+},
+{
+"answer": "Snohomish",
+"value": 340,
+"source": "Snohomish_River"
+},
+{
+"answer": "Pajaro",
+"value": 336,
+"source": "Pajaro_River"
+},
+{
+"answer": "Occoquan",
+"value": 329,
+"source": "Occoquan_River"
+},
+{
+"answer": "Agusan",
+"value": 325,
+"source": "Agusan_River"
+},
+{
+"answer": "Wenatchee",
+"value": 317,
+"source": "Wenatchee_River"
+},
+{
+"answer": "Petaluma",
+"value": 316,
+"source": "Petaluma_River"
+},
+{
+"answer": "Saint-Maurice",
+"value": 314,
+"source": "Saint-Maurice_River"
+},
+{
+"answer": "Skykomish",
+"value": 313,
+"source": "Skykomish_River"
+},
+{
+"answer": "Gan",
+"value": 311,
+"source": "Gan_River"
+},
+{
+"answer": "Moose",
+"value": 307,
+"source": "Moose_River_(Ontario)"
+},
+{
+"answer": "Naugatuck",
+"value": 307,
+"source": "Naugatuck_River"
+},
+{
+"answer": "Judith",
+"value": 301,
+"source": "Judith_River"
+},
+{
+"answer": "Lempa",
+"value": 300,
+"source": "Lempa_River"
+},
+{
+"answer": "Daly",
+"value": 295,
+"source": "Daly_River_(Northern_Territory)"
+},
+{
+"answer": "Salado",
+"value": 295,
+"source": "Salado_River_(Argentina)"
+},
+{
+"answer": "Mamoré",
+"value": 292,
+"source": "Mamoré_River"
+},
+{
+"answer": "Wu",
+"value": 289,
+"source": "Wu_River_(Yangtze_tributary)"
+},
+{
+"answer": "Oswegatchie",
+"value": 289,
+"source": "Oswegatchie_River"
+},
+{
+"answer": "Bermejo",
+"value": 288,
+"source": "Bermejo_River"
+},
+{
+"answer": "Chester",
+"value": 285,
+"source": "Chester_River"
+},
+{
+"answer": "Elkhorn",
+"value": 284,
+"source": "Elkhorn_River"
+},
+{
+"answer": "Nanticoke",
+"value": 283,
+"source": "Nanticoke_River"
+},
+{
+"answer": "Pocomoke",
+"value": 269,
+"source": "Pocomoke_River"
+},
+{
+"answer": "Saline",
+"value": 268,
+"source": "Saline_River_(Kansas)"
+},
+{
+"answer": "Brantas",
+"value": 267,
+"source": "Brantas_River"
+},
+{
+"answer": "Powell",
+"value": 263,
+"source": "Powell_River_(Tennessee_River_tributary)"
+},
+{
+"answer": "Pawtuxet",
+"value": 263,
+"source": "Pawtuxet_River"
+},
+{
+"answer": "Wichita",
+"value": 260,
+"source": "Wichita_River"
+},
+{
+"answer": "Bill Williams",
+"value": 249,
+"source": "Bill_Williams_River"
+},
+{
+"answer": "Guaviare",
+"value": 247,
+"source": "Guaviare_River"
+},
+{
+"answer": "Kiamichi",
+"value": 242,
+"source": "Kiamichi_River"
+},
+{
+"answer": "Coal",
+"value": 239,
+"source": "Coal_River_(West_Virginia)"
+},
+{
+"answer": "Knife",
+"value": 238,
+"source": "Knife_River"
+},
+{
+"answer": "Fuerte",
+"value": 238,
+"source": "Fuerte_River"
+},
+{
+"answer": "Hatchie",
+"value": 229,
+"source": "Hatchie_River"
+},
+{
+"answer": "Meta",
+"value": 228,
+"source": "Meta_River"
+},
+{
+"answer": "San Miguel",
+"value": 219,
+"source": "San_Miguel_River_(Colorado)"
+},
+{
+"answer": "Maipo",
+"value": 217,
+"source": "Maipo_River"
+},
+{
+"answer": "Onega",
+"value": 217,
+"source": "Onega_(river)"
+},
+{
+"answer": "Oulujoki",
+"value": 213,
+"source": "Oulujoki"
+},
+{
+"answer": "Okanagan",
+"value": 209,
+"source": "Okanagan_River"
+},
+{
+"answer": "Meherrin",
+"value": 206,
+"source": "Meherrin_River"
+},
+{
+"answer": "Duchesne",
+"value": 203,
+"source": "Duchesne_River"
+},
+{
+"answer": "Price",
+"value": 195,
+"source": "Price_River"
+},
+{
+"answer": "Sankuru",
+"value": 194,
+"source": "Sankuru_River"
+},
+{
+"answer": "Obion",
+"value": 194,
+"source": "Obion_River"
+},
+{
+"answer": "Lamoille",
+"value": 194,
+"source": "Lamoille_River"
+},
+{
+"answer": "The River Kwai",
+"value": 223,
+"source": "River_Kwai"
+},
+{
+"answer": "Bad",
+"value": 188,
+"source": "Bad_River_(South_Dakota)"
+},
+{
+"answer": "The River Styx",
+"value": 209,
+"source": "La_Laguna_Estigia"
+},
+{
+"answer": "Quinault",
+"value": 181,
+"source": "Quinault_River"
+},
+{
+"answer": "Nottoway",
+"value": 179,
+"source": "Nottoway_River"
+},
+{
+"answer": "Heart",
+"value": 171,
+"source": "Heart_River_(North_Dakota)"
+},
+{
+"answer": "Lavaca",
+"value": 170,
+"source": "Lavaca_River"
+},
+{
+"answer": "Yalobusha",
+"value": 165,
+"source": "Yalobusha_River"
+},
+{
+"answer": "Dee",
+"value": 144,
+"source": "River_Dee"
+},
+{
+"answer": "Apure",
+"value": 141,
+"source": "Apure_River"
+},
+{
+"answer": "Ocoee",
+"value": 141,
+"source": "Ocoee_River"
+},
+{
+"answer": "Bluestone",
+"value": 136,
+"source": "Bluestone_River"
+},
+{
+"answer": "Solomon",
+"value": 131,
+"source": "Solomon_River"
+},
+{
+"answer": "Tioga",
+"value": 128,
+"source": "Tioga_River_(Chemung_River_tributary)"
+},
+{
+"answer": "Unadilla",
+"value": 128,
+"source": "Unadilla_River"
+},
+{
+"answer": "Mezen",
+"value": 121,
+"source": "Mezen_(river)"
+},
+{
+"answer": "Cannonball",
+"value": 117,
+"source": "Cannonball_River"
+},
+{
+"answer": "Jemez",
+"value": 117,
+"source": "Jemez_River"
+}
+]
+}

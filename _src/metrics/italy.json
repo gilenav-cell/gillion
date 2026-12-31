@@ -1,0 +1,2806 @@
+{
+"question": "Name a city or town in Italy",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Rome",
+"value": 109791,
+"source": "Rome"
+},
+{
+"answer": "Venice",
+"value": 84224,
+"source": "Venice"
+},
+{
+"answer": "Florence",
+"value": 55150,
+"source": "Florence"
+},
+{
+"answer": "Milan",
+"value": 66224,
+"source": "Milan"
+},
+{
+"answer": "Naples",
+"value": 62803,
+"source": "Naples"
+},
+{
+"answer": "Turin",
+"value": 44588,
+"source": "Turin"
+},
+{
+"answer": "Pompeii",
+"value": 98472,
+"source": "Pompeii"
+},
+{
+"answer": "Verona",
+"value": 24563,
+"source": "Verona"
+},
+{
+"answer": "Bologna",
+"value": 43753,
+"source": "Bologna"
+},
+{
+"answer": "Genoa",
+"value": 48097,
+"source": "Genoa"
+},
+{
+"answer": "Pisa",
+"value": 15866,
+"source": "Pisa"
+},
+{
+"answer": "Palermo",
+"value": 38694,
+"source": "Palermo"
+},
+{
+"answer": "Siena",
+"value": 17412,
+"source": "Siena"
+},
+{
+"answer": "Capri",
+"value": 20608,
+"source": "Capri"
+},
+{
+"answer": "Como",
+"value": 24173,
+"source": "Como"
+},
+{
+"answer": "Bari",
+"value": 27571,
+"source": "Bari"
+},
+{
+"answer": "Sorrento",
+"value": 11619,
+"source": "Sorrento"
+},
+{
+"answer": "Padua",
+"value": 16740,
+"source": "Padua"
+},
+{
+"answer": "Parma",
+"value": 13819,
+"source": "Parma"
+},
+{
+"answer": "Modena",
+"value": 14800,
+"source": "Modena"
+},
+{
+"answer": "Catania",
+"value": 19546,
+"source": "Catania"
+},
+{
+"answer": "Lucca",
+"value": 16141,
+"source": "Lucca"
+},
+{
+"answer": "Cinque Terre",
+"value": 24265,
+"source": "Cinque_Terre"
+},
+{
+"answer": "Positano",
+"value": 9327,
+"source": "Positano"
+},
+{
+"answer": "Trieste",
+"value": 39530,
+"source": "Trieste"
+},
+{
+"answer": "Bergamo",
+"value": 15615,
+"source": "Bergamo"
+},
+{
+"answer": "Ravenna",
+"value": 26097,
+"source": "Ravenna"
+},
+{
+"answer": "Amalfi",
+"value": 7894,
+"source": "Amalfi"
+},
+{
+"answer": "Perugia",
+"value": 14629,
+"source": "Perugia"
+},
+{
+"answer": "Assisi",
+"value": 9661,
+"source": "Assisi"
+},
+{
+"answer": "Portofino",
+"value": 12370,
+"source": "Portofino"
+},
+{
+"answer": "Rimini",
+"value": 13869,
+"source": "Rimini"
+},
+{
+"answer": "Messina",
+"value": 16470,
+"source": "Messina"
+},
+{
+"answer": "Taormina",
+"value": 10691,
+"source": "Taormina"
+},
+{
+"answer": "San Gimignano",
+"value": 11730,
+"source": "San_Gimignano"
+},
+{
+"answer": "Cagliari",
+"value": 16045,
+"source": "Cagliari"
+},
+{
+"answer": "Bolzano",
+"value": 15946,
+"source": "Bolzano"
+},
+{
+"answer": "Herculaneum",
+"value": 25672,
+"source": "Herculaneum"
+},
+{
+"answer": "Salerno",
+"value": 9865,
+"source": "Salerno"
+},
+{
+"answer": "Trento",
+"value": 15292,
+"source": "Trento"
+},
+{
+"answer": "Cortina d'Ampezzo",
+"value": 10187,
+"source": "Cortina_d'Ampezzo"
+},
+{
+"answer": "Brescia",
+"value": 14326,
+"source": "Brescia"
+},
+{
+"answer": "Livorno",
+"value": 10294,
+"source": "Livorno"
+},
+{
+"answer": "Taranto",
+"value": 11809,
+"source": "Taranto"
+},
+{
+"answer": "Ischia",
+"value": 13113,
+"source": "Ischia"
+},
+{
+"answer": "Matera",
+"value": 19919,
+"source": "Matera"
+},
+{
+"answer": "Cefalu",
+"value": 7176,
+"source": "Cefalù"
+},
+{
+"answer": "Alberobello",
+"value": 7340,
+"source": "Alberobello"
+},
+{
+"answer": "Lecce",
+"value": 11700,
+"source": "Lecce"
+},
+{
+"answer": "Montepulciano",
+"value": 5173,
+"source": "Montepulciano"
+},
+{
+"answer": "Mantua",
+"value": 11217,
+"source": "Mantua"
+},
+{
+"answer": "Brindisi",
+"value": 10264,
+"source": "Brindisi"
+},
+{
+"answer": "Aosta",
+"value": 5997,
+"source": "Aosta"
+},
+{
+"answer": "Vicenza",
+"value": 9182,
+"source": "Vicenza"
+},
+{
+"answer": "Ferrara",
+"value": 8527,
+"source": "Ferrara"
+},
+{
+"answer": "Orvieto",
+"value": 6880,
+"source": "Orvieto"
+},
+{
+"answer": "Sanremo",
+"value": 9030,
+"source": "Sanremo"
+},
+{
+"answer": "Caserta",
+"value": 4472,
+"source": "Caserta"
+},
+{
+"answer": "Volterra",
+"value": 5418,
+"source": "Volterra"
+},
+{
+"answer": "Cremona",
+"value": 8091,
+"source": "Cremona"
+},
+{
+"answer": "Reggio Calabria",
+"value": 10756,
+"source": "Reggio_Calabria"
+},
+{
+"answer": "Ancona",
+"value": 10009,
+"source": "Ancona"
+},
+{
+"answer": "Monza",
+"value": 8183,
+"source": "Monza"
+},
+{
+"answer": "Corleone",
+"value": 8886,
+"source": "Corleone"
+},
+{
+"answer": "Tivoli",
+"value": 6268,
+"source": "Tivoli,_Lazio"
+},
+{
+"answer": "Maranello",
+"value": 6468,
+"source": "Maranello"
+},
+{
+"answer": "La Spezia",
+"value": 8461,
+"source": "La_Spezia"
+},
+{
+"answer": "Pescara",
+"value": 7174,
+"source": "Pescara"
+},
+{
+"answer": "Viterbo",
+"value": 4217,
+"source": "Viterbo"
+},
+{
+"answer": "Udine",
+"value": 10636,
+"source": "Udine"
+},
+{
+"answer": "Arezzo",
+"value": 7162,
+"source": "Arezzo"
+},
+{
+"answer": "Anzio",
+"value": 3909,
+"source": "Anzio"
+},
+{
+"answer": "Treviso",
+"value": 9158,
+"source": "Treviso"
+},
+{
+"answer": "Sirmione",
+"value": 3250,
+"source": "Sirmione"
+},
+{
+"answer": "Pavia",
+"value": 8766,
+"source": "Pavia"
+},
+{
+"answer": "Gallipoli",
+"value": 17322,
+"source": "Gallipoli"
+},
+{
+"answer": "Spoleto",
+"value": 3005,
+"source": "Spoleto"
+},
+{
+"answer": "Piacenza",
+"value": 6473,
+"source": "Piacenza"
+},
+{
+"answer": "Agrigento",
+"value": 7132,
+"source": "Agrigento"
+},
+{
+"answer": "Alba",
+"value": 5649,
+"source": "Alba"
+},
+{
+"answer": "Murano",
+"value": 4661,
+"source": "Murano"
+},
+{
+"answer": "Foggia",
+"value": 7910,
+"source": "Foggia"
+},
+{
+"answer": "Civitavecchia",
+"value": 5442,
+"source": "Civitavecchia"
+},
+{
+"answer": "Rapallo",
+"value": 2205,
+"source": "Rapallo"
+},
+{
+"answer": "Marsala",
+"value": 3211,
+"source": "Marsala"
+},
+{
+"answer": "Alghero",
+"value": 5807,
+"source": "Alghero"
+},
+{
+"answer": "Cortona",
+"value": 3697,
+"source": "Cortona"
+},
+{
+"answer": "L'Aquila",
+"value": 6242,
+"source": "L'Aquila"
+},
+{
+"answer": "Trapani",
+"value": 4613,
+"source": "Trapani"
+},
+{
+"answer": "Urbino",
+"value": 6193,
+"source": "Urbino"
+},
+{
+"answer": "Sassari",
+"value": 5176,
+"source": "Sassari"
+},
+{
+"answer": "Asti",
+"value": 3759,
+"source": "Asti"
+},
+{
+"answer": "Stresa",
+"value": 2005,
+"source": "Stresa"
+},
+{
+"answer": "Otranto",
+"value": 4812,
+"source": "Otranto"
+},
+{
+"answer": "Olbia",
+"value": 4300,
+"source": "Olbia"
+},
+{
+"answer": "Viareggio",
+"value": 3930,
+"source": "Viareggio"
+},
+{
+"answer": "Avellino",
+"value": 6288,
+"source": "Avellino"
+},
+{
+"answer": "Benevento",
+"value": 6022,
+"source": "Benevento"
+},
+{
+"answer": "Ravello",
+"value": 2720,
+"source": "Ravello"
+},
+{
+"answer": "Prato",
+"value": 5220,
+"source": "Prato"
+},
+{
+"answer": "Vernazza",
+"value": 3539,
+"source": "Vernazza"
+},
+{
+"answer": "Syracuse",
+"value": 1181,
+"source": "List_of_people_from_Syracuse,_New_York"
+},
+{
+"answer": "Varese",
+"value": 4491,
+"source": "Varese"
+},
+{
+"answer": "Montalcino",
+"value": 2675,
+"source": "Montalcino"
+},
+{
+"answer": "Pesaro",
+"value": 4432,
+"source": "Pesaro"
+},
+{
+"answer": "Reggio Emilia",
+"value": 8032,
+"source": "Reggio_Emilia"
+},
+{
+"answer": "Catanzaro",
+"value": 5620,
+"source": "Catanzaro"
+},
+{
+"answer": "Tropea",
+"value": 5472,
+"source": "Tropea"
+},
+{
+"answer": "Ostia Antica",
+"value": 10297,
+"source": "Ostia_Antica"
+},
+{
+"answer": "Pantelleria",
+"value": 10195,
+"source": "Pantelleria"
+},
+{
+"answer": "Bassano del Grappa",
+"value": 7193,
+"source": "Bassano_del_Grappa"
+},
+{
+"answer": "Potenza",
+"value": 4279,
+"source": "Potenza"
+},
+{
+"answer": "Paestum",
+"value": 8511,
+"source": "Paestum"
+},
+{
+"answer": "Merano",
+"value": 5368,
+"source": "Merano"
+},
+{
+"answer": "Procida",
+"value": 3848,
+"source": "Procida"
+},
+{
+"answer": "Noto",
+"value": 4636,
+"source": "Noto"
+},
+{
+"answer": "Capua",
+"value": 7606,
+"source": "Capua"
+},
+{
+"answer": "Ostuni",
+"value": 2796,
+"source": "Ostuni"
+},
+{
+"answer": "Castellammare di Stabia",
+"value": 7521,
+"source": "Castellammare_di_Stabia"
+},
+{
+"answer": "Cosenza",
+"value": 3895,
+"source": "Cosenza"
+},
+{
+"answer": "Castel Gandolfo",
+"value": 6936,
+"source": "Castel_Gandolfo"
+},
+{
+"answer": "Alessandria",
+"value": 4998,
+"source": "Alessandria"
+},
+{
+"answer": "Lugo",
+"value": 6465,
+"source": "Lugo"
+},
+{
+"answer": "Aquileia",
+"value": 5997,
+"source": "Aquileia"
+},
+{
+"answer": "Ragusa",
+"value": 3862,
+"source": "Ragusa,_Sicily"
+},
+{
+"answer": "Collodi",
+"value": null,
+"source": null
+},
+{
+"answer": "Gorizia",
+"value": 5819,
+"source": "Gorizia"
+},
+{
+"answer": "Palmanova",
+"value": 6035,
+"source": "Palmanova"
+},
+{
+"answer": "Carrara",
+"value": 6189,
+"source": "Carrara"
+},
+{
+"answer": "Lipari",
+"value": 6033,
+"source": "Lipari"
+},
+{
+"answer": "San Candido",
+"value": 6013,
+"source": "Innichen"
+},
+{
+"answer": "Bagheria",
+"value": 5941,
+"source": "Bagheria"
+},
+{
+"answer": "Monteriggioni",
+"value": 5844,
+"source": "Monteriggioni"
+},
+{
+"answer": "Pistoia",
+"value": 2881,
+"source": "Pistoia"
+},
+{
+"answer": "San Giovanni Rotondo",
+"value": 5761,
+"source": "San_Giovanni_Rotondo"
+},
+{
+"answer": "Civita di Bagnoregio",
+"value": 5759,
+"source": "Civita_di_Bagnoregio"
+},
+{
+"answer": "Castellammare del Golfo",
+"value": 5721,
+"source": "Castellammare_del_Golfo"
+},
+{
+"answer": "Bibione",
+"value": 5683,
+"source": "Bibione"
+},
+{
+"answer": "Novara",
+"value": 3865,
+"source": "Novara"
+},
+{
+"answer": "Arco",
+"value": 5584,
+"source": "ARCO"
+},
+{
+"answer": "Frosinone",
+"value": 9435,
+"source": "Frosinone"
+},
+{
+"answer": "Barolo",
+"value": 5412,
+"source": "Barolo"
+},
+{
+"answer": "Imola",
+"value": 4037,
+"source": "Imola"
+},
+{
+"answer": "Forte dei Marmi",
+"value": 5005,
+"source": "Forte_dei_Marmi"
+},
+{
+"answer": "Pietrasanta",
+"value": 4877,
+"source": "Pietrasanta"
+},
+{
+"answer": "Sassuolo",
+"value": 4605,
+"source": "Sassuolo"
+},
+{
+"answer": "Salò",
+"value": 4559,
+"source": "Salò"
+},
+{
+"answer": "Forlì",
+"value": 4513,
+"source": "Forlì"
+},
+{
+"answer": "Ventimiglia",
+"value": 5115,
+"source": "Ventimiglia"
+},
+{
+"answer": "Monfalcone",
+"value": 4475,
+"source": "Monfalcone"
+},
+{
+"answer": "Cuneo",
+"value": 3281,
+"source": "Cuneo"
+},
+{
+"answer": "Belluno",
+"value": 2922,
+"source": "Belluno"
+},
+{
+"answer": "Savona",
+"value": 4445,
+"source": "Savona"
+},
+{
+"answer": "Città di Castello",
+"value": 4150,
+"source": "Città_di_Castello"
+},
+{
+"answer": "Pozzuoli",
+"value": 4142,
+"source": "Pozzuoli"
+},
+{
+"answer": "Frascati",
+"value": 2349,
+"source": "Frascati"
+},
+{
+"answer": "Ortisei",
+"value": 3984,
+"source": "Urtijëi"
+},
+{
+"answer": "Cesena",
+"value": 3783,
+"source": "Cesena"
+},
+{
+"answer": "Atrani",
+"value": 3782,
+"source": "Atrani"
+},
+{
+"answer": "Gravina in Puglia",
+"value": 3747,
+"source": "Gravina_in_Puglia"
+},
+{
+"answer": "Erice",
+"value": 3721,
+"source": "Erice"
+},
+{
+"answer": "Gaeta",
+"value": 5852,
+"source": "Gaeta"
+},
+{
+"answer": "Brunico",
+"value": 3655,
+"source": "Bruneck"
+},
+{
+"answer": "Empoli",
+"value": 3633,
+"source": "Empoli"
+},
+{
+"answer": "Bressanone",
+"value": 3633,
+"source": "Brixen"
+},
+{
+"answer": "Vibo Valentia",
+"value": 3461,
+"source": "Vibo_Valentia"
+},
+{
+"answer": "Nola",
+"value": 3456,
+"source": "Nola"
+},
+{
+"answer": "Segesta",
+"value": 3400,
+"source": "Segesta"
+},
+{
+"answer": "Senigallia",
+"value": 3374,
+"source": "Senigallia"
+},
+{
+"answer": "Portovenere",
+"value": 3360,
+"source": "Porto_Venere"
+},
+{
+"answer": "Latina",
+"value": 3233,
+"source": "Latina,_Lazio"
+},
+{
+"answer": "Grosseto",
+"value": 3187,
+"source": "Grosseto"
+},
+{
+"answer": "Pienza",
+"value": 3230,
+"source": "Pienza"
+},
+{
+"answer": "Craco",
+"value": 3209,
+"source": "Craco"
+},
+{
+"answer": "Favignana",
+"value": 3173,
+"source": "Favignana"
+},
+{
+"answer": "Vercelli",
+"value": 3141,
+"source": "Vercelli"
+},
+{
+"answer": "Fiesole",
+"value": 3087,
+"source": "Fiesole"
+},
+{
+"answer": "Chioggia",
+"value": 2749,
+"source": "Chioggia"
+},
+{
+"answer": "Camogli",
+"value": 3064,
+"source": "Camogli"
+},
+{
+"answer": "Lamezia Terme",
+"value": 3051,
+"source": "Lamezia_Terme"
+},
+{
+"answer": "Selinunte",
+"value": 3048,
+"source": "Selinunte"
+},
+{
+"answer": "Pitigliano",
+"value": 3002,
+"source": "Pitigliano"
+},
+{
+"answer": "Santa Margherita Ligure",
+"value": 2985,
+"source": "Santa_Margherita_Ligure"
+},
+{
+"answer": "Porto Cervo",
+"value": 2935,
+"source": "Porto_Cervo"
+},
+{
+"answer": "Sperlonga",
+"value": 2917,
+"source": "Sperlonga"
+},
+{
+"answer": "Formia",
+"value": 2905,
+"source": "Formia"
+},
+{
+"answer": "Tarquinia",
+"value": 2858,
+"source": "Tarquinia"
+},
+{
+"answer": "Vinci",
+"value": 2843,
+"source": "Vinci,_Tuscany"
+},
+{
+"answer": "Guidonia",
+"value": null,
+"source": null
+},
+{
+"answer": "Sciacca",
+"value": 2839,
+"source": "Sciacca"
+},
+{
+"answer": "Massa Marittima",
+"value": 2806,
+"source": "Massa_Marittima"
+},
+{
+"answer": "Pordenone",
+"value": 2610,
+"source": "Pordenone"
+},
+{
+"answer": "Campobasso",
+"value": 4290,
+"source": "Campobasso"
+},
+{
+"answer": "Lecco",
+"value": 3209,
+"source": "Lecco"
+},
+{
+"answer": "Verbania",
+"value": 2793,
+"source": "Verbania"
+},
+{
+"answer": "Casale Monferrato",
+"value": 2781,
+"source": "Casale_Monferrato"
+},
+{
+"answer": "Martina Franca",
+"value": 2746,
+"source": "Martina_Franca"
+},
+{
+"answer": "Faenza",
+"value": 2731,
+"source": "Faenza"
+},
+{
+"answer": "Montecatini Terme",
+"value": 2703,
+"source": "Montecatini_Terme"
+},
+{
+"answer": "Domodossola",
+"value": 2640,
+"source": "Domodossola"
+},
+{
+"answer": "Jesolo",
+"value": 2615,
+"source": "Jesolo"
+},
+{
+"answer": "Ascoli Piceno",
+"value": 4156,
+"source": "Ascoli_Piceno"
+},
+{
+"answer": "Gubbio",
+"value": 3276,
+"source": "Gubbio"
+},
+{
+"answer": "Crotone",
+"value": 5160,
+"source": "Crotone"
+},
+{
+"answer": "Cassino",
+"value": 3688,
+"source": "Cassino"
+},
+{
+"answer": "Biella",
+"value": 2577,
+"source": "Biella"
+},
+{
+"answer": "La Maddalena",
+"value": 2565,
+"source": "La_Maddalena"
+},
+{
+"answer": "Sulmona",
+"value": 2564,
+"source": "Sulmona"
+},
+{
+"answer": "Sestri Levante",
+"value": 2552,
+"source": "Sestri_Levante"
+},
+{
+"answer": "Terni",
+"value": 3014,
+"source": "Terni"
+},
+{
+"answer": "Adria",
+"value": 2497,
+"source": "Adria"
+},
+{
+"answer": "Fiumicino",
+"value": 2493,
+"source": "Fiumicino"
+},
+{
+"answer": "Mestre",
+"value": 2477,
+"source": "Mestre"
+},
+{
+"answer": "Crema",
+"value": 2468,
+"source": "Crema,_Lombardy"
+},
+{
+"answer": "Gela",
+"value": 2432,
+"source": "Gela"
+},
+{
+"answer": "Imperia",
+"value": 2544,
+"source": "Imperia"
+},
+{
+"answer": "Conegliano",
+"value": 2390,
+"source": "Conegliano"
+},
+{
+"answer": "Riva del Garda",
+"value": 2645,
+"source": "Riva_del_Garda"
+},
+{
+"answer": "San Benedetto del Tronto",
+"value": 2389,
+"source": "San_Benedetto_del_Tronto"
+},
+{
+"answer": "Pizzo",
+"value": 2315,
+"source": "Pizzo,_Calabria"
+},
+{
+"answer": "Vico Equense",
+"value": 2306,
+"source": "Vico_Equense"
+},
+{
+"answer": "Bellagio",
+"value": 125,
+"source": "Bellagio"
+},
+{
+"answer": "Peschiera del Garda",
+"value": 2305,
+"source": "Peschiera_del_Garda"
+},
+{
+"answer": "Polignano a Mare",
+"value": 4060,
+"source": "Polignano_a_Mare"
+},
+{
+"answer": "Massa",
+"value": 2278,
+"source": "Massa,_Tuscany"
+},
+{
+"answer": "Termoli",
+"value": 2297,
+"source": "Termoli"
+},
+{
+"answer": "Ivrea",
+"value": 2269,
+"source": "Ivrea"
+},
+{
+"answer": "Bordighera",
+"value": 2268,
+"source": "Bordighera"
+},
+{
+"answer": "Courmayeur",
+"value": 1708,
+"source": "Courmayeur"
+},
+{
+"answer": "Avezzano",
+"value": 2251,
+"source": "Avezzano"
+},
+{
+"answer": "Altamura",
+"value": 2249,
+"source": "Altamura"
+},
+{
+"answer": "Cividale del Friuli",
+"value": 2233,
+"source": "Cividale_del_Friuli"
+},
+{
+"answer": "Torre del Greco",
+"value": 2209,
+"source": "Torre_del_Greco"
+},
+{
+"answer": "Rovereto",
+"value": 2206,
+"source": "Rovereto"
+},
+{
+"answer": "Jesi",
+"value": 2180,
+"source": "Jesi"
+},
+{
+"answer": "Certaldo",
+"value": 2174,
+"source": "Certaldo"
+},
+{
+"answer": "Ariano Irpino",
+"value": 2165,
+"source": "Ariano_Irpino"
+},
+{
+"answer": "Mazara del Vallo",
+"value": 2146,
+"source": "Mazara_del_Vallo"
+},
+{
+"answer": "Locorotondo",
+"value": 2126,
+"source": "Locorotondo"
+},
+{
+"answer": "Torre Annunziata",
+"value": 2124,
+"source": "Torre_Annunziata"
+},
+{
+"answer": "Chiavari",
+"value": 2122,
+"source": "Chiavari"
+},
+{
+"answer": "Livigno",
+"value": 2513,
+"source": "Livigno"
+},
+{
+"answer": "Santa Maria di Leuca",
+"value": 2120,
+"source": "Santa_Maria_di_Leuca"
+},
+{
+"answer": "Porto Ercole",
+"value": 2117,
+"source": "Porto_Ercole"
+},
+{
+"answer": "Monopoli",
+"value": 3426,
+"source": "Monopoli"
+},
+{
+"answer": "Limone sul Garda",
+"value": 2107,
+"source": "Limone_sul_Garda"
+},
+{
+"answer": "Terracina",
+"value": 2100,
+"source": "Terracina"
+},
+{
+"answer": "Ortona",
+"value": 2070,
+"source": "Ortona"
+},
+{
+"answer": "Monreale",
+"value": 2062,
+"source": "Monreale"
+},
+{
+"answer": "Fano",
+"value": 2007,
+"source": "Fano"
+},
+{
+"answer": "Modica",
+"value": 1468,
+"source": "Modica"
+},
+{
+"answer": "Rieti",
+"value": 2576,
+"source": "Rieti"
+},
+{
+"answer": "Bracciano",
+"value": 1965,
+"source": "Bracciano"
+},
+{
+"answer": "Maratea",
+"value": 1962,
+"source": "Maratea"
+},
+{
+"answer": "Narni",
+"value": 1931,
+"source": "Narni"
+},
+{
+"answer": "Tirano",
+"value": 1926,
+"source": "Tirano"
+},
+{
+"answer": "Saturnia",
+"value": 1913,
+"source": "Saturnia"
+},
+{
+"answer": "Caltagirone",
+"value": 1900,
+"source": "Caltagirone"
+},
+{
+"answer": "Norcia",
+"value": 1897,
+"source": "Norcia"
+},
+{
+"answer": "Pinerolo",
+"value": 1872,
+"source": "Pinerolo"
+},
+{
+"answer": "Santa Maria Capua Vetere",
+"value": 1846,
+"source": "Santa_Maria_Capua_Vetere"
+},
+{
+"answer": "Vittorio Veneto",
+"value": 1834,
+"source": "Vittorio_Veneto"
+},
+{
+"answer": "Varenna",
+"value": 1800,
+"source": "Varenna"
+},
+{
+"answer": "Milano Marittima",
+"value": null,
+"source": null
+},
+{
+"answer": "Anacapri",
+"value": 1797,
+"source": "Anacapri"
+},
+{
+"answer": "Desenzano",
+"value": 1987,
+"source": "Desenzano_del_Garda"
+},
+{
+"answer": "Asiago",
+"value": 1797,
+"source": "Asiago"
+},
+{
+"answer": "Portoferraio",
+"value": 1781,
+"source": "Portoferraio"
+},
+{
+"answer": "Spello",
+"value": 1778,
+"source": "Spello"
+},
+{
+"answer": "Corniglia",
+"value": 1116,
+"source": "Corniglia"
+},
+{
+"answer": "Nardò",
+"value": 1757,
+"source": "Nardò"
+},
+{
+"answer": "Muggia",
+"value": 1683,
+"source": "Muggia"
+},
+{
+"answer": "San Vito Lo Capo",
+"value": 1679,
+"source": "San_Vito_Lo_Capo"
+},
+{
+"answer": "Tarvisio",
+"value": 1676,
+"source": "Tarvisio"
+},
+{
+"answer": "Bormio",
+"value": 2028,
+"source": "Bormio"
+},
+{
+"answer": "Pontedera",
+"value": 1674,
+"source": "Pontedera"
+},
+{
+"answer": "Greve in Chianti",
+"value": 1666,
+"source": "Greve_in_Chianti"
+},
+{
+"answer": "Vietri sul Mare",
+"value": 1663,
+"source": "Vietri_sul_Mare"
+},
+{
+"answer": "Ostia",
+"value": 294,
+"source": "Ostia"
+},
+{
+"answer": "Barletta",
+"value": 2664,
+"source": "Barletta"
+},
+{
+"answer": "Castiglione del Lago",
+"value": 1657,
+"source": "Castiglione_del_Lago"
+},
+{
+"answer": "Chieti",
+"value": 2444,
+"source": "Chieti"
+},
+{
+"answer": "Busto Arsizio",
+"value": 1654,
+"source": "Busto_Arsizio"
+},
+{
+"answer": "Piombino",
+"value": 1649,
+"source": "Piombino"
+},
+{
+"answer": "Nettuno",
+"value": 1640,
+"source": "Nettuno"
+},
+{
+"answer": "Cerveteri",
+"value": 1622,
+"source": "Cerveteri"
+},
+{
+"answer": "Scanno",
+"value": null,
+"source": null
+},
+{
+"answer": "Breuil-Cervinia",
+"value": 1622,
+"source": "Breuil-Cervinia"
+},
+{
+"answer": "Caorle",
+"value": 1613,
+"source": "Caorle"
+},
+{
+"answer": "Enna",
+"value": 2782,
+"source": "Enna"
+},
+{
+"answer": "Riccione",
+"value": 1608,
+"source": "Riccione"
+},
+{
+"answer": "Aversa",
+"value": 1606,
+"source": "Aversa"
+},
+{
+"answer": "Cesenatico",
+"value": 1599,
+"source": "Cesenatico"
+},
+{
+"answer": "Orta San Giulio",
+"value": 1593,
+"source": "Orta_San_Giulio"
+},
+{
+"answer": "Scalea",
+"value": 1585,
+"source": "Scalea"
+},
+{
+"answer": "Sarzana",
+"value": 1576,
+"source": "Sarzana"
+},
+{
+"answer": "Alassio",
+"value": 1549,
+"source": "Alassio"
+},
+{
+"answer": "Macerata",
+"value": 2321,
+"source": "Macerata"
+},
+{
+"answer": "Lignano Sabbiadoro",
+"value": 1549,
+"source": "Lignano_Sabbiadoro"
+},
+{
+"answer": "Torcello",
+"value": 1546,
+"source": "Torcello"
+},
+{
+"answer": "Trani",
+"value": 2492,
+"source": "Trani"
+},
+{
+"answer": "Saint-Vincent",
+"value": 1542,
+"source": "Saint_Vincent"
+},
+{
+"answer": "Todi",
+"value": 1977,
+"source": "Todi"
+},
+{
+"answer": "Comacchio",
+"value": 1537,
+"source": "Comacchio"
+},
+{
+"answer": "Bosa",
+"value": 1534,
+"source": "Bosa"
+},
+{
+"answer": "Tortona",
+"value": 1516,
+"source": "Tortona"
+},
+{
+"answer": "Lucera",
+"value": 1509,
+"source": "Lucera"
+},
+{
+"answer": "Vasto",
+"value": 1501,
+"source": "Vasto"
+},
+{
+"answer": "Molfetta",
+"value": 1481,
+"source": "Molfetta"
+},
+{
+"answer": "Lerici",
+"value": 1471,
+"source": "Lerici"
+},
+{
+"answer": "Chiusi",
+"value": 1452,
+"source": "Chiusi"
+},
+{
+"answer": "Andria",
+"value": 1448,
+"source": "Andria"
+},
+{
+"answer": "Bitonto",
+"value": 1447,
+"source": "Bitonto"
+},
+{
+"answer": "Finale Ligure",
+"value": 1447,
+"source": "Finale_Ligure"
+},
+{
+"answer": "Saronno",
+"value": 1441,
+"source": "Saronno"
+},
+{
+"answer": "Porto Santo Stefano",
+"value": 1440,
+"source": "Porto_Santo_Stefano"
+},
+{
+"answer": "Barbaresco",
+"value": 1423,
+"source": "Barbaresco"
+},
+{
+"answer": "Carpi",
+"value": 1420,
+"source": "Carpi,_Emilia-Romagna"
+},
+{
+"answer": "Termini Imerese",
+"value": 1386,
+"source": "Termini_Imerese"
+},
+{
+"answer": "San Miniato",
+"value": 1358,
+"source": "San_Miniato"
+},
+{
+"answer": "Marzamemi",
+"value": 1353,
+"source": "Marzamemi"
+},
+{
+"answer": "Lanciano",
+"value": 1348,
+"source": "Lanciano"
+},
+{
+"answer": "Velletri",
+"value": 1347,
+"source": "Velletri"
+},
+{
+"answer": "Scilla",
+"value": 1347,
+"source": "Scilla"
+},
+{
+"answer": "Albano Laziale",
+"value": 1346,
+"source": "Albano_Laziale"
+},
+{
+"answer": "Giovinazzo",
+"value": 1324,
+"source": "Giovinazzo"
+},
+{
+"answer": "Rovigo",
+"value": 1196,
+"source": "Rovigo"
+},
+{
+"answer": "Legnano",
+"value": 1317,
+"source": "Legnano"
+},
+{
+"answer": "Foligno",
+"value": 1611,
+"source": "Foligno"
+},
+{
+"answer": "Castiglione della Pescaia",
+"value": 1308,
+"source": "Castiglione_della_Pescaia"
+},
+{
+"answer": "Monterotondo",
+"value": 1302,
+"source": "Monterotondo"
+},
+{
+"answer": "Vigevano",
+"value": 1302,
+"source": "Vigevano"
+},
+{
+"answer": "Bagni di Lucca",
+"value": 1300,
+"source": "Bagni_di_Lucca"
+},
+{
+"answer": "Bolgheri",
+"value": 1294,
+"source": "Bolgheri"
+},
+{
+"answer": "Fasano",
+"value": 1289,
+"source": "Fasano"
+},
+{
+"answer": "Monte Sant'Angelo",
+"value": 1283,
+"source": "Monte_Sant'Angelo"
+},
+{
+"answer": "Chiavenna",
+"value": 1281,
+"source": "Chiavenna"
+},
+{
+"answer": "Fabriano",
+"value": 1272,
+"source": "Fabriano"
+},
+{
+"answer": "Teramo",
+"value": 1783,
+"source": "Teramo"
+},
+{
+"answer": "Colle di Val d'Elsa",
+"value": 1264,
+"source": "Colle_di_Val_d'Elsa"
+},
+{
+"answer": "Sansepolcro",
+"value": 1250,
+"source": "Sansepolcro"
+},
+{
+"answer": "Vipiteno",
+"value": 1246,
+"source": "Sterzing"
+},
+{
+"answer": "Fermo",
+"value": 1241,
+"source": "Fermo"
+},
+{
+"answer": "Sondrio",
+"value": 1405,
+"source": "Sondrio"
+},
+{
+"answer": "Cernobbio",
+"value": 1232,
+"source": "Cernobbio"
+},
+{
+"answer": "Loreto",
+"value": 1835,
+"source": "Loreto,_Marche"
+},
+{
+"answer": "Saluzzo",
+"value": 1226,
+"source": "Saluzzo"
+},
+{
+"answer": "Malcesine",
+"value": 1223,
+"source": "Malcesine"
+},
+{
+"answer": "Venosa",
+"value": 1222,
+"source": "Venosa"
+},
+{
+"answer": "Piazza Armerina",
+"value": 1215,
+"source": "Piazza_Armerina"
+},
+{
+"answer": "Castelfranco Veneto",
+"value": 1204,
+"source": "Castelfranco_Veneto"
+},
+{
+"answer": "Cittadella",
+"value": 1202,
+"source": "Cittadella"
+},
+{
+"answer": "Melfi",
+"value": 1202,
+"source": "Melfi"
+},
+{
+"answer": "Orbetello",
+"value": 1199,
+"source": "Orbetello"
+},
+{
+"answer": "Giardini Naxos",
+"value": 1184,
+"source": "Giardini_Naxos"
+},
+{
+"answer": "Caltanissetta",
+"value": 2007,
+"source": "Caltanissetta"
+},
+{
+"answer": "Acireale",
+"value": 1176,
+"source": "Acireale"
+},
+{
+"answer": "Sesto San Giovanni",
+"value": 1171,
+"source": "Sesto_San_Giovanni"
+},
+{
+"answer": "Maiori",
+"value": 1170,
+"source": "Maiori"
+},
+{
+"answer": "Poggibonsi",
+"value": 1165,
+"source": "Poggibonsi"
+},
+{
+"answer": "Eboli",
+"value": 1163,
+"source": "Eboli"
+},
+{
+"answer": "Voghera",
+"value": 1158,
+"source": "Voghera"
+},
+{
+"answer": "Acqui Terme",
+"value": 1156,
+"source": "Acqui_Terme"
+},
+{
+"answer": "Feltre",
+"value": 1154,
+"source": "Feltre"
+},
+{
+"answer": "Menaggio",
+"value": 1147,
+"source": "Menaggio"
+},
+{
+"answer": "Corigliano",
+"value": null,
+"source": null
+},
+{
+"answer": "Castelsardo",
+"value": 1144,
+"source": "Castelsardo"
+},
+{
+"answer": "Diano Marina",
+"value": 1138,
+"source": "Diano_Marina"
+},
+{
+"answer": "Vieste",
+"value": 1134,
+"source": "Vieste"
+},
+{
+"answer": "Isernia",
+"value": 1127,
+"source": "Isernia"
+},
+{
+"answer": "Agropoli",
+"value": 1127,
+"source": "Agropoli"
+},
+{
+"answer": "Milazzo",
+"value": 1125,
+"source": "Milazzo"
+},
+{
+"answer": "Este",
+"value": 1103,
+"source": "Este,_Veneto"
+},
+{
+"answer": "Noli",
+"value": 1099,
+"source": "Noli"
+},
+{
+"answer": "Bronte",
+"value": 1096,
+"source": "Bronte,_Sicily"
+},
+{
+"answer": "Ceglie Messapica",
+"value": 1082,
+"source": "Ceglie_Messapica"
+},
+{
+"answer": "Praiano",
+"value": 1080,
+"source": "Praiano"
+},
+{
+"answer": "Cava de' Tirreni",
+"value": 1075,
+"source": "Cava_de'_Tirreni"
+},
+{
+"answer": "Bardonecchia",
+"value": 1051,
+"source": "Bardonecchia"
+},
+{
+"answer": "Recanati",
+"value": 1045,
+"source": "Recanati"
+},
+{
+"answer": "Bra",
+"value": 1038,
+"source": "Bra,_Piedmont"
+},
+{
+"answer": "Legnago",
+"value": 1036,
+"source": "Legnago"
+},
+{
+"answer": "Lazise",
+"value": 1032,
+"source": "Lazise"
+},
+{
+"answer": "Santa Marinella",
+"value": 1031,
+"source": "Santa_Marinella"
+},
+{
+"answer": "Scicli",
+"value": 1030,
+"source": "Scicli"
+},
+{
+"answer": "Madonna di Campiglio",
+"value": 1029,
+"source": "Madonna_di_Campiglio"
+},
+{
+"answer": "Rossano",
+"value": 1018,
+"source": "Rossano"
+},
+{
+"answer": "Susa",
+"value": 1016,
+"source": "Susa,_Piedmont"
+},
+{
+"answer": "Marostica",
+"value": 1015,
+"source": "Marostica"
+},
+{
+"answer": "Montefalco",
+"value": 1007,
+"source": "Montefalco"
+},
+{
+"answer": "Bobbio",
+"value": 1001,
+"source": "Bobbio"
+},
+{
+"answer": "Nuoro",
+"value": 1623,
+"source": "Nuoro"
+},
+{
+"answer": "Gradara",
+"value": 997,
+"source": "Gradara"
+},
+{
+"answer": "Moncalieri",
+"value": 990,
+"source": "Moncalieri"
+},
+{
+"answer": "Cervia",
+"value": 984,
+"source": "Cervia"
+},
+{
+"answer": "Locri",
+"value": 970,
+"source": "Locri"
+},
+{
+"answer": "Gangi",
+"value": null,
+"source": null
+},
+{
+"answer": "Licata",
+"value": 957,
+"source": "Licata"
+},
+{
+"answer": "Ariccia",
+"value": 956,
+"source": "Ariccia"
+},
+{
+"answer": "Galatina",
+"value": 956,
+"source": "Galatina"
+},
+{
+"answer": "Cerignola",
+"value": 952,
+"source": "Cerignola"
+},
+{
+"answer": "Albenga",
+"value": 951,
+"source": "Albenga"
+},
+{
+"answer": "Manfredonia",
+"value": 947,
+"source": "Manfredonia"
+},
+{
+"answer": "Valdobbiadene",
+"value": 947,
+"source": "Valdobbiadene"
+},
+{
+"answer": "Bisceglie",
+"value": 938,
+"source": "Bisceglie"
+},
+{
+"answer": "Gardone Riviera",
+"value": 933,
+"source": "Gardone_Riviera"
+},
+{
+"answer": "Nocera Inferiore",
+"value": 918,
+"source": "Nocera_Inferiore"
+},
+{
+"answer": "Camerino",
+"value": 906,
+"source": "Camerino"
+},
+{
+"answer": "Orte",
+"value": 905,
+"source": "Orte"
+},
+{
+"answer": "Pomezia",
+"value": 901,
+"source": "Pomezia"
+},
+{
+"answer": "Carloforte",
+"value": 897,
+"source": "Carloforte"
+},
+{
+"answer": "Bolsena",
+"value": 895,
+"source": "Bolsena"
+},
+{
+"answer": "Gerace",
+"value": 887,
+"source": "Gerace"
+},
+{
+"answer": "San Teodoro",
+"value": null,
+"source": null
+},
+{
+"answer": "Cala Gonone",
+"value": 882,
+"source": "Cala_Gonone"
+},
+{
+"answer": "Cisternino",
+"value": 879,
+"source": "Cisternino"
+},
+{
+"answer": "Castellina in Chianti",
+"value": 875,
+"source": "Castellina_in_Chianti"
+},
+{
+"answer": "Bagnoregio",
+"value": 869,
+"source": "Bagnoregio"
+},
+{
+"answer": "Rho",
+"value": 850,
+"source": "Rho,_Lombardy"
+},
+{
+"answer": "Porto Torres",
+"value": 843,
+"source": "Porto_Torres"
+},
+{
+"answer": "Santa Teresa Gallura",
+"value": 837,
+"source": "Santa_Teresa_Gallura"
+},
+{
+"answer": "Carbonia",
+"value": null,
+"source": null
+},
+{
+"answer": "Avola",
+"value": 822,
+"source": "Avola"
+},
+{
+"answer": "Civitanova Marche",
+"value": 821,
+"source": "Civitanova_Marche"
+},
+{
+"answer": "Fiuggi",
+"value": 816,
+"source": "Fiuggi"
+},
+{
+"answer": "Mondello",
+"value": 815,
+"source": "Mondello"
+},
+{
+"answer": "Cattolica",
+"value": 814,
+"source": "Cattolica"
+},
+{
+"answer": "Soverato",
+"value": 812,
+"source": "Soverato"
+},
+{
+"answer": "Pescia",
+"value": 810,
+"source": "Pescia"
+},
+{
+"answer": "Castelbuono",
+"value": 797,
+"source": "Castelbuono"
+},
+{
+"answer": "Oristano",
+"value": 1399,
+"source": "Oristano"
+},
+{
+"answer": "Dobbiaco",
+"value": 795,
+"source": "Toblach"
+},
+{
+"answer": "Castellabate",
+"value": 789,
+"source": "Castellabate"
+},
+{
+"answer": "Tindari",
+"value": 780,
+"source": "Tindari"
+},
+{
+"answer": "Cascia",
+"value": 779,
+"source": "Cascia"
+},
+{
+"answer": "Bardolino",
+"value": 776,
+"source": "Bardolino"
+},
+{
+"answer": "Sestriere",
+"value": 775,
+"source": "Sestriere"
+},
+{
+"answer": "San Daniele del Friuli",
+"value": 769,
+"source": "San_Daniele_del_Friuli"
+},
+{
+"answer": "Bacoli",
+"value": 767,
+"source": "Bacoli"
+},
+{
+"answer": "Gallarate",
+"value": 767,
+"source": "Gallarate"
+},
+{
+"answer": "Aprilia",
+"value": 762,
+"source": "Aprilia,_Lazio"
+},
+{
+"answer": "Dolceacqua",
+"value": 762,
+"source": "Dolceacqua"
+},
+{
+"answer": "Abano Terme",
+"value": 758,
+"source": "Abano_Terme"
+},
+{
+"answer": "Arzachena",
+"value": 753,
+"source": "Arzachena"
+},
+{
+"answer": "Moena",
+"value": 747,
+"source": "Moena"
+},
+{
+"answer": "Amelia",
+"value": 746,
+"source": "Amelia"
+},
+{
+"answer": "Tempio Pausania",
+"value": 745,
+"source": "Tempio_Pausania"
+},
+{
+"answer": "Savoca",
+"value": 1294,
+"source": "Savoca"
+},
+{
+"answer": "Mondovì",
+"value": 741,
+"source": "Mondovì"
+},
+{
+"answer": "Fidenza",
+"value": 737,
+"source": "Fidenza"
+},
+{
+"answer": "Salsomaggiore Terme",
+"value": 721,
+"source": "Salsomaggiore_Terme"
+},
+{
+"answer": "Sant'Antioco",
+"value": 721,
+"source": "Sant'Antioco"
+},
+{
+"answer": "Follonica",
+"value": 717,
+"source": "Follonica"
+},
+{
+"answer": "Cantù",
+"value": 713,
+"source": "Cantù"
+},
+{
+"answer": "Gressoney",
+"value": null,
+"source": null
+},
+{
+"answer": "Battipaglia",
+"value": 699,
+"source": "Battipaglia"
+},
+{
+"answer": "Radda in Chianti",
+"value": 691,
+"source": "Radda_in_Chianti"
+},
+{
+"answer": "La Thuile",
+"value": null,
+"source": null
+},
+{
+"answer": "Sapri",
+"value": 690,
+"source": "Sapri"
+},
+{
+"answer": "Lovere",
+"value": 689,
+"source": "Lovere"
+},
+{
+"answer": "Ladispoli",
+"value": 687,
+"source": "Ladispoli"
+},
+{
+"answer": "Mandello del Lario",
+"value": 687,
+"source": "Mandello_del_Lario"
+},
+{
+"answer": "Borgo San Lorenzo",
+"value": 685,
+"source": "Borgo_San_Lorenzo"
+},
+{
+"answer": "Cannobio",
+"value": 669,
+"source": "Cannobio"
+},
+{
+"answer": "Randazzo",
+"value": 656,
+"source": "Randazzo"
+},
+{
+"answer": "Levanto",
+"value": null,
+"source": null
+},
+{
+"answer": "Palau",
+"value": 652,
+"source": "Palau,_Sardinia"
+},
+{
+"answer": "Novi Ligure",
+"value": 649,
+"source": "Novi_Ligure"
+},
+{
+"answer": "Camaiore",
+"value": 635,
+"source": "Camaiore"
+},
+{
+"answer": "Selva di Val Gardena",
+"value": 629,
+"source": "Sëlva"
+},
+{
+"answer": "Manduria",
+"value": 617,
+"source": "Manduria"
+},
+{
+"answer": "Grottaglie",
+"value": 612,
+"source": "Grottaglie"
+},
+{
+"answer": "Tremezzo",
+"value": 612,
+"source": "Tremezzo"
+},
+{
+"answer": "Brisighella",
+"value": 611,
+"source": "Brisighella"
+},
+{
+"answer": "Bellano",
+"value": 603,
+"source": "Bellano"
+},
+{
+"answer": "Tolentino",
+"value": 600,
+"source": "Tolentino"
+},
+{
+"answer": "Pula",
+"value": 599,
+"source": "Pula,_Sardinia"
+},
+{
+"answer": "San Severo",
+"value": 596,
+"source": "San_Severo"
+},
+{
+"answer": "Venaria Reale",
+"value": 592,
+"source": "Venaria_Reale"
+},
+{
+"answer": "Sorano",
+"value": 589,
+"source": "Sorano"
+},
+{
+"answer": "Torbole",
+"value": 588,
+"source": "Nago–Torbole"
+},
+{
+"answer": "Recco",
+"value": 586,
+"source": "Recco"
+},
+{
+"answer": "Agnone",
+"value": 580,
+"source": "Agnone"
+},
+{
+"answer": "Varazze",
+"value": 574,
+"source": "Varazze"
+},
+{
+"answer": "Arquà Petrarca",
+"value": 573,
+"source": "Arquà_Petrarca"
+},
+{
+"answer": "Pisticci",
+"value": 572,
+"source": "Pisticci"
+},
+{
+"answer": "Peschici",
+"value": 568,
+"source": "Peschici"
+},
+{
+"answer": "Poppi",
+"value": 559,
+"source": "Poppi"
+},
+{
+"answer": "Deruta",
+"value": 558,
+"source": "Deruta"
+},
+{
+"answer": "Linguaglossa",
+"value": 556,
+"source": "Linguaglossa"
+},
+{
+"answer": "Policoro",
+"value": 546,
+"source": "Policoro"
+},
+{
+"answer": "Sacile",
+"value": 546,
+"source": "Sacile"
+},
+{
+"answer": "Chivasso",
+"value": 545,
+"source": "Chivasso"
+},
+{
+"answer": "Roccaraso",
+"value": 537,
+"source": "Roccaraso"
+},
+{
+"answer": "Cavalese",
+"value": 533,
+"source": "Cavalese"
+},
+{
+"answer": "San Martino di Castrozza",
+"value": 531,
+"source": "San_Martino_di_Castrozza"
+},
+{
+"answer": "Metaponto",
+"value": 526,
+"source": "Metaponto"
+},
+{
+"answer": "Augusta",
+"value": 513,
+"source": "Augusta"
+},
+{
+"answer": "Palinuro",
+"value": 512,
+"source": "Palinuro"
+},
+{
+"answer": "Busseto",
+"value": 511,
+"source": "Busseto"
+},
+{
+"answer": "Iseo",
+"value": null,
+"source": null
+},
+{
+"answer": "Forio",
+"value": 505,
+"source": "Forio"
+},
+{
+"answer": "Passignano sul Trasimeno",
+"value": 496,
+"source": "Passignano_sul_Trasimeno"
+},
+{
+"answer": "Bevagna",
+"value": 495,
+"source": "Bevagna"
+},
+{
+"answer": "Fossano",
+"value": 493,
+"source": "Fossano"
+},
+{
+"answer": "Orgosolo",
+"value": 490,
+"source": "Orgosolo"
+},
+{
+"answer": "Massa Lubrense",
+"value": 489,
+"source": "Massa_Lubrense"
+},
+{
+"answer": "Montagnana",
+"value": 489,
+"source": "Montagnana"
+},
+{
+"answer": "Sovana",
+"value": 488,
+"source": "Sovana"
+},
+{
+"answer": "Cogne",
+"value": 485,
+"source": "Cogne"
+},
+{
+"answer": "Canazei",
+"value": 479,
+"source": "Canazei"
+},
+{
+"answer": "Erba",
+"value": 459,
+"source": "Erba,_Lombardy"
+},
+{
+"answer": "Levico Terme",
+"value": 457,
+"source": "Levico_Terme"
+},
+{
+"answer": "Barumini",
+"value": 454,
+"source": "Barumini"
+},
+{
+"answer": "Anghiari",
+"value": 448,
+"source": "Anghiari"
+},
+{
+"answer": "Orosei",
+"value": 437,
+"source": "Orosei"
+},
+{
+"answer": "Paola",
+"value": 434,
+"source": "Paola"
+},
+{
+"answer": "Tortolì",
+"value": 425,
+"source": "Tortolì"
+},
+{
+"answer": "Capalbio",
+"value": 423,
+"source": "Capalbio"
+},
+{
+"answer": "San Leo",
+"value": 416,
+"source": "San_Leo"
+},
+{
+"answer": "Pinzolo",
+"value": 409,
+"source": "Pinzolo"
+},
+{
+"answer": "Cinisello Balsamo",
+"value": 407,
+"source": "Cinisello_Balsamo"
+},
+{
+"answer": "Porto San Giorgio",
+"value": 406,
+"source": "Porto_San_Giorgio"
+},
+{
+"answer": "Spilimbergo",
+"value": 406,
+"source": "Spilimbergo"
+},
+{
+"answer": "La Morra",
+"value": 405,
+"source": "La_Morra"
+},
+{
+"answer": "Corvara",
+"value": null,
+"source": null
+},
+{
+"answer": "Lenno",
+"value": 398,
+"source": "Lenno"
+},
+{
+"answer": "Dozza",
+"value": 388,
+"source": "Dozza"
+},
+{
+"answer": "Castrovillari",
+"value": 385,
+"source": "Castrovillari"
+},
+{
+"answer": "Lodi",
+"value": 378,
+"source": "Lodi"
+},
+{
+"answer": "Pescasseroli",
+"value": 370,
+"source": "Pescasseroli"
+},
+{
+"answer": "Castro",
+"value": 361,
+"source": "Castro,_Lazio"
+},
+{
+"answer": "Chiusa",
+"value": 361,
+"source": "Klausen,_South_Tyrol"
+},
+{
+"answer": "Nicolosi",
+"value": 359,
+"source": "Nicolosi"
+},
+{
+"answer": "Maddaloni",
+"value": 358,
+"source": "Maddaloni"
+},
+{
+"answer": "Diamante",
+"value": 312,
+"source": "Diamante"
+},
+{
+"answer": "Ponte di Legno",
+"value": 307,
+"source": "Ponte_di_Legno"
+},
+{
+"answer": "Garda",
+"value": 304,
+"source": "Garda"
+},
+{
+"answer": "Patti",
+"value": 301,
+"source": "Patti,_Sicily"
+},
+{
+"answer": "Stintino",
+"value": 298,
+"source": "Stintino"
+},
+{
+"answer": "Villasimius",
+"value": 297,
+"source": "Villasimius"
+},
+{
+"answer": "Aprica",
+"value": 296,
+"source": "Aprica"
+},
+{
+"answer": "Caldaro",
+"value": 286,
+"source": "Kaltern_an_der_Weinstraße"
+},
+{
+"answer": "Stilo",
+"value": null,
+"source": null
+},
+{
+"answer": "Casamicciola Terme",
+"value": 275,
+"source": "Casamicciola_Terme"
+},
+{
+"answer": "Edolo",
+"value": 250,
+"source": "Edolo"
+},
+{
+"answer": "Dorgali",
+"value": 241,
+"source": "Dorgali"
+},
+{
+"answer": "Grado",
+"value": 237,
+"source": "Grado,_Friuli-Venezia_Giulia"
+},
+{
+"answer": "Cetara",
+"value": 224,
+"source": "Cetara"
+},
+{
+"answer": "Abetone",
+"value": 193,
+"source": "Abetone"
+},
+{
+"answer": "Rivoli",
+"value": 182,
+"source": "Rivoli"
+},
+{
+"answer": "Scarperia",
+"value": 170,
+"source": "Scarperia"
+},
+{
+"answer": "Barga",
+"value": 98,
+"source": "Barga"
+},
+{
+"answer": "Iglesias",
+"value": 88,
+"source": "Iglesias"
+},
+{
+"answer": "Arona",
+"value": 79,
+"source": "Arona"
+},
+{
+"answer": "Soave",
+"value": 65,
+"source": "Soave"
+},
+{
+"answer": "Minori",
+"value": 63,
+"source": "Minori"
+},
+{
+"answer": "Panzano",
+"value": 55,
+"source": "Panzano"
+},
+{
+"answer": "Cecina",
+"value": 55,
+"source": "Cecina"
+},
+{
+"answer": "Subiaco",
+"value": 48,
+"source": "Subiaco"
+}
+]
+}

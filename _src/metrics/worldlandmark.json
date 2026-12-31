@@ -1,0 +1,2381 @@
+{
+"question": "Name a famous landmark or tourist attraction outside the United States",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Great Wall of China",
+"value": 114155,
+"source": "Great_Wall_of_China"
+},
+{
+"answer": "Taj Mahal",
+"value": 124067,
+"source": "Taj_Mahal"
+},
+{
+"answer": "Eiffel Tower",
+"value": 109119,
+"source": "Eiffel_Tower"
+},
+{
+"answer": "The Vatican",
+"value": 110078,
+"source": "Vatican_City"
+},
+{
+"answer": "Colosseum",
+"value": 90619,
+"source": "Colosseum"
+},
+{
+"answer": "Stonehenge",
+"value": 94373,
+"source": "Stonehenge"
+},
+{
+"answer": "Mount Everest",
+"value": 206607,
+"source": "Mount_Everest"
+},
+{
+"answer": "Machu Picchu",
+"value": 88587,
+"source": "Machu_Picchu"
+},
+{
+"answer": "Sagrada Familia",
+"value": 135037,
+"source": "Sagrada_Família"
+},
+{
+"answer": "Burj Khalifa",
+"value": 100931,
+"source": "Burj_Khalifa"
+},
+{
+"answer": "Mona Lisa",
+"value": 132302,
+"source": "Mona_Lisa"
+},
+{
+"answer": "Big Ben",
+"value": 52011,
+"source": "Big_Ben"
+},
+{
+"answer": "Abbey Road",
+"value": 108474,
+"source": "Abbey_Road"
+},
+{
+"answer": "Petra",
+"value": 67985,
+"source": "Petra"
+},
+{
+"answer": "Angkor Wat",
+"value": 65115,
+"source": "Angkor_Wat"
+},
+{
+"answer": "Berlin Wall",
+"value": 71275,
+"source": "Berlin_Wall"
+},
+{
+"answer": "Neuschwanstein Castle",
+"value": 69899,
+"source": "Neuschwanstein_Castle"
+},
+{
+"answer": "Niagara Falls",
+"value": 53674,
+"source": "Niagara_Falls"
+},
+{
+"answer": "Buckingham Palace",
+"value": 47002,
+"source": "Buckingham_Palace"
+},
+{
+"answer": "Tower of London",
+"value": 52154,
+"source": "Tower_of_London"
+},
+{
+"answer": "Leaning Tower of Pisa",
+"value": 43785,
+"source": "Leaning_Tower_of_Pisa"
+},
+{
+"answer": "Pompeii",
+"value": 98472,
+"source": "Pompeii"
+},
+{
+"answer": "Mount Fuji",
+"value": 58407,
+"source": "Mount_Fuji"
+},
+{
+"answer": "Mont Saint-Michel",
+"value": 84870,
+"source": "Mont-Saint-Michel"
+},
+{
+"answer": "Pantheon",
+"value": 82521,
+"source": "Pantheon,_Rome"
+},
+{
+"answer": "The Louvre",
+"value": 43476,
+"source": "Louvre"
+},
+{
+"answer": "Palace of Versailles",
+"value": 55006,
+"source": "Palace_of_Versailles"
+},
+{
+"answer": "Chichen Itza",
+"value": 52348,
+"source": "Chichen_Itza"
+},
+{
+"answer": "Forbidden City",
+"value": 47024,
+"source": "Forbidden_City"
+},
+{
+"answer": "Moulin Rouge",
+"value": 60831,
+"source": "Moulin_Rouge!"
+},
+{
+"answer": "Hagia Sophia",
+"value": 78607,
+"source": "Hagia_Sophia"
+},
+{
+"answer": "Mount Vesuvius",
+"value": 68718,
+"source": "Mount_Vesuvius"
+},
+{
+"answer": "Arc de Triomphe",
+"value": 41044,
+"source": "Arc_de_Triomphe"
+},
+{
+"answer": "Westminster Abbey",
+"value": 46956,
+"source": "Westminster_Abbey"
+},
+{
+"answer": "Trevi Fountain",
+"value": 43717,
+"source": "Trevi_Fountain"
+},
+{
+"answer": "CN Tower",
+"value": 38493,
+"source": "CN_Tower"
+},
+{
+"answer": "Easter Island",
+"value": 76737,
+"source": "Easter_Island"
+},
+{
+"answer": "Mount Kilimanjaro",
+"value": 65570,
+"source": "Mount_Kilimanjaro"
+},
+{
+"answer": "Windsor Castle",
+"value": 43537,
+"source": "Windsor_Castle"
+},
+{
+"answer": "Great Barrier Reef",
+"value": 33772,
+"source": "Great_Barrier_Reef"
+},
+{
+"answer": "Sydney Opera House",
+"value": 29940,
+"source": "Sydney_Opera_House"
+},
+{
+"answer": "The Sphinx",
+"value": 31545,
+"source": "Great_Sphinx_of_Giza"
+},
+{
+"answer": "Panama Canal",
+"value": 60825,
+"source": "Panama_Canal"
+},
+{
+"answer": "Amazon Rainforest",
+"value": 58189,
+"source": "Amazon_rainforest"
+},
+{
+"answer": "Alhambra",
+"value": 45099,
+"source": "Alhambra"
+},
+{
+"answer": "Pyramids of Giza",
+"value": 26348,
+"source": "Giza_pyramid_complex"
+},
+{
+"answer": "Monaco",
+"value": 184172,
+"source": "Monaco"
+},
+{
+"answer": "Tower Bridge",
+"value": 28142,
+"source": "Tower_Bridge"
+},
+{
+"answer": "Dead Sea",
+"value": 46275,
+"source": "Dead_Sea"
+},
+{
+"answer": "Galapagos Islands",
+"value": 54992,
+"source": "Galápagos_Islands"
+},
+{
+"answer": "Terracotta Army",
+"value": 62752,
+"source": "Terracotta_Army"
+},
+{
+"answer": "Auschwitz",
+"value": 87800,
+"source": "Auschwitz_concentration_camp"
+},
+{
+"answer": "Sahara Desert",
+"value": 45725,
+"source": "Sahara"
+},
+{
+"answer": "Santorini",
+"value": 39233,
+"source": "Santorini"
+},
+{
+"answer": "Hadrian's Wall",
+"value": 53618,
+"source": "Hadrian's_Wall"
+},
+{
+"answer": "Giant's Causeway",
+"value": 28422,
+"source": "Giant's_Causeway"
+},
+{
+"answer": "Loch Ness",
+"value": 28193,
+"source": "Loch_Ness"
+},
+{
+"answer": "Dome of the Rock",
+"value": 35144,
+"source": "Dome_of_the_Rock"
+},
+{
+"answer": "Teotihuacan",
+"value": 41333,
+"source": "Teotihuacan"
+},
+{
+"answer": "London Eye",
+"value": 20042,
+"source": "London_Eye"
+},
+{
+"answer": "The Shard",
+"value": 27033,
+"source": "The_Shard"
+},
+{
+"answer": "Uluru",
+"value": 38332,
+"source": "Uluru"
+},
+{
+"answer": "Western Wall",
+"value": 30269,
+"source": "Western_Wall"
+},
+{
+"answer": "Trafalgar Square",
+"value": 25867,
+"source": "Trafalgar_Square"
+},
+{
+"answer": "Great Mosque of Mecca",
+"value": 30563,
+"source": "Masjid_al-Haram"
+},
+{
+"answer": "Champs-Elysees",
+"value": 26585,
+"source": "Champs-Élysées"
+},
+{
+"answer": "Troy",
+"value": 146197,
+"source": "Troy"
+},
+{
+"answer": "Stratford-upon-Avon",
+"value": 23239,
+"source": "Stratford-upon-Avon"
+},
+{
+"answer": "Victoria Falls",
+"value": 28938,
+"source": "Victoria_Falls"
+},
+{
+"answer": "Mont Blanc",
+"value": 41180,
+"source": "Mont_Blanc"
+},
+{
+"answer": "Edinburgh Castle",
+"value": 21936,
+"source": "Edinburgh_Castle"
+},
+{
+"answer": "Cologne Cathedral",
+"value": 58416,
+"source": "Cologne_Cathedral"
+},
+{
+"answer": "Petronas Towers",
+"value": 34373,
+"source": "Petronas_Towers"
+},
+{
+"answer": "Golden Temple",
+"value": 35292,
+"source": "Golden_Temple"
+},
+{
+"answer": "Iguazu Falls",
+"value": 28099,
+"source": "Iguazu_Falls"
+},
+{
+"answer": "Matterhorn",
+"value": 33412,
+"source": "Matterhorn"
+},
+{
+"answer": "Chernobyl",
+"value": 32828,
+"source": "Chernobyl"
+},
+{
+"answer": "Cliffs of Moher",
+"value": 18211,
+"source": "Cliffs_of_Moher"
+},
+{
+"answer": "Spanish Steps",
+"value": 19165,
+"source": "Spanish_Steps"
+},
+{
+"answer": "Burj Al Arab",
+"value": 19442,
+"source": "Burj_Al_Arab"
+},
+{
+"answer": "Statue of David",
+"value": 58468,
+"source": "David_(Michelangelo)"
+},
+{
+"answer": "Fjords",
+"value": 34049,
+"source": "Fjord"
+},
+{
+"answer": "Tokyo Skytree",
+"value": 24233,
+"source": "Tokyo_Skytree"
+},
+{
+"answer": "Blarney Stone",
+"value": 15448,
+"source": "Blarney_Stone"
+},
+{
+"answer": "Roman Forum",
+"value": 16714,
+"source": "Roman_Forum"
+},
+{
+"answer": "Ephesus",
+"value": 42697,
+"source": "Ephesus"
+},
+{
+"answer": "Dubrovnik",
+"value": 38031,
+"source": "Dubrovnik"
+},
+{
+"answer": "Mount Olympus",
+"value": 39696,
+"source": "Mount_Olympus"
+},
+{
+"answer": "Black Forest",
+"value": 31143,
+"source": "Black_Forest"
+},
+{
+"answer": "Red Square",
+"value": 13706,
+"source": "Red_Square"
+},
+{
+"answer": "Marina Bay Sands",
+"value": 20903,
+"source": "Marina_Bay_Sands"
+},
+{
+"answer": "Lake Baikal",
+"value": 73189,
+"source": "Lake_Baikal"
+},
+{
+"answer": "Serengeti",
+"value": 17017,
+"source": "Serengeti"
+},
+{
+"answer": "Père Lachaise",
+"value": 23847,
+"source": "Père_Lachaise_Cemetery"
+},
+{
+"answer": "Mount Etna",
+"value": 43289,
+"source": "Mount_Etna"
+},
+{
+"answer": "Cappadocia",
+"value": 32737,
+"source": "Cappadocia"
+},
+{
+"answer": "Carcassonne",
+"value": 22367,
+"source": "Carcassonne"
+},
+{
+"answer": "Piccadilly Circus",
+"value": 13415,
+"source": "Piccadilly_Circus"
+},
+{
+"answer": "Library of Alexandria",
+"value": 64686,
+"source": "Library_of_Alexandria"
+},
+{
+"answer": "Camp Nou",
+"value": 42692,
+"source": "Camp_Nou"
+},
+{
+"answer": "Carthage",
+"value": 69250,
+"source": "Carthage"
+},
+{
+"answer": "Nile",
+"value": 59979,
+"source": "Nile"
+},
+{
+"answer": "Bosphorus",
+"value": 31734,
+"source": "Bosporus"
+},
+{
+"answer": "Borobudur",
+"value": 18456,
+"source": "Borobudur"
+},
+{
+"answer": "Sydney Harbour Bridge",
+"value": 16361,
+"source": "Sydney_Harbour_Bridge"
+},
+{
+"answer": "Zanzibar",
+"value": 76375,
+"source": "Zanzibar"
+},
+{
+"answer": "Park Guell",
+"value": 13554,
+"source": "Park_Güell"
+},
+{
+"answer": "Manneken Pis",
+"value": 20781,
+"source": "Manneken_Pis"
+},
+{
+"answer": "Suez Canal",
+"value": 57376,
+"source": "Suez_Canal"
+},
+{
+"answer": "Babylon",
+"value": 96129,
+"source": "Babylon"
+},
+{
+"answer": "Tokyo Tower",
+"value": 15289,
+"source": "Tokyo_Tower"
+},
+{
+"answer": "Delphi",
+"value": 26027,
+"source": "Delphi"
+},
+{
+"answer": "Knossos",
+"value": 25672,
+"source": "Knossos"
+},
+{
+"answer": "Göbekli Tepe",
+"value": 86517,
+"source": "Göbekli_Tepe"
+},
+{
+"answer": "Lake Como",
+"value": 29436,
+"source": "Lake_Como"
+},
+{
+"answer": "Amalfi Coast",
+"value": 28165,
+"source": "Amalfi_Coast"
+},
+{
+"answer": "Prague Castle",
+"value": 16358,
+"source": "Prague_Castle"
+},
+{
+"answer": "Fushimi Inari",
+"value": 14280,
+"source": "Fushimi_Inari-taisha"
+},
+{
+"answer": "Herculaneum",
+"value": 25672,
+"source": "Herculaneum"
+},
+{
+"answer": "Tulum",
+"value": 13374,
+"source": "Tulum"
+},
+{
+"answer": "Table Mountain",
+"value": 11784,
+"source": "Table_Mountain"
+},
+{
+"answer": "Acropolis",
+"value": 8632,
+"source": "Acropolis"
+},
+{
+"answer": "Musée d'Orsay",
+"value": 14917,
+"source": "Musée_d'Orsay"
+},
+{
+"answer": "Church of the Holy Sepulchre",
+"value": 53325,
+"source": "Church_of_the_Holy_Sepulchre"
+},
+{
+"answer": "Cinque Terre",
+"value": 24265,
+"source": "Cinque_Terre"
+},
+{
+"answer": "Shibuya Crossing",
+"value": 13146,
+"source": "Shibuya_Crossing"
+},
+{
+"answer": "Oktoberfest",
+"value": 17136,
+"source": "Oktoberfest"
+},
+{
+"answer": "Castel Sant'Angelo",
+"value": 22215,
+"source": "Castel_Sant'Angelo"
+},
+{
+"answer": "Timbuktu",
+"value": 38281,
+"source": "Timbuktu"
+},
+{
+"answer": "Topkapi Palace",
+"value": 19682,
+"source": "Topkapı_Palace"
+},
+{
+"answer": "Santiago de Compostela",
+"value": 27026,
+"source": "Santiago_de_Compostela"
+},
+{
+"answer": "Bran Castle",
+"value": 18281,
+"source": "Bran_Castle"
+},
+{
+"answer": "The Bund",
+"value": 11981,
+"source": "The_Bund"
+},
+{
+"answer": "Windmills",
+"value": 14536,
+"source": "Windmill"
+},
+{
+"answer": "Marrakech",
+"value": 30878,
+"source": "Marrakesh"
+},
+{
+"answer": "Lenin's Mausoleum",
+"value": 28062,
+"source": "Lenin's_Mausoleum"
+},
+{
+"answer": "Checkpoint Charlie",
+"value": 15181,
+"source": "Checkpoint_Charlie"
+},
+{
+"answer": "Hofburg",
+"value": 15608,
+"source": "Hofburg"
+},
+{
+"answer": "Capri",
+"value": 20608,
+"source": "Capri"
+},
+{
+"answer": "Bali",
+"value": 94438,
+"source": "Bali"
+},
+{
+"answer": "Palm Jumeirah",
+"value": 10451,
+"source": "Palm_Jumeirah"
+},
+{
+"answer": "Ha Long Bay",
+"value": 11759,
+"source": "Hạ_Long_Bay"
+},
+{
+"answer": "Hungarian Parliament",
+"value": 14935,
+"source": "National_Assembly_(Hungary)"
+},
+{
+"answer": "Meteora",
+"value": 15745,
+"source": "Meteora"
+},
+{
+"answer": "Hallstatt",
+"value": 14830,
+"source": "Hallstatt"
+},
+{
+"answer": "Mount Sinai",
+"value": 27418,
+"source": "Mount_Sinai"
+},
+{
+"answer": "Persepolis",
+"value": 31835,
+"source": "Persepolis"
+},
+{
+"answer": "Trans-Siberian Railway",
+"value": 23835,
+"source": "Trans-Siberian_Railway"
+},
+{
+"answer": "Appian Way",
+"value": 17081,
+"source": "Appian_Way"
+},
+{
+"answer": "Bethlehem",
+"value": 33130,
+"source": "Bethlehem"
+},
+{
+"answer": "Charles Bridge",
+"value": 11588,
+"source": "Charles_Bridge"
+},
+{
+"answer": "Circus Maximus",
+"value": 16401,
+"source": "Circus_Maximus"
+},
+{
+"answer": "Pont du Gard",
+"value": 11767,
+"source": "Pont_du_Gard"
+},
+{
+"answer": "Bondi Beach",
+"value": 10198,
+"source": "Bondi_Beach"
+},
+{
+"answer": "Varanasi",
+"value": 41663,
+"source": "Varanasi"
+},
+{
+"answer": "Rijksmuseum",
+"value": 11922,
+"source": "Rijksmuseum"
+},
+{
+"answer": "Tivoli Gardens",
+"value": 12019,
+"source": "Tivoli_Gardens"
+},
+{
+"answer": "Mezquita",
+"value": 19095,
+"source": "Mosque–Cathedral_of_Córdoba"
+},
+{
+"answer": "Château de Chambord",
+"value": 11488,
+"source": "Château_de_Chambord"
+},
+{
+"answer": "Wieliczka Salt Mine",
+"value": 13564,
+"source": "Wieliczka_Salt_Mine"
+},
+{
+"answer": "Rock of Gibraltar",
+"value": 19264,
+"source": "Rock_of_Gibraltar"
+},
+{
+"answer": "Abu Simbel",
+"value": 21153,
+"source": "Abu_Simbel"
+},
+{
+"answer": "Anne Frank House",
+"value": 10627,
+"source": "Anne_Frank_House"
+},
+{
+"answer": "Mount Ararat",
+"value": 31179,
+"source": "Mount_Ararat"
+},
+{
+"answer": "Valley of the Kings",
+"value": 19755,
+"source": "Valley_of_the_Kings"
+},
+{
+"answer": "Pompidou",
+"value": 10876,
+"source": "Centre_Pompidou"
+},
+{
+"answer": "Statue of Unity",
+"value": 39951,
+"source": "Statue_of_Unity"
+},
+{
+"answer": "Last Supper",
+"value": 15602,
+"source": "Last_Supper"
+},
+{
+"answer": "Catacombs",
+"value": 10541,
+"source": "Catacombs"
+},
+{
+"answer": "Cape of Good Hope",
+"value": 23019,
+"source": "Cape_of_Good_Hope"
+},
+{
+"answer": "Little Mermaid statue",
+"value": 9419,
+"source": "The_Little_Mermaid_(statue)"
+},
+{
+"answer": "Copacabana Beach",
+"value": 7695,
+"source": "Copacabana,_Rio_de_Janeiro"
+},
+{
+"answer": "Sheikh Zayed Mosque",
+"value": 8480,
+"source": "Sheikh_Zayed_Grand_Mosque"
+},
+{
+"answer": "Guggenheim Bilbao",
+"value": 15403,
+"source": "Guggenheim_Museum_Bilbao"
+},
+{
+"answer": "Atomium",
+"value": 10472,
+"source": "Atomium"
+},
+{
+"answer": "Bamiyan Buddhas",
+"value": 28086,
+"source": "Buddhas_of_Bamiyan"
+},
+{
+"answer": "Sea of Galilee",
+"value": 22841,
+"source": "Sea_of_Galilee"
+},
+{
+"answer": "St. Mark's Square",
+"value": 5944,
+"source": "Piazza_San_Marco"
+},
+{
+"answer": "Uffizi",
+"value": 13030,
+"source": "Uffizi"
+},
+{
+"answer": "Darvaza Gas Crater",
+"value": 24268,
+"source": "Darvaza_gas_crater"
+},
+{
+"answer": "Lake Bled",
+"value": 11351,
+"source": "Lake_Bled"
+},
+{
+"answer": "Three Gorges Dam",
+"value": 44614,
+"source": "Three_Gorges_Dam"
+},
+{
+"answer": "Prado",
+"value": 13521,
+"source": "Museo_del_Prado"
+},
+{
+"answer": "Casa Batlló",
+"value": 13421,
+"source": "Casa_Batlló"
+},
+{
+"answer": "Venice canals",
+"value": 4355,
+"source": "Grand_Canal_(Venice)"
+},
+{
+"answer": "Tiger's Nest",
+"value": 7599,
+"source": "Paro_Taktsang"
+},
+{
+"answer": "Red Fort",
+"value": 23055,
+"source": "Red_Fort"
+},
+{
+"answer": "Royal Palace of Madrid",
+"value": 13204,
+"source": "Royal_Palace_of_Madrid"
+},
+{
+"answer": "Karnak",
+"value": 14898,
+"source": "Karnak"
+},
+{
+"answer": "Sugarloaf Mountain",
+"value": 6229,
+"source": "Sugarloaf_Mountain"
+},
+{
+"answer": "Pamukkale",
+"value": 10954,
+"source": "Pamukkale"
+},
+{
+"answer": "Great Zimbabwe",
+"value": 17009,
+"source": "Great_Zimbabwe"
+},
+{
+"answer": "Ziggurat of Ur",
+"value": 19354,
+"source": "Ziggurat_of_Ur"
+},
+{
+"answer": "Milford Sound",
+"value": 6171,
+"source": "Milford_Sound"
+},
+{
+"answer": "Qutub Minar",
+"value": 20699,
+"source": "Qutb_Minar"
+},
+{
+"answer": "Masada",
+"value": 17271,
+"source": "Masada"
+},
+{
+"answer": "Tiananmen Square",
+"value": 32375,
+"source": "Tiananmen_Square"
+},
+{
+"answer": "Isfahan",
+"value": 16814,
+"source": "Isfahan"
+},
+{
+"answer": "Ajanta Caves",
+"value": 21155,
+"source": "Ajanta_Caves"
+},
+{
+"answer": "Palmyra",
+"value": 18009,
+"source": "Palmyra"
+},
+{
+"answer": "Taipei 101",
+"value": 34241,
+"source": "Taipei_101"
+},
+{
+"answer": "Siwa Oasis",
+"value": 13690,
+"source": "Siwa_Oasis"
+},
+{
+"answer": "Bukhara",
+"value": 18889,
+"source": "Bukhara"
+},
+{
+"answer": "Wawel",
+"value": 8905,
+"source": "Wawel_Castle"
+},
+{
+"answer": "Notre-Dame",
+"value": 2176,
+"source": "Notre_Dame"
+},
+{
+"answer": "Ponte Vecchio",
+"value": 10396,
+"source": "Ponte_Vecchio"
+},
+{
+"answer": "Buda Castle",
+"value": 8266,
+"source": "Buda_Castle"
+},
+{
+"answer": "Konark Sun Temple",
+"value": 19433,
+"source": "Konark_Sun_Temple"
+},
+{
+"answer": "Doge's Palace",
+"value": 10469,
+"source": "Doge's_Palace"
+},
+{
+"answer": "Aswan Dam",
+"value": 12570,
+"source": "Aswan_High_Dam"
+},
+{
+"answer": "Seville Cathedral",
+"value": 11323,
+"source": "Seville_Cathedral"
+},
+{
+"answer": "Tahiti",
+"value": 44617,
+"source": "Tahiti"
+},
+{
+"answer": "Notre-Dame Basilica",
+"value": 8871,
+"source": "Notre-Dame_Basilica_(Montreal)"
+},
+{
+"answer": "India Gate",
+"value": 16412,
+"source": "India_Gate"
+},
+{
+"answer": "Potala Palace",
+"value": 19330,
+"source": "Potala_Palace"
+},
+{
+"answer": "Running of the Bulls",
+"value": 10856,
+"source": "Running_of_the_bulls"
+},
+{
+"answer": "Masai Mara",
+"value": 12885,
+"source": "Maasai_Mara"
+},
+{
+"answer": "Meenakshi Temple",
+"value": 17326,
+"source": "Meenakshi_Temple"
+},
+{
+"answer": "Sigiriya",
+"value": 18496,
+"source": "Sigiriya"
+},
+{
+"answer": "Belém Tower",
+"value": 10705,
+"source": "Belém_Tower"
+},
+{
+"answer": "Grand Place",
+"value": 6003,
+"source": "Grand-Place"
+},
+{
+"answer": "Vasa Museum",
+"value": 6299,
+"source": "Vasa_Museum"
+},
+{
+"answer": "Christ the Redeemer",
+"value": 448,
+"source": "Christ_the_Redeemer"
+},
+{
+"answer": "Pashupatinath",
+"value": 17762,
+"source": "Pashupatinath_Temple"
+},
+{
+"answer": "Heidelberg Castle",
+"value": 6525,
+"source": "Heidelberg_Castle"
+},
+{
+"answer": "Mysore Palace",
+"value": 15905,
+"source": "Mysore_Palace"
+},
+{
+"answer": "Shanghai Tower",
+"value": 22007,
+"source": "Shanghai_Tower"
+},
+{
+"answer": "Verona Arena",
+"value": 8861,
+"source": "Verona_Arena"
+},
+{
+"answer": "Patagonia",
+"value": 94246,
+"source": "Patagonia"
+},
+{
+"answer": "Grand Bazaar",
+"value": 7366,
+"source": "Grand_Bazaar,_Istanbul"
+},
+{
+"answer": "Atlantis",
+"value": 57472,
+"source": "Atlantis"
+},
+{
+"answer": "Khyber Pass",
+"value": 13941,
+"source": "Khyber_Pass"
+},
+{
+"answer": "Duomo",
+"value": 2211,
+"source": "Duomo"
+},
+{
+"answer": "Antarctica",
+"value": 98377,
+"source": "Antarctica"
+},
+{
+"answer": "Van Gogh Museum",
+"value": 5255,
+"source": "Van_Gogh_Museum"
+},
+{
+"answer": "Hobbiton",
+"value": 3539,
+"source": "Hobbiton_Movie_Set"
+},
+{
+"answer": "Piazza Navona",
+"value": 7117,
+"source": "Piazza_Navona"
+},
+{
+"answer": "Baalbek",
+"value": 12506,
+"source": "Baalbek"
+},
+{
+"answer": "Pena Palace",
+"value": 8914,
+"source": "Pena_Palace"
+},
+{
+"answer": "Bora Bora",
+"value": 30020,
+"source": "Bora_Bora"
+},
+{
+"answer": "Okavango Delta",
+"value": 10909,
+"source": "Okavango_Delta"
+},
+{
+"answer": "Svalbard",
+"value": 83694,
+"source": "Svalbard"
+},
+{
+"answer": "Jerónimos Monastery",
+"value": 8454,
+"source": "Jerónimos_Monastery"
+},
+{
+"answer": "Hawa Mahal",
+"value": 13366,
+"source": "Hawa_Mahal"
+},
+{
+"answer": "Plaza de España",
+"value": 8229,
+"source": "Plaza_de_España,_Seville"
+},
+{
+"answer": "Nyhavn",
+"value": 4690,
+"source": "Nyhavn"
+},
+{
+"answer": "La Scala",
+"value": 7169,
+"source": "La_Scala"
+},
+{
+"answer": "Gateway of India",
+"value": 12884,
+"source": "Gateway_of_India"
+},
+{
+"answer": "Bridge of Sighs",
+"value": 6828,
+"source": "Bridge_of_Sighs"
+},
+{
+"answer": "Chefchaouen",
+"value": 9660,
+"source": "Chefchaouen"
+},
+{
+"answer": "Shaolin Temple",
+"value": 18988,
+"source": "Shaolin_Monastery"
+},
+{
+"answer": "Lotus Temple",
+"value": 12819,
+"source": "Lotus_Temple"
+},
+{
+"answer": "Plitvice Lakes",
+"value": 5550,
+"source": "Plitvice_Lakes_National_Park"
+},
+{
+"answer": "Fisherman's Bastion",
+"value": 5004,
+"source": "Fisherman's_Bastion"
+},
+{
+"answer": "Gamla Stan",
+"value": 4052,
+"source": "Gamla_Stan"
+},
+{
+"answer": "Ngorongoro Crater",
+"value": 8929,
+"source": "Ngorongoro_Conservation_Area"
+},
+{
+"answer": "Bridge on the River Kwai",
+"value": 13653,
+"source": "Burma_Railway"
+},
+{
+"answer": "Charminar",
+"value": 12549,
+"source": "Charminar"
+},
+{
+"answer": "Himeji Castle",
+"value": 18847,
+"source": "Himeji_Castle"
+},
+{
+"answer": "Rialto Bridge",
+"value": 5917,
+"source": "Rialto_Bridge"
+},
+{
+"answer": "Mayon Volcano",
+"value": 14431,
+"source": "Mayon"
+},
+{
+"answer": "Kruger National Park",
+"value": 8727,
+"source": "Kruger_National_Park"
+},
+{
+"answer": "Blue Mosque",
+"value": 182,
+"source": "Blue_Mosque"
+},
+{
+"answer": "Robben Island",
+"value": 8494,
+"source": "Robben_Island"
+},
+{
+"answer": "Nazca Lines",
+"value": 37182,
+"source": "Nazca_lines"
+},
+{
+"answer": "Amber Fort",
+"value": 11023,
+"source": "Amber_Fort"
+},
+{
+"answer": "Pont D'Avignon",
+"value": 2967,
+"source": "Pont_Saint-Bénézet"
+},
+{
+"answer": "Skeleton Coast",
+"value": 8681,
+"source": "Skeleton_Coast"
+},
+{
+"answer": "Howrah Bridge",
+"value": 11635,
+"source": "Howrah_Bridge"
+},
+{
+"answer": "Krak des Chevaliers",
+"value": 9859,
+"source": "Krak_des_Chevaliers"
+},
+{
+"answer": "Leptis Magna",
+"value": 7877,
+"source": "Leptis_Magna"
+},
+{
+"answer": "Melbourne Cricket Ground",
+"value": 19210,
+"source": "Melbourne_Cricket_Ground"
+},
+{
+"answer": "Batu Caves",
+"value": 13407,
+"source": "Batu_Caves"
+},
+{
+"answer": "Cancún",
+"value": 23912,
+"source": "Cancún"
+},
+{
+"answer": "Hampi",
+"value": 10997,
+"source": "Hampi"
+},
+{
+"answer": "Northern Lights",
+"value": 1591,
+"source": "Northern_Lights"
+},
+{
+"answer": "Banff",
+"value": 575,
+"source": "Banff"
+},
+{
+"answer": "Luxor Temple",
+"value": 6951,
+"source": "Luxor_Temple"
+},
+{
+"answer": "Hassan II Mosque",
+"value": 7017,
+"source": "Hassan_II_Mosque"
+},
+{
+"answer": "Astronomical Clock",
+"value": 3198,
+"source": "Astronomical_clock"
+},
+{
+"answer": "Blue Lagoon",
+"value": 918,
+"source": "Blue_Lagoon"
+},
+{
+"answer": "Gyeongbokgung",
+"value": 14165,
+"source": "Gyeongbokgung"
+},
+{
+"answer": "Wadi Rum",
+"value": 8298,
+"source": "Wadi_Rum"
+},
+{
+"answer": "Keukenhof",
+"value": 2137,
+"source": "Keukenhof"
+},
+{
+"answer": "Hiroshima Peace Memorial",
+"value": 14879,
+"source": "Hiroshima_Peace_Memorial"
+},
+{
+"answer": "Széchenyi Baths",
+"value": 3057,
+"source": "Széchenyi_thermal_bath"
+},
+{
+"answer": "Osaka Castle",
+"value": 14250,
+"source": "Osaka_Castle"
+},
+{
+"answer": "Cusco",
+"value": 27548,
+"source": "Cusco"
+},
+{
+"answer": "Zhangjiajie",
+"value": 12197,
+"source": "Zhangjiajie"
+},
+{
+"answer": "Tokyo Disneyland",
+"value": 14340,
+"source": "Tokyo_Disneyland"
+},
+{
+"answer": "Temple of Heaven",
+"value": 11707,
+"source": "Temple_of_Heaven"
+},
+{
+"answer": "Sacré-Cœur",
+"value": 212,
+"source": "Sacré_Cœur"
+},
+{
+"answer": "Plaza Mayor",
+"value": 4506,
+"source": "Plaza_Mayor,_Madrid"
+},
+{
+"answer": "Atacama",
+"value": 27543,
+"source": "Atacama_Desert"
+},
+{
+"answer": "Cu Chi Tunnels",
+"value": 10598,
+"source": "Củ_Chi_tunnels"
+},
+{
+"answer": "North Pole",
+"value": 29865,
+"source": "North_Pole"
+},
+{
+"answer": "Jasper",
+"value": 15819,
+"source": "Jasper"
+},
+{
+"answer": "Lalibela",
+"value": 6151,
+"source": "Lalibela"
+},
+{
+"answer": "Puerta del Sol",
+"value": 4131,
+"source": "Puerta_del_Sol"
+},
+{
+"answer": "Wat Arun",
+"value": 9812,
+"source": "Wat_Arun"
+},
+{
+"answer": "Lake Titicaca",
+"value": 23511,
+"source": "Lake_Titicaca"
+},
+{
+"answer": "Lotte World Tower",
+"value": 12481,
+"source": "Lotte_World_Tower"
+},
+{
+"answer": "Reichstag",
+"value": 1026,
+"source": "Reichstag"
+},
+{
+"answer": "Louvre Abu Dhabi",
+"value": 6543,
+"source": "Louvre_Abu_Dhabi"
+},
+{
+"answer": "Victoria Memorial",
+"value": 8443,
+"source": "Victoria_Memorial,_Kolkata"
+},
+{
+"answer": "Badshahi Mosque",
+"value": 7302,
+"source": "Badshahi_Mosque"
+},
+{
+"answer": "Mekong Delta",
+"value": 9014,
+"source": "Mekong_Delta"
+},
+{
+"answer": "Angel Falls",
+"value": 19525,
+"source": "Angel_Falls"
+},
+{
+"answer": "Summer Palace",
+"value": 10478,
+"source": "Summer_Palace"
+},
+{
+"answer": "Gardens by the Bay",
+"value": 9129,
+"source": "Gardens_by_the_Bay"
+},
+{
+"answer": "Church of the Savior on Spilled Blood",
+"value": 4035,
+"source": "Church_of_the_Savior_on_Blood"
+},
+{
+"answer": "Tierra del Fuego",
+"value": 22405,
+"source": "Tierra_del_Fuego"
+},
+{
+"answer": "Nara",
+"value": 11839,
+"source": "Nara_(city)"
+},
+{
+"answer": "Golden Circle",
+"value": 293,
+"source": "Golden_Circle"
+},
+{
+"answer": "Great Mosque of Djenné",
+"value": 5017,
+"source": "Great_Mosque_of_Djenné"
+},
+{
+"answer": "Kiyomizu-dera",
+"value": 11032,
+"source": "Kiyomizu-dera"
+},
+{
+"answer": "Kyiv Pechersk Lavra",
+"value": 3849,
+"source": "Kyiv_Pechersk_Lavra"
+},
+{
+"answer": "Olympia",
+"value": 961,
+"source": "Olympia"
+},
+{
+"answer": "Cape Coast Castle",
+"value": 5161,
+"source": "Cape_Coast_Castle"
+},
+{
+"answer": "Grand Palace",
+"value": 7840,
+"source": "Grand_Palace"
+},
+{
+"answer": "Chain Bridge",
+"value": 341,
+"source": "Chain_bridge"
+},
+{
+"answer": "Leshan Giant Buddha",
+"value": 9164,
+"source": "Leshan_Giant_Buddha"
+},
+{
+"answer": "Livraria Lello",
+"value": 3201,
+"source": "Livraria_Lello"
+},
+{
+"answer": "Alcázar",
+"value": 2897,
+"source": "Alcázar"
+},
+{
+"answer": "Mount Nemrut",
+"value": 5766,
+"source": "Mount_Nemrut"
+},
+{
+"answer": "Bagan",
+"value": 6983,
+"source": "Bagan"
+},
+{
+"answer": "Schönbrunn",
+"value": 85,
+"source": "Schönbrunn"
+},
+{
+"answer": "Oriental Pearl Tower",
+"value": 8377,
+"source": "Oriental_Pearl_Tower"
+},
+{
+"answer": "St. Stephen's Cathedral",
+"value": 79,
+"source": "St._Stephen's_Cathedral"
+},
+{
+"answer": "Dubai Mall",
+"value": 4606,
+"source": "Dubai_Mall"
+},
+{
+"answer": "Prambanan",
+"value": 7278,
+"source": "Prambanan"
+},
+{
+"answer": "Shwedagon Pagoda",
+"value": 6674,
+"source": "Shwedagon_Pagoda"
+},
+{
+"answer": "Registan",
+"value": 5053,
+"source": "Registan"
+},
+{
+"answer": "Kinkaku-ji",
+"value": 9116,
+"source": "Kinkaku-ji"
+},
+{
+"answer": "Mount Cook",
+"value": 11146,
+"source": "Aoraki_/_Mount_Cook"
+},
+{
+"answer": "Phi Phi Islands",
+"value": 6707,
+"source": "Phi_Phi_Islands"
+},
+{
+"answer": "Chateau Frontenac",
+"value": 11360,
+"source": "Château_Frontenac"
+},
+{
+"answer": "Great Blue Hole",
+"value": 13446,
+"source": "Great_Blue_Hole"
+},
+{
+"answer": "Wat Pho",
+"value": 6541,
+"source": "Wat_Pho"
+},
+{
+"answer": "Merlion",
+"value": 6977,
+"source": "Merlion"
+},
+{
+"answer": "Lençóis Maranhenses",
+"value": 14761,
+"source": "Lençóis_Maranhenses_National_Park"
+},
+{
+"answer": "Jerash",
+"value": 4071,
+"source": "Jerash"
+},
+{
+"answer": "Jiuzhaigou",
+"value": 7895,
+"source": "Jiuzhaigou"
+},
+{
+"answer": "Gorée Island",
+"value": 3584,
+"source": "Gorée"
+},
+{
+"answer": "Churchill",
+"value": 11766,
+"source": "Churchill,_Manitoba"
+},
+{
+"answer": "Salar de Uyuni",
+"value": 15261,
+"source": "Salar_de_Uyuni"
+},
+{
+"answer": "Nan Madol",
+"value": 10801,
+"source": "Nan_Madol"
+},
+{
+"answer": "City Palace",
+"value": 5045,
+"source": "City_Palace,_Udaipur"
+},
+{
+"answer": "Museum of the Future",
+"value": 3822,
+"source": "Museum_of_the_Future"
+},
+{
+"answer": "Temple of the Tooth",
+"value": 5699,
+"source": "Temple_of_the_Tooth"
+},
+{
+"answer": "Boudhanath",
+"value": 5682,
+"source": "Boudha_Stupa"
+},
+{
+"answer": "Casa Loma",
+"value": 11308,
+"source": "Casa_Loma"
+},
+{
+"answer": "Mogao Caves",
+"value": 7537,
+"source": "Mogao_Caves"
+},
+{
+"answer": "Senso-ji",
+"value": 8055,
+"source": "Sensō-ji"
+},
+{
+"answer": "Hermitage",
+"value": 892,
+"source": "Hermitage"
+},
+{
+"answer": "Bay of Fundy",
+"value": 10587,
+"source": "Bay_of_Fundy"
+},
+{
+"answer": "Tikal",
+"value": 11653,
+"source": "Tikal"
+},
+{
+"answer": "Sossusvlei",
+"value": 2603,
+"source": "Sossusvlei"
+},
+{
+"answer": "Chocolate Hills",
+"value": 5951,
+"source": "Chocolate_Hills"
+},
+{
+"answer": "Victoria Peak",
+"value": 6072,
+"source": "Victoria_Peak"
+},
+{
+"answer": "Valley of the Temples",
+"value": 82,
+"source": "Valley_of_the_Temples"
+},
+{
+"answer": "Zuma Rock",
+"value": 2548,
+"source": "Zuma_Rock"
+},
+{
+"answer": "West Edmonton Mall",
+"value": 10415,
+"source": "West_Edmonton_Mall"
+},
+{
+"answer": "Fez medina",
+"value": 1173,
+"source": "Fes_el_Bali"
+},
+{
+"answer": "Tian Tan Buddha",
+"value": 5856,
+"source": "The_Big_Buddha_(Hong_Kong)"
+},
+{
+"answer": "Swayambhunath",
+"value": 4590,
+"source": "Swayambhunath"
+},
+{
+"answer": "La Rambla",
+"value": 77,
+"source": "La_Rambla"
+},
+{
+"answer": "Avenue of the Baobabs",
+"value": 1487,
+"source": "Avenue_of_the_Baobabs"
+},
+{
+"answer": "Meiji Shrine",
+"value": 6928,
+"source": "Meiji_Shrine"
+},
+{
+"answer": "Cedars of God",
+"value": 2468,
+"source": "Cedars_of_God"
+},
+{
+"answer": "DMZ",
+"value": 6377,
+"source": "Demilitarized_zone"
+},
+{
+"answer": "Hockey Hall of Fame",
+"value": 8991,
+"source": "Hockey_Hall_of_Fame"
+},
+{
+"answer": "Dotonbori",
+"value": 6944,
+"source": "Dōtonbori"
+},
+{
+"answer": "Basilica of Guadalupe",
+"value": 9713,
+"source": "Basilica_of_Our_Lady_of_Guadalupe"
+},
+{
+"answer": "Bolshoi",
+"value": 95,
+"source": "Bolshoi"
+},
+{
+"answer": "Kerala backwaters",
+"value": 3602,
+"source": "Kerala_backwaters"
+},
+{
+"answer": "Fraser Island",
+"value": 7015,
+"source": "K'gari"
+},
+{
+"answer": "Peterhof",
+"value": 79,
+"source": "Peterhof"
+},
+{
+"answer": "Pantanal",
+"value": 10543,
+"source": "Pantanal"
+},
+{
+"answer": "Kangaroo Island",
+"value": 6700,
+"source": "Kangaroo_Island"
+},
+{
+"answer": "Lofoten",
+"value": 11857,
+"source": "Lofoten"
+},
+{
+"answer": "Sentosa",
+"value": 4047,
+"source": "Sentosa"
+},
+{
+"answer": "Daintree",
+"value": 6396,
+"source": "Daintree_Rainforest"
+},
+{
+"answer": "Victoria Harbour",
+"value": 4296,
+"source": "Victoria_Harbour"
+},
+{
+"answer": "Khajuraho",
+"value": 2499,
+"source": "Khajuraho"
+},
+{
+"answer": "Palenque",
+"value": 8231,
+"source": "Palenque"
+},
+{
+"answer": "Rotorua",
+"value": 6652,
+"source": "Rotorua"
+},
+{
+"answer": "Twelve Apostles",
+"value": 6153,
+"source": "The_Twelve_Apostles_(Victoria)"
+},
+{
+"answer": "West Lake",
+"value": 4793,
+"source": "West_Lake"
+},
+{
+"answer": "N Seoul Tower",
+"value": 4780,
+"source": "Namsan_Seoul_Tower"
+},
+{
+"answer": "Great Buddha of Kamakura",
+"value": 5562,
+"source": "Kōtoku-in"
+},
+{
+"answer": "Ming Tombs",
+"value": 4062,
+"source": "Ming_tombs"
+},
+{
+"answer": "Nikko",
+"value": 5587,
+"source": "Nikkō"
+},
+{
+"answer": "Longmen Grottoes",
+"value": 4341,
+"source": "Longmen_Grottoes"
+},
+{
+"answer": "Ruins of St. Paul's",
+"value": 3607,
+"source": "Ruins_of_Saint_Paul's"
+},
+{
+"answer": "Banaue Rice Terraces",
+"value": 3417,
+"source": "Banaue_Rice_Terraces"
+},
+{
+"answer": "Xochimilco",
+"value": 7527,
+"source": "Xochimilco"
+},
+{
+"answer": "Hoi An",
+"value": 2733,
+"source": "Hội_An"
+},
+{
+"answer": "Zócalo",
+"value": 7206,
+"source": "Zócalo"
+},
+{
+"answer": "Antigua Guatemala",
+"value": 7662,
+"source": "Antigua_Guatemala"
+},
+{
+"answer": "Calgary Stampede",
+"value": 6338,
+"source": "Calgary_Stampede"
+},
+{
+"answer": "Rideau Canal",
+"value": 5765,
+"source": "Rideau_Canal"
+},
+{
+"answer": "Mount Roraima",
+"value": 8227,
+"source": "Mount_Roraima"
+},
+{
+"answer": "Fernando De Noronha",
+"value": 7613,
+"source": "Fernando_de_Noronha"
+},
+{
+"answer": "Itsukushima",
+"value": 3856,
+"source": "Itsukushima"
+},
+{
+"answer": "Stanley Park",
+"value": 5144,
+"source": "Stanley_Park"
+},
+{
+"answer": "Arashiyama Bamboo Grove",
+"value": 3497,
+"source": "Bamboo_Forest_(Kyoto)"
+},
+{
+"answer": "Monte Albán",
+"value": 5938,
+"source": "Monte_Albán"
+},
+{
+"answer": "Sun Moon Lake",
+"value": 2984,
+"source": "Sun_Moon_Lake"
+},
+{
+"answer": "Cotopaxi",
+"value": 8305,
+"source": "Cotopaxi"
+},
+{
+"answer": "Floating market",
+"value": 754,
+"source": "Floating_market"
+},
+{
+"answer": "Royal Ontario Museum",
+"value": 5056,
+"source": "Royal_Ontario_Museum"
+},
+{
+"answer": "Whitsundays",
+"value": 3830,
+"source": "Whitsunday_Islands"
+},
+{
+"answer": "Peggy's Cove",
+"value": 4753,
+"source": "Peggys_Cove,_Nova_Scotia"
+},
+{
+"answer": "Li River",
+"value": 2115,
+"source": "Li_River"
+},
+{
+"answer": "Ayutthaya",
+"value": 388,
+"source": "Ayutthaya"
+},
+{
+"answer": "Lake Atitlán",
+"value": 5163,
+"source": "Lake_Atitlán"
+},
+{
+"answer": "Frida Kahlo Museum",
+"value": 4761,
+"source": "Frida_Kahlo_Museum"
+},
+{
+"answer": "El Morro",
+"value": 5267,
+"source": "Castillo_San_Felipe_del_Morro"
+},
+{
+"answer": "Komodo",
+"value": 291,
+"source": "Komodo"
+},
+{
+"answer": "Butchart Gardens",
+"value": 3906,
+"source": "Butchart_Gardens"
+},
+{
+"answer": "Parliament Hill",
+"value": 3687,
+"source": "Parliament_Hill"
+},
+{
+"answer": "Golden Bridge",
+"value": 154,
+"source": "Golden_Bridge"
+},
+{
+"answer": "Moraine Lake",
+"value": 3235,
+"source": "Moraine_Lake"
+},
+{
+"answer": "Jigokudani",
+"value": 2244,
+"source": "Jigokudani_Monkey_Park"
+},
+{
+"answer": "Copán",
+"value": 4678,
+"source": "Copán"
+},
+{
+"answer": "Capilano Suspension Bridge",
+"value": 3388,
+"source": "Capilano_Suspension_Bridge"
+},
+{
+"answer": "Ipanema",
+"value": 5041,
+"source": "Ipanema"
+},
+{
+"answer": "Yellow Mountain",
+"value": 427,
+"source": "The_Yellow_Mountain"
+},
+{
+"answer": "Jeju",
+"value": 839,
+"source": "Jeju"
+},
+{
+"answer": "Franz Josef Glacier",
+"value": 2292,
+"source": "Franz_Josef_Glacier"
+},
+{
+"answer": "Green Gables",
+"value": 2986,
+"source": "Green_Gables_(Prince_Edward_Island)"
+},
+{
+"answer": "Copper Canyon",
+"value": 3635,
+"source": "Copper_Canyon"
+},
+{
+"answer": "Arenal",
+"value": 3933,
+"source": "Arenal_Volcano"
+},
+{
+"answer": "Bird's Nest",
+"value": 99,
+"source": "Bird's_nest"
+},
+{
+"answer": "Federation Square",
+"value": 1534,
+"source": "Federation_Square"
+},
+{
+"answer": "Uxmal",
+"value": 3307,
+"source": "Uxmal"
+},
+{
+"answer": "Tsukiji",
+"value": 794,
+"source": "Tsukiji"
+},
+{
+"answer": "Seven Mile Beach",
+"value": null,
+"source": null
+},
+{
+"answer": "Sacred Valley",
+"value": 4675,
+"source": "Sacred_Valley"
+},
+{
+"answer": "Perito Moreno Glacier",
+"value": 4699,
+"source": "Perito_Moreno_Glacier"
+},
+{
+"answer": "El Yunque",
+"value": 3461,
+"source": "El_Yunque_National_Forest"
+},
+{
+"answer": "Port Arthur",
+"value": 706,
+"source": "Port_Arthur"
+},
+{
+"answer": "Imperial Palace",
+"value": 106,
+"source": "Imperial_palace"
+},
+{
+"answer": "Waitomo Caves",
+"value": 692,
+"source": "Waitomo"
+},
+{
+"answer": "Blue Mountains",
+"value": 240,
+"source": "Blue_Mountains"
+},
+{
+"answer": "Signal Hill",
+"value": 1213,
+"source": "Signal_Hill_(Cape_Town)"
+},
+{
+"answer": "Citadelle Laferrière",
+"value": 3148,
+"source": "Citadelle_Laferrière"
+},
+{
+"answer": "Kakadu",
+"value": 123,
+"source": "Kakadu"
+},
+{
+"answer": "Whistler",
+"value": 624,
+"source": "Whistler"
+},
+{
+"answer": "Xcaret",
+"value": 964,
+"source": "Xcaret"
+},
+{
+"answer": "Cabo arch",
+"value": 1284,
+"source": "Arch_of_Cabo_San_Lucas"
+},
+{
+"answer": "Monteverde",
+"value": 1781,
+"source": "Monteverde"
+},
+{
+"answer": "Sky Tower",
+"value": 89,
+"source": "Sky_Tower"
+},
+{
+"answer": "Old Havana",
+"value": 1351,
+"source": "Old_Havana"
+},
+{
+"answer": "Casa Rosada",
+"value": 3325,
+"source": "Casa_Rosada"
+},
+{
+"answer": "Dunn's River Falls",
+"value": 1181,
+"source": "Dunn's_River_Falls"
+},
+{
+"answer": "Acapulco cliff divers",
+"value": 751,
+"source": "La_Quebrada_Cliff_Divers"
+},
+{
+"answer": "Bob Marley Museum",
+"value": 1092,
+"source": "Bob_Marley_Museum"
+},
+{
+"answer": "Colca Canyon",
+"value": 2390,
+"source": "Colca_Canyon"
+},
+{
+"answer": "La Boca",
+"value": 2858,
+"source": "La_Boca"
+},
+{
+"answer": "Salt Cathedral",
+"value": 1955,
+"source": "Salt_Cathedral_of_Zipaquirá"
+},
+{
+"answer": "Recoleta Cemetery",
+"value": 2658,
+"source": "La_Recoleta_Cemetery"
+},
+{
+"answer": "Obelisco",
+"value": 2560,
+"source": "Obelisco_de_Buenos_Aires"
+},
+{
+"answer": "Teatro Colón",
+"value": 2346,
+"source": "Teatro_Colón"
+},
+{
+"answer": "Stingray City",
+"value": 720,
+"source": "Stingray_City,_Grand_Cayman"
+},
+{
+"answer": "Torres del Paine",
+"value": 1268,
+"source": "Cordillera_Paine"
+},
+{
+"answer": "Mitad del Mundo",
+"value": 1955,
+"source": "Ciudad_Mitad_del_Mundo"
+},
+{
+"answer": "Cartagena",
+"value": 469,
+"source": "Cartagena"
+},
+{
+"answer": "Pitons",
+"value": 124,
+"source": "Pitons"
+},
+{
+"answer": "Sambadrome",
+"value": 196,
+"source": "Sambadrome"
+},
+{
+"answer": "Maracanã",
+"value": 109,
+"source": "Maracanã"
+},
+{
+"answer": "Ilulissat Icefjord",
+"value": 1037,
+"source": "Ilulissat_Icefjord"
+},
+{
+"answer": "Rainbow Mountain",
+"value": 102,
+"source": "Rainbow_Mountain"
+},
+{
+"answer": "Death Road",
+"value": 108,
+"source": "Death_Road"
+}
+]
+}

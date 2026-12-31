@@ -1,0 +1,831 @@
+{
+"question": "Name a dog breed",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Golden Retriever",
+"value": 66070,
+"source": "Golden_Retriever"
+},
+{
+"answer": "Labrador",
+"value": 56847,
+"source": "Labrador_Retriever"
+},
+{
+"answer": "German Shepherd",
+"value": 63226,
+"source": "German_Shepherd"
+},
+{
+"answer": "Dachshund",
+"value": 87638,
+"source": "Dachshund"
+},
+{
+"answer": "Chihuahua",
+"value": 52684,
+"source": "Chihuahua_(dog_breed)"
+},
+{
+"answer": "Rottweiler",
+"value": 56547,
+"source": "Rottweiler"
+},
+{
+"answer": "Poodle",
+"value": 36661,
+"source": "Poodle"
+},
+{
+"answer": "Beagle",
+"value": 37462,
+"source": "Beagle"
+},
+{
+"answer": "Shih Tzu",
+"value": 44416,
+"source": "Shih_Tzu"
+},
+{
+"answer": "Great Dane",
+"value": 36758,
+"source": "Great_Dane"
+},
+{
+"answer": "Border Collie",
+"value": 42404,
+"source": "Border_Collie"
+},
+{
+"answer": "Doberman",
+"value": 36373,
+"source": "Dobermann"
+},
+{
+"answer": "Bulldog",
+"value": 28826,
+"source": "Bulldog"
+},
+{
+"answer": "Pit Bull",
+"value": 34329,
+"source": "Pit_bull"
+},
+{
+"answer": "Pomeranian",
+"value": 40643,
+"source": "Pomeranian_dog"
+},
+{
+"answer": "Shiba Inu",
+"value": 43964,
+"source": "Shiba_Inu"
+},
+{
+"answer": "Bernese Mountain Dog",
+"value": 43624,
+"source": "Bernese_Mountain_Dog"
+},
+{
+"answer": "Pug",
+"value": 28787,
+"source": "Pug"
+},
+{
+"answer": "Australian Shepherd",
+"value": 32214,
+"source": "Australian_Shepherd"
+},
+{
+"answer": "Jack Russell",
+"value": 35592,
+"source": "Jack_Russell_Terrier"
+},
+{
+"answer": "French Bulldog",
+"value": 29172,
+"source": "French_Bulldog"
+},
+{
+"answer": "Akita",
+"value": 34419,
+"source": "Akita_(dog_breed)"
+},
+{
+"answer": "Corgi",
+"value": 24948,
+"source": "Welsh_Corgi"
+},
+{
+"answer": "Dalmatian",
+"value": 23416,
+"source": "Dalmatian_dog"
+},
+{
+"answer": "Chow Chow",
+"value": 32995,
+"source": "Chow_Chow"
+},
+{
+"answer": "Cocker Spaniel",
+"value": 26866,
+"source": "Cocker_Spaniel"
+},
+{
+"answer": "American Bully",
+"value": 35028,
+"source": "American_Bully"
+},
+{
+"answer": "Greyhound",
+"value": 23083,
+"source": "Greyhound"
+},
+{
+"answer": "Yorkie",
+"value": 21095,
+"source": "Yorkshire_Terrier"
+},
+{
+"answer": "Staffordshire Terrier",
+"value": 31537,
+"source": "Staffordshire_Bull_Terrier"
+},
+{
+"answer": "Newfoundland",
+"value": 26333,
+"source": "Newfoundland_dog"
+},
+{
+"answer": "Cane Corso",
+"value": 91609,
+"source": "Cane_Corso"
+},
+{
+"answer": "Maltese",
+"value": 21105,
+"source": "Maltese_dog"
+},
+{
+"answer": "Samoyed",
+"value": 37454,
+"source": "Samoyed_dog"
+},
+{
+"answer": "Terrier",
+"value": 14017,
+"source": "Terrier"
+},
+{
+"answer": "Belgian Malinois",
+"value": 55396,
+"source": "Belgian_Shepherd"
+},
+{
+"answer": "Boxer",
+"value": 18110,
+"source": "Boxer_(dog_breed)"
+},
+{
+"answer": "Vizsla",
+"value": 31959,
+"source": "Vizsla"
+},
+{
+"answer": "Basset Hound",
+"value": 20972,
+"source": "Basset_Hound"
+},
+{
+"answer": "Cavalier King Charles Spaniel",
+"value": 30464,
+"source": "Cavalier_King_Charles_Spaniel"
+},
+{
+"answer": "Bloodhound",
+"value": 20271,
+"source": "Bloodhound"
+},
+{
+"answer": "Rhodesian Ridgeback",
+"value": 34099,
+"source": "Rhodesian_Ridgeback"
+},
+{
+"answer": "Mastiff",
+"value": 18981,
+"source": "Mastiff"
+},
+{
+"answer": "Boston Terrier",
+"value": 18407,
+"source": "Boston_Terrier"
+},
+{
+"answer": "Husky",
+"value": 13270,
+"source": "Husky"
+},
+{
+"answer": "Schnauzer",
+"value": 24241,
+"source": "Schnauzer"
+},
+{
+"answer": "Bichon Frise",
+"value": 22588,
+"source": "Bichon_Frisé"
+},
+{
+"answer": "Blue Heeler",
+"value": 38741,
+"source": "Australian_Cattle_Dog"
+},
+{
+"answer": "Havanese",
+"value": 21130,
+"source": "Havanese_dog"
+},
+{
+"answer": "Great Pyrenees",
+"value": 21365,
+"source": "Pyrenean_Mountain_Dog"
+},
+{
+"answer": "Aussiedoodle",
+"value": null,
+"source": null
+},
+{
+"answer": "Irish Wolfhound",
+"value": 30489,
+"source": "Irish_Wolfhound"
+},
+{
+"answer": "Malamute",
+"value": 22892,
+"source": "Alaskan_Malamute"
+},
+{
+"answer": "Bull Terrier",
+"value": 28233,
+"source": "Bull_Terrier"
+},
+{
+"answer": "Pomsky",
+"value": null,
+"source": null
+},
+{
+"answer": "Mutt",
+"value": 16130,
+"source": "Mongrel"
+},
+{
+"answer": "Weimaraner",
+"value": 20045,
+"source": "Weimaraner"
+},
+{
+"answer": "Spaniel",
+"value": 9118,
+"source": "Spaniel"
+},
+{
+"answer": "Borzoi",
+"value": 27564,
+"source": "Borzoi"
+},
+{
+"answer": "Miniature Pinscher",
+"value": 13722,
+"source": "Miniature_Pinscher"
+},
+{
+"answer": "Cairn Terrier",
+"value": 13976,
+"source": "Cairn_Terrier"
+},
+{
+"answer": "Xoloitzcuintli",
+"value": 31600,
+"source": "Xoloitzcuintle"
+},
+{
+"answer": "Labradoodle",
+"value": 24816,
+"source": "Labradoodle"
+},
+{
+"answer": "Pekingese",
+"value": 19922,
+"source": "Pekingese"
+},
+{
+"answer": "Whippet",
+"value": 18621,
+"source": "Whippet"
+},
+{
+"answer": "Sheltie",
+"value": 12858,
+"source": "Shetland_Sheepdog"
+},
+{
+"answer": "Lhasa Apso",
+"value": 19525,
+"source": "Lhasa_Apso"
+},
+{
+"answer": "Basenji",
+"value": 21064,
+"source": "Basenji"
+},
+{
+"answer": "Saluki",
+"value": 20729,
+"source": "Saluki"
+},
+{
+"answer": "Shar Pei",
+"value": 18927,
+"source": "Shar_Pei"
+},
+{
+"answer": "Cavapoo",
+"value": 12854,
+"source": "Cavapoo"
+},
+{
+"answer": "Bernedoodle",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Goldendoodle",
+"value": 20597,
+"source": "Goldendoodle"
+},
+{
+"answer": "Retriever",
+"value": 5722,
+"source": "Retriever"
+},
+{
+"answer": "Maltipoo",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Italian Greyhound",
+"value": 12211,
+"source": "Italian_Greyhound"
+},
+{
+"answer": "Springer Spaniel",
+"value": 14792,
+"source": "English_Springer_Spaniel"
+},
+{
+"answer": "Anatolian Shepherd",
+"value": 44225,
+"source": "Kangal_Shepherd_Dog"
+},
+{
+"answer": "Kangal",
+"value": 44225,
+"source": "Kangal_Shepherd_Dog"
+},
+{
+"answer": "Sheepadoodle",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Collie",
+"value": 10137,
+"source": "Collie"
+},
+{
+"answer": "Irish Setter",
+"value": 13419,
+"source": "Irish_Setter"
+},
+{
+"answer": "Afghan Hound",
+"value": 17447,
+"source": "Afghan_Hound"
+},
+{
+"answer": "Airedale",
+"value": 14832,
+"source": "Airedale_Terrier"
+},
+{
+"answer": "Westie",
+"value": 14194,
+"source": "West_Highland_White_Terrier"
+},
+{
+"answer": "Belgian Tervuren",
+"value": 55396,
+"source": "Belgian_Shepherd"
+},
+{
+"answer": "Leonberger",
+"value": 19016,
+"source": "Leonberger"
+},
+{
+"answer": "Scottish Terrier",
+"value": 13374,
+"source": "Scottish_Terrier"
+},
+{
+"answer": "Cockapoo",
+"value": 15637,
+"source": "Cockapoo"
+},
+{
+"answer": "Bullmastiff",
+"value": 14135,
+"source": "Bullmastiff"
+},
+{
+"answer": "Setter",
+"value": 2557,
+"source": "Setter"
+},
+{
+"answer": "Saint Bernard",
+"value": 4871,
+"source": "St._Bernard_(dog)"
+},
+{
+"answer": "Sheepdog",
+"value": 8023,
+"source": "Sheep_dog"
+},
+{
+"answer": "Boerboel",
+"value": 24159,
+"source": "Boerboel"
+},
+{
+"answer": "Rat Terrier",
+"value": 13733,
+"source": "Rat_Terrier"
+},
+{
+"answer": "Pointer",
+"value": 7694,
+"source": "Pointer_(dog_breed)"
+},
+{
+"answer": "Lagotto Romagnolo",
+"value": 16046,
+"source": "Lagotto_Romagnolo"
+},
+{
+"answer": "Nova Scotia Duck Tolling Retriever",
+"value": 16912,
+"source": "Nova_Scotia_Duck_Tolling_Retriever"
+},
+{
+"answer": "Chiweenie",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Yorkipoo",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Portuguese Water Dog",
+"value": 11605,
+"source": "Portuguese_Water_Dog"
+},
+{
+"answer": "American Foxhound",
+"value": 5347,
+"source": "American_Foxhound"
+},
+{
+"answer": "Dogo Argentino",
+"value": 20862,
+"source": "Dogo_Argentino"
+},
+{
+"answer": "Schnoodle",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Coton de Tulear",
+"value": 13557,
+"source": "Coton_de_Tulear"
+},
+{
+"answer": "Morkie",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Keeshond",
+"value": 11176,
+"source": "Keeshond"
+},
+{
+"answer": "Shih-poo",
+"value": 12244,
+"source": "List_of_dog_crossbreeds"
+},
+{
+"answer": "Puggle",
+"value": 3353,
+"source": "Puggle"
+},
+{
+"answer": "Presa Canario",
+"value": 18851,
+"source": "Presa_Canario"
+},
+{
+"answer": "Tibetan Mastiff",
+"value": 18300,
+"source": "Tibetan_Mastiff"
+},
+{
+"answer": "Wheaten Terrier",
+"value": 8324,
+"source": "Soft-coated_Wheaten_Terrier"
+},
+{
+"answer": "Brittany",
+"value": 8155,
+"source": "Brittany_Spaniel"
+},
+{
+"answer": "Border Terrier",
+"value": 11585,
+"source": "Border_Terrier"
+},
+{
+"answer": "Kelpie",
+"value": 19002,
+"source": "Australian_Kelpie"
+},
+{
+"answer": "Catahoula Leopard Dog",
+"value": 18776,
+"source": "Catahoula_Leopard_Dog"
+},
+{
+"answer": "Chesapeake Bay Retriever",
+"value": 6294,
+"source": "Chesapeake_Bay_Retriever"
+},
+{
+"answer": "Coonhound",
+"value": 6927,
+"source": "Coonhound"
+},
+{
+"answer": "Komondor",
+"value": 7286,
+"source": "Komondor"
+},
+{
+"answer": "Bedlington Terrier",
+"value": 9261,
+"source": "Bedlington_Terrier"
+},
+{
+"answer": "Alaskan Klee Kai",
+"value": 12721,
+"source": "Alaskan_Klee_Kai"
+},
+{
+"answer": "Brussels Griffon",
+"value": 9544,
+"source": "Griffon_Bruxellois"
+},
+{
+"answer": "Flat-Coated Retriever",
+"value": 10588,
+"source": "Flat-coated_Retriever"
+},
+{
+"answer": "Chinese Crested",
+"value": 8943,
+"source": "Chinese_Crested_Dog"
+},
+{
+"answer": "Papillon",
+"value": 978,
+"source": "Papillon_dog"
+},
+{
+"answer": "Fox Terrier",
+"value": 6731,
+"source": "Fox_Terrier"
+},
+{
+"answer": "Scottish Deerhound",
+"value": 9828,
+"source": "Scottish_Deerhound"
+},
+{
+"answer": "Boykin Spaniel",
+"value": 8299,
+"source": "Boykin_Spaniel"
+},
+{
+"answer": "Carolina Dog",
+"value": 13046,
+"source": "Carolina_Dog"
+},
+{
+"answer": "Affenpinscher",
+"value": 7058,
+"source": "Affenpinscher"
+},
+{
+"answer": "Dogue de Bordeaux",
+"value": 10697,
+"source": "Dogue_de_Bordeaux"
+},
+{
+"answer": "English Setter",
+"value": 6867,
+"source": "English_Setter"
+},
+{
+"answer": "Giant Schnauzer",
+"value": 11400,
+"source": "Giant_Schnauzer"
+},
+{
+"answer": "Plott Hound",
+"value": 7496,
+"source": "Plott_Hound"
+},
+{
+"answer": "Dutch Shepherd",
+"value": 11754,
+"source": "Dutch_Shepherd"
+},
+{
+"answer": "Norfolk Terrier",
+"value": 4384,
+"source": "Norfolk_Terrier"
+},
+{
+"answer": "Norwich Terrier",
+"value": 4265,
+"source": "Norwich_Terrier"
+},
+{
+"answer": "Neapolitan Mastiff",
+"value": 8692,
+"source": "Neapolitan_Mastiff"
+},
+{
+"answer": "American Eskimo Dog",
+"value": 7802,
+"source": "American_Eskimo_Dog"
+},
+{
+"answer": "Bluetick Coonhound",
+"value": 6917,
+"source": "Bluetick_Coonhound"
+},
+{
+"answer": "Clumber Spaniel",
+"value": 6106,
+"source": "Clumber_Spaniel"
+},
+{
+"answer": "Norwegian Elkhound",
+"value": 7254,
+"source": "Norwegian_Elkhound"
+},
+{
+"answer": "Redbone Coonhound",
+"value": 6099,
+"source": "Redbone_Coonhound"
+},
+{
+"answer": "Schipperke",
+"value": 10300,
+"source": "Schipperke"
+},
+{
+"answer": "Welsh Terrier",
+"value": 3293,
+"source": "Welsh_Terrier"
+},
+{
+"answer": "Treeing Walker Coonhound",
+"value": 5422,
+"source": "Treeing_Walker_Coonhound"
+},
+{
+"answer": "Japanese Chin",
+"value": 3479,
+"source": "Japanese_Chin"
+},
+{
+"answer": "Kerry Blue Terrier",
+"value": 2944,
+"source": "Kerry_Blue_Terrier"
+},
+{
+"answer": "Pharaoh Hound",
+"value": 5574,
+"source": "Pharaoh_Hound"
+},
+{
+"answer": "Gordon Setter",
+"value": 4084,
+"source": "Gordon_Setter"
+},
+{
+"answer": "Tosa",
+"value": 9594,
+"source": "Tosa_(dog_breed)"
+},
+{
+"answer": "Otterhound",
+"value": 4130,
+"source": "Otterhound"
+},
+{
+"answer": "Jindo",
+"value": 7924,
+"source": "Korean_Jindo"
+},
+{
+"answer": "Kuvasz",
+"value": 4830,
+"source": "Kuvasz"
+},
+{
+"answer": "English Foxhound",
+"value": 2976,
+"source": "English_Foxhound"
+},
+{
+"answer": "Puli",
+"value": 6261,
+"source": "Puli_dog"
+},
+{
+"answer": "Bouvier des Flandres",
+"value": 5962,
+"source": "Bouvier_des_Flandres"
+},
+{
+"answer": "Ibizan Hound",
+"value": 4095,
+"source": "Ibizan_Hound"
+},
+{
+"answer": "Tibetan Terrier",
+"value": 6545,
+"source": "Tibetan_Terrier"
+},
+{
+"answer": "Mountain Cur",
+"value": 5771,
+"source": "Mountain_Cur"
+},
+{
+"answer": "Briard",
+"value": 4128,
+"source": "Briard"
+},
+{
+"answer": "Bearded Collie",
+"value": 4024,
+"source": "Bearded_Collie"
+},
+{
+"answer": "Greater Swiss Mountain Dog",
+"value": 5293,
+"source": "Greater_Swiss_Mountain_Dog"
+},
+{
+"answer": "Cardigan Welsh Corgi",
+"value": 4861,
+"source": "Cardigan_Welsh_Corgi"
+},
+{
+"answer": "Thai Ridgeback",
+"value": 2984,
+"source": "Thai_Ridgeback"
+}
+]
+}

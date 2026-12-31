@@ -1,0 +1,2026 @@
+{
+"question": "Name an animated movie that is NOT from Disney or Pixar",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Shrek",
+"value": 83334,
+"source": "Shrek"
+},
+{
+"answer": "Spider-Man: Into the Spider-Verse",
+"value": 98484,
+"source": "Spider-Man:_Into_the_Spider-Verse"
+},
+{
+"answer": "The Super Mario Bros. Movie",
+"value": 81107,
+"source": "The_Super_Mario_Bros._Movie"
+},
+{
+"answer": "How to Train Your Dragon",
+"value": 64491,
+"source": "How_to_Train_Your_Dragon_(2025_film)"
+},
+{
+"answer": "Minions",
+"value": 57906,
+"source": "Minions_(film)"
+},
+{
+"answer": "Spirited Away",
+"value": 89439,
+"source": "Spirited_Away"
+},
+{
+"answer": "Madagascar",
+"value": 41433,
+"source": "Madagascar_(2005_film)"
+},
+{
+"answer": "Anastasia",
+"value": 61242,
+"source": "Anastasia_(1997_film)"
+},
+{
+"answer": "Coraline",
+"value": 69660,
+"source": "Coraline_(film)"
+},
+{
+"answer": "Sing",
+"value": 42096,
+"source": "Sing_(2016_American_film)"
+},
+{
+"answer": "Despicable Me",
+"value": 37944,
+"source": "Despicable_Me_(film)"
+},
+{
+"answer": "The Lego Movie",
+"value": 39299,
+"source": "The_Lego_Movie"
+},
+{
+"answer": "The Prince of Egypt",
+"value": 58623,
+"source": "The_Prince_of_Egypt"
+},
+{
+"answer": "Ice Age",
+"value": 37906,
+"source": "Ice_Age_(2002_film)"
+},
+{
+"answer": "The Wild Robot",
+"value": 62214,
+"source": "The_Wild_Robot"
+},
+{
+"answer": "Kung Fu Panda",
+"value": 34978,
+"source": "Kung_Fu_Panda_(film)"
+},
+{
+"answer": "Space Jam",
+"value": 41396,
+"source": "Space_Jam"
+},
+{
+"answer": "My Neighbor Totoro",
+"value": 62997,
+"source": "My_Neighbor_Totoro"
+},
+{
+"answer": "Rio",
+"value": 36233,
+"source": "Rio_(2011_film)"
+},
+{
+"answer": "Leo",
+"value": 72549,
+"source": "Leo_(2023_Indian_film)"
+},
+{
+"answer": "The Iron Giant",
+"value": 38445,
+"source": "The_Iron_Giant"
+},
+{
+"answer": "All Dogs Go to Heaven",
+"value": 39641,
+"source": "All_Dogs_Go_to_Heaven"
+},
+{
+"answer": "The Lorax",
+"value": 33843,
+"source": "The_Lorax_(film)"
+},
+{
+"answer": "Happy Feet",
+"value": 33917,
+"source": "Happy_Feet"
+},
+{
+"answer": "Wallace & Gromit",
+"value": 46858,
+"source": "Wallace_&_Gromit"
+},
+{
+"answer": "Chicken Run",
+"value": 38211,
+"source": "Chicken_Run"
+},
+{
+"answer": "Shark Tale",
+"value": 33685,
+"source": "Shark_Tale"
+},
+{
+"answer": "Megamind",
+"value": 33230,
+"source": "Megamind"
+},
+{
+"answer": "Rango",
+"value": 42274,
+"source": "Rango_(2011_film)"
+},
+{
+"answer": "The Land Before Time",
+"value": 33318,
+"source": "The_Land_Before_Time_(film)"
+},
+{
+"answer": "An American Tail",
+"value": 33810,
+"source": "An_American_Tail"
+},
+{
+"answer": "Fantastic Mr. Fox",
+"value": 52130,
+"source": "Fantastic_Mr._Fox_(film)"
+},
+{
+"answer": "Bee Movie",
+"value": 30235,
+"source": "Bee_Movie"
+},
+{
+"answer": "The Polar Express",
+"value": 29573,
+"source": "The_Polar_Express_(film)"
+},
+{
+"answer": "Trolls",
+"value": 28973,
+"source": "Trolls_(film)"
+},
+{
+"answer": "The Boss Baby",
+"value": 30595,
+"source": "The_Boss_Baby"
+},
+{
+"answer": "Hotel Transylvania",
+"value": 30151,
+"source": "Hotel_Transylvania_(film)"
+},
+{
+"answer": "The Road to El Dorado",
+"value": 42437,
+"source": "The_Road_to_El_Dorado"
+},
+{
+"answer": "Howl's Moving Castle",
+"value": 72268,
+"source": "Howl's_Moving_Castle_(film)"
+},
+{
+"answer": "The Boy and the Heron",
+"value": 76549,
+"source": "The_Boy_and_the_Heron"
+},
+{
+"answer": "Robots",
+"value": 37936,
+"source": "Robots_(2005_film)"
+},
+{
+"answer": "Cloudy with a Chance of Meatballs",
+"value": 28632,
+"source": "Cloudy_with_a_Chance_of_Meatballs_(film)"
+},
+{
+"answer": "Princess Mononoke",
+"value": 63998,
+"source": "Princess_Mononoke"
+},
+{
+"answer": "The Simpsons Movie",
+"value": 29707,
+"source": "The_Simpsons_Movie"
+},
+{
+"answer": "Sausage Party",
+"value": 32280,
+"source": "Sausage_Party"
+},
+{
+"answer": "The Book of Life",
+"value": 34380,
+"source": "The_Book_of_Life_(2014_film)"
+},
+{
+"answer": "Monster House",
+"value": 35192,
+"source": "Monster_House_(film)"
+},
+{
+"answer": "Grave of the Fireflies",
+"value": 79723,
+"source": "Grave_of_the_Fireflies"
+},
+{
+"answer": "Akira",
+"value": 59827,
+"source": "Akira_(1988_film)"
+},
+{
+"answer": "Your Name",
+"value": 59389,
+"source": "Your_Name"
+},
+{
+"answer": "Puss in Boots",
+"value": 26018,
+"source": "Puss_in_Boots_(2011_film)"
+},
+{
+"answer": "The Angry Birds Movie",
+"value": 36145,
+"source": "The_Angry_Birds_Movie"
+},
+{
+"answer": "Corpse Bride",
+"value": 34935,
+"source": "Corpse_Bride"
+},
+{
+"answer": "Flushed Away",
+"value": 34486,
+"source": "Flushed_Away"
+},
+{
+"answer": "The SpongeBob SquarePants Movie",
+"value": 26480,
+"source": "The_SpongeBob_SquarePants_Movie"
+},
+{
+"answer": "Flow",
+"value": 51585,
+"source": "Flow_(2024_film)"
+},
+{
+"answer": "Ponyo",
+"value": 45826,
+"source": "Ponyo"
+},
+{
+"answer": "Kiki's Delivery Service",
+"value": 45261,
+"source": "Kiki's_Delivery_Service"
+},
+{
+"answer": "The Secret Life of Pets",
+"value": 24208,
+"source": "The_Secret_Life_of_Pets"
+},
+{
+"answer": "Antz",
+"value": 29119,
+"source": "Antz"
+},
+{
+"answer": "Over the Hedge",
+"value": 28321,
+"source": "Over_the_Hedge"
+},
+{
+"answer": "Kubo and the Two Strings",
+"value": 40692,
+"source": "Kubo_and_the_Two_Strings"
+},
+{
+"answer": "The Croods",
+"value": 25923,
+"source": "The_Croods"
+},
+{
+"answer": "The Bad Guys",
+"value": 26825,
+"source": "The_Bad_Guys_(film)"
+},
+{
+"answer": "Transformers One",
+"value": 47201,
+"source": "Transformers_One"
+},
+{
+"answer": "Isle of Dogs",
+"value": 36781,
+"source": "Isle_of_Dogs_(film)"
+},
+{
+"answer": "The Garfield Movie",
+"value": 34921,
+"source": "The_Garfield_Movie"
+},
+{
+"answer": "Home",
+"value": 27435,
+"source": "Home_(2015_film)"
+},
+{
+"answer": "Spirit: Stallion of the Cimarron",
+"value": 29673,
+"source": "Spirit:_Stallion_of_the_Cimarron"
+},
+{
+"answer": "Spider-Man: Across the Spider-Verse",
+"value": 119448,
+"source": "Spider-Man:_Across_the_Spider-Verse"
+},
+{
+"answer": "The Secret of NIMH",
+"value": 29590,
+"source": "The_Secret_of_NIMH"
+},
+{
+"answer": "Monsters vs. Aliens",
+"value": 24575,
+"source": "Monsters_vs._Aliens"
+},
+{
+"answer": "Rise of the Guardians",
+"value": 24533,
+"source": "Rise_of_the_Guardians"
+},
+{
+"answer": "The Mitchells vs. the Machines",
+"value": 25403,
+"source": "The_Mitchells_vs._the_Machines"
+},
+{
+"answer": "Hoodwinked!",
+"value": 29144,
+"source": "Hoodwinked!"
+},
+{
+"answer": "Osmosis Jones",
+"value": 28274,
+"source": "Osmosis_Jones"
+},
+{
+"answer": "KPop Demon Hunters",
+"value": 204571,
+"source": "KPop_Demon_Hunters"
+},
+{
+"answer": "Ghost in the Shell",
+"value": 32332,
+"source": "Ghost_in_the_Shell_(1995_film)"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+"value": 28123,
+"source": "Teenage_Mutant_Ninja_Turtles:_Mutant_Mayhem"
+},
+{
+"answer": "FernGully",
+"value": 26628,
+"source": "FernGully:_The_Last_Rainforest"
+},
+{
+"answer": "Horton Hears a Who!",
+"value": 21257,
+"source": "Horton_Hears_a_Who!_(film)"
+},
+{
+"answer": "Dog Man",
+"value": 28029,
+"source": "Dog_Man_(film)"
+},
+{
+"answer": "Surf's Up",
+"value": 23726,
+"source": "Surf's_Up_(film)"
+},
+{
+"answer": "How to Train Your Dragon 2",
+"value": 33006,
+"source": "How_to_Train_Your_Dragon_2_(2027_film)"
+},
+{
+"answer": "Heavy Metal",
+"value": 31884,
+"source": "Heavy_Metal_(film)"
+},
+{
+"answer": "The Grinch",
+"value": 15877,
+"source": "The_Grinch_(film)"
+},
+{
+"answer": "Nimona",
+"value": 26258,
+"source": "Nimona_(film)"
+},
+{
+"answer": "ParaNorman",
+"value": 26579,
+"source": "ParaNorman"
+},
+{
+"answer": "Barnyard",
+"value": 22940,
+"source": "Barnyard_(film)"
+},
+{
+"answer": "South Park: Bigger, Longer & Uncut",
+"value": 19796,
+"source": "South_Park:_Bigger,_Longer_&_Uncut"
+},
+{
+"answer": "Mr. Peabody & Sherman",
+"value": 21217,
+"source": "Mr._Peabody_&_Sherman"
+},
+{
+"answer": "Ferdinand",
+"value": 19393,
+"source": "Ferdinand_(film)"
+},
+{
+"answer": "Pokémon: The First Movie",
+"value": 23020,
+"source": "Pokémon:_The_First_Movie"
+},
+{
+"answer": "The Adventures of Tintin",
+"value": 42680,
+"source": "The_Adventures_of_Tintin_(film)"
+},
+{
+"answer": "The Emoji Movie",
+"value": 20763,
+"source": "The_Emoji_Movie"
+},
+{
+"answer": "Ice Age: Collision Course",
+"value": 30359,
+"source": "Ice_Age:_Collision_Course"
+},
+{
+"answer": "The Bad Guys 2",
+"value": 29362,
+"source": "The_Bad_Guys_2"
+},
+{
+"answer": "The Peanuts Movie",
+"value": 16095,
+"source": "The_Peanuts_Movie"
+},
+{
+"answer": "Jimmy Neutron: Boy Genius",
+"value": 18654,
+"source": "Jimmy_Neutron:_Boy_Genius"
+},
+{
+"answer": "Migration",
+"value": 22408,
+"source": "Migration_(2023_film)"
+},
+{
+"answer": "Open Season",
+"value": 17676,
+"source": "Open_Season_(2006_film)"
+},
+{
+"answer": "Balto",
+"value": 20004,
+"source": "Balto_(film)"
+},
+{
+"answer": "The Swan Princess",
+"value": 19253,
+"source": "The_Swan_Princess"
+},
+{
+"answer": "Epic",
+"value": 24718,
+"source": "Epic_(2013_film)"
+},
+{
+"answer": "The Boxtrolls",
+"value": 22160,
+"source": "The_Boxtrolls"
+},
+{
+"answer": "Madagascar 3: Europe's Most Wanted",
+"value": 25749,
+"source": "Madagascar_3:_Europe's_Most_Wanted"
+},
+{
+"answer": "Ice Age: The Meltdown",
+"value": 26083,
+"source": "Ice_Age:_The_Meltdown"
+},
+{
+"answer": "Penguins of Madagascar",
+"value": 24142,
+"source": "Penguins_of_Madagascar"
+},
+{
+"answer": "Captain Underpants",
+"value": 14649,
+"source": "Captain_Underpants:_The_First_Epic_Movie"
+},
+{
+"answer": "The Angry Birds Movie 2",
+"value": 27592,
+"source": "The_Angry_Birds_Movie_2"
+},
+{
+"answer": "Yellow Submarine",
+"value": 21076,
+"source": "Yellow_Submarine_(film)"
+},
+{
+"answer": "The Last Unicorn",
+"value": 20914,
+"source": "The_Last_Unicorn_(film)"
+},
+{
+"answer": "How to Train Your Dragon: The Hidden World",
+"value": 23075,
+"source": "How_to_Train_Your_Dragon:_The_Hidden_World"
+},
+{
+"answer": "Klaus",
+"value": 15126,
+"source": "Klaus_(film)"
+},
+{
+"answer": "Ice Age: Continental Drift",
+"value": 24861,
+"source": "Ice_Age:_Continental_Drift"
+},
+{
+"answer": "Castle in the Sky",
+"value": 41308,
+"source": "Castle_in_the_Sky"
+},
+{
+"answer": "Perfect Blue",
+"value": 51244,
+"source": "Perfect_Blue"
+},
+{
+"answer": "Storks",
+"value": 13932,
+"source": "Storks_(film)"
+},
+{
+"answer": "Nausicaa of the Valley of the Wind",
+"value": 41127,
+"source": "Nausicaä_of_the_Valley_of_the_Wind_(film)"
+},
+{
+"answer": "Madagascar: Escape 2 Africa",
+"value": 22296,
+"source": "Madagascar:_Escape_2_Africa"
+},
+{
+"answer": "The Wind Rises",
+"value": 39856,
+"source": "The_Wind_Rises"
+},
+{
+"answer": "Hotel Transylvania: Transformania",
+"value": 25153,
+"source": "Hotel_Transylvania:_Transformania"
+},
+{
+"answer": "The Rugrats Movie",
+"value": 12355,
+"source": "The_Rugrats_Movie"
+},
+{
+"answer": "Paprika",
+"value": 42715,
+"source": "Paprika_(2006_film)"
+},
+{
+"answer": "Beowulf",
+"value": 27973,
+"source": "Beowulf_(2007_film)"
+},
+{
+"answer": "Guillermo del Toro's Pinocchio",
+"value": 26248,
+"source": "Guillermo_del_Toro's_Pinocchio"
+},
+{
+"answer": "Sinbad: Legend of the Seven Seas",
+"value": 20950,
+"source": "Sinbad:_Legend_of_the_Seven_Seas"
+},
+{
+"answer": "Trolls Band Together",
+"value": 20602,
+"source": "Trolls_Band_Together"
+},
+{
+"answer": "Watership Down",
+"value": 16552,
+"source": "Watership_Down_(film)"
+},
+{
+"answer": "Ice Age: Dawn of the Dinosaurs",
+"value": 21750,
+"source": "Ice_Age:_Dawn_of_the_Dinosaurs"
+},
+{
+"answer": "9",
+"value": 29208,
+"source": "9_(2009_animated_film)"
+},
+{
+"answer": "Turbo",
+"value": 16750,
+"source": "Turbo_(2013_film)"
+},
+{
+"answer": "Missing Link",
+"value": 26248,
+"source": "Missing_Link_(2019_film)"
+},
+{
+"answer": "Metropolis",
+"value": 45491,
+"source": "Metropolis_(1927_film)"
+},
+{
+"answer": "Spellbound",
+"value": 24360,
+"source": "Spellbound_(1945_film)"
+},
+{
+"answer": "Demon Slayer: Mugen Train",
+"value": 15887,
+"source": "Demon_Slayer:_Kimetsu_no_Yaiba_–_The_Movie:_Mugen_Train"
+},
+{
+"answer": "Quest for Camelot",
+"value": 13819,
+"source": "Quest_for_Camelot"
+},
+{
+"answer": "The Breadwinner",
+"value": 59110,
+"source": "The_Breadwinner_(2026_film)"
+},
+{
+"answer": "The Addams Family",
+"value": 29487,
+"source": "The_Addams_Family_(1991_film)"
+},
+{
+"answer": "Thumbelina",
+"value": 13557,
+"source": "Thumbelina_(1994_film)"
+},
+{
+"answer": "The Lego Movie 2: The Second Part",
+"value": 23377,
+"source": "The_Lego_Movie_2:_The_Second_Part"
+},
+{
+"answer": "Porco Rosso",
+"value": 31524,
+"source": "Porco_Rosso"
+},
+{
+"answer": "Whisper of the Heart",
+"value": 31721,
+"source": "Whisper_of_the_Heart"
+},
+{
+"answer": "The Secret World of Arrietty",
+"value": 31869,
+"source": "Arrietty"
+},
+{
+"answer": "The Sea Beast",
+"value": 14351,
+"source": "The_Sea_Beast_(2022_film)"
+},
+{
+"answer": "Spies in Disguise",
+"value": 19422,
+"source": "Spies_in_Disguise"
+},
+{
+"answer": "A Silent Voice",
+"value": 32793,
+"source": "A_Silent_Voice_(film)"
+},
+{
+"answer": "Scoob!",
+"value": 22585,
+"source": "Scoob!"
+},
+{
+"answer": "The Secret Life of Pets 2",
+"value": 17116,
+"source": "The_Secret_Life_of_Pets_2"
+},
+{
+"answer": "Animal Farm",
+"value": 50719,
+"source": "Animal_Farm_(2025_film)"
+},
+{
+"answer": "Charlotte's Web",
+"value": 15126,
+"source": "Charlotte's_Web_(2006_film)"
+},
+{
+"answer": "Suzume",
+"value": 31132,
+"source": "Suzume"
+},
+{
+"answer": "Chicken Run: Dawn of the Nugget",
+"value": 16132,
+"source": "Chicken_Run:_Dawn_of_the_Nugget"
+},
+{
+"answer": "Rio 2",
+"value": 17651,
+"source": "Rio_2"
+},
+{
+"answer": "Abominable",
+"value": 10816,
+"source": "Abominable_(2019_film)"
+},
+{
+"answer": "Smallfoot",
+"value": 10663,
+"source": "Smallfoot"
+},
+{
+"answer": "The Croods: A New Age",
+"value": 16116,
+"source": "The_Croods:_A_New_Age"
+},
+{
+"answer": "Wendell & Wild",
+"value": 20287,
+"source": "Wendell_&_Wild"
+},
+{
+"answer": "The Pagemaster",
+"value": 15649,
+"source": "The_Pagemaster"
+},
+{
+"answer": "An American Tail: Fievel Goes West",
+"value": 17077,
+"source": "An_American_Tail:_Fievel_Goes_West"
+},
+{
+"answer": "We're Back! A Dinosaur's Story",
+"value": 14784,
+"source": "We're_Back!_A_Dinosaur's_Story_(film)"
+},
+{
+"answer": "The Boss Baby: Family Business",
+"value": 15678,
+"source": "The_Boss_Baby:_Family_Business"
+},
+{
+"answer": "Hotel Transylvania 3: Summer Vacation",
+"value": 16140,
+"source": "Hotel_Transylvania_3:_Summer_Vacation"
+},
+{
+"answer": "Hop",
+"value": 15758,
+"source": "Hop_(film)"
+},
+{
+"answer": "The Tale of the Princess Kaguya",
+"value": 27037,
+"source": "The_Tale_of_the_Princess_Kaguya_(film)"
+},
+{
+"answer": "Wish Dragon",
+"value": 17010,
+"source": "Wish_Dragon"
+},
+{
+"answer": "Ruby Gillman, Teenage Kraken",
+"value": 15270,
+"source": "Ruby_Gillman,_Teenage_Kraken"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer",
+"value": 7586,
+"source": "Rudolph_the_Red-Nosed_Reindeer_(TV_special)"
+},
+{
+"answer": "Wallace & Gromit: Vengeance Most Fowl",
+"value": 18473,
+"source": "Wallace_&_Gromit:_Vengeance_Most_Fowl"
+},
+{
+"answer": "Weathering with You",
+"value": 26367,
+"source": "Weathering_with_You"
+},
+{
+"answer": "Looney Tunes: Back in Action",
+"value": 17693,
+"source": "Looney_Tunes:_Back_in_Action"
+},
+{
+"answer": "The Smurfs",
+"value": 15858,
+"source": "The_Smurfs_(film)"
+},
+{
+"answer": "Shaun the Sheep Movie",
+"value": 12071,
+"source": "Shaun_the_Sheep_Movie"
+},
+{
+"answer": "The Pirates! Band of Misfits",
+"value": 15651,
+"source": "The_Pirates!_In_an_Adventure_with_Scientists!"
+},
+{
+"answer": "Legend of the Guardians: The Owls of Ga'Hoole",
+"value": 16488,
+"source": "Legend_of_the_Guardians:_The_Owls_of_Ga'Hoole"
+},
+{
+"answer": "Happy Feet Two",
+"value": 16124,
+"source": "Happy_Feet_Two"
+},
+{
+"answer": "Hotel Transylvania 2",
+"value": 14404,
+"source": "Hotel_Transylvania_2"
+},
+{
+"answer": "The Cat Returns",
+"value": 23045,
+"source": "The_Cat_Returns"
+},
+{
+"answer": "Beavis and Butt-Head Do America",
+"value": 9791,
+"source": "Beavis_and_Butt-Head_Do_America"
+},
+{
+"answer": "Orion and the Dark",
+"value": 13409,
+"source": "Orion_and_the_Dark"
+},
+{
+"answer": "Arthur Christmas",
+"value": 9185,
+"source": "Arthur_Christmas"
+},
+{
+"answer": "Mirai",
+"value": 24322,
+"source": "Mirai_(2025_film)"
+},
+{
+"answer": "Spirit Untamed",
+"value": 12464,
+"source": "Spirit_Untamed"
+},
+{
+"answer": "Only Yesterday",
+"value": 22283,
+"source": "Only_Yesterday_(1991_film)"
+},
+{
+"answer": "Vivo",
+"value": 13635,
+"source": "Vivo_(film)"
+},
+{
+"answer": "The Lego Ninjago Movie",
+"value": 14450,
+"source": "The_Lego_Ninjago_Movie"
+},
+{
+"answer": "Ballerina",
+"value": 86616,
+"source": "Ballerina_(2025_film)"
+},
+{
+"answer": "When the Wind Blows",
+"value": 28102,
+"source": "When_the_Wind_Blows_(1986_film)"
+},
+{
+"answer": "Cloudy with a Chance of Meatballs 2",
+"value": 12403,
+"source": "Cloudy_with_a_Chance_of_Meatballs_2"
+},
+{
+"answer": "My Little Pony: The Movie",
+"value": 10233,
+"source": "My_Little_Pony:_The_Movie_(2017_film)"
+},
+{
+"answer": "Gnomeo & Juliet",
+"value": 15700,
+"source": "Gnomeo_&_Juliet"
+},
+{
+"answer": "When Marnie Was There",
+"value": 18232,
+"source": "When_Marnie_Was_There_(film)"
+},
+{
+"answer": "The SpongeBob Movie: Sponge Out of Water",
+"value": 14242,
+"source": "The_SpongeBob_Movie:_Sponge_Out_of_Water"
+},
+{
+"answer": "Ne Zha 2",
+"value": 81617,
+"source": "Ne_Zha_2"
+},
+{
+"answer": "From Up on Poppy Hill",
+"value": 18144,
+"source": "From_Up_on_Poppy_Hill"
+},
+{
+"answer": "Fritz the Cat",
+"value": 28435,
+"source": "Fritz_the_Cat_(film)"
+},
+{
+"answer": "Astro Boy",
+"value": 15270,
+"source": "Astro_Boy_(film)"
+},
+{
+"answer": "Paw Patrol: The Movie",
+"value": 13588,
+"source": "Paw_Patrol:_The_Movie"
+},
+{
+"answer": "The Wild Thornberrys Movie",
+"value": 9061,
+"source": "The_Wild_Thornberrys_Movie"
+},
+{
+"answer": "PAW Patrol: The Mighty Movie",
+"value": 13889,
+"source": "Paw_Patrol:_The_Mighty_Movie"
+},
+{
+"answer": "The Illusionist",
+"value": 22786,
+"source": "The_Illusionist_(2006_film)"
+},
+{
+"answer": "The Powerpuff Girls Movie",
+"value": 8489,
+"source": "The_Powerpuff_Girls_Movie"
+},
+{
+"answer": "The Ant Bully",
+"value": 12449,
+"source": "The_Ant_Bully_(film)"
+},
+{
+"answer": "Curious George",
+"value": 12755,
+"source": "Curious_George_(film)"
+},
+{
+"answer": "Over the Moon",
+"value": 10951,
+"source": "Over_the_Moon_(2020_film)"
+},
+{
+"answer": "The Thief and the Cobbler",
+"value": 24441,
+"source": "The_Thief_and_the_Cobbler"
+},
+{
+"answer": "Back to the Outback",
+"value": 10950,
+"source": "Back_to_the_Outback"
+},
+{
+"answer": "Pom Poko",
+"value": 15700,
+"source": "Pom_Poko"
+},
+{
+"answer": "Jujutsu Kaisen 0",
+"value": 16213,
+"source": "Jujutsu_Kaisen_0_(film)"
+},
+{
+"answer": "The Brave Little Toaster",
+"value": 24017,
+"source": "The_Brave_Little_Toaster"
+},
+{
+"answer": "Planet 51",
+"value": 12935,
+"source": "Planet_51"
+},
+{
+"answer": "Titan A.E.",
+"value": 22790,
+"source": "Titan_A.E."
+},
+{
+"answer": "DC League of Super-Pets",
+"value": 13628,
+"source": "DC_League_of_Super-Pets"
+},
+{
+"answer": "Rugrats in Paris: The Movie",
+"value": 11664,
+"source": "Rugrats_in_Paris:_The_Movie"
+},
+{
+"answer": "The SpongeBob Movie: Sponge on the Run",
+"value": 11644,
+"source": "The_SpongeBob_Movie:_Sponge_on_the_Run"
+},
+{
+"answer": "Frosty the Snowman",
+"value": 4334,
+"source": "Frosty_the_Snowman_(TV_special)"
+},
+{
+"answer": "Smurfs: The Lost Village",
+"value": 8932,
+"source": "Smurfs:_The_Lost_Village"
+},
+{
+"answer": "Wolfwalkers",
+"value": 17194,
+"source": "Wolfwalkers"
+},
+{
+"answer": "Belle",
+"value": 15460,
+"source": "Belle_(2021_film)"
+},
+{
+"answer": "The Tale of Despereaux",
+"value": 11208,
+"source": "The_Tale_of_Despereaux_(film)"
+},
+{
+"answer": "Cats Don't Dance",
+"value": 9883,
+"source": "Cats_Don't_Dance"
+},
+{
+"answer": "The Willoughbys",
+"value": 8395,
+"source": "The_Willoughbys"
+},
+{
+"answer": "Ne Zha",
+"value": 33334,
+"source": "Ne_Zha_(2019_film)"
+},
+{
+"answer": "Fantastic Planet",
+"value": 16636,
+"source": "Fantastic_Planet"
+},
+{
+"answer": "Hey Arnold!: The Movie",
+"value": 5332,
+"source": "Hey_Arnold!:_The_Movie"
+},
+{
+"answer": "Millennium Actress",
+"value": 13621,
+"source": "Millennium_Actress"
+},
+{
+"answer": "Sherlock Gnomes",
+"value": 10075,
+"source": "Sherlock_Gnomes"
+},
+{
+"answer": "Song of the Sea",
+"value": 16104,
+"source": "Song_of_the_Sea_(2014_film)"
+},
+{
+"answer": "The Care Bears Movie",
+"value": 5436,
+"source": "The_Care_Bears_Movie"
+},
+{
+"answer": "Rugrats Go Wild",
+"value": 9797,
+"source": "Rugrats_Go_Wild"
+},
+{
+"answer": "The Red Turtle",
+"value": 15995,
+"source": "The_Red_Turtle"
+},
+{
+"answer": "The Addams Family 2",
+"value": 10982,
+"source": "The_Addams_Family_2"
+},
+{
+"answer": "Ultraman: Rising",
+"value": 7827,
+"source": "Ultraman:_Rising"
+},
+{
+"answer": "UglyDolls",
+"value": 10244,
+"source": "UglyDolls"
+},
+{
+"answer": "Wizards",
+"value": 17105,
+"source": "Wizards_(film)"
+},
+{
+"answer": "Persepolis",
+"value": 14712,
+"source": "Persepolis_(film)"
+},
+{
+"answer": "Hoodwinked Too! Hood vs. Evil",
+"value": 9227,
+"source": "Hoodwinked_Too!_Hood_vs._Evil"
+},
+{
+"answer": "Lupin III: The Castle of Cagliostro",
+"value": 13821,
+"source": "The_Castle_of_Cagliostro"
+},
+{
+"answer": "A Scanner Darkly",
+"value": 23053,
+"source": "A_Scanner_Darkly_(film)"
+},
+{
+"answer": "The Girl Who Leapt Through Time",
+"value": 12113,
+"source": "The_Girl_Who_Leapt_Through_Time_(2006_film)"
+},
+{
+"answer": "Early Man",
+"value": 8186,
+"source": "Early_Man_(film)"
+},
+{
+"answer": "The Snowman",
+"value": 15551,
+"source": "The_Snowman_(2017_film)"
+},
+{
+"answer": "Redline",
+"value": 13207,
+"source": "Redline_(2009_film)"
+},
+{
+"answer": "Pokemon: The Movie 2000",
+"value": 12653,
+"source": "Pokémon_the_Movie_2000"
+},
+{
+"answer": "Cool World",
+"value": 16460,
+"source": "Cool_World"
+},
+{
+"answer": "Wonder Park",
+"value": 8126,
+"source": "Wonder_Park"
+},
+{
+"answer": "Alpha and Omega",
+"value": 8874,
+"source": "Alpha_and_Omega_(film)"
+},
+{
+"answer": "The Secret of Kells",
+"value": 13439,
+"source": "The_Secret_of_Kells"
+},
+{
+"answer": "Mad God",
+"value": 21690,
+"source": "Mad_God"
+},
+{
+"answer": "Wolf Children",
+"value": 10988,
+"source": "Wolf_Children"
+},
+{
+"answer": "Paws of Fury: The Legend of Hank",
+"value": 8685,
+"source": "Paws_of_Fury:_The_Legend_of_Hank"
+},
+{
+"answer": "The Nut Job",
+"value": 7580,
+"source": "The_Nut_Job"
+},
+{
+"answer": "Fly Me to the Moon",
+"value": 21760,
+"source": "Fly_Me_to_the_Moon_(2024_film)"
+},
+{
+"answer": "Ninja Scroll",
+"value": 11151,
+"source": "Ninja_Scroll"
+},
+{
+"answer": "Tokyo Godfathers",
+"value": 10058,
+"source": "Tokyo_Godfathers"
+},
+{
+"answer": "Robot Dreams",
+"value": 8609,
+"source": "Robot_Dreams_(film)"
+},
+{
+"answer": "Summer Wars",
+"value": 10022,
+"source": "Summer_Wars"
+},
+{
+"answer": "Thelma the Unicorn",
+"value": 8350,
+"source": "Thelma_the_Unicorn"
+},
+{
+"answer": "Batman: Mask of the Phantasm",
+"value": 18427,
+"source": "Batman:_Mask_of_the_Phantasm"
+},
+{
+"answer": "Igor",
+"value": 6877,
+"source": "Igor_(film)"
+},
+{
+"answer": "One Piece Film: Red",
+"value": 9906,
+"source": "One_Piece_Film:_Red"
+},
+{
+"answer": "Free Birds",
+"value": 6931,
+"source": "Free_Birds"
+},
+{
+"answer": "Happily N'Ever After",
+"value": 6430,
+"source": "Happily_N'Ever_After"
+},
+{
+"answer": "Dragon Ball Super: Broly",
+"value": 9430,
+"source": "Dragon_Ball_Super:_Broly"
+},
+{
+"answer": "That Christmas",
+"value": 7385,
+"source": "That_Christmas"
+},
+{
+"answer": "Ethel & Ernest",
+"value": 12047,
+"source": "Ethel_&_Ernest_(film)"
+},
+{
+"answer": "Plankton: The Movie",
+"value": 7346,
+"source": "Plankton:_The_Movie"
+},
+{
+"answer": "Escape from Planet Earth",
+"value": 6684,
+"source": "Escape_from_Planet_Earth"
+},
+{
+"answer": "Final Fantasy: The Spirits Within",
+"value": 17017,
+"source": "Final_Fantasy:_The_Spirits_Within"
+},
+{
+"answer": "The Magician's Elephant",
+"value": 3560,
+"source": "The_Magician's_Elephant_(film)"
+},
+{
+"answer": "The Triplets of Belleville",
+"value": 9928,
+"source": "The_Triplets_of_Belleville"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer: The Movie",
+"value": 2999,
+"source": "Rudolph_the_Red-Nosed_Reindeer:_The_Movie"
+},
+{
+"answer": "Rock-a-Doodle",
+"value": 11380,
+"source": "Rock-a-Doodle"
+},
+{
+"answer": "Tom and Jerry: The Movie",
+"value": 11809,
+"source": "Tom_and_Jerry:_The_Movie"
+},
+{
+"answer": "Cowboy Bebop: The Movie",
+"value": 8306,
+"source": "Cowboy_Bebop:_The_Movie"
+},
+{
+"answer": "G.I. Joe: The Movie",
+"value": 4476,
+"source": "G.I._Joe:_The_Movie"
+},
+{
+"answer": "The Nut Job 2",
+"value": 5127,
+"source": "The_Nut_Job_2:_Nutty_by_Nature"
+},
+{
+"answer": "Fire and Ice",
+"value": 11871,
+"source": "Fire_and_Ice_(1983_film)"
+},
+{
+"answer": "Saving Bikini Bottom: The Sandy Cheeks Movie",
+"value": 5859,
+"source": "Saving_Bikini_Bottom:_The_Sandy_Cheeks_Movie"
+},
+{
+"answer": "Playmobil: The Movie",
+"value": 5006,
+"source": "Playmobil:_The_Movie"
+},
+{
+"answer": "Digimon: The Movie",
+"value": 8109,
+"source": "Digimon:_The_Movie"
+},
+{
+"answer": "The Tiger's Apprentice",
+"value": 5493,
+"source": "The_Tiger's_Apprentice_(film)"
+},
+{
+"answer": "Valiant",
+"value": 10071,
+"source": "Valiant_(film)"
+},
+{
+"answer": "Joseph: King of Dreams",
+"value": 13714,
+"source": "Joseph:_King_of_Dreams"
+},
+{
+"answer": "The First Slam Dunk",
+"value": 7775,
+"source": "The_First_Slam_Dunk"
+},
+{
+"answer": "Norm of the North",
+"value": 4627,
+"source": "Norm_of_the_North"
+},
+{
+"answer": "The Secret of the Sword",
+"value": 12886,
+"source": "The_Secret_of_the_Sword"
+},
+{
+"answer": "The Plague Dogs",
+"value": 9669,
+"source": "The_Plague_Dogs_(film)"
+},
+{
+"answer": "Loving Vincent",
+"value": 8601,
+"source": "Loving_Vincent"
+},
+{
+"answer": "American Pop",
+"value": 10216,
+"source": "American_Pop"
+},
+{
+"answer": "Vampire Hunter D",
+"value": 7109,
+"source": "Vampire_Hunter_D_(1985_film)"
+},
+{
+"answer": "The Magic Roundabout",
+"value": 8938,
+"source": "The_Magic_Roundabout_(film)"
+},
+{
+"answer": "Mind Game",
+"value": 7154,
+"source": "Mind_Game_(film)"
+},
+{
+"answer": "Rock Dog",
+"value": 3966,
+"source": "Rock_Dog"
+},
+{
+"answer": "Bartok the Magnificent",
+"value": 9147,
+"source": "Bartok_the_Magnificent"
+},
+{
+"answer": "Anomalisa",
+"value": 12952,
+"source": "Anomalisa"
+},
+{
+"answer": "Tekkonkinkreet",
+"value": 7081,
+"source": "Tekkonkinkreet"
+},
+{
+"answer": "Batman: Under the Red Hood",
+"value": 13313,
+"source": "Batman:_Under_the_Red_Hood"
+},
+{
+"answer": "The Hobbit 1977",
+"value": null,
+"source": null
+},
+{
+"answer": "The Lord of the Rings 1978",
+"value": null,
+"source": null
+},
+{
+"answer": "Final Fantasy VII: Advent Children",
+"value": 13319,
+"source": "Final_Fantasy_VII:_Advent_Children"
+},
+{
+"answer": "Waltz with Bashir",
+"value": 7099,
+"source": "Waltz_with_Bashir"
+},
+{
+"answer": "The King and I",
+"value": 11407,
+"source": "The_King_and_I_(1956_film)"
+},
+{
+"answer": "Waking Life",
+"value": 12026,
+"source": "Waking_Life"
+},
+{
+"answer": "Promare",
+"value": 6457,
+"source": "Promare"
+},
+{
+"answer": "Steamboy",
+"value": 6137,
+"source": "Steamboy"
+},
+{
+"answer": "Gulliver's Travels",
+"value": 9976,
+"source": "Gulliver's_Travels_(2010_film)"
+},
+{
+"answer": "Barefoot Gen",
+"value": 6198,
+"source": "Barefoot_Gen_(1983_film)"
+},
+{
+"answer": "Yu-Gi-Oh! The Movie",
+"value": 4831,
+"source": "Yu-Gi-Oh!_The_Movie:_Pyramid_of_Light"
+},
+{
+"answer": "The Pebble and the Penguin",
+"value": 7374,
+"source": "The_Pebble_and_the_Penguin"
+},
+{
+"answer": "Look Back",
+"value": 15261,
+"source": "Look_Back_(2026_film)"
+},
+{
+"answer": "Eight Crazy Nights",
+"value": 10711,
+"source": "Eight_Crazy_Nights"
+},
+{
+"answer": "Ernest & Celestine",
+"value": 5903,
+"source": "Ernest_&_Celestine"
+},
+{
+"answer": "Once Upon a Forest",
+"value": 7128,
+"source": "Once_Upon_a_Forest"
+},
+{
+"answer": "The Bob's Burgers Movie",
+"value": 10129,
+"source": "The_Bob's_Burgers_Movie"
+},
+{
+"answer": "The Chipmunk Adventure",
+"value": 7322,
+"source": "The_Chipmunk_Adventure"
+},
+{
+"answer": "Dragon Ball Z: Resurrection 'F'",
+"value": 4150,
+"source": "Dragon_Ball_Z:_Resurrection_'F'"
+},
+{
+"answer": "Little Nemo: Adventures in Slumberland",
+"value": 9309,
+"source": "Little_Nemo:_Adventures_in_Slumberland"
+},
+{
+"answer": "Justice League: The Flashpoint Paradox",
+"value": 10890,
+"source": "Justice_League:_The_Flashpoint_Paradox"
+},
+{
+"answer": "Heavy Metal 2000",
+"value": 7572,
+"source": "Heavy_Metal_2000"
+},
+{
+"answer": "Foodfight!",
+"value": 11476,
+"source": "Foodfight!"
+},
+{
+"answer": "Seoul Station",
+"value": 13136,
+"source": "Seoul_Station_(film)"
+},
+{
+"answer": "A Troll in Central Park",
+"value": 5590,
+"source": "A_Troll_in_Central_Park"
+},
+{
+"answer": "The Little Prince",
+"value": 11010,
+"source": "The_Little_Prince_(2015_film)"
+},
+{
+"answer": "My Life as a Zucchini",
+"value": 4433,
+"source": "My_Life_as_a_Courgette"
+},
+{
+"answer": "Rock & Rule",
+"value": 6464,
+"source": "Rock_&_Rule"
+},
+{
+"answer": "The Flight of Dragons",
+"value": 5799,
+"source": "The_Flight_of_Dragons"
+},
+{
+"answer": "Night on the Galactic Railroad",
+"value": 3482,
+"source": "Night_on_the_Galactic_Railroad_(film)"
+},
+{
+"answer": "Mary and Max",
+"value": 8592,
+"source": "Mary_and_Max"
+},
+{
+"answer": "I Want to Eat Your Pancreas",
+"value": 12305,
+"source": "I_Want_to_Eat_Your_Pancreas_(film)"
+},
+{
+"answer": "Jetsons: The Movie",
+"value": 6751,
+"source": "Jetsons:_The_Movie"
+},
+{
+"answer": "I Lost My Body",
+"value": 4123,
+"source": "I_Lost_My_Body"
+},
+{
+"answer": "The Star",
+"value": 7061,
+"source": "The_Star_(2017_film)"
+},
+{
+"answer": "A Cat in Paris",
+"value": 2356,
+"source": "A_Cat_in_Paris"
+},
+{
+"answer": "Resident Evil: Degeneration",
+"value": 7511,
+"source": "Resident_Evil:_Degeneration"
+},
+{
+"answer": "Snoopy Come Home",
+"value": 4282,
+"source": "Snoopy_Come_Home"
+},
+{
+"answer": "A Boy Named Charlie Brown",
+"value": 4219,
+"source": "A_Boy_Named_Charlie_Brown"
+},
+{
+"answer": "Superman: Doomsday",
+"value": 6188,
+"source": "Superman:_Doomsday"
+},
+{
+"answer": "In This Corner of the World",
+"value": 9564,
+"source": "In_This_Corner_of_the_World_(film)"
+},
+{
+"answer": "Jonah: A VeggieTales Movie",
+"value": 4709,
+"source": "Jonah:_A_VeggieTales_Movie"
+},
+{
+"answer": "Happily Ever After",
+"value": 4356,
+"source": "Happily_Ever_After_(1989_film)"
+},
+{
+"answer": "The Phantom Tollbooth",
+"value": 3608,
+"source": "The_Phantom_Tollbooth_(film)"
+},
+{
+"answer": "The Princess and the Goblin",
+"value": 4248,
+"source": "The_Princess_and_the_Goblin_(film)"
+},
+{
+"answer": "Gay Purr-ee",
+"value": 3476,
+"source": "Gay_Purr-ee"
+},
+{
+"answer": "Raggedy Ann & Andy: A Musical Adventure",
+"value": 3933,
+"source": "Raggedy_Ann_&_Andy:_A_Musical_Adventure"
+},
+{
+"answer": "Everyone's Hero",
+"value": 5982,
+"source": "Everyone's_Hero"
+},
+{
+"answer": "Maquia: When the Promised Flower Blooms",
+"value": 8446,
+"source": "Maquia:_When_the_Promised_Flower_Blooms"
+},
+{
+"answer": "Entergalactic",
+"value": null,
+"source": null
+},
+{
+"answer": "The Monkey King",
+"value": 7771,
+"source": "The_Monkey_King_(2023_film)"
+},
+{
+"answer": "Space Chimps",
+"value": 5873,
+"source": "Space_Chimps"
+},
+{
+"answer": "Bon Voyage, Charlie Brown",
+"value": 2953,
+"source": "Bon_Voyage,_Charlie_Brown_(and_Don't_Come_Back!!)"
+},
+{
+"answer": "Rainbow Brite and the Star Stealer",
+"value": 1881,
+"source": "Rainbow_Brite_and_the_Star_Stealer"
+},
+{
+"answer": "Twice Upon a Time",
+"value": 3313,
+"source": "Twice_Upon_a_Time_(1983_film)"
+},
+{
+"answer": "Race for Your Life, Charlie Brown",
+"value": 2359,
+"source": "Race_for_Your_Life,_Charlie_Brown"
+},
+{
+"answer": "The Pirates Who Don't Do Anything",
+"value": 4116,
+"source": "The_Pirates_Who_Don't_Do_Anything:_A_VeggieTales_Movie"
+},
+{
+"answer": "Appleseed",
+"value": 4745,
+"source": "Appleseed_(2004_film)"
+},
+{
+"answer": "Starchaser: The Legend of Orin",
+"value": 2107,
+"source": "Starchaser:_The_Legend_of_Orin"
+},
+{
+"answer": "The Man Called Flintstone",
+"value": 2182,
+"source": "The_Man_Called_Flintstone"
+},
+{
+"answer": "Hey There, It's Yogi Bear!",
+"value": 1988,
+"source": "Hey_There,_It's_Yogi_Bear!"
+},
+{
+"answer": "The Spine of Night",
+"value": 4099,
+"source": "The_Spine_of_Night"
+},
+{
+"answer": "Mr. Bug Goes to Town",
+"value": 2169,
+"source": "Mr._Bug_Goes_to_Town"
+},
+{
+"answer": "The Nutcracker Prince",
+"value": 2758,
+"source": "The_Nutcracker_Prince"
+},
+{
+"answer": "Inu-Oh",
+"value": 6803,
+"source": "Inu-Oh"
+},
+{
+"answer": "The Queen's Corgi",
+"value": 4845,
+"source": "The_Queen's_Corgi"
+},
+{
+"answer": "The Trumpet of the Swan",
+"value": 2842,
+"source": "The_Trumpet_of_the_Swan_(film)"
+},
+{
+"answer": "Gobots: Battle of the Rock Lords",
+"value": 2124,
+"source": "GoBots:_Battle_of_the_Rock_Lords"
+},
+{
+"answer": "Sammy's Adventures",
+"value": null,
+"source": null
+},
+{
+"answer": "Arctic Dogs",
+"value": 4787,
+"source": "Arctic_Dogs"
+},
+{
+"answer": "Josee, the Tiger and the Fish",
+"value": 6610,
+"source": "Josee,_the_Tiger_and_the_Fish_(2020_film)"
+},
+{
+"answer": "Mary and the Witch's Flower",
+"value": 6853,
+"source": "Mary_and_the_Witch's_Flower"
+},
+{
+"answer": "Sgt. Stubby: An American Hero",
+"value": 4501,
+"source": "Sgt._Stubby:_An_American_Hero"
+},
+{
+"answer": "Delgo",
+"value": 4100,
+"source": "Delgo"
+},
+{
+"answer": "Freddie as F.R.O.7",
+"value": 2016,
+"source": "Freddie_as_F.R.O.7"
+},
+{
+"answer": "The Mouse and His Child",
+"value": 1163,
+"source": "The_Mouse_and_His_Child_(film)"
+},
+{
+"answer": "Pound Puppies and the Legend of Big Paw",
+"value": 1586,
+"source": "Pound_Puppies_and_the_Legend_of_Big_Paw"
+},
+{
+"answer": "White Snake",
+"value": 4725,
+"source": "White_Snake_(film)"
+},
+{
+"answer": "Trouble",
+"value": 4155,
+"source": "Trouble_(2019_film)"
+},
+{
+"answer": "BraveStarr: The Movie",
+"value": 976,
+"source": "BraveStarr:_The_Movie"
+},
+{
+"answer": "The Magic Voyage",
+"value": 1371,
+"source": "The_Magic_Voyage"
+},
+{
+"answer": "Roadside Romeo",
+"value": 3473,
+"source": "Roadside_Romeo"
+},
+{
+"answer": "Tad, the Lost Explorer",
+"value": 3522,
+"source": "Tad,_The_Lost_Explorer"
+},
+{
+"answer": "Battle for Terra",
+"value": 3087,
+"source": "Battle_for_Terra"
+},
+{
+"answer": "Khumba",
+"value": 3233,
+"source": "Khumba"
+},
+{
+"answer": "Chico and Rita",
+"value": 1706,
+"source": "Chico_and_Rita"
+},
+{
+"answer": "Ride Your Wave",
+"value": 4588,
+"source": "Ride_Your_Wave"
+},
+{
+"answer": "The Son of Bigfoot",
+"value": 3248,
+"source": "The_Son_of_Bigfoot"
+},
+{
+"answer": "Zambezia",
+"value": 2280,
+"source": "Adventures_in_Zambezia"
+},
+{
+"answer": "The Colors Within",
+"value": 3999,
+"source": "The_Colors_Within"
+},
+{
+"answer": "Sky Blue",
+"value": 1121,
+"source": "Sky_Blue_(film)"
+},
+{
+"answer": "Monster Family",
+"value": 2460,
+"source": "Monster_Family"
+},
+{
+"answer": "Big Fish & Begonia",
+"value": 3021,
+"source": "Big_Fish_&_Begonia"
+},
+{
+"answer": "Monkey King: Hero Is Back",
+"value": 3018,
+"source": "Monkey_King:_Hero_Is_Back"
+},
+{
+"answer": "Justin and the Knights of Valour",
+"value": 1779,
+"source": "Justin_and_the_Knights_of_Valour"
+},
+{
+"answer": "Penguin Highway",
+"value": 3604,
+"source": "Penguin_Highway"
+},
+{
+"answer": "Maya the Bee Movie",
+"value": 2269,
+"source": "Maya_the_Bee_(film)"
+},
+{
+"answer": "I Am What I Am",
+"value": 2615,
+"source": "I_Am_What_I_Am_(2021_film)"
+},
+{
+"answer": "Ooops! Noah Is Gone...",
+"value": 1967,
+"source": "Ooops!_Noah_Is_Gone..."
+},
+{
+"answer": "Capture the Flag",
+"value": 820,
+"source": "Capture_the_Flag_(film)"
+},
+{
+"answer": "Niko & the Way to the Stars",
+"value": 1236,
+"source": "The_Flight_Before_Christmas_(2008_film)"
+},
+{
+"answer": "Luis and the Aliens",
+"value": 961,
+"source": "Luis_and_the_Aliens"
+},
+{
+"answer": "Leafie, a Hen into the Wild",
+"value": 1915,
+"source": "Leafie,_A_Hen_into_the_Wild"
+},
+{
+"answer": "Moomins on the Riviera",
+"value": 1089,
+"source": "Moomins_on_the_Riviera"
+},
+{
+"answer": "Lu Over the Wall",
+"value": 1767,
+"source": "Lu_Over_the_Wall"
+},
+{
+"answer": "Okko's Inn",
+"value": 910,
+"source": "Okko's_Inn"
+}
+]
+}

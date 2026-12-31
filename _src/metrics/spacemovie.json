@@ -1,0 +1,1871 @@
+{
+"question": "Name a movie about outer space or aliens",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Interstellar",
+"value": 314429,
+"source": "Interstellar_(film)"
+},
+{
+"answer": "Star Wars",
+"value": 128191,
+"source": "Star_Wars_(film)"
+},
+{
+"answer": "Avatar",
+"value": 129052,
+"source": "Avatar_(2009_film)"
+},
+{
+"answer": "The Martian",
+"value": 140468,
+"source": "The_Martian_(film)"
+},
+{
+"answer": "Alien",
+"value": 107861,
+"source": "Alien_(film)"
+},
+{
+"answer": "Dune",
+"value": 234938,
+"source": "Dune_(2021_film)"
+},
+{
+"answer": "2001: A Space Odyssey",
+"value": 132584,
+"source": "2001:_A_Space_Odyssey"
+},
+{
+"answer": "Arrival",
+"value": 123984,
+"source": "Arrival_(film)"
+},
+{
+"answer": "E.T. the Extra-Terrestrial",
+"value": 82107,
+"source": "E.T._the_Extra-Terrestrial"
+},
+{
+"answer": "Guardians of the Galaxy",
+"value": 74320,
+"source": "Guardians_of_the_Galaxy_(film)"
+},
+{
+"answer": "Independence Day",
+"value": 71049,
+"source": "Independence_Day_(1996_film)"
+},
+{
+"answer": "A Quiet Place",
+"value": 89307,
+"source": "A_Quiet_Place"
+},
+{
+"answer": "The Fifth Element",
+"value": 97074,
+"source": "The_Fifth_Element"
+},
+{
+"answer": "Prometheus",
+"value": 101675,
+"source": "Prometheus_(2012_film)"
+},
+{
+"answer": "Don't Look Up",
+"value": 93219,
+"source": "Don't_Look_Up"
+},
+{
+"answer": "WALL-E",
+"value": 61568,
+"source": "WALL-E"
+},
+{
+"answer": "Nope",
+"value": 87427,
+"source": "Nope_(film)"
+},
+{
+"answer": "Deep Impact",
+"value": 72388,
+"source": "Deep_Impact_(film)"
+},
+{
+"answer": "Predator",
+"value": 63602,
+"source": "Predator_(film)"
+},
+{
+"answer": "Passengers",
+"value": 78656,
+"source": "Passengers_(2016_film)"
+},
+{
+"answer": "Hidden Figures",
+"value": 71436,
+"source": "Hidden_Figures"
+},
+{
+"answer": "Rogue One",
+"value": 75733,
+"source": "Rogue_One"
+},
+{
+"answer": "Apollo 13",
+"value": 53852,
+"source": "Apollo_13_(film)"
+},
+{
+"answer": "Armageddon",
+"value": 56584,
+"source": "Armageddon_(1998_film)"
+},
+{
+"answer": "Men in Black",
+"value": 52206,
+"source": "Men_in_Black_(1997_film)"
+},
+{
+"answer": "Spaceballs",
+"value": 57407,
+"source": "Spaceballs"
+},
+{
+"answer": "War of the Worlds",
+"value": 57605,
+"source": "War_of_the_Worlds_(2005_film)"
+},
+{
+"answer": "Contact",
+"value": 61980,
+"source": "Contact_(1997_American_film)"
+},
+{
+"answer": "Close Encounters of the Third Kind",
+"value": 55951,
+"source": "Close_Encounters_of_the_Third_Kind"
+},
+{
+"answer": "Starship Troopers",
+"value": 73886,
+"source": "Starship_Troopers_(film)"
+},
+{
+"answer": "Star Trek",
+"value": 48056,
+"source": "Star_Trek_(2009_film)"
+},
+{
+"answer": "Edge of Tomorrow",
+"value": 71377,
+"source": "Edge_of_Tomorrow"
+},
+{
+"answer": "Total Recall",
+"value": 57422,
+"source": "Total_Recall_(1990_film)"
+},
+{
+"answer": "Project Hail Mary",
+"value": 872257,
+"source": "Project_Hail_Mary_(film)"
+},
+{
+"answer": "Sunshine",
+"value": 76811,
+"source": "Sunshine_(2007_film)"
+},
+{
+"answer": "Event Horizon",
+"value": 74850,
+"source": "Event_Horizon_(film)"
+},
+{
+"answer": "The Thing",
+"value": 103123,
+"source": "The_Thing_(1982_film)"
+},
+{
+"answer": "Lilo & Stitch",
+"value": 53240,
+"source": "Lilo_&_Stitch_(2025_film)"
+},
+{
+"answer": "Mickey 17",
+"value": 134285,
+"source": "Mickey_17"
+},
+{
+"answer": "Signs",
+"value": 46520,
+"source": "Signs_(film)"
+},
+{
+"answer": "Space Jam",
+"value": 41396,
+"source": "Space_Jam"
+},
+{
+"answer": "Cloverfield",
+"value": 55180,
+"source": "Cloverfield"
+},
+{
+"answer": "Ad Astra",
+"value": 49084,
+"source": "Ad_Astra_(film)"
+},
+{
+"answer": "District 9",
+"value": 48767,
+"source": "District_9"
+},
+{
+"answer": "Mars Attacks!",
+"value": 43680,
+"source": "Mars_Attacks!"
+},
+{
+"answer": "Gravity",
+"value": 38756,
+"source": "Gravity_(2013_film)"
+},
+{
+"answer": "Dune: Part Two",
+"value": 189785,
+"source": "Dune:_Part_Two"
+},
+{
+"answer": "Oblivion",
+"value": 56198,
+"source": "Oblivion_(2013_film)"
+},
+{
+"answer": "First Man",
+"value": 40623,
+"source": "First_Man_(film)"
+},
+{
+"answer": "The Force Awakens",
+"value": 137748,
+"source": "Star_Wars:_The_Force_Awakens"
+},
+{
+"answer": "They Live",
+"value": 60749,
+"source": "They_Live"
+},
+{
+"answer": "Zathura",
+"value": 44278,
+"source": "Zathura:_A_Space_Adventure"
+},
+{
+"answer": "Planet of the Apes",
+"value": 36504,
+"source": "Planet_of_the_Apes_(1968_film)"
+},
+{
+"answer": "Lightyear",
+"value": 33675,
+"source": "Lightyear_(film)"
+},
+{
+"answer": "The Rise of Skywalker",
+"value": 100207,
+"source": "Star_Wars:_The_Rise_of_Skywalker"
+},
+{
+"answer": "Treasure Planet",
+"value": 41295,
+"source": "Treasure_Planet"
+},
+{
+"answer": "Captain Marvel",
+"value": 64440,
+"source": "Captain_Marvel_(film)"
+},
+{
+"answer": "John Carter",
+"value": 47430,
+"source": "John_Carter_(film)"
+},
+{
+"answer": "Avatar: Fire and Ash",
+"value": 232193,
+"source": "Avatar:_Fire_and_Ash"
+},
+{
+"answer": "Alien: Romulus",
+"value": 101526,
+"source": "Alien:_Romulus"
+},
+{
+"answer": "Galaxy Quest",
+"value": 32084,
+"source": "Galaxy_Quest"
+},
+{
+"answer": "The Abyss",
+"value": 48311,
+"source": "The_Abyss"
+},
+{
+"answer": "Thor: Ragnarok",
+"value": 56769,
+"source": "Thor:_Ragnarok"
+},
+{
+"answer": "The Phantom Menace",
+"value": 72449,
+"source": "Star_Wars:_Episode_I_–_The_Phantom_Menace"
+},
+{
+"answer": "Elio",
+"value": 50240,
+"source": "Elio_(film)"
+},
+{
+"answer": "Predator: Badlands",
+"value": 77016,
+"source": "Predator:_Badlands"
+},
+{
+"answer": "Life",
+"value": 38083,
+"source": "Life_(2017_film)"
+},
+{
+"answer": "The Last Jedi",
+"value": 66144,
+"source": "Star_Wars:_The_Last_Jedi"
+},
+{
+"answer": "Moonraker",
+"value": 38392,
+"source": "Moonraker_(film)"
+},
+{
+"answer": "Alien: Covenant",
+"value": 69605,
+"source": "Alien:_Covenant"
+},
+{
+"answer": "Moonfall",
+"value": 37493,
+"source": "Moonfall_(film)"
+},
+{
+"answer": "Super 8",
+"value": 32028,
+"source": "Super_8_(2011_film)"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 3",
+"value": 83061,
+"source": "Guardians_of_the_Galaxy_Vol._3"
+},
+{
+"answer": "Invasion of the Body Snatchers",
+"value": 41932,
+"source": "Invasion_of_the_Body_Snatchers_(1978_film)"
+},
+{
+"answer": "Avatar: The Way of Water",
+"value": 81336,
+"source": "Avatar:_The_Way_of_Water"
+},
+{
+"answer": "Battleship",
+"value": 36442,
+"source": "Battleship_(film)"
+},
+{
+"answer": "Moon",
+"value": 31499,
+"source": "Moon_(2009_film)"
+},
+{
+"answer": "A Quiet Place: Day One",
+"value": 63580,
+"source": "A_Quiet_Place:_Day_One"
+},
+{
+"answer": "Valerian and the City of a Thousand Planets",
+"value": 33507,
+"source": "Valerian_and_the_City_of_a_Thousand_Planets"
+},
+{
+"answer": "The Right Stuff",
+"value": 24450,
+"source": "The_Right_Stuff_(film)"
+},
+{
+"answer": "Jupiter Ascending",
+"value": 33181,
+"source": "Jupiter_Ascending"
+},
+{
+"answer": "A Quiet Place Part II",
+"value": 63214,
+"source": "A_Quiet_Place_Part_II"
+},
+{
+"answer": "Serenity",
+"value": 42295,
+"source": "Serenity_(2019_film)"
+},
+{
+"answer": "Elysium",
+"value": 31668,
+"source": "Elysium_(film)"
+},
+{
+"answer": "Revenge of the Sith",
+"value": 49588,
+"source": "Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+},
+{
+"answer": "Cowboys & Aliens",
+"value": 33291,
+"source": "Cowboys_&_Aliens"
+},
+{
+"answer": "Solaris",
+"value": 30100,
+"source": "Solaris_(1972_film)"
+},
+{
+"answer": "Home",
+"value": 27435,
+"source": "Home_(2015_film)"
+},
+{
+"answer": "Chicken Little",
+"value": 27333,
+"source": "Chicken_Little_(2005_film)"
+},
+{
+"answer": "The Iron Giant",
+"value": 38445,
+"source": "The_Iron_Giant"
+},
+{
+"answer": "The Day the Earth Stood Still",
+"value": 35399,
+"source": "The_Day_the_Earth_Stood_Still_(2008_film)"
+},
+{
+"answer": "Monsters vs. Aliens",
+"value": 24575,
+"source": "Monsters_vs._Aliens"
+},
+{
+"answer": "Attack of the Clones",
+"value": 43004,
+"source": "Star_Wars:_Episode_II_–_Attack_of_the_Clones"
+},
+{
+"answer": "Paul",
+"value": 22744,
+"source": "Paul_(2011_film)"
+},
+{
+"answer": "RocketMan",
+"value": 39714,
+"source": "Rocketman_(film)"
+},
+{
+"answer": "Alien 3",
+"value": 42307,
+"source": "Alien_3"
+},
+{
+"answer": "Ender's Game",
+"value": 20307,
+"source": "Ender's_Game_(film)"
+},
+{
+"answer": "Cocoon",
+"value": 25491,
+"source": "Cocoon_(film)"
+},
+{
+"answer": "Prey",
+"value": 40441,
+"source": "Prey_(2022_film)"
+},
+{
+"answer": "Alien Resurrection",
+"value": 36479,
+"source": "Alien_Resurrection"
+},
+{
+"answer": "Flash Gordon",
+"value": 22272,
+"source": "Flash_Gordon_(film)"
+},
+{
+"answer": "Pitch Black",
+"value": 29183,
+"source": "Pitch_Black_(film)"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 2",
+"value": 39892,
+"source": "Guardians_of_the_Galaxy_Vol._2"
+},
+{
+"answer": "Forbidden Planet",
+"value": 23571,
+"source": "Forbidden_Planet"
+},
+{
+"answer": "Species",
+"value": 21947,
+"source": "Species_(film)"
+},
+{
+"answer": "Annihilation",
+"value": 89393,
+"source": "Annihilation_(film)"
+},
+{
+"answer": "Titan A.E.",
+"value": 22790,
+"source": "Titan_A.E."
+},
+{
+"answer": "Flight of the Navigator",
+"value": 17860,
+"source": "Flight_of_the_Navigator"
+},
+{
+"answer": "Predators",
+"value": 34090,
+"source": "Predators_(2010_film)"
+},
+{
+"answer": "Pixels",
+"value": 29238,
+"source": "Pixels_(2015_film)"
+},
+{
+"answer": "Green Lantern",
+"value": 24988,
+"source": "Green_Lantern_(film)"
+},
+{
+"answer": "Barbarella",
+"value": 21747,
+"source": "Barbarella_(film)"
+},
+{
+"answer": "Independence Day: Resurgence",
+"value": 33579,
+"source": "Independence_Day:_Resurgence"
+},
+{
+"answer": "Coneheads",
+"value": 19294,
+"source": "Coneheads_(film)"
+},
+{
+"answer": "Star Trek Beyond",
+"value": 36474,
+"source": "Star_Trek_Beyond"
+},
+{
+"answer": "Star Trek Into Darkness",
+"value": 36327,
+"source": "Star_Trek_Into_Darkness"
+},
+{
+"answer": "Alien vs. Predator",
+"value": 30817,
+"source": "Alien_vs._Predator_(film)"
+},
+{
+"answer": "Space Cowboys",
+"value": 15176,
+"source": "Space_Cowboys"
+},
+{
+"answer": "October Sky",
+"value": 23387,
+"source": "October_Sky"
+},
+{
+"answer": "Men in Black 3",
+"value": 31362,
+"source": "Men_in_Black_3"
+},
+{
+"answer": "Superman",
+"value": 196607,
+"source": "Superman_(2025_film)"
+},
+{
+"answer": "Fly Me to the Moon",
+"value": 21760,
+"source": "Fly_Me_to_the_Moon_(2024_film)"
+},
+{
+"answer": "Starman",
+"value": 16554,
+"source": "Starman_(1984_film)"
+},
+{
+"answer": "Avengers: Endgame",
+"value": 315476,
+"source": "Avengers:_Endgame"
+},
+{
+"answer": "Men in Black II",
+"value": 27930,
+"source": "Men_in_Black_II"
+},
+{
+"answer": "Evolution",
+"value": 21687,
+"source": "Evolution_(2001_film)"
+},
+{
+"answer": "Megamind",
+"value": 33230,
+"source": "Megamind"
+},
+{
+"answer": "Pandorum",
+"value": 19669,
+"source": "Pandorum"
+},
+{
+"answer": "Apollo 13: Survival",
+"value": null,
+"source": null
+},
+{
+"answer": "The Fantastic Four: First Steps",
+"value": 192738,
+"source": "The_Fantastic_Four:_First_Steps"
+},
+{
+"answer": "Lifeforce",
+"value": 21176,
+"source": "Lifeforce_(film)"
+},
+{
+"answer": "The Last Starfighter",
+"value": 14719,
+"source": "The_Last_Starfighter"
+},
+{
+"answer": "The Avengers",
+"value": 115579,
+"source": "The_Avengers_(2012_film)"
+},
+{
+"answer": "Under the Skin",
+"value": 52925,
+"source": "Under_the_Skin_(2013_film)"
+},
+{
+"answer": "Men in Black: International",
+"value": 26381,
+"source": "Men_in_Black:_International"
+},
+{
+"answer": "2010: The Year We Make Contact",
+"value": 24944,
+"source": "2010:_The_Year_We_Make_Contact"
+},
+{
+"answer": "Avengers: Infinity War",
+"value": 107170,
+"source": "Avengers:_Infinity_War"
+},
+{
+"answer": "The Marvels",
+"value": 102056,
+"source": "The_Marvels"
+},
+{
+"answer": "The Super Mario Galaxy Movie",
+"value": 268950,
+"source": "The_Super_Mario_Galaxy_Movie"
+},
+{
+"answer": "10 Cloverfield Lane",
+"value": 48913,
+"source": "10_Cloverfield_Lane"
+},
+{
+"answer": "Star Trek II: The Wrath of Khan",
+"value": 27856,
+"source": "Star_Trek_II:_The_Wrath_of_Khan"
+},
+{
+"answer": "Predator 2",
+"value": 22163,
+"source": "Predator_2"
+},
+{
+"answer": "Thor: Love and Thunder",
+"value": 92883,
+"source": "Thor:_Love_and_Thunder"
+},
+{
+"answer": "Space Jam: A New Legacy",
+"value": 29452,
+"source": "Space_Jam:_A_New_Legacy"
+},
+{
+"answer": "Enemy Mine",
+"value": 13162,
+"source": "Enemy_Mine_(film)"
+},
+{
+"answer": "Star Trek: The Motion Picture",
+"value": 25318,
+"source": "Star_Trek:_The_Motion_Picture"
+},
+{
+"answer": "Eternals",
+"value": 92774,
+"source": "Eternals_(film)"
+},
+{
+"answer": "Silent Running",
+"value": 14118,
+"source": "Silent_Running"
+},
+{
+"answer": "Aliens vs. Predator: Requiem",
+"value": 20894,
+"source": "Aliens_vs._Predator:_Requiem"
+},
+{
+"answer": "Explorers",
+"value": 11168,
+"source": "Explorers_(film)"
+},
+{
+"answer": "Batteries Not Included",
+"value": 11114,
+"source": "Batteries_Not_Included"
+},
+{
+"answer": "Man of Steel",
+"value": 68125,
+"source": "Man_of_Steel_(film)"
+},
+{
+"answer": "The Cloverfield Paradox",
+"value": 40281,
+"source": "The_Cloverfield_Paradox"
+},
+{
+"answer": "Mac and Me",
+"value": 11981,
+"source": "Mac_and_Me"
+},
+{
+"answer": "The Invasion",
+"value": 25566,
+"source": "The_Invasion_(film)"
+},
+{
+"answer": "Dark Star",
+"value": 15600,
+"source": "Dark_Star_(film)"
+},
+{
+"answer": "The World's End",
+"value": 37466,
+"source": "The_World's_End_(film)"
+},
+{
+"answer": "Star Trek: Nemesis",
+"value": 21532,
+"source": "Star_Trek:_Nemesis"
+},
+{
+"answer": "Thor",
+"value": 56262,
+"source": "Thor_(film)"
+},
+{
+"answer": "SpaceCamp",
+"value": 7433,
+"source": "SpaceCamp"
+},
+{
+"answer": "Star Trek: First Contact",
+"value": 20503,
+"source": "Star_Trek:_First_Contact"
+},
+{
+"answer": "Star Trek VI: The Undiscovered Country",
+"value": 20182,
+"source": "Star_Trek_VI:_The_Undiscovered_Country"
+},
+{
+"answer": "Earth Girls Are Easy",
+"value": 10360,
+"source": "Earth_Girls_Are_Easy"
+},
+{
+"answer": "No One Will Save You",
+"value": 37238,
+"source": "No_One_Will_Save_You"
+},
+{
+"answer": "Transformers",
+"value": 59486,
+"source": "Transformers_(film)"
+},
+{
+"answer": "The Faculty",
+"value": 38420,
+"source": "The_Faculty"
+},
+{
+"answer": "Star Trek IV: The Voyage Home",
+"value": 19641,
+"source": "Star_Trek_IV:_The_Voyage_Home"
+},
+{
+"answer": "The Midnight Sky",
+"value": 11566,
+"source": "The_Midnight_Sky"
+},
+{
+"answer": "High Life",
+"value": 29223,
+"source": "High_Life_(2018_film)"
+},
+{
+"answer": "Star Trek Generations",
+"value": 19526,
+"source": "Star_Trek_Generations"
+},
+{
+"answer": "Venom: The Last Dance",
+"value": 53109,
+"source": "Venom:_The_Last_Dance"
+},
+{
+"answer": "Jimmy Neutron: Boy Genius",
+"value": 18654,
+"source": "Jimmy_Neutron:_Boy_Genius"
+},
+{
+"answer": "Star Trek III: The Search for Spock",
+"value": 16482,
+"source": "Star_Trek_III:_The_Search_for_Spock"
+},
+{
+"answer": "Transformers: The Last Knight",
+"value": 50630,
+"source": "Transformers:_The_Last_Knight"
+},
+{
+"answer": "A Trip to the Moon",
+"value": 20506,
+"source": "A_Trip_to_the_Moon"
+},
+{
+"answer": "Apollo 18",
+"value": 9397,
+"source": "Apollo_18_(film)"
+},
+{
+"answer": "Transformers: Age of Extinction",
+"value": 49012,
+"source": "Transformers:_Age_of_Extinction"
+},
+{
+"answer": "Solo",
+"value": 8269,
+"source": "Solo_(2017_film)"
+},
+{
+"answer": "Knowing",
+"value": 30511,
+"source": "Knowing_(film)"
+},
+{
+"answer": "Star Trek V: The Final Frontier",
+"value": 15228,
+"source": "Star_Trek_V:_The_Final_Frontier"
+},
+{
+"answer": "Europa Report",
+"value": 8819,
+"source": "Europa_Report"
+},
+{
+"answer": "Fire in the Sky",
+"value": 29445,
+"source": "Fire_in_the_Sky"
+},
+{
+"answer": "Thor: The Dark World",
+"value": 40823,
+"source": "Thor:_The_Dark_World"
+},
+{
+"answer": "Doom",
+"value": 21453,
+"source": "Doom_(film)"
+},
+{
+"answer": "Transformers One",
+"value": 47201,
+"source": "Transformers_One"
+},
+{
+"answer": "Transformers: Dark of the Moon",
+"value": 43713,
+"source": "Transformers:_Dark_of_the_Moon"
+},
+{
+"answer": "Bumblebee",
+"value": 46261,
+"source": "Bumblebee_(film)"
+},
+{
+"answer": "Rebel Moon",
+"value": 46675,
+"source": "Rebel_Moon"
+},
+{
+"answer": "Battlefield Earth",
+"value": 20983,
+"source": "Battlefield_Earth_(film)"
+},
+{
+"answer": "Slither",
+"value": 29344,
+"source": "Slither_(2006_film)"
+},
+{
+"answer": "Rebel Moon – Part Two: The Scargiver",
+"value": 46675,
+"source": "Rebel_Moon"
+},
+{
+"answer": "The Blob",
+"value": 17299,
+"source": "The_Blob_(1988_film)"
+},
+{
+"answer": "Star Trek: Insurrection",
+"value": 13507,
+"source": "Star_Trek:_Insurrection"
+},
+{
+"answer": "Venom",
+"value": 40117,
+"source": "Venom_(2018_film)"
+},
+{
+"answer": "The Thing from Another World",
+"value": 15962,
+"source": "The_Thing_from_Another_World"
+},
+{
+"answer": "Stowaway",
+"value": 7870,
+"source": "Stowaway_(2021_film)"
+},
+{
+"answer": "Plan 9 from Outer Space",
+"value": 16566,
+"source": "Plan_9_from_Outer_Space"
+},
+{
+"answer": "Outland",
+"value": 8366,
+"source": "Outland_(film)"
+},
+{
+"answer": "Planet 51",
+"value": 12935,
+"source": "Planet_51"
+},
+{
+"answer": "Transformers: Revenge of the Fallen",
+"value": 39442,
+"source": "Transformers:_Revenge_of_the_Fallen"
+},
+{
+"answer": "Ghosts of Mars",
+"value": 18304,
+"source": "Ghosts_of_Mars"
+},
+{
+"answer": "Spaceman",
+"value": 19709,
+"source": "Spaceman_(2024_film)"
+},
+{
+"answer": "Aniara",
+"value": 18817,
+"source": "Aniara_(film)"
+},
+{
+"answer": "Countdown",
+"value": 16048,
+"source": "Countdown_(2019_film)"
+},
+{
+"answer": "My Favorite Martian",
+"value": 5474,
+"source": "My_Favorite_Martian_(film)"
+},
+{
+"answer": "Lost in Space",
+"value": 17221,
+"source": "Lost_in_Space_(film)"
+},
+{
+"answer": "The Black Hole",
+"value": 12883,
+"source": "The_Black_Hole_(1979_film)"
+},
+{
+"answer": "Muppets from Space",
+"value": 7058,
+"source": "Muppets_from_Space"
+},
+{
+"answer": "Mars Needs Moms",
+"value": 11281,
+"source": "Mars_Needs_Moms"
+},
+{
+"answer": "Over the Moon",
+"value": 10951,
+"source": "Over_the_Moon_(2020_film)"
+},
+{
+"answer": "Stargate",
+"value": 40500,
+"source": "Stargate_(film)"
+},
+{
+"answer": "The Wandering Earth",
+"value": 17008,
+"source": "The_Wandering_Earth"
+},
+{
+"answer": "Mission to Mars",
+"value": 13711,
+"source": "Mission_to_Mars"
+},
+{
+"answer": "The Tomorrow War",
+"value": 35579,
+"source": "The_Tomorrow_War"
+},
+{
+"answer": "The Hitchhiker's Guide to the Galaxy",
+"value": 22577,
+"source": "The_Hitchhiker's_Guide_to_the_Galaxy_(film)"
+},
+{
+"answer": "Geostorm",
+"value": 16507,
+"source": "Geostorm"
+},
+{
+"answer": "Howard the Duck",
+"value": 21291,
+"source": "Howard_the_Duck_(film)"
+},
+{
+"answer": "Color Out of Space",
+"value": 17910,
+"source": "Color_Out_of_Space_(film)"
+},
+{
+"answer": "The Fourth Kind",
+"value": 18331,
+"source": "The_Fourth_Kind"
+},
+{
+"answer": "Fantastic Four: Rise of the Silver Surfer",
+"value": 29241,
+"source": "Fantastic_Four:_Rise_of_the_Silver_Surfer"
+},
+{
+"answer": "In the Shadow of the Moon",
+"value": 11982,
+"source": "In_the_Shadow_of_the_Moon_(2019_film)"
+},
+{
+"answer": "Alien Nation",
+"value": 6028,
+"source": "Alien_Nation_(film)"
+},
+{
+"answer": "Space Sweepers",
+"value": 4128,
+"source": "Space_Sweepers"
+},
+{
+"answer": "Dude, Where's My Car?",
+"value": 19872,
+"source": "Dude,_Where's_My_Car?"
+},
+{
+"answer": "Killer Klowns from Outer Space",
+"value": 17576,
+"source": "Killer_Klowns_from_Outer_Space"
+},
+{
+"answer": "The Man Who Fell to Earth",
+"value": 17932,
+"source": "The_Man_Who_Fell_to_Earth"
+},
+{
+"answer": "Battle: Los Angeles",
+"value": 13423,
+"source": "Battle:_Los_Angeles"
+},
+{
+"answer": "Capricorn One",
+"value": 9795,
+"source": "Capricorn_One"
+},
+{
+"answer": "The 5th Wave",
+"value": 28960,
+"source": "The_5th_Wave_(film)"
+},
+{
+"answer": "Power Rangers",
+"value": 25725,
+"source": "Power_Rangers_(film)"
+},
+{
+"answer": "The Host",
+"value": 27813,
+"source": "The_Host_(2006_film)"
+},
+{
+"answer": "Voyagers",
+"value": 10516,
+"source": "Voyagers_(film)"
+},
+{
+"answer": "Species II",
+"value": 7774,
+"source": "Species_II"
+},
+{
+"answer": "Escape from Planet Earth",
+"value": 6684,
+"source": "Escape_from_Planet_Earth"
+},
+{
+"answer": "The Transformers: The Movie",
+"value": 22324,
+"source": "The_Transformers:_The_Movie"
+},
+{
+"answer": "It Came from Outer Space",
+"value": 7307,
+"source": "It_Came_from_Outer_Space"
+},
+{
+"answer": "The Wandering Earth 2",
+"value": 10172,
+"source": "The_Wandering_Earth_2"
+},
+{
+"answer": "I.S.S.",
+"value": 9614,
+"source": "I.S.S._(film)"
+},
+{
+"answer": "Battle Beyond the Stars",
+"value": 6680,
+"source": "Battle_Beyond_the_Stars"
+},
+{
+"answer": "Attack the Block",
+"value": 10382,
+"source": "Attack_the_Block"
+},
+{
+"answer": "Space Chimps",
+"value": 5873,
+"source": "Space_Chimps"
+},
+{
+"answer": "Slingshot",
+"value": 9545,
+"source": "Slingshot_(2024_film)"
+},
+{
+"answer": "The Vast of Night",
+"value": 10713,
+"source": "The_Vast_of_Night"
+},
+{
+"answer": "Skyline",
+"value": 9791,
+"source": "Skyline_(2010_film)"
+},
+{
+"answer": "Heavy Metal",
+"value": 31884,
+"source": "Heavy_Metal_(film)"
+},
+{
+"answer": "Superman II",
+"value": 17418,
+"source": "Superman_II"
+},
+{
+"answer": "Invaders from Mars",
+"value": 6372,
+"source": "Invaders_from_Mars_(1986_film)"
+},
+{
+"answer": "Red Planet",
+"value": 7376,
+"source": "Red_Planet_(film)"
+},
+{
+"answer": "The Space Between Us",
+"value": 8690,
+"source": "The_Space_Between_Us_(film)"
+},
+{
+"answer": "Lucy in the Sky",
+"value": 8133,
+"source": "Lucy_in_the_Sky"
+},
+{
+"answer": "Cocoon: The Return",
+"value": 4631,
+"source": "Cocoon:_The_Return"
+},
+{
+"answer": "Supernova",
+"value": 7283,
+"source": "Supernova_(2000_film)"
+},
+{
+"answer": "Critters",
+"value": 10281,
+"source": "Critters_(film)"
+},
+{
+"answer": "I Am Number Four",
+"value": 19760,
+"source": "I_Am_Number_Four_(film)"
+},
+{
+"answer": "Race to Witch Mountain",
+"value": 13265,
+"source": "Race_to_Witch_Mountain"
+},
+{
+"answer": "Iron Sky",
+"value": 12226,
+"source": "Iron_Sky"
+},
+{
+"answer": "Dark Skies",
+"value": 8783,
+"source": "Dark_Skies_(2013_film)"
+},
+{
+"answer": "When Worlds Collide",
+"value": 4522,
+"source": "When_Worlds_Collide_(1951_film)"
+},
+{
+"answer": "This Island Earth",
+"value": 4079,
+"source": "This_Island_Earth"
+},
+{
+"answer": "Bad Taste",
+"value": 9899,
+"source": "Bad_Taste"
+},
+{
+"answer": "The Forgotten",
+"value": 8565,
+"source": "The_Forgotten_(2004_film)"
+},
+{
+"answer": "My Stepmother Is an Alien",
+"value": 9259,
+"source": "My_Stepmother_Is_an_Alien"
+},
+{
+"answer": "Marooned",
+"value": 4210,
+"source": "Marooned_(1969_film)"
+},
+{
+"answer": "The Adventures of Pluto Nash",
+"value": 9719,
+"source": "The_Adventures_of_Pluto_Nash"
+},
+{
+"answer": "Wing Commander",
+"value": 5332,
+"source": "Wing_Commander_(film)"
+},
+{
+"answer": "After Earth",
+"value": 29721,
+"source": "After_Earth"
+},
+{
+"answer": "The Dish",
+"value": 4204,
+"source": "The_Dish"
+},
+{
+"answer": "Earth vs. the Flying Saucers",
+"value": 3212,
+"source": "Earth_vs._the_Flying_Saucers"
+},
+{
+"answer": "The Hidden",
+"value": 8254,
+"source": "The_Hidden_(1987_film)"
+},
+{
+"answer": "Extinction",
+"value": 14900,
+"source": "Extinction_(2015_film)"
+},
+{
+"answer": "Zenon: Girl of the 21st Century",
+"value": 9608,
+"source": "Zenon:_Girl_of_the_21st_Century_(film)"
+},
+{
+"answer": "Destination Moon",
+"value": 3216,
+"source": "Destination_Moon_(film)"
+},
+{
+"answer": "Buck Rogers in the 25th Century",
+"value": 2256,
+"source": "Buck_Rogers_in_the_25th_Century_(film)"
+},
+{
+"answer": "Escape to Witch Mountain",
+"value": 9342,
+"source": "Escape_to_Witch_Mountain_(1975_film)"
+},
+{
+"answer": "65",
+"value": 25882,
+"source": "65_(film)"
+},
+{
+"answer": "Monsters",
+"value": 14714,
+"source": "Monsters_(2010_film)"
+},
+{
+"answer": "Apollo 11",
+"value": 3331,
+"source": "Apollo_11_(2019_film)"
+},
+{
+"answer": "First Men in the Moon",
+"value": 3094,
+"source": "First_Men_in_the_Moon_(1964_film)"
+},
+{
+"answer": "Robinson Crusoe on Mars",
+"value": 2526,
+"source": "Robinson_Crusoe_on_Mars"
+},
+{
+"answer": "K-pax",
+"value": 14363,
+"source": "K-PAX"
+},
+{
+"answer": "Proxima",
+"value": 3713,
+"source": "Proxima_(film)"
+},
+{
+"answer": "Communion",
+"value": 5780,
+"source": "Communion_(1989_film)"
+},
+{
+"answer": "For All Mankind",
+"value": 2436,
+"source": "For_All_Mankind_(film)"
+},
+{
+"answer": "The Darkest Hour",
+"value": 11477,
+"source": "The_Darkest_Hour_(film)"
+},
+{
+"answer": "Fantastic Planet",
+"value": 16636,
+"source": "Fantastic_Planet"
+},
+{
+"answer": "Night of the Creeps",
+"value": 5642,
+"source": "Night_of_the_Creeps"
+},
+{
+"answer": "Krull",
+"value": 12310,
+"source": "Krull_(film)"
+},
+{
+"answer": "Aliens in the Attic",
+"value": 7279,
+"source": "Aliens_in_the_Attic"
+},
+{
+"answer": "I Come in Peace",
+"value": 5081,
+"source": "I_Come_in_Peace"
+},
+{
+"answer": "Village of the Damned",
+"value": 14897,
+"source": "Village_of_the_Damned_(1995_film)"
+},
+{
+"answer": "Interstella 5555",
+"value": 15792,
+"source": "Interstella_5555:_The_5tory_of_the_5ecret_5tar_5ystem"
+},
+{
+"answer": "The Last Days on Mars",
+"value": 2828,
+"source": "The_Last_Days_on_Mars"
+},
+{
+"answer": "Chaos Walking",
+"value": 19747,
+"source": "Chaos_Walking_(film)"
+},
+{
+"answer": "Critters 2",
+"value": 3818,
+"source": "Critters_2:_The_Main_Course"
+},
+{
+"answer": "The Astronaut's Wife",
+"value": 9631,
+"source": "The_Astronaut's_Wife"
+},
+{
+"answer": "Leroy & Stitch",
+"value": 6064,
+"source": "Leroy_&_Stitch"
+},
+{
+"answer": "The Brother from Another Planet",
+"value": 3788,
+"source": "The_Brother_from_Another_Planet"
+},
+{
+"answer": "Captive State",
+"value": 9069,
+"source": "Captive_State"
+},
+{
+"answer": "Suburban Commando",
+"value": 4128,
+"source": "Suburban_Commando"
+},
+{
+"answer": "Approaching the Unknown",
+"value": 1851,
+"source": "Approaching_the_Unknown"
+},
+{
+"answer": "Redline",
+"value": 13207,
+"source": "Redline_(2009_film)"
+},
+{
+"answer": "Salyut 7",
+"value": 1460,
+"source": "Salyut_7_(film)"
+},
+{
+"answer": "Beyond Skyline",
+"value": 7606,
+"source": "Beyond_Skyline"
+},
+{
+"answer": "Stitch! the Movie",
+"value": 5295,
+"source": "Stitch!_The_Movie"
+},
+{
+"answer": "What Planet Are You From?",
+"value": 3678,
+"source": "What_Planet_Are_You_From?"
+},
+{
+"answer": "The Last Man on the Moon",
+"value": 12953,
+"source": "Gene_Cernan"
+},
+{
+"answer": "The Little Prince",
+"value": 11010,
+"source": "The_Little_Prince_(2015_film)"
+},
+{
+"answer": "Midnight Special",
+"value": 7514,
+"source": "Midnight_Special_(film)"
+},
+{
+"answer": "The Cat from Outer Space",
+"value": 3704,
+"source": "The_Cat_from_Outer_Space"
+},
+{
+"answer": "Mom and Dad Save the World",
+"value": 2601,
+"source": "Mom_and_Dad_Save_the_World"
+},
+{
+"answer": "Spaced Invaders",
+"value": 2509,
+"source": "Spaced_Invaders"
+},
+{
+"answer": "Return from Witch Mountain",
+"value": 3443,
+"source": "Return_from_Witch_Mountain"
+},
+{
+"answer": "Spacewalk",
+"value": 12001,
+"source": "Extravehicular_activity"
+},
+{
+"answer": "Rim of the World",
+"value": 7005,
+"source": "Rim_of_the_World"
+},
+{
+"answer": "Earth to Echo",
+"value": 3355,
+"source": "Earth_to_Echo"
+},
+{
+"answer": "Stargate: The Ark of Truth",
+"value": 7215,
+"source": "Stargate:_The_Ark_of_Truth"
+},
+{
+"answer": "Stargate: Continuum",
+"value": 7210,
+"source": "Stargate:_Continuum"
+},
+{
+"answer": "Can of Worms",
+"value": 2411,
+"source": "Can_of_Worms_(film)"
+},
+{
+"answer": "Cargo",
+"value": 10946,
+"source": "Cargo_(2017_film)"
+},
+{
+"answer": "A Grand Day Out",
+"value": 9243,
+"source": "A_Grand_Day_Out"
+},
+{
+"answer": "Space Station 76",
+"value": 2058,
+"source": "Space_Station_76"
+},
+{
+"answer": "Stepsister from Planet Weird",
+"value": 2060,
+"source": "Stepsister_from_Planet_Weird"
+},
+{
+"answer": "Oxygen",
+"value": 10837,
+"source": "Oxygen_(2021_film)"
+},
+{
+"answer": "Kin",
+"value": 5692,
+"source": "Kin_(film)"
+},
+{
+"answer": "Cowboy Bebop: The Movie",
+"value": 8306,
+"source": "Cowboy_Bebop:_The_Movie"
+},
+{
+"answer": "Morons from Outer Space",
+"value": 1329,
+"source": "Morons_from_Outer_Space"
+},
+{
+"answer": "Space Dogs",
+"value": 8691,
+"source": "Soviet_space_dogs"
+},
+{
+"answer": "The Quatermass Xperiment",
+"value": 7383,
+"source": "The_Quatermass_Xperiment"
+},
+{
+"answer": "A Shaun the Sheep Movie: Farmageddon",
+"value": 8293,
+"source": "A_Shaun_the_Sheep_Movie:_Farmageddon"
+},
+{
+"answer": "Buzz Lightyear of Star Command: The Adventure Begins",
+"value": 8596,
+"source": "Buzz_Lightyear_of_Star_Command:_The_Adventure_Begins"
+},
+{
+"answer": "Galaxy of Terror",
+"value": 5972,
+"source": "Galaxy_of_Terror"
+},
+{
+"answer": "Rocket Man",
+"value": 645,
+"source": "Rocket_Man"
+},
+{
+"answer": "Monsters: Dark Continent",
+"value": 3769,
+"source": "Monsters:_Dark_Continent"
+},
+{
+"answer": "Saturn 3",
+"value": 4872,
+"source": "Saturn_3"
+},
+{
+"answer": "Starcrash",
+"value": 4594,
+"source": "Starcrash"
+},
+{
+"answer": "Prospect",
+"value": 8161,
+"source": "Prospect_(film)"
+},
+{
+"answer": "Ratchet & Clank",
+"value": 7009,
+"source": "Ratchet_&_Clank_(film)"
+},
+{
+"answer": "The Jetsons: The Movie",
+"value": 6751,
+"source": "Jetsons:_The_Movie"
+},
+{
+"answer": "Quatermass and the Pit",
+"value": 5688,
+"source": "Quatermass_and_the_Pit_(film)"
+},
+{
+"answer": "The Astronaut Farmer",
+"value": 3649,
+"source": "The_Astronaut_Farmer"
+},
+{
+"answer": "Planet of the Vampires",
+"value": 4171,
+"source": "Planet_of_the_Vampires"
+},
+{
+"answer": "Apollo 10 1/2",
+"value": 6235,
+"source": "Apollo_10½:_A_Space_Age_Childhood"
+},
+{
+"answer": "Moonshot",
+"value": 6247,
+"source": "Moonshot_(2022_film)"
+},
+{
+"answer": "Spacehunter: Adventures in the Forbidden Zone",
+"value": 3068,
+"source": "Spacehunter:_Adventures_in_the_Forbidden_Zone"
+},
+{
+"answer": "Forbidden World",
+"value": 3283,
+"source": "Forbidden_World"
+},
+{
+"answer": "Occupation",
+"value": 1422,
+"source": "Occupation_(2018_film)"
+},
+{
+"answer": "Sputnik",
+"value": 6210,
+"source": "Sputnik_(film)"
+},
+{
+"answer": "Galaxina",
+"value": 2822,
+"source": "Galaxina"
+},
+{
+"answer": "Pokemon the Movie: Destiny Deoxys",
+"value": 4495,
+"source": "Pokémon:_Destiny_Deoxys"
+},
+{
+"answer": "Santa Claus Conquers the Martians",
+"value": 2314,
+"source": "Santa_Claus_Conquers_the_Martians"
+},
+{
+"answer": "Breach",
+"value": 5665,
+"source": "Breach_(2007_film)"
+},
+{
+"answer": "It! The Terror from Beyond Space",
+"value": 2128,
+"source": "It!_The_Terror_from_Beyond_Space"
+},
+{
+"answer": "Queen of Outer Space",
+"value": 1462,
+"source": "Queen_of_Outer_Space"
+},
+{
+"answer": "Message from Space",
+"value": 1339,
+"source": "Message_from_Space"
+},
+{
+"answer": "The Angry Red Planet",
+"value": 1643,
+"source": "The_Angry_Red_Planet"
+},
+{
+"answer": "Space Battleship Yamato",
+"value": 2370,
+"source": "Space_Battleship_Yamato_(2010_film)"
+},
+{
+"answer": "Teenagers from Outer Space",
+"value": 1989,
+"source": "Teenagers_from_Outer_Space_(film)"
+},
+{
+"answer": "I Married a Monster from Outer Space",
+"value": 1766,
+"source": "I_Married_a_Monster_from_Outer_Space"
+},
+{
+"answer": "Lockout",
+"value": 4436,
+"source": "Lockout_(film)"
+},
+{
+"answer": "Galaxy Express 999",
+"value": 2340,
+"source": "Galaxy_Express_999_(film)"
+},
+{
+"answer": "Ice Pirates",
+"value": 35,
+"source": "Ice_Pirates"
+},
+{
+"answer": "The Man from Planet X",
+"value": 1378,
+"source": "The_Man_from_Planet_X"
+},
+{
+"answer": "Abbott and Costello Go to Mars",
+"value": 939,
+"source": "Abbott_and_Costello_Go_to_Mars"
+},
+{
+"answer": "Cat-Women of the Moon",
+"value": 1406,
+"source": "Cat-Women_of_the_Moon"
+},
+{
+"answer": "Invasion of the Saucer Men",
+"value": 1088,
+"source": "Invasion_of_the_Saucer_Men"
+},
+{
+"answer": "Cosmic Sin",
+"value": 3206,
+"source": "Cosmic_Sin"
+},
+{
+"answer": "The Challenge",
+"value": 1829,
+"source": "The_Challenge_(2023_film)"
+},
+{
+"answer": "Pinocchio in Outer Space",
+"value": 901,
+"source": "Pinocchio_in_Outer_Space"
+},
+{
+"answer": "Good Night Oppy",
+"value": 1121,
+"source": "Good_Night_Oppy"
+},
+{
+"answer": "Ikarie XB-1",
+"value": 1561,
+"source": "Ikarie_XB-1"
+},
+{
+"answer": "The Farthest",
+"value": 1298,
+"source": "The_Farthest"
+},
+{
+"answer": "Return to Space",
+"value": 1068,
+"source": "Return_to_Space"
+},
+{
+"answer": "Gagarin: First in Space",
+"value": 330,
+"source": "Gagarin:_First_in_Space"
+}
+]
+}

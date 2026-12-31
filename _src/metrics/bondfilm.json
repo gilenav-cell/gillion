@@ -1,0 +1,136 @@
+{
+"question": "Name a James Bond movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Casino Royale",
+"value": 120163,
+"source": "Casino_Royale_(2006_film)"
+},
+{
+"answer": "Skyfall",
+"value": 115660,
+"source": "Skyfall"
+},
+{
+"answer": "No Time to Die",
+"value": 184799,
+"source": "No_Time_to_Die"
+},
+{
+"answer": "Spectre",
+"value": 97364,
+"source": "Spectre_(2015_film)"
+},
+{
+"answer": "GoldenEye",
+"value": 71754,
+"source": "GoldenEye"
+},
+{
+"answer": "Quantum of Solace",
+"value": 87843,
+"source": "Quantum_of_Solace"
+},
+{
+"answer": "Die Another Day",
+"value": 65035,
+"source": "Die_Another_Day"
+},
+{
+"answer": "Dr. No",
+"value": 43680,
+"source": "Dr._No_(film)"
+},
+{
+"answer": "Goldfinger",
+"value": 38952,
+"source": "Goldfinger_(film)"
+},
+{
+"answer": "The World Is Not Enough",
+"value": 50914,
+"source": "The_World_Is_Not_Enough"
+},
+{
+"answer": "Tomorrow Never Dies",
+"value": 45016,
+"source": "Tomorrow_Never_Dies"
+},
+{
+"answer": "Octopussy",
+"value": 48739,
+"source": "Octopussy"
+},
+{
+"answer": "The Spy Who Loved Me",
+"value": 44282,
+"source": "The_Spy_Who_Loved_Me_(film)"
+},
+{
+"answer": "Never Say Never Again",
+"value": 63686,
+"source": "Never_Say_Never_Again"
+},
+{
+"answer": "For Your Eyes Only",
+"value": 43112,
+"source": "For_Your_Eyes_Only_(film)"
+},
+{
+"answer": "Moonraker",
+"value": 38392,
+"source": "Moonraker_(film)"
+},
+{
+"answer": "From Russia with Love",
+"value": 31776,
+"source": "From_Russia_with_Love_(film)"
+},
+{
+"answer": "Live and Let Die",
+"value": 33812,
+"source": "Live_and_Let_Die_(film)"
+},
+{
+"answer": "Licence to Kill",
+"value": 42810,
+"source": "Licence_to_Kill"
+},
+{
+"answer": "The Man with the Golden Gun",
+"value": 39587,
+"source": "The_Man_with_the_Golden_Gun_(film)"
+},
+{
+"answer": "Thunderball",
+"value": 29309,
+"source": "Thunderball_(film)"
+},
+{
+"answer": "A View to a Kill",
+"value": 37311,
+"source": "A_View_to_a_Kill"
+},
+{
+"answer": "Diamonds Are Forever",
+"value": 28825,
+"source": "Diamonds_Are_Forever_(film)"
+},
+{
+"answer": "You Only Live Twice",
+"value": 33417,
+"source": "You_Only_Live_Twice_(film)"
+},
+{
+"answer": "On Her Majesty's Secret Service",
+"value": 37171,
+"source": "On_Her_Majesty's_Secret_Service_(film)"
+},
+{
+"answer": "The Living Daylights",
+"value": 34259,
+"source": "The_Living_Daylights"
+}
+]
+}

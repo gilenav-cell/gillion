@@ -1,0 +1,1196 @@
+{
+"question": "Name a dinosaur (famous prehistoric reptiles count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "T. rex",
+"value": 88669,
+"source": "Tyrannosaurus"
+},
+{
+"answer": "Velociraptor",
+"value": 37644,
+"source": "Velociraptor"
+},
+{
+"answer": "Pterodactyl",
+"value": 39619,
+"source": "Pterosaur"
+},
+{
+"answer": "Triceratops",
+"value": 32510,
+"source": "Triceratops"
+},
+{
+"answer": "Spinosaurus",
+"value": 40012,
+"source": "Spinosaurus"
+},
+{
+"answer": "Stegosaurus",
+"value": 29872,
+"source": "Stegosaurus"
+},
+{
+"answer": "Allosaurus",
+"value": 37662,
+"source": "Allosaurus"
+},
+{
+"answer": "Ankylosaurus",
+"value": 22251,
+"source": "Ankylosaurus"
+},
+{
+"answer": "Brachiosaurus",
+"value": 21593,
+"source": "Brachiosaurus"
+},
+{
+"answer": "Brontosaurus",
+"value": 19162,
+"source": "Brontosaurus"
+},
+{
+"answer": "Dilophosaurus",
+"value": 21824,
+"source": "Dilophosaurus"
+},
+{
+"answer": "Quetzalcoatlus",
+"value": 35711,
+"source": "Quetzalcoatlus"
+},
+{
+"answer": "Mosasaurus",
+"value": 24676,
+"source": "Mosasaurus"
+},
+{
+"answer": "Giganotosaurus",
+"value": 23888,
+"source": "Giganotosaurus"
+},
+{
+"answer": "Archaeopteryx",
+"value": 27348,
+"source": "Archaeopteryx"
+},
+{
+"answer": "Parasaurolophus",
+"value": 19037,
+"source": "Parasaurolophus"
+},
+{
+"answer": "Dimetrodon",
+"value": 19951,
+"source": "Dimetrodon"
+},
+{
+"answer": "Diplodocus",
+"value": 15907,
+"source": "Diplodocus"
+},
+{
+"answer": "Apatosaurus",
+"value": 12081,
+"source": "Apatosaurus"
+},
+{
+"answer": "Iguanodon",
+"value": 13653,
+"source": "Iguanodon"
+},
+{
+"answer": "Carnotaurus",
+"value": 18894,
+"source": "Carnotaurus"
+},
+{
+"answer": "Therizinosaurus",
+"value": 19404,
+"source": "Therizinosaurus"
+},
+{
+"answer": "Pachycephalosaurus",
+"value": 17955,
+"source": "Pachycephalosaurus"
+},
+{
+"answer": "Deinonychus",
+"value": 20516,
+"source": "Deinonychus"
+},
+{
+"answer": "Utahraptor",
+"value": 18018,
+"source": "Utahraptor"
+},
+{
+"answer": "Argentinosaurus",
+"value": 18513,
+"source": "Argentinosaurus"
+},
+{
+"answer": "Indominus rex",
+"value": 9081,
+"source": "Dinosaurs_in_Jurassic_Park"
+},
+{
+"answer": "Pteranodon",
+"value": 16614,
+"source": "Pteranodon"
+},
+{
+"answer": "Megalosaurus",
+"value": 12152,
+"source": "Megalosaurus"
+},
+{
+"answer": "Baryonyx",
+"value": 9964,
+"source": "Baryonyx"
+},
+{
+"answer": "Troodon",
+"value": 8517,
+"source": "Troodon"
+},
+{
+"answer": "Compsognathus",
+"value": 9010,
+"source": "Compsognathus"
+},
+{
+"answer": "Microraptor",
+"value": 8238,
+"source": "Microraptor"
+},
+{
+"answer": "Albertosaurus",
+"value": 6986,
+"source": "Albertosaurus"
+},
+{
+"answer": "Ceratosaurus",
+"value": 10009,
+"source": "Ceratosaurus"
+},
+{
+"answer": "Indoraptor",
+"value": 9081,
+"source": "Dinosaurs_in_Jurassic_Park"
+},
+{
+"answer": "Styracosaurus",
+"value": 7152,
+"source": "Styracosaurus"
+},
+{
+"answer": "Tarbosaurus",
+"value": 8776,
+"source": "Tarbosaurus"
+},
+{
+"answer": "Liopleurodon",
+"value": 7911,
+"source": "Liopleurodon"
+},
+{
+"answer": "Plesiosaurus",
+"value": 7172,
+"source": "Plesiosaurus"
+},
+{
+"answer": "Acrocanthosaurus",
+"value": 8821,
+"source": "Acrocanthosaurus"
+},
+{
+"answer": "Carcharodontosaurus",
+"value": 11344,
+"source": "Carcharodontosaurus"
+},
+{
+"answer": "Gallimimus",
+"value": 5486,
+"source": "Gallimimus"
+},
+{
+"answer": "Elasmosaurus",
+"value": 6337,
+"source": "Elasmosaurus"
+},
+{
+"answer": "Protoceratops",
+"value": 6164,
+"source": "Protoceratops"
+},
+{
+"answer": "Patagotitan",
+"value": 10960,
+"source": "Patagotitan"
+},
+{
+"answer": "Nanotyrannus",
+"value": 7763,
+"source": "Nanotyrannus"
+},
+{
+"answer": "Kronosaurus",
+"value": 5642,
+"source": "Kronosaurus"
+},
+{
+"answer": "Coelophysis",
+"value": 8715,
+"source": "Coelophysis"
+},
+{
+"answer": "Oviraptor",
+"value": 4900,
+"source": "Oviraptor"
+},
+{
+"answer": "Dracorex",
+"value": 17955,
+"source": "Pachycephalosaurus"
+},
+{
+"answer": "Gorgosaurus",
+"value": 5297,
+"source": "Gorgosaurus"
+},
+{
+"answer": "Herrerasaurus",
+"value": 7450,
+"source": "Herrerasaurus"
+},
+{
+"answer": "Ichthyosaurus",
+"value": 4816,
+"source": "Ichthyosaurus"
+},
+{
+"answer": "Deinocheirus",
+"value": 6307,
+"source": "Deinocheirus"
+},
+{
+"answer": "Suchomimus",
+"value": 6506,
+"source": "Suchomimus"
+},
+{
+"answer": "Titanosaurus",
+"value": 7653,
+"source": "Titanosaurus"
+},
+{
+"answer": "Edmontosaurus",
+"value": 8503,
+"source": "Edmontosaurus"
+},
+{
+"answer": "Rhamphorhynchus",
+"value": 4582,
+"source": "Rhamphorhynchus"
+},
+{
+"answer": "Deinosuchus",
+"value": 15766,
+"source": "Deinosuchus"
+},
+{
+"answer": "Alamosaurus",
+"value": 5028,
+"source": "Alamosaurus"
+},
+{
+"answer": "Dreadnoughtus",
+"value": 7065,
+"source": "Dreadnoughtus"
+},
+{
+"answer": "Yutyrannus",
+"value": 9338,
+"source": "Yutyrannus"
+},
+{
+"answer": "Sinosauropteryx",
+"value": 5376,
+"source": "Sinosauropteryx"
+},
+{
+"answer": "Daspletosaurus",
+"value": 4569,
+"source": "Daspletosaurus"
+},
+{
+"answer": "Nigersaurus",
+"value": 14540,
+"source": "Nigersaurus"
+},
+{
+"answer": "Dimorphodon",
+"value": 4016,
+"source": "Dimorphodon"
+},
+{
+"answer": "Sarcosuchus",
+"value": 8397,
+"source": "Sarcosuchus"
+},
+{
+"answer": "Plateosaurus",
+"value": 4921,
+"source": "Plateosaurus"
+},
+{
+"answer": "Sauroposeidon",
+"value": 5075,
+"source": "Sauroposeidon"
+},
+{
+"answer": "Psittacosaurus",
+"value": 6226,
+"source": "Psittacosaurus"
+},
+{
+"answer": "Eoraptor",
+"value": 3679,
+"source": "Eoraptor"
+},
+{
+"answer": "Amargasaurus",
+"value": 4825,
+"source": "Amargasaurus"
+},
+{
+"answer": "Maiasaura",
+"value": 5019,
+"source": "Maiasaura"
+},
+{
+"answer": "Mamenchisaurus",
+"value": 4467,
+"source": "Mamenchisaurus"
+},
+{
+"answer": "Camarasaurus",
+"value": 4245,
+"source": "Camarasaurus"
+},
+{
+"answer": "Dromaeosaurus",
+"value": 3864,
+"source": "Dromaeosaurus"
+},
+{
+"answer": "Tylosaurus",
+"value": 6441,
+"source": "Tylosaurus"
+},
+{
+"answer": "Giraffatitan",
+"value": 3623,
+"source": "Giraffatitan"
+},
+{
+"answer": "Majungasaurus",
+"value": 5424,
+"source": "Majungasaurus"
+},
+{
+"answer": "Ornithomimus",
+"value": 3587,
+"source": "Ornithomimus"
+},
+{
+"answer": "Supersaurus",
+"value": 3979,
+"source": "Supersaurus"
+},
+{
+"answer": "Barosaurus",
+"value": 2902,
+"source": "Barosaurus"
+},
+{
+"answer": "Gigantoraptor",
+"value": 3124,
+"source": "Gigantoraptor"
+},
+{
+"answer": "Hadrosaurus",
+"value": 4234,
+"source": "Hadrosaurus"
+},
+{
+"answer": "Struthiomimus",
+"value": 3215,
+"source": "Struthiomimus"
+},
+{
+"answer": "Cryolophosaurus",
+"value": 4572,
+"source": "Cryolophosaurus"
+},
+{
+"answer": "Kentrosaurus",
+"value": 3857,
+"source": "Kentrosaurus"
+},
+{
+"answer": "Pachyrhinosaurus",
+"value": 4213,
+"source": "Pachyrhinosaurus"
+},
+{
+"answer": "Torvosaurus",
+"value": 5877,
+"source": "Torvosaurus"
+},
+{
+"answer": "Tanystropheus",
+"value": 4536,
+"source": "Tanystropheus"
+},
+{
+"answer": "Mapusaurus",
+"value": 4241,
+"source": "Mapusaurus"
+},
+{
+"answer": "Torosaurus",
+"value": 3971,
+"source": "Torosaurus"
+},
+{
+"answer": "Postosuchus",
+"value": 4984,
+"source": "Postosuchus"
+},
+{
+"answer": "Saurolophus",
+"value": 4593,
+"source": "Saurolophus"
+},
+{
+"answer": "Irritator",
+"value": 6293,
+"source": "Irritator"
+},
+{
+"answer": "Corythosaurus",
+"value": 3325,
+"source": "Corythosaurus"
+},
+{
+"answer": "Zuul",
+"value": 2510,
+"source": "Zuul"
+},
+{
+"answer": "Lambeosaurus",
+"value": 2935,
+"source": "Lambeosaurus"
+},
+{
+"answer": "Saltasaurus",
+"value": 2043,
+"source": "Saltasaurus"
+},
+{
+"answer": "Borealopelta",
+"value": 9175,
+"source": "Borealopelta"
+},
+{
+"answer": "Anzu",
+"value": 6431,
+"source": "Anzû"
+},
+{
+"answer": "Tyrannotitan",
+"value": 4225,
+"source": "Tyrannotitan"
+},
+{
+"answer": "Euoplocephalus",
+"value": 2525,
+"source": "Euoplocephalus"
+},
+{
+"answer": "Chasmosaurus",
+"value": 2846,
+"source": "Chasmosaurus"
+},
+{
+"answer": "Centrosaurus",
+"value": 2754,
+"source": "Centrosaurus"
+},
+{
+"answer": "Hypsilophodon",
+"value": 3414,
+"source": "Hypsilophodon"
+},
+{
+"answer": "Rajasaurus",
+"value": 3876,
+"source": "Rajasaurus"
+},
+{
+"answer": "Ouranosaurus",
+"value": 2576,
+"source": "Ouranosaurus"
+},
+{
+"answer": "Pyroraptor",
+"value": 4476,
+"source": "Pyroraptor"
+},
+{
+"answer": "Shantungosaurus",
+"value": 3292,
+"source": "Shantungosaurus"
+},
+{
+"answer": "Concavenator",
+"value": 4019,
+"source": "Concavenator"
+},
+{
+"answer": "Megaraptor",
+"value": 3923,
+"source": "Megaraptor"
+},
+{
+"answer": "Stygimoloch",
+"value": 2543,
+"source": "Stygimoloch"
+},
+{
+"answer": "Saurophaganax",
+"value": 3640,
+"source": "Saurophaganax"
+},
+{
+"answer": "Austroraptor",
+"value": 4114,
+"source": "Austroraptor"
+},
+{
+"answer": "Anchiornis",
+"value": 4144,
+"source": "Anchiornis"
+},
+{
+"answer": "Australovenator",
+"value": 2984,
+"source": "Australovenator"
+},
+{
+"answer": "Pentaceratops",
+"value": 1988,
+"source": "Pentaceratops"
+},
+{
+"answer": "Dakotaraptor",
+"value": 3461,
+"source": "Dakotaraptor"
+},
+{
+"answer": "Yangchuanosaurus",
+"value": 2707,
+"source": "Yangchuanosaurus"
+},
+{
+"answer": "Dryosaurus",
+"value": 2280,
+"source": "Dryosaurus"
+},
+{
+"answer": "Barney",
+"value": 716,
+"source": "Barney"
+},
+{
+"answer": "Hatzegopteryx",
+"value": 9968,
+"source": "Hatzegopteryx"
+},
+{
+"answer": "Camptosaurus",
+"value": 2141,
+"source": "Camptosaurus"
+},
+{
+"answer": "Monolophosaurus",
+"value": 2402,
+"source": "Monolophosaurus"
+},
+{
+"answer": "Neovenator",
+"value": 2639,
+"source": "Neovenator"
+},
+{
+"answer": "Nodosaurus",
+"value": 1612,
+"source": "Nodosaurus"
+},
+{
+"answer": "Atrociraptor",
+"value": 2664,
+"source": "Atrociraptor"
+},
+{
+"answer": "Alioramus",
+"value": 3012,
+"source": "Alioramus"
+},
+{
+"answer": "Guanlong",
+"value": 2872,
+"source": "Guanlong"
+},
+{
+"answer": "Sinraptor",
+"value": 2243,
+"source": "Sinraptor"
+},
+{
+"answer": "Abelisaurus",
+"value": 2114,
+"source": "Abelisaurus"
+},
+{
+"answer": "Deltadromeus",
+"value": 2070,
+"source": "Deltadromeus"
+},
+{
+"answer": "Ichthyovenator",
+"value": 2126,
+"source": "Ichthyovenator"
+},
+{
+"answer": "Einiosaurus",
+"value": 1658,
+"source": "Einiosaurus"
+},
+{
+"answer": "Lythronax",
+"value": 2301,
+"source": "Lythronax"
+},
+{
+"answer": "Rugops",
+"value": 1758,
+"source": "Rugops"
+},
+{
+"answer": "Scelidosaurus",
+"value": 2607,
+"source": "Scelidosaurus"
+},
+{
+"answer": "Sinornithosaurus",
+"value": 2025,
+"source": "Sinornithosaurus"
+},
+{
+"answer": "Polacanthus",
+"value": 1418,
+"source": "Polacanthus"
+},
+{
+"answer": "Qianzhousaurus",
+"value": 2088,
+"source": "Qianzhousaurus"
+},
+{
+"answer": "Cetiosaurus",
+"value": 1527,
+"source": "Cetiosaurus"
+},
+{
+"answer": "Pliosaurus",
+"value": 6170,
+"source": "Pliosaurus"
+},
+{
+"answer": "Saurornitholestes",
+"value": 1728,
+"source": "Saurornitholestes"
+},
+{
+"answer": "Teratophoneus",
+"value": 1937,
+"source": "Teratophoneus"
+},
+{
+"answer": "Edmontonia",
+"value": 2367,
+"source": "Edmontonia"
+},
+{
+"answer": "Archelon",
+"value": 6256,
+"source": "Archelon"
+},
+{
+"answer": "Muttaburrasaurus",
+"value": 2827,
+"source": "Muttaburrasaurus"
+},
+{
+"answer": "Citipati",
+"value": 1859,
+"source": "Citipati"
+},
+{
+"answer": "Thescelosaurus",
+"value": 2646,
+"source": "Thescelosaurus"
+},
+{
+"answer": "Beipiaosaurus",
+"value": 1886,
+"source": "Beipiaosaurus"
+},
+{
+"answer": "Mononykus",
+"value": 1766,
+"source": "Mononykus"
+},
+{
+"answer": "Tenontosaurus",
+"value": 2513,
+"source": "Tenontosaurus"
+},
+{
+"answer": "Diabloceratops",
+"value": 2127,
+"source": "Diabloceratops"
+},
+{
+"answer": "Caudipteryx",
+"value": 1509,
+"source": "Caudipteryx"
+},
+{
+"answer": "Stegoceras",
+"value": 1963,
+"source": "Stegoceras"
+},
+{
+"answer": "Sinoceratops",
+"value": 1978,
+"source": "Sinoceratops"
+},
+{
+"answer": "Nothronychus",
+"value": 1566,
+"source": "Nothronychus"
+},
+{
+"answer": "Leaellynasaura",
+"value": 1856,
+"source": "Leaellynasaura"
+},
+{
+"answer": "Buitreraptor",
+"value": 1105,
+"source": "Buitreraptor"
+},
+{
+"answer": "Kosmoceratops",
+"value": 1710,
+"source": "Kosmoceratops"
+},
+{
+"answer": "Tupandactylus",
+"value": 2648,
+"source": "Tupandactylus"
+},
+{
+"answer": "Nasutoceratops",
+"value": 1704,
+"source": "Nasutoceratops"
+},
+{
+"answer": "Wuerhosaurus",
+"value": 1465,
+"source": "Wuerhosaurus"
+},
+{
+"answer": "Pinacosaurus",
+"value": 1539,
+"source": "Pinacosaurus"
+},
+{
+"answer": "Shonisaurus",
+"value": 2732,
+"source": "Shonisaurus"
+},
+{
+"answer": "Nothosaurus",
+"value": 2803,
+"source": "Nothosaurus"
+},
+{
+"answer": "Scutellosaurus",
+"value": 1291,
+"source": "Scutellosaurus"
+},
+{
+"answer": "Tuojiangosaurus",
+"value": 1301,
+"source": "Tuojiangosaurus"
+},
+{
+"answer": "Shunosaurus",
+"value": 1847,
+"source": "Shunosaurus"
+},
+{
+"answer": "Brachylophosaurus",
+"value": 1628,
+"source": "Brachylophosaurus"
+},
+{
+"answer": "Massospondylus",
+"value": 1719,
+"source": "Massospondylus"
+},
+{
+"answer": "Huayangosaurus",
+"value": 1184,
+"source": "Huayangosaurus"
+},
+{
+"answer": "Ornithocheirus",
+"value": 2172,
+"source": "Ornithocheirus"
+},
+{
+"answer": "Hypacrosaurus",
+"value": 1694,
+"source": "Hypacrosaurus"
+},
+{
+"answer": "Sauropelta",
+"value": 1272,
+"source": "Sauropelta"
+},
+{
+"answer": "Shuvuuia",
+"value": 1007,
+"source": "Shuvuuia"
+},
+{
+"answer": "Zuniceratops",
+"value": 1334,
+"source": "Zuniceratops"
+},
+{
+"answer": "Segnosaurus",
+"value": 1029,
+"source": "Segnosaurus"
+},
+{
+"answer": "Olorotitan",
+"value": 1573,
+"source": "Olorotitan"
+},
+{
+"answer": "Saichania",
+"value": 1269,
+"source": "Saichania"
+},
+{
+"answer": "Pelecanimimus",
+"value": 873,
+"source": "Pelecanimimus"
+},
+{
+"answer": "Ophthalmosaurus",
+"value": 2134,
+"source": "Ophthalmosaurus"
+},
+{
+"answer": "Vulcanodon",
+"value": 1629,
+"source": "Vulcanodon"
+},
+{
+"answer": "Leptoceratops",
+"value": 1263,
+"source": "Leptoceratops"
+},
+{
+"answer": "Nyctosaurus",
+"value": 2037,
+"source": "Nyctosaurus"
+},
+{
+"answer": "Charonosaurus",
+"value": 1538,
+"source": "Charonosaurus"
+},
+{
+"answer": "Dilong",
+"value": 700,
+"source": "Dilong"
+},
+{
+"answer": "Gryposaurus",
+"value": 1335,
+"source": "Gryposaurus"
+},
+{
+"answer": "Minmi",
+"value": 1041,
+"source": "Minmi"
+},
+{
+"answer": "Alvarezsaurus",
+"value": 752,
+"source": "Alvarezsaurus"
+},
+{
+"answer": "Erlikosaurus",
+"value": 787,
+"source": "Erlikosaurus"
+},
+{
+"answer": "Anchisaurus",
+"value": 1402,
+"source": "Anchisaurus"
+},
+{
+"answer": "Puertasaurus",
+"value": 1560,
+"source": "Puertasaurus"
+},
+{
+"answer": "Tsintaosaurus",
+"value": 1306,
+"source": "Tsintaosaurus"
+},
+{
+"answer": "Rapetosaurus",
+"value": 1552,
+"source": "Rapetosaurus"
+},
+{
+"answer": "Europasaurus",
+"value": 1412,
+"source": "Europasaurus"
+},
+{
+"answer": "Anhanguera",
+"value": 1708,
+"source": "Anhanguera"
+},
+{
+"answer": "Prognathodon",
+"value": 1921,
+"source": "Prognathodon"
+},
+{
+"answer": "Temnodontosaurus",
+"value": 1746,
+"source": "Temnodontosaurus"
+},
+{
+"answer": "Paralititan",
+"value": 1383,
+"source": "Paralititan"
+},
+{
+"answer": "Anchiceratops",
+"value": 972,
+"source": "Anchiceratops"
+},
+{
+"answer": "Globidens",
+"value": 1835,
+"source": "Globidens"
+},
+{
+"answer": "Thalassodromeus",
+"value": 1612,
+"source": "Thalassodromeus"
+},
+{
+"answer": "Arrhinoceratops",
+"value": 866,
+"source": "Arrhinoceratops"
+},
+{
+"answer": "Gastonia",
+"value": 184,
+"source": "Gastonia"
+},
+{
+"answer": "Desmatosuchus",
+"value": 1766,
+"source": "Desmatosuchus"
+},
+{
+"answer": "Medusaceratops",
+"value": 754,
+"source": "Medusaceratops"
+},
+{
+"answer": "Miragaia",
+"value": 133,
+"source": "Miragaia"
+},
+{
+"answer": "Isisaurus",
+"value": 1290,
+"source": "Isisaurus"
+},
+{
+"answer": "Futalognkosaurus",
+"value": 1191,
+"source": "Futalognkosaurus"
+},
+{
+"answer": "Bajadasaurus",
+"value": 1327,
+"source": "Bajadasaurus"
+},
+{
+"answer": "Kritosaurus",
+"value": 873,
+"source": "Kritosaurus"
+},
+{
+"answer": "Pterodaustro",
+"value": 1357,
+"source": "Pterodaustro"
+},
+{
+"answer": "Omeisaurus",
+"value": 990,
+"source": "Omeisaurus"
+},
+{
+"answer": "Brachytrachelopan",
+"value": 1183,
+"source": "Brachytrachelopan"
+},
+{
+"answer": "Opisthocoelicaudia",
+"value": 1054,
+"source": "Opisthocoelicaudia"
+},
+{
+"answer": "Rebbachisaurus",
+"value": 1078,
+"source": "Rebbachisaurus"
+},
+{
+"answer": "Jobaria",
+"value": 925,
+"source": "Jobaria"
+},
+{
+"answer": "Prosaurolophus",
+"value": 701,
+"source": "Prosaurolophus"
+},
+{
+"answer": "Nemegtosaurus",
+"value": 977,
+"source": "Nemegtosaurus"
+},
+{
+"answer": "Melanorosaurus",
+"value": 731,
+"source": "Melanorosaurus"
+},
+{
+"answer": "Riojasaurus",
+"value": 724,
+"source": "Riojasaurus"
+},
+{
+"answer": "Dicraeosaurus",
+"value": 963,
+"source": "Dicraeosaurus"
+},
+{
+"answer": "Dsungaripterus",
+"value": 944,
+"source": "Dsungaripterus"
+},
+{
+"answer": "Jeholopterus",
+"value": 991,
+"source": "Jeholopterus"
+},
+{
+"answer": "Brontomerus",
+"value": 421,
+"source": "Brontomerus"
+},
+{
+"answer": "Styxosaurus",
+"value": 1031,
+"source": "Styxosaurus"
+},
+{
+"answer": "Henodus",
+"value": 1010,
+"source": "Henodus"
+},
+{
+"answer": "Limaysaurus",
+"value": 680,
+"source": "Limaysaurus"
+},
+{
+"answer": "Haplocanthosaurus",
+"value": 699,
+"source": "Haplocanthosaurus"
+},
+{
+"answer": "Tapejara",
+"value": 174,
+"source": "Tapejara"
+},
+{
+"answer": "Platecarpus",
+"value": 850,
+"source": "Platecarpus"
+},
+{
+"answer": "Placodus",
+"value": 706,
+"source": "Placodus"
+},
+{
+"answer": "Rutiodon",
+"value": 783,
+"source": "Rutiodon"
+},
+{
+"answer": "Thalassomedon",
+"value": 570,
+"source": "Thalassomedon"
+},
+{
+"answer": "Clidastes",
+"value": 577,
+"source": "Clidastes"
+}
+]
+}

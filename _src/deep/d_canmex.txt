@@ -1,0 +1,253 @@
+Kanata
+Scarborough
+North York
+Etobicoke
+Pickering
+Ajax
+Whitby
+Newmarket
+Aurora
+Milton
+Brantford
+Sarnia
+Chatham
+Woodstock
+Orillia
+Collingwood
+Huntsville
+Parry Sound
+Owen Sound
+Cobourg
+Port Hope
+Orangeville
+Welland
+Fort Erie
+Grimsby
+Leamington
+Pembroke
+Kapuskasing
+Kirkland Lake
+Moosonee
+Dryden
+Sioux Lookout
+Longueuil
+Terrebonne
+Repentigny
+Saint-Jerome|st jerome
+Shawinigan
+Victoriaville
+Rouyn-Noranda|rouyn noranda
+Val-d'Or|val d'or|val dor
+Sept-Iles|sept iles
+Baie-Comeau|baie comeau
+Chicoutimi
+Magog
+Saint-Hyacinthe|st hyacinthe
+Joliette
+Thetford Mines
+Riviere-du-Loup|riviere du loup
+Perce
+Tadoussac
+Dartmouth
+Yarmouth
+Antigonish
+Wolfville
+Digby
+Glace Bay
+New Glasgow
+Amherst
+Baddeck
+Dieppe
+Edmundston
+Campbellton
+Sackville
+St. Andrews|saint andrews
+Mount Pearl
+Bonavista
+Twillingate
+Happy Valley-Goose Bay|goose bay
+Labrador City
+Steinbach
+Portage la Prairie
+Selkirk
+Dauphin
+The Pas
+Gimli
+Winkler
+Yorkton
+North Battleford
+Estevan
+Weyburn
+Humboldt
+Airdrie
+St. Albert|saint albert
+Sherwood Park
+Spruce Grove
+Leduc
+Okotoks
+Cochrane
+Camrose
+Fort Saskatchewan
+Wetaskiwin
+Brooks
+Cold Lake
+Hinton
+Peace River
+High River
+Vulcan
+Vegreville
+North Vancouver
+West Vancouver
+New Westminster
+Langley
+Delta
+Maple Ridge
+Port Coquitlam
+Port Moody
+White Rock
+Mission
+Hope
+Courtenay
+Campbell River
+Duncan
+Port Alberni
+Ucluelet
+Sidney
+Powell River
+Prince Rupert
+Terrace
+Kitimat
+Fort St. John|fort saint john
+Dawson Creek
+Quesnel
+Williams Lake
+Cranbrook
+Nelson
+Revelstoke
+Golden
+Trail
+Osoyoos
+Salmon Arm
+Kimberley
+Fernie
+Invermere
+Inuvik
+Tuktoyaktuk
+Hay River
+Fort Smith
+Rankin Inlet
+Cambridge Bay
+Alert
+Resolute
+Watson Lake
+Haines Junction
+Ecatepec
+Nezahualcoyotl|neza
+Naucalpan
+Zapopan
+Tlaquepaque
+Tonala
+Tlalnepantla
+Chimalhuacan
+San Nicolas de los Garza|san nicolas
+Guadalupe
+Apodaca
+San Pedro Garza Garcia|san pedro
+Santa Catarina
+Monclova
+Ciudad del Carmen
+Ciudad Madero
+Ciudad Valles
+Ciudad Guzman
+Delicias
+Parral|hidalgo del parral
+Cuauhtemoc
+Creel
+Gomez Palacio
+Lerdo
+Fresnillo
+Jerez
+Lagos de Moreno
+Tepatitlan
+Ajijic
+Chapala
+Puerto Morelos
+Akumal
+Mahahual
+Izamal
+Tizimin
+Ticul
+Champoton
+Tuxpan
+Poza Rica
+Papantla
+Minatitlan
+Boca del Rio
+Tlacotalpan
+Catemaco
+Coatepec
+Atlixco
+Zacatlan
+Cuetzalan
+Tulancingo
+Tula
+Real del Monte|mineral del monte
+Valle de Bravo
+Metepec
+Texcoco
+Tepoztlan
+Cuautla
+Iguala
+Chilpancingo
+Zitacuaro
+Lazaro Cardenas
+Apatzingan
+La Piedad
+Dolores Hidalgo
+San Juan del Rio
+Tequisquiapan
+Bernal
+San Juan de los Lagos
+Tepotzotlan
+Juchitan
+Salina Cruz
+Tehuantepec
+Mazunte
+Zipolite
+Tuxtepec
+Huajuapan
+Mitla
+San Juan Chamula|chamula
+Chiapa de Corzo
+Ocosingo
+San Jose del Cabo
+Mulege
+Santa Rosalia
+Guerrero Negro
+San Quintin
+San Luis Rio Colorado
+Caborca
+Cananea
+Alamos
+Bahia de Kino|kino bay
+El Fuerte
+Guasave
+Escuinapa
+Tecoman
+Barra de Navidad
+Melaque
+Bucerias
+Punta Mita
+Nuevo Vallarta
+San Pancho|san francisco nayarit
+Rincon de Guayabitos
+Real de Catorce
+Matehuala
+Rioverde
+Linares
+Montemorelos
+Sabinas
+Rio Bravo
+Tlaxiaco
+Xochimilco
+Coyoacan

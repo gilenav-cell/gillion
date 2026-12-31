@@ -1,0 +1,2386 @@
+{
+"question": "Name a city or town in Florida",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Miami",
+"value": 92633,
+"source": "Miami"
+},
+{
+"answer": "Orlando",
+"value": 48053,
+"source": "Orlando,_Florida"
+},
+{
+"answer": "Tampa",
+"value": 39724,
+"source": "Tampa,_Florida"
+},
+{
+"answer": "Jacksonville",
+"value": 59881,
+"source": "Jacksonville,_Florida"
+},
+{
+"answer": "Tallahassee",
+"value": 31651,
+"source": "Tallahassee,_Florida"
+},
+{
+"answer": "Fort Lauderdale",
+"value": 28833,
+"source": "Fort_Lauderdale,_Florida"
+},
+{
+"answer": "Key West",
+"value": 27141,
+"source": "Key_West"
+},
+{
+"answer": "St. Petersburg",
+"value": 26195,
+"source": "St._Petersburg,_Florida"
+},
+{
+"answer": "Pensacola",
+"value": 22132,
+"source": "Pensacola,_Florida"
+},
+{
+"answer": "Naples",
+"value": 15297,
+"source": "Naples,_Florida"
+},
+{
+"answer": "Sarasota",
+"value": 15634,
+"source": "Sarasota,_Florida"
+},
+{
+"answer": "Daytona Beach",
+"value": 13008,
+"source": "Daytona_Beach,_Florida"
+},
+{
+"answer": "Gainesville",
+"value": 17392,
+"source": "Gainesville,_Florida"
+},
+{
+"answer": "West Palm Beach",
+"value": 17489,
+"source": "West_Palm_Beach,_Florida"
+},
+{
+"answer": "Boca Raton",
+"value": 26016,
+"source": "Boca_Raton,_Florida"
+},
+{
+"answer": "Fort Myers",
+"value": 13473,
+"source": "Fort_Myers,_Florida"
+},
+{
+"answer": "St. Augustine",
+"value": 28129,
+"source": "St._Augustine,_Florida"
+},
+{
+"answer": "Clearwater",
+"value": 14289,
+"source": "Clearwater,_Florida"
+},
+{
+"answer": "Miami Beach",
+"value": 14739,
+"source": "Miami_Beach,_Florida"
+},
+{
+"answer": "Destin",
+"value": 10726,
+"source": "Destin,_Florida"
+},
+{
+"answer": "Ocala",
+"value": 12871,
+"source": "Ocala,_Florida"
+},
+{
+"answer": "Panama City",
+"value": 9075,
+"source": "Panama_City,_Florida"
+},
+{
+"answer": "Lakeland",
+"value": 11042,
+"source": "Lakeland,_Florida"
+},
+{
+"answer": "Kissimmee",
+"value": 8604,
+"source": "Kissimmee,_Florida"
+},
+{
+"answer": "Jupiter",
+"value": 11681,
+"source": "Jupiter,_Florida"
+},
+{
+"answer": "The Villages",
+"value": 33990,
+"source": "The_Villages,_Florida"
+},
+{
+"answer": "Hollywood",
+"value": 10865,
+"source": "Hollywood,_Florida"
+},
+{
+"answer": "Hialeah",
+"value": 10322,
+"source": "Hialeah,_Florida"
+},
+{
+"answer": "Melbourne",
+"value": 10101,
+"source": "Melbourne,_Florida"
+},
+{
+"answer": "Coral Gables",
+"value": 9829,
+"source": "Coral_Gables,_Florida"
+},
+{
+"answer": "Vero Beach",
+"value": 7434,
+"source": "Vero_Beach,_Florida"
+},
+{
+"answer": "Port St. Lucie",
+"value": 10538,
+"source": "Port_St._Lucie,_Florida"
+},
+{
+"answer": "Celebration",
+"value": 11552,
+"source": "Celebration,_Florida"
+},
+{
+"answer": "Cape Coral",
+"value": 16184,
+"source": "Cape_Coral,_Florida"
+},
+{
+"answer": "Marco Island",
+"value": 6244,
+"source": "Marco_Island,_Florida"
+},
+{
+"answer": "Bradenton",
+"value": 8731,
+"source": "Bradenton,_Florida"
+},
+{
+"answer": "Winter Park",
+"value": 6523,
+"source": "Winter_Park,_Florida"
+},
+{
+"answer": "Pompano Beach",
+"value": 8482,
+"source": "Pompano_Beach,_Florida"
+},
+{
+"answer": "Sanibel",
+"value": 5092,
+"source": "Sanibel,_Florida"
+},
+{
+"answer": "Deerfield Beach",
+"value": 6754,
+"source": "Deerfield_Beach,_Florida"
+},
+{
+"answer": "Delray Beach",
+"value": 6393,
+"source": "Delray_Beach,_Florida"
+},
+{
+"answer": "Tarpon Springs",
+"value": 5429,
+"source": "Tarpon_Springs,_Florida"
+},
+{
+"answer": "Homestead",
+"value": 6459,
+"source": "Homestead,_Florida"
+},
+{
+"answer": "Key Largo",
+"value": 3886,
+"source": "Key_Largo,_Florida"
+},
+{
+"answer": "Fort Pierce",
+"value": 5385,
+"source": "Fort_Pierce,_Florida"
+},
+{
+"answer": "DeLand",
+"value": 5926,
+"source": "DeLand,_Florida"
+},
+{
+"answer": "Stuart",
+"value": 5253,
+"source": "Stuart,_Florida"
+},
+{
+"answer": "Punta Gorda",
+"value": 4639,
+"source": "Punta_Gorda,_Florida"
+},
+{
+"answer": "Sebring",
+"value": 5319,
+"source": "Sebring,_Florida"
+},
+{
+"answer": "Lake Buena Vista",
+"value": 3762,
+"source": "Lake_Buena_Vista,_Florida"
+},
+{
+"answer": "Parkland",
+"value": 4739,
+"source": "Parkland,_Florida"
+},
+{
+"answer": "Miami Gardens",
+"value": 9795,
+"source": "Miami_Gardens,_Florida"
+},
+{
+"answer": "Plantation",
+"value": 7217,
+"source": "Plantation,_Florida"
+},
+{
+"answer": "Sunrise",
+"value": 7250,
+"source": "Sunrise,_Florida"
+},
+{
+"answer": "Lake City",
+"value": 4797,
+"source": "Lake_City,_Florida"
+},
+{
+"answer": "Davie",
+"value": 5682,
+"source": "Davie,_Florida"
+},
+{
+"answer": "Palm Beach Gardens",
+"value": 6657,
+"source": "Palm_Beach_Gardens,_Florida"
+},
+{
+"answer": "Palm Bay",
+"value": 4228,
+"source": "Palm_Bay,_Florida"
+},
+{
+"answer": "Port Charlotte",
+"value": 3529,
+"source": "Port_Charlotte,_Florida"
+},
+{
+"answer": "Ormond Beach",
+"value": 4390,
+"source": "Ormond_Beach,_Florida"
+},
+{
+"answer": "Cape Canaveral",
+"value": 2131,
+"source": "Cape_Canaveral,_Florida"
+},
+{
+"answer": "Apopka",
+"value": 5574,
+"source": "Apopka,_Florida"
+},
+{
+"answer": "Wesley Chapel",
+"value": 3242,
+"source": "Wesley_Chapel,_Florida"
+},
+{
+"answer": "Lake Worth",
+"value": 4194,
+"source": "Lake_Worth_Beach,_Florida"
+},
+{
+"answer": "Zephyrhills",
+"value": 3153,
+"source": "Zephyrhills,_Florida"
+},
+{
+"answer": "Belle Glade",
+"value": 3562,
+"source": "Belle_Glade,_Florida"
+},
+{
+"answer": "Islamorada",
+"value": 7953,
+"source": "Islamorada,_Florida"
+},
+{
+"answer": "Leesburg",
+"value": 3098,
+"source": "Leesburg,_Florida"
+},
+{
+"answer": "Plant City",
+"value": 6323,
+"source": "Plant_City,_Florida"
+},
+{
+"answer": "Anna Maria Island",
+"value": 9932,
+"source": "Anna_Maria_Island"
+},
+{
+"answer": "Winter Garden",
+"value": 4049,
+"source": "Winter_Garden,_Florida"
+},
+{
+"answer": "Coral Springs",
+"value": 6235,
+"source": "Coral_Springs,_Florida"
+},
+{
+"answer": "Altamonte Springs",
+"value": 3849,
+"source": "Altamonte_Springs,_Florida"
+},
+{
+"answer": "Bartow",
+"value": 4456,
+"source": "Bartow,_Florida"
+},
+{
+"answer": "Sanford",
+"value": 5185,
+"source": "Sanford,_Florida"
+},
+{
+"answer": "Lehigh Acres",
+"value": 2648,
+"source": "Lehigh_Acres,_Florida"
+},
+{
+"answer": "Spring Hill",
+"value": 3665,
+"source": "Spring_Hill,_Florida"
+},
+{
+"answer": "New Port Richey",
+"value": 3476,
+"source": "New_Port_Richey,_Florida"
+},
+{
+"answer": "Miramar",
+"value": 5926,
+"source": "Miramar,_Florida"
+},
+{
+"answer": "Brooksville",
+"value": 3523,
+"source": "Brooksville,_Florida"
+},
+{
+"answer": "Titusville",
+"value": 4508,
+"source": "Titusville,_Florida"
+},
+{
+"answer": "Palm Coast",
+"value": 4259,
+"source": "Palm_Coast,_Florida"
+},
+{
+"answer": "Apalachicola",
+"value": 4016,
+"source": "Apalachicola,_Florida"
+},
+{
+"answer": "Boynton Beach",
+"value": 5204,
+"source": "Boynton_Beach,_Florida"
+},
+{
+"answer": "Pembroke Pines",
+"value": 4998,
+"source": "Pembroke_Pines,_Florida"
+},
+{
+"answer": "Winter Haven",
+"value": 4751,
+"source": "Winter_Haven,_Florida"
+},
+{
+"answer": "Seaside",
+"value": 6490,
+"source": "Seaside,_Florida"
+},
+{
+"answer": "Fernandina Beach",
+"value": 3772,
+"source": "Fernandina_Beach,_Florida"
+},
+{
+"answer": "Siesta Key",
+"value": 4904,
+"source": "Siesta_Key,_Florida"
+},
+{
+"answer": "New Smyrna Beach",
+"value": 4863,
+"source": "New_Smyrna_Beach,_Florida"
+},
+{
+"answer": "Palm Harbor",
+"value": 2624,
+"source": "Palm_Harbor,_Florida"
+},
+{
+"answer": "Navarre",
+"value": 3004,
+"source": "Navarre,_Florida"
+},
+{
+"answer": "Dunedin",
+"value": 5538,
+"source": "Dunedin,_Florida"
+},
+{
+"answer": "Venice",
+"value": 3893,
+"source": "Venice,_Florida"
+},
+{
+"answer": "Immokalee",
+"value": 2132,
+"source": "Immokalee,_Florida"
+},
+{
+"answer": "Starke",
+"value": 2097,
+"source": "Starke,_Florida"
+},
+{
+"answer": "St. Cloud",
+"value": 2736,
+"source": "St._Cloud,_Florida"
+},
+{
+"answer": "Doral",
+"value": 5485,
+"source": "Doral,_Florida"
+},
+{
+"answer": "Weston",
+"value": 5341,
+"source": "Weston,_Florida"
+},
+{
+"answer": "Fort Walton Beach",
+"value": 3985,
+"source": "Fort_Walton_Beach,_Florida"
+},
+{
+"answer": "Everglades City",
+"value": 3868,
+"source": "Everglades_City,_Florida"
+},
+{
+"answer": "Oviedo",
+"value": 2475,
+"source": "Oviedo,_Florida"
+},
+{
+"answer": "Palatka",
+"value": 4129,
+"source": "Palatka,_Florida"
+},
+{
+"answer": "Largo",
+"value": 4547,
+"source": "Largo,_Florida"
+},
+{
+"answer": "Deltona",
+"value": 2869,
+"source": "Deltona,_Florida"
+},
+{
+"answer": "Kendall",
+"value": 2025,
+"source": "Kendall,_Florida"
+},
+{
+"answer": "Wellington",
+"value": 4715,
+"source": "Wellington,_Florida"
+},
+{
+"answer": "Marathon",
+"value": 2914,
+"source": "Marathon,_Florida"
+},
+{
+"answer": "Apollo Beach",
+"value": 2518,
+"source": "Apollo_Beach,_Florida"
+},
+{
+"answer": "Weeki Wachee",
+"value": 1601,
+"source": "Weeki_Wachee,_Florida"
+},
+{
+"answer": "Clermont",
+"value": 3674,
+"source": "Clermont,_Florida"
+},
+{
+"answer": "Haines City",
+"value": 2162,
+"source": "Haines_City,_Florida"
+},
+{
+"answer": "Coconut Grove",
+"value": 6647,
+"source": "Coconut_Grove"
+},
+{
+"answer": "Okeechobee",
+"value": 3475,
+"source": "Okeechobee,_Florida"
+},
+{
+"answer": "Riviera Beach",
+"value": 1869,
+"source": "Riviera_Beach,_Florida"
+},
+{
+"answer": "Jacksonville Beach",
+"value": 1466,
+"source": "Jacksonville_Beach,_Florida"
+},
+{
+"answer": "Brandon",
+"value": 3362,
+"source": "Brandon,_Florida"
+},
+{
+"answer": "Opa-locka",
+"value": 5081,
+"source": "Opa-locka,_Florida"
+},
+{
+"answer": "Mount Dora",
+"value": 2947,
+"source": "Mount_Dora,_Florida"
+},
+{
+"answer": "Aventura",
+"value": 3503,
+"source": "Aventura,_Florida"
+},
+{
+"answer": "Windermere",
+"value": 3803,
+"source": "Windermere,_Florida"
+},
+{
+"answer": "Merritt Island",
+"value": 5023,
+"source": "Merritt_Island,_Florida"
+},
+{
+"answer": "Cedar Key",
+"value": 2343,
+"source": "Cedar_Key,_Florida"
+},
+{
+"answer": "Estero",
+"value": 2850,
+"source": "Estero,_Florida"
+},
+{
+"answer": "Crystal River",
+"value": 2136,
+"source": "Crystal_River,_Florida"
+},
+{
+"answer": "Marianna",
+"value": 3184,
+"source": "Marianna,_Florida"
+},
+{
+"answer": "Bonita Springs",
+"value": 2590,
+"source": "Bonita_Springs,_Florida"
+},
+{
+"answer": "Little Havana",
+"value": 5638,
+"source": "Little_Havana"
+},
+{
+"answer": "Ave Maria",
+"value": 5556,
+"source": "Ave_Maria,_Florida"
+},
+{
+"answer": "Key Biscayne",
+"value": 2947,
+"source": "Key_Biscayne,_Florida"
+},
+{
+"answer": "North Port",
+"value": 3242,
+"source": "North_Port,_Florida"
+},
+{
+"answer": "Clewiston",
+"value": 2367,
+"source": "Clewiston,_Florida"
+},
+{
+"answer": "Bal Harbour",
+"value": 4994,
+"source": "Bal_Harbour,_Florida"
+},
+{
+"answer": "Crestview",
+"value": 2550,
+"source": "Crestview,_Florida"
+},
+{
+"answer": "Port St. Joe",
+"value": 2481,
+"source": "Port_St._Joe,_Florida"
+},
+{
+"answer": "Lutz",
+"value": 2237,
+"source": "Lutz,_Florida"
+},
+{
+"answer": "Hobe Sound",
+"value": 2649,
+"source": "Hobe_Sound,_Florida"
+},
+{
+"answer": "Eustis",
+"value": 2150,
+"source": "Eustis,_Florida"
+},
+{
+"answer": "Davenport",
+"value": 2965,
+"source": "Davenport,_Florida"
+},
+{
+"answer": "Live Oak",
+"value": 1962,
+"source": "Live_Oak,_Florida"
+},
+{
+"answer": "Rosemary Beach",
+"value": 3740,
+"source": "Rosemary_Beach,_Florida"
+},
+{
+"answer": "Land O' Lakes",
+"value": 3682,
+"source": "Land_O'_Lakes,_Florida"
+},
+{
+"answer": "Sunny Isles Beach",
+"value": 3662,
+"source": "Sunny_Isles_Beach,_Florida"
+},
+{
+"answer": "Sebastian",
+"value": 2466,
+"source": "Sebastian,_Florida"
+},
+{
+"answer": "Micanopy",
+"value": 3949,
+"source": "Micanopy,_Florida"
+},
+{
+"answer": "Homosassa",
+"value": 1875,
+"source": "Homosassa,_Florida"
+},
+{
+"answer": "Cocoa",
+"value": 2430,
+"source": "Cocoa,_Florida"
+},
+{
+"answer": "Bay Lake",
+"value": 3402,
+"source": "Bay_Lake,_Florida"
+},
+{
+"answer": "Florida City",
+"value": 3396,
+"source": "Florida_City,_Florida"
+},
+{
+"answer": "Gibsonton",
+"value": 3269,
+"source": "Gibsonton,_Florida"
+},
+{
+"answer": "Boca Grande",
+"value": 2483,
+"source": "Boca_Grande,_Florida"
+},
+{
+"answer": "Perry",
+"value": 3189,
+"source": "Perry,_Florida"
+},
+{
+"answer": "Sweetwater",
+"value": null,
+"source": null
+},
+{
+"answer": "Dade City",
+"value": 2842,
+"source": "Dade_City,_Florida"
+},
+{
+"answer": "Cassadaga",
+"value": 3043,
+"source": "Cassadaga,_Florida"
+},
+{
+"answer": "Lakewood Ranch",
+"value": 3029,
+"source": "Lakewood_Ranch,_Florida"
+},
+{
+"answer": "Jensen Beach",
+"value": 2068,
+"source": "Jensen_Beach,_Florida"
+},
+{
+"answer": "Jupiter Island",
+"value": 3006,
+"source": "Jupiter_Island,_Florida"
+},
+{
+"answer": "Mexico Beach",
+"value": 1757,
+"source": "Mexico_Beach,_Florida"
+},
+{
+"answer": "Inverness",
+"value": 2656,
+"source": "Inverness,_Florida"
+},
+{
+"answer": "Santa Rosa Beach",
+"value": 2982,
+"source": "Santa_Rosa_Beach,_Florida"
+},
+{
+"answer": "Arcadia",
+"value": 2318,
+"source": "Arcadia,_Florida"
+},
+{
+"answer": "Yulee",
+"value": 2971,
+"source": "Yulee,_Florida"
+},
+{
+"answer": "Quincy",
+"value": 1831,
+"source": "Quincy,_Florida"
+},
+{
+"answer": "Westchester",
+"value": 2888,
+"source": "Westchester,_Florida"
+},
+{
+"answer": "Rockledge",
+"value": 2020,
+"source": "Rockledge,_Florida"
+},
+{
+"answer": "Englewood",
+"value": 2081,
+"source": "Englewood,_Florida"
+},
+{
+"answer": "Lake Mary",
+"value": 2253,
+"source": "Lake_Mary,_Florida"
+},
+{
+"answer": "St. George Island",
+"value": 2737,
+"source": "St._George_Island_(Florida)"
+},
+{
+"answer": "Longwood",
+"value": 2278,
+"source": "Longwood,_Florida"
+},
+{
+"answer": "Ocoee",
+"value": 2160,
+"source": "Ocoee,_Florida"
+},
+{
+"answer": "Captiva",
+"value": 1395,
+"source": "Captiva,_Florida"
+},
+{
+"answer": "Milton",
+"value": 2996,
+"source": "Milton,_Florida"
+},
+{
+"answer": "Surfside",
+"value": 2587,
+"source": "Surfside,_Florida"
+},
+{
+"answer": "North Miami",
+"value": 1666,
+"source": "North_Miami,_Florida"
+},
+{
+"answer": "Wilton Manors",
+"value": 2553,
+"source": "Wilton_Manors,_Florida"
+},
+{
+"answer": "Madison",
+"value": 2488,
+"source": "Madison,_Florida"
+},
+{
+"answer": "Longboat Key",
+"value": 2623,
+"source": "Longboat_Key,_Florida"
+},
+{
+"answer": "Manalapan",
+"value": 2468,
+"source": "Manalapan,_Florida"
+},
+{
+"answer": "Niceville",
+"value": 2763,
+"source": "Niceville,_Florida"
+},
+{
+"answer": "Gulf Breeze",
+"value": 2871,
+"source": "Gulf_Breeze,_Florida"
+},
+{
+"answer": "DeFuniak Springs",
+"value": 2686,
+"source": "DeFuniak_Springs,_Florida"
+},
+{
+"answer": "Eatonville",
+"value": 2385,
+"source": "Eatonville,_Florida"
+},
+{
+"answer": "Riverview",
+"value": 2402,
+"source": "Riverview,_Florida"
+},
+{
+"answer": "Flagler Beach",
+"value": 1311,
+"source": "Flagler_Beach,_Florida"
+},
+{
+"answer": "Chokoloskee",
+"value": 2142,
+"source": "Chokoloskee,_Florida"
+},
+{
+"answer": "Raiford",
+"value": 2125,
+"source": "Raiford,_Florida"
+},
+{
+"answer": "Seminole",
+"value": 2108,
+"source": "Seminole,_Florida"
+},
+{
+"answer": "Lake Wales",
+"value": 2916,
+"source": "Lake_Wales,_Florida"
+},
+{
+"answer": "Loxahatchee",
+"value": 2050,
+"source": "Loxahatchee,_Florida"
+},
+{
+"answer": "Wynwood",
+"value": 2043,
+"source": "Wynwood"
+},
+{
+"answer": "Wauchula",
+"value": 1567,
+"source": "Wauchula,_Florida"
+},
+{
+"answer": "Port Orange",
+"value": 1998,
+"source": "Port_Orange,_Florida"
+},
+{
+"answer": "Homosassa Springs",
+"value": 1991,
+"source": "Homosassa_Springs,_Florida"
+},
+{
+"answer": "Miramar Beach",
+"value": 1969,
+"source": "Miramar_Beach,_Florida"
+},
+{
+"answer": "Maitland",
+"value": 1674,
+"source": "Maitland,_Florida"
+},
+{
+"answer": "Treasure Island",
+"value": 1936,
+"source": "Treasure_Island,_Florida"
+},
+{
+"answer": "Southwest Ranches",
+"value": 1956,
+"source": "Southwest_Ranches,_Florida"
+},
+{
+"answer": "Alys Beach",
+"value": 1955,
+"source": "Alys_Beach,_Florida"
+},
+{
+"answer": "Wakulla Springs",
+"value": 1947,
+"source": "Wakulla_Springs"
+},
+{
+"answer": "Rotonda West",
+"value": 1917,
+"source": "Rotonda_West,_Florida"
+},
+{
+"answer": "Safety Harbor",
+"value": 1698,
+"source": "Safety_Harbor,_Florida"
+},
+{
+"answer": "Casselberry",
+"value": 1591,
+"source": "Casselberry,_Florida"
+},
+{
+"answer": "Parrish",
+"value": 1909,
+"source": "Parrish,_Florida"
+},
+{
+"answer": "Coconut Creek",
+"value": 3252,
+"source": "Coconut_Creek,_Florida"
+},
+{
+"answer": "Auburndale",
+"value": 1871,
+"source": "Auburndale,_Florida"
+},
+{
+"answer": "Pahokee",
+"value": 2751,
+"source": "Pahokee,_Florida"
+},
+{
+"answer": "Hudson",
+"value": 1795,
+"source": "Hudson,_Florida"
+},
+{
+"answer": "Monticello",
+"value": 1728,
+"source": "Monticello,_Florida"
+},
+{
+"answer": "Wildwood",
+"value": 1715,
+"source": "Wildwood,_Florida"
+},
+{
+"answer": "Tavares",
+"value": 1474,
+"source": "Tavares,_Florida"
+},
+{
+"answer": "Hallandale Beach",
+"value": 2738,
+"source": "Hallandale_Beach,_Florida"
+},
+{
+"answer": "Middleburg",
+"value": 1687,
+"source": "Middleburg,_Florida"
+},
+{
+"answer": "Palmetto",
+"value": 1725,
+"source": "Palmetto,_Florida"
+},
+{
+"answer": "Poinciana",
+"value": 1334,
+"source": "Poinciana,_Florida"
+},
+{
+"answer": "Satellite Beach",
+"value": 1673,
+"source": "Satellite_Beach,_Florida"
+},
+{
+"answer": "Palm City",
+"value": 1672,
+"source": "Palm_City,_Florida"
+},
+{
+"answer": "Temple Terrace",
+"value": 1617,
+"source": "Temple_Terrace,_Florida"
+},
+{
+"answer": "Pinellas Park",
+"value": 1510,
+"source": "Pinellas_Park,_Florida"
+},
+{
+"answer": "West Miami",
+"value": 1593,
+"source": "West_Miami,_Florida"
+},
+{
+"answer": "Miami Shores",
+"value": 1559,
+"source": "Miami_Shores,_Florida"
+},
+{
+"answer": "Valrico",
+"value": 1543,
+"source": "Valrico,_Florida"
+},
+{
+"answer": "Montverde",
+"value": 1529,
+"source": "Montverde,_Florida"
+},
+{
+"answer": "Yeehaw Junction",
+"value": 1667,
+"source": "Yeehaw_Junction,_Florida"
+},
+{
+"answer": "Miami Lakes",
+"value": 1514,
+"source": "Miami_Lakes,_Florida"
+},
+{
+"answer": "Dania Beach",
+"value": 2493,
+"source": "Dania_Beach,_Florida"
+},
+{
+"answer": "Indian Rocks Beach",
+"value": 1497,
+"source": "Indian_Rocks_Beach,_Florida"
+},
+{
+"answer": "Odessa",
+"value": 1456,
+"source": "Odessa,_Florida"
+},
+{
+"answer": "Ruskin",
+"value": 1460,
+"source": "Ruskin,_Florida"
+},
+{
+"answer": "Viera",
+"value": 1453,
+"source": "Viera,_Florida"
+},
+{
+"answer": "Juno Beach",
+"value": 1444,
+"source": "Juno_Beach,_Florida"
+},
+{
+"answer": "Oldsmar",
+"value": 1324,
+"source": "Oldsmar,_Florida"
+},
+{
+"answer": "Gulfport",
+"value": 1443,
+"source": "Gulfport,_Florida"
+},
+{
+"answer": "Fleming Island",
+"value": 1407,
+"source": "Fleming_Island,_Florida"
+},
+{
+"answer": "Perdido Key",
+"value": 1402,
+"source": "Perdido_Key,_Florida"
+},
+{
+"answer": "Pinecrest",
+"value": 2538,
+"source": "Pinecrest,_Florida"
+},
+{
+"answer": "Lauderhill",
+"value": 2429,
+"source": "Lauderhill,_Florida"
+},
+{
+"answer": "Silver Springs",
+"value": 1398,
+"source": "Silver_Springs,_Florida"
+},
+{
+"answer": "Dunnellon",
+"value": 1689,
+"source": "Dunnellon,_Florida"
+},
+{
+"answer": "Pensacola Beach",
+"value": 1391,
+"source": "Pensacola_Beach,_Florida"
+},
+{
+"answer": "Atlantic Beach",
+"value": 1349,
+"source": "Atlantic_Beach,_Florida"
+},
+{
+"answer": "Orange Park",
+"value": 1862,
+"source": "Orange_Park,_Florida"
+},
+{
+"answer": "Green Cove Springs",
+"value": 1770,
+"source": "Green_Cove_Springs,_Florida"
+},
+{
+"answer": "Port Salerno",
+"value": 1319,
+"source": "Port_Salerno,_Florida"
+},
+{
+"answer": "St. Pete Beach",
+"value": 1278,
+"source": "St._Pete_Beach,_Florida"
+},
+{
+"answer": "Nokomis",
+"value": 1315,
+"source": "Nokomis,_Florida"
+},
+{
+"answer": "Margate",
+"value": 2167,
+"source": "Margate,_Florida"
+},
+{
+"answer": "Palm Springs",
+"value": 1304,
+"source": "Palm_Springs,_Florida"
+},
+{
+"answer": "North Miami Beach",
+"value": 1298,
+"source": "North_Miami_Beach,_Florida"
+},
+{
+"answer": "Alva",
+"value": 1295,
+"source": "Alva,_Florida"
+},
+{
+"answer": "Crawfordville",
+"value": 1286,
+"source": "Crawfordville,_Florida"
+},
+{
+"answer": "Ponte Vedra",
+"value": 481,
+"source": "Ponte_Vedra,_Florida"
+},
+{
+"answer": "Carrabelle",
+"value": 1509,
+"source": "Carrabelle,_Florida"
+},
+{
+"answer": "Cooper City",
+"value": 1272,
+"source": "Cooper_City,_Florida"
+},
+{
+"answer": "Bay Harbor Islands",
+"value": 1256,
+"source": "Bay_Harbor_Islands,_Florida"
+},
+{
+"answer": "Flamingo",
+"value": 1256,
+"source": "Flamingo,_Florida"
+},
+{
+"answer": "Tequesta",
+"value": 1942,
+"source": "Tequesta,_Florida"
+},
+{
+"answer": "Four Corners",
+"value": 1210,
+"source": "Four_Corners,_Florida"
+},
+{
+"answer": "Dr. Phillips",
+"value": 1200,
+"source": "Dr._Phillips,_Florida"
+},
+{
+"answer": "Lake Placid",
+"value": 1708,
+"source": "Lake_Placid,_Florida"
+},
+{
+"answer": "Vernon",
+"value": 1199,
+"source": "Vernon,_Florida"
+},
+{
+"answer": "Alachua",
+"value": 1513,
+"source": "Alachua,_Florida"
+},
+{
+"answer": "Jay",
+"value": 1186,
+"source": "Jay,_Florida"
+},
+{
+"answer": "Lauderdale-by-the-Sea",
+"value": 1167,
+"source": "Lauderdale-by-the-Sea,_Florida"
+},
+{
+"answer": "Lady Lake",
+"value": 1161,
+"source": "Lady_Lake,_Florida"
+},
+{
+"answer": "Golden Beach",
+"value": 1143,
+"source": "Golden_Beach,_Florida"
+},
+{
+"answer": "Groveland",
+"value": 1143,
+"source": "Groveland,_Florida"
+},
+{
+"answer": "Avon Park",
+"value": 1596,
+"source": "Avon_Park,_Florida"
+},
+{
+"answer": "Wewahitchka",
+"value": 1140,
+"source": "Wewahitchka,_Florida"
+},
+{
+"answer": "Chipley",
+"value": 1277,
+"source": "Chipley,_Florida"
+},
+{
+"answer": "Port Richey",
+"value": 1121,
+"source": "Port_Richey,_Florida"
+},
+{
+"answer": "Wimauma",
+"value": 1110,
+"source": "Wimauma,_Florida"
+},
+{
+"answer": "Sun City Center",
+"value": 1109,
+"source": "Sun_City_Center,_Florida"
+},
+{
+"answer": "Osprey",
+"value": 1106,
+"source": "Osprey,_Florida"
+},
+{
+"answer": "Gotha",
+"value": 1085,
+"source": "Gotha,_Florida"
+},
+{
+"answer": "Indialantic",
+"value": 1078,
+"source": "Indialantic,_Florida"
+},
+{
+"answer": "Seffner",
+"value": 1078,
+"source": "Seffner,_Florida"
+},
+{
+"answer": "Palmetto Bay",
+"value": 1072,
+"source": "Palmetto_Bay,_Florida"
+},
+{
+"answer": "Fort Meade",
+"value": 1071,
+"source": "Fort_Meade,_Florida"
+},
+{
+"answer": "Orange City",
+"value": 1069,
+"source": "Orange_City,_Florida"
+},
+{
+"answer": "Holiday",
+"value": 1068,
+"source": "Holiday,_Florida"
+},
+{
+"answer": "Madeira Beach",
+"value": 1024,
+"source": "Madeira_Beach,_Florida"
+},
+{
+"answer": "Crescent Beach",
+"value": null,
+"source": null
+},
+{
+"answer": "Cantonment",
+"value": 1037,
+"source": "Cantonment,_Florida"
+},
+{
+"answer": "Christmas",
+"value": 1029,
+"source": "Christmas,_Florida"
+},
+{
+"answer": "Bushnell",
+"value": 1018,
+"source": "Bushnell,_Florida"
+},
+{
+"answer": "Bonifay",
+"value": 1016,
+"source": "Bonifay,_Florida"
+},
+{
+"answer": "Frostproof",
+"value": 1402,
+"source": "Frostproof,_Florida"
+},
+{
+"answer": "Freeport",
+"value": 1009,
+"source": "Freeport,_Florida"
+},
+{
+"answer": "High Springs",
+"value": 1297,
+"source": "High_Springs,_Florida"
+},
+{
+"answer": "Baldwin",
+"value": 1000,
+"source": "Baldwin,_Florida"
+},
+{
+"answer": "Keystone Heights",
+"value": 985,
+"source": "Keystone_Heights,_Florida"
+},
+{
+"answer": "Hutchinson Island",
+"value": 984,
+"source": "Hutchinson_Island_(Florida)"
+},
+{
+"answer": "Pace",
+"value": 973,
+"source": "Pace,_Florida"
+},
+{
+"answer": "White Springs",
+"value": 965,
+"source": "White_Springs,_Florida"
+},
+{
+"answer": "Bunnell",
+"value": 960,
+"source": "Bunnell,_Florida"
+},
+{
+"answer": "Jasper",
+"value": 959,
+"source": "Jasper,_Florida"
+},
+{
+"answer": "Oakland Park",
+"value": 959,
+"source": "Oakland_Park,_Florida"
+},
+{
+"answer": "Nocatee",
+"value": 955,
+"source": "Nocatee,_Florida"
+},
+{
+"answer": "Williston",
+"value": 1191,
+"source": "Williston,_Florida"
+},
+{
+"answer": "Neptune Beach",
+"value": 948,
+"source": "Neptune_Beach,_Florida"
+},
+{
+"answer": "LaBelle",
+"value": 1350,
+"source": "LaBelle,_Florida"
+},
+{
+"answer": "Newberry",
+"value": 946,
+"source": "Newberry,_Florida"
+},
+{
+"answer": "Chattahoochee",
+"value": 946,
+"source": "Chattahoochee,_Florida"
+},
+{
+"answer": "Lighthouse Point",
+"value": 933,
+"source": "Lighthouse_Point,_Florida"
+},
+{
+"answer": "Indiantown",
+"value": 1399,
+"source": "Indiantown,_Florida"
+},
+{
+"answer": "Lake Butler",
+"value": 925,
+"source": "Lake_Butler,_Union_County,_Florida"
+},
+{
+"answer": "Cudjoe Key",
+"value": 920,
+"source": "Cudjoe_Key,_Florida"
+},
+{
+"answer": "South Miami",
+"value": 919,
+"source": "South_Miami,_Florida"
+},
+{
+"answer": "Winter Springs",
+"value": 919,
+"source": "Winter_Springs,_Florida"
+},
+{
+"answer": "Greenacres",
+"value": 912,
+"source": "Greenacres,_Florida"
+},
+{
+"answer": "Matlacha",
+"value": 912,
+"source": "Matlacha,_Florida"
+},
+{
+"answer": "Belleview",
+"value": 906,
+"source": "Belleview,_Florida"
+},
+{
+"answer": "Blountstown",
+"value": 895,
+"source": "Blountstown,_Florida"
+},
+{
+"answer": "Macclenny",
+"value": 1200,
+"source": "Macclenny,_Florida"
+},
+{
+"answer": "DeBary",
+"value": 891,
+"source": "DeBary,_Florida"
+},
+{
+"answer": "Valparaiso",
+"value": 890,
+"source": "Valparaiso,_Florida"
+},
+{
+"answer": "Lauderdale Lakes",
+"value": 886,
+"source": "Lauderdale_Lakes,_Florida"
+},
+{
+"answer": "Ellenton",
+"value": 881,
+"source": "Ellenton,_Florida"
+},
+{
+"answer": "Interlachen",
+"value": 877,
+"source": "Interlachen,_Florida"
+},
+{
+"answer": "Cross City",
+"value": 876,
+"source": "Cross_City,_Florida"
+},
+{
+"answer": "Hawthorne",
+"value": 870,
+"source": "Hawthorne,_Florida"
+},
+{
+"answer": "Mims",
+"value": 867,
+"source": "Mims,_Florida"
+},
+{
+"answer": "Steinhatchee",
+"value": 1010,
+"source": "Steinhatchee,_Florida"
+},
+{
+"answer": "Bristol",
+"value": 864,
+"source": "Bristol,_Florida"
+},
+{
+"answer": "Umatilla",
+"value": 863,
+"source": "Umatilla,_Florida"
+},
+{
+"answer": "Thonotosassa",
+"value": 842,
+"source": "Thonotosassa,_Florida"
+},
+{
+"answer": "Lithia",
+"value": 838,
+"source": "Lithia,_Florida"
+},
+{
+"answer": "Hernando",
+"value": 833,
+"source": "Hernando,_Florida"
+},
+{
+"answer": "Howey-in-the-Hills",
+"value": 820,
+"source": "Howey-in-the-Hills,_Florida"
+},
+{
+"answer": "Indian Harbour Beach",
+"value": 810,
+"source": "Indian_Harbour_Beach,_Florida"
+},
+{
+"answer": "Havana",
+"value": 810,
+"source": "Havana,_Florida"
+},
+{
+"answer": "Sopchoppy",
+"value": 796,
+"source": "Sopchoppy,_Florida"
+},
+{
+"answer": "Myakka City",
+"value": 796,
+"source": "Myakka_City,_Florida"
+},
+{
+"answer": "Trinity",
+"value": 794,
+"source": "Trinity,_Florida"
+},
+{
+"answer": "Mary Esther",
+"value": 794,
+"source": "Mary_Esther,_Florida"
+},
+{
+"answer": "Medley",
+"value": 783,
+"source": "Medley,_Florida"
+},
+{
+"answer": "Royal Palm Beach",
+"value": 776,
+"source": "Royal_Palm_Beach,_Florida"
+},
+{
+"answer": "Lynn Haven",
+"value": 771,
+"source": "Lynn_Haven,_Florida"
+},
+{
+"answer": "Tamarac",
+"value": 1240,
+"source": "Tamarac,_Florida"
+},
+{
+"answer": "Chuluota",
+"value": 770,
+"source": "Chuluota,_Florida"
+},
+{
+"answer": "Miami Springs",
+"value": 764,
+"source": "Miami_Springs,_Florida"
+},
+{
+"answer": "North Palm Beach",
+"value": 759,
+"source": "North_Palm_Beach,_Florida"
+},
+{
+"answer": "Ponce Inlet",
+"value": 753,
+"source": "Ponce_Inlet,_Florida"
+},
+{
+"answer": "Minneola",
+"value": 747,
+"source": "Minneola,_Florida"
+},
+{
+"answer": "Mulberry",
+"value": 736,
+"source": "Mulberry,_Florida"
+},
+{
+"answer": "Two Egg",
+"value": 808,
+"source": "Two_Egg,_Florida"
+},
+{
+"answer": "Pierson",
+"value": 725,
+"source": "Pierson,_Florida"
+},
+{
+"answer": "Cutler Bay",
+"value": 1241,
+"source": "Cutler_Bay,_Florida"
+},
+{
+"answer": "Fort Myers Beach",
+"value": 721,
+"source": "Fort_Myers_Beach,_Florida"
+},
+{
+"answer": "North Lauderdale",
+"value": 714,
+"source": "North_Lauderdale,_Florida"
+},
+{
+"answer": "Reddick",
+"value": 711,
+"source": "Reddick,_Florida"
+},
+{
+"answer": "Hialeah Gardens",
+"value": 701,
+"source": "Hialeah_Gardens,_Florida"
+},
+{
+"answer": "Trenton",
+"value": 699,
+"source": "Trenton,_Florida"
+},
+{
+"answer": "Callahan",
+"value": 698,
+"source": "Callahan,_Florida"
+},
+{
+"answer": "Big Pine Key",
+"value": 1228,
+"source": "Big_Pine_Key,_Florida"
+},
+{
+"answer": "Polk City",
+"value": 696,
+"source": "Polk_City,_Florida"
+},
+{
+"answer": "Heathrow",
+"value": 695,
+"source": "Heathrow,_Florida"
+},
+{
+"answer": "Stock Island",
+"value": 693,
+"source": "Stock_Island,_Florida"
+},
+{
+"answer": "Lantana",
+"value": 1052,
+"source": "Lantana,_Florida"
+},
+{
+"answer": "Crescent City",
+"value": 688,
+"source": "Crescent_City,_Florida"
+},
+{
+"answer": "Ochopee",
+"value": 685,
+"source": "Ochopee,_Florida"
+},
+{
+"answer": "Marineland",
+"value": 675,
+"source": "Marineland,_Florida"
+},
+{
+"answer": "Okaloosa Island",
+"value": 675,
+"source": "Okaloosa_Island,_Florida"
+},
+{
+"answer": "Hilliard",
+"value": 664,
+"source": "Hilliard,_Florida"
+},
+{
+"answer": "Belleair",
+"value": 664,
+"source": "Belleair,_Florida"
+},
+{
+"answer": "Astor",
+"value": 657,
+"source": "Astor,_Florida"
+},
+{
+"answer": "Moore Haven",
+"value": 958,
+"source": "Moore_Haven,_Florida"
+},
+{
+"answer": "Bowling Green",
+"value": 654,
+"source": "Bowling_Green,_Florida"
+},
+{
+"answer": "Century",
+"value": 650,
+"source": "Century,_Florida"
+},
+{
+"answer": "Chiefland",
+"value": 822,
+"source": "Chiefland,_Florida"
+},
+{
+"answer": "St. Marks",
+"value": 645,
+"source": "St._Marks,_Florida"
+},
+{
+"answer": "North Fort Myers",
+"value": 645,
+"source": "North_Fort_Myers,_Florida"
+},
+{
+"answer": "West Melbourne",
+"value": 630,
+"source": "West_Melbourne,_Florida"
+},
+{
+"answer": "Archer",
+"value": 626,
+"source": "Archer,_Florida"
+},
+{
+"answer": "Graceville",
+"value": 622,
+"source": "Graceville,_Florida"
+},
+{
+"answer": "Yankeetown",
+"value": 615,
+"source": "Yankeetown,_Florida"
+},
+{
+"answer": "Lake Alfred",
+"value": 587,
+"source": "Lake_Alfred,_Florida"
+},
+{
+"answer": "Zolfo Springs",
+"value": 577,
+"source": "Zolfo_Springs,_Florida"
+},
+{
+"answer": "Fellsmere",
+"value": 574,
+"source": "Fellsmere,_Florida"
+},
+{
+"answer": "Mascotte",
+"value": 573,
+"source": "Mascotte,_Florida"
+},
+{
+"answer": "Floral City",
+"value": 570,
+"source": "Floral_City,_Florida"
+},
+{
+"answer": "Bronson",
+"value": 567,
+"source": "Bronson,_Florida"
+},
+{
+"answer": "Jennings",
+"value": 561,
+"source": "Jennings,_Florida"
+},
+{
+"answer": "Bradenton Beach",
+"value": 551,
+"source": "Bradenton_Beach,_Florida"
+},
+{
+"answer": "Geneva",
+"value": 547,
+"source": "Geneva,_Florida"
+},
+{
+"answer": "Waldo",
+"value": 543,
+"source": "Waldo,_Florida"
+},
+{
+"answer": "Shalimar",
+"value": 543,
+"source": "Shalimar,_Florida"
+},
+{
+"answer": "Hernando Beach",
+"value": 542,
+"source": "Hernando_Beach,_Florida"
+},
+{
+"answer": "Holly Hill",
+"value": 539,
+"source": "Holly_Hill,_Florida"
+},
+{
+"answer": "Atlantis",
+"value": 537,
+"source": "Atlantis,_Florida"
+},
+{
+"answer": "Micco",
+"value": 531,
+"source": "Micco,_Florida"
+},
+{
+"answer": "Hillsboro Beach",
+"value": 526,
+"source": "Hillsboro_Beach,_Florida"
+},
+{
+"answer": "Webster",
+"value": 525,
+"source": "Webster,_Florida"
+},
+{
+"answer": "Pine Island",
+"value": null,
+"source": null
+},
+{
+"answer": "Panacea",
+"value": 516,
+"source": "Panacea,_Florida"
+},
+{
+"answer": "West Park",
+"value": 504,
+"source": "West_Park,_Florida"
+},
+{
+"answer": "Branford",
+"value": 502,
+"source": "Branford,_Florida"
+},
+{
+"answer": "Highland Beach",
+"value": 499,
+"source": "Highland_Beach,_Florida"
+},
+{
+"answer": "Bokeelia",
+"value": 497,
+"source": "Bokeelia,_Florida"
+},
+{
+"answer": "Belle Isle",
+"value": 493,
+"source": "Belle_Isle,_Florida"
+},
+{
+"answer": "Lake Park",
+"value": 487,
+"source": "Lake_Park,_Florida"
+},
+{
+"answer": "Malabar",
+"value": 485,
+"source": "Malabar,_Florida"
+},
+{
+"answer": "Hypoluxo",
+"value": 471,
+"source": "Hypoluxo,_Florida"
+},
+{
+"answer": "Holmes Beach",
+"value": 469,
+"source": "Holmes_Beach,_Florida"
+},
+{
+"answer": "Duck Key",
+"value": 467,
+"source": "Duck_Key,_Florida"
+},
+{
+"answer": "Horseshoe Beach",
+"value": 460,
+"source": "Horseshoe_Beach,_Florida"
+},
+{
+"answer": "Venus",
+"value": 458,
+"source": "Venus,_Florida"
+},
+{
+"answer": "Lawtey",
+"value": 458,
+"source": "Lawtey,_Florida"
+},
+{
+"answer": "Golden Gate",
+"value": 456,
+"source": "Golden_Gate,_Florida"
+},
+{
+"answer": "Summerland Key",
+"value": 450,
+"source": "Summerland_Key"
+},
+{
+"answer": "Inglis",
+"value": 447,
+"source": "Inglis,_Florida"
+},
+{
+"answer": "Tavernier",
+"value": 730,
+"source": "Tavernier,_Florida"
+},
+{
+"answer": "Baker",
+"value": 443,
+"source": "Baker,_Florida"
+},
+{
+"answer": "Tierra Verde",
+"value": 442,
+"source": "Tierra_Verde,_Florida"
+},
+{
+"answer": "Lorida",
+"value": 441,
+"source": "Lorida,_Florida"
+},
+{
+"answer": "St. Augustine Beach",
+"value": 432,
+"source": "St._Augustine_Beach,_Florida"
+},
+{
+"answer": "Laurel Hill",
+"value": 425,
+"source": "Laurel_Hill,_Florida"
+},
+{
+"answer": "Grayton Beach",
+"value": 422,
+"source": "Grayton_Beach,_Florida"
+},
+{
+"answer": "St. James City",
+"value": 404,
+"source": "St._James_City,_Florida"
+},
+{
+"answer": "Oak Hill",
+"value": 403,
+"source": "Oak_Hill,_Florida"
+},
+{
+"answer": "Eastpoint",
+"value": 402,
+"source": "Eastpoint,_Florida"
+},
+{
+"answer": "Babson Park",
+"value": 400,
+"source": "Babson_Park,_Florida"
+},
+{
+"answer": "Glen St. Mary",
+"value": 395,
+"source": "Glen_St._Mary,_Florida"
+},
+{
+"answer": "WaterColor",
+"value": 392,
+"source": "WaterColor,_Florida"
+},
+{
+"answer": "Kenansville",
+"value": 386,
+"source": "Kenansville,_Florida"
+},
+{
+"answer": "Layton",
+"value": 384,
+"source": "Layton,_Florida"
+},
+{
+"answer": "Palm Beach Shores",
+"value": 381,
+"source": "Palm_Beach_Shores,_Florida"
+},
+{
+"answer": "Sugarloaf Key",
+"value": 376,
+"source": "Sugarloaf_Key"
+},
+{
+"answer": "Lake Helen",
+"value": 376,
+"source": "Lake_Helen,_Florida"
+},
+{
+"answer": "Sewall's Point",
+"value": 366,
+"source": "Sewall's_Point,_Florida"
+},
+{
+"answer": "Pembroke Park",
+"value": 365,
+"source": "Pembroke_Park,_Florida"
+},
+{
+"answer": "Championsgate",
+"value": 364,
+"source": "ChampionsGate,_Florida"
+},
+{
+"answer": "Goodland",
+"value": 361,
+"source": "Goodland,_Florida"
+},
+{
+"answer": "Dundee",
+"value": 360,
+"source": "Dundee,_Florida"
+},
+{
+"answer": "Cortez",
+"value": 350,
+"source": "Cortez,_Florida"
+},
+{
+"answer": "Ocean Ridge",
+"value": 340,
+"source": "Ocean_Ridge,_Florida"
+},
+{
+"answer": "Reunion",
+"value": 336,
+"source": "Reunion,_Florida"
+},
+{
+"answer": "Callaway",
+"value": 333,
+"source": "Callaway,_Florida"
+},
+{
+"answer": "Suwannee",
+"value": 329,
+"source": "Suwannee,_Florida"
+},
+{
+"answer": "Oakland",
+"value": 328,
+"source": "Oakland,_Florida"
+},
+{
+"answer": "South Pasadena",
+"value": 325,
+"source": "South_Pasadena,_Florida"
+},
+{
+"answer": "Gulf Stream",
+"value": 323,
+"source": "Gulf_Stream,_Florida"
+},
+{
+"answer": "South Daytona",
+"value": 319,
+"source": "South_Daytona,_Florida"
+},
+{
+"answer": "Sanderson",
+"value": 317,
+"source": "Sanderson,_Florida"
+},
+{
+"answer": "South Palm Beach",
+"value": 316,
+"source": "South_Palm_Beach,_Florida"
+},
+{
+"answer": "Bithlo",
+"value": 310,
+"source": "Bithlo,_Florida"
+},
+{
+"answer": "Sumterville",
+"value": 310,
+"source": "Sumterville,_Florida"
+},
+{
+"answer": "Redington Beach",
+"value": 308,
+"source": "Redington_Beach,_Florida"
+},
+{
+"answer": "Singer Island",
+"value": 306,
+"source": "Singer_Island,_Florida"
+},
+{
+"answer": "Paxton",
+"value": 304,
+"source": "Paxton,_Florida"
+},
+{
+"answer": "McIntosh",
+"value": 288,
+"source": "McIntosh,_Florida"
+},
+{
+"answer": "Placida",
+"value": 285,
+"source": "Placida,_Florida"
+},
+{
+"answer": "Casey Key",
+"value": 283,
+"source": "Casey_Key,_Florida"
+},
+{
+"answer": "Daytona Beach Shores",
+"value": 281,
+"source": "Daytona_Beach_Shores,_Florida"
+},
+{
+"answer": "Edgewood",
+"value": 280,
+"source": "Edgewood,_Florida"
+},
+{
+"answer": "Fort Drum",
+"value": 279,
+"source": "Fort_Drum,_Florida"
+},
+{
+"answer": "Welaka",
+"value": 278,
+"source": "Welaka,_Florida"
+},
+{
+"answer": "Kenneth City",
+"value": 276,
+"source": "Kenneth_City,_Florida"
+},
+{
+"answer": "Vilano Beach",
+"value": 271,
+"source": "Vilano_Beach,_Florida"
+},
+{
+"answer": "Fern Park",
+"value": 251,
+"source": "Fern_Park,_Florida"
+},
+{
+"answer": "Lake Hamilton",
+"value": 233,
+"source": "Lake_Hamilton,_Florida"
+},
+{
+"answer": "Holopaw",
+"value": 233,
+"source": "Holopaw,_Florida"
+},
+{
+"answer": "Indian River Shores",
+"value": 231,
+"source": "Indian_River_Shores,_Florida"
+},
+{
+"answer": "Lake Clarke Shores",
+"value": 201,
+"source": "Lake_Clarke_Shores,_Florida"
+},
+{
+"answer": "Copeland",
+"value": 201,
+"source": "Copeland,_Florida"
+},
+{
+"answer": "Mayport",
+"value": 193,
+"source": "Mayport,_Florida"
+},
+{
+"answer": "Pine Castle",
+"value": 193,
+"source": "Pine_Castle,_Florida"
+},
+{
+"answer": "Sandestin",
+"value": 178,
+"source": "Sandestin_Golf_and_Beach_Resort"
+},
+{
+"answer": "Laurel",
+"value": 131,
+"source": "Laurel,_Florida"
+},
+{
+"answer": "Edgewater",
+"value": 125,
+"source": "Edgewater,_Florida"
+},
+{
+"answer": "Ybor City",
+"value": 115,
+"source": "Ybor_City,_Florida"
+},
+{
+"answer": "Cape Haze",
+"value": 97,
+"source": "Cape_Haze,_Florida"
+},
+{
+"answer": "Basinger",
+"value": null,
+"source": null
+},
+{
+"answer": "Cape San Blas",
+"value": 38,
+"source": "Cape_San_Blas,_Florida"
+},
+{
+"answer": "Brickell",
+"value": 36,
+"source": "Brickell,_Florida"
+}
+]
+}

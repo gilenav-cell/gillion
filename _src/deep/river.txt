@@ -1,0 +1,497 @@
+Hooghly
+Yamuna
+Godavari
+Krishna
+Kaveri|cauvery
+Narmada
+Sutlej
+Jhelum
+Chenab
+Ravi
+Beas
+Kabul
+Helmand
+Amu Darya|oxus
+Syr Darya
+Irtysh
+Kolyma
+Angara
+Kama
+Oka
+Neva
+Moskva|moscow river
+Dniester
+Dvina
+Daugava
+Neman
+Bug
+Warta
+Vltava|moldau
+Morava
+Sava
+Drava
+Tisza
+Prut
+Olt
+Maritsa
+Vardar
+Neretva
+Drina
+Inn
+Isar
+Main
+Neckar
+Moselle
+Meuse|maas
+Scheldt
+Weser
+Ems
+Spree
+Havel
+Saale
+Aare
+Reuss
+Ticino
+Adige
+Piave
+Volturno
+Guadalquivir
+Guadiana
+Minho|miño
+Segura
+Júcar|jucar
+Dordogne
+Marne
+Somme
+Oise
+Saône|saone
+Isère|isere
+Charente
+Lot
+Tarn
+Adour
+Var
+Mersey
+Tyne
+Tees
+Wear
+Trent
+Humber
+Ouse
+Wye
+Dee
+Tweed
+Tay
+Forth
+Spey
+Cam
+Medway
+Tamar
+Exe
+Usk
+Taff
+Lagan
+Boyne
+Lee
+Bann
+Foyle
+Corrib
+Blackwater
+Barrow
+Nore
+Suir
+Glomma
+Torne
+Göta|gota
+Kemijoki
+Oulujoki
+Blue Nile
+White Nile
+Atbara
+Kagera
+Rufiji
+Ruvuma
+Okavango
+Cunene|kunene
+Kasai
+Ubangi
+Lualaba
+Sankuru
+Benue
+Volta
+Gambia
+Chari
+Shebelle
+Jubba
+Tana
+Awash
+Omo
+Vaal
+Tugela
+Tocantins
+São Francisco|sao francisco
+Araguaia
+Tapajós|tapajos
+Purus
+Juruá|jurua
+Japurá|japura
+Putumayo
+Napo
+Marañón|maranon
+Ucayali
+Madre de Dios
+Beni
+Mamoré|mamore
+Pilcomayo
+Bermejo
+Salado
+Río de la Plata|rio de la plata|river plate
+Bío Bío|bio bio
+Maipo
+Essequibo
+Demerara
+Suriname
+Cauca
+Atrato
+Guaviare
+Meta
+Apure
+Caroní|caroni
+Usumacinta
+Grijalva
+Balsas
+Lerma
+Pánuco|panuco
+Conchos
+Yaqui
+Fuerte
+San Juan
+Motagua
+Lempa
+Coco
+Chagres
+Yuba
+Feather
+San Joaquin
+Kern
+Merced
+Tuolumne
+Stanislaus
+Kings
+Eel
+Smith
+Umpqua
+John Day
+Owyhee
+Payette
+Clark Fork
+Bitterroot
+Kootenay|kootenai
+Flathead
+Pend Oreille
+Okanagan|okanogan
+Wenatchee
+Cowlitz
+Snohomish
+Skykomish
+Nisqually
+Puyallup
+Duwamish
+Chehalis
+Hoh
+Quinault
+Elwha
+Copper
+Susitna
+Kuskokwim
+Tanana
+Koyukuk
+Porcupine
+Stikine
+Skeena
+Nass
+Thompson
+Liard
+Slave
+Churchill
+Nelson
+Red Deer
+Assiniboine
+Qu'Appelle|quappelle
+Souris
+Winnipeg
+Rainy
+Albany
+Moose
+Saguenay
+Saint John|st. john
+Miramichi
+Restigouche
+Richelieu
+Saint-Maurice|st. maurice
+Gatineau
+Rideau
+Grand
+Credit
+Muskegon
+Kalamazoo
+St. Joseph
+Maumee
+Sandusky
+Scioto
+Miami|great miami
+Little Miami
+Muskingum
+Licking
+Big Sandy
+Guyandotte
+Tug Fork
+Youghiogheny
+Cheat
+Tygart
+Bluestone
+Elk
+Coal
+Powell
+Nolichucky
+Pigeon
+Little Tennessee
+Hiwassee
+Ocoee
+Duck
+Obion
+Hatchie
+Wolf
+Big Black
+Tallahatchie
+Yalobusha
+Pascagoula
+Mobile
+Coosa
+Tallapoosa
+Cahaba
+Black Warrior
+Flint
+Ocmulgee
+Oconee
+Altamaha
+Ogeechee
+Satilla
+St. Marys
+Edisto
+Pee Dee
+Waccamaw
+Congaree
+Wateree
+Broad
+Saluda
+Tar
+Pamlico
+Chowan
+Haw
+Deep
+Staunton
+Nottoway
+Meherrin
+Occoquan
+Rapidan
+Monocacy
+Choptank
+Nanticoke
+Pocomoke
+Chester
+Brandywine
+Christina
+Lehigh
+Juniata
+Raritan
+Passaic
+Hackensack
+Bronx
+Saco
+Androscoggin
+Piscataqua
+Mystic
+Blackstone
+Pawtuxet
+Quinnipiac
+Naugatuck
+Farmington
+Deerfield
+Winooski
+Lamoille
+Ausable
+Raquette
+Oswego
+Oswegatchie
+Black
+Tioga
+Chemung
+Chenango
+Unadilla
+Clarion
+Kiskiminetas
+Conemaugh
+Beaver
+Mahoning
+Tuscarawas
+Kokosing
+Olentangy
+White
+Whitewater
+Tippecanoe
+Kankakee
+Sangamon
+Kaskaskia
+Big Muddy
+Meramec
+Gasconade
+Osage
+Current
+Buffalo
+Ouachita
+St. Francis
+Cache
+Atchafalaya
+Calcasieu
+Neches
+Llano
+Pedernales
+Frio
+Medina
+Comal
+San Marcos
+Blanco
+Lavaca
+San Jacinto
+Devils
+Concho
+Wichita
+Washita
+Kiamichi
+Verdigris
+Neosho|grand river
+Smoky Hill
+Solomon
+Saline
+Big Blue
+Elkhorn
+Loup
+Big Sioux
+Cheyenne
+Belle Fourche
+Bad
+Cannonball
+Heart
+Knife
+Little Missouri
+Milk
+Marias
+Musselshell
+Judith
+Tongue
+Little Bighorn
+Wind
+Sweetwater
+Laramie
+North Platte
+South Platte
+Cache la Poudre|poudre
+Big Thompson
+Purgatoire
+Gunnison
+Dolores
+San Miguel
+Animas
+Yampa
+Duchesne
+Price
+Sevier
+Virgin
+Provo
+Weber
+Carson
+Walker
+Owens
+Mojave
+Santa Ana
+Los Angeles
+San Gabriel
+Salinas
+Pajaro
+Napa
+Petaluma
+Verde
+Little Colorado
+Bill Williams
+San Pedro
+Santa Cruz
+Rio Puerco
+Chama
+Jemez
+Karun
+Orontes
+Litani
+Yarmouk
+Kızılırmak|kizilirmak
+Sakarya
+Aras|araxes
+Kura
+Terek
+Kuban
+Songhua
+Liao
+Hai
+Huai
+Min
+Xi
+Gan
+Xiang
+Jialing
+Wu
+Salween
+Perfume
+Saigon
+Tonlé Sap|tonle sap
+Mahakam
+Kapuas
+Musi
+Solo
+Brantas
+Citarum
+Pasig
+Cagayan
+Agusan
+Fly
+Sepik
+Waikato
+Clutha
+Whanganui
+Yarra
+Swan
+Brisbane
+Hawkesbury
+Murrumbidgee
+Lachlan
+Snowy
+Derwent
+Fitzroy
+Ord
+Daly
+Todd
+Tone
+Shinano
+Sumida
+Yodo
+Kamo
+Nakdong
+Taedong
+Tumen
+Indigirka
+Anadyr
+Pechora
+Mezen
+Onega
+Svir
+Volkhov
+Narva

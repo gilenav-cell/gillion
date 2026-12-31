@@ -1,0 +1,329 @@
+The Godfather
+Jaws
+Jurassic Park
+Forrest Gump
+The Shawshank Redemption
+The Green Mile
+Fight Club
+The Silence of the Lambs
+Gone Girl
+The Girl on the Train
+The Help
+The Notebook
+A Walk to Remember
+Dear John
+The Fault in Our Stars
+Twilight
+New Moon
+Eclipse
+Breaking Dawn
+The Hunger Games
+Catching Fire
+Mockingjay
+Divergent
+The Maze Runner
+Ender's Game|enders game
+The Giver
+Holes
+Hatchet
+Bridge to Terabithia
+Because of Winn-Dixie
+Charlotte's Web
+Stuart Little
+The Polar Express
+Jumanji
+Where the Wild Things Are
+The Cat in the Hat
+How the Grinch Stole Christmas
+The Lorax
+Horton Hears a Who!|horton hears a who
+Matilda
+The BFG
+The Witches
+James and the Giant Peach
+Fantastic Mr. Fox
+Charlie and the Chocolate Factory
+Willy Wonka & the Chocolate Factory|willy wonka
+The Lion, the Witch and the Wardrobe|the chronicles of narnia
+The Golden Compass
+Eragon
+Inkheart
+Percy Jackson & the Olympians: The Lightning Thief|percy jackson|the lightning thief
+A Series of Unfortunate Events|lemony snicket's a series of unfortunate events
+Diary of a Wimpy Kid
+Harry Potter and the Sorcerer's Stone|harry potter
+The Lord of the Rings|the fellowship of the ring
+The Hobbit
+The Princess Bride
+The NeverEnding Story
+Stardust
+Coraline
+The Wizard of Oz
+Alice in Wonderland
+Peter Pan
+Pinocchio
+The Jungle Book
+Mary Poppins
+Bambi
+Dumbo
+Shrek
+How to Train Your Dragon
+The Iron Giant
+Mrs. Doubtfire
+Babe
+Old Yeller
+Black Beauty
+The Secret Garden
+A Little Princess
+Anne of Green Gables
+Little Women
+Pride and Prejudice|pride & prejudice
+Sense and Sensibility
+Emma
+Jane Eyre
+Wuthering Heights
+Great Expectations
+Oliver Twist
+A Christmas Carol
+Les Miserables|les misérables
+The Count of Monte Cristo
+The Three Musketeers
+The Hunchback of Notre Dame
+Dracula
+Frankenstein
+The Invisible Man
+The War of the Worlds|war of the worlds
+The Time Machine
+Around the World in 80 Days
+20,000 Leagues Under the Sea
+Journey to the Center of the Earth
+Treasure Island
+Moby Dick
+The Great Gatsby
+To Kill a Mockingbird
+Of Mice and Men
+The Grapes of Wrath
+East of Eden
+Gone with the Wind
+The Color Purple
+Beloved
+The Outsiders
+Lord of the Flies
+Animal Farm
+1984|nineteen eighty-four
+Fahrenheit 451
+A Clockwork Orange
+One Flew Over the Cuckoo's Nest
+The Shining
+Carrie
+It
+Misery
+Pet Sematary
+Stand by Me
+The Mist
+Doctor Sleep
+Dolores Claiborne
+Cujo
+Christine
+Firestarter
+The Dead Zone
+The Running Man
+The Long Walk
+Psycho
+The Exorcist
+Rosemary's Baby
+Interview with the Vampire
+American Psycho
+The Talented Mr. Ripley
+No Country for Old Men
+The Road
+Blade Runner
+Dune
+2001: A Space Odyssey
+The Martian
+Ready Player One
+Contact
+I, Robot
+Starship Troopers
+Total Recall
+Minority Report
+Children of Men
+Never Let Me Go
+The Handmaid's Tale
+Cloud Atlas
+Life of Pi
+Slumdog Millionaire
+The Kite Runner
+Memoirs of a Geisha
+Crazy Rich Asians
+The Joy Luck Club
+Like Water for Chocolate
+Love in the Time of Cholera
+Atonement
+The English Patient
+Out of Africa
+Doctor Zhivago
+Anna Karenina
+War and Peace
+The Bourne Identity
+The Hunt for Red October
+Patriot Games
+Clear and Present Danger
+Jack Reacher
+The Da Vinci Code
+Angels & Demons|angels and demons
+The Girl with the Dragon Tattoo
+The Firm
+The Pelican Brief
+A Time to Kill
+The Client
+The Rainmaker
+Presumed Innocent
+The Lincoln Lawyer
+Mystic River
+Shutter Island
+Gone Baby Gone
+L.A. Confidential
+The Maltese Falcon
+The Big Sleep
+Murder on the Orient Express
+Death on the Nile
+Sherlock Holmes
+Dr. No
+Goldfinger
+Casino Royale
+Die Hard
+First Blood
+Planet of the Apes
+The Devil Wears Prada
+Bridget Jones's Diary
+Confessions of a Shopaholic
+The Princess Diaries
+Ella Enchanted
+The Sisterhood of the Traveling Pants
+To All the Boys I've Loved Before
+The Perks of Being a Wallflower
+Me Before You
+The Time Traveler's Wife
+P.S. I Love You|ps i love you
+Message in a Bottle
+Nights in Rodanthe
+The Lucky One
+Safe Haven
+Where the Crawdads Sing
+It Ends with Us
+The Lovely Bones
+My Sister's Keeper
+The Secret Life of Bees
+Water for Elephants
+The Book Thief
+The Boy in the Striped Pajamas
+Schindler's List
+Unbroken
+Seabiscuit
+Friday Night Lights
+The Blind Side
+Moneyball
+The Big Short
+The Social Network
+The Wolf of Wall Street
+Catch Me If You Can
+Goodfellas
+Casino
+Into the Wild
+Wild
+127 Hours
+The Perfect Storm
+Into Thin Air
+Black Hawk Down
+American Sniper
+Lone Survivor
+Killers of the Flower Moon
+Oppenheimer
+Hidden Figures
+The Imitation Game
+A Beautiful Mind
+Julie & Julia|julie and julia
+Eat Pray Love
+Under the Tuscan Sun
+Room
+The Revenant
+True Grit
+Shane
+Brokeback Mountain
+Legends of the Fall
+A River Runs Through It
+The Horse Whisperer
+Fried Green Tomatoes
+Big Fish
+Silver Linings Playbook
+The Descendants
+Up in the Air
+Election
+About a Boy
+High Fidelity
+Trainspotting
+The Remains of the Day
+Howards End
+A Room with a View
+The Age of Innocence
+Dangerous Liaisons
+The Name of the Rose
+The Godfather Part II
+The Bridge on the River Kwai
+Ben-Hur
+Spartacus
+Breakfast at Tiffany's
+The Graduate
+Deliverance
+MASH
+Catch-22
+Slaughterhouse-Five
+The World According to Garp
+The Cider House Rules
+Sophie's Choice
+Ordinary People
+Terms of Endearment
+Field of Dreams
+The Natural
+The Hustler
+Cool Hand Luke
+The Great Escape
+Papillon
+Midnight Express
+Bonfire of the Vanities|the bonfire of the vanities
+Wonder
+The Wild Robot
+The Tale of Despereaux
+Cloudy with a Chance of Meatballs
+Mr. Popper's Penguins
+Paddington
+Peter Rabbit
+Winnie the Pooh
+The Little Prince
+The Velveteen Rabbit
+Curious George
+Clifford the Big Red Dog
+Madeline
+Harriet the Spy
+Ramona and Beezus
+Tuck Everlasting
+Island of the Blue Dolphins
+The Indian in the Cupboard
+Hugo
+The Spiderwick Chronicles
+Nim's Island
+City of Ember
+A Wrinkle in Time
+Artemis Fowl
+The Mortal Instruments: City of Bones|city of bones
+Beautiful Creatures
+The Host
+I Am Number Four
+The 5th Wave
+Miss Peregrine's Home for Peculiar Children|miss peregrine
+Mortal Engines
+Dune: Part Two
+Project Hail Mary
+Annihilation
+Arrival

@@ -1,0 +1,6 @@
+// node daycheck.js DAY 'ds:ans, ans' ...  : prints each Daily Rare prompt of the day (ds, answers), probes typed answers, and lists which daily rows changed vs /tmp/data.before.js
+const fs=require("fs"),vm=require("vm");function L(f){const w={},ctx={window:w};vm.createContext(ctx);vm.runInContext(fs.readFileSync(f,"utf8"),ctx);vm.runInContext(fs.readFileSync("engine.js","utf8"),ctx);return [w.GILLION_DATA,w.GillionEngine.create(w.GILLION_DATA)]}
+const [D,E]=L("data.js"),[B]=L("/tmp/data.before.js");const d=+process.argv[2];const ps=E.daily("r",d).prompts||E.daily("r",d);
+ps.forEach(p=>console.log((p.ds.startsWith("d_")?"ok ":"NOT-D ")+p.ds,p.a.length,"|",p.q.slice(0,60)));
+for(const a of process.argv.slice(3)){const i=a.indexOf(":"),ds=a.slice(0,i),p=ps.find(p=>p.ds===ds);if(!p){console.log("no prompt",ds);continue}console.log("##",ds,a.slice(i+1).split(",").map(t=>{const g=E.judge(p,t.trim());return t.trim()+"→"+(g.status==="ok"?g.display+" "+g.pts:g.status)}).join(" | "))}
+const ch=new Set();for(let x=0;x<=32;x++)for(const m of ["r","c"])D.daily[m][x].forEach((pi,i)=>{if(D.prompts[pi].q!==B.prompts[B.daily[m][x][i]].q)ch.add(x+m)});console.log("daily rows changed:",[...ch].join(" "));

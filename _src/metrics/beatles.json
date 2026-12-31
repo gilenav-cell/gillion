@@ -1,0 +1,1056 @@
+{
+"question": "Name a song by the Beatles",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Hey Jude",
+"value": 31181,
+"source": "Hey_Jude"
+},
+{
+"answer": "Let It Be",
+"value": 24374,
+"source": "Let_It_Be_(song)"
+},
+{
+"answer": "Here Comes the Sun",
+"value": 16960,
+"source": "Here_Comes_the_Sun"
+},
+{
+"answer": "Yellow Submarine",
+"value": 19916,
+"source": "Yellow_Submarine_(song)"
+},
+{
+"answer": "Come Together",
+"value": 16788,
+"source": "Come_Together"
+},
+{
+"answer": "Yesterday",
+"value": 15749,
+"source": "Yesterday_(song)"
+},
+{
+"answer": "Twist and Shout",
+"value": 17443,
+"source": "Twist_and_Shout"
+},
+{
+"answer": "Eleanor Rigby",
+"value": 20926,
+"source": "Eleanor_Rigby"
+},
+{
+"answer": "Strawberry Fields Forever",
+"value": 20132,
+"source": "Strawberry_Fields_Forever"
+},
+{
+"answer": "While My Guitar Gently Weeps",
+"value": 23444,
+"source": "While_My_Guitar_Gently_Weeps"
+},
+{
+"answer": "Blackbird",
+"value": 15043,
+"source": "Blackbird_(Beatles_song)"
+},
+{
+"answer": "All You Need Is Love",
+"value": 12574,
+"source": "All_You_Need_Is_Love"
+},
+{
+"answer": "I Want to Hold Your Hand",
+"value": 11092,
+"source": "I_Want_to_Hold_Your_Hand"
+},
+{
+"answer": "Penny Lane",
+"value": 14027,
+"source": "Penny_Lane"
+},
+{
+"answer": "Something",
+"value": 15585,
+"source": "Something_(Beatles_song)"
+},
+{
+"answer": "Lucy in the Sky with Diamonds",
+"value": 12839,
+"source": "Lucy_in_the_Sky_with_Diamonds"
+},
+{
+"answer": "With a Little Help from My Friends",
+"value": 14528,
+"source": "With_a_Little_Help_from_My_Friends"
+},
+{
+"answer": "Get Back",
+"value": 12694,
+"source": "Get_Back"
+},
+{
+"answer": "Love Me Do",
+"value": 10991,
+"source": "Love_Me_Do"
+},
+{
+"answer": "Ob-La-Di, Ob-La-Da",
+"value": 11970,
+"source": "Ob-La-Di,_Ob-La-Da"
+},
+{
+"answer": "In My Life",
+"value": 11246,
+"source": "In_My_Life"
+},
+{
+"answer": "Helter Skelter",
+"value": 21837,
+"source": "Helter_Skelter_(song)"
+},
+{
+"answer": "Help!",
+"value": 7812,
+"source": "Help!_(song)"
+},
+{
+"answer": "She Loves You",
+"value": 8375,
+"source": "She_Loves_You"
+},
+{
+"answer": "Revolution",
+"value": 10770,
+"source": "Revolution_(Beatles_song)"
+},
+{
+"answer": "A Day in the Life",
+"value": 16455,
+"source": "A_Day_in_the_Life"
+},
+{
+"answer": "Back in the U.S.S.R.",
+"value": 10621,
+"source": "Back_in_the_U.S.S.R."
+},
+{
+"answer": "Paperback Writer",
+"value": 9692,
+"source": "Paperback_Writer"
+},
+{
+"answer": "I Am the Walrus",
+"value": 12418,
+"source": "I_Am_the_Walrus"
+},
+{
+"answer": "Octopus's Garden",
+"value": 9279,
+"source": "Octopus's_Garden"
+},
+{
+"answer": "Norwegian Wood",
+"value": 10215,
+"source": "Norwegian_Wood_(This_Bird_Has_Flown)"
+},
+{
+"answer": "A Hard Day's Night",
+"value": 6066,
+"source": "A_Hard_Day's_Night_(song)"
+},
+{
+"answer": "The Long and Winding Road",
+"value": 10984,
+"source": "The_Long_and_Winding_Road"
+},
+{
+"answer": "Day Tripper",
+"value": 7914,
+"source": "Day_Tripper"
+},
+{
+"answer": "Across the Universe",
+"value": 10843,
+"source": "Across_the_Universe"
+},
+{
+"answer": "Ticket to Ride",
+"value": 7596,
+"source": "Ticket_to_Ride_(song)"
+},
+{
+"answer": "Can't Buy Me Love",
+"value": 5620,
+"source": "Can't_Buy_Me_Love"
+},
+{
+"answer": "I Saw Her Standing There",
+"value": 7841,
+"source": "I_Saw_Her_Standing_There"
+},
+{
+"answer": "We Can Work It Out",
+"value": 8277,
+"source": "We_Can_Work_It_Out"
+},
+{
+"answer": "When I'm Sixty-Four",
+"value": 7204,
+"source": "When_I'm_Sixty-Four"
+},
+{
+"answer": "Don't Let Me Down",
+"value": 9037,
+"source": "Don't_Let_Me_Down_(Beatles_song)"
+},
+{
+"answer": "Hello, Goodbye",
+"value": 7370,
+"source": "Hello,_Goodbye"
+},
+{
+"answer": "Lady Madonna",
+"value": 7940,
+"source": "Lady_Madonna"
+},
+{
+"answer": "Michelle",
+"value": 6839,
+"source": "Michelle_(song)"
+},
+{
+"answer": "Please Please Me",
+"value": 5503,
+"source": "Please_Please_Me_(song)"
+},
+{
+"answer": "The End",
+"value": 7016,
+"source": "The_End_(Beatles_song)"
+},
+{
+"answer": "Sgt. Pepper's Lonely Hearts Club Band",
+"value": 4497,
+"source": "Sgt._Pepper's_Lonely_Hearts_Club_Band_(song)"
+},
+{
+"answer": "Here, There and Everywhere",
+"value": 6819,
+"source": "Here,_There_and_Everywhere"
+},
+{
+"answer": "Nowhere Man",
+"value": 5078,
+"source": "Nowhere_Man_(song)"
+},
+{
+"answer": "Eight Days a Week",
+"value": 4382,
+"source": "Eight_Days_a_Week"
+},
+{
+"answer": "All My Loving",
+"value": 4572,
+"source": "All_My_Loving"
+},
+{
+"answer": "Money (That's What I Want)",
+"value": 9369,
+"source": "Money_(That's_What_I_Want)"
+},
+{
+"answer": "The Ballad of John and Yoko",
+"value": 8490,
+"source": "The_Ballad_of_John_and_Yoko"
+},
+{
+"answer": "Please Mister Postman",
+"value": 7522,
+"source": "Please_Mr._Postman"
+},
+{
+"answer": "Carry That Weight",
+"value": 4603,
+"source": "Carry_That_Weight"
+},
+{
+"answer": "Drive My Car",
+"value": 4221,
+"source": "Drive_My_Car_(song)"
+},
+{
+"answer": "Sexy Sadie",
+"value": 4601,
+"source": "Sexy_Sadie"
+},
+{
+"answer": "Hey Bulldog",
+"value": 4403,
+"source": "Hey_Bulldog"
+},
+{
+"answer": "Till There Was You",
+"value": 5618,
+"source": "Till_There_Was_You"
+},
+{
+"answer": "Because",
+"value": 4273,
+"source": "Because_(Beatles_song)"
+},
+{
+"answer": "Being for the Benefit of Mr. Kite!",
+"value": 4399,
+"source": "Being_for_the_Benefit_of_Mr._Kite!"
+},
+{
+"answer": "Roll Over Beethoven",
+"value": 5003,
+"source": "Roll_Over_Beethoven"
+},
+{
+"answer": "Within You Without You",
+"value": 4240,
+"source": "Within_You_Without_You"
+},
+{
+"answer": "Maxwell's Silver Hammer",
+"value": 9664,
+"source": "Maxwell's_Silver_Hammer"
+},
+{
+"answer": "Dear Prudence",
+"value": 8954,
+"source": "Dear_Prudence"
+},
+{
+"answer": "And Your Bird Can Sing",
+"value": 3866,
+"source": "And_Your_Bird_Can_Sing"
+},
+{
+"answer": "For No One",
+"value": 3841,
+"source": "For_No_One"
+},
+{
+"answer": "She Said She Said",
+"value": 3761,
+"source": "She_Said_She_Said"
+},
+{
+"answer": "Good Night",
+"value": 3521,
+"source": "Good_Night_(Beatles_song)"
+},
+{
+"answer": "Golden Slumbers",
+"value": 8008,
+"source": "Golden_Slumbers"
+},
+{
+"answer": "Got to Get You into My Life",
+"value": 7082,
+"source": "Got_to_Get_You_into_My_Life"
+},
+{
+"answer": "Tomorrow Never Knows",
+"value": 10352,
+"source": "Tomorrow_Never_Knows"
+},
+{
+"answer": "Taxman",
+"value": 6874,
+"source": "Taxman"
+},
+{
+"answer": "Now and Then",
+"value": 12129,
+"source": "Now_and_Then_(Beatles_song)"
+},
+{
+"answer": "I'm Only Sleeping",
+"value": 3501,
+"source": "I'm_Only_Sleeping"
+},
+{
+"answer": "I Feel Fine",
+"value": 5509,
+"source": "I_Feel_Fine"
+},
+{
+"answer": "Two of Us",
+"value": 6607,
+"source": "Two_of_Us_(Beatles_song)"
+},
+{
+"answer": "You Never Give Me Your Money",
+"value": 4097,
+"source": "You_Never_Give_Me_Your_Money"
+},
+{
+"answer": "And I Love Her",
+"value": 5026,
+"source": "And_I_Love_Her"
+},
+{
+"answer": "Her Majesty",
+"value": 3796,
+"source": "Her_Majesty_(song)"
+},
+{
+"answer": "Martha My Dear",
+"value": 2742,
+"source": "Martha_My_Dear"
+},
+{
+"answer": "She Came in Through the Bathroom Window",
+"value": 3841,
+"source": "She_Came_In_Through_the_Bathroom_Window"
+},
+{
+"answer": "Rocky Raccoon",
+"value": 5315,
+"source": "Rocky_Raccoon"
+},
+{
+"answer": "Happiness Is a Warm Gun",
+"value": 6856,
+"source": "Happiness_Is_a_Warm_Gun"
+},
+{
+"answer": "From Me to You",
+"value": 4970,
+"source": "From_Me_to_You"
+},
+{
+"answer": "Long Tall Sally",
+"value": 4527,
+"source": "Long_Tall_Sally"
+},
+{
+"answer": "If I Needed Someone",
+"value": 2935,
+"source": "If_I_Needed_Someone"
+},
+{
+"answer": "She's Leaving Home",
+"value": 5412,
+"source": "She's_Leaving_Home"
+},
+{
+"answer": "Rain",
+"value": 5741,
+"source": "Rain_(Beatles_song)"
+},
+{
+"answer": "Sun King",
+"value": 3456,
+"source": "Sun_King_(song)"
+},
+{
+"answer": "Revolution 9",
+"value": 9252,
+"source": "Revolution_9"
+},
+{
+"answer": "Polythene Pam",
+"value": 3231,
+"source": "Polythene_Pam"
+},
+{
+"answer": "This Boy",
+"value": 3011,
+"source": "This_Boy"
+},
+{
+"answer": "The Fool on the Hill",
+"value": 4644,
+"source": "The_Fool_on_the_Hill"
+},
+{
+"answer": "Honey Pie",
+"value": 2329,
+"source": "Honey_Pie"
+},
+{
+"answer": "Free as a Bird",
+"value": 6480,
+"source": "Free_as_a_Bird"
+},
+{
+"answer": "Oh! Darling",
+"value": 4439,
+"source": "Oh!_Darling"
+},
+{
+"answer": "Think for Yourself",
+"value": 2490,
+"source": "Think_for_Yourself"
+},
+{
+"answer": "Good Morning Good Morning",
+"value": 2370,
+"source": "Good_Morning_Good_Morning"
+},
+{
+"answer": "Magical Mystery Tour",
+"value": 1934,
+"source": "Magical_Mystery_Tour_(song)"
+},
+{
+"answer": "I've Got a Feeling",
+"value": 2895,
+"source": "I've_Got_a_Feeling"
+},
+{
+"answer": "Anna (Go to Him)",
+"value": null,
+"source": null
+},
+{
+"answer": "All Together Now",
+"value": 2276,
+"source": "All_Together_Now_(The_Farm_song)"
+},
+{
+"answer": "Piggies",
+"value": 2985,
+"source": "Piggies"
+},
+{
+"answer": "Do You Want to Know a Secret",
+"value": 5247,
+"source": "Do_You_Want_to_Know_a_Secret"
+},
+{
+"answer": "Real Love",
+"value": 5351,
+"source": "Real_Love_(Beatles_song)"
+},
+{
+"answer": "You Won't See Me",
+"value": 2298,
+"source": "You_Won't_See_Me"
+},
+{
+"answer": "Birthday",
+"value": 3565,
+"source": "Birthday_(Beatles_song)"
+},
+{
+"answer": "Mean Mr. Mustard",
+"value": 2609,
+"source": "Mean_Mr._Mustard"
+},
+{
+"answer": "Run for Your Life",
+"value": 2251,
+"source": "Run_for_Your_Life_(Beatles_song)"
+},
+{
+"answer": "She's a Woman",
+"value": 2326,
+"source": "She's_a_Woman"
+},
+{
+"answer": "I'm Looking Through You",
+"value": 2069,
+"source": "I'm_Looking_Through_You"
+},
+{
+"answer": "You Can't Do That",
+"value": 2209,
+"source": "You_Can't_Do_That"
+},
+{
+"answer": "Boys",
+"value": 2499,
+"source": "Boys_(Britney_Spears_song)"
+},
+{
+"answer": "Baby You're a Rich Man",
+"value": 4286,
+"source": "Baby,_You're_a_Rich_Man"
+},
+{
+"answer": "Glass Onion",
+"value": 3616,
+"source": "Glass_Onion_(song)"
+},
+{
+"answer": "You've Got to Hide Your Love Away",
+"value": 4066,
+"source": "You've_Got_to_Hide_Your_Love_Away"
+},
+{
+"answer": "Tell Me Why",
+"value": 2739,
+"source": "Tell_Me_Why_(Supermode_song)"
+},
+{
+"answer": "I Need You",
+"value": 2613,
+"source": "I_Need_You_(Beatles_song)"
+},
+{
+"answer": "The Night Before",
+"value": 1952,
+"source": "The_Night_Before_(song)"
+},
+{
+"answer": "I'm Down",
+"value": 2136,
+"source": "I'm_Down"
+},
+{
+"answer": "I Will",
+"value": 3333,
+"source": "I_Will"
+},
+{
+"answer": "Getting Better",
+"value": 3039,
+"source": "Getting_Better"
+},
+{
+"answer": "I Want You (She's So Heavy)",
+"value": 2980,
+"source": "I_Want_You_(Savage_Garden_song)"
+},
+{
+"answer": "Act Naturally",
+"value": 4751,
+"source": "Act_Naturally"
+},
+{
+"answer": "Don't Pass Me By",
+"value": 4253,
+"source": "Don't_Pass_Me_By"
+},
+{
+"answer": "Julia",
+"value": 3104,
+"source": "Julia_(Beatles_song)"
+},
+{
+"answer": "I've Just Seen a Face",
+"value": 3510,
+"source": "I've_Just_Seen_a_Face"
+},
+{
+"answer": "I'm So Tired",
+"value": 1090,
+"source": "I'm_So_Tired_(Fugazi_song)"
+},
+{
+"answer": "Lovely Rita",
+"value": 2820,
+"source": "Lovely_Rita"
+},
+{
+"answer": "Yer Blues",
+"value": 2906,
+"source": "Yer_Blues"
+},
+{
+"answer": "Good Day Sunshine",
+"value": 2373,
+"source": "Good_Day_Sunshine"
+},
+{
+"answer": "I'll Be Back",
+"value": 1400,
+"source": "I'll_Be_Back_(song)"
+},
+{
+"answer": "I Wanna Be Your Man",
+"value": 5394,
+"source": "I_Wanna_Be_Your_Man"
+},
+{
+"answer": "Maggie Mae",
+"value": 3367,
+"source": "Maggie_May_(folk_song)"
+},
+{
+"answer": "The Continuing Story of Bungalow Bill",
+"value": 3480,
+"source": "The_Continuing_Story_of_Bungalow_Bill"
+},
+{
+"answer": "Matchbox",
+"value": 1997,
+"source": "Matchbox_(song)"
+},
+{
+"answer": "Chains",
+"value": 1869,
+"source": "Chains_(Cookies_song)"
+},
+{
+"answer": "It Won't Be Long",
+"value": 1357,
+"source": "It_Won't_Be_Long"
+},
+{
+"answer": "You Know My Name (Look Up the Number)",
+"value": 6055,
+"source": "You_Know_My_Name"
+},
+{
+"answer": "I Should Have Known Better",
+"value": 1162,
+"source": "I_Should_Have_Known_Better_(Jim_Diamond_song)"
+},
+{
+"answer": "Fixing a Hole",
+"value": 2477,
+"source": "Fixing_a_Hole"
+},
+{
+"answer": "Misery",
+"value": 1685,
+"source": "Misery_(Beatles_song)"
+},
+{
+"answer": "I Call Your Name",
+"value": 2037,
+"source": "I_Call_Your_Name"
+},
+{
+"answer": "The Word",
+"value": 1645,
+"source": "The_Word_(song)"
+},
+{
+"answer": "One After 909",
+"value": 3027,
+"source": "One_After_909"
+},
+{
+"answer": "Yes It Is",
+"value": 1964,
+"source": "Yes_It_Is"
+},
+{
+"answer": "It's All Too Much",
+"value": 3364,
+"source": "It's_All_Too_Much"
+},
+{
+"answer": "If I Fell",
+"value": 2579,
+"source": "If_I_Fell"
+},
+{
+"answer": "No Reply",
+"value": 1584,
+"source": "No_Reply_(song)"
+},
+{
+"answer": "Savoy Truffle",
+"value": 3061,
+"source": "Savoy_Truffle"
+},
+{
+"answer": "Bad Boy",
+"value": 1517,
+"source": "Bad_Boy_(Larry_Williams_song)"
+},
+{
+"answer": "Baby It's You",
+"value": 4459,
+"source": "Baby_It's_You"
+},
+{
+"answer": "Wait",
+"value": 1312,
+"source": "Wait_(Beatles_song)"
+},
+{
+"answer": "I'm a Loser",
+"value": 1484,
+"source": "I'm_a_Loser"
+},
+{
+"answer": "I'll Follow the Sun",
+"value": 2405,
+"source": "I'll_Follow_the_Sun"
+},
+{
+"answer": "A Taste of Honey",
+"value": 4296,
+"source": "A_Taste_of_Honey_(song)"
+},
+{
+"answer": "Girl",
+"value": 2323,
+"source": "Girl_(Beatles_song)"
+},
+{
+"answer": "Everybody's Got Something to Hide Except Me and My Monkey",
+"value": 2818,
+"source": "Everybody's_Got_Something_to_Hide_Except_Me_and_My_Monkey"
+},
+{
+"answer": "Why Don't We Do It in the Road?",
+"value": 2710,
+"source": "Why_Don't_We_Do_It_in_the_Road?"
+},
+{
+"answer": "Things We Said Today",
+"value": 2298,
+"source": "Things_We_Said_Today"
+},
+{
+"answer": "Rock and Roll Music",
+"value": 3113,
+"source": "Rock_and_Roll_Music_(song)"
+},
+{
+"answer": "Long, Long, Long",
+"value": 2642,
+"source": "Long,_Long,_Long"
+},
+{
+"answer": "Mother Nature's Son",
+"value": 1998,
+"source": "Mother_Nature's_Son"
+},
+{
+"answer": "Kansas City",
+"value": 3199,
+"source": "Kansas_City_(Leiber_and_Stoller_song)"
+},
+{
+"answer": "Love You To",
+"value": 2906,
+"source": "Love_You_To"
+},
+{
+"answer": "Doctor Robert",
+"value": 2863,
+"source": "Doctor_Robert"
+},
+{
+"answer": "You Really Got a Hold on Me",
+"value": 3553,
+"source": "You've_Really_Got_a_Hold_on_Me"
+},
+{
+"answer": "P.S. I Love You",
+"value": 2292,
+"source": "P.S._I_Love_You_(Beatles_song)"
+},
+{
+"answer": "For You Blue",
+"value": 2407,
+"source": "For_You_Blue"
+},
+{
+"answer": "Cry Baby Cry",
+"value": 2546,
+"source": "Cry_Baby_Cry"
+},
+{
+"answer": "Slow Down",
+"value": 1306,
+"source": "Slow_Down_(Bobby_Valentino_song)"
+},
+{
+"answer": "Dig a Pony",
+"value": 2275,
+"source": "Dig_a_Pony"
+},
+{
+"answer": "Flying",
+"value": 51,
+"source": "Flying_(Beatles_song)"
+},
+{
+"answer": "Blue Jay Way",
+"value": 2437,
+"source": "Blue_Jay_Way"
+},
+{
+"answer": "Old Brown Shoe",
+"value": 3541,
+"source": "Old_Brown_Shoe"
+},
+{
+"answer": "What Goes On",
+"value": 2533,
+"source": "What_Goes_On_(Beatles_song)"
+},
+{
+"answer": "Another Girl",
+"value": 912,
+"source": "Another_Girl"
+},
+{
+"answer": "Wild Honey Pie",
+"value": 2261,
+"source": "Wild_Honey_Pie"
+},
+{
+"answer": "Any Time at All",
+"value": 878,
+"source": "Any_Time_at_All"
+},
+{
+"answer": "The Inner Light",
+"value": 3375,
+"source": "The_Inner_Light_(song)"
+},
+{
+"answer": "Your Mother Should Know",
+"value": 2081,
+"source": "Your_Mother_Should_Know"
+},
+{
+"answer": "Dig It",
+"value": 1557,
+"source": "Dig_It_(Beatles_song)"
+},
+{
+"answer": "I Want to Tell You",
+"value": 1876,
+"source": "I_Want_to_Tell_You"
+},
+{
+"answer": "I'm Happy Just to Dance with You",
+"value": 2142,
+"source": "I'm_Happy_Just_to_Dance_with_You"
+},
+{
+"answer": "Honey Don't",
+"value": 1729,
+"source": "Honey_Don't"
+},
+{
+"answer": "Dizzy Miss Lizzy",
+"value": 1569,
+"source": "Dizzy,_Miss_Lizzy"
+},
+{
+"answer": "Every Little Thing",
+"value": 1700,
+"source": "Every_Little_Thing_(Beatles_song)"
+},
+{
+"answer": "It's Only Love",
+"value": 1405,
+"source": "It's_Only_Love_(Bryan_Adams_and_Tina_Turner_song)"
+},
+{
+"answer": "You're Going to Lose That Girl",
+"value": 1443,
+"source": "You're_Going_to_Lose_That_Girl"
+},
+{
+"answer": "Mr. Moonlight",
+"value": 1444,
+"source": "Mr._Moonlight_(song)"
+},
+{
+"answer": "Baby's in Black",
+"value": 1408,
+"source": "Baby's_in_Black"
+},
+{
+"answer": "Don't Bother Me",
+"value": 1583,
+"source": "Don't_Bother_Me"
+},
+{
+"answer": "I'll Cry Instead",
+"value": 1530,
+"source": "I'll_Cry_Instead"
+},
+{
+"answer": "Ask Me Why",
+"value": 1762,
+"source": "Ask_Me_Why"
+},
+{
+"answer": "Tell Me What You See",
+"value": 1084,
+"source": "Tell_Me_What_You_See"
+},
+{
+"answer": "You Like Me Too Much",
+"value": 1014,
+"source": "You_Like_Me_Too_Much"
+},
+{
+"answer": "I Don't Want to Spoil the Party",
+"value": 1288,
+"source": "I_Don't_Want_to_Spoil_the_Party"
+},
+{
+"answer": "There's a Place",
+"value": 1517,
+"source": "There's_a_Place"
+},
+{
+"answer": "Everybody's Trying to Be My Baby",
+"value": 1032,
+"source": "Everybody's_Trying_to_Be_My_Baby"
+},
+{
+"answer": "Hold Me Tight",
+"value": 1156,
+"source": "Hold_Me_Tight"
+},
+{
+"answer": "All I've Got to Do",
+"value": 1065,
+"source": "All_I've_Got_to_Do"
+},
+{
+"answer": "Words of Love",
+"value": 587,
+"source": "Words_of_Love_(The_Mamas_&_the_Papas_song)"
+},
+{
+"answer": "What You're Doing",
+"value": 909,
+"source": "What_You're_Doing"
+},
+{
+"answer": "I'll Get You",
+"value": 1383,
+"source": "I'll_Get_You"
+},
+{
+"answer": "Thank You Girl",
+"value": 1216,
+"source": "Thank_You_Girl"
+},
+{
+"answer": "Little Child",
+"value": 914,
+"source": "Little_Child"
+},
+{
+"answer": "Not a Second Time",
+"value": 1056,
+"source": "Not_a_Second_Time"
+},
+{
+"answer": "When I Get Home",
+"value": 637,
+"source": "When_I_Get_Home"
+},
+{
+"answer": "Devil in Her Heart",
+"value": 996,
+"source": "Devil_in_His_Heart"
+}
+]
+}

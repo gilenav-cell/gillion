@@ -1,0 +1,826 @@
+{
+"question": "Name a first name that starts with the letter P (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Patrick",
+"value": 70183,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paul",
+"value": 69433,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Peter",
+"value": 68438,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phillip",
+"value": 61689,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Preston",
+"value": 57087,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Patricia",
+"value": 56188,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pedro",
+"value": 55530,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Priscilla",
+"value": 52302,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paige",
+"value": 49912,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pamela",
+"value": 48904,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paula",
+"value": 47633,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pablo",
+"value": 45795,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Parker",
+"value": 36642,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Perry",
+"value": 34957,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Penelope",
+"value": 30943,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Peggy",
+"value": 29154,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Peyton",
+"value": 28355,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Patrice",
+"value": 27730,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pauline",
+"value": 23868,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paris",
+"value": 23345,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phyllis",
+"value": 22672,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Piper",
+"value": 21628,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phoebe",
+"value": 21584,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pierre",
+"value": 21077,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paulette",
+"value": 18560,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Presley",
+"value": 17352,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pierce",
+"value": 16608,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paisley",
+"value": 16565,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phoenix",
+"value": 16142,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paola",
+"value": 16018,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Prince",
+"value": 15789,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pearl",
+"value": 15555,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Percy",
+"value": 15066,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Perla",
+"value": 14942,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Precious",
+"value": 14752,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paxton",
+"value": 14640,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Polly",
+"value": 13904,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paulina",
+"value": 13234,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Porter",
+"value": 13025,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pamala",
+"value": 8275,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Patrica",
+"value": 8121,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Princess",
+"value": 7988,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paislee",
+"value": 7540,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Princeton",
+"value": 6890,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pattie",
+"value": 5416,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Poppy",
+"value": 5387,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Palmer",
+"value": 5135,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Portia",
+"value": 4694,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pasquale",
+"value": 3842,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paloma",
+"value": 3780,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pennie",
+"value": 3705,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Patience",
+"value": 3615,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Peggie",
+"value": 2610,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paityn",
+"value": 2437,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Parrish",
+"value": 2087,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pernell",
+"value": 1861,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Porsha",
+"value": 1833,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Persephone",
+"value": 1581,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Promise",
+"value": 1519,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phylicia",
+"value": 1423,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Petra",
+"value": 1337,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pamella",
+"value": 1267,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pranav",
+"value": 1157,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paisleigh",
+"value": 817,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Penni",
+"value": 626,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pansy",
+"value": 272,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Payten",
+"value": 254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pandora",
+"value": 217,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Paulo",
+"value": 193,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Patric",
+"value": 176,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Phillis",
+"value": 167,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Priscila",
+"value": 154,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Porsche",
+"value": 115,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Perri",
+"value": 51,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pamelia",
+"value": 47,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pepper",
+"value": 45,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pyper",
+"value": 26,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Pauletta",
+"value": 1,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Priya",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Philippa",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pilar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prudence",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paco",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paolo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pascal",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pharrell",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Phineas",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pietro",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Piotr",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Placido",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Plato",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Powell",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prescott",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Price",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Patton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Penn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Perseus",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Peregrine",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pike",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Porfirio",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Primo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pradeep",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prakash",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Parvati",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Padma",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Parisa",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Peaches",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Petunia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Philomena",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pixie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Posey",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Primrose",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Petal",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Posy",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Padraig",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Page",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paquita",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paresh",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pascale",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paulie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pavel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pavlos",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Peder",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pelham",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Per",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Petey",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Petros",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Phaedra",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Phelan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Philippe",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Philo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Piero",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pieter",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pip",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Phinn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pierson",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pilot",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Poe",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prentice",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Purnell",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Parth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Puneet",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pooja",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Praveen",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Preeti",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Priyanka",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prosper",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prue",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Purvi",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Palesa",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Patrizia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pernilla",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Petronella",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Peony",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pleasance",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Plum",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Prairie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Purnima",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Paxtyn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Perrin",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Peta",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pinchas",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Pomona",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

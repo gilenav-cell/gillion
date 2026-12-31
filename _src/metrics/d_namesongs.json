@@ -1,0 +1,1756 @@
+{
+"question": "Name a song with a woman's first name in the title",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Billie Jean",
+"value": 50251,
+"source": "Billie_Jean"
+},
+{
+"answer": "Sweet Caroline",
+"value": 19961,
+"source": "Sweet_Caroline"
+},
+{
+"answer": "Layla",
+"value": 24898,
+"source": "Layla"
+},
+{
+"answer": "Hey There Delilah",
+"value": 21041,
+"source": "Hey_There_Delilah"
+},
+{
+"answer": "Jolene",
+"value": 15431,
+"source": "Jolene"
+},
+{
+"answer": "Come On Eileen",
+"value": 18000,
+"source": "Come_On_Eileen"
+},
+{
+"answer": "Proud Mary",
+"value": 19605,
+"source": "Proud_Mary"
+},
+{
+"answer": "Roxanne",
+"value": 9448,
+"source": "Roxanne_(The_Police_song)"
+},
+{
+"answer": "The Fate of Ophelia",
+"value": 21597,
+"source": "The_Fate_of_Ophelia"
+},
+{
+"answer": "Mary Had a Little Lamb",
+"value": 11644,
+"source": "Mary_Had_a_Little_Lamb"
+},
+{
+"answer": "Eleanor Rigby",
+"value": 20926,
+"source": "Eleanor_Rigby"
+},
+{
+"answer": "Rosanna",
+"value": 10327,
+"source": "Rosanna_(song)"
+},
+{
+"answer": "Jessie's Girl",
+"value": 7413,
+"source": "Jessie's_Girl"
+},
+{
+"answer": "Gloria",
+"value": 9123,
+"source": "Gloria_(Them_song)"
+},
+{
+"answer": "Lucy in the Sky with Diamonds",
+"value": 12839,
+"source": "Lucy_in_the_Sky_with_Diamonds"
+},
+{
+"answer": "Dear Prudence",
+"value": 8954,
+"source": "Dear_Prudence"
+},
+{
+"answer": "Michelle",
+"value": 6839,
+"source": "Michelle_(song)"
+},
+{
+"answer": "Rhiannon",
+"value": 9131,
+"source": "Rhiannon_(song)"
+},
+{
+"answer": "Lola",
+"value": 13655,
+"source": "Lola_(song)"
+},
+{
+"answer": "Barbara Ann",
+"value": 4928,
+"source": "Barbara_Ann"
+},
+{
+"answer": "Angie",
+"value": 5644,
+"source": "Angie_(song)"
+},
+{
+"answer": "Brandy (You're a Fine Girl)",
+"value": 9514,
+"source": "Brandy_(You're_a_Fine_Girl)"
+},
+{
+"answer": "Sara",
+"value": 5146,
+"source": "Sara_(Fleetwood_Mac_song)"
+},
+{
+"answer": "Mony Mony",
+"value": 8154,
+"source": "Mony_Mony"
+},
+{
+"answer": "Peggy Sue",
+"value": 3797,
+"source": "Peggy_Sue"
+},
+{
+"answer": "867-5309/Jenny",
+"value": 17002,
+"source": "867-5309/Jenny"
+},
+{
+"answer": "Valerie",
+"value": 12891,
+"source": "Valerie_(Steve_Winwood_song)"
+},
+{
+"answer": "Stacy's Mom",
+"value": 14696,
+"source": "Stacy's_Mom"
+},
+{
+"answer": "Elizabeth Taylor",
+"value": 7791,
+"source": "Elizabeth_Taylor_(song)"
+},
+{
+"answer": "Beth",
+"value": 4065,
+"source": "Beth_(song)"
+},
+{
+"answer": "Mandy",
+"value": 4126,
+"source": "Brandy_(Scott_English_song)"
+},
+{
+"answer": "Julia",
+"value": 3104,
+"source": "Julia_(Beatles_song)"
+},
+{
+"answer": "Delta Dawn",
+"value": 9043,
+"source": "Delta_Dawn"
+},
+{
+"answer": "Long Tall Sally",
+"value": 4527,
+"source": "Long_Tall_Sally"
+},
+{
+"answer": "Help Me, Rhonda",
+"value": 3993,
+"source": "Help_Me,_Rhonda"
+},
+{
+"answer": "Lovely Rita",
+"value": 2820,
+"source": "Lovely_Rita"
+},
+{
+"answer": "Dirty Diana",
+"value": 16036,
+"source": "Dirty_Diana"
+},
+{
+"answer": "Maggie May",
+"value": 3367,
+"source": "Maggie_May_(folk_song)"
+},
+{
+"answer": "Runaround Sue",
+"value": 3839,
+"source": "Runaround_Sue"
+},
+{
+"answer": "Mary Jane's Last Dance",
+"value": 7830,
+"source": "Mary_Jane's_Last_Dance"
+},
+{
+"answer": "Martha My Dear",
+"value": 2742,
+"source": "Martha_My_Dear"
+},
+{
+"answer": "Georgia on My Mind",
+"value": 9087,
+"source": "Georgia_on_My_Mind"
+},
+{
+"answer": "Good Golly, Miss Molly",
+"value": 2145,
+"source": "Good_Golly,_Miss_Molly"
+},
+{
+"answer": "Donna",
+"value": 3966,
+"source": "Donna_(Ritchie_Valens_song)"
+},
+{
+"answer": "Mary, Mary, Quite Contrary",
+"value": 13205,
+"source": "Mary,_Mary,_Quite_Contrary"
+},
+{
+"answer": "Cecilia",
+"value": 4149,
+"source": "Cecilia_(Simon_&_Garfunkel_song)"
+},
+{
+"answer": "Suzanne",
+"value": 4303,
+"source": "Suzanne_(Leonard_Cohen_song)"
+},
+{
+"answer": "Sherry",
+"value": 2827,
+"source": "Sherry_(song)"
+},
+{
+"answer": "Sweet Jane",
+"value": 4084,
+"source": "Sweet_Jane"
+},
+{
+"answer": "Amanda",
+"value": 2611,
+"source": "Amanda_(Boston_song)"
+},
+{
+"answer": "Jenny from the Block",
+"value": 4231,
+"source": "Jenny_from_the_Block"
+},
+{
+"answer": "Annie's Song",
+"value": 7585,
+"source": "Annie's_Song"
+},
+{
+"answer": "Maybellene",
+"value": 2968,
+"source": "Maybellene"
+},
+{
+"answer": "My Sharona",
+"value": 18792,
+"source": "My_Sharona"
+},
+{
+"answer": "Ruby Tuesday",
+"value": 6992,
+"source": "Ruby_Tuesday_(song)"
+},
+{
+"answer": "Diana",
+"value": 2889,
+"source": "Diana_(Paul_Anka_song)"
+},
+{
+"answer": "Carrie",
+"value": 2060,
+"source": "Carrie_(Europe_song)"
+},
+{
+"answer": "Maria Maria",
+"value": 6531,
+"source": "Maria_Maria"
+},
+{
+"answer": "Iris",
+"value": 30761,
+"source": "Iris_(song)"
+},
+{
+"answer": "Amie",
+"value": 4037,
+"source": "Amie_(song)"
+},
+{
+"answer": "Clementine",
+"value": 10126,
+"source": "Clementine"
+},
+{
+"answer": "Bette Davis Eyes",
+"value": 15961,
+"source": "Bette_Davis_Eyes"
+},
+{
+"answer": "Oh! Carol",
+"value": 2383,
+"source": "Oh!_Carol"
+},
+{
+"answer": "Wake Up Little Susie",
+"value": 2134,
+"source": "Wake_Up_Little_Susie"
+},
+{
+"answer": "Chiquitita",
+"value": 5922,
+"source": "Chiquitita"
+},
+{
+"answer": "Maria",
+"value": 5011,
+"source": "Maria_(Blondie_song)"
+},
+{
+"answer": "Hailie's Song",
+"value": 26036,
+"source": "The_Eminem_Show"
+},
+{
+"answer": "Wendy",
+"value": 10261,
+"source": "Wendy_(singer)"
+},
+{
+"answer": "Sweet Melissa",
+"value": 2776,
+"source": "Melissa_(song)"
+},
+{
+"answer": "Mustang Sally",
+"value": 5517,
+"source": "Mustang_Sally_(song)"
+},
+{
+"answer": "Oh! Susanna",
+"value": 7011,
+"source": "Oh!_Susanna"
+},
+{
+"answer": "Oh Sheila",
+"value": 2395,
+"source": "Oh_Sheila"
+},
+{
+"answer": "Along Comes Mary",
+"value": 2693,
+"source": "Along_Comes_Mary"
+},
+{
+"answer": "The Wind Cries Mary",
+"value": 2792,
+"source": "The_Wind_Cries_Mary"
+},
+{
+"answer": "Ruby, Don't Take Your Love to Town",
+"value": 3347,
+"source": "Ruby,_Don't_Take_Your_Love_to_Town"
+},
+{
+"answer": "Cracklin' Rosie",
+"value": 3050,
+"source": "Cracklin'_Rosie"
+},
+{
+"answer": "Elvira",
+"value": 3216,
+"source": "Elvira_(song)"
+},
+{
+"answer": "Lucille",
+"value": 1589,
+"source": "Lucille_(Little_Richard_song)"
+},
+{
+"answer": "Barbara Streisand",
+"value": 198390,
+"source": "Barbra_Streisand"
+},
+{
+"answer": "Maggie Mae",
+"value": 8029,
+"source": "Maggie_May"
+},
+{
+"answer": "Nikita",
+"value": 3457,
+"source": "Nikita_(song)"
+},
+{
+"answer": "Sweet Georgia Brown",
+"value": 2594,
+"source": "Sweet_Georgia_Brown"
+},
+{
+"answer": "Alison",
+"value": 1806,
+"source": "Alison_(song)"
+},
+{
+"answer": "Goodnight, Irene",
+"value": 4649,
+"source": "Goodnight,_Irene"
+},
+{
+"answer": "Polly",
+"value": 6068,
+"source": "Polly_(Nirvana_song)"
+},
+{
+"answer": "Janie's Got a Gun",
+"value": 5801,
+"source": "Janie's_Got_a_Gun"
+},
+{
+"answer": "Mary, Did You Know?",
+"value": 2093,
+"source": "Mary,_Did_You_Know?"
+},
+{
+"answer": "Black Betty",
+"value": 16570,
+"source": "Black_Betty"
+},
+{
+"answer": "Ruby",
+"value": 2577,
+"source": "Ruby_(Kaiser_Chiefs_song)"
+},
+{
+"answer": "Mame",
+"value": 3879,
+"source": "MAME"
+},
+{
+"answer": "Angie Baby",
+"value": 1509,
+"source": "Angie_Baby"
+},
+{
+"answer": "Sadie Hawkins Dance",
+"value": 5088,
+"source": "Sadie_Hawkins_dance"
+},
+{
+"answer": "Delilah",
+"value": 5137,
+"source": "Delilah_(Tom_Jones_song)"
+},
+{
+"answer": "Frances Farmer Will Have Her Revenge on Seattle",
+"value": null,
+"source": null
+},
+{
+"answer": "Mary's Song (Oh My My My)",
+"value": null,
+"source": null
+},
+{
+"answer": "Daisy Bell",
+"value": 16814,
+"source": "Daisy_Bell"
+},
+{
+"answer": "Hello, Dolly!",
+"value": 2878,
+"source": "Hello,_Dolly!_(song)"
+},
+{
+"answer": "Caroline, No",
+"value": 3115,
+"source": "Caroline,_No"
+},
+{
+"answer": "Lay Down Sally",
+"value": 2373,
+"source": "Lay_Down_Sally"
+},
+{
+"answer": "Kim",
+"value": 3783,
+"source": "Kim_(song)"
+},
+{
+"answer": "Windy",
+"value": 2909,
+"source": "Windy_(song)"
+},
+{
+"answer": "Molly Malone",
+"value": 12438,
+"source": "Molly_Malone"
+},
+{
+"answer": "Judy Is a Punk",
+"value": null,
+"source": null
+},
+{
+"answer": "Hazel",
+"value": 8728,
+"source": "Hazel"
+},
+{
+"answer": "Peg",
+"value": 6291,
+"source": "Peg_(song)"
+},
+{
+"answer": "Sweet Virginia",
+"value": 1523,
+"source": "Sweet_Virginia"
+},
+{
+"answer": "My Bonnie Lies over the Ocean",
+"value": 8762,
+"source": "My_Bonnie_Lies_over_the_Ocean"
+},
+{
+"answer": "Candy's Room",
+"value": null,
+"source": null
+},
+{
+"answer": "Suite: Judy Blue Eyes",
+"value": 5213,
+"source": "Suite:_Judy_Blue_Eyes"
+},
+{
+"answer": "Pictures of Lily",
+"value": 1959,
+"source": "Pictures_of_Lily"
+},
+{
+"answer": "Helena",
+"value": 7016,
+"source": "Helena_(song)"
+},
+{
+"answer": "Margaret",
+"value": 6628,
+"source": "Margaret_(song)"
+},
+{
+"answer": "Minnie the Moocher",
+"value": 6355,
+"source": "Minnie_the_Moocher"
+},
+{
+"answer": "Betty",
+"value": 3115,
+"source": "Betty_(Taylor_Swift_song)"
+},
+{
+"answer": "Susie Q",
+"value": 6167,
+"source": "Susie_Q_(song)"
+},
+{
+"answer": "Evangeline",
+"value": 5993,
+"source": "Evangeline"
+},
+{
+"answer": "Brenda's Got a Baby",
+"value": 2653,
+"source": "Brenda's_Got_a_Baby"
+},
+{
+"answer": "See Emily Play",
+"value": 5188,
+"source": "See_Emily_Play"
+},
+{
+"answer": "Veronica",
+"value": 1620,
+"source": "Veronica_(song)"
+},
+{
+"answer": "Jane Says",
+"value": 2189,
+"source": "Jane_Says"
+},
+{
+"answer": "Romeo and Juliet",
+"value": 4988,
+"source": "Romeo_and_Juliet_(Dire_Straits_song)"
+},
+{
+"answer": "Love Grows (Where My Rosemary Goes)",
+"value": 4698,
+"source": "Love_Grows_(Where_My_Rosemary_Goes)"
+},
+{
+"answer": "Jessica",
+"value": 933,
+"source": "Jessica"
+},
+{
+"answer": "Sexy Sadie",
+"value": 4601,
+"source": "Sexy_Sadie"
+},
+{
+"answer": "Walk Away Renée",
+"value": 4342,
+"source": "Walk_Away_Renée"
+},
+{
+"answer": "Grace Kelly",
+"value": 4174,
+"source": "Grace_Kelly_(song)"
+},
+{
+"answer": "Elenore",
+"value": 1620,
+"source": "Elenore"
+},
+{
+"answer": "Darling Nikki",
+"value": 4083,
+"source": "Darling_Nikki"
+},
+{
+"answer": "Sally Can't Dance",
+"value": 3577,
+"source": "Sally_Can't_Dance"
+},
+{
+"answer": "Georgy Girl",
+"value": 3532,
+"source": "Georgy_Girl_(song)"
+},
+{
+"answer": "Sylvia's Mother",
+"value": 3370,
+"source": "Sylvia's_Mother"
+},
+{
+"answer": "Rosa Parks",
+"value": 1754,
+"source": "Rosa_Parks_(song)"
+},
+{
+"answer": "Polythene Pam",
+"value": 3231,
+"source": "Polythene_Pam"
+},
+{
+"answer": "Kayleigh",
+"value": 3229,
+"source": "Kayleigh"
+},
+{
+"answer": "The Ballad of Lucy Jordan",
+"value": 3094,
+"source": "The_Ballad_of_Lucy_Jordan"
+},
+{
+"answer": "Take a Letter Maria",
+"value": 1070,
+"source": "Take_a_Letter_Maria"
+},
+{
+"answer": "Maggie's Farm",
+"value": 2977,
+"source": "Maggie's_Farm"
+},
+{
+"answer": "Jane",
+"value": 2946,
+"source": "Jane_(Jefferson_Starship_song)"
+},
+{
+"answer": "Josie",
+"value": 2449,
+"source": "Josie_(Steely_Dan_song)"
+},
+{
+"answer": "Athena",
+"value": 1048,
+"source": "Athena_(song)"
+},
+{
+"answer": "Marianne",
+"value": 2866,
+"source": "Marianne_(Fontaines_D.C._song)"
+},
+{
+"answer": "Emily",
+"value": 676,
+"source": "Emily_(1964_song)"
+},
+{
+"answer": "Whole Lotta Rosie",
+"value": 2771,
+"source": "Whole_Lotta_Rosie"
+},
+{
+"answer": "Roxanne Roxanne",
+"value": 2693,
+"source": "Roxanne_Roxanne"
+},
+{
+"answer": "So Long, Marianne",
+"value": 2597,
+"source": "So_Long,_Marianne"
+},
+{
+"answer": "Marjorie",
+"value": 1736,
+"source": "Marjorie_(song)"
+},
+{
+"answer": "Think of Laura",
+"value": 2528,
+"source": "Think_of_Laura"
+},
+{
+"answer": "Judy in Disguise",
+"value": 2048,
+"source": "Judy_in_Disguise_(With_Glasses)"
+},
+{
+"answer": "Candy Girl",
+"value": 2501,
+"source": "Candy_Girl_(New_Edition_song)"
+},
+{
+"answer": "Miss Polly Had a Dolly",
+"value": 2185,
+"source": "Miss_Polly_Had_a_Dolly"
+},
+{
+"answer": "Dominique",
+"value": 2361,
+"source": "Dominique_(song)"
+},
+{
+"answer": "Charlotte Sometimes",
+"value": 2059,
+"source": "Charlotte_Sometimes_(song)"
+},
+{
+"answer": "Sweet Adeline",
+"value": 940,
+"source": "Sweet_Adeline_(song)"
+},
+{
+"answer": "Shannon",
+"value": 2344,
+"source": "Shannon_(song)"
+},
+{
+"answer": "Jackie Blue",
+"value": 2317,
+"source": "Jackie_Blue_(song)"
+},
+{
+"answer": "Meet Virginia",
+"value": 1431,
+"source": "Meet_Virginia"
+},
+{
+"answer": "Mona Lisa",
+"value": 2310,
+"source": "Mona_Lisa_(Nat_King_Cole_song)"
+},
+{
+"answer": "Frankie and Johnny",
+"value": 2276,
+"source": "Frankie_and_Johnny_(song)"
+},
+{
+"answer": "Linus and Lucy",
+"value": 2421,
+"source": "Linus_and_Lucy"
+},
+{
+"answer": "Hello Mary Lou",
+"value": 2215,
+"source": "Hello_Mary_Lou"
+},
+{
+"answer": "Nellie the Elephant",
+"value": 2190,
+"source": "Nellie_the_Elephant"
+},
+{
+"answer": "They Call the Wind Maria",
+"value": 2190,
+"source": "They_Call_the_Wind_Maria"
+},
+{
+"answer": "Carolina",
+"value": 1492,
+"source": "Carolina_(Taylor_Swift_song)"
+},
+{
+"answer": "Laura",
+"value": 1414,
+"source": "Laura_(1945_song)"
+},
+{
+"answer": "Anna (Go to Him)",
+"value": 2237,
+"source": "Anna_(Go_to_Him)"
+},
+{
+"answer": "Corrina, Corrina",
+"value": 2103,
+"source": "Corrine,_Corrina"
+},
+{
+"answer": "Clair",
+"value": 2091,
+"source": "Clair_(song)"
+},
+{
+"answer": "Tell Laura I Love Her",
+"value": 2035,
+"source": "Tell_Laura_I_Love_Her"
+},
+{
+"answer": "Visions of Johanna",
+"value": 1989,
+"source": "Visions_of_Johanna"
+},
+{
+"answer": "Annie",
+"value": 1219,
+"source": "Annie"
+},
+{
+"answer": "Monica",
+"value": 1976,
+"source": "Monica_(2025_song)"
+},
+{
+"answer": "Cathy's Clown",
+"value": 1951,
+"source": "Cathy's_Clown"
+},
+{
+"answer": "Denise",
+"value": 1742,
+"source": "Denise_(Randy_&_the_Rainbows_song)"
+},
+{
+"answer": "Mona Lisas and Mad Hatters",
+"value": 1916,
+"source": "Mona_Lisas_and_Mad_Hatters"
+},
+{
+"answer": "Lara's Theme",
+"value": 1881,
+"source": "Lara's_Theme"
+},
+{
+"answer": "Carmelita",
+"value": 1843,
+"source": "Carmelita_(song)"
+},
+{
+"answer": "Lydia the Tattooed Lady",
+"value": 1784,
+"source": "Lydia_the_Tattooed_Lady"
+},
+{
+"answer": "Lady Jane",
+"value": 1757,
+"source": "Lady_Jane_(song)"
+},
+{
+"answer": "Ana Ng",
+"value": 1753,
+"source": "Ana_Ng"
+},
+{
+"answer": "Ave Maria",
+"value": 537,
+"source": "Ave_Maria_(Beyoncé_song)"
+},
+{
+"answer": "Matilda",
+"value": 780,
+"source": "Matilda_(Harry_Styles_song)"
+},
+{
+"answer": "Stella by Starlight",
+"value": 1694,
+"source": "Stella_by_Starlight"
+},
+{
+"answer": "Polly Wolly Doodle",
+"value": 1660,
+"source": "Polly_Wolly_Doodle"
+},
+{
+"answer": "Jenny Was a Friend of Mine",
+"value": 1629,
+"source": "Jenny_Was_a_Friend_of_Mine"
+},
+{
+"answer": "Joanna",
+"value": 1622,
+"source": "Joanna_(Kool_&_the_Gang_song)"
+},
+{
+"answer": "How Do You Solve a Problem Like Maria?",
+"value": 1586,
+"source": "How_Do_You_Solve_a_Problem_like_Maria?"
+},
+{
+"answer": "Rosalita",
+"value": 48,
+"source": "Rosalita_(Al_Dexter_song)"
+},
+{
+"answer": "Virginia Plain",
+"value": 1575,
+"source": "Virginia_Plain"
+},
+{
+"answer": "Dizzy Miss Lizzy",
+"value": 1569,
+"source": "Dizzy,_Miss_Lizzy"
+},
+{
+"answer": "Liza with a Z",
+"value": 1554,
+"source": "Liza_with_a_Z"
+},
+{
+"answer": "Kathy's Song",
+"value": 1498,
+"source": "Kathy's_Song"
+},
+{
+"answer": "Tessie",
+"value": 1496,
+"source": "Tessie"
+},
+{
+"answer": "Althea",
+"value": 1483,
+"source": "Althea_(song)"
+},
+{
+"answer": "Victoria",
+"value": 1474,
+"source": "Victoria_(The_Kinks_song)"
+},
+{
+"answer": "Lily, Rosemary and the Jack of Hearts",
+"value": 1440,
+"source": "Lily,_Rosemary_and_the_Jack_of_Hearts"
+},
+{
+"answer": "Bianca",
+"value": 1438,
+"source": "Bianca_(song)"
+},
+{
+"answer": "Helen Wheels",
+"value": 1436,
+"source": "Helen_Wheels"
+},
+{
+"answer": "Sheena Is a Punk Rocker",
+"value": 1424,
+"source": "Sheena_Is_a_Punk_Rocker"
+},
+{
+"answer": "Josephine",
+"value": 1034,
+"source": "Josephine_(Chris_Rea_song)"
+},
+{
+"answer": "Mary Jane",
+"value": 1415,
+"source": "Mary_Jane_(Rick_James_song)"
+},
+{
+"answer": "Sally Cinnamon",
+"value": 1412,
+"source": "Sally_Cinnamon"
+},
+{
+"answer": "Carey",
+"value": 1378,
+"source": "Carey_(song)"
+},
+{
+"answer": "Jeanie with the Light Brown Hair",
+"value": 1366,
+"source": "Jeanie_with_the_Light_Brown_Hair"
+},
+{
+"answer": "Isobel",
+"value": 1358,
+"source": "Isobel_(song)"
+},
+{
+"answer": "Candy Says",
+"value": 1356,
+"source": "Candy_Says"
+},
+{
+"answer": "Valleri",
+"value": 1354,
+"source": "Valleri"
+},
+{
+"answer": "Jamie's Cryin'",
+"value": 1338,
+"source": "Jamie's_Cryin'"
+},
+{
+"answer": "Christine Sixteen",
+"value": 1320,
+"source": "Christine_Sixteen"
+},
+{
+"answer": "Fanny (Be Tender with My Love)",
+"value": 1299,
+"source": "Fanny_(Be_Tender_with_My_Love)"
+},
+{
+"answer": "Ophelia",
+"value": 1312,
+"source": "Ophelia_(The_Lumineers_song)"
+},
+{
+"answer": "Olivia",
+"value": 919,
+"source": "Olivia"
+},
+{
+"answer": "Little Jeannie",
+"value": 1290,
+"source": "Little_Jeannie"
+},
+{
+"answer": "Jean",
+"value": 1290,
+"source": "Jean_(song)"
+},
+{
+"answer": "Chelsea Morning",
+"value": 1263,
+"source": "Chelsea_Morning"
+},
+{
+"answer": "Joanne",
+"value": 1258,
+"source": "Joanne_(Lady_Gaga_song)"
+},
+{
+"answer": "Emma",
+"value": 1243,
+"source": "Emma_(Hot_Chocolate_song)"
+},
+{
+"answer": "Lorena",
+"value": 1226,
+"source": "Lorena_(song)"
+},
+{
+"answer": "Pamela",
+"value": 1223,
+"source": "Pamela_(song)"
+},
+{
+"answer": "Kylie",
+"value": 1219,
+"source": "Kylie_(song)"
+},
+{
+"answer": "Sweet Annie",
+"value": 800,
+"source": "Sweet_Annie_(Zac_Brown_Band_song)"
+},
+{
+"answer": "Lyla",
+"value": 1202,
+"source": "Lyla_(song)"
+},
+{
+"answer": "Stephanie Says",
+"value": 1190,
+"source": "Stephanie_Says"
+},
+{
+"answer": "Tammy",
+"value": 1189,
+"source": "Tammy_(song)"
+},
+{
+"answer": "Candida",
+"value": 1170,
+"source": "Candida_(song)"
+},
+{
+"answer": "Jennifer Juniper",
+"value": 1169,
+"source": "Jennifer_Juniper"
+},
+{
+"answer": "Cara Mia",
+"value": 1157,
+"source": "Cara_Mia"
+},
+{
+"answer": "For Emily, Whenever I May Find Her",
+"value": 1154,
+"source": "For_Emily,_Whenever_I_May_Find_Her"
+},
+{
+"answer": "Heather",
+"value": 1141,
+"source": "Heather_(Conan_Gray_song)"
+},
+{
+"answer": "Jessie",
+"value": 1141,
+"source": "Jessie_(Joshua_Kadison_song)"
+},
+{
+"answer": "Aubrey",
+"value": 1108,
+"source": "Aubrey_(song)"
+},
+{
+"answer": "Jennifer Eccles",
+"value": 1107,
+"source": "Jennifer_Eccles"
+},
+{
+"answer": "Ruby Baby",
+"value": 1103,
+"source": "Ruby_Baby"
+},
+{
+"answer": "Diane",
+"value": 769,
+"source": "Diane_(Hüsker_Dü_song)"
+},
+{
+"answer": "Bony Moronie",
+"value": 1043,
+"source": "Bony_Moronie"
+},
+{
+"answer": "Sally Go 'Round the Roses",
+"value": 1028,
+"source": "Sally_Go_'Round_the_Roses"
+},
+{
+"answer": "Billie Eilish",
+"value": 1019,
+"source": "Billie_Eilish_(song)"
+},
+{
+"answer": "Farewell, Angelina",
+"value": 1017,
+"source": "Farewell,_Angelina_(song)"
+},
+{
+"answer": "Sarah",
+"value": 1010,
+"source": "Sarah_(Thin_Lizzy_song)"
+},
+{
+"answer": "Tracy",
+"value": 826,
+"source": "Tracy_(The_Cuff_Links_song)"
+},
+{
+"answer": "Judy's Turn to Cry",
+"value": 956,
+"source": "Judy's_Turn_to_Cry"
+},
+{
+"answer": "Dorothea",
+"value": 594,
+"source": "Dorothea_(song)"
+},
+{
+"answer": "Pearl's a Singer",
+"value": 937,
+"source": "Pearl's_a_Singer"
+},
+{
+"answer": "Daisy Jane",
+"value": 920,
+"source": "Daisy_Jane"
+},
+{
+"answer": "Sweet Lorraine",
+"value": 235,
+"source": "Sweet_Lorraine_(Uriah_Heep_song)"
+},
+{
+"answer": "Queen Jane Approximately",
+"value": 887,
+"source": "Queen_Jane_Approximately"
+},
+{
+"answer": "Vera",
+"value": 883,
+"source": "Vera_(song)"
+},
+{
+"answer": "Annie Laurie",
+"value": 879,
+"source": "Annie_Laurie"
+},
+{
+"answer": "Marlene on the Wall",
+"value": 875,
+"source": "Marlene_on_the_Wall"
+},
+{
+"answer": "I'll Take You Home Again, Kathleen",
+"value": 864,
+"source": "I'll_Take_You_Home_Again,_Kathleen"
+},
+{
+"answer": "Belle",
+"value": 837,
+"source": "Belle_(Disney_song)"
+},
+{
+"answer": "Marie Laveau",
+"value": 826,
+"source": "Marie_Laveau_(song)"
+},
+{
+"answer": "Bernadette",
+"value": 812,
+"source": "Bernadette_(Four_Tops_song)"
+},
+{
+"answer": "Peggy Sue Got Married",
+"value": 807,
+"source": "Peggy_Sue_Got_Married_(song)"
+},
+{
+"answer": "Sandy",
+"value": 804,
+"source": "Sandy_(Grease_song)"
+},
+{
+"answer": "Joan of Arc",
+"value": 802,
+"source": "Joan_of_Arc_(Orchestral_Manoeuvres_in_the_Dark_song)"
+},
+{
+"answer": "Sylvia",
+"value": 799,
+"source": "Sylvia_(Focus_song)"
+},
+{
+"answer": "Linda",
+"value": 783,
+"source": "Linda_(1946_song)"
+},
+{
+"answer": "Lorelei",
+"value": 781,
+"source": "Lorelei_(Styx_song)"
+},
+{
+"answer": "Bobby Jean",
+"value": 780,
+"source": "Bobby_Jean"
+},
+{
+"answer": "Amy",
+"value": 539,
+"source": "Amy_(song)"
+},
+{
+"answer": "Deirdre",
+"value": 780,
+"source": "Deirdre_(song)"
+},
+{
+"answer": "Nancy (With the Laughing Face)",
+"value": 774,
+"source": "Nancy_(with_the_Laughing_Face)"
+},
+{
+"answer": "Sheila",
+"value": 636,
+"source": "Sheila_(Tommy_Roe_song)"
+},
+{
+"answer": "Cassidy",
+"value": 747,
+"source": "Cassidy_(song)"
+},
+{
+"answer": "Christine",
+"value": 732,
+"source": "Christine_(Siouxsie_and_the_Banshees_song)"
+},
+{
+"answer": "Caroline",
+"value": 713,
+"source": "Caroline_(Status_Quo_song)"
+},
+{
+"answer": "Arabella",
+"value": 695,
+"source": "Arabella_(Arctic_Monkeys_song)"
+},
+{
+"answer": "Sweet Betsy from Pike",
+"value": 676,
+"source": "Sweet_Betsy_from_Pike"
+},
+{
+"answer": "Emmylou",
+"value": 667,
+"source": "Emmylou_(song)"
+},
+{
+"answer": "Cindy",
+"value": 662,
+"source": "Cindy_(folk_song)"
+},
+{
+"answer": "Sally MacLennane",
+"value": 662,
+"source": "Sally_MacLennane"
+},
+{
+"answer": "Little Queenie",
+"value": 654,
+"source": "Little_Queenie"
+},
+{
+"answer": "Kelly Watch the Stars",
+"value": 652,
+"source": "Kelly_Watch_the_Stars"
+},
+{
+"answer": "Dinah",
+"value": 641,
+"source": "Dinah_(song)"
+},
+{
+"answer": "Cassandra",
+"value": 637,
+"source": "Cassandra_(Taylor_Swift_song)"
+},
+{
+"answer": "Cleopatra",
+"value": 620,
+"source": "Cleopatra_(The_Lumineers_song)"
+},
+{
+"answer": "Ariel",
+"value": 612,
+"source": "Ariel_(song)"
+},
+{
+"answer": "To Ramona",
+"value": 610,
+"source": "To_Ramona"
+},
+{
+"answer": "Kitty",
+"value": 606,
+"source": "Kitty_(The_Presidents_of_the_United_States_of_America_song)"
+},
+{
+"answer": "Laura Palmer",
+"value": 582,
+"source": "Laura_Palmer_(song)"
+},
+{
+"answer": "Second Hand Rose",
+"value": 580,
+"source": "Second_Hand_Rose_(song)"
+},
+{
+"answer": "Carol",
+"value": 563,
+"source": "Carol_(Chuck_Berry_song)"
+},
+{
+"answer": "Renee",
+"value": 561,
+"source": "Renee_(song)"
+},
+{
+"answer": "Patricia",
+"value": 553,
+"source": "Patricia_(Perez_Prado_song)"
+},
+{
+"answer": "Debra",
+"value": 549,
+"source": "Debra_(song)"
+},
+{
+"answer": "Louise",
+"value": 548,
+"source": "Louise_(The_Human_League_song)"
+},
+{
+"answer": "Nadine",
+"value": 542,
+"source": "Nadine_(song)"
+},
+{
+"answer": "Absolutely Sweet Marie",
+"value": 531,
+"source": "Absolutely_Sweet_Marie"
+},
+{
+"answer": "Susannah's Still Alive",
+"value": 527,
+"source": "Susannah's_Still_Alive"
+},
+{
+"answer": "Peg o' My Heart",
+"value": 512,
+"source": "Peg_o'_My_Heart_(song)"
+},
+{
+"answer": "Claudette",
+"value": 499,
+"source": "Claudette_(song)"
+},
+{
+"answer": "Jezebel",
+"value": 494,
+"source": "Jezebel_(Frankie_Laine_song)"
+},
+{
+"answer": "Juliet",
+"value": 485,
+"source": "Juliet_(Robin_Gibb_song)"
+},
+{
+"answer": "Nathalie",
+"value": 472,
+"source": "Nathalie_(song)"
+},
+{
+"answer": "Charlene",
+"value": 466,
+"source": "Charlene_(song)"
+},
+{
+"answer": "Annie, I'm Not Your Daddy",
+"value": 458,
+"source": "Annie,_I'm_Not_Your_Daddy"
+},
+{
+"answer": "Francine",
+"value": 441,
+"source": "Francine_(song)"
+},
+{
+"answer": "Nina, Pretty Ballerina",
+"value": 433,
+"source": "Nina,_Pretty_Ballerina"
+},
+{
+"answer": "Cindy Incidentally",
+"value": 432,
+"source": "Cindy_Incidentally"
+},
+{
+"answer": "Bertha",
+"value": 424,
+"source": "Bertha_(song)"
+},
+{
+"answer": "Rose Marie",
+"value": 416,
+"source": "Rose_Marie_(song)"
+},
+{
+"answer": "Elaine",
+"value": 414,
+"source": "Elaine_(song)"
+},
+{
+"answer": "Oh Julie",
+"value": 412,
+"source": "Oh_Julie_(Shakin'_Stevens_song)"
+},
+{
+"answer": "Angelina",
+"value": 277,
+"source": "Angelina_(Bob_Dylan_song)"
+},
+{
+"answer": "Dawn (Go Away)",
+"value": 404,
+"source": "Dawn_(Go_Away)"
+},
+{
+"answer": "Jackie",
+"value": 403,
+"source": "Jackie_(Elisa_Fiorillo_song)"
+},
+{
+"answer": "Carmen",
+"value": 374,
+"source": "Carmen_(Stromae_song)"
+},
+{
+"answer": "Jasmine",
+"value": 360,
+"source": "Jasmine_(song)"
+},
+{
+"answer": "Tina Marie",
+"value": 357,
+"source": "Tina_Marie"
+},
+{
+"answer": "Molly",
+"value": 354,
+"source": "Molly_(Lil_Dicky_song)"
+},
+{
+"answer": "Sherry Darling",
+"value": 353,
+"source": "Sherry_Darling"
+},
+{
+"answer": "Diane Young",
+"value": 351,
+"source": "Diane_Young"
+},
+{
+"answer": "Desiree",
+"value": 345,
+"source": "Desirée_(song)"
+},
+{
+"answer": "Sadie",
+"value": 345,
+"source": "Sadie_(The_Spinners_song)"
+},
+{
+"answer": "Eleanor Put Your Boots On",
+"value": 332,
+"source": "Eleanor_Put_Your_Boots_On"
+},
+{
+"answer": "Stella Blue",
+"value": 330,
+"source": "Stella_Blue"
+},
+{
+"answer": "Lulu's Back in Town",
+"value": 321,
+"source": "Lulu's_Back_in_Town"
+},
+{
+"answer": "Cindy, Oh Cindy",
+"value": 318,
+"source": "Cindy,_Oh_Cindy"
+},
+{
+"answer": "Liza (All the Clouds'll Roll Away)",
+"value": 314,
+"source": "Liza_(All_the_Clouds'll_Roll_Away)"
+},
+{
+"answer": "Margie",
+"value": 313,
+"source": "Margie_(song)"
+},
+{
+"answer": "Ginny Come Lately",
+"value": 310,
+"source": "Ginny_Come_Lately"
+},
+{
+"answer": "Bobbie Sue",
+"value": 308,
+"source": "Bobbie_Sue_(song)"
+},
+{
+"answer": "Hey Julie",
+"value": 308,
+"source": "Hey_Julie"
+},
+{
+"answer": "Gigi",
+"value": 305,
+"source": "Gigi_(song)"
+},
+{
+"answer": "Lydia",
+"value": 301,
+"source": "Lydia_(Highly_Suspect_song)"
+},
+{
+"answer": "Henrietta",
+"value": 293,
+"source": "Henrietta_(song)"
+},
+{
+"answer": "Sally",
+"value": 292,
+"source": "Sally_(Gracie_Fields_song)"
+},
+{
+"answer": "Susan",
+"value": 285,
+"source": "Susan_(song)"
+},
+{
+"answer": "Deanna",
+"value": 272,
+"source": "Deanna_(song)"
+},
+{
+"answer": "Angela",
+"value": 266,
+"source": "Angela_(The_Lumineers_song)"
+},
+{
+"answer": "Maxine",
+"value": 266,
+"source": "Maxine_(Sharon_O'Neill_song)"
+},
+{
+"answer": "Tina",
+"value": 265,
+"source": "Tina_(song)"
+},
+{
+"answer": "Belinda",
+"value": 245,
+"source": "Belinda_(song)"
+},
+{
+"answer": "Donna the Prima Donna",
+"value": 245,
+"source": "Donna_the_Prima_Donna"
+},
+{
+"answer": "Rita May",
+"value": 238,
+"source": "Rita_May_(song)"
+},
+{
+"answer": "Chloe (You're the One I Want)",
+"value": 237,
+"source": "Chloe_(You're_the_One_I_Want)"
+},
+{
+"answer": "Juanita",
+"value": 234,
+"source": "Juanita_(Caroline_Norton_song)"
+},
+{
+"answer": "Geraldine",
+"value": 231,
+"source": "Geraldine_(song)"
+},
+{
+"answer": "Ramona",
+"value": 230,
+"source": "Ramona_(1928_song)"
+},
+{
+"answer": "Debbie",
+"value": 218,
+"source": "Debbie_(song)"
+},
+{
+"answer": "Kate",
+"value": 209,
+"source": "Kate_(Ben_Folds_Five_song)"
+},
+{
+"answer": "Nina",
+"value": 196,
+"source": "Nina_(Ed_Sheeran_song)"
+},
+{
+"answer": "Susie Darlin'",
+"value": 195,
+"source": "Susie_Darlin'"
+},
+{
+"answer": "Gina",
+"value": 195,
+"source": "Gina_(song)"
+},
+{
+"answer": "Kathleen",
+"value": 189,
+"source": "Kathleen_(song)"
+},
+{
+"answer": "Eva",
+"value": 180,
+"source": "Eva_(Nightwish_song)"
+},
+{
+"answer": "Mary Queen of Arkansas",
+"value": 176,
+"source": "Mary_Queen_of_Arkansas"
+},
+{
+"answer": "Penelope",
+"value": 171,
+"source": "Penelope_(Pinback_song)"
+},
+{
+"answer": "Samantha",
+"value": 170,
+"source": "Samantha_(Hole_song)"
+},
+{
+"answer": "Norma Jean Riley",
+"value": 156,
+"source": "Norma_Jean_Riley"
+}
+]
+}

@@ -1,0 +1,786 @@
+{
+"question": "Name a member of the British royal family (past or present)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Queen Elizabeth II",
+"value": 604973,
+"source": "Elizabeth_II"
+},
+{
+"answer": "King Charles III",
+"value": 589387,
+"source": "Charles_III"
+},
+{
+"answer": "Princess Diana",
+"value": 334123,
+"source": "Diana,_Princess_of_Wales"
+},
+{
+"answer": "Prince William",
+"value": 263663,
+"source": "William,_Prince_of_Wales"
+},
+{
+"answer": "Queen Victoria",
+"value": 427130,
+"source": "Queen_Victoria"
+},
+{
+"answer": "King Henry VIII",
+"value": 365707,
+"source": "Henry_VIII"
+},
+{
+"answer": "Prince Philip",
+"value": 241586,
+"source": "Prince_Philip,_Duke_of_Edinburgh"
+},
+{
+"answer": "Meghan Markle",
+"value": 237590,
+"source": "Meghan,_Duchess_of_Sussex"
+},
+{
+"answer": "Kate Middleton",
+"value": 178829,
+"source": "Catherine,_Princess_of_Wales"
+},
+{
+"answer": "King George VI",
+"value": 350826,
+"source": "George_VI"
+},
+{
+"answer": "Prince Harry",
+"value": 157352,
+"source": "Prince_Harry,_Duke_of_Sussex"
+},
+{
+"answer": "Edward VIII",
+"value": 309882,
+"source": "Edward_VIII"
+},
+{
+"answer": "Queen Elizabeth I",
+"value": 289469,
+"source": "Elizabeth_I"
+},
+{
+"answer": "Prince Andrew",
+"value": 166957,
+"source": "Andrew_Mountbatten-Windsor"
+},
+{
+"answer": "Princess Margaret",
+"value": 187595,
+"source": "Princess_Margaret,_Countess_of_Snowdon"
+},
+{
+"answer": "The Queen Mother",
+"value": 158369,
+"source": "Queen_Elizabeth_the_Queen_Mother"
+},
+{
+"answer": "Princess Anne",
+"value": 139273,
+"source": "Anne,_Princess_Royal"
+},
+{
+"answer": "Lord Mountbatten",
+"value": 179727,
+"source": "Lord_Mountbatten"
+},
+{
+"answer": "King George III",
+"value": 239950,
+"source": "George_III"
+},
+{
+"answer": "King George IV",
+"value": 143025,
+"source": "George_IV"
+},
+{
+"answer": "Lady Jane Grey",
+"value": 148041,
+"source": "Lady_Jane_Grey"
+},
+{
+"answer": "Anne Boleyn",
+"value": 221513,
+"source": "Anne_Boleyn"
+},
+{
+"answer": "Mary, Queen of Scots",
+"value": 192782,
+"source": "Mary,_Queen_of_Scots"
+},
+{
+"answer": "King George V",
+"value": 323029,
+"source": "George_V"
+},
+{
+"answer": "King James II",
+"value": 128739,
+"source": "James_II_of_England"
+},
+{
+"answer": "Wallis Simpson",
+"value": 113046,
+"source": "Wallis_Simpson"
+},
+{
+"answer": "King Edward VII",
+"value": 271925,
+"source": "Edward_VII"
+},
+{
+"answer": "King Edward VI",
+"value": 118940,
+"source": "Edward_VI"
+},
+{
+"answer": "Princess Eugenie",
+"value": 96224,
+"source": "Princess_Eugenie"
+},
+{
+"answer": "William the Conqueror",
+"value": 153297,
+"source": "William_the_Conqueror"
+},
+{
+"answer": "Princess Beatrice",
+"value": 82570,
+"source": "Princess_Beatrice"
+},
+{
+"answer": "King Arthur",
+"value": 113548,
+"source": "King_Arthur"
+},
+{
+"answer": "Queen Charlotte",
+"value": 80650,
+"source": "Charlotte_of_Mecklenburg-Strelitz"
+},
+{
+"answer": "King Richard III",
+"value": 122976,
+"source": "Richard_III_of_England"
+},
+{
+"answer": "Catherine Howard",
+"value": 106256,
+"source": "Catherine_Howard"
+},
+{
+"answer": "King Edward I",
+"value": 110237,
+"source": "Edward_I"
+},
+{
+"answer": "Sarah Ferguson",
+"value": 73142,
+"source": "Sarah_Ferguson"
+},
+{
+"answer": "Catherine Parr",
+"value": 82680,
+"source": "Catherine_Parr"
+},
+{
+"answer": "Richard the Lionheart",
+"value": 138176,
+"source": "Richard_I_of_England"
+},
+{
+"answer": "Anne of Cleves",
+"value": 77313,
+"source": "Anne_of_Cleves"
+},
+{
+"answer": "King William IV",
+"value": 144463,
+"source": "William_IV"
+},
+{
+"answer": "Zara Tindall",
+"value": 51563,
+"source": "Zara_Tindall"
+},
+{
+"answer": "Catherine of Aragon",
+"value": 129406,
+"source": "Catherine_of_Aragon"
+},
+{
+"answer": "Eleanor of Aquitaine",
+"value": 73288,
+"source": "Eleanor_of_Aquitaine"
+},
+{
+"answer": "King Stephen",
+"value": 204402,
+"source": "Stephen_King"
+},
+{
+"answer": "Jane Seymour",
+"value": 120189,
+"source": "Jane_Seymour_(actress)"
+},
+{
+"answer": "Queen Mary (of Teck)",
+"value": 119415,
+"source": "Mary_of_Teck"
+},
+{
+"answer": "King Henry V",
+"value": 116875,
+"source": "Henry_V_of_England"
+},
+{
+"answer": "Sophie",
+"value": 44152,
+"source": "Sophie_(musician)"
+},
+{
+"answer": "King Richard II",
+"value": 129862,
+"source": "Richard_II_of_England"
+},
+{
+"answer": "King Alfred",
+"value": 98796,
+"source": "Alfred_the_Great"
+},
+{
+"answer": "Prince George, Duke of Kent",
+"value": 77074,
+"source": "Prince_George,_Duke_of_Kent"
+},
+{
+"answer": "Princess Charlotte of Wales",
+"value": 73580,
+"source": "Princess_Charlotte_of_Wales_(born_2015)"
+},
+{
+"answer": "King Edward III",
+"value": 110916,
+"source": "Edward_III"
+},
+{
+"answer": "King Edward IV",
+"value": 98409,
+"source": "Edward_IV"
+},
+{
+"answer": "King Edward II",
+"value": 92789,
+"source": "Edward_II"
+},
+{
+"answer": "Peter Phillips",
+"value": 38022,
+"source": "Peter_Phillips"
+},
+{
+"answer": "King Canute",
+"value": 86676,
+"source": "Cnut"
+},
+{
+"answer": "Camilla",
+"value": 1753,
+"source": "Camilla_(mythology)"
+},
+{
+"answer": "Archie",
+"value": 4926,
+"source": "Archie_(comic_book)"
+},
+{
+"answer": "Robert the Bruce",
+"value": 85088,
+"source": "Robert_the_Bruce"
+},
+{
+"answer": "Lady Louise",
+"value": 48878,
+"source": "Lady_Louise_Windsor"
+},
+{
+"answer": "Mary II",
+"value": 64152,
+"source": "Mary_II"
+},
+{
+"answer": "Lilibet",
+"value": 1451,
+"source": "Lilibet"
+},
+{
+"answer": "Edward the Confessor",
+"value": 70263,
+"source": "Edward_the_Confessor"
+},
+{
+"answer": "Prince George",
+"value": 380,
+"source": "Prince_George"
+},
+{
+"answer": "Aethelstan",
+"value": 64109,
+"source": "Æthelstan"
+},
+{
+"answer": "Princess Charlotte",
+"value": 189,
+"source": "Princess_Charlotte"
+},
+{
+"answer": "Edward the Black Prince",
+"value": 64741,
+"source": "Edward_the_Black_Prince"
+},
+{
+"answer": "Prince Albert",
+"value": 28365,
+"source": "Prince_Albert_(genital_piercing)"
+},
+{
+"answer": "Mike Tindall",
+"value": 15115,
+"source": "Mike_Tindall"
+},
+{
+"answer": "Elizabeth of York",
+"value": 59294,
+"source": "Elizabeth_of_York"
+},
+{
+"answer": "Prince Edward",
+"value": 236,
+"source": "Prince_Edward"
+},
+{
+"answer": "Prince William of Gloucester",
+"value": 20389,
+"source": "Prince_William_of_Gloucester"
+},
+{
+"answer": "Queen Alexandra",
+"value": 64771,
+"source": "Alexandra_of_Denmark"
+},
+{
+"answer": "King Henry VII",
+"value": 1189,
+"source": "Henry_VII"
+},
+{
+"answer": "William of Orange",
+"value": 1405,
+"source": "William_of_Orange"
+},
+{
+"answer": "Empress Matilda",
+"value": 49588,
+"source": "Empress_Matilda"
+},
+{
+"answer": "Bloody Mary",
+"value": 27369,
+"source": "Bloody_Mary_(cocktail)"
+},
+{
+"answer": "Ethelred the Unready",
+"value": 50727,
+"source": "Æthelred_the_Unready"
+},
+{
+"answer": "Prince Louis",
+"value": 38,
+"source": "Prince_Louis"
+},
+{
+"answer": "Lord Snowdon",
+"value": 71796,
+"source": "Antony_Armstrong-Jones,_1st_Earl_of_Snowdon"
+},
+{
+"answer": "Prince George of Denmark",
+"value": 9086,
+"source": "Prince_George_of_Denmark"
+},
+{
+"answer": "King John",
+"value": 3943,
+"source": "King_John_(play)"
+},
+{
+"answer": "Mia Tindall",
+"value": 51563,
+"source": "Zara_Tindall"
+},
+{
+"answer": "King Charles II",
+"value": 2156,
+"source": "Charles_II"
+},
+{
+"answer": "King Charles I",
+"value": 1887,
+"source": "Charles_I"
+},
+{
+"answer": "Lena Tindall",
+"value": 51563,
+"source": "Zara_Tindall"
+},
+{
+"answer": "John of Gaunt",
+"value": 38901,
+"source": "John_of_Gaunt"
+},
+{
+"answer": "Lucas Tindall",
+"value": 51563,
+"source": "Zara_Tindall"
+},
+{
+"answer": "Edward V",
+"value": 55372,
+"source": "Edward_V"
+},
+{
+"answer": "King Harold",
+"value": 173,
+"source": "King_Harold"
+},
+{
+"answer": "Bonnie Prince Charlie",
+"value": null,
+"source": null
+},
+{
+"answer": "Prince Michael of Kent",
+"value": 37753,
+"source": "Prince_Michael_of_Kent"
+},
+{
+"answer": "King James I",
+"value": 521,
+"source": "James_I"
+},
+{
+"answer": "Jack Brooksbank",
+"value": 38887,
+"source": "Jack_Brooksbank"
+},
+{
+"answer": "Princess Alice of Battenberg",
+"value": 74801,
+"source": "Princess_Alice_of_Battenberg"
+},
+{
+"answer": "James, Earl of Wessex",
+"value": 50247,
+"source": "James,_Earl_of_Wessex"
+},
+{
+"answer": "Queen Anne",
+"value": 1878,
+"source": "Queen_Anne"
+},
+{
+"answer": "Savannah Phillips",
+"value": 38022,
+"source": "Peter_Phillips"
+},
+{
+"answer": "Isla Phillips",
+"value": 38022,
+"source": "Peter_Phillips"
+},
+{
+"answer": "Edoardo Mapelli Mozzi",
+"value": 29346,
+"source": "Edoardo_Mapelli_Mozzi"
+},
+{
+"answer": "Lady Sarah Chatto",
+"value": 50214,
+"source": "Lady_Sarah_Chatto"
+},
+{
+"answer": "David Armstrong-Jones",
+"value": 44526,
+"source": "David_Armstrong-Jones,_2nd_Earl_of_Snowdon"
+},
+{
+"answer": "King Henry VI",
+"value": 1000,
+"source": "Henry_VI"
+},
+{
+"answer": "Timothy Laurence",
+"value": 27634,
+"source": "Timothy_Laurence"
+},
+{
+"answer": "King Henry II",
+"value": 805,
+"source": "Henry_II"
+},
+{
+"answer": "King Henry IV",
+"value": 784,
+"source": "Henry_IV"
+},
+{
+"answer": "Mark Phillips",
+"value": 33233,
+"source": "Mark_Phillips"
+},
+{
+"answer": "Elizabeth Woodville",
+"value": 51954,
+"source": "Elizabeth_Woodville"
+},
+{
+"answer": "King Henry III",
+"value": 525,
+"source": "Henry_III"
+},
+{
+"answer": "Prince Henry, Duke of Gloucester",
+"value": 43979,
+"source": "Prince_Henry,_Duke_of_Gloucester"
+},
+{
+"answer": "Queen Adelaide",
+"value": 22425,
+"source": "Adelaide_of_Saxe-Meiningen"
+},
+{
+"answer": "Margaret Tudor",
+"value": 52211,
+"source": "Margaret_Tudor"
+},
+{
+"answer": "King Henry I",
+"value": 449,
+"source": "Henry_I"
+},
+{
+"answer": "Duke of Kent",
+"value": 5510,
+"source": "Duke_of_Kent"
+},
+{
+"answer": "King George I",
+"value": 639,
+"source": "George_I"
+},
+{
+"answer": "August Brooksbank",
+"value": null,
+"source": null
+},
+{
+"answer": "Sienna Mapelli Mozzi",
+"value": null,
+"source": null
+},
+{
+"answer": "Margaret Beaufort",
+"value": 50801,
+"source": "Lady_Margaret_Beaufort"
+},
+{
+"answer": "Prince Albert Victor",
+"value": 41246,
+"source": "Prince_Albert_Victor,_Duke_of_Clarence_and_Avondale"
+},
+{
+"answer": "Duke of Gloucester",
+"value": 5090,
+"source": "Duke_of_Gloucester"
+},
+{
+"answer": "King George II",
+"value": 504,
+"source": "George_II"
+},
+{
+"answer": "Princess Michael of Kent",
+"value": 21715,
+"source": "Princess_Michael_of_Kent"
+},
+{
+"answer": "Lord Frederick Windsor",
+"value": 20830,
+"source": "Lord_Frederick_Windsor"
+},
+{
+"answer": "Arthur Tudor",
+"value": 29983,
+"source": "Arthur,_Prince_of_Wales"
+},
+{
+"answer": "Lady Gabriella Windsor",
+"value": 15216,
+"source": "Lady_Gabriella_Kingston"
+},
+{
+"answer": "Princess Marina",
+"value": null,
+"source": null
+},
+{
+"answer": "The Old Pretender",
+"value": 27621,
+"source": "James_Francis_Edward_Stuart"
+},
+{
+"answer": "Henry Stuart, Lord Darnley",
+"value": 28564,
+"source": "Henry_Stuart,_Lord_Darnley"
+},
+{
+"answer": "Lady Amelia Windsor",
+"value": 8542,
+"source": "Lady_Amelia_Windsor"
+},
+{
+"answer": "Margaret of Anjou",
+"value": 20117,
+"source": "Margaret_of_Anjou"
+},
+{
+"answer": "Princess Helena",
+"value": 16205,
+"source": "Princess_Helena_of_the_United_Kingdom"
+},
+{
+"answer": "James I",
+"value": 521,
+"source": "James_I"
+},
+{
+"answer": "Princes in the Tower",
+"value": 28719,
+"source": "Princes_in_the_Tower"
+},
+{
+"answer": "Princess Alexandra",
+"value": 71,
+"source": "Princess_Alexandra"
+},
+{
+"answer": "Henrietta Maria",
+"value": 23638,
+"source": "Henrietta_Maria_of_France"
+},
+{
+"answer": "Frederick, Prince of Wales",
+"value": 27014,
+"source": "Frederick,_Prince_of_Wales"
+},
+{
+"answer": "Sophia of Hanover",
+"value": 21418,
+"source": "Sophia_of_Hanover"
+},
+{
+"answer": "Anne of Denmark",
+"value": 18825,
+"source": "Anne_of_Denmark"
+},
+{
+"answer": "Catherine of Braganza",
+"value": 18155,
+"source": "Catherine_of_Braganza"
+},
+{
+"answer": "Duchess of Kent",
+"value": 520,
+"source": "Duchess_of_Kent"
+},
+{
+"answer": "William II",
+"value": 235,
+"source": "William_II"
+},
+{
+"answer": "Duchess of Gloucester",
+"value": 429,
+"source": "Duchess_of_Gloucester"
+},
+{
+"answer": "Queen Caroline",
+"value": 60,
+"source": "Queen_Caroline"
+},
+{
+"answer": "Prince Rupert",
+"value": 15985,
+"source": "Prince_Rupert_of_the_Rhine"
+},
+{
+"answer": "Mary of Modena",
+"value": 9168,
+"source": "Mary_of_Modena"
+},
+{
+"answer": "Caroline of Ansbach",
+"value": 10536,
+"source": "Caroline_of_Ansbach"
+},
+{
+"answer": "Prince John",
+"value": 127,
+"source": "Prince_John_(horse)"
+},
+{
+"answer": "Princess Alice",
+"value": 111,
+"source": "Princess_Alice"
+},
+{
+"answer": "Mary, Princess Royal",
+"value": 80,
+"source": "Princess_Mary"
+},
+{
+"answer": "Princess Louise",
+"value": 83,
+"source": "Princess_Louise_(sidewheeler)"
+},
+{
+"answer": "Mary Tudor",
+"value": 354,
+"source": "Mary_Tudor"
+},
+{
+"answer": "Prince Arthur",
+"value": 62,
+"source": "Prince_Arthur"
+},
+{
+"answer": "Prince Alfred",
+"value": 49,
+"source": "Prince_Alfred"
+},
+{
+"answer": "Prince Leopold",
+"value": 32,
+"source": "Prince_Leopold"
+}
+]
+}

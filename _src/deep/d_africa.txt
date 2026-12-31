@@ -1,0 +1,88 @@
+Kite
+Swift
+Cricket
+Fly|housefly
+Moth
+Hawk
+Falcon
+Dove
+Duck
+Goose|egyptian goose
+Swallow
+Kob
+Hare|scrub hare
+Tern
+Darter
+Suni
+Puku
+Bee|honeybee|killer bee|african bee
+Ant
+Wasp
+Tick
+Snail|giant african land snail|land snail
+Toad
+Lizard
+Fox
+Shrew
+Weasel
+Squirrel|ground squirrel
+Crab
+Octopus
+Jellyfish
+Eel
+Skink
+Spider|baboon spider
+Centipede
+Millipede
+Dragonfly
+Grasshopper
+Gull|seagull
+Cormorant
+Spoonbill
+Cuckoo
+Woodpecker
+Sparrow
+Pigeon
+Hoopoe
+Starling
+Crow|pied crow
+Buzzard
+Sandgrouse
+Barbet
+Mousebird
+Honeyguide
+Mangabey
+Guenon
+Blue monkey
+Reedbuck
+Oribi
+Blesbok
+Bontebok
+Tsessebe
+Sitatunga
+Dama gazelle
+Dorcas gazelle
+Barbary sheep|aoudad
+Nubian ibex|ibex
+Red river hog
+Golden mole
+Dormouse
+Cane rat|grasscutter
+African wildcat|wildcat|wild cat
+African golden wolf|golden wolf
+Dugong
+Manta ray
+Stingray
+Hammerhead shark|hammerhead
+Boomslang
+Gaboon viper
+Green mamba
+Monitor lizard|rock monitor
+Goliath frog
+Goliath beetle
+Praying mantis|mantis
+Bichir
+Killifish
+Go-away bird|go away bird|grey go-away-bird
+Bateleur
+Gannet|cape gannet

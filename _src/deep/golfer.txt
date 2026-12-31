@@ -1,0 +1,427 @@
+Sam Burns
+Russell Henley
+Sepp Straka
+Robert MacIntyre
+J.J. Spaun|jj spaun
+Harris English
+Ben Griffin
+Maverick McNealy
+Corey Conners
+Sungjae Im
+Akshay Bhatia
+Sahith Theegala
+Denny McCarthy
+Taylor Pendrith
+Nick Dunlap
+Aaron Rai
+Nicolai Højgaard|nicolai hojgaard
+Rasmus Højgaard|rasmus hojgaard
+Thomas Detry
+Adam Hadwin
+Nick Taylor
+Mackenzie Hughes
+Chris Kirk
+Billy Horschel
+Daniel Berger
+Gary Woodland
+Kevin Na
+Charley Hoffman
+Charles Howell III
+Pat Perez
+Harold Varner III
+Talor Gooch
+Joaquín Niemann|joaquin niemann
+Abraham Ancer
+Carlos Ortiz
+Sebastián Muñoz|sebastian munoz
+Mito Pereira
+Dean Burmester
+Thomas Pieters
+Paul Casey
+Graeme McDowell
+Charl Schwartzel
+Branden Grace
+Anirban Lahiri
+Marc Leishman
+Matt Jones
+Lucas Herbert
+Cameron Davis|cam davis
+Jason Kokrak
+Peter Uihlein
+Matthew Wolff
+David Puig
+Tom McKibbin
+Adrian Meronk
+Emiliano Grillo
+Jhonattan Vegas
+Camilo Villegas
+Byeong Hun An
+K.J. Choi|kj choi
+Y.E. Yang|ye yang
+Ryo Ishikawa
+Shigeki Maruyama
+Isao Aoki
+Jumbo Ozaki
+Thongchai Jaidee
+Jeev Milkha Singh
+Shubhankar Sharma
+Haotong Li|li haotong
+Kiradech Aphibarnrat
+C.T. Pan|ct pan
+Kevin Yu
+Ryan Fox
+Danny Lee
+Michael Campbell
+Bob Charles
+Geoff Ogilvy
+Stuart Appleby
+Robert Allenby
+Steve Elkington
+Ian Baker-Finch
+Wayne Grady
+David Graham
+Peter Thomson
+Kel Nagle
+Bruce Crampton
+Karrie Webb
+Minjee Lee
+Hannah Green
+Jan Stephenson
+Retief Goosen
+Tim Clark
+Rory Sabbatini
+Christiaan Bezuidenhout
+Erik van Rooyen
+Garrick Higgo
+Aldrich Potgieter
+Bobby Locke
+Nick Price
+Mark McNulty
+David Frost
+Tony Jacklin
+Sandy Lyle
+Ian Woosnam
+Sam Torrance
+Paul Lawrie
+Paul McGinley
+Thomas Bjørn|thomas bjorn
+José María Olazábal|jose maria olazabal
+Miguel Ángel Jiménez|miguel angel jimenez
+Rafa Cabrera-Bello|rafa cabrera bello
+Francesco Molinari
+Edoardo Molinari
+Costantino Rocca
+Matteo Manassero
+Alex Norén|alex noren
+Robert Karlsson
+Jesper Parnevik
+Peter Hanson
+Thorbjørn Olesen|thorbjorn olesen
+Victor Perez
+Matthieu Pavon
+Jean van de Velde
+Victor Dubuisson
+Bernd Wiesberger
+Luke Donald
+Danny Willett
+Chris Wood
+Andy Sullivan
+Eddie Pepperell
+Matt Wallace
+Jordan Smith
+Laurie Canter
+Sam Horsfield
+Harry Hall
+Peter Oosterhuis
+Mark James
+Howard Clark
+Bernard Gallacher
+Christy O'Connor Jr.|christy oconnor jr
+Eamonn Darcy
+Philip Walton
+Seamus Power
+Leona Maguire
+Georgia Hall
+Laura Davies
+Catriona Matthew
+Suzann Pettersen
+Anna Nordqvist
+Carlota Ciganda
+Céline Boutier|celine boutier
+Linn Grant
+Maja Stark
+Madelene Sagström|madelene sagstrom
+Azahara Muñoz|azahara munoz
+Sandra Gal
+Sophia Popov
+Esther Henseleit
+Jin Young Ko|ko jin-young
+Inbee Park
+Se Ri Pak
+Sei Young Kim
+Hyo Joo Kim
+In Gee Chun
+So Yeon Ryu
+Sung Hyun Park
+Amy Yang
+Jiyai Shin
+Na Yeon Choi
+Yani Tseng
+Shanshan Feng
+Ruoning Yin
+Atthaya Thitikul|jeeno thitikul
+Ariya Jutanugarn
+Moriya Jutanugarn
+Patty Tavatanakit
+Nasa Hataoka
+Yuka Saso
+Ayaka Furue
+Hinako Shibuno
+Ai Miyazato
+Rose Zhang
+Lilia Vu
+Allisen Corpuz
+Angel Yin
+Jennifer Kupcho
+Danielle Kang
+Jessica Korda
+Stacy Lewis
+Cristie Kerr
+Morgan Pressel
+Natalie Gulbis
+Brittany Lincicome
+Angela Stanford
+Juli Inkster
+Beth Daniel
+Betsy King
+Patty Sheehan
+Pat Bradley
+Amy Alcott
+JoAnne Carner
+Kathy Whitworth
+Mickey Wright
+Louise Suggs
+Patty Berg
+Betsy Rawls
+Carol Mann
+Sandra Haynie
+Judy Rankin
+Hollis Stacy
+Dottie Pepper
+Meg Mallon
+Rosie Jones
+Liselotte Neumann
+Helen Alfredsson
+Grace Park
+Christina Kim
+Brittany Lang
+Gerina Piller
+Marina Alex
+Megan Khang
+Andrea Lee
+Ally Ewing
+Alison Lee
+Lauren Coughlin
+Gabriela Ruffels
+Lottie Woad
+Kai Trump
+Blades Brown
+Miles Russell
+Luke Clanton
+Gordon Sargent
+Neal Shipley
+Michael Block
+Joel Dahmen
+Harry Higgs
+Grayson Murray
+Peter Malnati
+Mark Hubbard
+Beau Hossler
+Eric Cole
+Jake Knapp
+Davis Thompson
+Austin Eckroat
+Taylor Moore
+Kurt Kitayama
+Tom Hoge
+J.T. Poston|jt poston
+Brendon Todd
+Andrew Putnam
+Adam Schenk
+Lee Hodges
+Keith Mitchell
+Davis Riley
+Cameron Champ
+Luke List
+Chez Reavie
+Kevin Streelman
+Ryan Palmer
+Ryan Moore
+Brandt Snedeker
+Jimmy Walker
+Jason Dufner
+Hunter Mahan
+Bill Haas
+Nick Watney
+Anthony Kim
+Sean O'Hair|sean ohair
+J.B. Holmes|jb holmes
+Boo Weekley
+Rocco Mediate
+Chris DiMarco
+Steve Stricker
+Scott Verplank
+Kenny Perry
+Tom Lehman
+Justin Leonard
+Mark O'Meara|mark omeara
+Mark Calcavecchia
+Corey Pavin
+Lee Janzen
+Steve Jones
+Jeff Sluman
+Jeff Maggert
+Loren Roberts
+Brad Faxon
+Billy Andrade
+Paul Azinger
+Bob Tway
+Larry Mize
+Larry Nelson
+Lanny Wadkins
+Hal Sutton
+Andy North
+Scott Simpson
+Mark Brooks
+Rich Beem
+Shaun Micheel
+Ben Curtis
+Todd Hamilton
+Notah Begay III|notah begay
+Casey Martin
+Bob Estes
+Woody Austin
+Robert Gamez
+John Cook
+Peter Jacobsen
+Gary McCord
+David Feherty
+Roger Maltbie
+Bruce Lietzke
+Calvin Peete
+Lee Elder
+Charlie Sifford
+Jim Thorpe
+Jim Dent
+Ted Rhodes
+Bill Spiller
+Cheyenne Woods
+Charlie Woods
+Doug Sanders
+Tony Lema
+Ken Venturi
+Billy Casper
+Julius Boros
+Gene Littler
+Doug Ford
+Jack Fleck
+Cary Middlecoff
+Lloyd Mangrum
+Jimmy Demaret
+Tommy Bolt
+Bob Rosburg
+Dow Finsterwald
+Art Wall Jr.|art wall
+Gay Brewer
+Bob Goalby
+Roberto De Vicenzo|roberto de vicenzo
+Tommy Aaron
+Charles Coody
+George Archer
+Orville Moody
+Dave Stockton
+Lou Graham
+Jerry Pate
+Hubert Green
+Al Geiberger
+Dave Marr
+Bobby Nichols
+Don January
+Miller Barber
+Tom Weiskopf
+J.C. Snead|jc snead
+Andy Bean
+Gil Morgan
+Wayne Levi
+Mark McCumber
+Bill Rogers
+Jay Haas
+Dave Hill
+Gary Koch
+Mike Reid
+Dan Pohl
+Chip Beck
+Joey Sindelar
+Fred Funk
+Duffy Waldorf
+David Toms
+Jim Gallagher Jr.|jim gallagher jr
+John Huston
+Billy Mayfair
+Steve Pate
+Tommy Armour
+Tommy Armour III
+Leo Diegel
+Horton Smith
+Denny Shute
+Paul Runyan
+Craig Wood
+Ralph Guldahl
+Lawson Little
+Johnny Farrell
+Jim Barnes
+Jock Hutchison
+Ted Ray
+James Braid
+J.H. Taylor|jh taylor
+Willie Park Sr.|willie park
+Willie Anderson
+Johnny McDermott
+Chick Evans
+Jerome Travers
+Walter Travis
+Glenna Collett-Vare|glenna collett vare
+Joyce Wethered
+Henry Cotton
+Max Faulkner
+Dai Rees
+Christy O'Connor Sr.|christy oconnor
+Fred Daly
+Harry Bradshaw
+Peter Alliss
+Moe Norman
+George Knudson
+Al Balding
+Stan Leonard
+Marlene Stewart Streit
+Sandra Post
+Lorie Kane
+Graham DeLaet
+David Hearn
+Stephen Ames
+Dave Barr
+Eduardo Romero
+José Cóceres|jose coceres
+Andrés Romero|andres romero
+Carlos Franco
+Esteban Toledo
+Happy Gilmore
+Shooter McGavin
+Roy McAvoy|tin cup
+Bagger Vance
+Ty Webb
+Carl Spackler
+Judge Smails
+Al Czervik
+Danny Noonan
+Chubbs Peterson

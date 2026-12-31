@@ -1,0 +1,1186 @@
+{
+"question": "Name an HBO show (HBO or Max originals count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Game of Thrones",
+"value": 249279,
+"source": "Game_of_Thrones"
+},
+{
+"answer": "The Sopranos",
+"value": 229469,
+"source": "The_Sopranos"
+},
+{
+"answer": "Euphoria",
+"value": 204115,
+"source": "Euphoria_(American_TV_series)"
+},
+{
+"answer": "House of the Dragon",
+"value": 209675,
+"source": "House_of_the_Dragon"
+},
+{
+"answer": "The White Lotus",
+"value": 188404,
+"source": "The_White_Lotus"
+},
+{
+"answer": "Succession",
+"value": 140360,
+"source": "Succession_(TV_series)"
+},
+{
+"answer": "The Wire",
+"value": 172723,
+"source": "The_Wire"
+},
+{
+"answer": "The Last of Us",
+"value": 130719,
+"source": "The_Last_of_Us_(TV_series)"
+},
+{
+"answer": "Sex and the City",
+"value": 100157,
+"source": "Sex_and_the_City"
+},
+{
+"answer": "True Detective",
+"value": 119230,
+"source": "True_Detective"
+},
+{
+"answer": "Band of Brothers",
+"value": 152581,
+"source": "Band_of_Brothers_(miniseries)"
+},
+{
+"answer": "Curb Your Enthusiasm",
+"value": 95354,
+"source": "Curb_Your_Enthusiasm"
+},
+{
+"answer": "The Pitt",
+"value": 269465,
+"source": "The_Pitt"
+},
+{
+"answer": "Chernobyl",
+"value": 96576,
+"source": "Chernobyl_(miniseries)"
+},
+{
+"answer": "Westworld",
+"value": 78362,
+"source": "Westworld_(TV_series)"
+},
+{
+"answer": "Hacks",
+"value": 159462,
+"source": "Hacks"
+},
+{
+"answer": "Big Little Lies",
+"value": 74556,
+"source": "Big_Little_Lies_(TV_series)"
+},
+{
+"answer": "The Leftovers",
+"value": 105063,
+"source": "The_Leftovers_(TV_series)"
+},
+{
+"answer": "Girls",
+"value": 75626,
+"source": "Girls_(TV_series)"
+},
+{
+"answer": "Veep",
+"value": 52112,
+"source": "Veep"
+},
+{
+"answer": "Entourage",
+"value": 57279,
+"source": "Entourage_(American_TV_series)"
+},
+{
+"answer": "Boardwalk Empire",
+"value": 67197,
+"source": "Boardwalk_Empire"
+},
+{
+"answer": "Mare of Easttown",
+"value": 68255,
+"source": "Mare_of_Easttown"
+},
+{
+"answer": "The Penguin",
+"value": 67783,
+"source": "The_Penguin_(TV_series)"
+},
+{
+"answer": "Oz",
+"value": 70143,
+"source": "Oz_(TV_series)"
+},
+{
+"answer": "True Blood",
+"value": 64960,
+"source": "True_Blood"
+},
+{
+"answer": "The Righteous Gemstones",
+"value": 78750,
+"source": "The_Righteous_Gemstones"
+},
+{
+"answer": "Six Feet Under",
+"value": 55122,
+"source": "Six_Feet_Under_(TV_series)"
+},
+{
+"answer": "Barry",
+"value": 50814,
+"source": "Barry_(TV_series)"
+},
+{
+"answer": "Silicon Valley",
+"value": 49711,
+"source": "Silicon_Valley_(TV_series)"
+},
+{
+"answer": "Deadwood",
+"value": 64744,
+"source": "Deadwood_(TV_series)"
+},
+{
+"answer": "Watchmen",
+"value": 45464,
+"source": "Watchmen_(TV_series)"
+},
+{
+"answer": "Sharp Objects",
+"value": 51592,
+"source": "Sharp_Objects_(miniseries)"
+},
+{
+"answer": "Rome",
+"value": 43876,
+"source": "Rome_(TV_series)"
+},
+{
+"answer": "The Pacific",
+"value": 46943,
+"source": "The_Pacific_(miniseries)"
+},
+{
+"answer": "Last Week Tonight",
+"value": 26250,
+"source": "Last_Week_Tonight_with_John_Oliver"
+},
+{
+"answer": "The Newsroom",
+"value": 38796,
+"source": "The_Newsroom_(American_TV_series)"
+},
+{
+"answer": "Tales from the Crypt",
+"value": 60541,
+"source": "Tales_from_the_Crypt_(TV_series)"
+},
+{
+"answer": "Eastbound & Down",
+"value": 37959,
+"source": "Eastbound_&_Down"
+},
+{
+"answer": "The Gilded Age",
+"value": 122136,
+"source": "The_Gilded_Age_(TV_series)"
+},
+{
+"answer": "The Night Of",
+"value": 41652,
+"source": "The_Night_Of"
+},
+{
+"answer": "Industry",
+"value": 117682,
+"source": "Industry_(TV_series)"
+},
+{
+"answer": "The Comeback",
+"value": 43979,
+"source": "The_Comeback_(TV_series)"
+},
+{
+"answer": "Big Love",
+"value": 30602,
+"source": "Big_Love"
+},
+{
+"answer": "John Adams",
+"value": 27966,
+"source": "John_Adams_(miniseries)"
+},
+{
+"answer": "Insecure",
+"value": 16535,
+"source": "Insecure_(TV_series)"
+},
+{
+"answer": "The Undoing",
+"value": 24354,
+"source": "The_Undoing"
+},
+{
+"answer": "Ballers",
+"value": 20862,
+"source": "Ballers"
+},
+{
+"answer": "His Dark Materials",
+"value": 47038,
+"source": "His_Dark_Materials_(TV_series)"
+},
+{
+"answer": "Generation Kill",
+"value": 30497,
+"source": "Generation_Kill_(miniseries)"
+},
+{
+"answer": "Vice Principals",
+"value": 18855,
+"source": "Vice_Principals"
+},
+{
+"answer": "It: Welcome to Derry",
+"value": 113443,
+"source": "It_–_Welcome_to_Derry"
+},
+{
+"answer": "The Outsider",
+"value": 42875,
+"source": "The_Outsider_(miniseries)"
+},
+{
+"answer": "The Deuce",
+"value": 31984,
+"source": "The_Deuce_(TV_series)"
+},
+{
+"answer": "Dune: Prophecy",
+"value": 72681,
+"source": "Dune:_Prophecy"
+},
+{
+"answer": "The Staircase",
+"value": 68170,
+"source": "The_Staircase_(American_miniseries)"
+},
+{
+"answer": "Peacemaker",
+"value": 57640,
+"source": "Peacemaker_(TV_series)"
+},
+{
+"answer": "Carnivale",
+"value": 15365,
+"source": "Carnivàle"
+},
+{
+"answer": "Treme",
+"value": 15921,
+"source": "Treme_(TV_series)"
+},
+{
+"answer": "The Jinx",
+"value": 25190,
+"source": "The_Jinx_(TV_series)"
+},
+{
+"answer": "The Idol",
+"value": 28623,
+"source": "The_Idol_(TV_series)"
+},
+{
+"answer": "Station Eleven",
+"value": 51349,
+"source": "Station_Eleven_(miniseries)"
+},
+{
+"answer": "Hung",
+"value": 14131,
+"source": "Hung_(TV_series)"
+},
+{
+"answer": "The Rehearsal",
+"value": 31658,
+"source": "The_Rehearsal_(TV_series)"
+},
+{
+"answer": "The Sex Lives of College Girls",
+"value": 49392,
+"source": "The_Sex_Lives_of_College_Girls"
+},
+{
+"answer": "Lovecraft Country",
+"value": 22652,
+"source": "Lovecraft_Country_(TV_series)"
+},
+{
+"answer": "Task",
+"value": 50443,
+"source": "Task_(TV_series)"
+},
+{
+"answer": "Winning Time",
+"value": 23785,
+"source": "Winning_Time:_The_Rise_of_the_Lakers_Dynasty"
+},
+{
+"answer": "Real Time with Bill Maher",
+"value": 8225,
+"source": "Real_Time_with_Bill_Maher"
+},
+{
+"answer": "Perry Mason",
+"value": 22421,
+"source": "Perry_Mason_(2020_TV_series)"
+},
+{
+"answer": "Angels in America",
+"value": 16237,
+"source": "Angels_in_America_(miniseries)"
+},
+{
+"answer": "The Larry Sanders Show",
+"value": 13995,
+"source": "The_Larry_Sanders_Show"
+},
+{
+"answer": "Flight of the Conchords",
+"value": 11504,
+"source": "Flight_of_the_Conchords_(TV_series)"
+},
+{
+"answer": "And Just Like That",
+"value": 40604,
+"source": "And_Just_Like_That..."
+},
+{
+"answer": "The Nevers",
+"value": 21351,
+"source": "The_Nevers"
+},
+{
+"answer": "Da Ali G Show",
+"value": 16369,
+"source": "Da_Ali_G_Show"
+},
+{
+"answer": "Looking",
+"value": 11725,
+"source": "Looking_(TV_series)"
+},
+{
+"answer": "C.B. Strike",
+"value": 62080,
+"source": "Strike_(TV_series)"
+},
+{
+"answer": "Mr. Show",
+"value": 13425,
+"source": "Mr._Show_with_Bob_and_David"
+},
+{
+"answer": "Olive Kitteridge",
+"value": 14341,
+"source": "Olive_Kitteridge_(miniseries)"
+},
+{
+"answer": "Love & Death",
+"value": 39292,
+"source": "Love_&_Death_(miniseries)"
+},
+{
+"answer": "We Own This City",
+"value": 25821,
+"source": "We_Own_This_City"
+},
+{
+"answer": "Somebody Somewhere",
+"value": 20169,
+"source": "Somebody_Somewhere_(TV_series)"
+},
+{
+"answer": "Harley Quinn",
+"value": 35108,
+"source": "Harley_Quinn_(TV_series)"
+},
+{
+"answer": "Mildred Pierce",
+"value": 11238,
+"source": "Mildred_Pierce_(miniseries)"
+},
+{
+"answer": "Titans",
+"value": 33115,
+"source": "Titans_(2018_TV_series)"
+},
+{
+"answer": "I May Destroy You",
+"value": 15856,
+"source": "I_May_Destroy_You"
+},
+{
+"answer": "The Corner",
+"value": 10032,
+"source": "The_Corner"
+},
+{
+"answer": "The Plot Against America",
+"value": 14815,
+"source": "The_Plot_Against_America_(miniseries)"
+},
+{
+"answer": "Years and Years",
+"value": 19124,
+"source": "Years_and_Years_(TV_series)"
+},
+{
+"answer": "Doom Patrol",
+"value": 27988,
+"source": "Doom_Patrol_(TV_series)"
+},
+{
+"answer": "In Treatment",
+"value": 9022,
+"source": "In_Treatment"
+},
+{
+"answer": "Search Party",
+"value": 28655,
+"source": "Search_Party_(TV_series)"
+},
+{
+"answer": "The Sympathizer",
+"value": 12202,
+"source": "The_Sympathizer_(miniseries)"
+},
+{
+"answer": "Dream On",
+"value": 8290,
+"source": "Dream_On_(TV_series)"
+},
+{
+"answer": "Bored to Death",
+"value": 6701,
+"source": "Bored_to_Death"
+},
+{
+"answer": "Our Flag Means Death",
+"value": 23526,
+"source": "Our_Flag_Means_Death"
+},
+{
+"answer": "How To with John Wilson",
+"value": 12372,
+"source": "How_To_with_John_Wilson"
+},
+{
+"answer": "Tokyo Vice",
+"value": 22570,
+"source": "Tokyo_Vice_(TV_series)"
+},
+{
+"answer": "The Flight Attendant",
+"value": 17766,
+"source": "The_Flight_Attendant"
+},
+{
+"answer": "Warrior",
+"value": 26027,
+"source": "Warrior_(TV_series)"
+},
+{
+"answer": "Gentleman Jack",
+"value": 14629,
+"source": "Gentleman_Jack_(TV_series)"
+},
+{
+"answer": "Arli$$",
+"value": 6589,
+"source": "Arliss_(TV_series)"
+},
+{
+"answer": "Avenue 5",
+"value": 15758,
+"source": "Avenue_5"
+},
+{
+"answer": "Raised by Wolves",
+"value": 21368,
+"source": "Raised_by_Wolves_(American_TV_series)"
+},
+{
+"answer": "Vinyl",
+"value": 8656,
+"source": "Vinyl_(TV_series)"
+},
+{
+"answer": "The Time Traveler's Wife",
+"value": 13184,
+"source": "The_Time_Traveler's_Wife_(TV_series)"
+},
+{
+"answer": "From the Earth to the Moon",
+"value": 7197,
+"source": "From_the_Earth_to_the_Moon_(miniseries)"
+},
+{
+"answer": "A Knight of the Seven Kingdoms",
+"value": 200853,
+"source": "A_Knight_of_the_Seven_Kingdoms_(TV_series)"
+},
+{
+"answer": "Enlightened",
+"value": 5352,
+"source": "Enlightened_(TV_series)"
+},
+{
+"answer": "Hard Knocks",
+"value": 4137,
+"source": "Hard_Knocks_(2001_TV_series)"
+},
+{
+"answer": "Sesame Street",
+"value": 66238,
+"source": "Sesame_Street"
+},
+{
+"answer": "Lanterns",
+"value": 184363,
+"source": "Lanterns_(TV_series)"
+},
+{
+"answer": "Crashing",
+"value": 9883,
+"source": "Crashing_(British_TV_series)"
+},
+{
+"answer": "How to Make It in America",
+"value": 5057,
+"source": "How_to_Make_It_in_America"
+},
+{
+"answer": "Irma Vep",
+"value": 10309,
+"source": "Irma_Vep_(miniseries)"
+},
+{
+"answer": "The Third Day",
+"value": 9372,
+"source": "The_Third_Day_(TV_series)"
+},
+{
+"answer": "Show Me a Hero",
+"value": 5333,
+"source": "Show_Me_a_Hero"
+},
+{
+"answer": "Togetherness",
+"value": 3942,
+"source": "Togetherness_(TV_series)"
+},
+{
+"answer": "Julia",
+"value": 12222,
+"source": "Julia_(2022_TV_series)"
+},
+{
+"answer": "High Maintenance",
+"value": 8042,
+"source": "High_Maintenance"
+},
+{
+"answer": "The Other Two",
+"value": 11856,
+"source": "The_Other_Two"
+},
+{
+"answer": "The Franchise",
+"value": 9654,
+"source": "The_Franchise_(2024_TV_series)"
+},
+{
+"answer": "The Regime",
+"value": 5667,
+"source": "The_Regime_(miniseries)"
+},
+{
+"answer": "Ren Faire",
+"value": 24085,
+"source": "Ren_Faire"
+},
+{
+"answer": "Fraggle Rock",
+"value": 19892,
+"source": "Fraggle_Rock"
+},
+{
+"answer": "Mrs. Fletcher",
+"value": 6991,
+"source": "Mrs._Fletcher"
+},
+{
+"answer": "The Tourist",
+"value": 12021,
+"source": "The_Tourist_(TV_series)"
+},
+{
+"answer": "Getting On",
+"value": 2917,
+"source": "Getting_On_(American_TV_series)"
+},
+{
+"answer": "Creature Commandos",
+"value": 41761,
+"source": "Creature_Commandos_(TV_series)"
+},
+{
+"answer": "Divorce",
+"value": 6523,
+"source": "Divorce_(TV_series)"
+},
+{
+"answer": "The Young Pope",
+"value": 11111,
+"source": "The_Young_Pope"
+},
+{
+"answer": "My Brilliant Friend",
+"value": 11193,
+"source": "My_Brilliant_Friend_(TV_series)"
+},
+{
+"answer": "A Black Lady Sketch Show",
+"value": 5553,
+"source": "A_Black_Lady_Sketch_Show"
+},
+{
+"answer": "Minx",
+"value": 8899,
+"source": "Minx_(TV_series)"
+},
+{
+"answer": "The New Pope",
+"value": 9890,
+"source": "The_New_Pope"
+},
+{
+"answer": "Scavengers Reign",
+"value": 30208,
+"source": "Scavengers_Reign"
+},
+{
+"answer": "Scenes from a Marriage",
+"value": 10516,
+"source": "Scenes_from_a_Marriage_(American_miniseries)"
+},
+{
+"answer": "The Chair Company",
+"value": 39996,
+"source": "The_Chair_Company"
+},
+{
+"answer": "I Love LA",
+"value": 37052,
+"source": "I_Love_LA_(TV_series)"
+},
+{
+"answer": "Landscapers",
+"value": 8623,
+"source": "Landscapers_(TV_series)"
+},
+{
+"answer": "Velma",
+"value": 21727,
+"source": "Velma_(TV_series)"
+},
+{
+"answer": "Los Espookys",
+"value": 3577,
+"source": "Los_Espookys"
+},
+{
+"answer": "Adventure Time: Fionna and Cake",
+"value": 20366,
+"source": "Adventure_Time:_Fionna_and_Cake"
+},
+{
+"answer": "Camping",
+"value": 3703,
+"source": "Camping_(American_TV_series)"
+},
+{
+"answer": "I Know This Much Is True",
+"value": 7779,
+"source": "I_Know_This_Much_Is_True_(miniseries)"
+},
+{
+"answer": "Inside the NFL",
+"value": 1729,
+"source": "Inside_the_NFL"
+},
+{
+"answer": "Young Justice",
+"value": 18932,
+"source": "Young_Justice_(TV_series)"
+},
+{
+"answer": "Clone High",
+"value": 17510,
+"source": "Clone_High"
+},
+{
+"answer": "Taxicab Confessions",
+"value": 1701,
+"source": "Taxicab_Confessions"
+},
+{
+"answer": "We Are Who We Are",
+"value": 6832,
+"source": "We_Are_Who_We_Are"
+},
+{
+"answer": "Real Sports",
+"value": 1384,
+"source": "Real_Sports_with_Bryant_Gumbel"
+},
+{
+"answer": "Run",
+"value": 3436,
+"source": "Run_(American_TV_series)"
+},
+{
+"answer": "Betty",
+"value": 1915,
+"source": "Betty_(TV_series)"
+},
+{
+"answer": "Tell Me You Love Me",
+"value": 6487,
+"source": "Tell_Me_You_Love_Me_(TV_series)"
+},
+{
+"answer": "The Vow",
+"value": 7236,
+"source": "The_Vow_(TV_series)"
+},
+{
+"answer": "Infinity Train",
+"value": 11550,
+"source": "Infinity_Train"
+},
+{
+"answer": "Spawn",
+"value": 9476,
+"source": "Todd_McFarlane's_Spawn"
+},
+{
+"answer": "The Kids in the Hall",
+"value": 5808,
+"source": "The_Kids_in_the_Hall_(TV_series)"
+},
+{
+"answer": "Rap Sh!t",
+"value": 3385,
+"source": "Rap_Shit"
+},
+{
+"answer": "Bookie",
+"value": 12153,
+"source": "Bookie_(TV_series)"
+},
+{
+"answer": "I'll Be Gone in the Dark",
+"value": 6431,
+"source": "I'll_Be_Gone_in_the_Dark_(TV_series)"
+},
+{
+"answer": "Conan O'Brien Must Go",
+"value": 8124,
+"source": "Conan_O'Brien_Must_Go"
+},
+{
+"answer": "Luck",
+"value": 4424,
+"source": "Luck_(TV_series)"
+},
+{
+"answer": "Adventure Time: Distant Lands",
+"value": 8799,
+"source": "Adventure_Time:_Distant_Lands"
+},
+{
+"answer": "Random Acts of Flyness",
+"value": 944,
+"source": "Random_Acts_of_Flyness"
+},
+{
+"answer": "Chimp Crazy",
+"value": 6285,
+"source": "Chimp_Crazy"
+},
+{
+"answer": "South Side",
+"value": 2721,
+"source": "South_Side_(TV_series)"
+},
+{
+"answer": "The Hitchhiker",
+"value": 4708,
+"source": "The_Hitchhiker_(TV_series)"
+},
+{
+"answer": "Spicy City",
+"value": 7209,
+"source": "Spicy_City"
+},
+{
+"answer": "Close Enough",
+"value": 8447,
+"source": "Close_Enough"
+},
+{
+"answer": "John from Cincinnati",
+"value": 3473,
+"source": "John_from_Cincinnati"
+},
+{
+"answer": "McMillions",
+"value": 4965,
+"source": "McMillions"
+},
+{
+"answer": "Def Comedy Jam",
+"value": 4052,
+"source": "Def_Comedy_Jam"
+},
+{
+"answer": "Duster",
+"value": 9606,
+"source": "Duster_(TV_series)"
+},
+{
+"answer": "Fantasmas",
+"value": 5810,
+"source": "Fantasmas_(TV_series)"
+},
+{
+"answer": "Hello Ladies",
+"value": 2981,
+"source": "Hello_Ladies"
+},
+{
+"answer": "Telemarketers",
+"value": 4652,
+"source": "Telemarketers_(TV_series)"
+},
+{
+"answer": "Made for Love",
+"value": 7982,
+"source": "Made_for_Love_(TV_series)"
+},
+{
+"answer": "White House Plumbers",
+"value": 8963,
+"source": "White_House_Plumbers_(miniseries)"
+},
+{
+"answer": "Generation",
+"value": 7638,
+"source": "Generation_(TV_series)"
+},
+{
+"answer": "1st & Ten",
+"value": 2991,
+"source": "1st_&_Ten_(1984_TV_series)"
+},
+{
+"answer": "Full Circle",
+"value": 8454,
+"source": "Full_Circle_(miniseries)"
+},
+{
+"answer": "Lucky Louie",
+"value": 2027,
+"source": "Lucky_Louie"
+},
+{
+"answer": "100 Foot Wave",
+"value": 3485,
+"source": "100_Foot_Wave"
+},
+{
+"answer": "Happily Ever After: Fairy Tales for Every Child",
+"value": 4756,
+"source": "Happily_Ever_After:_Fairy_Tales_for_Every_Child"
+},
+{
+"answer": "Tracey Takes On...",
+"value": 2047,
+"source": "Tracey_Takes_On..."
+},
+{
+"answer": "Not Necessarily the News",
+"value": 2531,
+"source": "Not_Necessarily_the_News"
+},
+{
+"answer": "Animals.",
+"value": 4093,
+"source": "Animals_(American_TV_series)"
+},
+{
+"answer": "The Brink",
+"value": 1659,
+"source": "The_Brink_(TV_series)"
+},
+{
+"answer": "The Ray Bradbury Theater",
+"value": 2706,
+"source": "The_Ray_Bradbury_Theater"
+},
+{
+"answer": "Love Life",
+"value": 6200,
+"source": "Love_Life_(American_TV_series)"
+},
+{
+"answer": "The Chris Rock Show",
+"value": 1887,
+"source": "The_Chris_Rock_Show"
+},
+{
+"answer": "Pee-wee As Himself",
+"value": 3245,
+"source": "Pee-wee_as_Himself"
+},
+{
+"answer": "Starstruck",
+"value": 5351,
+"source": "Starstruck_(2021_TV_series)"
+},
+{
+"answer": "Doll & Em",
+"value": 1199,
+"source": "Doll_&_Em"
+},
+{
+"answer": "Family Tree",
+"value": 967,
+"source": "Family_Tree_(TV_series)"
+},
+{
+"answer": "The Mind of the Married Man",
+"value": 1305,
+"source": "The_Mind_of_the_Married_Man"
+},
+{
+"answer": "Tanner '88",
+"value": 1946,
+"source": "Tanner_'88"
+},
+{
+"answer": "The Defiant Ones",
+"value": 2536,
+"source": "The_Defiant_Ones_(TV_series)"
+},
+{
+"answer": "The Head",
+"value": 4182,
+"source": "The_Head_(2020_TV_series)"
+},
+{
+"answer": "Def Poetry Jam",
+"value": 1247,
+"source": "Def_Poetry_Jam"
+},
+{
+"answer": "The Life & Times of Tim",
+"value": 2868,
+"source": "The_Life_&_Times_of_Tim"
+},
+{
+"answer": "Unscripted",
+"value": 786,
+"source": "Unscripted"
+},
+{
+"answer": "Allen v. Farrow",
+"value": 1842,
+"source": "Allen_v._Farrow"
+},
+{
+"answer": "The Ricky Gervais Show",
+"value": 2711,
+"source": "The_Ricky_Gervais_Show_(TV_series)"
+},
+{
+"answer": "Dennis Miller Live",
+"value": 648,
+"source": "Dennis_Miller_Live"
+},
+{
+"answer": "House of Saddam",
+"value": 5484,
+"source": "House_of_Saddam"
+},
+{
+"answer": "Room 104",
+"value": 4927,
+"source": "Room_104"
+},
+{
+"answer": "The Girls on the Bus",
+"value": 4626,
+"source": "The_Girls_on_the_Bus"
+},
+{
+"answer": "Q: Into the Storm",
+"value": 1271,
+"source": "Q_Into_the_Storm"
+},
+{
+"answer": "Dmz",
+"value": 3100,
+"source": "DMZ_(miniseries)"
+},
+{
+"answer": "The Baby",
+"value": 2997,
+"source": "The_Baby_(TV_series)"
+},
+{
+"answer": "Five Days",
+"value": 4969,
+"source": "Five_Days_(TV_series)"
+},
+{
+"answer": "Empire Falls",
+"value": 4539,
+"source": "Empire_Falls_(miniseries)"
+},
+{
+"answer": "24/7",
+"value": 413,
+"source": "24/7_(Philippine_TV_series)"
+},
+{
+"answer": "Elizabeth I",
+"value": 4494,
+"source": "Elizabeth_I_(2005_TV_series)"
+},
+{
+"answer": "Vietnam War Story",
+"value": 309,
+"source": "Vietnam_War_Story"
+},
+{
+"answer": "Parade's End",
+"value": 4434,
+"source": "Parade's_End_(TV_series)"
+},
+{
+"answer": "Painting with John",
+"value": 1073,
+"source": "Painting_with_John"
+},
+{
+"answer": "The Shop",
+"value": 971,
+"source": "The_Shop"
+},
+{
+"answer": "The Girl Before",
+"value": 2234,
+"source": "The_Girl_Before"
+},
+{
+"answer": "Get Millie Black",
+"value": 3038,
+"source": "Get_Millie_Black"
+},
+{
+"answer": "The No. 1 Ladies' Detective Agency",
+"value": 3562,
+"source": "The_No._1_Ladies'_Detective_Agency_(TV_series)"
+},
+{
+"answer": "The Not-Too-Late Show with Elmo",
+"value": 1506,
+"source": "The_Not-Too-Late_Show_with_Elmo"
+},
+{
+"answer": "Rain Dogs",
+"value": 3364,
+"source": "Rain_Dogs_(TV_series)"
+},
+{
+"answer": "Tiger",
+"value": 549,
+"source": "Tiger_(miniseries)"
+},
+{
+"answer": "Classical Baby",
+"value": 1095,
+"source": "Classical_Baby"
+},
+{
+"answer": "Pause with Sam Jay",
+"value": 391,
+"source": "Pause_with_Sam_Jay"
+},
+{
+"answer": "Sort Of",
+"value": 1697,
+"source": "Sort_Of_(TV_series)"
+},
+{
+"answer": "Here and Now",
+"value": 1949,
+"source": "Here_and_Now_(2018_TV_series)"
+},
+{
+"answer": "Sally4Ever",
+"value": 2008,
+"source": "Sally4Ever"
+},
+{
+"answer": "The Casual Vacancy",
+"value": 2018,
+"source": "The_Casual_Vacancy_(miniseries)"
+},
+{
+"answer": "Mosaic",
+"value": 1537,
+"source": "Mosaic_(murder_mystery)"
+},
+{
+"answer": "Like Water for Chocolate",
+"value": 565,
+"source": "Like_Water_for_Chocolate"
+},
+{
+"answer": "Tsunami: The Aftermath",
+"value": 1184,
+"source": "Tsunami:_The_Aftermath"
+}
+]
+}

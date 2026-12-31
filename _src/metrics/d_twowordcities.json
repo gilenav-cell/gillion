@@ -1,0 +1,2491 @@
+{
+"question": "Name a US city or town whose name has two or more words (like New York)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "New York",
+"value": 367976,
+"source": "New_York_City"
+},
+{
+"answer": "Los Angeles",
+"value": 218958,
+"source": "Los_Angeles"
+},
+{
+"answer": "San Francisco",
+"value": 121146,
+"source": "San_Francisco"
+},
+{
+"answer": "Las Vegas",
+"value": 94485,
+"source": "Las_Vegas"
+},
+{
+"answer": "New Orleans",
+"value": 91523,
+"source": "New_Orleans"
+},
+{
+"answer": "San Diego",
+"value": 79595,
+"source": "San_Diego"
+},
+{
+"answer": "St. Louis",
+"value": 81280,
+"source": "St._Louis"
+},
+{
+"answer": "Kansas City",
+"value": 72369,
+"source": "Kansas_City,_Missouri"
+},
+{
+"answer": "Salt Lake City",
+"value": 64100,
+"source": "Salt_Lake_City"
+},
+{
+"answer": "San Antonio",
+"value": 50120,
+"source": "San_Antonio"
+},
+{
+"answer": "El Paso",
+"value": 41342,
+"source": "El_Paso,_Texas"
+},
+{
+"answer": "Oklahoma City",
+"value": 38016,
+"source": "Oklahoma_City"
+},
+{
+"answer": "Fort Worth",
+"value": 39085,
+"source": "Fort_Worth,_Texas"
+},
+{
+"answer": "Santa Fe",
+"value": 39852,
+"source": "Santa_Fe,_New_Mexico"
+},
+{
+"answer": "Des Moines",
+"value": 37505,
+"source": "Des_Moines,_Iowa"
+},
+{
+"answer": "Baton Rouge",
+"value": 34219,
+"source": "Baton_Rouge,_Louisiana"
+},
+{
+"answer": "Long Beach",
+"value": 29970,
+"source": "Long_Beach,_California"
+},
+{
+"answer": "Ann Arbor",
+"value": 36629,
+"source": "Ann_Arbor,_Michigan"
+},
+{
+"answer": "Little Rock",
+"value": 29691,
+"source": "Little_Rock,_Arkansas"
+},
+{
+"answer": "Palm Springs",
+"value": 31073,
+"source": "Palm_Springs,_California"
+},
+{
+"answer": "Colorado Springs",
+"value": 27111,
+"source": "Colorado_Springs,_Colorado"
+},
+{
+"answer": "Key West",
+"value": 27141,
+"source": "Key_West"
+},
+{
+"answer": "Atlantic City",
+"value": 27182,
+"source": "Atlantic_City,_New_Jersey"
+},
+{
+"answer": "Virginia Beach",
+"value": 23655,
+"source": "Virginia_Beach,_Virginia"
+},
+{
+"answer": "Grand Rapids",
+"value": 27223,
+"source": "Grand_Rapids,_Michigan"
+},
+{
+"answer": "Palo Alto",
+"value": 50519,
+"source": "Palo_Alto,_California"
+},
+{
+"answer": "San Jose",
+"value": 45920,
+"source": "San_Jose,_California"
+},
+{
+"answer": "Santa Monica",
+"value": 35587,
+"source": "Santa_Monica,_California"
+},
+{
+"answer": "Beverly Hills",
+"value": 34748,
+"source": "Beverly_Hills,_California"
+},
+{
+"answer": "Sioux Falls",
+"value": 24876,
+"source": "Sioux_Falls,_South_Dakota"
+},
+{
+"answer": "Green Bay",
+"value": 21733,
+"source": "Green_Bay,_Wisconsin"
+},
+{
+"answer": "Corpus Christi",
+"value": 25012,
+"source": "Corpus_Christi,_Texas"
+},
+{
+"answer": "Fort Lauderdale",
+"value": 28833,
+"source": "Fort_Lauderdale,_Florida"
+},
+{
+"answer": "Coeur d'Alene",
+"value": 25517,
+"source": "Coeur_d'Alene,_Idaho"
+},
+{
+"answer": "Santa Barbara",
+"value": 25521,
+"source": "Santa_Barbara,_California"
+},
+{
+"answer": "The Villages",
+"value": 33990,
+"source": "The_Villages,_Florida"
+},
+{
+"answer": "Fort Wayne",
+"value": 18025,
+"source": "Fort_Wayne,_Indiana"
+},
+{
+"answer": "St. Petersburg",
+"value": 26195,
+"source": "St._Petersburg,_Florida"
+},
+{
+"answer": "Myrtle Beach",
+"value": 15680,
+"source": "Myrtle_Beach,_South_Carolina"
+},
+{
+"answer": "Carson City",
+"value": 20049,
+"source": "Carson_City,_Nevada"
+},
+{
+"answer": "New Haven",
+"value": 26358,
+"source": "New_Haven,_Connecticut"
+},
+{
+"answer": "South Bend",
+"value": 15480,
+"source": "South_Bend,_Indiana"
+},
+{
+"answer": "Winston-Salem",
+"value": 21728,
+"source": "Winston-Salem,_North_Carolina"
+},
+{
+"answer": "College Station",
+"value": 14971,
+"source": "College_Station,_Texas"
+},
+{
+"answer": "West Palm Beach",
+"value": 17489,
+"source": "West_Palm_Beach,_Florida"
+},
+{
+"answer": "Rapid City",
+"value": 14051,
+"source": "Rapid_City,_South_Dakota"
+},
+{
+"answer": "Cedar Rapids",
+"value": 13895,
+"source": "Cedar_Rapids,_Iowa"
+},
+{
+"answer": "Newport Beach",
+"value": 15730,
+"source": "Newport_Beach,_California"
+},
+{
+"answer": "Daytona Beach",
+"value": 13008,
+"source": "Daytona_Beach,_Florida"
+},
+{
+"answer": "Terre Haute",
+"value": 12210,
+"source": "Terre_Haute,_Indiana"
+},
+{
+"answer": "Big Sur",
+"value": 31640,
+"source": "Big_Sur"
+},
+{
+"answer": "Jefferson City",
+"value": 12499,
+"source": "Jefferson_City,_Missouri"
+},
+{
+"answer": "White Plains",
+"value": 15646,
+"source": "White_Plains,_New_York"
+},
+{
+"answer": "Huntington Beach",
+"value": 13347,
+"source": "Huntington_Beach,_California"
+},
+{
+"answer": "St. George",
+"value": 15962,
+"source": "St._George,_Utah"
+},
+{
+"answer": "Los Alamos",
+"value": 17438,
+"source": "Los_Alamos,_New_Mexico"
+},
+{
+"answer": "Newport News",
+"value": 13440,
+"source": "Newport_News,_Virginia"
+},
+{
+"answer": "King of Prussia",
+"value": 14955,
+"source": "King_of_Prussia,_Pennsylvania"
+},
+{
+"answer": "Saratoga Springs",
+"value": 14160,
+"source": "Saratoga_Springs,_New_York"
+},
+{
+"answer": "Walla Walla",
+"value": 11068,
+"source": "Walla_Walla,_Washington"
+},
+{
+"answer": "La Jolla",
+"value": 13614,
+"source": "La_Jolla"
+},
+{
+"answer": "St. Augustine",
+"value": 28129,
+"source": "St._Augustine,_Florida"
+},
+{
+"answer": "Fort Collins",
+"value": 14735,
+"source": "Fort_Collins,_Colorado"
+},
+{
+"answer": "Bowling Green",
+"value": 10188,
+"source": "Bowling_Green,_Kentucky"
+},
+{
+"answer": "Boca Raton",
+"value": 26016,
+"source": "Boca_Raton,_Florida"
+},
+{
+"answer": "Las Cruces",
+"value": 14365,
+"source": "Las_Cruces,_New_Mexico"
+},
+{
+"answer": "Santa Ana",
+"value": 13390,
+"source": "Santa_Ana,_California"
+},
+{
+"answer": "Fall River",
+"value": 12588,
+"source": "Fall_River,_Massachusetts"
+},
+{
+"answer": "Hot Springs",
+"value": 9833,
+"source": "Hot_Springs,_Arkansas"
+},
+{
+"answer": "Palm Beach",
+"value": 22274,
+"source": "Palm_Beach,_Florida"
+},
+{
+"answer": "Santa Rosa",
+"value": 13296,
+"source": "Santa_Rosa,_California"
+},
+{
+"answer": "Silver Spring",
+"value": 10463,
+"source": "Silver_Spring,_Maryland"
+},
+{
+"answer": "Hilton Head",
+"value": 10160,
+"source": "Hilton_Head_Island,_South_Carolina"
+},
+{
+"answer": "Grand Junction",
+"value": 12066,
+"source": "Grand_Junction,_Colorado"
+},
+{
+"answer": "Niagara Falls",
+"value": 10557,
+"source": "Niagara_Falls,_New_York"
+},
+{
+"answer": "The Woodlands",
+"value": 11404,
+"source": "The_Woodlands,_Texas"
+},
+{
+"answer": "Round Rock",
+"value": 13519,
+"source": "Round_Rock,_Texas"
+},
+{
+"answer": "Culver City",
+"value": 17979,
+"source": "Culver_City,_California"
+},
+{
+"answer": "Lake Charles",
+"value": 8616,
+"source": "Lake_Charles,_Louisiana"
+},
+{
+"answer": "Jersey City",
+"value": 25339,
+"source": "Jersey_City,_New_Jersey"
+},
+{
+"answer": "Chapel Hill",
+"value": 9404,
+"source": "Chapel_Hill,_North_Carolina"
+},
+{
+"answer": "Bar Harbor",
+"value": 9814,
+"source": "Bar_Harbor,_Maine"
+},
+{
+"answer": "Laguna Beach",
+"value": 9085,
+"source": "Laguna_Beach,_California"
+},
+{
+"answer": "State College",
+"value": 9846,
+"source": "State_College,_Pennsylvania"
+},
+{
+"answer": "Fort Myers",
+"value": 13473,
+"source": "Fort_Myers,_Florida"
+},
+{
+"answer": "Miami Beach",
+"value": 14739,
+"source": "Miami_Beach,_Florida"
+},
+{
+"answer": "Iowa City",
+"value": 10771,
+"source": "Iowa_City,_Iowa"
+},
+{
+"answer": "Wichita Falls",
+"value": 11515,
+"source": "Wichita_Falls,_Texas"
+},
+{
+"answer": "Overland Park",
+"value": 10896,
+"source": "Overland_Park,_Kansas"
+},
+{
+"answer": "St. Paul",
+"value": 25880,
+"source": "Saint_Paul,_Minnesota"
+},
+{
+"answer": "Treasure Island",
+"value": 7796,
+"source": "Treasure_Island,_San_Francisco"
+},
+{
+"answer": "New Bedford",
+"value": 9062,
+"source": "New_Bedford,_Massachusetts"
+},
+{
+"answer": "East St. Louis",
+"value": 10439,
+"source": "East_St._Louis,_Illinois"
+},
+{
+"answer": "Oak Park",
+"value": 10355,
+"source": "Oak_Park,_Illinois"
+},
+{
+"answer": "Santa Clarita",
+"value": 13540,
+"source": "Santa_Clarita,_California"
+},
+{
+"answer": "Idaho Falls",
+"value": 9508,
+"source": "Idaho_Falls,_Idaho"
+},
+{
+"answer": "Lake Placid",
+"value": 8639,
+"source": "Lake_Placid,_New_York"
+},
+{
+"answer": "Great Falls",
+"value": 9409,
+"source": "Great_Falls,_Montana"
+},
+{
+"answer": "Santa Maria",
+"value": 6620,
+"source": "Santa_Maria,_California"
+},
+{
+"answer": "Council Bluffs",
+"value": 9543,
+"source": "Council_Bluffs,_Iowa"
+},
+{
+"answer": "Park City",
+"value": 8860,
+"source": "Park_City,_Utah"
+},
+{
+"answer": "West Hollywood",
+"value": 12694,
+"source": "West_Hollywood,_California"
+},
+{
+"answer": "Sioux City",
+"value": 9399,
+"source": "Sioux_City,_Iowa"
+},
+{
+"answer": "New London",
+"value": 8210,
+"source": "New_London,_Connecticut"
+},
+{
+"answer": "Oak Ridge",
+"value": 12596,
+"source": "Oak_Ridge,_Tennessee"
+},
+{
+"answer": "San Bernardino",
+"value": 19551,
+"source": "San_Bernardino,_California"
+},
+{
+"answer": "Santa Clara",
+"value": 20656,
+"source": "Santa_Clara,_California"
+},
+{
+"answer": "Santa Cruz",
+"value": 18193,
+"source": "Santa_Cruz,_California"
+},
+{
+"answer": "Mount Vernon",
+"value": 12382,
+"source": "Mount_Vernon,_New_York"
+},
+{
+"answer": "San Luis Obispo",
+"value": 16974,
+"source": "San_Luis_Obispo,_California"
+},
+{
+"answer": "Sault Ste. Marie",
+"value": 13681,
+"source": "Sault_Ste._Marie,_Michigan"
+},
+{
+"answer": "Coral Gables",
+"value": 9829,
+"source": "Coral_Gables,_Florida"
+},
+{
+"answer": "New Rochelle",
+"value": 13025,
+"source": "New_Rochelle,_New_York"
+},
+{
+"answer": "Thousand Oaks",
+"value": 15657,
+"source": "Thousand_Oaks,_California"
+},
+{
+"answer": "Sugar Land",
+"value": 9391,
+"source": "Sugar_Land,_Texas"
+},
+{
+"answer": "Traverse City",
+"value": 13348,
+"source": "Traverse_City,_Michigan"
+},
+{
+"answer": "Dodge City",
+"value": 13799,
+"source": "Dodge_City,_Kansas"
+},
+{
+"answer": "Sag Harbor",
+"value": 12279,
+"source": "Sag_Harbor,_New_York"
+},
+{
+"answer": "New Brunswick",
+"value": 12020,
+"source": "New_Brunswick,_New_Jersey"
+},
+{
+"answer": "Mountain View",
+"value": 15776,
+"source": "Mountain_View,_California"
+},
+{
+"answer": "San Marcos",
+"value": 8585,
+"source": "San_Marcos,_Texas"
+},
+{
+"answer": "Panama City",
+"value": 9075,
+"source": "Panama_City,_Florida"
+},
+{
+"answer": "Ocean City",
+"value": 6899,
+"source": "Ocean_City,_Maryland"
+},
+{
+"answer": "Miami Gardens",
+"value": 9795,
+"source": "Miami_Gardens,_Florida"
+},
+{
+"answer": "New Braunfels",
+"value": 8924,
+"source": "New_Braunfels,_Texas"
+},
+{
+"answer": "Twin Falls",
+"value": 7508,
+"source": "Twin_Falls,_Idaho"
+},
+{
+"answer": "Grand Forks",
+"value": 7582,
+"source": "Grand_Forks,_North_Dakota"
+},
+{
+"answer": "Cape May",
+"value": 6343,
+"source": "Cape_May,_New_Jersey"
+},
+{
+"answer": "Rancho Cucamonga",
+"value": 12478,
+"source": "Rancho_Cucamonga,_California"
+},
+{
+"answer": "San Mateo",
+"value": 12153,
+"source": "San_Mateo,_California"
+},
+{
+"answer": "Deerfield Beach",
+"value": 6754,
+"source": "Deerfield_Beach,_Florida"
+},
+{
+"answer": "Menlo Park",
+"value": 13393,
+"source": "Menlo_Park,_California"
+},
+{
+"answer": "Pigeon Forge",
+"value": 9158,
+"source": "Pigeon_Forge,_Tennessee"
+},
+{
+"answer": "Johnson City",
+"value": 9049,
+"source": "Johnson_City,_Tennessee"
+},
+{
+"answer": "Cape Girardeau",
+"value": 7293,
+"source": "Cape_Girardeau,_Missouri"
+},
+{
+"answer": "Pompano Beach",
+"value": 8482,
+"source": "Pompano_Beach,_Florida"
+},
+{
+"answer": "Delray Beach",
+"value": 6393,
+"source": "Delray_Beach,_Florida"
+},
+{
+"answer": "Manhattan Beach",
+"value": 8370,
+"source": "Manhattan_Beach,_California"
+},
+{
+"answer": "Grand Prairie",
+"value": 7619,
+"source": "Grand_Prairie,_Texas"
+},
+{
+"answer": "Rocky Mount",
+"value": 5964,
+"source": "Rocky_Mount,_North_Carolina"
+},
+{
+"answer": "Pine Bluff",
+"value": 8574,
+"source": "Pine_Bluff,_Arkansas"
+},
+{
+"answer": "Fort Knox",
+"value": 22508,
+"source": "Fort_Knox"
+},
+{
+"answer": "Port Arthur",
+"value": 7371,
+"source": "Port_Arthur,_Texas"
+},
+{
+"answer": "Joshua Tree",
+"value": 5576,
+"source": "Joshua_Tree,_California"
+},
+{
+"answer": "Cherry Hill",
+"value": 8607,
+"source": "Cherry_Hill,_New_Jersey"
+},
+{
+"answer": "Walnut Creek",
+"value": 10410,
+"source": "Walnut_Creek,_California"
+},
+{
+"answer": "Redondo Beach",
+"value": 7573,
+"source": "Redondo_Beach,_California"
+},
+{
+"answer": "Vero Beach",
+"value": 7434,
+"source": "Vero_Beach,_Florida"
+},
+{
+"answer": "Cape Coral",
+"value": 16184,
+"source": "Cape_Coral,_Florida"
+},
+{
+"answer": "San Angelo",
+"value": 8018,
+"source": "San_Angelo,_Texas"
+},
+{
+"answer": "Mammoth Lakes",
+"value": 6668,
+"source": "Mammoth_Lakes,_California"
+},
+{
+"answer": "South Padre Island",
+"value": 6655,
+"source": "South_Padre_Island,_Texas"
+},
+{
+"answer": "Fort Smith",
+"value": 9214,
+"source": "Fort_Smith,_Arkansas"
+},
+{
+"answer": "Pismo Beach",
+"value": 6288,
+"source": "Pismo_Beach,_California"
+},
+{
+"answer": "Simi Valley",
+"value": 9343,
+"source": "Simi_Valley,_California"
+},
+{
+"answer": "Battle Creek",
+"value": 8332,
+"source": "Battle_Creek,_Michigan"
+},
+{
+"answer": "Tarpon Springs",
+"value": 5429,
+"source": "Tarpon_Springs,_Florida"
+},
+{
+"answer": "Palm Desert",
+"value": 9844,
+"source": "Palm_Desert,_California"
+},
+{
+"answer": "Rock Island",
+"value": 6005,
+"source": "Rock_Island,_Illinois"
+},
+{
+"answer": "Twentynine Palms",
+"value": 7824,
+"source": "Twentynine_Palms,_California"
+},
+{
+"answer": "Anna Maria Island",
+"value": 9932,
+"source": "Anna_Maria_Island"
+},
+{
+"answer": "Eau Claire",
+"value": 8330,
+"source": "Eau_Claire,_Wisconsin"
+},
+{
+"answer": "Winter Park",
+"value": 6523,
+"source": "Winter_Park,_Florida"
+},
+{
+"answer": "La Crosse",
+"value": 8308,
+"source": "La_Crosse,_Wisconsin"
+},
+{
+"answer": "San Rafael",
+"value": 7813,
+"source": "San_Rafael,_California"
+},
+{
+"answer": "Chula Vista",
+"value": 9692,
+"source": "Chula_Vista,_California"
+},
+{
+"answer": "Asbury Park",
+"value": 7414,
+"source": "Asbury_Park,_New_Jersey"
+},
+{
+"answer": "Palm Beach Gardens",
+"value": 6657,
+"source": "Palm_Beach_Gardens,_Florida"
+},
+{
+"answer": "Redwood City",
+"value": 9023,
+"source": "Redwood_City,_California"
+},
+{
+"answer": "Fort Pierce",
+"value": 5385,
+"source": "Fort_Pierce,_Florida"
+},
+{
+"answer": "Fort Lee",
+"value": 6798,
+"source": "Fort_Lee,_New_Jersey"
+},
+{
+"answer": "Broken Arrow",
+"value": 5518,
+"source": "Broken_Arrow,_Oklahoma"
+},
+{
+"answer": "Daly City",
+"value": 8404,
+"source": "Daly_City,_California"
+},
+{
+"answer": "St. Cloud",
+"value": 7481,
+"source": "St._Cloud,_Minnesota"
+},
+{
+"answer": "Harpers Ferry",
+"value": 16129,
+"source": "Harpers_Ferry,_West_Virginia"
+},
+{
+"answer": "Port St. Lucie",
+"value": 10538,
+"source": "Port_St._Lucie,_Florida"
+},
+{
+"answer": "Garden City",
+"value": 7101,
+"source": "Garden_City,_New_York"
+},
+{
+"answer": "Lake Havasu City",
+"value": 8461,
+"source": "Lake_Havasu_City,_Arizona"
+},
+{
+"answer": "Costa Mesa",
+"value": 8610,
+"source": "Costa_Mesa,_California"
+},
+{
+"answer": "Crescent City",
+"value": 10672,
+"source": "Crescent_City,_California"
+},
+{
+"answer": "Big Bear",
+"value": 7800,
+"source": "Big_Bear_Lake,_California"
+},
+{
+"answer": "Hermosa Beach",
+"value": 5623,
+"source": "Hermosa_Beach,_California"
+},
+{
+"answer": "El Segundo",
+"value": 9772,
+"source": "El_Segundo,_California"
+},
+{
+"answer": "Mission Viejo",
+"value": 6918,
+"source": "Mission_Viejo,_California"
+},
+{
+"answer": "Lake City",
+"value": 4797,
+"source": "Lake_City,_Florida"
+},
+{
+"answer": "Sleepy Hollow",
+"value": 14325,
+"source": "Sleepy_Hollow,_New_York"
+},
+{
+"answer": "Lake Forest",
+"value": 7199,
+"source": "Lake_Forest,_Illinois"
+},
+{
+"answer": "Port Angeles",
+"value": 8248,
+"source": "Port_Angeles,_Washington"
+},
+{
+"answer": "Garden Grove",
+"value": 7807,
+"source": "Garden_Grove,_California"
+},
+{
+"answer": "Mount Shasta",
+"value": 4162,
+"source": "Mount_Shasta,_California"
+},
+{
+"answer": "Bossier City",
+"value": 4873,
+"source": "Bossier_City,_Louisiana"
+},
+{
+"answer": "Klamath Falls",
+"value": 7733,
+"source": "Klamath_Falls,_Oregon"
+},
+{
+"answer": "Stone Mountain",
+"value": 9602,
+"source": "Stone_Mountain,_Georgia"
+},
+{
+"answer": "Plant City",
+"value": 6323,
+"source": "Plant_City,_Florida"
+},
+{
+"answer": "Grants Pass",
+"value": 7316,
+"source": "Grants_Pass,_Oregon"
+},
+{
+"answer": "South Lake Tahoe",
+"value": 3927,
+"source": "South_Lake_Tahoe,_California"
+},
+{
+"answer": "Ormond Beach",
+"value": 4390,
+"source": "Ormond_Beach,_Florida"
+},
+{
+"answer": "Coral Springs",
+"value": 6235,
+"source": "Coral_Springs,_Florida"
+},
+{
+"answer": "Sherman Oaks",
+"value": 16542,
+"source": "Sherman_Oaks,_Los_Angeles"
+},
+{
+"answer": "Flower Mound",
+"value": 7436,
+"source": "Flower_Mound,_Texas"
+},
+{
+"answer": "Cocoa Beach",
+"value": 4536,
+"source": "Cocoa_Beach,_Florida"
+},
+{
+"answer": "Fond du Lac",
+"value": 5454,
+"source": "Fond_du_Lac,_Wisconsin"
+},
+{
+"answer": "Elk Grove",
+"value": 5624,
+"source": "Elk_Grove,_California"
+},
+{
+"answer": "West Point",
+"value": 10527,
+"source": "West_Point,_New_York"
+},
+{
+"answer": "West Memphis",
+"value": 4716,
+"source": "West_Memphis,_Arkansas"
+},
+{
+"answer": "Long Branch",
+"value": 4941,
+"source": "Long_Branch,_New_Jersey"
+},
+{
+"answer": "Gig Harbor",
+"value": 6656,
+"source": "Gig_Harbor,_Washington"
+},
+{
+"answer": "Van Nuys",
+"value": 14189,
+"source": "Van_Nuys"
+},
+{
+"answer": "Port Charlotte",
+"value": 3529,
+"source": "Port_Charlotte,_Florida"
+},
+{
+"answer": "Hyde Park",
+"value": 9874,
+"source": "Hyde_Park,_New_York"
+},
+{
+"answer": "San Clemente",
+"value": 6579,
+"source": "San_Clemente,_California"
+},
+{
+"answer": "Jekyll Island",
+"value": 7712,
+"source": "Jekyll_Island"
+},
+{
+"answer": "West Chester",
+"value": 11065,
+"source": "West_Chester,_Pennsylvania"
+},
+{
+"answer": "Wisconsin Dells",
+"value": 6700,
+"source": "Wisconsin_Dells,_Wisconsin"
+},
+{
+"answer": "Dana Point",
+"value": 6480,
+"source": "Dana_Point,_California"
+},
+{
+"answer": "Key Largo",
+"value": 3886,
+"source": "Key_Largo,_Florida"
+},
+{
+"answer": "Del Rio",
+"value": 5450,
+"source": "Del_Rio,_Texas"
+},
+{
+"answer": "Rock Hill",
+"value": 7786,
+"source": "Rock_Hill,_South_Carolina"
+},
+{
+"answer": "Morro Bay",
+"value": 7895,
+"source": "Morro_Bay,_California"
+},
+{
+"answer": "Lake Worth",
+"value": 4194,
+"source": "Lake_Worth_Beach,_Florida"
+},
+{
+"answer": "East Lansing",
+"value": 4660,
+"source": "East_Lansing,_Michigan"
+},
+{
+"answer": "Falls Church",
+"value": 8415,
+"source": "Falls_Church,_Virginia"
+},
+{
+"answer": "Fort Walton Beach",
+"value": 3985,
+"source": "Fort_Walton_Beach,_Florida"
+},
+{
+"answer": "Lake Buena Vista",
+"value": 3762,
+"source": "Lake_Buena_Vista,_Florida"
+},
+{
+"answer": "Gulf Shores",
+"value": 3989,
+"source": "Gulf_Shores,_Alabama"
+},
+{
+"answer": "San Juan Capistrano",
+"value": 6231,
+"source": "San_Juan_Capistrano,_California"
+},
+{
+"answer": "Royal Oak",
+"value": 6349,
+"source": "Royal_Oak,_Michigan"
+},
+{
+"answer": "Boulder City",
+"value": 5731,
+"source": "Boulder_City,_Nevada"
+},
+{
+"answer": "Half Moon Bay",
+"value": 5085,
+"source": "Half_Moon_Bay,_California"
+},
+{
+"answer": "Truth or Consequences",
+"value": 18434,
+"source": "Truth_or_Consequences,_New_Mexico"
+},
+{
+"answer": "Agoura Hills",
+"value": 11046,
+"source": "Agoura_Hills,_California"
+},
+{
+"answer": "St. Joseph",
+"value": 9958,
+"source": "St._Joseph,_Missouri"
+},
+{
+"answer": "El Cajon",
+"value": 5447,
+"source": "El_Cajon,_California"
+},
+{
+"answer": "Belle Glade",
+"value": 3562,
+"source": "Belle_Glade,_Florida"
+},
+{
+"answer": "Wesley Chapel",
+"value": 3242,
+"source": "Wesley_Chapel,_Florida"
+},
+{
+"answer": "Boynton Beach",
+"value": 5204,
+"source": "Boynton_Beach,_Florida"
+},
+{
+"answer": "French Lick",
+"value": 6263,
+"source": "French_Lick,_Indiana"
+},
+{
+"answer": "Apple Valley",
+"value": 5234,
+"source": "Apple_Valley,_California"
+},
+{
+"answer": "Bryn Mawr",
+"value": 9401,
+"source": "Bryn_Mawr,_Pennsylvania"
+},
+{
+"answer": "Mackinac Island",
+"value": 6050,
+"source": "Mackinac_Island,_Michigan"
+},
+{
+"answer": "Grosse Pointe",
+"value": 6228,
+"source": "Grosse_Pointe,_Michigan"
+},
+{
+"answer": "Pembroke Pines",
+"value": 4998,
+"source": "Pembroke_Pines,_Florida"
+},
+{
+"answer": "Sandy Springs",
+"value": 6602,
+"source": "Sandy_Springs,_Georgia"
+},
+{
+"answer": "Paso Robles",
+"value": 6905,
+"source": "Paso_Robles,_California"
+},
+{
+"answer": "Sierra Vista",
+"value": 5344,
+"source": "Sierra_Vista,_Arizona"
+},
+{
+"answer": "Winter Haven",
+"value": 4751,
+"source": "Winter_Haven,_Florida"
+},
+{
+"answer": "Los Gatos",
+"value": 8932,
+"source": "Los_Gatos,_California"
+},
+{
+"answer": "New Castle",
+"value": 5603,
+"source": "New_Castle,_Pennsylvania"
+},
+{
+"answer": "Marco Island",
+"value": 6244,
+"source": "Marco_Island,_Florida"
+},
+{
+"answer": "Cape Canaveral",
+"value": 2131,
+"source": "Cape_Canaveral,_Florida"
+},
+{
+"answer": "League City",
+"value": 3416,
+"source": "League_City,_Texas"
+},
+{
+"answer": "West Lafayette",
+"value": 5924,
+"source": "West_Lafayette,_Indiana"
+},
+{
+"answer": "Winter Garden",
+"value": 4049,
+"source": "Winter_Garden,_Florida"
+},
+{
+"answer": "Jim Thorpe",
+"value": 8607,
+"source": "Jim_Thorpe,_Pennsylvania"
+},
+{
+"answer": "Altamonte Springs",
+"value": 3849,
+"source": "Altamonte_Springs,_Florida"
+},
+{
+"answer": "Siesta Key",
+"value": 4904,
+"source": "Siesta_Key,_Florida"
+},
+{
+"answer": "Palm Coast",
+"value": 4259,
+"source": "Palm_Coast,_Florida"
+},
+{
+"answer": "Mason City",
+"value": 4306,
+"source": "Mason_City,_Iowa"
+},
+{
+"answer": "Bay City",
+"value": 9493,
+"source": "Bay_City,_Michigan"
+},
+{
+"answer": "Jackson Hole",
+"value": 11219,
+"source": "Jackson_Hole"
+},
+{
+"answer": "Spring Hill",
+"value": 3665,
+"source": "Spring_Hill,_Florida"
+},
+{
+"answer": "St. Simons Island",
+"value": 6205,
+"source": "St._Simons,_Georgia"
+},
+{
+"answer": "Lehigh Acres",
+"value": 2648,
+"source": "Lehigh_Acres,_Florida"
+},
+{
+"answer": "New Smyrna Beach",
+"value": 4863,
+"source": "New_Smyrna_Beach,_Florida"
+},
+{
+"answer": "Amelia Island",
+"value": 5914,
+"source": "Amelia_Island"
+},
+{
+"answer": "El Centro",
+"value": 7239,
+"source": "El_Centro,_California"
+},
+{
+"answer": "Coos Bay",
+"value": 5013,
+"source": "Coos_Bay,_Oregon"
+},
+{
+"answer": "Dripping Springs",
+"value": 6972,
+"source": "Dripping_Springs,_Texas"
+},
+{
+"answer": "Coconut Grove",
+"value": 6647,
+"source": "Coconut_Grove"
+},
+{
+"answer": "New Port Richey",
+"value": 3476,
+"source": "New_Port_Richey,_Florida"
+},
+{
+"answer": "Moreno Valley",
+"value": 4693,
+"source": "Moreno_Valley,_California"
+},
+{
+"answer": "Mount Pleasant",
+"value": 6033,
+"source": "Mount_Pleasant,_South_Carolina"
+},
+{
+"answer": "Rehoboth Beach",
+"value": 5057,
+"source": "Rehoboth_Beach,_Delaware"
+},
+{
+"answer": "International Falls",
+"value": 3760,
+"source": "International_Falls,_Minnesota"
+},
+{
+"answer": "High Point",
+"value": 6237,
+"source": "High_Point,_North_Carolina"
+},
+{
+"answer": "Bullhead City",
+"value": 4384,
+"source": "Bullhead_City,_Arizona"
+},
+{
+"answer": "Fort Dodge",
+"value": 3749,
+"source": "Fort_Dodge,_Iowa"
+},
+{
+"answer": "Eagle Pass",
+"value": 4088,
+"source": "Eagle_Pass,_Texas"
+},
+{
+"answer": "Kitty Hawk",
+"value": 5833,
+"source": "Kitty_Hawk,_North_Carolina"
+},
+{
+"answer": "Del Mar",
+"value": 4953,
+"source": "Del_Mar,_California"
+},
+{
+"answer": "Bainbridge Island",
+"value": 10060,
+"source": "Bainbridge_Island,_Washington"
+},
+{
+"answer": "Kill Devil Hills",
+"value": 5689,
+"source": "Kill_Devil_Hills,_North_Carolina"
+},
+{
+"answer": "Old Saybrook",
+"value": 3057,
+"source": "Old_Saybrook,_Connecticut"
+},
+{
+"answer": "Cedar Park",
+"value": 3436,
+"source": "Cedar_Park,_Texas"
+},
+{
+"answer": "Sanibel Island",
+"value": 5092,
+"source": "Sanibel,_Florida"
+},
+{
+"answer": "Casa Grande",
+"value": 4156,
+"source": "Casa_Grande,_Arizona"
+},
+{
+"answer": "West Hartford",
+"value": 3002,
+"source": "West_Hartford,_Connecticut"
+},
+{
+"answer": "Yorba Linda",
+"value": 8320,
+"source": "Yorba_Linda,_California"
+},
+{
+"answer": "Grass Valley",
+"value": 5792,
+"source": "Grass_Valley,_California"
+},
+{
+"answer": "Texas City",
+"value": 4781,
+"source": "Texas_City,_Texas"
+},
+{
+"answer": "Palm Harbor",
+"value": 2624,
+"source": "Palm_Harbor,_Florida"
+},
+{
+"answer": "Lake Geneva",
+"value": 4470,
+"source": "Lake_Geneva,_Wisconsin"
+},
+{
+"answer": "Missouri City",
+"value": 4546,
+"source": "Missouri_City,_Texas"
+},
+{
+"answer": "Estes Park",
+"value": 9982,
+"source": "Estes_Park,_Colorado"
+},
+{
+"answer": "Punta Gorda",
+"value": 4639,
+"source": "Punta_Gorda,_Florida"
+},
+{
+"answer": "Everglades City",
+"value": 3868,
+"source": "Everglades_City,_Florida"
+},
+{
+"answer": "Federal Way",
+"value": 3932,
+"source": "Federal_Way,_Washington"
+},
+{
+"answer": "Shaker Heights",
+"value": 6906,
+"source": "Shaker_Heights,_Ohio"
+},
+{
+"answer": "Havre de Grace",
+"value": 5626,
+"source": "Havre_de_Grace,_Maryland"
+},
+{
+"answer": "Yellow Springs",
+"value": 7056,
+"source": "Yellow_Springs,_Ohio"
+},
+{
+"answer": "Weeki Wachee",
+"value": 1601,
+"source": "Weeki_Wachee,_Florida"
+},
+{
+"answer": "Yuba City",
+"value": 5779,
+"source": "Yuba_City,_California"
+},
+{
+"answer": "Ellicott City",
+"value": 5486,
+"source": "Ellicott_City,_Maryland"
+},
+{
+"answer": "New Hope",
+"value": 5991,
+"source": "New_Hope,_Pennsylvania"
+},
+{
+"answer": "Santa Ynez",
+"value": 6343,
+"source": "Santa_Ynez,_California"
+},
+{
+"answer": "Jacksonville Beach",
+"value": 1466,
+"source": "Jacksonville_Beach,_Florida"
+},
+{
+"answer": "Palm Bay",
+"value": 4228,
+"source": "Palm_Bay,_Florida"
+},
+{
+"answer": "Point Pleasant",
+"value": 5686,
+"source": "Point_Pleasant,_West_Virginia"
+},
+{
+"answer": "Nevada City",
+"value": 5069,
+"source": "Nevada_City,_California"
+},
+{
+"answer": "Sun City",
+"value": 3345,
+"source": "Sun_City,_Arizona"
+},
+{
+"answer": "Glens Falls",
+"value": 5549,
+"source": "Glens_Falls,_New_York"
+},
+{
+"answer": "Apollo Beach",
+"value": 2518,
+"source": "Apollo_Beach,_Florida"
+},
+{
+"answer": "Port Townsend",
+"value": 7767,
+"source": "Port_Townsend,_Washington"
+},
+{
+"answer": "Ocean Springs",
+"value": 3609,
+"source": "Ocean_Springs,_Mississippi"
+},
+{
+"answer": "Tybee Island",
+"value": 4205,
+"source": "Tybee_Island,_Georgia"
+},
+{
+"answer": "Riviera Beach",
+"value": 1869,
+"source": "Riviera_Beach,_Florida"
+},
+{
+"answer": "Hood River",
+"value": 3293,
+"source": "Hood_River,_Oregon"
+},
+{
+"answer": "College Park",
+"value": 5060,
+"source": "College_Park,_Georgia"
+},
+{
+"answer": "Mercer Island",
+"value": 7617,
+"source": "Mercer_Island,_Washington"
+},
+{
+"answer": "Merritt Island",
+"value": 5023,
+"source": "Merritt_Island,_Florida"
+},
+{
+"answer": "Shelter Island",
+"value": 5309,
+"source": "Shelter_Island,_New_York"
+},
+{
+"answer": "Warner Robins",
+"value": 4122,
+"source": "Warner_Robins,_Georgia"
+},
+{
+"answer": "Dutch Harbor",
+"value": 7686,
+"source": "Dutch_Harbor"
+},
+{
+"answer": "Upper Darby",
+"value": 5504,
+"source": "Upper_Darby_Township,_Pennsylvania"
+},
+{
+"answer": "Haines City",
+"value": 2162,
+"source": "Haines_City,_Florida"
+},
+{
+"answer": "Grand Island",
+"value": 6230,
+"source": "Grand_Island,_Nebraska"
+},
+{
+"answer": "Bay St. Louis",
+"value": 3156,
+"source": "Bay_St._Louis,_Mississippi"
+},
+{
+"answer": "Mount Dora",
+"value": 2947,
+"source": "Mount_Dora,_Florida"
+},
+{
+"answer": "Elizabeth City",
+"value": 4122,
+"source": "Elizabeth_City,_North_Carolina"
+},
+{
+"answer": "St. Charles",
+"value": 5321,
+"source": "St._Charles,_Missouri"
+},
+{
+"answer": "Big Spring",
+"value": 3554,
+"source": "Big_Spring,_Texas"
+},
+{
+"answer": "Peachtree City",
+"value": 3574,
+"source": "Peachtree_City,_Georgia"
+},
+{
+"answer": "Virginia City",
+"value": 6298,
+"source": "Virginia_City,_Nevada"
+},
+{
+"answer": "Eureka Springs",
+"value": 5238,
+"source": "Eureka_Springs,_Arkansas"
+},
+{
+"answer": "Lake Elsinore",
+"value": 6370,
+"source": "Lake_Elsinore,_California"
+},
+{
+"answer": "Sun Valley",
+"value": 6116,
+"source": "Sun_Valley,_Idaho"
+},
+{
+"answer": "National City",
+"value": 2472,
+"source": "National_City,_California"
+},
+{
+"answer": "Lee's Summit",
+"value": 4925,
+"source": "Lee's_Summit,_Missouri"
+},
+{
+"answer": "Colonial Beach",
+"value": 2419,
+"source": "Colonial_Beach,_Virginia"
+},
+{
+"answer": "St. Helena",
+"value": 2532,
+"source": "St._Helena,_California"
+},
+{
+"answer": "Watkins Glen",
+"value": 4193,
+"source": "Watkins_Glen,_New_York"
+},
+{
+"answer": "North Platte",
+"value": 5278,
+"source": "North_Platte,_Nebraska"
+},
+{
+"answer": "Cedar Key",
+"value": 2343,
+"source": "Cedar_Key,_Florida"
+},
+{
+"answer": "Wake Forest",
+"value": 3482,
+"source": "Wake_Forest,_North_Carolina"
+},
+{
+"answer": "Port Huron",
+"value": 4818,
+"source": "Port_Huron,_Michigan"
+},
+{
+"answer": "Bodega Bay",
+"value": 3002,
+"source": "Bodega_Bay,_California"
+},
+{
+"answer": "Crystal River",
+"value": 2136,
+"source": "Crystal_River,_Florida"
+},
+{
+"answer": "Lake George",
+"value": 57,
+"source": "Lake_George,_New_York"
+},
+{
+"answer": "Silver City",
+"value": 6192,
+"source": "Silver_City,_New_Mexico"
+},
+{
+"answer": "White Sulphur Springs",
+"value": 3603,
+"source": "White_Sulphur_Springs,_West_Virginia"
+},
+{
+"answer": "San Leandro",
+"value": 4017,
+"source": "San_Leandro,_California"
+},
+{
+"answer": "Bonita Springs",
+"value": 2590,
+"source": "Bonita_Springs,_Florida"
+},
+{
+"answer": "Auburn Hills",
+"value": 4558,
+"source": "Auburn_Hills,_Michigan"
+},
+{
+"answer": "Paradise Valley",
+"value": 5896,
+"source": "Paradise_Valley,_Arizona"
+},
+{
+"answer": "New Iberia",
+"value": 4369,
+"source": "New_Iberia,_Louisiana"
+},
+{
+"answer": "Blue Springs",
+"value": 4061,
+"source": "Blue_Springs,_Missouri"
+},
+{
+"answer": "Lake Jackson",
+"value": 4476,
+"source": "Lake_Jackson,_Texas"
+},
+{
+"answer": "North Pole",
+"value": 5504,
+"source": "North_Pole,_Alaska"
+},
+{
+"answer": "Front Royal",
+"value": 3101,
+"source": "Front_Royal,_Virginia"
+},
+{
+"answer": "Moses Lake",
+"value": 5246,
+"source": "Moses_Lake,_Washington"
+},
+{
+"answer": "Pass Christian",
+"value": 2127,
+"source": "Pass_Christian,_Mississippi"
+},
+{
+"answer": "Key Biscayne",
+"value": 2947,
+"source": "Key_Biscayne,_Florida"
+},
+{
+"answer": "Grand Haven",
+"value": 2188,
+"source": "Grand_Haven,_Michigan"
+},
+{
+"answer": "Port Aransas",
+"value": 2403,
+"source": "Port_Aransas,_Texas"
+},
+{
+"answer": "North Port",
+"value": 3242,
+"source": "North_Port,_Florida"
+},
+{
+"answer": "Nags Head",
+"value": 2662,
+"source": "Nags_Head,_North_Carolina"
+},
+{
+"answer": "Roanoke Rapids",
+"value": 2773,
+"source": "Roanoke_Rapids,_North_Carolina"
+},
+{
+"answer": "Canon City",
+"value": 5849,
+"source": "Cañon_City,_Colorado"
+},
+{
+"answer": "Seaside Heights",
+"value": 3477,
+"source": "Seaside_Heights,_New_Jersey"
+},
+{
+"answer": "Upper Marlboro",
+"value": 3051,
+"source": "Upper_Marlboro,_Maryland"
+},
+{
+"answer": "Bethany Beach",
+"value": 1736,
+"source": "Bethany_Beach,_Delaware"
+},
+{
+"answer": "Cape Charles",
+"value": 3055,
+"source": "Cape_Charles,_Virginia"
+},
+{
+"answer": "Cedar City",
+"value": 5755,
+"source": "Cedar_City,_Utah"
+},
+{
+"answer": "Port St. Joe",
+"value": 2481,
+"source": "Port_St._Joe,_Florida"
+},
+{
+"answer": "Chino Hills",
+"value": 5049,
+"source": "Chino_Hills,_California"
+},
+{
+"answer": "Rock Springs",
+"value": 4429,
+"source": "Rock_Springs,_Wyoming"
+},
+{
+"answer": "Cuyahoga Falls",
+"value": 3967,
+"source": "Cuyahoga_Falls,_Ohio"
+},
+{
+"answer": "Holly Springs",
+"value": 2620,
+"source": "Holly_Springs,_Mississippi"
+},
+{
+"answer": "Valley Forge",
+"value": 3210,
+"source": "Valley_Forge,_Pennsylvania"
+},
+{
+"answer": "Berkeley Springs",
+"value": 2771,
+"source": "Berkeley_Springs,_West_Virginia"
+},
+{
+"answer": "Pacific Grove",
+"value": 3504,
+"source": "Pacific_Grove,_California"
+},
+{
+"answer": "Hobe Sound",
+"value": 2649,
+"source": "Hobe_Sound,_Florida"
+},
+{
+"answer": "Lake Oswego",
+"value": 4494,
+"source": "Lake_Oswego,_Oregon"
+},
+{
+"answer": "Blowing Rock",
+"value": 2469,
+"source": "Blowing_Rock,_North_Carolina"
+},
+{
+"answer": "Ponte Vedra",
+"value": 481,
+"source": "Ponte_Vedra,_Florida"
+},
+{
+"answer": "Live Oak",
+"value": 1962,
+"source": "Live_Oak,_Florida"
+},
+{
+"answer": "American Fork",
+"value": 5522,
+"source": "American_Fork,_Utah"
+},
+{
+"answer": "Big Stone Gap",
+"value": 2615,
+"source": "Big_Stone_Gap,_Virginia"
+},
+{
+"answer": "Rio Rancho",
+"value": 4915,
+"source": "Rio_Rancho,_New_Mexico"
+},
+{
+"answer": "Castle Rock",
+"value": 5231,
+"source": "Castle_Rock,_Colorado"
+},
+{
+"answer": "Sterling Heights",
+"value": 3592,
+"source": "Sterling_Heights,_Michigan"
+},
+{
+"answer": "Beaver Falls",
+"value": 3050,
+"source": "Beaver_Falls,_Pennsylvania"
+},
+{
+"answer": "Big Sky",
+"value": 4181,
+"source": "Big_Sky,_Montana"
+},
+{
+"answer": "La Mesa",
+"value": 4108,
+"source": "La_Mesa,_California"
+},
+{
+"answer": "Kennett Square",
+"value": 2997,
+"source": "Kennett_Square,_Pennsylvania"
+},
+{
+"answer": "Banner Elk",
+"value": 2243,
+"source": "Banner_Elk,_North_Carolina"
+},
+{
+"answer": "Aliso Viejo",
+"value": 3817,
+"source": "Aliso_Viejo,_California"
+},
+{
+"answer": "Morgan Hill",
+"value": 2956,
+"source": "Morgan_Hill,_California"
+},
+{
+"answer": "Wrightsville Beach",
+"value": 2083,
+"source": "Wrightsville_Beach,_North_Carolina"
+},
+{
+"answer": "Short Pump",
+"value": 1206,
+"source": "Short_Pump,_Virginia"
+},
+{
+"answer": "Poplar Bluff",
+"value": 3014,
+"source": "Poplar_Bluff,_Missouri"
+},
+{
+"answer": "Show Low",
+"value": 4610,
+"source": "Show_Low,_Arizona"
+},
+{
+"answer": "Dade City",
+"value": 2842,
+"source": "Dade_City,_Florida"
+},
+{
+"answer": "Mexico Beach",
+"value": 1757,
+"source": "Mexico_Beach,_Florida"
+},
+{
+"answer": "Boca Grande",
+"value": 2483,
+"source": "Boca_Grande,_Florida"
+},
+{
+"answer": "Miles City",
+"value": 3884,
+"source": "Miles_City,_Montana"
+},
+{
+"answer": "Glenwood Springs",
+"value": 4642,
+"source": "Glenwood_Springs,_Colorado"
+},
+{
+"answer": "Mount Laurel",
+"value": 2646,
+"source": "Mount_Laurel,_New_Jersey"
+},
+{
+"answer": "Isle of Palms",
+"value": 1692,
+"source": "Isle_of_Palms,_South_Carolina"
+},
+{
+"answer": "Steamboat Springs",
+"value": 4580,
+"source": "Steamboat_Springs,_Colorado"
+},
+{
+"answer": "Laguna Niguel",
+"value": 3533,
+"source": "Laguna_Niguel,_California"
+},
+{
+"answer": "Glen Burnie",
+"value": 2282,
+"source": "Glen_Burnie,_Maryland"
+},
+{
+"answer": "Cannon Beach",
+"value": 3769,
+"source": "Cannon_Beach,_Oregon"
+},
+{
+"answer": "Jensen Beach",
+"value": 2068,
+"source": "Jensen_Beach,_Florida"
+},
+{
+"answer": "Carolina Beach",
+"value": 1700,
+"source": "Carolina_Beach,_North_Carolina"
+},
+{
+"answer": "Put-in-Bay",
+"value": 3140,
+"source": "Put-in-Bay,_Ohio"
+},
+{
+"answer": "Chagrin Falls",
+"value": 3068,
+"source": "Chagrin_Falls,_Ohio"
+},
+{
+"answer": "Seneca Falls",
+"value": 2468,
+"source": "Seneca_Falls,_New_York"
+},
+{
+"answer": "Folly Beach",
+"value": 1538,
+"source": "Folly_Beach,_South_Carolina"
+},
+{
+"answer": "Oak Grove",
+"value": 585,
+"source": "Oak_Grove,_Louisiana"
+},
+{
+"answer": "Pagosa Springs",
+"value": 4366,
+"source": "Pagosa_Springs,_Colorado"
+},
+{
+"answer": "Friday Harbor",
+"value": 3661,
+"source": "Friday_Harbor,_Washington"
+},
+{
+"answer": "Flagler Beach",
+"value": 1311,
+"source": "Flagler_Beach,_Florida"
+},
+{
+"answer": "Crested Butte",
+"value": 4342,
+"source": "Crested_Butte,_Colorado"
+},
+{
+"answer": "Colonial Heights",
+"value": 1744,
+"source": "Colonial_Heights,_Virginia"
+},
+{
+"answer": "North Miami",
+"value": 1666,
+"source": "North_Miami,_Florida"
+},
+{
+"answer": "Cripple Creek",
+"value": 4324,
+"source": "Cripple_Creek,_Colorado"
+},
+{
+"answer": "Lake Mary",
+"value": 2253,
+"source": "Lake_Mary,_Florida"
+},
+{
+"answer": "South Hill",
+"value": 1004,
+"source": "South_Hill,_Virginia"
+},
+{
+"answer": "Glen Allen",
+"value": 1574,
+"source": "Glen_Allen,_Virginia"
+},
+{
+"answer": "Upper Arlington",
+"value": 2673,
+"source": "Upper_Arlington,_Ohio"
+},
+{
+"answer": "Longboat Key",
+"value": 2623,
+"source": "Longboat_Key,_Florida"
+},
+{
+"answer": "Gulf Breeze",
+"value": 2871,
+"source": "Gulf_Breeze,_Florida"
+},
+{
+"answer": "DeFuniak Springs",
+"value": 2686,
+"source": "DeFuniak_Springs,_Florida"
+},
+{
+"answer": "Santa Claus",
+"value": 3375,
+"source": "Santa_Claus,_Indiana"
+},
+{
+"answer": "North Las Vegas",
+"value": 3519,
+"source": "North_Las_Vegas,_Nevada"
+},
+{
+"answer": "North Little Rock",
+"value": 2358,
+"source": "North_Little_Rock,_Arkansas"
+},
+{
+"answer": "Belle Fourche",
+"value": 2759,
+"source": "Belle_Fourche,_South_Dakota"
+},
+{
+"answer": "West Monroe",
+"value": 2345,
+"source": "West_Monroe,_Louisiana"
+},
+{
+"answer": "West Yellowstone",
+"value": 2803,
+"source": "West_Yellowstone,_Montana"
+},
+{
+"answer": "Dewey Beach",
+"value": 1266,
+"source": "Dewey_Beach,_Delaware"
+},
+{
+"answer": "Red Bluff",
+"value": 3708,
+"source": "Red_Bluff,_California"
+},
+{
+"answer": "Siloam Springs",
+"value": 1937,
+"source": "Siloam_Springs,_Arkansas"
+},
+{
+"answer": "Safety Harbor",
+"value": 1698,
+"source": "Safety_Harbor,_Florida"
+},
+{
+"answer": "Queen Creek",
+"value": 3176,
+"source": "Queen_Creek,_Arizona"
+},
+{
+"answer": "Lake Wales",
+"value": 2916,
+"source": "Lake_Wales,_Florida"
+},
+{
+"answer": "Cedar Hill",
+"value": 2428,
+"source": "Cedar_Hill,_Texas"
+},
+{
+"answer": "The Colony",
+"value": 2592,
+"source": "The_Colony,_Texas"
+},
+{
+"answer": "New Kensington",
+"value": 1333,
+"source": "New_Kensington,_Pennsylvania"
+},
+{
+"answer": "Atlantic Highlands",
+"value": 1054,
+"source": "Atlantic_Highlands,_New_Jersey"
+},
+{
+"answer": "Elephant Butte",
+"value": 2782,
+"source": "Elephant_Butte,_New_Mexico"
+},
+{
+"answer": "Coconut Creek",
+"value": 3252,
+"source": "Coconut_Creek,_Florida"
+},
+{
+"answer": "Green River",
+"value": 2416,
+"source": "Green_River,_Wyoming"
+},
+{
+"answer": "Junction City",
+"value": 2110,
+"source": "Junction_City,_Kansas"
+},
+{
+"answer": "Pinellas Park",
+"value": 1510,
+"source": "Pinellas_Park,_Florida"
+},
+{
+"answer": "Grove City",
+"value": 1981,
+"source": "Grove_City,_Ohio"
+},
+{
+"answer": "St. Pete Beach",
+"value": 1278,
+"source": "St._Pete_Beach,_Florida"
+},
+{
+"answer": "Indian Rocks Beach",
+"value": 1497,
+"source": "Indian_Rocks_Beach,_Florida"
+},
+{
+"answer": "Little Elm",
+"value": 2166,
+"source": "Little_Elm,_Texas"
+},
+{
+"answer": "Hallandale Beach",
+"value": 2738,
+"source": "Hallandale_Beach,_Florida"
+},
+{
+"answer": "Van Horn",
+"value": 2916,
+"source": "Van_Horn,_Texas"
+},
+{
+"answer": "Yeehaw Junction",
+"value": 1667,
+"source": "Yeehaw_Junction,_Florida"
+},
+{
+"answer": "Devils Lake",
+"value": 1795,
+"source": "Devils_Lake,_North_Dakota"
+},
+{
+"answer": "Apache Junction",
+"value": 2508,
+"source": "Apache_Junction,_Arizona"
+},
+{
+"answer": "Imperial Beach",
+"value": 2046,
+"source": "Imperial_Beach,_California"
+},
+{
+"answer": "Commerce City",
+"value": 2669,
+"source": "Commerce_City,_Colorado"
+},
+{
+"answer": "Madeira Beach",
+"value": 1024,
+"source": "Madeira_Beach,_Florida"
+},
+{
+"answer": "Spanish Fork",
+"value": 2800,
+"source": "Spanish_Fork,_Utah"
+},
+{
+"answer": "Fountain Hills",
+"value": 2426,
+"source": "Fountain_Hills,_Arizona"
+},
+{
+"answer": "Oro Valley",
+"value": 2462,
+"source": "Oro_Valley,_Arizona"
+},
+{
+"answer": "Highland Springs",
+"value": 371,
+"source": "Highland_Springs,_Virginia"
+},
+{
+"answer": "Dania Beach",
+"value": 2493,
+"source": "Dania_Beach,_Florida"
+},
+{
+"answer": "Pearl City",
+"value": 2030,
+"source": "Pearl_City,_Hawaii"
+},
+{
+"answer": "Fort Morgan",
+"value": 2480,
+"source": "Fort_Morgan,_Colorado"
+},
+{
+"answer": "North Richland Hills",
+"value": 1818,
+"source": "North_Richland_Hills,_Texas"
+},
+{
+"answer": "Orange Park",
+"value": 1862,
+"source": "Orange_Park,_Florida"
+},
+{
+"answer": "Green Cove Springs",
+"value": 1770,
+"source": "Green_Cove_Springs,_Florida"
+},
+{
+"answer": "Red Cloud",
+"value": 1083,
+"source": "Red_Cloud,_Nebraska"
+},
+{
+"answer": "Manitou Springs",
+"value": 2463,
+"source": "Manitou_Springs,_Colorado"
+},
+{
+"answer": "West Fargo",
+"value": 1241,
+"source": "West_Fargo,_North_Dakota"
+},
+{
+"answer": "Two Egg",
+"value": 808,
+"source": "Two_Egg,_Florida"
+},
+{
+"answer": "Heber City",
+"value": 2502,
+"source": "Heber_City,_Utah"
+},
+{
+"answer": "Medicine Lodge",
+"value": 824,
+"source": "Medicine_Lodge,_Kansas"
+},
+{
+"answer": "Cave Creek",
+"value": 2028,
+"source": "Cave_Creek,_Arizona"
+},
+{
+"answer": "High Springs",
+"value": 1297,
+"source": "High_Springs,_Florida"
+},
+{
+"answer": "Los Lunas",
+"value": 1642,
+"source": "Los_Lunas,_New_Mexico"
+},
+{
+"answer": "Avon Park",
+"value": 1596,
+"source": "Avon_Park,_Florida"
+},
+{
+"answer": "New Market",
+"value": 690,
+"source": "New_Market,_Virginia"
+},
+{
+"answer": "Haltom City",
+"value": 1176,
+"source": "Haltom_City,_Texas"
+},
+{
+"answer": "Wheat Ridge",
+"value": 1604,
+"source": "Wheat_Ridge,_Colorado"
+},
+{
+"answer": "West Jordan",
+"value": 1694,
+"source": "West_Jordan,_Utah"
+},
+{
+"answer": "Round Top",
+"value": 1313,
+"source": "Round_Top,_Texas"
+},
+{
+"answer": "Moore Haven",
+"value": 958,
+"source": "Moore_Haven,_Florida"
+},
+{
+"answer": "South Jordan",
+"value": 1631,
+"source": "South_Jordan,_Utah"
+},
+{
+"answer": "Brigham City",
+"value": 1674,
+"source": "Brigham_City,_Utah"
+},
+{
+"answer": "Cutler Bay",
+"value": 1241,
+"source": "Cutler_Bay,_Florida"
+},
+{
+"answer": "Big Pine Key",
+"value": 1228,
+"source": "Big_Pine_Key,_Florida"
+}
+]
+}

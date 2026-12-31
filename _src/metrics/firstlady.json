@@ -1,0 +1,221 @@
+{
+"question": "Name a First Lady of the United States",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Melania Trump",
+"value": 313736,
+"source": "Melania_Trump"
+},
+{
+"answer": "Michelle Obama",
+"value": 89275,
+"source": "Michelle_Obama"
+},
+{
+"answer": "Jackie Kennedy",
+"value": 237014,
+"source": "Jacqueline_Kennedy_Onassis"
+},
+{
+"answer": "Hillary Clinton",
+"value": 118624,
+"source": "Hillary_Clinton"
+},
+{
+"answer": "Jill Biden",
+"value": 70308,
+"source": "Jill_Biden"
+},
+{
+"answer": "Eleanor Roosevelt",
+"value": 87469,
+"source": "Eleanor_Roosevelt"
+},
+{
+"answer": "Nancy Reagan",
+"value": 52841,
+"source": "Nancy_Reagan"
+},
+{
+"answer": "Barbara Bush",
+"value": 47213,
+"source": "Barbara_Bush"
+},
+{
+"answer": "Laura Bush",
+"value": 45269,
+"source": "Laura_Bush"
+},
+{
+"answer": "Mary Todd Lincoln",
+"value": 65704,
+"source": "Mary_Todd_Lincoln"
+},
+{
+"answer": "Martha Washington",
+"value": 45046,
+"source": "Martha_Washington"
+},
+{
+"answer": "Lady Bird Johnson",
+"value": 41085,
+"source": "Lady_Bird_Johnson"
+},
+{
+"answer": "Abigail Adams",
+"value": 30030,
+"source": "Abigail_Adams"
+},
+{
+"answer": "Betty Ford",
+"value": 28164,
+"source": "Betty_Ford"
+},
+{
+"answer": "Rosalynn Carter",
+"value": 24728,
+"source": "Rosalynn_Carter"
+},
+{
+"answer": "Mamie Eisenhower",
+"value": 27890,
+"source": "Mamie_Eisenhower"
+},
+{
+"answer": "Pat Nixon",
+"value": 24467,
+"source": "Pat_Nixon"
+},
+{
+"answer": "Dolley Madison",
+"value": 12845,
+"source": "Dolley_Madison"
+},
+{
+"answer": "Edith Roosevelt",
+"value": 19187,
+"source": "Edith_Roosevelt"
+},
+{
+"answer": "Edith Wilson",
+"value": 13470,
+"source": "Edith_Wilson"
+},
+{
+"answer": "Bess Truman",
+"value": 13176,
+"source": "Bess_Truman"
+},
+{
+"answer": "Frances Cleveland",
+"value": 16863,
+"source": "Frances_Cleveland"
+},
+{
+"answer": "Lou Hoover",
+"value": 10119,
+"source": "Lou_Henry_Hoover"
+},
+{
+"answer": "Grace Coolidge",
+"value": 7030,
+"source": "Grace_Coolidge"
+},
+{
+"answer": "Julia Grant",
+"value": 11174,
+"source": "Julia_Grant"
+},
+{
+"answer": "Florence Harding",
+"value": 6362,
+"source": "Florence_Harding"
+},
+{
+"answer": "Louisa Adams",
+"value": 12812,
+"source": "Louisa_Adams"
+},
+{
+"answer": "Lucretia Garfield",
+"value": 15222,
+"source": "Lucretia_Garfield"
+},
+{
+"answer": "Helen Taft",
+"value": 5552,
+"source": "Helen_Herron_Taft"
+},
+{
+"answer": "Ida McKinley",
+"value": 6229,
+"source": "Ida_Saxton_McKinley"
+},
+{
+"answer": "Lucy Hayes",
+"value": 3480,
+"source": "Lucy_Webb_Hayes"
+},
+{
+"answer": "Sarah Polk",
+"value": 4836,
+"source": "Sarah_Childress_Polk"
+},
+{
+"answer": "Ellen Wilson",
+"value": null,
+"source": null
+},
+{
+"answer": "Julia Tyler",
+"value": 5547,
+"source": "Julia_Gardiner_Tyler"
+},
+{
+"answer": "Elizabeth Monroe",
+"value": 3402,
+"source": "Elizabeth_Monroe"
+},
+{
+"answer": "Harriet Lane",
+"value": 5146,
+"source": "Harriet_Lane"
+},
+{
+"answer": "Jane Pierce",
+"value": 4242,
+"source": "Jane_Pierce"
+},
+{
+"answer": "Caroline Harrison",
+"value": 2972,
+"source": "Caroline_Harrison"
+},
+{
+"answer": "Eliza Johnson",
+"value": 3190,
+"source": "Eliza_McCardle_Johnson"
+},
+{
+"answer": "Anna Harrison",
+"value": 3457,
+"source": "Anna_Harrison"
+},
+{
+"answer": "Abigail Fillmore",
+"value": 2913,
+"source": "Abigail_Fillmore"
+},
+{
+"answer": "Letitia Tyler",
+"value": 3217,
+"source": "Letitia_Christian_Tyler"
+},
+{
+"answer": "Margaret Taylor",
+"value": 2777,
+"source": "Margaret_Taylor"
+}
+]
+}

@@ -1,0 +1,415 @@
+Bran Castle
+Highclere Castle
+Kronborg
+Corvin Castle|hunyadi castle
+Peleș Castle|peles castle
+Poenari Castle
+Bojnice Castle
+Spiš Castle|spis castle
+Orava Castle
+Karlštejn|karlstejn castle|karlstejn
+Hluboká Castle|hluboka castle
+Český Krumlov Castle|cesky krumlov castle
+Wawel Castle|wawel
+Malbork Castle|malbork
+Royal Castle, Warsaw|warsaw royal castle
+Buda Castle
+Bled Castle
+Predjama Castle
+Ljubljana Castle
+Trakai Castle|trakai island castle
+Turaida Castle
+Vyborg Castle
+Olavinlinna
+Turku Castle
+Kalmar Castle
+Gripsholm Castle
+Drottningholm Palace|drottningholm
+Stockholm Palace|royal palace stockholm
+Akershus Fortress|akershus
+Rosenborg Castle
+Frederiksborg Castle
+Amalienborg
+Christiansborg Palace|christiansborg
+Egeskov Castle
+Het Loo Palace|paleis het loo
+Muiderslot|muiden castle
+Castle De Haar|kasteel de haar
+Gravensteen
+Royal Palace of Brussels
+Bouillon Castle
+Vianden Castle
+Lichtenstein Castle
+Schwerin Castle
+Wartburg
+Marksburg
+Cochem Castle|reichsburg cochem
+Rheinfels Castle
+Nuremberg Castle
+Linderhof Palace|linderhof
+Herrenchiemsee
+Nymphenburg Palace|nymphenburg
+Munich Residenz|residenz
+Würzburg Residence|wurzburg residence
+Charlottenburg Palace
+Zwinger
+Moritzburg Castle
+Hohenschwangau Castle|hohenschwangau
+Sigmaringen Castle
+Colditz Castle|colditz
+Wewelsburg
+Belvedere Palace|belvedere
+Hohensalzburg Fortress|hohensalzburg
+Hohenwerfen Castle
+Mirabell Palace
+Ambras Castle
+Kreuzenstein Castle
+Chillon Castle|château de chillon|chateau de chillon
+Gruyères Castle|gruyeres castle
+Vaduz Castle
+Château d'Amboise|amboise
+Château de Blois|blois
+Château de Villandry|villandry
+Château d'Azay-le-Rideau|azay-le-rideau
+Château de Cheverny|cheverny
+Château d'Ussé|usse
+Château de Chaumont|chaumont
+Château de Saumur|saumur
+Château d'Angers|angers castle
+Château de Pierrefonds|pierrefonds
+Château de Chantilly|chantilly
+Château de Vincennes|vincennes
+Château de Vaux-le-Vicomte|vaux-le-vicomte
+Château de Malmaison|malmaison
+Château d'If|chateau d'if
+Château Gaillard
+Palais des Papes|papal palace avignon|palace of the popes
+Carcassonne
+Haut-Kœnigsbourg|haut-koenigsbourg
+Luxembourg Palace
+Tuileries Palace|tuileries
+Louvre Palace
+Grand Trianon
+Petit Trianon
+Palais-Royal
+Royal Alcázar of Seville|alcazar of seville
+Alcázar of Toledo|alcazar of toledo
+El Escorial
+Royal Palace of Aranjuez|aranjuez
+La Granja de San Ildefonso|la granja
+Palace of Charles V
+Generalife
+Aljafería|aljaferia
+Bellver Castle
+Loarre Castle
+Castillo de Coca|coca castle
+Peñafiel Castle|penafiel castle
+Olite Castle|royal palace of olite
+Castle of São Jorge|sao jorge castle
+Sintra National Palace
+Quinta da Regaleira
+Queluz Palace
+Castle of the Moors
+Guimarães Castle|guimaraes castle
+Óbidos Castle|obidos castle
+Almourol Castle
+Castel del Monte
+Castello Sforzesco|sforza castle
+Castel Nuovo|maschio angioino
+Castel dell'Ovo
+Royal Palace of Caserta|caserta
+Palazzo Pitti|pitti palace
+Palazzo Vecchio
+Quirinal Palace
+Miramare Castle
+Fenis Castle|fénis castle
+Castello Estense|este castle
+Rocca Scaligera|scaliger castle
+Apostolic Palace
+Lateran Palace
+Castelvecchio
+Palace of Knossos|knossos
+Palace of the Grand Master|palace of the grand master of the knights of rhodes
+Rumeli Fortress|rumelihisarı|rumeli hisari
+Yıldız Palace|yildiz palace
+Beylerbeyi Palace
+Çırağan Palace|ciragan palace
+Ishak Pasha Palace
+Bodrum Castle
+Kyrenia Castle
+Kolossi Castle
+Citadel of Aleppo|aleppo citadel
+Kerak Castle
+Ajloun Castle
+Belvoir Fortress
+Golestan Palace
+Persepolis
+Arg-e Bam|bam citadel
+Narikala
+Erebuni Fortress
+Livadia Palace
+Swallow's Nest
+Catherine Palace
+Pavlovsk Palace
+Gatchina Palace
+Mikhailovsky Castle|st. michael's castle
+Grand Kremlin Palace
+Terem Palace
+Tsaritsyno Palace|tsaritsyno
+Mir Castle
+Nesvizh Castle
+Khotyn Fortress
+Kamianets-Podilskyi Castle
+Bakhchisaray Palace|khan's palace
+Lake Palace
+City Palace, Jaipur|jaipur city palace
+City Palace, Udaipur|udaipur city palace
+Hawa Mahal
+Umaid Bhawan Palace
+Mehrangarh|mehrangarh fort
+Jaisalmer Fort
+Agra Fort
+Fatehpur Sikri
+Gwalior Fort
+Golconda|golconda fort
+Chittorgarh|chittor fort
+Amer Fort|amber palace
+Lalbagh Fort
+Lahore Fort
+Rohtas Fort
+Derawar Fort
+Grand Palace|grand palace bangkok
+Royal Palace of Phnom Penh|royal palace phnom penh
+Mandalay Palace
+Istana Nurul Iman
+Pagaruyung Palace
+Kraton Yogyakarta|yogyakarta palace
+Malacañang Palace|malacanang
+Changdeokgung
+Deoksugung
+Changgyeonggung
+Suwon Hwaseong|hwaseong fortress
+Tokyo Imperial Palace|imperial palace
+Kyoto Imperial Palace
+Nijō Castle|nijo castle
+Matsumoto Castle
+Kumamoto Castle
+Nagoya Castle
+Hiroshima Castle
+Edo Castle
+Hikone Castle
+Inuyama Castle
+Matsue Castle
+Shuri Castle
+Odawara Castle
+Azuchi Castle
+Mukden Palace|shenyang imperial palace
+Old Summer Palace|yuanmingyuan
+Norbulingka
+Chengde Mountain Resort
+Blue House
+Iolani Palace|ʻiolani palace
+Boldt Castle
+Singer Castle
+Bannerman Castle|bannerman's castle
+Belvedere Castle
+Gillette Castle
+The Breakers
+Marble House
+Rosecliff
+The Elms
+Lyndhurst
+Kykuit
+Oheka Castle
+Fonthill Castle
+Grey Towers Castle
+Castle in the Clouds
+Hammond Castle
+Winchester Mystery House
+Scotty's Castle
+Castello di Amorosa
+Bishop Castle
+Castle Pinckney
+Castillo de San Marcos
+Castillo San Felipe del Morro|el morro
+Castillo San Cristóbal
+Casa Loma
+Château Frontenac|chateau frontenac
+Craigdarroch Castle
+Hatley Castle
+Rideau Hall
+National Palace (Mexico)|palacio nacional
+Casa Rosada
+Palácio da Alvorada|alvorada palace
+Imperial Palace of Petrópolis|petropolis palace
+Sans-Souci Palace
+Citadelle Laferrière|citadelle laferriere
+Abdeen Palace
+Ras El Tin Palace
+Citadel of Saladin|cairo citadel
+Bahia Palace
+El Badi Palace
+Royal Palace of Fez|dar el makhzen
+Fasil Ghebbi|gondar castle
+Elmina Castle
+Cape Coast Castle
+Castle of Good Hope
+Great Zimbabwe
+Duwisib Castle
+Lancaster Castle
+Bamburgh Castle
+Lindisfarne Castle
+Durham Castle
+Raby Castle
+Skipton Castle
+Bolsover Castle
+Kenilworth Castle
+Ludlow Castle
+Arundel Castle
+Bodiam Castle
+Hever Castle
+Scotney Castle
+Rochester Castle
+Corfe Castle
+Portchester Castle
+Carisbrooke Castle
+Pevensey Castle
+Framlingham Castle
+Norwich Castle
+Lincoln Castle
+Nottingham Castle
+Tattershall Castle
+Belvoir Castle
+Berkeley Castle
+Sudeley Castle
+Goodrich Castle
+St Michael's Mount
+Pendennis Castle
+Dunster Castle
+Powderham Castle
+Castle Drogo
+Totnes Castle
+Lullingstone Castle
+Hatfield House
+Chatsworth House|chatsworth
+Burghley House
+Longleat
+St James's Palace
+Clarence House
+Lambeth Palace
+Eltham Palace
+Kew Palace
+Palace of Whitehall|whitehall palace
+Nonsuch Palace
+Richmond Palace
+Osborne House
+Brighton Pavilion|royal pavilion
+Harlech Castle
+Beaumaris Castle
+Pembroke Castle
+Caerphilly Castle
+Raglan Castle
+Chepstow Castle
+Carreg Cennen
+Powis Castle
+Castell Coch
+Penrhyn Castle
+Dunnottar Castle
+Inveraray Castle
+Culzean Castle
+Dunrobin Castle
+Cawdor Castle
+Craigievar Castle
+Fyvie Castle
+Crathes Castle
+Blair Castle
+Doune Castle
+Linlithgow Palace
+Falkland Palace
+Scone Palace
+Kilchurn Castle
+Castle Stalker
+Duart Castle
+Dunvegan Castle
+Inverness Castle
+Caerlaverock Castle
+Tantallon Castle
+Craigmillar Castle
+Dunluce Castle
+Carrickfergus Castle
+Hillsborough Castle
+Belfast Castle
+Kilkenny Castle
+Dublin Castle
+Bunratty Castle
+Ashford Castle
+Trim Castle
+Cahir Castle
+Rock of Cashel
+King John's Castle
+Malahide Castle
+Kylemore Abbey
+Dromoland Castle
+Lismore Castle
+Ross Castle
+Dunguaire Castle
+Barad-dûr|barad-dur
+Orthanc|isengard
+Edoras|meduseld
+Erebor
+Castle Anthrax
+Castle Aaargh
+Swamp Castle
+Snake Mountain
+Castle Duckula
+Castle of Illusion
+Disney Castle
+Hollow Bastion
+Prince Eric's castle
+Arendelle Castle
+Castle Oblivion
+Anor Londo
+Lothric Castle
+Stormveil Castle
+Leyndell
+Dunwall Tower
+Castle Dimitrescu
+Ganon's Castle
+Dr. Wily's Castle|wily castle
+Xanadu
+Manderley
+Thornfield Hall
+Pemberley
+Downton Abbey
+Brideshead
+Gormenghast
+Castle Dracula
+Elsinore
+Dunsinane
+Joyous Gard
+Castle Perilous
+Harrenhal
+Storm's End
+The Eyrie|eyrie
+Riverrun
+Highgarden
+Sunspear
+Pyke
+The Twins
+The Dreadfort|dreadfort
+Castle Leoch
+Lallybroch
+Malfoy Manor
+Beauxbatons
+Durmstrang
+Nurmengard
+Azkaban
+Wayne Manor
+Castle Bleck
+Cackle's Academy
+Emerald City
+Jabba's Palace
+Theed Royal Palace|theed palace
+Princess Bubblegum's castle|candy kingdom castle
+Ice King's castle
+Castle of Lions

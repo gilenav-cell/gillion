@@ -1,0 +1,3521 @@
+{
+"question": "Name a song people belt out at karaoke or on a wedding dance floor",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Bohemian Rhapsody",
+"value": 44360,
+"source": "Bohemian_Rhapsody"
+},
+{
+"answer": "Mr. Brightside",
+"value": 34434,
+"source": "Mr._Brightside"
+},
+{
+"answer": "Total Eclipse of the Heart",
+"value": 36152,
+"source": "Total_Eclipse_of_the_Heart"
+},
+{
+"answer": "YMCA",
+"value": 26310,
+"source": "Y.M.C.A._(song)"
+},
+{
+"answer": "Billie Jean",
+"value": 50251,
+"source": "Billie_Jean"
+},
+{
+"answer": "Don't Stop Believin'",
+"value": 21999,
+"source": "Don't_Stop_Believin'"
+},
+{
+"answer": "Thriller",
+"value": 39409,
+"source": "Thriller_(song)"
+},
+{
+"answer": "Macarena",
+"value": 25584,
+"source": "Macarena"
+},
+{
+"answer": "Sweet Caroline",
+"value": 19961,
+"source": "Sweet_Caroline"
+},
+{
+"answer": "Take Me Home, Country Roads",
+"value": 28757,
+"source": "Take_Me_Home,_Country_Roads"
+},
+{
+"answer": "Dancing Queen",
+"value": 18940,
+"source": "Dancing_Queen"
+},
+{
+"answer": "Girls Just Want to Have Fun",
+"value": 21203,
+"source": "Girls_Just_Want_to_Have_Fun"
+},
+{
+"answer": "Sweet Home Alabama",
+"value": 20687,
+"source": "Sweet_Home_Alabama"
+},
+{
+"answer": "Africa",
+"value": 25220,
+"source": "Africa_(song)"
+},
+{
+"answer": "Wagon Wheel",
+"value": 19974,
+"source": "Wagon_Wheel_(song)"
+},
+{
+"answer": "Like a Prayer",
+"value": 21702,
+"source": "Like_a_Prayer_(song)"
+},
+{
+"answer": "Zombie",
+"value": 46048,
+"source": "Zombie_(The_Cranberries_song)"
+},
+{
+"answer": "...Baby One More Time",
+"value": null,
+"source": null
+},
+{
+"answer": "Unchained Melody",
+"value": 24352,
+"source": "Unchained_Melody"
+},
+{
+"answer": "I Will Survive",
+"value": 14718,
+"source": "I_Will_Survive"
+},
+{
+"answer": "What's Up?",
+"value": 34478,
+"source": "What's_Up?_(4_Non_Blondes_song)"
+},
+{
+"answer": "Twist and Shout",
+"value": 17443,
+"source": "Twist_and_Shout"
+},
+{
+"answer": "Uptown Funk",
+"value": 14804,
+"source": "Uptown_Funk"
+},
+{
+"answer": "Hallelujah",
+"value": 41422,
+"source": "Hallelujah_(Leonard_Cohen_song)"
+},
+{
+"answer": "Call Me Maybe",
+"value": 18802,
+"source": "Call_Me_Maybe"
+},
+{
+"answer": "Sweet Child O' Mine",
+"value": 17806,
+"source": "Sweet_Child_o'_Mine"
+},
+{
+"answer": "I Want It That Way",
+"value": 15648,
+"source": "I_Want_It_That_Way"
+},
+{
+"answer": "Wonderwall",
+"value": 14669,
+"source": "Wonderwall"
+},
+{
+"answer": "Can't Help Falling in Love",
+"value": 20582,
+"source": "Can't_Help_Falling_in_Love"
+},
+{
+"answer": "Islands in the Stream",
+"value": 17324,
+"source": "Islands_in_the_Stream_(song)"
+},
+{
+"answer": "Stand by Me",
+"value": 18696,
+"source": "Stand_by_Me_(Ben_E._King_song)"
+},
+{
+"answer": "My Way",
+"value": 26263,
+"source": "My_Way"
+},
+{
+"answer": "Hey Ya!",
+"value": 14089,
+"source": "Hey_Ya!"
+},
+{
+"answer": "I'm Gonna Be (500 Miles)",
+"value": 21393,
+"source": "I'm_Gonna_Be_(500_Miles)"
+},
+{
+"answer": "Gangsta's Paradise",
+"value": 23751,
+"source": "Gangsta's_Paradise"
+},
+{
+"answer": "I Wanna Dance with Somebody",
+"value": 12949,
+"source": "I_Wanna_Dance_with_Somebody_(Who_Loves_Me)"
+},
+{
+"answer": "Take On Me",
+"value": 20828,
+"source": "Take_On_Me"
+},
+{
+"answer": "Creep",
+"value": 24001,
+"source": "Creep_(Radiohead_song)"
+},
+{
+"answer": "Yeah!",
+"value": 14482,
+"source": "Yeah!_(Usher_song)"
+},
+{
+"answer": "September",
+"value": 12902,
+"source": "September_(song)"
+},
+{
+"answer": "Come On Eileen",
+"value": 18000,
+"source": "Come_On_Eileen"
+},
+{
+"answer": "American Pie",
+"value": 51282,
+"source": "American_Pie_(song)"
+},
+{
+"answer": "Jolene",
+"value": 15431,
+"source": "Jolene"
+},
+{
+"answer": "Livin' on a Prayer",
+"value": 12101,
+"source": "Livin'_on_a_Prayer"
+},
+{
+"answer": "Party in the U.S.A.",
+"value": 13500,
+"source": "Party_in_the_U.S.A."
+},
+{
+"answer": "Hotel California",
+"value": 38324,
+"source": "Hotel_California"
+},
+{
+"answer": "Pink Pony Club",
+"value": 20927,
+"source": "Pink_Pony_Club"
+},
+{
+"answer": "Piano Man",
+"value": 12148,
+"source": "Piano_Man"
+},
+{
+"answer": "Tennessee Whiskey",
+"value": 12842,
+"source": "Tennessee_Whiskey_(song)"
+},
+{
+"answer": "Don't Go Breaking My Heart",
+"value": 14263,
+"source": "Don't_Go_Breaking_My_Heart"
+},
+{
+"answer": "Mambo No. 5",
+"value": 14823,
+"source": "Mambo_No._5"
+},
+{
+"answer": "Eye of the Tiger",
+"value": 25874,
+"source": "Eye_of_the_Tiger"
+},
+{
+"answer": "Hey Jude",
+"value": 31181,
+"source": "Hey_Jude"
+},
+{
+"answer": "Low",
+"value": 14983,
+"source": "Low_(Flo_Rida_song)"
+},
+{
+"answer": "Ice Ice Baby",
+"value": 11343,
+"source": "Ice_Ice_Baby"
+},
+{
+"answer": "Toxic",
+"value": 15192,
+"source": "Toxic_(song)"
+},
+{
+"answer": "Wannabe",
+"value": 11412,
+"source": "Wannabe"
+},
+{
+"answer": "Lose Yourself",
+"value": 15642,
+"source": "Lose_Yourself"
+},
+{
+"answer": "We Will Rock You",
+"value": 12083,
+"source": "We_Will_Rock_You"
+},
+{
+"answer": "Ain't No Mountain High Enough",
+"value": 16074,
+"source": "Ain't_No_Mountain_High_Enough"
+},
+{
+"answer": "Under Pressure",
+"value": 20165,
+"source": "Under_Pressure"
+},
+{
+"answer": "Let It Be",
+"value": 24374,
+"source": "Let_It_Be_(song)"
+},
+{
+"answer": "Tainted Love",
+"value": 19924,
+"source": "Tainted_Love"
+},
+{
+"answer": "Brown Eyed Girl",
+"value": 10882,
+"source": "Brown_Eyed_Girl"
+},
+{
+"answer": "Free Bird",
+"value": 18526,
+"source": "Free_Bird"
+},
+{
+"answer": "Love Shack",
+"value": 9962,
+"source": "Love_Shack"
+},
+{
+"answer": "We Are the Champions",
+"value": 11255,
+"source": "We_Are_the_Champions"
+},
+{
+"answer": "Fly Me to the Moon",
+"value": 14402,
+"source": "Fly_Me_to_the_Moon"
+},
+{
+"answer": "I Love Rock 'n' Roll",
+"value": 11309,
+"source": "I_Love_Rock_'n'_Roll"
+},
+{
+"answer": "You Oughta Know",
+"value": 11480,
+"source": "You_Oughta_Know"
+},
+{
+"answer": "Smells Like Teen Spirit",
+"value": 29193,
+"source": "Smells_Like_Teen_Spirit"
+},
+{
+"answer": "Baba O'Riley",
+"value": 19290,
+"source": "Baba_O'Riley"
+},
+{
+"answer": "The Final Countdown",
+"value": 17868,
+"source": "The_Final_Countdown_(song)"
+},
+{
+"answer": "Yellow Submarine",
+"value": 19916,
+"source": "Yellow_Submarine_(song)"
+},
+{
+"answer": "Paint It Black",
+"value": 19175,
+"source": "Paint_It_Black"
+},
+{
+"answer": "Valerie",
+"value": 12891,
+"source": "Valerie_(Steve_Winwood_song)"
+},
+{
+"answer": "Happy",
+"value": 13527,
+"source": "Happy_(Pharrell_Williams_song)"
+},
+{
+"answer": "Umbrella",
+"value": 12737,
+"source": "Umbrella_(song)"
+},
+{
+"answer": "Crazy in Love",
+"value": 9752,
+"source": "Crazy_in_Love"
+},
+{
+"answer": "U Can't Touch This",
+"value": 12401,
+"source": "U_Can't_Touch_This"
+},
+{
+"answer": "Torn",
+"value": 22505,
+"source": "Torn_(song)"
+},
+{
+"answer": "Iris",
+"value": 30761,
+"source": "Iris_(song)"
+},
+{
+"answer": "Baby Got Back",
+"value": 9353,
+"source": "Baby_Got_Back"
+},
+{
+"answer": "No Scrubs",
+"value": 11300,
+"source": "No_Scrubs"
+},
+{
+"answer": "Livin' la Vida Loca",
+"value": 9969,
+"source": "Livin'_la_Vida_Loca"
+},
+{
+"answer": "Come Together",
+"value": 16788,
+"source": "Come_Together"
+},
+{
+"answer": "Espresso",
+"value": 13399,
+"source": "Espresso_(song)"
+},
+{
+"answer": "My Girl",
+"value": 9719,
+"source": "My_Girl_(The_Temptations_song)"
+},
+{
+"answer": "Old Town Road",
+"value": 12917,
+"source": "Old_Town_Road"
+},
+{
+"answer": "Bring Me to Life",
+"value": 25021,
+"source": "Bring_Me_to_Life"
+},
+{
+"answer": "In da Club",
+"value": 10873,
+"source": "In_da_Club"
+},
+{
+"answer": "Every Breath You Take",
+"value": 17016,
+"source": "Every_Breath_You_Take"
+},
+{
+"answer": "Waterfalls",
+"value": 10869,
+"source": "Waterfalls_(TLC_song)"
+},
+{
+"answer": "Shake It Off",
+"value": 8772,
+"source": "Shake_It_Off"
+},
+{
+"answer": "Poker Face",
+"value": 12519,
+"source": "Poker_Face_(song)"
+},
+{
+"answer": "Bye Bye Bye",
+"value": 10610,
+"source": "Bye_Bye_Bye"
+},
+{
+"answer": "Shallow",
+"value": 9737,
+"source": "Shallow_(Lady_Gaga_and_Bradley_Cooper_song)"
+},
+{
+"answer": "Rolling in the Deep",
+"value": 9720,
+"source": "Rolling_in_the_Deep"
+},
+{
+"answer": "Flowers",
+"value": 12444,
+"source": "Flowers_(Miley_Cyrus_song)"
+},
+{
+"answer": "New York, New York",
+"value": 11549,
+"source": "Theme_from_New_York,_New_York"
+},
+{
+"answer": "Bad Romance",
+"value": 11932,
+"source": "Bad_Romance"
+},
+{
+"answer": "Don't You (Forget About Me)",
+"value": 15840,
+"source": "Don't_You_(Forget_About_Me)"
+},
+{
+"answer": "Summer of '69",
+"value": 13435,
+"source": "Summer_of_'69"
+},
+{
+"answer": "9 to 5",
+"value": 9602,
+"source": "9_to_5_(Dolly_Parton_song)"
+},
+{
+"answer": "I Will Always Love You",
+"value": 25859,
+"source": "I_Will_Always_Love_You"
+},
+{
+"answer": "With a Little Help from My Friends",
+"value": 14528,
+"source": "With_a_Little_Help_from_My_Friends"
+},
+{
+"answer": "(I Can't Get No) Satisfaction",
+"value": 14654,
+"source": "(I_Can't_Get_No)_Satisfaction"
+},
+{
+"answer": "Since U Been Gone",
+"value": 9116,
+"source": "Since_U_Been_Gone"
+},
+{
+"answer": "Build Me Up Buttercup",
+"value": 11162,
+"source": "Build_Me_Up_Buttercup"
+},
+{
+"answer": "Your Love",
+"value": 12864,
+"source": "Your_Love_(The_Outfield_song)"
+},
+{
+"answer": "Single Ladies",
+"value": 8453,
+"source": "Single_Ladies_(Put_a_Ring_on_It)"
+},
+{
+"answer": "Lady Marmalade",
+"value": 21860,
+"source": "Lady_Marmalade"
+},
+{
+"answer": "I Gotta Feeling",
+"value": 10223,
+"source": "I_Gotta_Feeling"
+},
+{
+"answer": "Killing Me Softly with His Song",
+"value": 28312,
+"source": "Killing_Me_Softly_with_His_Song"
+},
+{
+"answer": "The Gambler",
+"value": 11749,
+"source": "The_Gambler_(song)"
+},
+{
+"answer": "Cha Cha Slide",
+"value": 7888,
+"source": "Cha_Cha_Slide"
+},
+{
+"answer": "Welcome to the Jungle",
+"value": 12328,
+"source": "Welcome_to_the_Jungle"
+},
+{
+"answer": "I Got You Babe",
+"value": 8801,
+"source": "I_Got_You_Babe"
+},
+{
+"answer": "Beat It",
+"value": 40031,
+"source": "Beat_It"
+},
+{
+"answer": "Jump Around",
+"value": 9817,
+"source": "Jump_Around"
+},
+{
+"answer": "Proud Mary",
+"value": 19605,
+"source": "Proud_Mary"
+},
+{
+"answer": "Jeremy",
+"value": 15626,
+"source": "Jeremy_(song)"
+},
+{
+"answer": "Welcome to the Black Parade",
+"value": 13901,
+"source": "Welcome_to_the_Black_Parade"
+},
+{
+"answer": "Shout",
+"value": 7457,
+"source": "Shout_(Tears_for_Fears_song)"
+},
+{
+"answer": "A Thousand Miles",
+"value": 17073,
+"source": "A_Thousand_Miles"
+},
+{
+"answer": "Love Story",
+"value": 10057,
+"source": "Love_Story_(Taylor_Swift_song)"
+},
+{
+"answer": "Tiny Dancer",
+"value": 8485,
+"source": "Tiny_Dancer"
+},
+{
+"answer": "Tubthumping",
+"value": 13803,
+"source": "Tubthumping"
+},
+{
+"answer": "My Heart Will Go On",
+"value": 18624,
+"source": "My_Heart_Will_Go_On"
+},
+{
+"answer": "Perfect",
+"value": 8570,
+"source": "Perfect_(Ed_Sheeran_song)"
+},
+{
+"answer": "Black Hole Sun",
+"value": 13674,
+"source": "Black_Hole_Sun"
+},
+{
+"answer": "Shut Up and Dance",
+"value": 9786,
+"source": "Shut_Up_and_Dance_(Walk_the_Moon_song)"
+},
+{
+"answer": "Hello",
+"value": 23509,
+"source": "Hello_(Adele_song)"
+},
+{
+"answer": "Don't Stop Me Now",
+"value": 7811,
+"source": "Don't_Stop_Me_Now"
+},
+{
+"answer": "Purple Rain",
+"value": 24995,
+"source": "Purple_Rain_(song)"
+},
+{
+"answer": "Ring of Fire",
+"value": 10102,
+"source": "Ring_of_Fire_(song)"
+},
+{
+"answer": "Careless Whisper",
+"value": 25032,
+"source": "Careless_Whisper"
+},
+{
+"answer": "Steal My Sunshine",
+"value": 12840,
+"source": "Steal_My_Sunshine"
+},
+{
+"answer": "All Star",
+"value": 12830,
+"source": "All_Star_(song)"
+},
+{
+"answer": "A Bar Song (Tipsy)",
+"value": 9239,
+"source": "A_Bar_Song_(Tipsy)"
+},
+{
+"answer": "Fat Bottomed Girls",
+"value": 8434,
+"source": "Fat_Bottomed_Girls"
+},
+{
+"answer": "Your Song",
+"value": 8003,
+"source": "Your_Song"
+},
+{
+"answer": "Lean on Me",
+"value": 7994,
+"source": "Lean_on_Me_(song)"
+},
+{
+"answer": "I Want to Hold Your Hand",
+"value": 11092,
+"source": "I_Want_to_Hold_Your_Hand"
+},
+{
+"answer": "Somebody to Love",
+"value": 7248,
+"source": "Somebody_to_Love_(Queen_song)"
+},
+{
+"answer": "Believe",
+"value": 14578,
+"source": "Believe_(Cher_song)"
+},
+{
+"answer": "Paradise by the Dashboard Light",
+"value": 7627,
+"source": "Paradise_by_the_Dashboard_Light"
+},
+{
+"answer": "Ironic",
+"value": 7637,
+"source": "Ironic_(song)"
+},
+{
+"answer": "Semi-Charmed Life",
+"value": 11581,
+"source": "Semi-Charmed_Life"
+},
+{
+"answer": "Sweet Dreams (Are Made of This)",
+"value": 20840,
+"source": "Sweet_Dreams_(Are_Made_of_This)"
+},
+{
+"answer": "Under the Bridge",
+"value": 12424,
+"source": "Under_the_Bridge"
+},
+{
+"answer": "Don't Stop 'Til You Get Enough",
+"value": 18404,
+"source": "Don't_Stop_'Til_You_Get_Enough"
+},
+{
+"answer": "I Heard It Through the Grapevine",
+"value": 16360,
+"source": "I_Heard_It_Through_the_Grapevine"
+},
+{
+"answer": "Take It Easy",
+"value": 9666,
+"source": "Take_It_Easy"
+},
+{
+"answer": "MMMBop",
+"value": 11427,
+"source": "MMMBop"
+},
+{
+"answer": "Margaritaville",
+"value": 7766,
+"source": "Margaritaville"
+},
+{
+"answer": "Man in the Mirror",
+"value": 16548,
+"source": "Man_in_the_Mirror"
+},
+{
+"answer": "As It Was",
+"value": 8465,
+"source": "As_It_Was"
+},
+{
+"answer": "We Didn't Start the Fire",
+"value": 22222,
+"source": "We_Didn't_Start_the_Fire"
+},
+{
+"answer": "Mr. Jones",
+"value": 7567,
+"source": "Mr._Jones_(Counting_Crows_song)"
+},
+{
+"answer": "The Sound of Silence",
+"value": 28885,
+"source": "The_Sound_of_Silence"
+},
+{
+"answer": "You're Beautiful",
+"value": 11897,
+"source": "You're_Beautiful"
+},
+{
+"answer": "Jessie's Girl",
+"value": 7413,
+"source": "Jessie's_Girl"
+},
+{
+"answer": "You're the One That I Want",
+"value": 6874,
+"source": "You're_the_One_That_I_Want"
+},
+{
+"answer": "Celebration",
+"value": 6452,
+"source": "Celebration_(Kool_&_the_Gang_song)"
+},
+{
+"answer": "Folsom Prison Blues",
+"value": 8386,
+"source": "Folsom_Prison_Blues"
+},
+{
+"answer": "All I Want for Christmas Is You",
+"value": 12956,
+"source": "All_I_Want_for_Christmas_Is_You"
+},
+{
+"answer": "Karma Chameleon",
+"value": 15666,
+"source": "Karma_Chameleon"
+},
+{
+"answer": "Good Luck, Babe!",
+"value": 8020,
+"source": "Good_Luck,_Babe!"
+},
+{
+"answer": "Roxanne",
+"value": 9448,
+"source": "Roxanne_(The_Police_song)"
+},
+{
+"answer": "At Last",
+"value": 6268,
+"source": "At_Last"
+},
+{
+"answer": "We Are Family",
+"value": 6292,
+"source": "We_Are_Family_(song)"
+},
+{
+"answer": "It's All Coming Back to Me Now",
+"value": 12425,
+"source": "It's_All_Coming_Back_to_Me_Now"
+},
+{
+"answer": "Jump",
+"value": 8739,
+"source": "Jump_(Van_Halen_song)"
+},
+{
+"answer": "In the End",
+"value": 10708,
+"source": "In_the_End"
+},
+{
+"answer": "Dreams",
+"value": 17226,
+"source": "Dreams_(Fleetwood_Mac_song)"
+},
+{
+"answer": "Sk8er Boi",
+"value": 11214,
+"source": "Sk8er_Boi"
+},
+{
+"answer": "California Dreamin'",
+"value": 21299,
+"source": "California_Dreamin'"
+},
+{
+"answer": "Dancing in the Dark",
+"value": 8711,
+"source": "Dancing_in_the_Dark_(Bruce_Springsteen_song)"
+},
+{
+"answer": "Landslide",
+"value": 16657,
+"source": "Landslide_(Fleetwood_Mac_song)"
+},
+{
+"answer": "Should I Stay or Should I Go",
+"value": 9271,
+"source": "Should_I_Stay_or_Should_I_Go"
+},
+{
+"answer": "Man! I Feel Like a Woman!",
+"value": 6328,
+"source": "Man!_I_Feel_Like_a_Woman!"
+},
+{
+"answer": "Chop Suey!",
+"value": 10236,
+"source": "Chop_Suey!"
+},
+{
+"answer": "Buddy Holly",
+"value": 10070,
+"source": "Buddy_Holly_(song)"
+},
+{
+"answer": "Vogue",
+"value": 14695,
+"source": "Vogue_(song)"
+},
+{
+"answer": "Respect",
+"value": 5659,
+"source": "Respect_(song)"
+},
+{
+"answer": "Mack the Knife",
+"value": 17778,
+"source": "Mack_the_Knife"
+},
+{
+"answer": "The Power of Love",
+"value": 11659,
+"source": "The_Power_of_Love_(Jennifer_Rush_song)"
+},
+{
+"answer": "Say My Name",
+"value": 6960,
+"source": "Say_My_Name"
+},
+{
+"answer": "Here I Go Again",
+"value": 8052,
+"source": "Here_I_Go_Again"
+},
+{
+"answer": "Stairway to Heaven",
+"value": 30267,
+"source": "Stairway_to_Heaven"
+},
+{
+"answer": "Hold the Line",
+"value": 7931,
+"source": "Hold_the_Line"
+},
+{
+"answer": "Pinball Wizard",
+"value": 8302,
+"source": "Pinball_Wizard"
+},
+{
+"answer": "Good Riddance (Time of Your Life)",
+"value": 8739,
+"source": "Good_Riddance_(Time_of_Your_Life)"
+},
+{
+"answer": "Walk Like an Egyptian",
+"value": 14090,
+"source": "Walk_Like_an_Egyptian"
+},
+{
+"answer": "Time After Time",
+"value": 13478,
+"source": "Time_After_Time_(Cyndi_Lauper_song)"
+},
+{
+"answer": "Just Like Heaven",
+"value": 8482,
+"source": "Just_like_Heaven_(The_Cure_song)"
+},
+{
+"answer": "I Want You Back",
+"value": 12672,
+"source": "I_Want_You_Back"
+},
+{
+"answer": "Come as You Are",
+"value": 9098,
+"source": "Come_as_You_Are_(Nirvana_song)"
+},
+{
+"answer": "La Bamba",
+"value": 16400,
+"source": "La_Bamba_(song)"
+},
+{
+"answer": "You Shook Me All Night Long",
+"value": 5624,
+"source": "You_Shook_Me_All_Night_Long"
+},
+{
+"answer": "Firework",
+"value": 6958,
+"source": "Firework_(song)"
+},
+{
+"answer": "Bridge over Troubled Water",
+"value": 16608,
+"source": "Bridge_over_Troubled_Water_(song)"
+},
+{
+"answer": "All of Me",
+"value": 5971,
+"source": "All_of_Me_(John_Legend_song)"
+},
+{
+"answer": "Friday I'm in Love",
+"value": 8138,
+"source": "Friday_I'm_in_Love"
+},
+{
+"answer": "Unwritten",
+"value": 9694,
+"source": "Unwritten_(song)"
+},
+{
+"answer": "Go Your Own Way",
+"value": 13676,
+"source": "Go_Your_Own_Way"
+},
+{
+"answer": "The Way You Make Me Feel",
+"value": 11916,
+"source": "The_Way_You_Make_Me_Feel"
+},
+{
+"answer": "Someone like You",
+"value": 6524,
+"source": "Someone_like_You_(Adele_song)"
+},
+{
+"answer": "Numb",
+"value": 9108,
+"source": "Numb_(Linkin_Park_song)"
+},
+{
+"answer": "Can't Stop the Feeling!",
+"value": 6873,
+"source": "Can't_Stop_the_Feeling!"
+},
+{
+"answer": "Have You Ever Seen the Rain",
+"value": 21891,
+"source": "Have_You_Ever_Seen_the_Rain"
+},
+{
+"answer": "Footloose",
+"value": 5981,
+"source": "Footloose_(song)"
+},
+{
+"answer": "Edge of Seventeen",
+"value": 13350,
+"source": "Edge_of_Seventeen"
+},
+{
+"answer": "All the Small Things",
+"value": 8102,
+"source": "All_the_Small_Things"
+},
+{
+"answer": "What's Going On",
+"value": 10775,
+"source": "What's_Going_On_(song)"
+},
+{
+"answer": "I'm a Believer",
+"value": 14819,
+"source": "I'm_a_Believer"
+},
+{
+"answer": "(Sittin' On) The Dock of the Bay",
+"value": 10847,
+"source": "(Sittin'_On)_The_Dock_of_the_Bay"
+},
+{
+"answer": "Gangnam Style",
+"value": 29455,
+"source": "Gangnam_Style"
+},
+{
+"answer": "Waka Waka",
+"value": 25558,
+"source": "Waka_Waka_(This_Time_for_Africa)"
+},
+{
+"answer": "Ain't Nobody",
+"value": 9783,
+"source": "Ain't_Nobody"
+},
+{
+"answer": "Black Betty",
+"value": 16570,
+"source": "Black_Betty"
+},
+{
+"answer": "Wonderful Tonight",
+"value": 5639,
+"source": "Wonderful_Tonight"
+},
+{
+"answer": "Achy Breaky Heart",
+"value": 6935,
+"source": "Achy_Breaky_Heart"
+},
+{
+"answer": "Pour Some Sugar on Me",
+"value": 5138,
+"source": "Pour_Some_Sugar_on_Me"
+},
+{
+"answer": "Smoke on the Water",
+"value": 18518,
+"source": "Smoke_on_the_Water"
+},
+{
+"answer": "Old Time Rock and Roll",
+"value": 5649,
+"source": "Old_Time_Rock_and_Roll"
+},
+{
+"answer": "Manic Monday",
+"value": 11867,
+"source": "Manic_Monday"
+},
+{
+"answer": "Happy Together",
+"value": 10385,
+"source": "Happy_Together_(song)"
+},
+{
+"answer": "Rock with You",
+"value": 10724,
+"source": "Rock_with_You"
+},
+{
+"answer": "Sugar, Sugar",
+"value": 13606,
+"source": "Sugar,_Sugar"
+},
+{
+"answer": "Genie in a Bottle",
+"value": 8961,
+"source": "Genie_in_a_Bottle"
+},
+{
+"answer": "Friends in Low Places",
+"value": 4241,
+"source": "Friends_in_Low_Places"
+},
+{
+"answer": "If I Could Turn Back Time",
+"value": 8981,
+"source": "If_I_Could_Turn_Back_Time"
+},
+{
+"answer": "Don't Fear the Reaper",
+"value": 14785,
+"source": "(Don't_Fear)_The_Reaper"
+},
+{
+"answer": "I Don't Want to Miss a Thing",
+"value": 15856,
+"source": "I_Don't_Want_to_Miss_a_Thing"
+},
+{
+"answer": "The Best",
+"value": 8974,
+"source": "The_Best_(song)"
+},
+{
+"answer": "Hey, Soul Sister",
+"value": 8311,
+"source": "Hey,_Soul_Sister"
+},
+{
+"answer": "Blitzkrieg Bop",
+"value": 7464,
+"source": "Blitzkrieg_Bop"
+},
+{
+"answer": "Thinking Out Loud",
+"value": 5254,
+"source": "Thinking_Out_Loud"
+},
+{
+"answer": "You Belong with Me",
+"value": 5954,
+"source": "You_Belong_with_Me"
+},
+{
+"answer": "Complicated",
+"value": 8379,
+"source": "Complicated_(Avril_Lavigne_song)"
+},
+{
+"answer": "Drops of Jupiter",
+"value": 8096,
+"source": "Drops_of_Jupiter_(Tell_Me)"
+},
+{
+"answer": "Pump Up the Jam",
+"value": 21594,
+"source": "Pump_Up_the_Jam"
+},
+{
+"answer": "Get Low",
+"value": 5228,
+"source": "Get_Low_(Lil_Jon_&_the_East_Side_Boyz_song)"
+},
+{
+"answer": "Closing Time",
+"value": 7506,
+"source": "Closing_Time_(Semisonic_song)"
+},
+{
+"answer": "What's Love Got to Do with It",
+"value": 8706,
+"source": "What's_Love_Got_to_Do_with_It_(song)"
+},
+{
+"answer": "Fortunate Son",
+"value": 16194,
+"source": "Fortunate_Son"
+},
+{
+"answer": "Mrs. Robinson",
+"value": 12914,
+"source": "Mrs._Robinson"
+},
+{
+"answer": "Heaven Is a Place on Earth",
+"value": 11144,
+"source": "Heaven_Is_a_Place_on_Earth"
+},
+{
+"answer": "You Give Love a Bad Name",
+"value": 6527,
+"source": "You_Give_Love_a_Bad_Name"
+},
+{
+"answer": "Hot in Herre",
+"value": 5086,
+"source": "Hot_in_Herre"
+},
+{
+"answer": "Like a Virgin",
+"value": 10499,
+"source": "Like_a_Virgin_(song)"
+},
+{
+"answer": "Johnny B. Goode",
+"value": 12184,
+"source": "Johnny_B._Goode"
+},
+{
+"answer": "Baby",
+"value": 16660,
+"source": "Baby_(Justin_Bieber_song)"
+},
+{
+"answer": "Material Girl",
+"value": 10321,
+"source": "Material_Girl"
+},
+{
+"answer": "Fantasy",
+"value": 8729,
+"source": "Fantasy_(Mariah_Carey_song)"
+},
+{
+"answer": "The Chain",
+"value": 11046,
+"source": "The_Chain"
+},
+{
+"answer": "Despacito",
+"value": 16187,
+"source": "Despacito"
+},
+{
+"answer": "Ain't No Sunshine",
+"value": 8917,
+"source": "Ain't_No_Sunshine"
+},
+{
+"answer": "Born in the U.S.A.",
+"value": 6465,
+"source": "Born_in_the_U.S.A._(song)"
+},
+{
+"answer": "What Is Love",
+"value": 17341,
+"source": "What_Is_Love"
+},
+{
+"answer": "Teenage Dream",
+"value": 5486,
+"source": "Teenage_Dream_(Katy_Perry_song)"
+},
+{
+"answer": "Misery Business",
+"value": 6915,
+"source": "Misery_Business"
+},
+{
+"answer": "Funkytown",
+"value": 20246,
+"source": "Funkytown"
+},
+{
+"answer": "Eternal Flame",
+"value": 9877,
+"source": "Eternal_Flame_(song)"
+},
+{
+"answer": "Before He Cheats",
+"value": 3728,
+"source": "Before_He_Cheats"
+},
+{
+"answer": "Superstition",
+"value": 8713,
+"source": "Superstition_(song)"
+},
+{
+"answer": "I'm Still Standing",
+"value": 10597,
+"source": "I'm_Still_Standing"
+},
+{
+"answer": "Life Is a Highway",
+"value": 14029,
+"source": "Life_Is_a_Highway"
+},
+{
+"answer": "Blue (Da Ba Dee)",
+"value": 16181,
+"source": "Blue_(Da_Ba_Dee)"
+},
+{
+"answer": "Hips Don't Lie",
+"value": 14751,
+"source": "Hips_Don't_Lie"
+},
+{
+"answer": "Into the Groove",
+"value": 9568,
+"source": "Into_the_Groove"
+},
+{
+"answer": "Fancy",
+"value": 5477,
+"source": "Fancy_(Iggy_Azalea_song)"
+},
+{
+"answer": "Hound Dog",
+"value": 10538,
+"source": "Hound_Dog_(song)"
+},
+{
+"answer": "How You Remind Me",
+"value": 7059,
+"source": "How_You_Remind_Me"
+},
+{
+"answer": "Hit Me with Your Best Shot",
+"value": 3928,
+"source": "Hit_Me_with_Your_Best_Shot"
+},
+{
+"answer": "Summer Nights",
+"value": 3213,
+"source": "Summer_Nights_(Grease_song)"
+},
+{
+"answer": "Open Arms",
+"value": 5803,
+"source": "Open_Arms_(Journey_song)"
+},
+{
+"answer": "We Belong Together",
+"value": 7905,
+"source": "We_Belong_Together"
+},
+{
+"answer": "Walking on Sunshine",
+"value": 9309,
+"source": "Walking_on_Sunshine_(Katrina_and_the_Waves_song)"
+},
+{
+"answer": "Groove Is in the Heart",
+"value": 15264,
+"source": "Groove_Is_in_the_Heart"
+},
+{
+"answer": "Isn't She Lovely",
+"value": 8198,
+"source": "Isn't_She_Lovely"
+},
+{
+"answer": "Electric Slide",
+"value": 3075,
+"source": "Electric_Slide"
+},
+{
+"answer": "Uptown Girl",
+"value": 9817,
+"source": "Uptown_Girl"
+},
+{
+"answer": "The Middle",
+"value": 6418,
+"source": "The_Middle_(Jimmy_Eat_World_song)"
+},
+{
+"answer": "Walk This Way",
+"value": 12130,
+"source": "Walk_This_Way"
+},
+{
+"answer": "Wanted Dead or Alive",
+"value": 5609,
+"source": "Wanted_Dead_or_Alive_(Bon_Jovi_song)"
+},
+{
+"answer": "My Generation",
+"value": 5807,
+"source": "My_Generation"
+},
+{
+"answer": "Bad Day",
+"value": 7033,
+"source": "Bad_Day_(Daniel_Powter_song)"
+},
+{
+"answer": "Daydream Believer",
+"value": 10409,
+"source": "Daydream_Believer"
+},
+{
+"answer": "Message in a Bottle",
+"value": 5975,
+"source": "Message_in_a_Bottle_(The_Police_song)"
+},
+{
+"answer": "Push It",
+"value": 4474,
+"source": "Push_It_(Salt-n-Pepa_song)"
+},
+{
+"answer": "Carry On Wayward Son",
+"value": 11002,
+"source": "Carry_On_Wayward_Son"
+},
+{
+"answer": "Suspicious Minds",
+"value": 9900,
+"source": "Suspicious_Minds"
+},
+{
+"answer": "Dream On",
+"value": 11803,
+"source": "Dream_On_(Aerosmith_song)"
+},
+{
+"answer": "Basket Case",
+"value": 6125,
+"source": "Basket_Case_(song)"
+},
+{
+"answer": "The Winner Takes It All",
+"value": 16987,
+"source": "The_Winner_Takes_It_All"
+},
+{
+"answer": "Greatest Love of All",
+"value": 7446,
+"source": "The_Greatest_Love_of_All"
+},
+{
+"answer": "Separate Ways (Worlds Apart)",
+"value": 5567,
+"source": "Separate_Ways_(Worlds_Apart)"
+},
+{
+"answer": "Paradise City",
+"value": 5467,
+"source": "Paradise_City"
+},
+{
+"answer": "I Write Sins Not Tragedies",
+"value": 6198,
+"source": "I_Write_Sins_Not_Tragedies"
+},
+{
+"answer": "Die with a Smile",
+"value": 21848,
+"source": "Die_with_a_Smile"
+},
+{
+"answer": "Signed, Sealed, Delivered",
+"value": 4562,
+"source": "Signed,_Sealed,_Delivered_I'm_Yours"
+},
+{
+"answer": "Rocket Man",
+"value": 9315,
+"source": "Rocket_Man_(song)"
+},
+{
+"answer": "Rhiannon",
+"value": 9131,
+"source": "Rhiannon_(song)"
+},
+{
+"answer": "I Just Called to Say I Love You",
+"value": 7863,
+"source": "I_Just_Called_to_Say_I_Love_You"
+},
+{
+"answer": "Blister in the Sun",
+"value": 5839,
+"source": "Blister_in_the_Sun"
+},
+{
+"answer": "Freedom! '90",
+"value": 8343,
+"source": "Freedom!_'90"
+},
+{
+"answer": "Kryptonite",
+"value": 6620,
+"source": "Kryptonite_(3_Doors_Down_song)"
+},
+{
+"answer": "Enter Sandman",
+"value": 11326,
+"source": "Enter_Sandman"
+},
+{
+"answer": "Bennie and the Jets",
+"value": 9069,
+"source": "Bennie_and_the_Jets"
+},
+{
+"answer": "When Doves Cry",
+"value": 8099,
+"source": "When_Doves_Cry"
+},
+{
+"answer": "Barbie Girl",
+"value": 13072,
+"source": "Barbie_Girl"
+},
+{
+"answer": "Santeria",
+"value": 5965,
+"source": "Santeria_(song)"
+},
+{
+"answer": "It's Raining Men",
+"value": 13737,
+"source": "It's_Raining_Men"
+},
+{
+"answer": "Cum On Feel the Noize",
+"value": 10646,
+"source": "Cum_On_Feel_the_Noize"
+},
+{
+"answer": "More Than a Feeling",
+"value": 9983,
+"source": "More_Than_a_Feeling"
+},
+{
+"answer": "Easy",
+"value": 7749,
+"source": "Easy_(Commodores_song)"
+},
+{
+"answer": "Start Me Up",
+"value": 5501,
+"source": "Start_Me_Up"
+},
+{
+"answer": "You've Lost That Lovin' Feelin'",
+"value": 9585,
+"source": "You've_Lost_That_Lovin'_Feelin'"
+},
+{
+"answer": "Even Flow",
+"value": 6118,
+"source": "Even_Flow"
+},
+{
+"answer": "Beautiful",
+"value": 6647,
+"source": "Beautiful_(Christina_Aguilera_song)"
+},
+{
+"answer": "ABC",
+"value": 7817,
+"source": "ABC_(The_Jackson_5_song)"
+},
+{
+"answer": "Texas Hold 'Em",
+"value": 4473,
+"source": "Texas_Hold_'Em_(song)"
+},
+{
+"answer": "Cupid Shuffle",
+"value": 2406,
+"source": "Cupid_Shuffle"
+},
+{
+"answer": "Stayin' Alive",
+"value": 13428,
+"source": "Stayin'_Alive"
+},
+{
+"answer": "Every Rose Has Its Thorn",
+"value": 4888,
+"source": "Every_Rose_Has_Its_Thorn"
+},
+{
+"answer": "More Than Words",
+"value": 10278,
+"source": "More_Than_Words"
+},
+{
+"answer": "Wake Me Up Before You Go-Go",
+"value": 7840,
+"source": "Wake_Me_Up_Before_You_Go-Go"
+},
+{
+"answer": "Sexy and I Know It",
+"value": 24994,
+"source": "Sexy_and_I_Know_It"
+},
+{
+"answer": "Play That Funky Music",
+"value": 13379,
+"source": "Play_That_Funky_Music"
+},
+{
+"answer": "Lovely Day",
+"value": 7088,
+"source": "Lovely_Day"
+},
+{
+"answer": "Californication",
+"value": 5784,
+"source": "Californication_(song)"
+},
+{
+"answer": "Faith",
+"value": 7513,
+"source": "Faith_(George_Michael_song)"
+},
+{
+"answer": "Endless Love",
+"value": 7263,
+"source": "Endless_Love_(song)"
+},
+{
+"answer": "Just the Way You Are",
+"value": 16060,
+"source": "Just_the_Way_You_Are_(Milky_song)"
+},
+{
+"answer": "Copperhead Road",
+"value": 4453,
+"source": "Copperhead_Road_(song)"
+},
+{
+"answer": "Danza Kuduro",
+"value": 11325,
+"source": "Danza_Kuduro"
+},
+{
+"answer": "That Don't Impress Me Much",
+"value": 4182,
+"source": "That_Don't_Impress_Me_Much"
+},
+{
+"answer": "Poison",
+"value": 6745,
+"source": "Poison_(Alice_Cooper_song)"
+},
+{
+"answer": "Barracuda",
+"value": 7859,
+"source": "Barracuda_(song)"
+},
+{
+"answer": "Faithfully",
+"value": 4508,
+"source": "Faithfully_(song)"
+},
+{
+"answer": "Island in the Sun",
+"value": 5644,
+"source": "Island_in_the_Sun_(Weezer_song)"
+},
+{
+"answer": "No Diggity",
+"value": 6647,
+"source": "No_Diggity"
+},
+{
+"answer": "Thunderstruck",
+"value": 9720,
+"source": "Thunderstruck"
+},
+{
+"answer": "Sexual Healing",
+"value": 6665,
+"source": "Sexual_Healing"
+},
+{
+"answer": "River Deep – Mountain High",
+"value": 6165,
+"source": "River_Deep_–_Mountain_High"
+},
+{
+"answer": "Goodbye Earl",
+"value": 3983,
+"source": "Goodbye_Earl"
+},
+{
+"answer": "I'm Too Sexy",
+"value": 11333,
+"source": "I'm_Too_Sexy"
+},
+{
+"answer": "Plush",
+"value": 5325,
+"source": "Plush_(song)"
+},
+{
+"answer": "American Woman",
+"value": 9857,
+"source": "American_Woman"
+},
+{
+"answer": "Nothing Else Matters",
+"value": 9496,
+"source": "Nothing_Else_Matters"
+},
+{
+"answer": "Our Lips Are Sealed",
+"value": 7484,
+"source": "Our_Lips_Are_Sealed"
+},
+{
+"answer": "Sugar, We're Goin Down",
+"value": 4813,
+"source": "Sugar,_We're_Goin_Down"
+},
+{
+"answer": "Immigrant Song",
+"value": 9620,
+"source": "Immigrant_Song"
+},
+{
+"answer": "Alive",
+"value": 5272,
+"source": "Alive_(Pearl_Jam_song)"
+},
+{
+"answer": "Shoop",
+"value": 3061,
+"source": "Shoop"
+},
+{
+"answer": "What's My Age Again?",
+"value": 4704,
+"source": "What's_My_Age_Again?"
+},
+{
+"answer": "London Calling",
+"value": 4636,
+"source": "London_Calling_(song)"
+},
+{
+"answer": "I'll Be There",
+"value": 6870,
+"source": "I'll_Be_There_(The_Jackson_5_song)"
+},
+{
+"answer": "Say It Ain't So",
+"value": 5273,
+"source": "Say_It_Ain't_So"
+},
+{
+"answer": "Kiss",
+"value": 6839,
+"source": "Kiss_(Prince_song)"
+},
+{
+"answer": "Holiday",
+"value": 7034,
+"source": "Holiday_(Madonna_song)"
+},
+{
+"answer": "Iron Man",
+"value": 8988,
+"source": "Iron_Man_(song)"
+},
+{
+"answer": "Free Fallin'",
+"value": 8050,
+"source": "Free_Fallin'"
+},
+{
+"answer": "Gimme! Gimme! Gimme!",
+"value": 11782,
+"source": "Gimme!_Gimme!_Gimme!_(A_Man_After_Midnight)"
+},
+{
+"answer": "Un-Break My Heart",
+"value": 5857,
+"source": "Un-Break_My_Heart"
+},
+{
+"answer": "Alone",
+"value": 7149,
+"source": "Alone_(i-TEN_song)"
+},
+{
+"answer": "Let's Get It Started",
+"value": 13619,
+"source": "Let's_Get_It_Started"
+},
+{
+"answer": "Hero",
+"value": 5851,
+"source": "Hero_(Chad_Kroeger_song)"
+},
+{
+"answer": "Dust in the Wind",
+"value": 8008,
+"source": "Dust_in_the_Wind"
+},
+{
+"answer": "Can You Feel the Love Tonight",
+"value": 7126,
+"source": "Can_You_Feel_the_Love_Tonight"
+},
+{
+"answer": "How Deep Is Your Love",
+"value": 10447,
+"source": "How_Deep_Is_Your_Love_(Bee_Gees_song)"
+},
+{
+"answer": "Breakaway",
+"value": 5253,
+"source": "Breakaway_(Kelly_Clarkson_song)"
+},
+{
+"answer": "Mary Jane's Last Dance",
+"value": 7830,
+"source": "Mary_Jane's_Last_Dance"
+},
+{
+"answer": "All Night Long (All Night)",
+"value": 6168,
+"source": "All_Night_Long_(All_Night)"
+},
+{
+"answer": "Marry You",
+"value": 1995,
+"source": "Marry_You"
+},
+{
+"answer": "True Colors",
+"value": 6588,
+"source": "True_Colors_(Cyndi_Lauper_song)"
+},
+{
+"answer": "Crazy Train",
+"value": 8411,
+"source": "Crazy_Train"
+},
+{
+"answer": "Panama",
+"value": 3875,
+"source": "Panama_(song)"
+},
+{
+"answer": "A Thousand Years",
+"value": 12074,
+"source": "A_Thousand_Years"
+},
+{
+"answer": "Let's Get It On",
+"value": 2720,
+"source": "Let's_Get_It_On_(song)"
+},
+{
+"answer": "How Will I Know",
+"value": 5330,
+"source": "How_Will_I_Know"
+},
+{
+"answer": "Strawberry Wine",
+"value": 3041,
+"source": "Strawberry_Wine_(Deana_Carter_song)"
+},
+{
+"answer": "Shape of You",
+"value": 11816,
+"source": "Shape_of_You"
+},
+{
+"answer": "I'm with You",
+"value": 4811,
+"source": "I'm_with_You_(Avril_Lavigne_song)"
+},
+{
+"answer": "Whole Lotta Love",
+"value": 8241,
+"source": "Whole_Lotta_Love"
+},
+{
+"answer": "Borderline",
+"value": 6360,
+"source": "Borderline_(Madonna_song)"
+},
+{
+"answer": "Jack & Diane",
+"value": 7431,
+"source": "Jack_&_Diane"
+},
+{
+"answer": "California Love",
+"value": 12795,
+"source": "California_Love"
+},
+{
+"answer": "Empire State of Mind",
+"value": 12550,
+"source": "Empire_State_of_Mind"
+},
+{
+"answer": "Fast Car",
+"value": 17115,
+"source": "Fast_Car"
+},
+{
+"answer": "Because You Loved Me",
+"value": 5170,
+"source": "Because_You_Loved_Me"
+},
+{
+"answer": "Born to Run",
+"value": 3347,
+"source": "Born_to_Run_(song)"
+},
+{
+"answer": "Boot Scootin' Boogie",
+"value": 2866,
+"source": "Boot_Scootin'_Boogie"
+},
+{
+"answer": "Because of You",
+"value": 4644,
+"source": "Because_of_You_(Kelly_Clarkson_song)"
+},
+{
+"answer": "Rapper's Delight",
+"value": 12842,
+"source": "Rapper's_Delight"
+},
+{
+"answer": "Whenever, Wherever",
+"value": 8393,
+"source": "Whenever,_Wherever"
+},
+{
+"answer": "Always Be My Baby",
+"value": 5148,
+"source": "Always_Be_My_Baby"
+},
+{
+"answer": "Don't Stop",
+"value": 6396,
+"source": "Don't_Stop_(Fleetwood_Mac_song)"
+},
+{
+"answer": "Do You Really Want to Hurt Me",
+"value": 5896,
+"source": "Do_You_Really_Want_to_Hurt_Me"
+},
+{
+"answer": "Pony",
+"value": 5296,
+"source": "Pony_(Ginuwine_song)"
+},
+{
+"answer": "1999",
+"value": 5731,
+"source": "1999_(Prince_song)"
+},
+{
+"answer": "Any Way You Want It",
+"value": 2941,
+"source": "Any_Way_You_Want_It"
+},
+{
+"answer": "Waterloo",
+"value": 9702,
+"source": "Waterloo_(song)"
+},
+{
+"answer": "Mr. Roboto",
+"value": 7114,
+"source": "Mr._Roboto"
+},
+{
+"answer": "Fishin' in the Dark",
+"value": 2643,
+"source": "Fishin'_in_the_Dark"
+},
+{
+"answer": "Tik Tok",
+"value": 12578,
+"source": "Tik_Tok_(song)"
+},
+{
+"answer": "The Wobble",
+"value": 1327,
+"source": "Wobble_(song)"
+},
+{
+"answer": "Girlfriend",
+"value": 8003,
+"source": "Girlfriend_(Avril_Lavigne_song)"
+},
+{
+"answer": "Chicken Fried",
+"value": 2398,
+"source": "Chicken_Fried"
+},
+{
+"answer": "Paranoid",
+"value": 7492,
+"source": "Paranoid_(Black_Sabbath_song)"
+},
+{
+"answer": "End of the Road",
+"value": 4885,
+"source": "End_of_the_Road_(Boyz_II_Men_song)"
+},
+{
+"answer": "Interstate Love Song",
+"value": 3917,
+"source": "Interstate_Love_Song"
+},
+{
+"answer": "Stronger (What Doesn't Kill You)",
+"value": 4349,
+"source": "Stronger_(What_Doesn't_Kill_You)"
+},
+{
+"answer": "Party Rock Anthem",
+"value": 12142,
+"source": "Party_Rock_Anthem"
+},
+{
+"answer": "Beyond the Sea",
+"value": 6333,
+"source": "Beyond_the_Sea_(song)"
+},
+{
+"answer": "Don't Leave Me This Way",
+"value": 9010,
+"source": "Don't_Leave_Me_This_Way"
+},
+{
+"answer": "Express Yourself",
+"value": 5668,
+"source": "Express_Yourself_(Madonna_song)"
+},
+{
+"answer": "I Won't Back Down",
+"value": 6742,
+"source": "I_Won't_Back_Down"
+},
+{
+"answer": "I Wanna Be Sedated",
+"value": 3209,
+"source": "I_Wanna_Be_Sedated"
+},
+{
+"answer": "Night Moves",
+"value": 6753,
+"source": "Night_Moves_(Bob_Seger_song)"
+},
+{
+"answer": "Truth Hurts",
+"value": 1962,
+"source": "Truth_Hurts_(song)"
+},
+{
+"answer": "Where Is the Love?",
+"value": 10536,
+"source": "Where_Is_the_Love?"
+},
+{
+"answer": "What I Got",
+"value": 3431,
+"source": "What_I_Got"
+},
+{
+"answer": "Rhythm Is a Dancer",
+"value": 8103,
+"source": "Rhythm_Is_a_Dancer"
+},
+{
+"answer": "Scar Tissue",
+"value": 3735,
+"source": "Scar_Tissue"
+},
+{
+"answer": "Cruise",
+"value": 2369,
+"source": "Cruise_(song)"
+},
+{
+"answer": "Good as Hell",
+"value": 1862,
+"source": "Good_as_Hell"
+},
+{
+"answer": "Save a Horse (Ride a Cowboy)",
+"value": 2228,
+"source": "Save_a_Horse_(Ride_a_Cowboy)"
+},
+{
+"answer": "Born to Be Wild",
+"value": 7420,
+"source": "Born_to_Be_Wild"
+},
+{
+"answer": "Cherry Pie",
+"value": 6764,
+"source": "Cherry_Pie_(Warrant_song)"
+},
+{
+"answer": "Great Balls of Fire",
+"value": 6229,
+"source": "Great_Balls_of_Fire"
+},
+{
+"answer": "Let It Go",
+"value": 9503,
+"source": "Let_It_Go"
+},
+{
+"answer": "Push",
+"value": 3888,
+"source": "Push_(Matchbox_Twenty_song)"
+},
+{
+"answer": "Hand in My Pocket",
+"value": 3260,
+"source": "Hand_in_My_Pocket"
+},
+{
+"answer": "Dynamite",
+"value": 7834,
+"source": "Dynamite_(BTS_song)"
+},
+{
+"answer": "Fly",
+"value": 3128,
+"source": "Fly_(Sugar_Ray_song)"
+},
+{
+"answer": "This Is How We Do It",
+"value": 4426,
+"source": "This_Is_How_We_Do_It"
+},
+{
+"answer": "Glory Days",
+"value": 2538,
+"source": "Glory_Days_(Bruce_Springsteen_song)"
+},
+{
+"answer": "Tom Sawyer",
+"value": 7232,
+"source": "Tom_Sawyer_(song)"
+},
+{
+"answer": "Any Man of Mine",
+"value": 1634,
+"source": "Any_Man_of_Mine"
+},
+{
+"answer": "Dirrty",
+"value": 3966,
+"source": "Dirrty"
+},
+{
+"answer": "Vision of Love",
+"value": 4208,
+"source": "Vision_of_Love"
+},
+{
+"answer": "Everybody Dance Now",
+"value": 7806,
+"source": "Gonna_Make_You_Sweat_(Everybody_Dance_Now)"
+},
+{
+"answer": "Brick House",
+"value": 4567,
+"source": "Brick_House_(song)"
+},
+{
+"answer": "Don't Speak",
+"value": 9737,
+"source": "Don't_Speak"
+},
+{
+"answer": "Love Is a Battlefield",
+"value": 5292,
+"source": "Love_Is_a_Battlefield"
+},
+{
+"answer": "We're Not Gonna Take It",
+"value": 6428,
+"source": "We're_Not_Gonna_Take_It_(Twisted_Sister_song)"
+},
+{
+"answer": "Redneck Woman",
+"value": 1470,
+"source": "Redneck_Woman"
+},
+{
+"answer": "Gasolina",
+"value": 7282,
+"source": "Gasolina"
+},
+{
+"answer": "Sorry",
+"value": 7083,
+"source": "Sorry_(Justin_Bieber_song)"
+},
+{
+"answer": "Doo Wop (That Thing)",
+"value": 4186,
+"source": "Doo_Wop_(That_Thing)"
+},
+{
+"answer": "Jailhouse Rock",
+"value": 5627,
+"source": "Jailhouse_Rock_(song)"
+},
+{
+"answer": "Bad Moon Rising",
+"value": 6825,
+"source": "Bad_Moon_Rising"
+},
+{
+"answer": "All Right Now",
+"value": 6873,
+"source": "All_Right_Now"
+},
+{
+"answer": "Love Yourself",
+"value": 7020,
+"source": "Love_Yourself"
+},
+{
+"answer": "Slide",
+"value": 3183,
+"source": "Slide_(Goo_Goo_Dolls_song)"
+},
+{
+"answer": "Family Tradition",
+"value": 1202,
+"source": "Family_Tradition_(Hank_Williams_Jr._song)"
+},
+{
+"answer": "Let's Groove",
+"value": 4239,
+"source": "Let's_Groove"
+},
+{
+"answer": "Moves Like Jagger",
+"value": 8814,
+"source": "Moves_like_Jagger"
+},
+{
+"answer": "You Make Loving Fun",
+"value": 5091,
+"source": "You_Make_Loving_Fun"
+},
+{
+"answer": "Memory",
+"value": 8039,
+"source": "Memory_(Cats_song)"
+},
+{
+"answer": "Emotions",
+"value": 3816,
+"source": "Emotions_(Mariah_Carey_song)"
+},
+{
+"answer": "Come Sail Away",
+"value": 5769,
+"source": "Come_Sail_Away"
+},
+{
+"answer": "3AM",
+"value": 2923,
+"source": "3AM_(Matchbox_Twenty_song)"
+},
+{
+"answer": "Boogie Wonderland",
+"value": 4055,
+"source": "Boogie_Wonderland"
+},
+{
+"answer": "Little Red Corvette",
+"value": 4280,
+"source": "Little_Red_Corvette"
+},
+{
+"answer": "Purple Haze",
+"value": 6306,
+"source": "Purple_Haze"
+},
+{
+"answer": "Hollaback Girl",
+"value": 8699,
+"source": "Hollaback_Girl"
+},
+{
+"answer": "Get Down on It",
+"value": 3968,
+"source": "Get_Down_on_It"
+},
+{
+"answer": "I'm Every Woman",
+"value": 3179,
+"source": "I'm_Every_Woman_(Whitney_Houston_recording)"
+},
+{
+"answer": "Private Dancer",
+"value": 3092,
+"source": "Private_Dancer_(Tina_Turner_song)"
+},
+{
+"answer": "Fernando",
+"value": 7455,
+"source": "Fernando_(song)"
+},
+{
+"answer": "Tequila",
+"value": 5144,
+"source": "Tequila_(The_Champs_song)"
+},
+{
+"answer": "Miss Independent",
+"value": 2845,
+"source": "Miss_Independent_(Ne-Yo_song)"
+},
+{
+"answer": "The Way You Look Tonight",
+"value": 4785,
+"source": "The_Way_You_Look_Tonight"
+},
+{
+"answer": "You Learn",
+"value": 2119,
+"source": "You_Learn"
+},
+{
+"answer": "That's Life",
+"value": 4746,
+"source": "That's_Life_(song)"
+},
+{
+"answer": "Crocodile Rock",
+"value": 4602,
+"source": "Crocodile_Rock"
+},
+{
+"answer": "One Week",
+"value": 6079,
+"source": "One_Week_(song)"
+},
+{
+"answer": "Bad Reputation",
+"value": 4384,
+"source": "Bad_Reputation_(Joan_Jett_song)"
+},
+{
+"answer": "Milkshake",
+"value": 8283,
+"source": "Milkshake_(song)"
+},
+{
+"answer": "Behind These Hazel Eyes",
+"value": 2734,
+"source": "Behind_These_Hazel_Eyes"
+},
+{
+"answer": "Let's Go Crazy",
+"value": 3932,
+"source": "Let's_Go_Crazy"
+},
+{
+"answer": "Cielito Lindo",
+"value": 6331,
+"source": "Cielito_Lindo"
+},
+{
+"answer": "Unwell",
+"value": 2417,
+"source": "Unwell"
+},
+{
+"answer": "Hurricane",
+"value": 10305,
+"source": "Hurricane_(Bob_Dylan_song)"
+},
+{
+"answer": "Against the Wind",
+"value": 4909,
+"source": "Against_the_Wind_(Bob_Seger_song)"
+},
+{
+"answer": "Time Warp",
+"value": 7243,
+"source": "Time_Warp_(song)"
+},
+{
+"answer": "Burning Love",
+"value": 4465,
+"source": "Burning_Love"
+},
+{
+"answer": "That's Amore",
+"value": 4415,
+"source": "That's_Amore"
+},
+{
+"answer": "All Too Well",
+"value": 8834,
+"source": "All_Too_Well"
+},
+{
+"answer": "Levitating",
+"value": 8537,
+"source": "Levitating_(song)"
+},
+{
+"answer": "Never Can Say Goodbye",
+"value": 6660,
+"source": "Never_Can_Say_Goodbye"
+},
+{
+"answer": "Mamma Mia",
+"value": 6628,
+"source": "Mamma_Mia_(ABBA_song)"
+},
+{
+"answer": "Blank Space",
+"value": 8684,
+"source": "Blank_Space"
+},
+{
+"answer": "Fighter",
+"value": 2094,
+"source": "Fighter_(Christina_Aguilera_song)"
+},
+{
+"answer": "Rockstar",
+"value": 5538,
+"source": "Rockstar_(Nickelback_song)"
+},
+{
+"answer": "Gold Digger",
+"value": 7682,
+"source": "Gold_Digger_(Kanye_West_song)"
+},
+{
+"answer": "Heartbreaker",
+"value": 3780,
+"source": "Heartbreaker_(Mariah_Carey_song)"
+},
+{
+"answer": "Ain't Too Proud to Beg",
+"value": 2781,
+"source": "Ain't_Too_Proud_to_Beg"
+},
+{
+"answer": "Wild Thing",
+"value": 7856,
+"source": "Wild_Thing_(The_Troggs_song)"
+},
+{
+"answer": "Crazy on You",
+"value": 3807,
+"source": "Crazy_on_You"
+},
+{
+"answer": "Bad Guy",
+"value": 8369,
+"source": "Bad_Guy_(Billie_Eilish_song)"
+},
+{
+"answer": "We Don't Talk About Bruno",
+"value": 7027,
+"source": "We_Don't_Talk_About_Bruno"
+},
+{
+"answer": "A Whole New World",
+"value": 6934,
+"source": "A_Whole_New_World"
+},
+{
+"answer": "We Got the Beat",
+"value": 3495,
+"source": "We_Got_the_Beat"
+},
+{
+"answer": "Kickstart My Heart",
+"value": 4617,
+"source": "Kickstart_My_Heart"
+},
+{
+"answer": "American Girl",
+"value": 4393,
+"source": "American_Girl_(Tom_Petty_and_the_Heartbreakers_song)"
+},
+{
+"answer": "Still D.R.E.",
+"value": 7667,
+"source": "Still_D.R.E."
+},
+{
+"answer": "Dilemma",
+"value": 7476,
+"source": "Dilemma_(Nelly_song)"
+},
+{
+"answer": "You've Got a Friend in Me",
+"value": 6962,
+"source": "You've_Got_a_Friend_in_Me"
+},
+{
+"answer": "I'll Make Love to You",
+"value": 2580,
+"source": "I'll_Make_Love_to_You"
+},
+{
+"answer": "drivers license",
+"value": 8015,
+"source": "Drivers_License_(song)"
+},
+{
+"answer": "Rhythm of the Night",
+"value": 5610,
+"source": "Rhythm_of_the_Night_(song)"
+},
+{
+"answer": "Cecilia",
+"value": 4149,
+"source": "Cecilia_(Simon_&_Garfunkel_song)"
+},
+{
+"answer": "Cruel Summer",
+"value": 8051,
+"source": "Cruel_Summer_(Bananarama_song)"
+},
+{
+"answer": "Scenes from an Italian Restaurant",
+"value": 3614,
+"source": "Scenes_from_an_Italian_Restaurant"
+},
+{
+"answer": "Just a Girl",
+"value": 6988,
+"source": "Just_a_Girl"
+},
+{
+"answer": "Show Me Love",
+"value": 5530,
+"source": "Show_Me_Love_(Robin_S._song)"
+},
+{
+"answer": "Motownphilly",
+"value": 2082,
+"source": "Motownphilly"
+},
+{
+"answer": "I Dreamed a Dream",
+"value": 6184,
+"source": "I_Dreamed_a_Dream"
+},
+{
+"answer": "Regulate",
+"value": 7160,
+"source": "Regulate_(song)"
+},
+{
+"answer": "Hypnotize",
+"value": 7056,
+"source": "Hypnotize_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "Sabotage",
+"value": 7343,
+"source": "Sabotage_(Beastie_Boys_song)"
+},
+{
+"answer": "Disco Inferno",
+"value": 5723,
+"source": "Disco_Inferno"
+},
+{
+"answer": "Sister Christian",
+"value": 4307,
+"source": "Sister_Christian"
+},
+{
+"answer": "good 4 u",
+"value": 7509,
+"source": "Good_4_U"
+},
+{
+"answer": "Le Freak",
+"value": 5531,
+"source": "Le_Freak"
+},
+{
+"answer": "To Be with You",
+"value": 4200,
+"source": "To_Be_with_You"
+},
+{
+"answer": "Sweet Emotion",
+"value": 4201,
+"source": "Sweet_Emotion"
+},
+{
+"answer": "Hot Stuff",
+"value": 5310,
+"source": "Hot_Stuff_(Donna_Summer_song)"
+},
+{
+"answer": "O.P.P.",
+"value": 6949,
+"source": "O.P.P._(song)"
+},
+{
+"answer": "She Will Be Loved",
+"value": 6369,
+"source": "She_Will_Be_Loved"
+},
+{
+"answer": "Renegade",
+"value": 3674,
+"source": "Renegade_(Styx_song)"
+},
+{
+"answer": "Highway to Hell",
+"value": 4033,
+"source": "Highway_to_Hell_(song)"
+},
+{
+"answer": "It's Still Rock and Roll to Me",
+"value": 2897,
+"source": "It's_Still_Rock_and_Roll_to_Me"
+},
+{
+"answer": "Back in Black",
+"value": 3999,
+"source": "Back_in_Black_(song)"
+},
+{
+"answer": "Part of Your World",
+"value": 5763,
+"source": "Part_of_Your_World"
+},
+{
+"answer": "Seasons of Love",
+"value": 5512,
+"source": "Seasons_of_Love"
+},
+{
+"answer": "Slow Ride",
+"value": 3451,
+"source": "Slow_Ride"
+},
+{
+"answer": "The Message",
+"value": 6585,
+"source": "The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)"
+},
+{
+"answer": "Takin' Care of Business",
+"value": 4143,
+"source": "Takin'_Care_of_Business_(song)"
+},
+{
+"answer": "The Twist",
+"value": 4643,
+"source": "The_Twist_(song)"
+},
+{
+"answer": "That's the Way (I Like It)",
+"value": 4869,
+"source": "That's_the_Way_(I_Like_It)"
+},
+{
+"answer": "I Wanna Rock",
+"value": 3414,
+"source": "I_Wanna_Rock"
+},
+{
+"answer": "Butter",
+"value": 4419,
+"source": "Butter_(song)"
+},
+{
+"answer": "Viva Las Vegas",
+"value": 2737,
+"source": "Viva_Las_Vegas_(song)"
+},
+{
+"answer": "Rock and Roll All Nite",
+"value": 3189,
+"source": "Rock_and_Roll_All_Nite"
+},
+{
+"answer": "In the Navy",
+"value": 4495,
+"source": "In_the_Navy"
+},
+{
+"answer": "Fight for Your Right",
+"value": 6323,
+"source": "(You_Gotta)_Fight_for_Your_Right_(To_Party!)"
+},
+{
+"answer": "Only the Good Die Young",
+"value": 2402,
+"source": "Only_the_Good_Die_Young"
+},
+{
+"answer": "Car Wash",
+"value": 4661,
+"source": "Car_Wash_(song)"
+},
+{
+"answer": "Funky Cold Medina",
+"value": 6042,
+"source": "Funky_Cold_Medina"
+},
+{
+"answer": "Hurts So Good",
+"value": 2849,
+"source": "Hurts_So_Good"
+},
+{
+"answer": "I'm So Excited",
+"value": 4453,
+"source": "I'm_So_Excited"
+},
+{
+"answer": "22",
+"value": 6628,
+"source": "22_(Taylor_Swift_song)"
+},
+{
+"answer": "Magic Carpet Ride",
+"value": 3595,
+"source": "Magic_Carpet_Ride_(Steppenwolf_song)"
+},
+{
+"answer": "The Humpty Dance",
+"value": 5969,
+"source": "The_Humpty_Dance"
+},
+{
+"answer": "Super Trouper",
+"value": 4692,
+"source": "Super_Trouper_(song)"
+},
+{
+"answer": "Suddenly Seymour",
+"value": null,
+"source": null
+},
+{
+"answer": "Detroit Rock City",
+"value": 2940,
+"source": "Detroit_Rock_City"
+},
+{
+"answer": "Locked Out of Heaven",
+"value": 5390,
+"source": "Locked_Out_of_Heaven"
+},
+{
+"answer": "You May Be Right",
+"value": 2189,
+"source": "You_May_Be_Right"
+},
+{
+"answer": "What Was I Made For?",
+"value": 6380,
+"source": "What_Was_I_Made_For?"
+},
+{
+"answer": "Whoomp! (There It Is)",
+"value": 4145,
+"source": "Whoomp!_(There_It_Is)"
+},
+{
+"answer": "Defying Gravity",
+"value": 4527,
+"source": "Defying_Gravity_(song)"
+},
+{
+"answer": "Good Times",
+"value": 4257,
+"source": "Good_Times_(Chic_song)"
+},
+{
+"answer": "Hakuna Matata",
+"value": 4766,
+"source": "Hakuna_Matata_(song)"
+},
+{
+"answer": "Mo Money Mo Problems",
+"value": 5409,
+"source": "Mo_Money_Mo_Problems"
+},
+{
+"answer": "Sugar",
+"value": 5042,
+"source": "Sugar_(Maroon_5_song)"
+},
+{
+"answer": "Anti-Hero",
+"value": 5922,
+"source": "Anti-Hero_(song)"
+},
+{
+"answer": "Round and Round",
+"value": 2590,
+"source": "Round_and_Round_(Ratt_song)"
+},
+{
+"answer": "Night Fever",
+"value": 3932,
+"source": "Night_Fever"
+},
+{
+"answer": "This Love",
+"value": 4742,
+"source": "This_Love_(Maroon_5_song)"
+},
+{
+"answer": "Hopelessly Devoted to You",
+"value": 4398,
+"source": "Hopelessly_Devoted_to_You"
+},
+{
+"answer": "Turn the Beat Around",
+"value": 3974,
+"source": "Turn_the_Beat_Around"
+},
+{
+"answer": "Breathe",
+"value": 5943,
+"source": "Breathe_(The_Prodigy_song)"
+},
+{
+"answer": "24K Magic",
+"value": 4604,
+"source": "24K_Magic_(song)"
+},
+{
+"answer": "Stay",
+"value": 6468,
+"source": "Stay_(The_Kid_Laroi_and_Justin_Bieber_song)"
+},
+{
+"answer": "Boom Boom Pow",
+"value": 4679,
+"source": "Boom_Boom_Pow"
+},
+{
+"answer": "Photograph",
+"value": 2885,
+"source": "Photograph_(Nickelback_song)"
+},
+{
+"answer": "Take a Chance on Me",
+"value": 3948,
+"source": "Take_a_Chance_on_Me"
+},
+{
+"answer": "You Should Be Dancing",
+"value": 3650,
+"source": "You_Should_Be_Dancing"
+},
+{
+"answer": "Small Town",
+"value": 1695,
+"source": "Small_Town"
+},
+{
+"answer": "Starships",
+"value": 5319,
+"source": "Starships_(song)"
+},
+{
+"answer": "Vampire",
+"value": 5338,
+"source": "Vampire_(Olivia_Rodrigo_song)"
+},
+{
+"answer": "Timber",
+"value": 5177,
+"source": "Timber_(Pitbull_song)"
+},
+{
+"answer": "Nothin' but a Good Time",
+"value": 1980,
+"source": "Nothin'_But_a_Good_Time"
+},
+{
+"answer": "Nuthin' but a 'G' Thang",
+"value": 4652,
+"source": "Nuthin'_but_a_'G'_Thang"
+},
+{
+"answer": "Girls, Girls, Girls",
+"value": 1687,
+"source": "Girls,_Girls,_Girls_(Mötley_Crüe_song)"
+},
+{
+"answer": "Bailamos",
+"value": 2720,
+"source": "Bailamos"
+},
+{
+"answer": "Finally",
+"value": 2959,
+"source": "Finally_(CeCe_Peniston_song)"
+},
+{
+"answer": "If I Had $1000000",
+"value": 2524,
+"source": "If_I_Had_$1000000"
+},
+{
+"answer": "Amarillo by Morning",
+"value": 5583,
+"source": "Amarillo_by_Morning_(song)"
+},
+{
+"answer": "I Hope You Dance",
+"value": 5416,
+"source": "I_Hope_You_Dance"
+},
+{
+"answer": "Last Dance",
+"value": 3085,
+"source": "Last_Dance_(Donna_Summer_song)"
+},
+{
+"answer": "The Next Episode",
+"value": 4490,
+"source": "The_Next_Episode"
+},
+{
+"answer": "Cell Block Tango",
+"value": 3700,
+"source": "Cell_Block_Tango"
+},
+{
+"answer": "Need You Now",
+"value": 5736,
+"source": "Need_You_Now_(Lady_Antebellum_song)"
+},
+{
+"answer": "Talk Dirty to Me",
+"value": 1515,
+"source": "Talk_Dirty_to_Me"
+},
+{
+"answer": "Don't Start Now",
+"value": 4837,
+"source": "Don't_Start_Now"
+},
+{
+"answer": "Juicy",
+"value": 4319,
+"source": "Juicy_(The_Notorious_B.I.G._song)"
+},
+{
+"answer": "How Far I'll Go",
+"value": 3895,
+"source": "How_Far_I'll_Go"
+},
+{
+"answer": "We Are Never Ever Getting Back Together",
+"value": 4973,
+"source": "We_Are_Never_Ever_Getting_Back_Together"
+},
+{
+"answer": "My Humps",
+"value": 4174,
+"source": "My_Humps"
+},
+{
+"answer": "The Phantom of the Opera",
+"value": 3433,
+"source": "The_Phantom_of_the_Opera_(song)"
+},
+{
+"answer": "I Swear",
+"value": 5184,
+"source": "I_Swear_(John_Michael_Montgomery_song)"
+},
+{
+"answer": "On My Own",
+"value": 3275,
+"source": "On_My_Own_(Patti_LaBelle_and_Michael_McDonald_song)"
+},
+{
+"answer": "Bad Girls",
+"value": 2772,
+"source": "Bad_Girls_(M.I.A._song)"
+},
+{
+"answer": "Suavemente",
+"value": 2066,
+"source": "Suavemente_(Elvis_Crespo_song)"
+},
+{
+"answer": "Ahead by a Century",
+"value": 1777,
+"source": "Ahead_by_a_Century"
+},
+{
+"answer": "Macho Man",
+"value": 2548,
+"source": "Macho_Man_(song)"
+},
+{
+"answer": "Bidi Bidi Bom Bom",
+"value": 2043,
+"source": "Bidi_Bidi_Bom_Bom"
+},
+{
+"answer": "Thank You for the Music",
+"value": 2931,
+"source": "Thank_You_for_the_Music"
+},
+{
+"answer": "Voulez-Vous",
+"value": 2927,
+"source": "Voulez-Vous_(song)"
+},
+{
+"answer": "Shake Your Booty",
+"value": 2738,
+"source": "(Shake,_Shake,_Shake)_Shake_Your_Booty"
+},
+{
+"answer": "When I Was Your Man",
+"value": 3508,
+"source": "When_I_Was_Your_Man"
+},
+{
+"answer": "Grenade",
+"value": 3491,
+"source": "Grenade_(song)"
+},
+{
+"answer": "Don't Rain on My Parade",
+"value": 3088,
+"source": "Don't_Rain_on_My_Parade"
+},
+{
+"answer": "I Knew You Were Trouble",
+"value": 4585,
+"source": "I_Knew_You_Were_Trouble"
+},
+{
+"answer": "Popular",
+"value": 2922,
+"source": "Popular_(The_Weeknd,_Playboi_Carti_and_Madonna_song)"
+},
+{
+"answer": "Super Bass",
+"value": 4403,
+"source": "Super_Bass"
+},
+{
+"answer": "It Takes Two",
+"value": 4002,
+"source": "It_Takes_Two_(Rob_Base_&_DJ_E-Z_Rock_song)"
+},
+{
+"answer": "Get Down Tonight",
+"value": 2582,
+"source": "Get_Down_Tonight"
+},
+{
+"answer": "Tomorrow",
+"value": 2897,
+"source": "Tomorrow_(Silverchair_song)"
+},
+{
+"answer": "New Rules",
+"value": 4206,
+"source": "New_Rules"
+},
+{
+"answer": "Como la Flor",
+"value": 1612,
+"source": "Como_la_Flor"
+},
+{
+"answer": "Ride wit Me",
+"value": 3459,
+"source": "Ride_wit_Me"
+},
+{
+"answer": "Intergalactic",
+"value": 3948,
+"source": "Intergalactic_(song)"
+},
+{
+"answer": "Home for a Rest",
+"value": 887,
+"source": "Home_for_a_Rest"
+},
+{
+"answer": "Under the Sea",
+"value": 2806,
+"source": "Under_the_Sea"
+},
+{
+"answer": "Gin and Juice",
+"value": 3397,
+"source": "Gin_and_Juice"
+},
+{
+"answer": "No Sleep till Brooklyn",
+"value": 3725,
+"source": "No_Sleep_till_Brooklyn"
+},
+{
+"answer": "I'll Make a Man Out of You",
+"value": 2700,
+"source": "I'll_Make_a_Man_Out_of_You"
+},
+{
+"answer": "Volver, Volver",
+"value": 858,
+"source": "Volver,_Volver"
+},
+{
+"answer": "Amor Prohibido",
+"value": 750,
+"source": "Amor_Prohibido_(song)"
+},
+{
+"answer": "El Rey",
+"value": 851,
+"source": "El_Rey_(song)"
+},
+{
+"answer": "Bust a Move",
+"value": 3187,
+"source": "Bust_a_Move_(song)"
+},
+{
+"answer": "Sunday Morning",
+"value": 2786,
+"source": "Sunday_Morning_(Maroon_5_song)"
+},
+{
+"answer": "Tootsee Roll",
+"value": 1159,
+"source": "Tootsee_Roll"
+},
+{
+"answer": "Just a Friend",
+"value": 3233,
+"source": "Just_a_Friend"
+},
+{
+"answer": "Treasure",
+"value": 2608,
+"source": "Treasure_(song)"
+},
+{
+"answer": "Die Young",
+"value": 3399,
+"source": "Die_Young"
+},
+{
+"answer": "Hella Good",
+"value": 2790,
+"source": "Hella_Good"
+},
+{
+"answer": "Greased Lightnin'",
+"value": 2094,
+"source": "Greased_Lightnin'_(song)"
+},
+{
+"answer": "For Good",
+"value": 1894,
+"source": "For_Good"
+},
+{
+"answer": "I Had Some Help",
+"value": 4127,
+"source": "I_Had_Some_Help"
+},
+{
+"answer": "All That Jazz",
+"value": 1674,
+"source": "All_That_Jazz_(song)"
+},
+{
+"answer": "You'll Be Back",
+"value": 1692,
+"source": "You'll_Be_Back"
+},
+{
+"answer": "One Day More",
+"value": 1298,
+"source": "One_Day_More"
+},
+{
+"answer": "This Kiss",
+"value": 3352,
+"source": "This_Kiss_(Faith_Hill_song)"
+},
+{
+"answer": "Our Song",
+"value": 3146,
+"source": "Our_Song"
+},
+{
+"answer": "Be Our Guest",
+"value": 1557,
+"source": "Be_Our_Guest"
+},
+{
+"answer": "Spiderwebs",
+"value": 1991,
+"source": "Spiderwebs_(song)"
+},
+{
+"answer": "My Shot",
+"value": 1066,
+"source": "My_Shot"
+},
+{
+"answer": "We R Who We R",
+"value": 2453,
+"source": "We_R_Who_We_R"
+},
+{
+"answer": "Amazed",
+"value": 2856,
+"source": "Amazed"
+},
+{
+"answer": "Hip Hop Hooray",
+"value": 1932,
+"source": "Hip_Hop_Hooray"
+},
+{
+"answer": "Jesus, Take the Wheel",
+"value": 2620,
+"source": "Jesus,_Take_the_Wheel"
+},
+{
+"answer": "About Damn Time",
+"value": 2105,
+"source": "About_Damn_Time"
+},
+{
+"answer": "The Dance",
+"value": 2626,
+"source": "The_Dance_(song)"
+},
+{
+"answer": "Mean",
+"value": 2375,
+"source": "Mean_(song)"
+},
+{
+"answer": "Shots",
+"value": 1649,
+"source": "Shots_(LMFAO_song)"
+},
+{
+"answer": "Last Night",
+"value": 2667,
+"source": "Last_Night_(Morgan_Wallen_song)"
+},
+{
+"answer": "Chattahoochee",
+"value": 2482,
+"source": "Chattahoochee_(song)"
+},
+{
+"answer": "Red Solo Cup",
+"value": 2491,
+"source": "Red_Solo_Cup"
+},
+{
+"answer": "The Thunder Rolls",
+"value": 2255,
+"source": "The_Thunder_Rolls"
+},
+{
+"answer": "Juice",
+"value": 1206,
+"source": "Juice_(Lizzo_song)"
+},
+{
+"answer": "Mama's Broken Heart",
+"value": 2404,
+"source": "Mama's_Broken_Heart"
+},
+{
+"answer": "Cowboy Take Me Away",
+"value": 1476,
+"source": "Cowboy_Take_Me_Away"
+},
+{
+"answer": "Beer for My Horses",
+"value": 1813,
+"source": "Beer_for_My_Horses"
+},
+{
+"answer": "Should've Been a Cowboy",
+"value": 1704,
+"source": "Should've_Been_a_Cowboy"
+},
+{
+"answer": "Whiskey Glasses",
+"value": 1940,
+"source": "Whiskey_Glasses"
+},
+{
+"answer": "Wide Open Spaces",
+"value": 1344,
+"source": "Wide_Open_Spaces_(song)"
+},
+{
+"answer": "Dirt Road Anthem",
+"value": 1851,
+"source": "Dirt_Road_Anthem"
+},
+{
+"answer": "Austin",
+"value": 2401,
+"source": "Austin_(Dasha_song)"
+},
+{
+"answer": "Something in the Orange",
+"value": 1987,
+"source": "Something_in_the_Orange"
+},
+{
+"answer": "Callin' Baton Rouge",
+"value": 1624,
+"source": "Callin'_Baton_Rouge"
+},
+{
+"answer": "How Do You Like Me Now?!",
+"value": 1557,
+"source": "How_Do_You_Like_Me_Now?!_(song)"
+},
+{
+"answer": "Girl Crush",
+"value": 1905,
+"source": "Girl_Crush"
+},
+{
+"answer": "The House That Built Me",
+"value": 1680,
+"source": "The_House_That_Built_Me"
+},
+{
+"answer": "Check Yes or No",
+"value": 919,
+"source": "Check_Yes_or_No"
+},
+{
+"answer": "Springsteen",
+"value": 1183,
+"source": "Springsteen_(song)"
+},
+{
+"answer": "When It Rains It Pours",
+"value": 1471,
+"source": "When_It_Rains_It_Pours_(song)"
+},
+{
+"answer": "I Cross My Heart",
+"value": 590,
+"source": "I_Cross_My_Heart"
+},
+{
+"answer": "Body Like a Back Road",
+"value": 1129,
+"source": "Body_Like_a_Back_Road"
+},
+{
+"answer": "Gone Country",
+"value": 552,
+"source": "Gone_Country"
+},
+{
+"answer": "Beautiful Crazy",
+"value": 1000,
+"source": "Beautiful_Crazy"
+},
+{
+"answer": "Follow Your Arrow",
+"value": 1292,
+"source": "Follow_Your_Arrow"
+},
+{
+"answer": "Drink in My Hand",
+"value": 323,
+"source": "Drink_in_My_Hand"
+},
+{
+"answer": "Die a Happy Man",
+"value": 574,
+"source": "Die_a_Happy_Man"
+},
+{
+"answer": "Ol' Red",
+"value": 1258,
+"source": "Ol'_Red"
+},
+{
+"answer": "Rainbow",
+"value": 1083,
+"source": "Rainbow_(Kacey_Musgraves_song)"
+},
+{
+"answer": "Pontoon",
+"value": 867,
+"source": "Pontoon_(song)"
+},
+{
+"answer": "Gunpowder & Lead",
+"value": 609,
+"source": "Gunpowder_&_Lead"
+},
+{
+"answer": "Country Girl (Shake It for Me)",
+"value": null,
+"source": null
+},
+{
+"answer": "Stuck Like Glue",
+"value": 656,
+"source": "Stuck_Like_Glue"
+},
+{
+"answer": "God's Country",
+"value": 887,
+"source": "God's_Country_(Blake_Shelton_song)"
+},
+{
+"answer": "Baby Girl",
+"value": 483,
+"source": "Baby_Girl_(Sugarland_song)"
+},
+{
+"answer": "Honey Bee",
+"value": null,
+"source": null
+}
+]
+}

@@ -1,0 +1,531 @@
+{
+"question": "Name a movie starring Tom Cruise or Denzel Washington",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Top Gun: Maverick",
+"value": 168457,
+"source": "Top_Gun:_Maverick"
+},
+{
+"answer": "Top Gun",
+"value": 96591,
+"source": "Top_Gun"
+},
+{
+"answer": "A Few Good Men",
+"value": 87709,
+"source": "A_Few_Good_Men"
+},
+{
+"answer": "Gladiator II",
+"value": 130942,
+"source": "Gladiator_II"
+},
+{
+"answer": "Training Day",
+"value": 58074,
+"source": "Training_Day"
+},
+{
+"answer": "Flight",
+"value": 76538,
+"source": "Flight_(2012_film)"
+},
+{
+"answer": "Man on Fire",
+"value": 75878,
+"source": "Man_on_Fire_(2004_film)"
+},
+{
+"answer": "American Gangster",
+"value": 73611,
+"source": "American_Gangster_(film)"
+},
+{
+"answer": "Remember the Titans",
+"value": 56754,
+"source": "Remember_the_Titans"
+},
+{
+"answer": "Minority Report",
+"value": 77381,
+"source": "Minority_Report"
+},
+{
+"answer": "Mission: Impossible",
+"value": 54096,
+"source": "Mission:_Impossible_(film)"
+},
+{
+"answer": "Jerry Maguire",
+"value": 54023,
+"source": "Jerry_Maguire"
+},
+{
+"answer": "Edge of Tomorrow",
+"value": 71377,
+"source": "Edge_of_Tomorrow"
+},
+{
+"answer": "Eyes Wide Shut",
+"value": 151370,
+"source": "Eyes_Wide_Shut"
+},
+{
+"answer": "The Equalizer",
+"value": 56600,
+"source": "The_Equalizer_(film)"
+},
+{
+"answer": "Rain Man",
+"value": 52433,
+"source": "Rain_Man"
+},
+{
+"answer": "Tropic Thunder",
+"value": 75691,
+"source": "Tropic_Thunder"
+},
+{
+"answer": "Cocktail",
+"value": 60979,
+"source": "Cocktail_(2012_film)"
+},
+{
+"answer": "Interview with the Vampire",
+"value": 61472,
+"source": "Interview_with_the_Vampire_(film)"
+},
+{
+"answer": "War of the Worlds",
+"value": 57605,
+"source": "War_of_the_Worlds_(2005_film)"
+},
+{
+"answer": "Vanilla Sky",
+"value": 60295,
+"source": "Vanilla_Sky"
+},
+{
+"answer": "The Last Samurai",
+"value": 53362,
+"source": "The_Last_Samurai"
+},
+{
+"answer": "Mission: Impossible - The Final Reckoning",
+"value": 118198,
+"source": "Mission:_Impossible_–_The_Final_Reckoning"
+},
+{
+"answer": "Jack Reacher",
+"value": 46645,
+"source": "Jack_Reacher_(film)"
+},
+{
+"answer": "Magnolia",
+"value": 55548,
+"source": "Magnolia_(film)"
+},
+{
+"answer": "The Mummy",
+"value": 106906,
+"source": "The_Mummy_(1999_film)"
+},
+{
+"answer": "Collateral",
+"value": 47422,
+"source": "Collateral_(film)"
+},
+{
+"answer": "The Firm",
+"value": 40620,
+"source": "The_Firm_(1993_film)"
+},
+{
+"answer": "Glory",
+"value": 36785,
+"source": "Glory_(1989_film)"
+},
+{
+"answer": "Risky Business",
+"value": 31802,
+"source": "Risky_Business"
+},
+{
+"answer": "Days of Thunder",
+"value": 42054,
+"source": "Days_of_Thunder"
+},
+{
+"answer": "Mission: Impossible - Dead Reckoning",
+"value": 62655,
+"source": "Mission:_Impossible_–_Dead_Reckoning_Part_One"
+},
+{
+"answer": "The Outsiders",
+"value": 105601,
+"source": "The_Outsiders_(film)"
+},
+{
+"answer": "Philadelphia",
+"value": 44423,
+"source": "Philadelphia_(film)"
+},
+{
+"answer": "Digger",
+"value": 195552,
+"source": "Digger_(2026_film)"
+},
+{
+"answer": "Malcolm X",
+"value": 27408,
+"source": "Malcolm_X_(1992_film)"
+},
+{
+"answer": "Crimson Tide",
+"value": 40621,
+"source": "Crimson_Tide_(film)"
+},
+{
+"answer": "Mission: Impossible - Fallout",
+"value": 51814,
+"source": "Mission:_Impossible_–_Fallout"
+},
+{
+"answer": "Oblivion",
+"value": 56198,
+"source": "Oblivion_(2013_film)"
+},
+{
+"answer": "The Book of Eli",
+"value": 40770,
+"source": "The_Book_of_Eli"
+},
+{
+"answer": "Mission: Impossible - Ghost Protocol",
+"value": 45514,
+"source": "Mission:_Impossible_–_Ghost_Protocol"
+},
+{
+"answer": "The Equalizer 3",
+"value": 45058,
+"source": "The_Equalizer_3"
+},
+{
+"answer": "Inside Man",
+"value": 38540,
+"source": "Inside_Man"
+},
+{
+"answer": "Mission: Impossible III",
+"value": 45403,
+"source": "Mission:_Impossible_III"
+},
+{
+"answer": "Unstoppable",
+"value": 38024,
+"source": "Unstoppable_(2010_film)"
+},
+{
+"answer": "The Pelican Brief",
+"value": 35432,
+"source": "The_Pelican_Brief_(film)"
+},
+{
+"answer": "Legend",
+"value": 52395,
+"source": "Legend_(2015_film)"
+},
+{
+"answer": "Mission: Impossible - Rogue Nation",
+"value": 38406,
+"source": "Mission:_Impossible_–_Rogue_Nation"
+},
+{
+"answer": "John Q",
+"value": 31964,
+"source": "John_Q."
+},
+{
+"answer": "The Equalizer 2",
+"value": 35922,
+"source": "The_Equalizer_2"
+},
+{
+"answer": "Mission: Impossible 2",
+"value": 38119,
+"source": "Mission:_Impossible_2"
+},
+{
+"answer": "Fences",
+"value": 27387,
+"source": "Fences_(film)"
+},
+{
+"answer": "American Made",
+"value": 39597,
+"source": "American_Made_(film)"
+},
+{
+"answer": "Deja Vu",
+"value": 26739,
+"source": "Déjà_Vu_(2006_film)"
+},
+{
+"answer": "The Hurricane",
+"value": 17207,
+"source": "The_Hurricane_(1999_film)"
+},
+{
+"answer": "Valkyrie",
+"value": 31799,
+"source": "Valkyrie_(film)"
+},
+{
+"answer": "The Color of Money",
+"value": 27676,
+"source": "The_Color_of_Money"
+},
+{
+"answer": "The Bone Collector",
+"value": 16207,
+"source": "The_Bone_Collector"
+},
+{
+"answer": "Born on the Fourth of July",
+"value": 25632,
+"source": "Born_on_the_Fourth_of_July_(film)"
+},
+{
+"answer": "Knight and Day",
+"value": 19761,
+"source": "Knight_and_Day"
+},
+{
+"answer": "Jack Reacher: Never Go Back",
+"value": 28671,
+"source": "Jack_Reacher:_Never_Go_Back"
+},
+{
+"answer": "Austin Powers in Goldmember",
+"value": 29302,
+"source": "Austin_Powers_in_Goldmember"
+},
+{
+"answer": "The Magnificent Seven",
+"value": 39853,
+"source": "The_Magnificent_Seven_(2016_film)"
+},
+{
+"answer": "Far and Away",
+"value": 17826,
+"source": "Far_and_Away"
+},
+{
+"answer": "Rock of Ages",
+"value": 20376,
+"source": "Rock_of_Ages_(2012_film)"
+},
+{
+"answer": "Endless Love",
+"value": 21176,
+"source": "Endless_Love_(1981_film)"
+},
+{
+"answer": "The Manchurian Candidate",
+"value": 24617,
+"source": "The_Manchurian_Candidate_(1962_film)"
+},
+{
+"answer": "All the Right Moves",
+"value": 15019,
+"source": "All_the_Right_Moves_(film)"
+},
+{
+"answer": "Highest 2 Lowest",
+"value": 36247,
+"source": "Highest_2_Lowest"
+},
+{
+"answer": "Roman J. Israel, Esq.",
+"value": 31631,
+"source": "Roman_J._Israel,_Esq."
+},
+{
+"answer": "Taps",
+"value": 11099,
+"source": "Taps_(film)"
+},
+{
+"answer": "Fallen",
+"value": 19069,
+"source": "Fallen_(1998_film)"
+},
+{
+"answer": "The Siege",
+"value": 17755,
+"source": "The_Siege"
+},
+{
+"answer": "The Little Things",
+"value": 23099,
+"source": "The_Little_Things_(2021_film)"
+},
+{
+"answer": "The Taking of Pelham 123",
+"value": 19559,
+"source": "The_Taking_of_Pelham_123_(2009_film)"
+},
+{
+"answer": "The Tragedy of Macbeth",
+"value": 22656,
+"source": "The_Tragedy_of_Macbeth_(2021_film)"
+},
+{
+"answer": "Out of Time",
+"value": 11685,
+"source": "Out_of_Time_(2003_film)"
+},
+{
+"answer": "Lions for Lambs",
+"value": 8343,
+"source": "Lions_for_Lambs"
+},
+{
+"answer": "Much Ado About Nothing",
+"value": 14813,
+"source": "Much_Ado_About_Nothing_(1993_film)"
+},
+{
+"answer": "Courage Under Fire",
+"value": 11127,
+"source": "Courage_Under_Fire"
+},
+{
+"answer": "2 Guns",
+"value": 15345,
+"source": "2_Guns"
+},
+{
+"answer": "Antwone Fisher",
+"value": 9031,
+"source": "Antwone_Fisher_(film)"
+},
+{
+"answer": "He Got Game",
+"value": 14283,
+"source": "He_Got_Game"
+},
+{
+"answer": "The Great Debaters",
+"value": 8988,
+"source": "The_Great_Debaters"
+},
+{
+"answer": "Devil in a Blue Dress",
+"value": 10869,
+"source": "Devil_in_a_Blue_Dress_(film)"
+},
+{
+"answer": "Losin' It",
+"value": 4450,
+"source": "Losin'_It"
+},
+{
+"answer": "Safe House",
+"value": 13884,
+"source": "Safe_House_(2012_film)"
+},
+{
+"answer": "The Preacher's Wife",
+"value": 9661,
+"source": "The_Preacher's_Wife"
+},
+{
+"answer": "Mississippi Masala",
+"value": 17720,
+"source": "Mississippi_Masala"
+},
+{
+"answer": "Cry Freedom",
+"value": 9347,
+"source": "Cry_Freedom"
+},
+{
+"answer": "Space Station 3D",
+"value": 1511,
+"source": "Space_Station_3D"
+},
+{
+"answer": "Stanley Kubrick: A Life in Pictures",
+"value": 1178,
+"source": "Stanley_Kubrick:_A_Life_in_Pictures"
+},
+{
+"answer": "Mo' Better Blues",
+"value": 7823,
+"source": "Mo'_Better_Blues"
+},
+{
+"answer": "Virtuosity",
+"value": 10318,
+"source": "Virtuosity"
+},
+{
+"answer": "A Soldier's Story",
+"value": 8121,
+"source": "A_Soldier's_Story"
+},
+{
+"answer": "Wilma",
+"value": 10485,
+"source": "Fred_Flintstone"
+},
+{
+"answer": "Ricochet",
+"value": 6711,
+"source": "Ricochet_(1991_film)"
+},
+{
+"answer": "Flesh & Blood",
+"value": 9013,
+"source": "Flesh_and_Blood_(1985_film)"
+},
+{
+"answer": "Power",
+"value": 5623,
+"source": "Power_(2014_Telugu_film)"
+},
+{
+"answer": "The Mighty Quinn",
+"value": 3885,
+"source": "The_Mighty_Quinn_(film)"
+},
+{
+"answer": "Heart Condition",
+"value": 3160,
+"source": "Heart_Condition_(film)"
+},
+{
+"answer": "Carbon Copy",
+"value": 4757,
+"source": "Carbon_Copy_(film)"
+},
+{
+"answer": "For Queen and Country",
+"value": 2270,
+"source": "For_Queen_and_Country"
+},
+{
+"answer": "License to Kill",
+"value": 1161,
+"source": "License_to_Kill_(1984_film)"
+},
+{
+"answer": "Hard Lessons",
+"value": 59,
+"source": "Hard_Lessons"
+}
+]
+}

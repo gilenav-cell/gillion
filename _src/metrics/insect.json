@@ -1,0 +1,1056 @@
+{
+"question": "Name an insect",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Mosquito",
+"value": 47172,
+"source": "Mosquito"
+},
+{
+"answer": "Bee",
+"value": 43198,
+"source": "Bee"
+},
+{
+"answer": "Cockroach",
+"value": 43678,
+"source": "Cockroach"
+},
+{
+"answer": "Ant",
+"value": 37429,
+"source": "Ant"
+},
+{
+"answer": "Cricket",
+"value": 101323,
+"source": "Cricket"
+},
+{
+"answer": "Butterfly",
+"value": 38542,
+"source": "Butterfly"
+},
+{
+"answer": "Ladybug",
+"value": 32684,
+"source": "Coccinellidae"
+},
+{
+"answer": "Praying mantis",
+"value": 41496,
+"source": "Mantis"
+},
+{
+"answer": "Wasp",
+"value": 36079,
+"source": "Wasp"
+},
+{
+"answer": "Dragonfly",
+"value": 36292,
+"source": "Dragonfly"
+},
+{
+"answer": "Beetle",
+"value": 31527,
+"source": "Beetle"
+},
+{
+"answer": "Cicada",
+"value": 41966,
+"source": "Cicada"
+},
+{
+"answer": "Fly",
+"value": 27366,
+"source": "Fly"
+},
+{
+"answer": "Moth",
+"value": 30374,
+"source": "Moth"
+},
+{
+"answer": "Hornet",
+"value": 37358,
+"source": "Hornet"
+},
+{
+"answer": "Firefly",
+"value": 30899,
+"source": "Firefly"
+},
+{
+"answer": "Bed bug",
+"value": 56812,
+"source": "Bed_bug"
+},
+{
+"answer": "Murder hornet",
+"value": 40804,
+"source": "Asian_giant_hornet"
+},
+{
+"answer": "Grasshopper",
+"value": 21477,
+"source": "Grasshopper"
+},
+{
+"answer": "Termite",
+"value": 23788,
+"source": "Termite"
+},
+{
+"answer": "Silverfish",
+"value": 55606,
+"source": "Silverfish"
+},
+{
+"answer": "Locust",
+"value": 38540,
+"source": "Locust"
+},
+{
+"answer": "Flea",
+"value": 18955,
+"source": "Flea"
+},
+{
+"answer": "Yellow jacket",
+"value": 27923,
+"source": "Yellowjacket"
+},
+{
+"answer": "Carpenter bee",
+"value": 22934,
+"source": "Carpenter_bee"
+},
+{
+"answer": "Earwig",
+"value": 30110,
+"source": "Earwig"
+},
+{
+"answer": "Caterpillar",
+"value": 19399,
+"source": "Caterpillar"
+},
+{
+"answer": "Silkworm",
+"value": 23420,
+"source": "Bombyx_mori"
+},
+{
+"answer": "Love bug",
+"value": 19653,
+"source": "Lovebug"
+},
+{
+"answer": "Fire ant",
+"value": 18603,
+"source": "Fire_ant"
+},
+{
+"answer": "Crane fly",
+"value": 32873,
+"source": "Crane_fly"
+},
+{
+"answer": "Aphid",
+"value": 23370,
+"source": "Aphid"
+},
+{
+"answer": "Horsefly",
+"value": 24392,
+"source": "Tabanidae"
+},
+{
+"answer": "Mayfly",
+"value": 23921,
+"source": "Mayfly"
+},
+{
+"answer": "Killer bee",
+"value": 18605,
+"source": "Africanized_bee"
+},
+{
+"answer": "Gnat",
+"value": 14961,
+"source": "Gnat"
+},
+{
+"answer": "Luna moth",
+"value": 28635,
+"source": "Luna_moth"
+},
+{
+"answer": "No-see-um",
+"value": 15393,
+"source": "Ceratopogonidae"
+},
+{
+"answer": "Weevil",
+"value": 18671,
+"source": "Weevil"
+},
+{
+"answer": "Botfly",
+"value": 22300,
+"source": "Botfly"
+},
+{
+"answer": "Tsetse fly",
+"value": 20397,
+"source": "Tsetse_fly"
+},
+{
+"answer": "Stick bug",
+"value": 15968,
+"source": "Phasmatodea"
+},
+{
+"answer": "Paper wasp",
+"value": 15531,
+"source": "Paper_wasp"
+},
+{
+"answer": "Antlion",
+"value": 26364,
+"source": "Antlion"
+},
+{
+"answer": "Mealworm",
+"value": 10872,
+"source": "Mealworm"
+},
+{
+"answer": "Dung beetle",
+"value": 13113,
+"source": "Dung_beetle"
+},
+{
+"answer": "Katydid",
+"value": 11986,
+"source": "Tettigoniidae"
+},
+{
+"answer": "Inchworm",
+"value": 9867,
+"source": "Geometer_moth"
+},
+{
+"answer": "Lice",
+"value": 11268,
+"source": "Louse"
+},
+{
+"answer": "Japanese beetle",
+"value": 8893,
+"source": "Japanese_beetle"
+},
+{
+"answer": "Tarantula hawk",
+"value": 29611,
+"source": "Tarantula_hawk"
+},
+{
+"answer": "Monarch",
+"value": 11133,
+"source": "Monarch"
+},
+{
+"answer": "Damselfly",
+"value": 15515,
+"source": "Damselfly"
+},
+{
+"answer": "Bombardier beetle",
+"value": 12902,
+"source": "Bombardier_beetle"
+},
+{
+"answer": "Bullet ant",
+"value": 18873,
+"source": "Paraponera_clavata"
+},
+{
+"answer": "Thrips",
+"value": 14714,
+"source": "Thrips"
+},
+{
+"answer": "Hawk moth",
+"value": 11618,
+"source": "Sphingidae"
+},
+{
+"answer": "Springtail",
+"value": 19327,
+"source": "Springtail"
+},
+{
+"answer": "Maggot",
+"value": 15250,
+"source": "Maggot"
+},
+{
+"answer": "Swallowtail",
+"value": 9694,
+"source": "Swallowtail_butterfly"
+},
+{
+"answer": "Rhinoceros beetle",
+"value": 10330,
+"source": "Dynastinae"
+},
+{
+"answer": "Painted lady",
+"value": 9157,
+"source": "Vanessa_cardui"
+},
+{
+"answer": "Kissing bug",
+"value": 10887,
+"source": "Triatominae"
+},
+{
+"answer": "Click beetle",
+"value": 9052,
+"source": "Click_beetle"
+},
+{
+"answer": "Hoverfly",
+"value": 18009,
+"source": "Hoverfly"
+},
+{
+"answer": "Blowfly",
+"value": 7951,
+"source": "Calliphoridae"
+},
+{
+"answer": "Mole cricket",
+"value": 11915,
+"source": "Mole_cricket"
+},
+{
+"answer": "Caddisfly",
+"value": 10686,
+"source": "Caddisfly"
+},
+{
+"answer": "Mealybug",
+"value": 9120,
+"source": "Mealybug"
+},
+{
+"answer": "Mud dauber",
+"value": 6221,
+"source": "Sceliphrini"
+},
+{
+"answer": "Emerald ash borer",
+"value": 8244,
+"source": "Emerald_ash_borer"
+},
+{
+"answer": "Hornworm",
+"value": 11618,
+"source": "Sphingidae"
+},
+{
+"answer": "Black fly",
+"value": 11898,
+"source": "Black_fly"
+},
+{
+"answer": "Sawfly",
+"value": 10379,
+"source": "Sawfly"
+},
+{
+"answer": "Camel cricket",
+"value": 10339,
+"source": "Rhaphidophoridae"
+},
+{
+"answer": "Water strider",
+"value": 8020,
+"source": "Gerridae"
+},
+{
+"answer": "Blister beetle",
+"value": 6508,
+"source": "Blister_beetle"
+},
+{
+"answer": "Sand fly",
+"value": 11268,
+"source": "Sandfly"
+},
+{
+"answer": "Velvet ant",
+"value": 10580,
+"source": "Velvet_ant"
+},
+{
+"answer": "Tent caterpillar",
+"value": 5449,
+"source": "Tent_caterpillar"
+},
+{
+"answer": "Dobsonfly",
+"value": 19482,
+"source": "Dobsonfly"
+},
+{
+"answer": "European hornet",
+"value": 22418,
+"source": "European_hornet"
+},
+{
+"answer": "Potato beetle",
+"value": 5772,
+"source": "Colorado_potato_beetle"
+},
+{
+"answer": "Stink bug",
+"value": 1526,
+"source": "Stink_bug"
+},
+{
+"answer": "Spongy moth",
+"value": 5226,
+"source": "Lymantria_dispar"
+},
+{
+"answer": "Subterranean Termite",
+"value": 23788,
+"source": "Termite"
+},
+{
+"answer": "Death's-head hawkmoth",
+"value": 12937,
+"source": "Death's-head_hawkmoth"
+},
+{
+"answer": "Cecropia moth",
+"value": 12186,
+"source": "Hyalophora_cecropia"
+},
+{
+"answer": "Army ant",
+"value": 7459,
+"source": "Army_ant"
+},
+{
+"answer": "Deer fly",
+"value": 3902,
+"source": "Deer_fly"
+},
+{
+"answer": "Robber fly",
+"value": 8985,
+"source": "Asilidae"
+},
+{
+"answer": "Leafhopper",
+"value": 5366,
+"source": "Leafhopper"
+},
+{
+"answer": "Leafcutter ant",
+"value": 6479,
+"source": "Leafcutter_ant"
+},
+{
+"answer": "Water bug",
+"value": 1276,
+"source": "Waterbug"
+},
+{
+"answer": "Pantry moth",
+"value": 7684,
+"source": "Indianmeal_moth"
+},
+{
+"answer": "German cockroach",
+"value": 19375,
+"source": "German_cockroach"
+},
+{
+"answer": "Scale insect",
+"value": 8620,
+"source": "Scale_insect"
+},
+{
+"answer": "Viceroy",
+"value": 11842,
+"source": "Viceroy"
+},
+{
+"answer": "Bald-faced hornet",
+"value": 15449,
+"source": "Dolichovespula_maculata"
+},
+{
+"answer": "Mason bee",
+"value": 5843,
+"source": "Mason_bee"
+},
+{
+"answer": "Whitefly",
+"value": 4489,
+"source": "Whitefly"
+},
+{
+"answer": "Longhorn beetle",
+"value": 8399,
+"source": "Longhorn_beetle"
+},
+{
+"answer": "Jerusalem cricket",
+"value": 8926,
+"source": "Jerusalem_cricket"
+},
+{
+"answer": "June bug",
+"value": 1375,
+"source": "June_bug"
+},
+{
+"answer": "Fruit fly",
+"value": 1278,
+"source": "Fruit_fly"
+},
+{
+"answer": "American cockroach",
+"value": 17816,
+"source": "American_cockroach"
+},
+{
+"answer": "Spittlebug",
+"value": 3567,
+"source": "Cercopoidea"
+},
+{
+"answer": "Grub",
+"value": 5000,
+"source": "GNU_GRUB"
+},
+{
+"answer": "Lanternfly",
+"value": 1761,
+"source": "Fulgoridae"
+},
+{
+"answer": "Glowworm",
+"value": 6019,
+"source": "Glowworm"
+},
+{
+"answer": "Parasitic wasp",
+"value": 12186,
+"source": "Parasitoid_wasp"
+},
+{
+"answer": "Fig wasp",
+"value": 11931,
+"source": "Fig_wasp"
+},
+{
+"answer": "Boxelder bug",
+"value": 2004,
+"source": "Boisea"
+},
+{
+"answer": "Rove beetle",
+"value": 7334,
+"source": "Rove_beetle"
+},
+{
+"answer": "Stonefly",
+"value": 3446,
+"source": "Plecoptera"
+},
+{
+"answer": "Atlas moth",
+"value": 8312,
+"source": "Attacus_atlas"
+},
+{
+"answer": "Leaf insect",
+"value": 3056,
+"source": "Phylliidae"
+},
+{
+"answer": "Ground beetle",
+"value": 5527,
+"source": "Ground_beetle"
+},
+{
+"answer": "Asian Lady Beetle",
+"value": 14287,
+"source": "Harmonia_axyridis"
+},
+{
+"answer": "Bark beetle",
+"value": 3285,
+"source": "Bark_beetle"
+},
+{
+"answer": "Diving beetle",
+"value": 5456,
+"source": "Dytiscidae"
+},
+{
+"answer": "Darkling beetle",
+"value": 4738,
+"source": "Darkling_beetle"
+},
+{
+"answer": "Tiger mosquito",
+"value": 16157,
+"source": "Aedes_albopictus"
+},
+{
+"answer": "Tiger beetle",
+"value": 4304,
+"source": "Tiger_beetle"
+},
+{
+"answer": "Cochineal",
+"value": 18510,
+"source": "Cochineal"
+},
+{
+"answer": "Goliath beetle",
+"value": 4501,
+"source": "Goliathus"
+},
+{
+"answer": "Mourning cloak",
+"value": 5767,
+"source": "Nymphalis_antiopa"
+},
+{
+"answer": "Lacewing",
+"value": 1452,
+"source": "Hemerobiiformia"
+},
+{
+"answer": "Yellow fever mosquito",
+"value": 13642,
+"source": "Aedes_aegypti"
+},
+{
+"answer": "Scarab",
+"value": 686,
+"source": "Scarab"
+},
+{
+"answer": "Drain fly",
+"value": 12172,
+"source": "Psychodidae"
+},
+{
+"answer": "Woolly bear",
+"value": 250,
+"source": "Woolly_bear"
+},
+{
+"answer": "Hornet Moth",
+"value": 1197,
+"source": "Hornet_moth"
+},
+{
+"answer": "Honeypot ant",
+"value": 6575,
+"source": "Honeypot_ant"
+},
+{
+"answer": "Argentine ant",
+"value": 6752,
+"source": "Argentine_ant"
+},
+{
+"answer": "Booklouse",
+"value": 5601,
+"source": "Psocoptera"
+},
+{
+"answer": "Pharaoh ant",
+"value": 6102,
+"source": "Pharaoh_ant"
+},
+{
+"answer": "Mormon cricket",
+"value": 2629,
+"source": "Mormon_cricket"
+},
+{
+"answer": "Orchid Mantis",
+"value": 6601,
+"source": "Hymenopus_coronatus"
+},
+{
+"answer": "Shield bug",
+"value": 8562,
+"source": "Pentatomidae"
+},
+{
+"answer": "Webworm",
+"value": 2638,
+"source": "Fall_webworm"
+},
+{
+"answer": "Flesh Fly",
+"value": 8799,
+"source": "Flesh_fly"
+},
+{
+"answer": "Weaver ant",
+"value": 5611,
+"source": "Weaver_ant"
+},
+{
+"answer": "Gall wasp",
+"value": 4581,
+"source": "Gall_wasp"
+},
+{
+"answer": "Carpet beetle",
+"value": 879,
+"source": "Carpet_beetle"
+},
+{
+"answer": "Scorpionfly",
+"value": 4245,
+"source": "Mecoptera"
+},
+{
+"answer": "Fungus gnat",
+"value": 8761,
+"source": "Fungus_gnat"
+},
+{
+"answer": "Madagascar hissing cockroach",
+"value": 5662,
+"source": "Madagascar_hissing_cockroach"
+},
+{
+"answer": "Codling moth",
+"value": 2463,
+"source": "Codling_moth"
+},
+{
+"answer": "Sweat bee",
+"value": 353,
+"source": "Sweat_bee"
+},
+{
+"answer": "Whirligig beetle",
+"value": 1687,
+"source": "Whirligig_beetle"
+},
+{
+"answer": "Glasswing",
+"value": 3127,
+"source": "Greta_oto"
+},
+{
+"answer": "Cicada killer",
+"value": 853,
+"source": "Sphecius"
+},
+{
+"answer": "Giant Weta",
+"value": 5531,
+"source": "Giant_wētā"
+},
+{
+"answer": "Periodical cicada",
+"value": 8498,
+"source": "Periodical_cicadas"
+},
+{
+"answer": "Stingless bee",
+"value": 8826,
+"source": "Stingless_bee"
+},
+{
+"answer": "Anopheles",
+"value": 7838,
+"source": "Anopheles"
+},
+{
+"answer": "Armyworm",
+"value": 242,
+"source": "Armyworm"
+},
+{
+"answer": "Tussock moth",
+"value": 1442,
+"source": "Lymantriinae"
+},
+{
+"answer": "Cucumber beetle",
+"value": 907,
+"source": "Cucumber_beetle"
+},
+{
+"answer": "Bee Fly",
+"value": 6184,
+"source": "Bombyliidae"
+},
+{
+"answer": "Snakefly",
+"value": 2504,
+"source": "Snakefly"
+},
+{
+"answer": "Squash bug",
+"value": 274,
+"source": "Squash_bug"
+},
+{
+"answer": "Spider wasp",
+"value": 8236,
+"source": "Spider_wasp"
+},
+{
+"answer": "Emperor Moth",
+"value": 1202,
+"source": "Saturniinae"
+},
+{
+"answer": "Horntail",
+"value": 2217,
+"source": "Horntail"
+},
+{
+"answer": "Zebra longwing",
+"value": 1607,
+"source": "Heliconius_charithonia"
+},
+{
+"answer": "Fig beetle",
+"value": 4116,
+"source": "Figeater_beetle"
+},
+{
+"answer": "Water scorpion",
+"value": 3206,
+"source": "Nepidae"
+},
+{
+"answer": "Jewel beetle",
+"value": 3824,
+"source": "Buprestidae"
+},
+{
+"answer": "Skipper",
+"value": 1120,
+"source": "Skipper"
+},
+{
+"answer": "Lubber grasshopper",
+"value": 298,
+"source": "Romaleidae"
+},
+{
+"answer": "Cluster fly",
+"value": 4645,
+"source": "Cluster_fly"
+},
+{
+"answer": "Harvester ant",
+"value": 2370,
+"source": "Harvester_ant"
+},
+{
+"answer": "Birdwing",
+"value": 1148,
+"source": "Birdwing"
+},
+{
+"answer": "Buckeye butterfly",
+"value": 985,
+"source": "Buckeye"
+},
+{
+"answer": "Atlas beetle",
+"value": 2776,
+"source": "Atlas_beetle"
+},
+{
+"answer": "Blue morpho",
+"value": 413,
+"source": "Blue_morpho"
+},
+{
+"answer": "Titan beetle",
+"value": 2599,
+"source": "Titan_beetle"
+},
+{
+"answer": "Rose Chafer",
+"value": 41,
+"source": "Rose_chafer"
+},
+{
+"answer": "Backswimmer",
+"value": 2159,
+"source": "Notonectidae"
+},
+{
+"answer": "Leaf Beetle",
+"value": 2645,
+"source": "Leaf_beetle"
+},
+{
+"answer": "Corn earworm",
+"value": 38,
+"source": "Corn_earworm"
+},
+{
+"answer": "Cuckoo wasp",
+"value": 5406,
+"source": "Cuckoo_wasp"
+},
+{
+"answer": "Peacock Butterfly",
+"value": 787,
+"source": "Peacock_(disambiguation)"
+},
+{
+"answer": "Sand flea",
+"value": 2648,
+"source": "Sand_flea"
+},
+{
+"answer": "Red admiral",
+"value": 152,
+"source": "Red_admiral"
+},
+{
+"answer": "Flea beetle",
+"value": 2476,
+"source": "Flea_beetle"
+},
+{
+"answer": "Sulphur butterfly",
+"value": 179,
+"source": "Coliadinae"
+},
+{
+"answer": "Elephant beetle",
+"value": 2052,
+"source": "Elephant_beetle"
+},
+{
+"answer": "Soldier beetle",
+"value": 2096,
+"source": "Soldier_beetle"
+},
+{
+"answer": "Fritillary",
+"value": 170,
+"source": "Fritillary"
+},
+{
+"answer": "Potter wasp",
+"value": 4281,
+"source": "Potter_wasp"
+},
+{
+"answer": "Leafcutter bee",
+"value": 4038,
+"source": "Megachilidae"
+},
+{
+"answer": "Screwworm",
+"value": 2921,
+"source": "Cochliomyia"
+},
+{
+"answer": "Treehopper",
+"value": 3128,
+"source": "Treehopper"
+},
+{
+"answer": "Thorn bug",
+"value": 3128,
+"source": "Treehopper"
+},
+{
+"answer": "Pavement ant",
+"value": 536,
+"source": "Tetramorium"
+},
+{
+"answer": "Tiger swallowtail",
+"value": 86,
+"source": "Tiger_swallowtail"
+},
+{
+"answer": "Sugar ant",
+"value": 368,
+"source": "Sugar_ant"
+},
+{
+"answer": "Stable fly",
+"value": 1986,
+"source": "Stable_fly"
+},
+{
+"answer": "Woolly Aphid",
+"value": 2529,
+"source": "Eriosomatinae"
+},
+{
+"answer": "Crazy Ant",
+"value": 278,
+"source": "Paratrechina"
+},
+{
+"answer": "Tortoise beetle",
+"value": 1060,
+"source": "Cassidinae"
+},
+{
+"answer": "Water boatman",
+"value": 367,
+"source": "Water_boatman"
+},
+{
+"answer": "Milkweed bug",
+"value": 1005,
+"source": "Lygaeidae"
+},
+{
+"answer": "Orchid Bee",
+"value": 2018,
+"source": "Euglossini"
+},
+{
+"answer": "Horn Fly",
+"value": 425,
+"source": "Haematobia_irritans"
+},
+{
+"answer": "Greenfly",
+"value": 197,
+"source": "Greenfly"
+},
+{
+"answer": "Harlequin bug",
+"value": 38,
+"source": "Harlequin_bug"
+}
+]
+}

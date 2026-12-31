@@ -1,0 +1,2256 @@
+{
+"question": "Name a famous city in Asia",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Tokyo",
+"value": 133566,
+"source": "Tokyo"
+},
+{
+"answer": "Hong Kong",
+"value": 233534,
+"source": "Hong_Kong"
+},
+{
+"answer": "Singapore",
+"value": 335413,
+"source": "Singapore"
+},
+{
+"answer": "Beijing",
+"value": 91892,
+"source": "Beijing"
+},
+{
+"answer": "Shanghai",
+"value": 94453,
+"source": "Shanghai"
+},
+{
+"answer": "Dubai",
+"value": 92127,
+"source": "Dubai"
+},
+{
+"answer": "Mumbai",
+"value": 117904,
+"source": "Mumbai"
+},
+{
+"answer": "Jerusalem",
+"value": 103896,
+"source": "Jerusalem"
+},
+{
+"answer": "Bangkok",
+"value": 72775,
+"source": "Bangkok"
+},
+{
+"answer": "Seoul",
+"value": 71505,
+"source": "Seoul"
+},
+{
+"answer": "Delhi",
+"value": 73220,
+"source": "Delhi"
+},
+{
+"answer": "Ho Chi Minh City",
+"value": 78398,
+"source": "Ho_Chi_Minh_City"
+},
+{
+"answer": "Istanbul",
+"value": 111217,
+"source": "Istanbul"
+},
+{
+"answer": "Jakarta",
+"value": 90095,
+"source": "Jakarta"
+},
+{
+"answer": "Kyoto",
+"value": 53851,
+"source": "Kyoto"
+},
+{
+"answer": "Kuala Lumpur",
+"value": 68228,
+"source": "Kuala_Lumpur"
+},
+{
+"answer": "Mecca",
+"value": 74298,
+"source": "Mecca"
+},
+{
+"answer": "Manila",
+"value": 53910,
+"source": "Manila"
+},
+{
+"answer": "Osaka",
+"value": 45910,
+"source": "Osaka"
+},
+{
+"answer": "Taipei",
+"value": 54882,
+"source": "Taipei"
+},
+{
+"answer": "Tel Aviv",
+"value": 59922,
+"source": "Tel_Aviv"
+},
+{
+"answer": "Bangalore",
+"value": 84105,
+"source": "Bengaluru"
+},
+{
+"answer": "Hanoi",
+"value": 41885,
+"source": "Hanoi"
+},
+{
+"answer": "Kolkata",
+"value": 73226,
+"source": "Kolkata"
+},
+{
+"answer": "Karachi",
+"value": 58950,
+"source": "Karachi"
+},
+{
+"answer": "Chennai",
+"value": 71106,
+"source": "Chennai"
+},
+{
+"answer": "Hyderabad",
+"value": 71987,
+"source": "Hyderabad"
+},
+{
+"answer": "Baghdad",
+"value": 43557,
+"source": "Baghdad"
+},
+{
+"answer": "Lahore",
+"value": 43832,
+"source": "Lahore"
+},
+{
+"answer": "Tehran",
+"value": 39024,
+"source": "Tehran"
+},
+{
+"answer": "Dhaka",
+"value": 55072,
+"source": "Dhaka"
+},
+{
+"answer": "Macau",
+"value": 111018,
+"source": "Macau"
+},
+{
+"answer": "Guangzhou",
+"value": 78973,
+"source": "Guangzhou"
+},
+{
+"answer": "Islamabad",
+"value": 35822,
+"source": "Islamabad"
+},
+{
+"answer": "Kabul",
+"value": 33045,
+"source": "Kabul"
+},
+{
+"answer": "Varanasi",
+"value": 41663,
+"source": "Varanasi"
+},
+{
+"answer": "Chongqing",
+"value": 105985,
+"source": "Chongqing"
+},
+{
+"answer": "Shenzhen",
+"value": 61263,
+"source": "Shenzhen"
+},
+{
+"answer": "Kathmandu",
+"value": 37995,
+"source": "Kathmandu"
+},
+{
+"answer": "Chengdu",
+"value": 44517,
+"source": "Chengdu"
+},
+{
+"answer": "Jaipur",
+"value": 28903,
+"source": "Jaipur"
+},
+{
+"answer": "Nanjing",
+"value": 42703,
+"source": "Nanjing"
+},
+{
+"answer": "Xi'an",
+"value": 37767,
+"source": "Xi'an"
+},
+{
+"answer": "Yangon",
+"value": 27903,
+"source": "Yangon"
+},
+{
+"answer": "Phnom Penh",
+"value": 28562,
+"source": "Phnom_Penh"
+},
+{
+"answer": "Hiroshima",
+"value": 47912,
+"source": "Hiroshima"
+},
+{
+"answer": "Pyongyang",
+"value": 43698,
+"source": "Pyongyang"
+},
+{
+"answer": "Colombo",
+"value": 27392,
+"source": "Colombo"
+},
+{
+"answer": "Agra",
+"value": 22862,
+"source": "Agra"
+},
+{
+"answer": "Hangzhou",
+"value": 34629,
+"source": "Hangzhou"
+},
+{
+"answer": "Ulaanbaatar",
+"value": 49249,
+"source": "Ulaanbaatar"
+},
+{
+"answer": "Chiang Mai",
+"value": 22779,
+"source": "Chiang_Mai"
+},
+{
+"answer": "Almaty",
+"value": 44623,
+"source": "Almaty"
+},
+{
+"answer": "Tianjin",
+"value": 28771,
+"source": "Tianjin"
+},
+{
+"answer": "Harbin",
+"value": 29783,
+"source": "Harbin"
+},
+{
+"answer": "Wuhan",
+"value": 26018,
+"source": "Wuhan"
+},
+{
+"answer": "Busan",
+"value": 30698,
+"source": "Busan"
+},
+{
+"answer": "Vladivostok",
+"value": 39700,
+"source": "Vladivostok"
+},
+{
+"answer": "Tashkent",
+"value": 43309,
+"source": "Tashkent"
+},
+{
+"answer": "Tbilisi",
+"value": 49874,
+"source": "Tbilisi"
+},
+{
+"answer": "Vientiane",
+"value": 18433,
+"source": "Vientiane"
+},
+{
+"answer": "Samarkand",
+"value": 39903,
+"source": "Samarkand"
+},
+{
+"answer": "Astana",
+"value": 38797,
+"source": "Astana"
+},
+{
+"answer": "Petra",
+"value": 67985,
+"source": "Petra"
+},
+{
+"answer": "Urumqi",
+"value": 25711,
+"source": "Ürümqi"
+},
+{
+"answer": "Baku",
+"value": 42016,
+"source": "Baku"
+},
+{
+"answer": "Sapporo",
+"value": 29083,
+"source": "Sapporo"
+},
+{
+"answer": "Yokohama",
+"value": 27606,
+"source": "Yokohama"
+},
+{
+"answer": "Damascus",
+"value": 44940,
+"source": "Damascus"
+},
+{
+"answer": "Nagoya",
+"value": 27962,
+"source": "Nagoya"
+},
+{
+"answer": "Nagasaki",
+"value": 27319,
+"source": "Nagasaki"
+},
+{
+"answer": "Novosibirsk",
+"value": 32431,
+"source": "Novosibirsk"
+},
+{
+"answer": "Riyadh",
+"value": 49836,
+"source": "Riyadh"
+},
+{
+"answer": "Ankara",
+"value": 39063,
+"source": "Ankara"
+},
+{
+"answer": "Abu Dhabi",
+"value": 53485,
+"source": "Abu_Dhabi"
+},
+{
+"answer": "Fukuoka",
+"value": 24671,
+"source": "Fukuoka"
+},
+{
+"answer": "Yerevan",
+"value": 33946,
+"source": "Yerevan"
+},
+{
+"answer": "Beirut",
+"value": 39147,
+"source": "Beirut"
+},
+{
+"answer": "Lhasa",
+"value": 17864,
+"source": "Lhasa"
+},
+{
+"answer": "Pattaya",
+"value": 15568,
+"source": "Pattaya"
+},
+{
+"answer": "Medina",
+"value": 33287,
+"source": "Medina"
+},
+{
+"answer": "Kobe",
+"value": 18013,
+"source": "Kobe"
+},
+{
+"answer": "Bishkek",
+"value": 22235,
+"source": "Bishkek"
+},
+{
+"answer": "Jeddah",
+"value": 30400,
+"source": "Jeddah"
+},
+{
+"answer": "Incheon",
+"value": 16131,
+"source": "Incheon"
+},
+{
+"answer": "Izmir",
+"value": 23976,
+"source": "İzmir"
+},
+{
+"answer": "Gaza",
+"value": 38207,
+"source": "Gaza_City"
+},
+{
+"answer": "Antalya",
+"value": 23574,
+"source": "Antalya"
+},
+{
+"answer": "Ashgabat",
+"value": 21609,
+"source": "Ashgabat"
+},
+{
+"answer": "Muscat",
+"value": 30708,
+"source": "Muscat"
+},
+{
+"answer": "Bethlehem",
+"value": 33130,
+"source": "Bethlehem"
+},
+{
+"answer": "Haifa",
+"value": 32316,
+"source": "Haifa"
+},
+{
+"answer": "Doha",
+"value": 27397,
+"source": "Doha"
+},
+{
+"answer": "Nazareth",
+"value": 32308,
+"source": "Nazareth"
+},
+{
+"answer": "Amman",
+"value": 22504,
+"source": "Amman"
+},
+{
+"answer": "Ahmedabad",
+"value": 39597,
+"source": "Ahmedabad"
+},
+{
+"answer": "Aleppo",
+"value": 21115,
+"source": "Aleppo"
+},
+{
+"answer": "Dushanbe",
+"value": 16751,
+"source": "Dushanbe"
+},
+{
+"answer": "Pune",
+"value": 34462,
+"source": "Pune"
+},
+{
+"answer": "Siem Reap",
+"value": 10603,
+"source": "Siem_Reap"
+},
+{
+"answer": "Sanaa",
+"value": 21926,
+"source": "Sanaa"
+},
+{
+"answer": "Aden",
+"value": 22123,
+"source": "Aden"
+},
+{
+"answer": "Lucknow",
+"value": 30294,
+"source": "Lucknow"
+},
+{
+"answer": "Ramallah",
+"value": 19014,
+"source": "Ramallah"
+},
+{
+"answer": "Peshawar",
+"value": 22893,
+"source": "Peshawar"
+},
+{
+"answer": "Darjeeling",
+"value": 26311,
+"source": "Darjeeling"
+},
+{
+"answer": "Nara",
+"value": 11839,
+"source": "Nara_(city)"
+},
+{
+"answer": "Kochi",
+"value": 22836,
+"source": "Kochi"
+},
+{
+"answer": "Mosul",
+"value": 17847,
+"source": "Mosul"
+},
+{
+"answer": "Quezon City",
+"value": 29806,
+"source": "Quezon_City"
+},
+{
+"answer": "Kandahar",
+"value": 17967,
+"source": "Kandahar"
+},
+{
+"answer": "Da Nang",
+"value": 24601,
+"source": "Da_Nang"
+},
+{
+"answer": "Isfahan",
+"value": 16814,
+"source": "Isfahan"
+},
+{
+"answer": "Yakutsk",
+"value": 46559,
+"source": "Yakutsk"
+},
+{
+"answer": "Denpasar",
+"value": 8059,
+"source": "Denpasar"
+},
+{
+"answer": "Erbil",
+"value": 15818,
+"source": "Erbil"
+},
+{
+"answer": "Phuket",
+"value": 7718,
+"source": "Phuket_(city)"
+},
+{
+"answer": "Ephesus",
+"value": 42697,
+"source": "Ephesus"
+},
+{
+"answer": "Naha",
+"value": 9634,
+"source": "Naha"
+},
+{
+"answer": "Srinagar",
+"value": 17695,
+"source": "Srinagar"
+},
+{
+"answer": "Naypyidaw",
+"value": 18632,
+"source": "Naypyidaw"
+},
+{
+"answer": "Kuwait City",
+"value": 12862,
+"source": "Kuwait_City"
+},
+{
+"answer": "Jericho",
+"value": 38725,
+"source": "Jericho"
+},
+{
+"answer": "Chandigarh",
+"value": 37238,
+"source": "Chandigarh"
+},
+{
+"answer": "Rawalpindi",
+"value": 15597,
+"source": "Rawalpindi"
+},
+{
+"answer": "Neom",
+"value": 36750,
+"source": "Neom"
+},
+{
+"answer": "Male",
+"value": 16959,
+"source": "Malé"
+},
+{
+"answer": "Penang",
+"value": 22705,
+"source": "Penang"
+},
+{
+"answer": "Yekaterinburg",
+"value": 33543,
+"source": "Yekaterinburg"
+},
+{
+"answer": "Amritsar",
+"value": 15866,
+"source": "Amritsar"
+},
+{
+"answer": "Pondicherry",
+"value": 33156,
+"source": "Pondicherry"
+},
+{
+"answer": "Tyre",
+"value": 32943,
+"source": "Tyre,_Lebanon"
+},
+{
+"answer": "Basra",
+"value": 13146,
+"source": "Basra"
+},
+{
+"answer": "Qingdao",
+"value": 22432,
+"source": "Qingdao"
+},
+{
+"answer": "Allahabad",
+"value": 29397,
+"source": "Prayagraj"
+},
+{
+"answer": "Manama",
+"value": 11276,
+"source": "Manama"
+},
+{
+"answer": "Suzhou",
+"value": 21869,
+"source": "Suzhou"
+},
+{
+"answer": "Nicosia",
+"value": 27374,
+"source": "Nicosia"
+},
+{
+"answer": "Surat",
+"value": 13425,
+"source": "Surat"
+},
+{
+"answer": "Thiruvananthapuram",
+"value": 25781,
+"source": "Thiruvananthapuram"
+},
+{
+"answer": "Shenyang",
+"value": 20280,
+"source": "Shenyang"
+},
+{
+"answer": "Norilsk",
+"value": 24104,
+"source": "Norilsk"
+},
+{
+"answer": "Herat",
+"value": 12470,
+"source": "Herat"
+},
+{
+"answer": "Thimphu",
+"value": 14281,
+"source": "Thimphu"
+},
+{
+"answer": "Gurgaon",
+"value": 23670,
+"source": "Gurgaon"
+},
+{
+"answer": "Mashhad",
+"value": 12108,
+"source": "Mashhad"
+},
+{
+"answer": "Davao",
+"value": 15390,
+"source": "Davao_City"
+},
+{
+"answer": "Dalian",
+"value": 17738,
+"source": "Dalian"
+},
+{
+"answer": "Visakhapatnam",
+"value": 22174,
+"source": "Visakhapatnam"
+},
+{
+"answer": "Kaohsiung",
+"value": 16383,
+"source": "Kaohsiung"
+},
+{
+"answer": "Acre",
+"value": 21763,
+"source": "Acre,_Israel"
+},
+{
+"answer": "Aurangabad",
+"value": 21665,
+"source": "Aurangabad"
+},
+{
+"answer": "Cebu",
+"value": 14291,
+"source": "Cebu_City"
+},
+{
+"answer": "Shiraz",
+"value": 10970,
+"source": "Shiraz"
+},
+{
+"answer": "Ayodhya",
+"value": 19778,
+"source": "Ayodhya"
+},
+{
+"answer": "Shimla",
+"value": 19389,
+"source": "Shimla"
+},
+{
+"answer": "Kunming",
+"value": 16826,
+"source": "Kunming"
+},
+{
+"answer": "Hebron",
+"value": 18931,
+"source": "Hebron"
+},
+{
+"answer": "Diyarbakir",
+"value": 18829,
+"source": "Diyarbakır"
+},
+{
+"answer": "Khabarovsk",
+"value": 18270,
+"source": "Khabarovsk"
+},
+{
+"answer": "Coimbatore",
+"value": 18109,
+"source": "Coimbatore"
+},
+{
+"answer": "Hue",
+"value": 13161,
+"source": "Huế"
+},
+{
+"answer": "Palmyra",
+"value": 18009,
+"source": "Palmyra"
+},
+{
+"answer": "Surabaya",
+"value": 13618,
+"source": "Surabaya"
+},
+{
+"answer": "Trabzon",
+"value": 17711,
+"source": "Trabzon"
+},
+{
+"answer": "Malacca",
+"value": 14394,
+"source": "Malacca"
+},
+{
+"answer": "Mangalore",
+"value": 17550,
+"source": "Mangaluru"
+},
+{
+"answer": "Noida",
+"value": 17199,
+"source": "Noida"
+},
+{
+"answer": "Xiamen",
+"value": 15828,
+"source": "Xiamen"
+},
+{
+"answer": "Krasnoyarsk",
+"value": 17167,
+"source": "Krasnoyarsk"
+},
+{
+"answer": "Bukhara",
+"value": 18889,
+"source": "Bukhara"
+},
+{
+"answer": "Leh",
+"value": 16992,
+"source": "Leh"
+},
+{
+"answer": "Bursa",
+"value": 16931,
+"source": "Bursa"
+},
+{
+"answer": "Quetta",
+"value": 16533,
+"source": "Quetta"
+},
+{
+"answer": "Bhubaneswar",
+"value": 16434,
+"source": "Bhubaneswar"
+},
+{
+"answer": "Luoyang",
+"value": 16062,
+"source": "Luoyang"
+},
+{
+"answer": "Nagpur",
+"value": 15977,
+"source": "Nagpur"
+},
+{
+"answer": "Mysore",
+"value": 15924,
+"source": "Mysore"
+},
+{
+"answer": "Johor Bahru",
+"value": 12560,
+"source": "Johor_Bahru"
+},
+{
+"answer": "Daegu",
+"value": 15316,
+"source": "Daegu"
+},
+{
+"answer": "Bhopal",
+"value": 15768,
+"source": "Bhopal"
+},
+{
+"answer": "Dehradun",
+"value": 15702,
+"source": "Dehradun"
+},
+{
+"answer": "Ooty",
+"value": 15651,
+"source": "Ooty"
+},
+{
+"answer": "Beersheba",
+"value": 15616,
+"source": "Beersheba"
+},
+{
+"answer": "Jamshedpur",
+"value": 15555,
+"source": "Jamshedpur"
+},
+{
+"answer": "Chittagong",
+"value": 15994,
+"source": "Chittagong"
+},
+{
+"answer": "Kaesong",
+"value": 15331,
+"source": "Kaesong"
+},
+{
+"answer": "Yogyakarta",
+"value": 11825,
+"source": "Yogyakarta"
+},
+{
+"answer": "Indore",
+"value": 15311,
+"source": "Indore"
+},
+{
+"answer": "Vadodara",
+"value": 15159,
+"source": "Vadodara"
+},
+{
+"answer": "Madurai",
+"value": 14885,
+"source": "Madurai"
+},
+{
+"answer": "Batumi",
+"value": 14876,
+"source": "Batumi"
+},
+{
+"answer": "Sendai",
+"value": 14505,
+"source": "Sendai"
+},
+{
+"answer": "Kashgar",
+"value": 14873,
+"source": "Kashgar"
+},
+{
+"answer": "Patna",
+"value": 14788,
+"source": "Patna"
+},
+{
+"answer": "Sharjah",
+"value": 14705,
+"source": "Sharjah"
+},
+{
+"answer": "Kanpur",
+"value": 14684,
+"source": "Kanpur"
+},
+{
+"answer": "Changsha",
+"value": 14567,
+"source": "Changsha"
+},
+{
+"answer": "Limassol",
+"value": 14378,
+"source": "Limassol"
+},
+{
+"answer": "Bandar Seri Begawan",
+"value": 11540,
+"source": "Bandar_Seri_Begawan"
+},
+{
+"answer": "Lumbini",
+"value": 14257,
+"source": "Lumbini"
+},
+{
+"answer": "Guwahati",
+"value": 14210,
+"source": "Guwahati"
+},
+{
+"answer": "Karakorum",
+"value": 14112,
+"source": "Karakorum"
+},
+{
+"answer": "Dharamshala",
+"value": 13824,
+"source": "Dharamshala"
+},
+{
+"answer": "Langkawi",
+"value": 13730,
+"source": "Langkawi"
+},
+{
+"answer": "Irkutsk",
+"value": 13512,
+"source": "Irkutsk"
+},
+{
+"answer": "Udaipur",
+"value": 13414,
+"source": "Udaipur"
+},
+{
+"answer": "Ningbo",
+"value": 13366,
+"source": "Ningbo"
+},
+{
+"answer": "Omsk",
+"value": 13272,
+"source": "Omsk"
+},
+{
+"answer": "Bandung",
+"value": 10269,
+"source": "Bandung"
+},
+{
+"answer": "Rishikesh",
+"value": 13264,
+"source": "Rishikesh"
+},
+{
+"answer": "Jodhpur",
+"value": 13206,
+"source": "Jodhpur"
+},
+{
+"answer": "Baguio",
+"value": 12900,
+"source": "Baguio"
+},
+{
+"answer": "Abbottabad",
+"value": 12893,
+"source": "Abbottabad"
+},
+{
+"answer": "Zhengzhou",
+"value": 12765,
+"source": "Zhengzhou"
+},
+{
+"answer": "Faisalabad",
+"value": 12628,
+"source": "Faisalabad"
+},
+{
+"answer": "Luang Prabang",
+"value": 9030,
+"source": "Luang_Prabang"
+},
+{
+"answer": "Gwangju",
+"value": 12176,
+"source": "Gwangju"
+},
+{
+"answer": "Vijayawada",
+"value": 12557,
+"source": "Vijayawada"
+},
+{
+"answer": "Ras Al Khaimah",
+"value": 12519,
+"source": "Ras_Al_Khaimah"
+},
+{
+"answer": "Ranchi",
+"value": 12356,
+"source": "Ranchi"
+},
+{
+"answer": "Kaifeng",
+"value": 12334,
+"source": "Kaifeng"
+},
+{
+"answer": "Konya",
+"value": 12280,
+"source": "Konya"
+},
+{
+"answer": "Tabriz",
+"value": 12272,
+"source": "Tabriz"
+},
+{
+"answer": "Nablus",
+"value": 12145,
+"source": "Nablus"
+},
+{
+"answer": "Shillong",
+"value": 11929,
+"source": "Shillong"
+},
+{
+"answer": "Kandy",
+"value": 8304,
+"source": "Kandy"
+},
+{
+"answer": "Faridabad",
+"value": 11875,
+"source": "Faridabad"
+},
+{
+"answer": "Changchun",
+"value": 11827,
+"source": "Changchun"
+},
+{
+"answer": "Byblos",
+"value": 11700,
+"source": "Byblos"
+},
+{
+"answer": "Dili",
+"value": 9781,
+"source": "Dili"
+},
+{
+"answer": "Mandalay",
+"value": 8135,
+"source": "Mandalay"
+},
+{
+"answer": "Multan",
+"value": 11501,
+"source": "Multan"
+},
+{
+"answer": "Chelyabinsk",
+"value": 11467,
+"source": "Chelyabinsk"
+},
+{
+"answer": "Bodh Gaya",
+"value": 11452,
+"source": "Bodh_Gaya"
+},
+{
+"answer": "Fallujah",
+"value": 11344,
+"source": "Fallujah"
+},
+{
+"answer": "Ghaziabad",
+"value": 11225,
+"source": "Ghaziabad"
+},
+{
+"answer": "Kamakura",
+"value": 11224,
+"source": "Kamakura"
+},
+{
+"answer": "Paphos",
+"value": 11123,
+"source": "Paphos"
+},
+{
+"answer": "Medan",
+"value": 8778,
+"source": "Medan"
+},
+{
+"answer": "Gaziantep",
+"value": 11063,
+"source": "Gaziantep"
+},
+{
+"answer": "Guilin",
+"value": 10067,
+"source": "Guilin"
+},
+{
+"answer": "Makati",
+"value": 11016,
+"source": "Makati"
+},
+{
+"answer": "Hampi",
+"value": 10997,
+"source": "Hampi"
+},
+{
+"answer": "Chiba",
+"value": 11294,
+"source": "Chiba_(city)"
+},
+{
+"answer": "Fuzhou",
+"value": 10888,
+"source": "Fuzhou"
+},
+{
+"answer": "Kanazawa",
+"value": 10751,
+"source": "Kanazawa"
+},
+{
+"answer": "Sidon",
+"value": 10881,
+"source": "Sidon"
+},
+{
+"answer": "Zamboanga",
+"value": 10877,
+"source": "Zamboanga_City"
+},
+{
+"answer": "Tiberias",
+"value": 10807,
+"source": "Tiberias"
+},
+{
+"answer": "Taichung",
+"value": 9124,
+"source": "Taichung"
+},
+{
+"answer": "Dongguan",
+"value": 10629,
+"source": "Dongguan"
+},
+{
+"answer": "Tirupati",
+"value": 10435,
+"source": "Tirupati"
+},
+{
+"answer": "Bodrum",
+"value": 10332,
+"source": "Bodrum"
+},
+{
+"answer": "Ludhiana",
+"value": 10322,
+"source": "Ludhiana"
+},
+{
+"answer": "Dammam",
+"value": 10282,
+"source": "Dammam"
+},
+{
+"answer": "Gyeongju",
+"value": 10220,
+"source": "Gyeongju"
+},
+{
+"answer": "Haridwar",
+"value": 10087,
+"source": "Haridwar"
+},
+{
+"answer": "Pokhara",
+"value": 10578,
+"source": "Pokhara"
+},
+{
+"answer": "Eilat",
+"value": 9968,
+"source": "Eilat"
+},
+{
+"answer": "Putrajaya",
+"value": 9956,
+"source": "Putrajaya"
+},
+{
+"answer": "Magadan",
+"value": 9880,
+"source": "Magadan"
+},
+{
+"answer": "Jammu",
+"value": 9877,
+"source": "Jammu"
+},
+{
+"answer": "Saitama",
+"value": 10083,
+"source": "Saitama_(city)"
+},
+{
+"answer": "Jalandhar",
+"value": 9799,
+"source": "Jalandhar"
+},
+{
+"answer": "Kagoshima",
+"value": 9713,
+"source": "Kagoshima"
+},
+{
+"answer": "Mathura",
+"value": 9617,
+"source": "Mathura"
+},
+{
+"answer": "Tainan",
+"value": 9600,
+"source": "Tainan"
+},
+{
+"answer": "Nashik",
+"value": 9562,
+"source": "Nashik"
+},
+{
+"answer": "Tripoli",
+"value": 9535,
+"source": "Tripoli,_Lebanon"
+},
+{
+"answer": "Kota Kinabalu",
+"value": 9489,
+"source": "Kota_Kinabalu"
+},
+{
+"answer": "Daejeon",
+"value": 9463,
+"source": "Daejeon"
+},
+{
+"answer": "Kuching",
+"value": 9435,
+"source": "Kuching"
+},
+{
+"answer": "Manali",
+"value": 9407,
+"source": "Manali,_Himachal_Pradesh"
+},
+{
+"answer": "Hohhot",
+"value": 9296,
+"source": "Hohhot"
+},
+{
+"answer": "Nagano",
+"value": 9269,
+"source": "Nagano_(city)"
+},
+{
+"answer": "Kayseri",
+"value": 9149,
+"source": "Kayseri"
+},
+{
+"answer": "Cagayan de Oro",
+"value": 9053,
+"source": "Cagayan_de_Oro"
+},
+{
+"answer": "Hefei",
+"value": 9050,
+"source": "Hefei"
+},
+{
+"answer": "Adana",
+"value": 8968,
+"source": "Adana"
+},
+{
+"answer": "Jaisalmer",
+"value": 8946,
+"source": "Jaisalmer"
+},
+{
+"answer": "Jinan",
+"value": 8846,
+"source": "Jinan"
+},
+{
+"answer": "Foshan",
+"value": 8788,
+"source": "Foshan"
+},
+{
+"answer": "Iloilo",
+"value": 8765,
+"source": "Iloilo_City"
+},
+{
+"answer": "Jayapura",
+"value": 8747,
+"source": "Jayapura"
+},
+{
+"answer": "Lanzhou",
+"value": 8741,
+"source": "Lanzhou"
+},
+{
+"answer": "Angeles",
+"value": 8689,
+"source": "Angeles_City"
+},
+{
+"answer": "Kumamoto",
+"value": 8667,
+"source": "Kumamoto"
+},
+{
+"answer": "Sialkot",
+"value": 8598,
+"source": "Sialkot"
+},
+{
+"answer": "Aqaba",
+"value": 8577,
+"source": "Aqaba"
+},
+{
+"answer": "Kutaisi",
+"value": 8541,
+"source": "Kutaisi"
+},
+{
+"answer": "Homs",
+"value": 8473,
+"source": "Homs"
+},
+{
+"answer": "Raqqa",
+"value": 8462,
+"source": "Raqqa"
+},
+{
+"answer": "Karbala",
+"value": 8377,
+"source": "Karbala"
+},
+{
+"answer": "Gangtok",
+"value": 8357,
+"source": "Gangtok"
+},
+{
+"answer": "Siliguri",
+"value": 8291,
+"source": "Siliguri"
+},
+{
+"answer": "Matsumoto",
+"value": 8242,
+"source": "Matsumoto,_Nagano"
+},
+{
+"answer": "Hoi An",
+"value": 6128,
+"source": "Hội_An_(city)"
+},
+{
+"answer": "Larnaca",
+"value": 8168,
+"source": "Larnaca"
+},
+{
+"answer": "Ulsan",
+"value": 8127,
+"source": "Ulsan"
+},
+{
+"answer": "Taiyuan",
+"value": 8101,
+"source": "Taiyuan"
+},
+{
+"answer": "Qom",
+"value": 8043,
+"source": "Qom"
+},
+{
+"answer": "Erzurum",
+"value": 8012,
+"source": "Erzurum"
+},
+{
+"answer": "Nha Trang",
+"value": 7936,
+"source": "Nha_Trang"
+},
+{
+"answer": "Cox's Bazar",
+"value": 7930,
+"source": "Cox's_Bazar"
+},
+{
+"answer": "Raipur",
+"value": 7888,
+"source": "Raipur"
+},
+{
+"answer": "Bandar Abbas",
+"value": 7859,
+"source": "Bandar_Abbas"
+},
+{
+"answer": "Quanzhou",
+"value": 7839,
+"source": "Quanzhou"
+},
+{
+"answer": "Sanya",
+"value": 7158,
+"source": "Sanya"
+},
+{
+"answer": "Wenzhou",
+"value": 7544,
+"source": "Wenzhou"
+},
+{
+"answer": "Niigata",
+"value": 7521,
+"source": "Niigata_(city)"
+},
+{
+"answer": "Gujranwala",
+"value": 7463,
+"source": "Gujranwala"
+},
+{
+"answer": "Da Lat",
+"value": 7445,
+"source": "Da_Lat"
+},
+{
+"answer": "Jalalabad",
+"value": 7373,
+"source": "Jalalabad"
+},
+{
+"answer": "Shijiazhuang",
+"value": 7346,
+"source": "Shijiazhuang"
+},
+{
+"answer": "Zhuhai",
+"value": 7322,
+"source": "Zhuhai"
+},
+{
+"answer": "Haiphong",
+"value": 7320,
+"source": "Haiphong"
+},
+{
+"answer": "Suwon",
+"value": 7300,
+"source": "Suwon"
+},
+{
+"answer": "Taguig",
+"value": 7288,
+"source": "Taguig"
+},
+{
+"answer": "Thane",
+"value": 7286,
+"source": "Thane"
+},
+{
+"answer": "Dunhuang",
+"value": 7222,
+"source": "Dunhuang"
+},
+{
+"answer": "Makassar",
+"value": 7207,
+"source": "Makassar"
+},
+{
+"answer": "Latakia",
+"value": 7154,
+"source": "Latakia"
+},
+{
+"answer": "Bacolod",
+"value": 7150,
+"source": "Bacolod"
+},
+{
+"answer": "Fujairah",
+"value": 7098,
+"source": "Fujairah"
+},
+{
+"answer": "Najaf",
+"value": 7096,
+"source": "Najaf"
+},
+{
+"answer": "Panaji",
+"value": 7052,
+"source": "Panaji"
+},
+{
+"answer": "Sylhet",
+"value": 7050,
+"source": "Sylhet"
+},
+{
+"answer": "Al Ain",
+"value": 7040,
+"source": "Al_Ain"
+},
+{
+"answer": "Bagan",
+"value": 6983,
+"source": "Bagan"
+},
+{
+"answer": "Ipoh",
+"value": 6909,
+"source": "Ipoh"
+},
+{
+"answer": "Khobar",
+"value": 6843,
+"source": "Khobar"
+},
+{
+"answer": "Khiva",
+"value": 7331,
+"source": "Khiva"
+},
+{
+"answer": "Xining",
+"value": 6806,
+"source": "Xining"
+},
+{
+"answer": "Hakodate",
+"value": 6722,
+"source": "Hakodate"
+},
+{
+"answer": "Okayama",
+"value": 6670,
+"source": "Okayama"
+},
+{
+"answer": "Sulaymaniyah",
+"value": 6670,
+"source": "Sulaymaniyah"
+},
+{
+"answer": "Wuxi",
+"value": 6660,
+"source": "Wuxi"
+},
+{
+"answer": "Tomsk",
+"value": 6587,
+"source": "Tomsk"
+},
+{
+"answer": "Kitakyushu",
+"value": 6577,
+"source": "Kitakyushu"
+},
+{
+"answer": "Mazar-i-Sharif",
+"value": 6543,
+"source": "Mazar-i-Sharif"
+},
+{
+"answer": "Jeonju",
+"value": 6507,
+"source": "Jeonju"
+},
+{
+"answer": "Ajmer",
+"value": 6507,
+"source": "Ajmer"
+},
+{
+"answer": "Haikou",
+"value": 6461,
+"source": "Haikou"
+},
+{
+"answer": "Hsinchu",
+"value": 6426,
+"source": "Hsinchu"
+},
+{
+"answer": "Nanning",
+"value": 6424,
+"source": "Nanning"
+},
+{
+"answer": "Shantou",
+"value": 6394,
+"source": "Shantou"
+},
+{
+"answer": "Palembang",
+"value": 6386,
+"source": "Palembang"
+},
+{
+"answer": "Ajman",
+"value": 6376,
+"source": "Ajman"
+},
+{
+"answer": "Shizuoka",
+"value": 6296,
+"source": "Shizuoka_(city)"
+},
+{
+"answer": "Gyumri",
+"value": 6240,
+"source": "Gyumri"
+},
+{
+"answer": "Taif",
+"value": 6222,
+"source": "Taif"
+},
+{
+"answer": "Kawasaki",
+"value": 6322,
+"source": "Kawasaki,_Kanagawa"
+},
+{
+"answer": "Lijiang",
+"value": 6182,
+"source": "Lijiang"
+},
+{
+"answer": "Ahvaz",
+"value": 6181,
+"source": "Ahvaz"
+},
+{
+"answer": "Gwadar",
+"value": 6138,
+"source": "Gwadar"
+},
+{
+"answer": "Tikrit",
+"value": 6137,
+"source": "Tikrit"
+},
+{
+"answer": "Jaffna",
+"value": 6496,
+"source": "Jaffna"
+},
+{
+"answer": "Jeju",
+"value": 5687,
+"source": "Jeju_City"
+},
+{
+"answer": "Pushkar",
+"value": 6114,
+"source": "Pushkar"
+},
+{
+"answer": "Banda Aceh",
+"value": 6091,
+"source": "Banda_Aceh"
+},
+{
+"answer": "Yiwu",
+"value": 6066,
+"source": "Yiwu"
+},
+{
+"answer": "Guiyang",
+"value": 6025,
+"source": "Guiyang"
+},
+{
+"answer": "Shymkent",
+"value": 6011,
+"source": "Shymkent"
+},
+{
+"answer": "Nanchang",
+"value": 5995,
+"source": "Nanchang"
+},
+{
+"answer": "Nikko",
+"value": 5587,
+"source": "Nikkō"
+},
+{
+"answer": "Sapa",
+"value": 5987,
+"source": "Sa_Pa"
+},
+{
+"answer": "Hakone",
+"value": 5714,
+"source": "Hakone"
+},
+{
+"answer": "Turpan",
+"value": 5848,
+"source": "Turpan"
+},
+{
+"answer": "Ayutthaya",
+"value": 5766,
+"source": "Phra_Nakhon_Si_Ayutthaya_(city)"
+},
+{
+"answer": "Pasay",
+"value": 5726,
+"source": "Pasay"
+},
+{
+"answer": "Imphal",
+"value": 5534,
+"source": "Imphal"
+},
+{
+"answer": "Dhahran",
+"value": 5509,
+"source": "Dhahran"
+},
+{
+"answer": "Anuradhapura",
+"value": 5478,
+"source": "Anuradhapura"
+},
+{
+"answer": "Andijan",
+"value": 5447,
+"source": "Andijan"
+},
+{
+"answer": "Salalah",
+"value": 5383,
+"source": "Salalah"
+},
+{
+"answer": "Dali",
+"value": 5381,
+"source": "Dali_City"
+},
+{
+"answer": "Rajkot",
+"value": 5366,
+"source": "Rajkot"
+},
+{
+"answer": "Zhongshan",
+"value": 5360,
+"source": "Zhongshan"
+},
+{
+"answer": "Pontianak",
+"value": 5292,
+"source": "Pontianak"
+},
+{
+"answer": "Tacloban",
+"value": 5285,
+"source": "Tacloban"
+},
+{
+"answer": "Sihanoukville",
+"value": 5279,
+"source": "Sihanoukville"
+},
+{
+"answer": "Semarang",
+"value": 5273,
+"source": "Semarang"
+},
+{
+"answer": "Ganja",
+"value": 5270,
+"source": "Ganja,_Azerbaijan"
+},
+{
+"answer": "Karaganda",
+"value": 5224,
+"source": "Karaganda"
+},
+{
+"answer": "Shigatse",
+"value": 5216,
+"source": "Shigatse"
+},
+{
+"answer": "Nakhon Ratchasima",
+"value": 5117,
+"source": "Nakhon_Ratchasima"
+},
+{
+"answer": "Yinchuan",
+"value": 5084,
+"source": "Yinchuan"
+},
+{
+"answer": "Keelung",
+"value": 5059,
+"source": "Keelung"
+},
+{
+"answer": "Yazd",
+"value": 5032,
+"source": "Yazd"
+},
+{
+"answer": "Chongjin",
+"value": 4986,
+"source": "Chongjin"
+},
+{
+"answer": "Trincomalee",
+"value": 4976,
+"source": "Trincomalee"
+},
+{
+"answer": "Kirkuk",
+"value": 4806,
+"source": "Kirkuk"
+},
+{
+"answer": "Khujand",
+"value": 4754,
+"source": "Khujand"
+},
+{
+"answer": "Ubud",
+"value": 4718,
+"source": "Ubud"
+},
+{
+"answer": "Wonsan",
+"value": 4706,
+"source": "Wonsan"
+},
+{
+"answer": "Takayama",
+"value": 4607,
+"source": "Takayama,_Gifu"
+},
+{
+"answer": "Tabuk",
+"value": 4596,
+"source": "Tabuk,_Saudi_Arabia"
+},
+{
+"answer": "Osh",
+"value": 4576,
+"source": "Osh"
+},
+{
+"answer": "Hat Yai",
+"value": 4541,
+"source": "Hat_Yai"
+},
+{
+"answer": "Aktau",
+"value": 4519,
+"source": "Aktau"
+},
+{
+"answer": "Can Tho",
+"value": 4500,
+"source": "Cần_Thơ"
+},
+{
+"answer": "Manado",
+"value": 4474,
+"source": "Manado"
+},
+{
+"answer": "Vigan",
+"value": 4456,
+"source": "Vigan"
+},
+{
+"answer": "Galle",
+"value": 4445,
+"source": "Galle"
+},
+{
+"answer": "Khulna",
+"value": 4415,
+"source": "Khulna"
+},
+{
+"answer": "Weihai",
+"value": 4324,
+"source": "Weihai"
+},
+{
+"answer": "Fergana",
+"value": 4139,
+"source": "Fergana"
+},
+{
+"answer": "Chiang Rai",
+"value": 4129,
+"source": "Chiang_Rai"
+},
+{
+"answer": "Datong",
+"value": 4050,
+"source": "Datong"
+},
+{
+"answer": "Krabi",
+"value": 4034,
+"source": "Krabi"
+},
+{
+"answer": "Changwon",
+"value": 4026,
+"source": "Changwon"
+},
+{
+"answer": "Solo",
+"value": 4010,
+"source": "Surakarta"
+},
+{
+"answer": "Yantai",
+"value": 3917,
+"source": "Yantai"
+},
+{
+"answer": "Hua Hin",
+"value": 3910,
+"source": "Hua_Hin_district"
+},
+{
+"answer": "Bogor",
+"value": 3866,
+"source": "Bogor"
+},
+{
+"answer": "Vung Tau",
+"value": 3812,
+"source": "Vũng_Tàu"
+},
+{
+"answer": "Kerman",
+"value": 3741,
+"source": "Kerman"
+},
+{
+"answer": "Rajshahi",
+"value": 3705,
+"source": "Rajshahi"
+},
+{
+"answer": "Taiz",
+"value": 3644,
+"source": "Taiz"
+},
+{
+"answer": "Puri",
+"value": 3556,
+"source": "Puri_(city)"
+},
+{
+"answer": "Pohang",
+"value": 3495,
+"source": "Pohang"
+},
+{
+"answer": "Himeji",
+"value": 3468,
+"source": "Himeji"
+},
+{
+"answer": "Mary",
+"value": 3432,
+"source": "Mary,_Turkmenistan"
+},
+{
+"answer": "Battambang",
+"value": 3316,
+"source": "Battambang"
+},
+{
+"answer": "Erdenet",
+"value": 3308,
+"source": "Erdenet"
+},
+{
+"answer": "Balikpapan",
+"value": 3233,
+"source": "Balikpapan"
+},
+{
+"answer": "Nusantara",
+"value": 3150,
+"source": "Nusantara_(city)"
+},
+{
+"answer": "Nukus",
+"value": 3118,
+"source": "Nukus"
+},
+{
+"answer": "Paro",
+"value": 3056,
+"source": "Paro,_Bhutan"
+},
+{
+"answer": "Malang",
+"value": 3045,
+"source": "Malang"
+},
+{
+"answer": "Tangshan",
+"value": 2965,
+"source": "Tangshan"
+},
+{
+"answer": "Baotou",
+"value": 2959,
+"source": "Baotou"
+},
+{
+"answer": "Karaj",
+"value": 2915,
+"source": "Karaj"
+},
+{
+"answer": "Mawlamyine",
+"value": 2911,
+"source": "Mawlamyine"
+},
+{
+"answer": "Sukhothai",
+"value": 2892,
+"source": "Sukhothai_(city)"
+},
+{
+"answer": "Padang",
+"value": 2857,
+"source": "Padang"
+},
+{
+"answer": "Udon Thani",
+"value": 2650,
+"source": "Udon_Thani"
+},
+{
+"answer": "Bhaktapur",
+"value": 2552,
+"source": "Bhaktapur"
+},
+{
+"answer": "Khajuraho",
+"value": 2499,
+"source": "Khajuraho"
+},
+{
+"answer": "Hodeidah",
+"value": 2366,
+"source": "Hodeidah"
+},
+{
+"answer": "Hualien",
+"value": 2336,
+"source": "Hualien_City"
+},
+{
+"answer": "Mukalla",
+"value": 2310,
+"source": "Mukalla"
+},
+{
+"answer": "Negombo",
+"value": 2109,
+"source": "Negombo"
+},
+{
+"answer": "Namangan",
+"value": 1985,
+"source": "Namangan"
+},
+{
+"answer": "Zibo",
+"value": 1806,
+"source": "Zibo"
+},
+{
+"answer": "Nizwa",
+"value": 1769,
+"source": "Nizwa"
+},
+{
+"answer": "Pakse",
+"value": 1363,
+"source": "Pakse"
+},
+{
+"answer": "Ha Long",
+"value": 1138,
+"source": "Hạ_Long"
+},
+{
+"answer": "Savannakhet",
+"value": 1114,
+"source": "Kaysone_Phomvihane_(city)"
+}
+]
+}

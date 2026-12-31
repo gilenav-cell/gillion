@@ -1,0 +1,526 @@
+{
+"question": "Name a movie starring Will Ferrell or Jim Carrey",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Truman Show",
+"value": 110475,
+"source": "The_Truman_Show"
+},
+{
+"answer": "Dumb and Dumber",
+"value": 48116,
+"source": "Dumb_and_Dumber"
+},
+{
+"answer": "The Mask",
+"value": 47385,
+"source": "The_Mask_(1994_film)"
+},
+{
+"answer": "Ace Ventura: Pet Detective",
+"value": 35206,
+"source": "Ace_Ventura:_Pet_Detective"
+},
+{
+"answer": "Old School",
+"value": 40799,
+"source": "Old_School_(2003_film)"
+},
+{
+"answer": "Eternal Sunshine of the Spotless Mind",
+"value": 90664,
+"source": "Eternal_Sunshine_of_the_Spotless_Mind"
+},
+{
+"answer": "How the Grinch Stole Christmas",
+"value": 33916,
+"source": "How_the_Grinch_Stole_Christmas_(2000_film)"
+},
+{
+"answer": "Talladega Nights",
+"value": 32248,
+"source": "Talladega_Nights:_The_Ballad_of_Ricky_Bobby"
+},
+{
+"answer": "Step Brothers",
+"value": 30198,
+"source": "Step_Brothers_(film)"
+},
+{
+"answer": "Anchorman",
+"value": 29003,
+"source": "Anchorman:_The_Legend_of_Ron_Burgundy"
+},
+{
+"answer": "Elf",
+"value": 26702,
+"source": "Elf_(film)"
+},
+{
+"answer": "The Other Guys",
+"value": 33246,
+"source": "The_Other_Guys"
+},
+{
+"answer": "Batman Forever",
+"value": 68880,
+"source": "Batman_Forever"
+},
+{
+"answer": "Barbie",
+"value": 100694,
+"source": "Barbie_(film)"
+},
+{
+"answer": "Bruce Almighty",
+"value": 29550,
+"source": "Bruce_Almighty"
+},
+{
+"answer": "Sonic the Hedgehog",
+"value": 38794,
+"source": "Sonic_the_Hedgehog_(film)"
+},
+{
+"answer": "Zoolander",
+"value": 40126,
+"source": "Zoolander"
+},
+{
+"answer": "Liar Liar",
+"value": 25475,
+"source": "Liar_Liar"
+},
+{
+"answer": "Megamind",
+"value": 33230,
+"source": "Megamind"
+},
+{
+"answer": "The Lego Movie",
+"value": 39299,
+"source": "The_Lego_Movie"
+},
+{
+"answer": "The Cable Guy",
+"value": 27513,
+"source": "The_Cable_Guy"
+},
+{
+"answer": "A Series of Unfortunate Events",
+"value": 31105,
+"source": "Lemony_Snicket's_A_Series_of_Unfortunate_Events"
+},
+{
+"answer": "Me, Myself & Irene",
+"value": 22493,
+"source": "Me,_Myself_&_Irene"
+},
+{
+"answer": "Anchorman 2",
+"value": 18117,
+"source": "Anchorman_2:_The_Legend_Continues"
+},
+{
+"answer": "Sonic the Hedgehog 3",
+"value": 61029,
+"source": "Sonic_the_Hedgehog_3_(film)"
+},
+{
+"answer": "Yes Man",
+"value": 19720,
+"source": "Yes_Man_(film)"
+},
+{
+"answer": "Wedding Crashers",
+"value": 28131,
+"source": "Wedding_Crashers"
+},
+{
+"answer": "Austin Powers",
+"value": 60827,
+"source": "Austin_Powers"
+},
+{
+"answer": "Daddy's Home",
+"value": 16307,
+"source": "Daddy's_Home_(film)"
+},
+{
+"answer": "Horton Hears a Who",
+"value": 21257,
+"source": "Horton_Hears_a_Who!_(film)"
+},
+{
+"answer": "Dumb and Dumber To",
+"value": 17918,
+"source": "Dumb_and_Dumber_To"
+},
+{
+"answer": "The Lego Movie 2: The Second Part",
+"value": 23377,
+"source": "The_Lego_Movie_2:_The_Second_Part"
+},
+{
+"answer": "Man on the Moon",
+"value": 21199,
+"source": "Man_on_the_Moon_(film)"
+},
+{
+"answer": "Holmes & Watson",
+"value": 23407,
+"source": "Holmes_&_Watson"
+},
+{
+"answer": "Ace Ventura: When Nature Calls",
+"value": 15155,
+"source": "Ace_Ventura:_When_Nature_Calls"
+},
+{
+"answer": "Stranger Than Fiction",
+"value": 16792,
+"source": "Stranger_than_Fiction_(2006_film)"
+},
+{
+"answer": "Blades of Glory",
+"value": 12473,
+"source": "Blades_of_Glory"
+},
+{
+"answer": "A Night at the Roxbury",
+"value": 16827,
+"source": "A_Night_at_the_Roxbury"
+},
+{
+"answer": "Sonic the Hedgehog 2",
+"value": 25351,
+"source": "Sonic_the_Hedgehog_2_(film)"
+},
+{
+"answer": "Despicable Me 4",
+"value": 62541,
+"source": "Despicable_Me_4"
+},
+{
+"answer": "The Campaign",
+"value": 14924,
+"source": "The_Campaign_(film)"
+},
+{
+"answer": "The Producers",
+"value": 31446,
+"source": "The_Producers_(1967_film)"
+},
+{
+"answer": "Eurovision Song Contest: The Story of Fire Saga",
+"value": 19069,
+"source": "Eurovision_Song_Contest:_The_Story_of_Fire_Saga"
+},
+{
+"answer": "A Christmas Carol",
+"value": 16828,
+"source": "A_Christmas_Carol_(2009_film)"
+},
+{
+"answer": "The Number 23",
+"value": 16378,
+"source": "The_Number_23"
+},
+{
+"answer": "Get Hard",
+"value": 14176,
+"source": "Get_Hard"
+},
+{
+"answer": "Fun with Dick and Jane",
+"value": 15408,
+"source": "Fun_with_Dick_and_Jane_(2005_film)"
+},
+{
+"answer": "Austin Powers: The Spy Who Shagged Me",
+"value": 30428,
+"source": "Austin_Powers:_The_Spy_Who_Shagged_Me"
+},
+{
+"answer": "Semi-Pro",
+"value": 7810,
+"source": "Semi-Pro"
+},
+{
+"answer": "I Love You Phillip Morris",
+"value": 19594,
+"source": "I_Love_You_Phillip_Morris"
+},
+{
+"answer": "Kicking & Screaming",
+"value": 8097,
+"source": "Kicking_&_Screaming_(2005_film)"
+},
+{
+"answer": "Daddy's Home 2",
+"value": 14259,
+"source": "Daddy's_Home_2"
+},
+{
+"answer": "Kick-Ass 2",
+"value": 16672,
+"source": "Kick-Ass_2_(film)"
+},
+{
+"answer": "Land of the Lost",
+"value": 11937,
+"source": "Land_of_the_Lost_(film)"
+},
+{
+"answer": "Spirited",
+"value": 12579,
+"source": "Spirited_(film)"
+},
+{
+"answer": "Mr. Popper's Penguins",
+"value": 8365,
+"source": "Mr._Popper's_Penguins_(film)"
+},
+{
+"answer": "Bewitched",
+"value": 11663,
+"source": "Bewitched_(2005_film)"
+},
+{
+"answer": "The Internship",
+"value": 18641,
+"source": "The_Internship"
+},
+{
+"answer": "The Majestic",
+"value": 14155,
+"source": "The_Majestic_(film)"
+},
+{
+"answer": "Peggy Sue Got Married",
+"value": 20326,
+"source": "Peggy_Sue_Got_Married"
+},
+{
+"answer": "You're Cordially Invited",
+"value": 18044,
+"source": "You're_Cordially_Invited"
+},
+{
+"answer": "Jay and Silent Bob Strike Back",
+"value": 14204,
+"source": "Jay_and_Silent_Bob_Strike_Back"
+},
+{
+"answer": "Zoolander 2",
+"value": 15677,
+"source": "Zoolander_2"
+},
+{
+"answer": "The Incredible Burt Wonderstone",
+"value": 11389,
+"source": "The_Incredible_Burt_Wonderstone"
+},
+{
+"answer": "Starsky & Hutch",
+"value": 13789,
+"source": "Starsky_&_Hutch_(film)"
+},
+{
+"answer": "The House",
+"value": 7581,
+"source": "The_House_(2017_film)"
+},
+{
+"answer": "Curious George",
+"value": 12755,
+"source": "Curious_George_(film)"
+},
+{
+"answer": "Earth Girls Are Easy",
+"value": 10360,
+"source": "Earth_Girls_Are_Easy"
+},
+{
+"answer": "Simon Birch",
+"value": 15896,
+"source": "Simon_Birch"
+},
+{
+"answer": "Everything Must Go",
+"value": 5783,
+"source": "Everything_Must_Go_(film)"
+},
+{
+"answer": "Once Bitten",
+"value": 7101,
+"source": "Once_Bitten_(1985_film)"
+},
+{
+"answer": "Strays",
+"value": 13235,
+"source": "Strays_(2023_film)"
+},
+{
+"answer": "Dick",
+"value": 9295,
+"source": "Dick_(film)"
+},
+{
+"answer": "Superstar",
+"value": 5303,
+"source": "Superstar_(1999_film)"
+},
+{
+"answer": "The Dead Pool",
+"value": 16292,
+"source": "The_Dead_Pool"
+},
+{
+"answer": "The Ladies Man",
+"value": 5227,
+"source": "The_Ladies_Man_(2000_film)"
+},
+{
+"answer": "Casa de Mi Padre",
+"value": 2732,
+"source": "Casa_de_mi_padre"
+},
+{
+"answer": "Downhill",
+"value": 8405,
+"source": "Downhill_(2020_film)"
+},
+{
+"answer": "The Bad Batch",
+"value": 14571,
+"source": "The_Bad_Batch_(film)"
+},
+{
+"answer": "Will & Harper",
+"value": 10519,
+"source": "Will_&_Harper"
+},
+{
+"answer": "Quiz Lady",
+"value": 7124,
+"source": "Quiz_Lady"
+},
+{
+"answer": "Tim and Eric's Billion Dollar Movie",
+"value": 5044,
+"source": "Tim_and_Eric's_Billion_Dollar_Movie"
+},
+{
+"answer": "Melinda and Melinda",
+"value": 3805,
+"source": "Melinda_and_Melinda"
+},
+{
+"answer": "Drowning Mona",
+"value": 3946,
+"source": "Drowning_Mona"
+},
+{
+"answer": "Dark Crimes",
+"value": 6384,
+"source": "Dark_Crimes"
+},
+{
+"answer": "The Wendell Baker Story",
+"value": 3043,
+"source": "The_Wendell_Baker_Story"
+},
+{
+"answer": "Between Two Ferns: The Movie",
+"value": 6274,
+"source": "Between_Two_Ferns:_The_Movie"
+},
+{
+"answer": "Winter Passing",
+"value": 1239,
+"source": "Winter_Passing"
+},
+{
+"answer": "Zeroville",
+"value": 4895,
+"source": "Zeroville_(film)"
+},
+{
+"answer": "Boat Trip",
+"value": 4483,
+"source": "Boat_Trip_(film)"
+},
+{
+"answer": "The Goods: Live Hard, Sell Hard",
+"value": 3856,
+"source": "The_Goods:_Live_Hard,_Sell_Hard"
+},
+{
+"answer": "Pink Cadillac",
+"value": 4607,
+"source": "Pink_Cadillac_(film)"
+},
+{
+"answer": "Doing Time on Maple Drive",
+"value": 1755,
+"source": "Doing_Time_on_Maple_Drive"
+},
+{
+"answer": "A Deadly Adoption",
+"value": 2012,
+"source": "A_Deadly_Adoption"
+},
+{
+"answer": "The Thin Pink Line",
+"value": 2191,
+"source": "The_Thin_Pink_Line"
+},
+{
+"answer": "The Suburbans",
+"value": 1722,
+"source": "The_Suburbans"
+},
+{
+"answer": "High Strung",
+"value": 3134,
+"source": "High_Strung_(2016_film)"
+},
+{
+"answer": "Jim & Andy: The Great Beyond",
+"value": 2663,
+"source": "Jim_&_Andy:_The_Great_Beyond"
+},
+{
+"answer": "Finders Keepers",
+"value": 2130,
+"source": "Finders_Keepers_(1984_film)"
+},
+{
+"answer": "Under the Sea 3D",
+"value": 2806,
+"source": "Under_the_Sea"
+},
+{
+"answer": "Men Seeking Women",
+"value": 720,
+"source": "Men_Seeking_Women"
+},
+{
+"answer": "Copper Mountain",
+"value": 1128,
+"source": "Copper_Mountain_(film)"
+},
+{
+"answer": "All in Good Taste",
+"value": 1067,
+"source": "All_in_Good_Taste"
+},
+{
+"answer": "Rubberface",
+"value": 661,
+"source": "Rubberface"
+}
+]
+}

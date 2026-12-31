@@ -1,0 +1,2976 @@
+{
+"question": "Name a city or town in California",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Los Angeles",
+"value": 218958,
+"source": "Los_Angeles"
+},
+{
+"answer": "San Francisco",
+"value": 121146,
+"source": "San_Francisco"
+},
+{
+"answer": "San Diego",
+"value": 79595,
+"source": "San_Diego"
+},
+{
+"answer": "Sacramento",
+"value": 52813,
+"source": "Sacramento,_California"
+},
+{
+"answer": "Hollywood",
+"value": 46894,
+"source": "Hollywood,_Los_Angeles"
+},
+{
+"answer": "San Jose",
+"value": 45920,
+"source": "San_Jose,_California"
+},
+{
+"answer": "Oakland",
+"value": 43712,
+"source": "Oakland,_California"
+},
+{
+"answer": "Beverly Hills",
+"value": 34748,
+"source": "Beverly_Hills,_California"
+},
+{
+"answer": "Santa Monica",
+"value": 35587,
+"source": "Santa_Monica,_California"
+},
+{
+"answer": "Malibu",
+"value": 25853,
+"source": "Malibu,_California"
+},
+{
+"answer": "Long Beach",
+"value": 29970,
+"source": "Long_Beach,_California"
+},
+{
+"answer": "Anaheim",
+"value": 26856,
+"source": "Anaheim,_California"
+},
+{
+"answer": "Palm Springs",
+"value": 31073,
+"source": "Palm_Springs,_California"
+},
+{
+"answer": "Fresno",
+"value": 26756,
+"source": "Fresno,_California"
+},
+{
+"answer": "Pasadena",
+"value": 30395,
+"source": "Pasadena,_California"
+},
+{
+"answer": "Compton",
+"value": 27860,
+"source": "Compton,_California"
+},
+{
+"answer": "Santa Barbara",
+"value": 25521,
+"source": "Santa_Barbara,_California"
+},
+{
+"answer": "Bakersfield",
+"value": 27101,
+"source": "Bakersfield,_California"
+},
+{
+"answer": "Burbank",
+"value": 26418,
+"source": "Burbank,_California"
+},
+{
+"answer": "Berkeley",
+"value": 20082,
+"source": "Berkeley,_California"
+},
+{
+"answer": "Palo Alto",
+"value": 50519,
+"source": "Palo_Alto,_California"
+},
+{
+"answer": "Irvine",
+"value": 24472,
+"source": "Irvine,_California"
+},
+{
+"answer": "Monterey",
+"value": 20342,
+"source": "Monterey,_California"
+},
+{
+"answer": "Riverside",
+"value": 20674,
+"source": "Riverside,_California"
+},
+{
+"answer": "Santa Cruz",
+"value": 18193,
+"source": "Santa_Cruz,_California"
+},
+{
+"answer": "Stockton",
+"value": 19155,
+"source": "Stockton,_California"
+},
+{
+"answer": "San Bernardino",
+"value": 19551,
+"source": "San_Bernardino,_California"
+},
+{
+"answer": "Carmel",
+"value": 24342,
+"source": "Carmel-by-the-Sea,_California"
+},
+{
+"answer": "Inglewood",
+"value": 23921,
+"source": "Inglewood,_California"
+},
+{
+"answer": "Newport Beach",
+"value": 15730,
+"source": "Newport_Beach,_California"
+},
+{
+"answer": "Santa Clara",
+"value": 20656,
+"source": "Santa_Clara,_California"
+},
+{
+"answer": "Venice",
+"value": 15770,
+"source": "Venice,_Los_Angeles"
+},
+{
+"answer": "Lake Tahoe",
+"value": 45029,
+"source": "Lake_Tahoe"
+},
+{
+"answer": "Cupertino",
+"value": 18475,
+"source": "Cupertino,_California"
+},
+{
+"answer": "Mountain View",
+"value": 15776,
+"source": "Mountain_View,_California"
+},
+{
+"answer": "Huntington Beach",
+"value": 13347,
+"source": "Huntington_Beach,_California"
+},
+{
+"answer": "Glendale",
+"value": 19072,
+"source": "Glendale,_California"
+},
+{
+"answer": "Calabasas",
+"value": 17443,
+"source": "Calabasas,_California"
+},
+{
+"answer": "Modesto",
+"value": 14775,
+"source": "Modesto,_California"
+},
+{
+"answer": "La Jolla",
+"value": 13614,
+"source": "La_Jolla"
+},
+{
+"answer": "Big Sur",
+"value": 31640,
+"source": "Big_Sur"
+},
+{
+"answer": "Santa Ana",
+"value": 13390,
+"source": "Santa_Ana,_California"
+},
+{
+"answer": "Carlsbad",
+"value": 11519,
+"source": "Carlsbad,_California"
+},
+{
+"answer": "Laguna Beach",
+"value": 9085,
+"source": "Laguna_Beach,_California"
+},
+{
+"answer": "Napa",
+"value": 6913,
+"source": "Napa,_California"
+},
+{
+"answer": "Oceanside",
+"value": 10400,
+"source": "Oceanside,_California"
+},
+{
+"answer": "Temecula",
+"value": 14706,
+"source": "Temecula,_California"
+},
+{
+"answer": "Torrance",
+"value": 13321,
+"source": "Torrance,_California"
+},
+{
+"answer": "San Luis Obispo",
+"value": 16974,
+"source": "San_Luis_Obispo,_California"
+},
+{
+"answer": "Eureka",
+"value": 14588,
+"source": "Eureka,_California"
+},
+{
+"answer": "Ontario",
+"value": 11892,
+"source": "Ontario,_California"
+},
+{
+"answer": "Ojai",
+"value": 23446,
+"source": "Ojai,_California"
+},
+{
+"answer": "Santa Rosa",
+"value": 13296,
+"source": "Santa_Rosa,_California"
+},
+{
+"answer": "Redding",
+"value": 12328,
+"source": "Redding,_California"
+},
+{
+"answer": "Thousand Oaks",
+"value": 15657,
+"source": "Thousand_Oaks,_California"
+},
+{
+"answer": "Culver City",
+"value": 17979,
+"source": "Culver_City,_California"
+},
+{
+"answer": "Pomona",
+"value": 9203,
+"source": "Pomona,_California"
+},
+{
+"answer": "Chula Vista",
+"value": 9692,
+"source": "Chula_Vista,_California"
+},
+{
+"answer": "Oxnard",
+"value": 10747,
+"source": "Oxnard,_California"
+},
+{
+"answer": "Santa Clarita",
+"value": 13540,
+"source": "Santa_Clarita,_California"
+},
+{
+"answer": "Solvang",
+"value": 10947,
+"source": "Solvang,_California"
+},
+{
+"answer": "West Hollywood",
+"value": 12694,
+"source": "West_Hollywood,_California"
+},
+{
+"answer": "Ventura",
+"value": 10158,
+"source": "Ventura,_California"
+},
+{
+"answer": "Simi Valley",
+"value": 9343,
+"source": "Simi_Valley,_California"
+},
+{
+"answer": "Salinas",
+"value": 14481,
+"source": "Salinas,_California"
+},
+{
+"answer": "Sonoma",
+"value": 6057,
+"source": "Sonoma,_California"
+},
+{
+"answer": "Big Bear",
+"value": 7800,
+"source": "Big_Bear_Lake,_California"
+},
+{
+"answer": "Lancaster",
+"value": 9912,
+"source": "Lancaster,_California"
+},
+{
+"answer": "Fremont",
+"value": 13514,
+"source": "Fremont,_California"
+},
+{
+"answer": "Vallejo",
+"value": 11980,
+"source": "Vallejo,_California"
+},
+{
+"answer": "Manhattan Beach",
+"value": 8370,
+"source": "Manhattan_Beach,_California"
+},
+{
+"answer": "Sausalito",
+"value": 10755,
+"source": "Sausalito,_California"
+},
+{
+"answer": "Palm Desert",
+"value": 9844,
+"source": "Palm_Desert,_California"
+},
+{
+"answer": "Barstow",
+"value": 9532,
+"source": "Barstow,_California"
+},
+{
+"answer": "Chico",
+"value": 11360,
+"source": "Chico,_California"
+},
+{
+"answer": "Palmdale",
+"value": 8704,
+"source": "Palmdale,_California"
+},
+{
+"answer": "Redondo Beach",
+"value": 7573,
+"source": "Redondo_Beach,_California"
+},
+{
+"answer": "Escondido",
+"value": 6013,
+"source": "Escondido,_California"
+},
+{
+"answer": "Visalia",
+"value": 16658,
+"source": "Visalia,_California"
+},
+{
+"answer": "Menlo Park",
+"value": 13393,
+"source": "Menlo_Park,_California"
+},
+{
+"answer": "Mammoth Lakes",
+"value": 6668,
+"source": "Mammoth_Lakes,_California"
+},
+{
+"answer": "Victorville",
+"value": 8602,
+"source": "Victorville,_California"
+},
+{
+"answer": "Pismo Beach",
+"value": 6288,
+"source": "Pismo_Beach,_California"
+},
+{
+"answer": "San Mateo",
+"value": 12153,
+"source": "San_Mateo,_California"
+},
+{
+"answer": "Sunnyvale",
+"value": 12524,
+"source": "Sunnyvale,_California"
+},
+{
+"answer": "Davis",
+"value": 9197,
+"source": "Davis,_California"
+},
+{
+"answer": "Walnut Creek",
+"value": 10410,
+"source": "Walnut_Creek,_California"
+},
+{
+"answer": "Hayward",
+"value": 9208,
+"source": "Hayward,_California"
+},
+{
+"answer": "Fontana",
+"value": 12875,
+"source": "Fontana,_California"
+},
+{
+"answer": "Rancho Cucamonga",
+"value": 12478,
+"source": "Rancho_Cucamonga,_California"
+},
+{
+"answer": "San Rafael",
+"value": 7813,
+"source": "San_Rafael,_California"
+},
+{
+"answer": "Redwood City",
+"value": 9023,
+"source": "Redwood_City,_California"
+},
+{
+"answer": "Concord",
+"value": 8582,
+"source": "Concord,_California"
+},
+{
+"answer": "Richmond",
+"value": 7994,
+"source": "Richmond,_California"
+},
+{
+"answer": "Daly City",
+"value": 8404,
+"source": "Daly_City,_California"
+},
+{
+"answer": "Murrieta",
+"value": 10256,
+"source": "Murrieta,_California"
+},
+{
+"answer": "Hermosa Beach",
+"value": 5623,
+"source": "Hermosa_Beach,_California"
+},
+{
+"answer": "Corona",
+"value": 8866,
+"source": "Corona,_California"
+},
+{
+"answer": "Fullerton",
+"value": 8839,
+"source": "Fullerton,_California"
+},
+{
+"answer": "Pleasanton",
+"value": 7040,
+"source": "Pleasanton,_California"
+},
+{
+"answer": "Costa Mesa",
+"value": 8610,
+"source": "Costa_Mesa,_California"
+},
+{
+"answer": "Livermore",
+"value": 7044,
+"source": "Livermore,_California"
+},
+{
+"answer": "Coachella",
+"value": 3651,
+"source": "Coachella,_California"
+},
+{
+"answer": "Roseville",
+"value": 7254,
+"source": "Roseville,_California"
+},
+{
+"answer": "Downey",
+"value": 10318,
+"source": "Downey,_California"
+},
+{
+"answer": "Petaluma",
+"value": 10317,
+"source": "Petaluma,_California"
+},
+{
+"answer": "Garden Grove",
+"value": 7807,
+"source": "Garden_Grove,_California"
+},
+{
+"answer": "El Segundo",
+"value": 9772,
+"source": "El_Segundo,_California"
+},
+{
+"answer": "Whittier",
+"value": 9123,
+"source": "Whittier,_California"
+},
+{
+"answer": "Half Moon Bay",
+"value": 5085,
+"source": "Half_Moon_Bay,_California"
+},
+{
+"answer": "Crescent City",
+"value": 10672,
+"source": "Crescent_City,_California"
+},
+{
+"answer": "Gilroy",
+"value": 4583,
+"source": "Gilroy,_California"
+},
+{
+"answer": "Merced",
+"value": 5943,
+"source": "Merced,_California"
+},
+{
+"answer": "Mission Viejo",
+"value": 6918,
+"source": "Mission_Viejo,_California"
+},
+{
+"answer": "Coronado",
+"value": 7582,
+"source": "Coronado,_California"
+},
+{
+"answer": "Encinitas",
+"value": 7127,
+"source": "Encinitas,_California"
+},
+{
+"answer": "San Clemente",
+"value": 6579,
+"source": "San_Clemente,_California"
+},
+{
+"answer": "Dana Point",
+"value": 6480,
+"source": "Dana_Point,_California"
+},
+{
+"answer": "San Juan Capistrano",
+"value": 6231,
+"source": "San_Juan_Capistrano,_California"
+},
+{
+"answer": "Orange",
+"value": 5900,
+"source": "Orange,_California"
+},
+{
+"answer": "Folsom",
+"value": 5080,
+"source": "Folsom,_California"
+},
+{
+"answer": "Slab City",
+"value": 22702,
+"source": "Slab_City,_California"
+},
+{
+"answer": "Mendocino",
+"value": 6314,
+"source": "Mendocino,_California"
+},
+{
+"answer": "Moreno Valley",
+"value": 4693,
+"source": "Moreno_Valley,_California"
+},
+{
+"answer": "Avalon",
+"value": 8895,
+"source": "Avalon,_California"
+},
+{
+"answer": "Paso Robles",
+"value": 6905,
+"source": "Paso_Robles,_California"
+},
+{
+"answer": "Montecito",
+"value": 14836,
+"source": "Montecito,_California"
+},
+{
+"answer": "Sherman Oaks",
+"value": 16542,
+"source": "Sherman_Oaks,_Los_Angeles"
+},
+{
+"answer": "Encino",
+"value": 15191,
+"source": "Encino,_Los_Angeles"
+},
+{
+"answer": "Atherton",
+"value": 13632,
+"source": "Atherton,_California"
+},
+{
+"answer": "El Cajon",
+"value": 5447,
+"source": "El_Cajon,_California"
+},
+{
+"answer": "Twentynine Palms",
+"value": 7824,
+"source": "Twentynine_Palms,_California"
+},
+{
+"answer": "Bishop",
+"value": 6688,
+"source": "Bishop,_California"
+},
+{
+"answer": "Santa Maria",
+"value": 6620,
+"source": "Santa_Maria,_California"
+},
+{
+"answer": "Van Nuys",
+"value": 14189,
+"source": "Van_Nuys"
+},
+{
+"answer": "Truckee",
+"value": 6664,
+"source": "Truckee,_California"
+},
+{
+"answer": "Alameda",
+"value": 9123,
+"source": "Alameda,_California"
+},
+{
+"answer": "Silver Lake",
+"value": 12562,
+"source": "Silver_Lake,_Los_Angeles"
+},
+{
+"answer": "Rancho Mirage",
+"value": 12220,
+"source": "Rancho_Mirage,_California"
+},
+{
+"answer": "Del Mar",
+"value": 4953,
+"source": "Del_Mar,_California"
+},
+{
+"answer": "El Centro",
+"value": 7239,
+"source": "El_Centro,_California"
+},
+{
+"answer": "Los Gatos",
+"value": 8932,
+"source": "Los_Gatos,_California"
+},
+{
+"answer": "Zzyzx",
+"value": 11103,
+"source": "Zzyzx,_California"
+},
+{
+"answer": "Arcata",
+"value": 5632,
+"source": "Arcata,_California"
+},
+{
+"answer": "Agoura Hills",
+"value": 11046,
+"source": "Agoura_Hills,_California"
+},
+{
+"answer": "Topanga",
+"value": 10525,
+"source": "Topanga,_California"
+},
+{
+"answer": "Tiburon",
+"value": 5577,
+"source": "Tiburon,_California"
+},
+{
+"answer": "Hawthorne",
+"value": 10221,
+"source": "Hawthorne,_California"
+},
+{
+"answer": "Tracy",
+"value": 6931,
+"source": "Tracy,_California"
+},
+{
+"answer": "Marina del Rey",
+"value": 9798,
+"source": "Marina_del_Rey,_California"
+},
+{
+"answer": "Grass Valley",
+"value": 5792,
+"source": "Grass_Valley,_California"
+},
+{
+"answer": "Lompoc",
+"value": 5409,
+"source": "Lompoc,_California"
+},
+{
+"answer": "Hidden Hills",
+"value": 8757,
+"source": "Hidden_Hills,_California"
+},
+{
+"answer": "Morro Bay",
+"value": 7895,
+"source": "Morro_Bay,_California"
+},
+{
+"answer": "California City",
+"value": 8356,
+"source": "California_City,_California"
+},
+{
+"answer": "San Bruno",
+"value": 8300,
+"source": "San_Bruno,_California"
+},
+{
+"answer": "Needles",
+"value": 5802,
+"source": "Needles,_California"
+},
+{
+"answer": "Altadena",
+"value": 8259,
+"source": "Altadena,_California"
+},
+{
+"answer": "Ukiah",
+"value": 7914,
+"source": "Ukiah,_California"
+},
+{
+"answer": "Vacaville",
+"value": 6226,
+"source": "Vacaville,_California"
+},
+{
+"answer": "Furnace Creek",
+"value": 7877,
+"source": "Furnace_Creek,_California"
+},
+{
+"answer": "Healdsburg",
+"value": 4161,
+"source": "Healdsburg,_California"
+},
+{
+"answer": "Arcadia",
+"value": 7630,
+"source": "Arcadia,_California"
+},
+{
+"answer": "Yorba Linda",
+"value": 8320,
+"source": "Yorba_Linda,_California"
+},
+{
+"answer": "La Cañada Flintridge",
+"value": 7601,
+"source": "La_Cañada_Flintridge,_California"
+},
+{
+"answer": "Antioch",
+"value": 6147,
+"source": "Antioch,_California"
+},
+{
+"answer": "Weed",
+"value": 5430,
+"source": "Weed,_California"
+},
+{
+"answer": "Mill Valley",
+"value": 7569,
+"source": "Mill_Valley,_California"
+},
+{
+"answer": "Carson",
+"value": 7555,
+"source": "Carson,_California"
+},
+{
+"answer": "Joshua Tree",
+"value": 5576,
+"source": "Joshua_Tree,_California"
+},
+{
+"answer": "Pacifica",
+"value": 4420,
+"source": "Pacifica,_California"
+},
+{
+"answer": "Westlake Village",
+"value": 7551,
+"source": "Westlake_Village,_California"
+},
+{
+"answer": "Fairfield",
+"value": 5880,
+"source": "Fairfield,_California"
+},
+{
+"answer": "Claremont",
+"value": 7433,
+"source": "Claremont,_California"
+},
+{
+"answer": "Nevada City",
+"value": 5069,
+"source": "Nevada_City,_California"
+},
+{
+"answer": "Yuba City",
+"value": 5779,
+"source": "Yuba_City,_California"
+},
+{
+"answer": "Elk Grove",
+"value": 5624,
+"source": "Elk_Grove,_California"
+},
+{
+"answer": "Fort Bragg",
+"value": 7170,
+"source": "Fort_Bragg,_California"
+},
+{
+"answer": "Placerville",
+"value": 4584,
+"source": "Placerville,_California"
+},
+{
+"answer": "Camarillo",
+"value": 6812,
+"source": "Camarillo,_California"
+},
+{
+"answer": "Santa Ynez",
+"value": 6343,
+"source": "Santa_Ynez,_California"
+},
+{
+"answer": "San Marino",
+"value": 6626,
+"source": "San_Marino,_California"
+},
+{
+"answer": "El Cerrito",
+"value": 6521,
+"source": "El_Cerrito,_California"
+},
+{
+"answer": "Auburn",
+"value": 4371,
+"source": "Auburn,_California"
+},
+{
+"answer": "Poway",
+"value": 7638,
+"source": "Poway,_California"
+},
+{
+"answer": "Dublin",
+"value": 6271,
+"source": "Dublin,_California"
+},
+{
+"answer": "Pebble Beach",
+"value": 6187,
+"source": "Pebble_Beach,_California"
+},
+{
+"answer": "La Quinta",
+"value": 6156,
+"source": "La_Quinta,_California"
+},
+{
+"answer": "Westminster",
+"value": 6150,
+"source": "Westminster,_California"
+},
+{
+"answer": "Loma Linda",
+"value": 6117,
+"source": "Loma_Linda,_California"
+},
+{
+"answer": "Woodside",
+"value": 6112,
+"source": "Woodside,_California"
+},
+{
+"answer": "Los Altos Hills",
+"value": 6109,
+"source": "Los_Altos_Hills,_California"
+},
+{
+"answer": "Emeryville",
+"value": 5334,
+"source": "Emeryville,_California"
+},
+{
+"answer": "Indian Wells",
+"value": 5973,
+"source": "Indian_Wells,_California"
+},
+{
+"answer": "Mount Shasta",
+"value": 4162,
+"source": "Mount_Shasta,_California"
+},
+{
+"answer": "Alhambra",
+"value": 5940,
+"source": "Alhambra,_California"
+},
+{
+"answer": "Danville",
+"value": 5916,
+"source": "Danville,_California"
+},
+{
+"answer": "Lynwood",
+"value": 5905,
+"source": "Lynwood,_California"
+},
+{
+"answer": "Rancho Santa Fe",
+"value": 5861,
+"source": "Rancho_Santa_Fe,_California"
+},
+{
+"answer": "Redlands",
+"value": 7458,
+"source": "Redlands,_California"
+},
+{
+"answer": "Sebastopol",
+"value": 5573,
+"source": "Sebastopol,_California"
+},
+{
+"answer": "Calexico",
+"value": 5568,
+"source": "Calexico,_California"
+},
+{
+"answer": "Palos Verdes Estates",
+"value": 5561,
+"source": "Palos_Verdes_Estates,_California"
+},
+{
+"answer": "Lone Pine",
+"value": 5516,
+"source": "Lone_Pine,_California"
+},
+{
+"answer": "Yreka",
+"value": 5485,
+"source": "Yreka,_California"
+},
+{
+"answer": "Bombay Beach",
+"value": 5418,
+"source": "Bombay_Beach,_California"
+},
+{
+"answer": "Milpitas",
+"value": 5368,
+"source": "Milpitas,_California"
+},
+{
+"answer": "Saratoga",
+"value": 4545,
+"source": "Saratoga,_California"
+},
+{
+"answer": "Piedmont",
+"value": 5346,
+"source": "Piedmont,_California"
+},
+{
+"answer": "Novato",
+"value": 5342,
+"source": "Novato,_California"
+},
+{
+"answer": "Chino",
+"value": 6823,
+"source": "Chino,_California"
+},
+{
+"answer": "Fountain Valley",
+"value": 5262,
+"source": "Fountain_Valley,_California"
+},
+{
+"answer": "Lake Elsinore",
+"value": 6370,
+"source": "Lake_Elsinore,_California"
+},
+{
+"answer": "Rancho Palos Verdes",
+"value": 5164,
+"source": "Rancho_Palos_Verdes,_California"
+},
+{
+"answer": "Martinez",
+"value": 5087,
+"source": "Martinez,_California"
+},
+{
+"answer": "Bodega Bay",
+"value": 3002,
+"source": "Bodega_Bay,_California"
+},
+{
+"answer": "West Covina",
+"value": 5050,
+"source": "West_Covina,_California"
+},
+{
+"answer": "Gardena",
+"value": 5026,
+"source": "Gardena,_California"
+},
+{
+"answer": "Moraga",
+"value": 4999,
+"source": "Moraga,_California"
+},
+{
+"answer": "San Leandro",
+"value": 4017,
+"source": "San_Leandro,_California"
+},
+{
+"answer": "Isla Vista",
+"value": 4976,
+"source": "Isla_Vista,_California"
+},
+{
+"answer": "Lake Arrowhead",
+"value": 4773,
+"source": "Lake_Arrowhead,_California"
+},
+{
+"answer": "Clovis",
+"value": 7507,
+"source": "Clovis,_California"
+},
+{
+"answer": "Monrovia",
+"value": 4715,
+"source": "Monrovia,_California"
+},
+{
+"answer": "Coto de Caza",
+"value": 4706,
+"source": "Coto_de_Caza,_California"
+},
+{
+"answer": "Foster City",
+"value": 4702,
+"source": "Foster_City,_California"
+},
+{
+"answer": "Seal Beach",
+"value": 4657,
+"source": "Seal_Beach,_California"
+},
+{
+"answer": "Carpinteria",
+"value": 4532,
+"source": "Carpinteria,_California"
+},
+{
+"answer": "Hemet",
+"value": 5838,
+"source": "Hemet,_California"
+},
+{
+"answer": "St. Helena",
+"value": 2532,
+"source": "St._Helena,_California"
+},
+{
+"answer": "Cerritos",
+"value": 4542,
+"source": "Cerritos,_California"
+},
+{
+"answer": "Koreatown",
+"value": 4528,
+"source": "Koreatown,_Los_Angeles"
+},
+{
+"answer": "Carmichael",
+"value": 4512,
+"source": "Carmichael,_California"
+},
+{
+"answer": "Cypress",
+"value": 4473,
+"source": "Cypress,_California"
+},
+{
+"answer": "Calistoga",
+"value": 2450,
+"source": "Calistoga,_California"
+},
+{
+"answer": "Bellflower",
+"value": 4367,
+"source": "Bellflower,_California"
+},
+{
+"answer": "Watsonville",
+"value": 3978,
+"source": "Watsonville,_California"
+},
+{
+"answer": "Colma",
+"value": 4354,
+"source": "Colma,_California"
+},
+{
+"answer": "Hollister",
+"value": 3892,
+"source": "Hollister,_California"
+},
+{
+"answer": "Lodi",
+"value": 6968,
+"source": "Lodi,_California"
+},
+{
+"answer": "Lake Forest",
+"value": 4757,
+"source": "Lake_Forest,_California"
+},
+{
+"answer": "Los Altos",
+"value": 4347,
+"source": "Los_Altos,_California"
+},
+{
+"answer": "South Gate",
+"value": 4295,
+"source": "South_Gate,_California"
+},
+{
+"answer": "Tustin",
+"value": 4678,
+"source": "Tustin,_California"
+},
+{
+"answer": "Rocklin",
+"value": 4258,
+"source": "Rocklin,_California"
+},
+{
+"answer": "Brentwood",
+"value": 4257,
+"source": "Brentwood,_California"
+},
+{
+"answer": "Diamond Bar",
+"value": 4255,
+"source": "Diamond_Bar,_California"
+},
+{
+"answer": "Hanford",
+"value": 6141,
+"source": "Hanford,_California"
+},
+{
+"answer": "Baldwin Park",
+"value": 4217,
+"source": "Baldwin_Park,_California"
+},
+{
+"answer": "San Dimas",
+"value": 4140,
+"source": "San_Dimas,_California"
+},
+{
+"answer": "Fallbrook",
+"value": 4077,
+"source": "Fallbrook,_California"
+},
+{
+"answer": "Capitola",
+"value": 2488,
+"source": "Capitola,_California"
+},
+{
+"answer": "Goleta",
+"value": 3981,
+"source": "Goleta,_California"
+},
+{
+"answer": "Yountville",
+"value": 2263,
+"source": "Yountville,_California"
+},
+{
+"answer": "Ridgecrest",
+"value": 5737,
+"source": "Ridgecrest,_California"
+},
+{
+"answer": "Blythe",
+"value": 3971,
+"source": "Blythe,_California"
+},
+{
+"answer": "Lakewood",
+"value": 3939,
+"source": "Lakewood,_California"
+},
+{
+"answer": "San Ramon",
+"value": 3935,
+"source": "San_Ramon,_California"
+},
+{
+"answer": "Hillsborough",
+"value": 3886,
+"source": "Hillsborough,_California"
+},
+{
+"answer": "Burlingame",
+"value": 3879,
+"source": "Burlingame,_California"
+},
+{
+"answer": "Montebello",
+"value": 3874,
+"source": "Montebello,_California"
+},
+{
+"answer": "Duarte",
+"value": 3870,
+"source": "Duarte,_California"
+},
+{
+"answer": "Cambria",
+"value": 3745,
+"source": "Cambria,_California"
+},
+{
+"answer": "Benicia",
+"value": 3864,
+"source": "Benicia,_California"
+},
+{
+"answer": "Covina",
+"value": 3861,
+"source": "Covina,_California"
+},
+{
+"answer": "Tehachapi",
+"value": 5565,
+"source": "Tehachapi,_California"
+},
+{
+"answer": "Chowchilla",
+"value": 3846,
+"source": "Chowchilla,_California"
+},
+{
+"answer": "Paradise",
+"value": 6178,
+"source": "Paradise,_California"
+},
+{
+"answer": "La Mirada",
+"value": 3809,
+"source": "La_Mirada,_California"
+},
+{
+"answer": "Apple Valley",
+"value": 5234,
+"source": "Apple_Valley,_California"
+},
+{
+"answer": "San Gabriel",
+"value": 3787,
+"source": "San_Gabriel,_California"
+},
+{
+"answer": "Pacific Grove",
+"value": 3504,
+"source": "Pacific_Grove,_California"
+},
+{
+"answer": "Castro Valley",
+"value": 3776,
+"source": "Castro_Valley,_California"
+},
+{
+"answer": "Chino Hills",
+"value": 5049,
+"source": "Chino_Hills,_California"
+},
+{
+"answer": "San Marcos",
+"value": 4238,
+"source": "San_Marcos,_California"
+},
+{
+"answer": "Menifee",
+"value": 3711,
+"source": "Menifee,_California"
+},
+{
+"answer": "Moorpark",
+"value": 3667,
+"source": "Moorpark,_California"
+},
+{
+"answer": "Glendora",
+"value": 3608,
+"source": "Glendora,_California"
+},
+{
+"answer": "Brea",
+"value": 3854,
+"source": "Brea,_California"
+},
+{
+"answer": "Azusa",
+"value": 3597,
+"source": "Azusa,_California"
+},
+{
+"answer": "Ferndale",
+"value": 3577,
+"source": "Ferndale,_California"
+},
+{
+"answer": "La Mesa",
+"value": 4108,
+"source": "La_Mesa,_California"
+},
+{
+"answer": "San Fernando",
+"value": 3492,
+"source": "San_Fernando,_California"
+},
+{
+"answer": "Olympic Valley",
+"value": 3491,
+"source": "Olympic_Valley,_California"
+},
+{
+"answer": "Trona",
+"value": 3451,
+"source": "Trona"
+},
+{
+"answer": "El Monte",
+"value": 3444,
+"source": "El_Monte,_California"
+},
+{
+"answer": "Weaverville",
+"value": 3433,
+"source": "Weaverville,_California"
+},
+{
+"answer": "Aliso Viejo",
+"value": 3817,
+"source": "Aliso_Viejo,_California"
+},
+{
+"answer": "Perris",
+"value": 4252,
+"source": "Perris,_California"
+},
+{
+"answer": "East Palo Alto",
+"value": 3429,
+"source": "East_Palo_Alto,_California"
+},
+{
+"answer": "Pittsburg",
+"value": 3408,
+"source": "Pittsburg,_California"
+},
+{
+"answer": "Vista",
+"value": 3860,
+"source": "Vista,_California"
+},
+{
+"answer": "Orinda",
+"value": 3404,
+"source": "Orinda,_California"
+},
+{
+"answer": "Morgan Hill",
+"value": 2956,
+"source": "Morgan_Hill,_California"
+},
+{
+"answer": "Norwalk",
+"value": 3330,
+"source": "Norwalk,_California"
+},
+{
+"answer": "Atascadero",
+"value": 3313,
+"source": "Atascadero,_California"
+},
+{
+"answer": "Julian",
+"value": 3294,
+"source": "Julian,_California"
+},
+{
+"answer": "El Dorado Hills",
+"value": 3291,
+"source": "El_Dorado_Hills,_California"
+},
+{
+"answer": "Cathedral City",
+"value": 3185,
+"source": "Cathedral_City,_California"
+},
+{
+"answer": "San Carlos",
+"value": 3179,
+"source": "San_Carlos,_California"
+},
+{
+"answer": "San Simeon",
+"value": 3145,
+"source": "San_Simeon,_California"
+},
+{
+"answer": "Buena Park",
+"value": 3134,
+"source": "Buena_Park,_California"
+},
+{
+"answer": "Monterey Park",
+"value": 3134,
+"source": "Monterey_Park,_California"
+},
+{
+"answer": "Union City",
+"value": 3129,
+"source": "Union_City,_California"
+},
+{
+"answer": "Rialto",
+"value": 3128,
+"source": "Rialto,_California"
+},
+{
+"answer": "Upland",
+"value": 4096,
+"source": "Upland,_California"
+},
+{
+"answer": "Newark",
+"value": 3076,
+"source": "Newark,_California"
+},
+{
+"answer": "Alturas",
+"value": 3073,
+"source": "Alturas,_California"
+},
+{
+"answer": "Los Alamitos",
+"value": 3061,
+"source": "Los_Alamitos,_California"
+},
+{
+"answer": "Rancho Santa Margarita",
+"value": 3034,
+"source": "Rancho_Santa_Margarita,_California"
+},
+{
+"answer": "Laguna Niguel",
+"value": 3533,
+"source": "Laguna_Niguel,_California"
+},
+{
+"answer": "Cardiff",
+"value": 3031,
+"source": "Cardiff-by-the-Sea,_Encinitas,_California"
+},
+{
+"answer": "Lafayette",
+"value": 3010,
+"source": "Lafayette,_California"
+},
+{
+"answer": "South San Francisco",
+"value": 3009,
+"source": "South_San_Francisco,_California"
+},
+{
+"answer": "Soledad",
+"value": 3007,
+"source": "Soledad,_California"
+},
+{
+"answer": "Marysville",
+"value": 2996,
+"source": "Marysville,_California"
+},
+{
+"answer": "Amboy",
+"value": 2992,
+"source": "Amboy,_California"
+},
+{
+"answer": "Rancho Cordova",
+"value": 2947,
+"source": "Rancho_Cordova,_California"
+},
+{
+"answer": "Arroyo Grande",
+"value": 2930,
+"source": "Arroyo_Grande,_California"
+},
+{
+"answer": "Bolinas",
+"value": 2907,
+"source": "Bolinas,_California"
+},
+{
+"answer": "Los Banos",
+"value": 2870,
+"source": "Los_Banos,_California"
+},
+{
+"answer": "Sierra Madre",
+"value": 2864,
+"source": "Sierra_Madre,_California"
+},
+{
+"answer": "Yucaipa",
+"value": 2843,
+"source": "Yucaipa,_California"
+},
+{
+"answer": "Fair Oaks",
+"value": 2815,
+"source": "Fair_Oaks,_California"
+},
+{
+"answer": "Port Hueneme",
+"value": 2811,
+"source": "Port_Hueneme,_California"
+},
+{
+"answer": "Lemoore",
+"value": 2785,
+"source": "Lemoore,_California"
+},
+{
+"answer": "Turlock",
+"value": 4348,
+"source": "Turlock,_California"
+},
+{
+"answer": "June Lake",
+"value": 2755,
+"source": "June_Lake,_California"
+},
+{
+"answer": "Salton City",
+"value": 2731,
+"source": "Salton_City,_California"
+},
+{
+"answer": "Norco",
+"value": 2701,
+"source": "Norco,_California"
+},
+{
+"answer": "La Crescenta",
+"value": 2692,
+"source": "La_Crescenta-Montrose,_California"
+},
+{
+"answer": "Yucca Valley",
+"value": 2671,
+"source": "Yucca_Valley,_California"
+},
+{
+"answer": "Ladera Ranch",
+"value": 2670,
+"source": "Ladera_Ranch,_California"
+},
+{
+"answer": "Three Rivers",
+"value": 2630,
+"source": "Three_Rivers,_California"
+},
+{
+"answer": "Beaumont",
+"value": 2604,
+"source": "Beaumont,_California"
+},
+{
+"answer": "Lincoln",
+"value": 2582,
+"source": "Lincoln,_California"
+},
+{
+"answer": "Angels Camp",
+"value": 2579,
+"source": "Angels_Camp,_California"
+},
+{
+"answer": "Bridgeport",
+"value": 2560,
+"source": "Bridgeport,_California"
+},
+{
+"answer": "Willits",
+"value": 2554,
+"source": "Willits,_California"
+},
+{
+"answer": "Hesperia",
+"value": 3747,
+"source": "Hesperia,_California"
+},
+{
+"answer": "Solana Beach",
+"value": 2547,
+"source": "Solana_Beach,_California"
+},
+{
+"answer": "Borrego Springs",
+"value": 2546,
+"source": "Borrego_Springs,_California"
+},
+{
+"answer": "Susanville",
+"value": 4507,
+"source": "Susanville,_California"
+},
+{
+"answer": "Santa Paula",
+"value": 2540,
+"source": "Santa_Paula,_California"
+},
+{
+"answer": "Baker",
+"value": 2533,
+"source": "Baker,_California"
+},
+{
+"answer": "Rohnert Park",
+"value": 2531,
+"source": "Rohnert_Park,_California"
+},
+{
+"answer": "Colton",
+"value": 2529,
+"source": "Colton,_California"
+},
+{
+"answer": "Balboa Island",
+"value": 2524,
+"source": "Balboa_Island,_Newport_Beach"
+},
+{
+"answer": "Albany",
+"value": 2512,
+"source": "Albany,_California"
+},
+{
+"answer": "Walnut",
+"value": 2512,
+"source": "Walnut,_California"
+},
+{
+"answer": "Coalinga",
+"value": 2506,
+"source": "Coalinga,_California"
+},
+{
+"answer": "San Anselmo",
+"value": 2503,
+"source": "San_Anselmo,_California"
+},
+{
+"answer": "Citrus Heights",
+"value": 2488,
+"source": "Citrus_Heights,_California"
+},
+{
+"answer": "Campbell",
+"value": 2486,
+"source": "Campbell,_California"
+},
+{
+"answer": "Placentia",
+"value": 2471,
+"source": "Placentia,_California"
+},
+{
+"answer": "Rosemead",
+"value": 2469,
+"source": "Rosemead,_California"
+},
+{
+"answer": "Pacific Palisades",
+"value": 2462,
+"source": "Pacific_Palisades,_California"
+},
+{
+"answer": "Tarzana",
+"value": 2450,
+"source": "Tarzana,_California"
+},
+{
+"answer": "Aptos",
+"value": 2418,
+"source": "Aptos,_California"
+},
+{
+"answer": "San Andreas",
+"value": 2408,
+"source": "San_Andreas,_California"
+},
+{
+"answer": "La Habra",
+"value": 2394,
+"source": "La_Habra,_California"
+},
+{
+"answer": "Ione",
+"value": 2380,
+"source": "Ione,_California"
+},
+{
+"answer": "La Verne",
+"value": 2379,
+"source": "La_Verne,_California"
+},
+{
+"answer": "Los Olivos",
+"value": 2366,
+"source": "Los_Olivos,_California"
+},
+{
+"answer": "Guerneville",
+"value": 2353,
+"source": "Guerneville,_California"
+},
+{
+"answer": "La Puente",
+"value": 2330,
+"source": "La_Puente,_California"
+},
+{
+"answer": "Portola Valley",
+"value": 2310,
+"source": "Portola_Valley,_California"
+},
+{
+"answer": "Desert Hot Springs",
+"value": 2304,
+"source": "Desert_Hot_Springs,_California"
+},
+{
+"answer": "Woodland",
+"value": 3759,
+"source": "Woodland,_California"
+},
+{
+"answer": "Seaside",
+"value": 2301,
+"source": "Seaside,_California"
+},
+{
+"answer": "Oakhurst",
+"value": 2288,
+"source": "Oakhurst,_California"
+},
+{
+"answer": "Dunsmuir",
+"value": 2285,
+"source": "Dunsmuir,_California"
+},
+{
+"answer": "Porterville",
+"value": 3418,
+"source": "Porterville,_California"
+},
+{
+"answer": "South Pasadena",
+"value": 2260,
+"source": "South_Pasadena,_California"
+},
+{
+"answer": "Cayucos",
+"value": 2259,
+"source": "Cayucos,_California"
+},
+{
+"answer": "Manteca",
+"value": 3567,
+"source": "Manteca,_California"
+},
+{
+"answer": "Eastvale",
+"value": 2235,
+"source": "Eastvale,_California"
+},
+{
+"answer": "King City",
+"value": 2220,
+"source": "King_City,_California"
+},
+{
+"answer": "Trinidad",
+"value": 2213,
+"source": "Trinidad,_California"
+},
+{
+"answer": "Jurupa Valley",
+"value": 2212,
+"source": "Jurupa_Valley,_California"
+},
+{
+"answer": "Windsor",
+"value": 2187,
+"source": "Windsor,_California"
+},
+{
+"answer": "Oroville",
+"value": 3601,
+"source": "Oroville,_California"
+},
+{
+"answer": "Larkspur",
+"value": 2187,
+"source": "Larkspur,_California"
+},
+{
+"answer": "Madera",
+"value": 3389,
+"source": "Madera,_California"
+},
+{
+"answer": "Sonora",
+"value": 3782,
+"source": "Sonora,_California"
+},
+{
+"answer": "Taft",
+"value": 2173,
+"source": "Taft,_California"
+},
+{
+"answer": "Red Bluff",
+"value": 3708,
+"source": "Red_Bluff,_California"
+},
+{
+"answer": "Banning",
+"value": 2152,
+"source": "Banning,_California"
+},
+{
+"answer": "San Jacinto",
+"value": 2137,
+"source": "San_Jacinto,_California"
+},
+{
+"answer": "Adelanto",
+"value": 2132,
+"source": "Adelanto,_California"
+},
+{
+"answer": "Ramona",
+"value": 2126,
+"source": "Ramona,_San_Diego_County,_California"
+},
+{
+"answer": "Scotts Valley",
+"value": 2125,
+"source": "Scotts_Valley,_California"
+},
+{
+"answer": "Granite Bay",
+"value": 2114,
+"source": "Granite_Bay,_California"
+},
+{
+"answer": "Maywood",
+"value": 2111,
+"source": "Maywood,_California"
+},
+{
+"answer": "Acton",
+"value": 2110,
+"source": "Acton,_California"
+},
+{
+"answer": "Brisbane",
+"value": 2110,
+"source": "Brisbane,_California"
+},
+{
+"answer": "Oakley",
+"value": 2100,
+"source": "Oakley,_California"
+},
+{
+"answer": "Crestline",
+"value": 2065,
+"source": "Crestline,_California"
+},
+{
+"answer": "National City",
+"value": 2472,
+"source": "National_City,_California"
+},
+{
+"answer": "Paramount",
+"value": 2060,
+"source": "Paramount,_California"
+},
+{
+"answer": "Mojave",
+"value": 2052,
+"source": "Mojave,_California"
+},
+{
+"answer": "Belmont",
+"value": 2049,
+"source": "Belmont,_California"
+},
+{
+"answer": "Pleasant Hill",
+"value": 2043,
+"source": "Pleasant_Hill,_California"
+},
+{
+"answer": "Tulare",
+"value": 2951,
+"source": "Tulare,_California"
+},
+{
+"answer": "Oildale",
+"value": 1997,
+"source": "Oildale,_California"
+},
+{
+"answer": "Santa Fe Springs",
+"value": 1988,
+"source": "Santa_Fe_Springs,_California"
+},
+{
+"answer": "Quincy",
+"value": 1985,
+"source": "Quincy,_California"
+},
+{
+"answer": "Dixon",
+"value": 1958,
+"source": "Dixon,_California"
+},
+{
+"answer": "Signal Hill",
+"value": 1954,
+"source": "Signal_Hill,_California"
+},
+{
+"answer": "Pico Rivera",
+"value": 1941,
+"source": "Pico_Rivera,_California"
+},
+{
+"answer": "Newhall",
+"value": 1939,
+"source": "Newhall,_Santa_Clarita,_California"
+},
+{
+"answer": "Alpine",
+"value": 1927,
+"source": "Alpine,_California"
+},
+{
+"answer": "Loomis",
+"value": 1915,
+"source": "Loomis,_California"
+},
+{
+"answer": "Suisun City",
+"value": 1910,
+"source": "Suisun_City,_California"
+},
+{
+"answer": "Corcoran",
+"value": 1907,
+"source": "Corcoran,_California"
+},
+{
+"answer": "Nipomo",
+"value": 1900,
+"source": "Nipomo,_California"
+},
+{
+"answer": "Stinson Beach",
+"value": 1893,
+"source": "Stinson_Beach,_California"
+},
+{
+"answer": "Brawley",
+"value": 1881,
+"source": "Brawley,_California"
+},
+{
+"answer": "Canyon Lake",
+"value": 1871,
+"source": "Canyon_Lake,_California"
+},
+{
+"answer": "Tahoe City",
+"value": 1846,
+"source": "Tahoe_City,_California"
+},
+{
+"answer": "Kingsburg",
+"value": 1830,
+"source": "Kingsburg,_California"
+},
+{
+"answer": "Oakdale",
+"value": 1827,
+"source": "Oakdale,_California"
+},
+{
+"answer": "Corte Madera",
+"value": 1825,
+"source": "Corte_Madera,_California"
+},
+{
+"answer": "Carmel Valley",
+"value": 1819,
+"source": "Carmel_Valley,_California"
+},
+{
+"answer": "Laguna Hills",
+"value": 1809,
+"source": "Laguna_Hills,_California"
+},
+{
+"answer": "Coarsegold",
+"value": 1803,
+"source": "Coarsegold,_California"
+},
+{
+"answer": "Santee",
+"value": 1797,
+"source": "Santee,_California"
+},
+{
+"answer": "Woodland Hills",
+"value": 1790,
+"source": "Woodland_Hills,_California"
+},
+{
+"answer": "Fairfax",
+"value": 1785,
+"source": "Fairfax,_California"
+},
+{
+"answer": "Temple City",
+"value": 1771,
+"source": "Temple_City,_California"
+},
+{
+"answer": "Lawndale",
+"value": 1767,
+"source": "Lawndale,_California"
+},
+{
+"answer": "Los Osos",
+"value": 1765,
+"source": "Los_Osos,_California"
+},
+{
+"answer": "Mariposa",
+"value": 3016,
+"source": "Mariposa,_California"
+},
+{
+"answer": "Bell Gardens",
+"value": 1757,
+"source": "Bell_Gardens,_California"
+},
+{
+"answer": "Bell",
+"value": 1747,
+"source": "Bell,_California"
+},
+{
+"answer": "Selma",
+"value": 1746,
+"source": "Selma,_California"
+},
+{
+"answer": "Jackson",
+"value": 1744,
+"source": "Jackson,_California"
+},
+{
+"answer": "Castaic",
+"value": 1738,
+"source": "Castaic,_California"
+},
+{
+"answer": "Millbrae",
+"value": 1721,
+"source": "Millbrae,_California"
+},
+{
+"answer": "Fillmore",
+"value": 1713,
+"source": "Fillmore,_California"
+},
+{
+"answer": "Patterson",
+"value": 1711,
+"source": "Patterson,_California"
+},
+{
+"answer": "San Pablo",
+"value": 1691,
+"source": "San_Pablo,_California"
+},
+{
+"answer": "Wasco",
+"value": 1656,
+"source": "Wasco,_California"
+},
+{
+"answer": "Independence",
+"value": 1618,
+"source": "Independence,_California"
+},
+{
+"answer": "Montclair",
+"value": 1608,
+"source": "Montclair,_California"
+},
+{
+"answer": "Boron",
+"value": 1608,
+"source": "Boron,_California"
+},
+{
+"answer": "Studio City",
+"value": 1604,
+"source": "Studio_City,_California"
+},
+{
+"answer": "Imperial Beach",
+"value": 2046,
+"source": "Imperial_Beach,_California"
+},
+{
+"answer": "Downieville",
+"value": 1597,
+"source": "Downieville,_California"
+},
+{
+"answer": "Lomita",
+"value": 1596,
+"source": "Lomita,_California"
+},
+{
+"answer": "Delano",
+"value": 2344,
+"source": "Delano,_California"
+},
+{
+"answer": "Pinole",
+"value": 1593,
+"source": "Pinole,_California"
+},
+{
+"answer": "Discovery Bay",
+"value": 1589,
+"source": "Discovery_Bay,_California"
+},
+{
+"answer": "Avila Beach",
+"value": 1577,
+"source": "Avila_Beach,_California"
+},
+{
+"answer": "Murphys",
+"value": 1577,
+"source": "Murphys,_California"
+},
+{
+"answer": "Wrightwood",
+"value": 1556,
+"source": "Wrightwood,_California"
+},
+{
+"answer": "Hawaiian Gardens",
+"value": 1554,
+"source": "Hawaiian_Gardens,_California"
+},
+{
+"answer": "Glen Ellen",
+"value": 1550,
+"source": "Glen_Ellen,_California"
+},
+{
+"answer": "Highland",
+"value": 1549,
+"source": "Highland,_California"
+},
+{
+"answer": "Jamestown",
+"value": 1528,
+"source": "Jamestown,_California"
+},
+{
+"answer": "Wildomar",
+"value": 1510,
+"source": "Wildomar,_California"
+},
+{
+"answer": "Gualala",
+"value": 1502,
+"source": "Gualala,_California"
+},
+{
+"answer": "Point Arena",
+"value": 1495,
+"source": "Point_Arena,_California"
+},
+{
+"answer": "Thermal",
+"value": 1485,
+"source": "Thermal,_California"
+},
+{
+"answer": "Rio Vista",
+"value": 1481,
+"source": "Rio_Vista,_California"
+},
+{
+"answer": "Hercules",
+"value": 1471,
+"source": "Hercules,_California"
+},
+{
+"answer": "Fortuna",
+"value": 1467,
+"source": "Fortuna,_California"
+},
+{
+"answer": "Lemon Grove",
+"value": 1453,
+"source": "Lemon_Grove,_California"
+},
+{
+"answer": "Atwater",
+"value": 1444,
+"source": "Atwater,_California"
+},
+{
+"answer": "Columbia",
+"value": 1438,
+"source": "Columbia,_California"
+},
+{
+"answer": "Moss Landing",
+"value": 1436,
+"source": "Moss_Landing,_California"
+},
+{
+"answer": "Pescadero",
+"value": 1414,
+"source": "Pescadero,_California"
+},
+{
+"answer": "Imperial",
+"value": 1411,
+"source": "Imperial,_California"
+},
+{
+"answer": "Frazier Park",
+"value": 1411,
+"source": "Frazier_Park,_California"
+},
+{
+"answer": "Twain Harte",
+"value": 1378,
+"source": "Twain_Harte,_California"
+},
+{
+"answer": "Ceres",
+"value": 1367,
+"source": "Ceres,_California"
+},
+{
+"answer": "Inverness",
+"value": 1353,
+"source": "Inverness,_California"
+},
+{
+"answer": "Valley Center",
+"value": 1340,
+"source": "Valley_Center,_California"
+},
+{
+"answer": "Ben Lomond",
+"value": 1319,
+"source": "Ben_Lomond,_California"
+},
+{
+"answer": "Rosamond",
+"value": 1314,
+"source": "Rosamond,_California"
+},
+{
+"answer": "Colfax",
+"value": 1309,
+"source": "Colfax,_California"
+},
+{
+"answer": "Stanton",
+"value": 1296,
+"source": "Stanton,_California"
+},
+{
+"answer": "Cotati",
+"value": 1296,
+"source": "Cotati,_California"
+},
+{
+"answer": "Laguna Woods",
+"value": 1294,
+"source": "Laguna_Woods,_California"
+},
+{
+"answer": "Lee Vining",
+"value": 1294,
+"source": "Lee_Vining,_California"
+},
+{
+"answer": "Portola",
+"value": 1275,
+"source": "Portola,_California"
+},
+{
+"answer": "Templeton",
+"value": 1273,
+"source": "Templeton,_California"
+},
+{
+"answer": "Corning",
+"value": 1261,
+"source": "Corning,_California"
+},
+{
+"answer": "Marina",
+"value": 1259,
+"source": "Marina,_California"
+},
+{
+"answer": "Avenal",
+"value": 1259,
+"source": "Avenal,_California"
+},
+{
+"answer": "Mecca",
+"value": 1256,
+"source": "Mecca,_California"
+},
+{
+"answer": "Cloverdale",
+"value": 1256,
+"source": "Cloverdale,_California"
+},
+{
+"answer": "Sanger",
+"value": 1239,
+"source": "Sanger,_California"
+},
+{
+"answer": "Villa Park",
+"value": 1237,
+"source": "Villa_Park,_California"
+},
+{
+"answer": "Bonita",
+"value": 1232,
+"source": "Bonita,_California"
+},
+{
+"answer": "Boulder Creek",
+"value": 1229,
+"source": "Boulder_Creek,_California"
+},
+{
+"answer": "Crockett",
+"value": 1225,
+"source": "Crockett,_California"
+},
+{
+"answer": "Dinuba",
+"value": 1222,
+"source": "Dinuba,_California"
+},
+{
+"answer": "Buellton",
+"value": 1221,
+"source": "Buellton,_California"
+},
+{
+"answer": "Reedley",
+"value": 1221,
+"source": "Reedley,_California"
+},
+{
+"answer": "Exeter",
+"value": 1199,
+"source": "Exeter,_California"
+},
+{
+"answer": "Occidental",
+"value": 1168,
+"source": "Occidental,_California"
+},
+{
+"answer": "McKinleyville",
+"value": 1165,
+"source": "McKinleyville,_California"
+},
+{
+"answer": "Garberville",
+"value": 1143,
+"source": "Garberville,_California"
+},
+{
+"answer": "Orland",
+"value": 1119,
+"source": "Orland,_California"
+},
+{
+"answer": "Los Alamos",
+"value": 1108,
+"source": "Los_Alamos,_California"
+},
+{
+"answer": "Big Pine",
+"value": 1108,
+"source": "Big_Pine,_California"
+},
+{
+"answer": "Pacific Beach",
+"value": 1101,
+"source": "Pacific_Beach,_San_Diego"
+},
+{
+"answer": "Boonville",
+"value": 1098,
+"source": "Boonville,_California"
+},
+{
+"answer": "Arvin",
+"value": 1095,
+"source": "Arvin,_California"
+},
+{
+"answer": "Arnold",
+"value": 1093,
+"source": "Arnold,_California"
+},
+{
+"answer": "Colusa",
+"value": 1092,
+"source": "Colusa,_California"
+},
+{
+"answer": "Cameron Park",
+"value": 1092,
+"source": "Cameron_Park,_California"
+},
+{
+"answer": "Groveland",
+"value": 1088,
+"source": "Groveland,_California"
+},
+{
+"answer": "Running Springs",
+"value": 1087,
+"source": "Running_Springs,_California"
+},
+{
+"answer": "Shafter",
+"value": 1086,
+"source": "Shafter,_California"
+},
+{
+"answer": "Lebec",
+"value": 1077,
+"source": "Lebec,_California"
+},
+{
+"answer": "Willows",
+"value": 1065,
+"source": "Willows,_California"
+},
+{
+"answer": "Trabuco Canyon",
+"value": 1062,
+"source": "Trabuco_Canyon,_California"
+},
+{
+"answer": "American Canyon",
+"value": 1057,
+"source": "American_Canyon,_California"
+},
+{
+"answer": "Klamath",
+"value": 1057,
+"source": "Klamath,_California"
+},
+{
+"answer": "San Pedro",
+"value": 1051,
+"source": "San_Pedro,_California"
+},
+{
+"answer": "Point Reyes Station",
+"value": 1051,
+"source": "Point_Reyes_Station,_California"
+},
+{
+"answer": "Westwood",
+"value": 1038,
+"source": "Westwood,_California"
+},
+{
+"answer": "Anderson",
+"value": 1016,
+"source": "Anderson,_California"
+},
+{
+"answer": "Chester",
+"value": 1014,
+"source": "Chester,_California"
+},
+{
+"answer": "Gorman",
+"value": 1014,
+"source": "Gorman,_California"
+},
+{
+"answer": "La Palma",
+"value": 1007,
+"source": "La_Palma,_California"
+},
+{
+"answer": "Lake Isabella",
+"value": 1001,
+"source": "Lake_Isabella,_California"
+},
+{
+"answer": "Felton",
+"value": 997,
+"source": "Felton,_California"
+},
+{
+"answer": "Soquel",
+"value": 976,
+"source": "Soquel,_California"
+},
+{
+"answer": "Kernville",
+"value": 966,
+"source": "Kernville,_California"
+},
+{
+"answer": "Castroville",
+"value": 945,
+"source": "Castroville,_California"
+},
+{
+"answer": "Anza",
+"value": 940,
+"source": "Anza,_California"
+},
+{
+"answer": "Pollock Pines",
+"value": 911,
+"source": "Pollock_Pines,_California"
+},
+{
+"answer": "Sutter Creek",
+"value": 902,
+"source": "Sutter_Creek,_California"
+},
+{
+"answer": "Clayton",
+"value": 897,
+"source": "Clayton,_California"
+},
+{
+"answer": "Grover Beach",
+"value": 865,
+"source": "Grover_Beach,_California"
+},
+{
+"answer": "Burney",
+"value": 822,
+"source": "Burney,_California"
+},
+{
+"answer": "Somis",
+"value": 810,
+"source": "Somis,_California"
+},
+{
+"answer": "Guadalupe",
+"value": 801,
+"source": "Guadalupe,_California"
+},
+{
+"answer": "Riverbank",
+"value": 779,
+"source": "Riverbank,_California"
+},
+{
+"answer": "Livingston",
+"value": 774,
+"source": "Livingston,_California"
+},
+{
+"answer": "Summerland",
+"value": 770,
+"source": "Summerland,_California"
+},
+{
+"answer": "Ludlow",
+"value": 762,
+"source": "Ludlow,_California"
+},
+{
+"answer": "Lindsay",
+"value": 759,
+"source": "Lindsay,_California"
+},
+{
+"answer": "Sunset Beach",
+"value": 757,
+"source": "Sunset_Beach,_California"
+},
+{
+"answer": "Orangevale",
+"value": 756,
+"source": "Orangevale,_California"
+},
+{
+"answer": "Greenfield",
+"value": 755,
+"source": "Greenfield,_California"
+},
+{
+"answer": "Hopland",
+"value": 732,
+"source": "Hopland,_California"
+},
+{
+"answer": "McCloud",
+"value": 728,
+"source": "McCloud,_California"
+},
+{
+"answer": "Kings Beach",
+"value": 720,
+"source": "Kings_Beach,_California"
+},
+{
+"answer": "Mission Beach",
+"value": 709,
+"source": "Mission_Beach,_San_Diego"
+},
+{
+"answer": "Holtville",
+"value": 703,
+"source": "Holtville,_California"
+},
+{
+"answer": "North Hollywood",
+"value": 681,
+"source": "North_Hollywood,_California"
+},
+{
+"answer": "Leucadia",
+"value": 678,
+"source": "Leucadia,_Encinitas,_California"
+},
+{
+"answer": "Northridge",
+"value": 641,
+"source": "Northridge,_California"
+},
+{
+"answer": "Davenport",
+"value": 635,
+"source": "Davenport,_California"
+},
+{
+"answer": "Williams",
+"value": 629,
+"source": "Williams,_California"
+},
+{
+"answer": "Chatsworth",
+"value": 623,
+"source": "Chatsworth,_California"
+},
+{
+"answer": "Death Valley Junction",
+"value": 613,
+"source": "Death_Valley_Junction,_California"
+},
+{
+"answer": "Geyserville",
+"value": 608,
+"source": "Geyserville,_California"
+},
+{
+"answer": "Sierra City",
+"value": 584,
+"source": "Sierra_City,_California"
+},
+{
+"answer": "Gridley",
+"value": 579,
+"source": "Gridley,_California"
+},
+{
+"answer": "Newman",
+"value": 567,
+"source": "Newman,_California"
+},
+{
+"answer": "Oceano",
+"value": 557,
+"source": "Oceano,_California"
+},
+{
+"answer": "Reseda",
+"value": 513,
+"source": "Reseda,_California"
+},
+{
+"answer": "Gonzales",
+"value": 510,
+"source": "Gonzales,_California"
+},
+{
+"answer": "Lamont",
+"value": 495,
+"source": "Lamont,_California"
+},
+{
+"answer": "Idyllwild",
+"value": 458,
+"source": "Idyllwild,_California"
+},
+{
+"answer": "Canoga Park",
+"value": 457,
+"source": "Canoga_Park,_California"
+},
+{
+"answer": "Tomales",
+"value": 449,
+"source": "Tomales,_California"
+},
+{
+"answer": "Fish Camp",
+"value": 388,
+"source": "Fish_Camp,_California"
+},
+{
+"answer": "Echo Park",
+"value": 356,
+"source": "Echo_Park,_California"
+},
+{
+"answer": "Los Feliz",
+"value": 342,
+"source": "Los_Feliz,_California"
+},
+{
+"answer": "Sylmar",
+"value": 307,
+"source": "Sylmar,_California"
+},
+{
+"answer": "Kenwood",
+"value": 269,
+"source": "Kenwood,_California"
+},
+{
+"answer": "Anaheim Hills",
+"value": 259,
+"source": "Anaheim_Hills,_California"
+},
+{
+"answer": "Wilmington",
+"value": 258,
+"source": "Wilmington,_California"
+},
+{
+"answer": "Granada Hills",
+"value": 208,
+"source": "Granada_Hills,_California"
+},
+{
+"answer": "Century City",
+"value": 193,
+"source": "Century_City,_California"
+},
+{
+"answer": "Sun Valley",
+"value": 181,
+"source": "Sun_Valley,_California"
+},
+{
+"answer": "Bel Air",
+"value": 164,
+"source": "Bel_Air,_California"
+},
+{
+"answer": "Pacoima",
+"value": 164,
+"source": "Pacoima,_California"
+},
+{
+"answer": "Corona del Mar",
+"value": 163,
+"source": "Corona_del_Mar,_California"
+},
+{
+"answer": "San Ysidro",
+"value": 119,
+"source": "San_Ysidro,_California"
+},
+{
+"answer": "Watts",
+"value": 117,
+"source": "Watts,_California"
+},
+{
+"answer": "Playa del Rey",
+"value": 116,
+"source": "Playa_del_Rey,_California"
+},
+{
+"answer": "Montrose",
+"value": 105,
+"source": "Montrose,_California"
+},
+{
+"answer": "Point Loma",
+"value": 92,
+"source": "Point_Loma,_California"
+},
+{
+"answer": "Spring Valley",
+"value": 72,
+"source": "Spring_Valley,_California"
+},
+{
+"answer": "Otay Mesa",
+"value": 71,
+"source": "Otay_Mesa,_California"
+},
+{
+"answer": "Live Oak",
+"value": 37,
+"source": "Live_Oak,_California"
+},
+{
+"answer": "Ocean Beach",
+"value": 34,
+"source": "Ocean_Beach,_California"
+}
+]
+}

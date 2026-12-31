@@ -1,0 +1,2056 @@
+{
+"question": "Name a famous person whose first name is Tom, Tommy or Thomas",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Tom Cruise",
+"value": 397786,
+"source": "Tom_Cruise"
+},
+{
+"answer": "Tom Holland",
+"value": 419893,
+"source": "Tom_Holland"
+},
+{
+"answer": "Tom Hanks",
+"value": 271589,
+"source": "Tom_Hanks"
+},
+{
+"answer": "Tom Brady",
+"value": 217874,
+"source": "Tom_Brady"
+},
+{
+"answer": "Tom Hardy",
+"value": 284507,
+"source": "Tom_Hardy"
+},
+{
+"answer": "Thomas Jefferson",
+"value": 179144,
+"source": "Thomas_Jefferson"
+},
+{
+"answer": "Tom Selleck",
+"value": 174744,
+"source": "Tom_Selleck"
+},
+{
+"answer": "Tom Hiddleston",
+"value": 177426,
+"source": "Tom_Hiddleston"
+},
+{
+"answer": "Tom Petty",
+"value": 116889,
+"source": "Tom_Petty"
+},
+{
+"answer": "Tom Jones",
+"value": 123067,
+"source": "Tom_Jones_(singer)"
+},
+{
+"answer": "Tommy Lee Jones",
+"value": 140778,
+"source": "Tommy_Lee_Jones"
+},
+{
+"answer": "Tommy Lee",
+"value": 111994,
+"source": "Tommy_Lee"
+},
+{
+"answer": "Thomas Edison",
+"value": 92085,
+"source": "Thomas_Edison"
+},
+{
+"answer": "Tom Waits",
+"value": 97304,
+"source": "Tom_Waits"
+},
+{
+"answer": "Tom Segura",
+"value": 83177,
+"source": "Tom_Segura"
+},
+{
+"answer": "Tom Felton",
+"value": 74990,
+"source": "Tom_Felton"
+},
+{
+"answer": "Tom Clancy",
+"value": 69474,
+"source": "Tom_Clancy"
+},
+{
+"answer": "Tom Sizemore",
+"value": 90841,
+"source": "Tom_Sizemore"
+},
+{
+"answer": "Tom Morello",
+"value": 65841,
+"source": "Tom_Morello"
+},
+{
+"answer": "Tom Welling",
+"value": 92765,
+"source": "Tom_Welling"
+},
+{
+"answer": "Tom Skerritt",
+"value": 87379,
+"source": "Tom_Skerritt"
+},
+{
+"answer": "Thomas Haden Church",
+"value": 110391,
+"source": "Thomas_Haden_Church"
+},
+{
+"answer": "Tom Ford",
+"value": 54924,
+"source": "Tom_Ford"
+},
+{
+"answer": "Tom Ellis",
+"value": 90792,
+"source": "Tom_Ellis_(actor)"
+},
+{
+"answer": "Thomas Brodie-Sangster",
+"value": 103719,
+"source": "Thomas_Brodie-Sangster"
+},
+{
+"answer": "Tom Berenger",
+"value": 75157,
+"source": "Tom_Berenger"
+},
+{
+"answer": "Tom Green",
+"value": 47474,
+"source": "Tom_Green"
+},
+{
+"answer": "Tom Hollander",
+"value": 72552,
+"source": "Tom_Hollander"
+},
+{
+"answer": "Thomas Cromwell",
+"value": 92323,
+"source": "Thomas_Cromwell"
+},
+{
+"answer": "Tom DeLonge",
+"value": 41330,
+"source": "Tom_DeLonge"
+},
+{
+"answer": "Thomas Massie",
+"value": 563142,
+"source": "Thomas_Massie"
+},
+{
+"answer": "Tom Arnold",
+"value": 35483,
+"source": "Tom_Arnold_(actor)"
+},
+{
+"answer": "Thomas Jane",
+"value": 74505,
+"source": "Thomas_Jane"
+},
+{
+"answer": "Thomas More",
+"value": 81494,
+"source": "Thomas_More"
+},
+{
+"answer": "Tom Wilkinson",
+"value": 49379,
+"source": "Tom_Wilkinson"
+},
+{
+"answer": "Thomas Aquinas",
+"value": 74835,
+"source": "Thomas_Aquinas"
+},
+{
+"answer": "Tom Kenny",
+"value": 53832,
+"source": "Tom_Kenny"
+},
+{
+"answer": "Thomas Mann",
+"value": 60757,
+"source": "Thomas_Mann"
+},
+{
+"answer": "Tom Hulce",
+"value": 43005,
+"source": "Tom_Hulce"
+},
+{
+"answer": "Tommy Hilfiger",
+"value": 29494,
+"source": "Tommy_Hilfiger"
+},
+{
+"answer": "Thomas Muller",
+"value": 68442,
+"source": "Thomas_Müller"
+},
+{
+"answer": "Tom Brokaw",
+"value": 24596,
+"source": "Tom_Brokaw"
+},
+{
+"answer": "Thomas Lennon",
+"value": 40176,
+"source": "Thomas_Lennon"
+},
+{
+"answer": "Tom Everett Scott",
+"value": 32008,
+"source": "Tom_Everett_Scott"
+},
+{
+"answer": "Thomas Gibson",
+"value": 40338,
+"source": "Thomas_Gibson"
+},
+{
+"answer": "Thomas Paine",
+"value": 43866,
+"source": "Thomas_Paine"
+},
+{
+"answer": "Tom Baker",
+"value": 33774,
+"source": "Tom_Baker"
+},
+{
+"answer": "Thomas Pynchon",
+"value": 48651,
+"source": "Thomas_Pynchon"
+},
+{
+"answer": "Tom Sturridge",
+"value": 107293,
+"source": "Tom_Sturridge"
+},
+{
+"answer": "Tom Burke",
+"value": 100486,
+"source": "Tom_Burke_(actor)"
+},
+{
+"answer": "Thomas Tuchel",
+"value": 49098,
+"source": "Thomas_Tuchel"
+},
+{
+"answer": "Thomas Becket",
+"value": 38743,
+"source": "Thomas_Becket"
+},
+{
+"answer": "Tom Bateman",
+"value": 89192,
+"source": "Tom_Bateman_(actor)"
+},
+{
+"answer": "Thomas Sowell",
+"value": 54796,
+"source": "Thomas_Sowell"
+},
+{
+"answer": "Thomas Hardy",
+"value": 32238,
+"source": "Thomas_Hardy"
+},
+{
+"answer": "Thomas Middleditch",
+"value": 28619,
+"source": "Thomas_Middleditch"
+},
+{
+"answer": "Tom Blyth",
+"value": 75881,
+"source": "Tom_Blyth"
+},
+{
+"answer": "Tom Bergeron",
+"value": 18883,
+"source": "Tom_Bergeron"
+},
+{
+"answer": "Thomas Hobbes",
+"value": 30631,
+"source": "Thomas_Hobbes"
+},
+{
+"answer": "Thom Yorke",
+"value": 58236,
+"source": "Thom_Yorke"
+},
+{
+"answer": "Tom Daley",
+"value": 20401,
+"source": "Tom_Daley"
+},
+{
+"answer": "Tom Payne",
+"value": 20810,
+"source": "Tom_Payne_(actor)"
+},
+{
+"answer": "Tom Courtenay",
+"value": 21405,
+"source": "Tom_Courtenay"
+},
+{
+"answer": "Tom Seaver",
+"value": 18473,
+"source": "Tom_Seaver"
+},
+{
+"answer": "Tom Osborne",
+"value": 17669,
+"source": "Tom_Osborne"
+},
+{
+"answer": "Tom Landry",
+"value": 17054,
+"source": "Tom_Landry"
+},
+{
+"answer": "Thomas Partey",
+"value": 24925,
+"source": "Thomas_Partey"
+},
+{
+"answer": "Thomas Hearns",
+"value": 26629,
+"source": "Thomas_Hearns"
+},
+{
+"answer": "Thom Tillis",
+"value": 37075,
+"source": "Thom_Tillis"
+},
+{
+"answer": "Tom Cotton",
+"value": 29130,
+"source": "Tom_Cotton"
+},
+{
+"answer": "Colonel Tom Parker",
+"value": 38492,
+"source": "Colonel_Tom_Parker"
+},
+{
+"answer": "Tom Aspinall",
+"value": 67973,
+"source": "Tom_Aspinall"
+},
+{
+"answer": "Tom Wolfe",
+"value": 20545,
+"source": "Tom_Wolfe"
+},
+{
+"answer": "Tom Hopper",
+"value": 34154,
+"source": "Tom_Hopper"
+},
+{
+"answer": "Tommy Lasorda",
+"value": 14958,
+"source": "Tommy_Lasorda"
+},
+{
+"answer": "Tom Sandoval",
+"value": 29568,
+"source": "Tom_Sandoval"
+},
+{
+"answer": "Thomas Rhett",
+"value": 20471,
+"source": "Thomas_Rhett"
+},
+{
+"answer": "Tom Hayden",
+"value": 27123,
+"source": "Tom_Hayden"
+},
+{
+"answer": "Thomas Keller",
+"value": 19647,
+"source": "Thomas_Keller"
+},
+{
+"answer": "Tom Glavine",
+"value": 12259,
+"source": "Tom_Glavine"
+},
+{
+"answer": "Thomas Wolfe",
+"value": 18398,
+"source": "Thomas_Wolfe"
+},
+{
+"answer": "Tom Kaulitz",
+"value": 96237,
+"source": "Tokio_Hotel"
+},
+{
+"answer": "Tom Cullen",
+"value": 27969,
+"source": "Tom_Cullen"
+},
+{
+"answer": "Thomas Dolby",
+"value": 18481,
+"source": "Thomas_Dolby"
+},
+{
+"answer": "Tom Steyer",
+"value": 21848,
+"source": "Tom_Steyer"
+},
+{
+"answer": "Tom Watson",
+"value": 11362,
+"source": "Tom_Watson_(golfer)"
+},
+{
+"answer": "Tom Bosley",
+"value": 23023,
+"source": "Tom_Bosley"
+},
+{
+"answer": "Tom Glynn-Carney",
+"value": 22173,
+"source": "Tom_Glynn-Carney"
+},
+{
+"answer": "Thomas Kinkade",
+"value": 16915,
+"source": "Thomas_Kinkade"
+},
+{
+"answer": "Thomas Malthus",
+"value": 13387,
+"source": "Thomas_Robert_Malthus"
+},
+{
+"answer": "Tom Coughlin",
+"value": 8848,
+"source": "Tom_Coughlin"
+},
+{
+"answer": "Tom Thibodeau",
+"value": 8842,
+"source": "Tom_Thibodeau"
+},
+{
+"answer": "Tom Tucker",
+"value": null,
+"source": null
+},
+{
+"answer": "Tom Jackson",
+"value": 18523,
+"source": "Tom_Jackson_(actor)"
+},
+{
+"answer": "Tom Poston",
+"value": 17997,
+"source": "Tom_Poston"
+},
+{
+"answer": "Tom Kim",
+"value": 8553,
+"source": "Tom_Kim"
+},
+{
+"answer": "Tom Grennan",
+"value": 24991,
+"source": "Tom_Grennan"
+},
+{
+"answer": "Tom Heaton",
+"value": 23016,
+"source": "Tom_Heaton"
+},
+{
+"answer": "Tom Anderson",
+"value": 13828,
+"source": "Tom_Anderson"
+},
+{
+"answer": "Tom Fletcher",
+"value": 22260,
+"source": "Tom_Fletcher"
+},
+{
+"answer": "Tom Smothers",
+"value": 15013,
+"source": "Tom_Smothers"
+},
+{
+"answer": "Tommy Chong",
+"value": 56526,
+"source": "Tommy_Chong"
+},
+{
+"answer": "Tom Stoppard",
+"value": 27700,
+"source": "Tom_Stoppard"
+},
+{
+"answer": "Tom Lehrer",
+"value": 23279,
+"source": "Tom_Lehrer"
+},
+{
+"answer": "Thomas Piketty",
+"value": 10686,
+"source": "Thomas_Piketty"
+},
+{
+"answer": "Tom Fogerty",
+"value": 26492,
+"source": "Tom_Fogerty"
+},
+{
+"answer": "Tom Emmer",
+"value": 11046,
+"source": "Tom_Emmer"
+},
+{
+"answer": "Tommy Tuberville",
+"value": 50930,
+"source": "Tommy_Tuberville"
+},
+{
+"answer": "Tommy Wiseau",
+"value": 52519,
+"source": "Tommy_Wiseau"
+},
+{
+"answer": "Tom Daschle",
+"value": 10299,
+"source": "Tom_Daschle"
+},
+{
+"answer": "Tommy Morrison",
+"value": 55549,
+"source": "Tommy_Morrison"
+},
+{
+"answer": "Tom Mix",
+"value": 11997,
+"source": "Tom_Mix"
+},
+{
+"answer": "Tom Scott",
+"value": 18649,
+"source": "Tom_Scott_(presenter)"
+},
+{
+"answer": "Tom Mison",
+"value": 11196,
+"source": "Tom_Mison"
+},
+{
+"answer": "Tommy Paul",
+"value": 53507,
+"source": "Tommy_Paul_(tennis)"
+},
+{
+"answer": "Tommy DeVito",
+"value": 45404,
+"source": "Tommy_DeVito_(American_football)"
+},
+{
+"answer": "Tom Scholz",
+"value": 18525,
+"source": "Tom_Scholz"
+},
+{
+"answer": "Tom Odell",
+"value": 18102,
+"source": "Tom_Odell"
+},
+{
+"answer": "Tom Snyder",
+"value": 11208,
+"source": "Tom_Snyder"
+},
+{
+"answer": "Tom Papa",
+"value": 6779,
+"source": "Tom_Papa"
+},
+{
+"answer": "Thomas Cole",
+"value": 8538,
+"source": "Thomas_Cole"
+},
+{
+"answer": "Thomas Gainsborough",
+"value": 8362,
+"source": "Thomas_Gainsborough"
+},
+{
+"answer": "Tom Higgenson",
+"value": 19254,
+"source": "Plain_White_T's"
+},
+{
+"answer": "Tom Cleverley",
+"value": 15691,
+"source": "Tom_Cleverley"
+},
+{
+"answer": "Thomas Nast",
+"value": 8471,
+"source": "Thomas_Nast"
+},
+{
+"answer": "Tom Izzo",
+"value": 5000,
+"source": "Tom_Izzo"
+},
+{
+"answer": "Tom Lehman",
+"value": 5139,
+"source": "Tom_Lehman"
+},
+{
+"answer": "Tommy Fury",
+"value": 37883,
+"source": "Tommy_Fury"
+},
+{
+"answer": "Tom Ince",
+"value": 14893,
+"source": "Tom_Ince"
+},
+{
+"answer": "Tom Homan",
+"value": 22404,
+"source": "Tom_Homan"
+},
+{
+"answer": "Tommy Fleetwood",
+"value": 30867,
+"source": "Tommy_Fleetwood"
+},
+{
+"answer": "Tom Schwartz",
+"value": 8821,
+"source": "Tom_Schwartz"
+},
+{
+"answer": "Thomas Bryant",
+"value": 7048,
+"source": "Thomas_Bryant"
+},
+{
+"answer": "Thomas Friedman",
+"value": 7529,
+"source": "Thomas_L._Friedman"
+},
+{
+"answer": "Tommy Mottola",
+"value": 65889,
+"source": "Tommy_Mottola"
+},
+{
+"answer": "Tom Davies",
+"value": 12791,
+"source": "Tom_Davies_(footballer,_born_1998)"
+},
+{
+"answer": "Tommy Davidson",
+"value": 23984,
+"source": "Tommy_Davidson"
+},
+{
+"answer": "Thomas Jones",
+"value": 6739,
+"source": "Thomas_Jones_(American_football)"
+},
+{
+"answer": "Tom Araya",
+"value": 15987,
+"source": "Tom_Araya"
+},
+{
+"answer": "Tom McCarthy",
+"value": 17099,
+"source": "Tom_McCarthy_(director)"
+},
+{
+"answer": "Tom Colicchio",
+"value": 7731,
+"source": "Tom_Colicchio"
+},
+{
+"answer": "Tom Meighan",
+"value": 12366,
+"source": "Tom_Meighan"
+},
+{
+"answer": "Tom Kite",
+"value": 3844,
+"source": "Tom_Kite"
+},
+{
+"answer": "Tom Savini",
+"value": 15750,
+"source": "Tom_Savini"
+},
+{
+"answer": "Tom Flores",
+"value": 8760,
+"source": "Tom_Flores"
+},
+{
+"answer": "Thomas Sadoski",
+"value": 60431,
+"source": "Thomas_Sadoski"
+},
+{
+"answer": "Tom DeLay",
+"value": 6901,
+"source": "Tom_DeLay"
+},
+{
+"answer": "Thomas Bangalter",
+"value": 48732,
+"source": "Thomas_Bangalter"
+},
+{
+"answer": "Tom Cairney",
+"value": 11101,
+"source": "Tom_Cairney"
+},
+{
+"answer": "Tom Johnston",
+"value": 11539,
+"source": "Tom_Johnston_(musician)"
+},
+{
+"answer": "Tom Verlaine",
+"value": 12034,
+"source": "Tom_Verlaine"
+},
+{
+"answer": "Tom Pidcock",
+"value": 9689,
+"source": "Tom_Pidcock"
+},
+{
+"answer": "Tom Llamas",
+"value": 15104,
+"source": "Tom_Llamas"
+},
+{
+"answer": "Tom Chambers",
+"value": 8136,
+"source": "Tom_Chambers_(actor)"
+},
+{
+"answer": "Tommy John",
+"value": 20169,
+"source": "Tommy_John"
+},
+{
+"answer": "Tom Moore",
+"value": 7796,
+"source": "Tom_Moore_(American_football_coach,_born_1938)"
+},
+{
+"answer": "Tom Chaplin",
+"value": 10886,
+"source": "Tom_Chaplin"
+},
+{
+"answer": "Tommy Shaw",
+"value": 19354,
+"source": "Tommy_Shaw"
+},
+{
+"answer": "Tom Allen",
+"value": 17873,
+"source": "Tom_Allen_(comedian)"
+},
+{
+"answer": "Tom Vilsack",
+"value": 6474,
+"source": "Tom_Vilsack"
+},
+{
+"answer": "Tom Ridge",
+"value": 6324,
+"source": "Tom_Ridge"
+},
+{
+"answer": "Tom Keifer",
+"value": 11535,
+"source": "Tom_Keifer"
+},
+{
+"answer": "Tom T. Hall",
+"value": 10531,
+"source": "Tom_T._Hall"
+},
+{
+"answer": "Tom Hooper",
+"value": 11442,
+"source": "Tom_Hooper"
+},
+{
+"answer": "Tommy Cooper",
+"value": 20634,
+"source": "Tommy_Cooper"
+},
+{
+"answer": "Tom Heinsohn",
+"value": 7488,
+"source": "Tom_Heinsohn"
+},
+{
+"answer": "Thomas Wolsey",
+"value": 53218,
+"source": "Thomas_Wolsey"
+},
+{
+"answer": "Tom Gores",
+"value": 7953,
+"source": "Tom_Gores"
+},
+{
+"answer": "Thomas Doherty",
+"value": 37488,
+"source": "Thomas_Doherty_(actor)"
+},
+{
+"answer": "Tom Bradley",
+"value": 12116,
+"source": "Tom_Bradley_(mayor)"
+},
+{
+"answer": "Thomas Eakins",
+"value": 4425,
+"source": "Thomas_Eakins"
+},
+{
+"answer": "Tommy Ramone",
+"value": 19629,
+"source": "Tommy_Ramone"
+},
+{
+"answer": "Thomas Sankara",
+"value": 49496,
+"source": "Thomas_Sankara"
+},
+{
+"answer": "Tom Benson",
+"value": 6948,
+"source": "Tom_Benson"
+},
+{
+"answer": "Thomas F. Wilson",
+"value": 28345,
+"source": "Thomas_F._Wilson"
+},
+{
+"answer": "Thomas Kretschmann",
+"value": 25422,
+"source": "Thomas_Kretschmann"
+},
+{
+"answer": "Tom Crean",
+"value": 5806,
+"source": "Tom_Crean_(explorer)"
+},
+{
+"answer": "Thomas Ian Nicholas",
+"value": 24193,
+"source": "Thomas_Ian_Nicholas"
+},
+{
+"answer": "Tom Bailey",
+"value": 8646,
+"source": "Tom_Bailey_(musician)"
+},
+{
+"answer": "Tommy James",
+"value": 13530,
+"source": "Tommy_James"
+},
+{
+"answer": "Tom Hamilton",
+"value": 7783,
+"source": "Tom_Hamilton_(musician)"
+},
+{
+"answer": "Tom Kean",
+"value": 10002,
+"source": "Thomas_Kean"
+},
+{
+"answer": "Tom Suozzi",
+"value": 10682,
+"source": "Tom_Suozzi"
+},
+{
+"answer": "Tommy Steele",
+"value": 15671,
+"source": "Tommy_Steele"
+},
+{
+"answer": "Thomas Morstead",
+"value": 3073,
+"source": "Thomas_Morstead"
+},
+{
+"answer": "Tom Joyner",
+"value": 4901,
+"source": "Tom_Joyner"
+},
+{
+"answer": "Tom Curran",
+"value": 6672,
+"source": "Tom_Curran_(cricketer)"
+},
+{
+"answer": "Tom Huddlestone",
+"value": 6866,
+"source": "Tom_Huddlestone"
+},
+{
+"answer": "Tom Dwan",
+"value": 6136,
+"source": "Tom_Dwan"
+},
+{
+"answer": "Tom Wilson",
+"value": 5614,
+"source": "Tom_Wilson_(ice_hockey)"
+},
+{
+"answer": "Thomas Cranmer",
+"value": 23392,
+"source": "Thomas_Cranmer"
+},
+{
+"answer": "Tom Gugliotta",
+"value": 4677,
+"source": "Tom_Gugliotta"
+},
+{
+"answer": "Thomas Mars",
+"value": 18880,
+"source": "Thomas_Mars"
+},
+{
+"answer": "Tom Robbins",
+"value": 8027,
+"source": "Tom_Robbins"
+},
+{
+"answer": "Thomas Carlyle",
+"value": 19909,
+"source": "Thomas_Carlyle"
+},
+{
+"answer": "Thomas Dewey",
+"value": 23212,
+"source": "Thomas_E._Dewey"
+},
+{
+"answer": "Tom Coburn",
+"value": 3072,
+"source": "Tom_Coburn"
+},
+{
+"answer": "Thomas Tallis",
+"value": 17859,
+"source": "Thomas_Tallis"
+},
+{
+"answer": "Tom Paxton",
+"value": 6635,
+"source": "Tom_Paxton"
+},
+{
+"answer": "Thomas Newman",
+"value": 17274,
+"source": "Thomas_Newman"
+},
+{
+"answer": "Tommy Dorsey",
+"value": 9856,
+"source": "Tommy_Dorsey"
+},
+{
+"answer": "Tommy Edman",
+"value": 10085,
+"source": "Tommy_Edman"
+},
+{
+"answer": "Thomas Frank",
+"value": 29740,
+"source": "Thomas_Frank_(football_manager)"
+},
+{
+"answer": "Thomas Anders",
+"value": 17316,
+"source": "Thomas_Anders"
+},
+{
+"answer": "Tommy Kirk",
+"value": 14829,
+"source": "Tommy_Kirk"
+},
+{
+"answer": "Tom Robinson",
+"value": 6498,
+"source": "Tom_Robinson"
+},
+{
+"answer": "Tommy Emmanuel",
+"value": 11324,
+"source": "Tommy_Emmanuel"
+},
+{
+"answer": "Tom Finney",
+"value": 5048,
+"source": "Tom_Finney"
+},
+{
+"answer": "Tom Wolf",
+"value": 7598,
+"source": "Tom_Wolf"
+},
+{
+"answer": "Tom Shadyac",
+"value": 6787,
+"source": "Tom_Shadyac"
+},
+{
+"answer": "Thomas Merton",
+"value": 18249,
+"source": "Thomas_Merton"
+},
+{
+"answer": "Tommy Sands",
+"value": 14117,
+"source": "Tommy_Sands"
+},
+{
+"answer": "Tom Tykwer",
+"value": 6710,
+"source": "Tom_Tykwer"
+},
+{
+"answer": "Tom Herman",
+"value": 7991,
+"source": "Tom_Herman"
+},
+{
+"answer": "Tom Curry",
+"value": 4450,
+"source": "Tom_Curry_(rugby_union)"
+},
+{
+"answer": "Tom Harkin",
+"value": 7429,
+"source": "Tom_Harkin"
+},
+{
+"answer": "Tommy Dreamer",
+"value": 9651,
+"source": "Tommy_Dreamer"
+},
+{
+"answer": "Tom Kristensen",
+"value": 4182,
+"source": "Tom_Kristensen"
+},
+{
+"answer": "Tommy Rettig",
+"value": 12733,
+"source": "Tommy_Rettig"
+},
+{
+"answer": "Tommy Rees",
+"value": 9808,
+"source": "Tommy_Rees_(American_football)"
+},
+{
+"answer": "Tommy Pham",
+"value": 8823,
+"source": "Tommy_Pham"
+},
+{
+"answer": "Thomas Harris",
+"value": 17337,
+"source": "Thomas_Harris"
+},
+{
+"answer": "Tommy Caldwell",
+"value": 10431,
+"source": "Tommy_Caldwell"
+},
+{
+"answer": "Tom Gordon",
+"value": 3339,
+"source": "Tom_Gordon"
+},
+{
+"answer": "Tom Holkenborg",
+"value": 6405,
+"source": "Tom_Holkenborg"
+},
+{
+"answer": "Thomas Dekker",
+"value": 14224,
+"source": "Thomas_Dekker_(actor)"
+},
+{
+"answer": "Tom Perrotta",
+"value": 5968,
+"source": "Tom_Perrotta"
+},
+{
+"answer": "Tommy Thayer",
+"value": 9120,
+"source": "Tommy_Thayer"
+},
+{
+"answer": "Tom Misch",
+"value": 5033,
+"source": "Tom_Misch"
+},
+{
+"answer": "Tom Kelly",
+"value": 2942,
+"source": "Tom_Kelly_(musician)"
+},
+{
+"answer": "Tommy Thompson",
+"value": 7442,
+"source": "Tommy_Thompson"
+},
+{
+"answer": "Thomas Kuhn",
+"value": 14085,
+"source": "Thomas_Kuhn"
+},
+{
+"answer": "Tommy Davis",
+"value": 9148,
+"source": "Tommy_Davis_(Scientology)"
+},
+{
+"answer": "Tom Rush",
+"value": 4240,
+"source": "Tom_Rush"
+},
+{
+"answer": "Thomas Meunier",
+"value": 19894,
+"source": "Thomas_Meunier"
+},
+{
+"answer": "Thomas Castellanos",
+"value": 22000,
+"source": "Tommy_Castellanos"
+},
+{
+"answer": "Tom Lawlor",
+"value": 2934,
+"source": "Tom_Lawlor"
+},
+{
+"answer": "Tom Dumont",
+"value": 3897,
+"source": "Tom_Dumont"
+},
+{
+"answer": "Thomas Davis",
+"value": 946,
+"source": "Thomas_Davis_(Young_Irelander)"
+},
+{
+"answer": "Tom Fontana",
+"value": 4607,
+"source": "Tom_Fontana"
+},
+{
+"answer": "Tom Barrasso",
+"value": 2443,
+"source": "Tom_Barrasso"
+},
+{
+"answer": "Tommy Haas",
+"value": 7041,
+"source": "Tommy_Haas"
+},
+{
+"answer": "Tom Perez",
+"value": 5152,
+"source": "Tom_Perez"
+},
+{
+"answer": "Tom Foley",
+"value": 5570,
+"source": "Tom_Foley"
+},
+{
+"answer": "Tom Walker",
+"value": 3100,
+"source": "Tom_Walker_(comedian)"
+},
+{
+"answer": "Tom Dempsey",
+"value": 5539,
+"source": "Tom_Dempsey"
+},
+{
+"answer": "Tom Rinaldi",
+"value": 1728,
+"source": "Tom_Rinaldi"
+},
+{
+"answer": "Tom McClintock",
+"value": 5114,
+"source": "Tom_McClintock"
+},
+{
+"answer": "Tom MacDonald",
+"value": 22731,
+"source": "Tom_MacDonald_(rapper)"
+},
+{
+"answer": "Tom Latham",
+"value": 2552,
+"source": "Tom_Latham_(cricketer)"
+},
+{
+"answer": "Thomas Crapper",
+"value": 13022,
+"source": "Thomas_Crapper"
+},
+{
+"answer": "Tom Browning",
+"value": 1913,
+"source": "Tom_Browning"
+},
+{
+"answer": "Thomas Mattingly",
+"value": 14568,
+"source": "Ken_Mattingly"
+},
+{
+"answer": "Tom Lantos",
+"value": 4871,
+"source": "Tom_Lantos"
+},
+{
+"answer": "Tom Zbikowski",
+"value": 1980,
+"source": "Tom_Zbikowski"
+},
+{
+"answer": "Tom Dumoulin",
+"value": 1991,
+"source": "Tom_Dumoulin"
+},
+{
+"answer": "Tom Candiotti",
+"value": 1613,
+"source": "Tom_Candiotti"
+},
+{
+"answer": "Thomas Vinterberg",
+"value": 8821,
+"source": "Thomas_Vinterberg"
+},
+{
+"answer": "Tom Henke",
+"value": 1475,
+"source": "Tom_Henke"
+},
+{
+"answer": "Tom Carper",
+"value": 3848,
+"source": "Tom_Carper"
+},
+{
+"answer": "Tom Menino",
+"value": 3618,
+"source": "Thomas_Menino"
+},
+{
+"answer": "Thomas Nagel",
+"value": 9547,
+"source": "Thomas_Nagel"
+},
+{
+"answer": "Tom Verducci",
+"value": 1176,
+"source": "Tom_Verducci"
+},
+{
+"answer": "Thomas Wyatt",
+"value": 9736,
+"source": "Thomas_Wyatt_(poet)"
+},
+{
+"answer": "Tom Skilling",
+"value": 3502,
+"source": "Tom_Skilling"
+},
+{
+"answer": "Tom Price",
+"value": 3897,
+"source": "Tom_Price_(American_politician)"
+},
+{
+"answer": "Tom Paciorek",
+"value": 1473,
+"source": "Tom_Paciorek"
+},
+{
+"answer": "Tom Boonen",
+"value": 1787,
+"source": "Tom_Boonen"
+},
+{
+"answer": "Tom Udall",
+"value": 3744,
+"source": "Tom_Udall"
+},
+{
+"answer": "Tom Corbett",
+"value": 3615,
+"source": "Tom_Corbett"
+},
+{
+"answer": "Tom Gola",
+"value": 1324,
+"source": "Tom_Gola"
+},
+{
+"answer": "Tommy Tune",
+"value": 7601,
+"source": "Tommy_Tune"
+},
+{
+"answer": "Tommy Stinson",
+"value": 6278,
+"source": "Tommy_Stinson"
+},
+{
+"answer": "Thomas Lemar",
+"value": 12781,
+"source": "Thomas_Lemar"
+},
+{
+"answer": "Tommy Cash",
+"value": 7480,
+"source": "Tommy_Cash_(rapper)"
+},
+{
+"answer": "Thomas Fairfax",
+"value": 9032,
+"source": "Thomas_Fairfax"
+},
+{
+"answer": "Thomas Huxley",
+"value": 10305,
+"source": "Thomas_Henry_Huxley"
+},
+{
+"answer": "Thomas Gage",
+"value": 8998,
+"source": "Thomas_Gage"
+},
+{
+"answer": "Thomas Eagleton",
+"value": 9264,
+"source": "Thomas_Eagleton"
+},
+{
+"answer": "Thomas Gravesen",
+"value": 11624,
+"source": "Thomas_Gravesen"
+},
+{
+"answer": "Tom Brunansky",
+"value": 973,
+"source": "Tom_Brunansky"
+},
+{
+"answer": "Tom Sneva",
+"value": 1371,
+"source": "Tom_Sneva"
+},
+{
+"answer": "Thomas Bernhard",
+"value": 7657,
+"source": "Thomas_Bernhard"
+},
+{
+"answer": "Tom Kerridge",
+"value": 14631,
+"source": "Tom_Kerridge"
+},
+{
+"answer": "Thomas Tull",
+"value": 8893,
+"source": "Thomas_Tull"
+},
+{
+"answer": "Tom Costello",
+"value": 2119,
+"source": "Tom_Costello_(journalist)"
+},
+{
+"answer": "Tommy Boyce",
+"value": 6037,
+"source": "Boyce_and_Hart"
+},
+{
+"answer": "Thomas Vermaelen",
+"value": 9677,
+"source": "Thomas_Vermaelen"
+},
+{
+"answer": "Tommy Maddox",
+"value": 3508,
+"source": "Tommy_Maddox"
+},
+{
+"answer": "Thomas Mallory",
+"value": 6639,
+"source": "Thomas_Malory"
+},
+{
+"answer": "Tommy Roe",
+"value": 5113,
+"source": "Tommy_Roe"
+},
+{
+"answer": "Tommy Aldridge",
+"value": 11430,
+"source": "Tommy_Aldridge"
+},
+{
+"answer": "Tom Rathman",
+"value": 2536,
+"source": "Tom_Rathman"
+},
+{
+"answer": "Tom Ricketts",
+"value": 673,
+"source": "Tom_Ricketts"
+},
+{
+"answer": "Tom Tancredo",
+"value": 2020,
+"source": "Tom_Tancredo"
+},
+{
+"answer": "Tommy Bowden",
+"value": 3411,
+"source": "Tommy_Bowden"
+},
+{
+"answer": "Thomas Schlamme",
+"value": 5354,
+"source": "Thomas_Schlamme"
+},
+{
+"answer": "Tom Peters",
+"value": 1517,
+"source": "Tom_Peters"
+},
+{
+"answer": "Tommy Burns",
+"value": 3699,
+"source": "Tommy_Burns_(Canadian_boxer)"
+},
+{
+"answer": "Tommy Lloyd",
+"value": 2744,
+"source": "Tommy_Lloyd"
+},
+{
+"answer": "Tommy Kramer",
+"value": 2641,
+"source": "Tommy_Kramer"
+},
+{
+"answer": "Thomas Cook",
+"value": 6619,
+"source": "Thomas_Cook"
+},
+{
+"answer": "Thomas Barbusca",
+"value": 4578,
+"source": "Thomas_Barbusca"
+},
+{
+"answer": "Tom Fears",
+"value": 1533,
+"source": "Tom_Fears"
+},
+{
+"answer": "Thomas Hitzlsperger",
+"value": 7218,
+"source": "Thomas_Hitzlsperger"
+},
+{
+"answer": "Tommy Tremble",
+"value": 2007,
+"source": "Tommy_Tremble"
+},
+{
+"answer": "Thomas Telford",
+"value": 5253,
+"source": "Thomas_Telford"
+},
+{
+"answer": "Thomas Hart Benton",
+"value": 5003,
+"source": "Thomas_Hart_Benton_(painter)"
+},
+{
+"answer": "Thomas Keneally",
+"value": 4322,
+"source": "Thomas_Keneally"
+},
+{
+"answer": "Thomas Young",
+"value": 5226,
+"source": "Thomas_Young_(scientist)"
+},
+{
+"answer": "Tommy Richman",
+"value": 7247,
+"source": "Tommy_Richman"
+},
+{
+"answer": "Tom Kennedy",
+"value": 7005,
+"source": "Tom_Kennedy_(television_host)"
+},
+{
+"answer": "Thomas Kuc",
+"value": 7686,
+"source": "Game_Shakers"
+},
+{
+"answer": "Tommy Kahnle",
+"value": 1940,
+"source": "Tommy_Kahnle"
+},
+{
+"answer": "Thomas Carter",
+"value": 3053,
+"source": "Thomas_Carter_(director)"
+},
+{
+"answer": "Tom Matte",
+"value": 1057,
+"source": "Tom_Matte"
+},
+{
+"answer": "Tom Clark",
+"value": 527,
+"source": "Tom_Clark_(journalist)"
+},
+{
+"answer": "Tommy Amaker",
+"value": 1486,
+"source": "Tommy_Amaker"
+},
+{
+"answer": "Tommy Tiernan",
+"value": 8121,
+"source": "Tommy_Tiernan"
+},
+{
+"answer": "Thomas Gray",
+"value": 3274,
+"source": "Thomas_Gray"
+},
+{
+"answer": "Tommy Nobis",
+"value": 1952,
+"source": "Tommy_Nobis"
+},
+{
+"answer": "Tommy McDonald",
+"value": 1937,
+"source": "Tommy_McDonald_(American_football)"
+},
+{
+"answer": "Tom Nalen",
+"value": 866,
+"source": "Tom_Nalen"
+},
+{
+"answer": "Tom Mack",
+"value": 786,
+"source": "Tom_Mack"
+},
+{
+"answer": "Tom Thomson",
+"value": 6118,
+"source": "Tom_Thomson"
+},
+{
+"answer": "Tommy Armour",
+"value": 1574,
+"source": "Tommy_Armour"
+},
+{
+"answer": "Thomas Bach",
+"value": 3903,
+"source": "Thomas_Bach"
+},
+{
+"answer": "Thomas Muster",
+"value": 4333,
+"source": "Thomas_Muster"
+},
+{
+"answer": "Tommy Herr",
+"value": 1469,
+"source": "Tom_Herr"
+},
+{
+"answer": "Thomas Newcomen",
+"value": 3417,
+"source": "Thomas_Newcomen"
+},
+{
+"answer": "Tommy La Stella",
+"value": 1315,
+"source": "Tommy_La_Stella"
+},
+{
+"answer": "Thomas Hammock",
+"value": 5027,
+"source": "Thomas_Hammock"
+},
+{
+"answer": "Tommy Hunter",
+"value": 1215,
+"source": "Tommy_Hunter"
+},
+{
+"answer": "Thomas Hutchinson",
+"value": 2885,
+"source": "Thomas_Hutchinson_(governor)"
+},
+{
+"answer": "Thomas Lipton",
+"value": 3275,
+"source": "Thomas_Lipton"
+},
+{
+"answer": "Tom Rafferty",
+"value": 490,
+"source": "Tom_Rafferty"
+},
+{
+"answer": "Thomas Pinckney",
+"value": 2670,
+"source": "Thomas_Pinckney"
+},
+{
+"answer": "Tom Banks",
+"value": 448,
+"source": "Tom_Banks_(American_football)"
+},
+{
+"answer": "Thomas Delaney",
+"value": 3780,
+"source": "Thomas_Delaney"
+},
+{
+"answer": "Thomas Robinson",
+"value": 4166,
+"source": "Thomas_Robinson_(basketball)"
+},
+{
+"answer": "Thomas Hooker",
+"value": 2498,
+"source": "Thomas_Hooker"
+},
+{
+"answer": "Tommy Aaron",
+"value": 1156,
+"source": "Tommy_Aaron"
+},
+{
+"answer": "Tommy Robredo",
+"value": 1079,
+"source": "Tommy_Robredo"
+},
+{
+"answer": "Thomas Kyd",
+"value": 1996,
+"source": "Thomas_Kyd"
+},
+{
+"answer": "Thomas Hassler",
+"value": 3510,
+"source": "Thomas_Häßler"
+},
+{
+"answer": "Thomas Arne",
+"value": 1460,
+"source": "Thomas_Arne"
+},
+{
+"answer": "Tommy Farr",
+"value": 1027,
+"source": "Tommy_Farr"
+},
+{
+"answer": "Thomas Mifflin",
+"value": 2726,
+"source": "Thomas_Mifflin"
+},
+{
+"answer": "Thomas Burberry",
+"value": 2625,
+"source": "Thomas_Burberry"
+},
+{
+"answer": "Thomas Hunt Morgan",
+"value": 2525,
+"source": "Thomas_Hunt_Morgan"
+},
+{
+"answer": "Thomas Sanders",
+"value": 4360,
+"source": "Thomas_Sanders_(entertainer)"
+},
+{
+"answer": "Tommy Loughran",
+"value": 970,
+"source": "Tommy_Loughran"
+},
+{
+"answer": "Tom Bradby",
+"value": 4818,
+"source": "Tom_Bradby"
+},
+{
+"answer": "Thomas Middleton",
+"value": 1773,
+"source": "Thomas_Middleton"
+},
+{
+"answer": "Tommy Henrich",
+"value": 719,
+"source": "Tommy_Henrich"
+},
+{
+"answer": "Tommy Milone",
+"value": 690,
+"source": "Tommy_Milone"
+},
+{
+"answer": "Tom Weiskopf",
+"value": 3485,
+"source": "Tom_Weiskopf"
+},
+{
+"answer": "Thomas Sorensen",
+"value": 2821,
+"source": "Thomas_Sørensen"
+},
+{
+"answer": "Tommy Bolt",
+"value": 686,
+"source": "Tommy_Bolt"
+},
+{
+"answer": "Thomas Pesquet",
+"value": 2019,
+"source": "Thomas_Pesquet"
+},
+{
+"answer": "Tommy Moe",
+"value": 423,
+"source": "Tommy_Moe"
+},
+{
+"answer": "Thomas Johansson",
+"value": 2366,
+"source": "Thomas_Johansson"
+},
+{
+"answer": "Tommy Hitchcock",
+"value": 573,
+"source": "Tommy_Hitchcock_Jr."
+},
+{
+"answer": "Tommy Gibbons",
+"value": 522,
+"source": "Tommy_Gibbons"
+},
+{
+"answer": "Thomas Vanek",
+"value": 2427,
+"source": "Thomas_Vanek"
+},
+{
+"answer": "Thomas Enqvist",
+"value": 1873,
+"source": "Thomas_Enqvist"
+},
+{
+"answer": "Tom Aikens",
+"value": 3167,
+"source": "Tom_Aikens"
+},
+{
+"answer": "Tom Pelissero",
+"value": 3390,
+"source": "Tom_Pelissero"
+},
+{
+"answer": "Thomas Brown",
+"value": 2175,
+"source": "Thomas_Brown_(American_football_coach)"
+},
+{
+"answer": "Tommy Ford",
+"value": 86,
+"source": "Tommy_Ford_(skier)"
+},
+{
+"answer": "Thomas N'Kono",
+"value": 2747,
+"source": "Thomas_N'Kono"
+},
+{
+"answer": "Thomas Watson",
+"value": 1366,
+"source": "Thomas_Watson_(Puritan)"
+},
+{
+"answer": "Thomas Moran",
+"value": 2206,
+"source": "Thomas_Moran"
+},
+{
+"answer": "Tom Tupa",
+"value": 2259,
+"source": "Tom_Tupa"
+},
+{
+"answer": "Thomas Sumter",
+"value": 3178,
+"source": "Thomas_Sumter"
+},
+{
+"answer": "Thomas McKean",
+"value": 2936,
+"source": "Thomas_McKean"
+},
+{
+"answer": "Thomas Bjorn",
+"value": 1121,
+"source": "Thomas_Bjørn"
+},
+{
+"answer": "Thomas Chabot",
+"value": 1380,
+"source": "Thomas_Chabot"
+},
+{
+"answer": "Tom Brands",
+"value": 1858,
+"source": "Tom_Brands"
+},
+{
+"answer": "Thomas Detry",
+"value": 932,
+"source": "Thomas_Detry"
+},
+{
+"answer": "Thomas Jackson",
+"value": 460,
+"source": "Thomas_Jackson_(actor)"
+},
+{
+"answer": "Thomas Pieters",
+"value": 773,
+"source": "Thomas_Pieters"
+},
+{
+"answer": "Thomas Stafford",
+"value": 705,
+"source": "Thomas_Stafford_(rebel)"
+},
+{
+"answer": "Thomas Marshall",
+"value": 384,
+"source": "Thomas_Marshall_(Virginia_politician,_born_1784)"
+},
+{
+"answer": "Thomas Cavendish",
+"value": 1788,
+"source": "Thomas_Cavendish"
+},
+{
+"answer": "Tom Herr",
+"value": 1469,
+"source": "Tom_Herr"
+},
+{
+"answer": "Thomas Nelson Jr.",
+"value": 1949,
+"source": "Thomas_Nelson_Jr."
+},
+{
+"answer": "Thomas Voeckler",
+"value": 720,
+"source": "Thomas_Voeckler"
+},
+{
+"answer": "Thomas Welsh",
+"value": 904,
+"source": "Thomas_Welsh_(basketball)"
+},
+{
+"answer": "Tom Wesselmann",
+"value": 1023,
+"source": "Tom_Wesselmann"
+},
+{
+"answer": "Thomas Roberts",
+"value": 1377,
+"source": "Thomas_Roberts_(television_journalist)"
+},
+{
+"answer": "Thomas Dimitroff",
+"value": 810,
+"source": "Thomas_Dimitroff"
+},
+{
+"answer": "Thomas Rohler",
+"value": 877,
+"source": "Thomas_Röhler"
+},
+{
+"answer": "Thomas Steen",
+"value": 850,
+"source": "Thomas_Steen"
+},
+{
+"answer": "Tom Grunick",
+"value": null,
+"source": null
+},
+{
+"answer": "Tom Hammond",
+"value": 1204,
+"source": "Tom_Hammond"
+},
+{
+"answer": "Thomas Greiss",
+"value": 514,
+"source": "Thomas_Greiss"
+},
+{
+"answer": "Thomas Lynch Jr.",
+"value": 1281,
+"source": "Thomas_Lynch_Jr."
+},
+{
+"answer": "Tom Cheek",
+"value": 1067,
+"source": "Tom_Cheek"
+},
+{
+"answer": "Tom Walsh",
+"value": 743,
+"source": "Tom_Walsh_(shot_putter)"
+},
+{
+"answer": "Tom Okker",
+"value": 853,
+"source": "Tom_Okker"
+},
+{
+"answer": "Thomas Conway",
+"value": 1142,
+"source": "Thomas_Conway"
+},
+{
+"answer": "Tommy Kono",
+"value": 678,
+"source": "Tommy_Kono"
+},
+{
+"answer": "Thomas Stone",
+"value": 990,
+"source": "Thomas_Stone"
+},
+{
+"answer": "Thomas Heyward Jr.",
+"value": 905,
+"source": "Thomas_Heyward_Jr."
+},
+{
+"answer": "Tom Jager",
+"value": 441,
+"source": "Tom_Jager"
+},
+{
+"answer": "Tom Durkin",
+"value": 537,
+"source": "Tom_Durkin_(sportscaster)"
+},
+{
+"answer": "Tom Jarriel",
+"value": 253,
+"source": "Tom_Jarriel"
+},
+{
+"answer": "Tom Avery",
+"value": 221,
+"source": "Tom_Avery"
+},
+{
+"answer": "Thomas Fitzsimons",
+"value": 510,
+"source": "Thomas_Fitzsimons"
+}
+]
+}

@@ -1,0 +1,3146 @@
+{
+"question": "Name a movie sequel by its full title (any part two or later; reboots and remakes do not count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Dark Knight",
+"value": 171079,
+"source": "The_Dark_Knight"
+},
+{
+"answer": "Avengers: Endgame",
+"value": 315476,
+"source": "Avengers:_Endgame"
+},
+{
+"answer": "Top Gun: Maverick",
+"value": 168457,
+"source": "Top_Gun:_Maverick"
+},
+{
+"answer": "Terminator 2: Judgment Day",
+"value": 93229,
+"source": "Terminator_2:_Judgment_Day"
+},
+{
+"answer": "The Godfather Part II",
+"value": 88280,
+"source": "The_Godfather_Part_II"
+},
+{
+"answer": "Home Alone 2: Lost in New York",
+"value": 103037,
+"source": "Home_Alone_2:_Lost_in_New_York"
+},
+{
+"answer": "The Dark Knight Rises",
+"value": 165035,
+"source": "The_Dark_Knight_Rises"
+},
+{
+"answer": "Avengers: Infinity War",
+"value": 107170,
+"source": "Avengers:_Infinity_War"
+},
+{
+"answer": "Aliens",
+"value": 77656,
+"source": "Aliens_(film)"
+},
+{
+"answer": "Deadpool & Wolverine",
+"value": 149499,
+"source": "Deadpool_&_Wolverine"
+},
+{
+"answer": "The Empire Strikes Back",
+"value": 59662,
+"source": "The_Empire_Strikes_Back"
+},
+{
+"answer": "Avatar: The Way of Water",
+"value": 81336,
+"source": "Avatar:_The_Way_of_Water"
+},
+{
+"answer": "The Lord of the Rings: The Return of the King",
+"value": 72887,
+"source": "The_Lord_of_the_Rings:_The_Return_of_the_King"
+},
+{
+"answer": "Toy Story 3",
+"value": 62823,
+"source": "Toy_Story_3"
+},
+{
+"answer": "Spider-Man: No Way Home",
+"value": 137901,
+"source": "Spider-Man:_No_Way_Home"
+},
+{
+"answer": "Jurassic World",
+"value": 75784,
+"source": "Jurassic_World"
+},
+{
+"answer": "Spider-Man: Across the Spider-Verse",
+"value": 119448,
+"source": "Spider-Man:_Across_the_Spider-Verse"
+},
+{
+"answer": "Star Wars: The Force Awakens",
+"value": 137748,
+"source": "Star_Wars:_The_Force_Awakens"
+},
+{
+"answer": "Dune: Part Two",
+"value": 189785,
+"source": "Dune:_Part_Two"
+},
+{
+"answer": "Blade Runner 2049",
+"value": 171171,
+"source": "Blade_Runner_2049"
+},
+{
+"answer": "Toy Story 2",
+"value": 52966,
+"source": "Toy_Story_2"
+},
+{
+"answer": "Spider-Man 2",
+"value": 58237,
+"source": "Spider-Man_2"
+},
+{
+"answer": "The Lord of the Rings: The Two Towers",
+"value": 55444,
+"source": "The_Lord_of_the_Rings:_The_Two_Towers"
+},
+{
+"answer": "Return of the Jedi",
+"value": 52093,
+"source": "Return_of_the_Jedi"
+},
+{
+"answer": "Captain America: Civil War",
+"value": 73963,
+"source": "Captain_America:_Civil_War"
+},
+{
+"answer": "Inside Out 2",
+"value": 56639,
+"source": "Inside_Out_2"
+},
+{
+"answer": "The Lost World: Jurassic Park",
+"value": 57544,
+"source": "The_Lost_World:_Jurassic_Park"
+},
+{
+"answer": "Indiana Jones and the Temple of Doom",
+"value": 55312,
+"source": "Indiana_Jones_and_the_Temple_of_Doom"
+},
+{
+"answer": "Mad Max: Fury Road",
+"value": 76695,
+"source": "Mad_Max:_Fury_Road"
+},
+{
+"answer": "The Phantom Menace",
+"value": 72449,
+"source": "Star_Wars:_Episode_I_–_The_Phantom_Menace"
+},
+{
+"answer": "Harry Potter and the Chamber of Secrets",
+"value": 49334,
+"source": "Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+},
+{
+"answer": "Indiana Jones and the Last Crusade",
+"value": 52797,
+"source": "Indiana_Jones_and_the_Last_Crusade"
+},
+{
+"answer": "Star Wars: The Last Jedi",
+"value": 66144,
+"source": "Star_Wars:_The_Last_Jedi"
+},
+{
+"answer": "Shrek 2",
+"value": 43861,
+"source": "Shrek_2"
+},
+{
+"answer": "The Godfather Part III",
+"value": 61235,
+"source": "The_Godfather_Part_III"
+},
+{
+"answer": "Frozen II",
+"value": 45223,
+"source": "Frozen_2"
+},
+{
+"answer": "Thor: Ragnarok",
+"value": 56769,
+"source": "Thor:_Ragnarok"
+},
+{
+"answer": "Captain America: The Winter Soldier",
+"value": 56190,
+"source": "Captain_America:_The_Winter_Soldier"
+},
+{
+"answer": "The Hunger Games: Catching Fire",
+"value": 63796,
+"source": "The_Hunger_Games:_Catching_Fire"
+},
+{
+"answer": "Moana 2",
+"value": 51578,
+"source": "Moana_2"
+},
+{
+"answer": "John Wick: Chapter 4",
+"value": 85039,
+"source": "John_Wick:_Chapter_4"
+},
+{
+"answer": "Spider-Man 3",
+"value": 61588,
+"source": "Spider-Man_3"
+},
+{
+"answer": "Iron Man 2",
+"value": 52090,
+"source": "Iron_Man_2"
+},
+{
+"answer": "Harry Potter and the Deathly Hallows",
+"value": 59580,
+"source": "Harry_Potter_and_the_Deathly_Hallows_–_Part_2"
+},
+{
+"answer": "Iron Man 3",
+"value": 48513,
+"source": "Iron_Man_3"
+},
+{
+"answer": "Rocky IV",
+"value": 42612,
+"source": "Rocky_IV"
+},
+{
+"answer": "Harry Potter and the Goblet of Fire",
+"value": 57134,
+"source": "Harry_Potter_and_the_Goblet_of_Fire_(film)"
+},
+{
+"answer": "Deadpool 2",
+"value": 43796,
+"source": "Deadpool_2"
+},
+{
+"answer": "Revenge of the Sith",
+"value": 49588,
+"source": "Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+},
+{
+"answer": "Pirates of the Caribbean: Dead Man's Chest",
+"value": 56614,
+"source": "Pirates_of_the_Caribbean:_Dead_Man's_Chest"
+},
+{
+"answer": "Harry Potter and the Prisoner of Azkaban",
+"value": 53481,
+"source": "Harry_Potter_and_the_Prisoner_of_Azkaban_(film)"
+},
+{
+"answer": "Pirates of the Caribbean: At World's End",
+"value": 54928,
+"source": "Pirates_of_the_Caribbean:_At_World's_End"
+},
+{
+"answer": "The Matrix Reloaded",
+"value": 44140,
+"source": "The_Matrix_Reloaded"
+},
+{
+"answer": "Rocky II",
+"value": 35276,
+"source": "Rocky_II"
+},
+{
+"answer": "Back to the Future Part II",
+"value": 34958,
+"source": "Back_to_the_Future_Part_II"
+},
+{
+"answer": "Incredibles 2",
+"value": 38864,
+"source": "Incredibles_2"
+},
+{
+"answer": "Cars 2",
+"value": 39186,
+"source": "Cars_2"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 2",
+"value": 39892,
+"source": "Guardians_of_the_Galaxy_Vol._2"
+},
+{
+"answer": "Rocky III",
+"value": 37836,
+"source": "Rocky_III"
+},
+{
+"answer": "Furious 7",
+"value": 52769,
+"source": "Furious_7"
+},
+{
+"answer": "Attack of the Clones",
+"value": 43004,
+"source": "Star_Wars:_Episode_II_–_Attack_of_the_Clones"
+},
+{
+"answer": "Mission: Impossible - Fallout",
+"value": 51814,
+"source": "Mission:_Impossible_–_Fallout"
+},
+{
+"answer": "John Wick: Chapter 2",
+"value": 39705,
+"source": "John_Wick:_Chapter_2"
+},
+{
+"answer": "Harry Potter and the Order of the Phoenix",
+"value": 47388,
+"source": "Harry_Potter_and_the_Order_of_the_Phoenix_(film)"
+},
+{
+"answer": "Harry Potter and the Half-Blood Prince",
+"value": 47360,
+"source": "Harry_Potter_and_the_Half-Blood_Prince_(film)"
+},
+{
+"answer": "Toy Story 5",
+"value": 309251,
+"source": "Toy_Story_5"
+},
+{
+"answer": "Finding Dory",
+"value": 35749,
+"source": "Finding_Dory"
+},
+{
+"answer": "Mockingjay",
+"value": 42481,
+"source": "The_Hunger_Games:_Mockingjay_–_Part_1"
+},
+{
+"answer": "The Twilight Saga: New Moon",
+"value": 40814,
+"source": "The_Twilight_Saga:_New_Moon"
+},
+{
+"answer": "Creed III",
+"value": 55202,
+"source": "Creed_III"
+},
+{
+"answer": "The Fast and the Furious: Tokyo Drift",
+"value": 44972,
+"source": "The_Fast_and_the_Furious:_Tokyo_Drift"
+},
+{
+"answer": "Creed II",
+"value": 39008,
+"source": "Creed_II"
+},
+{
+"answer": "Mission: Impossible - Ghost Protocol",
+"value": 45514,
+"source": "Mission:_Impossible_–_Ghost_Protocol"
+},
+{
+"answer": "The Matrix Revolutions",
+"value": 36082,
+"source": "The_Matrix_Revolutions"
+},
+{
+"answer": "Toy Story 4",
+"value": 87449,
+"source": "Toy_Story_4"
+},
+{
+"answer": "The Bourne Supremacy",
+"value": 44118,
+"source": "The_Bourne_Supremacy_(film)"
+},
+{
+"answer": "Eclipse",
+"value": 38624,
+"source": "The_Twilight_Saga:_Eclipse"
+},
+{
+"answer": "Sonic the Hedgehog 3",
+"value": 61029,
+"source": "Sonic_the_Hedgehog_3_(film)"
+},
+{
+"answer": "Guardians of the Galaxy Vol. 3",
+"value": 83061,
+"source": "Guardians_of_the_Galaxy_Vol._3"
+},
+{
+"answer": "Happy Gilmore 2",
+"value": 48640,
+"source": "Happy_Gilmore_2"
+},
+{
+"answer": "The Bourne Ultimatum",
+"value": 41260,
+"source": "The_Bourne_Ultimatum_(film)"
+},
+{
+"answer": "Ocean's Twelve",
+"value": 41315,
+"source": "Ocean's_Twelve"
+},
+{
+"answer": "Mission: Impossible III",
+"value": 45403,
+"source": "Mission:_Impossible_III"
+},
+{
+"answer": "Meet the Fockers",
+"value": 51458,
+"source": "Meet_the_Fockers"
+},
+{
+"answer": "Despicable Me 4",
+"value": 62541,
+"source": "Despicable_Me_4"
+},
+{
+"answer": "Terminator 3: Rise of the Machines",
+"value": 45799,
+"source": "Terminator_3:_Rise_of_the_Machines"
+},
+{
+"answer": "Mission: Impossible 2",
+"value": 38119,
+"source": "Mission:_Impossible_2"
+},
+{
+"answer": "The Amazing Spider-Man 2",
+"value": 44616,
+"source": "The_Amazing_Spider-Man_2"
+},
+{
+"answer": "2 Fast 2 Furious",
+"value": 35474,
+"source": "2_Fast_2_Furious"
+},
+{
+"answer": "Despicable Me 2",
+"value": 25938,
+"source": "Despicable_Me_2"
+},
+{
+"answer": "Mamma Mia! Here We Go Again",
+"value": 47670,
+"source": "Mamma_Mia!_Here_We_Go_Again"
+},
+{
+"answer": "Scary Movie 2",
+"value": 52562,
+"source": "Scary_Movie_2"
+},
+{
+"answer": "Ocean's Thirteen",
+"value": 37289,
+"source": "Ocean's_Thirteen"
+},
+{
+"answer": "X2: X-Men United",
+"value": 80685,
+"source": "X2_(film)"
+},
+{
+"answer": "Cars 3",
+"value": 39689,
+"source": "Cars_3"
+},
+{
+"answer": "Zootopia 2",
+"value": 177696,
+"source": "Zootopia_2"
+},
+{
+"answer": "Batman Forever",
+"value": 68880,
+"source": "Batman_Forever"
+},
+{
+"answer": "Fast Five",
+"value": 30015,
+"source": "Fast_Five"
+},
+{
+"answer": "Gladiator II",
+"value": 130942,
+"source": "Gladiator_II"
+},
+{
+"answer": "A Quiet Place Part II",
+"value": 63214,
+"source": "A_Quiet_Place_Part_II"
+},
+{
+"answer": "Logan",
+"value": 68951,
+"source": "Logan_(film)"
+},
+{
+"answer": "Die Hard 2",
+"value": 21986,
+"source": "Die_Hard_2"
+},
+{
+"answer": "The Road Warrior",
+"value": 25073,
+"source": "Mad_Max_2"
+},
+{
+"answer": "Skyfall",
+"value": 115660,
+"source": "Skyfall"
+},
+{
+"answer": "Alien 3",
+"value": 42307,
+"source": "Alien_3"
+},
+{
+"answer": "Austin Powers: The Spy Who Shagged Me",
+"value": 30428,
+"source": "Austin_Powers:_The_Spy_Who_Shagged_Me"
+},
+{
+"answer": "Smile 2",
+"value": 71415,
+"source": "Smile_2"
+},
+{
+"answer": "Batman Returns",
+"value": 55606,
+"source": "Batman_Returns"
+},
+{
+"answer": "Wicked: For Good",
+"value": 74568,
+"source": "Wicked:_For_Good"
+},
+{
+"answer": "Austin Powers in Goldmember",
+"value": 29302,
+"source": "Austin_Powers_in_Goldmember"
+},
+{
+"answer": "22 Jump Street",
+"value": 32381,
+"source": "22_Jump_Street"
+},
+{
+"answer": "The Conjuring 2",
+"value": 35384,
+"source": "The_Conjuring_2"
+},
+{
+"answer": "Rush Hour 2",
+"value": 27097,
+"source": "Rush_Hour_2"
+},
+{
+"answer": "Men in Black II",
+"value": 27930,
+"source": "Men_in_Black_II"
+},
+{
+"answer": "Beetlejuice Beetlejuice",
+"value": 56363,
+"source": "Beetlejuice_Beetlejuice"
+},
+{
+"answer": "The Hangover Part II",
+"value": 25059,
+"source": "The_Hangover_Part_II"
+},
+{
+"answer": "Back to the Future Part III",
+"value": 22779,
+"source": "Back_to_the_Future_Part_III"
+},
+{
+"answer": "Men in Black 3",
+"value": 31362,
+"source": "Men_in_Black_3"
+},
+{
+"answer": "How to Train Your Dragon 2",
+"value": 33006,
+"source": "How_to_Train_Your_Dragon_2_(2027_film)"
+},
+{
+"answer": "The Devil Wears Prada 2",
+"value": 691483,
+"source": "The_Devil_Wears_Prada_2"
+},
+{
+"answer": "xXx: State of the Union",
+"value": 517348,
+"source": "XXX:_State_of_the_Union"
+},
+{
+"answer": "The Super Mario Galaxy Movie",
+"value": 268950,
+"source": "The_Super_Mario_Galaxy_Movie"
+},
+{
+"answer": "Avatar: Fire and Ash",
+"value": 232193,
+"source": "Avatar:_Fire_and_Ash"
+},
+{
+"answer": "Monsters University",
+"value": 31836,
+"source": "Monsters_University"
+},
+{
+"answer": "28 Years Later: The Bone Temple",
+"value": 158859,
+"source": "28_Years_Later:_The_Bone_Temple"
+},
+{
+"answer": "Shrek the Third",
+"value": 31673,
+"source": "Shrek_the_Third"
+},
+{
+"answer": "Grown Ups 2",
+"value": 29938,
+"source": "Grown_Ups_2"
+},
+{
+"answer": "Doctor Strange in the Multiverse of Madness",
+"value": 139650,
+"source": "Doctor_Strange_in_the_Multiverse_of_Madness"
+},
+{
+"answer": "28 Years Later",
+"value": 135888,
+"source": "28_Years_Later"
+},
+{
+"answer": "Wake Up Dead Man",
+"value": 134770,
+"source": "Wake_Up_Dead_Man"
+},
+{
+"answer": "Jurassic World Rebirth",
+"value": 130455,
+"source": "Jurassic_World_Rebirth"
+},
+{
+"answer": "Evil Dead Rise",
+"value": 126911,
+"source": "Evil_Dead_Rise"
+},
+{
+"answer": "Rambo: First Blood Part II",
+"value": 40335,
+"source": "Rambo:_First_Blood_Part_II"
+},
+{
+"answer": "Captain America: Brave New World",
+"value": 124686,
+"source": "Captain_America:_Brave_New_World"
+},
+{
+"answer": "Mission: Impossible – The Final Reckoning",
+"value": 118198,
+"source": "Mission:_Impossible_–_The_Final_Reckoning"
+},
+{
+"answer": "Evil Dead II",
+"value": 36467,
+"source": "Evil_Dead_II"
+},
+{
+"answer": "Black Panther: Wakanda Forever",
+"value": 104599,
+"source": "Black_Panther:_Wakanda_Forever"
+},
+{
+"answer": "The Marvels",
+"value": 102056,
+"source": "The_Marvels"
+},
+{
+"answer": "Alien: Romulus",
+"value": 101526,
+"source": "Alien:_Romulus"
+},
+{
+"answer": "Bad Boys II",
+"value": 19250,
+"source": "Bad_Boys_II"
+},
+{
+"answer": "The Rise of Skywalker",
+"value": 100207,
+"source": "Star_Wars:_The_Rise_of_Skywalker"
+},
+{
+"answer": "Fast X",
+"value": 99520,
+"source": "Fast_X"
+},
+{
+"answer": "Rambo III",
+"value": 25941,
+"source": "Rambo_III"
+},
+{
+"answer": "Avengers: Age of Ultron",
+"value": 97583,
+"source": "Avengers:_Age_of_Ultron"
+},
+{
+"answer": "Thor: Love and Thunder",
+"value": 92883,
+"source": "Thor:_Love_and_Thunder"
+},
+{
+"answer": "Scream 2",
+"value": 30150,
+"source": "Scream_2"
+},
+{
+"answer": "Indiana Jones and the Dial of Destiny",
+"value": 91466,
+"source": "Indiana_Jones_and_the_Dial_of_Destiny"
+},
+{
+"answer": "The Equalizer 3",
+"value": 45058,
+"source": "The_Equalizer_3"
+},
+{
+"answer": "Jurassic World Dominion",
+"value": 89990,
+"source": "Jurassic_World_Dominion"
+},
+{
+"answer": "X-Men: Days of Future Past",
+"value": 89452,
+"source": "X-Men:_Days_of_Future_Past"
+},
+{
+"answer": "Pirates of the Caribbean: Dead Men Tell No Tales",
+"value": 83506,
+"source": "Pirates_of_the_Caribbean:_Dead_Men_Tell_No_Tales"
+},
+{
+"answer": "Now You See Me: Now You Don't",
+"value": 82580,
+"source": "Now_You_See_Me:_Now_You_Don't"
+},
+{
+"answer": "The Conjuring: Last Rites",
+"value": 82207,
+"source": "The_Conjuring:_Last_Rites"
+},
+{
+"answer": "Final Destination Bloodlines",
+"value": 79292,
+"source": "Final_Destination_Bloodlines"
+},
+{
+"answer": "Godzilla x Kong: The New Empire",
+"value": 78124,
+"source": "Godzilla_x_Kong:_The_New_Empire"
+},
+{
+"answer": "X-Men: The Last Stand",
+"value": 77734,
+"source": "X-Men:_The_Last_Stand"
+},
+{
+"answer": "Ghostbusters II",
+"value": 17555,
+"source": "Ghostbusters_II"
+},
+{
+"answer": "Joker: Folie à Deux",
+"value": 76397,
+"source": "Joker:_Folie_à_Deux"
+},
+{
+"answer": "The Matrix Resurrections",
+"value": 75453,
+"source": "The_Matrix_Resurrections"
+},
+{
+"answer": "Scream 3",
+"value": 24712,
+"source": "Scream_3"
+},
+{
+"answer": "Twisters",
+"value": 73165,
+"source": "Twisters_(film)"
+},
+{
+"answer": "Scream 4",
+"value": 29740,
+"source": "Scream_4"
+},
+{
+"answer": "Spider-Man: Far From Home",
+"value": 71770,
+"source": "Spider-Man:_Far_From_Home"
+},
+{
+"answer": "Lethal Weapon 2",
+"value": 16836,
+"source": "Lethal_Weapon_2"
+},
+{
+"answer": "Alien: Covenant",
+"value": 69605,
+"source": "Alien:_Covenant"
+},
+{
+"answer": "Insidious: Chapter 2",
+"value": 36917,
+"source": "Insidious:_Chapter_2"
+},
+{
+"answer": "Kill Bill: Volume 2",
+"value": 38517,
+"source": "Kill_Bill:_Volume_2"
+},
+{
+"answer": "Jumanji: The Next Level",
+"value": 68211,
+"source": "Jumanji:_The_Next_Level"
+},
+{
+"answer": "Sister Act 2: Back in the Habit",
+"value": 20713,
+"source": "Sister_Act_2:_Back_in_the_Habit"
+},
+{
+"answer": "Ant-Man and the Wasp: Quantumania",
+"value": 66516,
+"source": "Ant-Man_and_the_Wasp:_Quantumania"
+},
+{
+"answer": "Jumanji: Welcome to the Jungle",
+"value": 66349,
+"source": "Jumanji:_Welcome_to_the_Jungle"
+},
+{
+"answer": "Grease 2",
+"value": 17171,
+"source": "Grease_2"
+},
+{
+"answer": "X-Men: Apocalypse",
+"value": 64849,
+"source": "X-Men:_Apocalypse"
+},
+{
+"answer": "Legally Blonde 2",
+"value": 21324,
+"source": "Legally_Blonde_2:_Red,_White_&_Blonde"
+},
+{
+"answer": "Ice Age: The Meltdown",
+"value": 26083,
+"source": "Ice_Age:_The_Meltdown"
+},
+{
+"answer": "A Quiet Place: Day One",
+"value": 63580,
+"source": "A_Quiet_Place:_Day_One"
+},
+{
+"answer": "Home Alone 3",
+"value": 22213,
+"source": "Home_Alone_3"
+},
+{
+"answer": "Mission: Impossible – Dead Reckoning",
+"value": 62655,
+"source": "Mission:_Impossible_–_Dead_Reckoning_Part_One"
+},
+{
+"answer": "The Hangover Part III",
+"value": 23353,
+"source": "The_Hangover_Part_III"
+},
+{
+"answer": "Scary Movie 3",
+"value": 28827,
+"source": "Scary_Movie_3"
+},
+{
+"answer": "Christmas Vacation",
+"value": 19487,
+"source": "National_Lampoon's_Christmas_Vacation"
+},
+{
+"answer": "Godzilla vs. Kong",
+"value": 61450,
+"source": "Godzilla_vs._Kong"
+},
+{
+"answer": "Goldfinger",
+"value": 38952,
+"source": "Goldfinger_(film)"
+},
+{
+"answer": "Anchorman 2: The Legend Continues",
+"value": 18117,
+"source": "Anchorman_2:_The_Legend_Continues"
+},
+{
+"answer": "Jason Bourne",
+"value": 60889,
+"source": "Jason_Bourne_(film)"
+},
+{
+"answer": "Pirates of the Caribbean: On Stranger Tides",
+"value": 60262,
+"source": "Pirates_of_the_Caribbean:_On_Stranger_Tides"
+},
+{
+"answer": "Glass Onion",
+"value": 60180,
+"source": "Glass_Onion:_A_Knives_Out_Mystery"
+},
+{
+"answer": "Glass",
+"value": 60027,
+"source": "Glass_(2019_film)"
+},
+{
+"answer": "Dumb and Dumber To",
+"value": 17918,
+"source": "Dumb_and_Dumber_To"
+},
+{
+"answer": "Kung Fu Panda 2",
+"value": 24177,
+"source": "Kung_Fu_Panda_2"
+},
+{
+"answer": "Kingdom of the Planet of the Apes",
+"value": 59507,
+"source": "Kingdom_of_the_Planet_of_the_Apes"
+},
+{
+"answer": "Batman & Robin",
+"value": 58573,
+"source": "Batman_&_Robin_(film)"
+},
+{
+"answer": "Terminator: Dark Fate",
+"value": 57300,
+"source": "Terminator:_Dark_Fate"
+},
+{
+"answer": "The Equalizer 2",
+"value": 35922,
+"source": "The_Equalizer_2"
+},
+{
+"answer": "Ocean's 8",
+"value": 57259,
+"source": "Ocean's_8"
+},
+{
+"answer": "Star Trek IV: The Voyage Home",
+"value": 19641,
+"source": "Star_Trek_IV:_The_Voyage_Home"
+},
+{
+"answer": "Nobody 2",
+"value": 53795,
+"source": "Nobody_2"
+},
+{
+"answer": "Ted 2",
+"value": 26858,
+"source": "Ted_2"
+},
+{
+"answer": "Ne Zha 2",
+"value": 81617,
+"source": "Ne_Zha_2"
+},
+{
+"answer": "Godzilla: King of the Monsters",
+"value": 55159,
+"source": "Godzilla:_King_of_the_Monsters_(2019_film)"
+},
+{
+"answer": "Hannibal",
+"value": 54892,
+"source": "Hannibal_(2001_film)"
+},
+{
+"answer": "Gremlins 2: The New Batch",
+"value": 14922,
+"source": "Gremlins_2:_The_New_Batch"
+},
+{
+"answer": "Fantastic Beasts: The Secrets of Dumbledore",
+"value": 54438,
+"source": "Fantastic_Beasts:_The_Secrets_of_Dumbledore"
+},
+{
+"answer": "The Wolverine",
+"value": 54150,
+"source": "The_Wolverine_(film)"
+},
+{
+"answer": "Pitch Perfect 2",
+"value": 17534,
+"source": "Pitch_Perfect_2"
+},
+{
+"answer": "Doctor Sleep",
+"value": 53751,
+"source": "Doctor_Sleep_(2019_film)"
+},
+{
+"answer": "Star Trek II: The Wrath of Khan",
+"value": 27856,
+"source": "Star_Trek_II:_The_Wrath_of_Khan"
+},
+{
+"answer": "Bad Boys: Ride or Die",
+"value": 53427,
+"source": "Bad_Boys:_Ride_or_Die"
+},
+{
+"answer": "Beverly Hills Cop II",
+"value": 14495,
+"source": "Beverly_Hills_Cop_II"
+},
+{
+"answer": "Venom: The Last Dance",
+"value": 53109,
+"source": "Venom:_The_Last_Dance"
+},
+{
+"answer": "Madagascar: Escape 2 Africa",
+"value": 22296,
+"source": "Madagascar:_Escape_2_Africa"
+},
+{
+"answer": "Madagascar 3: Europe's Most Wanted",
+"value": 25749,
+"source": "Madagascar_3:_Europe's_Most_Wanted"
+},
+{
+"answer": "Tron: Ares",
+"value": 52393,
+"source": "Tron:_Ares"
+},
+{
+"answer": "F9",
+"value": 51991,
+"source": "F9_(film)"
+},
+{
+"answer": "Paddington 2",
+"value": 19998,
+"source": "Paddington_2"
+},
+{
+"answer": "The Mummy Returns",
+"value": 51524,
+"source": "The_Mummy_Returns"
+},
+{
+"answer": "Zoolander 2",
+"value": 15677,
+"source": "Zoolander_2"
+},
+{
+"answer": "28 Weeks Later",
+"value": 51064,
+"source": "28_Weeks_Later"
+},
+{
+"answer": "It Chapter Two",
+"value": 50818,
+"source": "It_Chapter_Two"
+},
+{
+"answer": "Transformers: The Last Knight",
+"value": 50630,
+"source": "Transformers:_The_Last_Knight"
+},
+{
+"answer": "Scream VI",
+"value": 50379,
+"source": "Scream_VI"
+},
+{
+"answer": "The Hunger Games: Mockingjay – Part 2",
+"value": 49228,
+"source": "The_Hunger_Games:_Mockingjay_–_Part_2"
+},
+{
+"answer": "Jurassic World: Fallen Kingdom",
+"value": 49021,
+"source": "Jurassic_World:_Fallen_Kingdom"
+},
+{
+"answer": "Transformers: Age of Extinction",
+"value": 49012,
+"source": "Transformers:_Age_of_Extinction"
+},
+{
+"answer": "The Expendables 2",
+"value": 22971,
+"source": "The_Expendables_2"
+},
+{
+"answer": "10 Cloverfield Lane",
+"value": 48913,
+"source": "10_Cloverfield_Lane"
+},
+{
+"answer": "Superman III",
+"value": 16394,
+"source": "Superman_III"
+},
+{
+"answer": "Speed 2: Cruise Control",
+"value": 16719,
+"source": "Speed_2:_Cruise_Control"
+},
+{
+"answer": "Indiana Jones and the Kingdom of the Crystal Skull",
+"value": 48128,
+"source": "Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull"
+},
+{
+"answer": "The Lion King II: Simba's Pride",
+"value": 20164,
+"source": "The_Lion_King_II:_Simba's_Pride"
+},
+{
+"answer": "The Twilight Saga: Breaking Dawn – Part 2",
+"value": 47333,
+"source": "The_Twilight_Saga:_Breaking_Dawn_–_Part_2"
+},
+{
+"answer": "Puss in Boots: The Last Wish",
+"value": 47320,
+"source": "Puss_in_Boots:_The_Last_Wish"
+},
+{
+"answer": "The Karate Kid Part II",
+"value": 15443,
+"source": "The_Karate_Kid_Part_II"
+},
+{
+"answer": "The Predator",
+"value": 47053,
+"source": "The_Predator_(film)"
+},
+{
+"answer": "John Wick: Chapter 3 – Parabellum",
+"value": 46836,
+"source": "John_Wick:_Chapter_3_–_Parabellum"
+},
+{
+"answer": "The Mummy: Tomb of the Dragon Emperor",
+"value": 46759,
+"source": "The_Mummy:_Tomb_of_the_Dragon_Emperor"
+},
+{
+"answer": "Terminator Salvation",
+"value": 46389,
+"source": "Terminator_Salvation"
+},
+{
+"answer": "The Christmas Chronicles 2",
+"value": 24634,
+"source": "The_Christmas_Chronicles_2"
+},
+{
+"answer": "Rocky Balboa",
+"value": 45983,
+"source": "Rocky_Balboa_(film)"
+},
+{
+"answer": "Terrifier 2",
+"value": 29791,
+"source": "Terrifier_2"
+},
+{
+"answer": "Little Fockers",
+"value": 44852,
+"source": "Little_Fockers"
+},
+{
+"answer": "The Bourne Legacy",
+"value": 43878,
+"source": "The_Bourne_Legacy_(film)"
+},
+{
+"answer": "Transformers: Dark of the Moon",
+"value": 43713,
+"source": "Transformers:_Dark_of_the_Moon"
+},
+{
+"answer": "Fantastic Beasts: The Crimes of Grindelwald",
+"value": 43191,
+"source": "Fantastic_Beasts:_The_Crimes_of_Grindelwald"
+},
+{
+"answer": "Kung Fu Panda 4",
+"value": 43155,
+"source": "Kung_Fu_Panda_4"
+},
+{
+"answer": "Lethal Weapon 4",
+"value": 15430,
+"source": "Lethal_Weapon_4"
+},
+{
+"answer": "Final Destination 2",
+"value": 24935,
+"source": "Final_Destination_2"
+},
+{
+"answer": "Karate Kid: Legends",
+"value": 43051,
+"source": "Karate_Kid:_Legends"
+},
+{
+"answer": "Sicario: Day of the Soldado",
+"value": 42570,
+"source": "Sicario:_Day_of_the_Soldado"
+},
+{
+"answer": "Terminator Genisys",
+"value": 42555,
+"source": "Terminator_Genisys"
+},
+{
+"answer": "Taken 2",
+"value": 15386,
+"source": "Taken_2"
+},
+{
+"answer": "The Color of Money",
+"value": 27676,
+"source": "The_Color_of_Money"
+},
+{
+"answer": "The Accountant 2",
+"value": 41140,
+"source": "The_Accountant_2"
+},
+{
+"answer": "Aquaman and the Lost Kingdom",
+"value": 41246,
+"source": "Aquaman_and_the_Lost_Kingdom"
+},
+{
+"answer": "Jaws 2",
+"value": 20437,
+"source": "Jaws_2"
+},
+{
+"answer": "Thor: The Dark World",
+"value": 40823,
+"source": "Thor:_The_Dark_World"
+},
+{
+"answer": "Predator 2",
+"value": 22163,
+"source": "Predator_2"
+},
+{
+"answer": "Terrifier 3",
+"value": 41651,
+"source": "Terrifier_3"
+},
+{
+"answer": "Prey",
+"value": 40441,
+"source": "Prey_(2022_film)"
+},
+{
+"answer": "Sing 2",
+"value": 40370,
+"source": "Sing_2"
+},
+{
+"answer": "High School Musical 2",
+"value": 12653,
+"source": "High_School_Musical_2"
+},
+{
+"answer": "The Cloverfield Paradox",
+"value": 40281,
+"source": "The_Cloverfield_Paradox"
+},
+{
+"answer": "Army of Darkness",
+"value": 39901,
+"source": "Army_of_Darkness"
+},
+{
+"answer": "Lethal Weapon 3",
+"value": 11356,
+"source": "Lethal_Weapon_3"
+},
+{
+"answer": "Saw II",
+"value": 19083,
+"source": "Saw_II"
+},
+{
+"answer": "Sonic the Hedgehog 2",
+"value": 25351,
+"source": "Sonic_the_Hedgehog_2_(film)"
+},
+{
+"answer": "Jurassic Park III",
+"value": 39498,
+"source": "Jurassic_Park_III"
+},
+{
+"answer": "Transformers: Revenge of the Fallen",
+"value": 39442,
+"source": "Transformers:_Revenge_of_the_Fallen"
+},
+{
+"answer": "Before Sunset",
+"value": 25992,
+"source": "Before_Sunset"
+},
+{
+"answer": "War for the Planet of the Apes",
+"value": 39014,
+"source": "War_for_the_Planet_of_the_Apes"
+},
+{
+"answer": "The Fate of the Furious",
+"value": 38959,
+"source": "The_Fate_of_the_Furious"
+},
+{
+"answer": "The Santa Clause 3",
+"value": 6273,
+"source": "The_Santa_Clause_3:_The_Escape_Clause"
+},
+{
+"answer": "Star Trek III: The Search for Spock",
+"value": 16482,
+"source": "Star_Trek_III:_The_Search_for_Spock"
+},
+{
+"answer": "High School Musical 3: Senior Year",
+"value": 14749,
+"source": "High_School_Musical_3:_Senior_Year"
+},
+{
+"answer": "Wayne's World 2",
+"value": 9883,
+"source": "Wayne's_World_2"
+},
+{
+"answer": "The Lego Movie 2: The Second Part",
+"value": 23377,
+"source": "The_Lego_Movie_2:_The_Second_Part"
+},
+{
+"answer": "Mission: Impossible – Rogue Nation",
+"value": 38406,
+"source": "Mission:_Impossible_–_Rogue_Nation"
+},
+{
+"answer": "American Pie 2",
+"value": 14753,
+"source": "American_Pie_2"
+},
+{
+"answer": "Friday the 13th Part 2",
+"value": 17174,
+"source": "Friday_the_13th_Part_2"
+},
+{
+"answer": "Wonder Woman 1984",
+"value": 38071,
+"source": "Wonder_Woman_1984"
+},
+{
+"answer": "Dawn of the Planet of the Apes",
+"value": 37973,
+"source": "Dawn_of_the_Planet_of_the_Apes"
+},
+{
+"answer": "The Karate Kid Part III",
+"value": 16587,
+"source": "The_Karate_Kid_Part_III"
+},
+{
+"answer": "Saw X",
+"value": 37601,
+"source": "Saw_X"
+},
+{
+"answer": "Fast & Furious 6",
+"value": 37503,
+"source": "Fast_&_Furious_6"
+},
+{
+"answer": "Minions: The Rise of Gru",
+"value": 37319,
+"source": "Minions:_The_Rise_of_Gru"
+},
+{
+"answer": "Magic Mike XXL",
+"value": 12975,
+"source": "Magic_Mike_XXL"
+},
+{
+"answer": "The Princess Diaries 2: Royal Engagement",
+"value": 37074,
+"source": "The_Princess_Diaries_2:_Royal_Engagement"
+},
+{
+"answer": "Black Phone 2",
+"value": 37596,
+"source": "Black_Phone_2"
+},
+{
+"answer": "The Mighty Ducks 2",
+"value": 12135,
+"source": "D2:_The_Mighty_Ducks"
+},
+{
+"answer": "Alien Resurrection",
+"value": 36479,
+"source": "Alien_Resurrection"
+},
+{
+"answer": "Superman II",
+"value": 17418,
+"source": "Superman_II"
+},
+{
+"answer": "Star Trek Beyond",
+"value": 36474,
+"source": "Star_Trek_Beyond"
+},
+{
+"answer": "Star Trek Into Darkness",
+"value": 36327,
+"source": "Star_Trek_Into_Darkness"
+},
+{
+"answer": "Night at the Museum: Secret of the Tomb",
+"value": 36060,
+"source": "Night_at_the_Museum:_Secret_of_the_Tomb"
+},
+{
+"answer": "Fast & Furious",
+"value": 35949,
+"source": "Fast_&_Furious_(2009_film)"
+},
+{
+"answer": "Shrek Forever After",
+"value": 35585,
+"source": "Shrek_Forever_After"
+},
+{
+"answer": "Venom: Let There Be Carnage",
+"value": 35478,
+"source": "Venom:_Let_There_Be_Carnage"
+},
+{
+"answer": "Ant-Man and the Wasp",
+"value": 35358,
+"source": "Ant-Man_and_the_Wasp"
+},
+{
+"answer": "Ghostbusters: Frozen Empire",
+"value": 35117,
+"source": "Ghostbusters:_Frozen_Empire"
+},
+{
+"answer": "The Hobbit: The Battle of the Five Armies",
+"value": 34813,
+"source": "The_Hobbit:_The_Battle_of_the_Five_Armies"
+},
+{
+"answer": "Night at the Museum: Battle of the Smithsonian",
+"value": 34793,
+"source": "Night_at_the_Museum:_Battle_of_the_Smithsonian"
+},
+{
+"answer": "Freakier Friday",
+"value": 34325,
+"source": "Freakier_Friday"
+},
+{
+"answer": "Predators",
+"value": 34090,
+"source": "Predators_(2010_film)"
+},
+{
+"answer": "Rocky V",
+"value": 33902,
+"source": "Rocky_V"
+},
+{
+"answer": "Kingsman: The Golden Circle",
+"value": 33711,
+"source": "Kingsman:_The_Golden_Circle"
+},
+{
+"answer": "Independence Day: Resurgence",
+"value": 33579,
+"source": "Independence_Day:_Resurgence"
+},
+{
+"answer": "Taken 3",
+"value": 17955,
+"source": "Taken_3"
+},
+{
+"answer": "Tron: Legacy",
+"value": 33457,
+"source": "Tron:_Legacy"
+},
+{
+"answer": "Resident Evil: Apocalypse",
+"value": 33146,
+"source": "Resident_Evil:_Apocalypse"
+},
+{
+"answer": "Bill & Ted's Bogus Journey",
+"value": 9849,
+"source": "Bill_&_Ted's_Bogus_Journey"
+},
+{
+"answer": "Desperado",
+"value": 32912,
+"source": "Desperado_(film)"
+},
+{
+"answer": "Ghostbusters: Afterlife",
+"value": 32325,
+"source": "Ghostbusters:_Afterlife"
+},
+{
+"answer": "Hotel Transylvania 2",
+"value": 14404,
+"source": "Hotel_Transylvania_2"
+},
+{
+"answer": "M3GAN 2.0",
+"value": 31564,
+"source": "M3GAN_2.0"
+},
+{
+"answer": "The Hobbit: The Desolation of Smaug",
+"value": 31491,
+"source": "The_Hobbit:_The_Desolation_of_Smaug"
+},
+{
+"answer": "Sin City: A Dame to Kill For",
+"value": 31440,
+"source": "Sin_City:_A_Dame_to_Kill_For"
+},
+{
+"answer": "Rambo: Last Blood",
+"value": 30923,
+"source": "Rambo:_Last_Blood"
+},
+{
+"answer": "Despicable Me 3",
+"value": 30916,
+"source": "Despicable_Me_3"
+},
+{
+"answer": "Breaking Dawn",
+"value": 793,
+"source": "Breaking_Dawn_(2004_film)"
+},
+{
+"answer": "Bad Boys for Life",
+"value": 30886,
+"source": "Bad_Boys_for_Life"
+},
+{
+"answer": "Daddy's Home 2",
+"value": 14259,
+"source": "Daddy's_Home_2"
+},
+{
+"answer": "Borat Subsequent Moviefilm",
+"value": 30808,
+"source": "Borat_Subsequent_Moviefilm"
+},
+{
+"answer": "Enola Holmes 2",
+"value": 30396,
+"source": "Enola_Holmes_2"
+},
+{
+"answer": "The Nun II",
+"value": 30198,
+"source": "The_Nun_II"
+},
+{
+"answer": "Kick-Ass 2",
+"value": 16672,
+"source": "Kick-Ass_2_(film)"
+},
+{
+"answer": "Mary Poppins Returns",
+"value": 29582,
+"source": "Mary_Poppins_Returns"
+},
+{
+"answer": "Pacific Rim Uprising",
+"value": 29484,
+"source": "Pacific_Rim_Uprising"
+},
+{
+"answer": "Halloween II",
+"value": 13392,
+"source": "Halloween_II_(1981_film)"
+},
+{
+"answer": "Space Jam: A New Legacy",
+"value": 29452,
+"source": "Space_Jam:_A_New_Legacy"
+},
+{
+"answer": "Die Hard with a Vengeance",
+"value": 29283,
+"source": "Die_Hard_with_a_Vengeance"
+},
+{
+"answer": "Now You See Me 2",
+"value": 29274,
+"source": "Now_You_See_Me_2"
+},
+{
+"answer": "Fantastic Four: Rise of the Silver Surfer",
+"value": 29241,
+"source": "Fantastic_Four:_Rise_of_the_Silver_Surfer"
+},
+{
+"answer": "Shazam! Fury of the Gods",
+"value": 29185,
+"source": "Shazam!_Fury_of_the_Gods"
+},
+{
+"answer": "The Old Guard 2",
+"value": 29155,
+"source": "The_Old_Guard_2"
+},
+{
+"answer": "National Treasure: Book of Secrets",
+"value": 29015,
+"source": "National_Treasure:_Book_of_Secrets"
+},
+{
+"answer": "Riddick",
+"value": 28932,
+"source": "Riddick_(film)"
+},
+{
+"answer": "Maleficent: Mistress of Evil",
+"value": 28886,
+"source": "Maleficent:_Mistress_of_Evil"
+},
+{
+"answer": "American Reunion",
+"value": 28817,
+"source": "American_Reunion"
+},
+{
+"answer": "Scooby-Doo 2: Monsters Unleashed",
+"value": 28476,
+"source": "Scooby-Doo_2:_Monsters_Unleashed"
+},
+{
+"answer": "Zombieland: Double Tap",
+"value": 28379,
+"source": "Zombieland:_Double_Tap"
+},
+{
+"answer": "The Conjuring: The Devil Made Me Do It",
+"value": 28316,
+"source": "The_Conjuring:_The_Devil_Made_Me_Do_It"
+},
+{
+"answer": "Saw III",
+"value": 15791,
+"source": "Saw_III"
+},
+{
+"answer": "Bridget Jones: Mad About the Boy",
+"value": 28060,
+"source": "Bridget_Jones:_Mad_About_the_Boy"
+},
+{
+"answer": "The Chronicles of Riddick",
+"value": 27965,
+"source": "The_Chronicles_of_Riddick"
+},
+{
+"answer": "RoboCop 2",
+"value": 14828,
+"source": "RoboCop_2"
+},
+{
+"answer": "300: Rise of an Empire",
+"value": 27821,
+"source": "300:_Rise_of_an_Empire"
+},
+{
+"answer": "Hotel Transylvania 3: Summer Vacation",
+"value": 16140,
+"source": "Hotel_Transylvania_3:_Summer_Vacation"
+},
+{
+"answer": "Sherlock Holmes: A Game of Shadows",
+"value": 27761,
+"source": "Sherlock_Holmes:_A_Game_of_Shadows"
+},
+{
+"answer": "The Expendables 3",
+"value": 25970,
+"source": "The_Expendables_3"
+},
+{
+"answer": "Live Free or Die Hard",
+"value": 27572,
+"source": "Live_Free_or_Die_Hard"
+},
+{
+"answer": "Halloween Ends",
+"value": 27544,
+"source": "Halloween_Ends"
+},
+{
+"answer": "Dawn of the Dead",
+"value": 27219,
+"source": "Dawn_of_the_Dead_(1978_film)"
+},
+{
+"answer": "Pitch Perfect 3",
+"value": 15713,
+"source": "Pitch_Perfect_3"
+},
+{
+"answer": "Resident Evil: Extinction",
+"value": 27109,
+"source": "Resident_Evil:_Extinction"
+},
+{
+"answer": "Halloween III: Season of the Witch",
+"value": 17359,
+"source": "Halloween_III:_Season_of_the_Witch"
+},
+{
+"answer": "Ralph Breaks the Internet",
+"value": 27082,
+"source": "Ralph_Breaks_the_Internet"
+},
+{
+"answer": "Rush Hour 3",
+"value": 26924,
+"source": "Rush_Hour_3"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+"value": 11805,
+"source": "Teenage_Mutant_Ninja_Turtles_II:_The_Secret_of_the_Ooze"
+},
+{
+"answer": "Jackass Forever",
+"value": 26743,
+"source": "Jackass_Forever"
+},
+{
+"answer": "Maze Runner: The Death Cure",
+"value": 26552,
+"source": "Maze_Runner:_The_Death_Cure"
+},
+{
+"answer": "Paranormal Activity 2",
+"value": 15343,
+"source": "Paranormal_Activity_2"
+},
+{
+"answer": "Freddy vs. Jason",
+"value": 26433,
+"source": "Freddy_vs._Jason"
+},
+{
+"answer": "Men in Black: International",
+"value": 26381,
+"source": "Men_in_Black:_International"
+},
+{
+"answer": "Before Midnight",
+"value": 26325,
+"source": "Before_Midnight"
+},
+{
+"answer": "Child's Play 2",
+"value": 14451,
+"source": "Child's_Play_2"
+},
+{
+"answer": "Rio 2",
+"value": 17651,
+"source": "Rio_2"
+},
+{
+"answer": "The Huntsman: Winter's War",
+"value": 26298,
+"source": "The_Huntsman:_Winter's_War"
+},
+{
+"answer": "Sex and the City 2",
+"value": 26271,
+"source": "Sex_and_the_City_2"
+},
+{
+"answer": "The Santa Clause 2",
+"value": 6079,
+"source": "The_Santa_Clause_2"
+},
+{
+"answer": "Alice Through the Looking Glass",
+"value": 26031,
+"source": "Alice_Through_the_Looking_Glass_(2016_film)"
+},
+{
+"answer": "Den of Thieves 2: Pantera",
+"value": 25445,
+"source": "Den_of_Thieves_2:_Pantera"
+},
+{
+"answer": "Cheaper by the Dozen 2",
+"value": 14796,
+"source": "Cheaper_by_the_Dozen_2"
+},
+{
+"answer": "Crocodile Dundee II",
+"value": 10812,
+"source": "Crocodile_Dundee_II"
+},
+{
+"answer": "Once Upon a Time in Mexico",
+"value": 25664,
+"source": "Once_Upon_a_Time_in_Mexico"
+},
+{
+"answer": "The Texas Chainsaw Massacre 2",
+"value": 18459,
+"source": "The_Texas_Chainsaw_Massacre_2"
+},
+{
+"answer": "The Secret Life of Pets 2",
+"value": 17116,
+"source": "The_Secret_Life_of_Pets_2"
+},
+{
+"answer": "Extraction 2",
+"value": 24690,
+"source": "Extraction_2"
+},
+{
+"answer": "The Bad Guys 2",
+"value": 29362,
+"source": "The_Bad_Guys_2"
+},
+{
+"answer": "2010: The Year We Make Contact",
+"value": 24944,
+"source": "2010:_The_Year_We_Make_Contact"
+},
+{
+"answer": "Fifty Shades Darker",
+"value": 24928,
+"source": "Fifty_Shades_Darker_(film)"
+},
+{
+"answer": "Beverly Hills Cop III",
+"value": 10750,
+"source": "Beverly_Hills_Cop_III"
+},
+{
+"answer": "Ice Age: Continental Drift",
+"value": 24861,
+"source": "Ice_Age:_Continental_Drift"
+},
+{
+"answer": "Father of the Bride Part II",
+"value": 10683,
+"source": "Father_of_the_Bride_Part_II"
+},
+{
+"answer": "A Nightmare on Elm Street 3: Dream Warriors",
+"value": 17638,
+"source": "A_Nightmare_on_Elm_Street_3:_Dream_Warriors"
+},
+{
+"answer": "The Rescuers Down Under",
+"value": 24627,
+"source": "The_Rescuers_Down_Under"
+},
+{
+"answer": "Fifty Shades Freed",
+"value": 24457,
+"source": "Fifty_Shades_Freed_(film)"
+},
+{
+"answer": "My Big Fat Greek Wedding 2",
+"value": 10609,
+"source": "My_Big_Fat_Greek_Wedding_2"
+},
+{
+"answer": "Final Destination 5",
+"value": 24444,
+"source": "Final_Destination_5"
+},
+{
+"answer": "Kung Fu Panda 3",
+"value": 24400,
+"source": "Kung_Fu_Panda_3"
+},
+{
+"answer": "T2 Trainspotting",
+"value": 24295,
+"source": "T2_Trainspotting"
+},
+{
+"answer": "Maze Runner: The Scorch Trials",
+"value": 23590,
+"source": "Maze_Runner:_The_Scorch_Trials"
+},
+{
+"answer": "Paddington in Peru",
+"value": 23527,
+"source": "Paddington_in_Peru"
+},
+{
+"answer": "The Chronicles of Narnia: Prince Caspian",
+"value": 23230,
+"source": "The_Chronicles_of_Narnia:_Prince_Caspian"
+},
+{
+"answer": "Coming 2 America",
+"value": 23164,
+"source": "Coming_2_America"
+},
+{
+"answer": "How to Train Your Dragon: The Hidden World",
+"value": 23075,
+"source": "How_to_Train_Your_Dragon:_The_Hidden_World"
+},
+{
+"answer": "Escape from L.A.",
+"value": 22989,
+"source": "Escape_from_L.A."
+},
+{
+"answer": "The Angry Birds Movie 2",
+"value": 27592,
+"source": "The_Angry_Birds_Movie_2"
+},
+{
+"answer": "Final Destination 3",
+"value": 22921,
+"source": "Final_Destination_3"
+},
+{
+"answer": "Annabelle: Creation",
+"value": 22803,
+"source": "Annabelle:_Creation"
+},
+{
+"answer": "Murder Mystery 2",
+"value": 11526,
+"source": "Murder_Mystery_2"
+},
+{
+"answer": "Beverly Hills Cop: Axel F",
+"value": 22366,
+"source": "Beverly_Hills_Cop:_Axel_F"
+},
+{
+"answer": "Addams Family Values",
+"value": 22236,
+"source": "Addams_Family_Values"
+},
+{
+"answer": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+"value": 22188,
+"source": "The_Chronicles_of_Narnia:_The_Voyage_of_the_Dawn_Treader"
+},
+{
+"answer": "The Final Destination",
+"value": 22082,
+"source": "The_Final_Destination"
+},
+{
+"answer": "Blade II",
+"value": 21152,
+"source": "Blade_II"
+},
+{
+"answer": "Blade: Trinity",
+"value": 21974,
+"source": "Blade:_Trinity"
+},
+{
+"answer": "A Good Day to Die Hard",
+"value": 21970,
+"source": "A_Good_Day_to_Die_Hard"
+},
+{
+"answer": "Return to Oz",
+"value": 21920,
+"source": "Return_to_Oz"
+},
+{
+"answer": "Ice Age: Dawn of the Dinosaurs",
+"value": 21750,
+"source": "Ice_Age:_Dawn_of_the_Dinosaurs"
+},
+{
+"answer": "Mad Max Beyond Thunderdome",
+"value": 21383,
+"source": "Mad_Max_Beyond_Thunderdome"
+},
+{
+"answer": "Psycho II",
+"value": 14192,
+"source": "Psycho_II_(film)"
+},
+{
+"answer": "Trolls Band Together",
+"value": 20602,
+"source": "Trolls_Band_Together"
+},
+{
+"answer": "Star Trek: First Contact",
+"value": 20503,
+"source": "Star_Trek:_First_Contact"
+},
+{
+"answer": "Sinister 2",
+"value": 24244,
+"source": "Sinister_2"
+},
+{
+"answer": "Staying Alive",
+"value": 20266,
+"source": "Staying_Alive_(1983_film)"
+},
+{
+"answer": "Jigsaw",
+"value": 20209,
+"source": "Jigsaw_(2017_film)"
+},
+{
+"answer": "Star Trek VI: The Undiscovered Country",
+"value": 20182,
+"source": "Star_Trek_VI:_The_Undiscovered_Country"
+},
+{
+"answer": "Scary Movie 5",
+"value": 24782,
+"source": "Scary_Movie_5"
+},
+{
+"answer": "Allegiant",
+"value": 20008,
+"source": "The_Divergent_Series:_Allegiant"
+},
+{
+"answer": "Scary Movie 4",
+"value": 23724,
+"source": "Scary_Movie_4"
+},
+{
+"answer": "Superman IV: The Quest for Peace",
+"value": 15075,
+"source": "Superman_IV:_The_Quest_for_Peace"
+},
+{
+"answer": "Halloween Kills",
+"value": 19713,
+"source": "Halloween_Kills"
+},
+{
+"answer": "Jaws: The Revenge",
+"value": 19643,
+"source": "Jaws:_The_Revenge"
+},
+{
+"answer": "Star Trek Generations",
+"value": 19526,
+"source": "Star_Trek_Generations"
+},
+{
+"answer": "A Nightmare on Elm Street 2: Freddy's Revenge",
+"value": 14620,
+"source": "A_Nightmare_on_Elm_Street_2:_Freddy's_Revenge"
+},
+{
+"answer": "The Exorcist III",
+"value": 21727,
+"source": "The_Exorcist_III"
+},
+{
+"answer": "The Exorcist II: The Heretic",
+"value": 18813,
+"source": "Exorcist_II:_The_Heretic"
+},
+{
+"answer": "Annabelle Comes Home",
+"value": 18804,
+"source": "Annabelle_Comes_Home"
+},
+{
+"answer": "Spy Kids 3-D: Game Over",
+"value": 18708,
+"source": "Spy_Kids_3-D:_Game_Over"
+},
+{
+"answer": "Bride of Chucky",
+"value": 18583,
+"source": "Bride_of_Chucky"
+},
+{
+"answer": "Insurgent",
+"value": 18154,
+"source": "The_Divergent_Series:_Insurgent"
+},
+{
+"answer": "Neighbors 2: Sorority Rising",
+"value": 13238,
+"source": "Neighbors_2:_Sorority_Rising"
+},
+{
+"answer": "Under Siege 2: Dark Territory",
+"value": 15726,
+"source": "Under_Siege_2:_Dark_Territory"
+},
+{
+"answer": "Trolls World Tour",
+"value": 17393,
+"source": "Trolls_World_Tour"
+},
+{
+"answer": "Why Did I Get Married Too?",
+"value": 17300,
+"source": "Why_Did_I_Get_Married_Too?"
+},
+{
+"answer": "Horrible Bosses 2",
+"value": 12325,
+"source": "Horrible_Bosses_2"
+},
+{
+"answer": "Conan the Destroyer",
+"value": 17159,
+"source": "Conan_the_Destroyer"
+},
+{
+"answer": "An American Tail: Fievel Goes West",
+"value": 17077,
+"source": "An_American_Tail:_Fievel_Goes_West"
+},
+{
+"answer": "Clerks III",
+"value": 17014,
+"source": "Clerks_III"
+},
+{
+"answer": "Charlie's Angels: Full Throttle",
+"value": 16996,
+"source": "Charlie's_Angels:_Full_Throttle"
+},
+{
+"answer": "Hostel: Part II",
+"value": 19198,
+"source": "Hostel:_Part_II"
+},
+{
+"answer": "Day of the Dead",
+"value": 16970,
+"source": "Day_of_the_Dead_(1985_film)"
+},
+{
+"answer": "The Ring Two",
+"value": 16852,
+"source": "The_Ring_Two"
+},
+{
+"answer": "Hellboy II: The Golden Army",
+"value": 19743,
+"source": "Hellboy_II:_The_Golden_Army"
+},
+{
+"answer": "Hellbound: Hellraiser II",
+"value": 17828,
+"source": "Hellbound:_Hellraiser_II"
+},
+{
+"answer": "Cloudy with a Chance of Meatballs 2",
+"value": 12403,
+"source": "Cloudy_with_a_Chance_of_Meatballs_2"
+},
+{
+"answer": "Jaws 3-D",
+"value": 16807,
+"source": "Jaws_3-D"
+},
+{
+"answer": "Fantasia 2000",
+"value": 16746,
+"source": "Fantasia_2000"
+},
+{
+"answer": "Nutty Professor II: The Klumps",
+"value": 11097,
+"source": "Nutty_Professor_II:_The_Klumps"
+},
+{
+"answer": "Wrath of the Titans",
+"value": 16649,
+"source": "Wrath_of_the_Titans"
+},
+{
+"answer": "Major League II",
+"value": 8003,
+"source": "Major_League_II"
+},
+{
+"answer": "Jason X",
+"value": 16350,
+"source": "Jason_X"
+},
+{
+"answer": "The Dead Pool",
+"value": 16292,
+"source": "The_Dead_Pool"
+},
+{
+"answer": "Happy Feet Two",
+"value": 16124,
+"source": "Happy_Feet_Two"
+},
+{
+"answer": "Wall Street: Money Never Sleeps",
+"value": 15999,
+"source": "Wall_Street:_Money_Never_Sleeps"
+},
+{
+"answer": "Return to the Blue Lagoon",
+"value": 15985,
+"source": "Return_to_the_Blue_Lagoon"
+},
+{
+"answer": "Hocus Pocus 2",
+"value": 15975,
+"source": "Hocus_Pocus_2"
+},
+{
+"answer": "After We Collided",
+"value": 15795,
+"source": "After_We_Collided"
+},
+{
+"answer": "Police Academy 2",
+"value": 6773,
+"source": "Police_Academy_2:_Their_First_Assignment"
+},
+{
+"answer": "The Boss Baby: Family Business",
+"value": 15678,
+"source": "The_Boss_Baby:_Family_Business"
+},
+{
+"answer": "Be Cool",
+"value": 15601,
+"source": "Be_Cool"
+},
+{
+"answer": "Breakin' 2: Electric Boogaloo",
+"value": 10986,
+"source": "Breakin'_2:_Electric_Boogaloo"
+},
+{
+"answer": "The Raid 2",
+"value": 14680,
+"source": "The_Raid_2"
+},
+{
+"answer": "Friday the 13th: The Final Chapter",
+"value": 15457,
+"source": "Friday_the_13th:_The_Final_Chapter"
+},
+{
+"answer": "Paul Blart: Mall Cop 2",
+"value": 10349,
+"source": "Paul_Blart:_Mall_Cop_2"
+},
+{
+"answer": "Land of the Dead",
+"value": 15438,
+"source": "Land_of_the_Dead"
+},
+{
+"answer": "Clerks II",
+"value": 10786,
+"source": "Clerks_II"
+},
+{
+"answer": "Crank: High Voltage",
+"value": 15357,
+"source": "Crank:_High_Voltage"
+},
+{
+"answer": "Star Trek V: The Final Frontier",
+"value": 15228,
+"source": "Star_Trek_V:_The_Final_Frontier"
+},
+{
+"answer": "Ace Ventura: When Nature Calls",
+"value": 15155,
+"source": "Ace_Ventura:_When_Nature_Calls"
+},
+{
+"answer": "Magnum Force",
+"value": 15083,
+"source": "Magnum_Force"
+},
+{
+"answer": "Halloween 4: The Return of Michael Myers",
+"value": 11827,
+"source": "Halloween_4:_The_Return_of_Michael_Myers"
+},
+{
+"answer": "Seed of Chucky",
+"value": 14987,
+"source": "Seed_of_Chucky"
+},
+{
+"answer": "I Still Know What You Did Last Summer",
+"value": 14932,
+"source": "I_Still_Know_What_You_Did_Last_Summer"
+},
+{
+"answer": "Caddyshack II",
+"value": 5644,
+"source": "Caddyshack_II"
+},
+{
+"answer": "Rebel Moon – Part Two: The Scargiver",
+"value": 19113,
+"source": "Rebel_Moon_–_Part_Two:_The_Scargiver"
+},
+{
+"answer": "Child's Play 3",
+"value": 12827,
+"source": "Child's_Play_3"
+},
+{
+"answer": "Highlander II: The Quickening",
+"value": 14673,
+"source": "Highlander_II:_The_Quickening"
+},
+{
+"answer": "Halloween H20: 20 Years Later",
+"value": 14655,
+"source": "Halloween_H20:_20_Years_Later"
+},
+{
+"answer": "Miss Congeniality 2: Armed and Fabulous",
+"value": 14628,
+"source": "Miss_Congeniality_2:_Armed_and_Fabulous"
+},
+{
+"answer": "Bridget Jones's Baby",
+"value": 14489,
+"source": "Bridget_Jones's_Baby"
+},
+{
+"answer": "Young Guns II",
+"value": 11647,
+"source": "Young_Guns_II"
+},
+{
+"answer": "Naked Gun 33⅓: The Final Insult",
+"value": 14440,
+"source": "Naked_Gun_33_1/3:_The_Final_Insult"
+},
+{
+"answer": "Wes Craven's New Nightmare",
+"value": 14430,
+"source": "Wes_Craven's_New_Nightmare"
+},
+{
+"answer": "Red 2",
+"value": 14276,
+"source": "Red_2_(film)"
+},
+{
+"answer": "Super Troopers 2",
+"value": 16195,
+"source": "Super_Troopers_2"
+},
+{
+"answer": "The Purge: Election Year",
+"value": 14384,
+"source": "The_Purge:_Election_Year"
+},
+{
+"answer": "Blues Brothers 2000",
+"value": 14298,
+"source": "Blues_Brothers_2000"
+},
+{
+"answer": "Magic Mike's Last Dance",
+"value": 14287,
+"source": "Magic_Mike's_Last_Dance"
+},
+{
+"answer": "Spy Kids 2: The Island of Lost Dreams",
+"value": 14212,
+"source": "Spy_Kids_2:_The_Island_of_Lost_Dreams"
+},
+{
+"answer": "The Purge: Anarchy",
+"value": 14182,
+"source": "The_Purge:_Anarchy"
+},
+{
+"answer": "Friday After Next",
+"value": 14170,
+"source": "Friday_After_Next"
+},
+{
+"answer": "The Lion King 1½",
+"value": 14023,
+"source": "The_Lion_King_1½"
+},
+{
+"answer": "Poltergeist II: The Other Side",
+"value": 9073,
+"source": "Poltergeist_II:_The_Other_Side"
+},
+{
+"answer": "Lara Croft: Tomb Raider – The Cradle of Life",
+"value": 14013,
+"source": "Lara_Croft:_Tomb_Raider_–_The_Cradle_of_Life"
+},
+{
+"answer": "Next Friday",
+"value": 13919,
+"source": "Next_Friday"
+},
+{
+"answer": "Bill & Ted Face the Music",
+"value": 13818,
+"source": "Bill_&_Ted_Face_the_Music"
+},
+{
+"answer": "Alvin and the Chipmunks: The Squeakquel",
+"value": 13787,
+"source": "Alvin_and_the_Chipmunks:_The_Squeakquel"
+},
+{
+"answer": "Honey, I Blew Up the Kid",
+"value": 13765,
+"source": "Honey,_I_Blew_Up_the_Kid"
+},
+{
+"answer": "The NeverEnding Story II",
+"value": 10599,
+"source": "The_NeverEnding_Story_II:_The_Next_Chapter"
+},
+{
+"answer": "Babe: Pig in the City",
+"value": 13574,
+"source": "Babe:_Pig_in_the_City"
+},
+{
+"answer": "Sudden Impact",
+"value": 13571,
+"source": "Sudden_Impact"
+},
+{
+"answer": "Jackass Number Two",
+"value": 13529,
+"source": "Jackass_Number_Two"
+},
+{
+"answer": "American Wedding",
+"value": 13485,
+"source": "American_Wedding"
+},
+{
+"answer": "Ride Along 2",
+"value": 7641,
+"source": "Ride_Along_2"
+},
+{
+"answer": "Friday the 13th Part III",
+"value": 14255,
+"source": "Friday_the_13th_Part_III"
+},
+{
+"answer": "Underworld: Evolution",
+"value": 13438,
+"source": "Underworld:_Evolution"
+},
+{
+"answer": "A Nightmare on Elm Street 5: The Dream Child",
+"value": 9756,
+"source": "A_Nightmare_on_Elm_Street_5:_The_Dream_Child"
+},
+{
+"answer": "Happy Death Day 2U",
+"value": 13405,
+"source": "Happy_Death_Day_2U"
+},
+{
+"answer": "The Return of Jafar",
+"value": 12988,
+"source": "The_Return_of_Jafar"
+},
+{
+"answer": "Saw IV",
+"value": 12945,
+"source": "Saw_IV"
+},
+{
+"answer": "Freddy's Dead: The Final Nightmare",
+"value": 12695,
+"source": "Freddy's_Dead:_The_Final_Nightmare"
+},
+{
+"answer": "Big Momma's House 2",
+"value": 6262,
+"source": "Big_Momma's_House_2"
+},
+{
+"answer": "Beneath the Planet of the Apes",
+"value": 12492,
+"source": "Beneath_the_Planet_of_the_Apes"
+},
+{
+"answer": "Psycho III",
+"value": 7895,
+"source": "Psycho_III"
+},
+{
+"answer": "Diary of a Wimpy Kid: Rodrick Rules",
+"value": 12400,
+"source": "Diary_of_a_Wimpy_Kid:_Rodrick_Rules_(2011_film)"
+},
+{
+"answer": "Jackass 3D",
+"value": 12271,
+"source": "Jackass_3D"
+},
+{
+"answer": "Mulan II",
+"value": 12166,
+"source": "Mulan_II"
+},
+{
+"answer": "The Jewel of the Nile",
+"value": 11836,
+"source": "The_Jewel_of_the_Nile"
+},
+{
+"answer": "Basic Instinct 2",
+"value": 11615,
+"source": "Basic_Instinct_2"
+},
+{
+"answer": "Halloween 5",
+"value": 8311,
+"source": "Halloween_5:_The_Revenge_of_Michael_Myers"
+},
+{
+"answer": "Descendants 2",
+"value": 11423,
+"source": "Descendants_2"
+},
+{
+"answer": "Aladdin and the King of Thieves",
+"value": 11342,
+"source": "Aladdin_and_the_King_of_Thieves"
+},
+{
+"answer": "Bridget Jones: The Edge of Reason",
+"value": 11101,
+"source": "Bridget_Jones:_The_Edge_of_Reason"
+},
+{
+"answer": "The Rage: Carrie 2",
+"value": 9457,
+"source": "The_Rage:_Carrie_2"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles III",
+"value": 8564,
+"source": "Teenage_Mutant_Ninja_Turtles_III"
+},
+{
+"answer": "The Whole Ten Yards",
+"value": 11026,
+"source": "The_Whole_Ten_Yards"
+},
+{
+"answer": "Pocahontas II",
+"value": 9280,
+"source": "Pocahontas_II:_Journey_to_a_New_World"
+},
+{
+"answer": "Transporter 2",
+"value": 9779,
+"source": "Transporter_2"
+},
+{
+"answer": "Paranormal Activity 4",
+"value": 12869,
+"source": "Paranormal_Activity_4"
+},
+{
+"answer": "Police Academy 4: Citizens on Patrol",
+"value": 6667,
+"source": "Police_Academy_4:_Citizens_on_Patrol"
+},
+{
+"answer": "Free Willy 2",
+"value": 8634,
+"source": "Free_Willy_2:_The_Adventure_Home"
+},
+{
+"answer": "The Next Karate Kid",
+"value": 10977,
+"source": "The_Next_Karate_Kid"
+},
+{
+"answer": "RoboCop 3",
+"value": 10923,
+"source": "RoboCop_3"
+},
+{
+"answer": "Transporter 3",
+"value": 9451,
+"source": "Transporter_3"
+},
+{
+"answer": "Stuart Little 2",
+"value": 10857,
+"source": "Stuart_Little_2"
+},
+{
+"answer": "Book of Shadows: Blair Witch 2",
+"value": 11601,
+"source": "Book_of_Shadows:_Blair_Witch_2"
+},
+{
+"answer": "Smokey and the Bandit II",
+"value": 7330,
+"source": "Smokey_and_the_Bandit_II"
+},
+{
+"answer": "Paranormal Activity 3",
+"value": 12061,
+"source": "Paranormal_Activity_3"
+},
+{
+"answer": "The Kissing Booth 2",
+"value": 10774,
+"source": "The_Kissing_Booth_2"
+},
+{
+"answer": "Short Circuit 2",
+"value": 6159,
+"source": "Short_Circuit_2"
+},
+{
+"answer": "Jason Takes Manhattan",
+"value": 10761,
+"source": "Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
+},
+{
+"answer": "Zombies 2",
+"value": 5878,
+"source": "Zombies_2"
+},
+{
+"answer": "Problem Child 2",
+"value": 6461,
+"source": "Problem_Child_2"
+},
+{
+"answer": "Madea's Family Reunion",
+"value": 10553,
+"source": "Madea's_Family_Reunion"
+},
+{
+"answer": "Species II",
+"value": 7774,
+"source": "Species_II"
+},
+{
+"answer": "The Enforcer",
+"value": 10505,
+"source": "The_Enforcer_(1976_film)"
+},
+{
+"answer": "Meatballs Part II",
+"value": 2252,
+"source": "Meatballs_Part_II"
+},
+{
+"answer": "Bad Santa 2",
+"value": 4205,
+"source": "Bad_Santa_2"
+},
+{
+"answer": "Mean Girls 2",
+"value": 13687,
+"source": "Mean_Girls_2"
+},
+{
+"answer": "The Hills Have Eyes 2",
+"value": 10509,
+"source": "The_Hills_Have_Eyes_2"
+},
+{
+"answer": "Homeward Bound II: Lost in San Francisco",
+"value": 6717,
+"source": "Homeward_Bound_II:_Lost_in_San_Francisco"
+},
+{
+"answer": "The Little Mermaid II: Return to the Sea",
+"value": 10135,
+"source": "The_Little_Mermaid_II:_Return_to_the_Sea"
+},
+{
+"answer": "Revenge of the Nerds II: Nerds in Paradise",
+"value": 3486,
+"source": "Revenge_of_the_Nerds_II:_Nerds_in_Paradise"
+},
+{
+"answer": "Arthur 2: On the Rocks",
+"value": 3882,
+"source": "Arthur_2:_On_the_Rocks"
+},
+{
+"answer": "Harold & Kumar Escape from Guantanamo Bay",
+"value": 9842,
+"source": "Harold_&_Kumar_Escape_from_Guantanamo_Bay"
+},
+{
+"answer": "All Dogs Go to Heaven 2",
+"value": 9556,
+"source": "All_Dogs_Go_to_Heaven_2"
+},
+{
+"answer": "Creepshow 2",
+"value": 8379,
+"source": "Creepshow_2"
+},
+{
+"answer": "The Addams Family 2",
+"value": 10982,
+"source": "The_Addams_Family_2"
+},
+{
+"answer": "Escape from the Planet of the Apes",
+"value": 9364,
+"source": "Escape_from_the_Planet_of_the_Apes"
+},
+{
+"answer": "The Grudge 2",
+"value": 8785,
+"source": "The_Grudge_2"
+},
+{
+"answer": "Any Which Way You Can",
+"value": 9286,
+"source": "Any_Which_Way_You_Can"
+},
+{
+"answer": "House Party 3",
+"value": 4429,
+"source": "House_Party_3"
+},
+{
+"answer": "The Two Jakes",
+"value": 9258,
+"source": "The_Two_Jakes"
+},
+{
+"answer": "Zombi 2",
+"value": 7798,
+"source": "Zombi_2"
+},
+{
+"answer": "Weekend at Bernie's II",
+"value": 9090,
+"source": "Weekend_at_Bernie's_II"
+},
+{
+"answer": "The Odd Couple II",
+"value": 4777,
+"source": "The_Odd_Couple_II"
+},
+{
+"answer": "Step Up 2: The Streets",
+"value": 9033,
+"source": "Step_Up_2:_The_Streets"
+},
+{
+"answer": "House Party 2",
+"value": 2697,
+"source": "House_Party_2"
+},
+{
+"answer": "A Bad Moms Christmas",
+"value": 8965,
+"source": "A_Bad_Moms_Christmas"
+},
+{
+"answer": "Dr. Dolittle 2",
+"value": 8885,
+"source": "Dr._Dolittle_2"
+},
+{
+"answer": "City Slickers II",
+"value": 3324,
+"source": "City_Slickers_II:_The_Legend_of_Curly's_Gold"
+},
+{
+"answer": "The Evening Star",
+"value": 8817,
+"source": "The_Evening_Star"
+},
+{
+"answer": "The Wandering Earth 2",
+"value": 10172,
+"source": "The_Wandering_Earth_2"
+},
+{
+"answer": "The Naked Gun 2½: The Smell of Fear",
+"value": 8660,
+"source": "The_Naked_Gun_2½:_The_Smell_of_Fear"
+},
+{
+"answer": "The Sandlot 2",
+"value": 8647,
+"source": "The_Sandlot_2"
+},
+{
+"answer": "Poltergeist III",
+"value": 6646,
+"source": "Poltergeist_III"
+},
+{
+"answer": "Airplane II: The Sequel",
+"value": 8571,
+"source": "Airplane_II:_The_Sequel"
+},
+{
+"answer": "D3: The Mighty Ducks",
+"value": 8438,
+"source": "D3:_The_Mighty_Ducks"
+},
+{
+"answer": "Garfield: A Tail of Two Kitties",
+"value": 8403,
+"source": "Garfield:_A_Tail_of_Two_Kitties"
+},
+{
+"answer": "Three Men and a Little Lady",
+"value": 8286,
+"source": "Three_Men_and_a_Little_Lady"
+},
+{
+"answer": "Hot Tub Time Machine 2",
+"value": 7861,
+"source": "Hot_Tub_Time_Machine_2"
+},
+{
+"answer": "Look Who's Talking Now",
+"value": 8278,
+"source": "Look_Who's_Talking_Now!"
+},
+{
+"answer": "Camp Rock 2: The Final Jam",
+"value": 8275,
+"source": "Camp_Rock_2:_The_Final_Jam"
+},
+{
+"answer": "Cannonball Run II",
+"value": 8212,
+"source": "Cannonball_Run_II"
+},
+{
+"answer": "Analyze That",
+"value": 8099,
+"source": "Analyze_That"
+},
+{
+"answer": "Dirty Dancing: Havana Nights",
+"value": 8074,
+"source": "Dirty_Dancing:_Havana_Nights"
+},
+{
+"answer": "Hot Shots! Part Deux",
+"value": 8065,
+"source": "Hot_Shots!_Part_Deux"
+},
+{
+"answer": "Cats & Dogs: The Revenge of Kitty Galore",
+"value": 7938,
+"source": "Cats_&_Dogs:_The_Revenge_of_Kitty_Galore"
+},
+{
+"answer": "Phantasm II",
+"value": 3841,
+"source": "Phantasm_II"
+},
+{
+"answer": "A Haunted House 2",
+"value": 6349,
+"source": "A_Haunted_House_2"
+},
+{
+"answer": "To All the Boys: P.S. I Still Love You",
+"value": 7676,
+"source": "To_All_the_Boys:_P.S._I_Still_Love_You"
+},
+{
+"answer": "More American Graffiti",
+"value": 7443,
+"source": "More_American_Graffiti"
+},
+{
+"answer": "French Connection II",
+"value": 7348,
+"source": "French_Connection_II"
+},
+{
+"answer": "Beethoven's 2nd",
+"value": 7269,
+"source": "Beethoven's_2nd_(film)"
+},
+{
+"answer": "Barbershop 2: Back in Business",
+"value": 4872,
+"source": "Barbershop_2:_Back_in_Business"
+},
+{
+"answer": "Look Who's Talking Too",
+"value": 7184,
+"source": "Look_Who's_Talking_Too"
+},
+{
+"answer": "Death Wish II",
+"value": 7026,
+"source": "Death_Wish_II"
+},
+{
+"answer": "Bambi II",
+"value": 6863,
+"source": "Bambi_II"
+},
+{
+"answer": "The Last Exorcism Part II",
+"value": 3504,
+"source": "The_Last_Exorcism_Part_II"
+},
+{
+"answer": "The Nut Job 2",
+"value": 5127,
+"source": "The_Nut_Job_2:_Nutty_by_Nature"
+},
+{
+"answer": "Another 48 Hrs.",
+"value": 6714,
+"source": "Another_48_Hrs."
+},
+{
+"answer": "Zombies 3",
+"value": 6325,
+"source": "Zombies_3"
+},
+{
+"answer": "Tall Girl 2",
+"value": 6056,
+"source": "Tall_Girl_2"
+},
+{
+"answer": "Critters 3",
+"value": 4854,
+"source": "Critters_3"
+},
+{
+"answer": "The Land Before Time II: The Great Valley Adventure",
+"value": 5946,
+"source": "The_Land_Before_Time_II:_The_Great_Valley_Adventure"
+},
+{
+"answer": "Critters 2",
+"value": 3818,
+"source": "Critters_2:_The_Main_Course"
+},
+{
+"answer": "Bring It On Again",
+"value": 5919,
+"source": "Bring_It_On_Again"
+},
+{
+"answer": "Cinderella II: Dreams Come True",
+"value": 5817,
+"source": "Cinderella_II:_Dreams_Come_True"
+},
+{
+"answer": "Santa Paws 2: The Santa Pups",
+"value": 1877,
+"source": "Santa_Paws_2:_The_Santa_Pups"
+},
+{
+"answer": "Open Season 2",
+"value": 5604,
+"source": "Open_Season_2"
+},
+{
+"answer": "Nativity 2: Danger in the Manger",
+"value": 1122,
+"source": "Nativity_2:_Danger_in_the_Manger"
+},
+{
+"answer": "Agent Cody Banks 2: Destination London",
+"value": 5551,
+"source": "Agent_Cody_Banks_2:_Destination_London"
+},
+{
+"answer": "The Cheetah Girls 2",
+"value": 5516,
+"source": "The_Cheetah_Girls_2"
+},
+{
+"answer": "Hello Mary Lou: Prom Night II",
+"value": 3209,
+"source": "Hello_Mary_Lou:_Prom_Night_II"
+},
+{
+"answer": "Think Like a Man Too",
+"value": 5484,
+"source": "Think_Like_a_Man_Too"
+},
+{
+"answer": "Lady and the Tramp II: Scamp's Adventure",
+"value": 5344,
+"source": "Lady_and_the_Tramp_II:_Scamp's_Adventure"
+},
+{
+"answer": "Teen Wolf Too",
+"value": 4953,
+"source": "Teen_Wolf_Too"
+},
+{
+"answer": "Police Academy 3: Back in Training",
+"value": 4923,
+"source": "Police_Academy_3:_Back_in_Training"
+},
+{
+"answer": "Halloweentown II: Kalabar's Revenge",
+"value": 4656,
+"source": "Halloweentown_II:_Kalabar's_Revenge"
+},
+{
+"answer": "Cocoon: The Return",
+"value": 4631,
+"source": "Cocoon:_The_Return"
+},
+{
+"answer": "Fletch Lives",
+"value": 3916,
+"source": "Fletch_Lives"
+},
+{
+"answer": "The Sting II",
+"value": 3809,
+"source": "The_Sting_II"
+},
+{
+"answer": "Texasville",
+"value": 3758,
+"source": "Texasville"
+},
+{
+"answer": "The Gods Must Be Crazy II",
+"value": 3735,
+"source": "The_Gods_Must_Be_Crazy_II"
+},
+{
+"answer": "Mannequin Two: On the Move",
+"value": 3442,
+"source": "Mannequin_Two:_On_the_Move"
+},
+{
+"answer": "Porky's II: The Next Day",
+"value": 3333,
+"source": "Porky's_II:_The_Next_Day"
+},
+{
+"answer": "Oliver's Story",
+"value": 2556,
+"source": "Oliver's_Story"
+}
+]
+}

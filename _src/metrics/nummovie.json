@@ -1,0 +1,926 @@
+{
+"question": "Name a movie with a number in its title (sequel numbers like \"Part 2\" do not count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Se7en",
+"value": 109310,
+"source": "Seven_(1995_film)"
+},
+{
+"answer": "The Sixth Sense",
+"value": 124632,
+"source": "The_Sixth_Sense"
+},
+{
+"answer": "10 Things I Hate About You",
+"value": 89415,
+"source": "10_Things_I_Hate_About_You"
+},
+{
+"answer": "300",
+"value": 74099,
+"source": "300_(film)"
+},
+{
+"answer": "2001: A Space Odyssey",
+"value": 132584,
+"source": "2001:_A_Space_Odyssey"
+},
+{
+"answer": "Ocean's Eleven",
+"value": 72549,
+"source": "Ocean's_Eleven"
+},
+{
+"answer": "One Flew Over the Cuckoo's Nest",
+"value": 81284,
+"source": "One_Flew_Over_the_Cuckoo's_Nest_(film)"
+},
+{
+"answer": "1917",
+"value": 72078,
+"source": "1917_(2019_film)"
+},
+{
+"answer": "Fifty Shades of Grey",
+"value": 64934,
+"source": "Fifty_Shades_of_Grey_(film)"
+},
+{
+"answer": "28 Days Later",
+"value": 101341,
+"source": "28_Days_Later"
+},
+{
+"answer": "Apollo 13",
+"value": 53852,
+"source": "Apollo_13_(film)"
+},
+{
+"answer": "The Fifth Element",
+"value": 97074,
+"source": "The_Fifth_Element"
+},
+{
+"answer": "Fantastic Four",
+"value": 50717,
+"source": "Fantastic_Four_(2015_film)"
+},
+{
+"answer": "One Battle After Another",
+"value": 284770,
+"source": "One_Battle_After_Another"
+},
+{
+"answer": "The Hateful Eight",
+"value": 62828,
+"source": "The_Hateful_Eight"
+},
+{
+"answer": "13 Going on 30",
+"value": 45555,
+"source": "13_Going_on_30"
+},
+{
+"answer": "21 Jump Street",
+"value": 39610,
+"source": "21_Jump_Street_(film)"
+},
+{
+"answer": "8 Mile",
+"value": 42418,
+"source": "8_Mile_(film)"
+},
+{
+"answer": "Three Billboards Outside Ebbing, Missouri",
+"value": 125628,
+"source": "Three_Billboards_Outside_Ebbing,_Missouri"
+},
+{
+"answer": "Rogue One",
+"value": 75733,
+"source": "Rogue_One"
+},
+{
+"answer": "Snow White and the Seven Dwarfs",
+"value": 48942,
+"source": "Snow_White_and_the_Seven_Dwarfs_(film)"
+},
+{
+"answer": "Ready Player One",
+"value": 74553,
+"source": "Ready_Player_One_(film)"
+},
+{
+"answer": "12 Years a Slave",
+"value": 61641,
+"source": "12_Years_a_Slave_(film)"
+},
+{
+"answer": "The 40-Year-Old Virgin",
+"value": 42067,
+"source": "The_40-Year-Old_Virgin"
+},
+{
+"answer": "Big Hero 6",
+"value": 48779,
+"source": "Big_Hero_6_(film)"
+},
+{
+"answer": "101 Dalmatians",
+"value": 34359,
+"source": "101_Dalmatians_(1996_film)"
+},
+{
+"answer": "27 Dresses",
+"value": 43916,
+"source": "27_Dresses"
+},
+{
+"answer": "Friday the 13th",
+"value": 40720,
+"source": "Friday_the_13th_(1980_film)"
+},
+{
+"answer": "50 First Dates",
+"value": 31815,
+"source": "50_First_Dates"
+},
+{
+"answer": "Zero Dark Thirty",
+"value": 56001,
+"source": "Zero_Dark_Thirty"
+},
+{
+"answer": "(500) Days of Summer",
+"value": 52343,
+"source": "500_Days_of_Summer"
+},
+{
+"answer": "District 9",
+"value": 48767,
+"source": "District_9"
+},
+{
+"answer": "Five Nights at Freddy's",
+"value": 77556,
+"source": "Five_Nights_at_Freddy's_(film)"
+},
+{
+"answer": "The Magnificent Seven",
+"value": 39853,
+"source": "The_Magnificent_Seven_(2016_film)"
+},
+{
+"answer": "9 to 5",
+"value": 40617,
+"source": "9_to_5_(film)"
+},
+{
+"answer": "Sixteen Candles",
+"value": 30494,
+"source": "Sixteen_Candles"
+},
+{
+"answer": "2 Fast 2 Furious",
+"value": 35474,
+"source": "2_Fast_2_Furious"
+},
+{
+"answer": "17 Again",
+"value": 28055,
+"source": "17_Again_(film)"
+},
+{
+"answer": "12 Monkeys",
+"value": 56302,
+"source": "12_Monkeys"
+},
+{
+"answer": "Four Weddings and a Funeral",
+"value": 36027,
+"source": "Four_Weddings_and_a_Funeral"
+},
+{
+"answer": "Seven Samurai",
+"value": 42429,
+"source": "Seven_Samurai"
+},
+{
+"answer": "Air Force One",
+"value": 33853,
+"source": "Air_Force_One_(film)"
+},
+{
+"answer": "127 Hours",
+"value": 30101,
+"source": "127_Hours"
+},
+{
+"answer": "10 Cloverfield Lane",
+"value": 48913,
+"source": "10_Cloverfield_Lane"
+},
+{
+"answer": "Three Amigos",
+"value": 26804,
+"source": "Three_Amigos"
+},
+{
+"answer": "Seven Psychopaths",
+"value": 34033,
+"source": "Seven_Psychopaths"
+},
+{
+"answer": "13 Hours",
+"value": 44893,
+"source": "13_Hours:_The_Secret_Soldiers_of_Benghazi"
+},
+{
+"answer": "The Ten Commandments",
+"value": 41160,
+"source": "The_Ten_Commandments_(1956_film)"
+},
+{
+"answer": "Blade Runner 2049",
+"value": 171171,
+"source": "Blade_Runner_2049"
+},
+{
+"answer": "Seven Pounds",
+"value": 26470,
+"source": "Seven_Pounds"
+},
+{
+"answer": "42",
+"value": 22763,
+"source": "42_(film)"
+},
+{
+"answer": "1408",
+"value": 64442,
+"source": "1408_(film)"
+},
+{
+"answer": "2012",
+"value": 58996,
+"source": "2012_(film)"
+},
+{
+"answer": "Seven Years in Tibet",
+"value": 25263,
+"source": "Seven_Years_in_Tibet_(1997_film)"
+},
+{
+"answer": "Million Dollar Baby",
+"value": 64590,
+"source": "Million_Dollar_Baby"
+},
+{
+"answer": "The Dirty Dozen",
+"value": 28542,
+"source": "The_Dirty_Dozen"
+},
+{
+"answer": "The Three Musketeers",
+"value": 22428,
+"source": "The_Three_Musketeers_(2011_film)"
+},
+{
+"answer": "The 13th Warrior",
+"value": 27645,
+"source": "The_13th_Warrior"
+},
+{
+"answer": "The Whole Nine Yards",
+"value": 24016,
+"source": "The_Whole_Nine_Yards_(film)"
+},
+{
+"answer": "Cheaper by the Dozen",
+"value": 26317,
+"source": "Cheaper_by_the_Dozen_(2003_film)"
+},
+{
+"answer": "This Is 40",
+"value": 29530,
+"source": "This_Is_40"
+},
+{
+"answer": "Three Men and a Baby",
+"value": 18984,
+"source": "Three_Men_and_a_Baby"
+},
+{
+"answer": "Two Weeks Notice",
+"value": 20018,
+"source": "Two_Weeks_Notice"
+},
+{
+"answer": "The Three Stooges",
+"value": 16994,
+"source": "The_Three_Stooges_(2012_film)"
+},
+{
+"answer": "Thir13en Ghosts",
+"value": 23837,
+"source": "Thirteen_Ghosts"
+},
+{
+"answer": "Five Feet Apart",
+"value": 18344,
+"source": "Five_Feet_Apart"
+},
+{
+"answer": "47 Ronin",
+"value": 26747,
+"source": "47_Ronin_(2013_film)"
+},
+{
+"answer": "21",
+"value": 24235,
+"source": "21_(2008_film)"
+},
+{
+"answer": "The Two Towers",
+"value": 55444,
+"source": "The_Lord_of_the_Rings:_The_Two_Towers"
+},
+{
+"answer": "Seven Brides for Seven Brothers",
+"value": 16769,
+"source": "Seven_Brides_for_Seven_Brothers"
+},
+{
+"answer": "Miracle on 34th Street",
+"value": 12528,
+"source": "Miracle_on_34th_Street_(1994_film)"
+},
+{
+"answer": "30 Days of Night",
+"value": 22432,
+"source": "30_Days_of_Night_(film)"
+},
+{
+"answer": "3 Idiots",
+"value": 43021,
+"source": "3_Idiots"
+},
+{
+"answer": "Super 8",
+"value": 32028,
+"source": "Super_8_(2011_film)"
+},
+{
+"answer": "The Third Man",
+"value": 35990,
+"source": "The_Third_Man"
+},
+{
+"answer": "Gone in 60 Seconds",
+"value": 24953,
+"source": "Gone_in_60_Seconds_(2000_film)"
+},
+{
+"answer": "12 Angry Men",
+"value": 5443,
+"source": "12_Angry_Men_(1957_film)"
+},
+{
+"answer": "1941",
+"value": 26905,
+"source": "1941_(film)"
+},
+{
+"answer": "The Seventh Seal",
+"value": 32595,
+"source": "The_Seventh_Seal"
+},
+{
+"answer": "Thirteen",
+"value": 45193,
+"source": "Thirteen_(2003_film)"
+},
+{
+"answer": "8MM",
+"value": 28412,
+"source": "8mm_(film)"
+},
+{
+"answer": "Six Days, Seven Nights",
+"value": 13710,
+"source": "Six_Days,_Seven_Nights"
+},
+{
+"answer": "12 Strong",
+"value": 16309,
+"source": "12_Strong"
+},
+{
+"answer": "50/50",
+"value": 20179,
+"source": "50/50_(2011_film)"
+},
+{
+"answer": "40 Days and 40 Nights",
+"value": 17562,
+"source": "40_Days_and_40_Nights"
+},
+{
+"answer": "3:10 to Yuma",
+"value": 25703,
+"source": "3:10_to_Yuma_(2007_film)"
+},
+{
+"answer": "9½ Weeks",
+"value": 20435,
+"source": "9½_Weeks"
+},
+{
+"answer": "25th Hour",
+"value": 16870,
+"source": "25th_Hour"
+},
+{
+"answer": "It Takes Two",
+"value": 29855,
+"source": "It_Takes_Two_(1995_film)"
+},
+{
+"answer": "The 39 Steps",
+"value": 16951,
+"source": "The_39_Steps_(1935_film)"
+},
+{
+"answer": "48 Hrs.",
+"value": 17386,
+"source": "48_Hrs."
+},
+{
+"answer": "The Number 23",
+"value": 16378,
+"source": "The_Number_23"
+},
+{
+"answer": "21 Grams",
+"value": 16129,
+"source": "21_Grams"
+},
+{
+"answer": "Eight Below",
+"value": 12416,
+"source": "Eight_Below"
+},
+{
+"answer": "A Million Ways to Die in the West",
+"value": 23128,
+"source": "A_Million_Ways_to_Die_in_the_West"
+},
+{
+"answer": "Thirteen Days",
+"value": 13314,
+"source": "Thirteen_Days_(film)"
+},
+{
+"answer": "9",
+"value": 29208,
+"source": "9_(2009_animated_film)"
+},
+{
+"answer": "Catch-22",
+"value": 14889,
+"source": "Catch-22_(film)"
+},
+{
+"answer": "Born on the Fourth of July",
+"value": 25632,
+"source": "Born_on_the_Fourth_of_July_(film)"
+},
+{
+"answer": "Eight Crazy Nights",
+"value": 10711,
+"source": "Eight_Crazy_Nights"
+},
+{
+"answer": "Fahrenheit 9/11",
+"value": 17245,
+"source": "Fahrenheit_9/11"
+},
+{
+"answer": "Four Christmases",
+"value": 6585,
+"source": "Four_Christmases"
+},
+{
+"answer": "Eight Men Out",
+"value": 9396,
+"source": "Eight_Men_Out"
+},
+{
+"answer": "Around the World in 80 Days",
+"value": 15480,
+"source": "Around_the_World_in_80_Days_(2004_film)"
+},
+{
+"answer": "Nine Months",
+"value": 8850,
+"source": "Nine_Months"
+},
+{
+"answer": "I Am Number Four",
+"value": 19760,
+"source": "I_Am_Number_Four_(film)"
+},
+{
+"answer": "Three Kings",
+"value": 21311,
+"source": "Three_Kings_(1999_film)"
+},
+{
+"answer": "10,000 BC",
+"value": 16839,
+"source": "10,000_BC_(film)"
+},
+{
+"answer": "Stalag 17",
+"value": 10783,
+"source": "Stalag_17"
+},
+{
+"answer": "8 Seconds",
+"value": 8155,
+"source": "8_Seconds"
+},
+{
+"answer": "Five Easy Pieces",
+"value": 17954,
+"source": "Five_Easy_Pieces"
+},
+{
+"answer": "21 Bridges",
+"value": 10894,
+"source": "21_Bridges"
+},
+{
+"answer": "47 Meters Down",
+"value": 12436,
+"source": "47_Meters_Down"
+},
+{
+"answer": "The Six Million Dollar Man",
+"value": 28709,
+"source": "The_Six_Million_Dollar_Man"
+},
+{
+"answer": "The Fourth Kind",
+"value": 18331,
+"source": "The_Fourth_Kind"
+},
+{
+"answer": "One Hour Photo",
+"value": 20603,
+"source": "One_Hour_Photo"
+},
+{
+"answer": "80 for Brady",
+"value": 12612,
+"source": "80_for_Brady"
+},
+{
+"answer": "Plan 9 from Outer Space",
+"value": 16566,
+"source": "Plan_9_from_Outer_Space"
+},
+{
+"answer": "Passenger 57",
+"value": 11886,
+"source": "Passenger_57"
+},
+{
+"answer": "Death Race 2000",
+"value": 15201,
+"source": "Death_Race_2000"
+},
+{
+"answer": "Fahrenheit 451",
+"value": 13003,
+"source": "Fahrenheit_451_(2018_film)"
+},
+{
+"answer": "The 5th Wave",
+"value": 28960,
+"source": "The_5th_Wave_(film)"
+},
+{
+"answer": "2010: The Year We Make Contact",
+"value": 24944,
+"source": "2010:_The_Year_We_Make_Contact"
+},
+{
+"answer": "30 Minutes or Less",
+"value": 8416,
+"source": "30_Minutes_or_Less"
+},
+{
+"answer": "Less Than Zero",
+"value": 25605,
+"source": "Less_than_Zero_(film)"
+},
+{
+"answer": "The Seven Year Itch",
+"value": 15545,
+"source": "The_Seven_Year_Itch"
+},
+{
+"answer": "16 Blocks",
+"value": 6417,
+"source": "16_Blocks"
+},
+{
+"answer": "20,000 Leagues Under the Sea",
+"value": 12823,
+"source": "20,000_Leagues_Under_the_Sea_(1954_film)"
+},
+{
+"answer": "The Hundred-Foot Journey",
+"value": 10497,
+"source": "The_Hundred-Foot_Journey_(film)"
+},
+{
+"answer": "Three Thousand Years of Longing",
+"value": 28630,
+"source": "Three_Thousand_Years_of_Longing"
+},
+{
+"answer": "Four Brothers",
+"value": 27333,
+"source": "Four_Brothers_(film)"
+},
+{
+"answer": "Three Days of the Condor",
+"value": 26712,
+"source": "Three_Days_of_the_Condor"
+},
+{
+"answer": "8½",
+"value": 25100,
+"source": "8½"
+},
+{
+"answer": "The 6th Day",
+"value": 13991,
+"source": "The_6th_Day"
+},
+{
+"answer": "Assault on Precinct 13",
+"value": 20042,
+"source": "Assault_on_Precinct_13_(1976_film)"
+},
+{
+"answer": "Second Hand Lions",
+"value": 22317,
+"source": "Secondhand_Lions"
+},
+{
+"answer": "Million Dollar Arm",
+"value": 11090,
+"source": "Million_Dollar_Arm"
+},
+{
+"answer": "2046",
+"value": 17317,
+"source": "2046_(film)"
+},
+{
+"answer": "Nine",
+"value": 15284,
+"source": "Nine_(2009_live-action_film)"
+},
+{
+"answer": "88 Minutes",
+"value": 5602,
+"source": "88_Minutes"
+},
+{
+"answer": "2 Guns",
+"value": 15345,
+"source": "2_Guns"
+},
+{
+"answer": "61*",
+"value": 4796,
+"source": "61*"
+},
+{
+"answer": "Four Lions",
+"value": 20683,
+"source": "Four_Lions"
+},
+{
+"answer": "3 Ninjas",
+"value": 11826,
+"source": "3_Ninjas_(film)"
+},
+{
+"answer": "200 Cigarettes",
+"value": 5098,
+"source": "200_Cigarettes"
+},
+{
+"answer": "99 Homes",
+"value": 5009,
+"source": "99_Homes"
+},
+{
+"answer": "1492: Conquest of Paradise",
+"value": 16184,
+"source": "1492:_Conquest_of_Paradise"
+},
+{
+"answer": "1776",
+"value": 6292,
+"source": "1776_(film)"
+},
+{
+"answer": "The One",
+"value": 12383,
+"source": "The_One_(2001_film)"
+},
+{
+"answer": "Hundreds of Beavers",
+"value": 16546,
+"source": "Hundreds_of_Beavers"
+},
+{
+"answer": "10",
+"value": 12527,
+"source": "10_(1979_film)"
+},
+{
+"answer": "Three Identical Strangers",
+"value": 19788,
+"source": "Three_Identical_Strangers"
+},
+{
+"answer": "Slaughterhouse-Five",
+"value": 7060,
+"source": "Slaughterhouse-Five_(film)"
+},
+{
+"answer": "Naked Gun 33⅓",
+"value": 14440,
+"source": "Naked_Gun_33_1/3:_The_Final_Insult"
+},
+{
+"answer": "1922",
+"value": 13241,
+"source": "1922_(2017_film)"
+},
+{
+"answer": "Seventh Son",
+"value": 7712,
+"source": "Seventh_Son_(film)"
+},
+{
+"answer": "1984",
+"value": 3780,
+"source": "1984_(1956_film)"
+},
+{
+"answer": "Triple 9",
+"value": 9626,
+"source": "Triple_9"
+},
+{
+"answer": "Seven Days in May",
+"value": 16494,
+"source": "Seven_Days_in_May"
+},
+{
+"answer": "One Night in Miami",
+"value": 8579,
+"source": "One_Night_in_Miami..."
+},
+{
+"answer": "Two Mules for Sister Sara",
+"value": 13375,
+"source": "Two_Mules_for_Sister_Sara"
+},
+{
+"answer": "54",
+"value": 9909,
+"source": "54_(film)"
+},
+{
+"answer": "One Fine Day",
+"value": 7054,
+"source": "One_Fine_Day_(1996_film)"
+},
+{
+"answer": "The Sixth Man",
+"value": 5027,
+"source": "The_6th_Man"
+},
+{
+"answer": "Apollo 18",
+"value": 9397,
+"source": "Apollo_18_(film)"
+},
+{
+"answer": "20th Century Women",
+"value": 8886,
+"source": "20th_Century_Women"
+},
+{
+"answer": "Nine Lives",
+"value": 7233,
+"source": "Nine_Lives_(2016_film)"
+},
+{
+"answer": "Summer of '42",
+"value": 9193,
+"source": "Summer_of_'42"
+},
+{
+"answer": "Session 9",
+"value": 11850,
+"source": "Session_9"
+},
+{
+"answer": "Top Five",
+"value": 4863,
+"source": "Top_Five"
+},
+{
+"answer": "District 13",
+"value": 8333,
+"source": "District_13"
+},
+{
+"answer": "Four Rooms",
+"value": 12376,
+"source": "Four_Rooms"
+},
+{
+"answer": "20 Feet from Stardom",
+"value": 5155,
+"source": "20_Feet_from_Stardom"
+},
+{
+"answer": "15 Minutes",
+"value": 4308,
+"source": "15_Minutes"
+},
+{
+"answer": "Two for the Money",
+"value": 7412,
+"source": "Two_for_the_Money_(2005_film)"
+},
+{
+"answer": "44 Inch Chest",
+"value": 1830,
+"source": "44_Inch_Chest"
+},
+{
+"answer": "18 Again!",
+"value": 8259,
+"source": "18_Again"
+},
+{
+"answer": "Area 51",
+"value": 4056,
+"source": "Area_51_(film)"
+},
+{
+"answer": "A Thousand Words",
+"value": 6800,
+"source": "A_Thousand_Words_(film)"
+},
+{
+"answer": "7 Days in Entebbe",
+"value": 5455,
+"source": "Entebbe_(film)"
+},
+{
+"answer": "Zero Effect",
+"value": 3435,
+"source": "Zero_Effect"
+},
+{
+"answer": "The Twelve Chairs",
+"value": 4564,
+"source": "The_Twelve_Chairs_(1970_film)"
+},
+{
+"answer": "Ten Thousand Saints",
+"value": 1712,
+"source": "Ten_Thousand_Saints"
+},
+{
+"answer": "Sweet Sixteen",
+"value": 2355,
+"source": "Sweet_Sixteen_(2002_film)"
+}
+]
+}

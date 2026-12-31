@@ -1,0 +1,1991 @@
+{
+"question": "Name a pro wrestler (WWE, WCW or AEW)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "John Cena",
+"value": 194416,
+"source": "John_Cena"
+},
+{
+"answer": "Hulk Hogan",
+"value": 163701,
+"source": "Hulk_Hogan"
+},
+{
+"answer": "Roman Reigns",
+"value": 179222,
+"source": "Roman_Reigns"
+},
+{
+"answer": "Brock Lesnar",
+"value": 185253,
+"source": "Brock_Lesnar"
+},
+{
+"answer": "Andre the Giant",
+"value": 114525,
+"source": "André_the_Giant"
+},
+{
+"answer": "Ric Flair",
+"value": 111847,
+"source": "Ric_Flair"
+},
+{
+"answer": "The Undertaker",
+"value": 102667,
+"source": "The_Undertaker"
+},
+{
+"answer": "Triple H",
+"value": 96465,
+"source": "Triple_H"
+},
+{
+"answer": "Sting",
+"value": 142759,
+"source": "Sting_(musician)"
+},
+{
+"answer": "CM Punk",
+"value": 120500,
+"source": "CM_Punk"
+},
+{
+"answer": "Stone Cold Steve Austin",
+"value": 71637,
+"source": "Stone_Cold_Steve_Austin"
+},
+{
+"answer": "Rey Mysterio",
+"value": 77505,
+"source": "Rey_Mysterio"
+},
+{
+"answer": "Macho Man Randy Savage",
+"value": 69936,
+"source": "Randy_Savage"
+},
+{
+"answer": "Cody Rhodes",
+"value": 103395,
+"source": "Cody_Rhodes"
+},
+{
+"answer": "Kane",
+"value": 83034,
+"source": "Kane_(wrestler)"
+},
+{
+"answer": "Edge",
+"value": 74643,
+"source": "Edge_(wrestler)"
+},
+{
+"answer": "Shawn Michaels",
+"value": 58427,
+"source": "Shawn_Michaels"
+},
+{
+"answer": "The Rock",
+"value": 53018,
+"source": "The_Rock_(film)"
+},
+{
+"answer": "Randy Orton",
+"value": 56671,
+"source": "Randy_Orton"
+},
+{
+"answer": "Ronda Rousey",
+"value": 69324,
+"source": "Ronda_Rousey"
+},
+{
+"answer": "Charlotte Flair",
+"value": 66360,
+"source": "Charlotte_Flair"
+},
+{
+"answer": "Chris Jericho",
+"value": 57274,
+"source": "Chris_Jericho"
+},
+{
+"answer": "Big Show",
+"value": 56503,
+"source": "Big_Show"
+},
+{
+"answer": "Kurt Angle",
+"value": 57446,
+"source": "Kurt_Angle"
+},
+{
+"answer": "Seth Rollins",
+"value": 58901,
+"source": "Seth_Rollins"
+},
+{
+"answer": "Eddie Guerrero",
+"value": 62133,
+"source": "Eddie_Guerrero"
+},
+{
+"answer": "Bret Hart",
+"value": 51330,
+"source": "Bret_Hart"
+},
+{
+"answer": "Rikishi",
+"value": 74352,
+"source": "Rikishi_(wrestler)"
+},
+{
+"answer": "Rowdy Roddy Piper",
+"value": 56673,
+"source": "Roddy_Piper"
+},
+{
+"answer": "Jesse Ventura",
+"value": 89933,
+"source": "Jesse_Ventura"
+},
+{
+"answer": "Chyna",
+"value": 66799,
+"source": "Chyna"
+},
+{
+"answer": "Kofi Kingston",
+"value": 80658,
+"source": "Kofi_Kingston"
+},
+{
+"answer": "Rhea Ripley",
+"value": 74450,
+"source": "Rhea_Ripley"
+},
+{
+"answer": "Mick Foley",
+"value": 46339,
+"source": "Mick_Foley"
+},
+{
+"answer": "Becky Lynch",
+"value": 51169,
+"source": "Becky_Lynch"
+},
+{
+"answer": "Vince McMahon",
+"value": 128964,
+"source": "Vince_McMahon"
+},
+{
+"answer": "Jeff Hardy",
+"value": 46124,
+"source": "Jeff_Hardy"
+},
+{
+"answer": "Dusty Rhodes",
+"value": 51411,
+"source": "Dusty_Rhodes"
+},
+{
+"answer": "Ultimate Warrior",
+"value": 42618,
+"source": "Ultimate_Warrior"
+},
+{
+"answer": "Bray Wyatt",
+"value": 54738,
+"source": "Bray_Wyatt"
+},
+{
+"answer": "Daniel Bryan",
+"value": 42827,
+"source": "Bryan_Danielson"
+},
+{
+"answer": "Umaga",
+"value": 76631,
+"source": "Umaga_(wrestler)"
+},
+{
+"answer": "Jon Moxley",
+"value": 49780,
+"source": "Jon_Moxley"
+},
+{
+"answer": "Kevin Nash",
+"value": 42065,
+"source": "Kevin_Nash"
+},
+{
+"answer": "Logan Paul",
+"value": 64705,
+"source": "Logan_Paul"
+},
+{
+"answer": "Scott Hall",
+"value": 39411,
+"source": "Scott_Hall"
+},
+{
+"answer": "Sasha Banks",
+"value": 46817,
+"source": "Mercedes_Moné"
+},
+{
+"answer": "Yokozuna",
+"value": 41221,
+"source": "Yokozuna_(wrestler)"
+},
+{
+"answer": "Goldust",
+"value": 53202,
+"source": "Dustin_Rhodes"
+},
+{
+"answer": "The Miz",
+"value": 35569,
+"source": "The_Miz"
+},
+{
+"answer": "Drew McIntyre",
+"value": 38098,
+"source": "Drew_McIntyre"
+},
+{
+"answer": "Mark Henry",
+"value": 37885,
+"source": "Mark_Henry"
+},
+{
+"answer": "AJ Styles",
+"value": 31933,
+"source": "AJ_Styles"
+},
+{
+"answer": "Owen Hart",
+"value": 44878,
+"source": "Owen_Hart"
+},
+{
+"answer": "Sami Zayn",
+"value": 49291,
+"source": "Sami_Zayn"
+},
+{
+"answer": "Nikki Bella",
+"value": 57505,
+"source": "Nikki_Bella"
+},
+{
+"answer": "Booker T",
+"value": 29590,
+"source": "Booker_T_(wrestler)"
+},
+{
+"answer": "Bayley",
+"value": 36853,
+"source": "Bayley_(wrestler)"
+},
+{
+"answer": "The Great Khali",
+"value": 49401,
+"source": "The_Great_Khali"
+},
+{
+"answer": "Gunther",
+"value": 45151,
+"source": "Gunther_(wrestler)"
+},
+{
+"answer": "Lita",
+"value": 27299,
+"source": "Lita_(wrestler)"
+},
+{
+"answer": "Alexa Bliss",
+"value": 49173,
+"source": "Alexa_Bliss"
+},
+{
+"answer": "Matt Hardy",
+"value": 26787,
+"source": "Matt_Hardy"
+},
+{
+"answer": "LA Knight",
+"value": 37568,
+"source": "LA_Knight"
+},
+{
+"answer": "Bianca Belair",
+"value": 28440,
+"source": "Bianca_Belair"
+},
+{
+"answer": "Lex Luger",
+"value": 30241,
+"source": "Lex_Luger"
+},
+{
+"answer": "Trish Stratus",
+"value": 25506,
+"source": "Trish_Stratus"
+},
+{
+"answer": "Jake the Snake Roberts",
+"value": 24556,
+"source": "Jake_Roberts"
+},
+{
+"answer": "Sheamus",
+"value": 24902,
+"source": "Sheamus"
+},
+{
+"answer": "Dolph Ziggler",
+"value": 30078,
+"source": "Dolph_Ziggler"
+},
+{
+"answer": "Big E",
+"value": 25780,
+"source": "Big_E_(wrestler)"
+},
+{
+"answer": "The Iron Sheik",
+"value": 23690,
+"source": "The_Iron_Sheik"
+},
+{
+"answer": "Kevin Owens",
+"value": 29985,
+"source": "Kevin_Owens"
+},
+{
+"answer": "The Godfather",
+"value": 172038,
+"source": "The_Godfather"
+},
+{
+"answer": "Braun Strowman",
+"value": 33913,
+"source": "Braun_Strowman"
+},
+{
+"answer": "Kerry Von Erich",
+"value": 42155,
+"source": "Kerry_Von_Erich"
+},
+{
+"answer": "Bobby Lashley",
+"value": 23067,
+"source": "Bobby_Lashley"
+},
+{
+"answer": "Christian",
+"value": 29988,
+"source": "Christian_Cage"
+},
+{
+"answer": "Stacy Keibler",
+"value": 31934,
+"source": "Stacy_Keibler"
+},
+{
+"answer": "Finn Balor",
+"value": 30181,
+"source": "Finn_Bálor"
+},
+{
+"answer": "Jerry Lawler",
+"value": 41693,
+"source": "Jerry_Lawler"
+},
+{
+"answer": "Diamond Dallas Page",
+"value": 24255,
+"source": "Diamond_Dallas_Page"
+},
+{
+"answer": "Ted DiBiase",
+"value": 22810,
+"source": "Ted_DiBiase"
+},
+{
+"answer": "Jimmy Superfly Snuka",
+"value": 23889,
+"source": "Jimmy_Snuka"
+},
+{
+"answer": "Sgt. Slaughter",
+"value": 18982,
+"source": "Sgt._Slaughter"
+},
+{
+"answer": "Kevin Von Erich",
+"value": 33686,
+"source": "Kevin_Von_Erich"
+},
+{
+"answer": "Rob Van Dam",
+"value": 22451,
+"source": "Rob_Van_Dam"
+},
+{
+"answer": "Kenny Omega",
+"value": 26451,
+"source": "Kenny_Omega"
+},
+{
+"answer": "X-Pac",
+"value": null,
+"source": null
+},
+{
+"answer": "Scott Steiner",
+"value": 45783,
+"source": "Scott_Steiner"
+},
+{
+"answer": "Vader",
+"value": 20301,
+"source": "Big_Van_Vader"
+},
+{
+"answer": "Terry Funk",
+"value": 26810,
+"source": "Terry_Funk"
+},
+{
+"answer": "Earthquake",
+"value": 34124,
+"source": "Earthquake"
+},
+{
+"answer": "The Usos",
+"value": 20806,
+"source": "The_Usos"
+},
+{
+"answer": "Paige",
+"value": 90594,
+"source": "Paige_(wrestler)"
+},
+{
+"answer": "Asuka",
+"value": 22917,
+"source": "Asuka_(wrestler)"
+},
+{
+"answer": "Hacksaw Jim Duggan",
+"value": 17832,
+"source": "Jim_Duggan"
+},
+{
+"answer": "Ricky Steamboat",
+"value": 15332,
+"source": "Ricky_Steamboat"
+},
+{
+"answer": "Sandman",
+"value": 40586,
+"source": "Sandman_(Marvel_Comics)"
+},
+{
+"answer": "Liv Morgan",
+"value": 71883,
+"source": "Liv_Morgan"
+},
+{
+"answer": "Billy Gunn",
+"value": 19777,
+"source": "Billy_Gunn"
+},
+{
+"answer": "Rick Rude",
+"value": 25742,
+"source": "Rick_Rude"
+},
+{
+"answer": "Bruno Sammartino",
+"value": 21074,
+"source": "Bruno_Sammartino"
+},
+{
+"answer": "Sycho Sid",
+"value": 26002,
+"source": "Sid_Eudy"
+},
+{
+"answer": "Torrie Wilson",
+"value": 20490,
+"source": "Torrie_Wilson"
+},
+{
+"answer": "Rick Steiner",
+"value": 30145,
+"source": "Rick_Steiner"
+},
+{
+"answer": "Alberto Del Rio",
+"value": 19568,
+"source": "Alberto_Del_Rio"
+},
+{
+"answer": "MJF",
+"value": null,
+"source": null
+},
+{
+"answer": "David Von Erich",
+"value": 24169,
+"source": "David_Von_Erich"
+},
+{
+"answer": "Sable",
+"value": 46748,
+"source": "Sable_(wrestler)"
+},
+{
+"answer": "Shinsuke Nakamura",
+"value": 18998,
+"source": "Shinsuke_Nakamura"
+},
+{
+"answer": "Bruiser Brody",
+"value": 21208,
+"source": "Bruiser_Brody"
+},
+{
+"answer": "JBL",
+"value": 17778,
+"source": "JBL"
+},
+{
+"answer": "Jazz",
+"value": 42208,
+"source": "Jazz"
+},
+{
+"answer": "Superstar Billy Graham",
+"value": 19607,
+"source": "\"\\\"Superstar\\\"_Billy_Graham\""
+},
+{
+"answer": "Fritz Von Erich",
+"value": 21336,
+"source": "Fritz_Von_Erich"
+},
+{
+"answer": "AJ Lee",
+"value": 46372,
+"source": "AJ_Lee"
+},
+{
+"answer": "Tiffany Stratton",
+"value": 53662,
+"source": "Tiffany_Stratton"
+},
+{
+"answer": "Bad News Barrett",
+"value": 15462,
+"source": "Wade_Barrett"
+},
+{
+"answer": "Harley Race",
+"value": 19197,
+"source": "Harley_Race"
+},
+{
+"answer": "Jacob Fatu",
+"value": 112088,
+"source": "Jacob_Fatu"
+},
+{
+"answer": "Victoria",
+"value": 37985,
+"source": "Victoria_(state)"
+},
+{
+"answer": "Ken Shamrock",
+"value": 31681,
+"source": "Ken_Shamrock"
+},
+{
+"answer": "Bam Bam Bigelow",
+"value": 20603,
+"source": "Bam_Bam_Bigelow"
+},
+{
+"answer": "Raven",
+"value": 25346,
+"source": "Raven"
+},
+{
+"answer": "Junkyard Dog",
+"value": 13706,
+"source": "Junkyard_Dog"
+},
+{
+"answer": "Big Boss Man",
+"value": 20144,
+"source": "Big_Boss_Man"
+},
+{
+"answer": "Emma",
+"value": 40806,
+"source": "Emma_(2020_film)"
+},
+{
+"answer": "Bad Bunny",
+"value": 111645,
+"source": "Bad_Bunny"
+},
+{
+"answer": "Oba Femi",
+"value": 94262,
+"source": "Oba_Femi"
+},
+{
+"answer": "Shelton Benjamin",
+"value": 13710,
+"source": "Shelton_Benjamin"
+},
+{
+"answer": "Naomi",
+"value": 35192,
+"source": "Naomi_(wrestler)"
+},
+{
+"answer": "Pat McAfee",
+"value": 87270,
+"source": "Pat_McAfee"
+},
+{
+"answer": "Test",
+"value": 26554,
+"source": "Test"
+},
+{
+"answer": "Road Dogg",
+"value": 13693,
+"source": "Road_Dogg"
+},
+{
+"answer": "Chavo Guerrero",
+"value": 22049,
+"source": "Chavo_Guerrero_Jr."
+},
+{
+"answer": "Abdullah the Butcher",
+"value": 15721,
+"source": "Abdullah_the_Butcher"
+},
+{
+"answer": "Typhoon",
+"value": 18052,
+"source": "Typhoon"
+},
+{
+"answer": "King Kong Bundy",
+"value": 16584,
+"source": "King_Kong_Bundy"
+},
+{
+"answer": "Bron Breakker",
+"value": 65319,
+"source": "Bron_Breakker"
+},
+{
+"answer": "The New Day",
+"value": 52687,
+"source": "The_New_Day_(professional_wrestling)"
+},
+{
+"answer": "Bob Backlund",
+"value": 14140,
+"source": "Bob_Backlund"
+},
+{
+"answer": "Iyo Sky",
+"value": 32976,
+"source": "Iyo_Sky"
+},
+{
+"answer": "Jade Cargill",
+"value": 34360,
+"source": "Jade_Cargill"
+},
+{
+"answer": "Solo Sikoa",
+"value": 55365,
+"source": "Solo_Sikoa"
+},
+{
+"answer": "Chad Gable",
+"value": 65720,
+"source": "Chad_Gable"
+},
+{
+"answer": "Xavier Woods",
+"value": 48344,
+"source": "Xavier_Woods"
+},
+{
+"answer": "Miss Elizabeth",
+"value": 37952,
+"source": "Miss_Elizabeth"
+},
+{
+"answer": "Brutus Beefcake",
+"value": 15455,
+"source": "Brutus_Beefcake"
+},
+{
+"answer": "Arn Anderson",
+"value": 16332,
+"source": "Arn_Anderson"
+},
+{
+"answer": "Trick Williams",
+"value": 54699,
+"source": "Trick_Williams"
+},
+{
+"answer": "Jinder Mahal",
+"value": 11463,
+"source": "Jinder_Mahal"
+},
+{
+"answer": "Layla",
+"value": 24898,
+"source": "Layla"
+},
+{
+"answer": "Big John Studd",
+"value": 14239,
+"source": "Big_John_Studd"
+},
+{
+"answer": "Ron Simmons",
+"value": 16475,
+"source": "Ron_Simmons"
+},
+{
+"answer": "Michelle McCool",
+"value": 24667,
+"source": "Michelle_McCool"
+},
+{
+"answer": "Powerhouse Hobbs",
+"value": 70163,
+"source": "Powerhouse_Hobbs"
+},
+{
+"answer": "Verne Gagne",
+"value": 12279,
+"source": "Verne_Gagne"
+},
+{
+"answer": "Barry Windham",
+"value": 15396,
+"source": "Barry_Windham"
+},
+{
+"answer": "Dynamite Kid",
+"value": 14936,
+"source": "Dynamite_Kid"
+},
+{
+"answer": "Sabu",
+"value": 18392,
+"source": "Sabu_(wrestler)"
+},
+{
+"answer": "Dean Malenko",
+"value": 17141,
+"source": "Dean_Malenko"
+},
+{
+"answer": "Jim Neidhart",
+"value": 14623,
+"source": "Jim_Neidhart"
+},
+{
+"answer": "George The Animal Steele",
+"value": 9549,
+"source": "George_Steele"
+},
+{
+"answer": "Buff Bagwell",
+"value": 15883,
+"source": "Buff_Bagwell"
+},
+{
+"answer": "Ludwig Kaiser",
+"value": 52068,
+"source": "Ludwig_Kaiser"
+},
+{
+"answer": "Dominik Mysterio",
+"value": 43522,
+"source": "Dominik_Mysterio"
+},
+{
+"answer": "The Road Warriors",
+"value": 15186,
+"source": "Road_Warriors"
+},
+{
+"answer": "Road Warrior Animal",
+"value": 14838,
+"source": "Road_Warrior_Animal"
+},
+{
+"answer": "Dory Funk Jr.",
+"value": 11728,
+"source": "Dory_Funk_Jr."
+},
+{
+"answer": "La Parka",
+"value": null,
+"source": null
+},
+{
+"answer": "Raquel Rodriguez",
+"value": 24753,
+"source": "Raquel_Rodriguez_(wrestler)"
+},
+{
+"answer": "Nia Jax",
+"value": 24212,
+"source": "Nia_Jax"
+},
+{
+"answer": "Lou Thesz",
+"value": 10634,
+"source": "Lou_Thesz"
+},
+{
+"answer": "Greg Valentine",
+"value": 12074,
+"source": "Greg_Valentine"
+},
+{
+"answer": "Bob Holly",
+"value": 13831,
+"source": "Hardcore_Holly"
+},
+{
+"answer": "New Jack",
+"value": 17240,
+"source": "New_jack_swing"
+},
+{
+"answer": "Mr. Perfect",
+"value": 7487,
+"source": "Mr._Perfect_(film)"
+},
+{
+"answer": "Penta",
+"value": 55014,
+"source": "Pentagón_Jr."
+},
+{
+"answer": "Mickie James",
+"value": 20163,
+"source": "Mickie_James"
+},
+{
+"answer": "Hook",
+"value": 56671,
+"source": "Hook_(film)"
+},
+{
+"answer": "Zelina Vega",
+"value": 23408,
+"source": "Zelina_Vega"
+},
+{
+"answer": "Bubba Ray Dudley",
+"value": 15549,
+"source": "Bubba_Ray_Dudley"
+},
+{
+"answer": "Grandmaster Sexay",
+"value": 17993,
+"source": "Brian_Christopher"
+},
+{
+"answer": "Zeus",
+"value": 101477,
+"source": "Zeus"
+},
+{
+"answer": "Road Warrior Hawk",
+"value": 13711,
+"source": "Road_Warrior_Hawk"
+},
+{
+"answer": "Damian Priest",
+"value": 34722,
+"source": "Damian_Priest"
+},
+{
+"answer": "Tama Tonga",
+"value": 85755,
+"source": "Tama_Tonga"
+},
+{
+"answer": "Konnan",
+"value": 14141,
+"source": "Konnan"
+},
+{
+"answer": "Scotty 2 Hotty",
+"value": 8668,
+"source": "Scotty_2_Hotty"
+},
+{
+"answer": "Zack Ryder",
+"value": 27117,
+"source": "Matt_Cardona"
+},
+{
+"answer": "Batista",
+"value": 682,
+"source": "Batista"
+},
+{
+"answer": "Dude Love",
+"value": null,
+"source": null
+},
+{
+"answer": "Isaac Yankem",
+"value": null,
+"source": null
+},
+{
+"answer": "Kelly Kelly",
+"value": 19336,
+"source": "Kelly_Kelly"
+},
+{
+"answer": "Taz",
+"value": 14165,
+"source": "Taz_(wrestler)"
+},
+{
+"answer": "Enzo Amore",
+"value": 28394,
+"source": "Enzo_Amore"
+},
+{
+"answer": "Goldberg",
+"value": 549,
+"source": "Goldberg_(surname)"
+},
+{
+"answer": "R-Truth",
+"value": 25672,
+"source": "R-Truth"
+},
+{
+"answer": "Samoa Joe",
+"value": 28060,
+"source": "Samoa_Joe"
+},
+{
+"answer": "Don Muraco",
+"value": 9801,
+"source": "Don_Muraco"
+},
+{
+"answer": "Val Venis",
+"value": 14698,
+"source": "Val_Venis"
+},
+{
+"answer": "Dan Severn",
+"value": 14834,
+"source": "Dan_Severn"
+},
+{
+"answer": "John Morrison",
+"value": 22457,
+"source": "John_Morrison_(wrestler)"
+},
+{
+"answer": "Baron Corbin",
+"value": 25335,
+"source": "Baron_Corbin"
+},
+{
+"answer": "Gorgeous George",
+"value": 8147,
+"source": "Gorgeous_George"
+},
+{
+"answer": "Will Ospreay",
+"value": 34936,
+"source": "Will_Ospreay"
+},
+{
+"answer": "Magnum T.A.",
+"value": 10579,
+"source": "Magnum_T._A."
+},
+{
+"answer": "Beth Phoenix",
+"value": 15734,
+"source": "Beth_Phoenix"
+},
+{
+"answer": "Toni Storm",
+"value": 18981,
+"source": "Toni_Storm"
+},
+{
+"answer": "Tito Santana",
+"value": 9241,
+"source": "Tito_Santana"
+},
+{
+"answer": "Britt Baker",
+"value": 18962,
+"source": "Britt_Baker"
+},
+{
+"answer": "Cesaro",
+"value": 22565,
+"source": "Claudio_Castagnoli"
+},
+{
+"answer": "Tatanka",
+"value": 9763,
+"source": "Tatanka_(wrestler)"
+},
+{
+"answer": "Ilja Dragunov",
+"value": 24917,
+"source": "Ilja_Dragunov"
+},
+{
+"answer": "One Man Gang",
+"value": 9393,
+"source": "One_Man_Gang"
+},
+{
+"answer": "Stephanie McMahon",
+"value": 60104,
+"source": "Stephanie_McMahon"
+},
+{
+"answer": "Rey Fenix",
+"value": 34629,
+"source": "Rey_Fénix"
+},
+{
+"answer": "Carmella",
+"value": 15774,
+"source": "Carmella_(wrestler)"
+},
+{
+"answer": "British Bulldog",
+"value": 4060,
+"source": "British_bulldog_(game)"
+},
+{
+"answer": "Tully Blanchard",
+"value": 9729,
+"source": "Tully_Blanchard"
+},
+{
+"answer": "D-Von Dudley",
+"value": 11396,
+"source": "D-Von_Dudley"
+},
+{
+"answer": "Stan Hansen",
+"value": 7497,
+"source": "Stan_Hansen"
+},
+{
+"answer": "Willow Nightingale",
+"value": 17135,
+"source": "Willow_Nightingale"
+},
+{
+"answer": "Darby Allin",
+"value": 26644,
+"source": "Darby_Allin"
+},
+{
+"answer": "Jerry Brisco",
+"value": 7218,
+"source": "Gerald_Brisco"
+},
+{
+"answer": "Ole Anderson",
+"value": 9158,
+"source": "Ole_Anderson"
+},
+{
+"answer": "Austin Theory",
+"value": 24458,
+"source": "Austin_Theory"
+},
+{
+"answer": "The Hardy Boyz",
+"value": 12762,
+"source": "Hardy_Boyz"
+},
+{
+"answer": "Hillbilly Jim",
+"value": 7753,
+"source": "Hillbilly_Jim"
+},
+{
+"answer": "Perry Saturn",
+"value": 10038,
+"source": "Perry_Saturn"
+},
+{
+"answer": "Nick Bockwinkel",
+"value": 6725,
+"source": "Nick_Bockwinkel"
+},
+{
+"answer": "Buddy Rogers",
+"value": 6590,
+"source": "Buddy_Rogers_(wrestler)"
+},
+{
+"answer": "Gangrel",
+"value": 12445,
+"source": "Gangrel"
+},
+{
+"answer": "Luke Harper",
+"value": 20463,
+"source": "Brodie_Lee"
+},
+{
+"answer": "Al Snow",
+"value": 11919,
+"source": "Al_Snow"
+},
+{
+"answer": "Jamie Hayter",
+"value": 15602,
+"source": "Jamie_Hayter"
+},
+{
+"answer": "Honky Tonk Man",
+"value": 751,
+"source": "Honky-Tonk_Man"
+},
+{
+"answer": "William Regal",
+"value": 18501,
+"source": "William_Regal"
+},
+{
+"answer": "Big Cass",
+"value": 20384,
+"source": "Big_Bill_(wrestler)"
+},
+{
+"answer": "Billy Kidman",
+"value": 9672,
+"source": "Billy_Kidman"
+},
+{
+"answer": "Ivory",
+"value": 12024,
+"source": "Ivory"
+},
+{
+"answer": "Hornswoggle",
+"value": 17673,
+"source": "Hornswoggle"
+},
+{
+"answer": "Rhyno",
+"value": 9948,
+"source": "Rhyno"
+},
+{
+"answer": "Tommy Dreamer",
+"value": 9651,
+"source": "Tommy_Dreamer"
+},
+{
+"answer": "Kazuchika Okada",
+"value": 24781,
+"source": "Kazuchika_Okada"
+},
+{
+"answer": "Gail Kim",
+"value": 11942,
+"source": "Gail_Kim"
+},
+{
+"answer": "Pedro Morales",
+"value": 5160,
+"source": "Pedro_Morales"
+},
+{
+"answer": "Shayna Baszler",
+"value": 13851,
+"source": "Shayna_Baszler"
+},
+{
+"answer": "Stevie Ray",
+"value": 8763,
+"source": "Stevie_Ray"
+},
+{
+"answer": "Nikita Koloff",
+"value": 7804,
+"source": "Nikita_Koloff"
+},
+{
+"answer": "Jeff Jarrett",
+"value": 25566,
+"source": "Jeff_Jarrett"
+},
+{
+"answer": "Koko B. Ware",
+"value": 6699,
+"source": "Koko_B._Ware"
+},
+{
+"answer": "Jack Brisco",
+"value": 5560,
+"source": "Jack_Brisco"
+},
+{
+"answer": "Jack Swagger",
+"value": 16125,
+"source": "Jake_Hager"
+},
+{
+"answer": "Kris Statlander",
+"value": 14037,
+"source": "Kris_Statlander"
+},
+{
+"answer": "Crash Holly",
+"value": 10311,
+"source": "Crash_Holly"
+},
+{
+"answer": "Paul Heyman",
+"value": 35333,
+"source": "Paul_Heyman"
+},
+{
+"answer": "The Dudley Boyz",
+"value": 9138,
+"source": "Dudley_Boyz"
+},
+{
+"answer": "The Fabulous Moolah",
+"value": 14233,
+"source": "The_Fabulous_Moolah"
+},
+{
+"answer": "Adam Cole",
+"value": 20546,
+"source": "Adam_Cole"
+},
+{
+"answer": "Shane Douglas",
+"value": 9100,
+"source": "Shane_Douglas"
+},
+{
+"answer": "The Young Bucks",
+"value": 20068,
+"source": "The_Young_Bucks"
+},
+{
+"answer": "Antonio Inoki",
+"value": 25151,
+"source": "Antonio_Inoki"
+},
+{
+"answer": "Nacho Libre",
+"value": 29521,
+"source": "Nacho_Libre"
+},
+{
+"answer": "Bob Orton",
+"value": 6135,
+"source": "Bob_Orton"
+},
+{
+"answer": "Molly Holly",
+"value": 9609,
+"source": "Molly_Holly"
+},
+{
+"answer": "Lance Storm",
+"value": 7922,
+"source": "Lance_Storm"
+},
+{
+"answer": "Shane McMahon",
+"value": 31104,
+"source": "Shane_McMahon"
+},
+{
+"answer": "Sensational Sherri",
+"value": 13212,
+"source": "Sherri_Martel"
+},
+{
+"answer": "Tajiri",
+"value": 8092,
+"source": "Yoshihiro_Tajiri"
+},
+{
+"answer": "The Steiner Brothers",
+"value": 6409,
+"source": "Steiner_Brothers"
+},
+{
+"answer": "Luna Vachon",
+"value": 13054,
+"source": "Luna_Vachon"
+},
+{
+"answer": "Ruby Soho",
+"value": 11688,
+"source": "Ruby_Soho_(wrestler)"
+},
+{
+"answer": "Ivan Koloff",
+"value": 5930,
+"source": "Ivan_Koloff"
+},
+{
+"answer": "Sin Cara",
+"value": null,
+"source": null
+},
+{
+"answer": "Santino Marella",
+"value": 13674,
+"source": "Santino_Marella"
+},
+{
+"answer": "D'Lo Brown",
+"value": 7992,
+"source": "D'Lo_Brown"
+},
+{
+"answer": "Curt Hawkins",
+"value": null,
+"source": null
+},
+{
+"answer": "Juventud Guerrera",
+"value": 6323,
+"source": "Juventud_Guerrera"
+},
+{
+"answer": "Rusev",
+"value": 14519,
+"source": "Rusev_(wrestler)"
+},
+{
+"answer": "Ryback",
+"value": 13953,
+"source": "Ryback"
+},
+{
+"answer": "Dakota Kai",
+"value": 9998,
+"source": "Dakota_Kai"
+},
+{
+"answer": "Grayson Waller",
+"value": 15613,
+"source": "Grayson_Waller"
+},
+{
+"answer": "Swerve Strickland",
+"value": 18333,
+"source": "Swerve_Strickland"
+},
+{
+"answer": "Butch Reed",
+"value": 5211,
+"source": "Butch_Reed"
+},
+{
+"answer": "Spike Dudley",
+"value": 6745,
+"source": "Spike_Dudley"
+},
+{
+"answer": "Mr. Kennedy",
+"value": 11745,
+"source": "Ken_Anderson_(wrestler)"
+},
+{
+"answer": "Randy \"The Ram\" Robinson",
+"value": 24714,
+"source": "The_Wrestler_(2008_film)"
+},
+{
+"answer": "Sunny",
+"value": 8498,
+"source": "Sunny_(singer)"
+},
+{
+"answer": "Madusa",
+"value": 10543,
+"source": "Madusa"
+},
+{
+"answer": "Keith Lee",
+"value": 16854,
+"source": "Keith_Lee_(wrestler)"
+},
+{
+"answer": "Mistico",
+"value": 20923,
+"source": "Místico"
+},
+{
+"answer": "Steve Blackman",
+"value": 7094,
+"source": "Steve_Blackman"
+},
+{
+"answer": "Alicia Fox",
+"value": 8850,
+"source": "Alicia_Fox"
+},
+{
+"answer": "Carmelo Hayes",
+"value": 13915,
+"source": "Carmelo_Hayes"
+},
+{
+"answer": "Psicosis",
+"value": 4515,
+"source": "Psicosis"
+},
+{
+"answer": "Carlito",
+"value": 10601,
+"source": "Carlito_(wrestler)"
+},
+{
+"answer": "Eve Torres",
+"value": 8013,
+"source": "Eve_Torres"
+},
+{
+"answer": "Awesome Kong",
+"value": 9712,
+"source": "Awesome_Kong"
+},
+{
+"answer": "Jim Ross",
+"value": 23139,
+"source": "Jim_Ross"
+},
+{
+"answer": "Paul Bearer",
+"value": 21683,
+"source": "Paul_Bearer"
+},
+{
+"answer": "JD McDonagh",
+"value": 12242,
+"source": "JD_McDonagh"
+},
+{
+"answer": "Erick Rowan",
+"value": 11304,
+"source": "Erick_Rowan"
+},
+{
+"answer": "Balls Mahoney",
+"value": 5083,
+"source": "Balls_Mahoney"
+},
+{
+"answer": "Justin Credible",
+"value": 4994,
+"source": "Justin_Credible"
+},
+{
+"answer": "Nyla Rose",
+"value": 9022,
+"source": "Nyla_Rose"
+},
+{
+"answer": "Karrion Kross",
+"value": 12126,
+"source": "Karrion_Kross"
+},
+{
+"answer": "Jimmy Hart",
+"value": 19783,
+"source": "Jimmy_Hart"
+},
+{
+"answer": "Mae Young",
+"value": 9073,
+"source": "Mae_Young"
+},
+{
+"answer": "Ricky Starks",
+"value": 13715,
+"source": "Ricky_Starks"
+},
+{
+"answer": "Super Crazy",
+"value": 3632,
+"source": "Super_Crazy"
+},
+{
+"answer": "Kaitlyn",
+"value": 6479,
+"source": "Kaitlyn_(wrestler)"
+},
+{
+"answer": "Thunder Rosa",
+"value": 7443,
+"source": "Thunder_Rosa"
+},
+{
+"answer": "Otis",
+"value": 11859,
+"source": "Otis_(wrestler)"
+},
+{
+"answer": "Austin Aries",
+"value": 10510,
+"source": "Austin_Aries"
+},
+{
+"answer": "Jim Cornette",
+"value": 19460,
+"source": "Jim_Cornette"
+},
+{
+"answer": "Roderick Strong",
+"value": 12045,
+"source": "Roderick_Strong"
+},
+{
+"answer": "L.A. Park",
+"value": 15788,
+"source": "L._A._Park"
+},
+{
+"answer": "Summer Rae",
+"value": 6186,
+"source": "Summer_Rae"
+},
+{
+"answer": "Pete Dunne",
+"value": 11371,
+"source": "Pete_Dunne"
+},
+{
+"answer": "Bobby Roode",
+"value": 9895,
+"source": "Bobby_Roode"
+},
+{
+"answer": "Too Cool",
+"value": 3241,
+"source": "Too_Cool"
+},
+{
+"answer": "Tyler Bate",
+"value": 10990,
+"source": "Tyler_Bate"
+},
+{
+"answer": "Orange Cassidy",
+"value": 10757,
+"source": "Orange_Cassidy"
+},
+{
+"answer": "Albert",
+"value": 2111,
+"source": "Albert_(given_name)"
+},
+{
+"answer": "Jacqueline",
+"value": 2825,
+"source": "Jacqueline_(given_name)"
+},
+{
+"answer": "Hikaru Shida",
+"value": 6335,
+"source": "Hikaru_Shida"
+},
+{
+"answer": "Muhammad Hassan",
+"value": 7336,
+"source": "Muhammad_Hassan_(wrestler)"
+},
+{
+"answer": "Captain Lou Albano",
+"value": 15475,
+"source": "Lou_Albano"
+},
+{
+"answer": "Eric Bischoff",
+"value": 16695,
+"source": "Eric_Bischoff"
+},
+{
+"answer": "Kyle O'Reilly",
+"value": 10212,
+"source": "Kyle_O'Reilly"
+},
+{
+"answer": "Giant Baba",
+"value": 13236,
+"source": "Giant_Baba"
+},
+{
+"answer": "Chris Masters",
+"value": 6911,
+"source": "Chris_Masters"
+},
+{
+"answer": "Bobby Heenan",
+"value": 14588,
+"source": "Bobby_Heenan"
+},
+{
+"answer": "Melina",
+"value": 658,
+"source": "Melina_(given_name)"
+},
+{
+"answer": "Adam Page",
+"value": 9484,
+"source": "Adam_Page"
+},
+{
+"answer": "Riho",
+"value": 5156,
+"source": "Riho"
+},
+{
+"answer": "Wendi Richter",
+"value": 5709,
+"source": "Wendi_Richter"
+},
+{
+"answer": "Fandango",
+"value": 7121,
+"source": "Fandango_(wrestler)"
+},
+{
+"answer": "Natalya",
+"value": 622,
+"source": "Natalya"
+},
+{
+"answer": "Maryse",
+"value": 86,
+"source": "Maryse"
+},
+{
+"answer": "Charlie Haas",
+"value": 5780,
+"source": "Charlie_Haas"
+},
+{
+"answer": "Christopher Daniels",
+"value": 10127,
+"source": "Christopher_Daniels"
+},
+{
+"answer": "Sammy Guevara",
+"value": 9174,
+"source": "Sammy_Guevara"
+},
+{
+"answer": "Bull Nakano",
+"value": 4320,
+"source": "Bull_Nakano"
+},
+{
+"answer": "Kalisto",
+"value": 6070,
+"source": "Kalisto_(wrestler)"
+},
+{
+"answer": "Hiroshi Tanahashi",
+"value": 10141,
+"source": "Hiroshi_Tanahashi"
+},
+{
+"answer": "Saraya",
+"value": 2365,
+"source": "Saraya_(band)"
+},
+{
+"answer": "Rikidozan",
+"value": 10309,
+"source": "Rikidōzan"
+},
+{
+"answer": "Luchasaurus",
+"value": 8210,
+"source": "Luchasaurus"
+},
+{
+"answer": "Gorilla Monsoon",
+"value": 12571,
+"source": "Gorilla_Monsoon"
+},
+{
+"answer": "Jay White",
+"value": 10929,
+"source": "Jay_White"
+},
+{
+"answer": "FTR",
+"value": 8813,
+"source": "FTR_(professional_wrestling)"
+},
+{
+"answer": "El Santo",
+"value": 9809,
+"source": "El_Santo"
+},
+{
+"answer": "Luke Gallows",
+"value": 10544,
+"source": "Doc_Gallows"
+},
+{
+"answer": "Wheeler Yuta",
+"value": 7230,
+"source": "Wheeler_Yuta"
+},
+{
+"answer": "MVP",
+"value": 1413,
+"source": "MVP"
+},
+{
+"answer": "The Great Muta",
+"value": 9388,
+"source": "Keiji_Muto"
+},
+{
+"answer": "Eddie Kingston",
+"value": 7597,
+"source": "Eddie_Kingston"
+},
+{
+"answer": "Mean Gene Okerlund",
+"value": 10731,
+"source": "Gene_Okerlund"
+},
+{
+"answer": "Wardlow",
+"value": 7241,
+"source": "Wardlow_(wrestler)"
+},
+{
+"answer": "Finlay",
+"value": 488,
+"source": "Finlay"
+},
+{
+"answer": "Abyss",
+"value": 7403,
+"source": "Abyss_(wrestler)"
+},
+{
+"answer": "Frankie Kazarian",
+"value": 7325,
+"source": "Frankie_Kazarian"
+},
+{
+"answer": "Zack Sabre Jr.",
+"value": 9193,
+"source": "Zack_Sabre_Jr."
+},
+{
+"answer": "Tetsuya Naito",
+"value": 7371,
+"source": "Tetsuya_Naito"
+},
+{
+"answer": "Damien Sandow",
+"value": 60,
+"source": "Sandow"
+},
+{
+"answer": "Ridge Holland",
+"value": 4443,
+"source": "Ridge_Holland"
+},
+{
+"answer": "Kota Ibushi",
+"value": 6789,
+"source": "Kota_Ibushi"
+},
+{
+"answer": "Mitsuharu Misawa",
+"value": 7152,
+"source": "Mitsuharu_Misawa"
+},
+{
+"answer": "Alex Shelley",
+"value": 6110,
+"source": "Alex_Shelley"
+},
+{
+"answer": "Chris Sabin",
+"value": 6092,
+"source": "Chris_Sabin"
+},
+{
+"answer": "Mr. Fuji",
+"value": 8624,
+"source": "Mr._Fuji"
+},
+{
+"answer": "Jushin Thunder Liger",
+"value": 6059,
+"source": "Jushin_Liger"
+},
+{
+"answer": "James Storm",
+"value": 4587,
+"source": "James_Storm"
+},
+{
+"answer": "Kenta Kobashi",
+"value": 5500,
+"source": "Kenta_Kobashi"
+},
+{
+"answer": "Mil Mascaras",
+"value": 5898,
+"source": "Mil_Máscaras"
+},
+{
+"answer": "The Acclaimed",
+"value": 3090,
+"source": "The_Acclaimed"
+},
+{
+"answer": "Thunderlips",
+"value": null,
+"source": null
+},
+{
+"answer": "The Lucha Bros",
+"value": 2892,
+"source": "Lucha_Brothers"
+},
+{
+"answer": "Jungle Boy",
+"value": 329,
+"source": "Jungle_Boy_(1987_film)"
+},
+{
+"answer": "Freddie Blassie",
+"value": 6756,
+"source": "Freddie_Blassie"
+},
+{
+"answer": "Monty Brown",
+"value": 3405,
+"source": "Monty_Brown"
+},
+{
+"answer": "Ultimo Dragon",
+"value": 5183,
+"source": "Último_Dragón"
+},
+{
+"answer": "Pac",
+"value": 427,
+"source": "Neville_(name)"
+},
+{
+"answer": "Petey Williams",
+"value": 2588,
+"source": "Petey_Williams"
+},
+{
+"answer": "Tiger Mask",
+"value": 3634,
+"source": "Tiger_Mask"
+},
+{
+"answer": "Minoru Suzuki",
+"value": 5039,
+"source": "Minoru_Suzuki"
+},
+{
+"answer": "Blue Demon",
+"value": 3864,
+"source": "Blue_Demon"
+},
+{
+"answer": "Jumbo Tsuruta",
+"value": 3170,
+"source": "Jumbo_Tsuruta"
+},
+{
+"answer": "Karl Anderson",
+"value": 5070,
+"source": "Karl_Anderson"
+},
+{
+"answer": "Hayabusa",
+"value": 3975,
+"source": "Hayabusa_(wrestler)"
+},
+{
+"answer": "Teddy Long",
+"value": 6016,
+"source": "Theodore_Long"
+},
+{
+"answer": "Onita",
+"value": 2894,
+"source": "Atsushi_Onita"
+},
+{
+"answer": "Great Sasuke",
+"value": 2208,
+"source": "The_Great_Sasuke"
+},
+{
+"answer": "The Grand Wizard",
+"value": 104,
+"source": "The_Grand_Wizard"
+}
+]
+}

@@ -1,0 +1,2271 @@
+{
+"question": "Name a city or town in Canada or Mexico",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Toronto",
+"value": 128328,
+"source": "Toronto"
+},
+{
+"answer": "Mexico City",
+"value": 118588,
+"source": "Mexico_City"
+},
+{
+"answer": "Montreal",
+"value": 101394,
+"source": "Montreal"
+},
+{
+"answer": "Vancouver",
+"value": 99456,
+"source": "Vancouver"
+},
+{
+"answer": "Calgary",
+"value": 60917,
+"source": "Calgary"
+},
+{
+"answer": "Ottawa",
+"value": 66764,
+"source": "Ottawa"
+},
+{
+"answer": "Edmonton",
+"value": 51104,
+"source": "Edmonton"
+},
+{
+"answer": "Quebec City",
+"value": 44174,
+"source": "Quebec_City"
+},
+{
+"answer": "Guadalajara",
+"value": 33115,
+"source": "Guadalajara"
+},
+{
+"answer": "Winnipeg",
+"value": 46984,
+"source": "Winnipeg"
+},
+{
+"answer": "Tijuana",
+"value": 25118,
+"source": "Tijuana"
+},
+{
+"answer": "Cancun",
+"value": 23912,
+"source": "Cancún"
+},
+{
+"answer": "Halifax",
+"value": 58227,
+"source": "Halifax,_Nova_Scotia"
+},
+{
+"answer": "Monterrey",
+"value": 27726,
+"source": "Monterrey"
+},
+{
+"answer": "Victoria",
+"value": 37974,
+"source": "Victoria,_British_Columbia"
+},
+{
+"answer": "Cabo San Lucas",
+"value": 16266,
+"source": "Cabo_San_Lucas"
+},
+{
+"answer": "Acapulco",
+"value": 15291,
+"source": "Acapulco"
+},
+{
+"answer": "Puerto Vallarta",
+"value": 17339,
+"source": "Puerto_Vallarta"
+},
+{
+"answer": "Juarez",
+"value": 20431,
+"source": "Ciudad_Juárez"
+},
+{
+"answer": "Banff",
+"value": 27284,
+"source": "Banff,_Alberta"
+},
+{
+"answer": "St. John's",
+"value": 35121,
+"source": "St._John's,_Newfoundland_and_Labrador"
+},
+{
+"answer": "Saskatoon",
+"value": 26089,
+"source": "Saskatoon"
+},
+{
+"answer": "Hamilton",
+"value": 27435,
+"source": "Hamilton,_Ontario"
+},
+{
+"answer": "Regina",
+"value": 24199,
+"source": "Regina,_Saskatchewan"
+},
+{
+"answer": "Merida",
+"value": 14191,
+"source": "Mérida,_Yucatán"
+},
+{
+"answer": "Cozumel",
+"value": 11959,
+"source": "Cozumel"
+},
+{
+"answer": "Mississauga",
+"value": 25530,
+"source": "Mississauga"
+},
+{
+"answer": "Puebla",
+"value": 12013,
+"source": "Puebla_(city)"
+},
+{
+"answer": "Windsor",
+"value": 19983,
+"source": "Windsor,_Ontario"
+},
+{
+"answer": "Niagara Falls",
+"value": 9284,
+"source": "Niagara_Falls,_Ontario"
+},
+{
+"answer": "Oaxaca",
+"value": 10835,
+"source": "Oaxaca_City"
+},
+{
+"answer": "Brampton",
+"value": 18385,
+"source": "Brampton"
+},
+{
+"answer": "Kelowna",
+"value": 21447,
+"source": "Kelowna"
+},
+{
+"answer": "Kitchener",
+"value": 13595,
+"source": "Kitchener,_Ontario"
+},
+{
+"answer": "Mazatlan",
+"value": 9582,
+"source": "Mazatlán"
+},
+{
+"answer": "Surrey",
+"value": 12542,
+"source": "Surrey,_British_Columbia"
+},
+{
+"answer": "Kamloops",
+"value": 13327,
+"source": "Kamloops"
+},
+{
+"answer": "Thunder Bay",
+"value": 17656,
+"source": "Thunder_Bay"
+},
+{
+"answer": "Veracruz",
+"value": 8462,
+"source": "Veracruz_(city)"
+},
+{
+"answer": "Burnaby",
+"value": 10536,
+"source": "Burnaby"
+},
+{
+"answer": "Sudbury",
+"value": 14628,
+"source": "Greater_Sudbury"
+},
+{
+"answer": "Playa del Carmen",
+"value": 7197,
+"source": "Playa_del_Carmen"
+},
+{
+"answer": "Kingston",
+"value": 15354,
+"source": "Kingston,_Ontario"
+},
+{
+"answer": "Nanaimo",
+"value": 10553,
+"source": "Nanaimo"
+},
+{
+"answer": "Prince George",
+"value": 10803,
+"source": "Prince_George,_British_Columbia"
+},
+{
+"answer": "Medicine Hat",
+"value": 11586,
+"source": "Medicine_Hat"
+},
+{
+"answer": "Sault Ste. Marie",
+"value": 13131,
+"source": "Sault_Ste._Marie,_Ontario"
+},
+{
+"answer": "Whistler",
+"value": 7116,
+"source": "Whistler,_British_Columbia"
+},
+{
+"answer": "Whitehorse",
+"value": 25123,
+"source": "Whitehorse"
+},
+{
+"answer": "Iqaluit",
+"value": 26218,
+"source": "Iqaluit"
+},
+{
+"answer": "Yellowknife",
+"value": 24588,
+"source": "Yellowknife"
+},
+{
+"answer": "London",
+"value": 27834,
+"source": "London,_Ontario"
+},
+{
+"answer": "Lethbridge",
+"value": 8227,
+"source": "Lethbridge"
+},
+{
+"answer": "Fort McMurray",
+"value": 8525,
+"source": "Fort_McMurray"
+},
+{
+"answer": "Moncton",
+"value": 14465,
+"source": "Moncton"
+},
+{
+"answer": "Tulum",
+"value": 5680,
+"source": "Tulum,_Quintana_Roo"
+},
+{
+"answer": "Guelph",
+"value": 10415,
+"source": "Guelph"
+},
+{
+"answer": "Barrie",
+"value": 9492,
+"source": "Barrie"
+},
+{
+"answer": "Saint John",
+"value": 12134,
+"source": "Saint_John,_New_Brunswick"
+},
+{
+"answer": "Waterloo",
+"value": 8877,
+"source": "Waterloo,_Ontario"
+},
+{
+"answer": "St. Catharines",
+"value": 9206,
+"source": "St._Catharines"
+},
+{
+"answer": "Red Deer",
+"value": 7415,
+"source": "Red_Deer,_Alberta"
+},
+{
+"answer": "Oshawa",
+"value": 8108,
+"source": "Oshawa"
+},
+{
+"answer": "Charlottetown",
+"value": 11130,
+"source": "Charlottetown"
+},
+{
+"answer": "Saguenay",
+"value": 10184,
+"source": "Saguenay,_Quebec"
+},
+{
+"answer": "Dawson City",
+"value": 12087,
+"source": "Dawson_City"
+},
+{
+"answer": "Gatineau",
+"value": 8829,
+"source": "Gatineau"
+},
+{
+"answer": "Fredericton",
+"value": 10001,
+"source": "Fredericton"
+},
+{
+"answer": "Laval",
+"value": 8452,
+"source": "Laval,_Quebec"
+},
+{
+"answer": "Peterborough",
+"value": 8063,
+"source": "Peterborough,_Ontario"
+},
+{
+"answer": "Churchill",
+"value": 11766,
+"source": "Churchill,_Manitoba"
+},
+{
+"answer": "Moose Jaw",
+"value": 6939,
+"source": "Moose_Jaw"
+},
+{
+"answer": "Trois-Rivieres",
+"value": 8649,
+"source": "Trois-Rivières"
+},
+{
+"answer": "Markham",
+"value": 11600,
+"source": "Markham,_Ontario"
+},
+{
+"answer": "Brandon",
+"value": 6689,
+"source": "Brandon,_Manitoba"
+},
+{
+"answer": "Belleville",
+"value": 7643,
+"source": "Belleville,_Ontario"
+},
+{
+"answer": "Sherbrooke",
+"value": 7712,
+"source": "Sherbrooke"
+},
+{
+"answer": "Sydney",
+"value": 7717,
+"source": "Sydney,_Nova_Scotia"
+},
+{
+"answer": "Oakville",
+"value": 8948,
+"source": "Oakville,_Ontario"
+},
+{
+"answer": "Cambridge",
+"value": 5767,
+"source": "Cambridge,_Ontario"
+},
+{
+"answer": "Abbotsford",
+"value": 8430,
+"source": "Abbotsford,_British_Columbia"
+},
+{
+"answer": "Vaughan",
+"value": 7696,
+"source": "Vaughan"
+},
+{
+"answer": "Burlington",
+"value": 7998,
+"source": "Burlington,_Ontario"
+},
+{
+"answer": "Richmond",
+"value": 7644,
+"source": "Richmond,_British_Columbia"
+},
+{
+"answer": "Richmond Hill",
+"value": 6161,
+"source": "Richmond_Hill,_Ontario"
+},
+{
+"answer": "Squamish",
+"value": 7096,
+"source": "Squamish,_British_Columbia"
+},
+{
+"answer": "Timmins",
+"value": 7945,
+"source": "Timmins"
+},
+{
+"answer": "San Miguel de Allende",
+"value": 13565,
+"source": "San_Miguel_de_Allende"
+},
+{
+"answer": "Grande Prairie",
+"value": 6975,
+"source": "Grande_Prairie"
+},
+{
+"answer": "Chilliwack",
+"value": 6103,
+"source": "Chilliwack"
+},
+{
+"answer": "Stratford",
+"value": 7596,
+"source": "Stratford,_Ontario"
+},
+{
+"answer": "Gander",
+"value": 9815,
+"source": "Gander,_Newfoundland_and_Labrador"
+},
+{
+"answer": "Penticton",
+"value": 5850,
+"source": "Penticton"
+},
+{
+"answer": "Coquitlam",
+"value": 5494,
+"source": "Coquitlam"
+},
+{
+"answer": "Mexicali",
+"value": 11112,
+"source": "Mexicali"
+},
+{
+"answer": "North Bay",
+"value": 7052,
+"source": "North_Bay,_Ontario"
+},
+{
+"answer": "Lake Louise",
+"value": 5507,
+"source": "Lake_Louise,_Alberta"
+},
+{
+"answer": "Culiacan",
+"value": 14123,
+"source": "Culiacán"
+},
+{
+"answer": "Canmore",
+"value": 5264,
+"source": "Canmore,_Alberta"
+},
+{
+"answer": "Toluca",
+"value": 11028,
+"source": "Toluca"
+},
+{
+"answer": "Lloydminster",
+"value": 5475,
+"source": "Lloydminster"
+},
+{
+"answer": "Kenora",
+"value": 5992,
+"source": "Kenora"
+},
+{
+"answer": "Niagara-on-the-Lake",
+"value": 6304,
+"source": "Niagara-on-the-Lake"
+},
+{
+"answer": "Queretaro",
+"value": 8302,
+"source": "Querétaro_(city)"
+},
+{
+"answer": "Jasper",
+"value": 4300,
+"source": "Jasper,_Alberta"
+},
+{
+"answer": "Prince Albert",
+"value": 5278,
+"source": "Prince_Albert,_Saskatchewan"
+},
+{
+"answer": "Vernon",
+"value": 4851,
+"source": "Vernon,_British_Columbia"
+},
+{
+"answer": "Cornwall",
+"value": 6099,
+"source": "Cornwall,_Ontario"
+},
+{
+"answer": "Flin Flon",
+"value": 5228,
+"source": "Flin_Flon"
+},
+{
+"answer": "Drumheller",
+"value": 4931,
+"source": "Drumheller"
+},
+{
+"answer": "Tofino",
+"value": 4729,
+"source": "Tofino"
+},
+{
+"answer": "Chihuahua",
+"value": 7064,
+"source": "Chihuahua_City"
+},
+{
+"answer": "Lunenburg",
+"value": 6485,
+"source": "Lunenburg,_Nova_Scotia"
+},
+{
+"answer": "Zihuatanejo",
+"value": 10054,
+"source": "Zihuatanejo"
+},
+{
+"answer": "Matamoros",
+"value": 7633,
+"source": "Matamoros,_Tamaulipas"
+},
+{
+"answer": "Ensenada",
+"value": 6885,
+"source": "Ensenada"
+},
+{
+"answer": "Tobermory",
+"value": 4973,
+"source": "Tobermory,_Ontario"
+},
+{
+"answer": "Guanajuato",
+"value": 6575,
+"source": "Guanajuato_(city)"
+},
+{
+"answer": "Leon",
+"value": 6205,
+"source": "León,_Guanajuato"
+},
+{
+"answer": "Cuernavaca",
+"value": 7427,
+"source": "Cuernavaca"
+},
+{
+"answer": "La Paz",
+"value": 7692,
+"source": "La_Paz,_Baja_California_Sur"
+},
+{
+"answer": "Hermosillo",
+"value": 7290,
+"source": "Hermosillo"
+},
+{
+"answer": "Brockville",
+"value": 4603,
+"source": "Brockville"
+},
+{
+"answer": "Thompson",
+"value": 4132,
+"source": "Thompson,_Manitoba"
+},
+{
+"answer": "Alert",
+"value": 18660,
+"source": "Alert,_Nunavut"
+},
+{
+"answer": "Swift Current",
+"value": 3665,
+"source": "Swift_Current"
+},
+{
+"answer": "Peggy's Cove",
+"value": 4753,
+"source": "Peggys_Cove,_Nova_Scotia"
+},
+{
+"answer": "Scarborough",
+"value": 11999,
+"source": "Scarborough,_Ontario"
+},
+{
+"answer": "Tampico",
+"value": 5084,
+"source": "Tampico"
+},
+{
+"answer": "Morelia",
+"value": 5186,
+"source": "Morelia"
+},
+{
+"answer": "Rimouski",
+"value": 3728,
+"source": "Rimouski"
+},
+{
+"answer": "Isla Mujeres",
+"value": 8028,
+"source": "Isla_Mujeres"
+},
+{
+"answer": "Miramichi",
+"value": 3574,
+"source": "Miramichi,_New_Brunswick"
+},
+{
+"answer": "Etobicoke",
+"value": 8745,
+"source": "Etobicoke"
+},
+{
+"answer": "Prince Rupert",
+"value": 8743,
+"source": "Prince_Rupert,_British_Columbia"
+},
+{
+"answer": "San Luis Potosi",
+"value": 6167,
+"source": "San_Luis_Potosí_(city)"
+},
+{
+"answer": "Nuevo Laredo",
+"value": 4303,
+"source": "Nuevo_Laredo"
+},
+{
+"answer": "Inuvik",
+"value": 8606,
+"source": "Inuvik"
+},
+{
+"answer": "Truro",
+"value": 3515,
+"source": "Truro,_Nova_Scotia"
+},
+{
+"answer": "Durango",
+"value": 4633,
+"source": "Durango_(city)"
+},
+{
+"answer": "Gaspe",
+"value": 3260,
+"source": "Gaspé,_Quebec"
+},
+{
+"answer": "Zacatecas",
+"value": 4567,
+"source": "Zacatecas_(city)"
+},
+{
+"answer": "Corner Brook",
+"value": 3562,
+"source": "Corner_Brook"
+},
+{
+"answer": "Drummondville",
+"value": 3185,
+"source": "Drummondville"
+},
+{
+"answer": "Brantford",
+"value": 7765,
+"source": "Brantford"
+},
+{
+"answer": "Nogales",
+"value": 3824,
+"source": "Nogales,_Sonora"
+},
+{
+"answer": "Levis",
+"value": 3107,
+"source": "Lévis"
+},
+{
+"answer": "Reynosa",
+"value": 3817,
+"source": "Reynosa"
+},
+{
+"answer": "Xochimilco",
+"value": 7527,
+"source": "Xochimilco"
+},
+{
+"answer": "Sarnia",
+"value": 7215,
+"source": "Sarnia"
+},
+{
+"answer": "Colima",
+"value": 5217,
+"source": "Colima_(city)"
+},
+{
+"answer": "Saltillo",
+"value": 4977,
+"source": "Saltillo"
+},
+{
+"answer": "Torreon",
+"value": 4923,
+"source": "Torreón"
+},
+{
+"answer": "Puerto Penasco",
+"value": 4666,
+"source": "Puerto_Peñasco"
+},
+{
+"answer": "Aguascalientes",
+"value": 4969,
+"source": "Aguascalientes_(city)"
+},
+{
+"answer": "Zapopan",
+"value": 6866,
+"source": "Zapopan"
+},
+{
+"answer": "Newmarket",
+"value": 6749,
+"source": "Newmarket,_Ontario"
+},
+{
+"answer": "Bathurst",
+"value": 2834,
+"source": "Bathurst,_New_Brunswick"
+},
+{
+"answer": "Fort Smith",
+"value": 6530,
+"source": "Fort_Smith,_Northwest_Territories"
+},
+{
+"answer": "Mont-Tremblant",
+"value": 2656,
+"source": "Mont-Tremblant"
+},
+{
+"answer": "Nelson",
+"value": 6479,
+"source": "Nelson,_British_Columbia"
+},
+{
+"answer": "Tuktoyaktuk",
+"value": 6429,
+"source": "Tuktoyaktuk"
+},
+{
+"answer": "Coyoacan",
+"value": 6395,
+"source": "Coyoacán"
+},
+{
+"answer": "Happy Valley-Goose Bay",
+"value": 6358,
+"source": "Happy_Valley-Goose_Bay"
+},
+{
+"answer": "Summerside",
+"value": 2967,
+"source": "Summerside,_Prince_Edward_Island"
+},
+{
+"answer": "New Westminster",
+"value": 6003,
+"source": "New_Westminster"
+},
+{
+"answer": "Pachuca",
+"value": 4845,
+"source": "Pachuca"
+},
+{
+"answer": "Dawson Creek",
+"value": 5664,
+"source": "Dawson_Creek"
+},
+{
+"answer": "Campbell River",
+"value": 5559,
+"source": "Campbell_River,_British_Columbia"
+},
+{
+"answer": "Resolute",
+"value": 5321,
+"source": "Resolute,_Nunavut"
+},
+{
+"answer": "Ecatepec",
+"value": 5301,
+"source": "Ecatepec_de_Morelos"
+},
+{
+"answer": "Chatham",
+"value": 5300,
+"source": "Chatham-Kent"
+},
+{
+"answer": "North York",
+"value": 5253,
+"source": "North_York"
+},
+{
+"answer": "Cambridge Bay",
+"value": 5158,
+"source": "Cambridge_Bay"
+},
+{
+"answer": "Cranbrook",
+"value": 5123,
+"source": "Cranbrook,_British_Columbia"
+},
+{
+"answer": "White Rock",
+"value": 5121,
+"source": "White_Rock,_British_Columbia"
+},
+{
+"answer": "Dartmouth",
+"value": 5094,
+"source": "Dartmouth,_Nova_Scotia"
+},
+{
+"answer": "Ajax",
+"value": 5035,
+"source": "Ajax,_Ontario"
+},
+{
+"answer": "Port Alberni",
+"value": 4988,
+"source": "Port_Alberni"
+},
+{
+"answer": "Tuxtla Gutierrez",
+"value": 3381,
+"source": "Tuxtla_Gutiérrez"
+},
+{
+"answer": "San Cristobal de las Casas",
+"value": 3335,
+"source": "San_Cristóbal_de_las_Casas"
+},
+{
+"answer": "Labrador City",
+"value": 4854,
+"source": "Labrador_City"
+},
+{
+"answer": "Orillia",
+"value": 4840,
+"source": "Orillia"
+},
+{
+"answer": "Kapuskasing",
+"value": 4779,
+"source": "Kapuskasing"
+},
+{
+"answer": "Xalapa",
+"value": 4115,
+"source": "Xalapa"
+},
+{
+"answer": "Hope",
+"value": 4742,
+"source": "Hope,_British_Columbia"
+},
+{
+"answer": "Los Mochis",
+"value": 3407,
+"source": "Los_Mochis"
+},
+{
+"answer": "Milton",
+"value": 4631,
+"source": "Milton,_Ontario"
+},
+{
+"answer": "Maple Ridge",
+"value": 4483,
+"source": "Maple_Ridge,_British_Columbia"
+},
+{
+"answer": "Cold Lake",
+"value": 4461,
+"source": "Cold_Lake,_Alberta"
+},
+{
+"answer": "Revelstoke",
+"value": 4445,
+"source": "Revelstoke,_British_Columbia"
+},
+{
+"answer": "Loreto",
+"value": 2806,
+"source": "Loreto,_Baja_California_Sur"
+},
+{
+"answer": "Owen Sound",
+"value": 4433,
+"source": "Owen_Sound"
+},
+{
+"answer": "Mission",
+"value": 4398,
+"source": "Mission,_British_Columbia"
+},
+{
+"answer": "Fernie",
+"value": 4390,
+"source": "Fernie,_British_Columbia"
+},
+{
+"answer": "Rosarito",
+"value": 3023,
+"source": "Rosarito"
+},
+{
+"answer": "Osoyoos",
+"value": 4358,
+"source": "Osoyoos"
+},
+{
+"answer": "Moosonee",
+"value": 4346,
+"source": "Moosonee"
+},
+{
+"answer": "Piedras Negras",
+"value": 4375,
+"source": "Piedras_Negras,_Coahuila"
+},
+{
+"answer": "Granby",
+"value": 1878,
+"source": "Granby,_Quebec"
+},
+{
+"answer": "Longueuil",
+"value": 4286,
+"source": "Longueuil"
+},
+{
+"answer": "Terrace",
+"value": 4263,
+"source": "Terrace,_British_Columbia"
+},
+{
+"answer": "Rankin Inlet",
+"value": 4235,
+"source": "Rankin_Inlet"
+},
+{
+"answer": "Cholula",
+"value": 4174,
+"source": "Cholula,_Puebla"
+},
+{
+"answer": "Nezahualcoyotl",
+"value": 4166,
+"source": "Ciudad_Nezahualcóyotl"
+},
+{
+"answer": "Fort St. John",
+"value": 4148,
+"source": "Fort_St._John,_British_Columbia"
+},
+{
+"answer": "Pickering",
+"value": 4121,
+"source": "Pickering,_Ontario"
+},
+{
+"answer": "Langley",
+"value": 4121,
+"source": "Langley,_British_Columbia_(city)"
+},
+{
+"answer": "Powell River",
+"value": 4097,
+"source": "Powell_River,_British_Columbia"
+},
+{
+"answer": "Port Hope",
+"value": 4056,
+"source": "Port_Hope,_Ontario"
+},
+{
+"answer": "Delta",
+"value": 3952,
+"source": "Delta,_British_Columbia"
+},
+{
+"answer": "Cobourg",
+"value": 3910,
+"source": "Cobourg"
+},
+{
+"answer": "Huatulco",
+"value": 2580,
+"source": "Huatulco"
+},
+{
+"answer": "Antigonish",
+"value": 3861,
+"source": "Antigonish,_Nova_Scotia"
+},
+{
+"answer": "Golden",
+"value": 3767,
+"source": "Golden,_British_Columbia"
+},
+{
+"answer": "North Vancouver",
+"value": 3743,
+"source": "North_Vancouver_(city)"
+},
+{
+"answer": "San Felipe",
+"value": 2694,
+"source": "San_Felipe,_Baja_California"
+},
+{
+"answer": "Whitby",
+"value": 3732,
+"source": "Whitby,_Ontario"
+},
+{
+"answer": "Duncan",
+"value": 3681,
+"source": "Duncan,_British_Columbia"
+},
+{
+"answer": "Gimli",
+"value": 3632,
+"source": "Gimli,_Manitoba"
+},
+{
+"answer": "Holbox",
+"value": 3422,
+"source": "Isla_Holbox"
+},
+{
+"answer": "San Pedro Garza Garcia",
+"value": 3606,
+"source": "San_Pedro_Garza_García"
+},
+{
+"answer": "Taxco",
+"value": 2114,
+"source": "Taxco"
+},
+{
+"answer": "Welland",
+"value": 3603,
+"source": "Welland"
+},
+{
+"answer": "Coatzacoalcos",
+"value": 3109,
+"source": "Coatzacoalcos"
+},
+{
+"answer": "Dryden",
+"value": 3543,
+"source": "Dryden,_Ontario"
+},
+{
+"answer": "Rouyn-Noranda",
+"value": 3535,
+"source": "Rouyn-Noranda"
+},
+{
+"answer": "Cochrane",
+"value": 3500,
+"source": "Cochrane,_Alberta"
+},
+{
+"answer": "Fort Erie",
+"value": 3493,
+"source": "Fort_Erie,_Ontario"
+},
+{
+"answer": "Campeche",
+"value": 2406,
+"source": "Campeche_(city)"
+},
+{
+"answer": "Parry Sound",
+"value": 3490,
+"source": "Parry_Sound,_Ontario"
+},
+{
+"answer": "Salmon Arm",
+"value": 3423,
+"source": "Salmon_Arm"
+},
+{
+"answer": "Okotoks",
+"value": 3418,
+"source": "Okotoks"
+},
+{
+"answer": "Orangeville",
+"value": 3393,
+"source": "Orangeville,_Ontario"
+},
+{
+"answer": "Airdrie",
+"value": 3309,
+"source": "Airdrie,_Alberta"
+},
+{
+"answer": "Tecate",
+"value": 2424,
+"source": "Tecate"
+},
+{
+"answer": "Yarmouth",
+"value": 3253,
+"source": "Yarmouth,_Nova_Scotia"
+},
+{
+"answer": "Aurora",
+"value": 3236,
+"source": "Aurora,_Ontario"
+},
+{
+"answer": "Quesnel",
+"value": 3227,
+"source": "Quesnel,_British_Columbia"
+},
+{
+"answer": "The Pas",
+"value": 3226,
+"source": "The_Pas"
+},
+{
+"answer": "Manzanillo",
+"value": 2631,
+"source": "Manzanillo,_Colima"
+},
+{
+"answer": "Woodstock",
+"value": 3195,
+"source": "Woodstock,_Ontario"
+},
+{
+"answer": "Collingwood",
+"value": 3123,
+"source": "Collingwood,_Ontario"
+},
+{
+"answer": "Sept-Iles",
+"value": 3105,
+"source": "Sept-Îles"
+},
+{
+"answer": "Villahermosa",
+"value": 2063,
+"source": "Villahermosa"
+},
+{
+"answer": "Courtenay",
+"value": 3097,
+"source": "Courtenay,_British_Columbia"
+},
+{
+"answer": "Huntsville",
+"value": 3089,
+"source": "Huntsville,_Ontario"
+},
+{
+"answer": "Pembroke",
+"value": 3082,
+"source": "Pembroke,_Ontario"
+},
+{
+"answer": "Shawinigan",
+"value": 3067,
+"source": "Shawinigan"
+},
+{
+"answer": "San Jose del Cabo",
+"value": 3043,
+"source": "San_José_del_Cabo"
+},
+{
+"answer": "St. Albert",
+"value": 3037,
+"source": "St._Albert,_Alberta"
+},
+{
+"answer": "Ajijic",
+"value": 3036,
+"source": "Ajijic"
+},
+{
+"answer": "Guaymas",
+"value": 2123,
+"source": "Guaymas"
+},
+{
+"answer": "Leamington",
+"value": 3022,
+"source": "Leamington,_Ontario"
+},
+{
+"answer": "Port Coquitlam",
+"value": 3019,
+"source": "Port_Coquitlam"
+},
+{
+"answer": "Amherst",
+"value": 3008,
+"source": "Amherst,_Nova_Scotia"
+},
+{
+"answer": "Williams Lake",
+"value": 2985,
+"source": "Williams_Lake,_British_Columbia"
+},
+{
+"answer": "Fort Saskatchewan",
+"value": 2842,
+"source": "Fort_Saskatchewan"
+},
+{
+"answer": "Puerto Escondido",
+"value": 2697,
+"source": "Puerto_Escondido"
+},
+{
+"answer": "Kitimat",
+"value": 2826,
+"source": "Kitimat"
+},
+{
+"answer": "Terrebonne",
+"value": 2824,
+"source": "Terrebonne,_Quebec"
+},
+{
+"answer": "Bacalar",
+"value": 2543,
+"source": "Bacalar"
+},
+{
+"answer": "Zipolite",
+"value": 2792,
+"source": "Playa_Zipolite"
+},
+{
+"answer": "Portage la Prairie",
+"value": 2757,
+"source": "Portage_la_Prairie"
+},
+{
+"answer": "Peace River",
+"value": 2751,
+"source": "Peace_River,_Alberta"
+},
+{
+"answer": "Sherwood Park",
+"value": 2718,
+"source": "Sherwood_Park"
+},
+{
+"answer": "Tadoussac",
+"value": 2696,
+"source": "Tadoussac"
+},
+{
+"answer": "Edmundston",
+"value": 2683,
+"source": "Edmundston"
+},
+{
+"answer": "Baie-Comeau",
+"value": 2676,
+"source": "Baie-Comeau"
+},
+{
+"answer": "Ciudad Obregon",
+"value": 2804,
+"source": "Ciudad_Obregón"
+},
+{
+"answer": "Brooks",
+"value": 2653,
+"source": "Brooks,_Alberta"
+},
+{
+"answer": "Steinbach",
+"value": 2649,
+"source": "Steinbach,_Manitoba"
+},
+{
+"answer": "Ixtapa",
+"value": 1546,
+"source": "Ixtapa"
+},
+{
+"answer": "Tepic",
+"value": 2032,
+"source": "Tepic"
+},
+{
+"answer": "West Vancouver",
+"value": 2602,
+"source": "West_Vancouver"
+},
+{
+"answer": "Chicoutimi",
+"value": 2557,
+"source": "Chicoutimi"
+},
+{
+"answer": "New Glasgow",
+"value": 2556,
+"source": "New_Glasgow,_Nova_Scotia"
+},
+{
+"answer": "Patzcuaro",
+"value": 2047,
+"source": "Pátzcuaro"
+},
+{
+"answer": "Trail",
+"value": 2542,
+"source": "Trail,_British_Columbia"
+},
+{
+"answer": "Grimsby",
+"value": 2541,
+"source": "Grimsby,_Ontario"
+},
+{
+"answer": "Punta Mita",
+"value": 2511,
+"source": "Punta_Mita"
+},
+{
+"answer": "Tapachula",
+"value": 2816,
+"source": "Tapachula"
+},
+{
+"answer": "Kimberley",
+"value": 2503,
+"source": "Kimberley,_British_Columbia"
+},
+{
+"answer": "Ucluelet",
+"value": 2493,
+"source": "Ucluelet"
+},
+{
+"answer": "Hay River",
+"value": 2492,
+"source": "Hay_River,_Northwest_Territories"
+},
+{
+"answer": "Val-d'Or",
+"value": 2485,
+"source": "Val-d'Or"
+},
+{
+"answer": "Yorkton",
+"value": 2483,
+"source": "Yorkton"
+},
+{
+"answer": "Tepoztlan",
+"value": 2448,
+"source": "Tepoztlán"
+},
+{
+"answer": "Uruapan",
+"value": 1910,
+"source": "Uruapan"
+},
+{
+"answer": "Sioux Lookout",
+"value": 2446,
+"source": "Sioux_Lookout"
+},
+{
+"answer": "Invermere",
+"value": 2440,
+"source": "Invermere"
+},
+{
+"answer": "Camrose",
+"value": 2431,
+"source": "Camrose,_Alberta"
+},
+{
+"answer": "San Carlos",
+"value": 1584,
+"source": "San_Carlos,_Sonora"
+},
+{
+"answer": "Kanata",
+"value": 2397,
+"source": "Kanata,_Ontario"
+},
+{
+"answer": "Port Moody",
+"value": 2394,
+"source": "Port_Moody"
+},
+{
+"answer": "Agua Prieta",
+"value": 2457,
+"source": "Agua_Prieta"
+},
+{
+"answer": "Kirkland Lake",
+"value": 2382,
+"source": "Kirkland_Lake"
+},
+{
+"answer": "High River",
+"value": 2309,
+"source": "High_River"
+},
+{
+"answer": "Wolfville",
+"value": 2237,
+"source": "Wolfville"
+},
+{
+"answer": "Chetumal",
+"value": 2011,
+"source": "Chetumal"
+},
+{
+"answer": "North Battleford",
+"value": 2235,
+"source": "North_Battleford"
+},
+{
+"answer": "Thetford Mines",
+"value": 2234,
+"source": "Thetford_Mines"
+},
+{
+"answer": "Tequila",
+"value": 2217,
+"source": "Tequila,_Jalisco"
+},
+{
+"answer": "Dieppe",
+"value": 2230,
+"source": "Dieppe,_New_Brunswick"
+},
+{
+"answer": "Magog",
+"value": 2159,
+"source": "Magog,_Quebec"
+},
+{
+"answer": "Valladolid",
+"value": 1987,
+"source": "Valladolid,_Yucatán"
+},
+{
+"answer": "Saint-Hyacinthe",
+"value": 2110,
+"source": "Saint-Hyacinthe"
+},
+{
+"answer": "Hinton",
+"value": 2105,
+"source": "Hinton,_Alberta"
+},
+{
+"answer": "Tlaxcala",
+"value": 1719,
+"source": "Tlaxcala_(city)"
+},
+{
+"answer": "St. Andrews",
+"value": 2104,
+"source": "Saint_Andrews,_New_Brunswick"
+},
+{
+"answer": "San Luis Rio Colorado",
+"value": 2067,
+"source": "San_Luis_Río_Colorado"
+},
+{
+"answer": "Ciudad Acuna",
+"value": 2125,
+"source": "Ciudad_Acuña"
+},
+{
+"answer": "Riviere-du-Loup",
+"value": 2050,
+"source": "Rivière-du-Loup"
+},
+{
+"answer": "Guadalupe",
+"value": 2038,
+"source": "Guadalupe,_Nuevo_León"
+},
+{
+"answer": "Ciudad Victoria",
+"value": 2041,
+"source": "Ciudad_Victoria"
+},
+{
+"answer": "San Nicolas de los Garza",
+"value": 2030,
+"source": "San_Nicolás_de_los_Garza"
+},
+{
+"answer": "Winkler",
+"value": 2029,
+"source": "Winkler,_Manitoba"
+},
+{
+"answer": "Estevan",
+"value": 2013,
+"source": "Estevan"
+},
+{
+"answer": "Todos Santos",
+"value": 1920,
+"source": "Todos_Santos,_Baja_California_Sur"
+},
+{
+"answer": "Sayulita",
+"value": 1863,
+"source": "Sayulita"
+},
+{
+"answer": "Selkirk",
+"value": 1953,
+"source": "Selkirk,_Manitoba"
+},
+{
+"answer": "Puerto Morelos",
+"value": 1926,
+"source": "Puerto_Morelos"
+},
+{
+"answer": "Sackville",
+"value": 1896,
+"source": "Sackville,_New_Brunswick"
+},
+{
+"answer": "Progreso",
+"value": 1681,
+"source": "Progreso,_Yucatán"
+},
+{
+"answer": "Bonavista",
+"value": 1886,
+"source": "Bonavista,_Newfoundland_and_Labrador"
+},
+{
+"answer": "Tlaquepaque",
+"value": 1845,
+"source": "Tlaquepaque"
+},
+{
+"answer": "Leduc",
+"value": 1831,
+"source": "Leduc,_Alberta"
+},
+{
+"answer": "Glace Bay",
+"value": 1812,
+"source": "Glace_Bay"
+},
+{
+"answer": "Saint-Jerome",
+"value": 1804,
+"source": "Saint-Jérôme"
+},
+{
+"answer": "Campbellton",
+"value": 1789,
+"source": "Campbellton,_New_Brunswick"
+},
+{
+"answer": "Wetaskiwin",
+"value": 1785,
+"source": "Wetaskiwin"
+},
+{
+"answer": "Orizaba",
+"value": 1325,
+"source": "Orizaba"
+},
+{
+"answer": "Digby",
+"value": 1780,
+"source": "Digby,_Nova_Scotia"
+},
+{
+"answer": "Sidney",
+"value": 1778,
+"source": "Sidney,_British_Columbia"
+},
+{
+"answer": "Vegreville",
+"value": 1709,
+"source": "Vegreville"
+},
+{
+"answer": "Victoriaville",
+"value": 1682,
+"source": "Victoriaville"
+},
+{
+"answer": "Dauphin",
+"value": 1638,
+"source": "Dauphin,_Manitoba"
+},
+{
+"answer": "Humboldt",
+"value": 1617,
+"source": "Humboldt,_Saskatchewan"
+},
+{
+"answer": "Weyburn",
+"value": 1581,
+"source": "Weyburn"
+},
+{
+"answer": "San Juan de los Lagos",
+"value": 1579,
+"source": "San_Juan_de_los_Lagos"
+},
+{
+"answer": "Naucalpan",
+"value": 1564,
+"source": "Naucalpan"
+},
+{
+"answer": "Parral",
+"value": 1536,
+"source": "Parral,_Chihuahua"
+},
+{
+"answer": "Celaya",
+"value": 1779,
+"source": "Celaya"
+},
+{
+"answer": "Vulcan",
+"value": 1522,
+"source": "Vulcan,_Alberta"
+},
+{
+"answer": "Monclova",
+"value": 1474,
+"source": "Monclova"
+},
+{
+"answer": "Watson Lake",
+"value": 1459,
+"source": "Watson_Lake,_Yukon"
+},
+{
+"answer": "Mount Pearl",
+"value": 1439,
+"source": "Mount_Pearl"
+},
+{
+"answer": "Texcoco",
+"value": 1433,
+"source": "Texcoco_de_Mora"
+},
+{
+"answer": "Spruce Grove",
+"value": 1399,
+"source": "Spruce_Grove"
+},
+{
+"answer": "Twillingate",
+"value": 1382,
+"source": "Twillingate"
+},
+{
+"answer": "Repentigny",
+"value": 1341,
+"source": "Repentigny"
+},
+{
+"answer": "Tlalnepantla",
+"value": 1331,
+"source": "Tlalnepantla_de_Baz"
+},
+{
+"answer": "Irapuato",
+"value": 1593,
+"source": "Irapuato"
+},
+{
+"answer": "Cordoba",
+"value": 910,
+"source": "Córdoba,_Veracruz"
+},
+{
+"answer": "Baddeck",
+"value": 1304,
+"source": "Baddeck"
+},
+{
+"answer": "Chilpancingo",
+"value": 1266,
+"source": "Chilpancingo"
+},
+{
+"answer": "Valle de Bravo",
+"value": 1252,
+"source": "Valle_de_Bravo"
+},
+{
+"answer": "Haines Junction",
+"value": 1218,
+"source": "Haines_Junction"
+},
+{
+"answer": "Izamal",
+"value": 1206,
+"source": "Izamal"
+},
+{
+"answer": "Real de Catorce",
+"value": 1156,
+"source": "Real_de_Catorce"
+},
+{
+"answer": "Cuauhtemoc",
+"value": 1077,
+"source": "Ciudad_Cuauhtémoc,_Chihuahua"
+},
+{
+"answer": "Poza Rica",
+"value": 1077,
+"source": "Poza_Rica"
+},
+{
+"answer": "San Blas",
+"value": 1025,
+"source": "San_Blas,_Nayarit"
+},
+{
+"answer": "Tepatitlan",
+"value": 1051,
+"source": "Tepatitlán"
+},
+{
+"answer": "Chapala",
+"value": 1049,
+"source": "Chapala,_Jalisco"
+},
+{
+"answer": "Navojoa",
+"value": 1094,
+"source": "Navojoa"
+},
+{
+"answer": "Lagos de Moreno",
+"value": 1036,
+"source": "Lagos_de_Moreno"
+},
+{
+"answer": "Dolores Hidalgo",
+"value": 1023,
+"source": "Dolores_Hidalgo"
+},
+{
+"answer": "Zamora",
+"value": 1200,
+"source": "Zamora,_Michoacán"
+},
+{
+"answer": "Tehuantepec",
+"value": 1018,
+"source": "Tehuantepec"
+},
+{
+"answer": "Gomez Palacio",
+"value": 990,
+"source": "Gómez_Palacio,_Durango"
+},
+{
+"answer": "Joliette",
+"value": 989,
+"source": "Joliette,_Quebec"
+},
+{
+"answer": "Fresnillo",
+"value": 973,
+"source": "Fresnillo"
+},
+{
+"answer": "Tehuacan",
+"value": 1072,
+"source": "Tehuacán"
+},
+{
+"answer": "Ciudad del Carmen",
+"value": 972,
+"source": "Ciudad_del_Carmen"
+},
+{
+"answer": "Nuevo Vallarta",
+"value": 970,
+"source": "Nuevo_Nayarit"
+},
+{
+"answer": "Palenque",
+"value": 1067,
+"source": "Palenque,_Chiapas"
+},
+{
+"answer": "Iguala",
+"value": 943,
+"source": "Iguala"
+},
+{
+"answer": "Perce",
+"value": 930,
+"source": "Percé,_Quebec"
+},
+{
+"answer": "Boca del Rio",
+"value": 917,
+"source": "Boca_del_Río,_Veracruz"
+},
+{
+"answer": "Catemaco",
+"value": 913,
+"source": "Catemaco"
+},
+{
+"answer": "Alamos",
+"value": 899,
+"source": "Álamos"
+},
+{
+"answer": "Apodaca",
+"value": 886,
+"source": "Apodaca"
+},
+{
+"answer": "Mahahual",
+"value": 883,
+"source": "Mahahual"
+},
+{
+"answer": "Lazaro Cardenas",
+"value": 847,
+"source": "Lázaro_Cárdenas,_Michoacán"
+},
+{
+"answer": "Apatzingan",
+"value": 830,
+"source": "Apatzingán"
+},
+{
+"answer": "Cuautla",
+"value": 818,
+"source": "Cuautla,_Morelos"
+},
+{
+"answer": "Tuxpan",
+"value": 811,
+"source": "Tuxpan"
+},
+{
+"answer": "Barra de Navidad",
+"value": 807,
+"source": "Barra_de_Navidad"
+},
+{
+"answer": "Salamanca",
+"value": 726,
+"source": "Salamanca,_Guanajuato"
+},
+{
+"answer": "Atlixco",
+"value": 800,
+"source": "Atlixco"
+},
+{
+"answer": "Guerrero Negro",
+"value": 793,
+"source": "Guerrero_Negro"
+},
+{
+"answer": "Cuetzalan",
+"value": 789,
+"source": "Cuetzalan"
+},
+{
+"answer": "Metepec",
+"value": 783,
+"source": "Metepec"
+},
+{
+"answer": "Bucerias",
+"value": 769,
+"source": "Bucerías,_Nayarit"
+},
+{
+"answer": "Tonala",
+"value": 764,
+"source": "Tonalá,_Jalisco"
+},
+{
+"answer": "Coatepec",
+"value": 760,
+"source": "Coatepec,_Veracruz"
+},
+{
+"answer": "Tulancingo",
+"value": 756,
+"source": "Tulancingo"
+},
+{
+"answer": "Creel",
+"value": 752,
+"source": "Creel,_Chihuahua"
+},
+{
+"answer": "Guasave",
+"value": 722,
+"source": "Guasave"
+},
+{
+"answer": "Caborca",
+"value": 707,
+"source": "Caborca"
+},
+{
+"answer": "San Quintin",
+"value": 706,
+"source": "San_Quintín,_Baja_California"
+},
+{
+"answer": "La Piedad",
+"value": 700,
+"source": "La_Piedad"
+},
+{
+"answer": "Mulege",
+"value": 698,
+"source": "Mulegé"
+},
+{
+"answer": "Santa Rosalia",
+"value": 690,
+"source": "Santa_Rosalía,_Baja_California_Sur"
+},
+{
+"answer": "San Juan Chamula",
+"value": 683,
+"source": "Chamula"
+},
+{
+"answer": "Akumal",
+"value": 677,
+"source": "Akumal"
+},
+{
+"answer": "Comitan",
+"value": 500,
+"source": "Comitán"
+},
+{
+"answer": "Tula",
+"value": 668,
+"source": "Tula_de_Allende"
+},
+{
+"answer": "Jerez",
+"value": 666,
+"source": "Jerez_de_García_Salinas"
+},
+{
+"answer": "Real del Monte",
+"value": 634,
+"source": "Mineral_del_Monte"
+},
+{
+"answer": "Salina Cruz",
+"value": 632,
+"source": "Salina_Cruz"
+},
+{
+"answer": "San Juan del Rio",
+"value": 619,
+"source": "San_Juan_del_Río"
+},
+{
+"answer": "Juchitan",
+"value": 609,
+"source": "Juchitán_de_Zaragoza"
+},
+{
+"answer": "Delicias",
+"value": 607,
+"source": "Delicias,_Chihuahua"
+},
+{
+"answer": "Matehuala",
+"value": 599,
+"source": "Matehuala"
+},
+{
+"answer": "Cananea",
+"value": 592,
+"source": "Cananea"
+},
+{
+"answer": "Chimalhuacan",
+"value": 580,
+"source": "Chimalhuacán"
+},
+{
+"answer": "Ciudad Guzman",
+"value": 570,
+"source": "Ciudad_Guzmán"
+},
+{
+"answer": "Tequisquiapan",
+"value": 568,
+"source": "Tequisquiapan"
+},
+{
+"answer": "San Pancho",
+"value": 568,
+"source": "San_Francisco,_Bahía_de_Banderas"
+},
+{
+"answer": "Minatitlan",
+"value": 567,
+"source": "Minatitlán,_Veracruz"
+},
+{
+"answer": "Tepotzotlan",
+"value": 561,
+"source": "Tepotzotlán"
+},
+{
+"answer": "Ciudad Madero",
+"value": 519,
+"source": "Ciudad_Madero"
+},
+{
+"answer": "Zacatlan",
+"value": 515,
+"source": "Zacatlán"
+},
+{
+"answer": "Santa Catarina",
+"value": 491,
+"source": "Santa_Catarina,_Nuevo_León"
+},
+{
+"answer": "Mazunte",
+"value": 491,
+"source": "Mazunte"
+},
+{
+"answer": "Bernal",
+"value": 460,
+"source": "Bernal,_Querétaro"
+},
+{
+"answer": "Montemorelos",
+"value": 458,
+"source": "Montemorelos"
+},
+{
+"answer": "Tlaxiaco",
+"value": 450,
+"source": "Tlaxiaco"
+},
+{
+"answer": "Tlacotalpan",
+"value": 438,
+"source": "Tlacotalpan"
+},
+{
+"answer": "El Fuerte",
+"value": 437,
+"source": "El_Fuerte,_Sinaloa"
+},
+{
+"answer": "Rioverde",
+"value": 426,
+"source": "Rioverde,_San_Luis_Potosí"
+},
+{
+"answer": "Papantla",
+"value": 425,
+"source": "Papantla"
+},
+{
+"answer": "Huajuapan",
+"value": 419,
+"source": "Huajuapan_de_León"
+},
+{
+"answer": "Bahia de Kino",
+"value": 419,
+"source": "Bahía_de_Kino"
+},
+{
+"answer": "Tuxtepec",
+"value": 412,
+"source": "San_Juan_Bautista_Tuxtepec"
+},
+{
+"answer": "Rio Bravo",
+"value": 408,
+"source": "Río_Bravo,_Tamaulipas"
+},
+{
+"answer": "Chiapa de Corzo",
+"value": 399,
+"source": "Chiapa_de_Corzo,_Chiapas"
+},
+{
+"answer": "Linares",
+"value": 352,
+"source": "Linares,_Nuevo_León"
+},
+{
+"answer": "Zitacuaro",
+"value": 336,
+"source": "Zitácuaro"
+},
+{
+"answer": "Mitla",
+"value": 320,
+"source": "San_Pablo_Villa_de_Mitla"
+},
+{
+"answer": "Sabinas",
+"value": 309,
+"source": "Sabinas,_Coahuila"
+},
+{
+"answer": "Ocosingo",
+"value": 276,
+"source": "Ocosingo"
+},
+{
+"answer": "Ciudad Valles",
+"value": 269,
+"source": "Ciudad_Valles"
+},
+{
+"answer": "Melaque",
+"value": 263,
+"source": "San_Patricio,_Jalisco"
+},
+{
+"answer": "Tecoman",
+"value": 262,
+"source": "Tecomán"
+},
+{
+"answer": "Champoton",
+"value": 257,
+"source": "Champotón,_Campeche"
+},
+{
+"answer": "Lerdo",
+"value": 250,
+"source": "Lerdo,_Durango"
+},
+{
+"answer": "Rincon de Guayabitos",
+"value": 250,
+"source": "Rincón_de_Guayabitos"
+},
+{
+"answer": "Tizimin",
+"value": 196,
+"source": "Tizimín"
+},
+{
+"answer": "Escuinapa",
+"value": 136,
+"source": "Escuinapa_de_Hidalgo"
+},
+{
+"answer": "Ticul",
+"value": 123,
+"source": "Ticul"
+}
+]
+}

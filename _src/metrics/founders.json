@@ -1,0 +1,1151 @@
+{
+"question": "Name a Founding Father or another famous figure from the American Revolution",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "George Washington",
+"value": 349899,
+"source": "George_Washington"
+},
+{
+"answer": "Alexander Hamilton",
+"value": 195724,
+"source": "Alexander_Hamilton"
+},
+{
+"answer": "Thomas Jefferson",
+"value": 179144,
+"source": "Thomas_Jefferson"
+},
+{
+"answer": "Benjamin Franklin",
+"value": 166033,
+"source": "Benjamin_Franklin"
+},
+{
+"answer": "John Adams",
+"value": 148622,
+"source": "John_Adams"
+},
+{
+"answer": "King George III",
+"value": 239950,
+"source": "George_III"
+},
+{
+"answer": "James Madison",
+"value": 82065,
+"source": "James_Madison"
+},
+{
+"answer": "Benedict Arnold",
+"value": 69559,
+"source": "Benedict_Arnold"
+},
+{
+"answer": "Aaron Burr",
+"value": 77264,
+"source": "Aaron_Burr"
+},
+{
+"answer": "Paul Revere",
+"value": 41827,
+"source": "Paul_Revere"
+},
+{
+"answer": "Marquis de Lafayette",
+"value": 76479,
+"source": "Marquis_de_Lafayette"
+},
+{
+"answer": "Samuel Adams",
+"value": 42372,
+"source": "Samuel_Adams"
+},
+{
+"answer": "John Hancock",
+"value": 29996,
+"source": "John_Hancock"
+},
+{
+"answer": "James Monroe",
+"value": 51820,
+"source": "James_Monroe"
+},
+{
+"answer": "Thomas Paine",
+"value": 43866,
+"source": "Thomas_Paine"
+},
+{
+"answer": "John Paul Jones",
+"value": 62967,
+"source": "John_Paul_Jones_(musician)"
+},
+{
+"answer": "Martha Washington",
+"value": 45046,
+"source": "Martha_Washington"
+},
+{
+"answer": "Abigail Adams",
+"value": 30030,
+"source": "Abigail_Adams"
+},
+{
+"answer": "Patrick Henry",
+"value": 18187,
+"source": "Patrick_Henry"
+},
+{
+"answer": "John Jay",
+"value": 20477,
+"source": "John_Jay"
+},
+{
+"answer": "Daniel Boone",
+"value": 47312,
+"source": "Daniel_Boone"
+},
+{
+"answer": "Lord Cornwallis",
+"value": 24834,
+"source": "Charles_Cornwallis,_1st_Marquess_Cornwallis"
+},
+{
+"answer": "Betsy Ross",
+"value": 14573,
+"source": "Betsy_Ross"
+},
+{
+"answer": "Baron von Steuben",
+"value": 18821,
+"source": "Friedrich_Wilhelm_von_Steuben"
+},
+{
+"answer": "Francis Marion",
+"value": 24843,
+"source": "Francis_Marion"
+},
+{
+"answer": "Nathan Hale",
+"value": 15831,
+"source": "Nathan_Hale"
+},
+{
+"answer": "Nathanael Greene",
+"value": 15311,
+"source": "Nathanael_Greene"
+},
+{
+"answer": "Eliza Hamilton",
+"value": 39889,
+"source": "Elizabeth_Schuyler_Hamilton"
+},
+{
+"answer": "Henry Knox",
+"value": 15268,
+"source": "Henry_Knox"
+},
+{
+"answer": "John Witherspoon",
+"value": 23990,
+"source": "John_Witherspoon_(actor)"
+},
+{
+"answer": "Francis Scott Key is later",
+"value": null,
+"source": null
+},
+{
+"answer": "Crispus Attucks",
+"value": 12833,
+"source": "Crispus_Attucks"
+},
+{
+"answer": "John Marshall",
+"value": 18019,
+"source": "John_Marshall"
+},
+{
+"answer": "Ethan Allen",
+"value": 12397,
+"source": "Ethan_Allen"
+},
+{
+"answer": "Thaddeus Kosciuszko",
+"value": 19494,
+"source": "Tadeusz_Kościuszko"
+},
+{
+"answer": "Elbridge Gerry",
+"value": 14408,
+"source": "Elbridge_Gerry"
+},
+{
+"answer": "Angelica Schuyler",
+"value": 14907,
+"source": "Angelica_Schuyler_Church"
+},
+{
+"answer": "Casimir Pulaski",
+"value": 15678,
+"source": "Casimir_Pulaski"
+},
+{
+"answer": "Robert Morris",
+"value": 11004,
+"source": "Robert_Morris_(pastor)"
+},
+{
+"answer": "Benjamin Rush",
+"value": 10683,
+"source": "Benjamin_Rush"
+},
+{
+"answer": "Horatio Gates",
+"value": 10417,
+"source": "Horatio_Gates"
+},
+{
+"answer": "Dolley Madison",
+"value": 12845,
+"source": "Dolley_Madison"
+},
+{
+"answer": "George Mason",
+"value": 9205,
+"source": "George_Mason"
+},
+{
+"answer": "Richard Henry Lee",
+"value": 9081,
+"source": "Richard_Henry_Lee"
+},
+{
+"answer": "Roger Sherman",
+"value": 9959,
+"source": "Roger_Sherman"
+},
+{
+"answer": "John Laurens",
+"value": 12283,
+"source": "John_Laurens"
+},
+{
+"answer": "John Dickinson",
+"value": 9694,
+"source": "John_Dickinson"
+},
+{
+"answer": "Gouverneur Morris",
+"value": 9528,
+"source": "Gouverneur_Morris"
+},
+{
+"answer": "Banastre Tarleton",
+"value": 16118,
+"source": "Banastre_Tarleton"
+},
+{
+"answer": "Daniel Morgan",
+"value": 11602,
+"source": "Daniel_Morgan"
+},
+{
+"answer": "Hercules Mulligan",
+"value": 10696,
+"source": "Hercules_Mulligan"
+},
+{
+"answer": "Charles Lee",
+"value": 16433,
+"source": "Charles_Lee_(general)"
+},
+{
+"answer": "Joseph Warren",
+"value": 11159,
+"source": "Joseph_Warren"
+},
+{
+"answer": "Phillis Wheatley",
+"value": 11476,
+"source": "Phillis_Wheatley"
+},
+{
+"answer": "Anthony Wayne",
+"value": 10313,
+"source": "Anthony_Wayne"
+},
+{
+"answer": "Sally Hemings",
+"value": 52290,
+"source": "Sally_Hemings"
+},
+{
+"answer": "Comte de Rochambeau",
+"value": 9059,
+"source": "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau"
+},
+{
+"answer": "James Wilson",
+"value": 14771,
+"source": "James_Wilson_(footballer,_born_2007)"
+},
+{
+"answer": "Light-Horse Harry Lee",
+"value": 13145,
+"source": "Henry_Lee_III"
+},
+{
+"answer": "Philip Schuyler",
+"value": 11803,
+"source": "Philip_Schuyler"
+},
+{
+"answer": "John André",
+"value": 10764,
+"source": "John_André"
+},
+{
+"answer": "Molly Pitcher",
+"value": 4537,
+"source": "Molly_Pitcher"
+},
+{
+"answer": "Caesar Rodney",
+"value": 5695,
+"source": "Caesar_Rodney"
+},
+{
+"answer": "Thomas Gage",
+"value": 8998,
+"source": "Thomas_Gage"
+},
+{
+"answer": "Martha Jefferson",
+"value": 18680,
+"source": "Martha_Jefferson"
+},
+{
+"answer": "Israel Putnam",
+"value": 6016,
+"source": "Israel_Putnam"
+},
+{
+"answer": "Edmund Randolph",
+"value": 4136,
+"source": "Edmund_Randolph"
+},
+{
+"answer": "John Burgoyne",
+"value": 6690,
+"source": "John_Burgoyne"
+},
+{
+"answer": "George Rogers Clark",
+"value": 8530,
+"source": "George_Rogers_Clark"
+},
+{
+"answer": "Deborah Sampson",
+"value": 5959,
+"source": "Deborah_Sampson"
+},
+{
+"answer": "Button Gwinnett",
+"value": 3949,
+"source": "Button_Gwinnett"
+},
+{
+"answer": "William Franklin",
+"value": 14139,
+"source": "William_Franklin"
+},
+{
+"answer": "Henry Clinton",
+"value": 6048,
+"source": "Henry_Clinton_(British_Army_officer,_born_1730)"
+},
+{
+"answer": "Sybil Ludington",
+"value": 5409,
+"source": "Sybil_Ludington"
+},
+{
+"answer": "Bernardo de Gálvez",
+"value": 5774,
+"source": "Bernardo_de_Gálvez"
+},
+{
+"answer": "Peggy Shippen",
+"value": 9993,
+"source": "Peggy_Shippen"
+},
+{
+"answer": "Benjamin Lincoln",
+"value": 5906,
+"source": "Benjamin_Lincoln"
+},
+{
+"answer": "Haym Salomon",
+"value": 7302,
+"source": "Haym_Salomon"
+},
+{
+"answer": "Peyton Randolph",
+"value": 6674,
+"source": "Peyton_Randolph"
+},
+{
+"answer": "John Sullivan",
+"value": 7810,
+"source": "John_Sullivan_(writer)"
+},
+{
+"answer": "Mercy Otis Warren",
+"value": 3673,
+"source": "Mercy_Otis_Warren"
+},
+{
+"answer": "Luther Martin",
+"value": 115259,
+"source": "Martin_Luther"
+},
+{
+"answer": "John Rutledge",
+"value": 5994,
+"source": "John_Rutledge"
+},
+{
+"answer": "Peggy Schuyler",
+"value": 8577,
+"source": "Peggy_Schuyler"
+},
+{
+"answer": "John Stark",
+"value": 4580,
+"source": "John_Stark"
+},
+{
+"answer": "Stephen Hopkins",
+"value": 4814,
+"source": "Stephen_Hopkins_(director)"
+},
+{
+"answer": "Rufus King",
+"value": 4751,
+"source": "Rufus_King"
+},
+{
+"answer": "Richard Montgomery",
+"value": 4910,
+"source": "Richard_Montgomery"
+},
+{
+"answer": "Samuel Chase",
+"value": 3922,
+"source": "Samuel_Chase"
+},
+{
+"answer": "Admiral de Grasse",
+"value": 3017,
+"source": "François_Joseph_Paul_de_Grasse"
+},
+{
+"answer": "John Glover",
+"value": 23507,
+"source": "John_Glover_(actor)"
+},
+{
+"answer": "John Barry",
+"value": 24592,
+"source": "John_Barry_(composer)"
+},
+{
+"answer": "William Prescott",
+"value": 2204,
+"source": "William_Prescott"
+},
+{
+"answer": "James Smith",
+"value": 8418,
+"source": "James_Smith_(boxer)"
+},
+{
+"answer": "Johann de Kalb",
+"value": 2650,
+"source": "Johann_de_Kalb"
+},
+{
+"answer": "Arthur St. Clair",
+"value": 4127,
+"source": "Arthur_St._Clair"
+},
+{
+"answer": "James Armistead Lafayette",
+"value": 3271,
+"source": "James_Armistead_Lafayette"
+},
+{
+"answer": "Benjamin Harrison V",
+"value": 6688,
+"source": "Benjamin_Harrison_V"
+},
+{
+"answer": "Samuel Huntington",
+"value": 8786,
+"source": "Samuel_P._Huntington"
+},
+{
+"answer": "George Wythe",
+"value": 2822,
+"source": "George_Wythe"
+},
+{
+"answer": "Edmund Burke",
+"value": 28070,
+"source": "Edmund_Burke"
+},
+{
+"answer": "Thomas Mifflin",
+"value": 2726,
+"source": "Thomas_Mifflin"
+},
+{
+"answer": "Edward Rutledge",
+"value": 5403,
+"source": "Edward_Rutledge"
+},
+{
+"answer": "Robert Townsend",
+"value": 16754,
+"source": "Robert_Townsend_(actor)"
+},
+{
+"answer": "Hugh Mercer",
+"value": 3423,
+"source": "Hugh_Mercer"
+},
+{
+"answer": "Robert Livingston",
+"value": 1374,
+"source": "Robert_Livingston_(actor)"
+},
+{
+"answer": "William Dawes",
+"value": 1756,
+"source": "William_Dawes"
+},
+{
+"answer": "Thomas Sumter",
+"value": 3178,
+"source": "Thomas_Sumter"
+},
+{
+"answer": "Charles Cotesworth Pinckney",
+"value": 4569,
+"source": "Charles_Cotesworth_Pinckney"
+},
+{
+"answer": "William Alexander",
+"value": 2888,
+"source": "William_Alexander,_Lord_Stirling"
+},
+{
+"answer": "Prince Hall",
+"value": 3427,
+"source": "Prince_Hall"
+},
+{
+"answer": "Oliver Wolcott",
+"value": 2348,
+"source": "Oliver_Wolcott"
+},
+{
+"answer": "John Hart",
+"value": 5483,
+"source": "John_Hart_(actor)"
+},
+{
+"answer": "Charles Thomson",
+"value": 2102,
+"source": "Charles_Thomson"
+},
+{
+"answer": "William Pitt",
+"value": 13915,
+"source": "William_Pitt,_1st_Earl_of_Chatham"
+},
+{
+"answer": "Charles Pinckney",
+"value": 2167,
+"source": "Charles_Pinckney_(governor)"
+},
+{
+"answer": "Thomas McKean",
+"value": 2936,
+"source": "Thomas_McKean"
+},
+{
+"answer": "Henry Laurens",
+"value": 2736,
+"source": "Henry_Laurens"
+},
+{
+"answer": "John Parker",
+"value": 2291,
+"source": "John_Parker_(captain)"
+},
+{
+"answer": "John Trumbull",
+"value": 7010,
+"source": "John_Trumbull"
+},
+{
+"answer": "Joseph Brant",
+"value": 9247,
+"source": "Joseph_Brant"
+},
+{
+"answer": "John Montagu",
+"value": 10589,
+"source": "John_Montagu,_4th_Earl_of_Sandwich"
+},
+{
+"answer": "Lyman Hall",
+"value": 1464,
+"source": "Lyman_Hall"
+},
+{
+"answer": "Francis Lightfoot Lee",
+"value": 2288,
+"source": "Francis_Lightfoot_Lee"
+},
+{
+"answer": "Charles Carroll",
+"value": 259,
+"source": "Charles_Carroll_(barrister)"
+},
+{
+"answer": "Nancy Hart",
+"value": 1567,
+"source": "Nancy_Hart"
+},
+{
+"answer": "Andrew Pickens",
+"value": 1759,
+"source": "Andrew_Pickens_(congressman)"
+},
+{
+"answer": "William Paca",
+"value": 1313,
+"source": "William_Paca"
+},
+{
+"answer": "Lord North",
+"value": 8610,
+"source": "Frederick_North,_Lord_North"
+},
+{
+"answer": "Josiah Bartlett",
+"value": 3146,
+"source": "Josiah_Bartlett"
+},
+{
+"answer": "John Morton",
+"value": 2648,
+"source": "John_Morton_(American_football)"
+},
+{
+"answer": "Oliver Ellsworth",
+"value": 3187,
+"source": "Oliver_Ellsworth"
+},
+{
+"answer": "Richard Stockton",
+"value": 2645,
+"source": "Richard_Stockton_(Continental_Congressman)"
+},
+{
+"answer": "William Moultrie",
+"value": 1335,
+"source": "William_Moultrie"
+},
+{
+"answer": "Abraham Woodhull",
+"value": 5658,
+"source": "Abraham_Woodhull"
+},
+{
+"answer": "John Simcoe",
+"value": 8753,
+"source": "John_Graves_Simcoe"
+},
+{
+"answer": "Francis Hopkinson",
+"value": 2306,
+"source": "Francis_Hopkinson"
+},
+{
+"answer": "Peter Salem",
+"value": 1031,
+"source": "Peter_Salem"
+},
+{
+"answer": "Samuel Prescott",
+"value": 1300,
+"source": "Samuel_Prescott"
+},
+{
+"answer": "Thomas Nelson Jr.",
+"value": 1949,
+"source": "Thomas_Nelson_Jr."
+},
+{
+"answer": "Benjamin Tallmadge",
+"value": 4643,
+"source": "Benjamin_Tallmadge"
+},
+{
+"answer": "Arthur Lee",
+"value": 7972,
+"source": "Arthur_Lee_(musician)"
+},
+{
+"answer": "Philip Livingston",
+"value": 2272,
+"source": "Philip_Livingston"
+},
+{
+"answer": "James Otis",
+"value": 74,
+"source": "James_Otis"
+},
+{
+"answer": "William Howe",
+"value": 108,
+"source": "William_Howe_(architect)"
+},
+{
+"answer": "Noah Webster",
+"value": 7759,
+"source": "Noah_Webster"
+},
+{
+"answer": "William Blount",
+"value": 3069,
+"source": "William_Blount"
+},
+{
+"answer": "George Read",
+"value": 1333,
+"source": "George_Read_(American_politician,_born_1733)"
+},
+{
+"answer": "Robert Rogers",
+"value": 6381,
+"source": "Robert_Rogers_(British_Army_officer)"
+},
+{
+"answer": "Lydia Darragh",
+"value": 817,
+"source": "Lydia_Darragh"
+},
+{
+"answer": "Pierre L'Enfant",
+"value": 6917,
+"source": "Pierre_Charles_L'Enfant"
+},
+{
+"answer": "William Livingston",
+"value": 2513,
+"source": "William_Livingston"
+},
+{
+"answer": "John Hanson",
+"value": 7555,
+"source": "John_Hanson"
+},
+{
+"answer": "Benjamin Banneker",
+"value": 6762,
+"source": "Benjamin_Banneker"
+},
+{
+"answer": "Robert Treat Paine",
+"value": 2050,
+"source": "Robert_Treat_Paine"
+},
+{
+"answer": "Carter Braxton",
+"value": 1343,
+"source": "Carter_Braxton"
+},
+{
+"answer": "Thomas Lynch Jr.",
+"value": 1281,
+"source": "Thomas_Lynch_Jr."
+},
+{
+"answer": "George Walton",
+"value": 1187,
+"source": "George_Walton"
+},
+{
+"answer": "Lord Dunmore",
+"value": 4191,
+"source": "John_Murray,_4th_Earl_of_Dunmore"
+},
+{
+"answer": "William Floyd",
+"value": 1716,
+"source": "William_Floyd"
+},
+{
+"answer": "Arthur Middleton",
+"value": 1218,
+"source": "Arthur_Middleton"
+},
+{
+"answer": "Timothy Pickering",
+"value": 2863,
+"source": "Timothy_Pickering"
+},
+{
+"answer": "Richard Howe",
+"value": 4196,
+"source": "Richard_Howe,_Earl_Howe"
+},
+{
+"answer": "Salem Poor",
+"value": 919,
+"source": "Salem_Poor"
+},
+{
+"answer": "John Langdon",
+"value": 1878,
+"source": "John_Langdon_(politician)"
+},
+{
+"answer": "Joseph Hewes",
+"value": 1091,
+"source": "Joseph_Hewes"
+},
+{
+"answer": "William Whipple",
+"value": 1656,
+"source": "William_Whipple"
+},
+{
+"answer": "Jonathan Dayton",
+"value": 1913,
+"source": "Jonathan_Dayton"
+},
+{
+"answer": "Thomas Heyward Jr.",
+"value": 905,
+"source": "Thomas_Heyward_Jr."
+},
+{
+"answer": "William Ellery",
+"value": 1496,
+"source": "William_Ellery"
+},
+{
+"answer": "Gilbert Stuart",
+"value": 4681,
+"source": "Gilbert_Stuart"
+},
+{
+"answer": "William Paterson",
+"value": 1664,
+"source": "William_Paterson_(judge)"
+},
+{
+"answer": "Patrick Ferguson",
+"value": 3240,
+"source": "Patrick_Ferguson"
+},
+{
+"answer": "Anna Strong",
+"value": 2672,
+"source": "Anna_Strong_(spy)"
+},
+{
+"answer": "Francis Lewis",
+"value": 1296,
+"source": "Francis_Lewis"
+},
+{
+"answer": "Lewis Morris",
+"value": 1277,
+"source": "Lewis_Morris"
+},
+{
+"answer": "George Clymer",
+"value": 998,
+"source": "George_Clymer"
+},
+{
+"answer": "Thomas Stone",
+"value": 990,
+"source": "Thomas_Stone"
+},
+{
+"answer": "William Hooper",
+"value": 848,
+"source": "William_Hooper"
+},
+{
+"answer": "Francis Rawdon",
+"value": 3131,
+"source": "Francis_Rawdon-Hastings,_1st_Marquess_of_Hastings"
+},
+{
+"answer": "John Penn",
+"value": 813,
+"source": "John_Penn_(governor)"
+},
+{
+"answer": "Charles O'Hara",
+"value": 2988,
+"source": "Charles_O'Hara"
+},
+{
+"answer": "Thomas Hutchinson",
+"value": 2885,
+"source": "Thomas_Hutchinson_(governor)"
+},
+{
+"answer": "Samuel Seabury",
+"value": 3207,
+"source": "Samuel_Seabury"
+},
+{
+"answer": "John Singleton Copley",
+"value": 3435,
+"source": "John_Singleton_Copley"
+},
+{
+"answer": "James McHenry",
+"value": 1619,
+"source": "James_McHenry"
+},
+{
+"answer": "Agent 355",
+"value": 2483,
+"source": "Agent_355"
+},
+{
+"answer": "George Ross",
+"value": 774,
+"source": "George_Ross_(American_politician)"
+},
+{
+"answer": "Cornplanter",
+"value": 2349,
+"source": "Cornplanter"
+},
+{
+"answer": "Pierce Butler",
+"value": 1563,
+"source": "Pierce_Butler_(judge)"
+},
+{
+"answer": "Lord Germain",
+"value": 2572,
+"source": "George_Germain,_1st_Viscount_Sackville"
+},
+{
+"answer": "Charles Willson Peale",
+"value": 2961,
+"source": "Charles_Willson_Peale"
+},
+{
+"answer": "Abraham Baldwin",
+"value": 1554,
+"source": "Abraham_Baldwin"
+},
+{
+"answer": "Abraham Clark",
+"value": 713,
+"source": "Abraham_Clark"
+},
+{
+"answer": "Nathaniel Gorham",
+"value": 1012,
+"source": "Nathaniel_Gorham"
+},
+{
+"answer": "Matthew Thornton",
+"value": 935,
+"source": "Matthew_Thornton"
+},
+{
+"answer": "William Williams",
+"value": 875,
+"source": "William_Williams_(Connecticut_politician)"
+},
+{
+"answer": "Dragging Canoe",
+"value": 2187,
+"source": "Dragging_Canoe"
+},
+{
+"answer": "Daniel Shays",
+"value": 3131,
+"source": "Daniel_Shays"
+},
+{
+"answer": "Guy Carleton",
+"value": 2631,
+"source": "Guy_Carleton,_1st_Baron_Dorchester"
+},
+{
+"answer": "George Taylor",
+"value": 598,
+"source": "George_Taylor_(Pennsylvania_politician)"
+},
+{
+"answer": "Caleb Brewster",
+"value": 1912,
+"source": "Caleb_Brewster"
+},
+{
+"answer": "Jonathan Trumbull",
+"value": 1464,
+"source": "Jonathan_Trumbull"
+},
+{
+"answer": "William Samuel Johnson",
+"value": 879,
+"source": "William_Samuel_Johnson"
+},
+{
+"answer": "Daniel Carroll",
+"value": 1051,
+"source": "Daniel_Carroll"
+},
+{
+"answer": "Jared Ingersoll",
+"value": 883,
+"source": "Jared_Ingersoll"
+},
+{
+"answer": "Esek Hopkins",
+"value": 1320,
+"source": "Esek_Hopkins"
+},
+{
+"answer": "Johann Rall",
+"value": 2074,
+"source": "Johann_Rall"
+},
+{
+"answer": "Nicholas Gilman",
+"value": 606,
+"source": "Nicholas_Gilman"
+},
+{
+"answer": "Thomas Conway",
+"value": 1142,
+"source": "Thomas_Conway"
+},
+{
+"answer": "Richard Bassett",
+"value": 730,
+"source": "Richard_Bassett_(Delaware_politician)"
+},
+{
+"answer": "Silas Deane",
+"value": 2025,
+"source": "Silas_Deane"
+},
+{
+"answer": "David Bushnell",
+"value": 1131,
+"source": "David_Bushnell_(inventor)"
+},
+{
+"answer": "David Rittenhouse",
+"value": 2143,
+"source": "David_Rittenhouse"
+},
+{
+"answer": "Wilhelm von Knyphausen",
+"value": 1692,
+"source": "Wilhelm_von_Knyphausen"
+},
+{
+"answer": "Thomas Fitzsimons",
+"value": 510,
+"source": "Thomas_Fitzsimons"
+},
+{
+"answer": "Daniel of St. Thomas Jenifer",
+"value": 622,
+"source": "Daniel_of_St._Thomas_Jenifer"
+},
+{
+"answer": "David Brearley",
+"value": 403,
+"source": "David_Brearley"
+},
+{
+"answer": "Gunning Bedford Jr.",
+"value": 476,
+"source": "Gunning_Bedford_Jr."
+},
+{
+"answer": "William Few",
+"value": 685,
+"source": "William_Few"
+},
+{
+"answer": "Hugh Williamson",
+"value": 670,
+"source": "Hugh_Williamson"
+},
+{
+"answer": "Jacob Broom",
+"value": 409,
+"source": "Jacob_Broom"
+},
+{
+"answer": "Richard Dobbs Spaight",
+"value": 571,
+"source": "Richard_Dobbs_Spaight"
+},
+{
+"answer": "John Blair",
+"value": 404,
+"source": "John_Blair_(Northern_Ireland_politician)"
+},
+{
+"answer": "Tench Tilghman",
+"value": 682,
+"source": "Tench_Tilghman"
+},
+{
+"answer": "Joshua Barney",
+"value": 697,
+"source": "Joshua_Barney"
+},
+{
+"answer": "James Rivington",
+"value": 613,
+"source": "James_Rivington"
+},
+{
+"answer": "John Honeyman",
+"value": 305,
+"source": "John_Honeyman"
+},
+{
+"answer": "Barry St. Leger",
+"value": 413,
+"source": "Barry_St._Leger"
+}
+]
+}

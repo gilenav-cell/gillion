@@ -1,0 +1,2291 @@
+{
+"question": "Name a world leader, past or present, who was not American",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Adolf Hitler",
+"value": 525945,
+"source": "Adolf_Hitler"
+},
+{
+"answer": "Queen Elizabeth II",
+"value": 604973,
+"source": "Elizabeth_II"
+},
+{
+"answer": "Napoleon Bonaparte",
+"value": 382320,
+"source": "Napoleon"
+},
+{
+"answer": "Vladimir Putin",
+"value": 331855,
+"source": "Vladimir_Putin"
+},
+{
+"answer": "Winston Churchill",
+"value": 288350,
+"source": "Winston_Churchill"
+},
+{
+"answer": "Cleopatra",
+"value": 648344,
+"source": "Cleopatra"
+},
+{
+"answer": "Joseph Stalin",
+"value": 269891,
+"source": "Joseph_Stalin"
+},
+{
+"answer": "King Charles III",
+"value": 589387,
+"source": "Charles_III"
+},
+{
+"answer": "Benjamin Netanyahu",
+"value": 359232,
+"source": "Benjamin_Netanyahu"
+},
+{
+"answer": "Xi Jinping",
+"value": 304117,
+"source": "Xi_Jinping"
+},
+{
+"answer": "Mahatma Gandhi",
+"value": 240229,
+"source": "Mahatma_Gandhi"
+},
+{
+"answer": "Queen Victoria",
+"value": 427130,
+"source": "Queen_Victoria"
+},
+{
+"answer": "Henry VIII",
+"value": 365707,
+"source": "Henry_VIII"
+},
+{
+"answer": "Kim Jong Un",
+"value": 190959,
+"source": "Kim_Jong_Un"
+},
+{
+"answer": "Alexander the Great",
+"value": 290677,
+"source": "Alexander_the_Great"
+},
+{
+"answer": "Julius Caesar",
+"value": 208135,
+"source": "Julius_Caesar"
+},
+{
+"answer": "Nelson Mandela",
+"value": 172671,
+"source": "Nelson_Mandela"
+},
+{
+"answer": "Genghis Khan",
+"value": 256701,
+"source": "Genghis_Khan"
+},
+{
+"answer": "Benito Mussolini",
+"value": 209434,
+"source": "Benito_Mussolini"
+},
+{
+"answer": "Mao Zedong",
+"value": 200592,
+"source": "Mao_Zedong"
+},
+{
+"answer": "Margaret Thatcher",
+"value": 187175,
+"source": "Margaret_Thatcher"
+},
+{
+"answer": "Justin Trudeau",
+"value": 157234,
+"source": "Justin_Trudeau"
+},
+{
+"answer": "Saddam Hussein",
+"value": 191872,
+"source": "Saddam_Hussein"
+},
+{
+"answer": "Narendra Modi",
+"value": 238637,
+"source": "Narendra_Modi"
+},
+{
+"answer": "King George III",
+"value": 239950,
+"source": "George_III"
+},
+{
+"answer": "Fidel Castro",
+"value": 142659,
+"source": "Fidel_Castro"
+},
+{
+"answer": "Vladimir Lenin",
+"value": 179426,
+"source": "Vladimir_Lenin"
+},
+{
+"answer": "Pope Francis",
+"value": 169915,
+"source": "Pope_Francis"
+},
+{
+"answer": "Emmanuel Macron",
+"value": 140867,
+"source": "Emmanuel_Macron"
+},
+{
+"answer": "Volodymyr Zelensky",
+"value": 135067,
+"source": "Volodymyr_Zelenskyy"
+},
+{
+"answer": "Muammar Gaddafi",
+"value": 148102,
+"source": "Muammar_Gaddafi"
+},
+{
+"answer": "Mikhail Gorbachev",
+"value": 147933,
+"source": "Mikhail_Gorbachev"
+},
+{
+"answer": "Mark Carney",
+"value": 155329,
+"source": "Mark_Carney"
+},
+{
+"answer": "Keir Starmer",
+"value": 147385,
+"source": "Keir_Starmer"
+},
+{
+"answer": "Queen Elizabeth I",
+"value": 289469,
+"source": "Elizabeth_I"
+},
+{
+"answer": "Marie Antoinette",
+"value": 253270,
+"source": "Marie_Antoinette"
+},
+{
+"answer": "Pol Pot",
+"value": 153205,
+"source": "Pol_Pot"
+},
+{
+"answer": "Ayatollah Khamenei",
+"value": 132316,
+"source": "Ali_Khamenei"
+},
+{
+"answer": "Mary, Queen of Scots",
+"value": 192782,
+"source": "Mary,_Queen_of_Scots"
+},
+{
+"answer": "Tsar Nicholas II",
+"value": 154907,
+"source": "Nicholas_II"
+},
+{
+"answer": "Claudia Sheinbaum",
+"value": 124984,
+"source": "Claudia_Sheinbaum"
+},
+{
+"answer": "Louis XIV",
+"value": 155679,
+"source": "Louis_XIV"
+},
+{
+"answer": "Catherine the Great",
+"value": 150565,
+"source": "Catherine_the_Great"
+},
+{
+"answer": "Boris Johnson",
+"value": 98910,
+"source": "Boris_Johnson"
+},
+{
+"answer": "Augustus",
+"value": 182995,
+"source": "Augustus"
+},
+{
+"answer": "William the Conqueror",
+"value": 153297,
+"source": "William_the_Conqueror"
+},
+{
+"answer": "Kaiser Wilhelm II",
+"value": 138849,
+"source": "Wilhelm_II"
+},
+{
+"answer": "Charlemagne",
+"value": 147950,
+"source": "Charlemagne"
+},
+{
+"answer": "Kim Jong Il",
+"value": 97543,
+"source": "Kim_Jong_Il"
+},
+{
+"answer": "Marcus Aurelius",
+"value": 158108,
+"source": "Marcus_Aurelius"
+},
+{
+"answer": "Emperor Hirohito",
+"value": 137712,
+"source": "Hirohito"
+},
+{
+"answer": "Giorgia Meloni",
+"value": 115133,
+"source": "Giorgia_Meloni"
+},
+{
+"answer": "Idi Amin",
+"value": 131604,
+"source": "Idi_Amin"
+},
+{
+"answer": "Tony Blair",
+"value": 89382,
+"source": "Tony_Blair"
+},
+{
+"answer": "Richard the Lionheart",
+"value": 138176,
+"source": "Richard_I_of_England"
+},
+{
+"answer": "Liz Truss",
+"value": 100852,
+"source": "Liz_Truss"
+},
+{
+"answer": "Rishi Sunak",
+"value": 98788,
+"source": "Rishi_Sunak"
+},
+{
+"answer": "Louis XVI",
+"value": 132015,
+"source": "Louis_XVI"
+},
+{
+"answer": "Bashar al-Assad",
+"value": 92229,
+"source": "Bashar_al-Assad"
+},
+{
+"answer": "Indira Gandhi",
+"value": 162826,
+"source": "Indira_Gandhi"
+},
+{
+"answer": "Nicolás Maduro",
+"value": 91184,
+"source": "Nicolás_Maduro"
+},
+{
+"answer": "Nero",
+"value": 126262,
+"source": "Nero"
+},
+{
+"answer": "Pope Leo XIV",
+"value": 396725,
+"source": "Pope_Leo_XIV"
+},
+{
+"answer": "Kim Il Sung",
+"value": 96293,
+"source": "Kim_Il_Sung"
+},
+{
+"answer": "Javier Milei",
+"value": 82411,
+"source": "Javier_Milei"
+},
+{
+"answer": "Caligula",
+"value": 114614,
+"source": "Caligula"
+},
+{
+"answer": "Recep Tayyip Erdogan",
+"value": 80701,
+"source": "Recep_Tayyip_Erdoğan"
+},
+{
+"answer": "Jawaharlal Nehru",
+"value": 137584,
+"source": "Jawaharlal_Nehru"
+},
+{
+"answer": "Francisco Franco",
+"value": 118211,
+"source": "Francisco_Franco"
+},
+{
+"answer": "Nikita Khrushchev",
+"value": 117943,
+"source": "Nikita_Khrushchev"
+},
+{
+"answer": "Charles de Gaulle",
+"value": 113801,
+"source": "Charles_de_Gaulle"
+},
+{
+"answer": "Ho Chi Minh",
+"value": 87076,
+"source": "Ho_Chi_Minh"
+},
+{
+"answer": "King Tut",
+"value": 93893,
+"source": "Tutankhamun"
+},
+{
+"answer": "Chiang Kai-shek",
+"value": 110443,
+"source": "Chiang_Kai-shek"
+},
+{
+"answer": "Mohammed bin Salman",
+"value": 121519,
+"source": "Mohammed_bin_Salman"
+},
+{
+"answer": "King George VI",
+"value": 350826,
+"source": "George_VI"
+},
+{
+"answer": "King George V",
+"value": 323029,
+"source": "George_V"
+},
+{
+"answer": "Edward VIII",
+"value": 309882,
+"source": "Edward_VIII"
+},
+{
+"answer": "David Cameron",
+"value": 67753,
+"source": "David_Cameron"
+},
+{
+"answer": "Peter the Great",
+"value": 77888,
+"source": "Peter_the_Great"
+},
+{
+"answer": "Angela Merkel",
+"value": 55747,
+"source": "Angela_Merkel"
+},
+{
+"answer": "Otto von Bismarck",
+"value": 88269,
+"source": "Otto_von_Bismarck"
+},
+{
+"answer": "Pope John Paul II",
+"value": 143195,
+"source": "Pope_John_Paul_II"
+},
+{
+"answer": "Attila the Hun",
+"value": 81413,
+"source": "Attila"
+},
+{
+"answer": "Ivan the Terrible",
+"value": 73236,
+"source": "Ivan_the_Terrible"
+},
+{
+"answer": "Deng Xiaoping",
+"value": 87530,
+"source": "Deng_Xiaoping"
+},
+{
+"answer": "Leonid Brezhnev",
+"value": 87421,
+"source": "Leonid_Brezhnev"
+},
+{
+"answer": "Shinzo Abe",
+"value": 64226,
+"source": "Shinzo_Abe"
+},
+{
+"answer": "Theresa May",
+"value": 61831,
+"source": "Theresa_May"
+},
+{
+"answer": "Suleiman the Magnificent",
+"value": 76861,
+"source": "Suleiman_the_Magnificent"
+},
+{
+"answer": "Lee Kuan Yew",
+"value": 108665,
+"source": "Lee_Kuan_Yew"
+},
+{
+"answer": "Oliver Cromwell",
+"value": 136135,
+"source": "Oliver_Cromwell"
+},
+{
+"answer": "King Salman",
+"value": 83592,
+"source": "Salman_of_Saudi_Arabia"
+},
+{
+"answer": "Boris Yeltsin",
+"value": 76987,
+"source": "Boris_Yeltsin"
+},
+{
+"answer": "Ayatollah Khomeini",
+"value": 81104,
+"source": "Ruhollah_Khomeini"
+},
+{
+"answer": "Jair Bolsonaro",
+"value": 52050,
+"source": "Jair_Bolsonaro"
+},
+{
+"answer": "Friedrich Merz",
+"value": 55355,
+"source": "Friedrich_Merz"
+},
+{
+"answer": "Kublai Khan",
+"value": 66393,
+"source": "Kublai_Khan"
+},
+{
+"answer": "Jacinda Ardern",
+"value": 51567,
+"source": "Jacinda_Ardern"
+},
+{
+"answer": "Haile Selassie",
+"value": 87239,
+"source": "Haile_Selassie"
+},
+{
+"answer": "Mustafa Kemal Atatürk",
+"value": 99227,
+"source": "Mustafa_Kemal_Atatürk"
+},
+{
+"answer": "Luiz Inácio Lula da Silva",
+"value": 76086,
+"source": "Luiz_Inácio_Lula_da_Silva"
+},
+{
+"answer": "Constantine",
+"value": 60667,
+"source": "Constantine_(film)"
+},
+{
+"answer": "Rodrigo Duterte",
+"value": 79647,
+"source": "Rodrigo_Duterte"
+},
+{
+"answer": "Yasser Arafat",
+"value": 65750,
+"source": "Yasser_Arafat"
+},
+{
+"answer": "Neville Chamberlain",
+"value": 62565,
+"source": "Neville_Chamberlain"
+},
+{
+"answer": "Robert Mugabe",
+"value": 49325,
+"source": "Robert_Mugabe"
+},
+{
+"answer": "Nayib Bukele",
+"value": 98674,
+"source": "Nayib_Bukele"
+},
+{
+"answer": "Emperor Naruhito",
+"value": 96804,
+"source": "Naruhito"
+},
+{
+"answer": "Harold Wilson",
+"value": 87462,
+"source": "Harold_Wilson"
+},
+{
+"answer": "Augusto Pinochet",
+"value": 66277,
+"source": "Augusto_Pinochet"
+},
+{
+"answer": "Simón Bolívar",
+"value": 56667,
+"source": "Simón_Bolívar"
+},
+{
+"answer": "Yitzhak Rabin",
+"value": 63103,
+"source": "Yitzhak_Rabin"
+},
+{
+"answer": "Napoleon III",
+"value": 110068,
+"source": "Napoleon_III"
+},
+{
+"answer": "Viktor Orbán",
+"value": 44093,
+"source": "Viktor_Orbán"
+},
+{
+"answer": "Hugo Chávez",
+"value": 39661,
+"source": "Hugo_Chávez"
+},
+{
+"answer": "Anthony Albanese",
+"value": 70105,
+"source": "Anthony_Albanese"
+},
+{
+"answer": "Benazir Bhutto",
+"value": 64937,
+"source": "Benazir_Bhutto"
+},
+{
+"answer": "Anthony Eden",
+"value": 71231,
+"source": "Anthony_Eden"
+},
+{
+"answer": "Slobodan Milosevic",
+"value": 62414,
+"source": "Slobodan_Milošević"
+},
+{
+"answer": "David Ben-Gurion",
+"value": 52172,
+"source": "David_Ben-Gurion"
+},
+{
+"answer": "Che Guevara",
+"value": 246384,
+"source": "Che_Guevara"
+},
+{
+"answer": "Emperor Akihito",
+"value": 77774,
+"source": "Akihito"
+},
+{
+"answer": "Aung San Suu Kyi",
+"value": 63241,
+"source": "Aung_San_Suu_Kyi"
+},
+{
+"answer": "Leon Trotsky",
+"value": 105207,
+"source": "Leon_Trotsky"
+},
+{
+"answer": "Felipe VI",
+"value": 97881,
+"source": "Felipe_VI"
+},
+{
+"answer": "Duke of Wellington",
+"value": 80078,
+"source": "Arthur_Wellesley,_1st_Duke_of_Wellington"
+},
+{
+"answer": "Dmitry Medvedev",
+"value": 60438,
+"source": "Dmitry_Medvedev"
+},
+{
+"answer": "John Major",
+"value": 64685,
+"source": "John_Major"
+},
+{
+"answer": "Sun Yat-sen",
+"value": 69448,
+"source": "Sun_Yat-sen"
+},
+{
+"answer": "Pierre Trudeau",
+"value": 51795,
+"source": "Pierre_Trudeau"
+},
+{
+"answer": "Ferdinand Marcos",
+"value": 59999,
+"source": "Ferdinand_Marcos"
+},
+{
+"answer": "Golda Meir",
+"value": 45320,
+"source": "Golda_Meir"
+},
+{
+"answer": "Pedro Sanchez",
+"value": 85894,
+"source": "Pedro_Sánchez"
+},
+{
+"answer": "Robespierre",
+"value": 76261,
+"source": "Maximilien_Robespierre"
+},
+{
+"answer": "Juan Perón",
+"value": 46251,
+"source": "Juan_Perón"
+},
+{
+"answer": "Anwar Sadat",
+"value": 43940,
+"source": "Anwar_Sadat"
+},
+{
+"answer": "King Juan Carlos",
+"value": 78259,
+"source": "Juan_Carlos_I"
+},
+{
+"answer": "Paul von Hindenburg",
+"value": 70089,
+"source": "Paul_von_Hindenburg"
+},
+{
+"answer": "Nicolas Sarkozy",
+"value": 45130,
+"source": "Nicolas_Sarkozy"
+},
+{
+"answer": "Josip Broz Tito",
+"value": 83913,
+"source": "Josip_Broz_Tito"
+},
+{
+"answer": "Gordon Brown",
+"value": 50976,
+"source": "Gordon_Brown"
+},
+{
+"answer": "Manuel Noriega",
+"value": 42338,
+"source": "Manuel_Noriega"
+},
+{
+"answer": "Raúl Castro",
+"value": 42000,
+"source": "Raúl_Castro"
+},
+{
+"answer": "Alexander Lukashenko",
+"value": 44099,
+"source": "Alexander_Lukashenko"
+},
+{
+"answer": "Nicolae Ceausescu",
+"value": 79232,
+"source": "Nicolae_Ceaușescu"
+},
+{
+"answer": "Sukarno",
+"value": 44243,
+"source": "Sukarno"
+},
+{
+"answer": "Dalai Lama",
+"value": 45185,
+"source": "Dalai_Lama"
+},
+{
+"answer": "Hideki Tojo",
+"value": 51736,
+"source": "Hideki_Tojo"
+},
+{
+"answer": "Clement Attlee",
+"value": 46016,
+"source": "Clement_Attlee"
+},
+{
+"answer": "Silvio Berlusconi",
+"value": 39962,
+"source": "Silvio_Berlusconi"
+},
+{
+"answer": "Frederick the Great",
+"value": 62194,
+"source": "Frederick_the_Great"
+},
+{
+"answer": "Philippe Petain",
+"value": 56268,
+"source": "Philippe_Pétain"
+},
+{
+"answer": "Hosni Mubarak",
+"value": 34781,
+"source": "Hosni_Mubarak"
+},
+{
+"answer": "Harold Macmillan",
+"value": 44581,
+"source": "Harold_Macmillan"
+},
+{
+"answer": "Benjamin Disraeli",
+"value": 45790,
+"source": "Benjamin_Disraeli"
+},
+{
+"answer": "Edward Heath",
+"value": 44366,
+"source": "Edward_Heath"
+},
+{
+"answer": "Paul Kagame",
+"value": 38613,
+"source": "Paul_Kagame"
+},
+{
+"answer": "Ursula von der Leyen",
+"value": 67291,
+"source": "Ursula_von_der_Leyen"
+},
+{
+"answer": "James Callaghan",
+"value": 39393,
+"source": "James_Callaghan"
+},
+{
+"answer": "Lech Walesa",
+"value": 31822,
+"source": "Lech_Wałęsa"
+},
+{
+"answer": "Olaf Scholz",
+"value": 19858,
+"source": "Olaf_Scholz"
+},
+{
+"answer": "Yuri Andropov",
+"value": 54572,
+"source": "Yuri_Andropov"
+},
+{
+"answer": "Rajiv Gandhi",
+"value": 137729,
+"source": "Rajiv_Gandhi"
+},
+{
+"answer": "Imran Khan",
+"value": 142551,
+"source": "Imran_Khan"
+},
+{
+"answer": "Giuseppe Garibaldi",
+"value": 48284,
+"source": "Giuseppe_Garibaldi"
+},
+{
+"answer": "Puyi",
+"value": 98490,
+"source": "Puyi"
+},
+{
+"answer": "David Lloyd George",
+"value": 37986,
+"source": "David_Lloyd_George"
+},
+{
+"answer": "Sanae Takaichi",
+"value": 87586,
+"source": "Sanae_Takaichi"
+},
+{
+"answer": "Yoon Suk Yeol",
+"value": 38610,
+"source": "Yoon_Suk_Yeol"
+},
+{
+"answer": "Eva Peron",
+"value": 74716,
+"source": "Eva_Perón"
+},
+{
+"answer": "Atal Bihari Vajpayee",
+"value": 103032,
+"source": "Atal_Bihari_Vajpayee"
+},
+{
+"answer": "Stephen Harper",
+"value": 25296,
+"source": "Stephen_Harper"
+},
+{
+"answer": "F. W. de Klerk",
+"value": 28383,
+"source": "F._W._de_Klerk"
+},
+{
+"answer": "Andrés Manuel López Obrador",
+"value": 23952,
+"source": "Andrés_Manuel_López_Obrador"
+},
+{
+"answer": "Manmohan Singh",
+"value": 89911,
+"source": "Manmohan_Singh"
+},
+{
+"answer": "Hu Jintao",
+"value": 75564,
+"source": "Hu_Jintao"
+},
+{
+"answer": "Shah of Iran",
+"value": 20675,
+"source": "List_of_monarchs_of_Iran"
+},
+{
+"answer": "Jiang Zemin",
+"value": 68499,
+"source": "Jiang_Zemin"
+},
+{
+"answer": "Bongbong Marcos",
+"value": 80804,
+"source": "Bongbong_Marcos"
+},
+{
+"answer": "Enver Hoxha",
+"value": 41240,
+"source": "Enver_Hoxha"
+},
+{
+"answer": "Alberto Fujimori",
+"value": 58866,
+"source": "Alberto_Fujimori"
+},
+{
+"answer": "William Gladstone",
+"value": 27859,
+"source": "William_Ewart_Gladstone"
+},
+{
+"answer": "Francois Mitterrand",
+"value": 30089,
+"source": "François_Mitterrand"
+},
+{
+"answer": "Konstantin Chernenko",
+"value": 38172,
+"source": "Konstantin_Chernenko"
+},
+{
+"answer": "Donald Tusk",
+"value": 38478,
+"source": "Donald_Tusk"
+},
+{
+"answer": "Pancho Villa",
+"value": 46948,
+"source": "Pancho_Villa"
+},
+{
+"answer": "Stanley Baldwin",
+"value": 24942,
+"source": "Stanley_Baldwin"
+},
+{
+"answer": "Francois Hollande",
+"value": 28852,
+"source": "François_Hollande"
+},
+{
+"answer": "Michael Collins",
+"value": 40102,
+"source": "Michael_Collins_(Irish_leader)"
+},
+{
+"answer": "Aleksandar Vucic",
+"value": 37610,
+"source": "Aleksandar_Vučić"
+},
+{
+"answer": "Antonio Salazar",
+"value": 32416,
+"source": "António_de_Oliveira_Salazar"
+},
+{
+"answer": "Viktor Yanukovych",
+"value": 33795,
+"source": "Viktor_Yanukovych"
+},
+{
+"answer": "Vaclav Havel",
+"value": 18692,
+"source": "Václav_Havel"
+},
+{
+"answer": "Qin Shi Huang",
+"value": 62325,
+"source": "Qin_Shi_Huang"
+},
+{
+"answer": "Victor Emmanuel II",
+"value": 30500,
+"source": "Victor_Emmanuel_II"
+},
+{
+"answer": "Prabowo Subianto",
+"value": 66438,
+"source": "Prabowo_Subianto"
+},
+{
+"answer": "Hamid Karzai",
+"value": 18208,
+"source": "Hamid_Karzai"
+},
+{
+"answer": "Jacques Chirac",
+"value": 27361,
+"source": "Jacques_Chirac"
+},
+{
+"answer": "Robert Walpole",
+"value": 24517,
+"source": "Robert_Walpole"
+},
+{
+"answer": "John Howard",
+"value": 20333,
+"source": "John_Howard"
+},
+{
+"answer": "Emperor Meiji",
+"value": 54703,
+"source": "Emperor_Meiji"
+},
+{
+"answer": "Robert Peel",
+"value": 24063,
+"source": "Robert_Peel"
+},
+{
+"answer": "Erich Honecker",
+"value": 28189,
+"source": "Erich_Honecker"
+},
+{
+"answer": "Scott Morrison",
+"value": 19629,
+"source": "Scott_Morrison"
+},
+{
+"answer": "Konrad Adenauer",
+"value": 26444,
+"source": "Konrad_Adenauer"
+},
+{
+"answer": "Muhammad Ali Jinnah",
+"value": 64408,
+"source": "Muhammad_Ali_Jinnah"
+},
+{
+"answer": "Lord Palmerston",
+"value": 22626,
+"source": "Henry_John_Temple,_3rd_Viscount_Palmerston"
+},
+{
+"answer": "Mette Frederiksen",
+"value": 31723,
+"source": "Mette_Frederiksen"
+},
+{
+"answer": "Mohammed bin Zayed",
+"value": 69528,
+"source": "Mohamed_bin_Zayed_Al_Nahyan"
+},
+{
+"answer": "Petro Poroshenko",
+"value": 28382,
+"source": "Petro_Poroshenko"
+},
+{
+"answer": "Salvador Allende",
+"value": 42952,
+"source": "Salvador_Allende"
+},
+{
+"answer": "Muhammadu Buhari",
+"value": 16221,
+"source": "Muhammadu_Buhari"
+},
+{
+"answer": "Eamon de Valera",
+"value": 31756,
+"source": "Éamon_de_Valera"
+},
+{
+"answer": "Miguel Diaz-Canel",
+"value": 38582,
+"source": "Miguel_Díaz-Canel"
+},
+{
+"answer": "Gustavo Petro",
+"value": 40221,
+"source": "Gustavo_Petro"
+},
+{
+"answer": "Willy Brandt",
+"value": 22940,
+"source": "Willy_Brandt"
+},
+{
+"answer": "Akbar",
+"value": 63322,
+"source": "Akbar"
+},
+{
+"answer": "Ibn Saud",
+"value": 64993,
+"source": "Ibn_Saud"
+},
+{
+"answer": "Fulgencio Batista",
+"value": 36419,
+"source": "Fulgencio_Batista"
+},
+{
+"answer": "Moon Jae-in",
+"value": 18037,
+"source": "Moon_Jae-in"
+},
+{
+"answer": "Lee Jae-myung",
+"value": 46762,
+"source": "Lee_Jae_Myung"
+},
+{
+"answer": "Ashoka",
+"value": 57599,
+"source": "Ashoka"
+},
+{
+"answer": "Antonio Costa",
+"value": 23721,
+"source": "António_Costa"
+},
+{
+"answer": "Zhou Enlai",
+"value": 42211,
+"source": "Zhou_Enlai"
+},
+{
+"answer": "Franz Joseph",
+"value": 127718,
+"source": "Franz_Joseph_I"
+},
+{
+"answer": "Saladin",
+"value": 116467,
+"source": "Saladin"
+},
+{
+"answer": "Pope Benedict XVI",
+"value": 107719,
+"source": "Pope_Benedict_XVI"
+},
+{
+"answer": "Vicente Fox",
+"value": 12088,
+"source": "Vicente_Fox"
+},
+{
+"answer": "King Abdullah II",
+"value": 60308,
+"source": "Abdullah_II"
+},
+{
+"answer": "Rafael Trujillo",
+"value": 32783,
+"source": "Rafael_Trujillo"
+},
+{
+"answer": "Shah Jahan",
+"value": 54931,
+"source": "Shah_Jahan"
+},
+{
+"answer": "Sheikh Hasina",
+"value": 51227,
+"source": "Sheikh_Hasina"
+},
+{
+"answer": "Empress Dowager Cixi",
+"value": 42099,
+"source": "Empress_Dowager_Cixi"
+},
+{
+"answer": "Kyriakos Mitsotakis",
+"value": 24827,
+"source": "Kyriakos_Mitsotakis"
+},
+{
+"answer": "Emiliano Zapata",
+"value": 30846,
+"source": "Emiliano_Zapata"
+},
+{
+"answer": "Mark Rutte",
+"value": 25608,
+"source": "Mark_Rutte"
+},
+{
+"answer": "Nawaz Sharif",
+"value": 48664,
+"source": "Nawaz_Sharif"
+},
+{
+"answer": "Lai Ching-te",
+"value": 40534,
+"source": "Lai_Ching-te"
+},
+{
+"answer": "Gamal Abdel Nasser",
+"value": 61185,
+"source": "Gamal_Abdel_Nasser"
+},
+{
+"answer": "Valery Giscard d'Estaing",
+"value": 15762,
+"source": "Valéry_Giscard_d'Estaing"
+},
+{
+"answer": "Benito Juarez",
+"value": 28278,
+"source": "Benito_Juárez"
+},
+{
+"answer": "Hannibal",
+"value": 93625,
+"source": "Hannibal"
+},
+{
+"answer": "Helmut Kohl",
+"value": 17259,
+"source": "Helmut_Kohl"
+},
+{
+"answer": "Sanna Marin",
+"value": 23110,
+"source": "Sanna_Marin"
+},
+{
+"answer": "Patrice Lumumba",
+"value": 64679,
+"source": "Patrice_Lumumba"
+},
+{
+"answer": "Georges Pompidou",
+"value": 14634,
+"source": "Georges_Pompidou"
+},
+{
+"answer": "Park Chung-hee",
+"value": 38769,
+"source": "Park_Chung_Hee"
+},
+{
+"answer": "Mansa Musa",
+"value": 79129,
+"source": "Mansa_Musa"
+},
+{
+"answer": "Jean Chretien",
+"value": 24232,
+"source": "Jean_Chrétien"
+},
+{
+"answer": "Ramses II",
+"value": 980,
+"source": "Ramses_(spacecraft)"
+},
+{
+"answer": "Daniel Ortega",
+"value": 28088,
+"source": "Daniel_Ortega"
+},
+{
+"answer": "Micheal Martin",
+"value": 23301,
+"source": "Micheál_Martin"
+},
+{
+"answer": "Naftali Bennett",
+"value": 50788,
+"source": "Naftali_Bennett"
+},
+{
+"answer": "Jose Luis Rodriguez Zapatero",
+"value": 16275,
+"source": "José_Luis_Rodríguez_Zapatero"
+},
+{
+"answer": "King Bhumibol",
+"value": 39816,
+"source": "Bhumibol_Adulyadej"
+},
+{
+"answer": "Montezuma",
+"value": 1260,
+"source": "Montezuma"
+},
+{
+"answer": "Ngo Dinh Diem",
+"value": 37447,
+"source": "Ngo_Dinh_Diem"
+},
+{
+"answer": "Brian Mulroney",
+"value": 22608,
+"source": "Brian_Mulroney"
+},
+{
+"answer": "Porfirio Diaz",
+"value": 24007,
+"source": "Porfirio_Díaz"
+},
+{
+"answer": "Philip II",
+"value": 81454,
+"source": "Philip_II_of_Spain"
+},
+{
+"answer": "King Leopold II",
+"value": 89154,
+"source": "Leopold_II_of_Belgium"
+},
+{
+"answer": "Gerhard Schroder",
+"value": 14154,
+"source": "Gerhard_Schröder"
+},
+{
+"answer": "Zulfikar Ali Bhutto",
+"value": 39014,
+"source": "Zulfikar_Ali_Bhutto"
+},
+{
+"answer": "Suharto",
+"value": 36534,
+"source": "Suharto"
+},
+{
+"answer": "Papa Doc Duvalier",
+"value": 24922,
+"source": "François_Duvalier"
+},
+{
+"answer": "Mohammad Mosaddegh",
+"value": 41646,
+"source": "Mohammad_Mosaddegh"
+},
+{
+"answer": "Mario Draghi",
+"value": 13860,
+"source": "Mario_Draghi"
+},
+{
+"answer": "Olof Palme",
+"value": 17126,
+"source": "Olof_Palme"
+},
+{
+"answer": "Lee Hsien Loong",
+"value": 31837,
+"source": "Lee_Hsien_Loong"
+},
+{
+"answer": "Syngman Rhee",
+"value": 30463,
+"source": "Syngman_Rhee"
+},
+{
+"answer": "Georges Clemenceau",
+"value": 12251,
+"source": "Georges_Clemenceau"
+},
+{
+"answer": "Mobutu Sese Seko",
+"value": 49445,
+"source": "Mobutu_Sese_Seko"
+},
+{
+"answer": "Helmut Schmidt",
+"value": 12515,
+"source": "Helmut_Schmidt"
+},
+{
+"answer": "Mahathir Mohamad",
+"value": 31656,
+"source": "Mahathir_Mohamad"
+},
+{
+"answer": "Abdel Fattah el-Sisi",
+"value": 43377,
+"source": "Abdel_Fattah_el-Sisi"
+},
+{
+"answer": "King Mohammed VI",
+"value": 44055,
+"source": "Mohammed_VI_of_Morocco"
+},
+{
+"answer": "King Hussein",
+"value": 39124,
+"source": "Hussein_of_Jordan"
+},
+{
+"answer": "King Carl XVI Gustaf",
+"value": 72819,
+"source": "Carl_XVI_Gustaf"
+},
+{
+"answer": "William Lyon Mackenzie King",
+"value": 17849,
+"source": "William_Lyon_Mackenzie_King"
+},
+{
+"answer": "Anwar Ibrahim",
+"value": 29777,
+"source": "Anwar_Ibrahim"
+},
+{
+"answer": "Thomas Sankara",
+"value": 49496,
+"source": "Thomas_Sankara"
+},
+{
+"answer": "Geert Wilders",
+"value": 15246,
+"source": "Geert_Wilders"
+},
+{
+"answer": "George Weah",
+"value": 47382,
+"source": "George_Weah"
+},
+{
+"answer": "King Willem-Alexander",
+"value": 67021,
+"source": "Willem-Alexander_of_the_Netherlands"
+},
+{
+"answer": "Magdalena Andersson",
+"value": 14324,
+"source": "Magdalena_Andersson"
+},
+{
+"answer": "Sheikh Zayed",
+"value": 37497,
+"source": "Zayed_bin_Sultan_Al_Nahyan"
+},
+{
+"answer": "Kurt Waldheim",
+"value": 15516,
+"source": "Kurt_Waldheim"
+},
+{
+"answer": "Yoweri Museveni",
+"value": 43127,
+"source": "Yoweri_Museveni"
+},
+{
+"answer": "King Harald",
+"value": 64731,
+"source": "Harald_V"
+},
+{
+"answer": "Maria Theresa",
+"value": 63752,
+"source": "Maria_Theresa"
+},
+{
+"answer": "Norodom Sihanouk",
+"value": 27769,
+"source": "Norodom_Sihanouk"
+},
+{
+"answer": "Pervez Musharraf",
+"value": 29154,
+"source": "Pervez_Musharraf"
+},
+{
+"answer": "Zia-ul-Haq",
+"value": 29237,
+"source": "Zia-ul-Haq"
+},
+{
+"answer": "John A. Macdonald",
+"value": 15400,
+"source": "John_A._Macdonald"
+},
+{
+"answer": "Enrique Pena Nieto",
+"value": 15724,
+"source": "Enrique_Peña_Nieto"
+},
+{
+"answer": "Leonid Kuchma",
+"value": 11954,
+"source": "Leonid_Kuchma"
+},
+{
+"answer": "Jens Stoltenberg",
+"value": 13051,
+"source": "Jens_Stoltenberg"
+},
+{
+"answer": "Mahmoud Abbas",
+"value": 34455,
+"source": "Mahmoud_Abbas"
+},
+{
+"answer": "Andrzej Duda",
+"value": 11690,
+"source": "Andrzej_Duda"
+},
+{
+"answer": "Cyril Ramaphosa",
+"value": 46418,
+"source": "Cyril_Ramaphosa"
+},
+{
+"answer": "Bola Tinubu",
+"value": 41521,
+"source": "Bola_Tinubu"
+},
+{
+"answer": "Kwame Nkrumah",
+"value": 39995,
+"source": "Kwame_Nkrumah"
+},
+{
+"answer": "Shimon Peres",
+"value": 32089,
+"source": "Shimon_Peres"
+},
+{
+"answer": "Ariel Sharon",
+"value": 31948,
+"source": "Ariel_Sharon"
+},
+{
+"answer": "Corazon Aquino",
+"value": 25255,
+"source": "Corazon_Aquino"
+},
+{
+"answer": "Queen Margrethe",
+"value": 55910,
+"source": "Margrethe_II"
+},
+{
+"answer": "Queen Isabella",
+"value": 54189,
+"source": "Isabella_I_of_Castile"
+},
+{
+"answer": "Jose Mujica",
+"value": 19290,
+"source": "José_Mujica"
+},
+{
+"answer": "Kim Campbell",
+"value": 14086,
+"source": "Kim_Campbell"
+},
+{
+"answer": "Leo Varadkar",
+"value": 12287,
+"source": "Leo_Varadkar"
+},
+{
+"answer": "Hafez al-Assad",
+"value": 28811,
+"source": "Hafez_al-Assad"
+},
+{
+"answer": "Menachem Begin",
+"value": 29578,
+"source": "Menachem_Begin"
+},
+{
+"answer": "Li Keqiang",
+"value": 20089,
+"source": "Li_Keqiang"
+},
+{
+"answer": "Mia Mottley",
+"value": 15259,
+"source": "Mia_Mottley"
+},
+{
+"answer": "Giulio Andreotti",
+"value": 7747,
+"source": "Giulio_Andreotti"
+},
+{
+"answer": "Cristina Fernandez de Kirchner",
+"value": 16900,
+"source": "Cristina_Fernández_de_Kirchner"
+},
+{
+"answer": "Jaroslaw Kaczynski",
+"value": 9463,
+"source": "Jarosław_Kaczyński"
+},
+{
+"answer": "William Pitt",
+"value": 716,
+"source": "William_Pitt_(singer)"
+},
+{
+"answer": "Mahmoud Ahmadinejad",
+"value": 27073,
+"source": "Mahmoud_Ahmadinejad"
+},
+{
+"answer": "Joko Widodo",
+"value": 21834,
+"source": "Joko_Widodo"
+},
+{
+"answer": "Felipe Gonzalez",
+"value": 7673,
+"source": "Felipe_González"
+},
+{
+"answer": "Carlos Salinas",
+"value": 12410,
+"source": "Carlos_Salinas_de_Gortari"
+},
+{
+"answer": "Matteo Renzi",
+"value": 6418,
+"source": "Matteo_Renzi"
+},
+{
+"answer": "Park Geun-hye",
+"value": 19055,
+"source": "Park_Geun-hye"
+},
+{
+"answer": "Paul Martin",
+"value": 11611,
+"source": "Paul_Martin"
+},
+{
+"answer": "Prince Rainier",
+"value": 49984,
+"source": "Rainier_III_of_Monaco"
+},
+{
+"answer": "Bertie Ahern",
+"value": 10061,
+"source": "Bertie_Ahern"
+},
+{
+"answer": "Queen Beatrix",
+"value": 48749,
+"source": "Beatrix_of_the_Netherlands"
+},
+{
+"answer": "Jose Maria Aznar",
+"value": 7111,
+"source": "José_María_Aznar"
+},
+{
+"answer": "Gabriel Boric",
+"value": 14505,
+"source": "Gabriel_Boric"
+},
+{
+"answer": "Lester Pearson",
+"value": 11408,
+"source": "Lester_B._Pearson"
+},
+{
+"answer": "Tsai Ing-wen",
+"value": 17355,
+"source": "Tsai_Ing-wen"
+},
+{
+"answer": "King Jigme",
+"value": null,
+"source": null
+},
+{
+"answer": "Ehud Barak",
+"value": 27563,
+"source": "Ehud_Barak"
+},
+{
+"answer": "Dilma Rousseff",
+"value": 15225,
+"source": "Dilma_Rousseff"
+},
+{
+"answer": "Alexis Tsipras",
+"value": 8275,
+"source": "Alexis_Tsipras"
+},
+{
+"answer": "Charles Taylor",
+"value": 32336,
+"source": "Charles_Taylor_(Liberian_politician)"
+},
+{
+"answer": "Sheikh Mujibur Rahman",
+"value": 22219,
+"source": "Sheikh_Mujibur_Rahman"
+},
+{
+"answer": "Felipe Calderon",
+"value": 11515,
+"source": "Felipe_Calderón"
+},
+{
+"answer": "Muhammad Yunus",
+"value": 22136,
+"source": "Muhammad_Yunus"
+},
+{
+"answer": "Paul Biya",
+"value": 32660,
+"source": "Paul_Biya"
+},
+{
+"answer": "Shigeru Ishiba",
+"value": 14620,
+"source": "Shigeru_Ishiba"
+},
+{
+"answer": "Mary Robinson",
+"value": 8918,
+"source": "Mary_Robinson"
+},
+{
+"answer": "Najib Razak",
+"value": 17369,
+"source": "Najib_Razak"
+},
+{
+"answer": "King Farouk",
+"value": 25969,
+"source": "Farouk_of_Egypt"
+},
+{
+"answer": "Hun Sen",
+"value": 16267,
+"source": "Hun_Sen"
+},
+{
+"answer": "Sheikh Mohammed bin Rashid",
+"value": null,
+"source": null
+},
+{
+"answer": "Marcelo Rebelo de Sousa",
+"value": 5335,
+"source": "Marcelo_Rebelo_de_Sousa"
+},
+{
+"answer": "John Diefenbaker",
+"value": 9215,
+"source": "John_Diefenbaker"
+},
+{
+"answer": "Getulio Vargas",
+"value": 13673,
+"source": "Getúlio_Vargas"
+},
+{
+"answer": "King Philippe",
+"value": 43318,
+"source": "Philippe_of_Belgium"
+},
+{
+"answer": "Andreas Papandreou",
+"value": 6668,
+"source": "Andreas_Papandreou"
+},
+{
+"answer": "Sebastian Kurz",
+"value": 8384,
+"source": "Sebastian_Kurz"
+},
+{
+"answer": "Mohamed Morsi",
+"value": 24049,
+"source": "Mohamed_Morsi"
+},
+{
+"answer": "Evo Morales",
+"value": 12106,
+"source": "Evo_Morales"
+},
+{
+"answer": "Ashraf Ghani",
+"value": 19394,
+"source": "Ashraf_Ghani"
+},
+{
+"answer": "Alvaro Uribe",
+"value": 11345,
+"source": "Álvaro_Uribe"
+},
+{
+"answer": "Wilfrid Laurier",
+"value": 8632,
+"source": "Wilfrid_Laurier"
+},
+{
+"answer": "Jean-Claude Juncker",
+"value": 7648,
+"source": "Jean-Claude_Juncker"
+},
+{
+"answer": "Christopher Luxon",
+"value": 36290,
+"source": "Christopher_Luxon"
+},
+{
+"answer": "Fumio Kishida",
+"value": 12800,
+"source": "Fumio_Kishida"
+},
+{
+"answer": "Jean-Bertrand Aristide",
+"value": 9778,
+"source": "Jean-Bertrand_Aristide"
+},
+{
+"answer": "Junichiro Koizumi",
+"value": 12139,
+"source": "Junichiro_Koizumi"
+},
+{
+"answer": "Michelle Bachelet",
+"value": 10572,
+"source": "Michelle_Bachelet"
+},
+{
+"answer": "Antonio Guterres",
+"value": 33295,
+"source": "António_Guterres"
+},
+{
+"answer": "Jacob Zuma",
+"value": 29160,
+"source": "Jacob_Zuma"
+},
+{
+"answer": "King Hassan II",
+"value": 21780,
+"source": "Hassan_II"
+},
+{
+"answer": "Kim Dae-jung",
+"value": 13738,
+"source": "Kim_Dae-jung"
+},
+{
+"answer": "Sultan Qaboos",
+"value": 18858,
+"source": "Qaboos_bin_Said"
+},
+{
+"answer": "Carlos Menem",
+"value": 10239,
+"source": "Carlos_Menem"
+},
+{
+"answer": "Kofi Annan",
+"value": 31448,
+"source": "Kofi_Annan"
+},
+{
+"answer": "Abiy Ahmed",
+"value": 20884,
+"source": "Abiy_Ahmed"
+},
+{
+"answer": "King Ferdinand",
+"value": 32328,
+"source": "Ferdinand_II_of_Aragon"
+},
+{
+"answer": "William Ruto",
+"value": 22106,
+"source": "William_Ruto"
+},
+{
+"answer": "Juan Manuel Santos",
+"value": 8078,
+"source": "Juan_Manuel_Santos"
+},
+{
+"answer": "Mauricio Macri",
+"value": 9210,
+"source": "Mauricio_Macri"
+},
+{
+"answer": "Nestor Kirchner",
+"value": 9010,
+"source": "Néstor_Kirchner"
+},
+{
+"answer": "Shaka Zulu",
+"value": 27642,
+"source": "Shaka"
+},
+{
+"answer": "Lee Teng-hui",
+"value": 11600,
+"source": "Lee_Teng-hui"
+},
+{
+"answer": "Alfredo Stroessner",
+"value": 9573,
+"source": "Alfredo_Stroessner"
+},
+{
+"answer": "Michael Manley",
+"value": 7167,
+"source": "Michael_Manley"
+},
+{
+"answer": "King Kamehameha",
+"value": 33534,
+"source": "Kamehameha_I"
+},
+{
+"answer": "Yoshihide Suga",
+"value": 9298,
+"source": "Yoshihide_Suga"
+},
+{
+"answer": "Mengistu Haile Mariam",
+"value": 18611,
+"source": "Mengistu_Haile_Mariam"
+},
+{
+"answer": "Sebastian Pinera",
+"value": 7496,
+"source": "Sebastián_Piñera"
+},
+{
+"answer": "Omar al-Bashir",
+"value": 17524,
+"source": "Omar_al-Bashir"
+},
+{
+"answer": "Santa Anna",
+"value": 850,
+"source": "Santa_Ana"
+},
+{
+"answer": "Emmerson Mnangagwa",
+"value": 22222,
+"source": "Emmerson_Mnangagwa"
+},
+{
+"answer": "Omar Torrijos",
+"value": 5085,
+"source": "Omar_Torrijos"
+},
+{
+"answer": "Anastasio Somoza",
+"value": 3877,
+"source": "Somoza_family"
+},
+{
+"answer": "Hassan Rouhani",
+"value": 13715,
+"source": "Hassan_Rouhani"
+},
+{
+"answer": "Rafael Correa",
+"value": 5788,
+"source": "Rafael_Correa"
+},
+{
+"answer": "Gustavus Adolphus",
+"value": 28229,
+"source": "Gustavus_Adolphus"
+},
+{
+"answer": "Eric Williams",
+"value": 3655,
+"source": "Eric_Williams"
+},
+{
+"answer": "Toussaint Louverture",
+"value": 29540,
+"source": "Toussaint_Louverture"
+},
+{
+"answer": "Olusegun Obasanjo",
+"value": 17649,
+"source": "Olusegun_Obasanjo"
+},
+{
+"answer": "Prince Albert",
+"value": 28365,
+"source": "Prince_Albert_(genital_piercing)"
+},
+{
+"answer": "Julia Gillard",
+"value": 23619,
+"source": "Julia_Gillard"
+},
+{
+"answer": "Kevin Rudd",
+"value": 23473,
+"source": "Kevin_Rudd"
+},
+{
+"answer": "Queen Liliuokalani",
+"value": 28736,
+"source": "Liliʻuokalani"
+},
+{
+"answer": "Thaksin Shinawatra",
+"value": 9905,
+"source": "Thaksin_Shinawatra"
+},
+{
+"answer": "Thabo Mbeki",
+"value": 20562,
+"source": "Thabo_Mbeki"
+},
+{
+"answer": "Fernando Henrique Cardoso",
+"value": 6065,
+"source": "Fernando_Henrique_Cardoso"
+},
+{
+"answer": "Milton Obote",
+"value": 15496,
+"source": "Milton_Obote"
+},
+{
+"answer": "Jomo Kenyatta",
+"value": 14615,
+"source": "Jomo_Kenyatta"
+},
+{
+"answer": "Ehud Olmert",
+"value": 13103,
+"source": "Ehud_Olmert"
+},
+{
+"answer": "Sirimavo Bandaranaike",
+"value": 10682,
+"source": "Sirimavo_Bandaranaike"
+},
+{
+"answer": "Julius Nyerere",
+"value": 14503,
+"source": "Julius_Nyerere"
+},
+{
+"answer": "Tony Abbott",
+"value": 20502,
+"source": "Tony_Abbott"
+},
+{
+"answer": "Mahinda Rajapaksa",
+"value": 9799,
+"source": "Mahinda_Rajapaksa"
+},
+{
+"answer": "Dag Hammarskjold",
+"value": 21362,
+"source": "Dag_Hammarskjöld"
+},
+{
+"answer": "P.W. Botha",
+"value": 17317,
+"source": "P._W._Botha"
+},
+{
+"answer": "Pedro II",
+"value": 25189,
+"source": "Pedro_II_of_Brazil"
+},
+{
+"answer": "Laurent Kabila",
+"value": 13989,
+"source": "Laurent-Désiré_Kabila"
+},
+{
+"answer": "Blaise Compaore",
+"value": 15327,
+"source": "Blaise_Compaoré"
+},
+{
+"answer": "Jan Smuts",
+"value": 16029,
+"source": "Jan_Smuts"
+},
+{
+"answer": "Goodluck Jonathan",
+"value": 13148,
+"source": "Goodluck_Jonathan"
+},
+{
+"answer": "Jerry Rawlings",
+"value": 12303,
+"source": "Jerry_Rawlings"
+},
+{
+"answer": "Ban Ki-moon",
+"value": 17277,
+"source": "Ban_Ki-moon"
+},
+{
+"answer": "Malcolm Turnbull",
+"value": 15955,
+"source": "Malcolm_Turnbull"
+},
+{
+"answer": "Ellen Johnson Sirleaf",
+"value": 12545,
+"source": "Ellen_Johnson_Sirleaf"
+},
+{
+"answer": "Grand Duke Henri",
+"value": 20173,
+"source": "Henri,_Grand_Duke_of_Luxembourg"
+},
+{
+"answer": "Zine El Abidine Ben Ali",
+"value": 9852,
+"source": "Zine_El_Abidine_Ben_Ali"
+},
+{
+"answer": "Jean-Jacques Dessalines",
+"value": 20174,
+"source": "Jean-Jacques_Dessalines"
+},
+{
+"answer": "Emir of Qatar",
+"value": 7988,
+"source": "Emir_of_Qatar"
+},
+{
+"answer": "Gough Whitlam",
+"value": 14197,
+"source": "Gough_Whitlam"
+},
+{
+"answer": "Sani Abacha",
+"value": 11715,
+"source": "Sani_Abacha"
+},
+{
+"answer": "Bob Hawke",
+"value": 13908,
+"source": "Bob_Hawke"
+},
+{
+"answer": "Robert Menzies",
+"value": 12952,
+"source": "Robert_Menzies"
+},
+{
+"answer": "Paul Keating",
+"value": 13147,
+"source": "Paul_Keating"
+},
+{
+"answer": "Uhuru Kenyatta",
+"value": 8379,
+"source": "Uhuru_Kenyatta"
+},
+{
+"answer": "Boutros Boutros-Ghali",
+"value": 14100,
+"source": "Boutros_Boutros-Ghali"
+},
+{
+"answer": "Alassane Ouattara",
+"value": 10039,
+"source": "Alassane_Ouattara"
+},
+{
+"answer": "Atahualpa",
+"value": 13976,
+"source": "Atahualpa"
+},
+{
+"answer": "Habib Bourguiba",
+"value": 6541,
+"source": "Habib_Bourguiba"
+},
+{
+"answer": "King Faisal",
+"value": 317,
+"source": "King_Faisal"
+},
+{
+"answer": "Meles Zenawi",
+"value": 6277,
+"source": "Meles_Zenawi"
+},
+{
+"answer": "Abdelaziz Bouteflika",
+"value": 6232,
+"source": "Abdelaziz_Bouteflika"
+},
+{
+"answer": "Seretse Khama",
+"value": 9832,
+"source": "Seretse_Khama"
+},
+{
+"answer": "Daniel arap Moi",
+"value": 6596,
+"source": "Daniel_arap_Moi"
+},
+{
+"answer": "Nana Akufo-Addo",
+"value": 7388,
+"source": "Nana_Akufo-Addo"
+},
+{
+"answer": "Samora Machel",
+"value": 8407,
+"source": "Samora_Machel"
+},
+{
+"answer": "Kenneth Kaunda",
+"value": 7437,
+"source": "Kenneth_Kaunda"
+},
+{
+"answer": "Felix Houphouet-Boigny",
+"value": 6253,
+"source": "Félix_Houphouët-Boigny"
+},
+{
+"answer": "Leopold Senghor",
+"value": 6081,
+"source": "Léopold_Sédar_Senghor"
+},
+{
+"answer": "Helen Clark",
+"value": 9204,
+"source": "Helen_Clark"
+},
+{
+"answer": "Jose Eduardo dos Santos",
+"value": 6741,
+"source": "José_Eduardo_dos_Santos"
+},
+{
+"answer": "Malcolm Fraser",
+"value": 8065,
+"source": "Malcolm_Fraser"
+},
+{
+"answer": "Macky Sall",
+"value": 5617,
+"source": "Macky_Sall"
+},
+{
+"answer": "Hastings Banda",
+"value": 6154,
+"source": "Hastings_Banda"
+},
+{
+"answer": "Omar Bongo",
+"value": 5659,
+"source": "Omar_Bongo"
+},
+{
+"answer": "Jose de San Martin",
+"value": 11168,
+"source": "José_de_San_Martín"
+},
+{
+"answer": "Bernardo O'Higgins",
+"value": 10896,
+"source": "Bernardo_O'Higgins"
+},
+{
+"answer": "John Key",
+"value": 6765,
+"source": "John_Key"
+},
+{
+"answer": "Sam Nujoma",
+"value": 3622,
+"source": "Sam_Nujoma"
+},
+{
+"answer": "Tupac Amaru",
+"value": 8654,
+"source": "Túpac_Amaru"
+}
+]
+}

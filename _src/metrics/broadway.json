@@ -1,0 +1,2036 @@
+{
+"question": "Name a Broadway musical",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Hamilton",
+"value": 108549,
+"source": "Hamilton_(musical)"
+},
+{
+"answer": "The Phantom of the Opera",
+"value": 87796,
+"source": "The_Phantom_of_the_Opera_(musical)"
+},
+{
+"answer": "Les Miserables",
+"value": 70440,
+"source": "Les_Misérables_(musical)"
+},
+{
+"answer": "Cats",
+"value": 56404,
+"source": "Cats_(musical)"
+},
+{
+"answer": "Rent",
+"value": 62228,
+"source": "Rent_(musical)"
+},
+{
+"answer": "The Book of Mormon",
+"value": 64305,
+"source": "The_Book_of_Mormon_(musical)"
+},
+{
+"answer": "Wicked",
+"value": 42795,
+"source": "Wicked_(musical)"
+},
+{
+"answer": "Hadestown",
+"value": 111517,
+"source": "Hadestown"
+},
+{
+"answer": "West Side Story",
+"value": 47460,
+"source": "West_Side_Story"
+},
+{
+"answer": "Chicago",
+"value": 40955,
+"source": "Chicago_(musical)"
+},
+{
+"answer": "Dear Evan Hansen",
+"value": 43384,
+"source": "Dear_Evan_Hansen"
+},
+{
+"answer": "Six",
+"value": 47494,
+"source": "Six_(musical)"
+},
+{
+"answer": "Cabaret",
+"value": 54511,
+"source": "Cabaret_(musical)"
+},
+{
+"answer": "The Sound of Music",
+"value": 31587,
+"source": "The_Sound_of_Music"
+},
+{
+"answer": "Fiddler on the Roof",
+"value": 45142,
+"source": "Fiddler_on_the_Roof"
+},
+{
+"answer": "Jesus Christ Superstar",
+"value": 69620,
+"source": "Jesus_Christ_Superstar"
+},
+{
+"answer": "Mamma Mia!",
+"value": 26579,
+"source": "Mamma_Mia!_(musical)"
+},
+{
+"answer": "Come From Away",
+"value": 46055,
+"source": "Come_from_Away"
+},
+{
+"answer": "Sweeney Todd",
+"value": 34128,
+"source": "Sweeney_Todd:_The_Demon_Barber_of_Fleet_Street"
+},
+{
+"answer": "Annie",
+"value": 26552,
+"source": "Annie_(musical)"
+},
+{
+"answer": "Grease",
+"value": 22926,
+"source": "Grease_(musical)"
+},
+{
+"answer": "Waitress",
+"value": 33435,
+"source": "Waitress_(musical)"
+},
+{
+"answer": "Into the Woods",
+"value": 30432,
+"source": "Into_the_Woods"
+},
+{
+"answer": "The Lion King",
+"value": 16392,
+"source": "The_Lion_King_(musical)"
+},
+{
+"answer": "Moulin Rouge",
+"value": 22450,
+"source": "Moulin_Rouge!_(musical)"
+},
+{
+"answer": "Guys and Dolls",
+"value": 25117,
+"source": "Guys_and_Dolls"
+},
+{
+"answer": "Miss Saigon",
+"value": 28584,
+"source": "Miss_Saigon"
+},
+{
+"answer": "Oklahoma!",
+"value": 22974,
+"source": "Oklahoma!"
+},
+{
+"answer": "Hair",
+"value": 29345,
+"source": "Hair_(musical)"
+},
+{
+"answer": "Joseph and the Amazing Technicolor Dreamcoat",
+"value": 28619,
+"source": "Joseph_and_the_Amazing_Technicolor_Dreamcoat"
+},
+{
+"answer": "Evita",
+"value": 28539,
+"source": "Evita_(musical)"
+},
+{
+"answer": "Hairspray",
+"value": 16741,
+"source": "Hairspray_(musical)"
+},
+{
+"answer": "Spamalot",
+"value": 25713,
+"source": "Spamalot"
+},
+{
+"answer": "The Music Man",
+"value": 20788,
+"source": "The_Music_Man"
+},
+{
+"answer": "Avenue Q",
+"value": 23961,
+"source": "Avenue_Q"
+},
+{
+"answer": "A Chorus Line",
+"value": 16845,
+"source": "A_Chorus_Line"
+},
+{
+"answer": "Little Shop of Horrors",
+"value": 26292,
+"source": "Little_Shop_of_Horrors_(musical)"
+},
+{
+"answer": "My Fair Lady",
+"value": 16723,
+"source": "My_Fair_Lady"
+},
+{
+"answer": "Merrily We Roll Along",
+"value": 29355,
+"source": "Merrily_We_Roll_Along_(musical)"
+},
+{
+"answer": "Jersey Boys",
+"value": 14609,
+"source": "Jersey_Boys"
+},
+{
+"answer": "Godspell",
+"value": 17364,
+"source": "Godspell"
+},
+{
+"answer": "Legally Blonde",
+"value": 15467,
+"source": "Legally_Blonde_(musical)"
+},
+{
+"answer": "Mean Girls",
+"value": 14655,
+"source": "Mean_Girls_(musical)"
+},
+{
+"answer": "The Producers",
+"value": 15472,
+"source": "The_Producers_(musical)"
+},
+{
+"answer": "Kinky Boots",
+"value": 13574,
+"source": "Kinky_Boots_(musical)"
+},
+{
+"answer": "The King and I",
+"value": 16059,
+"source": "The_King_and_I"
+},
+{
+"answer": "Sunday in the Park with George",
+"value": 21847,
+"source": "Sunday_in_the_Park_with_George"
+},
+{
+"answer": "Matilda",
+"value": 16089,
+"source": "Matilda_the_Musical"
+},
+{
+"answer": "Company",
+"value": 18355,
+"source": "Company_(musical)"
+},
+{
+"answer": "Heathers",
+"value": 34020,
+"source": "Heathers:_The_Musical"
+},
+{
+"answer": "Oliver!",
+"value": 15387,
+"source": "Oliver!"
+},
+{
+"answer": "& Juliet",
+"value": 38099,
+"source": "&_Juliet"
+},
+{
+"answer": "Beetlejuice",
+"value": 11857,
+"source": "Beetlejuice_(musical)"
+},
+{
+"answer": "Frozen",
+"value": 9810,
+"source": "Frozen_(musical)"
+},
+{
+"answer": "Next to Normal",
+"value": 25602,
+"source": "Next_to_Normal"
+},
+{
+"answer": "Anything Goes",
+"value": 17258,
+"source": "Anything_Goes"
+},
+{
+"answer": "South Pacific",
+"value": 12461,
+"source": "South_Pacific_(musical)"
+},
+{
+"answer": "Spring Awakening",
+"value": 23822,
+"source": "Spring_Awakening_(musical)"
+},
+{
+"answer": "In the Heights",
+"value": 22627,
+"source": "In_the_Heights"
+},
+{
+"answer": "Pippin",
+"value": 19212,
+"source": "Pippin_(musical)"
+},
+{
+"answer": "Gypsy",
+"value": 13804,
+"source": "Gypsy_(musical)"
+},
+{
+"answer": "SpongeBob SquarePants",
+"value": 12578,
+"source": "SpongeBob_SquarePants_(musical)"
+},
+{
+"answer": "Beauty and the Beast",
+"value": 8585,
+"source": "Beauty_and_the_Beast_(musical)"
+},
+{
+"answer": "Starlight Express",
+"value": 16433,
+"source": "Starlight_Express"
+},
+{
+"answer": "Newsies",
+"value": 11824,
+"source": "Newsies_(musical)"
+},
+{
+"answer": "Carousel",
+"value": 14548,
+"source": "Carousel_(musical)"
+},
+{
+"answer": "Ragtime",
+"value": 26600,
+"source": "Ragtime_(musical)"
+},
+{
+"answer": "Hello, Dolly!",
+"value": 12138,
+"source": "Hello,_Dolly!_(musical)"
+},
+{
+"answer": "Billy Elliot",
+"value": 10454,
+"source": "Billy_Elliot_the_Musical"
+},
+{
+"answer": "A Little Night Music",
+"value": 11737,
+"source": "A_Little_Night_Music"
+},
+{
+"answer": "Brigadoon",
+"value": 13312,
+"source": "Brigadoon"
+},
+{
+"answer": "Assassins",
+"value": 11506,
+"source": "Assassins_(musical)"
+},
+{
+"answer": "Aladdin",
+"value": 5737,
+"source": "Aladdin_(2011_musical)"
+},
+{
+"answer": "Chess",
+"value": 23587,
+"source": "Chess_(musical)"
+},
+{
+"answer": "Funny Girl",
+"value": 9841,
+"source": "Funny_Girl_(musical)"
+},
+{
+"answer": "Shrek the Musical",
+"value": 9764,
+"source": "Shrek_the_Musical"
+},
+{
+"answer": "The Outsiders",
+"value": 16687,
+"source": "The_Outsiders_(musical)"
+},
+{
+"answer": "Damn Yankees",
+"value": 11009,
+"source": "Damn_Yankees"
+},
+{
+"answer": "Aida",
+"value": 8939,
+"source": "Aida_(musical)"
+},
+{
+"answer": "Bye Bye Birdie",
+"value": 10744,
+"source": "Bye_Bye_Birdie"
+},
+{
+"answer": "Sunset Boulevard",
+"value": 10281,
+"source": "Sunset_Boulevard_(musical)"
+},
+{
+"answer": "Man of La Mancha",
+"value": 10323,
+"source": "Man_of_La_Mancha"
+},
+{
+"answer": "Anastasia",
+"value": 12066,
+"source": "Anastasia_(musical)"
+},
+{
+"answer": "Camelot",
+"value": 9969,
+"source": "Camelot_(musical)"
+},
+{
+"answer": "School of Rock",
+"value": 7357,
+"source": "School_of_Rock_(musical)"
+},
+{
+"answer": "Dreamgirls",
+"value": 10203,
+"source": "Dreamgirls"
+},
+{
+"answer": "Kiss Me, Kate",
+"value": 8753,
+"source": "Kiss_Me,_Kate"
+},
+{
+"answer": "Jagged Little Pill",
+"value": 10876,
+"source": "Jagged_Little_Pill_(musical)"
+},
+{
+"answer": "Once",
+"value": 9960,
+"source": "Once_(musical)"
+},
+{
+"answer": "The Wiz",
+"value": 9061,
+"source": "The_Wiz"
+},
+{
+"answer": "Mary Poppins",
+"value": 5318,
+"source": "Mary_Poppins_(musical)"
+},
+{
+"answer": "Annie Get Your Gun",
+"value": 7021,
+"source": "Annie_Get_Your_Gun_(musical)"
+},
+{
+"answer": "Hell's Kitchen",
+"value": 10732,
+"source": "Hell's_Kitchen_(musical)"
+},
+{
+"answer": "Rock of Ages",
+"value": 9374,
+"source": "Rock_of_Ages_(musical)"
+},
+{
+"answer": "How to Succeed in Business Without Really Trying",
+"value": 8556,
+"source": "How_to_Succeed_in_Business_Without_Really_Trying_(musical)"
+},
+{
+"answer": "Follies",
+"value": 6390,
+"source": "Follies"
+},
+{
+"answer": "The 25th Annual Putnam County Spelling Bee",
+"value": 14684,
+"source": "The_25th_Annual_Putnam_County_Spelling_Bee"
+},
+{
+"answer": "American Idiot",
+"value": 8231,
+"source": "American_Idiot_(musical)"
+},
+{
+"answer": "Urinetown",
+"value": 12542,
+"source": "Urinetown"
+},
+{
+"answer": "42nd Street",
+"value": 5886,
+"source": "42nd_Street_(musical)"
+},
+{
+"answer": "The Little Mermaid",
+"value": 4469,
+"source": "The_Little_Mermaid_(musical)"
+},
+{
+"answer": "Falsettos",
+"value": 10802,
+"source": "Falsettos"
+},
+{
+"answer": "Something Rotten!",
+"value": 14754,
+"source": "Something_Rotten!"
+},
+{
+"answer": "Back to the Future",
+"value": 4308,
+"source": "Back_to_the_Future:_The_Musical"
+},
+{
+"answer": "Seussical",
+"value": 8076,
+"source": "Seussical"
+},
+{
+"answer": "Fun Home",
+"value": 6232,
+"source": "Fun_Home_(musical)"
+},
+{
+"answer": "Operation Mincemeat",
+"value": 27252,
+"source": "Operation_Mincemeat_(musical)"
+},
+{
+"answer": "Maybe Happy Ending",
+"value": 25536,
+"source": "Maybe_Happy_Ending"
+},
+{
+"answer": "Show Boat",
+"value": 7826,
+"source": "Show_Boat"
+},
+{
+"answer": "Kimberly Akimbo",
+"value": 6595,
+"source": "Kimberly_Akimbo_(musical)"
+},
+{
+"answer": "The Color Purple",
+"value": 5103,
+"source": "The_Color_Purple_(musical)"
+},
+{
+"answer": "La Cage aux Folles",
+"value": 8005,
+"source": "La_Cage_aux_Folles_(musical)"
+},
+{
+"answer": "Natasha, Pierre & the Great Comet of 1812",
+"value": 12824,
+"source": "Natasha,_Pierre_&_The_Great_Comet_of_1812"
+},
+{
+"answer": "The Pajama Game",
+"value": 4666,
+"source": "The_Pajama_Game"
+},
+{
+"answer": "Jekyll & Hyde",
+"value": 8887,
+"source": "Jekyll_&_Hyde_(musical)"
+},
+{
+"answer": "The Great Gatsby",
+"value": 17341,
+"source": "The_Great_Gatsby_(musical)"
+},
+{
+"answer": "The Addams Family",
+"value": 9856,
+"source": "The_Addams_Family_(musical)"
+},
+{
+"answer": "Passion",
+"value": 4082,
+"source": "Passion_(musical)"
+},
+{
+"answer": "Amazing Grace",
+"value": 31541,
+"source": "Amazing_Grace"
+},
+{
+"answer": "Just in Time",
+"value": 23281,
+"source": "Just_in_Time_(musical)"
+},
+{
+"answer": "Parade",
+"value": 7862,
+"source": "Parade_(musical)"
+},
+{
+"answer": "Tommy",
+"value": 6872,
+"source": "The_Who's_Tommy"
+},
+{
+"answer": "Be More Chill",
+"value": 11220,
+"source": "Be_More_Chill_(musical)"
+},
+{
+"answer": "Thoroughly Modern Millie",
+"value": 4952,
+"source": "Thoroughly_Modern_Millie_(musical)"
+},
+{
+"answer": "Nine",
+"value": 5174,
+"source": "Nine_(musical)"
+},
+{
+"answer": "Spider-Man: Turn Off the Dark",
+"value": 8842,
+"source": "Spider-Man:_Turn_Off_the_Dark"
+},
+{
+"answer": "Ring of Fire",
+"value": 43281,
+"source": "Ring_of_Fire"
+},
+{
+"answer": "The Drowsy Chaperone",
+"value": 6172,
+"source": "The_Drowsy_Chaperone"
+},
+{
+"answer": "Titanic",
+"value": 4224,
+"source": "Titanic_(musical)"
+},
+{
+"answer": "Tarzan",
+"value": 2210,
+"source": "Tarzan_(musical)"
+},
+{
+"answer": "Death Becomes Her",
+"value": 11258,
+"source": "Death_Becomes_Her_(musical)"
+},
+{
+"answer": "The Secret Garden",
+"value": 4391,
+"source": "The_Secret_Garden_(musical)"
+},
+{
+"answer": "Crazy for You",
+"value": 4367,
+"source": "Crazy_for_You_(musical)"
+},
+{
+"answer": "The Band's Visit",
+"value": 3183,
+"source": "The_Band's_Visit_(musical)"
+},
+{
+"answer": "The Light in the Piazza",
+"value": 4763,
+"source": "The_Light_in_the_Piazza_(musical)"
+},
+{
+"answer": "A Gentleman's Guide to Love and Murder",
+"value": 5882,
+"source": "A_Gentleman's_Guide_to_Love_and_Murder"
+},
+{
+"answer": "City of Angels",
+"value": 3990,
+"source": "City_of_Angels_(musical)"
+},
+{
+"answer": "Some Like It Hot",
+"value": 3063,
+"source": "Some_Like_It_Hot_(musical)"
+},
+{
+"answer": "Kiss of the Spider Woman",
+"value": 3921,
+"source": "Kiss_of_the_Spider_Woman_(musical)"
+},
+{
+"answer": "Sister Act",
+"value": 4542,
+"source": "Sister_Act_(musical)"
+},
+{
+"answer": "Footloose",
+"value": 3832,
+"source": "Footloose_(musical)"
+},
+{
+"answer": "Charlie and the Chocolate Factory",
+"value": 5708,
+"source": "Charlie_and_the_Chocolate_Factory_(musical)"
+},
+{
+"answer": "Once on This Island",
+"value": 5559,
+"source": "Once_on_This_Island"
+},
+{
+"answer": "Catch Me If You Can",
+"value": 4362,
+"source": "Catch_Me_If_You_Can_(musical)"
+},
+{
+"answer": "Good Vibrations",
+"value": 16552,
+"source": "Good_Vibrations"
+},
+{
+"answer": "The Last Five Years",
+"value": 9711,
+"source": "The_Last_Five_Years"
+},
+{
+"answer": "Buena Vista Social Club",
+"value": 8755,
+"source": "Buena_Vista_Social_Club_(musical)"
+},
+{
+"answer": "Suffs",
+"value": 7354,
+"source": "Suffs"
+},
+{
+"answer": "The Notebook",
+"value": 6634,
+"source": "The_Notebook_(musical)"
+},
+{
+"answer": "A Strange Loop",
+"value": 6051,
+"source": "A_Strange_Loop"
+},
+{
+"answer": "The Mystery of Edwin Drood",
+"value": 3013,
+"source": "The_Mystery_of_Edwin_Drood_(musical)"
+},
+{
+"answer": "Bright Star",
+"value": 4483,
+"source": "Bright_Star_(musical)"
+},
+{
+"answer": "The Prom",
+"value": 5014,
+"source": "The_Prom_(musical)"
+},
+{
+"answer": "Bring It On: The Musical",
+"value": 4306,
+"source": "Bring_It_On:_The_Musical"
+},
+{
+"answer": "A Bronx Tale",
+"value": 4595,
+"source": "A_Bronx_Tale_(play)"
+},
+{
+"answer": "Me and My Girl",
+"value": 2940,
+"source": "Me_and_My_Girl"
+},
+{
+"answer": "Curtains",
+"value": 3519,
+"source": "Curtains_(musical)"
+},
+{
+"answer": "Priscilla, Queen of the Desert",
+"value": 3817,
+"source": "Priscilla,_Queen_of_the_Desert_(musical)"
+},
+{
+"answer": "Young Frankenstein",
+"value": 3414,
+"source": "Young_Frankenstein_(musical)"
+},
+{
+"answer": "The Full Monty",
+"value": 3094,
+"source": "The_Full_Monty_(musical)"
+},
+{
+"answer": "Ain't Misbehavin'",
+"value": 2502,
+"source": "Ain't_Misbehavin'_(musical)"
+},
+{
+"answer": "Beautiful: The Carole King Musical",
+"value": 3799,
+"source": "Beautiful:_The_Carole_King_Musical"
+},
+{
+"answer": "The Rocky Horror Show",
+"value": 54800,
+"source": "The_Rocky_Horror_Show"
+},
+{
+"answer": "Water for Elephants",
+"value": 4980,
+"source": "Water_for_Elephants_(musical)"
+},
+{
+"answer": "The Scarlet Pimpernel",
+"value": 2710,
+"source": "The_Scarlet_Pimpernel_(musical)"
+},
+{
+"answer": "Memphis",
+"value": 1826,
+"source": "Memphis_(musical)"
+},
+{
+"answer": "Boop! The Musical",
+"value": 5857,
+"source": "Boop!_The_Musical"
+},
+{
+"answer": "The Lightning Thief",
+"value": 4006,
+"source": "The_Lightning_Thief_(musical)"
+},
+{
+"answer": "Porgy and Bess",
+"value": 17471,
+"source": "Porgy_and_Bess"
+},
+{
+"answer": "MJ",
+"value": 1801,
+"source": "MJ"
+},
+{
+"answer": "Shucked",
+"value": 4197,
+"source": "Shucked"
+},
+{
+"answer": "Dirty Rotten Scoundrels",
+"value": 2628,
+"source": "Dirty_Rotten_Scoundrels_(musical)"
+},
+{
+"answer": "Big River",
+"value": 2027,
+"source": "Big_River_(musical)"
+},
+{
+"answer": "Candide",
+"value": 19611,
+"source": "Candide"
+},
+{
+"answer": "The Pirates of Penzance",
+"value": 33396,
+"source": "The_Pirates_of_Penzance"
+},
+{
+"answer": "Grand Hotel",
+"value": 1984,
+"source": "Grand_Hotel_(musical)"
+},
+{
+"answer": "Xanadu",
+"value": 2470,
+"source": "Xanadu_(musical)"
+},
+{
+"answer": "Pretty Woman",
+"value": 3042,
+"source": "Pretty_Woman_(musical)"
+},
+{
+"answer": "The Bridges of Madison County",
+"value": 2653,
+"source": "The_Bridges_of_Madison_County_(musical)"
+},
+{
+"answer": "Mrs. Doubtfire",
+"value": 3138,
+"source": "Mrs._Doubtfire_(musical)"
+},
+{
+"answer": "13",
+"value": 8992,
+"source": "13_(musical)"
+},
+{
+"answer": "Finding Neverland",
+"value": 4785,
+"source": "Finding_Neverland_(musical)"
+},
+{
+"answer": "Grey Gardens",
+"value": 2008,
+"source": "Grey_Gardens_(musical)"
+},
+{
+"answer": "Bad Cinderella",
+"value": 4378,
+"source": "Cinderella_(Lloyd_Webber_musical)"
+},
+{
+"answer": "Once Upon a One More Time",
+"value": 3138,
+"source": "Once_Upon_a_One_More_Time"
+},
+{
+"answer": "Girl from the North Country",
+"value": 2916,
+"source": "Girl_from_the_North_Country_(musical)"
+},
+{
+"answer": "Tina",
+"value": 1340,
+"source": "Tina_(musical)"
+},
+{
+"answer": "If/Then",
+"value": 2155,
+"source": "If/Then"
+},
+{
+"answer": "Big Fish",
+"value": 4430,
+"source": "Big_Fish_(musical)"
+},
+{
+"answer": "Diana",
+"value": 2672,
+"source": "Diana_(musical)"
+},
+{
+"answer": "Million Dollar Quartet",
+"value": 1929,
+"source": "Million_Dollar_Quartet_(musical)"
+},
+{
+"answer": "Groundhog Day",
+"value": 2171,
+"source": "Groundhog_Day_(musical)"
+},
+{
+"answer": "Movin' Out",
+"value": 1691,
+"source": "Movin'_Out_(musical)"
+},
+{
+"answer": "Dirty Dancing",
+"value": 54334,
+"source": "Dirty_Dancing"
+},
+{
+"answer": "Floyd Collins",
+"value": 3292,
+"source": "Floyd_Collins_(musical)"
+},
+{
+"answer": "Dracula, the Musical",
+"value": 3546,
+"source": "Count_Dracula_in_popular_culture"
+},
+{
+"answer": "Wonderland",
+"value": 3500,
+"source": "Wonderland_(musical)"
+},
+{
+"answer": "Illinoise",
+"value": 2590,
+"source": "Illinoise"
+},
+{
+"answer": "From Here to Eternity",
+"value": 30825,
+"source": "From_Here_to_Eternity"
+},
+{
+"answer": "9 to 5",
+"value": 5765,
+"source": "9_to_5_(musical)"
+},
+{
+"answer": "Bonnie & Clyde",
+"value": 3273,
+"source": "Bonnie_&_Clyde_(musical)"
+},
+{
+"answer": "The Will Rogers Follies",
+"value": 1228,
+"source": "The_Will_Rogers_Follies"
+},
+{
+"answer": "Bat Out of Hell",
+"value": 2795,
+"source": "Bat_Out_of_Hell:_The_Musical"
+},
+{
+"answer": "Flashdance",
+"value": 28757,
+"source": "Flashdance"
+},
+{
+"answer": "American Psycho",
+"value": 3198,
+"source": "American_Psycho_(musical)"
+},
+{
+"answer": "The Queen of Versailles",
+"value": 2670,
+"source": "The_Queen_of_Versailles_(musical)"
+},
+{
+"answer": "Here Lies Love",
+"value": 1949,
+"source": "Here_Lies_Love_(musical)"
+},
+{
+"answer": "You're a Good Man, Charlie Brown",
+"value": 9597,
+"source": "You're_a_Good_Man,_Charlie_Brown"
+},
+{
+"answer": "Once Upon a Mattress",
+"value": 8311,
+"source": "Once_Upon_a_Mattress"
+},
+{
+"answer": "Tootsie",
+"value": 1742,
+"source": "Tootsie_(musical)"
+},
+{
+"answer": "Sweet Charity",
+"value": 8896,
+"source": "Sweet_Charity"
+},
+{
+"answer": "Fosse",
+"value": 1190,
+"source": "Fosse_(musical)"
+},
+{
+"answer": "Purlie",
+"value": 1008,
+"source": "Purlie"
+},
+{
+"answer": "Contact",
+"value": 1183,
+"source": "Contact_(musical)"
+},
+{
+"answer": "Harmony",
+"value": 1852,
+"source": "Harmony_(musical)"
+},
+{
+"answer": "Ain't Too Proud",
+"value": 1620,
+"source": "Ain't_Too_Proud"
+},
+{
+"answer": "Baby It's You!",
+"value": 4459,
+"source": "Baby_It's_You"
+},
+{
+"answer": "An American in Paris",
+"value": 1400,
+"source": "An_American_in_Paris_(musical)"
+},
+{
+"answer": "Amelie",
+"value": 2730,
+"source": "Amélie_(musical)"
+},
+{
+"answer": "Dead Outlaw",
+"value": 2118,
+"source": "Dead_Outlaw"
+},
+{
+"answer": "The Boy from Oz",
+"value": 3317,
+"source": "The_Boy_from_Oz"
+},
+{
+"answer": "Tuck Everlasting",
+"value": 2507,
+"source": "Tuck_Everlasting_(musical)"
+},
+{
+"answer": "Shuffle Along",
+"value": 1340,
+"source": "Shuffle_Along"
+},
+{
+"answer": "Nice Work If You Can Get It",
+"value": 1228,
+"source": "Nice_Work_If_You_Can_Get_It_(musical)"
+},
+{
+"answer": "She Loves Me",
+"value": 6285,
+"source": "She_Loves_Me"
+},
+{
+"answer": "Elf",
+"value": 1763,
+"source": "Elf_(musical)"
+},
+{
+"answer": "Bandstand",
+"value": 1281,
+"source": "Bandstand_(musical)"
+},
+{
+"answer": "The Fantasticks",
+"value": 10818,
+"source": "The_Fantasticks"
+},
+{
+"answer": "Mame",
+"value": 6230,
+"source": "Mame_(musical)"
+},
+{
+"answer": "Caroline, or Change",
+"value": 2474,
+"source": "Caroline,_or_Change"
+},
+{
+"answer": "1776",
+"value": 6483,
+"source": "1776_(musical)"
+},
+{
+"answer": "The Last Ship",
+"value": 4157,
+"source": "The_Last_Ship_(musical)"
+},
+{
+"answer": "The Wild Party",
+"value": 2421,
+"source": "The_Wild_Party_(Lippa_musical)"
+},
+{
+"answer": "Two Strangers (Carry a Cake Across New York)",
+"value": 12463,
+"source": "Two_Strangers_(Carry_a_Cake_Across_New_York)"
+},
+{
+"answer": "New York, New York",
+"value": 1373,
+"source": "New_York,_New_York_(musical)"
+},
+{
+"answer": "Riverdance",
+"value": 9828,
+"source": "Riverdance"
+},
+{
+"answer": "Blood Brothers",
+"value": 8690,
+"source": "Blood_Brothers_(musical)"
+},
+{
+"answer": "Hedwig and the Angry Inch",
+"value": 10190,
+"source": "Hedwig_and_the_Angry_Inch_(musical)"
+},
+{
+"answer": "On Your Feet!",
+"value": 1130,
+"source": "On_Your_Feet!"
+},
+{
+"answer": "Bombay Dreams",
+"value": 1729,
+"source": "Bombay_Dreams"
+},
+{
+"answer": "Smash",
+"value": 1552,
+"source": "Smash_(musical)"
+},
+{
+"answer": "Head Over Heels",
+"value": 2070,
+"source": "Head_over_Heels_(musical)"
+},
+{
+"answer": "Aspects of Love",
+"value": 1762,
+"source": "Aspects_of_Love"
+},
+{
+"answer": "Tammy Faye",
+"value": 1417,
+"source": "Tammy_Faye_(musical)"
+},
+{
+"answer": "King Kong",
+"value": 1180,
+"source": "King_Kong_(2013_musical)"
+},
+{
+"answer": "Fela!",
+"value": 933,
+"source": "Fela!"
+},
+{
+"answer": "Chitty Chitty Bang Bang",
+"value": 2504,
+"source": "Chitty_Chitty_Bang_Bang_(musical)"
+},
+{
+"answer": "All Shook Up",
+"value": 2468,
+"source": "All_Shook_Up_(musical)"
+},
+{
+"answer": "Rocky",
+"value": 1762,
+"source": "Rocky_the_Musical"
+},
+{
+"answer": "Lempicka",
+"value": 1304,
+"source": "Lempicka_(musical)"
+},
+{
+"answer": "Sophisticated Ladies",
+"value": 543,
+"source": "Sophisticated_Ladies"
+},
+{
+"answer": "Swept Away",
+"value": 1372,
+"source": "Swept_Away_(musical)"
+},
+{
+"answer": "The Visit",
+"value": 3414,
+"source": "The_Visit_(play)"
+},
+{
+"answer": "Wonderful Town",
+"value": 2139,
+"source": "Wonderful_Town"
+},
+{
+"answer": "Taboo",
+"value": 2082,
+"source": "Taboo_(musical)"
+},
+{
+"answer": "The Cher Show",
+"value": 1773,
+"source": "The_Cher_Show_(musical)"
+},
+{
+"answer": "The Pirate Queen",
+"value": 1518,
+"source": "The_Pirate_Queen"
+},
+{
+"answer": "Redwood",
+"value": 1273,
+"source": "Redwood_(musical)"
+},
+{
+"answer": "Pal Joey",
+"value": 3369,
+"source": "Pal_Joey_(musical)"
+},
+{
+"answer": "Summer: The Donna Summer Musical",
+"value": 984,
+"source": "Summer:_The_Donna_Summer_Musical"
+},
+{
+"answer": "The Wedding Singer",
+"value": 2121,
+"source": "The_Wedding_Singer_(musical)"
+},
+{
+"answer": "Lestat",
+"value": 1967,
+"source": "Lestat_(musical)"
+},
+{
+"answer": "We Will Rock You",
+"value": 7682,
+"source": "We_Will_Rock_You_(musical)"
+},
+{
+"answer": "On the Town",
+"value": 2959,
+"source": "On_the_Town_(musical)"
+},
+{
+"answer": "Promises, Promises",
+"value": 3557,
+"source": "Promises,_Promises_(musical)"
+},
+{
+"answer": "Saturday Night Fever",
+"value": 1554,
+"source": "Saturday_Night_Fever_(musical)"
+},
+{
+"answer": "Ghost",
+"value": 2154,
+"source": "Ghost_(musical)"
+},
+{
+"answer": "Carrie",
+"value": 6054,
+"source": "Carrie_(musical)"
+},
+{
+"answer": "Flower Drum Song",
+"value": 2955,
+"source": "Flower_Drum_Song"
+},
+{
+"answer": "Bells Are Ringing",
+"value": 1456,
+"source": "Bells_Are_Ringing_(musical)"
+},
+{
+"answer": "The Woman in White",
+"value": 1162,
+"source": "The_Woman_in_White_(musical)"
+},
+{
+"answer": "Mr. Saturday Night",
+"value": 840,
+"source": "Mr._Saturday_Night_(musical)"
+},
+{
+"answer": "Barnum",
+"value": 3418,
+"source": "Barnum_(musical)"
+},
+{
+"answer": "The Heart of Rock and Roll",
+"value": 922,
+"source": "The_Heart_of_Rock_and_Roll_(musical)"
+},
+{
+"answer": "Paradise Square",
+"value": 779,
+"source": "Paradise_Square_(musical)"
+},
+{
+"answer": "How to Dance in Ohio",
+"value": 804,
+"source": "How_to_Dance_in_Ohio_(musical)"
+},
+{
+"answer": "War Paint",
+"value": 1214,
+"source": "War_Paint_(musical)"
+},
+{
+"answer": "Cry-Baby",
+"value": 1667,
+"source": "Cry-Baby_(musical)"
+},
+{
+"answer": "Finian's Rainbow",
+"value": 2260,
+"source": "Finian's_Rainbow"
+},
+{
+"answer": "High Society",
+"value": 4046,
+"source": "High_Society_(musical)"
+},
+{
+"answer": "Song and Dance",
+"value": 1046,
+"source": "Song_and_Dance"
+},
+{
+"answer": "By Jeeves",
+"value": 988,
+"source": "By_Jeeves"
+},
+{
+"answer": "A Year with Frog and Toad",
+"value": 1268,
+"source": "A_Year_with_Frog_and_Toad"
+},
+{
+"answer": "Jane Eyre",
+"value": 1214,
+"source": "Jane_Eyre_(musical)"
+},
+{
+"answer": "Escape to Margaritaville",
+"value": 1123,
+"source": "Escape_to_Margaritaville"
+},
+{
+"answer": "The Devil Wears Prada",
+"value": 4615,
+"source": "The_Devil_Wears_Prada_(musical)"
+},
+{
+"answer": "Notre-Dame de Paris",
+"value": 4339,
+"source": "Notre-Dame_de_Paris_(musical)"
+},
+{
+"answer": "Stop the World – I Want to Get Off",
+"value": 2094,
+"source": "Stop_the_World_–_I_Want_to_Get_Off"
+},
+{
+"answer": "Babes in Arms",
+"value": 1858,
+"source": "Babes_in_Arms"
+},
+{
+"answer": "The Scottsboro Boys",
+"value": 1405,
+"source": "The_Scottsboro_Boys_(musical)"
+},
+{
+"answer": "Paint Your Wagon",
+"value": 1887,
+"source": "Paint_Your_Wagon_(musical)"
+},
+{
+"answer": "The Most Happy Fella",
+"value": 1805,
+"source": "The_Most_Happy_Fella"
+},
+{
+"answer": "Pacific Overtures",
+"value": 2400,
+"source": "Pacific_Overtures"
+},
+{
+"answer": "Women on the Verge of a Nervous Breakdown",
+"value": 1288,
+"source": "Women_on_the_Verge_of_a_Nervous_Breakdown_(musical)"
+},
+{
+"answer": "[title of show]",
+"value": 1251,
+"source": "Title_of_show"
+},
+{
+"answer": "A Tale of Two Cities",
+"value": 781,
+"source": "A_Tale_of_Two_Cities_(musical)"
+},
+{
+"answer": "Hercules",
+"value": 4004,
+"source": "Hercules_(musical)"
+},
+{
+"answer": "Real Women Have Curves",
+"value": 664,
+"source": "Real_Women_Have_Curves_(musical)"
+},
+{
+"answer": "Everybody's Talking About Jamie",
+"value": 3463,
+"source": "Everybody's_Talking_About_Jamie"
+},
+{
+"answer": "The Unsinkable Molly Brown",
+"value": 1717,
+"source": "The_Unsinkable_Molly_Brown_(musical)"
+},
+{
+"answer": "A Wonderful World",
+"value": 343,
+"source": "A_Wonderful_World_(musical)"
+},
+{
+"answer": "Dance of the Vampires",
+"value": 3070,
+"source": "Dance_of_the_Vampires_(musical)"
+},
+{
+"answer": "Fiorello!",
+"value": 1582,
+"source": "Fiorello!"
+},
+{
+"answer": "Of Thee I Sing",
+"value": 1434,
+"source": "Of_Thee_I_Sing"
+},
+{
+"answer": "Rocktopia",
+"value": null,
+"source": null
+},
+{
+"answer": "Allegiance",
+"value": 1357,
+"source": "Allegiance_(musical)"
+},
+{
+"answer": "Doctor Zhivago",
+"value": 726,
+"source": "Doctor_Zhivago_(musical)"
+},
+{
+"answer": "Evil Dead: the Musical",
+"value": 2909,
+"source": "Evil_Dead_The_Musical"
+},
+{
+"answer": "Sweet Smell of Success",
+"value": 870,
+"source": "Sweet_Smell_of_Success_(musical)"
+},
+{
+"answer": "Carnival!",
+"value": 1483,
+"source": "Carnival!"
+},
+{
+"answer": "Singin' in the Rain",
+"value": 1963,
+"source": "Singin'_in_the_Rain_(musical)"
+},
+{
+"answer": "Applause",
+"value": 1709,
+"source": "Applause_(musical)"
+},
+{
+"answer": "Disaster!",
+"value": 1255,
+"source": "Disaster!_(musical)"
+},
+{
+"answer": "On a Clear Day You Can See Forever",
+"value": 1426,
+"source": "On_a_Clear_Day_You_Can_See_Forever"
+},
+{
+"answer": "110 in the Shade",
+"value": 1410,
+"source": "110_in_the_Shade"
+},
+{
+"answer": "Bullets Over Broadway",
+"value": 1142,
+"source": "Bullets_Over_Broadway_(musical)"
+},
+{
+"answer": "Elisabeth",
+"value": 2368,
+"source": "Elisabeth_(musical)"
+},
+{
+"answer": "Motown: The Musical",
+"value": 1034,
+"source": "Motown:_The_Musical"
+},
+{
+"answer": "Fame",
+"value": 2882,
+"source": "Fame_(musical)"
+},
+{
+"answer": "The Bodyguard",
+"value": 2720,
+"source": "The_Bodyguard_(musical)"
+},
+{
+"answer": "Hands on a Hardbody",
+"value": 980,
+"source": "Hands_on_a_Hardbody_(musical)"
+},
+{
+"answer": "James Joyce's The Dead",
+"value": 517,
+"source": "James_Joyce's_The_Dead"
+},
+{
+"answer": "Flying Over Sunset",
+"value": 431,
+"source": "Flying_Over_Sunset"
+},
+{
+"answer": "In My Life",
+"value": 727,
+"source": "In_My_Life_(musical)"
+},
+{
+"answer": "Marie Christine",
+"value": 432,
+"source": "Marie_Christine"
+},
+{
+"answer": "Holiday Inn",
+"value": 1067,
+"source": "Holiday_Inn_(musical)"
+},
+{
+"answer": "Li'l Abner",
+"value": 1136,
+"source": "Li'l_Abner_(musical)"
+},
+{
+"answer": "A Catered Affair",
+"value": 738,
+"source": "A_Catered_Affair"
+},
+{
+"answer": "Victor/Victoria",
+"value": 1551,
+"source": "Victor/Victoria_(musical)"
+},
+{
+"answer": "Swing!",
+"value": 346,
+"source": "Swing!"
+},
+{
+"answer": "Brooklyn",
+"value": 557,
+"source": "Brooklyn_(musical)"
+},
+{
+"answer": "They're Playing Our Song",
+"value": 1347,
+"source": "They're_Playing_Our_Song"
+},
+{
+"answer": "First Date",
+"value": 849,
+"source": "First_Date_(musical)"
+},
+{
+"answer": "Amour",
+"value": 356,
+"source": "Amour_(musical)"
+},
+{
+"answer": "The Lord of the Rings",
+"value": 2084,
+"source": "The_Lord_of_the_Rings_(musical)"
+},
+{
+"answer": "Side Show",
+"value": 1529,
+"source": "Side_Show_(musical)"
+},
+{
+"answer": "On the Twentieth Century",
+"value": 1257,
+"source": "On_the_Twentieth_Century"
+},
+{
+"answer": "High Fidelity",
+"value": 619,
+"source": "High_Fidelity_(musical)"
+},
+{
+"answer": "Gettin' the Band Back Together",
+"value": 184,
+"source": "Gettin'_the_Band_Back_Together"
+},
+{
+"answer": "Nunsense",
+"value": 1569,
+"source": "Nunsense"
+},
+{
+"answer": "It Shoulda Been You",
+"value": 844,
+"source": "It_Shoulda_Been_You"
+},
+{
+"answer": "Chaplin",
+"value": 728,
+"source": "Chaplin_(2006_musical)"
+},
+{
+"answer": "Lennon",
+"value": 370,
+"source": "Lennon_(musical)"
+},
+{
+"answer": "The Curious Case of Benjamin Button",
+"value": 1909,
+"source": "The_Curious_Case_of_Benjamin_Button_(musical)"
+},
+{
+"answer": "Lysistrata Jones",
+"value": 718,
+"source": "Lysistrata_Jones"
+},
+{
+"answer": "A Class Act",
+"value": 241,
+"source": "A_Class_Act"
+},
+{
+"answer": "Leap of Faith",
+"value": 687,
+"source": "Leap_of_Faith_(musical)"
+},
+{
+"answer": "Thou Shalt Not",
+"value": 236,
+"source": "Thou_Shalt_Not_(musical)"
+},
+{
+"answer": "Honeymoon in Vegas",
+"value": 750,
+"source": "Honeymoon_in_Vegas_(musical)"
+},
+{
+"answer": "Reefer Madness",
+"value": 1535,
+"source": "Reefer_Madness_(musical)"
+},
+{
+"answer": "Zorba",
+"value": 1075,
+"source": "Zorba_(musical)"
+},
+{
+"answer": "Seesaw",
+"value": 1080,
+"source": "Seesaw_(musical)"
+},
+{
+"answer": "Never Gonna Dance",
+"value": 157,
+"source": "Never_Gonna_Dance"
+},
+{
+"answer": "The Times They Are A-Changin'",
+"value": 293,
+"source": "The_Times_They_Are_a-Changin'_(musical)"
+},
+{
+"answer": "The Apple Tree",
+"value": 950,
+"source": "The_Apple_Tree"
+},
+{
+"answer": "Rags",
+"value": 1161,
+"source": "Rags_(musical)"
+},
+{
+"answer": "Starmania",
+"value": 1448,
+"source": "Starmania_(musical)"
+},
+{
+"answer": "Hot Feet",
+"value": 204,
+"source": "Hot_Feet"
+},
+{
+"answer": "Come Fly Away",
+"value": 315,
+"source": "Come_Fly_Away"
+},
+{
+"answer": "LoveMusik",
+"value": 242,
+"source": "LoveMusik"
+},
+{
+"answer": "Holler If Ya Hear Me",
+"value": 551,
+"source": "Holler_If_Ya_Hear_Me_(musical)"
+},
+{
+"answer": "Smile",
+"value": 1094,
+"source": "Smile_(musical)"
+},
+{
+"answer": "After Midnight",
+"value": 435,
+"source": "After_Midnight_(musical)"
+},
+{
+"answer": "Rebecca",
+"value": 1370,
+"source": "Rebecca_(musical)"
+},
+{
+"answer": "State Fair",
+"value": 1120,
+"source": "State_Fair_(musical)"
+},
+{
+"answer": "The Rink",
+"value": 997,
+"source": "The_Rink_(musical)"
+},
+{
+"answer": "Sugar Babies",
+"value": 941,
+"source": "Sugar_Babies_(musical)"
+},
+{
+"answer": "Scandalous",
+"value": 281,
+"source": "Scandalous:_The_Life_and_Trials_of_Aimee_Semple_McPherson"
+},
+{
+"answer": "Shenandoah",
+"value": 868,
+"source": "Shenandoah_(musical)"
+},
+{
+"answer": "Bat Boy",
+"value": 1213,
+"source": "Bat_boy"
+},
+{
+"answer": "Two Gentlemen of Verona",
+"value": 802,
+"source": "Two_Gentlemen_of_Verona_(musical)"
+},
+{
+"answer": "A Night with Janis Joplin",
+"value": 287,
+"source": "A_Night_with_Janis_Joplin"
+},
+{
+"answer": "The People in the Picture",
+"value": 156,
+"source": "The_People_in_the_Picture"
+},
+{
+"answer": "I Love You, You're Perfect, Now Change",
+"value": 1179,
+"source": "I_Love_You,_You're_Perfect,_Now_Change"
+},
+{
+"answer": "Five Guys Named Moe",
+"value": 982,
+"source": "Five_Guys_Named_Moe"
+},
+{
+"answer": "I Do! I Do!",
+"value": 728,
+"source": "I_Do!_I_Do!"
+},
+{
+"answer": "Bring in 'da Noise, Bring in 'da Funk",
+"value": 1007,
+"source": "Bring_in_'da_Noise,_Bring_in_'da_Funk"
+},
+{
+"answer": "In Transit",
+"value": 338,
+"source": "In_Transit_(musical)"
+},
+{
+"answer": "Soul Doctor",
+"value": 217,
+"source": "Soul_Doctor"
+},
+{
+"answer": "The Toxic Avenger",
+"value": 1134,
+"source": "The_Toxic_Avenger_(musical)"
+},
+{
+"answer": "Jelly's Last Jam",
+"value": 889,
+"source": "Jelly's_Last_Jam"
+},
+{
+"answer": "Big",
+"value": 917,
+"source": "Big_(musical)"
+},
+{
+"answer": "Baby",
+"value": 791,
+"source": "Baby_(musical)"
+},
+{
+"answer": "Prince of Broadway",
+"value": 251,
+"source": "Prince_of_Broadway"
+},
+{
+"answer": "Raisin",
+"value": 623,
+"source": "Raisin_(musical)"
+},
+{
+"answer": "The Tap Dance Kid",
+"value": 727,
+"source": "The_Tap_Dance_Kid"
+},
+{
+"answer": "Woman of the Year",
+"value": 692,
+"source": "Woman_of_the_Year_(musical)"
+},
+{
+"answer": "Steel Pier",
+"value": 814,
+"source": "Steel_Pier_(musical)"
+},
+{
+"answer": "Standing at the Sky's Edge",
+"value": 1111,
+"source": "Standing_at_the_Sky's_Edge_(musical)"
+},
+{
+"answer": "The Life",
+"value": 795,
+"source": "The_Life_(musical)"
+},
+{
+"answer": "Half a Sixpence",
+"value": 321,
+"source": "Half_a_Sixpence_(2016_musical)"
+},
+{
+"answer": "Why Am I So Single?",
+"value": 1062,
+"source": "Why_Am_I_So_Single?"
+},
+{
+"answer": "Daddy Long Legs",
+"value": 1091,
+"source": "Daddy_Long_Legs_(musical)"
+},
+{
+"answer": "The Civil War",
+"value": 685,
+"source": "The_Civil_War_(musical)"
+},
+{
+"answer": "Forever Plaid",
+"value": 673,
+"source": "Forever_Plaid"
+},
+{
+"answer": "Starmites",
+"value": 352,
+"source": "Starmites"
+},
+{
+"answer": "A Grand Night for Singing",
+"value": 360,
+"source": "A_Grand_Night_for_Singing"
+},
+{
+"answer": "Altar Boyz",
+"value": 627,
+"source": "Altar_Boyz"
+},
+{
+"answer": "Anne of Green Gables",
+"value": 877,
+"source": "Anne_of_Green_Gables:_The_Musical"
+},
+{
+"answer": "Made in Dagenham",
+"value": 778,
+"source": "Made_in_Dagenham_(musical)"
+},
+{
+"answer": "Stomp",
+"value": 331,
+"source": "Stomp"
+},
+{
+"answer": "Triumph of Love",
+"value": 258,
+"source": "Triumph_of_Love_(musical)"
+},
+{
+"answer": "Bend It Like Beckham",
+"value": 590,
+"source": "Bend_It_Like_Beckham:_The_Musical"
+},
+{
+"answer": "Mozart!",
+"value": 467,
+"source": "Mozart!"
+},
+{
+"answer": "Betty Blue Eyes",
+"value": 609,
+"source": "Betty_Blue_Eyes"
+},
+{
+"answer": "It Ain't Nothin' but the Blues",
+"value": 95,
+"source": "It_Ain't_Nothin'_but_the_Blues"
+}
+]
+}

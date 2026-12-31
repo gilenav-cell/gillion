@@ -1,0 +1,321 @@
+{
+"question": "Name a US national park",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Yellowstone",
+"value": 65084,
+"source": "Yellowstone_National_Park"
+},
+{
+"answer": "Grand Canyon",
+"value": 46179,
+"source": "Grand_Canyon"
+},
+{
+"answer": "Yosemite",
+"value": 35542,
+"source": "Yosemite_National_Park"
+},
+{
+"answer": "Denali",
+"value": 69541,
+"source": "Denali"
+},
+{
+"answer": "Acadia",
+"value": 26571,
+"source": "Acadia"
+},
+{
+"answer": "Great Smoky Mountains",
+"value": 19527,
+"source": "Great_Smoky_Mountains"
+},
+{
+"answer": "Glacier",
+"value": 19415,
+"source": "Glacier"
+},
+{
+"answer": "Zion",
+"value": 18065,
+"source": "Zion"
+},
+{
+"answer": "Death Valley",
+"value": 44438,
+"source": "Death_Valley"
+},
+{
+"answer": "Mount Rainier",
+"value": 52792,
+"source": "Mount_Rainier"
+},
+{
+"answer": "Everglades",
+"value": 20552,
+"source": "Everglades"
+},
+{
+"answer": "Joshua Tree",
+"value": 19034,
+"source": "Joshua_Tree_National_Park"
+},
+{
+"answer": "Crater Lake",
+"value": 25127,
+"source": "Crater_Lake"
+},
+{
+"answer": "Grand Teton",
+"value": 15207,
+"source": "Grand_Teton_National_Park"
+},
+{
+"answer": "Sequoia",
+"value": 16314,
+"source": "Sequoia_National_Park"
+},
+{
+"answer": "Arches",
+"value": 10165,
+"source": "Arches_National_Park"
+},
+{
+"answer": "Badlands",
+"value": 16797,
+"source": "Badlands"
+},
+{
+"answer": "Mammoth Cave",
+"value": 20969,
+"source": "Mammoth_Cave_National_Park"
+},
+{
+"answer": "Olympic",
+"value": 10175,
+"source": "Olympic_National_Park"
+},
+{
+"answer": "Bryce Canyon",
+"value": 10456,
+"source": "Bryce_Canyon_National_Park"
+},
+{
+"answer": "Shenandoah",
+"value": 8161,
+"source": "Shenandoah_National_Park"
+},
+{
+"answer": "Channel Islands",
+"value": 42236,
+"source": "Channel_Islands"
+},
+{
+"answer": "Redwood",
+"value": 10706,
+"source": "Redwood_National_and_State_Parks"
+},
+{
+"answer": "Saguaro",
+"value": 20551,
+"source": "Saguaro"
+},
+{
+"answer": "Rocky Mountain",
+"value": 6285,
+"source": "Rocky_Mountain_National_Park"
+},
+{
+"answer": "Theodore Roosevelt",
+"value": 265682,
+"source": "Theodore_Roosevelt"
+},
+{
+"answer": "Big Bend",
+"value": 10015,
+"source": "Big_Bend_National_Park"
+},
+{
+"answer": "Mesa Verde",
+"value": 11267,
+"source": "Mesa_Verde_National_Park"
+},
+{
+"answer": "Carlsbad Caverns",
+"value": 7920,
+"source": "Carlsbad_Caverns_National_Park"
+},
+{
+"answer": "Gateway Arch",
+"value": 26509,
+"source": "Gateway_Arch"
+},
+{
+"answer": "American Samoa",
+"value": 60605,
+"source": "American_Samoa"
+},
+{
+"answer": "Petrified Forest",
+"value": 7123,
+"source": "Petrified_Forest_National_Park"
+},
+{
+"answer": "Dry Tortugas",
+"value": 10497,
+"source": "Dry_Tortugas_National_Park"
+},
+{
+"answer": "Great Sand Dunes",
+"value": 6358,
+"source": "Great_Sand_Dunes_National_Park_and_Preserve"
+},
+{
+"answer": "Great Basin",
+"value": 16420,
+"source": "Great_Basin"
+},
+{
+"answer": "Kings Canyon",
+"value": 6613,
+"source": "Kings_Canyon_National_Park"
+},
+{
+"answer": "Hawaii Volcanoes",
+"value": 4502,
+"source": "Hawaiʻi_Volcanoes_National_Park"
+},
+{
+"answer": "Capitol Reef",
+"value": 4480,
+"source": "Capitol_Reef_National_Park"
+},
+{
+"answer": "Canyonlands",
+"value": 4056,
+"source": "Canyonlands_National_Park"
+},
+{
+"answer": "Lassen Volcanic",
+"value": 6193,
+"source": "Lassen_Volcanic_National_Park"
+},
+{
+"answer": "Isle Royale",
+"value": 8849,
+"source": "Isle_Royale"
+},
+{
+"answer": "Virgin Islands",
+"value": 12058,
+"source": "Virgin_Islands"
+},
+{
+"answer": "Pinnacles",
+"value": 5308,
+"source": "Pinnacles_National_Park"
+},
+{
+"answer": "Hot Springs",
+"value": 3779,
+"source": "Hot_Springs_National_Park"
+},
+{
+"answer": "Haleakala",
+"value": 3303,
+"source": "Haleakalā_National_Park"
+},
+{
+"answer": "Indiana Dunes",
+"value": 6300,
+"source": "Indiana_Dunes_National_Park"
+},
+{
+"answer": "Katmai",
+"value": 5463,
+"source": "Katmai_National_Park_and_Preserve"
+},
+{
+"answer": "Cuyahoga Valley",
+"value": 6095,
+"source": "Cuyahoga_Valley_National_Park"
+},
+{
+"answer": "White Sands",
+"value": 8521,
+"source": "White_Sands_National_Park"
+},
+{
+"answer": "Congaree",
+"value": 4204,
+"source": "Congaree_National_Park"
+},
+{
+"answer": "Glacier Bay",
+"value": 3620,
+"source": "Glacier_Bay_National_Park_and_Preserve"
+},
+{
+"answer": "New River Gorge",
+"value": 5552,
+"source": "New_River_Gorge_National_Park_and_Preserve"
+},
+{
+"answer": "Black Canyon of the Gunnison",
+"value": 5224,
+"source": "Black_Canyon_of_the_Gunnison_National_Park"
+},
+{
+"answer": "Biscayne",
+"value": 3228,
+"source": "Biscayne_National_Park"
+},
+{
+"answer": "Kenai Fjords",
+"value": 2784,
+"source": "Kenai_Fjords_National_Park"
+},
+{
+"answer": "North Cascades",
+"value": 4496,
+"source": "North_Cascades_National_Park"
+},
+{
+"answer": "Wind Cave",
+"value": 4046,
+"source": "Wind_Cave_National_Park"
+},
+{
+"answer": "Voyageurs",
+"value": 3736,
+"source": "Voyageurs_National_Park"
+},
+{
+"answer": "Wrangell-St. Elias",
+"value": 4435,
+"source": "Wrangell–St._Elias_National_Park_and_Preserve"
+},
+{
+"answer": "Guadalupe Mountains",
+"value": 2842,
+"source": "Guadalupe_Mountains_National_Park"
+},
+{
+"answer": "Gates of the Arctic",
+"value": 3910,
+"source": "Gates_of_the_Arctic_National_Park_and_Preserve"
+},
+{
+"answer": "Lake Clark",
+"value": 2149,
+"source": "Lake_Clark_National_Park_and_Preserve"
+},
+{
+"answer": "Kobuk Valley",
+"value": 1697,
+"source": "Kobuk_Valley_National_Park"
+}
+]
+}

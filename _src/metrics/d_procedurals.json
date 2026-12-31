@@ -1,0 +1,1376 @@
+{
+"question": "Name a TV show about doctors, police or lawyers (a medical, cop or legal show)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Grey's Anatomy",
+"value": 225615,
+"source": "Grey's_Anatomy"
+},
+{
+"answer": "Law & Order: SVU",
+"value": 156299,
+"source": "Law_&_Order:_Special_Victims_Unit"
+},
+{
+"answer": "House",
+"value": 130714,
+"source": "House_(TV_series)"
+},
+{
+"answer": "Criminal Minds",
+"value": 136382,
+"source": "Criminal_Minds"
+},
+{
+"answer": "NCIS",
+"value": 134781,
+"source": "NCIS_(TV_series)"
+},
+{
+"answer": "Suits",
+"value": 134885,
+"source": "Suits_(American_TV_series)"
+},
+{
+"answer": "The Wire",
+"value": 172723,
+"source": "The_Wire"
+},
+{
+"answer": "ER",
+"value": 112868,
+"source": "ER_(TV_series)"
+},
+{
+"answer": "Better Call Saul",
+"value": 153685,
+"source": "Better_Call_Saul"
+},
+{
+"answer": "Law & Order",
+"value": 104385,
+"source": "Law_&_Order"
+},
+{
+"answer": "The Mentalist",
+"value": 210534,
+"source": "The_Mentalist"
+},
+{
+"answer": "The Good Doctor",
+"value": 86046,
+"source": "The_Good_Doctor_(American_TV_series)"
+},
+{
+"answer": "The Rookie",
+"value": 353627,
+"source": "The_Rookie"
+},
+{
+"answer": "Bones",
+"value": 87306,
+"source": "Bones_(TV_series)"
+},
+{
+"answer": "Brooklyn Nine-Nine",
+"value": 71662,
+"source": "Brooklyn_Nine-Nine"
+},
+{
+"answer": "Chicago P.D.",
+"value": 66492,
+"source": "Chicago_P.D._(TV_series)"
+},
+{
+"answer": "Blue Bloods",
+"value": 64251,
+"source": "Blue_Bloods"
+},
+{
+"answer": "Matlock",
+"value": 81222,
+"source": "Matlock_(2024_TV_series)"
+},
+{
+"answer": "Miami Vice",
+"value": 64724,
+"source": "Miami_Vice"
+},
+{
+"answer": "Chicago Med",
+"value": 53583,
+"source": "Chicago_Med"
+},
+{
+"answer": "Castle",
+"value": 61707,
+"source": "Castle_(TV_series)"
+},
+{
+"answer": "CSI",
+"value": 44887,
+"source": "CSI:_Crime_Scene_Investigation"
+},
+{
+"answer": "Columbo",
+"value": 62533,
+"source": "Columbo"
+},
+{
+"answer": "9-1-1",
+"value": 96873,
+"source": "9-1-1_(TV_series)"
+},
+{
+"answer": "True Detective",
+"value": 119230,
+"source": "True_Detective"
+},
+{
+"answer": "Hawaii Five-0",
+"value": 46538,
+"source": "Hawaii_Five-0_(2010_TV_series)"
+},
+{
+"answer": "The Pitt",
+"value": 269465,
+"source": "The_Pitt"
+},
+{
+"answer": "Fargo",
+"value": 123197,
+"source": "Fargo_(TV_series)"
+},
+{
+"answer": "Mindhunter",
+"value": 82452,
+"source": "Mindhunter_(TV_series)"
+},
+{
+"answer": "Dexter",
+"value": 105820,
+"source": "Dexter_(TV_series)"
+},
+{
+"answer": "S.W.A.T.",
+"value": 59706,
+"source": "S.W.A.T._(2017_TV_series)"
+},
+{
+"answer": "The Blacklist",
+"value": 113242,
+"source": "The_Blacklist"
+},
+{
+"answer": "High Potential",
+"value": 115523,
+"source": "High_Potential"
+},
+{
+"answer": "FBI",
+"value": 66859,
+"source": "FBI_(TV_series)"
+},
+{
+"answer": "Scrubs",
+"value": 33245,
+"source": "Scrubs_(2026_TV_series)"
+},
+{
+"answer": "Will Trent",
+"value": 86121,
+"source": "Will_Trent"
+},
+{
+"answer": "Broadchurch",
+"value": 62754,
+"source": "Broadchurch"
+},
+{
+"answer": "Monk",
+"value": 36121,
+"source": "Monk_(TV_series)"
+},
+{
+"answer": "Rizzoli & Isles",
+"value": 44445,
+"source": "Rizzoli_&_Isles"
+},
+{
+"answer": "M*A*S*H",
+"value": 82087,
+"source": "M*A*S*H_(TV_series)"
+},
+{
+"answer": "Mare of Easttown",
+"value": 68255,
+"source": "Mare_of_Easttown"
+},
+{
+"answer": "Elsbeth",
+"value": 70434,
+"source": "Elsbeth_(TV_series)"
+},
+{
+"answer": "The Andy Griffith Show",
+"value": 37735,
+"source": "The_Andy_Griffith_Show"
+},
+{
+"answer": "Justified",
+"value": 55406,
+"source": "Justified_(TV_series)"
+},
+{
+"answer": "The Closer",
+"value": 42018,
+"source": "The_Closer"
+},
+{
+"answer": "Homicide: Life on the Street",
+"value": 38181,
+"source": "Homicide:_Life_on_the_Street"
+},
+{
+"answer": "Southland",
+"value": 38996,
+"source": "Southland_(TV_series)"
+},
+{
+"answer": "The Shield",
+"value": 37944,
+"source": "The_Shield"
+},
+{
+"answer": "Line of Duty",
+"value": 49922,
+"source": "Line_of_Duty"
+},
+{
+"answer": "Bosch",
+"value": 50140,
+"source": "Bosch_(TV_series)"
+},
+{
+"answer": "NYPD Blue",
+"value": 30690,
+"source": "NYPD_Blue"
+},
+{
+"answer": "Walker, Texas Ranger",
+"value": 29353,
+"source": "Walker,_Texas_Ranger"
+},
+{
+"answer": "Elementary",
+"value": 42052,
+"source": "Elementary_(TV_series)"
+},
+{
+"answer": "The Lincoln Lawyer",
+"value": 110290,
+"source": "The_Lincoln_Lawyer_(TV_series)"
+},
+{
+"answer": "NCIS: Los Angeles",
+"value": 32351,
+"source": "NCIS:_Los_Angeles"
+},
+{
+"answer": "Psych",
+"value": 40367,
+"source": "Psych"
+},
+{
+"answer": "In the Heat of the Night",
+"value": 27012,
+"source": "In_the_Heat_of_the_Night_(TV_series)"
+},
+{
+"answer": "Happy Valley",
+"value": 35033,
+"source": "Happy_Valley_(TV_series)"
+},
+{
+"answer": "The Good Wife",
+"value": 69904,
+"source": "The_Good_Wife"
+},
+{
+"answer": "Daredevil",
+"value": 126737,
+"source": "Daredevil_(TV_series)"
+},
+{
+"answer": "Reno 911!",
+"value": 27143,
+"source": "Reno_911!"
+},
+{
+"answer": "Perry Mason",
+"value": 22421,
+"source": "Perry_Mason_(2020_TV_series)"
+},
+{
+"answer": "General Hospital",
+"value": 43723,
+"source": "General_Hospital"
+},
+{
+"answer": "St. Denis Medical",
+"value": 51116,
+"source": "St._Denis_Medical"
+},
+{
+"answer": "Call the Midwife",
+"value": 48553,
+"source": "Call_the_Midwife"
+},
+{
+"answer": "Hill Street Blues",
+"value": 22135,
+"source": "Hill_Street_Blues"
+},
+{
+"answer": "Doc",
+"value": 45471,
+"source": "Doc_(2025_TV_series)"
+},
+{
+"answer": "The Resident",
+"value": 41772,
+"source": "The_Resident_(TV_series)"
+},
+{
+"answer": "Major Crimes",
+"value": 26024,
+"source": "Major_Crimes_(TV_series)"
+},
+{
+"answer": "Cops",
+"value": 18232,
+"source": "Cops_(TV_program)"
+},
+{
+"answer": "CHiPs",
+"value": 20776,
+"source": "CHiPs"
+},
+{
+"answer": "Starsky & Hutch",
+"value": 20681,
+"source": "Starsky_&_Hutch"
+},
+{
+"answer": "Longmire",
+"value": 27566,
+"source": "Longmire_(TV_series)"
+},
+{
+"answer": "Judge Judy",
+"value": 59935,
+"source": "Judge_Judy"
+},
+{
+"answer": "Barney Miller",
+"value": 20678,
+"source": "Barney_Miller"
+},
+{
+"answer": "Law & Order: Criminal Intent",
+"value": 25354,
+"source": "Law_&_Order:_Criminal_Intent"
+},
+{
+"answer": "CSI: Miami",
+"value": 24350,
+"source": "CSI:_Miami"
+},
+{
+"answer": "Doc Martin",
+"value": 39840,
+"source": "Doc_Martin"
+},
+{
+"answer": "Boston Legal",
+"value": 42182,
+"source": "Boston_Legal"
+},
+{
+"answer": "Presumed Innocent",
+"value": 56658,
+"source": "Presumed_Innocent_(TV_series)"
+},
+{
+"answer": "Law & Order: Organized Crime",
+"value": 24343,
+"source": "Law_&_Order:_Organized_Crime"
+},
+{
+"answer": "Luther",
+"value": 25134,
+"source": "Luther_(TV_series)"
+},
+{
+"answer": "Cagney & Lacey",
+"value": 18349,
+"source": "Cagney_&_Lacey"
+},
+{
+"answer": "Death in Paradise",
+"value": 94190,
+"source": "Death_in_Paradise"
+},
+{
+"answer": "Cold Case",
+"value": 20962,
+"source": "Cold_Case"
+},
+{
+"answer": "Midsomer Murders",
+"value": 74180,
+"source": "Midsomer_Murders"
+},
+{
+"answer": "Nurse Jackie",
+"value": 27810,
+"source": "Nurse_Jackie"
+},
+{
+"answer": "Ally McBeal",
+"value": 36851,
+"source": "Ally_McBeal"
+},
+{
+"answer": "Without a Trace",
+"value": 18707,
+"source": "Without_a_Trace"
+},
+{
+"answer": "The Practice",
+"value": 35439,
+"source": "The_Practice"
+},
+{
+"answer": "Dr. Quinn, Medicine Woman",
+"value": 26333,
+"source": "Dr._Quinn,_Medicine_Woman"
+},
+{
+"answer": "Private Practice",
+"value": 26411,
+"source": "Private_Practice_(TV_series)"
+},
+{
+"answer": "NCIS: New Orleans",
+"value": 18437,
+"source": "NCIS:_New_Orleans"
+},
+{
+"answer": "How to Get Away with Murder",
+"value": 34800,
+"source": "How_to_Get_Away_with_Murder"
+},
+{
+"answer": "The Good Fight",
+"value": 33933,
+"source": "The_Good_Fight"
+},
+{
+"answer": "CSI: NY",
+"value": 18110,
+"source": "CSI:_NY"
+},
+{
+"answer": "Kojak",
+"value": 14614,
+"source": "Kojak"
+},
+{
+"answer": "St. Elsewhere",
+"value": 22674,
+"source": "St._Elsewhere"
+},
+{
+"answer": "Blindspot",
+"value": 21571,
+"source": "Blindspot_(TV_series)"
+},
+{
+"answer": "Nip/Tuck",
+"value": 26115,
+"source": "Nip/Tuck"
+},
+{
+"answer": "Extraordinary Attorney Woo",
+"value": 41313,
+"source": "Extraordinary_Attorney_Woo"
+},
+{
+"answer": "Numb3rs",
+"value": 16516,
+"source": "Numbers_(TV_series)"
+},
+{
+"answer": "Emergency!",
+"value": 26777,
+"source": "Emergency!"
+},
+{
+"answer": "New Amsterdam",
+"value": 24749,
+"source": "New_Amsterdam_(2018_TV_series)"
+},
+{
+"answer": "Adam-12",
+"value": 11288,
+"source": "Adam-12"
+},
+{
+"answer": "JAG",
+"value": 30013,
+"source": "JAG_(TV_series)"
+},
+{
+"answer": "Gotham",
+"value": 43310,
+"source": "Gotham_(TV_series)"
+},
+{
+"answer": "Goliath",
+"value": 31949,
+"source": "Goliath_(TV_series)"
+},
+{
+"answer": "Doogie Howser, M.D.",
+"value": 20020,
+"source": "Doogie_Howser,_M.D."
+},
+{
+"answer": "Lie to Me",
+"value": 16852,
+"source": "Lie_to_Me"
+},
+{
+"answer": "T.J. Hooker",
+"value": 9059,
+"source": "T._J._Hooker"
+},
+{
+"answer": "Person of Interest",
+"value": 145647,
+"source": "Person_of_Interest_(TV_series)"
+},
+{
+"answer": "Brilliant Minds",
+"value": 21607,
+"source": "Brilliant_Minds"
+},
+{
+"answer": "Hart of Dixie",
+"value": 20673,
+"source": "Hart_of_Dixie"
+},
+{
+"answer": "Unforgotten",
+"value": 40972,
+"source": "Unforgotten"
+},
+{
+"answer": "Twin Peaks",
+"value": 171714,
+"source": "Twin_Peaks"
+},
+{
+"answer": "21 Jump Street",
+"value": 28832,
+"source": "21_Jump_Street"
+},
+{
+"answer": "Quantico",
+"value": 15699,
+"source": "Quantico_(TV_series)"
+},
+{
+"answer": "The X-files",
+"value": 128882,
+"source": "The_X-Files"
+},
+{
+"answer": "Casualty",
+"value": 22392,
+"source": "Casualty_(TV_series)"
+},
+{
+"answer": "The Killing",
+"value": 37219,
+"source": "The_Killing_(American_TV_series)"
+},
+{
+"answer": "Inspector Morse",
+"value": 29169,
+"source": "Inspector_Morse_(TV_series)"
+},
+{
+"answer": "She-Hulk: Attorney at Law",
+"value": 23452,
+"source": "She-Hulk:_Attorney_at_Law"
+},
+{
+"answer": "Vera",
+"value": 27492,
+"source": "Vera_(TV_series)"
+},
+{
+"answer": "FBI: Most Wanted",
+"value": 25468,
+"source": "FBI:_Most_Wanted"
+},
+{
+"answer": "Dark Winds",
+"value": 96198,
+"source": "Dark_Winds"
+},
+{
+"answer": "Sherlock",
+"value": 61721,
+"source": "Sherlock_(TV_series)"
+},
+{
+"answer": "The Mindy Project",
+"value": 15627,
+"source": "The_Mindy_Project"
+},
+{
+"answer": "Bull",
+"value": 19181,
+"source": "Bull_(2016_TV_series)"
+},
+{
+"answer": "Night Court",
+"value": 18479,
+"source": "Night_Court_(2023_TV_series)"
+},
+{
+"answer": "L.A. Law",
+"value": 17431,
+"source": "L.A._Law"
+},
+{
+"answer": "Dragnet",
+"value": 4594,
+"source": "Dragnet_(1967_TV_series)"
+},
+{
+"answer": "Everwood",
+"value": 44365,
+"source": "Everwood"
+},
+{
+"answer": "Scandal",
+"value": 54166,
+"source": "Scandal_(TV_series)"
+},
+{
+"answer": "Lucifer",
+"value": 63839,
+"source": "Lucifer_(TV_series)"
+},
+{
+"answer": "Hannibal",
+"value": 58734,
+"source": "Hannibal_(TV_series)"
+},
+{
+"answer": "Damages",
+"value": 17709,
+"source": "Damages_(TV_series)"
+},
+{
+"answer": "Chicago Hope",
+"value": 10736,
+"source": "Chicago_Hope"
+},
+{
+"answer": "Murder, She Wrote",
+"value": 50743,
+"source": "Murder,_She_Wrote"
+},
+{
+"answer": "Royal Pains",
+"value": 12261,
+"source": "Royal_Pains"
+},
+{
+"answer": "The Knick",
+"value": 17111,
+"source": "The_Knick"
+},
+{
+"answer": "Drop Dead Diva",
+"value": 18048,
+"source": "Drop_Dead_Diva"
+},
+{
+"answer": "Diagnosis: Murder",
+"value": 13509,
+"source": "Diagnosis:_Murder"
+},
+{
+"answer": "Fringe",
+"value": 52823,
+"source": "Fringe_(TV_series)"
+},
+{
+"answer": "Unforgettable",
+"value": 45487,
+"source": "Unforgettable_(American_TV_series)"
+},
+{
+"answer": "Crossing Jordan",
+"value": 11880,
+"source": "Crossing_Jordan"
+},
+{
+"answer": "My 600-lb Life",
+"value": 25205,
+"source": "My_600-lb_Life"
+},
+{
+"answer": "Saving Hope",
+"value": 9633,
+"source": "Saving_Hope"
+},
+{
+"answer": "Law & Order: Trial by Jury",
+"value": 7008,
+"source": "Law_&_Order:_Trial_by_Jury"
+},
+{
+"answer": "Nash Bridges",
+"value": 16525,
+"source": "Nash_Bridges"
+},
+{
+"answer": "Body of Proof",
+"value": 9909,
+"source": "Body_of_Proof"
+},
+{
+"answer": "Law & Order: Uk",
+"value": 6690,
+"source": "Law_&_Order:_UK"
+},
+{
+"answer": "The Bill",
+"value": 18705,
+"source": "The_Bill"
+},
+{
+"answer": "The Rockford Files",
+"value": 35036,
+"source": "The_Rockford_Files"
+},
+{
+"answer": "Reasonable Doubt",
+"value": 14401,
+"source": "Reasonable_Doubt_(TV_series)"
+},
+{
+"answer": "Third Watch",
+"value": 15882,
+"source": "Third_Watch"
+},
+{
+"answer": "The Rookie: Feds",
+"value": 31273,
+"source": "The_Rookie:_Feds"
+},
+{
+"answer": "White Collar",
+"value": 32130,
+"source": "White_Collar_(TV_series)"
+},
+{
+"answer": "Holby City",
+"value": 9594,
+"source": "Holby_City"
+},
+{
+"answer": "The Night of",
+"value": 41652,
+"source": "The_Night_Of"
+},
+{
+"answer": "9-1-1: Lone Star",
+"value": 29488,
+"source": "9-1-1:_Lone_Star"
+},
+{
+"answer": "Prime Suspect",
+"value": 15933,
+"source": "Prime_Suspect"
+},
+{
+"answer": "The Night Shift",
+"value": 6207,
+"source": "The_Night_Shift_(TV_series)"
+},
+{
+"answer": "Marcus Welby, M.D.",
+"value": 5589,
+"source": "Marcus_Welby,_M.D."
+},
+{
+"answer": "The Fall",
+"value": 30904,
+"source": "The_Fall_(TV_series)"
+},
+{
+"answer": "Code Black",
+"value": 6082,
+"source": "Code_Black_(TV_series)"
+},
+{
+"answer": "The Bridge",
+"value": 17596,
+"source": "The_Bridge_(2011_TV_series)"
+},
+{
+"answer": "Heartbeat",
+"value": 28357,
+"source": "Heartbeat_(British_TV_series)"
+},
+{
+"answer": "Quincy, M.E.",
+"value": 7074,
+"source": "Quincy,_M.E."
+},
+{
+"answer": "Rookie Blue",
+"value": 13609,
+"source": "Rookie_Blue"
+},
+{
+"answer": "Watson",
+"value": 26502,
+"source": "Watson_(TV_series)"
+},
+{
+"answer": "Family Law",
+"value": 20174,
+"source": "Family_Law_(Canadian_TV_series)"
+},
+{
+"answer": "Hunter",
+"value": 11090,
+"source": "Hunter_(1984_American_TV_series)"
+},
+{
+"answer": "Rescue Me",
+"value": 26617,
+"source": "Rescue_Me_(American_TV_series)"
+},
+{
+"answer": "A Touch of Frost",
+"value": 15748,
+"source": "A_Touch_of_Frost"
+},
+{
+"answer": "Life",
+"value": 12440,
+"source": "Life_(American_TV_series)"
+},
+{
+"answer": "Ironside",
+"value": 9816,
+"source": "Ironside_(1967_TV_series)"
+},
+{
+"answer": "Flashpoint",
+"value": 11626,
+"source": "Flashpoint_(TV_series)"
+},
+{
+"answer": "The People's Court",
+"value": 7321,
+"source": "The_People's_Court"
+},
+{
+"answer": "Rumpole of the Bailey",
+"value": 8614,
+"source": "Rumpole_of_the_Bailey"
+},
+{
+"answer": "Ballard",
+"value": 29084,
+"source": "Ballard_(TV_series)"
+},
+{
+"answer": "Transplant",
+"value": 4974,
+"source": "Transplant_(TV_series)"
+},
+{
+"answer": "All Rise",
+"value": 7507,
+"source": "All_Rise_(TV_series)"
+},
+{
+"answer": "The Following",
+"value": 26169,
+"source": "The_Following"
+},
+{
+"answer": "The Mod Squad",
+"value": 11937,
+"source": "The_Mod_Squad"
+},
+{
+"answer": "Accused",
+"value": 26886,
+"source": "Accused_(2023_TV_series)"
+},
+{
+"answer": "iZombie",
+"value": 22204,
+"source": "IZombie_(TV_series)"
+},
+{
+"answer": "Franklin & Bash",
+"value": 6390,
+"source": "Franklin_&_Bash"
+},
+{
+"answer": "America's Most Wanted",
+"value": 11915,
+"source": "America's_Most_Wanted"
+},
+{
+"answer": "Due South",
+"value": 7909,
+"source": "Due_South"
+},
+{
+"answer": "Silk Stalkings",
+"value": 7611,
+"source": "Silk_Stalkings"
+},
+{
+"answer": "Silk",
+"value": 7015,
+"source": "Silk_(TV_series)"
+},
+{
+"answer": "American Crime Story",
+"value": 26398,
+"source": "American_Crime_Story"
+},
+{
+"answer": "The Guardian",
+"value": 16352,
+"source": "The_Guardian_(TV_series)"
+},
+{
+"answer": "Magnum P.I.",
+"value": 19308,
+"source": "Magnum_P.I._(2018_TV_series)"
+},
+{
+"answer": "Prodigal Son",
+"value": 21414,
+"source": "Prodigal_Son_(TV_series)"
+},
+{
+"answer": "Taggart",
+"value": 8946,
+"source": "Taggart"
+},
+{
+"answer": "Doctor Odyssey",
+"value": 17822,
+"source": "Doctor_Odyssey"
+},
+{
+"answer": "Becker",
+"value": 16154,
+"source": "Becker_(TV_series)"
+},
+{
+"answer": "Forensic Files",
+"value": 9342,
+"source": "Forensic_Files"
+},
+{
+"answer": "This Is Going to Hurt",
+"value": 18017,
+"source": "This_Is_Going_to_Hurt_(TV_series)"
+},
+{
+"answer": "Bosch: Legacy",
+"value": 21967,
+"source": "Bosch:_Legacy"
+},
+{
+"answer": "For the People",
+"value": 4925,
+"source": "For_the_People_(2018_TV_series)"
+},
+{
+"answer": "Harry's Law",
+"value": 4368,
+"source": "Harry's_Law"
+},
+{
+"answer": "Car 54, Where Are You?",
+"value": 7099,
+"source": "Car_54,_Where_Are_You?"
+},
+{
+"answer": "Judging Amy",
+"value": 10777,
+"source": "Judging_Amy"
+},
+{
+"answer": "Wiseguy",
+"value": 10627,
+"source": "Wiseguy_(TV_series)"
+},
+{
+"answer": "Shades of Blue",
+"value": 5785,
+"source": "Shades_of_Blue_(TV_series)"
+},
+{
+"answer": "The Streets of San Francisco",
+"value": 9278,
+"source": "The_Streets_of_San_Francisco"
+},
+{
+"answer": "Trapper John, M.D.",
+"value": 12284,
+"source": "Trapper_John,_M.D."
+},
+{
+"answer": "The Doctors",
+"value": 8429,
+"source": "The_Doctors_(South_Korean_TV_series)"
+},
+{
+"answer": "Pacific Blue",
+"value": 4839,
+"source": "Pacific_Blue_(TV_series)"
+},
+{
+"answer": "The Commish",
+"value": 4449,
+"source": "The_Commish"
+},
+{
+"answer": "China Beach",
+"value": 14687,
+"source": "China_Beach"
+},
+{
+"answer": "The Rookies",
+"value": 7369,
+"source": "The_Rookies"
+},
+{
+"answer": "Pulse",
+"value": 13619,
+"source": "Pulse_(2025_TV_series)"
+},
+{
+"answer": "NCIS: Hawai'i",
+"value": 14119,
+"source": "NCIS:_Hawaiʻi"
+},
+{
+"answer": "Dr. Pimple Popper",
+"value": 6593,
+"source": "Dr._Pimple_Popper_(TV_series)"
+},
+{
+"answer": "The Untouchables",
+"value": 7146,
+"source": "The_Untouchables_(1959_TV_series)"
+},
+{
+"answer": "Crime Story",
+"value": 7131,
+"source": "Crime_Story_(American_TV_series)"
+},
+{
+"answer": "Rosewood",
+"value": 9534,
+"source": "Rosewood_(TV_series)"
+},
+{
+"answer": "Medium",
+"value": 12542,
+"source": "Medium_(TV_series)"
+},
+{
+"answer": "In Plain Sight",
+"value": 12152,
+"source": "In_Plain_Sight"
+},
+{
+"answer": "Botched",
+"value": 5982,
+"source": "Botched_(TV_series)"
+},
+{
+"answer": "Baretta",
+"value": 6612,
+"source": "Baretta"
+},
+{
+"answer": "The First 48",
+"value": 5083,
+"source": "The_First_48"
+},
+{
+"answer": "Angie Tribeca",
+"value": 11716,
+"source": "Angie_Tribeca"
+},
+{
+"answer": "Your Honor",
+"value": 15869,
+"source": "Your_Honor_(American_TV_series)"
+},
+{
+"answer": "Defending Jacob",
+"value": 15768,
+"source": "Defending_Jacob_(miniseries)"
+},
+{
+"answer": "On Patrol: Live",
+"value": 4273,
+"source": "On_Patrol:_Live"
+},
+{
+"answer": "Police Woman",
+"value": 5050,
+"source": "Police_Woman_(TV_series)"
+},
+{
+"answer": "Chicago Justice",
+"value": 8520,
+"source": "Chicago_Justice"
+},
+{
+"answer": "Eli Stone",
+"value": 5647,
+"source": "Eli_Stone"
+},
+{
+"answer": "Live PD",
+"value": 3257,
+"source": "Live_PD"
+},
+{
+"answer": "The Glades",
+"value": 7978,
+"source": "The_Glades_(TV_series)"
+},
+{
+"answer": "Naked City",
+"value": 4525,
+"source": "Naked_City_(TV_series)"
+},
+{
+"answer": "Rescue 911",
+"value": 3288,
+"source": "Rescue_911"
+},
+{
+"answer": "Childrens Hospital",
+"value": 7585,
+"source": "Childrens_Hospital"
+},
+{
+"answer": "Murder One",
+"value": 5380,
+"source": "Murder_One_(TV_series)"
+},
+{
+"answer": "Alert: Missing Persons Unit",
+"value": 9809,
+"source": "Alert:_Missing_Persons_Unit"
+},
+{
+"answer": "Providence",
+"value": 5881,
+"source": "Providence_(American_TV_series)"
+},
+{
+"answer": "The Dr. Oz Show",
+"value": 3158,
+"source": "The_Dr._Oz_Show"
+},
+{
+"answer": "Untold Stories of the ER",
+"value": 2204,
+"source": "Untold_Stories_of_the_E.R."
+},
+{
+"answer": "Criminal Minds: Beyond Borders",
+"value": 6738,
+"source": "Criminal_Minds:_Beyond_Borders"
+},
+{
+"answer": "On Call",
+"value": 8547,
+"source": "On_Call_(TV_series)"
+},
+{
+"answer": "Shark",
+"value": 3943,
+"source": "Shark_(American_TV_series)"
+},
+{
+"answer": "HawthoRNe",
+"value": 5103,
+"source": "Hawthorne_(TV_series)"
+},
+{
+"answer": "The Paper Chase",
+"value": 3930,
+"source": "The_Paper_Chase_(TV_series)"
+},
+{
+"answer": "Trauma: Life in the ER",
+"value": 615,
+"source": "Trauma:_Life_in_the_E.R."
+},
+{
+"answer": "Dr. Kildare",
+"value": 4093,
+"source": "Dr._Kildare_(TV_series)"
+},
+{
+"answer": "Petrocelli",
+"value": 3658,
+"source": "Petrocelli"
+},
+{
+"answer": "The Defenders",
+"value": 2983,
+"source": "The_Defenders_(1961_TV_series)"
+},
+{
+"answer": "Strong Medicine",
+"value": 3991,
+"source": "Strong_Medicine"
+},
+{
+"answer": "Ben Casey",
+"value": 3621,
+"source": "Ben_Casey"
+},
+{
+"answer": "Medical Center",
+"value": 3182,
+"source": "Medical_Center_(TV_series)"
+},
+{
+"answer": "Raising the Bar",
+"value": 1435,
+"source": "Raising_the_Bar_(2008_TV_series)"
+},
+{
+"answer": "Reasonable Doubts",
+"value": 1726,
+"source": "Reasonable_Doubts"
+},
+{
+"answer": "East New York",
+"value": 5615,
+"source": "East_New_York_(TV_series)"
+},
+{
+"answer": "Judd, for the Defense",
+"value": 1038,
+"source": "Judd,_for_the_Defense"
+},
+{
+"answer": "Mercy",
+"value": 2393,
+"source": "Mercy_(TV_series)"
+},
+{
+"answer": "American Crime",
+"value": 6189,
+"source": "American_Crime_(TV_series)"
+},
+{
+"answer": "Monday Mornings",
+"value": 2546,
+"source": "Monday_Mornings"
+},
+{
+"answer": "Off the Map",
+"value": 1823,
+"source": "Off_the_Map_(TV_series)"
+},
+{
+"answer": "Trauma",
+"value": 1382,
+"source": "Trauma_(American_TV_series)"
+},
+{
+"answer": "19-2",
+"value": 4781,
+"source": "19-2_(2014_TV_series)"
+},
+{
+"answer": "So Help Me Todd",
+"value": 4348,
+"source": "So_Help_Me_Todd"
+},
+{
+"answer": "Miami Medical",
+"value": 701,
+"source": "Miami_Medical"
+},
+{
+"answer": "Pure Genius",
+"value": 1163,
+"source": "Pure_Genius"
+},
+{
+"answer": "Law & Order: LA",
+"value": 4593,
+"source": "Law_&_Order:_LA"
+},
+{
+"answer": "A Gifted Man",
+"value": 4058,
+"source": "A_Gifted_Man"
+},
+{
+"answer": "Getting On",
+"value": 2917,
+"source": "Getting_On_(American_TV_series)"
+},
+{
+"answer": "Emily Owens, M.D.",
+"value": 2022,
+"source": "Emily_Owens,_M.D."
+},
+{
+"answer": "Three Rivers",
+"value": 1351,
+"source": "Three_Rivers_(TV_series)"
+},
+{
+"answer": "The Mob Doctor",
+"value": 1042,
+"source": "The_Mob_Doctor"
+}
+]
+}

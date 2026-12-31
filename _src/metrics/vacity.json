@@ -1,0 +1,1946 @@
+{
+"question": "Name a city or town in Virginia",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Richmond",
+"value": 40960,
+"source": "Richmond,_Virginia"
+},
+{
+"answer": "Virginia Beach",
+"value": 23655,
+"source": "Virginia_Beach,_Virginia"
+},
+{
+"answer": "Norfolk",
+"value": 21798,
+"source": "Norfolk,_Virginia"
+},
+{
+"answer": "Arlington",
+"value": 25078,
+"source": "Arlington_County,_Virginia"
+},
+{
+"answer": "Alexandria",
+"value": 18469,
+"source": "Alexandria,_Virginia"
+},
+{
+"answer": "Charlottesville",
+"value": 19556,
+"source": "Charlottesville,_Virginia"
+},
+{
+"answer": "Roanoke",
+"value": 18675,
+"source": "Roanoke,_Virginia"
+},
+{
+"answer": "Williamsburg",
+"value": 14148,
+"source": "Williamsburg,_Virginia"
+},
+{
+"answer": "Newport News",
+"value": 13440,
+"source": "Newport_News,_Virginia"
+},
+{
+"answer": "Chesapeake",
+"value": 8457,
+"source": "Chesapeake,_Virginia"
+},
+{
+"answer": "Lynchburg",
+"value": 15311,
+"source": "Lynchburg,_Virginia"
+},
+{
+"answer": "Fredericksburg",
+"value": 9822,
+"source": "Fredericksburg,_Virginia"
+},
+{
+"answer": "Hampton",
+"value": 7984,
+"source": "Hampton,_Virginia"
+},
+{
+"answer": "Petersburg",
+"value": 7586,
+"source": "Petersburg,_Virginia"
+},
+{
+"answer": "Blacksburg",
+"value": 7938,
+"source": "Blacksburg,_Virginia"
+},
+{
+"answer": "Fairfax",
+"value": 9249,
+"source": "Fairfax,_Virginia"
+},
+{
+"answer": "Harrisonburg",
+"value": 7519,
+"source": "Harrisonburg,_Virginia"
+},
+{
+"answer": "Portsmouth",
+"value": 6139,
+"source": "Portsmouth,_Virginia"
+},
+{
+"answer": "Manassas",
+"value": 6832,
+"source": "Manassas,_Virginia"
+},
+{
+"answer": "Winchester",
+"value": 8087,
+"source": "Winchester,_Virginia"
+},
+{
+"answer": "Danville",
+"value": 7909,
+"source": "Danville,_Virginia"
+},
+{
+"answer": "Leesburg",
+"value": 6511,
+"source": "Leesburg,_Virginia"
+},
+{
+"answer": "Staunton",
+"value": 7562,
+"source": "Staunton,_Virginia"
+},
+{
+"answer": "Suffolk",
+"value": 3865,
+"source": "Suffolk,_Virginia"
+},
+{
+"answer": "Reston",
+"value": 7297,
+"source": "Reston,_Virginia"
+},
+{
+"answer": "Jamestown",
+"value": 13038,
+"source": "Jamestown,_Virginia"
+},
+{
+"answer": "Midlothian",
+"value": 2733,
+"source": "Midlothian,_Virginia"
+},
+{
+"answer": "Yorktown",
+"value": 5481,
+"source": "Yorktown,_Virginia"
+},
+{
+"answer": "Mechanicsville",
+"value": 2853,
+"source": "Mechanicsville,_Virginia"
+},
+{
+"answer": "Lexington",
+"value": 6219,
+"source": "Lexington,_Virginia"
+},
+{
+"answer": "Bristol",
+"value": 4065,
+"source": "Bristol,_Virginia"
+},
+{
+"answer": "Hopewell",
+"value": 2210,
+"source": "Hopewell,_Virginia"
+},
+{
+"answer": "Falls Church",
+"value": 8415,
+"source": "Falls_Church,_Virginia"
+},
+{
+"answer": "Salem",
+"value": 2921,
+"source": "Salem,_Virginia"
+},
+{
+"answer": "McLean",
+"value": 8795,
+"source": "McLean,_Virginia"
+},
+{
+"answer": "Glen Allen",
+"value": 1574,
+"source": "Glen_Allen,_Virginia"
+},
+{
+"answer": "Culpeper",
+"value": 4405,
+"source": "Culpeper,_Virginia"
+},
+{
+"answer": "Colonial Heights",
+"value": 1744,
+"source": "Colonial_Heights,_Virginia"
+},
+{
+"answer": "Ashland",
+"value": 1873,
+"source": "Ashland,_Virginia"
+},
+{
+"answer": "Waynesboro",
+"value": 2753,
+"source": "Waynesboro,_Virginia"
+},
+{
+"answer": "Vienna",
+"value": 3770,
+"source": "Vienna,_Virginia"
+},
+{
+"answer": "Herndon",
+"value": 3375,
+"source": "Herndon,_Virginia"
+},
+{
+"answer": "Front Royal",
+"value": 3101,
+"source": "Front_Royal,_Virginia"
+},
+{
+"answer": "Tysons",
+"value": 5433,
+"source": "Tysons,_Virginia"
+},
+{
+"answer": "Radford",
+"value": 2457,
+"source": "Radford,_Virginia"
+},
+{
+"answer": "Woodbridge",
+"value": 4757,
+"source": "Woodbridge,_Virginia"
+},
+{
+"answer": "Ashburn",
+"value": 6830,
+"source": "Ashburn,_Virginia"
+},
+{
+"answer": "Christiansburg",
+"value": 1919,
+"source": "Christiansburg,_Virginia"
+},
+{
+"answer": "Chantilly",
+"value": 3457,
+"source": "Chantilly,_Virginia"
+},
+{
+"answer": "Chester",
+"value": 1109,
+"source": "Chester,_Virginia"
+},
+{
+"answer": "Centreville",
+"value": 2676,
+"source": "Centreville,_Virginia"
+},
+{
+"answer": "Springfield",
+"value": 3383,
+"source": "Springfield,_Virginia"
+},
+{
+"answer": "Sterling",
+"value": 2549,
+"source": "Sterling,_Virginia"
+},
+{
+"answer": "Abingdon",
+"value": 3389,
+"source": "Abingdon,_Virginia"
+},
+{
+"answer": "Annandale",
+"value": 2064,
+"source": "Annandale,_Virginia"
+},
+{
+"answer": "Wytheville",
+"value": 3206,
+"source": "Wytheville,_Virginia"
+},
+{
+"answer": "Warrenton",
+"value": 2656,
+"source": "Warrenton,_Virginia"
+},
+{
+"answer": "Martinsville",
+"value": 3110,
+"source": "Martinsville,_Virginia"
+},
+{
+"answer": "Farmville",
+"value": 3357,
+"source": "Farmville,_Virginia"
+},
+{
+"answer": "Stafford",
+"value": 1759,
+"source": "Stafford,_Virginia"
+},
+{
+"answer": "Middleburg",
+"value": 4777,
+"source": "Middleburg,_Virginia"
+},
+{
+"answer": "Emporia",
+"value": 2134,
+"source": "Emporia,_Virginia"
+},
+{
+"answer": "Montpelier",
+"value": null,
+"source": null
+},
+{
+"answer": "Tappahannock",
+"value": 3769,
+"source": "Tappahannock,_Virginia"
+},
+{
+"answer": "Chincoteague",
+"value": 5245,
+"source": "Chincoteague,_Virginia"
+},
+{
+"answer": "Galax",
+"value": 2768,
+"source": "Galax,_Virginia"
+},
+{
+"answer": "Short Pump",
+"value": 1206,
+"source": "Short_Pump,_Virginia"
+},
+{
+"answer": "Poquoson",
+"value": 1843,
+"source": "Poquoson,_Virginia"
+},
+{
+"answer": "Bedford",
+"value": 2089,
+"source": "Bedford,_Virginia"
+},
+{
+"answer": "Fort Gregg-Adams",
+"value": 6979,
+"source": "Fort_Lee_(military_base)"
+},
+{
+"answer": "Cape Charles",
+"value": 3055,
+"source": "Cape_Charles,_Virginia"
+},
+{
+"answer": "Fort Belvoir",
+"value": 6386,
+"source": "Fort_Belvoir"
+},
+{
+"answer": "Tangier",
+"value": 5957,
+"source": "Tangier,_Virginia"
+},
+{
+"answer": "Fort Monroe",
+"value": 4897,
+"source": "Fort_Monroe"
+},
+{
+"answer": "Luray",
+"value": 1512,
+"source": "Luray,_Virginia"
+},
+{
+"answer": "Smithfield",
+"value": 1330,
+"source": "Smithfield,_Virginia"
+},
+{
+"answer": "Crystal City",
+"value": 4023,
+"source": "Crystal_City,_Virginia"
+},
+{
+"answer": "Bluefield",
+"value": 3832,
+"source": "Bluefield,_West_Virginia"
+},
+{
+"answer": "Covington",
+"value": 1685,
+"source": "Covington,_Virginia"
+},
+{
+"answer": "Appomattox",
+"value": 2829,
+"source": "Appomattox,_Virginia"
+},
+{
+"answer": "Big Stone Gap",
+"value": 2615,
+"source": "Big_Stone_Gap,_Virginia"
+},
+{
+"answer": "Rosslyn",
+"value": 2494,
+"source": "Rosslyn,_Virginia"
+},
+{
+"answer": "South Hill",
+"value": 1004,
+"source": "South_Hill,_Virginia"
+},
+{
+"answer": "Quantico",
+"value": 7869,
+"source": "Quantico,_Virginia"
+},
+{
+"answer": "Great Falls",
+"value": 2069,
+"source": "Great_Falls,_Virginia"
+},
+{
+"answer": "South Boston",
+"value": 2044,
+"source": "South_Boston,_Virginia"
+},
+{
+"answer": "Colonial Beach",
+"value": 2419,
+"source": "Colonial_Beach,_Virginia"
+},
+{
+"answer": "Grundy",
+"value": 1985,
+"source": "Grundy,_Virginia"
+},
+{
+"answer": "Buena Vista",
+"value": 1863,
+"source": "Buena_Vista,_Virginia"
+},
+{
+"answer": "Burke",
+"value": 1858,
+"source": "Burke,_Virginia"
+},
+{
+"answer": "Mount Vernon",
+"value": 1828,
+"source": "Mount_Vernon,_Virginia"
+},
+{
+"answer": "Hot Springs",
+"value": 1727,
+"source": "Hot_Springs,_Virginia"
+},
+{
+"answer": "Dulles",
+"value": 1674,
+"source": "Dulles,_Virginia"
+},
+{
+"answer": "Goochland",
+"value": 1490,
+"source": "Goochland,_Virginia"
+},
+{
+"answer": "Manakin-Sabot",
+"value": 1623,
+"source": "Manakin_Sabot,_Virginia"
+},
+{
+"answer": "Franklin",
+"value": 1598,
+"source": "Franklin,_Virginia"
+},
+{
+"answer": "Washington",
+"value": 1596,
+"source": "Washington,_Virginia"
+},
+{
+"answer": "Wise",
+"value": 1577,
+"source": "Wise,_Virginia"
+},
+{
+"answer": "Bristow",
+"value": 1551,
+"source": "Bristow,_Virginia"
+},
+{
+"answer": "Tazewell",
+"value": 1401,
+"source": "Tazewell,_Virginia"
+},
+{
+"answer": "Floyd",
+"value": 1394,
+"source": "Floyd,_Virginia"
+},
+{
+"answer": "West Point",
+"value": 1195,
+"source": "West_Point,_Virginia"
+},
+{
+"answer": "Port Royal",
+"value": 1369,
+"source": "Port_Royal,_Virginia"
+},
+{
+"answer": "Norton",
+"value": 1362,
+"source": "Norton,_Virginia"
+},
+{
+"answer": "Clifton Forge",
+"value": 1349,
+"source": "Clifton_Forge,_Virginia"
+},
+{
+"answer": "Ballston",
+"value": 1327,
+"source": "Ballston,_Virginia"
+},
+{
+"answer": "Lorton",
+"value": 1539,
+"source": "Lorton,_Virginia"
+},
+{
+"answer": "Ruckersville",
+"value": 1308,
+"source": "Ruckersville,_Virginia"
+},
+{
+"answer": "Doswell",
+"value": 1342,
+"source": "Doswell,_Virginia"
+},
+{
+"answer": "Crozet",
+"value": 1307,
+"source": "Crozet,_Virginia"
+},
+{
+"answer": "Marion",
+"value": 1710,
+"source": "Marion,_Virginia"
+},
+{
+"answer": "Spotsylvania",
+"value": 1281,
+"source": "Spotsylvania_Courthouse,_Virginia"
+},
+{
+"answer": "Pentagon City",
+"value": 1270,
+"source": "Pentagon_City"
+},
+{
+"answer": "Chatham",
+"value": 1168,
+"source": "Chatham,_Virginia"
+},
+{
+"answer": "Courtland",
+"value": 1142,
+"source": "Courtland,_Virginia"
+},
+{
+"answer": "Kilmarnock",
+"value": 826,
+"source": "Kilmarnock,_Virginia"
+},
+{
+"answer": "Clifton",
+"value": 1138,
+"source": "Clifton,_Virginia"
+},
+{
+"answer": "Rocky Mount",
+"value": 1136,
+"source": "Rocky_Mount,_Virginia"
+},
+{
+"answer": "Manassas Park",
+"value": 1126,
+"source": "Manassas_Park,_Virginia"
+},
+{
+"answer": "Purcellville",
+"value": 2493,
+"source": "Purcellville,_Virginia"
+},
+{
+"answer": "Onancock",
+"value": 1125,
+"source": "Onancock,_Virginia"
+},
+{
+"answer": "Aldie",
+"value": 1106,
+"source": "Aldie,_Virginia"
+},
+{
+"answer": "King George",
+"value": 1046,
+"source": "King_George,_Virginia"
+},
+{
+"answer": "Gwynn's Island",
+"value": 1027,
+"source": "Gwynn's_Island"
+},
+{
+"answer": "Pulaski",
+"value": 1239,
+"source": "Pulaski,_Virginia"
+},
+{
+"answer": "Dale City",
+"value": 1008,
+"source": "Dale_City,_Virginia"
+},
+{
+"answer": "Gate City",
+"value": 1007,
+"source": "Gate_City,_Virginia"
+},
+{
+"answer": "Saltville",
+"value": 973,
+"source": "Saltville,_Virginia"
+},
+{
+"answer": "Appalachia",
+"value": 946,
+"source": "Appalachia,_Virginia"
+},
+{
+"answer": "Massanutten",
+"value": 941,
+"source": "Massanutten,_Virginia"
+},
+{
+"answer": "Barboursville",
+"value": 927,
+"source": "Barboursville,_Virginia"
+},
+{
+"answer": "Fancy Gap",
+"value": 912,
+"source": "Fancy_Gap,_Virginia"
+},
+{
+"answer": "Scottsville",
+"value": 906,
+"source": "Scottsville,_Virginia"
+},
+{
+"answer": "Oakton",
+"value": 896,
+"source": "Oakton,_Virginia"
+},
+{
+"answer": "Stuarts Draft",
+"value": 896,
+"source": "Stuarts_Draft,_Virginia"
+},
+{
+"answer": "Montross",
+"value": 891,
+"source": "Montross,_Virginia"
+},
+{
+"answer": "Woodstock",
+"value": 1207,
+"source": "Woodstock,_Virginia"
+},
+{
+"answer": "Bailey's Crossroads",
+"value": 887,
+"source": "Bailey's_Crossroads,_Virginia"
+},
+{
+"answer": "Monterey",
+"value": 879,
+"source": "Monterey,_Virginia"
+},
+{
+"answer": "Damascus",
+"value": 874,
+"source": "Damascus,_Virginia"
+},
+{
+"answer": "Gordonsville",
+"value": 862,
+"source": "Gordonsville,_Virginia"
+},
+{
+"answer": "Stephens City",
+"value": 839,
+"source": "Stephens_City,_Virginia"
+},
+{
+"answer": "Jonesville",
+"value": 829,
+"source": "Jonesville,_Virginia"
+},
+{
+"answer": "Pearisburg",
+"value": 823,
+"source": "Pearisburg,_Virginia"
+},
+{
+"answer": "Varina",
+"value": 812,
+"source": "Varina,_Virginia"
+},
+{
+"answer": "Strasburg",
+"value": 1081,
+"source": "Strasburg,_Virginia"
+},
+{
+"answer": "Hillsville",
+"value": 812,
+"source": "Hillsville,_Virginia"
+},
+{
+"answer": "Clarksville",
+"value": 802,
+"source": "Clarksville,_Virginia"
+},
+{
+"answer": "Forest",
+"value": 798,
+"source": "Forest,_Virginia"
+},
+{
+"answer": "Gainesville",
+"value": 1154,
+"source": "Gainesville,_Virginia"
+},
+{
+"answer": "Dumfries",
+"value": 1284,
+"source": "Dumfries,_Virginia"
+},
+{
+"answer": "Richlands",
+"value": 797,
+"source": "Richlands,_Virginia"
+},
+{
+"answer": "Pennington Gap",
+"value": 797,
+"source": "Pennington_Gap,_Virginia"
+},
+{
+"answer": "Dahlgren",
+"value": 780,
+"source": "Dahlgren,_Virginia"
+},
+{
+"answer": "Triangle",
+"value": 777,
+"source": "Triangle,_Virginia"
+},
+{
+"answer": "Dillwyn",
+"value": 777,
+"source": "Dillwyn,_Virginia"
+},
+{
+"answer": "Dublin",
+"value": 765,
+"source": "Dublin,_Virginia"
+},
+{
+"answer": "Haymarket",
+"value": 1128,
+"source": "Haymarket,_Virginia"
+},
+{
+"answer": "Elkton",
+"value": 763,
+"source": "Elkton,_Virginia"
+},
+{
+"answer": "Meadows of Dan",
+"value": 760,
+"source": "Meadows_of_Dan,_Virginia"
+},
+{
+"answer": "Waverly",
+"value": 751,
+"source": "Waverly,_Virginia"
+},
+{
+"answer": "Powhatan",
+"value": 678,
+"source": "Powhatan,_Virginia"
+},
+{
+"answer": "Sandbridge",
+"value": 744,
+"source": "Sandbridge,_Virginia"
+},
+{
+"answer": "Marshall",
+"value": 741,
+"source": "Marshall,_Virginia"
+},
+{
+"answer": "Lake of the Woods",
+"value": 741,
+"source": "Lake_of_the_Woods,_Virginia"
+},
+{
+"answer": "Lovettsville",
+"value": 732,
+"source": "Lovettsville,_Virginia"
+},
+{
+"answer": "The Plains",
+"value": 724,
+"source": "The_Plains,_Virginia"
+},
+{
+"answer": "Stuart",
+"value": 723,
+"source": "Stuart,_Virginia"
+},
+{
+"answer": "Halifax",
+"value": 720,
+"source": "Halifax,_Virginia"
+},
+{
+"answer": "Berryville",
+"value": 1230,
+"source": "Berryville,_Virginia"
+},
+{
+"answer": "Vinton",
+"value": 782,
+"source": "Vinton,_Virginia"
+},
+{
+"answer": "Ettrick",
+"value": 718,
+"source": "Ettrick,_Virginia"
+},
+{
+"answer": "Lebanon",
+"value": 711,
+"source": "Lebanon,_Virginia"
+},
+{
+"answer": "Orange",
+"value": 1246,
+"source": "Orange,_Virginia"
+},
+{
+"answer": "Shenandoah",
+"value": 684,
+"source": "Shenandoah,_Virginia"
+},
+{
+"answer": "Upperville",
+"value": 682,
+"source": "Upperville,_Virginia"
+},
+{
+"answer": "Buchanan",
+"value": 677,
+"source": "Buchanan,_Virginia"
+},
+{
+"answer": "Amherst",
+"value": 672,
+"source": "Amherst,_Virginia"
+},
+{
+"answer": "Palmyra",
+"value": 672,
+"source": "Palmyra,_Virginia"
+},
+{
+"answer": "Amelia Court House",
+"value": 672,
+"source": "Amelia_Court_House,_Virginia"
+},
+{
+"answer": "Bridgewater",
+"value": 666,
+"source": "Bridgewater,_Virginia"
+},
+{
+"answer": "Moneta",
+"value": 663,
+"source": "Moneta,_Virginia"
+},
+{
+"answer": "Boydton",
+"value": 662,
+"source": "Boydton,_Virginia"
+},
+{
+"answer": "Charles City",
+"value": 655,
+"source": "Charles_City,_Virginia"
+},
+{
+"answer": "Brambleton",
+"value": 653,
+"source": "Brambleton,_Virginia"
+},
+{
+"answer": "Natural Bridge",
+"value": 649,
+"source": "Natural_Bridge,_Virginia"
+},
+{
+"answer": "Warm Springs",
+"value": 647,
+"source": "Warm_Springs,_Virginia"
+},
+{
+"answer": "Altavista",
+"value": 645,
+"source": "Altavista,_Virginia"
+},
+{
+"answer": "Mount Jackson",
+"value": 633,
+"source": "Mount_Jackson,_Virginia"
+},
+{
+"answer": "Occoquan",
+"value": 906,
+"source": "Occoquan,_Virginia"
+},
+{
+"answer": "Blackstone",
+"value": 1187,
+"source": "Blackstone,_Virginia"
+},
+{
+"answer": "Heathsville",
+"value": 629,
+"source": "Heathsville,_Virginia"
+},
+{
+"answer": "Warsaw",
+"value": 623,
+"source": "Warsaw,_Virginia"
+},
+{
+"answer": "Accomac",
+"value": 621,
+"source": "Accomac,_Virginia"
+},
+{
+"answer": "Fincastle",
+"value": 616,
+"source": "Fincastle,_Virginia"
+},
+{
+"answer": "Exmore",
+"value": 615,
+"source": "Exmore,_Virginia"
+},
+{
+"answer": "Lovingston",
+"value": 612,
+"source": "Lovingston,_Virginia"
+},
+{
+"answer": "Nokesville",
+"value": 595,
+"source": "Nokesville,_Virginia"
+},
+{
+"answer": "Gloucester Point",
+"value": 588,
+"source": "Gloucester_Point,_Virginia"
+},
+{
+"answer": "Bluemont",
+"value": 585,
+"source": "Bluemont,_Virginia"
+},
+{
+"answer": "Bon Air",
+"value": 582,
+"source": "Bon_Air,_Virginia"
+},
+{
+"answer": "Crewe",
+"value": 575,
+"source": "Crewe,_Virginia"
+},
+{
+"answer": "Tuckahoe",
+"value": 573,
+"source": "Tuckahoe,_Virginia"
+},
+{
+"answer": "Sperryville",
+"value": 567,
+"source": "Sperryville,_Virginia"
+},
+{
+"answer": "Madison",
+"value": 565,
+"source": "Madison,_Virginia"
+},
+{
+"answer": "Dinwiddie",
+"value": 565,
+"source": "Dinwiddie,_Virginia"
+},
+{
+"answer": "Fishersville",
+"value": 556,
+"source": "Fishersville,_Virginia"
+},
+{
+"answer": "Chilhowie",
+"value": 551,
+"source": "Chilhowie,_Virginia"
+},
+{
+"answer": "Pocahontas",
+"value": 548,
+"source": "Pocahontas,_Virginia"
+},
+{
+"answer": "New Market",
+"value": 690,
+"source": "New_Market,_Virginia"
+},
+{
+"answer": "Stanardsville",
+"value": 546,
+"source": "Stanardsville,_Virginia"
+},
+{
+"answer": "South Riding",
+"value": 546,
+"source": "South_Riding,_Virginia"
+},
+{
+"answer": "Bowling Green",
+"value": 903,
+"source": "Bowling_Green,_Virginia"
+},
+{
+"answer": "Reedville",
+"value": 540,
+"source": "Reedville,_Virginia"
+},
+{
+"answer": "Waterford",
+"value": 539,
+"source": "Waterford,_Virginia"
+},
+{
+"answer": "Independence",
+"value": 536,
+"source": "Independence,_Virginia"
+},
+{
+"answer": "Rural Retreat",
+"value": 534,
+"source": "Rural_Retreat,_Virginia"
+},
+{
+"answer": "Ladysmith",
+"value": 530,
+"source": "Ladysmith,_Virginia"
+},
+{
+"answer": "Louisa",
+"value": 857,
+"source": "Louisa,_Virginia"
+},
+{
+"answer": "Merrifield",
+"value": 528,
+"source": "Merrifield,_Virginia"
+},
+{
+"answer": "Bealeton",
+"value": 514,
+"source": "Bealeton,_Virginia"
+},
+{
+"answer": "Clarendon",
+"value": 512,
+"source": "Clarendon,_Virginia"
+},
+{
+"answer": "Gretna",
+"value": 505,
+"source": "Gretna,_Virginia"
+},
+{
+"answer": "Brookneal",
+"value": 504,
+"source": "Brookneal,_Virginia"
+},
+{
+"answer": "Clintwood",
+"value": 504,
+"source": "Clintwood,_Virginia"
+},
+{
+"answer": "Sandston",
+"value": 485,
+"source": "Sandston,_Virginia"
+},
+{
+"answer": "Prince George",
+"value": 502,
+"source": "Prince_George,_Virginia"
+},
+{
+"answer": "Urbanna",
+"value": 493,
+"source": "Urbanna,_Virginia"
+},
+{
+"answer": "Middletown",
+"value": 488,
+"source": "Middletown,_Virginia"
+},
+{
+"answer": "Ruther Glen",
+"value": 486,
+"source": "Ruther_Glen,_Virginia"
+},
+{
+"answer": "Buckroe Beach",
+"value": 483,
+"source": "Buckroe_Beach"
+},
+{
+"answer": "Toano",
+"value": 478,
+"source": "Toano,_Virginia"
+},
+{
+"answer": "Deltaville",
+"value": 474,
+"source": "Deltaville,_Virginia"
+},
+{
+"answer": "Henrico",
+"value": 467,
+"source": "Henrico,_Virginia"
+},
+{
+"answer": "Chase City",
+"value": 467,
+"source": "Chase_City,_Virginia"
+},
+{
+"answer": "Ferrum",
+"value": 467,
+"source": "Ferrum,_Virginia"
+},
+{
+"answer": "Hanover",
+"value": 464,
+"source": "Hanover,_Virginia"
+},
+{
+"answer": "Ivy",
+"value": 464,
+"source": "Ivy,_Virginia"
+},
+{
+"answer": "Dayton",
+"value": 457,
+"source": "Dayton,_Virginia"
+},
+{
+"answer": "St. Paul",
+"value": 456,
+"source": "St._Paul,_Virginia"
+},
+{
+"answer": "Oceana",
+"value": 455,
+"source": "Oceana,_West_Virginia"
+},
+{
+"answer": "Coeburn",
+"value": 455,
+"source": "Coeburn,_Virginia"
+},
+{
+"answer": "Surry",
+"value": 453,
+"source": "Surry,_Virginia"
+},
+{
+"answer": "Mathews",
+"value": 449,
+"source": "Mathews,_Virginia"
+},
+{
+"answer": "Boyce",
+"value": 446,
+"source": "Boyce,_Virginia"
+},
+{
+"answer": "Round Hill",
+"value": 442,
+"source": "Round_Hill,_Loudoun_County,_Virginia"
+},
+{
+"answer": "Fries",
+"value": 441,
+"source": "Fries,_Virginia"
+},
+{
+"answer": "Fairfax Station",
+"value": 434,
+"source": "Fairfax_Station,_Virginia"
+},
+{
+"answer": "Ghent",
+"value": 433,
+"source": "Ghent_(Norfolk)"
+},
+{
+"answer": "Seven Corners",
+"value": 430,
+"source": "Seven_Corners,_Virginia"
+},
+{
+"answer": "Saluda",
+"value": 425,
+"source": "Saluda,_Virginia"
+},
+{
+"answer": "New Kent",
+"value": 425,
+"source": "New_Kent,_Virginia"
+},
+{
+"answer": "Phoebus",
+"value": 423,
+"source": "Phoebus,_Virginia"
+},
+{
+"answer": "Keswick",
+"value": 418,
+"source": "Keswick,_Virginia"
+},
+{
+"answer": "Bland",
+"value": 418,
+"source": "Bland,_Virginia"
+},
+{
+"answer": "Troutville",
+"value": 417,
+"source": "Troutville,_Virginia"
+},
+{
+"answer": "Duffield",
+"value": 413,
+"source": "Duffield,_Virginia"
+},
+{
+"answer": "Narrows",
+"value": 412,
+"source": "Narrows,_Virginia"
+},
+{
+"answer": "Pungo",
+"value": 411,
+"source": "Pungo,_Virginia"
+},
+{
+"answer": "Eastville",
+"value": 408,
+"source": "Eastville,_Virginia"
+},
+{
+"answer": "Afton",
+"value": 407,
+"source": "Afton,_Virginia"
+},
+{
+"answer": "Brandy Station",
+"value": 407,
+"source": "Brandy_Station,_Virginia"
+},
+{
+"answer": "Chesterfield",
+"value": 406,
+"source": "Chesterfield,_Virginia"
+},
+{
+"answer": "Boones Mill",
+"value": 403,
+"source": "Boones_Mill,_Virginia"
+},
+{
+"answer": "Daleville",
+"value": 400,
+"source": "Daleville,_Virginia"
+},
+{
+"answer": "Nassawadox",
+"value": 398,
+"source": "Nassawadox,_Virginia"
+},
+{
+"answer": "Moseley",
+"value": 394,
+"source": "Moseley,_Virginia"
+},
+{
+"answer": "Nellysford",
+"value": 394,
+"source": "Nellysford,_Virginia"
+},
+{
+"answer": "Madison Heights",
+"value": 386,
+"source": "Madison_Heights,_Virginia"
+},
+{
+"answer": "Pembroke",
+"value": 385,
+"source": "Pembroke,_Virginia"
+},
+{
+"answer": "Highland Springs",
+"value": 371,
+"source": "Highland_Springs,_Virginia"
+},
+{
+"answer": "Falmouth",
+"value": 370,
+"source": "Falmouth,_Virginia"
+},
+{
+"answer": "Cave Spring",
+"value": 368,
+"source": "Cave_Spring,_Virginia"
+},
+{
+"answer": "Basye",
+"value": 366,
+"source": "Basye,_Virginia"
+},
+{
+"answer": "Rustburg",
+"value": 365,
+"source": "Rustburg,_Virginia"
+},
+{
+"answer": "Verona",
+"value": 364,
+"source": "Verona,_Virginia"
+},
+{
+"answer": "New Castle",
+"value": 363,
+"source": "New_Castle,_Virginia"
+},
+{
+"answer": "Keysville",
+"value": 362,
+"source": "Keysville,_Virginia"
+},
+{
+"answer": "Beaverdam",
+"value": 354,
+"source": "Beaverdam,_Virginia"
+},
+{
+"answer": "Cumberland",
+"value": 353,
+"source": "Cumberland,_Virginia"
+},
+{
+"answer": "Victoria",
+"value": 351,
+"source": "Victoria,_Virginia"
+},
+{
+"answer": "Glade Spring",
+"value": 350,
+"source": "Glade_Spring,_Virginia"
+},
+{
+"answer": "Hamilton",
+"value": 348,
+"source": "Hamilton,_Virginia"
+},
+{
+"answer": "Carrollton",
+"value": 348,
+"source": "Carrollton,_Virginia"
+},
+{
+"answer": "Ewing",
+"value": 347,
+"source": "Ewing,_Virginia"
+},
+{
+"answer": "Catlett",
+"value": 346,
+"source": "Catlett,_Virginia"
+},
+{
+"answer": "Fork Union",
+"value": 343,
+"source": "Fork_Union,_Virginia"
+},
+{
+"answer": "Stanley",
+"value": 341,
+"source": "Stanley,_Virginia"
+},
+{
+"answer": "Edinburg",
+"value": 340,
+"source": "Edinburg,_Virginia"
+},
+{
+"answer": "Weyers Cave",
+"value": 340,
+"source": "Weyers_Cave,_Virginia"
+},
+{
+"answer": "King William",
+"value": 338,
+"source": "King_William,_Virginia"
+},
+{
+"answer": "Honaker",
+"value": 335,
+"source": "Honaker,_Virginia"
+},
+{
+"answer": "Haysi",
+"value": 332,
+"source": "Haysi,_Virginia"
+},
+{
+"answer": "Windsor",
+"value": 330,
+"source": "Windsor,_Virginia"
+},
+{
+"answer": "Lake Ridge",
+"value": 330,
+"source": "Lake_Ridge,_Virginia"
+},
+{
+"answer": "King and Queen Court House",
+"value": 329,
+"source": "King_and_Queen_Court_House,_Virginia"
+},
+{
+"answer": "Charlotte Court House",
+"value": 329,
+"source": "Charlotte_Court_House,_Virginia"
+},
+{
+"answer": "Wakefield",
+"value": 328,
+"source": "Wakefield,_Virginia"
+},
+{
+"answer": "Gloucester",
+"value": 282,
+"source": "Gloucester,_Virginia"
+},
+{
+"answer": "Kingstowne",
+"value": 328,
+"source": "Kingstowne,_Virginia"
+},
+{
+"answer": "Max Meadows",
+"value": 328,
+"source": "Max_Meadows,_Virginia"
+},
+{
+"answer": "Laurel",
+"value": 327,
+"source": "Laurel,_Virginia"
+},
+{
+"answer": "Lansdowne",
+"value": 326,
+"source": "Lansdowne,_Virginia"
+},
+{
+"answer": "Brandermill",
+"value": 324,
+"source": "Brandermill,_Virginia"
+},
+{
+"answer": "Franconia",
+"value": 321,
+"source": "Franconia,_Virginia"
+},
+{
+"answer": "White Stone",
+"value": 321,
+"source": "White_Stone,_Virginia"
+},
+{
+"answer": "Remington",
+"value": 320,
+"source": "Remington,_Virginia"
+},
+{
+"answer": "Dunn Loring",
+"value": 316,
+"source": "Dunn_Loring,_Virginia"
+},
+{
+"answer": "Aylett",
+"value": 313,
+"source": "Aylett,_Virginia"
+},
+{
+"answer": "Hilton Village",
+"value": 310,
+"source": "Hilton_Village"
+},
+{
+"answer": "Glasgow",
+"value": 301,
+"source": "Glasgow,_Virginia"
+},
+{
+"answer": "Amissville",
+"value": 298,
+"source": "Amissville,_Virginia"
+},
+{
+"answer": "Aquia Harbour",
+"value": 298,
+"source": "Aquia_Harbour,_Virginia"
+},
+{
+"answer": "Ocean View",
+"value": 296,
+"source": "Ocean_View,_Virginia"
+},
+{
+"answer": "Isle of Wight",
+"value": 296,
+"source": "Isle_of_Wight,_Virginia"
+},
+{
+"answer": "Irvington",
+"value": 293,
+"source": "Irvington,_Virginia"
+},
+{
+"answer": "Columbia",
+"value": 292,
+"source": "Columbia,_Virginia"
+},
+{
+"answer": "Broadway",
+"value": 291,
+"source": "Broadway,_Virginia"
+},
+{
+"answer": "Buckingham",
+"value": 289,
+"source": "Buckingham,_Virginia"
+},
+{
+"answer": "Pamplin",
+"value": 280,
+"source": "Pamplin_City,_Virginia"
+},
+{
+"answer": "Montclair",
+"value": 279,
+"source": "Montclair,_Virginia"
+},
+{
+"answer": "White Post",
+"value": 277,
+"source": "White_Post,_Virginia"
+},
+{
+"answer": "Wachapreague",
+"value": 274,
+"source": "Wachapreague,_Virginia"
+},
+{
+"answer": "Paris",
+"value": 272,
+"source": "Paris,_Virginia"
+},
+{
+"answer": "Shirlington",
+"value": 270,
+"source": "Shirlington,_Virginia"
+},
+{
+"answer": "Burkeville",
+"value": 270,
+"source": "Burkeville,_Virginia"
+},
+{
+"answer": "Parksley",
+"value": 267,
+"source": "Parksley,_Virginia"
+},
+{
+"answer": "Hurt",
+"value": 267,
+"source": "Hurt,_Virginia"
+},
+{
+"answer": "Shawsville",
+"value": 267,
+"source": "Shawsville,_Virginia"
+},
+{
+"answer": "Rockville",
+"value": 258,
+"source": "Rockville,_Virginia"
+},
+{
+"answer": "Quinton",
+"value": 256,
+"source": "Quinton,_Virginia"
+},
+{
+"answer": "Iron Gate",
+"value": 255,
+"source": "Iron_Gate,_Virginia"
+},
+{
+"answer": "Providence Forge",
+"value": 248,
+"source": "Providence_Forge,_Virginia"
+},
+{
+"answer": "Hollins",
+"value": 248,
+"source": "Hollins,_Virginia"
+},
+{
+"answer": "Hayes",
+"value": 240,
+"source": "Hayes,_Virginia"
+},
+{
+"answer": "Newington",
+"value": 236,
+"source": "Newington,_Virginia"
+},
+{
+"answer": "Norge",
+"value": 235,
+"source": "Norge,_Virginia"
+},
+{
+"answer": "Millwood",
+"value": 228,
+"source": "Millwood,_Virginia"
+},
+{
+"answer": "Thornburg",
+"value": 224,
+"source": "Thornburg,_Virginia"
+},
+{
+"answer": "Jetersville",
+"value": 224,
+"source": "Jetersville,_Virginia"
+},
+{
+"answer": "Matoaca",
+"value": 223,
+"source": "Matoaca,_Virginia"
+},
+{
+"answer": "Lakeside",
+"value": 222,
+"source": "Lakeside,_Virginia"
+},
+{
+"answer": "Elliston",
+"value": 221,
+"source": "Elliston,_Virginia"
+},
+{
+"answer": "Kinsale",
+"value": 211,
+"source": "Kinsale,_Virginia"
+},
+{
+"answer": "Austinville",
+"value": 211,
+"source": "Austinville,_Virginia"
+},
+{
+"answer": "Claremont",
+"value": 210,
+"source": "Claremont,_Virginia"
+},
+{
+"answer": "Milford",
+"value": 210,
+"source": "Milford,_Virginia"
+},
+{
+"answer": "Timberville",
+"value": 210,
+"source": "Timberville,_Virginia"
+},
+{
+"answer": "Lucketts",
+"value": 206,
+"source": "Lucketts,_Virginia"
+},
+{
+"answer": "Great Bridge",
+"value": 204,
+"source": "Great_Bridge,_Virginia"
+},
+{
+"answer": "Kenbridge",
+"value": 204,
+"source": "Kenbridge,_Virginia"
+},
+{
+"answer": "Huddleston",
+"value": 203,
+"source": "Huddleston,_Virginia"
+},
+{
+"answer": "Innsbrook",
+"value": 188,
+"source": "Innsbrook,_Virginia"
+},
+{
+"answer": "Lanexa",
+"value": 186,
+"source": "Lanexa,_Virginia"
+},
+{
+"answer": "Tabb",
+"value": 185,
+"source": "Tabb,_Virginia"
+},
+{
+"answer": "Weber City",
+"value": 185,
+"source": "Weber_City,_Virginia"
+},
+{
+"answer": "Machipongo",
+"value": 180,
+"source": "Machipongo,_Virginia"
+},
+{
+"answer": "Vansant",
+"value": 178,
+"source": "Vansant,_Virginia"
+},
+{
+"answer": "Toms Brook",
+"value": 176,
+"source": "Toms_Brook,_Virginia"
+},
+{
+"answer": "Grafton",
+"value": 169,
+"source": "Grafton,_Virginia"
+},
+{
+"answer": "Seaford",
+"value": 168,
+"source": "Seaford,_Virginia"
+},
+{
+"answer": "Lee Hall",
+"value": 165,
+"source": "Lee_Hall,_Virginia"
+},
+{
+"answer": "Chuckatuck",
+"value": 164,
+"source": "Chuckatuck,_Virginia"
+},
+{
+"answer": "Oyster",
+"value": 164,
+"source": "Oyster,_Virginia"
+},
+{
+"answer": "Midland",
+"value": 163,
+"source": "Midland,_Virginia"
+},
+{
+"answer": "Lightfoot",
+"value": 159,
+"source": "Lightfoot,_Virginia"
+},
+{
+"answer": "Cloverdale",
+"value": 154,
+"source": "Cloverdale,_Virginia"
+},
+{
+"answer": "Flint Hill",
+"value": null,
+"source": null
+},
+{
+"answer": "Deep Creek",
+"value": 147,
+"source": "Deep_Creek,_Virginia"
+},
+{
+"answer": "Wintergreen",
+"value": 147,
+"source": "Wintergreen,_Virginia"
+},
+{
+"answer": "Bensley",
+"value": 142,
+"source": "Bensley,_Virginia"
+},
+{
+"answer": "Catharpin",
+"value": 132,
+"source": "Catharpin,_Virginia"
+},
+{
+"answer": "Woodlake",
+"value": 123,
+"source": "Woodlake,_Virginia"
+},
+{
+"answer": "Oilville",
+"value": 123,
+"source": "Oilville,_Virginia"
+},
+{
+"answer": "Cheriton",
+"value": 121,
+"source": "Cheriton,_Virginia"
+},
+{
+"answer": "Sussex",
+"value": 116,
+"source": "Sussex,_Virginia"
+},
+{
+"answer": "Massaponax",
+"value": 115,
+"source": "Massaponax,_Virginia"
+},
+{
+"answer": "Crozier",
+"value": 109,
+"source": "Crozier,_Virginia"
+},
+{
+"answer": "Garrisonville",
+"value": 108,
+"source": "Garrisonville,_Virginia"
+},
+{
+"answer": "Maidens",
+"value": 106,
+"source": "Maidens,_Virginia"
+},
+{
+"answer": "Denbigh",
+"value": 104,
+"source": "Denbigh,_Virginia"
+},
+{
+"answer": "Bellwood",
+"value": 100,
+"source": "Bellwood,_Virginia"
+},
+{
+"answer": "Hickory",
+"value": 80,
+"source": "Hickory,_Virginia"
+},
+{
+"answer": "Del Ray",
+"value": 77,
+"source": "Del_Ray"
+},
+{
+"answer": "Kiptopeke",
+"value": 47,
+"source": "Kiptopeke,_Virginia"
+},
+{
+"answer": "Newport",
+"value": 39,
+"source": "Newport,_Virginia"
+},
+{
+"answer": "Locust Grove",
+"value": 39,
+"source": "Locust_Grove,_Virginia"
+},
+{
+"answer": "Driver",
+"value": null,
+"source": null
+}
+]
+}

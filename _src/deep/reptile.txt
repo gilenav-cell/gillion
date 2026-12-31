@@ -1,0 +1,304 @@
+Snake
+Frog
+Turtle
+Crocodile|croc
+Komodo dragon
+Pterodactyl|pterosaur
+Alligator|gator
+Lizard
+Anaconda
+Chameleon
+Salamander
+Monitor lizard|monitor
+Rattlesnake
+Gecko
+Cottonmouth|water moccasin
+Gila monster
+Tortoise
+Black mamba|mamba
+Garter snake
+Iguana
+Adder|puff adder
+Viper
+Newt
+Reticulated python
+Sea turtle
+Boa constrictor|boa
+Corn snake
+Burmese python
+Saltwater crocodile|saltie
+Ball python
+Toad
+Cobra|king cobra
+Tuatara
+Bearded dragon
+Coral snake
+Boomslang
+Gharial
+Basilisk|jesus lizard
+Nile crocodile
+Rat snake
+Skink|blue tongued skink
+King snake|kingsnake
+Caiman
+Slow worm
+Axolotl
+Milk snake
+Timber rattlesnake
+Leatherback|leatherback sea turtle
+Sea snake
+Python
+Tiger snake
+Poison dart frog|poison frog|dart frog
+Hognose snake|hognose
+Green sea turtle|green turtle
+Galapagos tortoise|giant tortoise
+Asp
+Tokay gecko
+Bull snake|gopher snake
+Red-eared slider|red eared slider|slider
+Krait
+Chinese alligator
+Taipan
+Leopard gecko
+Cane toad
+Tree frog
+Alligator snapping turtle
+Frilled lizard|frilled neck lizard|frilled dragon
+Horned lizard|horned toad|horny toad
+Marine iguana
+Thorny devil
+Hawksbill
+Crested gecko
+Terrapin|diamondback terrapin
+Sulcata|sulcata tortoise|african spurred tortoise
+Sidewinder
+Box turtle
+Tegu
+Painted turtle
+Russell's viper|russells viper
+Caecilian
+Snapping turtle
+Hellbender
+Softshell turtle
+Indian cobra
+Tadpole|pollywog
+Gopher tortoise
+Desert tortoise
+American toad
+Goliath frog
+Eastern diamondback
+Tiger salamander
+Siren
+Wood frog
+Anole|green anole
+Copperhead
+Pit viper
+Eastern newt|red eft
+American alligator
+Surinam toad
+Coachwhip
+Bullfrog
+Glass frog
+Crocodile monitor
+Chuckwalla
+Fire salamander
+Gaboon viper
+Western diamondback
+Giant salamander
+Flying dragon|draco
+Nile monitor
+Spring peeper|peeper
+Russian tortoise
+Saw-scaled viper|saw scaled viper
+Water monitor|asian water monitor
+American crocodile
+Egyptian cobra
+Mudpuppy
+Pacman frog|horned frog
+Ringneck snake
+Spotted salamander
+Uromastyx
+African clawed frog
+Mugger crocodile|mugger
+Rinkhals
+Spitting cobra
+Indigo snake
+Jackson's chameleon|jacksons chameleon
+Hermann's tortoise|hermanns tortoise
+Panther chameleon
+Glass lizard|legless lizard
+Pickerel frog
+Carpet python
+Day gecko
+Black caiman
+Olive ridley
+Water snake
+Veiled chameleon
+Wood turtle
+Leopard frog
+Flying snake
+Mojave rattlesnake|mojave green
+Yellow-bellied sea snake|yellow bellied sea snake
+Fer-de-lance|fer de lance
+Rubber boa
+Kemp's ridley|kemps ridley|ridley
+Diamondback|diamondback rattlesnake
+Red-footed tortoise|red footed tortoise|redfoot
+Spectacled caiman
+Emerald tree boa
+Bushmaster
+False gharial|tomistoma
+Sea krait
+Rainbow boa
+Olm
+Woma
+Green tree python
+Perentie
+Prairie rattlesnake
+Brown snake
+Aldabra tortoise
+Greek tortoise
+Snake-necked turtle|snake necked turtle|long necked turtle
+Racer|black racer
+Amphiuma
+Grass snake
+Alligator lizard
+Fire-bellied toad|fire bellied toad
+Savannah monitor
+Brown anole
+Map turtle
+Eyelash viper
+Star tortoise|indian star tortoise
+Pygmy rattlesnake|massasauga
+Orinoco crocodile
+Freshwater crocodile|freshie
+Blanding's turtle|blandings turtle
+Black-headed python|black headed python
+Queen snake
+Mud turtle
+Common lizard|viviparous lizard
+Children's python|childrens python
+Cuban crocodile
+Leopard tortoise
+Worm lizard|amphisbaenian
+DeKay's brown snake|dekays brown snake|dekays snake
+Sand boa
+Flatback
+Pig-nosed turtle|pig nosed turtle|fly river turtle
+Lace monitor|goanna
+Dwarf caiman
+Musk turtle|stinkpot
+Blood python
+Tomato frog
+Blind snake|worm snake
+Green snake
+Ribbon snake
+Mud snake
+Philippine Crocodile
+Bengal Monitor
+Radiated tortoise
+Shingleback|sleepy lizard|bobtail
+Mexican beaded lizard|beaded lizard
+Blue iguana
+House gecko
+Rhinoceros iguana|rhino iguana
+Desert iguana
+Red-eyed tree frog|red eyed tree frog
+Matamata|mata mata
+Loggerhead
+Green basilisk|plumed basilisk
+Green frog
+Fence lizard
+Flying gecko
+Banded gecko
+Spotted turtle
+Dwarf crocodile
+Sand lizard
+File snake
+Collared lizard
+Rosy boa
+Armadillo lizard|armadillo girdled lizard
+Aesculapian snake
+Sailfin lizard|sailfin dragon
+Gargoyle gecko
+Ackie|ackie monitor
+Thread snake
+Green mamba
+Big-headed Turtle|big headed turtle
+Green lizard
+Vine snake
+Spadefoot|spadefoot toad
+Smooth snake
+Pancake tortoise
+Caiman Lizard
+Gray rat snake
+Water dragon|chinese water dragon
+Horned viper
+Rock python|african rock python
+Spiny-tailed iguana|spiny tailed iguana|ctenosaur
+Pine snake
+Jewelled lizard|ocellated lizard
+Wolf snake
+Chicken turtle
+Broad-headed skink|broad headed skink
+Rainbow snake
+Side-blotched lizard|side blotched lizard
+Curly-tailed Lizard|curly tailed lizard|curlytail
+Leaf-tailed gecko|leaf tailed gecko
+Dice snake
+Texas rat snake
+Cooter
+Sunbeam snake
+Bog turtle
+Egg-eating snake|egg eating snake
+Knight anole
+Montpellier snake
+Red-bellied snake|red bellied snake
+Cat snake
+Pygmy chameleon
+Sungazer
+Whiptail|racerunner
+Agama|rainbow agama
+Death adder
+Fire skink
+Fat-tailed gecko|fat tailed gecko
+Japanese rat snake|aodaisho
+Tentacled snake
+Beauty snake
+Night lizard
+Wall lizard
+Zebra-tailed lizard|zebra tailed lizard
+Scarlet snake
+Ground snake
+Kukri Snake
+Chorus frog
+Plated lizard
+Ladder snake
+Patch-nosed snake|patch nosed snake
+Sandfish
+Horseshoe whip snake
+Leaf-nosed snake|leaf nosed snake
+Hook-nosed snake|hook nosed snake
+Shovel-nosed snake|shovel nosed snake
+Fringe-toed lizard|fringe toed lizard
+Long-nosed snake|long nosed snake
+Whip snake
+Black rat snake|eastern rat snake
+Five-lined skink|five lined skink
+Fox snake
+Yellow rat snake
+Lyre snake
+Leopard lizard
+Glossy snake
+Cat-eyed snake|cat eyed snake
+Sharp-tailed snake|sharp tailed snake
+Leopard snake
+Earless lizard
+Keelback
+Earth snake
+Mangrove snake
+Crowned snake
+Trans-Pecos rat snake|trans pecos rat snake
+Night snake
+Pipe snake

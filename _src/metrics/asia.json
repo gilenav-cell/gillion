@@ -1,0 +1,256 @@
+{
+"question": "Name a country in Asia (the Middle East counts)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "China",
+"value": 401566,
+"source": "China"
+},
+{
+"answer": "India",
+"value": 496936,
+"source": "India"
+},
+{
+"answer": "Japan",
+"value": 316643,
+"source": "Japan"
+},
+{
+"answer": "Russia (most of it is in Asia)",
+"value": 337135,
+"source": "Russia"
+},
+{
+"answer": "Israel",
+"value": 347899,
+"source": "Israel"
+},
+{
+"answer": "Philippines",
+"value": 252028,
+"source": "Philippines"
+},
+{
+"answer": "Iran",
+"value": 267943,
+"source": "Iran"
+},
+{
+"answer": "Pakistan",
+"value": 255657,
+"source": "Pakistan"
+},
+{
+"answer": "Turkey (most of it is in Asia)",
+"value": 287017,
+"source": "Turkey"
+},
+{
+"answer": "North Korea",
+"value": 214786,
+"source": "North_Korea"
+},
+{
+"answer": "Singapore",
+"value": 335413,
+"source": "Singapore"
+},
+{
+"answer": "Indonesia",
+"value": 242566,
+"source": "Indonesia"
+},
+{
+"answer": "Vietnam",
+"value": 210796,
+"source": "Vietnam"
+},
+{
+"answer": "Taiwan",
+"value": 279944,
+"source": "Taiwan"
+},
+{
+"answer": "South Korea",
+"value": 190917,
+"source": "South_Korea"
+},
+{
+"answer": "Bangladesh",
+"value": 218628,
+"source": "Bangladesh"
+},
+{
+"answer": "Saudi Arabia",
+"value": 196548,
+"source": "Saudi_Arabia"
+},
+{
+"answer": "Thailand",
+"value": 178438,
+"source": "Thailand"
+},
+{
+"answer": "Malaysia",
+"value": 197242,
+"source": "Malaysia"
+},
+{
+"answer": "Afghanistan",
+"value": 194804,
+"source": "Afghanistan"
+},
+{
+"answer": "Kazakhstan",
+"value": 212693,
+"source": "Kazakhstan"
+},
+{
+"answer": "Myanmar (Burma)",
+"value": 201634,
+"source": "Myanmar"
+},
+{
+"answer": "Sri Lanka",
+"value": 194900,
+"source": "Sri_Lanka"
+},
+{
+"answer": "United Arab Emirates",
+"value": 191390,
+"source": "United_Arab_Emirates"
+},
+{
+"answer": "Nepal",
+"value": 149119,
+"source": "Nepal"
+},
+{
+"answer": "Iraq",
+"value": 114992,
+"source": "Iraq"
+},
+{
+"answer": "Mongolia",
+"value": 132776,
+"source": "Mongolia"
+},
+{
+"answer": "Syria",
+"value": 145272,
+"source": "Syria"
+},
+{
+"answer": "Palestine",
+"value": 179537,
+"source": "Palestine"
+},
+{
+"answer": "Cyprus",
+"value": 197387,
+"source": "Cyprus"
+},
+{
+"answer": "Georgia",
+"value": 181262,
+"source": "Georgia_(country)"
+},
+{
+"answer": "Uzbekistan",
+"value": 156798,
+"source": "Uzbekistan"
+},
+{
+"answer": "Cambodia",
+"value": 115139,
+"source": "Cambodia"
+},
+{
+"answer": "Armenia",
+"value": 171545,
+"source": "Armenia"
+},
+{
+"answer": "Oman",
+"value": 146319,
+"source": "Oman"
+},
+{
+"answer": "Lebanon",
+"value": 132555,
+"source": "Lebanon"
+},
+{
+"answer": "Kyrgyzstan",
+"value": 149465,
+"source": "Kyrgyzstan"
+},
+{
+"answer": "Maldives",
+"value": 132823,
+"source": "Maldives"
+},
+{
+"answer": "Azerbaijan",
+"value": 146837,
+"source": "Azerbaijan"
+},
+{
+"answer": "Jordan",
+"value": 111653,
+"source": "Jordan"
+},
+{
+"answer": "Bhutan",
+"value": 123773,
+"source": "Bhutan"
+},
+{
+"answer": "Laos",
+"value": 98460,
+"source": "Laos"
+},
+{
+"answer": "Yemen",
+"value": 100742,
+"source": "Yemen"
+},
+{
+"answer": "Qatar",
+"value": 94717,
+"source": "Qatar"
+},
+{
+"answer": "Kuwait",
+"value": 91394,
+"source": "Kuwait"
+},
+{
+"answer": "Bahrain",
+"value": 102188,
+"source": "Bahrain"
+},
+{
+"answer": "Turkmenistan",
+"value": 118593,
+"source": "Turkmenistan"
+},
+{
+"answer": "Brunei",
+"value": 113692,
+"source": "Brunei"
+},
+{
+"answer": "East Timor (Timor-Leste)",
+"value": 99299,
+"source": "Timor-Leste"
+},
+{
+"answer": "Tajikistan",
+"value": 88835,
+"source": "Tajikistan"
+}
+]
+}

@@ -1,0 +1,1396 @@
+{
+"question": "Name a movie musical (a film where the characters sing)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "The Wizard of Oz",
+"value": 103740,
+"source": "The_Wizard_of_Oz"
+},
+{
+"answer": "The Sound of Music",
+"value": 100325,
+"source": "The_Sound_of_Music_(film)"
+},
+{
+"answer": "La La Land",
+"value": 102935,
+"source": "La_La_Land"
+},
+{
+"answer": "The Lion King",
+"value": 93326,
+"source": "The_Lion_King"
+},
+{
+"answer": "Mamma Mia!",
+"value": 80158,
+"source": "Mamma_Mia!_(film)"
+},
+{
+"answer": "Grease",
+"value": 67922,
+"source": "Grease_(film)"
+},
+{
+"answer": "Wicked",
+"value": 89690,
+"source": "Wicked_(2024_film)"
+},
+{
+"answer": "Frozen",
+"value": 71757,
+"source": "Frozen_(2013_film)"
+},
+{
+"answer": "The Greatest Showman",
+"value": 86342,
+"source": "The_Greatest_Showman"
+},
+{
+"answer": "Mary Poppins",
+"value": 65105,
+"source": "Mary_Poppins_(film)"
+},
+{
+"answer": "Les Miserables",
+"value": 60443,
+"source": "Les_Misérables_(2012_film)"
+},
+{
+"answer": "Beauty and the Beast",
+"value": 65062,
+"source": "Beauty_and_the_Beast_(1991_film)"
+},
+{
+"answer": "Moana",
+"value": 65729,
+"source": "Moana_(2016_film)"
+},
+{
+"answer": "Moulin Rouge!",
+"value": 60831,
+"source": "Moulin_Rouge!"
+},
+{
+"answer": "The Rocky Horror Picture Show",
+"value": 141135,
+"source": "The_Rocky_Horror_Picture_Show"
+},
+{
+"answer": "Encanto",
+"value": 59437,
+"source": "Encanto"
+},
+{
+"answer": "Aladdin",
+"value": 54494,
+"source": "Aladdin_(1992_Disney_film)"
+},
+{
+"answer": "The Little Mermaid",
+"value": 50585,
+"source": "The_Little_Mermaid_(1989_film)"
+},
+{
+"answer": "Hairspray",
+"value": 42615,
+"source": "Hairspray_(2007_film)"
+},
+{
+"answer": "Coco",
+"value": 99519,
+"source": "Coco_(2017_film)"
+},
+{
+"answer": "High School Musical",
+"value": 38464,
+"source": "High_School_Musical"
+},
+{
+"answer": "Singin' in the Rain",
+"value": 40061,
+"source": "Singin'_in_the_Rain"
+},
+{
+"answer": "Little Shop of Horrors",
+"value": 47621,
+"source": "Little_Shop_of_Horrors_(film)"
+},
+{
+"answer": "West Side Story",
+"value": 34808,
+"source": "West_Side_Story_(1961_film)"
+},
+{
+"answer": "Chicago",
+"value": 36674,
+"source": "Chicago_(2002_film)"
+},
+{
+"answer": "Annie",
+"value": 38574,
+"source": "Annie_(1982_film)"
+},
+{
+"answer": "A Star Is Born",
+"value": 54588,
+"source": "A_Star_Is_Born_(2018_film)"
+},
+{
+"answer": "Mulan",
+"value": 61715,
+"source": "Mulan_(1998_film)"
+},
+{
+"answer": "The Phantom of the Opera",
+"value": 35812,
+"source": "The_Phantom_of_the_Opera_(2004_film)"
+},
+{
+"answer": "Hercules",
+"value": 54303,
+"source": "Hercules_(1997_film)"
+},
+{
+"answer": "Mamma Mia! Here We Go Again",
+"value": 47670,
+"source": "Mamma_Mia!_Here_We_Go_Again"
+},
+{
+"answer": "The Hunchback of Notre Dame",
+"value": 52460,
+"source": "The_Hunchback_of_Notre_Dame_(1996_film)"
+},
+{
+"answer": "Willy Wonka & the Chocolate Factory",
+"value": 62354,
+"source": "Willy_Wonka_&_the_Chocolate_Factory"
+},
+{
+"answer": "Frozen II",
+"value": 45223,
+"source": "Frozen_2"
+},
+{
+"answer": "The Nightmare Before Christmas",
+"value": 59918,
+"source": "The_Nightmare_Before_Christmas"
+},
+{
+"answer": "Into the Woods",
+"value": 32609,
+"source": "Into_the_Woods_(film)"
+},
+{
+"answer": "Snow White and the Seven Dwarfs",
+"value": 48942,
+"source": "Snow_White_and_the_Seven_Dwarfs_(film)"
+},
+{
+"answer": "Cats",
+"value": 29320,
+"source": "Cats_(2019_film)"
+},
+{
+"answer": "Wonka",
+"value": 49412,
+"source": "Wonka_(film)"
+},
+{
+"answer": "Pocahontas",
+"value": 38884,
+"source": "Pocahontas_(1995_film)"
+},
+{
+"answer": "Tangled",
+"value": 37986,
+"source": "Tangled_(2028_film)"
+},
+{
+"answer": "Sing",
+"value": 42096,
+"source": "Sing_(2016_American_film)"
+},
+{
+"answer": "My Fair Lady",
+"value": 28428,
+"source": "My_Fair_Lady_(film)"
+},
+{
+"answer": "Cabaret",
+"value": 32533,
+"source": "Cabaret_(1972_film)"
+},
+{
+"answer": "The Jungle Book",
+"value": 38842,
+"source": "The_Jungle_Book_(1967_film)"
+},
+{
+"answer": "Chitty Chitty Bang Bang",
+"value": 40635,
+"source": "Chitty_Chitty_Bang_Bang"
+},
+{
+"answer": "Dreamgirls",
+"value": 23246,
+"source": "Dreamgirls_(film)"
+},
+{
+"answer": "Sweeney Todd",
+"value": 23537,
+"source": "Sweeney_Todd"
+},
+{
+"answer": "The Blues Brothers",
+"value": 64457,
+"source": "The_Blues_Brothers_(film)"
+},
+{
+"answer": "Anastasia",
+"value": 61242,
+"source": "Anastasia_(1997_film)"
+},
+{
+"answer": "Cinderella",
+"value": 31940,
+"source": "Cinderella_(2015_American_film)"
+},
+{
+"answer": "Oliver!",
+"value": 21428,
+"source": "Oliver!_(film)"
+},
+{
+"answer": "The Prince of Egypt",
+"value": 58623,
+"source": "The_Prince_of_Egypt"
+},
+{
+"answer": "Enchanted",
+"value": 33107,
+"source": "Enchanted_(film)"
+},
+{
+"answer": "Sleeping Beauty",
+"value": 31264,
+"source": "Sleeping_Beauty_(1959_film)"
+},
+{
+"answer": "Rent",
+"value": 18536,
+"source": "Rent_(film)"
+},
+{
+"answer": "Fiddler on the Roof",
+"value": 20583,
+"source": "Fiddler_on_the_Roof_(film)"
+},
+{
+"answer": "Wicked: For Good",
+"value": 74568,
+"source": "Wicked:_For_Good"
+},
+{
+"answer": "Mean Girls",
+"value": 72366,
+"source": "Mean_Girls"
+},
+{
+"answer": "Joker: Folie a Deux",
+"value": 76397,
+"source": "Joker:_Folie_à_Deux"
+},
+{
+"answer": "Trolls",
+"value": 28973,
+"source": "Trolls_(film)"
+},
+{
+"answer": "Hamilton",
+"value": 14366,
+"source": "Hamilton_(2020_film)"
+},
+{
+"answer": "Fame",
+"value": 18495,
+"source": "Fame_(1980_film)"
+},
+{
+"answer": "The Color Purple",
+"value": 43384,
+"source": "The_Color_Purple_(1985_film)"
+},
+{
+"answer": "KPop Demon Hunters",
+"value": 204571,
+"source": "KPop_Demon_Hunters"
+},
+{
+"answer": "Evita",
+"value": 15977,
+"source": "Evita_(1996_film)"
+},
+{
+"answer": "School of Rock",
+"value": 42727,
+"source": "School_of_Rock"
+},
+{
+"answer": "All That Jazz",
+"value": 27535,
+"source": "All_That_Jazz_(film)"
+},
+{
+"answer": "Meet Me in St. Louis",
+"value": 20931,
+"source": "Meet_Me_in_St._Louis"
+},
+{
+"answer": "Funny Girl",
+"value": 15088,
+"source": "Funny_Girl_(film)"
+},
+{
+"answer": "Newsies",
+"value": 20293,
+"source": "Newsies"
+},
+{
+"answer": "Rocketman",
+"value": 39714,
+"source": "Rocketman_(film)"
+},
+{
+"answer": "Hello, Dolly!",
+"value": 14638,
+"source": "Hello,_Dolly!_(film)"
+},
+{
+"answer": "Leo",
+"value": 72549,
+"source": "Leo_(2023_Indian_film)"
+},
+{
+"answer": "The Wiz",
+"value": 24612,
+"source": "The_Wiz_(film)"
+},
+{
+"answer": "A Complete Unknown",
+"value": 65555,
+"source": "A_Complete_Unknown"
+},
+{
+"answer": "Xanadu",
+"value": 24620,
+"source": "Xanadu_(film)"
+},
+{
+"answer": "Bedknobs and Broomsticks",
+"value": 17798,
+"source": "Bedknobs_and_Broomsticks"
+},
+{
+"answer": "Tick, Tick... Boom!",
+"value": 33284,
+"source": "Tick,_Tick..._Boom!_(film)"
+},
+{
+"answer": "Purple Rain",
+"value": 25374,
+"source": "Purple_Rain_(film)"
+},
+{
+"answer": "Bye Bye Birdie",
+"value": 13033,
+"source": "Bye_Bye_Birdie_(1963_film)"
+},
+{
+"answer": "The King and I",
+"value": 11407,
+"source": "The_King_and_I_(1956_film)"
+},
+{
+"answer": "Aladdin (2019)",
+"value": 55548,
+"source": "Aladdin_(2019_film)"
+},
+{
+"answer": "Mufasa: The Lion King",
+"value": 53295,
+"source": "Mufasa:_The_Lion_King"
+},
+{
+"answer": "Yellow Submarine",
+"value": 21076,
+"source": "Yellow_Submarine_(film)"
+},
+{
+"answer": "Tommy",
+"value": 20050,
+"source": "Tommy_(1975_film)"
+},
+{
+"answer": "Labyrinth",
+"value": 51697,
+"source": "Labyrinth_(1986_film)"
+},
+{
+"answer": "Moana 2",
+"value": 51578,
+"source": "Moana_2"
+},
+{
+"answer": "Seven Brides for Seven Brothers",
+"value": 16769,
+"source": "Seven_Brides_for_Seven_Brothers"
+},
+{
+"answer": "The Princess and the Frog",
+"value": 50267,
+"source": "The_Princess_and_the_Frog"
+},
+{
+"answer": "The Lion King (2019)",
+"value": 49922,
+"source": "The_Lion_King_(2019_film)"
+},
+{
+"answer": "The Music Man",
+"value": 10953,
+"source": "The_Music_Man_(1962_film)"
+},
+{
+"answer": "The Muppet Movie",
+"value": 15354,
+"source": "The_Muppet_Movie"
+},
+{
+"answer": "Alice in Wonderland",
+"value": 49368,
+"source": "Alice_in_Wonderland_(2010_film)"
+},
+{
+"answer": "West Side Story (2021)",
+"value": 45834,
+"source": "West_Side_Story_(2021_film)"
+},
+{
+"answer": "Gigi",
+"value": 15711,
+"source": "Gigi_(1958_film)"
+},
+{
+"answer": "Descendants",
+"value": 29191,
+"source": "Descendants_(2015_film)"
+},
+{
+"answer": "South Pacific",
+"value": 10003,
+"source": "South_Pacific_(1958_film)"
+},
+{
+"answer": "Oklahoma!",
+"value": 9685,
+"source": "Oklahoma!_(film)"
+},
+{
+"answer": "Pete's Dragon",
+"value": 14112,
+"source": "Pete's_Dragon_(2016_film)"
+},
+{
+"answer": "Sister Act",
+"value": 27035,
+"source": "Sister_Act"
+},
+{
+"answer": "The Road to El Dorado",
+"value": 42437,
+"source": "The_Road_to_El_Dorado"
+},
+{
+"answer": "Rock of Ages",
+"value": 20376,
+"source": "Rock_of_Ages_(2012_film)"
+},
+{
+"answer": "Tarzan",
+"value": 42181,
+"source": "Tarzan_(1999_film)"
+},
+{
+"answer": "Emilia Perez",
+"value": 25767,
+"source": "Emilia_Pérez"
+},
+{
+"answer": "South Park: Bigger, Longer & Uncut",
+"value": 19796,
+"source": "South_Park:_Bigger,_Longer_&_Uncut"
+},
+{
+"answer": "Sing 2",
+"value": 40370,
+"source": "Sing_2"
+},
+{
+"answer": "The Swan Princess",
+"value": 19253,
+"source": "The_Swan_Princess"
+},
+{
+"answer": "Beauty and the Beast (2017)",
+"value": 40346,
+"source": "Beauty_and_the_Beast_(2017_film)"
+},
+{
+"answer": "Wish",
+"value": 37446,
+"source": "Wish_(film)"
+},
+{
+"answer": "Elvis",
+"value": 39921,
+"source": "Elvis_(2022_film)"
+},
+{
+"answer": "Grease 2",
+"value": 17171,
+"source": "Grease_2"
+},
+{
+"answer": "Burlesque",
+"value": 19487,
+"source": "Burlesque_(2010_American_film)"
+},
+{
+"answer": "All Dogs Go to Heaven",
+"value": 39641,
+"source": "All_Dogs_Go_to_Heaven"
+},
+{
+"answer": "Guys and Dolls",
+"value": 8555,
+"source": "Guys_and_Dolls_(film)"
+},
+{
+"answer": "Annie (1982)",
+"value": 38574,
+"source": "Annie_(1982_film)"
+},
+{
+"answer": "This Is Spinal Tap",
+"value": 37966,
+"source": "This_Is_Spinal_Tap"
+},
+{
+"answer": "Corpse Bride",
+"value": 34935,
+"source": "Corpse_Bride"
+},
+{
+"answer": "Happy Feet",
+"value": 33917,
+"source": "Happy_Feet"
+},
+{
+"answer": "The Little Mermaid (2023)",
+"value": 37367,
+"source": "The_Little_Mermaid_(2023_film)"
+},
+{
+"answer": "A Hard Day's Night",
+"value": 16250,
+"source": "A_Hard_Day's_Night_(film)"
+},
+{
+"answer": "Rio",
+"value": 36233,
+"source": "Rio_(2011_film)"
+},
+{
+"answer": "The Book of Life",
+"value": 34380,
+"source": "The_Book_of_Life_(2014_film)"
+},
+{
+"answer": "The Lorax",
+"value": 33843,
+"source": "The_Lorax_(film)"
+},
+{
+"answer": "An American Tail",
+"value": 33810,
+"source": "An_American_Tail"
+},
+{
+"answer": "The Aristocats",
+"value": 33702,
+"source": "The_Aristocats"
+},
+{
+"answer": "Robin Hood",
+"value": 33460,
+"source": "Robin_Hood_(2010_film)"
+},
+{
+"answer": "An American in Paris",
+"value": 11602,
+"source": "An_American_in_Paris_(film)"
+},
+{
+"answer": "Dancer in the Dark",
+"value": 26359,
+"source": "Dancer_in_the_Dark"
+},
+{
+"answer": "Jesus Christ Superstar",
+"value": 13366,
+"source": "Jesus_Christ_Superstar_(film)"
+},
+{
+"answer": "The Producers",
+"value": 31446,
+"source": "The_Producers_(1967_film)"
+},
+{
+"answer": "In the Heights",
+"value": 16323,
+"source": "In_the_Heights_(film)"
+},
+{
+"answer": "Ella Enchanted",
+"value": 30800,
+"source": "Ella_Enchanted_(film)"
+},
+{
+"answer": "Oliver & Company",
+"value": 29595,
+"source": "Oliver_&_Company"
+},
+{
+"answer": "Mean Girls (2024)",
+"value": 30488,
+"source": "Mean_Girls_(2024_film)"
+},
+{
+"answer": "Nine",
+"value": 15284,
+"source": "Nine_(2009_live-action_film)"
+},
+{
+"answer": "Mary Poppins Returns",
+"value": 29582,
+"source": "Mary_Poppins_Returns"
+},
+{
+"answer": "Dear Evan Hansen",
+"value": 15318,
+"source": "Dear_Evan_Hansen_(film)"
+},
+{
+"answer": "Hairspray (1988)",
+"value": 28891,
+"source": "Hairspray_(1988_film)"
+},
+{
+"answer": "Pinocchio",
+"value": 30165,
+"source": "Pinocchio_(1940_film)"
+},
+{
+"answer": "Better Man",
+"value": 28301,
+"source": "Better_Man_(film)"
+},
+{
+"answer": "Top Hat",
+"value": 10832,
+"source": "Top_Hat"
+},
+{
+"answer": "La Bamba",
+"value": 26795,
+"source": "La_Bamba_(film)"
+},
+{
+"answer": "Peter Pan",
+"value": 28168,
+"source": "Peter_Pan_(1953_film)"
+},
+{
+"answer": "FernGully: The Last Rainforest",
+"value": 26628,
+"source": "FernGully:_The_Last_Rainforest"
+},
+{
+"answer": "Matilda the Musical",
+"value": 15205,
+"source": "Matilda_the_Musical_(film)"
+},
+{
+"answer": "Across the Universe",
+"value": 13459,
+"source": "Across_the_Universe_(film)"
+},
+{
+"answer": "A Goofy Movie",
+"value": 26615,
+"source": "A_Goofy_Movie"
+},
+{
+"answer": "Walk the Line",
+"value": 26307,
+"source": "Walk_the_Line"
+},
+{
+"answer": "James and the Giant Peach",
+"value": 24159,
+"source": "James_and_the_Giant_Peach_(film)"
+},
+{
+"answer": "White Christmas",
+"value": 9238,
+"source": "White_Christmas_(film)"
+},
+{
+"answer": "Ray",
+"value": 24512,
+"source": "Ray_(film)"
+},
+{
+"answer": "Hair",
+"value": 10827,
+"source": "Hair_(film)"
+},
+{
+"answer": "That Thing You Do!",
+"value": 23419,
+"source": "That_Thing_You_Do!"
+},
+{
+"answer": "Walk Hard: The Dewey Cox Story",
+"value": 22697,
+"source": "Walk_Hard:_The_Dewey_Cox_Story"
+},
+{
+"answer": "Once",
+"value": 18322,
+"source": "Once_(film)"
+},
+{
+"answer": "Cinderella (2021)",
+"value": 21351,
+"source": "Cinderella_(2021_American_film)"
+},
+{
+"answer": "The Color Purple (2023)",
+"value": 21079,
+"source": "The_Color_Purple_(2023_film)"
+},
+{
+"answer": "Popeye",
+"value": 20912,
+"source": "Popeye_(film)"
+},
+{
+"answer": "Camp Rock",
+"value": 14565,
+"source": "Camp_Rock"
+},
+{
+"answer": "The Doors",
+"value": 20709,
+"source": "The_Doors_(film)"
+},
+{
+"answer": "Trolls Band Together",
+"value": 20602,
+"source": "Trolls_Band_Together"
+},
+{
+"answer": "Cry-Baby",
+"value": 17572,
+"source": "Cry-Baby"
+},
+{
+"answer": "The Lion King II: Simba's Pride",
+"value": 20164,
+"source": "The_Lion_King_II:_Simba's_Pride"
+},
+{
+"answer": "High School Musical 3",
+"value": 14749,
+"source": "High_School_Musical_3:_Senior_Year"
+},
+{
+"answer": "Yankee Doodle Dandy",
+"value": 7956,
+"source": "Yankee_Doodle_Dandy"
+},
+{
+"answer": "Phantom of the Paradise",
+"value": 19888,
+"source": "Phantom_of_the_Paradise"
+},
+{
+"answer": "Teen Beach Movie",
+"value": 13729,
+"source": "Teen_Beach_Movie"
+},
+{
+"answer": "Kiss Me Kate",
+"value": 6813,
+"source": "Kiss_Me_Kate_(film)"
+},
+{
+"answer": "The Sword in the Stone",
+"value": 19350,
+"source": "The_Sword_in_the_Stone_(1963_film)"
+},
+{
+"answer": "Disenchanted",
+"value": 19120,
+"source": "Disenchanted_(film)"
+},
+{
+"answer": "Annie (2014)",
+"value": 18897,
+"source": "Annie_(2014_film)"
+},
+{
+"answer": "Pink Floyd – The Wall",
+"value": 18865,
+"source": "Pink_Floyd_–_The_Wall"
+},
+{
+"answer": "Bugsy Malone",
+"value": 18185,
+"source": "Bugsy_Malone"
+},
+{
+"answer": "A Chorus Line",
+"value": 6666,
+"source": "A_Chorus_Line_(film)"
+},
+{
+"answer": "Rio 2",
+"value": 17651,
+"source": "Rio_2"
+},
+{
+"answer": "Pitch Perfect 2",
+"value": 17534,
+"source": "Pitch_Perfect_2"
+},
+{
+"answer": "Josie and the Pussycats",
+"value": 17472,
+"source": "Josie_and_the_Pussycats_(film)"
+},
+{
+"answer": "Brigadoon",
+"value": 13312,
+"source": "Brigadoon"
+},
+{
+"answer": "High School Musical 2",
+"value": 12653,
+"source": "High_School_Musical_2"
+},
+{
+"answer": "Trolls World Tour",
+"value": 17393,
+"source": "Trolls_World_Tour"
+},
+{
+"answer": "Crossroads",
+"value": 16796,
+"source": "Crossroads_(2002_film)"
+},
+{
+"answer": "Selena",
+"value": 16423,
+"source": "Selena_(film)"
+},
+{
+"answer": "Sing Street",
+"value": 13993,
+"source": "Sing_Street"
+},
+{
+"answer": "Carousel",
+"value": 4627,
+"source": "Carousel_(film)"
+},
+{
+"answer": "42nd Street",
+"value": 5076,
+"source": "42nd_Street_(film)"
+},
+{
+"answer": "Happy Feet Two",
+"value": 16124,
+"source": "Happy_Feet_Two"
+},
+{
+"answer": "Dumbo",
+"value": 16354,
+"source": "Dumbo_(2019_film)"
+},
+{
+"answer": "Descendants 3",
+"value": 15970,
+"source": "Descendants_3"
+},
+{
+"answer": "Pitch Perfect 3",
+"value": 15713,
+"source": "Pitch_Perfect_3"
+},
+{
+"answer": "Gentlemen Prefer Blondes",
+"value": 15427,
+"source": "Gentlemen_Prefer_Blondes_(1953_film)"
+},
+{
+"answer": "Vivo",
+"value": 13635,
+"source": "Vivo_(film)"
+},
+{
+"answer": "Yentl",
+"value": 12642,
+"source": "Yentl_(film)"
+},
+{
+"answer": "Zombies",
+"value": 15197,
+"source": "Zombies_(2018_film)"
+},
+{
+"answer": "Jersey Boys",
+"value": 7600,
+"source": "Jersey_Boys_(film)"
+},
+{
+"answer": "Charlotte's Web",
+"value": 15126,
+"source": "Charlotte's_Web_(2006_film)"
+},
+{
+"answer": "The Prom",
+"value": 8200,
+"source": "The_Prom_(film)"
+},
+{
+"answer": "Godspell",
+"value": 4192,
+"source": "Godspell_(film)"
+},
+{
+"answer": "The Cheetah Girls",
+"value": 10194,
+"source": "The_Cheetah_Girls_(film)"
+},
+{
+"answer": "Easter Parade",
+"value": 2838,
+"source": "Easter_Parade_(film)"
+},
+{
+"answer": "Spirited",
+"value": 12579,
+"source": "Spirited_(film)"
+},
+{
+"answer": "Quest for Camelot",
+"value": 13819,
+"source": "Quest_for_Camelot"
+},
+{
+"answer": "The Muppet Christmas Carol",
+"value": 11289,
+"source": "The_Muppet_Christmas_Carol"
+},
+{
+"answer": "Lemonade Mouth",
+"value": 13701,
+"source": "Lemonade_Mouth_(film)"
+},
+{
+"answer": "Thumbelina",
+"value": 13557,
+"source": "Thumbelina_(1994_film)"
+},
+{
+"answer": "A Star Is Born (1954)",
+"value": 13393,
+"source": "A_Star_Is_Born_(1954_film)"
+},
+{
+"answer": "Paint Your Wagon",
+"value": 10654,
+"source": "Paint_Your_Wagon_(film)"
+},
+{
+"answer": "Popstar: Never Stop Never Stopping",
+"value": 13235,
+"source": "Popstar:_Never_Stop_Never_Stopping"
+},
+{
+"answer": "The Many Adventures of Winnie the Pooh",
+"value": 13122,
+"source": "The_Many_Adventures_of_Winnie_the_Pooh"
+},
+{
+"answer": "The Return of Jafar",
+"value": 12988,
+"source": "The_Return_of_Jafar"
+},
+{
+"answer": "Coal Miner's Daughter",
+"value": 12914,
+"source": "Coal_Miner's_Daughter_(film)"
+},
+{
+"answer": "Sweet Charity",
+"value": 12292,
+"source": "Sweet_Charity_(film)"
+},
+{
+"answer": "Muppets Most Wanted",
+"value": 12258,
+"source": "Muppets_Most_Wanted"
+},
+{
+"answer": "Victor/Victoria",
+"value": 9488,
+"source": "Victor/Victoria"
+},
+{
+"answer": "The Last Five Years",
+"value": 4733,
+"source": "The_Last_Five_Years_(film)"
+},
+{
+"answer": "Muppet Treasure Island",
+"value": 12242,
+"source": "Muppet_Treasure_Island"
+},
+{
+"answer": "Over the Moon",
+"value": 10951,
+"source": "Over_the_Moon_(2020_film)"
+},
+{
+"answer": "Mulan II",
+"value": 12166,
+"source": "Mulan_II"
+},
+{
+"answer": "Lyle, Lyle, Crocodile",
+"value": 10790,
+"source": "Lyle,_Lyle,_Crocodile_(film)"
+},
+{
+"answer": "Spice World",
+"value": 12160,
+"source": "Spice_World_(film)"
+},
+{
+"answer": "Camelot",
+"value": 8360,
+"source": "Camelot_(film)"
+},
+{
+"answer": "The Buddy Holly Story",
+"value": 11740,
+"source": "The_Buddy_Holly_Story"
+},
+{
+"answer": "Descendants 2",
+"value": 11423,
+"source": "Descendants_2"
+},
+{
+"answer": "Hannah Montana: The Movie",
+"value": 11404,
+"source": "Hannah_Montana:_The_Movie"
+},
+{
+"answer": "Rock-a-Doodle",
+"value": 11380,
+"source": "Rock-a-Doodle"
+},
+{
+"answer": "Aladdin and the King of Thieves",
+"value": 11342,
+"source": "Aladdin_and_the_King_of_Thieves"
+},
+{
+"answer": "Cinderella (1997)",
+"value": 10935,
+"source": "Cinderella_(1997_film)"
+},
+{
+"answer": "Smallfoot",
+"value": 10663,
+"source": "Smallfoot"
+},
+{
+"answer": "Glitter",
+"value": 10625,
+"source": "Glitter_(film)"
+},
+{
+"answer": "Shock Treatment",
+"value": 10426,
+"source": "Shock_Treatment"
+},
+{
+"answer": "Cats Don't Dance",
+"value": 9883,
+"source": "Cats_Don't_Dance"
+},
+{
+"answer": "Annie Get Your Gun",
+"value": 5385,
+"source": "Annie_Get_Your_Gun_(film)"
+},
+{
+"answer": "Let It Shine",
+"value": 9502,
+"source": "Let_It_Shine_(film)"
+},
+{
+"answer": "Help!",
+"value": 9468,
+"source": "Help!_(film)"
+},
+{
+"answer": "Calamity Jane",
+"value": 5299,
+"source": "Calamity_Jane_(1953_film)"
+},
+{
+"answer": "Sgt. Pepper's Lonely Hearts Club Band",
+"value": 9421,
+"source": "Sgt._Pepper's_Lonely_Hearts_Club_Band_(film)"
+},
+{
+"answer": "Pocahontas II",
+"value": 9280,
+"source": "Pocahontas_II:_Journey_to_a_New_World"
+},
+{
+"answer": "Cyrano",
+"value": 9136,
+"source": "Cyrano_(film)"
+},
+{
+"answer": "A Mighty Wind",
+"value": 9052,
+"source": "A_Mighty_Wind"
+},
+{
+"answer": "Funny Face",
+"value": 8865,
+"source": "Funny_Face"
+},
+{
+"answer": "Pennies from Heaven",
+"value": 6136,
+"source": "Pennies_from_Heaven_(1981_film)"
+},
+{
+"answer": "The Muppets Take Manhattan",
+"value": 8689,
+"source": "The_Muppets_Take_Manhattan"
+},
+{
+"answer": "Man of La Mancha",
+"value": 3600,
+"source": "Man_of_La_Mancha_(film)"
+},
+{
+"answer": "Camp Rock 2",
+"value": 8275,
+"source": "Camp_Rock_2:_The_Final_Jam"
+},
+{
+"answer": "Scrooge",
+"value": 3907,
+"source": "Scrooge_(1970_film)"
+},
+{
+"answer": "Thoroughly Modern Millie",
+"value": 8021,
+"source": "Thoroughly_Modern_Millie"
+},
+{
+"answer": "Viva Las Vegas",
+"value": 7635,
+"source": "Viva_Las_Vegas"
+},
+{
+"answer": "The Great Muppet Caper",
+"value": 7397,
+"source": "The_Great_Muppet_Caper"
+},
+{
+"answer": "The Pebble and the Penguin",
+"value": 7374,
+"source": "The_Pebble_and_the_Penguin"
+},
+{
+"answer": "Doctor Dolittle",
+"value": 7220,
+"source": "Doctor_Dolittle_(1967_film)"
+},
+{
+"answer": "Everyone Says I Love You",
+"value": 7166,
+"source": "Everyone_Says_I_Love_You"
+},
+{
+"answer": "Great Balls of Fire!",
+"value": 6955,
+"source": "Great_Balls_of_Fire!_(film)"
+},
+{
+"answer": "On the Town",
+"value": 6673,
+"source": "On_the_Town_(film)"
+},
+{
+"answer": "Annette",
+"value": 6470,
+"source": "Annette_(film)"
+},
+{
+"answer": "Magical Mystery Tour",
+"value": 6431,
+"source": "Magical_Mystery_Tour_(film)"
+},
+{
+"answer": "Follow That Bird",
+"value": 6370,
+"source": "Sesame_Street_Presents:_Follow_That_Bird"
+},
+{
+"answer": "Jailhouse Rock",
+"value": 6320,
+"source": "Jailhouse_Rock_(film)"
+},
+{
+"answer": "Starstruck",
+"value": 6169,
+"source": "Starstruck_(2010_film)"
+},
+{
+"answer": "Blue Hawaii",
+"value": 5894,
+"source": "Blue_Hawaii"
+},
+{
+"answer": "Z-O-M-B-I-E-S 2",
+"value": 5878,
+"source": "Zombies_2"
+},
+{
+"answer": "Anchors Aweigh",
+"value": 5816,
+"source": "Anchors_Aweigh_(film)"
+},
+{
+"answer": "Absolute Beginners",
+"value": 5753,
+"source": "Absolute_Beginners_(film)"
+},
+{
+"answer": "The Cheetah Girls 2",
+"value": 5516,
+"source": "The_Cheetah_Girls_2"
+},
+{
+"answer": "Babes in Toyland",
+"value": 5320,
+"source": "Babes_in_Toyland_(1961_film)"
+},
+{
+"answer": "Sunshine on Leith",
+"value": 5269,
+"source": "Sunshine_on_Leith_(film)"
+},
+{
+"answer": "Holiday Inn",
+"value": 4751,
+"source": "Holiday_Inn_(film)"
+},
+{
+"answer": "Teen Beach 2",
+"value": 4695,
+"source": "Teen_Beach_2"
+},
+{
+"answer": "Romance & Cigarettes",
+"value": 4557,
+"source": "Romance_&_Cigarettes"
+},
+{
+"answer": "The Band Wagon",
+"value": 4424,
+"source": "The_Band_Wagon"
+},
+{
+"answer": "The Pirate Movie",
+"value": 4250,
+"source": "The_Pirate_Movie"
+},
+{
+"answer": "Tom Sawyer",
+"value": 3311,
+"source": "Tom_Sawyer_(1973_film)"
+},
+{
+"answer": "Anna and the Apocalypse",
+"value": 3233,
+"source": "Anna_and_the_Apocalypse"
+},
+{
+"answer": "Show Boat",
+"value": 3158,
+"source": "Show_Boat_(1951_film)"
+},
+{
+"answer": "Swing Time",
+"value": 3131,
+"source": "Swing_Time_(film)"
+},
+{
+"answer": "State Fair",
+"value": 3015,
+"source": "State_Fair_(1945_film)"
+},
+{
+"answer": "Fame (2009)",
+"value": 3010,
+"source": "Fame_(2009_film)"
+},
+{
+"answer": "Jingle Jangle",
+"value": 1980,
+"source": "Jingle_Jangle:_A_Christmas_Journey"
+},
+{
+"answer": "Glee: The 3D Concert Movie",
+"value": 1956,
+"source": "Glee:_The_3D_Concert_Movie"
+}
+]
+}

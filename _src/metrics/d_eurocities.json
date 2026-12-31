@@ -1,0 +1,1931 @@
+{
+"question": "Name a famous city in Europe",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "London",
+"value": 208702,
+"source": "London"
+},
+{
+"answer": "Paris",
+"value": 143930,
+"source": "Paris"
+},
+{
+"answer": "Berlin",
+"value": 138189,
+"source": "Berlin"
+},
+{
+"answer": "Rome",
+"value": 109791,
+"source": "Rome"
+},
+{
+"answer": "Barcelona",
+"value": 92747,
+"source": "Barcelona"
+},
+{
+"answer": "Amsterdam",
+"value": 88351,
+"source": "Amsterdam"
+},
+{
+"answer": "Prague",
+"value": 91241,
+"source": "Prague"
+},
+{
+"answer": "Vienna",
+"value": 88695,
+"source": "Vienna"
+},
+{
+"answer": "Venice",
+"value": 84224,
+"source": "Venice"
+},
+{
+"answer": "Madrid",
+"value": 77826,
+"source": "Madrid"
+},
+{
+"answer": "Edinburgh",
+"value": 93128,
+"source": "Edinburgh"
+},
+{
+"answer": "Athens",
+"value": 80972,
+"source": "Athens"
+},
+{
+"answer": "Istanbul",
+"value": 111217,
+"source": "Istanbul"
+},
+{
+"answer": "Dublin",
+"value": 79551,
+"source": "Dublin"
+},
+{
+"answer": "St. Petersburg",
+"value": 105313,
+"source": "Saint_Petersburg"
+},
+{
+"answer": "Monaco",
+"value": 184172,
+"source": "Monaco"
+},
+{
+"answer": "Moscow",
+"value": 88431,
+"source": "Moscow"
+},
+{
+"answer": "Budapest",
+"value": 76178,
+"source": "Budapest"
+},
+{
+"answer": "Copenhagen",
+"value": 73268,
+"source": "Copenhagen"
+},
+{
+"answer": "Munich",
+"value": 66628,
+"source": "Munich"
+},
+{
+"answer": "Milan",
+"value": 66224,
+"source": "Milan"
+},
+{
+"answer": "Lisbon",
+"value": 59427,
+"source": "Lisbon"
+},
+{
+"answer": "Stockholm",
+"value": 61549,
+"source": "Stockholm"
+},
+{
+"answer": "Florence",
+"value": 55150,
+"source": "Florence"
+},
+{
+"answer": "Warsaw",
+"value": 66761,
+"source": "Warsaw"
+},
+{
+"answer": "Birmingham",
+"value": 99363,
+"source": "Birmingham"
+},
+{
+"answer": "Naples",
+"value": 62803,
+"source": "Naples"
+},
+{
+"answer": "Glasgow",
+"value": 80716,
+"source": "Glasgow"
+},
+{
+"answer": "Manchester",
+"value": 74256,
+"source": "Manchester"
+},
+{
+"answer": "Oslo",
+"value": 49865,
+"source": "Oslo"
+},
+{
+"answer": "Liverpool",
+"value": 73109,
+"source": "Liverpool"
+},
+{
+"answer": "Kyiv",
+"value": 54080,
+"source": "Kyiv"
+},
+{
+"answer": "Krakow",
+"value": 50546,
+"source": "Kraków"
+},
+{
+"answer": "Zurich",
+"value": 48671,
+"source": "Zurich"
+},
+{
+"answer": "Hamburg",
+"value": 60102,
+"source": "Hamburg"
+},
+{
+"answer": "Helsinki",
+"value": 48222,
+"source": "Helsinki"
+},
+{
+"answer": "The Hague",
+"value": 76090,
+"source": "The_Hague"
+},
+{
+"answer": "Frankfurt",
+"value": 57266,
+"source": "Frankfurt"
+},
+{
+"answer": "Cologne",
+"value": 56189,
+"source": "Cologne"
+},
+{
+"answer": "Valencia",
+"value": 51125,
+"source": "Valencia"
+},
+{
+"answer": "Belfast",
+"value": 56778,
+"source": "Belfast"
+},
+{
+"answer": "Marseille",
+"value": 49068,
+"source": "Marseille"
+},
+{
+"answer": "Seville",
+"value": 49643,
+"source": "Seville"
+},
+{
+"answer": "Geneva",
+"value": 44567,
+"source": "Geneva"
+},
+{
+"answer": "Thessaloniki",
+"value": 67510,
+"source": "Thessaloniki"
+},
+{
+"answer": "Reykjavik",
+"value": 51775,
+"source": "Reykjavík"
+},
+{
+"answer": "Nice",
+"value": 40836,
+"source": "Nice"
+},
+{
+"answer": "Belgrade",
+"value": 57344,
+"source": "Belgrade"
+},
+{
+"answer": "Lyon",
+"value": 40740,
+"source": "Lyon"
+},
+{
+"answer": "Cardiff",
+"value": 45354,
+"source": "Cardiff"
+},
+{
+"answer": "Sarajevo",
+"value": 52748,
+"source": "Sarajevo"
+},
+{
+"answer": "Genoa",
+"value": 48097,
+"source": "Genoa"
+},
+{
+"answer": "Newcastle",
+"value": 60680,
+"source": "Newcastle_upon_Tyne"
+},
+{
+"answer": "Oxford",
+"value": 39800,
+"source": "Oxford"
+},
+{
+"answer": "Turin",
+"value": 44588,
+"source": "Turin"
+},
+{
+"answer": "Bologna",
+"value": 43753,
+"source": "Bologna"
+},
+{
+"answer": "Bristol",
+"value": 54674,
+"source": "Bristol"
+},
+{
+"answer": "Porto",
+"value": 36130,
+"source": "Porto"
+},
+{
+"answer": "Bucharest",
+"value": 44935,
+"source": "Bucharest"
+},
+{
+"answer": "Bordeaux",
+"value": 32824,
+"source": "Bordeaux"
+},
+{
+"answer": "Split",
+"value": 41389,
+"source": "Split,_Croatia"
+},
+{
+"answer": "Bratislava",
+"value": 45467,
+"source": "Bratislava"
+},
+{
+"answer": "Leeds",
+"value": 49423,
+"source": "Leeds"
+},
+{
+"answer": "Vatican City",
+"value": 110078,
+"source": "Vatican_City"
+},
+{
+"answer": "Tallinn",
+"value": 44310,
+"source": "Tallinn"
+},
+{
+"answer": "Bath",
+"value": 48489,
+"source": "Bath,_Somerset"
+},
+{
+"answer": "Antwerp",
+"value": 37247,
+"source": "Antwerp"
+},
+{
+"answer": "San Marino",
+"value": 101197,
+"source": "San_Marino"
+},
+{
+"answer": "Sofia",
+"value": 40806,
+"source": "Sofia"
+},
+{
+"answer": "Salzburg",
+"value": 35974,
+"source": "Salzburg"
+},
+{
+"answer": "Strasbourg",
+"value": 50099,
+"source": "Strasbourg"
+},
+{
+"answer": "Palermo",
+"value": 38694,
+"source": "Palermo"
+},
+{
+"answer": "Ljubljana",
+"value": 41709,
+"source": "Ljubljana"
+},
+{
+"answer": "Cambridge",
+"value": 33981,
+"source": "Cambridge"
+},
+{
+"answer": "Dubrovnik",
+"value": 38031,
+"source": "Dubrovnik"
+},
+{
+"answer": "Granada",
+"value": 29327,
+"source": "Granada"
+},
+{
+"answer": "Zagreb",
+"value": 37276,
+"source": "Zagreb"
+},
+{
+"answer": "Gothenburg",
+"value": 40249,
+"source": "Gothenburg"
+},
+{
+"answer": "Vilnius",
+"value": 39016,
+"source": "Vilnius"
+},
+{
+"answer": "Rotterdam",
+"value": 32159,
+"source": "Rotterdam"
+},
+{
+"answer": "York",
+"value": 40065,
+"source": "York"
+},
+{
+"answer": "Bruges",
+"value": 31481,
+"source": "Bruges"
+},
+{
+"answer": "Riga",
+"value": 36609,
+"source": "Riga"
+},
+{
+"answer": "Nuremberg",
+"value": 48601,
+"source": "Nuremberg"
+},
+{
+"answer": "Gibraltar",
+"value": 92477,
+"source": "Gibraltar"
+},
+{
+"answer": "San Sebastian",
+"value": 44740,
+"source": "San_Sebastián"
+},
+{
+"answer": "Brighton",
+"value": 39733,
+"source": "Brighton"
+},
+{
+"answer": "Brussels",
+"value": 21686,
+"source": "City_of_Brussels"
+},
+{
+"answer": "Bilbao",
+"value": 39671,
+"source": "Bilbao"
+},
+{
+"answer": "Gdansk",
+"value": 47393,
+"source": "Gdańsk"
+},
+{
+"answer": "Minsk",
+"value": 31898,
+"source": "Minsk"
+},
+{
+"answer": "Wroclaw",
+"value": 45711,
+"source": "Wrocław"
+},
+{
+"answer": "Cork",
+"value": 33653,
+"source": "Cork_(city)"
+},
+{
+"answer": "Malaga",
+"value": 37512,
+"source": "Málaga"
+},
+{
+"answer": "Bern",
+"value": 27185,
+"source": "Bern"
+},
+{
+"answer": "Sheffield",
+"value": 34841,
+"source": "Sheffield"
+},
+{
+"answer": "Dresden",
+"value": 36977,
+"source": "Dresden"
+},
+{
+"answer": "Leipzig",
+"value": 36877,
+"source": "Leipzig"
+},
+{
+"answer": "Nottingham",
+"value": 31104,
+"source": "Nottingham"
+},
+{
+"answer": "Inverness",
+"value": 31602,
+"source": "Inverness"
+},
+{
+"answer": "Stuttgart",
+"value": 35353,
+"source": "Stuttgart"
+},
+{
+"answer": "Verona",
+"value": 24563,
+"source": "Verona"
+},
+{
+"answer": "Toulouse",
+"value": 31085,
+"source": "Toulouse"
+},
+{
+"answer": "Galway",
+"value": 27425,
+"source": "Galway"
+},
+{
+"answer": "Dusseldorf",
+"value": 32214,
+"source": "Düsseldorf"
+},
+{
+"answer": "Aberdeen",
+"value": 29014,
+"source": "Aberdeen"
+},
+{
+"answer": "Bergen",
+"value": 26384,
+"source": "Bergen"
+},
+{
+"answer": "Malmo",
+"value": 25315,
+"source": "Malmö"
+},
+{
+"answer": "Trieste",
+"value": 39530,
+"source": "Trieste"
+},
+{
+"answer": "Odesa",
+"value": 35098,
+"source": "Odesa"
+},
+{
+"answer": "Skopje",
+"value": 33489,
+"source": "Skopje"
+},
+{
+"answer": "Luxembourg",
+"value": 20148,
+"source": "Luxembourg_City"
+},
+{
+"answer": "Basel",
+"value": 29150,
+"source": "Basel"
+},
+{
+"answer": "Bonn",
+"value": 27986,
+"source": "Bonn"
+},
+{
+"answer": "Hanover",
+"value": 27921,
+"source": "Hanover"
+},
+{
+"answer": "Lviv",
+"value": 29749,
+"source": "Lviv"
+},
+{
+"answer": "Cannes",
+"value": 16392,
+"source": "Cannes"
+},
+{
+"answer": "Lucerne",
+"value": 19297,
+"source": "Lucerne"
+},
+{
+"answer": "Stratford-upon-Avon",
+"value": 23239,
+"source": "Stratford-upon-Avon"
+},
+{
+"answer": "Cordoba",
+"value": 24770,
+"source": "Córdoba,_Spain"
+},
+{
+"answer": "Lille",
+"value": 23532,
+"source": "Lille"
+},
+{
+"answer": "Valletta",
+"value": 28678,
+"source": "Valletta"
+},
+{
+"answer": "Volgograd",
+"value": 36537,
+"source": "Volgograd"
+},
+{
+"answer": "Tirana",
+"value": 26424,
+"source": "Tirana"
+},
+{
+"answer": "Nicosia",
+"value": 27374,
+"source": "Nicosia"
+},
+{
+"answer": "Chisinau",
+"value": 26772,
+"source": "Chișinău"
+},
+{
+"answer": "Heidelberg",
+"value": 23524,
+"source": "Heidelberg"
+},
+{
+"answer": "Bari",
+"value": 27571,
+"source": "Bari"
+},
+{
+"answer": "Derry",
+"value": 35408,
+"source": "Derry"
+},
+{
+"answer": "Toledo",
+"value": 21728,
+"source": "Toledo,_Spain"
+},
+{
+"answer": "Nantes",
+"value": 20799,
+"source": "Nantes"
+},
+{
+"answer": "Pisa",
+"value": 15866,
+"source": "Pisa"
+},
+{
+"answer": "Aarhus",
+"value": 17718,
+"source": "Aarhus"
+},
+{
+"answer": "Canterbury",
+"value": 18982,
+"source": "Canterbury"
+},
+{
+"answer": "Pamplona",
+"value": 20302,
+"source": "Pamplona"
+},
+{
+"answer": "Ghent",
+"value": 26406,
+"source": "Ghent"
+},
+{
+"answer": "Coventry",
+"value": 35487,
+"source": "Coventry"
+},
+{
+"answer": "Southampton",
+"value": 34891,
+"source": "Southampton"
+},
+{
+"answer": "Lausanne",
+"value": 21340,
+"source": "Lausanne"
+},
+{
+"answer": "Kazan",
+"value": 28574,
+"source": "Kazan"
+},
+{
+"answer": "Kharkiv",
+"value": 20812,
+"source": "Kharkiv"
+},
+{
+"answer": "Graz",
+"value": 19644,
+"source": "Graz"
+},
+{
+"answer": "Innsbruck",
+"value": 19109,
+"source": "Innsbruck"
+},
+{
+"answer": "Podgorica",
+"value": 20340,
+"source": "Podgorica"
+},
+{
+"answer": "Tromso",
+"value": 24313,
+"source": "Tromsø"
+},
+{
+"answer": "Utrecht",
+"value": 22347,
+"source": "Utrecht"
+},
+{
+"answer": "Dortmund",
+"value": 17065,
+"source": "Dortmund"
+},
+{
+"answer": "Leicester",
+"value": 27637,
+"source": "Leicester"
+},
+{
+"answer": "Syracuse",
+"value": 29635,
+"source": "Syracuse,_Sicily"
+},
+{
+"answer": "Limerick",
+"value": 24060,
+"source": "Limerick"
+},
+{
+"answer": "Aachen",
+"value": 31602,
+"source": "Aachen"
+},
+{
+"answer": "Catania",
+"value": 19546,
+"source": "Catania"
+},
+{
+"answer": "Davos",
+"value": 23857,
+"source": "World_Economic_Forum"
+},
+{
+"answer": "Plymouth",
+"value": 25222,
+"source": "Plymouth"
+},
+{
+"answer": "Como",
+"value": 24173,
+"source": "Como"
+},
+{
+"answer": "Marbella",
+"value": 23101,
+"source": "Marbella"
+},
+{
+"answer": "Portsmouth",
+"value": 24358,
+"source": "Portsmouth"
+},
+{
+"answer": "Palma",
+"value": 28661,
+"source": "Palma_de_Mallorca"
+},
+{
+"answer": "Siena",
+"value": 17412,
+"source": "Siena"
+},
+{
+"answer": "Saint-Tropez",
+"value": 19773,
+"source": "Saint-Tropez"
+},
+{
+"answer": "Cadiz",
+"value": 27884,
+"source": "Cádiz"
+},
+{
+"answer": "Zaragoza",
+"value": 27248,
+"source": "Zaragoza"
+},
+{
+"answer": "Delphi",
+"value": 26027,
+"source": "Delphi"
+},
+{
+"answer": "Swansea",
+"value": 23116,
+"source": "Swansea"
+},
+{
+"answer": "Avignon",
+"value": 18615,
+"source": "Avignon"
+},
+{
+"answer": "Santiago de Compostela",
+"value": 27026,
+"source": "Santiago_de_Compostela"
+},
+{
+"answer": "Liege",
+"value": 17055,
+"source": "Liège"
+},
+{
+"answer": "Dunkirk",
+"value": 17679,
+"source": "Dunkirk"
+},
+{
+"answer": "Norwich",
+"value": 22932,
+"source": "Norwich"
+},
+{
+"answer": "Cagliari",
+"value": 16045,
+"source": "Cagliari"
+},
+{
+"answer": "Dundee",
+"value": 20028,
+"source": "Dundee"
+},
+{
+"answer": "Rouen",
+"value": 22318,
+"source": "Rouen"
+},
+{
+"answer": "Trondheim",
+"value": 18532,
+"source": "Trondheim"
+},
+{
+"answer": "Chester",
+"value": 21401,
+"source": "Chester"
+},
+{
+"answer": "Blackpool",
+"value": 20529,
+"source": "Blackpool"
+},
+{
+"answer": "Uppsala",
+"value": 16488,
+"source": "Uppsala"
+},
+{
+"answer": "Vaduz",
+"value": 14298,
+"source": "Vaduz"
+},
+{
+"answer": "Stavanger",
+"value": 16543,
+"source": "Stavanger"
+},
+{
+"answer": "Maastricht",
+"value": 16100,
+"source": "Maastricht"
+},
+{
+"answer": "Bremen",
+"value": 22205,
+"source": "Bremen"
+},
+{
+"answer": "Versailles",
+"value": 9931,
+"source": "Versailles,_Yvelines"
+},
+{
+"answer": "Montpellier",
+"value": 20482,
+"source": "Montpellier"
+},
+{
+"answer": "Sintra",
+"value": 14551,
+"source": "Sintra"
+},
+{
+"answer": "Eindhoven",
+"value": 15317,
+"source": "Eindhoven"
+},
+{
+"answer": "Sochi",
+"value": 16395,
+"source": "Sochi"
+},
+{
+"answer": "Calais",
+"value": 14582,
+"source": "Calais"
+},
+{
+"answer": "Kotor",
+"value": 24188,
+"source": "Star_Wars:_Knights_of_the_Old_Republic"
+},
+{
+"answer": "Reims",
+"value": 19083,
+"source": "Reims"
+},
+{
+"answer": "Ravenna",
+"value": 26097,
+"source": "Ravenna"
+},
+{
+"answer": "Poznan",
+"value": 21812,
+"source": "Poznań"
+},
+{
+"answer": "Faro",
+"value": 12633,
+"source": "Faro,_Portugal"
+},
+{
+"answer": "Andorra la Vella",
+"value": 11334,
+"source": "Andorra_la_Vella"
+},
+{
+"answer": "Brno",
+"value": 21793,
+"source": "Brno"
+},
+{
+"answer": "Sorrento",
+"value": 11619,
+"source": "Sorrento"
+},
+{
+"answer": "Plovdiv",
+"value": 21890,
+"source": "Plovdiv"
+},
+{
+"answer": "Lourdes",
+"value": 14977,
+"source": "Lourdes"
+},
+{
+"answer": "Tampere",
+"value": 13593,
+"source": "Tampere"
+},
+{
+"answer": "Turku",
+"value": 13464,
+"source": "Turku"
+},
+{
+"answer": "Lodz",
+"value": 20415,
+"source": "Łódź"
+},
+{
+"answer": "Cluj-Napoca",
+"value": 20960,
+"source": "Cluj-Napoca"
+},
+{
+"answer": "Padua",
+"value": 16740,
+"source": "Padua"
+},
+{
+"answer": "Pristina",
+"value": 21792,
+"source": "Pristina"
+},
+{
+"answer": "Windsor",
+"value": 9827,
+"source": "Windsor,_Berkshire"
+},
+{
+"answer": "Potsdam",
+"value": 17751,
+"source": "Potsdam"
+},
+{
+"answer": "Zermatt",
+"value": 8561,
+"source": "Zermatt"
+},
+{
+"answer": "Haarlem",
+"value": 11511,
+"source": "Haarlem"
+},
+{
+"answer": "Heraklion",
+"value": 21262,
+"source": "Heraklion"
+},
+{
+"answer": "Coimbra",
+"value": 10244,
+"source": "Coimbra"
+},
+{
+"answer": "Delft",
+"value": 11043,
+"source": "Delft"
+},
+{
+"answer": "Braga",
+"value": 10090,
+"source": "Braga"
+},
+{
+"answer": "Parma",
+"value": 13819,
+"source": "Parma"
+},
+{
+"answer": "Olympia",
+"value": 15278,
+"source": "Olympia,_Greece"
+},
+{
+"answer": "Interlaken",
+"value": 7477,
+"source": "Interlaken"
+},
+{
+"answer": "Grenoble",
+"value": 15648,
+"source": "Grenoble"
+},
+{
+"answer": "Dijon",
+"value": 14739,
+"source": "Dijon"
+},
+{
+"answer": "Mainz",
+"value": 16348,
+"source": "Mainz"
+},
+{
+"answer": "Salamanca",
+"value": 15295,
+"source": "Salamanca"
+},
+{
+"answer": "Durham",
+"value": 13976,
+"source": "Durham,_England"
+},
+{
+"answer": "Le Mans",
+"value": 11610,
+"source": "Le_Mans"
+},
+{
+"answer": "Rhodes",
+"value": 11747,
+"source": "Rhodes_(city)"
+},
+{
+"answer": "Novi Sad",
+"value": 18365,
+"source": "Novi_Sad"
+},
+{
+"answer": "Mostar",
+"value": 18193,
+"source": "Mostar"
+},
+{
+"answer": "St Andrews",
+"value": 12191,
+"source": "St_Andrews"
+},
+{
+"answer": "Linz",
+"value": 15718,
+"source": "Linz"
+},
+{
+"answer": "Matera",
+"value": 19919,
+"source": "Matera"
+},
+{
+"answer": "Amalfi",
+"value": 7894,
+"source": "Amalfi"
+},
+{
+"answer": "Dover",
+"value": 8979,
+"source": "Dover"
+},
+{
+"answer": "Rovaniemi",
+"value": 9864,
+"source": "Rovaniemi"
+},
+{
+"answer": "Chamonix",
+"value": 13715,
+"source": "Chamonix"
+},
+{
+"answer": "Hallstatt",
+"value": 14830,
+"source": "Hallstatt"
+},
+{
+"answer": "Portofino",
+"value": 12370,
+"source": "Portofino"
+},
+{
+"answer": "Killarney",
+"value": 9432,
+"source": "Killarney"
+},
+{
+"answer": "Rimini",
+"value": 13869,
+"source": "Rimini"
+},
+{
+"answer": "Timisoara",
+"value": 15090,
+"source": "Timișoara"
+},
+{
+"answer": "Sparta",
+"value": 9693,
+"source": "Sparta_(modern_city)"
+},
+{
+"answer": "Messina",
+"value": 16470,
+"source": "Messina"
+},
+{
+"answer": "Lucca",
+"value": 16141,
+"source": "Lucca"
+},
+{
+"answer": "Lugano",
+"value": 13629,
+"source": "Lugano"
+},
+{
+"answer": "St. Moritz",
+"value": 9260,
+"source": "St._Moritz"
+},
+{
+"answer": "Positano",
+"value": 9327,
+"source": "Positano"
+},
+{
+"answer": "Bergamo",
+"value": 15615,
+"source": "Bergamo"
+},
+{
+"answer": "Bolzano",
+"value": 15946,
+"source": "Bolzano"
+},
+{
+"answer": "Modena",
+"value": 14800,
+"source": "Modena"
+},
+{
+"answer": "Karlovy Vary",
+"value": 12471,
+"source": "Karlovy_Vary"
+},
+{
+"answer": "Limassol",
+"value": 14378,
+"source": "Limassol"
+},
+{
+"answer": "Varna",
+"value": 12488,
+"source": "Varna_(Hinduism)"
+},
+{
+"answer": "Perugia",
+"value": 14629,
+"source": "Perugia"
+},
+{
+"answer": "Segovia",
+"value": 10228,
+"source": "Segovia"
+},
+{
+"answer": "Assisi",
+"value": 9661,
+"source": "Assisi"
+},
+{
+"answer": "Wolfsburg",
+"value": 10463,
+"source": "Wolfsburg"
+},
+{
+"answer": "Lublin",
+"value": 11438,
+"source": "Lublin"
+},
+{
+"answer": "Trento",
+"value": 15292,
+"source": "Trento"
+},
+{
+"answer": "Patras",
+"value": 12794,
+"source": "Patras"
+},
+{
+"answer": "Pilsen",
+"value": 10584,
+"source": "Plzeň"
+},
+{
+"answer": "Salerno",
+"value": 9865,
+"source": "Salerno"
+},
+{
+"answer": "Brescia",
+"value": 14326,
+"source": "Brescia"
+},
+{
+"answer": "Ohrid",
+"value": 10934,
+"source": "Ohrid"
+},
+{
+"answer": "Lecce",
+"value": 11700,
+"source": "Lecce"
+},
+{
+"answer": "Brindisi",
+"value": 10264,
+"source": "Brindisi"
+},
+{
+"answer": "Gallipoli",
+"value": 17322,
+"source": "Gallipoli"
+},
+{
+"answer": "San Gimignano",
+"value": 11730,
+"source": "San_Gimignano"
+},
+{
+"answer": "Taranto",
+"value": 11809,
+"source": "Taranto"
+},
+{
+"answer": "Taormina",
+"value": 10691,
+"source": "Taormina"
+},
+{
+"answer": "Monza",
+"value": 8183,
+"source": "Monza"
+},
+{
+"answer": "Livorno",
+"value": 10294,
+"source": "Livorno"
+},
+{
+"answer": "Sanremo",
+"value": 9030,
+"source": "Sanremo"
+},
+{
+"answer": "Ancona",
+"value": 10009,
+"source": "Ancona"
+},
+{
+"answer": "Corleone",
+"value": 8886,
+"source": "Corleone"
+},
+{
+"answer": "Cortina d'Ampezzo",
+"value": 10187,
+"source": "Cortina_d'Ampezzo"
+},
+{
+"answer": "Debrecen",
+"value": 7586,
+"source": "Debrecen"
+},
+{
+"answer": "Montreux",
+"value": 7073,
+"source": "Montreux"
+},
+{
+"answer": "Mantua",
+"value": 11217,
+"source": "Mantua"
+},
+{
+"answer": "Reggio Calabria",
+"value": 10756,
+"source": "Reggio_Calabria"
+},
+{
+"answer": "Udine",
+"value": 10636,
+"source": "Udine"
+},
+{
+"answer": "Ostia",
+"value": 9037,
+"source": "Ostia_(Rome)"
+},
+{
+"answer": "Vicenza",
+"value": 9182,
+"source": "Vicenza"
+},
+{
+"answer": "Alberobello",
+"value": 7340,
+"source": "Alberobello"
+},
+{
+"answer": "Corinth",
+"value": 5527,
+"source": "Corinth_(modern_city)"
+},
+{
+"answer": "Cefalu",
+"value": 7176,
+"source": "Cefalù"
+},
+{
+"answer": "Ferrara",
+"value": 8527,
+"source": "Ferrara"
+},
+{
+"answer": "Cremona",
+"value": 8091,
+"source": "Cremona"
+},
+{
+"answer": "Treviso",
+"value": 9158,
+"source": "Treviso"
+},
+{
+"answer": "La Spezia",
+"value": 8461,
+"source": "La_Spezia"
+},
+{
+"answer": "Pavia",
+"value": 8766,
+"source": "Pavia"
+},
+{
+"answer": "Orvieto",
+"value": 6880,
+"source": "Orvieto"
+},
+{
+"answer": "Aosta",
+"value": 5997,
+"source": "Aosta"
+},
+{
+"answer": "Pescara",
+"value": 7174,
+"source": "Pescara"
+},
+{
+"answer": "Maranello",
+"value": 6468,
+"source": "Maranello"
+},
+{
+"answer": "Tivoli",
+"value": 6268,
+"source": "Tivoli,_Lazio"
+},
+{
+"answer": "Arezzo",
+"value": 7162,
+"source": "Arezzo"
+},
+{
+"answer": "Montepulciano",
+"value": 5173,
+"source": "Montepulciano"
+},
+{
+"answer": "Volterra",
+"value": 5418,
+"source": "Volterra"
+},
+{
+"answer": "Agrigento",
+"value": 7132,
+"source": "Agrigento"
+},
+{
+"answer": "Foggia",
+"value": 7910,
+"source": "Foggia"
+},
+{
+"answer": "Piacenza",
+"value": 6473,
+"source": "Piacenza"
+},
+{
+"answer": "Caserta",
+"value": 4472,
+"source": "Caserta"
+},
+{
+"answer": "Alba",
+"value": 5649,
+"source": "Alba"
+},
+{
+"answer": "Bellagio",
+"value": 3852,
+"source": "Bellagio,_Lombardy"
+},
+{
+"answer": "Viterbo",
+"value": 4217,
+"source": "Viterbo"
+},
+{
+"answer": "L'Aquila",
+"value": 6242,
+"source": "L'Aquila"
+},
+{
+"answer": "Urbino",
+"value": 6193,
+"source": "Urbino"
+},
+{
+"answer": "Alghero",
+"value": 5807,
+"source": "Alghero"
+},
+{
+"answer": "Civitavecchia",
+"value": 5442,
+"source": "Civitavecchia"
+},
+{
+"answer": "Reggio Emilia",
+"value": 8032,
+"source": "Reggio_Emilia"
+},
+{
+"answer": "Anzio",
+"value": 3909,
+"source": "Anzio"
+},
+{
+"answer": "Avellino",
+"value": 6288,
+"source": "Avellino"
+},
+{
+"answer": "Benevento",
+"value": 6022,
+"source": "Benevento"
+},
+{
+"answer": "Sassari",
+"value": 5176,
+"source": "Sassari"
+},
+{
+"answer": "Frosinone",
+"value": 9435,
+"source": "Frosinone"
+},
+{
+"answer": "Sirmione",
+"value": 3250,
+"source": "Sirmione"
+},
+{
+"answer": "Bassano del Grappa",
+"value": 7193,
+"source": "Bassano_del_Grappa"
+},
+{
+"answer": "Trapani",
+"value": 4613,
+"source": "Trapani"
+},
+{
+"answer": "Spoleto",
+"value": 3005,
+"source": "Spoleto"
+},
+{
+"answer": "Otranto",
+"value": 4812,
+"source": "Otranto"
+},
+{
+"answer": "Prato",
+"value": 5220,
+"source": "Prato"
+},
+{
+"answer": "Catanzaro",
+"value": 5620,
+"source": "Catanzaro"
+},
+{
+"answer": "Olbia",
+"value": 4300,
+"source": "Olbia"
+},
+{
+"answer": "Tropea",
+"value": 5472,
+"source": "Tropea"
+},
+{
+"answer": "Cortona",
+"value": 3697,
+"source": "Cortona"
+},
+{
+"answer": "Varese",
+"value": 4948,
+"source": "Edgard_Varèse"
+},
+{
+"answer": "Marsala",
+"value": 3211,
+"source": "Marsala"
+},
+{
+"answer": "Asti",
+"value": 3759,
+"source": "Asti"
+},
+{
+"answer": "Viareggio",
+"value": 3930,
+"source": "Viareggio"
+},
+{
+"answer": "Pesaro",
+"value": 4432,
+"source": "Pesaro"
+},
+{
+"answer": "Merano",
+"value": 5368,
+"source": "Merano"
+},
+{
+"answer": "Carrara",
+"value": 6189,
+"source": "Carrara"
+},
+{
+"answer": "Aquileia",
+"value": 5997,
+"source": "Aquileia"
+},
+{
+"answer": "Gorizia",
+"value": 5819,
+"source": "Gorizia"
+},
+{
+"answer": "Rapallo",
+"value": 2205,
+"source": "Rapallo"
+},
+{
+"answer": "Vernazza",
+"value": 3539,
+"source": "Vernazza"
+},
+{
+"answer": "Noto",
+"value": 4636,
+"source": "Noto"
+},
+{
+"answer": "Stresa",
+"value": 2005,
+"source": "Stresa"
+},
+{
+"answer": "Ravello",
+"value": 2720,
+"source": "Ravello"
+},
+{
+"answer": "Potenza",
+"value": 4279,
+"source": "Potenza"
+},
+{
+"answer": "Alessandria",
+"value": 4998,
+"source": "Alessandria"
+},
+{
+"answer": "Montalcino",
+"value": 2675,
+"source": "Montalcino"
+},
+{
+"answer": "Cosenza",
+"value": 3895,
+"source": "Cosenza"
+},
+{
+"answer": "Gaeta",
+"value": 5852,
+"source": "Gaeta"
+},
+{
+"answer": "Ragusa",
+"value": 3862,
+"source": "Ragusa,_Sicily"
+},
+{
+"answer": "Ventimiglia",
+"value": 5115,
+"source": "Ventimiglia"
+},
+{
+"answer": "Ostuni",
+"value": 2796,
+"source": "Ostuni"
+},
+{
+"answer": "Imola",
+"value": 4037,
+"source": "Imola"
+},
+{
+"answer": "Novara",
+"value": 3865,
+"source": "Novara"
+},
+{
+"answer": "Savona",
+"value": 4445,
+"source": "Savona"
+},
+{
+"answer": "Pistoia",
+"value": 2881,
+"source": "Pistoia"
+},
+{
+"answer": "Cuneo",
+"value": 3281,
+"source": "Cuneo"
+},
+{
+"answer": "Belluno",
+"value": 2922,
+"source": "Belluno"
+},
+{
+"answer": "Crotone",
+"value": 5160,
+"source": "Crotone"
+},
+{
+"answer": "Frascati",
+"value": 2349,
+"source": "Frascati"
+},
+{
+"answer": "Campobasso",
+"value": 4290,
+"source": "Campobasso"
+},
+{
+"answer": "Grosseto",
+"value": 3187,
+"source": "Grosseto"
+},
+{
+"answer": "Ascoli Piceno",
+"value": 4156,
+"source": "Ascoli_Piceno"
+},
+{
+"answer": "Chioggia",
+"value": 2749,
+"source": "Chioggia"
+},
+{
+"answer": "Lecco",
+"value": 3209,
+"source": "Lecco"
+},
+{
+"answer": "Cassino",
+"value": 3688,
+"source": "Cassino"
+},
+{
+"answer": "Polignano a Mare",
+"value": 4060,
+"source": "Polignano_a_Mare"
+},
+{
+"answer": "Gubbio",
+"value": 3276,
+"source": "Gubbio"
+},
+{
+"answer": "Pordenone",
+"value": 2610,
+"source": "Pordenone"
+},
+{
+"answer": "Terni",
+"value": 3014,
+"source": "Terni"
+},
+{
+"answer": "Corniglia",
+"value": 1116,
+"source": "Corniglia"
+},
+{
+"answer": "Riva del Garda",
+"value": 2645,
+"source": "Riva_del_Garda"
+},
+{
+"answer": "Imperia",
+"value": 2544,
+"source": "Imperia"
+},
+{
+"answer": "Courmayeur",
+"value": 1708,
+"source": "Courmayeur"
+},
+{
+"answer": "Modica",
+"value": 1468,
+"source": "Modica"
+},
+{
+"answer": "Monopoli",
+"value": 3426,
+"source": "Monopoli"
+},
+{
+"answer": "Massa",
+"value": 2278,
+"source": "Massa,_Tuscany"
+},
+{
+"answer": "Livigno",
+"value": 2513,
+"source": "Livigno"
+},
+{
+"answer": "Rieti",
+"value": 2576,
+"source": "Rieti"
+},
+{
+"answer": "Rovigo",
+"value": 1196,
+"source": "Rovigo"
+},
+{
+"answer": "Desenzano",
+"value": 1987,
+"source": "Desenzano_del_Garda"
+},
+{
+"answer": "Bormio",
+"value": 2028,
+"source": "Bormio"
+},
+{
+"answer": "Barletta",
+"value": 2664,
+"source": "Barletta"
+},
+{
+"answer": "Enna",
+"value": 2782,
+"source": "Enna"
+},
+{
+"answer": "Chieti",
+"value": 2444,
+"source": "Chieti"
+},
+{
+"answer": "Todi",
+"value": 1977,
+"source": "Todi"
+},
+{
+"answer": "Trani",
+"value": 2492,
+"source": "Trani"
+},
+{
+"answer": "Macerata",
+"value": 2321,
+"source": "Macerata"
+},
+{
+"answer": "Sondrio",
+"value": 1405,
+"source": "Sondrio"
+},
+{
+"answer": "Foligno",
+"value": 1611,
+"source": "Foligno"
+},
+{
+"answer": "Teramo",
+"value": 1783,
+"source": "Teramo"
+},
+{
+"answer": "Loreto",
+"value": 1835,
+"source": "Loreto,_Marche"
+},
+{
+"answer": "Caltanissetta",
+"value": 2007,
+"source": "Caltanissetta"
+},
+{
+"answer": "Nuoro",
+"value": 1623,
+"source": "Nuoro"
+},
+{
+"answer": "Oristano",
+"value": 1399,
+"source": "Oristano"
+},
+{
+"answer": "Savoca",
+"value": 1294,
+"source": "Savoca"
+}
+]
+}

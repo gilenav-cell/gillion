@@ -1,0 +1,396 @@
+Latina
+Fiumicino
+Ostia Antica
+Tarquinia
+Bracciano
+Subiaco
+Nettuno
+Terracina
+Sperlonga
+Formia
+Fiuggi
+Civita di Bagnoregio
+Bolsena
+Bagnoregio
+Castel Gandolfo
+Ariccia
+Albano Laziale
+Velletri
+Pomezia
+Guidonia
+Aprilia
+Monterotondo
+Cerveteri
+Ladispoli
+Santa Marinella
+Narni
+Orte
+Amelia
+Norcia
+Cascia
+Città di Castello|citta di castello
+Montefalco
+Spello
+Bevagna
+Deruta
+Castiglione del Lago
+Passignano sul Trasimeno
+Chiusi
+Pienza
+Monteriggioni
+Colle di Val d'Elsa
+Poggibonsi
+Certaldo
+Empoli
+Vinci
+Fiesole
+Greve in Chianti
+Radda in Chianti
+Castellina in Chianti
+Panzano
+San Miniato
+Pontedera
+Forte dei Marmi
+Pietrasanta
+Camaiore
+Massa Marittima
+Piombino
+Portoferraio
+Orbetello
+Porto Ercole
+Porto Santo Stefano
+Pitigliano
+Sorano
+Sovana
+Saturnia
+Capalbio
+Follonica
+Castiglione della Pescaia
+Cecina
+Bolgheri
+Montecatini Terme
+Pescia
+Collodi
+Barga
+Bagni di Lucca
+Abetone
+Anghiari
+Sansepolcro
+Poppi
+Scarperia
+Borgo San Lorenzo
+Carpi
+Sassuolo
+Fidenza
+Salsomaggiore Terme
+Busseto
+Bobbio
+Faenza
+Forlì|forli
+Cesena
+Cesenatico
+Riccione
+Cattolica
+Cervia
+Milano Marittima
+Comacchio
+Lugo
+Brisighella
+Dozza
+San Leo
+Gradara
+Fano
+Senigallia
+Jesi
+Fabriano
+Recanati
+Fermo
+Porto San Giorgio
+San Benedetto del Tronto
+Civitanova Marche
+Camerino
+Tolentino
+Sulmona
+Vasto
+Lanciano
+Ortona
+Avezzano
+Scanno
+Pescasseroli
+Roccaraso
+Termoli
+Isernia
+Agnone
+Pozzuoli
+Bacoli
+Ercolano
+Torre del Greco
+Torre Annunziata
+Castellammare di Stabia
+Vico Equense
+Massa Lubrense
+Praiano
+Maiori
+Minori
+Atrani
+Cetara
+Vietri sul Mare
+Paestum
+Agropoli
+Castellabate
+Palinuro
+Sapri
+Eboli
+Battipaglia
+Nocera Inferiore
+Cava de' Tirreni|cava de tirreni
+Nola
+Aversa
+Capua
+Santa Maria Capua Vetere
+Maddaloni
+Ariano Irpino
+Anacapri
+Forio
+Casamicciola Terme
+Altamura
+Gravina in Puglia
+Bitonto
+Molfetta
+Andria
+Bisceglie
+Giovinazzo
+Locorotondo
+Martina Franca
+Cisternino
+Fasano
+Ceglie Messapica
+Grottaglie
+Manduria
+Nardò|nardo
+Galatina
+Santa Maria di Leuca|leuca
+Castro
+Vieste
+Peschici
+Manfredonia
+San Giovanni Rotondo
+Monte Sant'Angelo
+Lucera
+San Severo
+Cerignola
+Maratea
+Melfi
+Venosa
+Pisticci
+Metaponto
+Policoro
+Craco
+Scilla
+Pizzo
+Vibo Valentia
+Lamezia Terme
+Soverato
+Gerace
+Stilo
+Locri
+Rossano
+Corigliano
+Paola
+Scalea
+Diamante
+Castrovillari
+Monreale
+Mondello
+Bagheria
+Termini Imerese
+Erice
+Castellammare del Golfo
+San Vito Lo Capo
+Mazara del Vallo
+Sciacca
+Selinunte
+Segesta
+Piazza Armerina
+Caltagirone
+Gela
+Licata
+Scicli
+Marzamemi
+Avola
+Augusta
+Acireale
+Giardini Naxos
+Milazzo
+Lipari
+Tindari
+Patti
+Castelbuono
+Gangi
+Nicolosi
+Bronte
+Randazzo
+Linguaglossa
+Favignana
+Pantelleria
+Porto Cervo
+Arzachena
+Palau
+La Maddalena
+Santa Teresa Gallura
+Castelsardo
+Stintino
+Bosa
+Porto Torres
+Tempio Pausania
+San Teodoro
+Orosei
+Dorgali
+Cala Gonone
+Orgosolo
+Tortolì|tortoli
+Villasimius
+Pula
+Carbonia
+Iglesias
+Sant'Antioco
+Carloforte
+Barumini
+Sestriere
+Bardonecchia
+Susa
+Ivrea
+Biella
+Vercelli
+Verbania
+Domodossola
+Orta San Giulio
+Arona
+Cannobio
+Casale Monferrato
+Acqui Terme
+Tortona
+Novi Ligure
+Barolo
+Barbaresco
+La Morra
+Bra
+Saluzzo
+Mondovì|mondovi
+Fossano
+Pinerolo
+Moncalieri
+Rivoli
+Venaria Reale
+Chivasso
+Breuil-Cervinia|cervinia
+Gressoney
+Cogne
+Saint-Vincent
+La Thuile
+Santa Margherita Ligure
+Camogli
+Sestri Levante
+Chiavari
+Recco
+Lerici
+Portovenere|porto venere
+Monterosso al Mare|monterosso
+Manarola
+Riomaggiore
+Levanto
+Sarzana
+Alassio
+Albenga
+Finale Ligure
+Noli
+Varazze
+Bordighera
+Dolceacqua
+Diano Marina
+Busto Arsizio
+Legnano
+Gallarate
+Saronno
+Sesto San Giovanni
+Rho
+Cinisello Balsamo
+Lodi
+Crema
+Vigevano
+Voghera
+Erba
+Cantù|cantu
+Menaggio
+Varenna
+Tremezzo
+Cernobbio
+Lenno
+Bellano
+Mandello del Lario
+Chiavenna
+Tirano
+Aprica
+Ponte di Legno
+Edolo
+Iseo
+Lovere
+Salò|salo
+Gardone Riviera
+Limone sul Garda
+Malcesine
+Bardolino
+Lazise
+Peschiera del Garda
+Garda
+Torbole
+Arco
+Rovereto
+Levico Terme
+Madonna di Campiglio
+Pinzolo
+Canazei
+Moena
+Cavalese
+San Martino di Castrozza
+Bressanone|brixen
+Brunico|bruneck
+Vipiteno|sterzing
+Ortisei
+Selva di Val Gardena|selva
+Corvara
+San Candido|innichen
+Dobbiaco|toblach
+Chiusa|klausen
+Caldaro
+Feltre
+Asiago
+Marostica
+Cittadella
+Castelfranco Veneto
+Conegliano
+Valdobbiadene
+Vittorio Veneto
+Jesolo
+Caorle
+Bibione
+Mestre
+Burano
+Torcello
+Abano Terme
+Montagnana
+Este
+Arquà Petrarca|arqua petrarca
+Soave
+Legnago
+Adria
+Grado
+Lignano Sabbiadoro|lignano
+Palmanova
+Cividale del Friuli
+Monfalcone
+Muggia
+Tarvisio
+Spilimbergo
+San Daniele del Friuli
+Sacile

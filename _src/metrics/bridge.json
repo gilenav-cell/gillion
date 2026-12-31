@@ -1,0 +1,3081 @@
+{
+"question": "Name a famous bridge, tunnel, dam or canal",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Golden Gate Bridge",
+"value": 52399,
+"source": "Golden_Gate_Bridge"
+},
+{
+"answer": "Brooklyn Bridge",
+"value": 42441,
+"source": "Brooklyn_Bridge"
+},
+{
+"answer": "Panama Canal",
+"value": 60825,
+"source": "Panama_Canal"
+},
+{
+"answer": "Hoover Dam",
+"value": 46100,
+"source": "Hoover_Dam"
+},
+{
+"answer": "Suez Canal",
+"value": 57376,
+"source": "Suez_Canal"
+},
+{
+"answer": "London Bridge",
+"value": 28353,
+"source": "London_Bridge"
+},
+{
+"answer": "Tower Bridge",
+"value": 28142,
+"source": "Tower_Bridge"
+},
+{
+"answer": "Channel Tunnel",
+"value": 57275,
+"source": "Channel_Tunnel"
+},
+{
+"answer": "Erie Canal",
+"value": 34211,
+"source": "Erie_Canal"
+},
+{
+"answer": "Chesapeake Bay Bridge-Tunnel",
+"value": 13142,
+"source": "Chesapeake_Bay_Bridge–Tunnel"
+},
+{
+"answer": "Bay Bridge",
+"value": 18182,
+"source": "Chesapeake_Bay_Bridge"
+},
+{
+"answer": "George Washington Bridge",
+"value": 16337,
+"source": "George_Washington_Bridge"
+},
+{
+"answer": "Sydney Harbour Bridge",
+"value": 16361,
+"source": "Sydney_Harbour_Bridge"
+},
+{
+"answer": "Three Gorges Dam",
+"value": 44614,
+"source": "Three_Gorges_Dam"
+},
+{
+"answer": "Verrazzano-Narrows Bridge",
+"value": 19062,
+"source": "Verrazzano–Narrows_Bridge"
+},
+{
+"answer": "Mackinac Bridge",
+"value": 12950,
+"source": "Mackinac_Bridge"
+},
+{
+"answer": "Holland Tunnel",
+"value": 7514,
+"source": "Holland_Tunnel"
+},
+{
+"answer": "Lincoln Tunnel",
+"value": 6917,
+"source": "Lincoln_Tunnel"
+},
+{
+"answer": "Manhattan Bridge",
+"value": 7985,
+"source": "Manhattan_Bridge"
+},
+{
+"answer": "Seven Mile Bridge",
+"value": 9834,
+"source": "Seven_Mile_Bridge"
+},
+{
+"answer": "Sunshine Skyway Bridge",
+"value": 15853,
+"source": "Sunshine_Skyway_Bridge"
+},
+{
+"answer": "Lake Pontchartrain Causeway",
+"value": 33387,
+"source": "Lake_Pontchartrain_Causeway"
+},
+{
+"answer": "Big Dig",
+"value": 10885,
+"source": "Big_Dig"
+},
+{
+"answer": "Ponte Vecchio",
+"value": 10396,
+"source": "Ponte_Vecchio"
+},
+{
+"answer": "Rialto Bridge",
+"value": 5917,
+"source": "Rialto_Bridge"
+},
+{
+"answer": "Queensboro Bridge",
+"value": 7479,
+"source": "Queensboro_Bridge"
+},
+{
+"answer": "Aswan Dam",
+"value": 12570,
+"source": "Aswan_High_Dam"
+},
+{
+"answer": "Grand Coulee Dam",
+"value": 10284,
+"source": "Grand_Coulee_Dam"
+},
+{
+"answer": "Verrazzano Bridge",
+"value": 19062,
+"source": "Verrazzano–Narrows_Bridge"
+},
+{
+"answer": "Love Canal",
+"value": 19199,
+"source": "Love_Canal"
+},
+{
+"answer": "Tacoma Narrows Bridge",
+"value": 6375,
+"source": "Tacoma_Narrows_Bridge"
+},
+{
+"answer": "Williamsburg Bridge",
+"value": 5825,
+"source": "Williamsburg_Bridge"
+},
+{
+"answer": "Glen Canyon Dam",
+"value": 7599,
+"source": "Glen_Canyon_Dam"
+},
+{
+"answer": "New River Gorge Bridge",
+"value": 5655,
+"source": "New_River_Gorge_Bridge"
+},
+{
+"answer": "Intracoastal Waterway",
+"value": 12028,
+"source": "Intracoastal_Waterway"
+},
+{
+"answer": "Edmund Pettus Bridge",
+"value": 4312,
+"source": "Edmund_Pettus_Bridge"
+},
+{
+"answer": "Welland Canal",
+"value": 8968,
+"source": "Welland_Canal"
+},
+{
+"answer": "Soo Locks",
+"value": 8038,
+"source": "Soo_Locks"
+},
+{
+"answer": "Hampton Roads Bridge-Tunnel",
+"value": 2664,
+"source": "Hampton_Roads_Bridge–Tunnel"
+},
+{
+"answer": "Bridge on the River Kwai",
+"value": 13653,
+"source": "Burma_Railway"
+},
+{
+"answer": "Triborough Bridge",
+"value": 5201,
+"source": "Robert_F._Kennedy_Bridge"
+},
+{
+"answer": "Brooklyn-Battery Tunnel",
+"value": 4603,
+"source": "Brooklyn–Battery_Tunnel"
+},
+{
+"answer": "Ambassador Bridge",
+"value": 7000,
+"source": "Ambassador_Bridge"
+},
+{
+"answer": "Millau Viaduct",
+"value": 13440,
+"source": "Millau_Viaduct"
+},
+{
+"answer": "Charles Bridge",
+"value": 11588,
+"source": "Charles_Bridge"
+},
+{
+"answer": "Benjamin Franklin Bridge",
+"value": 3267,
+"source": "Benjamin_Franklin_Bridge"
+},
+{
+"answer": "Lions Gate Bridge",
+"value": 3944,
+"source": "Lions_Gate_Bridge"
+},
+{
+"answer": "Ravenel Bridge",
+"value": 3543,
+"source": "Arthur_Ravenel_Jr._Bridge"
+},
+{
+"answer": "Confederation Bridge",
+"value": 9259,
+"source": "Confederation_Bridge"
+},
+{
+"answer": "Millennium Bridge",
+"value": 6899,
+"source": "Millennium_Bridge,_London"
+},
+{
+"answer": "Oresund Bridge",
+"value": 21435,
+"source": "Øresund_Bridge"
+},
+{
+"answer": "Forth Bridge",
+"value": 13747,
+"source": "Forth_Bridge"
+},
+{
+"answer": "C&O Canal",
+"value": 4460,
+"source": "Chesapeake_and_Ohio_Canal"
+},
+{
+"answer": "Itaipu Dam",
+"value": 10604,
+"source": "Itaipu_Dam"
+},
+{
+"answer": "Bosphorus Bridge",
+"value": 6145,
+"source": "Bosphorus_Bridge"
+},
+{
+"answer": "Royal Gorge Bridge",
+"value": 4214,
+"source": "Royal_Gorge_Bridge"
+},
+{
+"answer": "Corinth Canal",
+"value": 15625,
+"source": "Corinth_Canal"
+},
+{
+"answer": "Zakim Bridge",
+"value": 3811,
+"source": "Leonard_P._Zakim_Bunker_Hill_Memorial_Bridge"
+},
+{
+"answer": "Peace Bridge",
+"value": 2876,
+"source": "Peace_Bridge"
+},
+{
+"answer": "Pont Neuf",
+"value": 4849,
+"source": "Pont_Neuf"
+},
+{
+"answer": "Stari Most",
+"value": 8839,
+"source": "Stari_Most"
+},
+{
+"answer": "Delaware Memorial Bridge",
+"value": 2383,
+"source": "Delaware_Memorial_Bridge"
+},
+{
+"answer": "Bonneville Dam",
+"value": 3068,
+"source": "Bonneville_Dam"
+},
+{
+"answer": "Kiel Canal",
+"value": 8740,
+"source": "Kiel_Canal"
+},
+{
+"answer": "Detroit-Windsor Tunnel",
+"value": 2908,
+"source": "Detroit–Windsor_Tunnel"
+},
+{
+"answer": "Eisenhower Tunnel",
+"value": 4611,
+"source": "Eisenhower_Tunnel"
+},
+{
+"answer": "Cape Cod Canal",
+"value": 2730,
+"source": "Cape_Cod_Canal"
+},
+{
+"answer": "Gotthard Tunnel",
+"value": 4589,
+"source": "Gotthard_Tunnel"
+},
+{
+"answer": "Clifton Suspension Bridge",
+"value": 9086,
+"source": "Clifton_Suspension_Bridge"
+},
+{
+"answer": "Mont Blanc Tunnel",
+"value": 4459,
+"source": "Mont_Blanc_Tunnel"
+},
+{
+"answer": "Akashi Kaikyo Bridge",
+"value": 6164,
+"source": "Akashi_Kaikyo_Bridge"
+},
+{
+"answer": "Woodrow Wilson Bridge",
+"value": 1836,
+"source": "Woodrow_Wilson_Bridge"
+},
+{
+"answer": "Coronado Bridge",
+"value": 2899,
+"source": "San_Diego–Coronado_Bridge"
+},
+{
+"answer": "Humber Bridge",
+"value": 8447,
+"source": "Humber_Bridge"
+},
+{
+"answer": "Bixby Bridge",
+"value": 4544,
+"source": "Bixby_Bridge"
+},
+{
+"answer": "25 de Abril Bridge",
+"value": 7009,
+"source": "25_de_Abril_Bridge"
+},
+{
+"answer": "Midtown Tunnel",
+"value": 2081,
+"source": "Queens–Midtown_Tunnel"
+},
+{
+"answer": "Arlington Memorial Bridge",
+"value": 1715,
+"source": "Arlington_Memorial_Bridge"
+},
+{
+"answer": "Roebling Bridge",
+"value": 4215,
+"source": "John_A._Roebling_Suspension_Bridge"
+},
+{
+"answer": "Baltimore Harbor Tunnel",
+"value": 1330,
+"source": "Baltimore_Harbor_Tunnel"
+},
+{
+"answer": "Vasco da Gama Bridge",
+"value": 4547,
+"source": "Vasco_da_Gama_Bridge"
+},
+{
+"answer": "Westminster Bridge",
+"value": 2795,
+"source": "Westminster_Bridge"
+},
+{
+"answer": "Iron Bridge",
+"value": 4825,
+"source": "The_Iron_Bridge"
+},
+{
+"answer": "Bridge of Sighs",
+"value": 1179,
+"source": "Bridge_of_Sighs,_Cambridge"
+},
+{
+"answer": "Oroville Dam",
+"value": 3493,
+"source": "Oroville_Dam"
+},
+{
+"answer": "Astoria-Megler Bridge",
+"value": 4966,
+"source": "Astoria–Megler_Bridge"
+},
+{
+"answer": "Monitor-Merrimac Bridge-Tunnel",
+"value": 1224,
+"source": "Monitor–Merrimac_Memorial_Bridge–Tunnel"
+},
+{
+"answer": "Mosul Dam",
+"value": 19304,
+"source": "Mosul_Dam"
+},
+{
+"answer": "Ram Setu",
+"value": 17749,
+"source": "Adam's_Bridge"
+},
+{
+"answer": "Throgs Neck Bridge",
+"value": 2541,
+"source": "Throgs_Neck_Bridge"
+},
+{
+"answer": "Falkirk Wheel",
+"value": 15853,
+"source": "Falkirk_Wheel"
+},
+{
+"answer": "Saint Lawrence Seaway",
+"value": 13961,
+"source": "St._Lawrence_Seaway"
+},
+{
+"answer": "Vincent Thomas Bridge",
+"value": 3875,
+"source": "Vincent_Thomas_Bridge"
+},
+{
+"answer": "Vajont Dam",
+"value": 14210,
+"source": "Vajont_Dam"
+},
+{
+"answer": "Pont du Gard",
+"value": 11767,
+"source": "Pont_du_Gard"
+},
+{
+"answer": "Howrah Bridge",
+"value": 11635,
+"source": "Howrah_Bridge"
+},
+{
+"answer": "Grand Ethiopian Renaissance Dam",
+"value": 12019,
+"source": "Grand_Ethiopian_Renaissance_Dam"
+},
+{
+"answer": "Hong Kong–Zhuhai–Macau Bridge",
+"value": 11620,
+"source": "Hong_Kong–Zhuhai–Macau_Bridge"
+},
+{
+"answer": "Capilano Suspension Bridge",
+"value": 3388,
+"source": "Capilano_Suspension_Bridge"
+},
+{
+"answer": "Chenab Rail Bridge",
+"value": 11379,
+"source": "Chenab_Rail_Bridge"
+},
+{
+"answer": "Danyang–Kunshan Grand Bridge",
+"value": 10851,
+"source": "Danyang–Kunshan_Grand_Bridge"
+},
+{
+"answer": "St. Francis Dam",
+"value": 13025,
+"source": "St._Francis_Dam"
+},
+{
+"answer": "1915 Çanakkale Bridge",
+"value": 10013,
+"source": "1915_Çanakkale_Bridge"
+},
+{
+"answer": "Crimean Bridge",
+"value": 9936,
+"source": "Crimean_Bridge"
+},
+{
+"answer": "I-35W Mississippi River bridge",
+"value": 9148,
+"source": "I-35W_Mississippi_River_bridge"
+},
+{
+"answer": "Fehmarn Belt Tunnel",
+"value": 8674,
+"source": "Fehmarnbelt_tunnel"
+},
+{
+"answer": "Whitestone Bridge",
+"value": 2213,
+"source": "Bronx–Whitestone_Bridge"
+},
+{
+"answer": "Bhakra Dam",
+"value": 8437,
+"source": "Bhakra_Dam"
+},
+{
+"answer": "Strait of Messina Bridge",
+"value": 7922,
+"source": "Strait_of_Messina_Bridge"
+},
+{
+"answer": "Glenfinnan Viaduct",
+"value": 7909,
+"source": "Glenfinnan_Viaduct"
+},
+{
+"answer": "Thames Barrier",
+"value": 7908,
+"source": "Thames_Barrier"
+},
+{
+"answer": "Hell Gate Bridge",
+"value": 4419,
+"source": "Hell_Gate_Bridge"
+},
+{
+"answer": "Aqueduct of Segovia",
+"value": 7726,
+"source": "Aqueduct_of_Segovia"
+},
+{
+"answer": "Dartford Crossing",
+"value": 7644,
+"source": "Dartford_Crossing"
+},
+{
+"answer": "Tarbela Dam",
+"value": 7541,
+"source": "Tarbela_Dam"
+},
+{
+"answer": "Great Belt Bridge",
+"value": 7393,
+"source": "Great_Belt_Bridge"
+},
+{
+"answer": "Rhine–Main–Danube Canal",
+"value": 7180,
+"source": "Rhine–Main–Danube_Canal"
+},
+{
+"answer": "Pontcysyllte Aqueduct",
+"value": 7091,
+"source": "Pontcysyllte_Aqueduct"
+},
+{
+"answer": "Canal du Midi",
+"value": 6127,
+"source": "Canal_du_Midi"
+},
+{
+"answer": "Tehri Dam",
+"value": 6932,
+"source": "Tehri_Dam"
+},
+{
+"answer": "Hirakud Dam",
+"value": 6725,
+"source": "Hirakud_Dam"
+},
+{
+"answer": "Ludendorff Bridge",
+"value": 6516,
+"source": "Ludendorff_Bridge"
+},
+{
+"answer": "Los Angeles Aqueduct",
+"value": 6388,
+"source": "Los_Angeles_Aqueduct"
+},
+{
+"answer": "Rideau Canal",
+"value": 5765,
+"source": "Rideau_Canal"
+},
+{
+"answer": "Grand Union Canal",
+"value": 6157,
+"source": "Grand_Union_Canal"
+},
+{
+"answer": "Dom Luís I Bridge",
+"value": 6147,
+"source": "Dom_Luís_I_Bridge"
+},
+{
+"answer": "Menai Bridge",
+"value": 2491,
+"source": "Menai_Bridge"
+},
+{
+"answer": "Eads Bridge",
+"value": 4019,
+"source": "Eads_Bridge"
+},
+{
+"answer": "Pamban Bridge",
+"value": 6104,
+"source": "Pamban_Bridge"
+},
+{
+"answer": "Brenner Base Tunnel",
+"value": 6056,
+"source": "Brenner_Base_Tunnel"
+},
+{
+"answer": "Sardar Sarovar Dam",
+"value": 6024,
+"source": "Sardar_Sarovar_Dam"
+},
+{
+"answer": "Volga–Don Canal",
+"value": 5981,
+"source": "Volga–Don_Canal"
+},
+{
+"answer": "Pelješac Bridge",
+"value": 5961,
+"source": "Pelješac_Bridge"
+},
+{
+"answer": "Farakka Barrage",
+"value": 5939,
+"source": "Farakka_Barrage"
+},
+{
+"answer": "Afsluitdijk",
+"value": 5772,
+"source": "Afsluitdijk"
+},
+{
+"answer": "St. Johns Bridge",
+"value": 2814,
+"source": "St._Johns_Bridge"
+},
+{
+"answer": "Széchenyi Chain Bridge",
+"value": 5737,
+"source": "Széchenyi_Chain_Bridge"
+},
+{
+"answer": "Grand Canal",
+"value": 562,
+"source": "Great_Recycling_and_Northern_Development_Canal"
+},
+{
+"answer": "White Sea–Baltic Canal",
+"value": 5318,
+"source": "White_Sea–Baltic_Canal"
+},
+{
+"answer": "Walt Whitman Bridge",
+"value": 1700,
+"source": "Walt_Whitman_Bridge"
+},
+{
+"answer": "Overseas Highway",
+"value": 5107,
+"source": "Overseas_Highway"
+},
+{
+"answer": "Severn Bridge",
+"value": 4961,
+"source": "Severn_Bridge"
+},
+{
+"answer": "Ribblehead Viaduct",
+"value": 4941,
+"source": "Ribblehead_Viaduct"
+},
+{
+"answer": "Manchester Ship Canal",
+"value": 4523,
+"source": "Manchester_Ship_Canal"
+},
+{
+"answer": "Bastei Bridge",
+"value": 4767,
+"source": "Bastei"
+},
+{
+"answer": "Kinzua Bridge",
+"value": 4566,
+"source": "Kinzua_Bridge"
+},
+{
+"answer": "Seikan Tunnel",
+"value": 10492,
+"source": "Seikan_Tunnel"
+},
+{
+"answer": "Teton Dam",
+"value": 4909,
+"source": "Teton_Dam"
+},
+{
+"answer": "Mike O'Callaghan–Pat Tillman Memorial Bridge",
+"value": 4518,
+"source": "Mike_O'Callaghan–Pat_Tillman_Memorial_Bridge"
+},
+{
+"answer": "Dismal Swamp Canal",
+"value": 1224,
+"source": "Dismal_Swamp_Canal"
+},
+{
+"answer": "Quebec Bridge",
+"value": 4504,
+"source": "Quebec_Bridge"
+},
+{
+"answer": "Richmond-San Rafael Bridge",
+"value": 2353,
+"source": "Richmond–San_Rafael_Bridge"
+},
+{
+"answer": "Nagarjuna Sagar Dam",
+"value": 4458,
+"source": "Nagarjuna_Sagar_Dam"
+},
+{
+"answer": "Gowanus Canal",
+"value": 4412,
+"source": "Gowanus_Canal"
+},
+{
+"answer": "Stone Arch Bridge",
+"value": 4287,
+"source": "Arch_bridge"
+},
+{
+"answer": "Caledonian Canal",
+"value": 4264,
+"source": "Caledonian_Canal"
+},
+{
+"answer": "Atal Tunnel",
+"value": 4233,
+"source": "Atal_Tunnel"
+},
+{
+"answer": "Indira Gandhi Canal",
+"value": 4216,
+"source": "Indira_Gandhi_Canal"
+},
+{
+"answer": "Kosciuszko Bridge",
+"value": 2838,
+"source": "Kosciuszko_Bridge"
+},
+{
+"answer": "Table Rock Dam",
+"value": 4208,
+"source": "Table_Rock_Lake"
+},
+{
+"answer": "Kariba Dam",
+"value": 4021,
+"source": "Kariba_Dam"
+},
+{
+"answer": "King Fahd Causeway",
+"value": 4145,
+"source": "King_Fahd_Causeway"
+},
+{
+"answer": "Samuel Beckett Bridge",
+"value": 4131,
+"source": "Samuel_Beckett_Bridge"
+},
+{
+"answer": "Evergreen Point Floating Bridge",
+"value": 4108,
+"source": "Evergreen_Point_Floating_Bridge"
+},
+{
+"answer": "Puente Nuevo",
+"value": 4063,
+"source": "Puente_Nuevo"
+},
+{
+"answer": "Forth Road Bridge",
+"value": 3932,
+"source": "Forth_Road_Bridge"
+},
+{
+"answer": "Pont Alexandre III",
+"value": 3914,
+"source": "Pont_Alexandre_III"
+},
+{
+"answer": "Trent–Severn Waterway",
+"value": 3862,
+"source": "Trent–Severn_Waterway"
+},
+{
+"answer": "Atchafalaya Basin Bridge",
+"value": 3851,
+"source": "Atchafalaya_Basin_Bridge"
+},
+{
+"answer": "Bandra–Worli Sea Link",
+"value": 3837,
+"source": "Bandra–Worli_Sea_Link"
+},
+{
+"answer": "Bayonne Bridge",
+"value": 2426,
+"source": "Bayonne_Bridge"
+},
+{
+"answer": "Prince of Wales Bridge",
+"value": 3794,
+"source": "Prince_of_Wales_Bridge"
+},
+{
+"answer": "Shasta Dam",
+"value": 1493,
+"source": "Shasta_Dam"
+},
+{
+"answer": "O'Shaughnessy Dam",
+"value": 5863,
+"source": "Hetch_Hetchy"
+},
+{
+"answer": "Nihonbashi",
+"value": 3779,
+"source": "Nihonbashi"
+},
+{
+"answer": "Istanbul Canal",
+"value": 3627,
+"source": "Istanbul_Canal"
+},
+{
+"answer": "Blue Water Bridge",
+"value": 1899,
+"source": "Blue_Water_Bridge"
+},
+{
+"answer": "Pulaski Skyway",
+"value": 2466,
+"source": "Pulaski_Skyway"
+},
+{
+"answer": "Regent's Canal",
+"value": 3492,
+"source": "Regent's_Canal"
+},
+{
+"answer": "Carquinez Bridge",
+"value": 1977,
+"source": "Carquinez_Bridge"
+},
+{
+"answer": "Mangla Dam",
+"value": 3432,
+"source": "Mangla_Dam"
+},
+{
+"answer": "Hezekiah's Tunnel",
+"value": 3401,
+"source": "Siloam_tunnel"
+},
+{
+"answer": "Rainbow Bridge (Tokyo)",
+"value": 3368,
+"source": "Rainbow_Bridge_(Tokyo)"
+},
+{
+"answer": "Rion–Antirion Bridge",
+"value": 3329,
+"source": "Rio–Antirrio_Bridge"
+},
+{
+"answer": "Chain of Rocks Bridge",
+"value": 2678,
+"source": "Chain_of_Rocks_Bridge"
+},
+{
+"answer": "Chapel Bridge",
+"value": 3326,
+"source": "Kapellbrücke"
+},
+{
+"answer": "Nicaragua Canal",
+"value": 3311,
+"source": "Attempts_to_build_a_canal_across_Nicaragua"
+},
+{
+"answer": "Bloor Viaduct",
+"value": 3292,
+"source": "Prince_Edward_Viaduct"
+},
+{
+"answer": "Chicago Sanitary and Ship Canal",
+"value": 3290,
+"source": "Chicago_Sanitary_and_Ship_Canal"
+},
+{
+"answer": "Glienicke Bridge",
+"value": 3280,
+"source": "Glienicke_Bridge"
+},
+{
+"answer": "Cu Chi tunnels",
+"value": 10598,
+"source": "Củ_Chi_tunnels"
+},
+{
+"answer": "Thames Tunnel",
+"value": 6464,
+"source": "Thames_Tunnel"
+},
+{
+"answer": "Jiaozhou Bay Bridge",
+"value": 3253,
+"source": "Qingdao_Jiaozhou_Bay_Bridge"
+},
+{
+"answer": "South Fork Dam",
+"value": 3433,
+"source": "South_Fork_Dam"
+},
+{
+"answer": "Tappan Zee Bridge",
+"value": 395,
+"source": "Tappan_Zee_Bridge"
+},
+{
+"answer": "Severn Tunnel",
+"value": 3217,
+"source": "Severn_Tunnel"
+},
+{
+"answer": "Auckland Harbour Bridge",
+"value": 3144,
+"source": "Auckland_Harbour_Bridge"
+},
+{
+"answer": "West Gate Bridge",
+"value": 3135,
+"source": "West_Gate_Bridge"
+},
+{
+"answer": "Tyne Bridge",
+"value": 3129,
+"source": "Tyne_Bridge"
+},
+{
+"answer": "James River Bridge",
+"value": 829,
+"source": "James_River_Bridge"
+},
+{
+"answer": "Trajan's Bridge",
+"value": 3119,
+"source": "Trajan's_Bridge"
+},
+{
+"answer": "Nanjing Yangtze River Bridge",
+"value": 3116,
+"source": "Nanjing_Yangtze_River_Bridge"
+},
+{
+"answer": "Tees Transporter Bridge",
+"value": 3095,
+"source": "Tees_Transporter_Bridge"
+},
+{
+"answer": "Ohio and Erie Canal",
+"value": 3076,
+"source": "Ohio_and_Erie_Canal"
+},
+{
+"answer": "Banqiao Dam",
+"value": 3069,
+"source": "Banqiao_Dam"
+},
+{
+"answer": "Waterloo Bridge",
+"value": 3069,
+"source": "Waterloo_Bridge"
+},
+{
+"answer": "Gatun Locks",
+"value": 3066,
+"source": "Panama_Canal_locks"
+},
+{
+"answer": "Pedro Miguel Locks",
+"value": 3066,
+"source": "Panama_Canal_locks"
+},
+{
+"answer": "Pont Saint-Bénézet",
+"value": 2967,
+"source": "Pont_Saint-Bénézet"
+},
+{
+"answer": "Snowy Mountains Scheme",
+"value": 2940,
+"source": "Snowy_Mountains_Scheme"
+},
+{
+"answer": "Daniel-Johnson Dam",
+"value": 2931,
+"source": "Daniel-Johnson_dam"
+},
+{
+"answer": "Britannia Bridge",
+"value": 2923,
+"source": "Britannia_Bridge"
+},
+{
+"answer": "San Mateo–Hayward Bridge",
+"value": 2905,
+"source": "San_Mateo–Hayward_Bridge"
+},
+{
+"answer": "Canal Saint-Martin",
+"value": 2901,
+"source": "Canal_Saint-Martin"
+},
+{
+"answer": "Padma Bridge",
+"value": 2899,
+"source": "Padma_Bridge"
+},
+{
+"answer": "Hammersmith Bridge",
+"value": 2867,
+"source": "Hammersmith_Bridge"
+},
+{
+"answer": "Ponte Sant'Angelo",
+"value": 2845,
+"source": "Ponte_Sant'Angelo"
+},
+{
+"answer": "Greenwich Foot Tunnel",
+"value": 2823,
+"source": "Greenwich_foot_tunnel"
+},
+{
+"answer": "California Aqueduct",
+"value": 2816,
+"source": "California_Aqueduct"
+},
+{
+"answer": "Tokyo Bay Aqua-Line",
+"value": 2802,
+"source": "Tokyo_Bay_Aqua-Line"
+},
+{
+"answer": "Tay Bridge",
+"value": 2791,
+"source": "Tay_Bridge"
+},
+{
+"answer": "Queensferry Crossing",
+"value": 2743,
+"source": "Queensferry_Crossing"
+},
+{
+"answer": "Ponte Morandi",
+"value": 2727,
+"source": "Ponte_Morandi"
+},
+{
+"answer": "Outerbridge Crossing",
+"value": 1866,
+"source": "Outerbridge_Crossing"
+},
+{
+"answer": "Illinois and Michigan Canal",
+"value": 2718,
+"source": "Illinois_and_Michigan_Canal"
+},
+{
+"answer": "Key Bridge",
+"value": 39,
+"source": "Key_Bridge"
+},
+{
+"answer": "Maeslantkering",
+"value": 2689,
+"source": "Maeslantkering"
+},
+{
+"answer": "Laerdal Tunnel",
+"value": 4161,
+"source": "Lærdal_Tunnel"
+},
+{
+"answer": "Bridgewater Canal",
+"value": 2657,
+"source": "Bridgewater_Canal"
+},
+{
+"answer": "Leeds and Liverpool Canal",
+"value": 2648,
+"source": "Leeds_and_Liverpool_Canal"
+},
+{
+"answer": "Manchester Bridge",
+"value": null,
+"source": null
+},
+{
+"answer": "Goethals Bridge",
+"value": 1791,
+"source": "Goethals_Bridge"
+},
+{
+"answer": "Marmaray",
+"value": 2644,
+"source": "Marmaray"
+},
+{
+"answer": "Willey Bridge",
+"value": null,
+"source": null
+},
+{
+"answer": "Ha'penny Bridge",
+"value": 2578,
+"source": "Ha'penny_Bridge"
+},
+{
+"answer": "Chesapeake and Delaware Canal",
+"value": 2563,
+"source": "Chesapeake_&_Delaware_Canal"
+},
+{
+"answer": "Crescent City Connection",
+"value": 2095,
+"source": "Crescent_City_Connection"
+},
+{
+"answer": "Sixth Street Viaduct",
+"value": 2516,
+"source": "Sixth_Street_Viaduct"
+},
+{
+"answer": "Pulteney Bridge",
+"value": 2501,
+"source": "Pulteney_Bridge"
+},
+{
+"answer": "Zhangjiajie Glass Bridge",
+"value": 2499,
+"source": "Zhangjiajie_Glass_Bridge"
+},
+{
+"answer": "Mathematical Bridge",
+"value": 2452,
+"source": "Mathematical_Bridge"
+},
+{
+"answer": "Bogibeel Bridge",
+"value": 2433,
+"source": "Bogibeel_Bridge"
+},
+{
+"answer": "Newport Bridge",
+"value": 1622,
+"source": "Claiborne_Pell_Newport_Bridge"
+},
+{
+"answer": "Central Arizona Project",
+"value": 2427,
+"source": "Central_Arizona_Project"
+},
+{
+"answer": "Natural Bridge",
+"value": 2425,
+"source": "Natural_Bridge_(Virginia)"
+},
+{
+"answer": "Marco Polo Bridge",
+"value": 2407,
+"source": "Marco_Polo_Bridge"
+},
+{
+"answer": "Rio Grande Gorge Bridge",
+"value": 2401,
+"source": "Rio_Grande_Gorge_Bridge"
+},
+{
+"answer": "Tunnel of Eupalinos",
+"value": 2372,
+"source": "Tunnel_of_Eupalinos"
+},
+{
+"answer": "Yavuz Sultan Selim Bridge",
+"value": 2363,
+"source": "Yavuz_Sultan_Selim_Bridge"
+},
+{
+"answer": "Baihetan Dam",
+"value": 2349,
+"source": "Baihetan_Dam"
+},
+{
+"answer": "Mehmed Paša Sokolović Bridge",
+"value": 2344,
+"source": "Mehmed_Paša_Sokolović_Bridge"
+},
+{
+"answer": "Skye Bridge",
+"value": 2343,
+"source": "Skye_Bridge"
+},
+{
+"answer": "Deception Pass Bridge",
+"value": 1455,
+"source": "Deception_Pass_Bridge"
+},
+{
+"answer": "Contra Dam",
+"value": 2342,
+"source": "Contra_Dam"
+},
+{
+"answer": "Akosombo Dam",
+"value": 2338,
+"source": "Akosombo_Dam"
+},
+{
+"answer": "High Bridge",
+"value": 1730,
+"source": "High_Bridge_(New_York_City)"
+},
+{
+"answer": "Göta Canal",
+"value": 2328,
+"source": "Göta_Canal"
+},
+{
+"answer": "Viaduc de Garabit",
+"value": 2292,
+"source": "Garabit_viaduct"
+},
+{
+"answer": "Hiram M. Chittenden Locks",
+"value": 2289,
+"source": "Ballard_Locks"
+},
+{
+"answer": "Pont des Arts",
+"value": 2282,
+"source": "Pont_des_Arts"
+},
+{
+"answer": "Vizcaya Bridge",
+"value": 2281,
+"source": "Vizcaya_Bridge"
+},
+{
+"answer": "Kennet and Avon Canal",
+"value": 2280,
+"source": "Kennet_and_Avon_Canal"
+},
+{
+"answer": "Penang Bridge",
+"value": 2276,
+"source": "Penang_Bridge"
+},
+{
+"answer": "Ponte Milvio",
+"value": 2268,
+"source": "Ponte_Milvio"
+},
+{
+"answer": "Blackfriars Bridge",
+"value": 2146,
+"source": "Blackfriars_Bridge"
+},
+{
+"answer": "Malpasset Dam",
+"value": 2144,
+"source": "Malpasset_Dam"
+},
+{
+"answer": "North River Tunnels",
+"value": 2117,
+"source": "North_River_Tunnels"
+},
+{
+"answer": "Kielder Dam",
+"value": 2114,
+"source": "Kielder_Water"
+},
+{
+"answer": "Hood Canal Bridge",
+"value": 2100,
+"source": "Hood_Canal_Bridge"
+},
+{
+"answer": "Story Bridge",
+"value": 2093,
+"source": "Story_Bridge"
+},
+{
+"answer": "Rotherhithe Tunnel",
+"value": 2068,
+"source": "Rotherhithe_Tunnel"
+},
+{
+"answer": "Bridge of the Americas",
+"value": 2003,
+"source": "Bridge_of_the_Americas"
+},
+{
+"answer": "San Juanico Bridge",
+"value": 2001,
+"source": "San_Juanico_Bridge"
+},
+{
+"answer": "Fort Peck Dam",
+"value": 2389,
+"source": "Fort_Peck_Dam"
+},
+{
+"answer": "Gateshead Millennium Bridge",
+"value": 1990,
+"source": "Gateshead_Millennium_Bridge"
+},
+{
+"answer": "Moffat Tunnel",
+"value": 3229,
+"source": "Moffat_Tunnel"
+},
+{
+"answer": "Dnieper Hydroelectric Station",
+"value": 1989,
+"source": "Dnieper_Hydroelectric_Station"
+},
+{
+"answer": "Hoosac Tunnel",
+"value": 3122,
+"source": "Hoosac_Tunnel"
+},
+{
+"answer": "Golden Jubilee Bridges",
+"value": 1968,
+"source": "Hungerford_Bridge_and_Golden_Jubilee_Bridges"
+},
+{
+"answer": "Grande Dixence Dam",
+"value": 1967,
+"source": "Grande_Dixence_Dam"
+},
+{
+"answer": "Longfellow Bridge",
+"value": 1285,
+"source": "Longfellow_Bridge"
+},
+{
+"answer": "Vidyasagar Setu",
+"value": 1958,
+"source": "Vidyasagar_Setu"
+},
+{
+"answer": "Blackwall Tunnel",
+"value": 2965,
+"source": "Blackwall_Tunnel"
+},
+{
+"answer": "Albert Bridge",
+"value": 1954,
+"source": "Albert_Bridge,_London"
+},
+{
+"answer": "Möhne Dam",
+"value": 1930,
+"source": "Möhne_Reservoir"
+},
+{
+"answer": "Latin Bridge",
+"value": 1928,
+"source": "Latin_Bridge"
+},
+{
+"answer": "Sagamore Bridge",
+"value": 1333,
+"source": "Sagamore_Bridge"
+},
+{
+"answer": "Fatih Sultan Mehmet Bridge",
+"value": 1917,
+"source": "Fatih_Sultan_Mehmet_Bridge"
+},
+{
+"answer": "Aswan Low Dam",
+"value": 1910,
+"source": "Aswan_Low_Dam"
+},
+{
+"answer": "Conowingo Dam",
+"value": 1906,
+"source": "Conowingo_Dam"
+},
+{
+"answer": "Box Tunnel",
+"value": 1905,
+"source": "Box_Tunnel"
+},
+{
+"answer": "Walkway over the Hudson",
+"value": 1879,
+"source": "Walkway_over_the_Hudson"
+},
+{
+"answer": "Kinzua Dam",
+"value": 1858,
+"source": "Kinzua_Dam"
+},
+{
+"answer": "Tobin Bridge",
+"value": 1856,
+"source": "Tobin_Bridge"
+},
+{
+"answer": "Pont de Bir-Hakeim",
+"value": 1830,
+"source": "Pont_de_Bir-Hakeim"
+},
+{
+"answer": "Simplon Tunnel",
+"value": 2785,
+"source": "Simplon_Tunnel"
+},
+{
+"answer": "Pont de Normandie",
+"value": 1810,
+"source": "Pont_de_Normandie"
+},
+{
+"answer": "Perrine Bridge",
+"value": 1807,
+"source": "Perrine_Bridge"
+},
+{
+"answer": "Commodore Barry Bridge",
+"value": 1805,
+"source": "Commodore_Barry_Bridge"
+},
+{
+"answer": "Margaret Hunt Hill Bridge",
+"value": 1794,
+"source": "Margaret_Hunt_Hill_Bridge"
+},
+{
+"answer": "Kakhovka Dam",
+"value": 1792,
+"source": "Kakhovka_Dam"
+},
+{
+"answer": "Forth and Clyde Canal",
+"value": 1786,
+"source": "Forth_and_Clyde_Canal"
+},
+{
+"answer": "Foresthill Bridge",
+"value": 1780,
+"source": "Foresthill_Bridge"
+},
+{
+"answer": "Parker Dam",
+"value": 2248,
+"source": "Parker_Dam"
+},
+{
+"answer": "Fréjus Tunnel",
+"value": 1749,
+"source": "Fréjus_Road_Tunnel"
+},
+{
+"answer": "Huey P. Long Bridge",
+"value": 1464,
+"source": "Huey_P._Long_Bridge_(Jefferson_Parish)"
+},
+{
+"answer": "Mobile Bay Tunnel",
+"value": 1747,
+"source": "George_Wallace_Tunnel"
+},
+{
+"answer": "Dames Point Bridge",
+"value": 1595,
+"source": "Dames_Point_Bridge"
+},
+{
+"answer": "Tyne Tunnel",
+"value": 1742,
+"source": "Tyne_Tunnel"
+},
+{
+"answer": "Galata Bridge",
+"value": 1739,
+"source": "Galata_Bridge"
+},
+{
+"answer": "Great Seto Bridge",
+"value": 1735,
+"source": "Great_Seto_Bridge"
+},
+{
+"answer": "Roberto Clemente Bridge",
+"value": 1719,
+"source": "Roberto_Clemente_Bridge"
+},
+{
+"answer": "Talmadge Bridge",
+"value": 1478,
+"source": "Talmadge_Memorial_Bridge"
+},
+{
+"answer": "Oberbaum Bridge",
+"value": 1715,
+"source": "Oberbaum_Bridge"
+},
+{
+"answer": "Thousand Islands Bridge",
+"value": 1712,
+"source": "Thousand_Islands_Bridge"
+},
+{
+"answer": "Colorado Street Bridge",
+"value": 1705,
+"source": "Colorado_Street_Bridge_(Pasadena,_California)"
+},
+{
+"answer": "Culebra Cut",
+"value": 1698,
+"source": "Culebra_Cut"
+},
+{
+"answer": "Mahatma Gandhi Setu",
+"value": 1680,
+"source": "Mahatma_Gandhi_Setu"
+},
+{
+"answer": "Rainbow Bridge",
+"value": 343,
+"source": "Rainbow_Bridge"
+},
+{
+"answer": "Houston Ship Channel",
+"value": 1671,
+"source": "Houston_Ship_Channel"
+},
+{
+"answer": "Buckingham Canal",
+"value": 1652,
+"source": "Buckingham_Canal"
+},
+{
+"answer": "Third Mainland Bridge",
+"value": 1649,
+"source": "Third_Mainland_Bridge"
+},
+{
+"answer": "Llangollen Canal",
+"value": 1648,
+"source": "Llangollen_Canal"
+},
+{
+"answer": "Oosterscheldekering",
+"value": 1644,
+"source": "Oosterscheldekering"
+},
+{
+"answer": "Vauxhall Bridge",
+"value": 1640,
+"source": "Vauxhall_Bridge"
+},
+{
+"answer": "Garrison Dam",
+"value": 1886,
+"source": "Garrison_Dam"
+},
+{
+"answer": "Port Mann Bridge",
+"value": 1637,
+"source": "Port_Mann_Bridge"
+},
+{
+"answer": "John Frost Bridge",
+"value": 1623,
+"source": "John_Frost_Bridge"
+},
+{
+"answer": "Hvalfjörður Tunnel",
+"value": 1612,
+"source": "Hvalfjörður_Tunnel"
+},
+{
+"answer": "Atatürk Dam",
+"value": 1600,
+"source": "Atatürk_Dam"
+},
+{
+"answer": "Bridge of the Gods",
+"value": 1598,
+"source": "Bridge_of_the_Gods_(land_bridge)"
+},
+{
+"answer": "Eurasia Tunnel",
+"value": 1596,
+"source": "Eurasia_Tunnel"
+},
+{
+"answer": "Carrick-a-Rede Rope Bridge",
+"value": 1565,
+"source": "Carrick-a-Rede_Rope_Bridge"
+},
+{
+"answer": "Lachine Canal",
+"value": 1537,
+"source": "Lachine_Canal"
+},
+{
+"answer": "W. A. C. Bennett Dam",
+"value": 1534,
+"source": "W._A._C._Bennett_Dam"
+},
+{
+"answer": "Allenby Bridge",
+"value": 1532,
+"source": "Allenby_Bridge"
+},
+{
+"answer": "Yamate Tunnel",
+"value": 1532,
+"source": "Yamate_Tunnel"
+},
+{
+"answer": "Elan Valley dams",
+"value": 1519,
+"source": "Elan_Valley"
+},
+{
+"answer": "Hernando de Soto Bridge",
+"value": 1203,
+"source": "Hernando_de_Soto_Bridge"
+},
+{
+"answer": "Hangzhou Bay Bridge",
+"value": 1506,
+"source": "Hangzhou_Bay_Bridge"
+},
+{
+"answer": "Howard Frankland Bridge",
+"value": 1497,
+"source": "Howard_Frankland_Bridge"
+},
+{
+"answer": "Sayano-Shushenskaya Dam",
+"value": 1495,
+"source": "Sayano-Shushenskaya_Dam"
+},
+{
+"answer": "Erasmus Bridge",
+"value": 1479,
+"source": "Erasmusbrug"
+},
+{
+"answer": "Bourne Bridge",
+"value": 983,
+"source": "Bourne_Bridge"
+},
+{
+"answer": "Bear Mountain Bridge",
+"value": 1452,
+"source": "Bear_Mountain_Bridge"
+},
+{
+"answer": "Nurek Dam",
+"value": 1443,
+"source": "Nurek_Dam"
+},
+{
+"answer": "Jacques Cartier Bridge",
+"value": 1441,
+"source": "Jacques_Cartier_Bridge"
+},
+{
+"answer": "Russky Bridge",
+"value": 1440,
+"source": "Russky_Bridge"
+},
+{
+"answer": "Ponte Fabricio",
+"value": 1436,
+"source": "Pons_Fabricius"
+},
+{
+"answer": "Fontana Dam",
+"value": 1601,
+"source": "Fontana_Dam"
+},
+{
+"answer": "Chain Bridge",
+"value": 341,
+"source": "Chain_bridge"
+},
+{
+"answer": "Belo Monte Dam",
+"value": 1431,
+"source": "Belo_Monte_Dam"
+},
+{
+"answer": "Guri Dam",
+"value": 1419,
+"source": "Guri_Dam"
+},
+{
+"answer": "Anji Bridge",
+"value": 1391,
+"source": "Anji_Bridge"
+},
+{
+"answer": "Duge Bridge",
+"value": 1380,
+"source": "Duge_Bridge"
+},
+{
+"answer": "All-American Canal",
+"value": 1373,
+"source": "All-American_Canal"
+},
+{
+"answer": "Sydney Harbour Tunnel",
+"value": 1367,
+"source": "Sydney_Harbour_Tunnel"
+},
+{
+"answer": "Morris Canal",
+"value": 1366,
+"source": "Morris_Canal"
+},
+{
+"answer": "Fred Hartman Bridge",
+"value": 1361,
+"source": "Fred_Hartman_Bridge"
+},
+{
+"answer": "Rogun Dam",
+"value": 1361,
+"source": "Rogun_Dam"
+},
+{
+"answer": "Victoria Falls Bridge",
+"value": 1355,
+"source": "Victoria_Falls_Bridge"
+},
+{
+"answer": "Sault Ste. Marie International Bridge",
+"value": 1350,
+"source": "Sault_Ste._Marie_International_Bridge"
+},
+{
+"answer": "Moscow Canal",
+"value": 1345,
+"source": "Moscow_Canal"
+},
+{
+"answer": "Gwangan Bridge",
+"value": 1322,
+"source": "Gwangan_Bridge"
+},
+{
+"answer": "Alcántara Bridge",
+"value": 1319,
+"source": "Alcántara_Bridge"
+},
+{
+"answer": "Bagnell Dam",
+"value": 1315,
+"source": "Bagnell_Dam"
+},
+{
+"answer": "Mersey Tunnel",
+"value": 1304,
+"source": "Mersey_Tunnels"
+},
+{
+"answer": "Japanese Covered Bridge",
+"value": 1294,
+"source": "Japanese_Bridge"
+},
+{
+"answer": "Nickel Bridge",
+"value": 123,
+"source": "Boulevard_Bridge"
+},
+{
+"answer": "Hohenzollern Bridge",
+"value": 1283,
+"source": "Hohenzollern_Bridge"
+},
+{
+"answer": "Twin Span Bridge",
+"value": 1282,
+"source": "I-10_Twin_Span_Bridge"
+},
+{
+"answer": "SMART Tunnel",
+"value": 1278,
+"source": "SMART_Tunnel"
+},
+{
+"answer": "Dumbarton Bridge",
+"value": 1276,
+"source": "Dumbarton_Bridge_(California)"
+},
+{
+"answer": "Huguenot Bridge",
+"value": 109,
+"source": "Huguenot_Memorial_Bridge"
+},
+{
+"answer": "Flaming Gorge Dam",
+"value": 1256,
+"source": "Flaming_Gorge_Dam"
+},
+{
+"answer": "Chelsea Bridge",
+"value": 1253,
+"source": "Chelsea_Bridge"
+},
+{
+"answer": "Congress Avenue Bridge",
+"value": 1243,
+"source": "Ann_W._Richards_Congress_Avenue_Bridge"
+},
+{
+"answer": "Wheeling Suspension Bridge",
+"value": 1236,
+"source": "Wheeling_Suspension_Bridge"
+},
+{
+"answer": "Liberty Bridge",
+"value": 1211,
+"source": "Liberty_Bridge_(Budapest)"
+},
+{
+"answer": "Gordon Dam",
+"value": 1183,
+"source": "Gordon_Dam"
+},
+{
+"answer": "Sidney Lanier Bridge",
+"value": 1027,
+"source": "Sidney_Lanier_Bridge"
+},
+{
+"answer": "Mica Dam",
+"value": 1170,
+"source": "Mica_Dam"
+},
+{
+"answer": "Delaware and Raritan Canal",
+"value": 1143,
+"source": "Delaware_and_Raritan_Canal"
+},
+{
+"answer": "Gezhouba Dam",
+"value": 1140,
+"source": "Gezhouba_Dam"
+},
+{
+"answer": "Anton Anderson Memorial Tunnel",
+"value": 2039,
+"source": "Portage_Glacier_Highway"
+},
+{
+"answer": "Langkawi Sky Bridge",
+"value": 1138,
+"source": "Langkawi_Sky_Bridge"
+},
+{
+"answer": "Navajo Bridge",
+"value": 1135,
+"source": "Navajo_Bridge"
+},
+{
+"answer": "Tsing Ma Bridge",
+"value": 1128,
+"source": "Tsing_Ma_Bridge"
+},
+{
+"answer": "Kessock Bridge",
+"value": 1127,
+"source": "Kessock_Bridge"
+},
+{
+"answer": "Penobscot Narrows Bridge",
+"value": 1125,
+"source": "Penobscot_Narrows_Bridge_and_Observatory"
+},
+{
+"answer": "Long Biên Bridge",
+"value": 1115,
+"source": "Long_Biên_Bridge"
+},
+{
+"answer": "Osman Gazi Bridge",
+"value": 1113,
+"source": "Osman_Gazi_Bridge"
+},
+{
+"answer": "Qasr El Nil Bridge",
+"value": 1105,
+"source": "Qasr_El_Nil_Bridge"
+},
+{
+"answer": "Suez Canal Bridge",
+"value": 1095,
+"source": "Suez_Canal_Bridge"
+},
+{
+"answer": "Tilikum Crossing",
+"value": 1091,
+"source": "Tilikum_Crossing"
+},
+{
+"answer": "Cross-Harbour Tunnel",
+"value": 1088,
+"source": "Cross-Harbour_Tunnel"
+},
+{
+"answer": "Newburgh–Beacon Bridge",
+"value": 1084,
+"source": "Newburgh–Beacon_Bridge"
+},
+{
+"answer": "Whirlpool Rapids Bridge",
+"value": 1078,
+"source": "Whirlpool_Rapids_Bridge"
+},
+{
+"answer": "Big Four Bridge",
+"value": 1076,
+"source": "Big_Four_Bridge"
+},
+{
+"answer": "Lötschberg Tunnel",
+"value": 1074,
+"source": "Lötschberg_Tunnel"
+},
+{
+"answer": "Hungry Horse Dam",
+"value": 1071,
+"source": "Hungry_Horse_Dam"
+},
+{
+"answer": "Henry Hudson Bridge",
+"value": 1053,
+"source": "Henry_Hudson_Bridge"
+},
+{
+"answer": "Great St Bernard Tunnel",
+"value": 1053,
+"source": "Great_St_Bernard_Tunnel"
+},
+{
+"answer": "Oahe Dam",
+"value": 1050,
+"source": "Oahe_Dam"
+},
+{
+"answer": "Rio–Niterói Bridge",
+"value": 1050,
+"source": "Rio–Niterói_Bridge"
+},
+{
+"answer": "The Dalles Dam",
+"value": 1040,
+"source": "The_Dalles_Dam"
+},
+{
+"answer": "Erskine Bridge",
+"value": 1040,
+"source": "Erskine_Bridge"
+},
+{
+"answer": "Lewiston–Queenston Bridge",
+"value": 1035,
+"source": "Lewiston–Queenston_Bridge"
+},
+{
+"answer": "Khaju Bridge",
+"value": 1032,
+"source": "Khaju_Bridge"
+},
+{
+"answer": "Pattullo Bridge",
+"value": 1032,
+"source": "Pattullo_Bridge"
+},
+{
+"answer": "Karakum Canal",
+"value": 1025,
+"source": "Karakum_Canal"
+},
+{
+"answer": "Eder Dam",
+"value": 1023,
+"source": "Edersee_Dam"
+},
+{
+"answer": "John Day Dam",
+"value": 1020,
+"source": "John_Day_Dam"
+},
+{
+"answer": "Roman Bridge of Córdoba",
+"value": 1015,
+"source": "Roman_bridge_of_Córdoba"
+},
+{
+"answer": "Benicia–Martinez Bridge",
+"value": 1008,
+"source": "Benicia–Martinez_Bridge"
+},
+{
+"answer": "Inga Dams",
+"value": 1003,
+"source": "Inga_dams"
+},
+{
+"answer": "Helix Bridge",
+"value": 1002,
+"source": "Helix_Bridge"
+},
+{
+"answer": "Julia Tuttle Causeway",
+"value": 990,
+"source": "Florida_State_Road_112"
+},
+{
+"answer": "DuSable Bridge",
+"value": 987,
+"source": "DuSable_Bridge"
+},
+{
+"answer": "Elisabeth Bridge",
+"value": 987,
+"source": "Elisabeth_Bridge_(Budapest)"
+},
+{
+"answer": "Alex Fraser Bridge",
+"value": 985,
+"source": "Alex_Fraser_Bridge"
+},
+{
+"answer": "Roosevelt Dam",
+"value": 1135,
+"source": "Theodore_Roosevelt_Dam"
+},
+{
+"answer": "Dworshak Dam",
+"value": 974,
+"source": "Dworshak_Dam"
+},
+{
+"answer": "Magere Brug",
+"value": 972,
+"source": "Magere_Brug"
+},
+{
+"answer": "Fort Pitt Tunnel",
+"value": 1573,
+"source": "Fort_Pitt_Tunnel"
+},
+{
+"answer": "Putney Bridge",
+"value": 970,
+"source": "Putney_Bridge"
+},
+{
+"answer": "Cahora Bassa",
+"value": 969,
+"source": "Cahora_Bassa"
+},
+{
+"answer": "Margaret Bridge",
+"value": 956,
+"source": "Margaret_Bridge"
+},
+{
+"answer": "Hoan Bridge",
+"value": 954,
+"source": "Hoan_Bridge"
+},
+{
+"answer": "Incheon Bridge",
+"value": 953,
+"source": "Incheon_Bridge"
+},
+{
+"answer": "Landwasser Viaduct",
+"value": 952,
+"source": "Landwasser_Viaduct"
+},
+{
+"answer": "Hindhead Tunnel",
+"value": 948,
+"source": "Hindhead_Tunnel"
+},
+{
+"answer": "Caldecott Tunnel",
+"value": 1270,
+"source": "Caldecott_Tunnel"
+},
+{
+"answer": "Steel Bridge",
+"value": 930,
+"source": "Steel_Bridge"
+},
+{
+"answer": "Anzac Bridge",
+"value": 929,
+"source": "Anzac_Bridge"
+},
+{
+"answer": "Gateway Bridge",
+"value": 924,
+"source": "Sir_Leo_Hielscher_Bridges"
+},
+{
+"answer": "Harry W. Nice Memorial Bridge",
+"value": 923,
+"source": "Governor_Harry_W._Nice_Memorial_Bridge"
+},
+{
+"answer": "Tellico Dam",
+"value": 917,
+"source": "Tellico_Dam"
+},
+{
+"answer": "Fremont Bridge",
+"value": 911,
+"source": "Fremont_Bridge_(Portland,_Oregon)"
+},
+{
+"answer": "Warragamba Dam",
+"value": 908,
+"source": "Warragamba_Dam"
+},
+{
+"answer": "MacArthur Causeway",
+"value": 903,
+"source": "MacArthur_Causeway"
+},
+{
+"answer": "Baluarte Bridge",
+"value": 903,
+"source": "Baluarte_Bridge"
+},
+{
+"answer": "Rickenbacker Causeway",
+"value": 819,
+"source": "Rickenbacker_Causeway"
+},
+{
+"answer": "Wolf Creek Dam",
+"value": 891,
+"source": "Wolf_Creek_Dam"
+},
+{
+"answer": "Aurora Bridge",
+"value": 888,
+"source": "Aurora_Bridge"
+},
+{
+"answer": "Battersea Bridge",
+"value": 877,
+"source": "Battersea_Bridge"
+},
+{
+"answer": "O'Connell Bridge",
+"value": 876,
+"source": "O'Connell_Bridge"
+},
+{
+"answer": "Betsy Ross Bridge",
+"value": 868,
+"source": "Betsy_Ross_Bridge"
+},
+{
+"answer": "Norris Dam",
+"value": 967,
+"source": "Norris_Dam"
+},
+{
+"answer": "Tasman Bridge",
+"value": 866,
+"source": "Tasman_Bridge"
+},
+{
+"answer": "Si-o-se-pol",
+"value": 863,
+"source": "Si-o-se-pol"
+},
+{
+"answer": "Bahia Honda Bridge",
+"value": 854,
+"source": "Bahia_Honda_Rail_Bridge"
+},
+{
+"answer": "Hercílio Luz Bridge",
+"value": 851,
+"source": "Hercílio_Luz_Bridge"
+},
+{
+"answer": "Burlington Bay Skyway",
+"value": 848,
+"source": "Burlington_Bay_James_N._Allan_Skyway"
+},
+{
+"answer": "Tabqa Dam",
+"value": 847,
+"source": "Euphrates_Dam"
+},
+{
+"answer": "Alamillo Bridge",
+"value": 847,
+"source": "Alamillo_Bridge"
+},
+{
+"answer": "Xiluodu Dam",
+"value": 838,
+"source": "Xiluodu_Dam"
+},
+{
+"answer": "Lambeth Bridge",
+"value": 838,
+"source": "Lambeth_Bridge"
+},
+{
+"answer": "Rip Van Winkle Bridge",
+"value": 829,
+"source": "Rip_Van_Winkle_Bridge"
+},
+{
+"answer": "Posey Tube",
+"value": 825,
+"source": "Posey_and_Webster_Street_Tubes"
+},
+{
+"answer": "James River and Kanawha Canal",
+"value": 824,
+"source": "James_River_and_Kanawha_Canal"
+},
+{
+"answer": "Pennybacker Bridge",
+"value": 820,
+"source": "Pennybacker_Bridge"
+},
+{
+"answer": "Albert Canal",
+"value": 818,
+"source": "Albert_Canal"
+},
+{
+"answer": "Chief Joseph Dam",
+"value": 817,
+"source": "Chief_Joseph_Dam"
+},
+{
+"answer": "Puente de la Mujer",
+"value": 807,
+"source": "Puente_de_la_Mujer"
+},
+{
+"answer": "Champlain Bridge",
+"value": 806,
+"source": "Champlain_Bridge_(Montreal,_1962–2019)"
+},
+{
+"answer": "Pierre Laporte Bridge",
+"value": 801,
+"source": "Pierre_Laporte_Bridge"
+},
+{
+"answer": "Southwark Bridge",
+"value": 800,
+"source": "Southwark_Bridge"
+},
+{
+"answer": "Angus L. Macdonald Bridge",
+"value": 796,
+"source": "Angus_L._Macdonald_Bridge"
+},
+{
+"answer": "Arlberg Tunnel",
+"value": 794,
+"source": "Arlberg_Road_Tunnel"
+},
+{
+"answer": "Hawthorne Bridge",
+"value": 794,
+"source": "Hawthorne_Bridge"
+},
+{
+"answer": "Clyde Arc",
+"value": 789,
+"source": "Clyde_Arc"
+},
+{
+"answer": "Burnside Bridge",
+"value": 788,
+"source": "Burnside_Bridge"
+},
+{
+"answer": "Sanibel Causeway",
+"value": 787,
+"source": "Sanibel_Causeway"
+},
+{
+"answer": "Kurobe Dam",
+"value": 786,
+"source": "Kurobe_Dam"
+},
+{
+"answer": "Ponte Santa Trinita",
+"value": 785,
+"source": "Ponte_Santa_Trinita"
+},
+{
+"answer": "North Sea Canal",
+"value": 778,
+"source": "North_Sea_Canal"
+},
+{
+"answer": "Mittelland Canal",
+"value": 777,
+"source": "Mittelland_Canal"
+},
+{
+"answer": "Ryfast",
+"value": 777,
+"source": "Ryfast"
+},
+{
+"answer": "Bonner Bridge",
+"value": 767,
+"source": "Oregon_Inlet"
+},
+{
+"answer": "Courtney Campbell Causeway",
+"value": 766,
+"source": "Courtney_Campbell_Causeway"
+},
+{
+"answer": "Clyde Dam",
+"value": 766,
+"source": "Clyde_Dam"
+},
+{
+"answer": "Bolte Bridge",
+"value": 765,
+"source": "Bolte_Bridge"
+},
+{
+"answer": "Clyde Tunnel",
+"value": 760,
+"source": "Clyde_Tunnel"
+},
+{
+"answer": "Tacony–Palmyra Bridge",
+"value": 759,
+"source": "Tacony–Palmyra_Bridge"
+},
+{
+"answer": "General Rafael Urdaneta Bridge",
+"value": 756,
+"source": "General_Rafael_Urdaneta_Bridge"
+},
+{
+"answer": "Banpo Bridge",
+"value": 741,
+"source": "Banpo_Bridge"
+},
+{
+"answer": "Royal Border Bridge",
+"value": 741,
+"source": "Royal_Border_Bridge"
+},
+{
+"answer": "Gordie Howe Bridge",
+"value": 65,
+"source": "Gordie_Howe_Bridge"
+},
+{
+"answer": "Katse Dam",
+"value": 738,
+"source": "Katse_Dam"
+},
+{
+"answer": "Pensacola Bay Bridge",
+"value": 736,
+"source": "Pensacola_Bay_Bridge"
+},
+{
+"answer": "Sumner Tunnel",
+"value": 926,
+"source": "Sumner_Tunnel"
+},
+{
+"answer": "Merowe Dam",
+"value": 734,
+"source": "Merowe_Dam"
+},
+{
+"answer": "Kölnbrein Dam",
+"value": 733,
+"source": "Kölnbrein_Dam"
+},
+{
+"answer": "Kew Bridge",
+"value": 733,
+"source": "Kew_Bridge"
+},
+{
+"answer": "Wilson Dam",
+"value": 802,
+"source": "Wilson_Dam"
+},
+{
+"answer": "Stan Musial Veterans Memorial Bridge",
+"value": 729,
+"source": "Stan_Musial_Veterans_Memorial_Bridge"
+},
+{
+"answer": "Ponte Pietra",
+"value": 728,
+"source": "Ponte_Pietra_(Verona)"
+},
+{
+"answer": "Palace Bridge",
+"value": 720,
+"source": "Palace_Bridge"
+},
+{
+"answer": "Centennial Bridge",
+"value": 717,
+"source": "Centennial_Bridge,_Panama"
+},
+{
+"answer": "Cornish–Windsor Covered Bridge",
+"value": 711,
+"source": "Cornish–Windsor_Covered_Bridge"
+},
+{
+"answer": "Ponte Scaligero",
+"value": 710,
+"source": "Castelvecchio_Bridge"
+},
+{
+"answer": "Q'eswachaka",
+"value": 704,
+"source": "Queshuachaca"
+},
+{
+"answer": "A. Murray MacKay Bridge",
+"value": 703,
+"source": "A._Murray_MacKay_Bridge"
+},
+{
+"answer": "Mount Hope Bridge",
+"value": 700,
+"source": "Mount_Hope_Bridge"
+},
+{
+"answer": "Luding Bridge",
+"value": 699,
+"source": "Luding_Bridge"
+},
+{
+"answer": "Cumberland Gap Tunnel",
+"value": 1059,
+"source": "Cumberland_Gap_Tunnel"
+},
+{
+"answer": "Old Bridge (Heidelberg)",
+"value": 679,
+"source": "Old_Bridge_(Heidelberg)"
+},
+{
+"answer": "Kentucky Dam",
+"value": 666,
+"source": "Kentucky_Dam"
+},
+{
+"answer": "Bloukrans Bridge",
+"value": 666,
+"source": "Bloukrans_Bridge"
+},
+{
+"answer": "Richmond Bridge",
+"value": 652,
+"source": "Richmond_Bridge,_London"
+},
+{
+"answer": "Wuhan Yangtze River Bridge",
+"value": 651,
+"source": "Wuhan_Yangtze_River_Bridge"
+},
+{
+"answer": "East River Mountain Tunnel",
+"value": 1009,
+"source": "East_River_Mountain_Tunnel"
+},
+{
+"answer": "Lehigh Tunnel",
+"value": 646,
+"source": "Lehigh_Tunnel"
+},
+{
+"answer": "Gladesville Bridge",
+"value": 638,
+"source": "Gladesville_Bridge"
+},
+{
+"answer": "Mansfield Dam",
+"value": 637,
+"source": "Mansfield_Dam"
+},
+{
+"answer": "Suramadu Bridge",
+"value": 632,
+"source": "Suramadu_Bridge"
+},
+{
+"answer": "Ponte Sisto",
+"value": 624,
+"source": "Ponte_Sisto"
+},
+{
+"answer": "Gardiner Dam",
+"value": 623,
+"source": "Gardiner_Dam"
+},
+{
+"answer": "Gandy Bridge",
+"value": 621,
+"source": "Gandy_Bridge"
+},
+{
+"answer": "Shinkyo Bridge",
+"value": 618,
+"source": "Futarasan_shrine"
+},
+{
+"answer": "Little Belt Bridge",
+"value": 616,
+"source": "Little_Belt_Bridge"
+},
+{
+"answer": "Garden City Skyway",
+"value": 601,
+"source": "Garden_City_Skyway"
+},
+{
+"answer": "Bridge of Lions",
+"value": 407,
+"source": "Bridge_of_Lions"
+},
+{
+"answer": "Fort Pitt Bridge",
+"value": 600,
+"source": "Fort_Pitt_Bridge"
+},
+{
+"answer": "Davis Dam",
+"value": 674,
+"source": "Davis_Dam"
+},
+{
+"answer": "Kintai Bridge",
+"value": 598,
+"source": "Kintai_Bridge"
+},
+{
+"answer": "Pont Valentré",
+"value": 595,
+"source": "Pont_Valentré"
+},
+{
+"answer": "Smithfield Street Bridge",
+"value": 594,
+"source": "Smithfield_Street_Bridge"
+},
+{
+"answer": "Guoliang Tunnel",
+"value": 591,
+"source": "Guoliang_Tunnel"
+},
+{
+"answer": "Venetian Causeway",
+"value": 590,
+"source": "Venetian_Causeway"
+},
+{
+"answer": "Gavins Point Dam",
+"value": 587,
+"source": "Gavins_Point_Dam"
+},
+{
+"answer": "Jamestown Verrazzano Bridge",
+"value": 570,
+"source": "Jamestown_Verrazzano_Bridge"
+},
+{
+"answer": "Mid-Hudson Bridge",
+"value": 569,
+"source": "Mid-Hudson_Bridge"
+},
+{
+"answer": "Ponte dell'Accademia",
+"value": 563,
+"source": "Ponte_dell'Accademia"
+},
+{
+"answer": "Folsom Dam",
+"value": 609,
+"source": "Folsom_Dam"
+},
+{
+"answer": "U Bein Bridge",
+"value": 559,
+"source": "U_Bein_Bridge"
+},
+{
+"answer": "Washburn Tunnel",
+"value": 557,
+"source": "Washburn_Tunnel"
+},
+{
+"answer": "Naviglio Grande",
+"value": 552,
+"source": "Naviglio_Grande"
+},
+{
+"answer": "American Legion Bridge",
+"value": 549,
+"source": "American_Legion_Memorial_Bridge_(Potomac_River)"
+},
+{
+"answer": "Constitution Bridge",
+"value": 548,
+"source": "Ponte_della_Costituzione"
+},
+{
+"answer": "Callahan Tunnel",
+"value": 605,
+"source": "Callahan_Tunnel"
+},
+{
+"answer": "Elephant Butte Dam",
+"value": 546,
+"source": "Elephant_Butte_Dam"
+},
+{
+"answer": "Wawona Tunnel",
+"value": 543,
+"source": "Wawona_Tunnel"
+},
+{
+"answer": "Stonecutters Bridge",
+"value": 539,
+"source": "Stonecutters_Bridge"
+},
+{
+"answer": "Miraflores Locks",
+"value": 539,
+"source": "Miraflores_(Panama)"
+},
+{
+"answer": "Nelson Mandela Bridge",
+"value": 532,
+"source": "Nelson_Mandela_Bridge"
+},
+{
+"answer": "Coleman Bridge",
+"value": 525,
+"source": "George_P._Coleman_Memorial_Bridge"
+},
+{
+"answer": "Burrard Bridge",
+"value": 524,
+"source": "Burrard_Bridge"
+},
+{
+"answer": "Main Street Bridge",
+"value": 523,
+"source": "Main_Street_Bridge_(Jacksonville)"
+},
+{
+"answer": "Yerba Buena Tunnel",
+"value": 520,
+"source": "Yerba_Buena_Tunnel"
+},
+{
+"answer": "Nanpu Bridge",
+"value": 510,
+"source": "Nanpu_Bridge"
+},
+{
+"answer": "Bratsk Dam",
+"value": 509,
+"source": "Bratsk_Hydroelectric_Power_Station"
+},
+{
+"answer": "Fehmarn Sound Bridge",
+"value": 507,
+"source": "Fehmarn_Sound_Bridge"
+},
+{
+"answer": "Yacyretá Dam",
+"value": 504,
+"source": "Yacyretá_Dam"
+},
+{
+"answer": "Sidu River Bridge",
+"value": 495,
+"source": "Sidu_River_Bridge"
+},
+{
+"answer": "Big Walker Mountain Tunnel",
+"value": 690,
+"source": "Big_Walker_Mountain_Tunnel"
+},
+{
+"answer": "Conwy Suspension Bridge",
+"value": 495,
+"source": "Conwy_Suspension_Bridge"
+},
+{
+"answer": "Humpback Bridge",
+"value": 489,
+"source": "Humpback_bridge"
+},
+{
+"answer": "Juscelino Kubitschek Bridge",
+"value": 485,
+"source": "Juscelino_Kubitschek_bridge"
+},
+{
+"answer": "Skyway Bridge",
+"value": 480,
+"source": "Skyway_Bridge"
+},
+{
+"answer": "Octávio Frias de Oliveira Bridge",
+"value": 478,
+"source": "Octávio_Frias_de_Oliveira_Bridge"
+},
+{
+"answer": "Craigavon Bridge",
+"value": 476,
+"source": "Craigavon_Bridge"
+},
+{
+"answer": "Keokuk Dam",
+"value": 474,
+"source": "Lock_and_Dam_No._19"
+},
+{
+"answer": "Mauvoisin Dam",
+"value": 468,
+"source": "Mauvoisin_Dam"
+},
+{
+"answer": "Zion-Mount Carmel Tunnel",
+"value": 473,
+"source": "Zion_–_Mount_Carmel_Highway"
+},
+{
+"answer": "Purple People Bridge",
+"value": 465,
+"source": "Purple_People_Bridge"
+},
+{
+"answer": "Cape Fear Memorial Bridge",
+"value": 465,
+"source": "Cape_Fear_Memorial_Bridge"
+},
+{
+"answer": "Sunshine Bridge",
+"value": 455,
+"source": "Sunshine_Bridge"
+},
+{
+"answer": "Dauphin Island Bridge",
+"value": 452,
+"source": "Dauphin_Island_Bridge"
+},
+{
+"answer": "Sutong Bridge",
+"value": 444,
+"source": "Sutong_Yangtze_River_Bridge"
+},
+{
+"answer": "Tucuruí Dam",
+"value": 431,
+"source": "Tucuruí_Dam"
+},
+{
+"answer": "Pont de la Concorde",
+"value": 418,
+"source": "Pont_de_la_Concorde_(Paris)"
+},
+{
+"answer": "Card Sound Bridge",
+"value": 416,
+"source": "Card_Sound_Bridge"
+},
+{
+"answer": "Europabrücke",
+"value": 408,
+"source": "Europa_Bridge"
+},
+{
+"answer": "Liberty Tunnel",
+"value": 537,
+"source": "Liberty_Tunnel"
+},
+{
+"answer": "Albemarle and Chesapeake Canal",
+"value": 406,
+"source": "Albemarle_and_Chesapeake_Canal"
+},
+{
+"answer": "Pont de Saint-Nazaire",
+"value": 404,
+"source": "Saint-Nazaire_Bridge"
+},
+{
+"answer": "Benjamin Harrison Bridge",
+"value": 350,
+"source": "Benjamin_Harrison_Memorial_Bridge"
+},
+{
+"answer": "Mount Baker Tunnel",
+"value": 346,
+"source": "Mount_Baker_Tunnel"
+},
+{
+"answer": "Granville Street Bridge",
+"value": 342,
+"source": "Granville_Street_Bridge"
+},
+{
+"answer": "Linn Cove Viaduct",
+"value": 339,
+"source": "Linn_Cove_Viaduct"
+},
+{
+"answer": "Downtown Tunnel",
+"value": 336,
+"source": "Downtown_Tunnel"
+},
+{
+"answer": "Wright Memorial Bridge",
+"value": 332,
+"source": "Wright_Memorial_Bridge"
+},
+{
+"answer": "Squirrel Hill Tunnel",
+"value": 353,
+"source": "Squirrel_Hill_Tunnel"
+},
+{
+"answer": "Kawarau Gorge Suspension Bridge",
+"value": 331,
+"source": "Kawarau_Gorge_Suspension_Bridge"
+},
+{
+"answer": "Magdalen Bridge",
+"value": 317,
+"source": "Magdalen_Bridge"
+},
+{
+"answer": "Mayo Bridge",
+"value": 309,
+"source": "Mayo_Bridge"
+},
+{
+"answer": "Giudecca Canal",
+"value": 302,
+"source": "Giudecca_Canal"
+},
+{
+"answer": "Xiaolangdi Dam",
+"value": 296,
+"source": "Xiaolangdi_Dam"
+},
+{
+"answer": "Buchanan Dam",
+"value": 294,
+"source": "Buchanan_Dam"
+},
+{
+"answer": "Old Vicksburg Bridge",
+"value": 286,
+"source": "Old_Vicksburg_Bridge"
+},
+{
+"answer": "Varina-Enon Bridge",
+"value": 285,
+"source": "Varina-Enon_Bridge"
+},
+{
+"answer": "Köhlbrand Bridge",
+"value": 284,
+"source": "Köhlbrand_Bridge"
+},
+{
+"answer": "Lupu Bridge",
+"value": 284,
+"source": "Lupu_Bridge"
+},
+{
+"answer": "Ponte degli Scalzi",
+"value": 278,
+"source": "Ponte_degli_Scalzi"
+},
+{
+"answer": "Robert E. Lee Bridge",
+"value": 272,
+"source": "Robert_E._Lee_Memorial_Bridge"
+},
+{
+"answer": "Eiksund Tunnel",
+"value": 266,
+"source": "Eiksund_Tunnel"
+},
+{
+"answer": "Acosta Bridge",
+"value": 248,
+"source": "Acosta_Bridge"
+},
+{
+"answer": "Tatara Bridge",
+"value": 238,
+"source": "Tatara_Bridge"
+},
+{
+"answer": "Zhongnanshan Tunnel",
+"value": 204,
+"source": "Zhongnanshan_Tunnel"
+},
+{
+"answer": "Hanging Lake Tunnel",
+"value": 191,
+"source": "Hanging_Lake_Tunnel"
+},
+{
+"answer": "Jade Belt Bridge",
+"value": 166,
+"source": "Jade_Belt_Bridge"
+},
+{
+"answer": "Golden Bridge (Vietnam)",
+"value": 154,
+"source": "Golden_Bridge"
+},
+{
+"answer": "Seventeen-Arch Bridge",
+"value": 146,
+"source": "Shuanglong_Bridge"
+},
+{
+"answer": "Quechee Gorge Bridge",
+"value": 141,
+"source": "Quechee_Gorge_Bridge"
+},
+{
+"answer": "Atlantic Bridge",
+"value": 127,
+"source": "The_Atlantic_Bridge"
+},
+{
+"answer": "Atal Setu",
+"value": 118,
+"source": "Atal_Setu"
+},
+{
+"answer": "Orinoquia Bridge",
+"value": 100,
+"source": "Orinoquia_Bridge"
+},
+{
+"answer": "Puente de Occidente",
+"value": 88,
+"source": "Puente_de_Occidente"
+},
+{
+"answer": "14th Street Bridge",
+"value": 76,
+"source": "14th_Street_Bridges"
+},
+{
+"answer": "Kanmon Tunnel",
+"value": 76,
+"source": "Kanmon_Tunnel"
+},
+{
+"answer": "Dragon Bridge",
+"value": 40,
+"source": "Dragon_Bridge"
+},
+{
+"answer": "Victoria Bridge",
+"value": 40,
+"source": "Victoria_Bridge"
+},
+{
+"answer": "High Level Bridge",
+"value": 31,
+"source": "High_Level_Bridge"
+}
+]
+}

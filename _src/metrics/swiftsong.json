@@ -1,0 +1,1086 @@
+{
+"question": "Name a Taylor Swift song",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Love Story",
+"value": 10057,
+"source": "Love_Story_(Taylor_Swift_song)"
+},
+{
+"answer": "Shake It Off",
+"value": 8772,
+"source": "Shake_It_Off"
+},
+{
+"answer": "Bad Blood",
+"value": 8872,
+"source": "Bad_Blood_(Taylor_Swift_song)"
+},
+{
+"answer": "Blank Space",
+"value": 8684,
+"source": "Blank_Space"
+},
+{
+"answer": "Cruel Summer",
+"value": 8051,
+"source": "Cruel_Summer_(Bananarama_song)"
+},
+{
+"answer": "All Too Well",
+"value": 8834,
+"source": "All_Too_Well"
+},
+{
+"answer": "You Belong with Me",
+"value": 5954,
+"source": "You_Belong_with_Me"
+},
+{
+"answer": "Look What You Made Me Do",
+"value": 6791,
+"source": "Look_What_You_Made_Me_Do"
+},
+{
+"answer": "Anti-Hero",
+"value": 5922,
+"source": "Anti-Hero_(song)"
+},
+{
+"answer": "The Fate of Ophelia",
+"value": 21597,
+"source": "The_Fate_of_Ophelia"
+},
+{
+"answer": "22",
+"value": 6628,
+"source": "22_(Taylor_Swift_song)"
+},
+{
+"answer": "We Are Never Ever Getting Back Together",
+"value": 4973,
+"source": "We_Are_Never_Ever_Getting_Back_Together"
+},
+{
+"answer": "Wildest Dreams",
+"value": 4888,
+"source": "Wildest_Dreams"
+},
+{
+"answer": "I Knew You Were Trouble",
+"value": 4585,
+"source": "I_Knew_You_Were_Trouble"
+},
+{
+"answer": "Fortnight",
+"value": 6758,
+"source": "Fortnight_(song)"
+},
+{
+"answer": "Style",
+"value": 4537,
+"source": "Style_(Taylor_Swift_song)"
+},
+{
+"answer": "ME!",
+"value": 4638,
+"source": "Me!"
+},
+{
+"answer": "Teardrops on My Guitar",
+"value": 3315,
+"source": "Teardrops_on_My_Guitar"
+},
+{
+"answer": "Our Song",
+"value": 3146,
+"source": "Our_Song"
+},
+{
+"answer": "You Need to Calm Down",
+"value": 3744,
+"source": "You_Need_to_Calm_Down"
+},
+{
+"answer": "Tim McGraw",
+"value": 4447,
+"source": "Tim_McGraw_(song)"
+},
+{
+"answer": "Cardigan",
+"value": 3255,
+"source": "Cardigan_(song)"
+},
+{
+"answer": "Opalite",
+"value": 14611,
+"source": "Opalite_(song)"
+},
+{
+"answer": "Lavender Haze",
+"value": 3084,
+"source": "Lavender_Haze"
+},
+{
+"answer": "Fearless",
+"value": 3718,
+"source": "Fearless_(Pink_Floyd_song)"
+},
+{
+"answer": "Lover",
+"value": 2709,
+"source": "Lover_(Taylor_Swift_song)"
+},
+{
+"answer": "White Horse",
+"value": 3053,
+"source": "White_Horse_(Laid_Back_song)"
+},
+{
+"answer": "Elizabeth Taylor",
+"value": 7791,
+"source": "Elizabeth_Taylor_(song)"
+},
+{
+"answer": "Delicate",
+"value": 2393,
+"source": "Delicate_(Taylor_Swift_song)"
+},
+{
+"answer": "Mean",
+"value": 2375,
+"source": "Mean_(song)"
+},
+{
+"answer": "Karma",
+"value": 2522,
+"source": "Karma_(Taylor_Swift_song)"
+},
+{
+"answer": "Willow",
+"value": 2201,
+"source": "Willow_(song)"
+},
+{
+"answer": "Back to December",
+"value": 2502,
+"source": "Back_to_December"
+},
+{
+"answer": "Hoax",
+"value": 10107,
+"source": "Hoax"
+},
+{
+"answer": "Mine",
+"value": 2391,
+"source": "Mine_(Taylor_Swift_song)"
+},
+{
+"answer": "The 1",
+"value": 3790,
+"source": "The_1"
+},
+{
+"answer": "Fifteen",
+"value": 1909,
+"source": "Fifteen_(song)"
+},
+{
+"answer": "Gold Rush",
+"value": 11574,
+"source": "Gold_rush"
+},
+{
+"answer": "This Love",
+"value": 4742,
+"source": "This_Love_(Maroon_5_song)"
+},
+{
+"answer": "Betty",
+"value": 3115,
+"source": "Betty_(Taylor_Swift_song)"
+},
+{
+"answer": "Exile",
+"value": 2934,
+"source": "Exile_(song)"
+},
+{
+"answer": "Peace",
+"value": 6692,
+"source": "Peace"
+},
+{
+"answer": "...Ready for It?",
+"value": 2548,
+"source": "...Ready_for_It?"
+},
+{
+"answer": "Enchanted",
+"value": 2027,
+"source": "Enchanted_(Taylor_Swift_song)"
+},
+{
+"answer": "Picture to Burn",
+"value": 1897,
+"source": "Picture_to_Burn"
+},
+{
+"answer": "Out of the Woods",
+"value": 2185,
+"source": "Out_of_the_Woods"
+},
+{
+"answer": "Slut!",
+"value": 16168,
+"source": "Slut"
+},
+{
+"answer": "Everything Has Changed",
+"value": 2005,
+"source": "Everything_Has_Changed"
+},
+{
+"answer": "Seven",
+"value": 3919,
+"source": "Seven_(Jung_Kook_song)"
+},
+{
+"answer": "New Year's Day",
+"value": 2971,
+"source": "New_Year's_Day_(U2_song)"
+},
+{
+"answer": "The Man",
+"value": 2041,
+"source": "The_Man_(Taylor_Swift_song)"
+},
+{
+"answer": "Red",
+"value": 1890,
+"source": "Red_(Taylor_Swift_song)"
+},
+{
+"answer": "Dear John",
+"value": 1749,
+"source": "Dear_John_(Taylor_Swift_song)"
+},
+{
+"answer": "Should've Said No",
+"value": 1529,
+"source": "Should've_Said_No"
+},
+{
+"answer": "The Life of a Showgirl",
+"value": 2383,
+"source": "The_Life_of_a_Showgirl_(song)"
+},
+{
+"answer": "I Can Do It with a Broken Heart",
+"value": 2079,
+"source": "I_Can_Do_It_with_a_Broken_Heart"
+},
+{
+"answer": "End Game",
+"value": 1840,
+"source": "End_Game_(song)"
+},
+{
+"answer": "New Romantics",
+"value": 2058,
+"source": "New_Romantics_(song)"
+},
+{
+"answer": "Begin Again",
+"value": 1682,
+"source": "Begin_Again_(Taylor_Swift_song)"
+},
+{
+"answer": "Welcome to New York",
+"value": 1722,
+"source": "Welcome_to_New_York_(song)"
+},
+{
+"answer": "Is It Over Now?",
+"value": 2004,
+"source": "Is_It_Over_Now?"
+},
+{
+"answer": "Sparks Fly",
+"value": 1406,
+"source": "Sparks_Fly_(song)"
+},
+{
+"answer": "August",
+"value": 1886,
+"source": "August_(song)"
+},
+{
+"answer": "Message in a Bottle",
+"value": 5975,
+"source": "Message_in_a_Bottle_(The_Police_song)"
+},
+{
+"answer": "Gorgeous",
+"value": 1731,
+"source": "Gorgeous_(Doja_Cat_song)"
+},
+{
+"answer": "The Prophecy",
+"value": 16109,
+"source": "The_Prophecy"
+},
+{
+"answer": "The Story of Us",
+"value": 1405,
+"source": "The_Story_of_Us_(song)"
+},
+{
+"answer": "Getaway Car",
+"value": 1528,
+"source": "Getaway_Car_(Taylor_Swift_song)"
+},
+{
+"answer": "Long Live",
+"value": 1246,
+"source": "Long_Live_(Taylor_Swift_song)"
+},
+{
+"answer": "The Last Great American Dynasty",
+"value": 1996,
+"source": "The_Last_Great_American_Dynasty"
+},
+{
+"answer": "Champagne Problems",
+"value": 1415,
+"source": "Champagne_Problems_(Taylor_Swift_song)"
+},
+{
+"answer": "Father Figure",
+"value": 5762,
+"source": "Father_Figure_(George_Michael_song)"
+},
+{
+"answer": "Babe",
+"value": 2919,
+"source": "Babe_(Styx_song)"
+},
+{
+"answer": "Bejeweled",
+"value": 1209,
+"source": "Bejeweled_(song)"
+},
+{
+"answer": "Superman",
+"value": null,
+"source": null
+},
+{
+"answer": "I Bet You Think About Me",
+"value": 2775,
+"source": "I_Bet_You_Think_About_Me"
+},
+{
+"answer": "Sweet Nothing",
+"value": 2329,
+"source": "Sweet_Nothing_(Calvin_Harris_song)"
+},
+{
+"answer": "No Body, No Crime",
+"value": 1768,
+"source": "No_Body,_No_Crime"
+},
+{
+"answer": "Don't Blame Me",
+"value": 952,
+"source": "Don't_Blame_Me_(Taylor_Swift_song)"
+},
+{
+"answer": "Marjorie",
+"value": 1736,
+"source": "Marjorie_(song)"
+},
+{
+"answer": "Safe & Sound",
+"value": 4489,
+"source": "Safe_and_Sound_(Capital_Cities_song)"
+},
+{
+"answer": "Speak Now",
+"value": 809,
+"source": "Speak_Now_(song)"
+},
+{
+"answer": "Breathe",
+"value": 5943,
+"source": "Breathe_(The_Prodigy_song)"
+},
+{
+"answer": "Better Man",
+"value": 2255,
+"source": "Better_Man_(Pearl_Jam_song)"
+},
+{
+"answer": "I'm Only Me When I'm with You",
+"value": null,
+"source": null
+},
+{
+"answer": "Jump Then Fall",
+"value": null,
+"source": null
+},
+{
+"answer": "Tied Together with a Smile",
+"value": null,
+"source": null
+},
+{
+"answer": "Last Kiss",
+"value": 9119,
+"source": "Last_Kiss"
+},
+{
+"answer": "Snow on the Beach",
+"value": 1879,
+"source": "Snow_on_the_Beach"
+},
+{
+"answer": "The Moment I Knew",
+"value": 24466,
+"source": "Red_(Taylor_Swift_album)"
+},
+{
+"answer": "Come Back... Be Here",
+"value": 24466,
+"source": "Red_(Taylor_Swift_album)"
+},
+{
+"answer": "Clean",
+"value": 995,
+"source": "Clean_(song)"
+},
+{
+"answer": "State of Grace",
+"value": 791,
+"source": "State_of_Grace_(song)"
+},
+{
+"answer": "Actually Romantic",
+"value": 2782,
+"source": "Actually_Romantic"
+},
+{
+"answer": "I Almost Do",
+"value": null,
+"source": null
+},
+{
+"answer": "Cornelia Street",
+"value": 1063,
+"source": "Cornelia_Street"
+},
+{
+"answer": "Stay Stay Stay",
+"value": null,
+"source": null
+},
+{
+"answer": "Call It What You Want",
+"value": 834,
+"source": "Call_It_What_You_Want_(Taylor_Swift_song)"
+},
+{
+"answer": "Sad Beautiful Tragic",
+"value": null,
+"source": null
+},
+{
+"answer": "Wood",
+"value": 2681,
+"source": "Wood_(song)"
+},
+{
+"answer": "Invisible",
+"value": 4779,
+"source": "Invisible_(Duran_Duran_song)"
+},
+{
+"answer": "The Archer",
+"value": 766,
+"source": "The_Archer_(song)"
+},
+{
+"answer": "Right Where You Left Me",
+"value": null,
+"source": null
+},
+{
+"answer": "Paris",
+"value": null,
+"source": null
+},
+{
+"answer": "I Don't Wanna Live Forever",
+"value": 2864,
+"source": "I_Don't_Wanna_Live_Forever"
+},
+{
+"answer": "I Can See You",
+"value": 1821,
+"source": "I_Can_See_You_(song)"
+},
+{
+"answer": "My Tears Ricochet",
+"value": 944,
+"source": "My_Tears_Ricochet"
+},
+{
+"answer": "Evermore",
+"value": 1126,
+"source": "Evermore_(song)"
+},
+{
+"answer": "Paper Rings",
+"value": 889,
+"source": "Paper_Rings"
+},
+{
+"answer": "The Lakes",
+"value": 1041,
+"source": "The_Lakes_(song)"
+},
+{
+"answer": "The Great War",
+"value": 374976,
+"source": "World_War_I"
+},
+{
+"answer": "Dress",
+"value": 862,
+"source": "Dress_(Taylor_Swift_song)"
+},
+{
+"answer": "The Last Time",
+"value": 5049,
+"source": "The_Last_Time_(Rolling_Stones_song)"
+},
+{
+"answer": "You're on Your Own, Kid",
+"value": 1274,
+"source": "You're_on_Your_Own,_Kid"
+},
+{
+"answer": "Coney Island",
+"value": 1075,
+"source": "Coney_Island_(Taylor_Swift_song)"
+},
+{
+"answer": "I Think He Knows",
+"value": null,
+"source": null
+},
+{
+"answer": "Tell Me Why",
+"value": 2739,
+"source": "Tell_Me_Why_(Supermode_song)"
+},
+{
+"answer": "I Did Something Bad",
+"value": 819,
+"source": "I_Did_Something_Bad"
+},
+{
+"answer": "It's Nice to Have a Friend",
+"value": null,
+"source": null
+},
+{
+"answer": "Ruin the Friendship",
+"value": 2026,
+"source": "Ruin_the_Friendship"
+},
+{
+"answer": "Cowboy Like Me",
+"value": 974,
+"source": "Cowboy_like_Me"
+},
+{
+"answer": "Only the Young",
+"value": 2048,
+"source": "Only_the_Young_(Journey_song)"
+},
+{
+"answer": "Ivy",
+"value": 923,
+"source": "Ivy_(song)"
+},
+{
+"answer": "loml",
+"value": 1611,
+"source": "Loml"
+},
+{
+"answer": "CANCELLED!",
+"value": 1773,
+"source": "Cancelled!"
+},
+{
+"answer": "Invisible String",
+"value": 744,
+"source": "Invisible_String"
+},
+{
+"answer": "Illicit Affairs",
+"value": 762,
+"source": "Illicit_Affairs"
+},
+{
+"answer": "Mirrorball",
+"value": 739,
+"source": "Mirrorball_(song)"
+},
+{
+"answer": "thanK you aIMee",
+"value": 1341,
+"source": "Thank_You_Aimee"
+},
+{
+"answer": "Midnight Rain",
+"value": 854,
+"source": "Midnight_Rain"
+},
+{
+"answer": "Afterglow",
+"value": null,
+"source": null
+},
+{
+"answer": "Florida!!!",
+"value": 1159,
+"source": "Florida!!!"
+},
+{
+"answer": "But Daddy I Love Him",
+"value": 1060,
+"source": "But_Daddy_I_Love_Him"
+},
+{
+"answer": "Guilty as Sin?",
+"value": 1073,
+"source": "Guilty_as_Sin?"
+},
+{
+"answer": "Would've, Could've, Should've",
+"value": 873,
+"source": "Would've,_Could've,_Should've"
+},
+{
+"answer": "Change",
+"value": 1644,
+"source": "Change_(Tears_for_Fears_song)"
+},
+{
+"answer": "The Black Dog",
+"value": 1137,
+"source": "The_Black_Dog_(song)"
+},
+{
+"answer": "Eyes Open",
+"value": 1414,
+"source": "Eyes_Open_(song)"
+},
+{
+"answer": "Wi$h Li$t",
+"value": 1281,
+"source": "Wish_List_(song)"
+},
+{
+"answer": "Wonderland",
+"value": 592,
+"source": "Wonderland_(Taylor_Swift_song)"
+},
+{
+"answer": "Eldest Daughter",
+"value": 1247,
+"source": "Eldest_Daughter"
+},
+{
+"answer": "Epiphany",
+"value": 671,
+"source": "Epiphany_(BTS_song)"
+},
+{
+"answer": "Today Was a Fairytale",
+"value": 1292,
+"source": "Today_Was_a_Fairytale"
+},
+{
+"answer": "Carolina",
+"value": 1492,
+"source": "Carolina_(Taylor_Swift_song)"
+},
+{
+"answer": "Maroon",
+"value": 775,
+"source": "Maroon_(song)"
+},
+{
+"answer": "This Is Me Trying",
+"value": 645,
+"source": "This_Is_Me_Trying"
+},
+{
+"answer": "Say Don't Go",
+"value": 839,
+"source": "Say_Don't_Go"
+},
+{
+"answer": "The Smallest Man Who Ever Lived",
+"value": 1039,
+"source": "The_Smallest_Man_Who_Ever_Lived"
+},
+{
+"answer": "Daylight",
+"value": 2727,
+"source": "Daylight_(David_Kushner_song)"
+},
+{
+"answer": "Nothing New",
+"value": 840,
+"source": "Nothing_New_(song)"
+},
+{
+"answer": "How You Get the Girl",
+"value": 537,
+"source": "How_You_Get_the_Girl"
+},
+{
+"answer": "Vigilante Shit",
+"value": 772,
+"source": "Vigilante_Shit"
+},
+{
+"answer": "Christmas Tree Farm",
+"value": 1280,
+"source": "Christmas_Tree_Farm"
+},
+{
+"answer": "'Tis the Damn Season",
+"value": 624,
+"source": "'Tis_the_Damn_Season"
+},
+{
+"answer": "Starlight",
+"value": 1996,
+"source": "Starlight_(Muse_song)"
+},
+{
+"answer": "Tolerate It",
+"value": 662,
+"source": "Tolerate_It"
+},
+{
+"answer": "I Know Places",
+"value": 463,
+"source": "I_Know_Places"
+},
+{
+"answer": "Clara Bow",
+"value": 889,
+"source": "Clara_Bow_(song)"
+},
+{
+"answer": "Honey",
+"value": 997,
+"source": "Honey_(Taylor_Swift_song)"
+},
+{
+"answer": "Who's Afraid of Little Old Me?",
+"value": 799,
+"source": "Who's_Afraid_of_Little_Old_Me?"
+},
+{
+"answer": "Question...?",
+"value": 652,
+"source": "Question...?"
+},
+{
+"answer": "Ours",
+"value": 1506,
+"source": "Ours_(song)"
+},
+{
+"answer": "Dorothea",
+"value": 594,
+"source": "Dorothea_(song)"
+},
+{
+"answer": "Down Bad",
+"value": 752,
+"source": "Down_Bad_(Taylor_Swift_song)"
+},
+{
+"answer": "King of My Heart",
+"value": 415,
+"source": "King_of_My_Heart"
+},
+{
+"answer": "Hits Different",
+"value": 645,
+"source": "Hits_Different"
+},
+{
+"answer": "Mad Woman",
+"value": 447,
+"source": "Mad_Woman"
+},
+{
+"answer": "So Long, London",
+"value": 735,
+"source": "So_Long,_London"
+},
+{
+"answer": "The Tortured Poets Department",
+"value": 747,
+"source": "The_Tortured_Poets_Department_(song)"
+},
+{
+"answer": "Mary's Song (Oh My My My)",
+"value": null,
+"source": null
+},
+{
+"answer": "Labyrinth",
+"value": 595,
+"source": "Labyrinth_(Taylor_Swift_song)"
+},
+{
+"answer": "The Best Day",
+"value": 898,
+"source": "The_Best_Day_(Taylor_Swift_song)"
+},
+{
+"answer": "Haunted",
+"value": 1093,
+"source": "Haunted_(Beyoncé_song)"
+},
+{
+"answer": "So High School",
+"value": 700,
+"source": "So_High_School"
+},
+{
+"answer": "Happiness",
+"value": 521,
+"source": "Happiness_(Taylor_Swift_song)"
+},
+{
+"answer": "Crazier",
+"value": 841,
+"source": "Crazier"
+},
+{
+"answer": "Sweeter Than Fiction",
+"value": 814,
+"source": "Sweeter_than_Fiction"
+},
+{
+"answer": "Long Story Short",
+"value": 362,
+"source": "Long_Story_Short_(Taylor_Swift_song)"
+},
+{
+"answer": "Mr. Perfectly Fine",
+"value": 564,
+"source": "Mr._Perfectly_Fine"
+},
+{
+"answer": "My Boy Only Breaks His Favorite Toys",
+"value": 617,
+"source": "My_Boy_Only_Breaks_His_Favorite_Toys"
+},
+{
+"answer": "Mastermind",
+"value": 503,
+"source": "Mastermind_(song)"
+},
+{
+"answer": "Better Than Revenge",
+"value": 922,
+"source": "Better_than_Revenge"
+},
+{
+"answer": "Innocent",
+"value": 899,
+"source": "Innocent_(Taylor_Swift_song)"
+},
+{
+"answer": "Now That We Don't Talk",
+"value": 411,
+"source": "Now_That_We_Don't_Talk"
+},
+{
+"answer": "imgonnagetyouback",
+"value": 542,
+"source": "Imgonnagetyouback"
+},
+{
+"answer": "Never Grow Up",
+"value": 791,
+"source": "Never_Grow_Up"
+},
+{
+"answer": "The Alchemy",
+"value": 477,
+"source": "The_Alchemy"
+},
+{
+"answer": "Stay Beautiful",
+"value": 676,
+"source": "Stay_Beautiful_(Manic_Street_Preachers_song)"
+},
+{
+"answer": "Forever & Always",
+"value": 629,
+"source": "Forever_&_Always"
+},
+{
+"answer": "Bigger Than the Whole Sky",
+"value": 1034,
+"source": "Bigger_Than_the_Whole_Sky"
+},
+{
+"answer": "Miss Americana & the Heartbreak Prince",
+"value": 836,
+"source": "Miss_Americana_&_the_Heartbreak_Prince"
+},
+{
+"answer": "Hey Stephen",
+"value": 572,
+"source": "Hey_Stephen"
+},
+{
+"answer": "The Way I Loved You",
+"value": 577,
+"source": "The_Way_I_Loved_You"
+},
+{
+"answer": "You're Not Sorry",
+"value": 572,
+"source": "You're_Not_Sorry"
+},
+{
+"answer": "Holy Ground",
+"value": 680,
+"source": "Holy_Ground_(Taylor_Swift_song)"
+},
+{
+"answer": "Untouchable",
+"value": 582,
+"source": "Untouchable_(Girls_Aloud_song)"
+},
+{
+"answer": "If This Was a Movie",
+"value": 674,
+"source": "If_This_Was_a_Movie"
+},
+{
+"answer": "London Boy",
+"value": 692,
+"source": "London_Boy_(song)"
+},
+{
+"answer": "A Place in This World",
+"value": 534,
+"source": "A_Place_in_This_World"
+},
+{
+"answer": "Soon You'll Get Better",
+"value": 729,
+"source": "Soon_You'll_Get_Better"
+},
+{
+"answer": "You Are in Love",
+"value": 649,
+"source": "You_Are_in_Love"
+},
+{
+"answer": "False God",
+"value": 676,
+"source": "False_God_(song)"
+},
+{
+"answer": "All You Had to Do Was Stay",
+"value": 613,
+"source": "All_You_Had_to_Do_Was_Stay"
+},
+{
+"answer": "Treacherous",
+"value": 539,
+"source": "Treacherous_(song)"
+},
+{
+"answer": "Death by a Thousand Cuts",
+"value": 618,
+"source": "Death_by_a_Thousand_Cuts_(song)"
+},
+{
+"answer": "Cold as You",
+"value": 187,
+"source": "Cold_as_You"
+},
+{
+"answer": "The Outside",
+"value": 258,
+"source": "The_Outside_(song)"
+},
+{
+"answer": "The Lucky One",
+"value": 475,
+"source": "The_Lucky_One_(Laura_Branigan_song)"
+},
+{
+"answer": "I Wish You Would",
+"value": 443,
+"source": "I_Wish_You_Would_(Taylor_Swift_song)"
+},
+{
+"answer": "Glitch",
+"value": 545,
+"source": "Glitch_(disambiguation)"
+},
+{
+"answer": "So It Goes...",
+"value": 514,
+"source": "So_It_Goes_(song)"
+},
+{
+"answer": "I Forgot That You Existed",
+"value": 422,
+"source": "I_Forgot_That_You_Existed"
+},
+{
+"answer": "Dancing with Our Hands Tied",
+"value": 470,
+"source": "Dancing_with_Our_Hands_Tied"
+},
+{
+"answer": "High Infidelity",
+"value": 442,
+"source": "High_Infidelity_(song)"
+},
+{
+"answer": "This Is Why We Can't Have Nice Things",
+"value": 166,
+"source": "This_Is_Why_We_Can't_Have_Nice_Things"
+},
+{
+"answer": "Dear Reader",
+"value": 71,
+"source": "Dear_Reader"
+}
+]
+}

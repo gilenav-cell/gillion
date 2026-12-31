@@ -1,0 +1,1656 @@
+{
+"question": "Name a movie set in high school",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "10 Things I Hate About You",
+"value": 89415,
+"source": "10_Things_I_Hate_About_You"
+},
+{
+"answer": "Grease",
+"value": 67922,
+"source": "Grease_(film)"
+},
+{
+"answer": "The Breakfast Club",
+"value": 61071,
+"source": "The_Breakfast_Club"
+},
+{
+"answer": "Ferris Bueller's Day Off",
+"value": 63594,
+"source": "Ferris_Bueller's_Day_Off"
+},
+{
+"answer": "American Pie",
+"value": 67675,
+"source": "American_Pie_(film)"
+},
+{
+"answer": "Superbad",
+"value": 66457,
+"source": "Superbad"
+},
+{
+"answer": "The Princess Diaries",
+"value": 79209,
+"source": "The_Princess_Diaries_(film)"
+},
+{
+"answer": "Dazed and Confused",
+"value": 64747,
+"source": "Dazed_and_Confused_(film)"
+},
+{
+"answer": "Clueless",
+"value": 44646,
+"source": "Clueless"
+},
+{
+"answer": "Napoleon Dynamite",
+"value": 57884,
+"source": "Napoleon_Dynamite"
+},
+{
+"answer": "Dead Poets Society",
+"value": 100340,
+"source": "Dead_Poets_Society"
+},
+{
+"answer": "Twilight",
+"value": 66039,
+"source": "Twilight_(2008_film)"
+},
+{
+"answer": "Back to the Future",
+"value": 98480,
+"source": "Back_to_the_Future"
+},
+{
+"answer": "Cruel Intentions",
+"value": 69428,
+"source": "Cruel_Intentions"
+},
+{
+"answer": "High School Musical",
+"value": 38464,
+"source": "High_School_Musical"
+},
+{
+"answer": "Juno",
+"value": 72699,
+"source": "Juno_(film)"
+},
+{
+"answer": "Remember the Titans",
+"value": 56754,
+"source": "Remember_the_Titans"
+},
+{
+"answer": "Fast Times at Ridgemont High",
+"value": 51191,
+"source": "Fast_Times_at_Ridgemont_High"
+},
+{
+"answer": "The Perks of Being a Wallflower",
+"value": 87357,
+"source": "The_Perks_of_Being_a_Wallflower_(film)"
+},
+{
+"answer": "Carrie",
+"value": 64191,
+"source": "Carrie_(1976_film)"
+},
+{
+"answer": "21 Jump Street",
+"value": 39610,
+"source": "21_Jump_Street_(film)"
+},
+{
+"answer": "Easy A",
+"value": 35330,
+"source": "Easy_A"
+},
+{
+"answer": "Lady Bird",
+"value": 60745,
+"source": "Lady_Bird_(film)"
+},
+{
+"answer": "Mean Girls",
+"value": 30488,
+"source": "Mean_Girls_(2024_film)"
+},
+{
+"answer": "Scream",
+"value": 70977,
+"source": "Scream_(1996_film)"
+},
+{
+"answer": "Pretty in Pink",
+"value": 34379,
+"source": "Pretty_in_Pink"
+},
+{
+"answer": "Bring It On",
+"value": 33884,
+"source": "Bring_It_On_(film)"
+},
+{
+"answer": "Heathers",
+"value": 48835,
+"source": "Heathers"
+},
+{
+"answer": "School of Rock",
+"value": 42727,
+"source": "School_of_Rock"
+},
+{
+"answer": "Sixteen Candles",
+"value": 30494,
+"source": "Sixteen_Candles"
+},
+{
+"answer": "The Outsiders",
+"value": 105601,
+"source": "The_Outsiders_(film)"
+},
+{
+"answer": "Booksmart",
+"value": 40211,
+"source": "Booksmart"
+},
+{
+"answer": "She's All That",
+"value": 29847,
+"source": "She's_All_That"
+},
+{
+"answer": "Friday Night Lights",
+"value": 32319,
+"source": "Friday_Night_Lights_(film)"
+},
+{
+"answer": "A Cinderella Story",
+"value": 32898,
+"source": "A_Cinderella_Story"
+},
+{
+"answer": "Donnie Darko",
+"value": 98308,
+"source": "Donnie_Darko"
+},
+{
+"answer": "Hairspray",
+"value": 42615,
+"source": "Hairspray_(2007_film)"
+},
+{
+"answer": "The Craft",
+"value": 39205,
+"source": "The_Craft_(film)"
+},
+{
+"answer": "Not Another Teen Movie",
+"value": 29925,
+"source": "Not_Another_Teen_Movie"
+},
+{
+"answer": "The Faculty",
+"value": 38420,
+"source": "The_Faculty"
+},
+{
+"answer": "American Graffiti",
+"value": 56345,
+"source": "American_Graffiti"
+},
+{
+"answer": "Jawbreaker",
+"value": 35056,
+"source": "Jawbreaker_(film)"
+},
+{
+"answer": "Freaky Friday",
+"value": 26164,
+"source": "Freaky_Friday_(2003_film)"
+},
+{
+"answer": "17 Again",
+"value": 28055,
+"source": "17_Again_(film)"
+},
+{
+"answer": "She's the Man",
+"value": 27172,
+"source": "She's_the_Man"
+},
+{
+"answer": "The Karate Kid",
+"value": 29124,
+"source": "The_Karate_Kid_(2010_film)"
+},
+{
+"answer": "Varsity Blues",
+"value": 22228,
+"source": "Varsity_Blues_(film)"
+},
+{
+"answer": "Spider-Man: Homecoming",
+"value": 79172,
+"source": "Spider-Man:_Homecoming"
+},
+{
+"answer": "The Edge of Seventeen",
+"value": 26979,
+"source": "The_Edge_of_Seventeen"
+},
+{
+"answer": "John Tucker Must Die",
+"value": 20920,
+"source": "John_Tucker_Must_Die"
+},
+{
+"answer": "To All the Boys I've Loved Before",
+"value": 24984,
+"source": "To_All_the_Boys_I've_Loved_Before_(film)"
+},
+{
+"answer": "Grease 2",
+"value": 17171,
+"source": "Grease_2"
+},
+{
+"answer": "Can't Hardly Wait",
+"value": 19855,
+"source": "Can't_Hardly_Wait"
+},
+{
+"answer": "Sky High",
+"value": 28764,
+"source": "Sky_High_(2005_film)"
+},
+{
+"answer": "Bottoms",
+"value": 35714,
+"source": "Bottoms_(film)"
+},
+{
+"answer": "Encino Man",
+"value": 29817,
+"source": "Encino_Man"
+},
+{
+"answer": "Weird Science",
+"value": 27856,
+"source": "Weird_Science_(film)"
+},
+{
+"answer": "Love, Simon",
+"value": 21177,
+"source": "Love,_Simon"
+},
+{
+"answer": "Coach Carter",
+"value": 22757,
+"source": "Coach_Carter"
+},
+{
+"answer": "The Hot Chick",
+"value": 25065,
+"source": "The_Hot_Chick"
+},
+{
+"answer": "Rebel Without a Cause",
+"value": 28127,
+"source": "Rebel_Without_a_Cause"
+},
+{
+"answer": "The Kissing Booth",
+"value": 19983,
+"source": "The_Kissing_Booth"
+},
+{
+"answer": "Say Anything",
+"value": 25537,
+"source": "Say_Anything..."
+},
+{
+"answer": "High School Musical 3: Senior Year",
+"value": 14749,
+"source": "High_School_Musical_3:_Senior_Year"
+},
+{
+"answer": "Jennifer's Body",
+"value": 89925,
+"source": "Jennifer's_Body"
+},
+{
+"answer": "Project X",
+"value": 32631,
+"source": "Project_X_(2012_film)"
+},
+{
+"answer": "Bill & Ted's Excellent Adventure",
+"value": 23265,
+"source": "Bill_&_Ted's_Excellent_Adventure"
+},
+{
+"answer": "Billy Madison",
+"value": 19623,
+"source": "Billy_Madison"
+},
+{
+"answer": "Romy and Michele's High School Reunion",
+"value": 22776,
+"source": "Romy_and_Michele's_High_School_Reunion"
+},
+{
+"answer": "Step Up",
+"value": 18302,
+"source": "Step_Up_(film)"
+},
+{
+"answer": "Freakier Friday",
+"value": 34325,
+"source": "Freakier_Friday"
+},
+{
+"answer": "Descendants",
+"value": 29191,
+"source": "Descendants_(2015_film)"
+},
+{
+"answer": "Rushmore",
+"value": 23066,
+"source": "Rushmore_(film)"
+},
+{
+"answer": "High School Musical 2",
+"value": 12653,
+"source": "High_School_Musical_2"
+},
+{
+"answer": "Save the Last Dance",
+"value": 17318,
+"source": "Save_the_Last_Dance"
+},
+{
+"answer": "A Walk to Remember",
+"value": 32876,
+"source": "A_Walk_to_Remember"
+},
+{
+"answer": "Peggy Sue Got Married",
+"value": 20326,
+"source": "Peggy_Sue_Got_Married"
+},
+{
+"answer": "Never Been Kissed",
+"value": 13995,
+"source": "Never_Been_Kissed"
+},
+{
+"answer": "The Girl Next Door",
+"value": 51932,
+"source": "The_Girl_Next_Door_(2004_film)"
+},
+{
+"answer": "Freedom Writers",
+"value": 21136,
+"source": "Freedom_Writers"
+},
+{
+"answer": "Footloose",
+"value": 15052,
+"source": "Footloose_(2011_film)"
+},
+{
+"answer": "Some Kind of Wonderful",
+"value": 19456,
+"source": "Some_Kind_of_Wonderful_(film)"
+},
+{
+"answer": "Election",
+"value": 16091,
+"source": "Election_(1999_film)"
+},
+{
+"answer": "Heathers: The Musical",
+"value": 34020,
+"source": "Heathers:_The_Musical"
+},
+{
+"answer": "The Spectacular Now",
+"value": 20757,
+"source": "The_Spectacular_Now"
+},
+{
+"answer": "Dangerous Minds",
+"value": 19685,
+"source": "Dangerous_Minds"
+},
+{
+"answer": "Teen Wolf",
+"value": 17649,
+"source": "Teen_Wolf"
+},
+{
+"answer": "Paper Towns",
+"value": 19584,
+"source": "Paper_Towns_(film)"
+},
+{
+"answer": "Can't Buy Me Love",
+"value": 17179,
+"source": "Can't_Buy_Me_Love_(film)"
+},
+{
+"answer": "Stand and Deliver",
+"value": 17688,
+"source": "Stand_and_Deliver"
+},
+{
+"answer": "Do Revenge",
+"value": 19371,
+"source": "Do_Revenge"
+},
+{
+"answer": "Lean on Me",
+"value": 15896,
+"source": "Lean_on_Me_(film)"
+},
+{
+"answer": "Dude",
+"value": 78021,
+"source": "Dude_(2025_film)"
+},
+{
+"answer": "Christine",
+"value": 31613,
+"source": "Christine_(1983_film)"
+},
+{
+"answer": "Totally Killer",
+"value": 29860,
+"source": "Totally_Killer"
+},
+{
+"answer": "Porky's",
+"value": 20578,
+"source": "Porky's"
+},
+{
+"answer": "Risky Business",
+"value": 31802,
+"source": "Risky_Business"
+},
+{
+"answer": "Me and Earl and the Dying Girl",
+"value": 14745,
+"source": "Me_and_Earl_and_the_Dying_Girl_(film)"
+},
+{
+"answer": "Wild Things",
+"value": 38157,
+"source": "Wild_Things_(film)"
+},
+{
+"answer": "What a Girl Wants",
+"value": 15399,
+"source": "What_a_Girl_Wants_(film)"
+},
+{
+"answer": "Better Off Dead",
+"value": 12284,
+"source": "Better_Off_Dead_(1985_film)"
+},
+{
+"answer": "Final Destination",
+"value": 37985,
+"source": "Final_Destination_(film)"
+},
+{
+"answer": "The Holdovers",
+"value": 59112,
+"source": "The_Holdovers"
+},
+{
+"answer": "Zombies",
+"value": 15197,
+"source": "Zombies_(2018_film)"
+},
+{
+"answer": "Brick",
+"value": 18001,
+"source": "Brick_(film)"
+},
+{
+"answer": "Elephant",
+"value": 33239,
+"source": "Elephant_(2003_film)"
+},
+{
+"answer": "Drive Me Crazy",
+"value": 9765,
+"source": "Drive_Me_Crazy"
+},
+{
+"answer": "Cry-Baby",
+"value": 17572,
+"source": "Cry-Baby"
+},
+{
+"answer": "Mean Girls (2024)",
+"value": null,
+"source": null
+},
+{
+"answer": "Dear Evan Hansen",
+"value": 15318,
+"source": "Dear_Evan_Hansen_(film)"
+},
+{
+"answer": "Camp Rock",
+"value": 14565,
+"source": "Camp_Rock"
+},
+{
+"answer": "Fame",
+"value": 18495,
+"source": "Fame_(1980_film)"
+},
+{
+"answer": "Scent of a Woman",
+"value": 44242,
+"source": "Scent_of_a_Woman_(1992_film)"
+},
+{
+"answer": "The New Guy",
+"value": 9305,
+"source": "The_New_Guy"
+},
+{
+"answer": "Teen Beach Movie",
+"value": 13729,
+"source": "Teen_Beach_Movie"
+},
+{
+"answer": "The Basketball Diaries",
+"value": 30290,
+"source": "The_Basketball_Diaries_(film)"
+},
+{
+"answer": "The Craft: Legacy",
+"value": 18629,
+"source": "The_Craft:_Legacy"
+},
+{
+"answer": "Moxie",
+"value": 12618,
+"source": "Moxie_(film)"
+},
+{
+"answer": "Lemonade Mouth",
+"value": 13701,
+"source": "Lemonade_Mouth_(film)"
+},
+{
+"answer": "The DUFF",
+"value": 11425,
+"source": "The_DUFF"
+},
+{
+"answer": "Spider-Man",
+"value": 81556,
+"source": "Spider-Man_(2002_film)"
+},
+{
+"answer": "The Blind Side",
+"value": 54511,
+"source": "The_Blind_Side_(film)"
+},
+{
+"answer": "Mean Girls 2",
+"value": 13687,
+"source": "Mean_Girls_2"
+},
+{
+"answer": "He's All That",
+"value": 11133,
+"source": "He's_All_That"
+},
+{
+"answer": "The Half of It",
+"value": 10549,
+"source": "The_Half_of_It"
+},
+{
+"answer": "Finding Forrester",
+"value": 25075,
+"source": "Finding_Forrester"
+},
+{
+"answer": "Dope",
+"value": 10399,
+"source": "Dope_(2015_film)"
+},
+{
+"answer": "Hoosiers",
+"value": 13463,
+"source": "Hoosiers_(film)"
+},
+{
+"answer": "Bring It On: All or Nothing",
+"value": 13611,
+"source": "Bring_It_On:_All_or_Nothing"
+},
+{
+"answer": "Tall Girl",
+"value": 10427,
+"source": "Tall_Girl"
+},
+{
+"answer": "The Hate U Give",
+"value": 23658,
+"source": "The_Hate_U_Give_(film)"
+},
+{
+"answer": "Saved!",
+"value": 10567,
+"source": "Saved!"
+},
+{
+"answer": "Love & Basketball",
+"value": 12778,
+"source": "Love_&_Basketball"
+},
+{
+"answer": "To Sir, with Love",
+"value": 12704,
+"source": "To_Sir,_with_Love"
+},
+{
+"answer": "Get Over It",
+"value": 7551,
+"source": "Get_Over_It_(film)"
+},
+{
+"answer": "Radio",
+"value": 35097,
+"source": "Radio_(2003_film)"
+},
+{
+"answer": "Vision Quest",
+"value": 19545,
+"source": "Vision_Quest_(film)"
+},
+{
+"answer": "Fear Street: Prom Queen",
+"value": 16935,
+"source": "Fear_Street:_Prom_Queen"
+},
+{
+"answer": "Y2K",
+"value": 15652,
+"source": "Y2K_(2024_film)"
+},
+{
+"answer": "The Amazing Spider-Man",
+"value": 53445,
+"source": "The_Amazing_Spider-Man_(film)"
+},
+{
+"answer": "Freaky",
+"value": 15940,
+"source": "Freaky_(film)"
+},
+{
+"answer": "Ginger Snaps",
+"value": 15679,
+"source": "Ginger_Snaps_(film)"
+},
+{
+"answer": "The Fallout",
+"value": 28341,
+"source": "The_Fallout_(film)"
+},
+{
+"answer": "Orange County",
+"value": 9267,
+"source": "Orange_County_(film)"
+},
+{
+"answer": "Lucas",
+"value": 11814,
+"source": "Lucas_(1986_film)"
+},
+{
+"answer": "License to Drive",
+"value": 6898,
+"source": "License_to_Drive"
+},
+{
+"answer": "The Last American Virgin",
+"value": 16676,
+"source": "The_Last_American_Virgin"
+},
+{
+"answer": "Mr. Holland's Opus",
+"value": 12539,
+"source": "Mr._Holland's_Opus"
+},
+{
+"answer": "I Love You, Beth Cooper",
+"value": 13759,
+"source": "I_Love_You,_Beth_Cooper_(film)"
+},
+{
+"answer": "Bye Bye Birdie",
+"value": 13033,
+"source": "Bye_Bye_Birdie_(1963_film)"
+},
+{
+"answer": "Whatever It Takes",
+"value": 5972,
+"source": "Whatever_It_Takes_(2000_film)"
+},
+{
+"answer": "Another Cinderella Story",
+"value": 10213,
+"source": "Another_Cinderella_Story"
+},
+{
+"answer": "Kick-Ass",
+"value": 36701,
+"source": "Kick-Ass_(film)"
+},
+{
+"answer": "Charlie Bartlett",
+"value": 13118,
+"source": "Charlie_Bartlett"
+},
+{
+"answer": "The Ron Clark Story",
+"value": 26365,
+"source": "The_Ron_Clark_Story"
+},
+{
+"answer": "Your Name",
+"value": 59389,
+"source": "Your_Name"
+},
+{
+"answer": "Sleepover",
+"value": 8180,
+"source": "Sleepover_(film)"
+},
+{
+"answer": "If....",
+"value": 45123,
+"source": "IF_(film)"
+},
+{
+"answer": "Detroit Rock City",
+"value": 10196,
+"source": "Detroit_Rock_City_(film)"
+},
+{
+"answer": "Blackboard Jungle",
+"value": 8688,
+"source": "Blackboard_Jungle"
+},
+{
+"answer": "The Prom",
+"value": 8200,
+"source": "The_Prom_(film)"
+},
+{
+"answer": "All the Right Moves",
+"value": 15019,
+"source": "All_the_Right_Moves_(film)"
+},
+{
+"answer": "Chronicle",
+"value": 32736,
+"source": "Chronicle_(film)"
+},
+{
+"answer": "October Sky",
+"value": 23387,
+"source": "October_Sky"
+},
+{
+"answer": "Disturbing Behavior",
+"value": 9630,
+"source": "Disturbing_Behavior"
+},
+{
+"answer": "Just One of the Guys",
+"value": 8266,
+"source": "Just_One_of_the_Guys"
+},
+{
+"answer": "Detachment",
+"value": 20680,
+"source": "Detachment_(film)"
+},
+{
+"answer": "Lisa Frankenstein",
+"value": 19559,
+"source": "Lisa_Frankenstein"
+},
+{
+"answer": "Fear Street Part One: 1994",
+"value": 12154,
+"source": "Fear_Street_Part_One:_1994"
+},
+{
+"answer": "St. Trinian's",
+"value": 33625,
+"source": "St_Trinian's_(film)"
+},
+{
+"answer": "He Got Game",
+"value": 14283,
+"source": "He_Got_Game"
+},
+{
+"answer": "The Virgin Suicides",
+"value": 55192,
+"source": "The_Virgin_Suicides_(film)"
+},
+{
+"answer": "Valley Girl",
+"value": 12821,
+"source": "Valley_Girl_(1983_film)"
+},
+{
+"answer": "House Party",
+"value": 8652,
+"source": "House_Party_(1990_film)"
+},
+{
+"answer": "Cooley High",
+"value": 8538,
+"source": "Cooley_High"
+},
+{
+"answer": "Drillbit Taylor",
+"value": 9478,
+"source": "Drillbit_Taylor"
+},
+{
+"answer": "Prom Night",
+"value": 9094,
+"source": "Prom_Night_(2008_film)"
+},
+{
+"answer": "School Ties",
+"value": 17810,
+"source": "School_Ties"
+},
+{
+"answer": "Nick & Norah's Infinite Playlist",
+"value": 9193,
+"source": "Nick_&_Norah's_Infinite_Playlist"
+},
+{
+"answer": "A Silent Voice",
+"value": 32793,
+"source": "A_Silent_Voice_(film)"
+},
+{
+"answer": "Power Rangers",
+"value": 25725,
+"source": "Power_Rangers_(film)"
+},
+{
+"answer": "Pump Up the Volume",
+"value": 7618,
+"source": "Pump_Up_the_Volume_(film)"
+},
+{
+"answer": "Rock 'n' Roll High School",
+"value": 6811,
+"source": "Rock_'n'_Roll_High_School"
+},
+{
+"answer": "A Cinderella Story: Once Upon a Song",
+"value": 6742,
+"source": "A_Cinderella_Story:_Once_Upon_a_Song"
+},
+{
+"answer": "Three O'Clock High",
+"value": 6606,
+"source": "Three_O'Clock_High"
+},
+{
+"answer": "McFarland, USA",
+"value": 17346,
+"source": "McFarland,_USA"
+},
+{
+"answer": "Blockers",
+"value": 13648,
+"source": "Blockers_(film)"
+},
+{
+"answer": "Hoop Dreams",
+"value": 10921,
+"source": "Hoop_Dreams"
+},
+{
+"answer": "Battle Royale",
+"value": 26943,
+"source": "Battle_Royale_(film)"
+},
+{
+"answer": "Ma",
+"value": 22971,
+"source": "Ma_(2019_film)"
+},
+{
+"answer": "I Am Number Four",
+"value": 19760,
+"source": "I_Am_Number_Four_(film)"
+},
+{
+"answer": "Bad Education",
+"value": 15475,
+"source": "Bad_Education_(2019_film)"
+},
+{
+"answer": "Incoming",
+"value": 13956,
+"source": "Incoming_(film)"
+},
+{
+"answer": "My Bodyguard",
+"value": 8654,
+"source": "My_Bodyguard"
+},
+{
+"answer": "Fired Up!",
+"value": 5983,
+"source": "Fired_Up!"
+},
+{
+"answer": "Sierra Burgess Is a Loser",
+"value": 4029,
+"source": "Sierra_Burgess_Is_a_Loser"
+},
+{
+"answer": "Idle Hands",
+"value": 10478,
+"source": "Idle_Hands"
+},
+{
+"answer": "Summer School",
+"value": 6115,
+"source": "Summer_School_(1987_film)"
+},
+{
+"answer": "The Rage: Carrie 2",
+"value": 9457,
+"source": "The_Rage:_Carrie_2"
+},
+{
+"answer": "187",
+"value": 8255,
+"source": "One_Eight_Seven"
+},
+{
+"answer": "Class of 1984",
+"value": 6693,
+"source": "Class_of_1984"
+},
+{
+"answer": "Buffy the Vampire Slayer",
+"value": 17420,
+"source": "Buffy_the_Vampire_Slayer_(film)"
+},
+{
+"answer": "Grease Live!",
+"value": 3269,
+"source": "Grease_Live!"
+},
+{
+"answer": "The Bling Ring",
+"value": 17661,
+"source": "The_Bling_Ring"
+},
+{
+"answer": "Superstar",
+"value": 5303,
+"source": "Superstar_(1999_film)"
+},
+{
+"answer": "Class Act",
+"value": 4083,
+"source": "Class_Act"
+},
+{
+"answer": "Angus",
+"value": 3859,
+"source": "Angus_(film)"
+},
+{
+"answer": "Senior Year",
+"value": 8763,
+"source": "Senior_Year_(2022_film)"
+},
+{
+"answer": "A Goofy Movie",
+"value": 26615,
+"source": "A_Goofy_Movie"
+},
+{
+"answer": "Pleasantville",
+"value": 21180,
+"source": "Pleasantville_(film)"
+},
+{
+"answer": "Chalk",
+"value": 11863,
+"source": "Chalk"
+},
+{
+"answer": "Teen Witch",
+"value": 6251,
+"source": "Teen_Witch"
+},
+{
+"answer": "O",
+"value": 7613,
+"source": "O_(2001_film)"
+},
+{
+"answer": "Wild Child",
+"value": 16150,
+"source": "Wild_Child_(film)"
+},
+{
+"answer": "Class of 1999",
+"value": 5600,
+"source": "Class_of_1999"
+},
+{
+"answer": "Beautiful Creatures",
+"value": 14827,
+"source": "Beautiful_Creatures_(2013_film)"
+},
+{
+"answer": "Never Back Down",
+"value": 12419,
+"source": "Never_Back_Down"
+},
+{
+"answer": "Private School",
+"value": 5860,
+"source": "Private_School_(film)"
+},
+{
+"answer": "Tragedy Girls",
+"value": 4192,
+"source": "Tragedy_Girls"
+},
+{
+"answer": "20th Century Girl",
+"value": 16163,
+"source": "20th_Century_Girl"
+},
+{
+"answer": "Let It Snow",
+"value": 7789,
+"source": "Let_It_Snow_(2019_film)"
+},
+{
+"answer": "Fist Fight",
+"value": 9419,
+"source": "Fist_Fight"
+},
+{
+"answer": "Crush",
+"value": 7638,
+"source": "Crush_(2022_film)"
+},
+{
+"answer": "Submarine",
+"value": 14798,
+"source": "Submarine_(2010_film)"
+},
+{
+"answer": "Teen Wolf Too",
+"value": 4953,
+"source": "Teen_Wolf_Too"
+},
+{
+"answer": "Angus, Thongs and Perfect Snogging",
+"value": 14154,
+"source": "Angus,_Thongs_and_Perfect_Snogging"
+},
+{
+"answer": "Hello Mary Lou: Prom Night II",
+"value": 3209,
+"source": "Hello_Mary_Lou:_Prom_Night_II"
+},
+{
+"answer": "Unfriended",
+"value": 13501,
+"source": "Unfriended"
+},
+{
+"answer": "Sing Street",
+"value": 13993,
+"source": "Sing_Street"
+},
+{
+"answer": "River's Edge",
+"value": 15737,
+"source": "River's_Edge"
+},
+{
+"answer": "Spontaneous",
+"value": 7054,
+"source": "Spontaneous_(film)"
+},
+{
+"answer": "Sugar & Spice",
+"value": 5257,
+"source": "Sugar_&_Spice"
+},
+{
+"answer": "Tall Girl 2",
+"value": 6056,
+"source": "Tall_Girl_2"
+},
+{
+"answer": "Detention",
+"value": 2998,
+"source": "Detention_(2011_film)"
+},
+{
+"answer": "Princess Protection Program",
+"value": 9471,
+"source": "Princess_Protection_Program"
+},
+{
+"answer": "Class of Nuke 'Em High",
+"value": 3212,
+"source": "Class_of_Nuke_'Em_High"
+},
+{
+"answer": "Teachers",
+"value": 4020,
+"source": "Teachers_(film)"
+},
+{
+"answer": "Outside Providence",
+"value": 5279,
+"source": "Outside_Providence_(film)"
+},
+{
+"answer": "The Perfect Date",
+"value": 5648,
+"source": "The_Perfect_Date"
+},
+{
+"answer": "Work It",
+"value": 5412,
+"source": "Work_It_(film)"
+},
+{
+"answer": "Music of the Heart",
+"value": 6459,
+"source": "Music_of_the_Heart"
+},
+{
+"answer": "The Principal",
+"value": 3435,
+"source": "The_Principal"
+},
+{
+"answer": "Cherry Falls",
+"value": 4267,
+"source": "Cherry_Falls"
+},
+{
+"answer": "When the Game Stands Tall",
+"value": 7193,
+"source": "When_the_Game_Stands_Tall"
+},
+{
+"answer": "Teaching Mrs. Tingle",
+"value": 4237,
+"source": "Teaching_Mrs._Tingle"
+},
+{
+"answer": "The Girl Who Leapt Through Time",
+"value": 12113,
+"source": "The_Girl_Who_Leapt_Through_Time_(2006_film)"
+},
+{
+"answer": "Facing the Giants",
+"value": 7543,
+"source": "Facing_the_Giants"
+},
+{
+"answer": "Student Bodies",
+"value": 2227,
+"source": "Student_Bodies"
+},
+{
+"answer": "Vampire Academy",
+"value": 8630,
+"source": "Vampire_Academy_(film)"
+},
+{
+"answer": "Slaughter High",
+"value": 1941,
+"source": "Slaughter_High"
+},
+{
+"answer": "Goodbye, Mr. Chips",
+"value": 5406,
+"source": "Goodbye,_Mr._Chips_(1939_film)"
+},
+{
+"answer": "Massacre at Central High",
+"value": 1753,
+"source": "Massacre_at_Central_High"
+},
+{
+"answer": "Before I Fall",
+"value": 13007,
+"source": "Before_I_Fall_(film)"
+},
+{
+"answer": "Vampires Suck",
+"value": 8227,
+"source": "Vampires_Suck"
+},
+{
+"answer": "The Emperor's Club",
+"value": 5123,
+"source": "The_Emperor's_Club"
+},
+{
+"answer": "The Loved Ones",
+"value": 8504,
+"source": "The_Loved_Ones_(film)"
+},
+{
+"answer": "Return to Horror High",
+"value": 1749,
+"source": "Return_to_Horror_High"
+},
+{
+"answer": "Wildcats",
+"value": 6175,
+"source": "Wildcats_(film)"
+},
+{
+"answer": "The Chocolate War",
+"value": 2210,
+"source": "The_Chocolate_War_(film)"
+},
+{
+"answer": "Hiding Out",
+"value": 2034,
+"source": "Hiding_Out"
+},
+{
+"answer": "Eclipse",
+"value": 7704,
+"source": "Eclipse"
+},
+{
+"answer": "New Moon",
+"value": 7620,
+"source": "New_moon"
+},
+{
+"answer": "Assassination of a High School President",
+"value": 2599,
+"source": "Assassination_of_a_High_School_President"
+},
+{
+"answer": "Light It Up",
+"value": 2225,
+"source": "Light_It_Up_(film)"
+},
+{
+"answer": "Zombies 3",
+"value": 6325,
+"source": "Zombies_3"
+},
+{
+"answer": "Over the Edge",
+"value": 9301,
+"source": "Over_the_Edge_(film)"
+},
+{
+"answer": "Assassination Nation",
+"value": 7772,
+"source": "Assassination_Nation"
+},
+{
+"answer": "Confessions of a Teenage Drama Queen",
+"value": 10855,
+"source": "Confessions_of_a_Teenage_Drama_Queen"
+},
+{
+"answer": "Rocket Science",
+"value": 2320,
+"source": "Rocket_Science_(film)"
+},
+{
+"answer": "Geek Charming",
+"value": 5879,
+"source": "Geek_Charming"
+},
+{
+"answer": "Plan B",
+"value": 3462,
+"source": "Plan_B_(2021_film)"
+},
+{
+"answer": "Zombies 2",
+"value": 5878,
+"source": "Zombies_2"
+},
+{
+"answer": "Plain Clothes",
+"value": 897,
+"source": "Plain_Clothes_(1988_film)"
+},
+{
+"answer": "Johnny Be Good",
+"value": 4985,
+"source": "Johnny_Be_Good"
+},
+{
+"answer": "The Outcasts",
+"value": 3167,
+"source": "The_Outcasts_(2017_film)"
+},
+{
+"answer": "Alex Strangelove",
+"value": 2420,
+"source": "Alex_Strangelove"
+},
+{
+"answer": "The Substitute",
+"value": 1023,
+"source": "The_Substitute_(1993_film)"
+},
+{
+"answer": "The First Time",
+"value": 5064,
+"source": "The_First_Time_(2012_film)"
+},
+{
+"answer": "Pretty Persuasion",
+"value": 1436,
+"source": "Pretty_Persuasion"
+},
+{
+"answer": "Honor Society",
+"value": 9913,
+"source": "Honor_Society_(film)"
+},
+{
+"answer": "The History Boys",
+"value": 6703,
+"source": "The_History_Boys_(film)"
+},
+{
+"answer": "Minutemen",
+"value": 4632,
+"source": "Minutemen_(film)"
+},
+{
+"answer": "Candy Jar",
+"value": 1956,
+"source": "Candy_Jar"
+},
+{
+"answer": "Woodlawn",
+"value": 3462,
+"source": "Woodlawn_(film)"
+},
+{
+"answer": "Hamlet 2",
+"value": 2939,
+"source": "Hamlet_2"
+},
+{
+"answer": "F the Prom",
+"value": 1889,
+"source": "F_the_Prom"
+},
+{
+"answer": "Bratz",
+"value": 7962,
+"source": "Bratz_(film)"
+},
+{
+"answer": "Only the Strong",
+"value": 3448,
+"source": "Only_the_Strong_(film)"
+},
+{
+"answer": "Trojan War",
+"value": 7586,
+"source": "Trojan_War_(film)"
+},
+{
+"answer": "Class",
+"value": 7135,
+"source": "Class_(film)"
+},
+{
+"answer": "Read It and Weep",
+"value": 3556,
+"source": "Read_It_and_Weep"
+},
+{
+"answer": "Barely Lethal",
+"value": 8047,
+"source": "Barely_Lethal"
+},
+{
+"answer": "Radio Rebel",
+"value": 3388,
+"source": "Radio_Rebel"
+},
+{
+"answer": "The Miracle Season",
+"value": 3233,
+"source": "The_Miracle_Season"
+},
+{
+"answer": "Tuff Turf",
+"value": 6323,
+"source": "Tuff_Turf"
+},
+{
+"answer": "#Realityhigh",
+"value": 897,
+"source": "Reality_High"
+},
+{
+"answer": "Metal Lords",
+"value": 7668,
+"source": "Metal_Lords"
+},
+{
+"answer": "Sunny",
+"value": 5571,
+"source": "Sunny_(upcoming_film)"
+},
+{
+"answer": "Win Win",
+"value": 2533,
+"source": "Win_Win_(film)"
+},
+{
+"answer": "Girls Just Want to Have Fun",
+"value": 5947,
+"source": "Girls_Just_Want_to_Have_Fun_(film)"
+},
+{
+"answer": "Gregory's Girl",
+"value": 4457,
+"source": "Gregory's_Girl"
+},
+{
+"answer": "Cheaters",
+"value": 1770,
+"source": "Cheaters_(2000_film)"
+},
+{
+"answer": "How to Build a Better Boy",
+"value": 2731,
+"source": "How_to_Build_a_Better_Boy"
+},
+{
+"answer": "A Separate Peace",
+"value": 895,
+"source": "A_Separate_Peace_(film)"
+},
+{
+"answer": "Crows Zero",
+"value": 4206,
+"source": "Crows_Zero"
+},
+{
+"answer": "High School High",
+"value": 5149,
+"source": "High_School_High"
+},
+{
+"answer": "Undefeated",
+"value": 1243,
+"source": "Undefeated_(2011_film)"
+},
+{
+"answer": "Looking for Alibrandi",
+"value": 3496,
+"source": "Looking_for_Alibrandi_(film)"
+},
+{
+"answer": "Reckless",
+"value": 4047,
+"source": "Reckless_(1984_film)"
+},
+{
+"answer": "Mischief",
+"value": 3994,
+"source": "Mischief_(1985_film)"
+},
+{
+"answer": "Secret Admirer",
+"value": 3737,
+"source": "Secret_Admirer_(film)"
+},
+{
+"answer": "Zapped!",
+"value": 3721,
+"source": "Zapped_(2014_film)"
+},
+{
+"answer": "Invisible Sister",
+"value": 1680,
+"source": "Invisible_Sister"
+},
+{
+"answer": "Bad Hair Day",
+"value": 1610,
+"source": "Bad_Hair_Day_(2015_film)"
+},
+{
+"answer": "My Boyfriend's Back",
+"value": 4021,
+"source": "My_Boyfriend's_Back_(film)"
+},
+{
+"answer": "Crazy/Beautiful",
+"value": 4068,
+"source": "Crazy/Beautiful"
+},
+{
+"answer": "My Science Project",
+"value": 2554,
+"source": "My_Science_Project"
+},
+{
+"answer": "All Cheerleaders Die",
+"value": 516,
+"source": "All_Cheerleaders_Die_(2001_film)"
+},
+{
+"answer": "G.B.F.",
+"value": 3296,
+"source": "G.B.F._(film)"
+},
+{
+"answer": "High School U.s.a.",
+"value": 2004,
+"source": "High_School_U.S.A."
+},
+{
+"answer": "Kim Possible: So the Drama",
+"value": 3276,
+"source": "Kim_Possible_Movie:_So_the_Drama"
+},
+{
+"answer": "Struck by Lightning",
+"value": 2376,
+"source": "Struck_by_Lightning_(2012_film)"
+},
+{
+"answer": "Permanent Record",
+"value": 1842,
+"source": "Permanent_Record_(film)"
+},
+{
+"answer": "Premature",
+"value": 2432,
+"source": "Premature_(2014_film)"
+},
+{
+"answer": "Expelled",
+"value": 2234,
+"source": "Expelled_(film)"
+},
+{
+"answer": "Date and Switch",
+"value": 2065,
+"source": "Date_and_Switch"
+},
+{
+"answer": "Prom Dates",
+"value": 1871,
+"source": "Prom_Dates"
+},
+{
+"answer": "Geography Club",
+"value": 1092,
+"source": "Geography_Club_(film)"
+},
+{
+"answer": "Daria in 'Is It Fall Yet?'",
+"value": 1335,
+"source": "Is_It_Fall_Yet?"
+},
+{
+"answer": "Daria in 'is It College Yet?'",
+"value": 1264,
+"source": "Is_It_College_Yet?"
+}
+]
+}

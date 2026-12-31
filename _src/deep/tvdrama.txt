@@ -1,0 +1,430 @@
+Game of Thrones|got
+Stranger Things
+Grey's Anatomy|greys anatomy
+Breaking Bad
+Yellowstone
+The Wire|wire
+The Walking Dead|walking dead
+Better Call Saul
+Peaky Blinders
+Succession
+Severance
+Mad Men
+The Handmaid's Tale|handmaids tale
+Euphoria
+House|house md
+Criminal Minds
+NCIS
+The White Lotus|white lotus
+Suits
+Lost
+The Boys|boys
+Outlander
+The Crown|crown
+The Last of Us|last of us
+Gilmore Girls
+Fargo
+Dexter
+The Mentalist|mentalist
+True Detective
+Bridgerton
+Homeland
+The Bear|bear
+House of the Dragon
+Downton Abbey
+Supernatural
+Slow Horses
+Ozark
+The Pitt|pitt
+This Is Us
+Landman
+The Vampire Diaries|vampire diaries
+Squid Game
+Daredevil
+Shameless
+Westworld
+The Rings of Power|rings of power
+Smallville
+The Mandalorian|mandalorian
+Desperate Housewives
+One Tree Hill
+9-1-1|9 1 1|911
+Andor
+Sons of Anarchy
+Dark
+Big Little Lies
+The Witcher|witcher
+The Americans|americans
+The Diplomat|diplomat
+Chicago Fire
+The Good Doctor|good doctor
+Bones
+Reacher
+1923
+Boardwalk Empire
+Vikings
+24
+Wednesday
+Prison Break
+Chernobyl
+The Leftovers|leftovers
+The Punisher|punisher
+The Good Wife|good wife
+Sherlock
+1883
+The O.C.|oc
+Shogun
+The Lincoln Lawyer|lincoln lawyer
+Beef
+Doctor Who
+Chicago P.D.|chicago pd
+Orange Is the New Black|oitnb
+The Tudors|tudors
+Tulsa King
+Riverdale
+Heroes
+House of Cards
+Blue Bloods
+Lioness|special ops lioness
+Power
+Gossip Girl
+Jack Ryan|tom clancys jack ryan
+WandaVision
+The Night Agent|night agent
+3 Body Problem|three body problem
+Justified
+Black Mirror
+Friday Night Lights
+You
+The Morning Show|morning show
+Firefly
+Castle
+The Queen's Gambit|queens gambit
+Money Heist|la casa de papel
+Narcos
+From
+CSI|csi crime scene investigation
+Scandal
+Pluribus
+Mayor of Kingstown
+Mare of Easttown
+Deadwood
+Loki
+The Expanse|expanse
+13 Reasons Why|thirteen reasons why
+Chicago Med
+Billions
+The Terminal List|terminal list
+True Blood
+The Rookie|rookie
+The Night Manager|night manager
+The Haunting of Hill House|haunting of hill house
+Fringe
+Mindhunter
+Battlestar Galactica
+Once Upon a Time
+Hannibal
+The Flash|flash
+Six Feet Under
+Killing Eve
+Broadchurch
+The Day of the Jackal|day of the jackal
+Person of Interest
+High Potential
+The 100|100|hundred
+Midnight Mass
+Mr. Robot|mr robot
+Banshee
+American Horror Story
+The Summer I Turned Pretty|summer i turned pretty
+Lucifer
+The Pacific|pacific
+One Piece
+Ginny & Georgia|ginny and georgia
+The Sandman|sandman
+Psych
+Arrow
+Bosch
+Parenthood
+The Blacklist|blacklist
+Cobra Kai
+How to Get Away with Murder
+Rome
+Will Trent
+Monk
+Line of Duty
+Call the Midwife
+Tracker
+Virgin River
+Matlock
+The Hunting Wives|hunting wives
+Outer Banks
+Grimm
+Silo
+The Gilded Age|gilded age
+White Collar
+Fire Country
+Elsbeth
+Normal People
+The Shield|shield
+The Great|great
+For All Mankind
+Baby Reindeer
+Burn Notice
+Teen Wolf
+Paradise
+Jessica Jones
+The Resident|resident
+The Umbrella Academy|umbrella academy
+His Dark Materials
+MobLand
+Dept. Q|dept q
+Agents of S.H.I.E.L.D.|agents of shield
+Gotham
+SEAL Team
+Heartland
+Evil
+The Wheel of Time|wheel of time
+Maid
+FBI
+Masters of the Air
+Happy Valley
+The Originals|originals
+Yellowjackets
+Alice in Borderland
+Revenge
+Empire
+Manifest
+Fallout
+All of Us Are Dead
+When Calls the Heart
+Alias
+Black Doves
+Rescue Me
+Pretty Little Liars
+Narcos: Mexico|narcos mexico
+Crash Landing on You
+Daisy Jones & the Six|daisy jones and the six
+Nip/Tuck|nip tuck
+S.W.A.T.|swat
+Snowfall
+Veronica Mars
+Foundation
+Inventing Anna
+Lupin
+Pachinko
+Sweet Magnolias
+The Last Kingdom|last kingdom
+Cold Case
+Brothers & Sisters|brothers and sisters
+Nashville
+The Terror|terror
+Untamed
+Elite
+Heartstopper
+Pose
+Without a Trace
+7th Heaven|seventh heaven
+Glee
+Bates Motel
+Dark Winds
+Lie to Me
+Private Practice
+Adolescence
+Numb3rs|numbers
+Station 19
+Hawaii Five-0|hawaii five 0|hawaii five o|hawaii 5 0
+Orphan Black
+Luther
+The Last Ship|last ship
+Falling Skies
+My Life with the Walter Boys
+The Penguin|penguin
+Skins
+Ugly Betty
+Shadow and Bone
+New Amsterdam
+Bodyguard
+Big Love
+Dead to Me
+Spartacus
+Godfather of Harlem
+The Dropout|dropout
+Designated Survivor
+Black Bird
+Elementary
+Love & Death|love and death
+The Good Fight|good fight
+Rizzoli & Isles|rizzoli and isles
+Fear the Walking Dead
+Lessons in Chemistry
+The Affair|affair
+The L Word|l word
+The Closer|closer
+The Capture|capture
+Presumed Innocent
+The Newsroom|newsroom
+Sharp Objects
+The Following|following
+Merlin
+Bel-Air|bel air
+Shetland
+A Million Little Things|million little things
+Masters of Sex
+Poldark
+Under the Banner of Heaven
+Ghost Whisperer
+Dahmer|monster the jeffrey dahmer story
+Unbelievable
+Task
+Sleepy Hollow
+Band of Brothers
+Jane the Virgin
+The Agency|agency
+John Adams
+Everwood
+Perry Mason
+Zero Day
+Watchmen
+Babylon Berlin
+The Watcher|watcher
+Sense8
+The Killing|killing
+The Glory|glory
+American Crime Story|people v oj simpson
+Madam Secretary
+Black Sails
+The Outsider|outsider
+Preacher
+The Night Of|night of
+Degrassi: The Next Generation|degrassi the next generation|degrassi
+Scorpion
+Victoria
+Hart of Dixie
+Under the Dome
+Ray Donovan
+Goliath
+The Chi|chi
+Nine Perfect Strangers
+Timeless
+All American
+Fauda
+The OA|oa
+Revolution
+Nikita
+Queer as Folk
+Longmire
+Grantchester
+Vigil
+Torchwood
+Top Boy
+The Act|act
+Hell on Wheels
+Dexter: New Blood|dexter new blood
+NCIS: Los Angeles|ncis los angeles|ncis la
+Penny Dreadful
+MacGyver
+Major Crimes
+Halt and Catch Fire
+Devious Maids
+The Equalizer|equalizer
+When They See Us
+Extraordinary Attorney Woo
+Ratched
+Bad Sisters
+Medium
+Royal Pains
+Blindspot
+Altered Carbon
+Unforgotten
+Bull
+Dopesick
+The Deuce|deuce
+The Bold Type|bold type
+Dirty John
+Reign
+Bloodline
+Raising Kanan
+Blue Lights
+Tehran
+Kingdom
+The Secret Life of the American Teenager|secret life of the american teenager
+Quantico
+Feud
+Law & Order: Criminal Intent|law and order criminal intent|criminal intent
+Servant
+Leverage
+Candy
+The Fall|fall
+CSI: Miami|csi miami
+P-Valley|p valley
+Power Book II: Ghost|power book ii ghost|power book ii|ghost
+The Fosters|fosters
+Law & Order: Organized Crime|law and order organized crime|organized crime
+Foyle's War|foyles war
+The Undoing|undoing
+The Knick|knick
+Gomorrah
+Damages
+Turn|turn washingtons spies
+The Bridge|bridge
+Station Eleven
+Lovecraft Country
+Jericho
+Endeavour
+Marco Polo
+The White Queen|white queen
+The Borgias|borgias
+Vera
+Little Fires Everywhere
+Generation Kill
+CSI: NY|csi ny
+Switched at Birth
+Spooks|mi 5
+Ripper Street
+Wolf Hall
+Borgen
+The Unit|unit
+Smash
+BMF
+I May Destroy You
+Greenleaf
+Treme
+Misfits
+Queen Sugar
+Life on Mars
+Carnivàle|carnivale
+Humans
+It's a Sin|its a sin
+Being Human
+Into the Badlands
+Joan of Arcadia
+Army Wives
+Strike Back
+Years and Years
+Queen of the South
+Terra Nova
+Unorthodox
+Good Trouble
+Ashes to Ashes
+Versailles
+Rectify
+Surface
+In Treatment
+Continuum
+Primeval
+Judging Amy
+Marcella
+Covert Affairs
+Sherwood
+Top of the Lake
+FlashForward|flash forward
+Mr Selfridge
+Unreal
+Limitless
+Olive Kitteridge
+Hustle
+Mr Bates vs The Post Office
+The Responder|responder
+God Friended Me
+Show Me a Hero

@@ -1,0 +1,122 @@
+RARE questions 400 | answers min/q1/median/q3/max 9/95/112/143/356 | under 40: 18 | under 60: 40 | aliases per answer median 1/1.2/1.4/1.7/5.7
+CLOSEST questions 400 | answers min/q1/median/q3/max 6/30/46/78/861 | under 15: 19 | under 25: 61
+ top score not 100: 0 | fewer than 2 answers at 90+: 58 | over half the list at the 5-point floor: 9 | over 70% of the list at 70+ (too easy): 6 | only one number written: 1
+
+RARE under 60:
+  9 r16 fellowship | Name a member of the Fellowship of the Ring
+  10 r16 poker | Name a poker hand
+  10 r18 boyband | Name a member of NSYNC or the Backstreet Boys
+  13 r10 province | Name a Canadian province or territory
+  13 r10 bondbat | Name an actor who has played James Bond or Batman in a movie
+  15 r17 princess | Name a Disney princess (Elsa and Anna count)
+  16 r2 winteroly | Name a sport in the Winter Olympics
+  16 r25 dwarfdeer | Name one of Snow White's seven dwarfs or one of Santa's reindeer
+  18 r15 acc | Name a school in the ACC
+  21 r17 clue | Name a suspect, weapon or room from the board game Clue
+  26 r30 bondfilm | Name a James Bond movie
+  29 r1 fbpos | Name a position on a football team
+  30 r14 nba | Name an NBA team
+  31 r15 pixar | Name a Pixar movie
+  32 r28 nhl | Name an NHL team
+  34 r42 secbig10 | Name a school in the SEC or the Big Ten
+  35 r16 shakes | Name a play by Shakespeare
+  36 r13 pitch | Name a type of pitch in baseball
+  40 r28 olysport | Name a sport that has been in the Summer Olympics since 2016
+  43 r21 firstlady | Name a First Lady of the United States
+  46 r31 modernfam | Name a character from Modern Family
+  50 r19 statecap | Name a US state capital
+  50 r31 veep | Name a US vice president (past or present)
+  50 r38 statenick | Name a US state nickname (like "the Sunshine State" - type the nicknam
+  50 r42 asia | Name a country in Asia (the Middle East counts)
+  51 r14 capital | Name a national capital city in Europe
+  51 r37 bigbang | Name a character from The Big Bang Theory
+  53 r24 sandler | Name a movie starring Adam Sandler
+  53 r41 resolution | Name a New Year's resolution people make
+  54 r32 africa | Name an African country
+  54 r44 europe | Name a country on the continent of Europe
+  56 r6 nut | Name a kind of nut
+  56 r21 bestpic | Name a movie that won Best Picture at the Oscars (1972 or later, plus 
+  56 r28 norse | Name a Norse god or goddess
+  56 r30 trackfield | Name a track and field event
+  57 r23 bbad | Name a character from Breaking Bad or Better Call Saul
+  57 r27 hunger | Name a character from The Hunger Games (books or movies, the prequel c
+  57 r28 organ | Name an organ in the human body
+  57 r33 bible | Name a book of the Bible (Old or New Testament)
+  59 r47 sportspos | Name a position in baseball, basketball, hockey or soccer
+
+CLOSEST flags:
+  c1 legalage | easy 19/26 | Name something with a well-known minimum age in the US (like collecting Soc
+  c2 ufc | thin 9, 90+ only 1 | Name the UFC weight class with an upper limit closest to 200 pounds
+  c2 console | 90+ only 1 | Name a video game console that came out in the US closest to 2009
+  c2 bodycount | easy 33/46 | Name something the adult human body has an exact number of (like 206 bones)
+  c2 days12 | thin 12 | Name the gift from "The Twelve Days of Christmas" that arrives on the day c
+  c2 uscash | thin 12 | Name a US coin or bill worth closest to 7 dollars
+  c2 container | 90+ only 1 | Name a drink container or cup size that holds closest to 100 fluid ounces
+  c3 racedist | 90+ only 1 | Name a standard running race distance closest to 20 miles (track or road)
+  c3 unitlen | 90+ only 1 | Name a unit of length closest to 10 feet
+  c3 scoreplay | 90+ only 1 | Name a scoring play in any sport or game worth closest to 40 points (runs a
+  c4 continent | thin 6, 90+ only 1 | Name the continent with a population closest to 1 billion people
+  c4 holiday | 90+ only 1 | Name a holiday or occasion that falls closest to March 1 (2026 dates)
+  c4 roman | thin 7 | Name the Roman numeral letter worth closest to 700
+  c4 civics | 90+ only 1 | Name something in American government that comes in a set number (like the 
+  c5 war | thin 13, 90+ only 1 | Name a war the United States was part of that ended closest to 1930
+  c5 planet | thin 8, 90+ only 1 | Name the planet whose trip around the Sun takes closest to 20 Earth years
+  c5 zodiac | thin 12, 90+ only 1 | Name the zodiac sign whose season starts closest to Halloween
+  c6 gamelen | easy 13/17 | Name a sport whose regulation game clock is closest to 45 minutes
+  c6 swift | thin 12 | Name a Taylor Swift studio album first released closest to 2011
+  c6 temperature | 90+ only 1 | Name something with a well-known temperature in Fahrenheit (like water free
+  c12 canals | 90+ only 1 | Name a canal that is closest to 50 miles long
+  c13 timeunit | 90+ only 1 | Name a unit or span of time closest to 1,000 hours long (like a day or a de
+  c14 compass | 90+ only 1 | Name a compass direction closest to 120 degrees (north is 0, west is 270)
+  c14 prefix | 90+ only 1 | Name a metric prefix (like kilo, which means 1,000) that stands for a 1 fol
+  c14 generation | thin 9, 90+ only 1 | Name a generation (like Gen Z) whose first birth year is closest to 1940
+  c15 altitude | 90+ only 1 | Name something in the sky or in space that is closest to 10 miles above the
+  c15 czyear | thin 12, 90+ only 1 | Name the Chinese zodiac animal whose year falls closest to 1995
+  c16 phonenum | 90+ only 1 | Name a special short phone number (like 911) closest to 250
+  c17 homeruns | 90+ only 1 | Name a retired baseball player who hit closest to 300 career home runs
+  c17 famkids | easy 52/71 | Name a famous family (TV, movie, book or real) with closest to 3 kids
+  c18 howoften | 90+ only 1 | Name something that comes around on a regular schedule (like the Olympics e
+  c19 draftpick | floor 70/112 | Name a famous athlete who was drafted closest to pick number 200 overall
+  c19 capacity | floor 44/84 | Name a vehicle, boat, plane or ride that carries closest to 100 people at a
+  c20 seconds | 90+ only 1 | Name something that is timed in seconds or known for how long it lasts (a s
+  c20 healthnum | 90+ only 1 | Name a health or human-body number most people have heard (like 10,000 step
+  c20 training | 90+ only 1 | Name a school, degree or training program that takes closest to 9 years to 
+  c21 deeptime | 90+ only 1 | Name something from the deep past (the dinosaurs, the Ice Age, the pyramids
+  c22 tzdiff | floor 96/172 | Name a city where the clocks on New Year's Day are closest to 3 hours behin
+  c22 pricetag | floor 143/163 | Name a famous purchase, sale, contract, prize or price tag closest to $5 (t
+  c23 statehood | 90+ only 1 | Name a US state that became a state (or ratified the Constitution) closest 
+  c25 paintyear | floor 92/131 | Name a famous painting, sculpture, photograph or other artwork made closest
+  c29 wchost | 90+ only 1 | Name a country that hosted the men's soccer World Cup closest to 1990
+  c30 bondorder | 90+ only 1 | Name a James Bond movie that was closest to number 10 in the official serie
+  c31 volcano | 90+ only 1 | Name a volcano whose famous eruption came closest to the year 1900
+  c32 tarot | 90+ only 1 | Name the tarot card (one of the 22 major arcana, like The Fool, card 0) who
+  c33 receiving | easy 28/35 | Name a retired NFL receiver or tight end who gained closest to 12,000 recei
+  c33 golfclub | 90+ only 1 | Name the golf club a typical weekend golfer uses for a shot closest to 150 
+  c34 faces | 90+ only 1 | Name a solid shape or a ball with closest to 12 faces (flat or curved) or p
+  c34 statenps | 90+ only 1 | Name a US state that is home to closest to 5 national parks (the 63 full "N
+  c36 bloodtype | thin 8, easy 6/8 | Name the blood type (spell out positive or negative) that closest to 7 perc
+  c36 birthstone | thin 12, 90+ only 1 | Name the birthstone for the month closest to month number 7 (January is 1, 
+  c37 battleyear | floor 27/53 | Name a famous battle fought closest to the year 1800
+  c37 winterhost | 90+ only 1 | Name a city that hosted a Winter Olympics closest to 1980
+  c38 swyear | 90+ only 1 | Name a Star Wars movie or TV series that first came out closest to 2000
+  c38 wcwin | thin 11 | Name a country that won the soccer World Cup closest to 2010 (men's or wome
+  c39 carolyear | 90+ only 1 | Name a Christmas song or carol that was written or first released closest t
+  c39 gameparts | 90+ only 1 | Name a sport whose full game or match is split into closest to 9 parts (inn
+  c39 eurotitles | 90+ only 1 | Name a European soccer club that has won the Champions League (or the old E
+  c40 presbirth | 90+ only 1 | Name a US state where closest to 5 US presidents were born (45 men have hel
+  c40 beatlesorder | thin 13, 90+ only 1 | Name a Beatles studio album that was closest to number 8 in the order they 
+  c40 shipyear | 90+ only 1, floor 24/41 | Name a famous real ship or boat that first set sail closest to 1800 (its la
+  c41 crownyear | 90+ only 1, floor 17/32 | Name a king or queen of England (or Britain) who took the throne closest to
+  c41 poolball | thin 9, 90+ only 1 | Name the color of the pool ball whose number is closest to 3 (the striped b
+  c42 alsoran | 90+ only 1 | Name the major-party nominee who lost the US presidential election closest 
+  c42 golfpar5 | thin 11, 90+ only 1 | Name the golf term for taking closest to 7 strokes on a par-5 hole
+  c42 letterrank | 90+ only 1 | Name the letter that ranks closest to number 10 among the most-used letters
+  c42 sleighorder | thin 9, 90+ only 1 | Name one of Santa's reindeer closest to number 6 in the order the famous po
+  c43 gradeage | 90+ only 1 | Name the school grade or class year that a student usually starts at closes
+  c43 armyunit | thin 12, 90+ only 1 | Name a kind of army unit with closest to 100 soldiers in it (typical US Arm
+  c43 bestanimated | 90+ only 1 | Name a movie that won the Oscar for Best Animated Feature at the ceremony c
+  c44 wimbledonw | 90+ only 1 | Name a woman who won the Wimbledon singles title closest to 1985 (1968 or l
+  c45 emmycomedy | 90+ only 1 | Name a sitcom or comedy that won the Emmy for best comedy series at the cer
+  c46 roomcount | 90+ only 1 | Name a famous house, palace, castle or hotel with closest to 250 rooms
+  c48 shelfprice | 90+ only 1, floor 25/42 | Name something you can buy in the US that costs closest to $100 right now (
+  c50 routeyear | 90+ only 1 | Name a famous railway, subway, train service or highway that opened closest

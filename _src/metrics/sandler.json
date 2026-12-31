@@ -1,0 +1,271 @@
+{
+"question": "Name a movie starring Adam Sandler",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Grown Ups",
+"value": 37672,
+"source": "Grown_Ups_(film)"
+},
+{
+"answer": "Uncut Gems",
+"value": 66356,
+"source": "Uncut_Gems"
+},
+{
+"answer": "Click",
+"value": 34409,
+"source": "Click_(2006_film)"
+},
+{
+"answer": "50 First Dates",
+"value": 31815,
+"source": "50_First_Dates"
+},
+{
+"answer": "Happy Gilmore",
+"value": 25814,
+"source": "Happy_Gilmore"
+},
+{
+"answer": "Big Daddy",
+"value": 27087,
+"source": "Big_Daddy_(1999_film)"
+},
+{
+"answer": "The Waterboy",
+"value": 23368,
+"source": "The_Waterboy"
+},
+{
+"answer": "Just Go with It",
+"value": 32323,
+"source": "Just_Go_with_It"
+},
+{
+"answer": "Punch-Drunk Love",
+"value": 32091,
+"source": "Punch-Drunk_Love"
+},
+{
+"answer": "That's My Boy",
+"value": 36835,
+"source": "That's_My_Boy_(2012_film)"
+},
+{
+"answer": "The Longest Yard",
+"value": 26176,
+"source": "The_Longest_Yard_(2005_film)"
+},
+{
+"answer": "The Wedding Singer",
+"value": 21180,
+"source": "The_Wedding_Singer"
+},
+{
+"answer": "Billy Madison",
+"value": 19623,
+"source": "Billy_Madison"
+},
+{
+"answer": "Anger Management",
+"value": 21100,
+"source": "Anger_Management_(film)"
+},
+{
+"answer": "Pixels",
+"value": 29238,
+"source": "Pixels_(2015_film)"
+},
+{
+"answer": "Blended",
+"value": 24035,
+"source": "Blended_(film)"
+},
+{
+"answer": "Hustle",
+"value": 19748,
+"source": "Hustle_(2022_film)"
+},
+{
+"answer": "Hotel Transylvania",
+"value": 30151,
+"source": "Hotel_Transylvania_(film)"
+},
+{
+"answer": "Leo",
+"value": 72549,
+"source": "Leo_(2023_Indian_film)"
+},
+{
+"answer": "Happy Gilmore 2",
+"value": 48640,
+"source": "Happy_Gilmore_2"
+},
+{
+"answer": "Mr. Deeds",
+"value": 15030,
+"source": "Mr._Deeds"
+},
+{
+"answer": "Murder Mystery",
+"value": 16768,
+"source": "Murder_Mystery_(film)"
+},
+{
+"answer": "You Don't Mess with the Zohan",
+"value": 24264,
+"source": "You_Don't_Mess_with_the_Zohan"
+},
+{
+"answer": "Grown Ups 2",
+"value": 29938,
+"source": "Grown_Ups_2"
+},
+{
+"answer": "Jack and Jill",
+"value": 16364,
+"source": "Jack_and_Jill_(2011_film)"
+},
+{
+"answer": "Jay Kelly",
+"value": 40705,
+"source": "Jay_Kelly"
+},
+{
+"answer": "Little Nicky",
+"value": 13079,
+"source": "Little_Nicky"
+},
+{
+"answer": "Hotel Transylvania 3",
+"value": 16140,
+"source": "Hotel_Transylvania_3:_Summer_Vacation"
+},
+{
+"answer": "Hubie Halloween",
+"value": 20102,
+"source": "Hubie_Halloween"
+},
+{
+"answer": "Hotel Transylvania 2",
+"value": 14404,
+"source": "Hotel_Transylvania_2"
+},
+{
+"answer": "Spanglish",
+"value": 19668,
+"source": "Spanglish_(film)"
+},
+{
+"answer": "Zookeeper",
+"value": 14095,
+"source": "Zookeeper_(film)"
+},
+{
+"answer": "You Are So Not Invited to My Bat Mitzvah",
+"value": 21861,
+"source": "You_Are_So_Not_Invited_to_My_Bat_Mitzvah"
+},
+{
+"answer": "Spaceman",
+"value": 19709,
+"source": "Spaceman_(2024_film)"
+},
+{
+"answer": "Murder Mystery 2",
+"value": 11526,
+"source": "Murder_Mystery_2"
+},
+{
+"answer": "Funny People",
+"value": 14136,
+"source": "Funny_People"
+},
+{
+"answer": "Bedtime Stories",
+"value": 13298,
+"source": "Bedtime_Stories_(film)"
+},
+{
+"answer": "Reign Over Me",
+"value": 17486,
+"source": "Reign_Over_Me"
+},
+{
+"answer": "I Now Pronounce You Chuck & Larry",
+"value": 10783,
+"source": "I_Now_Pronounce_You_Chuck_&_Larry"
+},
+{
+"answer": "Bulletproof",
+"value": 6675,
+"source": "Bulletproof_(1996_film)"
+},
+{
+"answer": "The Ridiculous 6",
+"value": 15559,
+"source": "The_Ridiculous_6"
+},
+{
+"answer": "Eight Crazy Nights",
+"value": 10711,
+"source": "Eight_Crazy_Nights"
+},
+{
+"answer": "Coneheads",
+"value": 19294,
+"source": "Coneheads_(film)"
+},
+{
+"answer": "Airheads",
+"value": 11924,
+"source": "Airheads"
+},
+{
+"answer": "The Do-Over",
+"value": 9733,
+"source": "The_Do-Over"
+},
+{
+"answer": "Men, Women & Children",
+"value": 10581,
+"source": "Men,_Women_&_Children_(film)"
+},
+{
+"answer": "The Meyerowitz Stories",
+"value": 10019,
+"source": "The_Meyerowitz_Stories"
+},
+{
+"answer": "Sandy Wexler",
+"value": 6406,
+"source": "Sandy_Wexler"
+},
+{
+"answer": "The Cobbler",
+"value": 7159,
+"source": "The_Cobbler_(2014_film)"
+},
+{
+"answer": "The Week Of",
+"value": 3361,
+"source": "The_Week_Of"
+},
+{
+"answer": "Mixed Nuts",
+"value": 5872,
+"source": "Mixed_Nuts"
+},
+{
+"answer": "Going Overboard",
+"value": 5048,
+"source": "Going_Overboard"
+},
+{
+"answer": "Shakes the Clown",
+"value": 4297,
+"source": "Shakes_the_Clown"
+}
+]
+}

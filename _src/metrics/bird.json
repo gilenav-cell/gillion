@@ -1,0 +1,2221 @@
+{
+"question": "Name a bird",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Turkey",
+"value": 287017,
+"source": "Turkey"
+},
+{
+"answer": "Pigeon",
+"value": 44516,
+"source": "Columbidae"
+},
+{
+"answer": "Owl",
+"value": 42153,
+"source": "Owl"
+},
+{
+"answer": "Chicken",
+"value": 89518,
+"source": "Chicken"
+},
+{
+"answer": "Hummingbird",
+"value": 56907,
+"source": "Hummingbird"
+},
+{
+"answer": "Penguin",
+"value": 54364,
+"source": "Penguin"
+},
+{
+"answer": "Parrot",
+"value": 44227,
+"source": "Parrot"
+},
+{
+"answer": "Duck",
+"value": 35708,
+"source": "Duck"
+},
+{
+"answer": "Peacock",
+"value": 45020,
+"source": "Peafowl"
+},
+{
+"answer": "Crow",
+"value": 31151,
+"source": "Crow"
+},
+{
+"answer": "Blue jay",
+"value": 29290,
+"source": "Blue_jay"
+},
+{
+"answer": "Dodo",
+"value": 67326,
+"source": "Dodo"
+},
+{
+"answer": "Dove",
+"value": 44516,
+"source": "Columbidae"
+},
+{
+"answer": "Robin",
+"value": 27831,
+"source": "Robin_(character)"
+},
+{
+"answer": "Eagle",
+"value": 27419,
+"source": "Eagle"
+},
+{
+"answer": "Flamingo",
+"value": 29550,
+"source": "Flamingo"
+},
+{
+"answer": "Cardinal",
+"value": 27045,
+"source": "Cardinal_(Catholic_Church)"
+},
+{
+"answer": "Ostrich",
+"value": 28484,
+"source": "Ostrich"
+},
+{
+"answer": "Swan",
+"value": 26144,
+"source": "Swan"
+},
+{
+"answer": "Seagull",
+"value": 26100,
+"source": "Gull"
+},
+{
+"answer": "Goose",
+"value": 22046,
+"source": "Goose"
+},
+{
+"answer": "Emu",
+"value": 35513,
+"source": "Emu"
+},
+{
+"answer": "Falcon",
+"value": 25997,
+"source": "Falcon"
+},
+{
+"answer": "Osprey",
+"value": 55134,
+"source": "Osprey"
+},
+{
+"answer": "Raven",
+"value": 25346,
+"source": "Raven"
+},
+{
+"answer": "Kiwi",
+"value": 37809,
+"source": "Kiwi_(bird)"
+},
+{
+"answer": "Puffin",
+"value": 34469,
+"source": "Puffin"
+},
+{
+"answer": "Albatross",
+"value": 33289,
+"source": "Albatross"
+},
+{
+"answer": "Vulture",
+"value": 28552,
+"source": "Vulture"
+},
+{
+"answer": "Cassowary",
+"value": 56128,
+"source": "Cassowary"
+},
+{
+"answer": "Pelican",
+"value": 21136,
+"source": "Pelican"
+},
+{
+"answer": "Woodpecker",
+"value": 19751,
+"source": "Woodpecker"
+},
+{
+"answer": "Hawk",
+"value": 17597,
+"source": "Hawk"
+},
+{
+"answer": "Magpie",
+"value": 31907,
+"source": "Magpie"
+},
+{
+"answer": "Roadrunner",
+"value": 35879,
+"source": "Roadrunner"
+},
+{
+"answer": "Heron",
+"value": 27220,
+"source": "Heron"
+},
+{
+"answer": "Cockatiel",
+"value": 22303,
+"source": "Cockatiel"
+},
+{
+"answer": "Condor",
+"value": 28272,
+"source": "Condor_(airline)"
+},
+{
+"answer": "Quail",
+"value": 23119,
+"source": "Quail"
+},
+{
+"answer": "Kestrel",
+"value": 19009,
+"source": "Kestrel"
+},
+{
+"answer": "Shoebill",
+"value": 52453,
+"source": "Shoebill"
+},
+{
+"answer": "Toucan",
+"value": 20333,
+"source": "Toucan"
+},
+{
+"answer": "Kakapo",
+"value": 32583,
+"source": "Kākāpō"
+},
+{
+"answer": "Kingfisher",
+"value": 24984,
+"source": "Kingfisher"
+},
+{
+"answer": "Cockatoo",
+"value": 20313,
+"source": "Cockatoo"
+},
+{
+"answer": "Cormorant",
+"value": 27634,
+"source": "Cormorant"
+},
+{
+"answer": "Blackbird",
+"value": 15043,
+"source": "Blackbird_(Beatles_song)"
+},
+{
+"answer": "Cuckoo",
+"value": 25077,
+"source": "Cuckoo"
+},
+{
+"answer": "Loon",
+"value": 23363,
+"source": "Loon"
+},
+{
+"answer": "Merlin",
+"value": 40761,
+"source": "Merlin"
+},
+{
+"answer": "Finch",
+"value": 16948,
+"source": "Finch_(film)"
+},
+{
+"answer": "Secretary bird",
+"value": 30712,
+"source": "Secretarybird"
+},
+{
+"answer": "Crane",
+"value": 17959,
+"source": "Crane_(bird)"
+},
+{
+"answer": "Thrush",
+"value": 14434,
+"source": "Thrush_(bird)"
+},
+{
+"answer": "Macaw",
+"value": 18472,
+"source": "Macaw"
+},
+{
+"answer": "Kookaburra",
+"value": 22461,
+"source": "Kookaburra"
+},
+{
+"answer": "Swallow",
+"value": 19539,
+"source": "Swallow"
+},
+{
+"answer": "Stork",
+"value": 17164,
+"source": "Stork"
+},
+{
+"answer": "Rhea",
+"value": 27179,
+"source": "Rhea_(mythology)"
+},
+{
+"answer": "Grouse",
+"value": 14515,
+"source": "Grouse"
+},
+{
+"answer": "Starling",
+"value": 18671,
+"source": "Starling"
+},
+{
+"answer": "Guinea fowl",
+"value": 24755,
+"source": "Guinea_fowl"
+},
+{
+"answer": "Pheasant",
+"value": 15406,
+"source": "Pheasant"
+},
+{
+"answer": "Golden eagle",
+"value": 42393,
+"source": "Golden_eagle"
+},
+{
+"answer": "Lovebird",
+"value": 12966,
+"source": "Lovebird"
+},
+{
+"answer": "Parakeet",
+"value": 13349,
+"source": "Parakeet"
+},
+{
+"answer": "Mockingbird",
+"value": 13639,
+"source": "Mockingbird"
+},
+{
+"answer": "Hoopoe",
+"value": 19883,
+"source": "Hoopoe"
+},
+{
+"answer": "Harpy eagle",
+"value": 31606,
+"source": "Harpy_eagle"
+},
+{
+"answer": "Nightingale",
+"value": 15853,
+"source": "Common_nightingale"
+},
+{
+"answer": "Black swan",
+"value": 60735,
+"source": "Black_Swan_(film)"
+},
+{
+"answer": "Bird-of-paradise",
+"value": 19179,
+"source": "Bird-of-paradise"
+},
+{
+"answer": "Whippoorwill",
+"value": 9964,
+"source": "Eastern_whip-poor-will"
+},
+{
+"answer": "Ibis",
+"value": 13806,
+"source": "Ibis"
+},
+{
+"answer": "Wren",
+"value": 12417,
+"source": "Wren"
+},
+{
+"answer": "African grey parrot",
+"value": 16597,
+"source": "Grey_parrot"
+},
+{
+"answer": "Blue-footed booby",
+"value": 15456,
+"source": "Blue-footed_booby"
+},
+{
+"answer": "Partridge",
+"value": 10443,
+"source": "Partridge"
+},
+{
+"answer": "Great horned owl",
+"value": 26429,
+"source": "Great_horned_owl"
+},
+{
+"answer": "Sandpiper",
+"value": 8936,
+"source": "Sandpiper"
+},
+{
+"answer": "Bluebird",
+"value": 9417,
+"source": "Bluebird"
+},
+{
+"answer": "Egret",
+"value": 11538,
+"source": "Egret"
+},
+{
+"answer": "Barred owl",
+"value": 21042,
+"source": "Barred_owl"
+},
+{
+"answer": "Kea",
+"value": 13676,
+"source": "Kea"
+},
+{
+"answer": "Lark",
+"value": 8007,
+"source": "Lark"
+},
+{
+"answer": "Frigatebird",
+"value": 12403,
+"source": "Frigatebird"
+},
+{
+"answer": "Hornbill",
+"value": 13313,
+"source": "Hornbill"
+},
+{
+"answer": "Swift",
+"value": 14057,
+"source": "SWIFT"
+},
+{
+"answer": "Barn owl",
+"value": 17183,
+"source": "Barn_owl"
+},
+{
+"answer": "Snowy owl",
+"value": 16185,
+"source": "Snowy_owl"
+},
+{
+"answer": "Kite",
+"value": 11549,
+"source": "Kite_(bird)"
+},
+{
+"answer": "Auk",
+"value": 14005,
+"source": "Auk"
+},
+{
+"answer": "Gannet",
+"value": 9323,
+"source": "Gannet"
+},
+{
+"answer": "Killdeer",
+"value": 8820,
+"source": "Killdeer"
+},
+{
+"answer": "Nightjar",
+"value": 19877,
+"source": "Nightjar"
+},
+{
+"answer": "Mynah",
+"value": 11868,
+"source": "Myna"
+},
+{
+"answer": "Quetzal",
+"value": 9571,
+"source": "Quetzal"
+},
+{
+"answer": "Lammergeier",
+"value": 26237,
+"source": "Bearded_vulture"
+},
+{
+"answer": "Tern",
+"value": 8220,
+"source": "Tern"
+},
+{
+"answer": "Lyrebird",
+"value": 8904,
+"source": "Lyrebird"
+},
+{
+"answer": "Shrike",
+"value": 15682,
+"source": "Shrike"
+},
+{
+"answer": "Cedar waxwing",
+"value": 7526,
+"source": "Cedar_waxwing"
+},
+{
+"answer": "Burrowing owl",
+"value": 12546,
+"source": "Burrowing_owl"
+},
+{
+"answer": "Moa",
+"value": 30345,
+"source": "Moa"
+},
+{
+"answer": "Passenger pigeon",
+"value": 28898,
+"source": "Passenger_pigeon"
+},
+{
+"answer": "Andean condor",
+"value": 24254,
+"source": "Andean_condor"
+},
+{
+"answer": "Plover",
+"value": 7625,
+"source": "Plover"
+},
+{
+"answer": "Buzzard",
+"value": 4870,
+"source": "Buzzard"
+},
+{
+"answer": "Anhinga",
+"value": 9260,
+"source": "Anhinga"
+},
+{
+"answer": "Teal",
+"value": 11955,
+"source": "Teal"
+},
+{
+"answer": "Archaeopteryx",
+"value": 27348,
+"source": "Archaeopteryx"
+},
+{
+"answer": "Purple martin",
+"value": 8281,
+"source": "Purple_martin"
+},
+{
+"answer": "Great auk",
+"value": 25783,
+"source": "Great_auk"
+},
+{
+"answer": "Snipe",
+"value": 8935,
+"source": "Snipe"
+},
+{
+"answer": "Toucanet",
+"value": 20333,
+"source": "Toucan"
+},
+{
+"answer": "Grebe",
+"value": 8362,
+"source": "Grebe"
+},
+{
+"answer": "Nuthatch",
+"value": 5746,
+"source": "Nuthatch"
+},
+{
+"answer": "Bowerbird",
+"value": 6912,
+"source": "Bowerbird"
+},
+{
+"answer": "Skua",
+"value": 8843,
+"source": "Skua"
+},
+{
+"answer": "Harrier",
+"value": 7182,
+"source": "Harrier_(bird)"
+},
+{
+"answer": "Mandarin Duck",
+"value": 11029,
+"source": "Mandarin_duck"
+},
+{
+"answer": "Rail",
+"value": 8698,
+"source": "Rail_(bird)"
+},
+{
+"answer": "Petrel",
+"value": 6114,
+"source": "Procellariiformes"
+},
+{
+"answer": "Spix's Macaw",
+"value": 19144,
+"source": "Spix's_macaw"
+},
+{
+"answer": "Elephant bird",
+"value": 19793,
+"source": "Elephant_bird"
+},
+{
+"answer": "Chickadee",
+"value": 4534,
+"source": "Poecile"
+},
+{
+"answer": "Sparrow",
+"value": 3180,
+"source": "Sparrow"
+},
+{
+"answer": "Phoebe",
+"value": 9707,
+"source": "Phoebe_(Titaness)"
+},
+{
+"answer": "Woodcock",
+"value": 7392,
+"source": "Woodcock"
+},
+{
+"answer": "Trumpeter",
+"value": null,
+"source": null
+},
+{
+"answer": "Coot",
+"value": 6615,
+"source": "Coot"
+},
+{
+"answer": "Catbird",
+"value": 4881,
+"source": "Catbird"
+},
+{
+"answer": "Hoatzin",
+"value": 14025,
+"source": "Hoatzin"
+},
+{
+"answer": "Spoonbill",
+"value": 5708,
+"source": "Spoonbill"
+},
+{
+"answer": "Potoo",
+"value": 10085,
+"source": "Potoo"
+},
+{
+"answer": "Trumpeter swan",
+"value": 8595,
+"source": "Trumpeter_swan"
+},
+{
+"answer": "European Robin",
+"value": 18700,
+"source": "European_robin"
+},
+{
+"answer": "Curlew",
+"value": 6151,
+"source": "Curlew"
+},
+{
+"answer": "Galah",
+"value": 9162,
+"source": "Galah"
+},
+{
+"answer": "Great tit",
+"value": 16980,
+"source": "Great_tit"
+},
+{
+"answer": "Carolina parakeet",
+"value": 13697,
+"source": "Carolina_parakeet"
+},
+{
+"answer": "Moorhen",
+"value": 5795,
+"source": "Moorhen"
+},
+{
+"answer": "Rook",
+"value": 16506,
+"source": "Rook_(bird)"
+},
+{
+"answer": "Indigo bunting",
+"value": 4850,
+"source": "Indigo_bunting"
+},
+{
+"answer": "Nighthawk",
+"value": 4739,
+"source": "Nighthawk"
+},
+{
+"answer": "Hyacinth Macaw",
+"value": 12251,
+"source": "Hyacinth_macaw"
+},
+{
+"answer": "Wood duck",
+"value": 6338,
+"source": "Wood_duck"
+},
+{
+"answer": "Warbler",
+"value": 2673,
+"source": "Warbler"
+},
+{
+"answer": "Snow goose",
+"value": 6580,
+"source": "Snow_goose"
+},
+{
+"answer": "Jackdaw",
+"value": 14077,
+"source": "Jackdaw"
+},
+{
+"answer": "Junco",
+"value": 3552,
+"source": "Junco"
+},
+{
+"answer": "Cooper's hawk",
+"value": 19562,
+"source": "Cooper's_hawk"
+},
+{
+"answer": "Griffon vulture",
+"value": 8887,
+"source": "Eurasian_griffon_vulture"
+},
+{
+"answer": "Guillemot",
+"value": 5625,
+"source": "Guillemot"
+},
+{
+"answer": "White-tailed eagle",
+"value": 17985,
+"source": "White-tailed_eagle"
+},
+{
+"answer": "Creeper",
+"value": 6849,
+"source": "Creeper_(Minecraft)"
+},
+{
+"answer": "Eagle owl",
+"value": 5579,
+"source": "Horned_owl"
+},
+{
+"answer": "Ptarmigan",
+"value": 3566,
+"source": "Lagopus"
+},
+{
+"answer": "Ivory-billed woodpecker",
+"value": 10597,
+"source": "Ivory-billed_woodpecker"
+},
+{
+"answer": "Wagtail",
+"value": 4456,
+"source": "Wagtail"
+},
+{
+"answer": "Philippine eagle",
+"value": 16778,
+"source": "Philippine_eagle"
+},
+{
+"answer": "Blue-and-gold macaw",
+"value": 9402,
+"source": "Blue-and-yellow_macaw"
+},
+{
+"answer": "Bittern",
+"value": 4312,
+"source": "Bittern"
+},
+{
+"answer": "Tawny owl",
+"value": 13530,
+"source": "Tawny_owl"
+},
+{
+"answer": "Red kite",
+"value": 13282,
+"source": "Red_kite"
+},
+{
+"answer": "Grackle",
+"value": 1928,
+"source": "Grackle"
+},
+{
+"answer": "Bufflehead",
+"value": 5169,
+"source": "Bufflehead"
+},
+{
+"answer": "Steller's sea eagle",
+"value": 14370,
+"source": "Steller's_sea_eagle"
+},
+{
+"answer": "Oystercatcher",
+"value": 4114,
+"source": "Oystercatcher"
+},
+{
+"answer": "Conure",
+"value": 6239,
+"source": "Conure"
+},
+{
+"answer": "Jay",
+"value": 10446,
+"source": "Jay"
+},
+{
+"answer": "Screech owl",
+"value": 4377,
+"source": "Screech_owl"
+},
+{
+"answer": "Tinamou",
+"value": 7038,
+"source": "Tinamou"
+},
+{
+"answer": "Bee-eater",
+"value": 5616,
+"source": "Bee-eater"
+},
+{
+"answer": "Great egret",
+"value": 15282,
+"source": "Great_egret"
+},
+{
+"answer": "Takahe",
+"value": 8856,
+"source": "Takahē"
+},
+{
+"answer": "Nene",
+"value": 8467,
+"source": "Nene_(bird)"
+},
+{
+"answer": "Gyrfalcon",
+"value": 12317,
+"source": "Gyrfalcon"
+},
+{
+"answer": "Bustard",
+"value": 6558,
+"source": "Bustard"
+},
+{
+"answer": "Sunbird",
+"value": 5717,
+"source": "Sunbird"
+},
+{
+"answer": "Shearwater",
+"value": 3700,
+"source": "Shearwater"
+},
+{
+"answer": "Brahma",
+"value": 30139,
+"source": "Brahma"
+},
+{
+"answer": "Bulbul",
+"value": 5637,
+"source": "Bulbul"
+},
+{
+"answer": "White stork",
+"value": 11326,
+"source": "White_stork"
+},
+{
+"answer": "Wedge-tailed eagle",
+"value": 11646,
+"source": "Wedge-tailed_eagle"
+},
+{
+"answer": "Oxpecker",
+"value": 5671,
+"source": "Oxpecker"
+},
+{
+"answer": "Swallow-tailed kite",
+"value": 5248,
+"source": "Swallow-tailed_kite"
+},
+{
+"answer": "Thrasher",
+"value": 4520,
+"source": "Thrasher_(album)"
+},
+{
+"answer": "Cowbird",
+"value": 4504,
+"source": "Cowbird"
+},
+{
+"answer": "Martial Eagle",
+"value": 11197,
+"source": "Martial_eagle"
+},
+{
+"answer": "Hamerkop",
+"value": 5602,
+"source": "Hamerkop"
+},
+{
+"answer": "Scarlet tanager",
+"value": 2880,
+"source": "Scarlet_tanager"
+},
+{
+"answer": "Blue tit",
+"value": 8052,
+"source": "Eurasian_blue_tit"
+},
+{
+"answer": "Little owl",
+"value": 9047,
+"source": "Little_owl"
+},
+{
+"answer": "Canary",
+"value": 1506,
+"source": "Canary"
+},
+{
+"answer": "Goldeneye",
+"value": 71754,
+"source": "GoldenEye"
+},
+{
+"answer": "Eider",
+"value": 3792,
+"source": "Eider"
+},
+{
+"answer": "Titmouse",
+"value": 2022,
+"source": "Baeolophus"
+},
+{
+"answer": "Steller's jay",
+"value": 14009,
+"source": "Steller's_jay"
+},
+{
+"answer": "Fish eagle",
+"value": 9799,
+"source": "Sea_eagle"
+},
+{
+"answer": "Zebra Finch",
+"value": 4581,
+"source": "Zebra_finch"
+},
+{
+"answer": "Avocet",
+"value": 2827,
+"source": "Avocet"
+},
+{
+"answer": "Crowned Crane",
+"value": 5025,
+"source": "Grey_crowned_crane"
+},
+{
+"answer": "King vulture",
+"value": 5064,
+"source": "King_vulture"
+},
+{
+"answer": "Currawong",
+"value": 4796,
+"source": "Currawong"
+},
+{
+"answer": "Turaco",
+"value": 4846,
+"source": "Turaco"
+},
+{
+"answer": "Pukeko",
+"value": 6335,
+"source": "Australasian_swamphen"
+},
+{
+"answer": "Chough",
+"value": 6638,
+"source": "Chough"
+},
+{
+"answer": "Plymouth Rock",
+"value": 18351,
+"source": "Plymouth_Rock"
+},
+{
+"answer": "Red-shouldered hawk",
+"value": 8540,
+"source": "Red-shouldered_hawk"
+},
+{
+"answer": "Greater Flamingo",
+"value": 7881,
+"source": "Greater_flamingo"
+},
+{
+"answer": "Chaffinch",
+"value": 6052,
+"source": "Eurasian_chaffinch"
+},
+{
+"answer": "Amazon parrot",
+"value": 3771,
+"source": "Amazon_parrot"
+},
+{
+"answer": "Redhead",
+"value": 28550,
+"source": "Red_hair"
+},
+{
+"answer": "Trogon",
+"value": 3458,
+"source": "Trogon"
+},
+{
+"answer": "Oriole",
+"value": 769,
+"source": "Oriole_(Homeland)"
+},
+{
+"answer": "Harris's hawk",
+"value": 7970,
+"source": "Harris's_hawk"
+},
+{
+"answer": "Homing pigeon",
+"value": 17175,
+"source": "Homing_pigeon"
+},
+{
+"answer": "Fieldfare",
+"value": 6583,
+"source": "Fieldfare"
+},
+{
+"answer": "Goldcrest",
+"value": 5681,
+"source": "Goldcrest"
+},
+{
+"answer": "Goldfinch",
+"value": 1275,
+"source": "Goldfinch"
+},
+{
+"answer": "Black-billed magpie",
+"value": 10242,
+"source": "Black-billed_magpie"
+},
+{
+"answer": "Ruff",
+"value": 6008,
+"source": "Ruff_(clothing)"
+},
+{
+"answer": "Prairie chicken",
+"value": 1852,
+"source": "Tympanuchus"
+},
+{
+"answer": "Caracara",
+"value": 4045,
+"source": "Caracara_(genus)"
+},
+{
+"answer": "Godwit",
+"value": 2591,
+"source": "Godwit"
+},
+{
+"answer": "Tui",
+"value": 4886,
+"source": "Tūī"
+},
+{
+"answer": "Cock-of-the-rock",
+"value": 4275,
+"source": "Cock-of-the-rock"
+},
+{
+"answer": "Java sparrow",
+"value": 3383,
+"source": "Java_sparrow"
+},
+{
+"answer": "Sparrowhawk",
+"value": 2157,
+"source": "Sparrowhawk"
+},
+{
+"answer": "Silkie",
+"value": 14064,
+"source": "Silkie"
+},
+{
+"answer": "Bobolink",
+"value": 2803,
+"source": "Bobolink"
+},
+{
+"answer": "Atlantic puffin",
+"value": 18787,
+"source": "Atlantic_puffin"
+},
+{
+"answer": "Honeyeater",
+"value": 3351,
+"source": "Honeyeater"
+},
+{
+"answer": "Scarlet ibis",
+"value": 8085,
+"source": "Scarlet_ibis"
+},
+{
+"answer": "Bee hummingbird",
+"value": 12010,
+"source": "Bee_hummingbird"
+},
+{
+"answer": "Barbet",
+"value": 4011,
+"source": "Barbet_(dog_breed)"
+},
+{
+"answer": "Ovenbird",
+"value": 3903,
+"source": "Ovenbird"
+},
+{
+"answer": "Mississippi kite",
+"value": 6803,
+"source": "Mississippi_kite"
+},
+{
+"answer": "Dipper",
+"value": 2694,
+"source": "Dipper"
+},
+{
+"answer": "Marabou",
+"value": 3221,
+"source": "Marabou_(chocolate)"
+},
+{
+"answer": "Brown pelican",
+"value": 7448,
+"source": "Brown_pelican"
+},
+{
+"answer": "Flicker",
+"value": 1510,
+"source": "Flicker_(album)"
+},
+{
+"answer": "Rosella",
+"value": 2856,
+"source": "Rosella"
+},
+{
+"answer": "Drongo",
+"value": 3135,
+"source": "Drongo"
+},
+{
+"answer": "Green heron",
+"value": 6731,
+"source": "Green_heron"
+},
+{
+"answer": "Lorikeet",
+"value": 2710,
+"source": "Loriini"
+},
+{
+"answer": "Dunnock",
+"value": 4580,
+"source": "Dunnock"
+},
+{
+"answer": "Lory",
+"value": 2710,
+"source": "Loriini"
+},
+{
+"answer": "Little penguin",
+"value": 14291,
+"source": "Little_penguin"
+},
+{
+"answer": "Sapsucker",
+"value": 1374,
+"source": "Sapsucker"
+},
+{
+"answer": "Grosbeak",
+"value": 1314,
+"source": "Grosbeak"
+},
+{
+"answer": "Pipit",
+"value": 2282,
+"source": "Pipit"
+},
+{
+"answer": "Saker Falcon",
+"value": 5438,
+"source": "Saker_falcon"
+},
+{
+"answer": "Gray jay",
+"value": 7346,
+"source": "Canada_jay"
+},
+{
+"answer": "Goshawk",
+"value": 1594,
+"source": "Goshawk"
+},
+{
+"answer": "Merganser",
+"value": 1911,
+"source": "Mergus"
+},
+{
+"answer": "Murre",
+"value": 1481,
+"source": "Uria"
+},
+{
+"answer": "Adélie penguin",
+"value": 12654,
+"source": "Adélie_penguin"
+},
+{
+"answer": "Weka",
+"value": 3854,
+"source": "Weka"
+},
+{
+"answer": "Great Northern Diver",
+"value": 14795,
+"source": "Common_loon"
+},
+{
+"answer": "Corncrake",
+"value": 4368,
+"source": "Corn_crake"
+},
+{
+"answer": "Towhee",
+"value": 1142,
+"source": "Towhee"
+},
+{
+"answer": "Song Thrush",
+"value": 4484,
+"source": "Song_thrush"
+},
+{
+"answer": "Morepork",
+"value": 3603,
+"source": "Morepork"
+},
+{
+"answer": "African penguin",
+"value": 12023,
+"source": "African_penguin"
+},
+{
+"answer": "Canvasback",
+"value": 1687,
+"source": "Canvasback"
+},
+{
+"answer": "Wigeon",
+"value": 1754,
+"source": "Wigeon"
+},
+{
+"answer": "Cattle egret",
+"value": 5475,
+"source": "Cattle_egret"
+},
+{
+"answer": "Nicobar pigeon",
+"value": 10667,
+"source": "Nicobar_pigeon"
+},
+{
+"answer": "Motmot",
+"value": 1960,
+"source": "Motmot"
+},
+{
+"answer": "Gentoo penguin",
+"value": 10842,
+"source": "Gentoo_penguin"
+},
+{
+"answer": "Muscovy",
+"value": 1712,
+"source": "Muscovy"
+},
+{
+"answer": "Wandering albatross",
+"value": 11613,
+"source": "Snowy_albatross"
+},
+{
+"answer": "King penguin",
+"value": 10445,
+"source": "King_penguin"
+},
+{
+"answer": "Golden oriole",
+"value": 4297,
+"source": "Eurasian_golden_oriole"
+},
+{
+"answer": "Rhode Island Red",
+"value": 8295,
+"source": "Rhode_Island_Red"
+},
+{
+"answer": "Chachalaca",
+"value": 2635,
+"source": "Chachalaca"
+},
+{
+"answer": "Sharp-shinned hawk",
+"value": 4523,
+"source": "Sharp-shinned_hawk"
+},
+{
+"answer": "Leghorn",
+"value": 8232,
+"source": "Leghorn_chicken"
+},
+{
+"answer": "Runner duck",
+"value": 8725,
+"source": "Indian_Runner_duck"
+},
+{
+"answer": "Chukar",
+"value": 8047,
+"source": "Chukar_partridge"
+},
+{
+"answer": "Razorbill",
+"value": 10687,
+"source": "Razorbill"
+},
+{
+"answer": "Sunbittern",
+"value": 2423,
+"source": "Sunbittern"
+},
+{
+"answer": "Northern harrier",
+"value": 4528,
+"source": "Northern_harrier"
+},
+{
+"answer": "Vireo",
+"value": 1432,
+"source": "Vireo"
+},
+{
+"answer": "Redwing",
+"value": 3565,
+"source": "Redwing"
+},
+{
+"answer": "Sanderling",
+"value": 3317,
+"source": "Sanderling"
+},
+{
+"answer": "Jungle fowl",
+"value": 7307,
+"source": "Junglefowl"
+},
+{
+"answer": "Rufous hummingbird",
+"value": 6625,
+"source": "Rufous_hummingbird"
+},
+{
+"answer": "Lapwing",
+"value": 3191,
+"source": "Lapwing"
+},
+{
+"answer": "Kinglet",
+"value": 1458,
+"source": "Kinglet"
+},
+{
+"answer": "Stilt",
+"value": 1003,
+"source": "Stilt"
+},
+{
+"answer": "Fairywren",
+"value": 1839,
+"source": "Australasian_wren"
+},
+{
+"answer": "Piping Plover",
+"value": 4825,
+"source": "Piping_plover"
+},
+{
+"answer": "Bateleur",
+"value": 3834,
+"source": "Bateleur"
+},
+{
+"answer": "Anna's Hummingbird",
+"value": 6422,
+"source": "Anna's_hummingbird"
+},
+{
+"answer": "Bantam",
+"value": 6871,
+"source": "Bantam_(poultry)"
+},
+{
+"answer": "Cotinga",
+"value": 2083,
+"source": "Cotinga"
+},
+{
+"answer": "Skimmer",
+"value": 657,
+"source": "Skimmer_(utensil)"
+},
+{
+"answer": "Kingbird",
+"value": 1217,
+"source": "Kingbird"
+},
+{
+"answer": "Wood stork",
+"value": 3982,
+"source": "Wood_stork"
+},
+{
+"answer": "Glossy ibis",
+"value": 4124,
+"source": "Glossy_ibis"
+},
+{
+"answer": "Ferruginous hawk",
+"value": 3744,
+"source": "Ferruginous_hawk"
+},
+{
+"answer": "Snowy egret",
+"value": 3929,
+"source": "Snowy_egret"
+},
+{
+"answer": "Black stork",
+"value": 3281,
+"source": "Black_stork"
+},
+{
+"answer": "I'iwi",
+"value": 2278,
+"source": "ʻIʻiwi"
+},
+{
+"answer": "Shoveler",
+"value": 826,
+"source": "Spatula_(bird)"
+},
+{
+"answer": "Broad-winged hawk",
+"value": 3461,
+"source": "Broad-winged_hawk"
+},
+{
+"answer": "Barnacle goose",
+"value": 9526,
+"source": "Barnacle_goose"
+},
+{
+"answer": "Curassow",
+"value": 1823,
+"source": "Curassow"
+},
+{
+"answer": "Aracari",
+"value": 1869,
+"source": "Aracari"
+},
+{
+"answer": "Northern gannet",
+"value": 8047,
+"source": "Northern_gannet"
+},
+{
+"answer": "Flycatcher",
+"value": 520,
+"source": "Flycatcher_(radar)"
+},
+{
+"answer": "Pintail",
+"value": 80,
+"source": "Pintail"
+},
+{
+"answer": "Macaroni penguin",
+"value": 6561,
+"source": "Macaroni_penguin"
+},
+{
+"answer": "Fantail",
+"value": 1923,
+"source": "Fantail"
+},
+{
+"answer": "Gnatcatcher",
+"value": 651,
+"source": "Gnatcatcher"
+},
+{
+"answer": "Galápagos penguin",
+"value": 6613,
+"source": "Galapagos_penguin"
+},
+{
+"answer": "Capercaillie",
+"value": 2286,
+"source": "Tetrao"
+},
+{
+"answer": "Dunlin",
+"value": 2235,
+"source": "Dunlin"
+},
+{
+"answer": "Laughing gull",
+"value": 3355,
+"source": "Laughing_gull"
+},
+{
+"answer": "Francolin",
+"value": 1212,
+"source": "Francolin"
+},
+{
+"answer": "Roller",
+"value": 653,
+"source": "Roller_(pigeon)"
+},
+{
+"answer": "Limpkin",
+"value": 2905,
+"source": "Limpkin"
+},
+{
+"answer": "Greylag",
+"value": 8141,
+"source": "Greylag_goose"
+},
+{
+"answer": "Jacana",
+"value": 1247,
+"source": "Jacana_(genus)"
+},
+{
+"answer": "Rough-legged hawk",
+"value": 2736,
+"source": "Rough-legged_buzzard"
+},
+{
+"answer": "Tufted puffin",
+"value": 6055,
+"source": "Tufted_puffin"
+},
+{
+"answer": "Egyptian goose",
+"value": 7872,
+"source": "Egyptian_goose"
+},
+{
+"answer": "Orpington",
+"value": 4649,
+"source": "Orpington"
+},
+{
+"answer": "Kittiwake",
+"value": 2936,
+"source": "Kittiwake"
+},
+{
+"answer": "Weaver",
+"value": 446,
+"source": "Weaver"
+},
+{
+"answer": "Swainson's hawk",
+"value": 2565,
+"source": "Swainson's_hawk"
+},
+{
+"answer": "Manakin",
+"value": 1154,
+"source": "Manakin"
+},
+{
+"answer": "Guan",
+"value": 1066,
+"source": "Guan_(headwear)"
+},
+{
+"answer": "Wryneck",
+"value": 2056,
+"source": "Wryneck"
+},
+{
+"answer": "Night heron",
+"value": 2708,
+"source": "Night_heron"
+},
+{
+"answer": "Western meadowlark",
+"value": 3233,
+"source": "Western_meadowlark"
+},
+{
+"answer": "Greenfinch",
+"value": 1675,
+"source": "Greenfinch"
+},
+{
+"answer": "Magnificent frigatebird",
+"value": 5742,
+"source": "Magnificent_frigatebird"
+},
+{
+"answer": "Mountain bluebird",
+"value": 3203,
+"source": "Mountain_bluebird"
+},
+{
+"answer": "Chinstrap penguin",
+"value": 5033,
+"source": "Chinstrap_penguin"
+},
+{
+"answer": "Magellanic penguin",
+"value": 5366,
+"source": "Magellanic_penguin"
+},
+{
+"answer": "Apapane",
+"value": 1319,
+"source": "Apapane_(horse)"
+},
+{
+"answer": "Gambel's quail",
+"value": 3218,
+"source": "Gambel's_quail"
+},
+{
+"answer": "Pine siskin",
+"value": 3551,
+"source": "Pine_siskin"
+},
+{
+"answer": "Humboldt penguin",
+"value": 5203,
+"source": "Humboldt_penguin"
+},
+{
+"answer": "Rockhopper penguin",
+"value": 4976,
+"source": "Rockhopper_penguin"
+},
+{
+"answer": "Wyandotte",
+"value": 4272,
+"source": "Wyandotte_chicken"
+},
+{
+"answer": "Little Blue Heron",
+"value": 2449,
+"source": "Little_blue_heron"
+},
+{
+"answer": "Australorp",
+"value": 4089,
+"source": "Australorp"
+},
+{
+"answer": "Great crested grebe",
+"value": 5558,
+"source": "Great_crested_grebe"
+},
+{
+"answer": "Jacamar",
+"value": 832,
+"source": "Jacamar"
+},
+{
+"answer": "Hornero",
+"value": 748,
+"source": "Hornero"
+},
+{
+"answer": "Redpoll",
+"value": 3285,
+"source": "Redpoll"
+},
+{
+"answer": "Marsh Harrier",
+"value": 1609,
+"source": "Marsh_harrier"
+},
+{
+"answer": "Gray partridge",
+"value": 3662,
+"source": "Grey_partridge"
+},
+{
+"answer": "Clark's nutcracker",
+"value": 2600,
+"source": "Clark's_nutcracker"
+},
+{
+"answer": "Bellbird",
+"value": 1135,
+"source": "Bellbird_(TV_series)"
+},
+{
+"answer": "Victoria crowned pigeon",
+"value": 4076,
+"source": "Victoria_crowned_pigeon"
+},
+{
+"answer": "Purple finch",
+"value": 3037,
+"source": "Purple_finch"
+},
+{
+"answer": "Turnstone",
+"value": 1254,
+"source": "Turnstone"
+},
+{
+"answer": "Western tanager",
+"value": 2475,
+"source": "Western_tanager"
+},
+{
+"answer": "Chat",
+"value": 2721,
+"source": "Chat_(mining)"
+},
+{
+"answer": "Bank swallow",
+"value": 2936,
+"source": "Sand_martin"
+},
+{
+"answer": "Whooper swan",
+"value": 5415,
+"source": "Whooper_swan"
+},
+{
+"answer": "Bullfinch",
+"value": 941,
+"source": "Bullfinch"
+},
+{
+"answer": "Ring-billed gull",
+"value": 1933,
+"source": "Ring-billed_gull"
+},
+{
+"answer": "Brant",
+"value": 4832,
+"source": "Brant_(goose)"
+},
+{
+"answer": "Verdin",
+"value": 2195,
+"source": "Verdin"
+},
+{
+"answer": "Kaka",
+"value": 310,
+"source": "New_Zealand_kaka"
+},
+{
+"answer": "Hermit thrush",
+"value": 2223,
+"source": "Hermit_thrush"
+},
+{
+"answer": "Red-footed Booby",
+"value": 3968,
+"source": "Red-footed_booby"
+},
+{
+"answer": "Pyrrhuloxia",
+"value": 2140,
+"source": "Pyrrhuloxia"
+},
+{
+"answer": "Phalarope",
+"value": 1912,
+"source": "Phalarope"
+},
+{
+"answer": "Wheatear",
+"value": 1058,
+"source": "Wheatear"
+},
+{
+"answer": "Reddish Egret",
+"value": 1501,
+"source": "Reddish_egret"
+},
+{
+"answer": "Yellow-rumped Warbler",
+"value": 2172,
+"source": "Yellow-rumped_warbler"
+},
+{
+"answer": "Snow bunting",
+"value": 2391,
+"source": "Snow_bunting"
+},
+{
+"answer": "Cactus wren",
+"value": 1931,
+"source": "Cactus_wren"
+},
+{
+"answer": "Bar-headed goose",
+"value": 4438,
+"source": "Bar-headed_goose"
+},
+{
+"answer": "White-winged Dove",
+"value": 3019,
+"source": "White-winged_dove"
+},
+{
+"answer": "Scrub jay",
+"value": 1832,
+"source": "Aphelocoma"
+},
+{
+"answer": "Calliope hummingbird",
+"value": 2538,
+"source": "Calliope_hummingbird"
+},
+{
+"answer": "Embden",
+"value": null,
+"source": null
+},
+{
+"answer": "Willet",
+"value": 1694,
+"source": "Willet"
+},
+{
+"answer": "Laysan albatross",
+"value": 3360,
+"source": "Laysan_albatross"
+},
+{
+"answer": "Spruce grouse",
+"value": 2549,
+"source": "Spruce_grouse"
+},
+{
+"answer": "Dovekie",
+"value": 3411,
+"source": "Little_auk"
+},
+{
+"answer": "Lark bunting",
+"value": 1775,
+"source": "Lark_bunting"
+},
+{
+"answer": "Ground dove",
+"value": null,
+"source": null
+},
+{
+"answer": "Stonechat",
+"value": 419,
+"source": "Saxicola"
+},
+{
+"answer": "Redstart",
+"value": 373,
+"source": "Redstart"
+},
+{
+"answer": "Horned lark",
+"value": 1941,
+"source": "Horned_lark"
+},
+{
+"answer": "Varied Thrush",
+"value": 1760,
+"source": "Varied_thrush"
+},
+{
+"answer": "Fulmar",
+"value": 3174,
+"source": "Fulmar"
+},
+{
+"answer": "Tree swallow",
+"value": 1926,
+"source": "Tree_swallow"
+},
+{
+"answer": "Black duck",
+"value": 3398,
+"source": "American_black_duck"
+},
+{
+"answer": "Collared dove",
+"value": 2475,
+"source": "Streptopelia"
+},
+{
+"answer": "Bushtit",
+"value": 1545,
+"source": "Aegithalidae"
+},
+{
+"answer": "Cliff Swallow",
+"value": 1857,
+"source": "Cliff_swallow"
+},
+{
+"answer": "Herring gull",
+"value": 1027,
+"source": "Herring_gull"
+},
+{
+"answer": "Crossbill",
+"value": 1669,
+"source": "Crossbill"
+},
+{
+"answer": "Lazuli bunting",
+"value": 1262,
+"source": "Lazuli_bunting"
+},
+{
+"answer": "Least Tern",
+"value": 995,
+"source": "Least_tern"
+},
+{
+"answer": "American Redstart",
+"value": 1401,
+"source": "American_redstart"
+},
+{
+"answer": "Harlequin duck",
+"value": 2839,
+"source": "Harlequin_duck"
+},
+{
+"answer": "Gadwall",
+"value": 2911,
+"source": "Gadwall"
+},
+{
+"answer": "Sharp-tailed grouse",
+"value": 1818,
+"source": "Sharp-tailed_grouse"
+},
+{
+"answer": "Long-tailed duck",
+"value": 2787,
+"source": "Long-tailed_duck"
+},
+{
+"answer": "Storm petrel",
+"value": 2592,
+"source": "Storm_petrel"
+},
+{
+"answer": "Prothonotary warbler",
+"value": 1328,
+"source": "Prothonotary_warbler"
+},
+{
+"answer": "Yellowlegs",
+"value": 864,
+"source": "Tringa"
+},
+{
+"answer": "Band-tailed pigeon",
+"value": 2068,
+"source": "Band-tailed_pigeon"
+},
+{
+"answer": "Evening grosbeak",
+"value": 1354,
+"source": "Evening_grosbeak"
+},
+{
+"answer": "Phainopepla",
+"value": 1158,
+"source": "Phainopepla"
+},
+{
+"answer": "White ibis",
+"value": 184,
+"source": "White_ibis"
+},
+{
+"answer": "Ruddy duck",
+"value": 2698,
+"source": "Ruddy_duck"
+},
+{
+"answer": "Dowitcher",
+"value": 493,
+"source": "Dowitcher"
+},
+{
+"answer": "Cape Barren Goose",
+"value": 2782,
+"source": "Cape_Barren_goose"
+},
+{
+"answer": "White pelican",
+"value": 66,
+"source": "White_pelican"
+},
+{
+"answer": "Common Yellowthroat",
+"value": 1139,
+"source": "Common_yellowthroat"
+},
+{
+"answer": "Sword-billed Hummingbird",
+"value": 1355,
+"source": "Sword-billed_hummingbird"
+},
+{
+"answer": "Veery",
+"value": 932,
+"source": "Veery"
+},
+{
+"answer": "Whimbrel",
+"value": 193,
+"source": "Whimbrel"
+},
+{
+"answer": "King Eider",
+"value": 2236,
+"source": "King_eider"
+},
+{
+"answer": "Pied-billed Grebe",
+"value": 2113,
+"source": "Pied-billed_grebe"
+},
+{
+"answer": "Tropicbird",
+"value": 2030,
+"source": "Tropicbird"
+},
+{
+"answer": "Sage Grouse",
+"value": 1225,
+"source": "Centrocercus"
+},
+{
+"answer": "Rusty Blackbird",
+"value": 795,
+"source": "Rusty_blackbird"
+},
+{
+"answer": "Lapland longspur",
+"value": 918,
+"source": "Lapland_longspur"
+},
+{
+"answer": "Whistling duck",
+"value": 2090,
+"source": "Whistling_duck"
+},
+{
+"answer": "Fruit dove",
+"value": 1481,
+"source": "Fruit_dove"
+},
+{
+"answer": "Black-necked Swan",
+"value": 1854,
+"source": "Black-necked_swan"
+},
+{
+"answer": "Ring-necked duck",
+"value": 1544,
+"source": "Ring-necked_duck"
+},
+{
+"answer": "Pekin duck",
+"value": 489,
+"source": "Pekin_duck"
+},
+{
+"answer": "Cornish",
+"value": 470,
+"source": "Cornish"
+},
+{
+"answer": "Western grebe",
+"value": 1304,
+"source": "Western_grebe"
+},
+{
+"answer": "Turtle dove",
+"value": 441,
+"source": "Turtledove"
+},
+{
+"answer": "Wood pigeon",
+"value": 333,
+"source": "Wood_pigeon"
+},
+{
+"answer": "Shelduck",
+"value": 1303,
+"source": "Tadorna"
+},
+{
+"answer": "Scaup",
+"value": 124,
+"source": "Scaup"
+}
+]
+}

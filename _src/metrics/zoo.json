@@ -1,0 +1,871 @@
+{
+"question": "Name an animal you'd see at a zoo",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Lion",
+"value": 109046,
+"source": "Lion"
+},
+{
+"answer": "Tiger",
+"value": 105893,
+"source": "Tiger"
+},
+{
+"answer": "Elephant",
+"value": 76010,
+"source": "Elephant"
+},
+{
+"answer": "Hippo",
+"value": 83349,
+"source": "Hippopotamus"
+},
+{
+"answer": "Panda",
+"value": 82888,
+"source": "Giant_panda"
+},
+{
+"answer": "Polar bear",
+"value": 78439,
+"source": "Polar_bear"
+},
+{
+"answer": "Bear",
+"value": 58375,
+"source": "Bear"
+},
+{
+"answer": "Gorilla",
+"value": 57438,
+"source": "Gorilla"
+},
+{
+"answer": "Snake",
+"value": 65282,
+"source": "Snake"
+},
+{
+"answer": "Cheetah",
+"value": 67995,
+"source": "Cheetah"
+},
+{
+"answer": "Wolf",
+"value": 96361,
+"source": "Wolf"
+},
+{
+"answer": "Giraffe",
+"value": 51605,
+"source": "Giraffe"
+},
+{
+"answer": "Penguin",
+"value": 54364,
+"source": "Penguin"
+},
+{
+"answer": "Leopard",
+"value": 63014,
+"source": "Leopard"
+},
+{
+"answer": "Orangutan",
+"value": 53895,
+"source": "Orangutan"
+},
+{
+"answer": "Kangaroo",
+"value": 48318,
+"source": "Kangaroo"
+},
+{
+"answer": "Horse",
+"value": 86412,
+"source": "Horse"
+},
+{
+"answer": "Cougar",
+"value": 79782,
+"source": "Cougar"
+},
+{
+"answer": "Chimpanzee",
+"value": 49474,
+"source": "Chimpanzee"
+},
+{
+"answer": "Deer",
+"value": 57729,
+"source": "Deer"
+},
+{
+"answer": "Rhino",
+"value": 43493,
+"source": "Rhinoceros"
+},
+{
+"answer": "Monkey",
+"value": 41452,
+"source": "Monkey"
+},
+{
+"answer": "Crocodile",
+"value": 45325,
+"source": "Crocodile"
+},
+{
+"answer": "Capybara",
+"value": 110175,
+"source": "Capybara"
+},
+{
+"answer": "Shark",
+"value": 64628,
+"source": "Shark"
+},
+{
+"answer": "Bat",
+"value": 59988,
+"source": "Bat"
+},
+{
+"answer": "Komodo dragon",
+"value": 90518,
+"source": "Komodo_dragon"
+},
+{
+"answer": "Seal",
+"value": 48247,
+"source": "Pinniped"
+},
+{
+"answer": "Jaguar",
+"value": 79141,
+"source": "Jaguar"
+},
+{
+"answer": "Koala",
+"value": 44077,
+"source": "Koala"
+},
+{
+"answer": "Hyena",
+"value": 62551,
+"source": "Hyena"
+},
+{
+"answer": "Peacock",
+"value": 45020,
+"source": "Peafowl"
+},
+{
+"answer": "Parrot",
+"value": 44227,
+"source": "Parrot"
+},
+{
+"answer": "Red panda",
+"value": 55993,
+"source": "Red_panda"
+},
+{
+"answer": "Snow leopard",
+"value": 52786,
+"source": "Snow_leopard"
+},
+{
+"answer": "Goat",
+"value": 49738,
+"source": "Goat"
+},
+{
+"answer": "Frog",
+"value": 46245,
+"source": "Frog"
+},
+{
+"answer": "Meerkat",
+"value": 39149,
+"source": "Meerkat"
+},
+{
+"answer": "Fox",
+"value": 64716,
+"source": "Fox"
+},
+{
+"answer": "Camel",
+"value": 39479,
+"source": "Camel"
+},
+{
+"answer": "Owl",
+"value": 42153,
+"source": "Owl"
+},
+{
+"answer": "Zebra",
+"value": 31719,
+"source": "Zebra"
+},
+{
+"answer": "Dolphin",
+"value": 42608,
+"source": "Dolphin"
+},
+{
+"answer": "Alligator",
+"value": 33814,
+"source": "Alligator"
+},
+{
+"answer": "Otter",
+"value": 37666,
+"source": "Otter"
+},
+{
+"answer": "Turtle",
+"value": 39175,
+"source": "Turtle"
+},
+{
+"answer": "Sloth",
+"value": 35632,
+"source": "Sloth"
+},
+{
+"answer": "Elk",
+"value": 38597,
+"source": "Elk"
+},
+{
+"answer": "Tasmanian devil",
+"value": 51382,
+"source": "Tasmanian_devil"
+},
+{
+"answer": "Flamingo",
+"value": 29550,
+"source": "Flamingo"
+},
+{
+"answer": "Armadillo",
+"value": 41771,
+"source": "Armadillo"
+},
+{
+"answer": "Raccoon",
+"value": 83837,
+"source": "Raccoon"
+},
+{
+"answer": "Walrus",
+"value": 38406,
+"source": "Walrus"
+},
+{
+"answer": "Okapi",
+"value": 41369,
+"source": "Okapi"
+},
+{
+"answer": "Bonobo",
+"value": 45555,
+"source": "Bonobo"
+},
+{
+"answer": "Sea lion",
+"value": 29288,
+"source": "Sea_lion"
+},
+{
+"answer": "Wolverine",
+"value": 80309,
+"source": "Wolverine"
+},
+{
+"answer": "Bison",
+"value": 37826,
+"source": "Bison"
+},
+{
+"answer": "Ostrich",
+"value": 28484,
+"source": "Ostrich"
+},
+{
+"answer": "Llama",
+"value": 28419,
+"source": "Llama"
+},
+{
+"answer": "Cassowary",
+"value": 56128,
+"source": "Cassowary"
+},
+{
+"answer": "Caracal",
+"value": 43417,
+"source": "Caracal"
+},
+{
+"answer": "Porcupine",
+"value": 34402,
+"source": "Porcupine"
+},
+{
+"answer": "Binturong",
+"value": 64723,
+"source": "Binturong"
+},
+{
+"answer": "Lynx",
+"value": 39336,
+"source": "Lynx"
+},
+{
+"answer": "Lemur",
+"value": 30194,
+"source": "Lemur"
+},
+{
+"answer": "Scorpion",
+"value": 41533,
+"source": "Scorpion"
+},
+{
+"answer": "Eagle",
+"value": 27419,
+"source": "Eagle"
+},
+{
+"answer": "Tortoise",
+"value": 24809,
+"source": "Tortoise"
+},
+{
+"answer": "Emu",
+"value": 35513,
+"source": "Emu"
+},
+{
+"answer": "Beaver",
+"value": 50116,
+"source": "Beaver"
+},
+{
+"answer": "Lizard",
+"value": 25997,
+"source": "Lizard"
+},
+{
+"answer": "Stingray",
+"value": 26988,
+"source": "Stingray"
+},
+{
+"answer": "Tapir",
+"value": 29983,
+"source": "Tapir"
+},
+{
+"answer": "Pangolin",
+"value": 50140,
+"source": "Pangolin"
+},
+{
+"answer": "Monitor lizard",
+"value": 38412,
+"source": "Monitor_lizard"
+},
+{
+"answer": "Mongoose",
+"value": 47816,
+"source": "Mongoose"
+},
+{
+"answer": "Butterfly",
+"value": 38542,
+"source": "Butterfly"
+},
+{
+"answer": "Tarantula",
+"value": 37937,
+"source": "Tarantula"
+},
+{
+"answer": "Wild boar",
+"value": 50812,
+"source": "Wild_boar"
+},
+{
+"answer": "Platypus",
+"value": 82169,
+"source": "Platypus"
+},
+{
+"answer": "Coyote",
+"value": 66903,
+"source": "Coyote"
+},
+{
+"answer": "Serval",
+"value": 32890,
+"source": "Serval"
+},
+{
+"answer": "Ocelot",
+"value": 32032,
+"source": "Ocelot"
+},
+{
+"answer": "Hedgehog",
+"value": 41276,
+"source": "Hedgehog"
+},
+{
+"answer": "Anteater",
+"value": 24318,
+"source": "Anteater"
+},
+{
+"answer": "Dingo",
+"value": 54259,
+"source": "Dingo"
+},
+{
+"answer": "Gila monster",
+"value": 31638,
+"source": "Gila_monster"
+},
+{
+"answer": "Baboon",
+"value": 25960,
+"source": "Baboon"
+},
+{
+"answer": "Sloth bear",
+"value": 29272,
+"source": "Sloth_bear"
+},
+{
+"answer": "Badger",
+"value": 38093,
+"source": "Badger"
+},
+{
+"answer": "Coati",
+"value": 40452,
+"source": "Coati"
+},
+{
+"answer": "Puffin",
+"value": 34469,
+"source": "Puffin"
+},
+{
+"answer": "Gibbon",
+"value": 25374,
+"source": "Gibbon"
+},
+{
+"answer": "Skunk",
+"value": 37081,
+"source": "Skunk"
+},
+{
+"answer": "Moose",
+"value": 62810,
+"source": "Moose"
+},
+{
+"answer": "Quokka",
+"value": 51906,
+"source": "Quokka"
+},
+{
+"answer": "Aardvark",
+"value": 37088,
+"source": "Aardvark"
+},
+{
+"answer": "Wallaby",
+"value": 21858,
+"source": "Wallaby"
+},
+{
+"answer": "Antelope",
+"value": 23570,
+"source": "Antelope"
+},
+{
+"answer": "Vulture",
+"value": 28552,
+"source": "Vulture"
+},
+{
+"answer": "Mandrill",
+"value": 23083,
+"source": "Mandrill"
+},
+{
+"answer": "Toucan",
+"value": 20333,
+"source": "Toucan"
+},
+{
+"answer": "Echidna",
+"value": 46260,
+"source": "Echidna"
+},
+{
+"answer": "Sun bear",
+"value": 24843,
+"source": "Sun_bear"
+},
+{
+"answer": "Warthog",
+"value": 13881,
+"source": "Warthog"
+},
+{
+"answer": "Iguana",
+"value": 16737,
+"source": "Iguana"
+},
+{
+"answer": "Reindeer",
+"value": 38825,
+"source": "Reindeer"
+},
+{
+"answer": "Prairie dog",
+"value": 29208,
+"source": "Prairie_dog"
+},
+{
+"answer": "Heron",
+"value": 27220,
+"source": "Heron"
+},
+{
+"answer": "Falcon",
+"value": 25997,
+"source": "Falcon"
+},
+{
+"answer": "Panther",
+"value": 6521,
+"source": "Panther"
+},
+{
+"answer": "Peccary",
+"value": 33769,
+"source": "Peccary"
+},
+{
+"answer": "Gazelle",
+"value": 12830,
+"source": "Gazelle"
+},
+{
+"answer": "Swan",
+"value": 26144,
+"source": "Swan"
+},
+{
+"answer": "Spectacled bear",
+"value": 20474,
+"source": "Spectacled_bear"
+},
+{
+"answer": "Clouded leopard",
+"value": 19294,
+"source": "Clouded_leopard"
+},
+{
+"answer": "Manatee",
+"value": 40458,
+"source": "Manatee"
+},
+{
+"answer": "Przewalski's horse",
+"value": 37895,
+"source": "Przewalski's_horse"
+},
+{
+"answer": "Capuchin",
+"value": 16764,
+"source": "Capuchin_monkey"
+},
+{
+"answer": "Kinkajou",
+"value": 28722,
+"source": "Kinkajou"
+},
+{
+"answer": "Pelican",
+"value": 21136,
+"source": "Pelican"
+},
+{
+"answer": "Marmoset",
+"value": 13486,
+"source": "Marmoset"
+},
+{
+"answer": "Fossa",
+"value": 28151,
+"source": "Fossa_(animal)"
+},
+{
+"answer": "Water buffalo",
+"value": 32279,
+"source": "Water_buffalo"
+},
+{
+"answer": "Spider monkey",
+"value": 13636,
+"source": "Spider_monkey"
+},
+{
+"answer": "Kookaburra",
+"value": 22461,
+"source": "Kookaburra"
+},
+{
+"answer": "Hawk",
+"value": 17597,
+"source": "Hawk"
+},
+{
+"answer": "Crane",
+"value": 17959,
+"source": "Crane_(bird)"
+},
+{
+"answer": "Alpaca",
+"value": 32381,
+"source": "Alpaca"
+},
+{
+"answer": "African wild dog",
+"value": 33043,
+"source": "African_wild_dog"
+},
+{
+"answer": "Cockatoo",
+"value": 20313,
+"source": "Cockatoo"
+},
+{
+"answer": "Stork",
+"value": 17164,
+"source": "Stork"
+},
+{
+"answer": "Howler monkey",
+"value": 8380,
+"source": "Howler_monkey"
+},
+{
+"answer": "Maned wolf",
+"value": 32994,
+"source": "Maned_wolf"
+},
+{
+"answer": "Wombat",
+"value": 33523,
+"source": "Wombat"
+},
+{
+"answer": "Tamarin",
+"value": 4696,
+"source": "Tamarin"
+},
+{
+"answer": "Arctic fox",
+"value": 30498,
+"source": "Arctic_fox"
+},
+{
+"answer": "Yak",
+"value": 27250,
+"source": "Yak"
+},
+{
+"answer": "Naked mole-rat",
+"value": 21783,
+"source": "Naked_mole-rat"
+},
+{
+"answer": "Ibis",
+"value": 13806,
+"source": "Ibis"
+},
+{
+"answer": "Wildebeest",
+"value": 23718,
+"source": "Wildebeest"
+},
+{
+"answer": "Bush baby",
+"value": 19784,
+"source": "Galago"
+},
+{
+"answer": "Rhea",
+"value": 14179,
+"source": "Rhea_(bird)"
+},
+{
+"answer": "Hornbill",
+"value": 13313,
+"source": "Hornbill"
+},
+{
+"answer": "Aye-aye",
+"value": 19139,
+"source": "Aye-aye"
+},
+{
+"answer": "Musk ox",
+"value": 24966,
+"source": "Muskox"
+},
+{
+"answer": "Sugar glider",
+"value": 28197,
+"source": "Sugar_glider"
+},
+{
+"answer": "Spoonbill",
+"value": 5708,
+"source": "Spoonbill"
+},
+{
+"answer": "Mountain goat",
+"value": 22470,
+"source": "Mountain_goat"
+},
+{
+"answer": "Gharial",
+"value": 28265,
+"source": "Gharial"
+},
+{
+"answer": "Kiwi",
+"value": 6472,
+"source": "Kiwi"
+},
+{
+"answer": "Fennec fox",
+"value": 24764,
+"source": "Fennec_fox"
+},
+{
+"answer": "Pygmy hippo",
+"value": 16634,
+"source": "Pygmy_hippopotamus"
+},
+{
+"answer": "Dik-dik",
+"value": 18661,
+"source": "Dik-dik"
+},
+{
+"answer": "Macaque",
+"value": 26478,
+"source": "Macaque"
+},
+{
+"answer": "Impala",
+"value": 14718,
+"source": "Impala"
+},
+{
+"answer": "Bighorn sheep",
+"value": 17125,
+"source": "Bighorn_sheep"
+},
+{
+"answer": "Caiman",
+"value": 23977,
+"source": "Caiman"
+},
+{
+"answer": "Oryx",
+"value": 11174,
+"source": "Oryx"
+},
+{
+"answer": "Springbok",
+"value": 12878,
+"source": "Springbok"
+},
+{
+"answer": "Guanaco",
+"value": 15496,
+"source": "Guanaco"
+},
+{
+"answer": "Ibex",
+"value": 14391,
+"source": "Ibex"
+},
+{
+"answer": "Eland",
+"value": 10642,
+"source": "Common_eland"
+},
+{
+"answer": "Bongo",
+"value": 7536,
+"source": "Bongo_(antelope)"
+},
+{
+"answer": "Kudu",
+"value": 6280,
+"source": "Kudu"
+},
+{
+"answer": "Red river hog",
+"value": 4778,
+"source": "Red_river_hog"
+},
+{
+"answer": "Addax",
+"value": 5594,
+"source": "Addax"
+},
+{
+"answer": "Proboscis monkey",
+"value": 17157,
+"source": "Proboscis_monkey"
+},
+{
+"answer": "Tree kangaroo",
+"value": 11034,
+"source": "Tree-kangaroo"
+},
+{
+"answer": "Siamang",
+"value": 6844,
+"source": "Siamang"
+},
+{
+"answer": "Gelada",
+"value": 5477,
+"source": "Gelada"
+},
+{
+"answer": "Colobus",
+"value": 4043,
+"source": "Colobus"
+}
+]
+}

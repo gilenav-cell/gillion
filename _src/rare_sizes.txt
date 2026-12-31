@@ -1,0 +1,410 @@
+9	fellowship	Name a member of the Fellowship of the Ring
+10	poker	Name a poker hand
+10	boyband	Name a member of NSYNC or the Backstreet Boys
+13	bondbat	Name an actor who has played James Bond or Batman in a movie
+13	province	Name a Canadian province or territory
+15	princess	Name a Disney princess (Elsa and Anna count)
+16	winteroly	Name a sport in the Winter Olympics
+16	dwarfdeer	Name one of Snow White's seven dwarfs or one of Santa's reindeer
+18	acc	Name a school in the ACC
+21	clue	Name a suspect, weapon or room from the board game Clue
+26	bondfilm	Name a James Bond movie
+29	fbpos	Name a position on a football team
+30	nba	Name an NBA team
+31	pixar	Name a Pixar movie
+32	nhl	Name an NHL team
+34	secbig10	Name a school in the SEC or the Big Ten
+35	shakes	Name a play by Shakespeare
+40	olysport	Name a sport that has been in the Summer Olympics since 2016
+43	firstlady	Name a First Lady of the United States
+46	modernfam	Name a character from Modern Family
+47	pitch	Name a type of pitch in baseball
+50	statecap	Name a US state capital
+50	veep	Name a US vice president (past or present)
+50	statenick	Name a US state nickname (like "the Sunshine State" - type the nickname, not the state)
+50	asia	Name a country in Asia (the Middle East counts)
+51	capital	Name a national capital city in Europe
+51	bigbang	Name a character from The Big Bang Theory
+53	sandler	Name a movie starring Adam Sandler
+54	africa	Name an African country
+54	europe	Name a country on the continent of Europe
+56	bestpic	Name a movie that won Best Picture at the Oscars (1972 or later, plus a few classics)
+57	hunger	Name a character from The Hunger Games (books or movies, the prequel counts)
+57	bbad	Name a character from Breaking Bad or Better Call Saul
+57	bible	Name a book of the Bible (Old or New Testament)
+60	peanuts	Name a character from Peanuts (Charlie Brown)
+61	shrek	Name a character from the Shrek movies
+61	trackfield	Name a track and field event
+62	looney	Name a Looney Tunes character
+62	kardashian	Name a Kardashian or Jenner (partners, exes and kids count)
+63	disney	Name a Walt Disney Animation movie (Pixar does not count)
+63	natpark	Name a US national park
+64	bone	Name a bone in the human body
+65	sportspos	Name a position in baseball, basketball, hockey or soccer
+66	instr	Name a musical instrument
+67	muppet	Name a character from The Muppets or Sesame Street
+67	resolution	Name a New Year's resolution people make
+69	organ	Name an organ in the human body
+70	babyanimal	Name a word for a baby animal (what the baby is called, not the grown-up)
+72	parks	Name a character from Parks and Recreation
+72	punct	Name a punctuation mark or keyboard symbol (not a letter or a number)
+73	norse	Name a Norse god or goddess
+74	stranger	Name a character from Stranger Things
+75	hanks	Name a movie starring Tom Hanks (voice roles count)
+78	badhabit	Name a bad habit
+79	milrank	Name a rank or title in the military or a police department
+81	toystory	Name a character from the Toy Story movies
+81	nut	Name a kind of nut
+81	cookmethod	Name a way to cook or prepare food (a cooking method)
+81	lateexcuse	Name an excuse people give for being late or for missing work
+82	casino	Name a casino game or a kind of bet
+82	roadtrip	Name something you see along the highway on a road trip
+83	pursestuff	Name something people carry in a purse, wallet or pocket
+85	social	Name a social media app or site
+85	appleprod	Name a product made by Apple
+85	petpeeve	Name a pet peeve (a little thing that drives people crazy)
+90	uniformjob	Name a job where people wear a uniform
+90	bookgenre	Name a genre or a section you would find in a bookstore or library
+90	campgear	Name something you bring on a camping trip
+90	birthdayparty	Name something you see at a kid's birthday party
+91	bowlgame	Name a college football bowl game
+91	familyguy	Name a character from Family Guy
+91	hospital	Name something you see in a hospital or a doctor's office
+91	losethings	Name something people are always losing
+92	salad	Name a kind of salad or salad dressing
+92	gymbrand	Name a gym chain, workout class or fitness brand
+92	bathroom	Name something you'd find in a bathroom
+92	roadsign	Name a road sign or something painted or posted along a road
+92	beerstyle	Name a style or type of beer (a style, not a brand)
+93	sportsgear	Name a piece of sports equipment or gear
+93	telecom	Name a phone, cable or internet company
+93	farm	Name an animal, crop or thing you'd see on a farm
+94	cuisine	Name a cuisine (one country's or region's style of food)
+95	martial	Name a martial art or combat sport
+95	playground	Name a playground game or kids' party game
+95	room	Name a room or space in a house
+95	atairport	Name something you see or do at an airport
+95	extremesport	Name an extreme sport or outdoor adventure activity
+96	teacher	Name a fictional teacher, professor, principal or coach at a school
+96	trophy	Name a famous sports trophy, award or prize
+96	spacething	Name something in outer space (a planet, a moon, a star, a constellation, anything out there)
+97	kidsong	Name a nursery rhyme or song for little kids
+97	watersport	Name a water sport or something fun to do on or in the water
+97	fabric	Name a kind of fabric or clothing material
+97	londonparis	Name something to see or do in London or Paris
+97	musicgenre	Name a genre or style of music
+98	carnival	Name a ride or game at a carnival or county fair
+98	hoopslingo	Name a basketball term, move or piece of hoops lingo
+99	ballsport	Name a sport or game played with a ball
+99	leobrad	Name a movie starring Leonardo DiCaprio or Brad Pitt
+100	vacity	Name a city or town in Virginia
+100	xmaschar	Name a character from a Christmas movie or TV special
+101	kidsbook	Name a picture book for young kids
+101	honeymoon	Name a classic honeymoon or dream-vacation destination
+101	major	Name a college major or a degree people earn
+102	perfume	Name a perfume, cologne or body spray
+103	greys	Name a character from Grey's Anatomy
+103	footballlingo	Name a play, formation or piece of football lingo (anything except a position or a penalty)
+104	partygame	Name a party game or drinking game for adults
+104	bookseries	Name a famous book series (for kids, teens or adults)
+104	mascot	Name a brand mascot or advertising character
+104	artwork	Name a famous painting or sculpture (the name of the work)
+104	ferrellcarrey	Name a movie starring Will Ferrell or Jim Carrey
+105	cardgame	Name a card game
+105	currency	Name a currency (the money used in some country)
+105	cruisedenzel	Name a movie starring Tom Cruise or Denzel Washington
+105	tvcouple	Name a famous TV couple
+106	castle	Name a famous castle or palace (real or fictional)
+106	fictcat	Name a famous fictional cat (lions, tigers and other big cats count)
+107	subject	Name a school subject
+108	chris	Name a famous person or character named Chris or Christopher
+108	toolbrand	Name a brand of tools or home appliances
+109	mario	Name a character from the Super Mario games
+109	newspaper	Name a newspaper (real or fictional)
+109	fictionaldoc	Name a fictional doctor (anyone called Dr. or Doc counts)
+112	schoolnovel	Name a novel or play that gets assigned in school (no Shakespeare)
+112	collect	Name something people collect
+113	sponge	Name a character from SpongeBob SquarePants
+113	pantrybrand	Name a brand of canned, boxed, bagged or jarred food you keep in the pantry
+114	thanksgiving	Name a Thanksgiving food
+114	scotus	Name a US Supreme Court justice (past or present)
+114	dinnerside	Name a side dish you'd order with dinner at a steakhouse or a restaurant
+116	babygear	Name something you buy or need for a new baby (gear and supplies, not food)
+116	museum	Name a famous museum (anywhere in the world)
+116	autobrand	Name an auto parts store, tire, motor oil or car-care brand
+117	themepark	Name a theme park or amusement park
+118	vegas	Name a Las Vegas hotel or casino (past or present)
+118	beach	Name something you see, bring or do at the beach
+118	junkdrawer	Name something you'd find in a junk drawer
+120	agency	Name a US federal agency, department or military branch
+120	landform	Name a landform (a natural feature like a valley)
+120	homestore	Name a furniture, mattress or home goods store or brand
+120	phoneapp	Name an app on your phone that is NOT social media
+120	hpstuff	Name a spell, class, house, shop, creature or place from Harry Potter (anything except a character)
+120	mjbeyonce	Name a song by Michael Jackson or by Beyonce (solo or with their groups)
+121	bagel	Name a kind of bagel or something you put on one
+122	dwelling	Name a kind of home or place people live in
+122	chore	Name a household chore
+123	dance	Name a dance or dance style
+123	ship	Name a famous ship, boat or submarine (real or fictional)
+124	wrestlemove	Name a wrestling move or submission hold (pro wrestling counts)
+125	font	Name a font
+125	fictfamily	Name a famous fictional family (TV, movies or books - type the family name)
+126	appliance	Name a kitchen appliance
+126	penalty	Name a penalty, foul or violation in any sport
+127	moneyslang	Name a slang word for money
+127	kitchenbrand	Name a kitchen or cookware brand (appliances, pots and pans, containers, grills)
+127	tvjudge	Name a judge on a TV talent, cooking, business or court show
+129	bay	Name a bay, gulf, strait, sound or harbor
+130	doctor	Name a kind of doctor or other health care specialist
+130	hobby	Name a hobby
+131	famousjohn	Name a famous person or character named John, Jon, Johnny or Jonathan
+133	schoolsupply	Name a school supply
+134	stadium	Name a famous stadium, arena, ballpark or racetrack
+134	prison	Name a famous prison or jail (real or fictional)
+135	gem	Name a gemstone
+136	office	Name a character from The Office (US)
+136	seas	Name an ocean or a sea
+137	got	Name a character from Game of Thrones
+137	gum	Name a brand of gum or mints
+138	disneyride	Name a ride or attraction at a Disney park
+139	catbreed	Name a breed or type of cat
+140	yoga	Name a yoga pose or a common stretch
+141	superpower	Name a superpower
+141	emotion	Name an emotion or feeling
+142	language	Name a language
+142	weather	Name a type of weather
+144	batvillain	Name a Batman villain
+144	texas	Name a city or town in Texas
+144	sportsmascot	Name a sports team mascot by name (pro or college)
+145	gymex	Name an exercise you would do at the gym (strength or bodyweight)
+146	pasta	Name a type of pasta
+147	cleaning	Name a brand of cleaning or laundry product
+147	cookout	Name a food you'd find at a backyard cookout or barbecue
+148	hairstyle	Name a hairstyle or haircut
+148	baking	Name an ingredient you bake with
+149	streaming	Name a streaming service
+150	fictdog	Name a famous dog from a movie, TV show, cartoon or book
+151	pokemon	Name one of the original 151 Pokemon
+152	toy90	Name a toy or gadget that was big in the 1990s
+152	seinfeld	Name a character from Seinfeld
+152	potato	Name a potato dish or a way potatoes are served
+152	beachtown	Name a beach town on the US East Coast (Maine to the Florida Keys)
+154	villain	Name a Disney or Pixar villain
+155	royal	Name a member of the British royal family (past or present)
+156	friends	Name a character from Friends
+156	proglang	Name a programming language
+156	townbiz	Name a business or public place found in almost any American town
+156	transport	Name a way to get from place to place (a vehicle or other mode of transportation)
+156	wingflavor	Name a chicken wing flavor, sauce or rub
+157	spice	Name an herb or spice
+157	desert	Name a desert
+158	travelbrand	Name a cruise line, travel website or luggage brand
+159	furniture	Name a piece of furniture
+159	talkhost	Name a TV talk show host (daytime or late night)
+159	milbase	Name a US military base or fort (old names count)
+160	tvchannel	Name a TV channel or network
+160	dcsight	Name a landmark, monument or museum in or right around Washington, DC
+161	wedding	Name something you see or do at a wedding
+162	nyc	Name a borough or neighborhood in New York City
+162	warmovie	Name a war movie
+163	lake	Name a famous lake
+163	golfterm	Name a golf term (a shot, a score, a club or part of the course)
+163	robot	Name a famous fictional robot, android or talking computer
+164	veg	Name a vegetable
+164	color	Name a color
+164	sleuth	Name a fictional detective, spy or cop (TV, movies, books or cartoons)
+164	fairytale	Name a fairy tale, fable, nursery story or folk tale
+165	dog	Name a dog breed
+165	nickname	Name a college sports team nickname (what the teams are called, not the school)
+168	snl	Name a Saturday Night Live cast member (past or present)
+168	coffeebrand	Name a brand of coffee or a coffee shop chain
+169	italy	Name a city or town in Italy
+169	bridge	Name a famous bridge, tunnel, dam or canal
+170	hotel	Name a hotel chain or hotel brand
+171	airport	Name a major airport (the name, city or code)
+173	zoo	Name an animal you'd see at a zoo
+173	street	Name a famous street or road (real or fictional)
+174	shoe	Name a kind of shoe or boot
+177	billionaire	Name a famous billionaire (real people, living or dead)
+177	bank	Name a bank, credit card company or payment app
+177	lunchbox	Name a lunchbox snack or snack cake (the stuff kids trade at school)
+178	insurance	Name an insurance company
+179	chinese	Name a dish from a Chinese takeout menu
+179	beefcut	Name a cut of beef or steak
+184	nummovie	Name a movie with a number in its title (sequel numbers like "Part 2" do not count)
+185	gas	Name a gas station or convenience store chain
+188	nick	Name a Nickelodeon show from the 1990s or 2000s
+189	hp	Name a character from Harry Potter
+190	clothing	Name a clothing brand
+191	otc	Name an over-the-counter medicine or drugstore remedy brand
+193	drinkbrand	Name an energy drink, sports drink or bottled water brand
+194	simpsons	Name a character from The Simpsons
+195	river	Name a river
+195	fictplace	Name a fictional place (a town, land, school or planet from a movie, show, book or game)
+195	burgertop	Name something people put on a burger
+196	cookie	Name a kind of cookie
+196	boardgame	Name a board game
+198	cheese	Name a type of cheese
+198	tool	Name something you'd find in a toolbox
+198	sportevent	Name a major sporting event or championship (any sport, any country)
+199	cereal	Name a breakfast cereal
+200	swchar	Name a Star Wars character
+200	appetizer	Name an appetizer or bar snack
+200	seasian	Name a Thai, Korean or Vietnamese dish or drink (pad thai territory)
+201	sandwich	Name a kind of sandwich
+202	mall	Name a store or stand you would find in a shopping mall
+202	holidaytreat	Name a Christmas or winter-holiday food, treat or drink
+203	phobia	Name a phobia or a very common fear (the thing or the fancy name)
+204	indian	Name something on the menu at an Indian restaurant
+205	coffee	Name a coffee drink
+206	dc	Name a DC Comics hero
+207	southpark	Name a character from South Park
+207	gamechar	Name a video game character (anyone except the Super Mario crew and Pokémon)
+208	fruit	Name a fruit
+209	condiment	Name a condiment or sauce
+210	insect	Name an insect
+210	horror	Name a famous horror movie villain or monster
+210	beatles	Name a song by the Beatles
+210	florida	Name a city or town in Florida
+212	comicstrip	Name a newspaper comic strip
+213	greek	Name a Greek god or goddess (Titans count)
+213	california	Name a city or town in California
+216	car	Name a car brand
+216	swiftsong	Name a Taylor Swift song
+217	pastry	Name a kind of doughnut or breakfast pastry
+218	pie	Name a kind of pie (sweet or savory)
+220	breakfast	Name a breakfast food
+220	rideship	Name a car rental, ride or delivery company
+220	tea	Name a kind of tea or a brand of tea
+222	hat	Name a kind of hat or headwear
+222	outlaw	Name a famous pirate, outlaw, gangster or mobster (real or fictional)
+222	mononym	Name a famous person known by just one name (stage names and first-name-only fame both count)
+223	icecream	Name an ice cream flavor
+223	bread	Name a kind of bread
+224	director	Name a famous movie director
+225	delimeat	Name a kind of sausage, deli meat or cured meat
+225	mideast	Name a Mediterranean or Middle Eastern food (hummus-and-kebab territory, not Italian)
+227	southern	Name a Southern or soul food dish
+227	cookiebrand	Name a brand of cookies or crackers
+228	italian	Name an Italian dish (more than just a pasta shape)
+228	petbrand	Name a brand of pet food, pet supplies or a pet store
+228	founders	Name a Founding Father or another famous figure from the American Revolution
+228	superheromovie	Name a superhero movie
+235	sushi	Name something on the menu at a sushi or Japanese restaurant
+236	soapbrand	Name a brand of soap, shampoo or deodorant
+236	hboshow	Name an HBO show (HBO or Max originals count)
+237	utensil	Name a kitchen utensil or hand tool (nothing you plug in)
+237	tvhost	Name a game show or reality show host
+238	dino	Name a dinosaur (famous prehistoric reptiles count)
+240	soup	Name a kind of soup
+242	island	Name an island
+245	mexfood	Name a Mexican food
+245	xmassong	Name a Christmas song or carol
+247	candy	Name a candy or candy bar
+250	sneaker	Name a sportswear or athletic shoe brand
+250	popgroup	Name a boy band or girl group (any era)
+251	marvelvillain	Name a Marvel villain (comics, movies or shows)
+255	airline	Name an airline
+256	soda	Name a soda
+256	skiresort	Name a ski resort
+258	wine	Name a type of wine (a grape or a style)
+261	pizzatop	Name a pizza topping
+261	videogame	Name a video game or video game series
+261	clothingitem	Name an item of clothing
+263	marvel	Name a Marvel hero (movies and comics both count)
+265	beer	Name a brand of beer
+266	carpart	Name a part of a car
+267	chips	Name a brand of chips or crunchy snacks
+271	magazine	Name a magazine
+272	sitdown	Name a sit-down chain restaurant (the kind with a server)
+272	seafood	Name a kind of seafood or a seafood dish on a menu
+278	composer	Name a famous composer
+282	tree	Name a kind of tree
+283	golfer	Name a famous golfer (men or women, any era)
+283	cake	Name a kind of cake
+283	french	Name a French food or drink
+283	icecreambrand	Name a brand of ice cream or frozen treat, or an ice cream shop chain
+287	cndisney	Name a Disney Channel or Cartoon Network show
+288	author	Name a famous author or poet
+289	electronics	Name an electronics or computer brand
+290	scientist	Name a famous scientist or inventor
+290	kingqueen	Name a king, queen, emperor, pharaoh or other monarch from history (any country, any era)
+291	natwonder	Name a famous waterfall, volcano, cave or canyon (rock formations count)
+292	bigstore	Name a department store, big-box store or warehouse club
+293	toddlertv	Name a TV show for toddlers and preschoolers
+295	xmasmovie	Name a Christmas movie
+295	flower	Name a flower
+296	grocery	Name a grocery store chain
+298	oscaractor	Name an actor or actress who has won an Oscar for acting
+298	toybrand	Name a toy brand or a classic toy line
+298	model	Name a famous model or supermodel
+299	reptile	Name a reptile or amphibian
+300	tvchef	Name a celebrity chef or TV cook
+302	duo	Name a famous pair (two people, characters or things that go together - type both)
+308	carmodel	Name a car model (the model, not the brand)
+311	painter	Name a famous painter
+313	racer	Name a NASCAR, IndyCar or Formula 1 driver (past or present)
+314	cocktail	Name a cocktail
+316	mtn	Name a famous mountain or mountain range
+316	adultcartoon	Name an animated TV show made for grown-ups or teens (not a little-kid show)
+320	luxury	Name a luxury or designer brand
+324	sidekick	Name a sidekick from a Disney or Pixar animated movie (not the hero, the princess or the main villain)
+327	fastfood	Name a fast food chain
+327	sea	Name an animal that lives in the ocean
+330	hsmovie	Name a movie set in high school
+332	western	Name a Western (movie or TV show)
+332	bibleperson	Name a person from the Bible
+343	fighter	Name a famous boxer or MMA fighter
+345	liquor	Name a brand of liquor (whiskey, vodka, rum, tequila, gin and the rest)
+353	disneysong	Name a song from a Disney or Pixar movie
+361	dessert	Name a dessert
+364	qb	Name an NFL quarterback (past or present)
+368	anchor	Name a TV news anchor, reporter or journalist (real or fictional)
+371	rnbsinger	Name an R&B, soul or Motown singer or group
+373	spacemovie	Name a movie about outer space or aliens
+388	sportsmovie	Name a sports movie
+390	makeup	Name a makeup, skincare or grooming brand
+397	wrestler	Name a pro wrestler (WWE, WCW or AEW)
+404	animated	Name an animated movie that is NOT from Disney or Pixar
+406	broadway	Name a Broadway musical
+408	romcom	Name a romantic comedy
+409	mythical	Name a mythical creature
+439	comedy	Name a comedy movie from the 2000s or 2010s (rom-coms and cartoons don't count)
+442	gameshow	Name a TV game show
+443	bird	Name a bird
+451	explorer	Name a famous real-life explorer or astronaut
+457	worldleader	Name a world leader, past or present, who was not American
+462	netflix	Name a Netflix original series or movie
+475	onehit	Name a one-hit wonder (type the song or the act)
+475	worldlandmark	Name a famous landmark or tourist attraction outside the United States
+537	reality	Name a reality TV show
+540	guitarist	Name a famous guitarist or drummer
+548	actionmovie	Name an action movie (car chases, shootouts, explosions)
+552	podcast	Name a podcast
+572	popstar	Name a solo pop star (not a rapper, a band or a country act)
+580	nhlplayer	Name an NHL player (past or present)
+585	womenathlete	Name a famous female athlete (any sport, any era)
+587	nbaplayer	Name an NBA player (past or present)
+588	countrysinger	Name a country music artist
+593	franchise	Name a movie franchise (a series with at least two films)
+594	tennis	Name a famous tennis player
+596	scarymovie	Name a horror or scary movie
+607	announcer	Name a sports announcer, analyst or TV sports host
+612	truestory	Name a movie based on a true story
+621	childstar	Name a famous child star (someone who was famous as a kid)
+628	coach	Name a famous coach or manager (any sport, real people)
+633	eightiesmovie	Name a movie that came out in the 1980s
+666	sitcom	Name a TV sitcom (any era, cartoons count)
+682	influencer	Name a famous YouTuber, streamer or social media star
+703	karaoke	Name a song people belt out at karaoke or on a wedding dance floor
+715	comedian	Name a famous comedian
+743	famouscanadian	Name a famous Canadian
+762	olympian	Name a famous Olympic athlete (Summer or Winter Games)
+780	tvdrama	Name a TV drama (not a sitcom or a reality show)
+796	rapper	Name a rapper
+806	soccer	Name a famous soccer player (men or women, any era)
+819	rockband	Name a rock band
+825	nflplayer	Name a famous NFL player who is NOT a quarterback (any era)
+915	mlbplayer	Name a famous baseball player (any era)
+934	ninetiesmovie	Name a movie that came out in the 1990s

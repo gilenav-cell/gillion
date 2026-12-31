@@ -1,0 +1,1526 @@
+{
+"question": "Name a reptile or an amphibian",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Snake",
+"value": 65282,
+"source": "Snake"
+},
+{
+"answer": "Frog",
+"value": 46245,
+"source": "Frog"
+},
+{
+"answer": "Turtle",
+"value": 39175,
+"source": "Turtle"
+},
+{
+"answer": "Crocodile",
+"value": 45325,
+"source": "Crocodile"
+},
+{
+"answer": "Komodo dragon",
+"value": 90518,
+"source": "Komodo_dragon"
+},
+{
+"answer": "Pterodactyl",
+"value": 39619,
+"source": "Pterosaur"
+},
+{
+"answer": "Alligator",
+"value": 33814,
+"source": "Alligator"
+},
+{
+"answer": "Lizard",
+"value": 25997,
+"source": "Lizard"
+},
+{
+"answer": "Anaconda",
+"value": 33833,
+"source": "Anaconda"
+},
+{
+"answer": "Chameleon",
+"value": 29184,
+"source": "Chameleon"
+},
+{
+"answer": "Salamander",
+"value": 31099,
+"source": "Salamander"
+},
+{
+"answer": "Monitor lizard",
+"value": 38412,
+"source": "Monitor_lizard"
+},
+{
+"answer": "Rattlesnake",
+"value": 26202,
+"source": "Rattlesnake"
+},
+{
+"answer": "Gecko",
+"value": 25289,
+"source": "Gecko"
+},
+{
+"answer": "Cottonmouth",
+"value": 34734,
+"source": "Agkistrodon_piscivorus"
+},
+{
+"answer": "Gila monster",
+"value": 31638,
+"source": "Gila_monster"
+},
+{
+"answer": "Tortoise",
+"value": 24809,
+"source": "Tortoise"
+},
+{
+"answer": "Black mamba",
+"value": 34113,
+"source": "Black_mamba"
+},
+{
+"answer": "Garter snake",
+"value": 27046,
+"source": "Garter_snake"
+},
+{
+"answer": "Iguana",
+"value": 16737,
+"source": "Iguana"
+},
+{
+"answer": "Adder",
+"value": 30109,
+"source": "Adder"
+},
+{
+"answer": "Viper",
+"value": 19351,
+"source": "Viper"
+},
+{
+"answer": "Newt",
+"value": 17496,
+"source": "Newt"
+},
+{
+"answer": "Reticulated python",
+"value": 25941,
+"source": "Reticulated_python"
+},
+{
+"answer": "Sea turtle",
+"value": 17961,
+"source": "Sea_turtle"
+},
+{
+"answer": "Boa constrictor",
+"value": 16847,
+"source": "Boa_constrictor"
+},
+{
+"answer": "Corn snake",
+"value": 21029,
+"source": "Corn_snake"
+},
+{
+"answer": "Burmese python",
+"value": 24831,
+"source": "Burmese_python"
+},
+{
+"answer": "Saltwater crocodile",
+"value": 56201,
+"source": "Saltwater_crocodile"
+},
+{
+"answer": "Ball python",
+"value": 19748,
+"source": "Ball_python"
+},
+{
+"answer": "Toad",
+"value": 12159,
+"source": "Toad"
+},
+{
+"answer": "Cobra",
+"value": 12620,
+"source": "Cobra"
+},
+{
+"answer": "Tuatara",
+"value": 32232,
+"source": "Tuatara"
+},
+{
+"answer": "Bearded dragon",
+"value": 13859,
+"source": "Pogona"
+},
+{
+"answer": "Coral snake",
+"value": 16091,
+"source": "Coral_snake"
+},
+{
+"answer": "Boomslang",
+"value": 18697,
+"source": "Boomslang"
+},
+{
+"answer": "Gharial",
+"value": 28265,
+"source": "Gharial"
+},
+{
+"answer": "Basilisk",
+"value": 23807,
+"source": "Basilisk"
+},
+{
+"answer": "Nile crocodile",
+"value": 30234,
+"source": "Nile_crocodile"
+},
+{
+"answer": "Rat snake",
+"value": 12888,
+"source": "Rat_snake"
+},
+{
+"answer": "Skink",
+"value": 18334,
+"source": "Skink"
+},
+{
+"answer": "King snake",
+"value": 12460,
+"source": "Kingsnake"
+},
+{
+"answer": "Caiman",
+"value": 23977,
+"source": "Caiman"
+},
+{
+"answer": "Slow worm",
+"value": 19329,
+"source": "Common_slow_worm"
+},
+{
+"answer": "Axolotl",
+"value": 120387,
+"source": "Axolotl"
+},
+{
+"answer": "Milk snake",
+"value": 9816,
+"source": "Milk_snake"
+},
+{
+"answer": "Timber rattlesnake",
+"value": 18962,
+"source": "Timber_rattlesnake"
+},
+{
+"answer": "Leatherback",
+"value": 19851,
+"source": "Leatherback_sea_turtle"
+},
+{
+"answer": "Sea snake",
+"value": 12053,
+"source": "Sea_snake"
+},
+{
+"answer": "Python",
+"value": 6657,
+"source": "Python"
+},
+{
+"answer": "Tiger snake",
+"value": 12529,
+"source": "Tiger_snake"
+},
+{
+"answer": "Poison dart frog",
+"value": 24627,
+"source": "Poison_dart_frog"
+},
+{
+"answer": "Hognose snake",
+"value": 8715,
+"source": "Hognose"
+},
+{
+"answer": "Green sea turtle",
+"value": 16967,
+"source": "Green_sea_turtle"
+},
+{
+"answer": "Galapagos tortoise",
+"value": 17198,
+"source": "Galápagos_tortoise"
+},
+{
+"answer": "Asp",
+"value": 8720,
+"source": "Asp_(snake)"
+},
+{
+"answer": "Tokay gecko",
+"value": 12584,
+"source": "Tokay_gecko"
+},
+{
+"answer": "Bull snake",
+"value": 7696,
+"source": "Bullsnake"
+},
+{
+"answer": "Red-eared slider",
+"value": 15088,
+"source": "Red-eared_slider"
+},
+{
+"answer": "Krait",
+"value": 8818,
+"source": "Bungarus"
+},
+{
+"answer": "Chinese alligator",
+"value": 13574,
+"source": "Chinese_alligator"
+},
+{
+"answer": "Taipan",
+"value": 7868,
+"source": "Taipan"
+},
+{
+"answer": "Leopard gecko",
+"value": 11393,
+"source": "Leopard_gecko"
+},
+{
+"answer": "Cane toad",
+"value": 20512,
+"source": "Cane_toad"
+},
+{
+"answer": "Tree frog",
+"value": 5461,
+"source": "Tree_frog"
+},
+{
+"answer": "Alligator snapping turtle",
+"value": 16182,
+"source": "Alligator_snapping_turtle"
+},
+{
+"answer": "Frilled lizard",
+"value": 9331,
+"source": "Frilled_lizard"
+},
+{
+"answer": "Horned lizard",
+"value": 9089,
+"source": "Horned_lizard"
+},
+{
+"answer": "Marine iguana",
+"value": 8599,
+"source": "Marine_iguana"
+},
+{
+"answer": "Thorny devil",
+"value": 7809,
+"source": "Thorny_devil"
+},
+{
+"answer": "Hawksbill",
+"value": 10862,
+"source": "Hawksbill_sea_turtle"
+},
+{
+"answer": "Crested gecko",
+"value": 8049,
+"source": "Crested_gecko"
+},
+{
+"answer": "Terrapin",
+"value": 8935,
+"source": "Terrapin"
+},
+{
+"answer": "Sulcata",
+"value": 9722,
+"source": "African_spurred_tortoise"
+},
+{
+"answer": "Sidewinder",
+"value": 5223,
+"source": "Crotalus_cerastes"
+},
+{
+"answer": "Box turtle",
+"value": 4487,
+"source": "Box_turtle"
+},
+{
+"answer": "Tegu",
+"value": 6145,
+"source": "Tegu"
+},
+{
+"answer": "Painted turtle",
+"value": 7828,
+"source": "Painted_turtle"
+},
+{
+"answer": "Russell's viper",
+"value": 25366,
+"source": "Russell's_viper"
+},
+{
+"answer": "Caecilian",
+"value": 14109,
+"source": "Caecilian"
+},
+{
+"answer": "Snapping turtle",
+"value": 3703,
+"source": "Chelydridae"
+},
+{
+"answer": "Hellbender",
+"value": 12163,
+"source": "Hellbender"
+},
+{
+"answer": "Softshell turtle",
+"value": 6323,
+"source": "Trionychidae"
+},
+{
+"answer": "Indian cobra",
+"value": 18821,
+"source": "Indian_cobra"
+},
+{
+"answer": "Tadpole",
+"value": 10388,
+"source": "Tadpole"
+},
+{
+"answer": "Gopher tortoise",
+"value": 5862,
+"source": "Gopher_tortoise"
+},
+{
+"answer": "Desert tortoise",
+"value": 5422,
+"source": "Desert_tortoise"
+},
+{
+"answer": "American toad",
+"value": 6691,
+"source": "American_toad"
+},
+{
+"answer": "Goliath frog",
+"value": 5930,
+"source": "Goliath_frog"
+},
+{
+"answer": "Eastern diamondback",
+"value": 13708,
+"source": "Eastern_diamondback_rattlesnake"
+},
+{
+"answer": "Tiger salamander",
+"value": 6664,
+"source": "Tiger_salamander"
+},
+{
+"answer": "Siren",
+"value": 7374,
+"source": "Siren_(2016_film)"
+},
+{
+"answer": "Wood frog",
+"value": 5526,
+"source": "Wood_frog"
+},
+{
+"answer": "Anole",
+"value": 3662,
+"source": "Anolidae"
+},
+{
+"answer": "Copperhead",
+"value": 2036,
+"source": "Copperhead"
+},
+{
+"answer": "Pit viper",
+"value": 17390,
+"source": "Pit_viper"
+},
+{
+"answer": "Eastern newt",
+"value": 6140,
+"source": "Eastern_newt"
+},
+{
+"answer": "American alligator",
+"value": 30613,
+"source": "American_alligator"
+},
+{
+"answer": "Surinam toad",
+"value": 5569,
+"source": "Common_Surinam_toad"
+},
+{
+"answer": "Coachwhip",
+"value": 2944,
+"source": "Masticophis_flagellum"
+},
+{
+"answer": "Bullfrog",
+"value": 1667,
+"source": "Bullfrog"
+},
+{
+"answer": "Glass frog",
+"value": 5335,
+"source": "Glass_frog"
+},
+{
+"answer": "Crocodile monitor",
+"value": 4920,
+"source": "Varanus_salvadorii"
+},
+{
+"answer": "Chuckwalla",
+"value": 3249,
+"source": "Chuckwalla"
+},
+{
+"answer": "Fire salamander",
+"value": 5771,
+"source": "Fire_salamander"
+},
+{
+"answer": "Gaboon viper",
+"value": 15320,
+"source": "Gaboon_viper"
+},
+{
+"answer": "Western diamondback",
+"value": 9696,
+"source": "Western_diamondback_rattlesnake"
+},
+{
+"answer": "Giant salamander",
+"value": 5766,
+"source": "Giant_salamander"
+},
+{
+"answer": "Flying dragon",
+"value": 5910,
+"source": "Draco_(lizard)"
+},
+{
+"answer": "Nile monitor",
+"value": 5931,
+"source": "Nile_monitor"
+},
+{
+"answer": "Spring peeper",
+"value": 4747,
+"source": "Spring_peeper"
+},
+{
+"answer": "Russian tortoise",
+"value": 4049,
+"source": "Central_Asian_tortoise"
+},
+{
+"answer": "Saw-scaled viper",
+"value": 8153,
+"source": "Echis"
+},
+{
+"answer": "Water monitor",
+"value": 18047,
+"source": "Asian_water_monitor"
+},
+{
+"answer": "American crocodile",
+"value": 24454,
+"source": "American_crocodile"
+},
+{
+"answer": "Egyptian cobra",
+"value": 6232,
+"source": "Egyptian_cobra"
+},
+{
+"answer": "Mudpuppy",
+"value": 4853,
+"source": "Necturus"
+},
+{
+"answer": "Pacman frog",
+"value": 4084,
+"source": "Ceratophrys"
+},
+{
+"answer": "Ringneck snake",
+"value": 13057,
+"source": "Ring-necked_snake"
+},
+{
+"answer": "Spotted salamander",
+"value": 4610,
+"source": "Spotted_salamander"
+},
+{
+"answer": "Uromastyx",
+"value": 5058,
+"source": "Uromastyx"
+},
+{
+"answer": "African clawed frog",
+"value": 3840,
+"source": "African_clawed_frog"
+},
+{
+"answer": "Mugger crocodile",
+"value": 14407,
+"source": "Mugger_crocodile"
+},
+{
+"answer": "Rinkhals",
+"value": 5349,
+"source": "Rinkhals"
+},
+{
+"answer": "Spitting cobra",
+"value": 5117,
+"source": "Spitting_cobra"
+},
+{
+"answer": "Indigo snake",
+"value": 1467,
+"source": "Drymarchon"
+},
+{
+"answer": "Jackson's chameleon",
+"value": 3958,
+"source": "Jackson's_chameleon"
+},
+{
+"answer": "Hermann's tortoise",
+"value": 6098,
+"source": "Hermann's_tortoise"
+},
+{
+"answer": "Panther chameleon",
+"value": 3940,
+"source": "Panther_chameleon"
+},
+{
+"answer": "Glass lizard",
+"value": 1610,
+"source": "Anguinae"
+},
+{
+"answer": "Pickerel frog",
+"value": 2556,
+"source": "Pickerel_frog"
+},
+{
+"answer": "Carpet python",
+"value": 4491,
+"source": "Morelia_spilota"
+},
+{
+"answer": "Day gecko",
+"value": 1500,
+"source": "Phelsuma"
+},
+{
+"answer": "Black caiman",
+"value": 12134,
+"source": "Black_caiman"
+},
+{
+"answer": "Olive ridley",
+"value": 5405,
+"source": "Olive_ridley_sea_turtle"
+},
+{
+"answer": "Water snake",
+"value": 1184,
+"source": "Water_snake"
+},
+{
+"answer": "Veiled chameleon",
+"value": 3646,
+"source": "Veiled_chameleon"
+},
+{
+"answer": "Wood turtle",
+"value": 2027,
+"source": "Wood_turtle"
+},
+{
+"answer": "Leopard frog",
+"value": 2005,
+"source": "Leopard_frog"
+},
+{
+"answer": "Flying snake",
+"value": 4707,
+"source": "Chrysopelea"
+},
+{
+"answer": "Mojave rattlesnake",
+"value": 4142,
+"source": "Crotalus_scutulatus"
+},
+{
+"answer": "Yellow-bellied sea snake",
+"value": 13224,
+"source": "Yellow-bellied_sea_snake"
+},
+{
+"answer": "Fer-de-lance",
+"value": 850,
+"source": "Fer-de-Lance"
+},
+{
+"answer": "Rubber boa",
+"value": 3483,
+"source": "Rubber_boa"
+},
+{
+"answer": "Kemp's ridley",
+"value": 4677,
+"source": "Kemp's_ridley_sea_turtle"
+},
+{
+"answer": "Diamondback",
+"value": 571,
+"source": "Diamondback"
+},
+{
+"answer": "Red-footed tortoise",
+"value": 4786,
+"source": "Red-footed_tortoise"
+},
+{
+"answer": "Spectacled caiman",
+"value": 6858,
+"source": "Spectacled_caiman"
+},
+{
+"answer": "Emerald tree boa",
+"value": 2691,
+"source": "Emerald_tree_boa"
+},
+{
+"answer": "Bushmaster",
+"value": 521,
+"source": "Bushmaster"
+},
+{
+"answer": "False gharial",
+"value": 7742,
+"source": "False_gharial"
+},
+{
+"answer": "Sea krait",
+"value": 9662,
+"source": "Sea_krait"
+},
+{
+"answer": "Rainbow boa",
+"value": 2567,
+"source": "Rainbow_boa"
+},
+{
+"answer": "Olm",
+"value": 17459,
+"source": "Olm"
+},
+{
+"answer": "Woma",
+"value": null,
+"source": null
+},
+{
+"answer": "Green tree python",
+"value": 4231,
+"source": "Green_tree_python"
+},
+{
+"answer": "Perentie",
+"value": 5441,
+"source": "Perentie"
+},
+{
+"answer": "Prairie rattlesnake",
+"value": 3498,
+"source": "Crotalus_viridis"
+},
+{
+"answer": "Brown snake",
+"value": 423,
+"source": "Brown_snake"
+},
+{
+"answer": "Aldabra tortoise",
+"value": 9416,
+"source": "Aldabra_giant_tortoise"
+},
+{
+"answer": "Greek tortoise",
+"value": 4006,
+"source": "Greek_tortoise"
+},
+{
+"answer": "Snake-necked turtle",
+"value": 1221,
+"source": "Chelidae"
+},
+{
+"answer": "Racer",
+"value": 401,
+"source": "Racer_(magazine)"
+},
+{
+"answer": "Amphiuma",
+"value": 1723,
+"source": "Amphiuma"
+},
+{
+"answer": "Grass snake",
+"value": 14225,
+"source": "Grass_snake"
+},
+{
+"answer": "Alligator lizard",
+"value": 1230,
+"source": "Alligator_lizard"
+},
+{
+"answer": "Fire-bellied toad",
+"value": 1476,
+"source": "Fire-bellied_toad"
+},
+{
+"answer": "Savannah monitor",
+"value": 1922,
+"source": "Savannah_monitor"
+},
+{
+"answer": "Brown anole",
+"value": 5952,
+"source": "Brown_anole"
+},
+{
+"answer": "Map turtle",
+"value": 1021,
+"source": "Graptemys"
+},
+{
+"answer": "Eyelash viper",
+"value": 2406,
+"source": "Bothriechis_schlegelii"
+},
+{
+"answer": "Star tortoise",
+"value": 3660,
+"source": "Indian_star_tortoise"
+},
+{
+"answer": "Pygmy rattlesnake",
+"value": 2471,
+"source": "Sistrurus_miliarius"
+},
+{
+"answer": "Orinoco crocodile",
+"value": 5772,
+"source": "Orinoco_crocodile"
+},
+{
+"answer": "Freshwater crocodile",
+"value": 5558,
+"source": "Freshwater_crocodile"
+},
+{
+"answer": "Blanding's turtle",
+"value": 3072,
+"source": "Blanding's_turtle"
+},
+{
+"answer": "Black-headed python",
+"value": 2031,
+"source": "Black-headed_python"
+},
+{
+"answer": "Queen snake",
+"value": 1777,
+"source": "Queen_snake"
+},
+{
+"answer": "Mud turtle",
+"value": 943,
+"source": "Kinosternon"
+},
+{
+"answer": "Common lizard",
+"value": 5302,
+"source": "Viviparous_lizard"
+},
+{
+"answer": "Children's python",
+"value": 1990,
+"source": "Children's_python"
+},
+{
+"answer": "Cuban crocodile",
+"value": 5395,
+"source": "Cuban_crocodile"
+},
+{
+"answer": "Leopard tortoise",
+"value": 2875,
+"source": "Leopard_tortoise"
+},
+{
+"answer": "Worm lizard",
+"value": 3892,
+"source": "Amphisbaenia"
+},
+{
+"answer": "DeKay's brown snake",
+"value": 9017,
+"source": "DeKay's_brown_snake"
+},
+{
+"answer": "Sand boa",
+"value": 1722,
+"source": "Erycinae"
+},
+{
+"answer": "Flatback",
+"value": 2440,
+"source": "Flatback_sea_turtle"
+},
+{
+"answer": "Pig-nosed turtle",
+"value": 3216,
+"source": "Pig-nosed_turtle"
+},
+{
+"answer": "Lace monitor",
+"value": 4050,
+"source": "Lace_monitor"
+},
+{
+"answer": "Dwarf caiman",
+"value": 5039,
+"source": "Cuvier's_dwarf_caiman"
+},
+{
+"answer": "Musk turtle",
+"value": 667,
+"source": "Kinosternidae"
+},
+{
+"answer": "Blood python",
+"value": 1616,
+"source": "Python_brongersmai"
+},
+{
+"answer": "Tomato frog",
+"value": 939,
+"source": "Tomato_frog"
+},
+{
+"answer": "Blind snake",
+"value": 2028,
+"source": "Scolecophidia"
+},
+{
+"answer": "Green snake",
+"value": 86,
+"source": "Green_snake"
+},
+{
+"answer": "Ribbon snake",
+"value": 77,
+"source": "Ribbon_snake"
+},
+{
+"answer": "Mud snake",
+"value": 1380,
+"source": "Mud_snake"
+},
+{
+"answer": "Philippine Crocodile",
+"value": 4880,
+"source": "Philippine_crocodile"
+},
+{
+"answer": "Bengal Monitor",
+"value": 5419,
+"source": "Bengal_monitor"
+},
+{
+"answer": "Radiated tortoise",
+"value": 2252,
+"source": "Radiated_tortoise"
+},
+{
+"answer": "Shingleback",
+"value": 3869,
+"source": "Tiliqua_rugosa"
+},
+{
+"answer": "Mexican beaded lizard",
+"value": 3662,
+"source": "Mexican_beaded_lizard"
+},
+{
+"answer": "Blue iguana",
+"value": 2303,
+"source": "Blue_iguana"
+},
+{
+"answer": "House gecko",
+"value": 2637,
+"source": "Hemidactylus"
+},
+{
+"answer": "Rhinoceros iguana",
+"value": 2071,
+"source": "Rhinoceros_iguana"
+},
+{
+"answer": "Desert iguana",
+"value": 2247,
+"source": "Desert_iguana"
+},
+{
+"answer": "Red-eyed tree frog",
+"value": 461,
+"source": "Red-eyed_tree_frog"
+},
+{
+"answer": "Matamata",
+"value": 1950,
+"source": "Matamata"
+},
+{
+"answer": "Loggerhead",
+"value": 146,
+"source": "Loggerhead"
+},
+{
+"answer": "Green basilisk",
+"value": 3973,
+"source": "Plumed_basilisk"
+},
+{
+"answer": "Green frog",
+"value": 245,
+"source": "Green_frog"
+},
+{
+"answer": "Fence lizard",
+"value": 3000,
+"source": "Eastern_fence_lizard"
+},
+{
+"answer": "Flying gecko",
+"value": null,
+"source": null
+},
+{
+"answer": "Banded gecko",
+"value": null,
+"source": null
+},
+{
+"answer": "Spotted turtle",
+"value": 1538,
+"source": "Spotted_turtle"
+},
+{
+"answer": "Dwarf crocodile",
+"value": 3698,
+"source": "Dwarf_crocodile"
+},
+{
+"answer": "Sand lizard",
+"value": 2833,
+"source": "Sand_lizard"
+},
+{
+"answer": "File snake",
+"value": 1366,
+"source": "Acrochordus"
+},
+{
+"answer": "Collared lizard",
+"value": 2200,
+"source": "Common_collared_lizard"
+},
+{
+"answer": "Rosy boa",
+"value": 582,
+"source": "Lichanura"
+},
+{
+"answer": "Armadillo lizard",
+"value": 3458,
+"source": "Armadillo_girdled_lizard"
+},
+{
+"answer": "Aesculapian snake",
+"value": 5095,
+"source": "Aesculapian_snake"
+},
+{
+"answer": "Sailfin lizard",
+"value": 1596,
+"source": "Hydrosaurus"
+},
+{
+"answer": "Gargoyle gecko",
+"value": 1711,
+"source": "Gargoyle_gecko"
+},
+{
+"answer": "Ackie",
+"value": 1730,
+"source": "Spiny-tailed_monitor"
+},
+{
+"answer": "Thread snake",
+"value": 950,
+"source": "Leptotyphlopidae"
+},
+{
+"answer": "Green mamba",
+"value": 278,
+"source": "Green_mamba"
+},
+{
+"answer": "Big-headed Turtle",
+"value": 1264,
+"source": "Big-headed_turtle"
+},
+{
+"answer": "Green lizard",
+"value": 1806,
+"source": "European_green_lizard"
+},
+{
+"answer": "Vine snake",
+"value": 738,
+"source": "Vine_snake"
+},
+{
+"answer": "Spadefoot",
+"value": 46,
+"source": "Spadefoot"
+},
+{
+"answer": "Smooth snake",
+"value": 4291,
+"source": "Smooth_snake"
+},
+{
+"answer": "Pancake tortoise",
+"value": 1019,
+"source": "Pancake_tortoise"
+},
+{
+"answer": "Caiman Lizard",
+"value": 1286,
+"source": "Dracaena_(lizard)"
+},
+{
+"answer": "Gray rat snake",
+"value": 3931,
+"source": "Central_ratsnake"
+},
+{
+"answer": "Water dragon",
+"value": 166,
+"source": "Water_dragon"
+},
+{
+"answer": "Horned viper",
+"value": 444,
+"source": "Horned_viper"
+},
+{
+"answer": "Rock python",
+"value": 234,
+"source": "Rock_python"
+},
+{
+"answer": "Spiny-tailed iguana",
+"value": 1136,
+"source": "Ctenosaura"
+},
+{
+"answer": "Pine snake",
+"value": 151,
+"source": "Pine_snake"
+},
+{
+"answer": "Jewelled lizard",
+"value": 1570,
+"source": "Ocellated_lizard"
+},
+{
+"answer": "Wolf snake",
+"value": 2523,
+"source": "Lycodon_capucinus"
+},
+{
+"answer": "Chicken turtle",
+"value": 695,
+"source": "Chicken_turtle"
+},
+{
+"answer": "Broad-headed skink",
+"value": 1374,
+"source": "Plestiodon_laticeps"
+},
+{
+"answer": "Rainbow snake",
+"value": 62,
+"source": "Rainbow_snake"
+},
+{
+"answer": "Side-blotched lizard",
+"value": 774,
+"source": "Side-blotched_lizard"
+},
+{
+"answer": "Curly-tailed Lizard",
+"value": 1441,
+"source": "Curly-tailed_lizard"
+},
+{
+"answer": "Leaf-tailed gecko",
+"value": 782,
+"source": "Uroplatus"
+},
+{
+"answer": "Dice snake",
+"value": 2786,
+"source": "Dice_snake"
+},
+{
+"answer": "Texas rat snake",
+"value": 2264,
+"source": "Texas_rat_snake"
+},
+{
+"answer": "Cooter",
+"value": 190,
+"source": "Cooter"
+},
+{
+"answer": "Sunbeam snake",
+"value": 1529,
+"source": "Xenopeltis"
+},
+{
+"answer": "Bog turtle",
+"value": 1409,
+"source": "Bog_turtle"
+},
+{
+"answer": "Egg-eating snake",
+"value": 91,
+"source": "Egg-eating_snake"
+},
+{
+"answer": "Knight anole",
+"value": 1218,
+"source": "Knight_anole"
+},
+{
+"answer": "Montpellier snake",
+"value": 2261,
+"source": "Malpolon_monspessulanus"
+},
+{
+"answer": "Red-bellied snake",
+"value": 1782,
+"source": "Storeria_occipitomaculata"
+},
+{
+"answer": "Cat snake",
+"value": 1399,
+"source": "Boiga"
+},
+{
+"answer": "Pygmy chameleon",
+"value": 398,
+"source": "Rhampholeon"
+},
+{
+"answer": "Sungazer",
+"value": 1221,
+"source": "Giant_girdled_lizard"
+},
+{
+"answer": "Whiptail",
+"value": 200,
+"source": "Whiptail"
+},
+{
+"answer": "Agama",
+"value": 239,
+"source": "Agama"
+},
+{
+"answer": "Death adder",
+"value": 179,
+"source": "Death_adder"
+},
+{
+"answer": "Fire skink",
+"value": 511,
+"source": "Fire_skink"
+},
+{
+"answer": "Fat-tailed gecko",
+"value": 275,
+"source": "Fat-tailed_gecko"
+},
+{
+"answer": "Japanese rat snake",
+"value": 1745,
+"source": "Japanese_rat_snake"
+},
+{
+"answer": "Tentacled snake",
+"value": 1011,
+"source": "Tentacled_snake"
+},
+{
+"answer": "Beauty snake",
+"value": 1506,
+"source": "Beauty_rat_snake"
+},
+{
+"answer": "Night lizard",
+"value": 778,
+"source": "Night_lizard"
+},
+{
+"answer": "Wall lizard",
+"value": 289,
+"source": "Common_wall_lizard"
+},
+{
+"answer": "Zebra-tailed lizard",
+"value": 730,
+"source": "Zebra-tailed_lizard"
+},
+{
+"answer": "Scarlet snake",
+"value": 1198,
+"source": "Cemophora_coccinea"
+},
+{
+"answer": "Ground snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Kukri Snake",
+"value": 901,
+"source": "Oligodon"
+},
+{
+"answer": "Chorus frog",
+"value": 1150,
+"source": "Chorus_frog"
+},
+{
+"answer": "Plated lizard",
+"value": 612,
+"source": "Gerrhosauridae"
+},
+{
+"answer": "Ladder snake",
+"value": 1416,
+"source": "Ladder_snake"
+},
+{
+"answer": "Patch-nosed snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Sandfish",
+"value": 116,
+"source": "Sandfish"
+},
+{
+"answer": "Horseshoe whip snake",
+"value": 1362,
+"source": "Horseshoe_whip_snake"
+},
+{
+"answer": "Leaf-nosed snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Hook-nosed snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Shovel-nosed snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Fringe-toed lizard",
+"value": 337,
+"source": "Fringe-toed_lizard"
+},
+{
+"answer": "Long-nosed snake",
+"value": 809,
+"source": "Long-nosed_snake"
+},
+{
+"answer": "Whip snake",
+"value": 1184,
+"source": "Masticophis"
+},
+{
+"answer": "Black rat snake",
+"value": 939,
+"source": "Black_rat_snake"
+},
+{
+"answer": "Five-lined skink",
+"value": 167,
+"source": "Five-lined_skink"
+},
+{
+"answer": "Fox snake",
+"value": 873,
+"source": "Fox_snake"
+},
+{
+"answer": "Yellow rat snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Lyre snake",
+"value": 546,
+"source": "Trimorphodon"
+},
+{
+"answer": "Leopard lizard",
+"value": 194,
+"source": "Gambelia_(lizard)"
+},
+{
+"answer": "Glossy snake",
+"value": 594,
+"source": "Glossy_snake"
+},
+{
+"answer": "Cat-eyed snake",
+"value": 408,
+"source": "Leptodeira"
+},
+{
+"answer": "Sharp-tailed snake",
+"value": 687,
+"source": "Sharp-tailed_snake"
+},
+{
+"answer": "Leopard snake",
+"value": 997,
+"source": "European_ratsnake"
+},
+{
+"answer": "Earless lizard",
+"value": 101,
+"source": "Earless_lizard"
+},
+{
+"answer": "Keelback",
+"value": 187,
+"source": "Keelback"
+},
+{
+"answer": "Earth snake",
+"value": 202,
+"source": "Earth_Snake"
+},
+{
+"answer": "Mangrove snake",
+"value": 97,
+"source": "Mangrove_snake"
+},
+{
+"answer": "Crowned snake",
+"value": 174,
+"source": "Crowned_snake"
+},
+{
+"answer": "Trans-Pecos rat snake",
+"value": 303,
+"source": "Trans-Pecos_rat_snake"
+},
+{
+"answer": "Night snake",
+"value": 139,
+"source": "Night_snake"
+},
+{
+"answer": "Pipe snake",
+"value": 33,
+"source": "Pipe_snake"
+}
+]
+}

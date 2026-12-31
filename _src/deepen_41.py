@@ -1,0 +1,48 @@
+def S(t):
+    return [x.strip() for x in t.replace('\n', ' ').split(';') if x.strip()]
+
+SPEC = {
+ 'comedy': [('Pootie Tang', S("""Meet the Parents; Meet the Fockers; Little Fockers; Scary Movie; Scary Movie 2; Scary Movie 3; Scary Movie 4; Road Trip; Dude, Where's My Car?|dude wheres my car; Big Momma's House|big mommas house; Nutty Professor II: The Klumps|the klumps;
+    Me, Myself & Irene|me myself and irene; Shallow Hal; Stuck on You; Best in Show; A Mighty Wind|mighty wind; O Brother, Where Art Thou?|o brother where art thou; Bedazzled; The Whole Nine Yards|whole nine yards; Miss Congeniality;
+    Keeping the Faith; Snatch; Zoolander; Zoolander 2; Super Troopers; Super Troopers 2; Wet Hot American Summer; Not Another Teen Movie; Rat Race; Saving Silverman; Joe Dirt; The Animal|animal; Tomcats; Freddy Got Fingered; Out Cold;
+    Jay and Silent Bob Strike Back; How High; Van Wilder|national lampoon's van wilder; American Pie 2; American Wedding; American Reunion; Legally Blonde; The Royal Tenenbaums|royal tenenbaums;
+    Austin Powers in Goldmember|goldmember; Mr. Deeds|mr deeds; The Master of Disguise|master of disguise; The Hot Chick|hot chick; Orange County; Sorority Boys; Undercover Brother; Barbershop; Barbershop 2: Back in Business|barbershop 2;
+    Friday After Next; Next Friday; Like Mike; Juwanna Mann; Big Fat Liar; Kung Pow! Enter the Fist|kung pow; The New Guy|new guy; Slackers; Old School; Bruce Almighty; Elf; School of Rock; Bad Santa;
+    Anger Management; Daddy Day Care; Bringing Down the House; Cheaper by the Dozen; Freaky Friday; Head of State; Malibu's Most Wanted|malibus most wanted; National Security; Kangaroo Jack; Dumb and Dumberer: When Harry Met Lloyd|dumb and dumberer;
+    Dickie Roberts: Former Child Star|dickie roberts; Duplex; A Guy Thing; Just Married; Anchorman: The Legend of Ron Burgundy|anchorman; Anchorman 2: The Legend Continues|anchorman 2; Dodgeball: A True Underdog Story|dodgeball;
+    Napoleon Dynamite; Mean Girls; Harold & Kumar Go to White Castle|harold and kumar go to white castle|harold and kumar; Harold & Kumar Escape from Guantanamo Bay|harold and kumar 2; White Chicks; Starsky & Hutch|starsky and hutch;
+    Along Came Polly; EuroTrip|eurotrip; Shaun of the Dead; Team America: World Police|team america; Soul Plane; Without a Paddle; Envy; The Girl Next Door|girl next door; The Ladykillers|ladykillers;
+    Club Dread; Johnson Family Vacation; My Baby's Daddy; Fat Albert; Christmas with the Kranks; Surviving Christmas; Wedding Crashers; The 40-Year-Old Virgin|40 year old virgin|the 40 year old virgin; The Longest Yard|longest yard;
+    Kicking & Screaming|kicking and screaming; Fun with Dick and Jane; Guess Who; Are We There Yet?|are we there yet; Be Cool; The Ringer|ringer; Waiting...|waiting; Deuce Bigalow: European Gigolo; Bewitched; The Pacifier|pacifier;
+    Yours, Mine & Ours|yours mine and ours; Cheaper by the Dozen 2; Rebound; The Honeymooners|honeymooners; Beauty Shop; King's Ransom; The Man|man; Kiss Kiss Bang Bang; Thank You for Smoking; Talladega Nights: The Ballad of Ricky Bobby|talladega nights;
+    Borat; Nacho Libre; Click; You, Me and Dupree|you me and dupree; Little Miss Sunshine; Clerks II|clerks 2; Idiocracy; Beerfest; Accepted; Grandma's Boy|grandmas boy; Jackass: The Movie|jackass; Jackass Number Two|jackass 2;
+    Jackass 3D; Jackass Forever; Bad Grandpa|jackass presents: bad grandpa; Date Movie; Epic Movie; Meet the Spartans; Disaster Movie; Superhero Movie; Vampires Suck; Dance Flick; Little Man; The Benchwarmers|benchwarmers;
+    School for Scoundrels; Employee of the Month; Let's Go to Prison|lets go to prison; Tenacious D in The Pick of Destiny|tenacious d; The Pink Panther|pink panther; Big Momma's House 2; Madea's Family Reunion|madeas family reunion;
+    Diary of a Mad Black Woman; Why Did I Get Married?|why did i get married; Madea Goes to Jail; Boo! A Madea Halloween|boo a madea halloween; Superbad; Knocked Up; Hot Fuzz; Juno; Blades of Glory; Wild Hogs; Norbit; I Now Pronounce You Chuck & Larry|chuck and larry;
+    Evan Almighty; The Heartbreak Kid|heartbreak kid; Balls of Fury; Hot Rod; Reno 911!: Miami|reno 911 miami; Walk Hard: The Dewey Cox Story|walk hard; Mr. Bean's Holiday|mr beans holiday; Death at a Funeral; Are We Done Yet?|are we done yet;
+    Daddy Day Camp; License to Wed; Good Luck Chuck; The Comebacks|comebacks; Who's Your Caddy?|whos your caddy; Step Brothers; Tropic Thunder; Pineapple Express; Forgetting Sarah Marshall; Role Models; Zack and Miri Make a Porno|zack and miri;
+    Get Smart; You Don't Mess with the Zohan|you dont mess with the zohan|zohan; The Love Guru|love guru; Semi-Pro|semi pro; Drillbit Taylor; Baby Mama; Yes Man; Four Christmases; The House Bunny|house bunny; Sex Drive; College; Meet Dave;
+    Be Kind Rewind; In Bruges; Burn After Reading; Hamlet 2; Strange Wilderness; First Sunday; Welcome Home Roscoe Jenkins; Soul Men; The Hangover|hangover; The Hangover Part II|hangover 2; The Hangover Part III|hangover 3;
+    Zombieland; I Love You, Man|i love you man; Paul Blart: Mall Cop|paul blart mall cop|paul blart; Paul Blart: Mall Cop 2; Observe and Report; Funny People; Year One; Land of the Lost; The Invention of Lying|invention of lying;
+    Couples Retreat; Old Dogs; The Goods: Live Hard, Sell Hard|the goods; Extract; Bruno|brüno; Fired Up!|fired up; Miss March; Black Dynamite; Adventureland; Away We Go; World's Greatest Dad|worlds greatest dad;
+    Hot Tub Time Machine; Hot Tub Time Machine 2; Get Him to the Greek; The Other Guys|other guys; Grown Ups; Grown Ups 2; Due Date; Dinner for Schmucks; Date Night; Cop Out; MacGruber|macgruber; Easy A; Kick-Ass|kick ass;
+    Lottery Ticket; Our Family Wedding; Why Did I Get Married Too?; Four Lions; Tucker & Dale vs. Evil|tucker and dale vs evil; Cyrus; Bridesmaids; Horrible Bosses;
+    Horrible Bosses 2; 21 Jump Street; 22 Jump Street; Bad Teacher; The Change-Up|change up; 30 Minutes or Less; Your Highness; Paul; Hall Pass; Cedar Rapids; Our Idiot Brother; Jack and Jill; Zookeeper; The Dilemma|dilemma;
+    Tower Heist; A Very Harold & Kumar 3D Christmas|a very harold and kumar christmas; 50/50; The Sitter|sitter; Big Mommas: Like Father, Like Son; Madea's Big Happy Family; Jumping the Broom; Ted; Ted 2; The Dictator|dictator;
+    The Campaign|campaign; That's My Boy|thats my boy; Project X; The Watch|watch; Wanderlust; This Is 40; Pitch Perfect; Pitch Perfect 2; Pitch Perfect 3; The Three Stooges|three stooges; Casa de Mi Padre;
+    21 and Over|21 & over; Parental Guidance; Here Comes the Boom; The Guilt Trip|guilt trip; Seven Psychopaths; Moonrise Kingdom; This Is the End; We're the Millers|were the millers; The Heat|heat; The World's End|worlds end;
+    Identity Thief; The Internship|internship; Delivery Man; Movie 43; A Haunted House|haunted house; A Haunted House 2; Scary Movie 5; Ride Along; Ride Along 2; Grudge Match;
+    Last Vegas; The Incredible Burt Wonderstone|incredible burt wonderstone; Bad Words; Neighbors; Neighbors 2: Sorority Rising|neighbors 2; Let's Be Cops|lets be cops; Tammy; Sex Tape; Dumb and Dumber To; Top Five; The Interview|interview;
+    The Grand Budapest Hotel|grand budapest hotel; A Million Ways to Die in the West|million ways to die in the west; The Wedding Ringer|wedding ringer; Get Hard;
+    Spy; Trainwreck; Vacation; Sisters; Daddy's Home|daddys home; Daddy's Home 2; The Night Before|night before; Hot Pursuit; Unfinished Business; Entourage; Pixels; The Ridiculous 6|ridiculous 6; Dope; Keanu;
+    Central Intelligence; Ghostbusters 2016|ghostbusters: answer the call; Bad Moms; A Bad Moms Christmas|bad moms christmas; Dirty Grandpa; Sausage Party; Popstar: Never Stop Never Stopping|popstar; The Nice Guys|nice guys; Mike and Dave Need Wedding Dates;
+    Office Christmas Party; Why Him?|why him; Masterminds; The Boss|boss; Barbershop: The Next Cut; The Do-Over|the do over; Grimsby|the brothers grimsby; War Dogs; Hail, Caesar!|hail caesar;
+    Girls Trip; Baywatch; Rough Night; The House|house; Snatched; Fist Fight; CHiPs|chips; The Disaster Artist|disaster artist; Jumanji: Welcome to the Jungle|jumanji welcome to the jungle; Logan Lucky; Game Night; Blockers;
+    Tag; Life of the Party; Night School; The Spy Who Dumped Me|spy who dumped me; Uncle Drew; The Happytime Murders|happytime murders; Holmes & Watson|holmes and watson; Instant Family;
+    Sorry to Bother You; Booksmart; Good Boys; Stuber; The Hustle|hustle; Little; What Men Want; Jojo Rabbit; Knives Out; Dolemite Is My Name; Jumanji: The Next Level|jumanji the next level;
+    Between Two Ferns: the Movie|between two ferns; Zombieland: Double Tap|zombieland 2; Jay and Silent Bob Reboot; Tyler Perry's A Madea Family Funeral|a madea family funeral; Walk of Shame; The to Do List|the to-do list; They Came Together; The Little Hours|little hours; In a World...|in a world; What We Do in the Shadows; Hunt for the Wilderpeople; The Death of Stalin|death of stalin; In the Loop; The Trip|trip;
+    Alan Partridge: Alpha Papa|alpha papa; The Inbetweeners Movie|inbetweeners movie; Johnny English; Johnny English Reborn; Johnny English Strikes Again; Run Fatboy Run;
+    Kinky Boots; Calendar Girls; About a Boy; St Trinian's|st. trinian's; Kevin & Perry Go Large|kevin and perry go large; Ali G Indahouse; The Boat That Rocked|pirate radio; Cuban Fury;
+    Kung Fu Hustle; Shaolin Soccer; OSS 117: Cairo, Nest of Spies|oss 117; Welcome to the Sticks; Good Bye, Lenin!|good bye lenin; Toni Erdmann; Instructions Not Included; Nosotros los Nobles;
+    3 Idiots|three idiots; Munna Bhai M.B.B.S.|munna bhai mbbs; PK; Hera Pheri; Extreme Job"""))],
+}

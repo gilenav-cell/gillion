@@ -1,0 +1,1381 @@
+{
+"question": "Name an animal whose name starts with the letter B",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Bird",
+"value": 98798,
+"source": "Bird"
+},
+{
+"answer": "Bear",
+"value": 58375,
+"source": "Bear"
+},
+{
+"answer": "Bat",
+"value": 59988,
+"source": "Bat"
+},
+{
+"answer": "Bunny",
+"value": 68625,
+"source": "Rabbit"
+},
+{
+"answer": "Blue whale",
+"value": 73146,
+"source": "Blue_whale"
+},
+{
+"answer": "Bobcat",
+"value": 56938,
+"source": "Bobcat"
+},
+{
+"answer": "Bald eagle",
+"value": 63314,
+"source": "Bald_eagle"
+},
+{
+"answer": "Beaver",
+"value": 50116,
+"source": "Beaver"
+},
+{
+"answer": "Bee",
+"value": 43198,
+"source": "Bee"
+},
+{
+"answer": "Boar",
+"value": 50812,
+"source": "Wild_boar"
+},
+{
+"answer": "Butterfly",
+"value": 38542,
+"source": "Butterfly"
+},
+{
+"answer": "Bison",
+"value": 37826,
+"source": "Bison"
+},
+{
+"answer": "Badger",
+"value": 38093,
+"source": "Badger"
+},
+{
+"answer": "Belgian Malinois",
+"value": 55396,
+"source": "Belgian_Shepherd"
+},
+{
+"answer": "Brown bear",
+"value": 60987,
+"source": "Brown_bear"
+},
+{
+"answer": "Border collie",
+"value": 42404,
+"source": "Border_Collie"
+},
+{
+"answer": "Brittany",
+"value": 51273,
+"source": "Brittany"
+},
+{
+"answer": "Bernese mountain dog",
+"value": 43624,
+"source": "Bernese_Mountain_Dog"
+},
+{
+"answer": "Beetle",
+"value": 31527,
+"source": "Beetle"
+},
+{
+"answer": "Binturong",
+"value": 64723,
+"source": "Binturong"
+},
+{
+"answer": "Beagle",
+"value": 37462,
+"source": "Beagle"
+},
+{
+"answer": "Blue jay",
+"value": 29290,
+"source": "Blue_jay"
+},
+{
+"answer": "Black widow",
+"value": 48412,
+"source": "Latrodectus"
+},
+{
+"answer": "Baboon",
+"value": 25960,
+"source": "Baboon"
+},
+{
+"answer": "Bengal tiger",
+"value": 40000,
+"source": "Bengal_tiger"
+},
+{
+"answer": "Bulldog",
+"value": 28826,
+"source": "Bulldog"
+},
+{
+"answer": "Barracuda",
+"value": 28288,
+"source": "Barracuda"
+},
+{
+"answer": "Barnacle",
+"value": 41492,
+"source": "Barnacle"
+},
+{
+"answer": "Bengal cat",
+"value": 36358,
+"source": "Bengal_cat"
+},
+{
+"answer": "Bonobo",
+"value": 45555,
+"source": "Bonobo"
+},
+{
+"answer": "Bull terrier",
+"value": 28233,
+"source": "Bull_Terrier"
+},
+{
+"answer": "Black mamba",
+"value": 34113,
+"source": "Black_mamba"
+},
+{
+"answer": "Bichon frise",
+"value": 22588,
+"source": "Bichon_Frisé"
+},
+{
+"answer": "Bull",
+"value": 18289,
+"source": "Bull"
+},
+{
+"answer": "Borzoi",
+"value": 27564,
+"source": "Borzoi"
+},
+{
+"answer": "Basset hound",
+"value": 20972,
+"source": "Basset_Hound"
+},
+{
+"answer": "Bedbug",
+"value": 56812,
+"source": "Bed_bug"
+},
+{
+"answer": "Basenji",
+"value": 21064,
+"source": "Basenji"
+},
+{
+"answer": "Bloodhound",
+"value": 20271,
+"source": "Bloodhound"
+},
+{
+"answer": "Brown recluse",
+"value": 56000,
+"source": "Brown_recluse_spider"
+},
+{
+"answer": "Burro",
+"value": 53200,
+"source": "Donkey"
+},
+{
+"answer": "Boa constrictor",
+"value": 16847,
+"source": "Boa_constrictor"
+},
+{
+"answer": "Boxer",
+"value": 18110,
+"source": "Boxer_(dog_breed)"
+},
+{
+"answer": "Boston terrier",
+"value": 18407,
+"source": "Boston_Terrier"
+},
+{
+"answer": "Bull shark",
+"value": 37298,
+"source": "Bull_shark"
+},
+{
+"answer": "Basking shark",
+"value": 37253,
+"source": "Basking_shark"
+},
+{
+"answer": "Blowfish",
+"value": 20801,
+"source": "Tetraodontidae"
+},
+{
+"answer": "Billy goat",
+"value": 49738,
+"source": "Goat"
+},
+{
+"answer": "Bumblebee",
+"value": 40846,
+"source": "Bumblebee"
+},
+{
+"answer": "Bullmastiff",
+"value": 14135,
+"source": "Bullmastiff"
+},
+{
+"answer": "Basilisk",
+"value": 23807,
+"source": "Basilisk"
+},
+{
+"answer": "Barred owl",
+"value": 21042,
+"source": "Barred_owl"
+},
+{
+"answer": "Bighorn sheep",
+"value": 17125,
+"source": "Bighorn_sheep"
+},
+{
+"answer": "Botfly",
+"value": 22300,
+"source": "Botfly"
+},
+{
+"answer": "Buffalo",
+"value": 9007,
+"source": "Buffalo"
+},
+{
+"answer": "Barn owl",
+"value": 17183,
+"source": "Barn_owl"
+},
+{
+"answer": "Bandicoot",
+"value": 13953,
+"source": "Bandicoot"
+},
+{
+"answer": "Boomslang",
+"value": 18697,
+"source": "Boomslang"
+},
+{
+"answer": "Blue-ringed octopus",
+"value": 46585,
+"source": "Blue-ringed_octopus"
+},
+{
+"answer": "Bluegill",
+"value": 11278,
+"source": "Bluegill"
+},
+{
+"answer": "Booby",
+"value": 12301,
+"source": "Booby"
+},
+{
+"answer": "Bactrian camel",
+"value": 20555,
+"source": "Bactrian_camel"
+},
+{
+"answer": "Brahman",
+"value": 20402,
+"source": "Brahman"
+},
+{
+"answer": "Black panther",
+"value": 46721,
+"source": "Black_panther"
+},
+{
+"answer": "Bowhead whale",
+"value": 22338,
+"source": "Bowhead_whale"
+},
+{
+"answer": "Bearded dragon",
+"value": 13859,
+"source": "Pogona"
+},
+{
+"answer": "Burrowing owl",
+"value": 12546,
+"source": "Burrowing_owl"
+},
+{
+"answer": "Bushbaby",
+"value": 19784,
+"source": "Galago"
+},
+{
+"answer": "Brachiosaurus",
+"value": 21593,
+"source": "Brachiosaurus"
+},
+{
+"answer": "Bluebird",
+"value": 9417,
+"source": "Bluebird"
+},
+{
+"answer": "Box jellyfish",
+"value": 28089,
+"source": "Box_jellyfish"
+},
+{
+"answer": "British Shorthair",
+"value": 29720,
+"source": "British_Shorthair"
+},
+{
+"answer": "Brontosaurus",
+"value": 19162,
+"source": "Brontosaurus"
+},
+{
+"answer": "Bush elephant",
+"value": 30918,
+"source": "African_bush_elephant"
+},
+{
+"answer": "Blue shark",
+"value": 10871,
+"source": "Blue_shark"
+},
+{
+"answer": "Burmese python",
+"value": 24831,
+"source": "Burmese_python"
+},
+{
+"answer": "Bombay cat",
+"value": 21777,
+"source": "Bombay_cat"
+},
+{
+"answer": "Blobfish",
+"value": 7783,
+"source": "Blobfish"
+},
+{
+"answer": "Bottlenose dolphin",
+"value": 15225,
+"source": "Bottlenose_dolphin"
+},
+{
+"answer": "Black fly",
+"value": 11898,
+"source": "Black_fly"
+},
+{
+"answer": "Bonito",
+"value": 10256,
+"source": "Bonito"
+},
+{
+"answer": "Blackbuck",
+"value": 13411,
+"source": "Blackbuck"
+},
+{
+"answer": "Bongo",
+"value": 7536,
+"source": "Bongo_(antelope)"
+},
+{
+"answer": "Bird of paradise",
+"value": 19179,
+"source": "Bird-of-paradise"
+},
+{
+"answer": "Brine shrimp",
+"value": 9708,
+"source": "Brine_shrimp"
+},
+{
+"answer": "Barbary macaque",
+"value": 10595,
+"source": "Barbary_macaque"
+},
+{
+"answer": "Burbot",
+"value": 8594,
+"source": "Burbot"
+},
+{
+"answer": "Black swan",
+"value": 13043,
+"source": "Black_swan"
+},
+{
+"answer": "Barramundi",
+"value": 20564,
+"source": "Barramundi"
+},
+{
+"answer": "Beaked whale",
+"value": 10369,
+"source": "Beaked_whale"
+},
+{
+"answer": "Babirusa",
+"value": 10278,
+"source": "Babirusa"
+},
+{
+"answer": "Black rhino",
+"value": 17508,
+"source": "Black_rhinoceros"
+},
+{
+"answer": "Bream",
+"value": 7704,
+"source": "Bream"
+},
+{
+"answer": "Briard",
+"value": 4128,
+"source": "Briard"
+},
+{
+"answer": "Blacktip shark",
+"value": 6693,
+"source": "Blacktip_shark"
+},
+{
+"answer": "Buzzard",
+"value": 4870,
+"source": "Buzzard"
+},
+{
+"answer": "Baryonyx",
+"value": 9964,
+"source": "Baryonyx"
+},
+{
+"answer": "Ball python",
+"value": 19748,
+"source": "Ball_python"
+},
+{
+"answer": "Bilby",
+"value": 4684,
+"source": "Macrotis"
+},
+{
+"answer": "Burmese cat",
+"value": 12038,
+"source": "Burmese_cat"
+},
+{
+"answer": "Barbary lion",
+"value": 29942,
+"source": "Barbary_lion"
+},
+{
+"answer": "Boll weevil",
+"value": 6633,
+"source": "Boll_weevil"
+},
+{
+"answer": "Banteng",
+"value": 8228,
+"source": "Banteng"
+},
+{
+"answer": "Bush Dog",
+"value": 12140,
+"source": "Bush_dog"
+},
+{
+"answer": "Bass",
+"value": 2140,
+"source": "Bass"
+},
+{
+"answer": "Bittern",
+"value": 4312,
+"source": "Bittern"
+},
+{
+"answer": "Black-footed ferret",
+"value": 11562,
+"source": "Black-footed_ferret"
+},
+{
+"answer": "Barnacle goose",
+"value": 9526,
+"source": "Barnacle_goose"
+},
+{
+"answer": "Black bear",
+"value": 2871,
+"source": "Black_bear"
+},
+{
+"answer": "Bullet ant",
+"value": 18873,
+"source": "Paraponera_clavata"
+},
+{
+"answer": "Banana slug",
+"value": 9820,
+"source": "Banana_slug"
+},
+{
+"answer": "Box turtle",
+"value": 4487,
+"source": "Box_turtle"
+},
+{
+"answer": "Bat-eared fox",
+"value": 10472,
+"source": "Bat-eared_fox"
+},
+{
+"answer": "Betta",
+"value": 4856,
+"source": "Betta"
+},
+{
+"answer": "Blackbird",
+"value": 2275,
+"source": "Blackbird"
+},
+{
+"answer": "Birman",
+"value": 9042,
+"source": "Birman"
+},
+{
+"answer": "Bowerbird",
+"value": 6912,
+"source": "Bowerbird"
+},
+{
+"answer": "Blue tang",
+"value": 8182,
+"source": "Paracanthurus"
+},
+{
+"answer": "Brown trout",
+"value": 10118,
+"source": "Brown_trout"
+},
+{
+"answer": "Brown pelican",
+"value": 7448,
+"source": "Brown_pelican"
+},
+{
+"answer": "Butterflyfish",
+"value": 4237,
+"source": "Butterflyfish"
+},
+{
+"answer": "Bobolink",
+"value": 2803,
+"source": "Bobolink"
+},
+{
+"answer": "Bombardier beetle",
+"value": 12902,
+"source": "Bombardier_beetle"
+},
+{
+"answer": "Barn swallow",
+"value": 15176,
+"source": "Barn_swallow"
+},
+{
+"answer": "Bush pig",
+"value": 4778,
+"source": "Red_river_hog"
+},
+{
+"answer": "Brown rat",
+"value": 19844,
+"source": "Brown_rat"
+},
+{
+"answer": "Bulbul",
+"value": 5637,
+"source": "Bulbul"
+},
+{
+"answer": "Bee-eater",
+"value": 5616,
+"source": "Bee-eater"
+},
+{
+"answer": "Bharal",
+"value": 4737,
+"source": "Bharal"
+},
+{
+"answer": "Bowfin",
+"value": 8831,
+"source": "Bowfin"
+},
+{
+"answer": "Blue-tongued skink",
+"value": 9973,
+"source": "Blue-tongued_skink"
+},
+{
+"answer": "Bush cricket",
+"value": 11986,
+"source": "Tettigoniidae"
+},
+{
+"answer": "Brahma",
+"value": 30139,
+"source": "Brahma"
+},
+{
+"answer": "Brittle star",
+"value": 6596,
+"source": "Brittle_star"
+},
+{
+"answer": "Bluefish",
+"value": 8750,
+"source": "Bluefish"
+},
+{
+"answer": "Bearded seal",
+"value": 4680,
+"source": "Bearded_seal"
+},
+{
+"answer": "Brown hyena",
+"value": 8049,
+"source": "Brown_hyena"
+},
+{
+"answer": "Bufflehead",
+"value": 5169,
+"source": "Bufflehead"
+},
+{
+"answer": "Black vulture",
+"value": 11348,
+"source": "Black_vulture"
+},
+{
+"answer": "Balinese cat",
+"value": 6230,
+"source": "Balinese_cat"
+},
+{
+"answer": "Black rat",
+"value": 16438,
+"source": "Black_rat"
+},
+{
+"answer": "Brook trout",
+"value": 7456,
+"source": "Brook_trout"
+},
+{
+"answer": "Bronco",
+"value": 2975,
+"source": "Bucking_horse"
+},
+{
+"answer": "Brant",
+"value": 4832,
+"source": "Brant_(goose)"
+},
+{
+"answer": "Beluga Sturgeon",
+"value": 18181,
+"source": "Beluga_(sturgeon)"
+},
+{
+"answer": "Bull snake",
+"value": 7696,
+"source": "Bullsnake"
+},
+{
+"answer": "Bullfrog",
+"value": 1667,
+"source": "Bullfrog"
+},
+{
+"answer": "Bluntnose Sixgill Shark",
+"value": 14657,
+"source": "Bluntnose_sixgill_shark"
+},
+{
+"answer": "Brolga",
+"value": 3045,
+"source": "Brolga"
+},
+{
+"answer": "Bornean orangutan",
+"value": 13547,
+"source": "Bornean_orangutan"
+},
+{
+"answer": "Black-capped chickadee",
+"value": 8474,
+"source": "Black-capped_chickadee"
+},
+{
+"answer": "Blesbok",
+"value": 2118,
+"source": "Blesbok"
+},
+{
+"answer": "Blue-and-yellow macaw",
+"value": 9402,
+"source": "Blue-and-yellow_macaw"
+},
+{
+"answer": "Bontebok",
+"value": 2069,
+"source": "Bontebok"
+},
+{
+"answer": "Beluga",
+"value": 631,
+"source": "Beluga"
+},
+{
+"answer": "By-the-wind sailor",
+"value": 13555,
+"source": "Velella"
+},
+{
+"answer": "Bagworm",
+"value": 6696,
+"source": "Bagworm_moth"
+},
+{
+"answer": "Blister beetle",
+"value": 6508,
+"source": "Blister_beetle"
+},
+{
+"answer": "Budgie",
+"value": 658,
+"source": "Budgie"
+},
+{
+"answer": "Baltimore oriole",
+"value": 7062,
+"source": "Baltimore_oriole"
+},
+{
+"answer": "Bobbit worm",
+"value": 11895,
+"source": "Eunice_aphroditois"
+},
+{
+"answer": "Bobwhite",
+"value": 631,
+"source": "Colinus"
+},
+{
+"answer": "Bichir",
+"value": 5024,
+"source": "Bichir"
+},
+{
+"answer": "Bunting",
+"value": 555,
+"source": "Bunting"
+},
+{
+"answer": "Black-tailed jackrabbit",
+"value": 8530,
+"source": "Black-tailed_jackrabbit"
+},
+{
+"answer": "Bee hummingbird",
+"value": 12010,
+"source": "Bee_hummingbird"
+},
+{
+"answer": "Bald-faced hornet",
+"value": 15449,
+"source": "Dolichovespula_maculata"
+},
+{
+"answer": "Bettong",
+"value": 1873,
+"source": "Bettong"
+},
+{
+"answer": "Banded gecko",
+"value": null,
+"source": null
+},
+{
+"answer": "Belted kingfisher",
+"value": 6179,
+"source": "Belted_kingfisher"
+},
+{
+"answer": "Brown bat",
+"value": 5156,
+"source": "Little_brown_bat"
+},
+{
+"answer": "Bustard",
+"value": 6558,
+"source": "Bustard"
+},
+{
+"answer": "Blue wildebeest",
+"value": 7447,
+"source": "Blue_wildebeest"
+},
+{
+"answer": "Bantam",
+"value": 385,
+"source": "Bantam"
+},
+{
+"answer": "Bushmaster",
+"value": 521,
+"source": "Bushmaster"
+},
+{
+"answer": "Bigeye tuna",
+"value": 3208,
+"source": "Bigeye_tuna"
+},
+{
+"answer": "Bristle worm",
+"value": 9552,
+"source": "Polychaete"
+},
+{
+"answer": "Bonefish",
+"value": 2987,
+"source": "Bonefish"
+},
+{
+"answer": "Black caiman",
+"value": 12134,
+"source": "Black_caiman"
+},
+{
+"answer": "Bobtail squid",
+"value": 2044,
+"source": "Bobtail_squid"
+},
+{
+"answer": "Buck",
+"value": 870,
+"source": "Buck"
+},
+{
+"answer": "Black-billed magpie",
+"value": 10242,
+"source": "Black-billed_magpie"
+},
+{
+"answer": "Bluefin tuna",
+"value": 1864,
+"source": "Bluefin_tuna"
+},
+{
+"answer": "Bull trout",
+"value": 2497,
+"source": "Bull_trout"
+},
+{
+"answer": "Bushtit",
+"value": 1545,
+"source": "Aegithalidae"
+},
+{
+"answer": "Blue-and-gold macaw",
+"value": 9402,
+"source": "Blue-and-yellow_macaw"
+},
+{
+"answer": "Barbary sheep",
+"value": 5532,
+"source": "Barbary_sheep"
+},
+{
+"answer": "Bullhead",
+"value": 3136,
+"source": "Brown_bullhead"
+},
+{
+"answer": "Blanding's turtle",
+"value": 3072,
+"source": "Blanding's_turtle"
+},
+{
+"answer": "Bark beetle",
+"value": 3285,
+"source": "Bark_beetle"
+},
+{
+"answer": "Black sea bass",
+"value": 2386,
+"source": "Black_sea_bass"
+},
+{
+"answer": "Brown thrasher",
+"value": 4470,
+"source": "Brown_thrasher"
+},
+{
+"answer": "Black drum",
+"value": 2373,
+"source": "Black_drum"
+},
+{
+"answer": "Bullock",
+"value": 552,
+"source": "Bullock"
+},
+{
+"answer": "Boxelder bug",
+"value": 2004,
+"source": "Boisea"
+},
+{
+"answer": "Black-tailed deer",
+"value": 5063,
+"source": "Black-tailed_deer"
+},
+{
+"answer": "Blowfly",
+"value": 210,
+"source": "Blowfly"
+},
+{
+"answer": "Blue tit",
+"value": 8052,
+"source": "Eurasian_blue_tit"
+},
+{
+"answer": "Blue marlin",
+"value": 1167,
+"source": "Makaira"
+},
+{
+"answer": "Black grouse",
+"value": 4195,
+"source": "Black_grouse"
+},
+{
+"answer": "Bohemian waxwing",
+"value": 3426,
+"source": "Bohemian_waxwing"
+},
+{
+"answer": "Boxfish",
+"value": 2012,
+"source": "Ostraciidae"
+},
+{
+"answer": "Bank swallow",
+"value": 2936,
+"source": "Sand_martin"
+},
+{
+"answer": "Barreleye",
+"value": 9263,
+"source": "Barreleye"
+},
+{
+"answer": "Blue crab",
+"value": 746,
+"source": "Blue_crab"
+},
+{
+"answer": "Black-tailed prairie dog",
+"value": 3861,
+"source": "Black-tailed_prairie_dog"
+},
+{
+"answer": "Backswimmer",
+"value": 2159,
+"source": "Notonectidae"
+},
+{
+"answer": "Bristlenose pleco",
+"value": 2003,
+"source": "Ancistrus"
+},
+{
+"answer": "Bezoar ibex",
+"value": 2986,
+"source": "Bezoar_ibex"
+},
+{
+"answer": "Bonnethead shark",
+"value": 4658,
+"source": "Bonnethead"
+},
+{
+"answer": "Barbet",
+"value": 122,
+"source": "Barbet"
+},
+{
+"answer": "Bog turtle",
+"value": 1409,
+"source": "Bog_turtle"
+},
+{
+"answer": "Bananaquit",
+"value": 2161,
+"source": "Bananaquit"
+},
+{
+"answer": "Brown anole",
+"value": 5952,
+"source": "Brown_anole"
+},
+{
+"answer": "Bank vole",
+"value": 2547,
+"source": "Bank_vole"
+},
+{
+"answer": "Blanket Octopus",
+"value": 3243,
+"source": "Blanket_octopus"
+},
+{
+"answer": "Bee Fly",
+"value": 6184,
+"source": "Bombyliidae"
+},
+{
+"answer": "Bengal Monitor",
+"value": 5419,
+"source": "Bengal_monitor"
+},
+{
+"answer": "Bamboo rat",
+"value": 2778,
+"source": "Bamboo_rat"
+},
+{
+"answer": "Black rat snake",
+"value": 939,
+"source": "Black_rat_snake"
+},
+{
+"answer": "Black racer",
+"value": 892,
+"source": "Coluber_constrictor"
+},
+{
+"answer": "Booklouse",
+"value": 5601,
+"source": "Psocoptera"
+},
+{
+"answer": "Bluebottle jellyfish",
+"value": 3808,
+"source": "Physalia_utriculus"
+},
+{
+"answer": "Bluebottle",
+"value": 1078,
+"source": "Bluebottle"
+},
+{
+"answer": "Bateleur",
+"value": 3834,
+"source": "Bateleur"
+},
+{
+"answer": "Bar-headed goose",
+"value": 4438,
+"source": "Bar-headed_goose"
+},
+{
+"answer": "Bewick's wren",
+"value": 1767,
+"source": "Bewick's_wren"
+},
+{
+"answer": "Bushbuck",
+"value": 376,
+"source": "Bushbuck"
+},
+{
+"answer": "Bourke'S Parakeet",
+"value": 1926,
+"source": "Bourke's_parrot"
+},
+{
+"answer": "Broad-winged hawk",
+"value": 3461,
+"source": "Broad-winged_hawk"
+},
+{
+"answer": "Black stork",
+"value": 3281,
+"source": "Black_stork"
+},
+{
+"answer": "Barb",
+"value": 842,
+"source": "Barb_Audiences"
+},
+{
+"answer": "Blue mussel",
+"value": 2783,
+"source": "Blue_mussel"
+},
+{
+"answer": "Blue monkey",
+"value": 2201,
+"source": "Blue_monkey"
+},
+{
+"answer": "Brown snake",
+"value": 423,
+"source": "Brown_snake"
+},
+{
+"answer": "Bubble snail",
+"value": null,
+"source": null
+},
+{
+"answer": "Bald uakari",
+"value": 2105,
+"source": "Bald_uakari"
+},
+{
+"answer": "Batfish",
+"value": 295,
+"source": "Batfish"
+},
+{
+"answer": "Bushy-tailed woodrat",
+"value": 2018,
+"source": "Bushy-tailed_woodrat"
+},
+{
+"answer": "Beisa oryx",
+"value": 1798,
+"source": "East_African_oryx"
+},
+{
+"answer": "Barrel sponge",
+"value": null,
+"source": null
+},
+{
+"answer": "Brush rabbit",
+"value": 1730,
+"source": "Brush_rabbit"
+},
+{
+"answer": "Bulldog bat",
+"value": 746,
+"source": "Bulldog_bat"
+},
+{
+"answer": "Brocket deer",
+"value": 1289,
+"source": "Brocket_deer"
+},
+{
+"answer": "Bamboo shark",
+"value": 1958,
+"source": "Hemiscylliidae"
+},
+{
+"answer": "Blue heron",
+"value": 559,
+"source": "Blue_heron"
+},
+{
+"answer": "Bay duiker",
+"value": 1019,
+"source": "Bay_duiker"
+},
+{
+"answer": "Blue grouse",
+"value": 637,
+"source": "Dendragapus"
+},
+{
+"answer": "Black ant",
+"value": 106,
+"source": "Black_ant"
+},
+{
+"answer": "Black howler monkey",
+"value": 1325,
+"source": "Black_howler"
+},
+{
+"answer": "Blue iguana",
+"value": 2303,
+"source": "Blue_iguana"
+},
+{
+"answer": "Band-tailed pigeon",
+"value": 2068,
+"source": "Band-tailed_pigeon"
+},
+{
+"answer": "Black-headed python",
+"value": 2031,
+"source": "Black-headed_python"
+},
+{
+"answer": "Blind snake",
+"value": 2028,
+"source": "Scolecophidia"
+},
+{
+"answer": "Brain coral",
+"value": 1371,
+"source": "Brain_coral"
+},
+{
+"answer": "Bamboo lemur",
+"value": 825,
+"source": "Bamboo_lemur"
+},
+{
+"answer": "Bay scallop",
+"value": 1093,
+"source": "Argopecten_irradians"
+},
+{
+"answer": "Bellbird",
+"value": 220,
+"source": "Bellbird"
+},
+{
+"answer": "Black-necked Swan",
+"value": 1854,
+"source": "Black-necked_swan"
+},
+{
+"answer": "Bearded saki",
+"value": 758,
+"source": "Bearded_saki"
+},
+{
+"answer": "Babbler",
+"value": 81,
+"source": "Babbler"
+},
+{
+"answer": "Blood worm",
+"value": 1098,
+"source": "Blood_worm"
+},
+{
+"answer": "Black lemur",
+"value": 704,
+"source": "Black_lemur"
+},
+{
+"answer": "Blood python",
+"value": 1616,
+"source": "Python_brongersmai"
+},
+{
+"answer": "Beach mouse",
+"value": 380,
+"source": "Oldfield_mouse"
+},
+{
+"answer": "Bullfinch",
+"value": 941,
+"source": "Bullfinch"
+},
+{
+"answer": "Broad-headed skink",
+"value": 1374,
+"source": "Plestiodon_laticeps"
+},
+{
+"answer": "Beauty snake",
+"value": 1506,
+"source": "Beauty_rat_snake"
+},
+{
+"answer": "Big-headed Turtle",
+"value": 1264,
+"source": "Big-headed_turtle"
+},
+{
+"answer": "Birdwing",
+"value": 1148,
+"source": "Birdwing"
+},
+{
+"answer": "Buckeye butterfly",
+"value": 985,
+"source": "Buckeye"
+},
+{
+"answer": "Blenny",
+"value": 941,
+"source": "Blennioidei"
+},
+{
+"answer": "Black duck",
+"value": 59,
+"source": "Black_Duck"
+},
+{
+"answer": "Blue morpho",
+"value": 413,
+"source": "Blue_morpho"
+},
+{
+"answer": "Basslet",
+"value": 32,
+"source": "Basslet"
+}
+]
+}

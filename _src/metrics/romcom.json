@@ -1,0 +1,2046 @@
+{
+"question": "Name a romantic comedy",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "10 Things I Hate About You",
+"value": 89415,
+"source": "10_Things_I_Hate_About_You"
+},
+{
+"answer": "Crazy Rich Asians",
+"value": 91660,
+"source": "Crazy_Rich_Asians"
+},
+{
+"answer": "Pretty Woman",
+"value": 68702,
+"source": "Pretty_Woman"
+},
+{
+"answer": "How to Lose a Guy in 10 Days",
+"value": 54089,
+"source": "How_to_Lose_a_Guy_in_10_Days"
+},
+{
+"answer": "Notting Hill",
+"value": 48712,
+"source": "Notting_Hill_(film)"
+},
+{
+"answer": "Crazy, Stupid, Love",
+"value": 79448,
+"source": "Crazy,_Stupid,_Love"
+},
+{
+"answer": "Love Actually",
+"value": 56556,
+"source": "Love_Actually"
+},
+{
+"answer": "When Harry Met Sally",
+"value": 41264,
+"source": "When_Harry_Met_Sally..."
+},
+{
+"answer": "The Proposal",
+"value": 42983,
+"source": "The_Proposal_(2009_film)"
+},
+{
+"answer": "Silver Linings Playbook",
+"value": 63418,
+"source": "Silver_Linings_Playbook"
+},
+{
+"answer": "Clueless",
+"value": 44646,
+"source": "Clueless"
+},
+{
+"answer": "Anyone but You",
+"value": 58775,
+"source": "Anyone_but_You"
+},
+{
+"answer": "27 Dresses",
+"value": 43916,
+"source": "27_Dresses"
+},
+{
+"answer": "You've Got Mail",
+"value": 40731,
+"source": "You've_Got_Mail"
+},
+{
+"answer": "Sleepless in Seattle",
+"value": 39895,
+"source": "Sleepless_in_Seattle"
+},
+{
+"answer": "Sweet Home Alabama",
+"value": 38497,
+"source": "Sweet_Home_Alabama_(film)"
+},
+{
+"answer": "The Princess Bride",
+"value": 104176,
+"source": "The_Princess_Bride"
+},
+{
+"answer": "Jerry Maguire",
+"value": 54023,
+"source": "Jerry_Maguire"
+},
+{
+"answer": "My Best Friend's Wedding",
+"value": 32761,
+"source": "My_Best_Friend's_Wedding"
+},
+{
+"answer": "Knocked Up",
+"value": 38977,
+"source": "Knocked_Up"
+},
+{
+"answer": "Legally Blonde",
+"value": 67856,
+"source": "Legally_Blonde"
+},
+{
+"answer": "There's Something About Mary",
+"value": 34799,
+"source": "There's_Something_About_Mary"
+},
+{
+"answer": "50 First Dates",
+"value": 31815,
+"source": "50_First_Dates"
+},
+{
+"answer": "He's Just Not That Into You",
+"value": 45047,
+"source": "He's_Just_Not_That_into_You_(film)"
+},
+{
+"answer": "The Lost City",
+"value": 36372,
+"source": "The_Lost_City_(2022_film)"
+},
+{
+"answer": "13 Going on 30",
+"value": 45555,
+"source": "13_Going_on_30"
+},
+{
+"answer": "The Notebook",
+"value": 93725,
+"source": "The_Notebook"
+},
+{
+"answer": "Four Weddings and a Funeral",
+"value": 36027,
+"source": "Four_Weddings_and_a_Funeral"
+},
+{
+"answer": "Bridget Jones's Diary",
+"value": 27967,
+"source": "Bridget_Jones's_Diary"
+},
+{
+"answer": "Groundhog Day",
+"value": 46331,
+"source": "Groundhog_Day_(film)"
+},
+{
+"answer": "As Good as It Gets",
+"value": 37791,
+"source": "As_Good_as_It_Gets"
+},
+{
+"answer": "Just Like Heaven",
+"value": 42061,
+"source": "Just_like_Heaven_(2005_film)"
+},
+{
+"answer": "Hitch",
+"value": 28151,
+"source": "Hitch_(film)"
+},
+{
+"answer": "Forgetting Sarah Marshall",
+"value": 31031,
+"source": "Forgetting_Sarah_Marshall"
+},
+{
+"answer": "She's All That",
+"value": 29847,
+"source": "She's_All_That"
+},
+{
+"answer": "While You Were Sleeping",
+"value": 33001,
+"source": "While_You_Were_Sleeping_(film)"
+},
+{
+"answer": "The Princess Diaries",
+"value": 79209,
+"source": "The_Princess_Diaries_(film)"
+},
+{
+"answer": "About Time",
+"value": 59196,
+"source": "About_Time_(2013_film)"
+},
+{
+"answer": "Wedding Crashers",
+"value": 28131,
+"source": "Wedding_Crashers"
+},
+{
+"answer": "The Holiday",
+"value": 26478,
+"source": "The_Holiday"
+},
+{
+"answer": "My Big Fat Greek Wedding",
+"value": 30281,
+"source": "My_Big_Fat_Greek_Wedding"
+},
+{
+"answer": "Roman Holiday",
+"value": 37688,
+"source": "Roman_Holiday"
+},
+{
+"answer": "The Break-Up",
+"value": 32330,
+"source": "The_Break-Up"
+},
+{
+"answer": "What Women Want",
+"value": 33799,
+"source": "What_Women_Want"
+},
+{
+"answer": "Moonstruck",
+"value": 34660,
+"source": "Moonstruck"
+},
+{
+"answer": "Just Go with It",
+"value": 32323,
+"source": "Just_Go_with_It"
+},
+{
+"answer": "Coming to America",
+"value": 35656,
+"source": "Coming_to_America"
+},
+{
+"answer": "The Big Sick",
+"value": 25984,
+"source": "The_Big_Sick"
+},
+{
+"answer": "Pretty in Pink",
+"value": 34379,
+"source": "Pretty_in_Pink"
+},
+{
+"answer": "Bridget Jones: Mad About the Boy",
+"value": 28060,
+"source": "Bridget_Jones:_Mad_About_the_Boy"
+},
+{
+"answer": "It's Complicated",
+"value": 28327,
+"source": "It's_Complicated_(film)"
+},
+{
+"answer": "The Idea of You",
+"value": 98086,
+"source": "The_Idea_of_You"
+},
+{
+"answer": "To All the Boys I've Loved Before",
+"value": 24984,
+"source": "To_All_the_Boys_I've_Loved_Before_(film)"
+},
+{
+"answer": "Runaway Bride",
+"value": 21507,
+"source": "Runaway_Bride_(film)"
+},
+{
+"answer": "Something's Gotta Give",
+"value": 26511,
+"source": "Something's_Gotta_Give_(film)"
+},
+{
+"answer": "Sixteen Candles",
+"value": 30494,
+"source": "Sixteen_Candles"
+},
+{
+"answer": "Serendipity",
+"value": 23672,
+"source": "Serendipity_(film)"
+},
+{
+"answer": "Practical Magic",
+"value": 69571,
+"source": "Practical_Magic"
+},
+{
+"answer": "Easy A",
+"value": 35330,
+"source": "Easy_A"
+},
+{
+"answer": "Two Weeks Notice",
+"value": 20018,
+"source": "Two_Weeks_Notice"
+},
+{
+"answer": "A Cinderella Story",
+"value": 32898,
+"source": "A_Cinderella_Story"
+},
+{
+"answer": "No Hard Feelings",
+"value": 65522,
+"source": "No_Hard_Feelings_(2023_film)"
+},
+{
+"answer": "Trainwreck",
+"value": 21085,
+"source": "Trainwreck_(film)"
+},
+{
+"answer": "Valentine's Day",
+"value": 23475,
+"source": "Valentine's_Day_(2010_film)"
+},
+{
+"answer": "Annie Hall",
+"value": 25783,
+"source": "Annie_Hall"
+},
+{
+"answer": "Say Anything",
+"value": 25537,
+"source": "Say_Anything..."
+},
+{
+"answer": "Palm Springs",
+"value": 29762,
+"source": "Palm_Springs_(2020_film)"
+},
+{
+"answer": "Purple Hearts",
+"value": 41979,
+"source": "Purple_Hearts_(2022_film)"
+},
+{
+"answer": "Meet the Parents",
+"value": 58209,
+"source": "Meet_the_Parents"
+},
+{
+"answer": "Red, White & Royal Blue",
+"value": 40514,
+"source": "Red,_White_&_Royal_Blue_(film)"
+},
+{
+"answer": "Bridesmaids",
+"value": 52093,
+"source": "Bridesmaids_(2011_film)"
+},
+{
+"answer": "Miss Congeniality",
+"value": 29192,
+"source": "Miss_Congeniality_(film)"
+},
+{
+"answer": "The Wedding Singer",
+"value": 21180,
+"source": "The_Wedding_Singer"
+},
+{
+"answer": "She's the Man",
+"value": 27172,
+"source": "She's_the_Man"
+},
+{
+"answer": "Blended",
+"value": 24035,
+"source": "Blended_(film)"
+},
+{
+"answer": "The 40-Year-Old Virgin",
+"value": 42067,
+"source": "The_40-Year-Old_Virgin"
+},
+{
+"answer": "Friends with Benefits",
+"value": 19653,
+"source": "Friends_with_Benefits_(film)"
+},
+{
+"answer": "No Strings Attached",
+"value": 19465,
+"source": "No_Strings_Attached_(film)"
+},
+{
+"answer": "Maid in Manhattan",
+"value": 14903,
+"source": "Maid_in_Manhattan"
+},
+{
+"answer": "The Wedding Planner",
+"value": 13895,
+"source": "The_Wedding_Planner"
+},
+{
+"answer": "Breakfast at Tiffany's",
+"value": 55566,
+"source": "Breakfast_at_Tiffany's_(film)"
+},
+{
+"answer": "Sabrina",
+"value": 27746,
+"source": "Sabrina_(1995_film)"
+},
+{
+"answer": "Ticket to Paradise",
+"value": 15350,
+"source": "Ticket_to_Paradise_(2022_film)"
+},
+{
+"answer": "Set It Up",
+"value": 14970,
+"source": "Set_It_Up"
+},
+{
+"answer": "Never Been Kissed",
+"value": 13995,
+"source": "Never_Been_Kissed"
+},
+{
+"answer": "Along Came Polly",
+"value": 20079,
+"source": "Along_Came_Polly"
+},
+{
+"answer": "Love, Rosie",
+"value": 34745,
+"source": "Love,_Rosie_(film)"
+},
+{
+"answer": "Failure to Launch",
+"value": 16433,
+"source": "Failure_to_Launch"
+},
+{
+"answer": "Overboard",
+"value": 18624,
+"source": "Overboard_(1987_film)"
+},
+{
+"answer": "Leap Year",
+"value": 19480,
+"source": "Leap_Year_(2010_film)"
+},
+{
+"answer": "Some Like It Hot",
+"value": 42300,
+"source": "Some_Like_It_Hot"
+},
+{
+"answer": "Bridget Jones's Baby",
+"value": 14489,
+"source": "Bridget_Jones's_Baby"
+},
+{
+"answer": "John Tucker Must Die",
+"value": 20920,
+"source": "John_Tucker_Must_Die"
+},
+{
+"answer": "Before Sunrise",
+"value": 49942,
+"source": "Before_Sunrise"
+},
+{
+"answer": "Can't Buy Me Love",
+"value": 17179,
+"source": "Can't_Buy_Me_Love_(film)"
+},
+{
+"answer": "Last Holiday",
+"value": 21125,
+"source": "Last_Holiday_(2006_film)"
+},
+{
+"answer": "Hope Floats",
+"value": 22515,
+"source": "Hope_Floats"
+},
+{
+"answer": "Long Shot",
+"value": 19224,
+"source": "Long_Shot_(2019_film)"
+},
+{
+"answer": "Bride Wars",
+"value": 19915,
+"source": "Bride_Wars"
+},
+{
+"answer": "Shallow Hal",
+"value": 30121,
+"source": "Shallow_Hal"
+},
+{
+"answer": "Letters to Juliet",
+"value": 17151,
+"source": "Letters_to_Juliet"
+},
+{
+"answer": "Splash",
+"value": 31493,
+"source": "Splash_(film)"
+},
+{
+"answer": "Made of Honor",
+"value": 16664,
+"source": "Made_of_Honor"
+},
+{
+"answer": "Eternal Sunshine of the Spotless Mind",
+"value": 90664,
+"source": "Eternal_Sunshine_of_the_Spotless_Mind"
+},
+{
+"answer": "Love, Simon",
+"value": 21177,
+"source": "Love,_Simon"
+},
+{
+"answer": "Tootsie",
+"value": 34073,
+"source": "Tootsie"
+},
+{
+"answer": "Fever Pitch",
+"value": 14911,
+"source": "Fever_Pitch_(2005_film)"
+},
+{
+"answer": "Always Be My Maybe",
+"value": 11193,
+"source": "Always_Be_My_Maybe"
+},
+{
+"answer": "Juno",
+"value": 72699,
+"source": "Juno_(film)"
+},
+{
+"answer": "Big",
+"value": 32317,
+"source": "Big_(film)"
+},
+{
+"answer": "Marry Me",
+"value": 15226,
+"source": "Marry_Me_(2022_film)"
+},
+{
+"answer": "The Kissing Booth",
+"value": 19983,
+"source": "The_Kissing_Booth"
+},
+{
+"answer": "Bridget Jones: The Edge of Reason",
+"value": 11101,
+"source": "Bridget_Jones:_The_Edge_of_Reason"
+},
+{
+"answer": "The Ugly Truth",
+"value": 11219,
+"source": "The_Ugly_Truth"
+},
+{
+"answer": "(500) Days of Summer",
+"value": 52343,
+"source": "500_Days_of_Summer"
+},
+{
+"answer": "The Wedding Date",
+"value": 13876,
+"source": "The_Wedding_Date"
+},
+{
+"answer": "Amelie",
+"value": 49241,
+"source": "Amélie"
+},
+{
+"answer": "Scott Pilgrim vs. the World",
+"value": 53339,
+"source": "Scott_Pilgrim_vs._the_World"
+},
+{
+"answer": "Working Girl",
+"value": 23354,
+"source": "Working_Girl"
+},
+{
+"answer": "Think Like a Man",
+"value": 12417,
+"source": "Think_Like_a_Man"
+},
+{
+"answer": "The Best Man",
+"value": 12397,
+"source": "The_Best_Man_(1999_film)"
+},
+{
+"answer": "Fool's Gold",
+"value": 19685,
+"source": "Fool's_Gold_(2008_film)"
+},
+{
+"answer": "Love & Other Drugs",
+"value": 46321,
+"source": "Love_&_Other_Drugs"
+},
+{
+"answer": "Mannequin",
+"value": 21010,
+"source": "Mannequin_(1987_film)"
+},
+{
+"answer": "Before Sunset",
+"value": 25992,
+"source": "Before_Sunset"
+},
+{
+"answer": "The Philadelphia Story",
+"value": 22177,
+"source": "The_Philadelphia_Story_(film)"
+},
+{
+"answer": "The Apartment",
+"value": 23447,
+"source": "The_Apartment"
+},
+{
+"answer": "Ghosts of Girlfriends Past",
+"value": 19392,
+"source": "Ghosts_of_Girlfriends_Past"
+},
+{
+"answer": "Monster-in-Law",
+"value": 13857,
+"source": "Monster-in-Law"
+},
+{
+"answer": "The Sweetest Thing",
+"value": 12753,
+"source": "The_Sweetest_Thing_(film)"
+},
+{
+"answer": "Materialists",
+"value": 81617,
+"source": "Materialists_(film)"
+},
+{
+"answer": "Shakespeare in Love",
+"value": 29390,
+"source": "Shakespeare_in_Love"
+},
+{
+"answer": "Arthur",
+"value": 22269,
+"source": "Arthur_(1981_film)"
+},
+{
+"answer": "Harold and Maude",
+"value": 21505,
+"source": "Harold_and_Maude"
+},
+{
+"answer": "It Happened One Night",
+"value": 20569,
+"source": "It_Happened_One_Night"
+},
+{
+"answer": "Punch-Drunk Love",
+"value": 32091,
+"source": "Punch-Drunk_Love"
+},
+{
+"answer": "What Happens in Vegas",
+"value": 10691,
+"source": "What_Happens_in_Vegas"
+},
+{
+"answer": "Mystic Pizza",
+"value": 23897,
+"source": "Mystic_Pizza"
+},
+{
+"answer": "Life as We Know It",
+"value": 10402,
+"source": "Life_as_We_Know_It_(film)"
+},
+{
+"answer": "Yesterday",
+"value": 37536,
+"source": "Yesterday_(2019_film)"
+},
+{
+"answer": "Sliding Doors",
+"value": 24181,
+"source": "Sliding_Doors"
+},
+{
+"answer": "Kate & Leopold",
+"value": 11679,
+"source": "Kate_&_Leopold"
+},
+{
+"answer": "Some Kind of Wonderful",
+"value": 19456,
+"source": "Some_Kind_of_Wonderful_(film)"
+},
+{
+"answer": "This Means War",
+"value": 12773,
+"source": "This_Means_War_(film)"
+},
+{
+"answer": "Something Borrowed",
+"value": 29756,
+"source": "Something_Borrowed_(film)"
+},
+{
+"answer": "Boomerang",
+"value": 15081,
+"source": "Boomerang_(1992_film)"
+},
+{
+"answer": "Mamma Mia!",
+"value": 80158,
+"source": "Mamma_Mia!_(film)"
+},
+{
+"answer": "Chasing Amy",
+"value": 18905,
+"source": "Chasing_Amy"
+},
+{
+"answer": "High Fidelity",
+"value": 25477,
+"source": "High_Fidelity_(film)"
+},
+{
+"answer": "Reality Bites",
+"value": 18224,
+"source": "Reality_Bites"
+},
+{
+"answer": "Shotgun Wedding",
+"value": 11738,
+"source": "Shotgun_Wedding_(2022_film)"
+},
+{
+"answer": "The Hating Game",
+"value": 12033,
+"source": "The_Hating_Game"
+},
+{
+"answer": "Music and Lyrics",
+"value": 8166,
+"source": "Music_and_Lyrics"
+},
+{
+"answer": "Brown Sugar",
+"value": 7821,
+"source": "Brown_Sugar_(2002_film)"
+},
+{
+"answer": "How to Be Single",
+"value": 27281,
+"source": "How_to_Be_Single"
+},
+{
+"answer": "The Other Woman",
+"value": 26727,
+"source": "The_Other_Woman_(2014_film)"
+},
+{
+"answer": "The Back-up Plan",
+"value": 9676,
+"source": "The_Back-up_Plan"
+},
+{
+"answer": "The American President",
+"value": 18547,
+"source": "The_American_President"
+},
+{
+"answer": "The Half of It",
+"value": 10549,
+"source": "The_Half_of_It"
+},
+{
+"answer": "How Stella Got Her Groove Back",
+"value": 8810,
+"source": "How_Stella_Got_Her_Groove_Back"
+},
+{
+"answer": "About Last Night",
+"value": 13641,
+"source": "About_Last_Night_(1986_film)"
+},
+{
+"answer": "Ever After",
+"value": 18580,
+"source": "Ever_After"
+},
+{
+"answer": "Mamma Mia! Here We Go Again",
+"value": 47670,
+"source": "Mamma_Mia!_Here_We_Go_Again"
+},
+{
+"answer": "Love & Basketball",
+"value": 12778,
+"source": "Love_&_Basketball"
+},
+{
+"answer": "The Life List",
+"value": 31977,
+"source": "The_Life_List"
+},
+{
+"answer": "The Mirror Has Two Faces",
+"value": 9169,
+"source": "The_Mirror_Has_Two_Faces"
+},
+{
+"answer": "She's Out of My League",
+"value": 22279,
+"source": "She's_Out_of_My_League"
+},
+{
+"answer": "My Big Fat Greek Wedding 2",
+"value": 10609,
+"source": "My_Big_Fat_Greek_Wedding_2"
+},
+{
+"answer": "Lars and the Real Girl",
+"value": 60528,
+"source": "Lars_and_the_Real_Girl"
+},
+{
+"answer": "Singles",
+"value": 14409,
+"source": "Singles_(1992_film)"
+},
+{
+"answer": "Zack and Miri Make a Porno",
+"value": 20313,
+"source": "Zack_and_Miri_Make_a_Porno"
+},
+{
+"answer": "Frankie and Johnny",
+"value": 14940,
+"source": "Frankie_&_Johnny_(1991_film)"
+},
+{
+"answer": "Wimbledon",
+"value": 9073,
+"source": "Wimbledon_(film)"
+},
+{
+"answer": "Ghosted",
+"value": 24749,
+"source": "Ghosted_(2023_film)"
+},
+{
+"answer": "Killers",
+"value": 9947,
+"source": "Killers_(2010_film)"
+},
+{
+"answer": "Warm Bodies",
+"value": 21222,
+"source": "Warm_Bodies_(film)"
+},
+{
+"answer": "Isn't It Romantic",
+"value": 7257,
+"source": "Isn't_It_Romantic_(2019_film)"
+},
+{
+"answer": "What a Girl Wants",
+"value": 15399,
+"source": "What_a_Girl_Wants_(film)"
+},
+{
+"answer": "Deliver Us from Eva",
+"value": 7751,
+"source": "Deliver_Us_from_Eva"
+},
+{
+"answer": "My Oxford Year",
+"value": 25796,
+"source": "My_Oxford_Year"
+},
+{
+"answer": "Garden State",
+"value": 17945,
+"source": "Garden_State_(film)"
+},
+{
+"answer": "His Girl Friday",
+"value": 11967,
+"source": "His_Girl_Friday"
+},
+{
+"answer": "Your Place or Mine",
+"value": 8908,
+"source": "Your_Place_or_Mine_(film)"
+},
+{
+"answer": "Fools Rush In",
+"value": 14231,
+"source": "Fools_Rush_In_(1997_film)"
+},
+{
+"answer": "Only You",
+"value": 13286,
+"source": "Only_You_(1994_film)"
+},
+{
+"answer": "Chasing Liberty",
+"value": 7439,
+"source": "Chasing_Liberty"
+},
+{
+"answer": "Better Off Dead",
+"value": 12284,
+"source": "Better_Off_Dead_(1985_film)"
+},
+{
+"answer": "Manhattan",
+"value": 11958,
+"source": "Manhattan_(1979_film)"
+},
+{
+"answer": "Dave",
+"value": 13840,
+"source": "Dave_(film)"
+},
+{
+"answer": "Bringing Up Baby",
+"value": 11128,
+"source": "Bringing_Up_Baby"
+},
+{
+"answer": "French Kiss",
+"value": 7412,
+"source": "French_Kiss_(1995_film)"
+},
+{
+"answer": "Midnight in Paris",
+"value": 32424,
+"source": "Midnight_in_Paris"
+},
+{
+"answer": "Elizabethtown",
+"value": 15400,
+"source": "Elizabethtown_(film)"
+},
+{
+"answer": "Head over Heels",
+"value": 14495,
+"source": "Head_over_Heels_(2001_film)"
+},
+{
+"answer": "Home Again",
+"value": 8649,
+"source": "Home_Again_(2017_film)"
+},
+{
+"answer": "Roxanne",
+"value": 10240,
+"source": "Roxanne_(film)"
+},
+{
+"answer": "The Object of My Affection",
+"value": 7693,
+"source": "The_Object_of_My_Affection"
+},
+{
+"answer": "Fly Me to the Moon",
+"value": 21760,
+"source": "Fly_Me_to_the_Moon_(2024_film)"
+},
+{
+"answer": "Father of the Bride",
+"value": 30329,
+"source": "Father_of_the_Bride_(1991_film)"
+},
+{
+"answer": "Forces of Nature",
+"value": 7574,
+"source": "Forces_of_Nature_(1999_film)"
+},
+{
+"answer": "Two Can Play That Game",
+"value": 6757,
+"source": "Two_Can_Play_That_Game_(film)"
+},
+{
+"answer": "View from the Top",
+"value": 13915,
+"source": "View_from_the_Top"
+},
+{
+"answer": "Confessions of a Shopaholic",
+"value": 15563,
+"source": "Confessions_of_a_Shopaholic_(film)"
+},
+{
+"answer": "Upgraded",
+"value": 20883,
+"source": "Upgraded_(film)"
+},
+{
+"answer": "Last Christmas",
+"value": 18726,
+"source": "Last_Christmas_(film)"
+},
+{
+"answer": "One Fine Day",
+"value": 7054,
+"source": "One_Fine_Day_(1996_film)"
+},
+{
+"answer": "Keeping the Faith",
+"value": 7270,
+"source": "Keeping_the_Faith"
+},
+{
+"answer": "Nine Months",
+"value": 8850,
+"source": "Nine_Months"
+},
+{
+"answer": "Down with Love",
+"value": 6789,
+"source": "Down_with_Love"
+},
+{
+"answer": "Love Jones",
+"value": 6012,
+"source": "Love_Jones_(film)"
+},
+{
+"answer": "Fire Island",
+"value": 8219,
+"source": "Fire_Island_(film)"
+},
+{
+"answer": "Mother's Day",
+"value": 15144,
+"source": "Mother's_Day_(2016_film)"
+},
+{
+"answer": "Intolerable Cruelty",
+"value": 12638,
+"source": "Intolerable_Cruelty"
+},
+{
+"answer": "Someone Like You",
+"value": 7058,
+"source": "Someone_Like_You_(2024_film)"
+},
+{
+"answer": "Definitely, Maybe",
+"value": 14888,
+"source": "Definitely,_Maybe"
+},
+{
+"answer": "Something New",
+"value": 5928,
+"source": "Something_New_(film)"
+},
+{
+"answer": "The Shop Around the Corner",
+"value": 9810,
+"source": "The_Shop_Around_the_Corner"
+},
+{
+"answer": "Doc Hollywood",
+"value": 11136,
+"source": "Doc_Hollywood"
+},
+{
+"answer": "Win a Date with Tad Hamilton",
+"value": 5899,
+"source": "Win_a_Date_with_Tad_Hamilton!"
+},
+{
+"answer": "Just Friends",
+"value": 13604,
+"source": "Just_Friends"
+},
+{
+"answer": "The Prince & Me",
+"value": 5976,
+"source": "The_Prince_&_Me"
+},
+{
+"answer": "Benny & Joon",
+"value": 10662,
+"source": "Benny_&_Joon"
+},
+{
+"answer": "Because I Said So",
+"value": 8395,
+"source": "Because_I_Said_So_(film)"
+},
+{
+"answer": "The Best Man Holiday",
+"value": 8578,
+"source": "The_Best_Man_Holiday"
+},
+{
+"answer": "Just Wright",
+"value": 8769,
+"source": "Just_Wright"
+},
+{
+"answer": "Second Act",
+"value": 6682,
+"source": "Second_Act_(film)"
+},
+{
+"answer": "Raising Helen",
+"value": 10865,
+"source": "Raising_Helen"
+},
+{
+"answer": "You're Cordially Invited",
+"value": 18044,
+"source": "You're_Cordially_Invited"
+},
+{
+"answer": "Catch and Release",
+"value": 27685,
+"source": "Catch_and_Release_(2006_film)"
+},
+{
+"answer": "Laws of Attraction",
+"value": 5244,
+"source": "Laws_of_Attraction"
+},
+{
+"answer": "Just My Luck",
+"value": 11559,
+"source": "Just_My_Luck_(2006_film)"
+},
+{
+"answer": "The Five-Year Engagement",
+"value": 13638,
+"source": "The_Five-Year_Engagement"
+},
+{
+"answer": "Someone Great",
+"value": 6362,
+"source": "Someone_Great_(film)"
+},
+{
+"answer": "The Sure Thing",
+"value": 8810,
+"source": "The_Sure_Thing"
+},
+{
+"answer": "What's Love Got to Do with It?",
+"value": 14570,
+"source": "What's_Love_Got_to_Do_with_It_(1993_film)"
+},
+{
+"answer": "A Family Affair",
+"value": 15032,
+"source": "A_Family_Affair_(2024_film)"
+},
+{
+"answer": "America's Sweethearts",
+"value": 7184,
+"source": "America's_Sweethearts"
+},
+{
+"answer": "Return to Me",
+"value": 10187,
+"source": "Return_to_Me"
+},
+{
+"answer": "Sleeping with Other People",
+"value": 12647,
+"source": "Sleeping_with_Other_People"
+},
+{
+"answer": "New Year's Eve",
+"value": 11584,
+"source": "New_Year's_Eve_(2011_film)"
+},
+{
+"answer": "Love Again",
+"value": 13849,
+"source": "Love_Again_(2023_film)"
+},
+{
+"answer": "Holidate",
+"value": 5532,
+"source": "Holidate"
+},
+{
+"answer": "Drive Me Crazy",
+"value": 9765,
+"source": "Drive_Me_Crazy"
+},
+{
+"answer": "In Her Shoes",
+"value": 21374,
+"source": "In_Her_Shoes_(film)"
+},
+{
+"answer": "Picture Perfect",
+"value": 4497,
+"source": "Picture_Perfect_(1997_film)"
+},
+{
+"answer": "Rye Lane",
+"value": 5292,
+"source": "Rye_Lane"
+},
+{
+"answer": "Under the Tuscan Sun",
+"value": 18134,
+"source": "Under_the_Tuscan_Sun_(film)"
+},
+{
+"answer": "Mickey Blue Eyes",
+"value": 5530,
+"source": "Mickey_Blue_Eyes"
+},
+{
+"answer": "Murder Mystery",
+"value": 16768,
+"source": "Murder_Mystery_(film)"
+},
+{
+"answer": "Love Hard",
+"value": 6368,
+"source": "Love_Hard"
+},
+{
+"answer": "L.A. Story",
+"value": 7667,
+"source": "L.A._Story"
+},
+{
+"answer": "Plus One",
+"value": 4237,
+"source": "Plus_One_(2019_film)"
+},
+{
+"answer": "The Family Stone",
+"value": 19701,
+"source": "The_Family_Stone"
+},
+{
+"answer": "She's the One",
+"value": 8038,
+"source": "She's_the_One_(1996_film)"
+},
+{
+"answer": "Green Card",
+"value": 7381,
+"source": "Green_Card_(film)"
+},
+{
+"answer": "I Feel Pretty",
+"value": 10934,
+"source": "I_Feel_Pretty_(film)"
+},
+{
+"answer": "Nick & Norah's Infinite Playlist",
+"value": 9193,
+"source": "Nick_&_Norah's_Infinite_Playlist"
+},
+{
+"answer": "Think Like a Man Too",
+"value": 5484,
+"source": "Think_Like_a_Man_Too"
+},
+{
+"answer": "One for the Money",
+"value": 4373,
+"source": "One_for_the_Money_(film)"
+},
+{
+"answer": "Spanglish",
+"value": 19668,
+"source": "Spanglish_(film)"
+},
+{
+"answer": "Wild Child",
+"value": 16150,
+"source": "Wild_Child_(film)"
+},
+{
+"answer": "That Awkward Moment",
+"value": 9813,
+"source": "That_Awkward_Moment"
+},
+{
+"answer": "What's Your Number?",
+"value": 9384,
+"source": "What's_Your_Number?"
+},
+{
+"answer": "The Accidental Husband",
+"value": 8792,
+"source": "The_Accidental_Husband"
+},
+{
+"answer": "Ruby Sparks",
+"value": 15559,
+"source": "Ruby_Sparks"
+},
+{
+"answer": "Charade",
+"value": 24565,
+"source": "Charade_(1963_film)"
+},
+{
+"answer": "Get Over It",
+"value": 7551,
+"source": "Get_Over_It_(film)"
+},
+{
+"answer": "How Do You Know",
+"value": 17356,
+"source": "How_Do_You_Know"
+},
+{
+"answer": "Beautiful Disaster",
+"value": 12163,
+"source": "Beautiful_Disaster_(film)"
+},
+{
+"answer": "Must Love Dogs",
+"value": 4443,
+"source": "Must_Love_Dogs"
+},
+{
+"answer": "A Nice Indian Boy",
+"value": 10584,
+"source": "A_Nice_Indian_Boy"
+},
+{
+"answer": "Pillow Talk",
+"value": 4920,
+"source": "Pillow_Talk"
+},
+{
+"answer": "Angus, Thongs and Perfect Snogging",
+"value": 14154,
+"source": "Angus,_Thongs_and_Perfect_Snogging"
+},
+{
+"answer": "Something from Tiffany's",
+"value": 12009,
+"source": "Something_from_Tiffany's"
+},
+{
+"answer": "Sydney White",
+"value": 7218,
+"source": "Sydney_White"
+},
+{
+"answer": "Did You Hear About the Morgans?",
+"value": 3699,
+"source": "Did_You_Hear_About_the_Morgans?"
+},
+{
+"answer": "Irish Wish",
+"value": 9549,
+"source": "Irish_Wish"
+},
+{
+"answer": "What's Up, Doc?",
+"value": 17858,
+"source": "What's_Up,_Doc?_(1972_film)"
+},
+{
+"answer": "Somebody I Used to Know",
+"value": 8836,
+"source": "Somebody_I_Used_to_Know"
+},
+{
+"answer": "'Til There Was You",
+"value": 5618,
+"source": "Till_There_Was_You"
+},
+{
+"answer": "The Truth About Cats & Dogs",
+"value": 4953,
+"source": "The_Truth_About_Cats_&_Dogs"
+},
+{
+"answer": "Mother of the Bride",
+"value": 8965,
+"source": "Mother_of_the_Bride_(2024_film)"
+},
+{
+"answer": "Book Club",
+"value": 8458,
+"source": "Book_Club_(film)"
+},
+{
+"answer": "The Rewrite",
+"value": 3145,
+"source": "The_Rewrite"
+},
+{
+"answer": "Safety Not Guaranteed",
+"value": 13322,
+"source": "Safety_Not_Guaranteed"
+},
+{
+"answer": "Bros",
+"value": 2105,
+"source": "Bros_(2022_film)"
+},
+{
+"answer": "Whatever It Takes",
+"value": 5972,
+"source": "Whatever_It_Takes_(2000_film)"
+},
+{
+"answer": "The Bounty Hunter",
+"value": 6829,
+"source": "The_Bounty_Hunter_(2010_film)"
+},
+{
+"answer": "Little Black Book",
+"value": 5119,
+"source": "Little_Black_Book_(film)"
+},
+{
+"answer": "Happiest Season",
+"value": 8190,
+"source": "Happiest_Season"
+},
+{
+"answer": "Boys and Girls",
+"value": 5438,
+"source": "Boys_and_Girls_(2000_film)"
+},
+{
+"answer": "Father of the Bride Part II",
+"value": 10683,
+"source": "Father_of_the_Bride_Part_II"
+},
+{
+"answer": "Down to You",
+"value": 5287,
+"source": "Down_to_You"
+},
+{
+"answer": "The Duff",
+"value": 11425,
+"source": "The_DUFF"
+},
+{
+"answer": "When in Rome",
+"value": 6749,
+"source": "When_in_Rome_(2010_film)"
+},
+{
+"answer": "The Photograph",
+"value": 3171,
+"source": "The_Photograph_(2020_film)"
+},
+{
+"answer": "Housesitter",
+"value": 4538,
+"source": "Housesitter"
+},
+{
+"answer": "The Holiday Calendar",
+"value": 592,
+"source": "The_Holiday_Calendar"
+},
+{
+"answer": "Dan in Real Life",
+"value": 11787,
+"source": "Dan_in_Real_Life"
+},
+{
+"answer": "Crush",
+"value": 7638,
+"source": "Crush_(2022_film)"
+},
+{
+"answer": "The Seven Year Itch",
+"value": 15545,
+"source": "The_Seven_Year_Itch"
+},
+{
+"answer": "Gentlemen Prefer Blondes",
+"value": 15427,
+"source": "Gentlemen_Prefer_Blondes_(1953_film)"
+},
+{
+"answer": "The Wrong Missy",
+"value": 9992,
+"source": "The_Wrong_Missy"
+},
+{
+"answer": "Going the Distance",
+"value": 6330,
+"source": "Going_the_Distance_(2010_film)"
+},
+{
+"answer": "It Could Happen to You",
+"value": 12259,
+"source": "It_Could_Happen_to_You_(1994_film)"
+},
+{
+"answer": "Tall Girl",
+"value": 10427,
+"source": "Tall_Girl"
+},
+{
+"answer": "Look Both Ways",
+"value": 8126,
+"source": "Look_Both_Ways_(2022_film)"
+},
+{
+"answer": "The Lovebirds",
+"value": 6720,
+"source": "The_Lovebirds_(2020_film)"
+},
+{
+"answer": "A Lot like Love",
+"value": 4910,
+"source": "A_Lot_like_Love"
+},
+{
+"answer": "I.Q.",
+"value": 3435,
+"source": "I.Q._(film)"
+},
+{
+"answer": "Addicted to Love",
+"value": 4055,
+"source": "Addicted_to_Love_(film)"
+},
+{
+"answer": "Cactus Flower",
+"value": 12782,
+"source": "Cactus_Flower_(film)"
+},
+{
+"answer": "I Want You Back",
+"value": 8926,
+"source": "I_Want_You_Back_(film)"
+},
+{
+"answer": "The Wedding Ringer",
+"value": 9424,
+"source": "The_Wedding_Ringer"
+},
+{
+"answer": "Enough Said",
+"value": 10454,
+"source": "Enough_Said"
+},
+{
+"answer": "Maybe I Do",
+"value": 6437,
+"source": "Maybe_I_Do"
+},
+{
+"answer": "Players",
+"value": 6784,
+"source": "Players_(2012_film)"
+},
+{
+"answer": "Let It Snow",
+"value": 7789,
+"source": "Let_It_Snow_(2019_film)"
+},
+{
+"answer": "Picture This",
+"value": 7266,
+"source": "Picture_This_(2025_film)"
+},
+{
+"answer": "Morning Glory",
+"value": 10611,
+"source": "Morning_Glory_(2010_film)"
+},
+{
+"answer": "Broadcast News",
+"value": 11581,
+"source": "Broadcast_News_(film)"
+},
+{
+"answer": "The Wedding Banquet",
+"value": 6778,
+"source": "The_Wedding_Banquet_(2025_film)"
+},
+{
+"answer": "Simply Irresistible",
+"value": 4086,
+"source": "Simply_Irresistible_(film)"
+},
+{
+"answer": "Book Club: The Next Chapter",
+"value": 5353,
+"source": "Book_Club:_The_Next_Chapter"
+},
+{
+"answer": "Lonely Planet",
+"value": 6047,
+"source": "Lonely_Planet_(film)"
+},
+{
+"answer": "Baby Boom",
+"value": 10490,
+"source": "Baby_Boom_(film)"
+},
+{
+"answer": "Seeking a Friend for the End of the World",
+"value": 8947,
+"source": "Seeking_a_Friend_for_the_End_of_the_World"
+},
+{
+"answer": "At Midnight",
+"value": 5220,
+"source": "At_Midnight_(2023_film)"
+},
+{
+"answer": "The Cutting Edge",
+"value": 10020,
+"source": "The_Cutting_Edge"
+},
+{
+"answer": "Man Up",
+"value": 4768,
+"source": "Man_Up_(film)"
+},
+{
+"answer": "Barefoot in the Park",
+"value": 10434,
+"source": "Barefoot_in_the_Park_(film)"
+},
+{
+"answer": "Something to Talk About",
+"value": 9285,
+"source": "Something_to_Talk_About_(film)"
+},
+{
+"answer": "The Goodbye Girl",
+"value": 10173,
+"source": "The_Goodbye_Girl"
+},
+{
+"answer": "Cha Cha Real Smooth",
+"value": 7205,
+"source": "Cha_Cha_Real_Smooth"
+},
+{
+"answer": "Alex & Emma",
+"value": 2418,
+"source": "Alex_&_Emma"
+},
+{
+"answer": "Shirley Valentine",
+"value": 7377,
+"source": "Shirley_Valentine_(film)"
+},
+{
+"answer": "Destination Wedding",
+"value": 4385,
+"source": "Destination_Wedding"
+},
+{
+"answer": "The Switch",
+"value": 8377,
+"source": "The_Switch_(2010_film)"
+},
+{
+"answer": "Moonshot",
+"value": 6247,
+"source": "Moonshot_(2022_film)"
+},
+{
+"answer": "Murphy's Romance",
+"value": 8613,
+"source": "Murphy's_Romance"
+},
+{
+"answer": "Prime",
+"value": 7350,
+"source": "Prime_(film)"
+},
+{
+"answer": "Wedding Season",
+"value": 4517,
+"source": "Wedding_Season"
+},
+{
+"answer": "The Valet",
+"value": 5085,
+"source": "The_Valet_(2022_film)"
+},
+{
+"answer": "The Perfect Date",
+"value": 5648,
+"source": "The_Perfect_Date"
+},
+{
+"answer": "Our Little Secret",
+"value": 4743,
+"source": "Our_Little_Secret_(film)"
+},
+{
+"answer": "The Lady Eve",
+"value": 8232,
+"source": "The_Lady_Eve"
+},
+{
+"answer": "A Perfect Pairing",
+"value": 4229,
+"source": "A_Perfect_Pairing"
+},
+{
+"answer": "Funny Face",
+"value": 8865,
+"source": "Funny_Face"
+},
+{
+"answer": "The Princess Switch",
+"value": 4164,
+"source": "The_Princess_Switch"
+},
+{
+"answer": "About Fate",
+"value": 4720,
+"source": "About_Fate"
+},
+{
+"answer": "Single All the Way",
+"value": 2607,
+"source": "Single_All_the_Way"
+},
+{
+"answer": "How to Marry a Millionaire",
+"value": 8256,
+"source": "How_to_Marry_a_Millionaire"
+},
+{
+"answer": "Hot Frosty",
+"value": 4093,
+"source": "Hot_Frosty"
+},
+{
+"answer": "The First Time",
+"value": 5064,
+"source": "The_First_Time_(2012_film)"
+},
+{
+"answer": "The Royal Treatment",
+"value": 3385,
+"source": "The_Royal_Treatment_(film)"
+},
+{
+"answer": "The Perfect Man",
+"value": 4832,
+"source": "The_Perfect_Man_(2005_film)"
+},
+{
+"answer": "Find Me Falling",
+"value": 3761,
+"source": "Find_Me_Falling"
+},
+{
+"answer": "A Christmas Prince",
+"value": 3376,
+"source": "A_Christmas_Prince"
+},
+{
+"answer": "The Merry Gentlemen",
+"value": 3631,
+"source": "The_Merry_Gentlemen"
+},
+{
+"answer": "Love in the Villa",
+"value": 2779,
+"source": "Love_in_the_Villa"
+},
+{
+"answer": "Falling for Christmas",
+"value": 2595,
+"source": "Falling_for_Christmas"
+},
+{
+"answer": "The Perfect Find",
+"value": 2435,
+"source": "The_Perfect_Find"
+},
+{
+"answer": "Celeste and Jesse Forever",
+"value": 4588,
+"source": "Celeste_and_Jesse_Forever"
+},
+{
+"answer": "My Man Godfrey",
+"value": 6562,
+"source": "My_Man_Godfrey"
+},
+{
+"answer": "Sierra Burgess Is a Loser",
+"value": 4029,
+"source": "Sierra_Burgess_Is_a_Loser"
+},
+{
+"answer": "The Knight Before Christmas",
+"value": 2009,
+"source": "The_Knight_Before_Christmas"
+},
+{
+"answer": "Resort to Love",
+"value": 1101,
+"source": "Resort_to_Love"
+},
+{
+"answer": "Good on Paper",
+"value": 2600,
+"source": "Good_on_Paper"
+},
+{
+"answer": "Best. Christmas. Ever!",
+"value": 2170,
+"source": "Best._Christmas._Ever!"
+},
+{
+"answer": "Christmas Inheritance",
+"value": 1443,
+"source": "Christmas_Inheritance"
+},
+{
+"answer": "Obvious Child",
+"value": 3459,
+"source": "Obvious_Child"
+},
+{
+"answer": "Operation Petticoat",
+"value": 6072,
+"source": "Operation_Petticoat"
+},
+{
+"answer": "Your Christmas or Mine?",
+"value": 1708,
+"source": "Your_Christmas_or_Mine?"
+},
+{
+"answer": "Woman of the Year",
+"value": 4999,
+"source": "Woman_of_the_Year"
+},
+{
+"answer": "Meet Me Next Christmas",
+"value": 1237,
+"source": "Meet_Me_Next_Christmas"
+},
+{
+"answer": "Starting Over",
+"value": 4731,
+"source": "Starting_Over_(1979_film)"
+},
+{
+"answer": "Desperados",
+"value": 1913,
+"source": "Desperados_(film)"
+},
+{
+"answer": "Desk Set",
+"value": 4784,
+"source": "Desk_Set"
+},
+{
+"answer": "How to Steal a Million",
+"value": 5870,
+"source": "How_to_Steal_a_Million"
+},
+{
+"answer": "Ninotchka",
+"value": 4962,
+"source": "Ninotchka"
+},
+{
+"answer": "The Awful Truth",
+"value": 4877,
+"source": "The_Awful_Truth"
+},
+{
+"answer": "Ball of Fire",
+"value": 4773,
+"source": "Ball_of_Fire"
+},
+{
+"answer": "Adam's Rib",
+"value": 4566,
+"source": "Adam's_Rib"
+},
+{
+"answer": "Crossing Delancey",
+"value": 4038,
+"source": "Crossing_Delancey"
+},
+{
+"answer": "Forget Paris",
+"value": 3491,
+"source": "Forget_Paris"
+},
+{
+"answer": "What If",
+"value": 2228,
+"source": "What_If..._(2010_film)"
+},
+{
+"answer": "Speechless",
+"value": 2985,
+"source": "Speechless_(1994_film)"
+},
+{
+"answer": "Life Partners",
+"value": 1102,
+"source": "Life_Partners"
+},
+{
+"answer": "A Touch of Class",
+"value": 3405,
+"source": "A_Touch_of_Class_(film)"
+},
+{
+"answer": "Father Goose",
+"value": 4120,
+"source": "Father_Goose_(film)"
+},
+{
+"answer": "Two for the Road",
+"value": 4619,
+"source": "Two_for_the_Road_(film)"
+},
+{
+"answer": "Bye Bye Love",
+"value": 2535,
+"source": "Bye_Bye_Love_(film)"
+},
+{
+"answer": "Play It Again, Sam",
+"value": 3246,
+"source": "Play_It_Again,_Sam_(film)"
+},
+{
+"answer": "Trust the Man",
+"value": 1498,
+"source": "Trust_the_Man"
+},
+{
+"answer": "Prelude to a Kiss",
+"value": 2481,
+"source": "Prelude_to_a_Kiss_(film)"
+},
+{
+"answer": "The Owl and the Pussycat",
+"value": 3020,
+"source": "The_Owl_and_the_Pussycat_(film)"
+},
+{
+"answer": "Sleep with Me",
+"value": 2145,
+"source": "Sleep_with_Me"
+},
+{
+"answer": "Love in the Afternoon",
+"value": 3988,
+"source": "Love_in_the_Afternoon_(1957_film)"
+},
+{
+"answer": "Miami Rhapsody",
+"value": 1893,
+"source": "Miami_Rhapsody"
+},
+{
+"answer": "Trouble in Paradise",
+"value": 3214,
+"source": "Trouble_in_Paradise_(1932_film)"
+},
+{
+"answer": "Send Me No Flowers",
+"value": 3319,
+"source": "Send_Me_No_Flowers"
+},
+{
+"answer": "Houseboat",
+"value": 3274,
+"source": "Houseboat_(film)"
+},
+{
+"answer": "Lover Come Back",
+"value": 2686,
+"source": "Lover_Come_Back_(1961_film)"
+},
+{
+"answer": "Romantic Comedy",
+"value": 1111,
+"source": "Romantic_Comedy_(1983_film)"
+},
+{
+"answer": "The More the Merrier",
+"value": 2503,
+"source": "The_More_the_Merrier"
+},
+{
+"answer": "That Touch of Mink",
+"value": 2570,
+"source": "That_Touch_of_Mink"
+},
+{
+"answer": "Indiscreet",
+"value": 2820,
+"source": "Indiscreet_(1958_film)"
+},
+{
+"answer": "I Was a Male War Bride",
+"value": 1738,
+"source": "I_Was_a_Male_War_Bride"
+}
+]
+}

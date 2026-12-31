@@ -1,0 +1,961 @@
+{
+"question": "Name a first name that starts with the letter G (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "George",
+"value": 69559,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gabriel",
+"value": 65196,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grace",
+"value": 63896,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grant",
+"value": 59571,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gary",
+"value": 57553,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garrett",
+"value": 54010,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gloria",
+"value": 53659,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gerald",
+"value": 50520,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gavin",
+"value": 46965,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgia",
+"value": 46838,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gina",
+"value": 45726,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glenn",
+"value": 43100,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Guadalupe",
+"value": 43089,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Genevieve",
+"value": 42839,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Graham",
+"value": 41531,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gilbert",
+"value": 41379,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gustavo",
+"value": 39996,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giovanni",
+"value": 38362,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geoffrey",
+"value": 37987,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gordon",
+"value": 37446,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Guillermo",
+"value": 36234,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grady",
+"value": 35558,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gabriella",
+"value": 34627,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Guy",
+"value": 32568,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gilberto",
+"value": 32171,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gene",
+"value": 31176,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Greg",
+"value": 31038,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Genesis",
+"value": 30388,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gerard",
+"value": 30016,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gianna",
+"value": 28999,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grayson",
+"value": 28957,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Griffin",
+"value": 27720,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ginger",
+"value": 26693,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gail",
+"value": 26506,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garry",
+"value": 26329,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giselle",
+"value": 25927,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gage",
+"value": 25592,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glenda",
+"value": 25026,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gladys",
+"value": 22819,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Greta",
+"value": 19320,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gwen",
+"value": 18733,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geraldine",
+"value": 18577,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gael",
+"value": 18087,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geneva",
+"value": 17686,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Galen",
+"value": 17420,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gunnar",
+"value": 16024,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garret",
+"value": 14466,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gideon",
+"value": 13997,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gia",
+"value": 13967,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garland",
+"value": 13842,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gino",
+"value": 12983,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gianni",
+"value": 12976,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Graciela",
+"value": 12820,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gemma",
+"value": 12513,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garth",
+"value": 12374,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gena",
+"value": 11862,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gale",
+"value": 11255,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gracelyn",
+"value": 10953,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgina",
+"value": 10722,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gayla",
+"value": 10686,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gay",
+"value": 10494,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gillian",
+"value": 9934,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grover",
+"value": 9287,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gus",
+"value": 9060,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gregorio",
+"value": 9018,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gracelynn",
+"value": 8793,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glenna",
+"value": 8633,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gonzalo",
+"value": 8158,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgette",
+"value": 8139,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "German",
+"value": 7988,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geri",
+"value": 7427,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giuliana",
+"value": 6783,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gertrude",
+"value": 6317,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giovanna",
+"value": 6265,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Greggory",
+"value": 6165,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gisselle",
+"value": 5986,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Griselda",
+"value": 5344,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Galilea",
+"value": 5254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geralyn",
+"value": 5213,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giana",
+"value": 5191,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaye",
+"value": 4930,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giancarlo",
+"value": 4719,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garrison",
+"value": 4499,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garrick",
+"value": 4375,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gerri",
+"value": 4058,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giovani",
+"value": 3677,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giovanny",
+"value": 3661,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gilda",
+"value": 3561,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glynn",
+"value": 3520,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ginny",
+"value": 3460,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gavyn",
+"value": 3188,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Goldie",
+"value": 2874,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giuseppe",
+"value": 2779,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gearld",
+"value": 2756,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geary",
+"value": 2668,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gannon",
+"value": 2534,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gigi",
+"value": 2379,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garett",
+"value": 2108,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gauge",
+"value": 2073,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaylon",
+"value": 1965,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaven",
+"value": 1704,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Genaro",
+"value": 1691,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Germaine",
+"value": 1604,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Graysen",
+"value": 1558,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaylord",
+"value": 1487,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaige",
+"value": 1401,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gatlin",
+"value": 1377,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giada",
+"value": 1266,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glinda",
+"value": 1027,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgianna",
+"value": 1005,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glynis",
+"value": 957,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gibson",
+"value": 829,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garold",
+"value": 726,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaylen",
+"value": 610,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgene",
+"value": 608,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gerold",
+"value": 562,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gian",
+"value": 501,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garfield",
+"value": 480,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glendon",
+"value": 379,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gidget",
+"value": 376,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgiana",
+"value": 353,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Guinevere",
+"value": 277,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giavanna",
+"value": 238,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaynell",
+"value": 219,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grisel",
+"value": 216,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gwenda",
+"value": 187,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gwyneth",
+"value": 185,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Granville",
+"value": 180,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garey",
+"value": 122,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geraldo",
+"value": 109,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gwyn",
+"value": 104,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gearldine",
+"value": 99,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Geovanni",
+"value": 91,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glynda",
+"value": 89,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Greysen",
+"value": 78,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gaylene",
+"value": 71,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Giles",
+"value": 69,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Georgie",
+"value": 54,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Granger",
+"value": 43,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Garnett",
+"value": 40,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Glendora",
+"value": 38,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grayling",
+"value": 17,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gianluca",
+"value": 13,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Grecia",
+"value": 13,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Graeme",
+"value": 9,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Gareth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gaston",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Godfrey",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gray",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gunther",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gustav",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gaia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gala",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Garnet",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ghislaine",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Glory",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Golda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Greer",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gussie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gypsy",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gable",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Geo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gerson",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Giorgio",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Golden",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gordie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Graydon",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gregor",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Griffith",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Guido",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gabi",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gaby",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gavriel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gaynor",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Geena",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gulliver",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Guthrie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gennaro",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Geno",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gentry",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Geordie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gerda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gerhard",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gita",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Giulia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Giulio",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gladis",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gopal",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gretel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Griff",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Gwenyth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

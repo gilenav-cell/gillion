@@ -1,0 +1,2156 @@
+{
+"question": "Name a song with a color in the title",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Purple Rain",
+"value": 24995,
+"source": "Purple_Rain_(song)"
+},
+{
+"answer": "Yellow Submarine",
+"value": 19916,
+"source": "Yellow_Submarine_(song)"
+},
+{
+"answer": "Paint It Black",
+"value": 19175,
+"source": "Paint_It_Black"
+},
+{
+"answer": "Yellow",
+"value": 13530,
+"source": "Yellow_(Coldplay_song)"
+},
+{
+"answer": "Black or White",
+"value": 18401,
+"source": "Black_or_White"
+},
+{
+"answer": "Brown Eyed Girl",
+"value": 10882,
+"source": "Brown_Eyed_Girl"
+},
+{
+"answer": "Blue (Da Ba Dee)",
+"value": 16181,
+"source": "Blue_(Da_Ba_Dee)"
+},
+{
+"answer": "Blackbird",
+"value": 15043,
+"source": "Blackbird_(Beatles_song)"
+},
+{
+"answer": "Black Hole Sun",
+"value": 13674,
+"source": "Black_Hole_Sun"
+},
+{
+"answer": "Lady in Red",
+"value": 8332,
+"source": "The_Lady_in_Red_(Chris_de_Burgh_song)"
+},
+{
+"answer": "Baa, Baa, Black Sheep",
+"value": 13774,
+"source": "Baa,_Baa,_Black_Sheep"
+},
+{
+"answer": "Black Betty",
+"value": 16570,
+"source": "Black_Betty"
+},
+{
+"answer": "Blue Suede Shoes",
+"value": 6060,
+"source": "Blue_Suede_Shoes"
+},
+{
+"answer": "Black Velvet",
+"value": 14829,
+"source": "Black_Velvet_(song)"
+},
+{
+"answer": "Big Yellow Taxi",
+"value": 11409,
+"source": "Big_Yellow_Taxi"
+},
+{
+"answer": "Black Magic Woman",
+"value": 11887,
+"source": "Black_Magic_Woman"
+},
+{
+"answer": "White Christmas",
+"value": 7499,
+"source": "White_Christmas_(song)"
+},
+{
+"answer": "Mellow Yellow",
+"value": 9061,
+"source": "Mellow_Yellow"
+},
+{
+"answer": "Tie a Yellow Ribbon Round the Ole Oak Tree",
+"value": 8109,
+"source": "Tie_a_Yellow_Ribbon_Round_the_Ole_Oak_Tree"
+},
+{
+"answer": "Brown Sugar",
+"value": 7643,
+"source": "Brown_Sugar_(Rolling_Stones_song)"
+},
+{
+"answer": "Blue Monday",
+"value": 18721,
+"source": "Blue_Monday_(New_Order_song)"
+},
+{
+"answer": "Green Onions",
+"value": 7007,
+"source": "Green_Onions"
+},
+{
+"answer": "Purple Haze",
+"value": 6306,
+"source": "Purple_Haze"
+},
+{
+"answer": "Blue Moon",
+"value": 9800,
+"source": "Blue_Moon_(1934_song)"
+},
+{
+"answer": "Back in Black",
+"value": 3999,
+"source": "Back_in_Black_(song)"
+},
+{
+"answer": "Little Red Corvette",
+"value": 4280,
+"source": "Little_Red_Corvette"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer",
+"value": 3953,
+"source": "Rudolph,_the_Red-Nosed_Reindeer_(song)"
+},
+{
+"answer": "Behind Blue Eyes",
+"value": 10140,
+"source": "Behind_Blue_Eyes"
+},
+{
+"answer": "99 Red Balloons",
+"value": 26785,
+"source": "99_Luftballons"
+},
+{
+"answer": "Goodbye Yellow Brick Road",
+"value": 4510,
+"source": "Goodbye_Yellow_Brick_Road_(song)"
+},
+{
+"answer": "Black",
+"value": 6766,
+"source": "Black_(Pearl_Jam_song)"
+},
+{
+"answer": "Little Red Riding Hood",
+"value": 37509,
+"source": "Little_Red_Riding_Hood"
+},
+{
+"answer": "Song Sung Blue",
+"value": 11035,
+"source": "Song_Sung_Blue"
+},
+{
+"answer": "Yellow Rose of Texas",
+"value": 5111,
+"source": "The_Yellow_Rose_of_Texas_(song)"
+},
+{
+"answer": "Black Dog",
+"value": 4856,
+"source": "Black_Dog_(Led_Zeppelin_song)"
+},
+{
+"answer": "Blue Bayou",
+"value": 6383,
+"source": "Blue_Bayou"
+},
+{
+"answer": "Red Red Wine",
+"value": 9818,
+"source": "Red_Red_Wine"
+},
+{
+"answer": "Pink Pony Club",
+"value": 20927,
+"source": "Pink_Pony_Club"
+},
+{
+"answer": "Blue Jean Blues",
+"value": 5879,
+"source": "Fandango!"
+},
+{
+"answer": "Men in Black",
+"value": 4166,
+"source": "Men_in_Black_(song)"
+},
+{
+"answer": "Black Beatles",
+"value": 3989,
+"source": "Black_Beatles"
+},
+{
+"answer": "Fade to Black",
+"value": 3784,
+"source": "Fade_to_Black_(Metallica_song)"
+},
+{
+"answer": "Black Water",
+"value": 3270,
+"source": "Black_Water_(song)"
+},
+{
+"answer": "Blue Velvet",
+"value": 4063,
+"source": "Blue_Velvet_(song)"
+},
+{
+"answer": "Gold Rush",
+"value": 11574,
+"source": "Gold_rush"
+},
+{
+"answer": "Pink Moon",
+"value": 11270,
+"source": "Pink_Moon"
+},
+{
+"answer": "Greensleeves",
+"value": 15756,
+"source": "Greensleeves"
+},
+{
+"answer": "Baby Blue",
+"value": 4237,
+"source": "Baby_Blue_(Badfinger_song)"
+},
+{
+"answer": "Red",
+"value": 1890,
+"source": "Red_(Taylor_Swift_song)"
+},
+{
+"answer": "Blue Eyes Crying in the Rain",
+"value": 3156,
+"source": "Blue_Eyes_Crying_in_the_Rain"
+},
+{
+"answer": "Crystal Blue Persuasion",
+"value": 3509,
+"source": "Crystal_Blue_Persuasion"
+},
+{
+"answer": "A Whiter Shade of Pale",
+"value": 20635,
+"source": "A_Whiter_Shade_of_Pale"
+},
+{
+"answer": "Tangled Up in Blue",
+"value": 3836,
+"source": "Tangled_Up_in_Blue"
+},
+{
+"answer": "Black Horse and the Cherry Tree",
+"value": 2512,
+"source": "Black_Horse_and_the_Cherry_Tree"
+},
+{
+"answer": "Lavender Blue",
+"value": 11832,
+"source": "Periwinkle_(color)"
+},
+{
+"answer": "Blue on Black",
+"value": 3219,
+"source": "Blue_on_Black"
+},
+{
+"answer": "White Rabbit",
+"value": 13288,
+"source": "White_Rabbit_(song)"
+},
+{
+"answer": "Nights in White Satin",
+"value": 12563,
+"source": "Nights_in_White_Satin"
+},
+{
+"answer": "Silver Springs",
+"value": 21841,
+"source": "Silver_Springs_(song)"
+},
+{
+"answer": "Golden",
+"value": 27682,
+"source": "Golden_(Huntrix_song)"
+},
+{
+"answer": "Pink",
+"value": 1565,
+"source": "Pink_(Aerosmith_song)"
+},
+{
+"answer": "Purple People Eater",
+"value": 7220,
+"source": "The_Purple_People_Eater"
+},
+{
+"answer": "Green, Green Grass of Home",
+"value": 5487,
+"source": "Green,_Green_Grass_of_Home"
+},
+{
+"answer": "Maxwell's Silver Hammer",
+"value": 9664,
+"source": "Maxwell's_Silver_Hammer"
+},
+{
+"answer": "Blue Christmas",
+"value": 1362,
+"source": "Blue_Christmas_(song)"
+},
+{
+"answer": "Red Solo Cup",
+"value": 2491,
+"source": "Red_Solo_Cup"
+},
+{
+"answer": "White Wedding",
+"value": 5907,
+"source": "White_Wedding_(song)"
+},
+{
+"answer": "White Flag",
+"value": 6737,
+"source": "White_Flag_(Dido_song)"
+},
+{
+"answer": "Blue Sky",
+"value": 2023,
+"source": "Blue_Sky_(song)"
+},
+{
+"answer": "White Room",
+"value": 5749,
+"source": "White_Room"
+},
+{
+"answer": "Pale Blue Eyes",
+"value": 2078,
+"source": "Pale_Blue_Eyes"
+},
+{
+"answer": "Shades of Gray",
+"value": 14940,
+"source": "Shades_of_gray"
+},
+{
+"answer": "Gold Digger",
+"value": 7682,
+"source": "Gold_Digger_(Kanye_West_song)"
+},
+{
+"answer": "Somewhere Over the Rainbow",
+"value": 29218,
+"source": "Over_the_Rainbow"
+},
+{
+"answer": "Golden Slumbers",
+"value": 8008,
+"source": "Golden_Slumbers"
+},
+{
+"answer": "Red Barchetta",
+"value": 2280,
+"source": "Red_Barchetta"
+},
+{
+"answer": "Fields of Gold",
+"value": 7282,
+"source": "Fields_of_Gold"
+},
+{
+"answer": "Ebony and Ivory",
+"value": 5861,
+"source": "Ebony_and_Ivory"
+},
+{
+"answer": "Forever in Blue Jeans",
+"value": 1623,
+"source": "Forever_in_Blue_Jeans"
+},
+{
+"answer": "Pink Cadillac",
+"value": 2396,
+"source": "Pink_Cadillac_(song)"
+},
+{
+"answer": "Pink Houses",
+"value": 2397,
+"source": "Pink_Houses"
+},
+{
+"answer": "Red Rain",
+"value": 1893,
+"source": "Red_Rain_(song)"
+},
+{
+"answer": "Blue Moon of Kentucky",
+"value": 1802,
+"source": "Blue_Moon_of_Kentucky"
+},
+{
+"answer": "Black and Yellow",
+"value": 4833,
+"source": "Black_and_Yellow"
+},
+{
+"answer": "Orange Crush",
+"value": 3074,
+"source": "Orange_Crush_(song)"
+},
+{
+"answer": "Crimson and Clover",
+"value": 8816,
+"source": "Crimson_and_Clover"
+},
+{
+"answer": "Green River",
+"value": 2475,
+"source": "Green_River_(song)"
+},
+{
+"answer": "White Lines",
+"value": 4043,
+"source": "White_Lines_(Don't_Don't_Do_It)"
+},
+{
+"answer": "Long Black Train",
+"value": 1130,
+"source": "Long_Black_Train_(song)"
+},
+{
+"answer": "Lavender Haze",
+"value": 3084,
+"source": "Lavender_Haze"
+},
+{
+"answer": "Heart of Gold",
+"value": 4998,
+"source": "Heart_of_Gold_(Neil_Young_song)"
+},
+{
+"answer": "Black Parade",
+"value": 1000,
+"source": "Black_Parade_(song)"
+},
+{
+"answer": "Gold",
+"value": 4095,
+"source": "Gold_(Spandau_Ballet_song)"
+},
+{
+"answer": "Pretty in Pink",
+"value": 2096,
+"source": "Pretty_in_Pink_(song)"
+},
+{
+"answer": "Red House",
+"value": 1669,
+"source": "Red_House_(song)"
+},
+{
+"answer": "White Iverson",
+"value": 3444,
+"source": "White_Iverson"
+},
+{
+"answer": "Violet",
+"value": 2606,
+"source": "Violet_(Hole_song)"
+},
+{
+"answer": "Green Light",
+"value": 2123,
+"source": "Green_Light_(Lorde_song)"
+},
+{
+"answer": "Bad, Bad Leroy Brown",
+"value": 5340,
+"source": "Bad,_Bad_Leroy_Brown"
+},
+{
+"answer": "Rainbow Connection",
+"value": 7851,
+"source": "Rainbow_Connection"
+},
+{
+"answer": "Hi-Ho Silver Lining",
+"value": 3768,
+"source": "Hi_Ho_Silver_Lining"
+},
+{
+"answer": "Deep Purple",
+"value": 2421,
+"source": "Deep_Purple_(song)"
+},
+{
+"answer": "Pink + White",
+"value": 1812,
+"source": "Pink_+_White"
+},
+{
+"answer": "Little Green Apples",
+"value": 2246,
+"source": "Little_Green_Apples"
+},
+{
+"answer": "Bein' Green",
+"value": 2192,
+"source": "Bein'_Green"
+},
+{
+"answer": "She's a Rainbow",
+"value": 7465,
+"source": "She's_a_Rainbow"
+},
+{
+"answer": "Pink Venom",
+"value": 1937,
+"source": "Pink_Venom"
+},
+{
+"answer": "True Colors",
+"value": 6588,
+"source": "True_Colors_(Cyndi_Lauper_song)"
+},
+{
+"answer": "White Horse",
+"value": 3053,
+"source": "White_Horse_(Laid_Back_song)"
+},
+{
+"answer": "Blue Ridge Mountains",
+"value": null,
+"source": null
+},
+{
+"answer": "Golden Brown",
+"value": 23924,
+"source": "Golden_Brown"
+},
+{
+"answer": "Green Tambourine",
+"value": 1963,
+"source": "Green_Tambourine"
+},
+{
+"answer": "Red Light Special",
+"value": 1229,
+"source": "Red_Light_Special"
+},
+{
+"answer": "Band of Gold",
+"value": 3237,
+"source": "Band_of_Gold_(Freda_Payne_song)"
+},
+{
+"answer": "Pink Skies",
+"value": 1642,
+"source": "Pink_Skies"
+},
+{
+"answer": "Goldfinger",
+"value": 3315,
+"source": "Goldfinger_(Shirley_Bassey_song)"
+},
+{
+"answer": "Navy Blue",
+"value": 7956,
+"source": "Navy_blue"
+},
+{
+"answer": "All in the Golden Afternoon",
+"value": 25307,
+"source": "Alice_in_Wonderland_(1951_film)"
+},
+{
+"answer": "Golden Years",
+"value": 3186,
+"source": "Golden_Years_(David_Bowie_song)"
+},
+{
+"answer": "Colors of the Wind",
+"value": 5091,
+"source": "Colors_of_the_Wind"
+},
+{
+"answer": "Blue Orchid",
+"value": 974,
+"source": "Blue_Orchid"
+},
+{
+"answer": "Touch of Grey",
+"value": 3831,
+"source": "Touch_of_Grey"
+},
+{
+"answer": "Rhapsody in Blue",
+"value": 11780,
+"source": "Rhapsody_in_Blue"
+},
+{
+"answer": "Green Is the Colour",
+"value": null,
+"source": null
+},
+{
+"answer": "Blue Ain't Your Color",
+"value": 797,
+"source": "Blue_Ain't_Your_Color"
+},
+{
+"answer": "Red Right Hand",
+"value": 10586,
+"source": "Red_Right_Hand"
+},
+{
+"answer": "Gold Dust Woman",
+"value": 3067,
+"source": "Gold_Dust_Woman"
+},
+{
+"answer": "Pretty Fly (for a White Guy)",
+"value": 10123,
+"source": "Pretty_Fly_(For_a_White_Guy)"
+},
+{
+"answer": "After the Gold Rush",
+"value": 2598,
+"source": "After_the_Gold_Rush_(song)"
+},
+{
+"answer": "Grey Seal",
+"value": 9645,
+"source": "Grey_seal"
+},
+{
+"answer": "Orange Blossom Special",
+"value": 1693,
+"source": "Orange_Blossom_Special_(song)"
+},
+{
+"answer": "Yellow Ledbetter",
+"value": 6645,
+"source": "Yellow_Ledbetter"
+},
+{
+"answer": "Pink Friday",
+"value": 9034,
+"source": "Pink_Friday"
+},
+{
+"answer": "Black Shuck",
+"value": 8510,
+"source": "Black_Shuck"
+},
+{
+"answer": "Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini",
+"value": 6775,
+"source": "Itsy_Bitsy_Teenie_Weenie_Yellow_Polkadot_Bikini"
+},
+{
+"answer": "Golden Hour",
+"value": 2600,
+"source": "Golden_Hour_(song)"
+},
+{
+"answer": "Back to Black",
+"value": 4220,
+"source": "Back_to_Black_(song)"
+},
+{
+"answer": "Little Black Dress",
+"value": 7964,
+"source": "Little_black_dress"
+},
+{
+"answer": "Blue Banisters",
+"value": 7533,
+"source": "Blue_Banisters"
+},
+{
+"answer": "Red Wine",
+"value": 7253,
+"source": "Red_wine"
+},
+{
+"answer": "Red Sun",
+"value": 6839,
+"source": "Red_Sun"
+},
+{
+"answer": "Brown Eyes Blue",
+"value": 2370,
+"source": "Don't_It_Make_My_Brown_Eyes_Blue"
+},
+{
+"answer": "Orange Juice",
+"value": 6163,
+"source": "Orange_juice"
+},
+{
+"answer": "Blue Hawaii",
+"value": 566,
+"source": "Blue_Hawaii_(song)"
+},
+{
+"answer": "Black Sheep",
+"value": 6000,
+"source": "Black_sheep"
+},
+{
+"answer": "Black Tie White Noise",
+"value": 5849,
+"source": "Black_Tie_White_Noise"
+},
+{
+"answer": "Orange Colored Sky",
+"value": 1204,
+"source": "Orange_Colored_Sky"
+},
+{
+"answer": "For You Blue",
+"value": 2407,
+"source": "For_You_Blue"
+},
+{
+"answer": "Violet Hill",
+"value": 1277,
+"source": "Violet_Hill"
+},
+{
+"answer": "Red Roses for a Blue Lady",
+"value": 780,
+"source": "Red_Roses_for_a_Blue_Lady"
+},
+{
+"answer": "Suite: Judy Blue Eyes",
+"value": 5213,
+"source": "Suite:_Judy_Blue_Eyes"
+},
+{
+"answer": "Black Moon Rising",
+"value": 5206,
+"source": "Black_Moon_Rising"
+},
+{
+"answer": "Black Sabbath",
+"value": 3223,
+"source": "Black_Sabbath_(song)"
+},
+{
+"answer": "Black Like Me",
+"value": 5160,
+"source": "Black_Like_Me"
+},
+{
+"answer": "Sapphire",
+"value": 5152,
+"source": "Sapphire_(song)"
+},
+{
+"answer": "Painting the Roses Red",
+"value": null,
+"source": null
+},
+{
+"answer": "Red Dirt Road",
+"value": 705,
+"source": "Red_Dirt_Road_(song)"
+},
+{
+"answer": "Redbone",
+"value": 5138,
+"source": "Redbone_(song)"
+},
+{
+"answer": "Brown Skin Girl",
+"value": 2080,
+"source": "Brown_Skin_Girl"
+},
+{
+"answer": "Roses Are Red",
+"value": 752,
+"source": "Roses_Are_Red_(My_Love)"
+},
+{
+"answer": "Sister Golden Hair",
+"value": 4860,
+"source": "Sister_Golden_Hair"
+},
+{
+"answer": "Blacker the Berry",
+"value": 2659,
+"source": "The_Blacker_the_Berry_(song)"
+},
+{
+"answer": "Ivory Tower",
+"value": 4340,
+"source": "Ivory_tower"
+},
+{
+"answer": "Lavender's Blue",
+"value": 4467,
+"source": "Lavender's_Blue"
+},
+{
+"answer": "Blue Jay Way",
+"value": 2437,
+"source": "Blue_Jay_Way"
+},
+{
+"answer": "Little Black Rain Cloud",
+"value": 5415,
+"source": "Winnie_the_Pooh_and_the_Honey_Tree"
+},
+{
+"answer": "Goldeneye",
+"value": 4177,
+"source": "GoldenEye_(song)"
+},
+{
+"answer": "Red River Valley",
+"value": 4001,
+"source": "Red_River_Valley_(song)"
+},
+{
+"answer": "Black Skinhead",
+"value": 3940,
+"source": "Black_Skinhead"
+},
+{
+"answer": "Green Eyes",
+"value": 777,
+"source": "Green_Eyes"
+},
+{
+"answer": "Blue Skies",
+"value": 3725,
+"source": "Blue_Skies_(Irving_Berlin_song)"
+},
+{
+"answer": "Lily the Pink",
+"value": 3558,
+"source": "Lily_the_Pink_(song)"
+},
+{
+"answer": "Think Pink",
+"value": 708,
+"source": "Think_Pink"
+},
+{
+"answer": "Little Red Wagon",
+"value": 517,
+"source": "Little_Red_Wagon_(song)"
+},
+{
+"answer": "True Blue",
+"value": 3419,
+"source": "True_Blue_(Madonna_song)"
+},
+{
+"answer": "Little Boy Blue",
+"value": 3386,
+"source": "Little_Boy_Blue"
+},
+{
+"answer": "Courtesy of the Red, White and Blue (The Angry American)",
+"value": 3377,
+"source": "Courtesy_of_the_Red,_White_and_Blue_(The_Angry_American)"
+},
+{
+"answer": "Scarlet Begonias",
+"value": 1732,
+"source": "Scarlet_Begonias"
+},
+{
+"answer": "Brown Girl in the Ring",
+"value": 3279,
+"source": "Brown_Girl_in_the_Ring_(song)"
+},
+{
+"answer": "Black Magic",
+"value": 2102,
+"source": "Black_Magic_(Little_Mix_song)"
+},
+{
+"answer": "Black Widow",
+"value": 2080,
+"source": "Black_Widow_(Iggy_Azalea_song)"
+},
+{
+"answer": "Long Black Veil",
+"value": 3218,
+"source": "Long_Black_Veil"
+},
+{
+"answer": "Electric Blue",
+"value": 2374,
+"source": "Electric_Blue_(song)"
+},
+{
+"answer": "Blue Flame",
+"value": 2967,
+"source": "Blue_Flame"
+},
+{
+"answer": "Amber",
+"value": 2745,
+"source": "Amber_(song)"
+},
+{
+"answer": "Old Brown Shoe",
+"value": 3541,
+"source": "Old_Brown_Shoe"
+},
+{
+"answer": "Emerald City",
+"value": 2869,
+"source": "Emerald_City"
+},
+{
+"answer": "Mr. Brownstone",
+"value": 2618,
+"source": "Mr._Brownstone"
+},
+{
+"answer": "Young, Gifted and Black",
+"value": 2522,
+"source": "Young,_Gifted_and_Black"
+},
+{
+"answer": "White on White",
+"value": 2516,
+"source": "White_on_White"
+},
+{
+"answer": "Black Cat",
+"value": 2514,
+"source": "Black_Cat_(song)"
+},
+{
+"answer": "Silver Bells",
+"value": 942,
+"source": "Silver_Bells"
+},
+{
+"answer": "Bye Bye Blackbird",
+"value": 2459,
+"source": "Bye_Bye_Blackbird"
+},
+{
+"answer": "She Wore a Yellow Ribbon",
+"value": null,
+"source": null
+},
+{
+"answer": "Green Door",
+"value": 2455,
+"source": "Green_Door"
+},
+{
+"answer": "Mood Indigo",
+"value": 1411,
+"source": "Mood_Indigo"
+},
+{
+"answer": "Black Is Black",
+"value": 2413,
+"source": "Black_Is_Black"
+},
+{
+"answer": "Black Balloon",
+"value": 1691,
+"source": "Black_Balloon_(Goo_Goo_Dolls_song)"
+},
+{
+"answer": "Rainbow in the Dark",
+"value": 2401,
+"source": "Rainbow_in_the_Dark"
+},
+{
+"answer": "Gold on the Ceiling",
+"value": 1061,
+"source": "Gold_on_the_Ceiling"
+},
+{
+"answer": "Colors",
+"value": 1283,
+"source": "Colors_(Halsey_song)"
+},
+{
+"answer": "Blackstar",
+"value": 2365,
+"source": "Blackstar_(song)"
+},
+{
+"answer": "Silver Machine",
+"value": 2351,
+"source": "Silver_Machine"
+},
+{
+"answer": "Yellow Brick Road",
+"value": 2339,
+"source": "Yellow_brick_road"
+},
+{
+"answer": "Red Rubber Ball",
+"value": 2325,
+"source": "Red_Rubber_Ball"
+},
+{
+"answer": "Green Grass and High Tides",
+"value": 2311,
+"source": "Green_Grass_and_High_Tides"
+},
+{
+"answer": "Red Ragtop",
+"value": 360,
+"source": "Red_Rag_Top"
+},
+{
+"answer": "Red Wine Supernova",
+"value": 2197,
+"source": "Red_Wine_Supernova"
+},
+{
+"answer": "Purple Hat",
+"value": 565,
+"source": "Purple_Hat"
+},
+{
+"answer": "Blue Kentucky Girl",
+"value": 224,
+"source": "Blue_Kentucky_Girl_(song)"
+},
+{
+"answer": "Silence Is Golden",
+"value": 2150,
+"source": "Silence_Is_Golden_(song)"
+},
+{
+"answer": "Black Night",
+"value": 2141,
+"source": "Black_Night"
+},
+{
+"answer": "Tangerine",
+"value": 1985,
+"source": "Tangerine_(Led_Zeppelin_song)"
+},
+{
+"answer": "Blue in Green",
+"value": 2059,
+"source": "Blue_in_Green"
+},
+{
+"answer": "White Ferrari",
+"value": 2031,
+"source": "White_Ferrari"
+},
+{
+"answer": "Pink Elephants on Parade",
+"value": 1589,
+"source": "Pink_Elephants_on_Parade"
+},
+{
+"answer": "Yellow River",
+"value": 2008,
+"source": "Yellow_River_(song)"
+},
+{
+"answer": "White Cliffs of Dover",
+"value": 1923,
+"source": "(There'll_Be_Bluebirds_Over)_The_White_Cliffs_of_Dover"
+},
+{
+"answer": "Red High Heels",
+"value": 257,
+"source": "Red_High_Heels"
+},
+{
+"answer": "Something in the Orange",
+"value": 1987,
+"source": "Something_in_the_Orange"
+},
+{
+"answer": "Blue Bird",
+"value": 1888,
+"source": "Blue_Bird_(Ikimonogakari_song)"
+},
+{
+"answer": "Midnight Blue",
+"value": 1419,
+"source": "Midnight_Blue_(Lou_Gramm_song)"
+},
+{
+"answer": "Green-Eyed Lady",
+"value": 1868,
+"source": "Green-Eyed_Lady"
+},
+{
+"answer": "Lady in Black",
+"value": 1867,
+"source": "Lady_in_Black_(Uriah_Heep_song)"
+},
+{
+"answer": "Rainbow",
+"value": 1083,
+"source": "Rainbow_(Kacey_Musgraves_song)"
+},
+{
+"answer": "Blue Rondo à la Turk",
+"value": 1856,
+"source": "Blue_Rondo_à_la_Turk"
+},
+{
+"answer": "Blue",
+"value": 1810,
+"source": "Blue_(Bill_Mack_song)"
+},
+{
+"answer": "Colour My World",
+"value": 1810,
+"source": "Colour_My_World_(Chicago_song)"
+},
+{
+"answer": "Red Sector A",
+"value": 1786,
+"source": "Red_Sector_A"
+},
+{
+"answer": "Baby's in Black",
+"value": 1408,
+"source": "Baby's_in_Black"
+},
+{
+"answer": "Purple Pills",
+"value": 1749,
+"source": "Purple_Pills"
+},
+{
+"answer": "Blackened",
+"value": 1734,
+"source": "Blackened_(song)"
+},
+{
+"answer": "Ebony Eyes",
+"value": 1727,
+"source": "Ebony_Eyes_(Bob_Welch_song)"
+},
+{
+"answer": "Red Dirt Girl",
+"value": 1551,
+"source": "Red_Dirt_Girl"
+},
+{
+"answer": "White Riot",
+"value": 1725,
+"source": "White_Riot"
+},
+{
+"answer": "White Lightning",
+"value": 1710,
+"source": "White_Lightning_(The_Big_Bopper_song)"
+},
+{
+"answer": "Silver Threads and Golden Needles",
+"value": 1680,
+"source": "Silver_Threads_and_Golden_Needles"
+},
+{
+"answer": "Seeing Red",
+"value": 195,
+"source": "Seeing_Red"
+},
+{
+"answer": "My Blue Heaven",
+"value": 1635,
+"source": "My_Blue_Heaven_(song)"
+},
+{
+"answer": "Black Coffee",
+"value": 1097,
+"source": "Black_Coffee_(All_Saints_song)"
+},
+{
+"answer": "Wrapped in Red",
+"value": 1747,
+"source": "Wrapped_in_Red"
+},
+{
+"answer": "Pink Triangle",
+"value": 1611,
+"source": "Pink_Triangle_(song)"
+},
+{
+"answer": "Maroon",
+"value": 775,
+"source": "Maroon_(song)"
+},
+{
+"answer": "Purple Reign",
+"value": 1581,
+"source": "Purple_Reign"
+},
+{
+"answer": "Black No. 1 (Little Miss Scare-All)",
+"value": 1528,
+"source": "Black_No._1_(Little_Miss_Scare-All)"
+},
+{
+"answer": "I'm Always Chasing Rainbows",
+"value": 1478,
+"source": "I'm_Always_Chasing_Rainbows"
+},
+{
+"answer": "Say It Loud – I'm Black and I'm Proud",
+"value": 1450,
+"source": "Say_It_Loud_–_I'm_Black_and_I'm_Proud"
+},
+{
+"answer": "Yellow Flicker Beat",
+"value": 1185,
+"source": "Yellow_Flicker_Beat"
+},
+{
+"answer": "Black and White",
+"value": 1366,
+"source": "Black_and_White_(Pete_Seeger_song)"
+},
+{
+"answer": "Indigo",
+"value": 730,
+"source": "Indigo_(Sam_Barber_song)"
+},
+{
+"answer": "Black Coffee in Bed",
+"value": 1304,
+"source": "Black_Coffee_in_Bed"
+},
+{
+"answer": "Black and Gold",
+"value": 1285,
+"source": "Black_and_Gold"
+},
+{
+"answer": "That Old Black Magic",
+"value": 1274,
+"source": "That_Old_Black_Magic"
+},
+{
+"answer": "White Bird",
+"value": 1271,
+"source": "White_Bird_(song)"
+},
+{
+"answer": "Black and White America",
+"value": 1254,
+"source": "Black_and_White_America"
+},
+{
+"answer": "Liquid Gold",
+"value": 1252,
+"source": "Liquid_Gold"
+},
+{
+"answer": "Black Swan",
+"value": 1245,
+"source": "Black_Swan_(song)"
+},
+{
+"answer": "The Red",
+"value": 1244,
+"source": "The_Red_(song)"
+},
+{
+"answer": "Blue Eyes",
+"value": 1243,
+"source": "Blue_Eyes_(Elton_John_song)"
+},
+{
+"answer": "Bluer Than Blue",
+"value": 890,
+"source": "Bluer_Than_Blue"
+},
+{
+"answer": "Devil with a Blue Dress On",
+"value": 1236,
+"source": "Devil_with_a_Blue_Dress_On"
+},
+{
+"answer": "Blue Jean",
+"value": 1217,
+"source": "Blue_Jean"
+},
+{
+"answer": "Ol' Red",
+"value": 1258,
+"source": "Ol'_Red"
+},
+{
+"answer": "Bluebird",
+"value": 1179,
+"source": "Bluebird_(Lana_Del_Rey_song)"
+},
+{
+"answer": "Blue Denim",
+"value": 1129,
+"source": "Blue_Denim"
+},
+{
+"answer": "Blue Collar Man (Long Nights)",
+"value": 1113,
+"source": "Blue_Collar_Man_(Long_Nights)"
+},
+{
+"answer": "Red Alert",
+"value": 1107,
+"source": "Red_Alert_(song)"
+},
+{
+"answer": "Hi Ho Silver",
+"value": 1106,
+"source": "Hi_Ho_Silver"
+},
+{
+"answer": "White Light/White Heat",
+"value": 1101,
+"source": "White_Light/White_Heat_(song)"
+},
+{
+"answer": "White America",
+"value": 1092,
+"source": "White_America_(song)"
+},
+{
+"answer": "Silver Dagger",
+"value": 1085,
+"source": "Silver_Dagger_(song)"
+},
+{
+"answer": "Black Mountain Side",
+"value": 1061,
+"source": "Black_Mountain_Side"
+},
+{
+"answer": "Pink Shoe Laces",
+"value": 1051,
+"source": "Pink_Shoe_Laces"
+},
+{
+"answer": "Lavender",
+"value": 1028,
+"source": "Lavender_(Marillion_song)"
+},
+{
+"answer": "Almost Blue",
+"value": 1006,
+"source": "Almost_Blue_(song)"
+},
+{
+"answer": "White Punks on Dope",
+"value": 991,
+"source": "White_Punks_on_Dope"
+},
+{
+"answer": "Knights in White Satin",
+"value": 963,
+"source": "Knights_in_White_Satin"
+},
+{
+"answer": "Gold Dust",
+"value": 962,
+"source": "Gold_Dust_(DJ_Fresh_song)"
+},
+{
+"answer": "Streets of Gold",
+"value": 1134,
+"source": "Streets_of_Gold"
+},
+{
+"answer": "Black Diamond",
+"value": 955,
+"source": "Black_Diamond_(Kiss_song)"
+},
+{
+"answer": "The Village Green Preservation Society",
+"value": 953,
+"source": "The_Village_Green_Preservation_Society"
+},
+{
+"answer": "Color Him Father",
+"value": 939,
+"source": "Color_Him_Father"
+},
+{
+"answer": "Red Sails in the Sunset",
+"value": 937,
+"source": "Red_Sails_in_the_Sunset_(song)"
+},
+{
+"answer": "Brown Eyed Handsome Man",
+"value": 936,
+"source": "Brown_Eyed_Handsome_Man"
+},
+{
+"answer": "Black Summer",
+"value": 899,
+"source": "Black_Summer_(song)"
+},
+{
+"answer": "White Summer",
+"value": 896,
+"source": "White_Summer"
+},
+{
+"answer": "White Winter Hymnal",
+"value": 987,
+"source": "White_Winter_Hymnal"
+},
+{
+"answer": "Black Star",
+"value": 884,
+"source": "Black_Star"
+},
+{
+"answer": "The Green Leaves of Summer",
+"value": 875,
+"source": "The_Green_Leaves_of_Summer"
+},
+{
+"answer": "Colours",
+"value": 862,
+"source": "Colours_(Donovan_song)"
+},
+{
+"answer": "Red Hill Mining Town",
+"value": 842,
+"source": "Red_Hill_Mining_Town"
+},
+{
+"answer": "Red Ruby Da Sleeze",
+"value": 840,
+"source": "Red_Ruby_da_Sleeze"
+},
+{
+"answer": "White Trash Beautiful",
+"value": 836,
+"source": "White_Trash_Beautiful"
+},
+{
+"answer": "Red Dress",
+"value": 826,
+"source": "Red_Dress_(Sugababes_song)"
+},
+{
+"answer": "The Green Grass Grew All Around",
+"value": 896,
+"source": "And_the_Green_Grass_Grew_All_Around"
+},
+{
+"answer": "Black Man",
+"value": 823,
+"source": "Black_Man_(song)"
+},
+{
+"answer": "Little Girl Blue",
+"value": 812,
+"source": "Little_Girl_Blue_(song)"
+},
+{
+"answer": "Grey Street",
+"value": 369,
+"source": "Grey_Street_(song)"
+},
+{
+"answer": "Black Friday",
+"value": 811,
+"source": "Black_Friday_(Tom_Odell_song)"
+},
+{
+"answer": "Purple Lamborghini",
+"value": 760,
+"source": "Purple_Lamborghini"
+},
+{
+"answer": "Blue Morning, Blue Day",
+"value": 553,
+"source": "Blue_Morning,_Blue_Day"
+},
+{
+"answer": "Red Flag",
+"value": 758,
+"source": "Red_Flag_(song)"
+},
+{
+"answer": "Scarlet Ribbons (For Her Hair)",
+"value": 751,
+"source": "Scarlet_Ribbons_(For_Her_Hair)"
+},
+{
+"answer": "Golden Lady",
+"value": 748,
+"source": "Golden_Lady_(song)"
+},
+{
+"answer": "In the Black",
+"value": 733,
+"source": "In_the_Black"
+},
+{
+"answer": "Red Skies",
+"value": 727,
+"source": "Red_Skies"
+},
+{
+"answer": "Little Black Submarines",
+"value": 723,
+"source": "Little_Black_Submarines"
+},
+{
+"answer": "Black Rain",
+"value": 720,
+"source": "Black_Rain_(Soundgarden_song)"
+},
+{
+"answer": "Bluebirds over the Mountain",
+"value": 705,
+"source": "Bluebirds_over_the_Mountain"
+},
+{
+"answer": "Blue Savannah",
+"value": 697,
+"source": "Blue_Savannah"
+},
+{
+"answer": "Black Sunshine",
+"value": 685,
+"source": "Black_Sunshine"
+},
+{
+"answer": "Gold Guns Girls",
+"value": 683,
+"source": "Gold_Guns_Girls"
+},
+{
+"answer": "Silver Soul",
+"value": 679,
+"source": "Silver_Soul_(song)"
+},
+{
+"answer": "Golden Skans",
+"value": 655,
+"source": "Golden_Skans"
+},
+{
+"answer": "Black Cow",
+"value": 645,
+"source": "Black_cow"
+},
+{
+"answer": "Red Swan",
+"value": 636,
+"source": "Red_Swan_(song)"
+},
+{
+"answer": "Scarlet",
+"value": 631,
+"source": "Scarlet_(song)"
+},
+{
+"answer": "Brown Eyes",
+"value": 626,
+"source": "Brown_Eyes_(song)"
+},
+{
+"answer": "Venus in Blue Jeans",
+"value": 621,
+"source": "Venus_in_Blue_Jeans"
+},
+{
+"answer": "Blue Light",
+"value": 606,
+"source": "Blue_Light"
+},
+{
+"answer": "Red Flavor",
+"value": 604,
+"source": "Red_Flavor"
+},
+{
+"answer": "Black Sheep Boy",
+"value": 596,
+"source": "Black_Sheep_Boy"
+},
+{
+"answer": "White Noise",
+"value": 594,
+"source": "White_Noise_(Disclosure_song)"
+},
+{
+"answer": "White Houses",
+"value": 592,
+"source": "White_Houses_(Vanessa_Carlton_song)"
+},
+{
+"answer": "White Walls",
+"value": 590,
+"source": "White_Walls"
+},
+{
+"answer": "Blackout",
+"value": 588,
+"source": "Blackout_(Breathe_Carolina_song)"
+},
+{
+"answer": "Purple Swag",
+"value": 584,
+"source": "Purple_Swag"
+},
+{
+"answer": "Ultraviolet (Light My Way)",
+"value": 574,
+"source": "Ultraviolet_(Light_My_Way)"
+},
+{
+"answer": "Stay Gold",
+"value": 554,
+"source": "Stay_Gold_(BTS_song)"
+},
+{
+"answer": "Black and Blue",
+"value": 551,
+"source": "Black_and_Blue_(Van_Halen_song)"
+},
+{
+"answer": "Look for the Silver Lining",
+"value": 549,
+"source": "Look_for_the_Silver_Lining"
+},
+{
+"answer": "Blue Lights",
+"value": 543,
+"source": "Blue_Lights_(song)"
+},
+{
+"answer": "Gold Lion",
+"value": 530,
+"source": "Gold_Lion"
+},
+{
+"answer": "White Limo",
+"value": 518,
+"source": "White_Limo"
+},
+{
+"answer": "Black Eyed Boy",
+"value": 516,
+"source": "Black_Eyed_Boy"
+},
+{
+"answer": "Solid Gold Easy Action",
+"value": 516,
+"source": "Solid_Gold_Easy_Action"
+},
+{
+"answer": "Pink Cashmere",
+"value": 505,
+"source": "Pink_Cashmere"
+},
+{
+"answer": "Village Green",
+"value": 505,
+"source": "Village_Green_(song)"
+},
+{
+"answer": "White Tee",
+"value": 501,
+"source": "White_Tee"
+},
+{
+"answer": "Silver and Cold",
+"value": 499,
+"source": "Silver_and_Cold"
+},
+{
+"answer": "Rainbow Eyes",
+"value": 498,
+"source": "Rainbow_Eyes"
+},
+{
+"answer": "Blue Letter",
+"value": 497,
+"source": "Blue_Letter"
+},
+{
+"answer": "Silver Lining",
+"value": 502,
+"source": "Silver_Lining_(Laufey_song)"
+},
+{
+"answer": "Chasing Rainbows",
+"value": 495,
+"source": "Chasing_Rainbows_(song)"
+},
+{
+"answer": "Black Gold",
+"value": 494,
+"source": "Black_Gold_(song)"
+},
+{
+"answer": "Black and White Town",
+"value": 485,
+"source": "Black_and_White_Town"
+},
+{
+"answer": "Grey Day",
+"value": 485,
+"source": "Grey_Day"
+},
+{
+"answer": "Blue Tango",
+"value": 482,
+"source": "Blue_Tango"
+},
+{
+"answer": "Red Lights",
+"value": 482,
+"source": "Red_Lights_(song)"
+},
+{
+"answer": "Out of the Blue",
+"value": 478,
+"source": "Out_of_the_Blue_(Debbie_Gibson_song)"
+},
+{
+"answer": "Silver Stallion",
+"value": 476,
+"source": "Silver_Stallion_(song)"
+},
+{
+"answer": "Orange Soda",
+"value": 469,
+"source": "Orange_Soda_(song)"
+},
+{
+"answer": "Brown Shoes Don't Make It",
+"value": 457,
+"source": "Brown_Shoes_Don't_Make_It"
+},
+{
+"answer": "Forty Shades of Green",
+"value": 449,
+"source": "Forty_Shades_of_Green"
+},
+{
+"answer": "Pink Turns to Blue",
+"value": 445,
+"source": "Pink_Turns_to_Blue"
+},
+{
+"answer": "Golden Ring",
+"value": 445,
+"source": "Golden_Ring_(song)"
+},
+{
+"answer": "Black Limousine",
+"value": 444,
+"source": "Black_Limousine"
+},
+{
+"answer": "Black Pearl",
+"value": 437,
+"source": "Black_Pearl_(song)"
+},
+{
+"answer": "Blue & Grey",
+"value": 426,
+"source": "Blue_&_Grey_(song)"
+},
+{
+"answer": "Black Treacle",
+"value": 404,
+"source": "Black_Treacle"
+},
+{
+"answer": "White Liar",
+"value": 328,
+"source": "White_Liar"
+},
+{
+"answer": "Red Hot",
+"value": 402,
+"source": "Red_Hot_(song)"
+},
+{
+"answer": "Black Orchid",
+"value": 399,
+"source": "Black_orchid"
+},
+{
+"answer": "White Dress",
+"value": 393,
+"source": "White_Dress"
+},
+{
+"answer": "Gold Soundz",
+"value": 386,
+"source": "Gold_Soundz"
+},
+{
+"answer": "Orange Sky",
+"value": 288,
+"source": "Orange_Sky_(song)"
+},
+{
+"answer": "Red Nation",
+"value": 384,
+"source": "Red_Nation"
+},
+{
+"answer": "Green Machine",
+"value": 381,
+"source": "Green_Machine_(song)"
+},
+{
+"answer": "Blue World",
+"value": 380,
+"source": "Blue_World_(Mac_Miller_song)"
+},
+{
+"answer": "Black Diamond Bay",
+"value": 380,
+"source": "Black_Diamond_Bay_(song)"
+},
+{
+"answer": "Blue Room",
+"value": 379,
+"source": "Blue_Room_(The_Orb_song)"
+},
+{
+"answer": "Blue Turns to Grey",
+"value": 375,
+"source": "Blue_Turns_to_Grey"
+},
+{
+"answer": "Yellow Balloon",
+"value": 374,
+"source": "Yellow_Balloon"
+},
+{
+"answer": "Green Grass",
+"value": 368,
+"source": "Green_Grass_(song)"
+},
+{
+"answer": "The Red Shoes",
+"value": 364,
+"source": "The_Red_Shoes_(song)"
+},
+{
+"answer": "Yellow Bird",
+"value": 172,
+"source": "Yellow_Bird"
+},
+{
+"answer": "Blue Eyes Blue",
+"value": 352,
+"source": "Blue_Eyes_Blue"
+},
+{
+"answer": "Golden Touch",
+"value": 346,
+"source": "Golden_Touch_(song)"
+},
+{
+"answer": "18 Yellow Roses",
+"value": 158,
+"source": "18_Yellow_Roses_(song)"
+},
+{
+"answer": "Black Metallic",
+"value": 340,
+"source": "Black_Metallic"
+},
+{
+"answer": "Long Black Limousine",
+"value": 335,
+"source": "Long_Black_Limousine"
+},
+{
+"answer": "White Knuckle Ride",
+"value": 322,
+"source": "White_Knuckle_Ride"
+},
+{
+"answer": "Blue Clear Sky",
+"value": 318,
+"source": "Blue_Clear_Sky_(song)"
+},
+{
+"answer": "Jet Black Heart",
+"value": 315,
+"source": "Jet_Black_Heart"
+},
+{
+"answer": "Blue Angel",
+"value": 312,
+"source": "Blue_Angel_(song)"
+},
+{
+"answer": "Black Heart",
+"value": 306,
+"source": "Black_Heart_(Stooshe_song)"
+},
+{
+"answer": "Big Brown Eyes",
+"value": 306,
+"source": "Big_Brown_Eyes"
+},
+{
+"answer": "Silver and Gold",
+"value": 157,
+"source": "Silver_and_Gold_(Dolly_Parton_song)"
+},
+{
+"answer": "Colour of Love",
+"value": 305,
+"source": "Colour_of_Love_(Snap!_song)"
+},
+{
+"answer": "Silver Rocket",
+"value": 303,
+"source": "Silver_Rocket"
+},
+{
+"answer": "Black Tears",
+"value": 87,
+"source": "Black_Tears"
+},
+{
+"answer": "Tickle Me Pink",
+"value": 295,
+"source": "Tickle_Me_Pink"
+},
+{
+"answer": "Pink Champagne",
+"value": 46,
+"source": "Pink_Champagne_(Joe_Liggins_song)"
+},
+{
+"answer": "Silver Dream Machine",
+"value": 290,
+"source": "Silver_Dream_Machine"
+},
+{
+"answer": "Angel in Blue Jeans",
+"value": 288,
+"source": "Angel_in_Blue_Jeans"
+},
+{
+"answer": "Black Mirror",
+"value": 278,
+"source": "Black_Mirror_(song)"
+},
+{
+"answer": "Blue Tacoma",
+"value": 273,
+"source": "Blue_Tacoma"
+},
+{
+"answer": "Green Shirt",
+"value": 272,
+"source": "Green_Shirt"
+},
+{
+"answer": "Silver",
+"value": 264,
+"source": "Silver_(Echo_&_the_Bunnymen_song)"
+},
+{
+"answer": "Pitch Black",
+"value": 263,
+"source": "Pitch_Black"
+},
+{
+"answer": "Fool's Gold",
+"value": null,
+"source": null
+},
+{
+"answer": "Black Winter Day",
+"value": 238,
+"source": "Black_Winter_Day"
+},
+{
+"answer": "Black Smoke Rising",
+"value": 234,
+"source": "Black_Smoke_Rising_(song)"
+},
+{
+"answer": "Pot of Gold",
+"value": 228,
+"source": "Pot_of_Gold_(Akon_song)"
+},
+{
+"answer": "Beautiful Brown Eyes",
+"value": 226,
+"source": "Beautiful_Brown_Eyes"
+},
+{
+"answer": "Mr. Blue",
+"value": 223,
+"source": "Mr_Blue_(Yazoo_song)"
+},
+{
+"answer": "Red Kingdom",
+"value": 223,
+"source": "Red_Kingdom"
+},
+{
+"answer": "Gold Slugs",
+"value": 222,
+"source": "Gold_Slugs"
+},
+{
+"answer": "Turquoise",
+"value": 217,
+"source": "Turquoise_(song)"
+},
+{
+"answer": "Black Jesus",
+"value": 212,
+"source": "Black_Jesus_(song)"
+},
+{
+"answer": "Golden Boy",
+"value": 211,
+"source": "Golden_Boy_(Nadav_Guedj_song)"
+},
+{
+"answer": "The Man with the Golden Gun",
+"value": 207,
+"source": "The_Man_with_the_Golden_Gun"
+},
+{
+"answer": "Purple Medley",
+"value": 206,
+"source": "Purple_Medley"
+},
+{
+"answer": "Red Mosquito",
+"value": 204,
+"source": "Red_Mosquito"
+},
+{
+"answer": "Red Roses",
+"value": 191,
+"source": "Red_Roses_(song)"
+},
+{
+"answer": "Red Hands",
+"value": 187,
+"source": "Red_Hands_(song)"
+},
+{
+"answer": "Black Chandelier",
+"value": 186,
+"source": "Black_Chandelier"
+},
+{
+"answer": "Violets for Your Furs",
+"value": 185,
+"source": "Violets_for_Your_Furs"
+},
+{
+"answer": "Blue Star",
+"value": 182,
+"source": "Blue_Star_(song)"
+},
+{
+"answer": "Silver Moon",
+"value": 165,
+"source": "Silver_Moon_(Michael_Nesmith_song)"
+},
+{
+"answer": "Red Light",
+"value": 158,
+"source": "Red_Light_(Siouxsie_and_the_Banshees_song)"
+},
+{
+"answer": "Brown Paper Bag",
+"value": 157,
+"source": "Brown_Paper_Bag"
+},
+{
+"answer": "Am I Blue?",
+"value": 156,
+"source": "Am_I_Blue_(George_Strait_song)"
+},
+{
+"answer": "Black Lung",
+"value": 154,
+"source": "Black_lung"
+},
+{
+"answer": "Pink Lemonade",
+"value": 152,
+"source": "Pink_Lemonade_(song)"
+},
+{
+"answer": "Black Republican",
+"value": 150,
+"source": "Black_Republican"
+},
+{
+"answer": "White Sky",
+"value": 142,
+"source": "White_Sky_(song)"
+},
+{
+"answer": "Black Rose",
+"value": 130,
+"source": "Black_Rose_(Volbeat_song)"
+},
+{
+"answer": "Blue Train",
+"value": 129,
+"source": "Blue_Train_(Asian_Kung-Fu_Generation_song)"
+},
+{
+"answer": "Scarlet Fever",
+"value": 98,
+"source": "Scarlet_Fever_(song)"
+}
+]
+}

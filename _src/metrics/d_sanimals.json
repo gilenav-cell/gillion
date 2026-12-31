@@ -1,0 +1,1391 @@
+{
+"question": "Name an animal whose name starts with the letter S",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Snake",
+"value": 65282,
+"source": "Snake"
+},
+{
+"answer": "Squirrel",
+"value": 98760,
+"source": "Squirrel"
+},
+{
+"answer": "Shark",
+"value": 64628,
+"source": "Shark"
+},
+{
+"answer": "Spider",
+"value": 50000,
+"source": "Spider"
+},
+{
+"answer": "Sheep",
+"value": 48063,
+"source": "Sheep"
+},
+{
+"answer": "Seal",
+"value": 48247,
+"source": "Pinniped"
+},
+{
+"answer": "Stag",
+"value": 57729,
+"source": "Deer"
+},
+{
+"answer": "Skunk",
+"value": 37081,
+"source": "Skunk"
+},
+{
+"answer": "Sloth",
+"value": 35632,
+"source": "Sloth"
+},
+{
+"answer": "Scorpion",
+"value": 41533,
+"source": "Scorpion"
+},
+{
+"answer": "Seahorse",
+"value": 34320,
+"source": "Seahorse"
+},
+{
+"answer": "Snow leopard",
+"value": 52786,
+"source": "Snow_leopard"
+},
+{
+"answer": "Stoat",
+"value": 46797,
+"source": "Stoat"
+},
+{
+"answer": "Sea lion",
+"value": 29288,
+"source": "Sea_lion"
+},
+{
+"answer": "Salmon",
+"value": 30347,
+"source": "Salmon"
+},
+{
+"answer": "Salamander",
+"value": 31099,
+"source": "Salamander"
+},
+{
+"answer": "Serval",
+"value": 32890,
+"source": "Serval"
+},
+{
+"answer": "Siberian tiger",
+"value": 40754,
+"source": "Siberian_tiger"
+},
+{
+"answer": "Swan",
+"value": 26144,
+"source": "Swan"
+},
+{
+"answer": "Stingray",
+"value": 26988,
+"source": "Stingray"
+},
+{
+"answer": "Starfish",
+"value": 25107,
+"source": "Starfish"
+},
+{
+"answer": "Squid",
+"value": 26457,
+"source": "Squid"
+},
+{
+"answer": "Silverfish",
+"value": 55606,
+"source": "Silverfish"
+},
+{
+"answer": "Sponge",
+"value": 32633,
+"source": "Sponge"
+},
+{
+"answer": "Seagull",
+"value": 26100,
+"source": "Gull"
+},
+{
+"answer": "Snail",
+"value": 22399,
+"source": "Snail"
+},
+{
+"answer": "Sturgeon",
+"value": 31742,
+"source": "Sturgeon"
+},
+{
+"answer": "Shrew",
+"value": 28540,
+"source": "Shrew"
+},
+{
+"answer": "Sloth bear",
+"value": 29272,
+"source": "Sloth_bear"
+},
+{
+"answer": "Sugar glider",
+"value": 28197,
+"source": "Sugar_glider"
+},
+{
+"answer": "Sea urchin",
+"value": 29567,
+"source": "Sea_urchin"
+},
+{
+"answer": "Shoebill",
+"value": 52453,
+"source": "Shoebill"
+},
+{
+"answer": "Sea otter",
+"value": 27633,
+"source": "Sea_otter"
+},
+{
+"answer": "Saltwater crocodile",
+"value": 56201,
+"source": "Saltwater_crocodile"
+},
+{
+"answer": "Shrimp",
+"value": 19895,
+"source": "Shrimp"
+},
+{
+"answer": "Sun bear",
+"value": 24843,
+"source": "Sun_bear"
+},
+{
+"answer": "Scallop",
+"value": 30927,
+"source": "Scallop"
+},
+{
+"answer": "Shih Tzu",
+"value": 44416,
+"source": "Shih_Tzu"
+},
+{
+"answer": "Sable",
+"value": 22746,
+"source": "Sable"
+},
+{
+"answer": "Stallion",
+"value": 20130,
+"source": "Stallion"
+},
+{
+"answer": "Sea cucumber",
+"value": 24726,
+"source": "Sea_cucumber"
+},
+{
+"answer": "Shiba Inu",
+"value": 43964,
+"source": "Shiba_Inu"
+},
+{
+"answer": "Sperm whale",
+"value": 78441,
+"source": "Sperm_whale"
+},
+{
+"answer": "Secretary bird",
+"value": 30712,
+"source": "Secretarybird"
+},
+{
+"answer": "Slug",
+"value": 18358,
+"source": "Slug"
+},
+{
+"answer": "Stork",
+"value": 17164,
+"source": "Stork"
+},
+{
+"answer": "Swordfish",
+"value": 21465,
+"source": "Swordfish"
+},
+{
+"answer": "Sea anemone",
+"value": 20324,
+"source": "Sea_anemone"
+},
+{
+"answer": "Siamese cat",
+"value": 32178,
+"source": "Siamese_cat"
+},
+{
+"answer": "Sardine",
+"value": 19977,
+"source": "Sardine"
+},
+{
+"answer": "Sphynx cat",
+"value": 31187,
+"source": "Sphynx_cat"
+},
+{
+"answer": "Silkworm",
+"value": 23420,
+"source": "Bombyx_mori"
+},
+{
+"answer": "Sandhill crane",
+"value": 26439,
+"source": "Sandhill_crane"
+},
+{
+"answer": "Sea turtle",
+"value": 17961,
+"source": "Sea_turtle"
+},
+{
+"answer": "Saber-toothed tiger",
+"value": 43743,
+"source": "Smilodon"
+},
+{
+"answer": "Springbok",
+"value": 12878,
+"source": "Springbok"
+},
+{
+"answer": "Spinosaurus",
+"value": 40012,
+"source": "Spinosaurus"
+},
+{
+"answer": "Schnauzer",
+"value": 24241,
+"source": "Schnauzer"
+},
+{
+"answer": "Swallow",
+"value": 19539,
+"source": "Swallow"
+},
+{
+"answer": "Starling",
+"value": 18671,
+"source": "Starling"
+},
+{
+"answer": "Stegosaurus",
+"value": 29872,
+"source": "Stegosaurus"
+},
+{
+"answer": "Stick insect",
+"value": 15968,
+"source": "Phasmatodea"
+},
+{
+"answer": "Snowy owl",
+"value": 16185,
+"source": "Snowy_owl"
+},
+{
+"answer": "Stonefish",
+"value": 12853,
+"source": "Synanceia"
+},
+{
+"answer": "Swift",
+"value": 14057,
+"source": "SWIFT"
+},
+{
+"answer": "Scottish fold",
+"value": 19450,
+"source": "Scottish_Fold"
+},
+{
+"answer": "Standard poodle",
+"value": 36661,
+"source": "Poodle"
+},
+{
+"answer": "Sea cow",
+"value": 23993,
+"source": "Sirenia"
+},
+{
+"answer": "Sailfish",
+"value": 10759,
+"source": "Sailfish"
+},
+{
+"answer": "Sawfish",
+"value": 10778,
+"source": "Sawfish"
+},
+{
+"answer": "Staffordshire terrier",
+"value": 31537,
+"source": "Staffordshire_Bull_Terrier"
+},
+{
+"answer": "Spotted hyena",
+"value": 28632,
+"source": "Spotted_hyena"
+},
+{
+"answer": "Sole",
+"value": 9348,
+"source": "Sole_(fish)"
+},
+{
+"answer": "Swine",
+"value": 7105,
+"source": "Suina"
+},
+{
+"answer": "Skink",
+"value": 18334,
+"source": "Skink"
+},
+{
+"answer": "Siamang",
+"value": 6844,
+"source": "Siamang"
+},
+{
+"answer": "Spider monkey",
+"value": 13636,
+"source": "Spider_monkey"
+},
+{
+"answer": "Shire horse",
+"value": 12719,
+"source": "Shire_horse"
+},
+{
+"answer": "Sandpiper",
+"value": 8936,
+"source": "Sandpiper"
+},
+{
+"answer": "Saola",
+"value": 12643,
+"source": "Saola"
+},
+{
+"answer": "Savannah cat",
+"value": 21779,
+"source": "Savannah_cat"
+},
+{
+"answer": "Siberian husky",
+"value": 23868,
+"source": "Siberian_Husky"
+},
+{
+"answer": "Saiga",
+"value": 11689,
+"source": "Saiga_antelope"
+},
+{
+"answer": "Saluki",
+"value": 20729,
+"source": "Saluki"
+},
+{
+"answer": "Snipe",
+"value": 8935,
+"source": "Snipe"
+},
+{
+"answer": "Spaniel",
+"value": 9118,
+"source": "Spaniel"
+},
+{
+"answer": "Sea spider",
+"value": 14907,
+"source": "Sea_spider"
+},
+{
+"answer": "Sea snake",
+"value": 12053,
+"source": "Sea_snake"
+},
+{
+"answer": "Skua",
+"value": 8843,
+"source": "Skua"
+},
+{
+"answer": "Sand cat",
+"value": 18697,
+"source": "Sand_cat"
+},
+{
+"answer": "Striped hyena",
+"value": 18440,
+"source": "Striped_hyena"
+},
+{
+"answer": "Shar-Pei",
+"value": 18927,
+"source": "Shar_Pei"
+},
+{
+"answer": "Salmon shark",
+"value": 9604,
+"source": "Salmon_shark"
+},
+{
+"answer": "Sparrow",
+"value": 3180,
+"source": "Sparrow"
+},
+{
+"answer": "Springtail",
+"value": 19327,
+"source": "Springtail"
+},
+{
+"answer": "Sockeye",
+"value": 12556,
+"source": "Sockeye_salmon"
+},
+{
+"answer": "Sheepdog",
+"value": 8023,
+"source": "Sheep_dog"
+},
+{
+"answer": "Scottish terrier",
+"value": 13374,
+"source": "Scottish_Terrier"
+},
+{
+"answer": "Scarlet macaw",
+"value": 12017,
+"source": "Scarlet_macaw"
+},
+{
+"answer": "Spoonbill",
+"value": 5708,
+"source": "Spoonbill"
+},
+{
+"answer": "Spider wasp",
+"value": 8236,
+"source": "Spider_wasp"
+},
+{
+"answer": "Sea eagle",
+"value": 9799,
+"source": "Sea_eagle"
+},
+{
+"answer": "Sika deer",
+"value": 13976,
+"source": "Sika_deer"
+},
+{
+"answer": "Shad",
+"value": null,
+"source": null
+},
+{
+"answer": "Slow worm",
+"value": 19329,
+"source": "Common_slow_worm"
+},
+{
+"answer": "Sheltie",
+"value": 12858,
+"source": "Shetland_Sheepdog"
+},
+{
+"answer": "Sand dollar",
+"value": 18609,
+"source": "Sand_dollar"
+},
+{
+"answer": "Shepherd",
+"value": 6805,
+"source": "Shepherd"
+},
+{
+"answer": "Sea bass",
+"value": 8875,
+"source": "Sea_bass"
+},
+{
+"answer": "Shetland pony",
+"value": 6639,
+"source": "Shetland_pony"
+},
+{
+"answer": "Striped bass",
+"value": 9489,
+"source": "Striped_bass"
+},
+{
+"answer": "Skate",
+"value": 3529,
+"source": "Skate_(series)"
+},
+{
+"answer": "Sei whale",
+"value": 7070,
+"source": "Sei_whale"
+},
+{
+"answer": "Sambar",
+"value": 11988,
+"source": "Sambar_deer"
+},
+{
+"answer": "Screech owl",
+"value": 4377,
+"source": "Screech_owl"
+},
+{
+"answer": "Schipperke",
+"value": 10300,
+"source": "Schipperke"
+},
+{
+"answer": "Steelhead",
+"value": 8822,
+"source": "Steelhead"
+},
+{
+"answer": "Squirrel monkey",
+"value": 6239,
+"source": "Squirrel_monkey"
+},
+{
+"answer": "Spectacled bear",
+"value": 20474,
+"source": "Spectacled_bear"
+},
+{
+"answer": "Sea slug",
+"value": 7967,
+"source": "Sea_slug"
+},
+{
+"answer": "Sphinx moth",
+"value": 11618,
+"source": "Sphingidae"
+},
+{
+"answer": "Shrike",
+"value": 15682,
+"source": "Shrike"
+},
+{
+"answer": "Sulphur-crested cockatoo",
+"value": 8782,
+"source": "Sulphur-crested_cockatoo"
+},
+{
+"answer": "Sawfly",
+"value": 10379,
+"source": "Sawfly"
+},
+{
+"answer": "Shearwater",
+"value": 3700,
+"source": "Shearwater"
+},
+{
+"answer": "Softshell turtle",
+"value": 6323,
+"source": "Trionychidae"
+},
+{
+"answer": "Sun conure",
+"value": 8404,
+"source": "Sun_conure"
+},
+{
+"answer": "Steller's jay",
+"value": 14009,
+"source": "Steller's_jay"
+},
+{
+"answer": "Sidewinder",
+"value": 5223,
+"source": "Crotalus_cerastes"
+},
+{
+"answer": "Sucker",
+"value": 6918,
+"source": "Sucker_(Charli_XCX_album)"
+},
+{
+"answer": "Stag beetle",
+"value": 10316,
+"source": "Stag_beetle"
+},
+{
+"answer": "Spix's Macaw",
+"value": 19144,
+"source": "Spix's_macaw"
+},
+{
+"answer": "Sunfish",
+"value": 2084,
+"source": "Sunfish"
+},
+{
+"answer": "Spring peeper",
+"value": 4747,
+"source": "Spring_peeper"
+},
+{
+"answer": "Sifaka",
+"value": 3697,
+"source": "Sifaka"
+},
+{
+"answer": "Siphonophore",
+"value": 29674,
+"source": "Siphonophore"
+},
+{
+"answer": "Snow goose",
+"value": 6580,
+"source": "Snow_goose"
+},
+{
+"answer": "Sumatran tiger",
+"value": 12773,
+"source": "Sumatran_tiger"
+},
+{
+"answer": "Steer",
+"value": 836,
+"source": "Steer"
+},
+{
+"answer": "Snapping turtle",
+"value": 3703,
+"source": "Chelydridae"
+},
+{
+"answer": "Steller's sea eagle",
+"value": 14370,
+"source": "Steller's_sea_eagle"
+},
+{
+"answer": "Steller sea lion",
+"value": 11966,
+"source": "Steller_sea_lion"
+},
+{
+"answer": "Subterranean Termite",
+"value": 23788,
+"source": "Termite"
+},
+{
+"answer": "Setter",
+"value": 2557,
+"source": "Setter"
+},
+{
+"answer": "Spiny lobster",
+"value": 8407,
+"source": "Spiny_lobster"
+},
+{
+"answer": "Sow",
+"value": 544,
+"source": "Sow"
+},
+{
+"answer": "Soldier ant",
+"value": 7459,
+"source": "Army_ant"
+},
+{
+"answer": "Sumatran rhino",
+"value": 11479,
+"source": "Sumatran_rhinoceros"
+},
+{
+"answer": "Stink bug",
+"value": 1526,
+"source": "Stink_bug"
+},
+{
+"answer": "Silkie",
+"value": 14064,
+"source": "Silkie"
+},
+{
+"answer": "Striped skunk",
+"value": 9876,
+"source": "Striped_skunk"
+},
+{
+"answer": "Spinner dolphin",
+"value": 2960,
+"source": "Spinner_dolphin"
+},
+{
+"answer": "Sumatran orangutan",
+"value": 9719,
+"source": "Sumatran_orangutan"
+},
+{
+"answer": "Sculpin",
+"value": 3441,
+"source": "Sculpin"
+},
+{
+"answer": "Snowy egret",
+"value": 3929,
+"source": "Snowy_egret"
+},
+{
+"answer": "Shipworm",
+"value": 6728,
+"source": "Shipworm"
+},
+{
+"answer": "Snapper",
+"value": 713,
+"source": "Snapper"
+},
+{
+"answer": "Snub-nosed monkey",
+"value": 2392,
+"source": "Snub-nosed_monkey"
+},
+{
+"answer": "Saint Bernard",
+"value": 1524,
+"source": "Saint_Bernard"
+},
+{
+"answer": "Stickleback",
+"value": 3051,
+"source": "Stickleback"
+},
+{
+"answer": "Spotted owl",
+"value": 3165,
+"source": "Spotted_owl"
+},
+{
+"answer": "Scarab",
+"value": 686,
+"source": "Scarab"
+},
+{
+"answer": "Slipper lobster",
+"value": 4822,
+"source": "Slipper_lobster"
+},
+{
+"answer": "Siren",
+"value": 2353,
+"source": "Sirenidae"
+},
+{
+"answer": "Snowshoe hare",
+"value": 7189,
+"source": "Snowshoe_hare"
+},
+{
+"answer": "Song sparrow",
+"value": 3007,
+"source": "Song_sparrow"
+},
+{
+"answer": "Smelt",
+"value": 278,
+"source": "Smelt"
+},
+{
+"answer": "Spongy moth",
+"value": 5226,
+"source": "Lymantria_dispar"
+},
+{
+"answer": "Star-nosed mole",
+"value": 7012,
+"source": "Star-nosed_mole"
+},
+{
+"answer": "Spittlebug",
+"value": 3567,
+"source": "Cercopoidea"
+},
+{
+"answer": "Snake-necked turtle",
+"value": 1221,
+"source": "Chelidae"
+},
+{
+"answer": "Spotted salamander",
+"value": 4610,
+"source": "Spotted_salamander"
+},
+{
+"answer": "Stonefly",
+"value": 3446,
+"source": "Plecoptera"
+},
+{
+"answer": "Sitatunga",
+"value": 3239,
+"source": "Sitatunga"
+},
+{
+"answer": "Sharp-shinned hawk",
+"value": 4523,
+"source": "Sharp-shinned_hawk"
+},
+{
+"answer": "Sunbird",
+"value": 5717,
+"source": "Sunbird"
+},
+{
+"answer": "Sand fly",
+"value": 11268,
+"source": "Sandfly"
+},
+{
+"answer": "Sulcata tortoise",
+"value": 9722,
+"source": "African_spurred_tortoise"
+},
+{
+"answer": "Scarlet ibis",
+"value": 8085,
+"source": "Scarlet_ibis"
+},
+{
+"answer": "Sea krait",
+"value": 9662,
+"source": "Sea_krait"
+},
+{
+"answer": "Samoyed",
+"value": 417,
+"source": "Samoyed"
+},
+{
+"answer": "Snow crab",
+"value": 3497,
+"source": "Chionoecetes"
+},
+{
+"answer": "Scorpionfish",
+"value": 6115,
+"source": "Scorpaenidae"
+},
+{
+"answer": "Saw-scaled viper",
+"value": 8153,
+"source": "Echis"
+},
+{
+"answer": "Swamp rabbit",
+"value": 4604,
+"source": "Swamp_rabbit"
+},
+{
+"answer": "Saker Falcon",
+"value": 5438,
+"source": "Saker_falcon"
+},
+{
+"answer": "Sand flea",
+"value": 2648,
+"source": "Sand_flea"
+},
+{
+"answer": "Swallow-tailed kite",
+"value": 5248,
+"source": "Swallow-tailed_kite"
+},
+{
+"answer": "Scale insect",
+"value": 8620,
+"source": "Scale_insect"
+},
+{
+"answer": "Sage grouse",
+"value": 1225,
+"source": "Centrocercus"
+},
+{
+"answer": "Sanderling",
+"value": 3317,
+"source": "Sanderling"
+},
+{
+"answer": "Steenbok",
+"value": 2023,
+"source": "Steenbok"
+},
+{
+"answer": "Stingless bee",
+"value": 8826,
+"source": "Stingless_bee"
+},
+{
+"answer": "Skipjack",
+"value": 9697,
+"source": "Skipjack_tuna"
+},
+{
+"answer": "Shield bug",
+"value": 8562,
+"source": "Pentatomidae"
+},
+{
+"answer": "Spectacled caiman",
+"value": 6858,
+"source": "Spectacled_caiman"
+},
+{
+"answer": "Song Thrush",
+"value": 4484,
+"source": "Song_thrush"
+},
+{
+"answer": "Surgeonfish",
+"value": 4065,
+"source": "Acanthuridae"
+},
+{
+"answer": "Swainson's hawk",
+"value": 2565,
+"source": "Swainson's_hawk"
+},
+{
+"answer": "Shiner",
+"value": 683,
+"source": "Shiner_(fish)"
+},
+{
+"answer": "Sea dragon",
+"value": 514,
+"source": "Sea_Dragon"
+},
+{
+"answer": "Spitting cobra",
+"value": 5117,
+"source": "Spitting_cobra"
+},
+{
+"answer": "Scissor-tailed flycatcher",
+"value": 2549,
+"source": "Scissor-tailed_flycatcher"
+},
+{
+"answer": "Spotted skunk",
+"value": 3088,
+"source": "Spotted_skunk"
+},
+{
+"answer": "Smew",
+"value": 2621,
+"source": "Smew"
+},
+{
+"answer": "Suni",
+"value": 1283,
+"source": "Suni"
+},
+{
+"answer": "Storm petrel",
+"value": 2592,
+"source": "Storm_petrel"
+},
+{
+"answer": "Spadefoot toad",
+"value": 46,
+"source": "Spadefoot"
+},
+{
+"answer": "Sea angel",
+"value": 7370,
+"source": "Sea_angel"
+},
+{
+"answer": "Spider crab",
+"value": 1870,
+"source": "Majoidea"
+},
+{
+"answer": "Snail kite",
+"value": 1900,
+"source": "Snail_kite"
+},
+{
+"answer": "Scrub jay",
+"value": 1832,
+"source": "Aphelocoma"
+},
+{
+"answer": "Star tortoise",
+"value": 3660,
+"source": "Indian_star_tortoise"
+},
+{
+"answer": "Shingleback",
+"value": 3869,
+"source": "Tiliqua_rugosa"
+},
+{
+"answer": "Skipper",
+"value": 1120,
+"source": "Skipper"
+},
+{
+"answer": "Smooth snake",
+"value": 4291,
+"source": "Smooth_snake"
+},
+{
+"answer": "Springhare",
+"value": 2306,
+"source": "Pedetes"
+},
+{
+"answer": "Sapsucker",
+"value": 1374,
+"source": "Sapsucker"
+},
+{
+"answer": "Sunbittern",
+"value": 2423,
+"source": "Sunbittern"
+},
+{
+"answer": "Scorpionfly",
+"value": 4245,
+"source": "Mecoptera"
+},
+{
+"answer": "Snailfish",
+"value": 5144,
+"source": "Snailfish"
+},
+{
+"answer": "Sprat",
+"value": 5385,
+"source": "Sprat"
+},
+{
+"answer": "Sparrowhawk",
+"value": 2157,
+"source": "Sparrowhawk"
+},
+{
+"answer": "Spruce grouse",
+"value": 2549,
+"source": "Spruce_grouse"
+},
+{
+"answer": "Silk moth",
+"value": 395,
+"source": "Silk_moth"
+},
+{
+"answer": "Snow bunting",
+"value": 2391,
+"source": "Snow_bunting"
+},
+{
+"answer": "Sea bream",
+"value": 4651,
+"source": "Sparidae"
+},
+{
+"answer": "Scarlet tanager",
+"value": 2880,
+"source": "Scarlet_tanager"
+},
+{
+"answer": "Sweat bee",
+"value": 353,
+"source": "Sweat_bee"
+},
+{
+"answer": "Swallowtail",
+"value": 203,
+"source": "Swallowtail"
+},
+{
+"answer": "Sand lizard",
+"value": 2833,
+"source": "Sand_lizard"
+},
+{
+"answer": "Scoter",
+"value": 1030,
+"source": "Scoter"
+},
+{
+"answer": "Sea pen",
+"value": 3610,
+"source": "Sea_pen"
+},
+{
+"answer": "Squat lobster",
+"value": 4380,
+"source": "Squat_lobster"
+},
+{
+"answer": "Stilt",
+"value": 1003,
+"source": "Stilt"
+},
+{
+"answer": "Sora",
+"value": 862,
+"source": "Sora"
+},
+{
+"answer": "Shoveler",
+"value": 826,
+"source": "Spatula_(bird)"
+},
+{
+"answer": "Savannah monitor",
+"value": 1922,
+"source": "Savannah_monitor"
+},
+{
+"answer": "Stone crab",
+"value": 346,
+"source": "Stone_crab"
+},
+{
+"answer": "Sharp-tailed grouse",
+"value": 1818,
+"source": "Sharp-tailed_grouse"
+},
+{
+"answer": "Sea hare",
+"value": 3354,
+"source": "Aplysiida"
+},
+{
+"answer": "Snakehead",
+"value": 187,
+"source": "Snakehead"
+},
+{
+"answer": "Screwworm",
+"value": 2921,
+"source": "Cochliomyia"
+},
+{
+"answer": "Shovel-nosed snake",
+"value": null,
+"source": null
+},
+{
+"answer": "Sand boa",
+"value": 1722,
+"source": "Erycinae"
+},
+{
+"answer": "Sword-billed Hummingbird",
+"value": 1355,
+"source": "Sword-billed_hummingbird"
+},
+{
+"answer": "Spotted turtle",
+"value": 1538,
+"source": "Spotted_turtle"
+},
+{
+"answer": "Snakefly",
+"value": 2504,
+"source": "Snakefly"
+},
+{
+"answer": "Skimmer",
+"value": 206,
+"source": "Skimmer"
+},
+{
+"answer": "Sailfin lizard",
+"value": 1596,
+"source": "Hydrosaurus"
+},
+{
+"answer": "Shelduck",
+"value": 1303,
+"source": "Tadorna"
+},
+{
+"answer": "Squirrelfish",
+"value": 745,
+"source": "Holocentridae"
+},
+{
+"answer": "Sea butterfly",
+"value": 2861,
+"source": "Sea_butterfly"
+},
+{
+"answer": "Sally Lightfoot crab",
+"value": 3041,
+"source": "Grapsus_grapsus"
+},
+{
+"answer": "Soldier beetle",
+"value": 2096,
+"source": "Soldier_beetle"
+},
+{
+"answer": "Sunbeam snake",
+"value": 1529,
+"source": "Xenopeltis"
+},
+{
+"answer": "Sugar ant",
+"value": 368,
+"source": "Sugar_ant"
+},
+{
+"answer": "Stable fly",
+"value": 1986,
+"source": "Stable_fly"
+},
+{
+"answer": "Sea robin",
+"value": 2515,
+"source": "Triglidae"
+},
+{
+"answer": "Stonechat",
+"value": 419,
+"source": "Saxicola"
+},
+{
+"answer": "Spiny-tailed iguana",
+"value": 1136,
+"source": "Ctenosaura"
+},
+{
+"answer": "Sungazer",
+"value": 1221,
+"source": "Giant_girdled_lizard"
+},
+{
+"answer": "Scarlet snake",
+"value": 1198,
+"source": "Cemophora_coccinea"
+},
+{
+"answer": "Side-blotched lizard",
+"value": 774,
+"source": "Side-blotched_lizard"
+},
+{
+"answer": "Sheepshead",
+"value": 347,
+"source": "Sheepshead"
+},
+{
+"answer": "Sea fan",
+"value": 1441,
+"source": "Alcyonacea"
+},
+{
+"answer": "Sharp-tailed snake",
+"value": 687,
+"source": "Sharp-tailed_snake"
+},
+{
+"answer": "Sea nettle",
+"value": 1194,
+"source": "Chrysaora"
+},
+{
+"answer": "Scaup",
+"value": 124,
+"source": "Scaup"
+},
+{
+"answer": "Sand lance",
+"value": 1428,
+"source": "Sand_lance"
+},
+{
+"answer": "Staghorn coral",
+"value": 1189,
+"source": "Staghorn_coral"
+},
+{
+"answer": "Sandfish",
+"value": 116,
+"source": "Sandfish"
+},
+{
+"answer": "Squash bug",
+"value": 274,
+"source": "Squash_bug"
+},
+{
+"answer": "Sea Pig",
+"value": 499,
+"source": "Sea_pig"
+},
+{
+"answer": "Sulphur butterfly",
+"value": 179,
+"source": "Coliadinae"
+},
+{
+"answer": "Snook",
+"value": 355,
+"source": "Snook"
+},
+{
+"answer": "Soldierfish",
+"value": 182,
+"source": "Myripristinae"
+}
+]
+}

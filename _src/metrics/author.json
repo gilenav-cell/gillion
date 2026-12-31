@@ -1,0 +1,4426 @@
+{
+"question": "Name a famous author or poet",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Stephen King",
+"value": 204402,
+"source": "Stephen_King"
+},
+{
+"answer": "William Shakespeare",
+"value": 274828,
+"source": "William_Shakespeare"
+},
+{
+"answer": "J.K. Rowling",
+"value": 177408,
+"source": "J._K._Rowling"
+},
+{
+"answer": "Ernest Hemingway",
+"value": 167335,
+"source": "Ernest_Hemingway"
+},
+{
+"answer": "J.R.R. Tolkien",
+"value": 213118,
+"source": "J._R._R._Tolkien"
+},
+{
+"answer": "Jane Austen",
+"value": 139660,
+"source": "Jane_Austen"
+},
+{
+"answer": "Mark Twain",
+"value": 106972,
+"source": "Mark_Twain"
+},
+{
+"answer": "George Orwell",
+"value": 125600,
+"source": "George_Orwell"
+},
+{
+"answer": "Charles Dickens",
+"value": 97301,
+"source": "Charles_Dickens"
+},
+{
+"answer": "Agatha Christie",
+"value": 140618,
+"source": "Agatha_Christie"
+},
+{
+"answer": "Edgar Allan Poe",
+"value": 125585,
+"source": "Edgar_Allan_Poe"
+},
+{
+"answer": "Roald Dahl",
+"value": 179834,
+"source": "Roald_Dahl"
+},
+{
+"answer": "Dr. Seuss",
+"value": 81279,
+"source": "Dr._Seuss"
+},
+{
+"answer": "George R.R. Martin",
+"value": 113861,
+"source": "George_R._R._Martin"
+},
+{
+"answer": "C.S. Lewis",
+"value": 117890,
+"source": "C._S._Lewis"
+},
+{
+"answer": "John Steinbeck",
+"value": 99652,
+"source": "John_Steinbeck"
+},
+{
+"answer": "F. Scott Fitzgerald",
+"value": 72848,
+"source": "F._Scott_Fitzgerald"
+},
+{
+"answer": "Fyodor Dostoevsky",
+"value": 174503,
+"source": "Fyodor_Dostoevsky"
+},
+{
+"answer": "Homer",
+"value": 166237,
+"source": "Homer"
+},
+{
+"answer": "Oscar Wilde",
+"value": 142843,
+"source": "Oscar_Wilde"
+},
+{
+"answer": "Michael Crichton",
+"value": 94722,
+"source": "Michael_Crichton"
+},
+{
+"answer": "Maya Angelou",
+"value": 71885,
+"source": "Maya_Angelou"
+},
+{
+"answer": "Leo Tolstoy",
+"value": 88927,
+"source": "Leo_Tolstoy"
+},
+{
+"answer": "John Grisham",
+"value": 57212,
+"source": "John_Grisham"
+},
+{
+"answer": "Tom Clancy",
+"value": 69474,
+"source": "Tom_Clancy"
+},
+{
+"answer": "Isaac Asimov",
+"value": 87691,
+"source": "Isaac_Asimov"
+},
+{
+"answer": "Mary Shelley",
+"value": 92274,
+"source": "Mary_Shelley"
+},
+{
+"answer": "Harper Lee",
+"value": 46074,
+"source": "Harper_Lee"
+},
+{
+"answer": "Colleen Hoover",
+"value": 55954,
+"source": "Colleen_Hoover"
+},
+{
+"answer": "Kurt Vonnegut",
+"value": 73274,
+"source": "Kurt_Vonnegut"
+},
+{
+"answer": "Virginia Woolf",
+"value": 93537,
+"source": "Virginia_Woolf"
+},
+{
+"answer": "Dan Brown",
+"value": 44429,
+"source": "Dan_Brown"
+},
+{
+"answer": "Cormac McCarthy",
+"value": 98513,
+"source": "Cormac_McCarthy"
+},
+{
+"answer": "J.D. Salinger",
+"value": 51512,
+"source": "J._D._Salinger"
+},
+{
+"answer": "Toni Morrison",
+"value": 57255,
+"source": "Toni_Morrison"
+},
+{
+"answer": "Neil Gaiman",
+"value": 94656,
+"source": "Neil_Gaiman"
+},
+{
+"answer": "H.G. Wells",
+"value": 60597,
+"source": "H._G._Wells"
+},
+{
+"answer": "Arthur Conan Doyle",
+"value": 66568,
+"source": "Arthur_Conan_Doyle"
+},
+{
+"answer": "James Patterson",
+"value": 38751,
+"source": "James_Patterson"
+},
+{
+"answer": "Truman Capote",
+"value": 78073,
+"source": "Truman_Capote"
+},
+{
+"answer": "James Joyce",
+"value": 66319,
+"source": "James_Joyce"
+},
+{
+"answer": "Franz Kafka",
+"value": 140479,
+"source": "Franz_Kafka"
+},
+{
+"answer": "Margaret Atwood",
+"value": 78794,
+"source": "Margaret_Atwood"
+},
+{
+"answer": "Emily Dickinson",
+"value": 45965,
+"source": "Emily_Dickinson"
+},
+{
+"answer": "William Faulkner",
+"value": 59732,
+"source": "William_Faulkner"
+},
+{
+"answer": "Walt Whitman",
+"value": 45795,
+"source": "Walt_Whitman"
+},
+{
+"answer": "Suzanne Collins",
+"value": 36698,
+"source": "Suzanne_Collins"
+},
+{
+"answer": "Charlotte Bronte",
+"value": 52253,
+"source": "Charlotte_Brontë"
+},
+{
+"answer": "Stephenie Meyer",
+"value": 36044,
+"source": "Stephenie_Meyer"
+},
+{
+"answer": "Jules Verne",
+"value": 45851,
+"source": "Jules_Verne"
+},
+{
+"answer": "Alexandre Dumas",
+"value": 81114,
+"source": "Alexandre_Dumas"
+},
+{
+"answer": "Bram Stoker",
+"value": 46199,
+"source": "Bram_Stoker"
+},
+{
+"answer": "Ray Bradbury",
+"value": 43021,
+"source": "Ray_Bradbury"
+},
+{
+"answer": "Victor Hugo",
+"value": 64381,
+"source": "Victor_Hugo"
+},
+{
+"answer": "Lewis Carroll",
+"value": 57252,
+"source": "Lewis_Carroll"
+},
+{
+"answer": "Brandon Sanderson",
+"value": 89871,
+"source": "Brandon_Sanderson"
+},
+{
+"answer": "Sarah J. Maas",
+"value": 72460,
+"source": "Sarah_J._Maas"
+},
+{
+"answer": "Shel Silverstein",
+"value": 49186,
+"source": "Shel_Silverstein"
+},
+{
+"answer": "Herman Melville",
+"value": 41722,
+"source": "Herman_Melville"
+},
+{
+"answer": "Jack London",
+"value": 43269,
+"source": "Jack_London"
+},
+{
+"answer": "Hans Christian Andersen",
+"value": 50909,
+"source": "Hans_Christian_Andersen"
+},
+{
+"answer": "Nicholas Sparks",
+"value": 27024,
+"source": "Nicholas_Sparks"
+},
+{
+"answer": "Robert Frost",
+"value": 31257,
+"source": "Robert_Frost"
+},
+{
+"answer": "Louisa May Alcott",
+"value": 31607,
+"source": "Louisa_May_Alcott"
+},
+{
+"answer": "The Brothers Grimm",
+"value": 41385,
+"source": "Brothers_Grimm"
+},
+{
+"answer": "Frank Herbert",
+"value": 52271,
+"source": "Frank_Herbert"
+},
+{
+"answer": "Rick Riordan",
+"value": 34522,
+"source": "Rick_Riordan"
+},
+{
+"answer": "Freida McFadden",
+"value": 63271,
+"source": "Freida_McFadden"
+},
+{
+"answer": "Gabriel Garcia Marquez",
+"value": 40760,
+"source": "Gabriel_García_Márquez"
+},
+{
+"answer": "Terry Pratchett",
+"value": 49990,
+"source": "Terry_Pratchett"
+},
+{
+"answer": "Ian Fleming",
+"value": 117679,
+"source": "Ian_Fleming"
+},
+{
+"answer": "Danielle Steel",
+"value": 21765,
+"source": "Danielle_Steel"
+},
+{
+"answer": "Anne Rice",
+"value": 49214,
+"source": "Anne_Rice"
+},
+{
+"answer": "R.L. Stine",
+"value": 31688,
+"source": "R._L._Stine"
+},
+{
+"answer": "Harlan Coben",
+"value": 61293,
+"source": "Harlan_Coben"
+},
+{
+"answer": "Nathaniel Hawthorne",
+"value": 27435,
+"source": "Nathaniel_Hawthorne"
+},
+{
+"answer": "Rebecca Yarros",
+"value": 39796,
+"source": "Rebecca_Yarros"
+},
+{
+"answer": "Douglas Adams",
+"value": 38312,
+"source": "Douglas_Adams"
+},
+{
+"answer": "Lee Child",
+"value": 38196,
+"source": "Lee_Child"
+},
+{
+"answer": "James Baldwin",
+"value": 70229,
+"source": "James_Baldwin"
+},
+{
+"answer": "Salman Rushdie",
+"value": 85051,
+"source": "Salman_Rushdie"
+},
+{
+"answer": "Sylvia Plath",
+"value": 107547,
+"source": "Sylvia_Plath"
+},
+{
+"answer": "Malcolm Gladwell",
+"value": 29469,
+"source": "Malcolm_Gladwell"
+},
+{
+"answer": "Ayn Rand",
+"value": 102257,
+"source": "Ayn_Rand"
+},
+{
+"answer": "John le Carre",
+"value": 51183,
+"source": "John_le_Carré"
+},
+{
+"answer": "Aesop",
+"value": 24126,
+"source": "Aesop"
+},
+{
+"answer": "Dante",
+"value": 79333,
+"source": "Dante_Alighieri"
+},
+{
+"answer": "Haruki Murakami",
+"value": 70492,
+"source": "Haruki_Murakami"
+},
+{
+"answer": "Judy Blume",
+"value": 21736,
+"source": "Judy_Blume"
+},
+{
+"answer": "Kazuo Ishiguro",
+"value": 62145,
+"source": "Kazuo_Ishiguro"
+},
+{
+"answer": "E.B. White",
+"value": 21439,
+"source": "E._B._White"
+},
+{
+"answer": "Michael Connelly",
+"value": 34820,
+"source": "Michael_Connelly"
+},
+{
+"answer": "Paulo Coelho",
+"value": 22654,
+"source": "Paulo_Coelho"
+},
+{
+"answer": "Michael Lewis",
+"value": 23388,
+"source": "Michael_Lewis"
+},
+{
+"answer": "Albert Camus",
+"value": 89974,
+"source": "Albert_Camus"
+},
+{
+"answer": "Kristin Hannah",
+"value": 26228,
+"source": "Kristin_Hannah"
+},
+{
+"answer": "Khaled Hosseini",
+"value": 20836,
+"source": "Khaled_Hosseini"
+},
+{
+"answer": "Richard Wright",
+"value": 42427,
+"source": "Richard_Wright_(musician)"
+},
+{
+"answer": "Henry David Thoreau",
+"value": 46328,
+"source": "Henry_David_Thoreau"
+},
+{
+"answer": "Thomas Mann",
+"value": 60757,
+"source": "Thomas_Mann"
+},
+{
+"answer": "Goethe",
+"value": 61326,
+"source": "Johann_Wolfgang_von_Goethe"
+},
+{
+"answer": "Jeffrey Archer",
+"value": 27887,
+"source": "Jeffrey_Archer"
+},
+{
+"answer": "John Green",
+"value": 46760,
+"source": "John_Green"
+},
+{
+"answer": "Taylor Jenkins Reid",
+"value": 20536,
+"source": "Taylor_Jenkins_Reid"
+},
+{
+"answer": "Larry McMurtry",
+"value": 33553,
+"source": "Larry_McMurtry"
+},
+{
+"answer": "Voltaire",
+"value": 63566,
+"source": "Voltaire"
+},
+{
+"answer": "Jorge Luis Borges",
+"value": 40152,
+"source": "Jorge_Luis_Borges"
+},
+{
+"answer": "Lord Byron",
+"value": 85341,
+"source": "Lord_Byron"
+},
+{
+"answer": "Jean-Paul Sartre",
+"value": 57081,
+"source": "Jean-Paul_Sartre"
+},
+{
+"answer": "Ralph Waldo Emerson",
+"value": 39971,
+"source": "Ralph_Waldo_Emerson"
+},
+{
+"answer": "Vladimir Nabokov",
+"value": 54336,
+"source": "Vladimir_Nabokov"
+},
+{
+"answer": "Alice Walker",
+"value": 29484,
+"source": "Alice_Walker"
+},
+{
+"answer": "Ken Follett",
+"value": 23130,
+"source": "Ken_Follett"
+},
+{
+"answer": "Tana French",
+"value": 21443,
+"source": "Tana_French"
+},
+{
+"answer": "Raymond Chandler",
+"value": 26125,
+"source": "Raymond_Chandler"
+},
+{
+"answer": "Gillian Flynn",
+"value": 17423,
+"source": "Gillian_Flynn"
+},
+{
+"answer": "Chaucer",
+"value": 38192,
+"source": "Geoffrey_Chaucer"
+},
+{
+"answer": "Isabel Allende",
+"value": 32821,
+"source": "Isabel_Allende"
+},
+{
+"answer": "Brene Brown",
+"value": 17430,
+"source": "Brené_Brown"
+},
+{
+"answer": "Hunter S. Thompson",
+"value": 95647,
+"source": "Hunter_S._Thompson"
+},
+{
+"answer": "William Blake",
+"value": 50957,
+"source": "William_Blake"
+},
+{
+"answer": "David Baldacci",
+"value": 18209,
+"source": "David_Baldacci"
+},
+{
+"answer": "Marcel Proust",
+"value": 41606,
+"source": "Marcel_Proust"
+},
+{
+"answer": "Percy Bysshe Shelley",
+"value": 52072,
+"source": "Percy_Bysshe_Shelley"
+},
+{
+"answer": "Hermann Hesse",
+"value": 36857,
+"source": "Hermann_Hesse"
+},
+{
+"answer": "T.S. Eliot",
+"value": 54490,
+"source": "T._S._Eliot"
+},
+{
+"answer": "Anton Chekhov",
+"value": 42002,
+"source": "Anton_Chekhov"
+},
+{
+"answer": "Alexander Pushkin",
+"value": 44992,
+"source": "Alexander_Pushkin"
+},
+{
+"answer": "Virgil",
+"value": 45758,
+"source": "Virgil"
+},
+{
+"answer": "Langston Hughes",
+"value": 30101,
+"source": "Langston_Hughes"
+},
+{
+"answer": "Dean Koontz",
+"value": 16492,
+"source": "Dean_Koontz"
+},
+{
+"answer": "Clive Cussler",
+"value": 18644,
+"source": "Clive_Cussler"
+},
+{
+"answer": "Dashiell Hammett",
+"value": 20720,
+"source": "Dashiell_Hammett"
+},
+{
+"answer": "Jack Kerouac",
+"value": 57821,
+"source": "Jack_Kerouac"
+},
+{
+"answer": "William S. Burroughs",
+"value": 58821,
+"source": "William_S._Burroughs"
+},
+{
+"answer": "Emily Henry",
+"value": 14391,
+"source": "Emily_Henry"
+},
+{
+"answer": "Patricia Cornwell",
+"value": 19218,
+"source": "Patricia_Cornwell"
+},
+{
+"answer": "W.B. Yeats",
+"value": 44534,
+"source": "W._B._Yeats"
+},
+{
+"answer": "Aleksandr Solzhenitsyn",
+"value": 34720,
+"source": "Aleksandr_Solzhenitsyn"
+},
+{
+"answer": "Stephen Hawking",
+"value": 183478,
+"source": "Stephen_Hawking"
+},
+{
+"answer": "Karl Marx",
+"value": 177449,
+"source": "Karl_Marx"
+},
+{
+"answer": "Joan Didion",
+"value": 57139,
+"source": "Joan_Didion"
+},
+{
+"answer": "Jackie Collins",
+"value": 17915,
+"source": "Jackie_Collins"
+},
+{
+"answer": "Benjamin Franklin",
+"value": 166033,
+"source": "Benjamin_Franklin"
+},
+{
+"answer": "Umberto Eco",
+"value": 27258,
+"source": "Umberto_Eco"
+},
+{
+"answer": "Marcus Aurelius",
+"value": 158108,
+"source": "Marcus_Aurelius"
+},
+{
+"answer": "Charles Bukowski",
+"value": 50342,
+"source": "Charles_Bukowski"
+},
+{
+"answer": "Helen Keller",
+"value": 153595,
+"source": "Helen_Keller"
+},
+{
+"answer": "Friedrich Nietzsche",
+"value": 143804,
+"source": "Friedrich_Nietzsche"
+},
+{
+"answer": "Arthur Miller",
+"value": 70937,
+"source": "Arthur_Miller"
+},
+{
+"answer": "Sam Shepard",
+"value": 142834,
+"source": "Sam_Shepard"
+},
+{
+"answer": "Anne Frank",
+"value": 141008,
+"source": "Anne_Frank"
+},
+{
+"answer": "Pablo Neruda",
+"value": 22776,
+"source": "Pablo_Neruda"
+},
+{
+"answer": "Sigmund Freud",
+"value": 132962,
+"source": "Sigmund_Freud"
+},
+{
+"answer": "Elmore Leonard",
+"value": 18431,
+"source": "Elmore_Leonard"
+},
+{
+"answer": "Allen Ginsberg",
+"value": 45941,
+"source": "Allen_Ginsberg"
+},
+{
+"answer": "Ezra Pound",
+"value": 43475,
+"source": "Ezra_Pound"
+},
+{
+"answer": "Niccolò Machiavelli",
+"value": 108696,
+"source": "Niccolò_Machiavelli"
+},
+{
+"answer": "John Keats",
+"value": 35226,
+"source": "John_Keats"
+},
+{
+"answer": "Zora Neale Hurston",
+"value": 19831,
+"source": "Zora_Neale_Hurston"
+},
+{
+"answer": "John Milton",
+"value": 32996,
+"source": "John_Milton"
+},
+{
+"answer": "Aristotle",
+"value": 102024,
+"source": "Aristotle"
+},
+{
+"answer": "H. P. Lovecraft",
+"value": 98270,
+"source": "H._P._Lovecraft"
+},
+{
+"answer": "Antoine de Saint-Exupery",
+"value": 28198,
+"source": "Antoine_de_Saint-Exupéry"
+},
+{
+"answer": "Carl Sagan",
+"value": 96988,
+"source": "Carl_Sagan"
+},
+{
+"answer": "Plato",
+"value": 96779,
+"source": "Plato"
+},
+{
+"answer": "Beverly Cleary",
+"value": 10102,
+"source": "Beverly_Cleary"
+},
+{
+"answer": "Gore Vidal",
+"value": 46334,
+"source": "Gore_Vidal"
+},
+{
+"answer": "Chimamanda Ngozi Adichie",
+"value": 19939,
+"source": "Chimamanda_Ngozi_Adichie"
+},
+{
+"answer": "Leonard Cohen",
+"value": 95292,
+"source": "Leonard_Cohen"
+},
+{
+"answer": "Miguel de Cervantes",
+"value": 30517,
+"source": "Miguel_de_Cervantes"
+},
+{
+"answer": "Jodi Picoult",
+"value": 13706,
+"source": "Jodi_Picoult"
+},
+{
+"answer": "Colson Whitehead",
+"value": 19312,
+"source": "Colson_Whitehead"
+},
+{
+"answer": "Michelle Obama",
+"value": 89275,
+"source": "Michelle_Obama"
+},
+{
+"answer": "Jordan Peterson",
+"value": 88636,
+"source": "Jordan_Peterson"
+},
+{
+"answer": "Dylan Thomas",
+"value": 35179,
+"source": "Dylan_Thomas"
+},
+{
+"answer": "Neil deGrasse Tyson",
+"value": 85319,
+"source": "Neil_deGrasse_Tyson"
+},
+{
+"answer": "Tennessee Williams",
+"value": 51242,
+"source": "Tennessee_Williams"
+},
+{
+"answer": "Charles Darwin",
+"value": 84257,
+"source": "Charles_Darwin"
+},
+{
+"answer": "Noam Chomsky",
+"value": 82452,
+"source": "Noam_Chomsky"
+},
+{
+"answer": "Rabindranath Tagore",
+"value": 82166,
+"source": "Rabindranath_Tagore"
+},
+{
+"answer": "Chinua Achebe",
+"value": 19220,
+"source": "Chinua_Achebe"
+},
+{
+"answer": "Thomas More",
+"value": 81494,
+"source": "Thomas_More"
+},
+{
+"answer": "Frederick Douglass",
+"value": 81064,
+"source": "Frederick_Douglass"
+},
+{
+"answer": "William Wordsworth",
+"value": 30047,
+"source": "William_Wordsworth"
+},
+{
+"answer": "Yukio Mishima",
+"value": 78300,
+"source": "Yukio_Mishima"
+},
+{
+"answer": "Ta-Nehisi Coates",
+"value": 18454,
+"source": "Ta-Nehisi_Coates"
+},
+{
+"answer": "Richard Dawkins",
+"value": 74570,
+"source": "Richard_Dawkins"
+},
+{
+"answer": "Christopher Hitchens",
+"value": 73555,
+"source": "Christopher_Hitchens"
+},
+{
+"answer": "Rudyard Kipling",
+"value": 73033,
+"source": "Rudyard_Kipling"
+},
+{
+"answer": "Delia Owens",
+"value": 12918,
+"source": "Delia_Owens"
+},
+{
+"answer": "Laura Ingalls Wilder",
+"value": 71061,
+"source": "Laura_Ingalls_Wilder"
+},
+{
+"answer": "Frederick Forsyth",
+"value": 16341,
+"source": "Frederick_Forsyth"
+},
+{
+"answer": "Elena Ferrante",
+"value": 21423,
+"source": "Elena_Ferrante"
+},
+{
+"answer": "James Clear",
+"value": 10495,
+"source": "James_Clear"
+},
+{
+"answer": "Cicero",
+"value": 65289,
+"source": "Cicero"
+},
+{
+"answer": "Confucius",
+"value": 61305,
+"source": "Confucius"
+},
+{
+"answer": "Louis L'Amour",
+"value": 15976,
+"source": "Louis_L'Amour"
+},
+{
+"answer": "Hannah Arendt",
+"value": 59838,
+"source": "Hannah_Arendt"
+},
+{
+"answer": "Tony Robbins",
+"value": 57537,
+"source": "Tony_Robbins"
+},
+{
+"answer": "Alfred, Lord Tennyson",
+"value": 26891,
+"source": "Alfred,_Lord_Tennyson"
+},
+{
+"answer": "Richard Osman",
+"value": 55278,
+"source": "Richard_Osman"
+},
+{
+"answer": "Norman Mailer",
+"value": 33316,
+"source": "Norman_Mailer"
+},
+{
+"answer": "Rumi",
+"value": 54261,
+"source": "Rumi"
+},
+{
+"answer": "Angela Davis",
+"value": 53177,
+"source": "Angela_Davis"
+},
+{
+"answer": "Flannery O'Connor",
+"value": 37276,
+"source": "Flannery_O'Connor"
+},
+{
+"answer": "Gloria Steinem",
+"value": 52994,
+"source": "Gloria_Steinem"
+},
+{
+"answer": "Robert Ludlum",
+"value": 12553,
+"source": "Robert_Ludlum"
+},
+{
+"answer": "Arundhati Roy",
+"value": 51776,
+"source": "Arundhati_Roy"
+},
+{
+"answer": "Clive Barker",
+"value": 51628,
+"source": "Clive_Barker"
+},
+{
+"answer": "George Eliot",
+"value": 46563,
+"source": "George_Eliot"
+},
+{
+"answer": "Philip K. Dick",
+"value": 75707,
+"source": "Philip_K._Dick"
+},
+{
+"answer": "Ursula K. Le Guin",
+"value": 70227,
+"source": "Ursula_K._Le_Guin"
+},
+{
+"answer": "Thomas Pynchon",
+"value": 48651,
+"source": "Thomas_Pynchon"
+},
+{
+"answer": "Jean-Jacques Rousseau",
+"value": 48010,
+"source": "Jean-Jacques_Rousseau"
+},
+{
+"answer": "W. E. B. Du Bois",
+"value": 47657,
+"source": "W._E._B._Du_Bois"
+},
+{
+"answer": "Noël Coward",
+"value": 47503,
+"source": "Noël_Coward"
+},
+{
+"answer": "Mel Robbins",
+"value": 47121,
+"source": "Mel_Robbins"
+},
+{
+"answer": "Simone de Beauvoir",
+"value": 46649,
+"source": "Simone_de_Beauvoir"
+},
+{
+"answer": "David Walliams",
+"value": 46385,
+"source": "David_Walliams"
+},
+{
+"answer": "Arthur C. Clarke",
+"value": 63648,
+"source": "Arthur_C._Clarke"
+},
+{
+"answer": "Susan Sontag",
+"value": 30172,
+"source": "Susan_Sontag"
+},
+{
+"answer": "Sidney Sheldon",
+"value": 11702,
+"source": "Sidney_Sheldon"
+},
+{
+"answer": "Adam Smith",
+"value": 45676,
+"source": "Adam_Smith"
+},
+{
+"answer": "Mario Vargas Llosa",
+"value": 17650,
+"source": "Mario_Vargas_Llosa"
+},
+{
+"answer": "bell hooks",
+"value": 45293,
+"source": "Bell_hooks"
+},
+{
+"answer": "Robert Louis Stevenson",
+"value": 44833,
+"source": "Robert_Louis_Stevenson"
+},
+{
+"answer": "Philip Roth",
+"value": 29453,
+"source": "Philip_Roth"
+},
+{
+"answer": "Thomas Paine",
+"value": 43866,
+"source": "Thomas_Paine"
+},
+{
+"answer": "Liane Moriarty",
+"value": 9533,
+"source": "Liane_Moriarty"
+},
+{
+"answer": "Samuel Beckett",
+"value": 43804,
+"source": "Samuel_Beckett"
+},
+{
+"answer": "Veronica Roth",
+"value": 9824,
+"source": "Veronica_Roth"
+},
+{
+"answer": "Sam Harris",
+"value": 43395,
+"source": "Sam_Harris"
+},
+{
+"answer": "George Bernard Shaw",
+"value": 42610,
+"source": "George_Bernard_Shaw"
+},
+{
+"answer": "D. H. Lawrence",
+"value": 41038,
+"source": "D._H._Lawrence"
+},
+{
+"answer": "Booker T. Washington",
+"value": 40979,
+"source": "Booker_T._Washington"
+},
+{
+"answer": "Henry James",
+"value": 32158,
+"source": "Henry_James"
+},
+{
+"answer": "Aldous Huxley",
+"value": 57539,
+"source": "Aldous_Huxley"
+},
+{
+"answer": "W.H. Auden",
+"value": 23397,
+"source": "W._H._Auden"
+},
+{
+"answer": "Eugene O'Neill",
+"value": 30653,
+"source": "Eugene_O'Neill"
+},
+{
+"answer": "Graham Greene",
+"value": 39510,
+"source": "Graham_Greene"
+},
+{
+"answer": "G. K. Chesterton",
+"value": 39254,
+"source": "G._K._Chesterton"
+},
+{
+"answer": "Viktor Frankl",
+"value": 39192,
+"source": "Viktor_Frankl"
+},
+{
+"answer": "Harlan Ellison",
+"value": 38877,
+"source": "Harlan_Ellison"
+},
+{
+"answer": "Andy Weir",
+"value": 117991,
+"source": "Andy_Weir"
+},
+{
+"answer": "Patricia Highsmith",
+"value": 38699,
+"source": "Patricia_Highsmith"
+},
+{
+"answer": "Enid Blyton",
+"value": 38590,
+"source": "Enid_Blyton"
+},
+{
+"answer": "David Foster Wallace",
+"value": 89640,
+"source": "David_Foster_Wallace"
+},
+{
+"answer": "Patrick Radden Keefe",
+"value": 36886,
+"source": "Patrick_Radden_Keefe"
+},
+{
+"answer": "Nora Roberts",
+"value": 15362,
+"source": "Nora_Roberts"
+},
+{
+"answer": "Sappho",
+"value": 36814,
+"source": "Sappho"
+},
+{
+"answer": "David Mamet",
+"value": 35850,
+"source": "David_Mamet"
+},
+{
+"answer": "Daphne du Maurier",
+"value": 35733,
+"source": "Daphne_du_Maurier"
+},
+{
+"answer": "Pierce Brown",
+"value": 35687,
+"source": "Pierce_Brown"
+},
+{
+"answer": "Beatrix Potter",
+"value": 39300,
+"source": "Beatrix_Potter"
+},
+{
+"answer": "Osamu Dazai",
+"value": 35243,
+"source": "Osamu_Dazai"
+},
+{
+"answer": "Thomas Hardy",
+"value": 32238,
+"source": "Thomas_Hardy"
+},
+{
+"answer": "Mary Wollstonecraft",
+"value": 34590,
+"source": "Mary_Wollstonecraft"
+},
+{
+"answer": "Anthony Horowitz",
+"value": 34500,
+"source": "Anthony_Horowitz"
+},
+{
+"answer": "Khalil Gibran",
+"value": 34159,
+"source": "Kahlil_Gibran"
+},
+{
+"answer": "Ann Patchett",
+"value": 33859,
+"source": "Ann_Patchett"
+},
+{
+"answer": "Sue Grafton",
+"value": 9626,
+"source": "Sue_Grafton"
+},
+{
+"answer": "Joseph Conrad",
+"value": 34176,
+"source": "Joseph_Conrad"
+},
+{
+"answer": "Federico García Lorca",
+"value": 33343,
+"source": "Federico_García_Lorca"
+},
+{
+"answer": "Italo Calvino",
+"value": 15009,
+"source": "Italo_Calvino"
+},
+{
+"answer": "Ted Hughes",
+"value": 33224,
+"source": "Ted_Hughes"
+},
+{
+"answer": "Joe Hill",
+"value": 32834,
+"source": "Joe_Hill_(writer)"
+},
+{
+"answer": "Edith Wharton",
+"value": 26177,
+"source": "Edith_Wharton"
+},
+{
+"answer": "Christopher Marlowe",
+"value": 32134,
+"source": "Christopher_Marlowe"
+},
+{
+"answer": "Gustave Flaubert",
+"value": 15930,
+"source": "Gustave_Flaubert"
+},
+{
+"answer": "Elizabeth Gilbert",
+"value": 31944,
+"source": "Elizabeth_Gilbert"
+},
+{
+"answer": "Robert A. Heinlein",
+"value": 40538,
+"source": "Robert_A._Heinlein"
+},
+{
+"answer": "Zane Grey",
+"value": 10475,
+"source": "Zane_Grey"
+},
+{
+"answer": "Milan Kundera",
+"value": 14417,
+"source": "Milan_Kundera"
+},
+{
+"answer": "Moliere",
+"value": 16034,
+"source": "Molière"
+},
+{
+"answer": "Gertrude Stein",
+"value": 31042,
+"source": "Gertrude_Stein"
+},
+{
+"answer": "Walter Scott",
+"value": 30971,
+"source": "Walter_Scott"
+},
+{
+"answer": "W. Somerset Maugham",
+"value": 30858,
+"source": "W._Somerset_Maugham"
+},
+{
+"answer": "Bertolt Brecht",
+"value": 30715,
+"source": "Bertolt_Brecht"
+},
+{
+"answer": "Tom Wolfe",
+"value": 20545,
+"source": "Tom_Wolfe"
+},
+{
+"answer": "Upton Sinclair",
+"value": 26163,
+"source": "Upton_Sinclair"
+},
+{
+"answer": "Ken Kesey",
+"value": 30362,
+"source": "Ken_Kesey"
+},
+{
+"answer": "Evelyn Waugh",
+"value": 30350,
+"source": "Evelyn_Waugh"
+},
+{
+"answer": "Eckhart Tolle",
+"value": 29881,
+"source": "Eckhart_Tolle"
+},
+{
+"answer": "Ralph Ellison",
+"value": 10320,
+"source": "Ralph_Ellison"
+},
+{
+"answer": "Samuel Johnson",
+"value": 29877,
+"source": "Samuel_Johnson"
+},
+{
+"answer": "Shirley Jackson",
+"value": 29082,
+"source": "Shirley_Jackson"
+},
+{
+"answer": "Jack Carr",
+"value": 28929,
+"source": "Jack_Carr_(writer)"
+},
+{
+"answer": "Sun Tzu",
+"value": 28905,
+"source": "Sun_Tzu"
+},
+{
+"answer": "Elie Wiesel",
+"value": 28843,
+"source": "Elie_Wiesel"
+},
+{
+"answer": "A.A. Milne",
+"value": 30553,
+"source": "A._A._Milne"
+},
+{
+"answer": "Robin Hobb",
+"value": 28254,
+"source": "Robin_Hobb"
+},
+{
+"answer": "Anne Bronte",
+"value": 27207,
+"source": "Anne_Brontë"
+},
+{
+"answer": "Boris Pasternak",
+"value": 15599,
+"source": "Boris_Pasternak"
+},
+{
+"answer": "Tom Stoppard",
+"value": 27700,
+"source": "Tom_Stoppard"
+},
+{
+"answer": "E. M. Forster",
+"value": 27562,
+"source": "E._M._Forster"
+},
+{
+"answer": "V. C. Andrews",
+"value": 27492,
+"source": "V._C._Andrews"
+},
+{
+"answer": "Émile Zola",
+"value": 27446,
+"source": "Émile_Zola"
+},
+{
+"answer": "Lois Lowry",
+"value": 12480,
+"source": "Lois_Lowry"
+},
+{
+"answer": "Honoré de Balzac",
+"value": 27397,
+"source": "Honoré_de_Balzac"
+},
+{
+"answer": "Octavia Butler",
+"value": 36431,
+"source": "Octavia_E._Butler"
+},
+{
+"answer": "Stefan Zweig",
+"value": 26833,
+"source": "Stefan_Zweig"
+},
+{
+"answer": "L. Frank Baum",
+"value": 26811,
+"source": "L._Frank_Baum"
+},
+{
+"answer": "J.M. Barrie",
+"value": 27871,
+"source": "J._M._Barrie"
+},
+{
+"answer": "Mary Higgins Clark",
+"value": 7830,
+"source": "Mary_Higgins_Clark"
+},
+{
+"answer": "Mario Puzo",
+"value": 26435,
+"source": "Mario_Puzo"
+},
+{
+"answer": "John Muir",
+"value": 26396,
+"source": "John_Muir"
+},
+{
+"answer": "S. E. Hinton",
+"value": 26257,
+"source": "S._E._Hinton"
+},
+{
+"answer": "William Gibson",
+"value": 33558,
+"source": "William_Gibson"
+},
+{
+"answer": "Jonathan Swift",
+"value": 27216,
+"source": "Jonathan_Swift"
+},
+{
+"answer": "Oliver Sacks",
+"value": 26017,
+"source": "Oliver_Sacks"
+},
+{
+"answer": "Washington Irving",
+"value": 23060,
+"source": "Washington_Irving"
+},
+{
+"answer": "Arthur Rimbaud",
+"value": 25535,
+"source": "Arthur_Rimbaud"
+},
+{
+"answer": "John Ruskin",
+"value": 25357,
+"source": "John_Ruskin"
+},
+{
+"answer": "Barbara Kingsolver",
+"value": 25354,
+"source": "Barbara_Kingsolver"
+},
+{
+"answer": "David Sedaris",
+"value": 52987,
+"source": "David_Sedaris"
+},
+{
+"answer": "Dave Ramsey",
+"value": 25289,
+"source": "Dave_Ramsey"
+},
+{
+"answer": "J. G. Ballard",
+"value": 25258,
+"source": "J._G._Ballard"
+},
+{
+"answer": "Aeschylus",
+"value": 25191,
+"source": "Aeschylus"
+},
+{
+"answer": "Dorothy Parker",
+"value": 25111,
+"source": "Dorothy_Parker"
+},
+{
+"answer": "Mary Oliver",
+"value": 24916,
+"source": "Mary_Oliver"
+},
+{
+"answer": "Henrik Ibsen",
+"value": 24876,
+"source": "Henrik_Ibsen"
+},
+{
+"answer": "P. G. Wodehouse",
+"value": 24725,
+"source": "P._G._Wodehouse"
+},
+{
+"answer": "Ovid",
+"value": 24543,
+"source": "Ovid"
+},
+{
+"answer": "Joe Abercrombie",
+"value": 24241,
+"source": "Joe_Abercrombie"
+},
+{
+"answer": "Robert Caro",
+"value": 23975,
+"source": "Robert_Caro"
+},
+{
+"answer": "Bret Easton Ellis",
+"value": 45342,
+"source": "Bret_Easton_Ellis"
+},
+{
+"answer": "Paul Theroux",
+"value": 23886,
+"source": "Paul_Theroux"
+},
+{
+"answer": "Edgar Rice Burroughs",
+"value": 23856,
+"source": "Edgar_Rice_Burroughs"
+},
+{
+"answer": "Robert Burns",
+"value": 23747,
+"source": "Robert_Burns"
+},
+{
+"answer": "Liu Cixin",
+"value": 23654,
+"source": "Liu_Cixin"
+},
+{
+"answer": "Rainer Maria Rilke",
+"value": 23596,
+"source": "Rainer_Maria_Rilke"
+},
+{
+"answer": "Tove Jansson",
+"value": 23471,
+"source": "Tove_Jansson"
+},
+{
+"answer": "Neil Simon",
+"value": 23461,
+"source": "Neil_Simon"
+},
+{
+"answer": "Nassim Nicholas Taleb",
+"value": 23449,
+"source": "Nassim_Nicholas_Taleb"
+},
+{
+"answer": "George Sand",
+"value": 23413,
+"source": "George_Sand"
+},
+{
+"answer": "Robert E. Howard",
+"value": 23198,
+"source": "Robert_E._Howard"
+},
+{
+"answer": "Siegfried Sassoon",
+"value": 23117,
+"source": "Siegfried_Sassoon"
+},
+{
+"answer": "Yuval Noah Harari",
+"value": 50015,
+"source": "Yuval_Noah_Harari"
+},
+{
+"answer": "Nikolai Gogol",
+"value": 23032,
+"source": "Nikolai_Gogol"
+},
+{
+"answer": "Erich Maria Remarque",
+"value": 22912,
+"source": "Erich_Maria_Remarque"
+},
+{
+"answer": "Daniel Kahneman",
+"value": 22662,
+"source": "Daniel_Kahneman"
+},
+{
+"answer": "L. M. Montgomery",
+"value": 22299,
+"source": "Lucy_Maud_Montgomery"
+},
+{
+"answer": "Iain M. Banks",
+"value": 22138,
+"source": "Iain_Banks"
+},
+{
+"answer": "Charles Baudelaire",
+"value": 22061,
+"source": "Charles_Baudelaire"
+},
+{
+"answer": "John Updike",
+"value": 17805,
+"source": "John_Updike"
+},
+{
+"answer": "Steven Pinker",
+"value": 21797,
+"source": "Steven_Pinker"
+},
+{
+"answer": "Samuel Taylor Coleridge",
+"value": 21687,
+"source": "Samuel_Taylor_Coleridge"
+},
+{
+"answer": "Elif Shafak",
+"value": 21524,
+"source": "Elif_Shafak"
+},
+{
+"answer": "Robert Browning",
+"value": 13749,
+"source": "Robert_Browning"
+},
+{
+"answer": "Carlos Castaneda",
+"value": 21382,
+"source": "Carlos_Castaneda"
+},
+{
+"answer": "Robert Kiyosaki",
+"value": 21307,
+"source": "Robert_Kiyosaki"
+},
+{
+"answer": "Euripides",
+"value": 21046,
+"source": "Euripides"
+},
+{
+"answer": "Seamus Heaney",
+"value": 15082,
+"source": "Seamus_Heaney"
+},
+{
+"answer": "China Miéville",
+"value": 21013,
+"source": "China_Miéville"
+},
+{
+"answer": "Sophocles",
+"value": 20930,
+"source": "Sophocles"
+},
+{
+"answer": "Ocean Vuong",
+"value": 20899,
+"source": "Ocean_Vuong"
+},
+{
+"answer": "Robert Graves",
+"value": 20879,
+"source": "Robert_Graves"
+},
+{
+"answer": "Lucy Foley",
+"value": 5615,
+"source": "Lucy_Foley"
+},
+{
+"answer": "Fredrik Backman",
+"value": 20522,
+"source": "Fredrik_Backman"
+},
+{
+"answer": "Napoleon Hill",
+"value": 20483,
+"source": "Napoleon_Hill"
+},
+{
+"answer": "Harriet Beecher Stowe",
+"value": 20430,
+"source": "Harriet_Beecher_Stowe"
+},
+{
+"answer": "Kathryn Stockett",
+"value": 20353,
+"source": "Kathryn_Stockett"
+},
+{
+"answer": "Doris Lessing",
+"value": 20261,
+"source": "Doris_Lessing"
+},
+{
+"answer": "Stieg Larsson",
+"value": 20254,
+"source": "Stieg_Larsson"
+},
+{
+"answer": "Dan Simmons",
+"value": 20167,
+"source": "Dan_Simmons"
+},
+{
+"answer": "Michael Moorcock",
+"value": 20161,
+"source": "Michael_Moorcock"
+},
+{
+"answer": "Harold Pinter",
+"value": 20095,
+"source": "Harold_Pinter"
+},
+{
+"answer": "Janet Evanovich",
+"value": 6259,
+"source": "Janet_Evanovich"
+},
+{
+"answer": "Donna Tartt",
+"value": 32185,
+"source": "Donna_Tartt"
+},
+{
+"answer": "Petrarch",
+"value": 20030,
+"source": "Petrarch"
+},
+{
+"answer": "Maxim Gorky",
+"value": 20008,
+"source": "Maxim_Gorky"
+},
+{
+"answer": "Thomas Carlyle",
+"value": 19909,
+"source": "Thomas_Carlyle"
+},
+{
+"answer": "Simon Sinek",
+"value": 19792,
+"source": "Simon_Sinek"
+},
+{
+"answer": "Sinclair Lewis",
+"value": 17895,
+"source": "Sinclair_Lewis"
+},
+{
+"answer": "James Lee Burke",
+"value": 6211,
+"source": "James_Lee_Burke"
+},
+{
+"answer": "Martin Amis",
+"value": 19498,
+"source": "Martin_Amis"
+},
+{
+"answer": "Clarice Lispector",
+"value": 19458,
+"source": "Clarice_Lispector"
+},
+{
+"answer": "Sally Rooney",
+"value": 29556,
+"source": "Sally_Rooney"
+},
+{
+"answer": "Karin Slaughter",
+"value": 19351,
+"source": "Karin_Slaughter"
+},
+{
+"answer": "Ted Chiang",
+"value": 19349,
+"source": "Ted_Chiang"
+},
+{
+"answer": "James S. A. Corey",
+"value": 19334,
+"source": "James_S._A._Corey"
+},
+{
+"answer": "Elizabeth Barrett Browning",
+"value": 12231,
+"source": "Elizabeth_Barrett_Browning"
+},
+{
+"answer": "N. K. Jemisin",
+"value": 19319,
+"source": "N._K._Jemisin"
+},
+{
+"answer": "Chuck Palahniuk",
+"value": 32100,
+"source": "Chuck_Palahniuk"
+},
+{
+"answer": "Daniel Defoe",
+"value": 19610,
+"source": "Daniel_Defoe"
+},
+{
+"answer": "Don DeLillo",
+"value": 19258,
+"source": "Don_DeLillo"
+},
+{
+"answer": "Hanya Yanagihara",
+"value": 19248,
+"source": "Hanya_Yanagihara"
+},
+{
+"answer": "Henry Wadsworth Longfellow",
+"value": 17946,
+"source": "Henry_Wadsworth_Longfellow"
+},
+{
+"answer": "Dave Eggers",
+"value": 19089,
+"source": "Dave_Eggers"
+},
+{
+"answer": "E.E. Cummings",
+"value": 12803,
+"source": "E._E._Cummings"
+},
+{
+"answer": "Mark Manson",
+"value": 19056,
+"source": "Mark_Manson"
+},
+{
+"answer": "Philip Pullman",
+"value": 21353,
+"source": "Philip_Pullman"
+},
+{
+"answer": "Wilfred Owen",
+"value": 18957,
+"source": "Wilfred_Owen"
+},
+{
+"answer": "Dale Carnegie",
+"value": 18940,
+"source": "Dale_Carnegie"
+},
+{
+"answer": "Michael Pollan",
+"value": 18905,
+"source": "Michael_Pollan"
+},
+{
+"answer": "Anne Lamott",
+"value": 18889,
+"source": "Anne_Lamott"
+},
+{
+"answer": "P. L. Travers",
+"value": 18726,
+"source": "P._L._Travers"
+},
+{
+"answer": "Deepak Chopra",
+"value": 18645,
+"source": "Deepak_Chopra"
+},
+{
+"answer": "Jo Nesbø",
+"value": 18592,
+"source": "Jo_Nesbø"
+},
+{
+"answer": "Neal Stephenson",
+"value": 18537,
+"source": "Neal_Stephenson"
+},
+{
+"answer": "Matt Haig",
+"value": 18445,
+"source": "Matt_Haig"
+},
+{
+"answer": "Willa Cather",
+"value": 16280,
+"source": "Willa_Cather"
+},
+{
+"answer": "Thomas Wolfe",
+"value": 18398,
+"source": "Thomas_Wolfe"
+},
+{
+"answer": "Anthony Burgess",
+"value": 22322,
+"source": "Anthony_Burgess"
+},
+{
+"answer": "Lucy Score",
+"value": null,
+"source": null
+},
+{
+"answer": "Elsie Silver",
+"value": null,
+"source": null
+},
+{
+"answer": "Howard Zinn",
+"value": 18388,
+"source": "Howard_Zinn"
+},
+{
+"answer": "Susanna Clarke",
+"value": 18356,
+"source": "Susanna_Clarke"
+},
+{
+"answer": "Tara Westover",
+"value": 18296,
+"source": "Tara_Westover"
+},
+{
+"answer": "Saul Bellow",
+"value": 13902,
+"source": "Saul_Bellow"
+},
+{
+"answer": "Han Kang",
+"value": 17995,
+"source": "Han_Kang"
+},
+{
+"answer": "Ruth Ware",
+"value": 4237,
+"source": "Ruth_Ware"
+},
+{
+"answer": "Raymond Carver",
+"value": 14259,
+"source": "Raymond_Carver"
+},
+{
+"answer": "Jon Krakauer",
+"value": 31769,
+"source": "Jon_Krakauer"
+},
+{
+"answer": "Mikhail Bulgakov",
+"value": 17971,
+"source": "Mikhail_Bulgakov"
+},
+{
+"answer": "Orson Scott Card",
+"value": 21082,
+"source": "Orson_Scott_Card"
+},
+{
+"answer": "Michel de Montaigne",
+"value": 17929,
+"source": "Michel_de_Montaigne"
+},
+{
+"answer": "Dav Pilkey",
+"value": 19632,
+"source": "Dav_Pilkey"
+},
+{
+"answer": "Jeannette Walls",
+"value": 17906,
+"source": "Jeannette_Walls"
+},
+{
+"answer": "Alexander Pope",
+"value": 17905,
+"source": "Alexander_Pope"
+},
+{
+"answer": "Irvine Welsh",
+"value": 17811,
+"source": "Irvine_Welsh"
+},
+{
+"answer": "Ian McEwan",
+"value": 25919,
+"source": "Ian_McEwan"
+},
+{
+"answer": "Alex Haley",
+"value": 17597,
+"source": "Alex_Haley"
+},
+{
+"answer": "George Saunders",
+"value": 17570,
+"source": "George_Saunders"
+},
+{
+"answer": "Stanisław Lem",
+"value": 17534,
+"source": "Stanisław_Lem"
+},
+{
+"answer": "William Makepeace Thackeray",
+"value": 17503,
+"source": "William_Makepeace_Thackeray"
+},
+{
+"answer": "Wendell Berry",
+"value": 17466,
+"source": "Wendell_Berry"
+},
+{
+"answer": "Michel Houellebecq",
+"value": 17377,
+"source": "Michel_Houellebecq"
+},
+{
+"answer": "Tony Kushner",
+"value": 17338,
+"source": "Tony_Kushner"
+},
+{
+"answer": "Thomas Harris",
+"value": 17337,
+"source": "Thomas_Harris"
+},
+{
+"answer": "Kathy Reichs",
+"value": 17078,
+"source": "Kathy_Reichs"
+},
+{
+"answer": "Doris Kearns Goodwin",
+"value": 16997,
+"source": "Doris_Kearns_Goodwin"
+},
+{
+"answer": "Patrick Rothfuss",
+"value": 20607,
+"source": "Patrick_Rothfuss"
+},
+{
+"answer": "Emily St. John Mandel",
+"value": 16909,
+"source": "Emily_St._John_Mandel"
+},
+{
+"answer": "Ali Hazelwood",
+"value": 16875,
+"source": "Ali_Hazelwood"
+},
+{
+"answer": "Paula Hawkins",
+"value": 3040,
+"source": "Paula_Hawkins_(author)"
+},
+{
+"answer": "Audre Lorde",
+"value": 16677,
+"source": "Audre_Lorde"
+},
+{
+"answer": "Iris Murdoch",
+"value": 16666,
+"source": "Iris_Murdoch"
+},
+{
+"answer": "John Donne",
+"value": 16611,
+"source": "John_Donne"
+},
+{
+"answer": "Min Jin Lee",
+"value": 16610,
+"source": "Min_Jin_Lee"
+},
+{
+"answer": "Jeff Kinney",
+"value": 18075,
+"source": "Jeff_Kinney"
+},
+{
+"answer": "Bernard Cornwell",
+"value": 16422,
+"source": "Bernard_Cornwell"
+},
+{
+"answer": "Dorothy L. Sayers",
+"value": 16293,
+"source": "Dorothy_L._Sayers"
+},
+{
+"answer": "Roberto Bolaño",
+"value": 16278,
+"source": "Roberto_Bolaño"
+},
+{
+"answer": "Omar Khayyam",
+"value": 16231,
+"source": "Omar_Khayyam"
+},
+{
+"answer": "Blake Crouch",
+"value": 16193,
+"source": "Blake_Crouch"
+},
+{
+"answer": "Zadie Smith",
+"value": 21986,
+"source": "Zadie_Smith"
+},
+{
+"answer": "Rachel Carson",
+"value": 15984,
+"source": "Rachel_Carson"
+},
+{
+"answer": "James Ellroy",
+"value": 15968,
+"source": "James_Ellroy"
+},
+{
+"answer": "Jhumpa Lahiri",
+"value": 15856,
+"source": "Jhumpa_Lahiri"
+},
+{
+"answer": "Carl Sandburg",
+"value": 9650,
+"source": "Carl_Sandburg"
+},
+{
+"answer": "Anne Sexton",
+"value": 9455,
+"source": "Anne_Sexton"
+},
+{
+"answer": "Guy de Maupassant",
+"value": 15659,
+"source": "Guy_de_Maupassant"
+},
+{
+"answer": "T. Kingfisher",
+"value": 15581,
+"source": "Ursula_Vernon"
+},
+{
+"answer": "P. D. James",
+"value": 15553,
+"source": "P._D._James"
+},
+{
+"answer": "Christopher Paolini",
+"value": 15272,
+"source": "Christopher_Paolini"
+},
+{
+"answer": "Julia Donaldson",
+"value": 15221,
+"source": "Julia_Donaldson"
+},
+{
+"answer": "Stephen Ambrose",
+"value": 15117,
+"source": "Stephen_E._Ambrose"
+},
+{
+"answer": "Lemony Snicket",
+"value": 17370,
+"source": "Lemony_Snicket"
+},
+{
+"answer": "James Clavell",
+"value": 15064,
+"source": "James_Clavell"
+},
+{
+"answer": "Colm Tóibín",
+"value": 14923,
+"source": "Colm_Tóibín"
+},
+{
+"answer": "John Cheever",
+"value": 11321,
+"source": "John_Cheever"
+},
+{
+"answer": "Richard Matheson",
+"value": 14810,
+"source": "Richard_Matheson"
+},
+{
+"answer": "Colette",
+"value": 14768,
+"source": "Colette"
+},
+{
+"answer": "Sophie Kinsella",
+"value": 14757,
+"source": "Sophie_Kinsella"
+},
+{
+"answer": "R. K. Narayan",
+"value": 14453,
+"source": "R._K._Narayan"
+},
+{
+"answer": "Jenny Han",
+"value": 14382,
+"source": "Jenny_Han"
+},
+{
+"answer": "Ann Cleeves",
+"value": 14339,
+"source": "Ann_Cleeves"
+},
+{
+"answer": "Michael Morpurgo",
+"value": 14325,
+"source": "Michael_Morpurgo"
+},
+{
+"answer": "David McCullough",
+"value": 14225,
+"source": "David_McCullough"
+},
+{
+"answer": "Tony Hillerman",
+"value": 14107,
+"source": "Tony_Hillerman"
+},
+{
+"answer": "Hugh Howey",
+"value": 14041,
+"source": "Hugh_Howey"
+},
+{
+"answer": "James Michener",
+"value": 13994,
+"source": "James_A._Michener"
+},
+{
+"answer": "Dennis Lehane",
+"value": 13984,
+"source": "Dennis_Lehane"
+},
+{
+"answer": "Carson McCullers",
+"value": 11156,
+"source": "Carson_McCullers"
+},
+{
+"answer": "Judith Krantz",
+"value": 2611,
+"source": "Judith_Krantz"
+},
+{
+"answer": "Ryūnosuke Akutagawa",
+"value": 13905,
+"source": "Ryūnosuke_Akutagawa"
+},
+{
+"answer": "William Peter Blatty",
+"value": 13897,
+"source": "William_Peter_Blatty"
+},
+{
+"answer": "Eric Carle",
+"value": 15642,
+"source": "Eric_Carle"
+},
+{
+"answer": "Madeline Miller",
+"value": 13872,
+"source": "Madeline_Miller"
+},
+{
+"answer": "Joseph Heller",
+"value": 13853,
+"source": "Joseph_Heller"
+},
+{
+"answer": "Alice Munro",
+"value": 13828,
+"source": "Alice_Munro"
+},
+{
+"answer": "Andrzej Sapkowski",
+"value": 13826,
+"source": "Andrzej_Sapkowski"
+},
+{
+"answer": "William Golding",
+"value": 17510,
+"source": "William_Golding"
+},
+{
+"answer": "J. M. Coetzee",
+"value": 13675,
+"source": "J._M._Coetzee"
+},
+{
+"answer": "Fernando Pessoa",
+"value": 13664,
+"source": "Fernando_Pessoa"
+},
+{
+"answer": "V. S. Naipaul",
+"value": 13647,
+"source": "V._S._Naipaul"
+},
+{
+"answer": "Mahmoud Darwish",
+"value": 13627,
+"source": "Mahmoud_Darwish"
+},
+{
+"answer": "Barbara Cartland",
+"value": 13604,
+"source": "Barbara_Cartland"
+},
+{
+"answer": "Octavio Paz",
+"value": 5792,
+"source": "Octavio_Paz"
+},
+{
+"answer": "Anthony Trollope",
+"value": 13539,
+"source": "Anthony_Trollope"
+},
+{
+"answer": "Philip Larkin",
+"value": 13528,
+"source": "Philip_Larkin"
+},
+{
+"answer": "Elizabeth Gaskell",
+"value": 13062,
+"source": "Elizabeth_Gaskell"
+},
+{
+"answer": "Nick Hornby",
+"value": 13510,
+"source": "Nick_Hornby"
+},
+{
+"answer": "Aristophanes",
+"value": 13477,
+"source": "Aristophanes"
+},
+{
+"answer": "Gay Talese",
+"value": 13296,
+"source": "Gay_Talese"
+},
+{
+"answer": "Margaret Wise Brown",
+"value": 13257,
+"source": "Margaret_Wise_Brown"
+},
+{
+"answer": "V. E. Schwab",
+"value": 13213,
+"source": "V._E._Schwab"
+},
+{
+"answer": "Friedrich Schiller",
+"value": 13167,
+"source": "Friedrich_Schiller"
+},
+{
+"answer": "Maurice Sendak",
+"value": 14275,
+"source": "Maurice_Sendak"
+},
+{
+"answer": "Louise Penny",
+"value": 13149,
+"source": "Louise_Penny"
+},
+{
+"answer": "Giovanni Boccaccio",
+"value": 13056,
+"source": "Giovanni_Boccaccio"
+},
+{
+"answer": "Amor Towles",
+"value": 13005,
+"source": "Amor_Towles"
+},
+{
+"answer": "James Fenimore Cooper",
+"value": 11817,
+"source": "James_Fenimore_Cooper"
+},
+{
+"answer": "Michael Chabon",
+"value": 12967,
+"source": "Michael_Chabon"
+},
+{
+"answer": "August Wilson",
+"value": 12930,
+"source": "August_Wilson"
+},
+{
+"answer": "Bill Bryson",
+"value": 20411,
+"source": "Bill_Bryson"
+},
+{
+"answer": "Jared Diamond",
+"value": 12900,
+"source": "Jared_Diamond"
+},
+{
+"answer": "Patrick O'Brian",
+"value": 12793,
+"source": "Patrick_O'Brian"
+},
+{
+"answer": "Horace",
+"value": 12732,
+"source": "Horace"
+},
+{
+"answer": "Annie Ernaux",
+"value": 12725,
+"source": "Annie_Ernaux"
+},
+{
+"answer": "Primo Levi",
+"value": 12621,
+"source": "Primo_Levi"
+},
+{
+"answer": "Frank McCourt",
+"value": 12610,
+"source": "Frank_McCourt"
+},
+{
+"answer": "John Scalzi",
+"value": 12597,
+"source": "John_Scalzi"
+},
+{
+"answer": "Cheryl Strayed",
+"value": 12528,
+"source": "Cheryl_Strayed"
+},
+{
+"answer": "Astrid Lindgren",
+"value": 12369,
+"source": "Astrid_Lindgren"
+},
+{
+"answer": "John Irving",
+"value": 19035,
+"source": "John_Irving"
+},
+{
+"answer": "Alistair MacLean",
+"value": 12308,
+"source": "Alistair_MacLean"
+},
+{
+"answer": "Robert Jordan",
+"value": 16000,
+"source": "Robert_Jordan"
+},
+{
+"answer": "Jean Genet",
+"value": 12202,
+"source": "Jean_Genet"
+},
+{
+"answer": "Wole Soyinka",
+"value": 12177,
+"source": "Wole_Soyinka"
+},
+{
+"answer": "Stendhal",
+"value": 12064,
+"source": "Stendhal"
+},
+{
+"answer": "John Bunyan",
+"value": 12051,
+"source": "John_Bunyan"
+},
+{
+"answer": "José Saramago",
+"value": 11990,
+"source": "José_Saramago"
+},
+{
+"answer": "Marie Kondo",
+"value": 11951,
+"source": "Marie_Kondo"
+},
+{
+"answer": "Julian Barnes",
+"value": 11922,
+"source": "Julian_Barnes"
+},
+{
+"answer": "Eudora Welty",
+"value": 9088,
+"source": "Eudora_Welty"
+},
+{
+"answer": "Diana Wynne Jones",
+"value": 11915,
+"source": "Diana_Wynne_Jones"
+},
+{
+"answer": "Jeff VanderMeer",
+"value": 11851,
+"source": "Jeff_VanderMeer"
+},
+{
+"answer": "Diana Gabaldon",
+"value": 15994,
+"source": "Diana_Gabaldon"
+},
+{
+"answer": "Claire Keegan",
+"value": 11811,
+"source": "Claire_Keegan"
+},
+{
+"answer": "Orhan Pamuk",
+"value": 11796,
+"source": "Orhan_Pamuk"
+},
+{
+"answer": "Georges Simenon",
+"value": 11699,
+"source": "Georges_Simenon"
+},
+{
+"answer": "Martha Wells",
+"value": 11546,
+"source": "Martha_Wells"
+},
+{
+"answer": "Naomi Novik",
+"value": 11500,
+"source": "Naomi_Novik"
+},
+{
+"answer": "Denis Diderot",
+"value": 11396,
+"source": "Denis_Diderot"
+},
+{
+"answer": "André Gide",
+"value": 11330,
+"source": "André_Gide"
+},
+{
+"answer": "Kim Stanley Robinson",
+"value": 11302,
+"source": "Kim_Stanley_Robinson"
+},
+{
+"answer": "Carley Fortune",
+"value": 11296,
+"source": "Carley_Fortune"
+},
+{
+"answer": "Becky Chambers",
+"value": 11235,
+"source": "Becky_Chambers"
+},
+{
+"answer": "Ivan Turgenev",
+"value": 11138,
+"source": "Ivan_Turgenev"
+},
+{
+"answer": "Roxane Gay",
+"value": 11100,
+"source": "Roxane_Gay"
+},
+{
+"answer": "Louise Erdrich",
+"value": 11078,
+"source": "Louise_Erdrich"
+},
+{
+"answer": "Natsume Sōseki",
+"value": 11049,
+"source": "Natsume_Sōseki"
+},
+{
+"answer": "Christina Rossetti",
+"value": 10977,
+"source": "Christina_Rossetti"
+},
+{
+"answer": "Val McDermid",
+"value": 10954,
+"source": "Val_McDermid"
+},
+{
+"answer": "Samuel R. Delany",
+"value": 10890,
+"source": "Samuel_R._Delany"
+},
+{
+"answer": "Louis Sachar",
+"value": 10838,
+"source": "Louis_Sachar"
+},
+{
+"answer": "Leigh Bardugo",
+"value": 15221,
+"source": "Leigh_Bardugo"
+},
+{
+"answer": "Ben Jonson",
+"value": 10815,
+"source": "Ben_Jonson"
+},
+{
+"answer": "Katherine Mansfield",
+"value": 10777,
+"source": "Katherine_Mansfield"
+},
+{
+"answer": "Ian Rankin",
+"value": 10703,
+"source": "Ian_Rankin"
+},
+{
+"answer": "Betty Friedan",
+"value": 10623,
+"source": "Betty_Friedan"
+},
+{
+"answer": "Ira Levin",
+"value": 10609,
+"source": "Ira_Levin"
+},
+{
+"answer": "Wilkie Collins",
+"value": 10502,
+"source": "Wilkie_Collins"
+},
+{
+"answer": "Frances Hodgson Burnett",
+"value": 10557,
+"source": "Frances_Hodgson_Burnett"
+},
+{
+"answer": "Marguerite Duras",
+"value": 10539,
+"source": "Marguerite_Duras"
+},
+{
+"answer": "Mickey Spillane",
+"value": 10532,
+"source": "Mickey_Spillane"
+},
+{
+"answer": "Jonathan Franzen",
+"value": 16421,
+"source": "Jonathan_Franzen"
+},
+{
+"answer": "Paul Verlaine",
+"value": 10385,
+"source": "Paul_Verlaine"
+},
+{
+"answer": "Amanda Gorman",
+"value": 10372,
+"source": "Amanda_Gorman"
+},
+{
+"answer": "Stephen Chbosky",
+"value": 10346,
+"source": "Stephen_Chbosky"
+},
+{
+"answer": "Peter Straub",
+"value": 10278,
+"source": "Peter_Straub"
+},
+{
+"answer": "Rupert Brooke",
+"value": 10261,
+"source": "Rupert_Brooke"
+},
+{
+"answer": "Kingsley Amis",
+"value": 10120,
+"source": "Kingsley_Amis"
+},
+{
+"answer": "Hilary Mantel",
+"value": 15753,
+"source": "Hilary_Mantel"
+},
+{
+"answer": "Thornton Wilder",
+"value": 8286,
+"source": "Thornton_Wilder"
+},
+{
+"answer": "Brendan Behan",
+"value": 10023,
+"source": "Brendan_Behan"
+},
+{
+"answer": "Pat Conroy",
+"value": 10020,
+"source": "Pat_Conroy"
+},
+{
+"answer": "Hafez",
+"value": 9951,
+"source": "Hafez"
+},
+{
+"answer": "Alastair Reynolds",
+"value": 9941,
+"source": "Alastair_Reynolds"
+},
+{
+"answer": "Yann Martel",
+"value": 16493,
+"source": "Yann_Martel"
+},
+{
+"answer": "Edward Abbey",
+"value": 9777,
+"source": "Edward_Abbey"
+},
+{
+"answer": "Yasunari Kawabata",
+"value": 9714,
+"source": "Yasunari_Kawabata"
+},
+{
+"answer": "Amitav Ghosh",
+"value": 9701,
+"source": "Amitav_Ghosh"
+},
+{
+"answer": "Wilbur Smith",
+"value": 9693,
+"source": "Wilbur_Smith"
+},
+{
+"answer": "Louise Glück",
+"value": 9480,
+"source": "Louise_Glück"
+},
+{
+"answer": "Stephen Covey",
+"value": 9449,
+"source": "Stephen_Covey"
+},
+{
+"answer": "Philippa Gregory",
+"value": 9393,
+"source": "Philippa_Gregory"
+},
+{
+"answer": "Elin Hilderbrand",
+"value": 9360,
+"source": "Elin_Hilderbrand"
+},
+{
+"answer": "Li Bai",
+"value": 9330,
+"source": "Li_Bai"
+},
+{
+"answer": "E. L. Doctorow",
+"value": 9253,
+"source": "E._L._Doctorow"
+},
+{
+"answer": "Tim Ferriss",
+"value": 9215,
+"source": "Tim_Ferriss"
+},
+{
+"answer": "John Betjeman",
+"value": 9198,
+"source": "John_Betjeman"
+},
+{
+"answer": "Wallace Stevens",
+"value": 6091,
+"source": "Wallace_Stevens"
+},
+{
+"answer": "Michael Ondaatje",
+"value": 9146,
+"source": "Michael_Ondaatje"
+},
+{
+"answer": "C. S. Forester",
+"value": 9105,
+"source": "C._S._Forester"
+},
+{
+"answer": "Mitch Albom",
+"value": 16991,
+"source": "Mitch_Albom"
+},
+{
+"answer": "John Buchan",
+"value": 9025,
+"source": "John_Buchan"
+},
+{
+"answer": "Lu Xun",
+"value": 8996,
+"source": "Lu_Xun"
+},
+{
+"answer": "Ron Chernow",
+"value": 8932,
+"source": "Ron_Chernow"
+},
+{
+"answer": "Julio Cortázar",
+"value": 8865,
+"source": "Julio_Cortázar"
+},
+{
+"answer": "Murasaki Shikibu",
+"value": 8849,
+"source": "Murasaki_Shikibu"
+},
+{
+"answer": "W. G. Sebald",
+"value": 8822,
+"source": "W._G._Sebald"
+},
+{
+"answer": "Ngaio Marsh",
+"value": 8818,
+"source": "Ngaio_Marsh"
+},
+{
+"answer": "Stephen Crane",
+"value": 8020,
+"source": "Stephen_Crane"
+},
+{
+"answer": "David Eddings",
+"value": 8779,
+"source": "David_Eddings"
+},
+{
+"answer": "Lorraine Hansberry",
+"value": 8727,
+"source": "Lorraine_Hansberry"
+},
+{
+"answer": "Kiran Desai",
+"value": 8721,
+"source": "Kiran_Desai"
+},
+{
+"answer": "Glennon Doyle",
+"value": 8697,
+"source": "Glennon_Doyle"
+},
+{
+"answer": "Edna St. Vincent Millay",
+"value": 8681,
+"source": "Edna_St._Vincent_Millay"
+},
+{
+"answer": "Len Deighton",
+"value": 8661,
+"source": "Len_Deighton"
+},
+{
+"answer": "E.L. James",
+"value": 13001,
+"source": "E._L._James"
+},
+{
+"answer": "Jacqueline Wilson",
+"value": 8637,
+"source": "Jacqueline_Wilson"
+},
+{
+"answer": "Edna O'Brien",
+"value": 8625,
+"source": "Edna_O'Brien"
+},
+{
+"answer": "August Strindberg",
+"value": 8579,
+"source": "August_Strindberg"
+},
+{
+"answer": "Nikki Giovanni",
+"value": 8557,
+"source": "Nikki_Giovanni"
+},
+{
+"answer": "Walter Isaacson",
+"value": 15766,
+"source": "Walter_Isaacson"
+},
+{
+"answer": "Herman Wouk",
+"value": 8541,
+"source": "Herman_Wouk"
+},
+{
+"answer": "Abby Jimenez",
+"value": 8517,
+"source": "Abby_Jimenez"
+},
+{
+"answer": "Lisa Jewell",
+"value": 8517,
+"source": "Lisa_Jewell"
+},
+{
+"answer": "Chris Van Allsburg",
+"value": 8515,
+"source": "Chris_Van_Allsburg"
+},
+{
+"answer": "Angela Carter",
+"value": 8448,
+"source": "Angela_Carter"
+},
+{
+"answer": "John Banville",
+"value": 8444,
+"source": "John_Banville"
+},
+{
+"answer": "Günter Grass",
+"value": 8412,
+"source": "Günter_Grass"
+},
+{
+"answer": "Jonathan Safran Foer",
+"value": 8374,
+"source": "Jonathan_Safran_Foer"
+},
+{
+"answer": "Steven Erikson",
+"value": 8358,
+"source": "Steven_Erikson"
+},
+{
+"answer": "Jeffrey Eugenides",
+"value": 8216,
+"source": "Jeffrey_Eugenides"
+},
+{
+"answer": "Adam Grant",
+"value": 8195,
+"source": "Adam_Grant"
+},
+{
+"answer": "John Wyndham",
+"value": 8181,
+"source": "John_Wyndham"
+},
+{
+"answer": "H. Rider Haggard",
+"value": 8136,
+"source": "H._Rider_Haggard"
+},
+{
+"answer": "A. S. Byatt",
+"value": 8121,
+"source": "A._S._Byatt"
+},
+{
+"answer": "William Carlos Williams",
+"value": 8083,
+"source": "William_Carlos_Williams"
+},
+{
+"answer": "Madeleine L'Engle",
+"value": 8752,
+"source": "Madeleine_L'Engle"
+},
+{
+"answer": "Kate Atkinson",
+"value": 8082,
+"source": "Kate_Atkinson_(writer)"
+},
+{
+"answer": "John D. MacDonald",
+"value": 8060,
+"source": "John_D._MacDonald"
+},
+{
+"answer": "Arnold Lobel",
+"value": 8042,
+"source": "Arnold_Lobel"
+},
+{
+"answer": "Edward Albee",
+"value": 8039,
+"source": "Edward_Albee"
+},
+{
+"answer": "Kate Chopin",
+"value": 7554,
+"source": "Kate_Chopin"
+},
+{
+"answer": "Robert Bloch",
+"value": 7995,
+"source": "Robert_Bloch"
+},
+{
+"answer": "Roddy Doyle",
+"value": 7991,
+"source": "Roddy_Doyle"
+},
+{
+"answer": "Mo Willems",
+"value": 7984,
+"source": "Mo_Willems"
+},
+{
+"answer": "Edmund Spenser",
+"value": 7911,
+"source": "Edmund_Spenser"
+},
+{
+"answer": "Naguib Mahfouz",
+"value": 7828,
+"source": "Naguib_Mahfouz"
+},
+{
+"answer": "Amiri Baraka",
+"value": 7825,
+"source": "Amiri_Baraka"
+},
+{
+"answer": "Theodore Dreiser",
+"value": 7045,
+"source": "Theodore_Dreiser"
+},
+{
+"answer": "Larry Niven",
+"value": 7790,
+"source": "Larry_Niven"
+},
+{
+"answer": "John Dos Passos",
+"value": 7783,
+"source": "John_Dos_Passos"
+},
+{
+"answer": "Daniel Silva",
+"value": 7768,
+"source": "Daniel_Silva_(novelist)"
+},
+{
+"answer": "Carol Ann Duffy",
+"value": 7700,
+"source": "Carol_Ann_Duffy"
+},
+{
+"answer": "Atul Gawande",
+"value": 7685,
+"source": "Atul_Gawande"
+},
+{
+"answer": "Muriel Spark",
+"value": 7664,
+"source": "Muriel_Spark"
+},
+{
+"answer": "Richard Bach",
+"value": 7648,
+"source": "Richard_Bach"
+},
+{
+"answer": "Jeanette Winterson",
+"value": 7648,
+"source": "Jeanette_Winterson"
+},
+{
+"answer": "Rupi Kaur",
+"value": 7641,
+"source": "Rupi_Kaur"
+},
+{
+"answer": "Michael Bond",
+"value": 7635,
+"source": "Michael_Bond"
+},
+{
+"answer": "Carlos Ruiz Zafón",
+"value": 7590,
+"source": "Carlos_Ruiz_Zafón"
+},
+{
+"answer": "Carlo Collodi",
+"value": 7575,
+"source": "Carlo_Collodi"
+},
+{
+"answer": "Jean Rhys",
+"value": 7504,
+"source": "Jean_Rhys"
+},
+{
+"answer": "Michael Ende",
+"value": 7478,
+"source": "Michael_Ende"
+},
+{
+"answer": "David Grann",
+"value": 7427,
+"source": "David_Grann"
+},
+{
+"answer": "Raymond E. Feist",
+"value": 7396,
+"source": "Raymond_E._Feist"
+},
+{
+"answer": "Geraldine Brooks",
+"value": 7315,
+"source": "Geraldine_Brooks_(writer)"
+},
+{
+"answer": "Ana Huang",
+"value": 7294,
+"source": "Ana_Huang"
+},
+{
+"answer": "Leon Uris",
+"value": 7291,
+"source": "Leon_Uris"
+},
+{
+"answer": "Tess Gerritsen",
+"value": 7282,
+"source": "Tess_Gerritsen"
+},
+{
+"answer": "Robert Pirsig",
+"value": 7278,
+"source": "Robert_M._Pirsig"
+},
+{
+"answer": "Ngũgĩ wa Thiong'o",
+"value": 7195,
+"source": "Ngũgĩ_wa_Thiong'o"
+},
+{
+"answer": "Eugène Ionesco",
+"value": 7174,
+"source": "Eugène_Ionesco"
+},
+{
+"answer": "Gary Paulsen",
+"value": 7167,
+"source": "Gary_Paulsen"
+},
+{
+"answer": "Brian Jacques",
+"value": 7158,
+"source": "Brian_Jacques"
+},
+{
+"answer": "Anna Akhmatova",
+"value": 7148,
+"source": "Anna_Akhmatova"
+},
+{
+"answer": "Jeffery Deaver",
+"value": 7125,
+"source": "Jeffery_Deaver"
+},
+{
+"answer": "Robert B. Parker",
+"value": 7124,
+"source": "Robert_B._Parker"
+},
+{
+"answer": "Henry Fielding",
+"value": 7100,
+"source": "Henry_Fielding"
+},
+{
+"answer": "Terry Goodkind",
+"value": 7099,
+"source": "Terry_Goodkind"
+},
+{
+"answer": "Sebastian Junger",
+"value": 7089,
+"source": "Sebastian_Junger"
+},
+{
+"answer": "John Fowles",
+"value": 7066,
+"source": "John_Fowles"
+},
+{
+"answer": "R. A. Salvatore",
+"value": 7057,
+"source": "R._A._Salvatore"
+},
+{
+"answer": "Vikram Seth",
+"value": 7030,
+"source": "Vikram_Seth"
+},
+{
+"answer": "Cassandra Clare",
+"value": 9368,
+"source": "Cassandra_Clare"
+},
+{
+"answer": "Matthew Arnold",
+"value": 6917,
+"source": "Matthew_Arnold"
+},
+{
+"answer": "Adrienne Rich",
+"value": 6877,
+"source": "Adrienne_Rich"
+},
+{
+"answer": "Walter Mosley",
+"value": 6860,
+"source": "Walter_Mosley"
+},
+{
+"answer": "Gerard Manley Hopkins",
+"value": 6857,
+"source": "Gerard_Manley_Hopkins"
+},
+{
+"answer": "Catherine Cookson",
+"value": 6736,
+"source": "Catherine_Cookson"
+},
+{
+"answer": "E. Nesbit",
+"value": 6681,
+"source": "E._Nesbit"
+},
+{
+"answer": "Nelson DeMille",
+"value": 6639,
+"source": "Nelson_DeMille"
+},
+{
+"answer": "Aldo Leopold",
+"value": 6623,
+"source": "Aldo_Leopold"
+},
+{
+"answer": "Walker Percy",
+"value": 6607,
+"source": "Walker_Percy"
+},
+{
+"answer": "Holly Black",
+"value": 6593,
+"source": "Holly_Black"
+},
+{
+"answer": "Lisa See",
+"value": 6581,
+"source": "Lisa_See"
+},
+{
+"answer": "Lois McMaster Bujold",
+"value": 6579,
+"source": "Lois_McMaster_Bujold"
+},
+{
+"answer": "Maeve Binchy",
+"value": 6568,
+"source": "Maeve_Binchy"
+},
+{
+"answer": "Matsuo Bashō",
+"value": 6559,
+"source": "Matsuo_Bashō"
+},
+{
+"answer": "Kenneth Grahame",
+"value": 7114,
+"source": "Kenneth_Grahame"
+},
+{
+"answer": "Kenzaburō Ōe",
+"value": 6554,
+"source": "Kenzaburō_Ōe"
+},
+{
+"answer": "Kate DiCamillo",
+"value": 6542,
+"source": "Kate_DiCamillo"
+},
+{
+"answer": "Harold Robbins",
+"value": 6533,
+"source": "Harold_Robbins"
+},
+{
+"answer": "John Sandford",
+"value": 6525,
+"source": "John_Sandford_(novelist)"
+},
+{
+"answer": "Grady Hendrix",
+"value": 6504,
+"source": "Grady_Hendrix"
+},
+{
+"answer": "Mary Karr",
+"value": 6490,
+"source": "Mary_Karr"
+},
+{
+"answer": "Vince Flynn",
+"value": 6479,
+"source": "Vince_Flynn"
+},
+{
+"answer": "Peter F. Hamilton",
+"value": 6470,
+"source": "Peter_F._Hamilton"
+},
+{
+"answer": "Amy Tan",
+"value": 10504,
+"source": "Amy_Tan"
+},
+{
+"answer": "Ann Leckie",
+"value": 6445,
+"source": "Ann_Leckie"
+},
+{
+"answer": "Svetlana Alexievich",
+"value": 6422,
+"source": "Svetlana_Alexievich"
+},
+{
+"answer": "Luigi Pirandello",
+"value": 6399,
+"source": "Luigi_Pirandello"
+},
+{
+"answer": "Edward Lear",
+"value": 6383,
+"source": "Edward_Lear"
+},
+{
+"answer": "Ann Radcliffe",
+"value": 6372,
+"source": "Ann_Radcliffe"
+},
+{
+"answer": "Anne Tyler",
+"value": 6339,
+"source": "Anne_Tyler"
+},
+{
+"answer": "Alex Michaelides",
+"value": 6274,
+"source": "Alex_Michaelides"
+},
+{
+"answer": "Ford Madox Ford",
+"value": 6262,
+"source": "Ford_Madox_Ford"
+},
+{
+"answer": "Robert Lowell",
+"value": 6176,
+"source": "Robert_Lowell"
+},
+{
+"answer": "Mikhail Lermontov",
+"value": 6160,
+"source": "Mikhail_Lermontov"
+},
+{
+"answer": "Susan Cooper",
+"value": 6133,
+"source": "Susan_Cooper"
+},
+{
+"answer": "Vasily Grossman",
+"value": 6125,
+"source": "Vasily_Grossman"
+},
+{
+"answer": "Robert Penn Warren",
+"value": 6118,
+"source": "Robert_Penn_Warren"
+},
+{
+"answer": "Celeste Ng",
+"value": 6089,
+"source": "Celeste_Ng"
+},
+{
+"answer": "Derek Walcott",
+"value": 6076,
+"source": "Derek_Walcott"
+},
+{
+"answer": "Viet Thanh Nguyen",
+"value": 6075,
+"source": "Viet_Thanh_Nguyen"
+},
+{
+"answer": "A. E. Housman",
+"value": 6022,
+"source": "A._E._Housman"
+},
+{
+"answer": "Colleen McCullough",
+"value": 6016,
+"source": "Colleen_McCullough"
+},
+{
+"answer": "Junot Díaz",
+"value": 5969,
+"source": "Junot_Díaz"
+},
+{
+"answer": "Susan Orlean",
+"value": 5947,
+"source": "Susan_Orlean"
+},
+{
+"answer": "Jean Racine",
+"value": 5925,
+"source": "Jean_Racine"
+},
+{
+"answer": "C. J. Box",
+"value": 5890,
+"source": "C._J._Box"
+},
+{
+"answer": "Erik Larson",
+"value": 9893,
+"source": "Erik_Larson_(author)"
+},
+{
+"answer": "Rhonda Byrne",
+"value": 5874,
+"source": "Rhonda_Byrne"
+},
+{
+"answer": "Jojo Moyes",
+"value": 8078,
+"source": "Jojo_Moyes"
+},
+{
+"answer": "Ransom Riggs",
+"value": 5833,
+"source": "Ransom_Riggs"
+},
+{
+"answer": "Ruth Rendell",
+"value": 5832,
+"source": "Ruth_Rendell"
+},
+{
+"answer": "Countee Cullen",
+"value": 5825,
+"source": "Countee_Cullen"
+},
+{
+"answer": "Riley Sager",
+"value": 5810,
+"source": "Riley_Sager"
+},
+{
+"answer": "Farley Mowat",
+"value": 5801,
+"source": "Farley_Mowat"
+},
+{
+"answer": "Anthony Doerr",
+"value": 5760,
+"source": "Anthony_Doerr"
+},
+{
+"answer": "Tahereh Mafi",
+"value": 5734,
+"source": "Tahereh_Mafi"
+},
+{
+"answer": "Elizabeth Bishop",
+"value": 5710,
+"source": "Elizabeth_Bishop"
+},
+{
+"answer": "Jamaica Kincaid",
+"value": 5655,
+"source": "Jamaica_Kincaid"
+},
+{
+"answer": "Sandra Cisneros",
+"value": 5638,
+"source": "Sandra_Cisneros"
+},
+{
+"answer": "Scott Turow",
+"value": 5612,
+"source": "Scott_Turow"
+},
+{
+"answer": "Nadine Gordimer",
+"value": 5600,
+"source": "Nadine_Gordimer"
+},
+{
+"answer": "Anna Todd",
+"value": 5573,
+"source": "Anna_Todd"
+},
+{
+"answer": "William Styron",
+"value": 5543,
+"source": "William_Styron"
+},
+{
+"answer": "Anne McCaffrey",
+"value": 6620,
+"source": "Anne_McCaffrey"
+},
+{
+"answer": "Czesław Miłosz",
+"value": 5476,
+"source": "Czesław_Miłosz"
+},
+{
+"answer": "Jennifer Egan",
+"value": 5468,
+"source": "Jennifer_Egan"
+},
+{
+"answer": "Georgette Heyer",
+"value": 5407,
+"source": "Georgette_Heyer"
+},
+{
+"answer": "Sherwood Anderson",
+"value": 5381,
+"source": "Sherwood_Anderson"
+},
+{
+"answer": "Annie Dillard",
+"value": 5378,
+"source": "Annie_Dillard"
+},
+{
+"answer": "Tim Winton",
+"value": 5342,
+"source": "Tim_Winton"
+},
+{
+"answer": "Eoin Colfer",
+"value": 5328,
+"source": "Eoin_Colfer"
+},
+{
+"answer": "Mary Renault",
+"value": 5305,
+"source": "Mary_Renault"
+},
+{
+"answer": "Mark Greaney",
+"value": 5255,
+"source": "Mark_Greaney_(novelist)"
+},
+{
+"answer": "Flann O'Brien",
+"value": 5211,
+"source": "Flann_O'Brien"
+},
+{
+"answer": "Ernest Cline",
+"value": 7807,
+"source": "Ernest_Cline"
+},
+{
+"answer": "Claude McKay",
+"value": 5189,
+"source": "Claude_McKay"
+},
+{
+"answer": "Laurence Sterne",
+"value": 5186,
+"source": "Laurence_Sterne"
+},
+{
+"answer": "Jesmyn Ward",
+"value": 5144,
+"source": "Jesmyn_Ward"
+},
+{
+"answer": "Cressida Cowell",
+"value": 5106,
+"source": "Cressida_Cowell"
+},
+{
+"answer": "Carlos Fuentes",
+"value": 5090,
+"source": "Carlos_Fuentes"
+},
+{
+"answer": "Jacqueline Susann",
+"value": 5084,
+"source": "Jacqueline_Susann"
+},
+{
+"answer": "Paul Laurence Dunbar",
+"value": 5056,
+"source": "Paul_Laurence_Dunbar"
+},
+{
+"answer": "James M. Cain",
+"value": 5045,
+"source": "James_M._Cain"
+},
+{
+"answer": "Julia Quinn",
+"value": 6383,
+"source": "Julia_Quinn"
+},
+{
+"answer": "Isaac Babel",
+"value": 5033,
+"source": "Isaac_Babel"
+},
+{
+"answer": "Lloyd Alexander",
+"value": 5032,
+"source": "Lloyd_Alexander"
+},
+{
+"answer": "Robert Musil",
+"value": 4836,
+"source": "Robert_Musil"
+},
+{
+"answer": "Markus Zusak",
+"value": 4824,
+"source": "Markus_Zusak"
+},
+{
+"answer": "Mo Yan",
+"value": 4718,
+"source": "Mo_Yan"
+},
+{
+"answer": "Terry Brooks",
+"value": 5692,
+"source": "Terry_Brooks"
+},
+{
+"answer": "Rosamunde Pilcher",
+"value": 4701,
+"source": "Rosamunde_Pilcher"
+},
+{
+"answer": "Garth Nix",
+"value": 4690,
+"source": "Garth_Nix"
+},
+{
+"answer": "Mary Pope Osborne",
+"value": 4690,
+"source": "Mary_Pope_Osborne"
+},
+{
+"answer": "Banana Yoshimoto",
+"value": 4651,
+"source": "Banana_Yoshimoto"
+},
+{
+"answer": "Mary Roach",
+"value": 4597,
+"source": "Mary_Roach"
+},
+{
+"answer": "Connie Willis",
+"value": 4584,
+"source": "Connie_Willis"
+},
+{
+"answer": "Ed McBain",
+"value": 4550,
+"source": "Evan_Hunter"
+},
+{
+"answer": "Tamora Pierce",
+"value": 4539,
+"source": "Tamora_Pierce"
+},
+{
+"answer": "Gwendolyn Brooks",
+"value": 4532,
+"source": "Gwendolyn_Brooks"
+},
+{
+"answer": "Machado de Assis",
+"value": 4528,
+"source": "Machado_de_Assis"
+},
+{
+"answer": "Jack Higgins",
+"value": 4514,
+"source": "Jack_Higgins"
+},
+{
+"answer": "James Rollins",
+"value": 4508,
+"source": "James_Rollins"
+},
+{
+"answer": "Marian Keyes",
+"value": 4496,
+"source": "Marian_Keyes"
+},
+{
+"answer": "Laura Hillenbrand",
+"value": 4481,
+"source": "Laura_Hillenbrand"
+},
+{
+"answer": "Yoko Ogawa",
+"value": 4461,
+"source": "Yōko_Ogawa"
+},
+{
+"answer": "Richard Yates",
+"value": 4458,
+"source": "Richard_Yates_(novelist)"
+},
+{
+"answer": "James Dashner",
+"value": 5284,
+"source": "James_Dashner"
+},
+{
+"answer": "Heinrich Böll",
+"value": 4404,
+"source": "Heinrich_Böll"
+},
+{
+"answer": "Kate Quinn",
+"value": 4391,
+"source": "Kate_Quinn"
+},
+{
+"answer": "Juan Rulfo",
+"value": 4349,
+"source": "Juan_Rulfo"
+},
+{
+"answer": "Thomas Keneally",
+"value": 4322,
+"source": "Thomas_Keneally"
+},
+{
+"answer": "Brad Thor",
+"value": 4299,
+"source": "Brad_Thor"
+},
+{
+"answer": "Douglas Preston",
+"value": 4275,
+"source": "Douglas_Preston"
+},
+{
+"answer": "Katherine Paterson",
+"value": 4235,
+"source": "Katherine_Paterson"
+},
+{
+"answer": "Robyn Carr",
+"value": 4221,
+"source": "Robyn_Carr"
+},
+{
+"answer": "Patrick White",
+"value": 4218,
+"source": "Patrick_White"
+},
+{
+"answer": "Cecelia Ahern",
+"value": 4212,
+"source": "Cecelia_Ahern"
+},
+{
+"answer": "Patrick Süskind",
+"value": 4204,
+"source": "Patrick_Süskind"
+},
+{
+"answer": "Henning Mankell",
+"value": 4188,
+"source": "Henning_Mankell"
+},
+{
+"answer": "Helen Fielding",
+"value": 4164,
+"source": "Helen_Fielding"
+},
+{
+"answer": "Janet Frame",
+"value": 4136,
+"source": "Janet_Frame"
+},
+{
+"answer": "Mordecai Richler",
+"value": 4114,
+"source": "Mordecai_Richler"
+},
+{
+"answer": "Ross Macdonald",
+"value": 4090,
+"source": "Ross_Macdonald"
+},
+{
+"answer": "Don Miguel Ruiz",
+"value": 4083,
+"source": "Don_Miguel_Ruiz"
+},
+{
+"answer": "Brad Meltzer",
+"value": 4039,
+"source": "Brad_Meltzer"
+},
+{
+"answer": "Casey McQuiston",
+"value": 4036,
+"source": "Casey_McQuiston"
+},
+{
+"answer": "Stuart Woods",
+"value": 4014,
+"source": "Stuart_Woods"
+},
+{
+"answer": "Frederik Pohl",
+"value": 3980,
+"source": "Frederik_Pohl"
+},
+{
+"answer": "Rainbow Rowell",
+"value": 3948,
+"source": "Rainbow_Rowell"
+},
+{
+"answer": "Camilla Läckberg",
+"value": 3919,
+"source": "Camilla_Läckberg"
+},
+{
+"answer": "Carolyn Keene",
+"value": 3892,
+"source": "Carolyn_Keene"
+},
+{
+"answer": "Johanna Spyri",
+"value": 3889,
+"source": "Johanna_Spyri"
+},
+{
+"answer": "Paul Tremblay",
+"value": 3849,
+"source": "Paul_Tremblay"
+},
+{
+"answer": "Alberto Moravia",
+"value": 3835,
+"source": "Alberto_Moravia"
+},
+{
+"answer": "Sue Monk Kidd",
+"value": 3798,
+"source": "Sue_Monk_Kidd"
+},
+{
+"answer": "Wisława Szymborska",
+"value": 3715,
+"source": "Wisława_Szymborska"
+},
+{
+"answer": "George Pelecanos",
+"value": 3706,
+"source": "George_Pelecanos"
+},
+{
+"answer": "Robertson Davies",
+"value": 3704,
+"source": "Robertson_Davies"
+},
+{
+"answer": "Amos Oz",
+"value": 3660,
+"source": "Amos_Oz"
+},
+{
+"answer": "Bernard Malamud",
+"value": 3611,
+"source": "Bernard_Malamud"
+},
+{
+"answer": "Cornelia Funke",
+"value": 3591,
+"source": "Cornelia_Funke"
+},
+{
+"answer": "Katherine Anne Porter",
+"value": 3492,
+"source": "Katherine_Anne_Porter"
+},
+{
+"answer": "Joe Haldeman",
+"value": 3408,
+"source": "Joe_Haldeman"
+},
+{
+"answer": "Jennifer L. Armentrout",
+"value": 3405,
+"source": "Jennifer_L._Armentrout"
+},
+{
+"answer": "Scott Westerfeld",
+"value": 3328,
+"source": "Scott_Westerfeld"
+},
+{
+"answer": "Samuel Richardson",
+"value": 3268,
+"source": "Samuel_Richardson"
+},
+{
+"answer": "Anna Sewell",
+"value": 3260,
+"source": "Anna_Sewell"
+},
+{
+"answer": "Peter Carey",
+"value": 3188,
+"source": "Peter_Carey_(novelist)"
+},
+{
+"answer": "Ann M. Martin",
+"value": 3181,
+"source": "Ann_M._Martin"
+},
+{
+"answer": "Erin Morgenstern",
+"value": 3078,
+"source": "Erin_Morgenstern"
+},
+{
+"answer": "Craig Johnson",
+"value": 3066,
+"source": "Craig_Johnson_(author)"
+},
+{
+"answer": "Billy Collins",
+"value": 3066,
+"source": "Billy_Collins"
+},
+{
+"answer": "Steve Berry",
+"value": 3011,
+"source": "Steve_Berry_(novelist)"
+},
+{
+"answer": "Jerry Spinelli",
+"value": 2980,
+"source": "Jerry_Spinelli"
+},
+{
+"answer": "Shari Lapena",
+"value": 2898,
+"source": "Shari_Lapena"
+},
+{
+"answer": "Debbie Macomber",
+"value": 2457,
+"source": "Debbie_Macomber"
+},
+{
+"answer": "Erich Segal",
+"value": 2861,
+"source": "Erich_Segal"
+},
+{
+"answer": "Ben Okri",
+"value": 2802,
+"source": "Ben_Okri"
+},
+{
+"answer": "Sarah Dessen",
+"value": 2765,
+"source": "Sarah_Dessen"
+},
+{
+"answer": "Emily Giffin",
+"value": 2729,
+"source": "Emily_Giffin"
+},
+{
+"answer": "Javier Marías",
+"value": 2722,
+"source": "Javier_Marías"
+},
+{
+"answer": "Irwin Shaw",
+"value": 2673,
+"source": "Irwin_Shaw"
+},
+{
+"answer": "Laurie Halse Anderson",
+"value": 2633,
+"source": "Laurie_Halse_Anderson"
+},
+{
+"answer": "Marianne Moore",
+"value": 2611,
+"source": "Marianne_Moore"
+},
+{
+"answer": "Julia Alvarez",
+"value": 2600,
+"source": "Julia_Alvarez"
+},
+{
+"answer": "Cao Xueqin",
+"value": 2562,
+"source": "Cao_Xueqin"
+},
+{
+"answer": "Jay Asher",
+"value": 2547,
+"source": "Jay_Asher"
+},
+{
+"answer": "Jorge Amado",
+"value": 2505,
+"source": "Jorge_Amado"
+},
+{
+"answer": "Marissa Meyer",
+"value": 2479,
+"source": "Marissa_Meyer"
+},
+{
+"answer": "Stuart Turton",
+"value": 2471,
+"source": "Stuart_Turton"
+},
+{
+"answer": "Laura Esquivel",
+"value": 2447,
+"source": "Laura_Esquivel"
+},
+{
+"answer": "Angie Thomas",
+"value": 2323,
+"source": "Angie_Thomas"
+},
+{
+"answer": "Maggie Stiefvater",
+"value": 2312,
+"source": "Maggie_Stiefvater"
+},
+{
+"answer": "Anne Enright",
+"value": 2266,
+"source": "Anne_Enright"
+},
+{
+"answer": "Alan Paton",
+"value": 2190,
+"source": "Alan_Paton"
+},
+{
+"answer": "Ezra Jack Keats",
+"value": 2160,
+"source": "Ezra_Jack_Keats"
+},
+{
+"answer": "Victoria Aveyard",
+"value": 2147,
+"source": "Victoria_Aveyard"
+},
+{
+"answer": "A. J. Finn",
+"value": 2146,
+"source": "A._J._Finn"
+},
+{
+"answer": "Lisa Kleypas",
+"value": 2146,
+"source": "Lisa_Kleypas"
+},
+{
+"answer": "Jennifer Weiner",
+"value": 2139,
+"source": "Jennifer_Weiner"
+},
+{
+"answer": "Graham Swift",
+"value": 2078,
+"source": "Graham_Swift"
+},
+{
+"answer": "Katherine Arden",
+"value": 2058,
+"source": "Katherine_Arden"
+},
+{
+"answer": "Sara Paretsky",
+"value": 2056,
+"source": "Sara_Paretsky"
+},
+{
+"answer": "Barbara Park",
+"value": 2012,
+"source": "Barbara_Park"
+},
+{
+"answer": "Franklin W. Dixon",
+"value": 2008,
+"source": "Franklin_W._Dixon"
+},
+{
+"answer": "Christina Lauren",
+"value": 1964,
+"source": "Christina_Lauren"
+},
+{
+"answer": "Lincoln Child",
+"value": 1951,
+"source": "Lincoln_Child"
+},
+{
+"answer": "Robert James Waller",
+"value": 1837,
+"source": "Robert_James_Waller"
+},
+{
+"answer": "Rita Dove",
+"value": 1794,
+"source": "Rita_Dove"
+},
+{
+"answer": "Johanna Lindsey",
+"value": 1757,
+"source": "Johanna_Lindsey"
+},
+{
+"answer": "Rebecca Skloot",
+"value": 1738,
+"source": "Rebecca_Skloot"
+},
+{
+"answer": "Lisa Gardner",
+"value": 1672,
+"source": "Lisa_Gardner"
+},
+{
+"answer": "Gertrude Chandler Warner",
+"value": 1665,
+"source": "Gertrude_Chandler_Warner"
+},
+{
+"answer": "B. A. Paris",
+"value": 1637,
+"source": "B._A._Paris"
+},
+{
+"answer": "Kiera Cass",
+"value": 1633,
+"source": "Kiera_Cass"
+},
+{
+"answer": "Lisa Scottoline",
+"value": 1563,
+"source": "Lisa_Scottoline"
+},
+{
+"answer": "Carol Shields",
+"value": 1502,
+"source": "Carol_Shields"
+},
+{
+"answer": "Tessa Bailey",
+"value": 1472,
+"source": "Tessa_Bailey"
+},
+{
+"answer": "Owen Wister",
+"value": 1459,
+"source": "Owen_Wister"
+},
+{
+"answer": "Kathleen Woodiwiss",
+"value": 1433,
+"source": "Kathleen_E._Woodiwiss"
+},
+{
+"answer": "Francine Pascal",
+"value": 1379,
+"source": "Francine_Pascal"
+},
+{
+"answer": "Sharon Creech",
+"value": 1349,
+"source": "Sharon_Creech"
+},
+{
+"answer": "Jude Deveraux",
+"value": 1232,
+"source": "Jude_Deveraux"
+},
+{
+"answer": "Helen Hoang",
+"value": 1047,
+"source": "Helen_Hoang"
+},
+{
+"answer": "Sara Gruen",
+"value": 1031,
+"source": "Sara_Gruen"
+},
+{
+"answer": "Robert Galbraith",
+"value": 1013,
+"source": "Robert_Galbraith"
+},
+{
+"answer": "Sylvia Day",
+"value": 981,
+"source": "Sylvia_Day"
+},
+{
+"answer": "Jen Sincero",
+"value": 879,
+"source": "Jen_Sincero"
+},
+{
+"answer": "Paula McLain",
+"value": 708,
+"source": "Paula_McLain"
+},
+{
+"answer": "Elmer Kelton",
+"value": 660,
+"source": "Elmer_Kelton"
+},
+{
+"answer": "Susan Elizabeth Phillips",
+"value": 648,
+"source": "Susan_Elizabeth_Phillips"
+},
+{
+"answer": "Jasmine Guillory",
+"value": 495,
+"source": "Jasmine_Guillory"
+}
+]
+}

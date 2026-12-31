@@ -1,0 +1,1286 @@
+{
+"question": "Name a first name that starts with the letter E (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Elizabeth",
+"value": 75036,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eric",
+"value": 70981,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emily",
+"value": 69998,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edward",
+"value": 69508,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evelyn",
+"value": 65228,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emma",
+"value": 62319,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evan",
+"value": 62159,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edwin",
+"value": 60818,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eva",
+"value": 59156,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erin",
+"value": 57408,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edgar",
+"value": 56601,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Esther",
+"value": 56517,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eduardo",
+"value": 55711,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ethan",
+"value": 53251,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elena",
+"value": 52566,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eli",
+"value": 49614,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enrique",
+"value": 49427,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellen",
+"value": 48265,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Everett",
+"value": 48044,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eleanor",
+"value": 47801,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erica",
+"value": 47371,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elaine",
+"value": 47123,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eugene",
+"value": 46763,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmanuel",
+"value": 46132,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ella",
+"value": 44638,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ernest",
+"value": 44075,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ernesto",
+"value": 42532,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elliot",
+"value": 42447,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eileen",
+"value": 41958,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elisa",
+"value": 41893,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emilio",
+"value": 41594,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edith",
+"value": 38991,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earl",
+"value": 38103,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Esmeralda",
+"value": 37711,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elisabeth",
+"value": 37451,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Esteban",
+"value": 35195,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmett",
+"value": 33465,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezra",
+"value": 31718,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellis",
+"value": 31092,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliza",
+"value": 30819,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezekiel",
+"value": 29335,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellie",
+"value": 26072,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eden",
+"value": 24921,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Efrain",
+"value": 24893,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elmer",
+"value": 24795,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliana",
+"value": 23459,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earnest",
+"value": 22868,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elsie",
+"value": 22501,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edmund",
+"value": 22494,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ebony",
+"value": 22329,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elaina",
+"value": 22130,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Easton",
+"value": 21523,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edna",
+"value": 21379,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elsa",
+"value": 21037,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emilia",
+"value": 20247,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ericka",
+"value": 19871,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ervin",
+"value": 19700,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elvis",
+"value": 19691,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emerson",
+"value": 19412,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emiliano",
+"value": 18917,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eloise",
+"value": 18868,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emilee",
+"value": 17445,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emely",
+"value": 17350,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezequiel",
+"value": 17257,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erich",
+"value": 16775,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evangeline",
+"value": 16467,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emery",
+"value": 15852,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edmond",
+"value": 15558,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emilie",
+"value": 15139,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elton",
+"value": 14363,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ethel",
+"value": 14133,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enzo",
+"value": 13947,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elliana",
+"value": 13925,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elbert",
+"value": 13792,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elissa",
+"value": 13607,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elle",
+"value": 13539,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eugenia",
+"value": 13401,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eunice",
+"value": 12404,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elvin",
+"value": 12248,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estella",
+"value": 11886,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Everly",
+"value": 11742,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ernestine",
+"value": 10735,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ember",
+"value": 10725,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emersyn",
+"value": 10722,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estrella",
+"value": 10575,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elisha",
+"value": 10377,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erwin",
+"value": 10168,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eldon",
+"value": 10092,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evie",
+"value": 10019,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elian",
+"value": 9579,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evelynn",
+"value": 9563,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emil",
+"value": 9494,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emory",
+"value": 9127,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Errol",
+"value": 9075,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmitt",
+"value": 8342,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elianna",
+"value": 7977,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edwardo",
+"value": 7911,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Esperanza",
+"value": 7797,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erma",
+"value": 7350,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emelia",
+"value": 6901,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eloy",
+"value": 6829,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elvira",
+"value": 6798,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edwina",
+"value": 6615,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmy",
+"value": 6590,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estevan",
+"value": 6532,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estelle",
+"value": 6436,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Esme",
+"value": 6432,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elwood",
+"value": 6126,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Etta",
+"value": 5983,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Everette",
+"value": 5653,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elva",
+"value": 5461,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmalyn",
+"value": 5386,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edison",
+"value": 5207,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earnestine",
+"value": 5153,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliseo",
+"value": 5076,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Efren",
+"value": 4938,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Everlee",
+"value": 4807,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earlene",
+"value": 4807,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Essence",
+"value": 4631,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eboni",
+"value": 4204,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emerie",
+"value": 4161,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elora",
+"value": 4155,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Essie",
+"value": 3900,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enoch",
+"value": 3827,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edgardo",
+"value": 3824,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eula",
+"value": 3685,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmalee",
+"value": 3670,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emberly",
+"value": 3638,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eithan",
+"value": 3244,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ester",
+"value": 3159,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earline",
+"value": 3147,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Earle",
+"value": 3047,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elroy",
+"value": 3003,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evette",
+"value": 2789,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elodie",
+"value": 2593,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellianna",
+"value": 2565,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emir",
+"value": 2436,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emerald",
+"value": 2391,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estefania",
+"value": 2302,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliam",
+"value": 2260,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ean",
+"value": 2117,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Effie",
+"value": 2049,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evelin",
+"value": 1949,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliel",
+"value": 1933,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ensley",
+"value": 1865,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elio",
+"value": 1743,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elowyn",
+"value": 1688,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmeline",
+"value": 1652,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elnora",
+"value": 1631,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elin",
+"value": 1361,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmalynn",
+"value": 1331,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliezer",
+"value": 1222,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elyssa",
+"value": 1218,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emile",
+"value": 1198,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ermias",
+"value": 1195,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elmo",
+"value": 1182,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evander",
+"value": 1168,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elouise",
+"value": 1024,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elma",
+"value": 1020,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elina",
+"value": 874,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Efrem",
+"value": 816,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Everest",
+"value": 811,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmaline",
+"value": 806,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellison",
+"value": 774,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eiden",
+"value": 770,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eryn",
+"value": 745,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ethen",
+"value": 686,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erlinda",
+"value": 668,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ephraim",
+"value": 647,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezrah",
+"value": 637,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evalyn",
+"value": 621,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elida",
+"value": 600,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emberlynn",
+"value": 527,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elia",
+"value": 515,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estela",
+"value": 496,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elizabet",
+"value": 477,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erykah",
+"value": 465,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enrico",
+"value": 458,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evonne",
+"value": 431,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezzard",
+"value": 396,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eziah",
+"value": 391,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emiliana",
+"value": 375,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eren",
+"value": 365,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Egypt",
+"value": 347,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmet",
+"value": 345,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Echo",
+"value": 311,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elwin",
+"value": 310,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evangelina",
+"value": 307,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elowen",
+"value": 306,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eleanora",
+"value": 306,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ezell",
+"value": 270,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eldridge",
+"value": 265,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evon",
+"value": 265,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eugenio",
+"value": 247,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evelina",
+"value": 223,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evita",
+"value": 222,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evans",
+"value": 206,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Evren",
+"value": 174,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enid",
+"value": 172,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elana",
+"value": 169,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elani",
+"value": 168,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eason",
+"value": 164,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elvia",
+"value": 144,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emi",
+"value": 126,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elden",
+"value": 123,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emryn",
+"value": 113,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erie",
+"value": 111,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elgin",
+"value": 107,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elon",
+"value": 106,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estefani",
+"value": 102,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Estefany",
+"value": 89,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eliora",
+"value": 87,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellsworth",
+"value": 83,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eitan",
+"value": 80,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Erasmo",
+"value": 71,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emani",
+"value": 65,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Elara",
+"value": 59,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Edsel",
+"value": 54,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eartha",
+"value": 51,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Enola",
+"value": 50,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellery",
+"value": 44,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ernestina",
+"value": 41,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Emmarie",
+"value": 11,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ellyn",
+"value": 7,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Eamon",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Egon",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Einar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ennis",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Erasmus",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Esau",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Etienne",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Euclid",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ewan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Egbert",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eilish",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Elan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eleni",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Elspeth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Emeline",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Emiko",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eowyn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eris",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eulalia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Evanna",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ever",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eydie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Elke",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eloisa",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Emmanuelle",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ena",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ettore",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eudora",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Eustace",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Evert",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ewing",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ezio",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

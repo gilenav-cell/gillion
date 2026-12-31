@@ -1,0 +1,3451 @@
+{
+"question": "Name a famous lake",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Lake Superior",
+"value": 52513,
+"source": "Lake_Superior"
+},
+{
+"answer": "Lake Michigan",
+"value": 24860,
+"source": "Lake_Michigan"
+},
+{
+"answer": "Lake Tahoe",
+"value": 45029,
+"source": "Lake_Tahoe"
+},
+{
+"answer": "Lake Ontario",
+"value": 44387,
+"source": "Lake_Ontario"
+},
+{
+"answer": "Lake Erie",
+"value": 19494,
+"source": "Lake_Erie"
+},
+{
+"answer": "Loch Ness",
+"value": 28193,
+"source": "Loch_Ness"
+},
+{
+"answer": "Great Salt Lake",
+"value": 22367,
+"source": "Great_Salt_Lake"
+},
+{
+"answer": "Lake Victoria",
+"value": 23467,
+"source": "Lake_Victoria"
+},
+{
+"answer": "Lake Huron",
+"value": 11385,
+"source": "Lake_Huron"
+},
+{
+"answer": "Lake Powell",
+"value": 19578,
+"source": "Lake_Powell"
+},
+{
+"answer": "Crater Lake",
+"value": 25127,
+"source": "Crater_Lake"
+},
+{
+"answer": "Lake Como",
+"value": 29436,
+"source": "Lake_Como"
+},
+{
+"answer": "Lake Baikal",
+"value": 73189,
+"source": "Lake_Baikal"
+},
+{
+"answer": "Lake Mead",
+"value": 17415,
+"source": "Lake_Mead"
+},
+{
+"answer": "Lake Champlain",
+"value": 12248,
+"source": "Lake_Champlain"
+},
+{
+"answer": "Lake Okeechobee",
+"value": 13393,
+"source": "Lake_Okeechobee"
+},
+{
+"answer": "Caspian Sea",
+"value": 82673,
+"source": "Caspian_Sea"
+},
+{
+"answer": "Lake Titicaca",
+"value": 23511,
+"source": "Lake_Titicaca"
+},
+{
+"answer": "Dead Sea",
+"value": 46275,
+"source": "Dead_Sea"
+},
+{
+"answer": "Lake Placid",
+"value": 24938,
+"source": "Lake_Placid_(film)"
+},
+{
+"answer": "Lake Geneva",
+"value": 11232,
+"source": "Lake_Geneva"
+},
+{
+"answer": "Lake Lanier",
+"value": 17479,
+"source": "Lake_Lanier"
+},
+{
+"answer": "Lake Tanganyika",
+"value": 17035,
+"source": "Lake_Tanganyika"
+},
+{
+"answer": "Lake Pontchartrain",
+"value": 14267,
+"source": "Lake_Pontchartrain"
+},
+{
+"answer": "Lake George",
+"value": 7344,
+"source": "Lake_George_(New_York)"
+},
+{
+"answer": "Lake of the Ozarks",
+"value": 15882,
+"source": "Lake_of_the_Ozarks"
+},
+{
+"answer": "Lake Havasu",
+"value": 7252,
+"source": "Lake_Havasu"
+},
+{
+"answer": "Lake Winnipesaukee",
+"value": 6293,
+"source": "Lake_Winnipesaukee"
+},
+{
+"answer": "Great Slave Lake",
+"value": 14668,
+"source": "Great_Slave_Lake"
+},
+{
+"answer": "Lake Norman",
+"value": 5859,
+"source": "Lake_Norman"
+},
+{
+"answer": "Smith Mountain Lake",
+"value": 4019,
+"source": "Smith_Mountain_Lake"
+},
+{
+"answer": "Lake Garda",
+"value": 18683,
+"source": "Lake_Garda"
+},
+{
+"answer": "Flathead Lake",
+"value": 5757,
+"source": "Flathead_Lake"
+},
+{
+"answer": "Lake Malawi",
+"value": 9242,
+"source": "Lake_Malawi"
+},
+{
+"answer": "Lake Winnipeg",
+"value": 6115,
+"source": "Lake_Winnipeg"
+},
+{
+"answer": "Great Bear Lake",
+"value": 6411,
+"source": "Great_Bear_Lake"
+},
+{
+"answer": "Lake Louise",
+"value": 4209,
+"source": "Lake_Louise_(Alberta)"
+},
+{
+"answer": "Lake Nicaragua",
+"value": 5479,
+"source": "Lake_Nicaragua"
+},
+{
+"answer": "Walden Pond",
+"value": 5906,
+"source": "Walden_Pond"
+},
+{
+"answer": "Yellowstone Lake",
+"value": 3216,
+"source": "Yellowstone_Lake"
+},
+{
+"answer": "Seneca Lake",
+"value": 4005,
+"source": "Seneca_Lake_(New_York)"
+},
+{
+"answer": "Lake Chelan",
+"value": 4230,
+"source": "Lake_Chelan"
+},
+{
+"answer": "Lake Anna",
+"value": 2503,
+"source": "Lake_Anna"
+},
+{
+"answer": "Lake Travis",
+"value": 2823,
+"source": "Lake_Travis"
+},
+{
+"answer": "Lake Lucerne",
+"value": 4215,
+"source": "Lake_Lucerne"
+},
+{
+"answer": "The Finger Lakes",
+"value": 13853,
+"source": "Finger_Lakes"
+},
+{
+"answer": "Lake Gaston",
+"value": 2205,
+"source": "Lake_Gaston"
+},
+{
+"answer": "Cayuga Lake",
+"value": 2419,
+"source": "Cayuga_Lake"
+},
+{
+"answer": "Lake Jocassee",
+"value": 3562,
+"source": "Lake_Jocassee"
+},
+{
+"answer": "Lake Lure",
+"value": 3090,
+"source": "Lake_Lure,_North_Carolina"
+},
+{
+"answer": "Lake Hartwell",
+"value": 3247,
+"source": "Lake_Hartwell"
+},
+{
+"answer": "Lake Texoma",
+"value": 2481,
+"source": "Lake_Texoma"
+},
+{
+"answer": "Lake St. Clair",
+"value": 6162,
+"source": "Lake_St._Clair"
+},
+{
+"answer": "Lake Murray",
+"value": 2819,
+"source": "Lake_Murray_(South_Carolina)"
+},
+{
+"answer": "Lake of the Woods",
+"value": 7906,
+"source": "Lake_of_the_Woods"
+},
+{
+"answer": "Caddo Lake",
+"value": 29125,
+"source": "Caddo_Lake_(film)"
+},
+{
+"answer": "Buggs Island Lake",
+"value": 2106,
+"source": "Kerr_Lake"
+},
+{
+"answer": "Lake Itasca",
+"value": 7184,
+"source": "Lake_Itasca"
+},
+{
+"answer": "Torch Lake",
+"value": 4307,
+"source": "Torch_Lake_(Antrim_County,_Michigan)"
+},
+{
+"answer": "Lake Wallenpaupack",
+"value": 2873,
+"source": "Lake_Wallenpaupack"
+},
+{
+"answer": "Lake Marion",
+"value": 2321,
+"source": "Lake_Marion_(South_Carolina)"
+},
+{
+"answer": "Raystown Lake",
+"value": 2554,
+"source": "Raystown_Lake"
+},
+{
+"answer": "Lake Minnetonka",
+"value": 3778,
+"source": "Lake_Minnetonka"
+},
+{
+"answer": "Table Rock Lake",
+"value": 4208,
+"source": "Table_Rock_Lake"
+},
+{
+"answer": "Moosehead Lake",
+"value": 2358,
+"source": "Moosehead_Lake"
+},
+{
+"answer": "Candlewood Lake",
+"value": 2418,
+"source": "Candlewood_Lake"
+},
+{
+"answer": "Chautauqua Lake",
+"value": 2112,
+"source": "Chautauqua_Lake"
+},
+{
+"answer": "Lake Winnebago",
+"value": 3292,
+"source": "Lake_Winnebago"
+},
+{
+"answer": "Deep Creek Lake",
+"value": 1934,
+"source": "Deep_Creek_Lake"
+},
+{
+"answer": "Oneida Lake",
+"value": 2020,
+"source": "Oneida_Lake"
+},
+{
+"answer": "Salton Sea",
+"value": 30913,
+"source": "Salton_Sea"
+},
+{
+"answer": "Mille Lacs",
+"value": 2717,
+"source": "Mille_Lacs_Lake"
+},
+{
+"answer": "Mono Lake",
+"value": 8650,
+"source": "Mono_Lake"
+},
+{
+"answer": "Jordan Lake",
+"value": 1551,
+"source": "Jordan_Lake"
+},
+{
+"answer": "Sebago Lake",
+"value": 1773,
+"source": "Sebago_Lake"
+},
+{
+"answer": "Lake Hopatcong",
+"value": 1848,
+"source": "Lake_Hopatcong"
+},
+{
+"answer": "Crystal Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Devils Lake",
+"value": 2214,
+"source": "Devils_Lake_(North_Dakota)"
+},
+{
+"answer": "Pyramid Lake",
+"value": 6621,
+"source": "Pyramid_Lake_(Nevada)"
+},
+{
+"answer": "Higgins Lake",
+"value": 1817,
+"source": "Higgins_Lake"
+},
+{
+"answer": "Lake Waban",
+"value": null,
+"source": null
+},
+{
+"answer": "Reelfoot Lake",
+"value": 2893,
+"source": "Reelfoot_Lake"
+},
+{
+"answer": "Lake Manasarovar",
+"value": 14927,
+"source": "Lake_Manasarovar"
+},
+{
+"answer": "Possum Kingdom Lake",
+"value": 2657,
+"source": "Possum_Kingdom_Lake"
+},
+{
+"answer": "Lake Texcoco",
+"value": 12708,
+"source": "Lake_Texcoco"
+},
+{
+"answer": "Lake Agassiz",
+"value": 11817,
+"source": "Lake_Agassiz"
+},
+{
+"answer": "Issyk-Kul",
+"value": 11071,
+"source": "Issyk-Kul"
+},
+{
+"answer": "Lake Wylie",
+"value": 1180,
+"source": "Lake_Wylie"
+},
+{
+"answer": "Lough Neagh",
+"value": 8521,
+"source": "Lough_Neagh"
+},
+{
+"answer": "Lake Bonneville",
+"value": 8119,
+"source": "Lake_Bonneville"
+},
+{
+"answer": "Lake Cumberland",
+"value": 2782,
+"source": "Lake_Cumberland"
+},
+{
+"answer": "Lake Pend Oreille",
+"value": 4434,
+"source": "Lake_Pend_Oreille"
+},
+{
+"answer": "China Lake",
+"value": 7671,
+"source": "Naval_Air_Weapons_Station_China_Lake"
+},
+{
+"answer": "Spirit Lake",
+"value": 7580,
+"source": "Spirit_Lake_(Washington)"
+},
+{
+"answer": "Toledo Bend",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Martin",
+"value": 2335,
+"source": "Lake_Martin"
+},
+{
+"answer": "Clear Lake",
+"value": 3873,
+"source": "Clear_Lake_(California)"
+},
+{
+"answer": "Lake Eufaula",
+"value": 2277,
+"source": "Lake_Eufaula_(Oklahoma)"
+},
+{
+"answer": "Lake Ohrid",
+"value": 6981,
+"source": "Lake_Ohrid"
+},
+{
+"answer": "Chilika Lake",
+"value": 6952,
+"source": "Chilika_Lake"
+},
+{
+"answer": "Pangong Tso",
+"value": 6933,
+"source": "Pangong_Tso"
+},
+{
+"answer": "Lake Kivu",
+"value": 6708,
+"source": "Lake_Kivu"
+},
+{
+"answer": "Lake Natron",
+"value": 6580,
+"source": "Lake_Natron"
+},
+{
+"answer": "High Rock Lake",
+"value": 1094,
+"source": "High_Rock_Lake"
+},
+{
+"answer": "Lake Van",
+"value": 5943,
+"source": "Lake_Van"
+},
+{
+"answer": "Lake Balkhash",
+"value": 5769,
+"source": "Lake_Balkhash"
+},
+{
+"answer": "Plitvice Lakes",
+"value": 5550,
+"source": "Plitvice_Lakes_National_Park"
+},
+{
+"answer": "Rutland Water",
+"value": 5294,
+"source": "Rutland_Water"
+},
+{
+"answer": "Hussain Sagar",
+"value": 5239,
+"source": "Hussain_Sagar"
+},
+{
+"answer": "Lake Berryessa",
+"value": 5148,
+"source": "Lake_Berryessa"
+},
+{
+"answer": "Lake Washington",
+"value": 4567,
+"source": "Lake_Washington"
+},
+{
+"answer": "West Lake",
+"value": 4793,
+"source": "West_Lake"
+},
+{
+"answer": "Aral Sea",
+"value": 48380,
+"source": "Aral_Sea"
+},
+{
+"answer": "Lake Okanagan",
+"value": 4756,
+"source": "Okanagan_Lake"
+},
+{
+"answer": "Beaver Lake",
+"value": 1754,
+"source": "Beaver_Lake_(Arkansas)"
+},
+{
+"answer": "Norris Lake",
+"value": 2162,
+"source": "Norris_Lake"
+},
+{
+"answer": "Eibsee",
+"value": 4721,
+"source": "Eibsee"
+},
+{
+"answer": "Lake Volta",
+"value": 4644,
+"source": "Lake_Volta"
+},
+{
+"answer": "Kentucky Lake",
+"value": 2185,
+"source": "Kentucky_Lake"
+},
+{
+"answer": "Lake Urmia",
+"value": 4614,
+"source": "Lake_Urmia"
+},
+{
+"answer": "Lake Oconee",
+"value": 2367,
+"source": "Lake_Oconee"
+},
+{
+"answer": "Lake Ouachita",
+"value": 1699,
+"source": "Lake_Ouachita"
+},
+{
+"answer": "Lake Oswego",
+"value": 4494,
+"source": "Lake_Oswego,_Oregon"
+},
+{
+"answer": "Bear Lake",
+"value": 3416,
+"source": "Bear_Lake_(Idaho–Utah)"
+},
+{
+"answer": "Lake Trasimeno",
+"value": 4281,
+"source": "Lake_Trasimeno"
+},
+{
+"answer": "Lake Maracaibo",
+"value": 7418,
+"source": "Lake_Maracaibo"
+},
+{
+"answer": "Lake Constance",
+"value": 12249,
+"source": "Lake_Constance"
+},
+{
+"answer": "Lake Sevan",
+"value": 4257,
+"source": "Lake_Sevan"
+},
+{
+"answer": "Qinghai Lake",
+"value": 4249,
+"source": "Qinghai_Lake"
+},
+{
+"answer": "Loch Lomond",
+"value": 11115,
+"source": "Loch_Lomond"
+},
+{
+"answer": "Lake Mendota",
+"value": 1567,
+"source": "Lake_Mendota"
+},
+{
+"answer": "Sea of Galilee",
+"value": 22841,
+"source": "Sea_of_Galilee"
+},
+{
+"answer": "Lake Vänern",
+"value": 4105,
+"source": "Vänern"
+},
+{
+"answer": "Lake Windermere",
+"value": 7852,
+"source": "Windermere"
+},
+{
+"answer": "Lake Coeur d'Alene",
+"value": 2958,
+"source": "Lake_Coeur_d'Alene"
+},
+{
+"answer": "Tonlé Sap",
+"value": 3989,
+"source": "Tonle_Sap"
+},
+{
+"answer": "Lake Maggiore",
+"value": 10920,
+"source": "Lake_Maggiore"
+},
+{
+"answer": "Lake Bled",
+"value": 11351,
+"source": "Lake_Bled"
+},
+{
+"answer": "Pitch Lake",
+"value": 3983,
+"source": "Pitch_Lake"
+},
+{
+"answer": "Donner Lake",
+"value": 3838,
+"source": "Donner_Lake"
+},
+{
+"answer": "Lake Skadar",
+"value": 3835,
+"source": "Lake_Skadar"
+},
+{
+"answer": "Bde Maka Ska",
+"value": 3747,
+"source": "Bde_Maka_Ska"
+},
+{
+"answer": "Lake Hillier",
+"value": 3695,
+"source": "Lake_Hillier"
+},
+{
+"answer": "Quabbin Reservoir",
+"value": 3555,
+"source": "Quabbin_Reservoir"
+},
+{
+"answer": "Königssee",
+"value": 3519,
+"source": "Königssee"
+},
+{
+"answer": "Lake Balaton",
+"value": 9202,
+"source": "Lake_Balaton"
+},
+{
+"answer": "Lake Chad",
+"value": 14369,
+"source": "Lake_Chad"
+},
+{
+"answer": "Lake Zurich",
+"value": 3487,
+"source": "Lake_Zurich"
+},
+{
+"answer": "Lake Iseo",
+"value": 3478,
+"source": "Lake_Iseo"
+},
+{
+"answer": "Lake Saimaa",
+"value": 3421,
+"source": "Saimaa"
+},
+{
+"answer": "Leech Lake",
+"value": 1350,
+"source": "Leech_Lake"
+},
+{
+"answer": "Serpentine",
+"value": 3364,
+"source": "The_Serpentine"
+},
+{
+"answer": "Namtso",
+"value": 3297,
+"source": "Namtso"
+},
+{
+"answer": "Big Bear Lake",
+"value": 2320,
+"source": "Big_Bear_Lake"
+},
+{
+"answer": "Lake Atitlán",
+"value": 5163,
+"source": "Lake_Atitlán"
+},
+{
+"answer": "Lake Tana",
+"value": 3275,
+"source": "Lake_Tana"
+},
+{
+"answer": "Loch Morar",
+"value": 3260,
+"source": "Loch_Morar"
+},
+{
+"answer": "Lake Ladoga",
+"value": 8086,
+"source": "Lake_Ladoga"
+},
+{
+"answer": "Lake Annecy",
+"value": 3242,
+"source": "Lake_Annecy"
+},
+{
+"answer": "Heaven Lake",
+"value": 3180,
+"source": "Heaven_Lake"
+},
+{
+"answer": "Lake Nahuel Huapi",
+"value": 3166,
+"source": "Nahuel_Huapi_Lake"
+},
+{
+"answer": "Lake Missoula",
+"value": 3108,
+"source": "Glacial_Lake_Missoula"
+},
+{
+"answer": "Lake Toba",
+"value": 14454,
+"source": "Lake_Toba"
+},
+{
+"answer": "Loktak Lake",
+"value": 3080,
+"source": "Loktak_Lake"
+},
+{
+"answer": "Lake Peipus",
+"value": 3028,
+"source": "Lake_Peipus"
+},
+{
+"answer": "Lake Khövsgöl",
+"value": 3017,
+"source": "Lake_Khövsgöl"
+},
+{
+"answer": "Sun Moon Lake",
+"value": 2984,
+"source": "Sun_Moon_Lake"
+},
+{
+"answer": "Utah Lake",
+"value": 2674,
+"source": "Utah_Lake"
+},
+{
+"answer": "Moraine Lake",
+"value": 3235,
+"source": "Moraine_Lake"
+},
+{
+"answer": "Mountain Lake",
+"value": 2979,
+"source": "Mountain_Lake_(Virginia)"
+},
+{
+"answer": "Shasta Lake",
+"value": 2062,
+"source": "Shasta_Lake"
+},
+{
+"answer": "Lake Mälaren",
+"value": 2929,
+"source": "Mälaren"
+},
+{
+"answer": "Hoàn Kiếm Lake",
+"value": 2891,
+"source": "Hoàn_Kiếm_Lake"
+},
+{
+"answer": "Laguna de Bay",
+"value": 2862,
+"source": "Laguna_de_Bay"
+},
+{
+"answer": "Wannsee",
+"value": 2857,
+"source": "Wannsee"
+},
+{
+"answer": "Lake Keowee",
+"value": 2831,
+"source": "Lake_Keowee"
+},
+{
+"answer": "Lake Lahontan",
+"value": 2826,
+"source": "Lake_Lahontan"
+},
+{
+"answer": "Falcon Lake",
+"value": 2793,
+"source": "Falcon_Lake_(film)"
+},
+{
+"answer": "Lake Neusiedl",
+"value": 2741,
+"source": "Lake_Neusiedl"
+},
+{
+"answer": "Lake Crescent",
+"value": 2749,
+"source": "Lake_Crescent"
+},
+{
+"answer": "Lake Assal",
+"value": 2726,
+"source": "Lake_Assal_(Djibouti)"
+},
+{
+"answer": "Lake Onega",
+"value": 2722,
+"source": "Lake_Onega"
+},
+{
+"answer": "Lake Turkana",
+"value": 6520,
+"source": "Lake_Turkana"
+},
+{
+"answer": "Grasmere",
+"value": 2719,
+"source": "Grasmere_(village)"
+},
+{
+"answer": "Lake Pichola",
+"value": 2716,
+"source": "Lake_Pichola"
+},
+{
+"answer": "Lake Vostok",
+"value": 14069,
+"source": "Lake_Vostok"
+},
+{
+"answer": "Lake Lewisville",
+"value": 1380,
+"source": "Lewisville_Lake"
+},
+{
+"answer": "Lake Lugano",
+"value": 2657,
+"source": "Lake_Lugano"
+},
+{
+"answer": "Lake Guntersville",
+"value": 1465,
+"source": "Guntersville_Lake"
+},
+{
+"answer": "Sambhar Lake",
+"value": 2557,
+"source": "Sambhar_Salt_Lake"
+},
+{
+"answer": "Bull Shoals Lake",
+"value": 1299,
+"source": "Bull_Shoals_Lake"
+},
+{
+"answer": "Lake Starnberg",
+"value": 2538,
+"source": "Lake_Starnberg"
+},
+{
+"answer": "Lake Austin",
+"value": 2532,
+"source": "Lake_Austin"
+},
+{
+"answer": "Vembanad",
+"value": 2484,
+"source": "Vembanad"
+},
+{
+"answer": "Lake Mungo",
+"value": 2479,
+"source": "Lake_Mungo"
+},
+{
+"answer": "Dale Hollow Lake",
+"value": 1573,
+"source": "Dale_Hollow_Reservoir"
+},
+{
+"answer": "Wastwater",
+"value": 2479,
+"source": "Wast_Water"
+},
+{
+"answer": "Lake Allatoona",
+"value": 1640,
+"source": "Lake_Allatoona"
+},
+{
+"answer": "Lake Eyre",
+"value": 8345,
+"source": "Kati_Thanda–Lake_Eyre"
+},
+{
+"answer": "Wular Lake",
+"value": 2444,
+"source": "Wular_Lake"
+},
+{
+"answer": "Lake Conroe",
+"value": 1301,
+"source": "Lake_Conroe"
+},
+{
+"answer": "Lake Vyrnwy",
+"value": 2418,
+"source": "Lake_Vyrnwy"
+},
+{
+"answer": "Lake Sunapee",
+"value": 771,
+"source": "Lake_Sunapee"
+},
+{
+"answer": "Gatun Lake",
+"value": 2340,
+"source": "Gatun_Lake"
+},
+{
+"answer": "Claytor Lake",
+"value": 529,
+"source": "Claytor_Lake"
+},
+{
+"answer": "Lake Nasser",
+"value": 5191,
+"source": "Lake_Nasser"
+},
+{
+"answer": "Lake Biwa",
+"value": 6183,
+"source": "Lake_Biwa"
+},
+{
+"answer": "Lake Kariba",
+"value": 4686,
+"source": "Lake_Kariba"
+},
+{
+"answer": "Chiemsee",
+"value": 2307,
+"source": "Chiemsee"
+},
+{
+"answer": "Lake Oahe",
+"value": 2283,
+"source": "Lake_Oahe"
+},
+{
+"answer": "Lake Chapala",
+"value": 2969,
+"source": "Lake_Chapala"
+},
+{
+"answer": "Lake Argyle",
+"value": 2270,
+"source": "Lake_Argyle"
+},
+{
+"answer": "Lake Tuz",
+"value": 2264,
+"source": "Lake_Tuz"
+},
+{
+"answer": "Lake Retba",
+"value": 2262,
+"source": "Lake_Retba"
+},
+{
+"answer": "Lake Prespa",
+"value": 2215,
+"source": "Lake_Prespa"
+},
+{
+"answer": "Lake Albano",
+"value": 2204,
+"source": "Lake_Albano"
+},
+{
+"answer": "Lewis Smith Lake",
+"value": 2191,
+"source": "Lewis_Smith_Lake"
+},
+{
+"answer": "Lake Simcoe",
+"value": 2549,
+"source": "Lake_Simcoe"
+},
+{
+"answer": "Lake Minnewanka",
+"value": 2186,
+"source": "Lake_Minnewanka"
+},
+{
+"answer": "Loch Katrine",
+"value": 2153,
+"source": "Loch_Katrine"
+},
+{
+"answer": "Falls Lake",
+"value": 598,
+"source": "Falls_Lake"
+},
+{
+"answer": "Taal Lake",
+"value": 2125,
+"source": "Taal_Lake"
+},
+{
+"answer": "Houghton Lake",
+"value": 811,
+"source": "Houghton_Lake_(Michigan)"
+},
+{
+"answer": "Kielder Water",
+"value": 2114,
+"source": "Kielder_Water"
+},
+{
+"answer": "Lake Albert",
+"value": 2106,
+"source": "Lake_Albert_(Africa)"
+},
+{
+"answer": "Percy Priest Lake",
+"value": 2094,
+"source": "Percy_Priest_Lake"
+},
+{
+"answer": "Lake Attersee",
+"value": 2084,
+"source": "Attersee_(lake)"
+},
+{
+"answer": "Poyang Lake",
+"value": 2082,
+"source": "Poyang_Lake"
+},
+{
+"answer": "Lake Hula",
+"value": 2050,
+"source": "Hula_Valley"
+},
+{
+"answer": "Lake Nipigon",
+"value": 2023,
+"source": "Lake_Nipigon"
+},
+{
+"answer": "Dal Lake",
+"value": 4100,
+"source": "Dal_Lake"
+},
+{
+"answer": "Onondaga Lake",
+"value": 2003,
+"source": "Onondaga_Lake"
+},
+{
+"answer": "Lake Athabasca",
+"value": 2251,
+"source": "Lake_Athabasca"
+},
+{
+"answer": "Lake Orta",
+"value": 1997,
+"source": "Lake_Orta"
+},
+{
+"answer": "Lake Zaysan",
+"value": 1987,
+"source": "Lake_Zaysan"
+},
+{
+"answer": "Lady Bird Lake",
+"value": 1986,
+"source": "Lady_Bird_Lake"
+},
+{
+"answer": "Tegernsee",
+"value": 1985,
+"source": "Tegernsee"
+},
+{
+"answer": "Derwentwater",
+"value": 1978,
+"source": "Derwentwater"
+},
+{
+"answer": "Lake Taupo",
+"value": 4180,
+"source": "Lake_Taupō"
+},
+{
+"answer": "Lake Bolsena",
+"value": 1974,
+"source": "Lake_Bolsena"
+},
+{
+"answer": "Ullswater",
+"value": 1974,
+"source": "Ullswater"
+},
+{
+"answer": "Lake Tai",
+"value": 1958,
+"source": "Taihu"
+},
+{
+"answer": "Lake Vättern",
+"value": 1954,
+"source": "Vättern"
+},
+{
+"answer": "Coniston Water",
+"value": 1940,
+"source": "Coniston_Water"
+},
+{
+"answer": "Lake Qarun",
+"value": 1928,
+"source": "Lake_Moeris"
+},
+{
+"answer": "Lake Ashi",
+"value": 1921,
+"source": "Lake_Ashi"
+},
+{
+"answer": "Llyn Tegid",
+"value": 1909,
+"source": "Llyn_Tegid"
+},
+{
+"answer": "Lake Wobegon",
+"value": 4280,
+"source": "Lake_Wobegon"
+},
+{
+"answer": "Loch Awe",
+"value": 1900,
+"source": "Loch_Awe"
+},
+{
+"answer": "Lake Bracciano",
+"value": 1897,
+"source": "Lake_Bracciano"
+},
+{
+"answer": "Lake Sakakawea",
+"value": 1857,
+"source": "Lake_Sakakawea"
+},
+{
+"answer": "Convict Lake",
+"value": 1852,
+"source": "Convict_Lake"
+},
+{
+"answer": "Lake Tekapo",
+"value": 1850,
+"source": "Lake_Tekapo_(town)"
+},
+{
+"answer": "Lake Poopó",
+"value": 1847,
+"source": "Lake_Poopó"
+},
+{
+"answer": "Lake Junaluska",
+"value": 1799,
+"source": "Lake_Junaluska,_North_Carolina"
+},
+{
+"answer": "Lake Burton",
+"value": 1229,
+"source": "Lake_Burton_(Georgia)"
+},
+{
+"answer": "Lake Macquarie",
+"value": 1793,
+"source": "City_of_Lake_Macquarie"
+},
+{
+"answer": "Elephant Butte Lake",
+"value": 1791,
+"source": "Elephant_Butte_Reservoir"
+},
+{
+"answer": "Lake Jesup",
+"value": 1785,
+"source": "Lake_Jesup"
+},
+{
+"answer": "Lake McDonald",
+"value": 1702,
+"source": "Lake_McDonald"
+},
+{
+"answer": "Lake Enriquillo",
+"value": 1769,
+"source": "Lake_Enriquillo"
+},
+{
+"answer": "Lake Bohinj",
+"value": 1759,
+"source": "Lake_Bohinj"
+},
+{
+"answer": "Lake Arthur",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Merritt",
+"value": 1754,
+"source": "Lake_Merritt"
+},
+{
+"answer": "Lake Charlevoix",
+"value": 657,
+"source": "Lake_Charlevoix"
+},
+{
+"answer": "Loch Fyne",
+"value": 1751,
+"source": "Loch_Fyne"
+},
+{
+"answer": "Lake Tōya",
+"value": 1748,
+"source": "Lake_Tōya"
+},
+{
+"answer": "Shuswap Lake",
+"value": 1747,
+"source": "Shuswap_Lake"
+},
+{
+"answer": "Grand Lake St. Marys",
+"value": 1725,
+"source": "Grand_Lake_St._Marys_State_Park"
+},
+{
+"answer": "Lake Kawaguchi",
+"value": 1722,
+"source": "Lake_Kawaguchi"
+},
+{
+"answer": "Lough Erne",
+"value": 1688,
+"source": "Lough_Erne"
+},
+{
+"answer": "Saranac Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Peyto Lake",
+"value": 1841,
+"source": "Peyto_Lake"
+},
+{
+"answer": "Lake Brienz",
+"value": 1683,
+"source": "Lake_Brienz"
+},
+{
+"answer": "Lake Ray Hubbard",
+"value": 1670,
+"source": "Lake_Ray_Hubbard"
+},
+{
+"answer": "Lake Bosumtwi",
+"value": 1668,
+"source": "Lake_Bosumtwi"
+},
+{
+"answer": "Loch Tay",
+"value": 1646,
+"source": "Loch_Tay"
+},
+{
+"answer": "Otsego Lake",
+"value": 1624,
+"source": "Otsego_Lake_(New_York)"
+},
+{
+"answer": "Lake Muskoka",
+"value": 1621,
+"source": "Lake_Muskoka"
+},
+{
+"answer": "Sam Rayburn Reservoir",
+"value": 1617,
+"source": "Sam_Rayburn_Reservoir"
+},
+{
+"answer": "Lake Barkley",
+"value": 1007,
+"source": "Lake_Barkley"
+},
+{
+"answer": "Wörthersee",
+"value": 1612,
+"source": "Wörthersee"
+},
+{
+"answer": "Loch Linnhe",
+"value": 1612,
+"source": "Loch_Linnhe"
+},
+{
+"answer": "Lake Pepin",
+"value": 1604,
+"source": "Lake_Pepin"
+},
+{
+"answer": "Lake Wolfgang",
+"value": 1588,
+"source": "Lake_Wolfgang"
+},
+{
+"answer": "Lake Vermilion",
+"value": 1576,
+"source": "Lake_Vermilion"
+},
+{
+"answer": "Lake Union",
+"value": 1568,
+"source": "Lake_Union"
+},
+{
+"answer": "Lough Corrib",
+"value": 1574,
+"source": "Lough_Corrib"
+},
+{
+"answer": "Lake Nakuru",
+"value": 1562,
+"source": "Lake_Nakuru"
+},
+{
+"answer": "Lake Naivasha",
+"value": 1554,
+"source": "Lake_Naivasha"
+},
+{
+"answer": "Lake Cachuma",
+"value": 1531,
+"source": "Cachuma_Lake"
+},
+{
+"answer": "Lake Seminole",
+"value": 1054,
+"source": "Lake_Seminole"
+},
+{
+"answer": "Lake Almanor",
+"value": 1528,
+"source": "Lake_Almanor"
+},
+{
+"answer": "Song-Kul",
+"value": 1513,
+"source": "Song-Köl"
+},
+{
+"answer": "Loch Leven",
+"value": 1509,
+"source": "Loch_Leven_(Kinross)"
+},
+{
+"answer": "Canyon Lake",
+"value": 1504,
+"source": "Canyon_Lake_(Texas)"
+},
+{
+"answer": "Emerald Lake",
+"value": 1576,
+"source": "Emerald_Lake_(British_Columbia)"
+},
+{
+"answer": "Lake Elton",
+"value": 1500,
+"source": "Lake_Elton"
+},
+{
+"answer": "Lake Neuchâtel",
+"value": 1499,
+"source": "Lake_Neuchâtel"
+},
+{
+"answer": "Flaming Gorge Reservoir",
+"value": 1489,
+"source": "Flaming_Gorge_Reservoir"
+},
+{
+"answer": "Lake Monona",
+"value": 1478,
+"source": "Lake_Monona"
+},
+{
+"answer": "Lake McConaughy",
+"value": 1465,
+"source": "Lake_McConaughy"
+},
+{
+"answer": "Buttermere",
+"value": 1457,
+"source": "Buttermere"
+},
+{
+"answer": "Nainital Lake",
+"value": 1452,
+"source": "Nainital_Lake"
+},
+{
+"answer": "Lac du Bourget",
+"value": 1449,
+"source": "Lac_du_Bourget"
+},
+{
+"answer": "Jenny Lake",
+"value": 1372,
+"source": "Jenny_Lake"
+},
+{
+"answer": "Squam Lake",
+"value": 1445,
+"source": "Squam_Lake"
+},
+{
+"answer": "Lake Elsinore",
+"value": 1442,
+"source": "Lake_Elsinore"
+},
+{
+"answer": "Lake Prince",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Meade",
+"value": null,
+"source": null
+},
+{
+"answer": "Western Branch Reservoir",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Ilopango",
+"value": 1439,
+"source": "Lake_Ilopango"
+},
+{
+"answer": "Karakul",
+"value": 1436,
+"source": "Karakul_(Tajikistan)"
+},
+{
+"answer": "Briery Creek Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Saratoga Lake",
+"value": 490,
+"source": "Saratoga_Lake"
+},
+{
+"answer": "Lake Drummond",
+"value": 1427,
+"source": "Lake_Drummond"
+},
+{
+"answer": "Lake Caroline",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Frederick",
+"value": null,
+"source": null
+},
+{
+"answer": "Dongting Lake",
+"value": 1427,
+"source": "Dongting_Lake"
+},
+{
+"answer": "Hungry Mother Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Burley Griffin",
+"value": 1400,
+"source": "Lake_Burley_Griffin"
+},
+{
+"answer": "Flannagan Reservoir",
+"value": null,
+"source": null
+},
+{
+"answer": "Reindeer Lake",
+"value": 1391,
+"source": "Reindeer_Lake"
+},
+{
+"answer": "Carvins Cove",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Suwa",
+"value": 1391,
+"source": "Lake_Suwa"
+},
+{
+"answer": "Lough Derg",
+"value": 1386,
+"source": "Lough_Derg_(Shannon)"
+},
+{
+"answer": "Truman Lake",
+"value": 1380,
+"source": "Truman_Reservoir"
+},
+{
+"answer": "Tygart Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Klamath Lake",
+"value": 1377,
+"source": "Upper_Klamath_Lake"
+},
+{
+"answer": "Summersville Lake",
+"value": 1376,
+"source": "Summersville_Lake"
+},
+{
+"answer": "Swift Creek Reservoir",
+"value": 248,
+"source": "Swift_Creek_Reservoir"
+},
+{
+"answer": "Red Lake",
+"value": 1372,
+"source": "Red_Lake_(Minnesota)"
+},
+{
+"answer": "Lake Nipissing",
+"value": 1568,
+"source": "Lake_Nipissing"
+},
+{
+"answer": "Lake Wakatipu",
+"value": 2304,
+"source": "Lake_Wakatipu"
+},
+{
+"answer": "Keuka Lake",
+"value": 1364,
+"source": "Keuka_Lake"
+},
+{
+"answer": "Lake Chatuge",
+"value": 1364,
+"source": "Chatuge_Lake"
+},
+{
+"answer": "Dillon Reservoir",
+"value": 1356,
+"source": "Dillon_Reservoir"
+},
+{
+"answer": "Watauga Lake",
+"value": 1346,
+"source": "Watauga_Lake"
+},
+{
+"answer": "Philpott Lake",
+"value": 216,
+"source": "Philpott_Lake"
+},
+{
+"answer": "Lake Apopka",
+"value": 946,
+"source": "Lake_Apopka"
+},
+{
+"answer": "Lake Rhodhiss",
+"value": null,
+"source": null
+},
+{
+"answer": "Erhai Lake",
+"value": 1341,
+"source": "Erhai_Lake"
+},
+{
+"answer": "Maligne Lake",
+"value": 1335,
+"source": "Maligne_Lake"
+},
+{
+"answer": "Indian Lake",
+"value": 1329,
+"source": "Indian_Lake_(Ohio)"
+},
+{
+"answer": "Lake Nemi",
+"value": 1325,
+"source": "Lake_Nemi"
+},
+{
+"answer": "Lake Willoughby",
+"value": 1322,
+"source": "Lake_Willoughby"
+},
+{
+"answer": "Inle Lake",
+"value": 1316,
+"source": "Inle_Lake"
+},
+{
+"answer": "Haweswater",
+"value": 1313,
+"source": "Haweswater_Reservoir"
+},
+{
+"answer": "Lake Thun",
+"value": 1309,
+"source": "Lake_Thun"
+},
+{
+"answer": "Lake Okoboji",
+"value": 101,
+"source": "Lake_Okoboji"
+},
+{
+"answer": "Skaneateles Lake",
+"value": 1285,
+"source": "Skaneateles_Lake"
+},
+{
+"answer": "Loch Shiel",
+"value": 1282,
+"source": "Loch_Shiel"
+},
+{
+"answer": "Priest Lake",
+"value": 1076,
+"source": "Priest_Lake"
+},
+{
+"answer": "Lake Pukaki",
+"value": 1273,
+"source": "Lake_Pukaki"
+},
+{
+"answer": "Lake Isabella",
+"value": 1264,
+"source": "Lake_Isabella"
+},
+{
+"answer": "Lake Memphremagog",
+"value": 1263,
+"source": "Lake_Memphremagog"
+},
+{
+"answer": "Lake Mjøsa",
+"value": 1255,
+"source": "Mjøsa"
+},
+{
+"answer": "Lake Lanao",
+"value": 1254,
+"source": "Lake_Lanao"
+},
+{
+"answer": "Pushkar Lake",
+"value": 1247,
+"source": "Pushkar_Lake"
+},
+{
+"answer": "Lay Lake",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Jordan",
+"value": null,
+"source": null
+},
+{
+"answer": "Douglas Lake",
+"value": 1208,
+"source": "Douglas_Lake"
+},
+{
+"answer": "Lake Argentino",
+"value": 1180,
+"source": "Lake_Argentino"
+},
+{
+"answer": "Blue Mesa Reservoir",
+"value": 1175,
+"source": "Blue_Mesa_Reservoir"
+},
+{
+"answer": "Lake Mohave",
+"value": 1171,
+"source": "Lake_Mohave"
+},
+{
+"answer": "Lake Thurmond",
+"value": 1170,
+"source": "Lake_Strom_Thurmond"
+},
+{
+"answer": "Lake Tohopekaliga",
+"value": 798,
+"source": "Lake_Tohopekaliga"
+},
+{
+"answer": "Lake Chesdin",
+"value": 137,
+"source": "Lake_Chesdin"
+},
+{
+"answer": "Yamdrok Lake",
+"value": 1167,
+"source": "Yamdrok_Lake"
+},
+{
+"answer": "Lake Moomaw",
+"value": 73,
+"source": "Lake_Moomaw"
+},
+{
+"answer": "Wallowa Lake",
+"value": 1158,
+"source": "Wallowa_Lake"
+},
+{
+"answer": "Lake Khanka",
+"value": 1155,
+"source": "Lake_Khanka"
+},
+{
+"answer": "Kootenay Lake",
+"value": 1152,
+"source": "Kootenay_Lake"
+},
+{
+"answer": "Fontana Lake",
+"value": 1138,
+"source": "Fontana_Lake"
+},
+{
+"answer": "Lake Wānaka",
+"value": 1138,
+"source": "Lake_Wānaka"
+},
+{
+"answer": "Diablo Lake",
+"value": 1164,
+"source": "Diablo_Lake"
+},
+{
+"answer": "Lake Sainte-Croix",
+"value": 1130,
+"source": "Lake_of_Sainte-Croix"
+},
+{
+"answer": "Orange Lake",
+"value": 1126,
+"source": "Orange_Lake_(Florida)"
+},
+{
+"answer": "Fort Peck Lake",
+"value": 1124,
+"source": "Fort_Peck_Lake"
+},
+{
+"answer": "Folsom Lake",
+"value": 1121,
+"source": "Folsom_Lake"
+},
+{
+"answer": "Jackson Lake",
+"value": 1008,
+"source": "Jackson_Lake_(Wyoming)"
+},
+{
+"answer": "Canandaigua Lake",
+"value": 1110,
+"source": "Canandaigua_Lake"
+},
+{
+"answer": "Loch Lochy",
+"value": 1100,
+"source": "Loch_Lochy"
+},
+{
+"answer": "Lake Sammamish",
+"value": 1092,
+"source": "Lake_Sammamish"
+},
+{
+"answer": "Lake Toxaway",
+"value": 1091,
+"source": "Lake_Toxaway"
+},
+{
+"answer": "Lake Manitoba",
+"value": 1261,
+"source": "Lake_Manitoba"
+},
+{
+"answer": "Old Hickory Lake",
+"value": 1091,
+"source": "Old_Hickory_Lake"
+},
+{
+"answer": "Lake Tharthar",
+"value": 1074,
+"source": "Lake_Tharthar"
+},
+{
+"answer": "Lake Oroville",
+"value": 1072,
+"source": "Lake_Oroville"
+},
+{
+"answer": "General Carrera Lake",
+"value": 1052,
+"source": "General_Carrera_Lake"
+},
+{
+"answer": "Lake Sinclair",
+"value": 1044,
+"source": "Lake_Sinclair"
+},
+{
+"answer": "Grand Lake",
+"value": 1041,
+"source": "Grand_Lake_(Colorado)"
+},
+{
+"answer": "Uvs Lake",
+"value": 1040,
+"source": "Uvs_Lake"
+},
+{
+"answer": "Lake Assad",
+"value": 1035,
+"source": "Euphrates_Lake"
+},
+{
+"answer": "Loch Maree",
+"value": 1034,
+"source": "Loch_Maree"
+},
+{
+"answer": "Lake Bistineau",
+"value": null,
+"source": null
+},
+{
+"answer": "Center Hill Lake",
+"value": 1033,
+"source": "Center_Hill_Lake"
+},
+{
+"answer": "Lake Wawasee",
+"value": 1018,
+"source": "Lake_Wawasee"
+},
+{
+"answer": "Lake Tenkiller",
+"value": 1002,
+"source": "Tenkiller_Ferry_Lake"
+},
+{
+"answer": "Lake Hallstatt",
+"value": 1002,
+"source": "Hallstätter_See"
+},
+{
+"answer": "Lake Livingston",
+"value": 992,
+"source": "Lake_Livingston"
+},
+{
+"answer": "Lake Fork",
+"value": null,
+"source": null
+},
+{
+"answer": "Ammersee",
+"value": 989,
+"source": "Ammersee"
+},
+{
+"answer": "Green Lake",
+"value": 975,
+"source": "Green_Lake_(Wisconsin)"
+},
+{
+"answer": "Lake Inari",
+"value": 974,
+"source": "Lake_Inari"
+},
+{
+"answer": "Lake Nacimiento",
+"value": 972,
+"source": "Lake_Nacimiento"
+},
+{
+"answer": "Lake James",
+"value": 969,
+"source": "Lake_James"
+},
+{
+"answer": "Lake Ronkonkoma",
+"value": 965,
+"source": "Lake_Ronkonkoma,_New_York"
+},
+{
+"answer": "Lake Whitney",
+"value": 963,
+"source": "Lake_Whitney_(Texas)"
+},
+{
+"answer": "Thirlmere",
+"value": 958,
+"source": "Thirlmere"
+},
+{
+"answer": "Lake Edward",
+"value": 957,
+"source": "Lake_Edward"
+},
+{
+"answer": "Lake Managua",
+"value": 956,
+"source": "Lake_Managua"
+},
+{
+"answer": "Lake Bangweulu",
+"value": 955,
+"source": "Lake_Bangweulu"
+},
+{
+"answer": "Lake Casitas",
+"value": 949,
+"source": "Lake_Casitas"
+},
+{
+"answer": "Lake Taneycomo",
+"value": 939,
+"source": "Lake_Taneycomo"
+},
+{
+"answer": "Loch Earn",
+"value": 925,
+"source": "Loch_Earn"
+},
+{
+"answer": "Tellico Lake",
+"value": 917,
+"source": "Tellico_Dam"
+},
+{
+"answer": "Achensee",
+"value": 917,
+"source": "Achen_Lake"
+},
+{
+"answer": "Lake Buchanan",
+"value": 899,
+"source": "Lake_Buchanan_(Texas)"
+},
+{
+"answer": "Lake Ilmen",
+"value": 895,
+"source": "Lake_Ilmen"
+},
+{
+"answer": "Greers Ferry Lake",
+"value": 889,
+"source": "Greers_Ferry_Lake"
+},
+{
+"answer": "Navajo Lake",
+"value": 885,
+"source": "Navajo_Lake"
+},
+{
+"answer": "Lake Winnipegosis",
+"value": 865,
+"source": "Lake_Winnipegosis"
+},
+{
+"answer": "Horsetooth Reservoir",
+"value": 864,
+"source": "Horsetooth_Reservoir"
+},
+{
+"answer": "Lake Moultrie",
+"value": 860,
+"source": "Lake_Moultrie"
+},
+{
+"answer": "Kelimutu",
+"value": 854,
+"source": "Kelimutu"
+},
+{
+"answer": "Lugu Lake",
+"value": 852,
+"source": "Lugu_Lake"
+},
+{
+"answer": "Badin Lake",
+"value": 850,
+"source": "Badin_Lake"
+},
+{
+"answer": "Lake Worth Lagoon",
+"value": 849,
+"source": "Lake_Worth_Lagoon"
+},
+{
+"answer": "Lake Coatepeque",
+"value": 847,
+"source": "Coatepeque_Caldera"
+},
+{
+"answer": "Bassenthwaite Lake",
+"value": 846,
+"source": "Bassenthwaite_Lake"
+},
+{
+"answer": "Lough Ree",
+"value": 841,
+"source": "Lough_Ree"
+},
+{
+"answer": "Lake Waccamaw",
+"value": 839,
+"source": "Lake_Waccamaw"
+},
+{
+"answer": "Garibaldi Lake",
+"value": 828,
+"source": "Garibaldi_Lake"
+},
+{
+"answer": "Gull Lake",
+"value": 827,
+"source": "Gull_Lake_(Alberta)"
+},
+{
+"answer": "Lake Corpus Christi",
+"value": 821,
+"source": "Lake_Corpus_Christi"
+},
+{
+"answer": "Lake LBJ",
+"value": 816,
+"source": "Lake_Lyndon_B._Johnson"
+},
+{
+"answer": "Lake Eola",
+"value": 815,
+"source": "Lake_Eola_Park"
+},
+{
+"answer": "Fallen Leaf Lake",
+"value": 813,
+"source": "Fallen_Leaf_Lake"
+},
+{
+"answer": "Pymatuning Lake",
+"value": 809,
+"source": "Pymatuning_Reservoir"
+},
+{
+"answer": "Broken Bow Lake",
+"value": 808,
+"source": "Broken_Bow_Lake"
+},
+{
+"answer": "Patoka Lake",
+"value": 799,
+"source": "Patoka_Lake"
+},
+{
+"answer": "Grapevine Lake",
+"value": 798,
+"source": "Grapevine_Lake"
+},
+{
+"answer": "Dian Lake",
+"value": 798,
+"source": "Dian_Lake"
+},
+{
+"answer": "Strawberry Reservoir",
+"value": 792,
+"source": "Strawberry_Reservoir"
+},
+{
+"answer": "Lake Kyoga",
+"value": 789,
+"source": "Lake_Kyoga"
+},
+{
+"answer": "Lake Yamanaka",
+"value": 785,
+"source": "Lake_Yamanaka"
+},
+{
+"answer": "Lake Pátzcuaro",
+"value": 784,
+"source": "Lake_Pátzcuaro"
+},
+{
+"answer": "Lake Tawakoni",
+"value": 780,
+"source": "Lake_Tawakoni"
+},
+{
+"answer": "Weiss Lake",
+"value": 772,
+"source": "Weiss_Lake"
+},
+{
+"answer": "Mark Twain Lake",
+"value": 768,
+"source": "Mark_Twain_Lake"
+},
+{
+"answer": "Lake Nockamixon",
+"value": 765,
+"source": "Lake_Nockamixon"
+},
+{
+"answer": "Walloon Lake",
+"value": 759,
+"source": "Walloon_Lake"
+},
+{
+"answer": "Lake Scott",
+"value": null,
+"source": null
+},
+{
+"answer": "Ross Barnett Reservoir",
+"value": 745,
+"source": "Ross_Barnett_Reservoir"
+},
+{
+"answer": "Newfound Lake",
+"value": 743,
+"source": "Newfound_Lake"
+},
+{
+"answer": "Lake Arenal",
+"value": 742,
+"source": "Lake_Arenal"
+},
+{
+"answer": "Carlyle Lake",
+"value": 739,
+"source": "Carlyle_Lake"
+},
+{
+"answer": "Cherokee Lake",
+"value": 733,
+"source": "Cherokee_Lake"
+},
+{
+"answer": "Medina Lake",
+"value": 733,
+"source": "Medina_Lake"
+},
+{
+"answer": "Lake Eildon",
+"value": 732,
+"source": "Eildon_Dam"
+},
+{
+"answer": "Lake Pedder",
+"value": 731,
+"source": "Lake_Pedder"
+},
+{
+"answer": "Lake Butler",
+"value": null,
+"source": null
+},
+{
+"answer": "Sardis Lake",
+"value": 728,
+"source": "Sardis_Lake_(Mississippi)"
+},
+{
+"answer": "Lake Mattamuskeet",
+"value": 723,
+"source": "Lake_Mattamuskeet"
+},
+{
+"answer": "Greenwood Lake",
+"value": 718,
+"source": "Greenwood_Lake"
+},
+{
+"answer": "Lake Borgne",
+"value": 714,
+"source": "Lake_Borgne"
+},
+{
+"answer": "Nickajack Lake",
+"value": 709,
+"source": "Nickajack_Lake"
+},
+{
+"answer": "Redfish Lake",
+"value": 707,
+"source": "Redfish_Lake"
+},
+{
+"answer": "Lake Chūzenji",
+"value": 705,
+"source": "Lake_Chūzenji"
+},
+{
+"answer": "Lake Bogoria",
+"value": 701,
+"source": "Lake_Bogoria"
+},
+{
+"answer": "Lake Hāwea",
+"value": 700,
+"source": "Lake_Hāwea"
+},
+{
+"answer": "Llyn Padarn",
+"value": 696,
+"source": "Llyn_Padarn"
+},
+{
+"answer": "Pickwick Lake",
+"value": 685,
+"source": "Pickwick_Lake"
+},
+{
+"answer": "Watts Bar Lake",
+"value": 684,
+"source": "Watts_Bar_Reservoir"
+},
+{
+"answer": "Lake Müritz",
+"value": 683,
+"source": "Müritz"
+},
+{
+"answer": "Schroon Lake",
+"value": 676,
+"source": "Schroon,_New_York"
+},
+{
+"answer": "Lake Manyara",
+"value": 670,
+"source": "Lake_Manyara"
+},
+{
+"answer": "Lake Te Anau",
+"value": 657,
+"source": "Lake_Te_Anau"
+},
+{
+"answer": "Chickamauga Lake",
+"value": 656,
+"source": "Chickamauga_Lake"
+},
+{
+"answer": "Lake Tillery",
+"value": 647,
+"source": "Lake_Tillery"
+},
+{
+"answer": "Hebgen Lake",
+"value": 646,
+"source": "Hebgen_Lake"
+},
+{
+"answer": "Cave Run Lake",
+"value": 644,
+"source": "Cave_Run_Lake"
+},
+{
+"answer": "Lake Towada",
+"value": 638,
+"source": "Lake_Towada"
+},
+{
+"answer": "Lake Torrens",
+"value": 637,
+"source": "Lake_Torrens"
+},
+{
+"answer": "Tims Ford Lake",
+"value": 635,
+"source": "Tims_Ford_Lake"
+},
+{
+"answer": "Lake Billy Chinook",
+"value": 632,
+"source": "Lake_Billy_Chinook"
+},
+{
+"answer": "Lake Sebu",
+"value": 628,
+"source": "Lake_Sebu_(municipality)"
+},
+{
+"answer": "Rend Lake",
+"value": 625,
+"source": "Rend_Lake"
+},
+{
+"answer": "Lake Thunderbird",
+"value": 623,
+"source": "Lake_Thunderbird"
+},
+{
+"answer": "Lake Shelbyville",
+"value": 622,
+"source": "Lake_Shelbyville"
+},
+{
+"answer": "Wachusett Reservoir",
+"value": 621,
+"source": "Wachusett_Reservoir"
+},
+{
+"answer": "Logan Martin Lake",
+"value": 621,
+"source": "Logan_Martin_Lake"
+},
+{
+"answer": "Loch Raven Reservoir",
+"value": 615,
+"source": "Loch_Raven_Reservoir"
+},
+{
+"answer": "Wilson Lake",
+"value": 615,
+"source": "Wilson_Lake_(Kansas)"
+},
+{
+"answer": "Buckeye Lake",
+"value": 613,
+"source": "Buckeye_Lake,_Ohio"
+},
+{
+"answer": "Joe Pool Lake",
+"value": 613,
+"source": "Joe_Pool_Lake"
+},
+{
+"answer": "Castle Rock Lake",
+"value": 609,
+"source": "Castle_Rock_Lake"
+},
+{
+"answer": "Lake Rukwa",
+"value": 609,
+"source": "Lake_Rukwa"
+},
+{
+"answer": "Lake Ngami",
+"value": 607,
+"source": "Lake_Ngami"
+},
+{
+"answer": "Payette Lake",
+"value": 603,
+"source": "Payette_Lake"
+},
+{
+"answer": "Lake Granby",
+"value": 600,
+"source": "Lake_Granby"
+},
+{
+"answer": "Lake Amistad",
+"value": 589,
+"source": "Amistad_Reservoir"
+},
+{
+"answer": "Trinity Lake",
+"value": 585,
+"source": "Trinity_Lake"
+},
+{
+"answer": "Lake Baringo",
+"value": 583,
+"source": "Lake_Baringo"
+},
+{
+"answer": "Lake Mweru",
+"value": 581,
+"source": "Lake_Mweru"
+},
+{
+"answer": "Lake Gogebic",
+"value": 579,
+"source": "Lake_Gogebic"
+},
+{
+"answer": "Lough Mask",
+"value": 578,
+"source": "Lough_Mask"
+},
+{
+"answer": "Lake Harriet",
+"value": 577,
+"source": "Lake_Harriet_(Minnesota)"
+},
+{
+"answer": "Lake Mashū",
+"value": 577,
+"source": "Lake_Mashū"
+},
+{
+"answer": "Lake Hefner",
+"value": 576,
+"source": "Lake_Hefner"
+},
+{
+"answer": "Lake Glenville",
+"value": 575,
+"source": "Lake_Glenville"
+},
+{
+"answer": "Lake Eyasi",
+"value": 574,
+"source": "Lake_Eyasi"
+},
+{
+"answer": "Lake Siljan",
+"value": 569,
+"source": "Siljan_(lake)"
+},
+{
+"answer": "Moses Lake",
+"value": 567,
+"source": "Moses_Lake"
+},
+{
+"answer": "Lake Quinault",
+"value": 564,
+"source": "Lake_Quinault"
+},
+{
+"answer": "Milford Lake",
+"value": 564,
+"source": "Milford_Lake"
+},
+{
+"answer": "Lake Päijänne",
+"value": 562,
+"source": "Päijänne"
+},
+{
+"answer": "Lakes of Killarney",
+"value": 561,
+"source": "Lakes_of_Killarney"
+},
+{
+"answer": "Lake Maxinkuckee",
+"value": 556,
+"source": "Lake_Maxinkuckee"
+},
+{
+"answer": "Lake Nokomis",
+"value": 553,
+"source": "Lake_Nokomis"
+},
+{
+"answer": "Conneaut Lake",
+"value": 552,
+"source": "Conneaut_Lake"
+},
+{
+"answer": "Lake of the Isles",
+"value": 551,
+"source": "Lake_of_the_Isles"
+},
+{
+"answer": "Arkabutla Lake",
+"value": 547,
+"source": "Arkabutla_Lake"
+},
+{
+"answer": "Lake Matano",
+"value": 547,
+"source": "Lake_Matano"
+},
+{
+"answer": "Lake Weir",
+"value": 546,
+"source": "Lake_Weir"
+},
+{
+"answer": "Lake Quinsigamond",
+"value": 544,
+"source": "Lake_Quinsigamond"
+},
+{
+"answer": "Lake Hamana",
+"value": 542,
+"source": "Lake_Hamana"
+},
+{
+"answer": "Mountain Island Lake",
+"value": 539,
+"source": "Mountain_Island_Lake"
+},
+{
+"answer": "Stockton Lake",
+"value": 537,
+"source": "Stockton_Lake"
+},
+{
+"answer": "Conesus Lake",
+"value": 536,
+"source": "Conesus_Lake"
+},
+{
+"answer": "Lake Barcroft",
+"value": 536,
+"source": "Lake_Barcroft,_Virginia"
+},
+{
+"answer": "Lake Batur",
+"value": 532,
+"source": "Lake_Batur"
+},
+{
+"answer": "Lake Waco",
+"value": 531,
+"source": "Lake_Waco"
+},
+{
+"answer": "Lavon Lake",
+"value": 514,
+"source": "Lavon_Lake"
+},
+{
+"answer": "Belton Lake",
+"value": 514,
+"source": "Belton_Lake"
+},
+{
+"answer": "Lake Kasumigaura",
+"value": 510,
+"source": "Lake_Kasumigaura"
+},
+{
+"answer": "Jamaica Pond",
+"value": 509,
+"source": "Jamaica_Pond"
+},
+{
+"answer": "Lake Monroe",
+"value": 501,
+"source": "Lake_Monroe_(Florida)"
+},
+{
+"answer": "Lake Bomoseen",
+"value": 496,
+"source": "Lake_Bomoseen"
+},
+{
+"answer": "Waterton Lake",
+"value": 495,
+"source": "Waterton_Lake"
+},
+{
+"answer": "Lake Rotorua",
+"value": 495,
+"source": "Lake_Rotorua"
+},
+{
+"answer": "Choke Canyon Reservoir",
+"value": 494,
+"source": "Choke_Canyon_Reservoir"
+},
+{
+"answer": "Bass Lake",
+"value": 491,
+"source": "Bass_Lake_(Madera_County,_California)"
+},
+{
+"answer": "Lake Maurepas",
+"value": 484,
+"source": "Lake_Maurepas"
+},
+{
+"answer": "Wheeler Lake",
+"value": 482,
+"source": "Wheeler_Lake"
+},
+{
+"answer": "Lake Banyoles",
+"value": 482,
+"source": "Lake_of_Banyoles"
+},
+{
+"answer": "Lake Zell",
+"value": 481,
+"source": "Lake_Zell"
+},
+{
+"answer": "Raquette Lake",
+"value": 480,
+"source": "Raquette_Lake"
+},
+{
+"answer": "Lake Blue Ridge",
+"value": 480,
+"source": "Lake_Blue_Ridge"
+},
+{
+"answer": "Lake Meredith",
+"value": 472,
+"source": "Lake_Meredith"
+},
+{
+"answer": "Pomme de Terre Lake",
+"value": 469,
+"source": "Pomme_de_Terre_Lake"
+},
+{
+"answer": "Laurel River Lake",
+"value": 468,
+"source": "Laurel_River_Lake"
+},
+{
+"answer": "Lake Llanquihue",
+"value": 468,
+"source": "Llanquihue_Lake"
+},
+{
+"answer": "Lake Manapouri",
+"value": 467,
+"source": "Lake_Manapouri"
+},
+{
+"answer": "West Point Lake",
+"value": 461,
+"source": "West_Point_Lake"
+},
+{
+"answer": "Mullett Lake",
+"value": 458,
+"source": "Mullett_Lake"
+},
+{
+"answer": "Lake Zoar",
+"value": 457,
+"source": "Lake_Zoar"
+},
+{
+"answer": "Songkhla Lake",
+"value": 455,
+"source": "Songkhla_Lake"
+},
+{
+"answer": "Flagstaff Lake",
+"value": 454,
+"source": "Flagstaff_Lake_(Maine)"
+},
+{
+"answer": "Lake Kussharo",
+"value": 453,
+"source": "Lake_Kussharo"
+},
+{
+"answer": "Rydal Water",
+"value": 448,
+"source": "Rydal_Water"
+},
+{
+"answer": "Lake Wendouree",
+"value": 445,
+"source": "Lake_Wendouree"
+},
+{
+"answer": "Nolin Lake",
+"value": 438,
+"source": "Nolin_River_Lake"
+},
+{
+"answer": "False River",
+"value": 432,
+"source": "False_River_(Louisiana)"
+},
+{
+"answer": "Saguaro Lake",
+"value": 429,
+"source": "Saguaro_Lake"
+},
+{
+"answer": "Cheat Lake",
+"value": 428,
+"source": "Cheat_Lake"
+},
+{
+"answer": "Harveys Lake",
+"value": 427,
+"source": "Harveys_Lake_(Pennsylvania)"
+},
+{
+"answer": "Eagle Mountain Lake",
+"value": 424,
+"source": "Eagle_Mountain_Lake"
+},
+{
+"answer": "Keystone Lake",
+"value": 422,
+"source": "Keystone_Lake"
+},
+{
+"answer": "Lake Delton",
+"value": 421,
+"source": "Lake_Delton_(Wisconsin)"
+},
+{
+"answer": "Canyon Ferry Lake",
+"value": 418,
+"source": "Canyon_Ferry_Lake"
+},
+{
+"answer": "Lake Greenwood",
+"value": 417,
+"source": "Lake_Greenwood_(South_Carolina)"
+},
+{
+"answer": "Lake Catherine",
+"value": 417,
+"source": "Lake_Hamilton_and_Lake_Catherine"
+},
+{
+"answer": "Tuttle Creek Lake",
+"value": 416,
+"source": "Tuttle_Creek_Lake"
+},
+{
+"answer": "Ross Lake",
+"value": 412,
+"source": "Ross_Lake_(Washington)"
+},
+{
+"answer": "Glen Lake",
+"value": 409,
+"source": "Glen_Lake"
+},
+{
+"answer": "Owasco Lake",
+"value": 407,
+"source": "Owasco_Lake"
+},
+{
+"answer": "Norfork Lake",
+"value": 405,
+"source": "Norfork_Dam"
+},
+{
+"answer": "Lake Granbury",
+"value": 402,
+"source": "Lake_Granbury"
+},
+{
+"answer": "Lake Jackson",
+"value": 400,
+"source": "Lake_Jackson_(Leon_County,_Florida)"
+},
+{
+"answer": "Lake Sanabria",
+"value": 399,
+"source": "Sanabria_Lake"
+},
+{
+"answer": "Whiskeytown Lake",
+"value": 398,
+"source": "Whiskeytown_Lake"
+},
+{
+"answer": "Lake Dardanelle",
+"value": 397,
+"source": "Lake_Dardanelle"
+},
+{
+"answer": "Rough River Lake",
+"value": 388,
+"source": "Rough_River_Lake"
+},
+{
+"answer": "Clinton Lake",
+"value": 387,
+"source": "Clinton_Lake_(Kansas)"
+},
+{
+"answer": "South Holston Lake",
+"value": 384,
+"source": "South_Holston_Lake"
+},
+{
+"answer": "Lake Waramaug",
+"value": 380,
+"source": "Lake_Waramaug"
+},
+{
+"answer": "Lake Wateree",
+"value": 380,
+"source": "Lake_Wateree"
+},
+{
+"answer": "Lake Yojoa",
+"value": 376,
+"source": "Lake_Yojoa"
+},
+{
+"answer": "Lake Agnes",
+"value": 374,
+"source": "Lake_Agnes_(Alberta)"
+},
+{
+"answer": "Long Lake",
+"value": 372,
+"source": "Long_Lake_(Grand_Traverse_County,_Michigan)"
+},
+{
+"answer": "Lake St. Lucia",
+"value": 370,
+"source": "Lake_St._Lucia"
+},
+{
+"answer": "Lake Arrowhead",
+"value": 100,
+"source": "Lake_Arrowhead_(Texas)"
+},
+{
+"answer": "Lake Leelanau",
+"value": 369,
+"source": "Lake_Leelanau"
+},
+{
+"answer": "Boone Lake",
+"value": 368,
+"source": "Boone_Lake"
+},
+{
+"answer": "Lake Worth",
+"value": 368,
+"source": "Lake_Worth_(Texas)"
+},
+{
+"answer": "Burt Lake",
+"value": 366,
+"source": "Burt_Lake"
+},
+{
+"answer": "Lake Lillinonah",
+"value": 366,
+"source": "Lake_Lillinonah"
+},
+{
+"answer": "Jordanelle Reservoir",
+"value": 363,
+"source": "Jordanelle_Reservoir"
+},
+{
+"answer": "Cheney Reservoir",
+"value": 363,
+"source": "Cheney_Reservoir"
+},
+{
+"answer": "Lake Springfield",
+"value": 359,
+"source": "Lake_Springfield"
+},
+{
+"answer": "Lake Herrington",
+"value": 354,
+"source": "Herrington_Lake"
+},
+{
+"answer": "Perry Lake",
+"value": 354,
+"source": "Perry_Lake_(Kansas)"
+},
+{
+"answer": "Lake Rabun",
+"value": 353,
+"source": "Lake_Rabun"
+},
+{
+"answer": "Lake Habbaniyah",
+"value": 352,
+"source": "Lake_Habbaniyah"
+},
+{
+"answer": "Lake Inawashiro",
+"value": 351,
+"source": "Lake_Inawashiro"
+},
+{
+"answer": "Rangeley Lake",
+"value": 347,
+"source": "Rangeley_Lake"
+},
+{
+"answer": "Lake Blackshear",
+"value": 340,
+"source": "Lake_Blackshear"
+},
+{
+"answer": "Lake Izabal",
+"value": 337,
+"source": "Lake_Izabal"
+},
+{
+"answer": "Lake Seliger",
+"value": 330,
+"source": "Lake_Seliger"
+},
+{
+"answer": "Lake Harris",
+"value": 328,
+"source": "Lake_Harris_(Florida)"
+},
+{
+"answer": "Lake Wappapello",
+"value": 327,
+"source": "Lake_Wappapello"
+},
+{
+"answer": "Lake Charles",
+"value": 321,
+"source": "Lake_Charles_(Louisiana)"
+},
+{
+"answer": "Lake Cuitzeo",
+"value": 317,
+"source": "Lake_Cuitzeo"
+},
+{
+"answer": "Liberty Reservoir",
+"value": 316,
+"source": "Liberty_Reservoir"
+},
+{
+"answer": "Lake Kissimmee",
+"value": 310,
+"source": "Lake_Kissimmee"
+},
+{
+"answer": "Green River Lake",
+"value": 309,
+"source": "Green_River_Lake"
+},
+{
+"answer": "Lake Valencia",
+"value": 309,
+"source": "Lake_Valencia_(Venezuela)"
+},
+{
+"answer": "Great Pond",
+"value": 308,
+"source": "Great_Pond"
+},
+{
+"answer": "Creve Coeur Lake",
+"value": 308,
+"source": "Creve_Coeur_Lake_Memorial_Park"
+},
+{
+"answer": "Mirror Lake",
+"value": 307,
+"source": "Mirror_Lake_(California)"
+},
+{
+"answer": "Taylorsville Lake",
+"value": 305,
+"source": "Taylorsville_Lake"
+},
+{
+"answer": "DeGray Lake",
+"value": 303,
+"source": "DeGray_Lake"
+},
+{
+"answer": "Lake Istokpoga",
+"value": 297,
+"source": "Lake_Istokpoga"
+},
+{
+"answer": "Benbrook Lake",
+"value": 293,
+"source": "Benbrook_Lake"
+},
+{
+"answer": "Lake Tuscaloosa",
+"value": 292,
+"source": "Lake_Tuscaloosa"
+},
+{
+"answer": "Lake Maninjau",
+"value": 291,
+"source": "Lake_Maninjau"
+},
+{
+"answer": "June Lake",
+"value": 286,
+"source": "June_Lake_(California)"
+},
+{
+"answer": "Leesville Lake",
+"value": 286,
+"source": "Leesville_Lake"
+},
+{
+"answer": "Lake Talquin",
+"value": 286,
+"source": "Lake_Talquin"
+},
+{
+"answer": "Lake Harding",
+"value": 283,
+"source": "Lake_Harding"
+},
+{
+"answer": "Grenada Lake",
+"value": 281,
+"source": "Grenada_Lake"
+},
+{
+"answer": "Bantam Lake",
+"value": 278,
+"source": "Bantam_Lake"
+},
+{
+"answer": "Lake Gairdner",
+"value": 276,
+"source": "Lake_Gairdner"
+},
+{
+"answer": "Barren River Lake",
+"value": 273,
+"source": "Barren_River_Lake"
+},
+{
+"answer": "White Bear Lake",
+"value": 271,
+"source": "White_Bear_Lake_(Minnesota)"
+},
+{
+"answer": "Lake Tarpon",
+"value": 271,
+"source": "Lake_Tarpon"
+},
+{
+"answer": "Lake Jindabyne",
+"value": 271,
+"source": "Lake_Jindabyne"
+},
+{
+"answer": "Lake Conway",
+"value": 266,
+"source": "Lake_Conway"
+},
+{
+"answer": "Stonewall Jackson Lake",
+"value": 262,
+"source": "Stonewall_Jackson_Lake"
+},
+{
+"answer": "Lake Sentani",
+"value": 259,
+"source": "Lake_Sentani"
+},
+{
+"answer": "Cross Lake",
+"value": 258,
+"source": "Cross_Lake_(Shreveport,_Louisiana)"
+},
+{
+"answer": "Lake Santeetlah",
+"value": 249,
+"source": "Lake_Santeetlah"
+},
+{
+"answer": "Lake Decatur",
+"value": 246,
+"source": "Lake_Decatur"
+},
+{
+"answer": "Lake Wingra",
+"value": 244,
+"source": "Lake_Wingra"
+},
+{
+"answer": "Spy Pond",
+"value": 244,
+"source": "Spy_Pond"
+},
+{
+"answer": "Calcasieu Lake",
+"value": 244,
+"source": "Calcasieu_Lake"
+},
+{
+"answer": "Lake Junín",
+"value": 241,
+"source": "Lake_Junin"
+},
+{
+"answer": "Fort Loudoun Lake",
+"value": 240,
+"source": "Fort_Loudoun_Lake"
+},
+{
+"answer": "Stillhouse Hollow Lake",
+"value": 232,
+"source": "Stillhouse_Hollow_Lake"
+},
+{
+"answer": "Lake Phelps",
+"value": 229,
+"source": "Lake_Phelps"
+},
+{
+"answer": "Lake Marble Falls",
+"value": 224,
+"source": "Lake_Marble_Falls"
+},
+{
+"answer": "Inks Lake",
+"value": 218,
+"source": "Inks_Lake"
+},
+{
+"answer": "Fremont Lake",
+"value": 211,
+"source": "Fremont_Lake"
+},
+{
+"answer": "Enid Lake",
+"value": 211,
+"source": "Enid_Lake"
+},
+{
+"answer": "Lake Poso",
+"value": 211,
+"source": "Lake_Poso"
+},
+{
+"answer": "Lake Baskunchak",
+"value": 195,
+"source": "Lake_Baskunchak"
+},
+{
+"answer": "Lake Accotink",
+"value": 190,
+"source": "Lake_Accotink"
+},
+{
+"answer": "Lake Santa Fe",
+"value": 187,
+"source": "Lake_Santa_Fe"
+},
+{
+"answer": "Tupper Lake",
+"value": 186,
+"source": "Tupper_Lake_(New_York)"
+},
+{
+"answer": "Dove Lake",
+"value": 184,
+"source": "Dove_Lake_(Tasmania)"
+},
+{
+"answer": "Shoshone Lake",
+"value": 183,
+"source": "Shoshone_Lake"
+},
+{
+"answer": "Lake Mohawk",
+"value": 173,
+"source": "Lake_Mohawk_(Ohio)"
+},
+{
+"answer": "Cedar Creek Lake",
+"value": 172,
+"source": "Cedar_Creek_Lake_(Kentucky)"
+},
+{
+"answer": "Lake Louisa",
+"value": 171,
+"source": "Lake_Louisa_State_Park"
+},
+{
+"answer": "Lake Russell",
+"value": 170,
+"source": "Lake_Russell_(prehistoric)"
+},
+{
+"answer": "Lake Bratan",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Eustis",
+"value": 162,
+"source": "Lake_Eustis"
+},
+{
+"answer": "Lake Singkarak",
+"value": 162,
+"source": "Lake_Singkarak"
+},
+{
+"answer": "Burke Lake",
+"value": 155,
+"source": "Burke_Lake"
+},
+{
+"answer": "Catahoula Lake",
+"value": 148,
+"source": "Catahoula_Lake"
+},
+{
+"answer": "Mosquito Lake",
+"value": 136,
+"source": "Mosquito_Lake_(TV_series)"
+},
+{
+"answer": "Lake Claiborne",
+"value": 131,
+"source": "Lake_Claiborne"
+},
+{
+"answer": "Blue Mountain Lake",
+"value": 130,
+"source": "Blue_Mountain_Lake_(New_York_lake)"
+},
+{
+"answer": "Lake Griffin",
+"value": 126,
+"source": "Lake_Griffin_State_Park"
+},
+{
+"answer": "Budd Lake",
+"value": 125,
+"source": "Budd_Lake_(Michigan)"
+},
+{
+"answer": "Lake Hickory",
+"value": 122,
+"source": "Lake_Hickory"
+},
+{
+"answer": "Lake Manatee",
+"value": 106,
+"source": "Lake_Manatee"
+},
+{
+"answer": "Lake Monticello",
+"value": 97,
+"source": "Lake_Monticello_(Texas)"
+},
+{
+"answer": "Lake Pleasant",
+"value": 75,
+"source": "Lake_Pleasant_(Washington)"
+},
+{
+"answer": "Lake Osborne",
+"value": 74,
+"source": "Lake_Osborne"
+},
+{
+"answer": "Roosevelt Lake",
+"value": 73,
+"source": "Roosevelt_Lake_(Minnesota)"
+},
+{
+"answer": "Lake Dora",
+"value": 65,
+"source": "Lake_Dora_(Western_Australia)"
+},
+{
+"answer": "Lake Hamilton",
+"value": 62,
+"source": "Lake_Hamilton_(Florida)"
+},
+{
+"answer": "Lake Maury",
+"value": 57,
+"source": "The_Mariners'_Lake"
+},
+{
+"answer": "Lake Ida",
+"value": 54,
+"source": "Lake_Ida_(Douglas_County,_Minnesota)"
+},
+{
+"answer": "Sandy River Reservoir",
+"value": 37,
+"source": "Sandy_River_Reservoir"
+},
+{
+"answer": "Lake Chicot",
+"value": 35,
+"source": "Lake_Chicot"
+}
+]
+}

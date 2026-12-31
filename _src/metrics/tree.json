@@ -1,0 +1,1416 @@
+{
+"question": "Name a kind of tree",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Apple",
+"value": 84798,
+"source": "Apple"
+},
+{
+"answer": "Banana tree",
+"value": 61259,
+"source": "Banana"
+},
+{
+"answer": "Oak",
+"value": 33350,
+"source": "Oak"
+},
+{
+"answer": "Lemon tree",
+"value": 37288,
+"source": "Lemon"
+},
+{
+"answer": "Cherry",
+"value": 28153,
+"source": "Cherry"
+},
+{
+"answer": "Willow",
+"value": 28148,
+"source": "Willow"
+},
+{
+"answer": "Peach tree",
+"value": 31472,
+"source": "Peach"
+},
+{
+"answer": "Pine",
+"value": 26036,
+"source": "Pine"
+},
+{
+"answer": "Maple",
+"value": 18227,
+"source": "Maple"
+},
+{
+"answer": "Birch",
+"value": 18689,
+"source": "Birch"
+},
+{
+"answer": "Olive",
+"value": 31054,
+"source": "Olive"
+},
+{
+"answer": "Avocado tree",
+"value": 51849,
+"source": "Avocado"
+},
+{
+"answer": "Magnolia",
+"value": 19993,
+"source": "Magnolia"
+},
+{
+"answer": "Pear tree",
+"value": 18610,
+"source": "Pear"
+},
+{
+"answer": "Persimmon",
+"value": 52317,
+"source": "Persimmon"
+},
+{
+"answer": "Baobab",
+"value": 24799,
+"source": "Adansonia"
+},
+{
+"answer": "Eucalyptus",
+"value": 22584,
+"source": "Eucalyptus"
+},
+{
+"answer": "Elm",
+"value": 18244,
+"source": "Elm"
+},
+{
+"answer": "Fig tree",
+"value": 16745,
+"source": "Ficus"
+},
+{
+"answer": "Walnut",
+"value": 18203,
+"source": "Walnut"
+},
+{
+"answer": "Pecan",
+"value": 18732,
+"source": "Pecan"
+},
+{
+"answer": "Juniper",
+"value": 20530,
+"source": "Juniper"
+},
+{
+"answer": "Tree of heaven",
+"value": 28239,
+"source": "Ailanthus_altissima"
+},
+{
+"answer": "Chestnut",
+"value": 18055,
+"source": "Chestnut"
+},
+{
+"answer": "Sassafras",
+"value": 20975,
+"source": "Sassafras"
+},
+{
+"answer": "Beech",
+"value": 17084,
+"source": "Beech"
+},
+{
+"answer": "Poplar",
+"value": 16926,
+"source": "Populus"
+},
+{
+"answer": "Spruce",
+"value": 15393,
+"source": "Spruce"
+},
+{
+"answer": "Mulberry",
+"value": 26076,
+"source": "Morus_(plant)"
+},
+{
+"answer": "Plum",
+"value": 22140,
+"source": "Plum"
+},
+{
+"answer": "Redwood",
+"value": 13090,
+"source": "Sequoioideae"
+},
+{
+"answer": "Mangrove",
+"value": 18831,
+"source": "Mangrove"
+},
+{
+"answer": "Cedar",
+"value": 12802,
+"source": "Cedrus"
+},
+{
+"answer": "Cashew",
+"value": 42697,
+"source": "Cashew"
+},
+{
+"answer": "Locust",
+"value": 17742,
+"source": "Robinia_pseudoacacia"
+},
+{
+"answer": "Banyan",
+"value": 15224,
+"source": "Banyan"
+},
+{
+"answer": "Aspen",
+"value": 13466,
+"source": "Aspen"
+},
+{
+"answer": "Cypress",
+"value": 13487,
+"source": "Cypress"
+},
+{
+"answer": "Bonsai",
+"value": 16339,
+"source": "Bonsai"
+},
+{
+"answer": "Teak",
+"value": 14549,
+"source": "Teak"
+},
+{
+"answer": "Coconut",
+"value": 36555,
+"source": "Coconut"
+},
+{
+"answer": "Crabapple",
+"value": 21287,
+"source": "Malus"
+},
+{
+"answer": "Almond",
+"value": 27540,
+"source": "Almond"
+},
+{
+"answer": "Mahogany",
+"value": 13554,
+"source": "Mahogany"
+},
+{
+"answer": "Sumac",
+"value": 25120,
+"source": "Sumac"
+},
+{
+"answer": "Dogwood",
+"value": 10473,
+"source": "Cornus"
+},
+{
+"answer": "Brazil nut",
+"value": 27904,
+"source": "Brazil_nut"
+},
+{
+"answer": "Hickory",
+"value": 11269,
+"source": "Hickory"
+},
+{
+"answer": "Bradford pear",
+"value": 9468,
+"source": "Pyrus_calleryana"
+},
+{
+"answer": "Macadamia",
+"value": 25536,
+"source": "Macadamia"
+},
+{
+"answer": "Acacia",
+"value": 20711,
+"source": "Acacia"
+},
+{
+"answer": "Alder",
+"value": 13965,
+"source": "Alder"
+},
+{
+"answer": "Holly",
+"value": 12211,
+"source": "Holly"
+},
+{
+"answer": "Osage orange",
+"value": 14952,
+"source": "Maclura_pomifera"
+},
+{
+"answer": "Christmas tree",
+"value": 7160,
+"source": "Christmas_tree"
+},
+{
+"answer": "Larch",
+"value": 12879,
+"source": "Larch"
+},
+{
+"answer": "Joshua tree",
+"value": 12316,
+"source": "Yucca_brevifolia"
+},
+{
+"answer": "Catalpa",
+"value": 13888,
+"source": "Catalpa"
+},
+{
+"answer": "Dragon blood tree",
+"value": 15965,
+"source": "Dracaena_cinnabari"
+},
+{
+"answer": "Rowan",
+"value": 14390,
+"source": "Rowan"
+},
+{
+"answer": "Crape myrtle",
+"value": 9373,
+"source": "Lagerstroemia"
+},
+{
+"answer": "Mango tree",
+"value": 11307,
+"source": "Mangifera_indica"
+},
+{
+"answer": "Monkey puzzle",
+"value": 14375,
+"source": "Araucaria_araucana"
+},
+{
+"answer": "Neem",
+"value": 16952,
+"source": "Azadirachta_indica"
+},
+{
+"answer": "Ginkgo",
+"value": 7462,
+"source": "Ginkgo"
+},
+{
+"answer": "Orange tree",
+"value": 4992,
+"source": "Citrus_×_sinensis"
+},
+{
+"answer": "Ebony",
+"value": 15509,
+"source": "Ebony"
+},
+{
+"answer": "Royal poinciana",
+"value": 12237,
+"source": "Delonix_regia"
+},
+{
+"answer": "Truffula tree",
+"value": 16402,
+"source": "The_Lorax"
+},
+{
+"answer": "Jacaranda",
+"value": 12069,
+"source": "Jacaranda"
+},
+{
+"answer": "Coffee",
+"value": 47901,
+"source": "Coffee"
+},
+{
+"answer": "Paulownia",
+"value": 8763,
+"source": "Paulownia"
+},
+{
+"answer": "Yew",
+"value": 7507,
+"source": "Yew"
+},
+{
+"answer": "Ash",
+"value": 5393,
+"source": "Ash"
+},
+{
+"answer": "Serviceberry",
+"value": 10475,
+"source": "Amelanchier"
+},
+{
+"answer": "Sandalwood",
+"value": 14395,
+"source": "Sandalwood"
+},
+{
+"answer": "Witch hazel",
+"value": 13132,
+"source": "Witch-hazel"
+},
+{
+"answer": "Tamarind",
+"value": 35518,
+"source": "Tamarind"
+},
+{
+"answer": "Quince",
+"value": 53508,
+"source": "Quince"
+},
+{
+"answer": "Nutmeg",
+"value": 38262,
+"source": "Nutmeg"
+},
+{
+"answer": "Sycamore",
+"value": 5171,
+"source": "Sycamore"
+},
+{
+"answer": "Boxelder",
+"value": 9266,
+"source": "Acer_negundo"
+},
+{
+"answer": "Pomegranate",
+"value": 39026,
+"source": "Pomegranate"
+},
+{
+"answer": "Clove",
+"value": 35370,
+"source": "Clove"
+},
+{
+"answer": "Cinnamon",
+"value": 31695,
+"source": "Cinnamon"
+},
+{
+"answer": "Pistachio",
+"value": 31751,
+"source": "Pistachio"
+},
+{
+"answer": "Arborvitae",
+"value": 9912,
+"source": "Thuja"
+},
+{
+"answer": "Durian",
+"value": 43903,
+"source": "Durian"
+},
+{
+"answer": "Nectarine",
+"value": 31472,
+"source": "Peach"
+},
+{
+"answer": "Guava",
+"value": 35504,
+"source": "Guava"
+},
+{
+"answer": "Sweetgum",
+"value": 5893,
+"source": "Liquidambar"
+},
+{
+"answer": "Mimosa",
+"value": 6536,
+"source": "Mimosa"
+},
+{
+"answer": "Date palm",
+"value": 35958,
+"source": "Date_palm"
+},
+{
+"answer": "Jackfruit",
+"value": 35215,
+"source": "Jackfruit"
+},
+{
+"answer": "Cedar of Lebanon",
+"value": 10276,
+"source": "Cedrus_libani"
+},
+{
+"answer": "Mesquite",
+"value": 8354,
+"source": "Mesquite"
+},
+{
+"answer": "Lychee",
+"value": 35009,
+"source": "Lychee"
+},
+{
+"answer": "Hazel",
+"value": 8728,
+"source": "Hazel"
+},
+{
+"answer": "Frangipani",
+"value": 21845,
+"source": "Plumeria"
+},
+{
+"answer": "Rubber tree",
+"value": 7497,
+"source": "Hevea_brasiliensis"
+},
+{
+"answer": "Rosewood",
+"value": 9664,
+"source": "Rosewood"
+},
+{
+"answer": "Bristlecone pine",
+"value": 7496,
+"source": "Bristlecone_pine"
+},
+{
+"answer": "Hornbeam",
+"value": 5827,
+"source": "Hornbeam"
+},
+{
+"answer": "Black cherry",
+"value": 16594,
+"source": "Prunus_serotina"
+},
+{
+"answer": "Cork oak",
+"value": 6881,
+"source": "Quercus_suber"
+},
+{
+"answer": "Loquat",
+"value": 23863,
+"source": "Loquat"
+},
+{
+"answer": "Kumquat",
+"value": 23496,
+"source": "Kumquat"
+},
+{
+"answer": "Breadfruit",
+"value": 25108,
+"source": "Breadfruit"
+},
+{
+"answer": "Bay laurel",
+"value": 17989,
+"source": "Laurus_nobilis"
+},
+{
+"answer": "Honey locust",
+"value": 15158,
+"source": "Honey_locust"
+},
+{
+"answer": "Apricot",
+"value": 18734,
+"source": "Apricot"
+},
+{
+"answer": "Scots pine",
+"value": 9772,
+"source": "Pinus_sylvestris"
+},
+{
+"answer": "Norway spruce",
+"value": 8659,
+"source": "Picea_abies"
+},
+{
+"answer": "Papaya",
+"value": 21338,
+"source": "Papaya"
+},
+{
+"answer": "Grapefruit",
+"value": 19360,
+"source": "Grapefruit"
+},
+{
+"answer": "American chestnut",
+"value": 14758,
+"source": "American_chestnut"
+},
+{
+"answer": "Bald cypress",
+"value": 10753,
+"source": "Taxodium_distichum"
+},
+{
+"answer": "Ponderosa pine",
+"value": 8639,
+"source": "Pinus_ponderosa"
+},
+{
+"answer": "Black gum",
+"value": 4978,
+"source": "Nyssa_sylvatica"
+},
+{
+"answer": "Palm",
+"value": 1967,
+"source": "PaLM"
+},
+{
+"answer": "Hackberry",
+"value": 4666,
+"source": "Celtis"
+},
+{
+"answer": "Bodhi Tree",
+"value": 15302,
+"source": "Bodhi_tree"
+},
+{
+"answer": "Black walnut",
+"value": 11942,
+"source": "Juglans_nigra"
+},
+{
+"answer": "Balsa",
+"value": 5987,
+"source": "Ochroma"
+},
+{
+"answer": "Quaking aspen",
+"value": 12576,
+"source": "Populus_tremuloides"
+},
+{
+"answer": "Red cedar",
+"value": 7766,
+"source": "Juniperus_virginiana"
+},
+{
+"answer": "Sitka spruce",
+"value": 5991,
+"source": "Picea_sitchensis"
+},
+{
+"answer": "Italian cypress",
+"value": 7560,
+"source": "Cupressus_sempervirens"
+},
+{
+"answer": "Coast redwood",
+"value": 20730,
+"source": "Sequoia_sempervirens"
+},
+{
+"answer": "English oak",
+"value": 8455,
+"source": "Quercus_robur"
+},
+{
+"answer": "Leyland cypress",
+"value": 4515,
+"source": "Leyland_cypress"
+},
+{
+"answer": "Sugar maple",
+"value": 7779,
+"source": "Acer_saccharum"
+},
+{
+"answer": "Stone pine",
+"value": 6145,
+"source": "Pinus_pinea"
+},
+{
+"answer": "Redbud",
+"value": 2253,
+"source": "Cercis"
+},
+{
+"answer": "Ashoka",
+"value": 57599,
+"source": "Ashoka"
+},
+{
+"answer": "Tangerine",
+"value": 13163,
+"source": "Tangerine"
+},
+{
+"answer": "Japanese maple",
+"value": 7529,
+"source": "Acer_palmatum"
+},
+{
+"answer": "Longleaf pine",
+"value": 5146,
+"source": "Longleaf_pine"
+},
+{
+"answer": "Balsam fir",
+"value": 4697,
+"source": "Abies_balsamea"
+},
+{
+"answer": "Myrtle",
+"value": 9460,
+"source": "Myrtus"
+},
+{
+"answer": "Red maple",
+"value": 7101,
+"source": "Acer_rubrum"
+},
+{
+"answer": "Lodgepole pine",
+"value": 4942,
+"source": "Pinus_contorta"
+},
+{
+"answer": "Sequoia",
+"value": 1231,
+"source": "Sequoia"
+},
+{
+"answer": "Loblolly pine",
+"value": 4792,
+"source": "Pinus_taeda"
+},
+{
+"answer": "Blue spruce",
+"value": 4499,
+"source": "Blue_spruce"
+},
+{
+"answer": "Bur oak",
+"value": 5640,
+"source": "Quercus_macrocarpa"
+},
+{
+"answer": "Live oak",
+"value": 5398,
+"source": "Live_oak"
+},
+{
+"answer": "Hemlock",
+"value": 1509,
+"source": "Hemlock"
+},
+{
+"answer": "Carob",
+"value": 22581,
+"source": "Carob"
+},
+{
+"answer": "Norway maple",
+"value": 5920,
+"source": "Acer_platanoides"
+},
+{
+"answer": "Tulip tree",
+"value": 5465,
+"source": "Liriodendron"
+},
+{
+"answer": "Silver maple",
+"value": 5177,
+"source": "Acer_saccharinum"
+},
+{
+"answer": "Cottonwood",
+"value": 1452,
+"source": "Cottonwood"
+},
+{
+"answer": "Pawpaw",
+"value": 1902,
+"source": "Paw_Paw"
+},
+{
+"answer": "Kentucky coffeetree",
+"value": 6561,
+"source": "Kentucky_coffeetree"
+},
+{
+"answer": "Wollemi pine",
+"value": 11847,
+"source": "Wollemia"
+},
+{
+"answer": "Norfolk Island pine",
+"value": 10729,
+"source": "Araucaria_heterophylla"
+},
+{
+"answer": "Whomping Willow",
+"value": 3035,
+"source": "List_of_fictional_plants"
+},
+{
+"answer": "Sourwood",
+"value": 1875,
+"source": "Oxydendrum"
+},
+{
+"answer": "Hawthorn",
+"value": 1564,
+"source": "Hawthorn"
+},
+{
+"answer": "Blackthorn",
+"value": 16768,
+"source": "Prunus_spinosa"
+},
+{
+"answer": "Pussy willow",
+"value": 5014,
+"source": "Pussy_willow"
+},
+{
+"answer": "Monterey cypress",
+"value": 3742,
+"source": "Hesperocyparis_macrocarpa"
+},
+{
+"answer": "Monterey pine",
+"value": 3583,
+"source": "Pinus_radiata"
+},
+{
+"answer": "Pin oak",
+"value": 3920,
+"source": "Quercus_palustris"
+},
+{
+"answer": "Buckeye",
+"value": 985,
+"source": "Buckeye"
+},
+{
+"answer": "White pine",
+"value": 2728,
+"source": "List_of_Pinus_species"
+},
+{
+"answer": "Linden",
+"value": 890,
+"source": "Linden"
+},
+{
+"answer": "Strawberry Tree",
+"value": 14790,
+"source": "Arbutus_unedo"
+},
+{
+"answer": "Sabal palm",
+"value": 7149,
+"source": "Sabal_palmetto"
+},
+{
+"answer": "Willow oak",
+"value": 2052,
+"source": "Quercus_phellos"
+},
+{
+"answer": "Pinyon",
+"value": 2810,
+"source": "Pinyon_pine"
+},
+{
+"answer": "Pitch pine",
+"value": 2885,
+"source": "Pinus_rigida"
+},
+{
+"answer": "Red pine",
+"value": 2879,
+"source": "Pinus_resinosa"
+},
+{
+"answer": "Red oak",
+"value": 3186,
+"source": "Quercus_subg._Quercus"
+},
+{
+"answer": "Cacao",
+"value": 1534,
+"source": "Cacao"
+},
+{
+"answer": "Dawn redwood",
+"value": 8016,
+"source": "Metasequoia_glyptostroboides"
+},
+{
+"answer": "Manzanita",
+"value": 4741,
+"source": "Manzanita"
+},
+{
+"answer": "White oak",
+"value": 3186,
+"source": "Quercus_subg._Quercus"
+},
+{
+"answer": "Jack pine",
+"value": 2644,
+"source": "Jack_pine"
+},
+{
+"answer": "Sugar pine",
+"value": 2549,
+"source": "Pinus_lambertiana"
+},
+{
+"answer": "Paper birch",
+"value": 4172,
+"source": "Betula_papyrifera"
+},
+{
+"answer": "Madrone",
+"value": 4630,
+"source": "Arbutus"
+},
+{
+"answer": "Lombardy poplar",
+"value": 3826,
+"source": "Populus_nigra"
+},
+{
+"answer": "Plane tree",
+"value": 12207,
+"source": "Platanus"
+},
+{
+"answer": "Chestnut Oak",
+"value": 2013,
+"source": "Quercus_montana"
+},
+{
+"answer": "Slash pine",
+"value": 2316,
+"source": "Pinus_elliottii"
+},
+{
+"answer": "Kapok",
+"value": 1026,
+"source": "Kapok"
+},
+{
+"answer": "Deodar",
+"value": 7111,
+"source": "Cedrus_deodara"
+},
+{
+"answer": "Palo verde",
+"value": 1095,
+"source": "Parkinsonia"
+},
+{
+"answer": "Pōhutukawa",
+"value": 5579,
+"source": "Pōhutukawa"
+},
+{
+"answer": "Sugi",
+"value": 6680,
+"source": "Cryptomeria"
+},
+{
+"answer": "Shagbark hickory",
+"value": 3051,
+"source": "Carya_ovata"
+},
+{
+"answer": "Post oak",
+"value": 2161,
+"source": "Quercus_stellata"
+},
+{
+"answer": "Paperbark",
+"value": 4851,
+"source": "Melaleuca"
+},
+{
+"answer": "Blue gum",
+"value": 4692,
+"source": "Eucalyptus_globulus"
+},
+{
+"answer": "River birch",
+"value": 2427,
+"source": "Betula_nigra"
+},
+{
+"answer": "Noble fir",
+"value": 1083,
+"source": "Abies_procera"
+},
+{
+"answer": "Lime",
+"value": 3508,
+"source": "Lime"
+},
+{
+"answer": "Tea tree",
+"value": 3025,
+"source": "Melaleuca_alternifolia"
+},
+{
+"answer": "Bigleaf maple",
+"value": 2067,
+"source": "Acer_macrophyllum"
+},
+{
+"answer": "Copper beech",
+"value": 8297,
+"source": "Fagus_sylvatica"
+},
+{
+"answer": "Water oak",
+"value": 1839,
+"source": "Quercus_nigra"
+},
+{
+"answer": "Bottlebrush",
+"value": 4461,
+"source": "Callistemon"
+},
+{
+"answer": "Yellow birch",
+"value": 2167,
+"source": "Betula_alleghaniensis"
+},
+{
+"answer": "Hinoki",
+"value": 4289,
+"source": "Chamaecyparis_obtusa"
+},
+{
+"answer": "Silver birch",
+"value": 6700,
+"source": "Betula_pendula"
+},
+{
+"answer": "Ylang-ylang",
+"value": 7169,
+"source": "Cananga_odorata"
+},
+{
+"answer": "Monkeypod",
+"value": 6702,
+"source": "Samanea_saman"
+},
+{
+"answer": "Yoshino Cherry",
+"value": 1901,
+"source": "Prunus_×_yedoensis"
+},
+{
+"answer": "Black willow",
+"value": 1846,
+"source": "Salix_nigra"
+},
+{
+"answer": "Eastern hemlock",
+"value": 4327,
+"source": "Tsuga_canadensis"
+},
+{
+"answer": "Sweet Chestnut",
+"value": 5813,
+"source": "Sweet_chestnut"
+},
+{
+"answer": "White spruce",
+"value": 4172,
+"source": "Picea_glauca"
+},
+{
+"answer": "Royal palm",
+"value": 2395,
+"source": "Roystonea_regia"
+},
+{
+"answer": "Kauri",
+"value": 2645,
+"source": "Agathis"
+},
+{
+"answer": "Atlas cedar",
+"value": 3316,
+"source": "Cedrus_atlantica"
+},
+{
+"answer": "Queen palm",
+"value": 2368,
+"source": "Syagrus_romanzoffiana"
+},
+{
+"answer": "Kukui",
+"value": 5359,
+"source": "Aleurites_moluccanus"
+},
+{
+"answer": "Black pine",
+"value": 3969,
+"source": "Pinus_nigra"
+},
+{
+"answer": "Western hemlock",
+"value": 3396,
+"source": "Tsuga_heterophylla"
+},
+{
+"answer": "Black oak",
+"value": 388,
+"source": "Black_oak"
+},
+{
+"answer": "Koa",
+"value": 4999,
+"source": "Acacia_koa"
+},
+{
+"answer": "Oil Palm",
+"value": 2242,
+"source": "Elaeis"
+},
+{
+"answer": "Marula",
+"value": 3964,
+"source": "Sclerocarya_birrea"
+},
+{
+"answer": "Black spruce",
+"value": 3095,
+"source": "Picea_mariana"
+},
+{
+"answer": "Aleppo pine",
+"value": 3264,
+"source": "Pinus_halepensis"
+},
+{
+"answer": "Butternut",
+"value": 330,
+"source": "Butternut"
+},
+{
+"answer": "Wych elm",
+"value": 4291,
+"source": "Ulmus_glabra"
+},
+{
+"answer": "Chinar",
+"value": 4905,
+"source": "Platanus_orientalis"
+},
+{
+"answer": "Argan",
+"value": 3770,
+"source": "Sideroxylon_spinosum"
+},
+{
+"answer": "Alaska Cedar",
+"value": 2510,
+"source": "Callitropsis_nootkatensis"
+},
+{
+"answer": "Sausage tree",
+"value": 3627,
+"source": "Kigelia"
+},
+{
+"answer": "Fever tree",
+"value": 3341,
+"source": "Fever-Tree"
+},
+{
+"answer": "Silver fir",
+"value": 2372,
+"source": "Abies_alba"
+},
+{
+"answer": "Golden rain tree",
+"value": 4616,
+"source": "Koelreuteria_paniculata"
+},
+{
+"answer": "Jarrah",
+"value": 1878,
+"source": "Eucalyptus_marginata"
+},
+{
+"answer": "American elm",
+"value": 4751,
+"source": "Ulmus_americana"
+},
+{
+"answer": "Rimu",
+"value": 1546,
+"source": "Dacrydium_cupressinum"
+},
+{
+"answer": "Sago palm",
+"value": 1507,
+"source": "Sago_palm"
+},
+{
+"answer": "White fir",
+"value": 2055,
+"source": "Abies_concolor"
+},
+{
+"answer": "White Willow",
+"value": 3723,
+"source": "Salix_alba"
+},
+{
+"answer": "Pagoda tree",
+"value": 4473,
+"source": "Styphnolobium_japonicum"
+},
+{
+"answer": "Mugo pine",
+"value": 2392,
+"source": "Pinus_mugo"
+},
+{
+"answer": "Chinese elm",
+"value": 4428,
+"source": "Ulmus_parvifolia"
+},
+{
+"answer": "Field maple",
+"value": 2791,
+"source": "Acer_campestre"
+},
+{
+"answer": "Franklinia",
+"value": 3717,
+"source": "Franklinia"
+},
+{
+"answer": "Karri",
+"value": 1166,
+"source": "Eucalyptus_diversicolor"
+},
+{
+"answer": "Umbrella thorn",
+"value": 2268,
+"source": "Vachellia_tortilis"
+},
+{
+"answer": "Red spruce",
+"value": 1838,
+"source": "Picea_rubens"
+},
+{
+"answer": "Slippery elm",
+"value": 3735,
+"source": "Ulmus_rubra"
+},
+{
+"answer": "She-oak",
+"value": 1161,
+"source": "Casuarinaceae"
+},
+{
+"answer": "Engelmann spruce",
+"value": 1654,
+"source": "Picea_engelmannii"
+},
+{
+"answer": "Goat Willow",
+"value": 2635,
+"source": "Salix_caprea"
+},
+{
+"answer": "Whitebark pine",
+"value": 1627,
+"source": "Pinus_albicaulis"
+},
+{
+"answer": "Grand fir",
+"value": 1422,
+"source": "Abies_grandis"
+},
+{
+"answer": "Fan palm",
+"value": 410,
+"source": "Fan_palm"
+},
+{
+"answer": "Ghost gum",
+"value": 831,
+"source": "Corymbia_aparrerinja"
+},
+{
+"answer": "Ohia",
+"value": 2542,
+"source": "Metrosideros_polymorpha"
+},
+{
+"answer": "Mopane",
+"value": 1734,
+"source": "Mopane"
+},
+{
+"answer": "Limber pine",
+"value": 1406,
+"source": "Pinus_flexilis"
+},
+{
+"answer": "Whitebeam",
+"value": 1907,
+"source": "Whitebeam"
+},
+{
+"answer": "Incense cedar",
+"value": 881,
+"source": "Calocedrus"
+},
+{
+"answer": "Shortleaf pine",
+"value": 1262,
+"source": "Pinus_echinata"
+},
+{
+"answer": "Siberian elm",
+"value": 2791,
+"source": "Ulmus_pumila"
+},
+{
+"answer": "Tōtara",
+"value": 1422,
+"source": "Podocarpus_totara"
+},
+{
+"answer": "Red Fir",
+"value": 845,
+"source": "Abies_magnifica"
+},
+{
+"answer": "Katsura",
+"value": 2262,
+"source": "Cercidiphyllum"
+},
+{
+"answer": "Virginia pine",
+"value": 1038,
+"source": "Pinus_virginiana"
+},
+{
+"answer": "Korean Pine",
+"value": 1124,
+"source": "Pinus_koraiensis"
+},
+{
+"answer": "Quiver tree",
+"value": 1187,
+"source": "Aloidendron_dichotomum"
+},
+{
+"answer": "Zelkova",
+"value": 1898,
+"source": "Zelkova"
+},
+{
+"answer": "Sand Pine",
+"value": 394,
+"source": "Pinus_clausa"
+},
+{
+"answer": "Milo",
+"value": 1499,
+"source": "Milo"
+},
+{
+"answer": "Bottle tree",
+"value": 369,
+"source": "Bottle_tree"
+},
+{
+"answer": "Shea",
+"value": 489,
+"source": "Shea"
+},
+{
+"answer": "Elder",
+"value": 816,
+"source": "Elder"
+},
+{
+"answer": "Yellowwood",
+"value": 1503,
+"source": "Cladrastis_kentukea"
+},
+{
+"answer": "Hala",
+"value": 413,
+"source": "Hāla"
+},
+{
+"answer": "Smoke tree",
+"value": 909,
+"source": "Smoke_tree"
+},
+{
+"answer": "Sal",
+"value": 458,
+"source": "Sal"
+},
+{
+"answer": "Fringe Tree",
+"value": 568,
+"source": "Chionanthus"
+}
+]
+}

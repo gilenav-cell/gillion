@@ -1,0 +1,441 @@
+Empower Field at Mile High|empower field|mile high
+Acrisure Stadium
+Paycor Stadium|paul brown stadium
+Huntington Bank Field|cleveland browns stadium|firstenergy stadium
+EverBank Stadium|tiaa bank field
+Ford Field
+Three Rivers Stadium
+Veterans Stadium
+Giants Stadium
+Shea Stadium
+Ebbets Field
+Tiger Stadium
+Riverfront Stadium
+Kingdome
+Metrodome
+Silverdome|pontiac silverdome
+Georgia Dome
+Texas Stadium
+Orange Bowl
+Cotton Bowl
+Los Angeles Memorial Coliseum|la coliseum|the coliseum (los angeles)
+Oakland Coliseum|oakland-alameda county coliseum
+Qualcomm Stadium|jack murphy stadium
+Edward Jones Dome|the dome at america's center
+Cleveland Municipal Stadium
+Memorial Stadium
+RCA Dome|hoosier dome
+Sun Devil Stadium
+Kezar Stadium
+War Memorial Stadium
+Franklin Field
+Yale Bowl
+Harvard Stadium
+Guaranteed Rate Field|rate field|u.s. cellular field
+Progressive Field|jacobs field
+Comerica Park
+Kauffman Stadium
+Target Field
+Great American Ball Park
+loanDepot Park|marlins park
+Chase Field
+Sutter Health Park
+Turner Field
+Fulton County Stadium|atlanta-fulton county stadium
+Olympic Stadium
+Jarry Park
+Exhibition Stadium
+SkyDome
+County Stadium|milwaukee county stadium
+Crosley Field
+Forbes Field
+Sportsman's Park
+Griffith Stadium
+Braves Field
+Shibe Park|connie mack stadium
+Sahlen Field
+Doubleday Field
+Rickwood Field
+Field of Dreams
+TD Ballpark
+Crypto.com Arena
+Ball Arena|pepsi center
+Footprint Center|mortgage matchup center|phoenix suns arena
+Paycom Center|chesapeake energy arena
+Frost Bank Center|at&t center
+Toyota Center
+American Airlines Center
+Smoothie King Center
+FedExForum
+State Farm Arena|philips arena
+Spectrum Center
+Kaseya Center|american airlines arena|ftx arena
+Kia Center|amway center
+Rocket Arena|rocket mortgage fieldhouse|quicken loans arena
+Gainbridge Fieldhouse|bankers life fieldhouse|conseco fieldhouse
+Fiserv Forum
+Target Center
+Delta Center|vivint arena
+Moda Center|rose garden
+Golden 1 Center
+Scotiabank Arena|air canada centre
+Prudential Center
+UBS Arena
+Nassau Coliseum
+KeyBank Center
+PPG Paints Arena
+Nationwide Arena
+Lenovo Center|pnc arena
+Amalie Arena|benchmark international arena
+Amerant Bank Arena
+Bridgestone Arena
+Enterprise Center
+Xcel Energy Center|grand casino arena
+Canada Life Centre
+Rogers Place
+Scotiabank Saddledome|saddledome
+Rogers Arena
+Bell Centre
+Canadian Tire Centre
+T-Mobile Arena
+Honda Center
+SAP Center|the shark tank
+Boston Garden
+Chicago Stadium
+The Spectrum
+The Palace of Auburn Hills|palace of auburn hills
+Joe Louis Arena
+Maple Leaf Gardens
+Montreal Forum
+Olympia Stadium
+Oracle Arena
+KeyArena
+Reunion Arena
+The Summit
+Market Square Arena
+Richfield Coliseum
+McNichols Sports Arena
+Omni Coliseum|the omni
+Capital Centre
+Meadowlands Arena|brendan byrne arena|izod center
+Hartford Civic Center
+Rupp Arena
+Allen Fieldhouse
+Assembly Hall
+Dean Smith Center|dean dome
+Carrier Dome|jma wireless dome
+Pauley Pavilion
+The Palestra|palestra
+Hinkle Fieldhouse
+Breslin Center
+Crisler Center
+Kohl Center
+Mackey Arena
+Carver-Hawkeye Arena
+Gallagher-Iba Arena
+Thompson-Boling Arena
+Bud Walton Arena
+John Paul Jones Arena
+Cassell Coliseum
+Littlejohn Coliseum
+Reynolds Coliseum
+Greensboro Coliseum
+The Pit
+McKale Center
+Gampel Pavilion
+Kyle Field
+Sanford Stadium
+Jordan-Hare Stadium
+Ben Hill Griffin Stadium
+Doak Campbell Stadium
+Williams-Brice Stadium
+Vaught-Hemingway Stadium
+Davis Wade Stadium
+Razorback Stadium|donald w. reynolds razorback stadium
+Kroger Field|commonwealth stadium
+Faurot Field
+Darrell K Royal–Texas Memorial Stadium|dkr|darrell k royal stadium
+Gaylord Family Oklahoma Memorial Stadium|owen field
+Boone Pickens Stadium
+Jones AT&T Stadium
+Amon G. Carter Stadium
+McLane Stadium
+Kinnick Stadium
+Camp Randall Stadium
+Spartan Stadium
+Ross-Ade Stadium
+Ryan Field
+Huntington Bank Stadium|tcf bank stadium
+Husky Stadium
+Autzen Stadium
+Reser Stadium
+Stanford Stadium
+California Memorial Stadium
+Folsom Field
+Rice-Eccles Stadium
+LaVell Edwards Stadium
+Albertsons Stadium|the blue
+Falcon Stadium
+Michie Stadium
+Navy–Marine Corps Memorial Stadium|navy-marine corps memorial stadium
+Kenan Memorial Stadium|kenan stadium
+Carter-Finley Stadium
+Wallace Wade Stadium
+Bobby Dodd Stadium
+Alumni Stadium
+Milan Puskar Stadium|mountaineer field
+Byrd Stadium|maryland stadium|secu stadium
+SHI Stadium
+Rentschler Field
+Nippert Stadium
+Cardinal Stadium|l&n stadium|papa john's cardinal stadium
+Liberty Bowl
+Legion Field
+Aloha Stadium
+Sun Bowl
+Alamodome
+Camping World Stadium|citrus bowl
+Protective Stadium
+Snapdragon Stadium
+Dignity Health Sports Park|stubhub center
+BMO Stadium|banc of california stadium
+Lower.com Field
+Audi Field
+Red Bull Arena
+Subaru Park
+Geodis Park
+TQL Stadium
+Q2 Stadium
+Children's Mercy Park
+Providence Park
+Chase Stadium|drv pnk stadium
+Estadio Azteca|azteca stadium
+Estadio Akron
+La Bombonera
+El Monumental|estadio monumental
+Estadio Centenario
+Estádio do Morumbi|morumbi
+Allianz Parque
+Neo Química Arena|arena corinthians
+Mineirão|mineirao
+Etihad Stadium
+Tottenham Hotspur Stadium
+White Hart Lane
+Highbury
+London Stadium
+Upton Park|boleyn ground
+Selhurst Park
+Craven Cottage
+Goodison Park
+Villa Park
+St James' Park|st james park
+Elland Road
+Molineux
+The Hawthorns
+City Ground
+King Power Stadium
+Stadium of Light
+Hillsborough
+Bramall Lane
+Carrow Road
+Portman Road
+Turf Moor
+Ewood Park
+Loftus Road
+The Den
+St Mary's Stadium
+Fratton Park
+Amex Stadium|falmer stadium
+Vitality Stadium|dean court
+Gtech Community Stadium|brentford community stadium
+Kenilworth Road
+Racecourse Ground|the racecourse|stōk cae ras
+Cardiff City Stadium
+Principality Stadium|millennium stadium
+Liberty Stadium|swansea.com stadium
+Celtic Park|parkhead
+Ibrox
+Hampden Park
+Murrayfield
+Tynecastle
+Easter Road
+Pittodrie
+Windsor Park
+Croke Park
+Aviva Stadium|lansdowne road
+Thomond Park
+Twickenham
+The Oval
+Lord's|lords
+Edgbaston
+Headingley
+Trent Bridge
+Wimbledon|all england club|centre court
+Roland Garros|stade roland garros
+Arthur Ashe Stadium
+Rod Laver Arena
+Indian Wells Tennis Garden
+Queen's Club
+Stade de France
+Parc des Princes
+Stade Vélodrome|velodrome|orange velodrome
+Groupama Stadium|parc olympique lyonnais
+Stade Louis II
+Signal Iduna Park|westfalenstadion
+Olympiastadion|berlin olympic stadium
+Veltins-Arena|arena aufschalke
+Volksparkstadion
+Deutsche Bank Park|waldstadion
+RheinEnergieStadion
+Stadio Olimpico
+Juventus Stadium|allianz stadium
+Stadio Diego Armando Maradona|stadio san paolo
+Stadio Artemio Franchi
+Gewiss Stadium
+Metropolitano Stadium|wanda metropolitano|civitas metropolitano
+Vicente Calderón|vicente calderon
+Mestalla
+San Mamés|san mames
+Ramón Sánchez Pizjuán|sanchez pizjuan
+Benito Villamarín|benito villamarin
+Estadi Olímpic Lluís Companys|montjuic
+Estádio da Luz|estadio da luz
+Estádio do Dragão|estadio do dragao
+Estádio José Alvalade|jose alvalade
+Johan Cruyff Arena|amsterdam arena
+De Kuip
+Philips Stadion
+King Baudouin Stadium|heysel
+Ernst-Happel-Stadion
+St. Jakob-Park
+Parken
+Friends Arena|strawberry arena
+Ullevi
+Ullevaal
+Luzhniki Stadium
+Krestovsky Stadium|gazprom arena
+Puskás Aréna|puskas arena
+Stadion Narodowy|pge narodowy
+Atatürk Olympic Stadium|ataturk olympic stadium
+Rams Park|nef stadium|türk telekom stadium
+Şükrü Saracoğlu Stadium|sukru saracoglu
+Karaiskakis Stadium
+Panathenaic Stadium
+Lusail Stadium
+Al Bayt Stadium
+Khalifa International Stadium
+King Fahd Stadium|king fahd international stadium
+Azadi Stadium
+Salt Lake Stadium
+Eden Gardens
+Wankhede Stadium
+Narendra Modi Stadium|motera stadium
+M. Chinnaswamy Stadium|chinnaswamy stadium
+Feroz Shah Kotla|arun jaitley stadium
+Gaddafi Stadium
+Sydney Cricket Ground|scg
+The Gabba|gabba
+Adelaide Oval
+Optus Stadium|perth stadium
+WACA Ground|waca
+Marvel Stadium|docklands stadium
+Stadium Australia|accor stadium|anz stadium
+Suncorp Stadium|lang park
+Eden Park
+Newlands
+Wanderers Stadium|the wanderers
+Ellis Park
+FNB Stadium|soccer city
+Cairo International Stadium
+Stade Mohammed V
+Bird's Nest|beijing national stadium
+Tokyo Dome
+Koshien Stadium|koshien
+Japan National Stadium|national stadium (tokyo)
+Saitama Super Arena
+Nippon Budokan|budokan
+Ryōgoku Kokugikan|ryogoku kokugikan
+Seoul Olympic Stadium|jamsil olympic stadium
+Rungrado 1st of May Stadium|rungrado may day stadium
+Bukit Jalil National Stadium|bukit jalil
+Gelora Bung Karno Stadium|gelora bung karno
+Rajamangala Stadium
+Araneta Coliseum|smart araneta coliseum
+Circus Maximus
+Hippodrome of Constantinople|hippodrome
+Arena di Verona|verona arena
+Bristol Motor Speedway
+Talladega Superspeedway|talladega
+Charlotte Motor Speedway
+Martinsville Speedway
+Darlington Raceway
+Richmond Raceway
+Atlanta Motor Speedway
+Texas Motor Speedway
+Las Vegas Motor Speedway
+Phoenix Raceway
+Homestead-Miami Speedway
+Dover Motor Speedway|dover international speedway
+Pocono Raceway
+Michigan International Speedway
+Kansas Speedway
+Watkins Glen International|watkins glen
+Sonoma Raceway
+North Wilkesboro Speedway
+Bowman Gray Stadium
+Road America
+Laguna Seca|weathertech raceway laguna seca
+Sebring International Raceway|sebring
+Road Atlanta
+Circuit of the Americas|cota
+Circuit de Monaco|monaco grand prix circuit
+Silverstone|silverstone circuit
+Monza|autodromo nazionale di monza
+Spa-Francorchamps|spa
+Nürburgring|nurburgring
+Suzuka|suzuka circuit
+Interlagos
+Circuit de la Sarthe|le mans
+Brands Hatch
+Imola
+Hockenheimring|hockenheim
+Yas Marina Circuit
+Marina Bay Street Circuit
+Albert Park Circuit
+Circuit Gilles Villeneuve
+Mount Panorama|bathurst
+Brooklands
+Aintree
+Ascot|ascot racecourse
+Epsom Downs
+Cheltenham Racecourse|cheltenham
+Newmarket Racecourse
+Goodwood
+Belmont Park
+Pimlico|pimlico race course
+Saratoga Race Course
+Santa Anita Park|santa anita
+Del Mar Racetrack|del mar
+Keeneland
+Gulfstream Park
+Aqueduct Racetrack|aqueduct
+Hialeah Park
+Meadowlands Racetrack
+Arlington Park
+Oaklawn Park
+Colonial Downs
+Flemington Racecourse|flemington
+Longchamp
+Meydan
+Sha Tin
+Augusta National|augusta national golf club
+St Andrews|old course at st andrews
+Pebble Beach|pebble beach golf links
+TPC Sawgrass
+Pinehurst
+Bethpage Black
+Oakmont
+Lake Placid Olympic Center|herb brooks arena
+Centennial Olympic Stadium
+Rice Stadium
+Thunderdome

@@ -1,0 +1,2216 @@
+{
+"question": "Name a TV game show",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Jeopardy!",
+"value": 41239,
+"source": "Jeopardy!"
+},
+{
+"answer": "Family Feud",
+"value": 38551,
+"source": "Family_Feud"
+},
+{
+"answer": "The Price Is Right",
+"value": 33673,
+"source": "The_Price_Is_Right"
+},
+{
+"answer": "Wheel of Fortune",
+"value": 31223,
+"source": "Wheel_of_Fortune_(American_game_show)"
+},
+{
+"answer": "Who Wants to Be a Millionaire",
+"value": 21693,
+"source": "Who_Wants_to_Be_a_Millionaire?_(British_game_show)"
+},
+{
+"answer": "Deal or No Deal",
+"value": 15621,
+"source": "Deal_or_No_Deal_(British_game_show)"
+},
+{
+"answer": "Fear Factor",
+"value": 16526,
+"source": "Fear_Factor"
+},
+{
+"answer": "Match Game",
+"value": 13061,
+"source": "Match_Game"
+},
+{
+"answer": "Let's Make a Deal",
+"value": 12017,
+"source": "Let's_Make_a_Deal"
+},
+{
+"answer": "The Chase",
+"value": 22606,
+"source": "The_Chase_(British_game_show)"
+},
+{
+"answer": "American Gladiators",
+"value": 13688,
+"source": "American_Gladiators_(1989_TV_series)"
+},
+{
+"answer": "Press Your Luck",
+"value": 11330,
+"source": "Press_Your_Luck"
+},
+{
+"answer": "Hollywood Squares",
+"value": 10890,
+"source": "Hollywood_Squares"
+},
+{
+"answer": "The Floor",
+"value": 48547,
+"source": "The_Floor_(American_game_show)"
+},
+{
+"answer": "The Wall",
+"value": 16963,
+"source": "The_Wall_(American_game_show)"
+},
+{
+"answer": "Where in the World Is Carmen Sandiego?",
+"value": 10497,
+"source": "Where_in_the_World_Is_Carmen_Sandiego?_(game_show)"
+},
+{
+"answer": "Whose Line Is It Anyway?",
+"value": 46266,
+"source": "Whose_Line_Is_It_Anyway?_(American_TV_series)"
+},
+{
+"answer": "Wipeout",
+"value": 8409,
+"source": "Wipeout_(2008_game_show)"
+},
+{
+"answer": "Password",
+"value": 7615,
+"source": "Password_(American_game_show)"
+},
+{
+"answer": "Supermarket Sweep",
+"value": 8566,
+"source": "Supermarket_Sweep"
+},
+{
+"answer": "The Dating Game",
+"value": 8459,
+"source": "The_Dating_Game"
+},
+{
+"answer": "What's My Line?",
+"value": 10102,
+"source": "What's_My_Line?"
+},
+{
+"answer": "The Gong Show",
+"value": 8640,
+"source": "The_Gong_Show"
+},
+{
+"answer": "The 1% Club",
+"value": 11513,
+"source": "The_1%_Club_(American_game_show)"
+},
+{
+"answer": "Beast Games",
+"value": 12682,
+"source": "Beast_Games"
+},
+{
+"answer": "Pyramid",
+"value": 6188,
+"source": "Pyramid_(game_show)"
+},
+{
+"answer": "Name That Tune",
+"value": 6364,
+"source": "Name_That_Tune"
+},
+{
+"answer": "Are You Smarter Than a 5th Grader?",
+"value": 6331,
+"source": "Are_You_Smarter_than_a_5th_Grader?_(American_game_show)"
+},
+{
+"answer": "Squid Game: The Challenge",
+"value": 9591,
+"source": "Squid_Game:_The_Challenge"
+},
+{
+"answer": "Cash Cab",
+"value": 6022,
+"source": "Cash_Cab_(American_game_show)"
+},
+{
+"answer": "The Weakest Link",
+"value": 5399,
+"source": "The_Weakest_Link_(British_game_show)"
+},
+{
+"answer": "To Tell the Truth",
+"value": 8947,
+"source": "To_Tell_the_Truth"
+},
+{
+"answer": "Taskmaster",
+"value": 155728,
+"source": "Taskmaster_(TV_series)"
+},
+{
+"answer": "Legends of the Hidden Temple",
+"value": 9030,
+"source": "Legends_of_the_Hidden_Temple"
+},
+{
+"answer": "American Ninja Warrior",
+"value": 15541,
+"source": "American_Ninja_Warrior"
+},
+{
+"answer": "Nickelodeon Guts",
+"value": 4305,
+"source": "Nickelodeon_Guts"
+},
+{
+"answer": "Is It Cake?",
+"value": 6645,
+"source": "Is_It_Cake?"
+},
+{
+"answer": "Go",
+"value": 37219,
+"source": "Go_(programming_language)"
+},
+{
+"answer": "Countdown",
+"value": 22075,
+"source": "Countdown_(game_show)"
+},
+{
+"answer": "You Bet Your Life",
+"value": 5147,
+"source": "You_Bet_Your_Life"
+},
+{
+"answer": "Bullseye",
+"value": 8564,
+"source": "Bullseye_(British_game_show)"
+},
+{
+"answer": "Figure It Out",
+"value": 3900,
+"source": "Figure_It_Out"
+},
+{
+"answer": "Scrabble",
+"value": 4824,
+"source": "Scrabble_(game_show)"
+},
+{
+"answer": "The Newlywed Game",
+"value": 3935,
+"source": "The_Newlywed_Game"
+},
+{
+"answer": "Takeshi's Castle",
+"value": 16170,
+"source": "Takeshi's_Castle"
+},
+{
+"answer": "Idiot Savants",
+"value": null,
+"source": null
+},
+{
+"answer": "Truth or Consequences",
+"value": 4258,
+"source": "Truth_or_Consequences"
+},
+{
+"answer": "Lingo",
+"value": 4918,
+"source": "Lingo_(British_game_show)"
+},
+{
+"answer": "Power of 10",
+"value": 6517,
+"source": "Power_of_10"
+},
+{
+"answer": "Card Sharks",
+"value": 3386,
+"source": "Card_Sharks"
+},
+{
+"answer": "I've Got a Secret",
+"value": 3612,
+"source": "I've_Got_a_Secret"
+},
+{
+"answer": "Paranoia",
+"value": 17961,
+"source": "Paranoia"
+},
+{
+"answer": "Would I Lie to You?",
+"value": 37088,
+"source": "Would_I_Lie_to_You?"
+},
+{
+"answer": "8 Out of 10 Cats Does Countdown",
+"value": 28910,
+"source": "8_Out_of_10_Cats_Does_Countdown"
+},
+{
+"answer": "The Quiz with Balls",
+"value": 8066,
+"source": "The_Quiz_with_Balls"
+},
+{
+"answer": "Have I Got News for You",
+"value": 25613,
+"source": "Have_I_Got_News_for_You"
+},
+{
+"answer": "QI",
+"value": 21593,
+"source": "QI"
+},
+{
+"answer": "Password Plus",
+"value": 2770,
+"source": "Password_Plus_and_Super_Password"
+},
+{
+"answer": "University Challenge",
+"value": 8263,
+"source": "University_Challenge"
+},
+{
+"answer": "The $64,000 Question",
+"value": 3214,
+"source": "The_$64,000_Question"
+},
+{
+"answer": "Super Password",
+"value": 2770,
+"source": "Password_Plus_and_Super_Password"
+},
+{
+"answer": "Chain Reaction",
+"value": 2924,
+"source": "Chain_Reaction_(game_show)"
+},
+{
+"answer": "Pointless",
+"value": 15616,
+"source": "Pointless"
+},
+{
+"answer": "Twenty-One",
+"value": 2726,
+"source": "Twenty-One_(game_show)"
+},
+{
+"answer": "The Joker's Wild",
+"value": 2462,
+"source": "The_Joker's_Wild"
+},
+{
+"answer": "Tic-Tac-Dough",
+"value": 3015,
+"source": "Tic-Tac-Dough"
+},
+{
+"answer": "What Would You Do?",
+"value": 3410,
+"source": "What_Would_You_Do?_(2008_TV_program)"
+},
+{
+"answer": "Win Ben Stein's Money",
+"value": 2979,
+"source": "Win_Ben_Stein's_Money"
+},
+{
+"answer": "Only Connect",
+"value": 10230,
+"source": "Only_Connect"
+},
+{
+"answer": "Concentration",
+"value": 3159,
+"source": "Concentration_(game_show)"
+},
+{
+"answer": "Beat Shazam",
+"value": 3047,
+"source": "Beat_Shazam"
+},
+{
+"answer": "Celebrity Wheel of Fortune",
+"value": 31223,
+"source": "Wheel_of_Fortune_(American_game_show)"
+},
+{
+"answer": "Richard Osman's House of Games",
+"value": 17139,
+"source": "House_of_Games"
+},
+{
+"answer": "Funny You Should Ask",
+"value": 4507,
+"source": "Funny_You_Should_Ask_(2017_game_show)"
+},
+{
+"answer": "Remote Control",
+"value": 2709,
+"source": "Remote_Control_(game_show)"
+},
+{
+"answer": "The Bank Job",
+"value": 19947,
+"source": "The_Bank_Job"
+},
+{
+"answer": "Love Connection",
+"value": 2301,
+"source": "Love_Connection"
+},
+{
+"answer": "Scattergories",
+"value": 3498,
+"source": "Scattergories"
+},
+{
+"answer": "The Crystal Maze",
+"value": 9718,
+"source": "The_Crystal_Maze"
+},
+{
+"answer": "1 vs. 100",
+"value": 1918,
+"source": "1_vs._100_(American_game_show)"
+},
+{
+"answer": "The Cube",
+"value": 4423,
+"source": "The_Cube_(British_game_show)"
+},
+{
+"answer": "Never Mind the Buzzcocks",
+"value": 11979,
+"source": "Never_Mind_the_Buzzcocks"
+},
+{
+"answer": "The Chair",
+"value": 6696,
+"source": "The_Chair_(2021_TV_series)"
+},
+{
+"answer": "25 Words or Less",
+"value": 3940,
+"source": "25_Words_or_Less"
+},
+{
+"answer": "Hollywood Game Night",
+"value": 1334,
+"source": "Hollywood_Game_Night"
+},
+{
+"answer": "HQ Trivia",
+"value": 4436,
+"source": "HQ_(video_game)"
+},
+{
+"answer": "The Traitors",
+"value": 83052,
+"source": "The_Traitors_(American_TV_series)"
+},
+{
+"answer": "Tattletales",
+"value": 2941,
+"source": "Tattletales"
+},
+{
+"answer": "Beat the Clock",
+"value": 1821,
+"source": "Beat_the_Clock"
+},
+{
+"answer": "Floor Is Lava",
+"value": 2260,
+"source": "Floor_Is_Lava"
+},
+{
+"answer": "Blind Date",
+"value": 4787,
+"source": "Blind_Date_(British_game_show)"
+},
+{
+"answer": "Singled Out",
+"value": 2616,
+"source": "Singled_Out"
+},
+{
+"answer": "Fort Boyard",
+"value": 7920,
+"source": "Fort_Boyard_(game_show)"
+},
+{
+"answer": "Tipping Point",
+"value": 6333,
+"source": "Tipping_Point_(game_show)"
+},
+{
+"answer": "Don't Forget the Lyrics",
+"value": 2213,
+"source": "Don't_Forget_the_Lyrics!_(American_game_show)"
+},
+{
+"answer": "Catchphrase",
+"value": 6563,
+"source": "Catchphrase_(British_game_show)"
+},
+{
+"answer": "Sale of the Century",
+"value": 1358,
+"source": "Sale_of_the_Century_(Australian_game_show)"
+},
+{
+"answer": "Get a Clue",
+"value": 14816,
+"source": "Hell's_Kitchen_(American_TV_series)_season_23"
+},
+{
+"answer": "Minute to Win It",
+"value": 1269,
+"source": "Minute_to_Win_It_(American_game_show)"
+},
+{
+"answer": "Ellen's Game of Games",
+"value": 1095,
+"source": "Ellen's_Game_of_Games"
+},
+{
+"answer": "Shop 'til You Drop",
+"value": 1558,
+"source": "Shop_'til_You_Drop"
+},
+{
+"answer": "Trivial Pursuit",
+"value": 2601,
+"source": "Trivial_Pursuit_(American_game_show)"
+},
+{
+"answer": "America Says",
+"value": 2863,
+"source": "America_Says"
+},
+{
+"answer": "Fun House",
+"value": 2146,
+"source": "Fun_House_(British_game_show)"
+},
+{
+"answer": "Wild & Crazy Kids",
+"value": 2026,
+"source": "Wild_&_Crazy_Kids"
+},
+{
+"answer": "Double Dare 2000",
+"value": 6802,
+"source": "Double_Dare_(franchise)"
+},
+{
+"answer": "Nick Arcade",
+"value": 1996,
+"source": "Nick_Arcade"
+},
+{
+"answer": "Whammy!",
+"value": 4300,
+"source": "Whammy!"
+},
+{
+"answer": "Hole in the Wall",
+"value": 1802,
+"source": "Hole_in_the_Wall_(American_game_show)"
+},
+{
+"answer": "Blankety Blank",
+"value": 5014,
+"source": "Blankety_Blank"
+},
+{
+"answer": "Running Man",
+"value": 40596,
+"source": "Running_Man_(TV_program)"
+},
+{
+"answer": "Jeopardy! Masters",
+"value": 3725,
+"source": "Jeopardy!_Masters"
+},
+{
+"answer": "Blockbusters",
+"value": 2418,
+"source": "Blockbusters_(British_game_show)"
+},
+{
+"answer": "BrainSurge",
+"value": 1854,
+"source": "BrainSurge"
+},
+{
+"answer": "Master Minds",
+"value": 2495,
+"source": "Master_Minds_(game_show)"
+},
+{
+"answer": "Queen for a Day",
+"value": 2080,
+"source": "Queen_for_a_Day"
+},
+{
+"answer": "Wild 'n Out",
+"value": 19504,
+"source": "Wild_'n_Out"
+},
+{
+"answer": "Celebrity Jeopardy!",
+"value": 6200,
+"source": "Celebrity_Jeopardy!"
+},
+{
+"answer": "Celebrity Family Feud",
+"value": 6068,
+"source": "Celebrity_Family_Feud"
+},
+{
+"answer": "A Question of Sport",
+"value": 4560,
+"source": "A_Question_of_Sport"
+},
+{
+"answer": "Divided",
+"value": 7648,
+"source": "Division_(mathematics)"
+},
+{
+"answer": "Eggheads",
+"value": 4465,
+"source": "Eggheads_(game_show)"
+},
+{
+"answer": "Show Me the Money",
+"value": 3245,
+"source": "Show_Me_the_Money_(South_Korean_TV_series)"
+},
+{
+"answer": "The Generation Game",
+"value": 4079,
+"source": "The_Generation_Game"
+},
+{
+"answer": "I Can See Your Voice",
+"value": 2139,
+"source": "I_Can_See_Your_Voice_(American_game_show)"
+},
+{
+"answer": "Test Pattern",
+"value": 8636,
+"source": "Test_card"
+},
+{
+"answer": "Family Fortunes",
+"value": 3787,
+"source": "Family_Fortunes"
+},
+{
+"answer": "Starcade",
+"value": 1222,
+"source": "Starcade"
+},
+{
+"answer": "Knightmare",
+"value": 3612,
+"source": "Knightmare_(TV_series)"
+},
+{
+"answer": "Definition",
+"value": 7404,
+"source": "Limit_of_a_function"
+},
+{
+"answer": "Double Dare",
+"value": 1006,
+"source": "Double_Dare_(1976_game_show)"
+},
+{
+"answer": "@midnight",
+"value": 10229,
+"source": "Poa_pratensis"
+},
+{
+"answer": "Dog Eat Dog",
+"value": 1285,
+"source": "Dog_Eat_Dog_(American_game_show)"
+},
+{
+"answer": "Next",
+"value": 2389,
+"source": "Next_(2020_TV_series)"
+},
+{
+"answer": "Greed",
+"value": 881,
+"source": "Greed_(game_show)"
+},
+{
+"answer": "Pop Culture Jeopardy!",
+"value": 4335,
+"source": "Pop_Culture_Jeopardy!"
+},
+{
+"answer": "They Think It's All Over",
+"value": 3654,
+"source": "They_Think_It's_All_Over_(TV_series)"
+},
+{
+"answer": "Total Wipeout",
+"value": 3144,
+"source": "Total_Wipeout"
+},
+{
+"answer": "Beat the Chasers",
+"value": 2772,
+"source": "Beat_the_Chasers"
+},
+{
+"answer": "Treasure Hunt",
+"value": 2080,
+"source": "Treasure_Hunt_(British_game_show)"
+},
+{
+"answer": "People Puzzler",
+"value": 1324,
+"source": "People_Puzzler"
+},
+{
+"answer": "Pictionary",
+"value": 765,
+"source": "Pictionary_(2022_game_show)"
+},
+{
+"answer": "Camouflage",
+"value": 9667,
+"source": "Camouflage"
+},
+{
+"answer": "Body Language",
+"value": 1091,
+"source": "Body_Language_(game_show)"
+},
+{
+"answer": "Split Second",
+"value": 1037,
+"source": "Split_Second_(game_show)"
+},
+{
+"answer": "Idiotest",
+"value": 1149,
+"source": "Idiotest"
+},
+{
+"answer": "Get the Picture",
+"value": 971,
+"source": "Get_the_Picture_(game_show)"
+},
+{
+"answer": "Raid the Cage",
+"value": 1363,
+"source": "Raid_the_Cage_(American_game_show)"
+},
+{
+"answer": "Baggage",
+"value": 1191,
+"source": "Baggage_(American_game_show)"
+},
+{
+"answer": "Million Dollar Password",
+"value": 570,
+"source": "Million_Dollar_Password"
+},
+{
+"answer": "Finders Keepers",
+"value": 921,
+"source": "Finders_Keepers_(2024_British_TV_series)"
+},
+{
+"answer": "Pitfall",
+"value": 6194,
+"source": "Pitfall!"
+},
+{
+"answer": "99 to Beat",
+"value": 4437,
+"source": "99_to_Beat_(American_game_show)"
+},
+{
+"answer": "Hit Man",
+"value": 26011,
+"source": "Contract_killing"
+},
+{
+"answer": "Impossible",
+"value": 3120,
+"source": "Impossible_(game_show)"
+},
+{
+"answer": "Make Me Laugh",
+"value": 1031,
+"source": "Make_Me_Laugh"
+},
+{
+"answer": "The Krypton Factor",
+"value": 2714,
+"source": "The_Krypton_Factor"
+},
+{
+"answer": "Win, Lose or Draw",
+"value": 584,
+"source": "Win,_Lose_or_Draw_(British_game_show)"
+},
+{
+"answer": "High Rollers",
+"value": 867,
+"source": "High_Rollers"
+},
+{
+"answer": "Cash Cab Music",
+"value": null,
+"source": null
+},
+{
+"answer": "Sasuke",
+"value": 6105,
+"source": "Sasuke_(TV_series)"
+},
+{
+"answer": "Family Feud Canada",
+"value": 1582,
+"source": "Family_Feud_Canada"
+},
+{
+"answer": "Catch 21",
+"value": 1965,
+"source": "Catch_21"
+},
+{
+"answer": "Golden Balls",
+"value": 2784,
+"source": "Golden_Balls"
+},
+{
+"answer": "Russian Roulette",
+"value": 875,
+"source": "Russian_Roulette_(game_show)"
+},
+{
+"answer": "Spicks and Specks",
+"value": 4695,
+"source": "Spicks_and_Specks_(TV_series)"
+},
+{
+"answer": "Michael McIntyre's The Wheel",
+"value": 2632,
+"source": "The_Wheel_(game_show)"
+},
+{
+"answer": "Have You Been Paying Attention?",
+"value": 4609,
+"source": "Have_You_Been_Paying_Attention?"
+},
+{
+"answer": "Game Changer",
+"value": 45395,
+"source": "Game_Changer_(game_show)"
+},
+{
+"answer": "Rumor Has It",
+"value": 18618,
+"source": "Rumor_Has_It_(film)"
+},
+{
+"answer": "Monopoly",
+"value": 10403,
+"source": "Monopoly"
+},
+{
+"answer": "Almost Anything Goes",
+"value": 4876,
+"source": "It's_a_Knockout"
+},
+{
+"answer": "Tenable",
+"value": 2388,
+"source": "Tenable"
+},
+{
+"answer": "Perfect Match",
+"value": 12773,
+"source": "Perfect_Match_(TV_series)"
+},
+{
+"answer": "Personality",
+"value": 7744,
+"source": "Personality"
+},
+{
+"answer": "Separation Anxiety",
+"value": 3115,
+"source": "Separation_anxiety_disorder"
+},
+{
+"answer": "Duel",
+"value": 690,
+"source": "Duel_(South_Korean_TV_series)"
+},
+{
+"answer": "Going for Gold",
+"value": 1944,
+"source": "Going_for_Gold"
+},
+{
+"answer": "Cheat",
+"value": 3224,
+"source": "Cheating"
+},
+{
+"answer": "Studs",
+"value": 1096,
+"source": "Studs_(game_show)"
+},
+{
+"answer": "Holey Moley",
+"value": 2704,
+"source": "Holey_Moley"
+},
+{
+"answer": "Street Smarts",
+"value": 441,
+"source": "Street_Smarts"
+},
+{
+"answer": "Bridge of Lies",
+"value": 2181,
+"source": "Bridge_of_Lies_(game_show)"
+},
+{
+"answer": "Who Wants to Be a Super Millionaire",
+"value": 16453,
+"source": "Who_Wants_to_Be_a_Millionaire_(American_game_show)"
+},
+{
+"answer": "Um, Actually",
+"value": 19728,
+"source": "CollegeHumor"
+},
+{
+"answer": "Make the Grade",
+"value": 563,
+"source": "Make_the_Grade"
+},
+{
+"answer": "Gambit",
+"value": 692,
+"source": "Gambit_(game_show)"
+},
+{
+"answer": "The Singing Bee",
+"value": 645,
+"source": "The_Singing_Bee_(American_game_show)"
+},
+{
+"answer": "Call My Bluff",
+"value": 6398,
+"source": "Call_My_Bluff"
+},
+{
+"answer": "Generation Gap",
+"value": 830,
+"source": "Generation_Gap_(game_show)"
+},
+{
+"answer": "Jackpot",
+"value": 920,
+"source": "Jackpot_(game_show)"
+},
+{
+"answer": "Fifteen to One",
+"value": 1722,
+"source": "Fifteen_to_One"
+},
+{
+"answer": "Person, Place or Thing",
+"value": 748,
+"source": "Person,_Place_or_Thing"
+},
+{
+"answer": "The Million Pound Drop",
+"value": 1631,
+"source": "The_Million_Pound_Drop"
+},
+{
+"answer": "Battle of the Network Stars",
+"value": 3943,
+"source": "Battle_of_the_Network_Stars"
+},
+{
+"answer": "Common Knowledge",
+"value": 624,
+"source": "Common_Knowledge_(game_show)"
+},
+{
+"answer": "Wordplay",
+"value": 6483,
+"source": "Wordplay"
+},
+{
+"answer": "Hot Ones the Game Show",
+"value": 13422,
+"source": "Hot_Ones"
+},
+{
+"answer": "Room Raiders",
+"value": 930,
+"source": "Room_Raiders"
+},
+{
+"answer": "Play Your Cards Right",
+"value": 1293,
+"source": "Play_Your_Cards_Right"
+},
+{
+"answer": "The Hustler",
+"value": 666,
+"source": "The_Hustler_(American_game_show)"
+},
+{
+"answer": "Identity",
+"value": 510,
+"source": "Identity_(game_show)"
+},
+{
+"answer": "Child's Play",
+"value": 766,
+"source": "Child's_Play_(game_show)"
+},
+{
+"answer": "Now You See It",
+"value": 471,
+"source": "Now_You_See_It_(American_game_show)"
+},
+{
+"answer": "Thank God You're Here",
+"value": 3017,
+"source": "Thank_God_You're_Here"
+},
+{
+"answer": "Hip Hop Squares",
+"value": 572,
+"source": "Hip_Hop_Squares"
+},
+{
+"answer": "Strike It Lucky",
+"value": 1207,
+"source": "Strike_It_Lucky"
+},
+{
+"answer": "The $1.98 Beauty Show",
+"value": 754,
+"source": "The_$1.98_Beauty_Show"
+},
+{
+"answer": "Millionaire Hot Seat",
+"value": 2888,
+"source": "Millionaire_Hot_Seat"
+},
+{
+"answer": "Make Some Noise",
+"value": 9898,
+"source": "Make_Some_Noise_(TV_series)"
+},
+{
+"answer": "The Big Fat Quiz of the Year",
+"value": 9339,
+"source": "The_Big_Fat_Quiz_of_the_Year"
+},
+{
+"answer": "Switch",
+"value": 1787,
+"source": "Switch_(American_TV_series)"
+},
+{
+"answer": "Debt",
+"value": 5069,
+"source": "Debt"
+},
+{
+"answer": "Just Men!",
+"value": 633,
+"source": "Just_Men!"
+},
+{
+"answer": "Whew!",
+"value": 612,
+"source": "Whew!"
+},
+{
+"answer": "Jeux Sans Frontieres",
+"value": 2717,
+"source": "Jeux_sans_frontières"
+},
+{
+"answer": "Limitless Win",
+"value": 1155,
+"source": "Limitless_Win"
+},
+{
+"answer": "Three's a Crowd",
+"value": 626,
+"source": "Three's_a_Crowd_(game_show)"
+},
+{
+"answer": "Ultimate Tag",
+"value": 1345,
+"source": "Ultimate_Tag"
+},
+{
+"answer": "That's My Jam",
+"value": 1455,
+"source": "That's_My_Jam"
+},
+{
+"answer": "The Titan Games",
+"value": 1306,
+"source": "The_Titan_Games"
+},
+{
+"answer": "Hard Quiz",
+"value": 2438,
+"source": "Hard_Quiz"
+},
+{
+"answer": "Fandango",
+"value": 5879,
+"source": "Fandango!"
+},
+{
+"answer": "Spin the Wheel",
+"value": 488,
+"source": "Spin_the_Wheel_(game_show)"
+},
+{
+"answer": "Barmageddon",
+"value": 1395,
+"source": "Barmageddon"
+},
+{
+"answer": "Family Double Dare",
+"value": 6802,
+"source": "Double_Dare_(franchise)"
+},
+{
+"answer": "Super Sloppy Double Dare",
+"value": 6802,
+"source": "Double_Dare_(franchise)"
+},
+{
+"answer": "Uh Oh!",
+"value": 1998,
+"source": "Uh_Oh!_(game_show)"
+},
+{
+"answer": "The $64,000 Challenge",
+"value": 3214,
+"source": "The_$64,000_Question"
+},
+{
+"answer": "Couch Potatoes",
+"value": 4819,
+"source": "Sedentary_lifestyle"
+},
+{
+"answer": "Boggle",
+"value": 4286,
+"source": "Boggle"
+},
+{
+"answer": "ElimiDate",
+"value": 572,
+"source": "ElimiDate"
+},
+{
+"answer": "Head Hunters",
+"value": 8625,
+"source": "Head_Hunters"
+},
+{
+"answer": "You Don't Know Jack",
+"value": 449,
+"source": "You_Don't_Know_Jack_(game_show)"
+},
+{
+"answer": "Lucky 13",
+"value": 421,
+"source": "Lucky_13_(game_show)"
+},
+{
+"answer": "Million Dollar Money Drop",
+"value": 618,
+"source": "Million_Dollar_Money_Drop"
+},
+{
+"answer": "The Chamber",
+"value": 589,
+"source": "The_Chamber_(game_show)"
+},
+{
+"answer": "Trivia Quest",
+"value": null,
+"source": null
+},
+{
+"answer": "Capital One College Bowl",
+"value": 1141,
+"source": "College_Bowl"
+},
+{
+"answer": "Peer Pressure",
+"value": 4397,
+"source": "Peer_pressure"
+},
+{
+"answer": "Silent Library",
+"value": 1869,
+"source": "Silent_Library"
+},
+{
+"answer": "Sports Jeopardy!",
+"value": 985,
+"source": "Sports_Jeopardy!"
+},
+{
+"answer": "Without Prejudice?",
+"value": 12888,
+"source": "Prejudice_(legal_term)"
+},
+{
+"answer": "Jep!",
+"value": 974,
+"source": "Jep!"
+},
+{
+"answer": "Beat the Geeks",
+"value": 524,
+"source": "Beat_the_Geeks"
+},
+{
+"answer": "Who Dares Wins",
+"value": 911,
+"source": "Who_Dares_Wins_(TV_series)"
+},
+{
+"answer": "Shuffle",
+"value": 3314,
+"source": "Shuffle!"
+},
+{
+"answer": "10 Seconds",
+"value": 4053,
+"source": "Millisecond"
+},
+{
+"answer": "Mental Samurai",
+"value": 298,
+"source": "Mental_Samurai"
+},
+{
+"answer": "Friend or Foe?",
+"value": 472,
+"source": "Friend_or_Foe?_(game_show)"
+},
+{
+"answer": "Alphabetical",
+"value": 6866,
+"source": "Alphabetical_order"
+},
+{
+"answer": "Runway",
+"value": 8869,
+"source": "Runway"
+},
+{
+"answer": "The Big Showdown",
+"value": 241,
+"source": "The_Big_Showdown"
+},
+{
+"answer": "Acting Crazy",
+"value": null,
+"source": null
+},
+{
+"answer": "Wheel 2000",
+"value": 841,
+"source": "Wheel_2000"
+},
+{
+"answer": "Rock & Roll Jeopardy!",
+"value": 776,
+"source": "Rock_&_Roll_Jeopardy!"
+},
+{
+"answer": "Sandblast",
+"value": 3244,
+"source": "Sandblasting"
+},
+{
+"answer": "In for a Penny",
+"value": 640,
+"source": "In_for_a_Penny_(game_show)"
+},
+{
+"answer": "Temptation",
+"value": 1190,
+"source": "Temptation_(2014_TV_series)"
+},
+{
+"answer": "Change of Heart",
+"value": 340,
+"source": "Change_of_Heart_(TV_series)"
+},
+{
+"answer": "The Misery Index",
+"value": 926,
+"source": "The_Misery_Index_(game_show)"
+},
+{
+"answer": "Hot Potato",
+"value": 288,
+"source": "Hot_Potato_(game_show)"
+},
+{
+"answer": "The Blame Game",
+"value": 321,
+"source": "The_Blame_Game_(British_TV_programme)"
+},
+{
+"answer": "Just Like Mom",
+"value": 1011,
+"source": "Just_Like_Mom"
+},
+{
+"answer": "Snake Oil",
+"value": 716,
+"source": "Snake_Oil_(TV_series)"
+},
+{
+"answer": "Unbeatable",
+"value": 4302,
+"source": "Unbeatable"
+},
+{
+"answer": "Pros Vs. Joes",
+"value": 1213,
+"source": "Pros_vs._Joes"
+},
+{
+"answer": "Reach for the Top",
+"value": 1003,
+"source": "Reach_for_the_Top"
+},
+{
+"answer": "Stump the Schwab",
+"value": 1166,
+"source": "Stump_the_Schwab"
+},
+{
+"answer": "Ejector Seat",
+"value": 4881,
+"source": "Ejection_seat"
+},
+{
+"answer": "Trapped!",
+"value": 6831,
+"source": "Trapped_(Icelandic_TV_series)"
+},
+{
+"answer": "Quicksilver",
+"value": 2303,
+"source": "Quicksilver"
+},
+{
+"answer": "Kidstreet",
+"value": 873,
+"source": "List_of_programs_broadcast_by_Global_Television_Network"
+},
+{
+"answer": "He Said, She Said",
+"value": 214,
+"source": "He_Said,_She_Said_(game_show)"
+},
+{
+"answer": "Dismissed",
+"value": 239,
+"source": "Dismissed_(Israeli_TV_series)"
+},
+{
+"answer": "Winning Streak",
+"value": 1120,
+"source": "Winning_Streak_(Irish_game_show)"
+},
+{
+"answer": "Bob's Full House",
+"value": 375,
+"source": "Bob's_Full_House"
+},
+{
+"answer": "It Takes Two",
+"value": 1366,
+"source": "It_Takes_Two_(American_TV_series)"
+},
+{
+"answer": "Bumper Stumpers",
+"value": 712,
+"source": "Bumper_Stumpers"
+},
+{
+"answer": "Two Tribes",
+"value": 3513,
+"source": "Two_Tribes"
+},
+{
+"answer": "Video & Arcade Top 10",
+"value": 708,
+"source": "Video_&_Arcade_Top_10"
+},
+{
+"answer": "Bowling for Dollars",
+"value": 1019,
+"source": "Bowling_for_Dollars"
+},
+{
+"answer": "Take Me Out",
+"value": 2728,
+"source": "Take_Me_Out_(British_game_show)"
+},
+{
+"answer": "Chain Letters",
+"value": 4226,
+"source": "Chain_letter"
+},
+{
+"answer": "Downfall",
+"value": 222,
+"source": "Downfall_(game_show)"
+},
+{
+"answer": "3-2-1",
+"value": 3928,
+"source": "Surround_sound"
+},
+{
+"answer": "Through the Keyhole",
+"value": 2506,
+"source": "Through_the_Keyhole"
+},
+{
+"answer": "Face the Music",
+"value": 540,
+"source": "Face_the_Music_(British_game_show)"
+},
+{
+"answer": "Shipmates",
+"value": 183,
+"source": "Shipmates_(TV_series)"
+},
+{
+"answer": "Big Break",
+"value": 3645,
+"source": "Big_Break"
+},
+{
+"answer": "Total Blackout",
+"value": 359,
+"source": "Total_Blackout"
+},
+{
+"answer": "Front Page Challenge",
+"value": 628,
+"source": "Front_Page_Challenge"
+},
+{
+"answer": "Family Game Fight!",
+"value": 446,
+"source": "Family_Game_Fight!"
+},
+{
+"answer": "Hellevator",
+"value": 488,
+"source": "Hellevator"
+},
+{
+"answer": "It's a Knockout",
+"value": 687,
+"source": "It's_a_Knockout_(Australian_game_show)"
+},
+{
+"answer": "Trashed",
+"value": 175,
+"source": "Trashed_(game_show)"
+},
+{
+"answer": "Dialing for Dollars",
+"value": 895,
+"source": "Dialing_for_Dollars"
+},
+{
+"answer": "Jumble",
+"value": 1226,
+"source": "Jumble"
+},
+{
+"answer": "Don't",
+"value": 367,
+"source": "Don't_(game_show)"
+},
+{
+"answer": "Crackerjack",
+"value": 4218,
+"source": "Crackerjack!_(TV_programme)"
+},
+{
+"answer": "Babushka",
+"value": 2883,
+"source": "Babushka"
+},
+{
+"answer": "Second Chance",
+"value": 1306,
+"source": "Second_Chance_(2016_TV_series)"
+},
+{
+"answer": "Splatalot!",
+"value": 1747,
+"source": "Splatalot!"
+},
+{
+"answer": "Game of Talents",
+"value": 318,
+"source": "Game_of_Talents"
+},
+{
+"answer": "Set for Life",
+"value": 141,
+"source": "Set_for_Life"
+},
+{
+"answer": "Talk About",
+"value": 434,
+"source": "Talk_About_(game_show)"
+},
+{
+"answer": "Dale's Supermarket Sweep",
+"value": 1753,
+"source": "Supermarket_Sweep_(British_game_show)"
+},
+{
+"answer": "The Big Spin",
+"value": 403,
+"source": "The_Big_Spin"
+},
+{
+"answer": "Amne$ia",
+"value": 144,
+"source": "Amnesia_(game_show)"
+},
+{
+"answer": "Give Us a Clue",
+"value": 1454,
+"source": "Give_Us_a_Clue"
+},
+{
+"answer": "Nickelodeon's Unfiltered",
+"value": 1253,
+"source": "Nickelodeon's_Unfiltered"
+},
+{
+"answer": "You Don't Say",
+"value": 509,
+"source": "You_Don't_Say!"
+},
+{
+"answer": "My Dad Is Better Than Your Dad",
+"value": 109,
+"source": "My_Dad_Is_Better_than_Your_Dad"
+},
+{
+"answer": "Hardball",
+"value": 1775,
+"source": "Hardball_(1994_TV_series)"
+},
+{
+"answer": "Emogenius",
+"value": 269,
+"source": "Emogenius"
+},
+{
+"answer": "Top Card",
+"value": 999,
+"source": "Glossary_of_solitaire_terms"
+},
+{
+"answer": "Awake: The Million Dollar Game",
+"value": 300,
+"source": "Awake:_The_Million_Dollar_Game"
+},
+{
+"answer": "Dotto",
+"value": 583,
+"source": "Dotto"
+},
+{
+"answer": "Dream House",
+"value": 461,
+"source": "Dream_House_(game_show)"
+},
+{
+"answer": "Tug of Words",
+"value": 233,
+"source": "Tug_of_Words"
+},
+{
+"answer": "Raven",
+"value": 2605,
+"source": "Raven_(game_show)"
+},
+{
+"answer": "Double Talk",
+"value": 867,
+"source": "Double-talk"
+},
+{
+"answer": "Lotería Loca",
+"value": 246,
+"source": "Lotería_Loca"
+},
+{
+"answer": "Video Village",
+"value": 549,
+"source": "Video_Village"
+},
+{
+"answer": "Click",
+"value": 960,
+"source": "Click_(Philippine_TV_series)"
+},
+{
+"answer": "The Hit List",
+"value": 1181,
+"source": "The_Hit_List_(game_show)"
+},
+{
+"answer": "Celebrity Squares",
+"value": 1106,
+"source": "Celebrity_Squares"
+},
+{
+"answer": "Jungle Run",
+"value": 2330,
+"source": "Jungle_Run"
+},
+{
+"answer": "The Adventure Game",
+"value": 2186,
+"source": "The_Adventure_Game"
+},
+{
+"answer": "Free 4 All",
+"value": null,
+"source": null
+},
+{
+"answer": "Ninja Warrior UK",
+"value": 1133,
+"source": "Ninja_Warrior_UK"
+},
+{
+"answer": "Liars Club",
+"value": 615,
+"source": "Liar's_Club"
+},
+{
+"answer": "Winsanity",
+"value": 195,
+"source": "Winsanity"
+},
+{
+"answer": "Flinch",
+"value": 225,
+"source": "Flinch_(game_show)"
+},
+{
+"answer": "Stump the Stars",
+"value": 413,
+"source": "Pantomime_Quiz"
+},
+{
+"answer": "The Edge",
+"value": 1309,
+"source": "The_Edge_(TV_series)"
+},
+{
+"answer": "Second Honeymoon",
+"value": null,
+"source": null
+},
+{
+"answer": "Mr. & Mrs.",
+"value": 947,
+"source": "Mr_and_Mrs_(game_show)"
+},
+{
+"answer": "Canada's Smartest Person",
+"value": 225,
+"source": "Canada's_Smartest_Person"
+},
+{
+"answer": "Dr. I.Q.",
+"value": 344,
+"source": "Dr._I.Q."
+},
+{
+"answer": "Get Your Own Back",
+"value": 1511,
+"source": "Get_Your_Own_Back"
+},
+{
+"answer": "Screen Test",
+"value": 1765,
+"source": "Screen_test"
+},
+{
+"answer": "Juvenile Jury",
+"value": 323,
+"source": "Juvenile_Jury"
+},
+{
+"answer": "Masquerade Party",
+"value": 321,
+"source": "Masquerade_Party"
+},
+{
+"answer": "Three on a Match",
+"value": 279,
+"source": "Three_on_a_Match_(game_show)"
+},
+{
+"answer": "The Magnificent Marble Machine",
+"value": 266,
+"source": "The_Magnificent_Marble_Machine"
+},
+{
+"answer": "Winner Take All",
+"value": 310,
+"source": "Winner_Take_All_(game_show)"
+},
+{
+"answer": "Small Fortune",
+"value": 87,
+"source": "Small_Fortune_(American_game_show)"
+},
+{
+"answer": "I Literally Just Told You",
+"value": 801,
+"source": "I_Literally_Just_Told_You"
+},
+{
+"answer": "Musical Chairs",
+"value": 249,
+"source": "Musical_Chairs_(1975_game_show)"
+},
+{
+"answer": "Eye Guess",
+"value": 226,
+"source": "Eye_Guess"
+},
+{
+"answer": "Tooned In",
+"value": 593,
+"source": "Tooned_In"
+},
+{
+"answer": "Celebrity Sweepstakes",
+"value": 343,
+"source": "Celebrity_Sweepstakes"
+},
+{
+"answer": "PDQ",
+"value": 325,
+"source": "PDQ_(game_show)"
+},
+{
+"answer": "Think Fast",
+"value": 506,
+"source": "Think_Fast_(1989_game_show)"
+},
+{
+"answer": "Trump Card",
+"value": 347,
+"source": "Trump_Card_(game_show)"
+},
+{
+"answer": "Break the Bank",
+"value": 246,
+"source": "Break_the_Bank_(1976_game_show)"
+},
+{
+"answer": "2 Minute Drill",
+"value": 184,
+"source": "2_Minute_Drill_(game_show)"
+},
+{
+"answer": "Trust Me I'm a Game Show Host",
+"value": 60,
+"source": "Trust_Me,_I'm_a_Game_Show_Host"
+},
+{
+"answer": "My Family's Got Guts",
+"value": 502,
+"source": "My_Family's_Got_Guts"
+},
+{
+"answer": "Born Lucky",
+"value": 100,
+"source": "Born_Lucky_(TV_series)"
+},
+{
+"answer": "Bamzooki",
+"value": 1153,
+"source": "Bamzooki"
+},
+{
+"answer": "Wanted",
+"value": 1069,
+"source": "Wanted_(2016_Australian_TV_series)"
+},
+{
+"answer": "Webheads",
+"value": 493,
+"source": "Webheads"
+},
+{
+"answer": "Kay Kyser's Kollege of Musical Knowledge",
+"value": 207,
+"source": "Kay_Kyser's_Kollege_of_Musical_Knowledge"
+},
+{
+"answer": "The Who, What, or Where Game",
+"value": 177,
+"source": "The_Who,_What,_or_Where_Game"
+},
+{
+"answer": "Bruce Forsyth's Hot Streak",
+"value": 344,
+"source": "Bruce_Forsyth's_Hot_Streak"
+},
+{
+"answer": "Caesars Challenge",
+"value": 292,
+"source": "Caesars_Challenge"
+},
+{
+"answer": "Cannonball",
+"value": 554,
+"source": "Cannonball_(TV_series)"
+},
+{
+"answer": "The Cross-Wits",
+"value": 257,
+"source": "The_Cross-Wits"
+},
+{
+"answer": "Moolah Beach",
+"value": 425,
+"source": "Moolah_Beach"
+},
+{
+"answer": "Red or Black?",
+"value": 667,
+"source": "Red_or_Black?"
+},
+{
+"answer": "Stop the Music",
+"value": 190,
+"source": "Stop_the_Music_(American_game_show)"
+},
+{
+"answer": "Pay Cards!",
+"value": 170,
+"source": "Pay_Cards!"
+},
+{
+"answer": "Fifty Fifty",
+"value": 716,
+"source": "Fifty_Fifty_(Pakistani_TV_series)"
+},
+{
+"answer": "The Big Payoff",
+"value": 186,
+"source": "The_Big_Payoff"
+},
+{
+"answer": "Inside the Box",
+"value": 78,
+"source": "Inside_the_Box"
+},
+{
+"answer": "Runaround",
+"value": 901,
+"source": "Runaround_(British_game_show)"
+},
+{
+"answer": "Interceptor",
+"value": 785,
+"source": "Interceptor_(game_show)"
+},
+{
+"answer": "Play Your Hunch",
+"value": 177,
+"source": "Play_Your_Hunch"
+},
+{
+"answer": "The Diamond Head Game",
+"value": 198,
+"source": "The_Diamond_Head_Game"
+},
+{
+"answer": "The Answer Run",
+"value": null,
+"source": null
+},
+{
+"answer": "The Challengers",
+"value": 218,
+"source": "The_Challengers_(game_show)"
+},
+{
+"answer": "Masters of the Maze",
+"value": 308,
+"source": "Masters_of_the_Maze"
+},
+{
+"answer": "Seven Keys",
+"value": 150,
+"source": "Seven_Keys_(game_show)"
+},
+{
+"answer": "Say When!!",
+"value": 155,
+"source": "Say_When!!"
+},
+{
+"answer": "The Void",
+"value": 385,
+"source": "The_Void"
+},
+{
+"answer": "Inquizition",
+"value": 214,
+"source": "Inquizition"
+},
+{
+"answer": "Missing Links",
+"value": 150,
+"source": "Missing_Links_(game_show)"
+},
+{
+"answer": "All-Star Blitz",
+"value": 183,
+"source": "All-Star_Blitz"
+},
+{
+"answer": "The Movie Game",
+"value": 167,
+"source": "The_Movie_Game_(British_TV_series)"
+},
+{
+"answer": "The Great Egg Race",
+"value": 751,
+"source": "The_Great_Egg_Race"
+},
+{
+"answer": "Make That Spare",
+"value": 71,
+"source": "Make_That_Spare"
+},
+{
+"answer": "Snap Judgment",
+"value": 137,
+"source": "Snap_Judgment_(game_show)"
+},
+{
+"answer": "Keep It Spotless",
+"value": 260,
+"source": "Keep_It_Spotless"
+},
+{
+"answer": "Shafted",
+"value": 543,
+"source": "Shafted"
+},
+{
+"answer": "1000 Heartbeats",
+"value": 443,
+"source": "1000_Heartbeats"
+},
+{
+"answer": "Mindreaders",
+"value": 179,
+"source": "Mindreaders"
+},
+{
+"answer": "Number Please",
+"value": 96,
+"source": "Number_Please_(game_show)"
+},
+{
+"answer": "Bargain Hunters",
+"value": 181,
+"source": "Bargain_Hunters"
+},
+{
+"answer": "Get the Message",
+"value": 101,
+"source": "Get_the_Message_(game_show)"
+},
+{
+"answer": "Sports Challenge",
+"value": 121,
+"source": "Sports_Challenge"
+},
+{
+"answer": "Touch the Truck",
+"value": 525,
+"source": "Touch_the_Truck"
+},
+{
+"answer": "The Boss",
+"value": 330,
+"source": "Big_Brother:_The_Boss"
+},
+{
+"answer": "5 Gold Rings",
+"value": 376,
+"source": "5_Gold_Rings"
+},
+{
+"answer": "Rhyme and Reason",
+"value": 105,
+"source": "Rhyme_and_Reason_(game_show)"
+},
+{
+"answer": "Brains & Brawn",
+"value": 193,
+"source": "Brains_&_Brawn"
+},
+{
+"answer": "The Noise",
+"value": 200,
+"source": "The_Noise_(game_show)"
+},
+{
+"answer": "Friends Like These",
+"value": 449,
+"source": "Friends_Like_These"
+},
+{
+"answer": "Cheggers Plays Pop",
+"value": 527,
+"source": "Cheggers_Plays_Pop"
+},
+{
+"answer": "Moneyball",
+"value": 255,
+"source": "Moneyball_(game_show)"
+},
+{
+"answer": "Winner Takes All",
+"value": 382,
+"source": "Winner_Takes_All_(game_show)"
+},
+{
+"answer": "Anything for Money",
+"value": 138,
+"source": "Anything_for_Money"
+},
+{
+"answer": "Incredible Games",
+"value": 426,
+"source": "Incredible_Games"
+},
+{
+"answer": "Quiz Kids Challenge",
+"value": 55,
+"source": "Quiz_Kids_Challenge"
+},
+{
+"answer": "Every Second Counts",
+"value": 330,
+"source": "Every_Second_Counts_(British_game_show)"
+},
+{
+"answer": "Ice Warriors",
+"value": 405,
+"source": "Ice_Warriors_(game_show)"
+},
+{
+"answer": "Rebound",
+"value": 296,
+"source": "Rebound_(game_show)"
+},
+{
+"answer": "The Vault",
+"value": 336,
+"source": "The_Vault_(game_show)"
+},
+{
+"answer": "Sitting on a Fortune",
+"value": 194,
+"source": "Sitting_on_a_Fortune"
+},
+{
+"answer": "Breakaway",
+"value": 210,
+"source": "Breakaway"
+},
+{
+"answer": "Turnabout",
+"value": 242,
+"source": "Turnabout_(TV_series)"
+},
+{
+"answer": "Ask the Family",
+"value": 359,
+"source": "Ask_the_Family"
+},
+{
+"answer": "Slime Time",
+"value": 81,
+"source": "Slime_Time"
+},
+{
+"answer": "Winning Combination",
+"value": 175,
+"source": "Winning_Combination"
+},
+{
+"answer": "Catchpoint",
+"value": 132,
+"source": "Catchpoint"
+},
+{
+"answer": "Britain's Brightest Family",
+"value": 161,
+"source": "Britain's_Brightest_Family"
+},
+{
+"answer": "Talking Telephone Numbers",
+"value": 220,
+"source": "Talking_Telephone_Numbers"
+},
+{
+"answer": "Punchlines",
+"value": 201,
+"source": "Punchlines"
+},
+{
+"answer": "Decimate",
+"value": 141,
+"source": "Decimate_(game_show)"
+},
+{
+"answer": "Perfection",
+"value": 146,
+"source": "Perfection_(game_show)"
+},
+{
+"answer": "Secret Fortune",
+"value": 150,
+"source": "Secret_Fortune"
+},
+{
+"answer": "Lucky Ladders",
+"value": 167,
+"source": "Lucky_Ladders"
+},
+{
+"answer": "Chase the Case",
+"value": 90,
+"source": "Chase_the_Case"
+},
+{
+"answer": "The Exit List",
+"value": 113,
+"source": "The_Exit_List"
+},
+{
+"answer": "Pressure Pad",
+"value": 103,
+"source": "Pressure_Pad"
+},
+{
+"answer": "Take on the Twisters",
+"value": 103,
+"source": "Take_On_the_Twisters"
+},
+{
+"answer": "Hive Minds",
+"value": 74,
+"source": "Hive_Minds"
+},
+{
+"answer": "Odd One Out",
+"value": 149,
+"source": "Odd_One_Out"
+},
+{
+"answer": "Top of the Form",
+"value": null,
+"source": null
+},
+{
+"answer": "Today's the Day",
+"value": 131,
+"source": "Today's_the_Day_(game_show)"
+},
+{
+"answer": "Raise the Roof",
+"value": 124,
+"source": "Raise_the_Roof_(game_show)"
+}
+]
+}

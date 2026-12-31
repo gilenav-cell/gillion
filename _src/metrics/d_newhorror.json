@@ -1,0 +1,2341 @@
+{
+"question": "Name a horror movie that came out in 2000 or later",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Hereditary",
+"value": 146636,
+"source": "Hereditary_(film)"
+},
+{
+"answer": "Get Out",
+"value": 111603,
+"source": "Get_Out"
+},
+{
+"answer": "It",
+"value": 106657,
+"source": "It_(2017_film)"
+},
+{
+"answer": "Midsommar",
+"value": 118980,
+"source": "Midsommar"
+},
+{
+"answer": "A Quiet Place",
+"value": 89307,
+"source": "A_Quiet_Place"
+},
+{
+"answer": "The Conjuring",
+"value": 85712,
+"source": "The_Conjuring"
+},
+{
+"answer": "Insidious",
+"value": 80740,
+"source": "Insidious_(film)"
+},
+{
+"answer": "Nope",
+"value": 87427,
+"source": "Nope_(film)"
+},
+{
+"answer": "The Witch",
+"value": 95171,
+"source": "The_Witch_(2015_film)"
+},
+{
+"answer": "28 Days Later",
+"value": 101341,
+"source": "28_Days_Later"
+},
+{
+"answer": "The Ring",
+"value": 59836,
+"source": "The_Ring_(2002_film)"
+},
+{
+"answer": "It Follows",
+"value": 73452,
+"source": "It_Follows"
+},
+{
+"answer": "Us",
+"value": 69680,
+"source": "Us_(2019_film)"
+},
+{
+"answer": "Saw",
+"value": 57883,
+"source": "Saw_(film)"
+},
+{
+"answer": "Sinister",
+"value": 66104,
+"source": "Sinister_(film)"
+},
+{
+"answer": "Smile",
+"value": 59509,
+"source": "Smile_(2022_film)"
+},
+{
+"answer": "I Am Legend",
+"value": 74974,
+"source": "I_Am_Legend_(film)"
+},
+{
+"answer": "Barbarian",
+"value": 128066,
+"source": "Barbarian_(2022_film)"
+},
+{
+"answer": "Paranormal Activity",
+"value": 50994,
+"source": "Paranormal_Activity"
+},
+{
+"answer": "Train to Busan",
+"value": 62462,
+"source": "Train_to_Busan"
+},
+{
+"answer": "X",
+"value": 109076,
+"source": "X_(2022_film)"
+},
+{
+"answer": "Longlegs",
+"value": 82994,
+"source": "Longlegs"
+},
+{
+"answer": "Evil Dead Rise",
+"value": 126911,
+"source": "Evil_Dead_Rise"
+},
+{
+"answer": "The Others",
+"value": 60126,
+"source": "The_Others_(2001_film)"
+},
+{
+"answer": "World War Z",
+"value": 55032,
+"source": "World_War_Z_(film)"
+},
+{
+"answer": "28 Weeks Later",
+"value": 51064,
+"source": "28_Weeks_Later"
+},
+{
+"answer": "Pearl",
+"value": 70904,
+"source": "Pearl_(2022_film)"
+},
+{
+"answer": "Talk to Me",
+"value": 63198,
+"source": "Talk_to_Me_(2022_film)"
+},
+{
+"answer": "Don't Breathe",
+"value": 59214,
+"source": "Don't_Breathe"
+},
+{
+"answer": "Jeepers Creepers",
+"value": 51559,
+"source": "Jeepers_Creepers_(2001_film)"
+},
+{
+"answer": "Sinners",
+"value": 243904,
+"source": "Sinners_(2025_film)"
+},
+{
+"answer": "Ready or Not",
+"value": 126732,
+"source": "Ready_or_Not_(2019_film)"
+},
+{
+"answer": "The Descent",
+"value": 48959,
+"source": "The_Descent"
+},
+{
+"answer": "The Babadook",
+"value": 38918,
+"source": "The_Babadook"
+},
+{
+"answer": "Weapons",
+"value": 229858,
+"source": "Weapons_(2025_film)"
+},
+{
+"answer": "The Menu",
+"value": 125807,
+"source": "The_Menu_(2022_film)"
+},
+{
+"answer": "The Nun",
+"value": 40584,
+"source": "The_Nun_(2018_film)"
+},
+{
+"answer": "Shaun of the Dead",
+"value": 42681,
+"source": "Shaun_of_the_Dead"
+},
+{
+"answer": "Jennifer's Body",
+"value": 89925,
+"source": "Jennifer's_Body"
+},
+{
+"answer": "Heretic",
+"value": 130296,
+"source": "Heretic_(film)"
+},
+{
+"answer": "Final Destination",
+"value": 37985,
+"source": "Final_Destination_(film)"
+},
+{
+"answer": "Dawn of the Dead",
+"value": 39275,
+"source": "Dawn_of_the_Dead_(2004_film)"
+},
+{
+"answer": "28 Years Later",
+"value": 135888,
+"source": "28_Years_Later"
+},
+{
+"answer": "The Substance",
+"value": 108798,
+"source": "The_Substance"
+},
+{
+"answer": "Annabelle",
+"value": 37294,
+"source": "Annabelle_(film)"
+},
+{
+"answer": "The Cabin in the Woods",
+"value": 47907,
+"source": "The_Cabin_in_the_Woods"
+},
+{
+"answer": "1408",
+"value": 64442,
+"source": "1408_(film)"
+},
+{
+"answer": "Signs",
+"value": 46520,
+"source": "Signs_(film)"
+},
+{
+"answer": "M3GAN",
+"value": 35588,
+"source": "M3GAN"
+},
+{
+"answer": "The Mist",
+"value": 62092,
+"source": "The_Mist_(film)"
+},
+{
+"answer": "The Village",
+"value": 45333,
+"source": "The_Village_(2004_film)"
+},
+{
+"answer": "Terrifier",
+"value": 50195,
+"source": "Terrifier"
+},
+{
+"answer": "The Invisible Man",
+"value": 46605,
+"source": "The_Invisible_Man_(2020_film)"
+},
+{
+"answer": "Scream VI",
+"value": 50379,
+"source": "Scream_VI"
+},
+{
+"answer": "Cloverfield",
+"value": 55180,
+"source": "Cloverfield"
+},
+{
+"answer": "Final Destination Bloodlines",
+"value": 79292,
+"source": "Final_Destination_Bloodlines"
+},
+{
+"answer": "Companion",
+"value": 85055,
+"source": "Companion_(film)"
+},
+{
+"answer": "Drag Me to Hell",
+"value": 37960,
+"source": "Drag_Me_to_Hell"
+},
+{
+"answer": "Abigail",
+"value": 70001,
+"source": "Abigail_(2024_film)"
+},
+{
+"answer": "Hostel",
+"value": 35827,
+"source": "Hostel_(2005_film)"
+},
+{
+"answer": "Five Nights at Freddy's",
+"value": 77556,
+"source": "Five_Nights_at_Freddy's_(film)"
+},
+{
+"answer": "Terrifier 3",
+"value": 41651,
+"source": "Terrifier_3"
+},
+{
+"answer": "Bring Her Back",
+"value": 69499,
+"source": "Bring_Her_Back"
+},
+{
+"answer": "Together",
+"value": 59441,
+"source": "Together_(2025_film)"
+},
+{
+"answer": "Zombieland",
+"value": 30350,
+"source": "Zombieland"
+},
+{
+"answer": "The Monkey",
+"value": 57890,
+"source": "The_Monkey_(film)"
+},
+{
+"answer": "The Lighthouse",
+"value": 107631,
+"source": "The_Lighthouse_(2019_film)"
+},
+{
+"answer": "Thanksgiving",
+"value": 59818,
+"source": "Thanksgiving_(2023_film)"
+},
+{
+"answer": "Mama",
+"value": 38040,
+"source": "Mama_(2013_film)"
+},
+{
+"answer": "Old",
+"value": 73337,
+"source": "Old_(film)"
+},
+{
+"answer": "Split",
+"value": 71472,
+"source": "Split_(2016_American_film)"
+},
+{
+"answer": "The Black Phone",
+"value": 45528,
+"source": "The_Black_Phone"
+},
+{
+"answer": "Crimson Peak",
+"value": 37805,
+"source": "Crimson_Peak"
+},
+{
+"answer": "The Hills Have Eyes",
+"value": 27891,
+"source": "The_Hills_Have_Eyes_(2006_film)"
+},
+{
+"answer": "Doctor Sleep",
+"value": 53751,
+"source": "Doctor_Sleep_(2019_film)"
+},
+{
+"answer": "The Strangers",
+"value": 28462,
+"source": "The_Strangers_(2008_film)"
+},
+{
+"answer": "The Visit",
+"value": 61553,
+"source": "The_Visit_(2015_American_film)"
+},
+{
+"answer": "Alien: Romulus",
+"value": 101526,
+"source": "Alien:_Romulus"
+},
+{
+"answer": "It Chapter Two",
+"value": 50818,
+"source": "It_Chapter_Two"
+},
+{
+"answer": "Orphan",
+"value": 33343,
+"source": "Orphan_(2009_film)"
+},
+{
+"answer": "Late Night with the Devil",
+"value": 41483,
+"source": "Late_Night_with_the_Devil"
+},
+{
+"answer": "The Ritual",
+"value": 51898,
+"source": "The_Ritual_(2017_film)"
+},
+{
+"answer": "Freddy vs. Jason",
+"value": 26433,
+"source": "Freddy_vs._Jason"
+},
+{
+"answer": "Terrifier 2",
+"value": 29791,
+"source": "Terrifier_2"
+},
+{
+"answer": "Speak No Evil",
+"value": 74358,
+"source": "Speak_No_Evil_(2024_film)"
+},
+{
+"answer": "Bird Box",
+"value": 49726,
+"source": "Bird_Box_(film)"
+},
+{
+"answer": "Scream 4",
+"value": 29740,
+"source": "Scream_4"
+},
+{
+"answer": "Resident Evil",
+"value": 280606,
+"source": "Resident_Evil_(2026_film)"
+},
+{
+"answer": "The Conjuring: Last Rites",
+"value": 82207,
+"source": "The_Conjuring:_Last_Rites"
+},
+{
+"answer": "Smile 2",
+"value": 71415,
+"source": "Smile_2"
+},
+{
+"answer": "MaXXXine",
+"value": 68235,
+"source": "MaXXXine"
+},
+{
+"answer": "Knock at the Cabin",
+"value": 52147,
+"source": "Knock_at_the_Cabin"
+},
+{
+"answer": "The Purge",
+"value": 25156,
+"source": "The_Purge_(2013_film)"
+},
+{
+"answer": "Fresh",
+"value": 33831,
+"source": "Fresh_(2022_film)"
+},
+{
+"answer": "Saw X",
+"value": 37601,
+"source": "Saw_X"
+},
+{
+"answer": "Lights Out",
+"value": 24582,
+"source": "Lights_Out_(2016_film)"
+},
+{
+"answer": "Happy Death Day",
+"value": 25248,
+"source": "Happy_Death_Day"
+},
+{
+"answer": "The Empty Man",
+"value": 44181,
+"source": "The_Empty_Man_(film)"
+},
+{
+"answer": "The Conjuring 2",
+"value": 35384,
+"source": "The_Conjuring_2"
+},
+{
+"answer": "Malignant",
+"value": 28272,
+"source": "Malignant_(2021_film)"
+},
+{
+"answer": "Skinamarink",
+"value": 43069,
+"source": "Skinamarink"
+},
+{
+"answer": "The Autopsy of Jane Doe",
+"value": 35517,
+"source": "The_Autopsy_of_Jane_Doe"
+},
+{
+"answer": "Creep",
+"value": 35729,
+"source": "Creep_(2014_film)"
+},
+{
+"answer": "Truth or Dare",
+"value": 23401,
+"source": "Truth_or_Dare_(2018_film)"
+},
+{
+"answer": "The Nun II",
+"value": 30198,
+"source": "The_Nun_II"
+},
+{
+"answer": "Bodies Bodies Bodies",
+"value": 25690,
+"source": "Bodies_Bodies_Bodies"
+},
+{
+"answer": "Gerald's Game",
+"value": 32853,
+"source": "Gerald's_Game_(film)"
+},
+{
+"answer": "Oculus",
+"value": 32651,
+"source": "Oculus_(film)"
+},
+{
+"answer": "REC",
+"value": 23553,
+"source": "Rec_(film)"
+},
+{
+"answer": "As Above, So Below",
+"value": 33858,
+"source": "As_Above,_So_Below_(film)"
+},
+{
+"answer": "Oddity",
+"value": 37657,
+"source": "Oddity_(film)"
+},
+{
+"answer": "Beau Is Afraid",
+"value": 37236,
+"source": "Beau_Is_Afraid"
+},
+{
+"answer": "You're Next",
+"value": 19164,
+"source": "You're_Next"
+},
+{
+"answer": "Halloween Ends",
+"value": 27544,
+"source": "Halloween_Ends"
+},
+{
+"answer": "Ghost Ship",
+"value": 38689,
+"source": "Ghost_Ship_(2002_film)"
+},
+{
+"answer": "Black Phone 2",
+"value": 37596,
+"source": "Black_Phone_2"
+},
+{
+"answer": "Silent Hill",
+"value": 46281,
+"source": "Silent_Hill_(film)"
+},
+{
+"answer": "The Curse of La Llorona",
+"value": 26500,
+"source": "The_Curse_of_La_Llorona"
+},
+{
+"answer": "The Grudge",
+"value": 14564,
+"source": "The_Grudge_(2019_film)"
+},
+{
+"answer": "Martyrs",
+"value": 49422,
+"source": "Martyrs_(2008_film)"
+},
+{
+"answer": "When Evil Lurks",
+"value": 32425,
+"source": "When_Evil_Lurks"
+},
+{
+"answer": "Wolf Man",
+"value": 33824,
+"source": "Wolf_Man_(2025_film)"
+},
+{
+"answer": "Let the Right One In",
+"value": 19257,
+"source": "Let_the_Right_One_In_(film)"
+},
+{
+"answer": "Eden Lake",
+"value": 56660,
+"source": "Eden_Lake"
+},
+{
+"answer": "Hush",
+"value": 23419,
+"source": "Hush_(2016_feature_film)"
+},
+{
+"answer": "Annabelle: Creation",
+"value": 22803,
+"source": "Annabelle:_Creation"
+},
+{
+"answer": "Insidious: The Red Door",
+"value": 39918,
+"source": "Insidious:_The_Red_Door"
+},
+{
+"answer": "Piranha 3D",
+"value": 18865,
+"source": "Piranha_3D"
+},
+{
+"answer": "Nosferatu",
+"value": 131506,
+"source": "Nosferatu_(2024_film)"
+},
+{
+"answer": "The Babysitter",
+"value": 23234,
+"source": "The_Babysitter_(2017_film)"
+},
+{
+"answer": "The Boy",
+"value": 15360,
+"source": "The_Boy_(2016_film)"
+},
+{
+"answer": "Insidious: Chapter 2",
+"value": 36917,
+"source": "Insidious:_Chapter_2"
+},
+{
+"answer": "Men",
+"value": 24810,
+"source": "Men_(2022_film)"
+},
+{
+"answer": "Halloween Kills",
+"value": 19713,
+"source": "Halloween_Kills"
+},
+{
+"answer": "House of Wax",
+"value": 26853,
+"source": "House_of_Wax_(2005_film)"
+},
+{
+"answer": "Ouija",
+"value": 14216,
+"source": "Ouija_(2014_film)"
+},
+{
+"answer": "Wolf Creek",
+"value": 32285,
+"source": "Wolf_Creek_(film)"
+},
+{
+"answer": "Slither",
+"value": 29344,
+"source": "Slither_(2006_film)"
+},
+{
+"answer": "Infinity Pool",
+"value": 22785,
+"source": "Infinity_Pool_(film)"
+},
+{
+"answer": "Army of the Dead",
+"value": 34679,
+"source": "Army_of_the_Dead"
+},
+{
+"answer": "Evil Dead (2013)",
+"value": 70651,
+"source": "Evil_Dead_(2013_film)"
+},
+{
+"answer": "The Long Walk",
+"value": 226502,
+"source": "The_Long_Walk_(2025_film)"
+},
+{
+"answer": "Good Boy",
+"value": 127877,
+"source": "Good_Boy_(2025_Komasa_film)"
+},
+{
+"answer": "Thirteen Ghosts",
+"value": 23837,
+"source": "Thirteen_Ghosts"
+},
+{
+"answer": "A Quiet Place: Day One",
+"value": 63580,
+"source": "A_Quiet_Place:_Day_One"
+},
+{
+"answer": "A Quiet Place Part II",
+"value": 63214,
+"source": "A_Quiet_Place_Part_II"
+},
+{
+"answer": "Crawl",
+"value": 14189,
+"source": "Crawl_(2019_film)"
+},
+{
+"answer": "Splice",
+"value": 40886,
+"source": "Splice_(film)"
+},
+{
+"answer": "Blink Twice",
+"value": 57464,
+"source": "Blink_Twice"
+},
+{
+"answer": "Cuckoo",
+"value": 20936,
+"source": "Cuckoo_(2024_film)"
+},
+{
+"answer": "I Know What You Did Last Summer (2025)",
+"value": 56536,
+"source": "I_Know_What_You_Did_Last_Summer_(2025_film)"
+},
+{
+"answer": "Wrong Turn",
+"value": 25535,
+"source": "Wrong_Turn_(2003_film)"
+},
+{
+"answer": "Until Dawn",
+"value": 72488,
+"source": "Until_Dawn_(film)"
+},
+{
+"answer": "The Killing of a Sacred Deer",
+"value": 53905,
+"source": "The_Killing_of_a_Sacred_Deer"
+},
+{
+"answer": "Presence",
+"value": 21384,
+"source": "Presence_(2024_film)"
+},
+{
+"answer": "Under the Skin",
+"value": 52925,
+"source": "Under_the_Skin_(2013_film)"
+},
+{
+"answer": "The Orphanage",
+"value": 12728,
+"source": "The_Orphanage_(2007_film)"
+},
+{
+"answer": "The Wailing",
+"value": 47461,
+"source": "The_Wailing_(2016_film)"
+},
+{
+"answer": "47 Meters Down",
+"value": 12436,
+"source": "47_Meters_Down"
+},
+{
+"answer": "10 Cloverfield Lane",
+"value": 48913,
+"source": "10_Cloverfield_Lane"
+},
+{
+"answer": "Host",
+"value": 18378,
+"source": "Host_(film)"
+},
+{
+"answer": "Scream (2022)",
+"value": 48586,
+"source": "Scream_(2022_film)"
+},
+{
+"answer": "Scream 5",
+"value": 48586,
+"source": "Scream_(2022_film)"
+},
+{
+"answer": "The Happening",
+"value": 48513,
+"source": "The_Happening_(2008_film)"
+},
+{
+"answer": "The Shallows",
+"value": 11850,
+"source": "The_Shallows_(film)"
+},
+{
+"answer": "Mother!",
+"value": 46711,
+"source": "Mother!"
+},
+{
+"answer": "The Watchers",
+"value": 49862,
+"source": "The_Watchers_(film)"
+},
+{
+"answer": "The Skeleton Key",
+"value": 31486,
+"source": "The_Skeleton_Key"
+},
+{
+"answer": "Lake Mungo",
+"value": 27971,
+"source": "Lake_Mungo_(film)"
+},
+{
+"answer": "Sinister 2",
+"value": 24244,
+"source": "Sinister_2"
+},
+{
+"answer": "Cocaine Bear",
+"value": 40663,
+"source": "Cocaine_Bear"
+},
+{
+"answer": "Him",
+"value": 56064,
+"source": "Him_(2025_film)"
+},
+{
+"answer": "The Cloverfield Paradox",
+"value": 40281,
+"source": "The_Cloverfield_Paradox"
+},
+{
+"answer": "The Exorcism of Emily Rose",
+"value": 20082,
+"source": "The_Exorcism_of_Emily_Rose"
+},
+{
+"answer": "Insidious: The Last Key",
+"value": 37903,
+"source": "Insidious:_The_Last_Key"
+},
+{
+"answer": "Trick 'r Treat",
+"value": 20169,
+"source": "Trick_'r_Treat"
+},
+{
+"answer": "Mandy",
+"value": 20461,
+"source": "Mandy_(2018_film)"
+},
+{
+"answer": "No One Will Save You",
+"value": 37238,
+"source": "No_One_Will_Save_You"
+},
+{
+"answer": "The Possession",
+"value": 8304,
+"source": "The_Possession"
+},
+{
+"answer": "Funny Games",
+"value": 36214,
+"source": "Funny_Games_(2007_film)"
+},
+{
+"answer": "Unfriended",
+"value": 13501,
+"source": "Unfriended"
+},
+{
+"answer": "The Endless",
+"value": 36160,
+"source": "The_Endless_(film)"
+},
+{
+"answer": "Scary Stories to Tell in the Dark",
+"value": 22817,
+"source": "Scary_Stories_to_Tell_in_the_Dark_(film)"
+},
+{
+"answer": "Identity",
+"value": 26420,
+"source": "Identity_(2003_film)"
+},
+{
+"answer": "The Poughkeepsie Tapes",
+"value": 35843,
+"source": "The_Poughkeepsie_Tapes"
+},
+{
+"answer": "Cobweb",
+"value": 35616,
+"source": "Cobweb_(2023_American_film)"
+},
+{
+"answer": "Saint Maud",
+"value": 13885,
+"source": "Saint_Maud"
+},
+{
+"answer": "Spiral",
+"value": 20545,
+"source": "Spiral_(2021_film)"
+},
+{
+"answer": "Death of a Unicorn",
+"value": 33907,
+"source": "Death_of_a_Unicorn"
+},
+{
+"answer": "Jigsaw",
+"value": 20209,
+"source": "Jigsaw_(2017_film)"
+},
+{
+"answer": "Dangerous Animals",
+"value": 33892,
+"source": "Dangerous_Animals"
+},
+{
+"answer": "Suspiria",
+"value": 32982,
+"source": "Suspiria_(2018_film)"
+},
+{
+"answer": "Antlers",
+"value": 14078,
+"source": "Antlers_(2021_film)"
+},
+{
+"answer": "What Lies Beneath",
+"value": 33525,
+"source": "What_Lies_Beneath"
+},
+{
+"answer": "Immaculate",
+"value": 33883,
+"source": "Immaculate_(2024_film)"
+},
+{
+"answer": "Resident Evil: Apocalypse",
+"value": 33146,
+"source": "Resident_Evil:_Apocalypse"
+},
+{
+"answer": "Keeper",
+"value": 41523,
+"source": "Keeper_(2025_film)"
+},
+{
+"answer": "Warm Bodies",
+"value": 21222,
+"source": "Warm_Bodies_(film)"
+},
+{
+"answer": "The Platform",
+"value": 32022,
+"source": "The_Platform_(film)"
+},
+{
+"answer": "Gothika",
+"value": 24659,
+"source": "Gothika"
+},
+{
+"answer": "Don't Breathe 2",
+"value": 32558,
+"source": "Don't_Breathe_2"
+},
+{
+"answer": "Saw II",
+"value": 19083,
+"source": "Saw_II"
+},
+{
+"answer": "Green Room",
+"value": 32165,
+"source": "Green_Room_(film)"
+},
+{
+"answer": "Joy Ride",
+"value": 23451,
+"source": "Joy_Ride_(2023_film)"
+},
+{
+"answer": "The Amityville Horror",
+"value": 15065,
+"source": "The_Amityville_Horror_(2005_film)"
+},
+{
+"answer": "Halloween (2018)",
+"value": 31565,
+"source": "Halloween_(2018_film)"
+},
+{
+"answer": "Tucker & Dale vs. Evil",
+"value": 17633,
+"source": "Tucker_&_Dale_vs._Evil"
+},
+{
+"answer": "V/H/S",
+"value": 21839,
+"source": "V/H/S"
+},
+{
+"answer": "Color Out of Space",
+"value": 17910,
+"source": "Color_Out_of_Space_(film)"
+},
+{
+"answer": "I Saw the Devil",
+"value": 28887,
+"source": "I_Saw_the_Devil"
+},
+{
+"answer": "The Invitation",
+"value": 30739,
+"source": "The_Invitation_(2015_film)"
+},
+{
+"answer": "Incantation",
+"value": 31355,
+"source": "Incantation_(film)"
+},
+{
+"answer": "The Meg",
+"value": 30393,
+"source": "The_Meg"
+},
+{
+"answer": "Totally Killer",
+"value": 29860,
+"source": "Totally_Killer"
+},
+{
+"answer": "The Ugly Stepsister",
+"value": 29549,
+"source": "The_Ugly_Stepsister"
+},
+{
+"answer": "The Strangers: Chapter 1",
+"value": 29389,
+"source": "The_Strangers:_Chapter_1"
+},
+{
+"answer": "Before I Wake",
+"value": 11074,
+"source": "Before_I_Wake_(2016_film)"
+},
+{
+"answer": "The Dead Don't Die",
+"value": 19402,
+"source": "The_Dead_Don't_Die_(2019_film)"
+},
+{
+"answer": "Cabin Fever",
+"value": 16911,
+"source": "Cabin_Fever_(2002_film)"
+},
+{
+"answer": "The Taking of Deborah Logan",
+"value": 20525,
+"source": "The_Taking_of_Deborah_Logan"
+},
+{
+"answer": "Candyman (2021)",
+"value": 28917,
+"source": "Candyman_(2021_film)"
+},
+{
+"answer": "Annabelle Comes Home",
+"value": 18804,
+"source": "Annabelle_Comes_Home"
+},
+{
+"answer": "Insidious: Chapter 3",
+"value": 28824,
+"source": "Insidious:_Chapter_3"
+},
+{
+"answer": "Arcadian",
+"value": 30524,
+"source": "Arcadian_(film)"
+},
+{
+"answer": "Zombieland: Double Tap",
+"value": 28379,
+"source": "Zombieland:_Double_Tap"
+},
+{
+"answer": "The Conjuring: The Devil Made Me Do It",
+"value": 28316,
+"source": "The_Conjuring:_The_Devil_Made_Me_Do_It"
+},
+{
+"answer": "His House",
+"value": 11681,
+"source": "His_House"
+},
+{
+"answer": "The Thing (2011)",
+"value": 27766,
+"source": "The_Thing_(2011_film)"
+},
+{
+"answer": "The Texas Chainsaw Massacre (2003)",
+"value": 27660,
+"source": "The_Texas_Chainsaw_Massacre_(2003_film)"
+},
+{
+"answer": "Shutter",
+"value": 22393,
+"source": "Shutter_(2008_film)"
+},
+{
+"answer": "Pulse",
+"value": 22718,
+"source": "Pulse_(2001_film)"
+},
+{
+"answer": "The Exorcist: Believer",
+"value": 27505,
+"source": "The_Exorcist:_Believer"
+},
+{
+"answer": "Saw III",
+"value": 15791,
+"source": "Saw_III"
+},
+{
+"answer": "Resident Evil: Extinction",
+"value": 27109,
+"source": "Resident_Evil:_Extinction"
+},
+{
+"answer": "In a Violent Nature",
+"value": 12011,
+"source": "In_a_Violent_Nature"
+},
+{
+"answer": "Blair Witch",
+"value": 19306,
+"source": "Blair_Witch_(film)"
+},
+{
+"answer": "Resident Evil: Afterlife",
+"value": 26181,
+"source": "Resident_Evil:_Afterlife"
+},
+{
+"answer": "M3GAN 2.0",
+"value": 31564,
+"source": "M3GAN_2.0"
+},
+{
+"answer": "Overlord",
+"value": 18238,
+"source": "Overlord_(2018_film)"
+},
+{
+"answer": "30 Days of Night",
+"value": 22432,
+"source": "30_Days_of_Night_(film)"
+},
+{
+"answer": "House of 1000 Corpses",
+"value": 25317,
+"source": "House_of_1000_Corpses"
+},
+{
+"answer": "Queen of the Damned",
+"value": 25301,
+"source": "Queen_of_the_Damned"
+},
+{
+"answer": "The First Purge",
+"value": 15363,
+"source": "The_First_Purge"
+},
+{
+"answer": "Devil",
+"value": 13113,
+"source": "Devil_(2010_film)"
+},
+{
+"answer": "Carrie (2013)",
+"value": 25101,
+"source": "Carrie_(2013_film)"
+},
+{
+"answer": "Final Destination 2",
+"value": 24935,
+"source": "Final_Destination_2"
+},
+{
+"answer": "Halloween (2007)",
+"value": 24824,
+"source": "Halloween_(2007_film)"
+},
+{
+"answer": "Scream 3",
+"value": 24712,
+"source": "Scream_3"
+},
+{
+"answer": "Paranormal Activity 2",
+"value": 15343,
+"source": "Paranormal_Activity_2"
+},
+{
+"answer": "The Woman in Black",
+"value": 24712,
+"source": "The_Woman_in_Black_(2012_film)"
+},
+{
+"answer": "Titane",
+"value": 22163,
+"source": "Titane"
+},
+{
+"answer": "Don't Move",
+"value": 27302,
+"source": "Don't_Move_(2024_film)"
+},
+{
+"answer": "Final Destination 5",
+"value": 24444,
+"source": "Final_Destination_5"
+},
+{
+"answer": "The Ruins",
+"value": 18424,
+"source": "The_Ruins_(film)"
+},
+{
+"answer": "The Pope's Exorcist",
+"value": 24202,
+"source": "The_Pope's_Exorcist"
+},
+{
+"answer": "The Neon Demon",
+"value": 24128,
+"source": "The_Neon_Demon"
+},
+{
+"answer": "The Last House on the Left",
+"value": 23551,
+"source": "The_Last_House_on_the_Left_(2009_film)"
+},
+{
+"answer": "The Woman in the Yard",
+"value": 27408,
+"source": "The_Woman_in_the_Yard"
+},
+{
+"answer": "The Deliverance",
+"value": 25300,
+"source": "The_Deliverance_(film)"
+},
+{
+"answer": "The Purge: Election Year",
+"value": 14384,
+"source": "The_Purge:_Election_Year"
+},
+{
+"answer": "Salem's Lot",
+"value": 24954,
+"source": "'Salem's_Lot_(film)"
+},
+{
+"answer": "Greta",
+"value": 23388,
+"source": "Greta_(2018_film)"
+},
+{
+"answer": "Heart Eyes",
+"value": 26108,
+"source": "Heart_Eyes"
+},
+{
+"answer": "Ma",
+"value": 22971,
+"source": "Ma_(2019_film)"
+},
+{
+"answer": "The Purge: Anarchy",
+"value": 14182,
+"source": "The_Purge:_Anarchy"
+},
+{
+"answer": "Final Destination 3",
+"value": 22921,
+"source": "Final_Destination_3"
+},
+{
+"answer": "Frailty",
+"value": 22833,
+"source": "Frailty_(2001_film)"
+},
+{
+"answer": "The Night House",
+"value": 20759,
+"source": "The_Night_House_(2020_film)"
+},
+{
+"answer": "Friday the 13th (2009)",
+"value": 22784,
+"source": "Friday_the_13th_(2009_film)"
+},
+{
+"answer": "The Rite",
+"value": 11714,
+"source": "The_Rite_(2011_film)"
+},
+{
+"answer": "Deliver Us from Evil",
+"value": 11733,
+"source": "Deliver_Us_from_Evil_(2014_film)"
+},
+{
+"answer": "Climax",
+"value": 21312,
+"source": "Climax_(2018_film)"
+},
+{
+"answer": "Vacancy",
+"value": 16070,
+"source": "Vacancy_(film)"
+},
+{
+"answer": "The Wolfman",
+"value": 19240,
+"source": "The_Wolfman_(film)"
+},
+{
+"answer": "Strange Darling",
+"value": 22059,
+"source": "Strange_Darling"
+},
+{
+"answer": "Terrified",
+"value": 21643,
+"source": "Terrified_(film)"
+},
+{
+"answer": "The Last Voyage of the Demeter",
+"value": 22008,
+"source": "The_Last_Voyage_of_the_Demeter"
+},
+{
+"answer": "When a Stranger Calls",
+"value": 10144,
+"source": "When_a_Stranger_Calls_(2006_film)"
+},
+{
+"answer": "The Wicker Man",
+"value": 21744,
+"source": "The_Wicker_Man_(2006_film)"
+},
+{
+"answer": "Relic",
+"value": 7194,
+"source": "Relic_(2020_film)"
+},
+{
+"answer": "The Crazies",
+"value": 14083,
+"source": "The_Crazies_(2010_film)"
+},
+{
+"answer": "Let Me In",
+"value": 18891,
+"source": "Let_Me_In_(film)"
+},
+{
+"answer": "Jeepers Creepers 2",
+"value": 21107,
+"source": "Jeepers_Creepers_2"
+},
+{
+"answer": "The First Omen",
+"value": 21482,
+"source": "The_First_Omen"
+},
+{
+"answer": "The Haunting in Connecticut",
+"value": 10243,
+"source": "The_Haunting_in_Connecticut"
+},
+{
+"answer": "The Devil's Rejects",
+"value": 20906,
+"source": "The_Devil's_Rejects"
+},
+{
+"answer": "Daybreakers",
+"value": 17796,
+"source": "Daybreakers"
+},
+{
+"answer": "Crimes of the Future",
+"value": 20766,
+"source": "Crimes_of_the_Future_(2022_film)"
+},
+{
+"answer": "Spiral: From the Book of Saw",
+"value": 20545,
+"source": "Spiral_(2021_film)"
+},
+{
+"answer": "My Bloody Valentine 3D",
+"value": 9362,
+"source": "My_Bloody_Valentine_3D"
+},
+{
+"answer": "Prom Night",
+"value": 9094,
+"source": "Prom_Night_(2008_film)"
+},
+{
+"answer": "Dark Water",
+"value": 15098,
+"source": "Dark_Water_(2005_film)"
+},
+{
+"answer": "Snakes on a Plane",
+"value": 20121,
+"source": "Snakes_on_a_Plane"
+},
+{
+"answer": "A Tale of Two Sisters",
+"value": 18987,
+"source": "A_Tale_of_Two_Sisters"
+},
+{
+"answer": "May",
+"value": 19788,
+"source": "May_(film)"
+},
+{
+"answer": "The Boogeyman",
+"value": 19752,
+"source": "The_Boogeyman_(2023_film)"
+},
+{
+"answer": "Lisa Frankenstein",
+"value": 19559,
+"source": "Lisa_Frankenstein"
+},
+{
+"answer": "Lady in the Water",
+"value": 19412,
+"source": "Lady_in_the_Water"
+},
+{
+"answer": "Paranormal Activity 3",
+"value": 12061,
+"source": "Paranormal_Activity_3"
+},
+{
+"answer": "Quarantine",
+"value": 12691,
+"source": "Quarantine_(2008_film)"
+},
+{
+"answer": "Hell House LLC",
+"value": 19218,
+"source": "Hell_House_LLC"
+},
+{
+"answer": "White Noise",
+"value": 14313,
+"source": "White_Noise_(2022_film)"
+},
+{
+"answer": "Hostel: Part II",
+"value": 19198,
+"source": "Hostel:_Part_II"
+},
+{
+"answer": "Pet Sematary (2019)",
+"value": 18954,
+"source": "Pet_Sematary_(2019_film)"
+},
+{
+"answer": "Azrael",
+"value": 19745,
+"source": "Azrael_(film)"
+},
+{
+"answer": "Jeepers Creepers 3",
+"value": 18927,
+"source": "Jeepers_Creepers_3"
+},
+{
+"answer": "The Bay",
+"value": 12316,
+"source": "The_Bay_(film)"
+},
+{
+"answer": "The Unborn",
+"value": 7676,
+"source": "The_Unborn_(2009_film)"
+},
+{
+"answer": "High Tension",
+"value": 9744,
+"source": "High_Tension"
+},
+{
+"answer": "It Comes at Night",
+"value": 18827,
+"source": "It_Comes_at_Night"
+},
+{
+"answer": "Dreamcatcher",
+"value": 18282,
+"source": "Dreamcatcher_(2003_film)"
+},
+{
+"answer": "Krampus",
+"value": 8709,
+"source": "Krampus_(film)"
+},
+{
+"answer": "Sorority Row",
+"value": 6953,
+"source": "Sorority_Row"
+},
+{
+"answer": "Apostle",
+"value": 17616,
+"source": "Apostle_(film)"
+},
+{
+"answer": "Case 39",
+"value": 13836,
+"source": "Case_39"
+},
+{
+"answer": "Open Water",
+"value": 17199,
+"source": "Open_Water_(film)"
+},
+{
+"answer": "Never Let Go",
+"value": 18961,
+"source": "Never_Let_Go_(2024_film)"
+},
+{
+"answer": "The Dark and the Wicked",
+"value": 15308,
+"source": "The_Dark_and_the_Wicked"
+},
+{
+"answer": "Renfield",
+"value": 17116,
+"source": "Renfield_(film)"
+},
+{
+"answer": "Saw 3D",
+"value": 17006,
+"source": "Saw_3D"
+},
+{
+"answer": "A Nightmare on Elm Street (2010)",
+"value": 16937,
+"source": "A_Nightmare_on_Elm_Street_(2010_film)"
+},
+{
+"answer": "The Medium",
+"value": 16964,
+"source": "The_Medium_(2021_film)"
+},
+{
+"answer": "The Ring Two",
+"value": 16852,
+"source": "The_Ring_Two"
+},
+{
+"answer": "The Uninvited",
+"value": 13306,
+"source": "The_Uninvited_(2009_film)"
+},
+{
+"answer": "Flatliners",
+"value": 16849,
+"source": "Flatliners_(2017_film)"
+},
+{
+"answer": "Jason X",
+"value": 16350,
+"source": "Jason_X"
+},
+{
+"answer": "Freaky",
+"value": 15940,
+"source": "Freaky_(film)"
+},
+{
+"answer": "The Devil Inside",
+"value": 6280,
+"source": "The_Devil_Inside_(film)"
+},
+{
+"answer": "Book of Shadows: Blair Witch 2",
+"value": 11601,
+"source": "Book_of_Shadows:_Blair_Witch_2"
+},
+{
+"answer": "Ginger Snaps",
+"value": 15679,
+"source": "Ginger_Snaps_(film)"
+},
+{
+"answer": "Land of the Dead",
+"value": 15438,
+"source": "Land_of_the_Dead"
+},
+{
+"answer": "Ju-On: The Grudge",
+"value": 14655,
+"source": "Ju-On:_The_Grudge"
+},
+{
+"answer": "The Last Exorcism",
+"value": 5521,
+"source": "The_Last_Exorcism"
+},
+{
+"answer": "Bird Box Barcelona",
+"value": 15338,
+"source": "Bird_Box_Barcelona"
+},
+{
+"answer": "Curse of Chucky",
+"value": 15304,
+"source": "Curse_of_Chucky"
+},
+{
+"answer": "Planet Terror",
+"value": 15143,
+"source": "Planet_Terror"
+},
+{
+"answer": "Raw",
+"value": 13367,
+"source": "Raw_(film)"
+},
+{
+"answer": "Fright Night",
+"value": 12977,
+"source": "Fright_Night_(2011_film)"
+},
+{
+"answer": "Carriers",
+"value": 9718,
+"source": "Carriers_(film)"
+},
+{
+"answer": "The Collector",
+"value": 10963,
+"source": "The_Collector_(2009_film)"
+},
+{
+"answer": "Texas Chainsaw 3D",
+"value": 15027,
+"source": "Texas_Chainsaw_3D"
+},
+{
+"answer": "Seed of Chucky",
+"value": 14987,
+"source": "Seed_of_Chucky"
+},
+{
+"answer": "Clown in a Cornfield",
+"value": 18309,
+"source": "Clown_in_a_Cornfield_(film)"
+},
+{
+"answer": "The Final Girls",
+"value": 14974,
+"source": "The_Final_Girls"
+},
+{
+"answer": "Grave Encounters",
+"value": 9678,
+"source": "Grave_Encounters"
+},
+{
+"answer": "3 from Hell",
+"value": 14607,
+"source": "3_from_Hell"
+},
+{
+"answer": "Cult of Chucky",
+"value": 14479,
+"source": "Cult_of_Chucky"
+},
+{
+"answer": "Night Swim",
+"value": 14966,
+"source": "Night_Swim"
+},
+{
+"answer": "Y2K",
+"value": 15652,
+"source": "Y2K_(2024_film)"
+},
+{
+"answer": "Creep 2",
+"value": 13983,
+"source": "Creep_2"
+},
+{
+"answer": "The Messengers",
+"value": 11060,
+"source": "The_Messengers_(film)"
+},
+{
+"answer": "Rob Zombie's Halloween II",
+"value": 13829,
+"source": "Halloween_II_(2009_film)"
+},
+{
+"answer": "The Silence",
+"value": 13808,
+"source": "The_Silence_(2019_film)"
+},
+{
+"answer": "The Lazarus Effect",
+"value": 13613,
+"source": "The_Lazarus_Effect_(2015_film)"
+},
+{
+"answer": "Veronica",
+"value": 13287,
+"source": "Verónica_(2017_Spanish_film)"
+},
+{
+"answer": "Saw VI",
+"value": 13482,
+"source": "Saw_VI"
+},
+{
+"answer": "Happy Death Day 2U",
+"value": 13405,
+"source": "Happy_Death_Day_2U"
+},
+{
+"answer": "Come Play",
+"value": 13245,
+"source": "Come_Play"
+},
+{
+"answer": "The Loved Ones",
+"value": 8504,
+"source": "The_Loved_Ones_(film)"
+},
+{
+"answer": "Dracula 2000",
+"value": 13082,
+"source": "Dracula_2000"
+},
+{
+"answer": "Rings",
+"value": 13026,
+"source": "Rings_(2017_film)"
+},
+{
+"answer": "Goodnight Mommy",
+"value": 12408,
+"source": "Goodnight_Mommy_(2022_film)"
+},
+{
+"answer": "Saw IV",
+"value": 12945,
+"source": "Saw_IV"
+},
+{
+"answer": "Paranormal Activity 4",
+"value": 12869,
+"source": "Paranormal_Activity_4"
+},
+{
+"answer": "Mirrors",
+"value": 10028,
+"source": "Mirrors_(2008_film)"
+},
+{
+"answer": "Leatherface",
+"value": 12764,
+"source": "Leatherface_(2017_film)"
+},
+{
+"answer": "Byzantium",
+"value": 11280,
+"source": "Byzantium_(film)"
+},
+{
+"answer": "The Devil's Backbone",
+"value": 12752,
+"source": "The_Devil's_Backbone"
+},
+{
+"answer": "The Lodge",
+"value": 12743,
+"source": "The_Lodge_(film)"
+},
+{
+"answer": "Possessor",
+"value": 11333,
+"source": "Possessor_(film)"
+},
+{
+"answer": "Hide and Seek",
+"value": 12656,
+"source": "Hide_and_Seek_(2005_film)"
+},
+{
+"answer": "The Strangers: Prey at Night",
+"value": 12415,
+"source": "The_Strangers:_Prey_at_Night"
+},
+{
+"answer": "The Omen (2006)",
+"value": 12306,
+"source": "The_Omen_(2006_film)"
+},
+{
+"answer": "Saw V",
+"value": 12175,
+"source": "Saw_V"
+},
+{
+"answer": "Fear Street Part One: 1994",
+"value": 12154,
+"source": "Fear_Street_Part_One:_1994"
+},
+{
+"answer": "Chernobyl Diaries",
+"value": 6241,
+"source": "Chernobyl_Diaries"
+},
+{
+"answer": "One Missed Call",
+"value": 8748,
+"source": "One_Missed_Call_(2008_film)"
+},
+{
+"answer": "V/H/S/94",
+"value": 12090,
+"source": "V/H/S/94"
+},
+{
+"answer": "Apartment 7A",
+"value": 13169,
+"source": "Apartment_7A"
+},
+{
+"answer": "Antebellum",
+"value": 11908,
+"source": "Antebellum_(film)"
+},
+{
+"answer": "Session 9",
+"value": 11850,
+"source": "Session_9"
+},
+{
+"answer": "Thirst",
+"value": 9591,
+"source": "Thirst_(2009_film)"
+},
+{
+"answer": "Child's Play (2019)",
+"value": 11770,
+"source": "Child's_Play_(2019_film)"
+},
+{
+"answer": "Dog Soldiers",
+"value": 11449,
+"source": "Dog_Soldiers_(film)"
+},
+{
+"answer": "The Eye",
+"value": 7418,
+"source": "The_Eye_(2008_film)"
+},
+{
+"answer": "The Blackcoat's Daughter",
+"value": 11409,
+"source": "The_Blackcoat's_Daughter"
+},
+{
+"answer": "Lamb",
+"value": 11083,
+"source": "Lamb_(2021_film)"
+},
+{
+"answer": "Imaginary",
+"value": 11635,
+"source": "Imaginary_(film)"
+},
+{
+"answer": "The Awakening",
+"value": 11076,
+"source": "The_Awakening_(2011_film)"
+},
+{
+"answer": "Rogue",
+"value": 10959,
+"source": "Rogue_(2007_film)"
+},
+{
+"answer": "The Void",
+"value": 10925,
+"source": "The_Void_(2016_film)"
+},
+{
+"answer": "Kill List",
+"value": 10784,
+"source": "Kill_List"
+},
+{
+"answer": "The Hills Have Eyes 2",
+"value": 10509,
+"source": "The_Hills_Have_Eyes_2"
+},
+{
+"answer": "Tarot",
+"value": 11161,
+"source": "Tarot_(2024_American_film)"
+},
+{
+"answer": "P2",
+"value": 5486,
+"source": "P2_(film)"
+},
+{
+"answer": "The Girl with All the Gifts",
+"value": 10341,
+"source": "The_Girl_with_All_the_Gifts_(film)"
+},
+{
+"answer": "Wrong Turn 2",
+"value": 10261,
+"source": "Wrong_Turn_2:_Dead_End"
+},
+{
+"answer": "Black Christmas (2006)",
+"value": 10121,
+"source": "Black_Christmas_(2006_film)"
+},
+{
+"answer": "The Fog (2005)",
+"value": 9859,
+"source": "The_Fog_(2005_film)"
+},
+{
+"answer": "The House of the Devil",
+"value": 9591,
+"source": "The_House_of_the_Devil_(2009_film)"
+},
+{
+"answer": "Piranha 3DD",
+"value": 9548,
+"source": "Piranha_3DD"
+},
+{
+"answer": "Synchronic",
+"value": 9513,
+"source": "Synchronic_(film)"
+},
+{
+"answer": "Eight Legged Freaks",
+"value": 9511,
+"source": "Eight_Legged_Freaks"
+},
+{
+"answer": "Fear Street Part Three: 1666",
+"value": 9338,
+"source": "Fear_Street_Part_Three:_1666"
+},
+{
+"answer": "Fear Street Part Two: 1978",
+"value": 9030,
+"source": "Fear_Street_Part_Two:_1978"
+},
+{
+"answer": "Censor",
+"value": 5847,
+"source": "Censor_(2021_film)"
+},
+{
+"answer": "The Grudge 2",
+"value": 8785,
+"source": "The_Grudge_2"
+},
+{
+"answer": "Cursed",
+"value": 8774,
+"source": "Cursed_(2005_film)"
+},
+{
+"answer": "V/H/S/2",
+"value": 8487,
+"source": "V/H/S/2"
+},
+{
+"answer": "Stake Land",
+"value": 3586,
+"source": "Stake_Land"
+},
+{
+"answer": "Resolution",
+"value": 8178,
+"source": "Resolution_(film)"
+},
+{
+"answer": "I Am the Pretty Thing That Lives in the House",
+"value": 8134,
+"source": "I_Am_the_Pretty_Thing_That_Lives_in_the_House"
+},
+{
+"answer": "Valentine",
+"value": 8099,
+"source": "Valentine_(film)"
+},
+{
+"answer": "Poltergeist (2015)",
+"value": 7956,
+"source": "Poltergeist_(2015_film)"
+},
+{
+"answer": "Impetigore",
+"value": 5696,
+"source": "Impetigore"
+},
+{
+"answer": "There's Someone Inside Your House",
+"value": 7916,
+"source": "There's_Someone_Inside_Your_House_(film)"
+},
+{
+"answer": "Diary of the Dead",
+"value": 7825,
+"source": "Diary_of_the_Dead"
+},
+{
+"answer": "Starve Acre",
+"value": 7778,
+"source": "Starve_Acre"
+},
+{
+"answer": "Better Watch Out",
+"value": 7698,
+"source": "Better_Watch_Out"
+},
+{
+"answer": "The Lords of Salem",
+"value": 7651,
+"source": "The_Lords_of_Salem_(film)"
+},
+{
+"answer": "Werewolves",
+"value": 6900,
+"source": "Werewolves_(film)"
+},
+{
+"answer": "I'll Always Know What You Did Last Summer",
+"value": 7451,
+"source": "I'll_Always_Know_What_You_Did_Last_Summer"
+},
+{
+"answer": "A Field in England",
+"value": 7311,
+"source": "A_Field_in_England"
+},
+{
+"answer": "Sweetheart",
+"value": 7290,
+"source": "Sweetheart_(2019_American_film)"
+},
+{
+"answer": "Troll Hunter",
+"value": 7227,
+"source": "Trollhunter"
+},
+{
+"answer": "The Stepfather",
+"value": 7073,
+"source": "The_Stepfather_(2009_film)"
+},
+{
+"answer": "Spring",
+"value": 7024,
+"source": "Spring_(2014_film)"
+},
+{
+"answer": "Tigers Are Not Afraid",
+"value": 2313,
+"source": "Tigers_Are_Not_Afraid"
+},
+{
+"answer": "Pontypool",
+"value": 6960,
+"source": "Pontypool_(film)"
+},
+{
+"answer": "Hold Your Breath",
+"value": 4345,
+"source": "Hold_Your_Breath_(2024_film)"
+},
+{
+"answer": "Black Water",
+"value": 6900,
+"source": "Black_Water_(2007_film)"
+},
+{
+"answer": "The Hitcher",
+"value": 6633,
+"source": "The_Hitcher_(2007_film)"
+},
+{
+"answer": "The Unholy",
+"value": 6449,
+"source": "The_Unholy_(2021_film)"
+},
+{
+"answer": "REC 2",
+"value": 6398,
+"source": "Rec_2"
+},
+{
+"answer": "Urban Legends: Final Cut",
+"value": 6334,
+"source": "Urban_Legends:_Final_Cut"
+},
+{
+"answer": "The Sacrament",
+"value": 6289,
+"source": "The_Sacrament_(2013_film)"
+},
+{
+"answer": "Sputnik",
+"value": 6210,
+"source": "Sputnik_(film)"
+},
+{
+"answer": "Enys Men",
+"value": 6181,
+"source": "Enys_Men"
+},
+{
+"answer": "The Innkeepers",
+"value": 6173,
+"source": "The_Innkeepers_(film)"
+},
+{
+"answer": "Black Christmas (2019)",
+"value": 5849,
+"source": "Black_Christmas_(2019_film)"
+},
+{
+"answer": "Cabin Fever 2",
+"value": 5735,
+"source": "Cabin_Fever_2:_Spring_Fever"
+},
+{
+"answer": "Primeval",
+"value": 5417,
+"source": "Primeval_(film)"
+},
+{
+"answer": "The Possession of Hannah Grace",
+"value": 5099,
+"source": "The_Possession_of_Hannah_Grace"
+},
+{
+"answer": "Willow Creek",
+"value": 5063,
+"source": "Willow_Creek_(film)"
+},
+{
+"answer": "Antiviral",
+"value": 4982,
+"source": "Antiviral_(film)"
+},
+{
+"answer": "An American Haunting",
+"value": 4526,
+"source": "An_American_Haunting"
+},
+{
+"answer": "Turistas",
+"value": 4448,
+"source": "Turistas"
+},
+{
+"answer": "Prey for the Devil",
+"value": 4365,
+"source": "Prey_for_the_Devil"
+},
+{
+"answer": "Splinter",
+"value": 4328,
+"source": "Splinter_(2008_film)"
+},
+{
+"answer": "Shark Night",
+"value": 4285,
+"source": "Shark_Night"
+},
+{
+"answer": "Cherry Falls",
+"value": 4267,
+"source": "Cherry_Falls"
+},
+{
+"answer": "Dead Snow",
+"value": 4239,
+"source": "Dead_Snow"
+},
+{
+"answer": "Tragedy Girls",
+"value": 4192,
+"source": "Tragedy_Girls"
+},
+{
+"answer": "Hagazussa",
+"value": 4011,
+"source": "Hagazussa"
+},
+{
+"answer": "Grave Encounters 2",
+"value": 4008,
+"source": "Grave_Encounters_2"
+},
+{
+"answer": "The Reef",
+"value": 3917,
+"source": "The_Reef_(2010_film)"
+},
+{
+"answer": "The Vatican Tapes",
+"value": 3639,
+"source": "The_Vatican_Tapes"
+},
+{
+"answer": "Harbinger Down",
+"value": 3613,
+"source": "Harbinger_Down"
+},
+{
+"answer": "Stopmotion",
+"value": 3561,
+"source": "Stopmotion_(film)"
+},
+{
+"answer": "The Last Exorcism Part II",
+"value": 3504,
+"source": "The_Last_Exorcism_Part_II"
+},
+{
+"answer": "Something in the Dirt",
+"value": 3405,
+"source": "Something_in_the_Dirt"
+},
+{
+"answer": "Anna and the Apocalypse",
+"value": 3233,
+"source": "Anna_and_the_Apocalypse"
+},
+{
+"answer": "Rare Exports",
+"value": 3179,
+"source": "Rare_Exports:_A_Christmas_Tale"
+},
+{
+"answer": "She Dies Tomorrow",
+"value": 3085,
+"source": "She_Dies_Tomorrow"
+},
+{
+"answer": "The Wind",
+"value": 3023,
+"source": "The_Wind_(2018_film)"
+},
+{
+"answer": "The Haunting of Molly Hartley",
+"value": 2275,
+"source": "The_Haunting_of_Molly_Hartley"
+},
+{
+"answer": "The Seventh Day",
+"value": 2251,
+"source": "The_Seventh_Day_(2021_film)"
+}
+]
+}

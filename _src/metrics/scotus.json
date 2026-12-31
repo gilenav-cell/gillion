@@ -1,0 +1,576 @@
+{
+"question": "Name a US Supreme Court justice (past or present)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Clarence Thomas",
+"value": 93931,
+"source": "Clarence_Thomas"
+},
+{
+"answer": "Ruth Bader Ginsburg",
+"value": 70236,
+"source": "Ruth_Bader_Ginsburg"
+},
+{
+"answer": "John Roberts",
+"value": 58773,
+"source": "John_Roberts"
+},
+{
+"answer": "Ketanji Brown Jackson",
+"value": 53450,
+"source": "Ketanji_Brown_Jackson"
+},
+{
+"answer": "Brett Kavanaugh",
+"value": 43038,
+"source": "Brett_Kavanaugh"
+},
+{
+"answer": "Sonia Sotomayor",
+"value": 40148,
+"source": "Sonia_Sotomayor"
+},
+{
+"answer": "Amy Coney Barrett",
+"value": 39139,
+"source": "Amy_Coney_Barrett"
+},
+{
+"answer": "Samuel Alito",
+"value": 47135,
+"source": "Samuel_Alito"
+},
+{
+"answer": "Thurgood Marshall",
+"value": 48670,
+"source": "Thurgood_Marshall"
+},
+{
+"answer": "Antonin Scalia",
+"value": 35997,
+"source": "Antonin_Scalia"
+},
+{
+"answer": "William Howard Taft",
+"value": 95494,
+"source": "William_Howard_Taft"
+},
+{
+"answer": "Elena Kagan",
+"value": 31411,
+"source": "Elena_Kagan"
+},
+{
+"answer": "Neil Gorsuch",
+"value": 27128,
+"source": "Neil_Gorsuch"
+},
+{
+"answer": "Sandra Day O'Connor",
+"value": 27948,
+"source": "Sandra_Day_O'Connor"
+},
+{
+"answer": "Earl Warren",
+"value": 28129,
+"source": "Earl_Warren"
+},
+{
+"answer": "Stephen Breyer",
+"value": 21546,
+"source": "Stephen_Breyer"
+},
+{
+"answer": "Anthony Kennedy",
+"value": 21137,
+"source": "Anthony_Kennedy"
+},
+{
+"answer": "William Rehnquist",
+"value": 24192,
+"source": "William_Rehnquist"
+},
+{
+"answer": "John Marshall",
+"value": 18019,
+"source": "John_Marshall"
+},
+{
+"answer": "John Jay",
+"value": 20477,
+"source": "John_Jay"
+},
+{
+"answer": "John Paul Stevens",
+"value": 14921,
+"source": "John_Paul_Stevens"
+},
+{
+"answer": "David Souter",
+"value": 13250,
+"source": "David_Souter"
+},
+{
+"answer": "Warren Burger",
+"value": 14713,
+"source": "Warren_E._Burger"
+},
+{
+"answer": "Louis Brandeis",
+"value": 11526,
+"source": "Louis_Brandeis"
+},
+{
+"answer": "William O. Douglas",
+"value": 15271,
+"source": "William_O._Douglas"
+},
+{
+"answer": "Roger Taney",
+"value": 11705,
+"source": "Roger_B._Taney"
+},
+{
+"answer": "Hugo Black",
+"value": 10010,
+"source": "Hugo_Black"
+},
+{
+"answer": "Harry Blackmun",
+"value": 6904,
+"source": "Harry_Blackmun"
+},
+{
+"answer": "Byron White",
+"value": 11412,
+"source": "Byron_White"
+},
+{
+"answer": "Lewis Powell",
+"value": 9149,
+"source": "Lewis_Powell_(conspirator)"
+},
+{
+"answer": "Felix Frankfurter",
+"value": 6517,
+"source": "Felix_Frankfurter"
+},
+{
+"answer": "Robert H. Jackson",
+"value": 25436,
+"source": "Robert_H._Jackson"
+},
+{
+"answer": "Salmon P. Chase",
+"value": 16771,
+"source": "Salmon_P._Chase"
+},
+{
+"answer": "Charles Evans Hughes",
+"value": 12738,
+"source": "Charles_Evans_Hughes"
+},
+{
+"answer": "Benjamin Cardozo",
+"value": 5481,
+"source": "Benjamin_N._Cardozo"
+},
+{
+"answer": "Potter Stewart",
+"value": 5106,
+"source": "Potter_Stewart"
+},
+{
+"answer": "Abe Fortas",
+"value": 6636,
+"source": "Abe_Fortas"
+},
+{
+"answer": "Frank Murphy",
+"value": 3889,
+"source": "Frank_Murphy"
+},
+{
+"answer": "John Marshall Harlan",
+"value": 5917,
+"source": "John_Marshall_Harlan"
+},
+{
+"answer": "James Wilson",
+"value": 14771,
+"source": "James_Wilson_(footballer,_born_2007)"
+},
+{
+"answer": "Harlan Fiske Stone",
+"value": 5775,
+"source": "Harlan_F._Stone"
+},
+{
+"answer": "Harold Burton",
+"value": null,
+"source": null
+},
+{
+"answer": "Charles Whittaker",
+"value": null,
+"source": null
+},
+{
+"answer": "Fred Vinson",
+"value": 5562,
+"source": "Fred_M._Vinson"
+},
+{
+"answer": "Owen Roberts",
+"value": 2063,
+"source": "Owen_Roberts"
+},
+{
+"answer": "Arthur Goldberg",
+"value": 4668,
+"source": "Arthur_Goldberg"
+},
+{
+"answer": "James McReynolds",
+"value": 2401,
+"source": "James_Clark_McReynolds"
+},
+{
+"answer": "John Rutledge",
+"value": 5994,
+"source": "John_Rutledge"
+},
+{
+"answer": "Bushrod Washington",
+"value": 4669,
+"source": "Bushrod_Washington"
+},
+{
+"answer": "Samuel Chase",
+"value": 3922,
+"source": "Samuel_Chase"
+},
+{
+"answer": "Joseph Story",
+"value": 2603,
+"source": "Joseph_Story"
+},
+{
+"answer": "Sherman Minton",
+"value": 1440,
+"source": "Sherman_Minton"
+},
+{
+"answer": "Benjamin Curtis",
+"value": 1173,
+"source": "Benjamin_Curtis_(musician)"
+},
+{
+"answer": "George Sutherland",
+"value": 1449,
+"source": "George_Sutherland"
+},
+{
+"answer": "Henry Billings Brown",
+"value": 1047,
+"source": "Henry_Billings_Brown"
+},
+{
+"answer": "Edward Douglass White",
+"value": 3692,
+"source": "Edward_Douglass_White"
+},
+{
+"answer": "Melville Fuller",
+"value": 3386,
+"source": "Melville_Fuller"
+},
+{
+"answer": "Stephen Field",
+"value": null,
+"source": null
+},
+{
+"answer": "Morrison Waite",
+"value": 2313,
+"source": "Morrison_Waite"
+},
+{
+"answer": "Oliver Ellsworth",
+"value": 3187,
+"source": "Oliver_Ellsworth"
+},
+{
+"answer": "David Davis",
+"value": 6553,
+"source": "David_Davis_(British_politician)"
+},
+{
+"answer": "William R. Day",
+"value": 3710,
+"source": "William_R._Day"
+},
+{
+"answer": "Lucius Lamar",
+"value": 3835,
+"source": "Lucius_Quintus_Cincinnatus_Lamar"
+},
+{
+"answer": "Stanley Matthews",
+"value": 20873,
+"source": "Stanley_Matthews"
+},
+{
+"answer": "Pierce Butler",
+"value": 1563,
+"source": "Pierce_Butler_(judge)"
+},
+{
+"answer": "Oliver Wendell Holmes",
+"value": 85,
+"source": "Oliver_Wendell_Holmes"
+},
+{
+"answer": "Mahlon Pitney",
+"value": 1799,
+"source": "Mahlon_Pitney"
+},
+{
+"answer": "Willis Van Devanter",
+"value": 1211,
+"source": "Willis_Van_Devanter"
+},
+{
+"answer": "William Brennan",
+"value": 84,
+"source": "William_Brennan_(baseball)"
+},
+{
+"answer": "Wiley Rutledge",
+"value": 1162,
+"source": "Wiley_Rutledge"
+},
+{
+"answer": "William Cushing",
+"value": 1013,
+"source": "William_Cushing"
+},
+{
+"answer": "John McLean",
+"value": 2127,
+"source": "John_McLean"
+},
+{
+"answer": "Edward Sanford",
+"value": null,
+"source": null
+},
+{
+"answer": "Joseph McKenna",
+"value": 1008,
+"source": "Joseph_McKenna"
+},
+{
+"answer": "Tom Clark",
+"value": 527,
+"source": "Tom_Clark_(journalist)"
+},
+{
+"answer": "James Byrnes",
+"value": 7154,
+"source": "James_F._Byrnes"
+},
+{
+"answer": "Stanley Reed",
+"value": 66,
+"source": "Stanley_Reed_(British_politician)"
+},
+{
+"answer": "George Shiras",
+"value": null,
+"source": null
+},
+{
+"answer": "William Paterson",
+"value": 1664,
+"source": "William_Paterson_(judge)"
+},
+{
+"answer": "Rufus Peckham",
+"value": 789,
+"source": "Rufus_W._Peckham"
+},
+{
+"answer": "Levi Woodbury",
+"value": 1148,
+"source": "Levi_Woodbury"
+},
+{
+"answer": "Peter Daniel",
+"value": 1035,
+"source": "Daniel_Peter"
+},
+{
+"answer": "Nathan Clifford",
+"value": 743,
+"source": "Nathan_Clifford"
+},
+{
+"answer": "Joseph Bradley",
+"value": 700,
+"source": "Joseph_P._Bradley"
+},
+{
+"answer": "Thomas Johnson",
+"value": 1186,
+"source": "Thomas_Johnson_(judge)"
+},
+{
+"answer": "Horace Lurton",
+"value": 478,
+"source": "Horace_Harmon_Lurton"
+},
+{
+"answer": "John Catron",
+"value": 722,
+"source": "John_Catron"
+},
+{
+"answer": "Robert Grier",
+"value": null,
+"source": null
+},
+{
+"answer": "Joseph Lamar",
+"value": 476,
+"source": "Joseph_Rucker_Lamar"
+},
+{
+"answer": "John Hessin Clarke",
+"value": 441,
+"source": "John_Hessin_Clarke"
+},
+{
+"answer": "James Iredell",
+"value": 824,
+"source": "James_Iredell"
+},
+{
+"answer": "Henry Baldwin",
+"value": 565,
+"source": "Henry_Baldwin_(judge)"
+},
+{
+"answer": "Philip Barbour",
+"value": null,
+"source": null
+},
+{
+"answer": "Smith Thompson",
+"value": 552,
+"source": "Smith_Thompson"
+},
+{
+"answer": "Noah Swayne",
+"value": 435,
+"source": "Noah_Haynes_Swayne"
+},
+{
+"answer": "David Brewer",
+"value": 276,
+"source": "David_Brewer_(broker)"
+},
+{
+"answer": "William Moody",
+"value": 1147,
+"source": "William_Henry_Moody"
+},
+{
+"answer": "Brockholst Livingston",
+"value": 683,
+"source": "Henry_Brockholst_Livingston"
+},
+{
+"answer": "Horace Gray",
+"value": 959,
+"source": "Horace_Gray"
+},
+{
+"answer": "Samuel Miller",
+"value": 175,
+"source": "Samuel_Miller_(theologian)"
+},
+{
+"answer": "Samuel Nelson",
+"value": 710,
+"source": "Samuel_Nelson"
+},
+{
+"answer": "John McKinley",
+"value": 639,
+"source": "John_McKinley"
+},
+{
+"answer": "Gabriel Duvall",
+"value": 559,
+"source": "Gabriel_Duvall"
+},
+{
+"answer": "Alfred Moore",
+"value": 458,
+"source": "Alfred_Moore"
+},
+{
+"answer": "William Johnson",
+"value": 456,
+"source": "William_Johnson_(judge)"
+},
+{
+"answer": "John Blair",
+"value": 404,
+"source": "John_Blair_(Northern_Ireland_politician)"
+},
+{
+"answer": "Samuel Blatchford",
+"value": 539,
+"source": "Samuel_Blatchford"
+},
+{
+"answer": "James Wayne",
+"value": 112,
+"source": "James_Wayne_(R&B_musician)"
+},
+{
+"answer": "Thomas Todd",
+"value": 412,
+"source": "Thomas_Todd"
+},
+{
+"answer": "Howell Jackson",
+"value": 521,
+"source": "Howell_E._Jackson"
+},
+{
+"answer": "William Strong",
+"value": 413,
+"source": "William_Strong_(Supreme_Court_justice)"
+},
+{
+"answer": "Robert Trimble",
+"value": 363,
+"source": "Robert_Trimble"
+},
+{
+"answer": "Ward Hunt",
+"value": 376,
+"source": "Ward_Hunt"
+},
+{
+"answer": "William Woods",
+"value": 401,
+"source": "William_Burnham_Woods"
+}
+]
+}

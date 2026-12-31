@@ -1,0 +1,7291 @@
+{
+"question": "Name a video game or video game series",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Pokemon",
+"value": 112405,
+"source": "Pokémon_(video_game_series)"
+},
+{
+"answer": "Minecraft",
+"value": 173361,
+"source": "Minecraft"
+},
+{
+"answer": "Zelda",
+"value": 100835,
+"source": "The_Legend_of_Zelda"
+},
+{
+"answer": "Fortnite",
+"value": 60267,
+"source": "Fortnite"
+},
+{
+"answer": "Mario",
+"value": 43599,
+"source": "Mario"
+},
+{
+"answer": "Grand Theft Auto",
+"value": 56579,
+"source": "Grand_Theft_Auto_(video_game)"
+},
+{
+"answer": "Sonic",
+"value": 73926,
+"source": "Sonic_the_Hedgehog"
+},
+{
+"answer": "Roblox",
+"value": 251677,
+"source": "Roblox"
+},
+{
+"answer": "Tetris",
+"value": 60400,
+"source": "Tetris"
+},
+{
+"answer": "Pac-Man",
+"value": 48505,
+"source": "Pac-Man"
+},
+{
+"answer": "Call of Duty",
+"value": 24894,
+"source": "Call_of_Duty_(video_game)"
+},
+{
+"answer": "God of War",
+"value": 73197,
+"source": "God_of_War_(franchise)"
+},
+{
+"answer": "Fallout",
+"value": 105638,
+"source": "Fallout_(American_TV_series)"
+},
+{
+"answer": "Resident Evil",
+"value": 44794,
+"source": "Resident_Evil_(1996_video_game)"
+},
+{
+"answer": "FIFA",
+"value": 27200,
+"source": "FIFA_(video_game_series)"
+},
+{
+"answer": "Halo",
+"value": 25741,
+"source": "Halo_(TV_series)"
+},
+{
+"answer": "World of Warcraft",
+"value": 53276,
+"source": "World_of_Warcraft"
+},
+{
+"answer": "The Elder Scrolls",
+"value": 42655,
+"source": "The_Elder_Scrolls"
+},
+{
+"answer": "League of Legends",
+"value": 47455,
+"source": "League_of_Legends"
+},
+{
+"answer": "Tomb Raider",
+"value": 61273,
+"source": "Tomb_Raider"
+},
+{
+"answer": "Assassin's Creed",
+"value": 26422,
+"source": "Assassin's_Creed_(video_game)"
+},
+{
+"answer": "Madden",
+"value": 19707,
+"source": "Madden_NFL"
+},
+{
+"answer": "Red Dead Redemption",
+"value": 68484,
+"source": "Red_Dead_Redemption"
+},
+{
+"answer": "Mario Kart",
+"value": 20526,
+"source": "Mario_Kart"
+},
+{
+"answer": "Kirby",
+"value": 27470,
+"source": "Kirby_(series)"
+},
+{
+"answer": "Street Fighter",
+"value": 22567,
+"source": "Street_Fighter_(video_game)"
+},
+{
+"answer": "Final Fantasy",
+"value": 21815,
+"source": "Final_Fantasy_(video_game)"
+},
+{
+"answer": "Mortal Kombat",
+"value": 21800,
+"source": "Mortal_Kombat_(1992_video_game)"
+},
+{
+"answer": "The Witcher",
+"value": 106286,
+"source": "The_Witcher_(TV_series)"
+},
+{
+"answer": "Elden Ring",
+"value": 81632,
+"source": "Elden_Ring"
+},
+{
+"answer": "Uncharted",
+"value": 41762,
+"source": "Uncharted"
+},
+{
+"answer": "The Last of Us",
+"value": 38385,
+"source": "The_Last_of_Us_(video_game)"
+},
+{
+"answer": "Donkey Kong",
+"value": 18371,
+"source": "Donkey_Kong_(1981_video_game)"
+},
+{
+"answer": "Counter-Strike",
+"value": 26100,
+"source": "Counter-Strike"
+},
+{
+"answer": "Gran Turismo",
+"value": 22860,
+"source": "Gran_Turismo_(series)"
+},
+{
+"answer": "Spyro",
+"value": 20806,
+"source": "Spyro"
+},
+{
+"answer": "Valorant",
+"value": 24039,
+"source": "Valorant"
+},
+{
+"answer": "Battlefield",
+"value": 29817,
+"source": "Battlefield_(video_game_series)"
+},
+{
+"answer": "Mega Man",
+"value": 22678,
+"source": "Mega_Man"
+},
+{
+"answer": "Forza",
+"value": 19184,
+"source": "Forza"
+},
+{
+"answer": "Metal Gear",
+"value": 18807,
+"source": "Metal_Gear_(video_game)"
+},
+{
+"answer": "Castlevania",
+"value": 34135,
+"source": "Castlevania_(TV_series)"
+},
+{
+"answer": "Dark Souls",
+"value": 19229,
+"source": "Dark_Souls_(video_game)"
+},
+{
+"answer": "The Sims",
+"value": 11755,
+"source": "The_Sims_(video_game)"
+},
+{
+"answer": "Borderlands",
+"value": 17991,
+"source": "Borderlands_(series)"
+},
+{
+"answer": "Star Fox",
+"value": 21414,
+"source": "Star_Fox_(2026_video_game)"
+},
+{
+"answer": "Cyberpunk 2077",
+"value": 94610,
+"source": "Cyberpunk_2077"
+},
+{
+"answer": "Half-Life",
+"value": 37676,
+"source": "Half-Life_(video_game)"
+},
+{
+"answer": "Destiny",
+"value": 15292,
+"source": "Destiny_(video_game)"
+},
+{
+"answer": "Among Us",
+"value": 19077,
+"source": "Among_Us_(TV_series)"
+},
+{
+"answer": "PUBG",
+"value": 37277,
+"source": "PUBG:_Battlegrounds"
+},
+{
+"answer": "Kingdom Hearts",
+"value": 19573,
+"source": "Kingdom_Hearts_(video_game)"
+},
+{
+"answer": "Apex Legends",
+"value": 14405,
+"source": "Apex_Legends"
+},
+{
+"answer": "Wii Sports",
+"value": 13270,
+"source": "Wii_Sports"
+},
+{
+"answer": "Diablo",
+"value": 15545,
+"source": "Diablo_(series)"
+},
+{
+"answer": "Overwatch",
+"value": 11809,
+"source": "Overwatch_(2016_video_game)"
+},
+{
+"answer": "BioShock",
+"value": 15603,
+"source": "BioShock_(series)"
+},
+{
+"answer": "Ghost of Tsushima",
+"value": 48711,
+"source": "Ghost_of_Tsushima"
+},
+{
+"answer": "Batman: Arkham",
+"value": 41152,
+"source": "Batman:_Arkham"
+},
+{
+"answer": "Hogwarts Legacy",
+"value": 36636,
+"source": "Hogwarts_Legacy"
+},
+{
+"answer": "Terraria",
+"value": 26553,
+"source": "Terraria"
+},
+{
+"answer": "Pong",
+"value": 20373,
+"source": "Pong"
+},
+{
+"answer": "Just Dance",
+"value": 15951,
+"source": "Just_Dance_(video_game_series)"
+},
+{
+"answer": "Rocket League",
+"value": 16912,
+"source": "Rocket_League"
+},
+{
+"answer": "Spider-Man",
+"value": 32398,
+"source": "Marvel's_Spider-Man_(video_game)"
+},
+{
+"answer": "Crash Bandicoot",
+"value": 11424,
+"source": "Crash_Bandicoot_(video_game)"
+},
+{
+"answer": "Wordle",
+"value": 422316,
+"source": "Wordle"
+},
+{
+"answer": "Horizon Zero Dawn",
+"value": 31586,
+"source": "Horizon_Zero_Dawn"
+},
+{
+"answer": "Super Smash Bros",
+"value": 8721,
+"source": "Super_Smash_Bros._(video_game)"
+},
+{
+"answer": "Animal Crossing",
+"value": 9139,
+"source": "Animal_Crossing_(video_game)"
+},
+{
+"answer": "Angry Birds",
+"value": 13999,
+"source": "Angry_Birds_(video_game)"
+},
+{
+"answer": "RuneScape",
+"value": 18682,
+"source": "RuneScape"
+},
+{
+"answer": "Candy Crush",
+"value": 13770,
+"source": "Candy_Crush_Saga"
+},
+{
+"answer": "GoldenEye",
+"value": 71754,
+"source": "GoldenEye"
+},
+{
+"answer": "Ms. Pac-Man",
+"value": 16123,
+"source": "Ms._Pac-Man"
+},
+{
+"answer": "Luigi's Mansion",
+"value": 14096,
+"source": "Luigi's_Mansion"
+},
+{
+"answer": "Rainbow Six",
+"value": 19764,
+"source": "Tom_Clancy's_Rainbow_Six"
+},
+{
+"answer": "Five Nights at Freddy's",
+"value": 21950,
+"source": "Five_Nights_at_Freddy's_(video_game)"
+},
+{
+"answer": "Mass Effect",
+"value": 11595,
+"source": "Mass_Effect_(video_game)"
+},
+{
+"answer": "Doom",
+"value": 38031,
+"source": "Doom_(1993_video_game)"
+},
+{
+"answer": "Metroid",
+"value": 9173,
+"source": "Metroid_(video_game)"
+},
+{
+"answer": "Cuphead",
+"value": 22343,
+"source": "Cuphead"
+},
+{
+"answer": "Flappy Bird",
+"value": 27052,
+"source": "Flappy_Bird"
+},
+{
+"answer": "Club Penguin",
+"value": 16354,
+"source": "Club_Penguin"
+},
+{
+"answer": "Subway Surfers",
+"value": 22777,
+"source": "Subway_Surfers"
+},
+{
+"answer": "Stardew Valley",
+"value": 36928,
+"source": "Stardew_Valley"
+},
+{
+"answer": "Fire Emblem",
+"value": 33581,
+"source": "Fire_Emblem"
+},
+{
+"answer": "Left 4 Dead",
+"value": 14461,
+"source": "Left_4_Dead"
+},
+{
+"answer": "Chrono Trigger",
+"value": 32824,
+"source": "Chrono_Trigger"
+},
+{
+"answer": "Portal",
+"value": 22427,
+"source": "Portal_(video_game)"
+},
+{
+"answer": "EarthBound",
+"value": 27428,
+"source": "EarthBound"
+},
+{
+"answer": "Solitaire",
+"value": 18490,
+"source": "Solitaire"
+},
+{
+"answer": "Tony Hawk's Pro Skater",
+"value": 9791,
+"source": "Tony_Hawk's"
+},
+{
+"answer": "Need for Speed",
+"value": 7389,
+"source": "Need_for_Speed_(2015_video_game)"
+},
+{
+"answer": "Baldur's Gate",
+"value": 13073,
+"source": "Baldur's_Gate_(video_game)"
+},
+{
+"answer": "Hitman",
+"value": 12150,
+"source": "Hitman_(2016_video_game)"
+},
+{
+"answer": "Minesweeper",
+"value": 15665,
+"source": "Minesweeper_(video_game)"
+},
+{
+"answer": "Snake",
+"value": 15610,
+"source": "Snake_(video_game_genre)"
+},
+{
+"answer": "Garry's Mod",
+"value": 30287,
+"source": "Garry's_Mod"
+},
+{
+"answer": "L.A. Noire",
+"value": 36485,
+"source": "L.A._Noire"
+},
+{
+"answer": "Civilization",
+"value": 16533,
+"source": "Civilization_(series)"
+},
+{
+"answer": "Rock Band",
+"value": 6037,
+"source": "Rock_Band_(video_game)"
+},
+{
+"answer": "Bully",
+"value": 35058,
+"source": "Bully_(video_game)"
+},
+{
+"answer": "Team Fortress",
+"value": 24898,
+"source": "Team_Fortress_2"
+},
+{
+"answer": "Banjo-Kazooie",
+"value": 9137,
+"source": "Banjo-Kazooie_(video_game)"
+},
+{
+"answer": "StarCraft",
+"value": 9432,
+"source": "StarCraft_(video_game)"
+},
+{
+"answer": "Splinter Cell",
+"value": 26961,
+"source": "Tom_Clancy's_Splinter_Cell"
+},
+{
+"answer": "No Man's Sky",
+"value": 25730,
+"source": "No_Man's_Sky"
+},
+{
+"answer": "Gears of War",
+"value": 14729,
+"source": "Gears_of_War_(video_game)"
+},
+{
+"answer": "Death Stranding",
+"value": 49452,
+"source": "Death_Stranding"
+},
+{
+"answer": "Bloodborne",
+"value": 37467,
+"source": "Bloodborne"
+},
+{
+"answer": "Plants vs. Zombies",
+"value": 11399,
+"source": "Plants_vs._Zombies_(video_game)"
+},
+{
+"answer": "Undertale",
+"value": 42578,
+"source": "Undertale"
+},
+{
+"answer": "Jak and Daxter",
+"value": 18582,
+"source": "Jak_and_Daxter"
+},
+{
+"answer": "Guitar Hero",
+"value": 5350,
+"source": "Guitar_Hero_(video_game)"
+},
+{
+"answer": "Asteroids",
+"value": 7767,
+"source": "Asteroids_(video_game)"
+},
+{
+"answer": "Hollow Knight",
+"value": 42444,
+"source": "Hollow_Knight"
+},
+{
+"answer": "The Oregon Trail",
+"value": 13669,
+"source": "The_Oregon_Trail_(series)"
+},
+{
+"answer": "Alan Wake",
+"value": 30031,
+"source": "Alan_Wake"
+},
+{
+"answer": "Rayman",
+"value": 17716,
+"source": "Rayman"
+},
+{
+"answer": "Ratchet & Clank",
+"value": 8328,
+"source": "Ratchet_&_Clank_(2002_video_game)"
+},
+{
+"answer": "Silent Hill",
+"value": 28042,
+"source": "Silent_Hill_(video_game)"
+},
+{
+"answer": "Fall Guys",
+"value": 8895,
+"source": "Fall_Guys"
+},
+{
+"answer": "Mafia",
+"value": 22853,
+"source": "Mafia_(series)"
+},
+{
+"answer": "Knights of the Old Republic",
+"value": 24188,
+"source": "Star_Wars:_Knights_of_the_Old_Republic"
+},
+{
+"answer": "Far Cry",
+"value": 8981,
+"source": "Far_Cry_(video_game)"
+},
+{
+"answer": "Jedi: Fallen Order",
+"value": 24206,
+"source": "Star_Wars_Jedi:_Fallen_Order"
+},
+{
+"answer": "The Walking Dead",
+"value": 157981,
+"source": "The_Walking_Dead_(TV_series)"
+},
+{
+"answer": "Grand Theft Auto: San Andreas",
+"value": 132670,
+"source": "Grand_Theft_Auto:_San_Andreas"
+},
+{
+"answer": "Grand Theft Auto IV",
+"value": 113856,
+"source": "Grand_Theft_Auto_IV"
+},
+{
+"answer": "It Takes Two",
+"value": 35186,
+"source": "It_Takes_Two_(video_game)"
+},
+{
+"answer": "Sekiro",
+"value": 26828,
+"source": "Sekiro:_Shadows_Die_Twice"
+},
+{
+"answer": "Grand Theft Auto: Vice City",
+"value": 99506,
+"source": "Grand_Theft_Auto:_Vice_City"
+},
+{
+"answer": "Clair Obscur: Expedition 33",
+"value": 98994,
+"source": "Clair_Obscur:_Expedition_33"
+},
+{
+"answer": "Resident Evil Requiem",
+"value": 96078,
+"source": "Resident_Evil_Requiem"
+},
+{
+"answer": "Grand Theft Auto III",
+"value": 79047,
+"source": "Grand_Theft_Auto_III"
+},
+{
+"answer": "Max Payne",
+"value": 20390,
+"source": "Max_Payne_(video_game)"
+},
+{
+"answer": "Tekken 3",
+"value": 60683,
+"source": "Tekken_3"
+},
+{
+"answer": "Disco Elysium",
+"value": 58255,
+"source": "Disco_Elysium"
+},
+{
+"answer": "Sly Cooper",
+"value": 16079,
+"source": "Sly_Cooper"
+},
+{
+"answer": "Ocarina of Time",
+"value": 53290,
+"source": "The_Legend_of_Zelda:_Ocarina_of_Time"
+},
+{
+"answer": "Clash of Clans",
+"value": 10164,
+"source": "Clash_of_Clans"
+},
+{
+"answer": "Call of Duty 4: Modern Warfare",
+"value": 52214,
+"source": "Call_of_Duty_4:_Modern_Warfare"
+},
+{
+"answer": "Pokemon Red and Blue",
+"value": 52133,
+"source": "Pokémon_Red,_Blue,_and_Yellow"
+},
+{
+"answer": "Pokémon Yellow",
+"value": 52133,
+"source": "Pokémon_Red,_Blue,_and_Yellow"
+},
+{
+"answer": "Free Fire",
+"value": 51423,
+"source": "Free_Fire_(video_game)"
+},
+{
+"answer": "Ghost of Yotei",
+"value": 51315,
+"source": "Ghost_of_Yōtei"
+},
+{
+"answer": "Final Fantasy VII Remake",
+"value": 48529,
+"source": "Final_Fantasy_VII_Remake"
+},
+{
+"answer": "Kingdom Come: Deliverance II",
+"value": 48400,
+"source": "Kingdom_Come:_Deliverance_II"
+},
+{
+"answer": "Persona 5 Royal",
+"value": 48241,
+"source": "Persona_5"
+},
+{
+"answer": "Dragon Quest",
+"value": 13413,
+"source": "Dragon_Quest_(video_game)"
+},
+{
+"answer": "Yakuza",
+"value": 46675,
+"source": "Yakuza_(franchise)"
+},
+{
+"answer": "Doki Doki Literature Club!",
+"value": 46431,
+"source": "Doki_Doki_Literature_Club!"
+},
+{
+"answer": "The Last of Us Part II",
+"value": 45503,
+"source": "The_Last_of_Us_Part_II"
+},
+{
+"answer": "Final Fantasy VII Rebirth",
+"value": 44693,
+"source": "Final_Fantasy_VII_Rebirth"
+},
+{
+"answer": "Assassin's Creed Shadows",
+"value": 44655,
+"source": "Assassin's_Creed_Shadows"
+},
+{
+"answer": "EA Sports NHL",
+"value": 6557,
+"source": "NHL_(video_game_series)"
+},
+{
+"answer": "Splatoon",
+"value": 6066,
+"source": "Splatoon_(video_game)"
+},
+{
+"answer": "Detroit: Become Human",
+"value": 44536,
+"source": "Detroit:_Become_Human"
+},
+{
+"answer": "Breath of the Wild",
+"value": 44018,
+"source": "The_Legend_of_Zelda:_Breath_of_the_Wild"
+},
+{
+"answer": "Ghost Recon",
+"value": 18063,
+"source": "Tom_Clancy's_Ghost_Recon"
+},
+{
+"answer": "Deltarune",
+"value": 43591,
+"source": "Deltarune"
+},
+{
+"answer": "Assassin's Creed IV: Black Flag",
+"value": 43393,
+"source": "Assassin's_Creed_IV:_Black_Flag"
+},
+{
+"answer": "Hades",
+"value": 25241,
+"source": "Hades_(video_game)"
+},
+{
+"answer": "Mafia: The Old Country",
+"value": 42975,
+"source": "Mafia:_The_Old_Country"
+},
+{
+"answer": "Punch-Out!!",
+"value": 7088,
+"source": "Punch-Out!!_(1987_video_game)"
+},
+{
+"answer": "Outer Wilds",
+"value": 42880,
+"source": "Outer_Wilds"
+},
+{
+"answer": "Life Is Strange",
+"value": 22986,
+"source": "Life_Is_Strange_(video_game)"
+},
+{
+"answer": "Resident Evil Village",
+"value": 42028,
+"source": "Resident_Evil_Village"
+},
+{
+"answer": "Control",
+"value": 41677,
+"source": "Control_(video_game)"
+},
+{
+"answer": "God of War Ragnarok",
+"value": 41249,
+"source": "God_of_War_Ragnarök"
+},
+{
+"answer": "Call of Duty: Modern Warfare 2",
+"value": 41061,
+"source": "Call_of_Duty:_Modern_Warfare_2"
+},
+{
+"answer": "Pokémon Legends: Z-A",
+"value": 39032,
+"source": "Pokémon_Legends:_Z-A"
+},
+{
+"answer": "Marvel's Spider-Man 2",
+"value": 38345,
+"source": "Marvel's_Spider-Man_2"
+},
+{
+"answer": "Twisted Metal",
+"value": 31758,
+"source": "Twisted_Metal_(TV_series)"
+},
+{
+"answer": "Tears of the Kingdom",
+"value": 37774,
+"source": "The_Legend_of_Zelda:_Tears_of_the_Kingdom"
+},
+{
+"answer": "Poppy Playtime",
+"value": 37729,
+"source": "Poppy_Playtime"
+},
+{
+"answer": "Chess (online or on the computer)",
+"value": null,
+"source": null
+},
+{
+"answer": "Lego Star Wars",
+"value": 8390,
+"source": "Lego_Star_Wars"
+},
+{
+"answer": "Twilight Princess",
+"value": 36232,
+"source": "The_Legend_of_Zelda:_Twilight_Princess"
+},
+{
+"answer": "God of War (2018)",
+"value": 35981,
+"source": "God_of_War_(2018_video_game)"
+},
+{
+"answer": "Resident Evil 7: Biohazard",
+"value": 35708,
+"source": "Resident_Evil_7:_Biohazard"
+},
+{
+"answer": "Final Fantasy XVI",
+"value": 34206,
+"source": "Final_Fantasy_XVI"
+},
+{
+"answer": "Uncharted 4: A Thief's End",
+"value": 32273,
+"source": "Uncharted_4:_A_Thief's_End"
+},
+{
+"answer": "Alan Wake 2",
+"value": 32202,
+"source": "Alan_Wake_2"
+},
+{
+"answer": "Indiana Jones and the Great Circle",
+"value": 32020,
+"source": "Indiana_Jones_and_the_Great_Circle"
+},
+{
+"answer": "Silent Hill f",
+"value": 31160,
+"source": "Silent_Hill_f"
+},
+{
+"answer": "Nier: Automata",
+"value": 31151,
+"source": "Nier:_Automata"
+},
+{
+"answer": "Call of Duty: Black Ops 6",
+"value": 30666,
+"source": "Call_of_Duty:_Black_Ops_6"
+},
+{
+"answer": "Hollow Knight: Silksong",
+"value": 30491,
+"source": "Hollow_Knight:_Silksong"
+},
+{
+"answer": "The Quarry",
+"value": 30401,
+"source": "The_Quarry_(video_game)"
+},
+{
+"answer": "Marvel Rivals",
+"value": 29965,
+"source": "Marvel_Rivals"
+},
+{
+"answer": "Euro Truck Simulator 2",
+"value": 29722,
+"source": "Euro_Truck_Simulator_2"
+},
+{
+"answer": "Need for Speed: Most Wanted",
+"value": 29709,
+"source": "Need_for_Speed:_Most_Wanted_(2005_video_game)"
+},
+{
+"answer": "Sleeping Dogs",
+"value": 29661,
+"source": "Sleeping_Dogs_(video_game)"
+},
+{
+"answer": "Resident Evil – Code: Veronica",
+"value": 29480,
+"source": "Resident_Evil_–_Code:_Veronica"
+},
+{
+"answer": "Contra",
+"value": 6387,
+"source": "Contra_(series)"
+},
+{
+"answer": "Stellar Blade",
+"value": 29372,
+"source": "Stellar_Blade"
+},
+{
+"answer": "Call of Duty: Modern Warfare 3",
+"value": 29136,
+"source": "Call_of_Duty:_Modern_Warfare_3"
+},
+{
+"answer": "Pokemon Scarlet and Violet",
+"value": 28779,
+"source": "Pokémon_Scarlet_and_Violet"
+},
+{
+"answer": "Half-Life 2",
+"value": 28763,
+"source": "Half-Life_2"
+},
+{
+"answer": "Super Mario Galaxy",
+"value": 28544,
+"source": "Super_Mario_Galaxy"
+},
+{
+"answer": "Celeste",
+"value": 20899,
+"source": "Celeste_(video_game)"
+},
+{
+"answer": "Split Fiction",
+"value": 28308,
+"source": "Split_Fiction"
+},
+{
+"answer": "Battlefield 6",
+"value": 28128,
+"source": "Battlefield_6"
+},
+{
+"answer": "Mortal Kombat 1",
+"value": 28006,
+"source": "Mortal_Kombat_1"
+},
+{
+"answer": "NCAA Football",
+"value": null,
+"source": null
+},
+{
+"answer": "Final Fantasy X",
+"value": 27697,
+"source": "Final_Fantasy_X"
+},
+{
+"answer": "RollerCoaster Tycoon",
+"value": 6822,
+"source": "RollerCoaster_Tycoon_(video_game)"
+},
+{
+"answer": "Fable",
+"value": 27442,
+"source": "Fable_(video_game_series)"
+},
+{
+"answer": "Total War",
+"value": 26902,
+"source": "Total_War_(video_game_series)"
+},
+{
+"answer": "Red Dead Revolver",
+"value": 26849,
+"source": "Red_Dead_Revolver"
+},
+{
+"answer": "Genshin Impact",
+"value": 46871,
+"source": "Genshin_Impact"
+},
+{
+"answer": "Nintendogs",
+"value": 5906,
+"source": "Nintendogs"
+},
+{
+"answer": "Fallout: New Vegas",
+"value": 26697,
+"source": "Fallout:_New_Vegas"
+},
+{
+"answer": "Halo: Combat Evolved",
+"value": 26525,
+"source": "Halo:_Combat_Evolved"
+},
+{
+"answer": "Dig Dug",
+"value": 5985,
+"source": "Dig_Dug"
+},
+{
+"answer": "Zenless Zone Zero",
+"value": 26043,
+"source": "Zenless_Zone_Zero"
+},
+{
+"answer": "Call of Duty: Black Ops II",
+"value": 25801,
+"source": "Call_of_Duty:_Black_Ops_II"
+},
+{
+"answer": "Resident Evil 4",
+"value": 25476,
+"source": "Resident_Evil_4_(2023_video_game)"
+},
+{
+"answer": "Assassin's Creed Odyssey",
+"value": 25398,
+"source": "Assassin's_Creed_Odyssey"
+},
+{
+"answer": "Concord",
+"value": 25229,
+"source": "Concord_(video_game)"
+},
+{
+"answer": "The Binding of Isaac",
+"value": 25209,
+"source": "The_Binding_of_Isaac_(video_game)"
+},
+{
+"answer": "Super Mario 64",
+"value": 25133,
+"source": "Super_Mario_64"
+},
+{
+"answer": "Manhunt",
+"value": 25126,
+"source": "Manhunt_(video_game)"
+},
+{
+"answer": "Metro Exodus",
+"value": 25072,
+"source": "Metro_Exodus"
+},
+{
+"answer": "Team Fortress 2",
+"value": 24898,
+"source": "Team_Fortress_2"
+},
+{
+"answer": "The Wind Waker",
+"value": 24890,
+"source": "The_Legend_of_Zelda:_The_Wind_Waker"
+},
+{
+"answer": "Assassin's Creed Valhalla",
+"value": 24833,
+"source": "Assassin's_Creed_Valhalla"
+},
+{
+"answer": "A Link to the Past",
+"value": 24706,
+"source": "The_Legend_of_Zelda:_A_Link_to_the_Past"
+},
+{
+"answer": "Days Gone",
+"value": 24591,
+"source": "Days_Gone"
+},
+{
+"answer": "Black Myth: Wukong",
+"value": 44529,
+"source": "Black_Myth:_Wukong"
+},
+{
+"answer": "Metal Gear Solid V: The Phantom Pain",
+"value": 24539,
+"source": "Metal_Gear_Solid_V:_The_Phantom_Pain"
+},
+{
+"answer": "Metal Gear Solid 2: Sons of Liberty",
+"value": 24186,
+"source": "Metal_Gear_Solid_2:_Sons_of_Liberty"
+},
+{
+"answer": "The Elder Scrolls IV: Oblivion",
+"value": 24111,
+"source": "The_Elder_Scrolls_IV:_Oblivion"
+},
+{
+"answer": "Doom: The Dark Ages",
+"value": 23715,
+"source": "Doom:_The_Dark_Ages"
+},
+{
+"answer": "WWE 2K",
+"value": 7877,
+"source": "WWE_2K"
+},
+{
+"answer": "Resident Evil 2",
+"value": 23638,
+"source": "Resident_Evil_2_(2019_video_game)"
+},
+{
+"answer": "Max Payne 3",
+"value": 23543,
+"source": "Max_Payne_3"
+},
+{
+"answer": "Call of Duty: World at War",
+"value": 23340,
+"source": "Call_of_Duty:_World_at_War"
+},
+{
+"answer": "Persona 3",
+"value": 23259,
+"source": "Persona_3"
+},
+{
+"answer": "Metaphor: ReFantazio",
+"value": 23235,
+"source": "Metaphor:_ReFantazio"
+},
+{
+"answer": "Majora's Mask",
+"value": 23068,
+"source": "The_Legend_of_Zelda:_Majora's_Mask"
+},
+{
+"answer": "Final Fantasy XV",
+"value": 22978,
+"source": "Final_Fantasy_XV"
+},
+{
+"answer": "Resident Evil 6",
+"value": 22971,
+"source": "Resident_Evil_6"
+},
+{
+"answer": "Tekken",
+"value": 8951,
+"source": "Tekken_(video_game)"
+},
+{
+"answer": "Heavy Rain",
+"value": 22938,
+"source": "Heavy_Rain"
+},
+{
+"answer": "The Stanley Parable",
+"value": 22799,
+"source": "The_Stanley_Parable"
+},
+{
+"answer": "Frogger",
+"value": 9765,
+"source": "Frogger"
+},
+{
+"answer": "Stray",
+"value": 18708,
+"source": "Stray_(video_game)"
+},
+{
+"answer": "The Elder Scrolls III: Morrowind",
+"value": 22588,
+"source": "The_Elder_Scrolls_III:_Morrowind"
+},
+{
+"answer": "Medal of Honor",
+"value": 22488,
+"source": "Medal_of_Honor_(video_game_series)"
+},
+{
+"answer": "BeamNG.drive",
+"value": 22486,
+"source": "BeamNG.drive"
+},
+{
+"answer": "Dragon Age",
+"value": 15364,
+"source": "Dragon_Age"
+},
+{
+"answer": "Tomb Raider (2013)",
+"value": 22457,
+"source": "Tomb_Raider_(2013_video_game)"
+},
+{
+"answer": "Pinball (3D Pinball Space Cadet)",
+"value": 5335,
+"source": "Full_Tilt!_Pinball"
+},
+{
+"answer": "Metro 2033",
+"value": 22236,
+"source": "Metro_2033_(video_game)"
+},
+{
+"answer": "Super Smash Bros. Ultimate",
+"value": 22198,
+"source": "Super_Smash_Bros._Ultimate"
+},
+{
+"answer": "Honkai: Star Rail",
+"value": 22094,
+"source": "Honkai:_Star_Rail"
+},
+{
+"answer": "Super Mario Odyssey",
+"value": 22063,
+"source": "Super_Mario_Odyssey"
+},
+{
+"answer": "Metal Gear Solid 3: Snake Eater",
+"value": 22002,
+"source": "Metal_Gear_Solid_3:_Snake_Eater"
+},
+{
+"answer": "Mario Kart World",
+"value": 21985,
+"source": "Mario_Kart_World"
+},
+{
+"answer": "Persona 4 Golden",
+"value": 21918,
+"source": "Persona_4"
+},
+{
+"answer": "Subnautica",
+"value": 13321,
+"source": "Subnautica"
+},
+{
+"answer": "Persona 4",
+"value": 21918,
+"source": "Persona_4"
+},
+{
+"answer": "Warhammer 40,000: Space Marine 2",
+"value": 21825,
+"source": "Warhammer_40,000:_Space_Marine_2"
+},
+{
+"answer": "Super Mario Bros. 2",
+"value": 21557,
+"source": "Super_Mario_Bros._2"
+},
+{
+"answer": "Age of Empires",
+"value": 5958,
+"source": "Age_of_Empires_(video_game)"
+},
+{
+"answer": "Mobile Legends: Bang Bang",
+"value": 21541,
+"source": "Mobile_Legends:_Bang_Bang"
+},
+{
+"answer": "Horizon Forbidden West",
+"value": 21417,
+"source": "Horizon_Forbidden_West"
+},
+{
+"answer": "MLB The Show",
+"value": 7243,
+"source": "MLB:_The_Show"
+},
+{
+"answer": "God of War III",
+"value": 21393,
+"source": "God_of_War_III"
+},
+{
+"answer": "Silent Hill 2",
+"value": 21387,
+"source": "Silent_Hill_2_(2024_video_game)"
+},
+{
+"answer": "Alien: Isolation",
+"value": 21361,
+"source": "Alien:_Isolation"
+},
+{
+"answer": "BioShock Infinite",
+"value": 21251,
+"source": "BioShock_Infinite"
+},
+{
+"answer": "Assassin's Creed Origins",
+"value": 21243,
+"source": "Assassin's_Creed_Origins"
+},
+{
+"answer": "Ace Combat",
+"value": 21191,
+"source": "Ace_Combat"
+},
+{
+"answer": "Soma",
+"value": 21188,
+"source": "Soma_(video_game)"
+},
+{
+"answer": "Donkey Kong Bananza",
+"value": 21065,
+"source": "Donkey_Kong_Bananza"
+},
+{
+"answer": "Halo Infinite",
+"value": 21055,
+"source": "Halo_Infinite"
+},
+{
+"answer": "Pokémon Emerald",
+"value": 20966,
+"source": "Pokémon_Emerald"
+},
+{
+"answer": "Resident Evil 5",
+"value": 20838,
+"source": "Resident_Evil_5"
+},
+{
+"answer": "Middle-earth: Shadow of Mordor",
+"value": 20833,
+"source": "Middle-earth:_Shadow_of_Mordor"
+},
+{
+"answer": "Hades II",
+"value": 20767,
+"source": "Hades_II"
+},
+{
+"answer": "Pokemon Go",
+"value": 20605,
+"source": "Pokémon_Go"
+},
+{
+"answer": "Tomodachi Life",
+"value": 20573,
+"source": "Tomodachi_Life"
+},
+{
+"answer": "Suicide Squad: Kill the Justice League",
+"value": 20517,
+"source": "Suicide_Squad:_Kill_the_Justice_League"
+},
+{
+"answer": "Wolfenstein 3D",
+"value": 20453,
+"source": "Wolfenstein_3D"
+},
+{
+"answer": "Lies of P",
+"value": 20286,
+"source": "Lies_of_P"
+},
+{
+"answer": "Assassin's Creed II",
+"value": 20239,
+"source": "Assassin's_Creed_II"
+},
+{
+"answer": "What Remains of Edith Finch",
+"value": 20188,
+"source": "What_Remains_of_Edith_Finch"
+},
+{
+"answer": "Xenoblade Chronicles",
+"value": 20121,
+"source": "Xenoblade_Chronicles_(video_game)"
+},
+{
+"answer": "Final Fantasy XII",
+"value": 20114,
+"source": "Final_Fantasy_XII"
+},
+{
+"answer": "The Sims 4",
+"value": 20103,
+"source": "The_Sims_4"
+},
+{
+"answer": "Dota",
+"value": 11137,
+"source": "Dota"
+},
+{
+"answer": "Pokémon Ruby and Sapphire",
+"value": 20095,
+"source": "Pokémon_Ruby_and_Sapphire"
+},
+{
+"answer": "Gran Turismo 7",
+"value": 20064,
+"source": "Gran_Turismo_7"
+},
+{
+"answer": "Outlast",
+"value": 19780,
+"source": "Outlast"
+},
+{
+"answer": "Skyward Sword",
+"value": 19771,
+"source": "The_Legend_of_Zelda:_Skyward_Sword"
+},
+{
+"answer": "Wii Fit",
+"value": 4689,
+"source": "Wii_Fit"
+},
+{
+"answer": "Street Fighter 6",
+"value": 19750,
+"source": "Street_Fighter_6"
+},
+{
+"answer": "Batman: Arkham Origins",
+"value": 19665,
+"source": "Batman:_Arkham_Origins"
+},
+{
+"answer": "Wuthering Waves",
+"value": 19647,
+"source": "Wuthering_Waves"
+},
+{
+"answer": "Dead by Daylight",
+"value": 29628,
+"source": "Dead_by_Daylight"
+},
+{
+"answer": "Echoes of Wisdom",
+"value": 19418,
+"source": "The_Legend_of_Zelda:_Echoes_of_Wisdom"
+},
+{
+"answer": "Super Mario Bros. Wonder",
+"value": 19389,
+"source": "Super_Mario_Bros._Wonder"
+},
+{
+"answer": "Call of Duty: WWII",
+"value": 19321,
+"source": "Call_of_Duty:_WWII"
+},
+{
+"answer": "Pokémon Diamond and Pearl",
+"value": 19310,
+"source": "Pokémon_Diamond_and_Pearl"
+},
+{
+"answer": "Q*bert",
+"value": 9746,
+"source": "Q*bert"
+},
+{
+"answer": "Midnight Club",
+"value": 19228,
+"source": "Midnight_Club"
+},
+{
+"answer": "Elden Ring Nightreign",
+"value": 19134,
+"source": "Elden_Ring_Nightreign"
+},
+{
+"answer": "Wolfenstein: The New Order",
+"value": 19092,
+"source": "Wolfenstein:_The_New_Order"
+},
+{
+"answer": "Pokémon Gold and Silver",
+"value": 18998,
+"source": "Pokémon_Gold_and_Silver"
+},
+{
+"answer": "Pokémon Black and White",
+"value": 18929,
+"source": "Pokémon_Black_and_White"
+},
+{
+"answer": "Pro Evolution Soccer",
+"value": 18874,
+"source": "Pro_Evolution_Soccer"
+},
+{
+"answer": "Tekken 8",
+"value": 18588,
+"source": "Tekken_8"
+},
+{
+"answer": "Starfield",
+"value": 31337,
+"source": "Starfield_(video_game)"
+},
+{
+"answer": "Geometry Dash",
+"value": 51521,
+"source": "Geometry_Dash"
+},
+{
+"answer": "Mafia II",
+"value": 18438,
+"source": "Mafia_II"
+},
+{
+"answer": "Pokemon Legends: Arceus",
+"value": 18422,
+"source": "Pokémon_Legends:_Arceus"
+},
+{
+"answer": "Metroid Prime 4",
+"value": 18381,
+"source": "Metroid_Prime_4:_Beyond"
+},
+{
+"answer": "Animal Crossing: New Horizons",
+"value": 18217,
+"source": "Animal_Crossing:_New_Horizons"
+},
+{
+"answer": "Final Fantasy XIII",
+"value": 18200,
+"source": "Final_Fantasy_XIII"
+},
+{
+"answer": "Metal Gear Rising: Revengeance",
+"value": 18171,
+"source": "Metal_Gear_Rising:_Revengeance"
+},
+{
+"answer": "Middle-earth: Shadow of War",
+"value": 18166,
+"source": "Middle-earth:_Shadow_of_War"
+},
+{
+"answer": "Pokémon X and Y",
+"value": 18145,
+"source": "Pokémon_X_and_Y"
+},
+{
+"answer": "Beyond: Two Souls",
+"value": 18063,
+"source": "Beyond:_Two_Souls"
+},
+{
+"answer": "Final Fantasy IX",
+"value": 18017,
+"source": "Final_Fantasy_IX"
+},
+{
+"answer": "Kingdom Hearts III",
+"value": 17983,
+"source": "Kingdom_Hearts_III"
+},
+{
+"answer": "Diablo IV",
+"value": 17923,
+"source": "Diablo_IV"
+},
+{
+"answer": "MapleStory",
+"value": 10319,
+"source": "MapleStory"
+},
+{
+"answer": "Deus Ex",
+"value": 17896,
+"source": "Deus_Ex_(video_game)"
+},
+{
+"answer": "Watch Dogs",
+"value": 11744,
+"source": "Watch_Dogs_(video_game)"
+},
+{
+"answer": "Galaga",
+"value": 8375,
+"source": "Galaga"
+},
+{
+"answer": "Saints Row",
+"value": 12249,
+"source": "Saints_Row_(2022_video_game)"
+},
+{
+"answer": "Friday Night Funkin'",
+"value": 17839,
+"source": "Friday_Night_Funkin'"
+},
+{
+"answer": "Prey",
+"value": 17788,
+"source": "Prey_(2017_video_game)"
+},
+{
+"answer": "Final Fantasy VIII",
+"value": 17642,
+"source": "Final_Fantasy_VIII"
+},
+{
+"answer": "Pokemon Sword and Shield",
+"value": 17599,
+"source": "Pokémon_Sword_and_Shield"
+},
+{
+"answer": "Injustice",
+"value": 12637,
+"source": "Injustice:_Gods_Among_Us"
+},
+{
+"answer": "Little Nightmares",
+"value": 17583,
+"source": "Little_Nightmares"
+},
+{
+"answer": "Spore",
+"value": 10600,
+"source": "Spore_(2008_video_game)"
+},
+{
+"answer": "Shadow of the Tomb Raider",
+"value": 17510,
+"source": "Shadow_of_the_Tomb_Raider"
+},
+{
+"answer": "Warframe",
+"value": 17468,
+"source": "Warframe"
+},
+{
+"answer": "God of War II",
+"value": 17372,
+"source": "God_of_War_II"
+},
+{
+"answer": "Rise of the Tomb Raider",
+"value": 17369,
+"source": "Rise_of_the_Tomb_Raider"
+},
+{
+"answer": "The Simpsons: Hit & Run",
+"value": 17362,
+"source": "The_Simpsons:_Hit_&_Run"
+},
+{
+"answer": "Balatro",
+"value": 22747,
+"source": "Balatro"
+},
+{
+"answer": "Mario Kart 8",
+"value": 17341,
+"source": "Mario_Kart_8"
+},
+{
+"answer": "Unreal Tournament",
+"value": 17310,
+"source": "Unreal_Tournament"
+},
+{
+"answer": "Warcraft III",
+"value": 17307,
+"source": "Warcraft_III:_Reign_of_Chaos"
+},
+{
+"answer": "Call of Duty: Ghosts",
+"value": 17173,
+"source": "Call_of_Duty:_Ghosts"
+},
+{
+"answer": "Final Fantasy XI",
+"value": 17164,
+"source": "Final_Fantasy_XI"
+},
+{
+"answer": "Duck Hunt",
+"value": 8093,
+"source": "Duck_Hunt"
+},
+{
+"answer": "Star Wars Outlaws",
+"value": 17146,
+"source": "Star_Wars_Outlaws"
+},
+{
+"answer": "Okami",
+"value": 17125,
+"source": "Ōkami"
+},
+{
+"answer": "Prince of Persia: The Sands of Time",
+"value": 17104,
+"source": "Prince_of_Persia:_The_Sands_of_Time"
+},
+{
+"answer": "Fire Emblem: Three Houses",
+"value": 17101,
+"source": "Fire_Emblem:_Three_Houses"
+},
+{
+"answer": "Wolfenstein II: The New Colossus",
+"value": 17061,
+"source": "Wolfenstein_II:_The_New_Colossus"
+},
+{
+"answer": "Firewatch",
+"value": 16996,
+"source": "Firewatch"
+},
+{
+"answer": "Doom Eternal",
+"value": 16922,
+"source": "Doom_Eternal"
+},
+{
+"answer": "Ultimate Spider-Man",
+"value": 16916,
+"source": "Ultimate_Spider-Man_(TV_series)"
+},
+{
+"answer": "Uncharted: The Lost Legacy",
+"value": 16804,
+"source": "Uncharted:_The_Lost_Legacy"
+},
+{
+"answer": "Doom (2016)",
+"value": 16791,
+"source": "Doom_(2016_video_game)"
+},
+{
+"answer": "Yandere Simulator",
+"value": 16656,
+"source": "Yandere_Simulator"
+},
+{
+"answer": "Far Cry 5",
+"value": 16583,
+"source": "Far_Cry_5"
+},
+{
+"answer": "Inside",
+"value": 16576,
+"source": "Inside_(video_game)"
+},
+{
+"answer": "Infamous",
+"value": 16442,
+"source": "Infamous_(series)"
+},
+{
+"answer": "SimCity",
+"value": 7497,
+"source": "SimCity_(1989_video_game)"
+},
+{
+"answer": "Final Fantasy Tactics",
+"value": 16419,
+"source": "Final_Fantasy_Tactics"
+},
+{
+"answer": "Halo 3",
+"value": 16378,
+"source": "Halo_3"
+},
+{
+"answer": "Return of the Obra Dinn",
+"value": 16326,
+"source": "Return_of_the_Obra_Dinn"
+},
+{
+"answer": "Parasite Eve",
+"value": 16265,
+"source": "Parasite_Eve_(video_game)"
+},
+{
+"answer": "Dead Space",
+"value": 12235,
+"source": "Dead_Space_(2023_video_game)"
+},
+{
+"answer": "Neopets",
+"value": 9525,
+"source": "Neopets"
+},
+{
+"answer": "Mario Party",
+"value": 3951,
+"source": "Mario_Party_(video_game)"
+},
+{
+"answer": "Ultrakill",
+"value": 16255,
+"source": "Ultrakill"
+},
+{
+"answer": "Mortal Kombat 11",
+"value": 16219,
+"source": "Mortal_Kombat_11"
+},
+{
+"answer": "Spider-Man: Miles Morales",
+"value": 16086,
+"source": "Marvel's_Spider-Man:_Miles_Morales"
+},
+{
+"answer": "A Way Out",
+"value": 15962,
+"source": "A_Way_Out"
+},
+{
+"answer": "Fallout 76",
+"value": 15923,
+"source": "Fallout_76"
+},
+{
+"answer": "Pokémon Sun and Moon",
+"value": 15854,
+"source": "Pokémon_Sun_and_Moon"
+},
+{
+"answer": "Street Fighter IV",
+"value": 15836,
+"source": "Street_Fighter_IV"
+},
+{
+"answer": "Omori",
+"value": 15821,
+"source": "Omori_(video_game)"
+},
+{
+"answer": "Uncharted: Drake's Fortune",
+"value": 15817,
+"source": "Uncharted:_Drake's_Fortune"
+},
+{
+"answer": "Human: Fall Flat",
+"value": 15806,
+"source": "Human:_Fall_Flat"
+},
+{
+"answer": "Brawl Stars",
+"value": 15802,
+"source": "Brawl_Stars"
+},
+{
+"answer": "Halo 2",
+"value": 15795,
+"source": "Halo_2"
+},
+{
+"answer": "Super Mario Bros. 3",
+"value": 15779,
+"source": "Super_Mario_Bros._3"
+},
+{
+"answer": "Resident Evil 3",
+"value": 15772,
+"source": "Resident_Evil_3_(2020_video_game)"
+},
+{
+"answer": "Far Cry 3",
+"value": 15769,
+"source": "Far_Cry_3"
+},
+{
+"answer": "EVE Online",
+"value": 15711,
+"source": "Eve_Online"
+},
+{
+"answer": "Sonic Adventure 2",
+"value": 15650,
+"source": "Sonic_Adventure_2"
+},
+{
+"answer": "The Wolf Among Us",
+"value": 15640,
+"source": "The_Wolf_Among_Us"
+},
+{
+"answer": "Marvel vs. Capcom",
+"value": 15596,
+"source": "Marvel_vs._Capcom"
+},
+{
+"answer": "Mario Tennis",
+"value": 3926,
+"source": "Mario_Tennis"
+},
+{
+"answer": "Xenogears",
+"value": 15549,
+"source": "Xenogears"
+},
+{
+"answer": "Persona 3 Reload",
+"value": 15548,
+"source": "Persona_3_Reload"
+},
+{
+"answer": "Halo: Reach",
+"value": 15547,
+"source": "Halo:_Reach"
+},
+{
+"answer": "13 Sentinels: Aegis Rim",
+"value": 15455,
+"source": "13_Sentinels:_Aegis_Rim"
+},
+{
+"answer": "Path of Exile 2",
+"value": 15413,
+"source": "Path_of_Exile_2"
+},
+{
+"answer": "Quantum Break",
+"value": 15382,
+"source": "Quantum_Break"
+},
+{
+"answer": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+"value": 15353,
+"source": "S.T.A.L.K.E.R._2:_Heart_of_Chornobyl"
+},
+{
+"answer": "Def Jam: Fight for NY",
+"value": 15327,
+"source": "Def_Jam:_Fight_for_NY"
+},
+{
+"answer": "Project Zomboid",
+"value": 15252,
+"source": "Project_Zomboid"
+},
+{
+"answer": "Peak",
+"value": 15238,
+"source": "Peak_(video_game)"
+},
+{
+"answer": "NBA 2K",
+"value": 2213,
+"source": "NBA_2K_(video_game)"
+},
+{
+"answer": "Call of Duty: Advanced Warfare",
+"value": 15150,
+"source": "Call_of_Duty:_Advanced_Warfare"
+},
+{
+"answer": "Left 4 Dead 2",
+"value": 15045,
+"source": "Left_4_Dead_2"
+},
+{
+"answer": "Half-Life: Alyx",
+"value": 15003,
+"source": "Half-Life:_Alyx"
+},
+{
+"answer": "Papers, Please",
+"value": 15001,
+"source": "Papers,_Please"
+},
+{
+"answer": "Octopath Traveler",
+"value": 14982,
+"source": "Octopath_Traveler"
+},
+{
+"answer": "Forza Horizon 5",
+"value": 14901,
+"source": "Forza_Horizon_5"
+},
+{
+"answer": "Outer Worlds",
+"value": 14850,
+"source": "The_Outer_Worlds"
+},
+{
+"answer": "Valheim",
+"value": 14839,
+"source": "Valheim"
+},
+{
+"answer": "Minecraft: Story Mode",
+"value": 14822,
+"source": "Minecraft:_Story_Mode"
+},
+{
+"answer": "Arc Raiders",
+"value": 14774,
+"source": "ARC_Raiders"
+},
+{
+"answer": "Monkey Island",
+"value": 14769,
+"source": "Monkey_Island"
+},
+{
+"answer": "Need for Speed: Underground 2",
+"value": 14360,
+"source": "Need_for_Speed:_Underground_2"
+},
+{
+"answer": "Worms",
+"value": 16976,
+"source": "Worms_(series)"
+},
+{
+"answer": "Hotline Miami",
+"value": 14272,
+"source": "Hotline_Miami"
+},
+{
+"answer": "Atomic Heart",
+"value": 14266,
+"source": "Atomic_Heart"
+},
+{
+"answer": "South of Midnight",
+"value": 14224,
+"source": "South_of_Midnight"
+},
+{
+"answer": "Jackbox",
+"value": 5374,
+"source": "Jackbox_Games"
+},
+{
+"answer": "Battlefield 1",
+"value": 14151,
+"source": "Battlefield_1"
+},
+{
+"answer": "Dark Souls III",
+"value": 13987,
+"source": "Dark_Souls_III"
+},
+{
+"answer": "Metal Gear Solid: Peace Walker",
+"value": 13975,
+"source": "Metal_Gear_Solid:_Peace_Walker"
+},
+{
+"answer": "Hello Neighbor",
+"value": 13956,
+"source": "Hello_Neighbor"
+},
+{
+"answer": "Divinity: Original Sin 2",
+"value": 13915,
+"source": "Divinity:_Original_Sin_II"
+},
+{
+"answer": "Crisis Core: Final Fantasy VII",
+"value": 13910,
+"source": "Crisis_Core:_Final_Fantasy_VII"
+},
+{
+"answer": "Ico",
+"value": 13866,
+"source": "Ico"
+},
+{
+"answer": "Age of Empires II",
+"value": 13858,
+"source": "Age_of_Empires_II"
+},
+{
+"answer": "Legacy of Kain",
+"value": 13844,
+"source": "Legacy_of_Kain"
+},
+{
+"answer": "Vampire Survivors",
+"value": 13840,
+"source": "Vampire_Survivors"
+},
+{
+"answer": "Metroid Prime",
+"value": 13837,
+"source": "Metroid_Prime"
+},
+{
+"answer": "Zork",
+"value": 15497,
+"source": "Zork"
+},
+{
+"answer": "Ratchet & Clank: Rift Apart",
+"value": 13826,
+"source": "Ratchet_&_Clank:_Rift_Apart"
+},
+{
+"answer": "Infamous Second Son",
+"value": 13794,
+"source": "Infamous_Second_Son"
+},
+{
+"answer": "A Plague Tale: Innocence",
+"value": 13793,
+"source": "A_Plague_Tale:_Innocence"
+},
+{
+"answer": "The Last of Us Part I",
+"value": 13742,
+"source": "The_Last_of_Us_Part_I"
+},
+{
+"answer": "Game & Watch",
+"value": 13740,
+"source": "Game_&_Watch"
+},
+{
+"answer": "Dark Souls II",
+"value": 13719,
+"source": "Dark_Souls_II"
+},
+{
+"answer": "Escape from Tarkov",
+"value": 19156,
+"source": "Escape_from_Tarkov"
+},
+{
+"answer": "Dante's Inferno",
+"value": 13712,
+"source": "Dante's_Inferno_(video_game)"
+},
+{
+"answer": "Slay the Spire",
+"value": 13643,
+"source": "Slay_the_Spire"
+},
+{
+"answer": "Cyberpunk 2077: Phantom Liberty",
+"value": 13625,
+"source": "Cyberpunk_2077:_Phantom_Liberty"
+},
+{
+"answer": "Jet Set Radio",
+"value": 13605,
+"source": "Jet_Set_Radio"
+},
+{
+"answer": "Halo 5: Guardians",
+"value": 13503,
+"source": "Halo_5:_Guardians"
+},
+{
+"answer": "Cities: Skylines",
+"value": 13502,
+"source": "Cities:_Skylines"
+},
+{
+"answer": "Pokémon Platinum",
+"value": 13492,
+"source": "Pokémon_Platinum"
+},
+{
+"answer": "Pokémon Mystery Dungeon",
+"value": 13490,
+"source": "Pokémon_Mystery_Dungeon"
+},
+{
+"answer": "Super Mario Sunshine",
+"value": 13444,
+"source": "Super_Mario_Sunshine"
+},
+{
+"answer": "Uncharted 2: Among Thieves",
+"value": 13421,
+"source": "Uncharted_2:_Among_Thieves"
+},
+{
+"answer": "Metro: Last Light",
+"value": 13397,
+"source": "Metro:_Last_Light"
+},
+{
+"answer": "Final Fantasy XIV",
+"value": 13384,
+"source": "Final_Fantasy_XIV_(2010_video_game)"
+},
+{
+"answer": "Duke Nukem 3D",
+"value": 13378,
+"source": "Duke_Nukem_3D"
+},
+{
+"answer": "Super Smash Bros. Melee",
+"value": 13372,
+"source": "Super_Smash_Bros._Melee"
+},
+{
+"answer": "Midnight Club 3: Dub Edition",
+"value": 13332,
+"source": "Midnight_Club_3:_Dub_Edition"
+},
+{
+"answer": "Bayonetta",
+"value": 13331,
+"source": "Bayonetta"
+},
+{
+"answer": "Devil May Cry 5",
+"value": 13240,
+"source": "Devil_May_Cry_5"
+},
+{
+"answer": "The Evil Within",
+"value": 13202,
+"source": "The_Evil_Within"
+},
+{
+"answer": "Hearthstone",
+"value": 8123,
+"source": "Hearthstone"
+},
+{
+"answer": "Planescape: Torment",
+"value": 13183,
+"source": "Planescape:_Torment"
+},
+{
+"answer": "Kingdom Hearts II",
+"value": 13179,
+"source": "Kingdom_Hearts_II"
+},
+{
+"answer": "Dragon Age: Origins",
+"value": 13154,
+"source": "Dragon_Age:_Origins"
+},
+{
+"answer": "Dead Island 2",
+"value": 13141,
+"source": "Dead_Island_2"
+},
+{
+"answer": "MultiVersus",
+"value": 13128,
+"source": "MultiVersus"
+},
+{
+"answer": "Dwarf Fortress",
+"value": 13027,
+"source": "Dwarf_Fortress"
+},
+{
+"answer": "Silent Hill 3",
+"value": 13002,
+"source": "Silent_Hill_3"
+},
+{
+"answer": "Dragon Age: Inquisition",
+"value": 12977,
+"source": "Dragon_Age:_Inquisition"
+},
+{
+"answer": "Gotham Knights",
+"value": 12964,
+"source": "Gotham_Knights_(TV_series)"
+},
+{
+"answer": "War Thunder",
+"value": 12924,
+"source": "War_Thunder"
+},
+{
+"answer": "Monster Hunter Wilds",
+"value": 12923,
+"source": "Monster_Hunter_Wilds"
+},
+{
+"answer": "Devil May Cry",
+"value": 12920,
+"source": "Devil_May_Cry_(video_game)"
+},
+{
+"answer": "Skylanders",
+"value": 12893,
+"source": "Skylanders"
+},
+{
+"answer": "Dead Cells",
+"value": 12865,
+"source": "Dead_Cells"
+},
+{
+"answer": "Watch Dogs 2",
+"value": 12863,
+"source": "Watch_Dogs_2"
+},
+{
+"answer": "A Link Between Worlds",
+"value": 12829,
+"source": "The_Legend_of_Zelda:_A_Link_Between_Worlds"
+},
+{
+"answer": "Factorio",
+"value": 12829,
+"source": "Factorio"
+},
+{
+"answer": "Let's Go Pikachu",
+"value": 12770,
+"source": "Pokémon:_Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!"
+},
+{
+"answer": "Ghost Recon Wildlands",
+"value": 12685,
+"source": "Tom_Clancy's_Ghost_Recon_Wildlands"
+},
+{
+"answer": "Zelda II: The Adventure of Link",
+"value": 12680,
+"source": "Zelda_II:_The_Adventure_of_Link"
+},
+{
+"answer": "The Warriors",
+"value": 12675,
+"source": "The_Warriors_(video_game)"
+},
+{
+"answer": "Amnesia: The Dark Descent",
+"value": 12592,
+"source": "Amnesia:_The_Dark_Descent"
+},
+{
+"answer": "Second Life",
+"value": 18764,
+"source": "Second_Life"
+},
+{
+"answer": "Katamari Damacy",
+"value": 12583,
+"source": "Katamari_Damacy"
+},
+{
+"answer": "Dragon Quest XI",
+"value": 12574,
+"source": "Dragon_Quest_XI"
+},
+{
+"answer": "The Division",
+"value": 12565,
+"source": "Tom_Clancy's_The_Division"
+},
+{
+"answer": "Hitman: Blood Money",
+"value": 12472,
+"source": "Hitman:_Blood_Money"
+},
+{
+"answer": "Prototype",
+"value": 12459,
+"source": "Prototype_(video_game)"
+},
+{
+"answer": "Oracle of Seasons",
+"value": 12456,
+"source": "The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages"
+},
+{
+"answer": "Red Alert",
+"value": 12444,
+"source": "Command_&_Conquer:_Red_Alert"
+},
+{
+"answer": "007: Nightfire",
+"value": 12383,
+"source": "James_Bond_007:_Nightfire"
+},
+{
+"answer": "Metroid Dread",
+"value": 12338,
+"source": "Metroid_Dread"
+},
+{
+"answer": "Wizardry",
+"value": 12195,
+"source": "Wizardry_(video_game_series)"
+},
+{
+"answer": "Marvel's Avengers",
+"value": 12162,
+"source": "Marvel's_Avengers_(video_game)"
+},
+{
+"answer": "Palworld",
+"value": 14628,
+"source": "Palworld"
+},
+{
+"answer": "Duke Nukem Forever",
+"value": 12086,
+"source": "Duke_Nukem_Forever"
+},
+{
+"answer": "Scarface: The World Is Yours",
+"value": 12085,
+"source": "Scarface:_The_World_Is_Yours"
+},
+{
+"answer": "Doom II",
+"value": 12050,
+"source": "Doom_II"
+},
+{
+"answer": "The Minish Cap",
+"value": 12044,
+"source": "The_Legend_of_Zelda:_The_Minish_Cap"
+},
+{
+"answer": "Sifu",
+"value": 12000,
+"source": "Sifu_(video_game)"
+},
+{
+"answer": "Star Wars: The Force Unleashed",
+"value": 11959,
+"source": "Star_Wars:_The_Force_Unleashed"
+},
+{
+"answer": "Deathloop",
+"value": 11954,
+"source": "Deathloop"
+},
+{
+"answer": "Xenoblade Chronicles 3",
+"value": 11949,
+"source": "Xenoblade_Chronicles_3"
+},
+{
+"answer": "Tom Clancy's The Division 2",
+"value": 11914,
+"source": "Tom_Clancy's_The_Division_2"
+},
+{
+"answer": "Lemmings",
+"value": 13607,
+"source": "Lemmings_(video_game)"
+},
+{
+"answer": "Civilization VI",
+"value": 11884,
+"source": "Civilization_VI"
+},
+{
+"answer": "The Witness",
+"value": 11868,
+"source": "The_Witness_(2016_video_game)"
+},
+{
+"answer": ".hack",
+"value": 11861,
+"source": ".hack_(video_game_series)"
+},
+{
+"answer": "FIFA 23",
+"value": 11792,
+"source": "FIFA_23"
+},
+{
+"answer": "Pokémon Crystal",
+"value": 11768,
+"source": "Pokémon_Crystal"
+},
+{
+"answer": "Uncharted 3: Drake's Deception",
+"value": 11763,
+"source": "Uncharted_3:_Drake's_Deception"
+},
+{
+"answer": "Marvel's Guardians of the Galaxy",
+"value": 11743,
+"source": "Marvel's_Guardians_of_the_Galaxy"
+},
+{
+"answer": "Fire Emblem Awakening",
+"value": 11658,
+"source": "Fire_Emblem_Awakening"
+},
+{
+"answer": "Helldivers",
+"value": 13859,
+"source": "Helldivers"
+},
+{
+"answer": "Where in the World Is Carmen Sandiego?",
+"value": 5212,
+"source": "Where_in_the_World_Is_Carmen_Sandiego?_(1985_video_game)"
+},
+{
+"answer": "Monopoly Go!",
+"value": 11451,
+"source": "Monopoly_Go!"
+},
+{
+"answer": "Sonic Frontiers",
+"value": 11377,
+"source": "Sonic_Frontiers"
+},
+{
+"answer": "Hellblade",
+"value": 11352,
+"source": "Hellblade:_Senua's_Sacrifice"
+},
+{
+"answer": "Journey",
+"value": 11330,
+"source": "Journey_(2012_video_game)"
+},
+{
+"answer": "Virtua Fighter",
+"value": 10373,
+"source": "Virtua_Fighter"
+},
+{
+"answer": "Guilty Gear",
+"value": 11299,
+"source": "Guilty_Gear"
+},
+{
+"answer": "Yoshi's Island",
+"value": 11238,
+"source": "Yoshi's_Island"
+},
+{
+"answer": "Super Meat Boy",
+"value": 11206,
+"source": "Super_Meat_Boy"
+},
+{
+"answer": "Ultima",
+"value": 16741,
+"source": "Ultima_(series)"
+},
+{
+"answer": "Wolfenstein",
+"value": 11199,
+"source": "Wolfenstein_(2009_video_game)"
+},
+{
+"answer": "Black & White",
+"value": 11121,
+"source": "Black_&_White_(video_game)"
+},
+{
+"answer": "Untitled Goose Game",
+"value": 11074,
+"source": "Untitled_Goose_Game"
+},
+{
+"answer": "A Plague Tale: Requiem",
+"value": 11067,
+"source": "A_Plague_Tale:_Requiem"
+},
+{
+"answer": "Mortal Kombat X",
+"value": 11050,
+"source": "Mortal_Kombat_X"
+},
+{
+"answer": "ARK",
+"value": 15032,
+"source": "Ark:_Survival_Evolved"
+},
+{
+"answer": "Star Wars Battlefront",
+"value": 4117,
+"source": "Star_Wars:_Battlefront_(2004_video_game)"
+},
+{
+"answer": "Braid",
+"value": 11012,
+"source": "Braid_(video_game)"
+},
+{
+"answer": "The Getaway",
+"value": 11001,
+"source": "The_Getaway_(video_game)"
+},
+{
+"answer": "Returnal",
+"value": 10982,
+"source": "Returnal"
+},
+{
+"answer": "Phasmophobia",
+"value": 14088,
+"source": "Phasmophobia_(video_game)"
+},
+{
+"answer": "Halo 4",
+"value": 10977,
+"source": "Halo_4"
+},
+{
+"answer": "Titanfall 2",
+"value": 10962,
+"source": "Titanfall_2"
+},
+{
+"answer": "Deus Ex: Human Revolution",
+"value": 10960,
+"source": "Deus_Ex:_Human_Revolution"
+},
+{
+"answer": "Halo 3: ODST",
+"value": 10944,
+"source": "Halo_3:_ODST"
+},
+{
+"answer": "Grim Fandango",
+"value": 10920,
+"source": "Grim_Fandango"
+},
+{
+"answer": "Mario & Luigi",
+"value": 10907,
+"source": "Mario_&_Luigi"
+},
+{
+"answer": "Need for Speed: Underground",
+"value": 10847,
+"source": "Need_for_Speed:_Underground"
+},
+{
+"answer": "Pikmin",
+"value": 5773,
+"source": "Pikmin_(video_game)"
+},
+{
+"answer": "Blasphemous",
+"value": 10830,
+"source": "Blasphemous_(video_game)"
+},
+{
+"answer": "WWE SmackDown! Here Comes the Pain",
+"value": 10818,
+"source": "WWE_SmackDown!_Here_Comes_the_Pain"
+},
+{
+"answer": "Lego Marvel Super Heroes",
+"value": 10814,
+"source": "Lego_Marvel_Super_Heroes"
+},
+{
+"answer": "Star Wars Battlefront II",
+"value": 10797,
+"source": "Star_Wars_Battlefront_II_(2017_video_game)"
+},
+{
+"answer": "The Outer Worlds 2",
+"value": 10788,
+"source": "The_Outer_Worlds_2"
+},
+{
+"answer": "Baldi's Basics",
+"value": 10770,
+"source": "Baldi's_Basics_in_Education_and_Learning"
+},
+{
+"answer": "Cookie Clicker",
+"value": 17431,
+"source": "Cookie_Clicker"
+},
+{
+"answer": "RimWorld",
+"value": 10757,
+"source": "RimWorld"
+},
+{
+"answer": "Super Mario Galaxy 2",
+"value": 10755,
+"source": "Super_Mario_Galaxy_2"
+},
+{
+"answer": "Command & Conquer",
+"value": 7042,
+"source": "Command_&_Conquer_(1995_video_game)"
+},
+{
+"answer": "Assetto Corsa",
+"value": 10754,
+"source": "Assetto_Corsa"
+},
+{
+"answer": "Pitfall",
+"value": 6194,
+"source": "Pitfall!"
+},
+{
+"answer": "Halo: The Master Chief Collection",
+"value": 10716,
+"source": "Halo:_The_Master_Chief_Collection"
+},
+{
+"answer": "Super Mario RPG",
+"value": 10701,
+"source": "Super_Mario_RPG"
+},
+{
+"answer": "Injustice 2",
+"value": 10619,
+"source": "Injustice_2"
+},
+{
+"answer": "Fruit Ninja",
+"value": 4526,
+"source": "Fruit_Ninja"
+},
+{
+"answer": "Xenosaga",
+"value": 10603,
+"source": "Xenosaga"
+},
+{
+"answer": "Diablo II",
+"value": 10591,
+"source": "Diablo_II"
+},
+{
+"answer": "Night in the Woods",
+"value": 10584,
+"source": "Night_in_the_Woods"
+},
+{
+"answer": "Pentiment",
+"value": 10569,
+"source": "Pentiment_(video_game)"
+},
+{
+"answer": "God of War: Chains of Olympus",
+"value": 10540,
+"source": "God_of_War:_Chains_of_Olympus"
+},
+{
+"answer": "Gears 5",
+"value": 10521,
+"source": "Gears_5"
+},
+{
+"answer": "BioShock 2",
+"value": 10514,
+"source": "BioShock_2"
+},
+{
+"answer": "Thief: The Dark Project",
+"value": 10506,
+"source": "Thief:_The_Dark_Project"
+},
+{
+"answer": "Kerbal Space Program",
+"value": 10480,
+"source": "Kerbal_Space_Program"
+},
+{
+"answer": "Ori and the Blind Forest",
+"value": 10440,
+"source": "Ori_and_the_Blind_Forest"
+},
+{
+"answer": "Super Mario Land",
+"value": 10432,
+"source": "Super_Mario_Land"
+},
+{
+"answer": "Asura's Wrath",
+"value": 10424,
+"source": "Asura's_Wrath"
+},
+{
+"answer": "Limbo",
+"value": 10417,
+"source": "Limbo_(video_game)"
+},
+{
+"answer": "Marvel: Ultimate Alliance",
+"value": 10414,
+"source": "Marvel:_Ultimate_Alliance"
+},
+{
+"answer": "Monopoly",
+"value": 10403,
+"source": "Monopoly"
+},
+{
+"answer": "Dishonored 2",
+"value": 10356,
+"source": "Dishonored_2"
+},
+{
+"answer": "Dragon Ball: Sparking! Zero",
+"value": 10354,
+"source": "Dragon_Ball:_Sparking!_Zero"
+},
+{
+"answer": "Warhammer 40,000: Dawn of War",
+"value": 10327,
+"source": "Warhammer_40,000:_Dawn_of_War"
+},
+{
+"answer": "Double Dragon",
+"value": 6091,
+"source": "Double_Dragon_(video_game)"
+},
+{
+"answer": "Castlevania: Lords of Shadow",
+"value": 10321,
+"source": "Castlevania:_Lords_of_Shadow"
+},
+{
+"answer": "The Elder Scrolls Online",
+"value": 10312,
+"source": "The_Elder_Scrolls_Online"
+},
+{
+"answer": "Avowed",
+"value": 10302,
+"source": "Avowed"
+},
+{
+"answer": "Kirby and the Forgotten Land",
+"value": 10287,
+"source": "Kirby_and_the_Forgotten_Land"
+},
+{
+"answer": "Crash Bandicoot 4: It's About Time",
+"value": 10248,
+"source": "Crash_Bandicoot_4:_It's_About_Time"
+},
+{
+"answer": "Rec Room",
+"value": 10242,
+"source": "Rec_Room_(video_game)"
+},
+{
+"answer": "Pillars of Eternity",
+"value": 10226,
+"source": "Pillars_of_Eternity"
+},
+{
+"answer": "Burnout",
+"value": 9590,
+"source": "Burnout_(series)"
+},
+{
+"answer": "Rayman Legends",
+"value": 10204,
+"source": "Rayman_Legends"
+},
+{
+"answer": "Darksiders",
+"value": 10204,
+"source": "Darksiders"
+},
+{
+"answer": "Super Mario 3D World",
+"value": 10200,
+"source": "Super_Mario_3D_World"
+},
+{
+"answer": "Elite Dangerous",
+"value": 10155,
+"source": "Elite_Dangerous"
+},
+{
+"answer": "Star Ocean",
+"value": 10139,
+"source": "Star_Ocean"
+},
+{
+"answer": "NiGHTS into Dreams",
+"value": 10137,
+"source": "Nights_into_Dreams"
+},
+{
+"answer": "Star Fox 64",
+"value": 10132,
+"source": "Star_Fox_64"
+},
+{
+"answer": "Super Smash Bros. Brawl",
+"value": 10125,
+"source": "Super_Smash_Bros._Brawl"
+},
+{
+"answer": "The Witcher 2: Assassins of Kings",
+"value": 10123,
+"source": "The_Witcher_2:_Assassins_of_Kings"
+},
+{
+"answer": "New Super Mario Bros.",
+"value": 10092,
+"source": "New_Super_Mario_Bros."
+},
+{
+"answer": "The Callisto Protocol",
+"value": 10081,
+"source": "The_Callisto_Protocol"
+},
+{
+"answer": "Tekken 7",
+"value": 10058,
+"source": "Tekken_7"
+},
+{
+"answer": "Shadow the Hedgehog",
+"value": 10049,
+"source": "Shadow_the_Hedgehog_(video_game)"
+},
+{
+"answer": "Dragon's Dogma 2",
+"value": 10037,
+"source": "Dragon's_Dogma_2"
+},
+{
+"answer": "The Dark Pictures Anthology: Man of Medan",
+"value": 10015,
+"source": "The_Dark_Pictures_Anthology:_Man_of_Medan"
+},
+{
+"answer": "Serious Sam",
+"value": 9962,
+"source": "Serious_Sam"
+},
+{
+"answer": "Dragon Quest VIII",
+"value": 9935,
+"source": "Dragon_Quest_VIII"
+},
+{
+"answer": "Baldur's Gate II",
+"value": 9932,
+"source": "Baldur's_Gate_II:_Shadows_of_Amn"
+},
+{
+"answer": "Warcraft II",
+"value": 9881,
+"source": "Warcraft_II:_Tides_of_Darkness"
+},
+{
+"answer": "The Godfather",
+"value": 9871,
+"source": "The_Godfather_(2006_video_game)"
+},
+{
+"answer": "Might and Magic",
+"value": 9767,
+"source": "Might_and_Magic"
+},
+{
+"answer": "Tiger Woods PGA Tour",
+"value": 3930,
+"source": "PGA_Tour_(video_game_series)"
+},
+{
+"answer": "Diablo III",
+"value": 9734,
+"source": "Diablo_III"
+},
+{
+"answer": "Phantasy Star Online",
+"value": 9701,
+"source": "Phantasy_Star_Online"
+},
+{
+"answer": "Borderlands 2",
+"value": 9697,
+"source": "Borderlands_2"
+},
+{
+"answer": "Grounded",
+"value": 9659,
+"source": "Grounded_(video_game)"
+},
+{
+"answer": "Fire Emblem Engage",
+"value": 9641,
+"source": "Fire_Emblem_Engage"
+},
+{
+"answer": "Chrono Cross",
+"value": 9616,
+"source": "Chrono_Cross"
+},
+{
+"answer": "Sons of the Forest",
+"value": 9615,
+"source": "Sons_of_the_Forest"
+},
+{
+"answer": "Rust",
+"value": 12539,
+"source": "Rust_(video_game)"
+},
+{
+"answer": "Inscryption",
+"value": 9605,
+"source": "Inscryption"
+},
+{
+"answer": "Suikoden",
+"value": 9589,
+"source": "Suikoden"
+},
+{
+"answer": "Rayman Origins",
+"value": 9579,
+"source": "Rayman_Origins"
+},
+{
+"answer": "Battlefield 3",
+"value": 9578,
+"source": "Battlefield_3"
+},
+{
+"answer": "Crysis",
+"value": 9574,
+"source": "Crysis_(video_game)"
+},
+{
+"answer": "Psychonauts",
+"value": 9551,
+"source": "Psychonauts"
+},
+{
+"answer": "Hi-Fi Rush",
+"value": 9548,
+"source": "Hi-Fi_Rush"
+},
+{
+"answer": "Gears of War 3",
+"value": 9458,
+"source": "Gears_of_War_3"
+},
+{
+"answer": "Fable II",
+"value": 9452,
+"source": "Fable_II"
+},
+{
+"answer": "Deus Ex: Mankind Divided",
+"value": 9428,
+"source": "Deus_Ex:_Mankind_Divided"
+},
+{
+"answer": "Dredge",
+"value": 9425,
+"source": "Dredge_(video_game)"
+},
+{
+"answer": "Black",
+"value": 9367,
+"source": "Black_(video_game)"
+},
+{
+"answer": "R.E.P.O.",
+"value": 9364,
+"source": "R.E.P.O."
+},
+{
+"answer": "Super Metroid",
+"value": 9353,
+"source": "Super_Metroid"
+},
+{
+"answer": "Killer Instinct",
+"value": 9342,
+"source": "Killer_Instinct"
+},
+{
+"answer": "Tales of Arise",
+"value": 9321,
+"source": "Tales_of_Arise"
+},
+{
+"answer": "WWE 2K25",
+"value": 9308,
+"source": "WWE_2K25"
+},
+{
+"answer": "Fallout 2",
+"value": 9283,
+"source": "Fallout_2"
+},
+{
+"answer": "Rampage",
+"value": 5440,
+"source": "Rampage_(video_game)"
+},
+{
+"answer": "Bendy and the Ink Machine",
+"value": 9280,
+"source": "Bendy_and_the_Ink_Machine"
+},
+{
+"answer": "Monster Hunter: World",
+"value": 9263,
+"source": "Monster_Hunter:_World"
+},
+{
+"answer": "Little Nightmares II",
+"value": 9259,
+"source": "Little_Nightmares_II"
+},
+{
+"answer": "Guitar Hero III: Legends of Rock",
+"value": 9228,
+"source": "Guitar_Hero_III:_Legends_of_Rock"
+},
+{
+"answer": "Lords of the Fallen",
+"value": 9218,
+"source": "Lords_of_the_Fallen_(2023_video_game)"
+},
+{
+"answer": "Dragon's Crown",
+"value": 9209,
+"source": "Dragon's_Crown"
+},
+{
+"answer": "Burnout Paradise",
+"value": 9198,
+"source": "Burnout_Paradise"
+},
+{
+"answer": "Mass Effect 3",
+"value": 9174,
+"source": "Mass_Effect_3"
+},
+{
+"answer": "Xenoblade Chronicles 2",
+"value": 9134,
+"source": "Xenoblade_Chronicles_2"
+},
+{
+"answer": "Fable III",
+"value": 9126,
+"source": "Fable_III"
+},
+{
+"answer": "Lego Star Wars: The Skywalker Saga",
+"value": 9117,
+"source": "Lego_Star_Wars:_The_Skywalker_Saga"
+},
+{
+"answer": "Disgaea",
+"value": 9098,
+"source": "Disgaea"
+},
+{
+"answer": "Unreal",
+"value": 9085,
+"source": "Unreal_(1998_video_game)"
+},
+{
+"answer": "Four Swords",
+"value": 9052,
+"source": "The_Legend_of_Zelda:_Four_Swords_Adventures"
+},
+{
+"answer": "Mass Effect 2",
+"value": 9049,
+"source": "Mass_Effect_2"
+},
+{
+"answer": "Phantom Hourglass",
+"value": 9048,
+"source": "The_Legend_of_Zelda:_Phantom_Hourglass"
+},
+{
+"answer": "The Last Guardian",
+"value": 9030,
+"source": "The_Last_Guardian"
+},
+{
+"answer": "Sonic Mania",
+"value": 9011,
+"source": "Sonic_Mania"
+},
+{
+"answer": "Battlefield 4",
+"value": 8997,
+"source": "Battlefield_4"
+},
+{
+"answer": "The Forest",
+"value": 8982,
+"source": "The_Forest_(video_game)"
+},
+{
+"answer": "DayZ",
+"value": 11529,
+"source": "DayZ_(video_game)"
+},
+{
+"answer": "Friday the 13th: The Game",
+"value": 8977,
+"source": "Friday_the_13th:_The_Game"
+},
+{
+"answer": "Stellaris",
+"value": 8945,
+"source": "Stellaris_(video_game)"
+},
+{
+"answer": "Delta Force",
+"value": 8932,
+"source": "Delta_Force_(2025_video_game)"
+},
+{
+"answer": "Ninja Gaiden",
+"value": 8929,
+"source": "Ninja_Gaiden_(2004_video_game)"
+},
+{
+"answer": "Ni no Kuni",
+"value": 8927,
+"source": "Ni_no_Kuni"
+},
+{
+"answer": "Sniper Elite",
+"value": 8906,
+"source": "Sniper_Elite"
+},
+{
+"answer": "Ninja Gaiden 4",
+"value": 8865,
+"source": "Ninja_Gaiden_4"
+},
+{
+"answer": "Black Desert Online",
+"value": 8863,
+"source": "Black_Desert_Online"
+},
+{
+"answer": "Dead Rising",
+"value": 8847,
+"source": "Dead_Rising_(video_game)"
+},
+{
+"answer": "Breakout",
+"value": 8828,
+"source": "Breakout_(video_game)"
+},
+{
+"answer": "Centipede",
+"value": 4979,
+"source": "Centipede_(video_game)"
+},
+{
+"answer": "Battlefield 2042",
+"value": 8794,
+"source": "Battlefield_2042"
+},
+{
+"answer": "Lost Odyssey",
+"value": 8776,
+"source": "Lost_Odyssey"
+},
+{
+"answer": "Saints Row: The Third",
+"value": 8750,
+"source": "Saints_Row:_The_Third"
+},
+{
+"answer": "Blue Dragon",
+"value": 8738,
+"source": "Blue_Dragon_(video_game)"
+},
+{
+"answer": "Cave Story",
+"value": 8737,
+"source": "Cave_Story"
+},
+{
+"answer": "Prince of Persia: Warrior Within",
+"value": 8734,
+"source": "Prince_of_Persia:_Warrior_Within"
+},
+{
+"answer": "Demon's Souls",
+"value": 8699,
+"source": "Demon's_Souls_(2020_video_game)"
+},
+{
+"answer": "Dying Light 2",
+"value": 8686,
+"source": "Dying_Light_2"
+},
+{
+"answer": "The Crew",
+"value": 8685,
+"source": "The_Crew_(video_game)"
+},
+{
+"answer": "Ridge Racer",
+"value": 8656,
+"source": "Ridge_Racer"
+},
+{
+"answer": "Driver",
+"value": 8634,
+"source": "Driver_(video_game)"
+},
+{
+"answer": "Warhammer 40,000: Darktide",
+"value": 8604,
+"source": "Warhammer_40,000:_Darktide"
+},
+{
+"answer": "The Finals",
+"value": 8562,
+"source": "The_Finals"
+},
+{
+"answer": "Gravity Rush",
+"value": 8547,
+"source": "Gravity_Rush"
+},
+{
+"answer": "Shovel Knight",
+"value": 8516,
+"source": "Shovel_Knight"
+},
+{
+"answer": "House of the Dead",
+"value": 8629,
+"source": "The_House_of_the_Dead"
+},
+{
+"answer": "Final Fight",
+"value": 8509,
+"source": "Final_Fight_(video_game)"
+},
+{
+"answer": "Saints Row 2",
+"value": 8507,
+"source": "Saints_Row_2"
+},
+{
+"answer": "Paperboy",
+"value": 4734,
+"source": "Paperboy_(video_game)"
+},
+{
+"answer": "Quake II",
+"value": 8459,
+"source": "Quake_II"
+},
+{
+"answer": "Legend of Dragoon",
+"value": 8440,
+"source": "The_Legend_of_Dragoon"
+},
+{
+"answer": "Driver: San Francisco",
+"value": 8430,
+"source": "Driver:_San_Francisco"
+},
+{
+"answer": "Dave the Diver",
+"value": 8414,
+"source": "Dave_the_Diver"
+},
+{
+"answer": "Shenmue",
+"value": 8413,
+"source": "Shenmue_(video_game)"
+},
+{
+"answer": "Outlast 2",
+"value": 8387,
+"source": "Outlast_2"
+},
+{
+"answer": "Papa's Pizzeria",
+"value": 8367,
+"source": "Papa_Louie"
+},
+{
+"answer": "Dino Crisis",
+"value": 8348,
+"source": "Dino_Crisis_(video_game)"
+},
+{
+"answer": "New World",
+"value": 8342,
+"source": "New_World_(video_game)"
+},
+{
+"answer": "EverQuest",
+"value": 11132,
+"source": "EverQuest"
+},
+{
+"answer": "Pokémon Colosseum",
+"value": 8298,
+"source": "Pokémon_Colosseum"
+},
+{
+"answer": "Age of Mythology",
+"value": 8236,
+"source": "Age_of_Mythology"
+},
+{
+"answer": "Sea of Thieves",
+"value": 10737,
+"source": "Sea_of_Thieves"
+},
+{
+"answer": "The Long Dark",
+"value": 8230,
+"source": "The_Long_Dark"
+},
+{
+"answer": "Devil May Cry 3: Dante's Awakening",
+"value": 8223,
+"source": "Devil_May_Cry_3:_Dante's_Awakening"
+},
+{
+"answer": "Vagrant Story",
+"value": 8182,
+"source": "Vagrant_Story"
+},
+{
+"answer": "E.T. the Extra-Terrestrial",
+"value": 8112,
+"source": "E.T._the_Extra-Terrestrial_(video_game)"
+},
+{
+"answer": "Soulcalibur II",
+"value": 8091,
+"source": "Soulcalibur_II"
+},
+{
+"answer": "Rage",
+"value": 8052,
+"source": "Rage_(video_game)"
+},
+{
+"answer": "Nioh",
+"value": 8044,
+"source": "Nioh"
+},
+{
+"answer": "7 Days to Die",
+"value": 8043,
+"source": "7_Days_to_Die"
+},
+{
+"answer": "Grounded 2",
+"value": 8043,
+"source": "Grounded_2"
+},
+{
+"answer": "True Crime: Streets of LA",
+"value": 8042,
+"source": "True_Crime:_Streets_of_LA"
+},
+{
+"answer": "Spirit Tracks",
+"value": 8014,
+"source": "The_Legend_of_Zelda:_Spirit_Tracks"
+},
+{
+"answer": "Hunt: Showdown",
+"value": 8003,
+"source": "Hunt:_Showdown"
+},
+{
+"answer": "Sonic Heroes",
+"value": 7991,
+"source": "Sonic_Heroes"
+},
+{
+"answer": "Burnout 3: Takedown",
+"value": 7982,
+"source": "Burnout_3:_Takedown"
+},
+{
+"answer": "Lego Batman",
+"value": 7961,
+"source": "Lego_Batman:_The_Videogame"
+},
+{
+"answer": "Forspoken",
+"value": 7953,
+"source": "Forspoken"
+},
+{
+"answer": "Batman: The Telltale Series",
+"value": 7950,
+"source": "Batman:_The_Telltale_Series"
+},
+{
+"answer": "Wipeout",
+"value": 7949,
+"source": "Wipeout_(video_game_series)"
+},
+{
+"answer": "Lego City Undercover",
+"value": 7918,
+"source": "Lego_City_Undercover"
+},
+{
+"answer": "Gears of War 2",
+"value": 7903,
+"source": "Gears_of_War_2"
+},
+{
+"answer": "Jet Set Radio Future",
+"value": 7893,
+"source": "Jet_Set_Radio_Future"
+},
+{
+"answer": "Path of Exile",
+"value": 10493,
+"source": "Path_of_Exile"
+},
+{
+"answer": "The Order: 1886",
+"value": 7847,
+"source": "The_Order:_1886"
+},
+{
+"answer": "The Lost Levels",
+"value": 7838,
+"source": "Super_Mario_Bros.:_The_Lost_Levels"
+},
+{
+"answer": "Splatoon 3",
+"value": 7807,
+"source": "Splatoon_3"
+},
+{
+"answer": "Advance Wars",
+"value": 7805,
+"source": "Advance_Wars"
+},
+{
+"answer": "Schedule I",
+"value": 7765,
+"source": "Schedule_I_(video_game)"
+},
+{
+"answer": "Ryse: Son of Rome",
+"value": 7763,
+"source": "Ryse:_Son_of_Rome"
+},
+{
+"answer": "Kirby's Dream Land",
+"value": 7750,
+"source": "Kirby's_Dream_Land"
+},
+{
+"answer": "Dead Space 2",
+"value": 7746,
+"source": "Dead_Space_2"
+},
+{
+"answer": "New Super Mario Bros. U",
+"value": 7737,
+"source": "New_Super_Mario_Bros._U"
+},
+{
+"answer": "Breath of Fire",
+"value": 7732,
+"source": "Breath_of_Fire"
+},
+{
+"answer": "Skies of Arcadia",
+"value": 7727,
+"source": "Skies_of_Arcadia"
+},
+{
+"answer": "Thief",
+"value": 7715,
+"source": "Thief_(series)"
+},
+{
+"answer": "Pizza Tower",
+"value": 7703,
+"source": "Pizza_Tower"
+},
+{
+"answer": "From Russia with Love",
+"value": 7691,
+"source": "From_Russia_with_Love_(video_game)"
+},
+{
+"answer": "Overcooked",
+"value": 6893,
+"source": "Overcooked"
+},
+{
+"answer": "Siren",
+"value": 7688,
+"source": "Siren_(video_game)"
+},
+{
+"answer": "Gauntlet",
+"value": 7678,
+"source": "Gauntlet_(1985_video_game)"
+},
+{
+"answer": "Psychonauts 2",
+"value": 7676,
+"source": "Psychonauts_2"
+},
+{
+"answer": "Riven",
+"value": 7675,
+"source": "Riven"
+},
+{
+"answer": "The Orange Box",
+"value": 7654,
+"source": "The_Orange_Box"
+},
+{
+"answer": "Crazy Taxi",
+"value": 7434,
+"source": "Crazy_Taxi_(video_game)"
+},
+{
+"answer": "Just Cause",
+"value": 7649,
+"source": "Just_Cause_(video_game_series)"
+},
+{
+"answer": "Sea of Stars",
+"value": 7645,
+"source": "Sea_of_Stars"
+},
+{
+"answer": "Shin Megami Tensei",
+"value": 7629,
+"source": "Shin_Megami_Tensei_(video_game)"
+},
+{
+"answer": "Kena: Bridge of Spirits",
+"value": 7625,
+"source": "Kena:_Bridge_of_Spirits"
+},
+{
+"answer": "Spyro Reignited Trilogy",
+"value": 7616,
+"source": "Spyro_Reignited_Trilogy"
+},
+{
+"answer": "Dragon Ball Z: Budokai Tenkaichi",
+"value": 7596,
+"source": "Dragon_Ball_Z:_Budokai_Tenkaichi"
+},
+{
+"answer": "Call of Duty: Mobile",
+"value": 7590,
+"source": "Call_of_Duty:_Mobile"
+},
+{
+"answer": "Diddy Kong Racing",
+"value": 7550,
+"source": "Diddy_Kong_Racing"
+},
+{
+"answer": "Rise of the Ronin",
+"value": 7546,
+"source": "Rise_of_the_Rōnin"
+},
+{
+"answer": "Lethal Company",
+"value": 9188,
+"source": "Lethal_Company"
+},
+{
+"answer": "Monster Hunter Rise",
+"value": 7545,
+"source": "Monster_Hunter_Rise"
+},
+{
+"answer": "Astro's Playroom",
+"value": 7533,
+"source": "Astro's_Playroom"
+},
+{
+"answer": "Farming Simulator",
+"value": 7490,
+"source": "Farming_Simulator"
+},
+{
+"answer": "Out Run",
+"value": 7468,
+"source": "Out_Run"
+},
+{
+"answer": "Redfall",
+"value": 7460,
+"source": "Redfall"
+},
+{
+"answer": "Myst",
+"value": 7928,
+"source": "Myst_(series)"
+},
+{
+"answer": "Quake III Arena",
+"value": 7450,
+"source": "Quake_III_Arena"
+},
+{
+"answer": "Donkey Kong 64",
+"value": 7425,
+"source": "Donkey_Kong_64"
+},
+{
+"answer": "Once Human",
+"value": 7421,
+"source": "Once_Human_(video_game)"
+},
+{
+"answer": "Super Mario All-Stars",
+"value": 7410,
+"source": "Super_Mario_All-Stars"
+},
+{
+"answer": "Gran Turismo 4",
+"value": 7397,
+"source": "Gran_Turismo_4"
+},
+{
+"answer": "Enter the Matrix",
+"value": 7391,
+"source": "Enter_the_Matrix"
+},
+{
+"answer": "OneShot",
+"value": 7391,
+"source": "OneShot"
+},
+{
+"answer": "Life Is Strange 2",
+"value": 7379,
+"source": "Life_Is_Strange_2"
+},
+{
+"answer": "Ultima Online",
+"value": 7353,
+"source": "Ultima_Online"
+},
+{
+"answer": "The Sims 3",
+"value": 7325,
+"source": "The_Sims_3"
+},
+{
+"answer": "Sonic Generations",
+"value": 7256,
+"source": "Sonic_Generations"
+},
+{
+"answer": "Dragon Ball FighterZ",
+"value": 7236,
+"source": "Dragon_Ball_FighterZ"
+},
+{
+"answer": "Dark Cloud",
+"value": 7234,
+"source": "Dark_Cloud"
+},
+{
+"answer": "Medal of Honor: Frontline",
+"value": 7222,
+"source": "Medal_of_Honor:_Frontline"
+},
+{
+"answer": "The Talos Principle",
+"value": 7221,
+"source": "The_Talos_Principle"
+},
+{
+"answer": "Tunic",
+"value": 7215,
+"source": "Tunic_(video_game)"
+},
+{
+"answer": "Link's Awakening",
+"value": 7203,
+"source": "The_Legend_of_Zelda:_Link's_Awakening_(2019_video_game)"
+},
+{
+"answer": "Tenchu",
+"value": 7183,
+"source": "Tenchu"
+},
+{
+"answer": "Words with Friends",
+"value": 2743,
+"source": "Words_with_Friends"
+},
+{
+"answer": "Theme Park",
+"value": 7183,
+"source": "Theme_Park_(video_game)"
+},
+{
+"answer": "Quake",
+"value": 7167,
+"source": "Quake_(series)"
+},
+{
+"answer": "Goat Simulator",
+"value": 7139,
+"source": "Goat_Simulator"
+},
+{
+"answer": "Soulcalibur",
+"value": 6503,
+"source": "Soulcalibur_(video_game)"
+},
+{
+"answer": "Metroid Fusion",
+"value": 7124,
+"source": "Metroid_Fusion"
+},
+{
+"answer": "Naruto: Ultimate Ninja Storm",
+"value": 7110,
+"source": "Naruto:_Ultimate_Ninja_Storm"
+},
+{
+"answer": "Mario Kart Wii",
+"value": 7107,
+"source": "Mario_Kart_Wii"
+},
+{
+"answer": "Star Fox Adventures",
+"value": 7063,
+"source": "Star_Fox_Adventures"
+},
+{
+"answer": "Borderlands 3",
+"value": 7046,
+"source": "Borderlands_3"
+},
+{
+"answer": "Wii Sports Resort",
+"value": 7040,
+"source": "Wii_Sports_Resort"
+},
+{
+"answer": "Old School RuneScape",
+"value": 7036,
+"source": "Old_School_RuneScape"
+},
+{
+"answer": "Luigi's Mansion: Dark Moon",
+"value": 7035,
+"source": "Luigi's_Mansion:_Dark_Moon"
+},
+{
+"answer": "Pikmin 4",
+"value": 7023,
+"source": "Pikmin_4"
+},
+{
+"answer": "Satisfactory",
+"value": 7021,
+"source": "Satisfactory"
+},
+{
+"answer": "New Super Mario Bros. Wii",
+"value": 7016,
+"source": "New_Super_Mario_Bros._Wii"
+},
+{
+"answer": "Paper Mario",
+"value": 6982,
+"source": "Paper_Mario_(video_game)"
+},
+{
+"answer": "Darkest Dungeon",
+"value": 6977,
+"source": "Darkest_Dungeon"
+},
+{
+"answer": "Heavenly Sword",
+"value": 6961,
+"source": "Heavenly_Sword"
+},
+{
+"answer": "Space Invaders",
+"value": 3312,
+"source": "Space_Invaders_(1999_video_game)"
+},
+{
+"answer": "Remnant II",
+"value": 6938,
+"source": "Remnant_2"
+},
+{
+"answer": "Crash Team Racing",
+"value": 6923,
+"source": "Crash_Team_Racing"
+},
+{
+"answer": "Crash Bandicoot N. Sane Trilogy",
+"value": 6903,
+"source": "Crash_Bandicoot_N._Sane_Trilogy"
+},
+{
+"answer": "Vampyr",
+"value": 6891,
+"source": "Vampyr_(video_game)"
+},
+{
+"answer": "Frostpunk",
+"value": 6885,
+"source": "Frostpunk"
+},
+{
+"answer": "Luigi's Mansion 3",
+"value": 6856,
+"source": "Luigi's_Mansion_3"
+},
+{
+"answer": "SCP – Containment Breach",
+"value": 6848,
+"source": "SCP_–_Containment_Breach"
+},
+{
+"answer": "Donkey Kong Country Returns",
+"value": 6842,
+"source": "Donkey_Kong_Country_Returns"
+},
+{
+"answer": "Life Is Strange: True Colors",
+"value": 6830,
+"source": "Life_Is_Strange:_True_Colors"
+},
+{
+"answer": "Bomberman",
+"value": 3983,
+"source": "Bomberman_(1983_video_game)"
+},
+{
+"answer": "Crash Bandicoot: Warped",
+"value": 6826,
+"source": "Crash_Bandicoot:_Warped"
+},
+{
+"answer": "XCOM: Enemy Unknown",
+"value": 6813,
+"source": "XCOM:_Enemy_Unknown"
+},
+{
+"answer": "Shadow of the Colossus",
+"value": 6785,
+"source": "Shadow_of_the_Colossus_(2018_video_game)"
+},
+{
+"answer": "XCOM 2",
+"value": 6766,
+"source": "XCOM_2"
+},
+{
+"answer": "Kirby's Return to Dream Land",
+"value": 6763,
+"source": "Kirby's_Return_to_Dream_Land"
+},
+{
+"answer": "This War of Mine",
+"value": 6745,
+"source": "This_War_of_Mine"
+},
+{
+"answer": "Excitebike",
+"value": 3661,
+"source": "Excitebike"
+},
+{
+"answer": "Jak II",
+"value": 6743,
+"source": "Jak_II"
+},
+{
+"answer": "Croc: Legend of the Gobbos",
+"value": 6735,
+"source": "Croc:_Legend_of_the_Gobbos"
+},
+{
+"answer": "Oddworld",
+"value": 6728,
+"source": "Oddworld"
+},
+{
+"answer": "Tony Hawk's Pro Skater 3",
+"value": 6713,
+"source": "Tony_Hawk's_Pro_Skater_3"
+},
+{
+"answer": "Odin Sphere",
+"value": 6708,
+"source": "Odin_Sphere"
+},
+{
+"answer": "Nintendo Switch Sports",
+"value": 6700,
+"source": "Nintendo_Switch_Sports"
+},
+{
+"answer": "StarCraft II",
+"value": 6694,
+"source": "StarCraft_II"
+},
+{
+"answer": "Civilization V",
+"value": 6666,
+"source": "Civilization_V"
+},
+{
+"answer": "WarioWare",
+"value": 6660,
+"source": "WarioWare"
+},
+{
+"answer": "Battlefield: Bad Company 2",
+"value": 6645,
+"source": "Battlefield:_Bad_Company_2"
+},
+{
+"answer": "Day of the Tentacle",
+"value": 6641,
+"source": "Day_of_the_Tentacle"
+},
+{
+"answer": "Brothers: A Tale of Two Sons",
+"value": 6627,
+"source": "Brothers:_A_Tale_of_Two_Sons"
+},
+{
+"answer": "Tri Force Heroes",
+"value": 6625,
+"source": "The_Legend_of_Zelda:_Tri_Force_Heroes"
+},
+{
+"answer": "LittleBigPlanet",
+"value": 6622,
+"source": "LittleBigPlanet_(2008_video_game)"
+},
+{
+"answer": "PlayStation All-Stars Battle Royale",
+"value": 6589,
+"source": "PlayStation_All-Stars_Battle_Royale"
+},
+{
+"answer": "Jak 3",
+"value": 6562,
+"source": "Jak_3"
+},
+{
+"answer": "WWE SmackDown vs. Raw",
+"value": 6561,
+"source": "WWE_SmackDown!_vs._Raw"
+},
+{
+"answer": "Star Wars: Dark Forces",
+"value": 6549,
+"source": "Star_Wars:_Dark_Forces"
+},
+{
+"answer": "Wasteland",
+"value": 6541,
+"source": "Wasteland_(video_game)"
+},
+{
+"answer": "Smite",
+"value": 6527,
+"source": "Smite_(video_game)"
+},
+{
+"answer": "Fahrenheit",
+"value": 6499,
+"source": "Fahrenheit_(2005_video_game)"
+},
+{
+"answer": "Ghostwire: Tokyo",
+"value": 6469,
+"source": "Ghostwire:_Tokyo"
+},
+{
+"answer": "Shinobi",
+"value": 6467,
+"source": "Shinobi_(series)"
+},
+{
+"answer": "Earthworm Jim",
+"value": 6458,
+"source": "Earthworm_Jim_(video_game)"
+},
+{
+"answer": "Ratchet & Clank: Up Your Arsenal",
+"value": 6436,
+"source": "Ratchet_&_Clank:_Up_Your_Arsenal"
+},
+{
+"answer": "Star Wars: Republic Commando",
+"value": 6411,
+"source": "Star_Wars:_Republic_Commando"
+},
+{
+"answer": "Dragon's Lair",
+"value": 6794,
+"source": "Dragon's_Lair_(1983_video_game)"
+},
+{
+"answer": "Carmageddon",
+"value": 6409,
+"source": "Carmageddon"
+},
+{
+"answer": "Resistance",
+"value": 6403,
+"source": "Resistance_(video_game_series)"
+},
+{
+"answer": "Deep Rock Galactic",
+"value": 6397,
+"source": "Deep_Rock_Galactic"
+},
+{
+"answer": "Ori and the Will of the Wisps",
+"value": 6361,
+"source": "Ori_and_the_Will_of_the_Wisps"
+},
+{
+"answer": "Star Fox Zero",
+"value": 6356,
+"source": "Star_Fox_Zero"
+},
+{
+"answer": "Clock Tower",
+"value": 6355,
+"source": "Clock_Tower_(series)"
+},
+{
+"answer": "Fez",
+"value": 6352,
+"source": "Fez_(video_game)"
+},
+{
+"answer": "Shining Force",
+"value": 6346,
+"source": "Shining_Force"
+},
+{
+"answer": "Clash Royale",
+"value": 7218,
+"source": "Clash_Royale"
+},
+{
+"answer": "World War Z",
+"value": 6305,
+"source": "World_War_Z_(2019_video_game)"
+},
+{
+"answer": "Dr. Mario",
+"value": 6256,
+"source": "Dr._Mario"
+},
+{
+"answer": "Just Cause 3",
+"value": 6242,
+"source": "Just_Cause_3"
+},
+{
+"answer": "Astral Chain",
+"value": 6236,
+"source": "Astral_Chain"
+},
+{
+"answer": "Space Channel 5",
+"value": 6225,
+"source": "Space_Channel_5"
+},
+{
+"answer": "Grim Dawn",
+"value": 6198,
+"source": "Grim_Dawn"
+},
+{
+"answer": "Bastion",
+"value": 6198,
+"source": "Bastion_(video_game)"
+},
+{
+"answer": "Sunset Overdrive",
+"value": 6194,
+"source": "Sunset_Overdrive"
+},
+{
+"answer": "Mario Kart 64",
+"value": 6187,
+"source": "Mario_Kart_64"
+},
+{
+"answer": "The Evil Within 2",
+"value": 6181,
+"source": "The_Evil_Within_2"
+},
+{
+"answer": "NBA Live",
+"value": 6179,
+"source": "NBA_Live"
+},
+{
+"answer": "Castle Crashers",
+"value": 6177,
+"source": "Castle_Crashers"
+},
+{
+"answer": "To the Moon",
+"value": 6159,
+"source": "To_the_Moon_(video_game)"
+},
+{
+"answer": "Wo Long: Fallen Dynasty",
+"value": 6153,
+"source": "Wo_Long:_Fallen_Dynasty"
+},
+{
+"answer": "Brothers in Arms",
+"value": 6144,
+"source": "Brothers_in_Arms_(video_game_series)"
+},
+{
+"answer": "Minecraft Dungeons",
+"value": 6129,
+"source": "Minecraft_Dungeons"
+},
+{
+"answer": "Risk of Rain 2",
+"value": 6121,
+"source": "Risk_of_Rain_2"
+},
+{
+"answer": "Skate",
+"value": 5711,
+"source": "Skate_(upcoming_video_game)"
+},
+{
+"answer": "Noita",
+"value": 6112,
+"source": "Noita_(video_game)"
+},
+{
+"answer": "Tomb Raider II",
+"value": 6102,
+"source": "Tomb_Raider_II"
+},
+{
+"answer": "Conker: Live & Reloaded",
+"value": 6077,
+"source": "Conker:_Live_&_Reloaded"
+},
+{
+"answer": "Wario Land",
+"value": 6076,
+"source": "Wario_Land:_Super_Mario_Land_3"
+},
+{
+"answer": "SimCity 2000",
+"value": 6059,
+"source": "SimCity_2000"
+},
+{
+"answer": "Dirt",
+"value": 6040,
+"source": "Colin_McRae_Rally_and_Dirt"
+},
+{
+"answer": "Mercenaries: Playground of Destruction",
+"value": 6032,
+"source": "Mercenaries:_Playground_of_Destruction"
+},
+{
+"answer": "Temple Run",
+"value": 1538,
+"source": "Temple_Run_(series)"
+},
+{
+"answer": "Dance Dance Revolution",
+"value": 2264,
+"source": "Dance_Dance_Revolution_(1998_video_game)"
+},
+{
+"answer": "Viva Pinata",
+"value": 5985,
+"source": "Viva_Piñata_(video_game)"
+},
+{
+"answer": "Jade Empire",
+"value": 5967,
+"source": "Jade_Empire"
+},
+{
+"answer": "Kirby Super Star",
+"value": 5962,
+"source": "Kirby_Super_Star"
+},
+{
+"answer": "Ape Escape",
+"value": 5960,
+"source": "Ape_Escape_(video_game)"
+},
+{
+"answer": "Neverwinter Nights",
+"value": 5960,
+"source": "Neverwinter_Nights_(2002_video_game)"
+},
+{
+"answer": "Fireboy and Watergirl",
+"value": 5958,
+"source": "Fireboy_and_Watergirl"
+},
+{
+"answer": "Animal Crossing: New Leaf",
+"value": 5947,
+"source": "Animal_Crossing:_New_Leaf"
+},
+{
+"answer": "Uncharted: Golden Abyss",
+"value": 5945,
+"source": "Uncharted:_Golden_Abyss"
+},
+{
+"answer": "Gran Turismo 3: A-Spec",
+"value": 5936,
+"source": "Gran_Turismo_3:_A-Spec"
+},
+{
+"answer": "Slender: The Eight Pages",
+"value": 5892,
+"source": "Slender:_The_Eight_Pages"
+},
+{
+"answer": "Super Mario Party",
+"value": 5890,
+"source": "Super_Mario_Party"
+},
+{
+"answer": "Super Mario Maker",
+"value": 5874,
+"source": "Super_Mario_Maker"
+},
+{
+"answer": "Fatal Frame",
+"value": 5871,
+"source": "Fatal_Frame_(video_game)"
+},
+{
+"answer": "Valkyria Chronicles",
+"value": 5861,
+"source": "Valkyria_Chronicles_(video_game)"
+},
+{
+"answer": "Wild Arms",
+"value": 5852,
+"source": "Wild_Arms"
+},
+{
+"answer": "Enshrouded",
+"value": 5831,
+"source": "Enshrouded"
+},
+{
+"answer": "Donkey Kong Country 2",
+"value": 5813,
+"source": "Donkey_Kong_Country_2"
+},
+{
+"answer": "Syphon Filter",
+"value": 5810,
+"source": "Syphon_Filter_(video_game)"
+},
+{
+"answer": "Adventure",
+"value": 5803,
+"source": "Adventure_(1980_video_game)"
+},
+{
+"answer": "SpongeBob SquarePants: Battle for Bikini Bottom",
+"value": 5801,
+"source": "SpongeBob_SquarePants:_Battle_for_Bikini_Bottom"
+},
+{
+"answer": "Heart of Darkness",
+"value": 5791,
+"source": "Heart_of_Darkness_(video_game)"
+},
+{
+"answer": "Conan Exiles",
+"value": 5776,
+"source": "Conan_Exiles"
+},
+{
+"answer": "Golden Sun",
+"value": 5773,
+"source": "Golden_Sun_(video_game)"
+},
+{
+"answer": "Yooka-Laylee",
+"value": 5764,
+"source": "Yooka-Laylee"
+},
+{
+"answer": "Pokemon Stadium",
+"value": 5763,
+"source": "Pokémon_Stadium"
+},
+{
+"answer": "2048",
+"value": 8536,
+"source": "2048_(video_game)"
+},
+{
+"answer": "American Truck Simulator",
+"value": 5759,
+"source": "American_Truck_Simulator"
+},
+{
+"answer": "Kid Icarus: Uprising",
+"value": 5750,
+"source": "Kid_Icarus:_Uprising"
+},
+{
+"answer": "Rome: Total War",
+"value": 5746,
+"source": "Rome:_Total_War"
+},
+{
+"answer": "Monster Hunter",
+"value": 5151,
+"source": "Monster_Hunter_(video_game)"
+},
+{
+"answer": "Painkiller",
+"value": 5735,
+"source": "Painkiller_(video_game)"
+},
+{
+"answer": "The Lord of the Rings: The Return of the King",
+"value": 5732,
+"source": "The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game)"
+},
+{
+"answer": "Seaman",
+"value": 5709,
+"source": "Seaman_(video_game)"
+},
+{
+"answer": "Don't Starve",
+"value": 5705,
+"source": "Don't_Starve"
+},
+{
+"answer": "Don't Starve Together",
+"value": 5705,
+"source": "Don't_Starve"
+},
+{
+"answer": "Metroid: Other M",
+"value": 5692,
+"source": "Metroid:_Other_M"
+},
+{
+"answer": "Diablo II: Resurrected",
+"value": 5674,
+"source": "Diablo_II:_Resurrected"
+},
+{
+"answer": "Vanquish",
+"value": 5665,
+"source": "Vanquish_(video_game)"
+},
+{
+"answer": "Def Jam Vendetta",
+"value": 5645,
+"source": "Def_Jam_Vendetta"
+},
+{
+"answer": "Anno 1800",
+"value": 5628,
+"source": "Anno_1800"
+},
+{
+"answer": "Donkey Kong Country",
+"value": 5614,
+"source": "Donkey_Kong_Country_(TV_series)"
+},
+{
+"answer": "Halo Wars",
+"value": 5599,
+"source": "Halo_Wars"
+},
+{
+"answer": "SnowRunner",
+"value": 5562,
+"source": "SnowRunner"
+},
+{
+"answer": "Titanfall",
+"value": 4268,
+"source": "Titanfall_(video_game)"
+},
+{
+"answer": "Star Wars: Squadrons",
+"value": 5547,
+"source": "Star_Wars:_Squadrons"
+},
+{
+"answer": "Double Dash",
+"value": 5541,
+"source": "Mario_Kart:_Double_Dash"
+},
+{
+"answer": "Ecco the Dolphin",
+"value": 5541,
+"source": "Ecco_the_Dolphin_(video_game)"
+},
+{
+"answer": "Metroid: Zero Mission",
+"value": 5537,
+"source": "Metroid:_Zero_Mission"
+},
+{
+"answer": "World of Tanks",
+"value": 5533,
+"source": "World_of_Tanks"
+},
+{
+"answer": "Dead Rising 2",
+"value": 5519,
+"source": "Dead_Rising_2"
+},
+{
+"answer": "Bowser's Fury",
+"value": 5509,
+"source": "Bowser's_Fury"
+},
+{
+"answer": "FTL: Faster Than Light",
+"value": 5509,
+"source": "FTL:_Faster_Than_Light"
+},
+{
+"answer": "Mega Man X",
+"value": 5501,
+"source": "Mega_Man_X_(video_game)"
+},
+{
+"answer": "Ghosts 'n Goblins",
+"value": 5485,
+"source": "Ghosts_'n_Goblins_(video_game)"
+},
+{
+"answer": "Tony Hawk's Underground",
+"value": 5480,
+"source": "Tony_Hawk's_Underground"
+},
+{
+"answer": "Alien Hominid",
+"value": 5456,
+"source": "Alien_Hominid"
+},
+{
+"answer": "Golden Axe",
+"value": 5442,
+"source": "Golden_Axe_(video_game)"
+},
+{
+"answer": "ToeJam & Earl",
+"value": 5429,
+"source": "ToeJam_&_Earl"
+},
+{
+"answer": "Habbo Hotel",
+"value": 5421,
+"source": "Habbo"
+},
+{
+"answer": "Arkanoid",
+"value": 5398,
+"source": "Arkanoid"
+},
+{
+"answer": "Ghostbusters: The Video Game",
+"value": 5386,
+"source": "Ghostbusters:_The_Video_Game"
+},
+{
+"answer": "Descent",
+"value": 5385,
+"source": "Descent_(video_game)"
+},
+{
+"answer": "Her Story",
+"value": 5384,
+"source": "Her_Story_(video_game)"
+},
+{
+"answer": "Quiplash",
+"value": 5374,
+"source": "Jackbox_Games"
+},
+{
+"answer": "Resistance 2",
+"value": 5355,
+"source": "Resistance_2"
+},
+{
+"answer": "Spelunky",
+"value": 5321,
+"source": "Spelunky"
+},
+{
+"answer": "Gorilla Tag",
+"value": 5307,
+"source": "Gorilla_Tag"
+},
+{
+"answer": "Populous",
+"value": 5307,
+"source": "Populous_(video_game)"
+},
+{
+"answer": "Donkey Kong Country: Tropical Freeze",
+"value": 5300,
+"source": "Donkey_Kong_Country:_Tropical_Freeze"
+},
+{
+"answer": "Commandos",
+"value": 5295,
+"source": "Commandos_(series)"
+},
+{
+"answer": "Super Mario 3D Land",
+"value": 5288,
+"source": "Super_Mario_3D_Land"
+},
+{
+"answer": "Dishonored",
+"value": 5257,
+"source": "Dishonored_(series)"
+},
+{
+"answer": "Astro Bot",
+"value": 6341,
+"source": "Astro_Bot_(series)"
+},
+{
+"answer": "Brawlhalla",
+"value": 5243,
+"source": "Brawlhalla"
+},
+{
+"answer": "Toy Story 2: Buzz Lightyear to the Rescue",
+"value": 5232,
+"source": "Toy_Story_2:_Buzz_Lightyear_to_the_Rescue"
+},
+{
+"answer": "DC Universe Online",
+"value": 5232,
+"source": "DC_Universe_Online"
+},
+{
+"answer": "Immortals Fenyx Rising",
+"value": 5216,
+"source": "Immortals_Fenyx_Rising"
+},
+{
+"answer": "Super Mario 3D All-Stars",
+"value": 5215,
+"source": "Super_Mario_3D_All-Stars"
+},
+{
+"answer": "Killzone",
+"value": 5206,
+"source": "Killzone_(video_game)"
+},
+{
+"answer": "The Lord of the Rings: The Two Towers",
+"value": 5201,
+"source": "The_Lord_of_the_Rings:_The_Two_Towers_(video_game)"
+},
+{
+"answer": "Pokemon Unite",
+"value": 5187,
+"source": "Pokémon_Unite"
+},
+{
+"answer": "Transport Tycoon",
+"value": 5187,
+"source": "Transport_Tycoon"
+},
+{
+"answer": "Poptropica",
+"value": 7236,
+"source": "Poptropica"
+},
+{
+"answer": "Kentucky Route Zero",
+"value": 5181,
+"source": "Kentucky_Route_Zero"
+},
+{
+"answer": "Dear Esther",
+"value": 5180,
+"source": "Dear_Esther"
+},
+{
+"answer": "VRChat",
+"value": 5160,
+"source": "VRChat"
+},
+{
+"answer": "Call of Juarez",
+"value": 5154,
+"source": "Call_of_Juarez"
+},
+{
+"answer": "Daytona USA",
+"value": 5099,
+"source": "Daytona_USA"
+},
+{
+"answer": "Rez",
+"value": 5126,
+"source": "Rez_(video_game)"
+},
+{
+"answer": "Rez Infinite",
+"value": 5126,
+"source": "Rez_(video_game)"
+},
+{
+"answer": "F-Zero GX",
+"value": 5117,
+"source": "F-Zero_GX"
+},
+{
+"answer": "Wing Commander",
+"value": 5100,
+"source": "Wing_Commander_(video_game)"
+},
+{
+"answer": "Albion Online",
+"value": 5083,
+"source": "Albion_Online"
+},
+{
+"answer": "Worms Armageddon",
+"value": 5076,
+"source": "Worms_Armageddon"
+},
+{
+"answer": "Gone Home",
+"value": 5055,
+"source": "Gone_Home"
+},
+{
+"answer": "Animal Well",
+"value": 5051,
+"source": "Animal_Well"
+},
+{
+"answer": "Phantasy Star",
+"value": 5046,
+"source": "Phantasy_Star_(video_game)"
+},
+{
+"answer": "X-Men Legends",
+"value": 5044,
+"source": "X-Men_Legends"
+},
+{
+"answer": "Mega Man Legends",
+"value": 5034,
+"source": "Mega_Man_Legends_(video_game)"
+},
+{
+"answer": "Bust-a-Move",
+"value": 5021,
+"source": "Puzzle_Bobble"
+},
+{
+"answer": "Blinx",
+"value": 5005,
+"source": "Blinx:_The_Time_Sweeper"
+},
+{
+"answer": "Bulletstorm",
+"value": 5004,
+"source": "Bulletstorm"
+},
+{
+"answer": "Persona",
+"value": 1877,
+"source": "Persona_(TV_series)"
+},
+{
+"answer": "Hearts of Iron",
+"value": 4994,
+"source": "Hearts_of_Iron"
+},
+{
+"answer": "A Hat in Time",
+"value": 4989,
+"source": "A_Hat_in_Time"
+},
+{
+"answer": "Galaxian",
+"value": 4978,
+"source": "Galaxian"
+},
+{
+"answer": "Darksiders II",
+"value": 4965,
+"source": "Darksiders_II"
+},
+{
+"answer": "Guitar Hero II",
+"value": 4939,
+"source": "Guitar_Hero_II"
+},
+{
+"answer": "Spiritfarer",
+"value": 4938,
+"source": "Spiritfarer"
+},
+{
+"answer": "Crackdown",
+"value": 4934,
+"source": "Crackdown_(video_game)"
+},
+{
+"answer": "Bloons Tower Defense",
+"value": 4902,
+"source": "Bloons_Tower_Defense"
+},
+{
+"answer": "Sin & Punishment",
+"value": 4889,
+"source": "Sin_and_Punishment"
+},
+{
+"answer": "Neon White",
+"value": 4877,
+"source": "Neon_White"
+},
+{
+"answer": "Tera",
+"value": 4870,
+"source": "TERA_(video_game)"
+},
+{
+"answer": "Dark Cloud 2",
+"value": 4857,
+"source": "Dark_Chronicle"
+},
+{
+"answer": "Armored Core",
+"value": 4856,
+"source": "Armored_Core_(video_game)"
+},
+{
+"answer": "Um Jammer Lammy",
+"value": 4844,
+"source": "Um_Jammer_Lammy"
+},
+{
+"answer": "Manor Lords",
+"value": 4832,
+"source": "Manor_Lords"
+},
+{
+"answer": "Gris",
+"value": 4821,
+"source": "Gris"
+},
+{
+"answer": "Tales from the Borderlands",
+"value": 4820,
+"source": "Tales_from_the_Borderlands"
+},
+{
+"answer": "Halo Wars 2",
+"value": 4812,
+"source": "Halo_Wars_2"
+},
+{
+"answer": "Splatoon 2",
+"value": 4806,
+"source": "Splatoon_2"
+},
+{
+"answer": "Just Cause 2",
+"value": 4803,
+"source": "Just_Cause_2"
+},
+{
+"answer": "Monument Valley",
+"value": 4800,
+"source": "Monument_Valley_(video_game)"
+},
+{
+"answer": "Content Warning",
+"value": 4795,
+"source": "Content_Warning"
+},
+{
+"answer": "Driver 2",
+"value": 4792,
+"source": "Driver_2"
+},
+{
+"answer": "Planet Zoo",
+"value": 4774,
+"source": "Planet_Zoo"
+},
+{
+"answer": "Gex",
+"value": 4768,
+"source": "Gex_(video_game)"
+},
+{
+"answer": "Microsoft Flight Simulator",
+"value": 4767,
+"source": "Microsoft_Flight_Simulator_(2020_video_game)"
+},
+{
+"answer": "Jedi Knight",
+"value": 4736,
+"source": "Star_Wars:_Jedi_Knight"
+},
+{
+"answer": "Rainbow Six Vegas",
+"value": 4719,
+"source": "Tom_Clancy's_Rainbow_Six:_Vegas"
+},
+{
+"answer": "Unravel Two",
+"value": 4718,
+"source": "Unravel_Two"
+},
+{
+"answer": "Brain Age",
+"value": 2396,
+"source": "Brain_Age"
+},
+{
+"answer": "F1",
+"value": 4714,
+"source": "F1_(video_game_series)"
+},
+{
+"answer": "Primal Rage",
+"value": 4711,
+"source": "Primal_Rage"
+},
+{
+"answer": "System Shock",
+"value": 4668,
+"source": "System_Shock_(2023_video_game)"
+},
+{
+"answer": "Back 4 Blood",
+"value": 4666,
+"source": "Back_4_Blood"
+},
+{
+"answer": "TimeSplitters 2",
+"value": 4664,
+"source": "TimeSplitters_2"
+},
+{
+"answer": "Driveclub",
+"value": 4652,
+"source": "Driveclub"
+},
+{
+"answer": "Mario Kart Tour",
+"value": 4622,
+"source": "Mario_Kart_Tour"
+},
+{
+"answer": "Test Drive Unlimited",
+"value": 4619,
+"source": "Test_Drive_Unlimited"
+},
+{
+"answer": "Daxter",
+"value": 4618,
+"source": "Daxter_(video_game)"
+},
+{
+"answer": "SOCOM",
+"value": 4610,
+"source": "SOCOM_U.S._Navy_SEALs"
+},
+{
+"answer": "F-Zero",
+"value": 4323,
+"source": "F-Zero_(video_game)"
+},
+{
+"answer": "Zuma",
+"value": 7308,
+"source": "Zuma_(video_game)"
+},
+{
+"answer": "Flow",
+"value": 4593,
+"source": "Flow_(video_game)"
+},
+{
+"answer": "Pokkén Tournament",
+"value": 4585,
+"source": "Pokkén_Tournament"
+},
+{
+"answer": "Tell Me Why",
+"value": 4566,
+"source": "Tell_Me_Why_(video_game)"
+},
+{
+"answer": "Mario vs. Donkey Kong",
+"value": 4561,
+"source": "Mario_vs._Donkey_Kong"
+},
+{
+"answer": "Banjo-Kazooie: Nuts & Bolts",
+"value": 4556,
+"source": "Banjo-Kazooie:_Nuts_&_Bolts"
+},
+{
+"answer": "Royal Match",
+"value": 4552,
+"source": "Royal_Match"
+},
+{
+"answer": "Suikoden II",
+"value": 4540,
+"source": "Suikoden_II"
+},
+{
+"answer": "Twisted Metal: Black",
+"value": 4529,
+"source": "Twisted_Metal:_Black"
+},
+{
+"answer": "Everybody's Gone to the Rapture",
+"value": 4529,
+"source": "Everybody's_Gone_to_the_Rapture"
+},
+{
+"answer": "Total Annihilation",
+"value": 4501,
+"source": "Total_Annihilation"
+},
+{
+"answer": "Kirby Star Allies",
+"value": 4489,
+"source": "Kirby_Star_Allies"
+},
+{
+"answer": "Ninja Gaiden II",
+"value": 4469,
+"source": "Ninja_Gaiden_II"
+},
+{
+"answer": "Stronghold",
+"value": 4445,
+"source": "Stronghold_(series)"
+},
+{
+"answer": "Kingdom Rush",
+"value": 4437,
+"source": "Kingdom_Rush"
+},
+{
+"answer": "Gran Turismo Sport",
+"value": 4421,
+"source": "Gran_Turismo_Sport"
+},
+{
+"answer": "Spyro 2: Ripto's Rage!",
+"value": 4414,
+"source": "Spyro_2:_Ripto's_Rage!"
+},
+{
+"answer": "Slither.io",
+"value": 6499,
+"source": "Slither.io"
+},
+{
+"answer": "Perfect Dark Zero",
+"value": 4413,
+"source": "Perfect_Dark_Zero"
+},
+{
+"answer": "Dead or Alive",
+"value": 4399,
+"source": "Dead_or_Alive_(video_game)"
+},
+{
+"answer": "UFC",
+"value": 4397,
+"source": "EA_Sports_UFC"
+},
+{
+"answer": "Remnant: From the Ashes",
+"value": 4374,
+"source": "Remnant:_From_the_Ashes"
+},
+{
+"answer": "Remnant",
+"value": null,
+"source": null
+},
+{
+"answer": "Raid: Shadow Legends",
+"value": 4373,
+"source": "Raid:_Shadow_Legends"
+},
+{
+"answer": "Lego Indiana Jones",
+"value": 4363,
+"source": "Lego_Indiana_Jones:_The_Original_Adventures"
+},
+{
+"answer": "Bubble Bobble",
+"value": 4336,
+"source": "Bubble_Bobble_(video_game)"
+},
+{
+"answer": "Hyper Light Drifter",
+"value": 4327,
+"source": "Hyper_Light_Drifter"
+},
+{
+"answer": "A Short Hike",
+"value": 4320,
+"source": "A_Short_Hike"
+},
+{
+"answer": "Metal Slug",
+"value": 4313,
+"source": "Metal_Slug_(1996_video_game)"
+},
+{
+"answer": "LittleBigPlanet 2",
+"value": 4306,
+"source": "LittleBigPlanet_2"
+},
+{
+"answer": "Syndicate",
+"value": 4306,
+"source": "Syndicate_(1993_video_game)"
+},
+{
+"answer": "Yoshi's Story",
+"value": 4304,
+"source": "Yoshi's_Story"
+},
+{
+"answer": "Wii Play",
+"value": 4301,
+"source": "Wii_Play"
+},
+{
+"answer": "Kirby 64",
+"value": 4297,
+"source": "Kirby_64:_The_Crystal_Shards"
+},
+{
+"answer": "Area 51",
+"value": 4288,
+"source": "Area_51_(2005_video_game)"
+},
+{
+"answer": "Mortal Shell",
+"value": 4277,
+"source": "Mortal_Shell"
+},
+{
+"answer": "NBA Jam",
+"value": 4275,
+"source": "NBA_Jam_(1993_video_game)"
+},
+{
+"answer": "Zoo Tycoon",
+"value": 2254,
+"source": "Zoo_Tycoon_(2001_video_game)"
+},
+{
+"answer": "Animal Crossing: Wild World",
+"value": 4266,
+"source": "Animal_Crossing:_Wild_World"
+},
+{
+"answer": "Super Mario World",
+"value": 4258,
+"source": "Super_Mario_World_(TV_series)"
+},
+{
+"answer": "Oxenfree",
+"value": 4244,
+"source": "Oxenfree"
+},
+{
+"answer": "Nioh 2",
+"value": 4242,
+"source": "Nioh_2"
+},
+{
+"answer": "Dying Light",
+"value": 4238,
+"source": "Dying_Light_(series)"
+},
+{
+"answer": "Detective Pikachu",
+"value": 4235,
+"source": "Detective_Pikachu_(video_game)"
+},
+{
+"answer": "Theme Hospital",
+"value": 4231,
+"source": "Theme_Hospital"
+},
+{
+"answer": "Transistor",
+"value": 4230,
+"source": "Transistor_(video_game)"
+},
+{
+"answer": "Rogue Galaxy",
+"value": 4223,
+"source": "Rogue_Galaxy"
+},
+{
+"answer": "Dreams",
+"value": 4209,
+"source": "Dreams_(video_game)"
+},
+{
+"answer": "Pac-Man World",
+"value": 4200,
+"source": "Pac-Man_World"
+},
+{
+"answer": "Kid Icarus",
+"value": 4191,
+"source": "Kid_Icarus_(series)"
+},
+{
+"answer": "The Matrix: Path of Neo",
+"value": 4187,
+"source": "The_Matrix:_Path_of_Neo"
+},
+{
+"answer": "Captain Toad: Treasure Tracker",
+"value": 4177,
+"source": "Captain_Toad:_Treasure_Tracker"
+},
+{
+"answer": "Cooking Mama",
+"value": 1808,
+"source": "Cooking_Mama_(video_game)"
+},
+{
+"answer": "Overcooked 2",
+"value": 4174,
+"source": "Overcooked_2"
+},
+{
+"answer": "Rise of Nations",
+"value": 4160,
+"source": "Rise_of_Nations"
+},
+{
+"answer": "Kirby's Epic Yarn",
+"value": 4156,
+"source": "Kirby's_Epic_Yarn"
+},
+{
+"answer": "Rival Schools",
+"value": 4153,
+"source": "Rival_Schools:_United_by_Fate"
+},
+{
+"answer": "1942",
+"value": 4145,
+"source": "1942_(video_game)"
+},
+{
+"answer": "Plants vs. Zombies 2",
+"value": 4139,
+"source": "Plants_vs._Zombies_2"
+},
+{
+"answer": "Killzone 2",
+"value": 4137,
+"source": "Killzone_2"
+},
+{
+"answer": "The Wonderful 101",
+"value": 4125,
+"source": "The_Wonderful_101"
+},
+{
+"answer": "Green Hell",
+"value": 4121,
+"source": "Green_Hell_(video_game)"
+},
+{
+"answer": "Dead or Alive 3",
+"value": 4112,
+"source": "Dead_or_Alive_3"
+},
+{
+"answer": "Kameo",
+"value": 4095,
+"source": "Kameo"
+},
+{
+"answer": "Katana Zero",
+"value": 4081,
+"source": "Katana_Zero"
+},
+{
+"answer": "SimCity 4",
+"value": 4073,
+"source": "SimCity_4"
+},
+{
+"answer": "Pokémon Ranger",
+"value": 4062,
+"source": "Pokémon_Ranger"
+},
+{
+"answer": "SSX 3",
+"value": 4053,
+"source": "SSX_3"
+},
+{
+"answer": "R-Type",
+"value": 4041,
+"source": "R-Type"
+},
+{
+"answer": "Munch's Oddysee",
+"value": 4036,
+"source": "Oddworld:_Munch's_Oddysee"
+},
+{
+"answer": "Pyre",
+"value": 4029,
+"source": "Pyre_(video_game)"
+},
+{
+"answer": "Defender",
+"value": 4193,
+"source": "Defender_(video_game)"
+},
+{
+"answer": "Comix Zone",
+"value": 4026,
+"source": "Comix_Zone"
+},
+{
+"answer": "XDefiant",
+"value": 4019,
+"source": "XDefiant"
+},
+{
+"answer": "LocoRoco",
+"value": 4014,
+"source": "LocoRoco"
+},
+{
+"answer": "Core Keeper",
+"value": 3996,
+"source": "Core_Keeper"
+},
+{
+"answer": "Too Human",
+"value": 3991,
+"source": "Too_Human"
+},
+{
+"answer": "Skate 3",
+"value": 3959,
+"source": "Skate_3"
+},
+{
+"answer": "Red Faction",
+"value": 3957,
+"source": "Red_Faction_(video_game)"
+},
+{
+"answer": "Subnautica: Below Zero",
+"value": 3954,
+"source": "Subnautica:_Below_Zero"
+},
+{
+"answer": "Pokemon Snap",
+"value": 3953,
+"source": "Pokémon_Snap"
+},
+{
+"answer": "Vigilante 8",
+"value": 3946,
+"source": "Vigilante_8"
+},
+{
+"answer": "Haze",
+"value": 3941,
+"source": "Haze_(video_game)"
+},
+{
+"answer": "Wario World",
+"value": 3940,
+"source": "Wario_World"
+},
+{
+"answer": "Streets of Rage",
+"value": 3940,
+"source": "Streets_of_Rage_(video_game)"
+},
+{
+"answer": "Patapon",
+"value": 3939,
+"source": "Patapon"
+},
+{
+"answer": "Sly 2: Band of Thieves",
+"value": 3928,
+"source": "Sly_2:_Band_of_Thieves"
+},
+{
+"answer": "Tempest",
+"value": 3917,
+"source": "Tempest_(video_game)"
+},
+{
+"answer": "FIFA Street",
+"value": 3912,
+"source": "FIFA_Street_(2012_video_game)"
+},
+{
+"answer": "Tetris Effect",
+"value": 3905,
+"source": "Tetris_Effect"
+},
+{
+"answer": "Superhot",
+"value": 3900,
+"source": "Superhot"
+},
+{
+"answer": "Brotato",
+"value": 3897,
+"source": "Brotato"
+},
+{
+"answer": "Scooby-Doo! Night of 100 Frights",
+"value": 3893,
+"source": "Scooby-Doo!_Night_of_100_Frights"
+},
+{
+"answer": "Red Faction: Guerrilla",
+"value": 3879,
+"source": "Red_Faction:_Guerrilla"
+},
+{
+"answer": "Missile Command",
+"value": 3877,
+"source": "Missile_Command"
+},
+{
+"answer": "EA Sports UFC 5",
+"value": 3872,
+"source": "EA_Sports_UFC_5"
+},
+{
+"answer": "Donkey Kong Jr.",
+"value": 3870,
+"source": "Donkey_Kong_Jr."
+},
+{
+"answer": "Picross",
+"value": 3852,
+"source": "Picross"
+},
+{
+"answer": "Into the Breach",
+"value": 3843,
+"source": "Into_the_Breach"
+},
+{
+"answer": "Gravity Rush 2",
+"value": 3825,
+"source": "Gravity_Rush_2"
+},
+{
+"answer": "Code Vein",
+"value": 3813,
+"source": "Code_Vein"
+},
+{
+"answer": "QWOP",
+"value": 3802,
+"source": "QWOP"
+},
+{
+"answer": "Yoshi's Woolly World",
+"value": 3795,
+"source": "Yoshi's_Woolly_World"
+},
+{
+"answer": "Warhammer: Vermintide 2",
+"value": 3790,
+"source": "Warhammer:_Vermintide_2"
+},
+{
+"answer": "Miitopia",
+"value": 3782,
+"source": "Miitopia"
+},
+{
+"answer": "Wrecking Crew",
+"value": 3772,
+"source": "Wrecking_Crew_(video_game)"
+},
+{
+"answer": "Vib-Ribbon",
+"value": 3766,
+"source": "Vib-Ribbon"
+},
+{
+"answer": "F-Zero X",
+"value": 3766,
+"source": "F-Zero_X"
+},
+{
+"answer": "Paladins",
+"value": 3751,
+"source": "Paladins_(video_game)"
+},
+{
+"answer": "Gang Beasts",
+"value": 3746,
+"source": "Gang_Beasts"
+},
+{
+"answer": "Greedfall",
+"value": 3738,
+"source": "GreedFall"
+},
+{
+"answer": "Astro Bot Rescue Mission",
+"value": 3730,
+"source": "Astro_Bot_Rescue_Mission"
+},
+{
+"answer": "Mario Strikers",
+"value": 3730,
+"source": "Super_Mario_Strikers"
+},
+{
+"answer": "Shadow Hearts",
+"value": 3709,
+"source": "Shadow_Hearts_(video_game)"
+},
+{
+"answer": "Wario Land 4",
+"value": 3706,
+"source": "Wario_Land_4"
+},
+{
+"answer": "TimeSplitters",
+"value": 3704,
+"source": "TimeSplitters_(video_game)"
+},
+{
+"answer": "Coin Master",
+"value": 3701,
+"source": "Coin_Master"
+},
+{
+"answer": "Enter the Gungeon",
+"value": 3700,
+"source": "Enter_the_Gungeon"
+},
+{
+"answer": "Alex Kidd",
+"value": 3683,
+"source": "Alex_Kidd"
+},
+{
+"answer": "Chained Echoes",
+"value": 3674,
+"source": "Chained_Echoes"
+},
+{
+"answer": "Fire Emblem Heroes",
+"value": 3670,
+"source": "Fire_Emblem_Heroes"
+},
+{
+"answer": "Raft",
+"value": 3661,
+"source": "Raft_(video_game)"
+},
+{
+"answer": "Madden NFL 25",
+"value": 3642,
+"source": "Madden_NFL_25_(2024_video_game)"
+},
+{
+"answer": "Twisted Metal 2",
+"value": 3629,
+"source": "Twisted_Metal_2"
+},
+{
+"answer": "iRacing",
+"value": 3608,
+"source": "IRacing"
+},
+{
+"answer": "Lego Fortnite",
+"value": 3588,
+"source": "Lego_Fortnite"
+},
+{
+"answer": "MX vs. ATV",
+"value": 3572,
+"source": "MX_vs._ATV"
+},
+{
+"answer": "Ice Climber",
+"value": 3556,
+"source": "Ice_Climber"
+},
+{
+"answer": "Folklore",
+"value": 3554,
+"source": "Folklore_(video_game)"
+},
+{
+"answer": "Torchlight",
+"value": 3548,
+"source": "Torchlight"
+},
+{
+"answer": "The Bard's Tale",
+"value": 3540,
+"source": "The_Bard's_Tale_(2004_video_game)"
+},
+{
+"answer": "Panzer Dragoon",
+"value": 3534,
+"source": "Panzer_Dragoon_(video_game)"
+},
+{
+"answer": "Township",
+"value": 3532,
+"source": "Township_(video_game)"
+},
+{
+"answer": "SkiFree",
+"value": 3531,
+"source": "SkiFree"
+},
+{
+"answer": "Knack",
+"value": 3530,
+"source": "Knack_(video_game)"
+},
+{
+"answer": "Flower",
+"value": 3518,
+"source": "Flower_(video_game)"
+},
+{
+"answer": "State of Decay 2",
+"value": 3475,
+"source": "State_of_Decay_2"
+},
+{
+"answer": "Steel Battalion",
+"value": 3469,
+"source": "Steel_Battalion"
+},
+{
+"answer": "Star Wars: Empire at War",
+"value": 3468,
+"source": "Star_Wars:_Empire_at_War"
+},
+{
+"answer": "Yoshi's Crafted World",
+"value": 3464,
+"source": "Yoshi's_Crafted_World"
+},
+{
+"answer": "Abzu",
+"value": 3443,
+"source": "Abzû"
+},
+{
+"answer": "Europa Universalis",
+"value": 3443,
+"source": "Europa_Universalis"
+},
+{
+"answer": "Tony Hawk's Pro Skater 1 + 2",
+"value": 3439,
+"source": "Tony_Hawk's_Pro_Skater_1_+_2"
+},
+{
+"answer": "The Incredibles",
+"value": 3429,
+"source": "The_Incredibles_(video_game)"
+},
+{
+"answer": "Destroy All Humans!",
+"value": 3424,
+"source": "Destroy_All_Humans!_(2005_video_game)"
+},
+{
+"answer": "Disney Infinity",
+"value": 3423,
+"source": "Disney_Infinity_(video_game)"
+},
+{
+"answer": "Kirby Air Ride",
+"value": 3406,
+"source": "Kirby_Air_Ride"
+},
+{
+"answer": "Rock Band 2",
+"value": 3402,
+"source": "Rock_Band_2"
+},
+{
+"answer": "Happy Wheels",
+"value": 5061,
+"source": "Happy_Wheels"
+},
+{
+"answer": "Kingdom Come: Deliverance",
+"value": 3381,
+"source": "Kingdom_Come_(series)"
+},
+{
+"answer": "Cruis'n USA",
+"value": 3259,
+"source": "Cruis'n_USA"
+},
+{
+"answer": "Beat Saber",
+"value": 3380,
+"source": "Beat_Saber"
+},
+{
+"answer": "Planet Coaster",
+"value": 3365,
+"source": "Planet_Coaster"
+},
+{
+"answer": "Kirby: Planet Robobot",
+"value": 3352,
+"source": "Kirby:_Planet_Robobot"
+},
+{
+"answer": "Train Sim World",
+"value": 3346,
+"source": "Train_Sim_World"
+},
+{
+"answer": "Donkey Konga",
+"value": 3342,
+"source": "Donkey_Konga"
+},
+{
+"answer": "Minecraft Legends",
+"value": 3333,
+"source": "Minecraft_Legends"
+},
+{
+"answer": "Super Mario Run",
+"value": 3315,
+"source": "Super_Mario_Run"
+},
+{
+"answer": "SSX",
+"value": 2806,
+"source": "SSX_(2012_video_game)"
+},
+{
+"answer": "Space Quest",
+"value": 3299,
+"source": "Space_Quest"
+},
+{
+"answer": "Samba de Amigo",
+"value": 3293,
+"source": "Samba_de_Amigo"
+},
+{
+"answer": "NBA 2K25",
+"value": 3281,
+"source": "NBA_2K25"
+},
+{
+"answer": "Pole Position",
+"value": 3279,
+"source": "Pole_Position"
+},
+{
+"answer": "The Unfinished Swan",
+"value": 3261,
+"source": "The_Unfinished_Swan"
+},
+{
+"answer": "MediEvil",
+"value": 3240,
+"source": "MediEvil_(2019_video_game)"
+},
+{
+"answer": "Otogi: Myth of Demons",
+"value": 3234,
+"source": "Otogi:_Myth_of_Demons"
+},
+{
+"answer": "Crusader Kings",
+"value": 3229,
+"source": "Crusader_Kings"
+},
+{
+"answer": "Supreme Commander",
+"value": 3228,
+"source": "Supreme_Commander_(video_game)"
+},
+{
+"answer": "Crackdown 3",
+"value": 3217,
+"source": "Crackdown_3"
+},
+{
+"answer": "Grandia",
+"value": 3209,
+"source": "Grandia"
+},
+{
+"answer": "Pocket Camp",
+"value": 3207,
+"source": "Animal_Crossing:_Pocket_Camp"
+},
+{
+"answer": "Sam & Max",
+"value": 3207,
+"source": "The_Adventures_of_Sam_&_Max:_Freelance_Police"
+},
+{
+"answer": "Star Wars: Bounty Hunter",
+"value": 3204,
+"source": "Star_Wars:_Bounty_Hunter"
+},
+{
+"answer": "Wreckfest",
+"value": 3203,
+"source": "Wreckfest"
+},
+{
+"answer": "Joust",
+"value": 3198,
+"source": "Joust_(video_game)"
+},
+{
+"answer": "FarmVille",
+"value": 5194,
+"source": "FarmVille"
+},
+{
+"answer": "Observer",
+"value": 3164,
+"source": "Observer_(video_game)"
+},
+{
+"answer": "Tomba",
+"value": 3158,
+"source": "Tomba!"
+},
+{
+"answer": "Hot Shots Golf",
+"value": 3130,
+"source": "Everybody's_Golf"
+},
+{
+"answer": "V Rising",
+"value": 3130,
+"source": "V_Rising"
+},
+{
+"answer": "Toontown",
+"value": 4346,
+"source": "Toontown_Online"
+},
+{
+"answer": "Fight Night Round 3",
+"value": 3124,
+"source": "Fight_Night_Round_3"
+},
+{
+"answer": "Virtua Cop",
+"value": 3107,
+"source": "Virtua_Cop"
+},
+{
+"answer": "Crimson Skies: High Road to Revenge",
+"value": 3101,
+"source": "Crimson_Skies:_High_Road_to_Revenge"
+},
+{
+"answer": "We Love Katamari",
+"value": 3088,
+"source": "We_Love_Katamari"
+},
+{
+"answer": "Reader Rabbit",
+"value": 3239,
+"source": "Reader_Rabbit"
+},
+{
+"answer": "World of Warships",
+"value": 3078,
+"source": "World_of_Warships"
+},
+{
+"answer": "Mario Paint",
+"value": 2986,
+"source": "Mario_Paint"
+},
+{
+"answer": "Arms",
+"value": 2986,
+"source": "Arms_(video_game)"
+},
+{
+"answer": "Jurassic World Evolution",
+"value": 2962,
+"source": "Jurassic_World_Evolution"
+},
+{
+"answer": "Agar.io",
+"value": 4373,
+"source": "Agar.io"
+},
+{
+"answer": "Gradius",
+"value": 2958,
+"source": "Gradius_(video_game)"
+},
+{
+"answer": "Donkey Kong Jungle Beat",
+"value": 2927,
+"source": "Donkey_Kong_Jungle_Beat"
+},
+{
+"answer": "1080 Snowboarding",
+"value": 2912,
+"source": "1080°_Snowboarding"
+},
+{
+"answer": "Bushido Blade",
+"value": 2911,
+"source": "Bushido_Blade_(video_game)"
+},
+{
+"answer": "Pharaoh",
+"value": 2903,
+"source": "Pharaoh_(video_game)"
+},
+{
+"answer": "Dead Island",
+"value": 2897,
+"source": "Dead_Island_(series)"
+},
+{
+"answer": "Tropico",
+"value": 2884,
+"source": "Tropico_(series)"
+},
+{
+"answer": "Unravel",
+"value": 2876,
+"source": "Unravel_(video_game)"
+},
+{
+"answer": "Chibi-Robo",
+"value": 2871,
+"source": "Chibi-Robo!_(video_game)"
+},
+{
+"answer": "Sega Rally",
+"value": 2868,
+"source": "Sega_Rally_Championship"
+},
+{
+"answer": "Trackmania",
+"value": 2863,
+"source": "Trackmania_(2020_video_game)"
+},
+{
+"answer": "Gitaroo Man",
+"value": 2859,
+"source": "Gitaroo_Man"
+},
+{
+"answer": "Ring Fit Adventure",
+"value": 2839,
+"source": "Ring_Fit_Adventure"
+},
+{
+"answer": "Dragon Quest Builders 2",
+"value": 2824,
+"source": "Dragon_Quest_Builders_2"
+},
+{
+"answer": "Cocoon",
+"value": 2821,
+"source": "Cocoon_(video_game)"
+},
+{
+"answer": "Soul Sacrifice",
+"value": 2820,
+"source": "Soul_Sacrifice_(video_game)"
+},
+{
+"answer": "Pandemonium",
+"value": 2816,
+"source": "Pandemonium!_(video_game)"
+},
+{
+"answer": "Crossy Road",
+"value": 4299,
+"source": "Crossy_Road"
+},
+{
+"answer": "Combat",
+"value": 2811,
+"source": "Combat_(video_game)"
+},
+{
+"answer": "PowerWash Simulator",
+"value": 2800,
+"source": "PowerWash_Simulator"
+},
+{
+"answer": "Panzer Dragoon Orta",
+"value": 2786,
+"source": "Panzer_Dragoon_Orta"
+},
+{
+"answer": "FreeSpace 2",
+"value": 2786,
+"source": "FreeSpace_2"
+},
+{
+"answer": "Trials",
+"value": 2782,
+"source": "Trials_(series)"
+},
+{
+"answer": "Time Crisis",
+"value": 2249,
+"source": "Time_Crisis_(video_game)"
+},
+{
+"answer": "Jurassic World Evolution 2",
+"value": 2782,
+"source": "Jurassic_World_Evolution_2"
+},
+{
+"answer": "Company of Heroes",
+"value": 2778,
+"source": "Company_of_Heroes_(video_game)"
+},
+{
+"answer": "State of Decay",
+"value": 2770,
+"source": "State_of_Decay_(video_game)"
+},
+{
+"answer": "SimAnt",
+"value": 2770,
+"source": "SimAnt"
+},
+{
+"answer": "Two Point Hospital",
+"value": 2766,
+"source": "Two_Point_Hospital"
+},
+{
+"answer": "Fight Night",
+"value": 2764,
+"source": "Fight_Night_(video_game_series)"
+},
+{
+"answer": "Mario Golf",
+"value": 2761,
+"source": "Mario_Golf_(video_game)"
+},
+{
+"answer": "Lost Ark",
+"value": 2756,
+"source": "Lost_Ark_(video_game)"
+},
+{
+"answer": "Crackdown 2",
+"value": 2745,
+"source": "Crackdown_2"
+},
+{
+"answer": "Neverwinter",
+"value": 2735,
+"source": "Neverwinter_(video_game)"
+},
+{
+"answer": "Brute Force",
+"value": 2731,
+"source": "Brute_Force_(video_game)"
+},
+{
+"answer": "Bugs Bunny: Lost in Time",
+"value": 2726,
+"source": "Bugs_Bunny:_Lost_in_Time"
+},
+{
+"answer": "Hay Day",
+"value": 2706,
+"source": "Hay_Day"
+},
+{
+"answer": "Super Princess Peach",
+"value": 2698,
+"source": "Super_Princess_Peach"
+},
+{
+"answer": "Zeus: Master of Olympus",
+"value": 2685,
+"source": "Zeus:_Master_of_Olympus"
+},
+{
+"answer": "Finding Nemo",
+"value": 2683,
+"source": "Finding_Nemo_(video_game)"
+},
+{
+"answer": "Zombie Army",
+"value": 2669,
+"source": "Zombie_Army_Trilogy"
+},
+{
+"answer": "Rhythm Heaven",
+"value": 2659,
+"source": "Rhythm_Heaven_(video_game)"
+},
+{
+"answer": "Against the Storm",
+"value": 2656,
+"source": "Against_the_Storm_(video_game)"
+},
+{
+"answer": "Wii Party",
+"value": 2649,
+"source": "Wii_Party"
+},
+{
+"answer": "Buzz!",
+"value": 2628,
+"source": "Buzz!"
+},
+{
+"answer": "SingStar",
+"value": 2624,
+"source": "SingStar"
+},
+{
+"answer": "Dragon Ball Xenoverse",
+"value": 2618,
+"source": "Dragon_Ball_Xenoverse"
+},
+{
+"answer": "Wonder Boy",
+"value": 2617,
+"source": "Wonder_Boy_(video_game)"
+},
+{
+"answer": "Jumping Flash",
+"value": 2609,
+"source": "Jumping_Flash!"
+},
+{
+"answer": "King's Quest",
+"value": 2601,
+"source": "King's_Quest_(2015_video_game)"
+},
+{
+"answer": "Star Tropics",
+"value": 2598,
+"source": "StarTropics"
+},
+{
+"answer": "Scarlet Nexus",
+"value": 2596,
+"source": "Scarlet_Nexus"
+},
+{
+"answer": "Nintendo Land",
+"value": 2590,
+"source": "Nintendo_Land"
+},
+{
+"answer": "F-Zero 99",
+"value": 2585,
+"source": "F-Zero_99"
+},
+{
+"answer": "MotorStorm",
+"value": 2571,
+"source": "MotorStorm_(video_game)"
+},
+{
+"answer": "MechAssault",
+"value": 2569,
+"source": "MechAssault"
+},
+{
+"answer": "Unpacking",
+"value": 2565,
+"source": "Unpacking_(video_game)"
+},
+{
+"answer": "Dragon Quest Builders",
+"value": 2564,
+"source": "Dragon_Quest_Builders"
+},
+{
+"answer": "Project Gotham Racing",
+"value": 2549,
+"source": "Project_Gotham_Racing_(video_game)"
+},
+{
+"answer": "NFL 2K5",
+"value": 2530,
+"source": "ESPN_NFL_2K5"
+},
+{
+"answer": "Road Rash",
+"value": 2526,
+"source": "Road_Rash_(1991_video_game)"
+},
+{
+"answer": "SimTower",
+"value": 2515,
+"source": "SimTower"
+},
+{
+"answer": "Wipeout HD",
+"value": 2484,
+"source": "Wipeout_HD"
+},
+{
+"answer": "ChuChu Rocket!",
+"value": 2482,
+"source": "ChuChu_Rocket!"
+},
+{
+"answer": "Bloody Roar",
+"value": 2481,
+"source": "Bloody_Roar_(video_game)"
+},
+{
+"answer": "Puyo Puyo Tetris",
+"value": 2480,
+"source": "Puyo_Puyo_Tetris"
+},
+{
+"answer": "MAG",
+"value": 2479,
+"source": "MAG_(video_game)"
+},
+{
+"answer": "Stranded Deep",
+"value": 2461,
+"source": "Stranded_Deep"
+},
+{
+"answer": "Vectorman",
+"value": 2450,
+"source": "Vectorman"
+},
+{
+"answer": "Golden Tee",
+"value": 1522,
+"source": "Golden_Tee_Golf"
+},
+{
+"answer": "ModNation Racers",
+"value": 2439,
+"source": "ModNation_Racers"
+},
+{
+"answer": "Balloon Fight",
+"value": 2434,
+"source": "Balloon_Fight"
+},
+{
+"answer": "Onimusha",
+"value": 2422,
+"source": "Onimusha_(TV_series)"
+},
+{
+"answer": "Ninety-Nine Nights",
+"value": 2421,
+"source": "Ninety-Nine_Nights"
+},
+{
+"answer": "Style Savvy",
+"value": 2403,
+"source": "Style_Savvy"
+},
+{
+"answer": "WarioWare: Smooth Moves",
+"value": 2402,
+"source": "WarioWare:_Smooth_Moves"
+},
+{
+"answer": "Mister Mosquito",
+"value": 2366,
+"source": "Mister_Mosquito"
+},
+{
+"answer": "Tron",
+"value": 2365,
+"source": "Tron_(video_game)"
+},
+{
+"answer": "Mario Superstar Baseball",
+"value": 2361,
+"source": "Mario_Superstar_Baseball"
+},
+{
+"answer": "TIE Fighter",
+"value": 2334,
+"source": "Star_Wars:_TIE_Fighter"
+},
+{
+"answer": "Timberborn",
+"value": 2325,
+"source": "Timberborn"
+},
+{
+"answer": "Caesar III",
+"value": 2296,
+"source": "Caesar_III"
+},
+{
+"answer": "Viewfinder",
+"value": 2288,
+"source": "Viewfinder_(video_game)"
+},
+{
+"answer": "The Surge",
+"value": 2265,
+"source": "The_Surge"
+},
+{
+"answer": "Big Buck Hunter",
+"value": 1093,
+"source": "Big_Buck_Hunter"
+},
+{
+"answer": "Pilotwings",
+"value": 2253,
+"source": "Pilotwings_(video_game)"
+},
+{
+"answer": "DJ Hero",
+"value": 2241,
+"source": "DJ_Hero"
+},
+{
+"answer": "Riders Republic",
+"value": 2240,
+"source": "Riders_Republic"
+},
+{
+"answer": "Sackboy",
+"value": 2231,
+"source": "Sackboy"
+},
+{
+"answer": "Hey You, Pikachu!",
+"value": 2194,
+"source": "Hey_You,_Pikachu!"
+},
+{
+"answer": "NBA 2K11",
+"value": 2182,
+"source": "NBA_2K11"
+},
+{
+"answer": "Math Blaster",
+"value": 1341,
+"source": "Math_Blaster!"
+},
+{
+"answer": "Prison Architect",
+"value": 2176,
+"source": "Prison_Architect"
+},
+{
+"answer": "Project Gotham Racing 2",
+"value": 2148,
+"source": "Project_Gotham_Racing_2"
+},
+{
+"answer": "Diner Dash",
+"value": 3330,
+"source": "Diner_Dash"
+},
+{
+"answer": "Drill Dozer",
+"value": 2147,
+"source": "Drill_Dozer"
+},
+{
+"answer": "Doodle Jump",
+"value": 3056,
+"source": "Doodle_Jump"
+},
+{
+"answer": "Nintendo Labo",
+"value": 2110,
+"source": "Nintendo_Labo"
+},
+{
+"answer": "Warhawk",
+"value": 2104,
+"source": "Warhawk_(2007_video_game)"
+},
+{
+"answer": "SimEarth",
+"value": 2099,
+"source": "SimEarth"
+},
+{
+"answer": "Snipperclips",
+"value": 2076,
+"source": "Snipperclips"
+},
+{
+"answer": "Lumines",
+"value": 2075,
+"source": "Lumines"
+},
+{
+"answer": "Phantom Dust",
+"value": 2068,
+"source": "Phantom_Dust"
+},
+{
+"answer": "Bejeweled",
+"value": 3050,
+"source": "Bejeweled_(video_game)"
+},
+{
+"answer": "Guild Wars",
+"value": 2351,
+"source": "Guild_Wars_(video_game)"
+},
+{
+"answer": "Tobal No. 1",
+"value": 2064,
+"source": "Tobal_No._1"
+},
+{
+"answer": "Salt and Sanctuary",
+"value": 2059,
+"source": "Salt_and_Sanctuary"
+},
+{
+"answer": "Dragon Ball Z: Budokai",
+"value": 2057,
+"source": "Dragon_Ball_Z:_Budokai_(video_game)"
+},
+{
+"answer": "Oxygen Not Included",
+"value": 2046,
+"source": "Oxygen_Not_Included"
+},
+{
+"answer": "Kinect Adventures",
+"value": 2044,
+"source": "Kinect_Adventures!"
+},
+{
+"answer": "Madden NFL 2004",
+"value": 2041,
+"source": "Madden_NFL_2004"
+},
+{
+"answer": "ReCore",
+"value": 2034,
+"source": "ReCore"
+},
+{
+"answer": "Wild Gunman",
+"value": 2007,
+"source": "Wild_Gunman"
+},
+{
+"answer": "Fuzion Frenzy",
+"value": 2006,
+"source": "Fuzion_Frenzy"
+},
+{
+"answer": "Altered Beast",
+"value": 2006,
+"source": "Altered_Beast_(2005_video_game)"
+},
+{
+"answer": "Intelligent Qube",
+"value": 2004,
+"source": "I.Q.:_Intelligent_Qube"
+},
+{
+"answer": "Keep Talking and Nobody Explodes",
+"value": 2003,
+"source": "Keep_Talking_and_Nobody_Explodes"
+},
+{
+"answer": "MechWarrior",
+"value": 2003,
+"source": "MechWarrior_(1989_video_game)"
+},
+{
+"answer": "Number Munchers",
+"value": 901,
+"source": "Number_Munchers"
+},
+{
+"answer": "Gardenscapes",
+"value": 1995,
+"source": "Gardenscapes:_New_Acres"
+},
+{
+"answer": "Lawn Mowing Simulator",
+"value": 1983,
+"source": "Curve_Games"
+},
+{
+"answer": "Harry Potter: Quidditch World Cup",
+"value": 1977,
+"source": "Harry_Potter:_Quidditch_World_Cup"
+},
+{
+"answer": "Homescapes",
+"value": 1963,
+"source": "Homescapes"
+},
+{
+"answer": "Clubhouse Games",
+"value": 1921,
+"source": "Clubhouse_Games"
+},
+{
+"answer": "Fancy Pants Adventures",
+"value": 1917,
+"source": "Fancy_Pants_(video_game_series)"
+},
+{
+"answer": "Tearaway",
+"value": 1905,
+"source": "Tearaway_(video_game)"
+},
+{
+"answer": "River Raid",
+"value": 1903,
+"source": "River_Raid"
+},
+{
+"answer": "Starhawk",
+"value": 1895,
+"source": "Starhawk_(2012_video_game)"
+},
+{
+"answer": "PaRappa the Rapper",
+"value": 1894,
+"source": "PaRappa_the_Rapper_(TV_series)"
+},
+{
+"answer": "Empire Earth",
+"value": 1882,
+"source": "Empire_Earth_(video_game)"
+},
+{
+"answer": "Lair",
+"value": 1852,
+"source": "Lair_(video_game)"
+},
+{
+"answer": "Splitgate",
+"value": 1848,
+"source": "Splitgate"
+},
+{
+"answer": "Link's Crossbow Training",
+"value": 1842,
+"source": "Link's_Crossbow_Training"
+},
+{
+"answer": "Custom Robo",
+"value": 1840,
+"source": "Custom_Robo_(2004_video_game)"
+},
+{
+"answer": "X-Wing",
+"value": 1826,
+"source": "Star_Wars:_X-Wing_(video_game)"
+},
+{
+"answer": "Freedom Wars",
+"value": 1813,
+"source": "Freedom_Wars"
+},
+{
+"answer": "EyeToy: Play",
+"value": 1798,
+"source": "EyeToy:_Play"
+},
+{
+"answer": "Pokémon Pinball",
+"value": 1793,
+"source": "Pokémon_Pinball"
+},
+{
+"answer": "House Flipper",
+"value": 1784,
+"source": "House_Flipper"
+},
+{
+"answer": "Lego Harry Potter",
+"value": 1783,
+"source": "Lego_Harry_Potter"
+},
+{
+"answer": "MVP Baseball",
+"value": 1776,
+"source": "MVP_Baseball_(video_game_series)"
+},
+{
+"answer": "Killzone: Mercenary",
+"value": 1765,
+"source": "Killzone:_Mercenary"
+},
+{
+"answer": "Dyson Sphere Program",
+"value": 1753,
+"source": "Dyson_Sphere_Program"
+},
+{
+"answer": "Wii Music",
+"value": 1751,
+"source": "Wii_Music"
+},
+{
+"answer": "Line Rider",
+"value": 1721,
+"source": "Line_Rider"
+},
+{
+"answer": "Skate 2",
+"value": 1689,
+"source": "Skate_2"
+},
+{
+"answer": "ATV Offroad Fury",
+"value": 1684,
+"source": "ATV_Offroad_Fury"
+},
+{
+"answer": "Child of Eden",
+"value": 1683,
+"source": "Child_of_Eden"
+},
+{
+"answer": "James Bond 007: Everything or Nothing",
+"value": 1667,
+"source": "James_Bond_007:_Everything_or_Nothing_(GBA_video_game)"
+},
+{
+"answer": "1-2-Switch",
+"value": 1639,
+"source": "1-2-Switch"
+},
+{
+"answer": "Draw Something",
+"value": 2510,
+"source": "Draw_Something"
+},
+{
+"answer": "You Don't Know Jack",
+"value": 1626,
+"source": "You_Don't_Know_Jack_(1999_video_game)"
+},
+{
+"answer": "Puppeteer",
+"value": 1625,
+"source": "Puppeteer_(video_game)"
+},
+{
+"answer": "Biomutant",
+"value": 1624,
+"source": "Biomutant"
+},
+{
+"answer": "Rime",
+"value": 1618,
+"source": "Rime_(video_game)"
+},
+{
+"answer": "Spelunky 2",
+"value": 1618,
+"source": "Spelunky_2"
+},
+{
+"answer": "Homeworld",
+"value": 1608,
+"source": "Homeworld_(series)"
+},
+{
+"answer": "Hogan's Alley",
+"value": 1577,
+"source": "Hogan's_Alley_(video_game)"
+},
+{
+"answer": "Blade & Sorcery",
+"value": 1574,
+"source": "Blade_&_Sorcery"
+},
+{
+"answer": "Granny",
+"value": null,
+"source": null
+},
+{
+"answer": "Stuntman",
+"value": 1570,
+"source": "Stuntman_(video_game)"
+},
+{
+"answer": "Bust a Groove",
+"value": 1559,
+"source": "Bust_a_Groove"
+},
+{
+"answer": "Knockout City",
+"value": 1545,
+"source": "Knockout_City"
+},
+{
+"answer": "Kula World",
+"value": 1540,
+"source": "Kula_World"
+},
+{
+"answer": "Boneworks",
+"value": 1526,
+"source": "Boneworks"
+},
+{
+"answer": "Rogue Legacy",
+"value": 1502,
+"source": "Rogue_Legacy"
+},
+{
+"answer": "UFC Undisputed",
+"value": 1494,
+"source": "UFC_2009_Undisputed"
+},
+{
+"answer": "Mat Hoffman's Pro BMX",
+"value": 1490,
+"source": "Mat_Hoffman's_Pro_BMX"
+},
+{
+"answer": "Cut the Rope",
+"value": 1841,
+"source": "Cut_the_Rope_(video_game)"
+},
+{
+"answer": "Klonoa",
+"value": 1479,
+"source": "Klonoa_(2008_video_game)"
+},
+{
+"answer": "Loop Hero",
+"value": 1469,
+"source": "Loop_Hero"
+},
+{
+"answer": "Dance Central",
+"value": 1460,
+"source": "Dance_Central"
+},
+{
+"answer": "Clu Clu Land",
+"value": 1439,
+"source": "Clu_Clu_Land"
+},
+{
+"answer": "Concrete Genie",
+"value": 1416,
+"source": "Concrete_Genie"
+},
+{
+"answer": "Mr. Driller",
+"value": 1416,
+"source": "Mr._Driller_(video_game)"
+},
+{
+"answer": "Steep",
+"value": 1413,
+"source": "Steep_(video_game)"
+},
+{
+"answer": "Hyper Scape",
+"value": 1384,
+"source": "Hyper_Scape"
+},
+{
+"answer": "Moving Out",
+"value": 1382,
+"source": "Moving_Out_(video_game)"
+},
+{
+"answer": "Dragon's Dogma",
+"value": 1377,
+"source": "Dragon's_Dogma_(TV_series)"
+},
+{
+"answer": "Fossil Fighters",
+"value": 1374,
+"source": "Fossil_Fighters_(video_game)"
+},
+{
+"answer": "Kinect Sports",
+"value": 1372,
+"source": "Kinect_Sports"
+},
+{
+"answer": "Star Wars: Rogue Squadron",
+"value": 1360,
+"source": "Star_Wars:_Rogue_Squadron_(series)"
+},
+{
+"answer": "Dave Mirra Freestyle BMX",
+"value": 1349,
+"source": "Dave_Mirra_Freestyle_BMX_(video_game)"
+},
+{
+"answer": "Banished",
+"value": 1334,
+"source": "Banished_(video_game)"
+},
+{
+"answer": "Darkstalkers",
+"value": 1333,
+"source": "Darkstalkers_(TV_series)"
+},
+{
+"answer": "Frequency",
+"value": 1328,
+"source": "Frequency_(video_game)"
+},
+{
+"answer": "Wave Race",
+"value": 1291,
+"source": "Wave_Race"
+},
+{
+"answer": "Echochrome",
+"value": 1273,
+"source": "Echochrome"
+},
+{
+"answer": "Liero",
+"value": 1268,
+"source": "Liero"
+},
+{
+"answer": "Amplitude",
+"value": 1256,
+"source": "Amplitude_(2003_video_game)"
+},
+{
+"answer": "Two Point Campus",
+"value": 1251,
+"source": "Two_Point_Campus"
+},
+{
+"answer": "Job Simulator",
+"value": 1235,
+"source": "Job_Simulator"
+},
+{
+"answer": "Pushmo",
+"value": 1219,
+"source": "Pushmo"
+},
+{
+"answer": "Desperados",
+"value": 1211,
+"source": "Desperados_(video_game_series)"
+},
+{
+"answer": "Devil Dice",
+"value": 1194,
+"source": "Devil_Dice"
+},
+{
+"answer": "Kingdom Under Fire",
+"value": 1188,
+"source": "Kingdom_Under_Fire:_A_War_of_Heroes"
+},
+{
+"answer": "N",
+"value": 1140,
+"source": "N_(video_game)"
+},
+{
+"answer": "Jet Moto",
+"value": 1134,
+"source": "Jet_Moto_(video_game)"
+},
+{
+"answer": "Art Academy",
+"value": 1113,
+"source": "Art_Academy_(video_game)"
+},
+{
+"answer": "Star Wars: The Old Republic",
+"value": 1108,
+"source": "Star_Wars:_The_Old_Republic_(novel_series)"
+},
+{
+"answer": "Tabletop Simulator",
+"value": 1106,
+"source": "Tabletop_Simulator"
+},
+{
+"answer": "The Legendary Starfy",
+"value": 1104,
+"source": "The_Legendary_Starfy_(video_game)"
+},
+{
+"answer": "Peggle",
+"value": 1271,
+"source": "Peggle_(series)"
+},
+{
+"answer": "Lemonade Stand",
+"value": null,
+"source": null
+},
+{
+"answer": "NBA Street",
+"value": 1093,
+"source": "NBA_Street_(series)"
+},
+{
+"answer": "Urban Champion",
+"value": 1071,
+"source": "Urban_Champion"
+},
+{
+"answer": "Amped",
+"value": 1057,
+"source": "Amped:_Freestyle_Snowboarding"
+},
+{
+"answer": "The Settlers",
+"value": 1046,
+"source": "The_Settlers_(1993_video_game)"
+},
+{
+"answer": "Alto's Adventure",
+"value": 1025,
+"source": "Alto's_Adventure"
+},
+{
+"answer": "Railroad Tycoon",
+"value": 1002,
+"source": "Railroad_Tycoon_(video_game)"
+},
+{
+"answer": "Icewind Dale",
+"value": 1001,
+"source": "Icewind_Dale_(series)"
+},
+{
+"answer": "Project Cars",
+"value": 991,
+"source": "Project_CARS_(video_game)"
+},
+{
+"answer": "NFL Blitz",
+"value": 990,
+"source": "NFL_Blitz_(1997_video_game)"
+},
+{
+"answer": "Dungeon Keeper",
+"value": 917,
+"source": "Dungeon_Keeper_(2014_video_game)"
+},
+{
+"answer": "Trove",
+"value": 897,
+"source": "Trove_(video_game)"
+},
+{
+"answer": "Mach Rider",
+"value": 876,
+"source": "Mach_Rider"
+},
+{
+"answer": "Mole Mania",
+"value": 867,
+"source": "Mole_Mania"
+},
+{
+"answer": "Cool Boarders",
+"value": 852,
+"source": "Cool_Boarders_(video_game)"
+},
+{
+"answer": "Rallisport Challenge",
+"value": 847,
+"source": "RalliSport_Challenge"
+},
+{
+"answer": "The Sims 2",
+"value": 830,
+"source": "The_Sims_2_(Nintendo_DS_video_game)"
+},
+{
+"answer": "PC Building Simulator",
+"value": 805,
+"source": "PC_Building_Simulator"
+},
+{
+"answer": "Big Brain Academy",
+"value": 796,
+"source": "Big_Brain_Academy_(video_game)"
+},
+{
+"answer": "Humanity",
+"value": 784,
+"source": "Humanity_(video_game)"
+},
+{
+"answer": "I Expect You to Die",
+"value": 784,
+"source": "I_Expect_You_to_Die"
+},
+{
+"answer": "Thumper",
+"value": 767,
+"source": "Thumper_(video_game)"
+},
+{
+"answer": "Parkitect",
+"value": 765,
+"source": "Parkitect"
+},
+{
+"answer": "Trivia Crack",
+"value": 1000,
+"source": "Trivia_Crack"
+},
+{
+"answer": "Soldat",
+"value": 707,
+"source": "Soldat_(video_game)"
+},
+{
+"answer": "MLB Slugfest",
+"value": 682,
+"source": "MLB_Slugfest"
+},
+{
+"answer": "Heroes of Might and Magic",
+"value": 681,
+"source": "Heroes_of_Might_and_Magic_(GBC_video_game)"
+},
+{
+"answer": "NHL Hitz",
+"value": 665,
+"source": "NHL_Hitz"
+},
+{
+"answer": "Desktop Tower Defense",
+"value": 654,
+"source": "Desktop_Tower_Defense"
+},
+{
+"answer": "Boxboy",
+"value": 582,
+"source": "BoxBoy!_(video_game)"
+},
+{
+"answer": "NFL Street",
+"value": 543,
+"source": "NFL_Street_(video_game_series)"
+},
+{
+"answer": "Knockout Kings",
+"value": 537,
+"source": "Knockout_Kings_(video_game)"
+},
+{
+"answer": "Session",
+"value": 523,
+"source": "Session:_Skate_Sim"
+},
+{
+"answer": "Hot Shots Tennis",
+"value": 513,
+"source": "Everybody's_Tennis"
+},
+{
+"answer": "Tony Hawk's Pro Skater 2",
+"value": 508,
+"source": "Tony_Hawk's_Pro_Skater_2_(GBA_video_game)"
+},
+{
+"answer": "Until Dawn",
+"value": 500,
+"source": "Until_Dawn_(TV_series)"
+},
+{
+"answer": "Gyromite",
+"value": 493,
+"source": "Gyromite"
+},
+{
+"answer": "Burger Time",
+"value": 311,
+"source": "Burger_Time"
+},
+{
+"answer": "Destruction Derby",
+"value": 310,
+"source": "Destruction_Derby_(1975_video_game)"
+},
+{
+"answer": "Harry Potter and the Sorcerer's Stone",
+"value": 157,
+"source": "Harry_Potter_and_the_Philosopher's_Stone_(video_game)"
+},
+{
+"answer": "Car Mechanic Simulator",
+"value": 153,
+"source": "Car_Mechanic_Simulator_2014"
+}
+]
+}

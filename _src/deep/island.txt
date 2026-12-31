@@ -1,0 +1,500 @@
+Shikoku
+Luzon
+Mindanao
+Cebu
+Palawan
+Boracay
+Bohol
+Leyte
+Samar
+Negros
+Panay
+Mindoro
+Siargao
+Sulawesi
+Lombok
+Flores
+Komodo
+Timor
+Sumba
+Sumbawa
+Halmahera
+Bangka
+Belitung
+Nias
+Bintan
+Batam
+Langkawi
+Penang
+Tioman
+Labuan
+Koh Samui|ko samui
+Koh Phi Phi|phi phi|ko phi phi
+Koh Tao|ko tao
+Koh Phangan|ko pha ngan|ko phangan
+Koh Lanta|ko lanta
+Koh Chang|ko chang
+Phu Quoc
+Cat Ba
+Con Dao
+Hong Kong Island
+Lantau
+Kinmen
+Penghu
+Ishigaki
+Miyako
+Sado
+Awaji
+Tsushima
+Iwo Jima
+Yakushima
+Ulleungdo
+Dokdo
+Ganghwa
+Kuril Islands|kurils
+Wrangel Island
+Novaya Zemlya
+Kotlin
+Andaman Islands|andamans
+Nicobar Islands
+Lakshadweep
+Elephanta
+North Sentinel Island|north sentinel
+Diego Garcia
+Rodrigues
+Mayotte
+Pemba
+Mafia Island
+Lamu
+Bioko
+São Tomé|sao tome
+Príncipe|principe
+Gorée|goree
+Robben Island
+Bazaruto
+Nosy Be
+Djerba
+Kerkennah
+Pantelleria
+Stromboli
+Lipari
+Vulcano
+Procida
+Giglio
+Burano
+Murano
+Lido
+Torcello
+Favignana
+Ponza
+Ventotene
+Hvar
+Brač|brac
+Korčula|korcula
+Krk
+Pag
+Vis
+Mljet
+Rab
+Cres
+Lošinj|losinj
+Paros
+Milos
+Ios
+Hydra
+Aegina
+Spetses
+Skiathos
+Skopelos
+Skyros
+Samos
+Chios
+Lemnos
+Thasos
+Samothrace
+Patmos
+Kalymnos
+Karpathos
+Symi
+Leros
+Ikaria
+Tinos
+Andros
+Syros
+Sifnos
+Serifos
+Folegandros
+Amorgos
+Delos
+Kefalonia|cephalonia
+Ithaca
+Lefkada
+Paxos
+Kythira
+Euboea|evia
+Salamis
+Bozcaada|tenedos
+Gökçeada|imbros
+Princes' Islands|princes islands
+Formentera
+Cabrera
+La Palma
+La Gomera
+El Hierro
+Porto Santo
+São Miguel|sao miguel
+Terceira
+Pico
+Faial
+Île de Ré|ile de re
+Belle-Île|belle ile
+Île d'Oléron|ile d'oleron|oleron
+Mont-Saint-Michel|mont saint michel
+Île de la Cité|ile de la cite
+Porquerolles
+Sark
+Alderney
+Herm
+Lundy
+Anglesey
+Holy Island|lindisfarne
+Isles of Scilly|scilly isles|scilly
+Mull
+Islay
+Jura
+Arran
+Iona
+Lewis and Harris|lewis|harris
+Uist
+Barra
+St Kilda
+Bute
+Staffa
+Fair Isle
+Rathlin
+Achill
+Aran Islands
+Inishmore
+Skellig Michael
+Valentia
+Tory Island
+Heligoland|helgoland
+Sylt
+Rügen|rugen
+Usedom
+Fehmarn
+Föhr|fohr
+Texel
+Terschelling
+Vlieland
+Ameland
+Zealand
+Funen
+Bornholm
+Lolland
+Falster
+Öland|oland
+Åland|aland
+Saaremaa
+Hiiumaa
+Lofoten
+Jan Mayen
+Bouvet Island
+Bear Island
+Surtsey
+Heimaey
+Vestmannaeyjar|westman islands
+Grímsey|grimsey
+Baffin Island
+Ellesmere Island
+Victoria Island
+Banks Island
+Devon Island
+Southampton Island
+Anticosti
+Cape Breton Island|cape breton
+Sable Island
+Grand Manan
+Campobello
+Manitoulin
+Salt Spring Island|saltspring
+Haida Gwaii|queen charlotte islands
+Bowen Island
+Toronto Islands
+Île d'Orléans|ile d'orleans
+Magdalen Islands
+Mount Desert Island
+Isle au Haut
+Monhegan
+Vinalhaven
+Peaks Island
+Isles of Shoals
+Plum Island
+Cuttyhunk
+Aquidneck Island
+Conanicut
+Shelter Island
+Governors Island
+Roosevelt Island
+Liberty Island
+Randalls Island|randall's island
+City Island
+Hart Island
+Absecon Island
+Long Beach Island
+Smith Island
+Kent Island
+Wallops Island
+Bald Head Island
+Emerald Isle
+Topsail Island
+Bodie Island
+Pawleys Island
+Isle of Palms
+Sullivan's Island|sullivans island
+Daufuskie
+Fripp Island
+Edisto Island
+Seabrook Island
+St. Simons Island|st simons
+Sea Island
+Cumberland Island
+Sapelo Island
+Amelia Island
+Anna Maria Island
+Longboat Key
+Siesta Key
+Captiva
+Gasparilla Island
+Pine Island
+Key Largo
+Islamorada
+Marathon
+Big Pine Key
+Dry Tortugas
+Fisher Island
+Star Island
+Merritt Island
+Santa Rosa Island
+Dauphin Island
+Ship Island
+Grand Isle
+Avery Island
+Mustang Island
+South Padre Island
+Matagorda Island
+Isle Royale
+Beaver Island
+Drummond Island
+Bois Blanc
+Grosse Ile
+Kelleys Island
+South Bass Island|put-in-bay
+Madeline Island
+Apostle Islands
+Washington Island
+Rock Island
+Angel Island
+Yerba Buena Island
+Farallon Islands|farallones
+Santa Cruz Island
+San Clemente Island
+San Nicolas Island
+Anacapa
+Balboa Island
+Coronado
+Whidbey Island
+Bainbridge Island
+Vashon Island
+Mercer Island
+Orcas Island
+San Juan Island
+Lopez Island
+Camano Island
+Fidalgo Island
+Sauvie Island
+Unalaska
+Attu
+Kiska
+Adak
+St. Lawrence Island
+Nunivak
+Pribilof Islands
+Admiralty Island
+Baranof Island
+Prince of Wales Island
+Kahoolawe
+Ford Island
+Johnston Atoll
+Palmyra Atoll
+Kwajalein
+Bikini Atoll
+Enewetak
+Majuro
+Tarawa
+Kiritimati|christmas island (kiribati)
+Christmas Island
+Cocos Islands|cocos (keeling) islands|keeling islands
+Lord Howe Island
+Kangaroo Island
+Fraser Island|k'gari
+Rottnest Island|rottnest
+Phillip Island
+Bruny Island
+Magnetic Island
+Hamilton Island
+Whitsunday Island
+Thursday Island
+Melville Island
+Groote Eylandt
+Macquarie Island
+Heard Island
+Stewart Island
+Waiheke Island|waiheke
+Great Barrier Island
+Chatham Islands
+North Island
+South Island
+Rarotonga
+Aitutaki
+Niue
+Tokelau
+Wallis and Futuna
+Moorea
+Raiatea
+Huahine
+Rangiroa
+Marquesas Islands|marquesas
+Nuku Hiva
+Tubuai
+Mangareva
+Viti Levu
+Vanua Levu
+Taveuni
+Efate
+Espiritu Santo
+Tanna
+Guadalcanal
+Bougainville
+New Britain
+New Ireland
+Manus
+Yap
+Chuuk|truk
+Pohnpei
+Kosrae
+Peleliu
+Tinian
+Rota
+Babeldaob
+Upolu
+Savai'i|savaii
+Tutuila
+Tongatapu
+Funafuti
+Robinson Crusoe Island
+Chiloé|chiloe
+Isla Navarino
+South Shetland Islands
+Elephant Island
+Deception Island
+King George Island
+Ross Island
+South Orkney Islands
+Gough Island
+Fernando de Noronha
+Ilha Grande
+Marajó|marajo
+Isla Margarita|margarita island
+Los Roques
+Tobago
+Carriacou
+Bequia
+Mustique
+Canouan
+Union Island
+Nevis
+Saba
+Sint Eustatius|statia
+Barbuda
+Tortola
+Virgin Gorda
+Jost Van Dyke
+Anegada
+St. John
+Water Island
+Vieques
+Culebra
+Mona Island
+Isla de la Juventud|isle of youth
+Cayo Coco
+Cayo Largo
+Grand Cayman
+Cayman Brac
+Little Cayman
+Grand Bahama
+New Providence
+Paradise Island
+Eleuthera
+Exuma
+Abaco
+Bimini
+Harbour Island
+Cat Island
+San Salvador Island
+Inagua
+Providenciales
+Grand Turk
+Tortuga
+Île-à-Vache|ile a vache
+Gonâve|gonave
+Saona
+Isla Mujeres
+Holbox
+Ambergris Caye
+Caye Caulker
+Utila
+Guanaja
+Corn Islands
+Ometepe
+San Andrés|san andres
+Providencia
+Coiba
+Bocas del Toro
+Taboga
+San Blas Islands|guna yala
+Cocos Island
+Clipperton
+Socorro
+Isla Guadalupe|guadalupe island
+Tiburón Island|tiburon island
+Isabela Island|isabela
+San Cristóbal Island|san cristobal
+Fernandina Island|fernandina
+Floreana
+Isla de la Plata
+Taquile
+Isla del Sol
+Kish Island|kish
+Qeshm
+Hormuz Island
+Failaka
+Sir Bani Yas
+Palm Jumeirah
+Yas Island
+Saadiyat Island
+Masirah
+Farasan Islands
+Perim
+Kamaran
+Dahlak
+Tiran
+Gezira
+Philae
+Elephantine
+Zamalek
+Roda Island
+Lamma
+Cheung Chau
+Sentosa
+Pulau Ubin

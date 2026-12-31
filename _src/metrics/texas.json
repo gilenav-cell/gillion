@@ -1,0 +1,2986 @@
+{
+"question": "Name a city or town in Texas",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Houston",
+"value": 81549,
+"source": "Houston"
+},
+{
+"answer": "Dallas",
+"value": 69484,
+"source": "Dallas"
+},
+{
+"answer": "Austin",
+"value": 77614,
+"source": "Austin,_Texas"
+},
+{
+"answer": "San Antonio",
+"value": 50120,
+"source": "San_Antonio"
+},
+{
+"answer": "Fort Worth",
+"value": 39085,
+"source": "Fort_Worth,_Texas"
+},
+{
+"answer": "El Paso",
+"value": 41342,
+"source": "El_Paso,_Texas"
+},
+{
+"answer": "Waco",
+"value": 20177,
+"source": "Waco,_Texas"
+},
+{
+"answer": "Corpus Christi",
+"value": 25012,
+"source": "Corpus_Christi,_Texas"
+},
+{
+"answer": "Galveston",
+"value": 19309,
+"source": "Galveston,_Texas"
+},
+{
+"answer": "Lubbock",
+"value": 23608,
+"source": "Lubbock,_Texas"
+},
+{
+"answer": "Amarillo",
+"value": 20363,
+"source": "Amarillo,_Texas"
+},
+{
+"answer": "Arlington",
+"value": 23351,
+"source": "Arlington,_Texas"
+},
+{
+"answer": "Plano",
+"value": 17497,
+"source": "Plano,_Texas"
+},
+{
+"answer": "College Station",
+"value": 14971,
+"source": "College_Station,_Texas"
+},
+{
+"answer": "Frisco",
+"value": 17915,
+"source": "Frisco,_Texas"
+},
+{
+"answer": "Laredo",
+"value": 13362,
+"source": "Laredo,_Texas"
+},
+{
+"answer": "Odessa",
+"value": 14693,
+"source": "Odessa,_Texas"
+},
+{
+"answer": "Midland",
+"value": 15545,
+"source": "Midland,_Texas"
+},
+{
+"answer": "Abilene",
+"value": 17344,
+"source": "Abilene,_Texas"
+},
+{
+"answer": "Brownsville",
+"value": 14844,
+"source": "Brownsville,_Texas"
+},
+{
+"answer": "Beaumont",
+"value": 11236,
+"source": "Beaumont,_Texas"
+},
+{
+"answer": "Irving",
+"value": 9107,
+"source": "Irving,_Texas"
+},
+{
+"answer": "McAllen",
+"value": 11395,
+"source": "McAllen,_Texas"
+},
+{
+"answer": "Tyler",
+"value": 13670,
+"source": "Tyler,_Texas"
+},
+{
+"answer": "Round Rock",
+"value": 13519,
+"source": "Round_Rock,_Texas"
+},
+{
+"answer": "Denton",
+"value": 9118,
+"source": "Denton,_Texas"
+},
+{
+"answer": "Sugar Land",
+"value": 9391,
+"source": "Sugar_Land,_Texas"
+},
+{
+"answer": "The Woodlands",
+"value": 11404,
+"source": "The_Woodlands,_Texas"
+},
+{
+"answer": "Katy",
+"value": 9658,
+"source": "Katy,_Texas"
+},
+{
+"answer": "McKinney",
+"value": 12767,
+"source": "McKinney,_Texas"
+},
+{
+"answer": "San Marcos",
+"value": 8585,
+"source": "San_Marcos,_Texas"
+},
+{
+"answer": "Wichita Falls",
+"value": 11515,
+"source": "Wichita_Falls,_Texas"
+},
+{
+"answer": "Killeen",
+"value": 6564,
+"source": "Killeen,_Texas"
+},
+{
+"answer": "Texarkana",
+"value": 11822,
+"source": "Texarkana,_Texas"
+},
+{
+"answer": "Garland",
+"value": 6383,
+"source": "Garland,_Texas"
+},
+{
+"answer": "Marfa",
+"value": 8968,
+"source": "Marfa,_Texas"
+},
+{
+"answer": "South Padre Island",
+"value": 6655,
+"source": "South_Padre_Island,_Texas"
+},
+{
+"answer": "New Braunfels",
+"value": 8924,
+"source": "New_Braunfels,_Texas"
+},
+{
+"answer": "Fredericksburg",
+"value": 6838,
+"source": "Fredericksburg,_Texas"
+},
+{
+"answer": "Grand Prairie",
+"value": 7619,
+"source": "Grand_Prairie,_Texas"
+},
+{
+"answer": "Pearland",
+"value": 9823,
+"source": "Pearland,_Texas"
+},
+{
+"answer": "Longview",
+"value": 10743,
+"source": "Longview,_Texas"
+},
+{
+"answer": "Nacogdoches",
+"value": 13630,
+"source": "Nacogdoches,_Texas"
+},
+{
+"answer": "Richardson",
+"value": 6156,
+"source": "Richardson,_Texas"
+},
+{
+"answer": "Uvalde",
+"value": 10684,
+"source": "Uvalde,_Texas"
+},
+{
+"answer": "Port Arthur",
+"value": 7371,
+"source": "Port_Arthur,_Texas"
+},
+{
+"answer": "Pasadena",
+"value": 4122,
+"source": "Pasadena,_Texas"
+},
+{
+"answer": "San Angelo",
+"value": 8018,
+"source": "San_Angelo,_Texas"
+},
+{
+"answer": "Carrollton",
+"value": 4464,
+"source": "Carrollton,_Texas"
+},
+{
+"answer": "Temple",
+"value": 5581,
+"source": "Temple,_Texas"
+},
+{
+"answer": "Mesquite",
+"value": 3631,
+"source": "Mesquite,_Texas"
+},
+{
+"answer": "Lewisville",
+"value": 3812,
+"source": "Lewisville,_Texas"
+},
+{
+"answer": "Georgetown",
+"value": 7363,
+"source": "Georgetown,_Texas"
+},
+{
+"answer": "Huntsville",
+"value": 6137,
+"source": "Huntsville,_Texas"
+},
+{
+"answer": "Grapevine",
+"value": 7423,
+"source": "Grapevine,_Texas"
+},
+{
+"answer": "Allen",
+"value": 7680,
+"source": "Allen,_Texas"
+},
+{
+"answer": "Conroe",
+"value": 5545,
+"source": "Conroe,_Texas"
+},
+{
+"answer": "League City",
+"value": 3416,
+"source": "League_City,_Texas"
+},
+{
+"answer": "Edinburg",
+"value": 9020,
+"source": "Edinburg,_Texas"
+},
+{
+"answer": "Victoria",
+"value": 5296,
+"source": "Victoria,_Texas"
+},
+{
+"answer": "Paris",
+"value": 10462,
+"source": "Paris,_Texas"
+},
+{
+"answer": "Southlake",
+"value": 3717,
+"source": "Southlake,_Texas"
+},
+{
+"answer": "Del Rio",
+"value": 5450,
+"source": "Del_Rio,_Texas"
+},
+{
+"answer": "Harlingen",
+"value": 4601,
+"source": "Harlingen,_Texas"
+},
+{
+"answer": "Pflugerville",
+"value": 4125,
+"source": "Pflugerville,_Texas"
+},
+{
+"answer": "Baytown",
+"value": 4408,
+"source": "Baytown,_Texas"
+},
+{
+"answer": "Kerrville",
+"value": 4955,
+"source": "Kerrville,_Texas"
+},
+{
+"answer": "Lufkin",
+"value": 4942,
+"source": "Lufkin,_Texas"
+},
+{
+"answer": "Waxahachie",
+"value": 6834,
+"source": "Waxahachie,_Texas"
+},
+{
+"answer": "Cedar Park",
+"value": 3436,
+"source": "Cedar_Park,_Texas"
+},
+{
+"answer": "Eagle Pass",
+"value": 4088,
+"source": "Eagle_Pass,_Texas"
+},
+{
+"answer": "Sherman",
+"value": 4470,
+"source": "Sherman,_Texas"
+},
+{
+"answer": "Bryan",
+"value": 4602,
+"source": "Bryan,_Texas"
+},
+{
+"answer": "Flower Mound",
+"value": 7436,
+"source": "Flower_Mound,_Texas"
+},
+{
+"answer": "Spring",
+"value": 6079,
+"source": "Spring,_Texas"
+},
+{
+"answer": "Rockwall",
+"value": 4213,
+"source": "Rockwall,_Texas"
+},
+{
+"answer": "Cypress",
+"value": 4840,
+"source": "Cypress,_Texas"
+},
+{
+"answer": "Stephenville",
+"value": 9321,
+"source": "Stephenville,_Texas"
+},
+{
+"answer": "Texas City",
+"value": 4781,
+"source": "Texas_City,_Texas"
+},
+{
+"answer": "Missouri City",
+"value": 4546,
+"source": "Missouri_City,_Texas"
+},
+{
+"answer": "Prosper",
+"value": 3485,
+"source": "Prosper,_Texas"
+},
+{
+"answer": "Humble",
+"value": 3447,
+"source": "Humble,_Texas"
+},
+{
+"answer": "Weatherford",
+"value": 7497,
+"source": "Weatherford,_Texas"
+},
+{
+"answer": "Alpine",
+"value": 4874,
+"source": "Alpine,_Texas"
+},
+{
+"answer": "Mansfield",
+"value": 3678,
+"source": "Mansfield,_Texas"
+},
+{
+"answer": "Terlingua",
+"value": 4330,
+"source": "Terlingua,_Texas"
+},
+{
+"answer": "Boerne",
+"value": 9319,
+"source": "Boerne,_Texas"
+},
+{
+"answer": "Luckenbach",
+"value": 3801,
+"source": "Luckenbach,_Texas"
+},
+{
+"answer": "Pecos",
+"value": 3760,
+"source": "Pecos,_Texas"
+},
+{
+"answer": "Dripping Springs",
+"value": 6972,
+"source": "Dripping_Springs,_Texas"
+},
+{
+"answer": "Big Spring",
+"value": 3554,
+"source": "Big_Spring,_Texas"
+},
+{
+"answer": "Bastrop",
+"value": 6478,
+"source": "Bastrop,_Texas"
+},
+{
+"answer": "Marshall",
+"value": 3947,
+"source": "Marshall,_Texas"
+},
+{
+"answer": "Corsicana",
+"value": 3317,
+"source": "Corsicana,_Texas"
+},
+{
+"answer": "Brenham",
+"value": 4773,
+"source": "Brenham,_Texas"
+},
+{
+"answer": "Port Aransas",
+"value": 2403,
+"source": "Port_Aransas,_Texas"
+},
+{
+"answer": "Granbury",
+"value": 2771,
+"source": "Granbury,_Texas"
+},
+{
+"answer": "Tomball",
+"value": 3215,
+"source": "Tomball,_Texas"
+},
+{
+"answer": "Seguin",
+"value": 3144,
+"source": "Seguin,_Texas"
+},
+{
+"answer": "Spring Branch",
+"value": null,
+"source": null
+},
+{
+"answer": "Kilgore",
+"value": 2984,
+"source": "Kilgore,_Texas"
+},
+{
+"answer": "Vidor",
+"value": 7317,
+"source": "Vidor,_Texas"
+},
+{
+"answer": "Sulphur Springs",
+"value": 6098,
+"source": "Sulphur_Springs,_Texas"
+},
+{
+"answer": "Burleson",
+"value": 2376,
+"source": "Burleson,_Texas"
+},
+{
+"answer": "Highland Park",
+"value": 4571,
+"source": "Highland_Park,_Texas"
+},
+{
+"answer": "Lockhart",
+"value": 2715,
+"source": "Lockhart,_Texas"
+},
+{
+"answer": "Denison",
+"value": 4444,
+"source": "Denison,_Texas"
+},
+{
+"answer": "Mineola",
+"value": 4234,
+"source": "Mineola,_Texas"
+},
+{
+"answer": "Lake Jackson",
+"value": 4476,
+"source": "Lake_Jackson,_Texas"
+},
+{
+"answer": "San Saba",
+"value": 4232,
+"source": "San_Saba,_Texas"
+},
+{
+"answer": "White Settlement",
+"value": 4168,
+"source": "White_Settlement,_Texas"
+},
+{
+"answer": "Brownwood",
+"value": 3309,
+"source": "Brownwood,_Texas"
+},
+{
+"answer": "Coppell",
+"value": 3544,
+"source": "Coppell,_Texas"
+},
+{
+"answer": "Pampa",
+"value": 3977,
+"source": "Pampa,_Texas"
+},
+{
+"answer": "Canyon",
+"value": 3043,
+"source": "Canyon,_Texas"
+},
+{
+"answer": "Midlothian",
+"value": 3973,
+"source": "Midlothian,_Texas"
+},
+{
+"answer": "Sweetwater",
+"value": 3082,
+"source": "Sweetwater,_Texas"
+},
+{
+"answer": "Bandera",
+"value": 2772,
+"source": "Bandera,_Texas"
+},
+{
+"answer": "Greenville",
+"value": 3821,
+"source": "Greenville,_Texas"
+},
+{
+"answer": "University Park",
+"value": 3751,
+"source": "University_Park,_Texas"
+},
+{
+"answer": "Kyle",
+"value": 3521,
+"source": "Kyle,_Texas"
+},
+{
+"answer": "Terrell",
+"value": 3581,
+"source": "Terrell,_Texas"
+},
+{
+"answer": "Kingsville",
+"value": 3452,
+"source": "Kingsville,_Texas"
+},
+{
+"answer": "Mineral Wells",
+"value": 3375,
+"source": "Mineral_Wells,_Texas"
+},
+{
+"answer": "Celina",
+"value": 3334,
+"source": "Celina,_Texas"
+},
+{
+"answer": "Mentone",
+"value": 3308,
+"source": "Mentone,_Texas"
+},
+{
+"answer": "Richmond",
+"value": 3229,
+"source": "Richmond,_Texas"
+},
+{
+"answer": "Fulshear",
+"value": 3121,
+"source": "Fulshear,_Texas"
+},
+{
+"answer": "Vernon",
+"value": 3046,
+"source": "Vernon,_Texas"
+},
+{
+"answer": "La Grange",
+"value": 3023,
+"source": "La_Grange,_Texas"
+},
+{
+"answer": "Gilmer",
+"value": 3021,
+"source": "Gilmer,_Texas"
+},
+{
+"answer": "Palestine",
+"value": 8559,
+"source": "Palestine,_Texas"
+},
+{
+"answer": "Commerce",
+"value": 2990,
+"source": "Commerce,_Texas"
+},
+{
+"answer": "Wimberley",
+"value": 2958,
+"source": "Wimberley,_Texas"
+},
+{
+"answer": "Fort Stockton",
+"value": 2955,
+"source": "Fort_Stockton,_Texas"
+},
+{
+"answer": "Jasper",
+"value": 2863,
+"source": "Jasper,_Texas"
+},
+{
+"answer": "Belton",
+"value": 2772,
+"source": "Belton,_Texas"
+},
+{
+"answer": "Leander",
+"value": 2607,
+"source": "Leander,_Texas"
+},
+{
+"answer": "West",
+"value": 1970,
+"source": "West,_Texas"
+},
+{
+"answer": "Jefferson",
+"value": 2736,
+"source": "Jefferson,_Texas"
+},
+{
+"answer": "Canadian",
+"value": 2707,
+"source": "Canadian,_Texas"
+},
+{
+"answer": "Littlefield",
+"value": 2705,
+"source": "Littlefield,_Texas"
+},
+{
+"answer": "Poteet",
+"value": 2625,
+"source": "Poteet,_Texas"
+},
+{
+"answer": "Refugio",
+"value": 2612,
+"source": "Refugio,_Texas"
+},
+{
+"answer": "Friendswood",
+"value": 2674,
+"source": "Friendswood,_Texas"
+},
+{
+"answer": "Jarrell",
+"value": 2583,
+"source": "Jarrell,_Texas"
+},
+{
+"answer": "Johnson City",
+"value": 2569,
+"source": "Johnson_City,_Texas"
+},
+{
+"answer": "Jacksonville",
+"value": 2564,
+"source": "Jacksonville,_Texas"
+},
+{
+"answer": "Luling",
+"value": 2551,
+"source": "Luling,_Texas"
+},
+{
+"answer": "Forney",
+"value": 2520,
+"source": "Forney,_Texas"
+},
+{
+"answer": "Wylie",
+"value": 3300,
+"source": "Wylie,_Texas"
+},
+{
+"answer": "Mexia",
+"value": 2518,
+"source": "Mexia,_Texas"
+},
+{
+"answer": "Stonewall",
+"value": 2493,
+"source": "Stonewall,_Texas"
+},
+{
+"answer": "Navasota",
+"value": 2468,
+"source": "Navasota,_Texas"
+},
+{
+"answer": "Lindale",
+"value": 2458,
+"source": "Lindale,_Texas"
+},
+{
+"answer": "West Columbia",
+"value": 2444,
+"source": "West_Columbia,_Texas"
+},
+{
+"answer": "Taylor",
+"value": 2443,
+"source": "Taylor,_Texas"
+},
+{
+"answer": "DeSoto",
+"value": 2767,
+"source": "DeSoto,_Texas"
+},
+{
+"answer": "Euless",
+"value": 2599,
+"source": "Euless,_Texas"
+},
+{
+"answer": "Aledo",
+"value": 2375,
+"source": "Aledo,_Texas"
+},
+{
+"answer": "Duncanville",
+"value": 2790,
+"source": "Duncanville,_Texas"
+},
+{
+"answer": "Gonzales",
+"value": 2363,
+"source": "Gonzales,_Texas"
+},
+{
+"answer": "Murphy",
+"value": 2310,
+"source": "Murphy,_Texas"
+},
+{
+"answer": "Westlake",
+"value": 2291,
+"source": "Westlake,_Texas"
+},
+{
+"answer": "Goliad",
+"value": 2273,
+"source": "Goliad,_Texas"
+},
+{
+"answer": "San Benito",
+"value": 2240,
+"source": "San_Benito,_Texas"
+},
+{
+"answer": "Plainview",
+"value": 1835,
+"source": "Plainview,_Texas"
+},
+{
+"answer": "Gainesville",
+"value": 2238,
+"source": "Gainesville,_Texas"
+},
+{
+"answer": "Beeville",
+"value": 2231,
+"source": "Beeville,_Texas"
+},
+{
+"answer": "New Boston",
+"value": 2205,
+"source": "New_Boston,_Texas"
+},
+{
+"answer": "Glen Rose",
+"value": 2190,
+"source": "Glen_Rose,_Texas"
+},
+{
+"answer": "Colleyville",
+"value": 3071,
+"source": "Colleyville,_Texas"
+},
+{
+"answer": "Montgomery",
+"value": 2181,
+"source": "Montgomery,_Texas"
+},
+{
+"answer": "Fort Davis",
+"value": 2178,
+"source": "Fort_Davis,_Texas"
+},
+{
+"answer": "Buda",
+"value": 2134,
+"source": "Buda,_Texas"
+},
+{
+"answer": "Mount Pleasant",
+"value": 2136,
+"source": "Mount_Pleasant,_Texas"
+},
+{
+"answer": "Keller",
+"value": 1926,
+"source": "Keller,_Texas"
+},
+{
+"answer": "Decatur",
+"value": 2104,
+"source": "Decatur,_Texas"
+},
+{
+"answer": "Atlanta",
+"value": 2102,
+"source": "Atlanta,_Texas"
+},
+{
+"answer": "Borger",
+"value": 2097,
+"source": "Borger,_Texas"
+},
+{
+"answer": "Linden",
+"value": 2068,
+"source": "Linden,_Texas"
+},
+{
+"answer": "Bay City",
+"value": 2065,
+"source": "Bay_City,_Texas"
+},
+{
+"answer": "Alvin",
+"value": 2025,
+"source": "Alvin,_Texas"
+},
+{
+"answer": "Snyder",
+"value": 2017,
+"source": "Snyder,_Texas"
+},
+{
+"answer": "Addison",
+"value": 1827,
+"source": "Addison,_Texas"
+},
+{
+"answer": "Bellaire",
+"value": 2006,
+"source": "Bellaire,_Texas"
+},
+{
+"answer": "Cedar Hill",
+"value": 2428,
+"source": "Cedar_Hill,_Texas"
+},
+{
+"answer": "Mission",
+"value": 3115,
+"source": "Mission,_Texas"
+},
+{
+"answer": "Copperas Cove",
+"value": 2005,
+"source": "Copperas_Cove,_Texas"
+},
+{
+"answer": "Ennis",
+"value": 1989,
+"source": "Ennis,_Texas"
+},
+{
+"answer": "Pearsall",
+"value": 1989,
+"source": "Pearsall,_Texas"
+},
+{
+"answer": "Magnolia",
+"value": 1974,
+"source": "Magnolia,_Texas"
+},
+{
+"answer": "Bedford",
+"value": 2201,
+"source": "Bedford,_Texas"
+},
+{
+"answer": "Rosenberg",
+"value": 1962,
+"source": "Rosenberg,_Texas"
+},
+{
+"answer": "Presidio",
+"value": 1960,
+"source": "Presidio,_Texas"
+},
+{
+"answer": "The Colony",
+"value": 2592,
+"source": "The_Colony,_Texas"
+},
+{
+"answer": "Carthage",
+"value": 1944,
+"source": "Carthage,_Texas"
+},
+{
+"answer": "Spicewood",
+"value": 1925,
+"source": "Spicewood,_Texas"
+},
+{
+"answer": "Archer City",
+"value": 1881,
+"source": "Archer_City,_Texas"
+},
+{
+"answer": "Pittsburg",
+"value": 1873,
+"source": "Pittsburg,_Texas"
+},
+{
+"answer": "Princeton",
+"value": 1872,
+"source": "Princeton,_Texas"
+},
+{
+"answer": "Salado",
+"value": 1872,
+"source": "Salado,_Texas"
+},
+{
+"answer": "Hutto",
+"value": 1855,
+"source": "Hutto,_Texas"
+},
+{
+"answer": "Bee Cave",
+"value": 1853,
+"source": "Bee_Cave,_Texas"
+},
+{
+"answer": "Seminole",
+"value": 1849,
+"source": "Seminole,_Texas"
+},
+{
+"answer": "Marble Falls",
+"value": 1832,
+"source": "Marble_Falls,_Texas"
+},
+{
+"answer": "Argyle",
+"value": 1812,
+"source": "Argyle,_Texas"
+},
+{
+"answer": "Livingston",
+"value": 1810,
+"source": "Livingston,_Texas"
+},
+{
+"answer": "Marlin",
+"value": 1780,
+"source": "Marlin,_Texas"
+},
+{
+"answer": "Lancaster",
+"value": 1769,
+"source": "Lancaster,_Texas"
+},
+{
+"answer": "Rowlett",
+"value": 2106,
+"source": "Rowlett,_Texas"
+},
+{
+"answer": "Hillsboro",
+"value": 1769,
+"source": "Hillsboro,_Texas"
+},
+{
+"answer": "Childress",
+"value": 1753,
+"source": "Childress,_Texas"
+},
+{
+"answer": "Bonham",
+"value": 1752,
+"source": "Bonham,_Texas"
+},
+{
+"answer": "Weslaco",
+"value": 1741,
+"source": "Weslaco,_Texas"
+},
+{
+"answer": "Cotulla",
+"value": 1731,
+"source": "Cotulla,_Texas"
+},
+{
+"answer": "Little Elm",
+"value": 2166,
+"source": "Little_Elm,_Texas"
+},
+{
+"answer": "Deer Park",
+"value": 1720,
+"source": "Deer_Park,_Texas"
+},
+{
+"answer": "Alice",
+"value": 1719,
+"source": "Alice,_Texas"
+},
+{
+"answer": "Quanah",
+"value": 1706,
+"source": "Quanah,_Texas"
+},
+{
+"answer": "Horseshoe Bay",
+"value": 1682,
+"source": "Horseshoe_Bay,_Texas"
+},
+{
+"answer": "Willis",
+"value": 1677,
+"source": "Willis,_Texas"
+},
+{
+"answer": "Cleburne",
+"value": 2590,
+"source": "Cleburne,_Texas"
+},
+{
+"answer": "Shiner",
+"value": 1318,
+"source": "Shiner,_Texas"
+},
+{
+"answer": "Alamo",
+"value": 1666,
+"source": "Alamo,_Texas"
+},
+{
+"answer": "Hereford",
+"value": 1665,
+"source": "Hereford,_Texas"
+},
+{
+"answer": "Freeport",
+"value": 1664,
+"source": "Freeport,_Texas"
+},
+{
+"answer": "Gatesville",
+"value": 1661,
+"source": "Gatesville,_Texas"
+},
+{
+"answer": "Cisco",
+"value": 1658,
+"source": "Cisco,_Texas"
+},
+{
+"answer": "Prairie View",
+"value": 1649,
+"source": "Prairie_View,_Texas"
+},
+{
+"answer": "Muleshoe",
+"value": 1621,
+"source": "Muleshoe,_Texas"
+},
+{
+"answer": "Crockett",
+"value": 1608,
+"source": "Crockett,_Texas"
+},
+{
+"answer": "Orange",
+"value": 3146,
+"source": "Orange,_Texas"
+},
+{
+"answer": "Post",
+"value": 1604,
+"source": "Post,_Texas"
+},
+{
+"answer": "Rockport",
+"value": 1668,
+"source": "Rockport,_Texas"
+},
+{
+"answer": "Van Horn",
+"value": 2916,
+"source": "Van_Horn,_Texas"
+},
+{
+"answer": "Farmers Branch",
+"value": 1598,
+"source": "Farmers_Branch,_Texas"
+},
+{
+"answer": "Monahans",
+"value": 1590,
+"source": "Monahans,_Texas"
+},
+{
+"answer": "Clifton",
+"value": 1577,
+"source": "Clifton,_Texas"
+},
+{
+"answer": "Liberty Hill",
+"value": 1566,
+"source": "Liberty_Hill,_Texas"
+},
+{
+"answer": "Castroville",
+"value": 1550,
+"source": "Castroville,_Texas"
+},
+{
+"answer": "Melissa",
+"value": 1528,
+"source": "Melissa,_Texas"
+},
+{
+"answer": "Rio Grande City",
+"value": 1519,
+"source": "Rio_Grande_City,_Texas"
+},
+{
+"answer": "Waller",
+"value": 1511,
+"source": "Waller,_Texas"
+},
+{
+"answer": "Canyon Lake",
+"value": 1504,
+"source": "Canyon_Lake_(Texas)"
+},
+{
+"answer": "Blanco",
+"value": 1501,
+"source": "Blanco,_Texas"
+},
+{
+"answer": "Dumas",
+"value": 1501,
+"source": "Dumas,_Texas"
+},
+{
+"answer": "Helotes",
+"value": 1498,
+"source": "Helotes,_Texas"
+},
+{
+"answer": "Graham",
+"value": 1490,
+"source": "Graham,_Texas"
+},
+{
+"answer": "Langtry",
+"value": 1483,
+"source": "Langtry,_Texas"
+},
+{
+"answer": "Cut and Shoot",
+"value": 1483,
+"source": "Cut_and_Shoot,_Texas"
+},
+{
+"answer": "Llano",
+"value": 1474,
+"source": "Llano,_Texas"
+},
+{
+"answer": "Smithville",
+"value": 1472,
+"source": "Smithville,_Texas"
+},
+{
+"answer": "Van Alstyne",
+"value": 1471,
+"source": "Van_Alstyne,_Texas"
+},
+{
+"answer": "Elgin",
+"value": 1470,
+"source": "Elgin,_Texas"
+},
+{
+"answer": "Manor",
+"value": 1466,
+"source": "Manor,_Texas"
+},
+{
+"answer": "Anna",
+"value": 1462,
+"source": "Anna,_Texas"
+},
+{
+"answer": "Lorena",
+"value": 1454,
+"source": "Lorena,_Texas"
+},
+{
+"answer": "Whitehouse",
+"value": 1448,
+"source": "Whitehouse,_Texas"
+},
+{
+"answer": "Sierra Blanca",
+"value": 1437,
+"source": "Sierra_Blanca,_Texas"
+},
+{
+"answer": "Angleton",
+"value": 1420,
+"source": "Angleton,_Texas"
+},
+{
+"answer": "Brady",
+"value": 1420,
+"source": "Brady,_Texas"
+},
+{
+"answer": "La Porte",
+"value": 1419,
+"source": "La_Porte,_Texas"
+},
+{
+"answer": "Coleman",
+"value": 1403,
+"source": "Coleman,_Texas"
+},
+{
+"answer": "Cuero",
+"value": 1402,
+"source": "Cuero,_Texas"
+},
+{
+"answer": "Dalhart",
+"value": 2489,
+"source": "Dalhart,_Texas"
+},
+{
+"answer": "Port Lavaca",
+"value": 1398,
+"source": "Port_Lavaca,_Texas"
+},
+{
+"answer": "North Richland Hills",
+"value": 1818,
+"source": "North_Richland_Hills,_Texas"
+},
+{
+"answer": "Ding Dong",
+"value": 1396,
+"source": "Ding_Dong,_Texas"
+},
+{
+"answer": "Canton",
+"value": 1378,
+"source": "Canton,_Texas"
+},
+{
+"answer": "Lamesa",
+"value": 1368,
+"source": "Lamesa,_Texas"
+},
+{
+"answer": "West University Place",
+"value": 1368,
+"source": "West_University_Place,_Texas"
+},
+{
+"answer": "Sarita",
+"value": 1366,
+"source": "Sarita,_Texas"
+},
+{
+"answer": "Henderson",
+"value": 1358,
+"source": "Henderson,_Texas"
+},
+{
+"answer": "Atascocita",
+"value": 1339,
+"source": "Atascocita,_Texas"
+},
+{
+"answer": "Silsbee",
+"value": 1338,
+"source": "Silsbee,_Texas"
+},
+{
+"answer": "Anahuac",
+"value": 1334,
+"source": "Anahuac,_Texas"
+},
+{
+"answer": "West Lake Hills",
+"value": 1307,
+"source": "West_Lake_Hills,_Texas"
+},
+{
+"answer": "Port Isabel",
+"value": 1304,
+"source": "Port_Isabel,_Texas"
+},
+{
+"answer": "Athens",
+"value": 1916,
+"source": "Athens,_Texas"
+},
+{
+"answer": "Sanderson",
+"value": 1298,
+"source": "Sanderson,_Texas"
+},
+{
+"answer": "Gun Barrel City",
+"value": 1296,
+"source": "Gun_Barrel_City,_Texas"
+},
+{
+"answer": "Aubrey",
+"value": 1285,
+"source": "Aubrey,_Texas"
+},
+{
+"answer": "Groesbeck",
+"value": 1280,
+"source": "Groesbeck,_Texas"
+},
+{
+"answer": "Shamrock",
+"value": 1269,
+"source": "Shamrock,_Texas"
+},
+{
+"answer": "Lampasas",
+"value": 1257,
+"source": "Lampasas,_Texas"
+},
+{
+"answer": "Kaufman",
+"value": 1244,
+"source": "Kaufman,_Texas"
+},
+{
+"answer": "Floydada",
+"value": 1244,
+"source": "Floydada,_Texas"
+},
+{
+"answer": "Stafford",
+"value": 1234,
+"source": "Stafford,_Texas"
+},
+{
+"answer": "Comfort",
+"value": 1230,
+"source": "Comfort,_Texas"
+},
+{
+"answer": "Haskell",
+"value": 1228,
+"source": "Haskell,_Texas"
+},
+{
+"answer": "Cleveland",
+"value": 1221,
+"source": "Cleveland,_Texas"
+},
+{
+"answer": "Azle",
+"value": 1221,
+"source": "Azle,_Texas"
+},
+{
+"answer": "Ozona",
+"value": 1219,
+"source": "Ozona,_Texas"
+},
+{
+"answer": "Channelview",
+"value": 1216,
+"source": "Channelview,_Texas"
+},
+{
+"answer": "Rusk",
+"value": 1210,
+"source": "Rusk,_Texas"
+},
+{
+"answer": "Red Oak",
+"value": 1207,
+"source": "Red_Oak,_Texas"
+},
+{
+"answer": "Crystal City",
+"value": 1204,
+"source": "Crystal_City,_Texas"
+},
+{
+"answer": "Portland",
+"value": 1199,
+"source": "Portland,_Texas"
+},
+{
+"answer": "Wink",
+"value": 1198,
+"source": "Wink,_Texas"
+},
+{
+"answer": "Burnet",
+"value": 1197,
+"source": "Burnet,_Texas"
+},
+{
+"answer": "Junction",
+"value": 1184,
+"source": "Junction,_Texas"
+},
+{
+"answer": "Big Lake",
+"value": 1177,
+"source": "Big_Lake,_Texas"
+},
+{
+"answer": "Clute",
+"value": 1172,
+"source": "Clute,_Texas"
+},
+{
+"answer": "Schertz",
+"value": 1533,
+"source": "Schertz,_Texas"
+},
+{
+"answer": "Alvarado",
+"value": 1172,
+"source": "Alvarado,_Texas"
+},
+{
+"answer": "Zapata",
+"value": 1169,
+"source": "Zapata,_Texas"
+},
+{
+"answer": "Cibolo",
+"value": 1166,
+"source": "Cibolo,_Texas"
+},
+{
+"answer": "Andrews",
+"value": 1163,
+"source": "Andrews,_Texas"
+},
+{
+"answer": "Nederland",
+"value": 1928,
+"source": "Nederland,_Texas"
+},
+{
+"answer": "Schulenburg",
+"value": 1160,
+"source": "Schulenburg,_Texas"
+},
+{
+"answer": "Hondo",
+"value": 1150,
+"source": "Hondo,_Texas"
+},
+{
+"answer": "Gruene",
+"value": 1148,
+"source": "Gruene,_New_Braunfels,_Texas"
+},
+{
+"answer": "Levelland",
+"value": 1139,
+"source": "Levelland,_Texas"
+},
+{
+"answer": "Kermit",
+"value": 1136,
+"source": "Kermit,_Texas"
+},
+{
+"answer": "Dayton",
+"value": 1131,
+"source": "Dayton,_Texas"
+},
+{
+"answer": "Mount Vernon",
+"value": 1125,
+"source": "Mount_Vernon,_Texas"
+},
+{
+"answer": "Iraan",
+"value": 1122,
+"source": "Iraan,_Texas"
+},
+{
+"answer": "Hidalgo",
+"value": 1108,
+"source": "Hidalgo,_Texas"
+},
+{
+"answer": "Eastland",
+"value": 1099,
+"source": "Eastland,_Texas"
+},
+{
+"answer": "Hico",
+"value": 1639,
+"source": "Hico,_Texas"
+},
+{
+"answer": "Colorado City",
+"value": 1095,
+"source": "Colorado_City,_Texas"
+},
+{
+"answer": "Bowie",
+"value": 1094,
+"source": "Bowie,_Texas"
+},
+{
+"answer": "Crowley",
+"value": 1093,
+"source": "Crowley,_Texas"
+},
+{
+"answer": "Webster",
+"value": 1089,
+"source": "Webster,_Texas"
+},
+{
+"answer": "Santa Fe",
+"value": 1078,
+"source": "Santa_Fe,_Texas"
+},
+{
+"answer": "Falfurrias",
+"value": 1077,
+"source": "Falfurrias,_Texas"
+},
+{
+"answer": "McGregor",
+"value": 1074,
+"source": "McGregor,_Texas"
+},
+{
+"answer": "Seagoville",
+"value": 1073,
+"source": "Seagoville,_Texas"
+},
+{
+"answer": "Robstown",
+"value": 1060,
+"source": "Robstown,_Texas"
+},
+{
+"answer": "Lucas",
+"value": 1057,
+"source": "Lucas,_Texas"
+},
+{
+"answer": "Italy",
+"value": 1056,
+"source": "Italy,_Texas"
+},
+{
+"answer": "Hamilton",
+"value": 1045,
+"source": "Hamilton,_Texas"
+},
+{
+"answer": "Floresville",
+"value": 1040,
+"source": "Floresville,_Texas"
+},
+{
+"answer": "Roanoke",
+"value": 1036,
+"source": "Roanoke,_Texas"
+},
+{
+"answer": "Kingsland",
+"value": 1034,
+"source": "Kingsland,_Texas"
+},
+{
+"answer": "Comanche",
+"value": 1030,
+"source": "Comanche,_Texas"
+},
+{
+"answer": "New Caney",
+"value": 1028,
+"source": "New_Caney,_Texas"
+},
+{
+"answer": "Sachse",
+"value": 1015,
+"source": "Sachse,_Texas"
+},
+{
+"answer": "Trophy Club",
+"value": 1009,
+"source": "Trophy_Club,_Texas"
+},
+{
+"answer": "Pharr",
+"value": 1392,
+"source": "Pharr,_Texas"
+},
+{
+"answer": "Ranger",
+"value": 1008,
+"source": "Ranger,_Texas"
+},
+{
+"answer": "Caldwell",
+"value": 1003,
+"source": "Caldwell,_Texas"
+},
+{
+"answer": "Converse",
+"value": 991,
+"source": "Converse,_Texas"
+},
+{
+"answer": "Clarksville",
+"value": 989,
+"source": "Clarksville,_Texas"
+},
+{
+"answer": "Pilot Point",
+"value": 989,
+"source": "Pilot_Point,_Texas"
+},
+{
+"answer": "Palacios",
+"value": 986,
+"source": "Palacios,_Texas"
+},
+{
+"answer": "Brackettville",
+"value": 986,
+"source": "Brackettville,_Texas"
+},
+{
+"answer": "Turkey",
+"value": 985,
+"source": "Turkey,_Texas"
+},
+{
+"answer": "Hurst",
+"value": 982,
+"source": "Hurst,_Texas"
+},
+{
+"answer": "Giddings",
+"value": 981,
+"source": "Giddings,_Texas"
+},
+{
+"answer": "Crosby",
+"value": 977,
+"source": "Crosby,_Texas"
+},
+{
+"answer": "La Marque",
+"value": 975,
+"source": "La_Marque,_Texas"
+},
+{
+"answer": "Dickinson",
+"value": 973,
+"source": "Dickinson,_Texas"
+},
+{
+"answer": "Uncertain",
+"value": 973,
+"source": "Uncertain,_Texas"
+},
+{
+"answer": "Cameron",
+"value": 970,
+"source": "Cameron,_Texas"
+},
+{
+"answer": "Bulverde",
+"value": 970,
+"source": "Bulverde,_Texas"
+},
+{
+"answer": "Saginaw",
+"value": 963,
+"source": "Saginaw,_Texas"
+},
+{
+"answer": "Pleasanton",
+"value": 950,
+"source": "Pleasanton,_Texas"
+},
+{
+"answer": "Roma",
+"value": 943,
+"source": "Roma,_Texas"
+},
+{
+"answer": "Mont Belvieu",
+"value": 939,
+"source": "Mont_Belvieu,_Texas"
+},
+{
+"answer": "Perryton",
+"value": 932,
+"source": "Perryton,_Texas"
+},
+{
+"answer": "Port Neches",
+"value": 931,
+"source": "Port_Neches,_Texas"
+},
+{
+"answer": "Bridge City",
+"value": 930,
+"source": "Bridge_City,_Texas"
+},
+{
+"answer": "Hemphill",
+"value": 918,
+"source": "Hemphill,_Texas"
+},
+{
+"answer": "Haltom City",
+"value": 1176,
+"source": "Haltom_City,_Texas"
+},
+{
+"answer": "Farmersville",
+"value": 916,
+"source": "Farmersville,_Texas"
+},
+{
+"answer": "Donna",
+"value": 910,
+"source": "Donna,_Texas"
+},
+{
+"answer": "Marathon",
+"value": 909,
+"source": "Marathon,_Texas"
+},
+{
+"answer": "Anthony",
+"value": 909,
+"source": "Anthony,_Texas"
+},
+{
+"answer": "Sonora",
+"value": 905,
+"source": "Sonora,_Texas"
+},
+{
+"answer": "Centerville",
+"value": 903,
+"source": "Centerville,_Texas"
+},
+{
+"answer": "Brownfield",
+"value": 901,
+"source": "Brownfield,_Texas"
+},
+{
+"answer": "La Feria",
+"value": 901,
+"source": "La_Feria,_Texas"
+},
+{
+"answer": "Liberty",
+"value": 896,
+"source": "Liberty,_Texas"
+},
+{
+"answer": "Hempstead",
+"value": 886,
+"source": "Hempstead,_Texas"
+},
+{
+"answer": "Menard",
+"value": 884,
+"source": "Menard,_Texas"
+},
+{
+"answer": "Round Top",
+"value": 1313,
+"source": "Round_Top,_Texas"
+},
+{
+"answer": "San Augustine",
+"value": 882,
+"source": "San_Augustine,_Texas"
+},
+{
+"answer": "Los Fresnos",
+"value": 878,
+"source": "Los_Fresnos,_Texas"
+},
+{
+"answer": "Rocksprings",
+"value": 875,
+"source": "Rocksprings,_Texas"
+},
+{
+"answer": "Center",
+"value": 874,
+"source": "Center,_Texas"
+},
+{
+"answer": "Springtown",
+"value": 873,
+"source": "Springtown,_Texas"
+},
+{
+"answer": "Sanger",
+"value": 872,
+"source": "Sanger,_Texas"
+},
+{
+"answer": "Fairfield",
+"value": 868,
+"source": "Fairfield,_Texas"
+},
+{
+"answer": "Nocona",
+"value": 868,
+"source": "Nocona,_Texas"
+},
+{
+"answer": "Hallettsville",
+"value": 864,
+"source": "Hallettsville,_Texas"
+},
+{
+"answer": "Kemah",
+"value": 856,
+"source": "Kemah,_Texas"
+},
+{
+"answer": "Jacksboro",
+"value": 853,
+"source": "Jacksboro,_Texas"
+},
+{
+"answer": "San Juan",
+"value": 853,
+"source": "San_Juan,_Texas"
+},
+{
+"answer": "San Diego",
+"value": 852,
+"source": "San_Diego,_Texas"
+},
+{
+"answer": "Porter",
+"value": 852,
+"source": "Porter,_Texas"
+},
+{
+"answer": "Breckenridge",
+"value": 851,
+"source": "Breckenridge,_Texas"
+},
+{
+"answer": "Leakey",
+"value": 845,
+"source": "Leakey,_Texas"
+},
+{
+"answer": "Madisonville",
+"value": 836,
+"source": "Madisonville,_Texas"
+},
+{
+"answer": "Lago Vista",
+"value": 836,
+"source": "Lago_Vista,_Texas"
+},
+{
+"answer": "Gladewater",
+"value": 836,
+"source": "Gladewater,_Texas"
+},
+{
+"answer": "Mason",
+"value": 829,
+"source": "Mason,_Texas"
+},
+{
+"answer": "Yoakum",
+"value": 826,
+"source": "Yoakum,_Texas"
+},
+{
+"answer": "Mabank",
+"value": 813,
+"source": "Mabank,_Texas"
+},
+{
+"answer": "Kenedy",
+"value": 808,
+"source": "Kenedy,_Texas"
+},
+{
+"answer": "Lakeway",
+"value": 793,
+"source": "Lakeway,_Texas"
+},
+{
+"answer": "Burkburnett",
+"value": 790,
+"source": "Burkburnett,_Texas"
+},
+{
+"answer": "Lumberton",
+"value": 786,
+"source": "Lumberton,_Texas"
+},
+{
+"answer": "Anson",
+"value": 786,
+"source": "Anson,_Texas"
+},
+{
+"answer": "Muenster",
+"value": 786,
+"source": "Muenster,_Texas"
+},
+{
+"answer": "De Leon",
+"value": 780,
+"source": "De_Leon,_Texas"
+},
+{
+"answer": "Harker Heights",
+"value": 765,
+"source": "Harker_Heights,_Texas"
+},
+{
+"answer": "Whitesboro",
+"value": 765,
+"source": "Whitesboro,_Texas"
+},
+{
+"answer": "Jersey Village",
+"value": 760,
+"source": "Jersey_Village,_Texas"
+},
+{
+"answer": "Bullard",
+"value": 756,
+"source": "Bullard,_Texas"
+},
+{
+"answer": "Ballinger",
+"value": 756,
+"source": "Ballinger,_Texas"
+},
+{
+"answer": "Meridian",
+"value": 755,
+"source": "Meridian,_Texas"
+},
+{
+"answer": "Seabrook",
+"value": 755,
+"source": "Seabrook,_Texas"
+},
+{
+"answer": "Lajitas",
+"value": 1162,
+"source": "Lajitas,_Texas"
+},
+{
+"answer": "Mercedes",
+"value": 755,
+"source": "Mercedes,_Texas"
+},
+{
+"answer": "Woodville",
+"value": 754,
+"source": "Woodville,_Texas"
+},
+{
+"answer": "Aransas Pass",
+"value": 752,
+"source": "Aransas_Pass,_Texas"
+},
+{
+"answer": "Dublin",
+"value": 1099,
+"source": "Dublin,_Texas"
+},
+{
+"answer": "Rockdale",
+"value": 750,
+"source": "Rockdale,_Texas"
+},
+{
+"answer": "Balmorhea",
+"value": 750,
+"source": "Balmorhea,_Texas"
+},
+{
+"answer": "Tulia",
+"value": 742,
+"source": "Tulia,_Texas"
+},
+{
+"answer": "Alamo Heights",
+"value": 736,
+"source": "Alamo_Heights,_Texas"
+},
+{
+"answer": "Freer",
+"value": 736,
+"source": "Freer,_Texas"
+},
+{
+"answer": "Goldthwaite",
+"value": 731,
+"source": "Goldthwaite,_Texas"
+},
+{
+"answer": "Earth",
+"value": 730,
+"source": "Earth,_Texas"
+},
+{
+"answer": "Buffalo",
+"value": 727,
+"source": "Buffalo,_Texas"
+},
+{
+"answer": "Robinson",
+"value": 718,
+"source": "Robinson,_Texas"
+},
+{
+"answer": "Happy",
+"value": 714,
+"source": "Happy,_Texas"
+},
+{
+"answer": "Brazoria",
+"value": 711,
+"source": "Brazoria,_Texas"
+},
+{
+"answer": "Three Rivers",
+"value": 709,
+"source": "Three_Rivers,_Texas"
+},
+{
+"answer": "Fairview",
+"value": 708,
+"source": "Fairview,_Texas"
+},
+{
+"answer": "Valentine",
+"value": 704,
+"source": "Valentine,_Texas"
+},
+{
+"answer": "Slaton",
+"value": 698,
+"source": "Slaton,_Texas"
+},
+{
+"answer": "Universal City",
+"value": 694,
+"source": "Universal_City,_Texas"
+},
+{
+"answer": "Tilden",
+"value": 691,
+"source": "Tilden,_Texas"
+},
+{
+"answer": "McCamey",
+"value": 690,
+"source": "McCamey,_Texas"
+},
+{
+"answer": "Horizon City",
+"value": 688,
+"source": "Horizon_City,_Texas"
+},
+{
+"answer": "Benbrook",
+"value": 687,
+"source": "Benbrook,_Texas"
+},
+{
+"answer": "Carrizo Springs",
+"value": 686,
+"source": "Carrizo_Springs,_Texas"
+},
+{
+"answer": "Lacy Lakeview",
+"value": 683,
+"source": "Lacy_Lakeview,_Texas"
+},
+{
+"answer": "Honey Grove",
+"value": 678,
+"source": "Honey_Grove,_Texas"
+},
+{
+"answer": "Port O'Connor",
+"value": 675,
+"source": "Port_O'Connor,_Texas"
+},
+{
+"answer": "Balch Springs",
+"value": 674,
+"source": "Balch_Springs,_Texas"
+},
+{
+"answer": "Hunt",
+"value": 673,
+"source": "Hunt,_Texas"
+},
+{
+"answer": "Venus",
+"value": 669,
+"source": "Venus,_Texas"
+},
+{
+"answer": "Utopia",
+"value": 666,
+"source": "Utopia,_Texas"
+},
+{
+"answer": "Cross Plains",
+"value": 662,
+"source": "Cross_Plains,_Texas"
+},
+{
+"answer": "Stamford",
+"value": 651,
+"source": "Stamford,_Texas"
+},
+{
+"answer": "Leon Valley",
+"value": 651,
+"source": "Leon_Valley,_Texas"
+},
+{
+"answer": "London",
+"value": 648,
+"source": "London,_Texas"
+},
+{
+"answer": "Hebbronville",
+"value": 646,
+"source": "Hebbronville,_Texas"
+},
+{
+"answer": "Socorro",
+"value": 641,
+"source": "Socorro,_Texas"
+},
+{
+"answer": "Kountze",
+"value": 635,
+"source": "Kountze,_Texas"
+},
+{
+"answer": "Raymondville",
+"value": 634,
+"source": "Raymondville,_Texas"
+},
+{
+"answer": "Von Ormy",
+"value": 633,
+"source": "Von_Ormy,_Texas"
+},
+{
+"answer": "Florence",
+"value": 624,
+"source": "Florence,_Texas"
+},
+{
+"answer": "Albany",
+"value": 618,
+"source": "Albany,_Texas"
+},
+{
+"answer": "Buffalo Gap",
+"value": 618,
+"source": "Buffalo_Gap,_Texas"
+},
+{
+"answer": "Splendora",
+"value": 615,
+"source": "Splendora,_Texas"
+},
+{
+"answer": "Winnie",
+"value": 614,
+"source": "Winnie,_Texas"
+},
+{
+"answer": "China",
+"value": 610,
+"source": "China,_Texas"
+},
+{
+"answer": "Dime Box",
+"value": 603,
+"source": "Dime_Box,_Texas"
+},
+{
+"answer": "Watauga",
+"value": 600,
+"source": "Watauga,_Texas"
+},
+{
+"answer": "Tuscola",
+"value": 598,
+"source": "Tuscola,_Texas"
+},
+{
+"answer": "Electra",
+"value": 597,
+"source": "Electra,_Texas"
+},
+{
+"answer": "Driftwood",
+"value": 596,
+"source": "Driftwood,_Texas"
+},
+{
+"answer": "Winters",
+"value": 592,
+"source": "Winters,_Texas"
+},
+{
+"answer": "Daingerfield",
+"value": 586,
+"source": "Daingerfield,_Texas"
+},
+{
+"answer": "Toyah",
+"value": 582,
+"source": "Toyah,_Texas"
+},
+{
+"answer": "Orla",
+"value": 572,
+"source": "Orla,_Texas"
+},
+{
+"answer": "South Houston",
+"value": 563,
+"source": "South_Houston,_Texas"
+},
+{
+"answer": "Iowa Park",
+"value": 559,
+"source": "Iowa_Park,_Texas"
+},
+{
+"answer": "Camp Wood",
+"value": 558,
+"source": "Camp_Wood,_Texas"
+},
+{
+"answer": "Denver City",
+"value": 555,
+"source": "Denver_City,_Texas"
+},
+{
+"answer": "Sinton",
+"value": 545,
+"source": "Sinton,_Texas"
+},
+{
+"answer": "Robert Lee",
+"value": 542,
+"source": "Robert_Lee,_Texas"
+},
+{
+"answer": "Bridgeport",
+"value": 540,
+"source": "Bridgeport,_Texas"
+},
+{
+"answer": "George West",
+"value": 540,
+"source": "George_West,_Texas"
+},
+{
+"answer": "Sour Lake",
+"value": 538,
+"source": "Sour_Lake,_Texas"
+},
+{
+"answer": "Devine",
+"value": 523,
+"source": "Devine,_Texas"
+},
+{
+"answer": "Joshua",
+"value": 520,
+"source": "Joshua,_Texas"
+},
+{
+"answer": "Galena Park",
+"value": 519,
+"source": "Galena_Park,_Texas"
+},
+{
+"answer": "Ingleside",
+"value": 519,
+"source": "Ingleside,_Texas"
+},
+{
+"answer": "Bertram",
+"value": 517,
+"source": "Bertram,_Texas"
+},
+{
+"answer": "Jourdanton",
+"value": 516,
+"source": "Jourdanton,_Texas"
+},
+{
+"answer": "Notrees",
+"value": 515,
+"source": "Notrees,_Texas"
+},
+{
+"answer": "Dimmitt",
+"value": 514,
+"source": "Dimmitt,_Texas"
+},
+{
+"answer": "Hallsville",
+"value": 513,
+"source": "Hallsville,_Texas"
+},
+{
+"answer": "Stanton",
+"value": 500,
+"source": "Stanton,_Texas"
+},
+{
+"answer": "Hewitt",
+"value": 499,
+"source": "Hewitt,_Texas"
+},
+{
+"answer": "Selma",
+"value": 496,
+"source": "Selma,_Texas"
+},
+{
+"answer": "Eden",
+"value": 489,
+"source": "Eden,_Texas"
+},
+{
+"answer": "Fabens",
+"value": 487,
+"source": "Fabens,_Texas"
+},
+{
+"answer": "Hooks",
+"value": 486,
+"source": "Hooks,_Texas"
+},
+{
+"answer": "Newton",
+"value": 481,
+"source": "Newton,_Texas"
+},
+{
+"answer": "Center Point",
+"value": null,
+"source": null
+},
+{
+"answer": "Lake Worth",
+"value": 479,
+"source": "Lake_Worth,_Texas"
+},
+{
+"answer": "Northlake",
+"value": 477,
+"source": "Northlake,_Texas"
+},
+{
+"answer": "Live Oak",
+"value": 471,
+"source": "Live_Oak,_Texas"
+},
+{
+"answer": "Karnes City",
+"value": 471,
+"source": "Karnes_City,_Texas"
+},
+{
+"answer": "Concan",
+"value": 468,
+"source": "Concan,_Texas"
+},
+{
+"answer": "Crane",
+"value": 461,
+"source": "Crane,_Texas"
+},
+{
+"answer": "Kennedale",
+"value": 455,
+"source": "Kennedale,_Texas"
+},
+{
+"answer": "Clyde",
+"value": 454,
+"source": "Clyde,_Texas"
+},
+{
+"answer": "Ingram",
+"value": 453,
+"source": "Ingram,_Texas"
+},
+{
+"answer": "Bronte",
+"value": 445,
+"source": "Bronte,_Texas"
+},
+{
+"answer": "Bartlett",
+"value": 438,
+"source": "Bartlett,_Texas"
+},
+{
+"answer": "Harper",
+"value": 428,
+"source": "Harper,_Texas"
+},
+{
+"answer": "Nassau Bay",
+"value": 427,
+"source": "Nassau_Bay,_Texas"
+},
+{
+"answer": "Granger",
+"value": 420,
+"source": "Granger,_Texas"
+},
+{
+"answer": "Groves",
+"value": 413,
+"source": "Groves,_Texas"
+},
+{
+"answer": "La Joya",
+"value": 413,
+"source": "La_Joya,_Texas"
+},
+{
+"answer": "Rising Star",
+"value": 404,
+"source": "Rising_Star,_Texas"
+},
+{
+"answer": "Hughes Springs",
+"value": 401,
+"source": "Hughes_Springs,_Texas"
+},
+{
+"answer": "Woodway",
+"value": 391,
+"source": "Woodway,_Texas"
+},
+{
+"answer": "Rogers",
+"value": 389,
+"source": "Rogers,_Texas"
+},
+{
+"answer": "Jacinto City",
+"value": 387,
+"source": "Jacinto_City,_Texas"
+},
+{
+"answer": "Friona",
+"value": 387,
+"source": "Friona,_Texas"
+},
+{
+"answer": "Lakehills",
+"value": 384,
+"source": "Lakehills,_Texas"
+},
+{
+"answer": "Port Mansfield",
+"value": 383,
+"source": "Port_Mansfield,_Texas"
+},
+{
+"answer": "Benavides",
+"value": 376,
+"source": "Benavides,_Texas"
+},
+{
+"answer": "Lytle",
+"value": 375,
+"source": "Lytle,_Texas"
+},
+{
+"answer": "Tahoka",
+"value": 367,
+"source": "Tahoka,_Texas"
+},
+{
+"answer": "Howe",
+"value": 359,
+"source": "Howe,_Texas"
+},
+{
+"answer": "Rio Hondo",
+"value": 356,
+"source": "Rio_Hondo,_Texas"
+},
+{
+"answer": "Castle Hills",
+"value": 355,
+"source": "Castle_Hills,_Texas"
+},
+{
+"answer": "Garden City",
+"value": 347,
+"source": "Garden_City,_Texas"
+},
+{
+"answer": "Riviera",
+"value": 347,
+"source": "Riviera,_Texas"
+},
+{
+"answer": "Canutillo",
+"value": 347,
+"source": "Canutillo,_Texas"
+},
+{
+"answer": "Sterling City",
+"value": 347,
+"source": "Sterling_City,_Texas"
+},
+{
+"answer": "Natalia",
+"value": 345,
+"source": "Natalia,_Texas"
+},
+{
+"answer": "Baird",
+"value": 342,
+"source": "Baird,_Texas"
+},
+{
+"answer": "Holland",
+"value": 341,
+"source": "Holland,_Texas"
+},
+{
+"answer": "Bellmead",
+"value": 341,
+"source": "Bellmead,_Texas"
+},
+{
+"answer": "Moscow",
+"value": 335,
+"source": "Moscow,_Texas"
+},
+{
+"answer": "Valley Mills",
+"value": 335,
+"source": "Valley_Mills,_Texas"
+},
+{
+"answer": "Progreso",
+"value": 327,
+"source": "Progreso,_Texas"
+},
+{
+"answer": "Mountain Home",
+"value": 322,
+"source": "Mountain_Home,_Texas"
+},
+{
+"answer": "Forest Hill",
+"value": 322,
+"source": "Forest_Hill,_Texas"
+},
+{
+"answer": "Moody",
+"value": 319,
+"source": "Moody,_Texas"
+},
+{
+"answer": "Richland Hills",
+"value": 319,
+"source": "Richland_Hills,_Texas"
+},
+{
+"answer": "Sisterdale",
+"value": 317,
+"source": "Sisterdale,_Texas"
+},
+{
+"answer": "Edcouch",
+"value": 317,
+"source": "Edcouch,_Texas"
+},
+{
+"answer": "Telephone",
+"value": 302,
+"source": "Telephone,_Texas"
+},
+{
+"answer": "Crosbyton",
+"value": 301,
+"source": "Crosbyton,_Texas"
+},
+{
+"answer": "Kirby",
+"value": 298,
+"source": "Kirby,_Texas"
+},
+{
+"answer": "White Oak",
+"value": 294,
+"source": "White_Oak,_Texas"
+},
+{
+"answer": "Pipe Creek",
+"value": 293,
+"source": "Pipe_Creek,_Texas"
+},
+{
+"answer": "Kingwood",
+"value": 292,
+"source": "Kingwood,_Texas"
+},
+{
+"answer": "Bug Tussle",
+"value": 290,
+"source": "Bug_Tussle,_Texas"
+},
+{
+"answer": "Troy",
+"value": 289,
+"source": "Troy,_Texas"
+},
+{
+"answer": "Alton",
+"value": 288,
+"source": "Alton,_Texas"
+},
+{
+"answer": "Somerset",
+"value": 288,
+"source": "Somerset,_Texas"
+},
+{
+"answer": "Elsa",
+"value": 282,
+"source": "Elsa,_Texas"
+},
+{
+"answer": "Santa Rosa",
+"value": 278,
+"source": "Santa_Rosa,_Texas"
+},
+{
+"answer": "Cherokee",
+"value": 272,
+"source": "Cherokee,_Texas"
+},
+{
+"answer": "Rollingwood",
+"value": 272,
+"source": "Rollingwood,_Texas"
+},
+{
+"answer": "Charlotte",
+"value": 271,
+"source": "Charlotte,_Texas"
+},
+{
+"answer": "El Lago",
+"value": 271,
+"source": "El_Lago,_Texas"
+},
+{
+"answer": "Nazareth",
+"value": 268,
+"source": "Nazareth,_Texas"
+},
+{
+"answer": "Study Butte",
+"value": 259,
+"source": "Study_Butte,_Texas"
+},
+{
+"answer": "Penitas",
+"value": 255,
+"source": "Peñitas,_Texas"
+},
+{
+"answer": "Hye",
+"value": 243,
+"source": "Hye,_Texas"
+},
+{
+"answer": "Pontotoc",
+"value": 240,
+"source": "Pontotoc,_Texas"
+},
+{
+"answer": "La Coste",
+"value": 238,
+"source": "LaCoste,_Texas"
+},
+{
+"answer": "Premont",
+"value": 238,
+"source": "Premont,_Texas"
+},
+{
+"answer": "Palmview",
+"value": 238,
+"source": "Palmview,_Texas"
+},
+{
+"answer": "Gardendale",
+"value": 227,
+"source": "Gardendale,_Texas"
+},
+{
+"answer": "Tool",
+"value": 225,
+"source": "Tool,_Texas"
+},
+{
+"answer": "Vanderpool",
+"value": 224,
+"source": "Vanderpool,_Texas"
+},
+{
+"answer": "Castell",
+"value": 199,
+"source": "Castell,_Texas"
+},
+{
+"answer": "Oatmeal",
+"value": 198,
+"source": "Oatmeal,_Texas"
+},
+{
+"answer": "Buchanan Dam",
+"value": 193,
+"source": "Buchanan_Dam,_Texas"
+},
+{
+"answer": "Sullivan City",
+"value": 185,
+"source": "Sullivan_City,_Texas"
+},
+{
+"answer": "La Villa",
+"value": 185,
+"source": "La_Villa,_Texas"
+},
+{
+"answer": "Mico",
+"value": 183,
+"source": "Mico,_Texas"
+},
+{
+"answer": "Goldsmith",
+"value": 178,
+"source": "Goldsmith,_Texas"
+},
+{
+"answer": "Lyford",
+"value": 176,
+"source": "Lyford,_Texas"
+},
+{
+"answer": "Nome",
+"value": 164,
+"source": "Nome,_Texas"
+},
+{
+"answer": "Bergheim",
+"value": 158,
+"source": "Bergheim,_Texas"
+},
+{
+"answer": "Tarpley",
+"value": 146,
+"source": "Tarpley,_Texas"
+},
+{
+"answer": "Tow",
+"value": 145,
+"source": "Tow,_Texas"
+},
+{
+"answer": "Bend",
+"value": 142,
+"source": "Bend,_Texas"
+},
+{
+"answer": "Encino",
+"value": 137,
+"source": "Encino,_Texas"
+},
+{
+"answer": "Combes",
+"value": 123,
+"source": "Combes,_Texas"
+},
+{
+"answer": "Clear Lake",
+"value": 107,
+"source": "Clear_Lake,_Texas"
+},
+{
+"answer": "Art",
+"value": 107,
+"source": "Art,_Texas"
+},
+{
+"answer": "Sebastian",
+"value": 102,
+"source": "Sebastian,_Texas"
+},
+{
+"answer": "Noodle",
+"value": 88,
+"source": "Noodle,_Texas"
+},
+{
+"answer": "Welfare",
+"value": 82,
+"source": "Welfare,_Texas"
+},
+{
+"answer": "Waring",
+"value": 80,
+"source": "Waring,_Texas"
+},
+{
+"answer": "Rio Medina",
+"value": 80,
+"source": "Rio_Medina,_Texas"
+},
+{
+"answer": "Doss",
+"value": null,
+"source": null
+},
+{
+"answer": "Egypt",
+"value": 50,
+"source": "Egypt,_Texas"
+},
+{
+"answer": "Medina",
+"value": 41,
+"source": "Medina,_Texas"
+}
+]
+}

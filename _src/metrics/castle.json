@@ -1,0 +1,2451 @@
+{
+"question": "Name a famous castle or palace (real or fictional)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Buckingham Palace",
+"value": 47002,
+"source": "Buckingham_Palace"
+},
+{
+"answer": "Palace of Versailles",
+"value": 55006,
+"source": "Palace_of_Versailles"
+},
+{
+"answer": "Neuschwanstein",
+"value": 69899,
+"source": "Neuschwanstein_Castle"
+},
+{
+"answer": "Windsor Castle",
+"value": 43537,
+"source": "Windsor_Castle"
+},
+{
+"answer": "Hogwarts",
+"value": 25138,
+"source": "Hogwarts"
+},
+{
+"answer": "Tower of London",
+"value": 52154,
+"source": "Tower_of_London"
+},
+{
+"answer": "Forbidden City",
+"value": 47024,
+"source": "Forbidden_City"
+},
+{
+"answer": "The Kremlin",
+"value": 33442,
+"source": "Kremlin"
+},
+{
+"answer": "Biltmore",
+"value": 42488,
+"source": "Biltmore_Estate"
+},
+{
+"answer": "Peach's Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Edinburgh Castle",
+"value": 21936,
+"source": "Edinburgh_Castle"
+},
+{
+"answer": "Winterfell",
+"value": 26010,
+"source": "World_of_A_Song_of_Ice_and_Fire"
+},
+{
+"answer": "Kensington Palace",
+"value": 21660,
+"source": "Kensington_Palace"
+},
+{
+"answer": "Camelot",
+"value": 18312,
+"source": "Camelot"
+},
+{
+"answer": "Dracula's Castle (Bran Castle)",
+"value": 18281,
+"source": "Bran_Castle"
+},
+{
+"answer": "Alhambra",
+"value": 45099,
+"source": "Alhambra"
+},
+{
+"answer": "Mont-Saint-Michel",
+"value": 84870,
+"source": "Mont-Saint-Michel"
+},
+{
+"answer": "Cinderella Castle",
+"value": 8379,
+"source": "Cinderella_Castle"
+},
+{
+"answer": "Bowser's Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Hearst Castle",
+"value": 24442,
+"source": "Hearst_Castle"
+},
+{
+"answer": "Palace of Westminster",
+"value": 36235,
+"source": "Palace_of_Westminster"
+},
+{
+"answer": "Highclere Castle (Downton Abbey)",
+"value": 23531,
+"source": "Highclere_Castle"
+},
+{
+"answer": "Hampton Court Palace",
+"value": 21759,
+"source": "Hampton_Court_Palace"
+},
+{
+"answer": "Sandringham",
+"value": 25430,
+"source": "Sandringham_House"
+},
+{
+"answer": "Schönbrunn Palace",
+"value": 20624,
+"source": "Schönbrunn_Palace"
+},
+{
+"answer": "Winter Palace",
+"value": 19035,
+"source": "Winter_Palace"
+},
+{
+"answer": "Castle Black",
+"value": 26010,
+"source": "World_of_A_Song_of_Ice_and_Fire"
+},
+{
+"answer": "Prague Castle",
+"value": 16358,
+"source": "Prague_Castle"
+},
+{
+"answer": "Casterly Rock",
+"value": 26010,
+"source": "World_of_A_Song_of_Ice_and_Fire"
+},
+{
+"answer": "Holyroodhouse",
+"value": 15770,
+"source": "Holyrood_Palace"
+},
+{
+"answer": "Hyrule Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Blenheim Palace",
+"value": 33674,
+"source": "Blenheim_Palace"
+},
+{
+"answer": "Topkapi Palace",
+"value": 19682,
+"source": "Topkapı_Palace"
+},
+{
+"answer": "Potala Palace",
+"value": 19330,
+"source": "Potala_Palace"
+},
+{
+"answer": "Sleeping Beauty Castle",
+"value": 6606,
+"source": "Sleeping_Beauty_Castle"
+},
+{
+"answer": "Himeji Castle",
+"value": 18847,
+"source": "Himeji_Castle"
+},
+{
+"answer": "Castle Grayskull",
+"value": 8939,
+"source": "Castle_Grayskull"
+},
+{
+"answer": "Château de Chambord",
+"value": 11488,
+"source": "Château_de_Chambord"
+},
+{
+"answer": "Alnwick Castle",
+"value": 14404,
+"source": "Alnwick_Castle"
+},
+{
+"answer": "Stirling Castle",
+"value": 13989,
+"source": "Stirling_Castle"
+},
+{
+"answer": "Warwick Castle",
+"value": 10863,
+"source": "Warwick_Castle"
+},
+{
+"answer": "Castel Sant'Angelo",
+"value": 22215,
+"source": "Castel_Sant'Angelo"
+},
+{
+"answer": "Eilean Donan",
+"value": 11597,
+"source": "Eilean_Donan"
+},
+{
+"answer": "Doge's Palace",
+"value": 10469,
+"source": "Doge's_Palace"
+},
+{
+"answer": "Castlevania",
+"value": 41650,
+"source": "Castlevania"
+},
+{
+"answer": "Royal Palace of Madrid",
+"value": 13204,
+"source": "Royal_Palace_of_Madrid"
+},
+{
+"answer": "Hohenzollern Castle",
+"value": 15599,
+"source": "Hohenzollern_Castle"
+},
+{
+"answer": "Blarney Castle",
+"value": 4687,
+"source": "Blarney_Castle"
+},
+{
+"answer": "Fontainebleau",
+"value": 8545,
+"source": "Fontainebleau"
+},
+{
+"answer": "Chenonceau",
+"value": 7650,
+"source": "Château_de_Chenonceau"
+},
+{
+"answer": "Elsa's ice palace",
+"value": null,
+"source": null
+},
+{
+"answer": "Pena Palace",
+"value": 8914,
+"source": "Pena_Palace"
+},
+{
+"answer": "Élysée Palace",
+"value": 8297,
+"source": "Élysée_Palace"
+},
+{
+"answer": "Hollow Bastion",
+"value": null,
+"source": null
+},
+{
+"answer": "The Beast's castle",
+"value": null,
+"source": null
+},
+{
+"answer": "The Red Keep",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Oblivion",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Leoch",
+"value": null,
+"source": null
+},
+{
+"answer": "Lallybroch",
+"value": null,
+"source": null
+},
+{
+"answer": "Cair Paravel",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Anthrax",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Aaargh",
+"value": null,
+"source": null
+},
+{
+"answer": "Theed Royal Palace",
+"value": null,
+"source": null
+},
+{
+"answer": "Minas Tirith",
+"value": 9490,
+"source": "Minas_Tirith"
+},
+{
+"answer": "Leeds Castle",
+"value": 5650,
+"source": "Leeds_Castle"
+},
+{
+"answer": "Harrenhal",
+"value": null,
+"source": null
+},
+{
+"answer": "Alcázar of Segovia",
+"value": 6971,
+"source": "Alcázar_of_Segovia"
+},
+{
+"answer": "Storm's End",
+"value": null,
+"source": null
+},
+{
+"answer": "The Eyrie",
+"value": null,
+"source": null
+},
+{
+"answer": "Highgarden",
+"value": null,
+"source": null
+},
+{
+"answer": "Helm's Deep",
+"value": 9451,
+"source": "Battle_of_Helm's_Deep"
+},
+{
+"answer": "Sunspear",
+"value": null,
+"source": null
+},
+{
+"answer": "Prince's Palace of Monaco",
+"value": 6583,
+"source": "Prince's_Palace_of_Monaco"
+},
+{
+"answer": "Palace of Knossos",
+"value": 25672,
+"source": "Knossos"
+},
+{
+"answer": "Chatsworth House",
+"value": 24046,
+"source": "Chatsworth_House"
+},
+{
+"answer": "Kronborg (Hamlet's Elsinore)",
+"value": 7593,
+"source": "Kronborg"
+},
+{
+"answer": "Carcassonne",
+"value": 22367,
+"source": "Carcassonne"
+},
+{
+"answer": "Castle Wolfenstein",
+"value": 9599,
+"source": "Castle_Wolfenstein"
+},
+{
+"answer": "Clarence House",
+"value": 22016,
+"source": "Clarence_House"
+},
+{
+"answer": "Brideshead",
+"value": null,
+"source": null
+},
+{
+"answer": "Palace of Whitehall",
+"value": 21802,
+"source": "Palace_of_Whitehall"
+},
+{
+"answer": "The Sultan's palace (Agrabah)",
+"value": null,
+"source": null
+},
+{
+"answer": "St Michael's Mount",
+"value": 19313,
+"source": "St_Michael's_Mount"
+},
+{
+"answer": "St James's Palace",
+"value": 18962,
+"source": "St_James's_Palace"
+},
+{
+"answer": "Heidelberg Castle",
+"value": 6525,
+"source": "Heidelberg_Castle"
+},
+{
+"answer": "Tokyo Imperial Palace",
+"value": 18690,
+"source": "Tokyo_Imperial_Palace"
+},
+{
+"answer": "Bamburgh Castle",
+"value": 18419,
+"source": "Bamburgh_Castle"
+},
+{
+"answer": "Jabba's Palace",
+"value": null,
+"source": null
+},
+{
+"answer": "Malbork Castle",
+"value": 17351,
+"source": "Malbork_Castle"
+},
+{
+"answer": "Osborne House",
+"value": 16946,
+"source": "Osborne_House"
+},
+{
+"answer": "Barad-dûr",
+"value": null,
+"source": null
+},
+{
+"answer": "Ganon's Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Caernarfon Castle",
+"value": 8632,
+"source": "Caernarfon_Castle"
+},
+{
+"answer": "Prince Eric's castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Arundel Castle",
+"value": 16317,
+"source": "Arundel_Castle"
+},
+{
+"answer": "El Escorial",
+"value": 16307,
+"source": "El_Escorial"
+},
+{
+"answer": "Tuileries Palace",
+"value": 15901,
+"source": "Tuileries_Palace"
+},
+{
+"answer": "The Breakers",
+"value": 15511,
+"source": "The_Breakers"
+},
+{
+"answer": "Gormenghast",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Howard",
+"value": 12688,
+"source": "Castle_Howard"
+},
+{
+"answer": "Apostolic Palace",
+"value": 14586,
+"source": "Apostolic_Palace"
+},
+{
+"answer": "Belvoir Castle",
+"value": 14231,
+"source": "Belvoir_Castle"
+},
+{
+"answer": "Malfoy Manor",
+"value": null,
+"source": null
+},
+{
+"answer": "Durmstrang",
+"value": null,
+"source": null
+},
+{
+"answer": "Nurmengard",
+"value": null,
+"source": null
+},
+{
+"answer": "Glamis Castle",
+"value": 10199,
+"source": "Glamis_Castle"
+},
+{
+"answer": "Hawa Mahal",
+"value": 13366,
+"source": "Hawa_Mahal"
+},
+{
+"answer": "Brighton Pavilion",
+"value": 12630,
+"source": "Royal_Pavilion"
+},
+{
+"answer": "Hofburg",
+"value": 15608,
+"source": "Hofburg"
+},
+{
+"answer": "Golconda",
+"value": 11779,
+"source": "Golconda"
+},
+{
+"answer": "Edoras",
+"value": null,
+"source": null
+},
+{
+"answer": "Quinta da Regaleira",
+"value": 11661,
+"source": "Quinta_da_Regaleira"
+},
+{
+"answer": "Dover Castle",
+"value": 7461,
+"source": "Dover_Castle"
+},
+{
+"answer": "Hatfield House",
+"value": 11515,
+"source": "Hatfield_House"
+},
+{
+"answer": "Agra Fort",
+"value": 11363,
+"source": "Agra_Fort"
+},
+{
+"answer": "Fatehpur Sikri",
+"value": 11362,
+"source": "Fatehpur_Sikri"
+},
+{
+"answer": "Château Frontenac",
+"value": 11360,
+"source": "Château_Frontenac"
+},
+{
+"answer": "Casa Loma",
+"value": 11308,
+"source": "Casa_Loma"
+},
+{
+"answer": "Conwy Castle",
+"value": 7588,
+"source": "Conwy_Castle"
+},
+{
+"answer": "Hever Castle",
+"value": 11064,
+"source": "Hever_Castle"
+},
+{
+"answer": "Longleat",
+"value": 11047,
+"source": "Longleat"
+},
+{
+"answer": "Palazzo Vecchio",
+"value": 10637,
+"source": "Palazzo_Vecchio"
+},
+{
+"answer": "Château d'If",
+"value": 10290,
+"source": "Château_d'If"
+},
+{
+"answer": "Red Fort",
+"value": 23055,
+"source": "Red_Fort"
+},
+{
+"answer": "Royal Palace of Caserta",
+"value": 10101,
+"source": "Royal_Palace_of_Caserta"
+},
+{
+"answer": "Louvre Palace",
+"value": 10028,
+"source": "Louvre_Palace"
+},
+{
+"answer": "Old Summer Palace",
+"value": 9809,
+"source": "Old_Summer_Palace"
+},
+{
+"answer": "Osaka Castle",
+"value": 14250,
+"source": "Osaka_Castle"
+},
+{
+"answer": "Istana Nurul Iman",
+"value": 9464,
+"source": "Istana_Nurul_Iman"
+},
+{
+"answer": "Sanssouci",
+"value": 10167,
+"source": "Sanssouci"
+},
+{
+"answer": "Richmond Palace",
+"value": 9289,
+"source": "Richmond_Palace"
+},
+{
+"answer": "Kykuit",
+"value": 9195,
+"source": "Kykuit"
+},
+{
+"answer": "Palazzo Pitti",
+"value": 8921,
+"source": "Palazzo_Pitti"
+},
+{
+"answer": "Mysore Palace",
+"value": 15905,
+"source": "Mysore_Palace"
+},
+{
+"answer": "Wawel Castle",
+"value": 8905,
+"source": "Wawel_Castle"
+},
+{
+"answer": "Gyeongbokgung",
+"value": 14165,
+"source": "Gyeongbokgung"
+},
+{
+"answer": "Blue House",
+"value": 8781,
+"source": "Cheong_Wa_Dae"
+},
+{
+"answer": "Rock of Cashel",
+"value": 8726,
+"source": "Rock_of_Cashel"
+},
+{
+"answer": "Peleș Castle",
+"value": 8702,
+"source": "Peleș_Castle"
+},
+{
+"answer": "Nonsuch Palace",
+"value": 8547,
+"source": "Nonsuch_Palace"
+},
+{
+"answer": "Colditz Castle",
+"value": 8429,
+"source": "Colditz_Castle"
+},
+{
+"answer": "Burg Eltz",
+"value": 8157,
+"source": "Eltz_Castle"
+},
+{
+"answer": "Urquhart Castle",
+"value": 6655,
+"source": "Urquhart_Castle"
+},
+{
+"answer": "Wewelsburg",
+"value": 8328,
+"source": "Wewelsburg"
+},
+{
+"answer": "Buda Castle",
+"value": 8266,
+"source": "Buda_Castle"
+},
+{
+"answer": "Belvedere",
+"value": 9021,
+"source": "Belvedere,_Vienna"
+},
+{
+"answer": "Corfe Castle",
+"value": 8098,
+"source": "Corfe_Castle"
+},
+{
+"answer": "Masada",
+"value": 17271,
+"source": "Masada"
+},
+{
+"answer": "Nymphenburg Palace",
+"value": 7837,
+"source": "Nymphenburg_Palace"
+},
+{
+"answer": "Edo Castle",
+"value": 7806,
+"source": "Edo_Castle"
+},
+{
+"answer": "Mehrangarh",
+"value": 7664,
+"source": "Mehrangarh"
+},
+{
+"answer": "Xanadu",
+"value": 7496,
+"source": "Xanadu"
+},
+{
+"answer": "Cardiff Castle",
+"value": 5537,
+"source": "Cardiff_Castle"
+},
+{
+"answer": "Oheka Castle",
+"value": 7323,
+"source": "Oheka_Castle"
+},
+{
+"answer": "Frankenstein Castle",
+"value": 4284,
+"source": "Frankenstein_Castle"
+},
+{
+"answer": "Stockholm Palace",
+"value": 7311,
+"source": "Stockholm_Palace"
+},
+{
+"answer": "Grand Kremlin Palace",
+"value": 7300,
+"source": "Grand_Kremlin_Palace"
+},
+{
+"answer": "Summer Palace",
+"value": 10478,
+"source": "Summer_Palace"
+},
+{
+"answer": "Château d'Amboise",
+"value": 7253,
+"source": "Château_d'Amboise"
+},
+{
+"answer": "Shuri Castle",
+"value": 7253,
+"source": "Shuri_Castle"
+},
+{
+"answer": "Dolmabahçe Palace",
+"value": 12517,
+"source": "Dolmabahçe_Palace"
+},
+{
+"answer": "Kreuzenstein Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Quirinal Palace",
+"value": 7228,
+"source": "Quirinal_Palace"
+},
+{
+"answer": "Malacañang Palace",
+"value": 7218,
+"source": "Malacañang_Palace"
+},
+{
+"answer": "Dunnottar Castle",
+"value": 6316,
+"source": "Dunnottar_Castle"
+},
+{
+"answer": "Burghley House",
+"value": 6963,
+"source": "Burghley_House"
+},
+{
+"answer": "Amber Fort",
+"value": 11023,
+"source": "Amber_Fort"
+},
+{
+"answer": "Bodiam Castle",
+"value": 6472,
+"source": "Bodiam_Castle"
+},
+{
+"answer": "Changdeokgung",
+"value": 6957,
+"source": "Changdeokgung"
+},
+{
+"answer": "Castello Sforzesco",
+"value": 6948,
+"source": "Sforza_Castle"
+},
+{
+"answer": "Amalienborg",
+"value": 6923,
+"source": "Amalienborg"
+},
+{
+"answer": "Dunrobin Castle",
+"value": 6896,
+"source": "Dunrobin_Castle"
+},
+{
+"answer": "Poenari Castle",
+"value": 6855,
+"source": "Poenari_Castle"
+},
+{
+"answer": "Chittorgarh",
+"value": 6822,
+"source": "Chittorgarh"
+},
+{
+"answer": "Balmoral",
+"value": 241,
+"source": "Balmoral"
+},
+{
+"answer": "Pembroke Castle",
+"value": 6646,
+"source": "Pembroke_Castle"
+},
+{
+"answer": "Inveraray Castle",
+"value": 6622,
+"source": "Inveraray_Castle"
+},
+{
+"answer": "Munich Residenz",
+"value": 6604,
+"source": "Munich_Residenz"
+},
+{
+"answer": "Palais-Royal",
+"value": 6581,
+"source": "Palais-Royal"
+},
+{
+"answer": "Vaduz Castle",
+"value": 6537,
+"source": "Vaduz_Castle"
+},
+{
+"answer": "Elmina Castle",
+"value": 6395,
+"source": "Elmina_Castle"
+},
+{
+"answer": "Linderhof",
+"value": 6546,
+"source": "Linderhof_Palace"
+},
+{
+"answer": "Christiansborg Palace",
+"value": 6351,
+"source": "Christiansborg_Palace"
+},
+{
+"answer": "Grand Palace (Bangkok)",
+"value": 7840,
+"source": "Grand_Palace"
+},
+{
+"answer": "Ashford Castle",
+"value": 5078,
+"source": "Ashford_Castle"
+},
+{
+"answer": "Corvin Castle",
+"value": 6300,
+"source": "Corvin_Castle"
+},
+{
+"answer": "Kyoto Imperial Palace",
+"value": 6299,
+"source": "Kyoto_Imperial_Palace"
+},
+{
+"answer": "Krak des Chevaliers",
+"value": 9859,
+"source": "Krak_des_Chevaliers"
+},
+{
+"answer": "Berkeley Castle",
+"value": 6291,
+"source": "Berkeley_Castle"
+},
+{
+"answer": "Doune Castle",
+"value": 6267,
+"source": "Doune_Castle"
+},
+{
+"answer": "Hohenwerfen Castle",
+"value": 6195,
+"source": "Hohenwerfen_Castle"
+},
+{
+"answer": "Caerlaverock Castle",
+"value": 6152,
+"source": "Caerlaverock_Castle"
+},
+{
+"answer": "Nijō Castle",
+"value": 6117,
+"source": "Nijō_Castle"
+},
+{
+"answer": "Akershus Fortress",
+"value": 6085,
+"source": "Akershus_Fortress"
+},
+{
+"answer": "Citadel of Saladin",
+"value": 6085,
+"source": "Cairo_Citadel"
+},
+{
+"answer": "Matsumoto Castle",
+"value": 6015,
+"source": "Matsumoto_Castle"
+},
+{
+"answer": "Sudeley Castle",
+"value": 6007,
+"source": "Sudeley_Castle"
+},
+{
+"answer": "Palais des Papes",
+"value": 5990,
+"source": "Palais_des_Papes"
+},
+{
+"answer": "Dublin Castle",
+"value": 5940,
+"source": "Dublin_Castle"
+},
+{
+"answer": "Chapultepec Castle",
+"value": 9499,
+"source": "Chapultepec_Castle"
+},
+{
+"answer": "Erebor",
+"value": null,
+"source": null
+},
+{
+"answer": "Lahore Fort",
+"value": 5893,
+"source": "Lahore_Fort"
+},
+{
+"answer": "Tintagel",
+"value": 5414,
+"source": "Tintagel"
+},
+{
+"answer": "Gwalior Fort",
+"value": 5751,
+"source": "Gwalior_Fort"
+},
+{
+"answer": "Charlottenburg Palace",
+"value": 5695,
+"source": "Schloss_Charlottenburg"
+},
+{
+"answer": "Umaid Bhawan Palace",
+"value": 5650,
+"source": "Umaid_Bhawan_Palace"
+},
+{
+"answer": "Óbidos Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Lateran Palace",
+"value": 5616,
+"source": "Lateran_Palace"
+},
+{
+"answer": "Château de Vincennes",
+"value": 5537,
+"source": "Château_de_Vincennes"
+},
+{
+"answer": "Kylemore Abbey",
+"value": 5461,
+"source": "Kylemore_Abbey"
+},
+{
+"answer": "Orthanc",
+"value": null,
+"source": null
+},
+{
+"answer": "Howl's Moving Castle",
+"value": 3498,
+"source": "Howl's_Moving_Castle"
+},
+{
+"answer": "National Palace (Mexico)",
+"value": 5453,
+"source": "National_Palace_(Mexico)"
+},
+{
+"answer": "Kenilworth Castle",
+"value": 5444,
+"source": "Kenilworth_Castle"
+},
+{
+"answer": "Castle of São Jorge",
+"value": 5387,
+"source": "São_Jorge_Castle"
+},
+{
+"answer": "Luxembourg Palace",
+"value": 5333,
+"source": "Luxembourg_Palace"
+},
+{
+"answer": "Raby Castle",
+"value": 5317,
+"source": "Raby_Castle"
+},
+{
+"answer": "Castillo San Felipe del Morro",
+"value": 5267,
+"source": "Castillo_San_Felipe_del_Morro"
+},
+{
+"answer": "Orava Castle",
+"value": 5213,
+"source": "Orava_Castle"
+},
+{
+"answer": "Herrenchiemsee",
+"value": 5182,
+"source": "Herrenchiemsee"
+},
+{
+"answer": "Petit Trianon",
+"value": 5174,
+"source": "Petit_Trianon"
+},
+{
+"answer": "Cape Coast Castle",
+"value": 5161,
+"source": "Cape_Coast_Castle"
+},
+{
+"answer": "Marble House",
+"value": 5084,
+"source": "Marble_House"
+},
+{
+"answer": "Linlithgow Palace",
+"value": 5078,
+"source": "Linlithgow_Palace"
+},
+{
+"answer": "Château Gaillard",
+"value": 5072,
+"source": "Château_Gaillard"
+},
+{
+"answer": "Gravensteen",
+"value": 5069,
+"source": "Gravensteen"
+},
+{
+"answer": "City Palace, Udaipur",
+"value": 5045,
+"source": "City_Palace,_Udaipur"
+},
+{
+"answer": "Château de Malmaison",
+"value": 5023,
+"source": "Château_de_Malmaison"
+},
+{
+"answer": "Dunluce Castle",
+"value": 5002,
+"source": "Dunluce_Castle"
+},
+{
+"answer": "Château de Chantilly",
+"value": 4993,
+"source": "Château_de_Chantilly"
+},
+{
+"answer": "Schwerin Castle",
+"value": 4937,
+"source": "Schwerin_Castle"
+},
+{
+"answer": "Château de Vaux-le-Vicomte",
+"value": 4901,
+"source": "Vaux-le-Vicomte"
+},
+{
+"answer": "Catherine Palace",
+"value": 5461,
+"source": "Catherine_Palace"
+},
+{
+"answer": "Caerphilly Castle",
+"value": 4893,
+"source": "Caerphilly_Castle"
+},
+{
+"answer": "Hohenschwangau Castle",
+"value": 4886,
+"source": "Hohenschwangau_Castle"
+},
+{
+"answer": "Kew Palace",
+"value": 4870,
+"source": "Kew_Palace"
+},
+{
+"answer": "City Palace, Jaipur",
+"value": 4806,
+"source": "City_Palace,_Jaipur"
+},
+{
+"answer": "Harlech Castle",
+"value": 4792,
+"source": "Harlech_Castle"
+},
+{
+"answer": "Kilkenny Castle",
+"value": 3790,
+"source": "Kilkenny_Castle"
+},
+{
+"answer": "Predjama Castle",
+"value": 4786,
+"source": "Predjama_Castle"
+},
+{
+"answer": "Kerak Castle",
+"value": 4769,
+"source": "Kerak_Castle"
+},
+{
+"answer": "Lambeth Palace",
+"value": 4739,
+"source": "Lambeth_Palace"
+},
+{
+"answer": "Spiš Castle",
+"value": 4725,
+"source": "Spiš_Castle"
+},
+{
+"answer": "Miramare Castle",
+"value": 4715,
+"source": "Miramare_Castle"
+},
+{
+"answer": "Jaisalmer Fort",
+"value": 4608,
+"source": "Jaisalmer_Fort"
+},
+{
+"answer": "Rosenborg Castle",
+"value": 4598,
+"source": "Rosenborg_Castle"
+},
+{
+"answer": "Royal Castle, Warsaw",
+"value": 4584,
+"source": "Royal_Castle,_Warsaw"
+},
+{
+"answer": "Ludlow Castle",
+"value": 4438,
+"source": "Ludlow_Castle"
+},
+{
+"answer": "Drottningholm Palace",
+"value": 4418,
+"source": "Drottningholm_Palace"
+},
+{
+"answer": "Rochester Castle",
+"value": 4392,
+"source": "Rochester_Castle"
+},
+{
+"answer": "Dunvegan Castle",
+"value": 4391,
+"source": "Dunvegan_Castle"
+},
+{
+"answer": "Palace of the Grand Master",
+"value": 4384,
+"source": "Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes"
+},
+{
+"answer": "Blair Castle",
+"value": 4373,
+"source": "Blair_Castle"
+},
+{
+"answer": "Beaumaris Castle",
+"value": 4344,
+"source": "Beaumaris_Castle"
+},
+{
+"answer": "Culzean Castle",
+"value": 4299,
+"source": "Culzean_Castle"
+},
+{
+"answer": "Hohensalzburg Fortress",
+"value": 4289,
+"source": "Hohensalzburg_Fortress"
+},
+{
+"answer": "Grand Trianon",
+"value": 4239,
+"source": "Grand_Trianon"
+},
+{
+"answer": "Golestan Palace",
+"value": 4206,
+"source": "Golestan_Palace"
+},
+{
+"answer": "Bishop Castle",
+"value": 4177,
+"source": "Bishop_Castle"
+},
+{
+"answer": "Rideau Hall",
+"value": 4158,
+"source": "Rideau_Hall"
+},
+{
+"answer": "Eltham Palace",
+"value": 4152,
+"source": "Eltham_Palace"
+},
+{
+"answer": "Hillsborough Castle",
+"value": 4117,
+"source": "Hillsborough_Castle"
+},
+{
+"answer": "Wayne Manor",
+"value": 4085,
+"source": "Wayne_Manor"
+},
+{
+"answer": "Powderham Castle",
+"value": 4074,
+"source": "Powderham_Castle"
+},
+{
+"answer": "Dragonstone",
+"value": 263,
+"source": "Dragonstone"
+},
+{
+"answer": "Livadia Palace",
+"value": 4039,
+"source": "Livadia_Palace"
+},
+{
+"answer": "Lindisfarne Castle",
+"value": 4016,
+"source": "Lindisfarne_Castle"
+},
+{
+"answer": "Framlingham Castle",
+"value": 3987,
+"source": "Framlingham_Castle"
+},
+{
+"answer": "Castle of Illusion",
+"value": 3986,
+"source": "Castle_of_Illusion_Starring_Mickey_Mouse"
+},
+{
+"answer": "Château de Blois",
+"value": 3946,
+"source": "Château_of_Blois"
+},
+{
+"answer": "Inverness Castle",
+"value": 3926,
+"source": "Inverness_Castle"
+},
+{
+"answer": "Frederiksborg Castle",
+"value": 3920,
+"source": "Frederiksborg_Castle"
+},
+{
+"answer": "Nuremberg Castle",
+"value": 3900,
+"source": "Nuremberg_Castle"
+},
+{
+"answer": "Raglan Castle",
+"value": 3888,
+"source": "Raglan_Castle"
+},
+{
+"answer": "Lismore Castle",
+"value": 3856,
+"source": "Lismore_Castle"
+},
+{
+"answer": "Royal Palace of Brussels",
+"value": 3824,
+"source": "Royal_Palace_of_Brussels"
+},
+{
+"answer": "Wartburg",
+"value": 3813,
+"source": "Wartburg"
+},
+{
+"answer": "Azuchi Castle",
+"value": 3794,
+"source": "Azuchi_Castle"
+},
+{
+"answer": "Castillo de San Marcos",
+"value": 5887,
+"source": "Castillo_de_San_Marcos"
+},
+{
+"answer": "Hiroshima Castle",
+"value": 3758,
+"source": "Hiroshima_Castle"
+},
+{
+"answer": "Bannerman Castle",
+"value": 3700,
+"source": "Pollepel_Island"
+},
+{
+"answer": "Kumamoto Castle",
+"value": 3678,
+"source": "Kumamoto_Castle"
+},
+{
+"answer": "Belvedere Castle",
+"value": 3649,
+"source": "Belvedere_Castle"
+},
+{
+"answer": "Deoksugung",
+"value": 3643,
+"source": "Deoksugung"
+},
+{
+"answer": "Château de Pierrefonds",
+"value": 3588,
+"source": "Château_de_Pierrefonds"
+},
+{
+"answer": "Lake Palace",
+"value": 3553,
+"source": "Lake_Palace"
+},
+{
+"answer": "Lancaster Castle",
+"value": 3447,
+"source": "Lancaster_Castle"
+},
+{
+"answer": "Powis Castle",
+"value": 3435,
+"source": "Powis_Castle"
+},
+{
+"answer": "Hatley Castle",
+"value": 3380,
+"source": "Hatley_Park_National_Historic_Site"
+},
+{
+"answer": "Castle Drogo",
+"value": 3375,
+"source": "Castle_Drogo"
+},
+{
+"answer": "Castell Coch",
+"value": 3351,
+"source": "Castell_Coch"
+},
+{
+"answer": "Château de Chillon",
+"value": 4090,
+"source": "Chillon_Castle"
+},
+{
+"answer": "Nottingham Castle",
+"value": 3346,
+"source": "Nottingham_Castle"
+},
+{
+"answer": "Citadel of Aleppo",
+"value": 3325,
+"source": "Citadel_of_Aleppo"
+},
+{
+"answer": "Iolani Palace",
+"value": 5442,
+"source": "ʻIolani_Palace"
+},
+{
+"answer": "Casa Rosada",
+"value": 3325,
+"source": "Casa_Rosada"
+},
+{
+"answer": "Karlštejn",
+"value": 3324,
+"source": "Karlštejn"
+},
+{
+"answer": "Chepstow Castle",
+"value": 3271,
+"source": "Chepstow_Castle"
+},
+{
+"answer": "Scone Palace",
+"value": 3248,
+"source": "Scone_Palace"
+},
+{
+"answer": "Norwich Castle",
+"value": 3238,
+"source": "Norwich_Castle"
+},
+{
+"answer": "Zwinger",
+"value": 3228,
+"source": "Zwinger_(Dresden)"
+},
+{
+"answer": "Castel Nuovo",
+"value": 3221,
+"source": "Castel_Nuovo"
+},
+{
+"answer": "Castle Stalker",
+"value": 3213,
+"source": "Castle_Stalker"
+},
+{
+"answer": "Royal Palace of Phnom Penh",
+"value": 3174,
+"source": "Royal_Palace_of_Cambodia"
+},
+{
+"answer": "Falkland Palace",
+"value": 3152,
+"source": "Falkland_Palace"
+},
+{
+"answer": "Citadelle Laferrière",
+"value": 3148,
+"source": "Citadelle_Laferrière"
+},
+{
+"answer": "Nagoya Castle",
+"value": 3099,
+"source": "Nagoya_Castle"
+},
+{
+"answer": "Castle De Haar",
+"value": 3093,
+"source": "De_Haar_Castle"
+},
+{
+"answer": "Bodrum Castle",
+"value": 3076,
+"source": "Bodrum_Castle"
+},
+{
+"answer": "Moritzburg Castle",
+"value": 3065,
+"source": "Moritzburg_Castle"
+},
+{
+"answer": "Würzburg Residence",
+"value": 3047,
+"source": "Würzburg_Residence"
+},
+{
+"answer": "Suwon Hwaseong",
+"value": 3030,
+"source": "Hwaseong_Fortress"
+},
+{
+"answer": "Castle of the Moors",
+"value": 3013,
+"source": "Castle_of_the_Moors"
+},
+{
+"answer": "Het Loo Palace",
+"value": 2997,
+"source": "Het_Loo_Palace"
+},
+{
+"answer": "Gatchina Palace",
+"value": 2985,
+"source": "Great_Gatchina_Palace"
+},
+{
+"answer": "Boldt Castle",
+"value": 5029,
+"source": "Boldt_Castle"
+},
+{
+"answer": "Lincoln Castle",
+"value": 2978,
+"source": "Lincoln_Castle"
+},
+{
+"answer": "Rosecliff",
+"value": 2977,
+"source": "Rosecliff"
+},
+{
+"answer": "Castel dell'Ovo",
+"value": 2921,
+"source": "Castel_dell'Ovo"
+},
+{
+"answer": "Abdeen Palace",
+"value": 2905,
+"source": "Abdeen_Palace"
+},
+{
+"answer": "Yıldız Palace",
+"value": 2902,
+"source": "Yıldız_Palace"
+},
+{
+"answer": "Manderley",
+"value": 2900,
+"source": "Manderley"
+},
+{
+"answer": "Bunratty Castle",
+"value": 2885,
+"source": "Bunratty_Castle"
+},
+{
+"answer": "Chengde Mountain Resort",
+"value": 2880,
+"source": "Chengde_Mountain_Resort"
+},
+{
+"answer": "Pemberley",
+"value": 2869,
+"source": "Pemberley"
+},
+{
+"answer": "Aljafería",
+"value": 2851,
+"source": "Aljafería"
+},
+{
+"answer": "Sans-Souci Palace",
+"value": 2822,
+"source": "Sans-Souci_Palace"
+},
+{
+"answer": "Çırağan Palace",
+"value": 2808,
+"source": "Çırağan_Palace"
+},
+{
+"answer": "Castle of Good Hope",
+"value": 2763,
+"source": "Castle_of_Good_Hope"
+},
+{
+"answer": "Imperial Palace of Petrópolis",
+"value": null,
+"source": null
+},
+{
+"answer": "Norbulingka",
+"value": 2760,
+"source": "Norbulingka"
+},
+{
+"answer": "Sigmaringen Castle",
+"value": 2695,
+"source": "Sigmaringen_Castle"
+},
+{
+"answer": "Bahia Palace",
+"value": 2644,
+"source": "Bahia_Palace"
+},
+{
+"answer": "Lalbagh Fort",
+"value": 2642,
+"source": "Lalbagh_Fort"
+},
+{
+"answer": "Bolsover Castle",
+"value": 2624,
+"source": "Bolsover_Castle"
+},
+{
+"answer": "Duart Castle",
+"value": 2621,
+"source": "Duart_Castle"
+},
+{
+"answer": "Trim Castle",
+"value": 2616,
+"source": "Trim_Castle"
+},
+{
+"answer": "Rumeli Fortress",
+"value": 2599,
+"source": "Rumelihisarı"
+},
+{
+"answer": "Carisbrooke Castle",
+"value": 2545,
+"source": "Carisbrooke_Castle"
+},
+{
+"answer": "Gillette Castle",
+"value": 2528,
+"source": "Gillette_Castle_State_Park"
+},
+{
+"answer": "Cawdor Castle",
+"value": 2435,
+"source": "Cawdor_Castle"
+},
+{
+"answer": "Mukden Palace",
+"value": 2427,
+"source": "Mukden_Palace"
+},
+{
+"answer": "Tantallon Castle",
+"value": 2389,
+"source": "Tantallon_Castle"
+},
+{
+"answer": "Swallow's Nest",
+"value": 2379,
+"source": "Swallow's_Nest"
+},
+{
+"answer": "Bellver Castle",
+"value": 2364,
+"source": "Bellver_Castle"
+},
+{
+"answer": "Haut-Kœnigsbourg",
+"value": 2317,
+"source": "Château_du_Haut-Koenigsbourg"
+},
+{
+"answer": "Ambras Castle",
+"value": 2308,
+"source": "Ambras_Castle"
+},
+{
+"answer": "Beylerbeyi Palace",
+"value": 2297,
+"source": "Beylerbeyi_Palace"
+},
+{
+"answer": "Sintra National Palace",
+"value": 2296,
+"source": "Sintra_National_Palace"
+},
+{
+"answer": "Mikhailovsky Castle",
+"value": 2280,
+"source": "Saint_Michael's_Castle"
+},
+{
+"answer": "Alcázar of Toledo",
+"value": 2208,
+"source": "Alcázar_of_Toledo"
+},
+{
+"answer": "Ross Castle",
+"value": 2206,
+"source": "Ross_Castle"
+},
+{
+"answer": "Queluz Palace",
+"value": 2181,
+"source": "Palace_of_Queluz"
+},
+{
+"answer": "Castle Dracula",
+"value": 2181,
+"source": "Castle_Dracula"
+},
+{
+"answer": "Ljubljana Castle",
+"value": 2178,
+"source": "Ljubljana_Castle"
+},
+{
+"answer": "Kilchurn Castle",
+"value": 2177,
+"source": "Kilchurn_Castle"
+},
+{
+"answer": "Derawar Fort",
+"value": 2158,
+"source": "Derawar_Fort"
+},
+{
+"answer": "Royal Palace of Aranjuez",
+"value": 2151,
+"source": "Royal_Palace_of_Aranjuez"
+},
+{
+"answer": "Durham Castle",
+"value": 2150,
+"source": "Durham_Castle"
+},
+{
+"answer": "Craigdarroch Castle",
+"value": 2119,
+"source": "Craigdarroch_Castle"
+},
+{
+"answer": "Scotty's Castle",
+"value": 2068,
+"source": "Scotty's_Castle"
+},
+{
+"answer": "Mirabell Palace",
+"value": 2056,
+"source": "Mirabell_Palace"
+},
+{
+"answer": "Penrhyn Castle",
+"value": 2043,
+"source": "Penrhyn_Castle"
+},
+{
+"answer": "Anor Londo",
+"value": 2035,
+"source": "Anor_Londo"
+},
+{
+"answer": "Fasil Ghebbi",
+"value": 2029,
+"source": "Fasil_Ghebbi"
+},
+{
+"answer": "Bled Castle",
+"value": 2023,
+"source": "Bled_Castle"
+},
+{
+"answer": "Portchester Castle",
+"value": 1991,
+"source": "Portchester_Castle"
+},
+{
+"answer": "Château de Chaumont",
+"value": 1985,
+"source": "Château_de_Chaumont"
+},
+{
+"answer": "Rohtas Fort",
+"value": 1927,
+"source": "Rohtas_Fort"
+},
+{
+"answer": "Beauxbatons",
+"value": 1921,
+"source": "Beauxbatons"
+},
+{
+"answer": "Cahir Castle",
+"value": 1897,
+"source": "Cahir_Castle"
+},
+{
+"answer": "Pendennis Castle",
+"value": 1866,
+"source": "Pendennis_Castle"
+},
+{
+"answer": "Generalife",
+"value": 1864,
+"source": "Generalife"
+},
+{
+"answer": "Lullingstone Castle",
+"value": 1850,
+"source": "Lullingstone_Castle"
+},
+{
+"answer": "Dromoland Castle",
+"value": 1393,
+"source": "Dromoland_Castle"
+},
+{
+"answer": "Craigmillar Castle",
+"value": 1849,
+"source": "Craigmillar_Castle"
+},
+{
+"answer": "The Elms",
+"value": 1837,
+"source": "The_Elms_(Newport,_Rhode_Island)"
+},
+{
+"answer": "Malahide Castle",
+"value": 1836,
+"source": "Malahide_Castle"
+},
+{
+"answer": "Palácio da Alvorada",
+"value": 1823,
+"source": "Palácio_da_Alvorada"
+},
+{
+"answer": "Carrickfergus Castle",
+"value": 1819,
+"source": "Carrickfergus_Castle"
+},
+{
+"answer": "Pevensey Castle",
+"value": 1795,
+"source": "Pevensey_Castle"
+},
+{
+"answer": "Changgyeonggung",
+"value": 1784,
+"source": "Changgyeonggung"
+},
+{
+"answer": "Skipton Castle",
+"value": 1782,
+"source": "Skipton_Castle"
+},
+{
+"answer": "Belfast Castle",
+"value": 1757,
+"source": "Belfast_Castle"
+},
+{
+"answer": "Hammond Castle",
+"value": 1738,
+"source": "Hammond_Castle"
+},
+{
+"answer": "Château d'Angers",
+"value": 1704,
+"source": "Château_d'Angers"
+},
+{
+"answer": "Arg-e Bam",
+"value": 1681,
+"source": "Arg-e_Bam"
+},
+{
+"answer": "Český Krumlov Castle",
+"value": 1661,
+"source": "Český_Krumlov_Castle"
+},
+{
+"answer": "Dunster Castle",
+"value": 1634,
+"source": "Dunster_Castle"
+},
+{
+"answer": "Mandalay Palace",
+"value": 1605,
+"source": "Mandalay_Palace"
+},
+{
+"answer": "Goodrich Castle",
+"value": 1602,
+"source": "Goodrich_Castle"
+},
+{
+"answer": "Kolossi Castle",
+"value": 1601,
+"source": "Kolossi_Castle"
+},
+{
+"answer": "Hikone Castle",
+"value": 1559,
+"source": "Hikone_Castle"
+},
+{
+"answer": "Castello di Amorosa",
+"value": 1558,
+"source": "Castello_di_Amorosa"
+},
+{
+"answer": "Ras El Tin Palace",
+"value": 1553,
+"source": "Ras_El_Tin_Palace"
+},
+{
+"answer": "Kraton Yogyakarta",
+"value": 1546,
+"source": "Kraton_Ngayogyakarta_Hadiningrat"
+},
+{
+"answer": "Olavinlinna",
+"value": 1543,
+"source": "Olavinlinna"
+},
+{
+"answer": "Rheinfels Castle",
+"value": 1532,
+"source": "Rheinfels_Castle"
+},
+{
+"answer": "Thornfield Hall",
+"value": 1517,
+"source": "Thornfield_Hall"
+},
+{
+"answer": "Odawara Castle",
+"value": 1484,
+"source": "Odawara_Castle"
+},
+{
+"answer": "Gripsholm Castle",
+"value": 1477,
+"source": "Gripsholm_Castle"
+},
+{
+"answer": "Palace of Charles V",
+"value": 1466,
+"source": "Palace_of_Charles_V"
+},
+{
+"answer": "Scotney Castle",
+"value": 1458,
+"source": "Scotney_Castle"
+},
+{
+"answer": "Vianden Castle",
+"value": 1456,
+"source": "Vianden_Castle"
+},
+{
+"answer": "Crathes Castle",
+"value": 1437,
+"source": "Crathes_Castle"
+},
+{
+"answer": "Château de Saumur",
+"value": 1434,
+"source": "Château_de_Saumur"
+},
+{
+"answer": "Tattershall Castle",
+"value": 1410,
+"source": "Tattershall_Castle"
+},
+{
+"answer": "Marksburg",
+"value": 1397,
+"source": "Marksburg"
+},
+{
+"answer": "Nesvizh Castle",
+"value": 1373,
+"source": "Nesvizh_Castle"
+},
+{
+"answer": "Pavlovsk Palace",
+"value": 1362,
+"source": "Pavlovsk_Palace"
+},
+{
+"answer": "Craigievar Castle",
+"value": 1361,
+"source": "Craigievar_Castle"
+},
+{
+"answer": "Fyvie Castle",
+"value": 1360,
+"source": "Fyvie_Castle"
+},
+{
+"answer": "Narikala",
+"value": 1329,
+"source": "Narikala"
+},
+{
+"answer": "Royal Palace of Fez",
+"value": 1308,
+"source": "Royal_Palace_of_Fez"
+},
+{
+"answer": "Erebuni Fortress",
+"value": 1286,
+"source": "Erebuni_Fortress"
+},
+{
+"answer": "Gruyères Castle",
+"value": 1279,
+"source": "Gruyères_Castle"
+},
+{
+"answer": "Inuyama Castle",
+"value": 1253,
+"source": "Inuyama_Castle"
+},
+{
+"answer": "Hluboká Castle",
+"value": 1230,
+"source": "Hluboká_Castle"
+},
+{
+"answer": "Lyndhurst",
+"value": 1223,
+"source": "Lyndhurst_(mansion)"
+},
+{
+"answer": "Castello Estense",
+"value": 1201,
+"source": "Castello_Estense"
+},
+{
+"answer": "Dunguaire Castle",
+"value": 1193,
+"source": "Dunguaire_Castle"
+},
+{
+"answer": "Belvoir Fortress",
+"value": 1162,
+"source": "Belvoir_Castle_(Israel)"
+},
+{
+"answer": "El Badi Palace",
+"value": 1137,
+"source": "El_Badi_Palace"
+},
+{
+"answer": "Mir Castle",
+"value": 1122,
+"source": "Mir_Castle_Complex"
+},
+{
+"answer": "Turku Castle",
+"value": 1118,
+"source": "Turku_Castle"
+},
+{
+"answer": "Château de Villandry",
+"value": 1100,
+"source": "Château_de_Villandry"
+},
+{
+"answer": "Guimarães Castle",
+"value": 1073,
+"source": "Castle_of_Guimarães"
+},
+{
+"answer": "Loarre Castle",
+"value": 1061,
+"source": "Castle_of_Loarre"
+},
+{
+"answer": "Castle Pinckney",
+"value": 1043,
+"source": "Castle_Pinckney"
+},
+{
+"answer": "Château d'Azay-le-Rideau",
+"value": 1041,
+"source": "Château_d'Azay-le-Rideau"
+},
+{
+"answer": "King John's Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Ishak Pasha Palace",
+"value": 1037,
+"source": "Ishak_Pasha_Palace"
+},
+{
+"answer": "Bakhchisaray Palace",
+"value": 1024,
+"source": "Bakhchysarai_Palace"
+},
+{
+"answer": "Bojnice Castle",
+"value": 1016,
+"source": "Bojnice_Castle"
+},
+{
+"answer": "Kyrenia Castle",
+"value": 1013,
+"source": "Kyrenia_Castle"
+},
+{
+"answer": "Egeskov Castle",
+"value": 1010,
+"source": "Egeskov_Castle"
+},
+{
+"answer": "Singer Castle",
+"value": 1004,
+"source": "Dark_Island"
+},
+{
+"answer": "Fenis Castle",
+"value": 997,
+"source": "Fénis_Castle"
+},
+{
+"answer": "Peterhof",
+"value": 79,
+"source": "Peterhof"
+},
+{
+"answer": "Khotyn Fortress",
+"value": 990,
+"source": "Khotyn_Fortress"
+},
+{
+"answer": "Château d'Ussé",
+"value": 967,
+"source": "Château_d'Ussé"
+},
+{
+"answer": "Kamianets-Podilskyi Castle",
+"value": 953,
+"source": "Kamianets-Podilskyi_Castle"
+},
+{
+"answer": "Swamp Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Snake Mountain",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Duckula",
+"value": null,
+"source": null
+},
+{
+"answer": "Château de Cheverny",
+"value": 952,
+"source": "Château_de_Cheverny"
+},
+{
+"answer": "Muiderslot",
+"value": 951,
+"source": "Muiden_Castle"
+},
+{
+"answer": "Carreg Cennen",
+"value": 945,
+"source": "Carreg_Cennen_Castle"
+},
+{
+"answer": "Vyborg Castle",
+"value": 943,
+"source": "Vyborg_Castle"
+},
+{
+"answer": "Lothric Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Joyous Gard",
+"value": 924,
+"source": "Joyous_Gard"
+},
+{
+"answer": "Leyndell",
+"value": null,
+"source": null
+},
+{
+"answer": "Dunwall Tower",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle Dimitrescu",
+"value": null,
+"source": null
+},
+{
+"answer": "Matsue Castle",
+"value": 915,
+"source": "Matsue_Castle"
+},
+{
+"answer": "Dr. Wily's Castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Kalmar Castle",
+"value": 896,
+"source": "Kalmar_Castle"
+},
+{
+"answer": "Turaida Castle",
+"value": 872,
+"source": "Turaida_Castle"
+},
+{
+"answer": "Castle in the Clouds",
+"value": 838,
+"source": "Castle_in_the_Clouds"
+},
+{
+"answer": "Tsaritsyno Palace",
+"value": 836,
+"source": "Tsaritsyno_Palace"
+},
+{
+"answer": "Ajloun Castle",
+"value": 815,
+"source": "Ajloun_Castle"
+},
+{
+"answer": "Olite Castle",
+"value": 769,
+"source": "Palace_of_the_Kings_of_Navarre_of_Olite"
+},
+{
+"answer": "Almourol Castle",
+"value": 760,
+"source": "Castle_of_Almourol"
+},
+{
+"answer": "Grey Towers Castle",
+"value": 748,
+"source": "Grey_Towers_Castle"
+},
+{
+"answer": "Terem Palace",
+"value": 694,
+"source": "Terem_Palace"
+},
+{
+"answer": "La Granja de San Ildefonso",
+"value": 640,
+"source": "Real_Sitio_de_San_Ildefonso"
+},
+{
+"answer": "Castillo de Coca",
+"value": 616,
+"source": "Castillo_de_Coca"
+},
+{
+"answer": "Pagaruyung Palace",
+"value": 616,
+"source": "Pagaruyung_Palace"
+},
+{
+"answer": "Bouillon Castle",
+"value": 606,
+"source": "Bouillon_Castle"
+},
+{
+"answer": "Stormveil Castle",
+"value": 515,
+"source": "Stormveil_Castle"
+},
+{
+"answer": "Totnes Castle",
+"value": 377,
+"source": "Totnes_Castle"
+},
+{
+"answer": "Riverrun",
+"value": null,
+"source": null
+},
+{
+"answer": "The Dreadfort",
+"value": null,
+"source": null
+},
+{
+"answer": "Duwisib Castle",
+"value": 338,
+"source": "Duwisib_Castle"
+},
+{
+"answer": "Peñafiel Castle",
+"value": 334,
+"source": "Peñafiel_Castle"
+},
+{
+"answer": "Castel del Monte",
+"value": 86,
+"source": "Castel_del_Monte"
+},
+{
+"answer": "Lichtenstein Castle",
+"value": 63,
+"source": "Lichtenstein_Castle"
+},
+{
+"answer": "Pyke",
+"value": 62,
+"source": "Pyke"
+},
+{
+"answer": "Dunsinane",
+"value": 59,
+"source": "Dunsinane"
+},
+{
+"answer": "Castelvecchio",
+"value": 57,
+"source": "Castelvecchio"
+},
+{
+"answer": "Castle Perilous",
+"value": 54,
+"source": "The_Castle_Perilous"
+},
+{
+"answer": "Castle Bleck",
+"value": null,
+"source": null
+},
+{
+"answer": "Cackle's Academy",
+"value": null,
+"source": null
+},
+{
+"answer": "Castillo San Cristóbal",
+"value": 47,
+"source": "Castillo_San_Cristóbal"
+},
+{
+"answer": "Fonthill Castle",
+"value": 35,
+"source": "Fonthill_Castle"
+},
+{
+"answer": "Trakai Castle",
+"value": 33,
+"source": "Trakai_Castle"
+},
+{
+"answer": "Princess Bubblegum's castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Ice King's castle",
+"value": null,
+"source": null
+},
+{
+"answer": "Castle of Lions",
+"value": null,
+"source": null
+}
+]
+}

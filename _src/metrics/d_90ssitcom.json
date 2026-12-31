@@ -1,0 +1,1726 @@
+{
+"question": "Name a live-action TV sitcom that aired new episodes in the 1990s",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Seinfeld",
+"value": 97142,
+"source": "Seinfeld"
+},
+{
+"answer": "The Fresh Prince of Bel-Air",
+"value": 54914,
+"source": "The_Fresh_Prince_of_Bel-Air"
+},
+{
+"answer": "Everybody Loves Raymond",
+"value": 65562,
+"source": "Everybody_Loves_Raymond"
+},
+{
+"answer": "Home Improvement",
+"value": 42785,
+"source": "Home_Improvement_(TV_series)"
+},
+{
+"answer": "Boy Meets World",
+"value": 50273,
+"source": "Boy_Meets_World"
+},
+{
+"answer": "Roseanne",
+"value": 52714,
+"source": "Roseanne"
+},
+{
+"answer": "The Golden Girls",
+"value": 109461,
+"source": "The_Golden_Girls"
+},
+{
+"answer": "Sabrina the Teenage Witch",
+"value": 47137,
+"source": "Sabrina_the_Teenage_Witch_(1996_TV_series)"
+},
+{
+"answer": "That '70s Show",
+"value": 52950,
+"source": "That_'70s_Show"
+},
+{
+"answer": "Married... with Children",
+"value": 55329,
+"source": "Married..._with_Children"
+},
+{
+"answer": "The Nanny",
+"value": 39515,
+"source": "The_Nanny"
+},
+{
+"answer": "Will & Grace",
+"value": 37143,
+"source": "Will_&_Grace"
+},
+{
+"answer": "Frasier",
+"value": 22718,
+"source": "Frasier_(2023_TV_series)"
+},
+{
+"answer": "The King of Queens",
+"value": 46377,
+"source": "The_King_of_Queens"
+},
+{
+"answer": "Saved by the Bell",
+"value": 17894,
+"source": "Saved_by_the_Bell_(2020_TV_series)"
+},
+{
+"answer": "Step by Step",
+"value": 27340,
+"source": "Step_by_Step_(TV_series)"
+},
+{
+"answer": "Wings",
+"value": 37309,
+"source": "Wings_(1990_TV_series)"
+},
+{
+"answer": "Martin",
+"value": 17348,
+"source": "Martin_(TV_series)"
+},
+{
+"answer": "3rd Rock from the Sun",
+"value": 24187,
+"source": "3rd_Rock_from_the_Sun"
+},
+{
+"answer": "The Drew Carey Show",
+"value": 26297,
+"source": "The_Drew_Carey_Show"
+},
+{
+"answer": "Mad About You",
+"value": 26411,
+"source": "Mad_About_You"
+},
+{
+"answer": "Designing Women",
+"value": 31592,
+"source": "Designing_Women"
+},
+{
+"answer": "Spin City",
+"value": 20706,
+"source": "Spin_City"
+},
+{
+"answer": "Who's the Boss?",
+"value": 30244,
+"source": "Who's_the_Boss?"
+},
+{
+"answer": "Dharma & Greg",
+"value": 20247,
+"source": "Dharma_&_Greg"
+},
+{
+"answer": "The Cosby Show",
+"value": 33377,
+"source": "The_Cosby_Show"
+},
+{
+"answer": "A Different World",
+"value": 27934,
+"source": "A_Different_World_(2026_TV_series)"
+},
+{
+"answer": "Living Single",
+"value": 15314,
+"source": "Living_Single"
+},
+{
+"answer": "Just Shoot Me!",
+"value": 19217,
+"source": "Just_Shoot_Me!"
+},
+{
+"answer": "NewsRadio",
+"value": 18705,
+"source": "NewsRadio"
+},
+{
+"answer": "Sex and the City",
+"value": 100157,
+"source": "Sex_and_the_City"
+},
+{
+"answer": "Sister, Sister",
+"value": 13439,
+"source": "Sister,_Sister_(TV_series)"
+},
+{
+"answer": "Murphy Brown",
+"value": 17313,
+"source": "Murphy_Brown"
+},
+{
+"answer": "Coach",
+"value": 15743,
+"source": "Coach_(TV_series)"
+},
+{
+"answer": "Blossom",
+"value": 20037,
+"source": "Blossom_(American_TV_series)"
+},
+{
+"answer": "Family Matters",
+"value": 7512,
+"source": "Family_Matters_(South_Korean_TV_series)"
+},
+{
+"answer": "Moesha",
+"value": 11948,
+"source": "Moesha"
+},
+{
+"answer": "Full House",
+"value": 6287,
+"source": "Full_House_(South_Korean_TV_series)"
+},
+{
+"answer": "Perfect Strangers",
+"value": 24986,
+"source": "Perfect_Strangers_(TV_series)"
+},
+{
+"answer": "ALF",
+"value": 24534,
+"source": "ALF_(TV_series)"
+},
+{
+"answer": "Night Court",
+"value": 18479,
+"source": "Night_Court_(2023_TV_series)"
+},
+{
+"answer": "Ally McBeal",
+"value": 36851,
+"source": "Ally_McBeal"
+},
+{
+"answer": "Kenan & Kel",
+"value": 13780,
+"source": "Kenan_&_Kel"
+},
+{
+"answer": "Dinosaurs",
+"value": 27039,
+"source": "Dinosaurs_(TV_series)"
+},
+{
+"answer": "The Wayans Bros.",
+"value": 12044,
+"source": "The_Wayans_Bros."
+},
+{
+"answer": "Clarissa Explains It All",
+"value": 10143,
+"source": "Clarissa_Explains_It_All"
+},
+{
+"answer": "Hangin' with Mr. Cooper",
+"value": 12703,
+"source": "Hangin'_with_Mr._Cooper"
+},
+{
+"answer": "Doogie Howser, M.D.",
+"value": 20020,
+"source": "Doogie_Howser,_M.D."
+},
+{
+"answer": "The Steve Harvey Show",
+"value": 8519,
+"source": "The_Steve_Harvey_Show"
+},
+{
+"answer": "Empty Nest",
+"value": 13431,
+"source": "Empty_Nest"
+},
+{
+"answer": "Ellen",
+"value": 10928,
+"source": "Ellen_(TV_series)"
+},
+{
+"answer": "The Wonder Years",
+"value": 6503,
+"source": "The_Wonder_Years_(2021_TV_series)"
+},
+{
+"answer": "The Adventures of Pete & Pete",
+"value": 14180,
+"source": "The_Adventures_of_Pete_&_Pete"
+},
+{
+"answer": "Cybill",
+"value": 11487,
+"source": "Cybill"
+},
+{
+"answer": "Mr. Bean",
+"value": 69560,
+"source": "Mr._Bean"
+},
+{
+"answer": "Caroline in the City",
+"value": 8833,
+"source": "Caroline_in_the_City"
+},
+{
+"answer": "Suddenly Susan",
+"value": 8758,
+"source": "Suddenly_Susan"
+},
+{
+"answer": "Smart Guy",
+"value": 8001,
+"source": "Smart_Guy"
+},
+{
+"answer": "The Jamie Foxx Show",
+"value": 6104,
+"source": "The_Jamie_Foxx_Show"
+},
+{
+"answer": "The Parkers",
+"value": 6942,
+"source": "The_Parkers"
+},
+{
+"answer": "The Larry Sanders Show",
+"value": 13995,
+"source": "The_Larry_Sanders_Show"
+},
+{
+"answer": "Newhart",
+"value": 14611,
+"source": "Newhart"
+},
+{
+"answer": "Seinfeld twice is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Grace Under Fire",
+"value": 7775,
+"source": "Grace_Under_Fire"
+},
+{
+"answer": "In the House",
+"value": 6145,
+"source": "In_the_House_(TV_series)"
+},
+{
+"answer": "Becker",
+"value": 16154,
+"source": "Becker_(TV_series)"
+},
+{
+"answer": "Parker Lewis Can't Lose",
+"value": 8096,
+"source": "Parker_Lewis_Can't_Lose"
+},
+{
+"answer": "Boy Meets World twice is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Blossom twice is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Saved by the Bell: The New Class",
+"value": 9186,
+"source": "Saved_by_the_Bell:_The_New_Class"
+},
+{
+"answer": "Two Guys, a Girl and a Pizza Place",
+"value": 13412,
+"source": "Two_Guys_and_a_Girl"
+},
+{
+"answer": "Hey Dude",
+"value": 7597,
+"source": "Hey_Dude"
+},
+{
+"answer": "Charles in Charge",
+"value": 11543,
+"source": "Charles_in_Charge"
+},
+{
+"answer": "227",
+"value": 13678,
+"source": "227_(TV_series)"
+},
+{
+"answer": "Malcolm & Eddie",
+"value": 4882,
+"source": "Malcolm_&_Eddie"
+},
+{
+"answer": "Evening Shade",
+"value": 6162,
+"source": "Evening_Shade"
+},
+{
+"answer": "Absolutely Fabulous",
+"value": 27643,
+"source": "Absolutely_Fabulous"
+},
+{
+"answer": "Major Dad",
+"value": 5881,
+"source": "Major_Dad"
+},
+{
+"answer": "Saved by the Bell: The College Years",
+"value": 8225,
+"source": "Saved_by_the_Bell:_The_College_Years"
+},
+{
+"answer": "Salute Your Shorts",
+"value": 6968,
+"source": "Salute_Your_Shorts"
+},
+{
+"answer": "The Hogan Family",
+"value": 15489,
+"source": "The_Hogan_Family"
+},
+{
+"answer": "Dream On",
+"value": 8290,
+"source": "Dream_On_(TV_series)"
+},
+{
+"answer": "Veronica's Closet",
+"value": 4991,
+"source": "Veronica's_Closet"
+},
+{
+"answer": "Unhappily Ever After",
+"value": 11719,
+"source": "Unhappily_Ever_After"
+},
+{
+"answer": "Sports Night",
+"value": 8071,
+"source": "Sports_Night"
+},
+{
+"answer": "Growing Pains",
+"value": 2443,
+"source": "Growing_Pains_(British_TV_series)"
+},
+{
+"answer": "Mr. Belvedere",
+"value": 8033,
+"source": "Mr._Belvedere"
+},
+{
+"answer": "California Dreams",
+"value": 6075,
+"source": "California_Dreams"
+},
+{
+"answer": "Red Dwarf",
+"value": 40453,
+"source": "Red_Dwarf"
+},
+{
+"answer": "Freaks and Geeks is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Clueless",
+"value": 7267,
+"source": "Clueless_(TV_series)"
+},
+{
+"answer": "Cosby",
+"value": 9758,
+"source": "Cosby_(TV_series)"
+},
+{
+"answer": "My Two Dads",
+"value": 11914,
+"source": "My_Two_Dads"
+},
+{
+"answer": "Arli$$",
+"value": 6589,
+"source": "Arliss_(TV_series)"
+},
+{
+"answer": "Cheers",
+"value": 977,
+"source": "Cheers_(Spanish_TV_series)"
+},
+{
+"answer": "Keeping Up Appearances",
+"value": 36925,
+"source": "Keeping_Up_Appearances"
+},
+{
+"answer": "Hang Time",
+"value": 3945,
+"source": "Hang_Time_(TV_series)"
+},
+{
+"answer": "Jesse",
+"value": 5680,
+"source": "Jesse_(TV_series)"
+},
+{
+"answer": "The Secret World of Alex Mack is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "His & Hers",
+"value": null,
+"source": null
+},
+{
+"answer": "Friends",
+"value": 692,
+"source": "Friends_(2002_TV_series)"
+},
+{
+"answer": "Father Ted",
+"value": 24933,
+"source": "Father_Ted"
+},
+{
+"answer": "The Golden Palace",
+"value": 13382,
+"source": "The_Golden_Palace"
+},
+{
+"answer": "Get a Life",
+"value": 5432,
+"source": "Get_a_Life_(American_TV_series)"
+},
+{
+"answer": "Only Fools and Horses",
+"value": 46781,
+"source": "Only_Fools_and_Horses"
+},
+{
+"answer": "The Vicar of Dibley",
+"value": 19058,
+"source": "The_Vicar_of_Dibley"
+},
+{
+"answer": "Third Watch is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Herman's Head",
+"value": 4806,
+"source": "Herman's_Head"
+},
+{
+"answer": "The Family Man",
+"value": 36389,
+"source": "The_Family_Man_(Indian_TV_series)"
+},
+{
+"answer": "Last of the Summer Wine",
+"value": 31682,
+"source": "Last_of_the_Summer_Wine"
+},
+{
+"answer": "City Guys",
+"value": 2280,
+"source": "City_Guys"
+},
+{
+"answer": "Roc",
+"value": 7317,
+"source": "Roc_(TV_series)"
+},
+{
+"answer": "Amen",
+"value": 3900,
+"source": "Amen_(TV_series)"
+},
+{
+"answer": "The Jeff Foxworthy Show",
+"value": 5615,
+"source": "The_Jeff_Foxworthy_Show"
+},
+{
+"answer": "The Hughleys",
+"value": 3252,
+"source": "The_Hughleys"
+},
+{
+"answer": "Good Grief",
+"value": null,
+"source": null
+},
+{
+"answer": "'Allo 'Allo!",
+"value": 20588,
+"source": "'Allo_'Allo!"
+},
+{
+"answer": "The John Larroquette Show",
+"value": 4747,
+"source": "The_John_Larroquette_Show"
+},
+{
+"answer": "The Norm Show",
+"value": 5614,
+"source": "The_Norm_Show"
+},
+{
+"answer": "Anything but Love",
+"value": 3289,
+"source": "Anything_but_Love"
+},
+{
+"answer": "Weird Science",
+"value": 5309,
+"source": "Weird_Science_(TV_series)"
+},
+{
+"answer": "Out of This World",
+"value": 5089,
+"source": "Out_of_This_World_(American_TV_series)"
+},
+{
+"answer": "One Foot in the Grave",
+"value": 14767,
+"source": "One_Foot_in_the_Grave"
+},
+{
+"answer": "The Single Guy",
+"value": 3093,
+"source": "The_Single_Guy"
+},
+{
+"answer": "USA High",
+"value": 1636,
+"source": "USA_High"
+},
+{
+"answer": "As Time Goes By",
+"value": 15521,
+"source": "As_Time_Goes_By_(TV_series)"
+},
+{
+"answer": "Dave's World",
+"value": 3651,
+"source": "Dave's_World"
+},
+{
+"answer": "The Royle Family",
+"value": 15027,
+"source": "The_Royle_Family"
+},
+{
+"answer": "Two of a Kind",
+"value": 5801,
+"source": "Two_of_a_Kind_(American_TV_series)"
+},
+{
+"answer": "The Parent 'Hood",
+"value": 4310,
+"source": "The_Parent_'Hood"
+},
+{
+"answer": "Head of the Class",
+"value": 2065,
+"source": "Head_of_the_Class_(2021_TV_series)"
+},
+{
+"answer": "Boston Common",
+"value": 2410,
+"source": "Boston_Common_(TV_series)"
+},
+{
+"answer": "Birds of a Feather",
+"value": 13085,
+"source": "Birds_of_a_Feather_(TV_series)"
+},
+{
+"answer": "Men Behaving Badly",
+"value": 2391,
+"source": "Men_Behaving_Badly_(American_TV_series)"
+},
+{
+"answer": "Spaced",
+"value": 12929,
+"source": "Spaced"
+},
+{
+"answer": "Family Ties is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Welcome Freshmen",
+"value": 1214,
+"source": "Welcome_Freshmen"
+},
+{
+"answer": "The Red Green Show",
+"value": 10851,
+"source": "The_Red_Green_Show"
+},
+{
+"answer": "Brotherly Love",
+"value": 4617,
+"source": "Brotherly_Love_(1995_TV_series)"
+},
+{
+"answer": "Dear John",
+"value": 5534,
+"source": "Dear_John_(American_TV_series)"
+},
+{
+"answer": "The Thin Blue Line",
+"value": 10912,
+"source": "The_Thin_Blue_Line_(British_TV_series)"
+},
+{
+"answer": "Just the Ten of Us",
+"value": 4761,
+"source": "Just_the_Ten_of_Us"
+},
+{
+"answer": "Harry and the Hendersons",
+"value": 3477,
+"source": "Harry_and_the_Hendersons_(TV_series)"
+},
+{
+"answer": "Nurses",
+"value": 4765,
+"source": "Nurses_(American_TV_series)"
+},
+{
+"answer": "Goodnight Sweetheart",
+"value": 9089,
+"source": "Goodnight_Sweetheart_(TV_series)"
+},
+{
+"answer": "You Rang, M'Lord?",
+"value": 8972,
+"source": "You_Rang,_M'Lord?"
+},
+{
+"answer": "Head over Heels",
+"value": 8839,
+"source": "Head_over_Heels_(South_Korean_TV_series)"
+},
+{
+"answer": "Bottom",
+"value": 8658,
+"source": "Bottom_(TV_series)"
+},
+{
+"answer": "The Naked Truth",
+"value": 5186,
+"source": "The_Naked_Truth_(TV_series)"
+},
+{
+"answer": "I'm Alan Partridge",
+"value": 8221,
+"source": "I'm_Alan_Partridge"
+},
+{
+"answer": "Thea",
+"value": 2543,
+"source": "Thea_(TV_series)"
+},
+{
+"answer": "Homeboys in Outer Space",
+"value": 2053,
+"source": "Homeboys_in_Outer_Space"
+},
+{
+"answer": "The Torkelsons",
+"value": 3790,
+"source": "The_Torkelsons"
+},
+{
+"answer": "Oh, Doctor Beeching!",
+"value": 7054,
+"source": "Oh,_Doctor_Beeching!"
+},
+{
+"answer": "Doctor Doctor",
+"value": 5830,
+"source": "Doctor_Doctor_(Australian_TV_series)"
+},
+{
+"answer": "Teen Angel",
+"value": 2502,
+"source": "Teen_Angel_(1997_TV_series)"
+},
+{
+"answer": "2point4 Children",
+"value": 5992,
+"source": "2point4_Children"
+},
+{
+"answer": "Hope & Gloria",
+"value": 1500,
+"source": "Hope_&_Gloria"
+},
+{
+"answer": "Thunder Alley",
+"value": 1958,
+"source": "Thunder_Alley_(TV_series)"
+},
+{
+"answer": "On Our Own",
+"value": 1909,
+"source": "On_Our_Own_(1994_TV_series)"
+},
+{
+"answer": "Gimme Gimme Gimme",
+"value": 5633,
+"source": "Gimme_Gimme_Gimme_(TV_series)"
+},
+{
+"answer": "Hearts Afire",
+"value": 2893,
+"source": "Hearts_Afire"
+},
+{
+"answer": "Bob",
+"value": 2750,
+"source": "Bob_(TV_series)"
+},
+{
+"answer": "Ned and Stacey",
+"value": 3711,
+"source": "Ned_and_Stacey"
+},
+{
+"answer": "Cousin Skeeter",
+"value": 5547,
+"source": "Cousin_Skeeter"
+},
+{
+"answer": "The Brittas Empire",
+"value": 5529,
+"source": "The_Brittas_Empire"
+},
+{
+"answer": "Game On",
+"value": 5413,
+"source": "Game_On_(British_TV_series)"
+},
+{
+"answer": "Sparks",
+"value": 1342,
+"source": "Sparks_(TV_series)"
+},
+{
+"answer": "Almost Perfect",
+"value": 1291,
+"source": "Almost_Perfect"
+},
+{
+"answer": "Meego",
+"value": 1897,
+"source": "Meego_(TV_series)"
+},
+{
+"answer": "Home Fires",
+"value": 4819,
+"source": "Home_Fires_(British_TV_series)"
+},
+{
+"answer": "Dinnerladies",
+"value": 4819,
+"source": "Dinnerladies_(TV_series)"
+},
+{
+"answer": "Drop the Dead Donkey",
+"value": 4736,
+"source": "Drop_the_Dead_Donkey"
+},
+{
+"answer": "All-american Girl",
+"value": 3504,
+"source": "All-American_Girl_(TV_series)"
+},
+{
+"answer": "Action",
+"value": 1858,
+"source": "Action_(TV_series)"
+},
+{
+"answer": "Love & War",
+"value": 2085,
+"source": "Love_&_War_(TV_series)"
+},
+{
+"answer": "Parenthood",
+"value": 4546,
+"source": "Parenthood_(1990_TV_series)"
+},
+{
+"answer": "Baby Talk",
+"value": 2254,
+"source": "Baby_Talk_(TV_series)"
+},
+{
+"answer": "My Brother and Me",
+"value": 4185,
+"source": "My_Brother_and_Me"
+},
+{
+"answer": "If Not for You",
+"value": 3913,
+"source": "If_Not_for_You"
+},
+{
+"answer": "Frontline",
+"value": 3854,
+"source": "Frontline_(American_TV_program)"
+},
+{
+"answer": "Kids in the Hall is wrong",
+"value": null,
+"source": null
+},
+{
+"answer": "Ferris Bueller",
+"value": 3830,
+"source": "Ferris_Bueller_(TV_series)"
+},
+{
+"answer": "You Wish",
+"value": 1359,
+"source": "You_Wish_(TV_series)"
+},
+{
+"answer": "Desmond's",
+"value": 3490,
+"source": "Desmond's"
+},
+{
+"answer": "Waiting for God",
+"value": 3447,
+"source": "Waiting_for_God_(TV_series)"
+},
+{
+"answer": "Bless This House",
+"value": 3290,
+"source": "Bless_This_House_(British_TV_series)"
+},
+{
+"answer": "Maid Marian and Her Merry Men",
+"value": 3202,
+"source": "Maid_Marian_and_Her_Merry_Men"
+},
+{
+"answer": "The Show",
+"value": 2792,
+"source": "The_Show_(South_Korean_TV_program)"
+},
+{
+"answer": "The Royal Family",
+"value": 2720,
+"source": "The_Royal_Family_(TV_series)"
+},
+{
+"answer": "Top of the Heap",
+"value": 2662,
+"source": "Top_of_the_Heap"
+},
+{
+"answer": "For Your Love",
+"value": 3528,
+"source": "For_Your_Love_(TV_series)"
+},
+{
+"answer": "Mother and Son",
+"value": 2507,
+"source": "Mother_and_Son"
+},
+{
+"answer": "Something So Right",
+"value": 727,
+"source": "Something_So_Right_(TV_series)"
+},
+{
+"answer": "Soul Man",
+"value": 1709,
+"source": "Soul_Man_(TV_series)"
+},
+{
+"answer": "Uncle Buck",
+"value": 2338,
+"source": "Uncle_Buck_(1990_TV_series)"
+},
+{
+"answer": "Ladies Man",
+"value": 1762,
+"source": "Ladies_Man_(1999_TV_series)"
+},
+{
+"answer": "Going Places",
+"value": 2256,
+"source": "Going_Places_(American_TV_series)"
+},
+{
+"answer": "Hey Dad..!",
+"value": 2239,
+"source": "Hey_Dad..!"
+},
+{
+"answer": "Women of the House",
+"value": 1906,
+"source": "Women_of_the_House"
+},
+{
+"answer": "Goode Behavior",
+"value": 2384,
+"source": "Goode_Behavior"
+},
+{
+"answer": "The Sinbad Show",
+"value": 1955,
+"source": "The_Sinbad_Show"
+},
+{
+"answer": "Zoe, Duncan, Jack and Jane",
+"value": 1529,
+"source": "Zoe,_Duncan,_Jack_and_Jane"
+},
+{
+"answer": "Davis Rules",
+"value": 1212,
+"source": "Davis_Rules"
+},
+{
+"answer": "The George Carlin Show",
+"value": 1622,
+"source": "The_George_Carlin_Show"
+},
+{
+"answer": "Student Bodies",
+"value": 1856,
+"source": "Student_Bodies_(TV_series)"
+},
+{
+"answer": "Pig Sty",
+"value": null,
+"source": null
+},
+{
+"answer": "Hardball",
+"value": 1775,
+"source": "Hardball_(1994_TV_series)"
+},
+{
+"answer": "Phenom",
+"value": 1502,
+"source": "Phenom_(TV_series)"
+},
+{
+"answer": "Simon",
+"value": 1729,
+"source": "Simon_(French_TV_series)"
+},
+{
+"answer": "Vinnie & Bobby",
+"value": 1717,
+"source": "Vinnie_&_Bobby"
+},
+{
+"answer": "Buddies",
+"value": 1707,
+"source": "Buddies_(TV_series)"
+},
+{
+"answer": "It's Like, You Know...",
+"value": 1330,
+"source": "It's_Like,_You_Know..."
+},
+{
+"answer": "Flying Blind",
+"value": 1687,
+"source": "Flying_Blind_(TV_series)"
+},
+{
+"answer": "Grown Ups",
+"value": 2222,
+"source": "Grown_Ups_(1999_TV_series)"
+},
+{
+"answer": "Sydney",
+"value": 1619,
+"source": "Sydney_(TV_series)"
+},
+{
+"answer": "Camp Wilder",
+"value": 1552,
+"source": "Camp_Wilder"
+},
+{
+"answer": "Jenny",
+"value": 1522,
+"source": "Jenny_(TV_series)"
+},
+{
+"answer": "Lost on Earth",
+"value": 1465,
+"source": "Lost_on_Earth"
+},
+{
+"answer": "Nick Freno: Licensed Teacher",
+"value": 1413,
+"source": "Nick_Freno:_Licensed_Teacher"
+},
+{
+"answer": "The Jackie Thomas Show",
+"value": 1425,
+"source": "The_Jackie_Thomas_Show"
+},
+{
+"answer": "Drexell's Class",
+"value": 1390,
+"source": "Drexell's_Class"
+},
+{
+"answer": "Chef!",
+"value": 1362,
+"source": "Chef!"
+},
+{
+"answer": "Working",
+"value": 1062,
+"source": "Working_(TV_series)"
+},
+{
+"answer": "Minor Adjustments",
+"value": 635,
+"source": "Minor_Adjustments"
+},
+{
+"answer": "Kirk",
+"value": 1507,
+"source": "Kirk_(TV_series)"
+},
+{
+"answer": "Townies",
+"value": 1343,
+"source": "Townies"
+},
+{
+"answer": "Ink",
+"value": 964,
+"source": "Ink_(TV_series)"
+},
+{
+"answer": "The Powers That Be",
+"value": 1333,
+"source": "The_Powers_That_Be_(TV_series)"
+},
+{
+"answer": "Shasta McNasty",
+"value": 1695,
+"source": "Shasta_McNasty"
+},
+{
+"answer": "Billy",
+"value": 1317,
+"source": "Billy_(1992_TV_series)"
+},
+{
+"answer": "Over the Top",
+"value": 1279,
+"source": "Over_the_Top_(TV_series)"
+},
+{
+"answer": "Lush Life",
+"value": 1228,
+"source": "Lush_Life_(TV_series)"
+},
+{
+"answer": "Babes",
+"value": 1227,
+"source": "Babes_(TV_series)"
+},
+{
+"answer": "Stark Raving Mad",
+"value": 1190,
+"source": "Stark_Raving_Mad_(TV_series)"
+},
+{
+"answer": "Fired Up",
+"value": 1161,
+"source": "Fired_Up_(TV_series)"
+},
+{
+"answer": "The Tony Danza Show",
+"value": 1126,
+"source": "The_Tony_Danza_Show_(1997_TV_series)"
+},
+{
+"answer": "First Time Out",
+"value": 1115,
+"source": "First_Time_Out"
+},
+{
+"answer": "Molloy",
+"value": 1105,
+"source": "Molloy_(TV_series)"
+},
+{
+"answer": "Pearl",
+"value": 792,
+"source": "Pearl_(TV_series)"
+},
+{
+"answer": "Me and the Boys",
+"value": 1102,
+"source": "Me_and_the_Boys_(TV_series)"
+},
+{
+"answer": "The Crew",
+"value": 1084,
+"source": "The_Crew_(1995_TV_series)"
+},
+{
+"answer": "Kiss Me Kate",
+"value": 1082,
+"source": "Kiss_Me_Kate_(TV_series)"
+},
+{
+"answer": "Acropolis Now",
+"value": 1067,
+"source": "Acropolis_Now"
+},
+{
+"answer": "Damon",
+"value": 986,
+"source": "Damon_(TV_series)"
+},
+{
+"answer": "Mr. Rhodes",
+"value": 951,
+"source": "Mr._Rhodes"
+},
+{
+"answer": "Carol & Company",
+"value": 937,
+"source": "Carol_&_Company"
+},
+{
+"answer": "George & Leo",
+"value": 1060,
+"source": "George_and_Leo"
+},
+{
+"answer": "The Secret Diary of Desmond Pfeiffer",
+"value": 930,
+"source": "The_Secret_Diary_of_Desmond_Pfeiffer"
+},
+{
+"answer": "Platypus Man",
+"value": 913,
+"source": "Platypus_Man"
+},
+{
+"answer": "Muscle",
+"value": 904,
+"source": "Muscle_(TV_series)"
+},
+{
+"answer": "Monty",
+"value": 891,
+"source": "Monty_(TV_series)"
+},
+{
+"answer": "Grand",
+"value": 870,
+"source": "Grand_(TV_series)"
+},
+{
+"answer": "Delta",
+"value": 860,
+"source": "Delta_(American_TV_series)"
+},
+{
+"answer": "Can't Hurry Love",
+"value": 851,
+"source": "Can't_Hurry_Love"
+},
+{
+"answer": "Bagdad Cafe",
+"value": 852,
+"source": "Bagdad_Cafe_(TV_series)"
+},
+{
+"answer": "Between Brothers",
+"value": 1033,
+"source": "Between_Brothers"
+},
+{
+"answer": "Frannie's Turn",
+"value": 841,
+"source": "Frannie's_Turn"
+},
+{
+"answer": "The Gregory Hines Show",
+"value": 821,
+"source": "The_Gregory_Hines_Show"
+},
+{
+"answer": "Brother's Keeper",
+"value": 809,
+"source": "Brother's_Keeper_(1998_TV_series)"
+},
+{
+"answer": "Bakersfield P.D.",
+"value": 798,
+"source": "Bakersfield_P.D."
+},
+{
+"answer": "Odd Man Out",
+"value": 798,
+"source": "Odd_Man_Out_(American_TV_series)"
+},
+{
+"answer": "The Mommies",
+"value": 840,
+"source": "The_Mommies_(TV_series)"
+},
+{
+"answer": "Rhythm & Blues",
+"value": 791,
+"source": "Rhythm_&_Blues_(TV_series)"
+},
+{
+"answer": "Partners",
+"value": 778,
+"source": "Partners_(1995_TV_series)"
+},
+{
+"answer": "Madman of the People",
+"value": 734,
+"source": "Madman_of_the_People"
+},
+{
+"answer": "Stand by Your Man",
+"value": 727,
+"source": "Stand_by_Your_Man_(TV_series)"
+},
+{
+"answer": "One World",
+"value": 726,
+"source": "One_World_(TV_series)"
+},
+{
+"answer": "The Trouble with Larry",
+"value": 715,
+"source": "The_Trouble_with_Larry"
+},
+{
+"answer": "The Good Life",
+"value": 714,
+"source": "The_Good_Life_(1994_TV_series)"
+},
+{
+"answer": "Sibs",
+"value": 707,
+"source": "Sibs"
+},
+{
+"answer": "The Five Mrs. Buchanans",
+"value": 689,
+"source": "The_5_Mrs._Buchanans"
+},
+{
+"answer": "Woops!",
+"value": 687,
+"source": "Woops!"
+},
+{
+"answer": "Good News",
+"value": 759,
+"source": "Good_News_(TV_series)"
+},
+{
+"answer": "High Society",
+"value": 680,
+"source": "High_Society_(1995_TV_series)"
+},
+{
+"answer": "Café Americain",
+"value": 673,
+"source": "Café_Americain"
+},
+{
+"answer": "The Marshall Chronicles",
+"value": null,
+"source": null
+},
+{
+"answer": "Getting Personal",
+"value": 661,
+"source": "Getting_Personal"
+},
+{
+"answer": "The Faculty",
+"value": 655,
+"source": "The_Faculty_(TV_series)"
+},
+{
+"answer": "Linc's",
+"value": 752,
+"source": "Linc's"
+},
+{
+"answer": "Pauly",
+"value": 642,
+"source": "Pauly"
+},
+{
+"answer": "Teech",
+"value": 640,
+"source": "Teech"
+},
+{
+"answer": "Public Morals",
+"value": 629,
+"source": "Public_Morals_(1996_TV_series)"
+},
+{
+"answer": "Payne",
+"value": 617,
+"source": "Payne_(TV_series)"
+},
+{
+"answer": "Hippies",
+"value": 612,
+"source": "Hippies_(TV_series)"
+},
+{
+"answer": "Life's Work",
+"value": 589,
+"source": "Life's_Work"
+},
+{
+"answer": "Daddy's Girls",
+"value": 587,
+"source": "Daddy's_Girls_(1994_TV_series)"
+},
+{
+"answer": "Champs",
+"value": 583,
+"source": "Champs_(TV_series)"
+},
+{
+"answer": "You Take the Kids",
+"value": 573,
+"source": "You_Take_the_Kids"
+},
+{
+"answer": "Kelly Kelly",
+"value": 570,
+"source": "Kelly_Kelly_(TV_series)"
+},
+{
+"answer": "Good & Evil",
+"value": 531,
+"source": "Good_&_Evil_(TV_series)"
+},
+{
+"answer": "The Fanelli Boys",
+"value": 519,
+"source": "The_Fanelli_Boys"
+},
+{
+"answer": "Double Rush",
+"value": 511,
+"source": "Double_Rush"
+},
+{
+"answer": "The Brian Benben Show",
+"value": 511,
+"source": "The_Brian_Benben_Show"
+},
+{
+"answer": "Tom",
+"value": 440,
+"source": "Tom_(American_TV_series)"
+},
+{
+"answer": "Dweebs",
+"value": 510,
+"source": "Dweebs_(TV_series)"
+},
+{
+"answer": "Daddy Dearest",
+"value": 499,
+"source": "Daddy_Dearest_(American_TV_series)"
+},
+{
+"answer": "Union Square",
+"value": 491,
+"source": "Union_Square_(TV_series)"
+},
+{
+"answer": "The Building",
+"value": 484,
+"source": "The_Building_(TV_series)"
+},
+{
+"answer": "Lenny",
+"value": 484,
+"source": "Lenny_(TV_series)"
+},
+{
+"answer": "Married People",
+"value": 477,
+"source": "Married_People"
+},
+{
+"answer": "American Dreamer",
+"value": 473,
+"source": "American_Dreamer_(TV_series)"
+},
+{
+"answer": "Family Album",
+"value": 472,
+"source": "Family_Album_(1993_TV_series)"
+},
+{
+"answer": "Cleghorne!",
+"value": 464,
+"source": "Cleghorne!"
+},
+{
+"answer": "Good Advice",
+"value": 460,
+"source": "Good_Advice_(TV_series)"
+},
+{
+"answer": "Encore! Encore!",
+"value": 447,
+"source": "Encore!_Encore!"
+},
+{
+"answer": "Down the Shore",
+"value": 222,
+"source": "Down_the_Shore_(TV_series)"
+},
+{
+"answer": "Princesses",
+"value": 443,
+"source": "Princesses_(TV_series)"
+},
+{
+"answer": "Built to Last",
+"value": 431,
+"source": "Built_to_Last_(TV_series)"
+},
+{
+"answer": "Life with Roger",
+"value": 429,
+"source": "Life_with_Roger"
+},
+{
+"answer": "Maggie",
+"value": 416,
+"source": "Maggie_(1998_TV_series)"
+},
+{
+"answer": "Common Law",
+"value": 416,
+"source": "Common_Law_(1996_TV_series)"
+},
+{
+"answer": "City",
+"value": 407,
+"source": "City_(TV_series)"
+},
+{
+"answer": "The Boys Are Back",
+"value": 402,
+"source": "The_Boys_Are_Back_(TV_series)"
+},
+{
+"answer": "Hiller and Diller",
+"value": 396,
+"source": "Hiller_and_Diller"
+},
+{
+"answer": "Style & Substance",
+"value": 390,
+"source": "Style_&_Substance"
+},
+{
+"answer": "Oh, Grow Up",
+"value": 373,
+"source": "Oh,_Grow_Up"
+},
+{
+"answer": "Conrad Bloom",
+"value": 365,
+"source": "Conrad_Bloom"
+},
+{
+"answer": "The Pursuit of Happiness",
+"value": 358,
+"source": "The_Pursuit_of_Happiness_(1995_TV_series)"
+},
+{
+"answer": "It Had to Be You",
+"value": 351,
+"source": "It_Had_to_Be_You_(TV_series)"
+},
+{
+"answer": "The Martin Short Show",
+"value": 344,
+"source": "The_Martin_Short_Show_(1994_TV_series)"
+},
+{
+"answer": "Too Something",
+"value": 323,
+"source": "Too_Something"
+},
+{
+"answer": "Sugar and Spice",
+"value": 315,
+"source": "Sugar_and_Spice_(American_TV_series)"
+},
+{
+"answer": "Normal Life",
+"value": 304,
+"source": "Normal_Life_(TV_series)"
+},
+{
+"answer": "Wild Oats",
+"value": 304,
+"source": "Wild_Oats_(TV_series)"
+},
+{
+"answer": "Laurie Hill",
+"value": 298,
+"source": "Laurie_Hill_(TV_series)"
+},
+{
+"answer": "Alright Already",
+"value": 291,
+"source": "Alright_Already_(TV_series)"
+},
+{
+"answer": "Heartburn Hotel",
+"value": 291,
+"source": "Heartburn_Hotel"
+},
+{
+"answer": "Costello",
+"value": 280,
+"source": "Costello_(TV_series)"
+},
+{
+"answer": "Working It Out",
+"value": 279,
+"source": "Working_It_Out"
+},
+{
+"answer": "Man of the People",
+"value": 275,
+"source": "Man_of_the_People_(TV_series)"
+},
+{
+"answer": "Joe's Life",
+"value": 275,
+"source": "Joe's_Life"
+},
+{
+"answer": "Down Home",
+"value": 274,
+"source": "Down_Home_(TV_series)"
+},
+{
+"answer": "Flesh 'n' Blood",
+"value": 272,
+"source": "Flesh_'n'_Blood_(TV_series)"
+},
+{
+"answer": "Walter & Emily",
+"value": 261,
+"source": "Walter_&_Emily"
+},
+{
+"answer": "The Second Half",
+"value": 255,
+"source": "The_Second_Half"
+},
+{
+"answer": "Thanks",
+"value": 244,
+"source": "Thanks_(TV_series)"
+},
+{
+"answer": "Singer & Sons",
+"value": 243,
+"source": "Singer_&_Sons"
+},
+{
+"answer": "Temporarily Yours",
+"value": 231,
+"source": "Temporarily_Yours"
+},
+{
+"answer": "STAT",
+"value": 230,
+"source": "Stat_(TV_series)"
+},
+{
+"answer": "Pacific Station",
+"value": 230,
+"source": "Pacific_Station_(TV_series)"
+},
+{
+"answer": "Cutters",
+"value": 184,
+"source": "Cutters_(TV_series)"
+},
+{
+"answer": "The Preston Episodes",
+"value": 156,
+"source": "The_Preston_Episodes"
+},
+{
+"answer": "Almost Home",
+"value": 53,
+"source": "Almost_Home_(Canadian_TV_series)"
+}
+]
+}

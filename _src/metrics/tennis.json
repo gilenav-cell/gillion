@@ -1,0 +1,2976 @@
+{
+"question": "Name a famous tennis player",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Novak Djokovic",
+"value": 275704,
+"source": "Novak_Djokovic"
+},
+{
+"answer": "Rafael Nadal",
+"value": 171656,
+"source": "Rafael_Nadal"
+},
+{
+"answer": "Roger Federer",
+"value": 158446,
+"source": "Roger_Federer"
+},
+{
+"answer": "Serena Williams",
+"value": 151254,
+"source": "Serena_Williams"
+},
+{
+"answer": "Carlos Alcaraz",
+"value": 209653,
+"source": "Carlos_Alcaraz"
+},
+{
+"answer": "Naomi Osaka",
+"value": 138858,
+"source": "Naomi_Osaka"
+},
+{
+"answer": "Andre Agassi",
+"value": 90676,
+"source": "Andre_Agassi"
+},
+{
+"answer": "Coco Gauff",
+"value": 133313,
+"source": "Coco_Gauff"
+},
+{
+"answer": "Venus Williams",
+"value": 86019,
+"source": "Venus_Williams"
+},
+{
+"answer": "Jannik Sinner",
+"value": 136362,
+"source": "Jannik_Sinner"
+},
+{
+"answer": "Steffi Graf",
+"value": 84752,
+"source": "Steffi_Graf"
+},
+{
+"answer": "Billie Jean King",
+"value": 84023,
+"source": "Billie_Jean_King"
+},
+{
+"answer": "Iga Swiatek",
+"value": 121674,
+"source": "Iga_Świątek"
+},
+{
+"answer": "Maria Sharapova",
+"value": 70513,
+"source": "Maria_Sharapova"
+},
+{
+"answer": "John McEnroe",
+"value": 68704,
+"source": "John_McEnroe"
+},
+{
+"answer": "Andy Murray",
+"value": 59499,
+"source": "Andy_Murray"
+},
+{
+"answer": "Alexander Zverev",
+"value": 147547,
+"source": "Alexander_Zverev"
+},
+{
+"answer": "Aryna Sabalenka",
+"value": 172790,
+"source": "Aryna_Sabalenka"
+},
+{
+"answer": "Pete Sampras",
+"value": 50770,
+"source": "Pete_Sampras"
+},
+{
+"answer": "Monica Seles",
+"value": 81304,
+"source": "Monica_Seles"
+},
+{
+"answer": "Anna Kournikova",
+"value": 72691,
+"source": "Anna_Kournikova"
+},
+{
+"answer": "Stan Wawrinka",
+"value": 78058,
+"source": "Stan_Wawrinka"
+},
+{
+"answer": "Ben Shelton",
+"value": 89119,
+"source": "Ben_Shelton"
+},
+{
+"answer": "Andy Roddick",
+"value": 40715,
+"source": "Andy_Roddick"
+},
+{
+"answer": "Martina Navratilova",
+"value": 41481,
+"source": "Martina_Navratilova"
+},
+{
+"answer": "Frances Tiafoe",
+"value": 71552,
+"source": "Frances_Tiafoe"
+},
+{
+"answer": "Daniil Medvedev",
+"value": 54266,
+"source": "Daniil_Medvedev"
+},
+{
+"answer": "Bjorn Borg",
+"value": 35660,
+"source": "Björn_Borg"
+},
+{
+"answer": "Chris Evert",
+"value": 34004,
+"source": "Chris_Evert"
+},
+{
+"answer": "Arthur Ashe",
+"value": 34210,
+"source": "Arthur_Ashe"
+},
+{
+"answer": "Stefanos Tsitsipas",
+"value": 44498,
+"source": "Stefanos_Tsitsipas"
+},
+{
+"answer": "Boris Becker",
+"value": 34393,
+"source": "Boris_Becker"
+},
+{
+"answer": "Taylor Fritz",
+"value": 44097,
+"source": "Taylor_Fritz"
+},
+{
+"answer": "Nick Kyrgios",
+"value": 37251,
+"source": "Nick_Kyrgios"
+},
+{
+"answer": "Emma Raducanu",
+"value": 65134,
+"source": "Emma_Raducanu"
+},
+{
+"answer": "Gael Monfils",
+"value": 83482,
+"source": "Gaël_Monfils"
+},
+{
+"answer": "Jimmy Connors",
+"value": 26511,
+"source": "Jimmy_Connors"
+},
+{
+"answer": "Jessica Pegula",
+"value": 47263,
+"source": "Jessica_Pegula"
+},
+{
+"answer": "Martina Hingis",
+"value": 26000,
+"source": "Martina_Hingis"
+},
+{
+"answer": "Madison Keys",
+"value": 37215,
+"source": "Madison_Keys"
+},
+{
+"answer": "James Blake",
+"value": 40796,
+"source": "James_Blake_(musician)"
+},
+{
+"answer": "Sloane Stephens",
+"value": 30055,
+"source": "Sloane_Stephens"
+},
+{
+"answer": "Grigor Dimitrov",
+"value": 58355,
+"source": "Grigor_Dimitrov"
+},
+{
+"answer": "Ivan Lendl",
+"value": 18085,
+"source": "Ivan_Lendl"
+},
+{
+"answer": "Tommy Paul",
+"value": 53507,
+"source": "Tommy_Paul_(tennis)"
+},
+{
+"answer": "Felix Auger-Aliassime",
+"value": 44512,
+"source": "Félix_Auger-Aliassime"
+},
+{
+"answer": "Simona Halep",
+"value": 20392,
+"source": "Simona_Halep"
+},
+{
+"answer": "Andrey Rublev",
+"value": 38598,
+"source": "Andrey_Rublev"
+},
+{
+"answer": "Caroline Wozniacki",
+"value": 19710,
+"source": "Caroline_Wozniacki"
+},
+{
+"answer": "Juan Martin del Potro",
+"value": 15373,
+"source": "Juan_Martín_del_Potro"
+},
+{
+"answer": "Ashleigh Barty",
+"value": 17473,
+"source": "Ashleigh_Barty"
+},
+{
+"answer": "Lleyton Hewitt",
+"value": 14702,
+"source": "Lleyton_Hewitt"
+},
+{
+"answer": "Michael Chang",
+"value": 20442,
+"source": "Michael_Chang"
+},
+{
+"answer": "Victoria Azarenka",
+"value": 17645,
+"source": "Victoria_Azarenka"
+},
+{
+"answer": "Elina Svitolina",
+"value": 111947,
+"source": "Elina_Svitolina"
+},
+{
+"answer": "Mirra Andreeva",
+"value": 108113,
+"source": "Mirra_Andreeva"
+},
+{
+"answer": "Rod Laver",
+"value": 12786,
+"source": "Rod_Laver"
+},
+{
+"answer": "Alex de Minaur",
+"value": 29258,
+"source": "Alex_de_Minaur"
+},
+{
+"answer": "Matteo Berrettini",
+"value": 25506,
+"source": "Matteo_Berrettini"
+},
+{
+"answer": "Kei Nishikori",
+"value": 20416,
+"source": "Kei_Nishikori"
+},
+{
+"answer": "Stefan Edberg",
+"value": 11982,
+"source": "Stefan_Edberg"
+},
+{
+"answer": "Marin Cilic",
+"value": 18768,
+"source": "Marin_Čilić"
+},
+{
+"answer": "Amanda Anisimova",
+"value": 54106,
+"source": "Amanda_Anisimova"
+},
+{
+"answer": "Jennifer Capriati",
+"value": 13937,
+"source": "Jennifer_Capriati"
+},
+{
+"answer": "Emma Navarro",
+"value": 46723,
+"source": "Emma_Navarro"
+},
+{
+"answer": "Justine Henin",
+"value": 12670,
+"source": "Justine_Henin"
+},
+{
+"answer": "Marat Safin",
+"value": 14031,
+"source": "Marat_Safin"
+},
+{
+"answer": "Elena Rybakina",
+"value": 86108,
+"source": "Elena_Rybakina"
+},
+{
+"answer": "Belinda Bencic",
+"value": 35622,
+"source": "Belinda_Bencic"
+},
+{
+"answer": "Kim Clijsters",
+"value": 11272,
+"source": "Kim_Clijsters"
+},
+{
+"answer": "Lorenzo Musetti",
+"value": 20016,
+"source": "Lorenzo_Musetti"
+},
+{
+"answer": "Goran Ivanisevic",
+"value": 12987,
+"source": "Goran_Ivanišević"
+},
+{
+"answer": "Jim Courier",
+"value": 11333,
+"source": "Jim_Courier"
+},
+{
+"answer": "Lindsay Davenport",
+"value": 10480,
+"source": "Lindsay_Davenport"
+},
+{
+"answer": "Zheng Qinwen",
+"value": 30523,
+"source": "Zheng_Qinwen"
+},
+{
+"answer": "Jack Draper",
+"value": 14903,
+"source": "Jack_Draper"
+},
+{
+"answer": "John Isner",
+"value": 10627,
+"source": "John_Isner"
+},
+{
+"answer": "Maria Sakkari",
+"value": 26217,
+"source": "Maria_Sakkari"
+},
+{
+"answer": "Leylah Fernandez",
+"value": 26540,
+"source": "Leylah_Fernandez"
+},
+{
+"answer": "Hubert Hurkacz",
+"value": 13172,
+"source": "Hubert_Hurkacz"
+},
+{
+"answer": "Sania Mirza",
+"value": 33283,
+"source": "Sania_Mirza"
+},
+{
+"answer": "Bobby Riggs",
+"value": 15676,
+"source": "Bobby_Riggs"
+},
+{
+"answer": "Juan Carlos Ferrero",
+"value": 10635,
+"source": "Juan_Carlos_Ferrero"
+},
+{
+"answer": "Jo-Wilfried Tsonga",
+"value": 10213,
+"source": "Jo-Wilfried_Tsonga"
+},
+{
+"answer": "Althea Gibson",
+"value": 9093,
+"source": "Althea_Gibson"
+},
+{
+"answer": "Denis Shapovalov",
+"value": 11931,
+"source": "Denis_Shapovalov"
+},
+{
+"answer": "Eugenie Bouchard",
+"value": 22529,
+"source": "Eugenie_Bouchard"
+},
+{
+"answer": "Leander Paes",
+"value": 24268,
+"source": "Leander_Paes"
+},
+{
+"answer": "Jasmine Paolini",
+"value": 19279,
+"source": "Jasmine_Paolini"
+},
+{
+"answer": "Carlos Moya",
+"value": 10175,
+"source": "Carlos_Moyá"
+},
+{
+"answer": "Karolina Pliskova",
+"value": 15823,
+"source": "Karolína_Plíšková"
+},
+{
+"answer": "Jelena Ostapenko",
+"value": 16119,
+"source": "Jeļena_Ostapenko"
+},
+{
+"answer": "Learner Tien",
+"value": 69392,
+"source": "Learner_Tien"
+},
+{
+"answer": "Joao Fonseca",
+"value": 23707,
+"source": "João_Fonseca_(tennis)"
+},
+{
+"answer": "Barbora Krejcikova",
+"value": 14474,
+"source": "Barbora_Krejčíková"
+},
+{
+"answer": "Kevin Anderson",
+"value": 10062,
+"source": "Kevin_Anderson_(actor)"
+},
+{
+"answer": "Pat Rafter",
+"value": 7823,
+"source": "Pat_Rafter"
+},
+{
+"answer": "Casper Ruud",
+"value": 21437,
+"source": "Casper_Ruud"
+},
+{
+"answer": "Milos Raonic",
+"value": 8696,
+"source": "Milos_Raonic"
+},
+{
+"answer": "Mark Philippoussis",
+"value": 8357,
+"source": "Mark_Philippoussis"
+},
+{
+"answer": "Bianca Andreescu",
+"value": 21668,
+"source": "Bianca_Andreescu"
+},
+{
+"answer": "Jakub Mensik",
+"value": 31801,
+"source": "Jakub_Menšík"
+},
+{
+"answer": "Gabriela Sabatini",
+"value": 23609,
+"source": "Gabriela_Sabatini"
+},
+{
+"answer": "Gustavo Kuerten",
+"value": 6791,
+"source": "Gustavo_Kuerten"
+},
+{
+"answer": "Ana Ivanovic",
+"value": 17867,
+"source": "Ana_Ivanovic"
+},
+{
+"answer": "Arthur Fils",
+"value": 29890,
+"source": "Arthur_Fils"
+},
+{
+"answer": "Margaret Court",
+"value": 18082,
+"source": "Margaret_Court"
+},
+{
+"answer": "Jack Sock",
+"value": 8294,
+"source": "Jack_Sock"
+},
+{
+"answer": "Paula Badosa",
+"value": 10697,
+"source": "Paula_Badosa"
+},
+{
+"answer": "Fred Perry",
+"value": 8192,
+"source": "Fred_Perry"
+},
+{
+"answer": "Tim Henman",
+"value": 6697,
+"source": "Tim_Henman"
+},
+{
+"answer": "Dominic Thiem",
+"value": 14063,
+"source": "Dominic_Thiem"
+},
+{
+"answer": "David Ferrer",
+"value": 6246,
+"source": "David_Ferrer"
+},
+{
+"answer": "Sofia Kenin",
+"value": 10289,
+"source": "Sofia_Kenin"
+},
+{
+"answer": "David Nalbandian",
+"value": 6577,
+"source": "David_Nalbandian"
+},
+{
+"answer": "Vitas Gerulaitis",
+"value": 7890,
+"source": "Vitas_Gerulaitis"
+},
+{
+"answer": "Danielle Collins",
+"value": 9678,
+"source": "Danielle_Collins"
+},
+{
+"answer": "Holger Rune",
+"value": 12522,
+"source": "Holger_Rune"
+},
+{
+"answer": "Pam Shriver",
+"value": 10604,
+"source": "Pam_Shriver"
+},
+{
+"answer": "Rene Lacoste",
+"value": 7314,
+"source": "René_Lacoste"
+},
+{
+"answer": "Sebastian Korda",
+"value": 6726,
+"source": "Sebastian_Korda"
+},
+{
+"answer": "Evonne Goolagong",
+"value": 14330,
+"source": "Evonne_Goolagong_Cawley"
+},
+{
+"answer": "Stan Smith",
+"value": 7001,
+"source": "Stan_Smith"
+},
+{
+"answer": "Cameron Norrie",
+"value": 10886,
+"source": "Cameron_Norrie"
+},
+{
+"answer": "Tomas Berdych",
+"value": 5589,
+"source": "Tomáš_Berdych"
+},
+{
+"answer": "Mardy Fish",
+"value": 5428,
+"source": "Mardy_Fish"
+},
+{
+"answer": "Ons Jabeur",
+"value": 12101,
+"source": "Ons_Jabeur"
+},
+{
+"answer": "Tommy Haas",
+"value": 7041,
+"source": "Tommy_Haas"
+},
+{
+"answer": "Marion Bartoli",
+"value": 7813,
+"source": "Marion_Bartoli"
+},
+{
+"answer": "Taylor Townsend",
+"value": 29950,
+"source": "Taylor_Townsend"
+},
+{
+"answer": "Sam Querrey",
+"value": 6087,
+"source": "Sam_Querrey"
+},
+{
+"answer": "Yevgeny Kafelnikov",
+"value": 5132,
+"source": "Yevgeny_Kafelnikov"
+},
+{
+"answer": "Angelique Kerber",
+"value": 10341,
+"source": "Angelique_Kerber"
+},
+{
+"answer": "Brandon Nakashima",
+"value": 33643,
+"source": "Brandon_Nakashima"
+},
+{
+"answer": "Yannick Noah",
+"value": 10992,
+"source": "Yannick_Noah"
+},
+{
+"answer": "Tracy Austin",
+"value": 10361,
+"source": "Tracy_Austin"
+},
+{
+"answer": "Reilly Opelka",
+"value": 5450,
+"source": "Reilly_Opelka"
+},
+{
+"answer": "Robin Soderling",
+"value": 4817,
+"source": "Robin_Söderling"
+},
+{
+"answer": "The Bryan brothers",
+"value": 4014,
+"source": "Bryan_brothers"
+},
+{
+"answer": "Li Na",
+"value": 9494,
+"source": "Li_Na"
+},
+{
+"answer": "CoCo Vandeweghe",
+"value": 7132,
+"source": "CoCo_Vandeweghe"
+},
+{
+"answer": "Renee Richards",
+"value": 8173,
+"source": "Renée_Richards"
+},
+{
+"answer": "Marketa Vondrousova",
+"value": 6259,
+"source": "Markéta_Vondroušová"
+},
+{
+"answer": "Agnieszka Radwanska",
+"value": 6231,
+"source": "Agnieszka_Radwańska"
+},
+{
+"answer": "Garbine Muguruza",
+"value": 8831,
+"source": "Garbiñe_Muguruza"
+},
+{
+"answer": "Jamie Murray",
+"value": 7864,
+"source": "Jamie_Murray"
+},
+{
+"answer": "Jana Novotna",
+"value": 5582,
+"source": "Jana_Novotná"
+},
+{
+"answer": "Conchita Martinez",
+"value": 14870,
+"source": "Conchita_Martínez"
+},
+{
+"answer": "Petra Kvitova",
+"value": 7980,
+"source": "Petra_Kvitová"
+},
+{
+"answer": "Karen Khachanov",
+"value": 10532,
+"source": "Karen_Khachanov"
+},
+{
+"answer": "Mats Wilander",
+"value": 8773,
+"source": "Mats_Wilander"
+},
+{
+"answer": "Pat Cash",
+"value": 5027,
+"source": "Pat_Cash"
+},
+{
+"answer": "Pancho Gonzales",
+"value": 4890,
+"source": "Pancho_Gonzales"
+},
+{
+"answer": "Ilie Nastase",
+"value": 8473,
+"source": "Ilie_Năstase"
+},
+{
+"answer": "Arantxa Sanchez Vicario",
+"value": 8626,
+"source": "Arantxa_Sánchez_Vicario"
+},
+{
+"answer": "Karolina Muchova",
+"value": 14092,
+"source": "Karolína_Muchová"
+},
+{
+"answer": "Dinara Safina",
+"value": 4886,
+"source": "Dinara_Safina"
+},
+{
+"answer": "Thomas Muster",
+"value": 4333,
+"source": "Thomas_Muster"
+},
+{
+"answer": "Mary Pierce",
+"value": 7505,
+"source": "Mary_Pierce"
+},
+{
+"answer": "Sara Errani",
+"value": 11043,
+"source": "Sara_Errani"
+},
+{
+"answer": "Richard Gasquet",
+"value": 3957,
+"source": "Richard_Gasquet"
+},
+{
+"answer": "Svetlana Kuznetsova",
+"value": 3856,
+"source": "Svetlana_Kuznetsova"
+},
+{
+"answer": "Hana Mandlikova",
+"value": 3799,
+"source": "Hana_Mandlíková"
+},
+{
+"answer": "Samantha Stosur",
+"value": 3979,
+"source": "Samantha_Stosur"
+},
+{
+"answer": "Richard Krajicek",
+"value": 3745,
+"source": "Richard_Krajicek"
+},
+{
+"answer": "Thanasi Kokkinakis",
+"value": 11512,
+"source": "Thanasi_Kokkinakis"
+},
+{
+"answer": "Greg Rusedski",
+"value": 6670,
+"source": "Greg_Rusedski"
+},
+{
+"answer": "Roger Taylor",
+"value": 60884,
+"source": "Roger_Taylor_(Queen_drummer)"
+},
+{
+"answer": "Michael Stich",
+"value": 3431,
+"source": "Michael_Stich"
+},
+{
+"answer": "Roy Emerson",
+"value": 3145,
+"source": "Roy_Emerson"
+},
+{
+"answer": "Jelena Jankovic",
+"value": 5521,
+"source": "Jelena_Janković"
+},
+{
+"answer": "Vijay Amritraj",
+"value": 7605,
+"source": "Vijay_Amritraj"
+},
+{
+"answer": "Peng Shuai",
+"value": 5040,
+"source": "Peng_Shuai"
+},
+{
+"answer": "Virginia Wade",
+"value": 4578,
+"source": "Virginia_Wade"
+},
+{
+"answer": "Guillermo Vilas",
+"value": 5801,
+"source": "Guillermo_Vilas"
+},
+{
+"answer": "Alex Michelsen",
+"value": 10855,
+"source": "Alex_Michelsen"
+},
+{
+"answer": "Ugo Humbert",
+"value": 6383,
+"source": "Ugo_Humbert"
+},
+{
+"answer": "Alejandro Tabilo",
+"value": 23609,
+"source": "Alejandro_Tabilo"
+},
+{
+"answer": "Laura Robson",
+"value": 4243,
+"source": "Laura_Robson"
+},
+{
+"answer": "Amelie Mauresmo",
+"value": 5434,
+"source": "Amélie_Mauresmo"
+},
+{
+"answer": "Flavio Cobolli",
+"value": 36467,
+"source": "Flavio_Cobolli"
+},
+{
+"answer": "Elena Dementieva",
+"value": 2944,
+"source": "Elena_Dementieva"
+},
+{
+"answer": "Sue Barker",
+"value": 8569,
+"source": "Sue_Barker"
+},
+{
+"answer": "Steve Johnson",
+"value": 4080,
+"source": "Steve_Johnson_(tennis)"
+},
+{
+"answer": "Petr Korda",
+"value": 5161,
+"source": "Petr_Korda"
+},
+{
+"answer": "Alexei Popyrin",
+"value": 8601,
+"source": "Alexei_Popyrin"
+},
+{
+"answer": "Ken Rosewall",
+"value": 4800,
+"source": "Ken_Rosewall"
+},
+{
+"answer": "Feliciano Lopez",
+"value": 2737,
+"source": "Feliciano_López"
+},
+{
+"answer": "Fernando Verdasco",
+"value": 2627,
+"source": "Fernando_Verdasco"
+},
+{
+"answer": "Zina Garrison",
+"value": 3181,
+"source": "Zina_Garrison"
+},
+{
+"answer": "Mahesh Bhupathi",
+"value": 19346,
+"source": "Mahesh_Bhupathi"
+},
+{
+"answer": "Bernard Tomic",
+"value": 7867,
+"source": "Bernard_Tomic"
+},
+{
+"answer": "Pablo Carreno Busta",
+"value": 5696,
+"source": "Pablo_Carreño_Busta"
+},
+{
+"answer": "Jelena Dokic",
+"value": 7237,
+"source": "Jelena_Dokic"
+},
+{
+"answer": "Maureen Connolly",
+"value": 2958,
+"source": "Maureen_Connolly"
+},
+{
+"answer": "John Newcombe",
+"value": 3789,
+"source": "John_Newcombe"
+},
+{
+"answer": "Bill Tilden",
+"value": 3703,
+"source": "Bill_Tilden"
+},
+{
+"answer": "Jiri Lehecka",
+"value": 9203,
+"source": "Jiří_Lehečka"
+},
+{
+"answer": "Iva Jovic",
+"value": 74458,
+"source": "Iva_Jovic"
+},
+{
+"answer": "Jack Kramer",
+"value": 2197,
+"source": "Jack_Kramer"
+},
+{
+"answer": "Johanna Konta",
+"value": 2864,
+"source": "Johanna_Konta"
+},
+{
+"answer": "Mary Joe Fernandez",
+"value": 2706,
+"source": "Mary_Joe_Fernandez"
+},
+{
+"answer": "Diego Schwartzman",
+"value": 3854,
+"source": "Diego_Schwartzman"
+},
+{
+"answer": "Ajla Tomljanovic",
+"value": 6160,
+"source": "Ajla_Tomljanović"
+},
+{
+"answer": "Fabio Fognini",
+"value": 3492,
+"source": "Fabio_Fognini"
+},
+{
+"answer": "Suzanne Lenglen",
+"value": 2515,
+"source": "Suzanne_Lenglen"
+},
+{
+"answer": "Diana Shnaider",
+"value": 26816,
+"source": "Diana_Shnaider"
+},
+{
+"answer": "Jenson Brooksby",
+"value": 5563,
+"source": "Jenson_Brooksby"
+},
+{
+"answer": "Borna Coric",
+"value": 3992,
+"source": "Borna_Ćorić"
+},
+{
+"answer": "Nikolay Davydenko",
+"value": 3150,
+"source": "Nikolay_Davydenko"
+},
+{
+"answer": "Helen Wills Moody",
+"value": 2363,
+"source": "Helen_Wills"
+},
+{
+"answer": "Marcos Baghdatis",
+"value": 4221,
+"source": "Marcos_Baghdatis"
+},
+{
+"answer": "Chris Eubanks",
+"value": 5224,
+"source": "Christopher_Eubanks"
+},
+{
+"answer": "Fernando Gonzalez",
+"value": 2925,
+"source": "Fernando_González"
+},
+{
+"answer": "Ivo Karlovic",
+"value": 3434,
+"source": "Ivo_Karlović"
+},
+{
+"answer": "Tomas Machac",
+"value": 6237,
+"source": "Tomáš_Macháč"
+},
+{
+"answer": "Giovanni Mpetshi Perricard",
+"value": 6189,
+"source": "Giovanni_Mpetshi_Perricard"
+},
+{
+"answer": "Miomir Kecmanovic",
+"value": 6393,
+"source": "Miomir_Kecmanović"
+},
+{
+"answer": "Jan-Lennard Struff",
+"value": 6220,
+"source": "Jan-Lennard_Struff"
+},
+{
+"answer": "Heather Watson",
+"value": 4375,
+"source": "Heather_Watson"
+},
+{
+"answer": "Magnus Norman",
+"value": 3209,
+"source": "Magnus_Norman"
+},
+{
+"answer": "Roscoe Tanner",
+"value": 2888,
+"source": "Roscoe_Tanner"
+},
+{
+"answer": "Roberto Bautista Agut",
+"value": 3004,
+"source": "Roberto_Bautista_Agut"
+},
+{
+"answer": "Gaston Gaudio",
+"value": 2554,
+"source": "Gastón_Gaudio"
+},
+{
+"answer": "Alejandro Davidovich Fokina",
+"value": 6442,
+"source": "Alejandro_Davidovich_Fokina"
+},
+{
+"answer": "Donna Vekic",
+"value": 16505,
+"source": "Donna_Vekić"
+},
+{
+"answer": "Brad Gilbert",
+"value": 4743,
+"source": "Brad_Gilbert"
+},
+{
+"answer": "Flavia Pennetta",
+"value": 3234,
+"source": "Flavia_Pennetta"
+},
+{
+"answer": "Francisco Cerundolo",
+"value": 6617,
+"source": "Francisco_Cerúndolo"
+},
+{
+"answer": "Caty McNally",
+"value": 17188,
+"source": "Caty_McNally"
+},
+{
+"answer": "Alex Corretja",
+"value": 2754,
+"source": "Àlex_Corretja"
+},
+{
+"answer": "Thomas Johansson",
+"value": 2366,
+"source": "Thomas_Johansson"
+},
+{
+"answer": "Hyeon Chung",
+"value": 2916,
+"source": "Chung_Hyeon"
+},
+{
+"answer": "Don Budge",
+"value": 2085,
+"source": "Don_Budge"
+},
+{
+"answer": "Daria Kasatkina",
+"value": 12195,
+"source": "Daria_Kasatkina"
+},
+{
+"answer": "Chanda Rubin",
+"value": 3021,
+"source": "Chanda_Rubin"
+},
+{
+"answer": "David Goffin",
+"value": 2277,
+"source": "David_Goffin"
+},
+{
+"answer": "Alexander Bublik",
+"value": 10090,
+"source": "Alexander_Bublik"
+},
+{
+"answer": "Katie Boulter",
+"value": 22682,
+"source": "Katie_Boulter"
+},
+{
+"answer": "Sergi Bruguera",
+"value": 2103,
+"source": "Sergi_Bruguera"
+},
+{
+"answer": "Tallon Griekspoor",
+"value": 8127,
+"source": "Tallon_Griekspoor"
+},
+{
+"answer": "Alycia Parks",
+"value": 12850,
+"source": "Alycia_Parks"
+},
+{
+"answer": "Vera Zvonareva",
+"value": 2745,
+"source": "Vera_Zvonareva"
+},
+{
+"answer": "Paradorn Srichaphan",
+"value": 2630,
+"source": "Paradorn_Srichaphan"
+},
+{
+"answer": "Gigi Fernandez",
+"value": 2805,
+"source": "Gigi_Fernández"
+},
+{
+"answer": "Linda Noskova",
+"value": 31483,
+"source": "Linda_Nosková"
+},
+{
+"answer": "Ivan Ljubicic",
+"value": 2417,
+"source": "Ivan_Ljubičić"
+},
+{
+"answer": "Tony Roche",
+"value": 2193,
+"source": "Tony_Roche"
+},
+{
+"answer": "Francesca Schiavone",
+"value": 2528,
+"source": "Francesca_Schiavone"
+},
+{
+"answer": "Katerina Siniakova",
+"value": 25349,
+"source": "Kateřina_Siniaková"
+},
+{
+"answer": "Marta Kostyuk",
+"value": 51023,
+"source": "Marta_Kostyuk"
+},
+{
+"answer": "Marcelo Rios",
+"value": 4850,
+"source": "Marcelo_Ríos"
+},
+{
+"answer": "Dustin Brown",
+"value": 8311,
+"source": "Dustin_Brown_(tennis)"
+},
+{
+"answer": "Viktor Troicki",
+"value": 3555,
+"source": "Viktor_Troicki"
+},
+{
+"answer": "Peyton Stearns",
+"value": 9617,
+"source": "Peyton_Stearns"
+},
+{
+"answer": "Sebastian Baez",
+"value": 4316,
+"source": "Sebastián_Báez"
+},
+{
+"answer": "Radek Stepanek",
+"value": 2000,
+"source": "Radek_Štěpánek"
+},
+{
+"answer": "Anna Kalinskaya",
+"value": 24011,
+"source": "Anna_Kalinskaya"
+},
+{
+"answer": "Bethanie Mattek-Sands",
+"value": 2273,
+"source": "Bethanie_Mattek-Sands"
+},
+{
+"answer": "Zizou Bergs",
+"value": 6021,
+"source": "Zizou_Bergs"
+},
+{
+"answer": "Thomas Enqvist",
+"value": 1873,
+"source": "Thomas_Enqvist"
+},
+{
+"answer": "Dominika Cibulkova",
+"value": 2172,
+"source": "Dominika_Cibulková"
+},
+{
+"answer": "Rohan Bopanna",
+"value": 4390,
+"source": "Rohan_Bopanna"
+},
+{
+"answer": "MaliVai Washington",
+"value": 1502,
+"source": "MaliVai_Washington"
+},
+{
+"answer": "Lew Hoad",
+"value": 1521,
+"source": "Lew_Hoad"
+},
+{
+"answer": "Gilles Simon",
+"value": 1377,
+"source": "Gilles_Simon"
+},
+{
+"answer": "Harriet Dart",
+"value": 10607,
+"source": "Harriet_Dart"
+},
+{
+"answer": "Rajeev Ram",
+"value": 5420,
+"source": "Rajeev_Ram"
+},
+{
+"answer": "Rosie Casals",
+"value": 2078,
+"source": "Rosie_Casals"
+},
+{
+"answer": "Henri Leconte",
+"value": 1462,
+"source": "Henri_Leconte"
+},
+{
+"answer": "Iva Majoli",
+"value": 1644,
+"source": "Iva_Majoli"
+},
+{
+"answer": "Alexandra Eala",
+"value": 74575,
+"source": "Alexandra_Eala"
+},
+{
+"answer": "McCartney Kessler",
+"value": 6753,
+"source": "McCartney_Kessler"
+},
+{
+"answer": "Neal Skupski",
+"value": 5090,
+"source": "Neal_Skupski"
+},
+{
+"answer": "Sorana Cirstea",
+"value": 17384,
+"source": "Sorana_Cîrstea"
+},
+{
+"answer": "Botic van de Zandschulp",
+"value": 4591,
+"source": "Botic_van_de_Zandschulp"
+},
+{
+"answer": "Anastasia Potapova",
+"value": 14492,
+"source": "Anastasia_Potapova"
+},
+{
+"answer": "Albert Costa",
+"value": 1194,
+"source": "Albert_Costa"
+},
+{
+"answer": "Roberta Vinci",
+"value": 1523,
+"source": "Roberta_Vinci"
+},
+{
+"answer": "Ekaterina Alexandrova",
+"value": 6129,
+"source": "Ekaterina_Alexandrova"
+},
+{
+"answer": "Justin Gimelstob",
+"value": 2056,
+"source": "Justin_Gimelstob"
+},
+{
+"answer": "Robby Ginepri",
+"value": 1017,
+"source": "Robby_Ginepri"
+},
+{
+"answer": "Marcos Giron",
+"value": 5502,
+"source": "Marcos_Giron"
+},
+{
+"answer": "John Lloyd",
+"value": 3614,
+"source": "John_Lloyd_(producer)"
+},
+{
+"answer": "Tennys Sandgren",
+"value": 1807,
+"source": "Tennys_Sandgren"
+},
+{
+"answer": "Mikhail Youzhny",
+"value": 1352,
+"source": "Mikhail_Youzhny"
+},
+{
+"answer": "Eva Lys",
+"value": 24147,
+"source": "Eva_Lys"
+},
+{
+"answer": "Anastasia Myskina",
+"value": 1396,
+"source": "Anastasia_Myskina"
+},
+{
+"answer": "Mariano Puerta",
+"value": 2739,
+"source": "Mariano_Puerta"
+},
+{
+"answer": "Alison Riske",
+"value": 5659,
+"source": "Alison_Riske-Amritraj"
+},
+{
+"answer": "Marie Bouzkova",
+"value": 10420,
+"source": "Marie_Bouzková"
+},
+{
+"answer": "Bjorn Fratangelo",
+"value": 5334,
+"source": "Bjorn_Fratangelo"
+},
+{
+"answer": "Todd Martin",
+"value": 1737,
+"source": "Todd_Martin"
+},
+{
+"answer": "Sumit Nagal",
+"value": 2934,
+"source": "Sumit_Nagal"
+},
+{
+"answer": "Jonas Bjorkman",
+"value": 1278,
+"source": "Jonas_Björkman"
+},
+{
+"answer": "Liudmila Samsonova",
+"value": 5193,
+"source": "Liudmila_Samsonova"
+},
+{
+"answer": "Dan Evans",
+"value": 3153,
+"source": "Dan_Evans_(tennis)"
+},
+{
+"answer": "Andrei Medvedev",
+"value": 2310,
+"source": "Andrei_Medvedev_(tennis)"
+},
+{
+"answer": "Kyle Edmund",
+"value": 1436,
+"source": "Kyle_Edmund"
+},
+{
+"answer": "Jean Borotra",
+"value": 1713,
+"source": "Jean_Borotra"
+},
+{
+"answer": "Andres Gomez",
+"value": 2626,
+"source": "Andrés_Gómez_(footballer)"
+},
+{
+"answer": "Magdalena Frech",
+"value": 9916,
+"source": "Magdalena_Fręch"
+},
+{
+"answer": "Cedric Pioline",
+"value": 1134,
+"source": "Cédric_Pioline"
+},
+{
+"answer": "Magda Linette",
+"value": 9433,
+"source": "Magda_Linette"
+},
+{
+"answer": "Maria Bueno",
+"value": 1334,
+"source": "Maria_Bueno"
+},
+{
+"answer": "Elise Mertens",
+"value": 13765,
+"source": "Elise_Mertens"
+},
+{
+"answer": "Robin Montgomery",
+"value": 5385,
+"source": "Robin_Montgomery"
+},
+{
+"answer": "Guy Forget",
+"value": 1715,
+"source": "Guy_Forget"
+},
+{
+"answer": "Jordan Thompson",
+"value": 1663,
+"source": "Jordan_Thompson_(footballer,_born_1997)"
+},
+{
+"answer": "Ashlyn Krueger",
+"value": 5177,
+"source": "Ashlyn_Krueger"
+},
+{
+"answer": "Zhang Zhizhen",
+"value": 2589,
+"source": "Zhang_Zhizhen"
+},
+{
+"answer": "Guillermo Coria",
+"value": 2262,
+"source": "Guillermo_Coria"
+},
+{
+"answer": "Janko Tipsarevic",
+"value": 1931,
+"source": "Janko_Tipsarević"
+},
+{
+"answer": "Aaron Krickstein",
+"value": 2225,
+"source": "Aaron_Krickstein"
+},
+{
+"answer": "Tommy Robredo",
+"value": 1079,
+"source": "Tommy_Robredo"
+},
+{
+"answer": "Pierre-Hugues Herbert",
+"value": 3406,
+"source": "Pierre-Hugues_Herbert"
+},
+{
+"answer": "Lucas Pouille",
+"value": 1639,
+"source": "Lucas_Pouille"
+},
+{
+"answer": "Kristina Mladenovic",
+"value": 6587,
+"source": "Kristina_Mladenovic"
+},
+{
+"answer": "Kimiko Date",
+"value": 1196,
+"source": "Kimiko_Date"
+},
+{
+"answer": "Ai Sugiyama",
+"value": 1180,
+"source": "Ai_Sugiyama"
+},
+{
+"answer": "Wang Xinyu",
+"value": 16094,
+"source": "Wang_Xinyu"
+},
+{
+"answer": "Nicolas Massu",
+"value": 2087,
+"source": "Nicolás_Massú"
+},
+{
+"answer": "Veronika Kudermetova",
+"value": 3604,
+"source": "Veronika_Kudermetova"
+},
+{
+"answer": "Miloslav Mecir",
+"value": 1465,
+"source": "Miloslav_Mečíř"
+},
+{
+"answer": "Jan-Michael Gambill",
+"value": 1276,
+"source": "Jan-Michael_Gambill"
+},
+{
+"answer": "Caroline Garcia",
+"value": 5973,
+"source": "Caroline_Garcia"
+},
+{
+"answer": "Anastasia Pavlyuchenkova",
+"value": 3474,
+"source": "Anastasia_Pavlyuchenkova"
+},
+{
+"answer": "Tony Trabert",
+"value": 912,
+"source": "Tony_Trabert"
+},
+{
+"answer": "Mario Ancic",
+"value": 1487,
+"source": "Mario_Ančić"
+},
+{
+"answer": "Annabel Croft",
+"value": 5409,
+"source": "Annabel_Croft"
+},
+{
+"answer": "Victoria Mboko",
+"value": 21453,
+"source": "Victoria_Mboko"
+},
+{
+"answer": "Sebastien Grosjean",
+"value": 1352,
+"source": "Sébastien_Grosjean"
+},
+{
+"answer": "Frank Sedgman",
+"value": 1286,
+"source": "Frank_Sedgman"
+},
+{
+"answer": "Harold Solomon",
+"value": 1245,
+"source": "Harold_Solomon"
+},
+{
+"answer": "Adriano Panatta",
+"value": 1297,
+"source": "Adriano_Panatta"
+},
+{
+"answer": "Ryan Harrison",
+"value": 3027,
+"source": "Ryan_Harrison"
+},
+{
+"answer": "Manuel Orantes",
+"value": 1258,
+"source": "Manuel_Orantes"
+},
+{
+"answer": "Nicolas Jarry",
+"value": 1664,
+"source": "Nicolas_Jarry"
+},
+{
+"answer": "Alexandr Dolgopolov",
+"value": 1403,
+"source": "Alexandr_Dolgopolov"
+},
+{
+"answer": "Hailey Baptiste",
+"value": 3203,
+"source": "Hailey_Baptiste"
+},
+{
+"answer": "Joe Salisbury",
+"value": 2537,
+"source": "Joe_Salisbury"
+},
+{
+"answer": "Jerzy Janowicz",
+"value": 1346,
+"source": "Jerzy_Janowicz"
+},
+{
+"answer": "Philipp Kohlschreiber",
+"value": 1310,
+"source": "Philipp_Kohlschreiber"
+},
+{
+"answer": "Jennifer Brady",
+"value": 3105,
+"source": "Jennifer_Brady"
+},
+{
+"answer": "Mate Pavic",
+"value": 2433,
+"source": "Mate_Pavić"
+},
+{
+"answer": "Pancho Segura",
+"value": 1662,
+"source": "Pancho_Segura"
+},
+{
+"answer": "Zeynep Sonmez",
+"value": 13299,
+"source": "Zeynep_Sönmez"
+},
+{
+"answer": "Younes El Aynaoui",
+"value": 1716,
+"source": "Younes_El_Aynaoui"
+},
+{
+"answer": "Manuel Santana",
+"value": 764,
+"source": "Manuel_Santana"
+},
+{
+"answer": "Lloyd Harris",
+"value": 1857,
+"source": "Lloyd_Harris_(tennis)"
+},
+{
+"answer": "Beatriz Haddad Maia",
+"value": 2846,
+"source": "Beatriz_Haddad_Maia"
+},
+{
+"answer": "Wayne Ferreira",
+"value": 1679,
+"source": "Wayne_Ferreira"
+},
+{
+"answer": "Daniel Nestor",
+"value": 1783,
+"source": "Daniel_Nestor"
+},
+{
+"answer": "Viktorija Golubic",
+"value": 8856,
+"source": "Viktorija_Golubic"
+},
+{
+"answer": "Max Mirnyi",
+"value": 2165,
+"source": "Max_Mirnyi"
+},
+{
+"answer": "Vasek Pospisil",
+"value": 1711,
+"source": "Vasek_Pospisil"
+},
+{
+"answer": "Mackenzie McDonald",
+"value": 2566,
+"source": "Mackenzie_McDonald"
+},
+{
+"answer": "Yoshihito Nishioka",
+"value": 1470,
+"source": "Yoshihito_Nishioka"
+},
+{
+"answer": "Donald Young",
+"value": 2575,
+"source": "Donald_Young_(tennis)"
+},
+{
+"answer": "Marcelo Melo",
+"value": 2123,
+"source": "Marcelo_Melo"
+},
+{
+"answer": "Storm Hunter",
+"value": 3387,
+"source": "Storm_Hunter"
+},
+{
+"answer": "Aisam-ul-Haq Qureshi",
+"value": 1420,
+"source": "Aisam-ul-Haq_Qureshi"
+},
+{
+"answer": "Taylor Dent",
+"value": 971,
+"source": "Taylor_Dent"
+},
+{
+"answer": "Jan Kodes",
+"value": 1058,
+"source": "Jan_Kodeš"
+},
+{
+"answer": "Andrea Petkovic",
+"value": 6927,
+"source": "Andrea_Petkovic"
+},
+{
+"answer": "Nicolas Mahut",
+"value": 2086,
+"source": "Nicolas_Mahut"
+},
+{
+"answer": "Camila Giorgi",
+"value": 3929,
+"source": "Camila_Giorgi"
+},
+{
+"answer": "Andrea Jaeger",
+"value": 2780,
+"source": "Andrea_Jaeger"
+},
+{
+"answer": "Kevin Curren",
+"value": 1387,
+"source": "Kevin_Curren"
+},
+{
+"answer": "Andreas Seppi",
+"value": 1502,
+"source": "Andreas_Seppi"
+},
+{
+"answer": "Aslan Karatsev",
+"value": 2033,
+"source": "Aslan_Karatsev"
+},
+{
+"answer": "Zhang Shuai",
+"value": 7866,
+"source": "Zhang_Shuai"
+},
+{
+"answer": "Yulia Putintseva",
+"value": 5006,
+"source": "Yulia_Putintseva"
+},
+{
+"answer": "Nikoloz Basilashvili",
+"value": 1840,
+"source": "Nikoloz_Basilashvili"
+},
+{
+"answer": "Johan Kriek",
+"value": 1324,
+"source": "Johan_Kriek"
+},
+{
+"answer": "Camila Osorio",
+"value": 10068,
+"source": "Camila_Osorio"
+},
+{
+"answer": "Elisabetta Cocciaretto",
+"value": 3473,
+"source": "Elisabetta_Cocciaretto"
+},
+{
+"answer": "Alexandra Stevenson",
+"value": 2528,
+"source": "Alexandra_Stevenson"
+},
+{
+"answer": "Brian Gottfried",
+"value": 838,
+"source": "Brian_Gottfried"
+},
+{
+"answer": "Rainer Schuttler",
+"value": 977,
+"source": "Rainer_Schüttler"
+},
+{
+"answer": "Benoit Paire",
+"value": 1793,
+"source": "Benoît_Paire"
+},
+{
+"answer": "Jurgen Melzer",
+"value": 968,
+"source": "Jürgen_Melzer"
+},
+{
+"answer": "Melanie Oudin",
+"value": 660,
+"source": "Melanie_Oudin"
+},
+{
+"answer": "Sergiy Stakhovsky",
+"value": 1031,
+"source": "Sergiy_Stakhovsky"
+},
+{
+"answer": "Andrei Chesnokov",
+"value": 995,
+"source": "Andrei_Chesnokov"
+},
+{
+"answer": "Jose Luis Clerc",
+"value": 1096,
+"source": "José_Luis_Clerc"
+},
+{
+"answer": "Ernests Gulbis",
+"value": 1676,
+"source": "Ernests_Gulbis"
+},
+{
+"answer": "Nikola Mektic",
+"value": 1443,
+"source": "Nikola_Mektić"
+},
+{
+"answer": "Alex Olmedo",
+"value": 1081,
+"source": "Alex_Olmedo"
+},
+{
+"answer": "Hsieh Su-wei",
+"value": 6518,
+"source": "Hsieh_Su-wei"
+},
+{
+"answer": "John Millman",
+"value": 788,
+"source": "John_Millman"
+},
+{
+"answer": "Dayana Yastremska",
+"value": 4451,
+"source": "Dayana_Yastremska"
+},
+{
+"answer": "Cliff Drysdale",
+"value": 1168,
+"source": "Cliff_Drysdale"
+},
+{
+"answer": "Nicolas Almagro",
+"value": 989,
+"source": "Nicolás_Almagro"
+},
+{
+"answer": "Wojtek Fibak",
+"value": 879,
+"source": "Wojciech_Fibak"
+},
+{
+"answer": "Jeff Tarango",
+"value": 672,
+"source": "Jeff_Tarango"
+},
+{
+"answer": "Vince Spadea",
+"value": 650,
+"source": "Vince_Spadea"
+},
+{
+"answer": "Daria Saville",
+"value": 2366,
+"source": "Daria_Saville"
+},
+{
+"answer": "Daniela Hantuchova",
+"value": 2920,
+"source": "Daniela_Hantuchová"
+},
+{
+"answer": "Olga Danilovic",
+"value": 3339,
+"source": "Olga_Danilović"
+},
+{
+"answer": "The Woodies (Woodbridge and Woodforde)",
+"value": 559,
+"source": "The_Woodies"
+},
+{
+"answer": "Tatjana Maria",
+"value": 4582,
+"source": "Tatjana_Maria"
+},
+{
+"answer": "Henri Cochet",
+"value": 651,
+"source": "Henri_Cochet"
+},
+{
+"answer": "Robin Haase",
+"value": 1166,
+"source": "Robin_Haase"
+},
+{
+"answer": "Ellsworth Vines",
+"value": 649,
+"source": "Ellsworth_Vines"
+},
+{
+"answer": "Mikael Pernfors",
+"value": 827,
+"source": "Mikael_Pernfors"
+},
+{
+"answer": "Marc Rosset",
+"value": 1081,
+"source": "Marc_Rosset"
+},
+{
+"answer": "Lu Yen-hsun",
+"value": 947,
+"source": "Lu_Yen-hsun"
+},
+{
+"answer": "Anders Jarryd",
+"value": 786,
+"source": "Anders_Järryd"
+},
+{
+"answer": "Nicolas Kiefer",
+"value": 670,
+"source": "Nicolas_Kiefer"
+},
+{
+"answer": "Clara Tauson",
+"value": 4813,
+"source": "Clara_Tauson"
+},
+{
+"answer": "Maria Kirilenko",
+"value": 2719,
+"source": "Maria_Kirilenko"
+},
+{
+"answer": "Aliaksandra Sasnovich",
+"value": 2870,
+"source": "Aliaksandra_Sasnovich"
+},
+{
+"answer": "Gabriela Dabrowski",
+"value": 5799,
+"source": "Gabriela_Dabrowski"
+},
+{
+"answer": "Jarkko Nieminen",
+"value": 748,
+"source": "Jarkko_Nieminen"
+},
+{
+"answer": "Anhelina Kalinina",
+"value": 3115,
+"source": "Anhelina_Kalinina"
+},
+{
+"answer": "Linda Fruhvirtova",
+"value": 2460,
+"source": "Linda_Fruhvirtová"
+},
+{
+"answer": "Guillermo Canas",
+"value": 738,
+"source": "Guillermo_Cañas"
+},
+{
+"answer": "Xavier Malisse",
+"value": 1061,
+"source": "Xavier_Malisse"
+},
+{
+"answer": "Pauline Betz",
+"value": 1561,
+"source": "Pauline_Betz"
+},
+{
+"answer": "Alize Cornet",
+"value": 1995,
+"source": "Alizé_Cornet"
+},
+{
+"answer": "Laura Siegemund",
+"value": 3378,
+"source": "Laura_Siegemund"
+},
+{
+"answer": "Neale Fraser",
+"value": 527,
+"source": "Neale_Fraser"
+},
+{
+"answer": "Eddie Dibbs",
+"value": 488,
+"source": "Eddie_Dibbs"
+},
+{
+"answer": "Ann Jones",
+"value": 1618,
+"source": "Ann_Jones_(tennis)"
+},
+{
+"answer": "Raul Ramirez",
+"value": 677,
+"source": "Raúl_Ramírez"
+},
+{
+"answer": "Tom Okker",
+"value": 853,
+"source": "Tom_Okker"
+},
+{
+"answer": "Natasha Zvereva",
+"value": 2223,
+"source": "Natasha_Zvereva"
+},
+{
+"answer": "Molla Mallory",
+"value": 1346,
+"source": "Molla_Mallory"
+},
+{
+"answer": "Nathalie Tauziat",
+"value": 1473,
+"source": "Nathalie_Tauziat"
+},
+{
+"answer": "Anett Kontaveit",
+"value": 2577,
+"source": "Anett_Kontaveit"
+},
+{
+"answer": "Lisa Raymond",
+"value": 1234,
+"source": "Lisa_Raymond"
+},
+{
+"answer": "Shelby Rogers",
+"value": 1121,
+"source": "Shelby_Rogers"
+},
+{
+"answer": "Wesley Koolhof",
+"value": 875,
+"source": "Wesley_Koolhof"
+},
+{
+"answer": "Nenad Zimonjic",
+"value": 821,
+"source": "Nenad_Zimonjić"
+},
+{
+"answer": "Nicola Pietrangeli",
+"value": 733,
+"source": "Nicola_Pietrangeli"
+},
+{
+"answer": "Lucie Safarova",
+"value": 1556,
+"source": "Lucie_Šafářová"
+},
+{
+"answer": "Rafael Osuna",
+"value": 602,
+"source": "Rafael_Osuna"
+},
+{
+"answer": "Denis Istomin",
+"value": 910,
+"source": "Denis_Istomin"
+},
+{
+"answer": "Joachim Johansson",
+"value": 488,
+"source": "Joachim_Johansson"
+},
+{
+"answer": "Wang Qiang",
+"value": 2904,
+"source": "Wang_Qiang_(serial_killer)"
+},
+{
+"answer": "Meghann Shaughnessy",
+"value": 1106,
+"source": "Meghann_Shaughnessy"
+},
+{
+"answer": "Clervie Ngounoue",
+"value": 1075,
+"source": "Clervie_Ngounoue"
+},
+{
+"answer": "Lauren Davis",
+"value": 1043,
+"source": "Lauren_Davis"
+},
+{
+"answer": "Joakim Nystrom",
+"value": 451,
+"source": "Joakim_Nyström"
+},
+{
+"answer": "Sabine Lisicki",
+"value": 2359,
+"source": "Sabine_Lisicki"
+},
+{
+"answer": "Thomaz Bellucci",
+"value": 528,
+"source": "Thomaz_Bellucci"
+},
+{
+"answer": "Bunny Austin",
+"value": 609,
+"source": "Bunny_Austin"
+},
+{
+"answer": "Lucia Bronzetti",
+"value": 1327,
+"source": "Lucia_Bronzetti"
+},
+{
+"answer": "Jean-Julien Rojer",
+"value": 716,
+"source": "Jean-Julien_Rojer"
+},
+{
+"answer": "Magnus Larsson",
+"value": 381,
+"source": "Magnus_Larsson"
+},
+{
+"answer": "Monica Puig",
+"value": 3180,
+"source": "Monica_Puig"
+},
+{
+"answer": "Nicole Vaidisova",
+"value": 1342,
+"source": "Nicole_Vaidišová"
+},
+{
+"answer": "Jeremy Bates",
+"value": 601,
+"source": "Jeremy_Bates_(tennis)"
+},
+{
+"answer": "Dudi Sela",
+"value": 788,
+"source": "Dudi_Sela"
+},
+{
+"answer": "Andres Gimeno",
+"value": 432,
+"source": "Andrés_Gimeno"
+},
+{
+"answer": "Lukas Rosol",
+"value": 808,
+"source": "Lukáš_Rosol"
+},
+{
+"answer": "Karim Alami",
+"value": 539,
+"source": "Karim_Alami"
+},
+{
+"answer": "Kent Carlsson",
+"value": 355,
+"source": "Kent_Carlsson"
+},
+{
+"answer": "Olivier Rochus",
+"value": 642,
+"source": "Olivier_Rochus"
+},
+{
+"answer": "Bruno Soares",
+"value": 671,
+"source": "Bruno_Soares"
+},
+{
+"answer": "Amanda Coetzer",
+"value": 2832,
+"source": "Amanda_Coetzer"
+},
+{
+"answer": "Moyuka Uchijima",
+"value": 2581,
+"source": "Moyuka_Uchijima"
+},
+{
+"answer": "Tatiana Golovin",
+"value": 1138,
+"source": "Tatiana_Golovin"
+},
+{
+"answer": "Alicia Molik",
+"value": 1066,
+"source": "Alicia_Molik"
+},
+{
+"answer": "Urszula Radwanska",
+"value": 1291,
+"source": "Urszula_Radwańska"
+},
+{
+"answer": "Mayar Sherif",
+"value": 2681,
+"source": "Mayar_Sherif"
+},
+{
+"answer": "Lori McNeil",
+"value": 914,
+"source": "Lori_McNeil"
+},
+{
+"answer": "Denis Kudla",
+"value": 710,
+"source": "Denis_Kudla"
+},
+{
+"answer": "Elena Vesnina",
+"value": 1278,
+"source": "Elena_Vesnina"
+},
+{
+"answer": "Hicham Arazi",
+"value": 457,
+"source": "Hicham_Arazi"
+},
+{
+"answer": "Jaqueline Cristian",
+"value": 1419,
+"source": "Jaqueline_Cristian"
+},
+{
+"answer": "Nadia Petrova",
+"value": 1244,
+"source": "Nadia_Petrova"
+},
+{
+"answer": "Nadia Podoroska",
+"value": 1111,
+"source": "Nadia_Podoroska"
+},
+{
+"answer": "Sjeng Schalken",
+"value": 535,
+"source": "Sjeng_Schalken"
+},
+{
+"answer": "Helena Sukova",
+"value": 1126,
+"source": "Helena_Suková"
+},
+{
+"answer": "Paul Haarhuis",
+"value": 500,
+"source": "Paul_Haarhuis"
+},
+{
+"answer": "Doris Hart",
+"value": 850,
+"source": "Doris_Hart"
+},
+{
+"answer": "Jakob Hlasek",
+"value": 476,
+"source": "Jakob_Hlasek"
+},
+{
+"answer": "Malek Jaziri",
+"value": 382,
+"source": "Malek_Jaziri"
+},
+{
+"answer": "Alice Marble",
+"value": 861,
+"source": "Alice_Marble"
+},
+{
+"answer": "Bernarda Pera",
+"value": 679,
+"source": "Bernarda_Pera"
+},
+{
+"answer": "Christina McHale",
+"value": 751,
+"source": "Christina_McHale"
+},
+{
+"answer": "Lukasz Kubot",
+"value": 566,
+"source": "Łukasz_Kubot"
+},
+{
+"answer": "Horia Tecau",
+"value": 551,
+"source": "Horia_Tecău"
+},
+{
+"answer": "Carla Suarez Navarro",
+"value": 1005,
+"source": "Carla_Suárez_Navarro"
+},
+{
+"answer": "Margaret Osborne duPont",
+"value": 816,
+"source": "Margaret_Osborne_duPont"
+},
+{
+"answer": "Jo Durie",
+"value": 860,
+"source": "Jo_Durie"
+},
+{
+"answer": "Casey Dellacqua",
+"value": 849,
+"source": "Casey_Dellacqua"
+},
+{
+"answer": "Barbora Strycova",
+"value": 1034,
+"source": "Barbora_Strýcová"
+},
+{
+"answer": "Renata Zarazua",
+"value": 2260,
+"source": "Renata_Zarazúa"
+},
+{
+"answer": "Martina Trevisan",
+"value": 977,
+"source": "Martina_Trevisan"
+},
+{
+"answer": "Steve Darcis",
+"value": 416,
+"source": "Steve_Darcis"
+},
+{
+"answer": "Wendy Turnbull",
+"value": 736,
+"source": "Wendy_Turnbull"
+},
+{
+"answer": "Luisa Stefani",
+"value": 2196,
+"source": "Luisa_Stefani"
+},
+{
+"answer": "Nancy Richey",
+"value": 668,
+"source": "Nancy_Richey"
+},
+{
+"answer": "Ekaterina Makarova",
+"value": 1028,
+"source": "Ekaterina_Makarova"
+},
+{
+"answer": "Irina-Camelia Begu",
+"value": 1100,
+"source": "Irina-Camelia_Begu"
+},
+{
+"answer": "Lesia Tsurenko",
+"value": 1151,
+"source": "Lesia_Tsurenko"
+},
+{
+"answer": "Jacco Eltingh",
+"value": 266,
+"source": "Jacco_Eltingh"
+},
+{
+"answer": "Carling Bassett-Seguso",
+"value": 1831,
+"source": "Carling_Bassett-Seguso"
+},
+{
+"answer": "Anna Chakvetadze",
+"value": 995,
+"source": "Anna_Chakvetadze"
+},
+{
+"answer": "Kiki Bertens",
+"value": 1197,
+"source": "Kiki_Bertens"
+},
+{
+"answer": "Virginia Ruzici",
+"value": 1076,
+"source": "Virginia_Ruzici"
+},
+{
+"answer": "Arantxa Rus",
+"value": 1201,
+"source": "Arantxa_Rus"
+},
+{
+"answer": "Gisela Dulko",
+"value": 820,
+"source": "Gisela_Dulko"
+},
+{
+"answer": "Darlene Hard",
+"value": 603,
+"source": "Darlene_Hard"
+},
+{
+"answer": "Betty Stove",
+"value": 1140,
+"source": "Betty_Stöve"
+},
+{
+"answer": "Anke Huber",
+"value": 1145,
+"source": "Anke_Huber"
+},
+{
+"answer": "Anna Karolina Schmiedlova",
+"value": 843,
+"source": "Anna_Karolína_Schmiedlová"
+},
+{
+"answer": "Cara Black",
+"value": 1494,
+"source": "Cara_Black"
+},
+{
+"answer": "Petra Martic",
+"value": 928,
+"source": "Petra_Martić"
+},
+{
+"answer": "Vania King",
+"value": 525,
+"source": "Vania_King"
+},
+{
+"answer": "Harel Levy",
+"value": 277,
+"source": "Harel_Levy"
+},
+{
+"answer": "Kathy Jordan",
+"value": 539,
+"source": "Kathy_Jordan"
+},
+{
+"answer": "Jil Teichmann",
+"value": 1173,
+"source": "Jil_Teichmann"
+},
+{
+"answer": "Yuan Yue",
+"value": 1267,
+"source": "Yuan_Yue"
+},
+{
+"answer": "Angela Mortimer",
+"value": 627,
+"source": "Angela_Mortimer"
+},
+{
+"answer": "Kerry Reid",
+"value": 553,
+"source": "Kerry_Melville"
+},
+{
+"answer": "Kathy Rinaldi",
+"value": 493,
+"source": "Kathy_Rinaldi"
+},
+{
+"answer": "Varvara Gracheva",
+"value": 828,
+"source": "Varvara_Gracheva"
+},
+{
+"answer": "Julia Goerges",
+"value": 1075,
+"source": "Julia_Görges"
+},
+{
+"answer": "Dorothea Lambert Chambers",
+"value": 536,
+"source": "Dorothea_Lambert_Chambers"
+},
+{
+"answer": "Kaia Kanepi",
+"value": 981,
+"source": "Kaia_Kanepi"
+},
+{
+"answer": "Magdalena Maleeva",
+"value": 904,
+"source": "Magdalena_Maleeva"
+},
+{
+"answer": "Francoise Durr",
+"value": 635,
+"source": "Françoise_Dürr"
+},
+{
+"answer": "Manuela Maleeva",
+"value": 872,
+"source": "Manuela_Maleeva"
+},
+{
+"answer": "Helen Jacobs",
+"value": 515,
+"source": "Helen_Jacobs"
+},
+{
+"answer": "Christine Truman",
+"value": 577,
+"source": "Christine_Truman"
+},
+{
+"answer": "Shahar Peer",
+"value": 1250,
+"source": "Shahar_Pe'er"
+},
+{
+"answer": "Anastasija Sevastova",
+"value": 925,
+"source": "Anastasija_Sevastova"
+},
+{
+"answer": "Mirjana Lucic-Baroni",
+"value": 776,
+"source": "Mirjana_Lučić-Baroni"
+},
+{
+"answer": "Paola Suarez",
+"value": 588,
+"source": "Paola_Suárez"
+},
+{
+"answer": "Patty Schnyder",
+"value": 1012,
+"source": "Patty_Schnyder"
+},
+{
+"answer": "Louise Brough",
+"value": 427,
+"source": "Louise_Brough"
+},
+{
+"answer": "Amy Frazier",
+"value": 344,
+"source": "Amy_Frazier"
+},
+{
+"answer": "Laura Pigossi",
+"value": 1243,
+"source": "Laura_Pigossi"
+},
+{
+"answer": "Cagla Buyukakcay",
+"value": 1080,
+"source": "Çağla_Büyükakçay"
+},
+{
+"answer": "Lesley Turner Bowrey",
+"value": 365,
+"source": "Lesley_Turner_Bowrey"
+},
+{
+"answer": "Yayuk Basuki",
+"value": 1067,
+"source": "Yayuk_Basuki"
+},
+{
+"answer": "Hazel Hotchkiss Wightman",
+"value": 309,
+"source": "Hazel_Hotchkiss_Wightman"
+},
+{
+"answer": "Tsvetana Pironkova",
+"value": 661,
+"source": "Tsvetana_Pironkova"
+},
+{
+"answer": "Zarina Diyas",
+"value": 629,
+"source": "Zarina_Diyas"
+},
+{
+"answer": "Olga Morozova",
+"value": 599,
+"source": "Olga_Morozova"
+},
+{
+"answer": "Chan Yung-jan",
+"value": 995,
+"source": "Latisha_Chan"
+},
+{
+"answer": "Anabel Medina Garrigues",
+"value": 465,
+"source": "Anabel_Medina_Garrigues"
+},
+{
+"answer": "Viktoriya Tomova",
+"value": 667,
+"source": "Viktoriya_Tomova"
+},
+{
+"answer": "Monica Niculescu",
+"value": 606,
+"source": "Monica_Niculescu"
+},
+{
+"answer": "Virginia Ruano Pascual",
+"value": 423,
+"source": "Virginia_Ruano_Pascual"
+},
+{
+"answer": "Ana Konjuh",
+"value": 580,
+"source": "Ana_Konjuh"
+},
+{
+"answer": "Yanina Wickmayer",
+"value": 665,
+"source": "Yanina_Wickmayer"
+},
+{
+"answer": "Julie Halard-Decugis",
+"value": 301,
+"source": "Julie_Halard-Decugis"
+},
+{
+"answer": "Sandrine Testud",
+"value": 273,
+"source": "Sandrine_Testud"
+},
+{
+"answer": "Michaella Krajicek",
+"value": 661,
+"source": "Michaëlla_Krajicek"
+},
+{
+"answer": "Lili de Alvarez",
+"value": 312,
+"source": "Lilí_Álvarez"
+},
+{
+"answer": "Larisa Neiland",
+"value": 464,
+"source": "Larisa_Neiland"
+},
+{
+"answer": "Shuko Aoyama",
+"value": 810,
+"source": "Shuko_Aoyama"
+},
+{
+"answer": "Jule Niemeier",
+"value": 659,
+"source": "Jule_Niemeier"
+},
+{
+"answer": "Elena Likhovtseva",
+"value": 451,
+"source": "Elena_Likhovtseva"
+},
+{
+"answer": "Zheng Jie",
+"value": 704,
+"source": "Zheng_Jie"
+},
+{
+"answer": "Kateryna Bondarenko",
+"value": 540,
+"source": "Kateryna_Volodko"
+},
+{
+"answer": "Barbara Schett",
+"value": 640,
+"source": "Barbara_Schett"
+},
+{
+"answer": "Kirsten Flipkens",
+"value": 530,
+"source": "Kirsten_Flipkens"
+},
+{
+"answer": "Timea Bacsinszky",
+"value": 608,
+"source": "Timea_Bacsinszky"
+},
+{
+"answer": "Katerina Maleeva",
+"value": 469,
+"source": "Katerina_Maleeva"
+},
+{
+"answer": "Tamarine Tanasugarn",
+"value": 692,
+"source": "Tamarine_Tanasugarn"
+},
+{
+"answer": "Alona Bondarenko",
+"value": 458,
+"source": "Alona_Bondarenko"
+},
+{
+"answer": "Liezel Huber",
+"value": 702,
+"source": "Liezel_Huber"
+},
+{
+"answer": "Claudia Kohde-Kilsch",
+"value": 482,
+"source": "Claudia_Kohde-Kilsch"
+},
+{
+"answer": "Nao Hibino",
+"value": 578,
+"source": "Nao_Hibino"
+},
+{
+"answer": "Ena Shibahara",
+"value": 563,
+"source": "Ena_Shibahara"
+},
+{
+"answer": "Dominique Monami",
+"value": 332,
+"source": "Dominique_Monami"
+},
+{
+"answer": "Rebecca Peterson",
+"value": 493,
+"source": "Rebecca_Peterson"
+},
+{
+"answer": "Zhu Lin",
+"value": 510,
+"source": "Zhu_Lin_(tennis)"
+},
+{
+"answer": "Brenda Schultz-McCarthy",
+"value": 294,
+"source": "Brenda_Schultz-McCarthy"
+},
+{
+"answer": "Sylvia Hanika",
+"value": 367,
+"source": "Sylvia_Hanika"
+},
+{
+"answer": "Sabine Appelmans",
+"value": 226,
+"source": "Sabine_Appelmans"
+},
+{
+"answer": "Aleksandra Wozniak",
+"value": 541,
+"source": "Aleksandra_Wozniak"
+},
+{
+"answer": "Tamira Paszek",
+"value": 351,
+"source": "Tamira_Paszek"
+},
+{
+"answer": "Helga Masthoff",
+"value": 182,
+"source": "Helga_Niessen_Masthoff"
+},
+{
+"answer": "Anna Smashnova",
+"value": 441,
+"source": "Anna_Smashnova"
+},
+{
+"answer": "Cilly Aussem",
+"value": 160,
+"source": "Cilly_Aussem"
+},
+{
+"answer": "Catarina Lindqvist",
+"value": 233,
+"source": "Catarina_Lindqvist"
+},
+{
+"answer": "Sofia Arvidsson",
+"value": 197,
+"source": "Sofia_Arvidsson"
+},
+{
+"answer": "Sybille Bammer",
+"value": 168,
+"source": "Sybille_Bammer"
+},
+{
+"answer": "Misaki Doi",
+"value": 273,
+"source": "Misaki_Doi"
+},
+{
+"answer": "Yan Zi",
+"value": 265,
+"source": "Yan_Zi_(album)"
+},
+{
+"answer": "Marina Stakusic",
+"value": 434,
+"source": "Marina_Stakusic"
+},
+{
+"answer": "Luksika Kumkhum",
+"value": 268,
+"source": "Luksika_Kumkhum"
+},
+{
+"answer": "Helen Kelesi",
+"value": 246,
+"source": "Helen_Kelesi"
+},
+{
+"answer": "Selima Sfar",
+"value": 136,
+"source": "Selima_Sfar"
+},
+{
+"answer": "Chanelle Scheepers",
+"value": 119,
+"source": "Chanelle_Scheepers"
+},
+{
+"answer": "Fabiola Zuluaga",
+"value": 200,
+"source": "Fabiola_Zuluaga"
+},
+{
+"answer": "Teliana Pereira",
+"value": 180,
+"source": "Teliana_Pereira"
+}
+]
+}

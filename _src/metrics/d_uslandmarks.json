@@ -1,0 +1,1361 @@
+{
+"question": "Name a famous building, monument or landmark in the United States",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Statue of Liberty",
+"value": 111551,
+"source": "Statue_of_Liberty"
+},
+{
+"answer": "Empire State Building",
+"value": 81974,
+"source": "Empire_State_Building"
+},
+{
+"answer": "Mount Rushmore",
+"value": 91079,
+"source": "Mount_Rushmore"
+},
+{
+"answer": "The White House",
+"value": 77880,
+"source": "White_House"
+},
+{
+"answer": "Golden Gate Bridge",
+"value": 52399,
+"source": "Golden_Gate_Bridge"
+},
+{
+"answer": "Grand Canyon",
+"value": 46179,
+"source": "Grand_Canyon"
+},
+{
+"answer": "Niagara Falls",
+"value": 53674,
+"source": "Niagara_Falls"
+},
+{
+"answer": "One World Trade Center",
+"value": 65286,
+"source": "One_World_Trade_Center"
+},
+{
+"answer": "The Pentagon",
+"value": 57416,
+"source": "The_Pentagon"
+},
+{
+"answer": "Denali",
+"value": 69541,
+"source": "Denali"
+},
+{
+"answer": "Hoover Dam",
+"value": 46100,
+"source": "Hoover_Dam"
+},
+{
+"answer": "Willis Tower",
+"value": 50121,
+"source": "Willis_Tower"
+},
+{
+"answer": "Disney World",
+"value": 50107,
+"source": "Walt_Disney_World"
+},
+{
+"answer": "Brooklyn Bridge",
+"value": 42441,
+"source": "Brooklyn_Bridge"
+},
+{
+"answer": "U.S. Capitol",
+"value": 36369,
+"source": "United_States_Capitol"
+},
+{
+"answer": "Central Park",
+"value": 39069,
+"source": "Central_Park"
+},
+{
+"answer": "Washington Monument",
+"value": 34459,
+"source": "Washington_Monument"
+},
+{
+"answer": "Disneyland",
+"value": 44373,
+"source": "Disneyland"
+},
+{
+"answer": "Arlington National Cemetery",
+"value": 45659,
+"source": "Arlington_National_Cemetery"
+},
+{
+"answer": "Times Square",
+"value": 29179,
+"source": "Times_Square"
+},
+{
+"answer": "Yosemite",
+"value": 35542,
+"source": "Yosemite_National_Park"
+},
+{
+"answer": "Chrysler Building",
+"value": 31602,
+"source": "Chrysler_Building"
+},
+{
+"answer": "Alcatraz",
+"value": 32462,
+"source": "Alcatraz_Island"
+},
+{
+"answer": "Gateway Arch",
+"value": 26509,
+"source": "Gateway_Arch"
+},
+{
+"answer": "Rock and Roll Hall of Fame",
+"value": 58021,
+"source": "Rock_and_Roll_Hall_of_Fame"
+},
+{
+"answer": "Biltmore",
+"value": 42488,
+"source": "Biltmore_Estate"
+},
+{
+"answer": "Madison Square Garden",
+"value": 45070,
+"source": "Madison_Square_Garden"
+},
+{
+"answer": "Graceland",
+"value": 35319,
+"source": "Graceland"
+},
+{
+"answer": "Fallingwater",
+"value": 34942,
+"source": "Fallingwater"
+},
+{
+"answer": "Hollywood Walk of Fame",
+"value": 50146,
+"source": "Hollywood_Walk_of_Fame"
+},
+{
+"answer": "Flatiron Building",
+"value": 31810,
+"source": "Flatiron_Building"
+},
+{
+"answer": "Space Needle",
+"value": 21716,
+"source": "Space_Needle"
+},
+{
+"answer": "The Met",
+"value": 29269,
+"source": "Metropolitan_Museum_of_Art"
+},
+{
+"answer": "Smithsonian",
+"value": 25880,
+"source": "Smithsonian_Institution"
+},
+{
+"answer": "Hollywood Sign",
+"value": 20040,
+"source": "Hollywood_Sign"
+},
+{
+"answer": "Wrigley Field",
+"value": 31437,
+"source": "Wrigley_Field"
+},
+{
+"answer": "Library of Congress",
+"value": 25402,
+"source": "Library_of_Congress"
+},
+{
+"answer": "Las Vegas Strip",
+"value": 23307,
+"source": "Las_Vegas_Strip"
+},
+{
+"answer": "Yankee Stadium",
+"value": 29045,
+"source": "Yankee_Stadium"
+},
+{
+"answer": "Mount St. Helens",
+"value": 99298,
+"source": "Mount_St._Helens"
+},
+{
+"answer": "Pearl Harbor",
+"value": 23562,
+"source": "Pearl_Harbor"
+},
+{
+"answer": "Liberty Bell",
+"value": 20456,
+"source": "Liberty_Bell"
+},
+{
+"answer": "Fenway Park",
+"value": 27584,
+"source": "Fenway_Park"
+},
+{
+"answer": "Hearst Castle",
+"value": 24442,
+"source": "Hearst_Castle"
+},
+{
+"answer": "Mount Vernon",
+"value": 24001,
+"source": "Mount_Vernon"
+},
+{
+"answer": "TCL Chinese Theatre",
+"value": 33799,
+"source": "Grauman's_Chinese_Theatre"
+},
+{
+"answer": "Route 66",
+"value": 68478,
+"source": "U.S._Route_66"
+},
+{
+"answer": "Jamestown",
+"value": 43017,
+"source": "Jamestown"
+},
+{
+"answer": "Mount Rainier",
+"value": 52792,
+"source": "Mount_Rainier"
+},
+{
+"answer": "Grand Central Terminal",
+"value": 21916,
+"source": "Grand_Central_Terminal"
+},
+{
+"answer": "Field of Dreams",
+"value": 51510,
+"source": "Field_of_Dreams"
+},
+{
+"answer": "Rockefeller Center",
+"value": 21118,
+"source": "Rockefeller_Center"
+},
+{
+"answer": "Cloud Gate",
+"value": 24970,
+"source": "Cloud_Gate"
+},
+{
+"answer": "Lincoln Memorial",
+"value": 15649,
+"source": "Lincoln_Memorial"
+},
+{
+"answer": "Lake Tahoe",
+"value": 45029,
+"source": "Lake_Tahoe"
+},
+{
+"answer": "Death Valley",
+"value": 44438,
+"source": "Death_Valley"
+},
+{
+"answer": "Devils Tower",
+"value": 29612,
+"source": "Devils_Tower"
+},
+{
+"answer": "Rose Bowl",
+"value": 20712,
+"source": "Rose_Bowl_(stadium)"
+},
+{
+"answer": "Coney Island",
+"value": 25599,
+"source": "Coney_Island"
+},
+{
+"answer": "Ellis Island",
+"value": 24286,
+"source": "Ellis_Island"
+},
+{
+"answer": "Monticello",
+"value": 17335,
+"source": "Monticello"
+},
+{
+"answer": "Mall of America",
+"value": 19755,
+"source": "Mall_of_America"
+},
+{
+"answer": "Guggenheim",
+"value": 17838,
+"source": "Solomon_R._Guggenheim_Museum"
+},
+{
+"answer": "Crazy Horse Memorial",
+"value": 25731,
+"source": "Crazy_Horse_Memorial"
+},
+{
+"answer": "Wall Street",
+"value": 24006,
+"source": "Wall_Street"
+},
+{
+"answer": "The Alamo",
+"value": 12128,
+"source": "Alamo_Mission"
+},
+{
+"answer": "Superdome",
+"value": 18090,
+"source": "Caesars_Superdome"
+},
+{
+"answer": "MoMA",
+"value": 16064,
+"source": "Museum_of_Modern_Art"
+},
+{
+"answer": "Crater Lake",
+"value": 25127,
+"source": "Crater_Lake"
+},
+{
+"answer": "Kennedy Center",
+"value": 38178,
+"source": "Kennedy_Center"
+},
+{
+"answer": "Vietnam Veterans Memorial",
+"value": 12258,
+"source": "Vietnam_Veterans_Memorial"
+},
+{
+"answer": "Southernmost Point",
+"value": 27141,
+"source": "Key_West"
+},
+{
+"answer": "Epcot",
+"value": 26587,
+"source": "Epcot"
+},
+{
+"answer": "Kennedy Space Center",
+"value": 16701,
+"source": "Kennedy_Space_Center"
+},
+{
+"answer": "9/11 Memorial",
+"value": 19518,
+"source": "National_September_11_Memorial_&_Museum"
+},
+{
+"answer": "Independence Hall",
+"value": 10279,
+"source": "Independence_Hall"
+},
+{
+"answer": "Old Faithful",
+"value": 10643,
+"source": "Old_Faithful"
+},
+{
+"answer": "Great Salt Lake",
+"value": 22367,
+"source": "Great_Salt_Lake"
+},
+{
+"answer": "Area 51",
+"value": 109861,
+"source": "Area_51"
+},
+{
+"answer": "West Point",
+"value": 43213,
+"source": "United_States_Military_Academy"
+},
+{
+"answer": "Indianapolis Motor Speedway",
+"value": 15427,
+"source": "Indianapolis_Motor_Speedway"
+},
+{
+"answer": "Plymouth Rock",
+"value": 18351,
+"source": "Plymouth_Rock"
+},
+{
+"answer": "Monument Valley",
+"value": 20373,
+"source": "Monument_Valley"
+},
+{
+"answer": "General Sherman Tree",
+"value": 22843,
+"source": "General_Sherman_Tree"
+},
+{
+"answer": "Queen Mary",
+"value": 47761,
+"source": "RMS_Queen_Mary"
+},
+{
+"answer": "Lambeau Field",
+"value": 12452,
+"source": "Lambeau_Field"
+},
+{
+"answer": "Radio City Music Hall",
+"value": 11489,
+"source": "Radio_City_Music_Hall"
+},
+{
+"answer": "Venice Beach",
+"value": 15770,
+"source": "Venice,_Los_Angeles"
+},
+{
+"answer": "Ford's Theatre",
+"value": 10083,
+"source": "Ford's_Theatre"
+},
+{
+"answer": "Stone Mountain",
+"value": 20958,
+"source": "Stone_Mountain"
+},
+{
+"answer": "Soldier Field",
+"value": 28723,
+"source": "Soldier_Field"
+},
+{
+"answer": "Everglades",
+"value": 20552,
+"source": "Everglades"
+},
+{
+"answer": "AT&T Stadium",
+"value": 27166,
+"source": "AT&T_Stadium"
+},
+{
+"answer": "Zion",
+"value": 18065,
+"source": "Zion"
+},
+{
+"answer": "Mammoth Cave",
+"value": 20969,
+"source": "Mammoth_Cave_National_Park"
+},
+{
+"answer": "Badlands",
+"value": 16797,
+"source": "Badlands"
+},
+{
+"answer": "Grand Ole Opry",
+"value": 24352,
+"source": "Grand_Ole_Opry"
+},
+{
+"answer": "Lombard Street",
+"value": 11985,
+"source": "Lombard_Street_(San_Francisco)"
+},
+{
+"answer": "Big Sur",
+"value": 31640,
+"source": "Big_Sur"
+},
+{
+"answer": "Fort Sumter",
+"value": 15011,
+"source": "Fort_Sumter"
+},
+{
+"answer": "Bellagio",
+"value": 11262,
+"source": "Bellagio_(resort)"
+},
+{
+"answer": "Mount Whitney",
+"value": 31439,
+"source": "Mount_Whitney"
+},
+{
+"answer": "Four Corners",
+"value": 15073,
+"source": "Four_Corners"
+},
+{
+"answer": "Great Smoky Mountains",
+"value": 19527,
+"source": "Great_Smoky_Mountains"
+},
+{
+"answer": "Mackinac Bridge",
+"value": 12950,
+"source": "Mackinac_Bridge"
+},
+{
+"answer": "The High Line",
+"value": 12054,
+"source": "High_Line"
+},
+{
+"answer": "Griffith Observatory",
+"value": 10593,
+"source": "Griffith_Observatory"
+},
+{
+"answer": "Kilauea",
+"value": 18179,
+"source": "Kīlauea"
+},
+{
+"answer": "Dodger Stadium",
+"value": 25137,
+"source": "Dodger_Stadium"
+},
+{
+"answer": "Verrazzano-Narrows Bridge",
+"value": 19062,
+"source": "Verrazzano–Narrows_Bridge"
+},
+{
+"answer": "Chesapeake Bay Bridge",
+"value": 18182,
+"source": "Chesapeake_Bay_Bridge"
+},
+{
+"answer": "Transamerica Pyramid",
+"value": 9695,
+"source": "Transamerica_Pyramid"
+},
+{
+"answer": "Staples Center",
+"value": 24878,
+"source": "Crypto.com_Arena"
+},
+{
+"answer": "Mar-a-Lago",
+"value": 61146,
+"source": "Mar-a-Lago"
+},
+{
+"answer": "Supreme Court",
+"value": 6201,
+"source": "Supreme_court"
+},
+{
+"answer": "Mesa Verde",
+"value": 11267,
+"source": "Mesa_Verde_National_Park"
+},
+{
+"answer": "French Quarter",
+"value": 7623,
+"source": "French_Quarter"
+},
+{
+"answer": "Winchester Mystery House",
+"value": 23127,
+"source": "Winchester_Mystery_House"
+},
+{
+"answer": "George Washington Bridge",
+"value": 16337,
+"source": "George_Washington_Bridge"
+},
+{
+"answer": "The Sphere",
+"value": 7187,
+"source": "The_Sphere"
+},
+{
+"answer": "World War II Memorial",
+"value": 4928,
+"source": "World_War_II_Memorial"
+},
+{
+"answer": "Gettysburg",
+"value": 9329,
+"source": "Gettysburg,_Pennsylvania"
+},
+{
+"answer": "Bryce Canyon",
+"value": 10456,
+"source": "Bryce_Canyon_National_Park"
+},
+{
+"answer": "Redwoods",
+"value": 10706,
+"source": "Redwood_National_and_State_Parks"
+},
+{
+"answer": "Mackinac Island",
+"value": 26103,
+"source": "Mackinac_Island"
+},
+{
+"answer": "Naval Academy",
+"value": 18289,
+"source": "United_States_Naval_Academy"
+},
+{
+"answer": "Mount Shasta",
+"value": 19753,
+"source": "Mount_Shasta"
+},
+{
+"answer": "Jefferson Memorial",
+"value": 4302,
+"source": "Jefferson_Memorial"
+},
+{
+"answer": "Painted Ladies",
+"value": 6643,
+"source": "Painted_ladies"
+},
+{
+"answer": "SeaWorld",
+"value": 11856,
+"source": "SeaWorld"
+},
+{
+"answer": "Astrodome",
+"value": 16177,
+"source": "Astrodome"
+},
+{
+"answer": "Carnegie Hall",
+"value": 14150,
+"source": "Carnegie_Hall"
+},
+{
+"answer": "Lake Powell",
+"value": 19578,
+"source": "Lake_Powell"
+},
+{
+"answer": "Watergate",
+"value": 12534,
+"source": "Watergate_complex"
+},
+{
+"answer": "Carlsbad Caverns",
+"value": 7920,
+"source": "Carlsbad_Caverns_National_Park"
+},
+{
+"answer": "Pike Place Market",
+"value": 6095,
+"source": "Pike_Place_Market"
+},
+{
+"answer": "USS Constitution",
+"value": 38871,
+"source": "USS_Constitution"
+},
+{
+"answer": "Pikes Peak",
+"value": 19733,
+"source": "Pikes_Peak"
+},
+{
+"answer": "Meteor Crater",
+"value": 18465,
+"source": "Meteor_Crater"
+},
+{
+"answer": "Dollywood",
+"value": 24808,
+"source": "Dollywood"
+},
+{
+"answer": "St. Patrick's Cathedral",
+"value": 14158,
+"source": "St._Patrick's_Cathedral_(New_York_City)"
+},
+{
+"answer": "The Forum",
+"value": 17068,
+"source": "Kia_Forum"
+},
+{
+"answer": "Martin Luther King Jr. Memorial",
+"value": 3325,
+"source": "Martin_Luther_King_Jr._Memorial"
+},
+{
+"answer": "Coit Tower",
+"value": 5654,
+"source": "Coit_Tower"
+},
+{
+"answer": "Washington National Cathedral",
+"value": 13749,
+"source": "Washington_National_Cathedral"
+},
+{
+"answer": "National Mall",
+"value": 11443,
+"source": "National_Mall"
+},
+{
+"answer": "Lake Mead",
+"value": 17415,
+"source": "Lake_Mead"
+},
+{
+"answer": "Antelope Canyon",
+"value": 7152,
+"source": "Antelope_Canyon"
+},
+{
+"answer": "Faneuil Hall",
+"value": 6276,
+"source": "Faneuil_Hall"
+},
+{
+"answer": "Churchill Downs",
+"value": 4390,
+"source": "Churchill_Downs"
+},
+{
+"answer": "Colonial Williamsburg",
+"value": 6243,
+"source": "Colonial_Williamsburg"
+},
+{
+"answer": "Tombstone",
+"value": 16837,
+"source": "Tombstone,_Arizona"
+},
+{
+"answer": "Cape Cod",
+"value": 27851,
+"source": "Cape_Cod"
+},
+{
+"answer": "Rodeo Drive",
+"value": 5070,
+"source": "Rodeo_Drive"
+},
+{
+"answer": "Waikiki",
+"value": 8920,
+"source": "Waikīkī"
+},
+{
+"answer": "Fort McHenry",
+"value": 5999,
+"source": "Fort_McHenry"
+},
+{
+"answer": "Acadia",
+"value": 26571,
+"source": "Acadia"
+},
+{
+"answer": "Trinity Church",
+"value": 11537,
+"source": "Trinity_Church_(Manhattan)"
+},
+{
+"answer": "Baseball Hall of Fame",
+"value": 19600,
+"source": "National_Baseball_Hall_of_Fame_and_Museum"
+},
+{
+"answer": "Navy Pier",
+"value": 4032,
+"source": "Navy_Pier"
+},
+{
+"answer": "Wall Drug",
+"value": 6943,
+"source": "Wall_Drug"
+},
+{
+"answer": "Mount Hood",
+"value": 16968,
+"source": "Mount_Hood"
+},
+{
+"answer": "Santa Monica Pier",
+"value": 4453,
+"source": "Santa_Monica_Pier"
+},
+{
+"answer": "Lincoln Center",
+"value": 9499,
+"source": "Lincoln_Center"
+},
+{
+"answer": "Hollywood Bowl",
+"value": 12441,
+"source": "Hollywood_Bowl"
+},
+{
+"answer": "Old North Church",
+"value": 4856,
+"source": "Old_North_Church"
+},
+{
+"answer": "Blue Ridge Parkway",
+"value": 8012,
+"source": "Blue_Ridge_Parkway"
+},
+{
+"answer": "Bunker Hill",
+"value": 4786,
+"source": "Bunker_Hill_Monument"
+},
+{
+"answer": "Dealey Plaza",
+"value": 9992,
+"source": "Dealey_Plaza"
+},
+{
+"answer": "Mormon Temple",
+"value": 10485,
+"source": "Salt_Lake_Temple"
+},
+{
+"answer": "Apollo Theater",
+"value": 8916,
+"source": "Apollo_Theater"
+},
+{
+"answer": "Pro Football Hall of Fame",
+"value": 17711,
+"source": "Pro_Football_Hall_of_Fame"
+},
+{
+"answer": "Cadillac Ranch",
+"value": 6235,
+"source": "Cadillac_Ranch"
+},
+{
+"answer": "Glacier National Park",
+"value": 14787,
+"source": "Glacier_National_Park_(U.S.)"
+},
+{
+"answer": "Holland Tunnel",
+"value": 7514,
+"source": "Holland_Tunnel"
+},
+{
+"answer": "Diamond Head",
+"value": 6897,
+"source": "Diamond_Head,_Hawaii"
+},
+{
+"answer": "Red Rocks",
+"value": 12796,
+"source": "Red_Rocks_Amphitheatre"
+},
+{
+"answer": "Basketball Hall of Fame",
+"value": 17173,
+"source": "Naismith_Basketball_Hall_of_Fame"
+},
+{
+"answer": "Ryman Auditorium",
+"value": 7890,
+"source": "Ryman_Auditorium"
+},
+{
+"answer": "Fisherman's Wharf",
+"value": 2807,
+"source": "Fisherman's_Wharf,_San_Francisco"
+},
+{
+"answer": "Newport Mansions",
+"value": 20360,
+"source": "Newport,_Rhode_Island"
+},
+{
+"answer": "Lincoln Tunnel",
+"value": 6917,
+"source": "Lincoln_Tunnel"
+},
+{
+"answer": "John Hancock Center",
+"value": 12517,
+"source": "John_Hancock_Center"
+},
+{
+"answer": "Bonneville Salt Flats",
+"value": 10573,
+"source": "Bonneville_Salt_Flats"
+},
+{
+"answer": "Mount Washington",
+"value": 19276,
+"source": "Mount_Washington"
+},
+{
+"answer": "Universal Studios",
+"value": 5077,
+"source": "Universal_Studios"
+},
+{
+"answer": "Iolani Palace",
+"value": 5442,
+"source": "ʻIolani_Palace"
+},
+{
+"answer": "Horseshoe Bend",
+"value": 3717,
+"source": "Horseshoe_Bend_(Arizona)"
+},
+{
+"answer": "Sunshine Skyway Bridge",
+"value": 15853,
+"source": "Sunshine_Skyway_Bridge"
+},
+{
+"answer": "Crystal Cathedral",
+"value": 6976,
+"source": "Christ_Cathedral_(Garden_Grove,_California)"
+},
+{
+"answer": "Delicate Arch",
+"value": 3556,
+"source": "Delicate_Arch"
+},
+{
+"answer": "San Diego Zoo",
+"value": 7510,
+"source": "San_Diego_Zoo"
+},
+{
+"answer": "Golden Gate Park",
+"value": 7223,
+"source": "Golden_Gate_Park"
+},
+{
+"answer": "South Beach",
+"value": 4484,
+"source": "South_Beach"
+},
+{
+"answer": "The Breakers",
+"value": 15511,
+"source": "The_Breakers"
+},
+{
+"answer": "Daytona International Speedway",
+"value": 13439,
+"source": "Daytona_International_Speedway"
+},
+{
+"answer": "White Sands",
+"value": 8521,
+"source": "White_Sands_National_Park"
+},
+{
+"answer": "Taos Pueblo",
+"value": 8312,
+"source": "Taos_Pueblo"
+},
+{
+"answer": "Art Institute of Chicago",
+"value": 10321,
+"source": "Art_Institute_of_Chicago"
+},
+{
+"answer": "Glen Canyon Dam",
+"value": 7599,
+"source": "Glen_Canyon_Dam"
+},
+{
+"answer": "Union Station",
+"value": 5923,
+"source": "Washington_Union_Station"
+},
+{
+"answer": "Getty Center",
+"value": 6928,
+"source": "Getty_Center"
+},
+{
+"answer": "Hotel del Coronado",
+"value": 6812,
+"source": "Hotel_del_Coronado"
+},
+{
+"answer": "Corn Palace",
+"value": 3119,
+"source": "Corn_Palace"
+},
+{
+"answer": "Petrified Forest",
+"value": 7123,
+"source": "Petrified_Forest_National_Park"
+},
+{
+"answer": "Cape Hatteras Lighthouse",
+"value": 2933,
+"source": "Cape_Hatteras_Lighthouse"
+},
+{
+"answer": "Renaissance Center",
+"value": 9369,
+"source": "Renaissance_Center"
+},
+{
+"answer": "Valley Forge",
+"value": 12480,
+"source": "Valley_Forge"
+},
+{
+"answer": "Oklahoma City National Memorial",
+"value": 4642,
+"source": "Oklahoma_City_National_Memorial"
+},
+{
+"answer": "USS Alabama",
+"value": 10126,
+"source": "USS_Alabama_(BB-60)"
+},
+{
+"answer": "Texas State Capitol",
+"value": 5292,
+"source": "Texas_State_Capitol"
+},
+{
+"answer": "Field Museum",
+"value": 8158,
+"source": "Field_Museum_of_Natural_History"
+},
+{
+"answer": "Multnomah Falls",
+"value": 7230,
+"source": "Multnomah_Falls"
+},
+{
+"answer": "Luray Caverns",
+"value": 3325,
+"source": "Luray_Caverns"
+},
+{
+"answer": "Georgia Aquarium",
+"value": 9479,
+"source": "Georgia_Aquarium"
+},
+{
+"answer": "Beale Street",
+"value": 4108,
+"source": "Beale_Street"
+},
+{
+"answer": "Wright Brothers Memorial",
+"value": 1653,
+"source": "Wright_Brothers_National_Memorial"
+},
+{
+"answer": "Parthenon in Nashville",
+"value": 8916,
+"source": "Parthenon_(Nashville)"
+},
+{
+"answer": "Balboa Park",
+"value": 4794,
+"source": "Balboa_Park_(San_Diego)"
+},
+{
+"answer": "Grand Teton",
+"value": 6491,
+"source": "Grand_Teton"
+},
+{
+"answer": "Seven Mile Bridge",
+"value": 9834,
+"source": "Seven_Mile_Bridge"
+},
+{
+"answer": "Natural Bridge",
+"value": 2425,
+"source": "Natural_Bridge_(Virginia)"
+},
+{
+"answer": "San Antonio River Walk",
+"value": 3210,
+"source": "San_Antonio_River_Walk"
+},
+{
+"answer": "Hershey Park",
+"value": 9103,
+"source": "Hersheypark"
+},
+{
+"answer": "Henry Ford Museum",
+"value": 6535,
+"source": "The_Henry_Ford"
+},
+{
+"answer": "Sleeping Bear Dunes",
+"value": 6326,
+"source": "Sleeping_Bear_Dunes_National_Lakeshore"
+},
+{
+"answer": "Old Man of the Mountain",
+"value": 9581,
+"source": "Old_Man_of_the_Mountain"
+},
+{
+"answer": "Garden of the Gods",
+"value": 5042,
+"source": "Garden_of_the_Gods"
+},
+{
+"answer": "Sun Studio",
+"value": 2426,
+"source": "Sun_Studio"
+},
+{
+"answer": "Mission San Juan Capistrano",
+"value": 3384,
+"source": "Mission_San_Juan_Capistrano_(California)"
+},
+{
+"answer": "Eastern State Penitentiary",
+"value": 8226,
+"source": "Eastern_State_Penitentiary"
+},
+{
+"answer": "Little Bighorn",
+"value": 4635,
+"source": "Little_Bighorn_Battlefield_National_Monument"
+},
+{
+"answer": "Royal Gorge Bridge",
+"value": 4214,
+"source": "Royal_Gorge_Bridge"
+},
+{
+"answer": "Harvard Yard",
+"value": 2222,
+"source": "Harvard_Yard"
+},
+{
+"answer": "Tribune Tower",
+"value": 4348,
+"source": "Tribune_Tower"
+},
+{
+"answer": "Mendenhall Glacier",
+"value": 4180,
+"source": "Mendenhall_Glacier"
+},
+{
+"answer": "Busch Gardens",
+"value": 6192,
+"source": "Busch_Gardens"
+},
+{
+"answer": "Air Force Academy Chapel",
+"value": 1051,
+"source": "United_States_Air_Force_Academy_Cadet_Chapel"
+},
+{
+"answer": "Philadelphia Museum of Art",
+"value": 6327,
+"source": "Philadelphia_Museum_of_Art"
+},
+{
+"answer": "Castillo de San Marcos",
+"value": 5887,
+"source": "Castillo_de_San_Marcos"
+},
+{
+"answer": "National Civil Rights Museum",
+"value": 4775,
+"source": "National_Civil_Rights_Museum"
+},
+{
+"answer": "Lookout Mountain",
+"value": 4566,
+"source": "Lookout_Mountain"
+},
+{
+"answer": "Glacier Bay",
+"value": 3620,
+"source": "Glacier_Bay_National_Park_and_Preserve"
+},
+{
+"answer": "Buckingham Fountain",
+"value": 3673,
+"source": "Buckingham_Fountain"
+},
+{
+"answer": "Shedd Aquarium",
+"value": 3753,
+"source": "Shedd_Aquarium"
+},
+{
+"answer": "Art Deco District",
+"value": null,
+"source": null
+},
+{
+"answer": "Longwood Gardens",
+"value": 5123,
+"source": "Longwood_Gardens"
+},
+{
+"answer": "Motown Museum",
+"value": 3661,
+"source": "Hitsville_U.S.A."
+},
+{
+"answer": "Wrigley Building",
+"value": 3038,
+"source": "Wrigley_Building"
+},
+{
+"answer": "Chicago Theatre",
+"value": 2504,
+"source": "Chicago_Theatre"
+},
+{
+"answer": "Vizcaya",
+"value": 4527,
+"source": "Vizcaya_Museum_and_Gardens"
+},
+{
+"answer": "Walden Pond",
+"value": 5906,
+"source": "Walden_Pond"
+},
+{
+"answer": "Freedom Trail",
+"value": 5175,
+"source": "Freedom_Trail"
+},
+{
+"answer": "Vulcan statue",
+"value": 2874,
+"source": "Vulcan_statue"
+},
+{
+"answer": "World of Coca-Cola",
+"value": 2972,
+"source": "World_of_Coca-Cola"
+},
+{
+"answer": "Fox Theatre",
+"value": 2648,
+"source": "Fox_Theatre_(Atlanta)"
+},
+{
+"answer": "Boston Common",
+"value": 4313,
+"source": "Boston_Common"
+},
+{
+"answer": "Centennial Olympic Park",
+"value": 2359,
+"source": "Centennial_Olympic_Park"
+},
+{
+"answer": "Louisville Slugger Museum",
+"value": 1399,
+"source": "Louisville_Slugger_Museum_&_Factory"
+},
+{
+"answer": "Lucy the Elephant",
+"value": 3442,
+"source": "Lucy_the_Elephant"
+},
+{
+"answer": "Boardwalk",
+"value": 3364,
+"source": "Boardwalk"
+},
+{
+"answer": "Rainbow Row",
+"value": 1422,
+"source": "Rainbow_Row"
+},
+{
+"answer": "Ben & Jerry's Factory",
+"value": null,
+"source": null
+},
+{
+"answer": "Forsyth Park",
+"value": 740,
+"source": "Forsyth_Park"
+},
+{
+"answer": "Myrtle Beach Boardwalk",
+"value": 742,
+"source": "Myrtle_Beach_Boardwalk"
+},
+{
+"answer": "Portland Head Light",
+"value": 2845,
+"source": "Portland_Head_Light"
+},
+{
+"answer": "Reading Terminal Market",
+"value": 1671,
+"source": "Reading_Terminal_Market"
+},
+{
+"answer": "Mystic Seaport",
+"value": 1649,
+"source": "Mystic_Seaport"
+},
+{
+"answer": "Paul Revere House",
+"value": 1742,
+"source": "Paul_Revere_House"
+},
+{
+"answer": "Lexington Green",
+"value": 1400,
+"source": "Lexington_Battle_Green"
+},
+{
+"answer": "Salem Witch Museum",
+"value": 492,
+"source": "Salem_Witch_Museum"
+}
+]
+}

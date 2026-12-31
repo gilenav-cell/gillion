@@ -1,0 +1,2866 @@
+{
+"question": "Name a solo pop star (not a rapper, a band or a country act)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Michael Jackson",
+"value": 1128620,
+"source": "Michael_Jackson"
+},
+{
+"answer": "Ariana Grande",
+"value": 455550,
+"source": "Ariana_Grande"
+},
+{
+"answer": "Taylor Swift",
+"value": 387839,
+"source": "Taylor_Swift"
+},
+{
+"answer": "Madonna",
+"value": 437178,
+"source": "Madonna"
+},
+{
+"answer": "Dua Lipa",
+"value": 388052,
+"source": "Dua_Lipa"
+},
+{
+"answer": "Miley Cyrus",
+"value": 425104,
+"source": "Miley_Cyrus"
+},
+{
+"answer": "Rihanna",
+"value": 291712,
+"source": "Rihanna"
+},
+{
+"answer": "Olivia Rodrigo",
+"value": 346047,
+"source": "Olivia_Rodrigo"
+},
+{
+"answer": "Harry Styles",
+"value": 267774,
+"source": "Harry_Styles"
+},
+{
+"answer": "Britney Spears",
+"value": 238610,
+"source": "Britney_Spears"
+},
+{
+"answer": "Elvis Presley",
+"value": 459860,
+"source": "Elvis_Presley"
+},
+{
+"answer": "Prince",
+"value": 309360,
+"source": "Prince_(musician)"
+},
+{
+"answer": "Katy Perry",
+"value": 246338,
+"source": "Katy_Perry"
+},
+{
+"answer": "Bruno Mars",
+"value": 251494,
+"source": "Bruno_Mars"
+},
+{
+"answer": "Shakira",
+"value": 323298,
+"source": "Shakira"
+},
+{
+"answer": "Lady Gaga",
+"value": 231054,
+"source": "Lady_Gaga"
+},
+{
+"answer": "Beyoncé",
+"value": 217025,
+"source": "Beyoncé"
+},
+{
+"answer": "Jennifer Lopez",
+"value": 292666,
+"source": "Jennifer_Lopez"
+},
+{
+"answer": "Whitney Houston",
+"value": 243711,
+"source": "Whitney_Houston"
+},
+{
+"answer": "Sabrina Carpenter",
+"value": 223473,
+"source": "Sabrina_Carpenter"
+},
+{
+"answer": "Cher",
+"value": 265577,
+"source": "Cher"
+},
+{
+"answer": "Justin Bieber",
+"value": 174790,
+"source": "Justin_Bieber"
+},
+{
+"answer": "Billie Eilish",
+"value": 196820,
+"source": "Billie_Eilish"
+},
+{
+"answer": "Selena Gomez",
+"value": 201701,
+"source": "Selena_Gomez"
+},
+{
+"answer": "Janet Jackson",
+"value": 225322,
+"source": "Janet_Jackson"
+},
+{
+"answer": "Elton John",
+"value": 217587,
+"source": "Elton_John"
+},
+{
+"answer": "Mariah Carey",
+"value": 186861,
+"source": "Mariah_Carey"
+},
+{
+"answer": "The Weeknd",
+"value": 186791,
+"source": "The_Weeknd"
+},
+{
+"answer": "Justin Timberlake",
+"value": 154999,
+"source": "Justin_Timberlake"
+},
+{
+"answer": "Phil Collins",
+"value": 341798,
+"source": "Phil_Collins"
+},
+{
+"answer": "Ed Sheeran",
+"value": 145959,
+"source": "Ed_Sheeran"
+},
+{
+"answer": "Paul McCartney",
+"value": 333746,
+"source": "Paul_McCartney"
+},
+{
+"answer": "Adele",
+"value": 139051,
+"source": "Adele"
+},
+{
+"answer": "David Bowie",
+"value": 283898,
+"source": "David_Bowie"
+},
+{
+"answer": "Stevie Wonder",
+"value": 207505,
+"source": "Stevie_Wonder"
+},
+{
+"answer": "Celine Dion",
+"value": 171346,
+"source": "Celine_Dion"
+},
+{
+"answer": "John Lennon",
+"value": 272608,
+"source": "John_Lennon"
+},
+{
+"answer": "George Michael",
+"value": 242064,
+"source": "George_Michael"
+},
+{
+"answer": "Nick Jonas",
+"value": 173906,
+"source": "Nick_Jonas"
+},
+{
+"answer": "Avril Lavigne",
+"value": 157366,
+"source": "Avril_Lavigne"
+},
+{
+"answer": "Gracie Abrams",
+"value": 215606,
+"source": "Gracie_Abrams"
+},
+{
+"answer": "Charli XCX",
+"value": 202298,
+"source": "Charli_XCX"
+},
+{
+"answer": "Diana Ross",
+"value": 239501,
+"source": "Diana_Ross"
+},
+{
+"answer": "Billy Joel",
+"value": 187071,
+"source": "Billy_Joel"
+},
+{
+"answer": "Frank Sinatra",
+"value": 238816,
+"source": "Frank_Sinatra"
+},
+{
+"answer": "Gwen Stefani",
+"value": 147488,
+"source": "Gwen_Stefani"
+},
+{
+"answer": "Lana Del Rey",
+"value": 178827,
+"source": "Lana_Del_Rey"
+},
+{
+"answer": "Chris Brown",
+"value": 153021,
+"source": "Chris_Brown"
+},
+{
+"answer": "Demi Lovato",
+"value": 124212,
+"source": "Demi_Lovato"
+},
+{
+"answer": "Stevie Nicks",
+"value": 260396,
+"source": "Stevie_Nicks"
+},
+{
+"answer": "Halsey",
+"value": 130075,
+"source": "Halsey_(singer)"
+},
+{
+"answer": "Christina Aguilera",
+"value": 110355,
+"source": "Christina_Aguilera"
+},
+{
+"answer": "Amy Winehouse",
+"value": 192417,
+"source": "Amy_Winehouse"
+},
+{
+"answer": "Tina Turner",
+"value": 169147,
+"source": "Tina_Turner"
+},
+{
+"answer": "Tate McRae",
+"value": 146137,
+"source": "Tate_McRae"
+},
+{
+"answer": "Neil Diamond",
+"value": 179891,
+"source": "Neil_Diamond"
+},
+{
+"answer": "Noah Kahan",
+"value": 258555,
+"source": "Noah_Kahan"
+},
+{
+"answer": "Rod Stewart",
+"value": 173778,
+"source": "Rod_Stewart"
+},
+{
+"answer": "Pink",
+"value": 108503,
+"source": "Pink_(singer)"
+},
+{
+"answer": "Lenny Kravitz",
+"value": 184389,
+"source": "Lenny_Kravitz"
+},
+{
+"answer": "Bruce Springsteen",
+"value": 160829,
+"source": "Bruce_Springsteen"
+},
+{
+"answer": "Usher",
+"value": 99498,
+"source": "Usher_(musician)"
+},
+{
+"answer": "Lionel Richie",
+"value": 123657,
+"source": "Lionel_Richie"
+},
+{
+"answer": "Kesha",
+"value": 102295,
+"source": "Kesha"
+},
+{
+"answer": "Kelly Clarkson",
+"value": 95548,
+"source": "Kelly_Clarkson"
+},
+{
+"answer": "Raye",
+"value": 234501,
+"source": "Raye"
+},
+{
+"answer": "Zayn",
+"value": 126683,
+"source": "Zayn_Malik"
+},
+{
+"answer": "Chappell Roan",
+"value": 107148,
+"source": "Chappell_Roan"
+},
+{
+"answer": "Teddy Swims",
+"value": 127471,
+"source": "Teddy_Swims"
+},
+{
+"answer": "Sting",
+"value": 142759,
+"source": "Sting_(musician)"
+},
+{
+"answer": "Sade",
+"value": 161866,
+"source": "Sade_(singer)"
+},
+{
+"answer": "Sombr",
+"value": 198749,
+"source": "Sombr"
+},
+{
+"answer": "Benson Boone",
+"value": 115671,
+"source": "Benson_Boone"
+},
+{
+"answer": "Doja Cat",
+"value": 98269,
+"source": "Doja_Cat"
+},
+{
+"answer": "Paul Simon",
+"value": 144411,
+"source": "Paul_Simon"
+},
+{
+"answer": "Hailee Steinfeld",
+"value": 285207,
+"source": "Hailee_Steinfeld"
+},
+{
+"answer": "Aretha Franklin",
+"value": 119469,
+"source": "Aretha_Franklin"
+},
+{
+"answer": "Linda Ronstadt",
+"value": 132839,
+"source": "Linda_Ronstadt"
+},
+{
+"answer": "SZA",
+"value": 88554,
+"source": "SZA"
+},
+{
+"answer": "Sia",
+"value": 88814,
+"source": "Sia"
+},
+{
+"answer": "Bjork",
+"value": 124114,
+"source": "Björk"
+},
+{
+"answer": "Enrique Iglesias",
+"value": 91064,
+"source": "Enrique_Iglesias"
+},
+{
+"answer": "Shania Twain",
+"value": 171344,
+"source": "Shania_Twain"
+},
+{
+"answer": "Bad Bunny",
+"value": 111645,
+"source": "Bad_Bunny"
+},
+{
+"answer": "Lisa",
+"value": 132372,
+"source": "Lisa_(rapper)"
+},
+{
+"answer": "Sam Smith",
+"value": 80554,
+"source": "Sam_Smith"
+},
+{
+"answer": "Tom Jones",
+"value": 123067,
+"source": "Tom_Jones_(singer)"
+},
+{
+"answer": "Nicole Scherzinger",
+"value": 152680,
+"source": "Nicole_Scherzinger"
+},
+{
+"answer": "James Blunt",
+"value": 173987,
+"source": "James_Blunt"
+},
+{
+"answer": "Seal",
+"value": 101975,
+"source": "Seal_(musician)"
+},
+{
+"answer": "Sinead O'Connor",
+"value": 167616,
+"source": "Sinéad_O'Connor"
+},
+{
+"answer": "Cyndi Lauper",
+"value": 88741,
+"source": "Cyndi_Lauper"
+},
+{
+"answer": "Jennie",
+"value": 116885,
+"source": "Jennie_(singer)"
+},
+{
+"answer": "Alicia Keys",
+"value": 80701,
+"source": "Alicia_Keys"
+},
+{
+"answer": "Jung Kook",
+"value": 113512,
+"source": "Jung_Kook"
+},
+{
+"answer": "Phoebe Bridgers",
+"value": 385969,
+"source": "Phoebe_Bridgers"
+},
+{
+"answer": "Post Malone",
+"value": 93957,
+"source": "Post_Malone"
+},
+{
+"answer": "Bryan Adams",
+"value": 94056,
+"source": "Bryan_Adams"
+},
+{
+"answer": "Lorde",
+"value": 76217,
+"source": "Lorde"
+},
+{
+"answer": "Shawn Mendes",
+"value": 70508,
+"source": "Shawn_Mendes"
+},
+{
+"answer": "Selena",
+"value": 115363,
+"source": "Selena"
+},
+{
+"answer": "Bette Midler",
+"value": 94106,
+"source": "Bette_Midler"
+},
+{
+"answer": "Carole King",
+"value": 93128,
+"source": "Carole_King"
+},
+{
+"answer": "Olivia Dean",
+"value": 289723,
+"source": "Olivia_Dean"
+},
+{
+"answer": "Barry Manilow",
+"value": 85087,
+"source": "Barry_Manilow"
+},
+{
+"answer": "Camila Cabello",
+"value": 70028,
+"source": "Camila_Cabello"
+},
+{
+"answer": "James Taylor",
+"value": 90830,
+"source": "James_Taylor"
+},
+{
+"answer": "Lewis Capaldi",
+"value": 76823,
+"source": "Lewis_Capaldi"
+},
+{
+"answer": "Peter Gabriel",
+"value": 120356,
+"source": "Peter_Gabriel"
+},
+{
+"answer": "Enya",
+"value": 85245,
+"source": "Enya"
+},
+{
+"answer": "Kate Bush",
+"value": 84333,
+"source": "Kate_Bush"
+},
+{
+"answer": "Paula Abdul",
+"value": 73898,
+"source": "Paula_Abdul"
+},
+{
+"answer": "Frank Ocean",
+"value": 88367,
+"source": "Frank_Ocean"
+},
+{
+"answer": "Carrie Underwood",
+"value": 97557,
+"source": "Carrie_Underwood"
+},
+{
+"answer": "Donna Summer",
+"value": 72374,
+"source": "Donna_Summer"
+},
+{
+"answer": "Laufey",
+"value": 88439,
+"source": "Laufey_(singer)"
+},
+{
+"answer": "Annie Lennox",
+"value": 76608,
+"source": "Annie_Lennox"
+},
+{
+"answer": "Billy Idol",
+"value": 100021,
+"source": "Billy_Idol"
+},
+{
+"answer": "Tyla",
+"value": 86247,
+"source": "Tyla"
+},
+{
+"answer": "Dominic Fike",
+"value": 131143,
+"source": "Dominic_Fike"
+},
+{
+"answer": "Hilary Duff",
+"value": 266962,
+"source": "Hilary_Duff"
+},
+{
+"answer": "Charlie Puth",
+"value": 62338,
+"source": "Charlie_Puth"
+},
+{
+"answer": "Ricky Martin",
+"value": 62736,
+"source": "Ricky_Martin"
+},
+{
+"answer": "Norah Jones",
+"value": 75596,
+"source": "Norah_Jones"
+},
+{
+"answer": "Dove Cameron",
+"value": 111516,
+"source": "Dove_Cameron"
+},
+{
+"answer": "Alex Warren",
+"value": 84011,
+"source": "Alex_Warren"
+},
+{
+"answer": "Joe Jonas",
+"value": 91871,
+"source": "Joe_Jonas"
+},
+{
+"answer": "Zara Larsson",
+"value": 440553,
+"source": "Zara_Larsson"
+},
+{
+"answer": "Rosé",
+"value": 80671,
+"source": "Rosé_(singer)"
+},
+{
+"answer": "Barbra Streisand",
+"value": 198390,
+"source": "Barbra_Streisand"
+},
+{
+"answer": "LeAnn Rimes",
+"value": 88711,
+"source": "LeAnn_Rimes"
+},
+{
+"answer": "Ellie Goulding",
+"value": 63245,
+"source": "Ellie_Goulding"
+},
+{
+"answer": "Jennifer Hudson",
+"value": 87341,
+"source": "Jennifer_Hudson"
+},
+{
+"answer": "Carly Rae Jepsen",
+"value": 62656,
+"source": "Carly_Rae_Jepsen"
+},
+{
+"answer": "Marc Anthony",
+"value": 81766,
+"source": "Marc_Anthony"
+},
+{
+"answer": "Lauryn Hill",
+"value": 108852,
+"source": "Lauryn_Hill"
+},
+{
+"answer": "Jason Derulo",
+"value": 54548,
+"source": "Jason_Derulo"
+},
+{
+"answer": "Lily Allen",
+"value": 92630,
+"source": "Lily_Allen"
+},
+{
+"answer": "Passenger",
+"value": 121786,
+"source": "Passenger_(2026_film)"
+},
+{
+"answer": "Karol G",
+"value": 79223,
+"source": "Karol_G"
+},
+{
+"answer": "Pharrell Williams",
+"value": 73464,
+"source": "Pharrell_Williams"
+},
+{
+"answer": "Dionne Warwick",
+"value": 72239,
+"source": "Dionne_Warwick"
+},
+{
+"answer": "Niall Horan",
+"value": 60074,
+"source": "Niall_Horan"
+},
+{
+"answer": "Olivia Newton-John",
+"value": 167882,
+"source": "Olivia_Newton-John"
+},
+{
+"answer": "Tracy Chapman",
+"value": 85386,
+"source": "Tracy_Chapman"
+},
+{
+"answer": "Bobby Brown",
+"value": 81199,
+"source": "Bobby_Brown"
+},
+{
+"answer": "John Legend",
+"value": 50715,
+"source": "John_Legend"
+},
+{
+"answer": "Luther Vandross",
+"value": 67161,
+"source": "Luther_Vandross"
+},
+{
+"answer": "Jimin",
+"value": 69489,
+"source": "Jimin"
+},
+{
+"answer": "Aaliyah",
+"value": 155692,
+"source": "Aaliyah"
+},
+{
+"answer": "Kelly Rowland",
+"value": 71528,
+"source": "Kelly_Rowland"
+},
+{
+"answer": "Mandy Moore",
+"value": 146471,
+"source": "Mandy_Moore"
+},
+{
+"answer": "JoJo Siwa",
+"value": 96246,
+"source": "JoJo_Siwa"
+},
+{
+"answer": "Fergie",
+"value": 138075,
+"source": "Fergie_(singer)"
+},
+{
+"answer": "Meghan Trainor",
+"value": 46808,
+"source": "Meghan_Trainor"
+},
+{
+"answer": "Ne-Yo",
+"value": 46261,
+"source": "Ne-Yo"
+},
+{
+"answer": "Rosalía",
+"value": 192769,
+"source": "Rosalía"
+},
+{
+"answer": "Alanis Morissette",
+"value": 137121,
+"source": "Alanis_Morissette"
+},
+{
+"answer": "Liam Payne",
+"value": 156861,
+"source": "Liam_Payne"
+},
+{
+"answer": "Kylie Minogue",
+"value": 171749,
+"source": "Kylie_Minogue"
+},
+{
+"answer": "Rick Astley",
+"value": 50679,
+"source": "Rick_Astley"
+},
+{
+"answer": "Kehlani",
+"value": 76570,
+"source": "Kehlani"
+},
+{
+"answer": "Belinda Carlisle",
+"value": 68080,
+"source": "Belinda_Carlisle"
+},
+{
+"answer": "Nick Carter",
+"value": 63987,
+"source": "Nick_Carter"
+},
+{
+"answer": "Lizzo",
+"value": 35699,
+"source": "Lizzo"
+},
+{
+"answer": "Judy Garland",
+"value": 192796,
+"source": "Judy_Garland"
+},
+{
+"answer": "Pat Benatar",
+"value": 63608,
+"source": "Pat_Benatar"
+},
+{
+"answer": "Madison Beer",
+"value": 133663,
+"source": "Madison_Beer"
+},
+{
+"answer": "Aaron Carter",
+"value": 122109,
+"source": "Aaron_Carter"
+},
+{
+"answer": "Fiona Apple",
+"value": 63919,
+"source": "Fiona_Apple"
+},
+{
+"answer": "Noah Cyrus",
+"value": 76890,
+"source": "Noah_Cyrus"
+},
+{
+"answer": "Kali Uchis",
+"value": 50954,
+"source": "Kali_Uchis"
+},
+{
+"answer": "Robbie Williams",
+"value": 124734,
+"source": "Robbie_Williams"
+},
+{
+"answer": "Adam Lambert",
+"value": 53609,
+"source": "Adam_Lambert"
+},
+{
+"answer": "Gloria Estefan",
+"value": 43494,
+"source": "Gloria_Estefan"
+},
+{
+"answer": "PinkPantheress",
+"value": 83370,
+"source": "PinkPantheress"
+},
+{
+"answer": "Adam Levine",
+"value": 70890,
+"source": "Adam_Levine"
+},
+{
+"answer": "Hozier",
+"value": 48180,
+"source": "Hozier"
+},
+{
+"answer": "Florence Welch",
+"value": 77763,
+"source": "Florence_Welch"
+},
+{
+"answer": "Dido",
+"value": 60509,
+"source": "Dido_(singer)"
+},
+{
+"answer": "Tori Amos",
+"value": 60091,
+"source": "Tori_Amos"
+},
+{
+"answer": "Dean Martin",
+"value": 123451,
+"source": "Dean_Martin"
+},
+{
+"answer": "Sheryl Crow",
+"value": 95676,
+"source": "Sheryl_Crow"
+},
+{
+"answer": "Liza Minnelli",
+"value": 152729,
+"source": "Liza_Minnelli"
+},
+{
+"answer": "Rita Ora",
+"value": 106388,
+"source": "Rita_Ora"
+},
+{
+"answer": "Karen Carpenter",
+"value": 124996,
+"source": "Karen_Carpenter"
+},
+{
+"answer": "John Mayer",
+"value": 79353,
+"source": "John_Mayer"
+},
+{
+"answer": "Janelle Monae",
+"value": 56950,
+"source": "Janelle_Monáe"
+},
+{
+"answer": "Erykah Badu",
+"value": 55023,
+"source": "Erykah_Badu"
+},
+{
+"answer": "Richard Marx",
+"value": 47374,
+"source": "Richard_Marx"
+},
+{
+"answer": "Barry Gibb",
+"value": 122173,
+"source": "Barry_Gibb"
+},
+{
+"answer": "Jessica Simpson",
+"value": 75182,
+"source": "Jessica_Simpson"
+},
+{
+"answer": "Debbie Gibson",
+"value": 44690,
+"source": "Debbie_Gibson"
+},
+{
+"answer": "Josh Groban",
+"value": 73798,
+"source": "Josh_Groban"
+},
+{
+"answer": "Fantasia",
+"value": 42157,
+"source": "Fantasia_(1940_film)"
+},
+{
+"answer": "Steve Lacy",
+"value": 51062,
+"source": "Steve_Lacy"
+},
+{
+"answer": "Sammy Davis Jr.",
+"value": 88598,
+"source": "Sammy_Davis_Jr."
+},
+{
+"answer": "Michael Bolton",
+"value": 43340,
+"source": "Michael_Bolton"
+},
+{
+"answer": "Cat Stevens",
+"value": 101089,
+"source": "Cat_Stevens"
+},
+{
+"answer": "Solange",
+"value": 48859,
+"source": "Solange_Knowles"
+},
+{
+"answer": "Michael Bublé",
+"value": 68250,
+"source": "Michael_Bublé"
+},
+{
+"answer": "Vanessa Williams",
+"value": 115282,
+"source": "Vanessa_Williams"
+},
+{
+"answer": "Tinashe",
+"value": 45513,
+"source": "Tinashe"
+},
+{
+"answer": "Jhene Aiko",
+"value": 45248,
+"source": "Jhené_Aiko"
+},
+{
+"answer": "H.E.R.",
+"value": 44796,
+"source": "H.E.R."
+},
+{
+"answer": "Ashlee Simpson",
+"value": 66035,
+"source": "Ashlee_Simpson"
+},
+{
+"answer": "Joji",
+"value": 46788,
+"source": "Joji_(musician)"
+},
+{
+"answer": "Suki Waterhouse",
+"value": 415379,
+"source": "Suki_Waterhouse"
+},
+{
+"answer": "Paul Anka",
+"value": 81230,
+"source": "Paul_Anka"
+},
+{
+"answer": "Rob Thomas",
+"value": 46934,
+"source": "Rob_Thomas_(musician)"
+},
+{
+"answer": "Kim Petras",
+"value": 42244,
+"source": "Kim_Petras"
+},
+{
+"answer": "Role Model",
+"value": 58840,
+"source": "Role_Model_(singer)"
+},
+{
+"answer": "Carly Simon",
+"value": 83556,
+"source": "Carly_Simon"
+},
+{
+"answer": "Mika",
+"value": 46757,
+"source": "Mika_(singer)"
+},
+{
+"answer": "Ciara",
+"value": 63843,
+"source": "Ciara"
+},
+{
+"answer": "Chaka Khan",
+"value": 99827,
+"source": "Chaka_Khan"
+},
+{
+"answer": "Engelbert Humperdinck",
+"value": 81274,
+"source": "Engelbert_Humperdinck_(singer)"
+},
+{
+"answer": "Melanie Martinez",
+"value": 40288,
+"source": "Melanie_Martinez"
+},
+{
+"answer": "Clay Aiken",
+"value": 31893,
+"source": "Clay_Aiken"
+},
+{
+"answer": "Nelly Furtado",
+"value": 57097,
+"source": "Nelly_Furtado"
+},
+{
+"answer": "David Cassidy",
+"value": 84963,
+"source": "David_Cassidy"
+},
+{
+"answer": "Bebe Rexha",
+"value": 68033,
+"source": "Bebe_Rexha"
+},
+{
+"answer": "Reneé Rapp",
+"value": 69085,
+"source": "Reneé_Rapp"
+},
+{
+"answer": "Daddy Yankee",
+"value": 29782,
+"source": "Daddy_Yankee"
+},
+{
+"answer": "Daniel Caesar",
+"value": 40438,
+"source": "Daniel_Caesar"
+},
+{
+"answer": "Beabadoobee",
+"value": 47558,
+"source": "Beabadoobee"
+},
+{
+"answer": "Delta Goodrem",
+"value": 303665,
+"source": "Delta_Goodrem"
+},
+{
+"answer": "Addison Rae",
+"value": 66263,
+"source": "Addison_Rae"
+},
+{
+"answer": "Mary J. Blige",
+"value": 58327,
+"source": "Mary_J._Blige"
+},
+{
+"answer": "Anne-Marie",
+"value": 34212,
+"source": "Anne-Marie"
+},
+{
+"answer": "Clairo",
+"value": 46024,
+"source": "Clairo"
+},
+{
+"answer": "Duffy",
+"value": 32303,
+"source": "Duffy_(singer)"
+},
+{
+"answer": "Vanessa Hudgens",
+"value": 109871,
+"source": "Vanessa_Hudgens"
+},
+{
+"answer": "Ashanti",
+"value": 53889,
+"source": "Ashanti_(singer)"
+},
+{
+"answer": "Jewel",
+"value": 56064,
+"source": "Jewel_(singer)"
+},
+{
+"answer": "Ricky Nelson",
+"value": 69881,
+"source": "Ricky_Nelson"
+},
+{
+"answer": "Akon",
+"value": 94907,
+"source": "Akon"
+},
+{
+"answer": "Cody Simpson",
+"value": 40281,
+"source": "Cody_Simpson"
+},
+{
+"answer": "Bing Crosby",
+"value": 66119,
+"source": "Bing_Crosby"
+},
+{
+"answer": "The Kid Laroi",
+"value": 48432,
+"source": "The_Kid_Laroi"
+},
+{
+"answer": "Natalie Imbruglia",
+"value": 63164,
+"source": "Natalie_Imbruglia"
+},
+{
+"answer": "Gotye",
+"value": 37276,
+"source": "Gotye"
+},
+{
+"answer": "Doris Day",
+"value": 70251,
+"source": "Doris_Day"
+},
+{
+"answer": "JoJo",
+"value": 59660,
+"source": "JoJo_(singer)"
+},
+{
+"answer": "Andy Gibb",
+"value": 71308,
+"source": "Andy_Gibb"
+},
+{
+"answer": "Art Garfunkel",
+"value": 70230,
+"source": "Art_Garfunkel"
+},
+{
+"answer": "Bobby Darin",
+"value": 63265,
+"source": "Bobby_Darin"
+},
+{
+"answer": "Steve Winwood",
+"value": 70644,
+"source": "Steve_Winwood"
+},
+{
+"answer": "Paloma Faith",
+"value": 36356,
+"source": "Paloma_Faith"
+},
+{
+"answer": "Robyn",
+"value": 55490,
+"source": "Robyn"
+},
+{
+"answer": "Maluma",
+"value": 21757,
+"source": "Maluma"
+},
+{
+"answer": "Robert Palmer",
+"value": 69977,
+"source": "Robert_Palmer"
+},
+{
+"answer": "Michelle Branch",
+"value": 48699,
+"source": "Michelle_Branch"
+},
+{
+"answer": "Mel C",
+"value": 91636,
+"source": "Melanie_C"
+},
+{
+"answer": "Dusty Springfield",
+"value": 60951,
+"source": "Dusty_Springfield"
+},
+{
+"answer": "Lola Young",
+"value": 38694,
+"source": "Lola_Young"
+},
+{
+"answer": "Laura Branigan",
+"value": 68663,
+"source": "Laura_Branigan"
+},
+{
+"answer": "Jessie J",
+"value": 49717,
+"source": "Jessie_J"
+},
+{
+"answer": "Mitski",
+"value": 35752,
+"source": "Mitski"
+},
+{
+"answer": "Nat King Cole",
+"value": 51715,
+"source": "Nat_King_Cole"
+},
+{
+"answer": "Troye Sivan",
+"value": 48235,
+"source": "Troye_Sivan"
+},
+{
+"answer": "Billie Piper",
+"value": 73879,
+"source": "Billie_Piper"
+},
+{
+"answer": "Jesse McCartney",
+"value": 46435,
+"source": "Jesse_McCartney"
+},
+{
+"answer": "Alessia Cara",
+"value": 24441,
+"source": "Alessia_Cara"
+},
+{
+"answer": "Sara Bareilles",
+"value": 42779,
+"source": "Sara_Bareilles"
+},
+{
+"answer": "Dannii Minogue",
+"value": 141230,
+"source": "Dannii_Minogue"
+},
+{
+"answer": "Susan Boyle",
+"value": 117161,
+"source": "Susan_Boyle"
+},
+{
+"answer": "Zendaya",
+"value": 718795,
+"source": "Zendaya"
+},
+{
+"answer": "Victoria Beckham",
+"value": 83310,
+"source": "Victoria_Beckham"
+},
+{
+"answer": "Drake Bell",
+"value": 80084,
+"source": "Drake_Bell"
+},
+{
+"answer": "Louis Tomlinson",
+"value": 44826,
+"source": "Louis_Tomlinson"
+},
+{
+"answer": "Andy Williams",
+"value": 49682,
+"source": "Andy_Williams"
+},
+{
+"answer": "Miguel",
+"value": 24756,
+"source": "Miguel_(singer)"
+},
+{
+"answer": "Jess Glynne",
+"value": 22062,
+"source": "Jess_Glynne"
+},
+{
+"answer": "V",
+"value": 122700,
+"source": "V_(singer)"
+},
+{
+"answer": "Toni Braxton",
+"value": 40067,
+"source": "Toni_Braxton"
+},
+{
+"answer": "Geri Halliwell",
+"value": 77307,
+"source": "Geri_Halliwell"
+},
+{
+"answer": "Amy Grant",
+"value": 66069,
+"source": "Amy_Grant"
+},
+{
+"answer": "Olly Murs",
+"value": 20627,
+"source": "Olly_Murs"
+},
+{
+"answer": "Neil Sedaka",
+"value": 48189,
+"source": "Neil_Sedaka"
+},
+{
+"answer": "Myles Smith",
+"value": 32416,
+"source": "Myles_Smith"
+},
+{
+"answer": "Sarah McLachlan",
+"value": 39952,
+"source": "Sarah_McLachlan"
+},
+{
+"answer": "Harry Nilsson",
+"value": 51149,
+"source": "Harry_Nilsson"
+},
+{
+"answer": "KT Tunstall",
+"value": 27645,
+"source": "KT_Tunstall"
+},
+{
+"answer": "Owl City",
+"value": 25169,
+"source": "Owl_City"
+},
+{
+"answer": "Petula Clark",
+"value": 49549,
+"source": "Petula_Clark"
+},
+{
+"answer": "George Ezra",
+"value": 20016,
+"source": "George_Ezra"
+},
+{
+"answer": "Tony Bennett",
+"value": 49006,
+"source": "Tony_Bennett"
+},
+{
+"answer": "Vanessa Carlton",
+"value": 39451,
+"source": "Vanessa_Carlton"
+},
+{
+"answer": "Cheryl",
+"value": 76093,
+"source": "Cheryl_(singer)"
+},
+{
+"answer": "Victoria Monet",
+"value": 21390,
+"source": "Victoria_Monét"
+},
+{
+"answer": "J Balvin",
+"value": 14954,
+"source": "J_Balvin"
+},
+{
+"answer": "Shaun Cassidy",
+"value": 50287,
+"source": "Shaun_Cassidy"
+},
+{
+"answer": "Brandy",
+"value": 34117,
+"source": "Brandy"
+},
+{
+"answer": "Donny Osmond",
+"value": 50012,
+"source": "Donny_Osmond"
+},
+{
+"answer": "Raven-Symone",
+"value": 67323,
+"source": "Raven-Symoné"
+},
+{
+"answer": "Lesley Gore",
+"value": 44653,
+"source": "Lesley_Gore"
+},
+{
+"answer": "Connie Francis",
+"value": 42838,
+"source": "Connie_Francis"
+},
+{
+"answer": "Tori Kelly",
+"value": 38323,
+"source": "Tori_Kelly"
+},
+{
+"answer": "Pixie Lott",
+"value": 23596,
+"source": "Pixie_Lott"
+},
+{
+"answer": "Christina Perri",
+"value": 22617,
+"source": "Christina_Perri"
+},
+{
+"answer": "Natasha Bedingfield",
+"value": 34160,
+"source": "Natasha_Bedingfield"
+},
+{
+"answer": "James Arthur",
+"value": 16801,
+"source": "James_Arthur"
+},
+{
+"answer": "Conan Gray",
+"value": 35582,
+"source": "Conan_Gray"
+},
+{
+"answer": "Patti LaBelle",
+"value": 52676,
+"source": "Patti_LaBelle"
+},
+{
+"answer": "Cynthia Erivo",
+"value": 111686,
+"source": "Cynthia_Erivo"
+},
+{
+"answer": "Gladys Knight",
+"value": 51236,
+"source": "Gladys_Knight"
+},
+{
+"answer": "Joni Mitchell",
+"value": 105901,
+"source": "Joni_Mitchell"
+},
+{
+"answer": "Feist",
+"value": 21524,
+"source": "Feist_(singer)"
+},
+{
+"answer": "Cassie",
+"value": 54674,
+"source": "Cassie_Ventura"
+},
+{
+"answer": "Leona Lewis",
+"value": 32199,
+"source": "Leona_Lewis"
+},
+{
+"answer": "Rosemary Clooney",
+"value": 42827,
+"source": "Rosemary_Clooney"
+},
+{
+"answer": "Ashley Tisdale",
+"value": 62482,
+"source": "Ashley_Tisdale"
+},
+{
+"answer": "Leonard Cohen",
+"value": 95292,
+"source": "Leonard_Cohen"
+},
+{
+"answer": "Andrea Bocelli",
+"value": 74547,
+"source": "Andrea_Bocelli"
+},
+{
+"answer": "Katharine McPhee",
+"value": 81731,
+"source": "Katharine_McPhee"
+},
+{
+"answer": "Helen Reddy",
+"value": 40504,
+"source": "Helen_Reddy"
+},
+{
+"answer": "Jason Mraz",
+"value": 26669,
+"source": "Jason_Mraz"
+},
+{
+"answer": "Holly Humberstone",
+"value": 22440,
+"source": "Holly_Humberstone"
+},
+{
+"answer": "Andy Grammer",
+"value": 17162,
+"source": "Andy_Grammer"
+},
+{
+"answer": "Summer Walker",
+"value": 15392,
+"source": "Summer_Walker"
+},
+{
+"answer": "Jordin Sparks",
+"value": 29744,
+"source": "Jordin_Sparks"
+},
+{
+"answer": "Julio Iglesias",
+"value": 62616,
+"source": "Julio_Iglesias"
+},
+{
+"answer": "Luis Fonsi",
+"value": 11045,
+"source": "Luis_Fonsi"
+},
+{
+"answer": "Marie Osmond",
+"value": 42303,
+"source": "Marie_Osmond"
+},
+{
+"answer": "Regina Spektor",
+"value": 18569,
+"source": "Regina_Spektor"
+},
+{
+"answer": "Monica",
+"value": 26621,
+"source": "Monica_(singer)"
+},
+{
+"answer": "Tones and I",
+"value": 23413,
+"source": "Tones_and_I"
+},
+{
+"answer": "Idina Menzel",
+"value": 89939,
+"source": "Idina_Menzel"
+},
+{
+"answer": "Leif Garrett",
+"value": 41272,
+"source": "Leif_Garrett"
+},
+{
+"answer": "Johnny Mathis",
+"value": 34127,
+"source": "Johnny_Mathis"
+},
+{
+"answer": "Ava Max",
+"value": 29984,
+"source": "Ava_Max"
+},
+{
+"answer": "Pat Boone",
+"value": 34956,
+"source": "Pat_Boone"
+},
+{
+"answer": "Khalid",
+"value": 28200,
+"source": "Khalid_(singer)"
+},
+{
+"answer": "Maisie Peters",
+"value": 19995,
+"source": "Maisie_Peters"
+},
+{
+"answer": "Ronan Keating",
+"value": 53025,
+"source": "Ronan_Keating"
+},
+{
+"answer": "Jisoo",
+"value": 77557,
+"source": "Jisoo"
+},
+{
+"answer": "Gavin DeGraw",
+"value": 15043,
+"source": "Gavin_DeGraw"
+},
+{
+"answer": "Cher Lloyd",
+"value": 17357,
+"source": "Cher_Lloyd"
+},
+{
+"answer": "Frankie Avalon",
+"value": 32201,
+"source": "Frankie_Avalon"
+},
+{
+"answer": "FKA twigs",
+"value": 94012,
+"source": "FKA_Twigs"
+},
+{
+"answer": "Sheena Easton",
+"value": 39543,
+"source": "Sheena_Easton"
+},
+{
+"answer": "Julia Michaels",
+"value": 12420,
+"source": "Julia_Michaels"
+},
+{
+"answer": "Normani",
+"value": 27648,
+"source": "Normani"
+},
+{
+"answer": "Emma Bunton",
+"value": 50077,
+"source": "Emma_Bunton"
+},
+{
+"answer": "Brenda Lee",
+"value": 30887,
+"source": "Brenda_Lee"
+},
+{
+"answer": "Mario",
+"value": 43599,
+"source": "Mario"
+},
+{
+"answer": "Rick Springfield",
+"value": 35675,
+"source": "Rick_Springfield"
+},
+{
+"answer": "Lizzy McAlpine",
+"value": 16517,
+"source": "Lizzy_McAlpine"
+},
+{
+"answer": "Stephen Sanchez",
+"value": 17245,
+"source": "Stephen_Sanchez"
+},
+{
+"answer": "Jessie Murph",
+"value": 17063,
+"source": "Jessie_Murph"
+},
+{
+"answer": "Irene Cara",
+"value": 35987,
+"source": "Irene_Cara"
+},
+{
+"answer": "Sofia Carson",
+"value": 68411,
+"source": "Sofia_Carson"
+},
+{
+"answer": "Ingrid Michaelson",
+"value": 14611,
+"source": "Ingrid_Michaelson"
+},
+{
+"answer": "Rex Orange County",
+"value": 17502,
+"source": "Rex_Orange_County"
+},
+{
+"answer": "Austin Mahone",
+"value": 13188,
+"source": "Austin_Mahone"
+},
+{
+"answer": "Roberta Flack",
+"value": 29032,
+"source": "Roberta_Flack"
+},
+{
+"answer": "Christina Milian",
+"value": 39769,
+"source": "Christina_Milian"
+},
+{
+"answer": "Jin",
+"value": 64941,
+"source": "Jin_(singer)"
+},
+{
+"answer": "Stromae",
+"value": 50352,
+"source": "Stromae"
+},
+{
+"answer": "Becky G",
+"value": 50155,
+"source": "Becky_G"
+},
+{
+"answer": "Suga",
+"value": 64610,
+"source": "Suga"
+},
+{
+"answer": "Giveon",
+"value": 10160,
+"source": "Giveon"
+},
+{
+"answer": "Coco Jones",
+"value": 92327,
+"source": "Coco_Jones"
+},
+{
+"answer": "IU",
+"value": 64129,
+"source": "IU_(entertainer)"
+},
+{
+"answer": "Emeli Sande",
+"value": 12988,
+"source": "Emeli_Sandé"
+},
+{
+"answer": "David Kushner",
+"value": 14815,
+"source": "David_Kushner_(singer-songwriter)"
+},
+{
+"answer": "Leo Sayer",
+"value": 28223,
+"source": "Leo_Sayer"
+},
+{
+"answer": "Birdy",
+"value": 13164,
+"source": "Birdy_(singer)"
+},
+{
+"answer": "Natalie Cole",
+"value": 33224,
+"source": "Natalie_Cole"
+},
+{
+"answer": "Tiffany",
+"value": 3920,
+"source": "Tiffany_(album)"
+},
+{
+"answer": "Sean Kingston",
+"value": 38037,
+"source": "Sean_Kingston"
+},
+{
+"answer": "Perry Como",
+"value": 22243,
+"source": "Perry_Como"
+},
+{
+"answer": "Lauv",
+"value": 9323,
+"source": "Lauv"
+},
+{
+"answer": "Girl in Red",
+"value": 12630,
+"source": "Girl_in_Red"
+},
+{
+"answer": "Terence Trent D'Arby",
+"value": 30846,
+"source": "Terence_Trent_D'Arby"
+},
+{
+"answer": "Prince Royce",
+"value": 10517,
+"source": "Prince_Royce"
+},
+{
+"answer": "Nessa Barrett",
+"value": 13251,
+"source": "Nessa_Barrett"
+},
+{
+"answer": "Kim Carnes",
+"value": 27380,
+"source": "Kim_Carnes"
+},
+{
+"answer": "Omar Apollo",
+"value": 13713,
+"source": "Omar_Apollo"
+},
+{
+"answer": "Rachel Platten",
+"value": 9823,
+"source": "Rachel_Platten"
+},
+{
+"answer": "Colbie Caillat",
+"value": 15306,
+"source": "Colbie_Caillat"
+},
+{
+"answer": "Gilbert O'Sullivan",
+"value": 23642,
+"source": "Gilbert_O'Sullivan"
+},
+{
+"answer": "Peggy Lee",
+"value": 23164,
+"source": "Peggy_Lee"
+},
+{
+"answer": "Mya",
+"value": 30954,
+"source": "Mya_(singer)"
+},
+{
+"answer": "Gordon Lightfoot",
+"value": 60952,
+"source": "Gordon_Lightfoot"
+},
+{
+"answer": "Thalia",
+"value": 42536,
+"source": "Thalía"
+},
+{
+"answer": "Nick Lachey",
+"value": 73111,
+"source": "Nick_Lachey"
+},
+{
+"answer": "Marina",
+"value": 3502,
+"source": "Marina"
+},
+{
+"answer": "Natalie Merchant",
+"value": 44062,
+"source": "Natalie_Merchant"
+},
+{
+"answer": "Lea Michele",
+"value": 58043,
+"source": "Lea_Michele"
+},
+{
+"answer": "James Ingram",
+"value": 24661,
+"source": "James_Ingram"
+},
+{
+"answer": "Taylor Dayne",
+"value": 23585,
+"source": "Taylor_Dayne"
+},
+{
+"answer": "Vance Joy",
+"value": 11134,
+"source": "Vance_Joy"
+},
+{
+"answer": "Bazzi",
+"value": 3854,
+"source": "Bazzi_(singer)"
+},
+{
+"answer": "JC Chasez",
+"value": 31567,
+"source": "JC_Chasez"
+},
+{
+"answer": "Corbin Bleu",
+"value": 31111,
+"source": "Corbin_Bleu"
+},
+{
+"answer": "Ella Henderson",
+"value": 7005,
+"source": "Ella_Henderson"
+},
+{
+"answer": "Gareth Gates",
+"value": 28514,
+"source": "Gareth_Gates"
+},
+{
+"answer": "Aurora",
+"value": 59951,
+"source": "Aurora"
+},
+{
+"answer": "Jack Johnson",
+"value": 50137,
+"source": "Jack_Johnson_(musician)"
+},
+{
+"answer": "Fabian",
+"value": 15695,
+"source": "Fabian_Forte"
+},
+{
+"answer": "JVKE",
+"value": 8031,
+"source": "Jvke"
+},
+{
+"answer": "Tevin Campbell",
+"value": 22589,
+"source": "Tevin_Campbell"
+},
+{
+"answer": "Jill Scott",
+"value": 40381,
+"source": "Jill_Scott_(footballer)"
+},
+{
+"answer": "Gary Barlow",
+"value": 29691,
+"source": "Gary_Barlow"
+},
+{
+"answer": "Trey Songz",
+"value": 24799,
+"source": "Trey_Songz"
+},
+{
+"answer": "Darren Criss",
+"value": 49962,
+"source": "Darren_Criss"
+},
+{
+"answer": "Dean Lewis",
+"value": 8775,
+"source": "Dean_Lewis"
+},
+{
+"answer": "Luis Miguel",
+"value": 29876,
+"source": "Luis_Miguel"
+},
+{
+"answer": "Anita Baker",
+"value": 20480,
+"source": "Anita_Baker"
+},
+{
+"answer": "Lisa Stansfield",
+"value": 19638,
+"source": "Lisa_Stansfield"
+},
+{
+"answer": "Jordan Knight",
+"value": 26823,
+"source": "Jordan_Knight"
+},
+{
+"answer": "Kim Wilde",
+"value": 34694,
+"source": "Kim_Wilde"
+},
+{
+"answer": "Samantha Fox",
+"value": 33919,
+"source": "Samantha_Fox"
+},
+{
+"answer": "Griff",
+"value": 3830,
+"source": "Griff_(singer)"
+},
+{
+"answer": "Bobby Sherman",
+"value": 16702,
+"source": "Bobby_Sherman"
+},
+{
+"answer": "Kelis",
+"value": 21500,
+"source": "Kelis"
+},
+{
+"answer": "Anitta",
+"value": 29993,
+"source": "Anitta_(singer)"
+},
+{
+"answer": "Keyshia Cole",
+"value": 20547,
+"source": "Keyshia_Cole"
+},
+{
+"answer": "Nate Ruess",
+"value": 39430,
+"source": "Nate_Ruess"
+},
+{
+"answer": "Olivia Holt",
+"value": 36540,
+"source": "Olivia_Holt"
+},
+{
+"answer": "G-Dragon",
+"value": 40155,
+"source": "G-Dragon"
+},
+{
+"answer": "Joey McIntyre",
+"value": 23200,
+"source": "Joey_McIntyre"
+},
+{
+"answer": "Jay Sean",
+"value": 21025,
+"source": "Jay_Sean"
+},
+{
+"answer": "Peabo Bryson",
+"value": 16835,
+"source": "Peabo_Bryson"
+},
+{
+"answer": "Ben Platt",
+"value": 41835,
+"source": "Ben_Platt"
+},
+{
+"answer": "Djo",
+"value": 1619,
+"source": "DJO"
+},
+{
+"answer": "Romeo Santos",
+"value": 24397,
+"source": "Romeo_Santos"
+},
+{
+"answer": "Omarion",
+"value": 17814,
+"source": "Omarion"
+},
+{
+"answer": "Lisa Loeb",
+"value": 28624,
+"source": "Lisa_Loeb"
+},
+{
+"answer": "Brendon Urie",
+"value": 33023,
+"source": "Brendon_Urie"
+},
+{
+"answer": "Craig David",
+"value": 18251,
+"source": "Craig_David"
+},
+{
+"answer": "Martika",
+"value": 15763,
+"source": "Martika"
+},
+{
+"answer": "Amerie",
+"value": 16389,
+"source": "Amerie"
+},
+{
+"answer": "Daniel Bedingfield",
+"value": 17604,
+"source": "Daniel_Bedingfield"
+},
+{
+"answer": "Rain",
+"value": 33583,
+"source": "Rain_(entertainer)"
+},
+{
+"answer": "Jody Watley",
+"value": 13828,
+"source": "Jody_Watley"
+},
+{
+"answer": "Macy Gray",
+"value": 26749,
+"source": "Macy_Gray"
+},
+{
+"answer": "Rauw Alejandro",
+"value": 21037,
+"source": "Rauw_Alejandro"
+},
+{
+"answer": "James Blake",
+"value": 40796,
+"source": "James_Blake_(musician)"
+},
+{
+"answer": "Lil Nas X",
+"value": 49973,
+"source": "Lil_Nas_X"
+},
+{
+"answer": "PSY",
+"value": 31613,
+"source": "Psy"
+},
+{
+"answer": "Tove Lo",
+"value": 39360,
+"source": "Tove_Lo"
+},
+{
+"answer": "Juan Gabriel",
+"value": 19969,
+"source": "Juan_Gabriel"
+},
+{
+"answer": "Jon Secada",
+"value": 14161,
+"source": "Jon_Secada"
+},
+{
+"answer": "Suzanne Vega",
+"value": 24112,
+"source": "Suzanne_Vega"
+},
+{
+"answer": "Deniece Williams",
+"value": 12589,
+"source": "Deniece_Williams"
+},
+{
+"answer": "Samantha Mumba",
+"value": 14336,
+"source": "Samantha_Mumba"
+},
+{
+"answer": "Charlotte Church",
+"value": 26400,
+"source": "Charlotte_Church"
+},
+{
+"answer": "Shayne Ward",
+"value": 14907,
+"source": "Shayne_Ward"
+},
+{
+"answer": "Anne Murray",
+"value": 29442,
+"source": "Anne_Murray"
+},
+{
+"answer": "King Princess",
+"value": 31306,
+"source": "King_Princess"
+},
+{
+"answer": "David Archuleta",
+"value": 22963,
+"source": "David_Archuleta"
+},
+{
+"answer": "Falco",
+"value": 20427,
+"source": "Falco_(musician)"
+},
+{
+"answer": "Nena",
+"value": 20400,
+"source": "Nena"
+},
+{
+"answer": "Jackson Wang",
+"value": 26952,
+"source": "Jackson_Wang"
+},
+{
+"answer": "Jorja Smith",
+"value": 34768,
+"source": "Jorja_Smith"
+},
+{
+"answer": "CeeLo Green",
+"value": 40472,
+"source": "CeeLo_Green"
+},
+{
+"answer": "Perrie",
+"value": 36043,
+"source": "Perrie_Edwards"
+},
+{
+"answer": "Amy Macdonald",
+"value": 14162,
+"source": "Amy_Macdonald"
+},
+{
+"answer": "Will Young",
+"value": 13891,
+"source": "Will_Young"
+},
+{
+"answer": "Gabrielle",
+"value": 11395,
+"source": "Gabrielle_(singer)"
+},
+{
+"answer": "Taeyang",
+"value": 26267,
+"source": "Taeyang"
+},
+{
+"answer": "Sophie B. Hawkins",
+"value": 11104,
+"source": "Sophie_B._Hawkins"
+},
+{
+"answer": "Calum Scott",
+"value": 39514,
+"source": "Calum_Scott"
+},
+{
+"answer": "Chayanne",
+"value": 15299,
+"source": "Chayanne"
+},
+{
+"answer": "Willa Ford",
+"value": 10241,
+"source": "Willa_Ford"
+},
+{
+"answer": "Hayley Kiyoko",
+"value": 26984,
+"source": "Hayley_Kiyoko"
+},
+{
+"answer": "Karyn White",
+"value": 7706,
+"source": "Karyn_White"
+},
+{
+"answer": "Liz Phair",
+"value": 17735,
+"source": "Liz_Phair"
+},
+{
+"answer": "Taio Cruz",
+"value": 11546,
+"source": "Taio_Cruz"
+},
+{
+"answer": "Jesy Nelson",
+"value": 32774,
+"source": "Jesy_Nelson"
+},
+{
+"answer": "Leon Thomas",
+"value": 35316,
+"source": "Leon_Thomas"
+},
+{
+"answer": "Rina Sawayama",
+"value": 24613,
+"source": "Rina_Sawayama"
+},
+{
+"answer": "Des'ree",
+"value": 7454,
+"source": "Des'ree"
+},
+{
+"answer": "Ruben Studdard",
+"value": 17094,
+"source": "Ruben_Studdard"
+},
+{
+"answer": "Tini",
+"value": 13817,
+"source": "Tini_(singer)"
+},
+{
+"answer": "Leigh-Anne",
+"value": 27674,
+"source": "Leigh-Anne_Pinnock"
+},
+{
+"answer": "Corinne Bailey Rae",
+"value": 15552,
+"source": "Corinne_Bailey_Rae"
+},
+{
+"answer": "Paula Cole",
+"value": 15021,
+"source": "Paula_Cole"
+},
+{
+"answer": "Guy Sebastian",
+"value": 20239,
+"source": "Guy_Sebastian"
+},
+{
+"answer": "Aitana",
+"value": 12989,
+"source": "Aitana_(singer)"
+},
+{
+"answer": "Phillip Phillips",
+"value": 15744,
+"source": "Phillip_Phillips"
+},
+{
+"answer": "BoA",
+"value": 18264,
+"source": "BoA"
+},
+{
+"answer": "Ozuna",
+"value": 11645,
+"source": "Ozuna"
+},
+{
+"answer": "Becky Hill",
+"value": 23189,
+"source": "Becky_Hill"
+},
+{
+"answer": "Conchita Wurst",
+"value": 13427,
+"source": "Conchita_Wurst"
+},
+{
+"answer": "Caroline Polachek",
+"value": 21567,
+"source": "Caroline_Polachek"
+},
+{
+"answer": "Jeremih",
+"value": 6584,
+"source": "Jeremih"
+},
+{
+"answer": "Estelle",
+"value": 14546,
+"source": "Estelle_(musician)"
+},
+{
+"answer": "Ryan Cabrera",
+"value": 25965,
+"source": "Ryan_Cabrera"
+},
+{
+"answer": "Iyaz",
+"value": 5623,
+"source": "Iyaz"
+},
+{
+"answer": "Jade",
+"value": 24016,
+"source": "Jade"
+},
+{
+"answer": "Joan Osborne",
+"value": 13213,
+"source": "Joan_Osborne"
+},
+{
+"answer": "Tems",
+"value": 28053,
+"source": "Tems"
+},
+{
+"answer": "Angele",
+"value": 11409,
+"source": "Angèle_(singer)"
+},
+{
+"answer": "Nicky Jam",
+"value": 9753,
+"source": "Nicky_Jam"
+},
+{
+"answer": "Tom Grennan",
+"value": 24991,
+"source": "Tom_Grennan"
+},
+{
+"answer": "Kimbra",
+"value": 17023,
+"source": "Kimbra"
+},
+{
+"answer": "Loreen",
+"value": 11232,
+"source": "Loreen"
+},
+{
+"answer": "Lenka",
+"value": 5464,
+"source": "Lenka"
+},
+{
+"answer": "Sebastian Yatra",
+"value": 8377,
+"source": "Sebastián_Yatra"
+},
+{
+"answer": "Jose Jose",
+"value": 7660,
+"source": "José_José"
+},
+{
+"answer": "Sky Ferreira",
+"value": 18511,
+"source": "Sky_Ferreira"
+},
+{
+"answer": "Eros Ramazzotti",
+"value": 10460,
+"source": "Eros_Ramazzotti"
+},
+{
+"answer": "Banks",
+"value": null,
+"source": null
+},
+{
+"answer": "Alejandro Sanz",
+"value": 7333,
+"source": "Alejandro_Sanz"
+},
+{
+"answer": "Laura Pausini",
+"value": 10109,
+"source": "Laura_Pausini"
+},
+{
+"answer": "Paulina Rubio",
+"value": 9177,
+"source": "Paulina_Rubio"
+},
+{
+"answer": "Bella Poarch",
+"value": 20403,
+"source": "Bella_Poarch"
+},
+{
+"answer": "Alexandra Burke",
+"value": 12855,
+"source": "Alexandra_Burke"
+},
+{
+"answer": "Self Esteem",
+"value": 17545,
+"source": "Self_Esteem_(musician)"
+},
+{
+"answer": "Christine and the Queens",
+"value": null,
+"source": null
+},
+{
+"answer": "Juanes",
+"value": 8595,
+"source": "Juanes"
+},
+{
+"answer": "Freya Ridings",
+"value": 12010,
+"source": "Freya_Ridings"
+},
+{
+"answer": "Gloria Trevi",
+"value": 7482,
+"source": "Gloria_Trevi"
+},
+{
+"answer": "Foxes",
+"value": null,
+"source": null
+},
+{
+"answer": "Danna Paola",
+"value": 6823,
+"source": "Danna_Paola"
+},
+{
+"answer": "Corey Hart",
+"value": 14257,
+"source": "Corey_Hart_(singer)"
+},
+{
+"answer": "Meredith Brooks",
+"value": 9893,
+"source": "Meredith_Brooks"
+},
+{
+"answer": "Camilo",
+"value": 3972,
+"source": "Camilo_(singer)"
+},
+{
+"answer": "Teddy Geiger",
+"value": 19203,
+"source": "Teddy_Geiger"
+},
+{
+"answer": "Pablo Alboran",
+"value": 3668,
+"source": "Pablo_Alborán"
+},
+{
+"answer": "Paolo Nutini",
+"value": 19606,
+"source": "Paolo_Nutini"
+},
+{
+"answer": "James Morrison",
+"value": 19543,
+"source": "James_Morrison_(singer)"
+},
+{
+"answer": "Ayra Starr",
+"value": 21557,
+"source": "Ayra_Starr"
+},
+{
+"answer": "Natti Natasha",
+"value": 4075,
+"source": "Natti_Natasha"
+},
+{
+"answer": "Labrinth",
+"value": 16086,
+"source": "Labrinth"
+},
+{
+"answer": "Lykke Li",
+"value": 14930,
+"source": "Lykke_Li"
+},
+{
+"answer": "India.Arie",
+"value": 9278,
+"source": "India_Arie"
+},
+{
+"answer": "Cat Burns",
+"value": 15308,
+"source": "Cat_Burns"
+},
+{
+"answer": "Lali",
+"value": 4071,
+"source": "Lali_Espósito"
+},
+{
+"answer": "Jessica Mauboy",
+"value": 12614,
+"source": "Jessica_Mauboy"
+},
+{
+"answer": "Tom Odell",
+"value": 18102,
+"source": "Tom_Odell"
+},
+{
+"answer": "Ella Eyre",
+"value": 14643,
+"source": "Ella_Eyre"
+},
+{
+"answer": "Belinda",
+"value": 2807,
+"source": "Belinda_(Belinda_Carlisle_album)"
+},
+{
+"answer": "Mahmood",
+"value": 4386,
+"source": "Mahmood_(singer)"
+},
+{
+"answer": "David Cook",
+"value": 7704,
+"source": "David_Cook_(singer)"
+},
+{
+"answer": "Daya",
+"value": 8923,
+"source": "Daya_(singer)"
+},
+{
+"answer": "Lauren Jauregui",
+"value": 14715,
+"source": "Lauren_Jauregui"
+},
+{
+"answer": "Kris Allen",
+"value": 6640,
+"source": "Kris_Allen"
+},
+{
+"answer": "Dixie D'Amelio",
+"value": 14173,
+"source": "Dixie_D'Amelio"
+},
+{
+"answer": "Bea Miller",
+"value": 5651,
+"source": "Bea_Miller"
+},
+{
+"answer": "Mabel",
+"value": 11477,
+"source": "Mabel_(singer)"
+},
+{
+"answer": "Dermot Kennedy",
+"value": 14356,
+"source": "Dermot_Kennedy"
+},
+{
+"answer": "Jamie Cullum",
+"value": 13983,
+"source": "Jamie_Cullum"
+},
+{
+"answer": "Arlo Parks",
+"value": 12401,
+"source": "Arlo_Parks"
+},
+{
+"answer": "Greyson Chance",
+"value": 4638,
+"source": "Greyson_Chance"
+},
+{
+"answer": "Johnny Orlando",
+"value": 2928,
+"source": "Johnny_Orlando"
+},
+{
+"answer": "MO",
+"value": 9193,
+"source": "MØ"
+},
+{
+"answer": "Bishop Briggs",
+"value": 6044,
+"source": "Bishop_Briggs"
+},
+{
+"answer": "Dinah Jane",
+"value": 9380,
+"source": "Dinah_Jane"
+},
+{
+"answer": "Muni Long",
+"value": 12528,
+"source": "Muni_Long"
+},
+{
+"answer": "Ally Brooke",
+"value": 9295,
+"source": "Ally_Brooke"
+},
+{
+"answer": "Fletcher",
+"value": 5376,
+"source": "Fletcher_(singer)"
+},
+{
+"answer": "Ravyn Lenae",
+"value": 11889,
+"source": "Ravyn_Lenae"
+},
+{
+"answer": "Rag'n'Bone Man",
+"value": 10620,
+"source": "Rag'n'Bone_Man"
+},
+{
+"answer": "Keshi",
+"value": null,
+"source": null
+},
+{
+"answer": "Aloe Blacc",
+"value": 11309,
+"source": "Aloe_Blacc"
+},
+{
+"answer": "Sigrid",
+"value": 6285,
+"source": "Sigrid_(singer)"
+},
+{
+"answer": "Daniel Powter",
+"value": 9156,
+"source": "Daniel_Powter"
+},
+{
+"answer": "Betty Who",
+"value": 2756,
+"source": "Betty_Who"
+},
+{
+"answer": "Sampha",
+"value": 4949,
+"source": "Sampha"
+},
+{
+"answer": "James Bay",
+"value": 8476,
+"source": "James_Bay_(singer)"
+},
+{
+"answer": "Artemas",
+"value": 9393,
+"source": "Artemas_(musician)"
+},
+{
+"answer": "Alec Benjamin",
+"value": 7712,
+"source": "Alec_Benjamin"
+},
+{
+"answer": "Mahalia",
+"value": 3003,
+"source": "Mahalia_(singer)"
+},
+{
+"answer": "Ruel",
+"value": 6476,
+"source": "Ruel_(singer)"
+},
+{
+"answer": "Howie Day",
+"value": 3626,
+"source": "Howie_Day"
+},
+{
+"answer": "Tommy Richman",
+"value": 7247,
+"source": "Tommy_Richman"
+},
+{
+"answer": "Marina Sena",
+"value": 2430,
+"source": "Marina_Sena"
+}
+]
+}

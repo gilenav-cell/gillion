@@ -1,0 +1,1931 @@
+{
+"question": "Name a college or university in the United States",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Harvard",
+"value": 118462,
+"source": "Harvard_University"
+},
+{
+"answer": "Stanford",
+"value": 79947,
+"source": "Stanford_University"
+},
+{
+"answer": "Yale",
+"value": 60880,
+"source": "Yale_University"
+},
+{
+"answer": "MIT",
+"value": 67924,
+"source": "Massachusetts_Institute_of_Technology"
+},
+{
+"answer": "Princeton",
+"value": 52878,
+"source": "Princeton_University"
+},
+{
+"answer": "Notre Dame",
+"value": 42954,
+"source": "University_of_Notre_Dame"
+},
+{
+"answer": "Duke",
+"value": 41756,
+"source": "Duke_University"
+},
+{
+"answer": "Columbia",
+"value": 73857,
+"source": "Columbia_University"
+},
+{
+"answer": "Michigan",
+"value": 40544,
+"source": "University_of_Michigan"
+},
+{
+"answer": "UCLA",
+"value": 38912,
+"source": "University_of_California,_Los_Angeles"
+},
+{
+"answer": "Cornell",
+"value": 43820,
+"source": "Cornell_University"
+},
+{
+"answer": "USC",
+"value": 38698,
+"source": "University_of_Southern_California"
+},
+{
+"answer": "Penn",
+"value": 50944,
+"source": "University_of_Pennsylvania"
+},
+{
+"answer": "Dartmouth",
+"value": 44051,
+"source": "Dartmouth_College"
+},
+{
+"answer": "Brown",
+"value": 43481,
+"source": "Brown_University"
+},
+{
+"answer": "Texas",
+"value": 32227,
+"source": "University_of_Texas_at_Austin"
+},
+{
+"answer": "Penn State",
+"value": 28497,
+"source": "Pennsylvania_State_University"
+},
+{
+"answer": "Ohio State",
+"value": 22754,
+"source": "Ohio_State_University"
+},
+{
+"answer": "NYU",
+"value": 39817,
+"source": "New_York_University"
+},
+{
+"answer": "Northwestern",
+"value": 41983,
+"source": "Northwestern_University"
+},
+{
+"answer": "UC Berkeley",
+"value": 46845,
+"source": "University_of_California,_Berkeley"
+},
+{
+"answer": "Florida",
+"value": 22411,
+"source": "University_of_Florida"
+},
+{
+"answer": "Georgetown",
+"value": 32716,
+"source": "Georgetown_University"
+},
+{
+"answer": "Johns Hopkins",
+"value": 34848,
+"source": "Johns_Hopkins_University"
+},
+{
+"answer": "Vanderbilt",
+"value": 29871,
+"source": "Vanderbilt_University"
+},
+{
+"answer": "Virginia",
+"value": 23172,
+"source": "University_of_Virginia"
+},
+{
+"answer": "Boston University",
+"value": 26057,
+"source": "Boston_University"
+},
+{
+"answer": "Caltech",
+"value": 29492,
+"source": "California_Institute_of_Technology"
+},
+{
+"answer": "North Carolina",
+"value": 21089,
+"source": "University_of_North_Carolina_at_Chapel_Hill"
+},
+{
+"answer": "Chicago",
+"value": 28457,
+"source": "University_of_Chicago"
+},
+{
+"answer": "Texas A&M",
+"value": 33266,
+"source": "Texas_A&M_University"
+},
+{
+"answer": "Alabama",
+"value": 15894,
+"source": "University_of_Alabama"
+},
+{
+"answer": "Virginia Tech",
+"value": 19369,
+"source": "Virginia_Tech"
+},
+{
+"answer": "Rice",
+"value": 21084,
+"source": "Rice_University"
+},
+{
+"answer": "Georgia",
+"value": 15828,
+"source": "University_of_Georgia"
+},
+{
+"answer": "Purdue",
+"value": 30719,
+"source": "Purdue_University"
+},
+{
+"answer": "Washington",
+"value": 24282,
+"source": "University_of_Washington"
+},
+{
+"answer": "Illinois",
+"value": 27059,
+"source": "University_of_Illinois_Urbana-Champaign"
+},
+{
+"answer": "Miami",
+"value": 22296,
+"source": "University_of_Miami"
+},
+{
+"answer": "Auburn",
+"value": 19371,
+"source": "Auburn_University"
+},
+{
+"answer": "LSU",
+"value": 18539,
+"source": "Louisiana_State_University"
+},
+{
+"answer": "Boston College",
+"value": 15519,
+"source": "Boston_College"
+},
+{
+"answer": "Wisconsin",
+"value": 20459,
+"source": "University_of_Wisconsin–Madison"
+},
+{
+"answer": "BYU",
+"value": 32020,
+"source": "Brigham_Young_University"
+},
+{
+"answer": "Clemson",
+"value": 15175,
+"source": "Clemson_University"
+},
+{
+"answer": "Florida State",
+"value": 15686,
+"source": "Florida_State_University"
+},
+{
+"answer": "Rutgers",
+"value": 30787,
+"source": "Rutgers_University"
+},
+{
+"answer": "Indiana",
+"value": 16020,
+"source": "Indiana_University_Bloomington"
+},
+{
+"answer": "Arizona State",
+"value": 20589,
+"source": "Arizona_State_University"
+},
+{
+"answer": "Minnesota",
+"value": 15928,
+"source": "University_of_Minnesota"
+},
+{
+"answer": "Syracuse",
+"value": 22512,
+"source": "Syracuse_University"
+},
+{
+"answer": "Ole Miss",
+"value": 17346,
+"source": "University_of_Mississippi"
+},
+{
+"answer": "Michigan State",
+"value": 14476,
+"source": "Michigan_State_University"
+},
+{
+"answer": "Tennessee",
+"value": 12538,
+"source": "University_of_Tennessee"
+},
+{
+"answer": "Villanova",
+"value": 23311,
+"source": "Villanova_University"
+},
+{
+"answer": "Liberty",
+"value": 33559,
+"source": "Liberty_University"
+},
+{
+"answer": "Army",
+"value": 43213,
+"source": "United_States_Military_Academy"
+},
+{
+"answer": "SMU",
+"value": 18430,
+"source": "Southern_Methodist_University"
+},
+{
+"answer": "William & Mary",
+"value": 32520,
+"source": "College_of_William_&_Mary"
+},
+{
+"answer": "Carnegie Mellon",
+"value": 42919,
+"source": "Carnegie_Mellon_University"
+},
+{
+"answer": "Howard",
+"value": 26611,
+"source": "Howard_University"
+},
+{
+"answer": "Arizona",
+"value": 14935,
+"source": "University_of_Arizona"
+},
+{
+"answer": "Maryland",
+"value": 17686,
+"source": "University_of_Maryland,_College_Park"
+},
+{
+"answer": "Missouri",
+"value": 13810,
+"source": "University_of_Missouri"
+},
+{
+"answer": "Wake Forest",
+"value": 19750,
+"source": "Wake_Forest_University"
+},
+{
+"answer": "Baylor",
+"value": 15070,
+"source": "Baylor_University"
+},
+{
+"answer": "Juilliard",
+"value": 41626,
+"source": "Juilliard_School"
+},
+{
+"answer": "Iowa",
+"value": 12014,
+"source": "University_of_Iowa"
+},
+{
+"answer": "South Carolina",
+"value": 12701,
+"source": "University_of_South_Carolina"
+},
+{
+"answer": "Vassar",
+"value": 33536,
+"source": "Vassar_College"
+},
+{
+"answer": "Colorado",
+"value": 12830,
+"source": "University_of_Colorado_Boulder"
+},
+{
+"answer": "Oklahoma",
+"value": 10148,
+"source": "University_of_Oklahoma"
+},
+{
+"answer": "Tufts",
+"value": 27127,
+"source": "Tufts_University"
+},
+{
+"answer": "Oregon",
+"value": 10558,
+"source": "University_of_Oregon"
+},
+{
+"answer": "Emory",
+"value": 18564,
+"source": "Emory_University"
+},
+{
+"answer": "Tulane",
+"value": 18159,
+"source": "Tulane_University"
+},
+{
+"answer": "TCU",
+"value": 13593,
+"source": "Texas_Christian_University"
+},
+{
+"answer": "Georgia Tech",
+"value": 17190,
+"source": "Georgia_Tech"
+},
+{
+"answer": "Wesleyan",
+"value": 26011,
+"source": "Wesleyan_University"
+},
+{
+"answer": "Pittsburgh",
+"value": 13379,
+"source": "University_of_Pittsburgh"
+},
+{
+"answer": "Berklee",
+"value": 24162,
+"source": "Berklee_College_of_Music"
+},
+{
+"answer": "Texas Tech",
+"value": 12087,
+"source": "Texas_Tech_University"
+},
+{
+"answer": "Navy",
+"value": 18289,
+"source": "United_States_Naval_Academy"
+},
+{
+"answer": "Kansas",
+"value": 9609,
+"source": "University_of_Kansas"
+},
+{
+"answer": "Utah",
+"value": 11127,
+"source": "University_of_Utah"
+},
+{
+"answer": "Amherst",
+"value": 18410,
+"source": "Amherst_College"
+},
+{
+"answer": "Xavier",
+"value": 12659,
+"source": "Xavier_University"
+},
+{
+"answer": "Williams",
+"value": 17929,
+"source": "Williams_College"
+},
+{
+"answer": "Kentucky",
+"value": 8934,
+"source": "University_of_Kentucky"
+},
+{
+"answer": "Spelman",
+"value": 13695,
+"source": "Spelman_College"
+},
+{
+"answer": "Brandeis",
+"value": 16328,
+"source": "Brandeis_University"
+},
+{
+"answer": "Gonzaga",
+"value": 11695,
+"source": "Gonzaga_University"
+},
+{
+"answer": "NC State",
+"value": 12124,
+"source": "North_Carolina_State_University"
+},
+{
+"answer": "George Mason",
+"value": 14062,
+"source": "George_Mason_University"
+},
+{
+"answer": "Temple",
+"value": 21515,
+"source": "Temple_University"
+},
+{
+"answer": "UConn",
+"value": 10844,
+"source": "University_of_Connecticut"
+},
+{
+"answer": "Nebraska",
+"value": 8054,
+"source": "University_of_Nebraska–Lincoln"
+},
+{
+"answer": "Morehouse",
+"value": 12505,
+"source": "Morehouse_College"
+},
+{
+"answer": "Houston",
+"value": 9679,
+"source": "University_of_Houston"
+},
+{
+"answer": "Marquette",
+"value": 10973,
+"source": "Marquette_University"
+},
+{
+"answer": "Fordham",
+"value": 20297,
+"source": "Fordham_University"
+},
+{
+"answer": "Mississippi State",
+"value": 8111,
+"source": "Mississippi_State_University"
+},
+{
+"answer": "Arkansas",
+"value": 7767,
+"source": "University_of_Arkansas"
+},
+{
+"answer": "Swarthmore",
+"value": 13596,
+"source": "Swarthmore_College"
+},
+{
+"answer": "Air Force",
+"value": 12225,
+"source": "United_States_Air_Force_Academy"
+},
+{
+"answer": "James Madison",
+"value": 11247,
+"source": "James_Madison_University"
+},
+{
+"answer": "American",
+"value": 27513,
+"source": "American_University"
+},
+{
+"answer": "West Virginia",
+"value": 8412,
+"source": "West_Virginia_University"
+},
+{
+"answer": "George Washington",
+"value": 25107,
+"source": "George_Washington_University"
+},
+{
+"answer": "UC San Diego",
+"value": 12681,
+"source": "University_of_California,_San_Diego"
+},
+{
+"answer": "Louisville",
+"value": 6802,
+"source": "University_of_Louisville"
+},
+{
+"answer": "Old Dominion",
+"value": 10438,
+"source": "Old_Dominion_University"
+},
+{
+"answer": "Bowdoin",
+"value": 27389,
+"source": "Bowdoin_College"
+},
+{
+"answer": "UC Davis",
+"value": 11605,
+"source": "University_of_California,_Davis"
+},
+{
+"answer": "Sarah Lawrence",
+"value": 26834,
+"source": "Sarah_Lawrence_College"
+},
+{
+"answer": "Northeastern",
+"value": 17147,
+"source": "Northeastern_University"
+},
+{
+"answer": "Oregon State",
+"value": 11681,
+"source": "Oregon_State_University"
+},
+{
+"answer": "The Citadel",
+"value": 22772,
+"source": "The_Citadel"
+},
+{
+"answer": "Drexel",
+"value": 12267,
+"source": "Drexel_University"
+},
+{
+"answer": "UC Santa Barbara",
+"value": 10184,
+"source": "University_of_California,_Santa_Barbara"
+},
+{
+"answer": "Loyola Marymount",
+"value": 20184,
+"source": "Loyola_Marymount_University"
+},
+{
+"answer": "Creighton",
+"value": 6914,
+"source": "Creighton_University"
+},
+{
+"answer": "Oberlin",
+"value": 19772,
+"source": "Oberlin_College"
+},
+{
+"answer": "UC Irvine",
+"value": 9860,
+"source": "University_of_California,_Irvine"
+},
+{
+"answer": "The New School",
+"value": 19272,
+"source": "The_New_School"
+},
+{
+"answer": "Bryn Mawr",
+"value": 19253,
+"source": "Bryn_Mawr_College"
+},
+{
+"answer": "St. John's",
+"value": 11354,
+"source": "St._John's_University_(New_York_City)"
+},
+{
+"answer": "Barnard",
+"value": 18116,
+"source": "Barnard_College"
+},
+{
+"answer": "Washington State",
+"value": 9668,
+"source": "Washington_State_University"
+},
+{
+"answer": "Wellesley",
+"value": 17857,
+"source": "Wellesley_College"
+},
+{
+"answer": "UCF",
+"value": 11633,
+"source": "University_of_Central_Florida"
+},
+{
+"answer": "Tuskegee",
+"value": 14449,
+"source": "Tuskegee_University"
+},
+{
+"answer": "VCU",
+"value": 7041,
+"source": "Virginia_Commonwealth_University"
+},
+{
+"answer": "Hofstra",
+"value": 16783,
+"source": "Hofstra_University"
+},
+{
+"answer": "Emerson",
+"value": 16499,
+"source": "Emerson_College"
+},
+{
+"answer": "San Diego State",
+"value": 8853,
+"source": "San_Diego_State_University"
+},
+{
+"answer": "Iowa State",
+"value": 9468,
+"source": "Iowa_State_University"
+},
+{
+"answer": "Holy Cross",
+"value": 15970,
+"source": "College_of_the_Holy_Cross"
+},
+{
+"answer": "Washington University in St. Louis",
+"value": 15834,
+"source": "Washington_University_in_St._Louis"
+},
+{
+"answer": "Pepperdine",
+"value": 17584,
+"source": "Pepperdine_University"
+},
+{
+"answer": "Miami University",
+"value": 15293,
+"source": "Miami_University"
+},
+{
+"answer": "Pace",
+"value": 15215,
+"source": "Pace_University"
+},
+{
+"answer": "USF",
+"value": 10363,
+"source": "University_of_South_Florida"
+},
+{
+"answer": "Smith College",
+"value": 15132,
+"source": "Smith_College"
+},
+{
+"answer": "Binghamton",
+"value": 15116,
+"source": "Binghamton_University"
+},
+{
+"answer": "Stony Brook",
+"value": 14781,
+"source": "Stony_Brook_University"
+},
+{
+"answer": "Cincinnati",
+"value": 8451,
+"source": "University_of_Cincinnati"
+},
+{
+"answer": "Texas State",
+"value": 14353,
+"source": "Texas_State_University"
+},
+{
+"answer": "Case Western Reserve",
+"value": 13694,
+"source": "Case_Western_Reserve_University"
+},
+{
+"answer": "Washington and Lee",
+"value": 13146,
+"source": "Washington_and_Lee_University"
+},
+{
+"answer": "Wayne State",
+"value": 12929,
+"source": "Wayne_State_University"
+},
+{
+"answer": "Sewanee",
+"value": 12720,
+"source": "Sewanee:_The_University_of_the_South"
+},
+{
+"answer": "Denison",
+"value": 12561,
+"source": "Denison_University"
+},
+{
+"answer": "DePaul",
+"value": 14354,
+"source": "DePaul_University"
+},
+{
+"answer": "Elon",
+"value": 12557,
+"source": "Elon_University"
+},
+{
+"answer": "Oklahoma State",
+"value": 7802,
+"source": "Oklahoma_State_University"
+},
+{
+"answer": "Skidmore",
+"value": 12524,
+"source": "Skidmore_College"
+},
+{
+"answer": "Colgate",
+"value": 12189,
+"source": "Colgate_University"
+},
+{
+"answer": "Butler",
+"value": 5087,
+"source": "Butler_University"
+},
+{
+"answer": "Richmond",
+"value": 5800,
+"source": "University_of_Richmond"
+},
+{
+"answer": "Occidental",
+"value": 12085,
+"source": "Occidental_College"
+},
+{
+"answer": "Kenyon",
+"value": 11844,
+"source": "Kenyon_College"
+},
+{
+"answer": "Lehigh",
+"value": 11820,
+"source": "Lehigh_University"
+},
+{
+"answer": "Yeshiva",
+"value": 11700,
+"source": "Yeshiva_University"
+},
+{
+"answer": "Kent State",
+"value": 11144,
+"source": "Kent_State_University"
+},
+{
+"answer": "Mount Holyoke",
+"value": 11543,
+"source": "Mount_Holyoke_College"
+},
+{
+"answer": "Delaware",
+"value": 8697,
+"source": "University_of_Delaware"
+},
+{
+"answer": "Reed College",
+"value": 11197,
+"source": "Reed_College"
+},
+{
+"answer": "Seton Hall",
+"value": 7192,
+"source": "Seton_Hall_University"
+},
+{
+"answer": "Hamilton",
+"value": 10723,
+"source": "Hamilton_College"
+},
+{
+"answer": "Pomona",
+"value": 10701,
+"source": "Pomona_College"
+},
+{
+"answer": "Buffalo",
+"value": 10639,
+"source": "University_at_Buffalo"
+},
+{
+"answer": "Middlebury",
+"value": 10623,
+"source": "Middlebury_College"
+},
+{
+"answer": "Haverford",
+"value": 10469,
+"source": "Haverford_College"
+},
+{
+"answer": "Utah Valley",
+"value": 10422,
+"source": "Utah_Valley_University"
+},
+{
+"answer": "Vermont",
+"value": 7859,
+"source": "University_of_Vermont"
+},
+{
+"answer": "Kansas State",
+"value": 6371,
+"source": "Kansas_State_University"
+},
+{
+"answer": "Marshall",
+"value": 9365,
+"source": "Marshall_University"
+},
+{
+"answer": "Oral Roberts",
+"value": 10012,
+"source": "Oral_Roberts_University"
+},
+{
+"answer": "Florida A&M",
+"value": 8295,
+"source": "Florida_A&M_University"
+},
+{
+"answer": "New Mexico",
+"value": 7636,
+"source": "University_of_New_Mexico"
+},
+{
+"answer": "Appalachian State",
+"value": 8607,
+"source": "Appalachian_State_University"
+},
+{
+"answer": "Ball State",
+"value": 9570,
+"source": "Ball_State_University"
+},
+{
+"answer": "Lipscomb",
+"value": 9607,
+"source": "Lipscomb_University"
+},
+{
+"answer": "Rollins",
+"value": 9563,
+"source": "Rollins_College"
+},
+{
+"answer": "Ohio University",
+"value": 9560,
+"source": "Ohio_University"
+},
+{
+"answer": "Montana",
+"value": 6890,
+"source": "University_of_Montana"
+},
+{
+"answer": "Florida International",
+"value": 9262,
+"source": "Florida_International_University"
+},
+{
+"answer": "North Texas",
+"value": 9127,
+"source": "University_of_North_Texas"
+},
+{
+"answer": "Hampton",
+"value": 8044,
+"source": "Hampton_University"
+},
+{
+"answer": "Cooper Union",
+"value": 9024,
+"source": "Cooper_Union"
+},
+{
+"answer": "Grand Canyon University",
+"value": 8962,
+"source": "Grand_Canyon_University"
+},
+{
+"answer": "Maine",
+"value": 6896,
+"source": "University_of_Maine"
+},
+{
+"answer": "UNLV",
+"value": 6558,
+"source": "University_of_Nevada,_Las_Vegas"
+},
+{
+"answer": "Colby",
+"value": 8598,
+"source": "Colby_College"
+},
+{
+"answer": "Bucknell",
+"value": 8567,
+"source": "Bucknell_University"
+},
+{
+"answer": "UC Santa Cruz",
+"value": 8435,
+"source": "University_of_California,_Santa_Cruz"
+},
+{
+"answer": "Santa Clara",
+"value": 9613,
+"source": "Santa_Clara_University"
+},
+{
+"answer": "Stetson",
+"value": 8317,
+"source": "Stetson_University"
+},
+{
+"answer": "Wyoming",
+"value": 6676,
+"source": "University_of_Wyoming"
+},
+{
+"answer": "Quinnipiac",
+"value": 8310,
+"source": "Quinnipiac_University"
+},
+{
+"answer": "Boise State",
+"value": 5394,
+"source": "Boise_State_University"
+},
+{
+"answer": "San Jose State",
+"value": 8883,
+"source": "San_Jose_State_University"
+},
+{
+"answer": "Dickinson",
+"value": 8270,
+"source": "Dickinson_College"
+},
+{
+"answer": "Rochester",
+"value": 8228,
+"source": "University_of_Rochester"
+},
+{
+"answer": "Davidson",
+"value": 8220,
+"source": "Davidson_College"
+},
+{
+"answer": "Troy",
+"value": 8152,
+"source": "Troy_University"
+},
+{
+"answer": "Georgia State",
+"value": 8095,
+"source": "Georgia_State_University"
+},
+{
+"answer": "East Carolina",
+"value": 7481,
+"source": "East_Carolina_University"
+},
+{
+"answer": "High Point",
+"value": 7990,
+"source": "High_Point_University"
+},
+{
+"answer": "North Carolina A&T",
+"value": 7083,
+"source": "North_Carolina_A&T_State_University"
+},
+{
+"answer": "Babson",
+"value": 7978,
+"source": "Babson_College"
+},
+{
+"answer": "Furman",
+"value": 7947,
+"source": "Furman_University"
+},
+{
+"answer": "Fresno State",
+"value": 4862,
+"source": "California_State_University,_Fresno"
+},
+{
+"answer": "Grinnell",
+"value": 7745,
+"source": "Grinnell_College"
+},
+{
+"answer": "Providence",
+"value": 5469,
+"source": "Providence_College"
+},
+{
+"answer": "Claremont McKenna",
+"value": 7717,
+"source": "Claremont_McKenna_College"
+},
+{
+"answer": "Bowling Green",
+"value": 7497,
+"source": "Bowling_Green_State_University"
+},
+{
+"answer": "Belmont",
+"value": 7577,
+"source": "Belmont_University"
+},
+{
+"answer": "Long Beach State",
+"value": 7479,
+"source": "California_State_University,_Long_Beach"
+},
+{
+"answer": "Hampden-Sydney",
+"value": 7394,
+"source": "Hampden–Sydney_College"
+},
+{
+"answer": "Ithaca College",
+"value": 7271,
+"source": "Ithaca_College"
+},
+{
+"answer": "Colorado State",
+"value": 7649,
+"source": "Colorado_State_University"
+},
+{
+"answer": "Towson",
+"value": 7213,
+"source": "Towson_University"
+},
+{
+"answer": "Loyola Chicago",
+"value": 7933,
+"source": "Loyola_University_Chicago"
+},
+{
+"answer": "Idaho",
+"value": 6889,
+"source": "University_of_Idaho"
+},
+{
+"answer": "Sacred Heart",
+"value": 6887,
+"source": "Sacred_Heart_University"
+},
+{
+"answer": "Montana State",
+"value": 6873,
+"source": "Montana_State_University"
+},
+{
+"answer": "Bates",
+"value": 6812,
+"source": "Bates_College"
+},
+{
+"answer": "Nevada",
+"value": 5306,
+"source": "University_of_Nevada,_Reno"
+},
+{
+"answer": "Union College",
+"value": 6786,
+"source": "Union_College"
+},
+{
+"answer": "Florida Atlantic",
+"value": 6772,
+"source": "Florida_Atlantic_University"
+},
+{
+"answer": "Albany",
+"value": 6764,
+"source": "University_at_Albany"
+},
+{
+"answer": "Carleton",
+"value": 6749,
+"source": "Carleton_College"
+},
+{
+"answer": "Texas Southern",
+"value": 6725,
+"source": "Texas_Southern_University"
+},
+{
+"answer": "University of San Diego",
+"value": 6678,
+"source": "University_of_San_Diego"
+},
+{
+"answer": "Duquesne",
+"value": 6652,
+"source": "Duquesne_University"
+},
+{
+"answer": "North Dakota State",
+"value": 6574,
+"source": "North_Dakota_State_University"
+},
+{
+"answer": "Alaska",
+"value": 5073,
+"source": "University_of_Alaska_Fairbanks"
+},
+{
+"answer": "Prairie View A&M",
+"value": 6416,
+"source": "Prairie_View_A&M_University"
+},
+{
+"answer": "Colorado School of Mines",
+"value": 6392,
+"source": "Colorado_School_of_Mines"
+},
+{
+"answer": "New Hampshire",
+"value": 5342,
+"source": "University_of_New_Hampshire"
+},
+{
+"answer": "Memphis",
+"value": 4519,
+"source": "University_of_Memphis"
+},
+{
+"answer": "Utah State",
+"value": 6740,
+"source": "Utah_State_University"
+},
+{
+"answer": "Stevens Institute of Technology",
+"value": 6370,
+"source": "Stevens_Institute_of_Technology"
+},
+{
+"answer": "Gallaudet",
+"value": 6367,
+"source": "Gallaudet_University"
+},
+{
+"answer": "San Francisco",
+"value": 6295,
+"source": "University_of_San_Francisco"
+},
+{
+"answer": "UTEP",
+"value": 6280,
+"source": "University_of_Texas_at_El_Paso"
+},
+{
+"answer": "Dayton",
+"value": 4337,
+"source": "University_of_Dayton"
+},
+{
+"answer": "Coastal Carolina",
+"value": 5871,
+"source": "Coastal_Carolina_University"
+},
+{
+"answer": "Lafayette",
+"value": 6234,
+"source": "Lafayette_College"
+},
+{
+"answer": "Hawaii",
+"value": 4593,
+"source": "University_of_Hawaiʻi"
+},
+{
+"answer": "Coast Guard Academy",
+"value": 6234,
+"source": "United_States_Coast_Guard_Academy"
+},
+{
+"answer": "Akron",
+"value": 5950,
+"source": "University_of_Akron"
+},
+{
+"answer": "Fisk",
+"value": 6169,
+"source": "Fisk_University"
+},
+{
+"answer": "Southern University",
+"value": 6159,
+"source": "Southern_University"
+},
+{
+"answer": "Denver",
+"value": 6114,
+"source": "University_of_Denver"
+},
+{
+"answer": "Montclair State",
+"value": 6087,
+"source": "Montclair_State_University"
+},
+{
+"answer": "Macalester",
+"value": 6075,
+"source": "Macalester_College"
+},
+{
+"answer": "UMass",
+"value": 5036,
+"source": "University_of_Massachusetts"
+},
+{
+"answer": "Kennesaw State",
+"value": 6004,
+"source": "Kennesaw_State_University"
+},
+{
+"answer": "Savannah College of Art and Design",
+"value": 5996,
+"source": "Savannah_College_of_Art_and_Design"
+},
+{
+"answer": "Illinois State",
+"value": 5934,
+"source": "Illinois_State_University"
+},
+{
+"answer": "RIT",
+"value": 5906,
+"source": "Rochester_Institute_of_Technology"
+},
+{
+"answer": "Marist",
+"value": 5877,
+"source": "Marist_University"
+},
+{
+"answer": "Franklin & Marshall",
+"value": 5862,
+"source": "Franklin_&_Marshall_College"
+},
+{
+"answer": "Saint Louis",
+"value": 6302,
+"source": "Saint_Louis_University"
+},
+{
+"answer": "Mercer",
+"value": 5797,
+"source": "Mercer_University"
+},
+{
+"answer": "Georgia Southern",
+"value": 5788,
+"source": "Georgia_Southern_University"
+},
+{
+"answer": "Harvey Mudd",
+"value": 5685,
+"source": "Harvey_Mudd_College"
+},
+{
+"answer": "Cal State Fullerton",
+"value": 5680,
+"source": "California_State_University,_Fullerton"
+},
+{
+"answer": "Northern Illinois",
+"value": 5674,
+"source": "Northern_Illinois_University"
+},
+{
+"answer": "Missouri State",
+"value": 5582,
+"source": "Missouri_State_University"
+},
+{
+"answer": "Bentley",
+"value": 5529,
+"source": "Bentley_University"
+},
+{
+"answer": "Louisiana-Lafayette",
+"value": 5527,
+"source": "University_of_Louisiana_at_Lafayette"
+},
+{
+"answer": "UC Riverside",
+"value": 5519,
+"source": "University_of_California,_Riverside"
+},
+{
+"answer": "Manhattan College",
+"value": 5444,
+"source": "Manhattan_University"
+},
+{
+"answer": "UNC Charlotte",
+"value": 5404,
+"source": "University_of_North_Carolina_at_Charlotte"
+},
+{
+"answer": "Western Michigan",
+"value": 5418,
+"source": "Western_Michigan_University"
+},
+{
+"answer": "Drake",
+"value": 5403,
+"source": "Drake_University"
+},
+{
+"answer": "Wofford",
+"value": 5402,
+"source": "Wofford_College"
+},
+{
+"answer": "Morgan State",
+"value": 5388,
+"source": "Morgan_State_University"
+},
+{
+"answer": "Rowan",
+"value": 5316,
+"source": "Rowan_University"
+},
+{
+"answer": "Grand Valley State",
+"value": 5260,
+"source": "Grand_Valley_State_University"
+},
+{
+"answer": "Northern Arizona",
+"value": 5232,
+"source": "Northern_Arizona_University"
+},
+{
+"answer": "Fairfield",
+"value": 5218,
+"source": "Fairfield_University"
+},
+{
+"answer": "New Mexico State",
+"value": 5162,
+"source": "New_Mexico_State_University"
+},
+{
+"answer": "Grambling",
+"value": 4256,
+"source": "Grambling_State_University"
+},
+{
+"answer": "Eastern Michigan",
+"value": 5305,
+"source": "Eastern_Michigan_University"
+},
+{
+"answer": "Sacramento State",
+"value": 5050,
+"source": "California_State_University,_Sacramento"
+},
+{
+"answer": "Seattle University",
+"value": 4872,
+"source": "Seattle_University"
+},
+{
+"answer": "Tennessee State",
+"value": 4857,
+"source": "Tennessee_State_University"
+},
+{
+"answer": "Valparaiso",
+"value": 4784,
+"source": "Valparaiso_University"
+},
+{
+"answer": "Southern Miss",
+"value": 4672,
+"source": "University_of_Southern_Mississippi"
+},
+{
+"answer": "Stephen F. Austin",
+"value": 4644,
+"source": "Stephen_F._Austin_State_University"
+},
+{
+"answer": "Tulsa",
+"value": 4625,
+"source": "University_of_Tulsa"
+},
+{
+"answer": "Murray State",
+"value": 4616,
+"source": "Murray_State_University"
+},
+{
+"answer": "Sam Houston State",
+"value": 4534,
+"source": "Sam_Houston_State_University"
+},
+{
+"answer": "Rhode Island",
+"value": 4531,
+"source": "University_of_Rhode_Island"
+},
+{
+"answer": "Jackson State",
+"value": 4501,
+"source": "Jackson_State_University"
+},
+{
+"answer": "Saint Joseph's",
+"value": 4487,
+"source": "Saint_Joseph's_University"
+},
+{
+"answer": "Gettysburg",
+"value": 4474,
+"source": "Gettysburg_College"
+},
+{
+"answer": "Central Michigan",
+"value": 4510,
+"source": "Central_Michigan_University"
+},
+{
+"answer": "La Salle",
+"value": 4449,
+"source": "La_Salle_University"
+},
+{
+"answer": "Wichita State",
+"value": 4349,
+"source": "Wichita_State_University"
+},
+{
+"answer": "Worcester Polytechnic",
+"value": 4329,
+"source": "Worcester_Polytechnic_Institute"
+},
+{
+"answer": "Oakland University",
+"value": 4327,
+"source": "Oakland_University"
+},
+{
+"answer": "Wright State",
+"value": 4298,
+"source": "Wright_State_University"
+},
+{
+"answer": "North Dakota",
+"value": 4291,
+"source": "University_of_North_Dakota"
+},
+{
+"answer": "Portland State",
+"value": 4287,
+"source": "Portland_State_University"
+},
+{
+"answer": "Abilene Christian",
+"value": 4247,
+"source": "Abilene_Christian_University"
+},
+{
+"answer": "Radford",
+"value": 4231,
+"source": "Radford_University"
+},
+{
+"answer": "Western Kentucky",
+"value": 4217,
+"source": "Western_Kentucky_University"
+},
+{
+"answer": "Western Carolina",
+"value": 4200,
+"source": "Western_Carolina_University"
+},
+{
+"answer": "NJIT",
+"value": 4154,
+"source": "New_Jersey_Institute_of_Technology"
+},
+{
+"answer": "Toledo",
+"value": 3614,
+"source": "University_of_Toledo"
+},
+{
+"answer": "Alabama State",
+"value": 4142,
+"source": "Alabama_State_University"
+},
+{
+"answer": "Virginia State",
+"value": 4091,
+"source": "Virginia_State_University"
+},
+{
+"answer": "Bryant",
+"value": 4064,
+"source": "Bryant_University"
+},
+{
+"answer": "Weber State",
+"value": 3990,
+"source": "Weber_State_University"
+},
+{
+"answer": "Louisiana Tech",
+"value": 3974,
+"source": "Louisiana_Tech_University"
+},
+{
+"answer": "Bradley",
+"value": 3974,
+"source": "Bradley_University"
+},
+{
+"answer": "Pitzer",
+"value": 3920,
+"source": "Pitzer_College"
+},
+{
+"answer": "Indiana State",
+"value": 3890,
+"source": "Indiana_State_University"
+},
+{
+"answer": "Connecticut College",
+"value": 3887,
+"source": "Connecticut_College"
+},
+{
+"answer": "Bethune-Cookman",
+"value": 3831,
+"source": "Bethune–Cookman_University"
+},
+{
+"answer": "Alabama A&M",
+"value": 3815,
+"source": "Alabama_A&M_University"
+},
+{
+"answer": "Youngstown State",
+"value": 3792,
+"source": "Youngstown_State_University"
+},
+{
+"answer": "Norfolk State",
+"value": 2567,
+"source": "Norfolk_State_University"
+},
+{
+"answer": "UMBC",
+"value": 3788,
+"source": "University_of_Maryland,_Baltimore_County"
+},
+{
+"answer": "Western Washington",
+"value": 3682,
+"source": "Western_Washington_University"
+},
+{
+"answer": "UC Merced",
+"value": 3670,
+"source": "University_of_California,_Merced"
+},
+{
+"answer": "Florida Gulf Coast",
+"value": 3660,
+"source": "Florida_Gulf_Coast_University"
+},
+{
+"answer": "Scripps",
+"value": 3648,
+"source": "Scripps_College"
+},
+{
+"answer": "Siena",
+"value": 3580,
+"source": "Siena_University_(New_York)"
+},
+{
+"answer": "Morehead State",
+"value": 3573,
+"source": "Morehead_State_University"
+},
+{
+"answer": "Rider",
+"value": 3515,
+"source": "Rider_University"
+},
+{
+"answer": "South Dakota State",
+"value": 3495,
+"source": "South_Dakota_State_University"
+},
+{
+"answer": "Idaho State",
+"value": 3484,
+"source": "Idaho_State_University"
+},
+{
+"answer": "Robert Morris",
+"value": 3445,
+"source": "Robert_Morris_University"
+},
+{
+"answer": "Cleveland State",
+"value": 3432,
+"source": "Cleveland_State_University"
+},
+{
+"answer": "Detroit Mercy",
+"value": 3411,
+"source": "University_of_Detroit_Mercy"
+},
+{
+"answer": "Suffolk",
+"value": 3370,
+"source": "Suffolk_University"
+},
+{
+"answer": "Iona",
+"value": 3369,
+"source": "Iona_University"
+},
+{
+"answer": "Arkansas State",
+"value": 3340,
+"source": "Arkansas_State_University"
+},
+{
+"answer": "North Florida",
+"value": 3332,
+"source": "University_of_North_Florida"
+},
+{
+"answer": "Monmouth",
+"value": 3269,
+"source": "Monmouth_University"
+},
+{
+"answer": "Christopher Newport",
+"value": 3263,
+"source": "Christopher_Newport_University"
+},
+{
+"answer": "Longwood",
+"value": 3255,
+"source": "Longwood_University"
+},
+{
+"answer": "UNC Wilmington",
+"value": 3252,
+"source": "University_of_North_Carolina_Wilmington"
+},
+{
+"answer": "St. Bonaventure",
+"value": 3212,
+"source": "St._Bonaventure_University"
+},
+{
+"answer": "Portland",
+"value": 3182,
+"source": "University_of_Portland"
+},
+{
+"answer": "South Alabama",
+"value": 3131,
+"source": "University_of_South_Alabama"
+},
+{
+"answer": "Middle Tennessee",
+"value": 3118,
+"source": "Middle_Tennessee"
+},
+{
+"answer": "Delaware State",
+"value": 3101,
+"source": "Delaware_State_University"
+},
+{
+"answer": "Simmons",
+"value": 3074,
+"source": "Simmons_University"
+},
+{
+"answer": "UMass Lowell",
+"value": 3073,
+"source": "University_of_Massachusetts_Lowell"
+},
+{
+"answer": "South Dakota",
+"value": 2988,
+"source": "University_of_South_Dakota"
+},
+{
+"answer": "UNC Greensboro",
+"value": 2952,
+"source": "University_of_North_Carolina_at_Greensboro"
+},
+{
+"answer": "Northern Colorado",
+"value": 2944,
+"source": "University_of_Northern_Colorado"
+},
+{
+"answer": "Mary Washington",
+"value": 2934,
+"source": "University_of_Mary_Washington"
+},
+{
+"answer": "Chattanooga",
+"value": 2770,
+"source": "University_of_Tennessee_at_Chattanooga"
+},
+{
+"answer": "Eastern Washington",
+"value": 2714,
+"source": "Eastern_Washington_University"
+},
+{
+"answer": "Canisius",
+"value": 2706,
+"source": "Canisius_University"
+},
+{
+"answer": "Northern Iowa",
+"value": 2660,
+"source": "University_of_Northern_Iowa"
+},
+{
+"answer": "Randolph-Macon",
+"value": 2615,
+"source": "Randolph–Macon_College"
+},
+{
+"answer": "Niagara",
+"value": 2568,
+"source": "Niagara_University"
+},
+{
+"answer": "Pacific",
+"value": 2542,
+"source": "George_Fox_University"
+},
+{
+"answer": "Southern Utah",
+"value": 2476,
+"source": "Southern_Utah_University"
+},
+{
+"answer": "Eastern Kentucky",
+"value": 2367,
+"source": "Eastern_Kentucky_University"
+},
+{
+"answer": "Virginia Union",
+"value": 2310,
+"source": "Virginia_Union_University"
+},
+{
+"answer": "Bellarmine",
+"value": 2294,
+"source": "Bellarmine_University"
+},
+{
+"answer": "Cal Poly",
+"value": 2019,
+"source": "Cal_Poly"
+},
+{
+"answer": "Coppin State",
+"value": 1976,
+"source": "Coppin_State_University"
+},
+{
+"answer": "Northern Kentucky",
+"value": 1853,
+"source": "Northern_Kentucky_University"
+},
+{
+"answer": "Southern Illinois",
+"value": 1587,
+"source": "Southern_Illinois_University"
+},
+{
+"answer": "Catholic University",
+"value": 1340,
+"source": "Catholic_higher_education"
+},
+{
+"answer": "Trinity College",
+"value": 470,
+"source": "Trinity_College"
+},
+{
+"answer": "UAB",
+"value": 245,
+"source": "UAB"
+},
+{
+"answer": "VMI",
+"value": 220,
+"source": "VMI"
+},
+{
+"answer": "Saint Mary's",
+"value": 200,
+"source": "Saint_Mary's_University"
+},
+{
+"answer": "UTSA",
+"value": 134,
+"source": "UTSA"
+},
+{
+"answer": "Merchant Marine Academy",
+"value": 108,
+"source": "Merchant_Marine_Academy"
+},
+{
+"answer": "Rensselaer",
+"value": 81,
+"source": "Rensselaer"
+},
+{
+"answer": "RISD",
+"value": 80,
+"source": "RISD"
+}
+]
+}

@@ -1,0 +1,130 @@
+124	d_hnames	Name a first name that starts with the letter H (boy or girl)
+127	d_nintendo	Name a video game or game series published by Nintendo (one answer per series or game)
+127	d_nnames	Name a first name that starts with the letter N (boy or girl)
+133	d_funnywomen	Name a famous funny woman (a stand-up, sketch comic or comedy actress)
+136	d_twotoms	Name a movie starring Tom Hanks or Tom Cruise
+137	d_gnames	Name a first name that starts with the letter G (boy or girl)
+138	d_snlmen	Name a man who has been a cast member on Saturday Night Live
+138	d_tnames	Name a first name that starts with the letter T (boy or girl)
+145	d_livingroom	Name something you would find in a living room
+147	d_90ssitcom	Name a live-action TV sitcom that aired new episodes in the 1990s
+148	d_bodyparts	Name a part of the human body you can see from the outside
+148	d_pnames	Name a first name that starts with the letter P (boy or girl)
+155	d_bedroom	Name something you would find in a bedroom
+155	d_enames	Name a first name that starts with the letter E (boy or girl)
+156	d_womenathletes	Name a famous woman athlete (any sport, any era)
+156	d_wnames	Name a first name that starts with the letter W (boy or girl)
+158	d_breakfast	Name something people eat or drink at breakfast
+159	d_countrymen	Name a solo country music singer who is a man
+161	d_uscars	Name a car, truck or SUV model sold by an American brand (Ford, Chevy, Dodge, Jeep, Tesla and the rest)
+161	d_lnames	Name a first name that starts with the letter L (boy or girl)
+162	d_notchoc	Name a candy that is NOT chocolate (gum and mints count)
+162	d_rnames	Name a first name that starts with the letter R (boy or girl)
+163	d_dnames	Name a first name that starts with the letter D (boy or girl)
+164	d_realitycomp	Name a reality competition show where contestants are voted off, cut or eliminated
+164	d_bnames	Name a first name that starts with the letter B (boy or girl)
+166	d_sequels	Name a movie sequel by its full title (any part two or later; reboots and remakes do not count)
+166	d_rbwr	Name a running back or wide receiver who has played in the NFL (any era)
+168	d_namesongs	Name a song with a woman's first name in the title
+170	d_ukbands	Name a rock band from the United Kingdom (England, Scotland, Wales or Northern Ireland)
+170	d_cookout	Name something served at a backyard cookout or barbecue
+170	d_reptiles	Name a reptile or an amphibian
+171	d_concert	Name something you see or do at a concert
+173	d_office	Name something you would find in an office or on a desk
+175	d_80ssongs	Name a hit song from the 1980s (the song title)
+176	d_pitchers	Name a famous baseball pitcher (any era, starters and closers both count)
+179	d_olympics	Name a sport or event at the Summer or Winter Olympics
+180	d_noneuro	Name a country that is NOT in Europe
+181	d_hockey	Name a famous hockey player (NHL or Olympic, any era)
+182	d_superactors	Name a famous actor who has played a comic-book superhero or supervillain on screen (movies or TV)
+182	d_knames	Name a first name that starts with the letter K (boy or girl)
+183	d_sitdown	Name a sit-down restaurant chain (a server takes your order at the table)
+184	d_beachpack	Name something you would pack for a beach vacation
+187	d_musicals	Name a movie musical (a film where the characters sing)
+187	d_canimals	Name an animal whose name starts with the letter C
+189	d_classroom	Name something you would find in a school classroom
+191	d_tools	Name a hand tool or power tool
+193	d_cnames	Name a first name that starts with the letter C (boy or girl)
+194	d_scifi	Name a science fiction movie
+195	d_guitarists	Name a famous guitarist (lead, rhythm or acoustic - not a drummer or a bass player)
+195	d_workout	Name a piece of gym equipment or an exercise people do to work out
+196	d_nbaguards	Name an NBA guard, past or present (point guards and shooting guards)
+196	d_africa	Name a wild animal that lives in Africa
+198	d_usbands	Name a rock band from the United States
+200	d_fish	Name a kind of fish (one you might catch, keep in a tank or see on a menu)
+203	d_threestars	Name a movie starring Will Smith, Denzel Washington or Samuel L. Jackson
+203	d_asiacities	Name a famous city in Asia
+204	d_colorsongs	Name a song with a color in the title
+206	d_jnames	Name a first name that starts with the letter J (boy or girl)
+206	d_colleges	Name a college or university in the United States
+206	d_procedurals	Name a TV show about doctors, police or lawyers (a medical, cop or legal show)
+206	d_wheels	Name something that rolls on wheels
+209	d_snames	Name a first name that starts with the letter S (boy or girl)
+211	d_90ssongs	Name a hit song from the 1990s (the song title)
+212	d_mnames	Name a first name that starts with the letter M (boy or girl)
+212	d_nfldefense	Name an NFL defensive player, past or present (linemen, linebackers, cornerbacks and safeties)
+213	d_namerica	Name a wild animal that lives in North America
+213	d_footballgame	Name something you see or do at a football game
+216	d_placesongs	Name a song with a city, state or country in the title
+216	d_softdrinks	Name a drink that has no alcohol in it
+217	d_asia	Name a wild animal that lives in Asia
+218	d_influencers	Name a famous YouTuber, streamer, podcaster or social media influencer
+220	d_hitters	Name a famous baseball hitter (a position player, not a pitcher)
+220	d_hotelroom	Name something you would find in a hotel room
+222	d_fried	Name a fried food
+224	d_garage	Name something you would find in a garage or tool shed
+226	d_subjects	Name a subject or class taught in school or college
+227	d_newsitcoms	Name a TV sitcom that first aired in 2000 or later
+228	d_houseparts	Name a room or a built-in part of a house
+230	d_anames	Name a first name that starts with the letter A (boy or girl)
+230	d_fastfood	Name an item on a fast-food menu (a named item like a Big Mac, or a kind of item)
+232	d_canmex	Name a city or town in Canada or Mexico
+235	d_kitchen	Name something you would find in a kitchen
+236	d_sanimals	Name an animal whose name starts with the letter S
+238	d_holidays	Name a holiday or special day on the calendar
+239	d_nbabigs	Name an NBA forward or center, past or present (big men and wings, not guards)
+239	d_womensingers	Name a famous woman singer (a solo artist, any style)
+244	d_mensingers	Name a famous man singer (a solo artist who is not a rapper)
+247	d_cartoons	Name a cartoon or animated TV series (a show, not a movie)
+248	d_playground	Name something you would find at a playground or a neighborhood park
+255	d_costumes	Name a Halloween costume people dress up as
+260	d_90snotsitcom	Name a TV show from the 1990s that was NOT a sitcom (dramas, cartoons, game shows, reality and the rest)
+261	d_80stv	Name a TV show that was on the air in the 1980s
+261	d_pfoods	Name a food or drink that starts with the letter P
+261	d_psxbox	Name a video game for PlayStation or Xbox
+262	d_2000smovies	Name a movie that came out in the 2000s (2000 through 2009)
+262	d_foreigncars	Name a car brand that is not American
+269	d_mfoods	Name a food or drink that starts with the letter M
+270	d_2010smovies	Name a movie that came out in the 2010s (2010 through 2019)
+270	d_pre80movies	Name a movie that came out before 1980
+274	d_sfoods	Name a food or drink that starts with the letter S
+277	d_banimals	Name an animal whose name starts with the letter B
+277	d_tfoods	Name a food or drink that starts with the letter T
+283	d_chrises	Name a famous person whose first name is Chris or Christopher
+284	d_2000ssongs	Name a hit song from the 2000s (2000 through 2009, the song title)
+292	d_eurocities	Name a famous city in Europe
+295	d_bfoods	Name a food or drink that starts with the letter B
+297	d_actresses	Name a famous actress (a woman known for movies or TV)
+297	d_familyfilms	Name a live-action family movie (a kids' or all-ages film that is not a cartoon)
+303	d_uslandmarks	Name a famous building, monument or landmark in the United States
+306	d_newdramas	Name a TV drama that first aired in 2000 or later
+309	d_rapsongs	Name a hit rap or hip-hop song (the song title)
+310	d_cfoods	Name a food or drink that starts with the letter C
+310	d_newhorror	Name a horror movie that came out in 2000 or later
+314	d_2010ssongs	Name a hit song from the 2010s (2010 through 2019, the song title)
+317	d_michaels	Name a famous person whose first name is Michael or Mike
+327	d_bookmovies	Name a movie that is based on a book
+337	d_2020ssongs	Name a hit song from the 2020s (2020 or later, the song title)
+337	d_scities	Name a US city or town that starts with the letter S
+344	d_70ssongs	Name a hit song from the 1970s (the song title)
+362	d_oneword	Name a movie whose title is just one word
+376	d_jobs	Name a job or profession (anything people do for a living)
+379	d_twowordcities	Name a US city or town whose name has two or more words (like New York)
+380	d_actors	Name a famous actor (a man known for movies or TV)
+381	d_coaches	Name a famous sports coach or manager (any sport, any era)
+385	d_60ssongs	Name a hit song from the 1960s (the song title)
+394	d_tvparents	Name a TV mom or dad (a character who is a parent on a TV show)
+397	d_toms	Name a famous person whose first name is Tom, Tommy or Thomas
+429	d_numbersongs	Name a song with a number in its title
+511	d_kidsbooks	Name a children's book or kids' book series
+629	d_before1900	Name a famous person from history who died before 1900

@@ -1,0 +1,4676 @@
+{
+"question": "Name a movie that came out in the 1990s",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Titanic",
+"value": 155492,
+"source": "Titanic_(1997_film)"
+},
+{
+"answer": "Jurassic Park",
+"value": 136194,
+"source": "Jurassic_Park"
+},
+{
+"answer": "The Shawshank Redemption",
+"value": 173310,
+"source": "The_Shawshank_Redemption"
+},
+{
+"answer": "The Matrix",
+"value": 135635,
+"source": "The_Matrix"
+},
+{
+"answer": "Pulp Fiction",
+"value": 130550,
+"source": "Pulp_Fiction"
+},
+{
+"answer": "Forrest Gump",
+"value": 109889,
+"source": "Forrest_Gump"
+},
+{
+"answer": "The Silence of the Lambs",
+"value": 118493,
+"source": "The_Silence_of_the_Lambs_(film)"
+},
+{
+"answer": "The Lion King",
+"value": 93326,
+"source": "The_Lion_King"
+},
+{
+"answer": "Saving Private Ryan",
+"value": 119462,
+"source": "Saving_Private_Ryan"
+},
+{
+"answer": "Toy Story",
+"value": 102925,
+"source": "Toy_Story"
+},
+{
+"answer": "Fight Club",
+"value": 116319,
+"source": "Fight_Club"
+},
+{
+"answer": "Goodfellas",
+"value": 107234,
+"source": "Goodfellas"
+},
+{
+"answer": "The Sixth Sense",
+"value": 124632,
+"source": "The_Sixth_Sense"
+},
+{
+"answer": "Home Alone",
+"value": 83587,
+"source": "Home_Alone"
+},
+{
+"answer": "Good Will Hunting",
+"value": 106107,
+"source": "Good_Will_Hunting"
+},
+{
+"answer": "Terminator 2: Judgment Day",
+"value": 93229,
+"source": "Terminator_2:_Judgment_Day"
+},
+{
+"answer": "Heat",
+"value": 154869,
+"source": "Heat_(1995_film)"
+},
+{
+"answer": "Independence Day",
+"value": 71049,
+"source": "Independence_Day_(1996_film)"
+},
+{
+"answer": "Pretty Woman",
+"value": 68702,
+"source": "Pretty_Woman"
+},
+{
+"answer": "Schindler's List",
+"value": 135045,
+"source": "Schindler's_List"
+},
+{
+"answer": "10 Things I Hate About You",
+"value": 89415,
+"source": "10_Things_I_Hate_About_You"
+},
+{
+"answer": "Scream",
+"value": 70977,
+"source": "Scream_(1996_film)"
+},
+{
+"answer": "The Big Lebowski",
+"value": 77778,
+"source": "The_Big_Lebowski"
+},
+{
+"answer": "Seven",
+"value": 109310,
+"source": "Seven_(1995_film)"
+},
+{
+"answer": "Braveheart",
+"value": 67685,
+"source": "Braveheart"
+},
+{
+"answer": "Jumanji",
+"value": 78003,
+"source": "Jumanji_(film)"
+},
+{
+"answer": "Beauty and the Beast",
+"value": 65062,
+"source": "Beauty_and_the_Beast_(1991_film)"
+},
+{
+"answer": "Mrs. Doubtfire",
+"value": 59663,
+"source": "Mrs._Doubtfire"
+},
+{
+"answer": "A Few Good Men",
+"value": 87709,
+"source": "A_Few_Good_Men"
+},
+{
+"answer": "American Pie",
+"value": 67675,
+"source": "American_Pie_(film)"
+},
+{
+"answer": "The Truman Show",
+"value": 110475,
+"source": "The_Truman_Show"
+},
+{
+"answer": "GoldenEye",
+"value": 71754,
+"source": "GoldenEye"
+},
+{
+"answer": "American Beauty",
+"value": 93255,
+"source": "American_Beauty_(1999_film)"
+},
+{
+"answer": "Fargo",
+"value": 82215,
+"source": "Fargo_(1996_film)"
+},
+{
+"answer": "The Usual Suspects",
+"value": 79368,
+"source": "The_Usual_Suspects"
+},
+{
+"answer": "Home Alone 2",
+"value": 103037,
+"source": "Home_Alone_2:_Lost_in_New_York"
+},
+{
+"answer": "Aladdin",
+"value": 54494,
+"source": "Aladdin_(1992_Disney_film)"
+},
+{
+"answer": "Trainspotting",
+"value": 75209,
+"source": "Trainspotting_(film)"
+},
+{
+"answer": "Batman Forever",
+"value": 68880,
+"source": "Batman_Forever"
+},
+{
+"answer": "A League of Their Own",
+"value": 57342,
+"source": "A_League_of_Their_Own"
+},
+{
+"answer": "Men in Black",
+"value": 52206,
+"source": "Men_in_Black_(1997_film)"
+},
+{
+"answer": "Jerry Maguire",
+"value": 54023,
+"source": "Jerry_Maguire"
+},
+{
+"answer": "The Mummy",
+"value": 106906,
+"source": "The_Mummy_(1999_film)"
+},
+{
+"answer": "Boogie Nights",
+"value": 67780,
+"source": "Boogie_Nights"
+},
+{
+"answer": "Armageddon",
+"value": 56584,
+"source": "Armageddon_(1998_film)"
+},
+{
+"answer": "The Green Mile",
+"value": 96992,
+"source": "The_Green_Mile_(film)"
+},
+{
+"answer": "Dazed and Confused",
+"value": 64747,
+"source": "Dazed_and_Confused_(film)"
+},
+{
+"answer": "The Blair Witch Project",
+"value": 92411,
+"source": "The_Blair_Witch_Project"
+},
+{
+"answer": "Twister",
+"value": 55333,
+"source": "Twister_(1996_film)"
+},
+{
+"answer": "The Nightmare Before Christmas",
+"value": 59918,
+"source": "The_Nightmare_Before_Christmas"
+},
+{
+"answer": "Austin Powers",
+"value": 60827,
+"source": "Austin_Powers"
+},
+{
+"answer": "Tombstone",
+"value": 75403,
+"source": "Tombstone_(film)"
+},
+{
+"answer": "Matilda",
+"value": 68812,
+"source": "Matilda_(1996_film)"
+},
+{
+"answer": "Clueless",
+"value": 44646,
+"source": "Clueless"
+},
+{
+"answer": "Mission: Impossible",
+"value": 54096,
+"source": "Mission:_Impossible_(film)"
+},
+{
+"answer": "Dumb and Dumber",
+"value": 48116,
+"source": "Dumb_and_Dumber"
+},
+{
+"answer": "The Rock",
+"value": 53018,
+"source": "The_Rock_(film)"
+},
+{
+"answer": "Star Wars: The Phantom Menace",
+"value": 72449,
+"source": "Star_Wars:_Episode_I_–_The_Phantom_Menace"
+},
+{
+"answer": "Mulan",
+"value": 61715,
+"source": "Mulan_(1998_film)"
+},
+{
+"answer": "Reservoir Dogs",
+"value": 58295,
+"source": "Reservoir_Dogs"
+},
+{
+"answer": "The Parent Trap",
+"value": 65441,
+"source": "The_Parent_Trap_(1998_film)"
+},
+{
+"answer": "The Mask",
+"value": 47385,
+"source": "The_Mask_(1994_film)"
+},
+{
+"answer": "Speed",
+"value": 51014,
+"source": "Speed_(1994_film)"
+},
+{
+"answer": "The Sandlot",
+"value": 49136,
+"source": "The_Sandlot"
+},
+{
+"answer": "Apollo 13",
+"value": 53852,
+"source": "Apollo_13_(film)"
+},
+{
+"answer": "Batman Returns",
+"value": 55606,
+"source": "Batman_Returns"
+},
+{
+"answer": "Cruel Intentions",
+"value": 69428,
+"source": "Cruel_Intentions"
+},
+{
+"answer": "Space Jam",
+"value": 41396,
+"source": "Space_Jam"
+},
+{
+"answer": "The Hunt for Red October",
+"value": 62363,
+"source": "The_Hunt_for_Red_October_(film)"
+},
+{
+"answer": "Hook",
+"value": 56671,
+"source": "Hook_(film)"
+},
+{
+"answer": "The Fugitive",
+"value": 49436,
+"source": "The_Fugitive_(1993_film)"
+},
+{
+"answer": "Edward Scissorhands",
+"value": 52835,
+"source": "Edward_Scissorhands"
+},
+{
+"answer": "Point Break",
+"value": 59694,
+"source": "Point_Break"
+},
+{
+"answer": "Cape Fear",
+"value": 154115,
+"source": "Cape_Fear_(1991_film)"
+},
+{
+"answer": "Ghost",
+"value": 48223,
+"source": "Ghost_(1990_film)"
+},
+{
+"answer": "Total Recall",
+"value": 57422,
+"source": "Total_Recall_(1990_film)"
+},
+{
+"answer": "Notting Hill",
+"value": 48712,
+"source": "Notting_Hill_(film)"
+},
+{
+"answer": "A Bug's Life",
+"value": 55267,
+"source": "A_Bug's_Life"
+},
+{
+"answer": "Hercules",
+"value": 54303,
+"source": "Hercules_(1997_film)"
+},
+{
+"answer": "Unforgiven",
+"value": 57033,
+"source": "Unforgiven"
+},
+{
+"answer": "The Godfather Part III",
+"value": 61235,
+"source": "The_Godfather_Part_III"
+},
+{
+"answer": "Con Air",
+"value": 42199,
+"source": "Con_Air"
+},
+{
+"answer": "Toy Story 2",
+"value": 52966,
+"source": "Toy_Story_2"
+},
+{
+"answer": "Philadelphia",
+"value": 44423,
+"source": "Philadelphia_(film)"
+},
+{
+"answer": "Groundhog Day",
+"value": 46331,
+"source": "Groundhog_Day_(film)"
+},
+{
+"answer": "The Bodyguard",
+"value": 42284,
+"source": "The_Bodyguard_(1992_film)"
+},
+{
+"answer": "You've Got Mail",
+"value": 40731,
+"source": "You've_Got_Mail"
+},
+{
+"answer": "Dances with Wolves",
+"value": 51174,
+"source": "Dances_With_Wolves"
+},
+{
+"answer": "Ace Ventura: Pet Detective",
+"value": 35206,
+"source": "Ace_Ventura:_Pet_Detective"
+},
+{
+"answer": "Office Space",
+"value": 52478,
+"source": "Office_Space"
+},
+{
+"answer": "Sleepless in Seattle",
+"value": 39895,
+"source": "Sleepless_in_Seattle"
+},
+{
+"answer": "Face/Off",
+"value": 36482,
+"source": "Face/Off"
+},
+{
+"answer": "Thelma & Louise",
+"value": 67175,
+"source": "Thelma_&_Louise"
+},
+{
+"answer": "Tarzan",
+"value": 42181,
+"source": "Tarzan_(1999_film)"
+},
+{
+"answer": "Misery",
+"value": 48614,
+"source": "Misery_(film)"
+},
+{
+"answer": "Boyz n the Hood",
+"value": 47524,
+"source": "Boyz_n_the_Hood"
+},
+{
+"answer": "Babe",
+"value": 39350,
+"source": "Babe_(film)"
+},
+{
+"answer": "Rudy",
+"value": 32750,
+"source": "Rudy_(film)"
+},
+{
+"answer": "Hocus Pocus",
+"value": 32187,
+"source": "Hocus_Pocus_(1993_film)"
+},
+{
+"answer": "Pocahontas",
+"value": 38884,
+"source": "Pocahontas_(1995_film)"
+},
+{
+"answer": "There's Something About Mary",
+"value": 34799,
+"source": "There's_Something_About_Mary"
+},
+{
+"answer": "Fried Green Tomatoes",
+"value": 58736,
+"source": "Fried_Green_Tomatoes"
+},
+{
+"answer": "My Best Friend's Wedding",
+"value": 32761,
+"source": "My_Best_Friend's_Wedding"
+},
+{
+"answer": "She's All That",
+"value": 29847,
+"source": "She's_All_That"
+},
+{
+"answer": "Friday",
+"value": 40377,
+"source": "Friday_(1995_film)"
+},
+{
+"answer": "Days of Thunder",
+"value": 42054,
+"source": "Days_of_Thunder"
+},
+{
+"answer": "Awakenings",
+"value": 39473,
+"source": "Awakenings"
+},
+{
+"answer": "Jacob's Ladder",
+"value": 43196,
+"source": "Jacob's_Ladder_(1990_film)"
+},
+{
+"answer": "Father of the Bride",
+"value": 30329,
+"source": "Father_of_the_Bride_(1991_film)"
+},
+{
+"answer": "Tremors",
+"value": 39173,
+"source": "Tremors_(1990_film)"
+},
+{
+"answer": "Happy Gilmore",
+"value": 25814,
+"source": "Happy_Gilmore"
+},
+{
+"answer": "Blade",
+"value": 37578,
+"source": "Blade_(1998_film)"
+},
+{
+"answer": "Liar Liar",
+"value": 25475,
+"source": "Liar_Liar"
+},
+{
+"answer": "Wayne's World",
+"value": 30227,
+"source": "Wayne's_World_(film)"
+},
+{
+"answer": "Wild at Heart",
+"value": 40512,
+"source": "Wild_at_Heart_(film)"
+},
+{
+"answer": "Free Willy",
+"value": 31615,
+"source": "Free_Willy"
+},
+{
+"answer": "Kindergarten Cop",
+"value": 32921,
+"source": "Kindergarten_Cop"
+},
+{
+"answer": "Basic Instinct",
+"value": 57266,
+"source": "Basic_Instinct"
+},
+{
+"answer": "My Girl",
+"value": 44807,
+"source": "My_Girl_(film)"
+},
+{
+"answer": "Casper",
+"value": 31283,
+"source": "Casper_(film)"
+},
+{
+"answer": "Bad Boys",
+"value": 25318,
+"source": "Bad_Boys_(1995_film)"
+},
+{
+"answer": "Sister Act",
+"value": 27035,
+"source": "Sister_Act"
+},
+{
+"answer": "Sleeping with the Enemy",
+"value": 42528,
+"source": "Sleeping_with_the_Enemy"
+},
+{
+"answer": "Bram Stoker's Dracula",
+"value": 55527,
+"source": "Bram_Stoker's_Dracula_(1992_film)"
+},
+{
+"answer": "The Waterboy",
+"value": 23368,
+"source": "The_Waterboy"
+},
+{
+"answer": "Rocky V",
+"value": 33902,
+"source": "Rocky_V"
+},
+{
+"answer": "Death Becomes Her",
+"value": 54708,
+"source": "Death_Becomes_Her"
+},
+{
+"answer": "Cool Runnings",
+"value": 23413,
+"source": "Cool_Runnings"
+},
+{
+"answer": "The Addams Family",
+"value": 29487,
+"source": "The_Addams_Family_(1991_film)"
+},
+{
+"answer": "Clerks",
+"value": 25170,
+"source": "Clerks_(film)"
+},
+{
+"answer": "Dick Tracy",
+"value": 30895,
+"source": "Dick_Tracy_(1990_film)"
+},
+{
+"answer": "My Cousin Vinny",
+"value": 47580,
+"source": "My_Cousin_Vinny"
+},
+{
+"answer": "Indecent Proposal",
+"value": 58502,
+"source": "Indecent_Proposal"
+},
+{
+"answer": "The Last of the Mohicans",
+"value": 46263,
+"source": "The_Last_of_the_Mohicans_(1992_film)"
+},
+{
+"answer": "A Bronx Tale",
+"value": 66696,
+"source": "A_Bronx_Tale"
+},
+{
+"answer": "The Mighty Ducks",
+"value": 21562,
+"source": "The_Mighty_Ducks_(film)"
+},
+{
+"answer": "Homeward Bound",
+"value": 24712,
+"source": "Homeward_Bound:_The_Incredible_Journey"
+},
+{
+"answer": "Die Hard 2",
+"value": 21986,
+"source": "Die_Hard_2"
+},
+{
+"answer": "True Romance",
+"value": 64699,
+"source": "True_Romance"
+},
+{
+"answer": "Scent of a Woman",
+"value": 44242,
+"source": "Scent_of_a_Woman_(1992_film)"
+},
+{
+"answer": "JFK",
+"value": 33538,
+"source": "JFK_(film)"
+},
+{
+"answer": "Robin Hood: Prince of Thieves",
+"value": 33105,
+"source": "Robin_Hood:_Prince_of_Thieves"
+},
+{
+"answer": "Alien 3",
+"value": 42307,
+"source": "Alien_3"
+},
+{
+"answer": "Billy Madison",
+"value": 19623,
+"source": "Billy_Madison"
+},
+{
+"answer": "The Hand That Rocks the Cradle",
+"value": 39442,
+"source": "The_Hand_That_Rocks_the_Cradle_(1992_film)"
+},
+{
+"answer": "Rushmore",
+"value": 23066,
+"source": "Rushmore_(film)"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles",
+"value": 22014,
+"source": "Teenage_Mutant_Ninja_Turtles_(1990_film)"
+},
+{
+"answer": "King of New York",
+"value": 27692,
+"source": "King_of_New_York"
+},
+{
+"answer": "Flatliners",
+"value": 23928,
+"source": "Flatliners"
+},
+{
+"answer": "The Rescuers Down Under",
+"value": 24627,
+"source": "The_Rescuers_Down_Under"
+},
+{
+"answer": "Back to the Future Part III",
+"value": 22779,
+"source": "Back_to_the_Future_Part_III"
+},
+{
+"answer": "Interview with the Vampire",
+"value": 61472,
+"source": "Interview_with_the_Vampire_(film)"
+},
+{
+"answer": "Varsity Blues",
+"value": 22228,
+"source": "Varsity_Blues_(film)"
+},
+{
+"answer": "The Last Boy Scout",
+"value": 30945,
+"source": "The_Last_Boy_Scout"
+},
+{
+"answer": "Army of Darkness",
+"value": 39901,
+"source": "Army_of_Darkness"
+},
+{
+"answer": "The Firm",
+"value": 40620,
+"source": "The_Firm_(1993_film)"
+},
+{
+"answer": "Falling Down",
+"value": 46483,
+"source": "Falling_Down"
+},
+{
+"answer": "What's Eating Gilbert Grape",
+"value": 51275,
+"source": "What's_Eating_Gilbert_Grape"
+},
+{
+"answer": "Leon: The Professional",
+"value": 75679,
+"source": "Léon:_The_Professional"
+},
+{
+"answer": "Glengarry Glen Ross",
+"value": 37753,
+"source": "Glengarry_Glen_Ross_(film)"
+},
+{
+"answer": "Menace II Society",
+"value": 21489,
+"source": "Menace_II_Society"
+},
+{
+"answer": "Miller's Crossing",
+"value": 23019,
+"source": "Miller's_Crossing"
+},
+{
+"answer": "Predator 2",
+"value": 22163,
+"source": "Predator_2"
+},
+{
+"answer": "Beethoven",
+"value": 19688,
+"source": "Beethoven_(film)"
+},
+{
+"answer": "Patriot Games",
+"value": 32255,
+"source": "Patriot_Games_(film)"
+},
+{
+"answer": "My Own Private Idaho",
+"value": 29822,
+"source": "My_Own_Private_Idaho"
+},
+{
+"answer": "Presumed Innocent",
+"value": 21005,
+"source": "Presumed_Innocent_(film)"
+},
+{
+"answer": "The Crow",
+"value": 54215,
+"source": "The_Crow_(1994_film)"
+},
+{
+"answer": "The Fisher King",
+"value": 27104,
+"source": "The_Fisher_King"
+},
+{
+"answer": "The Pelican Brief",
+"value": 35432,
+"source": "The_Pelican_Brief_(film)"
+},
+{
+"answer": "Casino",
+"value": 87176,
+"source": "Casino_(1995_film)"
+},
+{
+"answer": "Demolition Man",
+"value": 35544,
+"source": "Demolition_Man_(film)"
+},
+{
+"answer": "Can't Hardly Wait",
+"value": 19855,
+"source": "Can't_Hardly_Wait"
+},
+{
+"answer": "Legends of the Fall",
+"value": 50626,
+"source": "Legends_of_the_Fall"
+},
+{
+"answer": "Encino Man",
+"value": 29817,
+"source": "Encino_Man"
+},
+{
+"answer": "The Rocketeer",
+"value": 23212,
+"source": "The_Rocketeer_(film)"
+},
+{
+"answer": "Carlito's Way",
+"value": 36750,
+"source": "Carlito's_Way"
+},
+{
+"answer": "Malcolm X",
+"value": 27408,
+"source": "Malcolm_X_(1992_film)"
+},
+{
+"answer": "The Age of Innocence",
+"value": 38860,
+"source": "The_Age_of_Innocence_(1993_film)"
+},
+{
+"answer": "Cliffhanger",
+"value": 32320,
+"source": "Cliffhanger_(1993_film)"
+},
+{
+"answer": "The Mask of Zorro",
+"value": 34573,
+"source": "The_Mask_of_Zorro"
+},
+{
+"answer": "A River Runs Through It",
+"value": 30592,
+"source": "A_River_Runs_Through_It_(film)"
+},
+{
+"answer": "The Witches",
+"value": 20138,
+"source": "The_Witches_(1990_film)"
+},
+{
+"answer": "Super Mario Bros.",
+"value": 34373,
+"source": "Super_Mario_Bros._(film)"
+},
+{
+"answer": "Clear and Present Danger",
+"value": 43201,
+"source": "Clear_and_Present_Danger_(film)"
+},
+{
+"answer": "Under Siege",
+"value": 25767,
+"source": "Under_Siege"
+},
+{
+"answer": "State of Grace",
+"value": 20941,
+"source": "State_of_Grace_(1990_film)"
+},
+{
+"answer": "Candyman",
+"value": 26527,
+"source": "Candyman_(1992_film)"
+},
+{
+"answer": "The Crying Game",
+"value": 28232,
+"source": "The_Crying_Game"
+},
+{
+"answer": "Barton Fink",
+"value": 22889,
+"source": "Barton_Fink"
+},
+{
+"answer": "Stargate",
+"value": 40500,
+"source": "Stargate_(film)"
+},
+{
+"answer": "FernGully: The Last Rainforest",
+"value": 26628,
+"source": "FernGully:_The_Last_Rainforest"
+},
+{
+"answer": "True Lies",
+"value": 38844,
+"source": "True_Lies"
+},
+{
+"answer": "Chaplin",
+"value": 26946,
+"source": "Chaplin_(film)"
+},
+{
+"answer": "Tommy Boy",
+"value": 15701,
+"source": "Tommy_Boy"
+},
+{
+"answer": "Robin Hood: Men in Tights",
+"value": 30154,
+"source": "Robin_Hood:_Men_in_Tights"
+},
+{
+"answer": "The Commitments",
+"value": 21506,
+"source": "The_Commitments_(film)"
+},
+{
+"answer": "Scream 2",
+"value": 30150,
+"source": "Scream_2"
+},
+{
+"answer": "In the Name of the Father",
+"value": 33144,
+"source": "In_the_Name_of_the_Father"
+},
+{
+"answer": "Twelve Monkeys",
+"value": 56302,
+"source": "12_Monkeys"
+},
+{
+"answer": "Ghost in the Shell",
+"value": 32332,
+"source": "Ghost_in_the_Shell_(1995_film)"
+},
+{
+"answer": "Darkman",
+"value": 18667,
+"source": "Darkman"
+},
+{
+"answer": "Backdraft",
+"value": 19845,
+"source": "Backdraft_(film)"
+},
+{
+"answer": "Kids",
+"value": 62637,
+"source": "Kids_(film)"
+},
+{
+"answer": "Star Trek VI: The Undiscovered Country",
+"value": 20182,
+"source": "Star_Trek_VI:_The_Undiscovered_Country"
+},
+{
+"answer": "Natural Born Killers",
+"value": 38340,
+"source": "Natural_Born_Killers"
+},
+{
+"answer": "Waterworld",
+"value": 53631,
+"source": "Waterworld"
+},
+{
+"answer": "The Doors",
+"value": 20709,
+"source": "The_Doors_(film)"
+},
+{
+"answer": "Postcards from the Edge",
+"value": 18790,
+"source": "Postcards_from_the_Edge_(film)"
+},
+{
+"answer": "In the Line of Fire",
+"value": 26600,
+"source": "In_the_Line_of_Fire"
+},
+{
+"answer": "Four Weddings and a Funeral",
+"value": 36027,
+"source": "Four_Weddings_and_a_Funeral"
+},
+{
+"answer": "Bugsy",
+"value": 19698,
+"source": "Bugsy"
+},
+{
+"answer": "Single White Female",
+"value": 22234,
+"source": "Single_White_Female"
+},
+{
+"answer": "A Time to Kill",
+"value": 77459,
+"source": "A_Time_to_Kill_(1996_film)"
+},
+{
+"answer": "Election",
+"value": 16091,
+"source": "Election_(1999_film)"
+},
+{
+"answer": "Austin Powers: The Spy Who Shagged Me",
+"value": 30428,
+"source": "Austin_Powers:_The_Spy_Who_Shagged_Me"
+},
+{
+"answer": "The Little Rascals",
+"value": 34883,
+"source": "The_Little_Rascals_(film)"
+},
+{
+"answer": "Cry-Baby",
+"value": 17572,
+"source": "Cry-Baby"
+},
+{
+"answer": "Primal Fear",
+"value": 139263,
+"source": "Primal_Fear_(film)"
+},
+{
+"answer": "The Good Son",
+"value": 28554,
+"source": "The_Good_Son_(film)"
+},
+{
+"answer": "Chungking Express",
+"value": 39472,
+"source": "Chungking_Express"
+},
+{
+"answer": "The Piano",
+"value": 29313,
+"source": "The_Piano"
+},
+{
+"answer": "Rookie of the Year",
+"value": 24251,
+"source": "Rookie_of_the_Year_(film)"
+},
+{
+"answer": "The Flintstones",
+"value": 32674,
+"source": "The_Flintstones_(film)"
+},
+{
+"answer": "The Remains of the Day",
+"value": 28086,
+"source": "The_Remains_of_the_Day_(film)"
+},
+{
+"answer": "Striking Distance",
+"value": 26889,
+"source": "Striking_Distance"
+},
+{
+"answer": "Sleepers",
+"value": 105634,
+"source": "Sleepers_(film)"
+},
+{
+"answer": "White Men Can't Jump",
+"value": 15628,
+"source": "White_Men_Can't_Jump"
+},
+{
+"answer": "New Jack City",
+"value": 19350,
+"source": "New_Jack_City"
+},
+{
+"answer": "Last Action Hero",
+"value": 24139,
+"source": "Last_Action_Hero"
+},
+{
+"answer": "The Client",
+"value": 31851,
+"source": "The_Client_(1994_film)"
+},
+{
+"answer": "Mermaids",
+"value": 17367,
+"source": "Mermaids_(1990_film)"
+},
+{
+"answer": "Nikita",
+"value": 17581,
+"source": "La_Femme_Nikita_(film)"
+},
+{
+"answer": "Street Fighter",
+"value": 33811,
+"source": "Street_Fighter_(1994_film)"
+},
+{
+"answer": "Seven Years in Tibet",
+"value": 25263,
+"source": "Seven_Years_in_Tibet_(1997_film)"
+},
+{
+"answer": "Before Sunrise",
+"value": 49942,
+"source": "Before_Sunrise"
+},
+{
+"answer": "Jingle All the Way",
+"value": 14396,
+"source": "Jingle_All_the_Way"
+},
+{
+"answer": "Crimson Tide",
+"value": 40621,
+"source": "Crimson_Tide_(film)"
+},
+{
+"answer": "Addams Family Values",
+"value": 22236,
+"source": "Addams_Family_Values"
+},
+{
+"answer": "Home Alone 3",
+"value": 22213,
+"source": "Home_Alone_3"
+},
+{
+"answer": "Romeo + Juliet",
+"value": 57194,
+"source": "Romeo_+_Juliet"
+},
+{
+"answer": "Arachnophobia",
+"value": 14924,
+"source": "Arachnophobia_(film)"
+},
+{
+"answer": "Newsies",
+"value": 20293,
+"source": "Newsies"
+},
+{
+"answer": "Gremlins 2: The New Batch",
+"value": 14922,
+"source": "Gremlins_2:_The_New_Batch"
+},
+{
+"answer": "Sense and Sensibility",
+"value": 39829,
+"source": "Sense_and_Sensibility_(1995_film)"
+},
+{
+"answer": "RoboCop 2",
+"value": 14828,
+"source": "RoboCop_2"
+},
+{
+"answer": "Jungle Fever",
+"value": 17741,
+"source": "Jungle_Fever"
+},
+{
+"answer": "Showgirls",
+"value": 44223,
+"source": "Showgirls"
+},
+{
+"answer": "The Fifth Element",
+"value": 97074,
+"source": "The_Fifth_Element"
+},
+{
+"answer": "Heavenly Creatures",
+"value": 32040,
+"source": "Heavenly_Creatures"
+},
+{
+"answer": "The Hunchback of Notre Dame",
+"value": 52460,
+"source": "The_Hunchback_of_Notre_Dame_(1996_film)"
+},
+{
+"answer": "Never Been Kissed",
+"value": 13995,
+"source": "Never_Been_Kissed"
+},
+{
+"answer": "An American Tail: Fievel Goes West",
+"value": 17077,
+"source": "An_American_Tail:_Fievel_Goes_West"
+},
+{
+"answer": "Career Opportunities",
+"value": 16899,
+"source": "Career_Opportunities_(film)"
+},
+{
+"answer": "Muriel's Wedding",
+"value": 31262,
+"source": "Muriel's_Wedding"
+},
+{
+"answer": "Sister Act 2: Back in the Habit",
+"value": 20713,
+"source": "Sister_Act_2:_Back_in_the_Habit"
+},
+{
+"answer": "The Devil's Advocate",
+"value": 90047,
+"source": "The_Devil's_Advocate_(1997_film)"
+},
+{
+"answer": "In the Mouth of Madness",
+"value": 28676,
+"source": "In_the_Mouth_of_Madness"
+},
+{
+"answer": "From Dusk till Dawn",
+"value": 52459,
+"source": "From_Dusk_till_Dawn"
+},
+{
+"answer": "The Lion King II: Simba's Pride",
+"value": 20164,
+"source": "The_Lion_King_II:_Simba's_Pride"
+},
+{
+"answer": "Leaving Las Vegas",
+"value": 34982,
+"source": "Leaving_Las_Vegas"
+},
+{
+"answer": "Starship Troopers",
+"value": 73886,
+"source": "Starship_Troopers_(film)"
+},
+{
+"answer": "Howards End",
+"value": 19292,
+"source": "Howards_End_(film)"
+},
+{
+"answer": "Ed Wood",
+"value": 28366,
+"source": "Ed_Wood_(film)"
+},
+{
+"answer": "City Slickers",
+"value": 15052,
+"source": "City_Slickers"
+},
+{
+"answer": "Child's Play 2",
+"value": 14451,
+"source": "Child's_Play_2"
+},
+{
+"answer": "Universal Soldier",
+"value": 18026,
+"source": "Universal_Soldier_(1992_film)"
+},
+{
+"answer": "Farewell My Concubine",
+"value": 22662,
+"source": "Farewell_My_Concubine_(film)"
+},
+{
+"answer": "Poetic Justice",
+"value": 20480,
+"source": "Poetic_Justice_(film)"
+},
+{
+"answer": "Mortal Kombat",
+"value": 32626,
+"source": "Mortal_Kombat_(1995_film)"
+},
+{
+"answer": "Far and Away",
+"value": 17826,
+"source": "Far_and_Away"
+},
+{
+"answer": "El Mariachi",
+"value": 19255,
+"source": "El_Mariachi"
+},
+{
+"answer": "While You Were Sleeping",
+"value": 33001,
+"source": "While_You_Were_Sleeping_(film)"
+},
+{
+"answer": "Waiting to Exhale",
+"value": 33026,
+"source": "Waiting_to_Exhale"
+},
+{
+"answer": "Buffy the Vampire Slayer",
+"value": 17420,
+"source": "Buffy_the_Vampire_Slayer_(film)"
+},
+{
+"answer": "Anastasia",
+"value": 61242,
+"source": "Anastasia_(1997_film)"
+},
+{
+"answer": "Event Horizon",
+"value": 74850,
+"source": "Event_Horizon_(film)"
+},
+{
+"answer": "Dying Young",
+"value": 16314,
+"source": "Dying_Young"
+},
+{
+"answer": "Desperado",
+"value": 32912,
+"source": "Desperado_(film)"
+},
+{
+"answer": "Contact",
+"value": 61980,
+"source": "Contact_(1997_American_film)"
+},
+{
+"answer": "What About Bob?",
+"value": 14705,
+"source": "What_About_Bob?"
+},
+{
+"answer": "Problem Child",
+"value": 13227,
+"source": "Problem_Child_(film)"
+},
+{
+"answer": "Mars Attacks!",
+"value": 43680,
+"source": "Mars_Attacks!"
+},
+{
+"answer": "To Wong Foo, Thanks for Everything! Julie Newmar",
+"value": 38630,
+"source": "To_Wong_Foo,_Thanks_for_Everything!_Julie_Newmar"
+},
+{
+"answer": "The Santa Clause",
+"value": 11795,
+"source": "The_Santa_Clause"
+},
+{
+"answer": "The Lost World: Jurassic Park",
+"value": 57544,
+"source": "The_Lost_World:_Jurassic_Park"
+},
+{
+"answer": "The Bridges of Madison County",
+"value": 31945,
+"source": "The_Bridges_of_Madison_County_(film)"
+},
+{
+"answer": "The English Patient",
+"value": 41445,
+"source": "The_English_Patient_(film)"
+},
+{
+"answer": "Batman & Robin",
+"value": 58573,
+"source": "Batman_&_Robin_(film)"
+},
+{
+"answer": "Coneheads",
+"value": 19294,
+"source": "Coneheads_(film)"
+},
+{
+"answer": "Braindead",
+"value": 18266,
+"source": "Braindead_(film)"
+},
+{
+"answer": "Hot Shots!",
+"value": 14232,
+"source": "Hot_Shots!"
+},
+{
+"answer": "L.A. Confidential",
+"value": 56971,
+"source": "L.A._Confidential_(film)"
+},
+{
+"answer": "The Prince of Tides",
+"value": 14337,
+"source": "The_Prince_of_Tides"
+},
+{
+"answer": "Sneakers",
+"value": 17122,
+"source": "Sneakers_(1992_film)"
+},
+{
+"answer": "Juice",
+"value": 16349,
+"source": "Juice_(1992_film)"
+},
+{
+"answer": "Lorenzo's Oil",
+"value": 17205,
+"source": "Lorenzo's_Oil"
+},
+{
+"answer": "The Craft",
+"value": 39205,
+"source": "The_Craft_(film)"
+},
+{
+"answer": "Frankie and Johnny",
+"value": 14940,
+"source": "Frankie_&_Johnny_(1991_film)"
+},
+{
+"answer": "Princess Mononoke",
+"value": 63998,
+"source": "Princess_Mononoke"
+},
+{
+"answer": "The Birdcage",
+"value": 36101,
+"source": "The_Birdcage"
+},
+{
+"answer": "The Three Musketeers",
+"value": 17747,
+"source": "The_Three_Musketeers_(1993_film)"
+},
+{
+"answer": "Grumpy Old Men",
+"value": 17851,
+"source": "Grumpy_Old_Men_(film)"
+},
+{
+"answer": "Hard Boiled",
+"value": 17164,
+"source": "Hard_Boiled"
+},
+{
+"answer": "The Basketball Diaries",
+"value": 30290,
+"source": "The_Basketball_Diaries_(film)"
+},
+{
+"answer": "101 Dalmatians",
+"value": 34359,
+"source": "101_Dalmatians_(1996_film)"
+},
+{
+"answer": "Dennis the Menace",
+"value": 17351,
+"source": "Dennis_the_Menace_(film)"
+},
+{
+"answer": "The Player",
+"value": 15779,
+"source": "The_Player_(1992_film)"
+},
+{
+"answer": "Drop Dead Fred",
+"value": 13540,
+"source": "Drop_Dead_Fred"
+},
+{
+"answer": "Boomerang",
+"value": 15081,
+"source": "Boomerang_(1992_film)"
+},
+{
+"answer": "Toys",
+"value": 16179,
+"source": "Toys_(film)"
+},
+{
+"answer": "Deep Impact",
+"value": 72388,
+"source": "Deep_Impact_(film)"
+},
+{
+"answer": "Donnie Brasco",
+"value": 50630,
+"source": "Donnie_Brasco_(film)"
+},
+{
+"answer": "Reversal of Fortune",
+"value": 12029,
+"source": "Reversal_of_Fortune"
+},
+{
+"answer": "Jackie Brown",
+"value": 46723,
+"source": "Jackie_Brown"
+},
+{
+"answer": "Hard Target",
+"value": 17582,
+"source": "Hard_Target"
+},
+{
+"answer": "This Boy's Life",
+"value": 18146,
+"source": "This_Boy's_Life"
+},
+{
+"answer": "Hackers",
+"value": 25527,
+"source": "Hackers_(film)"
+},
+{
+"answer": "Tomorrow Never Dies",
+"value": 45016,
+"source": "Tomorrow_Never_Dies"
+},
+{
+"answer": "Young Guns II",
+"value": 11647,
+"source": "Young_Guns_II"
+},
+{
+"answer": "Outbreak",
+"value": 23536,
+"source": "Outbreak_(1995_film)"
+},
+{
+"answer": "The Quick and the Dead",
+"value": 26161,
+"source": "The_Quick_and_the_Dead_(1995_film)"
+},
+{
+"answer": "Internal Affairs",
+"value": 11663,
+"source": "Internal_Affairs_(film)"
+},
+{
+"answer": "Lionheart",
+"value": 11296,
+"source": "Lionheart_(1990_film)"
+},
+{
+"answer": "The Game",
+"value": 46269,
+"source": "The_Game_(1997_film)"
+},
+{
+"answer": "Sabrina",
+"value": 27746,
+"source": "Sabrina_(1995_film)"
+},
+{
+"answer": "Sling Blade",
+"value": 31518,
+"source": "Sling_Blade"
+},
+{
+"answer": "Speed 2: Cruise Control",
+"value": 16719,
+"source": "Speed_2:_Cruise_Control"
+},
+{
+"answer": "The Adventures of Priscilla, Queen of the Desert",
+"value": 20908,
+"source": "The_Adventures_of_Priscilla,_Queen_of_the_Desert"
+},
+{
+"answer": "Gattaca",
+"value": 48024,
+"source": "Gattaca"
+},
+{
+"answer": "A Goofy Movie",
+"value": 26615,
+"source": "A_Goofy_Movie"
+},
+{
+"answer": "Richie Rich",
+"value": 19494,
+"source": "Richie_Rich_(film)"
+},
+{
+"answer": "Batman: Mask of the Phantasm",
+"value": 18427,
+"source": "Batman:_Mask_of_the_Phantasm"
+},
+{
+"answer": "Life Is Beautiful",
+"value": 50478,
+"source": "Life_Is_Beautiful"
+},
+{
+"answer": "Strange Days",
+"value": 24093,
+"source": "Strange_Days_(film)"
+},
+{
+"answer": "The NeverEnding Story II",
+"value": 10599,
+"source": "The_NeverEnding_Story_II:_The_Next_Chapter"
+},
+{
+"answer": "Don't Tell Mom the Babysitter's Dead",
+"value": 12082,
+"source": "Don't_Tell_Mom_the_Babysitter's_Dead"
+},
+{
+"answer": "Singles",
+"value": 14409,
+"source": "Singles_(1992_film)"
+},
+{
+"answer": "Of Mice and Men",
+"value": 14717,
+"source": "Of_Mice_and_Men_(1992_film)"
+},
+{
+"answer": "My Blue Heaven",
+"value": 10947,
+"source": "My_Blue_Heaven_(1990_American_film)"
+},
+{
+"answer": "Practical Magic",
+"value": 69571,
+"source": "Practical_Magic"
+},
+{
+"answer": "Slacker",
+"value": 12799,
+"source": "Slacker_(film)"
+},
+{
+"answer": "Honey, I Blew Up the Kid",
+"value": 13765,
+"source": "Honey,_I_Blew_Up_the_Kid"
+},
+{
+"answer": "Joe Versus the Volcano",
+"value": 10315,
+"source": "Joe_Versus_the_Volcano"
+},
+{
+"answer": "Star Trek Generations",
+"value": 19526,
+"source": "Star_Trek_Generations"
+},
+{
+"answer": "Quigley Down Under",
+"value": 10788,
+"source": "Quigley_Down_Under"
+},
+{
+"answer": "The Swan Princess",
+"value": 19253,
+"source": "The_Swan_Princess"
+},
+{
+"answer": "Angels in the Outfield",
+"value": 18429,
+"source": "Angels_in_the_Outfield_(1994_film)"
+},
+{
+"answer": "The People Under the Stairs",
+"value": 13186,
+"source": "The_People_Under_the_Stairs"
+},
+{
+"answer": "The Prince of Egypt",
+"value": 58623,
+"source": "The_Prince_of_Egypt"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+"value": 11805,
+"source": "Teenage_Mutant_Ninja_Turtles_II:_The_Secret_of_the_Ooze"
+},
+{
+"answer": "Pacific Heights",
+"value": 10850,
+"source": "Pacific_Heights_(film)"
+},
+{
+"answer": "Child's Play 3",
+"value": 12827,
+"source": "Child's_Play_3"
+},
+{
+"answer": "La Haine",
+"value": 27350,
+"source": "La_Haine"
+},
+{
+"answer": "Reality Bites",
+"value": 18224,
+"source": "Reality_Bites"
+},
+{
+"answer": "As Good as It Gets",
+"value": 37791,
+"source": "As_Good_as_It_Gets"
+},
+{
+"answer": "Freddy's Dead: The Final Nightmare",
+"value": 12695,
+"source": "Freddy's_Dead:_The_Final_Nightmare"
+},
+{
+"answer": "The Secret Garden",
+"value": 15779,
+"source": "The_Secret_Garden_(1993_film)"
+},
+{
+"answer": "Bound",
+"value": 33453,
+"source": "Bound_(1996_film)"
+},
+{
+"answer": "I Know What You Did Last Summer",
+"value": 38815,
+"source": "I_Know_What_You_Did_Last_Summer"
+},
+{
+"answer": "Species",
+"value": 21947,
+"source": "Species_(film)"
+},
+{
+"answer": "The Cable Guy",
+"value": 27513,
+"source": "The_Cable_Guy"
+},
+{
+"answer": "American History X",
+"value": 61534,
+"source": "American_History_X"
+},
+{
+"answer": "Eyes Wide Shut",
+"value": 151370,
+"source": "Eyes_Wide_Shut"
+},
+{
+"answer": "Boxing Helena",
+"value": 16737,
+"source": "Boxing_Helena"
+},
+{
+"answer": "Doc Hollywood",
+"value": 11136,
+"source": "Doc_Hollywood"
+},
+{
+"answer": "Cutthroat Island",
+"value": 22537,
+"source": "Cutthroat_Island"
+},
+{
+"answer": "Rock-a-Doodle",
+"value": 11380,
+"source": "Rock-a-Doodle"
+},
+{
+"answer": "The Rainmaker",
+"value": 51832,
+"source": "The_Rainmaker_(1997_film)"
+},
+{
+"answer": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+"value": 24891,
+"source": "Don't_Be_a_Menace_to_South_Central_While_Drinking_Your_Juice_in_the_Hood"
+},
+{
+"answer": "Strictly Ballroom",
+"value": 14218,
+"source": "Strictly_Ballroom"
+},
+{
+"answer": "Air Force One",
+"value": 33853,
+"source": "Air_Force_One_(film)"
+},
+{
+"answer": "The Nutty Professor",
+"value": 24775,
+"source": "The_Nutty_Professor_(1996_film)"
+},
+{
+"answer": "The Grifters",
+"value": 9913,
+"source": "The_Grifters_(film)"
+},
+{
+"answer": "Meet Joe Black",
+"value": 54884,
+"source": "Meet_Joe_Black"
+},
+{
+"answer": "What's Love Got to Do with It",
+"value": 14570,
+"source": "What's_Love_Got_to_Do_with_It_(1993_film)"
+},
+{
+"answer": "Get Shorty",
+"value": 20598,
+"source": "Get_Shorty_(film)"
+},
+{
+"answer": "Swingers",
+"value": 24926,
+"source": "Swingers_(1996_film)"
+},
+{
+"answer": "Alien Resurrection",
+"value": 36479,
+"source": "Alien_Resurrection"
+},
+{
+"answer": "Sliver",
+"value": 14599,
+"source": "Sliver_(film)"
+},
+{
+"answer": "Hudson Hawk",
+"value": 11122,
+"source": "Hudson_Hawk"
+},
+{
+"answer": "Anaconda",
+"value": 35083,
+"source": "Anaconda_(1997_film)"
+},
+{
+"answer": "Congo",
+"value": 20399,
+"source": "Congo_(film)"
+},
+{
+"answer": "Welcome to the Dollhouse",
+"value": 30002,
+"source": "Welcome_to_the_Dollhouse"
+},
+{
+"answer": "Ransom",
+"value": 23095,
+"source": "Ransom_(1996_film)"
+},
+{
+"answer": "Dangerous Minds",
+"value": 19685,
+"source": "Dangerous_Minds"
+},
+{
+"answer": "Rush Hour",
+"value": 45453,
+"source": "Rush_Hour_(1998_film)"
+},
+{
+"answer": "House Party",
+"value": 8652,
+"source": "House_Party_(1990_film)"
+},
+{
+"answer": "Dave",
+"value": 13840,
+"source": "Dave_(film)"
+},
+{
+"answer": "Lethal Weapon 3",
+"value": 11356,
+"source": "Lethal_Weapon_3"
+},
+{
+"answer": "The Brady Bunch Movie",
+"value": 22100,
+"source": "The_Brady_Bunch_Movie"
+},
+{
+"answer": "James and the Giant Peach",
+"value": 24159,
+"source": "James_and_the_Giant_Peach_(film)"
+},
+{
+"answer": "Three Men and a Little Lady",
+"value": 8286,
+"source": "Three_Men_and_a_Little_Lady"
+},
+{
+"answer": "Passenger 57",
+"value": 11886,
+"source": "Passenger_57"
+},
+{
+"answer": "Double Jeopardy",
+"value": 86171,
+"source": "Double_Jeopardy_(1999_film)"
+},
+{
+"answer": "Much Ado About Nothing",
+"value": 14813,
+"source": "Much_Ado_About_Nothing_(1993_film)"
+},
+{
+"answer": "Bill & Ted's Bogus Journey",
+"value": 9849,
+"source": "Bill_&_Ted's_Bogus_Journey"
+},
+{
+"answer": "So I Married an Axe Murderer",
+"value": 13397,
+"source": "So_I_Married_an_Axe_Murderer"
+},
+{
+"answer": "The Talented Mr. Ripley",
+"value": 67281,
+"source": "The_Talented_Mr._Ripley_(film)"
+},
+{
+"answer": "Little Women",
+"value": 15555,
+"source": "Little_Women_(1994_film)"
+},
+{
+"answer": "Mary Shelley's Frankenstein",
+"value": 16584,
+"source": "Mary_Shelley's_Frankenstein_(film)"
+},
+{
+"answer": "The Muppet Christmas Carol",
+"value": 11289,
+"source": "The_Muppet_Christmas_Carol"
+},
+{
+"answer": "3 Ninjas",
+"value": 11826,
+"source": "3_Ninjas_(film)"
+},
+{
+"answer": "Wolf",
+"value": 16528,
+"source": "Wolf_(1994_film)"
+},
+{
+"answer": "Dead Man Walking",
+"value": 19149,
+"source": "Dead_Man_Walking_(film)"
+},
+{
+"answer": "Tom and Jerry: The Movie",
+"value": 11809,
+"source": "Tom_and_Jerry:_The_Movie"
+},
+{
+"answer": "A Little Princess",
+"value": 20414,
+"source": "A_Little_Princess_(1995_film)"
+},
+{
+"answer": "Maverick",
+"value": 15018,
+"source": "Maverick_(film)"
+},
+{
+"answer": "The Jungle Book",
+"value": 15768,
+"source": "The_Jungle_Book_(1994_film)"
+},
+{
+"answer": "The Pagemaster",
+"value": 15649,
+"source": "The_Pagemaster"
+},
+{
+"answer": "We're Back! A Dinosaur's Story",
+"value": 14784,
+"source": "We're_Back!_A_Dinosaur's_Story_(film)"
+},
+{
+"answer": "Regarding Henry",
+"value": 10341,
+"source": "Regarding_Henry"
+},
+{
+"answer": "Stop! Or My Mom Will Shoot",
+"value": 12073,
+"source": "Stop!_Or_My_Mom_Will_Shoot"
+},
+{
+"answer": "The American President",
+"value": 18547,
+"source": "The_American_President"
+},
+{
+"answer": "Amistad",
+"value": 30176,
+"source": "Amistad_(film)"
+},
+{
+"answer": "Balto",
+"value": 20004,
+"source": "Balto_(film)"
+},
+{
+"answer": "Escape from L.A.",
+"value": 22989,
+"source": "Escape_from_L.A."
+},
+{
+"answer": "Hard to Kill",
+"value": 7890,
+"source": "Hard_to_Kill"
+},
+{
+"answer": "Fear and Loathing in Las Vegas",
+"value": 45368,
+"source": "Fear_and_Loathing_in_Las_Vegas_(film)"
+},
+{
+"answer": "City of Angels",
+"value": 43106,
+"source": "City_of_Angels_(film)"
+},
+{
+"answer": "The Naked Gun 2½: The Smell of Fear",
+"value": 8660,
+"source": "The_Naked_Gun_2½:_The_Smell_of_Fear"
+},
+{
+"answer": "Pump Up the Volume",
+"value": 7618,
+"source": "Pump_Up_the_Volume_(film)"
+},
+{
+"answer": "The Thin Red Line",
+"value": 44507,
+"source": "The_Thin_Red_Line_(1998_film)"
+},
+{
+"answer": "Johnny Mnemonic",
+"value": 18319,
+"source": "Johnny_Mnemonic_(film)"
+},
+{
+"answer": "That Thing You Do!",
+"value": 23419,
+"source": "That_Thing_You_Do!"
+},
+{
+"answer": "The Frighteners",
+"value": 22172,
+"source": "The_Frighteners"
+},
+{
+"answer": "Sleepy Hollow",
+"value": 56164,
+"source": "Sleepy_Hollow_(film)"
+},
+{
+"answer": "Empire Records",
+"value": 19074,
+"source": "Empire_Records"
+},
+{
+"answer": "Look Who's Talking Too",
+"value": 7184,
+"source": "Look_Who's_Talking_Too"
+},
+{
+"answer": "Double Impact",
+"value": 9238,
+"source": "Double_Impact"
+},
+{
+"answer": "Short Cuts",
+"value": 13392,
+"source": "Short_Cuts"
+},
+{
+"answer": "Magnolia",
+"value": 55548,
+"source": "Magnolia_(film)"
+},
+{
+"answer": "Mo' Better Blues",
+"value": 7823,
+"source": "Mo'_Better_Blues"
+},
+{
+"answer": "Star Trek: First Contact",
+"value": 20503,
+"source": "Star_Trek:_First_Contact"
+},
+{
+"answer": "Another 48 Hrs.",
+"value": 6714,
+"source": "Another_48_Hrs."
+},
+{
+"answer": "Judge Dredd",
+"value": 17679,
+"source": "Judge_Dredd_(film)"
+},
+{
+"answer": "Bird on a Wire",
+"value": 6878,
+"source": "Bird_on_a_Wire_(film)"
+},
+{
+"answer": "Enemy of the State",
+"value": 34880,
+"source": "Enemy_of_the_State_(film)"
+},
+{
+"answer": "The Freshman",
+"value": 7323,
+"source": "The_Freshman_(1990_film)"
+},
+{
+"answer": "Jason Goes to Hell: The Final Friday",
+"value": 13279,
+"source": "Jason_Goes_to_Hell:_The_Final_Friday"
+},
+{
+"answer": "DuckTales the Movie",
+"value": 6818,
+"source": "DuckTales_the_Movie:_Treasure_of_the_Lost_Lamp"
+},
+{
+"answer": "Baby's Day Out",
+"value": 14418,
+"source": "Baby's_Day_Out"
+},
+{
+"answer": "Green Card",
+"value": 7381,
+"source": "Green_Card_(film)"
+},
+{
+"answer": "The Hudsucker Proxy",
+"value": 15070,
+"source": "The_Hudsucker_Proxy"
+},
+{
+"answer": "Godzilla",
+"value": 33813,
+"source": "Godzilla_(1998_film)"
+},
+{
+"answer": "Curly Sue",
+"value": 8114,
+"source": "Curly_Sue"
+},
+{
+"answer": "Defending Your Life",
+"value": 8996,
+"source": "Defending_Your_Life"
+},
+{
+"answer": "The Joy Luck Club",
+"value": 12320,
+"source": "The_Joy_Luck_Club_(film)"
+},
+{
+"answer": "Jetsons: The Movie",
+"value": 6751,
+"source": "Jetsons:_The_Movie"
+},
+{
+"answer": "When a Man Loves a Woman",
+"value": 15759,
+"source": "When_a_Man_Loves_a_Woman_(film)"
+},
+{
+"answer": "Disclosure",
+"value": 15315,
+"source": "Disclosure_(1994_film)"
+},
+{
+"answer": "The Island of Dr. Moreau",
+"value": 20731,
+"source": "The_Island_of_Dr._Moreau_(1996_film)"
+},
+{
+"answer": "Now and Then",
+"value": 17853,
+"source": "Now_and_Then_(film)"
+},
+{
+"answer": "With Honors",
+"value": 15058,
+"source": "With_Honors_(film)"
+},
+{
+"answer": "The World Is Not Enough",
+"value": 50914,
+"source": "The_World_Is_Not_Enough"
+},
+{
+"answer": "Forever Young",
+"value": 10544,
+"source": "Forever_Young_(1992_film)"
+},
+{
+"answer": "Cronos",
+"value": 12670,
+"source": "Cronos_(film)"
+},
+{
+"answer": "Searching for Bobby Fischer",
+"value": 11974,
+"source": "Searching_for_Bobby_Fischer"
+},
+{
+"answer": "Major Payne",
+"value": 18244,
+"source": "Major_Payne"
+},
+{
+"answer": "Navy SEALs",
+"value": 6858,
+"source": "Navy_SEALs_(film)"
+},
+{
+"answer": "Leprechaun",
+"value": 12654,
+"source": "Leprechaun_(film)"
+},
+{
+"answer": "Dogma",
+"value": 57466,
+"source": "Dogma_(film)"
+},
+{
+"answer": "The Jackal",
+"value": 25209,
+"source": "The_Jackal_(1997_film)"
+},
+{
+"answer": "The Thomas Crown Affair",
+"value": 53075,
+"source": "The_Thomas_Crown_Affair_(1999_film)"
+},
+{
+"answer": "Wes Craven's New Nightmare",
+"value": 14430,
+"source": "Wes_Craven's_New_Nightmare"
+},
+{
+"answer": "Cop Land",
+"value": 24641,
+"source": "Cop_Land"
+},
+{
+"answer": "Dragonheart",
+"value": 20199,
+"source": "Dragonheart"
+},
+{
+"answer": "The Faculty",
+"value": 38420,
+"source": "The_Faculty"
+},
+{
+"answer": "Shadowlands",
+"value": 11941,
+"source": "Shadowlands_(1993_film)"
+},
+{
+"answer": "Air America",
+"value": 6665,
+"source": "Air_America_(film)"
+},
+{
+"answer": "North",
+"value": 14973,
+"source": "North_(1994_film)"
+},
+{
+"answer": "Stepmom",
+"value": 34588,
+"source": "Stepmom_(1998_film)"
+},
+{
+"answer": "Dead Again",
+"value": 8223,
+"source": "Dead_Again"
+},
+{
+"answer": "Dark City",
+"value": 37976,
+"source": "Dark_City_(1998_film)"
+},
+{
+"answer": "The River Wild",
+"value": 14687,
+"source": "The_River_Wild"
+},
+{
+"answer": "Being John Malkovich",
+"value": 46391,
+"source": "Being_John_Malkovich"
+},
+{
+"answer": "Thumbelina",
+"value": 13557,
+"source": "Thumbelina_(1994_film)"
+},
+{
+"answer": "Hoffa",
+"value": 9806,
+"source": "Hoffa_(film)"
+},
+{
+"answer": "Raise the Red Lantern",
+"value": 8308,
+"source": "Raise_the_Red_Lantern"
+},
+{
+"answer": "The Long Kiss Goodnight",
+"value": 19407,
+"source": "The_Long_Kiss_Goodnight"
+},
+{
+"answer": "Ace Ventura: When Nature Calls",
+"value": 15155,
+"source": "Ace_Ventura:_When_Nature_Calls"
+},
+{
+"answer": "Showdown in Little Tokyo",
+"value": 7756,
+"source": "Showdown_in_Little_Tokyo"
+},
+{
+"answer": "The First Wives Club",
+"value": 18302,
+"source": "The_First_Wives_Club"
+},
+{
+"answer": "Rush",
+"value": 7956,
+"source": "Rush_(1991_film)"
+},
+{
+"answer": "Marked for Death",
+"value": 6229,
+"source": "Marked_for_Death"
+},
+{
+"answer": "Girl, Interrupted",
+"value": 44807,
+"source": "Girl,_Interrupted_(film)"
+},
+{
+"answer": "Junior",
+"value": 14576,
+"source": "Junior_(1994_film)"
+},
+{
+"answer": "George of the Jungle",
+"value": 21899,
+"source": "George_of_the_Jungle_(film)"
+},
+{
+"answer": "Untamed Heart",
+"value": 11377,
+"source": "Untamed_Heart"
+},
+{
+"answer": "Soapdish",
+"value": 7128,
+"source": "Soapdish"
+},
+{
+"answer": "Six Degrees of Separation",
+"value": 11452,
+"source": "Six_Degrees_of_Separation_(film)"
+},
+{
+"answer": "Under Siege 2: Dark Territory",
+"value": 15726,
+"source": "Under_Siege_2:_Dark_Territory"
+},
+{
+"answer": "Quiz Show",
+"value": 13572,
+"source": "Quiz_Show_(film)"
+},
+{
+"answer": "Naked Gun 33⅓: The Final Insult",
+"value": 14440,
+"source": "Naked_Gun_33_1/3:_The_Final_Insult"
+},
+{
+"answer": "The Indian in the Cupboard",
+"value": 16514,
+"source": "The_Indian_in_the_Cupboard_(film)"
+},
+{
+"answer": "L.A. Story",
+"value": 7667,
+"source": "L.A._Story"
+},
+{
+"answer": "Harley Davidson and the Marlboro Man",
+"value": 7448,
+"source": "Harley_Davidson_and_the_Marlboro_Man"
+},
+{
+"answer": "Shakespeare in Love",
+"value": 29390,
+"source": "Shakespeare_in_Love"
+},
+{
+"answer": "Wayne's World 2",
+"value": 9883,
+"source": "Wayne's_World_2"
+},
+{
+"answer": "Mallrats",
+"value": 15821,
+"source": "Mallrats"
+},
+{
+"answer": "Happiness",
+"value": 39103,
+"source": "Happiness_(1998_film)"
+},
+{
+"answer": "Dante's Peak",
+"value": 22282,
+"source": "Dante's_Peak"
+},
+{
+"answer": "Antz",
+"value": 29119,
+"source": "Antz"
+},
+{
+"answer": "Phenomenon",
+"value": 18801,
+"source": "Phenomenon_(film)"
+},
+{
+"answer": "Spawn",
+"value": 22452,
+"source": "Spawn_(1997_film)"
+},
+{
+"answer": "Out for Justice",
+"value": 7251,
+"source": "Out_for_Justice"
+},
+{
+"answer": "Father of the Bride Part II",
+"value": 10683,
+"source": "Father_of_the_Bride_Part_II"
+},
+{
+"answer": "Ernest Scared Stupid",
+"value": 6821,
+"source": "Ernest_Scared_Stupid"
+},
+{
+"answer": "Miracle on 34th Street",
+"value": 12528,
+"source": "Miracle_on_34th_Street_(1994_film)"
+},
+{
+"answer": "Blank Check",
+"value": 12367,
+"source": "Blank_Check_(film)"
+},
+{
+"answer": "Lock, Stock and Two Smoking Barrels",
+"value": 37606,
+"source": "Lock,_Stock_and_Two_Smoking_Barrels"
+},
+{
+"answer": "D2: The Mighty Ducks",
+"value": 12135,
+"source": "D2:_The_Mighty_Ducks"
+},
+{
+"answer": "Broken Arrow",
+"value": 17840,
+"source": "Broken_Arrow_(1996_film)"
+},
+{
+"answer": "The Iron Giant",
+"value": 38445,
+"source": "The_Iron_Giant"
+},
+{
+"answer": "Deep Cover",
+"value": 8097,
+"source": "Deep_Cover_(1992_film)"
+},
+{
+"answer": "Benny & Joon",
+"value": 10662,
+"source": "Benny_&_Joon"
+},
+{
+"answer": "Romy and Michele's High School Reunion",
+"value": 22776,
+"source": "Romy_and_Michele's_High_School_Reunion"
+},
+{
+"answer": "Patch Adams",
+"value": 27061,
+"source": "Patch_Adams_(film)"
+},
+{
+"answer": "Only the Lonely",
+"value": 6585,
+"source": "Only_the_Lonely_(film)"
+},
+{
+"answer": "Malice",
+"value": 9997,
+"source": "Malice_(1993_film)"
+},
+{
+"answer": "Problem Child 2",
+"value": 6461,
+"source": "Problem_Child_2"
+},
+{
+"answer": "Loaded Weapon 1",
+"value": 10886,
+"source": "Loaded_Weapon_1"
+},
+{
+"answer": "Kundun",
+"value": 21826,
+"source": "Kundun"
+},
+{
+"answer": "Ricochet",
+"value": 6711,
+"source": "Ricochet_(1991_film)"
+},
+{
+"answer": "Europa Europa",
+"value": 5682,
+"source": "Europa_Europa"
+},
+{
+"answer": "The Five Heartbeats",
+"value": 6650,
+"source": "The_Five_Heartbeats"
+},
+{
+"answer": "Kiss the Girls",
+"value": 20729,
+"source": "Kiss_the_Girls_(1997_film)"
+},
+{
+"answer": "First Knight",
+"value": 14794,
+"source": "First_Knight"
+},
+{
+"answer": "The X-Files",
+"value": 26551,
+"source": "The_X-Files_(film)"
+},
+{
+"answer": "The Beverly Hillbillies",
+"value": 9234,
+"source": "The_Beverly_Hillbillies_(film)"
+},
+{
+"answer": "G.I. Jane",
+"value": 21383,
+"source": "G.I._Jane"
+},
+{
+"answer": "Only You",
+"value": 13286,
+"source": "Only_You_(1994_film)"
+},
+{
+"answer": "Delicatessen",
+"value": 6976,
+"source": "Delicatessen_(1991_film)"
+},
+{
+"answer": "Mimic",
+"value": 20946,
+"source": "Mimic_(film)"
+},
+{
+"answer": "Serial Mom",
+"value": 12508,
+"source": "Serial_Mom"
+},
+{
+"answer": "Stuart Little",
+"value": 34653,
+"source": "Stuart_Little_(film)"
+},
+{
+"answer": "Breaking the Waves",
+"value": 18317,
+"source": "Breaking_the_Waves"
+},
+{
+"answer": "Corrina, Corrina",
+"value": 13211,
+"source": "Corrina,_Corrina_(film)"
+},
+{
+"answer": "Flubber",
+"value": 19504,
+"source": "Flubber_(film)"
+},
+{
+"answer": "Three Colors: Blue",
+"value": 10180,
+"source": "Three_Colours:_Blue"
+},
+{
+"answer": "Captain Ron",
+"value": 7456,
+"source": "Captain_Ron"
+},
+{
+"answer": "Bean",
+"value": 21100,
+"source": "Bean_(film)"
+},
+{
+"answer": "Dead Presidents",
+"value": 15031,
+"source": "Dead_Presidents"
+},
+{
+"answer": "Hoop Dreams",
+"value": 10921,
+"source": "Hoop_Dreams"
+},
+{
+"answer": "Small Soldiers",
+"value": 24381,
+"source": "Small_Soldiers"
+},
+{
+"answer": "Little Giants",
+"value": 10844,
+"source": "Little_Giants"
+},
+{
+"answer": "Ernest Goes to Jail",
+"value": 4618,
+"source": "Ernest_Goes_to_Jail"
+},
+{
+"answer": "The Distinguished Gentleman",
+"value": 7219,
+"source": "The_Distinguished_Gentleman"
+},
+{
+"answer": "Teenage Mutant Ninja Turtles III",
+"value": 8564,
+"source": "Teenage_Mutant_Ninja_Turtles_III"
+},
+{
+"answer": "Rising Sun",
+"value": 8687,
+"source": "Rising_Sun_(1993_film)"
+},
+{
+"answer": "The Ghost and the Darkness",
+"value": 17235,
+"source": "The_Ghost_and_the_Darkness"
+},
+{
+"answer": "Airheads",
+"value": 11924,
+"source": "Airheads"
+},
+{
+"answer": "Men at Work",
+"value": 4456,
+"source": "Men_at_Work_(1990_film)"
+},
+{
+"answer": "Timecop",
+"value": 11072,
+"source": "Timecop"
+},
+{
+"answer": "Galaxy Quest",
+"value": 32084,
+"source": "Galaxy_Quest"
+},
+{
+"answer": "Hot Shots! Part Deux",
+"value": 8065,
+"source": "Hot_Shots!_Part_Deux"
+},
+{
+"answer": "Elizabeth",
+"value": 25669,
+"source": "Elizabeth_(film)"
+},
+{
+"answer": "Once Were Warriors",
+"value": 11765,
+"source": "Once_Were_Warriors_(film)"
+},
+{
+"answer": "Jack",
+"value": 17877,
+"source": "Jack_(1996_film)"
+},
+{
+"answer": "It Could Happen to You",
+"value": 12259,
+"source": "It_Could_Happen_to_You_(1994_film)"
+},
+{
+"answer": "Bottle Rocket",
+"value": 17481,
+"source": "Bottle_Rocket"
+},
+{
+"answer": "Pocahontas II",
+"value": 9280,
+"source": "Pocahontas_II:_Journey_to_a_New_World"
+},
+{
+"answer": "Mighty Morphin Power Rangers: The Movie",
+"value": 14170,
+"source": "Mighty_Morphin_Power_Rangers:_The_Movie"
+},
+{
+"answer": "Eraser",
+"value": 14914,
+"source": "Eraser_(film)"
+},
+{
+"answer": "Sliding Doors",
+"value": 24181,
+"source": "Sliding_Doors"
+},
+{
+"answer": "The Full Monty",
+"value": 18418,
+"source": "The_Full_Monty"
+},
+{
+"answer": "Mr. Holland's Opus",
+"value": 12539,
+"source": "Mr._Holland's_Opus"
+},
+{
+"answer": "The Insider",
+"value": 31618,
+"source": "The_Insider_(film)"
+},
+{
+"answer": "Drop Dead Gorgeous",
+"value": 35264,
+"source": "Drop_Dead_Gorgeous_(film)"
+},
+{
+"answer": "Wishmaster",
+"value": 19358,
+"source": "Wishmaster_(film)"
+},
+{
+"answer": "The Shadow",
+"value": 10566,
+"source": "The_Shadow_(1994_film)"
+},
+{
+"answer": "Jawbreaker",
+"value": 35056,
+"source": "Jawbreaker_(film)"
+},
+{
+"answer": "Cyrano de Bergerac",
+"value": 3806,
+"source": "Cyrano_de_Bergerac_(1990_film)"
+},
+{
+"answer": "Stone Cold",
+"value": 5199,
+"source": "Stone_Cold_(1991_film)"
+},
+{
+"answer": "Shattered",
+"value": 5594,
+"source": "Shattered_(1991_film)"
+},
+{
+"answer": "Dutch",
+"value": 4555,
+"source": "Dutch_(1991_film)"
+},
+{
+"answer": "Air Bud",
+"value": 19951,
+"source": "Air_Bud"
+},
+{
+"answer": "Free Willy 2",
+"value": 8634,
+"source": "Free_Willy_2:_The_Adventure_Home"
+},
+{
+"answer": "Nixon",
+"value": 14407,
+"source": "Nixon_(film)"
+},
+{
+"answer": "Mo' Money",
+"value": 6330,
+"source": "Mo'_Money"
+},
+{
+"answer": "Breakdown",
+"value": 20648,
+"source": "Breakdown_(1997_film)"
+},
+{
+"answer": "Evita",
+"value": 15977,
+"source": "Evita_(1996_film)"
+},
+{
+"answer": "Kingpin",
+"value": 14647,
+"source": "Kingpin_(1996_film)"
+},
+{
+"answer": "Bullets over Broadway",
+"value": 10754,
+"source": "Bullets_Over_Broadway"
+},
+{
+"answer": "Beethoven's 2nd",
+"value": 7269,
+"source": "Beethoven's_2nd_(film)"
+},
+{
+"answer": "Chasing Amy",
+"value": 18905,
+"source": "Chasing_Amy"
+},
+{
+"answer": "The Postman",
+"value": 18708,
+"source": "The_Postman_(film)"
+},
+{
+"answer": "Like Water for Chocolate",
+"value": 8370,
+"source": "Like_Water_for_Chocolate_(film)"
+},
+{
+"answer": "Hope Floats",
+"value": 22515,
+"source": "Hope_Floats"
+},
+{
+"answer": "Tales from the Hood",
+"value": 14021,
+"source": "Tales_from_the_Hood"
+},
+{
+"answer": "The Wedding Singer",
+"value": 21180,
+"source": "The_Wedding_Singer"
+},
+{
+"answer": "The Madness of King George",
+"value": 10411,
+"source": "The_Madness_of_King_George"
+},
+{
+"answer": "Ronin",
+"value": 21685,
+"source": "Ronin_(film)"
+},
+{
+"answer": "Higher Learning",
+"value": 13620,
+"source": "Higher_Learning"
+},
+{
+"answer": "Good Burger",
+"value": 19423,
+"source": "Good_Burger"
+},
+{
+"answer": "Big Daddy",
+"value": 27087,
+"source": "Big_Daddy_(1999_film)"
+},
+{
+"answer": "Grand Canyon",
+"value": 4870,
+"source": "Grand_Canyon_(1991_film)"
+},
+{
+"answer": "A Simple Plan",
+"value": 22686,
+"source": "A_Simple_Plan_(film)"
+},
+{
+"answer": "Body of Evidence",
+"value": 8280,
+"source": "Body_of_Evidence_(1993_film)"
+},
+{
+"answer": "Executive Decision",
+"value": 14528,
+"source": "Executive_Decision"
+},
+{
+"answer": "Ladybugs",
+"value": 6034,
+"source": "Ladybugs_(film)"
+},
+{
+"answer": "Beverly Hills Cop III",
+"value": 10750,
+"source": "Beverly_Hills_Cop_III"
+},
+{
+"answer": "Rob Roy",
+"value": 12276,
+"source": "Rob_Roy_(1995_film)"
+},
+{
+"answer": "Nowhere to Run",
+"value": 7366,
+"source": "Nowhere_to_Run_(1993_film)"
+},
+{
+"answer": "Heavyweights",
+"value": 12701,
+"source": "Heavyweights"
+},
+{
+"answer": "Boys Don't Cry",
+"value": 27515,
+"source": "Boys_Don't_Cry_(1999_film)"
+},
+{
+"answer": "Mouse Hunt",
+"value": 19069,
+"source": "Mouse_Hunt"
+},
+{
+"answer": "Deep Blue Sea",
+"value": 29619,
+"source": "Deep_Blue_Sea_(1999_film)"
+},
+{
+"answer": "8mm",
+"value": 28412,
+"source": "8mm_(film)"
+},
+{
+"answer": "Judgment Night",
+"value": 7323,
+"source": "Judgment_Night_(film)"
+},
+{
+"answer": "Striptease",
+"value": 14761,
+"source": "Striptease_(film)"
+},
+{
+"answer": "Selena",
+"value": 16423,
+"source": "Selena_(film)"
+},
+{
+"answer": "Buffalo '66",
+"value": 24270,
+"source": "Buffalo_'66"
+},
+{
+"answer": "Pleasantville",
+"value": 21180,
+"source": "Pleasantville_(film)"
+},
+{
+"answer": "The Ice Storm",
+"value": 17606,
+"source": "The_Ice_Storm_(film)"
+},
+{
+"answer": "Medicine Man",
+"value": 5268,
+"source": "Medicine_Man_(film)"
+},
+{
+"answer": "Set It Off",
+"value": 14405,
+"source": "Set_It_Off_(film)"
+},
+{
+"answer": "The 13th Warrior",
+"value": 27645,
+"source": "The_13th_Warrior"
+},
+{
+"answer": "Nobody's Fool",
+"value": 9249,
+"source": "Nobody's_Fool_(1994_film)"
+},
+{
+"answer": "Rounders",
+"value": 21141,
+"source": "Rounders_(film)"
+},
+{
+"answer": "U.S. Marshals",
+"value": 19978,
+"source": "U.S._Marshals_(film)"
+},
+{
+"answer": "Out of Sight",
+"value": 19920,
+"source": "Out_of_Sight"
+},
+{
+"answer": "Wag the Dog",
+"value": 19091,
+"source": "Wag_the_Dog"
+},
+{
+"answer": "The Boondock Saints",
+"value": 31117,
+"source": "The_Boondock_Saints"
+},
+{
+"answer": "Michael",
+"value": 14055,
+"source": "Michael_(1996_film)"
+},
+{
+"answer": "Down Periscope",
+"value": 14907,
+"source": "Down_Periscope"
+},
+{
+"answer": "Bicentennial Man",
+"value": 27017,
+"source": "Bicentennial_Man_(film)"
+},
+{
+"answer": "House Party 2",
+"value": 2697,
+"source": "House_Party_2"
+},
+{
+"answer": "The Specialist",
+"value": 9708,
+"source": "The_Specialist"
+},
+{
+"answer": "Four Rooms",
+"value": 12376,
+"source": "Four_Rooms"
+},
+{
+"answer": "Housesitter",
+"value": 4538,
+"source": "Housesitter"
+},
+{
+"answer": "Major League II",
+"value": 8003,
+"source": "Major_League_II"
+},
+{
+"answer": "Snake Eyes",
+"value": 19534,
+"source": "Snake_Eyes_(1998_film)"
+},
+{
+"answer": "Eat Drink Man Woman",
+"value": 9172,
+"source": "Eat_Drink_Man_Woman"
+},
+{
+"answer": "Sniper",
+"value": 6581,
+"source": "Sniper_(1993_film)"
+},
+{
+"answer": "Father's Day",
+"value": 17778,
+"source": "Father's_Day"
+},
+{
+"answer": "The Cider House Rules",
+"value": 23955,
+"source": "The_Cider_House_Rules"
+},
+{
+"answer": "Lake Placid",
+"value": 24938,
+"source": "Lake_Placid_(film)"
+},
+{
+"answer": "Blue Chips",
+"value": 7668,
+"source": "Blue_Chips"
+},
+{
+"answer": "Assassins",
+"value": 10562,
+"source": "Assassins_(1995_film)"
+},
+{
+"answer": "Thinner",
+"value": 14609,
+"source": "Thinner_(film)"
+},
+{
+"answer": "October Sky",
+"value": 23387,
+"source": "October_Sky"
+},
+{
+"answer": "Homeward Bound II: Lost in San Francisco",
+"value": 6717,
+"source": "Homeward_Bound_II:_Lost_in_San_Francisco"
+},
+{
+"answer": "Once Upon a Forest",
+"value": 7128,
+"source": "Once_Upon_a_Forest"
+},
+{
+"answer": "Virtuosity",
+"value": 10318,
+"source": "Virtuosity"
+},
+{
+"answer": "Harriet the Spy",
+"value": 12272,
+"source": "Harriet_the_Spy_(film)"
+},
+{
+"answer": "Sphere",
+"value": 19939,
+"source": "Sphere_(1998_film)"
+},
+{
+"answer": "Grosse Pointe Blank",
+"value": 15569,
+"source": "Grosse_Pointe_Blank"
+},
+{
+"answer": "Muppet Treasure Island",
+"value": 12242,
+"source": "Muppet_Treasure_Island"
+},
+{
+"answer": "Renaissance Man",
+"value": 9088,
+"source": "Renaissance_Man_(film)"
+},
+{
+"answer": "Il Postino",
+"value": 8070,
+"source": "Il_Postino:_The_Postman"
+},
+{
+"answer": "Runaway Bride",
+"value": 21507,
+"source": "Runaway_Bride_(film)"
+},
+{
+"answer": "Above the Rim",
+"value": 7326,
+"source": "Above_the_Rim"
+},
+{
+"answer": "In & Out",
+"value": 15362,
+"source": "In_&_Out_(film)"
+},
+{
+"answer": "Wild Wild West",
+"value": 21578,
+"source": "Wild_Wild_West"
+},
+{
+"answer": "The People vs. Larry Flynt",
+"value": 13492,
+"source": "The_People_vs._Larry_Flynt"
+},
+{
+"answer": "Ever After",
+"value": 18580,
+"source": "Ever_After"
+},
+{
+"answer": "Go",
+"value": 24655,
+"source": "Go_(1999_film)"
+},
+{
+"answer": "Copycat",
+"value": 10141,
+"source": "Copycat_(1995_film)"
+},
+{
+"answer": "The Straight Story",
+"value": 25550,
+"source": "The_Straight_Story"
+},
+{
+"answer": "Fresh",
+"value": 9033,
+"source": "Fresh_(1994_film)"
+},
+{
+"answer": "The City of Lost Children",
+"value": 11192,
+"source": "The_City_of_Lost_Children"
+},
+{
+"answer": "Three Colors: Red",
+"value": 7850,
+"source": "Three_Colours:_Red"
+},
+{
+"answer": "Devil in a Blue Dress",
+"value": 10869,
+"source": "Devil_in_a_Blue_Dress_(film)"
+},
+{
+"answer": "Grumpier Old Men",
+"value": 10651,
+"source": "Grumpier_Old_Men"
+},
+{
+"answer": "Absolute Power",
+"value": 16448,
+"source": "Absolute_Power_(film)"
+},
+{
+"answer": "The Siege",
+"value": 17755,
+"source": "The_Siege"
+},
+{
+"answer": "Kuffs",
+"value": 3165,
+"source": "Kuffs"
+},
+{
+"answer": "Blast from the Past",
+"value": 22680,
+"source": "Blast_from_the_Past_(film)"
+},
+{
+"answer": "Three Kings",
+"value": 21311,
+"source": "Three_Kings_(1999_film)"
+},
+{
+"answer": "Airborne",
+"value": 6301,
+"source": "Airborne_(1993_film)"
+},
+{
+"answer": "Lost in Space",
+"value": 17221,
+"source": "Lost_in_Space_(film)"
+},
+{
+"answer": "The Phantom",
+"value": 11810,
+"source": "The_Phantom_(1996_film)"
+},
+{
+"answer": "Dr. Dolittle",
+"value": 16906,
+"source": "Dr._Dolittle_(1998_film)"
+},
+{
+"answer": "Secrets & Lies",
+"value": 12557,
+"source": "Secrets_&_Lies_(film)"
+},
+{
+"answer": "Bride of Chucky",
+"value": 18583,
+"source": "Bride_of_Chucky"
+},
+{
+"answer": "CB4",
+"value": 6072,
+"source": "CB4"
+},
+{
+"answer": "Blown Away",
+"value": 7681,
+"source": "Blown_Away_(1994_film)"
+},
+{
+"answer": "Mr. Saturday Night",
+"value": 3097,
+"source": "Mr._Saturday_Night"
+},
+{
+"answer": "Pokemon: The First Movie",
+"value": 23020,
+"source": "Pokémon:_The_First_Movie"
+},
+{
+"answer": "Hellraiser: Bloodline",
+"value": 13179,
+"source": "Hellraiser:_Bloodline"
+},
+{
+"answer": "Conspiracy Theory",
+"value": 13947,
+"source": "Conspiracy_Theory_(film)"
+},
+{
+"answer": "Daylight",
+"value": 11081,
+"source": "Daylight_(1996_film)"
+},
+{
+"answer": "Pi",
+"value": 19503,
+"source": "Pi_(film)"
+},
+{
+"answer": "The Meteor Man",
+"value": 5720,
+"source": "The_Meteor_Man_(film)"
+},
+{
+"answer": "South Park: Bigger, Longer & Uncut",
+"value": 19796,
+"source": "South_Park:_Bigger,_Longer_&_Uncut"
+},
+{
+"answer": "Money Train",
+"value": 8837,
+"source": "Money_Train"
+},
+{
+"answer": "Volcano",
+"value": 13906,
+"source": "Volcano_(1997_film)"
+},
+{
+"answer": "Payback",
+"value": 20655,
+"source": "Payback_(1999_film)"
+},
+{
+"answer": "Mystery Men",
+"value": 21750,
+"source": "Mystery_Men"
+},
+{
+"answer": "The Net",
+"value": 8435,
+"source": "The_Net_(1995_film)"
+},
+{
+"answer": "The Paper",
+"value": 7189,
+"source": "The_Paper_(film)"
+},
+{
+"answer": "The Haunting",
+"value": 20528,
+"source": "The_Haunting_(1999_film)"
+},
+{
+"answer": "Double Dragon",
+"value": 6486,
+"source": "Double_Dragon_(film)"
+},
+{
+"answer": "Lone Star",
+"value": 11818,
+"source": "Lone_Star_(1996_film)"
+},
+{
+"answer": "Crooklyn",
+"value": 7622,
+"source": "Crooklyn"
+},
+{
+"answer": "Mad Dog and Glory",
+"value": 4575,
+"source": "Mad_Dog_and_Glory"
+},
+{
+"answer": "Lethal Weapon 4",
+"value": 15430,
+"source": "Lethal_Weapon_4"
+},
+{
+"answer": "The Horse Whisperer",
+"value": 16605,
+"source": "The_Horse_Whisperer_(film)"
+},
+{
+"answer": "Fly Away Home",
+"value": 12137,
+"source": "Fly_Away_Home"
+},
+{
+"answer": "Shine",
+"value": 11654,
+"source": "Shine_(film)"
+},
+{
+"answer": "Fools Rush In",
+"value": 14231,
+"source": "Fools_Rush_In_(1997_film)"
+},
+{
+"answer": "Fatal Instinct",
+"value": 5082,
+"source": "Fatal_Instinct"
+},
+{
+"answer": "Eve's Bayou",
+"value": 12809,
+"source": "Eve's_Bayou"
+},
+{
+"answer": "Courage Under Fire",
+"value": 11127,
+"source": "Courage_Under_Fire"
+},
+{
+"answer": "Vampire in Brooklyn",
+"value": 9625,
+"source": "Vampire_in_Brooklyn"
+},
+{
+"answer": "The Fan",
+"value": 10987,
+"source": "The_Fan_(1996_film)"
+},
+{
+"answer": "Surf Ninjas",
+"value": 4851,
+"source": "Surf_Ninjas"
+},
+{
+"answer": "Nine Months",
+"value": 8850,
+"source": "Nine_Months"
+},
+{
+"answer": "Bio-Dome",
+"value": 11653,
+"source": "Bio-Dome"
+},
+{
+"answer": "On Deadly Ground",
+"value": 6804,
+"source": "On_Deadly_Ground"
+},
+{
+"answer": "Who's the Man?",
+"value": 4557,
+"source": "Who's_the_Man?"
+},
+{
+"answer": "Great Expectations",
+"value": 15925,
+"source": "Great_Expectations_(1998_film)"
+},
+{
+"answer": "Man on the Moon",
+"value": 21199,
+"source": "Man_on_the_Moon_(film)"
+},
+{
+"answer": "Run Lola Run",
+"value": 17680,
+"source": "Run_Lola_Run"
+},
+{
+"answer": "A Night at the Roxbury",
+"value": 16827,
+"source": "A_Night_at_the_Roxbury"
+},
+{
+"answer": "Black Beauty",
+"value": 5533,
+"source": "Black_Beauty_(1994_film)"
+},
+{
+"answer": "Sudden Death",
+"value": 7651,
+"source": "Sudden_Death_(1995_film)"
+},
+{
+"answer": "The Big Green",
+"value": 8073,
+"source": "The_Big_Green"
+},
+{
+"answer": "Clockers",
+"value": 8369,
+"source": "Clockers_(film)"
+},
+{
+"answer": "Vegas Vacation",
+"value": 12963,
+"source": "Vegas_Vacation"
+},
+{
+"answer": "Inspector Gadget",
+"value": 17716,
+"source": "Inspector_Gadget_(film)"
+},
+{
+"answer": "Bringing Out the Dead",
+"value": 20466,
+"source": "Bringing_Out_the_Dead"
+},
+{
+"answer": "Richard III",
+"value": 8436,
+"source": "Richard_III_(1995_film)"
+},
+{
+"answer": "PCU",
+"value": 5948,
+"source": "PCU_(film)"
+},
+{
+"answer": "The Negotiator",
+"value": 14571,
+"source": "The_Negotiator"
+},
+{
+"answer": "Any Given Sunday",
+"value": 17834,
+"source": "Any_Given_Sunday"
+},
+{
+"answer": "The Preacher's Wife",
+"value": 9661,
+"source": "The_Preacher's_Wife"
+},
+{
+"answer": "SLC Punk!",
+"value": 16996,
+"source": "SLC_Punk!"
+},
+{
+"answer": "Hoodlum",
+"value": 12629,
+"source": "Hoodlum_(film)"
+},
+{
+"answer": "Private Parts",
+"value": 12398,
+"source": "Private_Parts_(1997_film)"
+},
+{
+"answer": "House Party 3",
+"value": 4429,
+"source": "House_Party_3"
+},
+{
+"answer": "Soldier",
+"value": 15364,
+"source": "Soldier_(1998_American_film)"
+},
+{
+"answer": "Emma",
+"value": 9905,
+"source": "Emma_(1996_theatrical_film)"
+},
+{
+"answer": "Beloved",
+"value": 15773,
+"source": "Beloved_(1998_film)"
+},
+{
+"answer": "In the Army Now",
+"value": 6175,
+"source": "In_the_Army_Now_(film)"
+},
+{
+"answer": "The Pebble and the Penguin",
+"value": 7374,
+"source": "The_Pebble_and_the_Penguin"
+},
+{
+"answer": "Simon Birch",
+"value": 15896,
+"source": "Simon_Birch"
+},
+{
+"answer": "I Still Know What You Did Last Summer",
+"value": 14932,
+"source": "I_Still_Know_What_You_Did_Last_Summer"
+},
+{
+"answer": "Waiting for Guffman",
+"value": 10142,
+"source": "Waiting_for_Guffman"
+},
+{
+"answer": "D3: The Mighty Ducks",
+"value": 8438,
+"source": "D3:_The_Mighty_Ducks"
+},
+{
+"answer": "The Baby-Sitters Club",
+"value": 7258,
+"source": "The_Baby-Sitters_Club_(film)"
+},
+{
+"answer": "Threesome",
+"value": 5207,
+"source": "Threesome_(1994_film)"
+},
+{
+"answer": "The Hurricane",
+"value": 17207,
+"source": "The_Hurricane_(1999_film)"
+},
+{
+"answer": "French Kiss",
+"value": 7412,
+"source": "French_Kiss_(1995_film)"
+},
+{
+"answer": "Andre",
+"value": 4058,
+"source": "Andre_(film)"
+},
+{
+"answer": "Halloween H20: 20 Years Later",
+"value": 14655,
+"source": "Halloween_H20:_20_Years_Later"
+},
+{
+"answer": "House on Haunted Hill",
+"value": 17411,
+"source": "House_on_Haunted_Hill_(1999_film)"
+},
+{
+"answer": "Beavis and Butt-Head Do America",
+"value": 9791,
+"source": "Beavis_and_Butt-Head_Do_America"
+},
+{
+"answer": "Mighty Joe Young",
+"value": 15181,
+"source": "Mighty_Joe_Young_(1998_film)"
+},
+{
+"answer": "Star Trek: Insurrection",
+"value": 13507,
+"source": "Star_Trek:_Insurrection"
+},
+{
+"answer": "The Mirror Has Two Faces",
+"value": 9169,
+"source": "The_Mirror_Has_Two_Faces"
+},
+{
+"answer": "Six Days, Seven Nights",
+"value": 13710,
+"source": "Six_Days,_Seven_Nights"
+},
+{
+"answer": "Soul Food",
+"value": 10463,
+"source": "Soul_Food_(film)"
+},
+{
+"answer": "He Got Game",
+"value": 14283,
+"source": "He_Got_Game"
+},
+{
+"answer": "Lassie",
+"value": 3442,
+"source": "Lassie_(1994_film)"
+},
+{
+"answer": "Tea with Mussolini",
+"value": 18793,
+"source": "Tea_with_Mussolini"
+},
+{
+"answer": "The Bone Collector",
+"value": 16207,
+"source": "The_Bone_Collector"
+},
+{
+"answer": "The Air Up There",
+"value": 2709,
+"source": "The_Air_Up_There"
+},
+{
+"answer": "A Low Down Dirty Shame",
+"value": 5230,
+"source": "A_Low_Down_Dirty_Shame"
+},
+{
+"answer": "The Peacemaker",
+"value": 10469,
+"source": "The_Peacemaker_(1997_film)"
+},
+{
+"answer": "Nick of Time",
+"value": 6264,
+"source": "Nick_of_Time_(film)"
+},
+{
+"answer": "Deep Rising",
+"value": 14368,
+"source": "Deep_Rising"
+},
+{
+"answer": "Jason's Lyric",
+"value": 4982,
+"source": "Jason's_Lyric"
+},
+{
+"answer": "Gods and Monsters",
+"value": 13794,
+"source": "Gods_and_Monsters_(film)"
+},
+{
+"answer": "Nothing to Lose",
+"value": 11114,
+"source": "Nothing_to_Lose_(1997_film)"
+},
+{
+"answer": "End of Days",
+"value": 16367,
+"source": "End_of_Days_(film)"
+},
+{
+"answer": "Drop Zone",
+"value": 4478,
+"source": "Drop_Zone_(film)"
+},
+{
+"answer": "Tin Cup",
+"value": 8131,
+"source": "Tin_Cup"
+},
+{
+"answer": "Cabin Boy",
+"value": 4700,
+"source": "Cabin_Boy"
+},
+{
+"answer": "Money Talks",
+"value": 10899,
+"source": "Money_Talks_(1997_film)"
+},
+{
+"answer": "City Slickers II",
+"value": 3324,
+"source": "City_Slickers_II:_The_Legend_of_Curly's_Gold"
+},
+{
+"answer": "Life",
+"value": 16420,
+"source": "Life_(1999_film)"
+},
+{
+"answer": "The Rugrats Movie",
+"value": 12355,
+"source": "The_Rugrats_Movie"
+},
+{
+"answer": "Chain Reaction",
+"value": 7449,
+"source": "Chain_Reaction_(1996_film)"
+},
+{
+"answer": "The General's Daughter",
+"value": 15579,
+"source": "The_General's_Daughter_(film)"
+},
+{
+"answer": "Primary Colors",
+"value": 13349,
+"source": "Primary_Colors_(film)"
+},
+{
+"answer": "Kiss of Death",
+"value": 5541,
+"source": "Kiss_of_Death_(1995_film)"
+},
+{
+"answer": "Fantasia 2000",
+"value": 16746,
+"source": "Fantasia_2000"
+},
+{
+"answer": "Black Sheep",
+"value": 8144,
+"source": "Black_Sheep_(1996_film)"
+},
+{
+"answer": "Urban Legend",
+"value": 13070,
+"source": "Urban_Legend_(film)"
+},
+{
+"answer": "Man of the House",
+"value": 5893,
+"source": "Man_of_the_House_(1995_film)"
+},
+{
+"answer": "The Chase",
+"value": 3939,
+"source": "The_Chase_(1994_film)"
+},
+{
+"answer": "Smoke",
+"value": 6343,
+"source": "Smoke_(film)"
+},
+{
+"answer": "Sugar Hill",
+"value": 4027,
+"source": "Sugar_Hill_(1994_film)"
+},
+{
+"answer": "Terminal Velocity",
+"value": 3269,
+"source": "Terminal_Velocity_(film)"
+},
+{
+"answer": "I.Q.",
+"value": 3435,
+"source": "I.Q._(film)"
+},
+{
+"answer": "Quest for Camelot",
+"value": 13819,
+"source": "Quest_for_Camelot"
+},
+{
+"answer": "Babe: Pig in the City",
+"value": 13574,
+"source": "Babe:_Pig_in_the_City"
+},
+{
+"answer": "Deuce Bigalow: Male Gigolo",
+"value": 15533,
+"source": "Deuce_Bigalow:_Male_Gigolo"
+},
+{
+"answer": "Dirty Work",
+"value": 13146,
+"source": "Dirty_Work_(1998_film)"
+},
+{
+"answer": "Jungle 2 Jungle",
+"value": 10271,
+"source": "Jungle_2_Jungle"
+},
+{
+"answer": "The Relic",
+"value": 9321,
+"source": "The_Relic"
+},
+{
+"answer": "Speechless",
+"value": 2985,
+"source": "Speechless_(1994_film)"
+},
+{
+"answer": "Multiplicity",
+"value": 7891,
+"source": "Multiplicity_(film)"
+},
+{
+"answer": "Arlington Road",
+"value": 14616,
+"source": "Arlington_Road"
+},
+{
+"answer": "The Crow: City of Angels",
+"value": 7959,
+"source": "The_Crow:_City_of_Angels"
+},
+{
+"answer": "Cats Don't Dance",
+"value": 9883,
+"source": "Cats_Don't_Dance"
+},
+{
+"answer": "The Borrowers",
+"value": 9803,
+"source": "The_Borrowers_(1997_film)"
+},
+{
+"answer": "Flirting with Disaster",
+"value": 7344,
+"source": "Flirting_with_Disaster_(film)"
+},
+{
+"answer": "U Turn",
+"value": 10355,
+"source": "U_Turn_(1997_film)"
+},
+{
+"answer": "One Fine Day",
+"value": 7054,
+"source": "One_Fine_Day_(1996_film)"
+},
+{
+"answer": "The Quest",
+"value": 6441,
+"source": "The_Quest_(1996_film)"
+},
+{
+"answer": "Belly",
+"value": 12453,
+"source": "Belly_(film)"
+},
+{
+"answer": "Entrapment",
+"value": 14043,
+"source": "Entrapment_(film)"
+},
+{
+"answer": "Spy Hard",
+"value": 7324,
+"source": "Spy_Hard"
+},
+{
+"answer": "Fair Game",
+"value": 3876,
+"source": "Fair_Game_(1995_film)"
+},
+{
+"answer": "The Saint",
+"value": 9858,
+"source": "The_Saint_(1997_film)"
+},
+{
+"answer": "Barb Wire",
+"value": 6269,
+"source": "Barb_Wire_(1996_film)"
+},
+{
+"answer": "Up Close & Personal",
+"value": 6653,
+"source": "Up_Close_&_Personal_(film)"
+},
+{
+"answer": "Flipper",
+"value": 7092,
+"source": "Flipper_(1996_film)"
+},
+{
+"answer": "Analyze This",
+"value": 13772,
+"source": "Analyze_This"
+},
+{
+"answer": "The Big Hit",
+"value": 10221,
+"source": "The_Big_Hit"
+},
+{
+"answer": "A Thin Line Between Love and Hate",
+"value": 5663,
+"source": "A_Thin_Line_Between_Love_and_Hate"
+},
+{
+"answer": "Mercury Rising",
+"value": 9933,
+"source": "Mercury_Rising"
+},
+{
+"answer": "Panther",
+"value": 3895,
+"source": "Panther_(film)"
+},
+{
+"answer": "Forget Paris",
+"value": 3491,
+"source": "Forget_Paris"
+},
+{
+"answer": "Othello",
+"value": 4080,
+"source": "Othello_(1995_film)"
+},
+{
+"answer": "Maximum Risk",
+"value": 5041,
+"source": "Maximum_Risk"
+},
+{
+"answer": "The Glimmer Man",
+"value": 4854,
+"source": "The_Glimmer_Man"
+},
+{
+"answer": "The Celebration",
+"value": 11601,
+"source": "The_Celebration"
+},
+{
+"answer": "Houseguest",
+"value": 2905,
+"source": "Houseguest"
+},
+{
+"answer": "Bulworth",
+"value": 10291,
+"source": "Bulworth"
+},
+{
+"answer": "Rosewood",
+"value": 7833,
+"source": "Rosewood_(film)"
+},
+{
+"answer": "Dunston Checks In",
+"value": 6172,
+"source": "Dunston_Checks_In"
+},
+{
+"answer": "For Love of the Game",
+"value": 11876,
+"source": "For_Love_of_the_Game_(film)"
+},
+{
+"answer": "The Stupids",
+"value": 6108,
+"source": "The_Stupids_(film)"
+},
+{
+"answer": "Deconstructing Harry",
+"value": 8273,
+"source": "Deconstructing_Harry"
+},
+{
+"answer": "The Best Man",
+"value": 12397,
+"source": "The_Best_Man_(1999_film)"
+},
+{
+"answer": "Sgt. Bilko",
+"value": 5875,
+"source": "Sgt._Bilko"
+},
+{
+"answer": "The Truth About Cats & Dogs",
+"value": 4953,
+"source": "The_Truth_About_Cats_&_Dogs"
+},
+{
+"answer": "Half Baked",
+"value": 10030,
+"source": "Half_Baked"
+},
+{
+"answer": "The Messenger: The Story of Joan of Arc",
+"value": 13406,
+"source": "The_Messenger:_The_Story_of_Joan_of_Arc"
+},
+{
+"answer": "The Sweet Hereafter",
+"value": 6976,
+"source": "The_Sweet_Hereafter_(film)"
+},
+{
+"answer": "Velvet Goldmine",
+"value": 10751,
+"source": "Velvet_Goldmine"
+},
+{
+"answer": "Eddie",
+"value": 4290,
+"source": "Eddie_(film)"
+},
+{
+"answer": "Disturbing Behavior",
+"value": 9630,
+"source": "Disturbing_Behavior"
+},
+{
+"answer": "How Stella Got Her Groove Back",
+"value": 8810,
+"source": "How_Stella_Got_Her_Groove_Back"
+},
+{
+"answer": "Steel",
+"value": 6431,
+"source": "Steel_(1997_film)"
+},
+{
+"answer": "The Replacement Killers",
+"value": 8352,
+"source": "The_Replacement_Killers"
+},
+{
+"answer": "Love Jones",
+"value": 6012,
+"source": "Love_Jones_(film)"
+},
+{
+"answer": "BASEketball",
+"value": 9563,
+"source": "BASEketball"
+},
+{
+"answer": "Summer of Sam",
+"value": 12552,
+"source": "Summer_of_Sam"
+},
+{
+"answer": "The Great White Hype",
+"value": 3672,
+"source": "The_Great_White_Hype"
+},
+{
+"answer": "Message in a Bottle",
+"value": 12765,
+"source": "Message_in_a_Bottle_(film)"
+},
+{
+"answer": "A Civil Action",
+"value": 8901,
+"source": "A_Civil_Action_(film)"
+},
+{
+"answer": "Jack Frost",
+"value": 9764,
+"source": "Jack_Frost_(1998_film)"
+},
+{
+"answer": "Blue Streak",
+"value": 11306,
+"source": "Blue_Streak_(film)"
+},
+{
+"answer": "Paulie",
+"value": 9499,
+"source": "Paulie_(film)"
+},
+{
+"answer": "Turbo: A Power Rangers Movie",
+"value": 6799,
+"source": "Turbo:_A_Power_Rangers_Movie"
+},
+{
+"answer": "Celtic Pride",
+"value": 3226,
+"source": "Celtic_Pride"
+},
+{
+"answer": "Hard Rain",
+"value": 7783,
+"source": "Hard_Rain_(film)"
+},
+{
+"answer": "The Players Club",
+"value": 9081,
+"source": "The_Players_Club"
+},
+{
+"answer": "Wild America",
+"value": 6613,
+"source": "Wild_America_(film)"
+},
+{
+"answer": "Mrs. Brown",
+"value": 7085,
+"source": "Mrs_Brown"
+},
+{
+"answer": "Why Do Fools Fall in Love",
+"value": 8864,
+"source": "Why_Do_Fools_Fall_in_Love_(film)"
+},
+{
+"answer": "RocketMan",
+"value": 6430,
+"source": "RocketMan_(1997_film)"
+},
+{
+"answer": "Sunset Park",
+"value": 2260,
+"source": "Sunset_Park_(film)"
+},
+{
+"answer": "B.A.P.S.",
+"value": 6072,
+"source": "B.A.P.S."
+},
+{
+"answer": "Wide Awake",
+"value": 8613,
+"source": "Wide_Awake_(1998_film)"
+},
+{
+"answer": "Bowfinger",
+"value": 10178,
+"source": "Bowfinger"
+},
+{
+"answer": "Ed",
+"value": 2922,
+"source": "Ed_(film)"
+},
+{
+"answer": "All About My Mother",
+"value": 10850,
+"source": "All_About_My_Mother"
+},
+{
+"answer": "Species II",
+"value": 7774,
+"source": "Species_II"
+},
+{
+"answer": "Idle Hands",
+"value": 10478,
+"source": "Idle_Hands"
+},
+{
+"answer": "Detroit Rock City",
+"value": 10196,
+"source": "Detroit_Rock_City_(film)"
+},
+{
+"answer": "'Til There Was You",
+"value": 5618,
+"source": "Till_There_Was_You"
+},
+{
+"answer": "Stigmata",
+"value": 9411,
+"source": "Stigmata_(film)"
+},
+{
+"answer": "Mr. Wrong",
+"value": 2240,
+"source": "Mr._Wrong"
+},
+{
+"answer": "Leave It to Beaver",
+"value": 5251,
+"source": "Leave_It_to_Beaver_(film)"
+},
+{
+"answer": "Double Team",
+"value": 5717,
+"source": "Double_Team_(film)"
+},
+{
+"answer": "Picture Perfect",
+"value": 4497,
+"source": "Picture_Perfect_(1997_film)"
+},
+{
+"answer": "Stir of Echoes",
+"value": 9175,
+"source": "Stir_of_Echoes"
+},
+{
+"answer": "Madeline",
+"value": 7559,
+"source": "Madeline_(1998_film)"
+},
+{
+"answer": "Mansfield Park",
+"value": 10389,
+"source": "Mansfield_Park_(1999_film)"
+},
+{
+"answer": "Booty Call",
+"value": 4103,
+"source": "Booty_Call_(film)"
+},
+{
+"answer": "Dick",
+"value": 9295,
+"source": "Dick_(film)"
+},
+{
+"answer": "Mr. Magoo",
+"value": 4675,
+"source": "Mr._Magoo_(film)"
+},
+{
+"answer": "The Rage: Carrie 2",
+"value": 9457,
+"source": "The_Rage:_Carrie_2"
+},
+{
+"answer": "Fire Down Below",
+"value": 4557,
+"source": "Fire_Down_Below_(1997_film)"
+},
+{
+"answer": "The Wings of the Dove",
+"value": 4845,
+"source": "The_Wings_of_the_Dove_(1997_film)"
+},
+{
+"answer": "Fairy Tale: A True Story",
+"value": 4097,
+"source": "FairyTale:_A_True_Story"
+},
+{
+"answer": "Angela's Ashes",
+"value": 9536,
+"source": "Angela's_Ashes_(film)"
+},
+{
+"answer": "Murder at 1600",
+"value": 4204,
+"source": "Murder_at_1600"
+},
+{
+"answer": "That Darn Cat",
+"value": 3707,
+"source": "That_Darn_Cat_(1997_film)"
+},
+{
+"answer": "Addicted to Love",
+"value": 4055,
+"source": "Addicted_to_Love_(film)"
+},
+{
+"answer": "The Astronaut's Wife",
+"value": 9631,
+"source": "The_Astronaut's_Wife"
+},
+{
+"answer": "Out to Sea",
+"value": 3598,
+"source": "Out_to_Sea"
+},
+{
+"answer": "Red Corner",
+"value": 3944,
+"source": "Red_Corner"
+},
+{
+"answer": "How to Be a Player",
+"value": 2673,
+"source": "Def_Jam's_How_to_Be_a_Player"
+},
+{
+"answer": "Most Wanted",
+"value": 3534,
+"source": "Most_Wanted_(1997_film)"
+},
+{
+"answer": "McHale's Navy",
+"value": 2881,
+"source": "McHale's_Navy_(1997_film)"
+},
+{
+"answer": "Metro",
+"value": 3166,
+"source": "Metro_(1997_film)"
+},
+{
+"answer": "Topsy-Turvy",
+"value": 7914,
+"source": "Topsy-Turvy"
+},
+{
+"answer": "Major League: Back to the Minors",
+"value": 5234,
+"source": "Major_League:_Back_to_the_Minors"
+},
+{
+"answer": "Anna and the King",
+"value": 7868,
+"source": "Anna_and_the_King"
+},
+{
+"answer": "The Odd Couple II",
+"value": 4777,
+"source": "The_Odd_Couple_II"
+},
+{
+"answer": "Forces of Nature",
+"value": 7574,
+"source": "Forces_of_Nature_(1999_film)"
+},
+{
+"answer": "Muppets from Space",
+"value": 7058,
+"source": "Muppets_from_Space"
+},
+{
+"answer": "Virus",
+"value": 7668,
+"source": "Virus_(1999_film)"
+},
+{
+"answer": "Wrongfully Accused",
+"value": 4284,
+"source": "Wrongfully_Accused"
+},
+{
+"answer": "EDtv",
+"value": 6290,
+"source": "EDtv"
+},
+{
+"answer": "In Too Deep",
+"value": 6430,
+"source": "In_Too_Deep_(1999_film)"
+},
+{
+"answer": "The Adventures of Elmo in Grouchland",
+"value": 6757,
+"source": "The_Adventures_of_Elmo_in_Grouchland"
+},
+{
+"answer": "The Wood",
+"value": 6188,
+"source": "The_Wood"
+},
+{
+"answer": "The Limey",
+"value": 6556,
+"source": "The_Limey"
+},
+{
+"answer": "The Opposite of Sex",
+"value": 4000,
+"source": "The_Opposite_of_Sex"
+},
+{
+"answer": "Central Station",
+"value": 3599,
+"source": "Central_Station_(film)"
+},
+{
+"answer": "Music of the Heart",
+"value": 6459,
+"source": "Music_of_the_Heart"
+},
+{
+"answer": "Mafia!",
+"value": 1883,
+"source": "Mafia_(1993_film)"
+},
+{
+"answer": "I'll Be Home for Christmas",
+"value": 2914,
+"source": "I'll_Be_Home_for_Christmas_(1998_film)"
+},
+{
+"answer": "Superstar",
+"value": 5303,
+"source": "Superstar_(1999_film)"
+},
+{
+"answer": "Woo",
+"value": 2212,
+"source": "Woo_(film)"
+},
+{
+"answer": "I Got the Hook-Up",
+"value": 2096,
+"source": "I_Got_the_Hook-Up"
+},
+{
+"answer": "My Favorite Martian",
+"value": 5474,
+"source": "My_Favorite_Martian_(film)"
+},
+{
+"answer": "Baby Geniuses",
+"value": 5405,
+"source": "Baby_Geniuses"
+},
+{
+"answer": "Down in the Delta",
+"value": 1755,
+"source": "Down_in_the_Delta"
+},
+{
+"answer": "Universal Soldier: The Return",
+"value": 6271,
+"source": "Universal_Soldier:_The_Return"
+},
+{
+"answer": "The King and I",
+"value": 5265,
+"source": "The_King_and_I_(1999_film)"
+},
+{
+"answer": "Dudley Do-Right",
+"value": 5165,
+"source": "Dudley_Do-Right_(film)"
+},
+{
+"answer": "Random Hearts",
+"value": 6111,
+"source": "Random_Hearts"
+},
+{
+"answer": "Mickey Blue Eyes",
+"value": 5530,
+"source": "Mickey_Blue_Eyes"
+},
+{
+"answer": "Teaching Mrs. Tingle",
+"value": 4237,
+"source": "Teaching_Mrs._Tingle"
+},
+{
+"answer": "Cradle Will Rock",
+"value": 4780,
+"source": "Cradle_Will_Rock"
+},
+{
+"answer": "Wing Commander",
+"value": 5332,
+"source": "Wing_Commander_(film)"
+},
+{
+"answer": "Doug's 1st Movie",
+"value": 4403,
+"source": "Doug's_1st_Movie"
+},
+{
+"answer": "Instinct",
+"value": 5003,
+"source": "Instinct_(1999_film)"
+},
+{
+"answer": "The Other Sister",
+"value": 4833,
+"source": "The_Other_Sister"
+},
+{
+"answer": "An Ideal Husband",
+"value": 3486,
+"source": "An_Ideal_Husband_(1999_film)"
+},
+{
+"answer": "The Bachelor",
+"value": 3405,
+"source": "The_Bachelor_(1999_film)"
+},
+{
+"answer": "Three to Tango",
+"value": 3261,
+"source": "Three_to_Tango"
+},
+{
+"answer": "The Out-of-Towners",
+"value": 2595,
+"source": "The_Out-of-Towners_(1999_film)"
+},
+{
+"answer": "The Mod Squad",
+"value": 2729,
+"source": "The_Mod_Squad_(film)"
+},
+{
+"answer": "Chill Factor",
+"value": 1693,
+"source": "Chill_Factor_(film)"
+}
+]
+}

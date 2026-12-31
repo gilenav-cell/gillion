@@ -1,0 +1,1666 @@
+{
+"question": "Name a person from the Bible",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Jesus",
+"value": 253528,
+"source": "Jesus"
+},
+{
+"answer": "David",
+"value": 93021,
+"source": "David"
+},
+{
+"answer": "Mary (mother of Jesus)",
+"value": 86988,
+"source": "Mary,_mother_of_Jesus"
+},
+{
+"answer": "Paul",
+"value": 108617,
+"source": "Paul_the_Apostle"
+},
+{
+"answer": "Moses",
+"value": 74012,
+"source": "Moses"
+},
+{
+"answer": "Abraham",
+"value": 77644,
+"source": "Abraham"
+},
+{
+"answer": "Solomon",
+"value": 81245,
+"source": "Solomon"
+},
+{
+"answer": "Judas",
+"value": 68037,
+"source": "Judas_Iscariot"
+},
+{
+"answer": "John the Baptist",
+"value": 67594,
+"source": "John_the_Baptist"
+},
+{
+"answer": "Mary Magdalene",
+"value": 91892,
+"source": "Mary_Magdalene"
+},
+{
+"answer": "Abel",
+"value": 84340,
+"source": "Cain_and_Abel"
+},
+{
+"answer": "Cain",
+"value": 84340,
+"source": "Cain_and_Abel"
+},
+{
+"answer": "Noah",
+"value": 32511,
+"source": "Noah"
+},
+{
+"answer": "Adam",
+"value": 29534,
+"source": "Adam"
+},
+{
+"answer": "Samson",
+"value": 37651,
+"source": "Samson"
+},
+{
+"answer": "Pontius Pilate",
+"value": 67481,
+"source": "Pontius_Pilate"
+},
+{
+"answer": "Jacob",
+"value": 40964,
+"source": "Jacob"
+},
+{
+"answer": "Goliath",
+"value": 30656,
+"source": "Goliath"
+},
+{
+"answer": "Herod",
+"value": 56944,
+"source": "Herod_the_Great"
+},
+{
+"answer": "Elijah",
+"value": 36238,
+"source": "Elijah"
+},
+{
+"answer": "Matthew",
+"value": 26896,
+"source": "Matthew_the_Apostle"
+},
+{
+"answer": "Isaac",
+"value": 24587,
+"source": "Isaac"
+},
+{
+"answer": "Gabriel",
+"value": 52186,
+"source": "Gabriel"
+},
+{
+"answer": "Methuselah",
+"value": 41880,
+"source": "Methuselah"
+},
+{
+"answer": "Eve",
+"value": 15514,
+"source": "Eve"
+},
+{
+"answer": "Joshua",
+"value": 25430,
+"source": "Joshua"
+},
+{
+"answer": "Nebuchadnezzar",
+"value": 59927,
+"source": "Nebuchadnezzar_II"
+},
+{
+"answer": "Esther",
+"value": 25628,
+"source": "Esther"
+},
+{
+"answer": "Daniel",
+"value": 19159,
+"source": "Daniel_(biblical_figure)"
+},
+{
+"answer": "Jonah",
+"value": 18691,
+"source": "Jonah"
+},
+{
+"answer": "Jezebel",
+"value": 34533,
+"source": "Jezebel"
+},
+{
+"answer": "Saul",
+"value": 28610,
+"source": "Saul"
+},
+{
+"answer": "Job",
+"value": 18124,
+"source": "Job_(biblical_figure)"
+},
+{
+"answer": "Mark",
+"value": 18229,
+"source": "Mark_the_Evangelist"
+},
+{
+"answer": "Isaiah",
+"value": 21251,
+"source": "Isaiah"
+},
+{
+"answer": "Pharaoh",
+"value": 31820,
+"source": "Pharaoh"
+},
+{
+"answer": "Sarah",
+"value": 20215,
+"source": "Sarah"
+},
+{
+"answer": "Esau",
+"value": 21285,
+"source": "Esau"
+},
+{
+"answer": "Bathsheba",
+"value": 24991,
+"source": "Bathsheba"
+},
+{
+"answer": "Ezekiel",
+"value": 22737,
+"source": "Ezekiel"
+},
+{
+"answer": "Ishmael",
+"value": 34309,
+"source": "Ishmael"
+},
+{
+"answer": "Jeremiah",
+"value": 19297,
+"source": "Jeremiah"
+},
+{
+"answer": "Aaron",
+"value": 15736,
+"source": "Aaron"
+},
+{
+"answer": "Samuel",
+"value": 17286,
+"source": "Samuel"
+},
+{
+"answer": "Nicodemus",
+"value": 29227,
+"source": "Nicodemus"
+},
+{
+"answer": "Bartholomew",
+"value": 31272,
+"source": "Bartholomew_the_Apostle"
+},
+{
+"answer": "Enoch",
+"value": 41310,
+"source": "Enoch"
+},
+{
+"answer": "Delilah",
+"value": 12348,
+"source": "Delilah"
+},
+{
+"answer": "Rachel",
+"value": 12359,
+"source": "Rachel"
+},
+{
+"answer": "Lot",
+"value": 13634,
+"source": "Lot_(biblical_person)"
+},
+{
+"answer": "Gideon",
+"value": 14162,
+"source": "Gideon"
+},
+{
+"answer": "Seth",
+"value": 24239,
+"source": "Seth"
+},
+{
+"answer": "Simon the Zealot",
+"value": 19056,
+"source": "Simon_the_Zealot"
+},
+{
+"answer": "Absalom",
+"value": 15361,
+"source": "Absalom"
+},
+{
+"answer": "Hagar",
+"value": 14441,
+"source": "Hagar"
+},
+{
+"answer": "Joseph",
+"value": 7402,
+"source": "Joseph"
+},
+{
+"answer": "Ruth",
+"value": 8783,
+"source": "Ruth_(biblical_figure)"
+},
+{
+"answer": "Melchizedek",
+"value": 36851,
+"source": "Melchizedek"
+},
+{
+"answer": "Joseph of Arimathea",
+"value": 20509,
+"source": "Joseph_of_Arimathea"
+},
+{
+"answer": "Judah",
+"value": 13628,
+"source": "Judah_(son_of_Jacob)"
+},
+{
+"answer": "Barabbas",
+"value": 14030,
+"source": "Barabbas"
+},
+{
+"answer": "Caiaphas",
+"value": 16904,
+"source": "Caiaphas"
+},
+{
+"answer": "Deborah",
+"value": 11486,
+"source": "Deborah"
+},
+{
+"answer": "Miriam",
+"value": 9741,
+"source": "Miriam"
+},
+{
+"answer": "Leah",
+"value": 8589,
+"source": "Leah"
+},
+{
+"answer": "Elisha",
+"value": 8864,
+"source": "Elisha"
+},
+{
+"answer": "Salome",
+"value": 22952,
+"source": "Salome"
+},
+{
+"answer": "Hezekiah",
+"value": 15099,
+"source": "Hezekiah"
+},
+{
+"answer": "Ham",
+"value": 13762,
+"source": "Ham"
+},
+{
+"answer": "Barnabas",
+"value": 11700,
+"source": "Barnabas"
+},
+{
+"answer": "Josiah",
+"value": 14761,
+"source": "Josiah"
+},
+{
+"answer": "Shem",
+"value": 13471,
+"source": "Shem"
+},
+{
+"answer": "Lydia",
+"value": 18867,
+"source": "Lydia"
+},
+{
+"answer": "Japheth",
+"value": 12470,
+"source": "Japheth"
+},
+{
+"answer": "Benjamin",
+"value": 8413,
+"source": "Benjamin"
+},
+{
+"answer": "Herod Antipas",
+"value": 22112,
+"source": "Herod_Antipas"
+},
+{
+"answer": "Levi",
+"value": 8202,
+"source": "Levi"
+},
+{
+"answer": "Lot's wife",
+"value": 15568,
+"source": "Lot's_wife"
+},
+{
+"answer": "Darius",
+"value": 47197,
+"source": "Darius_the_Great"
+},
+{
+"answer": "Shadrach, Meshach and Abednego",
+"value": 13855,
+"source": "Shadrach,_Meshach,_and_Abednego"
+},
+{
+"answer": "John",
+"value": 5205,
+"source": "John"
+},
+{
+"answer": "Ezra",
+"value": 12137,
+"source": "Ezra"
+},
+{
+"answer": "Ahab",
+"value": 10683,
+"source": "Ahab"
+},
+{
+"answer": "Stephen",
+"value": 8172,
+"source": "Stephen"
+},
+{
+"answer": "Rahab",
+"value": 9089,
+"source": "Rahab"
+},
+{
+"answer": "Zipporah",
+"value": 16829,
+"source": "Zipporah"
+},
+{
+"answer": "Caleb",
+"value": 8724,
+"source": "Caleb"
+},
+{
+"answer": "Balaam",
+"value": 10609,
+"source": "Balaam"
+},
+{
+"answer": "Zacchaeus",
+"value": 6828,
+"source": "Zacchaeus"
+},
+{
+"answer": "Herod Agrippa",
+"value": 14276,
+"source": "Herod_Agrippa"
+},
+{
+"answer": "Mordecai",
+"value": 8998,
+"source": "Mordecai"
+},
+{
+"answer": "James the Less",
+"value": 7458,
+"source": "James_the_Less"
+},
+{
+"answer": "Martha",
+"value": 6388,
+"source": "Martha"
+},
+{
+"answer": "Jesse",
+"value": 8189,
+"source": "Jesse_(biblical_figure)"
+},
+{
+"answer": "Dinah",
+"value": 8667,
+"source": "Dinah"
+},
+{
+"answer": "Elizabeth",
+"value": 6733,
+"source": "Elizabeth,_mother_of_John_the_Baptist"
+},
+{
+"answer": "Andrew",
+"value": 5609,
+"source": "Andrew"
+},
+{
+"answer": "Reuben",
+"value": 5053,
+"source": "Reuben_(son_of_Jacob)"
+},
+{
+"answer": "Hannah",
+"value": 4576,
+"source": "Hannah_(biblical_figure)"
+},
+{
+"answer": "Nehemiah",
+"value": 7525,
+"source": "Nehemiah"
+},
+{
+"answer": "Rehoboam",
+"value": 12821,
+"source": "Rehoboam"
+},
+{
+"answer": "Zechariah",
+"value": 6209,
+"source": "Zechariah_(Hebrew_prophet)"
+},
+{
+"answer": "Jethro",
+"value": 8942,
+"source": "Jethro_(biblical_figure)"
+},
+{
+"answer": "Uriah",
+"value": 8050,
+"source": "Uriah_the_Hittite"
+},
+{
+"answer": "Haman",
+"value": 7260,
+"source": "Haman"
+},
+{
+"answer": "Hosea",
+"value": 7250,
+"source": "Hosea"
+},
+{
+"answer": "Boaz",
+"value": 6309,
+"source": "Boaz"
+},
+{
+"answer": "Jason",
+"value": null,
+"source": null
+},
+{
+"answer": "Manasseh",
+"value": 8683,
+"source": "Manasseh_of_Judah"
+},
+{
+"answer": "Silas",
+"value": 4756,
+"source": "Silas"
+},
+{
+"answer": "Tamar",
+"value": 6761,
+"source": "Tamar_(Genesis)"
+},
+{
+"answer": "Jeroboam",
+"value": 9166,
+"source": "Jeroboam"
+},
+{
+"answer": "Eli",
+"value": 5405,
+"source": "Eli_(biblical_figure)"
+},
+{
+"answer": "Philip",
+"value": 3939,
+"source": "Philip"
+},
+{
+"answer": "The Pharisees",
+"value": 23282,
+"source": "Pharisees"
+},
+{
+"answer": "Malachi",
+"value": 5870,
+"source": "Malachi"
+},
+{
+"answer": "The Three Wise Men",
+"value": 21336,
+"source": "Biblical_Magi"
+},
+{
+"answer": "Michal",
+"value": 7932,
+"source": "Michal"
+},
+{
+"answer": "Potiphar's wife",
+"value": 6713,
+"source": "Potiphar's_wife"
+},
+{
+"answer": "Naomi",
+"value": 2980,
+"source": "Naomi_(biblical_figure)"
+},
+{
+"answer": "Lazarus",
+"value": 2377,
+"source": "Lazarus"
+},
+{
+"answer": "Jael",
+"value": 8158,
+"source": "Jael"
+},
+{
+"answer": "James",
+"value": 3547,
+"source": "James"
+},
+{
+"answer": "Zedekiah",
+"value": 8640,
+"source": "Zedekiah"
+},
+{
+"answer": "Habakkuk",
+"value": 9167,
+"source": "Habakkuk"
+},
+{
+"answer": "Jehoshaphat",
+"value": 8458,
+"source": "Jehoshaphat"
+},
+{
+"answer": "Belshazzar",
+"value": 8421,
+"source": "Belshazzar"
+},
+{
+"answer": "Simon of Cyrene",
+"value": 9665,
+"source": "Simon_of_Cyrene"
+},
+{
+"answer": "Ephraim",
+"value": 6642,
+"source": "Ephraim"
+},
+{
+"answer": "Jephthah",
+"value": 6336,
+"source": "Jephthah"
+},
+{
+"answer": "Queen of Sheba",
+"value": 44473,
+"source": "Queen_of_Sheba"
+},
+{
+"answer": "Abigail",
+"value": 5607,
+"source": "Abigail"
+},
+{
+"answer": "The Thief on the Cross",
+"value": 14756,
+"source": "Penitent_thief"
+},
+{
+"answer": "Peter",
+"value": 1469,
+"source": "Peter"
+},
+{
+"answer": "Gamaliel",
+"value": 8853,
+"source": "Gamaliel"
+},
+{
+"answer": "Simon Magus",
+"value": 10582,
+"source": "Simon_Magus"
+},
+{
+"answer": "Athaliah",
+"value": 6763,
+"source": "Athaliah"
+},
+{
+"answer": "Rebekah",
+"value": 1944,
+"source": "Rebecca"
+},
+{
+"answer": "Thomas",
+"value": 1823,
+"source": "Thomas"
+},
+{
+"answer": "Jehu",
+"value": 6471,
+"source": "Jehu"
+},
+{
+"answer": "Zerubbabel",
+"value": 7351,
+"source": "Zerubbabel"
+},
+{
+"answer": "Herodias",
+"value": 8331,
+"source": "Herodias"
+},
+{
+"answer": "Michael",
+"value": 10668,
+"source": "Michael"
+},
+{
+"answer": "Asher",
+"value": 4122,
+"source": "Asher"
+},
+{
+"answer": "Potiphar",
+"value": 3941,
+"source": "Potiphar"
+},
+{
+"answer": "Cornelius",
+"value": 3766,
+"source": "Cornelius_the_Centurion"
+},
+{
+"answer": "Mephibosheth",
+"value": 5289,
+"source": "Mephibosheth"
+},
+{
+"answer": "Nimrod",
+"value": 44125,
+"source": "Nimrod"
+},
+{
+"answer": "Laban",
+"value": 3702,
+"source": "Laban_(Bible)"
+},
+{
+"answer": "Vashti",
+"value": 5424,
+"source": "Vashti"
+},
+{
+"answer": "Joab",
+"value": 4043,
+"source": "Joab"
+},
+{
+"answer": "Jairus",
+"value": 3153,
+"source": "Raising_of_Jairus'_daughter"
+},
+{
+"answer": "Uzziah",
+"value": 5063,
+"source": "Uzziah"
+},
+{
+"answer": "Thaddeus",
+"value": 2030,
+"source": "Thaddeus"
+},
+{
+"answer": "Amos",
+"value": 2692,
+"source": "AMOS"
+},
+{
+"answer": "Zebulun",
+"value": 3317,
+"source": "Zebulun"
+},
+{
+"answer": "Mary of Bethany",
+"value": 5662,
+"source": "Mary_of_Bethany"
+},
+{
+"answer": "Titus",
+"value": 2758,
+"source": "Saint_Titus"
+},
+{
+"answer": "Joash",
+"value": 3967,
+"source": "Jehoash_of_Judah"
+},
+{
+"answer": "Asa",
+"value": 4042,
+"source": "Asa_of_Judah"
+},
+{
+"answer": "Luke",
+"value": 824,
+"source": "Luke"
+},
+{
+"answer": "Zephaniah",
+"value": 4334,
+"source": "Zephaniah"
+},
+{
+"answer": "Issachar",
+"value": 2916,
+"source": "Issachar"
+},
+{
+"answer": "Ahaz",
+"value": 3789,
+"source": "Ahaz"
+},
+{
+"answer": "Artaxerxes",
+"value": 15843,
+"source": "Artaxerxes_I"
+},
+{
+"answer": "Jochebed",
+"value": 8003,
+"source": "Jochebed"
+},
+{
+"answer": "Barzillai",
+"value": 10281,
+"source": "List_of_minor_Hebrew_Bible_figures,_A–K"
+},
+{
+"answer": "Abner",
+"value": 3052,
+"source": "Abner"
+},
+{
+"answer": "Nahum",
+"value": 3703,
+"source": "Nahum"
+},
+{
+"answer": "Junia",
+"value": 5073,
+"source": "Junia_(New_Testament_person)"
+},
+{
+"answer": "Naphtali",
+"value": 2426,
+"source": "Naphtali"
+},
+{
+"answer": "Annas",
+"value": 3914,
+"source": "Annas"
+},
+{
+"answer": "Jonathan",
+"value": 1142,
+"source": "Jonathan"
+},
+{
+"answer": "Sisera",
+"value": 2828,
+"source": "Sisera"
+},
+{
+"answer": "Matthias",
+"value": 1446,
+"source": "Matthias"
+},
+{
+"answer": "Sennacherib",
+"value": 12284,
+"source": "Sennacherib"
+},
+{
+"answer": "Dan",
+"value": 2240,
+"source": "Dan_(son_of_Jacob)"
+},
+{
+"answer": "Adonijah",
+"value": 2919,
+"source": "Adonijah"
+},
+{
+"answer": "Og",
+"value": 6211,
+"source": "Og"
+},
+{
+"answer": "Susanna",
+"value": 5342,
+"source": "Susanna_(Book_of_Daniel)"
+},
+{
+"answer": "Gomer",
+"value": 2952,
+"source": "Gomer"
+},
+{
+"answer": "Nathan",
+"value": 819,
+"source": "Nathan"
+},
+{
+"answer": "Achan",
+"value": 2185,
+"source": "Achan_(biblical_figure)"
+},
+{
+"answer": "Onesimus",
+"value": 3468,
+"source": "Onesimus"
+},
+{
+"answer": "Gad",
+"value": 1827,
+"source": "Gad_(son_of_Jacob)"
+},
+{
+"answer": "Timothy",
+"value": 873,
+"source": "Timothy"
+},
+{
+"answer": "The woman at the well",
+"value": 4472,
+"source": "Samaritan_woman_at_the_well"
+},
+{
+"answer": "Micah",
+"value": 1493,
+"source": "Micah"
+},
+{
+"answer": "Theophilus",
+"value": 3583,
+"source": "Theophilus_(biblical)"
+},
+{
+"answer": "Simeon",
+"value": 1087,
+"source": "Simeon"
+},
+{
+"answer": "Crispus",
+"value": 3618,
+"source": "Crispus"
+},
+{
+"answer": "Obadiah",
+"value": 2698,
+"source": "Obadiah"
+},
+{
+"answer": "Amram",
+"value": 4662,
+"source": "Amram"
+},
+{
+"answer": "Mary of Clopas",
+"value": 4320,
+"source": "Mary_of_Clopas"
+},
+{
+"answer": "Phoebe",
+"value": 3303,
+"source": "Phoebe_(biblical_figure)"
+},
+{
+"answer": "Cyrus",
+"value": 2453,
+"source": "Cyrus"
+},
+{
+"answer": "Philemon",
+"value": 1810,
+"source": "Philemon_(biblical_figure)"
+},
+{
+"answer": "Obed",
+"value": 1867,
+"source": "Obed_(biblical_figure)"
+},
+{
+"answer": "Terah",
+"value": 9603,
+"source": "Terah"
+},
+{
+"answer": "Priscilla",
+"value": 1415,
+"source": "Priscilla"
+},
+{
+"answer": "Apollos",
+"value": 2922,
+"source": "Apollos"
+},
+{
+"answer": "Keturah",
+"value": 9755,
+"source": "Keturah"
+},
+{
+"answer": "Onan",
+"value": 10451,
+"source": "Onan"
+},
+{
+"answer": "Naaman",
+"value": 2461,
+"source": "Naaman"
+},
+{
+"answer": "Demetrius",
+"value": 3227,
+"source": "Demetrius"
+},
+{
+"answer": "Balak",
+"value": 1710,
+"source": "Balak"
+},
+{
+"answer": "Naboth",
+"value": 1841,
+"source": "Naboth"
+},
+{
+"answer": "Barak",
+"value": 1568,
+"source": "Barak"
+},
+{
+"answer": "Lamech",
+"value": 7930,
+"source": "Lamech_(father_of_Noah)"
+},
+{
+"answer": "Tubal-Cain",
+"value": 7526,
+"source": "Tubal-cain"
+},
+{
+"answer": "Phinehas",
+"value": 3596,
+"source": "Phinehas"
+},
+{
+"answer": "Jehoiachin",
+"value": 5892,
+"source": "Jeconiah"
+},
+{
+"answer": "Zebedee",
+"value": 3440,
+"source": "Zebedee"
+},
+{
+"answer": "Hamor",
+"value": 8667,
+"source": "Dinah"
+},
+{
+"answer": "Zadok",
+"value": 4290,
+"source": "Zadok"
+},
+{
+"answer": "Korah",
+"value": 3468,
+"source": "Korah"
+},
+{
+"answer": "Malchus",
+"value": 3033,
+"source": "Malchus"
+},
+{
+"answer": "Sapphira",
+"value": 2074,
+"source": "Ananias_and_Sapphira"
+},
+{
+"answer": "Ananias",
+"value": 2074,
+"source": "Ananias_and_Sapphira"
+},
+{
+"answer": "Tiglath-Pileser",
+"value": 5444,
+"source": "Tiglath-Pileser_III"
+},
+{
+"answer": "Bezalel",
+"value": 3131,
+"source": "Bezalel"
+},
+{
+"answer": "Hiram",
+"value": 4142,
+"source": "Hiram_I"
+},
+{
+"answer": "Haggai",
+"value": 1809,
+"source": "Haggai"
+},
+{
+"answer": "Jehoiakim",
+"value": 4814,
+"source": "Jehoiakim"
+},
+{
+"answer": "Nabal",
+"value": 1240,
+"source": "Nabal"
+},
+{
+"answer": "Joel",
+"value": 1658,
+"source": "Joel_(given_name)"
+},
+{
+"answer": "Anna",
+"value": 1794,
+"source": "Anna"
+},
+{
+"answer": "Shechem",
+"value": 7359,
+"source": "Shechem"
+},
+{
+"answer": "Sosthenes",
+"value": 2295,
+"source": "Sosthenes"
+},
+{
+"answer": "Omri",
+"value": 3971,
+"source": "Omri"
+},
+{
+"answer": "Joanna",
+"value": 2692,
+"source": "Joanna"
+},
+{
+"answer": "Necho",
+"value": 5173,
+"source": "Necho_II"
+},
+{
+"answer": "Tabitha",
+"value": 1856,
+"source": "Tabitha"
+},
+{
+"answer": "Ahithophel",
+"value": 3453,
+"source": "Ahitophel"
+},
+{
+"answer": "Orpah",
+"value": 3048,
+"source": "Orpah"
+},
+{
+"answer": "Bilhah",
+"value": 5995,
+"source": "Bilhah"
+},
+{
+"answer": "The rich young ruler",
+"value": 2304,
+"source": "Jesus_and_the_rich_young_man"
+},
+{
+"answer": "Gaius",
+"value": 2007,
+"source": "Gaius_(biblical_figure)"
+},
+{
+"answer": "Jared",
+"value": 5414,
+"source": "Jared_(biblical_figure)"
+},
+{
+"answer": "Eglon",
+"value": null,
+"source": null
+},
+{
+"answer": "Shamgar",
+"value": 2797,
+"source": "Shamgar"
+},
+{
+"answer": "Abishag",
+"value": 3474,
+"source": "Abishag"
+},
+{
+"answer": "Felix",
+"value": 1530,
+"source": "Felix"
+},
+{
+"answer": "Abimelech",
+"value": 2615,
+"source": "Abimelech"
+},
+{
+"answer": "Amnon",
+"value": 3010,
+"source": "Amnon"
+},
+{
+"answer": "Epaphroditus",
+"value": 1573,
+"source": "Epaphroditus"
+},
+{
+"answer": "Elymas",
+"value": 1733,
+"source": "Elymas"
+},
+{
+"answer": "Festus",
+"value": 1425,
+"source": "Porcius_Festus"
+},
+{
+"answer": "Eleazar",
+"value": 2302,
+"source": "Eleazar"
+},
+{
+"answer": "Gehazi",
+"value": 1234,
+"source": "Gehazi"
+},
+{
+"answer": "Cleopas",
+"value": 1967,
+"source": "Cleopas"
+},
+{
+"answer": "Asenath",
+"value": 5401,
+"source": "Asenath"
+},
+{
+"answer": "Ichabod",
+"value": 2493,
+"source": "Ichabod"
+},
+{
+"answer": "Ehud",
+"value": 2218,
+"source": "Ehud"
+},
+{
+"answer": "Tobiah",
+"value": null,
+"source": null
+},
+{
+"answer": "Hur",
+"value": 1905,
+"source": "Hur_(Bible)"
+},
+{
+"answer": "Othniel",
+"value": 1994,
+"source": "Othniel"
+},
+{
+"answer": "Xerxes",
+"value": 725,
+"source": "Xerxes"
+},
+{
+"answer": "Huldah",
+"value": 2984,
+"source": "Huldah"
+},
+{
+"answer": "Jehoram",
+"value": 2718,
+"source": "Jehoram_of_Judah"
+},
+{
+"answer": "Shiphrah",
+"value": 1789,
+"source": "Shiphrah_and_Puah"
+},
+{
+"answer": "Eutychus",
+"value": 1090,
+"source": "Eutychus"
+},
+{
+"answer": "Eliezer",
+"value": 3721,
+"source": "Eliezer"
+},
+{
+"answer": "Kenan",
+"value": 3418,
+"source": "Kenan"
+},
+{
+"answer": "Bartimaeus",
+"value": 753,
+"source": "Healing_the_blind_near_Jericho"
+},
+{
+"answer": "Demas",
+"value": 1054,
+"source": "Demas"
+},
+{
+"answer": "Linus",
+"value": 1242,
+"source": "Linus"
+},
+{
+"answer": "Eber",
+"value": 3380,
+"source": "Eber"
+},
+{
+"answer": "Mahalalel",
+"value": 3142,
+"source": "Mahalalel"
+},
+{
+"answer": "Aquila",
+"value": 794,
+"source": "Aquila"
+},
+{
+"answer": "Damaris",
+"value": 1057,
+"source": "Damaris_(biblical_figure)"
+},
+{
+"answer": "Shalmaneser",
+"value": 2501,
+"source": "Shalmaneser_V"
+},
+{
+"answer": "Zimri",
+"value": null,
+"source": null
+},
+{
+"answer": "Gershom",
+"value": 3473,
+"source": "Gershom"
+},
+{
+"answer": "Diotrephes",
+"value": 913,
+"source": "Diotrephes"
+},
+{
+"answer": "Elkanah",
+"value": 1570,
+"source": "Elkanah"
+},
+{
+"answer": "Eunice",
+"value": 937,
+"source": "Eunice_(biblical_figure)"
+},
+{
+"answer": "The Centurion",
+"value": null,
+"source": null
+},
+{
+"answer": "Jehoahaz",
+"value": 2043,
+"source": "Jehoahaz_of_Judah"
+},
+{
+"answer": "The shepherds",
+"value": null,
+"source": null
+},
+{
+"answer": "Lemuel",
+"value": 2471,
+"source": "Lemuel_(biblical_king)"
+},
+{
+"answer": "Rhoda",
+"value": 532,
+"source": "Rhoda_(biblical_figure)"
+},
+{
+"answer": "Haran",
+"value": 2672,
+"source": "Haran"
+},
+{
+"answer": "Uzzah",
+"value": 1576,
+"source": "Uzzah"
+},
+{
+"answer": "Lois",
+"value": 535,
+"source": "Lois_(biblical_figure)"
+},
+{
+"answer": "Elihu",
+"value": 2175,
+"source": "Elihu_(biblical_figure)"
+},
+{
+"answer": "Benaiah",
+"value": 1468,
+"source": "Benaiah"
+},
+{
+"answer": "Manoah",
+"value": 1113,
+"source": "Manoah"
+},
+{
+"answer": "Baruch",
+"value": 1737,
+"source": "Baruch_ben_Neriah"
+},
+{
+"answer": "Hophni",
+"value": 1170,
+"source": "Hophni_and_Phinehas"
+},
+{
+"answer": "Baasha",
+"value": 1555,
+"source": "Baasha_of_Israel"
+},
+{
+"answer": "Elimelech",
+"value": 1092,
+"source": "Elimelech"
+},
+{
+"answer": "Ahaziah",
+"value": 1529,
+"source": "Ahaziah_of_Israel"
+},
+{
+"answer": "Kish",
+"value": 1109,
+"source": "Kish_(Bible)"
+},
+{
+"answer": "Nahor",
+"value": 2177,
+"source": "Nahor,_son_of_Terah"
+},
+{
+"answer": "Nadab",
+"value": null,
+"source": null
+},
+{
+"answer": "Adoni-bezek",
+"value": 2592,
+"source": "Adoni-Bezek"
+},
+{
+"answer": "Perez",
+"value": 2392,
+"source": "Perez_(son_of_Judah)"
+},
+{
+"answer": "Jotham",
+"value": 2558,
+"source": "Jotham"
+},
+{
+"answer": "Abishai",
+"value": 1228,
+"source": "Abishai_(biblical_figure)"
+},
+{
+"answer": "Ahimelech",
+"value": 1073,
+"source": "Ahimelech"
+},
+{
+"answer": "Jair",
+"value": 815,
+"source": "Jair_(biblical_figure)"
+},
+{
+"answer": "Peleg",
+"value": 1881,
+"source": "Peleg"
+},
+{
+"answer": "Abiathar",
+"value": 1023,
+"source": "Abiathar"
+},
+{
+"answer": "Obed-Edom",
+"value": 1121,
+"source": "Obed-Edom"
+},
+{
+"answer": "Ebed-melech",
+"value": 1312,
+"source": "Ebed-Melech"
+},
+{
+"answer": "Peninnah",
+"value": 688,
+"source": "Peninnah"
+},
+{
+"answer": "Zilpah",
+"value": 1731,
+"source": "Zilpah"
+},
+{
+"answer": "Gedaliah",
+"value": 1082,
+"source": "Gedaliah"
+},
+{
+"answer": "Asahel",
+"value": 753,
+"source": "Asahel"
+},
+{
+"answer": "Jabal",
+"value": 1417,
+"source": "Jabal_(Bible)"
+},
+{
+"answer": "Bildad",
+"value": 1203,
+"source": "Bildad"
+},
+{
+"answer": "Shimei",
+"value": 514,
+"source": "Shimei"
+},
+{
+"answer": "Hushai",
+"value": 430,
+"source": "Hushai"
+},
+{
+"answer": "Doeg",
+"value": 37,
+"source": "Doeg"
+},
+{
+"answer": "Jannes and Jambres",
+"value": 1789,
+"source": "Jannes_and_Jambres"
+},
+{
+"answer": "Hilkiah",
+"value": 889,
+"source": "Hilkiah"
+},
+{
+"answer": "Ahijah",
+"value": 214,
+"source": "Ahijah"
+},
+{
+"answer": "Eliphaz",
+"value": 873,
+"source": "Eliphaz"
+},
+{
+"answer": "Nun",
+"value": 1439,
+"source": "Nun_(biblical_figure)"
+},
+{
+"answer": "Zerah",
+"value": 1297,
+"source": "Zerah"
+},
+{
+"answer": "Zophar",
+"value": 798,
+"source": "Zophar"
+},
+{
+"answer": "Zelophehad",
+"value": 1329,
+"source": "Daughters_of_Zelophehad"
+},
+{
+"answer": "Rabshakeh",
+"value": 519,
+"source": "Rabshakeh"
+},
+{
+"answer": "Purah",
+"value": 1266,
+"source": "Purah"
+},
+{
+"answer": "Agur",
+"value": 720,
+"source": "Agur"
+},
+{
+"answer": "Sanballat",
+"value": 35,
+"source": "Sanballat"
+},
+{
+"answer": "Jubal",
+"value": 162,
+"source": "Jubal"
+},
+{
+"answer": "Naamah",
+"value": 133,
+"source": "Naamah"
+},
+{
+"answer": "Lappidoth",
+"value": null,
+"source": null
+},
+{
+"answer": "Ephron",
+"value": 137,
+"source": "Ephron"
+},
+{
+"answer": "Jabin",
+"value": 719,
+"source": "Jabin"
+}
+]
+}

@@ -1,0 +1,3986 @@
+{
+"question": "Name a rapper",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Eminem",
+"value": 270653,
+"source": "Eminem"
+},
+{
+"answer": "Kanye West",
+"value": 273955,
+"source": "Kanye_West"
+},
+{
+"answer": "Drake",
+"value": 225112,
+"source": "Drake_(musician)"
+},
+{
+"answer": "Tupac",
+"value": 295889,
+"source": "Tupac_Shakur"
+},
+{
+"answer": "Jay-Z",
+"value": 144375,
+"source": "Jay-Z"
+},
+{
+"answer": "Snoop Dogg",
+"value": 146428,
+"source": "Snoop_Dogg"
+},
+{
+"answer": "Travis Scott",
+"value": 202250,
+"source": "Travis_Scott"
+},
+{
+"answer": "Nicki Minaj",
+"value": 149456,
+"source": "Nicki_Minaj"
+},
+{
+"answer": "The Notorious B.I.G.",
+"value": 140693,
+"source": "The_Notorious_B.I.G."
+},
+{
+"answer": "Cardi B",
+"value": 143327,
+"source": "Cardi_B"
+},
+{
+"answer": "50 Cent",
+"value": 138649,
+"source": "50_Cent"
+},
+{
+"answer": "Kendrick Lamar",
+"value": 107972,
+"source": "Kendrick_Lamar"
+},
+{
+"answer": "A$AP Rocky",
+"value": 152550,
+"source": "ASAP_Rocky"
+},
+{
+"answer": "Will Smith",
+"value": 191665,
+"source": "Will_Smith"
+},
+{
+"answer": "Lil Wayne",
+"value": 98778,
+"source": "Lil_Wayne"
+},
+{
+"answer": "Ice Cube",
+"value": 108437,
+"source": "Ice_Cube"
+},
+{
+"answer": "Dr. Dre",
+"value": 98969,
+"source": "Dr._Dre"
+},
+{
+"answer": "Mac Miller",
+"value": 155273,
+"source": "Mac_Miller"
+},
+{
+"answer": "Queen Latifah",
+"value": 150828,
+"source": "Queen_Latifah"
+},
+{
+"answer": "Megan Thee Stallion",
+"value": 103411,
+"source": "Megan_Thee_Stallion"
+},
+{
+"answer": "Diddy",
+"value": 209715,
+"source": "Sean_Combs"
+},
+{
+"answer": "XXXTentacion",
+"value": 307345,
+"source": "XXXTentacion"
+},
+{
+"answer": "Post Malone",
+"value": 93957,
+"source": "Post_Malone"
+},
+{
+"answer": "Pitbull",
+"value": 113014,
+"source": "Pitbull_(rapper)"
+},
+{
+"answer": "Nas",
+"value": 76953,
+"source": "Nas"
+},
+{
+"answer": "DMX",
+"value": 85215,
+"source": "DMX"
+},
+{
+"answer": "LL Cool J",
+"value": 83279,
+"source": "LL_Cool_J"
+},
+{
+"answer": "Tyler, the Creator",
+"value": 86203,
+"source": "Tyler,_the_Creator"
+},
+{
+"answer": "Bad Bunny",
+"value": 111645,
+"source": "Bad_Bunny"
+},
+{
+"answer": "Ludacris",
+"value": 65186,
+"source": "Ludacris"
+},
+{
+"answer": "Doja Cat",
+"value": 98269,
+"source": "Doja_Cat"
+},
+{
+"answer": "Juice WRLD",
+"value": 94521,
+"source": "Juice_Wrld"
+},
+{
+"answer": "J. Cole",
+"value": 58558,
+"source": "J._Cole"
+},
+{
+"answer": "Nelly",
+"value": 65106,
+"source": "Nelly"
+},
+{
+"answer": "Kid Cudi",
+"value": 66381,
+"source": "Kid_Cudi"
+},
+{
+"answer": "Wiz Khalifa",
+"value": 64050,
+"source": "Wiz_Khalifa"
+},
+{
+"answer": "Eazy-E",
+"value": 78766,
+"source": "Eazy-E"
+},
+{
+"answer": "Future",
+"value": 55647,
+"source": "Future_(rapper)"
+},
+{
+"answer": "Busta Rhymes",
+"value": 52881,
+"source": "Busta_Rhymes"
+},
+{
+"answer": "Playboi Carti",
+"value": 69755,
+"source": "Playboi_Carti"
+},
+{
+"answer": "Coolio",
+"value": 60245,
+"source": "Coolio"
+},
+{
+"answer": "Lauryn Hill",
+"value": 108852,
+"source": "Lauryn_Hill"
+},
+{
+"answer": "Rick Ross",
+"value": 53957,
+"source": "Rick_Ross"
+},
+{
+"answer": "Ice-T",
+"value": 100259,
+"source": "Ice-T"
+},
+{
+"answer": "Childish Gambino",
+"value": 128923,
+"source": "Donald_Glover"
+},
+{
+"answer": "Lil Durk",
+"value": 67321,
+"source": "Lil_Durk"
+},
+{
+"answer": "Lil Nas X",
+"value": 49973,
+"source": "Lil_Nas_X"
+},
+{
+"answer": "21 Savage",
+"value": 45273,
+"source": "21_Savage"
+},
+{
+"answer": "Iggy Azalea",
+"value": 56606,
+"source": "Iggy_Azalea"
+},
+{
+"answer": "Nipsey Hussle",
+"value": 58696,
+"source": "Nipsey_Hussle"
+},
+{
+"answer": "Missy Elliott",
+"value": 39518,
+"source": "Missy_Elliott"
+},
+{
+"answer": "NBA YoungBoy",
+"value": 62169,
+"source": "YoungBoy_Never_Broke_Again"
+},
+{
+"answer": "Lil Yachty",
+"value": 54773,
+"source": "Lil_Yachty"
+},
+{
+"answer": "Jim Jones",
+"value": 124242,
+"source": "Jim_Jones"
+},
+{
+"answer": "Tyga",
+"value": 90654,
+"source": "Tyga"
+},
+{
+"answer": "Fetty Wap",
+"value": 46685,
+"source": "Fetty_Wap"
+},
+{
+"answer": "Ice Spice",
+"value": 46727,
+"source": "Ice_Spice"
+},
+{
+"answer": "Pop Smoke",
+"value": 43960,
+"source": "Pop_Smoke"
+},
+{
+"answer": "Common",
+"value": 75668,
+"source": "Common_(rapper)"
+},
+{
+"answer": "Chief Keef",
+"value": 47512,
+"source": "Chief_Keef"
+},
+{
+"answer": "The Game",
+"value": 46269,
+"source": "The_Game_(1997_film)"
+},
+{
+"answer": "Lil Uzi Vert",
+"value": 57494,
+"source": "Lil_Uzi_Vert"
+},
+{
+"answer": "Kodak Black",
+"value": 47166,
+"source": "Kodak_Black"
+},
+{
+"answer": "T.I.",
+"value": 56204,
+"source": "T.I."
+},
+{
+"answer": "Scarface",
+"value": 101184,
+"source": "Scarface_(1983_film)"
+},
+{
+"answer": "Method Man",
+"value": 52586,
+"source": "Method_Man"
+},
+{
+"answer": "Andre 3000",
+"value": 56004,
+"source": "André_3000"
+},
+{
+"answer": "Jack Harlow",
+"value": 36577,
+"source": "Jack_Harlow"
+},
+{
+"answer": "Macklemore",
+"value": 34665,
+"source": "Macklemore"
+},
+{
+"answer": "Big Sean",
+"value": 34768,
+"source": "Big_Sean"
+},
+{
+"answer": "Lil Peep",
+"value": 63361,
+"source": "Lil_Peep"
+},
+{
+"answer": "Bow Wow",
+"value": 38987,
+"source": "Bow_Wow_(rapper)"
+},
+{
+"answer": "Master P",
+"value": 36052,
+"source": "Master_P"
+},
+{
+"answer": "Flavor Flav",
+"value": 44932,
+"source": "Flavor_Flav"
+},
+{
+"answer": "Sexyy Red",
+"value": 42628,
+"source": "Sexyy_Red"
+},
+{
+"answer": "Chance the Rapper",
+"value": 31925,
+"source": "Chance_the_Rapper"
+},
+{
+"answer": "Fat Joe",
+"value": 41812,
+"source": "Fat_Joe"
+},
+{
+"answer": "Young Thug",
+"value": 45609,
+"source": "Young_Thug"
+},
+{
+"answer": "Doechii",
+"value": 37295,
+"source": "Doechii"
+},
+{
+"answer": "6ix9ine",
+"value": 49229,
+"source": "6ix9ine"
+},
+{
+"answer": "Vanilla Ice",
+"value": 40567,
+"source": "Vanilla_Ice"
+},
+{
+"answer": "GloRilla",
+"value": 35583,
+"source": "GloRilla"
+},
+{
+"answer": "Lil Baby",
+"value": 27770,
+"source": "Lil_Baby"
+},
+{
+"answer": "MC Hammer",
+"value": 38552,
+"source": "MC_Hammer"
+},
+{
+"answer": "Offset",
+"value": 40711,
+"source": "Offset_(rapper)"
+},
+{
+"answer": "Lil Jon",
+"value": 38084,
+"source": "Lil_Jon"
+},
+{
+"answer": "French Montana",
+"value": 31851,
+"source": "French_Montana"
+},
+{
+"answer": "2 Chainz",
+"value": 26267,
+"source": "2_Chainz"
+},
+{
+"answer": "Ja Rule",
+"value": 33752,
+"source": "Ja_Rule"
+},
+{
+"answer": "MF DOOM",
+"value": 113485,
+"source": "MF_Doom"
+},
+{
+"answer": "Gucci Mane",
+"value": 35353,
+"source": "Gucci_Mane"
+},
+{
+"answer": "Lil Kim",
+"value": 37136,
+"source": "Lil'_Kim"
+},
+{
+"answer": "King Von",
+"value": 169564,
+"source": "King_Von"
+},
+{
+"answer": "Machine Gun Kelly",
+"value": 25733,
+"source": "Machine_Gun_Kelly_(gangster)"
+},
+{
+"answer": "Flo Rida",
+"value": 30798,
+"source": "Flo_Rida"
+},
+{
+"answer": "Birdman",
+"value": 43234,
+"source": "Birdman_(film)"
+},
+{
+"answer": "Quavo",
+"value": 33161,
+"source": "Quavo"
+},
+{
+"answer": "Logic",
+"value": 33048,
+"source": "Logic_(rapper)"
+},
+{
+"answer": "DaBaby",
+"value": 24552,
+"source": "DaBaby"
+},
+{
+"answer": "Soulja Boy",
+"value": 32262,
+"source": "Soulja_Boy"
+},
+{
+"answer": "RZA",
+"value": 90247,
+"source": "RZA"
+},
+{
+"answer": "Don Toliver",
+"value": 68566,
+"source": "Don_Toliver"
+},
+{
+"answer": "Young Jeezy",
+"value": 25239,
+"source": "Jeezy"
+},
+{
+"answer": "G-Eazy",
+"value": 32129,
+"source": "G-Eazy"
+},
+{
+"answer": "Mos Def",
+"value": null,
+"source": null
+},
+{
+"answer": "Beastie Boys",
+"value": 116898,
+"source": "Beastie_Boys"
+},
+{
+"answer": "Lupe Fiasco",
+"value": 23801,
+"source": "Lupe_Fiasco"
+},
+{
+"answer": "Eve",
+"value": 29484,
+"source": "Eve_(rapper)"
+},
+{
+"answer": "Xzibit",
+"value": 24052,
+"source": "Xzibit"
+},
+{
+"answer": "Takeoff",
+"value": 46062,
+"source": "Takeoff_(rapper)"
+},
+{
+"answer": "Latto",
+"value": 46698,
+"source": "Latto"
+},
+{
+"answer": "Nate Dogg",
+"value": 39507,
+"source": "Nate_Dogg"
+},
+{
+"answer": "Ol' Dirty Bastard",
+"value": 58014,
+"source": "Ol'_Dirty_Bastard"
+},
+{
+"answer": "Wu-Tang Clan",
+"value": 102732,
+"source": "Wu-Tang_Clan"
+},
+{
+"answer": "Big Pun",
+"value": 30051,
+"source": "Big_Pun"
+},
+{
+"answer": "Waka Flocka Flame",
+"value": 22255,
+"source": "Waka_Flocka_Flame"
+},
+{
+"answer": "Meek Mill",
+"value": 25258,
+"source": "Meek_Mill"
+},
+{
+"answer": "Run-DMC",
+"value": 33636,
+"source": "Run-DMC"
+},
+{
+"answer": "B.o.B",
+"value": 20045,
+"source": "B.o.B"
+},
+{
+"answer": "Rakim",
+"value": 21898,
+"source": "Rakim"
+},
+{
+"answer": "Central Cee",
+"value": 40366,
+"source": "Central_Cee"
+},
+{
+"answer": "Pusha T",
+"value": 22964,
+"source": "Pusha_T"
+},
+{
+"answer": "Gunna",
+"value": 20018,
+"source": "Gunna_(rapper)"
+},
+{
+"answer": "Heavy D",
+"value": 35253,
+"source": "Heavy_D"
+},
+{
+"answer": "Azealia Banks",
+"value": 32096,
+"source": "Azealia_Banks"
+},
+{
+"answer": "Paul Wall",
+"value": 24180,
+"source": "Paul_Wall"
+},
+{
+"answer": "Warren G",
+"value": 17646,
+"source": "Warren_G"
+},
+{
+"answer": "Q-Tip",
+"value": 36494,
+"source": "Q-Tip_(musician)"
+},
+{
+"answer": "Blueface",
+"value": 42627,
+"source": "Blueface"
+},
+{
+"answer": "Kid Rock",
+"value": 81518,
+"source": "Kid_Rock"
+},
+{
+"answer": "Boosie",
+"value": 37018,
+"source": "Boosie_Badazz"
+},
+{
+"answer": "Swae Lee",
+"value": 26791,
+"source": "Swae_Lee"
+},
+{
+"answer": "Earl Sweatshirt",
+"value": 26250,
+"source": "Earl_Sweatshirt"
+},
+{
+"answer": "Lil Dicky",
+"value": 27890,
+"source": "Lil_Dicky"
+},
+{
+"answer": "KRS-One",
+"value": 22983,
+"source": "KRS-One"
+},
+{
+"answer": "Daddy Yankee",
+"value": 29782,
+"source": "Daddy_Yankee"
+},
+{
+"answer": "Vince Staples",
+"value": 24819,
+"source": "Vince_Staples"
+},
+{
+"answer": "Rev Run",
+"value": null,
+"source": null
+},
+{
+"answer": "Ghostface Killah",
+"value": 31216,
+"source": "Ghostface_Killah"
+},
+{
+"answer": "Skepta",
+"value": 28891,
+"source": "Skepta"
+},
+{
+"answer": "Trippie Redd",
+"value": 26209,
+"source": "Trippie_Redd"
+},
+{
+"answer": "Denzel Curry",
+"value": 24073,
+"source": "Denzel_Curry"
+},
+{
+"answer": "Salt-N-Pepa",
+"value": 26292,
+"source": "Salt-N-Pepa"
+},
+{
+"answer": "GZA",
+"value": 28548,
+"source": "GZA"
+},
+{
+"answer": "Foxy Brown",
+"value": 24281,
+"source": "Foxy_Brown_(rapper)"
+},
+{
+"answer": "Biz Markie",
+"value": 20718,
+"source": "Biz_Markie"
+},
+{
+"answer": "A Tribe Called Quest",
+"value": 34069,
+"source": "A_Tribe_Called_Quest"
+},
+{
+"answer": "Tone Loc",
+"value": 20762,
+"source": "Tone_Loc"
+},
+{
+"answer": "Saweetie",
+"value": 23364,
+"source": "Saweetie"
+},
+{
+"answer": "Tech N9ne",
+"value": 18030,
+"source": "Tech_N9ne"
+},
+{
+"answer": "NF",
+"value": 17819,
+"source": "NF_(rapper)"
+},
+{
+"answer": "Public Enemy",
+"value": 32651,
+"source": "Public_Enemy"
+},
+{
+"answer": "Wale",
+"value": 14780,
+"source": "Wale_(rapper)"
+},
+{
+"answer": "Cam'ron",
+"value": 18045,
+"source": "Cam'ron"
+},
+{
+"answer": "Fabolous",
+"value": 17165,
+"source": "Fabolous"
+},
+{
+"answer": "Chamillionaire",
+"value": 17732,
+"source": "Chamillionaire"
+},
+{
+"answer": "Insane Clown Posse",
+"value": 42752,
+"source": "Insane_Clown_Posse"
+},
+{
+"answer": "Joey Badass",
+"value": 20305,
+"source": "Joey_Badass"
+},
+{
+"answer": "YG",
+"value": 19177,
+"source": "YG_(rapper)"
+},
+{
+"answer": "Afrika Bambaataa",
+"value": 18333,
+"source": "Afrika_Bambaataa"
+},
+{
+"answer": "Raekwon",
+"value": 23640,
+"source": "Raekwon"
+},
+{
+"answer": "Mystikal",
+"value": 17375,
+"source": "Mystikal"
+},
+{
+"answer": "Yeat",
+"value": 21878,
+"source": "Yeat"
+},
+{
+"answer": "Stormzy",
+"value": 21664,
+"source": "Stormzy"
+},
+{
+"answer": "E-40",
+"value": 18665,
+"source": "E-40"
+},
+{
+"answer": "Jadakiss",
+"value": 16112,
+"source": "Jadakiss"
+},
+{
+"answer": "Remy Ma",
+"value": 20291,
+"source": "Remy_Ma"
+},
+{
+"answer": "Slick Rick",
+"value": 17432,
+"source": "Slick_Rick"
+},
+{
+"answer": "Sir Mix-a-Lot",
+"value": 11451,
+"source": "Sir_Mix-a-Lot"
+},
+{
+"answer": "Kevin Gates",
+"value": 24072,
+"source": "Kevin_Gates"
+},
+{
+"answer": "Yelawolf",
+"value": 15217,
+"source": "Yelawolf"
+},
+{
+"answer": "Lil Pump",
+"value": 19450,
+"source": "Lil_Pump"
+},
+{
+"answer": "Pimp C",
+"value": 16298,
+"source": "Pimp_C"
+},
+{
+"answer": "Inspectah Deck",
+"value": 26686,
+"source": "Inspectah_Deck"
+},
+{
+"answer": "Bone Thugs-N-Harmony",
+"value": 32982,
+"source": "Bone_Thugs-n-Harmony"
+},
+{
+"answer": "Chuck D",
+"value": 16618,
+"source": "Chuck_D"
+},
+{
+"answer": "De La Soul",
+"value": 27844,
+"source": "De_La_Soul"
+},
+{
+"answer": "Lil Romeo",
+"value": 21717,
+"source": "Romeo_Miller"
+},
+{
+"answer": "OutKast",
+"value": 46710,
+"source": "Outkast"
+},
+{
+"answer": "Mike Jones",
+"value": 15215,
+"source": "Mike_Jones_(defensive_lineman)"
+},
+{
+"answer": "Roddy Ricch",
+"value": 13124,
+"source": "Roddy_Ricch"
+},
+{
+"answer": "Da Brat",
+"value": 18632,
+"source": "Da_Brat"
+},
+{
+"answer": "Mobb Deep",
+"value": 26611,
+"source": "Mobb_Deep"
+},
+{
+"answer": "The Sugarhill Gang",
+"value": 16182,
+"source": "The_Sugarhill_Gang"
+},
+{
+"answer": "Kali",
+"value": 55085,
+"source": "Kali"
+},
+{
+"answer": "Redman",
+"value": 19902,
+"source": "Redman_(rapper)"
+},
+{
+"answer": "D12",
+"value": 29158,
+"source": "D12"
+},
+{
+"answer": "Juicy J",
+"value": 21137,
+"source": "Juicy_J"
+},
+{
+"answer": "Too Short",
+"value": 16260,
+"source": "Too_Short"
+},
+{
+"answer": "Grandmaster Flash",
+"value": 14656,
+"source": "Grandmaster_Flash"
+},
+{
+"answer": "Killer Mike",
+"value": 18517,
+"source": "Killer_Mike"
+},
+{
+"answer": "Lloyd Banks",
+"value": 13088,
+"source": "Lloyd_Banks"
+},
+{
+"answer": "Juvenile",
+"value": 13644,
+"source": "Juvenile_(rapper)"
+},
+{
+"answer": "Three 6 Mafia",
+"value": 35060,
+"source": "Three_6_Mafia"
+},
+{
+"answer": "Young Dolph",
+"value": 35442,
+"source": "Young_Dolph"
+},
+{
+"answer": "DJ Khaled",
+"value": 57102,
+"source": "DJ_Khaled"
+},
+{
+"answer": "Russ",
+"value": 11653,
+"source": "Russ_(rapper)"
+},
+{
+"answer": "Big L",
+"value": 22707,
+"source": "Big_L"
+},
+{
+"answer": "Big Daddy Kane",
+"value": 12761,
+"source": "Big_Daddy_Kane"
+},
+{
+"answer": "Trina",
+"value": 12448,
+"source": "Trina"
+},
+{
+"answer": "ScHoolboy Q",
+"value": 13777,
+"source": "Schoolboy_Q"
+},
+{
+"answer": "BigXthaPlug",
+"value": 29186,
+"source": "BigXthaPlug"
+},
+{
+"answer": "Migos",
+"value": 35601,
+"source": "Migos"
+},
+{
+"answer": "Pooh Shiesty",
+"value": 31552,
+"source": "Pooh_Shiesty"
+},
+{
+"answer": "Jermaine Dupri",
+"value": 33712,
+"source": "Jermaine_Dupri"
+},
+{
+"answer": "Baby Keem",
+"value": 15482,
+"source": "Baby_Keem"
+},
+{
+"answer": "The D.o.c.",
+"value": 28044,
+"source": "The_D.O.C."
+},
+{
+"answer": "Rico Nasty",
+"value": 13684,
+"source": "Rico_Nasty"
+},
+{
+"answer": "Polo G",
+"value": 10022,
+"source": "Polo_G"
+},
+{
+"answer": "Kris Kross",
+"value": 30282,
+"source": "Kris_Kross"
+},
+{
+"answer": "Project Pat",
+"value": 15804,
+"source": "Project_Pat"
+},
+{
+"answer": "Jelly Roll",
+"value": 119126,
+"source": "Jelly_Roll_(singer)"
+},
+{
+"answer": "Eric B. & Rakim",
+"value": 11050,
+"source": "Eric_B._&_Rakim"
+},
+{
+"answer": "JID",
+"value": 11425,
+"source": "JID"
+},
+{
+"answer": "Black Thought",
+"value": 14338,
+"source": "Black_Thought"
+},
+{
+"answer": "A$AP Ferg",
+"value": 11360,
+"source": "ASAP_Ferg"
+},
+{
+"answer": "MC Lyte",
+"value": 12048,
+"source": "MC_Lyte"
+},
+{
+"answer": "Freeway",
+"value": 18868,
+"source": "Freeway_(1996_film)"
+},
+{
+"answer": "Lil Tecca",
+"value": 11442,
+"source": "Lil_Tecca"
+},
+{
+"answer": "MC Ren",
+"value": 15572,
+"source": "MC_Ren"
+},
+{
+"answer": "Mac Dre",
+"value": 10762,
+"source": "Mac_Dre"
+},
+{
+"answer": "Shyne",
+"value": 17701,
+"source": "Shyne"
+},
+{
+"answer": "Twista",
+"value": 8813,
+"source": "Twista"
+},
+{
+"answer": "Anderson .Paak",
+"value": 59191,
+"source": "Anderson_.Paak"
+},
+{
+"answer": "Juelz Santana",
+"value": 8980,
+"source": "Juelz_Santana"
+},
+{
+"answer": "Rapsody",
+"value": 11927,
+"source": "Rapsody"
+},
+{
+"answer": "Phife Dawg",
+"value": 12451,
+"source": "Phife_Dawg"
+},
+{
+"answer": "Doug E. Fresh",
+"value": 9777,
+"source": "Doug_E._Fresh"
+},
+{
+"answer": "Kid 'n Play",
+"value": 14349,
+"source": "Kid_'n_Play"
+},
+{
+"answer": "Mase",
+"value": 16464,
+"source": "Mase"
+},
+{
+"answer": "NLE Choppa",
+"value": 21920,
+"source": "NLE_Choppa"
+},
+{
+"answer": "Talib Kweli",
+"value": 11654,
+"source": "Talib_Kweli"
+},
+{
+"answer": "Rich Homie Quan",
+"value": 24074,
+"source": "Rich_Homie_Quan"
+},
+{
+"answer": "Big Boi",
+"value": 21556,
+"source": "Big_Boi"
+},
+{
+"answer": "Cypress Hill",
+"value": 33348,
+"source": "Cypress_Hill"
+},
+{
+"answer": "G-Unit",
+"value": 15313,
+"source": "G-Unit"
+},
+{
+"answer": "Bun B",
+"value": 8233,
+"source": "Bun_B"
+},
+{
+"answer": "Melle Mel",
+"value": 8676,
+"source": "Melle_Mel"
+},
+{
+"answer": "Chingy",
+"value": 11322,
+"source": "Chingy"
+},
+{
+"answer": "Pharrell",
+"value": 73464,
+"source": "Pharrell_Williams"
+},
+{
+"answer": "Kool G Rap",
+"value": 8789,
+"source": "Kool_G_Rap"
+},
+{
+"answer": "El-P",
+"value": 10394,
+"source": "El-P"
+},
+{
+"answer": "C-Murder",
+"value": 16607,
+"source": "C-Murder"
+},
+{
+"answer": "Gang Starr",
+"value": 13434,
+"source": "Gang_Starr"
+},
+{
+"answer": "A Boogie wit da Hoodie",
+"value": 11440,
+"source": "A_Boogie_wit_da_Hoodie"
+},
+{
+"answer": "Masta Killa",
+"value": 12180,
+"source": "Masta_Killa"
+},
+{
+"answer": "Yella Beezy",
+"value": 18148,
+"source": "Yella_Beezy"
+},
+{
+"answer": "Geto Boys",
+"value": 16878,
+"source": "Geto_Boys"
+},
+{
+"answer": "Jay Electronica",
+"value": 16306,
+"source": "Jay_Electronica"
+},
+{
+"answer": "Danny Brown",
+"value": 14565,
+"source": "Danny_Brown"
+},
+{
+"answer": "Desiigner",
+"value": 8566,
+"source": "Desiigner"
+},
+{
+"answer": "Kurtis Blow",
+"value": 7819,
+"source": "Kurtis_Blow"
+},
+{
+"answer": "DJ Premier",
+"value": 12066,
+"source": "DJ_Premier"
+},
+{
+"answer": "Yung Joc",
+"value": 7135,
+"source": "Yung_Joc"
+},
+{
+"answer": "Rae Sremmurd",
+"value": 19160,
+"source": "Rae_Sremmurd"
+},
+{
+"answer": "Moneybagg Yo",
+"value": 9914,
+"source": "Moneybagg_Yo"
+},
+{
+"answer": "Cappadonna",
+"value": 10863,
+"source": "Cappadonna"
+},
+{
+"answer": "G Herbo",
+"value": 9888,
+"source": "G_Herbo"
+},
+{
+"answer": "Gangsta Boo",
+"value": 15953,
+"source": "Gangsta_Boo"
+},
+{
+"answer": "Timbaland",
+"value": 43624,
+"source": "Timbaland"
+},
+{
+"answer": "U-God",
+"value": 10264,
+"source": "U-God"
+},
+{
+"answer": "House of Pain",
+"value": 24223,
+"source": "House_of_Pain"
+},
+{
+"answer": "Tony Yayo",
+"value": 11180,
+"source": "Tony_Yayo"
+},
+{
+"answer": "Fat Boys",
+"value": 9747,
+"source": "Fat_Boys"
+},
+{
+"answer": "Coi Leray",
+"value": 20363,
+"source": "Coi_Leray"
+},
+{
+"answer": "Roxanne Shante",
+"value": 8031,
+"source": "Roxanne_Shante"
+},
+{
+"answer": "Kool Moe Dee",
+"value": 6536,
+"source": "Kool_Moe_Dee"
+},
+{
+"answer": "Lil Tjay",
+"value": 9099,
+"source": "Lil_Tjay"
+},
+{
+"answer": "Yo Gotti",
+"value": 8918,
+"source": "Yo_Gotti"
+},
+{
+"answer": "Plies",
+"value": 8404,
+"source": "Plies_(rapper)"
+},
+{
+"answer": "Odd Future",
+"value": 27225,
+"source": "Odd_Future"
+},
+{
+"answer": "DJ Screw",
+"value": 12502,
+"source": "DJ_Screw"
+},
+{
+"answer": "Sheck Wes",
+"value": 8705,
+"source": "Sheck_Wes"
+},
+{
+"answer": "Craig Mack",
+"value": 9772,
+"source": "Craig_Mack"
+},
+{
+"answer": "M.I.A.",
+"value": 76284,
+"source": "M.I.A._(rapper)"
+},
+{
+"answer": "bbno$",
+"value": 50780,
+"source": "Bbno$"
+},
+{
+"answer": "Tory Lanez",
+"value": 46121,
+"source": "Tory_Lanez"
+},
+{
+"answer": "Vic Mensa",
+"value": 28073,
+"source": "Vic_Mensa"
+},
+{
+"answer": "Ty Dolla $ign",
+"value": 23053,
+"source": "Ty_Dolla_Sign"
+},
+{
+"answer": "Del the Funky Homosapien",
+"value": 19548,
+"source": "Del_the_Funky_Homosapien"
+},
+{
+"answer": "Run the Jewels",
+"value": 13403,
+"source": "Run_the_Jewels"
+},
+{
+"answer": "Charli Baltimore",
+"value": 17741,
+"source": "Charli_Baltimore"
+},
+{
+"answer": "Young Buck",
+"value": 9066,
+"source": "Young_Buck"
+},
+{
+"answer": "Cupcakke",
+"value": 16714,
+"source": "Cupcakke"
+},
+{
+"answer": "DJ Jazzy Jeff & the Fresh Prince",
+"value": 7818,
+"source": "DJ_Jazzy_Jeff_&_the_Fresh_Prince"
+},
+{
+"answer": "Ken Carson",
+"value": 15245,
+"source": "Ken_Carson"
+},
+{
+"answer": "Richie Rich",
+"value": 19494,
+"source": "Richie_Rich_(film)"
+},
+{
+"answer": "Pete Rock",
+"value": 8277,
+"source": "Pete_Rock"
+},
+{
+"answer": "Black Sheep",
+"value": 8144,
+"source": "Black_Sheep_(1996_film)"
+},
+{
+"answer": "Styles P",
+"value": 8322,
+"source": "Styles_P"
+},
+{
+"answer": "Hopsin",
+"value": 7359,
+"source": "Hopsin"
+},
+{
+"answer": "Beanie Sigel",
+"value": 8471,
+"source": "Beanie_Sigel"
+},
+{
+"answer": "The Kid Laroi",
+"value": 48432,
+"source": "The_Kid_Laroi"
+},
+{
+"answer": "UGK",
+"value": 9495,
+"source": "UGK"
+},
+{
+"answer": "RM",
+"value": 66941,
+"source": "RM_(musician)"
+},
+{
+"answer": "Suga",
+"value": 64610,
+"source": "Suga"
+},
+{
+"answer": "Royce da 5'9\"",
+"value": 8377,
+"source": "\"Royce_da_5'9\\\"\""
+},
+{
+"answer": "Key Glock",
+"value": 10109,
+"source": "Key_Glock"
+},
+{
+"answer": "Young MC",
+"value": 5917,
+"source": "Young_MC"
+},
+{
+"answer": "Ying Yang Twins",
+"value": 10405,
+"source": "Ying_Yang_Twins"
+},
+{
+"answer": "Cordae",
+"value": 23243,
+"source": "Cordae"
+},
+{
+"answer": "EPMD",
+"value": 6647,
+"source": "EPMD"
+},
+{
+"answer": "Isaiah Rashad",
+"value": 18516,
+"source": "Isaiah_Rashad"
+},
+{
+"answer": "Kash Doll",
+"value": 8208,
+"source": "Kash_Doll"
+},
+{
+"answer": "The Roots",
+"value": 29307,
+"source": "The_Roots"
+},
+{
+"answer": "The LOX",
+"value": 7293,
+"source": "The_Lox"
+},
+{
+"answer": "Kurupt",
+"value": 14667,
+"source": "Kurupt"
+},
+{
+"answer": "J-Hope",
+"value": 53996,
+"source": "J-Hope"
+},
+{
+"answer": "Junior M.A.F.I.A.",
+"value": 7261,
+"source": "Junior_M.A.F.I.A."
+},
+{
+"answer": "City Girls",
+"value": 12108,
+"source": "City_Girls"
+},
+{
+"answer": "Monie Love",
+"value": 4668,
+"source": "Monie_Love"
+},
+{
+"answer": "Obie Trice",
+"value": 7631,
+"source": "Obie_Trice"
+},
+{
+"answer": "Fivio Foreign",
+"value": 5796,
+"source": "Fivio_Foreign"
+},
+{
+"answer": "Die Antwoord",
+"value": 43639,
+"source": "Die_Antwoord"
+},
+{
+"answer": "Digital Underground",
+"value": 14531,
+"source": "Digital_Underground"
+},
+{
+"answer": "Dave",
+"value": 30324,
+"source": "Dave_(rapper)"
+},
+{
+"answer": "Tee Grizzley",
+"value": 7477,
+"source": "Tee_Grizzley"
+},
+{
+"answer": "Luther Campbell",
+"value": 11515,
+"source": "Uncle_Luke"
+},
+{
+"answer": "The Pharcyde",
+"value": 13788,
+"source": "The_Pharcyde"
+},
+{
+"answer": "Skee-Lo",
+"value": 5006,
+"source": "Skee-Lo"
+},
+{
+"answer": "Ski Mask the Slump God",
+"value": 11112,
+"source": "Ski_Mask_the_Slump_God"
+},
+{
+"answer": "B.G.",
+"value": 7726,
+"source": "B.G._(rapper)"
+},
+{
+"answer": "Saba",
+"value": 18902,
+"source": "Saba_(island)"
+},
+{
+"answer": "Divine",
+"value": 48427,
+"source": "Divine_(performer)"
+},
+{
+"answer": "Silkk the Shocker",
+"value": 7399,
+"source": "Silkk_the_Shocker"
+},
+{
+"answer": "Cash Out",
+"value": 10352,
+"source": "Cash_Out_(film)"
+},
+{
+"answer": "Freddie Gibbs",
+"value": 19160,
+"source": "Freddie_Gibbs"
+},
+{
+"answer": "Tierra Whack",
+"value": 4302,
+"source": "Tierra_Whack"
+},
+{
+"answer": "G-Dragon",
+"value": 40155,
+"source": "G-Dragon"
+},
+{
+"answer": "Trick Daddy",
+"value": 10380,
+"source": "Trick_Daddy"
+},
+{
+"answer": "Action Bronson",
+"value": 20823,
+"source": "Action_Bronson"
+},
+{
+"answer": "Mannie Fresh",
+"value": 7281,
+"source": "Mannie_Fresh"
+},
+{
+"answer": "Daz Dillinger",
+"value": 11845,
+"source": "Daz_Dillinger"
+},
+{
+"answer": "A$AP Mob",
+"value": 20048,
+"source": "ASAP_Mob"
+},
+{
+"answer": "Bobby Shmurda",
+"value": 19594,
+"source": "Bobby_Shmurda"
+},
+{
+"answer": "St. Lunatics",
+"value": 6451,
+"source": "St._Lunatics"
+},
+{
+"answer": "Aesop Rock",
+"value": 14314,
+"source": "Aesop_Rock"
+},
+{
+"answer": "Yo-Yo",
+"value": 10853,
+"source": "Yo-yo"
+},
+{
+"answer": "Young M.A",
+"value": 10557,
+"source": "Young_M.A"
+},
+{
+"answer": "Whodini",
+"value": 4992,
+"source": "Whodini"
+},
+{
+"answer": "iLoveMakonnen",
+"value": 9478,
+"source": "ILoveMakonnen"
+},
+{
+"answer": "Atmosphere",
+"value": 13554,
+"source": "Atmosphere"
+},
+{
+"answer": "Nudy",
+"value": 9060,
+"source": "Young_Nudy"
+},
+{
+"answer": "Lil B",
+"value": 15197,
+"source": "Lil_B"
+},
+{
+"answer": "42 Dugg",
+"value": 6151,
+"source": "42_Dugg"
+},
+{
+"answer": "Bhad Bhabie",
+"value": 57202,
+"source": "Bhad_Bhabie"
+},
+{
+"answer": "Memphis Bleek",
+"value": 5519,
+"source": "Memphis_Bleek"
+},
+{
+"answer": "Clipse",
+"value": 17528,
+"source": "Clipse"
+},
+{
+"answer": "DJ Quik",
+"value": 10411,
+"source": "DJ_Quik"
+},
+{
+"answer": "Above the Law",
+"value": 11677,
+"source": "Above_the_Law_(1988_film)"
+},
+{
+"answer": "Slim Thug",
+"value": 6546,
+"source": "Slim_Thug"
+},
+{
+"answer": "Bia",
+"value": 9234,
+"source": "Bia_(rapper)"
+},
+{
+"answer": "Fat Pat",
+"value": 6560,
+"source": "Fat_Pat"
+},
+{
+"answer": "Psy",
+"value": 31613,
+"source": "Psy"
+},
+{
+"answer": "N.E.R.D.",
+"value": 16597,
+"source": "N.E.R.D."
+},
+{
+"answer": "Smiley",
+"value": 21451,
+"source": "Smiley"
+},
+{
+"answer": "Slowthai",
+"value": 21789,
+"source": "Slowthai"
+},
+{
+"answer": "Joe Budden",
+"value": 18059,
+"source": "Joe_Budden"
+},
+{
+"answer": "Angie Martinez",
+"value": 9181,
+"source": "Angie_Martinez"
+},
+{
+"answer": "Hot Boys",
+"value": 5538,
+"source": "Hot_Boys"
+},
+{
+"answer": "That Mexican OT",
+"value": 6280,
+"source": "That_Mexican_OT"
+},
+{
+"answer": "Madlib",
+"value": 11093,
+"source": "Madlib"
+},
+{
+"answer": "Kid Ink",
+"value": 3888,
+"source": "Kid_Ink"
+},
+{
+"answer": "Brand Nubian",
+"value": 4280,
+"source": "Brand_Nubian"
+},
+{
+"answer": "Aitch",
+"value": 20437,
+"source": "Aitch_(rapper)"
+},
+{
+"answer": "MC Eiht",
+"value": 9245,
+"source": "MC_Eiht"
+},
+{
+"answer": "Goodie Mob",
+"value": 6655,
+"source": "Goodie_Mob"
+},
+{
+"answer": "Curren$y",
+"value": 5318,
+"source": "Currensy"
+},
+{
+"answer": "Kano",
+"value": 19591,
+"source": "Kano_(Mortal_Kombat)"
+},
+{
+"answer": "Destroy Lonely",
+"value": 8048,
+"source": "Destroy_Lonely"
+},
+{
+"answer": "Jungle Brothers",
+"value": 4045,
+"source": "Jungle_Brothers"
+},
+{
+"answer": "8Ball & MJG",
+"value": 6136,
+"source": "8Ball_&_MJG"
+},
+{
+"answer": "Jay Park",
+"value": 26743,
+"source": "Jay_Park"
+},
+{
+"answer": "Leaders of the New School",
+"value": 4027,
+"source": "Leaders_of_the_New_School"
+},
+{
+"answer": "Westside Gunn",
+"value": 16044,
+"source": "Westside_Gunn"
+},
+{
+"answer": "Black Rob",
+"value": 4281,
+"source": "Black_Rob"
+},
+{
+"answer": "Reason",
+"value": 10962,
+"source": "Reason"
+},
+{
+"answer": "Yo Yo Honey Singh",
+"value": 28556,
+"source": "Yo_Yo_Honey_Singh"
+},
+{
+"answer": "Khia",
+"value": 8342,
+"source": "Khia"
+},
+{
+"answer": "Max B",
+"value": 14790,
+"source": "Max_B"
+},
+{
+"answer": "Larry June",
+"value": 11203,
+"source": "Larry_June"
+},
+{
+"answer": "Tinie Tempah",
+"value": 18978,
+"source": "Tinie_Tempah"
+},
+{
+"answer": "6lack",
+"value": 6594,
+"source": "6lack"
+},
+{
+"answer": "Lil Mama",
+"value": 8240,
+"source": "Lil_Mama"
+},
+{
+"answer": "Sauce Walka",
+"value": 5097,
+"source": "Sauce_Walka"
+},
+{
+"answer": "Quando Rondo",
+"value": 29907,
+"source": "Quando_Rondo"
+},
+{
+"answer": "PnB Rock",
+"value": 16484,
+"source": "PnB_Rock"
+},
+{
+"answer": "Badshah",
+"value": 26040,
+"source": "Badshah_(rapper)"
+},
+{
+"answer": "Bubba Sparxxx",
+"value": 11059,
+"source": "Bubba_Sparxxx"
+},
+{
+"answer": "Sheek Louch",
+"value": 3898,
+"source": "Sheek_Louch"
+},
+{
+"answer": "Big Scarr",
+"value": 5372,
+"source": "Big_Scarr"
+},
+{
+"answer": "Bones",
+"value": 87306,
+"source": "Bones_(TV_series)"
+},
+{
+"answer": "Lady of Rage",
+"value": 7684,
+"source": "The_Lady_of_Rage"
+},
+{
+"answer": "Little Simz",
+"value": 17819,
+"source": "Little_Simz"
+},
+{
+"answer": "Shawty Lo",
+"value": 5461,
+"source": "Shawty_Lo"
+},
+{
+"answer": "Tha Dogg Pound",
+"value": 8152,
+"source": "Tha_Dogg_Pound"
+},
+{
+"answer": "Nicki Nicole",
+"value": 19703,
+"source": "Nicki_Nicole"
+},
+{
+"answer": "Griselda",
+"value": 13485,
+"source": "Griselda_(miniseries)"
+},
+{
+"answer": "J-Kwon",
+"value": 3976,
+"source": "J-Kwon"
+},
+{
+"answer": "Drakeo the Ruler",
+"value": 9912,
+"source": "Drakeo_the_Ruler"
+},
+{
+"answer": "Lil Keed",
+"value": 6073,
+"source": "Lil_Keed"
+},
+{
+"answer": "Grand Puba",
+"value": 3445,
+"source": "Grand_Puba"
+},
+{
+"answer": "Zico",
+"value": 21896,
+"source": "Zico_(footballer)"
+},
+{
+"answer": "Mack 10",
+"value": 8520,
+"source": "Mack_10"
+},
+{
+"answer": "Conway the Machine",
+"value": 12491,
+"source": "Conway_the_Machine"
+},
+{
+"answer": "Flo Milli",
+"value": 6723,
+"source": "Flo_Milli"
+},
+{
+"answer": "Lil' Flip",
+"value": 4325,
+"source": "Lil'_Flip"
+},
+{
+"answer": "Foolio",
+"value": 26241,
+"source": "Julio_Foolio"
+},
+{
+"answer": "Slaughterhouse",
+"value": 13416,
+"source": "Slaughterhouse"
+},
+{
+"answer": "Fredo Santana",
+"value": 10536,
+"source": "Fredo_Santana"
+},
+{
+"answer": "Benny the Butcher",
+"value": 12291,
+"source": "Benny_the_Butcher"
+},
+{
+"answer": "Anuel AA",
+"value": 18121,
+"source": "Anuel_AA"
+},
+{
+"answer": "Rbx",
+"value": null,
+"source": null
+},
+{
+"answer": "Lil Reese",
+"value": 10389,
+"source": "Lil_Reese"
+},
+{
+"answer": "OG Maco",
+"value": 5930,
+"source": "OG_Maco"
+},
+{
+"answer": "Peewee Longway",
+"value": 5804,
+"source": "Peewee_Longway"
+},
+{
+"answer": "Hodgy Beats",
+"value": 8770,
+"source": "Hodgy"
+},
+{
+"answer": "Do or Die",
+"value": 3462,
+"source": "Do_or_Die_(group)"
+},
+{
+"answer": "Z-Ro",
+"value": 4015,
+"source": "Z-Ro"
+},
+{
+"answer": "Dizzee Rascal",
+"value": 14455,
+"source": "Dizzee_Rascal"
+},
+{
+"answer": "Hieroglyphics",
+"value": null,
+"source": null
+},
+{
+"answer": "Noname",
+"value": 6145,
+"source": "Noname_(rapper)"
+},
+{
+"answer": "Kids See Ghosts",
+"value": 9947,
+"source": "Kids_See_Ghosts_(album)"
+},
+{
+"answer": "Big Tymers",
+"value": 3757,
+"source": "Big_Tymers"
+},
+{
+"answer": "Asian Doll",
+"value": 28644,
+"source": "Asian_Doll"
+},
+{
+"answer": "Bankroll Fresh",
+"value": 5317,
+"source": "Bankroll_Fresh"
+},
+{
+"answer": "Trouble",
+"value": 5025,
+"source": "Trouble_(band)"
+},
+{
+"answer": "Dave East",
+"value": 11004,
+"source": "Dave_East"
+},
+{
+"answer": "Struggle Jennings",
+"value": 9087,
+"source": "Struggle_Jennings"
+},
+{
+"answer": "Jurassic 5",
+"value": 7798,
+"source": "Jurassic_5"
+},
+{
+"answer": "Mo3",
+"value": 23895,
+"source": "MO3_(rapper)"
+},
+{
+"answer": "Belly",
+"value": 12453,
+"source": "Belly_(film)"
+},
+{
+"answer": "Souls of Mischief",
+"value": 6978,
+"source": "Souls_of_Mischief"
+},
+{
+"answer": "The Streets",
+"value": 14233,
+"source": "The_Streets"
+},
+{
+"answer": "Webbie",
+"value": 3602,
+"source": "Webbie"
+},
+{
+"answer": "Mia X",
+"value": 3370,
+"source": "Mia_X"
+},
+{
+"answer": "Trae tha Truth",
+"value": 3669,
+"source": "Trae_tha_Truth"
+},
+{
+"answer": "Professor Green",
+"value": 13373,
+"source": "Professor_Green"
+},
+{
+"answer": "Smokepurpp",
+"value": 5061,
+"source": "Smokepurpp"
+},
+{
+"answer": "Devin the Dude",
+"value": 3735,
+"source": "Devin_the_Dude"
+},
+{
+"answer": "Rod Wave",
+"value": 19470,
+"source": "Rod_Wave"
+},
+{
+"answer": "Loyle Carner",
+"value": 12917,
+"source": "Loyle_Carner"
+},
+{
+"answer": "Raftaar",
+"value": 17889,
+"source": "Raftaar"
+},
+{
+"answer": "Sada Baby",
+"value": 3094,
+"source": "Sada_Baby"
+},
+{
+"answer": "Shoreline Mafia",
+"value": 7728,
+"source": "Shoreline_Mafia"
+},
+{
+"answer": "Rah Digga",
+"value": 5202,
+"source": "Rah_Digga"
+},
+{
+"answer": "Brother Ali",
+"value": 6825,
+"source": "Brother_Ali"
+},
+{
+"answer": "Youngbloodz",
+"value": 3984,
+"source": "YoungBloodZ"
+},
+{
+"answer": "Pastor Troy",
+"value": 3853,
+"source": "Pastor_Troy"
+},
+{
+"answer": "Blac Youngsta",
+"value": 3570,
+"source": "Blac_Youngsta"
+},
+{
+"answer": "Death Grips",
+"value": 30584,
+"source": "Death_Grips"
+},
+{
+"answer": "Lil Mosey",
+"value": 7614,
+"source": "Lil_Mosey"
+},
+{
+"answer": "Jay Rock",
+"value": 6668,
+"source": "Jay_Rock"
+},
+{
+"answer": "Papoose",
+"value": 9498,
+"source": "Papoose_(rapper)"
+},
+{
+"answer": "UTFO",
+"value": 2207,
+"source": "UTFO"
+},
+{
+"answer": "Trinidad James",
+"value": 4131,
+"source": "Trinidad_James"
+},
+{
+"answer": "Turk",
+"value": 2885,
+"source": "Turk_(rapper)"
+},
+{
+"answer": "Big Moe",
+"value": 3102,
+"source": "Big_Moe"
+},
+{
+"answer": "Kreayshawn",
+"value": 7013,
+"source": "Kreayshawn"
+},
+{
+"answer": "CL Smooth",
+"value": 2307,
+"source": "CL_Smooth"
+},
+{
+"answer": "JME",
+"value": 11637,
+"source": "Jme"
+},
+{
+"answer": "billy woods",
+"value": 9048,
+"source": "Billy_Woods"
+},
+{
+"answer": "Ka",
+"value": 9032,
+"source": "KA_(film)"
+},
+{
+"answer": "Propaganda",
+"value": 24186,
+"source": "Propaganda"
+},
+{
+"answer": "Trick Trick",
+"value": 2732,
+"source": "Trick_Trick"
+},
+{
+"answer": "Rocko",
+"value": 3942,
+"source": "Rocko_(rapper)"
+},
+{
+"answer": "Shawnna",
+"value": 4516,
+"source": "Shawnna"
+},
+{
+"answer": "Ab-Soul",
+"value": 6084,
+"source": "Ab-Soul"
+},
+{
+"answer": "Bone Crusher",
+"value": 3426,
+"source": "Bone_Crusher_(rapper)"
+},
+{
+"answer": "Lil Xan",
+"value": 15347,
+"source": "Lil_Xan"
+},
+{
+"answer": "Nav",
+"value": 9447,
+"source": "Nav_(rapper)"
+},
+{
+"answer": "WC",
+"value": 5203,
+"source": "WC_(rapper)"
+},
+{
+"answer": "Capital Steez",
+"value": 7988,
+"source": "Capital_Steez"
+},
+{
+"answer": "Ace Hood",
+"value": 3955,
+"source": "Ace_Hood"
+},
+{
+"answer": "Lil Loaded",
+"value": 15641,
+"source": "Lil_Loaded"
+},
+{
+"answer": "Travis Thompson",
+"value": null,
+"source": null
+},
+{
+"answer": "The Lonely Island",
+"value": 24256,
+"source": "The_Lonely_Island"
+},
+{
+"answer": "Stefflon Don",
+"value": 10957,
+"source": "Stefflon_Don"
+},
+{
+"answer": "Tom MacDonald",
+"value": 22731,
+"source": "Tom_MacDonald_(rapper)"
+},
+{
+"answer": "Rob49",
+"value": 2561,
+"source": "Rob49"
+},
+{
+"answer": "Icewear Vezzo",
+"value": 2323,
+"source": "Icewear_Vezzo"
+},
+{
+"answer": "Babyface Ray",
+"value": 2281,
+"source": "Babyface_Ray"
+},
+{
+"answer": "Lil Bibby",
+"value": 6504,
+"source": "Lil_Bibby"
+},
+{
+"answer": "No Malice",
+"value": 6731,
+"source": "Malice_(rapper)"
+},
+{
+"answer": "Mellow Man Ace",
+"value": 4754,
+"source": "Mellow_Man_Ace"
+},
+{
+"answer": "Lil Keke",
+"value": 2513,
+"source": "Lil'_Keke"
+},
+{
+"answer": "Fredo Bang",
+"value": 2430,
+"source": "Fredo_Bang"
+},
+{
+"answer": "Armand Hammer",
+"value": 24290,
+"source": "Armand_Hammer"
+},
+{
+"answer": "Dax",
+"value": 20392,
+"source": "Dax_(rapper)"
+},
+{
+"answer": "C. Tangana",
+"value": 10687,
+"source": "C._Tangana"
+},
+{
+"answer": "CL",
+"value": 11708,
+"source": "CL_(rapper)"
+},
+{
+"answer": "La Chat",
+"value": 2594,
+"source": "La_Chat"
+},
+{
+"answer": "Dem Franchize Boyz",
+"value": 2846,
+"source": "Dem_Franchize_Boyz"
+},
+{
+"answer": "Westside Connection",
+"value": 4448,
+"source": "Westside_Connection"
+},
+{
+"answer": "Spice 1",
+"value": 4236,
+"source": "Spice_1"
+},
+{
+"answer": "EarthGang",
+"value": 3063,
+"source": "EarthGang"
+},
+{
+"answer": "Bugzy Malone",
+"value": 9222,
+"source": "Bugzy_Malone"
+},
+{
+"answer": "Baby Tate",
+"value": 2982,
+"source": "Baby_Tate_(rapper)"
+},
+{
+"answer": "Asher Roth",
+"value": 7823,
+"source": "Asher_Roth"
+},
+{
+"answer": "Young Dro",
+"value": 2846,
+"source": "Young_Dro"
+},
+{
+"answer": "Young Gunz",
+"value": 1708,
+"source": "Young_Gunz"
+},
+{
+"answer": "Crucial Conflict",
+"value": 1654,
+"source": "Crucial_Conflict"
+},
+{
+"answer": "Maxo Kream",
+"value": 2280,
+"source": "Maxo_Kream"
+},
+{
+"answer": "Maino",
+"value": 7238,
+"source": "Maino_(rapper)"
+},
+{
+"answer": "Amil",
+"value": 3466,
+"source": "Amil"
+},
+{
+"answer": "IDK",
+"value": 5564,
+"source": "IDK_(rapper)"
+},
+{
+"answer": "Ras Kass",
+"value": 3729,
+"source": "Ras_Kass"
+},
+{
+"answer": "Lute",
+"value": 17125,
+"source": "Lute"
+},
+{
+"answer": "BlocBoy JB",
+"value": 2406,
+"source": "BlocBoy_JB"
+},
+{
+"answer": "K Camp",
+"value": 2804,
+"source": "K_Camp"
+},
+{
+"answer": "Fam-Lay",
+"value": null,
+"source": null
+},
+{
+"answer": "Yungeen Ace",
+"value": 12045,
+"source": "Yungeen_Ace"
+},
+{
+"answer": "Luniz",
+"value": 3944,
+"source": "Luniz"
+},
+{
+"answer": "Jpegmafia",
+"value": 19033,
+"source": "JPEGMafia"
+},
+{
+"answer": "Rich Boy",
+"value": 2501,
+"source": "Rich_Boy"
+},
+{
+"answer": "Dilated Peoples",
+"value": 4006,
+"source": "Dilated_Peoples"
+},
+{
+"answer": "D4L",
+"value": 2389,
+"source": "D4L"
+},
+{
+"answer": "Mozzy",
+"value": 4255,
+"source": "Mozzy"
+},
+{
+"answer": "Famous Dex",
+"value": 4918,
+"source": "Famous_Dex"
+},
+{
+"answer": "Wiley",
+"value": 7296,
+"source": "Wiley_(musician)"
+},
+{
+"answer": "Unk",
+"value": 2591,
+"source": "Unk"
+},
+{
+"answer": "Brockhampton",
+"value": 18469,
+"source": "Brockhampton"
+},
+{
+"answer": "Compton's Most Wanted",
+"value": 3259,
+"source": "Compton's_Most_Wanted"
+},
+{
+"answer": "Mach-Hommy",
+"value": 5937,
+"source": "Mach-Hommy"
+},
+{
+"answer": "Ghetts",
+"value": 7848,
+"source": "Ghetts"
+},
+{
+"answer": "Cochise",
+"value": 10329,
+"source": "Cochise"
+},
+{
+"answer": "Smino",
+"value": 4491,
+"source": "Smino"
+},
+{
+"answer": "Jean Grae",
+"value": 2918,
+"source": "Jean_Grae"
+},
+{
+"answer": "Digga D",
+"value": 7516,
+"source": "Digga_D"
+},
+{
+"answer": "Nappy Roots",
+"value": 4277,
+"source": "Nappy_Roots"
+},
+{
+"answer": "Cassidy",
+"value": 6212,
+"source": "Cassidy_(rapper)"
+},
+{
+"answer": "Andre Nickatina",
+"value": 3405,
+"source": "Andre_Nickatina"
+},
+{
+"answer": "OJ da Juiceman",
+"value": 2116,
+"source": "OJ_da_Juiceman"
+},
+{
+"answer": "Epik High",
+"value": 9173,
+"source": "Epik_High"
+},
+{
+"answer": "Jessi",
+"value": 9123,
+"source": "Jessi_(musician)"
+},
+{
+"answer": "Roscoe Dash",
+"value": 2403,
+"source": "Roscoe_Dash"
+},
+{
+"answer": "Upchurch",
+"value": 4215,
+"source": "Upchurch_(musician)"
+},
+{
+"answer": "Giggs",
+"value": 6638,
+"source": "Giggs_(rapper)"
+},
+{
+"answer": "Schoolly D",
+"value": 5612,
+"source": "Schoolly_D"
+},
+{
+"answer": "Saigon",
+"value": null,
+"source": null
+},
+{
+"answer": "Dorrough",
+"value": 1493,
+"source": "Dorrough"
+},
+{
+"answer": "YBN Nahmir",
+"value": 4048,
+"source": "YBN_Nahmir"
+},
+{
+"answer": "Rich Brian",
+"value": 8264,
+"source": "Rich_Brian"
+},
+{
+"answer": "Kid Frost",
+"value": 3066,
+"source": "Frost_(rapper)"
+},
+{
+"answer": "Domo Genesis",
+"value": 3309,
+"source": "Domo_Genesis"
+},
+{
+"answer": "Travis Porter",
+"value": 1961,
+"source": "Travis_Porter"
+},
+{
+"answer": "Residente",
+"value": 6672,
+"source": "Residente"
+},
+{
+"answer": "AJ Tracey",
+"value": 5744,
+"source": "AJ_Tracey"
+},
+{
+"answer": "Keak da Sneak",
+"value": 2804,
+"source": "Keak_da_Sneak"
+},
+{
+"answer": "Casey Veggies",
+"value": 3307,
+"source": "Casey_Veggies"
+},
+{
+"answer": "Kardinal Offishall",
+"value": 5094,
+"source": "Kardinal_Offishall"
+},
+{
+"answer": "Kur",
+"value": null,
+"source": null
+},
+{
+"answer": "Calboy",
+"value": 3780,
+"source": "Calboy"
+},
+{
+"answer": "Lil Gotit",
+"value": 1726,
+"source": "Lil_Gotit"
+},
+{
+"answer": "Roc Marciano",
+"value": 4357,
+"source": "Roc_Marciano"
+},
+{
+"answer": "JayDaYoungan",
+"value": 9123,
+"source": "JayDaYoungan"
+},
+{
+"answer": "Murs",
+"value": 2939,
+"source": "Murs_(rapper)"
+},
+{
+"answer": "People Under the Stairs",
+"value": 2970,
+"source": "People_Under_the_Stairs"
+},
+{
+"answer": "Tha Alkaholiks",
+"value": 2456,
+"source": "Tha_Alkaholiks"
+},
+{
+"answer": "Shad",
+"value": null,
+"source": null
+},
+{
+"answer": "Tink",
+"value": 2366,
+"source": "Tink_(musician)"
+},
+{
+"answer": "Bahamadia",
+"value": 2214,
+"source": "Bahamadia"
+},
+{
+"answer": "Eladio Carrion",
+"value": 6329,
+"source": "Eladio_Carrión"
+},
+{
+"answer": "Sage the Gemini",
+"value": 3167,
+"source": "Sage_the_Gemini"
+},
+{
+"answer": "Zack Fox",
+"value": 13074,
+"source": "Zack_Fox"
+},
+{
+"answer": "03 Greedo",
+"value": 3084,
+"source": "03_Greedo"
+},
+{
+"answer": "Lil Poppa",
+"value": 8639,
+"source": "Lil_Poppa"
+},
+{
+"answer": "Classified",
+"value": 4718,
+"source": "Classified_(2024_film)"
+},
+{
+"answer": "Trillville",
+"value": 1393,
+"source": "Trillville"
+},
+{
+"answer": "Flatbush Zombies",
+"value": 3861,
+"source": "Flatbush_Zombies"
+},
+{
+"answer": "Lucki",
+"value": 8890,
+"source": "Lucki"
+},
+{
+"answer": "Blu",
+"value": 2739,
+"source": "Blu_(rapper)"
+},
+{
+"answer": "JT Money",
+"value": 1822,
+"source": "JT_Money"
+},
+{
+"answer": "Duke Deuce",
+"value": 1051,
+"source": "Duke_Deuce"
+},
+{
+"answer": "Chip",
+"value": 5003,
+"source": "Chip_(rapper)"
+},
+{
+"answer": "Aminé",
+"value": 10053,
+"source": "Amine"
+},
+{
+"answer": "Al Kapone",
+"value": 1037,
+"source": "Al_Kapone"
+},
+{
+"answer": "Sheff G",
+"value": 3665,
+"source": "Sheff_G"
+},
+{
+"answer": "Goldlink",
+"value": 3398,
+"source": "GoldLink"
+},
+{
+"answer": "Tinchy Stryder",
+"value": 4912,
+"source": "Tinchy_Stryder"
+},
+{
+"answer": "DRAM",
+"value": 3657,
+"source": "DRAM_(musician)"
+},
+{
+"answer": "The Jacka",
+"value": 2383,
+"source": "The_Jacka"
+},
+{
+"answer": "Booba",
+"value": 5882,
+"source": "Booba_(TV_series)"
+},
+{
+"answer": "Lil Tracy",
+"value": 7131,
+"source": "Lil_Tracy"
+},
+{
+"answer": "Lecrae",
+"value": 9970,
+"source": "Lecrae"
+},
+{
+"answer": "Ralo",
+"value": 1452,
+"source": "Ralo"
+},
+{
+"answer": "Lighter Shade of Brown",
+"value": 2394,
+"source": "A_Lighter_Shade_of_Brown"
+},
+{
+"answer": "Kilo Ali",
+"value": 980,
+"source": "Kilo_Ali"
+},
+{
+"answer": "Chinx",
+"value": 3477,
+"source": "Chinx"
+},
+{
+"answer": "P-Lo",
+"value": 2790,
+"source": "P-Lo"
+},
+{
+"answer": "Armani White",
+"value": 1765,
+"source": "Armani_White"
+},
+{
+"answer": "Hilltop Hoods",
+"value": 4935,
+"source": "Hilltop_Hoods"
+},
+{
+"answer": "Shop Boyz",
+"value": 1248,
+"source": "Shop_Boyz"
+},
+{
+"answer": "Colt Ford",
+"value": 2817,
+"source": "Colt_Ford"
+},
+{
+"answer": "Wifisfuneral",
+"value": 1443,
+"source": "Wifisfuneral"
+},
+{
+"answer": "ArrDee",
+"value": 4415,
+"source": "ArrDee"
+},
+{
+"answer": "Haystak",
+"value": 2638,
+"source": "Haystak"
+},
+{
+"answer": "Sleepy Hallow",
+"value": 3120,
+"source": "Sleepy_Hallow"
+},
+{
+"answer": "Joyner Lucas",
+"value": 9387,
+"source": "Joyner_Lucas"
+},
+{
+"answer": "24kGoldn",
+"value": 6244,
+"source": "24kGoldn"
+},
+{
+"answer": "King Tee",
+"value": 2054,
+"source": "King_T"
+},
+{
+"answer": "Hoodrich Pablo Juan",
+"value": 1066,
+"source": "Hoodrich_Pablo_Juan"
+},
+{
+"answer": "Uncle Murda",
+"value": 3391,
+"source": "Uncle_Murda"
+},
+{
+"answer": "AKA",
+"value": 4872,
+"source": "AKA_(rapper)"
+},
+{
+"answer": "Shy Glizzy",
+"value": 2738,
+"source": "Shy_Glizzy"
+},
+{
+"answer": "Yung Bans",
+"value": 949,
+"source": "Yung_Bans"
+},
+{
+"answer": "Lady Leshurr",
+"value": 4221,
+"source": "Lady_Leshurr"
+},
+{
+"answer": "Guapdad 4000",
+"value": 2386,
+"source": "Guapdad_4000"
+},
+{
+"answer": "Dom Kennedy",
+"value": 2204,
+"source": "Dom_Kennedy"
+},
+{
+"answer": "Olamide",
+"value": 4684,
+"source": "Olamide"
+},
+{
+"answer": "Bossman Dlow",
+"value": 6289,
+"source": "BossMan_Dlow"
+},
+{
+"answer": "Leikeli47",
+"value": 1313,
+"source": "Leikeli47"
+},
+{
+"answer": "Kamaiyah",
+"value": 1285,
+"source": "Kamaiyah"
+},
+{
+"answer": "Myke Towers",
+"value": 4058,
+"source": "Myke_Towers"
+},
+{
+"answer": "Dreezy",
+"value": 1265,
+"source": "Dreezy"
+},
+{
+"answer": "Flame",
+"value": 8231,
+"source": "Flame"
+},
+{
+"answer": "Sage Francis",
+"value": 1724,
+"source": "Sage_Francis"
+},
+{
+"answer": "Headie One",
+"value": 3522,
+"source": "Headie_One"
+},
+{
+"answer": "Monaleo",
+"value": 6597,
+"source": "Monaleo"
+},
+{
+"answer": "Skilla Baby",
+"value": 6113,
+"source": "Skilla_Baby"
+},
+{
+"answer": "Mistah F.A.B.",
+"value": 1425,
+"source": "Mistah_F.A.B."
+},
+{
+"answer": "k-os",
+"value": 3201,
+"source": "K-os"
+},
+{
+"answer": "Finesse2tymes",
+"value": 5178,
+"source": "Finesse2tymes"
+},
+{
+"answer": "Ghostemane",
+"value": 9439,
+"source": "Ghostemane"
+},
+{
+"answer": "Rylo Rodriguez",
+"value": 5113,
+"source": "Rylo_Rodriguez"
+},
+{
+"answer": "Messy Marv",
+"value": 1338,
+"source": "Messy_Marv"
+},
+{
+"answer": "clipping.",
+"value": 8344,
+"source": "Clipping_(band)"
+},
+{
+"answer": "Emiway Bantai",
+"value": 4532,
+"source": "Emiway_Bantai"
+},
+{
+"answer": "Awich",
+"value": 4422,
+"source": "Awich"
+},
+{
+"answer": "Mac Mall",
+"value": 1227,
+"source": "Mac_Mall"
+},
+{
+"answer": "Omen",
+"value": 7024,
+"source": "Omen"
+},
+{
+"answer": "BabyTron",
+"value": 5273,
+"source": "BabyTron"
+},
+{
+"answer": "Roots Manuva",
+"value": 3261,
+"source": "Roots_Manuva"
+},
+{
+"answer": "MC Jin",
+"value": 7753,
+"source": "MC_Jin"
+},
+{
+"answer": "Lil Skies",
+"value": 4386,
+"source": "Lil_Skies"
+},
+{
+"answer": "Rhymefest",
+"value": 1954,
+"source": "Rhymefest"
+},
+{
+"answer": "Mick Jenkins",
+"value": 1857,
+"source": "Mick_Jenkins"
+},
+{
+"answer": "Wax",
+"value": 7446,
+"source": "Wax"
+},
+{
+"answer": "Swollen Members",
+"value": 2817,
+"source": "Swollen_Members"
+},
+{
+"answer": "Cowboy Troy",
+"value": 1709,
+"source": "Cowboy_Troy"
+},
+{
+"answer": "Hunxho",
+"value": 4754,
+"source": "Hunxho"
+},
+{
+"answer": "SpotemGottem",
+"value": 4678,
+"source": "SpotemGottem"
+},
+{
+"answer": "Navy Blue",
+"value": 7956,
+"source": "Navy_blue"
+},
+{
+"answer": "KOHH",
+"value": null,
+"source": null
+},
+{
+"answer": "San Quinn",
+"value": 816,
+"source": "San_Quinn"
+},
+{
+"answer": "Ugly God",
+"value": 5062,
+"source": "Ugly_God"
+},
+{
+"answer": "Bizarrap",
+"value": 3381,
+"source": "Bizarrap"
+},
+{
+"answer": "Dumbfoundead",
+"value": 7058,
+"source": "Dumbfoundead"
+},
+{
+"answer": "Tion Wayne",
+"value": 3023,
+"source": "Tion_Wayne"
+},
+{
+"answer": "EST Gee",
+"value": 4010,
+"source": "EST_Gee"
+},
+{
+"answer": "Iamsu!",
+"value": 1361,
+"source": "Iamsu!"
+},
+{
+"answer": "Rowdy Rebel",
+"value": 1881,
+"source": "Rowdy_Rebel"
+},
+{
+"answer": "Boldy James",
+"value": 7363,
+"source": "Boldy_James"
+},
+{
+"answer": "SoFaygo",
+"value": 3901,
+"source": "SoFaygo"
+},
+{
+"answer": "Dreamville",
+"value": 5379,
+"source": "Dreamville_Records"
+},
+{
+"answer": "Iann Dior",
+"value": 3727,
+"source": "Iann_Dior"
+},
+{
+"answer": "Nardo Wick",
+"value": 3755,
+"source": "Nardo_Wick"
+},
+{
+"answer": "Toosii",
+"value": 3757,
+"source": "Toosii"
+},
+{
+"answer": "MC Solaar",
+"value": 2939,
+"source": "MC_Solaar"
+},
+{
+"answer": "Chris Webby",
+"value": 5677,
+"source": "Chris_Webby"
+},
+{
+"answer": "Nasty C",
+"value": 3054,
+"source": "Nasty_C"
+},
+{
+"answer": "Problem",
+"value": 571,
+"source": "Problem_(rapper)"
+},
+{
+"answer": "Big Smo",
+"value": 1210,
+"source": "Big_Smo"
+},
+{
+"answer": "Mike",
+"value": 6347,
+"source": "Mike_(musician)"
+},
+{
+"answer": "Big Boogie",
+"value": null,
+"source": null
+},
+{
+"answer": "Joell Ortiz",
+"value": 1731,
+"source": "Joell_Ortiz"
+},
+{
+"answer": "PNL",
+"value": 2871,
+"source": "PNL_(rap_duo)"
+},
+{
+"answer": "Jackboy",
+"value": null,
+"source": null
+},
+{
+"answer": "RJ",
+"value": 326,
+"source": "RJ"
+},
+{
+"answer": "Skillz",
+"value": 1435,
+"source": "Skillz_(rapper)"
+},
+{
+"answer": "State Property",
+"value": 1888,
+"source": "State_Property_(group)"
+},
+{
+"answer": "Kyle",
+"value": 4750,
+"source": "Kyle_(musician)"
+},
+{
+"answer": "Token",
+"value": 5131,
+"source": "Token_(rapper)"
+},
+{
+"answer": "Troy Ave",
+"value": 1549,
+"source": "Troy_Ave"
+},
+{
+"answer": "Your Old Droog",
+"value": 1645,
+"source": "Your_Old_Droog"
+},
+{
+"answer": "NoCap",
+"value": 3644,
+"source": "NoCap"
+},
+{
+"answer": "Big30",
+"value": 4485,
+"source": "Big30"
+},
+{
+"answer": "Wretch 32",
+"value": 2297,
+"source": "Wretch_32"
+},
+{
+"answer": "Onefour",
+"value": 2485,
+"source": "Onefour"
+},
+{
+"answer": "Maestro Fresh Wes",
+"value": 1880,
+"source": "Maestro_Fresh_Wes"
+},
+{
+"answer": "Rio da Yung OG",
+"value": 3759,
+"source": "Rio_da_Yung_OG"
+},
+{
+"answer": "Stunna 4 Vegas",
+"value": 3343,
+"source": "Stunna_4_Vegas"
+},
+{
+"answer": "Trapboy Freddy",
+"value": null,
+"source": null
+},
+{
+"answer": "Trueno",
+"value": 2518,
+"source": "Trueno_(rapper)"
+},
+{
+"answer": "The Underachievers",
+"value": 1325,
+"source": "The_Underachievers"
+},
+{
+"answer": "Comethazine",
+"value": 3660,
+"source": "Comethazine"
+},
+{
+"answer": "Traphik",
+"value": 4756,
+"source": "Timothy_DeLaGhetto"
+},
+{
+"answer": "Peezy",
+"value": null,
+"source": null
+},
+{
+"answer": "Payroll Giovanni",
+"value": null,
+"source": null
+},
+{
+"answer": "Doughboyz Cashout",
+"value": null,
+"source": null
+},
+{
+"answer": "Pressa",
+"value": 1652,
+"source": "Pressa_(rapper)"
+},
+{
+"answer": "Peedi Crakk",
+"value": 1436,
+"source": "Peedi_Peedi"
+},
+{
+"answer": "Red Cafe",
+"value": 1394,
+"source": "Red_Café"
+},
+{
+"answer": "Nickelus F",
+"value": 737,
+"source": "Nickelus_F"
+},
+{
+"answer": "Lethal Bizzle",
+"value": 2061,
+"source": "Lethal_Bizzle"
+},
+{
+"answer": "Smoke DZA",
+"value": 1388,
+"source": "Smoke_DZA"
+},
+{
+"answer": "Russ Millions",
+"value": 1860,
+"source": "Russ_Millions"
+},
+{
+"answer": "Magoo",
+"value": 335,
+"source": "Magoo_(music_producer)"
+},
+{
+"answer": "Scar Lip",
+"value": null,
+"source": null
+},
+{
+"answer": "Vado",
+"value": 1333,
+"source": "Vado_(rapper)"
+},
+{
+"answer": "Cassper Nyovest",
+"value": 2234,
+"source": "Cassper_Nyovest"
+},
+{
+"answer": "Hoodie Allen",
+"value": 4165,
+"source": "Hoodie_Allen"
+},
+{
+"answer": "Sarkodie",
+"value": 2266,
+"source": "Sarkodie_(rapper)"
+},
+{
+"answer": "Skyzoo",
+"value": 1012,
+"source": "Skyzoo"
+},
+{
+"answer": "Cash Cobain",
+"value": 3219,
+"source": "Cash_Cobain"
+},
+{
+"answer": "Matt Ox",
+"value": 3145,
+"source": "Matt_Ox"
+},
+{
+"answer": "Rome Streetz",
+"value": 4706,
+"source": "Rome_Streetz"
+},
+{
+"answer": "Phyno",
+"value": 2146,
+"source": "Phyno"
+},
+{
+"answer": "Stove God Cooks",
+"value": 4532,
+"source": "Stove_God_Cooks"
+},
+{
+"answer": "Dess Dior",
+"value": null,
+"source": null
+},
+{
+"answer": "MC Chris",
+"value": 4046,
+"source": "MC_Chris"
+},
+{
+"answer": "Orelsan",
+"value": 1880,
+"source": "Orelsan"
+},
+{
+"answer": "Real Boston Richey",
+"value": 2709,
+"source": "Real_Boston_Richey"
+},
+{
+"answer": "Unknown T",
+"value": 1445,
+"source": "Unknown_T"
+},
+{
+"answer": "Molly Brazy",
+"value": null,
+"source": null
+},
+{
+"answer": "Queen Key",
+"value": null,
+"source": null
+},
+{
+"answer": "Pouya",
+"value": 4435,
+"source": "Pouya"
+},
+{
+"answer": "Luh Tyler",
+"value": 2613,
+"source": "Luh_Tyler"
+},
+{
+"answer": "Chella H",
+"value": null,
+"source": null
+},
+{
+"answer": "Rocky Badd",
+"value": null,
+"source": null
+},
+{
+"answer": "Mello Buckzz",
+"value": null,
+"source": null
+},
+{
+"answer": "KenTheMan",
+"value": 3117,
+"source": "KenTheMan"
+},
+{
+"answer": "Injury Reserve",
+"value": 4022,
+"source": "Injury_Reserve"
+},
+{
+"answer": "Big Yavo",
+"value": null,
+"source": null
+},
+{
+"answer": "Ms Banks",
+"value": 1519,
+"source": "Ms_Banks"
+},
+{
+"answer": "Keith Ape",
+"value": 2149,
+"source": "Keith_Ape"
+},
+{
+"answer": "Duki",
+"value": 1600,
+"source": "Duki_(rapper)"
+},
+{
+"answer": "Higher Brothers",
+"value": 2120,
+"source": "Higher_Brothers"
+},
+{
+"answer": "Bas",
+"value": null,
+"source": null
+},
+{
+"answer": "Killy",
+"value": 908,
+"source": "Killy_(rapper)"
+},
+{
+"answer": "IAM",
+"value": 1617,
+"source": "IAM_(band)"
+},
+{
+"answer": "Jay Worthy",
+"value": 4139,
+"source": "Jay_Worthy"
+},
+{
+"answer": "Bliss n Eso",
+"value": 1388,
+"source": "Bliss_n_Eso"
+},
+{
+"answer": "Mike Stud",
+"value": 3441,
+"source": "Mike_Stud"
+},
+{
+"answer": "Veeze",
+"value": 2441,
+"source": "Veeze"
+},
+{
+"answer": "Renni Rucci",
+"value": 2780,
+"source": "Renni_Rucci"
+},
+{
+"answer": "Karrahbooo",
+"value": 2626,
+"source": "Karrahbooo"
+},
+{
+"answer": "Lola Brooke",
+"value": 2522,
+"source": "Lola_Brooke"
+},
+{
+"answer": "M.I Abaga",
+"value": 1531,
+"source": "M.I_Abaga"
+},
+{
+"answer": "Sho Madjozi",
+"value": 1513,
+"source": "Sho_Madjozi"
+},
+{
+"answer": "Falz",
+"value": 1505,
+"source": "Falz"
+},
+{
+"answer": "Dok2",
+"value": 1570,
+"source": "Dok2"
+},
+{
+"answer": "Watsky",
+"value": 3155,
+"source": "George_Watsky"
+},
+{
+"answer": "YTB Fatt",
+"value": 2630,
+"source": "YTB_Fatt"
+},
+{
+"answer": "Hotboii",
+"value": 1737,
+"source": "Hotboii"
+},
+{
+"answer": "Nekfeu",
+"value": 1188,
+"source": "Nekfeu"
+},
+{
+"answer": "Open Mike Eagle",
+"value": 3144,
+"source": "Open_Mike_Eagle"
+},
+{
+"answer": "Morray",
+"value": 1636,
+"source": "Morray"
+},
+{
+"answer": "Andy Mineo",
+"value": 2588,
+"source": "Andy_Mineo"
+},
+{
+"answer": "Futuristic",
+"value": null,
+"source": null
+},
+{
+"answer": "Beenzino",
+"value": 1356,
+"source": "Beenzino"
+},
+{
+"answer": "Cuban Doll",
+"value": 2320,
+"source": "Cuban_Doll"
+},
+{
+"answer": "Spinabenz",
+"value": 1700,
+"source": "Spinabenz"
+},
+{
+"answer": "Cam Meekins",
+"value": null,
+"source": null
+},
+{
+"answer": "Huey Mack",
+"value": null,
+"source": null
+},
+{
+"answer": "Xavier Wulf",
+"value": 3365,
+"source": "Xavier_Wulf"
+},
+{
+"answer": "KB",
+"value": 2439,
+"source": "KB_(rapper)"
+},
+{
+"answer": "City Morgue",
+"value": 3265,
+"source": "City_Morgue"
+},
+{
+"answer": "NTM",
+"value": 64,
+"source": "NTM"
+},
+{
+"answer": "Tobi Lou",
+"value": 2873,
+"source": "Tobi_Lou"
+},
+{
+"answer": "Enchanting",
+"value": 2103,
+"source": "Enchanting_(rapper)"
+},
+{
+"answer": "Erica Banks",
+"value": 1957,
+"source": "Erica_Banks"
+},
+{
+"answer": "Khaligraph Jones",
+"value": 620,
+"source": "Khaligraph_Jones"
+},
+{
+"answer": "Mega Ran",
+"value": null,
+"source": null
+},
+{
+"answer": "Kaliii",
+"value": 1844,
+"source": "Kaliii"
+},
+{
+"answer": "Teejayx6",
+"value": 1598,
+"source": "Teejayx6"
+},
+{
+"answer": "Fat Nick",
+"value": 2912,
+"source": "Fat_Nick"
+},
+{
+"answer": "Hulvey",
+"value": 2215,
+"source": "Hulvey"
+},
+{
+"answer": "Anycia",
+"value": 1639,
+"source": "Anycia"
+},
+{
+"answer": "Lady London",
+"value": 1532,
+"source": "Lady_London"
+},
+{
+"answer": "Sammy Adams",
+"value": 2213,
+"source": "Sammy_Adams"
+},
+{
+"answer": "Elucid",
+"value": 2463,
+"source": "Elucid"
+},
+{
+"answer": "Trip Lee",
+"value": 1755,
+"source": "Trip_Lee"
+},
+{
+"answer": "Scarlxrd",
+"value": 2428,
+"source": "Scarlxrd"
+},
+{
+"answer": "Wiki",
+"value": null,
+"source": null
+},
+{
+"answer": "Lakeyah",
+"value": 1301,
+"source": "Lakeyah"
+},
+{
+"answer": "Dee-1",
+"value": 1689,
+"source": "Dee-1"
+},
+{
+"answer": "Night Lovell",
+"value": 2324,
+"source": "Night_Lovell"
+},
+{
+"answer": "Duckwrth",
+"value": 2085,
+"source": "Duckwrth"
+},
+{
+"answer": "Valee",
+"value": 436,
+"source": "Valee"
+},
+{
+"answer": "Chris Travis",
+"value": 2122,
+"source": "Chris_Travis"
+},
+{
+"answer": "Sleazyworld Go",
+"value": 1226,
+"source": "SleazyWorld_Go"
+},
+{
+"answer": "Lil Double 0",
+"value": 1074,
+"source": "Lil_Double_0"
+},
+{
+"answer": "Maiya the Don",
+"value": 533,
+"source": "Maiya_the_Don"
+},
+{
+"answer": "Katie Got Bandz",
+"value": 699,
+"source": "Katie_Got_Bandz"
+},
+{
+"answer": "MC Frontalot",
+"value": 1502,
+"source": "MC_Frontalot"
+},
+{
+"answer": "Sasha Go Hard",
+"value": 553,
+"source": "Sasha_Go_Hard"
+},
+{
+"answer": "Cozz",
+"value": 805,
+"source": "Cozz"
+},
+{
+"answer": "Tedashii",
+"value": 868,
+"source": "Tedashii"
+},
+{
+"answer": "Da' T.R.U.T.H.",
+"value": 715,
+"source": "Da'_T.R.U.T.H."
+},
+{
+"answer": "Sho Baraka",
+"value": 568,
+"source": "Sho_Baraka"
+},
+{
+"answer": "Quelle Chris",
+"value": 1212,
+"source": "Quelle_Chris"
+},
+{
+"answer": "Ramirez",
+"value": 1273,
+"source": "Ramirez_(rapper)"
+},
+{
+"answer": "Pink Siifu",
+"value": 945,
+"source": "Pink_Siifu"
+},
+{
+"answer": "Topaz Jones",
+"value": 257,
+"source": "Topaz_Jones"
+},
+{
+"answer": "Medhane",
+"value": 157,
+"source": "Medhane"
+}
+]
+}

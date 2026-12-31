@@ -1,0 +1,1601 @@
+{
+"question": "Name an NBA forward or center, past or present (big men and wings, not guards)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "LeBron James",
+"value": 408342,
+"source": "LeBron_James"
+},
+{
+"answer": "Shaquille O'Neal",
+"value": 228350,
+"source": "Shaquille_O'Neal"
+},
+{
+"answer": "Kevin Durant",
+"value": 136011,
+"source": "Kevin_Durant"
+},
+{
+"answer": "Giannis Antetokounmpo",
+"value": 134075,
+"source": "Giannis_Antetokounmpo"
+},
+{
+"answer": "Larry Bird",
+"value": 119667,
+"source": "Larry_Bird"
+},
+{
+"answer": "Kareem Abdul-Jabbar",
+"value": 119085,
+"source": "Kareem_Abdul-Jabbar"
+},
+{
+"answer": "Victor Wembanyama",
+"value": 251419,
+"source": "Victor_Wembanyama"
+},
+{
+"answer": "Wilt Chamberlain",
+"value": 111784,
+"source": "Wilt_Chamberlain"
+},
+{
+"answer": "Nikola Jokic",
+"value": 94783,
+"source": "Nikola_Jokić"
+},
+{
+"answer": "Kawhi Leonard",
+"value": 94510,
+"source": "Kawhi_Leonard"
+},
+{
+"answer": "Dennis Rodman",
+"value": 118487,
+"source": "Dennis_Rodman"
+},
+{
+"answer": "Charles Barkley",
+"value": 81136,
+"source": "Charles_Barkley"
+},
+{
+"answer": "Jayson Tatum",
+"value": 77003,
+"source": "Jayson_Tatum"
+},
+{
+"answer": "Tim Duncan",
+"value": 56138,
+"source": "Tim_Duncan"
+},
+{
+"answer": "Carmelo Anthony",
+"value": 83729,
+"source": "Carmelo_Anthony"
+},
+{
+"answer": "Karl Malone",
+"value": 70990,
+"source": "Karl_Malone"
+},
+{
+"answer": "Anthony Davis",
+"value": 62978,
+"source": "Anthony_Davis"
+},
+{
+"answer": "Joel Embiid",
+"value": 59311,
+"source": "Joel_Embiid"
+},
+{
+"answer": "Kevin Garnett",
+"value": 56369,
+"source": "Kevin_Garnett"
+},
+{
+"answer": "Scottie Pippen",
+"value": 64280,
+"source": "Scottie_Pippen"
+},
+{
+"answer": "Yao Ming",
+"value": 73251,
+"source": "Yao_Ming"
+},
+{
+"answer": "Bill Russell",
+"value": 58746,
+"source": "Bill_Russell"
+},
+{
+"answer": "Paul George",
+"value": 92130,
+"source": "Paul_George"
+},
+{
+"answer": "Hakeem Olajuwon",
+"value": 57585,
+"source": "Hakeem_Olajuwon"
+},
+{
+"answer": "Dirk Nowitzki",
+"value": 45571,
+"source": "Dirk_Nowitzki"
+},
+{
+"answer": "Blake Griffin",
+"value": 85058,
+"source": "Blake_Griffin"
+},
+{
+"answer": "Draymond Green",
+"value": 60638,
+"source": "Draymond_Green"
+},
+{
+"answer": "Kevin Love",
+"value": 68620,
+"source": "Kevin_Love"
+},
+{
+"answer": "Dwight Howard",
+"value": 49297,
+"source": "Dwight_Howard"
+},
+{
+"answer": "Zion Williamson",
+"value": 49503,
+"source": "Zion_Williamson"
+},
+{
+"answer": "Jimmy Butler",
+"value": 52142,
+"source": "Jimmy_Butler"
+},
+{
+"answer": "Julius Erving",
+"value": 40252,
+"source": "Julius_Erving"
+},
+{
+"answer": "Patrick Ewing",
+"value": 38474,
+"source": "Patrick_Ewing"
+},
+{
+"answer": "Lamar Odom",
+"value": 114751,
+"source": "Lamar_Odom"
+},
+{
+"answer": "Chris Bosh",
+"value": 37573,
+"source": "Chris_Bosh"
+},
+{
+"answer": "David Robinson",
+"value": 32266,
+"source": "David_Robinson"
+},
+{
+"answer": "Karl-Anthony Towns",
+"value": 104982,
+"source": "Karl-Anthony_Towns"
+},
+{
+"answer": "Amar'e Stoudemire",
+"value": 34387,
+"source": "Amar'e_Stoudemire"
+},
+{
+"answer": "Bill Walton",
+"value": 35452,
+"source": "Bill_Walton"
+},
+{
+"answer": "Pau Gasol",
+"value": 30585,
+"source": "Pau_Gasol"
+},
+{
+"answer": "Moses Malone",
+"value": 31701,
+"source": "Moses_Malone"
+},
+{
+"answer": "Dikembe Mutombo",
+"value": 34871,
+"source": "Dikembe_Mutombo"
+},
+{
+"answer": "Paul Pierce",
+"value": 25894,
+"source": "Paul_Pierce"
+},
+{
+"answer": "Grant Hill",
+"value": 29281,
+"source": "Grant_Hill"
+},
+{
+"answer": "Bam Adebayo",
+"value": 50681,
+"source": "Bam_Adebayo"
+},
+{
+"answer": "Metta World Peace",
+"value": 39365,
+"source": "Metta_Sandiford-Artest"
+},
+{
+"answer": "Rudy Gobert",
+"value": 46090,
+"source": "Rudy_Gobert"
+},
+{
+"answer": "Jaylen Brown",
+"value": 94220,
+"source": "Jaylen_Brown"
+},
+{
+"answer": "Ben Wallace",
+"value": 30661,
+"source": "Ben_Wallace_(basketball)"
+},
+{
+"answer": "Chris Webber",
+"value": 23502,
+"source": "Chris_Webber"
+},
+{
+"answer": "Manute Bol",
+"value": 38268,
+"source": "Manute_Bol"
+},
+{
+"answer": "OG Anunoby",
+"value": 56919,
+"source": "OG_Anunoby"
+},
+{
+"answer": "Marc Gasol",
+"value": 20463,
+"source": "Marc_Gasol"
+},
+{
+"answer": "Shawn Kemp",
+"value": 24140,
+"source": "Shawn_Kemp"
+},
+{
+"answer": "Rasheed Wallace",
+"value": 23086,
+"source": "Rasheed_Wallace"
+},
+{
+"answer": "Robert Horry",
+"value": 24817,
+"source": "Robert_Horry"
+},
+{
+"answer": "Kyle Kuzma",
+"value": 35379,
+"source": "Kyle_Kuzma"
+},
+{
+"answer": "Dominique Wilkins",
+"value": 19596,
+"source": "Dominique_Wilkins"
+},
+{
+"answer": "Robert Parish",
+"value": 19974,
+"source": "Robert_Parish"
+},
+{
+"answer": "Carlos Boozer",
+"value": 34620,
+"source": "Carlos_Boozer"
+},
+{
+"answer": "Domantas Sabonis",
+"value": 26008,
+"source": "Domantas_Sabonis"
+},
+{
+"answer": "Alonzo Mourning",
+"value": 21366,
+"source": "Alonzo_Mourning"
+},
+{
+"answer": "Bob McAdoo",
+"value": 20300,
+"source": "Bob_McAdoo"
+},
+{
+"answer": "DeMarcus Cousins",
+"value": 34912,
+"source": "DeMarcus_Cousins"
+},
+{
+"answer": "Scottie Barnes",
+"value": 32708,
+"source": "Scottie_Barnes"
+},
+{
+"answer": "James Worthy",
+"value": 18002,
+"source": "James_Worthy"
+},
+{
+"answer": "Al Horford",
+"value": 26928,
+"source": "Al_Horford"
+},
+{
+"answer": "Kevin McHale",
+"value": 17524,
+"source": "Kevin_McHale_(basketball)"
+},
+{
+"answer": "Elgin Baylor",
+"value": 17052,
+"source": "Elgin_Baylor"
+},
+{
+"answer": "Shawn Bradley",
+"value": 24041,
+"source": "Shawn_Bradley"
+},
+{
+"answer": "Charles Oakley",
+"value": 18649,
+"source": "Charles_Oakley"
+},
+{
+"answer": "Arvydas Sabonis",
+"value": 21581,
+"source": "Arvydas_Sabonis"
+},
+{
+"answer": "Cooper Flagg",
+"value": 113867,
+"source": "Cooper_Flagg"
+},
+{
+"answer": "Andre Iguodala",
+"value": 24697,
+"source": "Andre_Iguodala"
+},
+{
+"answer": "Brandon Ingram",
+"value": 26729,
+"source": "Brandon_Ingram"
+},
+{
+"answer": "George Mikan",
+"value": 15678,
+"source": "George_Mikan"
+},
+{
+"answer": "Bill Laimbeer",
+"value": 18183,
+"source": "Bill_Laimbeer"
+},
+{
+"answer": "Franz Wagner",
+"value": 24840,
+"source": "Franz_Wagner"
+},
+{
+"answer": "Peja Stojakovic",
+"value": 20324,
+"source": "Peja_Stojaković"
+},
+{
+"answer": "Gheorghe Muresan",
+"value": 20120,
+"source": "Gheorghe_Mureșan"
+},
+{
+"answer": "Kurt Rambis",
+"value": 16983,
+"source": "Kurt_Rambis"
+},
+{
+"answer": "Kristaps Porzingis",
+"value": 39804,
+"source": "Kristaps_Porziņģis"
+},
+{
+"answer": "DeAndre Jordan",
+"value": 17869,
+"source": "DeAndre_Jordan"
+},
+{
+"answer": "Paolo Banchero",
+"value": 21627,
+"source": "Paolo_Banchero"
+},
+{
+"answer": "Christian Laettner",
+"value": 19306,
+"source": "Christian_Laettner"
+},
+{
+"answer": "Toni Kukoc",
+"value": 15065,
+"source": "Toni_Kukoč"
+},
+{
+"answer": "Larry Johnson",
+"value": 13645,
+"source": "Larry_Johnson_(basketball,_born_1969)"
+},
+{
+"answer": "Joakim Noah",
+"value": 18616,
+"source": "Joakim_Noah"
+},
+{
+"answer": "Horace Grant",
+"value": 13597,
+"source": "Horace_Grant"
+},
+{
+"answer": "Julius Randle",
+"value": 31063,
+"source": "Julius_Randle"
+},
+{
+"answer": "Chet Holmgren",
+"value": 19770,
+"source": "Chet_Holmgren"
+},
+{
+"answer": "Amen Thompson",
+"value": 28578,
+"source": "Amen_Thompson"
+},
+{
+"answer": "Pascal Siakam",
+"value": 18769,
+"source": "Pascal_Siakam"
+},
+{
+"answer": "Michael Porter Jr.",
+"value": 34079,
+"source": "Michael_Porter_Jr."
+},
+{
+"answer": "Tacko Fall",
+"value": 35282,
+"source": "Tacko_Fall"
+},
+{
+"answer": "Andrew Bynum",
+"value": 13361,
+"source": "Andrew_Bynum"
+},
+{
+"answer": "Isaiah Hartenstein",
+"value": 25739,
+"source": "Isaiah_Hartenstein"
+},
+{
+"answer": "Wes Unseld",
+"value": 11107,
+"source": "Wes_Unseld"
+},
+{
+"answer": "Bob Pettit",
+"value": 10704,
+"source": "Bob_Pettit"
+},
+{
+"answer": "Dave Cowens",
+"value": 10871,
+"source": "Dave_Cowens"
+},
+{
+"answer": "Udonis Haslem",
+"value": 12851,
+"source": "Udonis_Haslem"
+},
+{
+"answer": "Chris Andersen",
+"value": 12842,
+"source": "Chris_Andersen"
+},
+{
+"answer": "Elvin Hayes",
+"value": 10440,
+"source": "Elvin_Hayes"
+},
+{
+"answer": "Luc Longley",
+"value": 11457,
+"source": "Luc_Longley"
+},
+{
+"answer": "Alperen Sengun",
+"value": 30673,
+"source": "Alperen_Şengün"
+},
+{
+"answer": "Michael Beasley",
+"value": 33733,
+"source": "Michael_Beasley"
+},
+{
+"answer": "Andrew Wiggins",
+"value": 30412,
+"source": "Andrew_Wiggins"
+},
+{
+"answer": "Steven Adams",
+"value": 25370,
+"source": "Steven_Adams"
+},
+{
+"answer": "Zach Randolph",
+"value": 14249,
+"source": "Zach_Randolph"
+},
+{
+"answer": "Bill Bradley",
+"value": 18958,
+"source": "Bill_Bradley"
+},
+{
+"answer": "Mikal Bridges",
+"value": 25244,
+"source": "Mikal_Bridges"
+},
+{
+"answer": "Tyson Chandler",
+"value": 11458,
+"source": "Tyson_Chandler"
+},
+{
+"answer": "Vlade Divac",
+"value": 12348,
+"source": "Vlade_Divac"
+},
+{
+"answer": "Naz Reid",
+"value": 20460,
+"source": "Naz_Reid"
+},
+{
+"answer": "Zach Edey",
+"value": 25582,
+"source": "Zach_Edey"
+},
+{
+"answer": "Evan Mobley",
+"value": 14826,
+"source": "Evan_Mobley"
+},
+{
+"answer": "Richard Jefferson",
+"value": 16048,
+"source": "Richard_Jefferson"
+},
+{
+"answer": "Spencer Haywood",
+"value": 33055,
+"source": "Spencer_Haywood"
+},
+{
+"answer": "Aaron Gordon",
+"value": 22291,
+"source": "Aaron_Gordon"
+},
+{
+"answer": "Brook Lopez",
+"value": 20395,
+"source": "Brook_Lopez"
+},
+{
+"answer": "Serge Ibaka",
+"value": 14184,
+"source": "Serge_Ibaka"
+},
+{
+"answer": "Boban Marjanovic",
+"value": 24127,
+"source": "Boban_Marjanović"
+},
+{
+"answer": "Chris Mullin",
+"value": 16577,
+"source": "Chris_Mullin"
+},
+{
+"answer": "Jaren Jackson Jr.",
+"value": 12972,
+"source": "Jaren_Jackson_Jr."
+},
+{
+"answer": "Rick Mahorn",
+"value": 8851,
+"source": "Rick_Mahorn"
+},
+{
+"answer": "Detlef Schrempf",
+"value": 10169,
+"source": "Detlef_Schrempf"
+},
+{
+"answer": "Enes Kanter Freedom",
+"value": 34809,
+"source": "Enes_Kanter_Freedom"
+},
+{
+"answer": "LaMarcus Aldridge",
+"value": 10965,
+"source": "LaMarcus_Aldridge"
+},
+{
+"answer": "Shareef Abdur-Rahim",
+"value": 10608,
+"source": "Shareef_Abdur-Rahim"
+},
+{
+"answer": "Nikola Vucevic",
+"value": 18448,
+"source": "Nikola_Vučević"
+},
+{
+"answer": "Lauri Markkanen",
+"value": 18332,
+"source": "Lauri_Markkanen"
+},
+{
+"answer": "Artis Gilmore",
+"value": 7797,
+"source": "Artis_Gilmore"
+},
+{
+"answer": "Willis Reed",
+"value": 7633,
+"source": "Willis_Reed"
+},
+{
+"answer": "Tristan Thompson",
+"value": 47694,
+"source": "Tristan_Thompson"
+},
+{
+"answer": "Greg Oden",
+"value": 20212,
+"source": "Greg_Oden"
+},
+{
+"answer": "Shawn Marion",
+"value": 11618,
+"source": "Shawn_Marion"
+},
+{
+"answer": "Rui Hachimura",
+"value": 30875,
+"source": "Rui_Hachimura"
+},
+{
+"answer": "Shane Battier",
+"value": 8362,
+"source": "Shane_Battier"
+},
+{
+"answer": "John Havlicek",
+"value": 22233,
+"source": "John_Havlicek"
+},
+{
+"answer": "A.C. Green",
+"value": 8208,
+"source": "A._C._Green"
+},
+{
+"answer": "Juwan Howard",
+"value": 12477,
+"source": "Juwan_Howard"
+},
+{
+"answer": "Brian Scalabrine",
+"value": 15162,
+"source": "Brian_Scalabrine"
+},
+{
+"answer": "Tobias Harris",
+"value": 17541,
+"source": "Tobias_Harris"
+},
+{
+"answer": "Anthony Bennett",
+"value": 18761,
+"source": "Anthony_Bennett_(basketball)"
+},
+{
+"answer": "Harrison Barnes",
+"value": 17237,
+"source": "Harrison_Barnes"
+},
+{
+"answer": "Brandon Miller",
+"value": 13679,
+"source": "Brandon_Miller_(basketball,_born_2002)"
+},
+{
+"answer": "Brad Daugherty",
+"value": 8365,
+"source": "Brad_Daugherty"
+},
+{
+"answer": "Elton Brand",
+"value": 8480,
+"source": "Elton_Brand"
+},
+{
+"answer": "Hedo Turkoglu",
+"value": 10145,
+"source": "Hedo_Türkoğlu"
+},
+{
+"answer": "Luol Deng",
+"value": 8576,
+"source": "Luol_Deng"
+},
+{
+"answer": "Myles Turner",
+"value": 14614,
+"source": "Myles_Turner"
+},
+{
+"answer": "Gordon Hayward",
+"value": 15504,
+"source": "Gordon_Hayward"
+},
+{
+"answer": "Khris Middleton",
+"value": 14909,
+"source": "Khris_Middleton"
+},
+{
+"answer": "Tayshaun Prince",
+"value": 9945,
+"source": "Tayshaun_Prince"
+},
+{
+"answer": "Jonas Valanciunas",
+"value": 12041,
+"source": "Jonas_Valančiūnas"
+},
+{
+"answer": "Andrew Bogut",
+"value": 11112,
+"source": "Andrew_Bogut"
+},
+{
+"answer": "Jaden McDaniels",
+"value": 23061,
+"source": "Jaden_McDaniels"
+},
+{
+"answer": "Andre Drummond",
+"value": 27982,
+"source": "Andre_Drummond"
+},
+{
+"answer": "Andrei Kirilenko",
+"value": 8730,
+"source": "Andrei_Kirilenko"
+},
+{
+"answer": "Antawn Jamison",
+"value": 7564,
+"source": "Antawn_Jamison"
+},
+{
+"answer": "Bobby Portis",
+"value": 11216,
+"source": "Bobby_Portis"
+},
+{
+"answer": "Jerami Grant",
+"value": 11009,
+"source": "Jerami_Grant"
+},
+{
+"answer": "Caron Butler",
+"value": 10180,
+"source": "Caron_Butler"
+},
+{
+"answer": "Glenn Robinson",
+"value": 7393,
+"source": "Glenn_Robinson"
+},
+{
+"answer": "Jermaine O'Neal",
+"value": 14850,
+"source": "Jermaine_O'Neal"
+},
+{
+"answer": "Zaccharie Risacher",
+"value": 40630,
+"source": "Zaccharie_Risacher"
+},
+{
+"answer": "Kwame Brown",
+"value": 13702,
+"source": "Kwame_Brown"
+},
+{
+"answer": "Antoine Walker",
+"value": 9611,
+"source": "Antoine_Walker"
+},
+{
+"answer": "Rick Barry",
+"value": 15948,
+"source": "Rick_Barry"
+},
+{
+"answer": "Deandre Ayton",
+"value": 24381,
+"source": "Deandre_Ayton"
+},
+{
+"answer": "Josh Smith",
+"value": 8312,
+"source": "Josh_Smith"
+},
+{
+"answer": "Ivica Zubac",
+"value": 10286,
+"source": "Ivica_Zubac"
+},
+{
+"answer": "Glen Rice",
+"value": 8418,
+"source": "Glen_Rice"
+},
+{
+"answer": "Mitchell Robinson",
+"value": 19575,
+"source": "Mitchell_Robinson"
+},
+{
+"answer": "Trevor Ariza",
+"value": 9414,
+"source": "Trevor_Ariza"
+},
+{
+"answer": "Kenyon Martin",
+"value": 12644,
+"source": "Kenyon_Martin"
+},
+{
+"answer": "Darko Milicic",
+"value": 11683,
+"source": "Darko_Miličić"
+},
+{
+"answer": "Jamaal Wilkes",
+"value": 7710,
+"source": "Jamaal_Wilkes"
+},
+{
+"answer": "Mo Bamba",
+"value": 21039,
+"source": "Mo_Bamba"
+},
+{
+"answer": "P.j. Tucker",
+"value": 8524,
+"source": "P._J._Tucker"
+},
+{
+"answer": "Ralph Sampson",
+"value": 14175,
+"source": "Ralph_Sampson"
+},
+{
+"answer": "Walker Kessler",
+"value": 17252,
+"source": "Walker_Kessler"
+},
+{
+"answer": "Adrian Dantley",
+"value": 11871,
+"source": "Adrian_Dantley"
+},
+{
+"answer": "Tom Heinsohn",
+"value": 7488,
+"source": "Tom_Heinsohn"
+},
+{
+"answer": "Derrick Coleman",
+"value": 7033,
+"source": "Derrick_Coleman"
+},
+{
+"answer": "Tiago Splitter",
+"value": 24254,
+"source": "Tiago_Splitter"
+},
+{
+"answer": "JaVale McGee",
+"value": 18337,
+"source": "JaVale_McGee"
+},
+{
+"answer": "Rudy Gay",
+"value": 7667,
+"source": "Rudy_Gay"
+},
+{
+"answer": "Mark Eaton",
+"value": 12613,
+"source": "Mark_Eaton"
+},
+{
+"answer": "Jarrett Allen",
+"value": 8511,
+"source": "Jarrett_Allen"
+},
+{
+"answer": "Danny Granger",
+"value": 6418,
+"source": "Danny_Granger"
+},
+{
+"answer": "Rik Smits",
+"value": 4829,
+"source": "Rik_Smits"
+},
+{
+"answer": "Ausar Thompson",
+"value": 23488,
+"source": "Ausar_Thompson"
+},
+{
+"answer": "Jabari Parker",
+"value": 12854,
+"source": "Jabari_Parker"
+},
+{
+"answer": "Bernard King",
+"value": 9552,
+"source": "Bernard_King"
+},
+{
+"answer": "Anthony Mason",
+"value": 6452,
+"source": "Anthony_Mason_(basketball)"
+},
+{
+"answer": "Billy Cunningham",
+"value": 6537,
+"source": "Billy_Cunningham"
+},
+{
+"answer": "Bob Lanier",
+"value": 6131,
+"source": "Bob_Lanier"
+},
+{
+"answer": "Jamal Mashburn",
+"value": 6394,
+"source": "Jamal_Mashburn"
+},
+{
+"answer": "Alex Sarr",
+"value": 20701,
+"source": "Alex_Sarr"
+},
+{
+"answer": "Mike Miller",
+"value": 7067,
+"source": "Mike_Miller_(basketball,_born_1980)"
+},
+{
+"answer": "Kendrick Perkins",
+"value": 14292,
+"source": "Kendrick_Perkins"
+},
+{
+"answer": "John Salley",
+"value": 16319,
+"source": "John_Salley"
+},
+{
+"answer": "Jason Collins",
+"value": 24243,
+"source": "Jason_Collins"
+},
+{
+"answer": "Al Jefferson",
+"value": 6248,
+"source": "Al_Jefferson"
+},
+{
+"answer": "Sam Bowie",
+"value": 9743,
+"source": "Sam_Bowie"
+},
+{
+"answer": "Danilo Gallinari",
+"value": 12301,
+"source": "Danilo_Gallinari"
+},
+{
+"answer": "Dolph Schayes",
+"value": 5829,
+"source": "Dolph_Schayes"
+},
+{
+"answer": "David West",
+"value": 4940,
+"source": "David_West_(basketball)"
+},
+{
+"answer": "Vin Baker",
+"value": 5681,
+"source": "Vin_Baker"
+},
+{
+"answer": "Jae Crowder",
+"value": 11228,
+"source": "Jae_Crowder"
+},
+{
+"answer": "Clint Capela",
+"value": 6662,
+"source": "Clint_Capela"
+},
+{
+"answer": "Bruce Bowen",
+"value": 4738,
+"source": "Bruce_Bowen"
+},
+{
+"answer": "Montrezl Harrell",
+"value": 9863,
+"source": "Montrezl_Harrell"
+},
+{
+"answer": "Boris Diaw",
+"value": 5689,
+"source": "Boris_Diaw"
+},
+{
+"answer": "Danny Manning",
+"value": 5108,
+"source": "Danny_Manning"
+},
+{
+"answer": "Jabari Smith Jr.",
+"value": 16474,
+"source": "Jabari_Smith_Jr."
+},
+{
+"answer": "Paul Millsap",
+"value": 5186,
+"source": "Paul_Millsap"
+},
+{
+"answer": "Kevin Willis",
+"value": 8343,
+"source": "Kevin_Willis"
+},
+{
+"answer": "Alex English",
+"value": 6904,
+"source": "Alex_English"
+},
+{
+"answer": "Taj Gibson",
+"value": 9498,
+"source": "Taj_Gibson"
+},
+{
+"answer": "Marcus Camby",
+"value": 8236,
+"source": "Marcus_Camby"
+},
+{
+"answer": "Keegan Murray",
+"value": 8651,
+"source": "Keegan_Murray"
+},
+{
+"answer": "Nicolas Batum",
+"value": 9135,
+"source": "Nicolas_Batum"
+},
+{
+"answer": "Bison Dele",
+"value": 16107,
+"source": "Bison_Dele"
+},
+{
+"answer": "Mark Aguirre",
+"value": 6558,
+"source": "Mark_Aguirre"
+},
+{
+"answer": "Adam Morrison",
+"value": 9511,
+"source": "Adam_Morrison"
+},
+{
+"answer": "Joe Smith",
+"value": 9337,
+"source": "Joe_Smith_(basketball)"
+},
+{
+"answer": "Nate Thurmond",
+"value": 6740,
+"source": "Nate_Thurmond"
+},
+{
+"answer": "Zydrunas Ilgauskas",
+"value": 10017,
+"source": "Zydrunas_Ilgauskas"
+},
+{
+"answer": "Antonio McDyess",
+"value": 6172,
+"source": "Antonio_McDyess"
+},
+{
+"answer": "Glen Davis",
+"value": 8957,
+"source": "Glen_Davis_(basketball)"
+},
+{
+"answer": "Connie Hawkins",
+"value": 6503,
+"source": "Connie_Hawkins"
+},
+{
+"answer": "Kelly Olynyk",
+"value": 13543,
+"source": "Kelly_Olynyk"
+},
+{
+"answer": "Tom Chambers",
+"value": 5999,
+"source": "Tom_Chambers_(basketball)"
+},
+{
+"answer": "Bryant Reeves",
+"value": 3849,
+"source": "Bryant_Reeves"
+},
+{
+"answer": "Jusuf Nurkic",
+"value": 8628,
+"source": "Jusuf_Nurkić"
+},
+{
+"answer": "Jerry Lucas",
+"value": 6127,
+"source": "Jerry_Lucas"
+},
+{
+"answer": "Jack Sikma",
+"value": 6214,
+"source": "Jack_Sikma"
+},
+{
+"answer": "Eddy Curry",
+"value": 6828,
+"source": "Eddy_Curry"
+},
+{
+"answer": "Dereck Lively II",
+"value": 7405,
+"source": "Dereck_Lively_II"
+},
+{
+"answer": "Bill Cartwright",
+"value": 6207,
+"source": "Bill_Cartwright"
+},
+{
+"answer": "Keith Van Horn",
+"value": 6600,
+"source": "Keith_Van_Horn"
+},
+{
+"answer": "Nene",
+"value": 8467,
+"source": "Nene_(bird)"
+},
+{
+"answer": "Donovan Clingan",
+"value": 11260,
+"source": "Donovan_Clingan"
+},
+{
+"answer": "Emeka Okafor",
+"value": 6539,
+"source": "Emeka_Okafor"
+},
+{
+"answer": "Dave DeBusschere",
+"value": 5663,
+"source": "Dave_DeBusschere"
+},
+{
+"answer": "Hassan Whiteside",
+"value": 7944,
+"source": "Hassan_Whiteside"
+},
+{
+"answer": "Sam Perkins",
+"value": 6180,
+"source": "Sam_Perkins"
+},
+{
+"answer": "Hasheem Thabeet",
+"value": 6890,
+"source": "Hasheem_Thabeet"
+},
+{
+"answer": "Clifford Robinson",
+"value": 8182,
+"source": "Clifford_Robinson_(basketball,_born_1966)"
+},
+{
+"answer": "Trey Murphy III",
+"value": 9123,
+"source": "Trey_Murphy_III"
+},
+{
+"answer": "Xavier McDaniel",
+"value": 4181,
+"source": "Xavier_McDaniel"
+},
+{
+"answer": "Larry Nance",
+"value": 4145,
+"source": "Larry_Nance"
+},
+{
+"answer": "Rashard Lewis",
+"value": 7292,
+"source": "Rashard_Lewis"
+},
+{
+"answer": "Walt Bellamy",
+"value": 4131,
+"source": "Walt_Bellamy"
+},
+{
+"answer": "George McGinnis",
+"value": 4088,
+"source": "George_McGinnis"
+},
+{
+"answer": "Kenneth Faried",
+"value": 5846,
+"source": "Kenneth_Faried"
+},
+{
+"answer": "Herb Jones",
+"value": 5571,
+"source": "Herbert_Jones_(basketball)"
+},
+{
+"answer": "Buck Williams",
+"value": 3198,
+"source": "Buck_Williams"
+},
+{
+"answer": "Sean Elliott",
+"value": 6832,
+"source": "Sean_Elliott"
+},
+{
+"answer": "Dan Issel",
+"value": 3965,
+"source": "Dan_Issel"
+},
+{
+"answer": "Chandler Parsons",
+"value": 4953,
+"source": "Chandler_Parsons"
+},
+{
+"answer": "Terry Cummings",
+"value": 4579,
+"source": "Terry_Cummings"
+},
+{
+"answer": "Onyeka Okongwu",
+"value": 8418,
+"source": "Onyeka_Okongwu"
+},
+{
+"answer": "Tom Gugliotta",
+"value": 4677,
+"source": "Tom_Gugliotta"
+},
+{
+"answer": "Michael Olowokandi",
+"value": 5693,
+"source": "Michael_Olowokandi"
+},
+{
+"answer": "Otis Thorpe",
+"value": 3473,
+"source": "Otis_Thorpe"
+},
+{
+"answer": "Paul Arizin",
+"value": 3359,
+"source": "Paul_Arizin"
+},
+{
+"answer": "Markieff Morris",
+"value": 8267,
+"source": "Markieff_Morris"
+},
+{
+"answer": "John Collins",
+"value": 7456,
+"source": "John_Collins_(basketball)"
+},
+{
+"answer": "Kel'el Ware",
+"value": 7764,
+"source": "Kel'el_Ware"
+},
+{
+"answer": "Theo Ratliff",
+"value": 5154,
+"source": "Theo_Ratliff"
+},
+{
+"answer": "Antonio Davis",
+"value": 2997,
+"source": "Antonio_Davis"
+},
+{
+"answer": "Bobby Jones",
+"value": 6065,
+"source": "Bobby_Jones_(basketball,_born_1951)"
+},
+{
+"answer": "Cedric Maxwell",
+"value": 5816,
+"source": "Cedric_Maxwell"
+},
+{
+"answer": "Stacey King",
+"value": 7635,
+"source": "Stacey_King"
+},
+{
+"answer": "Dale Davis",
+"value": 2220,
+"source": "Dale_Davis_(basketball)"
+},
+{
+"answer": "Mehmet Okur",
+"value": 3526,
+"source": "Mehmet_Okur"
+},
+{
+"answer": "Kiki VanDeWeghe",
+"value": 5504,
+"source": "Kiki_VanDeWeghe"
+},
+{
+"answer": "Wayman Tisdale",
+"value": 6093,
+"source": "Wayman_Tisdale"
+},
+{
+"answer": "Marcus Morris",
+"value": 6758,
+"source": "Marcus_Morris_Sr."
+},
+{
+"answer": "Greg Ostertag",
+"value": 3359,
+"source": "Greg_Ostertag"
+},
+{
+"answer": "Anderson Varejao",
+"value": 4690,
+"source": "Anderson_Varejão"
+},
+{
+"answer": "Brendan Haywood",
+"value": 7064,
+"source": "Brendan_Haywood"
+},
+{
+"answer": "Will Perdue",
+"value": 3127,
+"source": "Will_Perdue"
+},
+{
+"answer": "Gerald Wallace",
+"value": 4408,
+"source": "Gerald_Wallace"
+},
+{
+"answer": "Marques Johnson",
+"value": 5048,
+"source": "Marques_Johnson"
+},
+{
+"answer": "Bill Wennington",
+"value": 3001,
+"source": "Bill_Wennington"
+},
+{
+"answer": "Nic Claxton",
+"value": 6165,
+"source": "Nic_Claxton"
+},
+{
+"answer": "Nick Collison",
+"value": 5534,
+"source": "Nick_Collison"
+},
+{
+"answer": "Brian Grant",
+"value": 2346,
+"source": "Brian_Grant"
+},
+{
+"answer": "Maurice Lucas",
+"value": 3721,
+"source": "Maurice_Lucas"
+},
+{
+"answer": "Cedric Ceballos",
+"value": 4780,
+"source": "Cedric_Ceballos"
+},
+{
+"answer": "Daniel Gafford",
+"value": 5502,
+"source": "Daniel_Gafford"
+},
+{
+"answer": "Kurt Thomas",
+"value": 3006,
+"source": "Kurt_Thomas_(basketball)"
+},
+{
+"answer": "Drew Gooden",
+"value": 5374,
+"source": "Drew_Gooden_(basketball)"
+},
+{
+"answer": "Tom Sanders",
+"value": 3347,
+"source": "Satch_Sanders"
+},
+{
+"answer": "P.J. Brown",
+"value": 2584,
+"source": "P._J._Brown"
+},
+{
+"answer": "Gus Johnson",
+"value": 2436,
+"source": "Gus_Johnson_(basketball)"
+},
+{
+"answer": "Derrick Favors",
+"value": 3108,
+"source": "Derrick_Favors"
+},
+{
+"answer": "Thaddeus Young",
+"value": 4399,
+"source": "Thaddeus_Young"
+},
+{
+"answer": "Bobby Dandridge",
+"value": 2187,
+"source": "Bob_Dandridge"
+},
+{
+"answer": "Matt Bonner",
+"value": 3054,
+"source": "Matt_Bonner"
+},
+{
+"answer": "Kevin Duckworth",
+"value": 2794,
+"source": "Kevin_Duckworth"
+},
+{
+"answer": "Ed Macauley",
+"value": 2055,
+"source": "Ed_Macauley"
+},
+{
+"answer": "Jerome Kersey",
+"value": 2385,
+"source": "Jerome_Kersey"
+},
+{
+"answer": "Clyde Lovellette",
+"value": 1963,
+"source": "Clyde_Lovellette"
+},
+{
+"answer": "Chet Walker",
+"value": 1700,
+"source": "Chet_Walker"
+},
+{
+"answer": "Neil Johnston",
+"value": 933,
+"source": "Neil_Johnston"
+},
+{
+"answer": "Bailey Howell",
+"value": 1576,
+"source": "Bailey_Howell"
+},
+{
+"answer": "Zelmo Beaty",
+"value": 1364,
+"source": "Zelmo_Beaty"
+},
+{
+"answer": "Erick Dampier",
+"value": 3218,
+"source": "Erick_Dampier"
+},
+{
+"answer": "James Posey",
+"value": 2571,
+"source": "James_Posey"
+},
+{
+"answer": "Wilson Chandler",
+"value": 2316,
+"source": "Wilson_Chandler"
+},
+{
+"answer": "Raef LaFrentz",
+"value": 2833,
+"source": "Raef_LaFrentz"
+},
+{
+"answer": "Samuel Dalembert",
+"value": 2218,
+"source": "Samuel_Dalembert"
+},
+{
+"answer": "Jud Buechler",
+"value": 1810,
+"source": "Jud_Buechler"
+},
+{
+"answer": "Tyrus Thomas",
+"value": 1794,
+"source": "Tyrus_Thomas"
+}
+]
+}

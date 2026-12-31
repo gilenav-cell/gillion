@@ -1,0 +1,2151 @@
+{
+"question": "Name a famous person known by just one name (stage names and first-name-only fame both count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Madonna",
+"value": 437178,
+"source": "Madonna"
+},
+{
+"answer": "Prince",
+"value": 309360,
+"source": "Prince_(musician)"
+},
+{
+"answer": "Rihanna",
+"value": 291712,
+"source": "Rihanna"
+},
+{
+"answer": "Zendaya",
+"value": 718795,
+"source": "Zendaya"
+},
+{
+"answer": "Cher",
+"value": 265577,
+"source": "Cher"
+},
+{
+"answer": "Shakira",
+"value": 323298,
+"source": "Shakira"
+},
+{
+"answer": "Elvis",
+"value": 459860,
+"source": "Elvis_Presley"
+},
+{
+"answer": "Beyoncé",
+"value": 217025,
+"source": "Beyoncé"
+},
+{
+"answer": "Eminem",
+"value": 270653,
+"source": "Eminem"
+},
+{
+"answer": "Drake",
+"value": 225112,
+"source": "Drake_(musician)"
+},
+{
+"answer": "Kanye (Ye)",
+"value": 273955,
+"source": "Kanye_West"
+},
+{
+"answer": "Shaq",
+"value": 228350,
+"source": "Shaquille_O'Neal"
+},
+{
+"answer": "Adele",
+"value": 139051,
+"source": "Adele"
+},
+{
+"answer": "Diddy",
+"value": 209715,
+"source": "Sean_Combs"
+},
+{
+"answer": "Tupac",
+"value": 295889,
+"source": "Tupac_Shakur"
+},
+{
+"answer": "Oprah",
+"value": 119747,
+"source": "Oprah_Winfrey"
+},
+{
+"answer": "Sting",
+"value": 142759,
+"source": "Sting_(musician)"
+},
+{
+"answer": "Aaliyah",
+"value": 155692,
+"source": "Aaliyah"
+},
+{
+"answer": "Pelé",
+"value": 131461,
+"source": "Pelé"
+},
+{
+"answer": "Jay-Z",
+"value": 144375,
+"source": "Jay-Z"
+},
+{
+"answer": "Britney",
+"value": 238610,
+"source": "Britney_Spears"
+},
+{
+"answer": "Pink",
+"value": 108503,
+"source": "Pink_(singer)"
+},
+{
+"answer": "LeBron",
+"value": 408342,
+"source": "LeBron_James"
+},
+{
+"answer": "Selena",
+"value": 115363,
+"source": "Selena"
+},
+{
+"answer": "Usher",
+"value": 99498,
+"source": "Usher_(musician)"
+},
+{
+"answer": "Fergie",
+"value": 138075,
+"source": "Fergie_(singer)"
+},
+{
+"answer": "Halsey",
+"value": 130075,
+"source": "Halsey_(singer)"
+},
+{
+"answer": "Bono",
+"value": 93056,
+"source": "Bono"
+},
+{
+"answer": "Ronaldinho",
+"value": 271554,
+"source": "Ronaldinho"
+},
+{
+"answer": "Neymar",
+"value": 234793,
+"source": "Neymar"
+},
+{
+"answer": "Kesha",
+"value": 102295,
+"source": "Kesha"
+},
+{
+"answer": "Pitbull",
+"value": 113014,
+"source": "Pitbull_(rapper)"
+},
+{
+"answer": "Ronaldo",
+"value": 182017,
+"source": "Ronaldo_(Brazilian_footballer)"
+},
+{
+"answer": "Akon",
+"value": 94907,
+"source": "Akon"
+},
+{
+"answer": "Sia",
+"value": 88814,
+"source": "Sia"
+},
+{
+"answer": "Whoopi",
+"value": 122865,
+"source": "Whoopi_Goldberg"
+},
+{
+"answer": "Giannis",
+"value": 134075,
+"source": "Giannis_Antetokounmpo"
+},
+{
+"answer": "Ludacris",
+"value": 65186,
+"source": "Ludacris"
+},
+{
+"answer": "Lorde",
+"value": 76217,
+"source": "Lorde"
+},
+{
+"answer": "Sade",
+"value": 161866,
+"source": "Sade_(singer)"
+},
+{
+"answer": "Nelly",
+"value": 65106,
+"source": "Nelly"
+},
+{
+"answer": "Tiger",
+"value": 105893,
+"source": "Tiger"
+},
+{
+"answer": "Björk",
+"value": 124114,
+"source": "Björk"
+},
+{
+"answer": "Ciara",
+"value": 63843,
+"source": "Ciara"
+},
+{
+"answer": "Slash",
+"value": 114277,
+"source": "Slash_(musician)"
+},
+{
+"answer": "Seal",
+"value": 101975,
+"source": "Seal_(musician)"
+},
+{
+"answer": "Flea",
+"value": 101977,
+"source": "Flea_(musician)"
+},
+{
+"answer": "Morrissey",
+"value": 103534,
+"source": "Morrissey"
+},
+{
+"answer": "Houdini",
+"value": 82130,
+"source": "Harry_Houdini"
+},
+{
+"answer": "Enya",
+"value": 85245,
+"source": "Enya"
+},
+{
+"answer": "Banksy",
+"value": 73624,
+"source": "Banksy"
+},
+{
+"answer": "Lizzo",
+"value": 35699,
+"source": "Lizzo"
+},
+{
+"answer": "Tyga",
+"value": 90654,
+"source": "Tyga"
+},
+{
+"answer": "Liberace",
+"value": 63941,
+"source": "Liberace"
+},
+{
+"answer": "SZA",
+"value": 88554,
+"source": "SZA"
+},
+{
+"answer": "Shaggy",
+"value": 44217,
+"source": "Shaggy_(musician)"
+},
+{
+"answer": "Common",
+"value": 75668,
+"source": "Common_(rapper)"
+},
+{
+"answer": "Brandy",
+"value": 34117,
+"source": "Brandy"
+},
+{
+"answer": "Dido",
+"value": 60509,
+"source": "Dido_(singer)"
+},
+{
+"answer": "Jewel",
+"value": 56064,
+"source": "Jewel_(singer)"
+},
+{
+"answer": "Twiggy",
+"value": 49912,
+"source": "Twiggy"
+},
+{
+"answer": "Kehlani",
+"value": 76570,
+"source": "Kehlani"
+},
+{
+"answer": "Avicii",
+"value": 147017,
+"source": "Avicii"
+},
+{
+"answer": "Moby",
+"value": 50043,
+"source": "Moby"
+},
+{
+"answer": "Rosalía",
+"value": 192769,
+"source": "Rosalía"
+},
+{
+"answer": "Ichiro",
+"value": 45424,
+"source": "Ichiro_Suzuki"
+},
+{
+"answer": "Future",
+"value": 55647,
+"source": "Future_(rapper)"
+},
+{
+"answer": "DMX",
+"value": 85215,
+"source": "DMX"
+},
+{
+"answer": "Nas",
+"value": 76953,
+"source": "Nas"
+},
+{
+"answer": "Hozier",
+"value": 48180,
+"source": "Hozier"
+},
+{
+"answer": "Cleopatra",
+"value": 648344,
+"source": "Cleopatra"
+},
+{
+"answer": "Ashanti",
+"value": 53889,
+"source": "Ashanti_(singer)"
+},
+{
+"answer": "Napoleon",
+"value": 382320,
+"source": "Napoleon"
+},
+{
+"answer": "MrBeast",
+"value": 222838,
+"source": "MrBeast"
+},
+{
+"answer": "Luka",
+"value": 172998,
+"source": "Luka_Dončić"
+},
+{
+"answer": "Dolly",
+"value": 26535,
+"source": "Dolly_(sheep)"
+},
+{
+"answer": "Takeoff",
+"value": 46062,
+"source": "Takeoff_(rapper)"
+},
+{
+"answer": "Coolio",
+"value": 60245,
+"source": "Coolio"
+},
+{
+"answer": "T.I.",
+"value": 56204,
+"source": "T.I."
+},
+{
+"answer": "Stalin",
+"value": 269891,
+"source": "Joseph_Stalin"
+},
+{
+"answer": "Tyrese",
+"value": 49305,
+"source": "Tyrese_Gibson"
+},
+{
+"answer": "Steph",
+"value": 267536,
+"source": "Stephen_Curry"
+},
+{
+"answer": "Che",
+"value": 246384,
+"source": "Che_Guevara"
+},
+{
+"answer": "Gandhi",
+"value": 240229,
+"source": "Mahatma_Gandhi"
+},
+{
+"answer": "Offset",
+"value": 40711,
+"source": "Offset_(rapper)"
+},
+{
+"answer": "Tinashe",
+"value": 45513,
+"source": "Tinashe"
+},
+{
+"answer": "The Edge",
+"value": 34263,
+"source": "The_Edge"
+},
+{
+"answer": "Shohei",
+"value": 208198,
+"source": "Shohei_Ohtani"
+},
+{
+"answer": "Reba",
+"value": 22429,
+"source": "Reba_(TV_series)"
+},
+{
+"answer": "Mao",
+"value": 200592,
+"source": "Mao_Zedong"
+},
+{
+"answer": "Macklemore",
+"value": 34665,
+"source": "Macklemore"
+},
+{
+"answer": "Saddam",
+"value": 191872,
+"source": "Saddam_Hussein"
+},
+{
+"answer": "Augustus",
+"value": 182995,
+"source": "Augustus"
+},
+{
+"answer": "Lenin",
+"value": 179426,
+"source": "Vladimir_Lenin"
+},
+{
+"answer": "Fabio",
+"value": 25980,
+"source": "Fabio_Lanzoni"
+},
+{
+"answer": "Zlatan",
+"value": 178165,
+"source": "Zlatan_Ibrahimović"
+},
+{
+"answer": "Ne-Yo",
+"value": 46261,
+"source": "Ne-Yo"
+},
+{
+"answer": "Mandela",
+"value": 172671,
+"source": "Nelson_Mandela"
+},
+{
+"answer": "Homer",
+"value": 166237,
+"source": "Homer"
+},
+{
+"answer": "Jesus",
+"value": 253528,
+"source": "Jesus"
+},
+{
+"answer": "Logic",
+"value": 33048,
+"source": "Logic_(rapper)"
+},
+{
+"answer": "Fantasia",
+"value": 42157,
+"source": "Fantasia_(1940_film)"
+},
+{
+"answer": "Maradona",
+"value": 152814,
+"source": "Diego_Maradona"
+},
+{
+"answer": "Gaddafi",
+"value": 148102,
+"source": "Muammar_Gaddafi"
+},
+{
+"answer": "Quavo",
+"value": 33161,
+"source": "Quavo"
+},
+{
+"answer": "Charlemagne",
+"value": 147950,
+"source": "Charlemagne"
+},
+{
+"answer": "Mario",
+"value": 43599,
+"source": "Mario"
+},
+{
+"answer": "Fidel",
+"value": 142659,
+"source": "Fidel_Castro"
+},
+{
+"answer": "Iman",
+"value": 86206,
+"source": "Iman_(model)"
+},
+{
+"answer": "Hirohito",
+"value": 137712,
+"source": "Hirohito"
+},
+{
+"answer": "Magic",
+"value": 137309,
+"source": "Magic_Johnson"
+},
+{
+"answer": "Muhammad",
+"value": 206515,
+"source": "Muhammad"
+},
+{
+"answer": "Kaká",
+"value": 86101,
+"source": "Kaká"
+},
+{
+"answer": "RuPaul",
+"value": 72386,
+"source": "RuPaul"
+},
+{
+"answer": "Rasputin",
+"value": 152721,
+"source": "Grigori_Rasputin"
+},
+{
+"answer": "Nero",
+"value": 126262,
+"source": "Nero"
+},
+{
+"answer": "Venus",
+"value": 86452,
+"source": "Venus"
+},
+{
+"answer": "Kareem",
+"value": 119085,
+"source": "Kareem_Abdul-Jabbar"
+},
+{
+"answer": "Saladin",
+"value": 116467,
+"source": "Saladin"
+},
+{
+"answer": "Socrates",
+"value": 106111,
+"source": "Socrates"
+},
+{
+"answer": "Kobe",
+"value": 18013,
+"source": "Kobe"
+},
+{
+"answer": "Caligula",
+"value": 114614,
+"source": "Caligula"
+},
+{
+"answer": "Mýa",
+"value": 30954,
+"source": "Mya_(singer)"
+},
+{
+"answer": "Latto",
+"value": 46698,
+"source": "Latto"
+},
+{
+"answer": "Buddha",
+"value": 165076,
+"source": "The_Buddha"
+},
+{
+"answer": "Khalid",
+"value": 28200,
+"source": "Khalid_(singer)"
+},
+{
+"answer": "Raphinha",
+"value": 112235,
+"source": "Raphinha"
+},
+{
+"answer": "Aristotle",
+"value": 102024,
+"source": "Aristotle"
+},
+{
+"answer": "Wilt",
+"value": 111784,
+"source": "Wilt_Chamberlain"
+},
+{
+"answer": "T-Pain",
+"value": 37812,
+"source": "T-Pain"
+},
+{
+"answer": "Plato",
+"value": 96779,
+"source": "Plato"
+},
+{
+"answer": "Trotsky",
+"value": 105207,
+"source": "Leon_Trotsky"
+},
+{
+"answer": "Birdman",
+"value": 43234,
+"source": "Birdman_(film)"
+},
+{
+"answer": "Constantine",
+"value": 104060,
+"source": "Constantine_the_Great"
+},
+{
+"answer": "Skrillex",
+"value": 48924,
+"source": "Skrillex"
+},
+{
+"answer": "Pocahontas",
+"value": 103885,
+"source": "Pocahontas"
+},
+{
+"answer": "Yanni",
+"value": 23213,
+"source": "Yanni"
+},
+{
+"answer": "Monica",
+"value": 26621,
+"source": "Monica_(singer)"
+},
+{
+"answer": "Michelangelo",
+"value": 88103,
+"source": "Michelangelo"
+},
+{
+"answer": "H.E.R.",
+"value": 44796,
+"source": "H.E.R."
+},
+{
+"answer": "Atatürk",
+"value": 99227,
+"source": "Mustafa_Kemal_Atatürk"
+},
+{
+"answer": "Tamerlane",
+"value": 98793,
+"source": "Timur"
+},
+{
+"answer": "Normani",
+"value": 27648,
+"source": "Normani"
+},
+{
+"answer": "Kawhi",
+"value": 94510,
+"source": "Kawhi_Leonard"
+},
+{
+"answer": "Tutankhamun",
+"value": 93893,
+"source": "Tutankhamun"
+},
+{
+"answer": "Hannibal",
+"value": 93625,
+"source": "Hannibal"
+},
+{
+"answer": "Miguel",
+"value": 24756,
+"source": "Miguel_(singer)"
+},
+{
+"answer": "Galileo",
+"value": 86963,
+"source": "Galileo_Galilei"
+},
+{
+"answer": "Shania",
+"value": 171344,
+"source": "Shania_Twain"
+},
+{
+"answer": "Celine",
+"value": 171346,
+"source": "Celine_Dion"
+},
+{
+"answer": "Whitney",
+"value": 11343,
+"source": "Whitney_(album)"
+},
+{
+"answer": "Diplo",
+"value": 45693,
+"source": "Diplo"
+},
+{
+"answer": "Casemiro",
+"value": 87238,
+"source": "Casemiro"
+},
+{
+"answer": "Chyna",
+"value": 66799,
+"source": "Chyna"
+},
+{
+"answer": "Canute",
+"value": 86676,
+"source": "Cnut"
+},
+{
+"answer": "Eve",
+"value": 29484,
+"source": "Eve_(rapper)"
+},
+{
+"answer": "Cyrus",
+"value": 84443,
+"source": "Cyrus_the_Great"
+},
+{
+"answer": "Ellen",
+"value": 10928,
+"source": "Ellen_(TV_series)"
+},
+{
+"answer": "Tito",
+"value": 83913,
+"source": "Josip_Broz_Tito"
+},
+{
+"answer": "Melo",
+"value": 83729,
+"source": "Carmelo_Anthony"
+},
+{
+"answer": "Attila",
+"value": 81413,
+"source": "Attila"
+},
+{
+"answer": "Gronk",
+"value": 81265,
+"source": "Rob_Gronkowski"
+},
+{
+"answer": "Rodri",
+"value": 78827,
+"source": "Rodri_(footballer,_born_1996)"
+},
+{
+"answer": "GloRilla",
+"value": 35583,
+"source": "GloRilla"
+},
+{
+"answer": "Lula",
+"value": 76086,
+"source": "Luiz_Inácio_Lula_da_Silva"
+},
+{
+"answer": "Evita",
+"value": 74716,
+"source": "Eva_Perón"
+},
+{
+"answer": "Sinbad",
+"value": 45837,
+"source": "Sinbad_(comedian)"
+},
+{
+"answer": "Snoop",
+"value": 7952,
+"source": "Snoop_(The_Wire)"
+},
+{
+"answer": "Conan",
+"value": 9103,
+"source": "Conan_(talk_show)"
+},
+{
+"answer": "Aretha",
+"value": 119469,
+"source": "Aretha_Franklin"
+},
+{
+"answer": "Yao",
+"value": 73251,
+"source": "Yao_Ming"
+},
+{
+"answer": "Xerxes",
+"value": 72836,
+"source": "Xerxes_I"
+},
+{
+"answer": "Xavi",
+"value": 71214,
+"source": "Xavi_(footballer,_born_1980)"
+},
+{
+"answer": "Boudica",
+"value": 69176,
+"source": "Boudica"
+},
+{
+"answer": "Gaga",
+"value": 6562,
+"source": "Gaga_(game)"
+},
+{
+"answer": "Dante",
+"value": 79333,
+"source": "Dante_Alighieri"
+},
+{
+"answer": "Richarlison",
+"value": 68543,
+"source": "Richarlison"
+},
+{
+"answer": "Thalía",
+"value": 42536,
+"source": "Thalía"
+},
+{
+"answer": "Alisson",
+"value": 66499,
+"source": "Alisson_Becker"
+},
+{
+"answer": "Zion",
+"value": 49503,
+"source": "Zion_Williamson"
+},
+{
+"answer": "Diogenes",
+"value": 65943,
+"source": "Diogenes"
+},
+{
+"answer": "Markiplier",
+"value": 56599,
+"source": "Markiplier"
+},
+{
+"answer": "Pedri",
+"value": 65881,
+"source": "Pedri"
+},
+{
+"answer": "Cicero",
+"value": 65289,
+"source": "Cicero"
+},
+{
+"answer": "Kelis",
+"value": 21500,
+"source": "Kelis"
+},
+{
+"answer": "Hadrian",
+"value": 63973,
+"source": "Hadrian"
+},
+{
+"answer": "Psy",
+"value": 31613,
+"source": "Psy"
+},
+{
+"answer": "Serena",
+"value": 8396,
+"source": "Serena_(2014_film)"
+},
+{
+"answer": "Confucius",
+"value": 61305,
+"source": "Confucius"
+},
+{
+"answer": "Akbar",
+"value": 63322,
+"source": "Akbar"
+},
+{
+"answer": "A-Rod",
+"value": 63052,
+"source": "Alex_Rodriguez"
+},
+{
+"answer": "Voltaire",
+"value": 63566,
+"source": "Voltaire"
+},
+{
+"answer": "Ragnar",
+"value": 62519,
+"source": "Ragnar_Lodbrok"
+},
+{
+"answer": "Tems",
+"value": 28053,
+"source": "Tems"
+},
+{
+"answer": "Xzibit",
+"value": 24052,
+"source": "Xzibit"
+},
+{
+"answer": "KSI",
+"value": 51307,
+"source": "KSI"
+},
+{
+"answer": "Jeezy",
+"value": 25239,
+"source": "Jeezy"
+},
+{
+"answer": "Spartacus",
+"value": 59979,
+"source": "Spartacus"
+},
+{
+"answer": "Moses",
+"value": 74012,
+"source": "Moses"
+},
+{
+"answer": "Ginuwine",
+"value": 20471,
+"source": "Ginuwine"
+},
+{
+"answer": "Ashoka",
+"value": 57599,
+"source": "Ashoka"
+},
+{
+"answer": "Hakeem",
+"value": 57585,
+"source": "Hakeem_Olajuwon"
+},
+{
+"answer": "Ochocinco",
+"value": 57350,
+"source": "Chad_Johnson"
+},
+{
+"answer": "Romário",
+"value": 57309,
+"source": "Romário"
+},
+{
+"answer": "Taylor",
+"value": 1373,
+"source": "Taylor_(surname)"
+},
+{
+"answer": "Ariana",
+"value": 2577,
+"source": "Ariana"
+},
+{
+"answer": "Caravaggio",
+"value": 54705,
+"source": "Caravaggio"
+},
+{
+"answer": "Deadmau5",
+"value": 28863,
+"source": "Deadmau5"
+},
+{
+"answer": "Rumi",
+"value": 54261,
+"source": "Rumi"
+},
+{
+"answer": "Copernicus",
+"value": 53160,
+"source": "Nicolaus_Copernicus"
+},
+{
+"answer": "Chicharito",
+"value": 52114,
+"source": "Javier_Hernández"
+},
+{
+"answer": "Mariah",
+"value": 515,
+"source": "Mariah_(given_name)"
+},
+{
+"answer": "Grimes",
+"value": 91188,
+"source": "Grimes"
+},
+{
+"answer": "Rema",
+"value": 25705,
+"source": "Rema_(musician)"
+},
+{
+"answer": "Lulu",
+"value": 77683,
+"source": "Lulu_(singer)"
+},
+{
+"answer": "Omarion",
+"value": 17814,
+"source": "Omarion"
+},
+{
+"answer": "Rembrandt",
+"value": 50137,
+"source": "Rembrandt"
+},
+{
+"answer": "Anitta",
+"value": 29993,
+"source": "Anitta_(singer)"
+},
+{
+"answer": "Trajan",
+"value": 50332,
+"source": "Trajan"
+},
+{
+"answer": "Kendrick",
+"value": 658,
+"source": "Kendrick_(name)"
+},
+{
+"answer": "Sacagawea",
+"value": 51402,
+"source": "Sacagawea"
+},
+{
+"answer": "Saweetie",
+"value": 23364,
+"source": "Saweetie"
+},
+{
+"answer": "Marshmello",
+"value": 25879,
+"source": "Marshmello"
+},
+{
+"answer": "Zedd",
+"value": 26610,
+"source": "Zedd"
+},
+{
+"answer": "Gavi",
+"value": 48753,
+"source": "Gavi_(footballer)"
+},
+{
+"answer": "Garibaldi",
+"value": 48284,
+"source": "Giuseppe_Garibaldi"
+},
+{
+"answer": "Charo",
+"value": 32590,
+"source": "Charo"
+},
+{
+"answer": "Darius",
+"value": 47197,
+"source": "Darius_the_Great"
+},
+{
+"answer": "Tiësto",
+"value": 23922,
+"source": "Tiësto"
+},
+{
+"answer": "PewDiePie",
+"value": 40607,
+"source": "PewDiePie"
+},
+{
+"answer": "Maxwell",
+"value": 14368,
+"source": "Maxwell_(musician)"
+},
+{
+"answer": "Virgil",
+"value": 45758,
+"source": "Virgil"
+},
+{
+"answer": "Mase",
+"value": 16464,
+"source": "Mase"
+},
+{
+"answer": "Dirk",
+"value": 45571,
+"source": "Dirk_Nowitzki"
+},
+{
+"answer": "Ninja",
+"value": 39176,
+"source": "Ninja"
+},
+{
+"answer": "Nostradamus",
+"value": 47335,
+"source": "Nostradamus"
+},
+{
+"answer": "Deco",
+"value": 44898,
+"source": "Deco"
+},
+{
+"answer": "Rollo",
+"value": 44320,
+"source": "Rollo"
+},
+{
+"answer": "Sukarno",
+"value": 44243,
+"source": "Sukarno"
+},
+{
+"answer": "Rodrygo",
+"value": 44125,
+"source": "Rodrygo"
+},
+{
+"answer": "Robinho",
+"value": 44032,
+"source": "Robinho"
+},
+{
+"answer": "Fabinho",
+"value": 42625,
+"source": "Fabinho_(footballer,_born_1993)"
+},
+{
+"answer": "Leonidas",
+"value": 41792,
+"source": "Leonidas_I"
+},
+{
+"answer": "Herodotus",
+"value": 41705,
+"source": "Herodotus"
+},
+{
+"answer": "Rivaldo",
+"value": 40977,
+"source": "Rivaldo"
+},
+{
+"answer": "Wizkid",
+"value": 18640,
+"source": "Wizkid"
+},
+{
+"answer": "Maluma",
+"value": 21757,
+"source": "Maluma"
+},
+{
+"answer": "Seneca",
+"value": 39719,
+"source": "Seneca_the_Younger"
+},
+{
+"answer": "Archimedes",
+"value": 48173,
+"source": "Archimedes"
+},
+{
+"answer": "Ederson",
+"value": 39557,
+"source": "Ederson_(footballer,_born_1993)"
+},
+{
+"answer": "JoJo",
+"value": 59660,
+"source": "JoJo_(singer)"
+},
+{
+"answer": "Teller",
+"value": 25433,
+"source": "Teller_(magician)"
+},
+{
+"answer": "Wale",
+"value": 14780,
+"source": "Wale_(rapper)"
+},
+{
+"answer": "Juvenile",
+"value": 13644,
+"source": "Juvenile_(rapper)"
+},
+{
+"answer": "Pliny",
+"value": 38657,
+"source": "Pliny_the_Elder"
+},
+{
+"answer": "Yogi",
+"value": 38619,
+"source": "Yogi_Berra"
+},
+{
+"answer": "Erasmus",
+"value": 37483,
+"source": "Erasmus"
+},
+{
+"answer": "Squanto",
+"value": 37446,
+"source": "Squanto"
+},
+{
+"answer": "Nefertiti",
+"value": 40355,
+"source": "Nefertiti"
+},
+{
+"answer": "Avicenna",
+"value": 37371,
+"source": "Avicenna"
+},
+{
+"answer": "Donovan",
+"value": 47668,
+"source": "Donovan"
+},
+{
+"answer": "Sappho",
+"value": 36814,
+"source": "Sappho"
+},
+{
+"answer": "Suharto",
+"value": 36534,
+"source": "Suharto"
+},
+{
+"answer": "Robyn",
+"value": 55490,
+"source": "Robyn"
+},
+{
+"answer": "Isco",
+"value": 36467,
+"source": "Isco"
+},
+{
+"answer": "Lita",
+"value": 27299,
+"source": "Lita_(wrestler)"
+},
+{
+"answer": "Dikembe",
+"value": 34871,
+"source": "Dikembe_Mutombo"
+},
+{
+"answer": "Mo'Nique",
+"value": 22128,
+"source": "Mo'Nique"
+},
+{
+"answer": "Chingy",
+"value": 11322,
+"source": "Chingy"
+},
+{
+"answer": "Wynonna",
+"value": 47309,
+"source": "Wynonna_Judd"
+},
+{
+"answer": "Hatshepsut",
+"value": 32645,
+"source": "Hatshepsut"
+},
+{
+"answer": "Raphael",
+"value": 38082,
+"source": "Raphael"
+},
+{
+"answer": "Plutarch",
+"value": 32170,
+"source": "Plutarch"
+},
+{
+"answer": "Geronimo",
+"value": 34316,
+"source": "Geronimo"
+},
+{
+"answer": "Laozi",
+"value": 31359,
+"source": "Laozi"
+},
+{
+"answer": "Hokusai",
+"value": 30213,
+"source": "Hokusai"
+},
+{
+"answer": "Russ",
+"value": 11653,
+"source": "Russ_(rapper)"
+},
+{
+"answer": "Ptolemy",
+"value": 30000,
+"source": "Ptolemy"
+},
+{
+"answer": "Stromae",
+"value": 50352,
+"source": "Stromae"
+},
+{
+"answer": "Kygo",
+"value": 15160,
+"source": "Kygo"
+},
+{
+"answer": "Cafu",
+"value": 29236,
+"source": "Cafu"
+},
+{
+"answer": "Twista",
+"value": 8813,
+"source": "Twista"
+},
+{
+"answer": "Tecumseh",
+"value": 28257,
+"source": "Tecumseh"
+},
+{
+"answer": "Pythagoras",
+"value": 39268,
+"source": "Pythagoras"
+},
+{
+"answer": "Maimonides",
+"value": 27871,
+"source": "Maimonides"
+},
+{
+"answer": "Shaka",
+"value": 27642,
+"source": "Shaka"
+},
+{
+"answer": "Gallagher",
+"value": 17857,
+"source": "Gallagher_(comedian)"
+},
+{
+"answer": "Eusébio",
+"value": 27336,
+"source": "Eusébio"
+},
+{
+"answer": "Heraclitus",
+"value": 27271,
+"source": "Heraclitus"
+},
+{
+"answer": "Joji",
+"value": 46788,
+"source": "Joji_(musician)"
+},
+{
+"answer": "Koke",
+"value": 26963,
+"source": "Koke_(footballer,_born_1992)"
+},
+{
+"answer": "Clovis",
+"value": 25914,
+"source": "Clovis_I"
+},
+{
+"answer": "Desiigner",
+"value": 8566,
+"source": "Desiigner"
+},
+{
+"answer": "Euclid",
+"value": 25714,
+"source": "Euclid"
+},
+{
+"answer": "Aeschylus",
+"value": 25191,
+"source": "Aeschylus"
+},
+{
+"answer": "Halston",
+"value": 16595,
+"source": "Halston"
+},
+{
+"answer": "Ovid",
+"value": 24543,
+"source": "Ovid"
+},
+{
+"answer": "Solange",
+"value": 446,
+"source": "Solange"
+},
+{
+"answer": "Pericles",
+"value": 24295,
+"source": "Pericles"
+},
+{
+"answer": "Paracelsus",
+"value": 24203,
+"source": "Paracelsus"
+},
+{
+"answer": "Vercingetorix",
+"value": 24172,
+"source": "Vercingetorix"
+},
+{
+"answer": "Ozuna",
+"value": 11645,
+"source": "Ozuna"
+},
+{
+"answer": "Thucydides",
+"value": 23841,
+"source": "Thucydides"
+},
+{
+"answer": "Xuxa",
+"value": 23759,
+"source": "Xuxa"
+},
+{
+"answer": "Epicurus",
+"value": 23304,
+"source": "Epicurus"
+},
+{
+"answer": "Montezuma",
+"value": 23288,
+"source": "Moctezuma_II"
+},
+{
+"answer": "Marta",
+"value": 15137,
+"source": "Marta_(footballer)"
+},
+{
+"answer": "Alcibiades",
+"value": 22246,
+"source": "Alcibiades"
+},
+{
+"answer": "Willian",
+"value": 22059,
+"source": "Willian_(footballer,_born_1988)"
+},
+{
+"answer": "Zico",
+"value": 21896,
+"source": "Zico_(footballer)"
+},
+{
+"answer": "Hammurabi",
+"value": 21710,
+"source": "Hammurabi"
+},
+{
+"answer": "Thales",
+"value": 21651,
+"source": "Thales_of_Miletus"
+},
+{
+"answer": "Arminius",
+"value": 21651,
+"source": "Arminius"
+},
+{
+"answer": "Botticelli",
+"value": 21214,
+"source": "Sandro_Botticelli"
+},
+{
+"answer": "Tacitus",
+"value": 21089,
+"source": "Tacitus"
+},
+{
+"answer": "Juanes",
+"value": 8595,
+"source": "Juanes"
+},
+{
+"answer": "Euripides",
+"value": 21046,
+"source": "Euripides"
+},
+{
+"answer": "Sophocles",
+"value": 20930,
+"source": "Sophocles"
+},
+{
+"answer": "Joselu",
+"value": 20692,
+"source": "Joselu"
+},
+{
+"answer": "Hippocrates",
+"value": 25726,
+"source": "Hippocrates"
+},
+{
+"answer": "Imhotep",
+"value": 20610,
+"source": "Imhotep"
+},
+{
+"answer": "Duffy",
+"value": 32303,
+"source": "Duffy_(singer)"
+},
+{
+"answer": "Valentino",
+"value": 12222,
+"source": "Valentino_(fashion_designer)"
+},
+{
+"answer": "Titian",
+"value": 20167,
+"source": "Titian"
+},
+{
+"answer": "Aesop",
+"value": 24126,
+"source": "Aesop"
+},
+{
+"answer": "Xenophon",
+"value": 19954,
+"source": "Xenophon"
+},
+{
+"answer": "Bernini",
+"value": 19660,
+"source": "Gian_Lorenzo_Bernini"
+},
+{
+"answer": "Talleyrand",
+"value": 19242,
+"source": "Charles_Maurice_de_Talleyrand-Périgord"
+},
+{
+"answer": "Montesquieu",
+"value": 18965,
+"source": "Montesquieu"
+},
+{
+"answer": "Hesiod",
+"value": 18746,
+"source": "Hesiod"
+},
+{
+"answer": "Eratosthenes",
+"value": 18595,
+"source": "Eratosthenes"
+},
+{
+"answer": "Hergé",
+"value": 17807,
+"source": "Hergé"
+},
+{
+"answer": "Metternich",
+"value": 17066,
+"source": "Klemens_von_Metternich"
+},
+{
+"answer": "Galen",
+"value": 16406,
+"source": "Galen"
+},
+{
+"answer": "Garrincha",
+"value": 16389,
+"source": "Garrincha"
+},
+{
+"answer": "Alaric",
+"value": 15737,
+"source": "Alaric_I"
+},
+{
+"answer": "Vangelis",
+"value": 29337,
+"source": "Vangelis"
+},
+{
+"answer": "Dion",
+"value": 23515,
+"source": "Dion_DiMucci"
+},
+{
+"answer": "Themistocles",
+"value": 15402,
+"source": "Themistocles"
+},
+{
+"answer": "Chayanne",
+"value": 15299,
+"source": "Chayanne"
+},
+{
+"answer": "Averroes",
+"value": 14810,
+"source": "Averroes"
+},
+{
+"answer": "Colette",
+"value": 14768,
+"source": "Colette"
+},
+{
+"answer": "Giotto",
+"value": 14475,
+"source": "Giotto"
+},
+{
+"answer": "Atahualpa",
+"value": 13976,
+"source": "Atahualpa"
+},
+{
+"answer": "Democritus",
+"value": 13545,
+"source": "Democritus"
+},
+{
+"answer": "Aristophanes",
+"value": 13477,
+"source": "Aristophanes"
+},
+{
+"answer": "Lúcio",
+"value": 13003,
+"source": "Lúcio"
+},
+{
+"answer": "Raúl",
+"value": 12976,
+"source": "Raúl_(footballer)"
+},
+{
+"answer": "Bebeto",
+"value": 12875,
+"source": "Bebeto"
+},
+{
+"answer": "Horace",
+"value": 12732,
+"source": "Horace"
+},
+{
+"answer": "Yandel",
+"value": 3080,
+"source": "Yandel"
+},
+{
+"answer": "Fernandinho",
+"value": 12635,
+"source": "Fernandinho_(footballer,_born_May_1985)"
+},
+{
+"answer": "Maicon",
+"value": 12506,
+"source": "Maicon_(footballer,_born_1981)"
+},
+{
+"answer": "Guti",
+"value": 12494,
+"source": "Guti"
+},
+{
+"answer": "Wisin",
+"value": 2750,
+"source": "Wisin"
+},
+{
+"answer": "Elvira",
+"value": 3216,
+"source": "Elvira_(song)"
+},
+{
+"answer": "Feid",
+"value": 12161,
+"source": "Feid"
+},
+{
+"answer": "Donatello",
+"value": 14155,
+"source": "Donatello"
+},
+{
+"answer": "Livy",
+"value": 12103,
+"source": "Livy"
+},
+{
+"answer": "Stendhal",
+"value": 12064,
+"source": "Stendhal"
+},
+{
+"answer": "Powhatan",
+"value": 11985,
+"source": "Powhatan"
+},
+{
+"answer": "Molière",
+"value": 16034,
+"source": "Molière"
+},
+{
+"answer": "Feist",
+"value": 21524,
+"source": "Feist_(singer)"
+},
+{
+"answer": "Taco",
+"value": 23605,
+"source": "Taco"
+},
+{
+"answer": "Vitruvius",
+"value": 11121,
+"source": "Vitruvius"
+},
+{
+"answer": "Fabian",
+"value": 15695,
+"source": "Fabian_Forte"
+},
+{
+"answer": "Cantinflas",
+"value": 14803,
+"source": "Cantinflas"
+},
+{
+"answer": "Jairzinho",
+"value": 11014,
+"source": "Jairzinho"
+},
+{
+"answer": "Demosthenes",
+"value": 10730,
+"source": "Demosthenes"
+},
+{
+"answer": "Dunga",
+"value": 10585,
+"source": "Dunga"
+},
+{
+"answer": "Parmenides",
+"value": 10462,
+"source": "Parmenides"
+},
+{
+"answer": "Gisele",
+"value": 426,
+"source": "Gisele_(given_name)"
+},
+{
+"answer": "Solon",
+"value": 10415,
+"source": "Solon"
+},
+{
+"answer": "Cochise",
+"value": 10329,
+"source": "Cochise"
+},
+{
+"answer": "Falco",
+"value": 20427,
+"source": "Falco_(musician)"
+},
+{
+"answer": "Sequoyah",
+"value": 10069,
+"source": "Sequoyah"
+},
+{
+"answer": "Nena",
+"value": 20400,
+"source": "Nena"
+},
+{
+"answer": "Rivellino",
+"value": 10025,
+"source": "Rivellino"
+},
+{
+"answer": "Hafez",
+"value": 9951,
+"source": "Hafez"
+},
+{
+"answer": "Batista",
+"value": 682,
+"source": "Batista"
+},
+{
+"answer": "Cuauhtémoc",
+"value": 9905,
+"source": "Cuauhtémoc"
+},
+{
+"answer": "Goldberg",
+"value": 549,
+"source": "Goldberg_(surname)"
+},
+{
+"answer": "Brunelleschi",
+"value": 9602,
+"source": "Filippo_Brunelleschi"
+},
+{
+"answer": "Chespirito",
+"value": 9373,
+"source": "Chespirito"
+},
+{
+"answer": "Leonardo",
+"value": 8579,
+"source": "Leonardo_(Teenage_Mutant_Ninja_Turtles)"
+},
+{
+"answer": "Janet",
+"value": 12880,
+"source": "Janet_(album)"
+},
+{
+"answer": "Pachacuti",
+"value": 8588,
+"source": "Pachacuti"
+},
+{
+"answer": "Birdy",
+"value": 13164,
+"source": "Birdy_(singer)"
+},
+{
+"answer": "Lucretius",
+"value": 8380,
+"source": "Lucretius"
+},
+{
+"answer": "Hiawatha",
+"value": 8323,
+"source": "Hiawatha"
+},
+{
+"answer": "Zeno",
+"value": 8035,
+"source": "Zeno_of_Elea"
+},
+{
+"answer": "Catullus",
+"value": 8032,
+"source": "Catullus"
+},
+{
+"answer": "Hiroshige",
+"value": 7426,
+"source": "Hiroshige"
+},
+{
+"answer": "Mencius",
+"value": 7359,
+"source": "Mencius"
+},
+{
+"answer": "Tintoretto",
+"value": 7333,
+"source": "Tintoretto"
+},
+{
+"answer": "Taffarel",
+"value": 6852,
+"source": "Cláudio_Taffarel"
+},
+{
+"answer": "Pindar",
+"value": 6834,
+"source": "Pindar"
+},
+{
+"answer": "Residente",
+"value": 6672,
+"source": "Residente"
+},
+{
+"answer": "Rashi",
+"value": 6615,
+"source": "Rashi"
+},
+{
+"answer": "Bashō",
+"value": 6559,
+"source": "Matsuo_Bashō"
+},
+{
+"answer": "Arcángel",
+"value": 6326,
+"source": "Arcángel"
+},
+{
+"answer": "Giveon",
+"value": 10160,
+"source": "Giveon"
+},
+{
+"answer": "Pontiac",
+"value": 6291,
+"source": "Pontiac_(Odawa_leader)"
+},
+{
+"answer": "Osceola",
+"value": 6178,
+"source": "Osceola"
+},
+{
+"answer": "Falcão",
+"value": 5742,
+"source": "Paulo_Roberto_Falcão"
+},
+{
+"answer": "Juvenal",
+"value": 5603,
+"source": "Juvenal"
+},
+{
+"answer": "Palladio",
+"value": 5512,
+"source": "Andrea_Palladio"
+},
+{
+"answer": "Odetta",
+"value": 5255,
+"source": "Odetta"
+},
+{
+"answer": "Careca",
+"value": 5478,
+"source": "Careca"
+},
+{
+"answer": "Anahí",
+"value": 5334,
+"source": "Anahí"
+},
+{
+"answer": "Erté",
+"value": 4964,
+"source": "Erté"
+},
+{
+"answer": "Canaletto",
+"value": 4923,
+"source": "Canaletto"
+},
+{
+"answer": "Tainy",
+"value": 4731,
+"source": "Tainy"
+},
+{
+"answer": "Tostão",
+"value": 4290,
+"source": "Tostão"
+},
+{
+"answer": "Farruko",
+"value": 4275,
+"source": "Farruko"
+},
+{
+"answer": "Tin-Tan",
+"value": 4200,
+"source": "Germán_Valdés"
+},
+{
+"answer": "Aldair",
+"value": 4086,
+"source": "Aldair"
+},
+{
+"answer": "Coluche",
+"value": 3966,
+"source": "Coluche"
+},
+{
+"answer": "Masaccio",
+"value": 3702,
+"source": "Masaccio"
+},
+{
+"answer": "Vavá",
+"value": 3613,
+"source": "Vavá"
+},
+{
+"answer": "Fernandel",
+"value": 3095,
+"source": "Fernandel"
+},
+{
+"answer": "Bourvil",
+"value": 2995,
+"source": "Bourvil"
+},
+{
+"answer": "Bramante",
+"value": 2981,
+"source": "Donato_Bramante"
+},
+{
+"answer": "Zizinho",
+"value": 2811,
+"source": "Zizinho"
+},
+{
+"answer": "Arletty",
+"value": 2513,
+"source": "Arletty"
+},
+{
+"answer": "Mistinguett",
+"value": 2369,
+"source": "Mistinguett"
+},
+{
+"answer": "Lafayette",
+"value": 1519,
+"source": "Gilbert_du_Motier,_Marquis_de_Lafayette"
+},
+{
+"answer": "Sech",
+"value": 1162,
+"source": "Sech_(singer)"
+},
+{
+"answer": "Nani",
+"value": 574,
+"source": "Nani"
+}
+]
+}

@@ -1,0 +1,1466 @@
+{
+"question": "Name a first name that starts with the letter B (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Benjamin",
+"value": 71938,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brian",
+"value": 70606,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandon",
+"value": 61399,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blake",
+"value": 58886,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brenda",
+"value": 56585,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bruce",
+"value": 56423,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brett",
+"value": 53400,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryce",
+"value": 52639,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brooke",
+"value": 51307,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bridget",
+"value": 51260,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brent",
+"value": 50127,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barbara",
+"value": 50065,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brady",
+"value": 49975,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Byron",
+"value": 47483,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brendan",
+"value": 47036,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryant",
+"value": 44376,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bonnie",
+"value": 43487,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brianna",
+"value": 43088,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barry",
+"value": 40317,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brad",
+"value": 40137,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernard",
+"value": 38118,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beth",
+"value": 37810,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bianca",
+"value": 37344,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brock",
+"value": 37058,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beau",
+"value": 36870,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittany",
+"value": 35795,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bennett",
+"value": 35563,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blaine",
+"value": 35381,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bailey",
+"value": 35152,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beverly",
+"value": 35140,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Betty",
+"value": 33510,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Belinda",
+"value": 33155,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brooks",
+"value": 32768,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryson",
+"value": 31919,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Becky",
+"value": 30841,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandi",
+"value": 30380,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brooklyn",
+"value": 29920,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bradford",
+"value": 29768,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bret",
+"value": 28867,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brody",
+"value": 28389,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Billie",
+"value": 28042,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Breanna",
+"value": 27811,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brayden",
+"value": 27764,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braxton",
+"value": 27062,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bill",
+"value": 26867,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blanca",
+"value": 26208,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Betsy",
+"value": 26105,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernadette",
+"value": 25591,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brennan",
+"value": 25577,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barrett",
+"value": 24581,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Branden",
+"value": 24026,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bobbi",
+"value": 22744,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittney",
+"value": 22249,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bridgette",
+"value": 22183,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brenna",
+"value": 22036,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bennie",
+"value": 21951,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bella",
+"value": 21776,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brielle",
+"value": 21306,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brendon",
+"value": 21270,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryon",
+"value": 20377,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brooklynn",
+"value": 20372,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bob",
+"value": 19566,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blair",
+"value": 19116,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bart",
+"value": 19014,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brynn",
+"value": 18674,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bertha",
+"value": 18025,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernice",
+"value": 17276,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brice",
+"value": 17043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brenton",
+"value": 15683,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benito",
+"value": 15567,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bonita",
+"value": 15322,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baylee",
+"value": 15317,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boyd",
+"value": 15044,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brianne",
+"value": 14967,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bentley",
+"value": 14663,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bo",
+"value": 13992,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beckett",
+"value": 13976,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandie",
+"value": 13913,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryanna",
+"value": 13723,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bradly",
+"value": 13365,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beatriz",
+"value": 13146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bridgett",
+"value": 13140,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brayan",
+"value": 12646,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brynlee",
+"value": 12327,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bailee",
+"value": 12112,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braylon",
+"value": 12003,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brantley",
+"value": 11554,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brant",
+"value": 11486,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benita",
+"value": 11295,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brycen",
+"value": 11016,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braydon",
+"value": 10824,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bruno",
+"value": 10771,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beckham",
+"value": 10605,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bria",
+"value": 10563,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barton",
+"value": 10437,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blakely",
+"value": 10367,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Burton",
+"value": 10341,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braylen",
+"value": 10237,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braeden",
+"value": 9997,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Briella",
+"value": 9875,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barney",
+"value": 9873,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernardo",
+"value": 9284,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Breanne",
+"value": 9085,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brinley",
+"value": 8919,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittani",
+"value": 8869,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boston",
+"value": 8465,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bodhi",
+"value": 8377,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bristol",
+"value": 8365,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Breana",
+"value": 8299,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bowen",
+"value": 8115,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brennen",
+"value": 8097,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bronson",
+"value": 7509,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benson",
+"value": 7387,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brain",
+"value": 7370,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brodie",
+"value": 7180,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braelyn",
+"value": 7092,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brook",
+"value": 6892,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Broderick",
+"value": 6819,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brylee",
+"value": 6774,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braelynn",
+"value": 6696,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernadine",
+"value": 6539,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baby",
+"value": 6502,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Briggs",
+"value": 5902,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Burt",
+"value": 5876,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandan",
+"value": 5349,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braiden",
+"value": 5347,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brigitte",
+"value": 5345,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barbra",
+"value": 5260,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bette",
+"value": 5146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bettie",
+"value": 5093,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baylor",
+"value": 5082,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blaze",
+"value": 5047,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blanche",
+"value": 5045,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britt",
+"value": 5006,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittni",
+"value": 4933,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Basil",
+"value": 4875,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Butch",
+"value": 4547,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baker",
+"value": 4490,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beverley",
+"value": 4470,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bambi",
+"value": 4427,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bodie",
+"value": 4367,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Briar",
+"value": 4302,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brisa",
+"value": 4296,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boone",
+"value": 3927,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bud",
+"value": 3924,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bettye",
+"value": 3896,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Booker",
+"value": 3833,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bonny",
+"value": 3831,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Branson",
+"value": 3813,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britany",
+"value": 3801,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Buffy",
+"value": 3755,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Berry",
+"value": 3569,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandyn",
+"value": 3562,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Belen",
+"value": 3545,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittanie",
+"value": 3500,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benedict",
+"value": 3499,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandee",
+"value": 3467,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Banks",
+"value": 3409,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blaire",
+"value": 3355,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braylee",
+"value": 3205,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britni",
+"value": 3183,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brixton",
+"value": 2948,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Buford",
+"value": 2907,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beulah",
+"value": 2696,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baron",
+"value": 2658,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blane",
+"value": 2626,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bentlee",
+"value": 2618,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Berenice",
+"value": 2617,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bradyn",
+"value": 2595,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brien",
+"value": 2537,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brannon",
+"value": 2514,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bettina",
+"value": 2464,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Breann",
+"value": 2457,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bree",
+"value": 2394,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bridger",
+"value": 2248,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brecken",
+"value": 2191,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Briley",
+"value": 2177,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blaise",
+"value": 2098,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bellamy",
+"value": 2035,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braedon",
+"value": 2028,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bertram",
+"value": 2006,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barron",
+"value": 1971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Burl",
+"value": 1959,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brentley",
+"value": 1900,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittaney",
+"value": 1899,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryana",
+"value": 1780,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benicio",
+"value": 1727,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brigette",
+"value": 1726,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bode",
+"value": 1713,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittny",
+"value": 1711,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bjorn",
+"value": 1665,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benton",
+"value": 1650,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Breonna",
+"value": 1448,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brionna",
+"value": 1444,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britton",
+"value": 1412,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boyce",
+"value": 1388,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boden",
+"value": 1304,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bently",
+"value": 1225,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Buster",
+"value": 1212,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brynleigh",
+"value": 1205,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Birdie",
+"value": 1181,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bear",
+"value": 1127,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barbie",
+"value": 1108,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beryl",
+"value": 1069,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Berkley",
+"value": 1038,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandt",
+"value": 1032,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittnee",
+"value": 959,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryn",
+"value": 826,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bexley",
+"value": 797,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Buck",
+"value": 746,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryleigh",
+"value": 728,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Babette",
+"value": 700,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brogan",
+"value": 693,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brion",
+"value": 625,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benji",
+"value": 592,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brysen",
+"value": 574,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britny",
+"value": 567,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brantlee",
+"value": 566,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boris",
+"value": 559,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Belle",
+"value": 549,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brea",
+"value": 501,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brandin",
+"value": 497,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brennon",
+"value": 484,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryer",
+"value": 432,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braulio",
+"value": 401,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittnie",
+"value": 376,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benjamen",
+"value": 338,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beyonce",
+"value": 301,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beckie",
+"value": 255,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brianda",
+"value": 224,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brande",
+"value": 214,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brewer",
+"value": 197,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bartholomew",
+"value": 192,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Belva",
+"value": 166,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bernita",
+"value": 161,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Boaz",
+"value": 153,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Blessing",
+"value": 140,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Britta",
+"value": 134,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bethzy",
+"value": 120,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bishop",
+"value": 109,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brayson",
+"value": 108,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bev",
+"value": 95,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beck",
+"value": 88,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Braylin",
+"value": 85,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Babyboy",
+"value": 80,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bartley",
+"value": 73,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brigid",
+"value": 72,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brinda",
+"value": 70,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bilal",
+"value": 69,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bethann",
+"value": 69,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Brittnay",
+"value": 68,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bayleigh",
+"value": 68,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bowie",
+"value": 66,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Bryton",
+"value": 43,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Burke",
+"value": 42,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Beaux",
+"value": 31,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Benjiman",
+"value": 30,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baylie",
+"value": 11,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Barrie",
+"value": 1,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Baxter",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bram",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Barack",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Buzz",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bea",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Becca",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bess",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Blythe",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bronwyn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bunny",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bao",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bastian",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Breck",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Babs",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Barnaby",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bee",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bela",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Berit",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Berkeley",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bertie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bertrand",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bevan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bijou",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bijan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Birgit",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Blossom",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Blue",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bohdan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bolivar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Briony",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bruna",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Brunhilde",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Bubba",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

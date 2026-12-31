@@ -1,0 +1,501 @@
+{
+"question": "Name a movie starring Leonardo DiCaprio or Brad Pitt",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Once Upon a Time in Hollywood",
+"value": 231866,
+"source": "Once_Upon_a_Time_in_Hollywood"
+},
+{
+"answer": "Titanic",
+"value": 155492,
+"source": "Titanic_(1997_film)"
+},
+{
+"answer": "Inception",
+"value": 132146,
+"source": "Inception"
+},
+{
+"answer": "Fight Club",
+"value": 116319,
+"source": "Fight_Club"
+},
+{
+"answer": "Troy",
+"value": 195747,
+"source": "Troy_(film)"
+},
+{
+"answer": "The Departed",
+"value": 116345,
+"source": "The_Departed"
+},
+{
+"answer": "Shutter Island",
+"value": 160388,
+"source": "Shutter_Island_(film)"
+},
+{
+"answer": "The Wolf of Wall Street",
+"value": 93561,
+"source": "The_Wolf_of_Wall_Street_(2013_film)"
+},
+{
+"answer": "Se7en",
+"value": 109310,
+"source": "Seven_(1995_film)"
+},
+{
+"answer": "Inglourious Basterds",
+"value": 139465,
+"source": "Inglourious_Basterds"
+},
+{
+"answer": "Catch Me If You Can",
+"value": 103019,
+"source": "Catch_Me_If_You_Can"
+},
+{
+"answer": "The Revenant",
+"value": 84890,
+"source": "The_Revenant_(2015_film)"
+},
+{
+"answer": "Ocean's Eleven",
+"value": 72549,
+"source": "Ocean's_Eleven"
+},
+{
+"answer": "Django Unchained",
+"value": 84011,
+"source": "Django_Unchained"
+},
+{
+"answer": "F1",
+"value": 116052,
+"source": "F1_(film)"
+},
+{
+"answer": "Killers of the Flower Moon",
+"value": 114961,
+"source": "Killers_of_the_Flower_Moon"
+},
+{
+"answer": "Moneyball",
+"value": 67856,
+"source": "Moneyball_(film)"
+},
+{
+"answer": "Don't Look Up",
+"value": 93219,
+"source": "Don't_Look_Up"
+},
+{
+"answer": "One Battle After Another",
+"value": 284770,
+"source": "One_Battle_After_Another"
+},
+{
+"answer": "Gangs of New York",
+"value": 69382,
+"source": "Gangs_of_New_York"
+},
+{
+"answer": "Bullet Train",
+"value": 67588,
+"source": "Bullet_Train_(film)"
+},
+{
+"answer": "The Curious Case of Benjamin Button",
+"value": 65496,
+"source": "The_Curious_Case_of_Benjamin_Button_(film)"
+},
+{
+"answer": "Romeo + Juliet",
+"value": 57194,
+"source": "Romeo_+_Juliet"
+},
+{
+"answer": "World War Z",
+"value": 55032,
+"source": "World_War_Z_(film)"
+},
+{
+"answer": "The Great Gatsby",
+"value": 49065,
+"source": "The_Great_Gatsby_(2013_film)"
+},
+{
+"answer": "The Big Short",
+"value": 83846,
+"source": "The_Big_Short_(film)"
+},
+{
+"answer": "Thelma & Louise",
+"value": 67175,
+"source": "Thelma_&_Louise"
+},
+{
+"answer": "The Aviator",
+"value": 61111,
+"source": "The_Aviator_(2004_film)"
+},
+{
+"answer": "Interview with the Vampire",
+"value": 61472,
+"source": "Interview_with_the_Vampire_(film)"
+},
+{
+"answer": "Mr. & Mrs. Smith",
+"value": 38094,
+"source": "Mr._&_Mrs._Smith_(2005_film)"
+},
+{
+"answer": "What's Eating Gilbert Grape",
+"value": 51275,
+"source": "What's_Eating_Gilbert_Grape"
+},
+{
+"answer": "Sleepers",
+"value": 105634,
+"source": "Sleepers_(film)"
+},
+{
+"answer": "War Machine",
+"value": 154159,
+"source": "War_Machine_(2026_film)"
+},
+{
+"answer": "Fury",
+"value": 60800,
+"source": "Fury_(2014_film)"
+},
+{
+"answer": "12 Monkeys",
+"value": 56302,
+"source": "12_Monkeys"
+},
+{
+"answer": "Legends of the Fall",
+"value": 50626,
+"source": "Legends_of_the_Fall"
+},
+{
+"answer": "Blood Diamond",
+"value": 41813,
+"source": "Blood_Diamond"
+},
+{
+"answer": "Snatch",
+"value": 48743,
+"source": "Snatch_(film)"
+},
+{
+"answer": "Ad Astra",
+"value": 49084,
+"source": "Ad_Astra_(film)"
+},
+{
+"answer": "Revolutionary Road",
+"value": 48697,
+"source": "Revolutionary_Road_(film)"
+},
+{
+"answer": "Ocean's Twelve",
+"value": 41315,
+"source": "Ocean's_Twelve"
+},
+{
+"answer": "Meet Joe Black",
+"value": 54884,
+"source": "Meet_Joe_Black"
+},
+{
+"answer": "Babylon",
+"value": 67403,
+"source": "Babylon_(2022_film)"
+},
+{
+"answer": "12 Years a Slave",
+"value": 61641,
+"source": "12_Years_a_Slave_(film)"
+},
+{
+"answer": "Ocean's Thirteen",
+"value": 37289,
+"source": "Ocean's_Thirteen"
+},
+{
+"answer": "Burn After Reading",
+"value": 51258,
+"source": "Burn_After_Reading"
+},
+{
+"answer": "The Adventures of Cliff Booth",
+"value": 166401,
+"source": "The_Further_Mis-Adventures_of_Cliff_Booth"
+},
+{
+"answer": "Babel",
+"value": 32301,
+"source": "Babel_(2006_film)"
+},
+{
+"answer": "True Romance",
+"value": 64699,
+"source": "True_Romance"
+},
+{
+"answer": "The Beach",
+"value": 33567,
+"source": "The_Beach_(film)"
+},
+{
+"answer": "The Man in the Iron Mask",
+"value": 34308,
+"source": "The_Man_in_the_Iron_Mask_(1998_film)"
+},
+{
+"answer": "Body of Lies",
+"value": 26899,
+"source": "Body_of_Lies_(film)"
+},
+{
+"answer": "The Basketball Diaries",
+"value": 30290,
+"source": "The_Basketball_Diaries_(film)"
+},
+{
+"answer": "A River Runs Through It",
+"value": 30592,
+"source": "A_River_Runs_Through_It_(film)"
+},
+{
+"answer": "The Quick and the Dead",
+"value": 26161,
+"source": "The_Quick_and_the_Dead_(1995_film)"
+},
+{
+"answer": "The Tree of Life",
+"value": 33716,
+"source": "The_Tree_of_Life_(film)"
+},
+{
+"answer": "The Lost City",
+"value": 36372,
+"source": "The_Lost_City_(2022_film)"
+},
+{
+"answer": "Seven Years in Tibet",
+"value": 25263,
+"source": "Seven_Years_in_Tibet_(1997_film)"
+},
+{
+"answer": "The Counselor",
+"value": 27181,
+"source": "The_Counselor"
+},
+{
+"answer": "This Boy's Life",
+"value": 18146,
+"source": "This_Boy's_Life"
+},
+{
+"answer": "Megamind",
+"value": 33230,
+"source": "Megamind"
+},
+{
+"answer": "J. Edgar",
+"value": 14867,
+"source": "J._Edgar"
+},
+{
+"answer": "Killing Them Softly",
+"value": 21358,
+"source": "Killing_Them_Softly"
+},
+{
+"answer": "Spy Game",
+"value": 18875,
+"source": "Spy_Game"
+},
+{
+"answer": "Allied",
+"value": 20008,
+"source": "Allied_(film)"
+},
+{
+"answer": "Deadpool 2",
+"value": 43796,
+"source": "Deadpool_2"
+},
+{
+"answer": "The Mexican",
+"value": 13626,
+"source": "The_Mexican"
+},
+{
+"answer": "Wolfs",
+"value": 35174,
+"source": "Wolfs_(film)"
+},
+{
+"answer": "Being John Malkovich",
+"value": 46391,
+"source": "Being_John_Malkovich"
+},
+{
+"answer": "The Assassination of Jesse James",
+"value": 25588,
+"source": "The_Assassination_of_Jesse_James_by_the_Coward_Robert_Ford"
+},
+{
+"answer": "Sinbad: Legend of the Seven Seas",
+"value": 20950,
+"source": "Sinbad:_Legend_of_the_Seven_Seas"
+},
+{
+"answer": "Happy Feet Two",
+"value": 16124,
+"source": "Happy_Feet_Two"
+},
+{
+"answer": "Cool World",
+"value": 16460,
+"source": "Cool_World"
+},
+{
+"answer": "The Devil's Own",
+"value": 16991,
+"source": "The_Devil's_Own"
+},
+{
+"answer": "Kalifornia",
+"value": 10042,
+"source": "Kalifornia"
+},
+{
+"answer": "By the Sea",
+"value": 5314,
+"source": "By_the_Sea_(2015_film)"
+},
+{
+"answer": "Marvin's Room",
+"value": 9829,
+"source": "Marvin's_Room_(film)"
+},
+{
+"answer": "Less Than Zero",
+"value": 25605,
+"source": "Less_than_Zero_(film)"
+},
+{
+"answer": "Poison Ivy",
+"value": 13120,
+"source": "Poison_Ivy_(1992_film)"
+},
+{
+"answer": "Don's Plum",
+"value": 8637,
+"source": "Don's_Plum"
+},
+{
+"answer": "Celebrity",
+"value": 5786,
+"source": "Celebrity_(1998_film)"
+},
+{
+"answer": "Total Eclipse",
+"value": 5764,
+"source": "Total_Eclipse_(film)"
+},
+{
+"answer": "No Way Out",
+"value": 21492,
+"source": "No_Way_Out_(1987_film)"
+},
+{
+"answer": "Confessions of a Dangerous Mind",
+"value": 18032,
+"source": "Confessions_of_a_Dangerous_Mind_(film)"
+},
+{
+"answer": "Johnny Suede",
+"value": 3002,
+"source": "Johnny_Suede"
+},
+{
+"answer": "The Foot Shooting Party",
+"value": 19349,
+"source": "Touchstone_Pictures"
+},
+{
+"answer": "Critters 3",
+"value": 4854,
+"source": "Critters_3"
+},
+{
+"answer": "Before the Flood",
+"value": 3751,
+"source": "Before_the_Flood_(film)"
+},
+{
+"answer": "Full Frontal",
+"value": 5724,
+"source": "Full_Frontal_(film)"
+},
+{
+"answer": "Cutting Class",
+"value": 4227,
+"source": "Cutting_Class"
+},
+{
+"answer": "The Dark Side of the Sun",
+"value": 3229,
+"source": "The_Dark_Side_of_the_Sun_(film)"
+},
+{
+"answer": "Too Young to Die?",
+"value": 2630,
+"source": "Too_Young_to_Die?"
+},
+{
+"answer": "The 11th Hour",
+"value": 1778,
+"source": "The_11th_Hour_(2007_film)"
+},
+{
+"answer": "Voyage of Time",
+"value": 4901,
+"source": "Voyage_of_Time"
+},
+{
+"answer": "The Audition",
+"value": 4860,
+"source": "The_Audition_(2015_film)"
+},
+{
+"answer": "No Man's Land",
+"value": 5079,
+"source": "No_Man's_Land_(1987_film)"
+},
+{
+"answer": "Across the Tracks",
+"value": 1821,
+"source": "Across_the_Tracks"
+},
+{
+"answer": "The Favor",
+"value": 2240,
+"source": "The_Favor_(1994_film)"
+},
+{
+"answer": "Hunk",
+"value": 2756,
+"source": "Hunk_(film)"
+}
+]
+}

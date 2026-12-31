@@ -1,0 +1,1641 @@
+{
+"question": "Name an animal that lives in the ocean",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Shark",
+"value": 64628,
+"source": "Shark"
+},
+{
+"answer": "Octopus",
+"value": 62257,
+"source": "Octopus"
+},
+{
+"answer": "Fish",
+"value": 63815,
+"source": "Fish"
+},
+{
+"answer": "Jellyfish",
+"value": 63157,
+"source": "Jellyfish"
+},
+{
+"answer": "Orca",
+"value": 121001,
+"source": "Orca"
+},
+{
+"answer": "Dolphin",
+"value": 42608,
+"source": "Dolphin"
+},
+{
+"answer": "Seal",
+"value": 48247,
+"source": "Pinniped"
+},
+{
+"answer": "Great white shark",
+"value": 73459,
+"source": "Great_white_shark"
+},
+{
+"answer": "Sperm whale",
+"value": 78441,
+"source": "Sperm_whale"
+},
+{
+"answer": "Blue whale",
+"value": 73146,
+"source": "Blue_whale"
+},
+{
+"answer": "Whale",
+"value": 34120,
+"source": "Whale"
+},
+{
+"answer": "Whale shark",
+"value": 56025,
+"source": "Whale_shark"
+},
+{
+"answer": "Manatee",
+"value": 40458,
+"source": "Manatee"
+},
+{
+"answer": "Seahorse",
+"value": 34320,
+"source": "Seahorse"
+},
+{
+"answer": "Penguin",
+"value": 54364,
+"source": "Penguin"
+},
+{
+"answer": "Walrus",
+"value": 38406,
+"source": "Walrus"
+},
+{
+"answer": "Lobster",
+"value": 29316,
+"source": "Lobster"
+},
+{
+"answer": "Humpback whale",
+"value": 38855,
+"source": "Humpback_whale"
+},
+{
+"answer": "Sea lion",
+"value": 29288,
+"source": "Sea_lion"
+},
+{
+"answer": "Salmon",
+"value": 30347,
+"source": "Salmon"
+},
+{
+"answer": "Giant squid",
+"value": 59393,
+"source": "Giant_squid"
+},
+{
+"answer": "Stingray",
+"value": 26988,
+"source": "Stingray"
+},
+{
+"answer": "Squid",
+"value": 26457,
+"source": "Squid"
+},
+{
+"answer": "Eel",
+"value": 27637,
+"source": "Eel"
+},
+{
+"answer": "Starfish",
+"value": 25107,
+"source": "Starfish"
+},
+{
+"answer": "Horseshoe crab",
+"value": 50053,
+"source": "Horseshoe_crab"
+},
+{
+"answer": "Cod",
+"value": 31426,
+"source": "Cod"
+},
+{
+"answer": "Sea otter",
+"value": 27633,
+"source": "Sea_otter"
+},
+{
+"answer": "Tuna",
+"value": 26471,
+"source": "Tuna"
+},
+{
+"answer": "Crab",
+"value": 23340,
+"source": "Crab"
+},
+{
+"answer": "Narwhal",
+"value": 56835,
+"source": "Narwhal"
+},
+{
+"answer": "Mahi-mahi",
+"value": 33337,
+"source": "Mahi-mahi"
+},
+{
+"answer": "Barnacle",
+"value": 41492,
+"source": "Barnacle"
+},
+{
+"answer": "Hammerhead shark",
+"value": 26602,
+"source": "Hammerhead_shark"
+},
+{
+"answer": "Bull shark",
+"value": 37298,
+"source": "Bull_shark"
+},
+{
+"answer": "Oyster",
+"value": 23685,
+"source": "Oyster"
+},
+{
+"answer": "Anglerfish",
+"value": 39486,
+"source": "Anglerfish"
+},
+{
+"answer": "Swordfish",
+"value": 21465,
+"source": "Swordfish"
+},
+{
+"answer": "Greenland shark",
+"value": 69822,
+"source": "Greenland_shark"
+},
+{
+"answer": "Sea sponge",
+"value": 32633,
+"source": "Sponge"
+},
+{
+"answer": "Shrimp",
+"value": 19895,
+"source": "Shrimp"
+},
+{
+"answer": "Clownfish",
+"value": 19535,
+"source": "Clownfish"
+},
+{
+"answer": "Sea turtle",
+"value": 17961,
+"source": "Sea_turtle"
+},
+{
+"answer": "Tiger shark",
+"value": 31001,
+"source": "Tiger_shark"
+},
+{
+"answer": "Lionfish",
+"value": 36195,
+"source": "Lionfish"
+},
+{
+"answer": "Sea urchin",
+"value": 29567,
+"source": "Sea_urchin"
+},
+{
+"answer": "Mackerel",
+"value": 21512,
+"source": "Mackerel"
+},
+{
+"answer": "Cuttlefish",
+"value": 33858,
+"source": "Cuttlefish"
+},
+{
+"answer": "Halibut",
+"value": 21230,
+"source": "Halibut"
+},
+{
+"answer": "Dugong",
+"value": 35968,
+"source": "Dugong"
+},
+{
+"answer": "Barracuda",
+"value": 28288,
+"source": "Barracuda"
+},
+{
+"answer": "Scallop",
+"value": 30927,
+"source": "Scallop"
+},
+{
+"answer": "Basking shark",
+"value": 37253,
+"source": "Basking_shark"
+},
+{
+"answer": "Sardine",
+"value": 19977,
+"source": "Sardine"
+},
+{
+"answer": "Nautilus",
+"value": 30038,
+"source": "Nautilus"
+},
+{
+"answer": "Coelacanth",
+"value": 50124,
+"source": "Coelacanth"
+},
+{
+"answer": "Manta ray",
+"value": 24890,
+"source": "Manta_ray"
+},
+{
+"answer": "Coral",
+"value": 24467,
+"source": "Coral"
+},
+{
+"answer": "Grouper",
+"value": 18715,
+"source": "Grouper"
+},
+{
+"answer": "Plankton",
+"value": 17591,
+"source": "Plankton"
+},
+{
+"answer": "Sea cucumber",
+"value": 24726,
+"source": "Sea_cucumber"
+},
+{
+"answer": "Moray eel",
+"value": 19405,
+"source": "Moray_eel"
+},
+{
+"answer": "Hermit crab",
+"value": 19585,
+"source": "Hermit_crab"
+},
+{
+"answer": "Anchovy",
+"value": 17468,
+"source": "Anchovy"
+},
+{
+"answer": "Porpoise",
+"value": 24631,
+"source": "Porpoise"
+},
+{
+"answer": "Pufferfish",
+"value": 20801,
+"source": "Tetraodontidae"
+},
+{
+"answer": "Clam",
+"value": 14289,
+"source": "Clam"
+},
+{
+"answer": "Sand dollar",
+"value": 18609,
+"source": "Sand_dollar"
+},
+{
+"answer": "Portuguese man o' war",
+"value": 56004,
+"source": "Portuguese_man_o'_war"
+},
+{
+"answer": "Sea anemone",
+"value": 20324,
+"source": "Sea_anemone"
+},
+{
+"answer": "Colossal squid",
+"value": 50624,
+"source": "Colossal_squid"
+},
+{
+"answer": "Snail",
+"value": 22399,
+"source": "Snail"
+},
+{
+"answer": "Krill",
+"value": 19698,
+"source": "Krill"
+},
+{
+"answer": "Mantis shrimp",
+"value": 33468,
+"source": "Mantis_shrimp"
+},
+{
+"answer": "Oarfish",
+"value": 26899,
+"source": "Oarfish"
+},
+{
+"answer": "Conch",
+"value": 16299,
+"source": "Conch"
+},
+{
+"answer": "Lamprey",
+"value": 25944,
+"source": "Lamprey"
+},
+{
+"answer": "Flying fish",
+"value": 14000,
+"source": "Flying_fish"
+},
+{
+"answer": "Flounder",
+"value": 12265,
+"source": "Flounder"
+},
+{
+"answer": "Leopard seal",
+"value": 37201,
+"source": "Leopard_seal"
+},
+{
+"answer": "Goblin shark",
+"value": 19605,
+"source": "Goblin_shark"
+},
+{
+"answer": "Mussel",
+"value": 16763,
+"source": "Mussel"
+},
+{
+"answer": "Lemon shark",
+"value": 17514,
+"source": "Lemon_shark"
+},
+{
+"answer": "Thresher shark",
+"value": 17242,
+"source": "Thresher_shark"
+},
+{
+"answer": "Sea snake",
+"value": 12053,
+"source": "Sea_snake"
+},
+{
+"answer": "Saltwater crocodile",
+"value": 56201,
+"source": "Saltwater_crocodile"
+},
+{
+"answer": "Marlin",
+"value": 13747,
+"source": "Marlin"
+},
+{
+"answer": "Hagfish",
+"value": 18925,
+"source": "Hagfish"
+},
+{
+"answer": "Sailfish",
+"value": 10759,
+"source": "Sailfish"
+},
+{
+"answer": "Abalone",
+"value": 24306,
+"source": "Abalone"
+},
+{
+"answer": "Nurse shark",
+"value": 12869,
+"source": "Nurse_shark"
+},
+{
+"answer": "Haddock",
+"value": 15524,
+"source": "Haddock"
+},
+{
+"answer": "Vaquita",
+"value": 25278,
+"source": "Vaquita"
+},
+{
+"answer": "Remora",
+"value": 16213,
+"source": "Remora"
+},
+{
+"answer": "Sea bass",
+"value": 8875,
+"source": "Sea_bass"
+},
+{
+"answer": "Elephant seal",
+"value": 20394,
+"source": "Elephant_seal"
+},
+{
+"answer": "Herring",
+"value": 14133,
+"source": "Herring"
+},
+{
+"answer": "Stonefish",
+"value": 12853,
+"source": "Synanceia"
+},
+{
+"answer": "Pollock",
+"value": 13850,
+"source": "Pollock"
+},
+{
+"answer": "Wahoo",
+"value": 13684,
+"source": "Wahoo"
+},
+{
+"answer": "Bowhead whale",
+"value": 22338,
+"source": "Bowhead_whale"
+},
+{
+"answer": "Monkfish",
+"value": 14116,
+"source": "Lophius"
+},
+{
+"answer": "Leatherback turtle",
+"value": 19851,
+"source": "Leatherback_sea_turtle"
+},
+{
+"answer": "Siphonophore",
+"value": 29674,
+"source": "Siphonophore"
+},
+{
+"answer": "Box jellyfish",
+"value": 28089,
+"source": "Box_jellyfish"
+},
+{
+"answer": "False Killer Whale",
+"value": 24572,
+"source": "False_killer_whale"
+},
+{
+"answer": "Sea slug",
+"value": 7967,
+"source": "Sea_slug"
+},
+{
+"answer": "Sawfish",
+"value": 10778,
+"source": "Sawfish"
+},
+{
+"answer": "Prawn",
+"value": 14080,
+"source": "Prawn"
+},
+{
+"answer": "Blue-ringed octopus",
+"value": 46585,
+"source": "Blue-ringed_octopus"
+},
+{
+"answer": "King crab",
+"value": 13381,
+"source": "King_crab"
+},
+{
+"answer": "Triggerfish",
+"value": 10119,
+"source": "Triggerfish"
+},
+{
+"answer": "Mako shark",
+"value": 9060,
+"source": "Mako_shark"
+},
+{
+"answer": "Fin whale",
+"value": 17086,
+"source": "Fin_whale"
+},
+{
+"answer": "Parrotfish",
+"value": 9796,
+"source": "Parrotfish"
+},
+{
+"answer": "Harbor seal",
+"value": 14866,
+"source": "Harbor_seal"
+},
+{
+"answer": "Megamouth",
+"value": 18050,
+"source": "Megamouth_shark"
+},
+{
+"answer": "Cookiecutter shark",
+"value": 17733,
+"source": "Cookiecutter_shark"
+},
+{
+"answer": "Comb jelly",
+"value": 20519,
+"source": "Ctenophora"
+},
+{
+"answer": "Pilot whale",
+"value": 15949,
+"source": "Pilot_whale"
+},
+{
+"answer": "Striped bass",
+"value": 9489,
+"source": "Striped_bass"
+},
+{
+"answer": "Bottlenose dolphin",
+"value": 15225,
+"source": "Bottlenose_dolphin"
+},
+{
+"answer": "Giant isopod",
+"value": 12838,
+"source": "Giant_isopod"
+},
+{
+"answer": "Sole",
+"value": 9348,
+"source": "Sole_(fish)"
+},
+{
+"answer": "Bluefish",
+"value": 8750,
+"source": "Bluefish"
+},
+{
+"answer": "Loggerhead turtle",
+"value": 13491,
+"source": "Loggerhead_sea_turtle"
+},
+{
+"answer": "Tarpon",
+"value": 8368,
+"source": "Tarpon"
+},
+{
+"answer": "Dungeness crab",
+"value": 10023,
+"source": "Dungeness_crab"
+},
+{
+"answer": "Lion's mane jellyfish",
+"value": 18618,
+"source": "Lion's_mane_jellyfish"
+},
+{
+"answer": "Green sea turtle",
+"value": 16967,
+"source": "Green_sea_turtle"
+},
+{
+"answer": "Salmon shark",
+"value": 9604,
+"source": "Salmon_shark"
+},
+{
+"answer": "Minke whale",
+"value": 11703,
+"source": "Minke_whale"
+},
+{
+"answer": "Geoduck",
+"value": 20609,
+"source": "Geoduck"
+},
+{
+"answer": "Gray whale",
+"value": 10983,
+"source": "Gray_whale"
+},
+{
+"answer": "Hawksbill turtle",
+"value": 10862,
+"source": "Hawksbill_sea_turtle"
+},
+{
+"answer": "Giant Pacific octopus",
+"value": 20687,
+"source": "Giant_Pacific_octopus"
+},
+{
+"answer": "Right whale",
+"value": 10854,
+"source": "Right_whale"
+},
+{
+"answer": "Blobfish",
+"value": 7783,
+"source": "Blobfish"
+},
+{
+"answer": "Wrasse",
+"value": 6281,
+"source": "Wrasse"
+},
+{
+"answer": "Blue shark",
+"value": 10871,
+"source": "Blue_shark"
+},
+{
+"answer": "Cone snail",
+"value": 18187,
+"source": "Cone_snail"
+},
+{
+"answer": "Copepod",
+"value": 16319,
+"source": "Copepod"
+},
+{
+"answer": "Feather star",
+"value": 16013,
+"source": "Crinoid"
+},
+{
+"answer": "Sea spider",
+"value": 14907,
+"source": "Sea_spider"
+},
+{
+"answer": "Flatworm",
+"value": 14469,
+"source": "Flatworm"
+},
+{
+"answer": "Pipefish",
+"value": 6528,
+"source": "Pipefish"
+},
+{
+"answer": "Steller sea lion",
+"value": 11966,
+"source": "Steller_sea_lion"
+},
+{
+"answer": "Red snapper",
+"value": 1899,
+"source": "Red_snapper"
+},
+{
+"answer": "Fur seal",
+"value": 8467,
+"source": "Fur_seal"
+},
+{
+"answer": "Marine iguana",
+"value": 8599,
+"source": "Marine_iguana"
+},
+{
+"answer": "Porbeagle",
+"value": 10756,
+"source": "Porbeagle"
+},
+{
+"answer": "Beaked whale",
+"value": 10369,
+"source": "Beaked_whale"
+},
+{
+"answer": "Fiddler crab",
+"value": 6295,
+"source": "Fiddler_crab"
+},
+{
+"answer": "Sturgeon",
+"value": 31742,
+"source": "Sturgeon"
+},
+{
+"answer": "Bobbit worm",
+"value": 11895,
+"source": "Eunice_aphroditois"
+},
+{
+"answer": "Moon jellyfish",
+"value": 10266,
+"source": "Aurelia_aurita"
+},
+{
+"answer": "Gray seal",
+"value": 9645,
+"source": "Grey_seal"
+},
+{
+"answer": "Chiton",
+"value": 13773,
+"source": "Chiton"
+},
+{
+"answer": "Electric ray",
+"value": 5564,
+"source": "Electric_ray"
+},
+{
+"answer": "Bonefish",
+"value": 2987,
+"source": "Bonefish"
+},
+{
+"answer": "Frilled shark",
+"value": 8045,
+"source": "Frilled_shark"
+},
+{
+"answer": "Angelfish",
+"value": 707,
+"source": "Angelfish"
+},
+{
+"answer": "Cowrie",
+"value": 11321,
+"source": "Cowrie"
+},
+{
+"answer": "Humboldt squid",
+"value": 13434,
+"source": "Humboldt_squid"
+},
+{
+"answer": "Pilot fish",
+"value": 3430,
+"source": "Pilot_fish"
+},
+{
+"answer": "Harp seal",
+"value": 8251,
+"source": "Harp_seal"
+},
+{
+"answer": "Moorish idol",
+"value": 4893,
+"source": "Moorish_idol"
+},
+{
+"answer": "Whelk",
+"value": 10891,
+"source": "Whelk"
+},
+{
+"answer": "Amphipod",
+"value": 10132,
+"source": "Amphipoda"
+},
+{
+"answer": "Chilean sea bass",
+"value": 14161,
+"source": "Patagonian_toothfish"
+},
+{
+"answer": "Wobbegong",
+"value": 6937,
+"source": "Wobbegong"
+},
+{
+"answer": "Bristle worm",
+"value": 9552,
+"source": "Polychaete"
+},
+{
+"answer": "Butterflyfish",
+"value": 4237,
+"source": "Butterflyfish"
+},
+{
+"answer": "Snow crab",
+"value": 3497,
+"source": "Chionoecetes"
+},
+{
+"answer": "Sei whale",
+"value": 7070,
+"source": "Sei_whale"
+},
+{
+"answer": "Leopard shark",
+"value": 6452,
+"source": "Leopard_shark"
+},
+{
+"answer": "California sea lion",
+"value": 7987,
+"source": "California_sea_lion"
+},
+{
+"answer": "Surgeonfish",
+"value": 4065,
+"source": "Acanthuridae"
+},
+{
+"answer": "Monk seal",
+"value": 4929,
+"source": "Monk_seal"
+},
+{
+"answer": "Pilchard",
+"value": 19977,
+"source": "Sardine"
+},
+{
+"answer": "Risso's dolphin",
+"value": 7040,
+"source": "Risso's_dolphin"
+},
+{
+"answer": "Reef shark",
+"value": 1483,
+"source": "Reef_shark"
+},
+{
+"answer": "Blue tang",
+"value": 311,
+"source": "Blue_tang"
+},
+{
+"answer": "Guitarfish",
+"value": 4093,
+"source": "Guitarfish"
+},
+{
+"answer": "Vampire squid",
+"value": 11218,
+"source": "Vampire_squid"
+},
+{
+"answer": "Ringed Seal",
+"value": 6991,
+"source": "Ringed_seal"
+},
+{
+"answer": "Beluga",
+"value": 631,
+"source": "Beluga"
+},
+{
+"answer": "Skate",
+"value": 3529,
+"source": "Skate_(series)"
+},
+{
+"answer": "Sunfish (mola mola)",
+"value": 2084,
+"source": "Sunfish"
+},
+{
+"answer": "Hake",
+"value": 15981,
+"source": "Hake"
+},
+{
+"answer": "Goby",
+"value": 2691,
+"source": "Gobioidei"
+},
+{
+"answer": "Zebra shark",
+"value": 4929,
+"source": "Zebra_shark"
+},
+{
+"answer": "Limpet",
+"value": 8581,
+"source": "Limpet"
+},
+{
+"answer": "Common Dolphin",
+"value": 5532,
+"source": "Common_dolphin"
+},
+{
+"answer": "Giant clam",
+"value": 8658,
+"source": "Giant_clam"
+},
+{
+"answer": "Angel shark",
+"value": 4629,
+"source": "Angelshark"
+},
+{
+"answer": "Weddell seal",
+"value": 5329,
+"source": "Weddell_seal"
+},
+{
+"answer": "Damselfish",
+"value": 2126,
+"source": "Damselfish"
+},
+{
+"answer": "Spider Crab",
+"value": 1870,
+"source": "Majoidea"
+},
+{
+"answer": "Yellowfin tuna",
+"value": 11956,
+"source": "Yellowfin_tuna"
+},
+{
+"answer": "Sea angel",
+"value": 7370,
+"source": "Sea_angel"
+},
+{
+"answer": "Grenadier",
+"value": 9879,
+"source": "Grenadier"
+},
+{
+"answer": "Brittle star",
+"value": 6596,
+"source": "Brittle_star"
+},
+{
+"answer": "Dumbo octopus",
+"value": 8357,
+"source": "Grimpoteuthis"
+},
+{
+"answer": "Barreleye",
+"value": 9263,
+"source": "Barreleye"
+},
+{
+"answer": "Turbot",
+"value": 12534,
+"source": "Turbot"
+},
+{
+"answer": "Spinner dolphin",
+"value": 2960,
+"source": "Spinner_dolphin"
+},
+{
+"answer": "Kemp's ridley",
+"value": 4677,
+"source": "Kemp's_ridley_sea_turtle"
+},
+{
+"answer": "Bonito",
+"value": 10256,
+"source": "Bonito"
+},
+{
+"answer": "Tang",
+"value": 1203,
+"source": "Tang"
+},
+{
+"answer": "Blue crab",
+"value": 746,
+"source": "Blue_crab"
+},
+{
+"answer": "Skipjack",
+"value": 9697,
+"source": "Skipjack_tuna"
+},
+{
+"answer": "Seadragon",
+"value": 514,
+"source": "Sea_Dragon"
+},
+{
+"answer": "John Dory",
+"value": 11038,
+"source": "John_Dory"
+},
+{
+"answer": "Tube worm",
+"value": 1443,
+"source": "Tube_worm"
+},
+{
+"answer": "Shad",
+"value": 11463,
+"source": "Soviet_Air_Forces"
+},
+{
+"answer": "Blenny",
+"value": 941,
+"source": "Blennioidei"
+},
+{
+"answer": "Chimaera",
+"value": 12246,
+"source": "Chimaera"
+},
+{
+"answer": "Quahog",
+"value": 5933,
+"source": "Hard_clam"
+},
+{
+"answer": "Ribbon worm",
+"value": 4555,
+"source": "Nemertea"
+},
+{
+"answer": "Sea pen",
+"value": 3610,
+"source": "Sea_pen"
+},
+{
+"answer": "Orange roughy",
+"value": 6970,
+"source": "Orange_roughy"
+},
+{
+"answer": "Argonaut",
+"value": 5372,
+"source": "Argonaut_(animal)"
+},
+{
+"answer": "Lanternfish",
+"value": 6162,
+"source": "Lanternfish"
+},
+{
+"answer": "Pompano",
+"value": 7611,
+"source": "Pompano"
+},
+{
+"answer": "Amberjack",
+"value": 7292,
+"source": "Amberjack"
+},
+{
+"answer": "Albacore",
+"value": 7951,
+"source": "Albacore"
+},
+{
+"answer": "Pistol shrimp",
+"value": 12628,
+"source": "Alpheidae"
+},
+{
+"answer": "Frogfish",
+"value": 6472,
+"source": "Frogfish"
+},
+{
+"answer": "Mimic octopus",
+"value": 4901,
+"source": "Mimic_octopus"
+},
+{
+"answer": "Sea hare",
+"value": 3354,
+"source": "Aplysiida"
+},
+{
+"answer": "Cobia",
+"value": 6435,
+"source": "Cobia"
+},
+{
+"answer": "Ling",
+"value": 8330,
+"source": "Diminutive"
+},
+{
+"answer": "Scorpionfish",
+"value": 6115,
+"source": "Scorpaenidae"
+},
+{
+"answer": "Fire coral",
+"value": 2166,
+"source": "Fire_coral"
+},
+{
+"answer": "Dogfish",
+"value": 1230,
+"source": "Dogfish"
+},
+{
+"answer": "Snailfish",
+"value": 5144,
+"source": "Snailfish"
+},
+{
+"answer": "Sea butterfly",
+"value": 2861,
+"source": "Sea_butterfly"
+},
+{
+"answer": "King mackerel",
+"value": 6332,
+"source": "King_mackerel"
+},
+{
+"answer": "Murex",
+"value": 3148,
+"source": "Murex"
+},
+{
+"answer": "Squirrelfish",
+"value": 9270,
+"source": "WebKit"
+},
+{
+"answer": "Yellowtail",
+"value": 5507,
+"source": "Yellowtail_amberjack"
+},
+{
+"answer": "Sea fan",
+"value": 1441,
+"source": "Alcyonacea"
+},
+{
+"answer": "Christmas tree worm",
+"value": 1597,
+"source": "Spirobranchus_giganteus"
+},
+{
+"answer": "Brain coral",
+"value": 1371,
+"source": "Brain_coral"
+},
+{
+"answer": "Viperfish",
+"value": 3179,
+"source": "Viperfish"
+},
+{
+"answer": "Sea nettle",
+"value": 1194,
+"source": "Chrysaora"
+},
+{
+"answer": "Opah",
+"value": 7341,
+"source": "Opah"
+},
+{
+"answer": "Staghorn coral",
+"value": 1189,
+"source": "Staghorn_coral"
+},
+{
+"answer": "Whitetip",
+"value": 35,
+"source": "Whitetip"
+},
+{
+"answer": "Brine Shrimp",
+"value": 9708,
+"source": "Brine_shrimp"
+},
+{
+"answer": "Escolar",
+"value": 6656,
+"source": "Escolar"
+},
+{
+"answer": "Spiny lobster",
+"value": 8407,
+"source": "Spiny_lobster"
+},
+{
+"answer": "Garfish",
+"value": 6167,
+"source": "Garfish"
+},
+{
+"answer": "Bobtail squid",
+"value": 2044,
+"source": "Bobtail_squid"
+},
+{
+"answer": "Firefly squid",
+"value": 2041,
+"source": "Firefly_squid"
+},
+{
+"answer": "Razor clam",
+"value": 1659,
+"source": "Razor_clam"
+},
+{
+"answer": "Wolffish",
+"value": 2651,
+"source": "Anarhichadidae"
+},
+{
+"answer": "Sprat",
+"value": 5385,
+"source": "Sprat"
+},
+{
+"answer": "Feather duster worm",
+"value": 696,
+"source": "Sabellidae"
+},
+{
+"answer": "Jack",
+"value": 3343,
+"source": "Carangidae"
+},
+{
+"answer": "Capelin",
+"value": 4932,
+"source": "Capelin"
+},
+{
+"answer": "Sea robin",
+"value": 2515,
+"source": "Triglidae"
+},
+{
+"answer": "Langoustine",
+"value": 7908,
+"source": "Nephrops_norvegicus"
+},
+{
+"answer": "Sea bream",
+"value": 4651,
+"source": "Sparidae"
+},
+{
+"answer": "Fangtooth",
+"value": 1871,
+"source": "Fangtooth"
+},
+{
+"answer": "Periwinkle",
+"value": 848,
+"source": "Periwinkle"
+},
+{
+"answer": "Croaker",
+"value": 3193,
+"source": "Sciaenidae"
+},
+{
+"answer": "Sea Pig",
+"value": 499,
+"source": "Sea_pig"
+},
+{
+"answer": "Plaice",
+"value": 3965,
+"source": "Plaice"
+},
+{
+"answer": "Tilefish",
+"value": 3437,
+"source": "Tilefish"
+},
+{
+"answer": "Redfish",
+"value": 2732,
+"source": "Redfish"
+},
+{
+"answer": "Cleaner wrasse",
+"value": 6281,
+"source": "Wrasse"
+},
+{
+"answer": "Humphead wrasse",
+"value": 6274,
+"source": "Humphead_wrasse"
+},
+{
+"answer": "Lumpfish",
+"value": 1948,
+"source": "Cyclopteridae"
+},
+{
+"answer": "Conger eel",
+"value": 4527,
+"source": "Conger"
+},
+{
+"answer": "Menhaden",
+"value": 3896,
+"source": "Menhaden"
+},
+{
+"answer": "Black drum",
+"value": 2373,
+"source": "Black_drum"
+},
+{
+"answer": "Hogfish",
+"value": 2604,
+"source": "Hogfish"
+},
+{
+"answer": "Tautog",
+"value": 2098,
+"source": "Tautog"
+},
+{
+"answer": "Permit",
+"value": 1710,
+"source": "Permit_(fish)"
+},
+{
+"answer": "Porcupinefish",
+"value": 4895,
+"source": "Porcupinefish"
+},
+{
+"answer": "Toadfish",
+"value": 1251,
+"source": "Toadfish"
+},
+{
+"answer": "Cockle",
+"value": 320,
+"source": "Cockle"
+},
+{
+"answer": "Slipper lobster",
+"value": 4822,
+"source": "Slipper_lobster"
+},
+{
+"answer": "Dragonfish",
+"value": 410,
+"source": "Dragonfish"
+},
+{
+"answer": "Gulper eel",
+"value": 351,
+"source": "Gulper_eel"
+},
+{
+"answer": "Porcelain Crab",
+"value": 5050,
+"source": "Porcelain_crab"
+},
+{
+"answer": "Garden eel",
+"value": 2383,
+"source": "Heterocongrinae"
+},
+{
+"answer": "Squat lobster",
+"value": 4380,
+"source": "Squat_lobster"
+},
+{
+"answer": "Ribbon eel",
+"value": 2237,
+"source": "Ribbon_eel"
+},
+{
+"answer": "Ghost crab",
+"value": 4069,
+"source": "Ghost_crab"
+},
+{
+"answer": "Tripod fish",
+"value": 274,
+"source": "Tripod_fish"
+},
+{
+"answer": "Weakfish",
+"value": 1033,
+"source": "Cynoscion"
+},
+{
+"answer": "Hatchetfish",
+"value": 117,
+"source": "Hatchetfish"
+},
+{
+"answer": "Batfish",
+"value": 295,
+"source": "Batfish"
+},
+{
+"answer": "Sand lance",
+"value": 1428,
+"source": "Sand_lance"
+},
+{
+"answer": "Sally Lightfoot crab",
+"value": 3041,
+"source": "Grapsus_grapsus"
+},
+{
+"answer": "Boxfish",
+"value": 2012,
+"source": "Ostraciidae"
+},
+{
+"answer": "Cutlassfish",
+"value": 1661,
+"source": "Cutlassfish"
+},
+{
+"answer": "Trunkfish",
+"value": 2012,
+"source": "Ostraciidae"
+},
+{
+"answer": "Sheepshead",
+"value": 347,
+"source": "Sheepshead"
+},
+{
+"answer": "Halfbeak",
+"value": 1094,
+"source": "Halfbeak"
+},
+{
+"answer": "Snook",
+"value": 355,
+"source": "Snook"
+},
+{
+"answer": "Cleaner shrimp",
+"value": 1965,
+"source": "Cleaner_shrimp"
+},
+{
+"answer": "Filefish",
+"value": 1738,
+"source": "Filefish"
+},
+{
+"answer": "Mullet",
+"value": 506,
+"source": "Mullet"
+},
+{
+"answer": "Whiting",
+"value": 332,
+"source": "Whiting"
+},
+{
+"answer": "Porgy",
+"value": 181,
+"source": "Porgy"
+},
+{
+"answer": "Tripletail",
+"value": 191,
+"source": "Lobotes"
+},
+{
+"answer": "Cardinalfish",
+"value": 836,
+"source": "Apogonidae"
+},
+{
+"answer": "Decorator crab",
+"value": 1679,
+"source": "Decorator_crab"
+},
+{
+"answer": "Harlequin shrimp",
+"value": 1242,
+"source": "Hymenocera"
+},
+{
+"answer": "Smelt",
+"value": 278,
+"source": "Smelt"
+},
+{
+"answer": "Jawfish",
+"value": 714,
+"source": "Opistognathidae"
+},
+{
+"answer": "Anthias",
+"value": 584,
+"source": "Anthiadidae"
+},
+{
+"answer": "Yeti crab",
+"value": 1450,
+"source": "Kiwa_(crustacean)"
+},
+{
+"answer": "Hawkfish",
+"value": 405,
+"source": "Cirrhitidae"
+},
+{
+"answer": "Dottyback",
+"value": 402,
+"source": "Dottyback"
+},
+{
+"answer": "Mole crab",
+"value": 1208,
+"source": "Hippoidea"
+},
+{
+"answer": "Pom-pom crab",
+"value": 720,
+"source": "Lybia"
+},
+{
+"answer": "Soldierfish",
+"value": 182,
+"source": "Myripristinae"
+},
+{
+"answer": "Mandarinfish",
+"value": 209,
+"source": "Mandarinfish"
+},
+{
+"answer": "Arrow crab",
+"value": 453,
+"source": "Stenorhynchus_seticornis"
+},
+{
+"answer": "Basslet",
+"value": 32,
+"source": "Basslet"
+},
+{
+"answer": "Ghost Shrimp",
+"value": 309,
+"source": "Ghost_shrimp"
+},
+{
+"answer": "Stone crab",
+"value": 346,
+"source": "Stone_crab"
+}
+]
+}

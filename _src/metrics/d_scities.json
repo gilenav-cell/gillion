@@ -1,0 +1,1576 @@
+{
+"question": "Name a US city or town that starts with the letter S",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "San Francisco",
+"value": 121146,
+"source": "San_Francisco"
+},
+{
+"answer": "Seattle",
+"value": 115391,
+"source": "Seattle"
+},
+{
+"answer": "San Diego",
+"value": 79595,
+"source": "San_Diego"
+},
+{
+"answer": "St. Louis",
+"value": 81280,
+"source": "St._Louis"
+},
+{
+"answer": "Sacramento",
+"value": 52813,
+"source": "Sacramento,_California"
+},
+{
+"answer": "San Antonio",
+"value": 50120,
+"source": "San_Antonio"
+},
+{
+"answer": "Salt Lake City",
+"value": 64100,
+"source": "Salt_Lake_City"
+},
+{
+"answer": "San Jose",
+"value": 45920,
+"source": "San_Jose,_California"
+},
+{
+"answer": "Santa Fe",
+"value": 39852,
+"source": "Santa_Fe,_New_Mexico"
+},
+{
+"answer": "Savannah",
+"value": 37499,
+"source": "Savannah,_Georgia"
+},
+{
+"answer": "Spokane",
+"value": 37118,
+"source": "Spokane,_Washington"
+},
+{
+"answer": "Syracuse",
+"value": 29356,
+"source": "Syracuse,_New_York"
+},
+{
+"answer": "Santa Monica",
+"value": 35587,
+"source": "Santa_Monica,_California"
+},
+{
+"answer": "Sioux Falls",
+"value": 24876,
+"source": "Sioux_Falls,_South_Dakota"
+},
+{
+"answer": "Santa Barbara",
+"value": 25521,
+"source": "Santa_Barbara,_California"
+},
+{
+"answer": "Scranton",
+"value": 22166,
+"source": "Scranton,_Pennsylvania"
+},
+{
+"answer": "Scottsdale",
+"value": 17947,
+"source": "Scottsdale,_Arizona"
+},
+{
+"answer": "Salem",
+"value": 27165,
+"source": "Salem,_Massachusetts"
+},
+{
+"answer": "Springfield",
+"value": 18632,
+"source": "Springfield,_Missouri"
+},
+{
+"answer": "St. Petersburg",
+"value": 26195,
+"source": "St._Petersburg,_Florida"
+},
+{
+"answer": "St. Paul",
+"value": 25880,
+"source": "Saint_Paul,_Minnesota"
+},
+{
+"answer": "Santa Clara",
+"value": 20656,
+"source": "Santa_Clara,_California"
+},
+{
+"answer": "Sitka",
+"value": 29481,
+"source": "Sitka,_Alaska"
+},
+{
+"answer": "Santa Cruz",
+"value": 18193,
+"source": "Santa_Cruz,_California"
+},
+{
+"answer": "Shreveport",
+"value": 19350,
+"source": "Shreveport,_Louisiana"
+},
+{
+"answer": "Stockton",
+"value": 19155,
+"source": "Stockton,_California"
+},
+{
+"answer": "Sarasota",
+"value": 15634,
+"source": "Sarasota,_Florida"
+},
+{
+"answer": "Stamford",
+"value": 17815,
+"source": "Stamford,_Connecticut"
+},
+{
+"answer": "Schenectady",
+"value": 16492,
+"source": "Schenectady,_New_York"
+},
+{
+"answer": "San Bernardino",
+"value": 19551,
+"source": "San_Bernardino,_California"
+},
+{
+"answer": "Santa Ana",
+"value": 13390,
+"source": "Santa_Ana,_California"
+},
+{
+"answer": "Sedona",
+"value": 15784,
+"source": "Sedona,_Arizona"
+},
+{
+"answer": "Santa Rosa",
+"value": 13296,
+"source": "Santa_Rosa,_California"
+},
+{
+"answer": "South Bend",
+"value": 15480,
+"source": "South_Bend,_Indiana"
+},
+{
+"answer": "San Luis Obispo",
+"value": 16974,
+"source": "San_Luis_Obispo,_California"
+},
+{
+"answer": "St. Augustine",
+"value": 28129,
+"source": "St._Augustine,_Florida"
+},
+{
+"answer": "Salinas",
+"value": 14481,
+"source": "Salinas,_California"
+},
+{
+"answer": "Skagway",
+"value": 11000,
+"source": "Skagway,_Alaska"
+},
+{
+"answer": "Saginaw",
+"value": 11245,
+"source": "Saginaw,_Michigan"
+},
+{
+"answer": "San Mateo",
+"value": 12153,
+"source": "San_Mateo,_California"
+},
+{
+"answer": "St. George",
+"value": 15962,
+"source": "St._George,_Utah"
+},
+{
+"answer": "Sugar Land",
+"value": 9391,
+"source": "Sugar_Land,_Texas"
+},
+{
+"answer": "Sandusky",
+"value": 7827,
+"source": "Sandusky,_Ohio"
+},
+{
+"answer": "San Marcos",
+"value": 8585,
+"source": "San_Marcos,_Texas"
+},
+{
+"answer": "Spartanburg",
+"value": 9224,
+"source": "Spartanburg,_South_Carolina"
+},
+{
+"answer": "San Angelo",
+"value": 8018,
+"source": "San_Angelo,_Texas"
+},
+{
+"answer": "St. Joseph",
+"value": 9958,
+"source": "St._Joseph,_Missouri"
+},
+{
+"answer": "Sunnyvale",
+"value": 12524,
+"source": "Sunnyvale,_California"
+},
+{
+"answer": "Sioux City",
+"value": 9399,
+"source": "Sioux_City,_Iowa"
+},
+{
+"answer": "Saratoga Springs",
+"value": 14160,
+"source": "Saratoga_Springs,_New_York"
+},
+{
+"answer": "Sheboygan",
+"value": 6859,
+"source": "Sheboygan,_Wisconsin"
+},
+{
+"answer": "Suffolk",
+"value": 15568,
+"source": "Suffolk_County,_New_York"
+},
+{
+"answer": "Solvang",
+"value": 10947,
+"source": "Solvang,_California"
+},
+{
+"answer": "Sausalito",
+"value": 10755,
+"source": "Sausalito,_California"
+},
+{
+"answer": "Sag Harbor",
+"value": 12279,
+"source": "Sag_Harbor,_New_York"
+},
+{
+"answer": "Simi Valley",
+"value": 9343,
+"source": "Simi_Valley,_California"
+},
+{
+"answer": "Stillwater",
+"value": 7520,
+"source": "Stillwater,_Oklahoma"
+},
+{
+"answer": "St. Cloud",
+"value": 7481,
+"source": "St._Cloud,_Minnesota"
+},
+{
+"answer": "Sandy Springs",
+"value": 6602,
+"source": "Sandy_Springs,_Georgia"
+},
+{
+"answer": "Silver Spring",
+"value": 10463,
+"source": "Silver_Spring,_Maryland"
+},
+{
+"answer": "Scarsdale",
+"value": 8670,
+"source": "Scarsdale,_New_York"
+},
+{
+"answer": "Shawnee",
+"value": 6295,
+"source": "Shawnee,_Oklahoma"
+},
+{
+"answer": "Sandpoint",
+"value": 6652,
+"source": "Sandpoint,_Idaho"
+},
+{
+"answer": "Somerville",
+"value": 8397,
+"source": "Somerville,_Massachusetts"
+},
+{
+"answer": "Southampton",
+"value": 7311,
+"source": "Southampton,_New_York"
+},
+{
+"answer": "Seward",
+"value": 4875,
+"source": "Seward,_Alaska"
+},
+{
+"answer": "Selma",
+"value": 4760,
+"source": "Selma,_Alabama"
+},
+{
+"answer": "Staunton",
+"value": 7562,
+"source": "Staunton,_Virginia"
+},
+{
+"answer": "Sun Valley",
+"value": 6116,
+"source": "Sun_Valley,_Idaho"
+},
+{
+"answer": "Salina",
+"value": 5457,
+"source": "Salina,_Kansas"
+},
+{
+"answer": "Sault Ste. Marie",
+"value": 13681,
+"source": "Sault_Ste._Marie,_Michigan"
+},
+{
+"answer": "Summit",
+"value": 6516,
+"source": "Summit,_New_Jersey"
+},
+{
+"answer": "Sparks",
+"value": 5633,
+"source": "Sparks,_Nevada"
+},
+{
+"answer": "St. Charles",
+"value": 5321,
+"source": "St._Charles,_Missouri"
+},
+{
+"answer": "Sonoma",
+"value": 6057,
+"source": "Sonoma,_California"
+},
+{
+"answer": "Statesboro",
+"value": 4681,
+"source": "Statesboro,_Georgia"
+},
+{
+"answer": "Sunrise",
+"value": 7250,
+"source": "Sunrise,_Florida"
+},
+{
+"answer": "Sumter",
+"value": 4559,
+"source": "Sumter,_South_Carolina"
+},
+{
+"answer": "Steubenville",
+"value": 8496,
+"source": "Steubenville,_Ohio"
+},
+{
+"answer": "Salisbury",
+"value": 6048,
+"source": "Salisbury,_Maryland"
+},
+{
+"answer": "Seaside",
+"value": 6490,
+"source": "Seaside,_Florida"
+},
+{
+"answer": "Steamboat Springs",
+"value": 4580,
+"source": "Steamboat_Springs,_Colorado"
+},
+{
+"answer": "Starkville",
+"value": 5562,
+"source": "Starkville,_Mississippi"
+},
+{
+"answer": "Santa Clarita",
+"value": 13540,
+"source": "Santa_Clarita,_California"
+},
+{
+"answer": "Schaumburg",
+"value": 7318,
+"source": "Schaumburg,_Illinois"
+},
+{
+"answer": "Springdale",
+"value": 5195,
+"source": "Springdale,_Arkansas"
+},
+{
+"answer": "Sebring",
+"value": 5319,
+"source": "Sebring,_Florida"
+},
+{
+"answer": "Stuart",
+"value": 5253,
+"source": "Stuart,_Florida"
+},
+{
+"answer": "Sleepy Hollow",
+"value": 14325,
+"source": "Sleepy_Hollow,_New_York"
+},
+{
+"answer": "Sanford",
+"value": 5185,
+"source": "Sanford,_Florida"
+},
+{
+"answer": "Sanibel",
+"value": 5092,
+"source": "Sanibel,_Florida"
+},
+{
+"answer": "Secaucus",
+"value": 4228,
+"source": "Secaucus,_New_Jersey"
+},
+{
+"answer": "Siesta Key",
+"value": 4904,
+"source": "Siesta_Key,_Florida"
+},
+{
+"answer": "State College",
+"value": 9846,
+"source": "State_College,_Pennsylvania"
+},
+{
+"answer": "Sebastian",
+"value": 2466,
+"source": "Sebastian,_Florida"
+},
+{
+"answer": "South Lake Tahoe",
+"value": 3927,
+"source": "South_Lake_Tahoe,_California"
+},
+{
+"answer": "Southaven",
+"value": 4484,
+"source": "Southaven,_Mississippi"
+},
+{
+"answer": "Skokie",
+"value": 5583,
+"source": "Skokie,_Illinois"
+},
+{
+"answer": "San Rafael",
+"value": 7813,
+"source": "San_Rafael,_California"
+},
+{
+"answer": "Smyrna",
+"value": 3236,
+"source": "Smyrna,_Georgia"
+},
+{
+"answer": "Superior",
+"value": 5548,
+"source": "Superior,_Wisconsin"
+},
+{
+"answer": "Silver City",
+"value": 6192,
+"source": "Silver_City,_New_Mexico"
+},
+{
+"answer": "Sheridan",
+"value": 6504,
+"source": "Sheridan,_Wyoming"
+},
+{
+"answer": "Summerville",
+"value": 4633,
+"source": "Summerville,_South_Carolina"
+},
+{
+"answer": "Seymour",
+"value": 5227,
+"source": "Seymour,_Indiana"
+},
+{
+"answer": "Southfield",
+"value": 5063,
+"source": "Southfield,_Michigan"
+},
+{
+"answer": "Santa Maria",
+"value": 6620,
+"source": "Santa_Maria,_California"
+},
+{
+"answer": "Stowe",
+"value": 3565,
+"source": "Stowe,_Vermont"
+},
+{
+"answer": "San Clemente",
+"value": 6579,
+"source": "San_Clemente,_California"
+},
+{
+"answer": "Shelby",
+"value": 4365,
+"source": "Shelby,_North_Carolina"
+},
+{
+"answer": "Sevierville",
+"value": 4417,
+"source": "Sevierville,_Tennessee"
+},
+{
+"answer": "Sierra Vista",
+"value": 5344,
+"source": "Sierra_Vista,_Arizona"
+},
+{
+"answer": "Slidell",
+"value": 3713,
+"source": "Slidell,_Louisiana"
+},
+{
+"answer": "Strongsville",
+"value": 4356,
+"source": "Strongsville,_Ohio"
+},
+{
+"answer": "Sequim",
+"value": 5173,
+"source": "Sequim,_Washington"
+},
+{
+"answer": "Saratoga",
+"value": 4545,
+"source": "Saratoga,_California"
+},
+{
+"answer": "Spring Hill",
+"value": 3665,
+"source": "Spring_Hill,_Florida"
+},
+{
+"answer": "South Padre Island",
+"value": 6655,
+"source": "South_Padre_Island,_Texas"
+},
+{
+"answer": "Show Low",
+"value": 4610,
+"source": "Show_Low,_Arizona"
+},
+{
+"answer": "Sherman",
+"value": 4470,
+"source": "Sherman,_Texas"
+},
+{
+"answer": "SeaTac",
+"value": 4606,
+"source": "SeaTac,_Washington"
+},
+{
+"answer": "San Juan Capistrano",
+"value": 6231,
+"source": "San_Juan_Capistrano,_California"
+},
+{
+"answer": "Scottsbluff",
+"value": 3987,
+"source": "Scottsbluff,_Nebraska"
+},
+{
+"answer": "Seneca",
+"value": 3345,
+"source": "Seneca,_South_Carolina"
+},
+{
+"answer": "Seal Beach",
+"value": 4657,
+"source": "Seal_Beach,_California"
+},
+{
+"answer": "Sterling Heights",
+"value": 3592,
+"source": "Sterling_Heights,_Michigan"
+},
+{
+"answer": "Susanville",
+"value": 4507,
+"source": "Susanville,_California"
+},
+{
+"answer": "Sherman Oaks",
+"value": 16542,
+"source": "Sherman_Oaks,_Los_Angeles"
+},
+{
+"answer": "Speedway",
+"value": 3630,
+"source": "Speedway,_Indiana"
+},
+{
+"answer": "Sterling",
+"value": 2549,
+"source": "Sterling,_Virginia"
+},
+{
+"answer": "Sandy",
+"value": 4025,
+"source": "Sandy,_Utah"
+},
+{
+"answer": "Spearfish",
+"value": 3710,
+"source": "Spearfish,_South_Dakota"
+},
+{
+"answer": "Statesville",
+"value": 2881,
+"source": "Statesville,_North_Carolina"
+},
+{
+"answer": "Saugatuck",
+"value": 3476,
+"source": "Saugatuck,_Michigan"
+},
+{
+"answer": "Shelton",
+"value": 2337,
+"source": "Shelton,_Connecticut"
+},
+{
+"answer": "Searcy",
+"value": 2474,
+"source": "Searcy,_Arkansas"
+},
+{
+"answer": "Saranac Lake",
+"value": 4645,
+"source": "Saranac_Lake,_New_York"
+},
+{
+"answer": "Stevens Point",
+"value": 3524,
+"source": "Stevens_Point,_Wisconsin"
+},
+{
+"answer": "Shaker Heights",
+"value": 6906,
+"source": "Shaker_Heights,_Ohio"
+},
+{
+"answer": "Surprise",
+"value": 3678,
+"source": "Surprise,_Arizona"
+},
+{
+"answer": "Sturgis",
+"value": 3459,
+"source": "Sturgis,_South_Dakota"
+},
+{
+"answer": "San Leandro",
+"value": 4017,
+"source": "San_Leandro,_California"
+},
+{
+"answer": "Shelbyville",
+"value": 2634,
+"source": "Shelbyville,_Tennessee"
+},
+{
+"answer": "San Ramon",
+"value": 3935,
+"source": "San_Ramon,_California"
+},
+{
+"answer": "Stony Brook",
+"value": 5318,
+"source": "Stony_Brook,_New_York"
+},
+{
+"answer": "Stephenville",
+"value": 9321,
+"source": "Stephenville,_Texas"
+},
+{
+"answer": "Sylacauga",
+"value": 2282,
+"source": "Sylacauga,_Alabama"
+},
+{
+"answer": "Somerset",
+"value": 2536,
+"source": "Somerset,_Kentucky"
+},
+{
+"answer": "Skaneateles",
+"value": 4061,
+"source": "Skaneateles,_New_York"
+},
+{
+"answer": "Socorro",
+"value": 3326,
+"source": "Socorro,_New_Mexico"
+},
+{
+"answer": "Seguin",
+"value": 3144,
+"source": "Seguin,_Texas"
+},
+{
+"answer": "Sun City",
+"value": 3345,
+"source": "Sun_City,_Arizona"
+},
+{
+"answer": "Snohomish",
+"value": 3531,
+"source": "Snohomish,_Washington"
+},
+{
+"answer": "Sweetwater",
+"value": 3082,
+"source": "Sweetwater,_Texas"
+},
+{
+"answer": "Smithfield",
+"value": 2300,
+"source": "Smithfield,_North_Carolina"
+},
+{
+"answer": "Sharon",
+"value": 3709,
+"source": "Sharon,_Pennsylvania"
+},
+{
+"answer": "Smithtown",
+"value": 3669,
+"source": "Smithtown,_New_York"
+},
+{
+"answer": "Southern Pines",
+"value": 2158,
+"source": "Southern_Pines,_North_Carolina"
+},
+{
+"answer": "Spanish Fork",
+"value": 2800,
+"source": "Spanish_Fork,_Utah"
+},
+{
+"answer": "Santa Ynez",
+"value": 6343,
+"source": "Santa_Ynez,_California"
+},
+{
+"answer": "Stafford",
+"value": 1759,
+"source": "Stafford,_Virginia"
+},
+{
+"answer": "Shakopee",
+"value": 2445,
+"source": "Shakopee,_Minnesota"
+},
+{
+"answer": "Shoreline",
+"value": 2719,
+"source": "Shoreline,_Washington"
+},
+{
+"answer": "Sisters",
+"value": 2636,
+"source": "Sisters,_Oregon"
+},
+{
+"answer": "Spring",
+"value": 6079,
+"source": "Spring,_Texas"
+},
+{
+"answer": "South Orange",
+"value": 3809,
+"source": "South_Orange,_New_Jersey"
+},
+{
+"answer": "Stroudsburg",
+"value": 2833,
+"source": "Stroudsburg,_Pennsylvania"
+},
+{
+"answer": "Southington",
+"value": 1466,
+"source": "Southington,_Connecticut"
+},
+{
+"answer": "Sulphur Springs",
+"value": 6098,
+"source": "Sulphur_Springs,_Texas"
+},
+{
+"answer": "Solon",
+"value": 1985,
+"source": "Solon,_Ohio"
+},
+{
+"answer": "Scituate",
+"value": 3869,
+"source": "Scituate,_Massachusetts"
+},
+{
+"answer": "St. Simons Island",
+"value": 6205,
+"source": "St._Simons,_Georgia"
+},
+{
+"answer": "St. Clair Shores",
+"value": 1991,
+"source": "St._Clair_Shores,_Michigan"
+},
+{
+"answer": "Seaside Heights",
+"value": 3477,
+"source": "Seaside_Heights,_New_Jersey"
+},
+{
+"answer": "Stockbridge",
+"value": 3196,
+"source": "Stockbridge,_Massachusetts"
+},
+{
+"answer": "St. Helena",
+"value": 2532,
+"source": "St._Helena,_California"
+},
+{
+"answer": "Shirley",
+"value": 3596,
+"source": "Shirley_Plantation"
+},
+{
+"answer": "San Juan",
+"value": 853,
+"source": "San_Juan,_Texas"
+},
+{
+"answer": "Sandwich",
+"value": 2641,
+"source": "Sandwich,_Massachusetts"
+},
+{
+"answer": "Seneca Falls",
+"value": 2468,
+"source": "Seneca_Falls,_New_York"
+},
+{
+"answer": "St. Albans",
+"value": 2528,
+"source": "St._Albans,_Queens"
+},
+{
+"answer": "South Pasadena",
+"value": 2260,
+"source": "South_Pasadena,_California"
+},
+{
+"answer": "Storrs",
+"value": 2624,
+"source": "Storrs,_Connecticut"
+},
+{
+"answer": "Sudbury",
+"value": 3229,
+"source": "Sudbury,_Massachusetts"
+},
+{
+"answer": "Sylvania",
+"value": 1525,
+"source": "Sylvania,_Ohio"
+},
+{
+"answer": "Santa Paula",
+"value": 2540,
+"source": "Santa_Paula,_California"
+},
+{
+"answer": "Sun Prairie",
+"value": 1645,
+"source": "Sun_Prairie,_Wisconsin"
+},
+{
+"answer": "Sapulpa",
+"value": 1735,
+"source": "Sapulpa,_Oklahoma"
+},
+{
+"answer": "St. Pete Beach",
+"value": 1278,
+"source": "St._Pete_Beach,_Florida"
+},
+{
+"answer": "San Saba",
+"value": 4232,
+"source": "San_Saba,_Texas"
+},
+{
+"answer": "St. Johnsbury",
+"value": 2221,
+"source": "St._Johnsbury,_Vermont"
+},
+{
+"answer": "Swampscott",
+"value": 2737,
+"source": "Swampscott,_Massachusetts"
+},
+{
+"answer": "South Boston",
+"value": 5220,
+"source": "South_Boston"
+},
+{
+"answer": "Shamokin",
+"value": 1996,
+"source": "Shamokin,_Pennsylvania"
+},
+{
+"answer": "Sedalia",
+"value": 3215,
+"source": "Sedalia,_Missouri"
+},
+{
+"answer": "San Benito",
+"value": 2240,
+"source": "San_Benito,_Texas"
+},
+{
+"answer": "Shepherdsville",
+"value": 1213,
+"source": "Shepherdsville,_Kentucky"
+},
+{
+"answer": "Sayreville",
+"value": 2368,
+"source": "Sayreville,_New_Jersey"
+},
+{
+"answer": "Seabrook",
+"value": 2023,
+"source": "Seabrook,_Washington"
+},
+{
+"answer": "Southlake",
+"value": 3717,
+"source": "Southlake,_Texas"
+},
+{
+"answer": "Stonington",
+"value": 2128,
+"source": "Stonington,_Connecticut"
+},
+{
+"answer": "Scarborough",
+"value": 2011,
+"source": "Scarborough,_Maine"
+},
+{
+"answer": "Sparta",
+"value": 2309,
+"source": "Sparta,_North_Carolina"
+},
+{
+"answer": "Sonora",
+"value": 3782,
+"source": "Sonora,_California"
+},
+{
+"answer": "Ste. Genevieve",
+"value": 2769,
+"source": "Ste._Genevieve,_Missouri"
+},
+{
+"answer": "Suwanee",
+"value": 4005,
+"source": "Suwanee,_Georgia"
+},
+{
+"answer": "Swarthmore",
+"value": 1795,
+"source": "Swarthmore,_Pennsylvania"
+},
+{
+"answer": "Southport",
+"value": 4159,
+"source": "Southport,_North_Carolina"
+},
+{
+"answer": "Sullivan's Island",
+"value": 4034,
+"source": "Sullivan's_Island,_South_Carolina"
+},
+{
+"answer": "Saco",
+"value": 1815,
+"source": "Saco,_Maine"
+},
+{
+"answer": "Sewickley",
+"value": 2414,
+"source": "Sewickley,_Pennsylvania"
+},
+{
+"answer": "Sikeston",
+"value": 2468,
+"source": "Sikeston,_Missouri"
+},
+{
+"answer": "Stone Harbor",
+"value": 1961,
+"source": "Stone_Harbor,_New_Jersey"
+},
+{
+"answer": "Skowhegan",
+"value": 1708,
+"source": "Skowhegan,_Maine"
+},
+{
+"answer": "Smith Mountain Lake",
+"value": 4019,
+"source": "Smith_Mountain_Lake"
+},
+{
+"answer": "Spring Lake",
+"value": 1934,
+"source": "Spring_Lake,_New_Jersey"
+},
+{
+"answer": "Santee",
+"value": 1797,
+"source": "Santee,_California"
+},
+{
+"answer": "Santa Rosa Beach",
+"value": 2982,
+"source": "Santa_Rosa_Beach,_Florida"
+},
+{
+"answer": "Sea Island",
+"value": 3061,
+"source": "Sea_Island,_Georgia"
+},
+{
+"answer": "Shrewsbury",
+"value": 1942,
+"source": "Shrewsbury,_Massachusetts"
+},
+{
+"answer": "Shippensburg",
+"value": 1957,
+"source": "Shippensburg,_Pennsylvania"
+},
+{
+"answer": "Saugus",
+"value": 1737,
+"source": "Saugus,_Massachusetts"
+},
+{
+"answer": "Sturbridge",
+"value": 1383,
+"source": "Sturbridge,_Massachusetts"
+},
+{
+"answer": "Scotch Plains",
+"value": 1612,
+"source": "Scotch_Plains,_New_Jersey"
+},
+{
+"answer": "Sunriver",
+"value": 1025,
+"source": "Sunriver,_Oregon"
+},
+{
+"answer": "Sunbury",
+"value": 1804,
+"source": "Sunbury,_Pennsylvania"
+},
+{
+"answer": "Seaford",
+"value": 1621,
+"source": "Seaford,_Delaware"
+},
+{
+"answer": "Short Pump",
+"value": 1206,
+"source": "Short_Pump,_Virginia"
+},
+{
+"answer": "Snellville",
+"value": 2485,
+"source": "Snellville,_Georgia"
+},
+{
+"answer": "Seminole",
+"value": 2108,
+"source": "Seminole,_Florida"
+},
+{
+"answer": "Spruce Pine",
+"value": 2834,
+"source": "Spruce_Pine,_North_Carolina"
+},
+{
+"answer": "Sea Isle City",
+"value": 1326,
+"source": "Sea_Isle_City,_New_Jersey"
+},
+{
+"answer": "Southold",
+"value": 1427,
+"source": "Southold,_New_York"
+},
+{
+"answer": "Snyder",
+"value": 2017,
+"source": "Snyder,_Texas"
+},
+{
+"answer": "Sylva",
+"value": 2612,
+"source": "Sylva,_North_Carolina"
+},
+{
+"answer": "Sidney",
+"value": 1550,
+"source": "Sidney,_Nebraska"
+},
+{
+"answer": "Somers Point",
+"value": 1260,
+"source": "Somers_Point,_New_Jersey"
+},
+{
+"answer": "Simpsonville",
+"value": 2321,
+"source": "Simpsonville,_South_Carolina"
+},
+{
+"answer": "Storm Lake",
+"value": 1644,
+"source": "Storm_Lake,_Iowa"
+},
+{
+"answer": "Stow",
+"value": 1462,
+"source": "Stow,_Ohio"
+},
+{
+"answer": "St. Marys",
+"value": 2144,
+"source": "St._Marys,_Georgia"
+},
+{
+"answer": "Sulphur",
+"value": 1842,
+"source": "Sulphur,_Louisiana"
+},
+{
+"answer": "Starke",
+"value": 2097,
+"source": "Starke,_Florida"
+},
+{
+"answer": "Selinsgrove",
+"value": 1360,
+"source": "Selinsgrove,_Pennsylvania"
+},
+{
+"answer": "South Hadley",
+"value": 1347,
+"source": "South_Hadley,_Massachusetts"
+},
+{
+"answer": "Safety Harbor",
+"value": 1698,
+"source": "Safety_Harbor,_Florida"
+},
+{
+"answer": "Slippery Rock",
+"value": 1348,
+"source": "Slippery_Rock,_Pennsylvania"
+},
+{
+"answer": "Shenandoah",
+"value": 1451,
+"source": "Shenandoah,_Pennsylvania"
+},
+{
+"answer": "Siler City",
+"value": 2163,
+"source": "Siler_City,_North_Carolina"
+},
+{
+"answer": "Shepherdstown",
+"value": 2237,
+"source": "Shepherdstown,_West_Virginia"
+},
+{
+"answer": "St. Peters",
+"value": 1294,
+"source": "St._Peters,_Missouri"
+},
+{
+"answer": "Sewanee",
+"value": 2211,
+"source": "Sewanee,_Tennessee"
+},
+{
+"answer": "Scottsboro",
+"value": 2204,
+"source": "Scottsboro,_Alabama"
+},
+{
+"answer": "Springboro",
+"value": 1099,
+"source": "Springboro,_Ohio"
+},
+{
+"answer": "Senoia",
+"value": 1700,
+"source": "Senoia,_Georgia"
+},
+{
+"answer": "Spencer",
+"value": 1136,
+"source": "Spencer,_Iowa"
+},
+{
+"answer": "Sellersville",
+"value": 1003,
+"source": "Sellersville,_Pennsylvania"
+},
+{
+"answer": "Sallisaw",
+"value": 1277,
+"source": "Sallisaw,_Oklahoma"
+},
+{
+"answer": "Soddy-Daisy",
+"value": 2067,
+"source": "Soddy-Daisy,_Tennessee"
+},
+{
+"answer": "Souderton",
+"value": 953,
+"source": "Souderton,_Pennsylvania"
+},
+{
+"answer": "Ship Bottom",
+"value": 514,
+"source": "Ship_Bottom,_New_Jersey"
+},
+{
+"answer": "Sealy",
+"value": 1350,
+"source": "Sealy,_Texas"
+},
+{
+"answer": "Sullivan",
+"value": 1099,
+"source": "Sullivan,_Missouri"
+},
+{
+"answer": "Southbridge",
+"value": 870,
+"source": "Southbridge,_Massachusetts"
+},
+{
+"answer": "Sharon Springs",
+"value": 828,
+"source": "Sharon_Springs,_New_York"
+},
+{
+"answer": "Social Circle",
+"value": 1601,
+"source": "Social_Circle,_Georgia"
+},
+{
+"answer": "Shamrock",
+"value": 1269,
+"source": "Shamrock,_Texas"
+},
+{
+"answer": "Spirit Lake",
+"value": 1062,
+"source": "Spirit_Lake,_Iowa"
+},
+{
+"answer": "Sandersville",
+"value": 1542,
+"source": "Sandersville,_Georgia"
+},
+{
+"answer": "Shiner",
+"value": 1318,
+"source": "Shiner,_Texas"
+},
+{
+"answer": "St. Francisville",
+"value": 1963,
+"source": "St._Francisville,_Louisiana"
+},
+{
+"answer": "Schulenburg",
+"value": 1160,
+"source": "Schulenburg,_Texas"
+},
+{
+"answer": "Sioux Center",
+"value": 951,
+"source": "Sioux_Center,_Iowa"
+},
+{
+"answer": "Schertz",
+"value": 1533,
+"source": "Schertz,_Texas"
+},
+{
+"answer": "St. Martinville",
+"value": 1866,
+"source": "St._Martinville,_Louisiana"
+},
+{
+"answer": "Siloam Springs",
+"value": 1937,
+"source": "Siloam_Springs,_Arkansas"
+},
+{
+"answer": "Steelville",
+"value": 664,
+"source": "Steelville,_Missouri"
+},
+{
+"answer": "Seabrook Island",
+"value": 1367,
+"source": "Seabrook_Island,_South_Carolina"
+},
+{
+"answer": "Sand Springs",
+"value": 995,
+"source": "Sand_Springs,_Oklahoma"
+},
+{
+"answer": "South Sioux City",
+"value": 833,
+"source": "South_Sioux_City,_Nebraska"
+},
+{
+"answer": "Stilwell",
+"value": 908,
+"source": "Stilwell,_Oklahoma"
+},
+{
+"answer": "Seagoville",
+"value": 1073,
+"source": "Seagoville,_Texas"
+},
+{
+"answer": "Scott City",
+"value": 783,
+"source": "Scott_City,_Kansas"
+},
+{
+"answer": "Senatobia",
+"value": 1630,
+"source": "Senatobia,_Mississippi"
+},
+{
+"answer": "Sachse",
+"value": 1015,
+"source": "Sachse,_Texas"
+},
+{
+"answer": "Sheldon",
+"value": 634,
+"source": "Sheldon,_Iowa"
+},
+{
+"answer": "Sugar Hill",
+"value": 1120,
+"source": "Sugar_Hill,_Georgia"
+},
+{
+"answer": "Shawnee Mission",
+"value": 720,
+"source": "Shawnee_Mission,_Kansas"
+},
+{
+"answer": "Sunset Beach",
+"value": 1217,
+"source": "Sunset_Beach,_North_Carolina"
+},
+{
+"answer": "Surfside Beach",
+"value": 1161,
+"source": "Surfside_Beach,_Texas"
+},
+{
+"answer": "Sabetha",
+"value": 535,
+"source": "Sabetha,_Kansas"
+},
+{
+"answer": "Signal Mountain",
+"value": 1446,
+"source": "Signal_Mountain,_Tennessee"
+},
+{
+"answer": "Spanish Fort",
+"value": 1459,
+"source": "Spanish_Fort,_Alabama"
+},
+{
+"answer": "Surf City",
+"value": 1205,
+"source": "Surf_City,_North_Carolina"
+},
+{
+"answer": "Swainsboro",
+"value": 1065,
+"source": "Swainsboro,_Georgia"
+},
+{
+"answer": "Sandston",
+"value": 485,
+"source": "Sandston,_Virginia"
+},
+{
+"answer": "Steinhatchee",
+"value": 1010,
+"source": "Steinhatchee,_Florida"
+},
+{
+"answer": "Stuttgart",
+"value": 1413,
+"source": "Stuttgart,_Arkansas"
+},
+{
+"answer": "Sopchoppy",
+"value": 796,
+"source": "Sopchoppy,_Florida"
+},
+{
+"answer": "Summersville",
+"value": 1114,
+"source": "Summersville,_West_Virginia"
+},
+{
+"answer": "Strasburg",
+"value": 1081,
+"source": "Strasburg,_Virginia"
+},
+{
+"answer": "Scottsville",
+"value": 1107,
+"source": "Scottsville,_Kentucky"
+},
+{
+"answer": "South Hill",
+"value": 1004,
+"source": "South_Hill,_Virginia"
+},
+{
+"answer": "Swansboro",
+"value": 910,
+"source": "Swansboro,_North_Carolina"
+},
+{
+"answer": "Sylvester",
+"value": 650,
+"source": "Sylvester,_Georgia"
+},
+{
+"answer": "Sherwood",
+"value": 1201,
+"source": "Sherwood,_Oregon"
+},
+{
+"answer": "South Charleston",
+"value": 966,
+"source": "South_Charleston,_West_Virginia"
+},
+{
+"answer": "Saraland",
+"value": 1024,
+"source": "Saraland,_Alabama"
+},
+{
+"answer": "Stephens City",
+"value": 839,
+"source": "Stephens_City,_Virginia"
+},
+{
+"answer": "Sistersville",
+"value": 440,
+"source": "Sistersville,_West_Virginia"
+},
+{
+"answer": "Shinnston",
+"value": 436,
+"source": "Shinnston,_West_Virginia"
+},
+{
+"answer": "Springhill",
+"value": 738,
+"source": "Springhill,_Louisiana"
+},
+{
+"answer": "Slapout",
+"value": 604,
+"source": "Holtville,_Alabama"
+},
+{
+"answer": "Sterlington",
+"value": 352,
+"source": "Sterlington,_Louisiana"
+}
+]
+}

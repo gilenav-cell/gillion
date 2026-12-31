@@ -1,0 +1,2641 @@
+{
+"question": "Name a first name that starts with the letter A (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Anthony",
+"value": 74340,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andrew",
+"value": 73818,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anna",
+"value": 71175,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aaron",
+"value": 70197,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andrea",
+"value": 70053,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amy",
+"value": 69200,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angela",
+"value": 68766,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adam",
+"value": 67783,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alan",
+"value": 67248,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antonio",
+"value": 66523,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Allison",
+"value": 65934,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alex",
+"value": 64971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audrey",
+"value": 64951,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adrian",
+"value": 64699,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angel",
+"value": 63425,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amanda",
+"value": 62845,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alicia",
+"value": 62271,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arthur",
+"value": 61905,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andre",
+"value": 60744,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "April",
+"value": 59433,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Austin",
+"value": 58696,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alice",
+"value": 58695,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Albert",
+"value": 58149,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amelia",
+"value": 57740,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alejandro",
+"value": 56777,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abigail",
+"value": 56433,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashley",
+"value": 55138,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amber",
+"value": 53915,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abraham",
+"value": 53671,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annie",
+"value": 53007,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Armando",
+"value": 52983,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andres",
+"value": 52772,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexis",
+"value": 52729,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelo",
+"value": 52492,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelina",
+"value": 51391,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alberto",
+"value": 48767,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arturo",
+"value": 48444,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alvin",
+"value": 48146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abel",
+"value": 47881,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alfredo",
+"value": 47147,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Autumn",
+"value": 47039,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adriana",
+"value": 46896,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ann",
+"value": 46434,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelica",
+"value": 43654,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avery",
+"value": 43565,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alana",
+"value": 43406,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alfred",
+"value": 42382,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alonzo",
+"value": 41116,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alma",
+"value": 40955,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adrienne",
+"value": 40709,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubrey",
+"value": 40253,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Allyson",
+"value": 39928,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anita",
+"value": 38961,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ava",
+"value": 38431,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annette",
+"value": 38173,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariana",
+"value": 37506,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexandria",
+"value": 37233,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alfonso",
+"value": 36681,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anastasia",
+"value": 36339,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexa",
+"value": 35679,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariel",
+"value": 35332,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aurora",
+"value": 34041,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alejandra",
+"value": 32687,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aimee",
+"value": 32172,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashton",
+"value": 32071,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antoinette",
+"value": 31725,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaina",
+"value": 31614,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alec",
+"value": 31250,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ali",
+"value": 31025,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Athena",
+"value": 30983,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alisha",
+"value": 30848,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "August",
+"value": 30484,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adan",
+"value": 30317,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arnold",
+"value": 30184,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlene",
+"value": 29875,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alissa",
+"value": 29224,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alisa",
+"value": 28934,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aaliyah",
+"value": 28639,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amir",
+"value": 28246,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antoine",
+"value": 27960,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addison",
+"value": 26824,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelique",
+"value": 26375,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aiden",
+"value": 26300,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alyson",
+"value": 26160,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ada",
+"value": 25744,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amos",
+"value": 25420,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alina",
+"value": 25080,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aileen",
+"value": 25043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashlyn",
+"value": 24270,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alton",
+"value": 24129,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aisha",
+"value": 24081,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aron",
+"value": 24044,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arielle",
+"value": 23741,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexia",
+"value": 23737,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Archie",
+"value": 23639,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Asher",
+"value": 23167,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashlee",
+"value": 23071,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antonia",
+"value": 22971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Axel",
+"value": 22489,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anderson",
+"value": 22350,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anton",
+"value": 21762,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annabelle",
+"value": 21593,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alondra",
+"value": 21487,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amaya",
+"value": 21466,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Asia",
+"value": 20316,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alivia",
+"value": 19587,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashleigh",
+"value": 19482,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ari",
+"value": 19462,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayla",
+"value": 19232,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adolfo",
+"value": 18854,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alvaro",
+"value": 18814,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubree",
+"value": 18738,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aria",
+"value": 18302,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amari",
+"value": 18254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aniyah",
+"value": 18022,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelia",
+"value": 17984,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ahmed",
+"value": 17656,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Araceli",
+"value": 17504,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alessandra",
+"value": 17362,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Agustin",
+"value": 17306,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aspen",
+"value": 17061,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audra",
+"value": 16565,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abram",
+"value": 16318,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alphonso",
+"value": 16296,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Asa",
+"value": 16052,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annmarie",
+"value": 15659,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amie",
+"value": 15152,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aldo",
+"value": 14773,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amira",
+"value": 14650,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amara",
+"value": 14457,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anahi",
+"value": 14454,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abbey",
+"value": 14441,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antwan",
+"value": 14401,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ainsley",
+"value": 14395,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anya",
+"value": 14391,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adalyn",
+"value": 14384,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arabella",
+"value": 14305,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adriel",
+"value": 13965,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adalynn",
+"value": 13741,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anaya",
+"value": 13620,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Armani",
+"value": 13437,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aden",
+"value": 13223,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adelyn",
+"value": 13025,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amiyah",
+"value": 12620,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adonis",
+"value": 12538,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aylin",
+"value": 12523,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adelaide",
+"value": 12470,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Archer",
+"value": 12258,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleah",
+"value": 11998,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alijah",
+"value": 11992,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annalise",
+"value": 11971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Atticus",
+"value": 11968,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ace",
+"value": 11966,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arya",
+"value": 11924,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adele",
+"value": 11693,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anika",
+"value": 11423,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aniya",
+"value": 11293,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antony",
+"value": 11291,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alden",
+"value": 10944,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariella",
+"value": 10941,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexus",
+"value": 10911,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amina",
+"value": 10561,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayanna",
+"value": 10508,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Augustine",
+"value": 10402,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alani",
+"value": 10226,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alonso",
+"value": 10111,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alecia",
+"value": 10107,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adelynn",
+"value": 9974,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Agnes",
+"value": 9971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amani",
+"value": 9833,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adrianne",
+"value": 9729,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arron",
+"value": 9694,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alberta",
+"value": 9495,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arjun",
+"value": 9387,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addyson",
+"value": 9360,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlo",
+"value": 9328,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annabella",
+"value": 9186,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alessandro",
+"value": 9126,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Atlas",
+"value": 9109,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Averie",
+"value": 9044,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alena",
+"value": 8938,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aric",
+"value": 8681,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anissa",
+"value": 8660,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubrie",
+"value": 8559,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adaline",
+"value": 8366,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleena",
+"value": 8315,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abbigail",
+"value": 8236,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashly",
+"value": 8206,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alayah",
+"value": 7883,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashlie",
+"value": 7721,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annemarie",
+"value": 7616,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaia",
+"value": 7589,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alia",
+"value": 7533,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Althea",
+"value": 7398,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adelina",
+"value": 7345,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayaan",
+"value": 7043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariah",
+"value": 6931,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariyah",
+"value": 6900,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azalea",
+"value": 6876,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amya",
+"value": 6780,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Armand",
+"value": 6693,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aarav",
+"value": 6667,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ansley",
+"value": 6621,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addilyn",
+"value": 6527,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaya",
+"value": 6477,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addisyn",
+"value": 6414,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aryan",
+"value": 6349,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "America",
+"value": 6211,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aitana",
+"value": 6132,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amirah",
+"value": 6109,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alfreda",
+"value": 6104,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alysha",
+"value": 6015,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avianna",
+"value": 6014,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angeline",
+"value": 5977,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arely",
+"value": 5956,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Austen",
+"value": 5947,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arleen",
+"value": 5927,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Apollo",
+"value": 5866,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amelie",
+"value": 5839,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aliya",
+"value": 5839,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aida",
+"value": 5814,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aliza",
+"value": 5806,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andria",
+"value": 5700,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abdullah",
+"value": 5690,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aryanna",
+"value": 5566,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ares",
+"value": 5557,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aurelia",
+"value": 5468,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antwon",
+"value": 5437,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adolph",
+"value": 5419,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayana",
+"value": 5397,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexandrea",
+"value": 5361,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amora",
+"value": 5360,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Akeem",
+"value": 5350,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ami",
+"value": 5332,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alycia",
+"value": 5310,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Astrid",
+"value": 5278,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alessia",
+"value": 5268,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avis",
+"value": 5268,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antonella",
+"value": 5258,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aliana",
+"value": 5165,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aviana",
+"value": 5145,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aiyana",
+"value": 5140,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audrina",
+"value": 5136,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antione",
+"value": 5070,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alysia",
+"value": 5034,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amiya",
+"value": 4850,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alesha",
+"value": 4804,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexzander",
+"value": 4752,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antionette",
+"value": 4746,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariya",
+"value": 4741,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abdiel",
+"value": 4686,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelita",
+"value": 4580,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anabelle",
+"value": 4473,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashanti",
+"value": 4467,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashely",
+"value": 4467,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amalia",
+"value": 4449,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alesia",
+"value": 4449,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alora",
+"value": 4420,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andreas",
+"value": 4376,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aziel",
+"value": 4266,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aydin",
+"value": 4146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azariah",
+"value": 4095,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ailani",
+"value": 4081,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adrien",
+"value": 4029,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adley",
+"value": 3998,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Axton",
+"value": 3933,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amare",
+"value": 3919,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlen",
+"value": 3892,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aja",
+"value": 3852,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Analia",
+"value": 3839,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aydan",
+"value": 3838,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avah",
+"value": 3589,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audie",
+"value": 3472,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abril",
+"value": 3429,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alisson",
+"value": 3372,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexandro",
+"value": 3366,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adriane",
+"value": 3302,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashli",
+"value": 3287,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addie",
+"value": 3237,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Allyssa",
+"value": 3218,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aretha",
+"value": 3118,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anakin",
+"value": 3111,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alfonzo",
+"value": 2971,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amaia",
+"value": 2867,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arian",
+"value": 2840,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anitra",
+"value": 2798,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Artis",
+"value": 2747,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleta",
+"value": 2740,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annamarie",
+"value": 2731,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Averi",
+"value": 2728,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Atreus",
+"value": 2725,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aya",
+"value": 2698,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anabella",
+"value": 2645,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Austyn",
+"value": 2631,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alysa",
+"value": 2606,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abdul",
+"value": 2602,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aryana",
+"value": 2598,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aaden",
+"value": 2566,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arnulfo",
+"value": 2515,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayleen",
+"value": 2497,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aracely",
+"value": 2476,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arleth",
+"value": 2336,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abigayle",
+"value": 2321,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ander",
+"value": 2290,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aditya",
+"value": 2281,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anders",
+"value": 2256,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alize",
+"value": 2254,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andi",
+"value": 2227,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alyce",
+"value": 2169,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Axl",
+"value": 2138,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amiri",
+"value": 2081,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alyse",
+"value": 2077,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annetta",
+"value": 2037,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amaris",
+"value": 2035,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ailany",
+"value": 2033,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andra",
+"value": 1969,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Artie",
+"value": 1958,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amoura",
+"value": 1909,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amias",
+"value": 1907,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aidyn",
+"value": 1871,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubrielle",
+"value": 1844,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azaria",
+"value": 1791,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aurelio",
+"value": 1762,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ambrose",
+"value": 1737,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anais",
+"value": 1734,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ameer",
+"value": 1722,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alphonse",
+"value": 1698,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amarion",
+"value": 1683,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amayah",
+"value": 1679,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anjanette",
+"value": 1674,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Addilynn",
+"value": 1669,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adrain",
+"value": 1649,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anson",
+"value": 1643,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azriel",
+"value": 1559,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlette",
+"value": 1547,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adyson",
+"value": 1504,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alta",
+"value": 1489,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azrael",
+"value": 1484,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adalee",
+"value": 1402,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adhara",
+"value": 1393,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avi",
+"value": 1391,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alva",
+"value": 1332,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aries",
+"value": 1309,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlet",
+"value": 1298,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anabel",
+"value": 1259,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Asha",
+"value": 1242,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avalynn",
+"value": 1233,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arden",
+"value": 1231,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anjelica",
+"value": 1213,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azael",
+"value": 1210,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aila",
+"value": 1204,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alannah",
+"value": 1204,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amit",
+"value": 1202,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Allisson",
+"value": 1167,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aylani",
+"value": 1150,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adela",
+"value": 1146,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abagail",
+"value": 1121,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abigale",
+"value": 1105,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Akira",
+"value": 1068,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubriella",
+"value": 1056,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alianna",
+"value": 1054,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aedan",
+"value": 1053,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azul",
+"value": 1052,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaiya",
+"value": 1043,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alyvia",
+"value": 1026,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anwar",
+"value": 1018,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariadne",
+"value": 993,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alvis",
+"value": 978,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avyaan",
+"value": 970,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayan",
+"value": 946,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arnav",
+"value": 938,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arsenio",
+"value": 927,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amia",
+"value": 923,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anfernee",
+"value": 899,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alford",
+"value": 835,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audriana",
+"value": 823,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlie",
+"value": 803,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Auston",
+"value": 780,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alethea",
+"value": 764,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aspyn",
+"value": 742,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alistair",
+"value": 718,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andrae",
+"value": 682,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubri",
+"value": 677,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azari",
+"value": 667,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Areli",
+"value": 648,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexys",
+"value": 646,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andie",
+"value": 623,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adison",
+"value": 617,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexandre",
+"value": 594,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aranza",
+"value": 579,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Analeia",
+"value": 573,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaric",
+"value": 571,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubrianna",
+"value": 564,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arnoldo",
+"value": 549,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ainhoa",
+"value": 531,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annalee",
+"value": 527,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adria",
+"value": 503,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashlea",
+"value": 503,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ashtyn",
+"value": 474,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Akari",
+"value": 459,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexande",
+"value": 445,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adler",
+"value": 429,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Asaiah",
+"value": 422,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Artemis",
+"value": 421,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avayah",
+"value": 408,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ahmir",
+"value": 375,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azaiah",
+"value": 372,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Audrianna",
+"value": 372,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avani",
+"value": 360,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aura",
+"value": 354,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alara",
+"value": 349,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Achilles",
+"value": 342,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleigha",
+"value": 330,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alexandr",
+"value": 324,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abner",
+"value": 321,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Afton",
+"value": 321,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aline",
+"value": 318,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antwain",
+"value": 305,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angella",
+"value": 304,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Akeelah",
+"value": 293,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angelic",
+"value": 280,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlin",
+"value": 278,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ainara",
+"value": 274,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azai",
+"value": 272,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aadhya",
+"value": 253,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adilynn",
+"value": 249,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abrielle",
+"value": 242,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adolphus",
+"value": 236,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anaiah",
+"value": 235,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alek",
+"value": 230,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aislinn",
+"value": 222,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aminah",
+"value": 209,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anjali",
+"value": 198,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayra",
+"value": 192,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Avalyn",
+"value": 190,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alessio",
+"value": 189,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ardith",
+"value": 183,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Annabell",
+"value": 178,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayah",
+"value": 171,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alonza",
+"value": 161,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arisbeth",
+"value": 153,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Allyn",
+"value": 148,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aslan",
+"value": 141,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Andon",
+"value": 136,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arvin",
+"value": 135,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anibal",
+"value": 131,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arlan",
+"value": 131,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alitzel",
+"value": 130,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adamaris",
+"value": 129,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aarush",
+"value": 125,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anniston",
+"value": 125,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aiyanna",
+"value": 123,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amberly",
+"value": 120,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alyssia",
+"value": 116,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Araya",
+"value": 114,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ariane",
+"value": 114,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Authur",
+"value": 107,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adriene",
+"value": 105,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleia",
+"value": 104,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alaysia",
+"value": 103,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aletha",
+"value": 99,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Angeles",
+"value": 99,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arline",
+"value": 97,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amin",
+"value": 93,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anayah",
+"value": 88,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anneliese",
+"value": 87,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adalberto",
+"value": 80,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alene",
+"value": 77,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Agastya",
+"value": 72,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ailanny",
+"value": 69,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Anthoney",
+"value": 62,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arther",
+"value": 52,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arly",
+"value": 51,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayva",
+"value": 45,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amyra",
+"value": 44,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Amiah",
+"value": 40,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aleyna",
+"value": 40,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antone",
+"value": 39,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aarna",
+"value": 36,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ayesha",
+"value": 30,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Albertha",
+"value": 30,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arne",
+"value": 25,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adin",
+"value": 25,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Azlan",
+"value": 23,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aubriana",
+"value": 23,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Atharv",
+"value": 22,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Antonette",
+"value": 21,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arman",
+"value": 20,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Abelardo",
+"value": 18,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Arnie",
+"value": 16,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Adilene",
+"value": 16,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aurelius",
+"value": 10,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aarya",
+"value": 10,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aanya",
+"value": 7,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Alain",
+"value": 3,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Aayan",
+"value": 1,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ansel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aram",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ash",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Agatha",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Alba",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Avril",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Angus",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ajay",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Alexei",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Allegra",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Amal",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aziz",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Adriano",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aviva",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Augusta",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aziza",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Adair",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Amado",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aristotle",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Apple",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Acacia",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Adina",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aerin",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Aiko",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Akilah",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Amparo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Ananya",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Arno",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Arrow",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Arvid",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Auden",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

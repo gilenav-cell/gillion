@@ -1,0 +1,276 @@
+{
+"question": "Name a country on the continent of Europe",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "United Kingdom",
+"value": 536427,
+"source": "United_Kingdom"
+},
+{
+"answer": "Germany",
+"value": 315355,
+"source": "Germany"
+},
+{
+"answer": "France",
+"value": 251614,
+"source": "France"
+},
+{
+"answer": "Spain",
+"value": 251176,
+"source": "Spain"
+},
+{
+"answer": "Italy",
+"value": 208744,
+"source": "Italy"
+},
+{
+"answer": "Netherlands",
+"value": 229298,
+"source": "Netherlands"
+},
+{
+"answer": "Russia",
+"value": 337135,
+"source": "Russia"
+},
+{
+"answer": "Switzerland",
+"value": 197767,
+"source": "Switzerland"
+},
+{
+"answer": "Poland",
+"value": 208096,
+"source": "Poland"
+},
+{
+"answer": "Turkey",
+"value": 287017,
+"source": "Turkey"
+},
+{
+"answer": "Sweden",
+"value": 182549,
+"source": "Sweden"
+},
+{
+"answer": "Greece",
+"value": 170621,
+"source": "Greece"
+},
+{
+"answer": "Norway",
+"value": 175609,
+"source": "Norway"
+},
+{
+"answer": "Ukraine",
+"value": 185580,
+"source": "Ukraine"
+},
+{
+"answer": "Czech Republic",
+"value": 203581,
+"source": "Czech_Republic"
+},
+{
+"answer": "Portugal",
+"value": 164991,
+"source": "Portugal"
+},
+{
+"answer": "Croatia",
+"value": 170989,
+"source": "Croatia"
+},
+{
+"answer": "Monaco",
+"value": 184172,
+"source": "Monaco"
+},
+{
+"answer": "Belgium",
+"value": 149798,
+"source": "Belgium"
+},
+{
+"answer": "Malta",
+"value": 211170,
+"source": "Malta"
+},
+{
+"answer": "Scotland",
+"value": 161656,
+"source": "Scotland"
+},
+{
+"answer": "Ireland",
+"value": 135199,
+"source": "Republic_of_Ireland"
+},
+{
+"answer": "Denmark",
+"value": 147910,
+"source": "Denmark"
+},
+{
+"answer": "Finland",
+"value": 150383,
+"source": "Finland"
+},
+{
+"answer": "Serbia",
+"value": 165164,
+"source": "Serbia"
+},
+{
+"answer": "Austria",
+"value": 140922,
+"source": "Austria"
+},
+{
+"answer": "Cyprus",
+"value": 197387,
+"source": "Cyprus"
+},
+{
+"answer": "Romania",
+"value": 150834,
+"source": "Romania"
+},
+{
+"answer": "Iceland",
+"value": 143808,
+"source": "Iceland"
+},
+{
+"answer": "Albania",
+"value": 169974,
+"source": "Albania"
+},
+{
+"answer": "Kazakhstan",
+"value": 212693,
+"source": "Kazakhstan"
+},
+{
+"answer": "Montenegro",
+"value": 165453,
+"source": "Montenegro"
+},
+{
+"answer": "Georgia",
+"value": 181262,
+"source": "Georgia_(country)"
+},
+{
+"answer": "Bosnia and Herzegovina",
+"value": 161513,
+"source": "Bosnia_and_Herzegovina"
+},
+{
+"answer": "Hungary",
+"value": 133961,
+"source": "Hungary"
+},
+{
+"answer": "Bulgaria",
+"value": 139069,
+"source": "Bulgaria"
+},
+{
+"answer": "Armenia",
+"value": 171545,
+"source": "Armenia"
+},
+{
+"answer": "Luxembourg",
+"value": 136611,
+"source": "Luxembourg"
+},
+{
+"answer": "Wales",
+"value": 122288,
+"source": "Wales"
+},
+{
+"answer": "Kosovo",
+"value": 151170,
+"source": "Kosovo"
+},
+{
+"answer": "Belarus",
+"value": 139769,
+"source": "Belarus"
+},
+{
+"answer": "Liechtenstein",
+"value": 141294,
+"source": "Liechtenstein"
+},
+{
+"answer": "Slovenia",
+"value": 123617,
+"source": "Slovenia"
+},
+{
+"answer": "Lithuania",
+"value": 132608,
+"source": "Lithuania"
+},
+{
+"answer": "Slovakia",
+"value": 115270,
+"source": "Slovakia"
+},
+{
+"answer": "Vatican City",
+"value": 110078,
+"source": "Vatican_City"
+},
+{
+"answer": "Azerbaijan",
+"value": 146837,
+"source": "Azerbaijan"
+},
+{
+"answer": "Estonia",
+"value": 116051,
+"source": "Estonia"
+},
+{
+"answer": "North Macedonia",
+"value": 126225,
+"source": "North_Macedonia"
+},
+{
+"answer": "Latvia",
+"value": 112173,
+"source": "Latvia"
+},
+{
+"answer": "Northern Ireland",
+"value": 119182,
+"source": "Northern_Ireland"
+},
+{
+"answer": "Andorra",
+"value": 103554,
+"source": "Andorra"
+},
+{
+"answer": "Moldova",
+"value": 105856,
+"source": "Moldova"
+},
+{
+"answer": "San Marino",
+"value": 101197,
+"source": "San_Marino"
+}
+]
+}

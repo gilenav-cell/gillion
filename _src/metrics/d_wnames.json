@@ -1,0 +1,756 @@
+{
+"question": "Name a first name that starts with the letter W (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "William",
+"value": 75339,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wesley",
+"value": 65731,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Walter",
+"value": 61156,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Warren",
+"value": 53016,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wendy",
+"value": 52275,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wayne",
+"value": 50284,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wade",
+"value": 50123,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wyatt",
+"value": 43877,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilson",
+"value": 36430,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Whitney",
+"value": 35078,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Weston",
+"value": 33713,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winston",
+"value": 30319,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wanda",
+"value": 29176,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wendell",
+"value": 26729,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wallace",
+"value": 23787,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Waylon",
+"value": 22902,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Walker",
+"value": 22656,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Willis",
+"value": 20538,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Willow",
+"value": 19641,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Willard",
+"value": 19539,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilbert",
+"value": 18108,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilfredo",
+"value": 14536,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilbur",
+"value": 14256,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilma",
+"value": 13443,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilfred",
+"value": 12130,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Woodrow",
+"value": 12027,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Willa",
+"value": 11444,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Ward",
+"value": 10064,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winter",
+"value": 7991,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wiley",
+"value": 7725,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wren",
+"value": 7491,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Weldon",
+"value": 7010,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winfred",
+"value": 5962,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilder",
+"value": 5327,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Windy",
+"value": 4176,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Westin",
+"value": 4124,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wells",
+"value": 4077,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wrenley",
+"value": 3847,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Whitley",
+"value": 3422,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilford",
+"value": 3351,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winnie",
+"value": 3270,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilmer",
+"value": 2678,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilton",
+"value": 2675,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilburn",
+"value": 2010,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Watson",
+"value": 1998,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wrenlee",
+"value": 1996,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wardell",
+"value": 1817,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Waymon",
+"value": 1227,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wayde",
+"value": 1214,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Waverly",
+"value": 1172,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wylder",
+"value": 1089,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Warner",
+"value": 1006,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wesson",
+"value": 902,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Waylen",
+"value": 793,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Westyn",
+"value": 763,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilda",
+"value": 654,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Williams",
+"value": 591,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Walton",
+"value": 522,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winford",
+"value": 519,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wrenleigh",
+"value": 474,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wilhelmina",
+"value": 444,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Willam",
+"value": 369,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Windell",
+"value": 277,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Winfield",
+"value": 147,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wende",
+"value": 141,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wayman",
+"value": 111,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wayland",
+"value": 84,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wyman",
+"value": 42,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Wynn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wednesday",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wolfgang",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Webster",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Werner",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wheeler",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whit",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilhelm",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Windsor",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Winslow",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wolf",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wynton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wynonna",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willamina",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wisteria",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wallis",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Waleed",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wasim",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wei",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wen",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wyclef",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilt",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wystan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilkie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Washington",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Waldo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wim",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wout",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wojciech",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wladimir",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Witold",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wiktoria",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Weronika",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whoopi",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wanita",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wava",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wenona",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whisper",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilhelmine",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willene",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willodean",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilmot",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Winola",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wyla",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wynema",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wadsworth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wagner",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wainwright",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Walden",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Waldemar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Warrick",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Washburn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wat",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Waverley",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Webb",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wendel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wenceslas",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wentworth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wharton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whitaker",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whitman",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilber",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Whitfield",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wick",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wiles",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilkes",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willem",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Winn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willoughby",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wing",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Winthrop",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wolcott",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Woodson",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Worth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wray",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wright",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Waqar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wassily",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Weaver",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wilkins",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Willette",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Wyndham",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

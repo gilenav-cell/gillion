@@ -1,0 +1,1831 @@
+{
+"question": "Name a famous person whose first name is Michael or Mike",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Michael Jackson",
+"value": 1128620,
+"source": "Michael_Jackson"
+},
+{
+"answer": "Michael Jordan",
+"value": 304277,
+"source": "Michael_Jordan"
+},
+{
+"answer": "Mike Tyson",
+"value": 215677,
+"source": "Mike_Tyson"
+},
+{
+"answer": "Michael Douglas",
+"value": 232163,
+"source": "Michael_Douglas"
+},
+{
+"answer": "Michael J. Fox",
+"value": 196336,
+"source": "Michael_J._Fox"
+},
+{
+"answer": "Michael B. Jordan",
+"value": 220802,
+"source": "Michael_B._Jordan"
+},
+{
+"answer": "Michael Caine",
+"value": 196216,
+"source": "Michael_Caine"
+},
+{
+"answer": "Michael Keaton",
+"value": 138119,
+"source": "Michael_Keaton"
+},
+{
+"answer": "Mike Myers",
+"value": 137117,
+"source": "Mike_Myers"
+},
+{
+"answer": "Michael Schumacher",
+"value": 168278,
+"source": "Michael_Schumacher"
+},
+{
+"answer": "Michael Fassbender",
+"value": 172836,
+"source": "Michael_Fassbender"
+},
+{
+"answer": "Michael Phelps",
+"value": 78233,
+"source": "Michael_Phelps"
+},
+{
+"answer": "Michael Cera",
+"value": 100210,
+"source": "Michael_Cera"
+},
+{
+"answer": "Michael Shannon",
+"value": 97080,
+"source": "Michael_Shannon"
+},
+{
+"answer": "Michael Buble",
+"value": 68250,
+"source": "Michael_Bublé"
+},
+{
+"answer": "Mike Trout",
+"value": 68137,
+"source": "Mike_Trout"
+},
+{
+"answer": "Mike Pence",
+"value": 67264,
+"source": "Mike_Pence"
+},
+{
+"answer": "Michael Pena",
+"value": 78983,
+"source": "Michael_Peña"
+},
+{
+"answer": "Michael McDonald",
+"value": 79316,
+"source": "Michael_McDonald_(musician)"
+},
+{
+"answer": "Michael Bloomberg",
+"value": 70187,
+"source": "Michael_Bloomberg"
+},
+{
+"answer": "Michael Vick",
+"value": 57609,
+"source": "Michael_Vick"
+},
+{
+"answer": "Michael Bay",
+"value": 62294,
+"source": "Michael_Bay"
+},
+{
+"answer": "Michael Strahan",
+"value": 52435,
+"source": "Michael_Strahan"
+},
+{
+"answer": "Mike Tomlin",
+"value": 67822,
+"source": "Mike_Tomlin"
+},
+{
+"answer": "Michael Sheen",
+"value": 182690,
+"source": "Michael_Sheen"
+},
+{
+"answer": "Michael Landon",
+"value": 121873,
+"source": "Michael_Landon"
+},
+{
+"answer": "Michael Che",
+"value": 55703,
+"source": "Michael_Che"
+},
+{
+"answer": "Michael Stipe",
+"value": 53045,
+"source": "Michael_Stipe"
+},
+{
+"answer": "Michael Clarke Duncan",
+"value": 104771,
+"source": "Michael_Clarke_Duncan"
+},
+{
+"answer": "Mike McCarthy",
+"value": 68503,
+"source": "Mike_McCarthy"
+},
+{
+"answer": "Michael Madsen",
+"value": 98130,
+"source": "Michael_Madsen"
+},
+{
+"answer": "Mike Johnson",
+"value": 70179,
+"source": "Mike_Johnson"
+},
+{
+"answer": "Mike Vrabel",
+"value": 65138,
+"source": "Mike_Vrabel"
+},
+{
+"answer": "Michael Crichton",
+"value": 94722,
+"source": "Michael_Crichton"
+},
+{
+"answer": "Michael Dell",
+"value": 48040,
+"source": "Michael_Dell"
+},
+{
+"answer": "Michael Richards",
+"value": 77521,
+"source": "Michael_Richards"
+},
+{
+"answer": "Michael Gambon",
+"value": 80778,
+"source": "Michael_Gambon"
+},
+{
+"answer": "Michael Bolton",
+"value": 43340,
+"source": "Michael_Bolton"
+},
+{
+"answer": "Michael Moore",
+"value": 36130,
+"source": "Michael_Moore"
+},
+{
+"answer": "Mike Shinoda",
+"value": 59725,
+"source": "Mike_Shinoda"
+},
+{
+"answer": "Michael Collins",
+"value": 40102,
+"source": "Michael_Collins_(Irish_leader)"
+},
+{
+"answer": "Mike Nichols",
+"value": 51882,
+"source": "Mike_Nichols"
+},
+{
+"answer": "Michael Palin",
+"value": 67668,
+"source": "Michael_Palin"
+},
+{
+"answer": "Michael Irvin",
+"value": 33383,
+"source": "Michael_Irvin"
+},
+{
+"answer": "Mike Judge",
+"value": 51758,
+"source": "Mike_Judge"
+},
+{
+"answer": "Mike Evans",
+"value": 41359,
+"source": "Mike_Evans_(wide_receiver)"
+},
+{
+"answer": "Michael Faraday",
+"value": 36231,
+"source": "Michael_Faraday"
+},
+{
+"answer": "Mike Love",
+"value": 51877,
+"source": "Mike_Love"
+},
+{
+"answer": "Mike Rowe",
+"value": 46288,
+"source": "Mike_Rowe"
+},
+{
+"answer": "Mike Ditka",
+"value": 24643,
+"source": "Mike_Ditka"
+},
+{
+"answer": "Mike Pompeo",
+"value": 40110,
+"source": "Mike_Pompeo"
+},
+{
+"answer": "Mike Conley",
+"value": 32307,
+"source": "Mike_Conley_(basketball)"
+},
+{
+"answer": "Mike Epps",
+"value": 39206,
+"source": "Mike_Epps"
+},
+{
+"answer": "Michael Eisner",
+"value": 26362,
+"source": "Michael_Eisner"
+},
+{
+"answer": "Michael Nesmith",
+"value": 50402,
+"source": "Michael_Nesmith"
+},
+{
+"answer": "Mike Huckabee",
+"value": 30159,
+"source": "Mike_Huckabee"
+},
+{
+"answer": "Michael Dukakis",
+"value": 45657,
+"source": "Michael_Dukakis"
+},
+{
+"answer": "Mike Piazza",
+"value": 21991,
+"source": "Mike_Piazza"
+},
+{
+"answer": "Michael Porter Jr.",
+"value": 34079,
+"source": "Michael_Porter_Jr."
+},
+{
+"answer": "Michael Gross",
+"value": 29108,
+"source": "Michael_Gross_(actor)"
+},
+{
+"answer": "Mike Flanagan",
+"value": 100916,
+"source": "Mike_Flanagan_(filmmaker)"
+},
+{
+"answer": "Mike Krzyzewski",
+"value": 15435,
+"source": "Mike_Krzyzewski"
+},
+{
+"answer": "Michael Owen",
+"value": 121133,
+"source": "Michael_Owen"
+},
+{
+"answer": "Michael Penix Jr.",
+"value": 28085,
+"source": "Michael_Penix_Jr."
+},
+{
+"answer": "Michael Crawford",
+"value": 30219,
+"source": "Michael_Crawford"
+},
+{
+"answer": "Mike Tirico",
+"value": 39246,
+"source": "Mike_Tirico"
+},
+{
+"answer": "Michael Bisping",
+"value": 26972,
+"source": "Michael_Bisping"
+},
+{
+"answer": "Mike Posner",
+"value": 21117,
+"source": "Mike_Posner"
+},
+{
+"answer": "Michael Cohen",
+"value": 30217,
+"source": "Michael_Cohen_(lawyer)"
+},
+{
+"answer": "Mike DeWine",
+"value": 31326,
+"source": "Mike_DeWine"
+},
+{
+"answer": "Michael Lewis",
+"value": 23388,
+"source": "Michael_Lewis"
+},
+{
+"answer": "Mike Shanahan",
+"value": 18470,
+"source": "Mike_Shanahan"
+},
+{
+"answer": "Mike Wallace",
+"value": 18713,
+"source": "Mike_Wallace"
+},
+{
+"answer": "Mike D'Antoni",
+"value": 15465,
+"source": "Mike_D'Antoni"
+},
+{
+"answer": "Michael Buffer",
+"value": 22172,
+"source": "Michael_Buffer"
+},
+{
+"answer": "Michael Johnson",
+"value": 12019,
+"source": "Michael_Johnson_(sprinter)"
+},
+{
+"answer": "Michael Beasley",
+"value": 33733,
+"source": "Michael_Beasley"
+},
+{
+"answer": "Michael Thomas",
+"value": 20543,
+"source": "Michael_Thomas_(wide_receiver,_born_1993)"
+},
+{
+"answer": "Mike Schmidt",
+"value": 13994,
+"source": "Mike_Schmidt"
+},
+{
+"answer": "Michael Chang",
+"value": 20442,
+"source": "Michael_Chang"
+},
+{
+"answer": "Mike Singletary",
+"value": 14031,
+"source": "Mike_Singletary"
+},
+{
+"answer": "Michael Pollan",
+"value": 18905,
+"source": "Michael_Pollan"
+},
+{
+"answer": "Michael Flatley",
+"value": 21057,
+"source": "Michael_Flatley"
+},
+{
+"answer": "Mike Brown",
+"value": 23443,
+"source": "Mike_Brown_(basketball,_born_1970)"
+},
+{
+"answer": "Michael Kors",
+"value": 18991,
+"source": "Michael_Kors"
+},
+{
+"answer": "Michael Imperioli",
+"value": 98246,
+"source": "Michael_Imperioli"
+},
+{
+"answer": "Mike Birbiglia",
+"value": 14628,
+"source": "Mike_Birbiglia"
+},
+{
+"answer": "Michael Ian Black",
+"value": 14962,
+"source": "Michael_Ian_Black"
+},
+{
+"answer": "Michael Steele",
+"value": 19944,
+"source": "Michael_Steele"
+},
+{
+"answer": "Mike Bibby",
+"value": 12701,
+"source": "Mike_Bibby"
+},
+{
+"answer": "Michael Flynn",
+"value": 19560,
+"source": "Michael_Flynn"
+},
+{
+"answer": "Michael C. Hall",
+"value": 92157,
+"source": "Michael_C._Hall"
+},
+{
+"answer": "Michael Weatherly",
+"value": 93065,
+"source": "Michael_Weatherly"
+},
+{
+"answer": "Michael Rapaport",
+"value": 78357,
+"source": "Michael_Rapaport"
+},
+{
+"answer": "Mike White",
+"value": 40709,
+"source": "Mike_White_(filmmaker)"
+},
+{
+"answer": "Michael McKean",
+"value": 100032,
+"source": "Michael_McKean"
+},
+{
+"answer": "Michael W. Smith",
+"value": 14969,
+"source": "Michael_W._Smith"
+},
+{
+"answer": "Mike Holmgren",
+"value": 10684,
+"source": "Mike_Holmgren"
+},
+{
+"answer": "Mike Bossy",
+"value": 9594,
+"source": "Mike_Bossy"
+},
+{
+"answer": "Michael Emerson",
+"value": 60583,
+"source": "Michael_Emerson"
+},
+{
+"answer": "Michael Hutchence",
+"value": 129929,
+"source": "Michael_Hutchence"
+},
+{
+"answer": "Michael Andretti",
+"value": 12970,
+"source": "Michael_Andretti"
+},
+{
+"answer": "Mike Dunleavy",
+"value": 15661,
+"source": "Mike_Dunleavy_(politician)"
+},
+{
+"answer": "Michael Biehn",
+"value": 60774,
+"source": "Michael_Biehn"
+},
+{
+"answer": "Mike Mussina",
+"value": 7708,
+"source": "Mike_Mussina"
+},
+{
+"answer": "Mike Modano",
+"value": 7546,
+"source": "Mike_Modano"
+},
+{
+"answer": "Mike Lee",
+"value": 13924,
+"source": "Mike_Lee"
+},
+{
+"answer": "Michael Rooker",
+"value": 49057,
+"source": "Michael_Rooker"
+},
+{
+"answer": "Michael Urie",
+"value": 47429,
+"source": "Michael_Urie"
+},
+{
+"answer": "Michael Chiklis",
+"value": 42811,
+"source": "Michael_Chiklis"
+},
+{
+"answer": "Mike Miller",
+"value": 7067,
+"source": "Mike_Miller_(basketball,_born_1980)"
+},
+{
+"answer": "Mike Leach",
+"value": 12682,
+"source": "Mike_Leach_(American_football_coach)"
+},
+{
+"answer": "Michael McIntyre",
+"value": 26047,
+"source": "Michael_McIntyre"
+},
+{
+"answer": "Michael Ironside",
+"value": 46550,
+"source": "Michael_Ironside"
+},
+{
+"answer": "Michael Mann",
+"value": 85451,
+"source": "Michael_Mann"
+},
+{
+"answer": "Mike D",
+"value": 54871,
+"source": "Mike_D"
+},
+{
+"answer": "Mike Kroeger",
+"value": 66000,
+"source": "Nickelback"
+},
+{
+"answer": "Mike Patton",
+"value": 52530,
+"source": "Mike_Patton"
+},
+{
+"answer": "Michael Symon",
+"value": 9989,
+"source": "Michael_Symon"
+},
+{
+"answer": "Mike Webster",
+"value": 22436,
+"source": "Mike_Webster"
+},
+{
+"answer": "Michael York",
+"value": 39507,
+"source": "Michael_York"
+},
+{
+"answer": "Michael Stuhlbarg",
+"value": 36189,
+"source": "Michael_Stuhlbarg"
+},
+{
+"answer": "Michael Rosenbaum",
+"value": 35605,
+"source": "Michael_Rosenbaum"
+},
+{
+"answer": "Mike Smith",
+"value": 24643,
+"source": "Mike_Smith_(actor)"
+},
+{
+"answer": "Michael Cooper",
+"value": 12664,
+"source": "Michael_Cooper"
+},
+{
+"answer": "Michael Ray",
+"value": 9759,
+"source": "Michael_Ray_(singer)"
+},
+{
+"answer": "Michael Ealy",
+"value": 34066,
+"source": "Michael_Ealy"
+},
+{
+"answer": "Michael Waltrip",
+"value": 8339,
+"source": "Michael_Waltrip"
+},
+{
+"answer": "Michael Kopech",
+"value": 13063,
+"source": "Michael_Kopech"
+},
+{
+"answer": "Mike Gundy",
+"value": 9619,
+"source": "Mike_Gundy"
+},
+{
+"answer": "Michael Vartan",
+"value": 28016,
+"source": "Michael_Vartan"
+},
+{
+"answer": "Mike Budenholzer",
+"value": 8989,
+"source": "Mike_Budenholzer"
+},
+{
+"answer": "Michael Conforto",
+"value": 10813,
+"source": "Michael_Conforto"
+},
+{
+"answer": "Michael Burry",
+"value": 57638,
+"source": "Michael_Burry"
+},
+{
+"answer": "Michael Carrick",
+"value": 275784,
+"source": "Michael_Carrick"
+},
+{
+"answer": "Michael Franti",
+"value": 6359,
+"source": "Michael_Franti"
+},
+{
+"answer": "Michael Nyqvist",
+"value": 26067,
+"source": "Michael_Nyqvist"
+},
+{
+"answer": "Mike Norvell",
+"value": 18489,
+"source": "Mike_Norvell"
+},
+{
+"answer": "Mike Golic",
+"value": 7949,
+"source": "Mike_Golic"
+},
+{
+"answer": "Michael Schur",
+"value": 41748,
+"source": "Michael_Schur"
+},
+{
+"answer": "Mike Alstott",
+"value": 13148,
+"source": "Mike_Alstott"
+},
+{
+"answer": "Michael Olise",
+"value": 132702,
+"source": "Michael_Olise"
+},
+{
+"answer": "Mike Portnoy",
+"value": 29543,
+"source": "Mike_Portnoy"
+},
+{
+"answer": "Mike Scott",
+"value": 11214,
+"source": "Mike_Scott_(Scottish_musician)"
+},
+{
+"answer": "Mike Oldfield",
+"value": 28500,
+"source": "Mike_Oldfield"
+},
+{
+"answer": "Michael Harris II",
+"value": 8630,
+"source": "Michael_Harris_II"
+},
+{
+"answer": "Michael Carter-Williams",
+"value": 7408,
+"source": "Michael_Carter-Williams"
+},
+{
+"answer": "Michael Connelly",
+"value": 34820,
+"source": "Michael_Connelly"
+},
+{
+"answer": "Mike Lindell",
+"value": 35707,
+"source": "Mike_Lindell"
+},
+{
+"answer": "Michael Redd",
+"value": 6219,
+"source": "Michael_Redd"
+},
+{
+"answer": "Michael Wacha",
+"value": 7041,
+"source": "Michael_Wacha"
+},
+{
+"answer": "Michael Ball",
+"value": 26370,
+"source": "Michael_Ball"
+},
+{
+"answer": "Michael Oher",
+"value": 58463,
+"source": "Michael_Oher"
+},
+{
+"answer": "Michael Giacchino",
+"value": 25585,
+"source": "Michael_Giacchino"
+},
+{
+"answer": "Michael Kidd-Gilchrist",
+"value": 5851,
+"source": "Michael_Kidd-Gilchrist"
+},
+{
+"answer": "Mike Santana",
+"value": 39248,
+"source": "Mike_Santana"
+},
+{
+"answer": "Mike Greenberg",
+"value": 5198,
+"source": "Mike_Greenberg"
+},
+{
+"answer": "Mike Zimmer",
+"value": 5002,
+"source": "Mike_Zimmer"
+},
+{
+"answer": "Mike Woodson",
+"value": 4725,
+"source": "Mike_Woodson"
+},
+{
+"answer": "Michael \"Venom\" Page",
+"value": 33962,
+"source": "Michael_Page"
+},
+{
+"answer": "Michael Showalter",
+"value": 17294,
+"source": "Michael_Showalter"
+},
+{
+"answer": "Michael Olowokandi",
+"value": 5693,
+"source": "Michael_Olowokandi"
+},
+{
+"answer": "Mike \"The Miz\" Mizanin",
+"value": 35569,
+"source": "The_Miz"
+},
+{
+"answer": "Michael Finley",
+"value": 5257,
+"source": "Michael_Finley"
+},
+{
+"answer": "Mike Rutherford",
+"value": 19018,
+"source": "Mike_Rutherford"
+},
+{
+"answer": "Mike Perry",
+"value": 31933,
+"source": "Mike_Perry_(fighter)"
+},
+{
+"answer": "Michael Ray Richardson",
+"value": 5393,
+"source": "Micheal_Ray_Richardson"
+},
+{
+"answer": "Michael Haneke",
+"value": 23882,
+"source": "Michael_Haneke"
+},
+{
+"answer": "Mike Breen",
+"value": 4857,
+"source": "Mike_Breen"
+},
+{
+"answer": "Mike Campbell",
+"value": 18507,
+"source": "Mike_Campbell_(musician)"
+},
+{
+"answer": "Mike Dirnt",
+"value": 18482,
+"source": "Mike_Dirnt"
+},
+{
+"answer": "Michael Voltaggio",
+"value": 16784,
+"source": "Michael_Voltaggio"
+},
+{
+"answer": "Mike Martz",
+"value": 4561,
+"source": "Mike_Martz"
+},
+{
+"answer": "Mike Scioscia",
+"value": 6854,
+"source": "Mike_Scioscia"
+},
+{
+"answer": "Michael King",
+"value": 5517,
+"source": "Michael_King_(baseball)"
+},
+{
+"answer": "Michael Cimino",
+"value": 22190,
+"source": "Michael_Cimino"
+},
+{
+"answer": "Mike McCready",
+"value": 18045,
+"source": "Mike_McCready"
+},
+{
+"answer": "Michael Chandler",
+"value": 27383,
+"source": "Michael_Chandler"
+},
+{
+"answer": "Mike Wilbon",
+"value": 12215,
+"source": "Michael_Wilbon"
+},
+{
+"answer": "Michael Winslow",
+"value": 14576,
+"source": "Michael_Winslow"
+},
+{
+"answer": "Mike Minor",
+"value": 5764,
+"source": "Mike_Minor_(actor)"
+},
+{
+"answer": "Mike Krukow",
+"value": 6114,
+"source": "Mike_Krukow"
+},
+{
+"answer": "Mike Jones",
+"value": 15215,
+"source": "Mike_Jones_(defensive_lineman)"
+},
+{
+"answer": "Michael Rubin",
+"value": 24894,
+"source": "Michael_Rubin_(businessman)"
+},
+{
+"answer": "Mike Dean",
+"value": 14348,
+"source": "Mike_Dean_(music_producer)"
+},
+{
+"answer": "Michael Anthony",
+"value": 17324,
+"source": "Michael_Anthony_(musician)"
+},
+{
+"answer": "Mike Williams",
+"value": 6913,
+"source": "Mike_Williams_(wide_receiver,_born_1994)"
+},
+{
+"answer": "Mike Soroka",
+"value": 5127,
+"source": "Michael_Soroka"
+},
+{
+"answer": "Michael Schenker",
+"value": 15858,
+"source": "Michael_Schenker"
+},
+{
+"answer": "Michael Cole",
+"value": 10254,
+"source": "Michael_Cole_(wrestling)"
+},
+{
+"answer": "Michael Kosta",
+"value": 12837,
+"source": "Michael_Kosta"
+},
+{
+"answer": "Mike Ness",
+"value": 13682,
+"source": "Mike_Ness"
+},
+{
+"answer": "Mike Francesa",
+"value": 3581,
+"source": "Mike_Francesa"
+},
+{
+"answer": "Michael Milken",
+"value": 19708,
+"source": "Michael_Milken"
+},
+{
+"answer": "Michael Longfellow",
+"value": 11885,
+"source": "Michael_Longfellow"
+},
+{
+"answer": "Mike Inez",
+"value": 13990,
+"source": "Mike_Inez"
+},
+{
+"answer": "Mike Clevinger",
+"value": 4213,
+"source": "Mike_Clevinger"
+},
+{
+"answer": "Mike Napoli",
+"value": 4103,
+"source": "Mike_Napoli"
+},
+{
+"answer": "Mike Macdonald",
+"value": 49303,
+"source": "Mike_Macdonald"
+},
+{
+"answer": "Mike Lowell",
+"value": 3917,
+"source": "Mike_Lowell"
+},
+{
+"answer": "Mike Elko",
+"value": 7127,
+"source": "Mike_Elko"
+},
+{
+"answer": "Mike Rotunda",
+"value": 19336,
+"source": "Mike_Rotunda"
+},
+{
+"answer": "Mike Fratello",
+"value": 2646,
+"source": "Mike_Fratello"
+},
+{
+"answer": "Mike Will Made-It",
+"value": 10741,
+"source": "Mike_Will_Made_It"
+},
+{
+"answer": "Michael Apted",
+"value": 14626,
+"source": "Michael_Apted"
+},
+{
+"answer": "Michael Blackson",
+"value": 10165,
+"source": "Michael_Blackson"
+},
+{
+"answer": "Mike Sweeney",
+"value": 3698,
+"source": "Mike_Sweeney"
+},
+{
+"answer": "Mike Locksley",
+"value": 6248,
+"source": "Mike_Locksley"
+},
+{
+"answer": "Mike Mills",
+"value": 11402,
+"source": "Mike_Mills"
+},
+{
+"answer": "Mike Glennon",
+"value": 4931,
+"source": "Mike_Glennon"
+},
+{
+"answer": "Michael Saylor",
+"value": 15927,
+"source": "Michael_J._Saylor"
+},
+{
+"answer": "Mike Fisher",
+"value": 22663,
+"source": "Mike_Fisher_(ice_hockey)"
+},
+{
+"answer": "Mike Brey",
+"value": 2306,
+"source": "Mike_Brey"
+},
+{
+"answer": "Mike Gesicki",
+"value": 4697,
+"source": "Mike_Gesicki"
+},
+{
+"answer": "Michael Spinks",
+"value": 18974,
+"source": "Michael_Spinks"
+},
+{
+"answer": "Michael Young",
+"value": 2804,
+"source": "Michael_Young_(baseball)"
+},
+{
+"answer": "Mike O'Malley",
+"value": 34460,
+"source": "Mike_O'Malley"
+},
+{
+"answer": "Mike Nolan",
+"value": 5275,
+"source": "Mike_Nolan_(singer)"
+},
+{
+"answer": "Michael Morpurgo",
+"value": 14325,
+"source": "Michael_Morpurgo"
+},
+{
+"answer": "Mike Pouncey",
+"value": 4720,
+"source": "Mike_Pouncey"
+},
+{
+"answer": "Michael Bradley",
+"value": 6914,
+"source": "Michael_Bradley_(soccer)"
+},
+{
+"answer": "Mike Fiers",
+"value": 3395,
+"source": "Mike_Fiers"
+},
+{
+"answer": "Michael Ballack",
+"value": 24125,
+"source": "Michael_Ballack"
+},
+{
+"answer": "Mike \"Doc\" Emrick",
+"value": 2372,
+"source": "Mike_Emrick"
+},
+{
+"answer": "Michael Brantley",
+"value": 2643,
+"source": "Michael_Brantley"
+},
+{
+"answer": "Mike Malone",
+"value": 21079,
+"source": "Michael_Malone"
+},
+{
+"answer": "Mike Vanderjagt",
+"value": 3995,
+"source": "Mike_Vanderjagt"
+},
+{
+"answer": "Mike Moustakas",
+"value": 2874,
+"source": "Mike_Moustakas"
+},
+{
+"answer": "Michael Chabon",
+"value": 12967,
+"source": "Michael_Chabon"
+},
+{
+"answer": "Michael Hayes",
+"value": 15379,
+"source": "Michael_Hayes_(wrestler)"
+},
+{
+"answer": "Michael Stich",
+"value": 3431,
+"source": "Michael_Stich"
+},
+{
+"answer": "Michael Kamen",
+"value": 11046,
+"source": "Michael_Kamen"
+},
+{
+"answer": "Mike Matheny",
+"value": 3076,
+"source": "Mike_Matheny"
+},
+{
+"answer": "Michael Avenatti",
+"value": 13067,
+"source": "Michael_Avenatti"
+},
+{
+"answer": "Mike Cameron",
+"value": 3371,
+"source": "Mike_Cameron"
+},
+{
+"answer": "Mike Maignan",
+"value": 21440,
+"source": "Mike_Maignan"
+},
+{
+"answer": "Mike Hargrove",
+"value": 3033,
+"source": "Mike_Hargrove"
+},
+{
+"answer": "Michael Essien",
+"value": 21695,
+"source": "Michael_Essien"
+},
+{
+"answer": "Mike Tice",
+"value": 4258,
+"source": "Mike_Tice"
+},
+{
+"answer": "Mike Rozier",
+"value": 4111,
+"source": "Mike_Rozier"
+},
+{
+"answer": "Mike Hampton",
+"value": 2680,
+"source": "Mike_Hampton"
+},
+{
+"answer": "Mike Shildt",
+"value": 2802,
+"source": "Mike_Shildt"
+},
+{
+"answer": "Mike Herrera",
+"value": 8768,
+"source": "MxPx"
+},
+{
+"answer": "Mike Sherman",
+"value": 4334,
+"source": "Mike_Sherman"
+},
+{
+"answer": "Michael Curtiz",
+"value": 9840,
+"source": "Michael_Curtiz"
+},
+{
+"answer": "Michael Bergin",
+"value": 13657,
+"source": "Michael_Bergin"
+},
+{
+"answer": "Michael Yo",
+"value": 6027,
+"source": "Michael_Yo"
+},
+{
+"answer": "Michael Feinstein",
+"value": 7847,
+"source": "Michael_Feinstein"
+},
+{
+"answer": "Mike Gartner",
+"value": 2568,
+"source": "Mike_Gartner"
+},
+{
+"answer": "Mike Davis",
+"value": 4072,
+"source": "Mike_Davis_(scholar)"
+},
+{
+"answer": "Mike Mangini",
+"value": 6906,
+"source": "Mike_Mangini"
+},
+{
+"answer": "Michael Laudrup",
+"value": 17224,
+"source": "Michael_Laudrup"
+},
+{
+"answer": "Mike Zunino",
+"value": 1833,
+"source": "Mike_Zunino"
+},
+{
+"answer": "Michael Ondaatje",
+"value": 9146,
+"source": "Michael_Ondaatje"
+},
+{
+"answer": "Michael Cuddyer",
+"value": 1538,
+"source": "Michael_Cuddyer"
+},
+{
+"answer": "Michael Patrick King",
+"value": 7898,
+"source": "Michael_Patrick_King"
+},
+{
+"answer": "Mike Boynton",
+"value": 3904,
+"source": "Mike_Boynton"
+},
+{
+"answer": "Mike Skinner",
+"value": 12124,
+"source": "Mike_Skinner_(musician)"
+},
+{
+"answer": "Mike Lookinland",
+"value": 15978,
+"source": "Mike_Lookinland"
+},
+{
+"answer": "Mike Greenwell",
+"value": 2081,
+"source": "Mike_Greenwell"
+},
+{
+"answer": "Michael Morse",
+"value": 1488,
+"source": "Michael_Morse"
+},
+{
+"answer": "Mike Babcock",
+"value": 14330,
+"source": "Mike_Babcock"
+},
+{
+"answer": "Mike Awesome",
+"value": 9832,
+"source": "Mike_Awesome"
+},
+{
+"answer": "Mike Riley",
+"value": 3028,
+"source": "Mike_Riley_(gridiron_football)"
+},
+{
+"answer": "Mike Price",
+"value": 3340,
+"source": "Mike_Price"
+},
+{
+"answer": "Mike Stoops",
+"value": 3248,
+"source": "Mike_Stoops"
+},
+{
+"answer": "Mike Bailey",
+"value": 9874,
+"source": "Mike_Bailey_(wrestler)"
+},
+{
+"answer": "Mike Marshall",
+"value": 1938,
+"source": "Mike_Marshall_(pitcher)"
+},
+{
+"answer": "Michael Bond",
+"value": 7635,
+"source": "Michael_Bond"
+},
+{
+"answer": "Michael Kiwanuka",
+"value": 9872,
+"source": "Michael_Kiwanuka"
+},
+{
+"answer": "Michael Ende",
+"value": 7478,
+"source": "Michael_Ende"
+},
+{
+"answer": "Mike Haynes",
+"value": 2434,
+"source": "Mike_Haynes_(cornerback)"
+},
+{
+"answer": "Michael Bourn",
+"value": 1026,
+"source": "Michael_Bourn"
+},
+{
+"answer": "Mike Munchak",
+"value": 2345,
+"source": "Mike_Munchak"
+},
+{
+"answer": "Mike Pettine",
+"value": 2643,
+"source": "Mike_Pettine"
+},
+{
+"answer": "Mike Cuellar",
+"value": 1680,
+"source": "Mike_Cuellar"
+},
+{
+"answer": "Mike Edwards",
+"value": 2183,
+"source": "Mike_Edwards_(musician)"
+},
+{
+"answer": "Mike Einziger",
+"value": 5080,
+"source": "Mike_Einziger"
+},
+{
+"answer": "Mike Richards",
+"value": 10654,
+"source": "Mike_Richards_(television_personality)"
+},
+{
+"answer": "Michael Smith",
+"value": 3244,
+"source": "Michael_Smith_(darts_player)"
+},
+{
+"answer": "Mike Garrett",
+"value": 2342,
+"source": "Mike_Garrett"
+},
+{
+"answer": "Mike Leake",
+"value": 1150,
+"source": "Mike_Leake"
+},
+{
+"answer": "Michael Moorer",
+"value": 9296,
+"source": "Michael_Moorer"
+},
+{
+"answer": "Mike Nugent",
+"value": 1642,
+"source": "Mike_Nugent"
+},
+{
+"answer": "Mike Eruzione",
+"value": 5388,
+"source": "Mike_Eruzione"
+},
+{
+"answer": "Michael Sweet",
+"value": 4952,
+"source": "Michael_Sweet"
+},
+{
+"answer": "Mike Hawthorn",
+"value": 8846,
+"source": "Mike_Hawthorn"
+},
+{
+"answer": "Michael Arndt",
+"value": 5755,
+"source": "Michael_Arndt"
+},
+{
+"answer": "Mike Torrez",
+"value": 1179,
+"source": "Mike_Torrez"
+},
+{
+"answer": "Mike Holmes",
+"value": 7745,
+"source": "Mike_Holmes"
+},
+{
+"answer": "Mike Witt",
+"value": 1383,
+"source": "Mike_Witt"
+},
+{
+"answer": "Mike Mularkey",
+"value": 2032,
+"source": "Mike_Mularkey"
+},
+{
+"answer": "Mike Lieberthal",
+"value": 1066,
+"source": "Mike_Lieberthal"
+},
+{
+"answer": "Mike Majlak",
+"value": 11536,
+"source": "Mike_Majlak"
+},
+{
+"answer": "Mike Lupica",
+"value": 2558,
+"source": "Mike_Lupica"
+},
+{
+"answer": "Mike Hilton",
+"value": 1493,
+"source": "Mike_Hilton"
+},
+{
+"answer": "Michael Fishman",
+"value": 11631,
+"source": "Michael_Fishman"
+},
+{
+"answer": "Mike Boddicker",
+"value": 1122,
+"source": "Mike_Boddicker"
+},
+{
+"answer": "Michael Kay",
+"value": 2476,
+"source": "Michael_Kay_(sports_broadcaster)"
+},
+{
+"answer": "Mike Curtis",
+"value": 1505,
+"source": "Mike_Curtis_(American_football)"
+},
+{
+"answer": "Mike Montgomery",
+"value": 2178,
+"source": "Mike_Montgomery_(baseball)"
+},
+{
+"answer": "Michael Reeves",
+"value": 10729,
+"source": "Michael_Reeves_(internet_personality)"
+},
+{
+"answer": "Mike Bellotti",
+"value": 1709,
+"source": "Mike_Bellotti"
+},
+{
+"answer": "Mike James",
+"value": 7565,
+"source": "Mike_James_(basketball,_born_1990)"
+},
+{
+"answer": "Michael Nyman",
+"value": 4436,
+"source": "Michael_Nyman"
+},
+{
+"answer": "Mike Joyce",
+"value": 9030,
+"source": "Mike_Joyce_(musician)"
+},
+{
+"answer": "Michael Tilson Thomas",
+"value": 3989,
+"source": "Michael_Tilson_Thomas"
+},
+{
+"answer": "Mike Quick",
+"value": 1483,
+"source": "Mike_Quick"
+},
+{
+"answer": "Mike Daniels",
+"value": 1080,
+"source": "Mike_Daniels_(American_football)"
+},
+{
+"answer": "Mike London",
+"value": 1616,
+"source": "Mike_London"
+},
+{
+"answer": "Mike Weir",
+"value": 3842,
+"source": "Mike_Weir"
+},
+{
+"answer": "Mike Young",
+"value": 1497,
+"source": "Mike_Young_(Neighbours)"
+},
+{
+"answer": "Mike Anderson",
+"value": 1254,
+"source": "Mike_Anderson_(running_back)"
+},
+{
+"answer": "Michael Smerconish",
+"value": 8697,
+"source": "Michael_Smerconish"
+},
+{
+"answer": "Mike Kafka",
+"value": 5410,
+"source": "Mike_Kafka"
+},
+{
+"answer": "Michael Cunningham",
+"value": 3896,
+"source": "Michael_Cunningham"
+},
+{
+"answer": "Mike Hopkins",
+"value": 1196,
+"source": "Mike_Hopkins_(astronaut)"
+},
+{
+"answer": "Mike Bennett",
+"value": 4685,
+"source": "Mike_Bennett_(wrestler)"
+},
+{
+"answer": "Michael Manley",
+"value": 7167,
+"source": "Michael_Manley"
+},
+{
+"answer": "Mike Stern",
+"value": 6095,
+"source": "Mike_Stern"
+},
+{
+"answer": "Michael McDowell",
+"value": 4740,
+"source": "Michael_McDowell_(author)"
+},
+{
+"answer": "Mike Sullivan",
+"value": 5826,
+"source": "Mike_Sullivan_(ice_hockey)"
+},
+{
+"answer": "Mike Rhoades",
+"value": 904,
+"source": "Mike_Rhoades"
+},
+{
+"answer": "Mike Tomczak",
+"value": 4465,
+"source": "Mike_Tomczak"
+},
+{
+"answer": "Mike Richter",
+"value": 3075,
+"source": "Mike_Richter"
+},
+{
+"answer": "Michael Oliver",
+"value": 6150,
+"source": "Michael_Oliver_(actor)"
+},
+{
+"answer": "Michael Bollner",
+"value": 6103,
+"source": "Michael_Böllner"
+},
+{
+"answer": "Michael Elgin",
+"value": 3650,
+"source": "Michael_Elgin"
+},
+{
+"answer": "Mike Keenan",
+"value": 4633,
+"source": "Mike_Keenan"
+},
+{
+"answer": "Michael Amott",
+"value": 4510,
+"source": "Michael_Amott"
+},
+{
+"answer": "Mike Goldberg",
+"value": 2756,
+"source": "Mike_Goldberg"
+},
+{
+"answer": "Mike Powell",
+"value": 3719,
+"source": "Mike_Powell_(long_jumper)"
+},
+{
+"answer": "Mike Tenay",
+"value": 2523,
+"source": "Mike_Tenay"
+},
+{
+"answer": "Michael Hedges",
+"value": 3498,
+"source": "Michael_Hedges"
+},
+{
+"answer": "Michael Campbell",
+"value": 2618,
+"source": "Michael_Campbell"
+},
+{
+"answer": "Mike Massimino",
+"value": 4188,
+"source": "Mike_Massimino"
+},
+{
+"answer": "Michael Anderson",
+"value": 3938,
+"source": "Michael_Anderson_(director)"
+},
+{
+"answer": "Mike Swick",
+"value": 1576,
+"source": "Mike_Swick"
+},
+{
+"answer": "Mike Stud",
+"value": 3441,
+"source": "Mike_Stud"
+},
+{
+"answer": "Michael Chiarello",
+"value": 2676,
+"source": "Michael_Chiarello"
+},
+{
+"answer": "Mike Florio",
+"value": 3750,
+"source": "Mike_Florio"
+},
+{
+"answer": "Mike Green",
+"value": 2287,
+"source": "Mike_Green_(outside_linebacker)"
+},
+{
+"answer": "Michael Peca",
+"value": 2145,
+"source": "Michael_Peca"
+},
+{
+"answer": "Mike Vernon",
+"value": 1978,
+"source": "Mike_Vernon_(ice_hockey)"
+},
+{
+"answer": "Michael Bonacini",
+"value": 2812,
+"source": "Michael_Bonacini"
+},
+{
+"answer": "Michael Adams",
+"value": 1605,
+"source": "Michael_Adams_(chess_player)"
+},
+{
+"answer": "Michael Norman",
+"value": 1690,
+"source": "Michael_Norman_(sprinter)"
+},
+{
+"answer": "Mike Monaco",
+"value": 2825,
+"source": "Mike_Monaco"
+},
+{
+"answer": "Mike Horn",
+"value": 2296,
+"source": "Mike_Horn"
+},
+{
+"answer": "Mike Pagel",
+"value": 600,
+"source": "Mike_Pagel"
+},
+{
+"answer": "Mike Livingston",
+"value": 458,
+"source": "Mike_Livingston"
+},
+{
+"answer": "Mike Shannon",
+"value": 1875,
+"source": "Mike_Shannon"
+},
+{
+"answer": "Michael Jung",
+"value": 560,
+"source": "Michael_Jung_(equestrian)"
+},
+{
+"answer": "Mike Pereira",
+"value": 1744,
+"source": "Mike_Pereira"
+},
+{
+"answer": "Mike Milbury",
+"value": 1438,
+"source": "Mike_Milbury"
+},
+{
+"answer": "Michael Lopez-Alegria",
+"value": 1171,
+"source": "Michael_López-Alegría"
+},
+{
+"answer": "Michael Le",
+"value": 517,
+"source": "Michael_Le"
+},
+{
+"answer": "Mike Joy",
+"value": 1399,
+"source": "Mike_Joy"
+},
+{
+"answer": "Mike Ryan",
+"value": 764,
+"source": "Mike_Ryan_(musician)"
+},
+{
+"answer": "Mike Melvill",
+"value": 707,
+"source": "Mike_Melvill"
+},
+{
+"answer": "Mike Clay",
+"value": null,
+"source": null
+},
+{
+"answer": "Mike Garafolo",
+"value": null,
+"source": null
+},
+{
+"answer": "Mike Patrick",
+"value": 1133,
+"source": "Mike_Patrick"
+},
+{
+"answer": "Mike Gorman",
+"value": 797,
+"source": "Mike_Gorman"
+},
+{
+"answer": "Mike Vecchione",
+"value": 503,
+"source": "Mike_Vecchione"
+}
+]
+}

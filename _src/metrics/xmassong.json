@@ -1,0 +1,1231 @@
+{
+"question": "Name a Christmas song or carol",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "All I Want for Christmas Is You",
+"value": 12956,
+"source": "All_I_Want_for_Christmas_Is_You"
+},
+{
+"answer": "The Twelve Days of Christmas",
+"value": 16174,
+"source": "The_Twelve_Days_of_Christmas_(song)"
+},
+{
+"answer": "Silent Night",
+"value": 6585,
+"source": "Silent_Night"
+},
+{
+"answer": "Jingle Bells",
+"value": 6474,
+"source": "Jingle_Bells"
+},
+{
+"answer": "White Christmas",
+"value": 7499,
+"source": "White_Christmas_(song)"
+},
+{
+"answer": "Last Christmas",
+"value": 9865,
+"source": "Last_Christmas"
+},
+{
+"answer": "Joy to the World",
+"value": 6820,
+"source": "Joy_to_the_World_(Three_Dog_Night_song)"
+},
+{
+"answer": "Santa Claus Is Comin' to Town",
+"value": 5221,
+"source": "Santa_Claus_Is_Comin'_to_Town"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer",
+"value": 3953,
+"source": "Rudolph,_the_Red-Nosed_Reindeer_(song)"
+},
+{
+"answer": "Frosty the Snowman",
+"value": 3326,
+"source": "Frosty_the_Snowman"
+},
+{
+"answer": "Rockin' Around the Christmas Tree",
+"value": 4040,
+"source": "Rockin'_Around_the_Christmas_Tree"
+},
+{
+"answer": "Baby, It's Cold Outside",
+"value": 6356,
+"source": "Baby,_It's_Cold_Outside"
+},
+{
+"answer": "O Holy Night",
+"value": 4613,
+"source": "O_Holy_Night"
+},
+{
+"answer": "Do They Know It's Christmas?",
+"value": 22948,
+"source": "Do_They_Know_It's_Christmas?"
+},
+{
+"answer": "Feliz Navidad",
+"value": 3193,
+"source": "Feliz_Navidad_(song)"
+},
+{
+"answer": "The Little Drummer Boy",
+"value": 4767,
+"source": "The_Little_Drummer_Boy"
+},
+{
+"answer": "Have Yourself a Merry Little Christmas",
+"value": 4054,
+"source": "Have_Yourself_a_Merry_Little_Christmas"
+},
+{
+"answer": "The Christmas Song",
+"value": 3897,
+"source": "The_Christmas_Song"
+},
+{
+"answer": "Deck the Halls",
+"value": 2648,
+"source": "Deck_the_Halls"
+},
+{
+"answer": "Carol of the Bells",
+"value": 7244,
+"source": "Carol_of_the_Bells"
+},
+{
+"answer": "Santa Baby",
+"value": 3862,
+"source": "Santa_Baby"
+},
+{
+"answer": "O Come, All Ye Faithful",
+"value": 3165,
+"source": "O_Come,_All_Ye_Faithful"
+},
+{
+"answer": "Hark! The Herald Angels Sing",
+"value": 3139,
+"source": "Hark!_The_Herald_Angels_Sing"
+},
+{
+"answer": "Jingle Bell Rock",
+"value": 2090,
+"source": "Jingle_Bell_Rock"
+},
+{
+"answer": "Believe",
+"value": 14578,
+"source": "Believe_(Cher_song)"
+},
+{
+"answer": "Winter Wonderland",
+"value": 2183,
+"source": "Winter_Wonderland"
+},
+{
+"answer": "Happy Xmas (War Is Over)",
+"value": 5494,
+"source": "Happy_Xmas_(War_Is_Over)"
+},
+{
+"answer": "O Christmas Tree",
+"value": 3006,
+"source": "O_Tannenbaum"
+},
+{
+"answer": "Fairytale of New York",
+"value": 10484,
+"source": "Fairytale_of_New_York"
+},
+{
+"answer": "Good King Wenceslas",
+"value": 5545,
+"source": "Good_King_Wenceslas"
+},
+{
+"answer": "Sleigh Ride",
+"value": 2182,
+"source": "Sleigh_Ride"
+},
+{
+"answer": "God Rest Ye Merry, Gentlemen",
+"value": 2916,
+"source": "God_Rest_Ye_Merry,_Gentlemen"
+},
+{
+"answer": "You're a Mean One, Mr. Grinch",
+"value": 2290,
+"source": "You're_a_Mean_One,_Mr._Grinch"
+},
+{
+"answer": "The Chipmunk Song",
+"value": 3354,
+"source": "The_Chipmunk_Song_(Christmas_Don't_Be_Late)"
+},
+{
+"answer": "In the Bleak Midwinter",
+"value": 11285,
+"source": "In_the_Bleak_Midwinter"
+},
+{
+"answer": "The First Noel",
+"value": 1826,
+"source": "The_First_Noel"
+},
+{
+"answer": "We Wish You a Merry Christmas",
+"value": 1569,
+"source": "We_Wish_You_a_Merry_Christmas"
+},
+{
+"answer": "Wonderful Christmastime",
+"value": 2663,
+"source": "Wonderful_Christmastime"
+},
+{
+"answer": "I Saw Mommy Kissing Santa Claus",
+"value": 1935,
+"source": "I_Saw_Mommy_Kissing_Santa_Claus"
+},
+{
+"answer": "Grandma Got Run Over by a Reindeer",
+"value": 1924,
+"source": "Grandma_Got_Run_Over_by_a_Reindeer"
+},
+{
+"answer": "Mary, Did You Know?",
+"value": 2093,
+"source": "Mary,_Did_You_Know?"
+},
+{
+"answer": "Away in a Manger",
+"value": 1545,
+"source": "Away_in_a_Manger"
+},
+{
+"answer": "What Child Is This?",
+"value": 2002,
+"source": "What_Child_Is_This?"
+},
+{
+"answer": "I'll Be Home for Christmas",
+"value": 1655,
+"source": "I'll_Be_Home_for_Christmas"
+},
+{
+"answer": "It's Beginning to Look a Lot Like Christmas",
+"value": 1490,
+"source": "It's_Beginning_to_Look_a_Lot_Like_Christmas"
+},
+{
+"answer": "Go Tell It on the Mountain",
+"value": 2441,
+"source": "Go_Tell_It_on_the_Mountain_(song)"
+},
+{
+"answer": "Christmas (Baby Please Come Home)",
+"value": 2080,
+"source": "Christmas_(Baby_Please_Come_Home)"
+},
+{
+"answer": "It's the Most Wonderful Time of the Year",
+"value": 1531,
+"source": "It's_the_Most_Wonderful_Time_of_the_Year"
+},
+{
+"answer": "My Favorite Things",
+"value": 5691,
+"source": "My_Favorite_Things_(song)"
+},
+{
+"answer": "Do You Hear What I Hear?",
+"value": 1669,
+"source": "Do_You_Hear_What_I_Hear?"
+},
+{
+"answer": "Santa Tell Me",
+"value": 1837,
+"source": "Santa_Tell_Me"
+},
+{
+"answer": "Hot Chocolate",
+"value": 13966,
+"source": "Hot_Chocolate"
+},
+{
+"answer": "Christmas Island",
+"value": 52266,
+"source": "Christmas_Island"
+},
+{
+"answer": "Blue Christmas",
+"value": 1362,
+"source": "Blue_Christmas_(song)"
+},
+{
+"answer": "Hallelujah Chorus",
+"value": 2067,
+"source": "Hallelujah_Chorus"
+},
+{
+"answer": "We Three Kings",
+"value": 1507,
+"source": "We_Three_Kings"
+},
+{
+"answer": "O Come, O Come, Emmanuel",
+"value": 2730,
+"source": "O_Come,_O_Come,_Emmanuel"
+},
+{
+"answer": "Auld Lang Syne",
+"value": 41177,
+"source": "Auld_Lang_Syne"
+},
+{
+"answer": "Welcome Christmas",
+"value": 5936,
+"source": "How_the_Grinch_Stole_Christmas!_(TV_special)"
+},
+{
+"answer": "Please Come Home for Christmas",
+"value": 1626,
+"source": "Please_Come_Home_for_Christmas"
+},
+{
+"answer": "Hard Candy Christmas",
+"value": 3564,
+"source": "Hard_Candy_Christmas"
+},
+{
+"answer": "Christmas Rappin'",
+"value": 7819,
+"source": "Kurtis_Blow"
+},
+{
+"answer": "O Little Town of Bethlehem",
+"value": 1239,
+"source": "O_Little_Town_of_Bethlehem"
+},
+{
+"answer": "Angels We Have Heard on High",
+"value": 1230,
+"source": "Angels_We_Have_Heard_on_High"
+},
+{
+"answer": "Dance of the Sugar Plum Fairy",
+"value": 25124,
+"source": "The_Nutcracker"
+},
+{
+"answer": "Waltz of the Flowers",
+"value": 25124,
+"source": "The_Nutcracker"
+},
+{
+"answer": "Holly Jolly Christmas",
+"value": 968,
+"source": "A_Holly_Jolly_Christmas"
+},
+{
+"answer": "Snow",
+"value": 11239,
+"source": "Snow"
+},
+{
+"answer": "Silver Bells",
+"value": 942,
+"source": "Silver_Bells"
+},
+{
+"answer": "I Want a Hippopotamus for Christmas",
+"value": 1379,
+"source": "I_Want_a_Hippopotamus_for_Christmas"
+},
+{
+"answer": "Mistletoe",
+"value": 1128,
+"source": "Mistletoe_(Justin_Bieber_song)"
+},
+{
+"answer": "Gloria in Excelsis Deo",
+"value": 9633,
+"source": "Gloria_in_excelsis_Deo"
+},
+{
+"answer": "Underneath the Tree",
+"value": 1085,
+"source": "Underneath_the_Tree"
+},
+{
+"answer": "Dominick the Donkey",
+"value": 1244,
+"source": "Dominick_the_Donkey"
+},
+{
+"answer": "Run Rudolph Run",
+"value": 1064,
+"source": "Run_Rudolph_Run"
+},
+{
+"answer": "Greensleeves",
+"value": 15756,
+"source": "Greensleeves"
+},
+{
+"answer": "Linus and Lucy",
+"value": 2421,
+"source": "Linus_and_Lucy"
+},
+{
+"answer": "Mele Kalikimaka",
+"value": 1635,
+"source": "Mele_Kalikimaka"
+},
+{
+"answer": "I Heard the Bells on Christmas Day",
+"value": 1384,
+"source": "I_Heard_the_Bells_on_Christmas_Day"
+},
+{
+"answer": "Christmas Tree Farm",
+"value": 1280,
+"source": "Christmas_Tree_Farm"
+},
+{
+"answer": "Jesu, Joy of Man's Desiring",
+"value": 5588,
+"source": "Jesu,_Joy_of_Man's_Desiring"
+},
+{
+"answer": "Somewhere in My Memory",
+"value": null,
+"source": null
+},
+{
+"answer": "Merry Xmas Everybody",
+"value": 1762,
+"source": "Merry_Xmas_Everybody"
+},
+{
+"answer": "This Christmas",
+"value": 1123,
+"source": "This_Christmas_(Donny_Hathaway_song)"
+},
+{
+"answer": "Little Saint Nick",
+"value": 979,
+"source": "Little_Saint_Nick"
+},
+{
+"answer": "Emmanuel",
+"value": null,
+"source": null
+},
+{
+"answer": "Breath of Heaven",
+"value": null,
+"source": null
+},
+{
+"answer": "Christmas Wrapping",
+"value": 1130,
+"source": "Christmas_Wrapping"
+},
+{
+"answer": "Stay Another Day",
+"value": 1833,
+"source": "Stay_Another_Day"
+},
+{
+"answer": "Here Comes Santa Claus",
+"value": 711,
+"source": "Here_Comes_Santa_Claus"
+},
+{
+"answer": "Ring Christmas Bells",
+"value": 7244,
+"source": "Carol_of_the_Bells"
+},
+{
+"answer": "2000 Miles",
+"value": 1756,
+"source": "2000_Miles"
+},
+{
+"answer": "Same Old Lang Syne",
+"value": 5581,
+"source": "Same_Old_Lang_Syne"
+},
+{
+"answer": "Coventry Carol",
+"value": 1326,
+"source": "Coventry_Carol"
+},
+{
+"answer": "It Came Upon the Midnight Clear",
+"value": 877,
+"source": "It_Came_Upon_the_Midnight_Clear"
+},
+{
+"answer": "I Wish It Could Be Christmas Everyday",
+"value": 1609,
+"source": "I_Wish_It_Could_Be_Christmas_Everyday"
+},
+{
+"answer": "All I Want for Christmas Is My Two Front Teeth",
+"value": 800,
+"source": "All_I_Want_for_Christmas_Is_My_Two_Front_Teeth"
+},
+{
+"answer": "Driving Home for Christmas",
+"value": 1538,
+"source": "Driving_Home_for_Christmas"
+},
+{
+"answer": "The Christmas Shoes",
+"value": 989,
+"source": "The_Christmas_Shoes_(song)"
+},
+{
+"answer": "Stille Nacht",
+"value": null,
+"source": null
+},
+{
+"answer": "Christmas Time Is Here",
+"value": 845,
+"source": "Christmas_Time_Is_Here"
+},
+{
+"answer": "Up on the Housetop",
+"value": 538,
+"source": "Up_on_the_Housetop"
+},
+{
+"answer": "Christmas in Hollis",
+"value": 900,
+"source": "Christmas_in_Hollis"
+},
+{
+"answer": "Where Are You Christmas?",
+"value": 770,
+"source": "Where_Are_You_Christmas?"
+},
+{
+"answer": "I Saw Three Ships",
+"value": 945,
+"source": "I_Saw_Three_Ships"
+},
+{
+"answer": "Stop the Cavalry",
+"value": 1242,
+"source": "Stop_the_Cavalry"
+},
+{
+"answer": "Lo, How a Rose E'er Blooming",
+"value": null,
+"source": null
+},
+{
+"answer": "The Holly and the Ivy",
+"value": 914,
+"source": "The_Holly_and_the_Ivy"
+},
+{
+"answer": "Christmas Eve/Sarajevo 12/24",
+"value": 758,
+"source": "Christmas_Eve/Sarajevo_12/24"
+},
+{
+"answer": "Merry Christmas, Darling",
+"value": 823,
+"source": "Merry_Christmas_Darling"
+},
+{
+"answer": "Ring Out, Solstice Bells",
+"value": 5107,
+"source": "Songs_from_the_Wood"
+},
+{
+"answer": "Here We Come A-Wassailing",
+"value": 816,
+"source": "Here_We_Come_A-wassailing"
+},
+{
+"answer": "Snowman",
+"value": 961,
+"source": "Snowman_(Sia_song)"
+},
+{
+"answer": "Thank God It's Christmas",
+"value": 1081,
+"source": "Thank_God_It's_Christmas"
+},
+{
+"answer": "Step Into Christmas",
+"value": 708,
+"source": "Step_into_Christmas"
+},
+{
+"answer": "Christmas Vacation",
+"value": 19487,
+"source": "National_Lampoon's_Christmas_Vacation"
+},
+{
+"answer": "Christmas Time (Don't Let the Bells End)",
+"value": null,
+"source": null
+},
+{
+"answer": "Toyland",
+"value": 1612,
+"source": "Babes_in_Toyland_(operetta)"
+},
+{
+"answer": "River",
+"value": 1898,
+"source": "River_(Joni_Mitchell_song)"
+},
+{
+"answer": "Jolly Old Saint Nicholas",
+"value": 553,
+"source": "Jolly_Old_Saint_Nicholas"
+},
+{
+"answer": "Let It Snow",
+"value": 238,
+"source": "Let_It_Snow_(song)"
+},
+{
+"answer": "Someday at Christmas",
+"value": 558,
+"source": "Someday_at_Christmas_(song)"
+},
+{
+"answer": "Ding Dong Merrily on High",
+"value": 714,
+"source": "Ding_Dong_Merrily_on_High"
+},
+{
+"answer": "Pretty Paper",
+"value": 843,
+"source": "Pretty_Paper_(song)"
+},
+{
+"answer": "Holiday",
+"value": 7034,
+"source": "Holiday_(Madonna_song)"
+},
+{
+"answer": "Once in Royal David's City",
+"value": 571,
+"source": "Once_in_Royal_David's_City"
+},
+{
+"answer": "Christmas Canon",
+"value": 389,
+"source": "Christmas_Canon"
+},
+{
+"answer": "Glittery",
+"value": null,
+"source": null
+},
+{
+"answer": "Santa Doesn't Know You Like I Do",
+"value": null,
+"source": null
+},
+{
+"answer": "Back Door Santa",
+"value": 854,
+"source": "Back_Door_Santa"
+},
+{
+"answer": "When Christmas Comes to Town",
+"value": null,
+"source": null
+},
+{
+"answer": "Bring a Torch, Jeannette, Isabella",
+"value": 532,
+"source": "Bring_a_Torch,_Jeanette,_Isabella"
+},
+{
+"answer": "Winter Things",
+"value": null,
+"source": null
+},
+{
+"answer": "Tennessee Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Ave Maria",
+"value": 537,
+"source": "Ave_Maria_(Beyoncé_song)"
+},
+{
+"answer": "Mistletoe and Wine",
+"value": 599,
+"source": "Mistletoe_and_Wine"
+},
+{
+"answer": "Lonely This Christmas",
+"value": 598,
+"source": "Lonely_This_Christmas"
+},
+{
+"answer": "Christmas in New Orleans",
+"value": null,
+"source": null
+},
+{
+"answer": "A Nonsense Christmas",
+"value": 2292,
+"source": "Nonsense_(song)"
+},
+{
+"answer": "Santa Claus Lane",
+"value": 1887,
+"source": "Santa_Claus_Lane"
+},
+{
+"answer": "The Hanukkah Song",
+"value": 1686,
+"source": "The_Chanukah_Song"
+},
+{
+"answer": "Gaudete",
+"value": 1368,
+"source": "Gaudete"
+},
+{
+"answer": "Pine Cones and Holly Berries",
+"value": null,
+"source": null
+},
+{
+"answer": "The Gift",
+"value": 1095,
+"source": "The_Gift_(The_Velvet_Underground_song)"
+},
+{
+"answer": "Christmas Auld Lang Syne",
+"value": null,
+"source": null
+},
+{
+"answer": "Boots",
+"value": null,
+"source": null
+},
+{
+"answer": "Welcome to Our World",
+"value": 1017,
+"source": "Welcome_to_Our_World"
+},
+{
+"answer": "What Christmas Means to Me",
+"value": 366,
+"source": "What_Christmas_Means_to_Me"
+},
+{
+"answer": "Donde Esta Santa Claus?",
+"value": 1509,
+"source": "¿Dónde_Está_Santa_Claus?"
+},
+{
+"answer": "Must Be Santa",
+"value": 388,
+"source": "Must_Be_Santa_(song)"
+},
+{
+"answer": "Christmas Lights",
+"value": 504,
+"source": "Christmas_Lights_(song)"
+},
+{
+"answer": "I Believe in Father Christmas",
+"value": 1485,
+"source": "I_Believe_in_Father_Christmas"
+},
+{
+"answer": "Peace on Earth/little Drummer Boy",
+"value": 1400,
+"source": "Peace_on_Earth/Little_Drummer_Boy"
+},
+{
+"answer": "Cozy Little Christmas",
+"value": 489,
+"source": "Cozy_Little_Christmas"
+},
+{
+"answer": "Mary's Boy Child",
+"value": 930,
+"source": "Mary's_Boy_Child"
+},
+{
+"answer": "For Unto Us a Child Is Born",
+"value": null,
+"source": null
+},
+{
+"answer": "If We Make It Through December",
+"value": 647,
+"source": "If_We_Make_It_Through_December"
+},
+{
+"answer": "When a Child Is Born",
+"value": 883,
+"source": "When_a_Child_Is_Born"
+},
+{
+"answer": "'Zat You, Santa Claus?",
+"value": 597,
+"source": "List_of_popular_Christmas_singles_in_the_United_States"
+},
+{
+"answer": "Wrapped in Red",
+"value": 1747,
+"source": "Wrapped_in_Red"
+},
+{
+"answer": "A Strange Way to Save the World",
+"value": null,
+"source": null
+},
+{
+"answer": "A Spaceman Came Travelling",
+"value": 1130,
+"source": "A_Spaceman_Came_Travelling"
+},
+{
+"answer": "Christmas Is Coming",
+"value": 878,
+"source": "Christmas_Is_Coming"
+},
+{
+"answer": "Still, Still, Still",
+"value": 298,
+"source": "Still,_still,_still"
+},
+{
+"answer": "One More Sleep",
+"value": 427,
+"source": "One_More_Sleep"
+},
+{
+"answer": "Christmas in Harlem",
+"value": 503,
+"source": "Christmas_in_Harlem"
+},
+{
+"answer": "Grown-Up Christmas List",
+"value": 807,
+"source": "Grown-Up_Christmas_List"
+},
+{
+"answer": "A Marshmallow World",
+"value": 313,
+"source": "A_Marshmallow_World"
+},
+{
+"answer": "Man with the Bag",
+"value": 310,
+"source": "(Everybody's_Waitin'_for)_The_Man_with_the_Bag"
+},
+{
+"answer": "Merry Christmas Baby",
+"value": 485,
+"source": "Merry_Christmas_Baby"
+},
+{
+"answer": "We Need a Little Christmas",
+"value": 595,
+"source": "We_Need_a_Little_Christmas"
+},
+{
+"answer": "Boogie Woogie Santa Claus",
+"value": null,
+"source": null
+},
+{
+"answer": "Oh Santa!",
+"value": 1246,
+"source": "Oh_Santa!"
+},
+{
+"answer": "Parade of the Wooden Soldiers",
+"value": 577,
+"source": "The_Parade_of_the_Tin_Soldiers"
+},
+{
+"answer": "Dreidel, Dreidel, Dreidel",
+"value": 986,
+"source": "I_Have_a_Little_Dreidel"
+},
+{
+"answer": "The Night Santa Went Crazy",
+"value": 947,
+"source": "The_Night_Santa_Went_Crazy"
+},
+{
+"answer": "Santa Claus Is Back in Town",
+"value": 387,
+"source": "Santa_Claus_Is_Back_in_Town"
+},
+{
+"answer": "I've Got My Love to Keep Me Warm",
+"value": 503,
+"source": "I've_Got_My_Love_to_Keep_Me_Warm"
+},
+{
+"answer": "Riu Riu Chiu",
+"value": 783,
+"source": "Ríu_Ríu_Chíu"
+},
+{
+"answer": "Nuttin' for Christmas",
+"value": 362,
+"source": "Nuttin'_for_Christmas"
+},
+{
+"answer": "Christmas at Ground Zero",
+"value": 829,
+"source": "Christmas_at_Ground_Zero"
+},
+{
+"answer": "O Come, Little Children",
+"value": null,
+"source": null
+},
+{
+"answer": "Like It's Christmas",
+"value": 245,
+"source": "Like_It's_Christmas"
+},
+{
+"answer": "Los Peces en el Rio",
+"value": null,
+"source": null
+},
+{
+"answer": "Count Your Blessings (Instead of Sheep)",
+"value": 420,
+"source": "Count_Your_Blessings_(Instead_of_Sheep)"
+},
+{
+"answer": "Campana Sobre Campana",
+"value": null,
+"source": null
+},
+{
+"answer": "Noche de Paz",
+"value": null,
+"source": null
+},
+{
+"answer": "The Boar's Head Carol",
+"value": 540,
+"source": "Boar's_Head_Carol"
+},
+{
+"answer": "Christmas in Dixie",
+"value": 247,
+"source": "Christmas_in_Dixie"
+},
+{
+"answer": "White Winter Hymnal",
+"value": 987,
+"source": "White_Winter_Hymnal"
+},
+{
+"answer": "Christmas Waltz",
+"value": 300,
+"source": "The_Christmas_Waltz"
+},
+{
+"answer": "Wizards in Winter",
+"value": 175,
+"source": "Wizards_in_Winter"
+},
+{
+"answer": "Ma'oz Tzur",
+"value": 673,
+"source": "Ma'oz_Tzur"
+},
+{
+"answer": "Gabriel's Message",
+"value": 488,
+"source": "Gabriel's_Message"
+},
+{
+"answer": "Santa, Can't You Hear Me",
+"value": 840,
+"source": "Santa,_Can't_You_Hear_Me"
+},
+{
+"answer": "The Wexford Carol",
+"value": 451,
+"source": "Wexford_Carol"
+},
+{
+"answer": "What Are You Doing New Year's Eve?",
+"value": 272,
+"source": "What_Are_You_Doing_New_Year's_Eve?"
+},
+{
+"answer": "Winter Song",
+"value": 401,
+"source": "Winter_Song_(Sara_Bareilles_and_Ingrid_Michaelson_song)"
+},
+{
+"answer": "Christmas in Killarney",
+"value": 197,
+"source": "Christmas_in_Killarney"
+},
+{
+"answer": "Merry Christmas",
+"value": 786,
+"source": "Merry_Christmas_(song)"
+},
+{
+"answer": "Father Christmas",
+"value": 507,
+"source": "Father_Christmas_(song)"
+},
+{
+"answer": "Christmas Eve in Washington",
+"value": 76,
+"source": "Christmas_Eve_in_Washington"
+},
+{
+"answer": "Petit Papa Noel",
+"value": 459,
+"source": "Petit_Papa_Noël"
+},
+{
+"answer": "My Only Wish (This Year)",
+"value": 585,
+"source": "My_Only_Wish_(This_Year)"
+},
+{
+"answer": "Personent Hodie",
+"value": 415,
+"source": "Personent_hodie"
+},
+{
+"answer": "Caroling, Caroling",
+"value": 174,
+"source": "Alfred_Burt"
+},
+{
+"answer": "Cool Yule",
+"value": 88,
+"source": "Cool_Yule_(song)"
+},
+{
+"answer": "Il est ne, le divin Enfant",
+"value": 381,
+"source": "Il_est_né,_le_divin_Enfant"
+},
+{
+"answer": "Soulful Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Eight Days of Christmas",
+"value": 490,
+"source": "8_Days_of_Christmas_(song)"
+},
+{
+"answer": "Christmas Just Ain't Christmas Without the One You Love",
+"value": null,
+"source": null
+},
+{
+"answer": "Christmas All Over Again",
+"value": 681,
+"source": "A_Very_Special_Christmas_2"
+},
+{
+"answer": "Song for a Winter's Night",
+"value": 232,
+"source": "Song_for_a_Winter's_Night"
+},
+{
+"answer": "Santa Claus Go Straight to the Ghetto",
+"value": null,
+"source": null
+},
+{
+"answer": "Merry Christmas, Happy Holidays",
+"value": 483,
+"source": "Merry_Christmas,_Happy_Holidays"
+},
+{
+"answer": "Sussex Carol",
+"value": 249,
+"source": "Sussex_Carol"
+},
+{
+"answer": "December Will Be Magic Again",
+"value": 373,
+"source": "December_Will_Be_Magic_Again"
+},
+{
+"answer": "Skating",
+"value": 189,
+"source": "Skating_(song)"
+},
+{
+"answer": "Mi Burrito Sabanero",
+"value": 274,
+"source": "El_Burrito_de_Belén"
+},
+{
+"answer": "Oi to the World",
+"value": 558,
+"source": "Oi_to_the_World!"
+},
+{
+"answer": "The Twelve Pains of Christmas",
+"value": 330,
+"source": "Twisted_Christmas"
+},
+{
+"answer": "Christmas Isn't Canceled (Just You)",
+"value": null,
+"source": null
+},
+{
+"answer": "Give Love on Christmas Day",
+"value": 388,
+"source": "Give_Love_on_Christmas_Day"
+},
+{
+"answer": "Oh Chanukah",
+"value": 279,
+"source": "Oh_Chanukah"
+},
+{
+"answer": "I Won't Be Home for Christmas",
+"value": 512,
+"source": "I_Won't_Be_Home_for_Christmas"
+},
+{
+"answer": "You Make It Feel Like Christmas",
+"value": 398,
+"source": "You_Make_It_Feel_Like_Christmas_(song)"
+},
+{
+"answer": "That's Christmas to Me",
+"value": 426,
+"source": "That's_Christmas_to_Me"
+},
+{
+"answer": "Light One Candle",
+"value": 226,
+"source": "Light_One_Candle"
+},
+{
+"answer": "One Little Christmas Tree",
+"value": null,
+"source": null
+},
+{
+"answer": "Twinkle Twinkle Little Me",
+"value": null,
+"source": null
+},
+{
+"answer": "Santa's Coming for Us",
+"value": 376,
+"source": "Santa's_Coming_for_Us"
+},
+{
+"answer": "Shake Up Christmas",
+"value": 255,
+"source": "Shake_Up_Christmas"
+},
+{
+"answer": "Candlelight",
+"value": 99,
+"source": "Candlelight_(The_Maccabeats_song)"
+},
+{
+"answer": "Christmas Is the Time to Say I Love You",
+"value": 333,
+"source": "Christmas_Is_the_Time_to_Say_'I_Love_You'"
+},
+{
+"answer": "Christmas Saves the Year",
+"value": 193,
+"source": "Christmas_Saves_the_Year"
+},
+{
+"answer": "Christmas Without You",
+"value": 156,
+"source": "Christmas_Without_You"
+},
+{
+"answer": "Merry Christmas (I Don't Want to Fight Tonight)",
+"value": null,
+"source": null
+},
+{
+"answer": "Don't Shoot Me Santa",
+"value": 272,
+"source": "Don't_Shoot_Me_Santa"
+},
+{
+"answer": "Yule Shoot Your Eye Out",
+"value": null,
+"source": null
+},
+{
+"answer": "Text Me Merry Christmas",
+"value": 92,
+"source": "Text_Me_Merry_Christmas"
+},
+{
+"answer": "Just Like Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Candy Cane Lane",
+"value": 43,
+"source": "Candy_Cane_Lane"
+},
+{
+"answer": "Christmas in L.A.",
+"value": 206,
+"source": "Christmas_in_L.A."
+},
+{
+"answer": "Maybe This Christmas",
+"value": 126,
+"source": "Maybe_This_Christmas"
+},
+{
+"answer": "That Was the Worst Christmas Ever!",
+"value": null,
+"source": null
+}
+]
+}

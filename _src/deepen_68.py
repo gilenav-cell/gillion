@@ -1,0 +1,64 @@
+def S(t):
+    return [x.strip() for x in t.replace('\n', ' ').split(';') if x.strip()]
+
+SPEC = {
+ 'hotel': [('@', S("""Marriott; Hilton; Hyatt; Holiday Inn; Holiday Inn Express; Best Western; Motel 6; Super 8; Days Inn; La Quinta|la quinta inn; Hampton Inn|hampton; Courtyard|courtyard by marriott; Residence Inn; Fairfield Inn|fairfield; SpringHill Suites|springhill;
+    TownePlace Suites|towneplace; Embassy Suites; DoubleTree|doubletree by hilton; Hilton Garden Inn; Homewood Suites; Home2 Suites|home2; Tru|tru by hilton; Comfort Inn|comfort suites|comfort; Quality Inn; Sleep Inn; Econo Lodge|econolodge; Rodeway Inn|rodeway;
+    Clarion; Cambria; MainStay Suites|mainstay; Ramada; Wyndham; Howard Johnson|hojo; Travelodge; Baymont|baymont inn; Microtel; Wingate|wingate by wyndham; Hawthorn Suites; Knights Inn; Red Roof Inn|red roof; Extended Stay America|extended stay; Candlewood Suites|candlewood;
+    Staybridge Suites|staybridge; Crowne Plaza; InterContinental|intercontinental; Kimpton; Hotel Indigo|indigo; Even Hotels|even; Avid|avid hotels; Sheraton; Westin; W Hotels|w|w hotel; St. Regis|st regis; Ritz-Carlton|ritz carlton|the ritz|ritz; JW Marriott|jw;
+    Renaissance; Le Méridien|le meridien; Aloft; Element; Four Points|four points by sheraton; AC Hotels|ac hotel; Moxy; Autograph Collection; Luxury Collection|the luxury collection; Edition|the edition; Gaylord|gaylord hotels|gaylord opryland;
+    Delta Hotels|delta; Waldorf Astoria|waldorf; Conrad; Canopy|canopy by hilton; Curio|curio collection; Signia; Hyatt Regency; Grand Hyatt; Park Hyatt; Andaz; Hyatt Place; Hyatt House; Thompson|thompson hotels;
+    Miraval; Four Seasons; Fairmont; Sofitel; Novotel; Ibis; Mercure; Pullman; Raffles; Swissôtel|swissotel; Mövenpick|movenpick; Accor; Radisson; Radisson Blu; Country Inn & Suites|country inn and suites; Park Inn; Park Plaza; Omni; Loews; Drury Inn|drury;
+    Graduate Hotels|graduate; Ace Hotel|ace; The Standard|standard; 1 Hotels|1 hotel; Nobu Hotel|nobu; Virgin Hotels|virgin; Hard Rock Hotel|hard rock; Great Wolf Lodge|great wolf; Kalahari; Margaritaville; Sandals; Beaches; Club Med; Atlantis; Sonesta; Red Lion;
+    Shilo Inn|shilo; America's Best Value Inn|americas best value inn; Budget Inn|budgetel; Jameson Inn; Studio 6; WoodSpring Suites|woodspring; InTown Suites|intown suites; My Place; Americinn; Mandarin Oriental; Peninsula|the peninsula; Shangri-La|shangri la; Rosewood; Aman|aman resorts; Belmond; Six Senses; Banyan Tree; One&Only|one and only; Oberoi; Taj|taj hotels; Kempinski; Jumeirah; Rotana; Anantara; Langham|the langham;
+    Dorchester|the dorchester|dorchester collection; Savoy|the savoy; Claridge's|claridges; The Plaza|plaza hotel|the plaza hotel; The Carlyle|carlyle; Chateau Marmont; Beverly Hills Hotel|the beverly hills hotel; Beverly Wilshire; Hotel del Coronado|the del;
+    The Breakers|breakers; The Greenbrier|greenbrier; The Homestead|omni homestead; Biltmore; The Broadmoor|broadmoor; Fontainebleau; Bellagio; Caesars Palace|caesars; MGM Grand|mgm; The Venetian|venetian; Wynn; Encore; Mandalay Bay; Luxor; Excalibur; Mirage|the mirage;
+    Treasure Island; Circus Circus; Flamingo; Harrah's|harrahs; Aria; Cosmopolitan|the cosmopolitan; Borgata; Trump Hotel|trump|trump international; Premier Inn; Jurys Inn; Malmaison; Citizenm;
+    Hostelling International|hi hostel; Motel One; NH Hotels|nh; Meliá|melia; Riu; Barceló|barcelo; Iberostar; Scandic; Toyoko Inn; APA Hotel|apa; Hotel Okura|okura; Oyo; Jinjiang;
+    Ibis Budget; Formule 1|hotel f1|f1; Sandman; Coast Hotels; Disney resorts|disney's grand floridian|grand floridian; Airbnb; Vrbo|vrbo; Sonder"""))],
+ 'gas': [('@', S("""Shell; Exxon|exxonmobil; Mobil; Chevron; BP; Texaco; Sunoco; Citgo; Marathon; Speedway; Valero; Phillips 66; Conoco; 76|union 76; Arco|ampm|am pm; Sinclair; Gulf; Amoco; Getty; Hess; Circle K; 7-Eleven|7 eleven|seven eleven; Wawa; Sheetz;
+    QuikTrip|qt|quiktrip; RaceTrac|racetrac|raceway; Buc-ee's|bucees|buc ees; Casey's|caseys|casey's general store; Kwik Trip|kwik star; Kum & Go|kum and go; Maverik; Love's|loves|love's travel stops; Pilot|pilot flying j; Flying J; TA|travelcenters of america|petro;
+    Royal Farms; Cumberland Farms|cumbys; Stewart's|stewarts shops; Turkey Hill; GetGo|getgo; Rutter's|rutters; Thorntons; Murphy USA|murphy; Costco Gas|costco; Sam's Club gas|sam's club; Kroger Fuel|kroger;
+    Meijer Gas|meijer; Holiday|holiday stationstores; Kwik Fill; Quik Stop; Stripes; Allsup's|allsups; Stop N Go|stop-n-go; Town Pump; Cenex; Kangaroo|kangaroo express|the pantry;
+    Wilco|wilcohess; High's|highs; Dash In; Spinx; Parker's|parkers; Enmarket|enmark; Gate|gate petroleum; Daily's|dailys; Quickchek|quick chek; Lukoil;
+    Liberty; United Dairy Farmers|udf; Superamerica; Clark; Fina; Diamond Shamrock; Total; Esso; Petro-Canada|petro canada; Husky; Irving|irving oil; Ultramar; Co-op|coop; Pioneer; Canadian Tire Gas+|canadian tire; Couche-Tard|couche tard;
+    Mac's|macs; On the Run; Pemex; Oxxo|oxxo gas; Petrobras|br; YPF; Copec; Repsol; Cepsa; Galp; TotalEnergies; Aral; Agip|eni; Q8; Jet; OMV; Statoil; Neste; Caltex; Ampol;
+    Puma; Engen; Sasol; Indian Oil|indianoil; Bharat Petroleum; Petronas; Sinopec; PetroChina|cnpc; Eneos; Idemitsu; Cosmo; Gs Caltex; PTT; Pertamina; Petron; Aramco; ADNOC|adnoc; Gazprom;
+    Standard Oil; Sohio; Pure; Skelly; Humble; Enco; Richfield; Flying a; Kerr-McGee|kerr mcgee; Derby;
+    Bay; Crown; Merit; Uni-mart|uni mart; Dairy Mart; Convenient Food Mart; White Hen Pantry|white hen; Majik Market; Jr. Food Mart|jr food mart;
+    E-Z Mart|ez mart|e-z mart; Minit Mart; Tom Thumb; Fas Mart; Wesco; Admiral; Family Express; Ricker's|rickers; Swifty; Road Ranger; Huck's|hucks;
+    MotoMart|motomart; Break Time; Yesway; Little General; Go-Mart|go mart; Par Mar; A-plus|aplus|a plus;
+    Jacksons; Plaid Pantry; Chevron Extramile|extramile|extra mile; Rotten Robbie; Terrible Herbst|terrible's; Rebel; Aloha|aloha petroleum; Hele; Tesoro; Giant|giant gas; Loaf 'n Jug|loaf n jug; Tesla Supercharger|supercharger; Electrify America; ChargePoint|chargepoint; EVgo|evgo"""))],
+ 'coffeebrand': [('@', S("""Starbucks; Dunkin'|dunkin|dunkin donuts; Folgers; Maxwell House; Nescafé|nescafe; Keurig|k-cup|k cups; Nespresso; Peet's|peets|peet's coffee; Tim Hortons|tims|timmies; Caribou|caribou coffee; Dutch Bros|dutch brothers; McCafé|mccafe|mcdonald's;
+    Green Mountain; Eight O'Clock|8 o'clock|eight oclock; Community Coffee|community; Café Bustelo|bustelo|cafe bustelo; Chock full o'Nuts|chock full o nuts; Hills Bros.|hills bros|hills brothers; Yuban; Sanka; Taster's Choice|tasters choice; Seattle's Best|seattles best;
+    Gevalia; Lavazza; Illy; Death Wish|death wish coffee; Black Rifle|black rifle coffee; Blue Bottle; Stumptown; Intelligentsia; La Colombe; Counter Culture; Philz|philz coffee; The Coffee Bean & Tea Leaf|coffee bean|coffee bean and tea leaf; Biggby|biggby coffee;
+    Scooter's|scooters|scooter's coffee; Tully's|tullys; Costa|costa coffee; Caffè Nero|caffe nero|nero; Pret|pret a manger; Second Cup; Country Style; Van Houtte; Gloria Jean's|gloria jeans; Coffee Beanery; PJ's|pjs|pj's coffee;
+    CC's|ccs coffee|cc's coffee house; Café Du Monde|cafe du monde; French Market; Luzianne; New England Coffee; Krispy Kreme; Panera; Einstein Bros.|einstein bros|einstein's; Bruegger's|brueggers;
+    Au Bon Pain; Juan Valdez; Café Pilon|pilon|cafe pilon; La Llave; Medaglia D'Oro|medaglia doro; Kimbo; Segafredo; Carte Noire; Jacobs; Tchibo; Dallmayr; Melitta; Douwe Egberts; Senseo;
+    Kenco; Moccona; Nabob; Kicking Horse; Kirkland|kirkland signature|costco; Trader Joe's|trader joes; Newman's Own|newmans own; Don Francisco's|don franciscos;
+    Cameron's|camerons; Dunn Brothers|dunn bros; Peace Coffee; Verve; Ritual; Sightglass; Equator; Groundwork; Alfred|alfred coffee; Urth Caffe|urth; Joe Coffee|joe; Birch Coffee|birch; Gregorys|gregorys coffee;
+    Bluestone Lane; Devoción|devocion; Metropolis; Colectivo; Onyx|onyx coffee lab; George Howell; Toby's Estate; Black Rock|black rock coffee; The Human Bean|human bean;
+    Bad Ass Coffee|bad ass coffee of hawaii; Kona coffee|kona; Lion Coffee|lion; Hawaiian Isles; Jamaica Blue Mountain|blue mountain; MJB; Cafe Britt|café britt; Bones Coffee|bones; Fire Dept. Coffee|fire department coffee;
+    Chamberlain Coffee|chamberlain; Happy Coffee; Javy; Cometeer; Atlas Coffee Club; Bulletproof; Four Sigmatic; Super Coffee; High Brew; Stōk|stok; Chameleon; Wandering Bear;
+    International Delight|coffee mate|coffee-mate; General Foods International|international coffee; Luckin|luckin coffee; Manner; Pacific Coffee; Doutor; Ueshima|ucc; Café Coffee Day|cafe coffee day|ccd;
+    Trung Nguyên|trung nguyen|g7; Highlands Coffee|highlands; OldTown|oldtown white coffee; Kopiko; Gold Blend|nescafé gold; L'or|lor; Paulig|juhla mokka; Löfbergs|lofbergs; Zoégas|zoegas;
+    Julius Meinl|meinl; Caffè Vergnano|vergnano; Bialetti; Delta Cafés|delta; Pilão|pilao; The Coffee Club|coffee club; Mugg & Bean|mugg and bean; Vida e Caffè|vida e caffe; Aroma|aroma espresso bar; Cofix; Mikel"""))],
+ 'electronics': [('@', S("""Apple; Samsung; Sony; LG; Microsoft; Dell; HP|hewlett-packard|hewlett packard; Lenovo; Asus; Acer; Google|pixel; Amazon|kindle|echo; Panasonic; Toshiba; Sharp; Philips; Bose; JBL; Beats|beats by dre; Canon; Nikon; Nintendo; Intel; AMD; Nvidia;
+    IBM; Motorola; Nokia; BlackBerry; Huawei; Xiaomi; OnePlus; Vizio; TCL; Hisense; RCA; Zenith; Magnavox; Sanyo; JVC; Pioneer; Kenwood; Alpine; Sennheiser; Logitech; Razer; Corsair; MSI; Alienware; Gateway; Compaq; Garmin; Fitbit; GoPro; Roku; Sonos;
+    Harman Kardon|harman/kardon; Bang & Olufsen|bang and olufsen|b&o; Yamaha; Denon; Marantz; Onkyo; Klipsch; Polk Audio|polk; Skullcandy; Anker; Belkin; SanDisk|sandisk; Western Digital|wd; Seagate; Kingston; Crucial; Netgear; Linksys; TP-Link|tp link; Cisco;
+    Epson; Brother; Xerox; Kodak; Fujifilm|fuji; Olympus; Leica; Polaroid; Casio; Texas Instruments|ti; Emerson; Insignia; Dynex; Westinghouse; Sylvania; GE|general electric; Element; Sceptre; Onn|onn.; Coby; Craig; Memorex; Maxell; TDK; Aiwa; Hitachi; Fujitsu; NEC;
+    Mitsubishi; Daewoo; Sansui; Fisher; Technics; Teac; Akai; Nakamichi; Bowers & Wilkins|bowers and wilkins|b&w; KEF; Focal; Audio-Technica|audio technica; Shure; Beyerdynamic; AKG; Jabra; Plantronics|poly; Turtle Beach; HyperX|hyperx; SteelSeries|steelseries;
+    Astro|astro gaming; Elgato; Blue|blue yeti|blue microphones; Rode|røde; Tascam; Roland; Korg; Moog; Native Instruments; Wacom; Oculus|meta quest|meta|quest; HTC|htc vive; Valve|steam deck; Atari; Sega; Commodore; Tandy|radioshack|radio shack;
+    Packard Bell; eMachines|emachines; Sun Microsystems|sun; Silicon Graphics|sgi; Cray; DEC|digital equipment; Wang; Amiga; Palm|palm pilot; Handspring; Sinclair; Amstrad; Acorn; Raspberry Pi; Arduino; Framework; System76|system 76; Origin PC|origin;
+    CyberPowerPC|cyberpower; iBuyPower|ibuypower; NZXT; Gigabyte; ASRock|asrock; EVGA|evga; Zotac; Sapphire; PNY; G.Skill|g skill|gskill; Cooler Master; Thermaltake; Noctua; be quiet!|be quiet; Fractal Design|fractal; Lian Li; Phanteks; Seasonic; Sk Hynix|hynix;
+    Micron; Qualcomm|snapdragon; Broadcom; MediaTek|mediatek; ARM; TSMC; Foxconn; Realtek; Creative|creative labs|sound blaster; 3dfx; ATI; Matrox; Hercules; US Robotics|u.s. robotics; Iomega|zip drive; Maxtor; Quantum; D-Link|d link; Ubiquiti|unifi;
+    Eero|eero; Arris; Ring; Nest; Arlo; Wyze; Blink; SimpliSafe|simplisafe; Ecobee|ecobee; Philips Hue|hue; Kasa; Govee; Nanoleaf; Tile; Dyson; iRobot|roomba; Eufy; Ecovacs; DJI; Parrot; Skydio; Insta360|insta 360; Ricoh; Pentax;
+    Minolta|konica minolta; Hasselblad; Sigma; Tamron; Zeiss|carl zeiss; Blackmagic|blackmagic design; RED|red digital cinema; Arri; TomTom|tomtom; Magellan; Pebble; Polar; Suunto; Whoop; Oura; Withings; Amazfit; Nothing; Oppo; Vivo; Realme; Honor; ZTE; Alcatel; Kyocera;
+    Ericsson|sony ericsson; Siemens; Fairphone; Meizu; Tecno; Infinix; Micromax; BLU|blu; Sidekick|danger; Chromecast; TiVo|tivo; Slingbox|sling; Ouya; Playstation|xbox; Tiger Electronics|tiger; Coleco|colecovision; Mattel Electronics|intellivision; Magnavox Odyssey|odyssey;
+    Turbografx; Neo Geo|snk; 3DO; Bandai|wonderswan; VTech|vtech; LeapFrog|leapfrog; Crosley; Victrola; Audiovox; Jensen; Kicker; Rockford Fosgate; JL Audio; Boss Audio|boss;
+    Monster|monster cable; Otterbox|otterbox; Mophie; PopSockets|popsocket; Spigen; Zagg|zagg; Targus; Kensington; Apc|american power conversion; Tripp Lite; Best Buy|geek squad;
+    Circuit City; CompUSA|compusa; Fry's|frys|fry's electronics; Micro Center|microcenter; Newegg|newegg; B&H|b and h|b&h photo; Crutchfield; Tiger Direct|tigerdirect; hhgregg|hh gregg; Crazy Eddie"""))],
+}
+import json
+_A = json.load(open('anchors.json'))
+SPEC = {ds: [(_A[ds] if a.startswith('@') else a, l) for a, l in g] for ds, g in SPEC.items()}

@@ -1,0 +1,886 @@
+{
+"question": "Name a first name that starts with the letter H (boy or girl)",
+"metric": "US Social Security baby-name rank points: for each year 1950-2025 a name in the top 1000 earns 1001 minus its rank; boys and girls counted separately, higher of the two used",
+"answers": [
+{
+"answer": "Henry",
+"value": 69176,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Holly",
+"value": 60199,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hector",
+"value": 58522,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heidi",
+"value": 58274,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hope",
+"value": 55198,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Helen",
+"value": 55028,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hannah",
+"value": 52204,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heather",
+"value": 52051,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harry",
+"value": 47660,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harrison",
+"value": 44689,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hunter",
+"value": 43902,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Howard",
+"value": 40332,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hailey",
+"value": 36808,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harvey",
+"value": 35234,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Herbert",
+"value": 32939,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hazel",
+"value": 32033,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hayden",
+"value": 31235,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harley",
+"value": 30797,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hugh",
+"value": 29193,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Herman",
+"value": 29108,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heath",
+"value": 25587,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hudson",
+"value": 22980,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Holden",
+"value": 22400,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Humberto",
+"value": 21953,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heaven",
+"value": 20741,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harmony",
+"value": 20415,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hillary",
+"value": 18974,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harper",
+"value": 18628,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haylee",
+"value": 18341,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hadley",
+"value": 17680,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Horace",
+"value": 17675,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hubert",
+"value": 17233,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hans",
+"value": 17196,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hilda",
+"value": 16500,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hattie",
+"value": 15011,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hollie",
+"value": 14754,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haven",
+"value": 14695,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harlan",
+"value": 14546,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Homer",
+"value": 14412,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heriberto",
+"value": 12314,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Halle",
+"value": 12275,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hassan",
+"value": 12058,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Houston",
+"value": 11974,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hailee",
+"value": 11559,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harriet",
+"value": 10877,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haleigh",
+"value": 10281,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Helene",
+"value": 9977,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harlow",
+"value": 9503,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hayes",
+"value": 9269,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hamza",
+"value": 8780,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hendrix",
+"value": 8310,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hiram",
+"value": 7781,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hana",
+"value": 7530,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Henrietta",
+"value": 7411,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Holli",
+"value": 7102,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hollis",
+"value": 6407,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haylie",
+"value": 6016,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hezekiah",
+"value": 5707,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harris",
+"value": 5309,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Halie",
+"value": 5096,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hadassah",
+"value": 5041,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Henley",
+"value": 4219,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haisley",
+"value": 3745,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harriett",
+"value": 3631,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hershel",
+"value": 3323,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Huxley",
+"value": 3307,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hakeem",
+"value": 3261,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Holland",
+"value": 3206,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Huey",
+"value": 2848,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hilton",
+"value": 2724,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harlee",
+"value": 2443,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hailie",
+"value": 2361,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haywood",
+"value": 2140,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Halo",
+"value": 1906,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hadlee",
+"value": 1890,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hoyt",
+"value": 1658,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hayward",
+"value": 1590,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harmoni",
+"value": 1380,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Henrik",
+"value": 1370,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hernan",
+"value": 1362,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hali",
+"value": 1325,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haden",
+"value": 838,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haiden",
+"value": 762,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hayleigh",
+"value": 607,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hadleigh",
+"value": 605,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Herlinda",
+"value": 521,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heavenly",
+"value": 501,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hardy",
+"value": 429,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harlem",
+"value": 429,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Halley",
+"value": 421,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Howell",
+"value": 396,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harmon",
+"value": 386,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harleigh",
+"value": 378,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hosea",
+"value": 317,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Heidy",
+"value": 263,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hobert",
+"value": 243,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Honey",
+"value": 221,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Haziel",
+"value": 206,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harriette",
+"value": 165,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hermon",
+"value": 135,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hakim",
+"value": 121,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hester",
+"value": 115,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Harland",
+"value": 56,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hasan",
+"value": 49,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hung",
+"value": 41,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Horacio",
+"value": 5,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Huy",
+"value": 3,
+"source": "SSA top-1000 ranks 1950-2025"
+},
+{
+"answer": "Hermione",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Havana",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hedy",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Helga",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Heloise",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hera",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Honor",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hortense",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Huda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hyacinth",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hansel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Humphrey",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hyrum",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hale",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hamilton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hampton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hart",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Haskell",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Heathcliff",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hideo",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hilario",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hobart",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hogan",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Homero",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Horatio",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Huck",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hamish",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hari",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hedwig",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Henri",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hilde",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hildegard",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hussein",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hyman",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Habib",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hafsa",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hagar",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Haim",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hutch",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hyatt",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Halston",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Haniel",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hanley",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hannibal",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Harding",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Harun",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Haruto",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hashim",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hawk",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Haydn",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hazen",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Heber",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hedda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Helmut",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Henning",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Herbie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hercules",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hermes",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hernando",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hettie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hildred",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hiro",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hiroshi",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hodge",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Honoria",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hughie",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hulda",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hutton",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+},
+{
+"answer": "Hyun",
+"value": 0,
+"source": "never in the SSA top 1000, 1950-2025"
+}
+]
+}

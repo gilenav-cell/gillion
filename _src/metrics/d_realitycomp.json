@@ -1,0 +1,2336 @@
+{
+"question": "Name a reality competition show where contestants are voted off, cut or eliminated",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Survivor",
+"value": 58737,
+"source": "Survivor_(American_TV_series)"
+},
+{
+"answer": "Dancing with the Stars",
+"value": 106091,
+"source": "Dancing_with_the_Stars_(American_TV_series)"
+},
+{
+"answer": "The Voice",
+"value": 58612,
+"source": "The_Voice_(American_TV_series)"
+},
+{
+"answer": "American Idol",
+"value": 42663,
+"source": "American_Idol"
+},
+{
+"answer": "Hell's Kitchen",
+"value": 54956,
+"source": "Hell's_Kitchen_(American_TV_series)"
+},
+{
+"answer": "America's Got Talent",
+"value": 42082,
+"source": "America's_Got_Talent"
+},
+{
+"answer": "MasterChef",
+"value": 52524,
+"source": "MasterChef_(American_TV_series)"
+},
+{
+"answer": "The Amazing Race",
+"value": 32497,
+"source": "The_Amazing_Race_(American_TV_series)"
+},
+{
+"answer": "Big Brother",
+"value": 25666,
+"source": "Big_Brother_(American_TV_series)"
+},
+{
+"answer": "RuPaul's Drag Race",
+"value": 50806,
+"source": "RuPaul's_Drag_Race"
+},
+{
+"answer": "The Traitors",
+"value": 83052,
+"source": "The_Traitors_(American_TV_series)"
+},
+{
+"answer": "The Masked Singer",
+"value": 34270,
+"source": "The_Masked_Singer_(American_TV_series)"
+},
+{
+"answer": "The Bachelor",
+"value": 16639,
+"source": "The_Bachelor_(American_TV_series)"
+},
+{
+"answer": "Project Runway",
+"value": 26308,
+"source": "Project_Runway"
+},
+{
+"answer": "Love Island",
+"value": 40184,
+"source": "Love_Island_(2015_TV_series)"
+},
+{
+"answer": "The Challenge",
+"value": 40220,
+"source": "The_Challenge_(TV_series)"
+},
+{
+"answer": "America's Next Top Model",
+"value": 21513,
+"source": "America's_Next_Top_Model"
+},
+{
+"answer": "The Apprentice",
+"value": 23505,
+"source": "The_Apprentice_(American_TV_series)"
+},
+{
+"answer": "Top Chef",
+"value": 16961,
+"source": "Top_Chef"
+},
+{
+"answer": "Love Is Blind",
+"value": 25845,
+"source": "Love_Is_Blind_(American_TV_series)"
+},
+{
+"answer": "The Great British Bake Off",
+"value": 70743,
+"source": "The_Great_British_Bake_Off"
+},
+{
+"answer": "The Bachelorette",
+"value": 13810,
+"source": "The_Bachelorette_(American_TV_series)"
+},
+{
+"answer": "The X Factor",
+"value": 25675,
+"source": "The_X_Factor_(British_TV_series)"
+},
+{
+"answer": "Fear Factor",
+"value": 16526,
+"source": "Fear_Factor"
+},
+{
+"answer": "Alone",
+"value": 30804,
+"source": "Alone_(TV_series)"
+},
+{
+"answer": "So You Think You Can Dance",
+"value": 13557,
+"source": "So_You_Think_You_Can_Dance_(American_TV_series)"
+},
+{
+"answer": "American Ninja Warrior",
+"value": 15541,
+"source": "American_Ninja_Warrior"
+},
+{
+"answer": "Too Hot to Handle",
+"value": 13051,
+"source": "Too_Hot_to_Handle_(TV_series)"
+},
+{
+"answer": "The Biggest Loser",
+"value": 10548,
+"source": "The_Biggest_Loser_(American_TV_series)"
+},
+{
+"answer": "Iron Chef",
+"value": 14746,
+"source": "Iron_Chef"
+},
+{
+"answer": "Beat Bobby Flay",
+"value": 15000,
+"source": "Beat_Bobby_Flay"
+},
+{
+"answer": "Strictly Come Dancing",
+"value": 56140,
+"source": "Strictly_Come_Dancing"
+},
+{
+"answer": "Temptation Island",
+"value": 17095,
+"source": "Temptation_Island_(TV_series)"
+},
+{
+"answer": "Squid Game: The Challenge",
+"value": 9591,
+"source": "Squid_Game:_The_Challenge"
+},
+{
+"answer": "Beast Games",
+"value": 12682,
+"source": "Beast_Games"
+},
+{
+"answer": "Britain's Got Talent",
+"value": 31520,
+"source": "Britain's_Got_Talent"
+},
+{
+"answer": "Chopped",
+"value": 9041,
+"source": "Chopped_(TV_series)"
+},
+{
+"answer": "The Circle",
+"value": 8226,
+"source": "The_Circle_(American_TV_series)"
+},
+{
+"answer": "Wipeout",
+"value": 8409,
+"source": "Wipeout_(2008_game_show)"
+},
+{
+"answer": "Ink Master",
+"value": 15326,
+"source": "Ink_Master"
+},
+{
+"answer": "Perfect Match",
+"value": 12773,
+"source": "Perfect_Match_(TV_series)"
+},
+{
+"answer": "The Mole",
+"value": 9134,
+"source": "The_Mole_(American_TV_series)"
+},
+{
+"answer": "Lego Masters",
+"value": 6969,
+"source": "Lego_Masters_(American_TV_series)"
+},
+{
+"answer": "I'm a Celebrity... Get Me Out of Here!",
+"value": 20457,
+"source": "I'm_a_Celebrity...Get_Me_Out_of_Here!_(British_TV_series)"
+},
+{
+"answer": "Is It Cake?",
+"value": 6645,
+"source": "Is_It_Cake?"
+},
+{
+"answer": "Forged in Fire",
+"value": 10776,
+"source": "Forged_in_Fire"
+},
+{
+"answer": "Special Forces: World's Toughest Test",
+"value": 18866,
+"source": "Special_Forces:_World's_Toughest_Test"
+},
+{
+"answer": "Real World/road Rules Challenge",
+"value": 40220,
+"source": "The_Challenge_(TV_series)"
+},
+{
+"answer": "RuPaul's Drag Race All Stars",
+"value": 21146,
+"source": "RuPaul's_Drag_Race_All_Stars"
+},
+{
+"answer": "RuPaul's Drag Race UK",
+"value": 18671,
+"source": "RuPaul's_Drag_Race_UK"
+},
+{
+"answer": "Are You the One?",
+"value": 6634,
+"source": "Are_You_the_One?"
+},
+{
+"answer": "Celebrity Big Brother",
+"value": 13077,
+"source": "Celebrity_Big_Brother_(British_TV_series)"
+},
+{
+"answer": "Flavor of Love",
+"value": 6057,
+"source": "Flavor_of_Love"
+},
+{
+"answer": "Bachelor in Paradise",
+"value": 3865,
+"source": "Bachelor_in_Paradise_(American_TV_series)"
+},
+{
+"answer": "Tournament of Champions",
+"value": 17013,
+"source": "Tournament_of_Champions_(TV_series)"
+},
+{
+"answer": "Rock of Love",
+"value": 5432,
+"source": "Rock_of_Love_with_Bret_Michaels"
+},
+{
+"answer": "Star Search",
+"value": 7507,
+"source": "Star_Search"
+},
+{
+"answer": "FBoy Island",
+"value": 5636,
+"source": "FBoy_Island"
+},
+{
+"answer": "The Ultimate Fighter",
+"value": 12355,
+"source": "The_Ultimate_Fighter"
+},
+{
+"answer": "Last Comic Standing",
+"value": 6891,
+"source": "Last_Comic_Standing"
+},
+{
+"answer": "Nailed It!",
+"value": 3772,
+"source": "Nailed_It!"
+},
+{
+"answer": "Average Joe",
+"value": 4316,
+"source": "Average_Joe_(2023_TV_series)"
+},
+{
+"answer": "Celebrity Apprentice",
+"value": 6538,
+"source": "The_Celebrity_Apprentice"
+},
+{
+"answer": "The Devil's Plan",
+"value": 15061,
+"source": "The_Devil's_Plan"
+},
+{
+"answer": "Worst Cooks in America",
+"value": 8803,
+"source": "Worst_Cooks_in_America"
+},
+{
+"answer": "Joe Millionaire",
+"value": 3510,
+"source": "Joe_Millionaire"
+},
+{
+"answer": "Physical: 100",
+"value": 12926,
+"source": "Physical:_100"
+},
+{
+"answer": "Next Level Chef",
+"value": 9793,
+"source": "Next_Level_Chef_(American_TV_series)"
+},
+{
+"answer": "The Great American Baking Show",
+"value": 10632,
+"source": "The_Great_American_Baking_Show"
+},
+{
+"answer": "Culinary Class Wars",
+"value": 15914,
+"source": "Culinary_Class_Wars"
+},
+{
+"answer": "The Weakest Link",
+"value": 5399,
+"source": "The_Weakest_Link_(British_game_show)"
+},
+{
+"answer": "Blown Away",
+"value": 3961,
+"source": "Blown_Away_(TV_series)"
+},
+{
+"answer": "Next in Fashion",
+"value": 4123,
+"source": "Next_in_Fashion"
+},
+{
+"answer": "Battlebots",
+"value": 9600,
+"source": "BattleBots"
+},
+{
+"answer": "Kid Nation",
+"value": 5821,
+"source": "Kid_Nation"
+},
+{
+"answer": "Paradise Hotel",
+"value": 2769,
+"source": "Paradise_Hotel"
+},
+{
+"answer": "Making the Band",
+"value": 4086,
+"source": "Making_the_Band"
+},
+{
+"answer": "America's Best Dance Crew",
+"value": 3696,
+"source": "America's_Best_Dance_Crew"
+},
+{
+"answer": "The Ultimatum",
+"value": 5240,
+"source": "The_Ultimatum:_Marry_or_Move_On"
+},
+{
+"answer": "Australian Survivor",
+"value": 13612,
+"source": "Australian_Survivor"
+},
+{
+"answer": "Deal or No Deal Island",
+"value": 7795,
+"source": "Deal_or_No_Deal_Island"
+},
+{
+"answer": "Claim to Fame",
+"value": 4675,
+"source": "Claim_to_Fame"
+},
+{
+"answer": "Face Off",
+"value": 2662,
+"source": "Face_Off_(American_TV_series)"
+},
+{
+"answer": "Outlast",
+"value": 10476,
+"source": "Outlast_(TV_series)"
+},
+{
+"answer": "The Great Food Truck Race",
+"value": 5834,
+"source": "The_Great_Food_Truck_Race"
+},
+{
+"answer": "Building the Band",
+"value": 7595,
+"source": "Building_the_Band"
+},
+{
+"answer": "The Golden Bachelor",
+"value": 2734,
+"source": "The_Golden_Bachelor"
+},
+{
+"answer": "Cupcake Wars",
+"value": 1666,
+"source": "Cupcake_Wars"
+},
+{
+"answer": "MasterChef Junior",
+"value": 5417,
+"source": "MasterChef_Junior_(American_TV_series)"
+},
+{
+"answer": "World of Dance",
+"value": 3079,
+"source": "World_of_Dance_(TV_series)"
+},
+{
+"answer": "Making the Cut",
+"value": 2450,
+"source": "Making_the_Cut_(2020_TV_series)"
+},
+{
+"answer": "Food Network Star",
+"value": 4706,
+"source": "Food_Network_Star"
+},
+{
+"answer": "Kids Baking Championship",
+"value": 4988,
+"source": "Kids_Baking_Championship"
+},
+{
+"answer": "I Love New York",
+"value": 1888,
+"source": "I_Love_New_York_(TV_series)"
+},
+{
+"answer": "The Great Pottery Throw Down",
+"value": 16028,
+"source": "The_Great_Pottery_Throw_Down"
+},
+{
+"answer": "BBQ Brawl",
+"value": 5230,
+"source": "BBQ_Brawl"
+},
+{
+"answer": "Beauty and the Geek",
+"value": 1831,
+"source": "Beauty_and_the_Geek_(American_TV_series)"
+},
+{
+"answer": "Tough Enough",
+"value": 5793,
+"source": "WWE_Tough_Enough"
+},
+{
+"answer": "The Challenge: All Stars",
+"value": 3095,
+"source": "The_Challenge:_All_Stars"
+},
+{
+"answer": "Pop Idol",
+"value": 6907,
+"source": "Pop_Idol"
+},
+{
+"answer": "The Glee Project",
+"value": 5673,
+"source": "The_Glee_Project"
+},
+{
+"answer": "Crime Scene Kitchen",
+"value": 4421,
+"source": "Crime_Scene_Kitchen"
+},
+{
+"answer": "Nashville Star",
+"value": 2293,
+"source": "Nashville_Star"
+},
+{
+"answer": "Road Rules",
+"value": 5090,
+"source": "Road_Rules"
+},
+{
+"answer": "Guy's Grocery Games",
+"value": 3075,
+"source": "Guy's_Grocery_Games"
+},
+{
+"answer": "The Sing-Off",
+"value": 2175,
+"source": "The_Sing-Off"
+},
+{
+"answer": "The Celebrity Traitors",
+"value": 62204,
+"source": "The_Celebrity_Traitors"
+},
+{
+"answer": "Hunted",
+"value": 6595,
+"source": "Hunted_(2015_TV_series)"
+},
+{
+"answer": "Lip Sync Battle",
+"value": 9464,
+"source": "Lip_Sync_Battle"
+},
+{
+"answer": "Tough as Nails",
+"value": 1109,
+"source": "Tough_as_Nails"
+},
+{
+"answer": "Bigg Boss",
+"value": 51376,
+"source": "Bigg_Boss_(Hindi_TV_series)"
+},
+{
+"answer": "Ex on the Beach",
+"value": 4934,
+"source": "Ex_on_the_Beach_(British_TV_series)"
+},
+{
+"answer": "The Great British Sewing Bee",
+"value": 9690,
+"source": "The_Great_British_Sewing_Bee"
+},
+{
+"answer": "MasterChef Australia",
+"value": 42040,
+"source": "MasterChef_Australia"
+},
+{
+"answer": "Naked and Afraid: Last One Standing",
+"value": null,
+"source": null
+},
+{
+"answer": "Million Dollar Secret",
+"value": 13318,
+"source": "Million_Dollar_Secret"
+},
+{
+"answer": "The Traitors UK",
+"value": 39456,
+"source": "The_Traitors_(British_TV_series)"
+},
+{
+"answer": "The Boulet Brothers' Dragula",
+"value": 6473,
+"source": "The_Boulet_Brothers'_Dragula"
+},
+{
+"answer": "Scream Queens",
+"value": 18234,
+"source": "Scream_Queens_(2015_TV_series)"
+},
+{
+"answer": "American Song Contest",
+"value": 7055,
+"source": "American_Song_Contest"
+},
+{
+"answer": "The Voice UK",
+"value": 26116,
+"source": "The_Voice_UK"
+},
+{
+"answer": "House of Villains",
+"value": 11788,
+"source": "House_of_Villains"
+},
+{
+"answer": "Race Across the World",
+"value": 22875,
+"source": "Race_Across_the_World"
+},
+{
+"answer": "The Voice Australia",
+"value": 19944,
+"source": "The_Voice_(Australian_TV_series)"
+},
+{
+"answer": "Big Brother UK",
+"value": 18688,
+"source": "Big_Brother_(British_TV_series)"
+},
+{
+"answer": "Utopia",
+"value": 18492,
+"source": "Utopia_(British_TV_series)"
+},
+{
+"answer": "Race to Survive: Alaska",
+"value": null,
+"source": null
+},
+{
+"answer": "The Bridge",
+"value": 17596,
+"source": "The_Bridge_(2011_TV_series)"
+},
+{
+"answer": "Dancing on Ice",
+"value": 6446,
+"source": "Dancing_on_Ice"
+},
+{
+"answer": "Love Island USA",
+"value": 17524,
+"source": "Love_Island_USA"
+},
+{
+"answer": "Top Shot",
+"value": 1273,
+"source": "Top_Shot"
+},
+{
+"answer": "Cutthroat Kitchen",
+"value": 2463,
+"source": "Cutthroat_Kitchen"
+},
+{
+"answer": "Australian Idol",
+"value": 5059,
+"source": "Australian_Idol"
+},
+{
+"answer": "Single's Inferno",
+"value": 14610,
+"source": "Single's_Inferno"
+},
+{
+"answer": "Canada's Drag Race",
+"value": 16233,
+"source": "Canada's_Drag_Race"
+},
+{
+"answer": "The Traitors Australia",
+"value": 13753,
+"source": "The_Traitors_(Australian_TV_series)"
+},
+{
+"answer": "Destination X",
+"value": 8822,
+"source": "Destination_X_(TV_series)"
+},
+{
+"answer": "Top Chef Masters",
+"value": 1369,
+"source": "Top_Chef_Masters"
+},
+{
+"answer": "Halloween Baking Championship",
+"value": 1799,
+"source": "Halloween_Baking_Championship"
+},
+{
+"answer": "Robot Wars",
+"value": 10638,
+"source": "Robot_Wars_(TV_series)"
+},
+{
+"answer": "WWE LFG",
+"value": 11776,
+"source": "WWE_LFG"
+},
+{
+"answer": "Great British Menu",
+"value": 11729,
+"source": "Great_British_Menu"
+},
+{
+"answer": "Physical: Asia",
+"value": 11549,
+"source": "Physical:_Asia"
+},
+{
+"answer": "Rhythm + Flow",
+"value": 2273,
+"source": "Rhythm_+_Flow"
+},
+{
+"answer": "Bobby's Triple Threat",
+"value": 11114,
+"source": "Bobby's_Triple_Threat"
+},
+{
+"answer": "Dancing with Myself",
+"value": 11053,
+"source": "Dancing_with_Myself"
+},
+{
+"answer": "Rise and Fall",
+"value": 10829,
+"source": "Rise_and_Fall_(Indian_TV_series)"
+},
+{
+"answer": "The Masked Singer UK",
+"value": 10521,
+"source": "The_Masked_Singer_(British_TV_series)"
+},
+{
+"answer": "SAS: Who Dares Wins",
+"value": 10308,
+"source": "SAS:_Who_Dares_Wins"
+},
+{
+"answer": "Pinoy Big Brother",
+"value": 10302,
+"source": "Pinoy_Big_Brother"
+},
+{
+"answer": "Dancing with the Stars: Juniors",
+"value": 9997,
+"source": "Dancing_with_the_Stars:_Juniors"
+},
+{
+"answer": "The Block",
+"value": 9832,
+"source": "The_Block_(Australian_TV_series)"
+},
+{
+"answer": "Canadian Idol",
+"value": 3350,
+"source": "Canadian_Idol"
+},
+{
+"answer": "A Shot at Love with Tila Tequila",
+"value": 2320,
+"source": "A_Shot_at_Love_with_Tila_Tequila"
+},
+{
+"answer": "Design Star",
+"value": 1305,
+"source": "HGTV_Star"
+},
+{
+"answer": "Glow Up",
+"value": 4169,
+"source": "Glow_Up:_Britain's_Next_Make-Up_Star"
+},
+{
+"answer": "The Next Iron Chef",
+"value": 1525,
+"source": "The_Next_Iron_Chef"
+},
+{
+"answer": "MasterChef Canada",
+"value": 8502,
+"source": "MasterChef_Canada"
+},
+{
+"answer": "Dance 100",
+"value": null,
+"source": null
+},
+{
+"answer": "Love Island: All Stars",
+"value": 8235,
+"source": "Love_Island:_All_Stars"
+},
+{
+"answer": "Holey Moley",
+"value": 2704,
+"source": "Holey_Moley"
+},
+{
+"answer": "Extracted",
+"value": 7944,
+"source": "Extracted_(TV_series)"
+},
+{
+"answer": "The Apprentice UK",
+"value": 7642,
+"source": "The_Apprentice_(British_TV_series)"
+},
+{
+"answer": "I Love Money",
+"value": 2009,
+"source": "I_Love_Money"
+},
+{
+"answer": "Holiday Baking Championship",
+"value": 1271,
+"source": "Holiday_Baking_Championship"
+},
+{
+"answer": "The Masked Dancer",
+"value": 2009,
+"source": "The_Masked_Dancer_(American_TV_series)"
+},
+{
+"answer": "The Voice Kids",
+"value": 6926,
+"source": "The_Voice_Kids_(German_TV_series)"
+},
+{
+"answer": "Love Island Australia",
+"value": 6726,
+"source": "Love_Island_Australia"
+},
+{
+"answer": "Naked and Afraid XL",
+"value": 6654,
+"source": "Naked_and_Afraid_XL"
+},
+{
+"answer": "Barbecue Showdown",
+"value": 4112,
+"source": "Barbecue_Showdown"
+},
+{
+"answer": "My Kitchen Rules",
+"value": 6590,
+"source": "My_Kitchen_Rules"
+},
+{
+"answer": "Alone Australia",
+"value": 6557,
+"source": "Alone_Australia"
+},
+{
+"answer": "The Contender",
+"value": 1894,
+"source": "The_Contender_(TV_series)"
+},
+{
+"answer": "Sasuke",
+"value": 6105,
+"source": "Sasuke_(TV_series)"
+},
+{
+"answer": "Junior Bake Off",
+"value": 6074,
+"source": "Junior_Bake_Off"
+},
+{
+"answer": "The Summit",
+"value": 4365,
+"source": "The_Summit_(TV_series)"
+},
+{
+"answer": "Endurance",
+"value": 1953,
+"source": "Endurance_(TV_series)"
+},
+{
+"answer": "Drag Race Philippines",
+"value": 5845,
+"source": "Drag_Race_Philippines"
+},
+{
+"answer": "The Final Table",
+"value": 3504,
+"source": "The_Final_Table"
+},
+{
+"answer": "99 to Beat",
+"value": 4437,
+"source": "99_to_Beat_(American_game_show)"
+},
+{
+"answer": "Floor Is Lava",
+"value": 2260,
+"source": "Floor_Is_Lava"
+},
+{
+"answer": "Bake Off: The Professionals",
+"value": 5772,
+"source": "Bake_Off:_The_Professionals"
+},
+{
+"answer": "Last One Laughing",
+"value": 7319,
+"source": "Documental"
+},
+{
+"answer": "RuPaul's Drag Race Global All Stars",
+"value": 5618,
+"source": "RuPaul's_Drag_Race_Global_All_Stars"
+},
+{
+"answer": "Junkyard Wars",
+"value": 5471,
+"source": "Scrapheap_Challenge"
+},
+{
+"answer": "Spring Baking Championship",
+"value": 1413,
+"source": "Spring_Baking_Championship"
+},
+{
+"answer": "Making It",
+"value": 2594,
+"source": "Making_It_(TV_series)"
+},
+{
+"answer": "Scrapheap Challenge",
+"value": 5471,
+"source": "Scrapheap_Challenge"
+},
+{
+"answer": "Lego Masters Australia",
+"value": 5360,
+"source": "Lego_Masters_(Australian_TV_series)"
+},
+{
+"answer": "Popstars",
+"value": 2297,
+"source": "Popstars_(British_TV_series)"
+},
+{
+"answer": "Big Brother Australia",
+"value": 5349,
+"source": "Big_Brother_(Australian_TV_series)"
+},
+{
+"answer": "The Amazing Race Canada",
+"value": 5314,
+"source": "The_Amazing_Race_Canada"
+},
+{
+"answer": "MasterChef: The Professionals",
+"value": 5122,
+"source": "MasterChef:_The_Professionals"
+},
+{
+"answer": "RuPaul's Drag Race: UK vs. the World",
+"value": 5118,
+"source": "RuPaul's_Drag_Race:_UK_vs._the_World"
+},
+{
+"answer": "Snake in the Grass",
+"value": 1748,
+"source": "Snake_in_the_Grass_(TV_series)"
+},
+{
+"answer": "The Traitors NZ",
+"value": 5037,
+"source": "The_Traitors_NZ"
+},
+{
+"answer": "Rock Star: INXS",
+"value": 2091,
+"source": "Rock_Star:_INXS"
+},
+{
+"answer": "The Great Canadian Baking Show",
+"value": 4813,
+"source": "The_Great_Canadian_Baking_Show"
+},
+{
+"answer": "24 in 24: Last Chef Standing",
+"value": 4758,
+"source": "24_in_24:_Last_Chef_Standing"
+},
+{
+"answer": "Sugar Rush",
+"value": 2502,
+"source": "Sugar_Rush_(British_TV_series)"
+},
+{
+"answer": "Eco-Challenge",
+"value": 1578,
+"source": "Eco-Challenge"
+},
+{
+"answer": "Celebrity MasterChef",
+"value": 4580,
+"source": "Celebrity_MasterChef_(Indian_TV_series)"
+},
+{
+"answer": "That's Amore!",
+"value": 4415,
+"source": "That's_Amore"
+},
+{
+"answer": "Interior Design Masters",
+"value": 4316,
+"source": "Interior_Design_Masters"
+},
+{
+"answer": "King of Drag",
+"value": 4100,
+"source": "King_of_Drag"
+},
+{
+"answer": "Legendary",
+"value": 4509,
+"source": "Legendary_(TV_series)"
+},
+{
+"answer": "Project Runway All Stars",
+"value": 4052,
+"source": "Project_Runway_All_Stars"
+},
+{
+"answer": "The Golden Bachelorette",
+"value": 1267,
+"source": "The_Golden_Bachelorette"
+},
+{
+"answer": "The Amazing Race Australia",
+"value": 3835,
+"source": "The_Amazing_Race_Australia"
+},
+{
+"answer": "RuPaul's Drag Race Down Under",
+"value": 3607,
+"source": "Drag_Race_Down_Under"
+},
+{
+"answer": "The Titan Games",
+"value": 1306,
+"source": "The_Titan_Games"
+},
+{
+"answer": "America's Got Talent: The Champions",
+"value": 3537,
+"source": "America's_Got_Talent:_The_Champions"
+},
+{
+"answer": "Expedition Robinson",
+"value": 3532,
+"source": "Robinson_(TV_series)"
+},
+{
+"answer": "I'd Do Anything",
+"value": 3520,
+"source": "I'd_Do_Anything_(2008_TV_series)"
+},
+{
+"answer": "Germany's Next Topmodel",
+"value": 3492,
+"source": "Germany's_Next_Topmodel"
+},
+{
+"answer": "Rock the Block",
+"value": 443,
+"source": "Rock_the_Block"
+},
+{
+"answer": "Canada's Drag Race: Canada vs. the World",
+"value": 3448,
+"source": "Canada's_Drag_Race:_Canada_vs._the_World"
+},
+{
+"answer": "The Trust",
+"value": 2296,
+"source": "The_Trust:_A_Game_of_Greed"
+},
+{
+"answer": "The Great Australian Bake Off",
+"value": 3366,
+"source": "The_Great_Australian_Bake_Off"
+},
+{
+"answer": "Chopped Junior",
+"value": 700,
+"source": "Chopped_Junior"
+},
+{
+"answer": "The Genius",
+"value": 3310,
+"source": "The_Genius_(TV_series)"
+},
+{
+"answer": "Drag Race España",
+"value": 3299,
+"source": "Drag_Race_España"
+},
+{
+"answer": "I Kissed a Girl",
+"value": 3290,
+"source": "I_Kissed_a_Girl_(TV_series)"
+},
+{
+"answer": "Popstars: The Rivals",
+"value": 3229,
+"source": "Popstars:_The_Rivals"
+},
+{
+"answer": "Canada's Worst Driver",
+"value": 3215,
+"source": "Canada's_Worst_Driver"
+},
+{
+"answer": "Megan Wants a Millionaire",
+"value": 3140,
+"source": "Megan_Wants_a_Millionaire"
+},
+{
+"answer": "The Taste",
+"value": 1702,
+"source": "The_Taste"
+},
+{
+"answer": "Daisy of Love",
+"value": 3187,
+"source": "Daisy_of_Love"
+},
+{
+"answer": "Love Island Games",
+"value": 2966,
+"source": "Love_Island_Games"
+},
+{
+"answer": "Koh-Lanta",
+"value": 2914,
+"source": "Koh-Lanta"
+},
+{
+"answer": "RuPaul's Secret Celebrity Drag Race",
+"value": 2820,
+"source": "RuPaul's_Secret_Celebrity_Drag_Race"
+},
+{
+"answer": "Canada's Got Talent",
+"value": 2819,
+"source": "Canada's_Got_Talent"
+},
+{
+"answer": "Farmer Wants a Wife",
+"value": 2798,
+"source": "Farmer_Wants_a_Wife_(American_TV_series)"
+},
+{
+"answer": "Charm School",
+"value": 948,
+"source": "Charm_School_(TV_series)"
+},
+{
+"answer": "Big Brother Canada",
+"value": 2759,
+"source": "Big_Brother_Canada"
+},
+{
+"answer": "Baking Impossible",
+"value": 1657,
+"source": "Baking_Impossible"
+},
+{
+"answer": "The Challenge: World Championship",
+"value": 2675,
+"source": "The_Challenge:_World_Championship"
+},
+{
+"answer": "I Kissed a Boy",
+"value": 2590,
+"source": "I_Kissed_a_Boy_(TV_series)"
+},
+{
+"answer": "WWE Diva Search",
+"value": 2565,
+"source": "WWE_Diva_Search"
+},
+{
+"answer": "Australia's Got Talent",
+"value": 2525,
+"source": "Australia's_Got_Talent"
+},
+{
+"answer": "The Challenge: USA",
+"value": 2525,
+"source": "The_Challenge:_USA"
+},
+{
+"answer": "Stars on Mars",
+"value": 1000,
+"source": "Stars_on_Mars"
+},
+{
+"answer": "Abby's Ultimate Dance Competition",
+"value": 2494,
+"source": "Abby's_Ultimate_Dance_Competition"
+},
+{
+"answer": "Survivor UK",
+"value": 2460,
+"source": "Survivor_(British_TV_series)"
+},
+{
+"answer": "Foodtastic",
+"value": 2453,
+"source": "Foodtastic"
+},
+{
+"answer": "The Bachelor Australia",
+"value": 2430,
+"source": "The_Bachelor_(Australian_TV_series)"
+},
+{
+"answer": "Iron Chef: Quest for an Iron Legend",
+"value": 2376,
+"source": "Iron_Chef:_Quest_for_an_Iron_Legend"
+},
+{
+"answer": "Skin Wars",
+"value": 1339,
+"source": "Skin_Wars"
+},
+{
+"answer": "Big Brother Reindeer Games",
+"value": 2351,
+"source": "Big_Brother:_Reindeer_Games"
+},
+{
+"answer": "Fame Academy",
+"value": 2348,
+"source": "Fame_Academy"
+},
+{
+"answer": "Ultimate Beastmaster",
+"value": 2316,
+"source": "Ultimate_Beastmaster"
+},
+{
+"answer": "Project Runway Canada",
+"value": 2299,
+"source": "Project_Runway_Canada"
+},
+{
+"answer": "School of Chocolate",
+"value": 1337,
+"source": "School_of_Chocolate"
+},
+{
+"answer": "Star Academy",
+"value": 2254,
+"source": "Star_Academy_(French_TV_series)"
+},
+{
+"answer": "The GOAT",
+"value": 2187,
+"source": "The_Goat_(TV_series)"
+},
+{
+"answer": "Hyperdrive",
+"value": 2185,
+"source": "Hyperdrive_(British_TV_series)"
+},
+{
+"answer": "Shear Genius",
+"value": 1672,
+"source": "Shear_Genius"
+},
+{
+"answer": "Rising Star",
+"value": 2325,
+"source": "Rising_Star_(Israeli_TV_series)"
+},
+{
+"answer": "House Rules",
+"value": 2095,
+"source": "House_Rules_(2013_TV_series)"
+},
+{
+"answer": "Skating with the Stars",
+"value": 858,
+"source": "Skating_with_the_Stars"
+},
+{
+"answer": "The Big Break",
+"value": 2079,
+"source": "The_Big_Break"
+},
+{
+"answer": "BBQ Pitmasters",
+"value": 2025,
+"source": "BBQ_Pitmasters"
+},
+{
+"answer": "Tempting Fortune",
+"value": 2005,
+"source": "Tempting_Fortune"
+},
+{
+"answer": "The Glass House",
+"value": 835,
+"source": "The_Glass_House_(2012_TV_series)"
+},
+{
+"answer": "Celebrity Fit Club",
+"value": 1912,
+"source": "Celebrity_Fit_Club_(American_TV_series)"
+},
+{
+"answer": "The Masked Singer Australia",
+"value": 1904,
+"source": "The_Masked_Singer_(Australian_TV_series)"
+},
+{
+"answer": "Britain's Next Top Model",
+"value": 1870,
+"source": "Britain's_Next_Top_Model"
+},
+{
+"answer": "Exatlon",
+"value": 1817,
+"source": "Exatlon"
+},
+{
+"answer": "I Can See Your Voice",
+"value": 2139,
+"source": "I_Can_See_Your_Voice_(American_game_show)"
+},
+{
+"answer": "Drag Race France",
+"value": 1776,
+"source": "Drag_Race_France"
+},
+{
+"answer": "Asia's Next Top Model",
+"value": 1751,
+"source": "Asia's_Next_Top_Model"
+},
+{
+"answer": "Bachelor Pad",
+"value": 1747,
+"source": "Bachelor_pad"
+},
+{
+"answer": "RuPaul's Drag U",
+"value": 1743,
+"source": "RuPaul's_Drag_U"
+},
+{
+"answer": "Gran Hermano",
+"value": 1683,
+"source": "Gran_Hermano_(Argentine_TV_series)"
+},
+{
+"answer": "Solitary",
+"value": 1442,
+"source": "Solitary_(TV_series)"
+},
+{
+"answer": "The Quest",
+"value": 1602,
+"source": "The_Quest_(1976_TV_series)"
+},
+{
+"answer": "Queen of the Universe",
+"value": 1923,
+"source": "Queen_of_the_Universe_(TV_series)"
+},
+{
+"answer": "Halloween Wars",
+"value": 1593,
+"source": "Halloween_Wars"
+},
+{
+"answer": "How Do You Solve a Problem Like Maria?",
+"value": 1586,
+"source": "How_Do_You_Solve_a_Problem_like_Maria?"
+},
+{
+"answer": "Operación Triunfo",
+"value": 1580,
+"source": "Operación_Triunfo_(Spanish_TV_series)"
+},
+{
+"answer": "Double Shot at Love",
+"value": 1542,
+"source": "Double_Shot_at_Love_(2019_TV_series)"
+},
+{
+"answer": "Whodunnit?",
+"value": 1370,
+"source": "Whodunnit?_(2013_TV_series)"
+},
+{
+"answer": "Australia's Next Top Model",
+"value": 1515,
+"source": "Australia's_Next_Top_Model"
+},
+{
+"answer": "Drink Masters",
+"value": 1502,
+"source": "Drink_Masters"
+},
+{
+"answer": "Drag Race México",
+"value": 1488,
+"source": "Drag_Race_México"
+},
+{
+"answer": "Real Chance of Love",
+"value": 1531,
+"source": "Real_Chance_of_Love"
+},
+{
+"answer": "Top Chef Canada",
+"value": 1460,
+"source": "Top_Chef_Canada"
+},
+{
+"answer": "The American Baking Competition",
+"value": 1446,
+"source": "The_American_Baking_Competition"
+},
+{
+"answer": "The Apprentice: Martha Stewart",
+"value": 1424,
+"source": "The_Apprentice:_Martha_Stewart"
+},
+{
+"answer": "Bullrun",
+"value": 1417,
+"source": "Bullrun_(decryption_program)"
+},
+{
+"answer": "Any Dream Will Do",
+"value": 1402,
+"source": "Any_Dream_Will_Do_(TV_series)"
+},
+{
+"answer": "Cake Wars",
+"value": 1401,
+"source": "Cake_Wars"
+},
+{
+"answer": "Rat in the Kitchen",
+"value": 1344,
+"source": "Rat_in_the_Kitchen"
+},
+{
+"answer": "The Boulet Brothers' Dragula: Titans",
+"value": 1333,
+"source": "The_Boulet_Brothers'_Dragula:_Titans"
+},
+{
+"answer": "Zumbo's Just Desserts",
+"value": 730,
+"source": "Zumbo's_Just_Desserts"
+},
+{
+"answer": "American Juniors",
+"value": 1315,
+"source": "American_Juniors"
+},
+{
+"answer": "The Four",
+"value": 522,
+"source": "The_Four_(2015_TV_series)"
+},
+{
+"answer": "The Big Flower Fight",
+"value": 653,
+"source": "The_Big_Flower_Fight"
+},
+{
+"answer": "The Face",
+"value": 1006,
+"source": "The_Face_(American_TV_series)"
+},
+{
+"answer": "Pressure Cooker",
+"value": 757,
+"source": "Pressure_Cooker_(TV_series)"
+},
+{
+"answer": "King of the Nerds",
+"value": 1221,
+"source": "King_of_the_Nerds"
+},
+{
+"answer": "Grease: You're the One That I Want!",
+"value": 1031,
+"source": "Grease:_You're_the_One_That_I_Want!"
+},
+{
+"answer": "Survivor South Africa",
+"value": 1252,
+"source": "Survivor_South_Africa"
+},
+{
+"answer": "Rock Star: Supernova",
+"value": 1558,
+"source": "Rock_Star:_Supernova"
+},
+{
+"answer": "Who Wants to Be a Superhero?",
+"value": 1234,
+"source": "Who_Wants_to_Be_a_Superhero?"
+},
+{
+"answer": "Murder in Small Town X",
+"value": 1101,
+"source": "Murder_in_Small_Town_X"
+},
+{
+"answer": "Drag Race Italia",
+"value": 1224,
+"source": "Drag_Race_Italia"
+},
+{
+"answer": "Australian Ninja Warrior",
+"value": 1212,
+"source": "Australian_Ninja_Warrior"
+},
+{
+"answer": "Big Brother: Over the Top",
+"value": 1211,
+"source": "Big_Brother:_Over_the_Top"
+},
+{
+"answer": "Over the Rainbow",
+"value": 1137,
+"source": "Over_the_Rainbow_(2010_TV_series)"
+},
+{
+"answer": "Surviving Paradise",
+"value": 1133,
+"source": "Surviving_Paradise_(TV_series)"
+},
+{
+"answer": "Ninja Warrior UK",
+"value": 1133,
+"source": "Ninja_Warrior_UK"
+},
+{
+"answer": "The Bachelorette Australia",
+"value": 1117,
+"source": "The_Bachelorette_(Australian_TV_series)"
+},
+{
+"answer": "Drag Race Thailand",
+"value": 1094,
+"source": "Drag_Race_Thailand"
+},
+{
+"answer": "Exatlón Estados Unidos",
+"value": 1055,
+"source": "Exatlón_Estados_Unidos"
+},
+{
+"answer": "Legally Blonde: The Musical – The Search for Elle Woods",
+"value": 1050,
+"source": "Legally_Blonde:_The_Musical:_The_Search_for_Elle_Woods"
+},
+{
+"answer": "Alter Ego",
+"value": 1036,
+"source": "Alter_Ego_(TV_series)"
+},
+{
+"answer": "The Anonymous",
+"value": 676,
+"source": "The_Anonymous"
+},
+{
+"answer": "Work of Art",
+"value": 774,
+"source": "Work_of_Art:_The_Next_Great_Artist"
+},
+{
+"answer": "Splash",
+"value": 1020,
+"source": "Splash!_(British_TV_series)"
+},
+{
+"answer": "Call Me Mother",
+"value": 1001,
+"source": "Call_Me_Mother"
+},
+{
+"answer": "Supermodel Me",
+"value": 986,
+"source": "Supermodel_Me"
+},
+{
+"answer": "Boy Meets Boy",
+"value": 980,
+"source": "Boy_Meets_Boy_(TV_series)"
+},
+{
+"answer": "Ultimate Survival Alaska",
+"value": 954,
+"source": "Ultimate_Survival_Alaska"
+},
+{
+"answer": "I Want to Work for Diddy",
+"value": 938,
+"source": "I_Want_to_Work_for_Diddy"
+},
+{
+"answer": "Siren: Survive the Island",
+"value": 935,
+"source": "Siren:_Survive_the_Island"
+},
+{
+"answer": "Win the Wilderness",
+"value": 926,
+"source": "Win_the_Wilderness:_Alaska"
+},
+{
+"answer": "America's Most Smartest Model",
+"value": 914,
+"source": "America's_Most_Smartest_Model"
+},
+{
+"answer": "Clipped",
+"value": 894,
+"source": "Clipped_(TV_series)"
+},
+{
+"answer": "Yes, Chef!",
+"value": 890,
+"source": "Yes,_Chef!"
+},
+{
+"answer": "American Grit",
+"value": 858,
+"source": "American_Grit"
+},
+{
+"answer": "Battle of the Blades",
+"value": 881,
+"source": "Battle_of_the_Blades"
+},
+{
+"answer": "Steve Austin's Broken Skull Challenge",
+"value": 872,
+"source": "Steve_Austin's_Broken_Skull_Challenge"
+},
+{
+"answer": "Hulk Hogan's Celebrity Championship Wrestling",
+"value": 848,
+"source": "Hulk_Hogan's_Celebrity_Championship_Wrestling"
+},
+{
+"answer": "The Snake",
+"value": 846,
+"source": "The_Snake_(TV_series)"
+},
+{
+"answer": "Drag Race Holland",
+"value": 824,
+"source": "Drag_Race_Holland"
+},
+{
+"answer": "Baking It",
+"value": 812,
+"source": "Baking_It"
+},
+{
+"answer": "Pirate Master",
+"value": 807,
+"source": "Pirate_Master"
+},
+{
+"answer": "Project Runway: Junior",
+"value": 785,
+"source": "Project_Runway:_Junior"
+},
+{
+"answer": "Got to Dance",
+"value": 736,
+"source": "Got_to_Dance"
+},
+{
+"answer": "Drag Race Brasil",
+"value": 735,
+"source": "Drag_Race_Brasil"
+},
+{
+"answer": "For the Love of Ray J",
+"value": 726,
+"source": "For_the_Love_of_Ray_J"
+},
+{
+"answer": "Forged in Fire: Knife or Death",
+"value": 707,
+"source": "Knife_or_Death"
+},
+{
+"answer": "Snack vs. Chef",
+"value": 704,
+"source": "Snack_vs._Chef"
+},
+{
+"answer": "Supermarket Stakeout",
+"value": 698,
+"source": "Supermarket_Stakeout"
+},
+{
+"answer": "The Amazing Race Asia",
+"value": 680,
+"source": "The_Amazing_Race_Asia"
+},
+{
+"answer": "Bad Girls All-star Battle",
+"value": 707,
+"source": "Bad_Girls_All-Star_Battle"
+},
+{
+"answer": "Sunday Best",
+"value": 639,
+"source": "Sunday_Best_(American_TV_series)"
+},
+{
+"answer": "Under the Gunn",
+"value": 631,
+"source": "Under_the_Gunn"
+},
+{
+"answer": "Cake Boss: Next Great Baker",
+"value": 618,
+"source": "Next_Great_Baker"
+},
+{
+"answer": "For Love or Money",
+"value": 615,
+"source": "For_Love_or_Money_(American_TV_series)"
+},
+{
+"answer": "Top Chef Junior",
+"value": 609,
+"source": "Top_Chef_Junior"
+},
+{
+"answer": "Survivor New Zealand",
+"value": 593,
+"source": "Survivor_NZ"
+},
+{
+"answer": "Bring the Funny",
+"value": 792,
+"source": "Bring_the_Funny"
+},
+{
+"answer": "Opposite Worlds",
+"value": 569,
+"source": "Opposite_Worlds"
+},
+{
+"answer": "Combat Missions",
+"value": 567,
+"source": "Combat_Missions"
+},
+{
+"answer": "Pussycat Dolls Present: The Search for the Next Doll",
+"value": 845,
+"source": "Pussycat_Dolls_Present:_The_Search_for_the_Next_Doll"
+},
+{
+"answer": "Best Baker in America",
+"value": 562,
+"source": "Best_Baker_in_America"
+},
+{
+"answer": "Top Design",
+"value": 312,
+"source": "Top_Design"
+},
+{
+"answer": "Frank the Entertainer in a Basement Affair",
+"value": 549,
+"source": "Frank_the_Entertainer_in_a_Basement_Affair"
+},
+{
+"answer": "The Pussycat Dolls Present: Girlicious",
+"value": 542,
+"source": "Pussycat_Dolls_Present:_Girlicious"
+},
+{
+"answer": "Canada's Worst Handyman",
+"value": 533,
+"source": "Canada's_Worst_Handyman"
+},
+{
+"answer": "Sing Your Face Off",
+"value": 530,
+"source": "Sing_Your_Face_Off"
+},
+{
+"answer": "Canada's Next Top Model",
+"value": 529,
+"source": "Canada's_Next_Top_Model"
+},
+{
+"answer": "Mad Mad House",
+"value": 526,
+"source": "Mad_Mad_House"
+},
+{
+"answer": "Battle of the Network Reality Stars",
+"value": 526,
+"source": "Battle_of_the_Network_Reality_Stars"
+},
+{
+"answer": "Top Chef: Just Desserts",
+"value": 525,
+"source": "Top_Chef:_Just_Desserts"
+},
+{
+"answer": "Treasure Hunters",
+"value": 523,
+"source": "Treasure_Hunters_(TV_series)"
+},
+{
+"answer": "Make Me a Supermodel",
+"value": 371,
+"source": "Make_Me_a_Supermodel_(American_TV_series)"
+},
+{
+"answer": "Buddy Games",
+"value": 508,
+"source": "Buddy_Games_(TV_series)"
+},
+{
+"answer": "Iron Chef Gauntlet",
+"value": 506,
+"source": "Iron_Chef_Gauntlet"
+},
+{
+"answer": "Come Dance with Me",
+"value": 491,
+"source": "Come_Dance_with_Me_(TV_series)"
+},
+{
+"answer": "Hellevator",
+"value": 488,
+"source": "Hellevator"
+},
+{
+"answer": "America's Most Talented Kid",
+"value": 483,
+"source": "America's_Most_Talented_Kid"
+},
+{
+"answer": "The Great Interior Design Challenge",
+"value": 476,
+"source": "The_Great_Interior_Design_Challenge"
+},
+{
+"answer": "13: Fear Is Real",
+"value": 460,
+"source": "13:_Fear_Is_Real"
+},
+{
+"answer": "Jim Henson's Creature Shop Challenge",
+"value": 457,
+"source": "Jim_Henson's_Creature_Shop_Challenge"
+},
+{
+"answer": "Domino Masters",
+"value": 456,
+"source": "Domino_Masters"
+},
+{
+"answer": "On the Lot",
+"value": 581,
+"source": "On_the_Lot"
+},
+{
+"answer": "Ready for Love",
+"value": 449,
+"source": "Ready_for_Love_(TV_series)"
+},
+{
+"answer": "Skating with Celebrities",
+"value": 448,
+"source": "Skating_with_Celebrities"
+},
+{
+"answer": "The Bachelor Winter Games",
+"value": 447,
+"source": "The_Bachelor_Winter_Games"
+},
+{
+"answer": "Bachelor in Paradise Australia",
+"value": 441,
+"source": "Bachelor_in_Paradise_(Australian_TV_series)"
+},
+{
+"answer": "Killer Camp",
+"value": 435,
+"source": "Killer_Camp"
+},
+{
+"answer": "Moolah Beach",
+"value": 425,
+"source": "Moolah_Beach"
+},
+{
+"answer": "Child Genius",
+"value": 425,
+"source": "Child_Genius_(American_TV_series)"
+},
+{
+"answer": "Stars Earn Stripes",
+"value": 423,
+"source": "Stars_Earn_Stripes"
+},
+{
+"answer": "Grease Is the Word",
+"value": 414,
+"source": "Grease_Is_the_Word"
+},
+{
+"answer": "Sweet Genius",
+"value": 409,
+"source": "Sweet_Genius"
+},
+{
+"answer": "Estate of Panic",
+"value": 407,
+"source": "Estate_of_Panic"
+},
+{
+"answer": "So You Think You Can Dance Australia",
+"value": 405,
+"source": "So_You_Think_You_Can_Dance_Australia"
+},
+{
+"answer": "Dream Job",
+"value": 404,
+"source": "Dream_Job"
+},
+{
+"answer": "Best Ink",
+"value": 367,
+"source": "Best_Ink"
+},
+{
+"answer": "Robot Combat League",
+"value": 364,
+"source": "Robot_Combat_League"
+},
+{
+"answer": "The Cougar",
+"value": 362,
+"source": "The_Cougar_(TV_series)"
+},
+{
+"answer": "The Contender Asia",
+"value": 348,
+"source": "The_Contender_Asia"
+},
+{
+"answer": "The Bachelor Presents: Listen to Your Heart",
+"value": 346,
+"source": "The_Bachelor_Presents:_Listen_to_Your_Heart"
+},
+{
+"answer": "Platinum Hit",
+"value": 340,
+"source": "Platinum_Hit"
+},
+{
+"answer": "Fast Foodies",
+"value": 338,
+"source": "Fast_Foodies"
+},
+{
+"answer": "The Ultimate Surfer",
+"value": 336,
+"source": "The_Ultimate_Surfer"
+},
+{
+"answer": "Unan1mous",
+"value": 207,
+"source": "Unan1mous"
+},
+{
+"answer": "4th and Long",
+"value": 326,
+"source": "4th_and_Long"
+},
+{
+"answer": "Dance War: Bruno vs. Carrie Ann",
+"value": 324,
+"source": "Dance_War:_Bruno_vs._Carrie_Ann"
+},
+{
+"answer": "The Bachelor Canada",
+"value": 323,
+"source": "The_Bachelor_Canada"
+},
+{
+"answer": "Fashion Star",
+"value": 310,
+"source": "Fashion_Star"
+},
+{
+"answer": "Chopped Canada",
+"value": 309,
+"source": "Chopped_Canada"
+},
+{
+"answer": "The Rebel Billionaire: Branson's Quest for the Best",
+"value": 309,
+"source": "The_Rebel_Billionaire:_Branson's_Quest_for_the_Best"
+},
+{
+"answer": "She's Got the Look",
+"value": 300,
+"source": "She's_Got_the_Look"
+},
+{
+"answer": "The Next Great American Band",
+"value": 296,
+"source": "The_Next_Great_American_Band"
+},
+{
+"answer": "Gone Country",
+"value": 291,
+"source": "Gone_Country_(TV_series)"
+},
+{
+"answer": "Love in the Wild",
+"value": 290,
+"source": "Love_in_the_Wild"
+},
+{
+"answer": "Harry Potter: Wizards of Baking",
+"value": 287,
+"source": "Harry_Potter:_Wizards_of_Baking"
+},
+{
+"answer": "Can You Duet",
+"value": 217,
+"source": "Can_You_Duet"
+},
+{
+"answer": "The Courtship",
+"value": 286,
+"source": "The_Courtship"
+},
+{
+"answer": "Worst Bakers in America",
+"value": 283,
+"source": "Worst_Bakers_in_America"
+},
+{
+"answer": "So You Think You Can Dance Canada",
+"value": 281,
+"source": "So_You_Think_You_Can_Dance_Canada"
+},
+{
+"answer": "Momma's Boys",
+"value": 281,
+"source": "Momma's_Boys"
+},
+{
+"answer": "Fat March",
+"value": 281,
+"source": "Fat_March"
+},
+{
+"answer": "Ellen's Next Great Designer",
+"value": 280,
+"source": "Ellen's_Next_Great_Designer"
+},
+{
+"answer": "Around the World in 80 Plates",
+"value": 272,
+"source": "Around_the_World_in_80_Plates"
+},
+{
+"answer": "Duets",
+"value": 270,
+"source": "Duets_(TV_series)"
+},
+{
+"answer": "Capture",
+"value": 260,
+"source": "Capture_(TV_series)"
+},
+{
+"answer": "Twin Love",
+"value": 259,
+"source": "Twin_Love"
+},
+{
+"answer": "Celebrity Circus",
+"value": 257,
+"source": "Celebrity_Circus_(American_TV_series)"
+},
+{
+"answer": "The Law Firm",
+"value": 252,
+"source": "The_Law_Firm"
+},
+{
+"answer": "The Influencer",
+"value": 252,
+"source": "The_Influencer"
+},
+{
+"answer": "America's Next Great Restaurant",
+"value": 250,
+"source": "America's_Next_Great_Restaurant"
+},
+{
+"answer": "The Fashion Show",
+"value": 244,
+"source": "The_Fashion_Show_(American_TV_series)"
+},
+{
+"answer": "Mr. Personality",
+"value": 244,
+"source": "Mr._Personality"
+},
+{
+"answer": "The Great American Recipe",
+"value": 243,
+"source": "The_Great_American_Recipe"
+},
+{
+"answer": "Clash of the Choirs",
+"value": 243,
+"source": "Clash_of_the_Choirs"
+},
+{
+"answer": "Age of Love",
+"value": 243,
+"source": "Age_of_Love_(TV_series)"
+},
+{
+"answer": "The Real Dirty Dancing",
+"value": 230,
+"source": "The_Real_Dirty_Dancing_(American_TV_series)"
+},
+{
+"answer": "Canada's Smartest Person",
+"value": 225,
+"source": "Canada's_Smartest_Person"
+},
+{
+"answer": "The Next Action Star",
+"value": 222,
+"source": "Next_Action_Star"
+},
+{
+"answer": "The Winner Is",
+"value": 214,
+"source": "The_Winner_Is"
+},
+{
+"answer": "Live to Dance",
+"value": 214,
+"source": "Live_to_Dance"
+},
+{
+"answer": "The Chopping Block",
+"value": 208,
+"source": "The_Chopping_Block_(American_TV_series)"
+},
+{
+"answer": "Who Wants to Marry My Dad?",
+"value": 207,
+"source": "Who_Wants_to_Marry_My_Dad?"
+},
+{
+"answer": "The Starlet",
+"value": 207,
+"source": "The_Starlet"
+},
+{
+"answer": "Million Dollar Mile",
+"value": 204,
+"source": "Million_Dollar_Mile"
+},
+{
+"answer": "Styled to Rock",
+"value": 202,
+"source": "Styled_to_Rock_(American_TV_series)"
+},
+{
+"answer": "America's Top Dog",
+"value": 193,
+"source": "America's_Top_Dog"
+},
+{
+"answer": "Pooch Perfect",
+"value": 188,
+"source": "Pooch_Perfect"
+},
+{
+"answer": "Coupled",
+"value": 178,
+"source": "Coupled"
+},
+{
+"answer": "America's Toughest Jobs",
+"value": 176,
+"source": "America's_Toughest_Jobs"
+},
+{
+"answer": "Cosplay Melee",
+"value": 160,
+"source": "Cosplay_Melee"
+},
+{
+"answer": "Step It Up and Dance",
+"value": 153,
+"source": "Step_It_Up_and_Dance"
+},
+{
+"answer": "Spartan: Ultimate Team Challenge",
+"value": 148,
+"source": "Spartan:_Ultimate_Team_Challenge"
+},
+{
+"answer": "The Benefactor",
+"value": 146,
+"source": "The_Benefactor_(TV_series)"
+},
+{
+"answer": "The Littlest Groom",
+"value": 146,
+"source": "The_Littlest_Groom"
+},
+{
+"answer": "More to Love",
+"value": 138,
+"source": "More_to_Love"
+},
+{
+"answer": "The Next: Fame Is at Your Doorstep",
+"value": 134,
+"source": "The_Next:_Fame_Is_at_Your_Doorstep"
+},
+{
+"answer": "Greatest American Dog",
+"value": 133,
+"source": "Greatest_American_Dog"
+},
+{
+"answer": "Fight Master: Bellator MMA",
+"value": 131,
+"source": "Fight_Master:_Bellator_MMA"
+},
+{
+"answer": "Cosmic Love",
+"value": 127,
+"source": "Cosmic_Love_(TV_series)"
+},
+{
+"answer": "Launch My Line",
+"value": 124,
+"source": "Launch_My_Line"
+},
+{
+"answer": "Superstars of Dance",
+"value": 123,
+"source": "Superstars_of_Dance"
+},
+{
+"answer": "Groomer Has It",
+"value": 122,
+"source": "Groomer_Has_It"
+},
+{
+"answer": "Brother vs. Brother",
+"value": 114,
+"source": "Brother_vs._Brother"
+},
+{
+"answer": "Project Accessory",
+"value": 107,
+"source": "Project_Accessory"
+},
+{
+"answer": "Haute Dog",
+"value": 100,
+"source": "Haute_Dog"
+},
+{
+"answer": "The Shot",
+"value": 68,
+"source": "The_Shot_(TV_series)"
+},
+{
+"answer": "Craft Wars",
+"value": 67,
+"source": "Craft_Wars"
+},
+{
+"answer": "Kitchen Casino",
+"value": 61,
+"source": "Kitchen_Casino"
+},
+{
+"answer": "Recipe for Deception",
+"value": 50,
+"source": "Recipe_for_Deception"
+}
+]
+}

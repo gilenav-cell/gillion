@@ -1,0 +1,1426 @@
+{
+"question": "Name a famous person or character named Chris or Christopher",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Chris Pratt",
+"value": 318953,
+"source": "Chris_Pratt"
+},
+{
+"answer": "Chris Hemsworth",
+"value": 250496,
+"source": "Chris_Hemsworth"
+},
+{
+"answer": "Chris Evans",
+"value": 195381,
+"source": "Chris_Evans_(actor)"
+},
+{
+"answer": "Chris Brown",
+"value": 153021,
+"source": "Chris_Brown"
+},
+{
+"answer": "Christopher Columbus",
+"value": 176482,
+"source": "Christopher_Columbus"
+},
+{
+"answer": "Chris Rock",
+"value": 97937,
+"source": "Chris_Rock"
+},
+{
+"answer": "Christopher Nolan",
+"value": 467468,
+"source": "Christopher_Nolan"
+},
+{
+"answer": "Chris Pine",
+"value": 107526,
+"source": "Chris_Pine"
+},
+{
+"answer": "Chris Farley",
+"value": 106588,
+"source": "Chris_Farley"
+},
+{
+"answer": "Chris Martin",
+"value": 129630,
+"source": "Chris_Martin"
+},
+{
+"answer": "Christopher Walken",
+"value": 156568,
+"source": "Christopher_Walken"
+},
+{
+"answer": "Chris Paul",
+"value": 72986,
+"source": "Chris_Paul"
+},
+{
+"answer": "Christopher Reeve",
+"value": 134441,
+"source": "Christopher_Reeve"
+},
+{
+"answer": "Chris Hansen",
+"value": 468484,
+"source": "Chris_Hansen"
+},
+{
+"answer": "Chris Stapleton",
+"value": 67945,
+"source": "Chris_Stapleton"
+},
+{
+"answer": "Chris Tucker",
+"value": 72115,
+"source": "Chris_Tucker"
+},
+{
+"answer": "Christopher Lloyd",
+"value": 127998,
+"source": "Christopher_Lloyd"
+},
+{
+"answer": "Chris Cornell",
+"value": 227235,
+"source": "Chris_Cornell"
+},
+{
+"answer": "Chris O'Donnell",
+"value": 80832,
+"source": "Chris_O'Donnell"
+},
+{
+"answer": "Chris Kyle",
+"value": 179393,
+"source": "Chris_Kyle"
+},
+{
+"answer": "Chris Meloni",
+"value": 63692,
+"source": "Christopher_Meloni"
+},
+{
+"answer": "Chris Christie",
+"value": 27156,
+"source": "Chris_Christie"
+},
+{
+"answer": "Chris Bosh",
+"value": 37573,
+"source": "Chris_Bosh"
+},
+{
+"answer": "Chris Kattan",
+"value": 50686,
+"source": "Chris_Kattan"
+},
+{
+"answer": "Chris Noth",
+"value": 54619,
+"source": "Chris_Noth"
+},
+{
+"answer": "Christopher Lee",
+"value": 173677,
+"source": "Christopher_Lee"
+},
+{
+"answer": "Chris Berman",
+"value": 35784,
+"source": "Chris_Berman"
+},
+{
+"answer": "Chris Cuomo",
+"value": 20138,
+"source": "Chris_Cuomo"
+},
+{
+"answer": "Christopher Plummer",
+"value": 122525,
+"source": "Christopher_Plummer"
+},
+{
+"answer": "Christopher Robin",
+"value": 18368,
+"source": "Christopher_Robin_(film)"
+},
+{
+"answer": "Chris Jericho",
+"value": 57274,
+"source": "Chris_Jericho"
+},
+{
+"answer": "Notorious B.I.G. (Christopher Wallace)",
+"value": 140693,
+"source": "The_Notorious_B.I.G."
+},
+{
+"answer": "Chris Webber",
+"value": 23502,
+"source": "Chris_Webber"
+},
+{
+"answer": "Chris Kirkpatrick",
+"value": 25689,
+"source": "Chris_Kirkpatrick"
+},
+{
+"answer": "Chris Evert",
+"value": 34004,
+"source": "Chris_Evert"
+},
+{
+"answer": "Christopher Mintz-Plasse",
+"value": 64285,
+"source": "Christopher_Mintz-Plasse"
+},
+{
+"answer": "Chris Sale",
+"value": 39682,
+"source": "Chris_Sale"
+},
+{
+"answer": "Chris Daughtry",
+"value": 22453,
+"source": "Chris_Daughtry"
+},
+{
+"answer": "Chris Parnell",
+"value": 39703,
+"source": "Chris_Parnell"
+},
+{
+"answer": "Chris Elliott",
+"value": 68260,
+"source": "Chris_Elliott"
+},
+{
+"answer": "Cris Collinsworth",
+"value": 18627,
+"source": "Cris_Collinsworth"
+},
+{
+"answer": "Chris Cooper",
+"value": 56882,
+"source": "Chris_Cooper"
+},
+{
+"answer": "Chris Messina",
+"value": 48713,
+"source": "Chris_Messina"
+},
+{
+"answer": "Christopher Moltisanti",
+"value": 31989,
+"source": "Christopher_Moltisanti"
+},
+{
+"answer": "Chris Isaak",
+"value": 61264,
+"source": "Chris_Isaak"
+},
+{
+"answer": "Christopher Guest",
+"value": 94010,
+"source": "Christopher_Guest"
+},
+{
+"answer": "Chris Klein",
+"value": 37946,
+"source": "Chris_Klein_(actor)"
+},
+{
+"answer": "Christopher Cross",
+"value": 68707,
+"source": "Christopher_Cross"
+},
+{
+"answer": "Christopher McDonald",
+"value": 69366,
+"source": "Christopher_McDonald"
+},
+{
+"answer": "Chris Hayes",
+"value": 19582,
+"source": "Chris_Hayes"
+},
+{
+"answer": "Chris Hardwick",
+"value": 28032,
+"source": "Chris_Hardwick"
+},
+{
+"answer": "Chris McCandless",
+"value": 68993,
+"source": "Chris_McCandless"
+},
+{
+"answer": "Criss Angel",
+"value": 18284,
+"source": "Criss_Angel"
+},
+{
+"answer": "Chris Robinson",
+"value": 42200,
+"source": "Chris_Robinson_(singer)"
+},
+{
+"answer": "Chris Gardner",
+"value": 54395,
+"source": "Chris_Gardner"
+},
+{
+"answer": "Chris Colfer",
+"value": 25339,
+"source": "Chris_Colfer"
+},
+{
+"answer": "Chris Wallace",
+"value": 12871,
+"source": "Chris_Wallace"
+},
+{
+"answer": "Christopher Abbott",
+"value": 270635,
+"source": "Christopher_Abbott"
+},
+{
+"answer": "Chris Harrison",
+"value": 5968,
+"source": "Chris_Harrison"
+},
+{
+"answer": "Chris Griffin",
+"value": 6104,
+"source": "Chris_Griffin"
+},
+{
+"answer": "Chris O'Dowd",
+"value": 88806,
+"source": "Chris_O'Dowd"
+},
+{
+"answer": "Christopher Masterson",
+"value": 74754,
+"source": "Christopher_Masterson"
+},
+{
+"answer": "Chris Johnson",
+"value": 30755,
+"source": "Chris_Johnson_(running_back)"
+},
+{
+"answer": "Chris Matthews",
+"value": 8888,
+"source": "Chris_Matthews"
+},
+{
+"answer": "Chris Penn",
+"value": 67659,
+"source": "Chris_Penn"
+},
+{
+"answer": "Chris Young",
+"value": 7131,
+"source": "Chris_Young_(actor)"
+},
+{
+"answer": "Christopher Eccleston",
+"value": 61987,
+"source": "Christopher_Eccleston"
+},
+{
+"answer": "Chris Columbus",
+"value": 55482,
+"source": "Chris_Columbus_(filmmaker)"
+},
+{
+"answer": "Chris D'Elia",
+"value": 41425,
+"source": "Chris_D'Elia"
+},
+{
+"answer": "Chris Diamantopoulos",
+"value": 38925,
+"source": "Chris_Diamantopoulos"
+},
+{
+"answer": "Christopher Luxon",
+"value": 36290,
+"source": "Christopher_Luxon"
+},
+{
+"answer": "Chris Gotterup",
+"value": 36034,
+"source": "Chris_Gotterup"
+},
+{
+"answer": "Chris Long",
+"value": 16195,
+"source": "Chris_Long"
+},
+{
+"answer": "Chris Tomlin",
+"value": 11940,
+"source": "Chris_Tomlin"
+},
+{
+"answer": "Chris Traeger",
+"value": 3373,
+"source": "Chris_Traeger"
+},
+{
+"answer": "Chris Bauer",
+"value": 32709,
+"source": "Chris_Bauer"
+},
+{
+"answer": "Chris Sarandon",
+"value": 67163,
+"source": "Chris_Sarandon"
+},
+{
+"answer": "Chris Rea",
+"value": 31652,
+"source": "Chris_Rea"
+},
+{
+"answer": "Chris Wood",
+"value": 30115,
+"source": "Chris_Wood_(footballer,_born_1991)"
+},
+{
+"answer": "Chris Pontius",
+"value": 29650,
+"source": "Chris_Pontius"
+},
+{
+"answer": "Chris Packham",
+"value": 28050,
+"source": "Chris_Packham"
+},
+{
+"answer": "Chris Redd",
+"value": 8203,
+"source": "Chris_Redd"
+},
+{
+"answer": "Chris LeDoux",
+"value": 11042,
+"source": "Chris_LeDoux"
+},
+{
+"answer": "Chris Henry",
+"value": 26438,
+"source": "Chris_Henry_(wide_receiver)"
+},
+{
+"answer": "Christopher Hitchens",
+"value": 73555,
+"source": "Christopher_Hitchens"
+},
+{
+"answer": "Chris Olave",
+"value": 16029,
+"source": "Chris_Olave"
+},
+{
+"answer": "Chris Marquette",
+"value": 26283,
+"source": "Chris_Marquette"
+},
+{
+"answer": "Chris Appleton",
+"value": 25300,
+"source": "Chris_Appleton"
+},
+{
+"answer": "Christopher Knight",
+"value": 24496,
+"source": "Christopher_Knight_(actor)"
+},
+{
+"answer": "Chris Mullin",
+"value": 16577,
+"source": "Chris_Mullin"
+},
+{
+"answer": "Chris Lowell",
+"value": 23845,
+"source": "Chris_Lowell"
+},
+{
+"answer": "Chris de Burgh",
+"value": 23431,
+"source": "Chris_de_Burgh"
+},
+{
+"answer": "Chris Smalling",
+"value": 23233,
+"source": "Chris_Smalling"
+},
+{
+"answer": "Chris Fleming",
+"value": 22368,
+"source": "Chris_Fleming_(comedian)"
+},
+{
+"answer": "Chris Weidman",
+"value": 21524,
+"source": "Chris_Weidman"
+},
+{
+"answer": "Chris Morris",
+"value": 21111,
+"source": "Chris_Morris_(satirist)"
+},
+{
+"answer": "Chris Carrabba",
+"value": 9621,
+"source": "Chris_Carrabba"
+},
+{
+"answer": "Chris Shiflett",
+"value": 19931,
+"source": "Chris_Shiflett"
+},
+{
+"answer": "Chris Van Hollen",
+"value": 50219,
+"source": "Chris_Van_Hollen"
+},
+{
+"answer": "Chris Sullivan",
+"value": 19643,
+"source": "Chris_Sullivan_(actor)"
+},
+{
+"answer": "Chris Hadfield",
+"value": 11094,
+"source": "Chris_Hadfield"
+},
+{
+"answer": "Chris Carter",
+"value": 12578,
+"source": "Chris_Carter_(screenwriter)"
+},
+{
+"answer": "Chris Kamara",
+"value": 19313,
+"source": "Chris_Kamara"
+},
+{
+"answer": "Chris Eubank",
+"value": 18674,
+"source": "Chris_Eubank"
+},
+{
+"answer": "Chris Lowe",
+"value": 17499,
+"source": "Chris_Lowe"
+},
+{
+"answer": "Chris Murphy",
+"value": 32216,
+"source": "Chris_Murphy"
+},
+{
+"answer": "Chris Gayle",
+"value": 17440,
+"source": "Chris_Gayle"
+},
+{
+"answer": "Chris Chelios",
+"value": 14518,
+"source": "Chris_Chelios"
+},
+{
+"answer": "Chris Squire",
+"value": 16615,
+"source": "Chris_Squire"
+},
+{
+"answer": "Chris Barrie",
+"value": 16229,
+"source": "Chris_Barrie"
+},
+{
+"answer": "Chris Tarrant",
+"value": 15472,
+"source": "Chris_Tarrant"
+},
+{
+"answer": "Chris Andersen",
+"value": 12842,
+"source": "Chris_Andersen"
+},
+{
+"answer": "Chris Janson",
+"value": 6525,
+"source": "Chris_Janson"
+},
+{
+"answer": "Chris Distefano",
+"value": 15340,
+"source": "Chris_Distefano"
+},
+{
+"answer": "Christopher Paolini",
+"value": 15272,
+"source": "Christopher_Paolini"
+},
+{
+"answer": "Chris Lane",
+"value": 2587,
+"source": "Chris_Lane"
+},
+{
+"answer": "Chris Sutton",
+"value": 15078,
+"source": "Chris_Sutton"
+},
+{
+"answer": "Chris Jones",
+"value": 11328,
+"source": "Chris_Jones_(defensive_tackle,_born_1994)"
+},
+{
+"answer": "Chris Wolstenholme",
+"value": 15004,
+"source": "Chris_Wolstenholme"
+},
+{
+"answer": "Chris Lilley",
+"value": 14741,
+"source": "Chris_Lilley_(comedian)"
+},
+{
+"answer": "Chris Potter",
+"value": 14724,
+"source": "Chris_Potter_(actor)"
+},
+{
+"answer": "Saint Christopher",
+"value": 37897,
+"source": "Saint_Christopher"
+},
+{
+"answer": "Chris Eubank Jr.",
+"value": 14698,
+"source": "Chris_Eubank_Jr"
+},
+{
+"answer": "Christopher Marlowe",
+"value": 32134,
+"source": "Christopher_Marlowe"
+},
+{
+"answer": "Chris Stein",
+"value": 14676,
+"source": "Chris_Stein"
+},
+{
+"answer": "Chris Godwin",
+"value": 10066,
+"source": "Chris_Godwin"
+},
+{
+"answer": "Chris Simms",
+"value": 10929,
+"source": "Chris_Simms"
+},
+{
+"answer": "Chris Thile",
+"value": 13910,
+"source": "Chris_Thile"
+},
+{
+"answer": "Chris Frantz",
+"value": 13834,
+"source": "Chris_Frantz"
+},
+{
+"answer": "Chris Sanders",
+"value": 13592,
+"source": "Chris_Sanders"
+},
+{
+"answer": "Chris Coons",
+"value": 21350,
+"source": "Chris_Coons"
+},
+{
+"answer": "Chris Williams",
+"value": 13582,
+"source": "Chris_Williams_(actor)"
+},
+{
+"answer": "Chris Sununu",
+"value": 22932,
+"source": "Chris_Sununu"
+},
+{
+"answer": "Chris Waddle",
+"value": 13230,
+"source": "Chris_Waddle"
+},
+{
+"answer": "Chris Pronger",
+"value": 10456,
+"source": "Chris_Pronger"
+},
+{
+"answer": "Chris Crocker",
+"value": 12827,
+"source": "Cara_Cunningham"
+},
+{
+"answer": "Chris Froome",
+"value": 12909,
+"source": "Chris_Froome"
+},
+{
+"answer": "Chris Blackwell",
+"value": 12820,
+"source": "Chris_Blackwell"
+},
+{
+"answer": "Chris Lemmon",
+"value": 12418,
+"source": "Chris_Lemmon"
+},
+{
+"answer": "Christopher Williams",
+"value": 12191,
+"source": "Christopher_Williams_(singer)"
+},
+{
+"answer": "DJ Premier",
+"value": 12066,
+"source": "DJ_Premier"
+},
+{
+"answer": "Christopher Massey",
+"value": 11927,
+"source": "Christopher_Massey"
+},
+{
+"answer": "Chris Richards",
+"value": 11910,
+"source": "Chris_Richards_(soccer)"
+},
+{
+"answer": "Chris Roberts",
+"value": 11841,
+"source": "Chris_Roberts_(video_game_developer)"
+},
+{
+"answer": "Chris Hoy",
+"value": 11274,
+"source": "Chris_Hoy"
+},
+{
+"answer": "Chris Moyles",
+"value": 10639,
+"source": "Chris_Moyles"
+},
+{
+"answer": "Chris Kilmore",
+"value": null,
+"source": null
+},
+{
+"answer": "Chris Hillman",
+"value": 10472,
+"source": "Chris_Hillman"
+},
+{
+"answer": "Chris Barnes",
+"value": 10330,
+"source": "Chris_Barnes_(musician)"
+},
+{
+"answer": "Chris Redfield",
+"value": 14241,
+"source": "Chris_Redfield"
+},
+{
+"answer": "Chris Avellone",
+"value": 10298,
+"source": "Chris_Avellone"
+},
+{
+"answer": "Christopher Daniels",
+"value": 10127,
+"source": "Christopher_Daniels"
+},
+{
+"answer": "Chris Davis",
+"value": 8551,
+"source": "Chris_Davis_(baseball)"
+},
+{
+"answer": "Chris Weitz",
+"value": 9778,
+"source": "Chris_Weitz"
+},
+{
+"answer": "Christopher Wray",
+"value": 9734,
+"source": "Christopher_A._Wray"
+},
+{
+"answer": "Chris Bell",
+"value": 8706,
+"source": "Chris_Bell_(wide_receiver)"
+},
+{
+"answer": "Chris Sawyer",
+"value": 8596,
+"source": "Chris_Sawyer"
+},
+{
+"answer": "Christopher Bell",
+"value": 8586,
+"source": "Christopher_Bell_(racing_driver)"
+},
+{
+"answer": "Chris Kreider",
+"value": 7344,
+"source": "Chris_Kreider"
+},
+{
+"answer": "Chris Moneymaker",
+"value": 8584,
+"source": "Chris_Moneymaker"
+},
+{
+"answer": "Chris Van Allsburg",
+"value": 8515,
+"source": "Chris_Van_Allsburg"
+},
+{
+"answer": "Chris Zylka",
+"value": 8432,
+"source": "Chris_Zylka"
+},
+{
+"answer": "Chris Finch",
+"value": 8425,
+"source": "Chris_Finch"
+},
+{
+"answer": "Chris Adler",
+"value": 8306,
+"source": "Chris_Adler"
+},
+{
+"answer": "Chris Dodd",
+"value": 13268,
+"source": "Chris_Dodd"
+},
+{
+"answer": "Chris Weinke",
+"value": 9509,
+"source": "Chris_Weinke"
+},
+{
+"answer": "Chris Claremont",
+"value": 8150,
+"source": "Chris_Claremont"
+},
+{
+"answer": "Chris Difford",
+"value": 8107,
+"source": "Chris_Difford"
+},
+{
+"answer": "Chris Renaud",
+"value": 7924,
+"source": "Chris_Renaud"
+},
+{
+"answer": "Chris Slade",
+"value": 7735,
+"source": "Chris_Slade"
+},
+{
+"answer": "Christopher Wren",
+"value": 13924,
+"source": "Christopher_Wren"
+},
+{
+"answer": "Chris Leben",
+"value": 7438,
+"source": "Chris_Leben"
+},
+{
+"answer": "Chris Wedge",
+"value": 7157,
+"source": "Chris_Wedge"
+},
+{
+"answer": "Chris Miller",
+"value": 6963,
+"source": "Chris_Miller_(animator)"
+},
+{
+"answer": "Chris Masters",
+"value": 6911,
+"source": "Chris_Masters"
+},
+{
+"answer": "Chris Boucher",
+"value": 6882,
+"source": "Chris_Boucher_(basketball)"
+},
+{
+"answer": "Chris Wondolowski",
+"value": 6730,
+"source": "Chris_Wondolowski"
+},
+{
+"answer": "Christopher Castile",
+"value": 6481,
+"source": "Christopher_Castile"
+},
+{
+"answer": "Chris Botti",
+"value": 6323,
+"source": "Chris_Botti"
+},
+{
+"answer": "Chris Gethard",
+"value": 6317,
+"source": "Chris_Gethard"
+},
+{
+"answer": "Chris Jansing",
+"value": 6215,
+"source": "Chris_Jansing"
+},
+{
+"answer": "Chris Byrd",
+"value": 6092,
+"source": "Chris_Byrd"
+},
+{
+"answer": "Chris Cooley",
+"value": 3463,
+"source": "Chris_Cooley"
+},
+{
+"answer": "Chris Sabin",
+"value": 6092,
+"source": "Chris_Sabin"
+},
+{
+"answer": "Chris Farlowe",
+"value": 6007,
+"source": "Chris_Farlowe"
+},
+{
+"answer": "Chris Bassitt",
+"value": 5863,
+"source": "Chris_Bassitt"
+},
+{
+"answer": "Christopher Kimball",
+"value": 5836,
+"source": "Christopher_Kimball"
+},
+{
+"answer": "Chris Makepeace",
+"value": 5804,
+"source": "Chris_Makepeace"
+},
+{
+"answer": "Chris Cunningham",
+"value": 5702,
+"source": "Chris_Cunningham"
+},
+{
+"answer": "Chris Webby",
+"value": 5677,
+"source": "Chris_Webby"
+},
+{
+"answer": "Chris Metzen",
+"value": 5669,
+"source": "Chris_Metzen"
+},
+{
+"answer": "Chris Olsen",
+"value": 5414,
+"source": "Chris_Olsen"
+},
+{
+"answer": "Chris Duarte",
+"value": 5365,
+"source": "Chris_Duarte_(basketball)"
+},
+{
+"answer": "Chris Broderick",
+"value": 5295,
+"source": "Chris_Broderick"
+},
+{
+"answer": "Chris Eubanks",
+"value": 5224,
+"source": "Christopher_Eubanks"
+},
+{
+"answer": "Chris Stuckmann",
+"value": 4991,
+"source": "Chris_Stuckmann"
+},
+{
+"answer": "Chris Buck",
+"value": 4943,
+"source": "Chris_Buck"
+},
+{
+"answer": "Chris Klieman",
+"value": 4834,
+"source": "Chris_Klieman"
+},
+{
+"answer": "Chris Rivers",
+"value": 4719,
+"source": "Chris_Rivers"
+},
+{
+"answer": "Chris Broussard",
+"value": 6167,
+"source": "Chris_Broussard"
+},
+{
+"answer": "Chris Marker",
+"value": 4652,
+"source": "Chris_Marker"
+},
+{
+"answer": "Chris Dreja",
+"value": 4514,
+"source": "Chris_Dreja"
+},
+{
+"answer": "Chris Petersen",
+"value": 4424,
+"source": "Chris_Petersen"
+},
+{
+"answer": "Chris Rose",
+"value": 4346,
+"source": "Chris_Rose"
+},
+{
+"answer": "Chris Spielman",
+"value": 5059,
+"source": "Chris_Spielman"
+},
+{
+"answer": "Chris McKay",
+"value": 4271,
+"source": "Chris_McKay"
+},
+{
+"answer": "Chris Kaman",
+"value": 4229,
+"source": "Chris_Kaman"
+},
+{
+"answer": "Chris Vrenna",
+"value": 4210,
+"source": "Chris_Vrenna"
+},
+{
+"answer": "Chris Taylor",
+"value": 4145,
+"source": "Chris_Taylor_(baseball)"
+},
+{
+"answer": "Chris Fowler",
+"value": 5437,
+"source": "Chris_Fowler"
+},
+{
+"answer": "Chris Carpenter",
+"value": 3746,
+"source": "Chris_Carpenter"
+},
+{
+"answer": "Chris Dudley",
+"value": 4041,
+"source": "Chris_Dudley"
+},
+{
+"answer": "Chris Drury",
+"value": 3897,
+"source": "Chris_Drury"
+},
+{
+"answer": "Chris Sharma",
+"value": 3827,
+"source": "Chris_Sharma"
+},
+{
+"answer": "Chris Cuthbert",
+"value": 3799,
+"source": "Chris_Cuthbert"
+},
+{
+"answer": "Chris Montez",
+"value": 3742,
+"source": "Chris_Montez"
+},
+{
+"answer": "Chris Buescher",
+"value": 3725,
+"source": "Chris_Buescher"
+},
+{
+"answer": "Chris Kirk",
+"value": 3920,
+"source": "Chris_Kirk"
+},
+{
+"answer": "Chris Collins",
+"value": 3711,
+"source": "Chris_Collins_(New_York_politician)"
+},
+{
+"answer": "Chris Hogan",
+"value": 3592,
+"source": "Chris_Hogan_(American_football)"
+},
+{
+"answer": "Chris Woakes",
+"value": 3517,
+"source": "Chris_Woakes"
+},
+{
+"answer": "Chris Carson",
+"value": 3377,
+"source": "Chris_Carson"
+},
+{
+"answer": "Chris Chandler",
+"value": 3339,
+"source": "Chris_Chandler_(American_football)"
+},
+{
+"answer": "Chris Osgood",
+"value": 3293,
+"source": "Chris_Osgood"
+},
+{
+"answer": "Chris Sabo",
+"value": 3235,
+"source": "Chris_Sabo"
+},
+{
+"answer": "Chris Russo",
+"value": 4189,
+"source": "Chris_Russo"
+},
+{
+"answer": "Chris Ballard",
+"value": 3153,
+"source": "Chris_Ballard_(American_football)"
+},
+{
+"answer": "Chris Doleman",
+"value": 3135,
+"source": "Chris_Doleman"
+},
+{
+"answer": "Chris Chambliss",
+"value": 3029,
+"source": "Chris_Chambliss"
+},
+{
+"answer": "Chris Leak",
+"value": 3679,
+"source": "Chris_Leak"
+},
+{
+"answer": "Chris Archer",
+"value": 2397,
+"source": "Chris_Archer"
+},
+{
+"answer": "Chris Harris Jr.",
+"value": 2939,
+"source": "Chris_Harris_Jr."
+},
+{
+"answer": "Chris Cagle",
+"value": 2909,
+"source": "Chris_Cagle"
+},
+{
+"answer": "Chris Algieri",
+"value": 2890,
+"source": "Chris_Algieri"
+},
+{
+"answer": "Chris Arreola",
+"value": 2672,
+"source": "Chris_Arreola"
+},
+{
+"answer": "Chris Myers",
+"value": 2602,
+"source": "Chris_Myers"
+},
+{
+"answer": "Chris Tanev",
+"value": 2479,
+"source": "Christopher_Tanev"
+},
+{
+"answer": "Chris Krebs",
+"value": 2410,
+"source": "Chris_Krebs"
+},
+{
+"answer": "Chris Ware",
+"value": 2394,
+"source": "Chris_Ware"
+},
+{
+"answer": "Chris Ferguson",
+"value": 2351,
+"source": "Chris_Ferguson"
+},
+{
+"answer": "Chris Boardman",
+"value": 2279,
+"source": "Chris_Boardman"
+},
+{
+"answer": "Chris Schenkel",
+"value": 2264,
+"source": "Chris_Schenkel"
+},
+{
+"answer": "Chris Lytle",
+"value": 2164,
+"source": "Chris_Lytle"
+},
+{
+"answer": "Chris Whitley",
+"value": 2131,
+"source": "Chris_Whitley"
+},
+{
+"answer": "Chris Travis",
+"value": 2122,
+"source": "Chris_Travis"
+},
+{
+"answer": "Chris Mortensen",
+"value": 2090,
+"source": "Chris_Mortensen"
+},
+{
+"answer": "Chris Paddack",
+"value": 2085,
+"source": "Chris_Paddack"
+},
+{
+"answer": "Chris Duhon",
+"value": 2026,
+"source": "Chris_Duhon"
+},
+{
+"answer": "Chris Knight",
+"value": 1932,
+"source": "Chris_Knight_(singer)"
+},
+{
+"answer": "Chris Phillips",
+"value": 1849,
+"source": "Chris_Phillips_(voice_actor)"
+},
+{
+"answer": "Chris Soules",
+"value": 1843,
+"source": "Chris_Soules"
+},
+{
+"answer": "Chris Barber",
+"value": 1836,
+"source": "Chris_Barber"
+},
+{
+"answer": "Chris Ivory",
+"value": 1833,
+"source": "Chris_Ivory"
+},
+{
+"answer": "Chris Hanburger",
+"value": 1827,
+"source": "Chris_Hanburger"
+},
+{
+"answer": "Chris Kunitz",
+"value": 1735,
+"source": "Chris_Kunitz"
+},
+{
+"answer": "Chris Iannetta",
+"value": 1729,
+"source": "Chris_Iannetta"
+},
+{
+"answer": "Chris DiMarco",
+"value": 1702,
+"source": "Chris_DiMarco"
+},
+{
+"answer": "Chris Chambers",
+"value": 1662,
+"source": "Chris_Chambers"
+},
+{
+"answer": "Christopher Newport",
+"value": 2354,
+"source": "Christopher_Newport"
+},
+{
+"answer": "Chris Cester",
+"value": 1606,
+"source": "Chris_Cester"
+},
+{
+"answer": "Chris Grier",
+"value": 1556,
+"source": "Chris_Grier"
+},
+{
+"answer": "Chris Beard",
+"value": 1499,
+"source": "Chris_Beard"
+},
+{
+"answer": "Chris Cheney",
+"value": 1499,
+"source": "Chris_Cheney"
+},
+{
+"answer": "Chris Mack",
+"value": 1462,
+"source": "Chris_Mack_(basketball)"
+},
+{
+"answer": "Chris Stamey",
+"value": 1414,
+"source": "Chris_Stamey"
+},
+{
+"answer": "Chris Santos",
+"value": 1247,
+"source": "Chris_Santos"
+},
+{
+"answer": "Chris Wilcox",
+"value": 1243,
+"source": "Chris_Wilcox"
+},
+{
+"answer": "Chris Bianco",
+"value": 1235,
+"source": "Chris_Bianco"
+},
+{
+"answer": "Chris Coghlan",
+"value": 1207,
+"source": "Chris_Coghlan"
+},
+{
+"answer": "Chris Licht",
+"value": 1105,
+"source": "Chris_Licht"
+},
+{
+"answer": "Chris Kenner",
+"value": 1077,
+"source": "Chris_Kenner"
+},
+{
+"answer": "Chris Morocco",
+"value": 1053,
+"source": "Chris_Morocco"
+},
+{
+"answer": "Chris Klemens",
+"value": null,
+"source": null
+},
+{
+"answer": "Chris Cosentino",
+"value": 1044,
+"source": "Chris_Cosentino"
+},
+{
+"answer": "Chris Neil",
+"value": 1038,
+"source": "Chris_Neil"
+},
+{
+"answer": "Christopher Parkening",
+"value": 983,
+"source": "Christopher_Parkening"
+},
+{
+"answer": "Chris Bachalo",
+"value": 946,
+"source": "Chris_Bachalo"
+},
+{
+"answer": "Chris Bandi",
+"value": null,
+"source": null
+},
+{
+"answer": "Chris Holtmann",
+"value": 808,
+"source": "Chris_Holtmann"
+},
+{
+"answer": "Chris Hoiles",
+"value": 638,
+"source": "Chris_Hoiles"
+},
+{
+"answer": "Chris Tillman",
+"value": 530,
+"source": "Chris_Tillman"
+},
+{
+"answer": "Chris Sembroski",
+"value": 528,
+"source": "Christopher_Sembroski"
+},
+{
+"answer": "Chris Jackson",
+"value": 434,
+"source": "Chris_Jackson_(wide_receiver)"
+},
+{
+"answer": "Chris Owings",
+"value": 329,
+"source": "Chris_Owings"
+}
+]
+}

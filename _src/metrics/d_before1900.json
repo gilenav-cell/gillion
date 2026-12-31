@@ -1,0 +1,3866 @@
+{
+"question": "Name a famous person from history who died before 1900",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Napoleon",
+"value": 382320,
+"source": "Napoleon"
+},
+{
+"answer": "George Washington",
+"value": 349899,
+"source": "George_Washington"
+},
+{
+"answer": "Cleopatra",
+"value": 648344,
+"source": "Cleopatra"
+},
+{
+"answer": "Abraham Lincoln",
+"value": 307106,
+"source": "Abraham_Lincoln"
+},
+{
+"answer": "William Shakespeare",
+"value": 274828,
+"source": "William_Shakespeare"
+},
+{
+"answer": "Jesus",
+"value": 253528,
+"source": "Jesus"
+},
+{
+"answer": "Alexander the Great",
+"value": 290677,
+"source": "Alexander_the_Great"
+},
+{
+"answer": "Julius Caesar",
+"value": 208135,
+"source": "Julius_Caesar"
+},
+{
+"answer": "Henry VIII",
+"value": 365707,
+"source": "Henry_VIII"
+},
+{
+"answer": "Queen Elizabeth I",
+"value": 289469,
+"source": "Elizabeth_I"
+},
+{
+"answer": "Genghis Khan",
+"value": 256701,
+"source": "Genghis_Khan"
+},
+{
+"answer": "Christopher Columbus",
+"value": 176482,
+"source": "Christopher_Columbus"
+},
+{
+"answer": "Thomas Jefferson",
+"value": 179144,
+"source": "Thomas_Jefferson"
+},
+{
+"answer": "Marie Antoinette",
+"value": 253270,
+"source": "Marie_Antoinette"
+},
+{
+"answer": "Isaac Newton",
+"value": 174551,
+"source": "Isaac_Newton"
+},
+{
+"answer": "Alexander Hamilton",
+"value": 195724,
+"source": "Alexander_Hamilton"
+},
+{
+"answer": "Benjamin Franklin",
+"value": 166033,
+"source": "Benjamin_Franklin"
+},
+{
+"answer": "Joan of Arc",
+"value": 172897,
+"source": "Joan_of_Arc"
+},
+{
+"answer": "Muhammad",
+"value": 206515,
+"source": "Muhammad"
+},
+{
+"answer": "Leonardo da Vinci",
+"value": 152526,
+"source": "Leonardo_da_Vinci"
+},
+{
+"answer": "Mozart",
+"value": 163068,
+"source": "Wolfgang_Amadeus_Mozart"
+},
+{
+"answer": "Buddha",
+"value": 165076,
+"source": "The_Buddha"
+},
+{
+"answer": "Ulysses S. Grant",
+"value": 171028,
+"source": "Ulysses_S._Grant"
+},
+{
+"answer": "Karl Marx",
+"value": 177449,
+"source": "Karl_Marx"
+},
+{
+"answer": "Beethoven",
+"value": 117518,
+"source": "Ludwig_van_Beethoven"
+},
+{
+"answer": "Andrew Jackson",
+"value": 148915,
+"source": "Andrew_Jackson"
+},
+{
+"answer": "John Adams",
+"value": 148622,
+"source": "John_Adams"
+},
+{
+"answer": "Augustus",
+"value": 182995,
+"source": "Augustus"
+},
+{
+"answer": "Vincent van Gogh",
+"value": 159427,
+"source": "Vincent_van_Gogh"
+},
+{
+"answer": "Socrates",
+"value": 106111,
+"source": "Socrates"
+},
+{
+"answer": "William the Conqueror",
+"value": 153297,
+"source": "William_the_Conqueror"
+},
+{
+"answer": "Homer",
+"value": 166237,
+"source": "Homer"
+},
+{
+"answer": "Aristotle",
+"value": 102024,
+"source": "Aristotle"
+},
+{
+"answer": "Charlemagne",
+"value": 147950,
+"source": "Charlemagne"
+},
+{
+"answer": "Marcus Aurelius",
+"value": 158108,
+"source": "Marcus_Aurelius"
+},
+{
+"answer": "Plato",
+"value": 96779,
+"source": "Plato"
+},
+{
+"answer": "Michelangelo",
+"value": 88103,
+"source": "Michelangelo"
+},
+{
+"answer": "King Tut",
+"value": 93893,
+"source": "Tutankhamun"
+},
+{
+"answer": "Galileo",
+"value": 86963,
+"source": "Galileo_Galilei"
+},
+{
+"answer": "Pocahontas",
+"value": 103885,
+"source": "Pocahontas"
+},
+{
+"answer": "Martin Luther",
+"value": 115259,
+"source": "Martin_Luther"
+},
+{
+"answer": "Robert E. Lee",
+"value": 97927,
+"source": "Robert_E._Lee"
+},
+{
+"answer": "Nero",
+"value": 126262,
+"source": "Nero"
+},
+{
+"answer": "Caligula",
+"value": 114614,
+"source": "Caligula"
+},
+{
+"answer": "Fyodor Dostoevsky",
+"value": 174503,
+"source": "Fyodor_Dostoevsky"
+},
+{
+"answer": "Billy the Kid",
+"value": 96443,
+"source": "Billy_the_Kid"
+},
+{
+"answer": "Jane Austen",
+"value": 139660,
+"source": "Jane_Austen"
+},
+{
+"answer": "Charles Darwin",
+"value": 84257,
+"source": "Charles_Darwin"
+},
+{
+"answer": "Hannibal",
+"value": 93625,
+"source": "Hannibal"
+},
+{
+"answer": "Edgar Allan Poe",
+"value": 125585,
+"source": "Edgar_Allan_Poe"
+},
+{
+"answer": "King George III",
+"value": 239950,
+"source": "George_III"
+},
+{
+"answer": "Anne Boleyn",
+"value": 221513,
+"source": "Anne_Boleyn"
+},
+{
+"answer": "Louis XIV",
+"value": 155679,
+"source": "Louis_XIV"
+},
+{
+"answer": "Mary, Queen of Scots",
+"value": 192782,
+"source": "Mary,_Queen_of_Scots"
+},
+{
+"answer": "Catherine the Great",
+"value": 150565,
+"source": "Catherine_the_Great"
+},
+{
+"answer": "Frederick Douglass",
+"value": 81064,
+"source": "Frederick_Douglass"
+},
+{
+"answer": "Jesse James",
+"value": 82361,
+"source": "Jesse_James_(television_personality)"
+},
+{
+"answer": "Charles Dickens",
+"value": 97301,
+"source": "Charles_Dickens"
+},
+{
+"answer": "Louis XVI",
+"value": 132015,
+"source": "Louis_XVI"
+},
+{
+"answer": "Moses",
+"value": 74012,
+"source": "Moses"
+},
+{
+"answer": "Attila the Hun",
+"value": 81413,
+"source": "Attila"
+},
+{
+"answer": "Mary Shelley",
+"value": 92274,
+"source": "Mary_Shelley"
+},
+{
+"answer": "Richard the Lionheart",
+"value": 138176,
+"source": "Richard_I_of_England"
+},
+{
+"answer": "Bach",
+"value": 74438,
+"source": "Johann_Sebastian_Bach"
+},
+{
+"answer": "Oliver Cromwell",
+"value": 136135,
+"source": "Oliver_Cromwell"
+},
+{
+"answer": "Davy Crockett",
+"value": 68494,
+"source": "Davy_Crockett"
+},
+{
+"answer": "Lord Byron",
+"value": 85341,
+"source": "Lord_Byron"
+},
+{
+"answer": "Dante",
+"value": 79333,
+"source": "Dante_Alighieri"
+},
+{
+"answer": "Saladin",
+"value": 116467,
+"source": "Saladin"
+},
+{
+"answer": "Otto von Bismarck",
+"value": 88269,
+"source": "Otto_von_Bismarck"
+},
+{
+"answer": "Immanuel Kant",
+"value": 77660,
+"source": "Immanuel_Kant"
+},
+{
+"answer": "Confucius",
+"value": 61305,
+"source": "Confucius"
+},
+{
+"answer": "John Quincy Adams",
+"value": 85728,
+"source": "John_Quincy_Adams"
+},
+{
+"answer": "James Madison",
+"value": 82065,
+"source": "James_Madison"
+},
+{
+"answer": "Ferdinand Magellan",
+"value": 63875,
+"source": "Ferdinand_Magellan"
+},
+{
+"answer": "Saint Paul",
+"value": 108617,
+"source": "Paul_the_Apostle"
+},
+{
+"answer": "James Garfield",
+"value": 172933,
+"source": "James_A._Garfield"
+},
+{
+"answer": "Marco Polo",
+"value": 60969,
+"source": "Marco_Polo"
+},
+{
+"answer": "Saint Peter",
+"value": 102042,
+"source": "Saint_Peter"
+},
+{
+"answer": "Machiavelli",
+"value": 108696,
+"source": "Niccolò_Machiavelli"
+},
+{
+"answer": "Saint Augustine",
+"value": 103983,
+"source": "Augustine_of_Hippo"
+},
+{
+"answer": "Peter the Great",
+"value": 77888,
+"source": "Peter_the_Great"
+},
+{
+"answer": "King David",
+"value": 93021,
+"source": "David"
+},
+{
+"answer": "Constantine",
+"value": 60667,
+"source": "Constantine_(film)"
+},
+{
+"answer": "Chopin",
+"value": 70799,
+"source": "Frédéric_Chopin"
+},
+{
+"answer": "Voltaire",
+"value": 63566,
+"source": "Voltaire"
+},
+{
+"answer": "Thomas More",
+"value": 81494,
+"source": "Thomas_More"
+},
+{
+"answer": "Cyrus the Great",
+"value": 84443,
+"source": "Cyrus_the_Great"
+},
+{
+"answer": "Captain Cook",
+"value": 76767,
+"source": "James_Cook"
+},
+{
+"answer": "Ramses II",
+"value": 81581,
+"source": "Ramesses_II"
+},
+{
+"answer": "Ivan the Terrible",
+"value": 73236,
+"source": "Ivan_the_Terrible"
+},
+{
+"answer": "Emily Bronte",
+"value": 65093,
+"source": "Emily_Brontë"
+},
+{
+"answer": "Victor Hugo",
+"value": 64381,
+"source": "Victor_Hugo"
+},
+{
+"answer": "Sacagawea",
+"value": 51402,
+"source": "Sacagawea"
+},
+{
+"answer": "Rene Descartes",
+"value": 57766,
+"source": "René_Descartes"
+},
+{
+"answer": "Tchaikovsky",
+"value": 63029,
+"source": "Pyotr_Ilyich_Tchaikovsky"
+},
+{
+"answer": "Mark Antony",
+"value": 79938,
+"source": "Mark_Antony"
+},
+{
+"answer": "King Solomon",
+"value": 81245,
+"source": "Solomon"
+},
+{
+"answer": "John Locke",
+"value": 56372,
+"source": "John_Locke"
+},
+{
+"answer": "Copernicus",
+"value": 53160,
+"source": "Nicolaus_Copernicus"
+},
+{
+"answer": "Chester A. Arthur",
+"value": 100230,
+"source": "Chester_A._Arthur"
+},
+{
+"answer": "Sitting Bull",
+"value": 48217,
+"source": "Sitting_Bull"
+},
+{
+"answer": "Daniel Boone",
+"value": 47312,
+"source": "Daniel_Boone"
+},
+{
+"answer": "Richard Wagner",
+"value": 59294,
+"source": "Richard_Wagner"
+},
+{
+"answer": "Abraham",
+"value": 77644,
+"source": "Abraham"
+},
+{
+"answer": "Andrew Johnson",
+"value": 92712,
+"source": "Andrew_Johnson"
+},
+{
+"answer": "John Brown",
+"value": 104316,
+"source": "John_Brown_(abolitionist)"
+},
+{
+"answer": "Martin Van Buren",
+"value": 86671,
+"source": "Martin_Van_Buren"
+},
+{
+"answer": "Kublai Khan",
+"value": 66393,
+"source": "Kublai_Khan"
+},
+{
+"answer": "William Henry Harrison",
+"value": 89668,
+"source": "William_Henry_Harrison"
+},
+{
+"answer": "Rembrandt",
+"value": 50137,
+"source": "Rembrandt"
+},
+{
+"answer": "Paul Revere",
+"value": 41827,
+"source": "Paul_Revere"
+},
+{
+"answer": "Thomas Aquinas",
+"value": 74835,
+"source": "Thomas_Aquinas"
+},
+{
+"answer": "Archimedes",
+"value": 48173,
+"source": "Archimedes"
+},
+{
+"answer": "Francis of Assisi",
+"value": 73325,
+"source": "Francis_of_Assisi"
+},
+{
+"answer": "James Buchanan",
+"value": 85054,
+"source": "James_Buchanan"
+},
+{
+"answer": "Charlotte Bronte",
+"value": 52253,
+"source": "Charlotte_Brontë"
+},
+{
+"answer": "Pontius Pilate",
+"value": 67481,
+"source": "Pontius_Pilate"
+},
+{
+"answer": "Vlad the Impaler",
+"value": 165216,
+"source": "Vlad_the_Impaler"
+},
+{
+"answer": "Simon Bolivar",
+"value": 56667,
+"source": "Simón_Bolívar"
+},
+{
+"answer": "Cicero",
+"value": 65289,
+"source": "Cicero"
+},
+{
+"answer": "Jean-Jacques Rousseau",
+"value": 48010,
+"source": "Jean-Jacques_Rousseau"
+},
+{
+"answer": "Hernan Cortes",
+"value": 55588,
+"source": "Hernán_Cortés"
+},
+{
+"answer": "Hans Christian Andersen",
+"value": 50909,
+"source": "Hans_Christian_Andersen"
+},
+{
+"answer": "Guy Fawkes",
+"value": 58331,
+"source": "Guy_Fawkes"
+},
+{
+"answer": "Joseph Smith",
+"value": 91140,
+"source": "Joseph_Smith"
+},
+{
+"answer": "James Monroe",
+"value": 51820,
+"source": "James_Monroe"
+},
+{
+"answer": "Adam Smith",
+"value": 45676,
+"source": "Adam_Smith"
+},
+{
+"answer": "Emily Dickinson",
+"value": 45965,
+"source": "Emily_Dickinson"
+},
+{
+"answer": "Walt Whitman",
+"value": 45795,
+"source": "Walt_Whitman"
+},
+{
+"answer": "Aaron Burr",
+"value": 77264,
+"source": "Aaron_Burr"
+},
+{
+"answer": "Spartacus",
+"value": 59979,
+"source": "Spartacus"
+},
+{
+"answer": "Sir Francis Drake",
+"value": 51577,
+"source": "Francis_Drake"
+},
+{
+"answer": "Vasco da Gama",
+"value": 51570,
+"source": "Vasco_da_Gama"
+},
+{
+"answer": "Pythagoras",
+"value": 39268,
+"source": "Pythagoras"
+},
+{
+"answer": "Marquis de Lafayette",
+"value": 76479,
+"source": "Marquis_de_Lafayette"
+},
+{
+"answer": "Doc Holliday",
+"value": 86591,
+"source": "Doc_Holliday"
+},
+{
+"answer": "Blackbeard",
+"value": 92831,
+"source": "Blackbeard"
+},
+{
+"answer": "John Tyler",
+"value": 66583,
+"source": "John_Tyler"
+},
+{
+"answer": "Herman Melville",
+"value": 41722,
+"source": "Herman_Melville"
+},
+{
+"answer": "Raphael",
+"value": 38082,
+"source": "Raphael"
+},
+{
+"answer": "Zachary Taylor",
+"value": 66457,
+"source": "Zachary_Taylor"
+},
+{
+"answer": "Geoffrey Chaucer",
+"value": 38192,
+"source": "Geoffrey_Chaucer"
+},
+{
+"answer": "Leif Erikson",
+"value": 48578,
+"source": "Leif_Erikson"
+},
+{
+"answer": "Benedict Arnold",
+"value": 69559,
+"source": "Benedict_Arnold"
+},
+{
+"answer": "James K. Polk",
+"value": 65017,
+"source": "James_K._Polk"
+},
+{
+"answer": "Jefferson Davis",
+"value": 82832,
+"source": "Jefferson_Davis"
+},
+{
+"answer": "Mary I",
+"value": 201192,
+"source": "Mary_I"
+},
+{
+"answer": "John Hancock",
+"value": 29996,
+"source": "John_Hancock"
+},
+{
+"answer": "Mary Todd Lincoln",
+"value": 65704,
+"source": "Mary_Todd_Lincoln"
+},
+{
+"answer": "Caravaggio",
+"value": 54705,
+"source": "Caravaggio"
+},
+{
+"answer": "Robert the Bruce",
+"value": 85088,
+"source": "Robert_the_Bruce"
+},
+{
+"answer": "Sir Walter Raleigh",
+"value": 42902,
+"source": "Walter_Raleigh"
+},
+{
+"answer": "William Wallace",
+"value": 84853,
+"source": "William_Wallace"
+},
+{
+"answer": "Duke of Wellington",
+"value": 80078,
+"source": "Arthur_Wellesley,_1st_Duke_of_Wellington"
+},
+{
+"answer": "Goya",
+"value": 53492,
+"source": "Francisco_Goya"
+},
+{
+"answer": "Ada Lovelace",
+"value": 87862,
+"source": "Ada_Lovelace"
+},
+{
+"answer": "Franklin Pierce",
+"value": 57024,
+"source": "Franklin_Pierce"
+},
+{
+"answer": "Vivaldi",
+"value": 36610,
+"source": "Antonio_Vivaldi"
+},
+{
+"answer": "John Wilkes Booth",
+"value": 72110,
+"source": "John_Wilkes_Booth"
+},
+{
+"answer": "Lady Jane Grey",
+"value": 148041,
+"source": "Lady_Jane_Grey"
+},
+{
+"answer": "Henry VII",
+"value": 142440,
+"source": "Henry_VII_of_England"
+},
+{
+"answer": "Robespierre",
+"value": 76261,
+"source": "Maximilien_Robespierre"
+},
+{
+"answer": "Euler",
+"value": 51692,
+"source": "Leonhard_Euler"
+},
+{
+"answer": "Rutherford B. Hayes",
+"value": 55051,
+"source": "Rutherford_B._Hayes"
+},
+{
+"answer": "Millard Fillmore",
+"value": 54390,
+"source": "Millard_Fillmore"
+},
+{
+"answer": "Cervantes",
+"value": 30517,
+"source": "Miguel_de_Cervantes"
+},
+{
+"answer": "Richard III",
+"value": 122976,
+"source": "Richard_III_of_England"
+},
+{
+"answer": "Nostradamus",
+"value": 47335,
+"source": "Nostradamus"
+},
+{
+"answer": "Leonidas",
+"value": 41792,
+"source": "Leonidas_I"
+},
+{
+"answer": "Edward VI",
+"value": 118940,
+"source": "Edward_VI"
+},
+{
+"answer": "Edward I",
+"value": 110237,
+"source": "Edward_I"
+},
+{
+"answer": "Louisa May Alcott",
+"value": 31607,
+"source": "Louisa_May_Alcott"
+},
+{
+"answer": "Nefertiti",
+"value": 40355,
+"source": "Nefertiti"
+},
+{
+"answer": "Lord Nelson",
+"value": 69958,
+"source": "Horatio_Nelson,_1st_Viscount_Nelson"
+},
+{
+"answer": "Alfred the Great",
+"value": 98796,
+"source": "Alfred_the_Great"
+},
+{
+"answer": "Schubert",
+"value": 32864,
+"source": "Franz_Schubert"
+},
+{
+"answer": "P.T. Barnum",
+"value": 58096,
+"source": "P._T._Barnum"
+},
+{
+"answer": "Johannes Gutenberg",
+"value": 27161,
+"source": "Johannes_Gutenberg"
+},
+{
+"answer": "George Armstrong Custer",
+"value": 59900,
+"source": "George_Armstrong_Custer"
+},
+{
+"answer": "Alexandre Dumas",
+"value": 81114,
+"source": "Alexandre_Dumas"
+},
+{
+"answer": "Stonewall Jackson",
+"value": 58123,
+"source": "Stonewall_Jackson"
+},
+{
+"answer": "King Cnut",
+"value": 86676,
+"source": "Cnut"
+},
+{
+"answer": "Handel",
+"value": 28895,
+"source": "George_Frideric_Handel"
+},
+{
+"answer": "Brutus",
+"value": 36985,
+"source": "Marcus_Junius_Brutus"
+},
+{
+"answer": "Wild Bill Hickok",
+"value": 56465,
+"source": "Wild_Bill_Hickok"
+},
+{
+"answer": "Johannes Kepler",
+"value": 24251,
+"source": "Johannes_Kepler"
+},
+{
+"answer": "Gauss",
+"value": 40538,
+"source": "Carl_Friedrich_Gauss"
+},
+{
+"answer": "William Tecumseh Sherman",
+"value": 54999,
+"source": "William_Tecumseh_Sherman"
+},
+{
+"answer": "Louis Pasteur",
+"value": 39969,
+"source": "Louis_Pasteur"
+},
+{
+"answer": "Tamerlane",
+"value": 98793,
+"source": "Timur"
+},
+{
+"answer": "Lao Tzu",
+"value": 31359,
+"source": "Laozi"
+},
+{
+"answer": "Thomas Paine",
+"value": 43866,
+"source": "Thomas_Paine"
+},
+{
+"answer": "Tiberius",
+"value": 76328,
+"source": "Tiberius"
+},
+{
+"answer": "Martha Washington",
+"value": 45046,
+"source": "Martha_Washington"
+},
+{
+"answer": "Samuel Adams",
+"value": 42372,
+"source": "Samuel_Adams"
+},
+{
+"answer": "Brigham Young",
+"value": 47528,
+"source": "Brigham_Young"
+},
+{
+"answer": "Henry David Thoreau",
+"value": 46328,
+"source": "Henry_David_Thoreau"
+},
+{
+"answer": "Leibniz",
+"value": 36428,
+"source": "Gottfried_Wilhelm_Leibniz"
+},
+{
+"answer": "Sun Tzu",
+"value": 28905,
+"source": "Sun_Tzu"
+},
+{
+"answer": "Harold Godwinson",
+"value": 74007,
+"source": "Harold_Godwinson"
+},
+{
+"answer": "Michael Faraday",
+"value": 36231,
+"source": "Michael_Faraday"
+},
+{
+"answer": "Justinian",
+"value": 70461,
+"source": "Justinian_I"
+},
+{
+"answer": "Matthew Perry",
+"value": 232849,
+"source": "Matthew_Perry"
+},
+{
+"answer": "Goethe",
+"value": 61326,
+"source": "Johann_Wolfgang_von_Goethe"
+},
+{
+"answer": "Eleanor of Aquitaine",
+"value": 73288,
+"source": "Eleanor_of_Aquitaine"
+},
+{
+"answer": "Vermeer",
+"value": 33054,
+"source": "Johannes_Vermeer"
+},
+{
+"answer": "Ptolemy",
+"value": 30000,
+"source": "Ptolemy"
+},
+{
+"answer": "John Calvin",
+"value": 32023,
+"source": "John_Calvin"
+},
+{
+"answer": "Saint Patrick",
+"value": 30991,
+"source": "Saint_Patrick"
+},
+{
+"answer": "Schopenhauer",
+"value": 54203,
+"source": "Arthur_Schopenhauer"
+},
+{
+"answer": "Boudica",
+"value": 69176,
+"source": "Boudica"
+},
+{
+"answer": "Ponce de Leon",
+"value": 26109,
+"source": "Juan_Ponce_de_León"
+},
+{
+"answer": "Kierkegaard",
+"value": 53803,
+"source": "Søren_Kierkegaard"
+},
+{
+"answer": "Hegel",
+"value": 52364,
+"source": "Georg_Wilhelm_Friedrich_Hegel"
+},
+{
+"answer": "Haydn",
+"value": 23664,
+"source": "Joseph_Haydn"
+},
+{
+"answer": "Hadrian",
+"value": 63973,
+"source": "Hadrian"
+},
+{
+"answer": "Ralph Waldo Emerson",
+"value": 39971,
+"source": "Ralph_Waldo_Emerson"
+},
+{
+"answer": "Mary Magdalene",
+"value": 91892,
+"source": "Mary_Magdalene"
+},
+{
+"answer": "Spinoza",
+"value": 51870,
+"source": "Baruch_Spinoza"
+},
+{
+"answer": "Francisco Pizarro",
+"value": 24286,
+"source": "Francisco_Pizarro"
+},
+{
+"answer": "Crazy Horse",
+"value": 42282,
+"source": "Crazy_Horse"
+},
+{
+"answer": "Virgin Mary",
+"value": 86988,
+"source": "Mary,_mother_of_Jesus"
+},
+{
+"answer": "Garibaldi",
+"value": 48284,
+"source": "Giuseppe_Garibaldi"
+},
+{
+"answer": "Suleiman the Magnificent",
+"value": 76861,
+"source": "Suleiman_the_Magnificent"
+},
+{
+"answer": "Mansa Musa",
+"value": 79129,
+"source": "Mansa_Musa"
+},
+{
+"answer": "Percy Bysshe Shelley",
+"value": 52072,
+"source": "Percy_Bysshe_Shelley"
+},
+{
+"answer": "Hippocrates",
+"value": 25726,
+"source": "Hippocrates"
+},
+{
+"answer": "Friedrich Engels",
+"value": 47078,
+"source": "Friedrich_Engels"
+},
+{
+"answer": "Euclid",
+"value": 25714,
+"source": "Euclid"
+},
+{
+"answer": "Carl Linnaeus",
+"value": 48840,
+"source": "Carl_Linnaeus"
+},
+{
+"answer": "Blaise Pascal",
+"value": 28844,
+"source": "Blaise_Pascal"
+},
+{
+"answer": "Squanto",
+"value": 37446,
+"source": "Squanto"
+},
+{
+"answer": "Lorenzo de' Medici",
+"value": 27162,
+"source": "Lorenzo_de'_Medici"
+},
+{
+"answer": "Claudius",
+"value": 57784,
+"source": "Claudius"
+},
+{
+"answer": "William Blake",
+"value": 50957,
+"source": "William_Blake"
+},
+{
+"answer": "Pericles",
+"value": 24295,
+"source": "Pericles"
+},
+{
+"answer": "Sam Houston",
+"value": 36416,
+"source": "Sam_Houston"
+},
+{
+"answer": "Maria Theresa",
+"value": 63752,
+"source": "Maria_Theresa"
+},
+{
+"answer": "Nat Turner",
+"value": 33038,
+"source": "Nat_Turner"
+},
+{
+"answer": "Albrecht Durer",
+"value": 27334,
+"source": "Albrecht_Dürer"
+},
+{
+"answer": "Miyamoto Musashi",
+"value": 65473,
+"source": "Miyamoto_Musashi"
+},
+{
+"answer": "Francis Bacon",
+"value": 45484,
+"source": "Francis_Bacon"
+},
+{
+"answer": "Frederick the Great",
+"value": 62194,
+"source": "Frederick_the_Great"
+},
+{
+"answer": "Cardinal Richelieu",
+"value": 40016,
+"source": "Cardinal_Richelieu"
+},
+{
+"answer": "George Eliot",
+"value": 46563,
+"source": "George_Eliot"
+},
+{
+"answer": "Qin Shi Huang",
+"value": 62325,
+"source": "Qin_Shi_Huang"
+},
+{
+"answer": "Amerigo Vespucci",
+"value": 37135,
+"source": "Amerigo_Vespucci"
+},
+{
+"answer": "Hammurabi",
+"value": 21710,
+"source": "Hammurabi"
+},
+{
+"answer": "Abigail Adams",
+"value": 30030,
+"source": "Abigail_Adams"
+},
+{
+"answer": "Akbar",
+"value": 63322,
+"source": "Akbar"
+},
+{
+"answer": "Trajan",
+"value": 50332,
+"source": "Trajan"
+},
+{
+"answer": "John the Baptist",
+"value": 67594,
+"source": "John_the_Baptist"
+},
+{
+"answer": "Erik the Red",
+"value": 19205,
+"source": "Erik_the_Red"
+},
+{
+"answer": "Judas",
+"value": 68037,
+"source": "Judas_Iscariot"
+},
+{
+"answer": "Alexander Pushkin",
+"value": 44992,
+"source": "Alexander_Pushkin"
+},
+{
+"answer": "Anne Bonny",
+"value": 36102,
+"source": "Anne_Bonny"
+},
+{
+"answer": "Oda Nobunaga",
+"value": 57653,
+"source": "Oda_Nobunaga"
+},
+{
+"answer": "Virgil",
+"value": 45758,
+"source": "Virgil"
+},
+{
+"answer": "Erasmus",
+"value": 37483,
+"source": "Erasmus"
+},
+{
+"answer": "David Hume",
+"value": 37179,
+"source": "David_Hume"
+},
+{
+"answer": "Donatello",
+"value": 14155,
+"source": "Donatello"
+},
+{
+"answer": "Johnny Appleseed",
+"value": 31004,
+"source": "Johnny_Appleseed"
+},
+{
+"answer": "Tokugawa Ieyasu",
+"value": 55051,
+"source": "Tokugawa_Ieyasu"
+},
+{
+"answer": "Nebuchadnezzar",
+"value": 59927,
+"source": "Nebuchadnezzar_II"
+},
+{
+"answer": "Botticelli",
+"value": 21214,
+"source": "Sandro_Botticelli"
+},
+{
+"answer": "Nathaniel Hawthorne",
+"value": 27435,
+"source": "Nathaniel_Hawthorne"
+},
+{
+"answer": "Henry Hudson",
+"value": 17490,
+"source": "Henry_Hudson"
+},
+{
+"answer": "Ashoka",
+"value": 57599,
+"source": "Ashoka"
+},
+{
+"answer": "Rumi",
+"value": 54261,
+"source": "Rumi"
+},
+{
+"answer": "Tecumseh",
+"value": 28257,
+"source": "Tecumseh"
+},
+{
+"answer": "Gregor Mendel",
+"value": 21891,
+"source": "Gregor_Mendel"
+},
+{
+"answer": "Herodotus",
+"value": 41705,
+"source": "Herodotus"
+},
+{
+"answer": "Shah Jahan",
+"value": 54931,
+"source": "Shah_Jahan"
+},
+{
+"answer": "Titian",
+"value": 20167,
+"source": "Titian"
+},
+{
+"answer": "David Livingstone",
+"value": 30869,
+"source": "David_Livingstone"
+},
+{
+"answer": "John Keats",
+"value": 35226,
+"source": "John_Keats"
+},
+{
+"answer": "Mary Wollstonecraft",
+"value": 34590,
+"source": "Mary_Wollstonecraft"
+},
+{
+"answer": "Charles Babbage",
+"value": 34085,
+"source": "Charles_Babbage"
+},
+{
+"answer": "John Smith",
+"value": 26570,
+"source": "John_Smith_(explorer)"
+},
+{
+"answer": "Meriwether Lewis",
+"value": 27726,
+"source": "Meriwether_Lewis"
+},
+{
+"answer": "Bernini",
+"value": 19660,
+"source": "Gian_Lorenzo_Bernini"
+},
+{
+"answer": "Pliny the Elder",
+"value": 38657,
+"source": "Pliny_the_Elder"
+},
+{
+"answer": "Thomas Hobbes",
+"value": 30631,
+"source": "Thomas_Hobbes"
+},
+{
+"answer": "William Penn",
+"value": 25268,
+"source": "William_Penn"
+},
+{
+"answer": "Sappho",
+"value": 36814,
+"source": "Sappho"
+},
+{
+"answer": "John Milton",
+"value": 32996,
+"source": "John_Milton"
+},
+{
+"answer": "Lavoisier",
+"value": 19357,
+"source": "Antoine_Lavoisier"
+},
+{
+"answer": "Thomas Becket",
+"value": 38743,
+"source": "Thomas_Becket"
+},
+{
+"answer": "Washington Irving",
+"value": 23060,
+"source": "Washington_Irving"
+},
+{
+"answer": "Toyotomi Hideyoshi",
+"value": 43132,
+"source": "Toyotomi_Hideyoshi"
+},
+{
+"answer": "El Greco",
+"value": 18001,
+"source": "El_Greco"
+},
+{
+"answer": "Kit Carson",
+"value": 23765,
+"source": "Kit_Carson"
+},
+{
+"answer": "William Wordsworth",
+"value": 30047,
+"source": "William_Wordsworth"
+},
+{
+"answer": "Tycho Brahe",
+"value": 27603,
+"source": "Tycho_Brahe"
+},
+{
+"answer": "John Paul Jones",
+"value": 62967,
+"source": "John_Paul_Jones_(musician)"
+},
+{
+"answer": "Zoroaster",
+"value": 49263,
+"source": "Zoroaster"
+},
+{
+"answer": "Harriet Beecher Stowe",
+"value": 20430,
+"source": "Harriet_Beecher_Stowe"
+},
+{
+"answer": "Hypatia",
+"value": 33870,
+"source": "Hypatia"
+},
+{
+"answer": "Plutarch",
+"value": 32170,
+"source": "Plutarch"
+},
+{
+"answer": "Saint George",
+"value": 49213,
+"source": "Saint_George"
+},
+{
+"answer": "Lucrezia Borgia",
+"value": 37007,
+"source": "Lucrezia_Borgia"
+},
+{
+"answer": "Sojourner Truth",
+"value": 19329,
+"source": "Sojourner_Truth"
+},
+{
+"answer": "John Marshall",
+"value": 18019,
+"source": "John_Marshall"
+},
+{
+"answer": "Captain Kidd",
+"value": 23623,
+"source": "William_Kidd"
+},
+{
+"answer": "Avicenna",
+"value": 37371,
+"source": "Avicenna"
+},
+{
+"answer": "Balzac",
+"value": 27397,
+"source": "Honoré_de_Balzac"
+},
+{
+"answer": "Alfred, Lord Tennyson",
+"value": 26891,
+"source": "Alfred,_Lord_Tennyson"
+},
+{
+"answer": "James Watt",
+"value": 16113,
+"source": "James_Watt"
+},
+{
+"answer": "Jim Bowie",
+"value": 19110,
+"source": "James_Bowie"
+},
+{
+"answer": "Henry Wadsworth Longfellow",
+"value": 17946,
+"source": "Henry_Wadsworth_Longfellow"
+},
+{
+"answer": "Philip of Macedon",
+"value": 36825,
+"source": "Philip_II_of_Macedon"
+},
+{
+"answer": "Nathan Hale",
+"value": 15831,
+"source": "Nathan_Hale"
+},
+{
+"answer": "Saint Nicholas",
+"value": 39513,
+"source": "Saint_Nicholas"
+},
+{
+"answer": "Aeschylus",
+"value": 25191,
+"source": "Aeschylus"
+},
+{
+"answer": "Robert Burns",
+"value": 23747,
+"source": "Robert_Burns"
+},
+{
+"answer": "Scipio Africanus",
+"value": 35815,
+"source": "Scipio_Africanus"
+},
+{
+"answer": "Ovid",
+"value": 24543,
+"source": "Ovid"
+},
+{
+"answer": "Patrick Henry",
+"value": 18187,
+"source": "Patrick_Henry"
+},
+{
+"answer": "Samuel Taylor Coleridge",
+"value": 21687,
+"source": "Samuel_Taylor_Coleridge"
+},
+{
+"answer": "Dred Scott",
+"value": 15272,
+"source": "Dred_Scott"
+},
+{
+"answer": "Hatshepsut",
+"value": 32645,
+"source": "Hatshepsut"
+},
+{
+"answer": "Aesop",
+"value": 24126,
+"source": "Aesop"
+},
+{
+"answer": "Gustavus Adolphus",
+"value": 28229,
+"source": "Gustavus_Adolphus"
+},
+{
+"answer": "Marquis de Sade",
+"value": 72395,
+"source": "Marquis_de_Sade"
+},
+{
+"answer": "Guru Nanak",
+"value": 36270,
+"source": "Guru_Nanak"
+},
+{
+"answer": "William Clark",
+"value": 17468,
+"source": "William_Clark"
+},
+{
+"answer": "Ibn Battuta",
+"value": 29549,
+"source": "Ibn_Battuta"
+},
+{
+"answer": "Thucydides",
+"value": 23841,
+"source": "Thucydides"
+},
+{
+"answer": "Francis Scott Key",
+"value": 14215,
+"source": "Francis_Scott_Key"
+},
+{
+"answer": "Eli Whitney",
+"value": 12557,
+"source": "Eli_Whitney"
+},
+{
+"answer": "Samuel Morse",
+"value": 12161,
+"source": "Samuel_Morse"
+},
+{
+"answer": "Nathan Bedford Forrest",
+"value": 40893,
+"source": "Nathan_Bedford_Forrest"
+},
+{
+"answer": "Noah",
+"value": 32511,
+"source": "Noah"
+},
+{
+"answer": "Euripides",
+"value": 21046,
+"source": "Euripides"
+},
+{
+"answer": "Sophocles",
+"value": 20930,
+"source": "Sophocles"
+},
+{
+"answer": "Dolley Madison",
+"value": 12845,
+"source": "Dolley_Madison"
+},
+{
+"answer": "Shaka Zulu",
+"value": 27642,
+"source": "Shaka"
+},
+{
+"answer": "Tacitus",
+"value": 21089,
+"source": "Tacitus"
+},
+{
+"answer": "Jacques Cartier",
+"value": 15976,
+"source": "Jacques_Cartier"
+},
+{
+"answer": "Toussaint Louverture",
+"value": 29540,
+"source": "Toussaint_Louverture"
+},
+{
+"answer": "Petrarch",
+"value": 20030,
+"source": "Petrarch"
+},
+{
+"answer": "Zheng He",
+"value": 25003,
+"source": "Zheng_He"
+},
+{
+"answer": "Betsy Ross",
+"value": 14573,
+"source": "Betsy_Ross"
+},
+{
+"answer": "Benito Juarez",
+"value": 28278,
+"source": "Benito_Juárez"
+},
+{
+"answer": "Robert Hooke",
+"value": 17096,
+"source": "Robert_Hooke"
+},
+{
+"answer": "Ignatius of Loyola",
+"value": 30118,
+"source": "Ignatius_of_Loyola"
+},
+{
+"answer": "Stephen F. Austin",
+"value": 13014,
+"source": "Stephen_F._Austin"
+},
+{
+"answer": "Cornelius Vanderbilt",
+"value": 46703,
+"source": "Cornelius_Vanderbilt"
+},
+{
+"answer": "Edward Jenner",
+"value": 16512,
+"source": "Edward_Jenner"
+},
+{
+"answer": "John Wesley",
+"value": 29313,
+"source": "John_Wesley"
+},
+{
+"answer": "Ned Kelly",
+"value": 58612,
+"source": "Ned_Kelly"
+},
+{
+"answer": "Samuel de Champlain",
+"value": 13666,
+"source": "Samuel_de_Champlain"
+},
+{
+"answer": "Hernando de Soto",
+"value": 13516,
+"source": "Hernando_de_Soto"
+},
+{
+"answer": "Montaigne",
+"value": 17929,
+"source": "Michel_de_Montaigne"
+},
+{
+"answer": "Theodora",
+"value": 19346,
+"source": "Theodora_(wife_of_Justinian_I)"
+},
+{
+"answer": "Vercingetorix",
+"value": 24172,
+"source": "Vercingetorix"
+},
+{
+"answer": "Jan Hus",
+"value": 26571,
+"source": "Jan_Hus"
+},
+{
+"answer": "Moliere",
+"value": 16034,
+"source": "Molière"
+},
+{
+"answer": "Gustave Flaubert",
+"value": 15930,
+"source": "Gustave_Flaubert"
+},
+{
+"answer": "Khufu",
+"value": 22282,
+"source": "Khufu"
+},
+{
+"answer": "Hieronymus Bosch",
+"value": 41678,
+"source": "Hieronymus_Bosch"
+},
+{
+"answer": "John C. Calhoun",
+"value": 35492,
+"source": "John_C._Calhoun"
+},
+{
+"answer": "Henry Clay",
+"value": 33697,
+"source": "Henry_Clay"
+},
+{
+"answer": "Imhotep",
+"value": 20610,
+"source": "Imhotep"
+},
+{
+"answer": "Robert Browning",
+"value": 13749,
+"source": "Robert_Browning"
+},
+{
+"answer": "William Tyndale",
+"value": 23962,
+"source": "William_Tyndale"
+},
+{
+"answer": "Robert Fulton",
+"value": 7813,
+"source": "Robert_Fulton"
+},
+{
+"answer": "Franz Liszt",
+"value": 41391,
+"source": "Franz_Liszt"
+},
+{
+"answer": "George McClellan",
+"value": 26338,
+"source": "George_B._McClellan"
+},
+{
+"answer": "James Longstreet",
+"value": 26523,
+"source": "James_Longstreet"
+},
+{
+"answer": "Bonnie Prince Charlie",
+"value": 46585,
+"source": "Charles_Edward_Stuart"
+},
+{
+"answer": "John Cabot",
+"value": 21963,
+"source": "John_Cabot"
+},
+{
+"answer": "Boccaccio",
+"value": 13056,
+"source": "Giovanni_Boccaccio"
+},
+{
+"answer": "King John",
+"value": 3943,
+"source": "King_John_(play)"
+},
+{
+"answer": "Mahavira",
+"value": 19603,
+"source": "Mahavira"
+},
+{
+"answer": "Pontiac",
+"value": 23058,
+"source": "Pontiac_(automobile)"
+},
+{
+"answer": "Noah Webster",
+"value": 7759,
+"source": "Noah_Webster"
+},
+{
+"answer": "Omar Khayyam",
+"value": 16231,
+"source": "Omar_Khayyam"
+},
+{
+"answer": "William Alexander",
+"value": 67021,
+"source": "Willem-Alexander_of_the_Netherlands"
+},
+{
+"answer": "Lord Cornwallis",
+"value": 24834,
+"source": "Charles_Cornwallis,_1st_Marquess_Cornwallis"
+},
+{
+"answer": "J.M.W. Turner",
+"value": 32684,
+"source": "J._M._W._Turner"
+},
+{
+"answer": "Winfield Scott",
+"value": 21658,
+"source": "Winfield_Scott"
+},
+{
+"answer": "Louis Braille",
+"value": 9171,
+"source": "Louis_Braille"
+},
+{
+"answer": "John Knox",
+"value": 18905,
+"source": "John_Knox"
+},
+{
+"answer": "John C. Fremont",
+"value": 19604,
+"source": "John_C._Frémont"
+},
+{
+"answer": "Harun al-Rashid",
+"value": 15127,
+"source": "Harun_al-Rashid"
+},
+{
+"answer": "Salieri",
+"value": 33096,
+"source": "Antonio_Salieri"
+},
+{
+"answer": "Jim Bridger",
+"value": 19317,
+"source": "Jim_Bridger"
+},
+{
+"answer": "Grace O'Malley",
+"value": 35016,
+"source": "Grace_O'Malley"
+},
+{
+"answer": "John Deere",
+"value": 26017,
+"source": "John_Deere"
+},
+{
+"answer": "Henry the Navigator",
+"value": 17060,
+"source": "Prince_Henry_the_Navigator"
+},
+{
+"answer": "Robert Boyle",
+"value": 8780,
+"source": "Robert_Boyle"
+},
+{
+"answer": "Rubens",
+"value": 27076,
+"source": "Peter_Paul_Rubens"
+},
+{
+"answer": "John Jay",
+"value": 20477,
+"source": "John_Jay"
+},
+{
+"answer": "John Rolfe",
+"value": 22892,
+"source": "John_Rolfe"
+},
+{
+"answer": "Casanova",
+"value": 30118,
+"source": "Giacomo_Casanova"
+},
+{
+"answer": "J.E.B. Stuart",
+"value": 18871,
+"source": "J._E._B._Stuart"
+},
+{
+"answer": "Atahualpa",
+"value": 13976,
+"source": "Atahualpa"
+},
+{
+"answer": "Edmond Halley",
+"value": 8359,
+"source": "Edmond_Halley"
+},
+{
+"answer": "Henry V",
+"value": 10808,
+"source": "Henry_V_(play)"
+},
+{
+"answer": "William Bligh",
+"value": 15781,
+"source": "William_Bligh"
+},
+{
+"answer": "Baron von Steuben",
+"value": 18821,
+"source": "Friedrich_Wilhelm_von_Steuben"
+},
+{
+"answer": "Xerxes",
+"value": 1995,
+"source": "Xerxes_(graphic_novel)"
+},
+{
+"answer": "Eliza Hamilton",
+"value": 39889,
+"source": "Elizabeth_Schuyler_Hamilton"
+},
+{
+"answer": "Philip Sheridan",
+"value": 16922,
+"source": "Philip_Sheridan"
+},
+{
+"answer": "Sally Hemings",
+"value": 52290,
+"source": "Sally_Hemings"
+},
+{
+"answer": "George Meade",
+"value": 16580,
+"source": "George_Meade"
+},
+{
+"answer": "Montezuma",
+"value": 1260,
+"source": "Montezuma"
+},
+{
+"answer": "William Seward",
+"value": 20200,
+"source": "William_H._Seward"
+},
+{
+"answer": "John Jacob Astor",
+"value": 20706,
+"source": "John_Jacob_Astor"
+},
+{
+"answer": "Levi Strauss",
+"value": 21193,
+"source": "Levi_Strauss"
+},
+{
+"answer": "Johannes Brahms",
+"value": 25661,
+"source": "Johannes_Brahms"
+},
+{
+"answer": "Felix Mendelssohn",
+"value": 24730,
+"source": "Felix_Mendelssohn"
+},
+{
+"answer": "P.G.T. Beauregard",
+"value": 16260,
+"source": "P._G._T._Beauregard"
+},
+{
+"answer": "Alfred Nobel",
+"value": 33558,
+"source": "Alfred_Nobel"
+},
+{
+"answer": "John Franklin",
+"value": 14393,
+"source": "John_Franklin"
+},
+{
+"answer": "Jacob Grimm",
+"value": 7751,
+"source": "Jacob_Grimm"
+},
+{
+"answer": "Isambard Kingdom Brunel",
+"value": 32664,
+"source": "Isambard_Kingdom_Brunel"
+},
+{
+"answer": "Fletcher Christian",
+"value": 14004,
+"source": "Fletcher_Christian"
+},
+{
+"answer": "Boss Tweed",
+"value": 20240,
+"source": "William_M._Tweed"
+},
+{
+"answer": "Daniel Webster",
+"value": 18623,
+"source": "Daniel_Webster"
+},
+{
+"answer": "Nathanael Greene",
+"value": 15311,
+"source": "Nathanael_Greene"
+},
+{
+"answer": "Casimir Pulaski",
+"value": 15678,
+"source": "Casimir_Pulaski"
+},
+{
+"answer": "Jose de San Martin",
+"value": 11168,
+"source": "José_de_San_Martín"
+},
+{
+"answer": "James Clerk Maxwell",
+"value": 26190,
+"source": "James_Clerk_Maxwell"
+},
+{
+"answer": "Henry Knox",
+"value": 15268,
+"source": "Henry_Knox"
+},
+{
+"answer": "Miguel Hidalgo",
+"value": 11010,
+"source": "Miguel_Hidalgo_y_Costilla"
+},
+{
+"answer": "Pope Urban II",
+"value": 11818,
+"source": "Pope_Urban_II"
+},
+{
+"answer": "Stephen Douglas",
+"value": 17028,
+"source": "Stephen_A._Douglas"
+},
+{
+"answer": "Madame de Pompadour",
+"value": 23192,
+"source": "Madame_de_Pompadour"
+},
+{
+"answer": "Abel Tasman",
+"value": 12046,
+"source": "Abel_Tasman"
+},
+{
+"answer": "Robert Schumann",
+"value": 20690,
+"source": "Robert_Schumann"
+},
+{
+"answer": "Paracelsus",
+"value": 24203,
+"source": "Paracelsus"
+},
+{
+"answer": "Salmon P. Chase",
+"value": 16771,
+"source": "Salmon_P._Chase"
+},
+{
+"answer": "Edouard Manet",
+"value": 19999,
+"source": "Édouard_Manet"
+},
+{
+"answer": "James Wilson",
+"value": 14771,
+"source": "James_Wilson_(footballer,_born_2007)"
+},
+{
+"answer": "Jan van Eyck",
+"value": 18631,
+"source": "Jan_van_Eyck"
+},
+{
+"answer": "Braxton Bragg",
+"value": 13230,
+"source": "Braxton_Bragg"
+},
+{
+"answer": "Powhatan",
+"value": 11985,
+"source": "Powhatan"
+},
+{
+"answer": "Jacques-Louis David",
+"value": 18459,
+"source": "Jacques-Louis_David"
+},
+{
+"answer": "Georges Seurat",
+"value": 18266,
+"source": "Georges_Seurat"
+},
+{
+"answer": "Ignaz Semmelweis",
+"value": 21079,
+"source": "Ignaz_Semmelweis"
+},
+{
+"answer": "Calico Jack",
+"value": 20256,
+"source": "John_Rackham"
+},
+{
+"answer": "Jay Gould",
+"value": 15563,
+"source": "Jay_Gould"
+},
+{
+"answer": "Fibonacci",
+"value": 20580,
+"source": "Fibonacci"
+},
+{
+"answer": "Horace Mann",
+"value": 14141,
+"source": "Horace_Mann"
+},
+{
+"answer": "Paganini",
+"value": 18025,
+"source": "Niccolò_Paganini"
+},
+{
+"answer": "Francis Marion",
+"value": 24843,
+"source": "Francis_Marion"
+},
+{
+"answer": "Tupac Amaru",
+"value": 8654,
+"source": "Túpac_Amaru"
+},
+{
+"answer": "Crispus Attucks",
+"value": 12833,
+"source": "Crispus_Attucks"
+},
+{
+"answer": "Pachacuti",
+"value": 8588,
+"source": "Pachacuti"
+},
+{
+"answer": "Velazquez",
+"value": 819,
+"source": "Velazquez"
+},
+{
+"answer": "Cochise",
+"value": 10329,
+"source": "Cochise"
+},
+{
+"answer": "Bartolomeu Dias",
+"value": 9190,
+"source": "Bartolomeu_Dias"
+},
+{
+"answer": "Horace Greeley",
+"value": 13335,
+"source": "Horace_Greeley"
+},
+{
+"answer": "Red Cloud",
+"value": 10048,
+"source": "Red_Cloud"
+},
+{
+"answer": "Ambrose Burnside",
+"value": 10991,
+"source": "Ambrose_Burnside"
+},
+{
+"answer": "Sequoyah",
+"value": 10069,
+"source": "Sequoyah"
+},
+{
+"answer": "Giotto",
+"value": 14475,
+"source": "Giotto"
+},
+{
+"answer": "John Witherspoon",
+"value": 23990,
+"source": "John_Witherspoon_(actor)"
+},
+{
+"answer": "Edwin Stanton",
+"value": 12770,
+"source": "Edwin_Stanton"
+},
+{
+"answer": "Dick Turpin",
+"value": 17454,
+"source": "Dick_Turpin"
+},
+{
+"answer": "Roger Williams",
+"value": 11625,
+"source": "Roger_Williams"
+},
+{
+"answer": "Phillis Wheatley",
+"value": 11476,
+"source": "Phillis_Wheatley"
+},
+{
+"answer": "Vasco Nunez de Balboa",
+"value": 8701,
+"source": "Vasco_Núñez_de_Balboa"
+},
+{
+"answer": "Horatio Gates",
+"value": 10417,
+"source": "Horatio_Gates"
+},
+{
+"answer": "Stephen Foster",
+"value": 13117,
+"source": "Stephen_Foster"
+},
+{
+"answer": "Delacroix",
+"value": 13827,
+"source": "Eugène_Delacroix"
+},
+{
+"answer": "Alexander von Humboldt",
+"value": 19061,
+"source": "Alexander_von_Humboldt"
+},
+{
+"answer": "Chief Joseph",
+"value": 8688,
+"source": "Chief_Joseph"
+},
+{
+"answer": "Benjamin Rush",
+"value": 10683,
+"source": "Benjamin_Rush"
+},
+{
+"answer": "William Bradford",
+"value": 10872,
+"source": "William_Bradford_(governor)"
+},
+{
+"answer": "Christopher Wren",
+"value": 13924,
+"source": "Christopher_Wren"
+},
+{
+"answer": "David Farragut",
+"value": 9277,
+"source": "David_Farragut"
+},
+{
+"answer": "Anne Hutchinson",
+"value": 10631,
+"source": "Anne_Hutchinson"
+},
+{
+"answer": "Galen",
+"value": 16406,
+"source": "Galen"
+},
+{
+"answer": "Abraham Woodhull",
+"value": 5658,
+"source": "Abraham_Woodhull"
+},
+{
+"answer": "Roger Sherman",
+"value": 9959,
+"source": "Roger_Sherman"
+},
+{
+"answer": "John Dickinson",
+"value": 9694,
+"source": "John_Dickinson"
+},
+{
+"answer": "Joseph Hooker",
+"value": 9066,
+"source": "Joseph_Hooker"
+},
+{
+"answer": "Jedediah Smith",
+"value": 8100,
+"source": "Jedediah_Smith"
+},
+{
+"answer": "Gouverneur Morris",
+"value": 9528,
+"source": "Gouverneur_Morris"
+},
+{
+"answer": "Rossini",
+"value": 13594,
+"source": "Gioachino_Rossini"
+},
+{
+"answer": "James Fenimore Cooper",
+"value": 11817,
+"source": "James_Fenimore_Cooper"
+},
+{
+"answer": "Santa Anna",
+"value": 850,
+"source": "Santa_Ana"
+},
+{
+"answer": "Metacomet",
+"value": 8279,
+"source": "Metacomet"
+},
+{
+"answer": "George Mason",
+"value": 9205,
+"source": "George_Mason"
+},
+{
+"answer": "Peter Stuyvesant",
+"value": 9772,
+"source": "Peter_Stuyvesant"
+},
+{
+"answer": "Johann Strauss II",
+"value": 13426,
+"source": "Johann_Strauss_II"
+},
+{
+"answer": "Clara Schumann",
+"value": 12945,
+"source": "Clara_Schumann"
+},
+{
+"answer": "Antonie van Leeuwenhoek",
+"value": 15021,
+"source": "Antonie_van_Leeuwenhoek"
+},
+{
+"answer": "Thaddeus Kosciuszko",
+"value": 19494,
+"source": "Tadeusz_Kościuszko"
+},
+{
+"answer": "Black Hawk",
+"value": 7378,
+"source": "Black_Hawk_(Sauk_leader)"
+},
+{
+"answer": "John James Audubon",
+"value": 10807,
+"source": "John_James_Audubon"
+},
+{
+"answer": "Giovanni da Verrazzano",
+"value": 6503,
+"source": "Giovanni_da_Verrazzano"
+},
+{
+"answer": "Mary Anning",
+"value": 16013,
+"source": "Mary_Anning"
+},
+{
+"answer": "John Constable",
+"value": 11228,
+"source": "John_Constable"
+},
+{
+"answer": "Beau Brummell",
+"value": 12841,
+"source": "Beau_Brummell"
+},
+{
+"answer": "General Howe",
+"value": 8102,
+"source": "William_Howe,_5th_Viscount_Howe"
+},
+{
+"answer": "Hector Berlioz",
+"value": 11701,
+"source": "Hector_Berlioz"
+},
+{
+"answer": "Modest Mussorgsky",
+"value": 11960,
+"source": "Modest_Mussorgsky"
+},
+{
+"answer": "Oliver Hazard Perry",
+"value": 7442,
+"source": "Oliver_Hazard_Perry"
+},
+{
+"answer": "Samuel Colt",
+"value": 9270,
+"source": "Samuel_Colt"
+},
+{
+"answer": "Zebulon Pike",
+"value": 6101,
+"source": "Zebulon_Pike"
+},
+{
+"answer": "Pierre-Simon Laplace",
+"value": 15222,
+"source": "Pierre-Simon_Laplace"
+},
+{
+"answer": "Rob Roy",
+"value": 12276,
+"source": "Rob_Roy_(1995_film)"
+},
+{
+"answer": "Georges Bizet",
+"value": 11259,
+"source": "Georges_Bizet"
+},
+{
+"answer": "Brunelleschi",
+"value": 9602,
+"source": "Filippo_Brunelleschi"
+},
+{
+"answer": "Osceola",
+"value": 6178,
+"source": "Osceola"
+},
+{
+"answer": "John Snow",
+"value": 11936,
+"source": "John_Snow"
+},
+{
+"answer": "Vitus Bering",
+"value": 5123,
+"source": "Vitus_Bering"
+},
+{
+"answer": "Evariste Galois",
+"value": 12562,
+"source": "Évariste_Galois"
+},
+{
+"answer": "Charles II",
+"value": 2156,
+"source": "Charles_II"
+},
+{
+"answer": "Van Dyck",
+"value": 9437,
+"source": "Anthony_van_Dyck"
+},
+{
+"answer": "Henry Purcell",
+"value": 10090,
+"source": "Henry_Purcell"
+},
+{
+"answer": "Coronado",
+"value": 332,
+"source": "Coronado"
+},
+{
+"answer": "Miles Standish",
+"value": 7389,
+"source": "Myles_Standish"
+},
+{
+"answer": "John Winthrop",
+"value": 7338,
+"source": "John_Winthrop"
+},
+{
+"answer": "Madame Tussaud",
+"value": 10995,
+"source": "Marie_Tussaud"
+},
+{
+"answer": "Seneca",
+"value": 1320,
+"source": "Seneca"
+},
+{
+"answer": "Charles I",
+"value": 1887,
+"source": "Charles_I"
+},
+{
+"answer": "Bernhard Riemann",
+"value": 11934,
+"source": "Bernhard_Riemann"
+},
+{
+"answer": "Elbridge Gerry",
+"value": 14408,
+"source": "Elbridge_Gerry"
+},
+{
+"answer": "Charles Lee",
+"value": 16433,
+"source": "Charles_Lee_(general)"
+},
+{
+"answer": "William Herschel",
+"value": 12964,
+"source": "William_Herschel"
+},
+{
+"answer": "Queen Anne",
+"value": 1878,
+"source": "Queen_Anne"
+},
+{
+"answer": "Angelica Schuyler",
+"value": 14907,
+"source": "Angelica_Schuyler_Church"
+},
+{
+"answer": "Banastre Tarleton",
+"value": 16118,
+"source": "Banastre_Tarleton"
+},
+{
+"answer": "Mungo Park",
+"value": 4408,
+"source": "Mungo_Park_(explorer)"
+},
+{
+"answer": "George Boole",
+"value": 11699,
+"source": "George_Boole"
+},
+{
+"answer": "Alessandro Volta",
+"value": 11710,
+"source": "Alessandro_Volta"
+},
+{
+"answer": "Bedrich Smetana",
+"value": 9517,
+"source": "Bedřich_Smetana"
+},
+{
+"answer": "Edmund Burke",
+"value": 28070,
+"source": "Edmund_Burke"
+},
+{
+"answer": "William of Orange",
+"value": 1405,
+"source": "William_of_Orange"
+},
+{
+"answer": "Martha Jefferson",
+"value": 18680,
+"source": "Martha_Jefferson"
+},
+{
+"answer": "Christiaan Huygens",
+"value": 10649,
+"source": "Christiaan_Huygens"
+},
+{
+"answer": "Anton Bruckner",
+"value": 9110,
+"source": "Anton_Bruckner"
+},
+{
+"answer": "Massasoit",
+"value": 4037,
+"source": "Massasoit"
+},
+{
+"answer": "John Dalton",
+"value": 11105,
+"source": "John_Dalton"
+},
+{
+"answer": "Dorothea Dix",
+"value": 6821,
+"source": "Dorothea_Dix"
+},
+{
+"answer": "Philip II",
+"value": 1360,
+"source": "Philip_II_(Roman_emperor)"
+},
+{
+"answer": "Elizabeth Blackwell",
+"value": 6883,
+"source": "Elizabeth_Blackwell"
+},
+{
+"answer": "John Barry",
+"value": 24592,
+"source": "John_Barry_(composer)"
+},
+{
+"answer": "Margaret Fuller",
+"value": 6775,
+"source": "Margaret_Fuller"
+},
+{
+"answer": "Ethan Allen",
+"value": 12397,
+"source": "Ethan_Allen"
+},
+{
+"answer": "Stradivari",
+"value": 8413,
+"source": "Antonio_Stradivari"
+},
+{
+"answer": "Isaac Singer",
+"value": 6946,
+"source": "Isaac_Singer"
+},
+{
+"answer": "James Oglethorpe",
+"value": 5862,
+"source": "James_Oglethorpe"
+},
+{
+"answer": "Darius",
+"value": 1998,
+"source": "Darius_(son_of_Xerxes_I)"
+},
+{
+"answer": "Abraham Baldwin",
+"value": 1554,
+"source": "Abraham_Baldwin"
+},
+{
+"answer": "Tintoretto",
+"value": 7333,
+"source": "Tintoretto"
+},
+{
+"answer": "John Glover",
+"value": 23507,
+"source": "John_Glover_(actor)"
+},
+{
+"answer": "John Laurens",
+"value": 12283,
+"source": "John_Laurens"
+},
+{
+"answer": "Light-Horse Harry Lee",
+"value": 13145,
+"source": "Henry_Lee_III"
+},
+{
+"answer": "Charles V",
+"value": 960,
+"source": "Charles_V"
+},
+{
+"answer": "Monteverdi",
+"value": 7317,
+"source": "Claudio_Monteverdi"
+},
+{
+"answer": "Daniel Fahrenheit",
+"value": 9579,
+"source": "Daniel_Gabriel_Fahrenheit"
+},
+{
+"answer": "Robert Morris",
+"value": 11004,
+"source": "Robert_Morris_(pastor)"
+},
+{
+"answer": "Captain Morgan",
+"value": 8129,
+"source": "Captain_Morgan"
+},
+{
+"answer": "Daniel Morgan",
+"value": 11602,
+"source": "Daniel_Morgan"
+},
+{
+"answer": "Joseph Priestley",
+"value": 9073,
+"source": "Joseph_Priestley"
+},
+{
+"answer": "Andreas Vesalius",
+"value": 8346,
+"source": "Andreas_Vesalius"
+},
+{
+"answer": "Alexander Borodin",
+"value": 7320,
+"source": "Alexander_Borodin"
+},
+{
+"answer": "Pierre de Fermat",
+"value": 8381,
+"source": "Pierre_de_Fermat"
+},
+{
+"answer": "Philip Schuyler",
+"value": 11803,
+"source": "Philip_Schuyler"
+},
+{
+"answer": "Joseph Warren",
+"value": 11159,
+"source": "Joseph_Warren"
+},
+{
+"answer": "Humphry Davy",
+"value": 8682,
+"source": "Humphry_Davy"
+},
+{
+"answer": "Lucretia Mott",
+"value": 4499,
+"source": "Lucretia_Mott"
+},
+{
+"answer": "Charles Goodyear",
+"value": 4744,
+"source": "Charles_Goodyear"
+},
+{
+"answer": "Hercules Mulligan",
+"value": 10696,
+"source": "Hercules_Mulligan"
+},
+{
+"answer": "James I",
+"value": 521,
+"source": "James_I"
+},
+{
+"answer": "Joseph Fourier",
+"value": 9120,
+"source": "Joseph_Fourier"
+},
+{
+"answer": "William Franklin",
+"value": 14139,
+"source": "William_Franklin"
+},
+{
+"answer": "Peter Minuit",
+"value": 3289,
+"source": "Peter_Minuit"
+},
+{
+"answer": "Gilbert Stuart",
+"value": 4681,
+"source": "Gilbert_Stuart"
+},
+{
+"answer": "Anthony Wayne",
+"value": 10313,
+"source": "Anthony_Wayne"
+},
+{
+"answer": "Canaletto",
+"value": 4923,
+"source": "Canaletto"
+},
+{
+"answer": "Andrea Palladio",
+"value": 5512,
+"source": "Andrea_Palladio"
+},
+{
+"answer": "Abraham Clark",
+"value": 713,
+"source": "Abraham_Clark"
+},
+{
+"answer": "Richard Henry Lee",
+"value": 9081,
+"source": "Richard_Henry_Lee"
+},
+{
+"answer": "Savonarola",
+"value": 418,
+"source": "Savonarola"
+},
+{
+"answer": "Henry Cavendish",
+"value": 8093,
+"source": "Henry_Cavendish"
+},
+{
+"answer": "Queen Isabella",
+"value": 211,
+"source": "Queen_Isabella"
+},
+{
+"answer": "Cyrus McCormick",
+"value": 3477,
+"source": "Cyrus_McCormick"
+},
+{
+"answer": "Daniel Bernoulli",
+"value": 7265,
+"source": "Daniel_Bernoulli"
+},
+{
+"answer": "King Ferdinand",
+"value": 90,
+"source": "King_Ferdinand"
+},
+{
+"answer": "Heinrich Hertz",
+"value": 7077,
+"source": "Heinrich_Hertz"
+},
+{
+"answer": "Jean-Baptiste Lamarck",
+"value": 7627,
+"source": "Jean-Baptiste_Lamarck"
+},
+{
+"answer": "William Harvey",
+"value": 6323,
+"source": "William_Harvey"
+},
+{
+"answer": "Comte de Rochambeau",
+"value": 9059,
+"source": "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau"
+},
+{
+"answer": "George Stephenson",
+"value": 7826,
+"source": "George_Stephenson"
+},
+{
+"answer": "John André",
+"value": 10764,
+"source": "John_André"
+},
+{
+"answer": "Robert Townsend",
+"value": 16754,
+"source": "Robert_Townsend_(actor)"
+},
+{
+"answer": "Herod",
+"value": 721,
+"source": "Herod"
+},
+{
+"answer": "Elias Howe",
+"value": 2706,
+"source": "Elias_Howe"
+},
+{
+"answer": "Thomas Gage",
+"value": 8998,
+"source": "Thomas_Gage"
+},
+{
+"answer": "Amedeo Avogadro",
+"value": 6482,
+"source": "Amedeo_Avogadro"
+},
+{
+"answer": "Pope Gregory",
+"value": 617,
+"source": "Pope_Gregory"
+},
+{
+"answer": "Anders Celsius",
+"value": 5775,
+"source": "Anders_Celsius"
+},
+{
+"answer": "George Rogers Clark",
+"value": 8530,
+"source": "George_Rogers_Clark"
+},
+{
+"answer": "Richard Trevithick",
+"value": 6676,
+"source": "Richard_Trevithick"
+},
+{
+"answer": "Peggy Shippen",
+"value": 9993,
+"source": "Peggy_Shippen"
+},
+{
+"answer": "Emperor Maximilian",
+"value": 46,
+"source": "Emperor_Maximilian"
+},
+{
+"answer": "Georges Cuvier",
+"value": 5714,
+"source": "Georges_Cuvier"
+},
+{
+"answer": "Georg Ohm",
+"value": 4899,
+"source": "Georg_Ohm"
+},
+{
+"answer": "Andre-Marie Ampere",
+"value": 4757,
+"source": "André-Marie_Ampère"
+},
+{
+"answer": "Sadi Carnot",
+"value": 5693,
+"source": "Sadi_Carnot_(statesman)"
+},
+{
+"answer": "Louis Daguerre",
+"value": 5530,
+"source": "Louis_Daguerre"
+},
+{
+"answer": "James Prescott Joule",
+"value": 4758,
+"source": "James_Prescott_Joule"
+},
+{
+"answer": "John Burgoyne",
+"value": 6690,
+"source": "John_Burgoyne"
+},
+{
+"answer": "Luigi Galvani",
+"value": 3653,
+"source": "Luigi_Galvani"
+},
+{
+"answer": "Caesar Rodney",
+"value": 5695,
+"source": "Caesar_Rodney"
+},
+{
+"answer": "Peggy Schuyler",
+"value": 8577,
+"source": "Peggy_Schuyler"
+},
+{
+"answer": "Israel Putnam",
+"value": 6016,
+"source": "Israel_Putnam"
+},
+{
+"answer": "John Sullivan",
+"value": 7810,
+"source": "John_Sullivan_(writer)"
+},
+{
+"answer": "Caroline Herschel",
+"value": 3760,
+"source": "Caroline_Herschel"
+},
+{
+"answer": "Haym Salomon",
+"value": 7302,
+"source": "Haym_Salomon"
+},
+{
+"answer": "Deborah Sampson",
+"value": 5959,
+"source": "Deborah_Sampson"
+},
+{
+"answer": "Joseph-Michel Montgolfier",
+"value": 4312,
+"source": "Montgolfier_brothers"
+},
+{
+"answer": "Molly Pitcher",
+"value": 4537,
+"source": "Molly_Pitcher"
+},
+{
+"answer": "Lord Baltimore",
+"value": 828,
+"source": "Lord_Baltimore_(The_Blacklist)"
+},
+{
+"answer": "Peyton Randolph",
+"value": 6674,
+"source": "Peyton_Randolph"
+},
+{
+"answer": "Benjamin Lincoln",
+"value": 5906,
+"source": "Benjamin_Lincoln"
+},
+{
+"answer": "Sybil Ludington",
+"value": 5409,
+"source": "Sybil_Ludington"
+},
+{
+"answer": "Friedrich Froebel",
+"value": 3705,
+"source": "Friedrich_Fröbel"
+},
+{
+"answer": "Edmund Randolph",
+"value": 4136,
+"source": "Edmund_Randolph"
+},
+{
+"answer": "Samuel Huntington",
+"value": 8786,
+"source": "Samuel_P._Huntington"
+},
+{
+"answer": "John Rutledge",
+"value": 5994,
+"source": "John_Rutledge"
+},
+{
+"answer": "Button Gwinnett",
+"value": 3949,
+"source": "Button_Gwinnett"
+},
+{
+"answer": "James Smith",
+"value": 8418,
+"source": "James_Smith_(boxer)"
+},
+{
+"answer": "Bruegel",
+"value": 1081,
+"source": "Bruegel_(think_tank)"
+},
+{
+"answer": "Henry Clinton",
+"value": 6048,
+"source": "Henry_Clinton_(British_Army_officer,_born_1730)"
+},
+{
+"answer": "John Stark",
+"value": 4580,
+"source": "John_Stark"
+},
+{
+"answer": "Bernardo de Gálvez",
+"value": 5774,
+"source": "Bernardo_de_Gálvez"
+},
+{
+"answer": "Charles Messier",
+"value": 2643,
+"source": "Charles_Messier"
+},
+{
+"answer": "Stephen Hopkins",
+"value": 4814,
+"source": "Stephen_Hopkins_(director)"
+},
+{
+"answer": "Johann Pestalozzi",
+"value": 2759,
+"source": "Johann_Heinrich_Pestalozzi"
+},
+{
+"answer": "Mercy Otis Warren",
+"value": 3673,
+"source": "Mercy_Otis_Warren"
+},
+{
+"answer": "Nikolaus Otto",
+"value": 2660,
+"source": "Nicolaus_Otto"
+},
+{
+"answer": "Rufus King",
+"value": 4751,
+"source": "Rufus_King"
+},
+{
+"answer": "Richard Montgomery",
+"value": 4910,
+"source": "Richard_Montgomery"
+},
+{
+"answer": "Benjamin Harrison V",
+"value": 6688,
+"source": "Benjamin_Harrison_V"
+},
+{
+"answer": "Joseph Brant",
+"value": 9247,
+"source": "Joseph_Brant"
+},
+{
+"answer": "Samuel Chase",
+"value": 3922,
+"source": "Samuel_Chase"
+},
+{
+"answer": "Edward Rutledge",
+"value": 5403,
+"source": "Edward_Rutledge"
+},
+{
+"answer": "Hans Holbein",
+"value": 74,
+"source": "Hans_Holbein"
+},
+{
+"answer": "Arthur St. Clair",
+"value": 4127,
+"source": "Arthur_St._Clair"
+},
+{
+"answer": "James Armistead Lafayette",
+"value": 3271,
+"source": "James_Armistead_Lafayette"
+},
+{
+"answer": "Lord North",
+"value": 8610,
+"source": "Frederick_North,_Lord_North"
+},
+{
+"answer": "George Wythe",
+"value": 2822,
+"source": "George_Wythe"
+},
+{
+"answer": "Thomas Mifflin",
+"value": 2726,
+"source": "Thomas_Mifflin"
+},
+{
+"answer": "William Prescott",
+"value": 2204,
+"source": "William_Prescott"
+},
+{
+"answer": "John Hart",
+"value": 5483,
+"source": "John_Hart_(actor)"
+},
+{
+"answer": "John Simcoe",
+"value": 8753,
+"source": "John_Graves_Simcoe"
+},
+{
+"answer": "Charles Cotesworth Pinckney",
+"value": 4569,
+"source": "Charles_Cotesworth_Pinckney"
+},
+{
+"answer": "Hugh Mercer",
+"value": 3423,
+"source": "Hugh_Mercer"
+},
+{
+"answer": "John Trumbull",
+"value": 7010,
+"source": "John_Trumbull"
+},
+{
+"answer": "Admiral de Grasse",
+"value": 3017,
+"source": "François_Joseph_Paul_de_Grasse"
+},
+{
+"answer": "Thomas Sumter",
+"value": 3178,
+"source": "Thomas_Sumter"
+},
+{
+"answer": "Oliver Wolcott",
+"value": 2348,
+"source": "Oliver_Wolcott"
+},
+{
+"answer": "Prince Hall",
+"value": 3427,
+"source": "Prince_Hall"
+},
+{
+"answer": "William Dawes",
+"value": 1756,
+"source": "William_Dawes"
+},
+{
+"answer": "Robert Livingston",
+"value": 1374,
+"source": "Robert_Livingston_(actor)"
+},
+{
+"answer": "Johann de Kalb",
+"value": 2650,
+"source": "Johann_de_Kalb"
+},
+{
+"answer": "Charles Thomson",
+"value": 2102,
+"source": "Charles_Thomson"
+},
+{
+"answer": "Arthur Lee",
+"value": 7972,
+"source": "Arthur_Lee_(musician)"
+},
+{
+"answer": "Charles Pinckney",
+"value": 2167,
+"source": "Charles_Pinckney_(governor)"
+},
+{
+"answer": "Thomas McKean",
+"value": 2936,
+"source": "Thomas_McKean"
+},
+{
+"answer": "Henry Laurens",
+"value": 2736,
+"source": "Henry_Laurens"
+},
+{
+"answer": "John Hanson",
+"value": 7555,
+"source": "John_Hanson"
+},
+{
+"answer": "John Parker",
+"value": 2291,
+"source": "John_Parker_(captain)"
+},
+{
+"answer": "Pierre L'Enfant",
+"value": 6917,
+"source": "Pierre_Charles_L'Enfant"
+},
+{
+"answer": "Lyman Hall",
+"value": 1464,
+"source": "Lyman_Hall"
+},
+{
+"answer": "Francis Lightfoot Lee",
+"value": 2288,
+"source": "Francis_Lightfoot_Lee"
+},
+{
+"answer": "Josiah Bartlett",
+"value": 3146,
+"source": "Josiah_Bartlett"
+},
+{
+"answer": "Nancy Hart",
+"value": 1567,
+"source": "Nancy_Hart"
+},
+{
+"answer": "Benjamin Banneker",
+"value": 6762,
+"source": "Benjamin_Banneker"
+},
+{
+"answer": "Robert Rogers",
+"value": 6381,
+"source": "Robert_Rogers_(British_Army_officer)"
+},
+{
+"answer": "William Paca",
+"value": 1313,
+"source": "William_Paca"
+},
+{
+"answer": "Oliver Ellsworth",
+"value": 3187,
+"source": "Oliver_Ellsworth"
+},
+{
+"answer": "Andrew Pickens",
+"value": 1759,
+"source": "Andrew_Pickens_(congressman)"
+},
+{
+"answer": "John Morton",
+"value": 2648,
+"source": "John_Morton_(American_football)"
+},
+{
+"answer": "Benjamin Tallmadge",
+"value": 4643,
+"source": "Benjamin_Tallmadge"
+},
+{
+"answer": "Richard Stockton",
+"value": 2645,
+"source": "Richard_Stockton_(Continental_Congressman)"
+},
+{
+"answer": "Francis Hopkinson",
+"value": 2306,
+"source": "Francis_Hopkinson"
+},
+{
+"answer": "William Moultrie",
+"value": 1335,
+"source": "William_Moultrie"
+},
+{
+"answer": "Philip Livingston",
+"value": 2272,
+"source": "Philip_Livingston"
+},
+{
+"answer": "William Blount",
+"value": 3069,
+"source": "William_Blount"
+},
+{
+"answer": "Thomas Nelson Jr.",
+"value": 1949,
+"source": "Thomas_Nelson_Jr."
+},
+{
+"answer": "Peter Salem",
+"value": 1031,
+"source": "Peter_Salem"
+},
+{
+"answer": "Charles Carroll",
+"value": 259,
+"source": "Charles_Carroll_(barrister)"
+},
+{
+"answer": "Samuel Prescott",
+"value": 1300,
+"source": "Samuel_Prescott"
+},
+{
+"answer": "Richard Howe",
+"value": 4196,
+"source": "Richard_Howe,_Earl_Howe"
+},
+{
+"answer": "William Livingston",
+"value": 2513,
+"source": "William_Livingston"
+},
+{
+"answer": "Robert Treat Paine",
+"value": 2050,
+"source": "Robert_Treat_Paine"
+},
+{
+"answer": "Timothy Pickering",
+"value": 2863,
+"source": "Timothy_Pickering"
+},
+{
+"answer": "George Read",
+"value": 1333,
+"source": "George_Read_(American_politician,_born_1733)"
+},
+{
+"answer": "Carter Braxton",
+"value": 1343,
+"source": "Carter_Braxton"
+},
+{
+"answer": "William Floyd",
+"value": 1716,
+"source": "William_Floyd"
+},
+{
+"answer": "Lydia Darragh",
+"value": 817,
+"source": "Lydia_Darragh"
+},
+{
+"answer": "Thomas Lynch Jr.",
+"value": 1281,
+"source": "Thomas_Lynch_Jr."
+},
+{
+"answer": "George Walton",
+"value": 1187,
+"source": "George_Walton"
+},
+{
+"answer": "John Langdon",
+"value": 1878,
+"source": "John_Langdon_(politician)"
+},
+{
+"answer": "Patrick Ferguson",
+"value": 3240,
+"source": "Patrick_Ferguson"
+},
+{
+"answer": "Arthur Middleton",
+"value": 1218,
+"source": "Arthur_Middleton"
+},
+{
+"answer": "Jonathan Dayton",
+"value": 1913,
+"source": "Jonathan_Dayton"
+},
+{
+"answer": "Anna Strong",
+"value": 2672,
+"source": "Anna_Strong_(spy)"
+},
+{
+"answer": "James Otis",
+"value": 74,
+"source": "James_Otis"
+},
+{
+"answer": "William Whipple",
+"value": 1656,
+"source": "William_Whipple"
+},
+{
+"answer": "Salem Poor",
+"value": 919,
+"source": "Salem_Poor"
+},
+{
+"answer": "Francis Rawdon",
+"value": 3131,
+"source": "Francis_Rawdon-Hastings,_1st_Marquess_of_Hastings"
+},
+{
+"answer": "William Ellery",
+"value": 1496,
+"source": "William_Ellery"
+},
+{
+"answer": "John Singleton Copley",
+"value": 3435,
+"source": "John_Singleton_Copley"
+},
+{
+"answer": "Thomas Hutchinson",
+"value": 2885,
+"source": "Thomas_Hutchinson_(governor)"
+},
+{
+"answer": "Charles O'Hara",
+"value": 2988,
+"source": "Charles_O'Hara"
+},
+{
+"answer": "Joseph Hewes",
+"value": 1091,
+"source": "Joseph_Hewes"
+},
+{
+"answer": "Samuel Seabury",
+"value": 3207,
+"source": "Samuel_Seabury"
+},
+{
+"answer": "William Paterson",
+"value": 1664,
+"source": "William_Paterson_(judge)"
+},
+{
+"answer": "Agent 355",
+"value": 2483,
+"source": "Agent_355"
+},
+{
+"answer": "Thomas Heyward Jr.",
+"value": 905,
+"source": "Thomas_Heyward_Jr."
+},
+{
+"answer": "Francis Lewis",
+"value": 1296,
+"source": "Francis_Lewis"
+},
+{
+"answer": "Lewis Morris",
+"value": 1277,
+"source": "Lewis_Morris"
+},
+{
+"answer": "Cornplanter",
+"value": 2349,
+"source": "Cornplanter"
+},
+{
+"answer": "George Clymer",
+"value": 998,
+"source": "George_Clymer"
+},
+{
+"answer": "Thomas Stone",
+"value": 990,
+"source": "Thomas_Stone"
+},
+{
+"answer": "James McHenry",
+"value": 1619,
+"source": "James_McHenry"
+},
+{
+"answer": "Charles Willson Peale",
+"value": 2961,
+"source": "Charles_Willson_Peale"
+},
+{
+"answer": "Daniel Shays",
+"value": 3131,
+"source": "Daniel_Shays"
+},
+{
+"answer": "Lord Germain",
+"value": 2572,
+"source": "George_Germain,_1st_Viscount_Sackville"
+},
+{
+"answer": "William Hooper",
+"value": 848,
+"source": "William_Hooper"
+},
+{
+"answer": "Dragging Canoe",
+"value": 2187,
+"source": "Dragging_Canoe"
+},
+{
+"answer": "Pierce Butler",
+"value": 1563,
+"source": "Pierce_Butler_(judge)"
+},
+{
+"answer": "John Penn",
+"value": 813,
+"source": "John_Penn_(governor)"
+},
+{
+"answer": "Caleb Brewster",
+"value": 1912,
+"source": "Caleb_Brewster"
+},
+{
+"answer": "Jonathan Trumbull",
+"value": 1464,
+"source": "Jonathan_Trumbull"
+},
+{
+"answer": "George Ross",
+"value": 774,
+"source": "George_Ross_(American_politician)"
+},
+{
+"answer": "Nathaniel Gorham",
+"value": 1012,
+"source": "Nathaniel_Gorham"
+},
+{
+"answer": "Matthew Thornton",
+"value": 935,
+"source": "Matthew_Thornton"
+},
+{
+"answer": "William Williams",
+"value": 875,
+"source": "William_Williams_(Connecticut_politician)"
+},
+{
+"answer": "Johann Rall",
+"value": 2074,
+"source": "Johann_Rall"
+},
+{
+"answer": "William Samuel Johnson",
+"value": 879,
+"source": "William_Samuel_Johnson"
+},
+{
+"answer": "Daniel Carroll",
+"value": 1051,
+"source": "Daniel_Carroll"
+},
+{
+"answer": "Esek Hopkins",
+"value": 1320,
+"source": "Esek_Hopkins"
+},
+{
+"answer": "Silas Deane",
+"value": 2025,
+"source": "Silas_Deane"
+},
+{
+"answer": "George Taylor",
+"value": 598,
+"source": "George_Taylor_(Pennsylvania_politician)"
+},
+{
+"answer": "Jared Ingersoll",
+"value": 883,
+"source": "Jared_Ingersoll"
+},
+{
+"answer": "David Rittenhouse",
+"value": 2143,
+"source": "David_Rittenhouse"
+},
+{
+"answer": "Thomas Conway",
+"value": 1142,
+"source": "Thomas_Conway"
+},
+{
+"answer": "Wilhelm von Knyphausen",
+"value": 1692,
+"source": "Wilhelm_von_Knyphausen"
+},
+{
+"answer": "David Bushnell",
+"value": 1131,
+"source": "David_Bushnell_(inventor)"
+},
+{
+"answer": "Richard Bassett",
+"value": 730,
+"source": "Richard_Bassett_(Delaware_politician)"
+},
+{
+"answer": "Nicholas Gilman",
+"value": 606,
+"source": "Nicholas_Gilman"
+},
+{
+"answer": "Luther Martin",
+"value": 837,
+"source": "Luther_Martin"
+},
+{
+"answer": "Daniel of St. Thomas Jenifer",
+"value": 622,
+"source": "Daniel_of_St._Thomas_Jenifer"
+},
+{
+"answer": "Thomas Fitzsimons",
+"value": 510,
+"source": "Thomas_Fitzsimons"
+},
+{
+"answer": "William Few",
+"value": 685,
+"source": "William_Few"
+},
+{
+"answer": "Hugh Williamson",
+"value": 670,
+"source": "Hugh_Williamson"
+},
+{
+"answer": "Gunning Bedford Jr.",
+"value": 476,
+"source": "Gunning_Bedford_Jr."
+},
+{
+"answer": "David Brearley",
+"value": 403,
+"source": "David_Brearley"
+},
+{
+"answer": "Richard Dobbs Spaight",
+"value": 571,
+"source": "Richard_Dobbs_Spaight"
+},
+{
+"answer": "Jacob Broom",
+"value": 409,
+"source": "Jacob_Broom"
+},
+{
+"answer": "Tench Tilghman",
+"value": 682,
+"source": "Tench_Tilghman"
+},
+{
+"answer": "Joshua Barney",
+"value": 697,
+"source": "Joshua_Barney"
+},
+{
+"answer": "Lord Dunmore",
+"value": 874,
+"source": "Earl_of_Dunmore"
+},
+{
+"answer": "John Blair",
+"value": 404,
+"source": "John_Blair_(Northern_Ireland_politician)"
+},
+{
+"answer": "William Pitt",
+"value": 716,
+"source": "William_Pitt_(singer)"
+},
+{
+"answer": "James Rivington",
+"value": 613,
+"source": "James_Rivington"
+},
+{
+"answer": "John Honeyman",
+"value": 305,
+"source": "John_Honeyman"
+},
+{
+"answer": "Barry St. Leger",
+"value": 413,
+"source": "Barry_St._Leger"
+},
+{
+"answer": "John Montagu",
+"value": 194,
+"source": "John_Montagu_(Royal_Navy_officer)"
+},
+{
+"answer": "Guy Carleton",
+"value": 38,
+"source": "Guy_Carleton_(United_States_Army_officer)"
+}
+]
+}

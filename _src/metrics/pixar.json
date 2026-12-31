@@ -1,0 +1,161 @@
+{
+"question": "Name a Pixar movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Toy Story",
+"value": 102925,
+"source": "Toy_Story"
+},
+{
+"answer": "Cars",
+"value": 98643,
+"source": "Cars_(film)"
+},
+{
+"answer": "Finding Nemo",
+"value": 66144,
+"source": "Finding_Nemo"
+},
+{
+"answer": "Coco",
+"value": 99519,
+"source": "Coco_(2017_film)"
+},
+{
+"answer": "Monsters, Inc.",
+"value": 63548,
+"source": "Monsters,_Inc."
+},
+{
+"answer": "Ratatouille",
+"value": 80648,
+"source": "Ratatouille_(film)"
+},
+{
+"answer": "Up",
+"value": 61583,
+"source": "Up_(2009_film)"
+},
+{
+"answer": "The Incredibles",
+"value": 60743,
+"source": "The_Incredibles"
+},
+{
+"answer": "Toy Story 4",
+"value": 87449,
+"source": "Toy_Story_4"
+},
+{
+"answer": "Toy Story 3",
+"value": 62823,
+"source": "Toy_Story_3"
+},
+{
+"answer": "WALL-E",
+"value": 61568,
+"source": "WALL-E"
+},
+{
+"answer": "Toy Story 2",
+"value": 52966,
+"source": "Toy_Story_2"
+},
+{
+"answer": "A Bug's Life",
+"value": 55267,
+"source": "A_Bug's_Life"
+},
+{
+"answer": "Toy Story 5",
+"value": 309251,
+"source": "Toy_Story_5"
+},
+{
+"answer": "Inside Out 2",
+"value": 56639,
+"source": "Inside_Out_2"
+},
+{
+"answer": "Inside Out",
+"value": 38826,
+"source": "Inside_Out"
+},
+{
+"answer": "Hoppers",
+"value": 134315,
+"source": "Hoppers_(film)"
+},
+{
+"answer": "Soul",
+"value": 46950,
+"source": "Soul_(2020_film)"
+},
+{
+"answer": "Brave",
+"value": 44618,
+"source": "Brave_(2012_film)"
+},
+{
+"answer": "Incredibles 2",
+"value": 38864,
+"source": "Incredibles_2"
+},
+{
+"answer": "Finding Dory",
+"value": 35749,
+"source": "Finding_Dory"
+},
+{
+"answer": "Luca",
+"value": 41289,
+"source": "Luca_(2021_film)"
+},
+{
+"answer": "Cars 3",
+"value": 39689,
+"source": "Cars_3"
+},
+{
+"answer": "Cars 2",
+"value": 39186,
+"source": "Cars_2"
+},
+{
+"answer": "Elemental",
+"value": 46358,
+"source": "Elemental_(2023_film)"
+},
+{
+"answer": "Elio",
+"value": 50240,
+"source": "Elio_(film)"
+},
+{
+"answer": "Monsters University",
+"value": 31836,
+"source": "Monsters_University"
+},
+{
+"answer": "Turning Red",
+"value": 38371,
+"source": "Turning_Red"
+},
+{
+"answer": "Lightyear",
+"value": 33675,
+"source": "Lightyear_(film)"
+},
+{
+"answer": "Onward",
+"value": 29287,
+"source": "Onward_(film)"
+},
+{
+"answer": "The Good Dinosaur",
+"value": 27914,
+"source": "The_Good_Dinosaur"
+}
+]
+}

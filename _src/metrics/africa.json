@@ -1,0 +1,276 @@
+{
+"question": "Name an African country",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "South Africa",
+"value": 219292,
+"source": "South_Africa"
+},
+{
+"answer": "Egypt",
+"value": 172430,
+"source": "Egypt"
+},
+{
+"answer": "Morocco",
+"value": 174691,
+"source": "Morocco"
+},
+{
+"answer": "Nigeria",
+"value": 159108,
+"source": "Nigeria"
+},
+{
+"answer": "Ethiopia",
+"value": 146374,
+"source": "Ethiopia"
+},
+{
+"answer": "Madagascar",
+"value": 116675,
+"source": "Madagascar"
+},
+{
+"answer": "Democratic Republic of the Congo",
+"value": 161785,
+"source": "Democratic_Republic_of_the_Congo"
+},
+{
+"answer": "Algeria",
+"value": 142992,
+"source": "Algeria"
+},
+{
+"answer": "Ghana",
+"value": 112487,
+"source": "Ghana"
+},
+{
+"answer": "Tanzania",
+"value": 115126,
+"source": "Tanzania"
+},
+{
+"answer": "Zimbabwe",
+"value": 112443,
+"source": "Zimbabwe"
+},
+{
+"answer": "Uganda",
+"value": 101649,
+"source": "Uganda"
+},
+{
+"answer": "Libya",
+"value": 108735,
+"source": "Libya"
+},
+{
+"answer": "Somalia",
+"value": 103853,
+"source": "Somalia"
+},
+{
+"answer": "Kenya",
+"value": 94973,
+"source": "Kenya"
+},
+{
+"answer": "Sudan",
+"value": 99681,
+"source": "Sudan"
+},
+{
+"answer": "Rwanda",
+"value": 98586,
+"source": "Rwanda"
+},
+{
+"answer": "Tunisia",
+"value": 99269,
+"source": "Tunisia"
+},
+{
+"answer": "Burkina Faso",
+"value": 125491,
+"source": "Burkina_Faso"
+},
+{
+"answer": "Namibia",
+"value": 101070,
+"source": "Namibia"
+},
+{
+"answer": "Senegal",
+"value": 80423,
+"source": "Senegal"
+},
+{
+"answer": "Ivory Coast",
+"value": 93691,
+"source": "Ivory_Coast"
+},
+{
+"answer": "Liberia",
+"value": 103571,
+"source": "Liberia"
+},
+{
+"answer": "Mauritius",
+"value": 197615,
+"source": "Mauritius"
+},
+{
+"answer": "Cameroon",
+"value": 78188,
+"source": "Cameroon"
+},
+{
+"answer": "Angola",
+"value": 79262,
+"source": "Angola"
+},
+{
+"answer": "Eritrea",
+"value": 114656,
+"source": "Eritrea"
+},
+{
+"answer": "Eswatini",
+"value": 120897,
+"source": "Eswatini"
+},
+{
+"answer": "Botswana",
+"value": 75308,
+"source": "Botswana"
+},
+{
+"answer": "Cape Verde",
+"value": 138489,
+"source": "Cape_Verde"
+},
+{
+"answer": "South Sudan",
+"value": 84967,
+"source": "South_Sudan"
+},
+{
+"answer": "Niger",
+"value": 77338,
+"source": "Niger"
+},
+{
+"answer": "Mozambique",
+"value": 70558,
+"source": "Mozambique"
+},
+{
+"answer": "Mali",
+"value": 74341,
+"source": "Mali"
+},
+{
+"answer": "Zambia",
+"value": 65645,
+"source": "Zambia"
+},
+{
+"answer": "Sierra Leone",
+"value": 70958,
+"source": "Sierra_Leone"
+},
+{
+"answer": "Seychelles",
+"value": 108027,
+"source": "Seychelles"
+},
+{
+"answer": "Mauritania",
+"value": 95385,
+"source": "Mauritania"
+},
+{
+"answer": "Chad",
+"value": 65972,
+"source": "Chad"
+},
+{
+"answer": "Benin",
+"value": 69148,
+"source": "Benin"
+},
+{
+"answer": "Equatorial Guinea",
+"value": 75484,
+"source": "Equatorial_Guinea"
+},
+{
+"answer": "Gabon",
+"value": 59655,
+"source": "Gabon"
+},
+{
+"answer": "The Gambia",
+"value": 70769,
+"source": "The_Gambia"
+},
+{
+"answer": "Republic of the Congo",
+"value": 54035,
+"source": "Republic_of_the_Congo"
+},
+{
+"answer": "Guinea",
+"value": 56802,
+"source": "Guinea"
+},
+{
+"answer": "Burundi",
+"value": 59149,
+"source": "Burundi"
+},
+{
+"answer": "Djibouti",
+"value": 61825,
+"source": "Djibouti"
+},
+{
+"answer": "Malawi",
+"value": 55841,
+"source": "Malawi"
+},
+{
+"answer": "Togo",
+"value": 45421,
+"source": "Togo"
+},
+{
+"answer": "Lesotho",
+"value": 65270,
+"source": "Lesotho"
+},
+{
+"answer": "Central African Republic",
+"value": 64188,
+"source": "Central_African_Republic"
+},
+{
+"answer": "Guinea-Bissau",
+"value": 43581,
+"source": "Guinea-Bissau"
+},
+{
+"answer": "São Tomé and Príncipe",
+"value": 52932,
+"source": "São_Tomé_and_Príncipe"
+},
+{
+"answer": "Comoros",
+"value": 51530,
+"source": "Comoros"
+}
+]
+}

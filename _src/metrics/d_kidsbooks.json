@@ -1,0 +1,2426 @@
+{
+"question": "Name a children's book or kids' book series",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Harry Potter",
+"value": 186608,
+"source": "Harry_Potter"
+},
+{
+"answer": "Winnie-the-Pooh",
+"value": 64312,
+"source": "Winnie-the-Pooh"
+},
+{
+"answer": "Diary of a Wimpy Kid",
+"value": 49490,
+"source": "Diary_of_a_Wimpy_Kid"
+},
+{
+"answer": "Charlotte's Web",
+"value": 33903,
+"source": "Charlotte's_Web"
+},
+{
+"answer": "The Lorax",
+"value": 33843,
+"source": "The_Lorax_(film)"
+},
+{
+"answer": "The Cat in the Hat",
+"value": 27526,
+"source": "The_Cat_in_the_Hat"
+},
+{
+"answer": "Jumanji",
+"value": 64645,
+"source": "Jumanji"
+},
+{
+"answer": "The Very Hungry Caterpillar",
+"value": 21249,
+"source": "The_Very_Hungry_Caterpillar"
+},
+{
+"answer": "Curious George",
+"value": 23192,
+"source": "Curious_George"
+},
+{
+"answer": "Alice's Adventures in Wonderland",
+"value": 66685,
+"source": "Alice's_Adventures_in_Wonderland"
+},
+{
+"answer": "Goosebumps",
+"value": 20818,
+"source": "Goosebumps"
+},
+{
+"answer": "Oh, the Places You'll Go!",
+"value": 19335,
+"source": "Oh,_the_Places_You'll_Go!"
+},
+{
+"answer": "Captain Underpants",
+"value": 20670,
+"source": "Captain_Underpants"
+},
+{
+"answer": "The Wonderful Wizard of Oz",
+"value": 37438,
+"source": "The_Wonderful_Wizard_of_Oz"
+},
+{
+"answer": "Anne of Green Gables",
+"value": 49390,
+"source": "Anne_of_Green_Gables"
+},
+{
+"answer": "The Hobbit",
+"value": 61609,
+"source": "The_Hobbit"
+},
+{
+"answer": "Treasure Island",
+"value": 50879,
+"source": "Treasure_Island"
+},
+{
+"answer": "Charlie and the Chocolate Factory",
+"value": 35669,
+"source": "Charlie_and_the_Chocolate_Factory"
+},
+{
+"answer": "Peter Pan",
+"value": 34217,
+"source": "Peter_Pan_(play_and_novel)"
+},
+{
+"answer": "Paddington",
+"value": 32315,
+"source": "Paddington_Bear"
+},
+{
+"answer": "Magic Tree House",
+"value": 18544,
+"source": "Magic_Tree_House"
+},
+{
+"answer": "The Giving Tree",
+"value": 16390,
+"source": "The_Giving_Tree"
+},
+{
+"answer": "Where the Wild Things Are",
+"value": 14781,
+"source": "Where_the_Wild_Things_Are"
+},
+{
+"answer": "Little House on the Prairie",
+"value": 36419,
+"source": "Little_House_on_the_Prairie"
+},
+{
+"answer": "The Giver",
+"value": 39352,
+"source": "The_Giver"
+},
+{
+"answer": "Dog Man",
+"value": 15158,
+"source": "Dog_Man"
+},
+{
+"answer": "Green Eggs and Ham",
+"value": 11723,
+"source": "Green_Eggs_and_Ham"
+},
+{
+"answer": "Percy Jackson",
+"value": 68000,
+"source": "Percy_Jackson_&_the_Olympians"
+},
+{
+"answer": "The Berenstain Bears",
+"value": 14628,
+"source": "Berenstain_Bears"
+},
+{
+"answer": "The Wind in the Willows",
+"value": 24574,
+"source": "The_Wind_in_the_Willows"
+},
+{
+"answer": "The Lion, the Witch and the Wardrobe",
+"value": 29164,
+"source": "The_Lion,_the_Witch_and_the_Wardrobe"
+},
+{
+"answer": "Clifford the Big Red Dog",
+"value": 13301,
+"source": "Clifford_the_Big_Red_Dog"
+},
+{
+"answer": "Pippi Longstocking",
+"value": 27354,
+"source": "Pippi_Longstocking"
+},
+{
+"answer": "The Secret Garden",
+"value": 26127,
+"source": "The_Secret_Garden"
+},
+{
+"answer": "Frog and Toad",
+"value": 13731,
+"source": "Frog_and_Toad"
+},
+{
+"answer": "A Series of Unfortunate Events",
+"value": 41689,
+"source": "A_Series_of_Unfortunate_Events"
+},
+{
+"answer": "The Little Prince",
+"value": 55907,
+"source": "The_Little_Prince"
+},
+{
+"answer": "Matilda",
+"value": 19470,
+"source": "Matilda_(novel)"
+},
+{
+"answer": "Goodnight Moon",
+"value": 9201,
+"source": "Goodnight_Moon"
+},
+{
+"answer": "A Wrinkle in Time",
+"value": 22430,
+"source": "A_Wrinkle_in_Time"
+},
+{
+"answer": "How the Grinch Stole Christmas!",
+"value": 8945,
+"source": "How_the_Grinch_Stole_Christmas!"
+},
+{
+"answer": "Heidi",
+"value": 17905,
+"source": "Heidi"
+},
+{
+"answer": "Bambi",
+"value": 33350,
+"source": "Bambi"
+},
+{
+"answer": "Warriors",
+"value": 29337,
+"source": "Warriors_(novel_series)"
+},
+{
+"answer": "Holes",
+"value": 19025,
+"source": "Holes_(novel)"
+},
+{
+"answer": "The Gruffalo",
+"value": 13058,
+"source": "The_Gruffalo"
+},
+{
+"answer": "The BFG",
+"value": 13833,
+"source": "The_BFG"
+},
+{
+"answer": "Hatchet",
+"value": 17637,
+"source": "Hatchet_(novel)"
+},
+{
+"answer": "The Rainbow Fish",
+"value": 9728,
+"source": "The_Rainbow_Fish"
+},
+{
+"answer": "If You Give a Mouse a Cookie",
+"value": 7569,
+"source": "If_You_Give_a_Mouse_a_Cookie"
+},
+{
+"answer": "The Jungle Book",
+"value": 27490,
+"source": "The_Jungle_Book"
+},
+{
+"answer": "Pinocchio",
+"value": 27608,
+"source": "Pinocchio"
+},
+{
+"answer": "Nancy Drew",
+"value": 21095,
+"source": "Nancy_Drew"
+},
+{
+"answer": "James and the Giant Peach",
+"value": 12933,
+"source": "James_and_the_Giant_Peach"
+},
+{
+"answer": "Bridge to Terabithia",
+"value": 16516,
+"source": "Bridge_to_Terabithia_(novel)"
+},
+{
+"answer": "Where's Waldo?",
+"value": 30828,
+"source": "Where's_Wally?"
+},
+{
+"answer": "Horton Hears a Who!",
+"value": 7459,
+"source": "Horton_Hears_a_Who!"
+},
+{
+"answer": "The Tale of Peter Rabbit",
+"value": 7659,
+"source": "The_Tale_of_Peter_Rabbit"
+},
+{
+"answer": "Love You Forever",
+"value": 8285,
+"source": "Love_You_Forever"
+},
+{
+"answer": "Where the Red Fern Grows",
+"value": 14304,
+"source": "Where_the_Red_Fern_Grows"
+},
+{
+"answer": "Stuart Little",
+"value": 11630,
+"source": "Stuart_Little"
+},
+{
+"answer": "Wings of Fire",
+"value": 19471,
+"source": "Wings_of_Fire_(novel_series)"
+},
+{
+"answer": "The Witches",
+"value": 10954,
+"source": "The_Witches_(novel)"
+},
+{
+"answer": "Animorphs",
+"value": 18261,
+"source": "Animorphs"
+},
+{
+"answer": "Pete the Cat",
+"value": 9449,
+"source": "Pete_the_Cat"
+},
+{
+"answer": "Thomas the Tank Engine",
+"value": 31742,
+"source": "Thomas_the_Tank_Engine"
+},
+{
+"answer": "The Little Engine That Could",
+"value": 6666,
+"source": "The_Little_Engine_That_Could"
+},
+{
+"answer": "The Hardy Boys",
+"value": 16663,
+"source": "The_Hardy_Boys"
+},
+{
+"answer": "Shrek!",
+"value": 20478,
+"source": "Shrek!"
+},
+{
+"answer": "A Little Princess",
+"value": 10468,
+"source": "A_Little_Princess"
+},
+{
+"answer": "Fantastic Mr. Fox",
+"value": 9228,
+"source": "Fantastic_Mr_Fox"
+},
+{
+"answer": "Tuck Everlasting",
+"value": 10182,
+"source": "Tuck_Everlasting_(novel)"
+},
+{
+"answer": "Amelia Bedelia",
+"value": 5968,
+"source": "Amelia_Bedelia"
+},
+{
+"answer": "Miffy",
+"value": 28942,
+"source": "Miffy"
+},
+{
+"answer": "Black Beauty",
+"value": 9365,
+"source": "Black_Beauty"
+},
+{
+"answer": "Island of the Blue Dolphins",
+"value": 10099,
+"source": "Island_of_the_Blue_Dolphins"
+},
+{
+"answer": "Wonder",
+"value": 13412,
+"source": "Wonder_(Palacio_novel)"
+},
+{
+"answer": "Are You There God? It's Me, Margaret.",
+"value": 11152,
+"source": "Are_You_There_God?_It's_Me,_Margaret."
+},
+{
+"answer": "The Phantom Tollbooth",
+"value": 11633,
+"source": "The_Phantom_Tollbooth"
+},
+{
+"answer": "The Baby-Sitters Club",
+"value": 11958,
+"source": "The_Baby-Sitters_Club"
+},
+{
+"answer": "The Boxcar Children",
+"value": 11530,
+"source": "The_Boxcar_Children"
+},
+{
+"answer": "The Story of Ferdinand",
+"value": 5886,
+"source": "The_Story_of_Ferdinand"
+},
+{
+"answer": "Cinderella",
+"value": 49443,
+"source": "Cinderella"
+},
+{
+"answer": "Junie B. Jones",
+"value": 4587,
+"source": "Junie_B._Jones"
+},
+{
+"answer": "The Velveteen Rabbit",
+"value": 11851,
+"source": "The_Velveteen_Rabbit"
+},
+{
+"answer": "Harold and the Purple Crayon",
+"value": 5346,
+"source": "Harold_and_the_Purple_Crayon"
+},
+{
+"answer": "One Fish Two Fish Red Fish Blue Fish",
+"value": 3987,
+"source": "One_Fish,_Two_Fish,_Red_Fish,_Blue_Fish"
+},
+{
+"answer": "Madeline",
+"value": 4778,
+"source": "Madeline_(book)"
+},
+{
+"answer": "Hansel and Gretel",
+"value": 41924,
+"source": "Hansel_and_Gretel"
+},
+{
+"answer": "Little Red Riding Hood",
+"value": 37509,
+"source": "Little_Red_Riding_Hood"
+},
+{
+"answer": "Brown Bear, Brown Bear, What Do You See?",
+"value": 3873,
+"source": "Brown_Bear,_Brown_Bear,_What_Do_You_See?"
+},
+{
+"answer": "Corduroy",
+"value": 4274,
+"source": "Corduroy_(book)"
+},
+{
+"answer": "Mary Poppins",
+"value": 9946,
+"source": "Mary_Poppins_(book_series)"
+},
+{
+"answer": "Mrs. Frisby and the Rats of NIMH",
+"value": 8792,
+"source": "Mrs._Frisby_and_the_Rats_of_NIMH"
+},
+{
+"answer": "Redwall",
+"value": 25561,
+"source": "Redwall"
+},
+{
+"answer": "Snow White",
+"value": 30398,
+"source": "Snow_White"
+},
+{
+"answer": "Number the Stars",
+"value": 6333,
+"source": "Number_the_Stars"
+},
+{
+"answer": "Pat the Bunny",
+"value": 4310,
+"source": "Pat_the_Bunny_(musician)"
+},
+{
+"answer": "Strega Nona",
+"value": 4804,
+"source": "Strega_Nona"
+},
+{
+"answer": "The Little Mermaid",
+"value": 28025,
+"source": "The_Little_Mermaid"
+},
+{
+"answer": "Alexander and the Terrible, Horrible, No Good, Very Bad Day",
+"value": 4433,
+"source": "Alexander_and_the_Terrible,_Horrible,_No_Good,_Very_Bad_Day"
+},
+{
+"answer": "The Polar Express",
+"value": 3490,
+"source": "The_Polar_Express"
+},
+{
+"answer": "Cloudy with a Chance of Meatballs",
+"value": 4341,
+"source": "Cloudy_with_a_Chance_of_Meatballs"
+},
+{
+"answer": "Goldilocks and the Three Bears",
+"value": 26570,
+"source": "Goldilocks_and_the_Three_Bears"
+},
+{
+"answer": "Doctor Dolittle",
+"value": 7727,
+"source": "Doctor_Dolittle"
+},
+{
+"answer": "Howl's Moving Castle",
+"value": 20240,
+"source": "Howl's_Moving_Castle_(novel)"
+},
+{
+"answer": "A Christmas Carol",
+"value": 28608,
+"source": "A_Christmas_Carol"
+},
+{
+"answer": "Eragon",
+"value": 18474,
+"source": "Eragon"
+},
+{
+"answer": "Because of Winn-Dixie",
+"value": 5863,
+"source": "Because_of_Winn-Dixie"
+},
+{
+"answer": "The Tale of Despereaux",
+"value": 5819,
+"source": "The_Tale_of_Despereaux"
+},
+{
+"answer": "Chicka Chicka Boom Boom",
+"value": 3045,
+"source": "Chicka_Chicka_Boom_Boom"
+},
+{
+"answer": "Aesop's Fables",
+"value": 26102,
+"source": "Aesop's_Fables"
+},
+{
+"answer": "The One and Only Ivan",
+"value": 6338,
+"source": "The_One_and_Only_Ivan"
+},
+{
+"answer": "Biscuit",
+"value": 12086,
+"source": "Biscuit"
+},
+{
+"answer": "The Westing Game",
+"value": 5903,
+"source": "The_Westing_Game"
+},
+{
+"answer": "Coraline",
+"value": 17205,
+"source": "Coraline"
+},
+{
+"answer": "The Nutcracker",
+"value": 25124,
+"source": "The_Nutcracker"
+},
+{
+"answer": "Geronimo Stilton",
+"value": 12401,
+"source": "Geronimo_Stilton"
+},
+{
+"answer": "Jack and the Beanstalk",
+"value": 19714,
+"source": "Jack_and_the_Beanstalk"
+},
+{
+"answer": "Artemis Fowl",
+"value": 15001,
+"source": "Artemis_Fowl"
+},
+{
+"answer": "Little Bear",
+"value": 3157,
+"source": "Little_Bear_(book_series)"
+},
+{
+"answer": "The Borrowers",
+"value": 5979,
+"source": "The_Borrowers_(novel)"
+},
+{
+"answer": "Encyclopedia Brown",
+"value": 5445,
+"source": "Encyclopedia_Brown"
+},
+{
+"answer": "The Three Little Pigs",
+"value": 17366,
+"source": "The_Three_Little_Pigs"
+},
+{
+"answer": "Ten Apples Up On Top!",
+"value": 7887,
+"source": "Dr._Seuss_bibliography"
+},
+{
+"answer": "Tales of a Fourth Grade Nothing",
+"value": 4944,
+"source": "Tales_of_a_Fourth_Grade_Nothing"
+},
+{
+"answer": "Eloise",
+"value": 6148,
+"source": "Eloise_(books)"
+},
+{
+"answer": "Make Way for Ducklings",
+"value": 3039,
+"source": "Make_Way_for_Ducklings"
+},
+{
+"answer": "Elephant and Piggie",
+"value": 3379,
+"source": "Elephant_&_Piggie"
+},
+{
+"answer": "Moomin",
+"value": 48872,
+"source": "Moomins"
+},
+{
+"answer": "The Golden Compass",
+"value": 11644,
+"source": "Northern_Lights_(Pullman_novel)"
+},
+{
+"answer": "Old Yeller",
+"value": 4058,
+"source": "Old_Yeller"
+},
+{
+"answer": "From the Mixed-Up Files of Mrs. Basil E. Frankweiler",
+"value": 4647,
+"source": "From_the_Mixed-Up_Files_of_Mrs._Basil_E._Frankweiler"
+},
+{
+"answer": "The Trumpet of the Swan",
+"value": 3496,
+"source": "The_Trumpet_of_the_Swan"
+},
+{
+"answer": "Guess How Much I Love You",
+"value": 2742,
+"source": "Guess_How_Much_I_Love_You"
+},
+{
+"answer": "Tintin",
+"value": 45294,
+"source": "The_Adventures_of_Tintin"
+},
+{
+"answer": "The Boy Who Cried Wolf",
+"value": 15753,
+"source": "The_Boy_Who_Cried_Wolf"
+},
+{
+"answer": "The Faraway Tree",
+"value": 26198,
+"source": "The_Faraway_Tree"
+},
+{
+"answer": "Stellaluna",
+"value": 2787,
+"source": "Stellaluna"
+},
+{
+"answer": "Where the Sidewalk Ends",
+"value": 4870,
+"source": "Where_the_Sidewalk_Ends"
+},
+{
+"answer": "Choose Your Own Adventure",
+"value": 8868,
+"source": "Choose_Your_Own_Adventure"
+},
+{
+"answer": "Room on the Broom",
+"value": 2831,
+"source": "Room_on_the_Broom"
+},
+{
+"answer": "Asterix",
+"value": 31105,
+"source": "Asterix"
+},
+{
+"answer": "The Stinky Cheese Man",
+"value": 2673,
+"source": "The_Stinky_Cheese_Man_and_Other_Fairly_Stupid_Tales"
+},
+{
+"answer": "Mike Mulligan and His Steam Shovel",
+"value": 2604,
+"source": "Mike_Mulligan_and_His_Steam_Shovel"
+},
+{
+"answer": "We're Going on a Bear Hunt",
+"value": 6224,
+"source": "We're_Going_on_a_Bear_Hunt"
+},
+{
+"answer": "The Famous Five",
+"value": 19467,
+"source": "The_Famous_Five"
+},
+{
+"answer": "Flat Stanley",
+"value": 6889,
+"source": "Flat_Stanley"
+},
+{
+"answer": "Superfudge",
+"value": 3497,
+"source": "Superfudge"
+},
+{
+"answer": "The Ugly Duckling",
+"value": 9961,
+"source": "The_Ugly_Duckling"
+},
+{
+"answer": "The Snowy Day",
+"value": 2361,
+"source": "The_Snowy_Day"
+},
+{
+"answer": "Don't Let the Pigeon Drive the Bus!",
+"value": 2619,
+"source": "Don't_Let_the_Pigeon_Drive_the_Bus!"
+},
+{
+"answer": "The Sneetches",
+"value": 5287,
+"source": "The_Sneetches_and_Other_Stories"
+},
+{
+"answer": "Arthur",
+"value": 2191,
+"source": "Arthur_(Besson_book_series)"
+},
+{
+"answer": "Fox in Socks",
+"value": 1991,
+"source": "Fox_in_Socks"
+},
+{
+"answer": "The Smurfs",
+"value": 27184,
+"source": "The_Smurfs"
+},
+{
+"answer": "Just So Stories",
+"value": 3891,
+"source": "Just_So_Stories"
+},
+{
+"answer": "The Tortoise and the Hare",
+"value": 9896,
+"source": "The_Tortoise_and_the_Hare"
+},
+{
+"answer": "Harriet the Spy",
+"value": 3376,
+"source": "Harriet_the_Spy"
+},
+{
+"answer": "Ping",
+"value": 10930,
+"source": "Ping"
+},
+{
+"answer": "Stone Soup",
+"value": 10056,
+"source": "Stone_Soup"
+},
+{
+"answer": "The Last Kids on Earth",
+"value": 6294,
+"source": "The_Last_Kids_on_Earth"
+},
+{
+"answer": "Mother Goose",
+"value": 9188,
+"source": "Mother_Goose"
+},
+{
+"answer": "The Bad Guys",
+"value": 6182,
+"source": "The_Bad_Guys_(book_series)"
+},
+{
+"answer": "The Mouse and the Motorcycle",
+"value": 3002,
+"source": "The_Mouse_and_the_Motorcycle"
+},
+{
+"answer": "Caps for Sale",
+"value": 2032,
+"source": "Caps_for_Sale"
+},
+{
+"answer": "Where's Spot?",
+"value": 3903,
+"source": "Spot_(franchise)"
+},
+{
+"answer": "The Wild Robot",
+"value": 62214,
+"source": "The_Wild_Robot"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer",
+"value": 8561,
+"source": "Rudolph_the_Red-Nosed_Reindeer"
+},
+{
+"answer": "How to Train Your Dragon",
+"value": 17003,
+"source": "How_to_Train_Your_Dragon_(novel_series)"
+},
+{
+"answer": "Dragons Love Tacos",
+"value": null,
+"source": null
+},
+{
+"answer": "Chicken Little",
+"value": 9041,
+"source": "Henny_Penny"
+},
+{
+"answer": "Giraffes Can't Dance",
+"value": null,
+"source": null
+},
+{
+"answer": "The True Story of the Three Little Pigs",
+"value": 2064,
+"source": "The_True_Story_of_the_3_Little_Pigs!"
+},
+{
+"answer": "Amazing Grace",
+"value": 31541,
+"source": "Amazing_Grace"
+},
+{
+"answer": "Goodnight, Goodnight, Construction Site",
+"value": null,
+"source": null
+},
+{
+"answer": "Little Blue Truck",
+"value": null,
+"source": null
+},
+{
+"answer": "Mr. Men",
+"value": 11778,
+"source": "Mr._Men"
+},
+{
+"answer": "The Neverending Story",
+"value": 17519,
+"source": "The_Neverending_Story"
+},
+{
+"answer": "Hop on Pop",
+"value": 1491,
+"source": "Hop_on_Pop"
+},
+{
+"answer": "Three Billy Goats Gruff",
+"value": 7757,
+"source": "Three_Billy_Goats_Gruff"
+},
+{
+"answer": "I Spy",
+"value": 3500,
+"source": "I_Spy_(book_series)"
+},
+{
+"answer": "Big Nate",
+"value": 5013,
+"source": "Big_Nate"
+},
+{
+"answer": "Anpanman",
+"value": 16925,
+"source": "Anpanman"
+},
+{
+"answer": "The Tiger Who Came to Tea",
+"value": 4219,
+"source": "The_Tiger_Who_Came_to_Tea"
+},
+{
+"answer": "The Graveyard Book",
+"value": 5494,
+"source": "The_Graveyard_Book"
+},
+{
+"answer": "The Gingerbread Man",
+"value": 6986,
+"source": "The_Gingerbread_Man"
+},
+{
+"answer": "Blueberries for Sal",
+"value": 1498,
+"source": "Blueberries_for_Sal"
+},
+{
+"answer": "Struwwelpeter",
+"value": 14023,
+"source": "Struwwelpeter"
+},
+{
+"answer": "Tikki Tikki Tembo",
+"value": 7070,
+"source": "Tikki_Tikki_Tembo"
+},
+{
+"answer": "Sarah, Plain and Tall",
+"value": 3148,
+"source": "Sarah,_Plain_and_Tall"
+},
+{
+"answer": "Inkheart",
+"value": 5055,
+"source": "Inkheart"
+},
+{
+"answer": "Yertle the Turtle",
+"value": 3409,
+"source": "Yertle_the_Turtle_and_Other_Stories"
+},
+{
+"answer": "The Indian in the Cupboard",
+"value": 4785,
+"source": "The_Indian_in_the_Cupboard"
+},
+{
+"answer": "Knuffle Bunny",
+"value": 1481,
+"source": "Knuffle_Bunny"
+},
+{
+"answer": "The Paper Bag Princess",
+"value": 2771,
+"source": "The_Paper_Bag_Princess"
+},
+{
+"answer": "Sideways Stories from Wayside School",
+"value": 4221,
+"source": "Sideways_Stories_from_Wayside_School"
+},
+{
+"answer": "I Survived",
+"value": 3984,
+"source": "I_Survived..."
+},
+{
+"answer": "Ella Enchanted",
+"value": 4773,
+"source": "Ella_Enchanted"
+},
+{
+"answer": "The Mitten",
+"value": 1312,
+"source": "Mitten"
+},
+{
+"answer": "Elmer",
+"value": 3458,
+"source": "Elmer_the_Patchwork_Elephant"
+},
+{
+"answer": "The Little Red Hen",
+"value": 5800,
+"source": "The_Little_Red_Hen"
+},
+{
+"answer": "Little Women",
+"value": 55738,
+"source": "Little_Women"
+},
+{
+"answer": "Franklin",
+"value": 1006,
+"source": "Franklin"
+},
+{
+"answer": "Esperanza Rising",
+"value": 4410,
+"source": "Esperanza_Rising"
+},
+{
+"answer": "The Night Before Christmas",
+"value": 5055,
+"source": "A_Visit_from_St._Nicholas"
+},
+{
+"answer": "Shiloh",
+"value": 1842,
+"source": "Shiloh_(Naylor_novel)"
+},
+{
+"answer": "The Snowman",
+"value": 3157,
+"source": "The_Snowman_(picture_book)"
+},
+{
+"answer": "The Worst Witch",
+"value": 7598,
+"source": "The_Worst_Witch"
+},
+{
+"answer": "Little Critter",
+"value": 2507,
+"source": "Mercer_Mayer_bibliography"
+},
+{
+"answer": "Gulliver's Travels",
+"value": 37108,
+"source": "Gulliver's_Travels"
+},
+{
+"answer": "Horton Hatches the Egg",
+"value": 2662,
+"source": "Horton_Hatches_the_Egg"
+},
+{
+"answer": "Robinson Crusoe",
+"value": 35131,
+"source": "Robinson_Crusoe"
+},
+{
+"answer": "Frindle",
+"value": 3692,
+"source": "Frindle"
+},
+{
+"answer": "Maniac Magee",
+"value": 3677,
+"source": "Maniac_Magee"
+},
+{
+"answer": "The Railway Children",
+"value": 6298,
+"source": "The_Railway_Children"
+},
+{
+"answer": "Sylvester and the Magic Pebble",
+"value": 2252,
+"source": "Sylvester_and_the_Magic_Pebble"
+},
+{
+"answer": "Roll of Thunder, Hear My Cry",
+"value": 3673,
+"source": "Roll_of_Thunder,_Hear_My_Cry"
+},
+{
+"answer": "Go, Dog. Go!",
+"value": 2480,
+"source": "Go,_Dog._Go!"
+},
+{
+"answer": "Goodnight Mister Tom",
+"value": 6283,
+"source": "Goodnight_Mister_Tom"
+},
+{
+"answer": "The Magic School Bus",
+"value": 2975,
+"source": "The_Magic_School_Bus_(book_series)"
+},
+{
+"answer": "The Iron Man",
+"value": 6229,
+"source": "The_Iron_Man_(novel)"
+},
+{
+"answer": "Mrs. Piggle-Wiggle",
+"value": 2245,
+"source": "Mrs._Piggle-Wiggle"
+},
+{
+"answer": "Dork Diaries",
+"value": 6704,
+"source": "Dork_Diaries"
+},
+{
+"answer": "Mr. Popper's Penguins",
+"value": 2177,
+"source": "Mr._Popper's_Penguins"
+},
+{
+"answer": "Lyle, Lyle, Crocodile",
+"value": 1958,
+"source": "Lyle,_Lyle,_Crocodile"
+},
+{
+"answer": "Tom Sawyer",
+"value": 26652,
+"source": "The_Adventures_of_Tom_Sawyer"
+},
+{
+"answer": "The Secret Seven",
+"value": 5077,
+"source": "The_Secret_Seven"
+},
+{
+"answer": "Sweet Valley Twins",
+"value": 1450,
+"source": "Sweet_Valley_Twins"
+},
+{
+"answer": "Swallows and Amazons",
+"value": 4993,
+"source": "Swallows_and_Amazons"
+},
+{
+"answer": "Are You My Mother?",
+"value": 1892,
+"source": "Are_You_My_Mother?"
+},
+{
+"answer": "Miss Nelson Is Missing!",
+"value": 653,
+"source": "Miss_Nelson_is_Missing"
+},
+{
+"answer": "Bud, Not Buddy",
+"value": 2835,
+"source": "Bud,_Not_Buddy"
+},
+{
+"answer": "Momo",
+"value": 5789,
+"source": "Momo_(novel)"
+},
+{
+"answer": "Frosty the Snowman",
+"value": 3326,
+"source": "Frosty_the_Snowman"
+},
+{
+"answer": "The Poky Little Puppy",
+"value": 1811,
+"source": "The_Poky_Little_Puppy"
+},
+{
+"answer": "A Bad Case of Stripes",
+"value": 7984,
+"source": "A_Bad_Case_of_Stripes"
+},
+{
+"answer": "The Monster at the End of This Book",
+"value": 1760,
+"source": "The_Monster_at_the_End_of_This_Book"
+},
+{
+"answer": "Fancy Nancy",
+"value": 2148,
+"source": "Fancy_Nancy"
+},
+{
+"answer": "Sounder",
+"value": 869,
+"source": "Sounder_(novel)"
+},
+{
+"answer": "Walk Two Moons",
+"value": 2716,
+"source": "Walk_Two_Moons"
+},
+{
+"answer": "Skippyjon Jones",
+"value": 2095,
+"source": "Skippyjon_Jones"
+},
+{
+"answer": "A Wizard of Earthsea",
+"value": 17844,
+"source": "A_Wizard_of_Earthsea"
+},
+{
+"answer": "Bone",
+"value": 10675,
+"source": "Bone_(comics)"
+},
+{
+"answer": "Lilly's Purple Plastic Purse",
+"value": 1358,
+"source": "Kevin_Henkes"
+},
+{
+"answer": "Zog",
+"value": 3531,
+"source": "Zog_(children's_book)"
+},
+{
+"answer": "How to Eat Fried Worms",
+"value": 2391,
+"source": "How_to_Eat_Fried_Worms"
+},
+{
+"answer": "Ramona Quimby, Age 8",
+"value": 837,
+"source": "Ramona_Quimby,_Age_8"
+},
+{
+"answer": "The Watsons Go to Birmingham",
+"value": 2623,
+"source": "The_Watsons_Go_to_Birmingham_–_1963"
+},
+{
+"answer": "The Water-Babies",
+"value": 3799,
+"source": "The_Water-Babies"
+},
+{
+"answer": "Chrysanthemum",
+"value": 1238,
+"source": "Chrysanthemum_(book)"
+},
+{
+"answer": "Hoot",
+"value": 2598,
+"source": "Hoot_(novel)"
+},
+{
+"answer": "Freckle Juice",
+"value": 798,
+"source": "Freckle_Juice"
+},
+{
+"answer": "Henry Huggins",
+"value": 757,
+"source": "Henry_Huggins_(novel)"
+},
+{
+"answer": "The Secret of the Old Clock",
+"value": 2500,
+"source": "The_Secret_of_the_Old_Clock"
+},
+{
+"answer": "The Five Chinese Brothers",
+"value": 2799,
+"source": "The_Five_Chinese_Brothers"
+},
+{
+"answer": "The Chronicles of Prydain",
+"value": 13318,
+"source": "The_Chronicles_of_Prydain"
+},
+{
+"answer": "In the Night Kitchen",
+"value": 2953,
+"source": "In_the_Night_Kitchen"
+},
+{
+"answer": "War Horse",
+"value": 3562,
+"source": "War_Horse_(novel)"
+},
+{
+"answer": "Big Red Barn",
+"value": null,
+"source": null
+},
+{
+"answer": "Horrid Henry",
+"value": 3577,
+"source": "Horrid_Henry"
+},
+{
+"answer": "Smile",
+"value": 1865,
+"source": "Smile_(comic_book)"
+},
+{
+"answer": "Chicken Soup with Rice",
+"value": null,
+"source": null
+},
+{
+"answer": "Hank the Cowdog",
+"value": 1943,
+"source": "Hank_the_Cowdog"
+},
+{
+"answer": "The Day the Crayons Quit",
+"value": 1331,
+"source": "The_Day_the_Crayons_Quit"
+},
+{
+"answer": "Nate the Great",
+"value": 1527,
+"source": "Nate_the_Great"
+},
+{
+"answer": "Leo the Late Bloomer",
+"value": null,
+"source": null
+},
+{
+"answer": "Stig of the Dump",
+"value": 3460,
+"source": "Stig_of_the_Dump"
+},
+{
+"answer": "Ivy and Bean",
+"value": 1612,
+"source": "Ivy_+_Bean"
+},
+{
+"answer": "Sammy the Seal",
+"value": null,
+"source": null
+},
+{
+"answer": "Morris the Moose",
+"value": null,
+"source": null
+},
+{
+"answer": "Five Children and It",
+"value": 3330,
+"source": "Five_Children_and_It"
+},
+{
+"answer": "Robert the Rose Horse",
+"value": null,
+"source": null
+},
+{
+"answer": "The Best Nest",
+"value": null,
+"source": null
+},
+{
+"answer": "Big Dog... Little Dog",
+"value": null,
+"source": null
+},
+{
+"answer": "No, David!",
+"value": 5261,
+"source": "No,_David!"
+},
+{
+"answer": "The Elf on the Shelf",
+"value": 2457,
+"source": "The_Elf_on_the_Shelf"
+},
+{
+"answer": "Swiss Family Robinson",
+"value": 10800,
+"source": "The_Swiss_Family_Robinson"
+},
+{
+"answer": "Stone Fox",
+"value": 1742,
+"source": "Stone_Fox"
+},
+{
+"answer": "Pinkalicious",
+"value": 1335,
+"source": "Pinkalicious"
+},
+{
+"answer": "Llama Llama Red Pajama",
+"value": 84,
+"source": "Llama_llama"
+},
+{
+"answer": "Max and Moritz",
+"value": 3523,
+"source": "Max_and_Moritz"
+},
+{
+"answer": "Horrible Histories",
+"value": 3253,
+"source": "Horrible_Histories_(book_series)"
+},
+{
+"answer": "Stick Man",
+"value": 2670,
+"source": "Stick_Man"
+},
+{
+"answer": "Good Night, Gorilla",
+"value": 878,
+"source": "Good_Night,_Gorilla"
+},
+{
+"answer": "Rainbow Magic",
+"value": 3197,
+"source": "Rainbow_Magic"
+},
+{
+"answer": "Mog the Forgetful Cat",
+"value": null,
+"source": null
+},
+{
+"answer": "Babar",
+"value": 721,
+"source": "Babar"
+},
+{
+"answer": "Judy Moody",
+"value": 1353,
+"source": "Judy_Moody"
+},
+{
+"answer": "There's a Wocket in My Pocket!",
+"value": 855,
+"source": "There's_a_Wocket_in_My_Pocket!"
+},
+{
+"answer": "Dr. Seuss's ABC",
+"value": 860,
+"source": "Dr._Seuss's_ABC"
+},
+{
+"answer": "The Invention of Hugo Cabret",
+"value": 5320,
+"source": "The_Invention_of_Hugo_Cabret"
+},
+{
+"answer": "The Miraculous Journey of Edward Tulane",
+"value": 5415,
+"source": "The_Miraculous_Journey_of_Edward_Tulane"
+},
+{
+"answer": "Ranger's Apprentice",
+"value": 9820,
+"source": "Ranger's_Apprentice"
+},
+{
+"answer": "The City of Ember",
+"value": 8966,
+"source": "The_City_of_Ember"
+},
+{
+"answer": "Amulet",
+"value": 5467,
+"source": "Amulet_(comics)"
+},
+{
+"answer": "Hairy Maclary",
+"value": 3376,
+"source": "Hairy_Maclary_and_Friends"
+},
+{
+"answer": "Tom Gates",
+"value": 2934,
+"source": "Tom_Gates"
+},
+{
+"answer": "American Girl",
+"value": 10909,
+"source": "American_Girl"
+},
+{
+"answer": "The Wonky Donkey",
+"value": 853,
+"source": "The_Wonky_Donkey"
+},
+{
+"answer": "My Side of the Mountain",
+"value": 6464,
+"source": "My_Side_of_the_Mountain"
+},
+{
+"answer": "Owl Moon",
+"value": 605,
+"source": "Owl_Moon"
+},
+{
+"answer": "Tracy Beaker",
+"value": 2653,
+"source": "Tracy_Beaker"
+},
+{
+"answer": "Peepo",
+"value": 2294,
+"source": "Janet_and_Allan_Ahlberg"
+},
+{
+"answer": "Richard Scarry's Busytown",
+"value": 691,
+"source": "Richard_Scarry's_Busytown"
+},
+{
+"answer": "Totto-Chan",
+"value": 2985,
+"source": "Totto-Chan:_The_Little_Girl_at_the_Window"
+},
+{
+"answer": "Each Peach Pear Plum",
+"value": 2294,
+"source": "Janet_and_Allan_Ahlberg"
+},
+{
+"answer": "The 39 Clues",
+"value": 7758,
+"source": "The_39_Clues"
+},
+{
+"answer": "Mr. Brown Can Moo! Can You?",
+"value": 709,
+"source": "Mr._Brown_Can_Moo!_Can_You?"
+},
+{
+"answer": "Olivia",
+"value": 420,
+"source": "Olivia_(Bussy_novel)"
+},
+{
+"answer": "Cam Jansen",
+"value": 879,
+"source": "Cam_Jansen"
+},
+{
+"answer": "Bad Kitty",
+"value": 948,
+"source": "Bad_Kitty_(book_series)"
+},
+{
+"answer": "The Runaway Bunny",
+"value": 1807,
+"source": "The_Runaway_Bunny"
+},
+{
+"answer": "Keeper of the Lost Cities",
+"value": 7161,
+"source": "Keeper_of_the_Lost_Cities"
+},
+{
+"answer": "The Chocolate Touch",
+"value": 997,
+"source": "The_Chocolate_Touch"
+},
+{
+"answer": "Beast Quest",
+"value": 2486,
+"source": "Beast_Quest"
+},
+{
+"answer": "The Spiderwick Chronicles",
+"value": 7656,
+"source": "The_Spiderwick_Chronicles"
+},
+{
+"answer": "Bunnicula",
+"value": 5160,
+"source": "Bunnicula"
+},
+{
+"answer": "Deltora Quest",
+"value": 7335,
+"source": "Deltora_Quest_(book_series)"
+},
+{
+"answer": "Meg and Mog",
+"value": 1985,
+"source": "Meg_and_Mog"
+},
+{
+"answer": "Guardians of Ga'Hoole",
+"value": 6517,
+"source": "Guardians_of_Ga'Hoole"
+},
+{
+"answer": "The Foot Book",
+"value": 484,
+"source": "The_Foot_Book"
+},
+{
+"answer": "Le Petit Nicolas",
+"value": 2613,
+"source": "Le_Petit_Nicolas"
+},
+{
+"answer": "The Pout-Pout Fish",
+"value": 524,
+"source": "Deborah_Diesen"
+},
+{
+"answer": "Gentle Ben",
+"value": 5455,
+"source": "Gentle_Ben"
+},
+{
+"answer": "The 13-Storey Treehouse",
+"value": 2422,
+"source": "The_13-Storey_Treehouse"
+},
+{
+"answer": "The Land of Stories",
+"value": 5931,
+"source": "The_Land_of_Stories"
+},
+{
+"answer": "Henry and Mudge",
+"value": 679,
+"source": "Henry_and_Mudge"
+},
+{
+"answer": "Press Here",
+"value": 472,
+"source": "Hervé_Tullet"
+},
+{
+"answer": "Who Was...?",
+"value": 731,
+"source": "Who_Was...?"
+},
+{
+"answer": "A Fish Out of Water",
+"value": 1474,
+"source": "A_Fish_Out_of_Water_(book)"
+},
+{
+"answer": "Funnybones",
+"value": 1619,
+"source": "Funnybones"
+},
+{
+"answer": "Millions of Cats",
+"value": 1259,
+"source": "Millions_of_Cats"
+},
+{
+"answer": "Tom's Midnight Garden",
+"value": 1843,
+"source": "Tom's_Midnight_Garden"
+},
+{
+"answer": "The Very Busy Spider",
+"value": null,
+"source": null
+},
+{
+"answer": "Put Me in the Zoo",
+"value": 228,
+"source": "Robert_Lopshire"
+},
+{
+"answer": "The Very Quiet Cricket",
+"value": null,
+"source": null
+},
+{
+"answer": "Emil and the Detectives",
+"value": 1988,
+"source": "Emil_and_the_Detectives"
+},
+{
+"answer": "From Head to Toe",
+"value": null,
+"source": null
+},
+{
+"answer": "Dear Zoo",
+"value": 351,
+"source": "Rod_Campbell"
+},
+{
+"answer": "The Bad Seed",
+"value": 2955,
+"source": "The_Bad_Seed"
+},
+{
+"answer": "The Snail and the Whale",
+"value": 1301,
+"source": "The_Snail_and_the_Whale"
+},
+{
+"answer": "Froggy Gets Dressed",
+"value": 359,
+"source": "Froggy"
+},
+{
+"answer": "The Going to Bed Book",
+"value": null,
+"source": null
+},
+{
+"answer": "The Saddle Club",
+"value": 5596,
+"source": "The_Saddle_Club"
+},
+{
+"answer": "But Not the Hippopotamus",
+"value": null,
+"source": null
+},
+{
+"answer": "Hippos Go Berserk",
+"value": null,
+"source": null
+},
+{
+"answer": "Sheep in a Jeep",
+"value": null,
+"source": null
+},
+{
+"answer": "The Boy in the Dress",
+"value": 1663,
+"source": "The_Boy_in_the_Dress_(novel)"
+},
+{
+"answer": "Duck on a Bike",
+"value": null,
+"source": null
+},
+{
+"answer": "The Dark Is Rising",
+"value": 4359,
+"source": "The_Dark_Is_Rising"
+},
+{
+"answer": "Bear Snores On",
+"value": null,
+"source": null
+},
+{
+"answer": "Gregor the Overlander",
+"value": 4534,
+"source": "Gregor_the_Overlander"
+},
+{
+"answer": "The Magic Pudding",
+"value": 1963,
+"source": "The_Magic_Pudding"
+},
+{
+"answer": "Splat the Cat",
+"value": 263,
+"source": "Splat_the_Cat"
+},
+{
+"answer": "Tacky the Penguin",
+"value": null,
+"source": null
+},
+{
+"answer": "Frederick",
+"value": 978,
+"source": "Frederick_(book)"
+},
+{
+"answer": "Gangsta Granny",
+"value": 1510,
+"source": "Gangsta_Granny"
+},
+{
+"answer": "David Goes to School",
+"value": null,
+"source": null
+},
+{
+"answer": "Johnny Tremain",
+"value": 3607,
+"source": "Johnny_Tremain"
+},
+{
+"answer": "First Day Jitters",
+"value": null,
+"source": null
+},
+{
+"answer": "The Night Before Kindergarten",
+"value": null,
+"source": null
+},
+{
+"answer": "Miss Bindergarten Gets Ready for Kindergarten",
+"value": null,
+"source": null
+},
+{
+"answer": "The Recess Queen",
+"value": null,
+"source": null
+},
+{
+"answer": "Blinky Bill",
+"value": 1932,
+"source": "Blinky_Bill"
+},
+{
+"answer": "Thank You, Mr. Falker",
+"value": null,
+"source": null
+},
+{
+"answer": "The Keeping Quilt",
+"value": null,
+"source": null
+},
+{
+"answer": "Cat Kid Comic Club",
+"value": 2989,
+"source": "Cat_Kid_Comic_Club"
+},
+{
+"answer": "Dick and Jane",
+"value": 5148,
+"source": "Dick_and_Jane"
+},
+{
+"answer": "The Name Jar",
+"value": null,
+"source": null
+},
+{
+"answer": "Fablehaven",
+"value": 3763,
+"source": "Fablehaven"
+},
+{
+"answer": "The Yearling",
+"value": 3469,
+"source": "The_Yearling"
+},
+{
+"answer": "I Want My Hat Back",
+"value": 2484,
+"source": "I_Want_My_Hat_Back"
+},
+{
+"answer": "Billionaire Boy",
+"value": 1243,
+"source": "Billionaire_Boy"
+},
+{
+"answer": "Iggy Peck, Architect",
+"value": null,
+"source": null
+},
+{
+"answer": "Rosie Revere, Engineer",
+"value": null,
+"source": null
+},
+{
+"answer": "The Couch Potato",
+"value": 2322,
+"source": "Couch_potato"
+},
+{
+"answer": "Harry the Dirty Dog",
+"value": 734,
+"source": "Harry_the_Dirty_Dog"
+},
+{
+"answer": "Swimmy",
+"value": 702,
+"source": "Swimmy_(book)"
+},
+{
+"answer": "Little Golden Books",
+"value": 3842,
+"source": "Little_Golden_Books"
+},
+{
+"answer": "Grumpy Monkey",
+"value": null,
+"source": null
+},
+{
+"answer": "We Don't Eat Our Classmates",
+"value": null,
+"source": null
+},
+{
+"answer": "The Book with No Pictures",
+"value": null,
+"source": null
+},
+{
+"answer": "The Jolly Postman",
+"value": 790,
+"source": "The_Jolly_Postman"
+},
+{
+"answer": "Snugglepot and Cuddlepie",
+"value": 1330,
+"source": "Snugglepot_and_Cuddlepie"
+},
+{
+"answer": "Misty of Chincoteague",
+"value": 2631,
+"source": "Misty_of_Chincoteague_(novel)"
+},
+{
+"answer": "The Witch of Blackbird Pond",
+"value": 2690,
+"source": "The_Witch_of_Blackbird_Pond"
+},
+{
+"answer": "Click, Clack, Moo: Cows That Type",
+"value": 1393,
+"source": "Click,_Clack,_Moo"
+},
+{
+"answer": "Pendragon",
+"value": 3300,
+"source": "Pendragon:_Journal_of_an_Adventure_Through_Time_and_Space"
+},
+{
+"answer": "The Cay",
+"value": 2666,
+"source": "The_Cay"
+},
+{
+"answer": "The Grouchy Ladybug",
+"value": 1131,
+"source": "The_Grouchy_Ladybug"
+},
+{
+"answer": "Danny and the Dinosaur",
+"value": 421,
+"source": "Danny_and_the_Dinosaur"
+},
+{
+"answer": "Timmy Failure",
+"value": 794,
+"source": "Timmy_Failure_(book_series)"
+},
+{
+"answer": "Burglar Bill",
+"value": 428,
+"source": "Burglar_Bill"
+},
+{
+"answer": "The Mysterious Benedict Society",
+"value": 2632,
+"source": "The_Mysterious_Benedict_Society_(novel)"
+},
+{
+"answer": "The Carrot Seed",
+"value": 256,
+"source": "The_Carrot_Seed"
+},
+{
+"answer": "Septimus Heap",
+"value": 2818,
+"source": "Septimus_Heap"
+},
+{
+"answer": "The Smartest Giant in Town",
+"value": 364,
+"source": "The_Smartest_Giant_in_Town"
+},
+{
+"answer": "The Incredible Journey",
+"value": 2282,
+"source": "The_Incredible_Journey"
+},
+{
+"answer": "A Hole Is to Dig",
+"value": 225,
+"source": "A_Hole_Is_to_Dig"
+},
+{
+"answer": "Mr Stink",
+"value": 682,
+"source": "Mr_Stink"
+},
+{
+"answer": "The Black Stallion",
+"value": 2124,
+"source": "The_Black_Stallion"
+},
+{
+"answer": "Guess Who?",
+"value": 300,
+"source": "no_page_estimate"
+},
+{
+"answer": "Possum Magic",
+"value": 787,
+"source": "Possum_Magic"
+},
+{
+"answer": "Roller Girl",
+"value": 1500,
+"source": "no_page_estimate"
+},
+{
+"answer": "Drama",
+"value": 1496,
+"source": "Drama_(graphic_novel)"
+},
+{
+"answer": "New Kid",
+"value": 1460,
+"source": "New_Kid"
+},
+{
+"answer": "Narwhal and Jelly",
+"value": null,
+"source": null
+},
+{
+"answer": "The School for Good and Evil",
+"value": 2482,
+"source": "The_School_for_Good_and_Evil_(novel)"
+},
+{
+"answer": "Mercy Watson",
+"value": 1570,
+"source": "Mercy_Watson_series"
+},
+{
+"answer": "Dear America",
+"value": 2648,
+"source": "Dear_America"
+},
+{
+"answer": "The Cricket in Times Square",
+"value": 1662,
+"source": "The_Cricket_in_Times_Square"
+},
+{
+"answer": "Noddy",
+"value": 223,
+"source": "Noddy"
+},
+{
+"answer": "Polar Bear, Polar Bear, What Do You Hear?",
+"value": 693,
+"source": "Polar_Bear,_Polar_Bear,_What_Do_You_Hear?"
+},
+{
+"answer": "This Is Not My Hat",
+"value": 1053,
+"source": "This_Is_Not_My_Hat"
+},
+{
+"answer": "Papa, Please Get the Moon for Me",
+"value": 673,
+"source": "Papa,_Please_Get_the_Moon_for_Me"
+},
+{
+"answer": "Charlie Bone",
+"value": 2299,
+"source": "Children_of_the_Red_King"
+},
+{
+"answer": "Pax",
+"value": 1175,
+"source": "Pax"
+},
+{
+"answer": "The Sign of the Beaver",
+"value": 1633,
+"source": "The_Sign_of_the_Beaver"
+},
+{
+"answer": "Guri and Gura",
+"value": 460,
+"source": "Guri_and_Gura"
+},
+{
+"answer": "Panda Bear, Panda Bear, What Do You See?",
+"value": 671,
+"source": "Panda_Bear,_Panda_Bear,_What_Do_You_See?"
+},
+{
+"answer": "Ada Twist, Scientist",
+"value": 892,
+"source": "Ada_Twist,_Scientist"
+},
+{
+"answer": "The Zack Files",
+"value": 1457,
+"source": "The_Zack_Files"
+},
+{
+"answer": "Flora & Ulysses",
+"value": 1009,
+"source": "Flora_&_Ulysses"
+},
+{
+"answer": "El Deafo",
+"value": 1100,
+"source": "El_Deafo"
+},
+{
+"answer": "Lunch Lady",
+"value": 1207,
+"source": "Lunch_lady"
+},
+{
+"answer": "Wonderstruck",
+"value": 967,
+"source": "Wonderstruck_(novel)"
+},
+{
+"answer": "Guts",
+"value": 1027,
+"source": "Guts_(graphic_novel)"
+},
+{
+"answer": "Last Stop on Market Street",
+"value": 778,
+"source": "Last_Stop_on_Market_Street"
+},
+{
+"answer": "Julie of the Wolves",
+"value": 1434,
+"source": "Julie_of_the_Wolves"
+},
+{
+"answer": "The Dot",
+"value": 736,
+"source": "The_Dot_(book)"
+},
+{
+"answer": "Sisters",
+"value": 946,
+"source": "Sisters_(graphic_novel)"
+},
+{
+"answer": "The Sisters Grimm",
+"value": 1936,
+"source": "The_Sisters_Grimm"
+},
+{
+"answer": "The Kissing Hand",
+"value": 622,
+"source": "The_Kissing_Hand"
+},
+{
+"answer": "Spy School",
+"value": 1751,
+"source": "Spy_School"
+},
+{
+"answer": "The Napping House",
+"value": 442,
+"source": "Audrey_Wood"
+},
+{
+"answer": "My Friend Flicka",
+"value": 1204,
+"source": "My_Friend_Flicka"
+},
+{
+"answer": "Front Desk",
+"value": 817,
+"source": "Front_Desk_(book)"
+},
+{
+"answer": "Lassie Come-Home",
+"value": 1200,
+"source": "Lassie_Come-Home"
+},
+{
+"answer": "Barnyard Dance",
+"value": 328,
+"source": "Rise_Up_Singing"
+},
+{
+"answer": "Moo, Baa, La La La!",
+"value": 302,
+"source": "Moo,_Baa,_La_La_La!"
+},
+{
+"answer": "The Princess in Black",
+"value": 920,
+"source": "The_Princess_in_Black"
+},
+{
+"answer": "Ghosts",
+"value": 829,
+"source": "Ghosts_(graphic_novel)"
+},
+{
+"answer": "Officer Buckle and Gloria",
+"value": 406,
+"source": "Officer_Buckle_and_Gloria"
+},
+{
+"answer": "Tar Beach",
+"value": 517,
+"source": "Tar_Beach"
+},
+{
+"answer": "Summer of the Monkeys",
+"value": 1179,
+"source": "Summer_of_the_Monkeys"
+},
+{
+"answer": "InvestiGators",
+"value": 848,
+"source": "John_Patrick_Green"
+},
+{
+"answer": "Rascal",
+"value": 1097,
+"source": "Rascal_(book)"
+},
+{
+"answer": "The Penderwicks",
+"value": 1219,
+"source": "The_Penderwicks"
+},
+{
+"answer": "Caddie Woodlawn",
+"value": 949,
+"source": "Caddie_Woodlawn"
+},
+{
+"answer": "Giggle, Giggle, Quack",
+"value": 221,
+"source": "Giggle,_Giggle,_Quack"
+},
+{
+"answer": "Time for Bed",
+"value": 80,
+"source": "Time_for_Bed_(Fox_book)"
+},
+{
+"answer": "King Bidgood's in the Bathtub",
+"value": 200,
+"source": "King_Bidgood's_in_the_Bathtub"
+},
+{
+"answer": "Bark, George",
+"value": 129,
+"source": "Bark,_George"
+},
+{
+"answer": "Babymouse",
+"value": 493,
+"source": "Babymouse"
+},
+{
+"answer": "Clementine",
+"value": 543,
+"source": "Clementine_(series)"
+},
+{
+"answer": "Journey",
+"value": 276,
+"source": "Journey_(novel)"
+},
+{
+"answer": "Not a Box",
+"value": 198,
+"source": "Not_a_Box"
+},
+{
+"answer": "Extra Yarn",
+"value": 261,
+"source": "Extra_Yarn"
+},
+{
+"answer": "Ish",
+"value": 149,
+"source": "Ish"
+},
+{
+"answer": "King of the Wind",
+"value": 616,
+"source": "King_of_the_Wind"
+},
+{
+"answer": "Call It Courage",
+"value": 690,
+"source": "Call_It_Courage"
+},
+{
+"answer": "The Good Egg",
+"value": 112,
+"source": "The_Good_Egg"
+},
+{
+"answer": "Hilo",
+"value": 300,
+"source": "no_page_estimate"
+},
+{
+"answer": "Marvin Redpost",
+"value": 406,
+"source": "Marvin_Redpost"
+},
+{
+"answer": "Owl Babies",
+"value": 796,
+"source": "Owl_Babies"
+},
+{
+"answer": "Horrible Harry",
+"value": 338,
+"source": "Horrible_Harry"
+},
+{
+"answer": "Owly",
+"value": 257,
+"source": "Owly"
+},
+{
+"answer": "Whatever After",
+"value": null,
+"source": null
+},
+{
+"answer": "The Never Girls",
+"value": null,
+"source": null
+},
+{
+"answer": "On the Night You Were Born",
+"value": null,
+"source": null
+},
+{
+"answer": "Magic Kitten",
+"value": null,
+"source": null
+},
+{
+"answer": "Puppy Place",
+"value": null,
+"source": null
+},
+{
+"answer": "Rabbit Hill",
+"value": 362,
+"source": "Rabbit_Hill"
+},
+{
+"answer": "Stink",
+"value": 176,
+"source": "Stink!"
+},
+{
+"answer": "The Wonderful Things You Will Be",
+"value": null,
+"source": null
+},
+{
+"answer": "Bink & Gollie",
+"value": 91,
+"source": "Bink_&_Gollie"
+},
+{
+"answer": "Savvy",
+"value": 408,
+"source": "Savvy_(novel)"
+},
+{
+"answer": "The Celery Stalks at Midnight",
+"value": 71,
+"source": "Celery_Stalks_at_Midnight"
+},
+{
+"answer": "Step into Reading",
+"value": null,
+"source": null
+},
+{
+"answer": "Bob Books",
+"value": 324,
+"source": "Bob_Books"
+},
+{
+"answer": "I Love You to the Moon and Back",
+"value": null,
+"source": null
+},
+{
+"answer": "Pony Pals",
+"value": 218,
+"source": "Jeanne_Betancourt"
+},
+{
+"answer": "Highlights",
+"value": 210,
+"source": "Highlight"
+}
+]
+}

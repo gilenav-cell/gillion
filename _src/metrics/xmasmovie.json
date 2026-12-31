@@ -1,0 +1,1481 @@
+{
+"question": "Name a Christmas movie",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Home Alone",
+"value": 83587,
+"source": "Home_Alone"
+},
+{
+"answer": "Die Hard",
+"value": 54327,
+"source": "Die_Hard"
+},
+{
+"answer": "Home Alone 2",
+"value": 103037,
+"source": "Home_Alone_2:_Lost_in_New_York"
+},
+{
+"answer": "It's a Wonderful Life",
+"value": 44642,
+"source": "It's_a_Wonderful_Life"
+},
+{
+"answer": "Love Actually",
+"value": 56556,
+"source": "Love_Actually"
+},
+{
+"answer": "The Nightmare Before Christmas",
+"value": 59918,
+"source": "The_Nightmare_Before_Christmas"
+},
+{
+"answer": "The Polar Express",
+"value": 29573,
+"source": "The_Polar_Express_(film)"
+},
+{
+"answer": "Elf",
+"value": 26702,
+"source": "Elf_(film)"
+},
+{
+"answer": "A Christmas Story",
+"value": 23449,
+"source": "A_Christmas_Story"
+},
+{
+"answer": "The Holdovers",
+"value": 59112,
+"source": "The_Holdovers"
+},
+{
+"answer": "Batman Returns",
+"value": 55606,
+"source": "Batman_Returns"
+},
+{
+"answer": "The Holiday",
+"value": 26478,
+"source": "The_Holiday"
+},
+{
+"answer": "National Lampoon's Christmas Vacation",
+"value": 19487,
+"source": "National_Lampoon's_Christmas_Vacation"
+},
+{
+"answer": "Edward Scissorhands",
+"value": 52835,
+"source": "Edward_Scissorhands"
+},
+{
+"answer": "The Grinch",
+"value": 15877,
+"source": "The_Grinch_(film)"
+},
+{
+"answer": "Lethal Weapon",
+"value": 29158,
+"source": "Lethal_Weapon"
+},
+{
+"answer": "While You Were Sleeping",
+"value": 33001,
+"source": "While_You_Were_Sleeping_(film)"
+},
+{
+"answer": "Silent Night",
+"value": 23249,
+"source": "Silent_Night_(2021_film)"
+},
+{
+"answer": "A Christmas Carol",
+"value": 16828,
+"source": "A_Christmas_Carol_(2009_film)"
+},
+{
+"answer": "Serendipity",
+"value": 23672,
+"source": "Serendipity_(film)"
+},
+{
+"answer": "Miracle on 34th Street",
+"value": 12528,
+"source": "Miracle_on_34th_Street_(1994_film)"
+},
+{
+"answer": "Jingle All the Way",
+"value": 14396,
+"source": "Jingle_All_the_Way"
+},
+{
+"answer": "The Santa Clause",
+"value": 11795,
+"source": "The_Santa_Clause"
+},
+{
+"answer": "Gremlins",
+"value": 42899,
+"source": "Gremlins"
+},
+{
+"answer": "Bad Santa",
+"value": 11858,
+"source": "Bad_Santa"
+},
+{
+"answer": "Violent Night",
+"value": 43036,
+"source": "Violent_Night"
+},
+{
+"answer": "The Christmas Chronicles 2",
+"value": 24634,
+"source": "The_Christmas_Chronicles_2"
+},
+{
+"answer": "The Muppet Christmas Carol",
+"value": 11289,
+"source": "The_Muppet_Christmas_Carol"
+},
+{
+"answer": "Red One",
+"value": 36974,
+"source": "Red_One_(film)"
+},
+{
+"answer": "White Christmas",
+"value": 9238,
+"source": "White_Christmas_(film)"
+},
+{
+"answer": "Trading Places",
+"value": 38079,
+"source": "Trading_Places"
+},
+{
+"answer": "Just Friends",
+"value": 13604,
+"source": "Just_Friends"
+},
+{
+"answer": "Friday After Next",
+"value": 14170,
+"source": "Friday_After_Next"
+},
+{
+"answer": "Scrooged",
+"value": 9135,
+"source": "Scrooged"
+},
+{
+"answer": "Eight Crazy Nights",
+"value": 10711,
+"source": "Eight_Crazy_Nights"
+},
+{
+"answer": "Home Sweet Home Alone",
+"value": 18670,
+"source": "Home_Sweet_Home_Alone"
+},
+{
+"answer": "Rudolph the Red-Nosed Reindeer",
+"value": 7586,
+"source": "Rudolph_the_Red-Nosed_Reindeer_(TV_special)"
+},
+{
+"answer": "The Family Stone",
+"value": 19701,
+"source": "The_Family_Stone"
+},
+{
+"answer": "The Family Man",
+"value": 22852,
+"source": "The_Family_Man"
+},
+{
+"answer": "Home Alone 3",
+"value": 22213,
+"source": "Home_Alone_3"
+},
+{
+"answer": "Carry-On",
+"value": 41201,
+"source": "Carry-On"
+},
+{
+"answer": "Last Christmas",
+"value": 18726,
+"source": "Last_Christmas_(film)"
+},
+{
+"answer": "Klaus",
+"value": 15126,
+"source": "Klaus_(film)"
+},
+{
+"answer": "Four Christmases",
+"value": 6585,
+"source": "Four_Christmases"
+},
+{
+"answer": "A Charlie Brown Christmas",
+"value": 5924,
+"source": "A_Charlie_Brown_Christmas"
+},
+{
+"answer": "Iron Man 3",
+"value": 48513,
+"source": "Iron_Man_3"
+},
+{
+"answer": "Krampus",
+"value": 8709,
+"source": "Krampus_(film)"
+},
+{
+"answer": "Dr. Seuss' The Grinch",
+"value": 15877,
+"source": "The_Grinch_(film)"
+},
+{
+"answer": "Spirited",
+"value": 12579,
+"source": "Spirited_(film)"
+},
+{
+"answer": "The Santa Clause 3",
+"value": 6273,
+"source": "The_Santa_Clause_3:_The_Escape_Clause"
+},
+{
+"answer": "The Santa Clause 2",
+"value": 6079,
+"source": "The_Santa_Clause_2"
+},
+{
+"answer": "A Very Harold & Kumar Christmas",
+"value": 7820,
+"source": "A_Very_Harold_&_Kumar_3D_Christmas"
+},
+{
+"answer": "Kiss Kiss Bang Bang",
+"value": 26786,
+"source": "Kiss_Kiss_Bang_Bang"
+},
+{
+"answer": "Jack Frost",
+"value": 9764,
+"source": "Jack_Frost_(1998_film)"
+},
+{
+"answer": "Arthur Christmas",
+"value": 9185,
+"source": "Arthur_Christmas"
+},
+{
+"answer": "Meet Me in St. Louis",
+"value": 20931,
+"source": "Meet_Me_in_St._Louis"
+},
+{
+"answer": "Fred Claus",
+"value": 5132,
+"source": "Fred_Claus"
+},
+{
+"answer": "Daddy's Home 2",
+"value": 14259,
+"source": "Daddy's_Home_2"
+},
+{
+"answer": "Mickey's Christmas Carol",
+"value": 5856,
+"source": "Mickey's_Christmas_Carol"
+},
+{
+"answer": "Frosty the Snowman",
+"value": 4334,
+"source": "Frosty_the_Snowman_(TV_special)"
+},
+{
+"answer": "A Christmas Carol 2009",
+"value": 16828,
+"source": "A_Christmas_Carol_(2009_film)"
+},
+{
+"answer": "Christmas with the Kranks",
+"value": 8303,
+"source": "Christmas_with_the_Kranks"
+},
+{
+"answer": "Love Hard",
+"value": 6368,
+"source": "Love_Hard"
+},
+{
+"answer": "Deck the Halls",
+"value": 8294,
+"source": "Deck_the_Halls_(2006_film)"
+},
+{
+"answer": "The Star",
+"value": 7061,
+"source": "The_Star_(2017_film)"
+},
+{
+"answer": "Die Hard 2",
+"value": 21986,
+"source": "Die_Hard_2"
+},
+{
+"answer": "Black Christmas",
+"value": 16205,
+"source": "Black_Christmas_(1974_film)"
+},
+{
+"answer": "The Christmas Chronicles",
+"value": 6307,
+"source": "The_Christmas_Chronicles"
+},
+{
+"answer": "Scrooge",
+"value": 3907,
+"source": "Scrooge_(1970_film)"
+},
+{
+"answer": "The Princess Switch",
+"value": 4164,
+"source": "The_Princess_Switch"
+},
+{
+"answer": "A Bad Moms Christmas",
+"value": 8965,
+"source": "A_Bad_Moms_Christmas"
+},
+{
+"answer": "Holidate",
+"value": 5532,
+"source": "Holidate"
+},
+{
+"answer": "Candy Cane Lane",
+"value": 5666,
+"source": "Candy_Cane_Lane_(film)"
+},
+{
+"answer": "A Christmas Story Christmas",
+"value": 5814,
+"source": "A_Christmas_Story_Christmas"
+},
+{
+"answer": "Office Christmas Party",
+"value": 7375,
+"source": "Office_Christmas_Party"
+},
+{
+"answer": "The Best Man Holiday",
+"value": 8578,
+"source": "The_Best_Man_Holiday"
+},
+{
+"answer": "Happiest Season",
+"value": 8190,
+"source": "Happiest_Season"
+},
+{
+"answer": "Eyes Wide Shut",
+"value": 151370,
+"source": "Eyes_Wide_Shut"
+},
+{
+"answer": "The Star Wars Holiday Special",
+"value": 18094,
+"source": "Star_Wars_Holiday_Special"
+},
+{
+"answer": "Silent Night, Deadly Night",
+"value": 12955,
+"source": "Silent_Night,_Deadly_Night_(2025_film)"
+},
+{
+"answer": "Dear Santa",
+"value": 9747,
+"source": "Dear_Santa_(2024_film)"
+},
+{
+"answer": "Babes in Toyland",
+"value": 5320,
+"source": "Babes_in_Toyland_(1961_film)"
+},
+{
+"answer": "The Night Before",
+"value": 8021,
+"source": "The_Night_Before_(2015_film)"
+},
+{
+"answer": "Last Holiday",
+"value": 21125,
+"source": "Last_Holiday_(2006_film)"
+},
+{
+"answer": "Almost Christmas",
+"value": 7764,
+"source": "Almost_Christmas_(film)"
+},
+{
+"answer": "The Shop Around the Corner",
+"value": 9810,
+"source": "The_Shop_Around_the_Corner"
+},
+{
+"answer": "The Preacher's Wife",
+"value": 9661,
+"source": "The_Preacher's_Wife"
+},
+{
+"answer": "Rise of the Guardians",
+"value": 24533,
+"source": "Rise_of_the_Guardians"
+},
+{
+"answer": "Noelle",
+"value": 7265,
+"source": "Noelle_(2019_film)"
+},
+{
+"answer": "A Christmas Prince",
+"value": 3376,
+"source": "A_Christmas_Prince"
+},
+{
+"answer": "Let It Snow",
+"value": 7789,
+"source": "Let_It_Snow_(2019_film)"
+},
+{
+"answer": "The Nutcracker and the Four Realms",
+"value": 10427,
+"source": "The_Nutcracker_and_the_Four_Realms"
+},
+{
+"answer": "The Best Christmas Pageant Ever",
+"value": 4263,
+"source": "The_Best_Christmas_Pageant_Ever_(film)"
+},
+{
+"answer": "That Christmas",
+"value": 7385,
+"source": "That_Christmas"
+},
+{
+"answer": "A Madea Christmas",
+"value": 3415,
+"source": "A_Madea_Christmas_(film)"
+},
+{
+"answer": "Hot Frosty",
+"value": 4093,
+"source": "Hot_Frosty"
+},
+{
+"answer": "Go",
+"value": 24655,
+"source": "Go_(1999_film)"
+},
+{
+"answer": "This Christmas",
+"value": 5807,
+"source": "This_Christmas_(2007_film)"
+},
+{
+"answer": "The Year Without a Santa Claus",
+"value": 4645,
+"source": "The_Year_Without_a_Santa_Claus"
+},
+{
+"answer": "Holiday Inn",
+"value": 4751,
+"source": "Holiday_Inn_(film)"
+},
+{
+"answer": "Why Him?",
+"value": 16982,
+"source": "Why_Him?"
+},
+{
+"answer": "Reindeer Games",
+"value": 11403,
+"source": "Reindeer_Games"
+},
+{
+"answer": "Santa Buddies",
+"value": 3142,
+"source": "Santa_Buddies"
+},
+{
+"answer": "A Hallmark Christmas movie (any of them)",
+"value": 2543,
+"source": "Hallmark"
+},
+{
+"answer": "I'll Be Home for Christmas",
+"value": 2914,
+"source": "I'll_Be_Home_for_Christmas_(1998_film)"
+},
+{
+"answer": "The Long Kiss Goodnight",
+"value": 19407,
+"source": "The_Long_Kiss_Goodnight"
+},
+{
+"answer": "Nutcrackers",
+"value": 5775,
+"source": "Nutcrackers_(film)"
+},
+{
+"answer": "Ghosts of Girlfriends Past",
+"value": 19392,
+"source": "Ghosts_of_Girlfriends_Past"
+},
+{
+"answer": "Santa Claus Is Comin' to Town",
+"value": 3483,
+"source": "Santa_Claus_Is_Comin'_to_Town_(TV_special)"
+},
+{
+"answer": "The Nutcracker",
+"value": 2294,
+"source": "The_Nutcracker_(1993_film)"
+},
+{
+"answer": "Frozen",
+"value": 71757,
+"source": "Frozen_(2013_film)"
+},
+{
+"answer": "Our Little Secret",
+"value": 4743,
+"source": "Our_Little_Secret_(film)"
+},
+{
+"answer": "Family Switch",
+"value": 10954,
+"source": "Family_Switch"
+},
+{
+"answer": "Single All the Way",
+"value": 2607,
+"source": "Single_All_the_Way"
+},
+{
+"answer": "Scrooge 1970",
+"value": null,
+"source": null
+},
+{
+"answer": "Falling for Christmas",
+"value": 2595,
+"source": "Falling_for_Christmas"
+},
+{
+"answer": "Scrooge 1951",
+"value": null,
+"source": null
+},
+{
+"answer": "Ernest Saves Christmas",
+"value": 3725,
+"source": "Ernest_Saves_Christmas"
+},
+{
+"answer": "Mixed Nuts",
+"value": 5872,
+"source": "Mixed_Nuts"
+},
+{
+"answer": "Something from Tiffany's",
+"value": 12009,
+"source": "Something_from_Tiffany's"
+},
+{
+"answer": "The Bishop's Wife",
+"value": 4355,
+"source": "The_Bishop's_Wife"
+},
+{
+"answer": "All I Want for Christmas",
+"value": 2290,
+"source": "All_I_Want_for_Christmas_(film)"
+},
+{
+"answer": "Beauty and the Beast: The Enchanted Christmas",
+"value": 8329,
+"source": "Beauty_and_the_Beast:_The_Enchanted_Christmas"
+},
+{
+"answer": "Unaccompanied Minors",
+"value": 3708,
+"source": "Unaccompanied_Minors"
+},
+{
+"answer": "Surviving Christmas",
+"value": 3506,
+"source": "Surviving_Christmas"
+},
+{
+"answer": "The Knight Before Christmas",
+"value": 2009,
+"source": "The_Knight_Before_Christmas"
+},
+{
+"answer": "The Merry Gentlemen",
+"value": 3631,
+"source": "The_Merry_Gentlemen"
+},
+{
+"answer": "8-Bit Christmas",
+"value": 2389,
+"source": "8-Bit_Christmas"
+},
+{
+"answer": "Jingle Jangle",
+"value": 1980,
+"source": "Jingle_Jangle:_A_Christmas_Journey"
+},
+{
+"answer": "The Ref",
+"value": 4486,
+"source": "The_Ref"
+},
+{
+"answer": "Love the Coopers",
+"value": 5967,
+"source": "Love_the_Coopers"
+},
+{
+"answer": "Better Watch Out",
+"value": 7698,
+"source": "Better_Watch_Out"
+},
+{
+"answer": "We're No Angels",
+"value": 4788,
+"source": "We're_No_Angels_(1989_film)"
+},
+{
+"answer": "Little Women",
+"value": 53630,
+"source": "Little_Women_(2019_film)"
+},
+{
+"answer": "Santa Claus: The Movie",
+"value": 4947,
+"source": "Santa_Claus:_The_Movie"
+},
+{
+"answer": "Prancer",
+"value": 2424,
+"source": "Prancer_(film)"
+},
+{
+"answer": "Bad Santa 2",
+"value": 4205,
+"source": "Bad_Santa_2"
+},
+{
+"answer": "Fatman",
+"value": 5330,
+"source": "Fatman_(2020_film)"
+},
+{
+"answer": "Joyeux Noel",
+"value": 3363,
+"source": "Joyeux_Noël"
+},
+{
+"answer": "Olive, the Other Reindeer",
+"value": 3811,
+"source": "Olive,_the_Other_Reindeer"
+},
+{
+"answer": "The Bells of St. Mary's",
+"value": 4172,
+"source": "The_Bells_of_St._Mary's"
+},
+{
+"answer": "Snow",
+"value": 11239,
+"source": "Snow"
+},
+{
+"answer": "Scrooge: A Christmas Carol",
+"value": 3029,
+"source": "Scrooge:_A_Christmas_Carol"
+},
+{
+"answer": "The Man Who Invented Christmas",
+"value": 2966,
+"source": "The_Man_Who_Invented_Christmas_(film)"
+},
+{
+"answer": "Holidaze",
+"value": 10061,
+"source": "Grey's_Anatomy_season_6"
+},
+{
+"answer": "Crown for Christmas",
+"value": 8699,
+"source": "Crown_for_Christmas"
+},
+{
+"answer": "Genie",
+"value": 5003,
+"source": "Genie_(film)"
+},
+{
+"answer": "In Bruges",
+"value": 38641,
+"source": "In_Bruges"
+},
+{
+"answer": "Mickey's Once Upon a Christmas",
+"value": 4277,
+"source": "Mickey's_Once_Upon_a_Christmas"
+},
+{
+"answer": "The Apartment",
+"value": 23447,
+"source": "The_Apartment"
+},
+{
+"answer": "Carol",
+"value": 23162,
+"source": "Carol_(film)"
+},
+{
+"answer": "Journey to Bethlehem",
+"value": 5682,
+"source": "Journey_to_Bethlehem"
+},
+{
+"answer": "The Nutcracker Prince",
+"value": 2758,
+"source": "The_Nutcracker_Prince"
+},
+{
+"answer": "Best. Christmas. Ever!",
+"value": 2170,
+"source": "Best._Christmas._Ever!"
+},
+{
+"answer": "The Nativity Story",
+"value": 3443,
+"source": "The_Nativity_Story"
+},
+{
+"answer": "March of the Wooden Soldiers",
+"value": 3146,
+"source": "Babes_in_Toyland_(1934_film)"
+},
+{
+"answer": "A Castle for Christmas",
+"value": 1756,
+"source": "A_Castle_for_Christmas"
+},
+{
+"answer": "The Homecoming: A Christmas Story",
+"value": 15084,
+"source": "List_of_The_Waltons_episodes"
+},
+{
+"answer": "The Lion in Winter",
+"value": 20204,
+"source": "The_Lion_in_Winter_(1968_film)"
+},
+{
+"answer": "Barbie in the Nutcracker",
+"value": 8825,
+"source": "Barbie_in_the_Nutcracker"
+},
+{
+"answer": "Shaun the Sheep: the Flight Before Christmas",
+"value": 27702,
+"source": "Shaun_the_Sheep"
+},
+{
+"answer": "The Spirit of Christmas",
+"value": 6887,
+"source": "The_Spirit_of_Christmas_(short_films)"
+},
+{
+"answer": "Dolly Parton's Christmas on the Square",
+"value": 3768,
+"source": "Christmas_on_the_Square"
+},
+{
+"answer": "The Ice Storm",
+"value": 17606,
+"source": "The_Ice_Storm_(film)"
+},
+{
+"answer": "Emmet Otter's Jug-Band Christmas",
+"value": 2968,
+"source": "Emmet_Otter's_Jug-Band_Christmas"
+},
+{
+"answer": "Shrek the Halls",
+"value": 2635,
+"source": "Shrek_the_Halls"
+},
+{
+"answer": "Anna and the Apocalypse",
+"value": 3233,
+"source": "Anna_and_the_Apocalypse"
+},
+{
+"answer": "Meet Me Next Christmas",
+"value": 1237,
+"source": "Meet_Me_Next_Christmas"
+},
+{
+"answer": "Rare Exports",
+"value": 3179,
+"source": "Rare_Exports:_A_Christmas_Tale"
+},
+{
+"answer": "The Little Drummer Boy",
+"value": 1871,
+"source": "The_Little_Drummer_Boy_(TV_special)"
+},
+{
+"answer": "Santa Claus Conquers the Martians",
+"value": 2314,
+"source": "Santa_Claus_Conquers_the_Martians"
+},
+{
+"answer": "Tokyo Godfathers",
+"value": 10058,
+"source": "Tokyo_Godfathers"
+},
+{
+"answer": "Fanny and Alexander",
+"value": 12182,
+"source": "Fanny_and_Alexander"
+},
+{
+"answer": "Godmothered",
+"value": 2498,
+"source": "Godmothered"
+},
+{
+"answer": "Dashing Through the Snow",
+"value": 2753,
+"source": "Dashing_Through_the_Snow"
+},
+{
+"answer": "A Boy Called Christmas",
+"value": 3002,
+"source": "A_Boy_Called_Christmas"
+},
+{
+"answer": "Santa's Slay",
+"value": 2828,
+"source": "Santa's_Slay"
+},
+{
+"answer": "Tangerine",
+"value": 11980,
+"source": "Tangerine_(film)"
+},
+{
+"answer": "The Ice Harvest",
+"value": 3192,
+"source": "The_Ice_Harvest"
+},
+{
+"answer": "It Happened on Fifth Avenue",
+"value": 1740,
+"source": "It_Happened_on_5th_Avenue"
+},
+{
+"answer": "One Magic Christmas",
+"value": 2322,
+"source": "One_Magic_Christmas"
+},
+{
+"answer": "The Search for Santa Paws",
+"value": 3195,
+"source": "The_Search_for_Santa_Paws"
+},
+{
+"answer": "Remember the Night",
+"value": 1587,
+"source": "Remember_the_Night"
+},
+{
+"answer": "Rudolph's Shiny New Year",
+"value": 1262,
+"source": "Rudolph's_Shiny_New_Year"
+},
+{
+"answer": "Bell, Book and Candle",
+"value": 8677,
+"source": "Bell,_Book_and_Candle"
+},
+{
+"answer": "The Ultimate Christmas Present",
+"value": 2797,
+"source": "The_Ultimate_Christmas_Present"
+},
+{
+"answer": "Frosty Returns",
+"value": 1157,
+"source": "Frosty_Returns"
+},
+{
+"answer": "The Noel Diary",
+"value": 2341,
+"source": "The_Noel_Diary"
+},
+{
+"answer": "The Perfect Holiday",
+"value": 1635,
+"source": "The_Perfect_Holiday"
+},
+{
+"answer": "'Twas the Night Before Christmas",
+"value": 1070,
+"source": "'Twas_the_Night_Before_Christmas_(1974_TV_special)"
+},
+{
+"answer": "Trapped in Paradise",
+"value": 2390,
+"source": "Trapped_in_Paradise"
+},
+{
+"answer": "Christmas in Connecticut",
+"value": 703,
+"source": "Christmas_in_Connecticut_(1992_film)"
+},
+{
+"answer": "Olaf's Frozen Adventure",
+"value": 4171,
+"source": "Olaf's_Frozen_Adventure"
+},
+{
+"answer": "Mickey's Twice Upon a Christmas",
+"value": 4121,
+"source": "Mickey's_Twice_Upon_a_Christmas"
+},
+{
+"answer": "Prep & Landing",
+"value": 1224,
+"source": "Prep_&_Landing"
+},
+{
+"answer": "A Muppet Family Christmas",
+"value": 1570,
+"source": "A_Muppet_Family_Christmas"
+},
+{
+"answer": "Nestor, the Long-Eared Christmas Donkey",
+"value": 887,
+"source": "Nestor,_the_Long-Eared_Christmas_Donkey"
+},
+{
+"answer": "Metropolitan",
+"value": 6347,
+"source": "Metropolitan_(1990_film)"
+},
+{
+"answer": "Mrs. Miracle",
+"value": null,
+"source": null
+},
+{
+"answer": "Nothing Like the Holidays",
+"value": 1100,
+"source": "Nothing_like_the_Holidays"
+},
+{
+"answer": "Your Christmas or Mine?",
+"value": 1708,
+"source": "Your_Christmas_or_Mine?"
+},
+{
+"answer": "Christmas Under Wraps",
+"value": null,
+"source": null
+},
+{
+"answer": "A Very Brady Christmas",
+"value": 4344,
+"source": "A_Very_Brady_Christmas"
+},
+{
+"answer": "A Family Circus Christmas",
+"value": 4051,
+"source": "The_Family_Circus"
+},
+{
+"answer": "A Garfield Christmas",
+"value": 795,
+"source": "A_Garfield_Christmas"
+},
+{
+"answer": "Switched for Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Christmas at Graceland",
+"value": null,
+"source": null
+},
+{
+"answer": "The Lemon Drop Kid",
+"value": 759,
+"source": "The_Lemon_Drop_Kid"
+},
+{
+"answer": "Christmas with the Coopers",
+"value": 5967,
+"source": "Love_the_Coopers"
+},
+{
+"answer": "Santa Paws 2: The Santa Pups",
+"value": 1877,
+"source": "Santa_Paws_2:_The_Santa_Pups"
+},
+{
+"answer": "3 Godfathers",
+"value": 4654,
+"source": "3_Godfathers"
+},
+{
+"answer": "The Bear",
+"value": 6113,
+"source": "The_Bear_(1988_film)"
+},
+{
+"answer": "Desk Set",
+"value": 4784,
+"source": "Desk_Set"
+},
+{
+"answer": "The Christmas Toy",
+"value": 960,
+"source": "The_Christmas_Toy"
+},
+{
+"answer": "'Twas the Night",
+"value": 1734,
+"source": "'Twas_the_Night_(film)"
+},
+{
+"answer": "Christmas Eve in Miller's Point",
+"value": 1296,
+"source": "Christmas_Eve_in_Miller's_Point"
+},
+{
+"answer": "A Christmas Horror Story",
+"value": 1142,
+"source": "A_Christmas_Horror_Story"
+},
+{
+"answer": "Pocketful of Miracles",
+"value": 4509,
+"source": "Pocketful_of_Miracles"
+},
+{
+"answer": "A Chipmunk Christmas",
+"value": 923,
+"source": "A_Chipmunk_Christmas"
+},
+{
+"answer": "Winnie the Pooh: A Very Merry Pooh Year",
+"value": 2683,
+"source": "A_Very_Merry_Pooh_Year"
+},
+{
+"answer": "A Smoky Mountain Christmas",
+"value": 3607,
+"source": "A_Smoky_Mountain_Christmas"
+},
+{
+"answer": "Christmas with You",
+"value": 1024,
+"source": "Christmas_with_You_(film)"
+},
+{
+"answer": "Recipe for a Perfect Christmas",
+"value": null,
+"source": null
+},
+{
+"answer": "Comfort and Joy",
+"value": 2166,
+"source": "Comfort_and_Joy_(1984_film)"
+},
+{
+"answer": "A Royal Christmas",
+"value": 1473,
+"source": "A_Royal_Christmas"
+},
+{
+"answer": "Christmas Shoes",
+"value": 1223,
+"source": "The_Christmas_Shoes_(film)"
+},
+{
+"answer": "He-man & She-ra: a Christmas Special",
+"value": 2784,
+"source": "He-Man_&_She-Ra:_A_Christmas_Special"
+},
+{
+"answer": "Barbie in a Christmas Carol",
+"value": 2207,
+"source": "Barbie_in_a_Christmas_Carol"
+},
+{
+"answer": "A Claymation Christmas Celebration",
+"value": 608,
+"source": "A_Claymation_Christmas_Celebration"
+},
+{
+"answer": "Eloise at Christmastime",
+"value": 1736,
+"source": "Eloise_at_Christmastime"
+},
+{
+"answer": "Three Wise Men and a Baby",
+"value": 1238,
+"source": "Three_Wise_Men_and_a_Baby"
+},
+{
+"answer": "The Christmas Card",
+"value": 972,
+"source": "The_Christmas_Card"
+},
+{
+"answer": "The Dog Who Saved Christmas",
+"value": 901,
+"source": "The_Dog_Who_Saved_Christmas"
+},
+{
+"answer": "Ice Age: a Mammoth Christmas",
+"value": 1953,
+"source": "Ice_Age:_A_Mammoth_Christmas"
+},
+{
+"answer": "Annabelle's Wish",
+"value": 2277,
+"source": "Annabelle's_Wish"
+},
+{
+"answer": "A Merry Friggin' Christmas",
+"value": 3236,
+"source": "A_Merry_Friggin'_Christmas"
+},
+{
+"answer": "Kung Fu Panda Holiday",
+"value": 1692,
+"source": "Kung_Fu_Panda_Holiday"
+},
+{
+"answer": "Merry Madagascar",
+"value": 1668,
+"source": "Merry_Madagascar"
+},
+{
+"answer": "Grandma Got Run Over by a Reindeer",
+"value": 1768,
+"source": "Grandma_Got_Run_Over_by_a_Reindeer_(film)"
+},
+{
+"answer": "Santa Who?",
+"value": 624,
+"source": "Santa_Who?"
+},
+{
+"answer": "Holiday in Handcuffs",
+"value": 943,
+"source": "Holiday_in_Handcuffs"
+},
+{
+"answer": "The Elf on the Shelf: An Elf's Story",
+"value": null,
+"source": null
+},
+{
+"answer": "Call Me Claus",
+"value": 620,
+"source": "Call_Me_Claus"
+},
+{
+"answer": "The Gathering",
+"value": 2238,
+"source": "The_Gathering_(2002_film)"
+},
+{
+"answer": "The Nine Lives of Christmas",
+"value": 759,
+"source": "The_Nine_Lives_of_Christmas"
+},
+{
+"answer": "A Boyfriend for Christmas",
+"value": 731,
+"source": "A_Boyfriend_for_Christmas"
+},
+{
+"answer": "Saving Santa",
+"value": 1403,
+"source": "Saving_Santa"
+},
+{
+"answer": "Robbie the Reindeer",
+"value": 1362,
+"source": "Robbie_the_Reindeer"
+},
+{
+"answer": "Christmas Carol: the Movie",
+"value": 2703,
+"source": "Christmas_Carol:_The_Movie"
+},
+{
+"answer": "Get Santa",
+"value": 2671,
+"source": "Get_Santa"
+},
+{
+"answer": "12 Dates of Christmas",
+"value": 758,
+"source": "12_Dates_of_Christmas"
+},
+{
+"answer": "The Flight Before Christmas",
+"value": 1236,
+"source": "The_Flight_Before_Christmas_(2008_film)"
+},
+{
+"answer": "A Christmas Kiss",
+"value": 802,
+"source": "A_Christmas_Kiss"
+},
+{
+"answer": "Stick Man",
+"value": 2670,
+"source": "Stick_Man"
+},
+{
+"answer": "A Season for Miracles",
+"value": 488,
+"source": "A_Season_for_Miracles"
+},
+{
+"answer": "The Christmas Box",
+"value": 460,
+"source": "The_Christmas_Box"
+},
+{
+"answer": "A Christmas Memory",
+"value": 1384,
+"source": "A_Christmas_Memory"
+},
+{
+"answer": "Nativity!",
+"value": 2305,
+"source": "Nativity!"
+},
+{
+"answer": "The Christmas Train",
+"value": 547,
+"source": "The_Christmas_Train_(film)"
+},
+{
+"answer": "A Dog Named Christmas",
+"value": 372,
+"source": "A_Dog_Named_Christmas"
+},
+{
+"answer": "The Christmas Wish",
+"value": 378,
+"source": "The_Christmas_Wish"
+},
+{
+"answer": "Santa Baby",
+"value": 564,
+"source": "Santa_Baby_(film)"
+},
+{
+"answer": "Pee-wee's Playhouse Christmas Special",
+"value": 1217,
+"source": "List_of_Pee-wee's_Playhouse_episodes"
+},
+{
+"answer": "A Diva's Christmas Carol",
+"value": 713,
+"source": "A_Diva's_Christmas_Carol"
+},
+{
+"answer": "Christmas Cupid",
+"value": 550,
+"source": "Christmas_Cupid"
+},
+{
+"answer": "Snowglobe",
+"value": 444,
+"source": "Snowglobe_(film)"
+},
+{
+"answer": "A Wish for Wings That Work",
+"value": 868,
+"source": "A_Wish_for_Wings_That_Work"
+},
+{
+"answer": "Elliot the Littlest Reindeer",
+"value": 786,
+"source": "Elliot_the_Littlest_Reindeer"
+},
+{
+"answer": "The Mistle-Tones",
+"value": 406,
+"source": "The_Mistle-Tones"
+},
+{
+"answer": "Boxing Day",
+"value": 1660,
+"source": "Boxing_Day_(2021_film)"
+},
+{
+"answer": "Christmas Evil",
+"value": 1270,
+"source": "Christmas_Evil"
+},
+{
+"answer": "Holiday Affair",
+"value": 1128,
+"source": "Holiday_Affair"
+},
+{
+"answer": "An American Christmas Carol",
+"value": 445,
+"source": "An_American_Christmas_Carol"
+},
+{
+"answer": "Desperately Seeking Santa",
+"value": 192,
+"source": "Desperately_Seeking_Santa"
+},
+{
+"answer": "12 Men of Christmas",
+"value": 273,
+"source": "12_Men_of_Christmas"
+},
+{
+"answer": "A Cinderella Christmas",
+"value": 253,
+"source": "A_Cinderella_Christmas"
+},
+{
+"answer": "Ebbie",
+"value": 320,
+"source": "Ebbie"
+},
+{
+"answer": "Robin Robin",
+"value": 1484,
+"source": "Robin_Robin"
+},
+{
+"answer": "Yogi's First Christmas",
+"value": 620,
+"source": "Yogi's_First_Christmas"
+},
+{
+"answer": "Christmas Eve",
+"value": 766,
+"source": "Christmas_Eve_(2015_film)"
+},
+{
+"answer": "How Murray Saved Christmas",
+"value": 450,
+"source": "How_Murray_Saved_Christmas"
+},
+{
+"answer": "Casper's First Christmas",
+"value": 576,
+"source": "Casper's_First_Christmas"
+},
+{
+"answer": "Susan Slept Here",
+"value": 842,
+"source": "Susan_Slept_Here"
+},
+{
+"answer": "It Happened One Christmas",
+"value": 701,
+"source": "It_Happened_One_Christmas"
+},
+{
+"answer": "Ziggy's Gift",
+"value": 536,
+"source": "Ziggy's_Gift"
+},
+{
+"answer": "Beyond Tomorrow",
+"value": 776,
+"source": "Beyond_Tomorrow_(film)"
+},
+{
+"answer": "Nativity 2: Danger in the Manger",
+"value": 1122,
+"source": "Nativity_2:_Danger_in_the_Manger"
+},
+{
+"answer": "A Flintstone Christmas",
+"value": 538,
+"source": "A_Flintstone_Christmas"
+},
+{
+"answer": "The House Without a Christmas Tree",
+"value": 565,
+"source": "The_House_Without_a_Christmas_Tree"
+},
+{
+"answer": "Father Christmas",
+"value": 940,
+"source": "Father_Christmas_(1991_film)"
+},
+{
+"answer": "The Snowman and the Snowdog",
+"value": 904,
+"source": "The_Snowman_and_the_Snowdog"
+},
+{
+"answer": "Christmas Comes to Willow Creek",
+"value": 479,
+"source": "Christmas_Comes_to_Willow_Creek"
+},
+{
+"answer": "A Christmas Tale",
+"value": 628,
+"source": "A_Christmas_Tale"
+},
+{
+"answer": "The Holly and the Ivy",
+"value": 400,
+"source": "The_Holly_and_the_Ivy_(film)"
+},
+{
+"answer": "Angela's Christmas",
+"value": 646,
+"source": "Angela's_Christmas"
+}
+]
+}

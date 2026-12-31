@@ -1,0 +1,1481 @@
+{
+"question": "Name a flower",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Rose",
+"value": 31238,
+"source": "Rose"
+},
+{
+"answer": "Lily",
+"value": 32580,
+"source": "Lilium"
+},
+{
+"answer": "Sunflower",
+"value": 31890,
+"source": "Common_sunflower"
+},
+{
+"answer": "Hibiscus",
+"value": 46797,
+"source": "Hibiscus"
+},
+{
+"answer": "Poppy",
+"value": 31205,
+"source": "Poppy"
+},
+{
+"answer": "Daffodil",
+"value": 29627,
+"source": "Narcissus_(plant)"
+},
+{
+"answer": "Orchid",
+"value": 28473,
+"source": "Orchid"
+},
+{
+"answer": "Chrysanthemum",
+"value": 31631,
+"source": "Chrysanthemum"
+},
+{
+"answer": "Peony",
+"value": 27638,
+"source": "Peony"
+},
+{
+"answer": "Tulip",
+"value": 19306,
+"source": "Tulip"
+},
+{
+"answer": "Hydrangea",
+"value": 23632,
+"source": "Hydrangea"
+},
+{
+"answer": "Dandelion",
+"value": 20742,
+"source": "Taraxacum"
+},
+{
+"answer": "Lotus",
+"value": 30723,
+"source": "Nelumbo_nucifera"
+},
+{
+"answer": "Lavender",
+"value": 18279,
+"source": "Lavandula"
+},
+{
+"answer": "Jasmine",
+"value": 20296,
+"source": "Jasmine"
+},
+{
+"answer": "Magnolia",
+"value": 19993,
+"source": "Magnolia"
+},
+{
+"answer": "Iris",
+"value": 14106,
+"source": "Iris_(plant)"
+},
+{
+"answer": "Carnation",
+"value": 12929,
+"source": "Dianthus_caryophyllus"
+},
+{
+"answer": "Rhododendron",
+"value": 29762,
+"source": "Rhododendron"
+},
+{
+"answer": "Morning glory",
+"value": 21105,
+"source": "Morning_glory"
+},
+{
+"answer": "Clover",
+"value": 13342,
+"source": "Clover"
+},
+{
+"answer": "Bougainvillea",
+"value": 34903,
+"source": "Bougainvillea"
+},
+{
+"answer": "Wisteria",
+"value": 21917,
+"source": "Wisteria"
+},
+{
+"answer": "Azalea",
+"value": 12256,
+"source": "Azalea"
+},
+{
+"answer": "Zinnia",
+"value": 15046,
+"source": "Zinnia"
+},
+{
+"answer": "Lily of the valley",
+"value": 28894,
+"source": "Lily_of_the_valley"
+},
+{
+"answer": "Dahlia",
+"value": 19176,
+"source": "Dahlia"
+},
+{
+"answer": "Foxglove",
+"value": 18733,
+"source": "Digitalis"
+},
+{
+"answer": "Forget-me-not",
+"value": 18633,
+"source": "Myosotis"
+},
+{
+"answer": "Cherry blossom",
+"value": 24405,
+"source": "Cherry_blossom"
+},
+{
+"answer": "Begonia",
+"value": 13436,
+"source": "Begonia"
+},
+{
+"answer": "Plumeria",
+"value": 21845,
+"source": "Plumeria"
+},
+{
+"answer": "Honeysuckle",
+"value": 14356,
+"source": "Honeysuckle"
+},
+{
+"answer": "Narcissus",
+"value": 29627,
+"source": "Narcissus_(plant)"
+},
+{
+"answer": "Camellia",
+"value": 14964,
+"source": "Camellia"
+},
+{
+"answer": "Buttercup",
+"value": 12708,
+"source": "Ranunculus"
+},
+{
+"answer": "Bird of paradise",
+"value": 19179,
+"source": "Bird-of-paradise"
+},
+{
+"answer": "Edelweiss",
+"value": 24820,
+"source": "Edelweiss"
+},
+{
+"answer": "Yarrow",
+"value": 23426,
+"source": "Achillea_millefolium"
+},
+{
+"answer": "Anemone",
+"value": 17363,
+"source": "Anemone"
+},
+{
+"answer": "Lilac",
+"value": 8628,
+"source": "Syringa"
+},
+{
+"answer": "Geranium",
+"value": 10905,
+"source": "Geranium"
+},
+{
+"answer": "Salvia",
+"value": 27262,
+"source": "Salvia"
+},
+{
+"answer": "Gladiolus",
+"value": 12298,
+"source": "Gladiolus"
+},
+{
+"answer": "Aster",
+"value": 13301,
+"source": "Aster_(genus)"
+},
+{
+"answer": "Snapdragon",
+"value": 10787,
+"source": "Antirrhinum"
+},
+{
+"answer": "Crape myrtle",
+"value": 9373,
+"source": "Lagerstroemia"
+},
+{
+"answer": "Gardenia",
+"value": 10208,
+"source": "Gardenia"
+},
+{
+"answer": "Hyacinth",
+"value": 10527,
+"source": "Hyacinth"
+},
+{
+"answer": "Ranunculus",
+"value": 12708,
+"source": "Ranunculus"
+},
+{
+"answer": "Milkweed",
+"value": 21658,
+"source": "Asclepias"
+},
+{
+"answer": "Thistle",
+"value": 15771,
+"source": "Thistle"
+},
+{
+"answer": "Amaryllis",
+"value": 12014,
+"source": "Amaryllis"
+},
+{
+"answer": "Petunia",
+"value": 6975,
+"source": "Petunia"
+},
+{
+"answer": "Cosmos",
+"value": 8499,
+"source": "Cosmos_(plant)"
+},
+{
+"answer": "Pansy",
+"value": 6865,
+"source": "Pansy"
+},
+{
+"answer": "Forsythia",
+"value": 7217,
+"source": "Forsythia"
+},
+{
+"answer": "Poinsettia",
+"value": 10425,
+"source": "Poinsettia"
+},
+{
+"answer": "Oleander",
+"value": 22751,
+"source": "Nerium"
+},
+{
+"answer": "Daylily",
+"value": 6600,
+"source": "Daylily"
+},
+{
+"answer": "Passionflower",
+"value": 18287,
+"source": "Passiflora"
+},
+{
+"answer": "Amaranth",
+"value": 35539,
+"source": "Amaranth"
+},
+{
+"answer": "Dogwood",
+"value": 10473,
+"source": "Cornus"
+},
+{
+"answer": "Baby's breath",
+"value": 7428,
+"source": "Gypsophila"
+},
+{
+"answer": "Impatiens",
+"value": 6476,
+"source": "Impatiens"
+},
+{
+"answer": "Gerbera daisy",
+"value": 6235,
+"source": "Gerbera"
+},
+{
+"answer": "Verbena",
+"value": 12078,
+"source": "Verbena"
+},
+{
+"answer": "Delphinium",
+"value": 8680,
+"source": "Delphinium"
+},
+{
+"answer": "Crocus",
+"value": 7226,
+"source": "Crocus"
+},
+{
+"answer": "Phlox",
+"value": 5697,
+"source": "Phlox"
+},
+{
+"answer": "Canna lily",
+"value": 13048,
+"source": "Canna_(plant)"
+},
+{
+"answer": "Allium",
+"value": 14440,
+"source": "Allium"
+},
+{
+"answer": "Peace lily",
+"value": 14930,
+"source": "Spathiphyllum"
+},
+{
+"answer": "Sweet pea",
+"value": 7145,
+"source": "Sweet_pea"
+},
+{
+"answer": "Goldenrod",
+"value": 4698,
+"source": "Goldenrod"
+},
+{
+"answer": "Alstroemeria",
+"value": 9677,
+"source": "Alstroemeria"
+},
+{
+"answer": "Lantana",
+"value": 9788,
+"source": "Lantana"
+},
+{
+"answer": "Marigold",
+"value": 3166,
+"source": "Marigold"
+},
+{
+"answer": "Daisy",
+"value": 2743,
+"source": "Daisy"
+},
+{
+"answer": "Hellebore",
+"value": 9727,
+"source": "Hellebore"
+},
+{
+"answer": "Hollyhock",
+"value": 6294,
+"source": "Alcea"
+},
+{
+"answer": "Gentian",
+"value": 12150,
+"source": "Gentiana"
+},
+{
+"answer": "Anthurium",
+"value": 11224,
+"source": "Anthurium"
+},
+{
+"answer": "Monkshood",
+"value": 29524,
+"source": "Aconitum"
+},
+{
+"answer": "Stock",
+"value": 9553,
+"source": "Stock"
+},
+{
+"answer": "Wildflowers",
+"value": 2767,
+"source": "Wildflower"
+},
+{
+"answer": "Freesia",
+"value": 4550,
+"source": "Freesia"
+},
+{
+"answer": "Bachelor's button",
+"value": 11019,
+"source": "Centaurea_cyanus"
+},
+{
+"answer": "English daisy",
+"value": 11179,
+"source": "Bellis_perennis"
+},
+{
+"answer": "Kalanchoe",
+"value": 14992,
+"source": "Kalanchoe"
+},
+{
+"answer": "Fuchsia",
+"value": 10441,
+"source": "Fuchsia"
+},
+{
+"answer": "Lisianthus",
+"value": 6018,
+"source": "Eustoma"
+},
+{
+"answer": "Bromeliad",
+"value": 9565,
+"source": "Bromeliaceae"
+},
+{
+"answer": "Dianthus",
+"value": 6164,
+"source": "Dianthus"
+},
+{
+"answer": "Bluebonnet",
+"value": 3321,
+"source": "Bluebonnet_(plant)"
+},
+{
+"answer": "Christmas cactus",
+"value": 7689,
+"source": "Schlumbergera"
+},
+{
+"answer": "Jacaranda",
+"value": 12069,
+"source": "Jacaranda"
+},
+{
+"answer": "Calendula",
+"value": 8882,
+"source": "Calendula"
+},
+{
+"answer": "Sweet William",
+"value": 5055,
+"source": "Dianthus_barbatus"
+},
+{
+"answer": "Bee balm",
+"value": 5484,
+"source": "Monarda"
+},
+{
+"answer": "Agapanthus",
+"value": 6914,
+"source": "Agapanthus"
+},
+{
+"answer": "Tuberose",
+"value": 6630,
+"source": "Polianthes_tuberosa"
+},
+{
+"answer": "Clematis",
+"value": 5775,
+"source": "Clematis"
+},
+{
+"answer": "Protea",
+"value": 4453,
+"source": "Protea"
+},
+{
+"answer": "Snowdrop",
+"value": 5947,
+"source": "Galanthus"
+},
+{
+"answer": "Coreopsis",
+"value": 5011,
+"source": "Coreopsis"
+},
+{
+"answer": "Vinca",
+"value": 6984,
+"source": "Vinca"
+},
+{
+"answer": "Mandevilla",
+"value": 9432,
+"source": "Mandevilla"
+},
+{
+"answer": "Portulaca",
+"value": 6198,
+"source": "Portulaca"
+},
+{
+"answer": "Hosta",
+"value": 6648,
+"source": "Hosta"
+},
+{
+"answer": "Bleeding heart",
+"value": 3392,
+"source": "Lamprocapnos"
+},
+{
+"answer": "Violet",
+"value": 1380,
+"source": "Violet"
+},
+{
+"answer": "Rose of Sharon",
+"value": 9339,
+"source": "Rose_of_Sharon"
+},
+{
+"answer": "Stargazer lily",
+"value": 3559,
+"source": "Lilium_'Stargazer'"
+},
+{
+"answer": "Queen Anne's lace",
+"value": 1839,
+"source": "Queen_Anne's_lace"
+},
+{
+"answer": "Mountain laurel",
+"value": 4420,
+"source": "Kalmia_latifolia"
+},
+{
+"answer": "Ylang-ylang",
+"value": 7169,
+"source": "Cananga_odorata"
+},
+{
+"answer": "Fireweed",
+"value": 11365,
+"source": "Chamaenerion_angustifolium"
+},
+{
+"answer": "Trillium",
+"value": 4051,
+"source": "Trillium"
+},
+{
+"answer": "Viburnum",
+"value": 8464,
+"source": "Viburnum"
+},
+{
+"answer": "Lobelia",
+"value": 4528,
+"source": "Lobelia"
+},
+{
+"answer": "Phalaenopsis",
+"value": 8464,
+"source": "Phalaenopsis"
+},
+{
+"answer": "Cyclamen",
+"value": 7414,
+"source": "Cyclamen"
+},
+{
+"answer": "Cockscomb",
+"value": 3349,
+"source": "Comb_(anatomy)"
+},
+{
+"answer": "Oxeye daisy",
+"value": 4800,
+"source": "Leucanthemum_vulgare"
+},
+{
+"answer": "Night-blooming cereus",
+"value": 5421,
+"source": "Night-blooming_cereus"
+},
+{
+"answer": "Lady's slipper",
+"value": 2937,
+"source": "Cypripedioideae"
+},
+{
+"answer": "Chamomile",
+"value": 18788,
+"source": "Chamomile"
+},
+{
+"answer": "Gaillardia",
+"value": 4375,
+"source": "Gaillardia"
+},
+{
+"answer": "Heliconia",
+"value": 3555,
+"source": "Heliconia"
+},
+{
+"answer": "Butterfly bush",
+"value": 5743,
+"source": "Buddleja"
+},
+{
+"answer": "Tiger lily",
+"value": 713,
+"source": "Tiger_lily"
+},
+{
+"answer": "Jonquil",
+"value": 2108,
+"source": "Narcissus_jonquilla"
+},
+{
+"answer": "Water lily",
+"value": 723,
+"source": "Water_lily"
+},
+{
+"answer": "California poppy",
+"value": 6777,
+"source": "Eschscholzia_californica"
+},
+{
+"answer": "Evening primrose",
+"value": 4448,
+"source": "Oenothera"
+},
+{
+"answer": "Sacred Lotus",
+"value": 30723,
+"source": "Nelumbo_nucifera"
+},
+{
+"answer": "Calla lily",
+"value": 661,
+"source": "Calla_lily"
+},
+{
+"answer": "Nicotiana",
+"value": 8066,
+"source": "Nicotiana"
+},
+{
+"answer": "Saguaro blossom",
+"value": 20551,
+"source": "Saguaro"
+},
+{
+"answer": "Bottlebrush",
+"value": 4461,
+"source": "Callistemon"
+},
+{
+"answer": "Ixora",
+"value": 4064,
+"source": "Ixora"
+},
+{
+"answer": "Bearded iris",
+"value": 14106,
+"source": "Iris_(plant)"
+},
+{
+"answer": "African violet",
+"value": 2848,
+"source": "Streptocarpus_sect._Saintpaulia"
+},
+{
+"answer": "Heather",
+"value": 1641,
+"source": "Heather"
+},
+{
+"answer": "Opium poppy",
+"value": 25368,
+"source": "Papaver_somniferum"
+},
+{
+"answer": "Butterfly weed",
+"value": 6498,
+"source": "Asclepias_tuberosa"
+},
+{
+"answer": "Nasturtium",
+"value": 1409,
+"source": "Nasturtium_(plant_genus)"
+},
+{
+"answer": "Borage",
+"value": 12360,
+"source": "Borage"
+},
+{
+"answer": "Easter lily",
+"value": 2410,
+"source": "Lilium_longiflorum"
+},
+{
+"answer": "Spirea",
+"value": 4148,
+"source": "Spiraea"
+},
+{
+"answer": "Orange blossom",
+"value": 2358,
+"source": "Orange_blossom"
+},
+{
+"answer": "Yucca",
+"value": 14700,
+"source": "Yucca"
+},
+{
+"answer": "Jack-in-the-pulpit",
+"value": 4617,
+"source": "Arisaema_triphyllum"
+},
+{
+"answer": "Banksia",
+"value": 3408,
+"source": "Banksia"
+},
+{
+"answer": "African daisy",
+"value": 2917,
+"source": "Osteospermum"
+},
+{
+"answer": "Shasta daisy",
+"value": 1830,
+"source": "Leucanthemum_×_superbum"
+},
+{
+"answer": "Flag",
+"value": 12063,
+"source": "Flag"
+},
+{
+"answer": "Primrose",
+"value": 737,
+"source": "Primrose"
+},
+{
+"answer": "Sweet olive",
+"value": 5833,
+"source": "Osmanthus_fragrans"
+},
+{
+"answer": "Cardinal flower",
+"value": 4936,
+"source": "Lobelia_cardinalis"
+},
+{
+"answer": "Alyssum",
+"value": 2024,
+"source": "Alyssum"
+},
+{
+"answer": "Columbine",
+"value": 1033,
+"source": "Columbine"
+},
+{
+"answer": "Star jasmine",
+"value": 5507,
+"source": "Trachelospermum_jasminoides"
+},
+{
+"answer": "Lupine",
+"value": 758,
+"source": "Lupine"
+},
+{
+"answer": "Rafflesia",
+"value": 15416,
+"source": "Rafflesia"
+},
+{
+"answer": "Shooting star",
+"value": 11995,
+"source": "Meteor"
+},
+{
+"answer": "Gloxinia",
+"value": null,
+"source": null
+},
+{
+"answer": "Bluebell",
+"value": 378,
+"source": "Bluebell"
+},
+{
+"answer": "Black-eyed Susan",
+"value": 433,
+"source": "Black-eyed_Susan"
+},
+{
+"answer": "Oxalis",
+"value": 6645,
+"source": "Oxalis"
+},
+{
+"answer": "Scabiosa",
+"value": 2452,
+"source": "Scabiosa"
+},
+{
+"answer": "Cape Jasmine",
+"value": 4797,
+"source": "Gardenia_jasminoides"
+},
+{
+"answer": "Sedum",
+"value": 5288,
+"source": "Sedum"
+},
+{
+"answer": "Balloon flower",
+"value": 7205,
+"source": "Platycodon"
+},
+{
+"answer": "Cattleya",
+"value": 3253,
+"source": "Cattleya"
+},
+{
+"answer": "Waratah",
+"value": 2742,
+"source": "Waratah"
+},
+{
+"answer": "Bloodroot",
+"value": 3320,
+"source": "Sanguinaria"
+},
+{
+"answer": "Pikake",
+"value": 11108,
+"source": "Jasminum_sambac"
+},
+{
+"answer": "Tea rose",
+"value": 3584,
+"source": "Garden_roses"
+},
+{
+"answer": "Weigela",
+"value": 2514,
+"source": "Weigela"
+},
+{
+"answer": "Climbing Rose",
+"value": 3584,
+"source": "Garden_roses"
+},
+{
+"answer": "Four o'clock",
+"value": 1953,
+"source": "Mirabilis_(plant)"
+},
+{
+"answer": "Tansy",
+"value": 6775,
+"source": "Tansy"
+},
+{
+"answer": "Dendrobium",
+"value": 2532,
+"source": "Dendrobium"
+},
+{
+"answer": "Love-in-a-mist",
+"value": 4879,
+"source": "Nigella_damascena"
+},
+{
+"answer": "Coneflower",
+"value": 372,
+"source": "Coneflower"
+},
+{
+"answer": "Strelitzia",
+"value": 9959,
+"source": "Strelitzia"
+},
+{
+"answer": "Globe amaranth",
+"value": 4556,
+"source": "Gomphrena_globosa"
+},
+{
+"answer": "Larkspur",
+"value": 397,
+"source": "Larkspur"
+},
+{
+"answer": "Bellflower",
+"value": 5152,
+"source": "Campanula"
+},
+{
+"answer": "Crocosmia",
+"value": 3595,
+"source": "Crocosmia"
+},
+{
+"answer": "Spider lily",
+"value": 3713,
+"source": "Spider_lily"
+},
+{
+"answer": "Cymbidium",
+"value": 2309,
+"source": "Cymbidium"
+},
+{
+"answer": "Virginia bluebells",
+"value": 635,
+"source": "Mertensia_virginica"
+},
+{
+"answer": "Indian paintbrush",
+"value": 2480,
+"source": "Castilleja"
+},
+{
+"answer": "Moonflower",
+"value": 666,
+"source": "Moonflower"
+},
+{
+"answer": "Daphne",
+"value": 2964,
+"source": "Daphne_(plant)"
+},
+{
+"answer": "Trumpet vine",
+"value": 1061,
+"source": "Campsis"
+},
+{
+"answer": "Blazing star",
+"value": 2712,
+"source": "Liatris"
+},
+{
+"answer": "Ageratum",
+"value": 1261,
+"source": "Ageratum"
+},
+{
+"answer": "Mock orange",
+"value": 1623,
+"source": "Philadelphus"
+},
+{
+"answer": "Coral bells",
+"value": 2887,
+"source": "Heuchera"
+},
+{
+"answer": "Russian Sage",
+"value": 4010,
+"source": "Salvia_yangii"
+},
+{
+"answer": "Red hot poker",
+"value": 2895,
+"source": "Kniphofia"
+},
+{
+"answer": "Heliotrope",
+"value": 1094,
+"source": "Heliotrope"
+},
+{
+"answer": "Red Poppy",
+"value": 7679,
+"source": "Papaver_rhoeas"
+},
+{
+"answer": "Strawflower",
+"value": 3236,
+"source": "Xerochrysum_bracteatum"
+},
+{
+"answer": "Vanda",
+"value": 1690,
+"source": "Vanda"
+},
+{
+"answer": "Statice",
+"value": 3037,
+"source": "Limonium"
+},
+{
+"answer": "Speedwell",
+"value": 3418,
+"source": "Veronica_(plant)"
+},
+{
+"answer": "Stephanotis",
+"value": 1007,
+"source": "Stephanotis"
+},
+{
+"answer": "Astilbe",
+"value": 2460,
+"source": "Astilbe"
+},
+{
+"answer": "Joe-Pye weed",
+"value": 1997,
+"source": "Eutrochium"
+},
+{
+"answer": "Wood anemone",
+"value": 1743,
+"source": "Anemonoides_nemorosa"
+},
+{
+"answer": "Oncidium",
+"value": 1464,
+"source": "Oncidium"
+},
+{
+"answer": "Apple blossom",
+"value": 350,
+"source": "Apple_Blossom"
+},
+{
+"answer": "Clivia",
+"value": 2665,
+"source": "Clivia"
+},
+{
+"answer": "Pohutukawa",
+"value": 5579,
+"source": "Pōhutukawa"
+},
+{
+"answer": "Harebell",
+"value": 3166,
+"source": "Campanula_rotundifolia"
+},
+{
+"answer": "Rain lily",
+"value": 2492,
+"source": "Zephyranthes"
+},
+{
+"answer": "Corpse flower",
+"value": 631,
+"source": "Corpse_flower"
+},
+{
+"answer": "Fritillaria",
+"value": 2238,
+"source": "Fritillaria"
+},
+{
+"answer": "Grape hyacinth",
+"value": 2051,
+"source": "Muscari"
+},
+{
+"answer": "Feverfew",
+"value": 3304,
+"source": "Tanacetum_parthenium"
+},
+{
+"answer": "Gazania",
+"value": 3010,
+"source": "Gazania"
+},
+{
+"answer": "Cabbage Rose",
+"value": 1516,
+"source": "Rosa_×_centifolia"
+},
+{
+"answer": "Kangaroo paw",
+"value": 692,
+"source": "Kangaroo_paw"
+},
+{
+"answer": "Wallflower",
+"value": 2369,
+"source": "Erysimum"
+},
+{
+"answer": "Nerine",
+"value": 1926,
+"source": "Nerine"
+},
+{
+"answer": "Hepatica",
+"value": 914,
+"source": "Hepatica"
+},
+{
+"answer": "Wattle",
+"value": 587,
+"source": "Wattle"
+},
+{
+"answer": "Sweet rocket",
+"value": 1948,
+"source": "Hesperis_matronalis"
+},
+{
+"answer": "Mariposa lily",
+"value": 852,
+"source": "Calochortus"
+},
+{
+"answer": "Tree Peony",
+"value": 619,
+"source": "Tree_peony"
+},
+{
+"answer": "Mayapple",
+"value": 730,
+"source": "Podophyllum"
+},
+{
+"answer": "Ironweed",
+"value": 912,
+"source": "Vernonia"
+},
+{
+"answer": "Colchicum",
+"value": 1461,
+"source": "Colchicum"
+},
+{
+"answer": "Sea thrift",
+"value": 1934,
+"source": "Armeria_maritima"
+},
+{
+"answer": "Marguerite",
+"value": 2386,
+"source": "Argyranthemum_frutescens"
+},
+{
+"answer": "Scilla",
+"value": 1347,
+"source": "Scilla"
+},
+{
+"answer": "Calibrachoa",
+"value": 2117,
+"source": "Calibrachoa"
+},
+{
+"answer": "Flame lily",
+"value": 3557,
+"source": "Gloriosa_(plant)"
+},
+{
+"answer": "Trout lily",
+"value": 704,
+"source": "Erythronium"
+},
+{
+"answer": "Camas",
+"value": 2694,
+"source": "Camassia"
+},
+{
+"answer": "Ocotillo",
+"value": 2744,
+"source": "Fouquieria_splendens"
+},
+{
+"answer": "Bells of Ireland",
+"value": 1382,
+"source": "Moluccella_laevis"
+},
+{
+"answer": "Dutchman's breeches",
+"value": 502,
+"source": "Dicentra_cucullaria"
+},
+{
+"answer": "Bacopa",
+"value": 1872,
+"source": "Bacopa"
+},
+{
+"answer": "King protea",
+"value": 3010,
+"source": "Protea_cynaroides"
+},
+{
+"answer": "Pasqueflower",
+"value": 2266,
+"source": "Pulsatilla"
+},
+{
+"answer": "Lungwort",
+"value": 1905,
+"source": "Pulmonaria"
+},
+{
+"answer": "Candytuft",
+"value": 1263,
+"source": "Iberis"
+},
+{
+"answer": "Creeping phlox",
+"value": 1329,
+"source": "Phlox_subulata"
+},
+{
+"answer": "Spring beauty",
+"value": 370,
+"source": "Claytonia"
+},
+{
+"answer": "Ixia",
+"value": 776,
+"source": "Ixia"
+},
+{
+"answer": "Paperwhite",
+"value": 771,
+"source": "Narcissus_papyraceus"
+},
+{
+"answer": "Pua Aloalo",
+"value": 2351,
+"source": "Hawaiian_hibiscus"
+},
+{
+"answer": "Trailing Arbutus",
+"value": 1901,
+"source": "Epigaea_repens"
+},
+{
+"answer": "Scaevola",
+"value": 1256,
+"source": "Scaevola_(plant)"
+},
+{
+"answer": "Angel's trumpet",
+"value": 496,
+"source": "Angel's_trumpet"
+},
+{
+"answer": "Prairie smoke",
+"value": null,
+"source": null
+},
+{
+"answer": "Nemesia",
+"value": 1119,
+"source": "Nemesia_(plant)"
+},
+{
+"answer": "Wild rose",
+"value": null,
+"source": null
+},
+{
+"answer": "Sego lily",
+"value": 1473,
+"source": "Calochortus_nuttallii"
+},
+{
+"answer": "Rock cress",
+"value": 766,
+"source": "Aubrieta"
+},
+{
+"answer": "Ice Plant",
+"value": 416,
+"source": "Ice_plant"
+},
+{
+"answer": "Bitterroot",
+"value": 1410,
+"source": "Bitterroot"
+},
+{
+"answer": "Siberian Iris",
+"value": 1239,
+"source": "Iris_sibirica"
+},
+{
+"answer": "Torenia",
+"value": 779,
+"source": "Torenia"
+},
+{
+"answer": "Winter Aconite",
+"value": 406,
+"source": "Eranthis_hyemalis"
+},
+{
+"answer": "Tiare",
+"value": 1792,
+"source": "Gardenia_taitensis"
+},
+{
+"answer": "Sturt's desert pea",
+"value": 1687,
+"source": "Swainsona_formosa"
+},
+{
+"answer": "Kowhai",
+"value": 1524,
+"source": "Kōwhai"
+},
+{
+"answer": "Catmint",
+"value": 540,
+"source": "Catmint"
+},
+{
+"answer": "Naupaka",
+"value": 1256,
+"source": "Scaevola_(plant)"
+},
+{
+"answer": "Himalayan blue poppy",
+"value": 1661,
+"source": "Meconopsis_betonicifolia"
+},
+{
+"answer": "Lehua",
+"value": 1161,
+"source": "Lehua"
+},
+{
+"answer": "Diascia",
+"value": 523,
+"source": "Diascia_(plant)"
+},
+{
+"answer": "Japanese iris",
+"value": 623,
+"source": "Japanese_iris"
+},
+{
+"answer": "Oriental poppy",
+"value": 1226,
+"source": "Papaver_orientale"
+},
+{
+"answer": "Felicia",
+"value": 365,
+"source": "Felicia_(plant)"
+},
+{
+"answer": "Flannel flower",
+"value": 841,
+"source": "Actinotus_helianthi"
+},
+{
+"answer": "Ilima",
+"value": 732,
+"source": "Sida_fallax"
+},
+{
+"answer": "Iceland poppy",
+"value": 993,
+"source": "Oreomecon_nudicaulis"
+},
+{
+"answer": "Cooktown orchid",
+"value": 743,
+"source": "Dendrobium_bigibbum"
+},
+{
+"answer": "Dutch iris",
+"value": 348,
+"source": "Iris_×_hollandica"
+},
+{
+"answer": "Matilija poppy",
+"value": 894,
+"source": "Romneya"
+},
+{
+"answer": "Flame azalea",
+"value": 416,
+"source": "Rhododendron_calendulaceum"
+},
+{
+"answer": "Louisiana iris",
+"value": 347,
+"source": "Louisiana_iris"
+},
+{
+"answer": "Glacier lily",
+"value": 338,
+"source": "Erythronium_grandiflorum"
+},
+{
+"answer": "Alpine Rose",
+"value": 594,
+"source": "Alpen_Rose"
+},
+{
+"answer": "Desert marigold",
+"value": 263,
+"source": "Baileya_(plant)"
+},
+{
+"answer": "Welsh poppy",
+"value": 542,
+"source": "Papaver_cambricum"
+},
+{
+"answer": "Cactus Flower",
+"value": null,
+"source": null
+}
+]
+}

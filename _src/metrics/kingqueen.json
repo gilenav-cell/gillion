@@ -1,0 +1,1456 @@
+{
+"question": "Name a king, queen, emperor, pharaoh or other monarch from history (any country, any era)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Queen Elizabeth II",
+"value": 604973,
+"source": "Elizabeth_II"
+},
+{
+"answer": "Cleopatra",
+"value": 648344,
+"source": "Cleopatra"
+},
+{
+"answer": "Queen Victoria",
+"value": 427130,
+"source": "Queen_Victoria"
+},
+{
+"answer": "Henry VIII",
+"value": 365707,
+"source": "Henry_VIII"
+},
+{
+"answer": "King Charles III",
+"value": 589387,
+"source": "Charles_III"
+},
+{
+"answer": "Napoleon",
+"value": 382320,
+"source": "Napoleon"
+},
+{
+"answer": "Alexander the Great",
+"value": 290677,
+"source": "Alexander_the_Great"
+},
+{
+"answer": "Julius Caesar",
+"value": 208135,
+"source": "Julius_Caesar"
+},
+{
+"answer": "Elizabeth I",
+"value": 289469,
+"source": "Elizabeth_I"
+},
+{
+"answer": "King George III",
+"value": 239950,
+"source": "George_III"
+},
+{
+"answer": "Genghis Khan",
+"value": 256701,
+"source": "Genghis_Khan"
+},
+{
+"answer": "Marie Antoinette",
+"value": 253270,
+"source": "Marie_Antoinette"
+},
+{
+"answer": "Louis XIV",
+"value": 155679,
+"source": "Louis_XIV"
+},
+{
+"answer": "Augustus",
+"value": 182995,
+"source": "Augustus"
+},
+{
+"answer": "William the Conqueror",
+"value": 153297,
+"source": "William_the_Conqueror"
+},
+{
+"answer": "George VI",
+"value": 350826,
+"source": "George_VI"
+},
+{
+"answer": "Mary, Queen of Scots",
+"value": 192782,
+"source": "Mary,_Queen_of_Scots"
+},
+{
+"answer": "Charlemagne",
+"value": 147950,
+"source": "Charlemagne"
+},
+{
+"answer": "Edward VIII",
+"value": 309882,
+"source": "Edward_VIII"
+},
+{
+"answer": "Catherine the Great",
+"value": 150565,
+"source": "Catherine_the_Great"
+},
+{
+"answer": "Louis XVI",
+"value": 132015,
+"source": "Louis_XVI"
+},
+{
+"answer": "Richard the Lionheart",
+"value": 138176,
+"source": "Richard_I_of_England"
+},
+{
+"answer": "Nicholas II",
+"value": 154907,
+"source": "Nicholas_II"
+},
+{
+"answer": "King Arthur",
+"value": 113548,
+"source": "King_Arthur"
+},
+{
+"answer": "King Tut",
+"value": 93893,
+"source": "Tutankhamun"
+},
+{
+"answer": "Nero",
+"value": 126262,
+"source": "Nero"
+},
+{
+"answer": "Richard III",
+"value": 122976,
+"source": "Richard_III_of_England"
+},
+{
+"answer": "King David",
+"value": 93021,
+"source": "David"
+},
+{
+"answer": "Hirohito",
+"value": 137712,
+"source": "Hirohito"
+},
+{
+"answer": "Marcus Aurelius",
+"value": 158108,
+"source": "Marcus_Aurelius"
+},
+{
+"answer": "Ramses II",
+"value": 81581,
+"source": "Ramesses_II"
+},
+{
+"answer": "Alfred the Great",
+"value": 98796,
+"source": "Alfred_the_Great"
+},
+{
+"answer": "King Solomon",
+"value": 81245,
+"source": "Solomon"
+},
+{
+"answer": "Saladin",
+"value": 116467,
+"source": "Saladin"
+},
+{
+"answer": "Peter the Great",
+"value": 77888,
+"source": "Peter_the_Great"
+},
+{
+"answer": "Puyi",
+"value": 98490,
+"source": "Puyi"
+},
+{
+"answer": "Robert the Bruce",
+"value": 85088,
+"source": "Robert_the_Bruce"
+},
+{
+"answer": "Kaiser Wilhelm II",
+"value": 138849,
+"source": "Wilhelm_II"
+},
+{
+"answer": "Ivan the Terrible",
+"value": 73236,
+"source": "Ivan_the_Terrible"
+},
+{
+"answer": "Caligula",
+"value": 114614,
+"source": "Caligula"
+},
+{
+"answer": "Attila the Hun",
+"value": 81413,
+"source": "Attila"
+},
+{
+"answer": "Franz Joseph",
+"value": 127718,
+"source": "Franz_Joseph_I"
+},
+{
+"answer": "George V",
+"value": 323029,
+"source": "George_V"
+},
+{
+"answer": "Cyrus the Great",
+"value": 84443,
+"source": "Cyrus_the_Great"
+},
+{
+"answer": "Edward VII",
+"value": 271925,
+"source": "Edward_VII"
+},
+{
+"answer": "Macbeth",
+"value": 69217,
+"source": "Macbeth"
+},
+{
+"answer": "Suleiman the Magnificent",
+"value": 76861,
+"source": "Suleiman_the_Magnificent"
+},
+{
+"answer": "Kublai Khan",
+"value": 66393,
+"source": "Kublai_Khan"
+},
+{
+"answer": "Lady Jane Grey",
+"value": 148041,
+"source": "Lady_Jane_Grey"
+},
+{
+"answer": "George IV",
+"value": 143025,
+"source": "George_IV"
+},
+{
+"answer": "Louis XV",
+"value": 83434,
+"source": "Louis_XV"
+},
+{
+"answer": "Philip II of Spain",
+"value": 81454,
+"source": "Philip_II_of_Spain"
+},
+{
+"answer": "Tamerlane",
+"value": 98793,
+"source": "Timur"
+},
+{
+"answer": "Haile Selassie",
+"value": 87239,
+"source": "Haile_Selassie"
+},
+{
+"answer": "Henry VII",
+"value": 142440,
+"source": "Henry_VII_of_England"
+},
+{
+"answer": "Edward III",
+"value": 110916,
+"source": "Edward_III"
+},
+{
+"answer": "Edward I",
+"value": 110237,
+"source": "Edward_I"
+},
+{
+"answer": "William IV",
+"value": 144463,
+"source": "William_IV"
+},
+{
+"answer": "Akbar",
+"value": 63322,
+"source": "Akbar"
+},
+{
+"answer": "Qin Shi Huang",
+"value": 62325,
+"source": "Qin_Shi_Huang"
+},
+{
+"answer": "Juan Carlos",
+"value": 78259,
+"source": "Juan_Carlos_I"
+},
+{
+"answer": "Justinian",
+"value": 70461,
+"source": "Justinian_I"
+},
+{
+"answer": "Richard II",
+"value": 129862,
+"source": "Richard_II_of_England"
+},
+{
+"answer": "Napoleon III",
+"value": 110068,
+"source": "Napoleon_III"
+},
+{
+"answer": "Agamemnon",
+"value": 143688,
+"source": "Agamemnon"
+},
+{
+"answer": "Edward VI",
+"value": 118940,
+"source": "Edward_VI"
+},
+{
+"answer": "Canute",
+"value": 86676,
+"source": "Cnut"
+},
+{
+"answer": "Mansa Musa",
+"value": 79129,
+"source": "Mansa_Musa"
+},
+{
+"answer": "Hadrian",
+"value": 63973,
+"source": "Hadrian"
+},
+{
+"answer": "Nebuchadnezzar",
+"value": 59927,
+"source": "Nebuchadnezzar_II"
+},
+{
+"answer": "Shah Jahan",
+"value": 54931,
+"source": "Shah_Jahan"
+},
+{
+"answer": "Constantine",
+"value": 60667,
+"source": "Constantine_(film)"
+},
+{
+"answer": "Henry IV of France",
+"value": 65794,
+"source": "Henry_IV_of_France"
+},
+{
+"answer": "Maria Theresa",
+"value": 63752,
+"source": "Maria_Theresa"
+},
+{
+"answer": "Frederick the Great",
+"value": 62194,
+"source": "Frederick_the_Great"
+},
+{
+"answer": "Harold Godwinson",
+"value": 74007,
+"source": "Harold_Godwinson"
+},
+{
+"answer": "Boudica",
+"value": 69176,
+"source": "Boudica"
+},
+{
+"answer": "Eleanor of Aquitaine",
+"value": 73288,
+"source": "Eleanor_of_Aquitaine"
+},
+{
+"answer": "Edward the Confessor",
+"value": 70263,
+"source": "Edward_the_Confessor"
+},
+{
+"answer": "Akhenaten",
+"value": 47685,
+"source": "Akhenaten"
+},
+{
+"answer": "Trajan",
+"value": 50332,
+"source": "Trajan"
+},
+{
+"answer": "Bloody Mary",
+"value": 27369,
+"source": "Bloody_Mary_(cocktail)"
+},
+{
+"answer": "Isabella of Castile",
+"value": 54189,
+"source": "Isabella_I_of_Castile"
+},
+{
+"answer": "Nefertiti",
+"value": 40355,
+"source": "Nefertiti"
+},
+{
+"answer": "Ashoka",
+"value": 57599,
+"source": "Ashoka"
+},
+{
+"answer": "Hatshepsut",
+"value": 32645,
+"source": "Hatshepsut"
+},
+{
+"answer": "Æthelstan",
+"value": 64109,
+"source": "Æthelstan"
+},
+{
+"answer": "Commodus",
+"value": 83831,
+"source": "Commodus"
+},
+{
+"answer": "Tiberius",
+"value": 76328,
+"source": "Tiberius"
+},
+{
+"answer": "Naruhito",
+"value": 96804,
+"source": "Naruhito"
+},
+{
+"answer": "Vlad the Impaler",
+"value": 165216,
+"source": "Vlad_the_Impaler"
+},
+{
+"answer": "Felipe VI",
+"value": 97881,
+"source": "Felipe_VI"
+},
+{
+"answer": "Hammurabi",
+"value": 21710,
+"source": "Hammurabi"
+},
+{
+"answer": "Gustavus Adolphus",
+"value": 28229,
+"source": "Gustavus_Adolphus"
+},
+{
+"answer": "Khufu",
+"value": 22282,
+"source": "Khufu"
+},
+{
+"answer": "Caracalla",
+"value": 65228,
+"source": "Caracalla"
+},
+{
+"answer": "Liliuokalani",
+"value": 28736,
+"source": "Liliʻuokalani"
+},
+{
+"answer": "James V",
+"value": 44060,
+"source": "James_V"
+},
+{
+"answer": "Shaka Zulu",
+"value": 27642,
+"source": "Shaka"
+},
+{
+"answer": "Akihito",
+"value": 77774,
+"source": "Akihito"
+},
+{
+"answer": "Mehmed II",
+"value": 65378,
+"source": "Mehmed_II"
+},
+{
+"answer": "Claudius",
+"value": 57784,
+"source": "Claudius"
+},
+{
+"answer": "Leonidas",
+"value": 41792,
+"source": "Leonidas_I"
+},
+{
+"answer": "Aurangzeb",
+"value": 62856,
+"source": "Aurangzeb"
+},
+{
+"answer": "Henry V",
+"value": 10808,
+"source": "Henry_V_(play)"
+},
+{
+"answer": "Atahualpa",
+"value": 13976,
+"source": "Atahualpa"
+},
+{
+"answer": "Christina of Sweden",
+"value": 20045,
+"source": "Christina,_Queen_of_Sweden"
+},
+{
+"answer": "Septimius Severus",
+"value": 46089,
+"source": "Septimius_Severus"
+},
+{
+"answer": "Diocletian",
+"value": 45446,
+"source": "Diocletian"
+},
+{
+"answer": "Carl XVI Gustaf",
+"value": 72819,
+"source": "Carl_XVI_Gustaf"
+},
+{
+"answer": "Vespasian",
+"value": 39867,
+"source": "Vespasian"
+},
+{
+"answer": "Ptolemy",
+"value": 30000,
+"source": "Ptolemy"
+},
+{
+"answer": "Babur",
+"value": 49579,
+"source": "Babur"
+},
+{
+"answer": "King John",
+"value": 3943,
+"source": "King_John_(play)"
+},
+{
+"answer": "Sejong the Great",
+"value": 19321,
+"source": "Sejong_the_Great"
+},
+{
+"answer": "Titus",
+"value": 39417,
+"source": "Titus"
+},
+{
+"answer": "Emperor Meiji",
+"value": 54703,
+"source": "Emperor_Meiji"
+},
+{
+"answer": "King Midas",
+"value": 25470,
+"source": "Midas"
+},
+{
+"answer": "Empress Wu",
+"value": 45249,
+"source": "Wu_Zetian"
+},
+{
+"answer": "Domitian",
+"value": 35178,
+"source": "Domitian"
+},
+{
+"answer": "Saul",
+"value": 28610,
+"source": "Saul"
+},
+{
+"answer": "Willem-Alexander",
+"value": 67021,
+"source": "Willem-Alexander_of_the_Netherlands"
+},
+{
+"answer": "Harald V",
+"value": 64731,
+"source": "Harald_V"
+},
+{
+"answer": "Empress Dowager Cixi",
+"value": 42099,
+"source": "Empress_Dowager_Cixi"
+},
+{
+"answer": "Louis-Philippe",
+"value": 58197,
+"source": "Louis_Philippe_I"
+},
+{
+"answer": "Queen Anne",
+"value": 1878,
+"source": "Queen_Anne"
+},
+{
+"answer": "Charles II",
+"value": 2156,
+"source": "Charles_II"
+},
+{
+"answer": "Vajiralongkorn",
+"value": 89535,
+"source": "Vajiralongkorn"
+},
+{
+"answer": "Tipu Sultan",
+"value": 41094,
+"source": "Tipu_Sultan"
+},
+{
+"answer": "Louis XVIII",
+"value": 55658,
+"source": "Louis_XVIII"
+},
+{
+"answer": "Charles I",
+"value": 1887,
+"source": "Charles_I"
+},
+{
+"answer": "Louis XIII",
+"value": 53389,
+"source": "Louis_XIII"
+},
+{
+"answer": "Queen of Sheba",
+"value": 44473,
+"source": "Queen_of_Sheba"
+},
+{
+"answer": "Ragnar Lodbrok",
+"value": 62519,
+"source": "Ragnar_Lodbrok"
+},
+{
+"answer": "Catherine de' Medici",
+"value": 56463,
+"source": "Catherine_de'_Medici"
+},
+{
+"answer": "Margrethe II",
+"value": 55910,
+"source": "Margrethe_II"
+},
+{
+"answer": "Antoninus Pius",
+"value": 27717,
+"source": "Antoninus_Pius"
+},
+{
+"answer": "Narmer",
+"value": 20714,
+"source": "Narmer"
+},
+{
+"answer": "Frederick Barbarossa",
+"value": 41959,
+"source": "Frederick_Barbarossa"
+},
+{
+"answer": "Montezuma",
+"value": 1260,
+"source": "Montezuma"
+},
+{
+"answer": "Xerxes",
+"value": 1995,
+"source": "Xerxes_(graphic_novel)"
+},
+{
+"answer": "Julian",
+"value": 27435,
+"source": "Julian_(emperor)"
+},
+{
+"answer": "Thutmose III",
+"value": 18735,
+"source": "Thutmose_III"
+},
+{
+"answer": "Darius",
+"value": 1998,
+"source": "Darius_(son_of_Xerxes_I)"
+},
+{
+"answer": "Hongwu",
+"value": 31234,
+"source": "Hongwu_Emperor"
+},
+{
+"answer": "Seti I",
+"value": 18982,
+"source": "Seti_I"
+},
+{
+"answer": "Qianlong",
+"value": 29734,
+"source": "Qianlong_Emperor"
+},
+{
+"answer": "Ibn Saud",
+"value": 64993,
+"source": "Ibn_Saud"
+},
+{
+"answer": "James I",
+"value": 521,
+"source": "James_I"
+},
+{
+"answer": "Nerva",
+"value": 24186,
+"source": "Nerva"
+},
+{
+"answer": "Amenhotep III",
+"value": 15836,
+"source": "Amenhotep_III"
+},
+{
+"answer": "Louis IX",
+"value": 35924,
+"source": "Louis_IX_of_France"
+},
+{
+"answer": "Romulus Augustulus",
+"value": 24124,
+"source": "Romulus_Augustulus"
+},
+{
+"answer": "Abdullah II",
+"value": 60308,
+"source": "Abdullah_II"
+},
+{
+"answer": "Harald Hardrada",
+"value": 41318,
+"source": "Harald_Hardrada"
+},
+{
+"answer": "Ashurbanipal",
+"value": 16402,
+"source": "Ashurbanipal"
+},
+{
+"answer": "Priam",
+"value": 14121,
+"source": "Priam"
+},
+{
+"answer": "Yongle",
+"value": 26986,
+"source": "Yongle_Emperor"
+},
+{
+"answer": "Theodora",
+"value": 19346,
+"source": "Theodora_(wife_of_Justinian_I)"
+},
+{
+"answer": "Clovis",
+"value": 2304,
+"source": "Clovis_(album)"
+},
+{
+"answer": "Hezekiah",
+"value": 15099,
+"source": "Hezekiah"
+},
+{
+"answer": "Josiah",
+"value": 14761,
+"source": "Josiah"
+},
+{
+"answer": "Otto the Great",
+"value": 25879,
+"source": "Otto_the_Great"
+},
+{
+"answer": "Ludwig II",
+"value": 43123,
+"source": "Ludwig_II_of_Bavaria"
+},
+{
+"answer": "Harald Bluetooth",
+"value": 28724,
+"source": "Harald_Bluetooth"
+},
+{
+"answer": "Kangxi",
+"value": 20025,
+"source": "Kangxi_Emperor"
+},
+{
+"answer": "Sennacherib",
+"value": 12284,
+"source": "Sennacherib"
+},
+{
+"answer": "Charles XII",
+"value": 27510,
+"source": "Charles_XII_of_Sweden"
+},
+{
+"answer": "Philip Augustus",
+"value": 26657,
+"source": "Philip_II_of_France"
+},
+{
+"answer": "Djoser",
+"value": 8928,
+"source": "Djoser"
+},
+{
+"answer": "Victor Emmanuel II",
+"value": 30500,
+"source": "Victor_Emmanuel_II"
+},
+{
+"answer": "Ahab",
+"value": 10683,
+"source": "Ahab"
+},
+{
+"answer": "Pepin the Short",
+"value": 23219,
+"source": "Pepin_the_Short"
+},
+{
+"answer": "Harun al-Rashid",
+"value": 15127,
+"source": "Harun_al-Rashid"
+},
+{
+"answer": "Sweyn Forkbeard",
+"value": 27274,
+"source": "Swein_Forkbeard"
+},
+{
+"answer": "Sneferu",
+"value": 6939,
+"source": "Sneferu"
+},
+{
+"answer": "Bhumibol",
+"value": 39816,
+"source": "Bhumibol_Adulyadej"
+},
+{
+"answer": "Khafre",
+"value": 6200,
+"source": "Khafre"
+},
+{
+"answer": "Kamehameha",
+"value": 561,
+"source": "Kamehameha"
+},
+{
+"answer": "Henry II",
+"value": 805,
+"source": "Henry_II"
+},
+{
+"answer": "Henry VI",
+"value": 1506,
+"source": "Henry_VI_(play)"
+},
+{
+"answer": "Menkaure",
+"value": 3743,
+"source": "Menkaure"
+},
+{
+"answer": "Constantine II",
+"value": 7937,
+"source": "Constantine_II_(emperor)"
+},
+{
+"answer": "Francis I",
+"value": 134,
+"source": "Francis_I"
+},
+{
+"answer": "Jigme Khesar Namgyel Wangchuck",
+"value": 34956,
+"source": "Jigme_Khesar_Namgyel_Wangchuck"
+},
+{
+"answer": "Ferdinand of Aragon",
+"value": 55,
+"source": "Ferdinand_of_Aragon"
+},
+{
+"answer": "King Zog",
+"value": 24931,
+"source": "Zog_I"
+},
+{
+"answer": "George I",
+"value": 639,
+"source": "George_I"
+},
+{
+"answer": "Menelik II",
+"value": 14237,
+"source": "Menelik_II"
+},
+{
+"answer": "Hugh Capet",
+"value": 17490,
+"source": "Hugh_Capet"
+},
+{
+"answer": "Mswati III",
+"value": 33431,
+"source": "Mswati_III"
+},
+{
+"answer": "George II",
+"value": 504,
+"source": "George_II"
+},
+{
+"answer": "Farouk",
+"value": 25969,
+"source": "Farouk_of_Egypt"
+},
+{
+"answer": "Sihanouk",
+"value": 27769,
+"source": "Norodom_Sihanouk"
+},
+{
+"answer": "Umberto I",
+"value": 20283,
+"source": "Umberto_I_of_Italy"
+},
+{
+"answer": "Alexandra Feodorovna",
+"value": 61096,
+"source": "Alexandra_Feodorovna_(Alix_of_Hesse)"
+},
+{
+"answer": "Herod",
+"value": 721,
+"source": "Herod"
+},
+{
+"answer": "John III Sobieski",
+"value": 21512,
+"source": "John_III_Sobieski"
+},
+{
+"answer": "William III",
+"value": 212,
+"source": "William_III"
+},
+{
+"answer": "Philip II of Macedon",
+"value": 36825,
+"source": "Philip_II_of_Macedon"
+},
+{
+"answer": "Cuauhtémoc",
+"value": 9905,
+"source": "Cuauhtémoc"
+},
+{
+"answer": "Matthias Corvinus",
+"value": 19469,
+"source": "Matthias_Corvinus"
+},
+{
+"answer": "Pachacuti",
+"value": 8588,
+"source": "Pachacuti"
+},
+{
+"answer": "Nicholas I",
+"value": 54079,
+"source": "Nicholas_I_of_Russia"
+},
+{
+"answer": "Carol II",
+"value": 18023,
+"source": "Carol_II_of_Romania"
+},
+{
+"answer": "Hassan II",
+"value": 21780,
+"source": "Hassan_II"
+},
+{
+"answer": "Paul I",
+"value": 51184,
+"source": "Paul_I_of_Russia"
+},
+{
+"answer": "Shah of Iran",
+"value": 20675,
+"source": "List_of_monarchs_of_Iran"
+},
+{
+"answer": "Sargon",
+"value": 360,
+"source": "Sargon_(chess)"
+},
+{
+"answer": "Abdul Hamid II",
+"value": 35060,
+"source": "Abdul_Hamid_II"
+},
+{
+"answer": "Theodosius",
+"value": 1170,
+"source": "Theodosius_(son_of_Maurice)"
+},
+{
+"answer": "Rudolf II",
+"value": 15712,
+"source": "Rudolf_II,_Holy_Roman_Emperor"
+},
+{
+"answer": "Selim",
+"value": 30367,
+"source": "Selim_I"
+},
+{
+"answer": "Elizabeth of Russia",
+"value": 37935,
+"source": "Elizabeth_of_Russia"
+},
+{
+"answer": "Chulalongkorn",
+"value": 16381,
+"source": "Chulalongkorn"
+},
+{
+"answer": "Cambyses",
+"value": 88,
+"source": "Cambyses"
+},
+{
+"answer": "Olaf",
+"value": 8114,
+"source": "Olaf_(Frozen)"
+},
+{
+"answer": "Sultan of Brunei",
+"value": 16402,
+"source": "Sultan_of_Brunei"
+},
+{
+"answer": "Nader Shah",
+"value": 26658,
+"source": "Nader_Shah"
+},
+{
+"answer": "Casimir the Great",
+"value": 11653,
+"source": "Casimir_III_the_Great"
+},
+{
+"answer": "Gyanendra",
+"value": 15421,
+"source": "Gyanendra_of_Nepal"
+},
+{
+"answer": "Tarquin",
+"value": 367,
+"source": "Tarquin"
+},
+{
+"answer": "Herod Antipas",
+"value": 22112,
+"source": "Herod_Antipas"
+},
+{
+"answer": "Mongkut",
+"value": 14072,
+"source": "Mongkut"
+},
+{
+"answer": "Alexander II",
+"value": 1013,
+"source": "Alexander_II_(statue_in_Helsinki)"
+},
+{
+"answer": "Chandragupta",
+"value": 365,
+"source": "Chandragupta_(film)"
+},
+{
+"answer": "Charles V",
+"value": 960,
+"source": "Charles_V"
+},
+{
+"answer": "Zenobia",
+"value": 16284,
+"source": "Zenobia"
+},
+{
+"answer": "Pedro II",
+"value": 25189,
+"source": "Pedro_II_of_Brazil"
+},
+{
+"answer": "Wenceslas",
+"value": 5545,
+"source": "Good_King_Wenceslas"
+},
+{
+"answer": "Tupou VI",
+"value": 11569,
+"source": "Tupou_VI"
+},
+{
+"answer": "Vladimir the Great",
+"value": 19581,
+"source": "Vladimir_the_Great"
+},
+{
+"answer": "Wilhelmina",
+"value": 1329,
+"source": "Wilhelmina_(given_name)"
+},
+{
+"answer": "Beatrix",
+"value": 1311,
+"source": "Beatrix"
+},
+{
+"answer": "Alexander III",
+"value": 170,
+"source": "Alexander_III"
+},
+{
+"answer": "Alexander I",
+"value": 153,
+"source": "Alexander_I"
+},
+{
+"answer": "Artemisia",
+"value": 12764,
+"source": "Artemisia_(plant)"
+},
+{
+"answer": "Moshoeshoe",
+"value": null,
+"source": null
+},
+{
+"answer": "Semiramis",
+"value": 12638,
+"source": "Semiramis"
+},
+{
+"answer": "Hussein",
+"value": 2404,
+"source": "Hussein"
+},
+{
+"answer": "Cetshwayo",
+"value": 8207,
+"source": "Cetshwayo"
+},
+{
+"answer": "Croesus",
+"value": 13452,
+"source": "Croesus"
+},
+{
+"answer": "Jean-Jacques Dessalines",
+"value": 20174,
+"source": "Jean-Jacques_Dessalines"
+},
+{
+"answer": "Sundiata Keita",
+"value": 8366,
+"source": "Sundiata_Keita"
+},
+{
+"answer": "Juliana",
+"value": 958,
+"source": "Juliana"
+},
+{
+"answer": "Tomyris",
+"value": 10155,
+"source": "Tomyris"
+},
+{
+"answer": "Rurik",
+"value": 14848,
+"source": "Rurik"
+},
+{
+"answer": "Zwelithini",
+"value": 4583,
+"source": "Goodwill_Zwelithini"
+},
+{
+"answer": "Michael Romanov",
+"value": 15826,
+"source": "Michael_of_Russia"
+},
+{
+"answer": "Bokassa",
+"value": 18181,
+"source": "Jean-Bédel_Bokassa"
+},
+{
+"answer": "Tewodros II",
+"value": 7365,
+"source": "Tewodros_II"
+},
+{
+"answer": "Leopold II",
+"value": 269,
+"source": "Leopold_II"
+},
+{
+"answer": "Philip IV",
+"value": 83,
+"source": "Philip_IV"
+},
+{
+"answer": "Lalibela",
+"value": 6151,
+"source": "Lalibela"
+},
+{
+"answer": "Charles VII",
+"value": 82,
+"source": "Charles_VII"
+},
+{
+"answer": "Amina",
+"value": 6542,
+"source": "Amina_bint_Wahb"
+},
+{
+"answer": "Alexander Nevsky",
+"value": 13863,
+"source": "Alexander_Nevsky"
+},
+{
+"answer": "Askia the Great",
+"value": 2775,
+"source": "Askia_Muhammad_I"
+},
+{
+"answer": "Abbas the Great",
+"value": 10617,
+"source": "Abbas_the_Great"
+},
+{
+"answer": "Faisal",
+"value": 779,
+"source": "Faisal"
+},
+{
+"answer": "Ezana",
+"value": 3702,
+"source": "Ezana_of_Axum"
+},
+{
+"answer": "Baudouin",
+"value": 166,
+"source": "Baudouin"
+},
+{
+"answer": "Salman",
+"value": 806,
+"source": "Salman_(name)"
+},
+{
+"answer": "Osei Tutu",
+"value": 2018,
+"source": "Osei_Kofi_Tutu_I"
+},
+{
+"answer": "Yaroslav the Wise",
+"value": 11813,
+"source": "Yaroslav_the_Wise"
+},
+{
+"answer": "Lobengula",
+"value": 1994,
+"source": "Lobengula"
+},
+{
+"answer": "Ivan III",
+"value": 12280,
+"source": "Ivan_III_of_Russia"
+},
+{
+"answer": "Sobekneferu",
+"value": 5104,
+"source": "Sobekneferu"
+},
+{
+"answer": "Murad",
+"value": 8656,
+"source": "Murad_(actor)"
+},
+{
+"answer": "Bayezid",
+"value": null,
+"source": null
+},
+{
+"answer": "Agustín de Iturbide",
+"value": 13294,
+"source": "Agustín_de_Iturbide"
+},
+{
+"answer": "Charles IV",
+"value": 213,
+"source": "Charles_IV"
+},
+{
+"answer": "Sonni Ali",
+"value": 1844,
+"source": "Sonni_Ali"
+},
+{
+"answer": "Boris Godunov",
+"value": 9558,
+"source": "Boris_Godunov"
+},
+{
+"answer": "Stephen I",
+"value": 54,
+"source": "Stephen_I"
+},
+{
+"answer": "Mohammed VI",
+"value": 153,
+"source": "Mohammed_VI_(satellites)"
+},
+{
+"answer": "Antiochus",
+"value": 1232,
+"source": "Antiochus_(son_of_Seleucus_IV)"
+},
+{
+"answer": "Henri Christophe",
+"value": 7751,
+"source": "Henri_Christophe"
+},
+{
+"answer": "Pyrrhus",
+"value": 596,
+"source": "Pyrrhus"
+},
+{
+"answer": "Osman",
+"value": 962,
+"source": "Osman_(name)"
+},
+{
+"answer": "Mithridates",
+"value": 459,
+"source": "Mithridates"
+},
+{
+"answer": "Maximilian",
+"value": 2012,
+"source": "Maximilian"
+},
+{
+"answer": "Khosrow",
+"value": 623,
+"source": "Khosrow_(son_of_Bahram_IV)"
+},
+{
+"answer": "Shapur",
+"value": 354,
+"source": "Shapur_(son_of_Pabag)"
+},
+{
+"answer": "Nzinga",
+"value": 70,
+"source": "Nzinga"
+},
+{
+"answer": "Tigranes",
+"value": 260,
+"source": "Tigranes"
+},
+{
+"answer": "Ranavalona",
+"value": 35,
+"source": "Ranavalona"
+},
+{
+"answer": "Seleucus",
+"value": 144,
+"source": "Seleucus"
+},
+{
+"answer": "Mieszko",
+"value": 188,
+"source": "Mieszko"
+},
+{
+"answer": "Ardashir",
+"value": 37,
+"source": "Ardashir_(king_of_Marv)"
+}
+]
+}
