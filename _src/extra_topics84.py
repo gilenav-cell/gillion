@@ -3970,423 +3970,1273 @@ Raiders of the Lost Ark
 _rare_turn('Name a hit song from the 1980s (the song title)', 'Music', 'd_80ssongs', """
 Billie Jean
 Thriller
-Beat It
-Eye of the Tiger
 Don't Stop Believin'|dont stop believin|dont stop believing
-Purple Rain
-Africa
+Eye of the Tiger
 Girls Just Want to Have Fun
-Total Eclipse of the Heart
 Take On Me
-Careless Whisper
-Sweet Dreams (Are Made of This)|sweet dreams|sweet dreams are made of this
+Purple Rain
 Sweet Child o' Mine|sweet child o mine|sweet child of mine
-Never Gonna Give You Up
+Africa
 Another One Bites the Dust
-Smooth Criminal
+Sweet Dreams (Are Made of This)|sweet dreams|sweet dreams are made of this
+Never Gonna Give You Up
 Every Breath You Take
-Like a Prayer
-Tainted Love
-Under Pressure
-Come On Eileen
-Bad
+Total Eclipse of the Heart
+Careless Whisper
 Livin' on a Prayer|livin on a prayer|living on a prayer
 I Wanna Dance with Somebody|i wanna dance with somebody who loves me
-Don't You (Forget About Me)|dont you forget about me|dont you
-Man in the Mirror
-The Final Countdown|final countdown
-Welcome to the Jungle
-We Built This City
-Everybody Wants to Rule the World
-Karma Chameleon
+Tainted Love
+Come On Eileen
+Under Pressure
+Smooth Criminal
+Like a Prayer
 Like a Virgin
-In the Air Tonight
-Blue Monday
-Walk Like an Egyptian
-Money for Nothing
-99 Luftballons|99 red balloons
-Time After Time
-I Love Rock 'n' Roll|i love rock n roll|i love rock and roll
-Islands in the Stream
-The Way You Make Me Feel|way you make me feel
+Welcome to the Jungle
+Don't You (Forget About Me)|dont you forget about me|dont you
+Bad
+Man in the Mirror
 Material Girl
-Rock the Casbah
-Summer of '69|summer of 69
-Bette Davis Eyes
-Down Under
+I Love Rock 'n' Roll|i love rock n roll|i love rock and roll
+The Final Countdown|final countdown
+We Built This City
 With or Without You
+Karma Chameleon
 Jump
-Human Nature
-Don't You Want Me|dont you want me
-Take My Breath Away
+Walk Like an Egyptian
+The Way You Make Me Feel|way you make me feel
+Time After Time
+Blue Monday
+Summer of '69|summer of 69
+Rock the Casbah
 When Doves Cry
-Love Shack
-Sledgehammer
-Against All Odds
+Islands in the Stream
+Bette Davis Eyes
 Wake Me Up Before You Go-Go|wake me up before you go go
-(I've Had) The Time of My Life|the time of my life|time of my life|ive had the time of my life
-Call Me
-Pump Up the Jam
-Walking on Sunshine
-Walk This Way
-Should I Stay or Should I Go
-Dancing in the Dark
-9 to 5|nine to five
-Mickey
-Relax
-I Think We're Alone Now|i think were alone now
+In the Air Tonight
+Everybody Wants to Rule the World
 Jessie's Girl|jessies girl
-Wanna Be Startin' Somethin'|wanna be startin something
-Addicted to Love
+99 Luftballons|99 red balloons
+Money for Nothing
 Faith
-Somebody's Watching Me|somebodys watching me
-Here I Go Again
-Mad World
-West End Girls
-Holding Out for a Hero
-Just Like Heaven
-The Boys of Summer|boys of summer
-What's Love Got to Do with It|whats love got to do with it
-Whip It
-Don't Dream It's Over|dont dream its over
+Love Shack
+Down Under
+Walking on Sunshine
+Call Me
+Dancing in the Dark
+Take My Breath Away
+Should I Stay or Should I Go
 Hungry Like the Wolf
-Maniac
-Ghostbusters
-Jack & Diane|jack and diane
-You Spin Me Round (Like a Record)|you spin me round
-Kiss
-Kokomo
-Papa Don't Preach|papa dont preach
-We Are the World
-Edge of Seventeen
+Here I Go Again
+9 to 5|nine to five
+(I've Had) The Time of My Life|the time of my life|time of my life|ive had the time of my life
+Sledgehammer
 Footloose
-Endless Love
-Danger Zone
-Its Raining Men|it's raining men
-The Power of Love|power of love
-Don't Stop 'Til You Get Enough is wrong
-La Isla Bonita
-We Didn't Start the Fire|we didnt start the fire
-I'm Coming Out|im coming out
-Sussudio
-La Bamba
-Flashdance... What a Feeling|what a feeling|flashdance
-You Give Love a Bad Name
-Into the Groove
-P.Y.T. (Pretty Young Thing)|pyt
-867-5309/Jenny|867-5309|jenny|8675309
-Born in the U.S.A.|born in the usa
-Shout
-Ain't Nobody|aint nobody
-I'm Still Standing|im still standing
-You Shook Me All Night Long
+Just Like Heaven
+Kiss
+Whip It
+Addicted to Love
+Relax
+Jack & Diane|jack and diane
+Human Nature
+Mickey
+What's Love Got to Do with It|whats love got to do with it
+Walk This Way
+West End Girls
+Maniac
 Pour Some Sugar on Me
-Physical
-Open Your Heart is wrong
-1999
-Up Where We Belong
+Ghostbusters
+You Give Love a Bad Name
+You Shook Me All Night Long
+Born in the U.S.A.|born in the usa
 Start Me Up
-Fast Car
-Manic Monday
-Love Will Tear Us Apart
-Maneater
-Heaven Is a Place on Earth
-Everywhere
-All Night Long|all night long (all night)
-Don't Worry, Be Happy|dont worry be happy
+Endless Love
+Wanna Be Startin' Somethin'|wanna be startin something
+1999
+Danger Zone
+I Think We're Alone Now|i think were alone now
+The Power of Love|power of love
+Flashdance... What a Feeling|what a feeling|flashdance
+Pump Up the Jam
+Physical
+Sussudio
+Papa Don't Preach|papa dont preach
 Wanted Dead or Alive
-Once in a Lifetime
-Higher Love
-Sunday Bloody Sunday
+Shout
 Paradise City
-Greatest Love of All
-Crazy Little Thing Called Love
-I Want to Break Free
-Holiday
-Axel F
-Eternal Flame
-Our Lips Are Sealed
-Always on My Mind
-Radio Ga Ga
-Rosanna
-Red Red Wine
-Safety Dance|the safety dance
+Mad World
+Don't Stop 'Til You Get Enough is wrong
+Don't Dream It's Over|dont dream its over
+The Boys of Summer|boys of summer
+P.Y.T. (Pretty Young Thing)|pyt
+Into the Groove
 Every Rose Has Its Thorn
-Hello
-Walk of Life
-Cruel Summer
-Super Freak
-Fight for Your Right|you gotta fight for your right to party|fight for your right to party
-I Just Called to Say I Love You
-We're Not Gonna Take It|were not gonna take it
+Holding Out for a Hero
+You Spin Me Round (Like a Record)|you spin me round
+Somebody's Watching Me|somebodys watching me
+I'm Coming Out|im coming out
 Little Red Corvette
-Upside Down
-True
 Back in Black
-Gloria
-Electric Avenue
-Cum On Feel the Noize|come on feel the noise
-True Colors
-Uptown Girl
-Venus
-Our House
-Little Lies
-Word Up!|word up
+Hello
+Up Where We Belong
+Edge of Seventeen
+Maneater
+Ain't Nobody|aint nobody
+Holiday
+Open Your Heart is wrong
+Walk of Life
+Its Raining Men|it's raining men
+I'm Still Standing|im still standing
+Fight for Your Right|you gotta fight for your right to party|fight for your right to party
 Let's Go Crazy|lets go crazy
-I Still Haven't Found What I'm Looking For
-The Girl Is Mine|girl is mine
-Celebration
-The Loco-Motion|locomotion
-Only You
-Forever Young
-It's the End of the World as We Know It (And I Feel Fine)|its the end of the world as we know it
-Separate Ways (Worlds Apart)|separate ways
-Say Say Say
-Crazy Train
+La Isla Bonita
+Kokomo
+Greatest Love of All
+We're Not Gonna Take It|were not gonna take it
+Our Lips Are Sealed
+Everywhere
+La Bamba
+Higher Love
+867-5309/Jenny|867-5309|jenny|8675309
+Super Freak
+Manic Monday
+Heaven Is a Place on Earth
+Once in a Lifetime
 Say You, Say Me|say you say me
-Who Can It Be Now?|who can it be now
+I Want to Break Free
+Crazy Little Thing Called Love
+True Colors
+Axel F
+Radio Ga Ga
+Cruel Summer
 Fame
-Personal Jesus
-Let's Dance|lets dance
+Upside Down
+Don't Worry, Be Happy|dont worry be happy
+We Are the World
+I Just Called to Say I Love You
+Eternal Flame
+Who Can It Be Now?|who can it be now
+Electric Avenue
+Red Red Wine
+Love Will Tear Us Apart
+Celebration
+Word Up!|word up
+Rosanna
+Our House
+Fast Car
 Fight the Power
-Burning Down the House
-Express Yourself
-Alone
 Push It
-Can't Fight This Feeling|cant fight this feeling
-How Will I Know
-Free Fallin'|free fallin|free falling
-I Ran (So Far Away)|i ran
-Kickstart My Heart
-Eye in the Sky
-Lucky Star
-Straight Up
-Raspberry Beret
+Gloria
+Safety Dance|the safety dance
 Hip to Be Square
-Borderline
+Little Lies
+Express Yourself
+Can't Fight This Feeling|cant fight this feeling
 Centerfield
-Sister Christian
+Kickstart My Heart
+How Will I Know
+Straight Up
+Lucky Star
+Raspberry Beret
+Let's Dance|lets dance
 Rhythm Nation
-Pass the Dutchie
-My Prerogative
+It's the End of the World as We Know It (And I Feel Fine)|its the end of the world as we know it
+Burning Down the House
+Sister Christian
+True
 Hot for Teacher
+Uptown Girl
 You Make My Dreams|you make my dreams come true
-How Soon Is Now?|how soon is now
-Rock Me Amadeus
-Conga
-Luka
+I Still Haven't Found What I'm Looking For
+Cum On Feel the Noize|come on feel the noise
+Alone
+My Prerogative
+Crazy Train
 Lady
+Panama
+Private Dancer
+Borderline
+Always on My Mind
+Conga
+Eye in the Sky
+I Ran (So Far Away)|i ran
+Glory Days
+She Bop
+Free Fallin'|free fallin|free falling
+Let's Groove|lets groove
+Need You Tonight
+Venus
+Only You
+It Takes Two
+The Loco-Motion|locomotion
+I Melt with You
+Personal Jesus
+Open Arms
+Abracadabra
+Where the Streets Have No Name
+The Girl Is Mine|girl is mine
+Luka
+Say Say Say
 My Sharona is wrong
 Don't Stop Believin twice is wrong
 I Won't Back Down|i wont back down
-Abracadabra
-Panama
-Private Dancer
-Open Arms
-Where the Streets Have No Name
-I Feel for You
-The Lady in Red|lady in red
-Need You Tonight
-Glory Days
-She Bop
-Let's Groove|lets groove
-I Melt with You
 Just Can't Get Enough|just cant get enough
-It Takes Two
-The Message|message
-The NeverEnding Story|neverending story
+Pass the Dutchie
 Centerfold
-Out of Touch
-Keep On Loving You
-Head over Heels
-Love Is a Battlefield
-I Can't Go for That (No Can Do)|i cant go for that
-Faithfully
-Sweet Caroline is wrong
 It's Tricky|its tricky
-She Blinded Me with Science
-Boys Don't Cry|boys dont cry
-Valerie
+Keep On Loving You
 Photograph
-Any Way You Want It
-Nasty
-Never Tear Us Apart
-Listen to Your Heart
-It's a Sin|its a sin
-Self Control
+I Feel for You
+Love Is a Battlefield
 Just a Friend
 Bust a Move
-China Girl
-Who Wants to Live Forever
-Girls on Film
-Rhythm of the Night
-Bizarre Love Triangle
+Nasty
+Rock Me Amadeus
+The Message|message
+Faithfully
+Out of Touch
+Forever Young
+She Blinded Me with Science
+I Can't Go for That (No Can Do)|i cant go for that
+The Lady in Red|lady in red
 No Sleep till Brooklyn|no sleep til brooklyn
+Head over Heels
+How Soon Is Now?|how soon is now
 The Look|look
-Heat of the Moment
-Let's Hear It for the Boy|lets hear it for the boy
-Live to Tell
-Ashes to Ashes
+Sweet Caroline is wrong
+Girls on Film
+Do They Know It's Christmas?
+Never Tear Us Apart
+Nothing's Gonna Stop Us Now
 We Got the Beat
-Ebony and Ivory
+Another Day in Paradise
+It's a Sin|its a sin
+Rhythm of the Night
+Running Up That Hill
+Dreams
+The NeverEnding Story|neverending story
 Hit Me with Your Best Shot
-Lovesong
-Vacation
-Der Kommissar
-St. Elmo's Fire (Man in Motion)|st. elmos fire|man in motion
+Hard to Say I'm Sorry
+Listen to Your Heart
+Dirty Diana
+Tom's Diner
+Bizarre Love Triangle
+I Want to Know What Love Is
+Puttin' on the Ritz
+Black Velvet
+Smalltown Boy
+Heat of the Moment
+(I Just) Died in Your Arms|i just died in your arms|died in your arms
+Let's Hear It for the Boy|lets hear it for the boy
+Angel of the Morning
+Your Love
+Sukiyaki
 Patience
-Toy Soldiers
-Straight Outta Compton
-Save a Prayer
-Gypsy
-Missing You
-Dirty Laundry
-Big in Japan
-Turning Japanese
+Smooth Operator
+You Can Call Me Al
+Where Is My Mind?
+Eyes Without a Face
+Who Wants to Live Forever
+China Girl
+Boys Don't Cry|boys dont cry
+Arthur's Theme (Best That You Can Do)|arthurs theme
+For Those About to Rock (We Salute You)|for those about to rock
+Vacation
+Self Control
+Dancing with Myself
+Owner of a Lonely Heart
+One
+Ebony and Ivory
+Rock with You
+Fairytale of New York
+The Tide Is High
+Coming Up
+Last Christmas
+Cheri, Cheri Lady
+Diamonds
+Ashes to Ashes
+Der Kommissar
+Just the Two of Us
+Drive
+All Night Long|all night long (all night)
+Animal
 Rio
-There Is a Light That Never Goes Out
+Heaven
+I Just Can't Stop Loving You
+Dancing in the Street
+Party All the Time
+I'll Be There for You
+Crazy
+Save a Prayer
+Got My Mind Set on You
+Don't Leave Me This Way
+You Keep Me Hangin' On
+If I Could Turn Back Time
+It Must Have Been Love
 Get Down on It
-I Guess That's Why They Call It the Blues
+Lambada
+Everlasting Love
+Perfect
 Home Sweet Home
-Crazy for You
+St. Elmo's Fire (Man in Motion)|st. elmos fire|man in motion
+Lovesong
+Nothing's Gonna Change My Love for You
+Gypsy
+Straight Outta Compton
+Beat It
+You Can't Hurry Love
+Sailing
+Dirty Laundry
+The Way It Is
+Sunglasses at Night
+Kids in America
+Ride Like the Wind
+Mony Mony
 Gold
-I Wanna Rock
-Cars
-Modern Love
-Hold On Loosely
+Rapture
+Missing You
+Memory
+Girlfriend
+Lean on Me
+Valerie
+We Didn't Start the Fire|we didnt start the fire
+Major Tom (Coming Home)|major tom
+Land of Confusion
+I Drove All Night
+The Whole of the Moon
+Don't Give Up
+Live to Tell
+The Rose
 The Reflex|reflex
-Stop Draggin' My Heart Around|stop draggin my heart around
-This Charming Man
+I Guess That's Why They Call It the Blues
+Take Me Home Tonight
+Turning Japanese
+Hold On
+Wind Beneath My Wings
 Rock of Ages
+Don't You Want Me|dont you want me
+Hold On Loosely
+There Is a Light That Never Goes Out
+Right Here Waiting
+Tom Sawyer
+Beds Are Burning
+Mr. Roboto
 It's Still Rock and Roll to Me|its still rock and roll to me
+Break My Stride
+The Trooper
+Tarzan Boy
+Modern Love
+Eminence Front
+Stop Draggin' My Heart Around|stop draggin my heart around
+Sexual Healing
+Angel
 People Are People
 Kiss on My List
-The Heat Is On|heat is on
+Cars
+Dude (Looks Like a Lady)|dude looks like a lady
+Life in a Northern Town
+Do It Again
+Toy Soldiers
+Da Da Da
 Here Comes the Rain Again
-Don't Come Around Here No More
+Leave Me Alone
+California Girls
+Hungry Eyes
+Somewhere Out There
 Stand Back
-Funky Cold Medina
+This Charming Man
+Crazy for You
+Eat It
+The Heat Is On|heat is on
+Always
+Don't Come Around Here No More
+Genius of Love
+True Faith
+Making Love Out of Nothing at All
+Bad to the Bone
+Jealous Guy
+You're the Voice
+In Your Eyes
 Round and Round
 Love Bites
-Voices Carry
-If You Leave
-Private Eyes
+Wonderful Life
+Steppin' Out
+White Wedding
+Do You Really Want to Hurt Me
+Rebel Yell
+Kyrie
+Blister in the Sun
+Broken Wings
+The Living Years
+Janie's Got a Gun
+Big in Japan
+I Want Candy
+A Groovy Kind of Love
+Brother Louie
+Vienna
+Bad Boys
+Father Figure
+She Sells Sanctuary
 The Longest Time|longest time
-Brothers in Arms
-Nothin' but a Good Time|nothing but a good time
+A View to a Kill
+Is This Love
+Slave to the Rhythm
+Private Eyes
+You Got It
+Forget Me Nots
+I'm on Fire
+Handle with Care
 Part-Time Lover|part time lover
+She's Out of My Life
+Caribbean Queen (No More Love on the Run)|caribbean queen
+She's Like the Wind
+Mr. Crowley
+Enola Gay
+Real Love
 Every Little Step
-Give It to Me Baby
+If You Leave
+End of the Line
 Town Called Malice
-Candy Girl
+Voices Carry
+I Can Dream About You
+Glory of Love
+This Woman's Work
+Funky Cold Medina
+Sara
+Give It to Me Baby
+Voyage, voyage|voyage voyage
+Tempted
+Holiday in Cambodia
+A Little Respect
+More Than This
+Another Part of Me
+Run to the Hills
+Take Me Home
+On the Road Again
+Rock You Like a Hurricane
+Against the Wind
+For Whom the Bell Tolls
+Human
 Runnin' Down a Dream|running down a dream
-Open Your Heart
-White Lines (Don't Don't Do It)|white lines
+Woman in Love
+Cherry Bomb
+Everything She Wants
+Heaven Knows I'm Miserable Now
+The Look of Love
+Waiting for a Girl Like You
+The Killing Moon
 Together Forever
-The Promise|promise
-Talk Dirty to Me
-Burning Heart
+You're the Inspiration
+Candy Girl
+These Dreams
+Sacrifice
+Fade to Grey
+White Lines (Don't Don't Do It)|white lines
+Hells Bells
+I Knew You Were Waiting (For Me)|i knew you were waiting for me|i knew you were waiting
+He Stopped Loving Her Today
 Allentown
-Dr. Feelgood
-Dancing on the Ceiling
-Saving All My Love for You
-Me Myself and I
-Parents Just Don't Understand
-Opposites Attract
-Girls, Girls, Girls|girls girls girls
+America
+Brothers in Arms
+Burning Heart
+Master of Puppets
+Games Without Frontiers
+I'm So Excited
+All Out of Love
+Nothin' but a Good Time|nothing but a good time
+Run to You
+All Those Years Ago
+Buffalo Stance
+Oh Sherrie
+Open Your Heart
+Back on the Chain Gang
+Hold Me Now
+Give Me the Night
 The One I Love|one i love
-New Sensation
+What I Like About You
 Pump Up the Volume
+Never Let Me Down Again
+Somewhere
 Obsession
 Rockit
-A Kind of Magic|kind of magic
+We've Got Tonight
+Saving All My Love for You
+Pride (In the Name of Love)|pride
+Opposites Attract
+Boys (Summertime Love)|boys
+I Wanna Be Adored
+In Too Deep
 You Belong to the City
-Ghost Town
+Hey Nineteen
+Ace of Spades
+A Kind of Magic|kind of magic
+Heart and Soul
+New Sensation
+The Promise|promise
+We Don't Need Another Hero (Thunderdome)|we dont need another hero
+When the Going Gets Tough, the Tough Get Going
+Sharp Dressed Man
+Fat
 Close to Me
-Who's That Girl|whos that girl
-Simply Irresistible
+The Riddle
+The Number of the Beast
+What Have I Done to Deserve This?
+Living in America
+Sign o' the Times
+Magic
+Fade to Black
+Sowing the Seeds of Love
+Let the Music Play
+Heartbreaker
 Cherish
-Cool It Now
+Woman
+Simply Irresistible
+Silent Running
+Dancing on the Ceiling
+Who's That Girl|whos that girl
+Working for the Weekend
+Dr. Feelgood
+Sometimes
 Orange Crush
-Rhythm Is Gonna Get You
+Something About You
+Tell It to My Heart
+Girl You Know It's True
+Stuck on You
+I'll Be Over You
+Never Too Much
+Me Myself and I
+Juke Box Hero
+That's All
+Parents Just Don't Understand
+Too Shy
+Bonzo Goes to Bitburg
+Candy
+Here Comes Your Man
+Ghost Town
+No More Lonely Nights
+The Captain of Her Heart
+Talk Dirty to Me
+Starting Over|just like starting over
+Caravan of Love
+Talking in Your Sleep
+You're My Heart, You're My Soul
 Road to Nowhere
-You May Be Right
-Bring the Noise
+Hungry Heart
+Shock the Monkey
+I Want It All
+Girls, Girls, Girls|girls girls girls
+Wild Wild West
+Train in Vain
 Planet Rock
+Any Way You Want It
+The Sun Always Shines on T.V.|the sun always shines on tv
+Echo Beach
+I Can't Drive 55
+Bring the Noise
+Steal Away
+One More Night
+Shattered Dreams
+Two of Hearts
+Alive and Kicking
+18 and Life
+Against All Odds
+Temptation
+The Flame
+Yah Mo B There
+Cool
+Paradise
+On My Own
+This Is It
+Ghosts
+Jump (For My Love)|jump for my love
+Fools Gold
+I Hate Myself for Loving You
+Elvira
+Come Dancing
+Legs
 True Blue
+Waiting on a Friend
+Mama
+You Might Think
+Overkill
+2 Minutes to Midnight
+Babooshka
+You May Be Right
+One More Try
+Breaking the Law
+Things Can Only Get Better
+Through the Fire
+Cool It Now
+Institutionalized
+Sisters Are Doin' It for Themselves
+Separate Ways (Worlds Apart)|separate ways
+China in Your Hand
+Let My Love Open the Door
+The Wild Boys
+Radio Free Europe
+We Belong
+In a Big Country
 And She Was
-Anything for You
-Shakedown
-Don't Be Cruel|dont be cruel
+Seven Wonders
+I Didn't Mean to Turn You On
+Rhythm Is Gonna Get You
+Freedom
+Pet Sematary
 Send Me an Angel
-Refugee
-Tell Her About It
-Would I Lie to You?|would i lie to you
-1-2-3
+Angel of Death
+The Warrior
+Leather and Lace
+Biko
+Shakedown
+The Spirit of Radio
+New Year's Day
+Wouldn't It Be Good
+Smokin' in the Boys Room
+Lullaby
+Superman
+Live It Up
 Two Tribes
+Private Idaho
+Automatic
+Hold Me
+Chariots of Fire
+I Want a New Drug
+Invisible Touch
+Harlem Shuffle
+Love in an Elevator
+Joe le taxi
 I Should Be So Lucky
+Raining Blood
+Once Bitten, Twice Shy
+Graceland
+Gimme All Your Lovin'
+Queen of Hearts
+All I Need Is a Miracle
+I've Seen That Face Before (Libertango)|ive seen that face before|libertango
+Don't Get Me Wrong
+Nikita
+The Next Time I Fall
+Wasted Years
+Flash
+Vamos a la playa
+Under the Milky Way
+Everything Counts
+Take It on the Run
+Love My Way
+Urgent
+Club Tropicana
+Atomic Dog
+U Got the Look
+Sunday Bloody Sunday
+Turn Your Love Around
+Hard Habit to Break
+Still of the Night
+Seek & Destroy|seek and destroy
+Don't Lose My Number
+Wild Thing
+A Different Corner
+Sweet Freedom
+Two Hearts
+Sweet Love
+You Better You Bet
+Big Love
+Why Can't This Be Love
+The Stroke
+Forever and Ever, Amen
+Miami Vice Theme
+There Must Be an Angel
+Tunnel of Love
+Get Outta My Dreams, Get into My Car
+Refugee
+Stripped
+Stay the Night
+Stand and Deliver
+Holy Diver
+Winning
+You're Not Alone
+I Still Believe
+Think of Laura
+In Between Days
+Cambodia
+Some Like It Hot
+Who's Zoomin' Who
+Separate Lives
+Games People Play
+Fish Heads
+I Would Die 4 U|i would die for you
+Nobody Told Me
+Turn It On Again
+When I See You Smile
+The Sweetest Taboo
+Tell Her About It
+Drivin' My Life Away
 Neutron Dance
 Stand
-Nikita
-Pretty in Pink
-Under the Milky Way
-Wild Thing
-Big Love
-I Would Die 4 U|i would die for you
-Brass Monkey
-There Must Be an Angel
+Slave to Love
+Limelight
 What Have You Done for Me Lately
-Roll with It
-Miss You Much
-Mad About You
-Didn't We Almost Have It All
+And the Beat Goes On
+Especially for You
 La Di Da Di
-Colors
+Goody Two Shoes
+Pretty in Pink
+Mad About You
+Keep Your Hands to Yourself
+Stop!|stop
+Double Dutch Bus
+Just Like Paradise
+Rainbow in the Dark
+Pink Houses
+Pink Cadillac
+Subdivisions
+Would I Lie to You?|would i lie to you
+Strangelove
+Electric Blue
+Doctorin' the Tardis
+Shot in the Dark
+Bad Medicine
+Thinking of You
+(Keep Feeling) Fascination|keep feeling fascination|fascination
+Seven Spanish Angels
+Baby, Come to Me
+Didn't We Almost Have It All
+Who's Crying Now
+Miss You Much
+Goodnight Saigon
+Crockett's Theme
+Slow Hand
+On Our Own
+Harden My Heart
+Almost Paradise
+Absolute Beginners
+Straight from the Heart
+Brass Monkey
+Pull Up to the Bumper
+Wishing Well
+I'm Your Man
+Circle in the Sand
+Domino Dancing
+Will You Still Love Me?
+I Love a Rainy Night
+I Remember You
+Home by the Sea
+Hysteria
+Jungle Love
+The King of Rock 'n' Roll
+King for a Day
 Don't Go|dont go
-So Emotional
-All Through the Night
-Children's Story|childrens story
+Anything for You
+Monkey
+The Edge of Heaven
+Mary's Prayer
+Can You Stand the Rain
+Cars and Girls
+Biggest Part of Me
+I Won't Hold You Back
+Sign Your Name
+Shadows of the Night
+Cities in Dust
+The Show
+Planet Earth
+Step by Step
+You've Got Another Thing Comin'
+Is There Something I Should Know?
+I Was Only 19
+Avalon
+Big Time
+When I Think of You
+Dreaming
+Guilty
+Opportunities (Let's Make Lots of Money)|opportunities
+The Glamorous Life
+Doctor! Doctor!|doctor doctor
 Oh Sheila
+Monkey Gone to Heaven
+Don't Forget Me (When I'm Gone)|dont forget me
+Pulling Mussels (from the Shell)|pulling mussels
+Watching the Wheels
+Tell It Like It Is
+Carrie
+Lessons in Love
+All Through the Night
+Ella, elle l'a
+Only the Young
+Lookin' for Love
+No One Is to Blame
+Don't Be Cruel|dont be cruel
 Mr. Telephone Man
-Paid in Full
-Cold Hearted
-Paul Revere
-Going Back to Cali
-The Breaks|breaks
+Stuck with You
+Original Sin
 Roxanne, Roxanne|roxanne roxanne
+Easy Lover
+Hot in the City
+Caught Up in You
+Jeopardy
+Shake the Disease
+Turn Me Loose
+Lost in Love
+Close My Eyes Forever
+Stray Cat Strut
+So Emotional
+Roll with It
+Run Runaway
+Can I Play with Madness
+Say Hello, Wave Goodbye
+Rag Doll
 Mexican Radio
+Balls to the Wall
+Like a Rock
+More Than I Can Say
+Love Is a Stranger
+Girl I'm Gonna Miss You
+I'm Alright
+Notorious
+Gigantic
+Tonight, Tonight, Tonight
+To All the Girls I've Loved Before
+All Right
+Oh L'amour
+Children's Story|childrens story
+Fresh
+Rock This Town
+Talkin' 'bout a Revolution
+Chains of Love
+Time Out of Mind
+At This Moment
+Wild Wild Life
+After All
+Fashion
+Yankee Rose
+Your Love Is King
+All She Wants to Do Is Dance
+Abacab
+Buffalo Gals
+What Is Love?
+Better Be Good to Me
+Cold Hearted
+Too Much Time on My Hands
+I Lost on Jeopardy
+Never Be the Same
+I Won't Let the Sun Go Down on Me
+Blame It on the Rain
+Who's Johnny
+Rumors
+Small Town
+Computer Love
+1-2-3
 Rock Steady
+Saturday Love
+Freeway of Love
+Misunderstanding
+Wordy Rappinghood
+Metal Health
+Being Boiled
+Dolce Vita
+Heart
+Superwoman
+Joanna
+Keep On Movin'
+Veronica
+One Thing Leads to Another
 Lost in Your Eyes
+Paid in Full
+Like a Surgeon
+Promises, Promises
+The Waiting
+Pipes of Peace
+Let's Wait Awhile
+Song for Whoever
+I Wanna Rock
+Undercover of the Night
+Angel of Harlem
+Going Back to Cali
+Shake You Down
+Rise Up
+Union of the Snake
+Bark at the Moon
+In My House
+Warm Leatherette
+Master and Servant
+Paul Revere
+I Know What Boys Like
+If It Isn't Love
+Emotional Rescue
+Desire
+Sweet Sixteen
+Devil Inside
+I Found Someone
 Control
-I Need Love
-Boyz-n-the-Hood|boyz n the hood
-Supersonic
-Forever Your Girl
+Suburbia
+Goodbye to You
+Souvenir
+Mirror in the Bathroom
+The Breaks|breaks
 Only in My Dreams
-Situation
-My Adidas
+Peace Sells
+Fire Lake
+Don't Stop the Dance
 Space Age Love Song
+Poison Arrow
+Teen Age Riot
+Heart to Heart
+Talk to Me
+Suddenly
+A Matter of Trust
+Just Like Honey
+Rent
+Situation
+Only Time Will Tell
+Boyz-n-the-Hood|boyz n the hood
+Happy Hour
+Tender Love
+Pressure
+If This Is It
+Forever Your Girl
+Take It Away
+Somewhere in My Heart
+Never
+It's Only Love
+Rush Hour
+Foolish Heart
+Even the Nights Are Better
+Flesh for Fantasy
+Behind the Wheel
+I Get Weak
+Jacob's Ladder
+Empty Garden (Hey Hey Johnny)|empty garden
+Fire Woman
+Theme from S-Express
+Freeze-Frame
+Too Hot
+Peek-a-Boo
+Fisherman's Blues
+What It Takes
+Supersonic
+Pac-Man Fever
+Just Like Jesse James
+Endless Summer Nights
+Shake It Up
+Kiss Me Deadly
+Love in the First Degree
+Check It Out
+Alex Chilton
 Sad Songs (Say So Much)|sad songs
-Don't Believe the Hype|dont believe the hype
-Shake Your Love
-Just Got Paid
+My Hometown
+Wait
+Meet Me Half Way
+Here I Am
+Tonight She Comes
+Never Surrender
+Little Jeannie
+I Heard a Rumour
+Walking Away
+Alphabet St.|alphabet street
+Tonight, I Celebrate My Love
+Point of No Return
+More Bounce to the Ounce
+Living After Midnight
+Rough Boy
+Gone Daddy Gone
+Sounds Like a Melody
+The Way You Love Me
+You're Only Human (Second Wind)|youre only human
+Spies Like Us
+I Don't Want to Live Without You
+Armageddon It
 Whats on Your Mind (pure Energy)|what's on your mind
+Through the Years
+Heartlight
+Swingin'
+Blue Eyes
+She Bangs the Drums
+I Wonder If I Take You Home
+Victim of Love
+R.O.C.K. in the U.S.A.|rock in the usa
+Pamela
+You Got Lucky
+Turbo Lover
+Shame on the Moon
+Mandolin Rain
+Blue Jean
+Who Made Who
+Mirror Man
+Rooms on Fire
+Mixed Emotions
+Fall on Me
+The Best of Times
+New Attitude
+Foolish Beat
+Could I Have This Dance
+A Question of Time
+Please Don't Go Girl
+Controversy
+Hounds of Love
+Love Walks In
+Satisfied
+New Frontier
 Smuggler's Blues
-Roni
-Electric Youth
-What You Need
-Don't Wanna Lose You
-Lips Like Sugar
+Looking for a New Love
+So Alive
+Destroyer
+Let's Go All the Way
+Could've Been
+When It's Love
+Don't Mean Nothing
+Rip It Up
+Respectable
+Pop Life
+New Song
+Missionary Man
+Brilliant Disguise
+Don't Ask Me Why
+Can't Hardly Wait
 Jam on It
+Punk Rock Girl
+Something So Strong
+My Oh My
+Lips Like Sugar
+Tuff Enuff
+Two Occasions
+Left to My Own Devices
+Tonight
+Typical Male
+Driver 8
+Here and Now
+Playing with the Boys
+Just Got Paid
+Paninaro
+Born to Be My Baby
+Everyday I Write the Book
+Middle of the Road
+Somebody
+Election Day
+Love on the Rocks
+Miss You Like Crazy
+Secret Lovers
+New Life
+Mystify
+No Reply at All
+Love Comes Quickly
+Double Dutch
+Casanova
+Hold On to the Nights
+Looks That Kill
+The One That You Love
+Roni
+I Don't Wanna Live Without Your Love
+Prince Charming
+Say You Will
+See You
+Throw Your Arms Around Me
+Get the Balance Right!|get the balance right
+Roll Me Away
+A Love Bizarre
+Love Removal Machine
+A Question of Lust
+Everybody Wants You
+Emotion in Motion
+Thorn in My Side
+What You Need
+I've Been in Love Before
+Should've Known Better
+My Adidas
+Ship of Fools
+Hangin' Tough
+Shake Your Love
+Seasons Change
 I Can't Hold Back
+Moonlighting
+Delirious
+Cuts Like a Knife
+Shout at the Devil
+Colors
+High on You
+Rock Wit'cha
+Every Woman in the World
+I'll Be Loving You (Forever)|ill be loving you forever
+Don't Believe the Hype|dont believe the hype
+Truly
+New World Man
+I Don't Wanna Go On with You Like That
+Show Me
+He's So Shy
+In the Dark
+Add It Up
+I Drink Alone
 The Search Is Over|search is over
-No Easy Way Out
+Working Class Man
+Mercedes Boy
+Kiss and Tell
+When Love Breaks Down
+Johnny Are You Queer?
+Private Life
+Head to Toe
+Electric Youth
+Keeping the Faith
+Lay Your Hands on Me
+When the Children Cry
+Hello Again
+Nobody's Diary
+It's Alright
+An Innocent Man
+Baby Don't Forget My Number
+Getcha Back
+Angelia
+Nothing's Gonna Stop Me Now
+Nothin' at All
+Like to Get to Know You Well
+Never as Good as the First Time
+Eyes of a Stranger
+You'll Accomp'ny Me
+Send Her My Love
+Sleeping Bag
+Stranger in Town
+Whenever You Need Somebody
+I'll Always Love You
+Penny Lover
+Dressed for Success
+Since You're Gone
+Nobody's Fool
+Joan of Arc
+I Don't Want Your Love
+I Need Love
+Giving You the Best That I Got
+Along Comes a Woman
+Finish What Ya Started
+The Bird
+(Forever) Live and Die|forever live and die
+Heat of the Night
+Leave in Silence
+Dreamin'
 Rock Box
+Vienna Calling
+All She Wants Is
+Who Will You Run To
+Shakin'
+Ride on Time
+Don't Let It End
+What Kind of Man Would I Be?
+Rock Me Tonight (For Old Times Sake)|rock me tonight
+Silent Morning
 I'm Bad|im bad
+My Kinda Lover
+So in Love
+Love Me Tomorrow
+Caught Up in the Rapture
+If Looks Could Kill
 6 in the Mornin'|6 in the morning
+Lost in Emotion
+Torch
+Naughty Girls (Need Love Too)|naughty girls
+Be Good to Yourself
+Chequered Love
+Only When You Leave
+Just Another Night
+You Keep It All In
+Leave a Tender Moment Alone
+Crumblin' Down
+Paper in Fire
+I Keep Forgettin' (Every Time You're Near)|i keep forgettin
+What Kind of Fool
+Bastards of Young
+Think I'm in Love
 Rebel Without a Pause
+Turn Back the Clock
 Tramp
+Edge of a Broken Heart
+April Skies
+There's the Girl
+Best of Both Worlds
+If You Let Me Stay
+Love, in Itself|love in itself
+Oblivious
+Lonely Ol' Night
+Run to Paradise
+Tryin' to Live My Life Without You
+Don't Wanna Lose You
+No Easy Way Out
+Come Go with Me
+I Will Dare
+Don't Cry
+Misled
+Beat Dis
+Heatseeker
+Right by Your Side
+Kings of the Wild Frontier
+Don't Rush Me
+Prove Your Love
+Cool Places
+Love Overboard
+That's What Friends Are For
+Rockin' into the Night
+Black and Blue
+The Curly Shuffle
+We All Sleep Alone
+Look Away
+Dog Eat Dog
+Build
 King of Rock
+Lovin' Every Minute of It
+Don't Let Him Go
+Even Now
+Love Will Turn You Around
+Face the Face
+Patio Lanterns
+Freak Scene
+Catch Me (I'm Falling)|catch me im falling
+Lightning Strikes
+Fascinated
+Dance Little Sister
+Out of the Blue
+Fake
+If Anyone Falls
+You Got It (The Right Stuff)|the right stuff|you got it the right stuff
+Secret Rendezvous
+New Girl Now
+Quiet Life
+Cover Girl
+I Wanna Have Some Fun
+Rain or Shine
+Love's Been a Little Bit Hard on Me
+If She Would Have Been Faithful...
+Lonely Is the Night
+Let Me Be the One
+Tears Are Not Enough
+The Sweetest Thing (I've Ever Known)|the sweetest thing
+You Have Placed a Chill in My Heart
+Stop to Love
+Fields of Fire
+In Your Letter
+Don't Forget to Dance
+Life in One Day
+What About Love
+Making Love
+Rocket 2 U
+You Be Illin'
+Lost Weekend
+Driving Away from Home (Jim's Tune)|driving away from home
+Perfect Skin
+Hurts So Good
+I Don't Need You
+Price of Love
+Back to Life (However Do You Want Me)|back to life
+Europa and the Pirate Twins
+One of Our Submarines
+How Can I Refuse?
+Yesterday's Songs
+What You Don't Know
+Pearl in the Shell
+Sweetest Smile
+Rattlesnakes
+Any Love
+Where Do Broken Hearts Go
+Find the Time
+Jam Tonight
+Young Guns (Go for It)|young guns
+I Live for Your Love
+Wishing (If I Had a Photograph of You)|wishing
+Made of Stone
+Break It to Me Gently
+The Meaning of Love
 """.replace("Don't Stop 'Til You Get Enough is wrong\n", '').replace('Open Your Heart is wrong\n', '').replace('My Sharona is wrong\n', '').replace('Sweet Caroline is wrong\n', '').replace("Don't Stop Believin twice is wrong\n", ''), """
 Bohemian Rhapsody
 Video Killed the Radio Star
