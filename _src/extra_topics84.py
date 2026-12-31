@@ -3324,299 +3324,620 @@ The Empire Strikes Back|empire strikes back|star wars episode v|star wars the em
 Avatar: The Way of Water|way of water|avatar 2
 The Lord of the Rings: The Return of the King|return of the king
 Toy Story 3
-Jurassic World
 Spider-Man: No Way Home|no way home
+Jurassic World
 Spider-Man: Across the Spider-Verse|across the spider-verse|across the spiderverse
-Dune: Part Two|dune part two|dune 2|dune part 2
 Star Wars: The Force Awakens|force awakens|the force awakens
+Dune: Part Two|dune part two|dune 2|dune part 2
 Blade Runner 2049
-Spider-Man 2|spiderman 2|spider man 2
 Toy Story 2
-Captain America: Civil War|civil war
+Spider-Man 2|spiderman 2|spider man 2
 The Lord of the Rings: The Two Towers|the two towers|two towers
-The Lost World: Jurassic Park|the lost world|lost world|jurassic park 2
-Inside Out 2
 Return of the Jedi|star wars return of the jedi
-Mad Max: Fury Road|fury road
+Captain America: Civil War|civil war
+Inside Out 2
+The Lost World: Jurassic Park|the lost world|lost world|jurassic park 2
 Indiana Jones and the Temple of Doom|temple of doom
+Mad Max: Fury Road|fury road
 The Phantom Menace|phantom menace
-Star Wars: The Last Jedi|last jedi|the last jedi
-The Godfather Part III|godfather part iii|godfather 3|godfather part 3
-Thor: Ragnarok|ragnarok
-Indiana Jones and the Last Crusade|last crusade
 Harry Potter and the Chamber of Secrets|chamber of secrets
-Captain America: The Winter Soldier|winter soldier
-Frozen II|frozen 2
+Indiana Jones and the Last Crusade|last crusade
+Star Wars: The Last Jedi|last jedi|the last jedi
 Shrek 2
+The Godfather Part III|godfather part iii|godfather 3|godfather part 3
+Frozen II|frozen 2
+Thor: Ragnarok|ragnarok
+Captain America: The Winter Soldier|winter soldier
 The Hunger Games: Catching Fire|catching fire
+Moana 2
 John Wick: Chapter 4|john wick chapter 4|john wick 4
 Spider-Man 3|spider man 3
-Moana 2
 Iron Man 2
-Harry Potter and the Deathly Hallows|deathly hallows
-Harry Potter and the Goblet of Fire|goblet of fire
+Harry Potter and the Deathly Hallows|deathly hallows|harry potter and the deathly hallows – part 2|deathly hallows part 2
 Iron Man 3
 Rocky IV|rocky 4
-Pirates of the Caribbean: Dead Man's Chest|dead mans chest
-Revenge of the Sith
+Harry Potter and the Goblet of Fire|goblet of fire
 Deadpool 2
+Revenge of the Sith
+Pirates of the Caribbean: Dead Man's Chest|dead mans chest
 Harry Potter and the Prisoner of Azkaban|prisoner of azkaban
 Pirates of the Caribbean: At World's End|at worlds end
 The Matrix Reloaded|matrix reloaded
 Rocky II|rocky 2
 Back to the Future Part II|back to the future 2|back to the future part 2
-Cars 2
 Incredibles 2|the incredibles 2
+Cars 2
 Guardians of the Galaxy Vol. 2|guardians of the galaxy 2|guardians 2
-Furious 7|fast and furious 7
 Rocky III|rocky 3
+Furious 7|fast and furious 7
 Attack of the Clones
-Toy Story 5
-Harry Potter and the Order of the Phoenix|order of the phoenix
 Mission: Impossible - Fallout|fallout|mission impossible fallout
 John Wick: Chapter 2|john wick 2|john wick chapter 2
+Harry Potter and the Order of the Phoenix|order of the phoenix
 Harry Potter and the Half-Blood Prince|half-blood prince|half blood prince
+Toy Story 5
 Finding Dory
 Mockingjay|the hunger games mockingjay
-Mission: Impossible - Ghost Protocol|ghost protocol
-Toy Story 4
+The Twilight Saga: New Moon|new moon
 Creed III|creed 3
 The Fast and the Furious: Tokyo Drift|tokyo drift
-The Twilight Saga: New Moon|new moon
 Creed II|creed 2
+Mission: Impossible - Ghost Protocol|ghost protocol
 The Matrix Revolutions|matrix revolutions
-Guardians of the Galaxy Vol. 3|guardians of the galaxy vol 3|guardians 3|guardians of the galaxy 3
+Toy Story 4
 The Bourne Supremacy|bourne supremacy
-Sonic the Hedgehog 3|sonic 3
-Happy Gilmore 2
 Eclipse|twilight eclipse
-Despicable Me 4
-Mission: Impossible III|mission impossible iii|mission impossible 3
-Terminator 3: Rise of the Machines|terminator 3 rise of the machines|terminator 3
+Sonic the Hedgehog 3|sonic 3
+Guardians of the Galaxy Vol. 3|guardians of the galaxy vol 3|guardians 3|guardians of the galaxy 3
+Happy Gilmore 2
 The Bourne Ultimatum|bourne ultimatum
-Meet the Fockers
 Ocean's Twelve|oceans twelve|oceans 12
-Despicable Me 2
-The Amazing Spider-Man 2|amazing spider man 2
+Mission: Impossible III|mission impossible iii|mission impossible 3
+Meet the Fockers
+Despicable Me 4
+Terminator 3: Rise of the Machines|terminator 3 rise of the machines|terminator 3
 Mission: Impossible 2|mission impossible 2
+The Amazing Spider-Man 2|amazing spider man 2
 2 Fast 2 Furious
+Despicable Me 2
 Mamma Mia! Here We Go Again|mamma mia 2|here we go again
 Scary Movie 2
-X2: X-Men United|x2|x-men 2|x men 2
 Ocean's Thirteen|oceans thirteen|oceans 13
-Zootopia 2
-Die Hard 2
+X2: X-Men United|x2|x-men 2|x men 2
 Cars 3
-A Quiet Place Part II|a quiet place 2|quiet place 2
+Zootopia 2
 Batman Forever
-Logan
-Gladiator II|gladiator 2
 Fast Five|fast 5
+Gladiator II|gladiator 2
+A Quiet Place Part II|a quiet place 2|quiet place 2
+Logan
+Die Hard 2
 The Road Warrior|road warrior|mad max 2
 Skyfall
-Smile 2
-Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
-Batman Returns
 Alien 3
+Austin Powers: The Spy Who Shagged Me|the spy who shagged me|austin powers 2
+Smile 2
+Batman Returns
 Wicked: For Good|wicked for good
-22 Jump Street
 Austin Powers in Goldmember|goldmember
+22 Jump Street
+The Conjuring 2|conjuring 2
 Rush Hour 2
 Men in Black II|men in black 2
 Beetlejuice Beetlejuice
 The Hangover Part II|hangover 2|the hangover 2|hangover part ii
-The Conjuring 2|conjuring 2
 Back to the Future Part III|back to the future 3
 Men in Black 3
 How to Train Your Dragon 2
+The Devil Wears Prada 2
+xXx: State of the Union|xxx 2
+The Super Mario Galaxy Movie
+Avatar: Fire and Ash|avatar 3|fire and ash
 Monsters University
-Grown Ups 2
+28 Years Later: The Bone Temple|the bone temple
 Shrek the Third|shrek 3
-Rambo III|rambo 3
-Bad Boys II|bad boys 2
+Grown Ups 2
+Doctor Strange in the Multiverse of Madness|multiverse of madness
+28 Years Later
+Wake Up Dead Man
+Jurassic World Rebirth
+Evil Dead Rise
 Rambo: First Blood Part II|rambo 2|first blood part ii
-Scream 2
+Captain America: Brave New World
+Mission: Impossible – The Final Reckoning|the final reckoning|final reckoning
 Evil Dead II|evil dead 2
+Black Panther: Wakanda Forever|wakanda forever
+The Marvels
+Alien: Romulus
+Bad Boys II|bad boys 2
+The Rise of Skywalker|star wars: the rise of skywalker
+Fast X
+Rambo III|rambo 3
+Avengers: Age of Ultron|age of ultron
+Thor: Love and Thunder
+Scream 2
+Indiana Jones and the Dial of Destiny|dial of destiny
 The Equalizer 3|equalizer 3
-Scream 3
+Jurassic World Dominion|dominion
+X-Men: Days of Future Past|days of future past
+Pirates of the Caribbean: Dead Men Tell No Tales|dead men tell no tales
+Now You See Me: Now You Don't
+The Conjuring: Last Rites|last rites
+Final Destination Bloodlines|bloodlines
+Godzilla x Kong: The New Empire|godzilla x kong
+X-Men: The Last Stand|the last stand|x-men 3
 Ghostbusters II|ghostbusters 2
-Ice Age: The Meltdown|ice age 2
-Sister Act 2: Back in the Habit|sister act 2
-Lethal Weapon 2
-Legally Blonde 2
+Joker: Folie à Deux|joker 2|folie a deux
+The Matrix Resurrections|matrix resurrections
+Scream 3
+Twisters
 Scream 4
-Home Alone 3
-Christmas Vacation|national lampoon's christmas vacation|national lampoons christmas vacation
+Spider-Man: Far From Home|far from home
+Lethal Weapon 2
+Alien: Covenant
+Insidious: Chapter 2|insidious chapter 2|insidious 2
+Kill Bill: Volume 2|kill bill 2|kill bill vol 2
+Jumanji: The Next Level|the next level
+Sister Act 2: Back in the Habit|sister act 2
+Ant-Man and the Wasp: Quantumania|quantumania
+Jumanji: Welcome to the Jungle|welcome to the jungle
 Grease 2
-Anchorman 2: The Legend Continues|anchorman 2
+X-Men: Apocalypse
+Legally Blonde 2
+Ice Age: The Meltdown|ice age 2
+A Quiet Place: Day One
+Home Alone 3
+Mission: Impossible – Dead Reckoning|dead reckoning
 The Hangover Part III|hangover part iii|hangover 3
 Scary Movie 3
-Insidious: Chapter 2|insidious chapter 2|insidious 2
+Christmas Vacation|national lampoon's christmas vacation|national lampoons christmas vacation
+Godzilla vs. Kong
+Goldfinger
+Anchorman 2: The Legend Continues|anchorman 2
+Jason Bourne
+Pirates of the Caribbean: On Stranger Tides|on stranger tides
+Glass Onion|glass onion: a knives out mystery
+Glass
 Dumb and Dumber To
 Kung Fu Panda 2
-Kill Bill: Volume 2|kill bill 2|kill bill vol 2
-Star Trek IV: The Voyage Home|star trek iv the voyage home|voyage home|star trek 4
-Ted 2
-Goldfinger
-Ne Zha 2|nezha 2
-Gremlins 2: The New Batch|gremlins 2
-Nobody 2
+Kingdom of the Planet of the Apes
+Batman & Robin|batman and robin
+Terminator: Dark Fate|dark fate
 The Equalizer 2|equalizer 2
-Madagascar 3: Europe's Most Wanted|madagascar 3 europes most wanted|madagascar 3
-Star Trek II: The Wrath of Khan|wrath of khan
+Ocean's 8|oceans 8
+Star Trek IV: The Voyage Home|star trek iv the voyage home|voyage home|star trek 4
+Nobody 2
+Ted 2
+Ne Zha 2|nezha 2
+Godzilla: King of the Monsters
+Hannibal
+Gremlins 2: The New Batch|gremlins 2
+Fantastic Beasts: The Secrets of Dumbledore|secrets of dumbledore
+The Wolverine
 Pitch Perfect 2
-Madagascar: Escape 2 Africa|madagascar 2
+Doctor Sleep
+Star Trek II: The Wrath of Khan|wrath of khan
+Bad Boys: Ride or Die|ride or die
 Beverly Hills Cop II|beverly hills cop 2
+Venom: The Last Dance
+Madagascar: Escape 2 Africa|madagascar 2
+Madagascar 3: Europe's Most Wanted|madagascar 3 europes most wanted|madagascar 3
+Tron: Ares
+F9
 Paddington 2
+The Mummy Returns
 Zoolander 2
+28 Weeks Later
+It Chapter Two|it chapter 2|it 2
+Transformers: The Last Knight|the last knight
+Scream VI|scream 6
+The Hunger Games: Mockingjay – Part 2|mockingjay part 2
+Jurassic World: Fallen Kingdom|fallen kingdom
+Transformers: Age of Extinction|age of extinction
 The Expendables 2|expendables 2
-The Lion King II: Simba's Pride|lion king 2
-Speed 2: Cruise Control|speed 2 cruise control|speed 2
+10 Cloverfield Lane
 Superman III
+Speed 2: Cruise Control|speed 2 cruise control|speed 2
+Indiana Jones and the Kingdom of the Crystal Skull|kingdom of the crystal skull
+The Lion King II: Simba's Pride|lion king 2
+The Twilight Saga: Breaking Dawn – Part 2|breaking dawn part 2
+Puss in Boots: The Last Wish|the last wish
 The Karate Kid Part II|karate kid 2|karate kid part ii
+The Predator
+John Wick: Chapter 3 – Parabellum|john wick 3|parabellum
+The Mummy: Tomb of the Dragon Emperor|tomb of the dragon emperor
+Terminator Salvation
 The Christmas Chronicles 2|christmas chronicles 2
+Rocky Balboa
 Terrifier 2
-Final Destination 2
+Little Fockers
+The Bourne Legacy
+Transformers: Dark of the Moon|dark of the moon
+Fantastic Beasts: The Crimes of Grindelwald|crimes of grindelwald
+Kung Fu Panda 4
 Lethal Weapon 4
-The Color of Money|color of money
+Final Destination 2
+Karate Kid: Legends
+Sicario: Day of the Soldado|sicario 2
+Terminator Genisys
 Taken 2
-Jaws 2
-High School Musical 2
-Predator 2
-Before Sunset
-Lethal Weapon 3
-Sonic the Hedgehog 2|sonic 2
-Saw II|saw 2
+The Color of Money|color of money
 The Accountant 2|accountant 2
-The Santa Clause 3|santa clause 3|santa clause 3 the escape clause
+Aquaman and the Lost Kingdom
+Jaws 2
+Thor: The Dark World
+Predator 2
 Terrifier 3
-Breaking Dawn|twilight breaking dawn
-The Lego Movie 2: The Second Part|lego movie 2 the second part|lego movie 2
-Wayne's World 2|waynes world 2
-Magic Mike XXL
+Prey
+Sing 2
+High School Musical 2
+The Cloverfield Paradox
+Army of Darkness
+Lethal Weapon 3
+Saw II|saw 2
+Sonic the Hedgehog 2|sonic 2
+Jurassic Park III|jurassic park 3
+Transformers: Revenge of the Fallen|revenge of the fallen
+Before Sunset
+War for the Planet of the Apes
+The Fate of the Furious|fast 8|f8
+The Santa Clause 3|santa clause 3|santa clause 3 the escape clause
 Star Trek III: The Search for Spock|star trek iii the search for spock|search for spock
 High School Musical 3: Senior Year|high school musical 3 senior year|high school musical 3
-The Mighty Ducks 2|d2 the mighty ducks|d2|mighty ducks 2
+Wayne's World 2|waynes world 2
+The Lego Movie 2: The Second Part|lego movie 2 the second part|lego movie 2
+Mission: Impossible – Rogue Nation|rogue nation
 American Pie 2|american pie
-The Karate Kid Part III|karate kid part iii|karate kid 3
 Friday the 13th Part 2
-Superman II|superman 2
+Wonder Woman 1984
+Dawn of the Planet of the Apes
+The Karate Kid Part III|karate kid part iii|karate kid 3
+Saw X|saw 10
+Fast & Furious 6|fast and furious 6|furious 6
+Minions: The Rise of Gru|the rise of gru
+Magic Mike XXL
+The Princess Diaries 2: Royal Engagement|princess diaries 2
 Black Phone 2
+The Mighty Ducks 2|d2 the mighty ducks|d2|mighty ducks 2
+Alien Resurrection|alien: resurrection
+Superman II|superman 2
+Star Trek Beyond
+Star Trek Into Darkness
+Night at the Museum: Secret of the Tomb|secret of the tomb
+Fast & Furious|fast and furious 4
+Shrek Forever After|shrek 4
+Venom: Let There Be Carnage|let there be carnage
+Ant-Man and the Wasp
+Ghostbusters: Frozen Empire|frozen empire
+The Hobbit: The Battle of the Five Armies|battle of the five armies
+Night at the Museum: Battle of the Smithsonian|battle of the smithsonian|night at the museum 2
+Freakier Friday
+Predators
+Rocky V|rocky 5
+Kingsman: The Golden Circle|the golden circle
+Independence Day: Resurgence
 Taken 3
+Tron: Legacy
+Resident Evil: Apocalypse
 Bill & Ted's Bogus Journey|bill and teds bogus journey|bogus journey
+Desperado
+Ghostbusters: Afterlife
 Hotel Transylvania 2
-Halloween II|halloween 2
+M3GAN 2.0|megan 2.0
+The Hobbit: The Desolation of Smaug|desolation of smaug
+Sin City: A Dame to Kill For
+Rambo: Last Blood|last blood
+Despicable Me 3
+Breaking Dawn|twilight breaking dawn
+Bad Boys for Life
 Daddy's Home 2|daddys home 2
-Kick-Ass 2|kick ass 2
+Borat Subsequent Moviefilm|borat 2
+Enola Holmes 2
 The Nun II|nun ii|nun 2
-The Expendables 3|expendables 3
+Kick-Ass 2|kick ass 2
+Mary Poppins Returns
+Pacific Rim Uprising|pacific rim: uprising
+Halloween II|halloween 2
+Space Jam: A New Legacy|space jam 2
+Die Hard with a Vengeance|die hard 3
+Now You See Me 2
+Fantastic Four: Rise of the Silver Surfer|rise of the silver surfer
+Shazam! Fury of the Gods|fury of the gods
+The Old Guard 2
+National Treasure: Book of Secrets|book of secrets|national treasure 2
+Riddick
+Maleficent: Mistress of Evil|maleficent 2
+American Reunion
+Scooby-Doo 2: Monsters Unleashed|scooby-doo 2
+Zombieland: Double Tap|double tap
+The Conjuring: The Devil Made Me Do It|the devil made me do it|conjuring 3
 Saw III|saw 3
+Bridget Jones: Mad About the Boy|mad about the boy
+The Chronicles of Riddick
 RoboCop 2|robocop 2
+300: Rise of an Empire
 Hotel Transylvania 3: Summer Vacation|hotel transylvania 3 summer vacation|hotel transylvania 3
-Teenage Mutant Ninja Turtles II: The Secret of the Ooze|teenage mutant ninja turtles ii the secret of the ooze|secret of the ooze
+Sherlock Holmes: A Game of Shadows|a game of shadows
+The Expendables 3|expendables 3
+Live Free or Die Hard|die hard 4
+Halloween Ends
+Dawn of the Dead
 Pitch Perfect 3
+Resident Evil: Extinction
 Halloween III: Season of the Witch|halloween iii season of the witch|halloween 3
-Den of Thieves 2: Pantera|den of thieves 2 pantera|den of thieves 2
+Ralph Breaks the Internet
+Rush Hour 3
+Teenage Mutant Ninja Turtles II: The Secret of the Ooze|teenage mutant ninja turtles ii the secret of the ooze|secret of the ooze
+Jackass Forever
+Maze Runner: The Death Cure|the death cure
 Paranormal Activity 2
-Rio 2
-Crocodile Dundee II|crocodile dundee 2
+Freddy vs. Jason|freddy vs jason
+Men in Black: International
+Before Midnight
 Child's Play 2|childs play 2
+Rio 2
+The Huntsman: Winter's War
+Sex and the City 2
 The Santa Clause 2|santa clause 2
-The Texas Chainsaw Massacre 2|texas chainsaw massacre 2
-Extraction 2
+Alice Through the Looking Glass
+Den of Thieves 2: Pantera|den of thieves 2 pantera|den of thieves 2
 Cheaper by the Dozen 2
-Beverly Hills Cop III|beverly hills cop 3
+Crocodile Dundee II|crocodile dundee 2
+Once Upon a Time in Mexico
+The Texas Chainsaw Massacre 2|texas chainsaw massacre 2
 The Secret Life of Pets 2|secret life of pets 2
+Extraction 2
+The Bad Guys 2|bad guys 2
+2010: The Year We Make Contact|2010
+Fifty Shades Darker
+Beverly Hills Cop III|beverly hills cop 3
+Ice Age: Continental Drift|ice age 4
 Father of the Bride Part II|father of the bride 2
 A Nightmare on Elm Street 3: Dream Warriors|a nightmare on elm street 3 dream warriors|dream warriors
+The Rescuers Down Under
+Fifty Shades Freed
 My Big Fat Greek Wedding 2
-The Bad Guys 2|bad guys 2
 Final Destination 5
-Final Destination 3
-Murder Mystery 2
+Kung Fu Panda 3
+T2 Trainspotting|trainspotting 2
+Maze Runner: The Scorch Trials|the scorch trials
+Paddington in Peru
+The Chronicles of Narnia: Prince Caspian|prince caspian
+Coming 2 America
+How to Train Your Dragon: The Hidden World|the hidden world
+Escape from L.A.|escape from la
 The Angry Birds Movie 2|angry birds movie 2
+Final Destination 3
+Annabelle: Creation
+Murder Mystery 2
+Beverly Hills Cop: Axel F|axel f
+Addams Family Values
+The Chronicles of Narnia: The Voyage of the Dawn Treader|voyage of the dawn treader
+The Final Destination
 Blade II|blade 2
-Sinister 2
+Blade: Trinity
+A Good Day to Die Hard|die hard 5
+Return to Oz
+Ice Age: Dawn of the Dinosaurs|ice age 3
+Mad Max Beyond Thunderdome|beyond thunderdome
 Psycho II
+Trolls Band Together
+Star Trek: First Contact|first contact
+Sinister 2
+Staying Alive
+Jigsaw
+Star Trek VI: The Undiscovered Country|the undiscovered country
 Scary Movie 5
+Allegiant
 Scary Movie 4
 Superman IV: The Quest for Peace|superman iv the quest for peace|superman 4|quest for peace
-The Exorcist III|exorcist iii|exorcist 3
+Halloween Kills
+Jaws: The Revenge|jaws 4
+Star Trek Generations
 A Nightmare on Elm Street 2: Freddy's Revenge|a nightmare on elm street 2 freddys revenge|freddys revenge
+The Exorcist III|exorcist iii|exorcist 3
+The Exorcist II: The Heretic|exorcist ii|exorcist 2
+Annabelle Comes Home
+Spy Kids 3-D: Game Over|spy kids 3
+Bride of Chucky
+Insurgent
 Neighbors 2: Sorority Rising|neighbors 2 sorority rising|neighbors 2
-Horrible Bosses 2
 Under Siege 2: Dark Territory|under siege 2 dark territory|under siege 2
-Cloudy with a Chance of Meatballs 2
+Trolls World Tour
+Why Did I Get Married Too?|why did i get married too
+Horrible Bosses 2
+Conan the Destroyer
+An American Tail: Fievel Goes West|fievel goes west
+Clerks III|clerks 3
+Charlie's Angels: Full Throttle|full throttle
 Hostel: Part II|hostel part ii|hostel 2
+Day of the Dead
+The Ring Two
 Hellboy II: The Golden Army|hellboy ii the golden army|hellboy 2
-Nutty Professor II: The Klumps|nutty professor ii the klumps|klumps
 Hellbound: Hellraiser II|hellbound hellraiser ii|hellraiser 2
+Cloudy with a Chance of Meatballs 2
+Jaws 3-D|jaws 3
+Fantasia 2000
+Nutty Professor II: The Klumps|nutty professor ii the klumps|klumps
+Wrath of the Titans
 Major League II|major league 2
+Jason X
+The Dead Pool
+Happy Feet Two
+Wall Street: Money Never Sleeps|wall street 2
+Return to the Blue Lagoon
+Hocus Pocus 2
+After We Collided
 Police Academy 2
+The Boss Baby: Family Business|boss baby 2
+Be Cool
 Breakin' 2: Electric Boogaloo|breakin 2 electric boogaloo|electric boogaloo
-Paul Blart: Mall Cop 2|paul blart mall cop 2
-Clerks II|clerks 2
-Halloween 4: The Return of Michael Myers|halloween 4 the return of michael myers|halloween 4
 The Raid 2|raid 2
-Child's Play 3|childs play 3
-Rebel Moon – Part Two: The Scargiver|rebel moon part two the scargiver|rebel moon part two
+Friday the 13th: The Final Chapter|the final chapter
+Paul Blart: Mall Cop 2|paul blart mall cop 2
+Land of the Dead
+Clerks II|clerks 2
+Crank: High Voltage|crank 2
+Star Trek V: The Final Frontier|the final frontier
+Ace Ventura: When Nature Calls|when nature calls|ace ventura 2
+Magnum Force
+Halloween 4: The Return of Michael Myers|halloween 4 the return of michael myers|halloween 4
+Seed of Chucky
+I Still Know What You Did Last Summer
 Caddyshack II|caddyshack 2
+Rebel Moon – Part Two: The Scargiver|rebel moon part two the scargiver|rebel moon part two
+Child's Play 3|childs play 3
+Highlander II: The Quickening|highlander 2
+Halloween H20: 20 Years Later|halloween h20|h20
+Miss Congeniality 2: Armed and Fabulous|miss congeniality 2
+Bridget Jones's Baby
 Young Guns II|young guns 2
+Naked Gun 33⅓: The Final Insult|naked gun 33 1/3
+Wes Craven's New Nightmare|new nightmare
 Red 2
 Super Troopers 2
+The Purge: Election Year
+Blues Brothers 2000
+Magic Mike's Last Dance
+Spy Kids 2: The Island of Lost Dreams|spy kids 2
+The Purge: Anarchy
+Friday After Next
+The Lion King 1½|lion king 1 1/2
 Poltergeist II: The Other Side|poltergeist ii the other side|poltergeist 2
-Ride Along 2
+Lara Croft: Tomb Raider – The Cradle of Life|the cradle of life
+Next Friday
+Bill & Ted Face the Music|face the music
+Alvin and the Chipmunks: The Squeakquel|the squeakquel
+Honey, I Blew Up the Kid
 The NeverEnding Story II|neverending story ii|neverending story 2
-Psycho III
-A Nightmare on Elm Street 5: The Dream Child|a nightmare on elm street 5 the dream child
+Babe: Pig in the City
+Sudden Impact
+Jackass Number Two
+American Wedding
+Ride Along 2
 Friday the 13th Part III|friday the 13th part 3
+Underworld: Evolution
+A Nightmare on Elm Street 5: The Dream Child|a nightmare on elm street 5 the dream child
+Happy Death Day 2U
+The Return of Jafar
+Saw IV|saw 4
+Freddy's Dead: The Final Nightmare|freddy's dead
 Big Momma's House 2|big mommas house 2
+Beneath the Planet of the Apes
+Psycho III
+Diary of a Wimpy Kid: Rodrick Rules|rodrick rules
+Jackass 3D
+Mulan II|mulan 2
+The Jewel of the Nile
+Basic Instinct 2
 Halloween 5
-Police Academy 4: Citizens on Patrol|police academy 4 citizens on patrol|citizens on patrol
-Paranormal Activity 4
-Teenage Mutant Ninja Turtles III|tmnt 3
+Descendants 2
+Aladdin and the King of Thieves
+Bridget Jones: The Edge of Reason|the edge of reason
 The Rage: Carrie 2|rage carrie 2|carrie 2
-Free Willy 2
-Transporter 2
+Teenage Mutant Ninja Turtles III|tmnt 3
+The Whole Ten Yards
 Pocahontas II
+Transporter 2
+Paranormal Activity 4
+Police Academy 4: Citizens on Patrol|police academy 4 citizens on patrol|citizens on patrol
+Free Willy 2
+The Next Karate Kid
+RoboCop 3
+Transporter 3
+Stuart Little 2
+Book of Shadows: Blair Witch 2|book of shadows blair witch 2|blair witch 2
 Smokey and the Bandit II|smokey and the bandit 2
 Paranormal Activity 3
-Book of Shadows: Blair Witch 2|book of shadows blair witch 2|blair witch 2
-Transporter 3
+The Kissing Booth 2
 Short Circuit 2
+Jason Takes Manhattan|friday the 13th part viii
 Zombies 2|z o m b i e s 2
 Problem Child 2
+Madea's Family Reunion
 Species II
-Homeward Bound II: Lost in San Francisco|homeward bound ii lost in san francisco|homeward bound 2
+The Enforcer
+Meatballs Part II
 Bad Santa 2
 Mean Girls 2
 The Hills Have Eyes 2|hills have eyes 2
-Meatballs Part II
+Homeward Bound II: Lost in San Francisco|homeward bound ii lost in san francisco|homeward bound 2
+The Little Mermaid II: Return to the Sea|little mermaid 2
 Revenge of the Nerds II: Nerds in Paradise|revenge of the nerds ii nerds in paradise|nerds in paradise
 Arthur 2: On the Rocks|arthur 2 on the rocks
+Harold & Kumar Escape from Guantanamo Bay|harold and kumar 2
+All Dogs Go to Heaven 2
 Creepshow 2
 The Addams Family 2|addams family 2
+Escape from the Planet of the Apes
 The Grudge 2|grudge 2
-Zombi 2|zombie
+Any Which Way You Can
 House Party 3
+The Two Jakes
+Zombi 2|zombie
+Weekend at Bernie's II|weekend at bernie's 2
 The Odd Couple II|odd couple ii
+Step Up 2: The Streets|step up 2
 House Party 2
+A Bad Moms Christmas|bad moms 2
+Dr. Dolittle 2
 City Slickers II|city slickers 2
-Poltergeist III|poltergeist 3
+The Evening Star
 The Wandering Earth 2|wandering earth 2
+The Naked Gun 2½: The Smell of Fear|naked gun 2 1/2|the naked gun 2
+The Sandlot 2
+Poltergeist III|poltergeist 3
+Airplane II: The Sequel|airplane 2
+D3: The Mighty Ducks|d3|mighty ducks 3
+Garfield: A Tail of Two Kitties|garfield 2
+Three Men and a Little Lady
 Hot Tub Time Machine 2
-A Haunted House 2
+Look Who's Talking Now
+Camp Rock 2: The Final Jam|camp rock 2
+Cannonball Run II|cannonball run 2
+Analyze That
+Dirty Dancing: Havana Nights|havana nights
+Hot Shots! Part Deux|hot shots part deux
+Cats & Dogs: The Revenge of Kitty Galore
 Phantasm II
+A Haunted House 2
+To All the Boys: P.S. I Still Love You|ps i still love you
+More American Graffiti
+French Connection II|french connection 2
+Beethoven's 2nd
 Barbershop 2: Back in Business|barbershop 2 back in business|barbershop 2
+Look Who's Talking Too
+Death Wish II|death wish 2
+Bambi II|bambi 2
 The Last Exorcism Part II|last exorcism part ii
 The Nut Job 2|nut job 2
+Another 48 Hrs.|another 48 hours
 Zombies 3
 Tall Girl 2
 Critters 3
+The Land Before Time II: The Great Valley Adventure|land before time 2
 Critters 2
+Bring It On Again
+Cinderella II: Dreams Come True|cinderella 2
 Santa Paws 2: The Santa Pups|santa paws 2 the santa pups|santa paws 2
+Open Season 2
 Nativity 2: Danger in the Manger|nativity 2 danger in the manger
+Agent Cody Banks 2: Destination London|agent cody banks 2
+The Cheetah Girls 2
 Hello Mary Lou: Prom Night II|hello mary lou prom night ii|prom night 2
+Think Like a Man Too
+Lady and the Tramp II: Scamp's Adventure|lady and the tramp 2
+Teen Wolf Too
+Police Academy 3: Back in Training|police academy 3
+Halloweentown II: Kalabar's Revenge|halloweentown 2
+Cocoon: The Return
+Fletch Lives
+The Sting II|the sting 2
+Texasville
+The Gods Must Be Crazy II|the gods must be crazy 2
+Mannequin Two: On the Move|mannequin 2
+Porky's II: The Next Day|porkys 2
+Oliver's Story
 """, """
 Star Wars|a new hope
 The Godfather|godfather
