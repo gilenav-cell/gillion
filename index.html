@@ -125,6 +125,7 @@ body[data-screen="results"] .homemark{top:-26px}
 .roombar small{display:block;margin-top:5px;font:800 11px/1.2 var(--body);color:var(--mute)}
 .roombar small[data-s="live"]{color:#58e08a}.roombar small[data-s="off"]{color:var(--bad)}
 .roombar .ghost{min-height:40px;padding:0 12px;font-size:12px}
+.fb{margin:18px 0 0;text-align:center;font:700 12px/1 var(--body)}.fb a{display:inline-block;padding:12px 14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
 .roombar .teamsbtn{grid-column:1/-1}
 .roombar .teamsbtn[data-t]{border-color:var(--tc);color:var(--tc)}
 .teampick{grid-column:1/-1}.teampick[hidden]{display:none}
@@ -205,6 +206,7 @@ body[data-screen="results"] .homemark{top:-26px}
   </ol>
   <button type="button" class="ghost" id="open-scores">Open scorekeeper</button>
   <p class="fine">Small typos are forgiven. Country figures are GeoNames estimates from about 2018, and state figures are from the 2020 Census.</p>
+  <p class="fb"><a href="https://docs.google.com/forms/d/e/1FAIpQLSezirGGD3RE_HVk_QgK7NpmUc4W5K18xwf2EhhBoeyq9bueQg/viewform" target="_blank" rel="noopener noreferrer">Send feedback</a></p>
 </section>
 
 <!-- ───────── PLAY ───────── -->
@@ -430,6 +432,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   <div class="tower" id="tower" aria-label="Rank ladder"></div>
   <h3 class="h3"><span id="recap-title">Your answers</span> <small id="recap-hint" hidden>tap a question to see everyone&rsquo;s answers</small></h3>
   <ol class="recap" id="recap"></ol>
+  <p class="fb"><a href="https://docs.google.com/forms/d/e/1FAIpQLSezirGGD3RE_HVk_QgK7NpmUc4W5K18xwf2EhhBoeyq9bueQg/viewform" target="_blank" rel="noopener noreferrer">Send feedback</a></p>
 </section>
 
 <!-- ───────── SCOREKEEPER ───────── -->
@@ -548,9 +551,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=360"></script>
-<script src="engine.js?v=360"></script>
-<script src="scene.js?v=360"></script>
+<script src="data.js?v=361"></script>
+<script src="engine.js?v=361"></script>
+<script src="scene.js?v=361"></script>
 <script>
 (function () {
   'use strict';
@@ -562,7 +565,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 360, updAsked = 0;
+  var BUILD = 361, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();

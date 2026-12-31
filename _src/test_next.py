@@ -58,6 +58,11 @@ try:
         D.reload(); D.wait_for_function("document.body.dataset.screen === 'play'"); time.sleep(.5)
         if D.is_visible('#resume'): D.click('#resume-go')
         play(D, .2, 4); nxt(D, ('r', 5)); assert at(A) == ('home', 'c', 9), at(A)
+        # the feedback link: last thing on the home and results screens, opens in its own tab, never on the question screen
+        for sel, last in (('#home', True), ('#results', True)):
+            a = A.locator(sel + ' .fb a'); assert a.count() == 1 and a.get_attribute('target') == '_blank' and 'docs.google.com/forms/d/e/' in a.get_attribute('href')
+            assert A.evaluate("s => document.querySelector(s).lastElementChild.className", sel) == 'fb'
+        assert A.is_visible('#home .fb a') and A.locator('#play .fb').count() == 0
         for p in P: p.context.close()
     print('next-round tests OK; errors:', errs)
 finally: relay.terminate()
