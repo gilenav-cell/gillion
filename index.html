@@ -125,6 +125,22 @@ body[data-screen="results"] .homemark{top:-26px}
 .roombar small{display:block;margin-top:5px;font:800 11px/1.2 var(--body);color:var(--mute)}
 .roombar small[data-s="live"]{color:#58e08a}.roombar small[data-s="off"]{color:var(--bad)}
 .roombar .ghost{min-height:40px;padding:0 12px;font-size:12px}
+.roombar .teamsbtn{grid-column:1/-1}
+.roombar .teamsbtn[data-t]{border-color:var(--tc);color:var(--tc)}
+.teampick{grid-column:1/-1}.teampick[hidden]{display:none}
+.tp-h{margin:2px 2px 10px;font:800 12px/1.35 var(--body);color:var(--mute)}
+.tp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.tp-grid button{min-height:64px;padding:10px 12px;border-radius:12px;border:2px solid var(--tc);background:transparent;color:var(--fg,inherit);text-align:left;font:inherit;cursor:pointer}
+.tp-grid button b{display:block;font:900 15px/1 var(--display);letter-spacing:.06em;color:var(--tc)}
+.tp-grid button small{display:block;margin-top:6px;font:800 11px/1.3 var(--body);color:var(--mute);overflow-wrap:anywhere}
+.tp-grid button[aria-pressed="true"]{background:var(--tc)}
+.tp-grid button[aria-pressed="true"] b,.tp-grid button[aria-pressed="true"] small{color:#111}
+#tp-none{width:100%;min-height:40px}
+.teamboard li{border-left:5px solid var(--tc)}
+.teamboard li.lead{border-color:var(--tc)}
+.teamboard .nm small{display:block;margin-top:4px;font:800 10px/1.3 var(--body);color:var(--mute)}
+.teamboard .pts{display:block;margin-top:5px;font:800 10px/1 var(--body);letter-spacing:.04em;color:var(--mute);text-align:right}
+.board .nm u{text-decoration:none;display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc);margin-left:7px;vertical-align:middle}
 .roombar.quick{grid-template-columns:minmax(0,1fr) auto auto;padding:10px}
 #quick-code{height:44px;min-width:0;width:100%;padding:0 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);font:800 18px/1 var(--display);letter-spacing:.3em;text-transform:uppercase;outline:0}
 #quick-code:focus{border-color:var(--acc)}
@@ -157,6 +173,12 @@ body[data-screen="results"] .homemark{top:-26px}
     <span><b id="room-code">ROOM</b><small id="room-meta">connecting</small></span>
     <button type="button" class="ghost" id="room-invite">Copy invite</button>
     <button type="button" class="ghost" id="room-change">Change</button>
+    <button type="button" class="ghost teamsbtn" id="room-teams" aria-expanded="false">Teams</button>
+    <div class="teampick" id="teampick" hidden>
+      <p class="tp-h">Tap your team. Each round, a team&rsquo;s scores are added up and the top team gets 1 point.</p>
+      <div class="tp-grid" id="tp-grid"></div>
+      <button type="button" class="ghost" id="tp-none">No team</button>
+    </div>
   </div>
   <form class="roombar quick" id="quick-join" autocomplete="off" novalidate hidden>
     <input id="quick-code" type="text" maxlength="4" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="ABCD" aria-label="Room code, 4 letters">
@@ -391,6 +413,10 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   </div>
   <div id="res-scene" class="gscene gs-res" aria-hidden="true"></div>
   <section id="live" class="live" hidden>
+    <div id="teams-live" hidden>
+      <h3 class="h3">Teams this round <small id="teams-note"></small></h3>
+      <ol class="board teamboard" id="board-teams"></ol>
+    </div>
     <h3 class="h3">This round <small id="live-status"></small></h3>
     <ol class="board" id="board-round"></ol>
     <h3 class="h3">Today&rsquo;s totals</h3>
@@ -522,9 +548,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=357"></script>
-<script src="engine.js?v=357"></script>
-<script src="scene.js?v=357"></script>
+<script src="data.js?v=358"></script>
+<script src="engine.js?v=358"></script>
+<script src="scene.js?v=358"></script>
 <script>
 (function () {
   'use strict';
@@ -536,7 +562,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 357, updAsked = 0;
+  var BUILD = 358, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1065,13 +1091,14 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   function applyState(m) {
     if (!m || m.g !== 1 || typeof m.id !== 'string' || !m.id || !m.s || typeof m.s !== 'object') return;
     var p = ROOM.players[m.id] || (ROOM.players[m.id] = { n: '', s: {}, ts: 0 });
-    if (typeof m.n === 'string' && m.ts >= p.ts) { p.n = m.n.slice(0, 14); p.ts = m.ts; }
+    if (typeof m.n === 'string' && m.ts >= p.ts) { p.n = m.n.slice(0, 14); p.ts = m.ts; p.t = teamOk(m.t) ? m.t : 0; }
     Object.keys(m.s).forEach(function (k) {
       var v = m.s[k];
       if (!/^[rc]-\d{1,7}$/.test(k) || !v || !(v.p >= 0 && v.p <= 800) || !(v.ts > 0)) return;
       var a = null;
       if (Array.isArray(v.a)) a = v.a.slice(0, 8).map(function (x) { return [String((x && x[0]) || '').slice(0, 40), Math.max(0, Math.min(100, Math.round(+(x && x[1]) || 0)))]; });
-      if (!p.s[k] || v.ts < p.s[k].ts) p.s[k] = { p: Math.round(v.p), ts: v.ts, a: a };       // first finish counts; replays never overwrite it
+      var vt = v.t === 0 || teamOk(v.t) ? v.t : null;
+      if (!p.s[k] || v.ts < p.s[k].ts) p.s[k] = { p: Math.round(v.p), ts: v.ts, a: a, t: vt };       // first finish counts; replays never overwrite it
       else if (a && !p.s[k].a && v.ts === p.s[k].ts) p.s[k].a = a;
     });
   }
@@ -1080,12 +1107,77 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     if (m.v > BUILD) checkUpdate(true);                                                   // the host is on a newer build
     if (!ROOM.announce || m.ts > ROOM.announce.ts) { ROOM.announce = { m: m.m, r: Math.floor(m.r), ts: m.ts }; followRoom(); }
   }
-  function myState() { return { g: 1, id: ROOM.id, n: ROOM.name, s: ROOM.mine, ts: Date.now() }; }
+  function myState() { return { g: 1, id: ROOM.id, n: ROOM.name, t: ROOM.team || 0, s: ROOM.mine, ts: Date.now() }; }
   function publish(topic, obj) {
     var body = JSON.stringify(obj);
     ROOM.links.forEach(function (c) { if (c.connected) { try { c.publish(base() + topic, body, { qos: 1, retain: true }); } catch (e) {} } });
   }
   function publishMine() { var st = myState(); applyState(st); publish('p/' + ROOM.id, st); redraw(); }
+  /* Teams: no host. Each phone says which of the four teams it is on; the choice rides along with that phone's record. Every finished round
+     also remembers the team it was played for, so switching teams later never rewrites an earlier round. */
+  var TEAMS = [null, { n: 'Red', c: '#ff5d5d' }, { n: 'Blue', c: '#5aa9ff' }, { n: 'Green', c: '#58e08a' }, { n: 'Gold', c: '#ffc94a' }];
+  function teamOk(t) { return t === 1 || t === 2 || t === 3 || t === 4; }
+  function loadTeam() { ROOM.team = 0; try { var t = +localStorage.getItem('gillion.team.' + ROOM.code); if (teamOk(t)) ROOM.team = t; } catch (e) {} }
+  function setTeam(t) {
+    ROOM.team = teamOk(t) ? t : 0;
+    try { localStorage.setItem('gillion.team.' + ROOM.code, String(ROOM.team)); } catch (e) {}
+    publishMine();
+  }
+  function teamOf(p, k) { var v = k && p.s[k]; return v && v.t != null ? v.t : (p.t || 0); }          // the team a round was played for, else the team now
+  // For one round: each team's added-up score, who played, and which team(s) took the point. A point needs two teams with a score.
+  function teamRound(k) {
+    var rows = [1, 2, 3, 4].map(function (t) { return { t: t, sum: 0, done: [], wait: [] }; });
+    Object.keys(ROOM.players).forEach(function (id) {
+      var p = ROOM.players[id], has = p.s[k] && countsToday(p, k), t = has ? teamOf(p, k) : (p.t || 0);
+      if (!teamOk(t)) return;
+      if (has) { rows[t - 1].sum += p.s[k].p; rows[t - 1].done.push(p.n || 'Player'); } else rows[t - 1].wait.push(p.n || 'Player');
+    });
+    var scored = rows.filter(function (r) { return r.done.length; }), top = scored.reduce(function (m, r) { return Math.max(m, r.sum); }, -1);
+    rows.forEach(function (r) { r.win = scored.length > 1 && r.done.length > 0 && r.sum === top; });
+    return rows;
+  }
+  function teamPoints() {
+    var keys = {}, pts = [0, 0, 0, 0, 0];
+    Object.keys(ROOM.players).forEach(function (id) { var p = ROOM.players[id]; for (var k in p.s) if (countsToday(p, k)) keys[k] = 1; });
+    Object.keys(keys).forEach(function (k) { teamRound(k).forEach(function (r) { if (r.win) pts[r.t]++; }); });
+    return pts;
+  }
+  function anyTeams() { return Object.keys(ROOM.players).some(function (id) { var p = ROOM.players[id]; if (teamOk(p.t)) return true; for (var k in p.s) if (teamOk(p.s[k].t)) return true; return false; }); }
+  function renderTeamPick() {
+    var btn = $('room-teams'); if (!btn) return;
+    var mine = ROOM.team, open = !$('teampick').hidden, pts = anyTeams() ? teamPoints() : null;
+    if (mine) { btn.dataset.t = mine; btn.style.setProperty('--tc', TEAMS[mine].c); } else { delete btn.dataset.t; btn.style.removeProperty('--tc'); }
+    btn.textContent = (mine ? 'Team ' + TEAMS[mine].n : 'Teams') + (pts && Math.max.apply(null, pts) > 0 ? ' \u00b7 ' + [1, 2, 3, 4].filter(function (t) { return pts[t] > 0 || t === mine; }).map(function (t) { return TEAMS[t].n + ' ' + pts[t]; }).join(', ') : mine ? '' : ' \u00b7 tap to pick') ;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) return;
+    var g = $('tp-grid'); g.textContent = '';
+    [1, 2, 3, 4].forEach(function (t) {
+      var b = el('button'); b.type = 'button'; b.dataset.team = t; b.style.setProperty('--tc', TEAMS[t].c); b.setAttribute('aria-pressed', mine === t ? 'true' : 'false');
+      var names = Object.keys(ROOM.players).map(function (id) { return ROOM.players[id]; }).filter(function (p) { return p.t === t; }).map(function (p) { return p.n || 'Player'; }).sort();
+      b.appendChild(el('b', '', TEAMS[t].n.toUpperCase() + (pts ? ' \u00b7 ' + pts[t] : '')));
+      b.appendChild(el('small', '', names.length ? names.join(', ') : 'Nobody yet'));
+      b.onclick = function () { setTeam(t); };
+      g.appendChild(b);
+    });
+    $('tp-none').hidden = !mine;
+  }
+  function renderTeamsLive() {
+    var box = $('teams-live'); if (!box) return;
+    var k = roundKey(), rows = teamRound(k), show = ROOM.on && rows.some(function (r) { return r.done.length || r.wait.length; });
+    box.hidden = !show; if (!show) return;
+    var pts = teamPoints(), ol = $('board-teams'); ol.textContent = '';
+    var waiting = rows.reduce(function (n, r) { return n + r.wait.length; }, 0), won = rows.filter(function (r) { return r.win; });
+    $('teams-note').textContent = !won.length ? 'needs two teams with a score' : waiting ? 'so far, ' + waiting + ' still playing' : won.length > 1 ? 'tie, a point each' : TEAMS[won[0].t].n + ' takes the point';
+    rows.filter(function (r) { return r.done.length || r.wait.length; }).sort(function (a, b) { return (b.done.length ? b.sum : -1) - (a.done.length ? a.sum : -1) || a.t - b.t; }).forEach(function (r, i) {
+      var li = el('li', (r.win ? 'lead ' : '') + (r.t === ROOM.team ? 'me' : '')); li.style.setProperty('--tc', TEAMS[r.t].c); li.dataset.team = r.t;
+      li.appendChild(el('span', 'pos', r.win ? '+1' : String(i + 1)));
+      var nm = el('span', 'nm', TEAMS[r.t].n); if (r.t === ROOM.team) nm.appendChild(el('i', '', 'YOU'));
+      nm.appendChild(el('small', '', r.done.concat(r.wait.map(function (n) { return n + ' (playing)'; })).join(', ')));
+      li.appendChild(nm);
+      var b = el('b', '', r.done.length ? String(r.sum) : '\u2013'); b.appendChild(el('span', 'pts', pts[r.t] + (pts[r.t] === 1 ? ' point' : ' points') + ' tonight'));
+      li.appendChild(b); ol.appendChild(li);
+    });
+  }
   function ensureMqtt(cb) {
     if (window.mqtt) return cb();
     if (ensureMqtt.q) { ensureMqtt.q.push(cb); return; }
@@ -1129,7 +1221,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   function postScore(total) {
     var k = roundKey();
     if (!ROOM.mine[k]) {
-      ROOM.mine[k] = { p: total, ts: Date.now(), a: game.log.map(function (e) { return [e.status === 'timeout' ? '' : String(e.display || '').slice(0, 36), e.pts | 0]; }) };
+      ROOM.mine[k] = { p: total, ts: Date.now(), t: ROOM.team || 0, a: game.log.map(function (e) { return [e.status === 'timeout' ? '' : String(e.display || '').slice(0, 36), e.pts | 0]; }) };
       var withA = Object.keys(ROOM.mine).filter(function (x) { return ROOM.mine[x].a; }).sort(function (x, y) { return ROOM.mine[y].ts - ROOM.mine[x].ts; });
       withA.slice(10).forEach(function (x) { delete ROOM.mine[x].a; });
       saveMine();
@@ -1139,7 +1231,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   function joinRoom(code, name) {
     ROOM.code = code.toUpperCase(); ROOM.name = name; ROOM.solo = false; ROOM.on = true;
     ROOM.players = {}; ROOM.announce = null;
-    saveRoom(); loadMine(); applyState(myState()); connect();
+    saveRoom(); loadMine(); loadTeam(); $('teampick').hidden = true; applyState(myState()); connect();
     try { history.replaceState(null, '', '#room-' + ROOM.code); } catch (e) {}
   }
   function followRoom() {
@@ -1175,13 +1267,15 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   function roster() { return Object.keys(ROOM.players).map(function (id) { var p = ROOM.players[id]; return { id: id, n: p.n || 'Player', s: p.s, total: totalFor(p), rounds: Object.keys(p.s).filter(function (k) { return countsToday(p, k); }).length }; }); }
   function boardRow(pos, p, right, cls) {
     var li = el('li', cls || ''); li.appendChild(el('span', 'pos', pos));
-    var nm = el('span', 'nm', p.n); if (p.id === ROOM.id) nm.appendChild(el('i', '', 'YOU')); li.appendChild(nm);
+    var nm = el('span', 'nm', p.n), pt = ROOM.players[p.id] && ROOM.players[p.id].t;
+    if (teamOk(pt)) { var dot = el('u'); dot.style.setProperty('--tc', TEAMS[pt].c); nm.appendChild(dot); }
+    if (p.id === ROOM.id) nm.appendChild(el('i', '', 'YOU')); li.appendChild(nm);
     li.appendChild(right); return li;
   }
   function renderLive() {
     var box = $('live'); if (!box) return;
     box.hidden = !ROOM.on; if (!ROOM.on) return;
-    var k = roundKey(), all = roster();
+    var k = roundKey(), all = roster(); renderTeamsLive();
     $('live-status').textContent = ROOM.status === 'live' ? 'live' : ROOM.status === 'connecting' ? 'connecting\u2026' : 'offline, will retry';
     var done = all.filter(function (p) { return p.s[k]; }).sort(function (a, b) { return b.s[k].p - a.s[k].p || a.s[k].ts - b.s[k].ts; });
     var wait = all.filter(function (p) { return !p.s[k]; }).sort(function (a, b) { return a.n.localeCompare(b.n); });
@@ -1205,7 +1299,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     $('quick-join').hidden = ROOM.on || !RELAY;          // not in a room: one slim row to join with the 4 letters or start a room
     if (!ROOM.on) return;
     var n = Object.keys(ROOM.players).length;
-    $('room-code').textContent = ROOM.code;
+    $('room-code').textContent = ROOM.code; renderTeamPick();
     var meta = $('room-meta');
     meta.dataset.s = ROOM.status === 'live' ? 'live' : ROOM.status === 'off' ? 'off' : '';
     meta.textContent = ROOM.name + ' \u00b7 ' + n + (n === 1 ? ' player' : ' players') + ' \u00b7 ' + (ROOM.status === 'live' ? 'live' : ROOM.status === 'connecting' ? 'connecting\u2026' : 'offline, scores will send when back');
@@ -1689,6 +1783,8 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   $('join-new').addEventListener('click', function () { lobbyJoin(true); });
   $('join-solo').addEventListener('click', function () { ROOM.on = false; ROOM.solo = true; saveRoom(); disconnect(); renderHome(); show('home'); });
   $('room-change').addEventListener('click', function () { openLobby(''); });
+  $('room-teams').addEventListener('click', function () { $('teampick').hidden = !$('teampick').hidden; renderTeamPick(); });
+  $('tp-none').addEventListener('click', function () { setTeam(0); });
   $('quick-join').addEventListener('submit', function (ev) { ev.preventDefault(); quickJoin(false); });
   $('quick-new').addEventListener('click', function () { quickJoin(true); });
   // Show this page's own address on the join screen so it can be read out.
@@ -1748,7 +1844,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     loadRoom(); atLoad();
     if (RELAY) {
       $('res-scores').textContent = 'All totals';
-      if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); applyState(myState()); connect(); renderRoomBar(); }
+      if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); loadTeam(); applyState(myState()); connect(); renderRoomBar(); }
     }
     if (RELAY && (chUnsent() || atUnsent())) wbOpen();
     if (CH && !CH.done && CH.cur) { startLeg(); return; }                       // mid-question when the page went away, time still left
