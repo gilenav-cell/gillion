@@ -548,9 +548,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=359"></script>
-<script src="engine.js?v=359"></script>
-<script src="scene.js?v=359"></script>
+<script src="data.js?v=360"></script>
+<script src="engine.js?v=360"></script>
+<script src="scene.js?v=360"></script>
 <script>
 (function () {
   'use strict';
@@ -562,7 +562,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 359, updAsked = 0;
+  var BUILD = 360, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -613,7 +613,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     try {
       if (game && game.ch) { localStorage.removeItem(GKEY); return; }       // a Daily Challenge leg keeps its own record (see chSave)
       if (!game || (game.phase !== 'answer' && game.phase !== 'reveal')) { localStorage.removeItem(GKEY); return; }
-      var g = { t: Date.now(), mode: S.mode, round: S.round, i: game.i, total: game.total, log: game.log, phase: game.phase, dl: game.deadline || 0,
+      var g = { t: Date.now(), t0: game.t0 || 0, mode: S.mode, round: S.round, i: game.i, total: game.total, log: game.log, phase: game.phase, dl: game.deadline || 0,
         qs: game.prompts.map(function (p) { return p.q; }) };
       localStorage.setItem(GKEY, JSON.stringify(g));
       var o = leftAll(); o[roundKey()] = g; leftSave(o);
@@ -649,7 +649,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     if (!answering && g.log.length >= prompts.length) sub = 'Your score is safe. Tap to see your results.';
     $('countdown').hidden = true; $('leave').hidden = true; $('reveal-slot').textContent = ''; $('play').classList.remove('hurry');
     S.mode = g.mode === 'c' ? 'c' : 'r'; if (g.round > 0) S.round = Math.floor(g.round);
-    game = { prompts: prompts, i: answering ? g.i - 1 : g.i, total: g.total | 0, log: g.log, phase: 'paused', raf: 0, timer: 0, ch: null };
+    game = { prompts: prompts, i: answering ? g.i - 1 : g.i, total: g.total | 0, log: g.log, phase: 'paused', raf: 0, timer: 0, ch: null, t0: +g.t0 || 0 };
     document.body.dataset.mode = S.mode; if (scene()) SCN.set(game.total); show('play'); renderHud();
     $('q-count').textContent = (g.i + 1) + '/8'; $('q-cat').textContent = MODE_NAME[S.mode]; $('prompt').textContent = ''; $('feedback').textContent = '';
     if (live) { game.carry = g.dl; $('resume').hidden = true; nextQuestion(); return true; }
@@ -862,7 +862,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   }
   // Starts 8 questions. ch is set for a Daily Challenge leg ({ leg, log }); a leg that was interrupted carries on after its last locked answer.
   function launch(prompts, label, ch) {
-    game = { prompts: prompts, i: -1, total: 0, log: [], phase: 'count', raf: 0, timer: 0, ch: ch || null };
+    game = { prompts: prompts, i: -1, total: 0, log: [], phase: 'count', raf: 0, timer: 0, ch: ch || null, t0: Date.now() };
     if (ch && ch.log.length) { game.log = ch.log.slice(0, prompts.length); game.i = game.log.length - 1; game.log.forEach(function (e) { game.total += e.pts | 0; }); }
     stash();
     if (scene()) SCN.set(rankPts());
@@ -1245,7 +1245,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     nextLabel();
   }
   function nextTarget() {
-    var a = ROOM.on ? ROOM.announce : null;
+    // Where the home screen lands after a round. Another phone's Next round counts only if it came after this round began here;
+    // an older one is a round the group has already moved past (they picked a different one by hand).
+    var a = ROOM.on && ROOM.announce && ROOM.announce.ts > (game && game.t0 || 0) ? ROOM.announce : null;
     if (a && (a.m !== S.mode || a.r > S.round)) return { m: a.m, r: a.r, join: true };
     if (S.round < roundCount(S.mode)) return { m: S.mode, r: S.round + 1, join: false };
     var o = S.mode === 'r' ? 'c' : 'r';                                  // out of rounds in this mode: offer the other mode's first unplayed round
@@ -1253,8 +1255,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     return { m: S.mode, r: S.round, join: false, end: true };
   }
   function nextLabel() {
-    var t = nextTarget();
-    $('next-round').textContent = t.join ? 'JOIN ' + MODE_NAME[t.m].toUpperCase() + ' ROUND ' + t.r : t.end ? 'ALL ROUNDS PLAYED' : t.hop ? 'ON TO ' + MODE_NAME[t.m].toUpperCase() + ' ROUND ' + t.r : 'NEXT ROUND';
+    $('next-round').textContent = nextTarget().end ? 'ALL ROUNDS PLAYED' : 'NEXT ROUND';      // never names a round: the choice is made on the home screen
   }
   function goNext() {
     var t = nextTarget();

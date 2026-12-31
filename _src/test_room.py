@@ -68,7 +68,7 @@ try:
     assert A.inner_text('#next-round') == 'NEXT ROUND'; A.click('#next-round')
     assert A.inner_text('#round-num') == '02'
     for pg in (B, C):
-        pg.wait_for_function("document.getElementById('next-round').textContent === 'JOIN RARE ROUND 2'"); pg.click('#next-round')
+        pg.wait_for_timeout(400); assert pg.inner_text('#next-round') == 'NEXT ROUND'; pg.click('#next-round')      # same words for everyone; it still lands on the room's round
         assert pg.evaluate('document.body.dataset.screen') == 'home' and pg.inner_text('#round-num') == '02'
     # round 2: two play, one is still playing; totals add up
     tb2, ta2 = play(B, 'best'), play(A, 'worst')
