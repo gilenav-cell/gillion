@@ -9,7 +9,7 @@ LISTS = ['extra_topics*.py', 'build_data.py', 'deepen*.py', 'pv_hints.json', 'pv
 LIST_DIRS = ['metrics', 'deep']
 PAGE_TOP = ['index.html', 'engine.js', 'scene.js', 'mqtt.min.js', 'favicon.svg', 'favicon.ico', 'favicon-32.png', 'favicon-96.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'site.webmanifest']
 role = open(W + '/ROLE').read().strip() if os.path.exists(W + '/ROLE') else 'page'
-assert role in ('lists', 'page'), role
+assert role in ('lists', 'page', 'all'), role      # all = one chat owns everything: just pull, copy nothing in
 if subprocess.run(['git', '-C', S, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip():
     subprocess.run(['git', '-C', S, 'checkout', '-q', '--', '.']); subprocess.run(['git', '-C', S, 'clean', '-fdq'])      # a half-finished deploy: start from what is on GitHub
 r = subprocess.run(['git', '-C', S, 'pull', '-q', '--ff-only', 'origin', 'main'], capture_output=True, text=True)
@@ -22,6 +22,8 @@ def take(src, dst):
     global n
     if not os.path.exists(dst) or open(src, 'rb').read() != open(dst, 'rb').read():
         os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst); n += 1
+if role == 'all':
+    shutil.copy2(S + '/data.js', '/tmp/data.before.js'); print('synced as all (single owner): pulled, nothing copied in'); sys.exit(0)
 for root, dirs, files in os.walk(S + '/_src'):
     for f in files:
         rel = os.path.relpath(os.path.join(root, f), S + '/_src')
