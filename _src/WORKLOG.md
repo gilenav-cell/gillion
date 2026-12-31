@@ -1647,3 +1647,4 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - progress page version 1798645939-078c (build 353)
 - 30 Dec ~11:05am ET: paused the 13-minute chain; one wake-up set for 05:10 UTC 31 Dec to do the day-4 Daily lists. Nothing running until then unless Gil writes.
 - 31 Dec: Build 354: d_90ssitcom 174 -> ~336, d_countrymen 249 -> ~399. Expected total 175315+312=175627. NEXT: d_sequels d_80ssongs d_rbwr (day-4, now free). Live day 5: d_pitchers d_90ssongs d_superactors d_notchoc d_jnames (free after 05:00 UTC 1 Jan). Progress page at 353.
+- Build 355: d_sequels 307 -> 628 (Dawn of the Dead and Halloween II pointed at the originals' sequels, not the remakes). Expected total 175627+321=175948. NEXT: d_80ssongs d_rbwr. Progress page at 353.
