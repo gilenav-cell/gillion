@@ -1643,3 +1643,6 @@ Checked shipyear, grandprize, bookcopies, albumsales, hostyears, roomcount, meme
 - Build 351: bridge 169 -> 615 (3 duplicates merged, 20 page fixes). Total 174692. NEXT (optional drafts): billionaire mononym outlaw; otherwise wait for Gil. Day-4 Daily lists free after 05:00 UTC 31 Dec; day-5 lists (d_pitchers d_90ssongs d_superactors d_notchoc d_jnames) live then.
 - progress page version 1798644141-c470 (build 351)
 - Build 352: billionaire 177 -> 593 (peoplebatch + 20 fixes). Expected total 174692+416=175108. NEXT (optional): mononym outlaw. Otherwise idle-wait for Gil; day-4 lists after 05:00 UTC 31 Dec. Progress page at 351.
+- Build 353: mononym 222 -> 429 (real people only; ~50 page fixes mapping first names/nicknames to the person). Total 175315. Broad deepening of regular lists is essentially done; outlaw (222) optional. PLAN: stop drafting new lists now; next wake-ups only (a) after 05:00 UTC 31 Dec deepen day-4 Daily lists d_90ssitcom d_countrymen d_sequels d_80ssongs d_rbwr (crossfill from sitcom/countrysinger where the question fits), (b) answer Gil. Keep wake-up chain but do nothing heavy until then (reply 'Still working.').
+- progress page version 1798645939-078c (build 353)
+- 30 Dec ~11:05am ET: paused the 13-minute chain; one wake-up set for 05:10 UTC 31 Dec to do the day-4 Daily lists. Nothing running until then unless Gil writes.

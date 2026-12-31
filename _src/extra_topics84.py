@@ -2505,188 +2505,350 @@ Travis Kelce|kelce
 
 # ---- Day 4 (30 Dec) ----
 _rare_turn('Name a live-action TV sitcom that aired new episodes in the 1990s', POP, 'd_90ssitcom', """
-Friends
 Seinfeld
-Full House
-Frasier
 The Fresh Prince of Bel-Air|fresh prince|fresh prince of bel air
 Everybody Loves Raymond|raymond
-Cheers
-The Golden Girls|golden girls
 Home Improvement
 Boy Meets World
 Roseanne
-Married... with Children|married with children
-That '70s Show|that 70s show
+The Golden Girls|golden girls
 Sabrina the Teenage Witch|sabrina
+That '70s Show|that 70s show
+Married... with Children|married with children
 The Nanny|nanny
-Family Matters
-The King of Queens|king of queens
 Will & Grace|will and grace
+Frasier
+The King of Queens|king of queens
+Saved by the Bell
 Step by Step
 Wings
-The Wonder Years|wonder years
-Sex and the City
-Saved by the Bell
-Designing Women
-Mad About You
-The Drew Carey Show|drew carey show|drew carey
-3rd Rock from the Sun|3rd rock|third rock from the sun
-A Different World|different world
-Who's the Boss?|whos the boss
 Martin
-The Cosby Show|cosby show
-Growing Pains
+3rd Rock from the Sun|3rd rock|third rock from the sun
+The Drew Carey Show|drew carey show|drew carey
+Mad About You
+Designing Women
 Spin City
+Who's the Boss?|whos the boss
 Dharma & Greg|dharma and greg
+The Cosby Show|cosby show
+A Different World|different world
+Living Single
 Just Shoot Me!|just shoot me
 NewsRadio|news radio
-Living Single
-Night Court
-Blossom
-Perfect Strangers
-Murphy Brown
-Ally McBeal
-Coach
-ALF
+Sex and the City
 Sister, Sister|sister sister
-Dinosaurs
+Murphy Brown
+Coach
+Blossom
+Family Matters
 Moesha
-Mr. Bean|mr bean
+Full House
+Perfect Strangers
+ALF
+Night Court
+Ally McBeal
 Kenan & Kel|kenan and kel
-Doogie Howser, M.D.|doogie howser
+Dinosaurs
 The Wayans Bros.|wayans bros|wayans brothers
-Hangin' with Mr. Cooper|hangin with mr cooper|mr cooper
 Clarissa Explains It All|clarissa
-Empty Nest
-The Adventures of Pete & Pete|pete and pete
+Hangin' with Mr. Cooper|hangin with mr cooper|mr cooper
+Doogie Howser, M.D.|doogie howser
 The Steve Harvey Show|steve harvey show
+Empty Nest
 Ellen
+The Wonder Years|wonder years
+The Adventures of Pete & Pete|pete and pete
 Cybill
-The Larry Sanders Show|larry sanders show|larry sanders
+Mr. Bean|mr bean
 Caroline in the City
-Newhart
-Becker
-Seinfeld twice is wrong
-Absolutely Fabulous|ab fab
 Suddenly Susan
-Red Dwarf
 Smart Guy
-Boy Meets World twice is wrong
-Blossom twice is wrong
 The Jamie Foxx Show|jamie foxx show
 The Parkers|parkers
-Two Guys, a Girl and a Pizza Place|two guys and a girl|two guys a girl and a pizza place
-227
+The Larry Sanders Show|larry sanders show|larry sanders
+Newhart
+Seinfeld twice is wrong
 Grace Under Fire
-The Hogan Family|hogan family
 In the House
+Becker
 Parker Lewis Can't Lose|parker lewis
-Head of the Class
+Boy Meets World twice is wrong
+Blossom twice is wrong
 Saved by the Bell: The New Class|the new class
-Charles in Charge
-Keeping Up Appearances
+Two Guys, a Girl and a Pizza Place|two guys and a girl|two guys a girl and a pizza place
 Hey Dude
-Unhappily Ever After
-Saved by the Bell: The College Years|the college years
-Dream On
-Evening Shade
-Sports Night
-Salute Your Shorts
-Major Dad
-Freaks and Geeks is wrong
-Mr. Belvedere|mr belvedere
+Charles in Charge
+227
 Malcolm & Eddie|malcolm and eddie
-My Two Dads
+Evening Shade
+Absolutely Fabulous|ab fab
+Major Dad
+Saved by the Bell: The College Years|the college years
+Salute Your Shorts
+The Hogan Family|hogan family
+Dream On
 Veronica's Closet|veronicas closet
+Unhappily Ever After
+Sports Night
+Growing Pains
+Mr. Belvedere|mr belvedere
 California Dreams
-Father Ted
-Cosby
+Red Dwarf
+Freaks and Geeks is wrong
 Clueless
-The Secret World of Alex Mack is wrong
+Cosby
+My Two Dads
 Arli$$|arliss
-The Vicar of Dibley|vicar of dibley
-The Golden Palace|golden palace
-Jesse
+Cheers
+Keeping Up Appearances
 Hang Time
+Jesse
+The Secret World of Alex Mack is wrong
+His & Hers
+Friends
+Father Ted
+The Golden Palace|golden palace
 Get a Life
-One Foot in the Grave
+Only Fools and Horses
+The Vicar of Dibley|vicar of dibley
 Third Watch is wrong
-Pearl
-Roc
 Herman's Head|hermans head
-The Jeff Foxworthy Show|jeff foxworthy show
-Amen
+The Family Man
+Last of the Summer Wine
 City Guys
+Roc
+Amen
+The Jeff Foxworthy Show|jeff foxworthy show
 The Hughleys|hughleys
-The Norm Show|norm
+Good Grief
+'Allo 'Allo!
 The John Larroquette Show|john larroquette show
+The Norm Show|norm
+Anything but Love
 Weird Science
 Out of This World
-Anything but Love
-Two of a Kind
-The Red Green Show|red green show
+One Foot in the Grave
 The Single Guy
-Dave's World|daves world
-The Parent 'Hood|the parent hood|parent hood
 USA High
+As Time Goes By
+Dave's World|daves world
+The Royle Family
+Two of a Kind
+The Parent 'Hood|the parent hood|parent hood
+Head of the Class
 Boston Common
-Dear John
+Birds of a Feather
 Men Behaving Badly
-Brotherly Love
-Welcome Freshmen
-Just the Ten of Us
-Nurses
-Harry and the Hendersons
-The Naked Truth|naked truth
-Doctor Doctor
+Spaced
 Family Ties is wrong
+Welcome Freshmen
+The Red Green Show|red green show
+Brotherly Love
+Dear John
+The Thin Blue Line
+Just the Ten of Us
+Harry and the Hendersons
+Nurses
+Goodnight Sweetheart
+You Rang, M'Lord?
+Head over Heels
+Bottom
+The Naked Truth|naked truth
+I'm Alan Partridge
 Thea
-The Torkelsons|torkelsons
 Homeboys in Outer Space
+The Torkelsons|torkelsons
+Oh, Doctor Beeching!
+Doctor Doctor
 Teen Angel
-Ned and Stacey|ned & stacey
+2point4 Children
+Hope & Gloria|hope and gloria
 Thunder Alley
 On Our Own
+Gimme Gimme Gimme
 Hearts Afire
 Bob
-Hope & Gloria|hope and gloria
+Ned and Stacey|ned & stacey
+Cousin Skeeter
+The Brittas Empire
+Game On
 Sparks
 Almost Perfect
 Meego
+Home Fires
+Dinnerladies
+Drop the Dead Donkey
 All-american Girl|all american girl
-Love & War|love and war
-Baby Talk
 Action
-Something So Right
+Love & War|love and war
+Parenthood
+Baby Talk
+My Brother and Me
+If Not for You
+Frontline
+Kids in the Hall is wrong
+Ferris Bueller
 You Wish
+Desmond's
+Waiting for God
+Bless This House
+Maid Marian and Her Merry Men
+The Show
+The Royal Family
+Top of the Heap
 For Your Love
+Mother and Son
+Something So Right
 Soul Man
+Uncle Buck
 Ladies Man
-Minor Adjustments
-Goode Behavior
+Going Places
+Hey Dad..!|hey dad
 Women of the House
+Goode Behavior
+The Sinbad Show
 Zoe, Duncan, Jack and Jane|zoe duncan jack and jane
 Davis Rules
 The George Carlin Show|george carlin show
+Student Bodies
+Pig Sty
+Hardball
 Phenom
-Grown Ups
+Simon
+Vinnie & Bobby
+Buddies
 It's Like, You Know...|its like you know
-Working
-Tom
-Ink
+Flying Blind
+Grown Ups
+Sydney
+Camp Wilder
+Jenny
+Lost on Earth
+Nick Freno: Licensed Teacher
 The Jackie Thomas Show|jackie thomas show
+Drexell's Class
+Chef!
+Working
+Minor Adjustments
 Kirk
+Townies
+Ink
+The Powers That Be
 Shasta McNasty
-Can't Hurry Love|cant hurry love
+Billy
+Over the Top
+Lush Life
+Babes
+Stark Raving Mad
+Fired Up
+The Tony Danza Show
+First Time Out
+Molloy
+Pearl
+Me and the Boys
+The Crew
+Kiss Me Kate
+Acropolis Now
+Damon
+Mr. Rhodes
+Carol & Company
 George & Leo|george and leo
-Down the Shore
-The Mommies|mommies
-Madman of the People
+The Secret Diary of Desmond Pfeiffer
+Platypus Man
+Muscle
+Monty
+Grand
+Delta
+Can't Hurry Love|cant hurry love
+Bagdad Cafe
 Between Brothers
+Frannie's Turn
+The Gregory Hines Show
+Brother's Keeper
+Bakersfield P.D.|bakersfield pd
+Odd Man Out
+The Mommies|mommies
+Rhythm & Blues
+Partners
+Madman of the People
+Stand by Your Man
+One World
+The Trouble with Larry
+The Good Life
+Sibs
+The Five Mrs. Buchanans
+Woops!
 Good News
+High Society
+Café Americain|cafe americain
+The Marshall Chronicles
+Getting Personal
+The Faculty
 Linc's|lincs
-Kids in the Hall is wrong
+Pauly
+Teech
+Public Morals
+Payne
+Hippies
+Life's Work
+Daddy's Girls
+Champs
+You Take the Kids
+Kelly Kelly
+Good & Evil
+The Fanelli Boys
+Double Rush
+The Brian Benben Show
+Tom
+Dweebs
+Daddy Dearest
+Union Square
+The Building
+Lenny
+Married People
+American Dreamer
+Family Album
+Cleghorne!
+Good Advice
+Encore! Encore!
+Down the Shore
+Princesses
+Built to Last
+Life with Roger
+Maggie
+Common Law
+City
+The Boys Are Back
+Hiller and Diller
+Style & Substance
+Oh, Grow Up
+Conrad Bloom
+The Pursuit of Happiness
+It Had to Be You
+The Martin Short Show
+Too Something
+Sugar and Spice
+Normal Life
+Wild Oats
+Laurie Hill
+Alright Already
+Heartburn Hotel
+Costello
+Working It Out
+Man of the People
+Joe's Life
+Down Home
+Flesh 'n' Blood
+Walter & Emily
+The Second Half
+Thanks
+Singer & Sons
+Temporarily Yours
+STAT
+Pacific Station
+Cutters
+The Preston Episodes
+Almost Home
 """.replace('Blossom twice is wrong\n', '').replace('Freaks and Geeks is wrong\n', '').replace('The Secret World of Alex Mack is wrong\n', '').replace('Third Watch is wrong\n', '').replace('Boy Meets World twice is wrong\n', '').replace('Family Ties is wrong\n', '').replace('Seinfeld twice is wrong\n', '').replace('Kids in the Hall is wrong\n', ''), """
 The Office|office
 The Big Bang Theory|big bang theory|big bang
@@ -2720,255 +2882,405 @@ The Jeffersons|jeffersons
 
 _rare_turn('Name a solo country music singer who is a man', 'Music', 'd_countrymen', """
 Johnny Cash|cash
-Willie Nelson|willie
 Morgan Wallen|wallen
+Willie Nelson|willie
 Tim McGraw|mcgraw
-Blake Shelton|shelton
 Garth Brooks|garth
+Blake Shelton|shelton
 Keith Urban|urban
-Billy Ray Cyrus
 Toby Keith
-Luke Combs|combs
 Luke Bryan
+Luke Combs|combs
+Billy Ray Cyrus
+George Strait|strait
+Chris Stapleton|stapleton
 Waylon Jennings|waylon
 Kenny Rogers
 Jelly Roll
-Chris Stapleton|stapleton
-George Strait|strait
-Post Malone
-Zach Bryan
 Alan Jackson
+Zach Bryan
+Post Malone
 Hank Williams|hank williams sr
-Riley Green
-John Denver
 Brad Paisley|paisley
-Vince Gill
-Randy Travis
 Kenny Chesney|chesney
+Vince Gill
+John Denver
+Riley Green
+Randy Travis
+Jason Aldean|aldean
+Merle Haggard|haggard
 Glen Campbell
 Darius Rucker|rucker
-Merle Haggard|haggard
-Jason Aldean|aldean
 George Jones
-Hank Williams Jr.|hank williams jr|hank jr|bocephus
 Dwight Yoakam|yoakam
+Hank Williams Jr.|hank williams jr|hank jr|bocephus
 Kane Brown
 Conway Twitty|twitty
 Tyler Childers|childers
-Clint Black
 Thomas Rhett
-Charley Pride
+Clint Black
 Eric Church
-Keith Whitley|whitley
+Charley Pride
 Cody Johnson
 Travis Tritt|tritt
 Dierks Bentley|bentley
-Zach Top
-Kris Kristofferson|kristofferson
+Keith Whitley|whitley
 Hardy
+Zach Top
 Scotty McCreery|mccreery
 Trace Adkins|adkins
-Gene Autry|autry
+Kris Kristofferson|kristofferson
 Bailey Zimmerman
 Jon Pardi|pardi
 Jordan Davis
+Gene Autry|autry
+Josh Turner
+Russell Dickerson
 Marty Robbins
 Billy Strings
-Josh Turner
-David Allan Coe
-Russell Dickerson
-John Prine|prine
-Marty Stuart
 Brantley Gilbert
+Marty Stuart
 Parker McCollum|mccollum
-Orville Peck
-Hank Williams III|hank 3
-Buck Owens
-Tracy Lawrence
+John Prine|prine
 Sam Hunt
-Kid Rock
+David Allan Coe
+Buck Owens
+Hank Williams III|hank 3
+Tracy Lawrence
 Roger Miller
-Jerry Reed
-Billy Currington|currington
 Lee Brice
 Cole Swindell|swindell
+Billy Currington|currington
 Craig Morgan
 Sammy Kershaw|kershaw
-Roy Rogers
+Jerry Reed
+Orville Peck
 Michael Ray
-Shaboozey
 Chase Rice
-Sturgill Simpson
 Jim Reeves
+Roy Rogers
+Kid Rock
 Porter Wagoner|wagoner
 Jimmy Dean
-Charlie Daniels
 Don Williams
-Ronnie Milsap|milsap
 Joe Diffie|diffie
-Lyle Lovett|lovett
+Charlie Daniels
+Sturgill Simpson
 Ricky Skaggs|skaggs
+Shaboozey
+Ronnie Milsap|milsap
 Neal McCoy
-Eddie Rabbitt|rabbitt
-Jason Isbell|isbell
-Townes Van Zandt
 Chris Young
-John Michael Montgomery
 Justin Moore
-Charley Crockett
-Steve Earle
-Mark Chesnutt|chesnutt
-Johnny Paycheck|paycheck
-Tex Ritter|ritter
+John Michael Montgomery
+Eddie Rabbitt|rabbitt
+Lyle Lovett|lovett
 Jake Owen
+Mark Chesnutt|chesnutt
+Jason Isbell|isbell
+Charley Crockett
+Johnny Paycheck|paycheck
 Jimmie Rodgers
+Townes Van Zandt
+Tex Ritter|ritter
 John Anderson
-Ryan Bingham|bingham
-Aaron Lewis
 Clay Walker
-Lefty Frizzell|frizzell
+Steve Earle
 Chris Janson
-Lee Greenwood|greenwood
 Brett Young
-Tucker Wetmore
-Joe Nichols
+Aaron Lewis
 Dustin Lynch
+Joe Nichols
+Lee Greenwood|greenwood
+Ryan Bingham|bingham
+Lefty Frizzell|frizzell
 Gary Allan
 Charlie Rich
+Tucker Wetmore
+Rodney Atkins
 Mel Tillis
 Bob Wills|bob wills and his texas playboys
-Tom T. Hall|tom t hall
-Rodney Atkins
-Jamey Johnson
-Jerry Jeff Walker
-Hank Snow|snow
-Tyler Hubbard
 Brett Eldredge
-Granger Smith
+Hank Snow|snow
 Eddy Arnold
+Jamey Johnson
+Tom T. Hall|tom t hall
+Jerry Jeff Walker
+Granger Smith
+Tyler Hubbard
 Rodney Crowell|crowell
 Colter Wall
-Koe Wetzel
 Mitchell Tenpenny|tenpenny
-Tracy Byrd
+Luke Grimes
+Koe Wetzel
 Roy Acuff
 Kip Moore
-Easton Corbin
+Tracy Byrd
 George Canyon is wrong
 Aaron Tippin|tippin
 Ray Price
+Jimmy Buffett
+Easton Corbin
 Phil Vassar|vassar
-Bill Monroe
 Ernest Tubb
+Stonewall Jackson
 Bobby Bare|bare
-Chris LeDoux|ledoux
+Bill Monroe
 Collin Raye
+Chris LeDoux|ledoux
 Dan Seals
 Ricky Van Shelton
 Ryan Hurd|hurd
-Stephen Wilson Jr.|stephen wilson jr
 Ernest
+Ronnie Dunn
+Charles Esten
 Randy Houser|houser
+Mac Davis
+Shooter Jennings
 Jimmie Allen
+Stephen Wilson Jr.|stephen wilson jr
+John Carter Cash
 Warren Zeiders|zeiders
-Chris Lane
+Lukas Nelson
 Cody Jinks
+Kix Brooks
+Freddy Fender
+B.J. Thomas|bj thomas
+Chris Lane
 Daniel O'Donnell|daniel odonnell
 Robert Earl Keen
+Bill Anderson
+Uncle Kracker
+Tennessee Ernie Ford
+Eddie Montgomery
+Troy Gentry
 Earl Thomas Conley
+Mickey Gilley
+Ray Stevens
 Bobby Goldsboro|goldsboro
-Josh Gracin
+Oliver Anthony
+Max McNown
 Steve Wariner|wariner
+Dan Tyminski
 Dylan Scott
+Johnny Horton
+Charles Kelley
+Rhett Akins
 Billy Joe Shaver|shaver
+Ty Myers
+John Rich
 John Conlee|conlee
+Sam Barber
+Doc Watson
+Josh Gracin
+Guy Clark
+Gavin Adcock
+Earl Scruggs
+Morgan Evans
 Nate Smith
+Sam Palladio
+Michael Martin Murphey
+Drake Milligan|milligan
 Mark Wills
+Tony Joe White
+Gene Watson
+James McMurtry|mcmurtry
 Bryan White
 Doug Stone
-James McMurtry|mcmurtry
-Gene Watson
-Drake Milligan|milligan
 Johnny Rodriguez
 Vern Gosdin|gosdin
+Hudson Westbrook
 Jackson Dean
-Pat Green
-Don Gibson
-Mark Collie
+Ralph Stanley
 Josh Ross
+Hunter Hayes
+Carl Smith
+Mark Collie
+Brian Kelley
 Ray Wylie Hubbard|hubbard
-Tyler Farr
+Faron Young
+Johnny Lee
+Don Gibson
+Pat Green
+Larry Gatlin
 Chris Cagle
+Wyatt Flores
 Corey Kent
+Ty Herndon
+Kameron Marlowe
 Darryl Worley|worley
-Dylan Gossett|gossett
-Webb Pierce
-Billy Dean
-Joe Ely|ely
-James Otto|otto
+Niko Moon
+Billy Gilman
+Grandpa Jones
+Daryle Singletary
+Dean Dillon
 Tony Rice
-David Lee Murphy
+Dylan Gossett|gossett
+Tyler Farr
+Joe Ely|ely
 David Rawlings
+Billy Dean
+Delbert McClinton
+Webb Pierce
+James Otto|otto
+Stompin' Tom Connors
+Little Jimmy Dickens
 Jimmie Dale Gilmore
+David Lee Murphy
+T.G. Sheppard|tg sheppard
+Josh Meloy|meloy
+Slim Whitman
+Jimmie Davis
+Chayce Beckham
 Hank Thompson
-David Nail
+Hal Ketchum
+Corb Lund
+Junior Brown
+Slim Dusty
+Big Kenny
 Aaron Watson|watson
+Lester Flatt
 Gary Morris
-Willie Jones
-Frankie Ballard|ballard
+David Nail
+Del McCoury
+Boxcar Willie
+Paul Overstreet
+Mickey Newbury
 Charles Wesley Godwin|godwin
-Craig Campbell
+Hayes Carll
+Ian Tyson
 Waylon Wyatt
+Sam Bush
+Willie Jones
+Red Foley
+Mike Reid
 Paul Cauthen|cauthen
-Kevin Sharp
-Jimmy Wayne
-Randy Rogers|randy rogers band
+Ferlin Husky
+Dallas Smith
 Jim Lauderdale|lauderdale
+Dale Watson
+Moe Bandy
+Jake Worthington
+Ed Bruce
 Jim Ed Brown|browns
-Jack Ingram
-Matt Stell|stell
+Randy Rogers|randy rogers band
+Kevin Sharp
+T. Graham Brown|t graham brown
+Troy Cassar-Daley
+Craig Campbell
+Rex Allen
 John Williamson
+Frankie Ballard|ballard
+Jack Ingram
+Jimmy Wayne
 Brett Kissel|kissel
-Gary P. Nunn|gary p nunn
+Billy Swan
+Mel McDaniel
 Dean Brody
-Eric Paslay|paslay
-Tyler Braden
+Sonny James
+Colt Ford
+Rick Trevino
+Conner Smith
 Marty Raybon
-Andy Griggs
-Kevin Fowler|fowler
+Matt Stell|stell
+Mo Pitney
+Gary P. Nunn|gary p nunn
+Tyler Braden
+Richie McDonald
+Drew Baldridge
+George Hamilton IV
+Eric Paslay|paslay
+Radney Foster
+Red Sovine
+Harlan Howard
 Paul Brandt|brandt
-Steve Holy|holy
-Josh Abbott|josh abbott band
-Johnny Reid
-Bruce Robison
+Jerrod Niemann
+Kevin Fowler|fowler
+Wade Hayes
+Doug Supernaw
+Andy Griggs
 Zach John King
+Chuck Wicks
+Bruce Robison
+Eddy Raven
+Jimmy Martin
+Josh Abbott|josh abbott band
+Dave Dudley
+Johnny Reid
+Chris Knight
+Steve Holy|holy
+Lee Roy Parnell
+Casey Donahew
+Buddy Miller
+Drake White
+George Birge|birge
+Stoney LaRue
+Bucky Covington
 Bryan Martin
 Roger Creager
-Chris Knight
-Buddy Miller
 George Canyon|canyon
+Uncle Dave Macon
+Cowboy Troy
+Joe Stampley
+Ben Haggard
+Wade Bowen
 William Clark Green
-George Birge|birge
+David Kersh
+Cal Smith
+Carter Stanley
+Lee Kernaghan
 Tim Hicks
-James Blundell|blundell
 Aaron Pritchett|pritchett
+James Blundell|blundell
+Ned LeDoux
 Nick Shoulders
 Jason Michael Carroll
-Ken Mellons
+Hank Locklin
 Travis Denning|denning
+Del Reeves
+Wynn Stewart
+Ken Mellons
+Buddy Jewell
+Jason Boland
 Adam Brand
 Jeff Bates
 Tim Rushlow
 Robert Ellis
+Freddie Hart
+Wayne Hancock
+Tyler Rich
+Gord Bamford
 Jeff Carson
-Billy Yates
 Josh Thompson
+Chad Brock
+Josh Ward
+Billy Yates
 Ricky Lynn Gregg
 Adam Doleac|doleac
 Mike Ryan
-Josh Meloy|meloy
+Claude King
+Wilf Carter
+Rex Allen Jr.|rex allen jr
+Devin Dawson
+Trent Tomlinson
 John R. Miller|john r miller
+Canaan Smith
+Jon Langston
 Jon Wolfe
+Razzy Bailey
+Marty Brown
+Braxton Keith
+Con Hunley
+Jameson Rodgers
+Tommy Cash
+Chase Bryant
+William Michael Morgan
+Tebey
+Adam Harvey
+Kyle Park
+Randall King
+Brad Cotter
+Stringbean|david akeman
 """.replace('George Canyon is wrong\n', ''), """
 Dolly Parton|dolly
 Taylor Swift
