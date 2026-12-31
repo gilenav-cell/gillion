@@ -22,6 +22,8 @@ chmod +x $W/*.sh
 [ -f $W/ROLE ] || echo page > $W/ROLE      # this session owns the page and features; the older chat owns the question lists (see HANDOFF.md, "Two chats")
 cd $W && npm install --silent >/dev/null 2>&1 || echo "npm install failed (needed for broker.js used by the tests)"
 python3 -c "import playwright" 2>/dev/null || pip install playwright >/dev/null 2>&1 || pip install --break-system-packages playwright >/dev/null 2>&1 || echo "pip install playwright failed"
+# build_data.py cannot run without these two
+python3 -c "import geonamescache, periodictable" 2>/dev/null || pip install geonamescache periodictable >/dev/null 2>&1 || pip install --break-system-packages geonamescache periodictable >/dev/null 2>&1 || echo "pip install geonamescache periodictable failed (needed by build_data.py)"
 [ -x /usr/bin/google-chrome ] || echo "NOTE: tests launch /usr/bin/google-chrome; if missing run 'playwright install chromium' and point executable_path in the test files at it"
 # older builds the checks compare against
 git -C $S show ef6c168:data.js > /tmp/data.b60.js
