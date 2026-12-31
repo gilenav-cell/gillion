@@ -4,7 +4,7 @@ Gillion is Gil's phone party trivia game at https://playgillion.com (GitHub Page
 
 ## 1. Get set up (5 minutes)
 
-1. Attach the repository `gilenav-cell/gillion` with push access and clone it to `/home/claude/gillion-site` (the tools use that exact path; if the clone lands elsewhere, `setup.sh` symlinks it).
+1. Attach the repository `gilenav-cell/gillion` with push access and clone it in full (not a shallow clone; the checks read old builds from git history) to `/home/claude/gillion-site` (the tools use that exact path; if the clone lands elsewhere, `setup.sh` symlinks it).
 2. Run `bash /home/claude/gillion-site/_src/setup.sh`. It copies `_src` plus the site files into the working folder `/home/claude/gillion`, installs the test dependencies, and recreates the old-build snapshots in `/tmp` that the checks compare against.
 3. Only if you are going to add or re-rank Rare answers: `bash /home/claude/gillion-site/_src/setup.sh pv`. That restores the popularity data into `/home/claude/pv` from the `pvdata` branch (about 3 minutes, needs about 2 GB of disk).
 4. Check: `cd /home/claude/gillion && python3 build_data.py && python3 test_teams.py && python3 test_room.py`.
