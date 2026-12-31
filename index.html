@@ -175,7 +175,7 @@ body[data-screen="results"] .homemark{top:-26px}
     <button type="button" class="ghost" id="room-change">Change</button>
     <button type="button" class="ghost teamsbtn" id="room-teams" aria-expanded="false">Teams</button>
     <div class="teampick" id="teampick" hidden>
-      <p class="tp-h">Tap your team. Each round, a team&rsquo;s scores are added up and the top team gets 1 point.</p>
+      <p class="tp-h">Tap your team. Each round, team scores are added up and the top team gets 1 point. Uneven teams are compared by average.</p>
       <div class="tp-grid" id="tp-grid"></div>
       <button type="button" class="ghost" id="tp-none">No team</button>
     </div>
@@ -548,9 +548,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=358"></script>
-<script src="engine.js?v=358"></script>
-<script src="scene.js?v=358"></script>
+<script src="data.js?v=359"></script>
+<script src="engine.js?v=359"></script>
+<script src="scene.js?v=359"></script>
 <script>
 (function () {
   'use strict';
@@ -562,7 +562,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 358, updAsked = 0;
+  var BUILD = 359, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1124,7 +1124,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     publishMine();
   }
   function teamOf(p, k) { var v = k && p.s[k]; return v && v.t != null ? v.t : (p.t || 0); }          // the team a round was played for, else the team now
-  // For one round: each team's added-up score, who played, and which team(s) took the point. A point needs two teams with a score.
+  // For one round: each team's score (total, or average when teams are uneven), who played, and which team(s) took the point. A point needs two teams with a score.
   function teamRound(k) {
     var rows = [1, 2, 3, 4].map(function (t) { return { t: t, sum: 0, done: [], wait: [] }; });
     Object.keys(ROOM.players).forEach(function (id) {
@@ -1132,7 +1132,10 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
       if (!teamOk(t)) return;
       if (has) { rows[t - 1].sum += p.s[k].p; rows[t - 1].done.push(p.n || 'Player'); } else rows[t - 1].wait.push(p.n || 'Player');
     });
-    var scored = rows.filter(function (r) { return r.done.length; }), top = scored.reduce(function (m, r) { return Math.max(m, r.sum); }, -1);
+    var scored = rows.filter(function (r) { return r.done.length; });
+    var even = scored.every(function (r) { return r.done.length === scored[0].done.length; });      // same number of scores on every team: plain totals. Uneven: averages, so it stays fair
+    rows.forEach(function (r) { r.avg = !even; if (!even && r.done.length) r.sum = Math.round(r.sum / r.done.length); });
+    var top = scored.reduce(function (m, r) { return Math.max(m, r.sum); }, -1);
     rows.forEach(function (r) { r.win = scored.length > 1 && r.done.length > 0 && r.sum === top; });
     return rows;
   }
@@ -1174,7 +1177,8 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
       var nm = el('span', 'nm', TEAMS[r.t].n); if (r.t === ROOM.team) nm.appendChild(el('i', '', 'YOU'));
       nm.appendChild(el('small', '', r.done.concat(r.wait.map(function (n) { return n + ' (playing)'; })).join(', ')));
       li.appendChild(nm);
-      var b = el('b', '', r.done.length ? String(r.sum) : '\u2013'); b.appendChild(el('span', 'pts', pts[r.t] + (pts[r.t] === 1 ? ' point' : ' points') + ' tonight'));
+      var b = el('b', '', r.done.length ? String(r.sum) : '\u2013'); if (r.done.length && r.avg) b.appendChild(el('small', '', 'avg'));
+      b.appendChild(el('span', 'pts', pts[r.t] + (pts[r.t] === 1 ? ' point' : ' points') + ' tonight'));
       li.appendChild(b); ol.appendChild(li);
     });
   }
