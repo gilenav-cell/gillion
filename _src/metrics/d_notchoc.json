@@ -1,0 +1,1906 @@
+{
+"question": "Name a candy that is NOT chocolate (gum and mints count)",
+"metric": "Half: rank by English Wikipedia page views per month (median of May, Aug and Nov 2026). Half: hand-ranked position for how well the answer fits the category.",
+"answers": [
+{
+"answer": "Skittles",
+"value": 11481,
+"source": "Skittles_(confectionery)"
+},
+{
+"answer": "Gummy bears",
+"value": 9312,
+"source": "Gummy_bear"
+},
+{
+"answer": "Lollipop",
+"value": 11002,
+"source": "Lollipop"
+},
+{
+"answer": "Starburst",
+"value": 8170,
+"source": "Starburst_(candy)"
+},
+{
+"answer": "Swedish Fish",
+"value": 8920,
+"source": "Swedish_Fish"
+},
+{
+"answer": "Sour Patch Kids",
+"value": 8080,
+"source": "Sour_Patch_Kids"
+},
+{
+"answer": "Candy corn",
+"value": 9495,
+"source": "Candy_corn"
+},
+{
+"answer": "Nerds",
+"value": 8486,
+"source": "Nerds_(candy)"
+},
+{
+"answer": "Jolly Rancher",
+"value": 7279,
+"source": "Jolly_Rancher"
+},
+{
+"answer": "Licorice",
+"value": 36275,
+"source": "Liquorice"
+},
+{
+"answer": "Jelly beans",
+"value": 6457,
+"source": "Jelly_bean"
+},
+{
+"answer": "Twizzlers",
+"value": 5623,
+"source": "Twizzlers"
+},
+{
+"answer": "Life Savers",
+"value": 5921,
+"source": "Life_Savers"
+},
+{
+"answer": "Cotton candy",
+"value": 9386,
+"source": "Cotton_candy"
+},
+{
+"answer": "Peppermints",
+"value": 11920,
+"source": "Peppermint"
+},
+{
+"answer": "Bubble gum",
+"value": 7094,
+"source": "Bubble_gum"
+},
+{
+"answer": "Tic Tac",
+"value": 7563,
+"source": "Tic_Tac"
+},
+{
+"answer": "Mike and Ike",
+"value": 5005,
+"source": "Mike_and_Ike"
+},
+{
+"answer": "Pop Rocks",
+"value": 5882,
+"source": "Pop_Rocks"
+},
+{
+"answer": "Smarties",
+"value": 4143,
+"source": "Smarties_(tablet_candy)"
+},
+{
+"answer": "Gobstopper",
+"value": 8728,
+"source": "Gobstopper"
+},
+{
+"answer": "Airheads",
+"value": 3840,
+"source": "Airheads_(candy)"
+},
+{
+"answer": "Mentos",
+"value": 5740,
+"source": "Mentos"
+},
+{
+"answer": "Caramel",
+"value": 10595,
+"source": "Caramel"
+},
+{
+"answer": "Butterscotch",
+"value": 9573,
+"source": "Butterscotch"
+},
+{
+"answer": "Altoids",
+"value": 4919,
+"source": "Altoids"
+},
+{
+"answer": "Dum Dums",
+"value": 3761,
+"source": "Dum_Dums"
+},
+{
+"answer": "Candy cane",
+"value": 2904,
+"source": "Candy_cane"
+},
+{
+"answer": "Werther's Original",
+"value": 7405,
+"source": "Werther's_Original"
+},
+{
+"answer": "SweeTarts",
+"value": 2820,
+"source": "SweeTarts"
+},
+{
+"answer": "Warheads",
+"value": 3290,
+"source": "Warheads_(candy)"
+},
+{
+"answer": "Marshmallows",
+"value": 21089,
+"source": "Marshmallow"
+},
+{
+"answer": "Pixy Stix",
+"value": 4092,
+"source": "Pixy_Stix"
+},
+{
+"answer": "Pez",
+"value": 6526,
+"source": "Pez"
+},
+{
+"answer": "Laffy Taffy",
+"value": 2275,
+"source": "Laffy_Taffy"
+},
+{
+"answer": "Juicy Fruit",
+"value": 4624,
+"source": "Juicy_Fruit"
+},
+{
+"answer": "Hot Tamales",
+"value": 2280,
+"source": "Hot_Tamales"
+},
+{
+"answer": "Nerds Rope",
+"value": null,
+"source": null
+},
+{
+"answer": "Orbit",
+"value": 3606,
+"source": "Orbit_(gum)"
+},
+{
+"answer": "Hubba Bubba",
+"value": 3278,
+"source": "Hubba_Bubba"
+},
+{
+"answer": "Peach rings",
+"value": null,
+"source": null
+},
+{
+"answer": "Good & Plenty",
+"value": 3049,
+"source": "Good_&_Plenty"
+},
+{
+"answer": "Hi-Chew",
+"value": 4838,
+"source": "Hi-Chew"
+},
+{
+"answer": "Trident",
+"value": 3059,
+"source": "Trident_(gum)"
+},
+{
+"answer": "Fun Dip",
+"value": 2341,
+"source": "Fun_Dip"
+},
+{
+"answer": "Doublemint",
+"value": 3806,
+"source": "Doublemint"
+},
+{
+"answer": "Rock candy",
+"value": 4832,
+"source": "Rock_candy"
+},
+{
+"answer": "Big League Chew",
+"value": 5739,
+"source": "Big_League_Chew"
+},
+{
+"answer": "Peeps",
+"value": 2905,
+"source": "Peeps"
+},
+{
+"answer": "Circus peanuts",
+"value": 4178,
+"source": "Circus_peanut"
+},
+{
+"answer": "Ring Pop",
+"value": 1606,
+"source": "Ring_Pop"
+},
+{
+"answer": "Runts",
+"value": 2269,
+"source": "Runts"
+},
+{
+"answer": "Gummy worms",
+"value": 1393,
+"source": "Gummy_worms"
+},
+{
+"answer": "Dots",
+"value": 2111,
+"source": "Dots_(candy)"
+},
+{
+"answer": "Nerds Gummy Clusters",
+"value": 3056,
+"source": "Nerds_Gummy_Clusters"
+},
+{
+"answer": "Lemonheads",
+"value": 1834,
+"source": "Lemonhead_(candy)"
+},
+{
+"answer": "Chiclets",
+"value": 5079,
+"source": "Chiclets"
+},
+{
+"answer": "Extra",
+"value": 2279,
+"source": "Extra_(gum)"
+},
+{
+"answer": "Candy apple",
+"value": 3452,
+"source": "Candy_apple"
+},
+{
+"answer": "Turkish delight",
+"value": 24025,
+"source": "Turkish_delight"
+},
+{
+"answer": "Now and Later",
+"value": 1663,
+"source": "Now_and_Later"
+},
+{
+"answer": "Nougat",
+"value": 14647,
+"source": "Nougat"
+},
+{
+"answer": "Peanut brittle",
+"value": 3360,
+"source": "Brittle_(food)"
+},
+{
+"answer": "Bazooka",
+"value": 2956,
+"source": "Bazooka_(chewing_gum)"
+},
+{
+"answer": "Necco Wafers",
+"value": 5680,
+"source": "Necco_Wafers"
+},
+{
+"answer": "Pralines",
+"value": 8516,
+"source": "Praline_(nut_confection)"
+},
+{
+"answer": "Gushers",
+"value": 2915,
+"source": "Fruit_Gushers"
+},
+{
+"answer": "Popcorn balls",
+"value": null,
+"source": null
+},
+{
+"answer": "Sour Skittles",
+"value": null,
+"source": null
+},
+{
+"answer": "Orange slices (the candy)",
+"value": null,
+"source": null
+},
+{
+"answer": "Halva",
+"value": 20786,
+"source": "Halva"
+},
+{
+"answer": "Haribo Starmix",
+"value": null,
+"source": null
+},
+{
+"answer": "Marzipan",
+"value": 18191,
+"source": "Marzipan"
+},
+{
+"answer": "Gumdrops",
+"value": 2219,
+"source": "Gumdrop"
+},
+{
+"answer": "Dulce de leche",
+"value": 17330,
+"source": "Dulce_de_leche"
+},
+{
+"answer": "Chupa Chups",
+"value": 13096,
+"source": "Chupa_Chups"
+},
+{
+"answer": "Dubble Bubble",
+"value": 2510,
+"source": "Dubble_Bubble"
+},
+{
+"answer": "Big Red",
+"value": 1648,
+"source": "Big_Red_(gum)"
+},
+{
+"answer": "Whirly Pop",
+"value": null,
+"source": null
+},
+{
+"answer": "Salty liquorice",
+"value": 10368,
+"source": "Salty_liquorice"
+},
+{
+"answer": "Cracker Jack",
+"value": 9657,
+"source": "Cracker_Jack"
+},
+{
+"answer": "Jujubes",
+"value": 3194,
+"source": "Jujube_(confectionery)"
+},
+{
+"answer": "Bottle Caps",
+"value": 1438,
+"source": "Bottle_Caps_(candy)"
+},
+{
+"answer": "Fruit Stripe",
+"value": 2624,
+"source": "Fruit_Stripe"
+},
+{
+"answer": "Fruit Roll-Ups",
+"value": 2333,
+"source": "Fruit_Roll-Ups"
+},
+{
+"answer": "Bit-O-Honey",
+"value": 2649,
+"source": "Bit-O-Honey"
+},
+{
+"answer": "White Rabbit",
+"value": 8708,
+"source": "White_Rabbit_(candy)"
+},
+{
+"answer": "Toffee",
+"value": 8379,
+"source": "Toffee"
+},
+{
+"answer": "Tanghulu",
+"value": 8240,
+"source": "Tanghulu"
+},
+{
+"answer": "Fisherman's Friend",
+"value": 6677,
+"source": "Fisherman's_Friend"
+},
+{
+"answer": "Turron",
+"value": 6143,
+"source": "Turrón"
+},
+{
+"answer": "Konpeito",
+"value": 6000,
+"source": "Konpeitō"
+},
+{
+"answer": "Root beer barrels",
+"value": null,
+"source": null
+},
+{
+"answer": "PayDay",
+"value": 2135,
+"source": "Payday_(confection)"
+},
+{
+"answer": "Saltwater taffy",
+"value": 524,
+"source": "Salt_water_taffy"
+},
+{
+"answer": "Hard candy",
+"value": 5073,
+"source": "Hard_candy"
+},
+{
+"answer": "Jelly babies",
+"value": 5041,
+"source": "Jelly_Babies"
+},
+{
+"answer": "Blow Pop",
+"value": 339,
+"source": "Charms_Blow_Pops"
+},
+{
+"answer": "Honeycomb toffee",
+"value": 4943,
+"source": "Honeycomb_toffee"
+},
+{
+"answer": "Mary Jane",
+"value": 2030,
+"source": "Mary_Jane_(candy)"
+},
+{
+"answer": "Tootsie Fruit Chews",
+"value": 4882,
+"source": "Tootsie_Roll_Industries"
+},
+{
+"answer": "Jawbreaker",
+"value": 578,
+"source": "Jawbreaker"
+},
+{
+"answer": "Bubblicious",
+"value": 1547,
+"source": "Bubblicious"
+},
+{
+"answer": "Candy cigarettes",
+"value": 4628,
+"source": "Candy_cigarette"
+},
+{
+"answer": "Kopiko",
+"value": 4564,
+"source": "Kopiko_(brand)"
+},
+{
+"answer": "Certs",
+"value": 2272,
+"source": "Certs"
+},
+{
+"answer": "Haw flakes",
+"value": 4300,
+"source": "Haw_flakes"
+},
+{
+"answer": "Horehound candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Chick-O-Stick",
+"value": 2562,
+"source": "Chick-O-Stick"
+},
+{
+"answer": "Tablet",
+"value": 4020,
+"source": "Tablet_(confectionery)"
+},
+{
+"answer": "Gummy sharks",
+"value": null,
+"source": null
+},
+{
+"answer": "Sour belts",
+"value": null,
+"source": null
+},
+{
+"answer": "Sugar Daddy",
+"value": 1672,
+"source": "Sugar_Daddy_(candy)"
+},
+{
+"answer": "Licorice Allsorts",
+"value": 3938,
+"source": "Liquorice_allsorts"
+},
+{
+"answer": "Cinnamon bears",
+"value": null,
+"source": null
+},
+{
+"answer": "Push Pop",
+"value": 1042,
+"source": "Push_Pop"
+},
+{
+"answer": "Hot cinnamon hearts",
+"value": null,
+"source": null
+},
+{
+"answer": "Tangy Taffy",
+"value": null,
+"source": null
+},
+{
+"answer": "Jujyfruits",
+"value": 1960,
+"source": "Jujyfruits"
+},
+{
+"answer": "Yokan",
+"value": 3893,
+"source": "Yōkan"
+},
+{
+"answer": "Fruit snacks",
+"value": 1496,
+"source": "Fruit_snack"
+},
+{
+"answer": "Candied fruit",
+"value": 3884,
+"source": "Candied_fruit"
+},
+{
+"answer": "Percy Pig",
+"value": 3802,
+"source": "Percy_Pig"
+},
+{
+"answer": "Boston Baked Beans",
+"value": 2512,
+"source": "Boston_baked_beans"
+},
+{
+"answer": "Dragon's beard candy",
+"value": 3784,
+"source": "Dragon's_beard_candy"
+},
+{
+"answer": "Sugar plums",
+"value": 3547,
+"source": "Sugar_plum"
+},
+{
+"answer": "Sugar Babies",
+"value": 1587,
+"source": "Sugar_Babies_(candy)"
+},
+{
+"answer": "Kendal Mint Cake",
+"value": 3208,
+"source": "Kendal_Mint_Cake"
+},
+{
+"answer": "Atomic Fireball",
+"value": 441,
+"source": "Atomic_Fireball"
+},
+{
+"answer": "Spree",
+"value": 1597,
+"source": "Spree_(candy)"
+},
+{
+"answer": "Mamba",
+"value": 1969,
+"source": "Mamba_(candy)"
+},
+{
+"answer": "Ice Breakers",
+"value": 1175,
+"source": "Ice_Breakers_candy"
+},
+{
+"answer": "5 Gum",
+"value": 2966,
+"source": "5_(gum)"
+},
+{
+"answer": "Sakuma Drops",
+"value": 2760,
+"source": "Sakuma_drops"
+},
+{
+"answer": "Brach's hard candy",
+"value": 2480,
+"source": "Brach's"
+},
+{
+"answer": "Ricola",
+"value": 2760,
+"source": "Ricola"
+},
+{
+"answer": "Candy necklace",
+"value": 688,
+"source": "Candy_Necklace"
+},
+{
+"answer": "Lemon drops",
+"value": 851,
+"source": "Lemon_drop_(candy)"
+},
+{
+"answer": "Red Hots",
+"value": 315,
+"source": "Red_Hots"
+},
+{
+"answer": "Maoam",
+"value": 2718,
+"source": "Maoam"
+},
+{
+"answer": "Sweethearts",
+"value": 1571,
+"source": "Sweethearts_(candy)"
+},
+{
+"answer": "Baby Bottle Pop",
+"value": 662,
+"source": "Baby_Bottle_Pop"
+},
+{
+"answer": "Dalgona",
+"value": 2625,
+"source": "Dalgona"
+},
+{
+"answer": "Chuckles",
+"value": 1201,
+"source": "Chuckles"
+},
+{
+"answer": "Calisson",
+"value": 2554,
+"source": "Calisson"
+},
+{
+"answer": "Parma Violets",
+"value": 2532,
+"source": "Parma_Violets"
+},
+{
+"answer": "Sour Punch",
+"value": 428,
+"source": "Sour_Punch"
+},
+{
+"answer": "Rhubarb and Custard",
+"value": 2492,
+"source": "Roobarb"
+},
+{
+"answer": "Toxic Waste",
+"value": 1547,
+"source": "Toxic_Waste_(candy)"
+},
+{
+"answer": "Bubble Tape",
+"value": 721,
+"source": "Bubble_Tape"
+},
+{
+"answer": "Krowki",
+"value": 2322,
+"source": "Krówki"
+},
+{
+"answer": "Tyrkisk Peber",
+"value": 2304,
+"source": "Tyrkisk_peber"
+},
+{
+"answer": "Candy watch",
+"value": null,
+"source": null
+},
+{
+"answer": "Musk sticks",
+"value": 2299,
+"source": "Musk_stick"
+},
+{
+"answer": "Coffee candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Wax bottles",
+"value": 1274,
+"source": "Nik-L-Nip"
+},
+{
+"answer": "Lucas",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit by the Foot",
+"value": 1872,
+"source": "Fruit_by_the_Foot"
+},
+{
+"answer": "Charms",
+"value": 1936,
+"source": "Charms_Candy_Company"
+},
+{
+"answer": "Candy blocks",
+"value": null,
+"source": null
+},
+{
+"answer": "Cuberdon",
+"value": 2216,
+"source": "Cuberdon"
+},
+{
+"answer": "Honey candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Wrigley's Spearmint",
+"value": 2105,
+"source": "Wrigley's_Spearmint"
+},
+{
+"answer": "Root beer candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Cow Tales",
+"value": 967,
+"source": "Goetze's_Candy_Company"
+},
+{
+"answer": "Indian corn candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Stride",
+"value": 2089,
+"source": "Stride_(gum)"
+},
+{
+"answer": "Fruit Pastilles",
+"value": 1963,
+"source": "Rowntree's_Fruit_Pastilles"
+},
+{
+"answer": "Pulse candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Razzles",
+"value": 705,
+"source": "Razzles"
+},
+{
+"answer": "Halls",
+"value": null,
+"source": null
+},
+{
+"answer": "Abba-Zaba",
+"value": 1195,
+"source": "Abba-Zaba"
+},
+{
+"answer": "Ginger candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Swizzels",
+"value": 1907,
+"source": "Swizzels"
+},
+{
+"answer": "Gum cigarettes",
+"value": null,
+"source": null
+},
+{
+"answer": "Sen-Sen",
+"value": 1885,
+"source": "Sen-Sen"
+},
+{
+"answer": "Strawberry rings",
+"value": null,
+"source": null
+},
+{
+"answer": "Chikki",
+"value": 1686,
+"source": "Chikki"
+},
+{
+"answer": "Zotz",
+"value": 1051,
+"source": "Zotz_(candy)"
+},
+{
+"answer": "Candy bracelet",
+"value": null,
+"source": null
+},
+{
+"answer": "Beemans gum",
+"value": 1666,
+"source": "Beemans_gum"
+},
+{
+"answer": "Candy lipstick",
+"value": null,
+"source": null
+},
+{
+"answer": "Candy buttons",
+"value": 1010,
+"source": "Candy_Buttons"
+},
+{
+"answer": "Butter rum candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Caramel corn",
+"value": 1642,
+"source": "Caramel_corn"
+},
+{
+"answer": "Peanut Butter Kisses",
+"value": null,
+"source": null
+},
+{
+"answer": "Salted Nut Roll",
+"value": 1147,
+"source": "Salted_Nut_Roll"
+},
+{
+"answer": "Dentyne",
+"value": 1636,
+"source": "Dentyne"
+},
+{
+"answer": "Fuzzy Peach",
+"value": null,
+"source": null
+},
+{
+"answer": "Maple taffy",
+"value": 1619,
+"source": "Maple_taffy"
+},
+{
+"answer": "Unicorn Pops",
+"value": null,
+"source": null
+},
+{
+"answer": "Sour balls",
+"value": 1554,
+"source": "Sour_sanding"
+},
+{
+"answer": "Jelly fruit slices",
+"value": null,
+"source": null
+},
+{
+"answer": "Dolly Mixture",
+"value": 1539,
+"source": "Dolly_mixture"
+},
+{
+"answer": "Cinnamon discs",
+"value": null,
+"source": null
+},
+{
+"answer": "Sesame candy",
+"value": 1396,
+"source": "Sesame_seed_candy"
+},
+{
+"answer": "Pear drops",
+"value": 1317,
+"source": "Pear_drop"
+},
+{
+"answer": "Cinnamon jelly beans",
+"value": null,
+"source": null
+},
+{
+"answer": "Penuche",
+"value": 1310,
+"source": "Penuche"
+},
+{
+"answer": "Watermelon rings",
+"value": null,
+"source": null
+},
+{
+"answer": "Botan Rice Candy",
+"value": 1307,
+"source": "Botan_Rice_Candy"
+},
+{
+"answer": "Cola Cubes",
+"value": null,
+"source": null
+},
+{
+"answer": "Black Jack",
+"value": 1283,
+"source": "Black_Jack_(gum)"
+},
+{
+"answer": "Peanut butter fudge",
+"value": null,
+"source": null
+},
+{
+"answer": "Barley sugar",
+"value": 1261,
+"source": "Barley_sugar"
+},
+{
+"answer": "Sour Patch Watermelon",
+"value": null,
+"source": null
+},
+{
+"answer": "Polkagris",
+"value": 1237,
+"source": "Polkagris"
+},
+{
+"answer": "Peppermint pig",
+"value": 1234,
+"source": "Peppermint_Pig"
+},
+{
+"answer": "Carefree",
+"value": null,
+"source": null
+},
+{
+"answer": "Maple candy",
+"value": 983,
+"source": "Maple_sugar"
+},
+{
+"answer": "Ice Breakers Ice Cubes",
+"value": null,
+"source": null
+},
+{
+"answer": "Love Hearts",
+"value": 1184,
+"source": "Love_Hearts"
+},
+{
+"answer": "Bonkers",
+"value": null,
+"source": null
+},
+{
+"answer": "Malaco",
+"value": 1182,
+"source": "Malaco"
+},
+{
+"answer": "Almond brittle",
+"value": null,
+"source": null
+},
+{
+"answer": "Divinity",
+"value": 823,
+"source": "Divinity_(confectionery)"
+},
+{
+"answer": "Smint",
+"value": 1165,
+"source": "Smint"
+},
+{
+"answer": "Salted caramel",
+"value": null,
+"source": null
+},
+{
+"answer": "Bubbaloo",
+"value": 1160,
+"source": "Bubbaloo"
+},
+{
+"answer": "King Leo peppermint",
+"value": null,
+"source": null
+},
+{
+"answer": "Bubble Yum",
+"value": 1160,
+"source": "Bubble_Yum"
+},
+{
+"answer": "Grapefruit slices",
+"value": null,
+"source": null
+},
+{
+"answer": "Breath Savers",
+"value": 494,
+"source": "Breath_Savers"
+},
+{
+"answer": "Caramel creams",
+"value": null,
+"source": null
+},
+{
+"answer": "Candy Pumpkins",
+"value": 1140,
+"source": "Candy_pumpkin"
+},
+{
+"answer": "Butter mints",
+"value": null,
+"source": null
+},
+{
+"answer": "Aniseed balls",
+"value": 1134,
+"source": "Aniseed_ball"
+},
+{
+"answer": "Edinburgh rock",
+"value": 1108,
+"source": "Edinburgh_rock"
+},
+{
+"answer": "Gummy fish",
+"value": null,
+"source": null
+},
+{
+"answer": "Old-fashioned candy sticks",
+"value": 1090,
+"source": "Stick_candy"
+},
+{
+"answer": "Gummy pizza",
+"value": null,
+"source": null
+},
+{
+"answer": "Ludens",
+"value": 1076,
+"source": "Luden's"
+},
+{
+"answer": "Gummy Army guys",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit-tella",
+"value": 1051,
+"source": "Fruit-tella"
+},
+{
+"answer": "Gummy eggs",
+"value": null,
+"source": null
+},
+{
+"answer": "Swedish candy",
+"value": 1050,
+"source": "Lördagsgodis"
+},
+{
+"answer": "Carambar",
+"value": 1046,
+"source": "Carambar"
+},
+{
+"answer": "Gummy rings",
+"value": null,
+"source": null
+},
+{
+"answer": "Yeot",
+"value": 1026,
+"source": "Yeot"
+},
+{
+"answer": "Gummy apple rings",
+"value": null,
+"source": null
+},
+{
+"answer": "Cocada",
+"value": 1013,
+"source": "Cocada"
+},
+{
+"answer": "Gummy snakes",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit Gums",
+"value": 908,
+"source": "Rowntree's_Fruit_Gums"
+},
+{
+"answer": "Gummy Coke bottles",
+"value": null,
+"source": null
+},
+{
+"answer": "Chewits",
+"value": 900,
+"source": "Chewits"
+},
+{
+"answer": "Gummy dinosaurs",
+"value": null,
+"source": null
+},
+{
+"answer": "Mackintosh's Toffee",
+"value": 879,
+"source": "Mackintosh's_Toffee"
+},
+{
+"answer": "Big Hunk",
+"value": 476,
+"source": "Big_Hunk"
+},
+{
+"answer": "English toffee",
+"value": null,
+"source": null
+},
+{
+"answer": "Treacle toffee",
+"value": 868,
+"source": "Bonfire_toffee"
+},
+{
+"answer": "Butter toffee",
+"value": null,
+"source": null
+},
+{
+"answer": "Clark's Teaberry",
+"value": 843,
+"source": "Clark's_Teaberry"
+},
+{
+"answer": "Cinnamon gummy bears",
+"value": null,
+"source": null
+},
+{
+"answer": "Cry Baby",
+"value": 358,
+"source": "Cry_Baby_(gum)"
+},
+{
+"answer": "Gummy frogs",
+"value": null,
+"source": null
+},
+{
+"answer": "Astro Pop",
+"value": 805,
+"source": "Astro_Pops"
+},
+{
+"answer": "Candied almonds",
+"value": 771,
+"source": "Candied_almonds"
+},
+{
+"answer": "Gummy octopus",
+"value": null,
+"source": null
+},
+{
+"answer": "Beijinho",
+"value": 758,
+"source": "Beijinho"
+},
+{
+"answer": "Gummy cherries",
+"value": null,
+"source": null
+},
+{
+"answer": "Freedent",
+"value": 754,
+"source": "Freedent"
+},
+{
+"answer": "Saf-T-Pops",
+"value": null,
+"source": null
+},
+{
+"answer": "Fox's Glacier Mints",
+"value": 745,
+"source": "Fox's_Glacier_Mints"
+},
+{
+"answer": "Killer Pythons",
+"value": null,
+"source": null
+},
+{
+"answer": "Aplets & Cotlets",
+"value": 725,
+"source": "Aplets_&_Cotlets"
+},
+{
+"answer": "Pulparindo",
+"value": 717,
+"source": "Pulparindo"
+},
+{
+"answer": "Pecan brittle",
+"value": null,
+"source": null
+},
+{
+"answer": "Coconut ice",
+"value": 695,
+"source": "Coconut_ice"
+},
+{
+"answer": "Tropical Skittles",
+"value": null,
+"source": null
+},
+{
+"answer": "Minties",
+"value": 679,
+"source": "Minties"
+},
+{
+"answer": "Wild Berry Skittles",
+"value": null,
+"source": null
+},
+{
+"answer": "Crows",
+"value": 677,
+"source": "Crows_(candy)"
+},
+{
+"answer": "Freeze-dried Skittles",
+"value": null,
+"source": null
+},
+{
+"answer": "Winterfresh",
+"value": 658,
+"source": "Winterfresh"
+},
+{
+"answer": "Slo Poke",
+"value": null,
+"source": null
+},
+{
+"answer": "Ramune candy",
+"value": 648,
+"source": "Ramune_candy"
+},
+{
+"answer": "Pastille Vichy",
+"value": 643,
+"source": "Vichy_Pastilles"
+},
+{
+"answer": "Creme Savers",
+"value": null,
+"source": null
+},
+{
+"answer": "Hollywood Chewing Gum",
+"value": 630,
+"source": "Hollywood_Chewing_Gum"
+},
+{
+"answer": "Vero Mango",
+"value": null,
+"source": null
+},
+{
+"answer": "Good & Fruity",
+"value": 623,
+"source": "Good_&_Fruity"
+},
+{
+"answer": "Neapolitan coconut candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Uncle Joe's Mint Balls",
+"value": 596,
+"source": "Uncle_Joe's_Mint_Balls"
+},
+{
+"answer": "Bubblegum cigars",
+"value": null,
+"source": null
+},
+{
+"answer": "Candy whistle",
+"value": 562,
+"source": "Whistle_Pops"
+},
+{
+"answer": "Turkish Taffy",
+"value": 557,
+"source": "Turkish_Taffy"
+},
+{
+"answer": "Gummy hamburgers",
+"value": null,
+"source": null
+},
+{
+"answer": "Leone pastilles",
+"value": 552,
+"source": "Pastiglie_Leone"
+},
+{
+"answer": "Flying saucers",
+"value": null,
+"source": null
+},
+{
+"answer": "Caramel Apple Pops",
+"value": 545,
+"source": "Caramel_Apple_Pops"
+},
+{
+"answer": "Peanut butter taffy",
+"value": null,
+"source": null
+},
+{
+"answer": "Freshen Up",
+"value": 527,
+"source": "Freshen_Up"
+},
+{
+"answer": "Vinegar taffy",
+"value": null,
+"source": null
+},
+{
+"answer": "Ribbon candy",
+"value": 420,
+"source": "Ribbon_candy"
+},
+{
+"answer": "Cashew brittle",
+"value": null,
+"source": null
+},
+{
+"answer": "Super Bubble",
+"value": 466,
+"source": "Super_Bubble"
+},
+{
+"answer": "Hopjes",
+"value": 463,
+"source": "Hopje"
+},
+{
+"answer": "Anise candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Candied cherries",
+"value": 448,
+"source": "Glacé_cherries"
+},
+{
+"answer": "Candy pacifier",
+"value": null,
+"source": null
+},
+{
+"answer": "Tart n Tinys",
+"value": 421,
+"source": "Tart_'n'_Tinys"
+},
+{
+"answer": "Candied orange peel",
+"value": null,
+"source": null
+},
+{
+"answer": "Chappies",
+"value": 362,
+"source": "Chappies"
+},
+{
+"answer": "Tamarind candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Candy Raisins",
+"value": 358,
+"source": "Candy_Raisins"
+},
+{
+"answer": "Coconut candy",
+"value": 355,
+"source": "Coconut_candy"
+},
+{
+"answer": "Chimes Ginger Chews",
+"value": null,
+"source": null
+},
+{
+"answer": "Malabar",
+"value": 332,
+"source": "Malabar_(chewing_gum)"
+},
+{
+"answer": "Butterscotch discs",
+"value": null,
+"source": null
+},
+{
+"answer": "Reed's candy",
+"value": 331,
+"source": "Reed's_Candy"
+},
+{
+"answer": "Squirrel Nut Zippers",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit leather",
+"value": 328,
+"source": "Fruit_leather"
+},
+{
+"answer": "Molasses taffy",
+"value": null,
+"source": null
+},
+{
+"answer": "Ahlgrens bilar",
+"value": 319,
+"source": "Ahlgrens"
+},
+{
+"answer": "Sherbet Fountain",
+"value": null,
+"source": null
+},
+{
+"answer": "Pelon Pelo Rico",
+"value": 318,
+"source": "Pelon_Pelo_Rico"
+},
+{
+"answer": "Cajeta",
+"value": 306,
+"source": "Cajeta"
+},
+{
+"answer": "Bubs",
+"value": null,
+"source": null
+},
+{
+"answer": "Canel's",
+"value": 301,
+"source": "Canel's"
+},
+{
+"answer": "Black Forest gummies",
+"value": null,
+"source": null
+},
+{
+"answer": "Jordan almonds",
+"value": 297,
+"source": "Jordan_almonds"
+},
+{
+"answer": "Spearmint leaves",
+"value": null,
+"source": null
+},
+{
+"answer": "Blue Bird Toffee",
+"value": 272,
+"source": "Blue_Bird_Toffee"
+},
+{
+"answer": "Wintergreen mints",
+"value": null,
+"source": null
+},
+{
+"answer": "Trebor Extra Strong Mints",
+"value": 270,
+"source": "Extra_Strong_Mints"
+},
+{
+"answer": "Rain-Blo",
+"value": 266,
+"source": "Rain-Blo"
+},
+{
+"answer": "Slime Licker",
+"value": null,
+"source": null
+},
+{
+"answer": "Mynthon",
+"value": 257,
+"source": "Mynthon"
+},
+{
+"answer": "Lychee jelly",
+"value": null,
+"source": null
+},
+{
+"answer": "Pecan log roll",
+"value": 246,
+"source": "Pecan_log_roll"
+},
+{
+"answer": "Life Savers Gummies",
+"value": null,
+"source": null
+},
+{
+"answer": "Torrone",
+"value": 230,
+"source": "Torrone"
+},
+{
+"answer": "Jolly Rancher Gummies",
+"value": null,
+"source": null
+},
+{
+"answer": "Stick of rock",
+"value": 225,
+"source": "Blackpool_rock"
+},
+{
+"answer": "Orange Tic Tacs",
+"value": null,
+"source": null
+},
+{
+"answer": "Riley's Toffee Rolls",
+"value": 195,
+"source": "Riley's_Toffee_Rolls"
+},
+{
+"answer": "Swedish berries",
+"value": 194,
+"source": "Swedish_berries"
+},
+{
+"answer": "Haribo Sour Bears",
+"value": null,
+"source": null
+},
+{
+"answer": "Walnettos",
+"value": 190,
+"source": "Walnettos"
+},
+{
+"answer": "Haribo Happy-Cola",
+"value": null,
+"source": null
+},
+{
+"answer": "Sherbet Lemons",
+"value": 176,
+"source": "Sherbet_Lemon"
+},
+{
+"answer": "Twizzlers Pull 'n' Peel",
+"value": null,
+"source": null
+},
+{
+"answer": "Chewels",
+"value": 176,
+"source": "Chewels"
+},
+{
+"answer": "Starburst Jellybeans",
+"value": null,
+"source": null
+},
+{
+"answer": "Wizz Fizz",
+"value": 169,
+"source": "Wizz_Fizz"
+},
+{
+"answer": "Wine gums",
+"value": 162,
+"source": "Wine_Gums"
+},
+{
+"answer": "Dippin' Stix",
+"value": null,
+"source": null
+},
+{
+"answer": "Pontefract cakes",
+"value": 153,
+"source": "Pontefract_cakes"
+},
+{
+"answer": "Chewy Lemonheads",
+"value": null,
+"source": null
+},
+{
+"answer": "Lik-M-Aid",
+"value": 134,
+"source": "Lik-M-Aid"
+},
+{
+"answer": "Tear Jerkers",
+"value": null,
+"source": null
+},
+{
+"answer": "Polo mints",
+"value": 100,
+"source": "Polo_mints"
+},
+{
+"answer": "See's Lollypops",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit Winders",
+"value": 100,
+"source": "Fruit_Winders"
+},
+{
+"answer": "Candied ginger",
+"value": 96,
+"source": "Crystallized_ginger"
+},
+{
+"answer": "SweeTarts Ropes",
+"value": null,
+"source": null
+},
+{
+"answer": "Mint imperials",
+"value": 89,
+"source": "Mint_imperials"
+},
+{
+"answer": "Mazapan",
+"value": null,
+"source": null
+},
+{
+"answer": "Vicks cough drops",
+"value": 83,
+"source": "Cough_drops"
+},
+{
+"answer": "Cherryhead",
+"value": null,
+"source": null
+},
+{
+"answer": "Fruit sours",
+"value": 82,
+"source": "Fruit_sours"
+},
+{
+"answer": "Grapehead",
+"value": null,
+"source": null
+},
+{
+"answer": "Teaberry gum",
+"value": 75,
+"source": "Teaberry"
+},
+{
+"answer": "Arcor Strawberry candy",
+"value": null,
+"source": null
+},
+{
+"answer": "Marrons glaces",
+"value": 65,
+"source": "Marrons_glacés"
+},
+{
+"answer": "Falim",
+"value": 51,
+"source": "Falim"
+},
+{
+"answer": "YumEarth",
+"value": null,
+"source": null
+},
+{
+"answer": "Nougatine",
+"value": 46,
+"source": "Nougatine"
+},
+{
+"answer": "Squashies",
+"value": null,
+"source": null
+},
+{
+"answer": "Refreshers",
+"value": 40,
+"source": "Refreshers"
+},
+{
+"answer": "Haribo Tangfastics",
+"value": null,
+"source": null
+},
+{
+"answer": "Jelly Tots",
+"value": 40,
+"source": "Jelly_Tots"
+},
+{
+"answer": "Trolli Peachie O's",
+"value": null,
+"source": null
+},
+{
+"answer": "Sherbet Dip Dab",
+"value": 33,
+"source": "Dip_Dab"
+},
+{
+"answer": "Humbugs",
+"value": 31,
+"source": "Humbugs"
+},
+{
+"answer": "Alpenliebe",
+"value": null,
+"source": null
+},
+{
+"answer": "Juicy Drop Pop",
+"value": 30,
+"source": "Juicy_Drop_Pop"
+},
+{
+"answer": "Puccho",
+"value": null,
+"source": null
+},
+{
+"answer": "Eclipse Mints",
+"value": 30,
+"source": "Eclipse_mints"
+},
+{
+"answer": "Chowards Violet Mints",
+"value": null,
+"source": null
+}
+]
+}
