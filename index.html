@@ -551,9 +551,9 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
 </section>
 
 </main>
-<script src="data.js?v=362"></script>
-<script src="engine.js?v=362"></script>
-<script src="scene.js?v=362"></script>
+<script src="data.js?v=363"></script>
+<script src="engine.js?v=363"></script>
+<script src="scene.js?v=363"></script>
 <script>
 (function () {
   'use strict';
@@ -565,7 +565,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var FAST = !!window.GILLION_FAST;
   // Picks up a newer version of the game by itself: on the home screen (never in the middle of a round) the page asks the
   // site which build is current and reloads once if it is older, so every phone in a room deals from the same question bank.
-  var BUILD = 362, updAsked = 0;
+  var BUILD = 363, updAsked = 0;
   function checkUpdate(force) {
     if (!/^https?:$/.test(location.protocol)) return;
     var now = Date.now();
@@ -1444,6 +1444,21 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
   var WB_BROKERS = window.GILLION_BROKERS || (BROKERS ? BROKERS.concat(['wss://mqtt-dashboard.com:8884/mqtt']) : null);
   var WB = { links: [], rows: {}, day: -1, status: 'off', t: 0, since: 0 };
   function wbRoot() { return 'gillion/v1/daily/' + WB.day + '/'; }
+  var WB_WAIT = window.GILLION_WBWAIT || 6000, WB_TRIES = 6;
+  function wbLooking() { return WB.links.some(function (c) { return !c._got && c._tries < WB_TRIES; }); }
+  // Everyone's scores this phone has seen (today's board and the all-time histories), so an empty answer from a relay never blanks the board.
+  function wbKeep() {
+    var rows = {}; Object.keys(WB.rows).forEach(function (id) { if (id !== ROOM.id) rows[id] = WB.rows[id]; });
+    try { localStorage.setItem(WKEY, JSON.stringify({ day: WB.day, rows: rows, at: AT.rows, old: AT.old })); } catch (e) {}
+  }
+  function wbRecall() {
+    try {
+      var o = JSON.parse(localStorage.getItem(WKEY)); if (!o) return;
+      if (o.day === WB.day) Object.keys(o.rows || {}).forEach(function (id) { wbApply(Object.assign({ g: 1 }, o.rows[id])); });
+      Object.keys(o.at || {}).forEach(function (id) { atApply(Object.assign({ g: 1, id: id }, o.at[id])); });
+      if (!Object.keys(AT.old).length && o.old && typeof o.old === 'object') AT.old = o.old;
+    } catch (e) {}
+  }
   // Not on the board yet, or on it from a build that did not send the answers: either way this phone sends its record (again) by itself.
   function chUnsent() { return !!(CH && CH.done && CH.day === DAY && (!CH.sent || CH.sa !== 2)); }
   // A record only counts as sent once a relay that keeps records has taken it. The EMQX relay answers first but stores nothing, so
@@ -1465,7 +1480,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
      publishes all of it as one retained record, so the history survives even if a relay forgets old days. The 26 and 27 Dec
      challenges were played before phones kept a history, so the board also reads those two days' own records (AT_RAW), and a
      phone that finds its own old record there copies it into its history. */
-  var AT_TEST = window.GILLION_DAY != null, AKEY = AT_TEST ? 'gillion.alltime.test' : 'gillion.alltime', AT_ROOT = AT_TEST ? 'gillion/v1/alltime-test/' : 'gillion/v1/alltime/';
+  var AT_TEST = window.GILLION_DAY != null, AKEY = AT_TEST ? 'gillion.alltime.test' : 'gillion.alltime', WKEY = AT_TEST ? 'gillion.seen.test' : 'gillion.seen', AT_ROOT = AT_TEST ? 'gillion/v1/alltime-test/' : 'gillion/v1/alltime/';
   var AT_RAW = window.GILLION_ATRAW || [0, 1], AT = { h: {}, s: 0, rows: {}, old: {} };      // s: how many days of h a record-keeping relay has taken
   function atLoad() {
     try { var o = JSON.parse(localStorage.getItem(AKEY)); if (o && o.h && typeof o.h === 'object' && !Array.isArray(o.h)) { AT.h = o.h; AT.s = o.s | 0; } } catch (e) {}
@@ -1601,13 +1616,13 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
       li.appendChild(box);
     });
   }
-  function wbClose() { clearTimeout(WB.t); WB.t = 0; WB.links.forEach(function (c) { try { c.end(true); } catch (e) {} }); WB.links = []; WB.status = 'off'; }
+  function wbClose() { clearTimeout(WB.t); WB.t = 0; WB.links.forEach(function (c) { clearTimeout(c._wait); try { c.end(true); } catch (e) {} }); WB.links = []; WB.status = 'off'; }
   function wbStatus() {
     var L = WB.links;
     WB.status = L.some(function (c) { return c.connected; }) ? 'live' : (L.length && L.every(function (c) { return c._failed; }) ? 'off' : 'connecting');
     renderWorld();
   }
-  function wbSoon() { if (WB.t) return; WB.t = setTimeout(function () { WB.t = 0; renderWorld(); }, 200); }
+  function wbSoon() { if (WB.t) return; WB.t = setTimeout(function () { WB.t = 0; wbKeep(); renderWorld(); }, 200); }
   function wbPublish() {
     atPublish();
     var mine = wbMine(); if (!mine) return;
@@ -1625,7 +1640,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     });
   }
   function wbOpen() {
-    if (WB.day !== DAY) { wbClose(); WB.rows = {}; WB.day = DAY; WBJ = {}; chOpen = {}; }
+    if (WB.day !== DAY) { wbClose(); WB.rows = {}; WB.day = DAY; WBJ = {}; chOpen = {}; wbRecall(); }
     var mine = wbMine(); if (mine) WB.rows[mine.id] = mine;
     if (!RELAY) { WB.status = 'off'; return renderWorld(); }
     if (WB.links.length) { wbPublish(); return renderWorld(); }
@@ -1634,17 +1649,26 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     ensureMqtt(function () {
       if (WB.links.length || WB.day !== DAY) return;
       var root = wbRoot(), day = WB.day;
-      WB_BROKERS.forEach(function (url) {
+      /* HiveMQ's public relay answers from several machines, and some hold none of the stored scores (2 Jan: 6 of 8 connections came back
+         empty while 12 people were on the board). A connection that brings nobody else's record within a few seconds is dropped and made
+         again, which usually lands on another machine; scores already seen stay on the phone (wbKeep). */
+      function link(url, tries) {
         var c;
         try { c = window.mqtt.connect(url, { clientId: 'gillion_d' + ROOM.id + '_' + rid(5), clean: true, reconnectPeriod: 4000, connectTimeout: 15000, keepalive: 30 }); } catch (e) { return; }
-        c._url = url;
+        c._url = url; c._tries = tries; c._got = !wbKeeps(c);
         c.on('connect', function () {
+          clearTimeout(c._wait); c._wait = setTimeout(function () {
+            var at = WB.links.indexOf(c); if (at < 0 || c._got || c._tries >= WB_TRIES) { renderWorld(); return; }
+            WB.links.splice(at, 1); try { c.end(true); } catch (e) {}
+            link(url, tries + 1); wbStatus();
+          }, WB_WAIT);
           c._failed = false; c.subscribe(root + '#', { qos: 1 }); c.subscribe(AT_ROOT + '#', { qos: 1 });
           AT_RAW.forEach(function (d) { if (d !== day && d <= DAY) c.subscribe('gillion/v1/daily/' + d + '/#', { qos: 1 }); });
           wbPublish(); wbStatus();
         });
         c.on('message', function (topic, payload) {
           var m = null, od; try { m = JSON.parse(payload.toString()); } catch (e) { return; }
+          if (m && m.id !== ROOM.id) c._got = true;
           if (topic.indexOf(AT_ROOT) === 0) { atApply(m); wbSoon(); return; }
           od = /^gillion\/v1\/daily\/(\d+)\//.exec(topic);
           if (od && +od[1] !== day) { if (AT_RAW.indexOf(+od[1]) >= 0) { atOld(+od[1], m); wbSoon(); } return; }
@@ -1653,7 +1677,8 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
         });
         ['close', 'offline', 'error'].forEach(function (ev) { c.on(ev, function () { if (!c.connected) c._failed = true; wbStatus(); }); });
         WB.links.push(c);
-      });
+      }
+      WB_BROKERS.forEach(function (url) { link(url, 0); });
       wbStatus();
     });
   }
@@ -1667,11 +1692,11 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
     var rows = Object.keys(WB.rows).map(function (k) { return WB.rows[k]; }).sort(function (a, b) { return b.p - a.p || a.ts - b.ts; });
     var n = rows.length, me = -1, TOP = 25;
     rows.forEach(function (p, i) { if (p.id === ROOM.id) me = i; });
-    $('dly-status').textContent = !RELAY ? 'this phone only' : WB.status === 'live' ? 'live \u00b7 ' + n + (n === 1 ? ' player' : ' players') + ' today' : WB.status === 'connecting' ? 'connecting\u2026' : 'offline, will retry';
+    $('dly-status').textContent = !RELAY ? 'this phone only' : WB.status === 'live' ? (n ? '' : wbLooking() ? 'looking for scores\u2026' : '') || 'live \u00b7 ' + n + (n === 1 ? ' player' : ' players') + ' today' : WB.status === 'connecting' ? 'connecting\u2026' : 'offline, will retry';
     $('dly-place').textContent = me < 0 || !RELAY ? '' : WB.status === 'live' ? (CH && CH.sent ? 'You are #' + (me + 1) + ' of ' + n + ' today' : 'Posting your score\u2026')
       : WB.status === 'connecting' ? 'Posting your score\u2026' : 'Your score will post when this phone is back online';
     box.textContent = '';
-    var loading = RELAY && (WB.status === 'connecting' || (Date.now() - WB.since < 12000 && WB.links.some(function (c) { return !c.connected && !c._failed; })));
+    var loading = RELAY && (WB.status === 'connecting' || wbLooking() || (Date.now() - WB.since < 12000 && WB.links.some(function (c) { return !c.connected && !c._failed; })));
     if (!n) { box.appendChild(el('li', 'empty', loading ? 'Loading today\u2019s scores\u2026' : 'No scores yet today. Be the first on the board.')); return; }
     rows.slice(0, TOP).forEach(function (p, i) { box.appendChild(worldRow(i, p)); });
     if (me >= TOP) { if (me > TOP) box.appendChild(el('li', 'gap', '\u22ef')); box.appendChild(worldRow(me, rows[me])); }
@@ -1854,7 +1879,7 @@ body.kb2[data-screen="play"] #answer,body.kb2[data-screen="play"] #lock{height:4
       $('res-scores').textContent = 'All totals';
       if (ROOM.code && ROOM.name && !ROOM.solo) { ROOM.on = true; loadMine(); loadTeam(); applyState(myState()); connect(); renderRoomBar(); }
     }
-    if (RELAY && (chUnsent() || atUnsent())) wbOpen();
+    if (RELAY && (chUnsent() || atUnsent() || (CH && CH.done && CH.day === DAY))) wbOpen();      // a finished score goes out again each time the game opens: the relay may have lost it
     if (CH && !CH.done && CH.cur) { startLeg(); return; }                       // mid-question when the page went away, time still left
     if (CH && CH.note) { renderDaily(); wbOpen(); show('daily'); return; }      // its time ran out while away: say so, then carry on
     if (tryResume()) return;
